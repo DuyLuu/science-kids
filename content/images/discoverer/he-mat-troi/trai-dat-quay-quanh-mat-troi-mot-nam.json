@@ -1,0 +1,278 @@
+{
+  "note": "SK-065 đợt 2 (designer 23/11). Discoverer #7 Hệ Mặt Trời. Ảnh chỉ CC0, Public domain, PDM, CC BY (ghi công), đã mở trang gốc (Commons extmetadata); hình giấy cắt style E ở content/images/own/he-mat-troi/ (script design/illustrations/he-mat-troi/render.mjs).",
+  "images": {
+    "w1": {
+      "same_as": "explore_spin",
+      "lesson": "he-mat-troi/trai-dat-tu-quay-ngay-va-dem"
+    },
+    "w2": {
+      "same_as": "q3_autumn",
+      "lesson": "he-mat-troi/trai-dat-tu-quay-ngay-va-dem"
+    },
+    "learn.explore.explore_seasons": {
+      "same_as": "q3_autumn",
+      "lesson": "he-mat-troi/trai-dat-tu-quay-ngay-va-dem"
+    },
+    "learn.explore.explore_orbit": {
+      "own": {
+        "file": "content/images/own/he-mat-troi/trai-dat-quay-quanh-mat-troi-mot-nam.learn.explore.explore_orbit.jpg",
+        "method": "drawn"
+      },
+      "title": "Earth at four places on a path around the Sun",
+      "note": "SK-065 (designer 23/11): giấy cắt style E dựng từ bộ mảnh design/illustrations/he-mat-troi (render.mjs), bóng giấy nướng sẵn; không mũi tên, không chữ, không số."
+    },
+    "learn.explore.explore_year": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Tree_rings,_black_and_white.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Tree_rings%2C_black_and_white.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Tree rings on a cut log",
+      "author": "www.Pixel.la Free Stock Photos",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "note": "SK-065 (designer 23/11): mặt cắt gốc cây thấy rõ nhiều vòng gỗ đồng tâm, ảnh đen trắng; không chữ, không thước."
+    },
+    "learn.explore.explore_opposite": {
+      "composed": {
+        "file": "content/images/composed/he-mat-troi/trai-dat-quay-quanh-mat-troi-mot-nam.learn.explore.explore_opposite.jpg",
+        "parts": [
+          {
+            "same_as": "q4.q4_summer"
+          },
+          {
+            "same_as": "tray.tray_snow"
+          }
+        ]
+      },
+      "title": "A summer beach next to snowy hills",
+      "note": "SK-065 (designer 23/11): hình ghép hai ảnh dọc cùng cỡ trên nền điệp (design/illustrations/he-mat-troi/compose.mjs): trái là bãi biển mùa hè ở Crete (nửa bắc, q4_summer), phải là đồi bạch đàn tuyết mùa đông ở Úc (nửa nam, tray_snow); không chữ, không mũi tên, không bản đồ."
+    },
+    "learn.explore.explore_system": {
+      "own": {
+        "file": "content/images/own/he-mat-troi/trai-dat-quay-quanh-mat-troi-mot-nam.learn.explore.explore_system.jpg",
+        "method": "drawn"
+      },
+      "title": "The Sun with planets on paths around it",
+      "note": "SK-065 (designer 23/11): giấy cắt style E dựng từ bộ mảnh design/illustrations/he-mat-troi (render.mjs), bóng giấy nướng sẵn; không mũi tên, không chữ, không số."
+    },
+    "tray.tray_flame_tree": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Flame_tree_mali.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Flame_tree_mali.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Flame tree mali",
+      "author": "Robin Taylor from Bamako, Mali",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "note": "SK-065 (designer 23/11): cây phượng vĩ nở hoa đỏ kín tán bên một dãy nhà gạch thấp (Bamako, Ma-li); cắt bỏ phần lớn nhà; không người, không chữ."
+    },
+    "tray.tray_sunrise": {
+      "same_as": "explore_rise",
+      "lesson": "he-mat-troi/trai-dat-tu-quay-ngay-va-dem"
+    },
+    "tray.tray_geese": {
+      "source": "Openverse/Flickr",
+      "openverse_id": "84bc7654-73b8-43a1-a566-0289411db169",
+      "source_url": "https://www.flickr.com/photos/58411470@N00/54319031615",
+      "file_url": "https://live.staticflickr.com/65535/54319031615_3aea370089_b.jpg",
+      "title": "A sign of spring",
+      "author": "kewl",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "note": "SK-065 (designer 23/11): đàn chim bay thành hình chữ V trên trời xanh; không máy bay, không dây điện."
+    },
+    "tray.tray_snow": {
+      "source": "Openverse/Flickr",
+      "openverse_id": "9a430aa0-e962-4f49-b446-2655c356965f",
+      "source_url": "https://www.flickr.com/photos/40883175@N06/52323730905",
+      "file_url": "https://live.staticflickr.com/65535/52323730905_123e013f77_b.jpg",
+      "title": "Snow Gums",
+      "author": "blachswan",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "note": "SK-065 (designer 23/11): cây bạch đàn tuyết cong mình trên sườn đồi phủ tuyết ở Úc (nửa phía nam), trời xám sương; không người, không nhà."
+    },
+    "tray.tray_owl": {
+      "same_as": "learn.explore.explore_night",
+      "lesson": "nao-bo-va-giac-quan/giac-quan-cua-con-vat"
+    },
+    "tray.tray_autumn": {
+      "same_as": "q3_autumn",
+      "lesson": "he-mat-troi/trai-dat-tu-quay-ngay-va-dem"
+    },
+    "tray.tray_flood_season": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Floresta_inundada_-_panoramio_(1).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/15/Floresta_inundada_-_panoramio_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Floresta inundada - panoramio (1)",
+      "author": "James Martins",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "note": "SK-065 (designer 23/11): rừng ngập nước sông mùa lũ ở A-ma-dôn (Bra-xin), nước nâu phẳng lặng giữa hàng cây; không nhà, không người, không xuồng."
+    },
+    "tray.tray_salmon": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Salmon_attempting_to_jump_Brooks_Falls_(31799951538).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/20/Salmon_attempting_to_jump_Brooks_Falls_%2831799951538%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Salmon jumping up a waterfall",
+      "author": "Katmai National Park and Preserve",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Salmon_attempting_to_jump_Brooks_Falls_(31799951538).jpg",
+      "note": "SK-065 (designer 23/11): cá hồi nhảy vượt thác Brooks (Alaska, ảnh NPS phạm vi công cộng); không người, không gấu."
+    },
+    "tray.tray_morning_glory": {
+      "source": "Openverse/Flickr",
+      "openverse_id": "b9d43a74-1235-4505-8c0b-2432f3477449",
+      "source_url": "https://www.flickr.com/photos/96064256@N04/52374157904",
+      "file_url": "https://live.staticflickr.com/65535/52374157904_19de61ed71_b.jpg",
+      "title": "Ipomée pourpre, Ipomoea purpurea, Convolvulacées",
+      "author": "olive.titus",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "note": "SK-065 (designer 23/11): một bông bìm bìm tím xanh nở to dưới nắng, chụp gần; không người, không chữ."
+    },
+    "q1": {
+      "same_as": "q3_night",
+      "lesson": "he-mat-troi/trai-dat-tu-quay-ngay-va-dem"
+    },
+    "q1.q1_earth": {
+      "same_as": "q1.q1_planet",
+      "lesson": "he-mat-troi/mat-troi-la-ngoi-sao-gan-ta-nhat"
+    },
+    "q1.q1_sun": {
+      "same_as": "q3_sun",
+      "lesson": "be-mat-trai-dat/nui-lua"
+    },
+    "q1.q1_moon": {
+      "composed": {
+        "file": "content/images/composed/he-mat-troi/trai-dat-quay-quanh-mat-troi-mot-nam.q1.q1_moon.jpg",
+        "parts": [
+          {
+            "source": "Wikimedia Commons",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Full_Perigee_(not_Super!)_Moon_on_1-1-18_(39442516491).jpg",
+            "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/97/Full_Perigee_%28not_Super%21%29_Moon_on_1-1-18_%2839442516491%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "title": "Full Perigee (not Super!) Moon on 1-1-18 (39442516491)",
+            "author": "Stephen Rahn from Macon, GA, USA",
+            "license": "CC0 1.0",
+            "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+          }
+        ]
+      },
+      "title": "A bright full Moon in a black sky",
+      "note": "SK-065 (designer 23/11): ảnh trăng tròn CC0 của Stephen Rahn (cùng ảnh Explorer bau-troi-ngay-va-dem/mat-trang-doi-hinh learn.explore.explore_full) đặt giữa khung 1,6:1 nền đen, đĩa trăng cao 60% khung (compose.mjs, padMoon): một file dùng được ở mọi khung của chủ đề (thẻ ba lựa chọn 5:2, thẻ bốn lựa chọn 4:5, ô kệ 1:1, thẻ từ 4:3) mà không cắt mất trăng. Gốc của mọi chỗ dùng trăng tròn trong #7 (bảng Hình dùng chung)."
+    },
+    "q2": {
+      "same_as": "surface",
+      "lesson": "be-mat-trai-dat/dat-va-nuoc-tren-trai-dat"
+    },
+    "q2.q2_day": {
+      "same_as": "explore_rise",
+      "lesson": "he-mat-troi/trai-dat-tu-quay-ngay-va-dem"
+    },
+    "q2.q2_year": {
+      "same_as": "learn.explore.explore_year"
+    },
+    "q2.q2_month": {
+      "same_as": "q1.q1_moon"
+    },
+    "q3": {
+      "same_as": "learn.explore.explore_year"
+    },
+    "q3.q3_blossom": {
+      "source": "Openverse/Flickr",
+      "openverse_id": "2c5636b3-7455-4f49-a2d4-28a3894f046b",
+      "source_url": "https://www.flickr.com/photos/75126686@N00/54466078294",
+      "file_url": "https://live.staticflickr.com/65535/54466078294_e5ed30835c_b.jpg",
+      "title": "A cherry blossom tree in spring",
+      "author": "Jodiepedia",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "note": "SK-065 (designer 23/11): cây anh đào nở hoa hồng kín cành, trời xanh; không người, không chữ."
+    },
+    "q3.q3_sunrise": {
+      "same_as": "explore_rise",
+      "lesson": "he-mat-troi/trai-dat-tu-quay-ngay-va-dem"
+    },
+    "q3.q3_full_moon": {
+      "same_as": "q1.q1_moon"
+    },
+    "q3.q3_owl": {
+      "same_as": "learn.explore.explore_night",
+      "lesson": "nao-bo-va-giac-quan/giac-quan-cua-con-vat"
+    },
+    "q4": {
+      "same_as": "surface",
+      "lesson": "be-mat-trai-dat/dat-va-nuoc-tren-trai-dat"
+    },
+    "q4.q4_winter": {
+      "same_as": "tray.tray_snow"
+    },
+    "q4.q4_autumn": {
+      "source": "Openverse/Flickr",
+      "openverse_id": "8c49dca1-6033-41d7-ace6-7ede6acbb3bb",
+      "source_url": "https://www.flickr.com/photos/10485077@N06/52508362933",
+      "file_url": "https://live.staticflickr.com/65535/52508362933_6c803c9645_b.jpg",
+      "title": "Green & Red",
+      "author": "edenpictures",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "crop": {
+        "left": 0.0,
+        "top": 0.22,
+        "width": 1.0,
+        "height": 0.31
+      },
+      "note": "SK-065 (designer 23/11): cùng ảnh q3_autumn của bài 1, mục cắt ngang 5:2 riêng cho thẻ ba lựa chọn: dải tán cây đỏ, vàng dưới trời xanh."
+    },
+    "q4.q4_summer": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Matala_beach_cliff_Crete_Greece.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Matala_beach_cliff_Crete_Greece.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "A sunny summer beach on Crete",
+      "author": "Jebulon",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "note": "SK-065 (designer 23/11): bãi biển Matala (đảo Crete, Hy Lạp, nửa phía bắc) nắng gắt: cát vàng, biển xanh, vách đá vàng, trời xanh; không thấy người nhận ra được."
+    },
+    "q5": {
+      "same_as": "learn.explore.explore_orbit"
+    },
+    "q6": {
+      "same_as": "q4.q4_summer"
+    },
+    "vocab.orbit": {
+      "same_as": "learn.explore.explore_orbit"
+    },
+    "vocab.year": {
+      "same_as": "learn.explore.explore_year"
+    },
+    "vocab.solar_system": {
+      "same_as": "learn.explore.explore_system"
+    },
+    "vocab.season": {
+      "source": "Openverse/Flickr",
+      "openverse_id": "8c49dca1-6033-41d7-ace6-7ede6acbb3bb",
+      "source_url": "https://www.flickr.com/photos/10485077@N06/52508362933",
+      "file_url": "https://live.staticflickr.com/65535/52508362933_6c803c9645_b.jpg",
+      "title": "Green & Red",
+      "author": "edenpictures",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "crop": {
+        "left": 0.0,
+        "top": 0.12,
+        "width": 1.0,
+        "height": 0.56
+      },
+      "note": "SK-065 (designer 23/11): cùng ảnh q3_autumn của bài 1, mục cắt 4:3 riêng cho thẻ Từ mới."
+    },
+    "reward.earth_and_moon_card": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Earth_%26_Moon_by_Galileo.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Earth_%26_Moon_by_Galileo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Earth and the Moon from space",
+      "author": "NASA/JPL",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Earth_%26_Moon_by_Galileo.jpg",
+      "note": "SK-065 (designer 23/11): ảnh NASA (tàu Galileo) Trái Đất và Mặt Trăng trên nền đen, Trái Đất quay về châu Mỹ; không thấy Đông Nam Á; không chữ."
+    }
+  }
+}

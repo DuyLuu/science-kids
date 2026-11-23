@@ -27,11 +27,12 @@ vi: Em mô tả được lõi Trái Đất và vì sao ta biết về nó.
 ## Ý chính
 1.en: The outer core is hot liquid metal.
 1.vi: Nhân ngoài là kim loại lỏng, rất nóng.
-2.en: The inner core is solid metal. It is nearly as hot as the Sun's surface.
-2.vi: Nhân trong là kim loại rắn. Nó nóng gần bằng bề mặt Mặt Trời.
+2.en: At the very centre, the inner core is solid metal.
+2.vi: Ở chính giữa, nhân trong là kim loại rắn.
 3.en: Nobody has been there. Earthquake waves tell us what it is like.
 3.vi: Chưa ai xuống tới đó. Sóng động đất cho ta biết nhân ra sao.
-> Ý chính hai và ba mỗi ý hai câu, mỗi câu tối đa mười từ (như ý chính hai của bài ba). Ba ý đi từ ngoài vào trong (nhân ngoài, nhân trong), rồi tới câu hỏi trừu tượng nhất: làm sao biết được nơi không ai tới.
+> SK-065 mục F2 (23/11; góp ý một của tester SK-063): ý chính hai rút còn một câu, mười từ EN (trước là hai câu, mười lăm từ). Giữ ý "kim loại rắn"; thêm "ở chính giữa" cho khớp câu ví dụ từ `inner_core` và câu w1 của *Trái Đất tự quay: ngày và đêm*. Ý "nóng gần bằng bề mặt Mặt Trời" không vừa mười từ cùng ý kim loại rắn, nên ở lại ô Học: ví dụ hai của ô `explore_inner` ("nearly as hot as the Sun's surface" · "nóng gần bằng bề mặt Mặt Trời") đã có từ trước, giữ chữ "bề mặt Mặt Trời". Phiên chính chạy lại `tts` EN và VI cho ý chính hai.
+> Ý chính ba vẫn hai câu, mỗi câu tối đa mười từ. Ba ý đi từ ngoài vào trong (nhân ngoài, nhân trong), rồi tới câu hỏi trừu tượng nhất: làm sao biết được nơi không ai tới. Ghép ý chính với ô (`KeyPointPictures.match`, tính lại 23/11): ý hai vẫn ghép ô Nhân trong (inner, core, solid, metal).
 > [CẦN KIỂM] Nhân ngoài là sắt, ni-ken lỏng; nhân trong là sắt, ni-ken rắn vì sức ép cực lớn; nhân trong nóng khoảng năm nghìn tới sáu nghìn độ C, bề mặt Mặt Trời khoảng năm nghìn năm trăm độ C, nên nói "nóng gần bằng"; từ mặt đất tới tâm Trái Đất khoảng sáu nghìn ba trăm bảy mươi ki-lô-mét; một loại sóng động đất (sóng ngang) không đi qua được chất lỏng, nên không qua được nhân ngoài: đó là bằng chứng nhân ngoài lỏng. Chữ cho trẻ không đưa số nào (khuyến nghị 5).
 
 ## Khởi động

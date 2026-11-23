@@ -1,0 +1,304 @@
+{
+  "note": "SK-065 bài 5. Designer (agent, đợt 2: bài 5–8) chọn 23/11/2026, chờ Duy duyệt. Ảnh nguồn chỉ CC0, Public domain, PDM, CC BY, đã mở trang gốc (ảnh NASA: đọc credit, không bên thứ ba). Hình dùng lại bài 1–4 trỏ bằng same_as + lesson.",
+  "images": {
+    "w1": {
+      "same_as": "q1_moon",
+      "lesson": "he-mat-troi/trai-dat-quay-quanh-mat-troi-mot-nam"
+    },
+    "w2": {
+      "same_as": "crust",
+      "lesson": "be-mat-trai-dat/ben-trong-trai-dat"
+    },
+    "w2.w2_rock": {
+      "same_as": "granite",
+      "lesson": "da-va-dat/nhin-ky-cac-loai-da"
+    },
+    "w2.w2_ice": {
+      "source": "Openverse/StockSnap",
+      "openverse_id": "497100cb-0f9f-4354-ab79-0f643f454b15",
+      "source_url": "https://stocksnap.io/photo/iceberg-ocean-SADCRYGJ8O",
+      "file_url": "https://cdn.stocksnap.io/img-thumbs/960w/SADCRYGJ8O.jpg",
+      "title": "Iceberg Ocean",
+      "author": "Travel Photographer",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "note": "Chép mục da-va-dat/vo-trai-dat tray.tray_iceberg (StockSnap CC0), bỏ crop vuông: giữ cả khung 1,5:1 để vừa thẻ 5:2."
+    },
+    "w2.w2_water": {
+      "same_as": "q5_water",
+      "lesson": "be-mat-trai-dat/nui-lua"
+    },
+    "w3": {
+      "same_as": "explore_land",
+      "lesson": "be-mat-trai-dat/dat-va-nuoc-tren-trai-dat"
+    },
+    "learn.explore.explore_family": {
+      "same_as": "explore_system",
+      "lesson": "he-mat-troi/trai-dat-quay-quanh-mat-troi-mot-nam"
+    },
+    "learn.explore.explore_mercury": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Mercury_in_true_color.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Mercury_in_true_color.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Mercury in true color",
+      "author": "NASA/Johns Hopkins University Applied Physics Laboratory/Arizona State University/Carnegie Institution of Washington",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Mercury_in_true_color.jpg",
+      "crop": {
+        "left": 0,
+        "top": 0.08,
+        "width": 1,
+        "height": 0.84
+      },
+      "note": "MESSENGER (NASA, PIA11364), màu gần tự nhiên, không phải bản màu tăng cường; credit NASA và các đơn vị của sứ mệnh, PD. Cắt 1,19:1 để vừa thẻ 5:2 và lưới 4:5 (cắt nhẹ mép trên, dưới quả cầu)."
+    },
+    "learn.explore.explore_venus": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Venus_from_Mariner_10.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/08/Venus_from_Mariner_10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Venus from Mariner 10",
+      "author": "NASA/JPL-Caltech",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Venus_from_Mariner_10.jpg",
+      "crop": {
+        "left": 0,
+        "top": 0.08,
+        "width": 1,
+        "height": 0.84
+      },
+      "note": "Mariner 10 (NASA/JPL-Caltech, bản xử lý lại 2020 màu gần mắt thấy), mây vàng kem nhạt, PD. Không dùng bản Ricardo Nunes (bên thứ ba, 480 px) và bản UV xanh. Cắt 1,19:1."
+    },
+    "learn.explore.explore_earth": {
+      "same_as": "surface",
+      "lesson": "be-mat-trai-dat/dat-va-nuoc-tren-trai-dat"
+    },
+    "learn.explore.explore_mars": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Mars_23_aug_2003_hubble.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/58/Mars_23_aug_2003_hubble.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Mars 23 aug 2003 hubble",
+      "author": "NASA, ESA, and The Hubble Heritage Team (STScI/AURA)",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Mars_23_aug_2003_hubble.jpg",
+      "crop": {
+        "left": 0,
+        "top": 0.08,
+        "width": 1,
+        "height": 0.84
+      },
+      "note": "Sao Hoả chụp bằng Hubble ngày 23/8/2003 (NASA, ESA, Hubble Heritage Team; bản phát hành của hubblesite.org, NASA, PD): quả cầu đỏ cam, vùng sẫm, chỏm băng trắng ở cực nam. Thay ảnh ghép Viking (màu vàng be, không ra đỏ cam ở ô nhỏ). Cắt 1,19:1."
+    },
+    "tray.tray_mercury": {
+      "same_as": "learn.explore.explore_mercury"
+    },
+    "tray.tray_moon": {
+      "same_as": "q1_moon",
+      "lesson": "he-mat-troi/trai-dat-quay-quanh-mat-troi-mot-nam"
+    },
+    "tray.tray_venus": {
+      "same_as": "learn.explore.explore_venus"
+    },
+    "tray.tray_jupiter": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Jupiter_by_Cassini-Huygens.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Jupiter_by_Cassini-Huygens.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Jupiter by Cassini-Huygens",
+      "author": "NASA/JPL/University of Arizona",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Jupiter_by_Cassini-Huygens.jpg",
+      "crop": {
+        "left": 0,
+        "top": 0.07,
+        "width": 1,
+        "height": 0.86
+      },
+      "note": "Cassini (NASA/JPL/University of Arizona, PIA02873), màu thật, Vết Đỏ Lớn thấy rõ, PD. Chấm đen nhỏ là bóng mặt trăng Europa, không che quả cầu. Cắt 1,23:1."
+    },
+    "tray.tray_earth": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:The_Earth_seen_from_Apollo_17.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/97/The_Earth_seen_from_Apollo_17.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "The Blue Marble",
+      "author": "NASA/Apollo 17 crew; taken by either Harrison Schmitt or Ron Evans",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:The_Earth_seen_from_Apollo_17.jpg",
+      "crop": {
+        "left": 0,
+        "top": 0.08,
+        "width": 1,
+        "height": 0.84
+      },
+      "note": "Chép mục be-mat-trai-dat/dat-va-nuoc-tren-trai-dat vocab.surface (Blue Marble, Apollo 17, NASA, PD; thấy châu Phi, không thấy Đông Nam Á), thêm crop 1,19:1 như các ảnh hành tinh để vừa thẻ 5:2 và ô kệ. Ô Học explore_earth, câu q3 vẫn dùng bản gốc không cắt."
+    },
+    "tray.tray_stars": {
+      "source": "Openverse/Flickr",
+      "openverse_id": "47ae1265-c8cf-4824-8dba-4c97059aecfe",
+      "source_url": "https://www.flickr.com/photos/12357841@N02/35868666531",
+      "file_url": "https://live.staticflickr.com/4307/35868666531_c5bc336ce5_b.jpg",
+      "title": "The Stars At Night Are Big And Bright",
+      "author": "Me in ME",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "crop": {
+        "left": 0,
+        "top": 0,
+        "width": 1,
+        "height": 0.45
+      },
+      "note": "Chép mục Explorer bau-troi-ngay-va-dem/cac-vi-sao learn.explore.explore_twinkle (same_as không sang nhóm tuổi khác). SK-061 (designer 19/11): nhiều ngôi sao sáng trên nền trời đêm xanh tím, cắt phần trời phía trên, bỏ đường, cỏ và ánh đèn ở chân trời; không chữ, không Ngân Hà rõ (thay ảnh có watermark, tester A1). Bản Flickr qua Openverse."
+    },
+    "tray.tray_mars": {
+      "same_as": "learn.explore.explore_mars"
+    },
+    "q1": {
+      "same_as": "tray_desert",
+      "lesson": "da-va-dat/cac-loai-dat-o-viet-nam"
+    },
+    "q1.q1_mercury": {
+      "same_as": "learn.explore.explore_mercury"
+    },
+    "q1.q1_venus": {
+      "same_as": "learn.explore.explore_venus"
+    },
+    "q1.q1_mars": {
+      "same_as": "learn.explore.explore_mars"
+    },
+    "q2": {
+      "same_as": "learn.explore.explore_mars"
+    },
+    "q2.q2_ice": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ice_cubes_on_water.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Ice_cubes_on_water.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Ice cubes on water",
+      "author": "Cleiton Andrade Andrade from Alfenas, Brasil",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0.42,
+        "top": 0.12,
+        "width": 0.58,
+        "height": 0.85
+      },
+      "note": "Chép mục be-mat-trai-dat/nui-lua q1.q1_ice (CC0), dùng lại crop cũ quanh viên đá lạnh (trước khi bài kia đổi sang 5:2) để vừa thẻ từ 1:1."
+    },
+    "q2.q2_rust": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Some_rusty_nails_in_a_beam_(186566839).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Some_rusty_nails_in_a_beam_%28186566839%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Some rusty nails in a beam",
+      "author": "Ahmed Saad",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "crop": {
+        "left": 0.18,
+        "top": 0.38,
+        "width": 0.6,
+        "height": 0.6
+      },
+      "note": "Mấy cây đinh gỉ đỏ nâu trên xà gỗ, không tay người, không chữ. CC BY 3.0, giữ tên như nguồn."
+    },
+    "q2.q2_salt": {
+      "same_as": "salty",
+      "lesson": "be-mat-trai-dat/cac-chau-luc-va-dai-duong"
+    },
+    "q3": {
+      "same_as": "surface",
+      "lesson": "be-mat-trai-dat/dat-va-nuoc-tren-trai-dat"
+    },
+    "q3.q3_mercury": {
+      "same_as": "learn.explore.explore_mercury"
+    },
+    "q3.q3_jupiter": {
+      "same_as": "tray.tray_jupiter"
+    },
+    "q3.q3_venus": {
+      "same_as": "learn.explore.explore_venus"
+    },
+    "q3.q3_moon": {
+      "same_as": "q1_moon",
+      "lesson": "he-mat-troi/trai-dat-quay-quanh-mat-troi-mot-nam"
+    },
+    "q3.q3_mars": {
+      "same_as": "learn.explore.explore_mars"
+    },
+    "q4": {
+      "same_as": "q1_moon",
+      "lesson": "he-mat-troi/trai-dat-quay-quanh-mat-troi-mot-nam"
+    },
+    "q4.q4_venus": {
+      "same_as": "learn.explore.explore_venus"
+    },
+    "q4.q4_mercury": {
+      "same_as": "learn.explore.explore_mercury"
+    },
+    "q4.q4_earth": {
+      "same_as": "tray.tray_earth"
+    },
+    "q5": {
+      "same_as": "tray_pond",
+      "lesson": "be-mat-trai-dat/dat-va-nuoc-tren-trai-dat"
+    },
+    "q5.q5_mars": {
+      "same_as": "learn.explore.explore_mars"
+    },
+    "q5.q5_earth": {
+      "same_as": "tray.tray_earth"
+    },
+    "q5.q5_venus": {
+      "same_as": "learn.explore.explore_venus"
+    },
+    "q6": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Venus_Over_Dunes_(39916414910).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Venus_Over_Dunes_%2839916414910%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Venus Over Dunes (39916414910)",
+      "author": "Great Sand Dunes National Park and Preserve",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Venus_Over_Dunes_(39916414910).jpg",
+      "crop": {
+        "left": 0.1,
+        "top": 0.3,
+        "width": 0.8,
+        "height": 0.7
+      },
+      "note": "NPS (Great Sand Dunes, ảnh của nhân viên NPS), PD: Sao Kim là chấm sáng nhất trên trời chạng vạng đỏ cam, mép dưới là đồi cát in tối; không người, không đèn. Cắt lại để chấm sáng to hơn trong khung. Lệch brief: ảnh không ghi rõ rạng sáng hay chạng vạng tối (Sao Kim là cả Sao Mai và Sao Hôm)."
+    },
+    "vocab.planet": {
+      "same_as": "explore_system",
+      "lesson": "he-mat-troi/trai-dat-quay-quanh-mat-troi-mot-nam"
+    },
+    "vocab.rocky": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Gusev_Spirit_01.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Gusev_Spirit_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Gusev Spirit 01",
+      "author": "NASA/JPL/Cornell",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Gusev_Spirit_01.jpg",
+      "note": "Mặt đất miệng núi lửa Gusev trên Sao Hoả do xe tự hành Spirit chụp (NASA/JPL/Cornell, PD): đất đỏ cam nhiều đá to nhỏ, chân trời xa, trời cam nhạt; không thấy bánh xe, cần máy, bóng xe, không chữ."
+    },
+    "vocab.rust": {
+      "same_as": "q2.q2_rust"
+    },
+    "vocab.mercury": {
+      "same_as": "learn.explore.explore_mercury"
+    },
+    "vocab.venus": {
+      "same_as": "learn.explore.explore_venus"
+    },
+    "vocab.mars": {
+      "same_as": "learn.explore.explore_mars"
+    },
+    "reward.mars_card": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Olympus_Mons_alt.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/00/Olympus_Mons_alt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Olympus Mons alt",
+      "author": "Image by NASA , modifications by Seddon",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Olympus_Mons_alt.jpg",
+      "note": "Olympus Mons, ảnh ghép tàu quỹ đạo Viking (NASA), bản chỉnh sáng của người dùng Commons Seddon, vẫn PD; không chữ, không thang đo."
+    }
+  }
+}

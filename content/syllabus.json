@@ -1416,7 +1416,7 @@
             "vi": "Hệ Mặt Trời"
           },
           "strand": "earth_sky",
-          "level": 3,
+          "level": 4,
           "source": {
             "kind": "new"
           },
@@ -1428,7 +1428,8 @@
                 "vi": "Trái Đất tự quay: ngày và đêm"
               },
               "oak_lessons": [],
-              "statutory": false
+              "statutory": false,
+              "lesson_id": "b6bc7d0c-2f32-4b8b-b817-2edc06d9f60d"
             },
             {
               "number": 2,
@@ -1437,7 +1438,8 @@
                 "vi": "Trái Đất quay quanh Mặt Trời: một năm"
               },
               "oak_lessons": [],
-              "statutory": false
+              "statutory": false,
+              "lesson_id": "4185216d-9992-4c80-bdde-8ffb9cda5671"
             },
             {
               "number": 3,
@@ -1446,7 +1448,8 @@
                 "vi": "Mặt Trời là ngôi sao gần ta nhất"
               },
               "oak_lessons": [],
-              "statutory": false
+              "statutory": false,
+              "lesson_id": "a9b9be2b-275d-4274-a01f-0d520252d839"
             },
             {
               "number": 4,
@@ -1455,7 +1458,8 @@
                 "vi": "Mặt Trăng: trăng tròn, trăng khuyết"
               },
               "oak_lessons": [],
-              "statutory": false
+              "statutory": false,
+              "lesson_id": "fe1d8bbd-c06d-440d-ba7b-af465d1a44ed"
             },
             {
               "number": 5,
@@ -1464,7 +1468,8 @@
                 "vi": "Các hành tinh đá"
               },
               "oak_lessons": [],
-              "statutory": false
+              "statutory": false,
+              "lesson_id": "8c8ed2c8-aba3-4cae-9dd0-27270f1183d3"
             },
             {
               "number": 6,
@@ -1473,16 +1478,18 @@
                 "vi": "Các hành tinh khổng lồ"
               },
               "oak_lessons": [],
-              "statutory": false
+              "statutory": false,
+              "lesson_id": "81526b40-5806-4844-9aad-2116996ea810"
             },
             {
               "number": 7,
               "title": {
-                "en": "Comets, meteors and shooting stars",
+                "en": "Comets, meteorites and shooting stars",
                 "vi": "Sao chổi, thiên thạch và sao băng"
               },
               "oak_lessons": [],
-              "statutory": false
+              "statutory": false,
+              "lesson_id": "235f2500-b0f9-4b72-99f7-ca0b0783229f"
             },
             {
               "number": 8,
@@ -1491,9 +1498,11 @@
                 "vi": "Nhật thực và nguyệt thực"
               },
               "oak_lessons": [],
-              "statutory": false
+              "statutory": false,
+              "lesson_id": "b4b00574-cb24-4fbe-b09f-cb4a04e3a4db"
             }
-          ]
+          ],
+          "topic_id": "6fb68f11-315e-4426-b9cf-036e813d3ae3"
         },
         {
           "key": "new-oceans",

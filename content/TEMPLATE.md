@@ -55,15 +55,18 @@ Khung chuẩn cho mỗi bài `content/<age_group>/<topic_slug>/<nn>-<lesson_slug
 
 **Hình (SK-033)** *(nháp AI)*
 
-Duy chốt 9/11: trẻ học chủ yếu bằng hình. Hình là ảnh chụp thật hoặc hình vẽ gần thực tế, từ nguồn miễn phí cho phép dùng thương mại. Không lấy hình AI từ nguồn ngoài; không dùng hình hoạt hình cho hình nội dung; không dùng giấy cắt cho hình nội dung, trừ chỗ Duy cho phép theo chủ đề (đoạn ngay dưới). Nguồn và giấy phép được nhận: SK-033 mục "Giấy phép". Biên tập viết `brief` và `alt`; người chọn ảnh tìm ảnh và kiểm giấy phép.
+Duy chốt 9/11: trẻ học chủ yếu bằng hình. Hình là ảnh chụp thật, hoặc hình vẽ khi không có ảnh hợp lệ, từ nguồn miễn phí cho phép dùng thương mại. Không lấy hình AI từ nguồn ngoài; không dùng hình hoạt hình cho hình nội dung. Hình vẽ mới từ Discoverer #7 trở đi là giấy cắt style E; trước #7, giấy cắt chỉ dùng ở chỗ đã ghi theo chủ đề (đoạn ngay dưới; SK-065 Quyết định 1). Nguồn và giấy phép được nhận: SK-033 mục "Giấy phép". Biên tập viết `brief` và `alt`; người chọn ảnh tìm ảnh và kiểm giấy phép.
 
-**Hình vẽ giấy cắt style E cho hình nội dung** (Duy 19/11 ở SK-058, Duy 20/11 ở SK-063; đề xuất SK-058 mục "Đề xuất cho vùng khác") *(nháp AI, 22/11)*:
-- Hình nội dung mặc định là ảnh chụp (hoặc hình vẽ gần thực tế theo đoạn `[hình vẽ]` dưới đây). Hình vẽ giấy cắt style E chỉ được dùng **khi Duy cho phép theo chủ đề**, và phải ghi trong ticket cùng mục Quy ước hình của `_topic.md`, từng hình một. Đã cho phép: Explorer *Núi, sông và biển* bài 1 (toàn cảnh đất liền và biển, SK-058, Duy 19/11); Discoverer *Đá và đất* bài 12 tới 14 (các lớp Trái Đất, chỉ khi không có ảnh thật hợp lệ, SK-063, Duy 20/11). Chỗ khác muốn dùng thì hỏi PM trước.
-- Brief mở đầu bằng nhãn `[hình vẽ]`, rồi ghi rõ "giấy cắt style E" và chỗ cho phép (ticket).
+**Hình vẽ giấy cắt style E cho hình nội dung** (Duy 19/11 ở SK-058, Duy 20/11 ở SK-063; SK-065 Quyết định 1–3, PM chốt 23/11 theo chế độ auto Duy giao) *(nháp AI, 23/11)*:
+- Ảnh chụp thật luôn đứng trước. Hình vẽ chỉ dùng khi không có ảnh hợp lệ, hoặc khi hình là sơ đồ mô hình mà ảnh không chụp được (ví dụ vị trí Mặt Trời, Trái Đất, Mặt Trăng; quỹ đạo; vì sao trăng đổi hình).
+- **Từ Discoverer #7 *Hệ Mặt Trời* trở đi** (cả #8 tới #14, trừ khi ticket của chủ đề ghi khác), mọi hình vẽ mới là **giấy cắt style E**: lớp giấy chồng, không nét viền, không gradient, màu từ design tokens, bóng giấy nướng sẵn. Không dùng hình vẽ nét cũ (gần thực tế, màu chuyển nhẹ, bóng mềm) trong các chủ đề này. Hình vẽ cũ của Discoverer #1 tới #6 giữ nguyên nét, không vẽ lại.
+- Chỗ đã dùng giấy cắt trước #7, ghi trong ticket và mục Quy ước hình của `_topic.md`, từng hình một: Explorer *Núi, sông và biển* bài 1 (toàn cảnh đất liền và biển, SK-058, Duy 19/11); Explorer *Bầu trời ngày và đêm* (SK-061); Discoverer *Thời tiết và thiên tai* bài 2, 3, 5 (SK-063); Discoverer *Đá và đất* bài 12 tới 14 (các lớp Trái Đất, chỉ khi không có ảnh thật hợp lệ, SK-063, Duy 20/11). Đã cho phép cả chủ đề: Discoverer #7 *Hệ Mặt Trời* (SK-065). Chỗ khác của Explorer và của Discoverer #1 tới #6 muốn dùng thì hỏi PM trước.
+- Brief mở đầu bằng nhãn `[hình vẽ]`, rồi ghi rõ "giấy cắt style E" và ticket, ví dụ "giấy cắt style E (SK-065)". Từ #7, mục Quy ước hình của `_topic.md` liệt kê từng hình giấy cắt.
 - Luật đi kèm:
   - trong một câu quiz và trên một kệ Chơi chỉ dùng một kiểu hình (cùng là giấy cắt, hoặc cùng là ảnh chụp);
   - đáp án đúng không được là hình vẽ duy nhất giữa các ảnh chụp, và ngược lại;
-  - không vẽ hình Trái Đất từ vũ trụ, bản đồ, bờ biển Việt Nam; hình cắt lớp Trái Đất không vẽ châu lục, bản đồ, bờ biển.
+  - **không mũi tên**, không chữ, không số trong hình giấy cắt (SK-065 Quyết định 2). Chuyển động thể hiện bằng dải quỹ đạo (dải giấy mảnh khép kín), nhiều vị trí trên một hình (bản trước mờ hơn), chuỗi khung (hai tới bốn khung cùng cảnh), dấu "chỗ em đứng". Ô nào designer thấy không đọc được nếu thiếu mũi tên thì ghi lệch vào ticket kèm ảnh, PM quyết; không tự thêm mũi tên;
+  - không vẽ hình Trái Đất từ vũ trụ, bản đồ, bờ biển Việt Nam; hình cắt lớp Trái Đất không vẽ châu lục, bản đồ, bờ biển. **Ngoại lệ cho sơ đồ của Discoverer #7** (SK-065 Quyết định 3): được vẽ Trái Đất là quả cầu biển xanh, vài mảng đất xanh lá tròn méo không giống châu lục thật nào, vài dải mây trắng; vẫn không châu lục thật, không bản đồ, không bờ biển.
 
 Duy chốt 10/11: đồ vật, cảnh không có ảnh miễn phí hợp lệ thì designer vẽ minh hoạ gần thực tế (hình tự vẽ, credit "Science Kids", `changes: ["drawn"]`); cảnh khó thì designer ghép từ ảnh đã có (hình ghép). Hình không có chữ ở mọi nhóm tuổi, kể cả nhãn chữ song ngữ ở phần Học: tên gọi nằm ở câu, món ví dụ và từ vựng.
 - **Chỗ phải có `image`** (mọi nhóm tuổi):
@@ -73,7 +76,7 @@ Duy chốt 10/11: đồ vật, cảnh không có ảnh miễn phí hợp lệ th
   - Máy: `validate` cảnh báo chỗ thiếu; Duy duyệt xong bài thử thì thành lỗi.
 - **`brief`**: một dòng tiếng Việt tả ảnh cần tìm, đủ để người chọn ảnh loại ứng viên sai.
   - Mở đầu bằng loại hình trong ngoặc vuông: `[ảnh]` (ảnh chụp thật), `[tranh]` (hình vẽ gần thực tế lấy từ nguồn ngoài), `[ảnh hoặc tranh]`, `[bản đồ]`, `[hình vẽ]`, `[sơ đồ ghép ảnh]` (hai nhãn sau xem ngay dưới). Chủ đề được thêm loại riêng, ví dụ Khủng long: `[ảnh mô hình]`, `[tranh phục dựng]`.
-  - **`[hình vẽ]`: hình tự vẽ** (Duy 10/11). Chỉ dùng khi không có ảnh miễn phí hợp lệ (đã tìm mà không có, hoặc ảnh có thì lộ mặt trẻ, có logo, sai giấy phép); không dùng để khỏi phải tìm ảnh. Designer vẽ minh hoạ gần thực tế, xuất JPEG; file chọn ảnh ghi mục `own` (`method: "drawn"`).
+  - **`[hình vẽ]`: hình tự vẽ** (Duy 10/11). Chỉ dùng khi không có ảnh miễn phí hợp lệ (đã tìm mà không có, hoặc ảnh có thì lộ mặt trẻ, có logo, sai giấy phép), hoặc khi là sơ đồ mô hình không chụp được; không dùng để khỏi phải tìm ảnh. Designer vẽ minh hoạ gần thực tế (từ Discoverer #7: giấy cắt style E, đoạn ngay trên), xuất JPEG; file chọn ảnh ghi mục `own` (`method: "drawn"`).
     - Nhãn phải đứng đầu brief, đúng chữ `[hình vẽ]` (máy cũng nhận `[hình tự vẽ]`, `[tự vẽ]`): `images search` dựa vào nhãn này để không tìm ảnh mà đề xuất mục `own`; `validate` không đòi dòng từ khoá.
     - Brief tả cần vẽ gì: vật, góc nhìn, nền, điều không được có. Ví dụ: "nền trơn, không có chữ, nhìn nghiêng". Không cần `Từ khoá tìm ảnh (EN)`; ô đã từng tìm ảnh thì giữ dòng từ khoá cũng được.
     - Ví dụ: `image.brief: [hình vẽ] Một cốc nước thuỷ tinh trên bàn gỗ, mặt nước gợn vòng tròn, hai bên cốc có vài nét rung nhỏ; vẽ gần ngang mặt bàn, nền trơn; không có người, không có nhãn hiệu, không có chữ.`

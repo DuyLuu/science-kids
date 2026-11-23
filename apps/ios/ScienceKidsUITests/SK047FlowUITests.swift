@@ -235,9 +235,9 @@ final class SK047FlowUITests: XCTestCase {
     // MARK: - SK-062 / SK-064 run-through (ios-dev 22/11)
 
     /// SK-062 and SK-064 (ios-dev 22/11): the run-through on the built pack, with screenshots. Home
-    /// Discoverer: 14 topics in 3 stages (5 · 5 · 4), #1–#6 every lesson playable (37), #7–#14
-    /// "Sắp có", no *Ăn uống lành mạnh*; the new lessons of #3, #4, #5 open on their pictures;
-    /// #6 lesson 14 played to Thưởng; the Explorer map in 2 stages. Vietnamese interface, Song ngữ.
+    /// Discoverer: 14 topics in 3 stages (5 · 5 · 4), #1–#7 every lesson playable (45; #7 *Hệ Mặt
+    /// Trời* from SK-065, 23/11; was #1–#6, 37), #8–#14 "Sắp có", no *Ăn uống lành mạnh*; the new
+    /// lessons of #3, #4, #5 open on their pictures; #6 lesson 14 played to Thưởng; the Explorer map in 2 stages. Vietnamese interface, Song ngữ.
     ///
     /// Skipped unless `SK_SHOT_DIR` is set, like `SK061SkyRunUITests`
     /// (`TEST_RUNNER_SK_SHOT_DIR=<dir> xcodebuild test … -only-testing:ScienceKidsUITests/SK047FlowUITests/testSK062RunThrough`).
@@ -280,14 +280,14 @@ final class SK047FlowUITests: XCTestCase {
             let label = labels[topic.key] ?? "<not on the map>"
             print("SK-062 run-through stop \(index + 1) \(topic.key): \(label)")
             XCTAssertNotEqual(label, "<not on the map>", topic.key)
-            XCTAssertEqual(label.contains("Sắp có"), index >= 6, "\(topic.key): '\(label)'")
+            XCTAssertEqual(label.contains("Sắp có"), index >= 7, "\(topic.key): '\(label)'")
             XCTAssertFalse(label.contains("?."), "\(topic.key): '\(label)'")
         }
         XCTAssertFalse(app.buttons["home.topic.healthy-eating"].exists || app.buttons["home.topic.an-uong-lanh-manh"].exists, "Ăn uống lành mạnh on the map")
 
-        // #1–#6: every lesson of the syllabus is a playable row, none "Sắp có".
+        // #1–#7: every lesson of the syllabus is a playable row, none "Sắp có".
         var playable = 0
-        for topic in discoverer.prefix(6) {
+        for topic in discoverer.prefix(7) {
             openTopicOnMap(topic.key, in: app)
             for number in 1...topic.lessons {
                 let row = app.buttons["topic.lesson.\(number)"].firstMatch
@@ -300,7 +300,7 @@ final class SK047FlowUITests: XCTestCase {
             app.buttons["header.back"].firstMatch.tap()
             XCTAssertTrue(app.staticTexts["home.greeting"].waitForExistence(timeout: 5))
         }
-        XCTAssertEqual(playable, 37, "#1–#6 playable lessons")
+        XCTAssertEqual(playable, 45, "#1–#7 playable lessons (SK-065)")
 
         // Explorer: two stages of five (SK-064).
         app.buttons["home.group.explorer"].firstMatch.tap()

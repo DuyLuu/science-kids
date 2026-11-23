@@ -1411,6 +1411,24 @@
         }
       }
     },
+    "collectible.set.solar_system" : {
+      "comment" : "Name of the collectible set solar_system (Discoverer #7 Hệ Mặt Trời, SK-065).",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Solar System cards"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Thẻ hệ Mặt Trời"
+          }
+        }
+      }
+    },
     "collectible.set.weather" : {
       "comment" : "Name of the collectible set weather.",
       "extractionState" : "manual",

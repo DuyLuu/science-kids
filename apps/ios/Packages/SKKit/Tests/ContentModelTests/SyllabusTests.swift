@@ -74,7 +74,8 @@ import Testing
     /// SK-062: Đá và đất is Discoverer #6 with its topic id, 14 lessons in the new order; the ten
     /// lessons written before keep their ids in their new slots (7 is the merged fossil lesson, the
     /// old 8). SK-063 (22/11) wrote 4 and 12–14: every lesson of Discoverer #1–#6 has its id now
-    /// (37 lessons). Ăn uống lành mạnh left the syllabus: no slot points at its ids.
+    /// (37 lessons). SK-065 (23/11) wrote #7 *Hệ Mặt Trời*: 8 lessons, all with ids (45 for #1–#7).
+    /// Ăn uống lành mạnh left the syllabus: no slot points at its ids.
     @Test func rocksAndSoilsCarriesTheWrittenLessons() throws {
         let topics = try Self.syllabus().topics(for: .discoverer)
         let topic = try #require(topics.first { $0.key == "rocks-and-soils" })
@@ -100,6 +101,15 @@ import Testing
         let firstSix = topics.prefix(6)
         #expect(firstSix.map(\.lessons.count) == [5, 5, 4, 4, 5, 14])
         #expect(firstSix.allSatisfy { $0.topicId != nil && $0.lessons.allSatisfy { $0.lessonId != nil } }, "every lesson of #1–#6 has its id")
+        // SK-065: #7 Hệ Mặt Trời, its topic id and its 8 lesson ids.
+        let solar = try #require(topics.first { $0.number == 7 })
+        #expect(solar.key == "new-solar-system")
+        #expect(solar.topicId == UUID(uuidString: "6fb68f11-315e-4426-b9cf-036e813d3ae3"))
+        #expect(solar.title.vi == "Hệ Mặt Trời")
+        #expect(solar.lessons.count == 8)
+        #expect(solar.lessons.allSatisfy { $0.lessonId != nil }, "every lesson of #7 has its id")
+        #expect(solar.lessons.first { $0.number == 7 }?.title.en == "Comets, meteorites and shooting stars")
+        #expect(topics.prefix(7).flatMap(\.lessons).compactMap(\.lessonId).count == 45)
         // Ăn uống lành mạnh (topic d3a514ef…, lessons 4b11eb40…, 23603940…) is archived (SK-062).
         let gone = ["d3a514ef-02cd-4386-a358-f01e425a10f8", "4b11eb40-9a47-4e5e-b4b5-bea60264ded3", "23603940-87a2-435b-bf7d-c6c18f79e349"]
             .compactMap { UUID(uuidString: $0) }

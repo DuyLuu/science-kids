@@ -1,0 +1,379 @@
+{
+  "note": "SK-065 đợt 2 (designer 23/11). Discoverer #7 Hệ Mặt Trời. Ảnh chỉ CC0, Public domain, PDM, CC BY (ghi công), đã mở trang gốc (Commons extmetadata); hình giấy cắt style E ở content/images/own/he-mat-troi/ (script design/illustrations/he-mat-troi/render.mjs).",
+  "images": {
+    "w1": {
+      "same_as": "explore_two_parts",
+      "lesson": "da-va-dat/xuong-toi-loi-trai-dat"
+    },
+    "w2": {
+      "same_as": "surface",
+      "lesson": "be-mat-trai-dat/dat-va-nuoc-tren-trai-dat"
+    },
+    "w2.w2_globe": {
+      "composed": {
+        "file": "content/images/composed/he-mat-troi/trai-dat-tu-quay-ngay-va-dem.w2.w2_globe.jpg",
+        "parts": [
+          {
+            "source": "Wikimedia Commons",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Globe_terrestre_en_relief_pour_aveugles_-_btv1b55008735k.jpg",
+            "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Globe_terrestre_en_relief_pour_aveugles_-_btv1b55008735k.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "title": "A raised-relief globe",
+            "author": "Levitte, Joseph (18..-18..?). Commanditaire du contenu",
+            "license": "Public domain",
+            "license_url": "https://commons.wikimedia.org/wiki/File:Globe_terrestre_en_relief_pour_aveugles_-_btv1b55008735k.jpg"
+          }
+        ]
+      },
+      "title": "A globe on a stand",
+      "note": "SK-065 sau tester lượt 1 (designer 23/11): thay quả địa cầu in tên nước bằng quả địa cầu nổi bằng kim loại trên chân đế (Commons, public domain), lục địa nổi, không chữ; đặt giữa khung 5:2 trên nền là chính ảnh đó làm nhoè (compose.mjs, padWide)."
+    },
+    "w2.w2_plane": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hand_with_small_airplane_model_against_blue_sky_(52136482825).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Hand_with_small_airplane_model_against_blue_sky_%2852136482825%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Hand with small airplane model against blue sky (52136482825)",
+      "author": "Jernej Furman from Slovenia",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.0,
+        "top": 0.12,
+        "width": 1.0,
+        "height": 0.4
+      },
+      "note": "SK-065 (designer 23/11): cùng ảnh vocab.model của be-mat-trai-dat/dat-va-nuoc-tren-trai-dat (máy bay mô hình trong tay, trời xanh), mục cắt ngang 5:2 riêng cho thẻ ba lựa chọn."
+    },
+    "w2.w2_box": {
+      "same_as": "w1_box",
+      "lesson": "be-mat-trai-dat/dat-va-nuoc-tren-trai-dat"
+    },
+    "w3": {
+      "same_as": "learn.explore.explore_rise"
+    },
+    "learn.explore.explore_rise": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Baltic_Sea_sunrise_-_16667379220.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/db/Baltic_Sea_sunrise_-_16667379220.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Baltic Sea sunrise - 16667379220",
+      "author": "J. Triepke",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "note": "SK-065 (designer 23/11): Mặt Trời vừa lên khỏi chân trời trên biển Ban-tích, trời cam, vệt nắng trên mặt nước; bờ cát có vài con chim nhỏ, không người, không thuyền."
+    },
+    "learn.explore.explore_ball": {
+      "same_as": "surface",
+      "lesson": "be-mat-trai-dat/dat-va-nuoc-tren-trai-dat"
+    },
+    "learn.explore.explore_spin": {
+      "own": {
+        "file": "content/images/own/he-mat-troi/trai-dat-tu-quay-ngay-va-dem.learn.explore.explore_spin.jpg",
+        "method": "drawn"
+      },
+      "title": "Earth turning in four steps, with a tiny house",
+      "note": "SK-065 (designer 23/11): giấy cắt style E dựng từ bộ mảnh design/illustrations/he-mat-troi (render.mjs), bóng giấy nướng sẵn; không mũi tên, không chữ, không số."
+    },
+    "learn.explore.explore_halves": {
+      "own": {
+        "file": "content/images/own/he-mat-troi/trai-dat-tu-quay-ngay-va-dem.learn.explore.explore_halves.jpg",
+        "method": "drawn"
+      },
+      "title": "Earth half lit by the Sun, half dark",
+      "note": "SK-065 (designer 23/11): giấy cắt style E dựng từ bộ mảnh design/illustrations/he-mat-troi (render.mjs), bóng giấy nướng sẵn; không mũi tên, không chữ, không số."
+    },
+    "learn.explore.explore_seems": {
+      "source": "Openverse/Flickr",
+      "openverse_id": "a3ba4bff-f85f-4c7a-b131-9a2e1343045b",
+      "source_url": "https://www.flickr.com/photos/194545230@N04/51988184629",
+      "file_url": "https://live.staticflickr.com/65535/51988184629_84d2b543d5_b.jpg",
+      "title": "From the train window",
+      "author": "lumiegor",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "note": "SK-065 sau tester lượt 1 (designer 23/11): nhìn qua cửa kính tàu (thấy vệt phản chiếu của kính) ra rừng thông và hồ tuyết (Flickr, CC BY 2.0, trang gốc đã đọc). Hợp alt hơn ảnh vệt màu cũ; ảnh tĩnh, không thấy cây nhoè vì chuyển động (không có ảnh hợp lệ nhoè thấy cả cửa sổ)."
+    },
+    "tray.tray_lamp": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Retro_desk_lamp.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Retro_desk_lamp.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Retro desk lamp",
+      "author": "WANGYIFAN2024",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0.56,
+        "top": 0.12,
+        "width": 0.44,
+        "height": 0.88
+      },
+      "note": "SK-065 (designer 23/11): chép mục tray.tray_lamp của Explorer bau-troi-ngay-va-dem/mat-troi-cho-anh-sang-va-hoi-am (same_as không sang nhóm tuổi khác): đèn bàn chao vàng đang bật, phòng tối."
+    },
+    "tray.tray_disc": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Empty_table_setting_plate_fork_knife_(42585288225).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Empty_table_setting_plate_fork_knife_%2842585288225%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Empty table setting plate fork knife (42585288225)",
+      "author": "Stock Catalog",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.27,
+        "top": 0.02,
+        "width": 0.46,
+        "height": 0.96
+      },
+      "note": "SK-065 sau tester lượt 1 (designer 23/11), KHÁC NHÃN, cần content-editor đổi: không tìm được ảnh đĩa bay đồ chơi trơn không chữ (ảnh hợp lệ đều in chữ thương hiệu). Dùng ảnh một cái đĩa sứ trắng trơn trên nền hồng (Commons, CC BY 2.0), cắt bỏ dao dĩa: vẫn là món bẫy tròn nhưng dẹt. Đề xuất nhãn \"Plate\" · \"Cái đĩa\"."
+    },
+    "tray.tray_ball": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Slam_ball_with_black_rubber_exterior.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Slam_ball_with_black_rubber_exterior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "A black rubber ball on grass",
+      "author": "JaredMcKenzie",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0.12,
+        "top": 0.0,
+        "width": 0.76,
+        "height": 1.0
+      },
+      "note": "SK-065 sau tester lượt 1 (designer 23/11): thay quả bóng đỏ có logo, chữ in: một quả bóng cao su đen trơn có gân nổi, nằm trên cỏ (Commons, CC0); không chữ, không logo. q2_sphere, vocab.sphere dùng lại."
+    },
+    "tray.tray_toy_house": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Magda_Mautner_von_Markhof,_Puppenhaus2.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Magda_Mautner_von_Markhof%2C_Puppenhaus2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Magda Mautner von Markhof, Puppenhaus2",
+      "author": "Schiplagerheide",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "note": "SK-065 (designer 23/11, thay ảnh rawpixel): ngôi nhà đồ chơi (mô hình nhà búp bê) có mái, cửa sổ, hàng cây đồ chơi phía trước (Commons, CC BY 4.0). Khác brief: không phải nhà gỗ cỡ đầu ngón tay; không người, không chữ."
+    },
+    "tray.tray_fan": {
+      "same_as": "q3.q3_fan",
+      "lesson": "ho-hap/vi-sao-ta-phai-tho"
+    },
+    "tray.tray_pomelo": {
+      "source": "Openverse/Flickr",
+      "openverse_id": "5b564e98-7c6e-4ae9-8b4d-2c07d04f1cbc",
+      "source_url": "https://www.flickr.com/photos/57873306@N00/54243520072",
+      "file_url": "https://live.staticflickr.com/65535/54243520072_17f9758737_b.jpg",
+      "title": "A whole pomelo on a plate",
+      "author": "Kim Siever",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0.18,
+        "top": 0.0,
+        "width": 0.6,
+        "height": 1.0
+      },
+      "note": "SK-065 (designer 23/11): một quả bưởi tròn nguyên quả đặt trên đĩa giấy trên bàn gỗ; không nhãn, không tay người."
+    },
+    "tray.tray_torch": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Leuchtende_Taschenlampe.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/40/Leuchtende_Taschenlampe.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "A flashlight switched on",
+      "author": "kaʁstn Disk / Cat",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Leuchtende_Taschenlampe.jpg",
+      "note": "SK-065 (designer 23/11): đèn pin kim loại đang bật, chùm sáng vàng hắt lên mặt phẳng, nền xám tối; không chữ, không tay người."
+    },
+    "tray.tray_box": {
+      "same_as": "w1_box",
+      "lesson": "be-mat-trai-dat/dat-va-nuoc-tren-trai-dat"
+    },
+    "tray.tray_sticker": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Red_pushpin_on_stack_of_dimensional_cards.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Red_pushpin_on_stack_of_dimensional_cards.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "A red push pin",
+      "author": "Slashme",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0.31,
+        "top": 0.2,
+        "width": 0.3,
+        "height": 0.3
+      },
+      "note": "SK-065 (designer 23/11), KHÁC BRIEF, cần content-editor đổi nhãn: không tìm được ảnh hợp lệ miếng dán tròn trơn (ảnh có được đều có chữ, logo hoặc tay người), nên dùng ảnh một chiếc đinh ghim đầu tròn màu đỏ cắm trên xấp thẻ giấy (CC0): vẫn là vật nhỏ dùng để đánh dấu một chỗ. Đề xuất nhãn \"Push pin\" · \"Đinh ghim\". Sau tester lượt 1: cắt sát quanh đinh ghim, bỏ các vạch đen in trên thẻ (không tìm được ảnh đinh ghim hợp lệ trên nền trơn)."
+    },
+    "q1": {
+      "own": {
+        "file": "content/images/own/he-mat-troi/trai-dat-tu-quay-ngay-va-dem.q1.jpg",
+        "method": "drawn"
+      },
+      "title": "The Sun at the edge of dark space",
+      "note": "SK-065 (designer 23/11): giấy cắt style E dựng từ bộ mảnh design/illustrations/he-mat-troi (render.mjs), bóng giấy nướng sẵn; không mũi tên, không chữ, không số."
+    },
+    "q1.q1_far": {
+      "own": {
+        "file": "content/images/own/he-mat-troi/trai-dat-tu-quay-ngay-va-dem.q1.q1_far.jpg",
+        "method": "drawn"
+      },
+      "title": "Earth lit on the side away from the Sun",
+      "note": "SK-065 (designer 23/11): giấy cắt style E dựng từ bộ mảnh design/illustrations/he-mat-troi (render.mjs), bóng giấy nướng sẵn; không mũi tên, không chữ, không số."
+    },
+    "q1.q1_right": {
+      "own": {
+        "file": "content/images/own/he-mat-troi/trai-dat-tu-quay-ngay-va-dem.q1.q1_right.jpg",
+        "method": "drawn"
+      },
+      "title": "Earth lit on the side facing the Sun",
+      "note": "SK-065 (designer 23/11): giấy cắt style E dựng từ bộ mảnh design/illustrations/he-mat-troi (render.mjs), bóng giấy nướng sẵn; không mũi tên, không chữ, không số."
+    },
+    "q1.q1_all": {
+      "own": {
+        "file": "content/images/own/he-mat-troi/trai-dat-tu-quay-ngay-va-dem.q1.q1_all.jpg",
+        "method": "drawn"
+      },
+      "title": "Earth lit all over",
+      "note": "SK-065 (designer 23/11): giấy cắt style E dựng từ bộ mảnh design/illustrations/he-mat-troi (render.mjs), bóng giấy nướng sẵn; không mũi tên, không chữ, không số."
+    },
+    "q2": {
+      "same_as": "surface",
+      "lesson": "be-mat-trai-dat/dat-va-nuoc-tren-trai-dat"
+    },
+    "q2.q2_box": {
+      "same_as": "w1_box",
+      "lesson": "be-mat-trai-dat/dat-va-nuoc-tren-trai-dat"
+    },
+    "q2.q2_sphere": {
+      "same_as": "tray.tray_ball"
+    },
+    "q2.q2_button": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Wooden_Button.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/00/Wooden_Button.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "A flat wooden button",
+      "author": "Northern-Virginia-Photographer",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0.25,
+        "top": 0.15,
+        "width": 0.5,
+        "height": 0.65
+      },
+      "note": "SK-065 (designer 23/11): một chiếc cúc gỗ tròn, dẹt trên nền vải kem; cắt bỏ dòng ngày tháng in ở góc phải dưới."
+    },
+    "q3": {
+      "same_as": "surface",
+      "lesson": "be-mat-trai-dat/dat-va-nuoc-tren-trai-dat"
+    },
+    "q3.q3_sunrise": {
+      "same_as": "learn.explore.explore_rise"
+    },
+    "q3.q3_rain": {
+      "same_as": "q1_rain",
+      "lesson": "be-mat-trai-dat/nui-lua"
+    },
+    "q3.q3_night": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:The_starry_night_sky_casts_celestial_light_onto_a_meadow_framed_by_conifer_trees_at_Cedar_Breaks_National_Monument,_Utah._(6bd9a8c7-155d-451f-6704-cdbe39baad12).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/The_starry_night_sky_casts_celestial_light_onto_a_meadow_framed_by_conifer_trees_at_Cedar_Breaks_National_Monument%2C_Utah._%286bd9a8c7-155d-451f-6704-cdbe39baad12%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "The starry night sky casts celestial light onto a meadow framed by conifer trees at Cedar Breaks National Monument, Utah. (6bd9a8c7-155d-451f-6704-cdbe39baad12)",
+      "author": "NPS",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:The_starry_night_sky_casts_celestial_light_onto_a_meadow_framed_by_conifer_trees_at_Cedar_Breaks_National_Monument,_Utah._(6bd9a8c7-155d-451f-6704-cdbe39baad12).jpg",
+      "note": "SK-065 (designer 23/11, thay ảnh rawpixel): chép ảnh NPS (public domain, Commons) của Explorer bau-troi-ngay-va-dem/cac-vi-sao learn.explore.explore_starry: bầu trời đầy sao trên đồng cỏ, rặng thông in đen; không trăng, không người, không đèn."
+    },
+    "q3.q3_autumn": {
+      "source": "Openverse/Flickr",
+      "openverse_id": "8c49dca1-6033-41d7-ace6-7ede6acbb3bb",
+      "source_url": "https://www.flickr.com/photos/10485077@N06/52508362933",
+      "file_url": "https://live.staticflickr.com/65535/52508362933_6c803c9645_b.jpg",
+      "title": "Green & Red",
+      "author": "edenpictures",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "note": "SK-065 (designer 23/11): hàng cây lá đỏ, vàng mùa thu dưới trời xanh, hàng rào thấp ở chân ảnh; không người, không xe, không chữ."
+    },
+    "q4": {
+      "same_as": "q1"
+    },
+    "q4.q4_away": {
+      "own": {
+        "file": "content/images/own/he-mat-troi/trai-dat-tu-quay-ngay-va-dem.q4.q4_away.jpg",
+        "method": "drawn"
+      },
+      "title": "The house in the middle of the dark",
+      "note": "SK-065 (designer 23/11): giấy cắt style E dựng từ bộ mảnh design/illustrations/he-mat-troi (render.mjs), bóng giấy nướng sẵn; không mũi tên, không chữ, không số."
+    },
+    "q4.q4_facing": {
+      "same_as": "learn.explore.explore_halves"
+    },
+    "q4.q4_into_light": {
+      "own": {
+        "file": "content/images/own/he-mat-troi/trai-dat-tu-quay-ngay-va-dem.q4.q4_into_light.jpg",
+        "method": "drawn"
+      },
+      "title": "The house at the top edge of the light",
+      "note": "SK-065 (designer 23/11): giấy cắt style E dựng từ bộ mảnh design/illustrations/he-mat-troi (render.mjs), bóng giấy nướng sẵn; không mũi tên, không chữ, không số."
+    },
+    "q4.q4_into_dark": {
+      "own": {
+        "file": "content/images/own/he-mat-troi/trai-dat-tu-quay-ngay-va-dem.q4.q4_into_dark.jpg",
+        "method": "drawn"
+      },
+      "title": "The house at the bottom edge of the light",
+      "note": "SK-065 (designer 23/11): giấy cắt style E dựng từ bộ mảnh design/illustrations/he-mat-troi (render.mjs), bóng giấy nướng sẵn; không mũi tên, không chữ, không số."
+    },
+    "q5": {
+      "same_as": "q2.q2_rice",
+      "lesson": "khung-long/trai-dat-rat-lau-ve-truoc"
+    },
+    "q6": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sunset-over-the-wheat-field-featured.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/04/Sunset-over-the-wheat-field-featured.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Sunset-over-the-wheat-field-featured",
+      "author": "Dreamy Pixel",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "note": "SK-065 (designer 23/11): Mặt Trời lặn, đĩa cam sát dải đồi xa, ruộng lúa mì vàng phía trước (đồng bằng; ô explore_rise là biển); không người."
+    },
+    "vocab.sphere": {
+      "same_as": "tray.tray_ball"
+    },
+    "vocab.space": {
+      "same_as": "surface",
+      "lesson": "be-mat-trai-dat/dat-va-nuoc-tren-trai-dat"
+    },
+    "vocab.spin": {
+      "source": "Openverse/Flickr",
+      "openverse_id": "acea7d1b-7c49-4cf7-b1a4-9a2351311286",
+      "source_url": "https://www.flickr.com/photos/55497864@N00/52660190716",
+      "file_url": "https://live.staticflickr.com/65535/52660190716_f9a92591fe_b.jpg",
+      "title": "Spinning top",
+      "author": "Brett Jordan",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "note": "SK-065 (designer 23/11, thay ảnh rawpixel không xác minh được trang gốc): con quay kim loại xanh dựng trên đế tròn, mặt bàn gỗ (Flickr, CC BY 2.0, trang gốc ghi CC BY 2.0). Khác brief: không phải con quay gỗ đang quay nhoè; không tay người, không chữ."
+    },
+    "vocab.east": {
+      "same_as": "learn.explore.explore_rise"
+    },
+    "vocab.west": {
+      "same_as": "q6"
+    },
+    "reward.earth_from_space_card": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:The_Winter_Solstice_Through_NOAA%E2%80%99s_Newest_Eyes_in_Space_(NESDIS_2024-12-21_cira-rammb-slider---goes-19---full_disk---geocolor-opacity-100---20241221093020-3a).png",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/The_Winter_Solstice_Through_NOAA%E2%80%99s_Newest_Eyes_in_Space_%28NESDIS_2024-12-21_cira-rammb-slider---goes-19---full_disk---geocolor-opacity-100---20241221093020-3a%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Earth from space, half in daylight and half in night",
+      "author": "NOAA",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:The_Winter_Solstice_Through_NOAA%E2%80%99s_Newest_Eyes_in_Space_(NESDIS_2024-12-21_cira-rammb-slider---goes-19---full_disk---geocolor-opacity-100---20241221093020-3a).png",
+      "crop": {
+        "left": 0.03,
+        "top": 0.11,
+        "width": 0.94,
+        "height": 0.785
+      },
+      "note": "SK-065 (designer 23/11): ảnh vệ tinh GOES-19 (NOAA, phạm vi công cộng) ngày Đông chí 21/12/2024 lúc 09:30 UTC: nửa bên phải sáng, phần còn lại chìm trong đêm, thấy châu Mỹ và Đại Tây Dương; không thấy Đông Nam Á; cắt gần vuông quanh đĩa Trái Đất (sau tester lượt 2), bỏ dải đáy có logo và chữ CIRA."
+    }
+  }
+}

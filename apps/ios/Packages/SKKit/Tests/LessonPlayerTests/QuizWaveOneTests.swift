@@ -672,6 +672,21 @@ func packSession(_ lesson: Lesson, presentation: LessonPresentation, directory: 
         "nui-song-va-bien/hang-dong": [1, 2, 4],
         // SK-061 (ios-dev 20/11): the six lessons of *Bầu trời ngày và đêm* all keep 1, 2, 3 (each
         // key point read against Học group n on the pack of 20/11), so none is in this table.
+        // SK-065 (ios-dev 23/11): *Hệ Mặt Trời*, each key point read against its Học groups on the
+        // pack of 23/11. Every lesson opens on a recall group (Explorer #10 or the lesson before),
+        // so all eight move.
+        "he-mat-troi/trai-dat-tu-quay-ngay-va-dem": [2, 3, 4],
+        "he-mat-troi/trai-dat-quay-quanh-mat-troi-mot-nam": [2, 3, 5],
+        "he-mat-troi/mat-troi-la-ngoi-sao-gan-ta-nhat": [2, 3, 4],
+        "he-mat-troi/mat-trang-trang-tron-trang-khuyet": [2, 3, 4],
+        // Weak but not wrong: key point 2 ("the four nearest the Sun are rocky planets") takes
+        // "Mercury" ("the nearest planet to the Sun"), a rocky planet.
+        "he-mat-troi/cac-hanh-tinh-da": [1, 2, 4],
+        "he-mat-troi/cac-hanh-tinh-khong-lo": [1, 4, 3],
+        // SK-065: key point 1 was reworded to "A comet of ice and dust grows a long tail" so it
+        // shares "comet", "ice", "dust" with the "Comet" group and no longer takes "Night sky".
+        "he-mat-troi/sao-choi-thien-thach-va-sao-bang": [2, 3, 4],
+        "he-mat-troi/nhat-thuc-va-nguyet-thuc": [2, 3, 4],
     ]
 
     @Test func wordsAndStems() {

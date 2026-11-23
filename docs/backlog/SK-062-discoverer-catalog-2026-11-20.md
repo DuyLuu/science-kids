@@ -92,7 +92,7 @@ Bốn slug Oak không còn ở đâu trong danh mục (lệch Oak, Duy chốt 20
 | | 4 | The Moon: full and crescent · Mặt Trăng: trăng tròn, trăng khuyết | `[]` |
 | | 5 | The rocky planets · Các hành tinh đá | `[]` |
 | | 6 | The giant planets · Các hành tinh khổng lồ | `[]` |
-| | 7 | Comets, meteors and shooting stars · Sao chổi, thiên thạch và sao băng | `[]` |
+| | 7 | Comets, meteors and shooting stars · Sao chổi, thiên thạch và sao băng *(23/11, SK-065 Quyết định 5: EN đổi thành "Comets, meteorites and shooting stars", vì "meteor" chính là "shooting star")* | `[]` |
 | | 8 | Solar and lunar eclipses · Nhật thực và nguyệt thực | `[]` |
 | 8 | 1 | The ocean floor · Đáy biển có gì: thềm, vực sâu, núi ngầm | `[]` (chủ đề mới) |
 | | 2 | Why is the sea salty? · Vì sao nước biển mặn? | `[]` |

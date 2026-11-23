@@ -1,0 +1,264 @@
+{
+  "note": "SK-065 đợt 2 (designer 23/11). Discoverer #7 Hệ Mặt Trời. Ảnh chỉ CC0, Public domain, PDM, CC BY (ghi công), đã mở trang gốc (Commons extmetadata); hình giấy cắt style E ở content/images/own/he-mat-troi/ (script design/illustrations/he-mat-troi/render.mjs).",
+  "images": {
+    "w1": {
+      "same_as": "explore_orbit",
+      "lesson": "he-mat-troi/trai-dat-quay-quanh-mat-troi-mot-nam"
+    },
+    "w2": {
+      "same_as": "q3_sun",
+      "lesson": "be-mat-trai-dat/nui-lua"
+    },
+    "w3": {
+      "same_as": "learn.explore.explore_far_suns"
+    },
+    "learn.explore.explore_light": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sunlight_Through_The_Trees_(Unsplash).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Sunlight_Through_The_Trees_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Sunlight Through The Trees (Unsplash)",
+      "author": "Darren Bockman bockman",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "note": "SK-065 (designer 23/11): chép mục Explorer bau-troi-ngay-va-dem/mat-troi-cho-anh-sang-va-hoi-am learn.explore.explore_light: nắng sớm xuyên qua tán cây thành những tia sáng xuống bãi cỏ; không người."
+    },
+    "learn.explore.explore_star": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Solar_Prominence_STEREO_Behind.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/50/Solar_Prominence_STEREO_Behind.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "The Sun photographed from space",
+      "author": "NASA images courtesy Solar Terrestrial Relations Observatory (STEREO) science team",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Solar_Prominence_STEREO_Behind.jpg",
+      "note": "SK-065 (designer 23/11): Mặt Trời chụp từ vũ trụ bằng máy đặc biệt (tàu STEREO của NASA, ánh sáng cực tím, phạm vi công cộng): quả cầu cam trọn vẹn trên nền đen, bề mặt lấm tấm, vài vùng sáng; không chữ, không khung ngày giờ."
+    },
+    "learn.explore.explore_far_suns": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Stars_Great_Smoky_Mountains_(Unsplash).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/da/Stars_Great_Smoky_Mountains_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Stars Great Smoky Mountains (Unsplash)",
+      "author": "JD  Mason jmason",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "note": "SK-065 (designer 23/11): chép ảnh trời sao của Explorer bau-troi-ngay-va-dem/cac-vi-sao reward.starry_sky_card (CC0): bầu trời đầy sao trên rặng cây, đồi núi tối Great Smoky; không trăng, không người; dải Ngân Hà chỉ mờ."
+    },
+    "learn.explore.explore_size": {
+      "own": {
+        "file": "content/images/own/he-mat-troi/mat-troi-la-ngoi-sao-gan-ta-nhat.learn.explore.explore_size.jpg",
+        "method": "drawn"
+      },
+      "title": "A row of tiny Earths across the huge Sun",
+      "note": "SK-065 (designer 23/11): giấy cắt style E dựng từ bộ mảnh design/illustrations/he-mat-troi (render.mjs), bóng giấy nướng sẵn; không mũi tên, không chữ, không số."
+    },
+    "learn.explore.explore_grown_up": {
+      "own": {
+        "file": "content/images/own/he-mat-troi/mat-troi-la-ngoi-sao-gan-ta-nhat.learn.explore.explore_grown_up.jpg",
+        "method": "drawn"
+      },
+      "title": "A child and a grown-up looking at a book",
+      "note": "SK-065 (designer 23/11): giấy cắt style E dựng từ bộ mảnh design/illustrations/he-mat-troi (render.mjs), bóng giấy nướng sẵn; không mũi tên, không chữ, không số."
+    },
+    "tray.tray_sun_space": {
+      "same_as": "learn.explore.explore_star"
+    },
+    "tray.tray_street_lamps": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Night_street_lights-other.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Night_street_lights-other.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Night street lights-other",
+      "author": "photos8.com",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "note": "SK-065 (designer 23/11): hàng đèn đường sáng dọc con đường ban đêm, đèn xa chỉ còn là chấm sáng; có vệt đèn xe phơi sáng lâu (không thấy xe), không biển hiệu, không người."
+    },
+    "tray.tray_starry": {
+      "same_as": "learn.explore.explore_far_suns"
+    },
+    "tray.tray_sunrise": {
+      "same_as": "explore_rise",
+      "lesson": "he-mat-troi/trai-dat-tu-quay-ngay-va-dem"
+    },
+    "tray.tray_moon": {
+      "same_as": "q1_moon",
+      "lesson": "he-mat-troi/trai-dat-quay-quanh-mat-troi-mot-nam"
+    },
+    "tray.tray_stars_desert": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Dunes,_Crestone_Peaks_and_Stars_on_a_Quarter_Moon_Night_(16992313172).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Dunes%2C_Crestone_Peaks_and_Stars_on_a_Quarter_Moon_Night_%2816992313172%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Dunes, Crestone Peaks and Stars on a Quarter Moon Night (16992313172)",
+      "author": "Great Sand Dunes National Park and Preserve",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.2,
+        "top": 0.0,
+        "width": 0.6,
+        "height": 1.0
+      },
+      "note": "SK-065 sau tester lượt 1 (designer 23/11): thay ảnh trời xanh nhạt (ở ô kệ đọc như ban ngày) bằng ảnh đồi cát Great Sand Dunes dưới trời đêm tối nhiều sao, dãy núi tuyết xa (Commons, CC BY 2.0); không trăng, không người."
+    },
+    "tray.tray_lantern": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Blue_Tone_(Unsplash).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Blue_Tone_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "A glowing paper lantern at night",
+      "author": "Vero Photoart verophotoart",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "note": "SK-065 (designer 23/11, thay ảnh rawpixel): một đèn lồng giấy tròn xanh đang sáng treo trên dây giữa nền đêm (Unsplash, bản Commons CC0). Khác brief: một đèn, không phải nhiều đèn; không chữ, không người. Bài 4 kệ Chơi dùng lại (món bẫy tự phát sáng trông như trăng)."
+    },
+    "tray.tray_sun_sky": {
+      "same_as": "q3_sun",
+      "lesson": "be-mat-trai-dat/nui-lua"
+    },
+    "q1": {
+      "same_as": "q3_sun",
+      "lesson": "be-mat-trai-dat/nui-lua"
+    },
+    "q1.q1_planet": {
+      "composed": {
+        "file": "content/images/composed/he-mat-troi/mat-troi-la-ngoi-sao-gan-ta-nhat.q1.q1_planet.jpg",
+        "parts": [
+          {
+            "same_as": "vocab.surface",
+            "lesson": "be-mat-trai-dat/dat-va-nuoc-tren-trai-dat"
+          }
+        ]
+      },
+      "title": "Earth seen from space",
+      "note": "SK-065 (designer 23/11): ảnh Trái Đất từ vũ trụ của bài be-mat-trai-dat/dat-va-nuoc-tren-trai-dat (vocab.surface) đặt giữa khung 5:2 nền đen (compose.mjs, padWide) cho thẻ ba lựa chọn: ảnh vuông cắt 5:2 thì mất nửa quả cầu."
+    },
+    "q1.q1_star": {
+      "same_as": "learn.explore.explore_far_suns"
+    },
+    "q1.q1_moon": {
+      "same_as": "q1_moon",
+      "lesson": "he-mat-troi/trai-dat-quay-quanh-mat-troi-mot-nam"
+    },
+    "q2": {
+      "same_as": "learn.explore.explore_star"
+    },
+    "q2.q2_rock": {
+      "same_as": "granite",
+      "lesson": "da-va-dat/nhin-ky-cac-loai-da"
+    },
+    "q2.q2_water": {
+      "same_as": "q4",
+      "lesson": "be-mat-trai-dat/dat-va-nuoc-tren-trai-dat"
+    },
+    "q2.q2_gas": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Tormenta_solar.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Tormenta_solar.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Tormenta solar",
+      "author": "NASA/SDO AIA Team",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Tormenta_solar.jpg",
+      "crop": {
+        "left": 0.0,
+        "top": 0.2,
+        "width": 1.0,
+        "height": 0.6
+      },
+      "note": "SK-065 (designer 23/11): cận cảnh mép Mặt Trời chụp từ vũ trụ (NASA SDO AIA, phạm vi công cộng): một vòng khí sáng rực vươn ra khỏi bề mặt, nền đen; không chữ."
+    },
+    "q3": {
+      "same_as": "q3_night",
+      "lesson": "he-mat-troi/trai-dat-tu-quay-ngay-va-dem"
+    },
+    "q3.q3_sun_space": {
+      "same_as": "learn.explore.explore_star"
+    },
+    "q3.q3_moon": {
+      "same_as": "q1_moon",
+      "lesson": "he-mat-troi/trai-dat-quay-quanh-mat-troi-mot-nam"
+    },
+    "q3.q3_sunset": {
+      "same_as": "q6",
+      "lesson": "he-mat-troi/trai-dat-tu-quay-ngay-va-dem"
+    },
+    "q3.q3_lamps": {
+      "same_as": "tray.tray_street_lamps"
+    },
+    "q3.q3_desert": {
+      "same_as": "tray.tray_stars_desert"
+    },
+    "q4": {
+      "own": {
+        "file": "content/images/own/he-mat-troi/mat-troi-la-ngoi-sao-gan-ta-nhat.q4.jpg",
+        "method": "drawn"
+      },
+      "title": "Dark space with a few stars",
+      "note": "SK-065 (designer 23/11): giấy cắt style E dựng từ bộ mảnh design/illustrations/he-mat-troi (render.mjs), bóng giấy nướng sẵn; không mũi tên, không chữ, không số."
+    },
+    "q4.q4_same": {
+      "own": {
+        "file": "content/images/own/he-mat-troi/mat-troi-la-ngoi-sao-gan-ta-nhat.q4.q4_same.jpg",
+        "method": "drawn"
+      },
+      "title": "The Sun and Earth the same size",
+      "note": "SK-065 (designer 23/11): giấy cắt style E dựng từ bộ mảnh design/illustrations/he-mat-troi (render.mjs), bóng giấy nướng sẵn; không mũi tên, không chữ, không số."
+    },
+    "q4.q4_huge_sun": {
+      "own": {
+        "file": "content/images/own/he-mat-troi/mat-troi-la-ngoi-sao-gan-ta-nhat.q4.q4_huge_sun.jpg",
+        "method": "drawn"
+      },
+      "title": "A huge Sun and a tiny Earth",
+      "note": "SK-065 (designer 23/11): giấy cắt style E dựng từ bộ mảnh design/illustrations/he-mat-troi (render.mjs), bóng giấy nướng sẵn; không mũi tên, không chữ, không số."
+    },
+    "q4.q4_big_earth": {
+      "own": {
+        "file": "content/images/own/he-mat-troi/mat-troi-la-ngoi-sao-gan-ta-nhat.q4.q4_big_earth.jpg",
+        "method": "drawn"
+      },
+      "title": "A big Earth next to a small Sun",
+      "note": "SK-065 (designer 23/11): giấy cắt style E dựng từ bộ mảnh design/illustrations/he-mat-troi (render.mjs), bóng giấy nướng sẵn; không mũi tên, không chữ, không số."
+    },
+    "q5": {
+      "same_as": "q3_night",
+      "lesson": "he-mat-troi/trai-dat-tu-quay-ngay-va-dem"
+    },
+    "q5.q5_earth": {
+      "same_as": "surface",
+      "lesson": "be-mat-trai-dat/dat-va-nuoc-tren-trai-dat"
+    },
+    "q5.q5_sun": {
+      "same_as": "learn.explore.explore_star"
+    },
+    "q5.q5_mountain": {
+      "same_as": "tray_mountain",
+      "lesson": "be-mat-trai-dat/dat-va-nuoc-tren-trai-dat"
+    },
+    "q5.q5_moon": {
+      "same_as": "q4.q4_full",
+      "lesson": "he-mat-troi/mat-trang-trang-tron-trang-khuyet"
+    },
+    "q6": {
+      "same_as": "learn.explore.explore_far_suns"
+    },
+    "vocab.star": {
+      "same_as": "learn.explore.explore_far_suns"
+    },
+    "vocab.gas": {
+      "same_as": "q2.q2_gas"
+    },
+    "vocab.huge": {
+      "same_as": "learn.explore.explore_size"
+    },
+    "vocab.glow": {
+      "same_as": "learn.explore.explore_star"
+    },
+    "reward.our_star_card": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Solar_prominence_from_STEREO_spacecraft_September_29,_2008.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/42/Solar_prominence_from_STEREO_spacecraft_September_29%2C_2008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "The Sun with a huge loop of glowing gas",
+      "author": "NASA",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Solar_prominence_from_STEREO_spacecraft_September_29,_2008.jpg",
+      "note": "SK-065 (designer 23/11): Mặt Trời trọn đĩa chụp từ tàu STEREO của NASA ngày 29/9/2008, một tai lửa lớn vươn ra ở mép trên phải, nền đen; khác ngày chụp với explore_star."
+    }
+  }
+}

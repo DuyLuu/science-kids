@@ -27,19 +27,19 @@
     },
     "learn.explore.explore_cloud": {
       "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Cumulonimbus_incus_cloud_Jan2008.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Cumulonimbus_incus_cloud_Jan2008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Cumulonimbus incus cloud Jan2008",
-      "author": "Karen Hedley",
-      "license": "Public domain",
-      "license_url": "https://commons.wikimedia.org/wiki/File:Cumulonimbus_incus_cloud_Jan2008.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Cloud_Burst.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Cloud_Burst.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Cloud Burst",
+      "author": "Richard N Horne",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
       "crop": {
-        "left": 0.19,
-        "top": 0.18,
-        "width": 0.67,
-        "height": 0.62
+        "left": 0.17,
+        "top": 0.1,
+        "width": 0.66,
+        "height": 0.8
       },
-      "note": "SK-063 (designer 22/11): mây giông hình đe (vũ tích) ở Canberra: thân mây vươn cao, đỉnh xoè phẳng, chân mây xám sẫm, trời xanh; cắt bỏ nhà, xe, cột đèn, cây bên trái; mặt đất còn dải núi xa mỏng ở mép dưới."
+      "note": "SK-065 F1 (designer 23/11, thay ảnh mây đe trắng của SK-063, giữ chữ): mây giông (vũ tích) trên biển lúc chiều tối, thân mây vươn cao như cái tháp, phần dưới là khối mây tối sẫm, có màn mưa xám rơi xuống mặt biển; không tia sét, không người, không tàu, không nhà; mặt biển chỉ là dải mỏng ở mép dưới. Cắt bỏ đám mây rời bên trái và phần lớn mặt biển, giữ trọn đỉnh tháp và màn mưa. Khác tray_dark_base (dải mây thềm thấp, dẹt) và tray_cloud_flash (ban đêm, sét trong mây). Khung 5:2 chỉ còn giữa thân tháp và mép trên khối mây tối."
     },
     "learn.explore.explore_ice": {
       "source": "Wikimedia Commons",
@@ -172,7 +172,20 @@
       "lesson": "be-mat-trai-dat/cac-chau-luc-va-dai-duong"
     },
     "q1.q1_tall": {
-      "same_as": "learn.explore.explore_cloud"
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Cloud_Burst.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Cloud_Burst.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Cloud Burst",
+      "author": "Richard N Horne",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "crop": {
+        "left": 0.2,
+        "top": 0.42,
+        "width": 0.72,
+        "height": 0.46
+      },
+      "note": "SK-065 đợt 2 (designer 23/11, phiên chính xem mẫu: ở khung dẹt ý \"sẫm\" quan trọng hơn ý \"cao\"): cùng ảnh learn.explore.explore_cloud, mục cắt ngang riêng (~2,35:1) cho thẻ ba lựa chọn 5:2 của câu q1: khối mây tối sẫm, chân mây phẳng và màn mưa xám rơi xuống biển, còn phần dưới thân tháp; bỏ đỉnh tháp."
     },
     "q1.q1_white": {
       "same_as": "tray.tray_white_cloud"

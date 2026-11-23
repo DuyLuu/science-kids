@@ -1,0 +1,763 @@
+---
+id: b6bc7d0c-2f32-4b8b-b817-2edc06d9f60d
+topic: he-mat-troi
+slug: trai-dat-tu-quay-ngay-va-dem
+order: 1
+stage: opener
+est_minutes: 8
+sensitive: false
+archived: false
+ai_draft: true
+---
+
+## Tiêu đề
+en: Earth spins: day and night
+vi: Trái Đất tự quay: ngày và đêm
+> Khớp từng chữ danh mục (`content/syllabus.json`, `new-solar-system` bài 1; SK-065 mục A). Bài mở đầu chủ đề, `stage: opener`.
+
+## Mục tiêu
+en: I can say why we have day and night.
+vi: Em nói được vì sao có ngày và đêm.
+> Trạng thái: **nháp do AI soạn (content-editor), chưa duyệt.** Ticket SK-065, ngày 23/11/2026. Mọi dòng `id:` để trống; phiên chính chạy `ids` cho `_topic.md` trước, rồi bài này.
+> G1–G5: tên bài, Mục tiêu, ý chính chỉ nói hiện tượng tự nhiên; không người, nghề, dụng cụ, nước nào. Ví dụ Việt Nam (trưa ở Việt Nam là đêm ở châu Mỹ) đứng cạnh ví dụ nơi khác (trưa ở nước Úc là đêm ở châu Âu).
+> Kế thừa: ô Học đầu nhắc lại ý Explorer #10 bài 2, 3 (ngày sáng, đêm tối, Mặt Trời mọc rồi lặn); ô thứ hai nhắc *Bề mặt Trái Đất* bài 1 đúng một ví dụ (quả địa cầu là mô hình), không dạy lại, không dùng key `earth_mostly_land`.
+> Không dạy: trục quay, chiều quay; giờ, đồng hồ, múi giờ; người xưa nghĩ Trái Đất phẳng; bóng đổi theo giờ. Chỉ một ví dụ "Mặt Trời mọc ở phía đông, lặn ở phía tây", không la bàn, không tìm hướng.
+
+## Ý chính
+1.en: Earth is a giant sphere in space. It is so big, the ground looks flat.
+1.vi: Trái Đất là một quả cầu khổng lồ trong vũ trụ. Nó to tới mức mặt đất trông phẳng.
+2.en: Earth spins all the time. Each spin takes a day and a night.
+2.vi: Trái Đất luôn tự quay. Mỗi vòng quay là một ngày và một đêm.
+3.en: The half facing the Sun has day. The other half has night.
+3.vi: Nửa quay về phía Mặt Trời là ban ngày. Nửa kia là ban đêm.
+> Ba ý của SK-065 bài 1, sửa chữ, không đổi ý. Mỗi ý hai câu ngắn, mỗi câu tối đa tám từ EN. Đi từ cái bé hình dung được (quả cầu), tới chuyển động không thấy (tự quay), tới quan hệ hai vật (nửa quay về Mặt Trời). Câu "vì Trái Đất quay, ta thấy Mặt Trời mọc rồi lặn" của ý ba ở ô Học thứ năm `explore_seems` (để ý chính không quá dài).
+> [CẦN KIỂM] Một vòng tự quay tính theo Mặt Trời khoảng hai mươi bốn giờ (tính theo các vì sao khoảng hai mươi ba giờ năm mươi sáu phút). Chữ cho trẻ chỉ nói "một ngày và một đêm".
+
+## Khởi động
+
+> Ba câu, DOK một, mọi câu có hình ở câu hỏi và mọi lựa chọn (bảng Khởi động ở `_topic.md`):
+> - w1 ôn *Đá và đất* bài 14 (hôm trước): nhân trong ở chính giữa Trái Đất. Giải thích khi đúng bắc cầu sang ý chính một (Trái Đất là quả cầu).
+> - w2 ôn *Bề mặt Trái Đất* bài 1 (ba mươi bảy bài trước, rất xa): quả địa cầu là mô hình thu nhỏ của Trái Đất.
+> - w3 ôn ý Explorer #10 bài 3 bằng `prior_knowledge` (không trỏ bài Explorer, SK-065 luật chung hai): Mặt Trời mọc buổi sáng, lặn chiều tối. Câu dẫn vào ô Học đầu.
+
+### w1
+id: ecc74ff6-c3e9-478c-96a7-4cf1dd55f458
+format: true_false
+version: 1
+dok: 1
+recall_from.kind: lesson
+recall_from.lesson: da-va-dat/xuong-toi-loi-trai-dat
+prompt.en: The inner core is at the very centre of Earth.
+prompt.vi: Nhân trong nằm ở chính giữa Trái Đất.
+image.brief: Dùng lại hình `explore_two_parts` ở bài `da-va-dat/xuong-toi-loi-trai-dat`.
+image.alt.en: Earth cut open, with a two-part core
+image.alt.vi: Mặt cắt Trái Đất, nhân có hai phần
+answer: true
+hint.en: Remember digging down, layer by layer, to the middle.
+hint.vi: Em nhớ lại lúc đào xuống qua từng lớp, tới chính giữa nhé.
+explanation_correct.en: Earth is a giant ball, with the core inside.
+explanation_correct.vi: Trái Đất là một quả cầu khổng lồ, nhân nằm ở chính giữa.
+explanation_wrong.en: The inner core sits right in the middle of Earth.
+explanation_wrong.vi: Nhân trong nằm ngay chính giữa Trái Đất.
+feedback_false.en: The inner core lies below every other layer.
+feedback_false.vi: Nhân trong nằm dưới tất cả các lớp khác.
+> Câu khẳng định khớp ý chính hai mới của *Đá và đất* bài 14 (F2 của SK-065: "At the very centre, the inner core is solid metal.") và câu ví dụ từ `inner_core` của bài đó. Hình là hình giấy cắt gốc của bài 14 (một hình, câu Đúng/Sai). Gợi ý trỏ việc "đào xuống qua từng lớp" của chuỗi bài 12 tới 14, không trỏ tên ô.
+
+### w2
+id: d5f7a957-8f3a-4aa5-b4ef-90cbd10af440
+format: single_choice
+version: 1
+dok: 1
+recall_from.kind: lesson
+recall_from.lesson: be-mat-trai-dat/dat-va-nuoc-tren-trai-dat
+prompt.en: Which one is a small model of Earth?
+prompt.vi: Vật nào là mô hình thu nhỏ của Trái Đất?
+image.brief: Dùng lại hình `surface` ở bài `be-mat-trai-dat/dat-va-nuoc-tren-trai-dat`. Từ khoá tìm ảnh (EN): Earth from space Africa
+image.alt.en: Earth seen from space
+image.alt.vi: Trái Đất nhìn từ vũ trụ
+hint.en: A model looks like the real thing, only smaller.
+hint.vi: Mô hình trông giống vật thật, chỉ nhỏ hơn.
+explanation_correct.en: A globe shows Earth's round shape, land and water.
+explanation_correct.vi: Quả địa cầu cho thấy hình tròn, phần đất và phần nước của Trái Đất.
+explanation_wrong.en: The globe is a small model of Earth.
+explanation_wrong.vi: Quả địa cầu là mô hình thu nhỏ của Trái Đất.
+> Ba lựa chọn là ba ảnh của *Đất và nước trên Trái Đất* (cùng là ảnh chụp). Mô hình máy bay là bẫy có chủ ý: cũng là mô hình, nhưng không phải của Trái Đất. Không dùng cái đồng hồ của câu w1 bài đó (bài này không nhắc đồng hồ, SK-065 bài 1). Hình câu hỏi là Trái Đất (vật được so), không phải lựa chọn nào.
+
+#### option w2_globe
+correct: true
+label.en: globe
+label.vi: quả địa cầu
+image.brief: [sơ đồ ghép ảnh] Ảnh một quả địa cầu nổi bằng kim loại (đất nổi gồ lên, không in chữ, không tên nước), quay về phía châu Mỹ, không thấy vùng Đông Nam Á kể cả ở mép; đặt giữa khung 5:2, hai bên đệm bằng chính ảnh đó làm nhoè; không có người, logo. Từ khoá tìm ảnh (EN): raised relief globe metal
+image.alt.en: A metal globe with raised land
+image.alt.vi: Quả địa cầu kim loại có đất nổi
+> Designer 23/11 (sau tester lượt 1, C2): ảnh quả địa cầu của *Bề mặt Trái Đất* in đầy tên nước, nên #7 dùng ảnh riêng không chữ; brief và `alt` đổi theo. Chạy lại `tts` cho `alt` nếu `alt` được đọc.
+
+#### option w2_plane
+correct: false
+feedback.en: That is a model, but of a plane.
+feedback.vi: Đó là mô hình, nhưng là mô hình máy bay.
+label.en: model plane
+label.vi: mô hình máy bay
+image.brief: Dùng lại hình `model` ở bài `be-mat-trai-dat/dat-va-nuoc-tren-trai-dat`. Từ khoá tìm ảnh (EN): model airplane hand sky
+image.alt.en: A small model plane in a hand
+image.alt.vi: Mô hình máy bay nhỏ trong tay
+
+#### option w2_box
+correct: false
+feedback.en: A box has flat sides, but Earth is round.
+feedback.vi: Cái hộp có mặt phẳng, còn Trái Đất thì tròn.
+label.en: box
+label.vi: cái hộp
+image.brief: Dùng lại hình `w1_box` ở bài `be-mat-trai-dat/dat-va-nuoc-tren-trai-dat`. Từ khoá tìm ảnh (EN): cardboard box closed brown
+image.alt.en: A square box
+image.alt.vi: Cái hộp vuông
+
+### w3
+id: 07dc7556-e226-4622-9722-5bca6d0bc15c
+format: true_false
+version: 1
+dok: 1
+recall_from.kind: prior_knowledge
+recall_from.note.en: Prior knowledge. The Sun rises each morning and sets each evening.
+recall_from.note.vi: Kiến thức nền. Mỗi sáng Mặt Trời mọc, mỗi chiều tối Mặt Trời lặn.
+prompt.en: The Sun sets in the morning.
+prompt.vi: Mặt Trời lặn vào buổi sáng.
+image.brief: Dùng lại hình `explore_rise`. Từ khoá tìm ảnh (EN): sunrise horizon sea sun disc
+image.alt.en: The Sun coming up over the horizon
+image.alt.vi: Mặt Trời nhô lên ở chân trời
+answer: false
+hint.en: Think of the sky at breakfast and at dinner.
+hint.vi: Em nghĩ tới bầu trời lúc ăn sáng và lúc ăn tối nhé.
+explanation_correct.en: The Sun rises each morning and sets each evening.
+explanation_correct.vi: Mỗi sáng Mặt Trời mọc, mỗi chiều tối Mặt Trời lặn.
+explanation_wrong.en: The Sun sets in the evening, not the morning.
+explanation_wrong.vi: Mặt Trời lặn vào chiều tối, không phải buổi sáng.
+feedback_true.en: In the morning, the Sun comes up.
+feedback_true.vi: Buổi sáng là lúc Mặt Trời mọc lên.
+> Ý Explorer #10 bài 3 hỏi bằng `prior_knowledge` (bé có thể chưa học Explorer; ý này là trải nghiệm hằng ngày). Câu khẳng định, đáp án Sai, để các câu Đúng/Sai của chủ đề không toàn Đúng; `explanation_correct` đứng một mình được. "Evening" là "chiều tối" như Explorer #10.
+> Ảnh bình minh không cho biết là sáng hay chiều (bình minh, hoàng hôn trông gần giống nhau), nên không lộ đáp án.
+
+## Học
+
+> Năm ô, ô đầu nhắc lại Explorer, ba ô giữa ứng với ba ý chính, ô cuối sửa misconception:
+> - Mọc và lặn: nhắc lại Explorer #10 bài 2, 3 (mức thấy). Ví dụ ba, bốn là câu duy nhất của bài về phía đông, phía tây (SK-065 cho phép một câu).
+> - Quả cầu (ý chính một): ví dụ một nhắc *Bề mặt Trái Đất* bài 1, không dạy lại.
+> - Tự quay (ý chính hai): chuỗi bốn khung, mái nhà vàng là "chỗ em đứng" (SK-065 mục E cách ba, bốn).
+> - Hai nửa (ý chính ba): ví dụ Việt Nam đứng cạnh ví dụ nước Úc, châu Âu (G5).
+> - Như đang đi: Trái Đất quay nên Mặt Trời như đi qua bầu trời; so sánh với hàng cây ngoài cửa sổ tàu. Đây là ô sửa `sun_moves_around_earth` (câu q6).
+> Ghép ý chính với ô (`KeyPointPictures.match`, tính tay): ý một ghép ô Quả cầu (earth, giant, sphere, space), ý hai ghép ô Tự quay (spin, earth, take, day, night), ý ba ghép ô Hai nửa (half, face, sun, day). Ô Mọc và lặn, Như đang đi không ghép.
+> Hai hình giấy cắt `explore_spin`, `explore_halves` dựng từ **sơ đồ mẫu ngày và đêm** designer đã làm và phiên chính đã duyệt 23/11 (chuỗi ba khung ngày, chiều tối, đêm; dấu là ngôi nhà nhỏ). Bài này thêm khung "vừa quay vào vùng sáng" vào đầu chuỗi (bốn khung) để câu q4 đủ một vòng; `explore_halves` là khung ngày đứng riêng ở ô Hai nửa (ô một hình, designer đã gợi ý chọn khung ngày).
+
+### explore
+id: e0936393-f9c5-4f58-8e1d-f1ae000fe585
+type: explore_groups
+version: 1
+prompt.en: Tap each picture
+prompt.vi: Chạm từng hình
+complete_when: all_seen
+
+#### group explore_rise
+label.en: Sunrise, sunset
+label.vi: Mọc và lặn
+color: vang_hoe
+sentence.en: Each day, we see the Sun rise, then set.
+sentence.vi: Mỗi ngày, mình thấy Mặt Trời mọc, rồi lặn.
+image.brief: [ảnh] Mặt Trời vừa nhô lên khỏi đường chân trời trên biển hoặc trên một đồng bằng rộng, trời cam hồng; thấy đĩa Mặt Trời nhỏ sát chân trời, không chói trắng cả khung; không có người, nhà, thuyền ở gần, không có chữ; cảnh ở đâu trên thế giới cũng được. Câu w3, câu q3 (`q3_sunrise`), từ `east` dùng lại; bài hai dùng lại ở kệ Chơi, câu q2, q3; bài ba dùng lại ở kệ Chơi. Từ khoá tìm ảnh (EN): sunrise horizon sea sun disc
+image.alt.en: The Sun coming up over the horizon
+image.alt.vi: Mặt Trời nhô lên ở chân trời
+examples.1.en: by day, the sky is bright
+examples.1.vi: ban ngày, trời sáng
+examples.2.en: at night, the sky is dark
+examples.2.vi: ban đêm, trời tối
+examples.3.en: the Sun rises in the east
+examples.3.vi: Mặt Trời mọc ở phía đông
+examples.4.en: the Sun sets in the west
+examples.4.vi: Mặt Trời lặn ở phía tây
+> Câu chính và hai ví dụ đầu nhắc lại Explorer #10 bài 2, 3, một câu, mức thấy; bé chưa học Explorer vẫn hiểu. Câu chính nói "mình thấy", để ô cuối sửa được ý "Mặt Trời tự đi".
+> [CẦN KIỂM] "Mọc ở phía đông, lặn ở phía tây" là cách nói gần đúng (hướng mọc, lặn lệch dần theo mùa); đủ cho mức biết.
+
+#### group explore_ball
+label.en: Sphere
+label.vi: Quả cầu
+color: cham
+sentence.en: Earth is a giant sphere in space.
+sentence.vi: Trái Đất là một quả cầu khổng lồ trong vũ trụ.
+image.brief: Dùng lại hình `surface` ở bài `be-mat-trai-dat/dat-va-nuoc-tren-trai-dat`. Từ khoá tìm ảnh (EN): Earth from space Africa
+image.alt.en: Earth seen from space
+image.alt.vi: Trái Đất nhìn từ vũ trụ
+examples.1.en: a globe is a small model of it
+examples.1.vi: quả địa cầu là mô hình nhỏ của Trái Đất
+examples.2.en: round on every side, like a ball
+examples.2.vi: tròn đều mọi phía, như quả bóng
+examples.3.en: so big, the ground looks flat
+examples.3.vi: to tới mức mặt đất trông phẳng
+examples.4.en: people live all over its surface
+examples.4.vi: người ta sống khắp bề mặt Trái Đất
+> Dùng lại ảnh Trái Đất của *Bề mặt Trái Đất* bài 1 (cùng một vật thì dùng một ảnh; ảnh đã kiểm không thấy vùng Đông Nam Á). Ví dụ một là câu duy nhất nhắc *Bề mặt Trái Đất* bài 1 (SK-065 Quyết định 10). Ví dụ bốn chuẩn bị cho ô Hai nửa: người sống khắp quả cầu, nên có người ở phía bên kia.
+> Không nói người xưa nghĩ Trái Đất phẳng, không nói cách biết Trái Đất tròn (Scientist).
+
+#### group explore_spin
+label.en: Spinning
+label.vi: Tự quay
+color: do_son
+sentence.en: Each spin of Earth takes a day and a night.
+sentence.vi: Mỗi vòng tự quay của Trái Đất là một ngày và một đêm.
+image.brief: [hình vẽ] Giấy cắt style E (SK-065), chuỗi khung (mục E cách ba), **sơ đồ mẫu ngày và đêm**: designer đã dựng chuỗi ba khung (ngày, chiều tối, đêm) và phiên chính đã duyệt 23/11; ô này **thêm một khung "vừa quay vào vùng sáng" đặt trước khung ngày**, thành bốn khung, để đủ một vòng quay từ lúc Mặt Trời mọc (câu q4). Dấu "chỗ em đứng" là ngôi nhà nhỏ vàng hoè của bộ mảnh (phiên chính chốt giữ nhà, không dùng chấm); chữ "mái nhà" trong brief bài này là ngôi nhà đó. Bốn khung nhỏ cùng cỡ xếp thành một hàng ngang (hoặc hai hàng, mỗi hàng hai khung, nếu khung ô Học hẹp), ngăn nhau bằng khoảng trống màu kem. Mỗi khung là đúng cảnh của `explore_halves`: nền vũ trụ chàm sẫm có vài chấm sao, cung Mặt Trời lớn vàng hoè ở mép trái, Trái Đất nhìn từ phía trên (một hình tròn: biển xanh, vài mảng đất xanh lá tròn méo không giống châu lục thật nào, vài dải mây trắng), nửa trái tô giấy sáng, nửa phải tô chàm sẫm. Bốn khung chỉ khác chỗ của mái nhà nhỏ màu vàng hoè (dấu "chỗ em đứng", không vẽ người) trên mép Trái Đất: khung một ở mép trên, đúng chỗ ranh sáng tối (vừa quay vào vùng sáng); khung hai ở chính giữa mép trái (quay về phía Mặt Trời); khung ba ở mép dưới, đúng chỗ ranh sáng tối (vừa quay vào vùng tối); khung bốn ở chính giữa mép phải (quay lưng với Mặt Trời). Thứ tự này theo chiều quay thật (ngược chiều kim đồng hồ khi nhìn từ trên cực Bắc), nhưng hình không cho thấy chiều bằng dấu hiệu nào khác. Cả quả cầu xoay theo mái nhà giữa các khung (các mảng đất đổi chỗ theo), không chỉ mái nhà trượt; nửa sáng, nửa tối thì đứng yên. Không mũi tên, không chữ, không số, không đánh số khung, không trục, không cực, không bản đồ, không bờ biển, không vẽ mặt người lên Mặt Trời. Bốn khung cắt riêng thành bốn thẻ câu q4; câu w1 bài hai dùng lại cả hình.
+image.alt.en: Earth turning in four steps, with a tiny house
+image.alt.vi: Trái Đất quay qua bốn bước, có một ngôi nhà nhỏ
+examples.1.en: Earth never stops spinning
+examples.1.vi: Trái Đất quay mãi, không lúc nào ngừng
+examples.2.en: we spin with it, so we do not feel it
+examples.2.vi: mình quay cùng Trái Đất nên không thấy gì
+examples.3.en: watch the yellow house go round
+examples.3.vi: em nhìn ngôi nhà vàng đi một vòng
+> Không nói Trái Đất quay quanh cái gì, quay chiều nào (SK-065 bài 1, mục E). Ví dụ ba trỏ vào hình (mái nhà vàng), để bé theo một chỗ trên Trái Đất đi từ sáng sang tối.
+> [CẦN KIỂM] Ví dụ hai: ta không cảm thấy Trái Đất quay vì nó quay đều, êm, và mọi thứ quanh ta quay cùng.
+
+#### group explore_halves
+label.en: Two halves
+label.vi: Hai nửa
+color: gi_dong
+sentence.en: Half of Earth faces the Sun and has day.
+sentence.vi: Nửa Trái Đất quay về phía Mặt Trời là ban ngày.
+image.brief: [hình vẽ] Giấy cắt style E (SK-065), **khung ngày của sơ đồ mẫu ngày và đêm** (designer dựng, phiên chính duyệt 23/11; dùng đúng khung đó, dựng từ bộ mảnh chung của mục E). Ô này có một hình nên dùng khung ngày đứng riêng, đúng góp ý của designer; câu chính nói về hai nửa, không dùng khung này làm hình "Trái Đất quay". Nền vũ trụ chàm sẫm có vài chấm sao nhỏ. Mép trái là cung Mặt Trời lớn màu vàng hoè, chỉ thấy một phần (gợi ý Mặt Trời to hơn khung rất nhiều, như icon `Topic-new-solar-system`), không vẽ mặt người. Giữa khung là Trái Đất nhìn từ phía trên, một hình tròn: biển xanh, vài mảng đất xanh lá tròn méo không giống châu lục thật nào, vài dải mây trắng. Nửa trái (quay về Mặt Trời) tô giấy sáng; nửa phải tô chàm sẫm, đè lên cả biển và đất; ranh giới là đường thẳng đứng qua tâm. Một mái nhà nhỏ màu vàng hoè (dấu "chỗ em đứng", không vẽ người) ở chính giữa mép trái, trong vùng sáng. Không mũi tên, không chữ, không số, không trục, không cực, không bản đồ, không bờ biển.
+image.alt.en: Earth half lit by the Sun, half dark
+image.alt.vi: Trái Đất một nửa được Mặt Trời chiếu sáng, một nửa tối
+examples.1.en: the other half has night
+examples.1.vi: nửa kia là ban đêm
+examples.2.en: midday in Vietnam is night in the Americas
+examples.2.vi: trưa ở Việt Nam là đêm ở châu Mỹ
+examples.3.en: lunchtime in Australia is night in Europe
+examples.3.vi: trưa ở nước Úc là đêm ở châu Âu
+examples.4.en: sunlight reaches only one half at a time
+examples.4.vi: mỗi lúc, ánh Mặt Trời chỉ chiếu tới một nửa
+> Ví dụ hai là ví dụ Việt Nam của SK-065 bài 1; ví dụ ba là ví dụ ở hai nơi khác, đứng cạnh (G5). Hai ví dụ không nói giờ (SK-065: không giờ, không múi giờ), chỉ nói trưa và đêm. "Australia" là tên nước, không phải tên châu lục.
+> [CẦN KIỂM] Trưa ở Việt Nam (khoảng năm giờ sáng giờ quốc tế) thì ở châu Mỹ khoảng từ chín giờ tối hôm trước tới hai giờ sáng, trời tối; trưa ở Sydney (khoảng một tới hai giờ sáng giờ quốc tế) thì ở châu Âu khoảng một tới bốn giờ sáng, trời tối.
+
+#### group explore_seems
+label.en: Seems to move
+label.vi: Như đang đi
+color: nau_dat
+sentence.en: As Earth spins, the Sun seems to cross the sky.
+sentence.vi: Trái Đất quay nên mình thấy Mặt Trời như đi qua bầu trời.
+image.brief: [ảnh] Nhìn qua cửa kính một con tàu ra ngoài: rừng thông và một hồ phủ tuyết, thấy vệt phản chiếu nhẹ của kính; ảnh tĩnh, không nhoè; không có người, không có chữ, biển tên ga, logo hãng tàu. Từ khoá tìm ảnh (EN): view from train window trees
+image.alt.en: Pine trees and a snowy lake seen from a train
+image.alt.vi: Rừng thông và hồ tuyết nhìn qua cửa sổ tàu
+examples.1.en: the Sun does not go around Earth
+examples.1.vi: Mặt Trời không đi vòng quanh Trái Đất
+examples.2.en: from a moving train, trees seem to run
+examples.2.vi: ngồi trên tàu đang chạy, hàng cây như đang chạy
+examples.3.en: the trees stay still; the train moves
+examples.3.vi: hàng cây đứng yên, con tàu mới chạy
+examples.4.en: it is Earth that is turning
+examples.4.vi: chính Trái Đất mới đang quay
+> Ô sửa misconception `sun_moves_around_earth` (câu q6). So sánh với con tàu là cảnh quen, không phải ẩn dụ khó; gợi ý câu q6 trỏ vào ví dụ hai (bằng chứng), không trỏ câu chính của ô (câu chính chính là phán quyết, SK-047).
+> Không có ảnh Mặt Trời ở ô này. Designer 23/11 (sau tester lượt 1 mục 4): không có ảnh hợp lệ thấy cả cửa sổ tàu và cây nhoè, nên ảnh là cảnh tĩnh nhìn qua cửa kính tàu; `alt` và brief đổi theo ảnh. Ý "ngồi trên tàu, hàng cây như đang chạy" nằm ở chữ (ví dụ hai, ba), ảnh chỉ đặt bé vào chỗ ngồi trên tàu; câu chính và bốn ví dụ không đổi chữ.
+
+### new_words
+id: 1d0eee6f-e53f-45e7-99b0-68ac069263b1
+type: word_list
+version: 1
+title.en: New words
+title.vi: Từ mới
+term_keys: sphere, space, spin
+
+## Chơi
+
+> "Tìm đồ để làm mô hình ngày và đêm". Bé chọn một thứ chiếu sáng như Mặt Trời, một quả cầu như Trái Đất, một dấu nhỏ đánh dấu nhà em (như mái nhà vàng ở ô Học). Đạt khi đủ ba nhóm và không chọn thứ không hợp mô hình. Trò chơi dùng ngay ý chính một (Trái Đất là quả cầu) và ô Hai nửa; lời nhắn `balanced` nói bước tiếp theo (xoay quả cầu cạnh đèn thì thấy ngày rồi đêm).
+> Ba món bẫy, mỗi món giống một nhóm ở một điểm: cái đĩa (tròn, nhưng dẹt), hộp các-tông (một vật để đặt, nhưng vuông, có góc), quạt điện (đồ dùng điện như đèn, nhưng không chiếu sáng). Lời nhắn `has_limited` nói chung cho cả ba.
+> Ví dụ quả bưởi (quen với trẻ Việt Nam) đứng cạnh quả bóng (ở đâu cũng có), G5.
+> Cả kệ là ảnh chụp. Không món nào là đồ có nhãn hiệu.
+
+### tray
+id: 65cf0861-203f-457c-b232-a52061a997b5
+type: build_tray
+version: 1
+prompt.en: Find things to build a day-and-night model
+prompt.vi: Tìm đồ để làm mô hình ngày và đêm
+capacity: 3
+success_when: all_required_and_no_limit
+messages.start.en: Find a light, a sphere and a home marker.
+messages.start.vi: Em tìm một thứ chiếu sáng, một quả cầu và một dấu nhà em nhé.
+messages.full.en: No more room! Tap one to take it off.
+messages.full.vi: Hết chỗ rồi! Em chạm vào để bỏ ra nhé.
+messages.balanced.en: Great! Spin the sphere by the light. Day, then night!
+messages.balanced.vi: Tuyệt! Em xoay quả cầu cạnh ngọn đèn, sẽ thấy ngày rồi tới đêm.
+messages.has_limited.en: That one is flat, has corners, or gives no light.
+messages.has_limited.vi: Thứ đó dẹt, có góc, hoặc không chiếu sáng.
+messages.missing.tray_light_group.en: You still need something that shines.
+messages.missing.tray_light_group.vi: Em còn thiếu một thứ chiếu sáng.
+messages.missing.tray_ball_group.en: You still need a sphere, like Earth.
+messages.missing.tray_ball_group.vi: Em còn thiếu một quả cầu, như Trái Đất.
+messages.missing.tray_home_group.en: You still need a marker for your home.
+messages.missing.tray_home_group.vi: Em còn thiếu một dấu cho nhà em.
+
+#### group tray_light_group
+label.en: Shines like the Sun
+label.vi: Chiếu sáng như Mặt Trời
+color: vang_hoe
+role: required
+
+#### group tray_ball_group
+label.en: A sphere, like Earth
+label.vi: Quả cầu, như Trái Đất
+color: cham
+role: required
+
+#### group tray_home_group
+label.en: Marks your home
+label.vi: Đánh dấu nhà em
+color: do_son
+role: required
+
+#### group tray_not_model
+label.en: Not for this model
+label.vi: Không hợp mô hình
+color: nau_dat
+role: limit
+> Nhãn `limit` dạng "Not …" · "Không …", gọi tên loại, không gọi tên món bẫy. Dòng điều kiện sẽ là "Cần đủ Chiếu sáng như Mặt Trời, Quả cầu, như Trái Đất, Đánh dấu nhà em · Không hợp mô hình".
+
+#### item tray_lamp
+label.en: Desk lamp, switched on
+label.vi: Đèn bàn đang bật
+group: tray_light_group
+image.brief: [ảnh] Một cái đèn bàn đang bật, ánh sáng vàng ấm, đặt trên bàn trong phòng hơi tối, chụp ngang; không có nhãn hiệu, chữ, người. Từ khoá tìm ảnh (EN): desk lamp switched on dark room
+image.alt.en: A desk lamp shining in a dim room
+image.alt.vi: Đèn bàn sáng trong căn phòng tối
+
+#### item tray_disc
+label.en: Dish
+label.vi: Cái đĩa
+group: tray_not_model
+image.brief: [ảnh] Một cái đĩa sứ trắng trơn, tròn và dẹt, đặt trên bàn, cắt sát quanh đĩa; không có hoa văn, chữ, logo, người. Từ khoá tìm ảnh (EN): plain white plate table
+image.alt.en: A plain white dish
+image.alt.vi: Cái đĩa sứ trắng trơn
+> Designer 23/11 (sau tester lượt 1, C2): không có ảnh đĩa bay trơn hợp lệ (ảnh nào cũng in chữ thương hiệu), nên đổi sang cái đĩa sứ trắng; nhãn, brief, `alt` đổi theo. Vẫn là bẫy "tròn nhưng dẹt"; lời nhắn `has_limited` ("dẹt, có góc, hoặc không chiếu sáng") vẫn đúng. Nhãn EN là "Dish", không dùng "plate" (tester lượt 2): *Bề mặt Trái Đất* bài 5 dùng "plate" nghĩa mảng vỏ Trái Đất. Nhãn VI "Cái đĩa". Chạy lại `tts` EN, VI cho nhãn và `alt`.
+
+#### item tray_ball
+label.en: Ball
+label.vi: Quả bóng
+group: tray_ball_group
+image.brief: [ảnh] Một quả bóng cao su đen trơn có gân nổi, nằm trên bãi cỏ, chụp gần; không có chữ, logo, nhãn dán, người. Thẻ `q2_sphere`, từ `sphere` dùng lại. Từ khoá tìm ảnh (EN): black rubber ball grass plain
+image.alt.en: A round black rubber ball
+image.alt.vi: Quả bóng cao su đen tròn
+> Designer 23/11 (sau tester lượt 1, C2): ảnh `w1_ball` của *Bề mặt Trái Đất* có logo chữ, nên #7 dùng ảnh riêng; brief, `alt` đổi theo. Nhãn "Ball" · "Quả bóng" giữ.
+
+#### item tray_toy_house
+label.en: Toy house
+label.vi: Ngôi nhà đồ chơi
+group: tray_home_group
+image.brief: [ảnh] Một ngôi nhà đồ chơi (mô hình nhà búp bê) có mái, cửa sổ, vài cây đồ chơi phía trước, chụp ngang; không có chữ, logo, người. Từ khoá tìm ảnh (EN): toy house dollhouse model
+image.alt.en: A toy house with a roof and windows
+image.alt.vi: Ngôi nhà đồ chơi có mái và cửa sổ
+> Tester lượt 1 mục 8 (23/11): ảnh designer chọn là nhà búp bê khá lớn, không phải nhà "tí hon"; nhãn, brief, `alt` đổi theo ảnh, bỏ chữ "tiny" · "tí hon". Giữ nhóm "Đánh dấu nhà em": ngôi nhà đồ chơi là dấu "nhà em" trên mô hình, như ngôi nhà nhỏ của sơ đồ ô Học. Khoá giữ. Chạy lại `tts` EN, VI cho nhãn.
+
+#### item tray_fan
+label.en: Electric fan
+label.vi: Quạt điện
+group: tray_not_model
+image.brief: [ảnh] Một cái quạt điện đứng một màu, cánh quạt đang quay hơi mờ, đặt trong phòng; không có nhãn hiệu, chữ, người. Từ khoá tìm ảnh (EN): electric fan standing room
+image.alt.en: An electric fan with spinning blades
+image.alt.vi: Quạt điện cánh đang quay
+
+#### item tray_pomelo
+label.en: Pomelo
+label.vi: Quả bưởi
+group: tray_ball_group
+image.brief: [ảnh] Một quả bưởi xanh tròn đặt trên nền trơn, chụp ngang; không có nhãn dán, chữ, tay người. Từ khoá tìm ảnh (EN): pomelo fruit whole round
+image.alt.en: A round green pomelo
+image.alt.vi: Quả bưởi xanh tròn
+
+#### item tray_torch
+label.en: Torch, switched on
+label.vi: Đèn pin đang bật
+group: tray_light_group
+image.brief: [ảnh] Một cái đèn pin đang bật đặt trên bàn hoặc nền trơn, chùm sáng chiếu ra trong phòng tối; không có tay người, nhãn hiệu, chữ. Từ khoá tìm ảnh (EN): flashlight on beam dark
+image.alt.en: A torch shining a beam of light
+image.alt.vi: Đèn pin chiếu một chùm sáng
+
+#### item tray_box
+label.en: Cardboard box
+label.vi: Hộp các-tông
+group: tray_not_model
+image.brief: Dùng lại hình `w1_box` ở bài `be-mat-trai-dat/dat-va-nuoc-tren-trai-dat`. Từ khoá tìm ảnh (EN): cardboard box closed brown
+image.alt.en: A square box
+image.alt.vi: Cái hộp vuông
+
+#### item tray_sticker
+label.en: Push pin
+label.vi: Đinh ghim
+group: tray_home_group
+image.brief: [ảnh] Một cái đinh ghim đầu tròn màu đỏ cắm trên tờ giấy, chụp gần, nền trơn; không có chữ, tay người. Từ khoá tìm ảnh (EN): red push pin paper close up
+image.alt.en: A red push pin in paper
+image.alt.vi: Đinh ghim đầu đỏ cắm trên giấy
+> Designer 23/11: không có ảnh hợp lệ miếng dán tròn vàng; đổi nhãn theo ảnh đinh ghim. Vẫn đúng nhóm "Đánh dấu nhà em": cắm đinh ghim lên quả bóng, quả bưởi là đánh dấu chỗ em đứng trên mô hình. Khoá `tray_sticker` giữ để file chọn ảnh không đổi. Chạy lại `tts` EN, VI cho nhãn.
+
+## Quiz
+
+> Sáu câu, dễ tới khó. DOK q1 tới q6: 1, 1, 2, 2, 2, 3 (Discoverer hai, ba, một). Năm format: `single_choice` (q1), `fill_blank_bank` (q2), `multi_choice` (q3, hai đáp án đúng), `order_sequence` (q4), `true_false` (q5 Sai, q6 Sai). Mọi câu có hình ở câu hỏi; mọi lựa chọn, thẻ từ, thẻ xếp thứ tự có hình.
+> Kiểu hình: q1, q4 toàn hình giấy cắt; q2, q3, q5, q6 toàn ảnh chụp. Không câu nào hỏi chiều quay, không câu nào hỏi giờ.
+
+### q1
+id: 1fb5aa02-890a-44ae-a8f0-00788013ea35
+format: single_choice
+version: 1
+dok: 1
+prompt.en: Which picture shows day and night the right way?
+prompt.vi: Hình nào cho thấy ngày và đêm đúng nhất?
+image.brief: [hình vẽ] Giấy cắt style E (SK-065), dựng từ bộ mảnh chung: nền vũ trụ chàm sẫm có vài chấm sao; cung Mặt Trời lớn vàng hoè ở mép trái; chưa có Trái Đất. Không mũi tên, không chữ, không số. Câu q4 dùng lại hình này.
+image.alt.en: The Sun at the edge of dark space
+image.alt.vi: Mặt Trời ở mép vũ trụ tối
+hint.en: Think of a torch shining on a ball.
+hint.vi: Em nghĩ tới đèn pin chiếu vào quả bóng nhé.
+explanation_correct.en: The lit half has day; the dark half has night.
+explanation_correct.vi: Nửa sáng là ban ngày, nửa tối là ban đêm.
+explanation_wrong.en: Only the half facing the Sun is lit.
+explanation_wrong.vi: Chỉ nửa quay về phía Mặt Trời được chiếu sáng.
+> DOK 1: nhớ lại ý chính ba bằng hình. Ba lựa chọn là ba hình giấy cắt mới, cùng khung, cùng bộ mảnh, không có mái nhà vàng (khác `explore_halves`), nên đáp án không là hình duy nhất bé đã thấy. Hai lựa chọn sai **cố ý sai quy ước sáng tối** (`_topic.md`, Quy ước hình mục bảy). Gợi ý trỏ cảnh quen (đèn pin chiếu quả bóng), không trỏ tên ô.
+
+#### option q1_far
+correct: false
+feedback.en: Sunlight cannot reach the side facing away.
+feedback.vi: Ánh Mặt Trời không tới được nửa quay lưng lại.
+label.en: lit on the far side
+label.vi: sáng ở phía xa Mặt Trời
+image.brief: [hình vẽ] Giấy cắt style E (SK-065), cùng khung hình câu hỏi `q1`, cố ý sai quy ước: Trái Đất (bộ mảnh chung) nhìn từ trên, nửa phải (quay lưng với Mặt Trời) tô giấy sáng, nửa trái (quay về Mặt Trời) tô chàm sẫm; không có mái nhà. Không mũi tên, không chữ, không số, không châu lục thật.
+image.alt.en: Earth lit on the side away from the Sun
+image.alt.vi: Trái Đất sáng ở phía quay lưng với Mặt Trời
+
+#### option q1_right
+correct: true
+label.en: lit on the Sun's side
+label.vi: sáng ở phía Mặt Trời
+image.brief: [hình vẽ] Giấy cắt style E (SK-065), cùng khung hình câu hỏi `q1`: Trái Đất (bộ mảnh chung) nhìn từ trên, nửa trái (quay về Mặt Trời) tô giấy sáng, nửa phải tô chàm sẫm; không có mái nhà (khác `explore_halves`). Không mũi tên, không chữ, không số, không châu lục thật.
+image.alt.en: Earth lit on the side facing the Sun
+image.alt.vi: Trái Đất sáng ở phía quay về Mặt Trời
+
+#### option q1_all
+correct: false
+feedback.en: The Sun can light only one half at once.
+feedback.vi: Mỗi lúc, Mặt Trời chỉ chiếu sáng được một nửa.
+label.en: lit all over
+label.vi: sáng khắp mọi phía
+image.brief: [hình vẽ] Giấy cắt style E (SK-065), cùng khung hình câu hỏi `q1`, cố ý sai quy ước: cả quả cầu Trái Đất tô giấy sáng, không có nửa tối; không có mái nhà. Không mũi tên, không chữ, không số, không châu lục thật.
+image.alt.en: Earth lit all over
+image.alt.vi: Trái Đất sáng khắp mọi phía
+
+### q2
+id: d2ace428-5eb6-494e-9374-d5dcc5253f10
+format: fill_blank_bank
+version: 1
+dok: 1
+prompt.en: Pick the missing word
+prompt.vi: Chọn từ còn thiếu
+image.brief: Dùng lại hình `surface` ở bài `be-mat-trai-dat/dat-va-nuoc-tren-trai-dat`. Từ khoá tìm ảnh (EN): Earth from space Africa
+image.alt.en: Earth seen from space
+image.alt.vi: Trái Đất nhìn từ vũ trụ
+sentence.en: Earth is a giant {1}, round on every side.
+sentence.vi: Trái Đất là một {1} khổng lồ, tròn đều mọi phía.
+answers: q2_sphere
+hint.en: Think of something you can roll any way.
+hint.vi: Em nghĩ tới vật lăn được theo mọi hướng nhé.
+explanation_correct.en: A sphere stays round, whichever way you turn it.
+explanation_correct.vi: Quả cầu xoay hướng nào cũng tròn.
+explanation_wrong.en: Earth is a sphere, round like a ball.
+explanation_wrong.vi: Trái Đất là một quả cầu, tròn như quả bóng.
+> Câu Từ mới (SK-047): ô trống là từ core `sphere`; câu không chứa gốc từ "sphere". Ba thẻ cùng là danh từ chỉ vật, số ít, cùng là ảnh chụp. Cúc áo là bẫy có chủ ý: ảnh Trái Đất từ vũ trụ là một hình tròn, cúc áo cũng tròn, nhưng dẹt; câu nói "round on every side" để chỉ quả cầu đúng. Câu VI đọc xuôi với cả ba thẻ ("một quả cầu khổng lồ", "một cái hộp khổng lồ", "một cái cúc áo khổng lồ").
+> Không dùng chữ "plate" ở câu này (cả bài cũng vậy: món kệ cái đĩa có nhãn EN "Dish"): *Bề mặt Trái Đất* bài 5 dạy "plate" nghĩa là mảng vỏ Trái Đất. Không dùng đồng xu (luôn có chữ, số).
+
+#### bank q2_box
+label.en: box
+label.vi: cái hộp
+feedback.en: A box has flat sides and sharp corners.
+feedback.vi: Cái hộp có mặt phẳng và góc nhọn.
+image.brief: Dùng lại hình `w1_box` ở bài `be-mat-trai-dat/dat-va-nuoc-tren-trai-dat`. Từ khoá tìm ảnh (EN): cardboard box closed brown
+image.alt.en: A square box
+image.alt.vi: Cái hộp vuông
+
+#### bank q2_sphere
+label.en: sphere
+label.vi: quả cầu
+image.brief: Dùng lại hình `tray_ball`. Từ khoá tìm ảnh (EN): black rubber ball grass plain
+image.alt.en: A round black rubber ball
+image.alt.vi: Quả bóng cao su đen tròn
+
+#### bank q2_button
+label.en: button
+label.vi: cái cúc áo
+feedback.en: A button is round, but flat and thin.
+feedback.vi: Cúc áo tròn, nhưng dẹt và mỏng.
+image.brief: [ảnh] Một cái cúc áo to, tròn, dẹt, bằng gỗ hoặc nhựa một màu, có bốn lỗ nhỏ, chụp hơi nghiêng để thấy rõ cúc mỏng, nền trơn; không có chữ, logo, tay người. Từ khoá tìm ảnh (EN): large flat button wooden
+image.alt.en: A flat, round button
+image.alt.vi: Cái cúc áo tròn, dẹt
+
+### q3
+id: 000f5a84-469c-4191-978a-0acaee3f49ea
+format: multi_choice
+version: 1
+dok: 2
+prompt.en: Which ones happen because Earth spins?
+prompt.vi: Những điều nào xảy ra vì Trái Đất tự quay?
+instruction.en: Pick all the right answers.
+instruction.vi: Chọn tất cả đáp án đúng
+image.brief: Dùng lại hình `surface` ở bài `be-mat-trai-dat/dat-va-nuoc-tren-trai-dat`. Từ khoá tìm ảnh (EN): Earth from space Africa
+image.alt.en: Earth seen from space
+image.alt.vi: Trái Đất nhìn từ vũ trụ
+hint.en: Think what comes back every single day.
+hint.vi: Em nghĩ xem điều gì lặp lại mỗi ngày nhé.
+explanation_correct.en: Each spin brings a sunrise and a night.
+explanation_correct.vi: Mỗi vòng quay mang tới một lần Mặt Trời mọc và một đêm.
+explanation_wrong.en: Sunrise and night come with every spin of Earth.
+explanation_wrong.vi: Mặt Trời mọc và màn đêm đến theo mỗi vòng quay của Trái Đất.
+> DOK 2: phân loại bốn cảnh mới theo ý chính hai (điều lặp lại theo mỗi vòng tự quay). **Hai đáp án đúng** (bảng `multi_choice` ở `_topic.md`). Mưa là bẫy (lúc ngày, lúc đêm, không theo vòng quay); lá đổi màu là bẫy dẫn sang bài hai (đổi theo năm, không theo ngày). Bốn ảnh chụp cùng cỡ cảnh.
+
+#### option q3_sunrise
+correct: true
+label.en: a sunrise
+label.vi: Mặt Trời mọc
+image.brief: Dùng lại hình `explore_rise`. Từ khoá tìm ảnh (EN): sunrise horizon sea sun disc
+image.alt.en: The Sun coming up over the horizon
+image.alt.vi: Mặt Trời nhô lên ở chân trời
+
+#### option q3_rain
+correct: false
+feedback.en: Rain falls from clouds, by day or by night.
+feedback.vi: Mưa rơi từ mây, lúc ngày hay lúc đêm cũng có.
+label.en: a rain shower
+label.vi: cơn mưa rào
+image.brief: Dùng lại hình `q1_rain` ở bài `be-mat-trai-dat/nui-lua`. Từ khoá tìm ảnh (EN): heavy rain house garden
+image.alt.en: Heavy rain falling
+image.alt.vi: Mưa to đang rơi
+
+#### option q3_night
+correct: true
+label.en: night falling
+label.vi: màn đêm buông xuống
+image.brief: [ảnh] Đồi hoặc cánh đồng lúc trời vừa tối hẳn: bầu trời xanh thẫm, vài ngôi sao đầu tiên, viền đồi đen; không có Mặt Trăng to, không đèn thành phố, không người, không chữ; không thấy dải Ngân Hà rõ nét. Bài hai (hình câu q1), bài ba (hình câu q5), bài bốn (hình câu w1, q4) dùng lại ảnh này. Từ khoá tìm ảnh (EN): night falls hills first stars dusk
+image.alt.en: Hills under a dark blue sky
+image.alt.vi: Đồi dưới bầu trời xanh thẫm
+
+#### option q3_autumn
+correct: false
+feedback.en: Leaves change over months, not in one day.
+feedback.vi: Lá đổi màu qua nhiều tháng, không phải trong một ngày.
+label.en: leaves turning gold
+label.vi: lá chuyển vàng
+image.brief: [ảnh] Hàng cây lá chuyển vàng, đỏ vào mùa thu bên đường hoặc ven rừng, trời trong; không có người, xe, biển hiệu, chữ. Bài hai dùng lại (ô Học `explore_seasons`, kệ Chơi, câu w2, câu q4). Từ khoá tìm ảnh (EN): autumn trees yellow red leaves
+image.alt.en: Trees with yellow and red leaves
+image.alt.vi: Hàng cây lá vàng, lá đỏ
+
+### q4
+id: b13445db-02e2-4915-8c0f-4f0d2eb3fb91
+format: order_sequence
+version: 1
+dok: 2
+prompt.en: Put one spin in order, starting at sunrise.
+prompt.vi: Xếp một vòng quay theo thứ tự, bắt đầu từ lúc Mặt Trời mọc.
+image.brief: Dùng lại hình `q1`.
+image.alt.en: The Sun at the edge of dark space
+image.alt.vi: Mặt Trời ở mép vũ trụ tối
+answer: q4_into_light, q4_facing, q4_into_dark, q4_away
+hint.en: Day comes after sunrise, and night after sunset.
+hint.vi: Mặt Trời mọc rồi mới tới ban ngày, lặn rồi mới tới ban đêm.
+explanation_correct.en: Sunrise, midday, sunset, then night, as Earth spins.
+explanation_correct.vi: Trái Đất quay: Mặt Trời mọc, giữa trưa, Mặt Trời lặn, rồi tới đêm.
+explanation_wrong.en: Sunrise, then midday, then sunset, then midnight.
+explanation_wrong.vi: Mặt Trời mọc, rồi giữa trưa, rồi Mặt Trời lặn, rồi nửa đêm.
+> DOK 2: áp dụng ý chính hai, ba vào mô hình. Bốn thẻ là bốn khung của `explore_spin` cắt riêng, chỉ khác chỗ mái nhà vàng; nhãn tả chỗ của mái nhà so với vùng sáng, bé phải nối "vừa quay vào vùng sáng" với Mặt Trời mọc, "quay về phía Mặt Trời" với giữa trưa. Câu hỏi cho sẵn mốc đầu (Mặt Trời mọc), nên không hỏi chiều quay. Thẻ trong file không theo thứ tự đúng. `order_sequence` không có `feedback`; app đọc `hint`.
+> [Nghe thử] câu VI giải thích có dấu hai chấm.
+
+#### item q4_away
+label.en: facing away from the Sun
+label.vi: quay lưng với Mặt Trời
+image.brief: [hình vẽ] Giấy cắt style E (SK-065): khung bốn của `explore_spin`, xuất bản vuông riêng cho thẻ (phiên chính 23/11: Trái Đất to hơn, chỉ còn mép cung Mặt Trời ở trái): Trái Đất nhìn từ trên, nửa trái sáng, nửa phải chàm; ngôi nhà nhỏ vàng hoè ở chính giữa mép phải, trong vùng tối. Bốn thẻ câu q4 cùng khung, cùng cỡ. Không mũi tên, không chữ, không số.
+image.alt.en: The house in the middle of the dark
+image.alt.vi: Ngôi nhà ở giữa vùng tối
+
+#### item q4_facing
+label.en: facing the Sun
+label.vi: quay về phía Mặt Trời
+image.brief: [hình vẽ] Giấy cắt style E (SK-065): khung hai của `explore_spin`, cắt riêng thành thẻ vuông: như `q4_away` nhưng mái nhà vàng hoè ở chính giữa mép trái, trong vùng sáng. Không mũi tên, không chữ, không số.
+image.alt.en: The house in the middle of the light
+image.alt.vi: Ngôi nhà ở giữa vùng sáng
+
+#### item q4_into_light
+label.en: turning into the light
+label.vi: đang quay vào vùng sáng
+image.brief: [hình vẽ] Giấy cắt style E (SK-065): khung một của `explore_spin`, cắt riêng thành thẻ vuông: như `q4_away` nhưng mái nhà vàng hoè ở mép trên, đúng chỗ ranh sáng tối. Không mũi tên, không chữ, không số.
+image.alt.en: The house at the top edge of the light
+image.alt.vi: Ngôi nhà ở mép trên vùng sáng
+
+#### item q4_into_dark
+label.en: turning into the dark
+label.vi: đang quay vào vùng tối
+image.brief: [hình vẽ] Giấy cắt style E (SK-065): khung ba của `explore_spin`, cắt riêng thành thẻ vuông: như `q4_away` nhưng mái nhà vàng hoè ở mép dưới, đúng chỗ ranh sáng tối. Không mũi tên, không chữ, không số.
+image.alt.en: The house at the bottom edge of the light
+image.alt.vi: Ngôi nhà ở mép dưới vùng sáng
+
+### q5
+id: 8e39856d-18fe-4358-867b-a2ee4508a20d
+format: true_false
+version: 1
+dok: 2
+prompt.en: When it is day in Vietnam, it is day everywhere.
+prompt.vi: Khi ở Việt Nam là ban ngày, khắp nơi trên Trái Đất cũng là ban ngày.
+image.brief: [ảnh] Cánh đồng lúa xanh ở Việt Nam giữa trưa nắng, trời xanh, ít mây; không thấy đĩa Mặt Trời chói trong khung; người (nếu có) ở rất xa, không nhận ra mặt; không có chữ, biển hiệu. Từ khoá tìm ảnh (EN): rice field midday Vietnam sunny
+image.alt.en: Green rice fields on a sunny day
+image.alt.vi: Cánh đồng lúa xanh ngày nắng
+answer: false
+hint.en: Think of lunchtime in Australia and in Europe.
+hint.vi: Em nghĩ tới lúc ăn trưa ở nước Úc và ở châu Âu nhé.
+explanation_correct.en: Only half of Earth has day at any time.
+explanation_correct.vi: Mỗi lúc chỉ một nửa Trái Đất là ban ngày.
+explanation_wrong.en: When Vietnam has day, the Americas have night.
+explanation_wrong.vi: Khi Việt Nam là ban ngày, châu Mỹ đang là ban đêm.
+feedback_true.en: The half facing away from the Sun has night.
+feedback_true.vi: Nửa quay lưng với Mặt Trời đang là ban đêm.
+> DOK 2: áp dụng ý chính ba vào nơi bé sống. Đây cũng là câu "Em nghĩ sao?" đề xuất cho đầu bài (Ghi chú cho dev); bài tám hỏi lại ở Khởi động. Gợi ý trỏ ví dụ ba của ô Hai nửa (bằng chứng ở nơi khác), không trỏ ví dụ Việt Nam, châu Mỹ (sẽ gần như nói đáp án). Câu khẳng định, đáp án Sai; `explanation_correct` đứng một mình được.
+> Gợi ý VI nói "lúc ăn trưa", không nói "giờ" (SK-065 bài 1).
+
+### q6
+id: 931f28c8-8102-48e8-8323-4b6d40ba45d7
+format: true_false
+version: 1
+dok: 3
+misconception: sun_moves_around_earth
+prompt.en: Is Na right?
+prompt.vi: Na nói đúng không?
+instruction.en: Challenge: check Na's idea
+instruction.vi: Thử thách: kiểm tra ý của Na
+statement.en: The Sun crosses our sky, so it goes around Earth.
+statement.vi: Mặt Trời đi ngang bầu trời, vậy là Mặt Trời đi quanh Trái Đất.
+speaker: na
+labels.true.en: Yes
+labels.true.vi: Na đúng
+labels.false.en: No
+labels.false.vi: Na chưa đúng
+answer: false
+image.brief: [ảnh] Mặt Trời lặn sát chân trời, thấy rõ đĩa Mặt Trời màu cam, trời cam đỏ, trên biển hoặc đồng bằng; không có người, thuyền gần, chữ; khác cảnh của `explore_rise` (một ảnh biển thì ảnh kia là đồng bằng). Từ `west` dùng lại; bài ba dùng lại (lựa chọn `q3_sunset`). Từ khoá tìm ảnh (EN): sunset sun disc horizon orange
+image.alt.en: The Sun going down, orange and low
+image.alt.vi: Mặt Trời lặn, đỏ cam, sát chân trời
+hint.en: Think of trees seen from a moving train.
+hint.vi: Em nghĩ tới hàng cây nhìn từ con tàu đang chạy nhé.
+explanation_correct.en: Earth spins, so the Sun only seems to move.
+explanation_correct.vi: Trái Đất tự quay nên Mặt Trời chỉ như đang di chuyển.
+explanation_wrong.en: Earth is spinning. The Sun only seems to move.
+explanation_wrong.vi: Trái Đất đang quay. Mặt Trời chỉ như đang di chuyển.
+feedback_true.en: From a moving train, still trees seem to move.
+feedback_true.vi: Ngồi trên tàu đang chạy, hàng cây đứng yên mà như đang chạy.
+> DOK 3: bắt lỗi một lập luận (vế đầu đúng: mình thấy Mặt Trời đi ngang bầu trời; kết luận sai: vậy Mặt Trời đi quanh Trái Đất). Bé phải dùng ô Như đang đi và cách so sánh với con tàu. Lời Na mười từ EN; cả màn khoảng hai mươi hai từ EN (câu hỏi bốn, hướng dẫn năm, lời Na mười, hai nhãn hai, cộng một).
+> `explanation_correct` đúng chữ `correction` của `sun_moves_around_earth`, đứng một mình được (thẻ "Ý sai → Ý đúng"). Hình là tình huống (Mặt Trời thấp trên trời), không phải bằng chứng.
+
+## Từ vựng
+
+### sphere
+id: a55e60e5-e1c8-451c-a111-05b2d26f586d
+tier: core
+term.en: sphere
+term.vi: quả cầu
+example.en: A ball is a sphere, and so is Earth.
+example.vi: Quả bóng là một quả cầu, Trái Đất cũng vậy.
+image.brief: Dùng lại hình `tray_ball`. Từ khoá tìm ảnh (EN): black rubber ball grass plain
+image.alt.en: A round black rubber ball
+image.alt.vi: Quả bóng cao su đen tròn
+
+### space
+id: a8244d74-e79e-4921-bb0b-2434c9bd49ae
+tier: core
+term.en: space
+term.vi: vũ trụ
+example.en: Earth, the Sun and the Moon are in space.
+example.vi: Trái Đất, Mặt Trời và Mặt Trăng ở trong vũ trụ.
+image.brief: Dùng lại hình `surface` ở bài `be-mat-trai-dat/dat-va-nuoc-tren-trai-dat`. Từ khoá tìm ảnh (EN): Earth from space Africa
+image.alt.en: Earth seen from space
+image.alt.vi: Trái Đất nhìn từ vũ trụ
+
+### spin
+id: f8d465bb-9118-4130-b8a4-7e1e346f1e8e
+tier: core
+term.en: spin
+term.vi: tự quay
+example.en: Earth spins like a top, all day and night.
+example.vi: Trái Đất tự quay như con quay, suốt ngày đêm.
+image.brief: [ảnh] Một con quay gỗ (con cù) đang xoay tít trên nền gạch hoặc nền đất, chụp gần, hơi nhoè vì quay; không có tay người, không có chữ, hình in. Từ khoá tìm ảnh (EN): wooden spinning top spinning
+image.alt.en: A wooden top spinning on the floor
+image.alt.vi: Con quay gỗ đang xoay trên nền
+> Ôn có chủ ý: *Mùa mưa bão* (#5 bài 3) có từ `spin` nghĩa "xoay tròn" (gió bão); bài này dùng nghĩa Trái Đất tự quay. Câu ví dụ là cách so sánh, không nói Trái Đất lắc lư như con quay.
+
+### east
+id: 009fab2c-5531-4821-ba57-2cd9acf7d67a
+tier: extra
+term.en: east
+term.vi: phía đông
+example.en: The Sun rises in the east.
+example.vi: Mặt Trời mọc ở phía đông.
+image.brief: Dùng lại hình `explore_rise`. Từ khoá tìm ảnh (EN): sunrise horizon sea sun disc
+image.alt.en: The Sun coming up over the horizon
+image.alt.vi: Mặt Trời nhô lên ở chân trời
+
+### west
+id: 52ddc671-1427-42f4-b8a0-3023e257b2fc
+tier: extra
+term.en: west
+term.vi: phía tây
+example.en: The Sun sets in the west.
+example.vi: Mặt Trời lặn ở phía tây.
+image.brief: Dùng lại hình `q6`. Từ khoá tìm ảnh (EN): sunset sun disc horizon orange
+image.alt.en: The Sun going down, orange and low
+image.alt.vi: Mặt Trời lặn, đỏ cam, sát chân trời
+
+## Thưởng
+
+### earth_from_space_card
+id: ddb53cab-bd19-42f3-a572-35e49473b260
+set: solar_system
+rarity: common
+name.en: Earth from space
+name.vi: Trái Đất nhìn từ vũ trụ
+tag.en: Half day, half night
+tag.vi: Nửa ngày, nửa đêm
+fact.en: From space, you can see where day meets night.
+fact.vi: Từ vũ trụ, có thể thấy rõ chỗ ngày gặp đêm.
+image.brief: [ảnh] Trái Đất chụp từ vũ trụ, thấy rõ một nửa sáng, một nửa chìm trong đêm, đường ranh ngày đêm cong qua giữa quả cầu; ưu tiên ảnh vệ tinh thời tiết của NOAA (GOES, phạm vi công cộng) quay về châu Mỹ và Đại Tây Dương; không thấy vùng Đông Nam Á kể cả ở mép; không có chữ, đường biên giới, logo, khung ngày giờ (cắt bỏ nếu có). Khác ảnh `surface` (ảnh đó sáng cả quả cầu). Từ khoá tìm ảnh (EN): Earth from space day night terminator GOES
+image.alt.en: Earth from space, half in sunlight, half in night
+image.alt.vi: Trái Đất từ vũ trụ, nửa sáng, nửa chìm trong đêm
+> [CẦN KIỂM] Ảnh vệ tinh thời tiết chụp cả quả cầu lúc sáng sớm hay chiều tối thấy được đường ranh ngày đêm; ảnh NOAA là phạm vi công cộng (đọc credit trang gốc).
+> Bộ mới `set: solar_system` (SK-065 Quyết định 6); key không trùng thẻ đã có.
+
+## Ghi chú cho hoạ sĩ
+
+- **Hình giấy cắt style E (mười, SK-065 mục E, Quyết định 1–3):** ô Học `explore_halves` (khung ngày của mẫu đã duyệt) và `explore_spin` (chuỗi ba khung đã duyệt cộng một khung "vừa quay vào vùng sáng" đặt trước, thành bốn khung) là **sơ đồ mẫu ngày và đêm**; dấu "chỗ em đứng" là ngôi nhà nhỏ vàng hoè (phiên chính chốt 23/11); hình câu hỏi `q1` (câu q4 dùng lại); ba lựa chọn câu q1 (`q1_right`, `q1_far`, `q1_all`; hai lựa chọn sai cố ý sai quy ước sáng tối); bốn thẻ câu q4 (bốn khung của `explore_spin` cắt riêng).
+  - Bộ mảnh chung: nền vũ trụ chàm sẫm có vài chấm sao; cung Mặt Trời vàng hoè ở **mép trái**; Trái Đất nhìn từ trên (biển xanh, mảng đất xanh lá tròn méo không giống châu lục thật nào, dải mây trắng); nửa sáng tô giấy sáng, nửa tối chàm sẫm; mái nhà nhỏ vàng hoè là dấu "chỗ em đứng".
+  - Vị trí mái nhà theo chiều quay thật (nhìn từ trên cực Bắc, Mặt Trời bên trái): Mặt Trời mọc ở mép trên, giữa trưa ở giữa mép trái, Mặt Trời lặn ở mép dưới, nửa đêm ở giữa mép phải.
+  - Không mũi tên, không chữ, không số, không trục, không cực, không bản đồ, không bờ biển, không mặt người lên Mặt Trời. Ô nào thấy không đọc được nếu thiếu mũi tên thì ghi lệch vào ticket, không tự thêm.
+- **Ảnh mới cần tìm (mười ba):** ô Học `explore_rise` (bình minh), `explore_seems` (cảnh ngoài cửa sổ tàu); kệ Chơi: đèn bàn đang bật, cái đĩa sứ trắng, ngôi nhà đồ chơi, quạt điện, quả bưởi, đèn pin đang bật, đinh ghim; thẻ q2: cúc áo; câu q3: đồi lúc trời vừa tối (`q3_night`), hàng cây mùa thu (`q3_autumn`); câu q5: cánh đồng lúa giữa trưa; câu q6: Mặt Trời lặn; từ `spin`: con quay gỗ; thẻ `earth_from_space_card`. (Mười sáu ảnh nếu đếm cả ba ảnh câu q5, q6 và thẻ.)
+- **Ảnh Trái Đất:** dùng lại `surface` của *Bề mặt Trái Đất* bài 1 (đã kiểm không thấy vùng Đông Nam Á). Ảnh thẻ thưởng (Trái Đất nửa sáng nửa tối) quay về châu Mỹ, Đại Tây Dương, không thấy Đông Nam Á kể cả ở mép.
+- **Bình minh và hoàng hôn:** `explore_rise` (Mặt Trời mọc) và `q6` (Mặt Trời lặn) không đứng chung một câu hay một kệ; một ảnh trên biển thì ảnh kia trên đồng bằng để khác nhau rõ.
+- **Không có người nhìn thẳng vào Mặt Trời** trong mọi ảnh; không chụp Mặt Trời chói trắng cả khung.
+- **Dùng lại từ bài khác:** *Bề mặt Trái Đất* bài 1 `surface`, `model`, `w1_box` (`explore_globe`, `w1_ball` đã thay bằng ảnh riêng không chữ của #7, designer 23/11); *Núi lửa* `q1_rain`; *Đá và đất* bài 14 `explore_two_parts`.
+- **Dùng lại trong bài:** `explore_rise` (câu w3, lựa chọn `q3_sunrise`, từ `east`), `q1` (hình câu q4), `q6` (từ `west`), `tray_ball` (thẻ `q2_sphere`, từ `sphere`), `w1_box` (lựa chọn `w2_box`, món kệ `tray_box`, thẻ `q2_box`), `surface` (hình câu w2, q2, q3, ô `explore_ball`, từ `space`).
+- **Bài sau dùng lại ảnh của bài này:** `explore_rise` (bài 2, 3), `q6` (bài 3), `q3_night` (bài 2, 3, 4), `q3_autumn` (bài 2), `explore_spin` (bài 2 câu w1).
+- **Màu:** Học: Mọc và lặn `vang_hoe`, Quả cầu `cham`, Tự quay `do_son`, Hai nửa `gi_dong`, Như đang đi `nau_dat`. Chơi: Chiếu sáng như Mặt Trời `vang_hoe`, Quả cầu như Trái Đất `cham`, Đánh dấu nhà em `do_son`, nhóm `limit` `nau_dat`.
+
+## Ghi chú cho dev
+
+- **Block và format:**
+  - Học: `explore_groups` (`explore`, năm nhóm), `word_list` (`new_words`, ba từ core: sphere, space, spin).
+  - Chơi: `build_tray` (`tray`): ba chỗ, ba nhóm `required` mỗi nhóm hai món, một nhóm `limit` ba món, chín món.
+  - Khởi động: `true_false` (w1 Đúng, w3 Sai), `single_choice` (w2). DOK 1. w1 `recall_from.lesson` trỏ `da-va-dat/xuong-toi-loi-trai-dat`, w2 trỏ `be-mat-trai-dat/dat-va-nuoc-tren-trai-dat` (cả hai đã có id); w3 `prior_knowledge`.
+  - Quiz: `single_choice` (q1), `fill_blank_bank` (q2), `multi_choice` (q3, bốn lựa chọn, hai đúng), `order_sequence` (q4, bốn thẻ), `true_false` (q5 Sai; q6 Sai, `speaker: na`, `misconception: sun_moves_around_earth`). Năm format. DOK 1, 1, 2, 2, 2, 3.
+- **Tham chiếu:** `topic: he-mat-troi` → `topic_id`; `misconception: sun_moves_around_earth` → `misconception_id` (key mới ở `_topic.md`, chạy `ids` cho `_topic.md` trước). Bài hai trỏ bài này ở câu w1.
+- **Câu "Em nghĩ sao?"** (đề xuất schema v1.1 `think_first`, SK-065 bài 1):
+  - Câu hỏi: "When it is day here, is it day everywhere?" · "Khi ở đây là ban ngày, mọi nơi trên Trái Đất có đều là ban ngày không?"
+  - Lựa chọn: "Yes, everywhere" · "Có, ở mọi nơi"; "No, some places have night" · "Không, có nơi đang là đêm"; "I am not sure" · "Em chưa chắc".
+  - Chưa có schema thì câu q5 kiểm đúng ý này sau bài học; bài tám hỏi lại ở Khởi động bằng một câu thường.
+- **Màn Chơi, ví dụ để kiểm:**
+  - chạm Đèn bàn đang bật, Quả bóng, Ngôi nhà đồ chơi → đạt;
+  - chạm Cái đĩa → `has_limited`;
+  - chạm Đèn bàn đang bật, Đèn pin đang bật, Quả bưởi (thiếu dấu nhà) → `missing.tray_home_group`; chạm Đinh ghim → `full`; bỏ Đèn pin, đặt Đinh ghim → đạt.
+- **Dòng điều kiện màn Chơi:** "Cần đủ Chiếu sáng như Mặt Trời, Quả cầu, như Trái Đất, Đánh dấu nhà em · Không hợp mô hình".
+- **Số từ EN trên một màn:** Học khoảng ba mươi sáu từ (mục tiêu chín, hướng dẫn ba, năm nhãn chín, câu dài nhất mười, ô Từ mới năm), hơi quá ba mươi như #5 bài 2 (năm ô). Quiz nhiều chữ nhất: q6 (khoảng hai mươi hai), q4 (câu hỏi tám, bốn nhãn mười bốn, gợi ý chín).
+- **Từ EN có thể ngoài Starters/Movers:** sphere, space, spin, globe, model, surface, horizon (chỉ ở `alt`), inner core, torch, pomelo, sticker, flying disc, button, lunchtime, midday, the Americas, Australia, Europe.
+- **Giọng đọc:** chuỗi VI không chữ số, không ký hiệu, không dấu "—". Nghe thử VI "nước Úc", "châu Mỹ", "con cù" (chỉ ở brief), câu giải thích q4 có dấu hai chấm. Nghe thử EN "sphere", "pomelo", "torch".
+- **Bộ thẻ:** `set: solar_system` (bộ mới); ios-dev thêm khoá `collectible.set.solar_system` (SK-065 mục I).

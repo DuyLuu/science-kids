@@ -1,0 +1,278 @@
+{
+  "note": "SK-065 bài 7. Designer (agent, đợt 2: bài 5–8) chọn 23/11/2026, chờ Duy duyệt. Ảnh nguồn chỉ CC0, Public domain, PDM, CC BY (ESO, NOIRLab, IAU OAE ghi CC BY 4.0), đã mở trang gốc.",
+  "images": {
+    "w1": {
+      "same_as": "explore_far_suns",
+      "lesson": "he-mat-troi/mat-troi-la-ngoi-sao-gan-ta-nhat"
+    },
+    "w1.w1_jupiter": {
+      "same_as": "tray_jupiter",
+      "lesson": "he-mat-troi/cac-hanh-tinh-da"
+    },
+    "w1.w1_saturn": {
+      "same_as": "explore_saturn",
+      "lesson": "he-mat-troi/cac-hanh-tinh-khong-lo"
+    },
+    "w1.w1_mars": {
+      "same_as": "explore_mars",
+      "lesson": "he-mat-troi/cac-hanh-tinh-da"
+    },
+    "w2": {
+      "same_as": "q1",
+      "lesson": "he-mat-troi/trai-dat-tu-quay-ngay-va-dem"
+    },
+    "w2.w2_spin": {
+      "same_as": "explore_spin",
+      "lesson": "he-mat-troi/trai-dat-tu-quay-ngay-va-dem"
+    },
+    "w2.w2_orbit": {
+      "same_as": "explore_orbit",
+      "lesson": "he-mat-troi/trai-dat-quay-quanh-mat-troi-mot-nam"
+    },
+    "w2.w2_system": {
+      "same_as": "explore_system",
+      "lesson": "he-mat-troi/trai-dat-quay-quanh-mat-troi-mot-nam"
+    },
+    "w3": {
+      "same_as": "explore_rock",
+      "lesson": "khung-long/vi-sao-khung-long-bien-mat"
+    },
+    "learn.explore.explore_night_sky": {
+      "same_as": "explore_far_suns",
+      "lesson": "he-mat-troi/mat-troi-la-ngoi-sao-gan-ta-nhat"
+    },
+    "learn.explore.explore_comet": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Comet_McNaught_at_Paranal.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Comet_McNaught_at_Paranal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Comet McNaught at Paranal",
+      "author": "ESO/Sebastian Deiries",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "note": "Sao chổi McNaught trên chân trời lúc chạng vạng (ESO/Sebastian Deiries, CC BY 4.0): đầu sáng, đuôi dài toả một phía; mép dưới là mặt đất tối; không người, không chữ."
+    },
+    "learn.explore.explore_shooting_star": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:The_Geminid_Fireball_(ann23043v).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/51/The_Geminid_Fireball_%28ann23043v%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "The Geminid Fireball (ann23043v)",
+      "author": "Jianfeng Dai/IAU OAE ( CC BY 4.0 )",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "crop": {
+        "left": 0,
+        "top": 0.03,
+        "width": 1,
+        "height": 0.55
+      },
+      "note": "Một vệt sao băng thẳng trên trời đêm đầy sao, mép dưới là đồi in đen (Jianfeng Dai/IAU OAE, CC BY 4.0). Cắt bỏ mặt hồ và đốm đèn ở bờ."
+    },
+    "learn.explore.explore_meteorite": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Miller_Range,_Antarctica_-_Meteorite_(1).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Miller_Range%2C_Antarctica_-_Meteorite_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Miller Range, Antarctica - Meteorite (1)",
+      "author": "NASA/Cindy Evans",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Miller_Range,_Antarctica_-_Meteorite_(1).jpg",
+      "crop": {
+        "left": 0.25,
+        "top": 0.58,
+        "width": 0.4,
+        "height": 0.42
+      },
+      "note": "Thiên thạch trên tuyết ở dãy Miller, châu Nam Cực (NASA/Cindy Evans, nhân viên NASA, PD). Cắt bỏ găng tay, thẻ số và thước đo ở trên; mép trên hòn đá bị cắt một chút. Không dùng ảnh 'Meteorite (2)': credit người ngoài NASA, Flickr gốc ghi CC BY-NC."
+    },
+    "learn.explore.explore_crater": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Barringer_Crater_aerial_photo_by_USGS.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Barringer_Crater_aerial_photo_by_USGS.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Barringer Crater aerial photo by USGS",
+      "author": "USGS/D. Roddy",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Barringer_Crater_aerial_photo_by_USGS.jpg",
+      "crop": {
+        "left": 0.18,
+        "top": 0.42,
+        "width": 0.6,
+        "height": 0.56
+      },
+      "note": "Hố Meteor Crater (bang A-ri-dô-na) chụp từ máy bay (USGS/D. Roddy, PD). Cắt sát lòng hố và vành, bỏ phần lớn đồng bằng và núi xa; không thấy toà nhà, bãi xe ở mép."
+    },
+    "tray.tray_comet": {
+      "same_as": "learn.explore.explore_comet"
+    },
+    "tray.tray_lightning": {
+      "same_as": "explore_lightning",
+      "lesson": "thoi-tiet-va-thien-tai/giong-sam-va-set"
+    },
+    "tray.tray_fireball": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Zdar_nad_Sazavou_fireball_(fireball_zdar-cc).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Zdar_nad_Sazavou_fireball_%28fireball_zdar-cc%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Zdar nad Sazavou fireball (fireball zdar-cc)",
+      "author": "Astronomical Institute of the Czech Academy of Sciences.",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "note": "Sao băng rất sáng, vệt dày loé trắng xanh trên trời chạng vạng, mép dưới có cây in tối (Astronomical Institute of the Czech Academy of Sciences, CC BY 4.0); ảnh mắt cá nên chân trời cong."
+    },
+    "tray.tray_meteorite": {
+      "same_as": "learn.explore.explore_meteorite"
+    },
+    "tray.tray_fireworks": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Fireworks_in_Sevierville,_Tennessee_on_4th_of_July_-_1.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/86/Fireworks_in_Sevierville%2C_Tennessee_on_4th_of_July_-_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Fireworks in Sevierville, Tennessee on 4th of July - 1",
+      "author": "Roc0ast3r",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "note": "Chép mục Explorer bau-troi-ngay-va-dem/cac-vi-sao tray.tray_fireworks (same_as không sang nhóm tuổi khác). SK-061 (designer 19/11): pháo hoa vàng và xanh nở trên trời đêm; không người."
+    },
+    "tray.tray_comet_two": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Comet_Hale-Bopp_Phot-mar14-hbs-2.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Comet_Hale-Bopp_Phot-mar14-hbs-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Comet Hale-Bopp Phot-mar14-hbs-2",
+      "author": "ESO/E. Slawik",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "crop": {
+        "left": 0,
+        "top": 0.15,
+        "width": 1,
+        "height": 0.79
+      },
+      "note": "Sao chổi Hale-Bopp 1997 có hai đuôi (đuôi xanh lam thẳng, đuôi trắng cong) trên nền sao (ESO/E. Slawik, CC BY 4.0). Lệch brief: không có rặng cây in đen ở mép dưới (chỉ trời sao)."
+    },
+    "tray.tray_pebble": {
+      "same_as": "w1_stone",
+      "lesson": "ho-hap/vi-sao-ta-phai-tho"
+    },
+    "tray.tray_iron_meteorite": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Henbury_meteorite.png",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Henbury_meteorite.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Henbury meteorite",
+      "author": "Steve Jurvetson",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "note": "Thiên thạch sắt Henbury, mặt nhiều vết lõm, nền đen trơn (Steve Jurvetson, CC BY 2.0). Lệch brief: màu nâu gỉ cam hơn 'nâu sẫm', nền đen thay vì nền sáng."
+    },
+    "tray.tray_meteor": {
+      "same_as": "learn.explore.explore_shooting_star"
+    },
+    "q1": {
+      "same_as": "explore_far_suns",
+      "lesson": "he-mat-troi/mat-troi-la-ngoi-sao-gan-ta-nhat"
+    },
+    "q1.q1_meteor": {
+      "same_as": "learn.explore.explore_shooting_star"
+    },
+    "q1.q1_comet": {
+      "same_as": "learn.explore.explore_comet"
+    },
+    "q1.q1_crescent": {
+      "same_as": "explore_shapes",
+      "lesson": "he-mat-troi/mat-trang-trang-tron-trang-khuyet"
+    },
+    "q2": {
+      "same_as": "tray_desert",
+      "lesson": "da-va-dat/cac-loai-dat-o-viet-nam"
+    },
+    "q2.q2_comet": {
+      "same_as": "learn.explore.explore_comet"
+    },
+    "q2.q2_planet": {
+      "same_as": "explore_mars",
+      "lesson": "he-mat-troi/cac-hanh-tinh-da"
+    },
+    "q2.q2_meteorite": {
+      "same_as": "tray.tray_iron_meteorite"
+    },
+    "q3": {
+      "same_as": "soil",
+      "lesson": "da-va-dat/dat-gom-nhung-gi"
+    },
+    "q3.q3_comet": {
+      "same_as": "learn.explore.explore_comet"
+    },
+    "q3.q3_meteorite": {
+      "same_as": "learn.explore.explore_meteorite"
+    },
+    "q3.q3_crater": {
+      "same_as": "learn.explore.explore_crater"
+    },
+    "q3.q3_meteor": {
+      "same_as": "learn.explore.explore_shooting_star"
+    },
+    "q4": {
+      "same_as": "explore_far_suns",
+      "lesson": "he-mat-troi/mat-troi-la-ngoi-sao-gan-ta-nhat"
+    },
+    "q4.q4_ground": {
+      "same_as": "learn.explore.explore_meteorite"
+    },
+    "q4.q4_space": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Bennu_mosaic_OSIRIS-REx_(square).png",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Bennu_mosaic_OSIRIS-REx_%28square%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Bennu mosaic OSIRIS-REx (square)",
+      "author": "NASA/Goddard/University of Arizona",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Bennu_mosaic_OSIRIS-REx_(square).png",
+      "note": "Tiểu hành tinh Bennu, ảnh ghép PolyCam (NASA/Goddard/University of Arizona, đơn vị của sứ mệnh OSIRIS-REx, PD): khối đá xám xù xì trên nền đen; không tàu, không chữ."
+    },
+    "q4.q4_streak": {
+      "same_as": "learn.explore.explore_shooting_star"
+    },
+    "q5": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:The_starry_night_sky_casts_celestial_light_onto_a_meadow_framed_by_conifer_trees_at_Cedar_Breaks_National_Monument,_Utah._(6bd9a8c7-155d-451f-6704-cdbe39baad12).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/The_starry_night_sky_casts_celestial_light_onto_a_meadow_framed_by_conifer_trees_at_Cedar_Breaks_National_Monument%2C_Utah._%286bd9a8c7-155d-451f-6704-cdbe39baad12%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "The starry night sky casts celestial light onto a meadow framed by conifer trees at Cedar Breaks National Monument, Utah. (6bd9a8c7-155d-451f-6704-cdbe39baad12)",
+      "author": "NPS",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:The_starry_night_sky_casts_celestial_light_onto_a_meadow_framed_by_conifer_trees_at_Cedar_Breaks_National_Monument,_Utah._(6bd9a8c7-155d-451f-6704-cdbe39baad12).jpg",
+      "note": "Chép mục Explorer bau-troi-ngay-va-dem/cac-vi-sao learn.explore.explore_starry (same_as không sang nhóm tuổi khác). SK-061 (designer 19/11): bầu trời đầy sao trên đồng cỏ có rặng thông in đen (ảnh NPS, Public domain); không người, không đèn."
+    },
+    "q5.q5_comet": {
+      "same_as": "tray.tray_comet_two"
+    },
+    "q5.q5_venus": {
+      "same_as": "q6",
+      "lesson": "he-mat-troi/cac-hanh-tinh-da"
+    },
+    "q5.q5_fireball": {
+      "same_as": "tray.tray_fireball"
+    },
+    "q6": {
+      "same_as": "learn.explore.explore_shooting_star"
+    },
+    "vocab.comet": {
+      "same_as": "learn.explore.explore_comet"
+    },
+    "vocab.shooting_star": {
+      "same_as": "learn.explore.explore_shooting_star"
+    },
+    "vocab.meteorite": {
+      "same_as": "tray.tray_iron_meteorite"
+    },
+    "vocab.tail": {
+      "same_as": "tray.tray_comet_two"
+    },
+    "vocab.meteor_shower": {
+      "same_as": "tray.tray_fireball"
+    },
+    "reward.comet_card": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Comet_McNaught_over_the_Atacama_Desert.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/22/Comet_McNaught_over_the_Atacama_Desert.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Comet McNaught over the Atacama Desert",
+      "author": "G. Hüdepohl/ESO",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "note": "Sao chổi McNaught trên sa mạc A-ta-ca-ma, tiền cảnh là cây xương rồng (G. Hüdepohl/ESO, CC BY 4.0); khác cảnh explore_comet, tray_comet_two; không người, không chữ."
+    }
+  }
+}

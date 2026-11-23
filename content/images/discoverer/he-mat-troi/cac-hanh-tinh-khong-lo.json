@@ -1,0 +1,263 @@
+{
+  "note": "SK-065 bài 6. Designer (agent, đợt 2: bài 5–8) chọn 23/11/2026, chờ Duy duyệt. Ảnh nguồn chỉ CC0, Public domain, PDM, CC BY, đã mở trang gốc. Hình ghép explore_no_ground ở content/images/composed/he-mat-troi/.",
+  "images": {
+    "w1": {
+      "same_as": "explore_venus",
+      "lesson": "he-mat-troi/cac-hanh-tinh-da"
+    },
+    "w2": {
+      "same_as": "surface",
+      "lesson": "be-mat-trai-dat/dat-va-nuoc-tren-trai-dat"
+    },
+    "w2.w2_iron_ball": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Shot_put_ball.JPG",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Shot_put_ball.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Shot put ball",
+      "author": "Santeri Viinamäki",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "crop": {
+        "left": 0.05,
+        "top": 0.175,
+        "width": 0.7,
+        "height": 0.75
+      },
+      "note": "Chép mục da-va-dat/xuong-toi-loi-trai-dat tray.tray_iron_ball (CC BY 4.0, giữ tên nguồn), crop rộng hơn (1,2:1) để vừa thẻ 5:2."
+    },
+    "w2.w2_molten_iron": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Molten_Metal_Pouring_from_a_Ladle.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/01/Molten_Metal_Pouring_from_a_Ladle.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Molten Metal Pouring from a Ladle",
+      "author": "Mnooralam11",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "crop": {
+        "left": 0,
+        "top": 0.26,
+        "width": 1,
+        "height": 0.383
+      },
+      "note": "Chép mục da-va-dat/xuong-toi-loi-trai-dat tray.tray_molten_iron (CC BY 4.0), crop 1,2:1 quanh dòng rót, vẫn bỏ chữ ở mép trên khung gầu, để vừa thẻ 5:2."
+    },
+    "w2.w2_granite": {
+      "same_as": "granite",
+      "lesson": "da-va-dat/nhin-ky-cac-loai-da"
+    },
+    "w3": {
+      "same_as": "tray_sea",
+      "lesson": "be-mat-trai-dat/dat-va-nuoc-tren-trai-dat"
+    },
+    "w3.w3_tall_clouds": {
+      "same_as": "tray_cloud_tower",
+      "lesson": "thoi-tiet-va-thien-tai/mua-mua-bao"
+    },
+    "w3.w3_typhoon": {
+      "same_as": "q1_storm",
+      "lesson": "khung-long/vi-sao-khung-long-bien-mat"
+    },
+    "w3.w3_rain_cloud": {
+      "same_as": "tray_rain_clouds",
+      "lesson": "thoi-tiet-va-thien-tai/mua-mua-bao"
+    },
+    "learn.explore.explore_giants": {
+      "same_as": "explore_system",
+      "lesson": "he-mat-troi/trai-dat-quay-quanh-mat-troi-mot-nam"
+    },
+    "learn.explore.explore_jupiter": {
+      "same_as": "tray_jupiter",
+      "lesson": "he-mat-troi/cac-hanh-tinh-da"
+    },
+    "learn.explore.explore_saturn": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Saturn_PIA06077.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Saturn_PIA06077.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Saturn PIA06077",
+      "author": "NASA / JPL / Space Science Institute",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Saturn_PIA06077.jpg",
+      "note": "Cassini (NASA/JPL/Space Science Institute, PIA06077, 2004), màu tự nhiên, vành đai nghiêng nhìn hơi từ trên; không mặt trăng che, không chữ, PD."
+    },
+    "learn.explore.explore_no_ground": {
+      "composed": {
+        "file": "content/images/composed/he-mat-troi/cac-hanh-tinh-khong-lo.learn.explore.explore_no_ground.jpg",
+        "parts": [
+          {
+            "same_as": "tray.tray_uranus"
+          },
+          {
+            "same_as": "tray.tray_neptune"
+          }
+        ]
+      },
+      "title": "Two blue planets side by side",
+      "note": "Designer ghép 23/11: Sao Thiên Vương (trái) và Sao Hải Vương (phải) cùng cỡ trên nền đen, không chữ, không nhãn, không mũi tên. Ghép lại sau chạy thử iPhone 16: hai quả cầu thu vào giữa, nằm trong x 186–838 của khung 1024×860, để khung trang Học dọc 0,8–0,89:1 không cắt mép."
+    },
+    "learn.explore.explore_pluto": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Pluto_in_True_Color_-_High-Res.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Pluto_in_True_Color_-_High-Res.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Pluto in True Color - High-Res",
+      "author": "NASA/Johns Hopkins University Applied Physics Laboratory/Southwest Research Institute/Alex Parker",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Pluto_in_True_Color_-_High-Res.jpg",
+      "note": "New Horizons (NASA/JHUAPL/SwRI, nhóm sứ mệnh xử lý màu), màu gần tự nhiên, vùng trái tim sáng, không Charon, PD. Cắt 1,19:1."
+    },
+    "tray.tray_jupiter": {
+      "same_as": "tray_jupiter",
+      "lesson": "he-mat-troi/cac-hanh-tinh-da"
+    },
+    "tray.tray_pluto": {
+      "same_as": "learn.explore.explore_pluto"
+    },
+    "tray.tray_uranus": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Uranus2.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Uranus2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Uranus2",
+      "author": "NASA/JPL-Caltech",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Uranus2.jpg",
+      "note": "Voyager 2 (NASA/JPL-Caltech, PIA18182), xanh lơ nhạt, mặt nhẵn, PD. Không crop (không dùng ở thẻ 5:2); cùng cỡ quả cầu trong khung với tray_neptune."
+    },
+    "tray.tray_mars": {
+      "same_as": "explore_mars",
+      "lesson": "he-mat-troi/cac-hanh-tinh-da"
+    },
+    "tray.tray_saturn": {
+      "same_as": "learn.explore.explore_saturn"
+    },
+    "tray.tray_earth": {
+      "same_as": "tray.tray_earth",
+      "lesson": "he-mat-troi/cac-hanh-tinh-da"
+    },
+    "tray.tray_neptune": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Neptune_Full.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/56/Neptune_Full.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Neptune Full",
+      "author": "NASA",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Neptune_Full.jpg",
+      "note": "Voyager 2 (NASA/JPL), bản màu tăng cường xanh thẫm có Vết Tối Lớn và mây trắng, PD. Chọn bản này (không chọn bản xử lý lại gần màu thật) để khác rõ Sao Thiên Vương ở ô kệ nhỏ; ghi chú khoa học: màu thật nhạt hơn."
+    },
+    "q1": {
+      "same_as": "explore_far_suns",
+      "lesson": "he-mat-troi/mat-troi-la-ngoi-sao-gan-ta-nhat",
+      "note": "Sửa sau tester lượt 1 (mục 2): hình câu hỏi đổi từ Blue Marble (trùng ảnh lựa chọn q1_earth) sang trời sao trơn của bài 3. Brief, alt trong .md do content-editor sửa theo. Câu có hình ở mọi lựa chọn nên app ẩn hình câu hỏi."
+    },
+    "q1.q1_saturn": {
+      "same_as": "learn.explore.explore_saturn"
+    },
+    "q1.q1_jupiter": {
+      "same_as": "tray_jupiter",
+      "lesson": "he-mat-troi/cac-hanh-tinh-da"
+    },
+    "q1.q1_earth": {
+      "same_as": "tray.tray_earth",
+      "lesson": "he-mat-troi/cac-hanh-tinh-da"
+    },
+    "q2": {
+      "same_as": "tray.tray_neptune"
+    },
+    "q2.q2_craters": {
+      "same_as": "explore_moon_rock",
+      "lesson": "he-mat-troi/mat-trang-trang-tron-trang-khuyet"
+    },
+    "q2.q2_rings": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:PIA20506_Ring_Details_on_Display.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/31/PIA20506_Ring_Details_on_Display.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "PIA20506 Ring Details on Display",
+      "author": "NASA/JPL-Caltech/Space Science Institute",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:PIA20506_Ring_Details_on_Display.jpg",
+      "note": "Cận cảnh vành đai Sao Thổ (Cassini, NASA/JPL-Caltech/Space Science Institute, PIA20506): rất nhiều vòng sáng tối song song, không có quả cầu, PD. Ảnh đen trắng (máy chụp đơn sắc). Không dùng đoạn cắt PIA06175 màu: bản Commons thu nhỏ chỉ còn 294 px."
+    },
+    "q2.q2_seas": {
+      "same_as": "tray_sea",
+      "lesson": "be-mat-trai-dat/dat-va-nuoc-tren-trai-dat"
+    },
+    "q3": {
+      "same_as": "explore_land",
+      "lesson": "be-mat-trai-dat/dat-va-nuoc-tren-trai-dat",
+      "note": "Sửa sau tester lượt 1 (mục 1): hình câu hỏi đổi từ mặt đất Sao Hoả (lộ đáp án q3_mars) sang cảnh đồi núi, làng quê trên Trái Đất (explore_land của Đất và nước trên Trái Đất), theo brief và alt mới của biên tập viên. Câu có hình ở mọi lựa chọn nên app ẩn hình câu hỏi."
+    },
+    "q3.q3_jupiter": {
+      "same_as": "tray_jupiter",
+      "lesson": "he-mat-troi/cac-hanh-tinh-da"
+    },
+    "q3.q3_mars": {
+      "same_as": "explore_mars",
+      "lesson": "he-mat-troi/cac-hanh-tinh-da"
+    },
+    "q3.q3_saturn": {
+      "same_as": "learn.explore.explore_saturn"
+    },
+    "q3.q3_moon": {
+      "same_as": "q1_moon",
+      "lesson": "he-mat-troi/trai-dat-quay-quanh-mat-troi-mot-nam"
+    },
+    "q3.q3_neptune": {
+      "same_as": "tray.tray_neptune"
+    },
+    "q4": {
+      "same_as": "tray_ice",
+      "lesson": "thoi-tiet-va-thien-tai/mua-mua-bao"
+    },
+    "q4.q4_saturn": {
+      "same_as": "learn.explore.explore_saturn"
+    },
+    "q4.q4_neptune": {
+      "same_as": "tray.tray_neptune"
+    },
+    "q4.q4_mars": {
+      "same_as": "explore_mars",
+      "lesson": "he-mat-troi/cac-hanh-tinh-da"
+    },
+    "q4.q4_jupiter": {
+      "same_as": "tray_jupiter",
+      "lesson": "he-mat-troi/cac-hanh-tinh-da"
+    },
+    "q5": {
+      "same_as": "surface",
+      "lesson": "be-mat-trai-dat/dat-va-nuoc-tren-trai-dat"
+    },
+    "q6": {
+      "same_as": "learn.explore.explore_pluto"
+    },
+    "vocab.giant": {
+      "same_as": "learn.explore.explore_saturn"
+    },
+    "vocab.ring": {
+      "same_as": "q2.q2_rings"
+    },
+    "vocab.dwarf_planet": {
+      "same_as": "learn.explore.explore_pluto"
+    },
+    "vocab.jupiter": {
+      "same_as": "tray_jupiter",
+      "lesson": "he-mat-troi/cac-hanh-tinh-da"
+    },
+    "vocab.saturn": {
+      "same_as": "learn.explore.explore_saturn"
+    },
+    "vocab.uranus": {
+      "same_as": "tray.tray_uranus"
+    },
+    "vocab.neptune": {
+      "same_as": "tray.tray_neptune"
+    },
+    "reward.saturn_card": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Top_view_of_the_rings_of_Saturn_by_Cassini_-_October_10,_2013.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Top_view_of_the_rings_of_Saturn_by_Cassini_-_October_10%2C_2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Top view of the rings of Saturn by Cassini - October 10, 2013",
+      "author": "NASA / JPL-Caltech / SSI / Cornell",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Top_view_of_the_rings_of_Saturn_by_Cassini_-_October_10,_2013.jpg",
+      "note": "Cassini nhìn từ trên cao (NASA/JPL-Caltech/SSI/Cornell, PIA17474, 10/10/2013): vành đai gần tròn đủ vòng, bóng quả cầu đổ lên vành; không chấm Trái Đất, không chữ, PD."
+    }
+  }
+}
