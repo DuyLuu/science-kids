@@ -142,15 +142,17 @@ public struct JourneyStop: Sendable, Equatable, Identifiable {
     }
 }
 
-/// A stage of the journey map (SK-034, "Chặng n"): topics next to each other on the journey with
-/// the same Oak year (every topic of our own, `oakYear == nil`, next to each other is one stage).
-/// Discoverer: 1–5 (new topics), 6–11 (Year 3), 12–17 (Year 4). Pure value.
+/// A stage of the journey map (SK-034, "Chặng n"). SK-064 (Duy 22/11, option B): the journey is
+/// cut into stages of 4–5 topics, the same rule for every age group (`sizes(forTopicCount:)`):
+/// Discoverer 14 topics → 5 · 5 · 4, Explorer 10 → 5 · 5, Scientist 16 → 4 · 4 · 4 · 4. The Oak year
+/// of a topic no longer cuts stages (it did until SK-064, which gave Discoverer seven stages).
+/// Pure value.
 public struct JourneySegment: Sendable, Equatable, Identifiable {
+    /// At most this many topics in a stage.
+    public static let maxTopics = 5
+
     /// 1…n along the journey.
     public let number: Int
-    /// The Oak year of its topics; `nil` for the topics of our own. Not shown (Duy 10/11: "Chặng 1,
-    /// 2, 3", no Year).
-    public let oakYear: Int?
     /// Indices of its topics in `JourneyProgress.stops`.
     public let stopRange: Range<Int>
     /// Topics done (`JourneyStop.State.done`).
@@ -161,17 +163,27 @@ public struct JourneySegment: Sendable, Equatable, Identifiable {
     /// Topics in the stage.
     public var topicCount: Int { stopRange.count }
 
-    /// Stages of `stops`, in order.
+    /// Topics in each stage for a journey of `count` topics (SK-064): k = ⌈count / 5⌉ stages, the
+    /// fewest with at most 5 topics each; each gets ⌊count / k⌋ and the first `count mod k` one
+    /// more, so stages differ by at most one and the larger ones come first. 0 topics: no stage.
+    /// Only the count matters: not the Oak year, strand, level or state of a topic.
+    public static func sizes(forTopicCount count: Int) -> [Int] {
+        guard count > 0 else { return [] }
+        let stages = (count + maxTopics - 1) / maxTopics
+        let base = count / stages
+        let extra = count % stages
+        return (0..<stages).map { base + ($0 < extra ? 1 : 0) }
+    }
+
+    /// Stages of `stops`, in journey order.
     public static func of(_ stops: [JourneyStop]) -> [JourneySegment] {
         var segments: [JourneySegment] = []
         var start = 0
-        while start < stops.count {
-            let year = stops[start].topic.oakYear
-            var end = start + 1
-            while end < stops.count, stops[end].topic.oakYear == year { end += 1 }
-            let done = stops[start..<end].filter { $0.state == .done }.count
-            segments.append(JourneySegment(number: segments.count + 1, oakYear: year, stopRange: start..<end, doneCount: done))
-            start = end
+        for size in sizes(forTopicCount: stops.count) {
+            let range = start..<(start + size)
+            let done = stops[range].filter { $0.state == .done }.count
+            segments.append(JourneySegment(number: segments.count + 1, stopRange: range, doneCount: done))
+            start = range.upperBound
         }
         return segments
     }

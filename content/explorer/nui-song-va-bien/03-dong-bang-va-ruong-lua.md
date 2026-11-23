@@ -19,7 +19,7 @@ vi: Đồng bằng và ruộng lúa
 en: I can tell what a plain looks like.
 vi: Em nhận ra được đồng bằng.
 > Trạng thái: **nháp do AI soạn (content-editor), chưa duyệt.** Ngày 19/11/2026. Ticket SK-058. Mọi dòng `id:` khác để trống.
-> SK-058 khuyến nghị 8 (nguyên tắc N1, N5): trọng tâm là **đồng bằng**, một địa hình tự nhiên; ruộng lúa chỉ là hình quen để bé nhận ra đồng bằng. Không dạy trồng, cấy, gặt lúa (Discoverer #11 bài 9). Không ruộng bậc thang ở bất kỳ chỗ nào (ruộng bậc thang nằm trên núi). Không phù sa, không vì sao có đồng bằng (Discoverer #9).
+> SK-058 khuyến nghị 8 (nguyên tắc N1, N5): trọng tâm là **đồng bằng**, một địa hình tự nhiên; ruộng lúa chỉ là hình quen để bé nhận ra đồng bằng. Không dạy trồng, cấy, gặt lúa (Discoverer #11 bài 4, lúa làm ví dụ; lộ trình 22/11). Không ruộng bậc thang ở bất kỳ chỗ nào (ruộng bậc thang nằm trên núi). Không phù sa, không vì sao có đồng bằng (Discoverer #10).
 
 ## Ý chính
 1.en: A plain is wide, flat land.
@@ -143,7 +143,7 @@ examples.2.en: boats carry rice and fruit
 examples.2.vi: thuyền chở lúa gạo, hoa quả
 examples.3.en: villages sit along the river
 examples.3.vi: làng xóm nằm dọc bờ sông
-> Không nói phù sa, không nói "sông làm ra đồng bằng" (Discoverer #9). Tên sông Hồng, sông Mê Kông để bài 4.
+> Không nói phù sa, không nói "sông làm ra đồng bằng" (Discoverer #10). Tên sông Hồng, sông Mê Kông để bài 4.
 
 #### group explore_village
 label.en: Villages and towns

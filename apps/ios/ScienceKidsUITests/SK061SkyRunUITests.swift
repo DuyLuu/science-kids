@@ -1,9 +1,10 @@
 import XCTest
 
 /// SK-061 (ios-dev 20/11): the run-through of Explorer #10 "Bầu trời ngày và đêm" on the built
-/// pack: the Explorer map (six stages, the last one #9–#10, the sky icon), lesson 3 "Mặt Trời mọc,
-/// Mặt Trời lặn" played from Khởi động to Thưởng (tap to zoom and drag on the shelf, the order
-/// question), the card in the "Sky cards" set, and the shelf of lesson 2 (owl, bat, firefly).
+/// pack: the Explorer map (SK-064: two stages of 5, the last one #6–#10; six stages by Oak year
+/// until then; the sky icon), lesson 3 "Mặt Trời mọc, Mặt Trời lặn" played from Khởi động to
+/// Thưởng (tap to zoom and drag on the shelf, the order question), the card in the "Sky cards"
+/// set, and the shelf of lesson 2 (owl, bat, firefly).
 ///
 /// A run with screenshots, not part of the normal suite: skipped unless `SK_SHOT_DIR` is set
 /// (`TEST_RUNNER_SK_SHOT_DIR=<dir> xcodebuild test … -only-testing:ScienceKidsUITests/SK061SkyRunUITests`).
@@ -35,21 +36,25 @@ final class SK061SkyRunUITests: XCTestCase {
         chip.tap()
         shot(app, "01-explorer-map-top")
         let sky = app.buttons["home.topic.\(topicKey)"].firstMatch
+        // SK-064: Explorer has two stages of 5 topics (six by Oak year until then). The map draws
+        // its rows lazily: stage 2's post is looked for on the way down to #10.
+        var sawStage2 = element(app, "home.segment.2").exists
         var swipes = 0
         while !(sky.exists && sky.isHittable), swipes < 10 {
             app.swipeUp(velocity: .slow)
             swipes += 1
+            sawStage2 = sawStage2 || element(app, "home.segment.2").exists
         }
         XCTAssertTrue(sky.exists, "no sky topic on the Explorer map")
-        XCTAssertTrue(element(app, "home.segment.6").exists, "no stage 6")
-        XCTAssertFalse(element(app, "home.segment.7").exists, "a stage 7")
+        XCTAssertTrue(sawStage2, "no stage 2")
+        XCTAssertFalse(element(app, "home.segment.3").exists, "a stage 3")
         XCTAssertTrue(app.buttons["home.topic.new-mountains-rivers-and-seas"].exists, "#9 not on the map")
         XCTAssertFalse(app.buttons["home.topic.new-water-around-us"].exists, "#10 water still on the map")
         shot(app, "02-explorer-map-last-stage")
         for _ in 0..<3 { app.swipeUp(velocity: .slow) }
         let finish = element(app, "home.journey.finish")
         record("finish flag: \(finish.exists ? finish.label : "missing")")
-        record("segment 6: \(element(app, "home.segment.6").label)")
+        record("segment 2: \(element(app, "home.segment.2").label)")
         shot(app, "03-explorer-map-finish")
         for _ in 0..<2 where !sky.isHittable { app.swipeDown(velocity: .slow) }
         sky.tap()

@@ -2,38 +2,8 @@
   "note": "SK-039. Designer (agent, bài 8–15) chọn và vẽ 11/11/2026, chờ Duy duyệt. Ảnh nguồn chỉ CC0, Public domain, PDM, CC BY (ghi công), kiểm ở trang gốc; hình tự vẽ ở content/images/own/da-va-dat/ (tiền tố bNN-); trang duyệt content/.build/images/da-va-dat/b8-15/<bài>.html. Kệ Chơi, câu q1, q3 và thẻ q2 là hình vẽ (không có ảnh hợp lệ cho cành mục, vỏ lon, chai không nhãn, đất sét). Ảnh chụp giữ cho từ vựng đất, bùn mịn, chất hữu cơ, góc vườn.",
   "images": {
     "w1": {
-      "same_as": "q1_cliffs",
-      "lesson": "da-va-dat/mary-anning-nguoi-san-hoa-thach"
-    },
-    "w1.w1_toy": {
-      "composed": {
-        "file": "content/images/composed/da-va-dat/b11-w1_toy.jpg",
-        "parts": [
-          {
-            "same_as": "q6",
-            "lesson": "khung-long/trai-dat-rat-lau-ve-truoc"
-          }
-        ]
-      },
-      "title": "A toy dinosaur",
-      "note": "Designer (agent) 11/11 tách nền ảnh khủng long đồ chơi (Khủng long, CC BY 2.0) theo màu, đặt lên nền kem cho cùng khung với hai lựa chọn kia (tester, Còn chưa chắc 2)."
-    },
-    "w1.w1_coin": {
-      "composed": {
-        "file": "content/images/composed/da-va-dat/b11-w1_coin.jpg",
-        "parts": [
-          {
-            "same_as": "tray.tray_old_coin",
-            "lesson": "da-va-dat/nhieu-cach-tao-thanh-hoa-thach"
-          }
-        ]
-      },
-      "title": "An old coin",
-      "note": "Designer (agent) 11/11 tách nền trắng của ảnh đồng xu cổ (bài 9), đặt lên nền kem cho cùng khung."
-    },
-    "w1.w1_skeleton": {
-      "same_as": "explore_finds",
-      "lesson": "da-va-dat/mary-anning-nguoi-san-hoa-thach"
+      "same_as": "vocab.amber",
+      "lesson": "da-va-dat/hoa-thach-hinh-thanh-the-nao"
     },
     "w2": {
       "same_as": "ha_long",
@@ -76,7 +46,13 @@
       "author": "Photo by Lynn Betts, USDA Natural Resources Conservation Service.",
       "license": "Public domain",
       "license_url": "https://commons.wikimedia.org/wiki/File:NRCSIA99344_-_Iowa_(3381)(NRCS_Photo_Gallery).tif",
-      "note": "Mặt cắt đất mặt sẫm màu có rễ, gốc ngô ở trên (USDA NRCS, public domain)."
+      "crop": {
+        "left": 0,
+        "top": 0,
+        "width": 1,
+        "height": 0.82
+      },
+      "note": "Mặt cắt đất mặt sẫm màu có rễ, gốc ngô ở trên (USDA NRCS, public domain). SK-063 (designer 22/11): cắt bớt mép dưới (khung gần 0,87:1) để thẻ Từ mới `organic_matter` 4:3 không lệch quá ngưỡng 1,6."
     },
     "learn.explore.explore_spaces": {
       "own": {
@@ -333,6 +309,18 @@
       },
       "title": "A spoon full of soil",
       "note": "Designer (agent) 11/11 vẽ bằng SVG, xuất JPEG 1024×768 (Duy 10/11 cho vẽ khi không có ảnh miễn phí hợp lệ); cùng nét hình tự vẽ của Hô hấp, Não bộ, Thời tiết: màu chuyển nhẹ, bóng mềm, không viền đen, không chữ, không số, không nét mặt người; trẻ vẽ từ phía sau. Không có ảnh thìa đất hợp lệ."
+    },
+    "w1.w1_honey": {
+      "same_as": "tray.tray_honey",
+      "lesson": "da-va-dat/hoa-thach-hinh-thanh-the-nao"
+    },
+    "w1.w1_resin": {
+      "same_as": "vocab.resin",
+      "lesson": "da-va-dat/hoa-thach-hinh-thanh-the-nao"
+    },
+    "w1.w1_ice": {
+      "same_as": "q1.q1_ice",
+      "lesson": "be-mat-trai-dat/nui-lua"
     }
   }
 }

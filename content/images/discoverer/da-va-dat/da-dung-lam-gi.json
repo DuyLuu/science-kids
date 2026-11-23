@@ -77,8 +77,14 @@
       "note": "Nhà có tường khối đá ong và mái ngói, ảnh khu Đường Lâm (Sơn Tây); cắt bớt phần bụi hoa phía dưới."
     },
     "learn.explore.explore_granite": {
-      "same_as": "tray_steps",
-      "lesson": "da-va-dat/lam-quen-voi-da"
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Granite_stairs_in_St%C3%A5ngehuvud_reserve.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Granite_stairs_in_St%C3%A5ngehuvud_reserve.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Granite stone steps",
+      "author": "W.carter",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "note": "Bậc thềm đá hoa cương hồng xám có tay vịn, ngoài trời; không có ảnh bậc thềm trước cửa hợp lệ (đề xuất đổi alt). SK-063 (designer 22/11): chuyển từ `tray.tray_steps` của bài một (bài một bỏ hình này) sang bài lưu kho này."
     },
     "learn.explore.explore_long_ago": {
       "source": "Wikimedia Commons",
@@ -182,8 +188,7 @@
       "same_as": "learn.explore.explore_laterite"
     },
     "q2.q2_granite": {
-      "same_as": "tray_steps",
-      "lesson": "da-va-dat/lam-quen-voi-da"
+      "same_as": "learn.explore.explore_granite"
     },
     "q3": {
       "source": "Wikimedia Commons",
@@ -288,8 +293,7 @@
       "note": "Designer (agent) 11/11 vẽ bằng SVG, xuất JPEG 1024×768 (Duy 10/11 cho vẽ khi không có ảnh miễn phí hợp lệ); cùng nét hình tự vẽ của các chủ đề trước: màu chuyển nhẹ, bóng mềm, không viền đen, không chữ, không số, không nét mặt người."
     },
     "vocab.suitable": {
-      "same_as": "tray_steps",
-      "lesson": "da-va-dat/lam-quen-voi-da"
+      "same_as": "learn.explore.explore_granite"
     },
     "vocab.limestone": {
       "same_as": "tray_limestone",

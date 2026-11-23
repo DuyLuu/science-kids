@@ -31,14 +31,6 @@
       "license_url": "https://creativecommons.org/licenses/by/2.0",
       "note": "Phiến đá vôi đầy vỏ tay cuộn (brachiopod) hoá thạch, Cincinnati; mẫu vật trên nền trắng, không nhãn."
     },
-    "learn.explore.explore_decay": {
-      "own": {
-        "file": "content/images/own/da-va-dat/b08-explore_decay.jpg",
-        "method": "drawn"
-      },
-      "title": "An empty shell on the sea floor",
-      "note": "Designer (agent) 11/11 vẽ bằng SVG, xuất JPEG 1024×768 (Duy 10/11 cho vẽ khi không có ảnh miễn phí hợp lệ); cùng nét hình tự vẽ của Hô hấp, Não bộ, Thời tiết: màu chuyển nhẹ, bóng mềm, không viền đen, không chữ, không số, không nét mặt người; trẻ vẽ từ phía sau."
-    },
     "learn.explore.explore_sediment": {
       "own": {
         "file": "content/images/own/da-va-dat/b08-explore_sediment.jpg",
@@ -65,22 +57,6 @@
       "license_url": "https://creativecommons.org/licenses/by/2.0",
       "note": "Cúc đá nguyên con trong mảng đá xám, không nhãn, không thước."
     },
-    "tray.tray_dried_fish": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Dried_fish_in_Greenland.JPG",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/54/Dried_fish_in_Greenland.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Dried fish in Greenland",
-      "author": "Chmee2",
-      "license": "CC BY 3.0",
-      "license_url": "https://creativecommons.org/licenses/by/3.0",
-      "crop": {
-        "left": 0.25,
-        "top": 0.38,
-        "width": 0.413,
-        "height": 0.62
-      },
-      "note": "Cá khô nguyên con bổ đôi, chụp từ trên xuống; cắt bỏ lát bánh mì ở trên (CC BY: đã cắt, giữ tên gốc). A2 14/11 (designer, SK-043): crop đổi cho khung 1:1 (crop cũ {\"left\": 0.0, \"top\": 0.4, \"width\": 1.0, \"height\": 0.58})."
-    },
     "tray.tray_leaf_fossil": {
       "source": "Wikimedia Commons",
       "source_url": "https://commons.wikimedia.org/wiki/File:Pecopteris_plumosa_-_Naturmuseum_Freiburg_-_DSC06751.jpg",
@@ -97,32 +73,9 @@
       },
       "note": "Dương xỉ Pecopteris in trên phiến đá xám (Naturmuseum Freiburg); cắt bỏ số nhỏ viết tay ở mép phải."
     },
-    "tray.tray_fish_fossil": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Knightia_eocaena_(fossil_fish)_(Green_River_Formation,_Lower_Eocene;_southwestern_Wyoming,_USA)_3_(33628006762).jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Knightia_eocaena_%28fossil_fish%29_%28Green_River_Formation%2C_Lower_Eocene%3B_southwestern_Wyoming%2C_USA%29_3_%2833628006762%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Knightia eocaena (fossil fish) (Green River Formation, Lower Eocene; southwestern Wyoming, USA) 3 (33628006762)",
-      "author": "James St. John",
-      "license": "CC BY 2.0",
-      "license_url": "https://creativecommons.org/licenses/by/2.0",
-      "note": "Cá Knightia trên đá màu kem, không thước, không nhãn."
-    },
     "tray.tray_shell": {
       "same_as": "tray_shell",
       "lesson": "be-mat-trai-dat/nui-lua"
-    },
-    "tray.tray_shells_rock": {
-      "same_as": "learn.explore.explore_not_dino"
-    },
-    "tray.tray_insect_rock": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Mesurupetala,_dragonfly,_Late_Late_Jurassic,_Tithonian_Age,_Solnhofen_Lithographic_Limestone,_Solnhofen,_Bavaria,_Germany_-_Houston_Museum_of_Natural_Science_-_DSC01817.JPG",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Mesurupetala%2C_dragonfly%2C_Late_Late_Jurassic%2C_Tithonian_Age%2C_Solnhofen_Lithographic_Limestone%2C_Solnhofen%2C_Bavaria%2C_Germany_-_Houston_Museum_of_Natural_Science_-_DSC01817.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Mesurupetala, dragonfly, Late Late Jurassic, Tithonian Age, Solnhofen Lithographic Limestone, Solnhofen, Bavaria, Germany - Houston Museum of Natural Science - DSC01817",
-      "author": "Daderot",
-      "license": "CC0 1.0",
-      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-      "note": "Chuồn chuồn hoá thạch trên đá vôi Solnhofen màu kem; không nhãn trong khung."
     },
     "tray.tray_dry_leaf": {
       "source": "Wikimedia Commons",
@@ -239,7 +192,12 @@
       "same_as": "learn.explore.explore_sediment"
     },
     "q4.q4_decay": {
-      "same_as": "learn.explore.explore_decay"
+      "own": {
+        "file": "content/images/own/da-va-dat/b08-explore_decay.jpg",
+        "method": "drawn"
+      },
+      "title": "An empty shell on the sea floor",
+      "note": "Designer (agent) 11/11 vẽ bằng SVG, xuất JPEG 1024×768 (Duy 10/11 cho vẽ khi không có ảnh miễn phí hợp lệ); cùng nét hình tự vẽ của Hô hấp, Não bộ, Thời tiết: màu chuyển nhẹ, bóng mềm, không viền đen, không chữ, không số, không nét mặt người; trẻ vẽ từ phía sau. SK-063 (designer 22/11): đổi key `learn.explore.explore_decay` → `q4.q4_decay` (ô Học bỏ, thẻ q4 giữ hình), không vẽ lại."
     },
     "q4.q4_found": {
       "own": {
@@ -250,38 +208,12 @@
       "note": "Designer (agent) 11/11 vẽ bằng SVG, xuất JPEG 1024×768 (Duy 10/11 cho vẽ khi không có ảnh miễn phí hợp lệ); cùng nét hình tự vẽ của Hô hấp, Não bộ, Thời tiết: màu chuyển nhẹ, bóng mềm, không viền đen, không chữ, không số, không nét mặt người; trẻ vẽ từ phía sau."
     },
     "q5": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Semele_rosea_(rose_semele_clam)_2.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/31/Semele_rosea_%28rose_semele_clam%29_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Semele rosea (rose semele clam) 2",
-      "author": "James St. John",
-      "license": "CC BY 2.0",
-      "license_url": "https://creativecommons.org/licenses/by/2.0",
-      "note": "Một chiếc vỏ sò trắng hồng trên nền trắng; hình câu hỏi (ba lựa chọn là hình vẽ)."
-    },
-    "q5.q5_waves": {
       "own": {
-        "file": "content/images/own/da-va-dat/b08-q5_waves.jpg",
+        "file": "content/images/own/da-va-dat/hoa-thach-hinh-thanh-the-nao.q5.jpg",
         "method": "drawn"
       },
-      "title": "Shells on rocks with waves",
-      "note": "Designer (agent) 11/11 vẽ bằng SVG, xuất JPEG 1024×768 (Duy 10/11 cho vẽ khi không có ảnh miễn phí hợp lệ); cùng nét hình tự vẽ của Hô hấp, Não bộ, Thời tiết: màu chuyển nhẹ, bóng mềm, không viền đen, không chữ, không số, không nét mặt người; trẻ vẽ từ phía sau. Cả câu (hoặc cả kệ) vẽ cùng nét vì có món không có ảnh miễn phí hợp lệ (Commons 11/11)."
-    },
-    "q5.q5_jar": {
-      "own": {
-        "file": "content/images/own/da-va-dat/b08-q5_jar.jpg",
-        "method": "drawn"
-      },
-      "title": "Shells in a glass jar",
-      "note": "Designer (agent) 11/11 vẽ bằng SVG, xuất JPEG 1024×768 (Duy 10/11 cho vẽ khi không có ảnh miễn phí hợp lệ); cùng nét hình tự vẽ của Hô hấp, Não bộ, Thời tiết: màu chuyển nhẹ, bóng mềm, không viền đen, không chữ, không số, không nét mặt người; trẻ vẽ từ phía sau. Cả câu (hoặc cả kệ) vẽ cùng nét vì có món không có ảnh miễn phí hợp lệ (Commons 11/11)."
-    },
-    "q5.q5_mud": {
-      "own": {
-        "file": "content/images/own/da-va-dat/b08-q5_mud.jpg",
-        "method": "drawn"
-      },
-      "title": "A shell half buried in mud",
-      "note": "Designer (agent) 11/11 vẽ bằng SVG, xuất JPEG 1024×768 (Duy 10/11 cho vẽ khi không có ảnh miễn phí hợp lệ); cùng nét hình tự vẽ của Hô hấp, Não bộ, Thời tiết: màu chuyển nhẹ, bóng mềm, không viền đen, không chữ, không số, không nét mặt người; trẻ vẽ từ phía sau. Cả câu (hoặc cả kệ) vẽ cùng nét vì có món không có ảnh miễn phí hợp lệ (Commons 11/11)."
+      "title": "A small black ant",
+      "note": "SK-063 (designer 22/11): con kiến đen nhỏ nhìn nghiêng trên nền kem; vẽ bằng SVG, xuất JPEG (1024×768, hoặc 1024×410 cho khung 5:2), cùng nét hình tự vẽ của chủ đề: màu chuyển nhẹ, bóng mềm, không viền đen, không chữ."
     },
     "q6": {
       "source": "Wikimedia Commons",
@@ -297,13 +229,34 @@
       "same_as": "q2.q2_sediment"
     },
     "vocab.decay": {
-      "same_as": "learn.explore.explore_decay"
+      "same_as": "q4.q4_decay"
     },
     "vocab.imprint": {
       "same_as": "tray.tray_leaf_fossil"
     },
     "vocab.fossil": {
-      "same_as": "tray.tray_ammonite"
+      "composed": {
+        "file": "content/images/composed/da-va-dat/b10-explore_finds.jpg",
+        "parts": [
+          {
+            "source": "Wikimedia Commons",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Ichthyosaur_Skeleton_(36329525712).jpg",
+            "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/69/Ichthyosaur_Skeleton_%2836329525712%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "title": "Ichthyosaur Skeleton (36329525712)",
+            "author": "Gary Todd from Xinzheng, China",
+            "license": "CC0 1.0",
+            "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "crop": {
+              "left": 0.08,
+              "top": 0.17,
+              "width": 0.8,
+              "height": 0.66
+            }
+          }
+        ]
+      },
+      "title": "An ichthyosaur skeleton in rock",
+      "note": "SK-063 (designer 22/11): chép mục `learn.explore.explore_finds` của bài lưu kho `mary-anning-nguoi-san-hoa-thach` (SK-062). Bộ xương bò sát biển (thằn lằn cá) trong đá, ảnh ghép đã xoá nhãn."
     },
     "vocab.pressure": {
       "same_as": "learn.explore.explore_sediment"
@@ -317,6 +270,108 @@
       "license": "CC BY 4.0",
       "license_url": "https://creativecommons.org/licenses/by/4.0",
       "note": "Cúc đá cắt đôi thấy các ngăn, đặt trên đế đá, nền tối."
+    },
+    "learn.explore.explore_amber": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Neotype_male_of_Electrostephanus_petiolatus_Brues_in_Baltic_amber_(AMNH_B-JWJ-260).png",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Neotype_male_of_Electrostephanus_petiolatus_Brues_in_Baltic_amber_%28AMNH_B-JWJ-260%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Neotype male of Electrostephanus petiolatus Brues in Baltic amber (AMNH B-JWJ-260)",
+      "author": "Engel M, Ortega-Blanco J (2008)",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "note": "SK-063 (designer 22/11): chép mục `tray.tray_amber_insect` của bài lưu kho `nhieu-cach-tao-thanh-hoa-thach` (SK-062). Côn trùng nhỏ trong hổ phách Ban-tích (không phải hổ phách Myanmar)."
+    },
+    "tray.tray_amber_insect": {
+      "same_as": "learn.explore.explore_amber"
+    },
+    "tray.tray_stone_wood": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Petrified_wood_log_with_geode_(ee0f475f-d37c-400b-b1a7-b2d5451a06b1).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/13/Petrified_wood_log_with_geode_%28ee0f475f-d37c-400b-b1a7-b2d5451a06b1%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "A log turned to rock",
+      "author": "Jacob W. Frank",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Petrified_wood_log_with_geode_(ee0f475f-d37c-400b-b1a7-b2d5451a06b1).jpg",
+      "note": "SK-063 (designer 22/11): chép mục `tray.tray_stone_wood` của bài lưu kho `nhieu-cach-tao-thanh-hoa-thach` (SK-062). "
+    },
+    "tray.tray_amber_spider": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Jumping_spider_in_amber.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Jumping_spider_in_amber.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "A jumping spider in Baltic amber",
+      "author": "Kaldari",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "note": "SK-063 (designer 22/11): chép mục `tray.tray_amber_spider` của bài lưu kho `nhieu-cach-tao-thanh-hoa-thach` (SK-062). "
+    },
+    "vocab.amber": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Baltic-amber-colours.JPG",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Baltic-amber-colours.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Baltic-amber-colours",
+      "author": "PrinWest Handelsagentur J. Kossowski",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "note": "SK-063 (designer 22/11): chép mục `vocab.amber` của bài lưu kho `nhieu-cach-tao-thanh-hoa-thach` (SK-062). "
+    },
+    "vocab.resin": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Cedar_Fire-California_(20160824-FS-LSC-1116).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Cedar_Fire-California_%2820160824-FS-LSC-1116%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Resin on a tree trunk",
+      "author": "USDAgov",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Cedar_Fire-California_(20160824-FS-LSC-1116).jpg",
+      "crop": {
+        "left": 0,
+        "top": 0.3,
+        "width": 1,
+        "height": 0.5
+      },
+      "note": "SK-063 (designer 22/11): chép mục `vocab.resin` của bài lưu kho `nhieu-cach-tao-thanh-hoa-thach` (SK-062).  SK-063 (designer 22/11): cắt lấy dải giữa có cục nhựa (khung gần 4:3) cho thẻ Từ mới 4:3 và lựa chọn 5:2 bài tám câu w1."
+    },
+    "vocab.minerals": {
+      "same_as": "tray.tray_stone_wood"
+    },
+    "q5.q5_leaf": {
+      "own": {
+        "file": "content/images/own/da-va-dat/hoa-thach-hinh-thanh-the-nao.q5.q5_leaf.jpg",
+        "method": "drawn"
+      },
+      "title": "An ant on a green leaf",
+      "note": "SK-063 (designer 22/11): cùng con kiến, cùng cỡ với hai lựa chọn kia, khung 5:2; vẽ bằng SVG, xuất JPEG (1024×768, hoặc 1024×410 cho khung 5:2), cùng nét hình tự vẽ của chủ đề: màu chuyển nhẹ, bóng mềm, không viền đen, không chữ."
+    },
+    "q5.q5_resin": {
+      "own": {
+        "file": "content/images/own/da-va-dat/hoa-thach-hinh-thanh-the-nao.q5.q5_resin.jpg",
+        "method": "drawn"
+      },
+      "title": "An ant in a drop of tree resin",
+      "note": "SK-063 (designer 22/11): cùng con kiến, cùng cỡ, trong giọt nhựa vàng chảy trên vỏ cây, khung 5:2; vẽ bằng SVG, xuất JPEG (1024×768, hoặc 1024×410 cho khung 5:2), cùng nét hình tự vẽ của chủ đề: màu chuyển nhẹ, bóng mềm, không viền đen, không chữ."
+    },
+    "q5.q5_honey": {
+      "own": {
+        "file": "content/images/own/da-va-dat/hoa-thach-hinh-thanh-the-nao.q5.q5_honey.jpg",
+        "method": "drawn"
+      },
+      "title": "An ant in a jar of honey",
+      "note": "SK-063 (designer 22/11): cùng con kiến, cùng cỡ, trong lọ thuỷ tinh mật ong không nhãn, khung 5:2; vẽ bằng SVG, xuất JPEG (1024×768, hoặc 1024×410 cho khung 5:2), cùng nét hình tự vẽ của chủ đề: màu chuyển nhẹ, bóng mềm, không viền đen, không chữ."
+    },
+    "tray.tray_honey": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Honey_dripper_load.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/48/Honey_dripper_load.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Honey dripper load",
+      "author": "Matankic",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0,
+        "top": 0.02,
+        "width": 1,
+        "height": 0.68
+      },
+      "note": "SK-063 (designer 22/11): mật ong chảy thành dòng từ cái muỗng gỗ xuống lọ thuỷ tinh không nhãn, chụp gần trên nền trơn; không tay, không chữ. Cắt bỏ đáy lọ để khung còn khoảng 7:6 (dùng cho món kệ 1:1 và lựa chọn 5:2 của bài tám câu w1)."
     }
   }
 }

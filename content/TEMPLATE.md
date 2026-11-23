@@ -55,7 +55,15 @@ Khung chuẩn cho mỗi bài `content/<age_group>/<topic_slug>/<nn>-<lesson_slug
 
 **Hình (SK-033)** *(nháp AI)*
 
-Duy chốt 9/11: trẻ học chủ yếu bằng hình. Hình là ảnh chụp thật hoặc hình vẽ gần thực tế, từ nguồn miễn phí cho phép dùng thương mại. Không lấy hình AI từ nguồn ngoài; không dùng hình hoạt hình, giấy cắt cho hình nội dung. Nguồn và giấy phép được nhận: SK-033 mục "Giấy phép". Biên tập viết `brief` và `alt`; người chọn ảnh tìm ảnh và kiểm giấy phép.
+Duy chốt 9/11: trẻ học chủ yếu bằng hình. Hình là ảnh chụp thật hoặc hình vẽ gần thực tế, từ nguồn miễn phí cho phép dùng thương mại. Không lấy hình AI từ nguồn ngoài; không dùng hình hoạt hình cho hình nội dung; không dùng giấy cắt cho hình nội dung, trừ chỗ Duy cho phép theo chủ đề (đoạn ngay dưới). Nguồn và giấy phép được nhận: SK-033 mục "Giấy phép". Biên tập viết `brief` và `alt`; người chọn ảnh tìm ảnh và kiểm giấy phép.
+
+**Hình vẽ giấy cắt style E cho hình nội dung** (Duy 19/11 ở SK-058, Duy 20/11 ở SK-063; đề xuất SK-058 mục "Đề xuất cho vùng khác") *(nháp AI, 22/11)*:
+- Hình nội dung mặc định là ảnh chụp (hoặc hình vẽ gần thực tế theo đoạn `[hình vẽ]` dưới đây). Hình vẽ giấy cắt style E chỉ được dùng **khi Duy cho phép theo chủ đề**, và phải ghi trong ticket cùng mục Quy ước hình của `_topic.md`, từng hình một. Đã cho phép: Explorer *Núi, sông và biển* bài 1 (toàn cảnh đất liền và biển, SK-058, Duy 19/11); Discoverer *Đá và đất* bài 12 tới 14 (các lớp Trái Đất, chỉ khi không có ảnh thật hợp lệ, SK-063, Duy 20/11). Chỗ khác muốn dùng thì hỏi PM trước.
+- Brief mở đầu bằng nhãn `[hình vẽ]`, rồi ghi rõ "giấy cắt style E" và chỗ cho phép (ticket).
+- Luật đi kèm:
+  - trong một câu quiz và trên một kệ Chơi chỉ dùng một kiểu hình (cùng là giấy cắt, hoặc cùng là ảnh chụp);
+  - đáp án đúng không được là hình vẽ duy nhất giữa các ảnh chụp, và ngược lại;
+  - không vẽ hình Trái Đất từ vũ trụ, bản đồ, bờ biển Việt Nam; hình cắt lớp Trái Đất không vẽ châu lục, bản đồ, bờ biển.
 
 Duy chốt 10/11: đồ vật, cảnh không có ảnh miễn phí hợp lệ thì designer vẽ minh hoạ gần thực tế (hình tự vẽ, credit "Science Kids", `changes: ["drawn"]`); cảnh khó thì designer ghép từ ảnh đã có (hình ghép). Hình không có chữ ở mọi nhóm tuổi, kể cả nhãn chữ song ngữ ở phần Học: tên gọi nằm ở câu, món ví dụ và từ vựng.
 - **Chỗ phải có `image`** (mọi nhóm tuổi):

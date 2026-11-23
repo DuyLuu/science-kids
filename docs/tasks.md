@@ -1,6 +1,6 @@
 # Tasks · việc đang dở và còn mở
 
-Cập nhật: 20/11/2026. File này chỉ theo dõi việc **chưa xong**. Chi tiết, bằng chứng và lịch sử nằm trong từng ticket ở [backlog/](backlog/README.md). Xong việc nào thì xoá dòng đó ở đây và cập nhật trạng thái trong ticket.
+Cập nhật: 22/11/2026. File này chỉ theo dõi việc **chưa xong**. Chi tiết, bằng chứng và lịch sử nằm trong từng ticket ở [backlog/](backlog/README.md). Xong việc nào thì xoá dòng đó ở đây và cập nhật trạng thái trong ticket.
 
 Ký hiệu: **[Duy]** cần Duy quyết hoặc tự làm · **[agent]** agent làm được, chờ Duy giao · **[chặn]** chặn phát hành.
 
@@ -15,6 +15,9 @@ Ký hiệu: **[Duy]** cần Duy quyết hoặc tự làm · **[agent]** agent l�
 | [SK-059](backlog/SK-059-play-shelf-zoom-drag.md) | Kệ Chơi: chạm xem to, giữ kéo vào giỏ | **[Duy]** chốt để publish canvas `Explorer-A.html`, `Discoverer-A2.html` |
 | [SK-060](backlog/SK-060-ui-tests-a2-flow.md) | UI test theo luồng A2 và 9 lỗi app | **[agent]** chạy lại cả bộ UI một lần; lỗi 6 (chạm đáp án đầu không phát lời) chập chờn, chưa tái hiện |
 | [SK-061](backlog/SK-061-explorer-10-sky-day-and-night.md) | Bỏ *Nước quanh em*; Explorer #10 *Bầu trời ngày và đêm* | **[Duy]** giữ hay đổi 2 bài PM thay (bài 3, bài 6). **[agent]** chơi bài 1, 4, 5, 6 trên iPhone 16; xem tab Thẻ "Thẻ bầu trời"; content-editor sửa alt B8, B10 |
+| [SK-062](backlog/SK-062-discoverer-catalog-2026-11-20.md) | Danh mục Discoverer 14 / 97, cả app 40 / 317; lưu kho 9 bài và *Ăn uống lành mạnh*; 40 icon | PM nghiệm thu 22/11. **[Duy]** review, commit chung với SK-063, SK-064; tên EN PM đặt cho các bài. Chưa chạy `IPadLayoutUITests` |
+| [SK-063](backlog/SK-063-discoverer-pilot-generic-fixes.md) | Sửa 6 chủ đề pilot: 8 bài mới, 8 bài sửa, G1–G5; 37 bài chơi được | PM nghiệm thu 22/11. **[Duy]** nét hình vẽ (đề xuất giữ hiện trạng), file hình cũ không dùng (đề xuất xoá khi commit). Tester chưa rà lại lượt sửa N1–N5 |
+| [SK-064](backlog/SK-064-journey-stages-even-split.md) | Chặng bản đồ chia đều, tối đa 5 chủ đề: Discoverer 3, Explorer 2, Scientist 4 | PM nghiệm thu 22/11. **[Duy]** Explorer #4 hết chặng riêng (thay ý 16/11); publish canvas 4 artboard khi chốt. **[agent]** tester mở artboard so với app; chụp bản đồ Scientist |
 
 ## 2. Đang làm dở
 
@@ -22,7 +25,7 @@ Ký hiệu: **[Duy]** cần Duy quyết hoặc tự làm · **[agent]** agent l�
 | --- | --- | --- |
 | [SK-043](backlog/SK-043-lesson-screens-picture-book.md) | in_progress | Màn Học, Chơi, Quiz hướng A Sách tranh: app đã chạy theo A2; ticket cần PM rà lại và đóng |
 | [SK-044](backlog/SK-044-answer-feedback.md) | in_progress | Phản hồi đáp án theo tuổi: đã dùng ở mọi bài Explorer; PM rà tiêu chí còn lại và đóng |
-| [SK-034](backlog/SK-034-journey-roadmap.md) | in_progress | Bản đồ Hành trình: app có 6 chặng Explorer, 43 icon; PM rà và đóng |
+| [SK-034](backlog/SK-034-journey-roadmap.md) | in_progress | Bản đồ Hành trình: app chia chặng đều (SK-064, 22/11), 40 icon; PM rà và đóng sau khi Duy duyệt SK-064 |
 
 ## 3. Todo (đã có ticket, chưa làm)
 
@@ -40,12 +43,21 @@ Ký hiệu: **[Duy]** cần Duy quyết hoặc tự làm · **[agent]** agent l�
 - **Dọn "Dùng lại hình" trỏ qua hai chặng**: 18 chỗ ở *Núi, sông và biển*, 10 chỗ ở *Bầu trời ngày và đêm*. **[agent]** content-editor.
 - **Bố cục chip nhóm trên kệ Chơi**: chấm nhỏ hơn hoặc chip rộng hơn để tên nhóm hai dòng còn chỗ lớn lên theo Dynamic Type (SK-060). **[agent]** designer.
 - **TEMPLATE.md còn ghi cấm hình giấy cắt**, trong khi Duy đã cho phép vẽ minh hoạ (SK-058). **[agent]** content-editor sửa.
-- **Lộ trình Discoverer và Scientist** (bản rà 18/11 mục 4.2–4.3). **[Duy]** chốt trước khi soạn tiếp. Kèm hai ý chuyển từ Explorer: "Nổi hay chìm" chưa có chỗ; an toàn gần nước đưa vào Discoverer #9.
+- **Lộ trình Scientist** (bản rà 18/11 mục 4.3). **[Duy]** chốt trước khi soạn Scientist. Discoverer đã chốt 20/11 và 22/11 (hai dòng dưới).
+- **Lượt sửa nhỏ Discoverer sau SK-063** (một lần `tts`): #5 bài 2 ô "Storm clouds" chữ "very tall and dark" mà ảnh là mây đe trắng trên trời xanh (PM đề xuất đổi ảnh `explore_cloud` sang mây giông chân sẫm, giữ chữ); #6 bài 14 ý chính 2 dài 15 từ, rút còn một câu. Không chặn. **[agent]** designer, content-editor.
+- **Hai icon** (tester SK-062): đuôi cá voi của `new-oceans` dễ đọc thành cá; bóng hai mảnh của `introduction-to-light-and-shadows`. Không chặn. **[agent]** designer.
+- **Soạn Discoverer #7 *Hệ Mặt Trời*** (8 bài): mở ticket sau khi Duy review SK-063 và chốt nét hình vẽ cho hình mới. **[agent]** PM.
+- ~~**Rà Discoverer theo tiêu chí "generic về tự nhiên"**~~ **Duy chốt 20/11** ([discoverer-review-2026-11-20.md](discoverer-review-2026-11-20.md)): cả mục 6 theo đề xuất PM; lộ trình Discoverer coi như đã chốt, 14 chủ đề, 97 bài. An toàn gần nước là ô "Cùng người lớn" ở Discoverer #10 *Sông, hồ* bài 2, 4 (số mới từ 22/11). Đã có ticket: [SK-062](backlog/SK-062-discoverer-catalog-2026-11-20.md) (danh mục), [SK-063](backlog/SK-063-discoverer-pilot-generic-fixes.md) (sửa 6 chủ đề đã soạn), nay chờ Duy review (mục 1). Xoá dòng này khi Duy đọc.
+- ~~**Rà Discoverer lượt 3: trùng ý, kế thừa Explorer, ví dụ chung**~~ **Duy chốt 22/11** ([discoverer-review-2026-11-20.md](discoverer-review-2026-11-20.md) mục 8, cả 8.1–8.6): đổi góc 5 bài trùng Explorer, đổi chỗ #9 và #10 (#9 *Nước đổi dạng*, #10 *Sông, hồ*), thêm tiêu chí G5 (ví dụ chung của thế giới), "Nổi hay chìm" không thành bài, chỉ còn ý băng nổi ở #9 bài 7. Vẫn 97 bài. PM đã sửa [SK-062](backlog/SK-062-discoverer-catalog-2026-11-20.md), [SK-063](backlog/SK-063-discoverer-pilot-generic-fixes.md), `syllabus.md`. Xoá dòng này khi Duy đọc.
 
 ## 5. Chờ Duy hoặc chuyên môn trước khi phát hành
 
-- **[chặn] [CẦN KIỂM]:** mọi chủ đề Explorer và Discoverer đã soạn đều có dòng `[CẦN KIỂM]` cần người chuyên môn đọc. Ví dụ: *Bầu trời* 50 dòng, *Núi, sông và biển* 51 dòng.
-- **[chặn] Nghe clip VI:** chưa ai nghe các clip của SK-048, SK-049, SK-050, SK-053, SK-058, SK-061.
+- **[chặn] [CẦN KIỂM]:** mọi chủ đề Explorer và Discoverer đã soạn đều có dòng `[CẦN KIỂM]` cần người chuyên môn đọc. Ví dụ: *Bầu trời* 50 dòng, *Núi, sông và biển* 51 dòng. SK-063 thêm dòng mới ở 8 bài mới và các ví dụ G5 (tester đã đối chiếu nguồn mở cho #6 bài 13–14).
+- **[chặn] Nghe clip VI:** chưa ai nghe các clip của SK-048, SK-049, SK-050, SK-053, SK-058, SK-061, SK-063 (8 bài mới, các dòng sửa; tên riêng mới "Bra-xin", "Na Uy", "Hy Lạp", "sông Nin", "Ai Cập", "Vê-nê-xu-ê-la").
+- **[Duy] Nét hình vẽ** (SK-063): hình vẽ mới của #5 là giấy cắt, của #1 bài 5 và #6 theo nét cũ. PM đề xuất giữ hiện trạng; chốt nét cho hình vẽ mới khi mở #7.
+- **[Duy] File hình cũ không dùng** (SK-063): 8 file `mua-mua-bao.*` của #5 và nhóm file `b01-…`, `b08-…`, `b13-…` của #6. PM đề xuất xoá khi commit.
+- **[Duy] Bản đồ `explore_vietnam`** (#1 bài 2): trống từ SK-033, chờ cách dùng bản đồ nhà nước.
+- **[Duy] Explorer #4 hết chặng riêng** (SK-064 Quyết định 6): PM đề xuất giữ một luật cho cả ba nhóm.
 - **[Duy] Kiểm trên máy thật:** VoiceOver, iPad, iPhone SE.
 - **[Duy] Openverse:** 4 cảnh báo tác giả.
 - **[Duy] Mục ảnh nhỏ không chặn** của SK-061 (C1 trăng nền đen, C2, C3, B11, B13–B22): PM đề xuất chấp nhận cả nhóm.

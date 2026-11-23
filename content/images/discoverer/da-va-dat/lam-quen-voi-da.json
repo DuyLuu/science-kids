@@ -37,42 +37,8 @@
       "same_as": "q4_slope",
       "lesson": "be-mat-trai-dat/nui-lua"
     },
-    "learn.explore.explore_around": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Dry_stone_wall_-_16_June_2025.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Dry_stone_wall_-_16_June_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "An old dry stone wall",
-      "author": "Aethonatic",
-      "license": "CC0 1.0",
-      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-      "note": "Tường rào xếp đá tự nhiên không trát vữa, giữa bãi cỏ; không có ảnh Việt Nam hợp giấy phép."
-    },
     "learn.explore.explore_ground": {
       "same_as": "vocab.quarry"
-    },
-    "learn.explore.explore_materials": {
-      "own": {
-        "file": "content/images/own/da-va-dat/b01-learn.explore.explore_materials.jpg",
-        "method": "drawn"
-      },
-      "title": "A wooden chair, a plastic basin and a stone mortar",
-      "note": "Designer (agent) 11/11 vẽ bằng SVG, xuất JPEG 1024×768 (Duy 10/11 cho vẽ khi không có ảnh miễn phí hợp lệ); cùng nét hình tự vẽ của các chủ đề trước: màu chuyển nhẹ, bóng mềm, không viền đen, không chữ, không số, không nét mặt người. Commons trả HTTP 429 quá ba lần (hai lượt) 11/11 nên dừng gọi mạng và vẽ (main session dặn); vẽ ghế gỗ, chậu nhựa xanh, cối đá cạnh nhau (thay hình ghép ảnh, vì ghế và chậu là hình vẽ)."
-    },
-    "learn.explore.explore_made": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Simple_Brick_Kiln_@SongHau-Mekong_Vietnam.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Simple_Brick_Kiln_%40SongHau-Mekong_Vietnam.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Brick kilns by a river in Vietnam",
-      "author": "BacLuong at Vietnamese Wikipedia",
-      "license": "Public domain",
-      "license_url": "https://commons.wikimedia.org/wiki/File:Simple_Brick_Kiln_@SongHau-Mekong_Vietnam.jpg",
-      "crop": {
-        "left": 0,
-        "top": 0.05,
-        "width": 0.56,
-        "height": 0.8
-      },
-      "note": "Lò gạch thủ công bên sông Hậu (Việt Nam); cắt bỏ phần có bóng người ở xa."
     },
     "tray.tray_islands": {
       "same_as": "ha_long",
@@ -94,32 +60,6 @@
         "height": 0.6
       },
       "note": "Mấy viên gạch nung xếp chồng (Openverse/Flickr, đã kiểm trang gốc); không có ảnh một viên gạch đơn hợp lệ, cắt một chồng gạch (đề xuất đổi alt thành số nhiều)."
-    },
-    "tray.tray_steps": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Granite_stairs_in_St%C3%A5ngehuvud_reserve.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Granite_stairs_in_St%C3%A5ngehuvud_reserve.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Granite stone steps",
-      "author": "W.carter",
-      "license": "CC0 1.0",
-      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-      "note": "Bậc thềm đá hoa cương hồng xám có tay vịn, ngoài trời; không có ảnh bậc thềm trước cửa hợp lệ (đề xuất đổi alt)."
-    },
-    "tray.tray_mortar": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Shang_Stone_Mortar_%26_Pestle_(10325250986).jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/85/Shang_Stone_Mortar_%26_Pestle_%2810325250986%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "A stone mortar and pestle",
-      "author": "Gary Todd from Xinzheng, China",
-      "license": "CC0 1.0",
-      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-      "crop": {
-        "left": 0.05,
-        "top": 0.12,
-        "width": 0.9,
-        "height": 0.8
-      },
-      "note": "Cối và chày đá (hiện vật bảo tàng); cắt bỏ mép tủ kính."
     },
     "tray.tray_concrete": {
       "source": "Wikimedia Commons",
@@ -145,59 +85,12 @@
       "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
       "note": "Mặt đường nhựa xám lấm tấm đá dăm, chụp thẳng từ trên xuống."
     },
-    "tray.tray_wall": {
-      "same_as": "learn.explore.explore_around"
-    },
-    "tray.tray_mill": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:IronAgeBee-HiveQuern.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/IronAgeBee-HiveQuern.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "A round stone hand mill",
-      "author": "WikiEditor451",
-      "license": "CC0 1.0",
-      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-      "note": "Cối xay đá hai tầng tròn (cối xay tay cổ, hiện vật bảo tàng); không có tay quay gỗ."
-    },
     "q1": {
-      "same_as": "learn.explore.explore_around"
-    },
-    "q1.q1_sawmill": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Logs_at_Jensen_sawmill_(26883097976).jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Logs_at_Jensen_sawmill_%2826883097976%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Logs piled up at a sawmill",
-      "author": "Intermountain Forest Service, USDA Region 4 Photography",
-      "license": "Public domain",
-      "license_url": "https://commons.wikimedia.org/wiki/File:Logs_at_Jensen_sawmill_(26883097976).jpg",
-      "crop": {
-        "left": 0,
-        "top": 0.38,
-        "width": 0.62,
-        "height": 0.62
-      },
-      "note": "Gỗ tròn xếp chồng ở xưởng gỗ; cắt bỏ phần đầu gỗ có vết sơn đánh dấu."
-    },
-    "q1.q1_kiln": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Simple_Brick_Kiln_@SongHau-Mekong_Vietnam.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Simple_Brick_Kiln_%40SongHau-Mekong_Vietnam.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Brick kilns by a river in Vietnam",
-      "author": "BacLuong at Vietnamese Wikipedia",
-      "license": "Public domain",
-      "license_url": "https://commons.wikimedia.org/wiki/File:Simple_Brick_Kiln_@SongHau-Mekong_Vietnam.jpg",
-      "crop": {
-        "left": 0,
-        "top": 0.16,
-        "width": 0.56,
-        "height": 0.34
-      },
-      "note": "A2 14/11 (designer, SK-043): cùng ảnh với da-va-dat/lam-quen-voi-da learn.explore.explore_made, cắt riêng cho khung 5:2 (trước: same_as learn.explore.explore_made)."
-    },
-    "q1.q1_quarry": {
-      "same_as": "vocab.quarry"
+      "same_as": "tray.tray_mountain",
+      "lesson": "be-mat-trai-dat/dat-va-nuoc-tren-trai-dat"
     },
     "q2": {
-      "same_as": "learn.explore.explore_materials"
+      "same_as": "vocab.material"
     },
     "q2.q2_materials": {
       "own": {
@@ -222,28 +115,6 @@
       },
       "title": "A young plant in a pot",
       "note": "Designer (agent) 11/11 vẽ bằng SVG, xuất JPEG 1024×768 (Duy 10/11 cho vẽ khi không có ảnh miễn phí hợp lệ); cùng nét hình tự vẽ của các chủ đề trước: màu chuyển nhẹ, bóng mềm, không viền đen, không chữ, không số, không nét mặt người. Commons trả HTTP 429 quá ba lần (hai lượt) 11/11 nên dừng gọi mạng và vẽ (main session dặn); ba thẻ từ vẽ cùng nét."
-    },
-    "q3": {
-      "same_as": "tray.tray_steps"
-    },
-    "q3.q3_mortar": {
-      "same_as": "tray.tray_mortar"
-    },
-    "q3.q3_board": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Wooden_cutting_board_2017.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Wooden_cutting_board_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Wooden cutting board 2017",
-      "author": "Fructibus",
-      "license": "CC0 1.0",
-      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-      "note": "Thớt gỗ trên mặt bàn nâu; thớt chữ nhật có cán, không phải thớt tròn (đề xuất đổi alt)."
-    },
-    "q3.q3_brick": {
-      "same_as": "tray.tray_brick"
-    },
-    "q3.q3_mill": {
-      "same_as": "tray.tray_mill"
     },
     "q4": {
       "own": {
@@ -278,47 +149,36 @@
       "note": "Designer (agent) 11/11 vẽ bằng SVG, xuất JPEG 1024×768 (Duy 10/11 cho vẽ khi không có ảnh miễn phí hợp lệ); cùng nét hình tự vẽ của các chủ đề trước: màu chuyển nhẹ, bóng mềm, không viền đen, không chữ, không số, không nét mặt người. Commons trả HTTP 429 quá ba lần (hai lượt) 11/11 nên dừng gọi mạng và vẽ (main session dặn); ba lựa chọn vẽ cùng nét: Commons không có ảnh hòn cuội xám, viên ngói Việt Nam hợp lệ trên nền trơn (11/11)."
     },
     "q5": {
-      "same_as": "tray_rain_roof",
-      "lesson": "nao-bo-va-giac-quan/giac-quan-gui-tin-ve-nao"
-    },
-    "q5.q5_rock": {
-      "own": {
-        "file": "content/images/own/da-va-dat/b01-q5.q5_rock.jpg",
-        "method": "drawn"
-      },
-      "title": "A flat grey slab",
-      "note": "Designer (agent) 11/11 vẽ bằng SVG, xuất JPEG 1024×768 (Duy 10/11 cho vẽ khi không có ảnh miễn phí hợp lệ); cùng nét hình tự vẽ của các chủ đề trước: màu chuyển nhẹ, bóng mềm, không viền đen, không chữ, không số, không nét mặt người. Commons trả HTTP 429 quá ba lần (hai lượt) 11/11 nên dừng gọi mạng và vẽ (main session dặn); ba lựa chọn vẽ cùng nét, cùng cỡ."
-    },
-    "q5.q5_wood": {
-      "own": {
-        "file": "content/images/own/da-va-dat/b01-q5.q5_wood.jpg",
-        "method": "drawn"
-      },
-      "title": "A brown plank",
-      "note": "Designer (agent) 11/11 vẽ bằng SVG, xuất JPEG 1024×768 (Duy 10/11 cho vẽ khi không có ảnh miễn phí hợp lệ); cùng nét hình tự vẽ của các chủ đề trước: màu chuyển nhẹ, bóng mềm, không viền đen, không chữ, không số, không nét mặt người. Commons trả HTTP 429 quá ba lần (hai lượt) 11/11 nên dừng gọi mạng và vẽ (main session dặn); ba lựa chọn vẽ cùng nét, cùng cỡ."
-    },
-    "q5.q5_bamboo": {
-      "own": {
-        "file": "content/images/own/da-va-dat/b01-q5.q5_bamboo.jpg",
-        "method": "drawn"
-      },
-      "title": "A bundle of bamboo poles",
-      "note": "Designer (agent) 11/11 vẽ bằng SVG, xuất JPEG 1024×768 (Duy 10/11 cho vẽ khi không có ảnh miễn phí hợp lệ); cùng nét hình tự vẽ của các chủ đề trước: màu chuyển nhẹ, bóng mềm, không viền đen, không chữ, không số, không nét mặt người. Commons trả HTTP 429 quá ba lần (hai lượt) 11/11 nên dừng gọi mạng và vẽ (main session dặn); ba lựa chọn vẽ cùng nét, cùng cỡ."
+      "same_as": "tray.tray_stream",
+      "lesson": "be-mat-trai-dat/dat-va-nuoc-tren-trai-dat"
     },
     "q6": {
-      "own": {
-        "file": "content/images/own/da-va-dat/b01-q6.jpg",
-        "method": "drawn"
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:The_Giant%27s_Causeway_landscape.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/The_Giant%27s_Causeway_landscape.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "The Giant's Causeway landscape",
+      "author": "Yujin",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0.25,
+        "top": 0,
+        "width": 0.75,
+        "height": 1
       },
-      "title": "A red brick wall",
-      "note": "Designer (agent) 11/11 vẽ bằng SVG, xuất JPEG 1024×768 (Duy 10/11 cho vẽ khi không có ảnh miễn phí hợp lệ); cùng nét hình tự vẽ của các chủ đề trước: màu chuyển nhẹ, bóng mềm, không viền đen, không chữ, không số, không nét mặt người. Commons trả HTTP 429 quá ba lần (hai lượt) 11/11 nên dừng gọi mạng và vẽ (main session dặn); hình câu hỏi: tường gạch đỏ chưa trát."
+      "note": "SK-063 (designer 22/11): cột đá ba-dan sáu cạnh sẫm màu xếp sát nhau như tổ ong ở bờ biển Giant's Causeway (Bắc Ai-len), chụp gần từ trên xuống, thấy biển phía sau. Cắt bỏ một phần tư bên trái (có vài khách tham quan nhỏ). Brief cho dùng ảnh nơi khác thay Gành Đá Đĩa."
     },
     "vocab.rock": {
       "same_as": "rock",
       "lesson": "be-mat-trai-dat/ben-trong-trai-dat"
     },
     "vocab.material": {
-      "same_as": "learn.explore.explore_materials"
+      "own": {
+        "file": "content/images/own/da-va-dat/b01-learn.explore.explore_materials.jpg",
+        "method": "drawn"
+      },
+      "title": "A wooden chair, a plastic basin and a stone mortar",
+      "note": "Designer (agent) 11/11 vẽ bằng SVG, xuất JPEG 1024×768 (Duy 10/11 cho vẽ khi không có ảnh miễn phí hợp lệ); cùng nét hình tự vẽ của các chủ đề trước: màu chuyển nhẹ, bóng mềm, không viền đen, không chữ, không số, không nét mặt người. Commons trả HTTP 429 quá ba lần (hai lượt) 11/11 nên dừng gọi mạng và vẽ (main session dặn); vẽ ghế gỗ, chậu nhựa xanh, cối đá cạnh nhau (thay hình ghép ảnh, vì ghế và chậu là hình vẽ). SK-063 (designer 22/11): đổi key `learn.explore.explore_materials` → `vocab.material` (ô Học bỏ, từ `material` giữ hình), không vẽ lại."
     },
     "vocab.natural": {
       "same_as": "tray_stream",
@@ -334,12 +194,184 @@
       "license_url": "https://creativecommons.org/licenses/by/2.0",
       "note": "Mỏ đá vôi lộ thiên nhìn từ trên cao, vách cắt thành nhiều bậc; không người, không máy có chữ."
     },
-    "vocab.concrete": {
-      "same_as": "tray.tray_concrete"
-    },
     "reward.pebble_card": {
       "same_as": "w1_stone",
       "lesson": "ho-hap/vi-sao-ta-phai-tho"
+    },
+    "tray.tray_limestone_hill": {
+      "same_as": "vocab.rock",
+      "lesson": "be-mat-trai-dat/ben-trong-trai-dat"
+    },
+    "q1.q1_soil": {
+      "same_as": "vocab.soil",
+      "lesson": "da-va-dat/dat-gom-nhung-gi"
+    },
+    "q1.q1_ice": {
+      "same_as": "q1.q1_ice",
+      "lesson": "be-mat-trai-dat/nui-lua"
+    },
+    "q3.q3_iceberg": {
+      "same_as": "tray.tray_iceberg",
+      "lesson": "da-va-dat/vo-trai-dat"
+    },
+    "q3.q3_pebble": {
+      "same_as": "w1.w1_stone",
+      "lesson": "ho-hap/vi-sao-ta-phai-tho"
+    },
+    "learn.explore.explore_mountains": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Forcella_del_Diavolo,_Cadini_di_Misurina_3.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Forcella_del_Diavolo%2C_Cadini_di_Misurina_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Forcella del Diavolo, Cadini di Misurina 3",
+      "author": "Milijana Pavlović",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "crop": {
+        "left": 0,
+        "top": 0,
+        "width": 1,
+        "height": 0.8
+      },
+      "note": "SK-063 (designer 22/11): đỉnh núi đá xám nhọn, trơ trụi ở Cadini di Misurina (dãy Đô-lô-mít, Ý), chụp xa từ Monte Piana; trời nhiều mây (ảnh Đô-lô-mít trời xanh hợp lệ đều có người, đường hoặc nhà). Cắt bỏ phần thung lũng dưới, khung gần vuông cho ô Học, món kệ và hình câu bài hai."
+    },
+    "learn.explore.explore_slow": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Grand_Canyon,_Arizona,_USA_-_panoramio_(7).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/48/Grand_Canyon%2C_Arizona%2C_USA_-_panoramio_%287%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Grand Canyon, Arizona, USA - panoramio (7)",
+      "author": "MARELBU",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "note": "SK-063 (designer 22/11): vách hẻm núi Grand Canyon (Mỹ) nhiều lớp đá đỏ, nâu, kem chồng lên nhau, chụp xa; đáy hẻm có dòng sông nhỏ; không người, không lan can."
+    },
+    "tray.tray_peak": {
+      "same_as": "learn.explore.explore_mountains"
+    },
+    "q1.q1_rock": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Large_layered_anorthosite_inclusion_(Precambrian)_in_Beaver_River_Diabase_(Beaver_Bay_Complex,_Mesoproterozoic,_1096_Ma)_(Split_Rock_Lighthouse,_Minnesota,_USA)_8.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/01/Large_layered_anorthosite_inclusion_%28Precambrian%29_in_Beaver_River_Diabase_%28Beaver_Bay_Complex%2C_Mesoproterozoic%2C_1096_Ma%29_%28Split_Rock_Lighthouse%2C_Minnesota%2C_USA%29_8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Large layered anorthosite inclusion (Precambrian) in Beaver River Diabase (Beaver Bay Complex, Mesoproterozoic, 1096 Ma) (Split Rock Lighthouse, Minnesota, USA) 8",
+      "author": "James St. John",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0,
+        "top": 0.08,
+        "width": 1,
+        "height": 0.66
+      },
+      "note": "SK-063 (designer 22/11): mặt đá xám liền khối ngoài trời có vài vết nứt (đá anorthosite ở Minnesota, Mỹ), chụp gần, không cây cỏ; cắt khung 2:1 cho thẻ lựa chọn 5:2 (bỏ mầm cỏ nhỏ ở mép dưới)."
+    },
+    "q3": {
+      "same_as": "learn.explore.explore_slow"
+    },
+    "q3.q3_driftwood": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Giant_driftwood_logs_rialto_beach_c_bubar_march_06-2015_(16691261054).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/46/Giant_driftwood_logs_rialto_beach_c_bubar_march_06-2015_%2816691261054%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Giant driftwood logs rialto beach c bubar march 06-2015 (16691261054)",
+      "author": "Olympic National Park",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Giant_driftwood_logs_rialto_beach_c_bubar_march_06-2015_(16691261054).jpg",
+      "crop": {
+        "left": 0,
+        "top": 0.42,
+        "width": 0.55,
+        "height": 0.58
+      },
+      "note": "SK-063 (designer 22/11): khúc gỗ trôi dạt bạc màu, nứt vân, xám như đá trên bãi biển Rialto (công viên quốc gia Olympic, Mỹ; ảnh NPS, phạm vi công cộng). Cắt lấy khúc gỗ phía trước (bỏ rừng và biển), khung gần 3:2 cho lưới bốn lựa chọn 4:5."
+    },
+    "q5.q5_mountain": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Half-dome,_seen_from_the_Curry_Village_area_02.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Half-dome%2C_seen_from_the_Curry_Village_area_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Half-dome, seen from the Curry Village area 02",
+      "author": "EF5",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0,
+        "top": 0.14,
+        "width": 1,
+        "height": 0.66
+      },
+      "note": "SK-063 (designer 22/11): khối núi đá hoa cương xám Half Dome (Yosemite, Mỹ), sườn trơ đá, trời xanh; chân núi có rừng thông. Cắt khung gần 2:1 cho thẻ lựa chọn 5:2."
+    },
+    "q5.q5_banyan": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Banyan_tree_as_old_as_time_itself.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Banyan_tree_as_old_as_time_itself.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Banyan tree as old as time itself",
+      "author": "Kandukuru Nagarjun",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0,
+        "top": 0.06,
+        "width": 1,
+        "height": 0.8
+      },
+      "note": "SK-063 (designer 22/11): cây đa cổ thụ rất to ở Kanha (Ấn Độ), nhiều rễ phụ thả xuống, thấy gần cả cây; không người, không miếu."
+    },
+    "q5.q5_tortoise": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Giant_Tortoise.JPG",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/16/Giant_Tortoise.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Giant Tortoise",
+      "author": "Yotcmdr",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Giant_Tortoise.JPG",
+      "crop": {
+        "left": 0,
+        "top": 0.1,
+        "width": 1,
+        "height": 0.78
+      },
+      "note": "SK-063 (designer 22/11): rùa khổng lồ Al-đa-bra già đang bò trên cỏ, chụp ngang (vườn thú Beauval, Pháp; nền là tảng đá và bụi cây, không thấy chuồng, không chữ). Cắt khung gần 7:4 cho thẻ lựa chọn 5:2. Thay ảnh rùa Ga-la-pa-gốt (ảnh gốc chỉ 1024 px, upload.wikimedia.org trả 429 nhiều lượt)."
+    },
+    "learn.explore.explore_water": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Costa_Rica_May_2016,_dive_trip_to_Isle_Tortuga,_Rocky_Bottom.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/11/Costa_Rica_May_2016%2C_dive_trip_to_Isle_Tortuga%2C_Rocky_Bottom.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Costa Rica May 2016, dive trip to Isle Tortuga, Rocky Bottom",
+      "author": "micah420",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "note": "SK-063 (designer 22/11): đáy biển nông nhìn dưới nước (đảo Tortuga, Costa Rica): những tảng đá lớn phủ rong hai bên lối cát, một con cá nhỏ; không thợ lặn, không rác, không chữ. Lệch brief: nước hơi đục xanh lục, không phải ảnh NOAA (ảnh NOAA đáy đá hợp lệ đều có thợ lặn, san hô hay cá lớn che đá)."
+    },
+    "tray.tray_sea_floor": {
+      "same_as": "learn.explore.explore_water"
+    },
+    "tray.tray_river_rocks": {
+      "source": "Openverse/Flickr",
+      "openverse_id": "93f167d0-0f41-4230-84c8-9c5e67683b7f",
+      "source_url": "https://www.flickr.com/photos/99003655@N00/14100073930",
+      "file_url": "https://live.staticflickr.com/3716/14100073930_9171868e02_b.jpg",
+      "title": "Granite Boulders - Merced River South Fork",
+      "author": "docentjoyce",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "note": "SK-063 (designer 22/11): những tảng đá hoa cương tròn nhẵn nằm giữa dòng sông Merced (Mỹ), nước chảy trắng xoá quanh đá (Flickr \"Granite Boulders - Merced River South Fork\", trang gốc ghi CC BY 2.0, đã mở kiểm 22/11); không người, không thuyền, không cầu, không chữ."
+    },
+    "q3.q3_cliff": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Bempton_Cliffs_RSPB_nature_reserve.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Bempton_Cliffs_RSPB_nature_reserve.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Bempton Cliffs RSPB nature reserve",
+      "author": "Thomas Tolkien from Scarborough, UK",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0,
+        "top": 0.08,
+        "width": 1,
+        "height": 0.76
+      },
+      "note": "SK-063 (designer 22/11): vách đá cao dựng đứng bên biển ở Bempton (Anh), bọt sóng trắng ở chân vách, có chim biển nhỏ; không người, không nhà, không thuyền. Ảnh dọc, cắt còn khoảng 5:6 cho lưới bốn lựa chọn và thẻ từ cliff 4:3 (dưới ngưỡng 1,6). Ảnh vách biển Barbados ngang hơn nhưng có hai người trên đỉnh vách nên không dùng."
+    },
+    "vocab.cliff": {
+      "same_as": "q3.q3_cliff"
     }
   }
 }

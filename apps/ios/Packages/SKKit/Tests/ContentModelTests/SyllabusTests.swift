@@ -24,8 +24,10 @@ import Testing
         #expect(syllabus.schemaVersion == 1)
         #expect(!syllabus.syllabusVersion.isEmpty)
         #expect(syllabus.groups.map(\.ageGroup) == [.explorer, .discoverer, .scientist])
-        #expect(syllabus.groups.map(\.topics.count) == [10, 17, 16])
-        #expect(syllabus.groups.map { $0.topics.reduce(0) { $0 + $1.lessons.count } } == [64, 155, 156], "content/syllabus.json 20/11 (SK-061): Explorer has 64 lessons")
+        #expect(syllabus.groups.map(\.topics.count) == [10, 14, 16])
+        // SK-061 (20/11): Explorer has 64 lessons. SK-062 (Duy 20/11 and 22/11): Discoverer 14
+        // topics, 97 lessons (was 17, 155).
+        #expect(syllabus.groups.map { $0.topics.reduce(0) { $0 + $1.lessons.count } } == [64, 97, 156], "content/syllabus.json 22/11 (SK-062)")
         #expect(syllabus.groups.flatMap(\.topics).allSatisfy { $0.strand.isKnown })
     }
 
@@ -44,11 +46,14 @@ import Testing
         }
     }
 
-    /// SK-034: the Oak year of each topic (`source.year`), `nil` for the topics of our own; it
-    /// splits the journey map into stages. Encoding writes it back under `source`.
+    /// SK-034: the Oak year of each topic (`source.year`), `nil` for the topics of our own. It cut
+    /// the journey map into stages until SK-064 (stages of 4–5 topics since); kept as data.
+    /// Encoding writes it back under `source`.
     @Test func oakYearOfEachTopic() throws {
         let syllabus = try Self.syllabus()
-        #expect(syllabus.topics(for: .discoverer).map(\.oakYear) == [nil, nil, nil, nil, nil, 3, 3, 3, 3, 3, 3, 4, 4, 4, 4, 4, 4])
+        // SK-062 (Duy 20/11, #9 and #10 swapped 22/11): #6 Đá và đất (Year 3), #7–#8 new, #9 Nước
+        // đổi dạng (Year 4), #10 Sông, hồ (new), #11–#12 Year 3, #13–#14 Year 4.
+        #expect(syllabus.topics(for: .discoverer).map(\.oakYear) == [nil, nil, nil, nil, nil, 3, nil, nil, 4, nil, 3, 3, 4, 4])
         // Duy 14/11: Explorer #2 "Sinh vật sống ở đâu?" and #3 "Chuỗi thức ăn" (Oak Year 2) move up.
         // SK-048 (Duy 16/11): Explorer #4 "Những nơi sống trên Trái Đất" is a topic of our own (no year).
         // SK-050 (Duy 17/11): the two Oak season topics become #5 "Thời tiết và các mùa", also our own.
@@ -61,25 +66,48 @@ import Testing
             "introduction-to-food-chains", "new-habitats-around-the-world", "new-weather-and-seasons",
         ])
         #expect(syllabus.topics(for: .scientist).prefix(3).allSatisfy { $0.oakYear == nil })
-        let topic = try #require(syllabus.topics(for: .discoverer).first { $0.key == "healthy-eating" })
+        let topic = try #require(syllabus.topics(for: .discoverer).first { $0.key == "rocks-and-soils" })
         let again = try JSONDecoder().decode(Syllabus.TopicEntry.self, from: JSONEncoder().encode(topic))
         #expect(again == topic)
     }
 
-    /// Ăn uống lành mạnh is Discoverer #9 with its topic id; the two written lessons sit at 2 and 6.
-    @Test func healthyEatingCarriesTheWrittenLessons() throws {
+    /// SK-062: Đá và đất is Discoverer #6 with its topic id, 14 lessons in the new order; the ten
+    /// lessons written before keep their ids in their new slots (7 is the merged fossil lesson, the
+    /// old 8). SK-063 (22/11) wrote 4 and 12–14: every lesson of Discoverer #1–#6 has its id now
+    /// (37 lessons). Ăn uống lành mạnh left the syllabus: no slot points at its ids.
+    @Test func rocksAndSoilsCarriesTheWrittenLessons() throws {
         let topics = try Self.syllabus().topics(for: .discoverer)
-        let topic = try #require(topics.first { $0.key == "healthy-eating" })
-        #expect(topic.number == 9)
-        #expect(topic.topicId == UUID(uuidString: "d3a514ef-02cd-4386-a358-f01e425a10f8"))
-        #expect(topic.title.vi == "Ăn uống lành mạnh")
-        #expect(topic.lessons.count == 10)
-        let written = topic.lessons.filter { $0.lessonId != nil }
-        #expect(written.map(\.number) == [2, 6])
-        #expect(written.map(\.lessonId) == [
-            UUID(uuidString: "4b11eb40-9a47-4e5e-b4b5-bea60264ded3"),
-            UUID(uuidString: "23603940-87a2-435b-bf7d-c6c18f79e349"),
-        ])
+        let topic = try #require(topics.first { $0.key == "rocks-and-soils" })
+        #expect(topic.number == 6)
+        #expect(topic.topicId == UUID(uuidString: "bbfa4616-d17e-46ae-a035-5043ae608bf7"))
+        #expect(topic.title.vi == "Đá và đất")
+        #expect(topic.oakYear == 3)
+        #expect(topic.lessons.count == 14)
+        let ids: [Int: String] = [
+            1: "868995c8-879a-4598-b470-de86b4cf4b34", 2: "d2bd55a8-bb56-44ff-b642-5dc3f2f3158c",
+            3: "cc0fb575-ea1a-42d3-98a8-e53f184415c4", 5: "9f99a248-732c-41e2-bdb7-0dd41a16b707",
+            6: "aa984cc1-6e8a-4450-92ac-be22dc208043", 7: "89838997-a0a7-4e75-a862-a4f2136700df",
+            8: "0130d86c-0c2f-4219-b3f8-d8de4fb7a044", 9: "2b319744-2a0f-41e8-9c00-97af95098a9e",
+            10: "09e29d9b-d674-4bd6-bdf5-931a49fd24f2", 11: "fb8425d6-7d8b-4c48-9111-464cda4a7b39",
+            // SK-063: the four new lessons (rocks are made, under the soil, the crust, the core).
+            4: "8601f4fb-4526-41c9-94d7-fca34f359cf3", 12: "ea2d0015-c508-404a-9c7a-15bc908f3352",
+            13: "9c71e633-559e-4754-b343-c9ea65a43bd9", 14: "a2e3e8a0-f657-41c9-8a42-6a00f6701535",
+        ]
+        for (number, id) in ids {
+            #expect(topic.lessons.first { $0.number == number }?.lessonId == UUID(uuidString: id), "Đá và đất lesson \(number)")
+        }
+        // SK-063: no slot of #1–#6 is left unwritten (#3 and #4 have 4 lessons, #5 has 5, #6 has 14).
+        let firstSix = topics.prefix(6)
+        #expect(firstSix.map(\.lessons.count) == [5, 5, 4, 4, 5, 14])
+        #expect(firstSix.allSatisfy { $0.topicId != nil && $0.lessons.allSatisfy { $0.lessonId != nil } }, "every lesson of #1–#6 has its id")
+        // Ăn uống lành mạnh (topic d3a514ef…, lessons 4b11eb40…, 23603940…) is archived (SK-062).
+        let gone = ["d3a514ef-02cd-4386-a358-f01e425a10f8", "4b11eb40-9a47-4e5e-b4b5-bea60264ded3", "23603940-87a2-435b-bf7d-c6c18f79e349"]
+            .compactMap { UUID(uuidString: $0) }
+        let all = try Self.syllabus().groups.flatMap(\.topics)
+        #expect(!all.contains { $0.key == "healthy-eating" })
+        #expect(all.allSatisfy { topic in
+            !gone.contains { $0 == topic.topicId } && topic.lessons.allSatisfy { lesson in !gone.contains { $0 == lesson.lessonId } }
+        })
         // More topics get written over time; a lesson id only ever sits in a topic that has its id.
         #expect(topics.allSatisfy { $0.topicId != nil || $0.lessons.allSatisfy { $0.lessonId == nil } })
     }

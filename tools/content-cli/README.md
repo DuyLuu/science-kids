@@ -343,12 +343,13 @@ Thứ tự in: lỗi trước, cảnh báo sau; mỗi nhóm theo file (topic tr�
 | `md_id_missing` | lỗi | Còn chỗ chưa có id (dòng `id:` trống, hoặc khối không có dòng `id:`). Một dòng cho mỗi file, chỉ vào chỗ đầu, liệt kê các chỗ còn lại, nhắc chạy `ids` |
 | `md_id_invalid` | lỗi | `id` không phải UUID chữ thường 8-4-4-4-12 |
 | `md_id_duplicate` | lỗi | `id` trùng một id khác trong gốc nội dung; báo `file:dòng` của chỗ kia. Nhiều id trùng cùng một file khác (chép bài cũ quên xoá id) gộp một dòng |
-| `md_needs_check` | cảnh báo | File còn dòng `[CẦN KIỂM]`. Một dòng cho mỗi file, liệt kê số dòng |
+| `md_needs_check` | cảnh báo | File còn dòng `[CẦN KIỂM]`. Một dòng cho mỗi file, liệt kê số dòng. Không báo ở nội dung lưu kho (file hoặc chủ đề của nó có `archived: true`, SK-062) |
 
-**Danh mục `syllabus.json`** ([SK-030](../../docs/backlog/SK-030-full-syllabus-no-lock.md)). Thư mục đưa cho `validate` có `syllabus.json` ngay bên trong (`content/`) thì máy kiểm luôn file đó; thư mục chủ đề thì không. Luật nằm ở `packages/content-schema` (`syllabus.schema.json`, `scripts/lib/syllabus.mjs`, xem README ở đó); content-cli đọc file và đưa danh sách id của mọi `_topic.md` và bài `<nn>-*.md` dưới chính thư mục đó (`contentIndex` trong `src/markdown/files.ts`, chỉ đọc frontmatter bằng cùng parser). Bài thuộc chủ đề của thư mục chứa nó. Mỗi dòng: `<syllabus.json> <JSON pointer> [<mã>] <thông báo>`, thông báo mở đầu bằng nhóm, chủ đề (số, key) và bài (số, tên en). Thứ tự in: lỗi markdown, lỗi syllabus, cảnh báo markdown, cảnh báo syllabus. Dòng tổng thêm `· syllabus content/syllabus.json (3 nhóm, 43 chủ đề, 375 bài; 98 bài có lesson_id)`; phần "chưa có tên vi" mất khi mọi bài đã có `title.vi`. `import` không kiểm syllabus. Gọi `validate content/syllabus.json` (file lẻ) thì exit 2, nhắc đưa thư mục.
+**Danh mục `syllabus.json`** ([SK-030](../../docs/backlog/SK-030-full-syllabus-no-lock.md)). Thư mục đưa cho `validate` có `syllabus.json` ngay bên trong (`content/`) thì máy kiểm luôn file đó; thư mục chủ đề thì không. Luật nằm ở `packages/content-schema` (`syllabus.schema.json`, `scripts/lib/syllabus.mjs`, xem README ở đó); content-cli đọc file và đưa danh sách id, kèm cờ `archived`, của mọi `_topic.md` và bài `<nn>-*.md` dưới chính thư mục đó (`contentIndex` trong `src/markdown/files.ts`, chỉ đọc frontmatter bằng cùng parser). Bài thuộc chủ đề của thư mục chứa nó. Nội dung lưu kho (`archived: true` ở chủ đề hoặc bài, [SK-062](../../docs/backlog/SK-062-discoverer-catalog-2026-11-20.md)) vẫn nằm trong `content/` và giữ id, nhưng app không hiện: không ô nào được trỏ tới nó, và nó không bị cảnh báo `syllabus_unlisted`. Mỗi dòng: `<syllabus.json> <JSON pointer> [<mã>] <thông báo>`, thông báo mở đầu bằng nhóm, chủ đề (số, key) và bài (số, tên en). Thứ tự in: lỗi markdown, lỗi syllabus, cảnh báo markdown, cảnh báo syllabus. Dòng tổng thêm `· syllabus content/syllabus.json (3 nhóm, 40 chủ đề, 317 bài; 101 bài có lesson_id)` (số đếm sau SK-062 và SK-063; chỉ SK-062 là 93); phần "chưa có tên vi" mất khi mọi bài đã có `title.vi`. `import` không kiểm syllabus. Gọi `validate content/syllabus.json` (file lẻ) thì exit 2, nhắc đưa thư mục.
 
 ```
-content/syllabus.json /groups/1/topics/8/lessons/5/lesson_id [syllabus_lesson_ref] discoverer, chủ đề 9 "healthy-eating", bài 6 "Nutrient-rich meal": lesson_id 2360…e340 không có trong content: không bài markdown nào có id này
+content/syllabus.json /groups/1/topics/5/lessons/6/lesson_id [syllabus_lesson_ref] discoverer, chủ đề 6 "rocks-and-soils", bài 7 "How fossils are formed": lesson_id 8983…00df không có trong content: không bài markdown nào có id này
+content/syllabus.json /groups/1/topics/2/lessons/3/lesson_id [syllabus_lesson_ref] discoverer, chủ đề 3 "new-breathing", bài 4 "Different ways animals breathe": lesson_id 27d6…eff8 là bài "giu-phoi-khoe" (content/discoverer/ho-hap/04-giu-phoi-khoe.md) đã lưu kho (archived: true), app không hiện: bỏ lesson_id khỏi ô này (ô thành bài chưa soạn), hoặc bỏ archived nếu bài còn dùng
 ```
 
 | Mã | Mức | Khi nào |
@@ -359,9 +360,9 @@ content/syllabus.json /groups/1/topics/8/lessons/5/lesson_id [syllabus_lesson_re
 | `syllabus_number` | lỗi | `number` của chủ đề (trong nhóm) hoặc của bài (trong chủ đề) không đi 1, 2, 3… theo thứ tự trong file |
 | `syllabus_key` | lỗi | Chủ đề Oak có `key` khác `source.unit_slug`; chủ đề mới có `key` không bắt đầu bằng `new-` |
 | `syllabus_oak` | lỗi | Bài của chủ đề Oak có `oak_lessons` rỗng (trừ bài `extension`); bài của chủ đề mới có `oak_lessons` không rỗng; `source.year` ngoài `oak_years` của nhóm; bài `extension` (bài mở rộng, Duy 13/11) có `oak_lessons` không rỗng, `statutory` khác false, hoặc nằm trong chủ đề mới (bài mở rộng đứng giữa các bài Oak thì hợp lệ, SK-051); chủ đề Oak chỉ toàn bài `extension` |
-| `syllabus_topic_ref` | lỗi | `topic_id` không là id của `_topic.md` nào, hoặc là chủ đề của nhóm tuổi khác |
-| `syllabus_lesson_ref` | lỗi | `lesson_id` không là id của bài nào, là bài của chủ đề khác, hoặc chủ đề chứa nó chưa có `topic_id` |
-| `syllabus_unlisted` | cảnh báo | Chủ đề hoặc bài có trong thư mục mà chưa ô nào trỏ tới (app sẽ không hiện) |
+| `syllabus_topic_ref` | lỗi | `topic_id` không là id của `_topic.md` nào, là chủ đề của nhóm tuổi khác, hoặc là chủ đề lưu kho (`archived: true`, SK-062) |
+| `syllabus_lesson_ref` | lỗi | `lesson_id` không là id của bài nào, là bài của chủ đề khác, chủ đề chứa nó chưa có `topic_id`, hoặc là bài lưu kho (`archived: true`, SK-062; ô của chủ đề lưu kho thì chỉ báo một lần, ở `topic_id`) |
+| `syllabus_unlisted` | cảnh báo | Chủ đề hoặc bài có trong thư mục mà chưa ô nào trỏ tới (app sẽ không hiện). Bỏ qua nội dung lưu kho: chủ đề `archived: true`, bài `archived: true` và mọi bài của chủ đề lưu kho (SK-062) |
 
 **Đọc markdown** (TEMPLATE mục A "Cú pháp", bảng ánh xạ mục D)
 - Parser tự viết, đọc theo dòng (không thư viện markdown hay YAML). Frontmatter là YAML tối giản: `tên: giá trị` ở cột 0, `difficulty:` với các dòng thụt lề bên dưới, `prerequisites: []` hoặc `[slug-a, slug-b]`, dòng `#` là chú thích. Giá trị đọc theo kiểu của schema, không đoán như YAML 1.1 (`no` không thành `false`), không bỏ ngoặc kép.
@@ -408,6 +409,8 @@ npm test && (cd ../../packages/content-schema && npm test)
 
 Test iOS (`apps/ios/Packages/SKKit/Tests`) cũng đọc fixture này: báo ios-dev khi giá trị trong fixture đổi.
 
+Từ [SK-062](../../docs/backlog/SK-062-discoverer-catalog-2026-11-20.md) (20/11) chủ đề *Ăn uống lành mạnh* và bài 1 lưu kho trong `content/` (`archived: true`), còn fixture giữ `archived: false` để app và test có bài hiện được. Test so `content/` với fixture coi `archived: true` là `archived: false`; mọi dòng khác vẫn phải trùng từng byte. Sinh lại theo các lệnh trên thì sửa dòng `archived:` của `topic.json`, `01-….json` và hai file `.md` chép về `false`. Đổi bài mẫu (SK-062, câu hỏi 2 cho Duy) thì làm lại cả chuỗi fixture này.
+
 ## validate: luật theo nhóm tuổi
 
 ```sh
@@ -448,10 +451,12 @@ Mỗi dòng: `<file> <JSON pointer> [<mã>] <thông báo>`. Cảnh báo có `c�
 | `age_dok_order` | cảnh báo | DOK giảm giữa hai câu quiz liên tiếp | `/quiz/<i>/dok` (câu sau) |
 | `age_words_en` | cảnh báo | Một câu EN dài hơn `max_words_en` từ | chuỗi, vd `/quiz/2/prompt/en` |
 | `format_not_rendered` | lỗi ở `build`, cảnh báo ở `validate` | Format chưa hiện được ở bản app của chủ đề | `/quiz/<i>/format` |
-| `image_missing` | cảnh báo | Thiếu `image` ở chỗ `image_expected` ghi (SK-033); Duy duyệt bài thử thì chuyển chỗ đó sang `image_required` | câu `/quiz/1`, lựa chọn `/quiz/0/options/2`, thẻ từ `/quiz/1/bank/0`, món `/play/items/3` |
-| `image_brief_keywords` | cảnh báo | `brief` thiếu "Từ khoá tìm ảnh (EN): …" (khi `image_search_keywords: true`), brief dùng lại không nêu key, hoặc brief ghép không có từ khoá lẫn hình dùng lại | `…/image/brief`, hoặc `…/image` khi không có brief |
-| `multi_choice_correct_spread` | lỗi (SK-047: cảnh báo trong lúc content-editor sửa 40 bài, lỗi từ 15/11) | Trong một chủ đề, một số đáp án đúng có quá `max(1, floor(multi_choice_correct_spread × n))` câu MC | `/` của topic |
+| `image_missing` | cảnh báo | Thiếu `image` ở chỗ `image_expected` ghi (SK-033); Duy duyệt bài thử thì chuyển chỗ đó sang `image_required`. Không báo ở nội dung lưu kho (SK-062) | câu `/quiz/1`, lựa chọn `/quiz/0/options/2`, thẻ từ `/quiz/1/bank/0`, món `/play/items/3` |
+| `image_brief_keywords` | cảnh báo | `brief` thiếu "Từ khoá tìm ảnh (EN): …" (khi `image_search_keywords: true`), brief dùng lại không nêu key, hoặc brief ghép không có từ khoá lẫn hình dùng lại. Không báo ở nội dung lưu kho (SK-062) | `…/image/brief`, hoặc `…/image` khi không có brief |
+| `multi_choice_correct_spread` | lỗi (SK-047: cảnh báo trong lúc content-editor sửa 40 bài, lỗi từ 15/11) | Trong một chủ đề, một số đáp án đúng có quá `max(1, floor(multi_choice_correct_spread × n))` câu MC. Chỉ đếm bài đang chơi: bỏ bài `archived: true` và mọi bài của chủ đề `archived: true` (SK-062) | `/` của topic |
 | `vocab_item_uses_lesson_word` | cảnh báo | `fill_blank_bank` ở Quiz không có từ nào trong `answers` trùng một từ `tier: core` của `vocab` (khi `vocab_item_uses_lesson_word: true`) | `/quiz/<i>/answers` |
+
+**Nội dung lưu kho** ([SK-062](../../docs/backlog/SK-062-discoverer-catalog-2026-11-20.md)): bài `archived: true`, hoặc mọi bài của chủ đề `archived: true`, vẫn nằm trong `content/` nhưng app không hiện. Luật gộp nhiều bài của một chủ đề (hiện chỉ có `multi_choice_correct_spread`) không đếm nó; cảnh báo "hoàn thiện" (`image_missing`, `image_brief_keywords`, `md_needs_check`) không báo ở nó. Luật của từng bài (format, số lựa chọn, DOK, `age_image_required`, `age_words_en`…) vẫn chạy như cũ, để bài lưu kho còn đúng nếu có ngày bỏ `archived`. `build` dùng cùng luật này; gói vẫn chứa bài lưu kho như trước (app bỏ qua).
 
 **`authoring`** (`content/rules.json`, khoá của `<nhóm>.authoring`; định dạng ở `schema/rules.schema.json#/$defs/Authoring`):
 

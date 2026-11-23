@@ -99,8 +99,9 @@ final class SK047FlowUITests: XCTestCase {
         XCTAssertFalse(element(again, "lesson.recap.key_point.1").exists, "it opened on Tổng kết again")
     }
 
-    /// `order_sequence` (`da-va-dat/08` q4): a wrong try keeps the cards that are in their right
-    /// place (locked) and sends the others back; the second try is right but earns no point.
+    /// `order_sequence` (`da-va-dat/08` q4, file `07-…` since SK-062): a wrong try keeps the cards
+    /// that are in their right place (locked) and sends the others back; the second try is right
+    /// but earns no point.
     func testOrderSequenceLocksCardsInPlace() throws {
         let lesson = try pack.lesson("hoa-thach-hinh-thanh-the-nao")
         let app = launch(openLesson: lesson.id)
@@ -142,8 +143,9 @@ final class SK047FlowUITests: XCTestCase {
         XCTAssertTrue(element(app, "lesson.recap.key_point.1").waitForExistence(timeout: 10), "Tổng kết did not open")
     }
 
-    /// `picture_bar_chart` (`da-va-dat/14` q4): the names under the bars show from the start
-    /// (the picture is checked on the screenshot: the names are hidden from VoiceOver by design).
+    /// `picture_bar_chart` (`da-va-dat/14` q4, file `11-…` since SK-062): the names under the bars
+    /// show from the start (the picture is checked on the screenshot: the names are hidden from
+    /// VoiceOver by design).
     func testChartQuestionShowsItsBars() throws {
         let lesson = try pack.lesson("nuoc-tham-qua-dat-nao-nhanh-hon")
         let app = launch(openLesson: lesson.id)
@@ -201,9 +203,10 @@ final class SK047FlowUITests: XCTestCase {
     }
 
     /// One lesson of every other Discoverer topic: the shuffle, the hint and Tổng kết run on the
-    /// content of this wave (the four topics not used by the tests above).
+    /// content of this wave (the four topics not used by the tests above). SK-062: Ăn uống lành
+    /// mạnh (`thuc-an-cho-ta-nhung-gi`) left the syllabus, its content archived: not played.
     func testOneLessonOfEveryOtherDiscovererTopic() throws {
-        for slug in ["thuc-an-cho-ta-nhung-gi", "dat-va-nuoc-tren-trai-dat", "trai-dat-rat-lau-ve-truoc", "nao-dieu-khien-co-the", "nang-mua-gio-may"] {
+        for slug in ["dat-va-nuoc-tren-trai-dat", "trai-dat-rat-lau-ve-truoc", "nao-dieu-khien-co-the", "nang-mua-gio-may"] {
             let lesson = try pack.lesson(slug)
             let app = launch(openLesson: lesson.id)
             open(lesson, in: app)
@@ -227,6 +230,147 @@ final class SK047FlowUITests: XCTestCase {
             XCTAssertTrue(element(app, "lesson.reward.stars").waitForExistence(timeout: 15), "Thưởng (\(slug))")
             app.terminate()
         }
+    }
+
+    // MARK: - SK-062 / SK-064 run-through (ios-dev 22/11)
+
+    /// SK-062 and SK-064 (ios-dev 22/11): the run-through on the built pack, with screenshots. Home
+    /// Discoverer: 14 topics in 3 stages (5 · 5 · 4), #1–#6 every lesson playable (37), #7–#14
+    /// "Sắp có", no *Ăn uống lành mạnh*; the new lessons of #3, #4, #5 open on their pictures;
+    /// #6 lesson 14 played to Thưởng; the Explorer map in 2 stages. Vietnamese interface, Song ngữ.
+    ///
+    /// Skipped unless `SK_SHOT_DIR` is set, like `SK061SkyRunUITests`
+    /// (`TEST_RUNNER_SK_SHOT_DIR=<dir> xcodebuild test … -only-testing:ScienceKidsUITests/SK047FlowUITests/testSK062RunThrough`).
+    func testSK062RunThrough() throws {
+        guard let dir = ProcessInfo.processInfo.environment["SK_SHOT_DIR"], !dir.isEmpty else {
+            throw XCTSkip("SK_SHOT_DIR not set")
+        }
+        print("SK-062 run-through: shots in \(dir)")
+        continueAfterFailure = true
+        let discoverer = try pack.syllabusTopics("discoverer")
+        XCTAssertEqual(discoverer.count, 14)
+
+        // Home, Discoverer: every stop and every stage post, read while scrolling down the map.
+        let app = launchVietnamese()
+        XCTAssertTrue(app.staticTexts["home.greeting"].waitForExistence(timeout: 20), "Home; \(screenNow(app))")
+        shot(app, "sk062-01-home-discoverer-top")
+        var labels: [String: String] = [:]
+        var posts: [Int: String] = [:]
+        func look() {
+            for topic in discoverer {
+                let stop = app.buttons["home.topic.\(topic.key)"].firstMatch
+                if labels[topic.key] == nil, stop.exists { labels[topic.key] = stop.label }
+            }
+            for number in 1...4 {
+                let post = element(app, "home.segment.\(number)")
+                if posts[number] == nil, post.exists { posts[number] = post.label }
+            }
+        }
+        look()
+        for index in 0..<8 {
+            app.swipeUp(velocity: .slow)
+            look()
+            if index == 2 { shot(app, "sk062-02-home-discoverer-stage-2") }
+        }
+        shot(app, "sk062-03-home-discoverer-finish")
+        print("SK-062 run-through posts: \(posts.sorted { $0.key < $1.key })")
+        XCTAssertEqual(Set(posts.keys), [1, 2, 3], "3 stage posts (SK-064): \(posts)")
+        XCTAssertFalse(posts.values.contains { $0.contains("Year") }, "no Year on a post: \(posts)")
+        for (index, topic) in discoverer.enumerated() {
+            let label = labels[topic.key] ?? "<not on the map>"
+            print("SK-062 run-through stop \(index + 1) \(topic.key): \(label)")
+            XCTAssertNotEqual(label, "<not on the map>", topic.key)
+            XCTAssertEqual(label.contains("Sắp có"), index >= 6, "\(topic.key): '\(label)'")
+            XCTAssertFalse(label.contains("?."), "\(topic.key): '\(label)'")
+        }
+        XCTAssertFalse(app.buttons["home.topic.healthy-eating"].exists || app.buttons["home.topic.an-uong-lanh-manh"].exists, "Ăn uống lành mạnh on the map")
+
+        // #1–#6: every lesson of the syllabus is a playable row, none "Sắp có".
+        var playable = 0
+        for topic in discoverer.prefix(6) {
+            openTopicOnMap(topic.key, in: app)
+            for number in 1...topic.lessons {
+                let row = app.buttons["topic.lesson.\(number)"].firstMatch
+                if !row.exists { app.swipeUp(velocity: .slow) }
+                XCTAssertTrue(row.exists, "\(topic.key) lesson \(number) playable")
+                if row.exists { playable += 1 }
+                XCTAssertFalse(app.buttons["topic.lesson.soon.\(number)"].exists, "\(topic.key) lesson \(number) Sắp có")
+            }
+            if topic.key == "rocks-and-soils" { shot(app, "sk062-04-topic-rocks-and-soils") }
+            app.buttons["header.back"].firstMatch.tap()
+            XCTAssertTrue(app.staticTexts["home.greeting"].waitForExistence(timeout: 5))
+        }
+        XCTAssertEqual(playable, 37, "#1–#6 playable lessons")
+
+        // Explorer: two stages of five (SK-064).
+        app.buttons["home.group.explorer"].firstMatch.tap()
+        var explorerPosts = Set<Int>()
+        for _ in 0..<6 {
+            for number in 1...3 where element(app, "home.segment.\(number)").exists { explorerPosts.insert(number) }
+            app.swipeUp(velocity: .slow)
+        }
+        for number in 1...3 where element(app, "home.segment.\(number)").exists { explorerPosts.insert(number) }
+        XCTAssertEqual(explorerPosts, [1, 2], "Explorer posts")
+        for _ in 0..<8 { app.swipeDown(velocity: .fast) }
+        shot(app, "sk062-05-home-explorer")
+        app.terminate()
+
+        // The new lessons of #3, #4, #5: the first screen and Học, with their pictures.
+        for slug in ["moi-loai-tho-mot-kieu", "giac-quan-cua-con-vat", "giong-sam-va-set", "sat-lo-dat-va-lu-quet"] {
+            let lesson = try pack.lesson(slug)
+            let opened = launchVietnamese(openLesson: lesson.id)
+            open(lesson, in: opened)
+            sleep(2)
+            shot(opened, "sk062-06-\(slug)-warmup")
+            for item in lesson.warmup {
+                answerRight(item, in: opened)
+                tapNext(opened)
+            }
+            XCTAssertTrue(element(opened, "lesson.learn.page").waitForExistence(timeout: 10), "Học of \(slug)")
+            sleep(2)
+            shot(opened, "sk062-07-\(slug)-learn")
+            opened.terminate()
+        }
+
+        // #6 lesson 14, *Xuống tới lõi Trái Đất*, played to Thưởng.
+        let core = try pack.lesson("xuong-toi-loi-trai-dat")
+        let played = launchVietnamese(openLesson: core.id)
+        open(core, in: played)
+        playWarmupLearnPlay(core, in: played)
+        for item in core.quiz {
+            answerRight(item, in: played)
+            tapNext(played)
+        }
+        XCTAssertTrue(element(played, "lesson.recap.key_point.1").waitForExistence(timeout: 10), "Tổng kết of lesson 14")
+        shot(played, "sk062-08-core-recap")
+        played.buttons["lesson.recap.next"].firstMatch.tap()
+        played.buttons["lesson.recap.to_reward"].firstMatch.tap()
+        XCTAssertTrue(element(played, "lesson.reward.stars").waitForExistence(timeout: 15), "Thưởng of lesson 14")
+        sleep(2)
+        shot(played, "sk062-09-core-reward")
+        print("SK-062 run-through reward: \(element(played, "lesson.reward.score").label) · \(element(played, "lesson.reward.stars").label)")
+    }
+
+    /// Vietnamese interface, Song ngữ test profile (`-SKTestProfile YES`: Lớp 3, Discoverer), fresh.
+    private func launchVietnamese(openLesson: String? = nil) -> XCUIApplication {
+        let app = XCUIApplication()
+        app.launchArguments = ["-AppleLanguages", "(vi)", "-AppleLocale", "vi_VN", "-SKSyncOff", "YES", "-SKReduceMotion", "YES",
+                               "-SKTestProfile", "YES", "-SKResetProfile", "YES"] + PlayDrag.noHint
+        if let openLesson { app.launchArguments += ["-SKOpenLesson", openLesson] }
+        app.launch()
+        return app
+    }
+
+    /// Scrolls the map to the topic `key` (up first: the map opens on the child's place) and opens it.
+    private func openTopicOnMap(_ key: String, in app: XCUIApplication) {
+        let topic = app.buttons["home.topic.\(key)"].firstMatch
+        var swipes = 0
+        while !(topic.exists && topic.isHittable), swipes < 14 {
+            swipes < 7 ? app.swipeDown(velocity: .slow) : app.swipeUp(velocity: .slow)
+            swipes += 1
+        }
+        topic.tap()
+        XCTAssertTrue(app.staticTexts["topic.title"].waitForExistence(timeout: 5), "topic \(key) did not open")
     }
 
     // MARK: - Flow helpers
@@ -467,6 +611,8 @@ struct Pack {
 
     private let lessons: [String: Lesson]
     private let places: [String: (topic: String, number: Int)]
+    /// Topics of each age group of the syllabus, in order, with their lesson counts (SK-062).
+    private let groups: [String: [(key: String, lessons: Int)]]
 
     static func load(file: String = #filePath) throws -> Pack {
         let root = try repoRoot(from: file)
@@ -484,8 +630,11 @@ struct Pack {
         }
         let syllabus = try JSONSerialization.jsonObject(with: Data(contentsOf: root.appendingPathComponent("content/syllabus.json"))) as? [String: Any] ?? [:]
         var places: [String: (topic: String, number: Int)] = [:]
+        var groups: [String: [(key: String, lessons: Int)]] = [:]
         for group in syllabus["groups"] as? [[String: Any]] ?? [] {
             for topic in group["topics"] as? [[String: Any]] ?? [] {
+                groups[group["age_group"] as? String ?? "", default: []]
+                    .append((topic["key"] as? String ?? "", (topic["lessons"] as? [[String: Any]] ?? []).count))
                 for entry in topic["lessons"] as? [[String: Any]] ?? [] {
                     guard let id = (entry["lesson_id"] as? String)?.lowercased() else { continue }
                     places[id] = (topic["key"] as? String ?? "", entry["number"] as? Int ?? 0)
@@ -495,7 +644,7 @@ struct Pack {
         guard !lessons.isEmpty else {
             throw NSError(domain: "Pack", code: 1, userInfo: [NSLocalizedDescriptionKey: "no pack.json under \(packDir.path): build the pack first"])
         }
-        return Pack(lessons: lessons, places: places)
+        return Pack(lessons: lessons, places: places, groups: groups)
     }
 
     func lesson(_ slug: String) throws -> Lesson {
@@ -503,6 +652,14 @@ struct Pack {
             throw NSError(domain: "Pack", code: 2, userInfo: [NSLocalizedDescriptionKey: "no lesson \(slug) in the pack"])
         }
         return lesson
+    }
+
+    /// The syllabus topics of `ageGroup`, in order.
+    func syllabusTopics(_ ageGroup: String) throws -> [(key: String, lessons: Int)] {
+        guard let topics = groups[ageGroup], !topics.isEmpty else {
+            throw NSError(domain: "Pack", code: 6, userInfo: [NSLocalizedDescriptionKey: "no \(ageGroup) topic in syllabus.json"])
+        }
+        return topics
     }
 
     func topicKey(of lesson: Lesson) throws -> String {

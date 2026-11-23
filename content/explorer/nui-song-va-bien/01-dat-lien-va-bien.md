@@ -166,7 +166,7 @@ examples.2.vi: hồ có đất bao quanh
 examples.3.en: the sea is much wider
 examples.3.vi: biển thì rộng hơn nhiều
 > Hình gốc của cả chủ đề (bài 3 ô Near rivers, câu q2; bài 4 kệ Chơi, câu q5, từ `flow`). Lượt 4: không còn ở kệ bài 1, 3. `alt` không có chữ "river" · "sông", vì bài 4 câu q5 hỏi "From up high, which one is a river?" và đáp án là ảnh này.
-> Không thấy sông chảy ra biển: đường đi của nước để Discoverer #9 *Sông, hồ và vòng tuần hoàn nước* (SK-058 khuyến nghị 2; SK-061).
+> Không thấy sông chảy ra biển: đường đi của nước để Discoverer #10 *Sông, hồ và vòng tuần hoàn nước* (SK-058 khuyến nghị 2; SK-061).
 > Ảnh đã chọn (designer 19/11, chép mục Discoverer): sông Tràng An nhìn từ trên cao, ruộng hai bên vàng xanh (lúa sắp chín), nhiều thuyền khách nhỏ, góc trên còn một mẩu vách núi đá. `alt` cũ "…through green fields" · "…qua ruộng xanh" → "Water winding through rice fields" · "Dải nước uốn lượn qua ruộng lúa" (lệch 2). Brief trên giữ làm mô tả lúc tìm ảnh.
 
 ### new_words

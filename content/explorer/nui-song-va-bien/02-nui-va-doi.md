@@ -19,7 +19,7 @@ vi: Núi và đồi
 en: I can tell mountains and hills apart.
 vi: Em phân biệt được núi và đồi.
 > Trạng thái: **nháp do AI soạn (content-editor), chưa duyệt.** Ngày 19/11/2026. Ticket SK-058. Mọi dòng `id:` khác để trống.
-> Ý của SK-058: núi cao, dốc; đồi thấp, tròn; Phan Xi Păng là núi cao nhất Việt Nam. Thêm ý "trên núi cao thì mát" để sửa `mountain_top_warmer` (ô Cool up high, câu q5, q6). Không dạy vì sao có núi, vì sao lên cao thì lạnh (Discoverer #9, Scientist #3); không núi lửa.
+> Ý của SK-058: núi cao, dốc; đồi thấp, tròn; Phan Xi Păng là núi cao nhất Việt Nam. Thêm ý "trên núi cao thì mát" để sửa `mountain_top_warmer` (ô Cool up high, câu q5, q6). Không dạy vì sao có núi, vì sao lên cao thì lạnh (Discoverer #10, Scientist #3); không núi lửa.
 
 ## Ý chính
 1.en: Mountains are very high and steep.

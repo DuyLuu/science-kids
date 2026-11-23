@@ -45,26 +45,27 @@ import Testing
     }
 
     /// The Home and Topic squares: one per written lesson, a lesson done out of order ticked, the
-    /// topic's "Học tiếp" lesson vàng hoè.
+    /// topic's "Học tiếp" lesson vàng hoè. SK-062: the fixture grafted on Đá và đất (lesson 2 of 14),
+    /// a copy of it as lesson 7.
     @Test func squaresFollowTheLessonsDone() throws {
-        let topic = try #require(BundledContent.fixtures().journey(for: .discoverer).first { $0.key == "healthy-eating" })
+        let topic = try #require(BundledContentTests.fixturesOnTheSyllabus().journey(for: .discoverer).first { $0.key == BundledContentTests.graftKey })
         let lesson = try #require(topic.lessons[1].lesson)
-        let meal = try Self.copyOfLessonOne(id: BundledContentTests.mealLesson)
+        let seven = try Self.copyOfLessonOne(id: UUID())
         var lessons = topic.lessons
-        lessons[5] = JourneyLesson(number: 6, title: lessons[5].title, lesson: meal)
+        lessons[6] = JourneyLesson(number: 7, title: lessons[6].title, lesson: seven)
         let two = JourneyTopic(
             ageGroup: topic.ageGroup, key: topic.key, number: topic.number, title: topic.title, strand: topic.strand,
             level: topic.level, content: topic.content, lessons: lessons
         )
         #expect(JourneyStop(topic: two, progress: .empty).squareStates == [.current, .upcoming])
-        let mealDone = JourneyStop(topic: two, progress: LessonProgressSnapshot(bestStars: [meal.id: 2]))
-        #expect(mealDone.squareStates == [.current, .done], "lesson 6 done, lesson 2 still next")
-        let both = JourneyStop(topic: two, progress: LessonProgressSnapshot(bestStars: [lesson.id: 1, meal.id: 2]))
+        let sevenDone = JourneyStop(topic: two, progress: LessonProgressSnapshot(bestStars: [seven.id: 2]))
+        #expect(sevenDone.squareStates == [.current, .done], "lesson 7 done, lesson 2 still next")
+        let both = JourneyStop(topic: two, progress: LessonProgressSnapshot(bestStars: [lesson.id: 1, seven.id: 2]))
         #expect(both.squareStates == [.done, .done])
-        #expect(both.state == .inProgress(done: 2, total: 10), "SK-035: 8 lessons of the syllabus still to write, not done")
+        #expect(both.state == .inProgress(done: 2, total: 14), "SK-035: 12 lessons of the syllabus still to play, not done")
     }
 
-    /// The bundled fixture lesson with another id (the meal lesson is not a fixture).
+    /// The bundled fixture lesson with another id (a second written lesson for the tests).
     static func copyOfLessonOne(id: UUID) throws -> Lesson {
         let root = try #require(Bundle.main.url(forResource: BundledContent.folderName, withExtension: nil))
         let url = root.appendingPathComponent("discoverer/an-uong-lanh-manh/01-thuc-an-cho-ta-nhung-gi.json")
@@ -73,10 +74,10 @@ import Testing
         return try ContentDecoder().decodeLesson(from: JSONSerialization.data(withJSONObject: object))
     }
 
-    /// The app reads the child's files: a lesson under way makes its topic "Đang học 0/10"; once
+    /// The app reads the child's files: a lesson under way makes its topic "Đang học 0/14"; once
     /// finished, nothing else is written in the fixtures, so Home says all done instead of "Học
-    /// tiếp", but the topic stays "Đang học 1/10" (SK-035: 9 lessons of the syllabus still to come).
-    /// Another child's history changes nothing.
+    /// tiếp", but the topic stays "Đang học 1/14" (SK-035: 13 lessons of the syllabus still to come).
+    /// Another child's history changes nothing. SK-062: the fixture grafted on Đá và đất (#6).
     @Test func appModelReadsTheChildsLessons() throws {
         let dir = FileManager.default.temporaryDirectory.appendingPathComponent("JourneyProgressAppTests-\(UUID().uuidString)")
         defer { try? FileManager.default.removeItem(at: dir) }
@@ -84,22 +85,23 @@ import Testing
         let attempts = AttemptStore(directory: dir.appendingPathComponent("lessons"))
         let profile = try AppModelTests.minh()
         try store.save(profile)
-        let fixtures = BundledContent.fixtures()
+        let fixtures = BundledContentTests.fixturesOnTheSyllabus()
         let model = AppModel(store: store, library: fixtures.library, syllabus: fixtures.syllabus, attempts: attempts)
 
         let fresh = model.journeyProgress(for: .discoverer, profile: profile)
-        #expect(fresh.stops.count == 17)
+        #expect(fresh.stops.count == 14)
         #expect(fresh.next?.lesson.lesson?.id == Self.lessonOne)
         #expect(fresh.startedCount == 0)
-        let healthyIndex = try #require(fresh.stops.firstIndex { $0.topic.key == "healthy-eating" })
-        #expect(fresh.stops[healthyIndex].state == .notStarted)
-        #expect(fresh.stops[healthyIndex].isCurrent)
+        let index = try #require(fresh.stops.firstIndex { $0.topic.key == BundledContentTests.graftKey })
+        #expect(index == 5)
+        #expect(fresh.stops[index].state == .notStarted)
+        #expect(fresh.stops[index].isCurrent)
 
         try attempts.append(SyncAppTests.record(day: "2026-11-09", stars: 3, child: UUID(), lesson: Self.lessonOne))
         try attempts.save(AttemptProgress(childId: profile.id, lessonId: Self.lessonOne, now: Date(), firstStep: .learn))
         model.lessonClosed()
         let underWay = model.journeyProgress(for: .discoverer, profile: profile)
-        #expect(underWay.stops[healthyIndex].state == .inProgress(done: 0, total: 10), "SK-035: every lesson of the syllabus counts")
+        #expect(underWay.stops[index].state == .inProgress(done: 0, total: 14), "SK-035: every lesson of the syllabus counts")
         #expect(underWay.next?.lesson.lesson?.id == Self.lessonOne, "still the lesson to go on with")
         #expect(underWay.startedCount == 1)
 
@@ -107,8 +109,8 @@ import Testing
         try attempts.append(SyncAppTests.record(day: "2026-11-10", stars: 1, child: profile.id, lesson: Self.lessonOne))
         model.lessonClosed()
         let done = model.journeyProgress(for: .discoverer, profile: profile)
-        #expect(done.stops[healthyIndex].state == .inProgress(done: 1, total: 10), "its only written lesson done: not done yet (SK-035)")
-        #expect(done.stops[healthyIndex].lessonStates[1] == .done(stars: 1))
+        #expect(done.stops[index].state == .inProgress(done: 1, total: 14), "its only written lesson done: not done yet (SK-035)")
+        #expect(done.stops[index].lessonStates[1] == .done(stars: 1))
         #expect(done.next == nil)
         #expect(done.allDone)
         #expect(done.startedCount == 1)

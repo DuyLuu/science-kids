@@ -1,15 +1,23 @@
 import Foundation
 import XCTest
 
-/// Lesson 1 and the rules, read from the repo (`packages/content-schema/fixtures`, `content/rules.json`)
-/// through `#filePath`, the files the app bundles. The tests take the right and wrong answers and
-/// the expected texts from here, so no lesson text is written in the tests either.
+/// The sample lesson and the rules, read from the repo through `#filePath`: the built pack the app
+/// embeds (`content/.build/pack`) and `content/rules.json`. The tests take the right and wrong
+/// answers and the expected texts from here, so no lesson text is written in the tests either.
+///
+/// SK-062: the sample lesson is Discoverer #1 lesson 1, *Đất và nước trên Trái Đất*
+/// (`content/discoverer/be-mat-trai-dat/01-dat-va-nuoc-tren-trai-dat.md`). Until then it was lesson
+/// 1 of Ăn uống lành mạnh, read from the schema fixture; that topic left the syllabus and its content
+/// is archived, so the app no longer shows it. The schema fixture is not in the pack: the lesson is
+/// read from the pack, and the tests need the pack built (as `SK047FlowUITests`).
 ///
 /// SK-035 (tester 10/11 #1): the tests open this lesson through its topic (`open(in:)`), where the
 /// syllabus (`content/syllabus.json`) puts it. "Học tiếp" on Home opens the first written lesson
-/// of the journey, which is another lesson since SK-031 wrote Discoverer #1 and will move again as
-/// content is written.
+/// of the journey, which may move as content is written.
 struct LessonFixture {
+    /// Id of the sample lesson (front matter `id` of its markdown file).
+    static let lessonID = "87429abc-33e3-403c-a228-4d4510da6e53"
+
     struct Question {
         let key: String
         let format: String
@@ -17,14 +25,22 @@ struct LessonFixture {
         let right: [String]
         /// Two different wrong answers, for two wrong tries.
         let wrongs: [[String]]
+        /// Every choice key in the content's order (single and multi choice).
+        let options: [String]
         let hintEN: String
         let hintVI: String
+        /// What the slip prints (EN) after the first wrong try (`wrongs[0]`) with a try left: the
+        /// `feedback` of what it picked when the content has one, else the hint (A2 point 4, SK-044).
+        let retryEN: String
         let explanationWrongEN: String
+        /// How many strings the question says by itself (`LessonSpeech.questionSpoken`):
+        /// instruction, prompt, and the sentence of a fill-in or the statement of a true/false.
+        let spokenCount: Int
     }
 
     let warmup: [Question]
     let quiz: [Question]
-    /// One food per required group, in `groups` order: a balanced tray.
+    /// One item per required group, in `groups` order: a balanced tray.
     let balancedTray: [String]
     /// Tray texts by message key (`start`, `full`, `balanced`, `has_limited`, `missing.<group>`), EN.
     let trayMessagesEN: [String: String]
@@ -32,22 +48,38 @@ struct LessonFixture {
     let exploreGroups: [String]
     /// Names of Chơi's tray groups, EN and VI (the group chips `lesson.meter.*` print one of them).
     let trayGroupLabels: Set<String>
+    /// Names (EN and VI) of the tray groups drawn in vàng hoè: the audit measures their dot on
+    /// giấy (2.0:1), the pair SK-011 allows (SK-060).
+    let lowContrastGroupLabels: Set<String>
+    /// The tray's groups in the block's order: the required ones, then the limit ones.
+    let requiredGroups: [String]
+    let limitGroups: [String]
+    /// Item keys of each group, in the block's order.
+    let itemsByGroup: [String: [String]]
+    /// Every item key on the shelf, in the block's order.
+    let trayItems: [String]
+    let trayCapacity: Int
     let xpPerCorrect: Int
     let xpLessonComplete: Int
     let xpGameComplete: Int
     let passNum: Int
     let passDen: Int
-    /// The syllabus topic that holds the lesson (`healthy-eating`) and its number there (2).
+    /// The syllabus topic that holds the lesson (`new-earth-surface`) and its number there (1).
     let topicKey: String
     let lessonNumber: Int
+    /// The pack topic's title and big question, EN and VI (Topic screen), and the lesson's title.
+    let topicTitleEN: String
+    let topicTitleVI: String
+    let topicQuestionEN: String
+    let topicQuestionVI: String
+    let lessonTitleVI: String
 
     static func load(file: String = #filePath) throws -> LessonFixture {
-        let lessonURL = try find("packages/content-schema/fixtures/valid/discoverer/an-uong-lanh-manh/01-thuc-an-cho-ta-nhung-gi.json", from: file)
+        let packTopics = try find("content/.build/pack/topics", from: file)
         let rulesURL = try find("content/rules.json", from: file)
-        let lesson = try object(Data(contentsOf: lessonURL))
+        let (topic, lesson) = try packLesson(id: lessonID, in: packTopics)
         let rules = try object(Data(contentsOf: rulesURL))
         let syllabus = try object(Data(contentsOf: try find("content/syllabus.json", from: file)))
-        let lessonID = (lesson["id"] as? String ?? "").lowercased()
         var place: (topic: String, number: Int)?
         for group in syllabus["groups"] as? [[String: Any]] ?? [] {
             for topic in group["topics"] as? [[String: Any]] ?? [] {
@@ -64,46 +96,80 @@ struct LessonFixture {
         let play = lesson["play"] as? [String: Any] ?? [:]
         let groups = play["groups"] as? [[String: Any]] ?? []
         let items = play["items"] as? [[String: Any]] ?? []
-        let balanced = groups.filter { $0["role"] as? String == "required" }.compactMap { group in
-            items.first { $0["group"] as? String == group["key"] as? String }?["key"] as? String
+        let required = groups.filter { $0["role"] as? String == "required" }.compactMap { $0["key"] as? String }
+        let limit = groups.filter { $0["role"] as? String == "limit" }.compactMap { $0["key"] as? String }
+        var byGroup: [String: [String]] = [:]
+        for item in items {
+            guard let key = item["key"] as? String, let group = item["group"] as? String else { continue }
+            byGroup[group, default: []].append(key)
         }
         let messages = play["messages"] as? [String: Any] ?? [:]
         var texts: [String: String] = [:]
         for key in ["start", "full", "balanced", "has_limited"] {
-            texts[key] = (messages[key] as? [String: Any])?["en"] as? String
+            texts[key] = en(messages[key])
         }
         // Discoverer A2 (`play-start`): an empty tray prints the block's prompt, not `messages.start`.
-        texts["prompt"] = (play["prompt"] as? [String: Any])?["en"] as? String
+        texts["prompt"] = en(play["prompt"])
         for (group, text) in messages["missing"] as? [String: Any] ?? [:] {
-            texts["missing.\(group)"] = (text as? [String: Any])?["en"] as? String
+            texts["missing.\(group)"] = en(text)
         }
         let explore = (lesson["learn"] as? [[String: Any]] ?? []).first { $0["type"] as? String == "explore_groups" }
         let threshold = discoverer["pass_threshold"] as? [String: Any] ?? [:]
+        func labels(_ group: [String: Any]) -> [String] {
+            let label = group["label"] as? [String: Any] ?? [:]
+            return [label["en"] as? String, label["vi"] as? String].compactMap { $0 }
+        }
         return LessonFixture(
             warmup: (lesson["warmup"] as? [[String: Any]] ?? []).map(question),
             quiz: (lesson["quiz"] as? [[String: Any]] ?? []).map(question),
-            balancedTray: balanced,
+            balancedTray: required.compactMap { byGroup[$0]?.first },
             trayMessagesEN: texts,
             exploreGroups: (explore?["groups"] as? [[String: Any]] ?? []).compactMap { $0["key"] as? String },
-            trayGroupLabels: Set(groups.flatMap { group -> [String] in
-                let label = group["label"] as? [String: Any] ?? [:]
-                return [label["en"] as? String, label["vi"] as? String].compactMap { $0 }
-            }),
+            trayGroupLabels: Set(groups.flatMap(labels)),
+            lowContrastGroupLabels: Set(groups.filter { $0["color"] as? String == "vang_hoe" }.flatMap(labels)),
+            requiredGroups: required,
+            limitGroups: limit,
+            itemsByGroup: byGroup,
+            trayItems: items.compactMap { $0["key"] as? String },
+            trayCapacity: play["capacity"] as? Int ?? 0,
             xpPerCorrect: discoverer["xp_per_correct"] as? Int ?? 0,
             xpLessonComplete: discoverer["xp_lesson_complete"] as? Int ?? 0,
             xpGameComplete: discoverer["xp_game_complete"] as? Int ?? 0,
             passNum: threshold["num"] as? Int ?? 0,
             passDen: threshold["den"] as? Int ?? 1,
             topicKey: place.topic,
-            lessonNumber: place.number
+            lessonNumber: place.number,
+            topicTitleEN: en(topic["title"]),
+            topicTitleVI: vi(topic["title"]),
+            topicQuestionEN: en(topic["question"]),
+            topicQuestionVI: vi(topic["question"]),
+            lessonTitleVI: vi(lesson["title"])
         )
     }
+
+    /// The topic and the lesson `id` of the pack's `pack.json` files.
+    private static func packLesson(id: String, in topics: URL) throws -> (topic: [String: Any], lesson: [String: Any]) {
+        guard let enumerator = FileManager.default.enumerator(at: topics, includingPropertiesForKeys: nil) else {
+            throw NSError(domain: "LessonFixture", code: 3, userInfo: [NSLocalizedDescriptionKey: "cannot read \(topics.path)"])
+        }
+        for case let url as URL in enumerator where url.lastPathComponent == "pack.json" {
+            let pack = try object(Data(contentsOf: url))
+            for lesson in pack["lessons"] as? [[String: Any]] ?? [] where (lesson["id"] as? String)?.lowercased() == id {
+                return (pack["topic"] as? [String: Any] ?? [:], lesson)
+            }
+        }
+        throw NSError(domain: "LessonFixture", code: 4, userInfo: [NSLocalizedDescriptionKey: "lesson \(id) is in no pack.json under \(topics.path): build the pack first"])
+    }
+
+    private static func en(_ spoken: Any?) -> String { (spoken as? [String: Any])?["en"] as? String ?? "" }
+    private static func vi(_ spoken: Any?) -> String { (spoken as? [String: Any])?["vi"] as? String ?? "" }
 
     private static func question(_ item: [String: Any]) -> Question {
         let format = item["format"] as? String ?? ""
         let options = item["options"] as? [[String: Any]] ?? []
         let rightOptions = options.filter { $0["correct"] as? Bool == true }.compactMap { $0["key"] as? String }
         let wrongOptions = options.filter { $0["correct"] as? Bool == false }.compactMap { $0["key"] as? String }
+        let bank = item["bank"] as? [[String: Any]] ?? []
         var right: [String] = []
         var wrongs: [[String]] = []
         switch format {
@@ -112,7 +178,7 @@ struct LessonFixture {
             wrongs = wrongOptions.prefix(2).map { [$0] }
         case "multi_choice":
             right = rightOptions
-            // Try 1: one wrong food alone; try 2: that food and another wrong one (still wrong).
+            // Try 1: one wrong option alone; try 2: that option and another wrong one (still wrong).
             wrongs = [Array(wrongOptions.prefix(1)), Array(wrongOptions.prefix(2))]
         case "true_false":
             let answer = item["answer"] as? Bool ?? false
@@ -120,17 +186,35 @@ struct LessonFixture {
             wrongs = [[String(!answer)], [String(!answer)]]
         case "fill_blank_bank":
             right = item["answers"] as? [String] ?? []
-            let bank = (item["bank"] as? [[String: Any]] ?? []).compactMap { $0["key"] as? String }
-            wrongs = bank.filter { !right.contains($0) }.prefix(2).map { [$0] }
+            wrongs = bank.compactMap { $0["key"] as? String }.filter { !right.contains($0) }.prefix(2).map { [$0] }
         default:
             break
         }
+        // `LessonSpeech.feedback`: the first wrong option (or bank word) of the try that has one.
+        let firstTry = Set(wrongs.first ?? [])
+        let feedback: Any? = switch format {
+        case "single_choice", "multi_choice":
+            options.first { firstTry.contains($0["key"] as? String ?? "") && $0["correct"] as? Bool == false && $0["feedback"] != nil }?["feedback"]
+        case "fill_blank_bank":
+            bank.first { firstTry.contains($0["key"] as? String ?? "") && $0["feedback"] != nil }?["feedback"]
+        default:
+            nil
+        }
+        var spoken = item["instruction"] == nil ? 0 : 1
+        switch format {
+        case "fill_blank_bank": spoken += 2
+        case "true_false": spoken += item["statement"] == nil ? 1 : 2
+        default: spoken += 1
+        }
         let hint = item["hint"] as? [String: Any] ?? [:]
-        let wrongText = item["explanation_wrong"] as? [String: Any] ?? [:]
+        let retry = en(feedback)
         return Question(
             key: item["key"] as? String ?? "", format: format, right: right, wrongs: wrongs,
+            options: options.compactMap { $0["key"] as? String },
             hintEN: hint["en"] as? String ?? "", hintVI: hint["vi"] as? String ?? "",
-            explanationWrongEN: wrongText["en"] as? String ?? ""
+            retryEN: retry.isEmpty ? hint["en"] as? String ?? "" : retry,
+            explanationWrongEN: en(item["explanation_wrong"]),
+            spokenCount: spoken
         )
     }
 

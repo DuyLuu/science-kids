@@ -34,58 +34,62 @@ vi: Em xếp được đá vào nhóm thấm nước và không thấm nước.
 
 ## Khởi động
 
-> Hai câu, đúng bảng Khởi động ở `_topic.md`:
-> - w1 ôn bài bốn (một ngày trước): thứ nào cứng nhất (thạch cao · kim cương · thạch anh), đáp án thứ hai. Bài bốn dạy ở ô "Mohs' scale" (kim cương cứng nhất).
-> - w2 ôn bài hai (ba ngày trước): "Some rocks have grains you can see." (Đúng). Bài hai dạy ở ô "Grains". Câu nối sang bài này: hạt cát trong sa thạch, giữa các hạt có chỗ cho nước thấm vào.
+> Ba câu (SK-063, 22/11, bảng Khởi động mới ở `_topic.md`):
+> - w1 ôn bài ba (hai bài trước): thứ nào cứng nhất. Trước SK-063 câu này ôn bài bốn *Thang độ cứng Mohs* (lưu kho); nay trỏ bài ba, nơi nhận câu "kim cương là thứ cứng nhất trong tự nhiên" (ví dụ ba ô Đá cứng). Giữ id, câu hỏi, giải thích khi đúng; đổi hình câu hỏi, hai lựa chọn sai, gợi ý, giải thích khi sai (bỏ chữ "Mohs").
+> - w2 ôn bài hai (ba bài trước): "Some rocks have grains you can see." (Đúng). Bài hai dạy ở ô "Grains". Câu nối sang bài này: hạt cát trong sa thạch, giữa các hạt có chỗ cho nước thấm vào.
+> - w3 (mới, SK-063) ôn bài bốn *Đá sinh ra thế nào?* (hôm trước): sức nóng và sức ép biến đá vôi thành đá cẩm thạch. Câu nối sang câu q3 hôm nay (đá cẩm thạch không thấm nước).
+> Chạy lại `tts` cho các chuỗi đổi của w1 và cả câu w3.
 
 ### w1
 id: 8b1bb3d0-bcf2-42af-a635-7d8a9b17cbeb
 format: single_choice
-version: 1
+version: 2
 dok: 1
 recall_from.kind: lesson
-recall_from.lesson: da-va-dat/thang-do-cung-mohs
+recall_from.lesson: da-va-dat/da-nao-cung-hon
 prompt.en: Which one is the hardest of the three?
 prompt.vi: Thứ nào cứng nhất trong ba thứ này?
-image.brief: Dùng lại hình `geologist` ở bài `da-va-dat/thang-do-cung-mohs`. Từ khoá tìm ảnh (EN): geologist field work back view rock outcrop
-image.alt.en: A geologist looking at rocks
-image.alt.vi: Nhà địa chất đang xem đá
-hint.en: Remember the Mohs' scale picture in lesson four.
-hint.vi: Em nhớ lại ô Thang Mohs ở bài bốn nhé.
+image.brief: Dùng lại hình `explore_scratch` ở bài `da-va-dat/da-nao-cung-hon`.
+image.alt.en: A fingernail scratching a white rock
+image.alt.vi: Móng tay cào lên hòn đá trắng
+hint.en: Remember the Hard rocks picture in lesson three.
+hint.vi: Em nhớ lại ô Đá cứng ở bài ba nhé.
 explanation_correct.en: Diamond is so hard that it can cut glass.
 explanation_correct.vi: Kim cương cứng tới mức cắt được kính.
-explanation_wrong.en: Diamond is at the top of Mohs' scale.
-explanation_wrong.vi: Kim cương ở bậc cao nhất của thang Mohs.
-> Câu hỏi khác chữ câu q1 bài bốn ("Which mineral is the hardest?"), lựa chọn sai cũng khác (thạch cao, thạch anh thay cho hồng ngọc, thạch anh). Thạch anh trong, trông rất cứng, nên có sức hút. Ba ảnh khoáng vật cùng nền kem; `alt` chỉ tả màu. Chuỗi VI có "Mohs" (cần `READINGS`).
-> Rà chữ tester 11/11 (N5, N6): ảnh thạch cao nay trỏ về gốc ở bài bốn; ba `alt` chép khuôn mới của bài bốn ("A <màu> piece" · "Mẩu <màu>").
+explanation_wrong.en: Diamond is the hardest thing in nature.
+explanation_wrong.vi: Kim cương là thứ cứng nhất trong tự nhiên.
+> Hai lựa chọn sai là hai mẫu đá của bài ba: đá hoa cương (cứng, "cào không xước", nên có sức hút mạnh), đá xà phòng (mềm). Không dùng mẫu đá phấn, đá cẩm thạch, sa thạch, đá phiến: bốn mẫu này đã có vai ở câu q3, q6 bài này. Ba ảnh cùng nền kem; `alt` chỉ tả màu, hình dáng. Chuỗi VI không còn "Mohs".
+> Gợi ý trỏ ô Đá cứng (câu của ô nói "đá cứng không bị xước"; kim cương chỉ là một ví dụ trong bốn), như gợi ý cũ trỏ ô Thang Mohs. Nếu tester thấy gần đáp án thì đổi thành "Think of what can cut glass." · "Em nghĩ xem thứ gì cắt được kính nhé."
+> [CẦN KIỂM] Kim cương cắt được kính (biên tập nhớ).
 
-#### option w1_gypsum
+#### option w1_granite
 correct: false
-feedback.en: Gypsum is so soft a fingernail can scratch it.
-feedback.vi: Thạch cao mềm tới mức móng tay cào xước được.
-label.en: gypsum
-label.vi: thạch cao
-image.brief: Dùng lại hình `tray_gypsum` ở bài `da-va-dat/thang-do-cung-mohs`. Từ khoá tìm ảnh (EN): selenite gypsum crystal sample
-image.alt.en: A clear piece
-image.alt.vi: Mẩu trong suốt
+feedback.en: Granite is hard, but diamond is harder.
+feedback.vi: Đá hoa cương cứng, nhưng kim cương còn cứng hơn.
+label.en: granite
+label.vi: đá hoa cương
+image.brief: Dùng lại hình `granite` ở bài `da-va-dat/nhin-ky-cac-loai-da`. Từ khoá tìm ảnh (EN): granite rock sample
+image.alt.en: A grey rock
+image.alt.vi: Hòn đá màu xám
 
 #### option w1_diamond
 correct: true
 label.en: diamond
 label.vi: kim cương
-image.brief: Dùng lại hình `diamond` ở bài `da-va-dat/thang-do-cung-mohs`. Từ khoá tìm ảnh (EN): rough diamond crystal
+image.brief: [ảnh] Một viên kim cương thô, chưa mài, chưa gắn, trong suốt hơi đục, hình khối nhiều mặt, đặt trên nền trơn, chụp gần, cùng cỡ trong khung với hai mẫu đá kia; không có nhãn, giá tiền, chữ, không phải đồ trang sức. Designer dùng lại nguồn ảnh của hình `diamond` ở bài lưu kho `04-thang-do-cung-mohs.md` nếu hợp, ghi trong file chọn ảnh của bài này. Từ khoá tìm ảnh (EN): rough diamond crystal
 image.alt.en: A small clear piece
 image.alt.vi: Mẩu nhỏ trong suốt
+> Không viết "Dùng lại hình `diamond` ở bài `da-va-dat/thang-do-cung-mohs`": bài đó lưu kho, không vào gói.
 
-#### option w1_quartz
+#### option w1_soapstone
 correct: false
-feedback.en: Quartz is hard, but one mineral is harder.
-feedback.vi: Thạch anh cứng, nhưng còn thứ cứng hơn.
-label.en: quartz
-label.vi: thạch anh
-image.brief: Dùng lại hình `quartz` ở bài `da-va-dat/thang-do-cung-mohs`. Từ khoá tìm ảnh (EN): white quartz crystal
-image.alt.en: A white piece
-image.alt.vi: Mẩu màu trắng
+feedback.en: Soapstone is so soft a fingernail scratches it.
+feedback.vi: Đá xà phòng mềm tới mức móng tay cào xước được.
+label.en: soapstone
+label.vi: đá xà phòng
+image.brief: Dùng lại hình `tray_soapstone` ở bài `da-va-dat/da-nao-cung-hon`. Từ khoá tìm ảnh (EN): soapstone rock sample
+image.alt.en: A grey-green rock
+image.alt.vi: Hòn đá màu xám xanh
 
 ### w2
 id: 855a9c9f-8c7c-4b33-a5ab-a3d245835caa
@@ -110,6 +114,54 @@ explanation_wrong.vi: Đá hoa cương là loại đá có hạt nhìn thấy đ
 feedback_false.en: Granite's grains are big enough to see.
 feedback_false.vi: Hạt của đá hoa cương to, nhìn thấy được.
 > Chữ EN đúng bảng Khởi động và bảng Đáp án Đúng/Sai (đáp án Đúng); khớp nguyên văn câu của ô "Grains" bài hai ("Some rocks have grains you can see, like granite."). Hình câu hỏi là kính lúp, không cho thấy đá có hạt.
+
+### w3
+id: 9b9cfa95-b44f-407c-8af4-6c5c20538230
+format: single_choice
+version: 1
+dok: 1
+recall_from.kind: lesson
+recall_from.lesson: da-va-dat/da-sinh-ra-the-nao
+prompt.en: What can slowly change limestone into marble?
+prompt.vi: Điều gì có thể dần biến đá vôi thành đá cẩm thạch?
+image.brief: Dùng lại hình `tray_limestone` ở bài `da-va-dat/da-nao-cung-hon`. Từ khoá tìm ảnh (EN): limestone rock sample
+image.alt.en: A pale grey rock
+image.alt.vi: Hòn đá màu xám nhạt
+hint.en: Think of what happens deep under the ground.
+hint.vi: Em nghĩ xem điều gì xảy ra sâu dưới lòng đất nhé.
+explanation_correct.en: Deep down, rock is very hot and squeezed hard.
+explanation_correct.vi: Sâu dưới lòng đất, đá rất nóng và bị ép rất chặt.
+explanation_wrong.en: Heat and pressure deep down change limestone into marble.
+explanation_wrong.vi: Sức nóng và sức ép sâu dưới đất biến đá vôi thành đá cẩm thạch.
+> SK-063 (22/11), câu mới, `id:` trống: ôn bài bốn mới (hôm trước), ví dụ một ô Đá biến đổi. Ba lựa chọn là ba ảnh chụp của bài bốn và *Núi lửa* (cùng vai như câu q2 bài bốn: sức ép đúng, mưa và gió sai). Hình câu hỏi là mẫu đá vôi (vật được hỏi), không cho thấy đá cẩm thạch.
+
+#### option w3_heat
+correct: true
+label.en: heat and pressure
+label.vi: sức nóng và sức ép
+image.brief: Dùng lại hình `explore_changed` ở bài `da-va-dat/da-sinh-ra-the-nao`. Từ khoá tìm ảnh (EN): folded metamorphic rock layers outcrop
+image.alt.en: Rock with bent, wavy bands
+image.alt.vi: Vách đá có vân uốn lượn
+
+#### option w3_rain
+correct: false
+feedback.en: Rain wears rock away at the top.
+feedback.vi: Mưa bào mòn đá ở trên mặt đất.
+label.en: rain
+label.vi: mưa
+image.brief: Dùng lại hình `q1_rain` ở bài `be-mat-trai-dat/nui-lua`. Từ khoá tìm ảnh (EN): heavy rain house garden
+image.alt.en: Heavy rain falling
+image.alt.vi: Mưa to đang rơi
+
+#### option w3_wind
+correct: false
+feedback.en: Wind blows over the land, not deep down.
+feedback.vi: Gió thổi trên mặt đất, không xuống sâu.
+label.en: wind
+label.vi: gió
+image.brief: Dùng lại hình `q2_wind` ở bài `da-va-dat/da-sinh-ra-the-nao`. Từ khoá tìm ảnh (EN): trees bending strong wind
+image.alt.en: Trees bending in a strong wind
+image.alt.vi: Hàng cây nghiêng trong gió mạnh
 
 ## Học
 
@@ -702,7 +754,7 @@ image.alt.vi: Nước chảy ra từ cây bơm tay của giếng khoan
 - **Hình tự vẽ (mười chín):** bốn ô Học (`explore_water`, `explore_permeable`, `explore_bubbles`, `explore_impermeable`); chín món Chơi; hình câu q4 (ba hòn đá khô) và ba lựa chọn q4 (`q4_round`, `q4_gone`, `q4_runoff`: cùng ba hòn đá sau khi nhỏ giọt, chỉ khác vòng khoanh; vòng phải đủ dày để thấy rõ trên iPhone hẹp nhất); hình câu q5 (ba cốc nước), lựa chọn `q5_none`. Rà chữ tester 11/11 (N1): thêm ba hình lựa chọn q4.
 - **Hình tự vẽ thêm (hai, theo hình designer 11/11):** ống nhỏ giọt bằng nhựa (q1); cây bơm tay giếng khoan (thẻ `groundwater_card`). Bài này không còn ảnh nào cần tìm; tổng hai mươi mốt hình vẽ.
 - **Dùng lại trong bài:** `explore_water` (q2); `explore_permeable` (thẻ đúng q2, từ `permeable`); `explore_impermeable` (thẻ q2, từ `impermeable`); `explore_bubbles` (từ `bubble`); `tray_bubbles_chalk`, `tray_granite_bubbles` (q5).
-- **Dùng lại từ bài khác:** bài hai `magnifying_glass` (w2), `q1_magnifier`, `q1_torch` (q1), `q1` (q3), `tray_sandstone` (q3, q6, từ `sandstone`), `tray_slate` (q3, từ `slate`); bài ba `marble`, `chalk` (q3), `q5_none` (thẻ q2), `q1_water` (q1); bài bốn `geologist`, `diamond`, `quartz`, `tray_gypsum` (w1).
+- **Dùng lại từ bài khác:** bài hai `magnifying_glass` (w2), `q1_magnifier`, `q1_torch` (q1), `q1` (q3), `tray_sandstone` (q3, q6, từ `sandstone`), `tray_slate` (q3, từ `slate`); bài ba `marble`, `chalk` (q3), `q5_none` (thẻ q2), `q1_water` (q1), `explore_scratch`, `tray_soapstone` (w1, SK-063), `tray_limestone` (w3); bài hai `granite` (w1, SK-063); bài bốn mới `explore_changed`, `q2_wind` (w3); *Núi lửa* `q1_rain` (w3). SK-063: bỏ bốn hình của bài lưu kho *Thang độ cứng Mohs* (`geologist`, `diamond`, `quartz`, `tray_gypsum`); ảnh kim cương thô nay là ảnh riêng của lựa chọn `w1_diamond`.
 - **Cùng kiểu trong một câu:** w1, q3 mẫu đá, khoáng vật cùng nền trắng ngà; q1 ba hình vẽ dụng cụ; q2, q4, q5 toàn hình vẽ cùng bộ.
 - **Màu:** Học: thử nhỏ nước `gi_dong`, thấm nước `cham`, bọt khí `vang_hoe`, không thấm nước `do_son`. Chơi: giọt nước biến mất `cham`, bọt khí nổi lên mãi `vang_hoe`, vết ướt loang rộng `gi_dong`, nhóm `limit` `nau_dat`.
 
@@ -711,11 +763,12 @@ image.alt.vi: Nước chảy ra từ cây bơm tay của giếng khoan
 - **Block và format:**
   - Học: `explore_groups` (`explore`, bốn nhóm), `word_list` (`new_words`, ba từ core).
   - Chơi: `build_tray` (`tray`): ba chỗ, ba nhóm `required` mỗi nhóm hai món, một nhóm `limit` ba món, chín món. Kệ toàn hình tự vẽ.
-  - Khởi động: `single_choice` (w1, ôn bài bốn), `true_false` (w2, ôn bài hai, đáp án Đúng).
+  - Khởi động: `single_choice` (w1, ôn bài ba; w3, ôn bài bốn mới), `true_false` (w2, ôn bài hai, đáp án Đúng).
   - Quiz: `single_choice` (q1, q4, q5), `fill_blank_bank` (q2), `multi_choice` (q3), `true_false` (q6, `speaker: na`, đáp án Sai). Bốn format.
   - DOK từ q1 tới q6: 1, 1, 2, 2, 2, 3. Câu có `misconception`: q6, key `rocks_never_soak_water`.
 - **Vị trí đáp án đúng:** hết hiệu lực 15/11 (SK-047, app xáo lựa chọn và kho thẻ từ).
-- **Tham chiếu:** `recall_from.lesson` trỏ `da-va-dat/thang-do-cung-mohs` (w1), `da-va-dat/nhin-ky-cac-loai-da` (w2); hai bài đó phải có id trước. "Mohs" có trong chuỗi VI ở w1 (gợi ý, giải thích khi đúng): cần `READINGS`.
+- **Tham chiếu (SK-063):** `recall_from.lesson` trỏ `da-va-dat/da-nao-cung-hon` (w1), `da-va-dat/nhin-ky-cac-loai-da` (w2), `da-va-dat/da-sinh-ra-the-nao` (w3, bài mới: chạy `ids` cho bài bốn trước bài này, rồi `ids` bài này để điền id câu w3). Chuỗi VI không còn "Mohs".
+- **`version` (tester SK-063 N1, 22/11):** w1 lên 2 (đổi hai lựa chọn sai, gợi ý, giải thích khi sai, hình câu hỏi). w3 là câu mới, giữ 1. Câu, khối khác giữ.
 - **Màn Chơi, ví dụ để kiểm:**
   - chạm Giọt nước biến mất trên sa thạch, Bọt khí cứ nổi lên từ đá phấn, Vết ướt loang rộng trên sa thạch → đạt;
   - chạm Chỉ hai bọt khí từ đá hoa cương → `has_limited`;

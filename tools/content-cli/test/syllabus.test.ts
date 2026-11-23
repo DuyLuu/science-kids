@@ -3,6 +3,8 @@
 // line format, exit codes. Copies use the markdown fixture (test/fixtures/markdown/valid: _topic.md
 // and lesson 1, 0 errors) plus a copy of content/syllabus.json in which the slots pointing at
 // content the fixture lacks lose their id, so the copy starts with 0 errors whatever else content/ holds.
+// SK-062: the fixture's topic (healthy-eating) left the catalogue, so the copy points the first slot of
+// the fixture's age group at the fixture's topic and lesson 1.
 import assert from "node:assert/strict";
 import { spawnSync } from "node:child_process";
 import { cpSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
@@ -47,8 +49,23 @@ function copyRoot(name: string): { root: string; syllabus: Syllabus } {
       if (lesson.lesson_id !== undefined && (topic.topic_id === undefined || !lessons.has(lesson.lesson_id))) delete lesson.lesson_id;
     }
   }
+  const [fixtureTopic] = index.topics;
+  const [fixtureLesson] = index.lessons;
+  if (!syllabus.groups.some((group) => group.topics.some((topic) => topic.topic_id === fixtureTopic!.id))) {
+    const slot = syllabus.groups.find((group) => group.age_group === fixtureTopic!.age_group)!.topics[0]!;
+    slot.topic_id = fixtureTopic!.id;
+    slot.lessons[0]!.lesson_id = fixtureLesson!.id;
+  }
   writeSyllabus(root, syllabus);
   return { root, syllabus };
+}
+
+/** Sets `archived:` in the front matter of a fixture file of the copy (SK-062). */
+function archive(root: string, file: string, value = "true") {
+  const target = path.join(root, TOPIC_REL, file);
+  const text = readFileSync(target, "utf8");
+  assert.match(text, /^archived: false$/m, `${file} của fixture phải có dòng archived: false`);
+  writeFileSync(target, text.replace(/^archived: false$/m, `archived: ${value}`));
 }
 const writeSyllabus = (root: string, data: unknown) => writeFileSync(path.join(root, "syllabus.json"), `${JSON.stringify(data, null, 2)}\n`);
 
@@ -92,13 +109,13 @@ function validate(root: string, inputs: string[] = ["."]): { status: number; lin
 const syllabusLines = (lines: string[]) => lines.filter((line) => line.startsWith("syllabus.json ") || line.includes("/syllabus.json "));
 
 describe("validate <thư mục> kiểm luôn syllabus.json (SK-030)", () => {
-  test("validate content từ gốc repo (lệnh README): không có lỗi syllabus; dòng tổng nêu 3 nhóm, 43 chủ đề, 375 bài", () => {
+  test("validate content từ gốc repo (lệnh README): không có lỗi syllabus; dòng tổng nêu 3 nhóm, 40 chủ đề, 317 bài (SK-062)", () => {
     const result = cliRun(["validate", "content"], REPO);
     // A lesson being written may still have markdown errors (exit 1); the syllabus must not.
     assert.ok(result.status === 0 || result.status === 1, result.out + result.err);
     const errors = result.lines.filter((line) => line.startsWith("content/syllabus.json ") && !line.includes("] cảnh báo: "));
     assert.deepEqual(errors, []);
-    assert.match(result.out, /^validate: .* · syllabus content\/syllabus\.json \(3 nhóm, 43 chủ đề, 375 bài; \d+ bài có lesson_id(, \d+ bài chưa có tên vi)?\)$/m);
+    assert.match(result.out, /^validate: .* · syllabus content\/syllabus\.json \(3 nhóm, 40 chủ đề, 317 bài; \d+ bài có lesson_id(, \d+ bài chưa có tên vi)?\)$/m);
   });
 
   test("bản chép đúng: exit 0, không có dòng syllabus", () => {
@@ -106,7 +123,7 @@ describe("validate <thư mục> kiểm luôn syllabus.json (SK-030)", () => {
     const result = validate(root);
     assert.equal(result.status, 0, result.lines.join("\n"));
     assert.deepEqual(syllabusLines(result.lines), []);
-    assert.match(result.lines.at(-1)!, / · 0 lỗi · 2 cảnh báo · .* · syllabus syllabus\.json \(3 nhóm, 43 chủ đề, 375 bài; 1 bài có lesson_id(, \d+ bài chưa có tên vi)?\)$/);
+    assert.match(result.lines.at(-1)!, / · 0 lỗi · 2 cảnh báo · .* · syllabus syllabus\.json \(3 nhóm, 40 chủ đề, 317 bài; 1 bài có lesson_id(, \d+ bài chưa có tên vi)?\)$/);
   });
 
   test("bản chép có lesson_id sai (CLI): exit 1, một dòng <file> <pointer> [syllabus_lesson_ref] nêu đúng chủ đề và bài", () => {
@@ -139,6 +156,61 @@ describe("validate <thư mục> kiểm luôn syllabus.json (SK-030)", () => {
     const lines = syllabusLines(result.lines);
     assert.equal(lines.length, 1, lines.join("\n"));
     assert.match(lines[0]!, /^syllabus\.json \/groups\/\d+\/topics\/\d+\/lessons \[syllabus_unlisted\] cảnh báo: \w+, chủ đề \d+ "[a-z-]+": bài "thuc-an-cho-ta-nhung-gi" \(discoverer\/an-uong-lanh-manh\/01-thuc-an-cho-ta-nhung-gi\.md\)/);
+  });
+
+  test("contentIndex đọc archived của chủ đề và bài (SK-062)", () => {
+    const { root } = copyRoot("index-archived");
+    const before = contentIndex(root, (file) => file);
+    assert.deepEqual([before.topics[0]!.archived, before.lessons[0]!.archived], [false, false]);
+    archive(root, "01-thuc-an-cho-ta-nhung-gi.md");
+    archive(root, "_topic.md");
+    const after = contentIndex(root, (file) => file);
+    assert.deepEqual([after.topics[0]!.archived, after.lessons[0]!.archived], [true, true]);
+  });
+
+  test("bài lưu kho mà ô vẫn trỏ tới (CLI): exit 1, một dòng [syllabus_lesson_ref] nêu archived", () => {
+    const { root, syllabus } = copyRoot("archived-lesson-listed");
+    const { group, topic, lesson, pointer } = linkedSlot(syllabus);
+    archive(root, "01-thuc-an-cho-ta-nhung-gi.md");
+    const result = cliRun(["validate", root]);
+    assert.equal(result.status, 1, result.out + result.err);
+    const file = path.join(root, "syllabus.json");
+    const lines = result.lines.filter((line) => line.startsWith(`${file} `));
+    assert.deepEqual(
+      lines,
+      [
+        `${file} ${pointer} [syllabus_lesson_ref] ${group.age_group}, chủ đề ${topic.number} "${topic.key}", bài ${lesson.number} "${lesson.title.en}": ` +
+          `lesson_id ${lesson.lesson_id} là bài "thuc-an-cho-ta-nhung-gi" (${path.join(root, TOPIC_REL, "01-thuc-an-cho-ta-nhung-gi.md")}) đã lưu kho (archived: true), app không hiện: bỏ lesson_id khỏi ô này (ô thành bài chưa soạn), hoặc bỏ archived nếu bài còn dùng`,
+      ],
+      result.out,
+    );
+  });
+
+  test("bài lưu kho, ô đã bỏ lesson_id: exit 0, không cảnh báo syllabus_unlisted", () => {
+    const { root, syllabus } = copyRoot("archived-lesson");
+    delete linkedSlot(syllabus).lesson.lesson_id;
+    writeSyllabus(root, syllabus);
+    archive(root, "01-thuc-an-cho-ta-nhung-gi.md");
+    const result = validate(root);
+    assert.equal(result.status, 0, result.lines.join("\n"));
+    assert.deepEqual(syllabusLines(result.lines), []);
+  });
+
+  test("chủ đề lưu kho: ô còn topic_id thì lỗi [syllabus_topic_ref] (chỉ một dòng); bỏ ô thì chủ đề và bài không bị cảnh báo", () => {
+    const { root, syllabus } = copyRoot("archived-topic");
+    archive(root, "_topic.md");
+    let lines = syllabusLines(validate(root).lines);
+    assert.equal(lines.length, 1, lines.join("\n"));
+    assert.match(lines[0]!, /^syllabus\.json \/groups\/\d+\/topics\/\d+\/topic_id \[syllabus_topic_ref\] \w+, chủ đề \d+ "[a-z-]+": topic_id d3a514ef-\S+ là chủ đề "an-uong-lanh-manh" \(discoverer\/an-uong-lanh-manh\/_topic\.md\) đã lưu kho \(archived: true\)/);
+
+    const { topic, lesson } = linkedSlot(syllabus);
+    delete topic.topic_id;
+    delete lesson.lesson_id;
+    writeSyllabus(root, syllabus);
+    const result = validate(root);
+    assert.equal(result.status, 0, result.lines.join("\n"));
+    lines = syllabusLines(result.lines);
+    assert.deepEqual(lines, []);
   });
 
   test("lỗi syllabus in sau lỗi markdown, trước cảnh báo; schema sai thì dừng ở schema", () => {

@@ -154,7 +154,7 @@ examples.2.vi: rộng gấp nhiều lần nước Việt Nam
 examples.3.en: a big river runs through it
 examples.3.vi: một dòng sông lớn chảy qua rừng
 > Hình gốc (câu q2 và từ `treetop` bài này). Ví dụ một thay bản đồ (Duy chốt câu 6 = a), nói vị trí bằng lời. Ví dụ hai so với nước mình để bé hình dung "rất rộng".
-> Ảnh không có dấu vết phá rừng (ranh giới với Discoverer #16).
+> Ảnh không có dấu vết phá rừng (ranh giới với Discoverer #14).
 > `brief` sửa 16/11 theo ảnh thật (designer): rừng A-ma-dôn gần Manaus nhìn từ trên cao, sông Rio Negro ở phía xa, nên brief nói "có sông ở phía xa" thay "một dòng sông lớn uốn khúc chảy qua". `alt` giữ. Ví dụ ba và `feedback_true` câu q2 ("A big river flows through this forest.") vẫn đúng với ảnh (sông lớn thấy được, chảy qua rừng A-ma-dôn), không đổi.
 > [CẦN KIỂM] Rừng A-ma-dôn là rừng mưa nhiệt đới lớn nhất; rộng gấp nhiều lần diện tích Việt Nam (rừng khoảng 5,5 triệu km², Việt Nam khoảng 331 nghìn km²); sông A-ma-dôn chảy qua rừng.
 
@@ -632,7 +632,7 @@ image.alt.vi: Chim hồng hoàng đậu trên cành
 
 ## Ghi chú cho hoạ sĩ
 
-- **Loại hình:** toàn ảnh chụp thật. Không bản đồ, không quả địa cầu, không ảnh Trái Đất từ vũ trụ. Con vật hoang dã: không lồng, lưới, chuồng, bể kính, dây buộc, tay người, sàn gỗ trại cứu hộ, chữ. Không cảnh săn mồi. Ảnh rừng không có khoảng bị chặt, đốt, đường sá, khói (ranh giới với Discoverer #16).
+- **Loại hình:** toàn ảnh chụp thật. Không bản đồ, không quả địa cầu, không ảnh Trái Đất từ vũ trụ. Con vật hoang dã: không lồng, lưới, chuồng, bể kính, dây buộc, tay người, sàn gỗ trại cứu hộ, chữ. Không cảnh săn mồi. Ảnh rừng không có khoảng bị chặt, đốt, đường sá, khói (ranh giới với Discoverer #14).
 - **Ảnh mới (bảy):** rừng mưa Việt Nam nhiều tầng cây, chụp từ trong rừng (`explore_vietnam`); rừng A-ma-dôn từ trên cao có sông (`explore_amazon`); con lười treo trên cành (`explore_trees`); ếch phi tiêu độc trên lá rụng (`explore_ground`); vượn đen má vàng thấy rõ đôi tay dài (`tray_gibbon`); chim hồng hoàng đậu trên cành (`tray_hornbill`); vẹt đuôi dài đỏ (`tray_macaw`). Bảy ảnh là hình gốc của cả chủ đề (bảng Hình dùng chung ở `_topic.md`): giữ đúng key.
 - **Ảnh dùng lại:**
   - Bài 1 chủ đề này: `explore_walrus` (q1), `explore_fox` (kệ Chơi, q4), `tray_owl` (kệ Chơi), `explore_ice` (q5).

@@ -11,32 +11,62 @@ import Testing
 /// - **made**: a small pack the test writes from the schema fixtures (fake clips, real sha256),
 ///   so the checks run on every machine.
 @Suite struct ContentPackTests {
-    static let topicID = UUID(uuidString: "d3a514ef-02cd-4386-a358-f01e425a10f8")!
-    static let lessonID = UUID(uuidString: "4b11eb40-9a47-4e5e-b4b5-bea60264ded3")!
+    /// The lesson each check opens. A made pack is the schema fixture (Ăn uống lành mạnh lesson 1).
+    /// SK-062: in the built pack that topic is archived (the library leaves it out), so the built
+    /// pack is checked on Discoverer #1 lesson 1, *Đất và nước trên Trái Đất*.
+    struct Sample: Sendable {
+        let topicID: UUID
+        let lessonID: UUID
+        let topicSlug: String
+        let topicTitleVI: String
+        let lessonTitleEN: String
+
+        static let fixture = Sample(
+            topicID: UUID(uuidString: "d3a514ef-02cd-4386-a358-f01e425a10f8")!,
+            lessonID: UUID(uuidString: "4b11eb40-9a47-4e5e-b4b5-bea60264ded3")!,
+            topicSlug: "an-uong-lanh-manh", topicTitleVI: "Ăn uống lành mạnh", lessonTitleEN: "What does food give us?"
+        )
+        static let built = Sample(
+            topicID: UUID(uuidString: "505bb78f-0480-4213-9fe2-9d1604859e60")!,
+            lessonID: UUID(uuidString: "87429abc-33e3-403c-a228-4d4510da6e53")!,
+            topicSlug: "be-mat-trai-dat", topicTitleVI: "Bề mặt Trái Đất: núi lửa, động đất, đại dương",
+            lessonTitleEN: "Land and water on Earth"
+        )
+    }
 
     // MARK: Criterion 1: a good pack opens
 
     @Test(.enabled(if: TestPack.builtPack != nil)) func builtPackOpens() async throws {
         let pack = try TestPack.copyOfBuiltPack()
         defer { pack.remove() }
-        try await Self.expectOpens(pack.root)
+        try await Self.expectOpens(pack.root, .built)
     }
 
     @Test func madePackOpens() async throws {
         let pack = try TestPack.made()
         defer { pack.remove() }
-        try await Self.expectOpens(pack.root)
+        try await Self.expectOpens(pack.root, .fixture)
     }
 
-    static func expectOpens(_ root: URL) async throws {
+    /// SK-062: Ăn uống lành mạnh is archived in `content/`: a built pack that still has it as a
+    /// topic keeps it out of the library (it is never shown).
+    @Test(.enabled(if: TestPack.builtPack != nil)) func builtPackShowsNoArchivedTopic() async throws {
+        let pack = try TestPack.copyOfBuiltPack()
+        defer { pack.remove() }
+        let opened = try await ContentPack.load(from: DirectoryPackSource(root: pack.root), appVersion: nil)
+        #expect(opened.library.topic(id: Sample.fixture.topicID) == nil)
+        #expect(opened.library.lesson(id: Sample.fixture.lessonID) == nil)
+    }
+
+    static func expectOpens(_ root: URL, _ sample: Sample) async throws {
         let pack = try await ContentPack.load(from: DirectoryPackSource(root: root), appVersion: "0.1.0")
         #expect(pack.rejected.isEmpty, "\(pack.rejected)")
-        let topic = try #require(pack.library.topic(id: topicID))
-        #expect(topic.topic.title.vi == "Ăn uống lành mạnh")
-        // Lesson 1 first; the built pack may hold more (9/11: also "Mâm cơm cân bằng", SK-030).
-        #expect(topic.lessons.first?.id == lessonID)
-        #expect(pack.library.lesson(id: lessonID)?.lesson.title.en == "What does food give us?")
-        #expect(pack.topicVersion(for: topicID) == pack.manifest.topics.first { $0.id == topicID }?.version)
+        let topic = try #require(pack.library.topic(id: sample.topicID))
+        #expect(topic.topic.title.vi == sample.topicTitleVI)
+        // Lesson 1 first; the built pack holds the topic's other lessons too.
+        #expect(topic.lessons.first?.id == sample.lessonID)
+        #expect(pack.library.lesson(id: sample.lessonID)?.lesson.title.en == sample.lessonTitleEN)
+        #expect(pack.topicVersion(for: sample.topicID) == pack.manifest.topics.first { $0.id == sample.topicID }?.version)
         // Rules of the manifest, the shape of content/rules.json.
         let rules = try #require(pack.rulesData)
         let object = try #require(try JSONSerialization.jsonObject(with: rules) as? [String: Any])
@@ -54,19 +84,19 @@ import Testing
     @Test(.enabled(if: TestPack.builtPack != nil)) func builtPackRefusesAChangedClip() async throws {
         let pack = try TestPack.copyOfBuiltPack()
         defer { pack.remove() }
-        try await Self.expectChangedClipRefused(pack.root)
+        try await Self.expectChangedClipRefused(pack.root, .built)
     }
 
     @Test func madePackRefusesAChangedClip() async throws {
         let pack = try TestPack.made()
         defer { pack.remove() }
-        try await Self.expectChangedClipRefused(pack.root)
+        try await Self.expectChangedClipRefused(pack.root, .fixture)
     }
 
-    static func expectChangedClipRefused(_ root: URL) async throws {
+    static func expectChangedClipRefused(_ root: URL, _ sample: Sample) async throws {
         let source = DirectoryPackSource(root: root)
         let before = try await ContentPack.load(from: source, appVersion: nil)
-        let lesson = try #require(before.library.lesson(id: lessonID)?.lesson)
+        let lesson = try #require(before.library.lesson(id: sample.lessonID)?.lesson)
         let changed = try #require(lesson.title.audio?.en)
         let other = try #require(lesson.objective.audio?.en)
         #expect(changed != other)
@@ -76,7 +106,7 @@ import Testing
         let pack = try await ContentPack.load(from: source, appVersion: nil)
         // The topic still opens: only the asset is refused, when it is asked for.
         #expect(pack.rejected.isEmpty)
-        #expect(pack.library.topic(id: topicID) != nil)
+        #expect(pack.library.topic(id: sample.topicID) != nil)
         do {
             _ = try await pack.assetData(for: changed)
             Issue.record("a changed clip was accepted")
@@ -102,28 +132,28 @@ import Testing
     @Test(.enabled(if: TestPack.builtPack != nil)) func builtPackRefusesAChangedPackJSON() async throws {
         let pack = try TestPack.copyOfBuiltPack()
         defer { pack.remove() }
-        try await Self.expectChangedPackJSONRefused(pack.root)
+        try await Self.expectChangedPackJSONRefused(pack.root, .built)
     }
 
     @Test func madePackRefusesAChangedPackJSON() async throws {
         let pack = try TestPack.made()
         defer { pack.remove() }
-        try await Self.expectChangedPackJSONRefused(pack.root)
+        try await Self.expectChangedPackJSONRefused(pack.root, .fixture)
     }
 
-    static func expectChangedPackJSONRefused(_ root: URL) async throws {
+    static func expectChangedPackJSONRefused(_ root: URL, _ sample: Sample) async throws {
         let source = DirectoryPackSource(root: root)
-        // Ăn uống lành mạnh by id: the built pack holds more topics, in any order.
-        let entry = try #require(try await ContentPack.load(from: source, appVersion: nil).manifest.topics.first { $0.id == topicID })
+        // The sample topic by id: the built pack holds more topics, in any order.
+        let entry = try #require(try await ContentPack.load(from: source, appVersion: nil).manifest.topics.first { $0.id == sample.topicID })
         try TestPack.flipOneByte(of: root.appendingPathComponent(entry.path))
 
         let pack = try await ContentPack.load(from: source, appVersion: nil)
         // The built pack has more than one topic: only the changed one is left out.
         #expect(pack.library.topic(id: entry.id) == nil, "no lesson of a changed pack.json opens")
-        #expect(pack.library.lesson(id: lessonID) == nil)
+        #expect(pack.library.lesson(id: sample.lessonID) == nil)
         let rejected = try #require(pack.rejected.first)
         #expect(pack.rejected.count == 1)
-        #expect(rejected.topicID == topicID)
+        #expect(rejected.topicID == sample.topicID)
         guard case .mismatch(let path, _, _, let expectedSHA, let actualSHA) = rejected.error else {
             Issue.record("expected .mismatch, got \(rejected.error)")
             return
@@ -132,7 +162,7 @@ import Testing
         #expect(expectedSHA == entry.sha256)
         #expect(actualSHA != entry.sha256)
         // The error says which file, and what does not match.
-        #expect(rejected.description.contains("an-uong-lanh-manh"), "\(rejected)")
+        #expect(rejected.description.contains(sample.topicSlug), "\(rejected)")
         #expect(rejected.description.contains("pack.json"), "\(rejected)")
         #expect(rejected.description.contains("sha256"), "\(rejected)")
 

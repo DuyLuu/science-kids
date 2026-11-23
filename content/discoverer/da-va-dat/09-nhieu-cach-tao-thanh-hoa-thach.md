@@ -6,7 +6,7 @@ order: 9
 stage: core
 est_minutes: 8
 sensitive: false
-archived: false
+archived: true
 ai_draft: true
 ---
 

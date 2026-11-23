@@ -199,8 +199,20 @@
       "same_as": "tray.tray_amber_insect"
     },
     "q3.q3_mortar": {
-      "same_as": "tray_mortar",
-      "lesson": "da-va-dat/lam-quen-voi-da"
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Shang_Stone_Mortar_%26_Pestle_(10325250986).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/85/Shang_Stone_Mortar_%26_Pestle_%2810325250986%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "A stone mortar and pestle",
+      "author": "Gary Todd from Xinzheng, China",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0.05,
+        "top": 0.12,
+        "width": 0.9,
+        "height": 0.8
+      },
+      "note": "Cối và chày đá (hiện vật bảo tàng); cắt bỏ mép tủ kính. SK-063 (designer 22/11): chuyển từ `tray.tray_mortar` của bài một (bài một bỏ hình này) sang bài lưu kho này."
     },
     "q3.q3_shell": {
       "same_as": "tray.tray_stone_shell"

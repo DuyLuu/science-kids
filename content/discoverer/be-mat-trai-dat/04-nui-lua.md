@@ -132,14 +132,14 @@ feedback_false.vi: Trên đảo có cây mọc, vì đảo là đất.
 
 ## Học
 
-> Bốn ô. Ba ô đầu ứng với ba ý chính, từ cụ thể tới trừu tượng: ô Phun trào (ý một, thấy được trên ti vi), ô Mác-ma và dung nham (ý hai, phần ẩn dưới đất), ô Đá mới (ý ba, quá trình kéo dài). Ô thứ tư "Ở Việt Nam" đem ba ý về gần trẻ: Việt Nam có núi lửa đã tắt. Đây là chỗ sửa `volcanoes_far_away` trước khi kiểm ở phần Chơi và câu q6.
+> Bốn ô. Ba ô đầu ứng với ba ý chính, từ cụ thể tới trừu tượng: ô Phun trào (ý một, thấy được trên ti vi), ô Mác-ma và dung nham (ý hai, phần ẩn dưới đất), ô Đá mới (ý ba, quá trình kéo dài). Ô thứ tư "Núi lửa đã tắt" (trước SK-063 tên "Ở Việt Nam") đem ba ý về gần trẻ: Việt Nam có núi lửa đã tắt, như nhiều nơi khác (ví dụ Pháp). Đây là chỗ sửa `volcanoes_far_away` trước khi kiểm ở phần Chơi và câu q6.
 > Món ví dụ ở ô Mác-ma và dung nham kể quá trình phun trào theo thứ tự (mác-ma ở sâu, đẩy lên, dung nham chảy ra), vì mục tiêu bài là "kể được núi lửa phun trào ra sao". Món đầu nói "ở một số nơi", nối với `inside_is_lava` của bài ba.
 > Không dùng `sentence_card`: app 0.1.0 chỉ hiện `explore_groups` đầu tiên và `word_list` đầu tiên ở màn Học (như bài một).
 
 ### explore
 id: 8ace84b7-02c9-4468-916a-74b44d2adbcb
 type: explore_groups
-version: 1
+version: 2
 prompt.en: Tap each picture
 prompt.vi: Chạm từng hình
 complete_when: all_seen
@@ -193,12 +193,13 @@ examples.1.en: dark rock
 examples.1.vi: đá sẫm màu
 examples.2.en: new island
 examples.2.vi: hòn đảo mới
-> Chữ "đá ba-dan" và "đá mác-ma" (tên loại đá) để dành cho chủ đề *Đá và đất* (`_topic.md`, mục "Khi soạn bài 2 đến 5"); bài này chỉ nói "đá mới", "đá sẫm màu". "Đất đỏ ba-dan" ở ô "Ở Việt Nam" là tên quen của đất Tây Nguyên nên giữ.
+> Chữ "đá ba-dan" và "đá mác-ma" (tên loại đá) để dành cho chủ đề *Đá và đất* (`_topic.md`, mục "Khi soạn bài 2 đến 5"); bài này chỉ nói "đá mới", "đá sẫm màu". "Đất đỏ ba-dan" ở ô "Núi lửa đã tắt" là tên quen của đất Tây Nguyên nên giữ.
 
 #### group explore_vietnam
-label.en: In Vietnam
-label.vi: Ở Việt Nam
+label.en: Old volcanoes
+label.vi: Núi lửa đã tắt
 color: gi_dong
+> SK-063 (22/11, tester lượt 1, bảng G5 dòng 2): nhãn cũ "In Vietnam" · "Ở Việt Nam" đổi thành tên hiện tượng, và thêm ví dụ bốn ở nơi khác (Pháp), để ví dụ Việt Nam không đứng một mình. Câu của ô giữ (nói Việt Nam có núi lửa đã tắt, chỗ sửa `volcanoes_far_away`). Giữ key `explore_vietnam` để file chọn ảnh không đổi. **Chạy lại `tts`** cho nhãn và ví dụ bốn.
 sentence.en: Vietnam has old volcanoes that stopped erupting long ago.
 sentence.vi: Việt Nam có núi lửa đã ngừng phun từ rất lâu.
 > SK-044 (14/11, A2): câu VI cũ mười ba tiếng, nay mười một. Vẫn không nói "mọi núi lửa ở Việt Nam đều đã tắt".
@@ -213,6 +214,9 @@ examples.2.en: Ly Son Island
 examples.2.vi: đảo Lý Sơn
 examples.3.en: red soil from lava rock
 examples.3.vi: đất đỏ ba-dan từ đá dung nham
+examples.4.en: old volcanoes in France too
+examples.4.vi: ở Pháp cũng có núi lửa đã tắt
+> [CẦN KIỂM] Ví dụ bốn (SK-063): miền trung nước Pháp (vùng Auvergne) có nhiều núi lửa đã ngừng phun từ rất lâu (biên tập nhớ núi lửa Cantal đã tắt từ hàng triệu năm; dãy Chaîne des Puys trẻ hơn, có tài liệu gọi là "đang ngủ"). Chữ cho trẻ chỉ nói "ở Pháp cũng có núi lửa đã tắt", không nêu tên núi. Tên "Pháp" quen với bé, đọc dễ ở cả hai giọng.
 > [CẦN KIỂM] Đất đỏ ba-dan ở Tây Nguyên hình thành từ đá do dung nham núi lửa thời xưa nguội lại, rồi bị phong hoá qua rất nhiều năm. Cách viết "ba-dan" hay "bazan" trong sách giáo khoa hiện hành: cả chủ đề viết "ba-dan" (bảng Tên gọi ở `_topic.md`), còn syllabus.md viết "bazan"; nên chọn một cách chung cho chủ đề này và *Đá và đất*. Nghe thử giọng VI đọc "ba-dan".
 > Dùng tên vùng (Tây Nguyên) và tên đảo (đảo Lý Sơn), không dùng tên tỉnh (tỉnh vừa sáp nhập). Tên núi (Thới Lới, Chư Đăng Ya) chỉ ở gợi ý hình, không có trong chữ bé đọc. Nghe thử giọng EN đọc "Ly Son Island" và "Central Highlands".
 
@@ -227,7 +231,7 @@ term_keys: volcano, magma, lava, erupt
 ## Chơi
 
 > Bé chọn hình từ kệ vào khay ba chỗ. Khay đạt khi có đủ ba dấu vết của núi lửa đã tắt (một loại đá do dung nham nguội tạo thành, đất đỏ, một miệng núi lửa cũ), loại mà Việt Nam cũng có, và không có thứ nào không do núi lửa tạo ra. Chạm hình trong khay để bỏ ra.
-> Trò chơi dùng ngay ý ba và ô "Ở Việt Nam" của phần Học, và là bước sửa thứ hai của `volcanoes_far_away`: bé tự tay tìm những dấu vết núi lửa mà Việt Nam cũng có, rồi câu q6 hỏi lại bằng chứng này.
+> Trò chơi dùng ngay ý ba và ô "Núi lửa đã tắt" của phần Học, và là bước sửa thứ hai của `volcanoes_far_away`: bé tự tay tìm những dấu vết núi lửa mà Việt Nam cũng có, rồi câu q6 hỏi lại bằng chứng này.
 > SK-033 (10/11 tối): ảnh của hai món chụp ở Việt Nam (`tray_island_crater` ở Lý Sơn, `tray_shore_rocks` ở Gành Đá Đĩa); hai món chụp ở nước ngoài (`tray_red_soil` ở Brasil, `tray_dark_rock` ở Mỹ). Vì vậy lời nhắn khi đạt nói "Việt Nam cũng có đủ cả", không nói chính những thứ trong ảnh nằm ở Việt Nam.
 > Bẫy có chủ ý: ba món của nhóm `limit` (vỏ ốc, cây dừa, thuyền gỗ) đều là đồ ở bờ biển. Ngược lại, ghềnh đá đen ven biển lại do núi lửa tạo ra. Bé không xếp được theo kiểu "ở biển thì không phải"; bé phải hỏi "thứ này do đâu mà có".
 > Vì sao là `build_tray`: ở phần Chơi, schema v1 và app 0.1.0 chỉ có block này. Thứ tự nhắc khi thiếu nhóm theo thứ tự các `#### group`: đá, đất đỏ, miệng núi lửa.
@@ -563,7 +567,7 @@ explanation_correct.en: New land can grow out into the sea this way.
 explanation_correct.vi: Đất mới có thể lấn dần ra biển như thế.
 explanation_wrong.en: Lava cools and hardens into new rock and land.
 explanation_wrong.vi: Dung nham nguội, cứng lại thành đá và đất mới.
-> Áp dụng ý ba vào chỗ mới (biển). Gợi ý chỉ vào ví dụ đảo Lý Sơn ở ô "Ở Việt Nam" và món tray_island_crater, không nói thẳng đáp án. Câu không nói Lý Sơn được tạo ra đúng theo cách này (xem [CẦN KIỂM] ở thẻ ly_son).
+> Áp dụng ý ba vào chỗ mới (biển). Gợi ý chỉ vào ví dụ đảo Lý Sơn ở ô "Núi lửa đã tắt" và món tray_island_crater, không nói thẳng đáp án. Câu không nói Lý Sơn được tạo ra đúng theo cách này (xem [CẦN KIỂM] ở thẻ ly_son).
 > SK-033 (9/11): ba lựa chọn nay có hình (trước đây chỉ có chữ). Ba hình đều là ảnh chụp; ảnh đất mới dùng lại ô explore_new_rock mà bé đã xem ở phần Học, đúng ý chính ba.
 
 #### option q5_land
@@ -821,10 +825,10 @@ image.alt.vi: Đảo Lý Sơn bên biển xanh
 - **Bộ thẻ `set: earth`:** app đã có khoá `collectible.set.earth` "Earth cards · Thẻ Trái Đất" (ios-dev 9/11). Không cần tạm xoá khối `### ly_son`.
 - **Đề xuất khi app hiện được `order_sequence`** (GĐ 1 S4): câu q3 nên đổi thành câu sắp thứ tự ba thẻ: "Magma pushes up" · "Lava comes out" · "Lava cools into rock". Câu này khớp mục tiêu "kể được núi lửa phun trào ra sao" hơn câu chọn một. Khi đổi thì tăng `version`.
 - **Số từ EN trên một màn** (đếm như bài một: trạng thái nhiều chữ nhất):
-  - Học khoảng ba mươi ba từ: mục tiêu 7, hướng dẫn 3, bốn nhãn 8, câu dài nhất 9 (ô "Ở Việt Nam"), ô Từ mới 6.
+  - Học khoảng ba mươi ba từ: mục tiêu 7, hướng dẫn 3, bốn nhãn 8, câu dài nhất 9 (ô "Núi lửa đã tắt"), ô Từ mới 6.
     - Vượt ba mươi vì có ô thứ tư.
     - Nếu PM muốn đúng ba mươi, cách nhẹ nhất là bỏ `title` của `word_list`.
-    - Cách thứ hai là gộp ô "Ở Việt Nam" vào ô "Đá mới". Cách này yếu hơn cho việc sửa `volcanoes_far_away`.
+    - Cách thứ hai là gộp ô "Núi lửa đã tắt" vào ô "Đá mới". Cách này yếu hơn cho việc sửa `volcanoes_far_away`.
   - Khởi động: mọi màn từ hai mươi đến hai mươi lăm từ.
   - Quiz: mọi màn từ hai mươi bốn đến ba mươi mốt từ. q4 nhiều nhất, khoảng ba mươi mốt từ: câu hỏi 4, hướng dẫn 5, bốn nhãn 13, gợi ý 9.
   - Chơi khoảng năm mươi ba từ: bảy tên 16, bốn chip 8, dòng điều kiện khoảng 10, lời nhắn dài nhất 14 (`start`), lệnh 5. Vượt như màn Chơi của bài một; vẫn chờ PM chốt cách đếm màn Chơi.

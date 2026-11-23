@@ -1,6 +1,7 @@
 import XCTest
 
-/// SK-016: the voice of lesson 1 on the simulator, read through the debug probe (`-SKAudioProbe
+/// SK-016: the voice of the sample lesson on the simulator (SK-062: Discoverer #1 lesson 1, *Đất và
+/// nước trên Trái Đất*; was lesson 1 of Ăn uống lành mạnh), read through the debug probe (`-SKAudioProbe
 /// YES`: an accessibility element `debug.audio` whose value is the voice player's record as JSON).
 /// The simulator plays the clips for real; a UI test cannot hear them, so it checks that each one
 /// started (`sounded`), that none failed (missing, refused by the pack check, not decodable), and
@@ -234,8 +235,9 @@ final class AudioUITests: XCTestCase {
         XCTAssertTrue(final.stats.heard.allSatisfy { $0.hasPrefix("vi:") }, "voice vi plays Vietnamese only: \(final.stats.heard.filter { !$0.hasPrefix("vi:") })")
         let expected = Self.englishListenButtons ?? []
         if expected.isEmpty {
-            // The en walk did not run first: SK-016 counted 33 listen buttons.
-            XCTAssertEqual(Set(listened).count, 33, "as many listen buttons as voice en (SK-016: 33)")
+            // The en walk did not run first (SK-016 counted 33 listen buttons on lesson 1 of Ăn uống
+            // lành mạnh; SK-062: the sample lesson has its own count, printed by the walk).
+            XCTAssertFalse(listened.isEmpty, "listen buttons in voice vi")
         } else {
             XCTAssertEqual(Set(listened), expected, "the same listen buttons as voice en")
         }
@@ -258,9 +260,9 @@ final class AudioUITests: XCTestCase {
         // Khởi động opens and says its question by itself.
         waitProbe(app, "w1 did not play by itself") { $0.stats.autoplayed.contains("question.w1") }
 
-        // Khởi động 1 (fill the blank, a tap answers): wrong → the word, then the feedback and the
-        // hint in one utterance (SK-043/044: `answer.<key>.<try>`), the slip's speaker says them
-        // again (`retry.<key>`); then right → the word and the explanation.
+        // Khởi động 1 (a tap answers): wrong → the word, then the feedback and the hint in one
+        // utterance (SK-043/044: `answer.<key>.<try>`), the slip's speaker says them again
+        // (`retry.<key>`); then right → the word and the explanation.
         let w1 = fixture.warmup[0]
         listenToAll(app)
         answerAndListen(app, w1)
@@ -346,29 +348,31 @@ final class AudioUITests: XCTestCase {
     }
 
     /// SK-025 criterion 4a, as SK-042 changed it (Duy 13/11): voice `both` ("Cả hai") says English
-    /// by itself and on the main listen button ("Pick the missing word", then the sentence), then
-    /// stops; Vietnamese plays only on the small "VI" button next to it. Nothing fails, never two
-    /// voices at once.
+    /// by itself and on the main listen button (every string of the question: one for the sample
+    /// lesson's w1, a single choice; two for a fill-in, "Pick the missing word" then the sentence),
+    /// then stops; Vietnamese plays only on the small "VI" button next to it. Nothing fails, never
+    /// two voices at once.
     func testBothPlaysEnglishThenVietnamesePerString() throws {
         let app = try launch()
         createProfile(app, voice: "both")
         startLesson(app)
         try requirePack(app)
+        let strings = fixture.warmup[0].spokenCount
         func languages(_ probe: Probe) -> [String] { probe.stats.heard.map { String($0.prefix(while: { $0 != ":" })) } }
         let done = waitProbe(app, timeout: 40, "w1 did not finish") { $0.stats.finished.contains("question.w1") }
         XCTAssertTrue(done.stats.failed.isEmpty, "\(done.stats.failed)")
-        XCTAssertEqual(languages(done), ["en", "en"], "\(done.stats.heard)")
+        XCTAssertEqual(languages(done), Array(repeating: "en", count: strings), "\(done.stats.heard)")
         XCTAssertNil(done.speaking, "nothing after the last EN clip")
         XCTAssertEqual(done.stats.maxPlaying, 1)
         print("both w1 by itself: heard \(done.stats.heard), finished \(done.stats.finished), maxPlaying \(done.stats.maxPlaying)")
         listen(app, "question.w1")
         let again = waitProbe(app, timeout: 40, "w1 did not finish again") { $0.stats.finished.filter { $0 == "question.w1" }.count == 2 }
         XCTAssertTrue(again.stats.failed.isEmpty)
-        XCTAssertEqual(languages(again), ["en", "en", "en", "en"], "the listen button plays the same two EN clips: \(again.stats.heard)")
+        XCTAssertEqual(languages(again), Array(repeating: "en", count: 2 * strings), "the listen button plays the same EN clips: \(again.stats.heard)")
         tap(app, "listen.vi.question.w1")
-        let vi = waitProbe(app, timeout: 40, "the VI button did not play") { $0.stats.heard.count >= 6 && $0.speaking == nil }
+        let vi = waitProbe(app, timeout: 40, "the VI button did not play") { $0.stats.heard.count >= 3 * strings && $0.speaking == nil }
         XCTAssertTrue(vi.stats.failed.isEmpty)
-        XCTAssertEqual(Array(languages(vi).suffix(2)), ["vi", "vi"], "the VI button plays the two VI clips: \(vi.stats.heard)")
+        XCTAssertEqual(Array(languages(vi).suffix(strings)), Array(repeating: "vi", count: strings), "the VI button plays the VI clips: \(vi.stats.heard)")
         XCTAssertEqual(vi.stats.maxPlaying, 1)
         print("both w1 VI button: \(vi)")
     }

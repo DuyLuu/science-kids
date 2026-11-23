@@ -103,8 +103,8 @@ public struct Syllabus: Codable, Hashable, Sendable {
         public let topicId: UUID?
         public let lessons: [LessonEntry]
         /// UK school year of the Oak unit (`source.year`); `nil` for a topic of our own (`new-…`).
-        /// SK-034: the journey map groups topics that follow each other with the same year into
-        /// one stage ("Chặng n").
+        /// No longer used to cut the journey map into stages (SK-064: stages of 4–5 topics; from
+        /// SK-034 until then, topics next to each other with the same year made one stage).
         public let oakYear: Int?
 
         public init(

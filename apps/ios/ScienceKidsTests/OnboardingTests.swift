@@ -177,7 +177,7 @@ import UIKit
         #expect(model.library == .empty)
         #expect(model.content.ready == nil)
         await model.loadContent()
-        #expect(model.library.topic(id: BundledContentTests.topicID) != nil)
+        #expect(model.library.topic(id: BundledContentTests.sampleTopicID) != nil)
         #expect((model.speech.loader != nil) == BundledContentTests.hasPack, "clips only with the pack")
         await model.loadContent() // once open, stays open
         #expect(model.content.ready != nil)
@@ -187,11 +187,11 @@ import UIKit
         let model = AppModel(store: nil, library: .empty)
         let topic = UUID()
         let lesson = UUID()
-        model.openTopic("healthy-eating")
+        model.openTopic("rocks-and-soils")
         model.openLesson(topicID: topic, lessonID: lesson)
-        #expect(model.path == [.topic("healthy-eating"), .lesson(topicID: topic, lessonID: lesson)])
+        #expect(model.path == [.topic("rocks-and-soils"), .lesson(topicID: topic, lessonID: lesson)])
         model.goBack()
-        #expect(model.path == [.topic("healthy-eating")])
+        #expect(model.path == [.topic("rocks-and-soils")])
         model.showTab(.words)
         #expect(model.path.isEmpty)
         #expect(model.homeTab == .words)
@@ -202,11 +202,12 @@ import UIKit
     @Test func journeyGroupDefaultsToTheProfile() throws {
         let (store, dir) = Self.tempStore()
         defer { try? FileManager.default.removeItem(at: dir) }
-        let model = AppModel(store: store, library: BundledContent.loadFixtures(), syllabus: BundledContent.bundledSyllabus())
+        let content = BundledContentTests.fixturesOnTheSyllabus()
+        let model = AppModel(store: store, library: content.library, syllabus: content.syllabus)
         let minh = try Self.minh() // Lớp 3: Discoverer
         try model.createProfile(minh)
         #expect(model.shownGroup(for: minh) == .discoverer)
-        #expect(model.journey(for: .discoverer).count == 17)
+        #expect(model.journey(for: .discoverer).count == 14, "SK-062")
         model.journeyGroup = .scientist
         #expect(model.shownGroup(for: minh) == .scientist)
         model.openTopic("new-water-air")
@@ -233,14 +234,62 @@ import UIKit
 }
 
 @Suite struct BundledContentTests {
+    /// The schema fixture (`packages/content-schema/fixtures/valid`): lesson 1 of Ăn uống lành
+    /// mạnh, the app's content when the build has no pack. SK-062: that topic left the syllabus and
+    /// its content is archived (the pack's copy is never shown); the fixture stays a fixture.
     static let topicID = UUID(uuidString: "d3a514ef-02cd-4386-a358-f01e425a10f8")!
     static let lessonOne = UUID(uuidString: "4b11eb40-9a47-4e5e-b4b5-bea60264ded3")!
-    static let mealLesson = UUID(uuidString: "23603940-87a2-435b-bf7d-c6c18f79e349")!
+    /// SK-062: the sample lesson of the pack, Discoverer #1 lesson 1 *Đất và nước trên Trái Đất*
+    /// (`content/discoverer/be-mat-trai-dat/01-dat-va-nuoc-tren-trai-dat.md`), the lesson the UI
+    /// tests play (`LessonFixture`).
+    static let earthTopicID = UUID(uuidString: "505bb78f-0480-4213-9fe2-9d1604859e60")!
+    static let earthLesson = UUID(uuidString: "87429abc-33e3-403c-a228-4d4510da6e53")!
+    /// SK-062: Đá và đất lesson 7, the merged fossil lesson (lesson 8 before the new order).
+    static let fossilLesson = UUID(uuidString: "89838997-a0a7-4e75-a862-a4f2136700df")!
     static let hasPack = Bundle.main.url(forResource: BundledContent.packFolderName, withExtension: nil) != nil
+    /// What the app opens at launch has: the sample lesson with the pack, the fixture without.
+    static var sampleTopicID: UUID { hasPack ? earthTopicID : topicID }
+    static var sampleLesson: UUID { hasPack ? earthLesson : lessonOne }
+
+    /// The topic of the syllabus the fixture is grafted onto (`fixturesOnTheSyllabus`), and the slot
+    /// of its lesson.
+    static let graftKey = "rocks-and-soils"
+    static let graftNumber = 2
 
     /// What the app opens at launch: the pack when the build has one, else the fixtures.
     static func library() async -> ContentLibrary {
         await BundledContent.load().ready?.library ?? .empty
+    }
+
+    /// SK-062: the fixtures on the bundled syllabus, with the fixture grafted on a listed topic so
+    /// that tests have a written topic of the syllabus without the pack: Đá và đất (Discoverer #6)
+    /// takes the fixture's topic id and its lesson 2 the fixture lesson's id; its other lessons keep
+    /// their ids, lessons the fixtures do not have (unwritten). On the journey the content's title,
+    /// strand and level win (`Journey`): #6 reads "Ăn uống lành mạnh", humans_health, level 2.
+    static func fixturesOnTheSyllabus() -> AppContent {
+        let fixtures = BundledContent.fixtures()
+        let syllabus = fixtures.syllabus.map { syllabus in
+            Syllabus(
+                schemaVersion: syllabus.schemaVersion, syllabusVersion: syllabus.syllabusVersion, aiDraft: syllabus.aiDraft,
+                groups: syllabus.groups.map { group in
+                    Syllabus.Group(ageGroup: group.ageGroup, oakYears: group.oakYears, topics: group.topics.map { topic in
+                        guard topic.key == Self.graftKey else { return topic }
+                        return Syllabus.TopicEntry(
+                            key: topic.key, number: topic.number, title: topic.title, strand: topic.strand, level: topic.level,
+                            topicId: Self.topicID,
+                            lessons: topic.lessons.map { lesson in
+                                Syllabus.LessonEntry(
+                                    number: lesson.number, title: lesson.title, statutory: lesson.statutory, sensitive: lesson.sensitive,
+                                    lessonId: lesson.number == Self.graftNumber ? Self.lessonOne : lesson.lessonId
+                                )
+                            },
+                            oakYear: topic.oakYear
+                        )
+                    })
+                }
+            )
+        }
+        return AppContent(library: fixtures.library, source: .fixtures, rulesData: fixtures.rulesData, pack: nil, syllabus: syllabus)
     }
 
     /// The fixtures are in the bundle as a folder reference (`valid/…`), and decode: the app's
@@ -259,7 +308,8 @@ import UIKit
 
     /// SK-016: with `content/.build/pack` built, the build embeds it as `pack/`; the app opens it
     /// (checksums pass), has the voice clips, reads the rules from the manifest, and gives the
-    /// topic pack's version for `content_version`. Skipped when the build has no pack.
+    /// topic pack's version for `content_version`. Skipped when the build has no pack. SK-062:
+    /// checked on the sample lesson (Discoverer #1 lesson 1).
     @Test(.enabled(if: hasPack)) func packIsBundledAndOpens() async throws {
         let state = await BundledContent.load()
         let content = try #require(state.ready, "the bundled pack did not open")
@@ -268,44 +318,54 @@ import UIKit
             return
         }
         #expect(!version.isEmpty)
-        let topic = try #require(content.library.topic(id: Self.topicID))
-        #expect(topic.lessons.map(\.id).contains(Self.lessonOne))
+        let topic = try #require(content.library.topic(id: Self.earthTopicID))
+        #expect(topic.lessons.map(\.id).contains(Self.earthLesson))
         #expect(topic.topic.title.audio?.en != nil, "the pack's strings have audio")
         #expect(content.clips != nil)
         #expect(content.rules(for: .discoverer) != nil, "manifest rules")
         let pack = try #require(content.pack)
-        #expect(content.contentVersion(of: Self.topicID) == pack.manifest.topics.first { $0.id == Self.topicID }?.version)
-        let hash = try #require(topic.lessons.first { $0.id == Self.lessonOne }?.title.audio?.en)
+        #expect(content.contentVersion(of: Self.earthTopicID) == pack.manifest.topics.first { $0.id == Self.earthTopicID }?.version)
+        let hash = try #require(topic.lessons.first { $0.id == Self.earthLesson }?.title.audio?.en)
         let clip = try await pack.assetData(for: hash)
         #expect(ContentPack.sha256Hex(clip) == hash)
+        // SK-062: Ăn uống lành mạnh is archived; a pack that still carries it never shows it.
+        #expect(content.library.topic(id: Self.topicID) == nil, "rebuild the pack: Ăn uống lành mạnh is archived (SK-062)")
     }
 
-    /// Pack and fixtures carry the same lesson: what the UI tests read from the fixture
-    /// (`LessonFixture`) is what the app shows.
-    @Test(.enabled(if: hasPack)) func packMatchesTheFixtures() async throws {
-        let packLesson = try #require(await Self.library().lesson(id: Self.lessonOne)?.lesson)
-        let fixtureLesson = try #require(BundledContent.loadFixtures().topic(id: Self.topicID)?.lessons.first)
-        #expect(packLesson.id == fixtureLesson.id)
-        #expect(packLesson.title.en == fixtureLesson.title.en)
-        #expect(packLesson.quiz.map(\.key) == fixtureLesson.quiz.map(\.key))
-        #expect(packLesson.quiz.map(\.prompt.en) == fixtureLesson.quiz.map(\.prompt.en))
+    /// The UI tests read the sample lesson from `content/.build/pack` through `#filePath`
+    /// (`LessonFixture`): the pack the app embeds must be that one, built before the app (SK-062:
+    /// was "pack and fixtures carry the same lesson", when the UI tests read the fixture).
+    @Test(.enabled(if: hasPack)) func packIsWhatTheUITestsRead() async throws {
+        let packLesson = try #require(await Self.library().lesson(id: Self.earthLesson)?.lesson)
+        var dir = URL(fileURLWithPath: #filePath).deletingLastPathComponent()
+        while dir.path != "/", !FileManager.default.fileExists(atPath: dir.appendingPathComponent("content/.build/pack/catalog/v1/manifest.json").path) {
+            dir.deleteLastPathComponent()
+        }
+        let repoPack = dir.appendingPathComponent("content/.build/pack")
+        let built = try await ContentPack.load(from: DirectoryPackSource(root: repoPack), appVersion: nil)
+        let builtLesson = try #require(built.library.lesson(id: Self.earthLesson)?.lesson, "no sample lesson in \(repoPack.path)")
+        let embedded = try #require(await BundledContent.load().ready?.pack)
+        #expect(embedded.manifest.contentVersion == built.manifest.contentVersion, "the app embeds an older pack: build the app again")
+        #expect(packLesson.title.en == builtLesson.title.en)
+        #expect(packLesson.quiz.map(\.key) == builtLesson.quiz.map(\.key))
+        #expect(packLesson.quiz.map(\.prompt.en) == builtLesson.quiz.map(\.prompt.en))
     }
 
     /// SK-030: `content/syllabus.json` is in the bundle and decodes.
     @Test func syllabusIsBundled() throws {
         #expect(Bundle.main.url(forResource: BundledContent.syllabusName, withExtension: "json") != nil)
         let syllabus = try #require(BundledContent.bundledSyllabus())
-        #expect(syllabus.groups.map(\.topics.count) == [10, 17, 16], "SK-061")
+        #expect(syllabus.groups.map(\.topics.count) == [10, 14, 16], "SK-062")
         #expect(BundledContent.fixtures().syllabus == syllabus, "the fixtures get it too")
     }
 
     /// What the app opens at launch, laid over the syllabus: every topic of each group, none
-    /// locked, numbered on in order. Topics get written over time (SK-031 Bề mặt Trái Đất is
-    /// Discoverer #1, SK-032 Khủng long #2 next), so nothing here counts the written ones: every
-    /// written topic of a group is on its journey with its content, a topic plays when it has a
-    /// written lesson (an unwritten topic opens with nothing to play), and each written lesson
-    /// sits in the topic that has it. Ăn uống lành mạnh (Discoverer #9, 10 lessons) keeps lesson 1
-    /// in slot 2 (pack and fixtures) and, with the pack, "Mâm cơm cân bằng" in slot 6.
+    /// locked, numbered on in order. Topics get written over time, so nothing here counts the
+    /// written ones: every written topic of a group is on its journey with its content, a topic
+    /// plays when it has a written lesson (an unwritten topic opens with nothing to play), and each
+    /// written lesson sits in the topic that has it. SK-062: with the pack, Discoverer #1 lesson 1 is
+    /// the sample lesson and nothing is appended; without it, the fixture (no longer listed) comes
+    /// after the 14 topics.
     @Test func journeyOfTheBundle() async throws {
         let content = try #require(await BundledContent.load().ready)
         let syllabus = try #require(content.syllabus)
@@ -316,6 +376,7 @@ import UIKit
             #expect(topics.map(\.number) == Array(1..<topics.count + 1), "\(group)")
             let written = Set(content.library.topics(for: group).map(\.id))
             #expect(Set(topics.compactMap { $0.content?.id }) == written, "\(group): every written topic is on the journey")
+            #expect(!topics.contains { $0.key == "healthy-eating" }, "\(group): SK-062, Ăn uống lành mạnh left the syllabus")
             for topic in topics {
                 let playable = topic.lessons.contains { $0.lesson != nil }
                 #expect((topic.firstPlayable != nil) == playable, "\(topic.key)")
@@ -327,46 +388,77 @@ import UIKit
                 }
             }
         }
-        let healthy = try #require(content.journey(for: .discoverer).first { $0.key == "healthy-eating" })
-        #expect(healthy.number == 9)
-        try #require(healthy.lessons.count == 10)
-        #expect(healthy.lessons[1].lesson?.id == Self.lessonOne)
-        #expect(healthy.lessons[1].title.vi == "Thức ăn cho ta những gì?")
-        #expect(healthy.lessons[5].lesson?.id == (Self.hasPack ? Self.mealLesson : nil))
+        let discoverer = content.journey(for: .discoverer)
+        if Self.hasPack {
+            #expect(discoverer.count == syllabus.topics(for: .discoverer).count, "the pack has no Discoverer topic the syllabus does not list")
+            let earth = try #require(discoverer.first)
+            #expect(earth.key == "new-earth-surface")
+            try #require(earth.lessons.count == 5)
+            #expect(earth.lessons[0].lesson?.id == Self.earthLesson)
+            #expect(earth.lessons[0].title.vi == "Đất và nước trên Trái Đất")
+        } else {
+            let last = try #require(discoverer.last)
+            #expect(last.content?.id == Self.topicID)
+            #expect(last.key == "an-uong-lanh-manh")
+            #expect(last.number == syllabus.topics(for: .discoverer).count + 1)
+            #expect(last.lessons.first?.lesson?.id == Self.lessonOne)
+        }
     }
 
-    /// Both written lessons of the pack are in their slots with their Vietnamese titles and voice
-    /// (SK-030 criterion: lesson 2 and lesson 6 play through with sound).
+    /// Every lesson id of the syllabus that the pack has sits in its slot (SK-062: Đá và đất in its
+    /// new order, the merged fossil lesson at 7 of 14), and the sample lesson has its Vietnamese voice.
+    /// SK-063 (pack of 22/11): every lesson of Discoverer #1–#6 is in the pack, 37 to play, no
+    /// "Chưa có nội dung" row there; a lesson `build` left out shows up here first.
     @Test(.enabled(if: hasPack)) func packLessonsTakeTheirSlots() async throws {
         let content = try #require(await BundledContent.load().ready)
-        let healthy = try #require(content.journeyTopic(key: "healthy-eating"))
-        let two = try #require(healthy.lessons[1].lesson)
-        let six = try #require(healthy.lessons[5].lesson)
-        #expect(two.id == Self.lessonOne)
-        #expect(six.id == Self.mealLesson)
-        #expect(healthy.lessons[5].title.vi == "Mâm cơm cân bằng")
-        #expect(two.title.audio?.vi != nil && six.title.audio?.vi != nil, "VI voice in the pack")
+        let syllabus = try #require(content.syllabus)
+        for group in Topic.AgeGroup.known {
+            for entry in syllabus.topics(for: group) {
+                let topic = try #require(content.journeyTopic(key: entry.key), "\(entry.key)")
+                for slot in entry.lessons {
+                    guard let id = slot.lessonId, content.library.lesson(id: id) != nil else { continue }
+                    #expect(topic.lessons.first { $0.number == slot.number }?.lesson?.id == id, "\(entry.key) lesson \(slot.number)")
+                }
+            }
+        }
+        let firstSix = content.journey(for: .discoverer).prefix(6)
+        #expect(firstSix.map(\.lessons.count) == [5, 5, 4, 4, 5, 14])
+        for topic in firstSix {
+            let missing = topic.lessons.filter { $0.lesson == nil }.map(\.number)
+            #expect(missing.isEmpty, "\(topic.key): lessons \(missing) not in the pack")
+        }
+        #expect(firstSix.flatMap(\.lessons).compactMap(\.lesson).count == 37)
+        let rocks = try #require(content.journeyTopic(key: "rocks-and-soils"))
+        #expect(rocks.lessons.count == 14)
+        #expect(rocks.lessons[6].lesson?.id == Self.fossilLesson, "SK-062: the merged fossil lesson is 7")
+        let earth = try #require(content.journeyTopic(key: "new-earth-surface"))
+        let one = try #require(earth.lessons.first?.lesson)
+        #expect(one.id == Self.earthLesson)
+        #expect(one.title.audio?.vi != nil, "VI voice in the pack")
         #expect(content.rules(for: .discoverer) != nil)
     }
 
-    /// The lesson header says "Bài 2/10" and "Bài 6/10": the journey's numbers, not the pack's order.
+    /// The lesson header says "Bài 1/5" for the sample lesson and "Bài 7/14" for the fossil lesson:
+    /// the journey's numbers, not the pack's order. Without the pack the fixture is the only lesson
+    /// of its (unlisted) topic: "Bài 1/1".
     @Test func lessonPlaceOnTheJourney() async throws {
         let content = try #require(await BundledContent.load().ready)
-        let two = content.journeyPlace(topicID: Self.topicID, lessonID: Self.lessonOne)
-        #expect(two?.number == 2)
-        #expect(two?.count == 10)
+        let sample = content.journeyPlace(topicID: Self.sampleTopicID, lessonID: Self.sampleLesson)
+        #expect(sample?.number == 1)
+        #expect(sample?.count == (Self.hasPack ? 5 : 1))
         if Self.hasPack {
-            let six = content.journeyPlace(topicID: Self.topicID, lessonID: Self.mealLesson)
-            #expect(six?.number == 6)
-            #expect(six?.count == 10)
+            let rocks = try #require(content.journeyTopic(key: "rocks-and-soils")?.content?.id)
+            let fossil = content.journeyPlace(topicID: rocks, lessonID: Self.fossilLesson)
+            #expect(fossil?.number == 7)
+            #expect(fossil?.count == 14)
         }
-        #expect(content.journeyPlace(topicID: Self.topicID, lessonID: UUID()) == nil)
+        #expect(content.journeyPlace(topicID: Self.sampleTopicID, lessonID: UUID()) == nil)
     }
 
     /// "Học tiếp" points at the first written lesson in journey order, whatever is written: no
     /// topic before its topic has a lesson to play, nor any lesson before it in its topic. A
-    /// group with nothing written has no card. Discoverer always has one (Ăn uống lành mạnh
-    /// lesson 2 is in the pack and the fixtures), at or before that topic.
+    /// group with nothing written has no card. Discoverer always has one: the sample lesson
+    /// (Discoverer #1 lesson 1 in the pack; the fixture without it).
     @Test func continueCardPointsAtTheFirstWrittenLesson() async throws {
         let content = try #require(await BundledContent.load().ready)
         for group in Topic.AgeGroup.known {
@@ -385,8 +477,7 @@ import UIKit
             )
         }
         let discoverer = try #require(Journey.continueTarget(in: content.journey(for: .discoverer)))
-        let healthy = try #require(content.journeyTopic(key: "healthy-eating"))
-        #expect(discoverer.topic.number <= healthy.number)
+        #expect(discoverer.lesson.lesson?.id == Self.sampleLesson)
     }
 
     /// "Từ vựng chủ đề · n từ": the distinct vocabulary terms of a topic's written lessons; a
@@ -400,8 +491,8 @@ import UIKit
                 #expect((topic.wordCount > 0) == !written.isEmpty, "\(topic.key): \(topic.wordCount) words, \(written.count) lessons")
             }
         }
-        let words = try #require(content.journeyTopic(key: "healthy-eating")).wordCount
-        #expect(Self.hasPack ? words >= 8 : words == 8, "\(words)")
+        let sample = try #require(content.journey(for: .discoverer).first { $0.content?.id == Self.sampleTopicID })
+        #expect(Self.hasPack ? sample.wordCount > 0 : sample.wordCount == 8, "\(sample.wordCount)")
     }
 
     /// SK-030: the paid plan is off in the trial: no "Miễn phí" tag, every lesson open.

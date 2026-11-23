@@ -1,6 +1,6 @@
 # Rà syllabus 18/11/2026: tập trung vào tự nhiên, gộp chủ đề trùng
 
-Trạng thái: **bản 2. Explorer (mục 4.1) Duy chốt 19/11 theo cách (a), bỏ *Nước quanh em* 19/11 lượt 2 (SK-061); B1 Duy chốt 18/11. Discoverer, Scientist (mục 4.2–4.3), nguyên tắc N, B2 vẫn chờ Duy chốt.** Lộ trình ở [syllabus.md](../syllabus.md) mục 3–5 đã sửa theo bản này. Danh mục Explorer đổi ở [SK-057](backlog/SK-057-explorer-catalog-earth-sky.md); `syllabus-lessons.md` chưa viết lại.
+Trạng thái: **bản 2. Explorer (mục 4.1) Duy chốt 19/11 theo cách (a), bỏ *Nước quanh em* 19/11 lượt 2 (SK-061); B1 Duy chốt 18/11. Discoverer (mục 4.2) Duy chốt 20/11, sửa theo [bản rà 20/11](discoverer-review-2026-11-20.md) (danh sách bài chốt ở bản đó mục 7; SK-062, SK-063); 22/11 chốt thêm mục 8 của bản đó (#9 và #10 đổi chỗ, năm bài đổi góc, G5). Scientist (mục 4.3), nguyên tắc N vẫn chờ Duy chốt.** Lộ trình ở [syllabus.md](../syllabus.md) mục 3–5 đã sửa theo bản này. Danh mục Explorer đổi ở [SK-057](backlog/SK-057-explorer-catalog-earth-sky.md); `syllabus-lessons.md` chưa viết lại.
 
 *19/11, Duy chốt cách (a) cho Explorer* (câu hỏi phạm vi PM nêu khi khép [SK-053](backlog/SK-053-explorer-8-life-cycles.md)):
 - bỏ `everyday-materials`, `uses-of-everyday-materials`, `healthy-me` (20 bài, chưa soạn);
@@ -10,7 +10,7 @@ Trạng thái: **bản 2. Explorer (mục 4.1) Duy chốt 19/11 theo cách (a), 
 Kết quả: Explorer 11 chủ đề / 70 bài; cả app (Discoverer, Scientist chưa đổi) 44 / 381. Tên bài #9–#11 ở mục 4.1 là dự kiến, Duy chốt khi soạn; #9 ở [SK-058](backlog/SK-058-explorer-9-mountains-rivers-seas.md).
 
 *19/11 (lượt 2), Duy:* "bỏ qua chủ đề nước cho nhóm Explorer đi, phần này sẽ được đào sâu ở Discover. giờ làm chủ đề Bầu trời ngày và đêm". Kết quả ([SK-061](backlog/SK-061-explorer-10-sky-day-and-night.md)):
-- bỏ #10 *Nước quanh em*, chưa soạn bài nào; ý nước để Discoverer #9 (ghi chú ở mục 4.2);
+- bỏ #10 *Nước quanh em*, chưa soạn bài nào; ý nước để Discoverer #9 *Sông, hồ* (ghi chú ở mục 4.2; từ 22/11 chủ đề này là #10);
 - *Bầu trời ngày và đêm* thành #10, `level: 1`; PM chốt 6 bài (chế độ auto) và đổi bài 3, bài 6 so với bản này;
 - Explorer **10 chủ đề / 64 bài**; cả app **43 / 375**; bản đồ Explorer vẫn 6 chặng.
 
@@ -93,7 +93,7 @@ Ký hiệu nguồn trong mục 4: E/D/S + số chủ đề ở bản 17/11, L + 
 
 | Nhóm | Đã soạn | Đề xuất thêm |
 | --- | --- | --- |
-| Explorer (**thấy**) | Những nơi sống trên Trái Đất; Thời tiết và các mùa | **Núi, sông và biển**; ~~**Nước quanh em**~~ (Duy bỏ 19/11, SK-061; ý nước để Discoverer #9) |
+| Explorer (**thấy**) | Những nơi sống trên Trái Đất; Thời tiết và các mùa | **Núi, sông và biển**; ~~**Nước quanh em**~~ (Duy bỏ 19/11, SK-061; ý nước để Discoverer *Sông, hồ*, #10 từ 22/11) |
 | Discoverer (**biết**) | Bề mặt Trái Đất; Thời tiết và thiên tai; Đá và đất | **Đại dương**; **Sông, hồ và vòng tuần hoàn nước**; **Nước đổi dạng** |
 | Scientist (**hiểu**) | — | **Trái Đất chuyển động** (mảng, núi, vành đai lửa, chu trình đá); **Khí hậu trên Trái Đất**; **Lịch sử Trái Đất và sự sống**; **Trái Đất đang nóng lên** |
 
@@ -202,12 +202,13 @@ Bỏ:
 6. Hang động: Phong Nha, Sơn Đoòng
 
 ~~**#10 Nước quanh em**~~ (6, **Mới**). **Duy bỏ 19/11 ([SK-061](backlog/SK-061-explorer-10-sky-day-and-night.md)), chưa soạn bài nào.** Ý từng bài chuyển sang Discoverer (mục 4.2, ghi chú dưới bảng):
-1. Nước ở đâu quanh em? → D#9 bài 1, 4, 5
-2. Mưa từ đâu ra? → D#9 bài 6; D#10 bài 6
-3. Nước chảy từ suối ra sông, ra biển → D#9 bài 1
-4. Nổi hay chìm? → chưa có chỗ, chờ Duy
-5. Nước đá tan, nước sôi bốc hơi → D#10 bài 3, 5
-6. Nước quý: giữ nước sạch, an toàn khi ở gần nước → D#9 bài 7; an toàn gần nước đề xuất thêm vào D#9
+*(22/11: số chủ đề theo lộ trình Discoverer chốt 20/11, sửa 22/11. #9 và #10 đổi chỗ: D#9 *Nước đổi dạng*, D#10 *Sông, hồ và vòng tuần hoàn nước*.)*
+1. Nước ở đâu quanh em? → D#10 bài 1, 4, 5
+2. Mưa từ đâu ra? → D#10 bài 6; D#9 bài 6
+3. Nước chảy từ suối ra sông, ra biển → D#10 bài 1
+4. Nổi hay chìm? → ~~chưa có chỗ, chờ Duy~~ Duy chốt 22/11: không thành bài; chỉ còn ý "băng nổi trên nước" ở D#9 bài 7
+5. Nước đá tan, nước sôi bốc hơi → D#9 bài 3, 5
+6. Nước quý: giữ nước sạch, an toàn khi ở gần nước → ô nhiễm gộp về D#14 bài 4; an toàn gần nước là ô Cùng người lớn ở D#10 bài 2, 4 (Duy chốt 20/11)
 
 **#10 Bầu trời ngày và đêm** (#11 cũ; 6, **Mới**; vũ trụ mức **thấy**; PM chốt 19/11 theo chế độ auto, [SK-061](backlog/SK-061-explorer-10-sky-day-and-night.md))
 1. Mặt Trời cho ánh sáng và hơi ấm (kèm: không nhìn thẳng Mặt Trời) · The Sun gives light and warmth
@@ -218,6 +219,10 @@ Bỏ:
 6. ~~Trái Đất là một quả cầu lớn~~ → **Trên bầu trời có gì?** · What is in the sky? (bài ôn). Trái Đất tròn là điều bé không thấy được, và cần ảnh từ vũ trụ hay quả địa cầu. Ý này chuyển lên Discoverer #7 bài 1.
 
 ### 4.2 Discoverer (7–9 tuổi): 14 chủ đề, 101 bài
+
+> **20/11: Duy chốt lộ trình này, sửa theo [bản rà "generic về tự nhiên"](discoverer-review-2026-11-20.md).** Danh sách bài chốt (14 chủ đề, **97 bài**) ở bản đó mục 7; danh sách dưới đây giữ làm lịch sử và làm nguồn ký hiệu lesson Oak (D·L, S·L) cho [SK-062](backlog/SK-062-discoverer-catalog-2026-11-20.md). Chỗ đổi chính: #6 14 bài (ba bài cấu tạo Trái Đất); #8 bài 1, 7, 8 thay; #9 bài 7 thay, an toàn gần nước là ô Cùng người lớn ở bài 2, 4; #10 bài 4, 5, 7 đổi tên; #11 bài 9 đổi; #12 bài 6 đổi tên; #14 9 → 6 bài.
+>
+> **22/11: Duy chốt lượt 3 (bản rà 20/11 mục 8).** #9 và #10 đổi chỗ: **#9 *Nước đổi dạng*, #10 *Sông, hồ và vòng tuần hoàn nước*** (an toàn gần nước đi theo sang #10 bài 2, 4). #11 bài 4, 7, 9 và #14 bài 1, 2 đổi góc, đổi tên. "Nổi hay chìm" không thành bài. Bảng và danh sách dưới đây vẫn dùng số cũ (#9 *Sông, hồ*, #10 *Nước đổi dạng*), vì là nguồn ký hiệu cho SK-062.
 
 #1–#6 (pilot) đã soạn (38 bài). Thứ tự phần còn lại: vũ trụ, nước trên Trái Đất (đại dương, sông, nước đổi dạng), cây, ánh sáng, âm thanh, và kết bằng bảo vệ thiên nhiên.
 
@@ -235,7 +240,8 @@ Bỏ:
 *Ghi chú 19/11 (SK-061; Duy bỏ *Nước quanh em* khỏi Explorer, "phần này sẽ được đào sâu ở Discover"). Đây là đề xuất PM, chốt cùng lộ trình Discoverer:*
 - #9 nhận ý nước của Explorer #10 cũ: nước ở đâu (bài 1, 4, 5), mưa (bài 6), suối ra sông, ra biển (bài 1), giữ nước sạch (bài 7). Đề xuất thêm ý **an toàn gần nước**, vì Explorer không còn bài riêng.
 - #10 nhận ý nước đá tan, nước sôi (bài 3, 5).
-- "Nổi hay chìm" chưa có chỗ.
+- "Nổi hay chìm" chưa có chỗ. *(22/11, Duy chốt: không thành bài; chỉ còn ý băng nổi ở bài *Băng ở hai cực và trên núi cao*, nay là #9 bài 7.)*
+- *(22/11)* Hai chủ đề trên đổi chỗ: *Sông, hồ* thành #10, *Nước đổi dạng* thành #9. Ghi chú này giữ số cũ.
 - #7 bài 1 phải giới thiệu "Trái Đất là một quả cầu" (Explorer không dạy nữa) trước khi nói Trái Đất tự quay.
 
 **#7 Hệ Mặt Trời** (8; vũ trụ mức **biết**)
@@ -429,7 +435,7 @@ Bỏ: S16 L5 *Carbon capture*.
 | Nhóm | Bản 17/11 (chủ đề / bài) | Bản 2 (chủ đề / bài) | Đã soạn | Còn soạn | Hết nhóm (3 bài/tuần + tuần ôn) |
 | --- | --- | --- | --- | --- | --- |
 | Explorer | 12 / 79 | **10 / 64** *(19/11 SK-061; trước đó 11 / 70)* | 39 | 25 | ~27 tuần |
-| Discoverer | 17 / 155 | **14 / 101** | 38 | 63 | ~42 tuần |
+| Discoverer | 17 / 155 | **14 / 101** *(20/11, Duy chốt: 14 / 97; 37 đã soạn sau đợt sửa, 60 còn soạn, ~40 tuần)* | 38 | 63 | ~42 tuần |
 | Scientist | 16 / 156 | **9 / 65** | 0 | 65 | ~27 tuần |
 | **Tổng** | **45 / 390** | **33 / 230** *(trước đó 34 / 236)* | 77 | **153** | |
 
@@ -450,7 +456,7 @@ Bản 1 (37 chủ đề / 264 bài) hết hiệu lực.
 | N | Nguyên tắc ở mục 2: tự nhiên là chính, Oak là kho tham khảo | Đồng ý |
 | B1 | Bỏ thêm các chủ đề Duy chưa nêu tên nhưng cùng loại: sức khoẻ, cơ thể (Bộ xương, Hệ tuần hoàn, Sự phát triển), vật liệu, lực và máy (mục 3.1) | **Duy chốt 18/11: bỏ hết**, kể cả *Bộ xương và cơ bắp* (xác nhận lại 19/11) |
 | B2 | Giữ *Ánh sáng, bóng và cầu vồng* và *Âm thanh quanh ta*, viết theo hướng hiện tượng tự nhiên | Giữ |
-| B3 | Ba lộ trình ở mục 4 | Đồng ý. **Explorer (4.1): Duy chốt 19/11, cách (a)** ([SK-057](backlog/SK-057-explorer-catalog-earth-sky.md)); 19/11 lượt 2 bỏ *Nước quanh em* ([SK-061](backlog/SK-061-explorer-10-sky-day-and-night.md)). Discoverer, Scientist (4.2–4.3) còn chờ |
+| B3 | Ba lộ trình ở mục 4 | Đồng ý. **Explorer (4.1): Duy chốt 19/11, cách (a)** ([SK-057](backlog/SK-057-explorer-catalog-earth-sky.md)); 19/11 lượt 2 bỏ *Nước quanh em* ([SK-061](backlog/SK-061-explorer-10-sky-day-and-night.md)). **Discoverer (4.2): Duy chốt 20/11**, sửa theo [bản rà 20/11](discoverer-review-2026-11-20.md) ([SK-062](backlog/SK-062-discoverer-catalog-2026-11-20.md)); B2 coi như đã trả lời (*Ánh sáng*, *Âm thanh* có trong lộ trình chốt). Scientist (4.3) còn chờ |
 
 Các câu D1–D6 của bản rà 13/11 hết hiệu lực vì bản này đã bao gồm.
 

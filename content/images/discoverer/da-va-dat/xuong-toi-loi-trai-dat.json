@@ -1,0 +1,462 @@
+{
+  "note": "SK-063 (designer, agent) 22/11: bài 14 mới. Chín hình giấy cắt style E theo brief (bốn ô Học, q1_mantle, ba lựa chọn q4, thẻ inner_core_card), thêm hai bản 5:2 của explore_outer, explore_inner cho thẻ lựa chọn q1 (cùng bản vẽ); ảnh chụp cho kệ Chơi, q2, q3, q5, q6. Mỗi câu một kiểu hình.",
+  "images": {
+    "w1": {
+      "same_as": "q1.q1_mantle",
+      "lesson": "be-mat-trai-dat/ben-trong-trai-dat"
+    },
+    "w2": {
+      "same_as": "reward.deep_hole",
+      "lesson": "be-mat-trai-dat/ben-trong-trai-dat"
+    },
+    "w2.w2_ocean": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Pacific_Ocean_-_panoramio_-_---%3DXEON%3D---_(1).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/86/Pacific_Ocean_-_panoramio_-_---%3DXEON%3D---_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Pacific Ocean - panoramio - ---=XEON=--- (1)",
+      "author": "---=XEON=---",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "crop": {
+        "left": 0.0,
+        "top": 0.233,
+        "width": 1.0,
+        "height": 0.533
+      },
+      "note": "Cùng ảnh tray_deep_ocean của bài vo-trai-dat, cắt 5:2 cho thẻ ba lựa chọn (ảnh vuông của kệ lệch khung 5:2 quá ×2,2)."
+    },
+    "w2.w2_mountains": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Himalayas,_Cholatse,_Nepal.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/68/Himalayas%2C_Cholatse%2C_Nepal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Himalayas, Cholatse, Nepal",
+      "author": "Vyacheslav Argenberg",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "crop": {
+        "left": 0.0,
+        "top": 0.05,
+        "width": 1.0,
+        "height": 0.599
+      },
+      "note": "Cùng ảnh tray_himalaya của bài vo-trai-dat, cắt 5:2 cho thẻ ba lựa chọn."
+    },
+    "w2.w2_grassland": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ruts_and_swales_with_curved_prairie_horizon_on_private_land_near_the_Cimarron_National_Grassland_(f640b4aeb8354a1a9561ce0e74d4d4a8).JPG",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Ruts_and_swales_with_curved_prairie_horizon_on_private_land_near_the_Cimarron_National_Grassland_%28f640b4aeb8354a1a9561ce0e74d4d4a8%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Ruts and swales with curved prairie horizon on private land near the Cimarron National Grassland",
+      "author": "National Trails Office ( US National Park Service )",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Ruts_and_swales_with_curved_prairie_horizon_on_private_land_near_the_Cimarron_National_Grassland_(f640b4aeb8354a1a9561ce0e74d4d4a8).JPG",
+      "crop": {
+        "left": 0.0,
+        "top": 0.094,
+        "width": 1.0,
+        "height": 0.711
+      },
+      "note": "Cùng ảnh tray_plain của bài vo-trai-dat, cắt 5:2 cho thẻ ba lựa chọn."
+    },
+    "w3": {
+      "same_as": "tray.tray_soil_pit",
+      "lesson": "da-va-dat/duoi-lop-dat-la-gi"
+    },
+    "w3.w3_bedrock": {
+      "same_as": "q1.q1_bedrock",
+      "lesson": "da-va-dat/duoi-lop-dat-la-gi"
+    },
+    "w3.w3_topsoil": {
+      "same_as": "q1.q1_topsoil",
+      "lesson": "da-va-dat/duoi-lop-dat-la-gi"
+    },
+    "w3.w3_broken": {
+      "same_as": "q1.q1_broken",
+      "lesson": "da-va-dat/duoi-lop-dat-la-gi"
+    },
+    "learn.explore.explore_two_parts": {
+      "own": {
+        "file": "content/images/own/da-va-dat/xuong-toi-loi-trai-dat.learn.explore.explore_two_parts.jpg",
+        "method": "drawn"
+      },
+      "title": "Earth cut open, with a two-part core",
+      "note": "Designer (agent) 22/11 vẽ giấy cắt style E bằng SVG (Duy cho phép 20/11, bản rà 20/11 mục 6 câu 3c; SK-063 mục E): mảng giấy chồng lớp, bóng paperE nướng sẵn, không nét viền, không gradient, không chữ, không số, không mũi tên, không châu lục, bản đồ, bờ biển. Nguồn SVG: design/illustrations/da-va-dat/xuong-toi-loi-trai-dat.learn.explore.*.svg. Hình gốc: Trái Đất tròn bị cắt bỏ một phần tư (góc trên phải) như cắt múi bưởi; trong phần cắt: vỏ nâu viền mỏng, manti đỏ son dày, nhân ngoài vàng hoè, nhân trong vàng nhạt ở chính giữa; mặt ngoài một màu chàm trơn (brief ghi xanh lục; designer giữ chàm như mặt ngoài quả cầu của Bên trong Trái Đất để bé thấy là cùng một Trái Đất). Không lửa. Màu các lớp giống hình Trái Đất của Bên trong Trái Đất (#1 bài 3): vỏ/đá gốc nâu #6F4C2C, manti đỏ son #A93A27, nhân vàng hoè #E2A52A (nhân ngoài), nhân trong vàng nhạt #F7D978, mặt ngoài chàm #2C4C72/#46698F. Tỉ lệ: nhân ngoài 0,55, nhân trong 0,22 bán kính; vỏ phóng dày cho thấy được. 1024×1024. Bản đủ màu."
+    },
+    "learn.explore.explore_outer": {
+      "own": {
+        "file": "content/images/own/da-va-dat/xuong-toi-loi-trai-dat.learn.explore.explore_outer.jpg",
+        "method": "drawn"
+      },
+      "title": "Earth cut open, the outer core shown",
+      "note": "Designer (agent) 22/11 vẽ giấy cắt style E bằng SVG (Duy cho phép 20/11, bản rà 20/11 mục 6 câu 3c; SK-063 mục E): mảng giấy chồng lớp, bóng paperE nướng sẵn, không nét viền, không gradient, không chữ, không số, không mũi tên, không châu lục, bản đồ, bờ biển. Nguồn SVG: design/illustrations/da-va-dat/xuong-toi-loi-trai-dat.learn.explore.*.svg. Cùng hình gốc explore_two_parts; giữ rõ nhân ngoài (thêm vài dải cong sáng như dòng chảy chậm, không phải lửa), các lớp khác nhạt đi (pha 64 % màu giấy). 1024×1024."
+    },
+    "learn.explore.explore_inner": {
+      "own": {
+        "file": "content/images/own/da-va-dat/xuong-toi-loi-trai-dat.learn.explore.explore_inner.jpg",
+        "method": "drawn"
+      },
+      "title": "Earth cut open, the inner core shown",
+      "note": "Designer (agent) 22/11 vẽ giấy cắt style E bằng SVG (Duy cho phép 20/11, bản rà 20/11 mục 6 câu 3c; SK-063 mục E): mảng giấy chồng lớp, bóng paperE nướng sẵn, không nét viền, không gradient, không chữ, không số, không mũi tên, không châu lục, bản đồ, bờ biển. Nguồn SVG: design/illustrations/da-va-dat/xuong-toi-loi-trai-dat.learn.explore.*.svg. Cùng hình gốc; giữ rõ nhân trong, các lớp khác nhạt đi; không lửa, không tia sáng. 1024×1024."
+    },
+    "learn.explore.explore_quake_waves": {
+      "own": {
+        "file": "content/images/own/da-va-dat/xuong-toi-loi-trai-dat.learn.explore.explore_quake_waves.jpg",
+        "method": "drawn"
+      },
+      "title": "Quake waves travelling through Earth",
+      "note": "Designer (agent) 22/11 vẽ giấy cắt style E bằng SVG (Duy cho phép 20/11, bản rà 20/11 mục 6 câu 3c; SK-063 mục E): mảng giấy chồng lớp, bóng paperE nướng sẵn, không nét viền, không gradient, không chữ, không số, không mũi tên, không châu lục, bản đồ, bờ biển. Nguồn SVG: design/illustrations/da-va-dat/xuong-toi-loi-trai-dat.learn.explore.*.svg. Cùng hình gốc, các lớp nhạt đều (pha 50 %); một ngôi sao nhỏ vàng hoè tâm đỏ son ở mặt ngoài (chỗ động đất), sáu dải giấy cong màu giấy sáng toả ra: hai dải qua manti rồi lên lại mặt đất, hai dải dừng ở mép nhân ngoài, hai dải đi tiếp qua nhân. 1024×1024."
+    },
+    "tray.tray_molten_iron": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Molten_Metal_Pouring_from_a_Ladle.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/01/Molten_Metal_Pouring_from_a_Ladle.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Molten Metal Pouring from a Ladle",
+      "author": "Mnooralam11",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "crop": {
+        "left": 0,
+        "top": 0.22,
+        "width": 1,
+        "height": 0.46
+      },
+      "note": "Designer (agent) 22/11: dòng kim loại nóng chảy cam vàng rực đang rót từ gầu trong xưởng đúc, nền tối (Mnooralam11, CC BY 4.0; trang Commons ghi CC BY 4.0, đã mở kiểm 22/11). Cắt vuông quanh dòng rót, bỏ chữ nhỏ trên khung gầu ở mép trên; không người, không logo. Thay ảnh rawpixel trước đó (trang gốc chặn bằng màn chống bot, không kiểm được giấy phép)."
+    },
+    "tray.tray_water_glass": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Glass_of_Water_(50838445027).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Glass_of_Water_%2850838445027%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Glass of Water (50838445027)",
+      "author": "Alabama Extension",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0,
+        "top": 0.07,
+        "width": 1,
+        "height": 0.862
+      },
+      "note": "Designer (agent) 22/11: cùng ảnh w1_water của bài ho-hap/vi-sao-ta-phai-tho (brief: dùng lại), cắt vuông riêng cho ô kệ (bản 5:2 của bài đó lệch khung vuông ×2,5)."
+    },
+    "tray.tray_iron_ball": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Shot_put_ball.JPG",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Shot_put_ball.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Shot put ball",
+      "author": "Santeri Viinamäki",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "crop": {
+        "left": 0.11,
+        "top": 0.175,
+        "width": 0.579,
+        "height": 0.75
+      },
+      "note": "Designer (agent) 22/11: quả tạ cầu bằng sắt đặc nằm trên nền sỏi, chụp gần; không chữ khắc, không tay. Quả tạ đã gỉ nên màu nâu sắt, không xám bóng như alt: đề nghị content-editor đổi alt thành «A heavy solid iron ball» · «Quả cầu sắt đặc, nặng» (không tìm được ảnh quả cầu sắt xám bóng, đặc, hợp giấy phép)."
+    },
+    "tray.tray_seismograph": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Seismometer_at_Lick_Observatory.JPG",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Seismometer_at_Lick_Observatory.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Seismometer at Lick Observatory",
+      "author": "Oleg Alexandrov",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Seismometer_at_Lick_Observatory.JPG",
+      "crop": {
+        "left": 0.12,
+        "top": 0.36,
+        "width": 0.74,
+        "height": 0.605
+      },
+      "note": "Designer (agent) 22/11: máy ghi động đất kiểu trống quay trong tủ kính, kim vẽ các đường gợn sóng trên giấy quấn quanh trống (Đài thiên văn Lick, California; phạm vi công cộng). Cắt vuông bỏ biển chữ phía trên; chữ nhỏ trên mặt máy không đọc được ở cỡ ô kệ. Không người."
+    },
+    "tray.tray_granite": {
+      "same_as": "vocab.granite",
+      "lesson": "da-va-dat/nhin-ky-cac-loai-da"
+    },
+    "tray.tray_crucible": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Foundry_ladle_pour.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/86/Foundry_ladle_pour.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Foundry ladle pour",
+      "author": "Unknown author",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Foundry_ladle_pour.jpg",
+      "crop": {
+        "left": 0.0,
+        "top": 0.44,
+        "width": 0.62,
+        "height": 0.442
+      },
+      "note": "Designer (agent) 22/11: một gầu đúc lớn chứa kim loại nóng chảy sáng rực ở miệng gầu, trong xưởng đúc (phạm vi công cộng). Không có ảnh nồi nung đất chịu lửa chụp từ trên xuống hợp lệ (ảnh trên Openverse giống tranh AI nên bỏ); cắt vuông bỏ người thợ đứng trên giàn bên phải. Nhãn «Melted metal in a pot» · «Kim loại chảy trong nồi nung» vẫn hợp (gầu là nồi lớn); content-editor xem có đổi «nồi nung» thành «gầu đúc» không."
+    },
+    "tray.tray_hot_bar": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Blacksmith_hammering_iron_(29901113240).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/39/Blacksmith_hammering_iron_%2829901113240%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Blacksmith hammering iron (29901113240)",
+      "author": "David Whelan",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0.233,
+        "top": 0.0,
+        "width": 0.766,
+        "height": 1.0
+      },
+      "note": "Designer (agent) 22/11: thanh sắt nung đỏ rực trên mỏ đe, vẫn giữ hình thanh (đã uốn cong một đầu), đầu búa ở mép trên; không thấy người, không lửa lớn, không chữ (CC0). Cắt vuông."
+    },
+    "tray.tray_ice": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ice_cubes_on_water.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Ice_cubes_on_water.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Ice cubes on water",
+      "author": "Cleiton Andrade Andrade from Alfenas, Brasil",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0.42,
+        "top": 0.2,
+        "width": 0.58,
+        "height": 0.386
+      },
+      "note": "Designer (agent) 22/11: cùng ảnh q1_ice của bài be-mat-trai-dat/nui-lua (brief: dùng lại), cắt vuông riêng cho ô kệ (bản 5:2 của bài đó lệch khung vuông ×2,5)."
+    },
+    "tray.tray_quake_lines": {
+      "source": "Openverse/Flickr",
+      "openverse_id": "95d5312a-eb5b-468e-af54-cddd64875df0",
+      "source_url": "https://www.flickr.com/photos/47445767@N05/52480556869",
+      "file_url": "https://live.staticflickr.com/65535/52480556869_c18050ee09_b.jpg",
+      "title": "Mid-Atlantic Ridge magnitude 5.2 earthquake (2:51 AM, 6 November 2022) 1",
+      "author": "James St. John",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "crop": {
+        "left": 0.1,
+        "top": 0.08,
+        "width": 0.54,
+        "height": 0.771
+      },
+      "note": "Designer (agent) 22/11: bản ghi sóng động đất (động đất sống núi giữa Đại Tây Dương, 6/11/2022): đường gợn sóng xanh lúc nhỏ lúc lớn trên nền trắng; cắt vuông trong khung đồ thị, bỏ hết chữ, số, ngày giờ ở trục. Là bản in từ máy ghi số, không phải băng giấy của máy trống quay (không tìm được ảnh băng giấy hợp lệ không có chữ viết tay)."
+    },
+    "q1": {
+      "same_as": "learn.explore.explore_two_parts"
+    },
+    "q1.q1_outer": {
+      "own": {
+        "file": "content/images/own/da-va-dat/xuong-toi-loi-trai-dat.q1.q1_outer.jpg",
+        "method": "drawn"
+      },
+      "title": "Earth cut open, the outer core shown",
+      "note": "Cùng bản vẽ explore_outer, khung 5:2 (1024×410) cho thẻ lựa chọn: phóng to phần cắt (bán kính 330), nửa dưới quả cầu ra ngoài khung. Ô vuông của ô Học lệch khung 5:2 quá ×2,2 nên không dùng lại. Nguồn SVG: design/illustrations/da-va-dat/xuong-toi-loi-trai-dat.q1.q1_outer.svg"
+    },
+    "q1.q1_inner": {
+      "own": {
+        "file": "content/images/own/da-va-dat/xuong-toi-loi-trai-dat.q1.q1_inner.jpg",
+        "method": "drawn"
+      },
+      "title": "Earth cut open, the inner core shown",
+      "note": "Cùng bản vẽ explore_inner, khung 5:2 (1024×410), phóng to như q1_outer. Nguồn SVG: design/illustrations/da-va-dat/xuong-toi-loi-trai-dat.q1.q1_inner.svg"
+    },
+    "q1.q1_mantle": {
+      "own": {
+        "file": "content/images/own/da-va-dat/xuong-toi-loi-trai-dat.q1.q1_mantle.jpg",
+        "method": "drawn"
+      },
+      "title": "Earth cut open, the mantle shown",
+      "note": "Designer (agent) 22/11 vẽ giấy cắt style E bằng SVG (Duy cho phép 20/11, bản rà 20/11 mục 6 câu 3c; SK-063 mục E): mảng giấy chồng lớp, bóng paperE nướng sẵn, không nét viền, không gradient, không chữ, không số, không mũi tên, không châu lục, bản đồ, bờ biển. Nguồn SVG: design/illustrations/da-va-dat/xuong-toi-loi-trai-dat.q1.q1_mantle.svg. Cùng hình gốc explore_two_parts, khung 5:2 như q1_outer, q1_inner; giữ rõ manti đỏ son (không chảy, không sủi bọt), các lớp khác nhạt đi."
+    },
+    "q2": {
+      "same_as": "learn.explore.explore_inner"
+    },
+    "q2.q2_liquid": {
+      "same_as": "tray.tray_molten_iron"
+    },
+    "q2.q2_solid": {
+      "same_as": "tray.tray_iron_ball"
+    },
+    "q2.q2_hollow": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Coconut_shell,TamilNadu150.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Coconut_shell%2CTamilNadu150.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Coconut shell,TamilNadu150",
+      "author": "த*உழவன் ( talk )",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Coconut_shell,TamilNadu150.jpg",
+      "crop": {
+        "left": 0.06,
+        "top": 0.42,
+        "width": 0.609,
+        "height": 0.58
+      },
+      "note": "Designer (agent) 22/11: nửa vỏ dừa khô rỗng ruột đặt ngửa trên nền xám trơn (Tamil Nadu, Ấn Độ; phạm vi công cộng); cắt vuông bỏ nửa vỏ úp và vật mờ bên phải. Không tay, không chữ."
+    },
+    "q3": {
+      "same_as": "q2",
+      "lesson": "be-mat-trai-dat/ben-trong-trai-dat"
+    },
+    "q3.q3_waves": {
+      "source": "Openverse/Flickr",
+      "openverse_id": "95d5312a-eb5b-468e-af54-cddd64875df0",
+      "source_url": "https://www.flickr.com/photos/47445767@N05/52480556869",
+      "file_url": "https://live.staticflickr.com/65535/52480556869_c18050ee09_b.jpg",
+      "title": "Mid-Atlantic Ridge magnitude 5.2 earthquake (2:51 AM, 6 November 2022) 1",
+      "author": "James St. John",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "crop": {
+        "left": 0.08,
+        "top": 0.17,
+        "width": 0.85,
+        "height": 0.486
+      },
+      "note": "Cùng ảnh tray_quake_lines, cắt 5:2 trong khung đồ thị (không chữ, số) cho thẻ ba lựa chọn."
+    },
+    "q3.q3_cave": {
+      "source": "Openverse/Flickr",
+      "openverse_id": "660f40cf-c8a0-47ae-9562-3594de314dfe",
+      "source_url": "https://www.flickr.com/photos/55893585@N08/54100987844",
+      "file_url": "https://live.staticflickr.com/65535/54100987844_14b2b42260_b.jpg",
+      "title": "The Goshute Cave Entrance",
+      "author": "BLM Nevada",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "crop": {
+        "left": 0.0,
+        "top": 0.283,
+        "width": 1.0,
+        "height": 0.533
+      },
+      "note": "Designer (agent) 22/11: lối vào hang Goshute (Nevada) dưới vách đá nhô, lòng hang tối sâu, chụp từ ngoài vào; không người, biển, rào, chữ. Cắt 5:2 cho thẻ ba lựa chọn."
+    },
+    "q3.q3_telescope": {
+      "source": "Openverse/Flickr",
+      "openverse_id": "c4fe4278-f222-47e6-b86e-eaafbd77ca9e",
+      "source_url": "https://www.flickr.com/photos/67840239@N08/53037159173",
+      "file_url": "https://live.staticflickr.com/65535/53037159173_74b346daec_b.jpg",
+      "title": "Open Skies and an Open Dome",
+      "author": "Theofanis Matsopoulos",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "crop": {
+        "left": 0.0,
+        "top": 0.165,
+        "width": 1.0,
+        "height": 0.51
+      },
+      "note": "Designer (agent) 22/11: kính thiên văn lớn trong mái vòm mở của đài thiên văn trên đỉnh núi (Mauna Kea, Hawaii), chụp ngang; không người, không chữ đọc được. Cắt 5:2 cho thẻ ba lựa chọn."
+    },
+    "q4": {
+      "same_as": "q1.q1_core",
+      "lesson": "be-mat-trai-dat/ben-trong-trai-dat"
+    },
+    "q4.q4_layers": {
+      "own": {
+        "file": "content/images/own/da-va-dat/xuong-toi-loi-trai-dat.q4.q4_layers.jpg",
+        "method": "drawn"
+      },
+      "title": "A ball with layers and a two-part centre",
+      "note": "Designer (agent) 22/11 vẽ giấy cắt style E bằng SVG (Duy cho phép 20/11, bản rà 20/11 mục 6 câu 3c; SK-063 mục E): mảng giấy chồng lớp, bóng paperE nướng sẵn, không nét viền, không gradient, không chữ, không số, không mũi tên, không châu lục, bản đồ, bờ biển. Nguồn SVG: design/illustrations/da-va-dat/xuong-toi-loi-trai-dat.q4.*.svg. Quả cầu bổ đôi nhìn thẳng mặt cắt (như quả cầu của Bên trong Trái Đất, nửa sau chàm lệch phải): vỏ nâu viền mỏng, manti đỏ son dày, nhân ngoài vàng hoè, nhân trong vàng nhạt. Ba lựa chọn cùng khung 1024×410, cùng cỡ, cùng nửa sau chàm."
+    },
+    "q4.q4_hollow": {
+      "own": {
+        "file": "content/images/own/da-va-dat/xuong-toi-loi-trai-dat.q4.q4_hollow.jpg",
+        "method": "drawn"
+      },
+      "title": "A ball that is empty inside",
+      "note": "Designer (agent) 22/11 vẽ giấy cắt style E bằng SVG (Duy cho phép 20/11, bản rà 20/11 mục 6 câu 3c; SK-063 mục E): mảng giấy chồng lớp, bóng paperE nướng sẵn, không nét viền, không gradient, không chữ, không số, không mũi tên, không châu lục, bản đồ, bờ biển. Nguồn SVG: design/illustrations/da-va-dat/xuong-toi-loi-trai-dat.q4.*.svg. Cùng khung với q4_layers: chỉ có viền vỏ nâu mỏng, bên trong màu giấy, phía trên hơi sẫm như lòng rỗng."
+    },
+    "q4.q4_rock": {
+      "own": {
+        "file": "content/images/own/da-va-dat/xuong-toi-loi-trai-dat.q4.q4_rock.jpg",
+        "method": "drawn"
+      },
+      "title": "A ball of rock all the way through",
+      "note": "Designer (agent) 22/11 vẽ giấy cắt style E bằng SVG (Duy cho phép 20/11, bản rà 20/11 mục 6 câu 3c; SK-063 mục E): mảng giấy chồng lớp, bóng paperE nướng sẵn, không nét viền, không gradient, không chữ, không số, không mũi tên, không châu lục, bản đồ, bờ biển. Nguồn SVG: design/illustrations/da-va-dat/xuong-toi-loi-trai-dat.q4.*.svg. Cùng khung với q4_layers: đặc một màu nâu xám như đá (#7A6B5C) với vài mảng đá sáng tối, không có lớp."
+    },
+    "q5": {
+      "same_as": "tray.tray_well",
+      "lesson": "da-va-dat/duoi-lop-dat-la-gi"
+    },
+    "q5.q5_outer": {
+      "same_as": "tray.tray_molten_iron"
+    },
+    "q5.q5_crust": {
+      "source": "Openverse/Flickr",
+      "openverse_id": "49a26633-0179-44ec-bb95-87fcaf5bb70e",
+      "source_url": "https://www.flickr.com/photos/47445767@N05/51943242913",
+      "file_url": "https://live.staticflickr.com/65535/51943242913_4e7a62b656_b.jpg",
+      "title": "Schist (Hartland Formation, Cambrian-Ordovician; Manhattan, New York State, USA) 15",
+      "author": "James St. John",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "crop": {
+        "left": 0.126,
+        "top": 0.0,
+        "width": 0.748,
+        "height": 1.0
+      },
+      "note": "Cùng ảnh q1_bedrock của bài duoi-lop-dat-la-gi (brief: dùng lại), cắt vuông cho thẻ xếp thứ tự (bản 5:2 lệch khung vuông quá ×2,2)."
+    },
+    "q5.q5_inner": {
+      "same_as": "tray.tray_iron_ball"
+    },
+    "q5.q5_mantle": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Peridotite_mantle_xenolith_in_phonotephrite_(Peridot_Mesa_Flow,_Middle_Pleistocene,_580_ka;_Peridot_Mesa,_San_Carlos_Volcanic_Field,_Arizona,_USA)_11.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Peridotite_mantle_xenolith_in_phonotephrite_%28Peridot_Mesa_Flow%2C_Middle_Pleistocene%2C_580_ka%3B_Peridot_Mesa%2C_San_Carlos_Volcanic_Field%2C_Arizona%2C_USA%29_11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Peridotite mantle xenolith in phonotephrite (Peridot Mesa Flow, Middle Pleistocene, 580 ka; Peridot Mesa, San Carlos Volcanic Field, Arizona, USA) 11",
+      "author": "James St. John",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.0,
+        "top": 0.011,
+        "width": 1.0,
+        "height": 0.977
+      },
+      "note": "Designer (agent) 22/11: mẫu đá pê-ri-đô-tít xanh lục (đá của lớp manti) nằm trong đá dung nham sẫm màu, chụp gần trên nền trơn (James St. John, CC BY 2.0; không có ảnh USGS, Smithsonian phạm vi công cộng hợp brief); không nhãn, thước, chữ. Cắt vuông cho thẻ xếp thứ tự."
+    },
+    "q6": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Mine_shaft_(Orphan_Girl_Mine,_Butte,_Montana,_USA)_2.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/86/Mine_shaft_%28Orphan_Girl_Mine%2C_Butte%2C_Montana%2C_USA%29_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Mine shaft (Orphan Girl Mine, Butte, Montana, USA) 2",
+      "author": "James St. John",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.0,
+        "top": 0.219,
+        "width": 1.0,
+        "height": 0.562
+      },
+      "note": "Designer (agent) 22/11: nhìn từ trên xuống một giếng mỏ sâu hun hút, vách gỗ, đáy tối đen (mỏ Orphan Girl, Butte, Montana; James St. John, CC BY 2.0); không người, chữ, logo. Brief ghi giếng khoan ống thép; không có ảnh giếng khoan nhìn xuống hợp lệ, nên dùng giếng mỏ (alt «Looking down a deep, dark hole» vẫn đúng); khác ảnh hố đất tray_well của bài duoi-lop-dat-la-gi."
+    },
+    "vocab.outer_core": {
+      "same_as": "learn.explore.explore_outer"
+    },
+    "vocab.inner_core": {
+      "same_as": "learn.explore.explore_inner"
+    },
+    "vocab.liquid": {
+      "same_as": "tray.tray_molten_iron"
+    },
+    "vocab.solid": {
+      "same_as": "tray.tray_iron_ball"
+    },
+    "vocab.earthquake": {
+      "same_as": "learn.explore.explore_quake_waves"
+    },
+    "vocab.metal": {
+      "same_as": "tray.tray_hot_bar"
+    },
+    "reward.inner_core_card": {
+      "own": {
+        "file": "content/images/own/da-va-dat/xuong-toi-loi-trai-dat.reward.inner_core_card.jpg",
+        "method": "drawn"
+      },
+      "title": "The solid inner core inside the liquid outer core",
+      "note": "Designer (agent) 22/11 vẽ giấy cắt style E bằng SVG (Duy cho phép 20/11, bản rà 20/11 mục 6 câu 3c; SK-063 mục E): mảng giấy chồng lớp, bóng paperE nướng sẵn, không nét viền, không gradient, không chữ, không số, không mũi tên, không châu lục, bản đồ, bờ biển. Nguồn SVG: design/illustrations/da-va-dat/xuong-toi-loi-trai-dat.reward.inner_core_card.svg. Cận cảnh phần giữa Trái Đất: khối cầu nhân trong vàng nhạt giữa nhân ngoài vàng hoè có vài dải cong như dòng chảy; vài mảnh giấy nhỏ vàng nhạt đang bám lên mặt khối cầu (nhân trong lớn dần); bốn góc là manti đỏ son. Không lửa. 1024×1024."
+    }
+  }
+}

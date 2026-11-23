@@ -150,3 +150,24 @@ struct DoneSeal: View {
             .allowsHitTesting(false)
     }
 }
+
+/// Joining spoken parts of an accessibility label (22/11, SK-062 run): a name is followed by
+/// ". " so VoiceOver pauses before what comes next, unless it already ends a sentence ("Cây sống
+/// thế nào?" stays "Cây sống thế nào? Sắp có", never "…?. Sắp có"). Trailing spaces are dropped;
+/// a closing quote or bracket after the mark still counts as the end of a sentence.
+enum SpokenJoin {
+    static let sentenceEnds: Set<Character> = [".", "?", "!", "…"]
+    static let closers: Set<Character> = ["\"", "'", "\u{201D}", "\u{2019}", ")", "]", "»"]
+
+    /// `text` with what goes after it: ". " when it does not end a sentence, else " ".
+    static func sentence(_ text: String) -> String {
+        let trimmed = String(text.reversed().drop { $0.isWhitespace }.reversed())
+        guard !trimmed.isEmpty else { return "" }
+        return trimmed + (endsSentence(trimmed) ? " " : ". ")
+    }
+
+    static func endsSentence(_ text: String) -> Bool {
+        let tail = text.reversed().drop { $0.isWhitespace || closers.contains($0) }
+        return tail.first.map(sentenceEnds.contains) ?? false
+    }
+}

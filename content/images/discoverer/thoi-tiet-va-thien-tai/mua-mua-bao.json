@@ -1,29 +1,28 @@
 {
-  "note": "SK-038. Designer (agent) chọn và vẽ 11/11/2026, chờ Duy duyệt. Ảnh nguồn chỉ CC0, Public domain, PDM, CC BY (ghi công); hình tự vẽ ở content/images/own/thoi-tiet-va-thien-tai/; trang duyệt content/.build/images/thoi-tiet-va-thien-tai/<bài>/review.html.",
+  "note": "SK-038, viết lại SK-063 (designer 22/11). Bài ba Bão sinh ra thế nào? Ảnh nguồn chỉ CC0, Public domain, PDM, CC BY (ghi công); hình tự vẽ ở content/images/own/thoi-tiet-va-thien-tai/. Năm mục cuối (tray.tray_dark, learn.explore.explore_forecast, tray.tray_leaves, tray.tray_bend, q4.q4_storm) là mục cũ bài này không dùng nữa, giữ cho bài một và bài lưu kho an-toan-khi-co-bao-lu; hình sân nhà buổi chiều (mục q3 cũ) đã chuyển sang an-toan-khi-co-bao-lu.json.",
   "images": {
     "w1": {
-      "same_as": "w1",
-      "lesson": "ho-hap/vi-sao-ta-phai-tho"
+      "same_as": "learn.explore.explore_cloud",
+      "lesson": "thoi-tiet-va-thien-tai/giong-sam-va-set"
     },
-    "w1.w1_windsock": {
-      "same_as": "explore_windsock",
-      "lesson": "thoi-tiet-va-thien-tai/do-thoi-tiet"
+    "w1.w1_tree": {
+      "same_as": "q3.q3_tree",
+      "lesson": "thoi-tiet-va-thien-tai/giong-sam-va-set"
     },
-    "w1.w1_rain_gauge": {
-      "same_as": "explore_rain_gauge",
-      "lesson": "thoi-tiet-va-thien-tai/do-thoi-tiet"
+    "w1.w1_bush": {
+      "same_as": "q3.q3_bush",
+      "lesson": "thoi-tiet-va-thien-tai/giong-sam-va-set"
     },
-    "w1.w1_clock": {
-      "same_as": "tray.tray_clock",
-      "lesson": "nao-bo-va-giac-quan/nao-dieu-khien-co-the",
-      "note": "Trỏ thẳng hình gốc đồng hồ của Não bộ (q3_clock bài hai cũng trỏ về đây)."
+    "w1.w1_flowers": {
+      "same_as": "q3.q3_flowers",
+      "lesson": "thoi-tiet-va-thien-tai/giong-sam-va-set"
     },
     "w2": {
-      "same_as": "tray_sea",
+      "same_as": "tray.tray_sea",
       "lesson": "be-mat-trai-dat/dat-va-nuoc-tren-trai-dat"
     },
     "w3": {
-      "same_as": "tray_bending",
+      "same_as": "tray.tray_bending",
       "lesson": "thoi-tiet-va-thien-tai/nang-mua-gio-may"
     },
     "learn.explore.explore_storm": {
@@ -35,7 +34,7 @@
       "note": "Designer (agent) 11/11 vẽ bằng SVG, xuất JPEG 1024×768 (Duy 10/11 cho vẽ khi không có ảnh miễn phí hợp lệ); cùng nét hình tự vẽ của Hô hấp, Não bộ: màu chuyển nhẹ, bóng mềm, không viền đen, không chữ, không số, không nét mặt người; trẻ vẽ từ phía sau."
     },
     "learn.explore.explore_season": {
-      "same_as": "q1_storm",
+      "same_as": "q1.q1_storm",
       "lesson": "khung-long/vi-sao-khung-long-bien-mat"
     },
     "learn.explore.explore_eye": {
@@ -46,165 +45,225 @@
       "title": "A storm from above, calm in the middle",
       "note": "Designer (agent) 11/11 vẽ bằng SVG, xuất JPEG 1024×768 (Duy 10/11 cho vẽ khi không có ảnh miễn phí hợp lệ); cùng nét hình tự vẽ của Hô hấp, Não bộ: màu chuyển nhẹ, bóng mềm, không viền đen, không chữ, không số, không nét mặt người; trẻ vẽ từ phía sau."
     },
-    "learn.explore.explore_forecast": {
+    "learn.explore.explore_land": {
       "own": {
-        "file": "content/images/own/thoi-tiet-va-thien-tai/mua-mua-bao.learn.explore.explore_forecast.jpg",
+        "file": "content/images/own/thoi-tiet-va-thien-tai/mua-mua-bao.learn.explore.explore_land.jpg",
         "method": "drawn"
       },
-      "title": "A weather forecast on TV",
-      "note": "Designer (agent) 11/11 vẽ bằng SVG, xuất JPEG 1024×768 (Duy 10/11 cho vẽ khi không có ảnh miễn phí hợp lệ); cùng nét hình tự vẽ của Hô hấp, Não bộ: màu chuyển nhẹ, bóng mềm, không viền đen, không chữ, không số, không nét mặt người; trẻ vẽ từ phía sau."
+      "title": "A weak storm over green hills",
+      "note": "SK-063 (designer 22/11): vẽ giấy cắt style E bằng SVG (lớp giấy chồng, bóng đổ paperE nướng sẵn; không nét viền, không gradient, không chữ, không nét mặt người, trẻ vẽ từ phía sau), xuất JPEG 1024x1024. Khung vuông 1:1, nhìn từ bờ biển vào đất liền: vòng mây bão đã thưa, rách thành từng dải xám trôi qua dãy đồi xanh, mưa xám rơi trên đồi; biển chỉ một dải ở mép dưới; ba ngôi nhà nguyên vẹn, cửa đóng, hai cây cau đứng thẳng; không bản đồ, không mũi tên, không người."
     },
-    "tray.tray_bend": {
-      "own": {
-        "file": "content/images/own/thoi-tiet-va-thien-tai/mua-mua-bao.tray.tray_bend.jpg",
-        "method": "drawn"
+    "learn.explore.explore_grown_up": {
+      "same_as": "learn.explore.explore_inside",
+      "lesson": "thoi-tiet-va-thien-tai/an-toan-khi-co-bao-lu"
+    },
+    "tray.tray_warm_water": {
+      "same_as": "tray.tray_sea",
+      "lesson": "be-mat-trai-dat/dat-va-nuoc-tren-trai-dat"
+    },
+    "tray.tray_mountains": {
+      "same_as": "tray.tray_mountain",
+      "lesson": "be-mat-trai-dat/dat-va-nuoc-tren-trai-dat"
+    },
+    "tray.tray_cloud_tower": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Clouds,_cloudscape_over_Lombok_Strait,_West_Nusa_Tenggara,_Indonesia.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Clouds%2C_cloudscape_over_Lombok_Strait%2C_West_Nusa_Tenggara%2C_Indonesia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Clouds, cloudscape over Lombok Strait, West Nusa Tenggara, Indonesia",
+      "author": "Vyacheslav Argenberg",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "crop": {
+        "left": 0.15,
+        "top": 0.35,
+        "width": 0.7,
+        "height": 0.6
       },
-      "title": "Trees bending low in strong wind",
-      "note": "Designer (agent) 11/11 vẽ bằng SVG, xuất JPEG 1024×768 (Duy 10/11 cho vẽ khi không có ảnh miễn phí hợp lệ); cùng nét hình tự vẽ của Hô hấp, Não bộ: màu chuyển nhẹ, bóng mềm, không viền đen, không chữ, không số, không nét mặt người; trẻ vẽ từ phía sau."
+      "note": "SK-063 (designer 22/11): những đám mây tích trắng chồng chất trên mặt biển lặng (eo biển Lombok), nắng chiếu; cắt bỏ mây đen phía trên; chân trời phía sau mây còn bóng đảo rất mờ, phía trước là dải rạn san hô thấp; không tàu, không người. Thay ảnh 'Cumulus congestus clouds reflection on sea' (533×800, Commons trả 429 ba lượt khi tải ảnh gốc ≤ 1280 px)."
     },
-    "tray.tray_lava": {
-      "same_as": "q4_lava",
-      "lesson": "be-mat-trai-dat/dong-dat-va-song-than"
+    "tray.tray_sunny_sea": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Andaman_Sea,_Andaman_Islands.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/32/Andaman_Sea%2C_Andaman_Islands.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Andaman Sea, Andaman Islands",
+      "author": "Vyacheslav Argenberg",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "note": "SK-063 (designer 22/11): biển nhiệt đới xanh ngọc dưới nắng, trời xanh mây trắng (biển Andaman); không thấy đĩa Mặt Trời, không người, không thuyền, không đảo; vài mỏm đá ngầm sẫm gần bờ."
     },
-    "tray.tray_pour": {
-      "same_as": "q1_rain",
-      "lesson": "be-mat-trai-dat/dong-dat-va-song-than"
+    "tray.tray_ice": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Loose_brash_ice_(24753537535).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Loose_brash_ice_%2824753537535%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Loose brash ice (24753537535)",
+      "author": "Grant.C",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "note": "SK-063 (designer 22/11): mặt biển lạnh đầy băng vụn và tảng băng trôi, trời xám, núi tuyết xa; không con vật, tàu, người."
     },
-    "tray.tray_dark": {
-      "own": {
-        "file": "content/images/own/thoi-tiet-va-thien-tai/mua-mua-bao.tray.tray_dark.jpg",
-        "method": "drawn"
+    "tray.tray_rain_clouds": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:A_rain_shaft_pierces_a_tropical_sunset_as_seen_from_Man-of-War_Bay_-_NOAA.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/A_rain_shaft_pierces_a_tropical_sunset_as_seen_from_Man-of-War_Bay_-_NOAA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "A rain shaft pierces a tropical sunset as seen from Man-of-War Bay - NOAA",
+      "author": "Unknown",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:A_rain_shaft_pierces_a_tropical_sunset_as_seen_from_Man-of-War_Bay_-_NOAA.jpg",
+      "crop": {
+        "left": 0.32,
+        "top": 0.0,
+        "width": 0.68,
+        "height": 0.7
       },
-      "title": "Dark clouds over the rice fields",
-      "note": "Designer (agent) 11/11 vẽ bằng SVG, xuất JPEG 1024×768 (Duy 10/11 cho vẽ khi không có ảnh miễn phí hợp lệ); cùng nét hình tự vẽ của Hô hấp, Não bộ: màu chuyển nhẹ, bóng mềm, không viền đen, không chữ, không số, không nét mặt người; trẻ vẽ từ phía sau."
+      "note": "SK-063 (designer 22/11): màn mưa xám đổ xuống mặt biển từ chân một đám mây lúc hoàng hôn (NOAA); cắt bỏ mũi đất bên trái và bóng khẩu pháo, hàng rào ở dưới; không thấy đất liền."
     },
-    "tray.tray_sun": {
-      "same_as": "q2_sun",
+    "tray.tray_desert": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Grand_Erg_Occidental_02.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Grand_Erg_Occidental_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Grand Erg Occidental 02",
+      "author": "Bernard Gagnon",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "note": "SK-063 (designer 22/11): những đồi cát vàng trong sa mạc (Grand Erg Occidental) dưới trời xanh; không người, không lạc đà, không xe."
+    },
+    "tray.tray_swirl": {
+      "same_as": "q1.q1_storm",
       "lesson": "khung-long/vi-sao-khung-long-bien-mat"
-    },
-    "tray.tray_leaves": {
-      "own": {
-        "file": "content/images/own/thoi-tiet-va-thien-tai/mua-mua-bao.tray.tray_leaves.jpg",
-        "method": "drawn"
-      },
-      "title": "Leaves flying in the wind",
-      "note": "Designer (agent) 11/11 vẽ bằng SVG, xuất JPEG 1024×768 (Duy 10/11 cho vẽ khi không có ảnh miễn phí hợp lệ); cùng nét hình tự vẽ của Hô hấp, Não bộ: màu chuyển nhẹ, bóng mềm, không viền đen, không chữ, không số, không nét mặt người; trẻ vẽ từ phía sau."
-    },
-    "tray.tray_shake": {
-      "same_as": "q1_shake",
-      "lesson": "be-mat-trai-dat/dong-dat-va-song-than"
-    },
-    "tray.tray_window": {
-      "own": {
-        "file": "content/images/own/thoi-tiet-va-thien-tai/mua-mua-bao.tray.tray_window.jpg",
-        "method": "drawn"
-      },
-      "title": "Rain running down a window",
-      "note": "Designer (agent) 11/11 vẽ bằng SVG, xuất JPEG 1024×768 (Duy 10/11 cho vẽ khi không có ảnh miễn phí hợp lệ); cùng nét hình tự vẽ của Hô hấp, Não bộ: màu chuyển nhẹ, bóng mềm, không viền đen, không chữ, không số, không nét mặt người; trẻ vẽ từ phía sau."
     },
     "q1": {
       "same_as": "learn.explore.explore_storm"
     },
-    "q1.q1_dry": {
-      "own": {
-        "file": "content/images/own/thoi-tiet-va-thien-tai/mua-mua-bao.q1.q1_dry.jpg",
-        "method": "drawn"
-      },
-      "title": "Dry fields under the hot sun",
-      "note": "Designer (agent) 11/11 vẽ bằng SVG, xuất JPEG 1024×768 (Duy 10/11 cho vẽ khi không có ảnh miễn phí hợp lệ); cùng nét hình tự vẽ của Hô hấp, Não bộ: màu chuyển nhẹ, bóng mềm, không viền đen, không chữ, không số, không nét mặt người; trẻ vẽ từ phía sau."
+    "q1.q1_sea": {
+      "same_as": "tray.tray_sea",
+      "lesson": "be-mat-trai-dat/dat-va-nuoc-tren-trai-dat"
     },
-    "q1.q1_rainy": {
-      "own": {
-        "file": "content/images/own/thoi-tiet-va-thien-tai/mua-mua-bao.q1.q1_rainy.jpg",
-        "method": "drawn"
-      },
-      "title": "Green fields in the rain",
-      "note": "Designer (agent) 11/11 vẽ bằng SVG, xuất JPEG 1024×768 (Duy 10/11 cho vẽ khi không có ảnh miễn phí hợp lệ); cùng nét hình tự vẽ của Hô hấp, Não bộ: màu chuyển nhẹ, bóng mềm, không viền đen, không chữ, không số, không nét mặt người; trẻ vẽ từ phía sau."
+    "q1.q1_mountain": {
+      "same_as": "tray.tray_mountain",
+      "lesson": "be-mat-trai-dat/dat-va-nuoc-tren-trai-dat"
     },
-    "q1.q1_whole_year": {
-      "own": {
-        "file": "content/images/own/thoi-tiet-va-thien-tai/mua-mua-bao.q1.q1_whole_year.jpg",
-        "method": "drawn"
+    "q1.q1_forest": {
+      "composed": {
+        "file": "content/images/composed/thoi-tiet-va-thien-tai/mua-mua-bao.q1.q1_forest.jpg",
+        "parts": [
+          {
+            "same_as": "tray.tray_forest",
+            "lesson": "be-mat-trai-dat/dat-va-nuoc-tren-trai-dat"
+          }
+        ]
       },
-      "title": "The same field through the year",
-      "note": "Designer (agent) 11/11 vẽ bằng SVG, xuất JPEG 1024×768 (Duy 10/11 cho vẽ khi không có ảnh miễn phí hợp lệ); cùng nét hình tự vẽ của Hô hấp, Não bộ: màu chuyển nhẹ, bóng mềm, không viền đen, không chữ, không số, không nét mặt người; trẻ vẽ từ phía sau."
+      "title": "A green forest",
+      "note": "SK-063 (designer 22/11): cắt khung ngang 877×620 từ ảnh tán rừng của be-mat-trai-dat/dat-va-nuoc-tren-trai-dat tray.tray_forest (ảnh gốc dọc, lệch ×2,9 ở thẻ ba lựa chọn 5:2); dùng hình ghép một phần để khỏi tải lại ảnh gốc ≤ 1280 px (Commons trả 429)."
     },
     "q2": {
-      "same_as": "q1_storm",
+      "same_as": "tray.tray_cloud_tower"
+    },
+    "q2.q2_typhoon": {
+      "same_as": "q1.q1_storm",
       "lesson": "khung-long/vi-sao-khung-long-bien-mat"
     },
-    "q2.q2_storm": {
-      "same_as": "learn.explore.explore_storm"
+    "q2.q2_thunderstorm": {
+      "same_as": "learn.explore.explore_cloud",
+      "lesson": "thoi-tiet-va-thien-tai/giong-sam-va-set"
     },
-    "q2.q2_sunny": {
-      "same_as": "q2_sun",
-      "lesson": "khung-long/vi-sao-khung-long-bien-mat"
-    },
-    "q2.q2_rainbow": {
-      "own": {
-        "file": "content/images/own/thoi-tiet-va-thien-tai/mua-mua-bao.q2.q2_rainbow.jpg",
-        "method": "drawn"
-      },
-      "title": "A rainbow over the fields",
-      "note": "SK-047 15/11 (designer): designer (agent) vẽ bằng SVG, xuất JPEG 1024×1024 (khung thẻ từ 1:1), theo brief: cầu vồng trên cánh đồng lúa sau mưa, còn vài đám mây xám, nắng từ phía sau người xem, cây đứng yên; không người, không chữ. Cùng nét với explore_storm và q2_sun (hai thẻ kia cũng là hình vẽ): màu chuyển nhẹ, mây mờ, không viền đen."
+    "q2.q2_breeze": {
+      "same_as": "w1",
+      "lesson": "ho-hap/vi-sao-ta-phai-tho"
     },
     "q3": {
-      "own": {
-        "file": "content/images/own/thoi-tiet-va-thien-tai/mua-mua-bao.q3.jpg",
-        "method": "drawn"
+      "same_as": "learn.explore.explore_eye"
+    },
+    "q3.q3_wind": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:US_Navy_050709-N-0000B-005_Hurricane_Dennis_batters_palm_trees_and_floods_parts_of_Naval_Air_Station_(NAS)_Key_West%27s_Truman_Annex.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/29/US_Navy_050709-N-0000B-005_Hurricane_Dennis_batters_palm_trees_and_floods_parts_of_Naval_Air_Station_%28NAS%29_Key_West%27s_Truman_Annex.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "US Navy 050709-N-0000B-005 Hurricane Dennis batters palm trees and floods parts of Naval Air Station (NAS) Key West's Truman Annex",
+      "author": "U.S. Navy photo by Jim Brooks",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:US_Navy_050709-N-0000B-005_Hurricane_Dennis_batters_palm_trees_and_floods_parts_of_Naval_Air_Station_(NAS)_Key_West%27s_Truman_Annex.jpg",
+      "crop": {
+        "left": 0.35,
+        "top": 0.0,
+        "width": 0.65,
+        "height": 1.0
       },
-      "title": "A quiet yard in the afternoon",
-      "note": "Designer (agent) 11/11 vẽ bằng SVG, xuất JPEG 1024×768 (Duy 10/11 cho vẽ khi không có ảnh miễn phí hợp lệ); cùng nét hình tự vẽ của Hô hấp, Não bộ: màu chuyển nhẹ, bóng mềm, không viền đen, không chữ, không số, không nét mặt người; trẻ vẽ từ phía sau."
+      "note": "SK-063 (designer 22/11): hàng dừa trên bờ biển cong rạp theo một hướng trong gió bão (bão Dennis, Key West), sóng trắng xoá, trời xám mưa; cắt lấy nửa phải có hàng dừa; không cây gãy, không người, không xe."
     },
-    "q3.q3_tv": {
-      "same_as": "learn.explore.explore_forecast"
+    "q3.q3_rain": {
+      "same_as": "q1.q1_rain",
+      "lesson": "be-mat-trai-dat/nui-lua"
     },
-    "q3.q3_speaker": {
-      "own": {
-        "file": "content/images/own/thoi-tiet-va-thien-tai/mua-mua-bao.q3.q3_speaker.jpg",
-        "method": "drawn"
+    "q3.q3_lava": {
+      "same_as": "q4.q4_slope",
+      "lesson": "be-mat-trai-dat/nui-lua"
+    },
+    "q3.q3_waves": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Wea00816.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/16/Wea00816.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Wea00816",
+      "author": "NOAA",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Wea00816.jpg",
+      "crop": {
+        "left": 0.1,
+        "top": 0.0,
+        "width": 0.8,
+        "height": 1.0
       },
-      "title": "Loudspeakers on a pole in a village",
-      "note": "Designer (agent) 11/11 vẽ bằng SVG, xuất JPEG 1024×768 (Duy 10/11 cho vẽ khi không có ảnh miễn phí hợp lệ); cùng nét hình tự vẽ của Hô hấp, Não bộ: màu chuyển nhẹ, bóng mềm, không viền đen, không chữ, không số, không nét mặt người; trẻ vẽ từ phía sau."
+      "note": "SK-063 (designer 22/11): biển động, sóng lớn bạc đầu dưới trời xám (NOAA); không tàu, không người, không công trình."
     },
-    "q3.q3_thermometer": {
-      "same_as": "explore_thermometer",
-      "lesson": "thoi-tiet-va-thien-tai/do-thoi-tiet"
-    },
-    "q3.q3_radio": {
-      "same_as": "q2.q2_news",
-      "lesson": "thoi-tiet-va-thien-tai/an-toan-khi-co-bao-lu"
+    "q3.q3_ash": {
+      "same_as": "q4.q4_ash",
+      "lesson": "be-mat-trai-dat/nui-lua"
     },
     "q4": {
-      "same_as": "q3"
-    },
-    "q4.q4_light": {
       "own": {
-        "file": "content/images/own/thoi-tiet-va-thien-tai/mua-mua-bao.q4.q4_light.jpg",
+        "file": "content/images/own/thoi-tiet-va-thien-tai/mua-mua-bao.q4.jpg",
         "method": "drawn"
       },
-      "title": "The yard in light rain",
-      "note": "Designer (agent) 11/11 vẽ bằng SVG, xuất JPEG 1024×768 (Duy 10/11 cho vẽ khi không có ảnh miễn phí hợp lệ); cùng nét hình tự vẽ của Hô hấp, Não bộ: màu chuyển nhẹ, bóng mềm, không viền đen, không chữ, không số, không nét mặt người; trẻ vẽ từ phía sau."
+      "title": "A typhoon over the sea, with a coast and mountains",
+      "note": "SK-063 (designer 22/11): vẽ giấy cắt style E bằng SVG (lớp giấy chồng, bóng đổ paperE nướng sẵn; không nét viền, không gradient, không chữ, không nét mặt người, trẻ vẽ từ phía sau), xuất JPEG 1024x410. Khung 5:2, tranh dài nhìn nghiêng: trái là biển ấm có vòng mây bão xoáy (nhìn chéo, mắt bão nhỏ) và bóng mây trên mặt nước; giữa là bãi cát và ba mái nhà nhỏ; phải là dãy núi cao xanh có đỉnh tuyết nhỏ; không bản đồ, không tên nơi, không mũi tên, không người."
     },
-    "q4.q4_breezy": {
+    "q4.q4_sea": {
       "own": {
-        "file": "content/images/own/thoi-tiet-va-thien-tai/mua-mua-bao.q4.q4_breezy.jpg",
+        "file": "content/images/own/thoi-tiet-va-thien-tai/mua-mua-bao.q4.q4_sea.jpg",
         "method": "drawn"
       },
-      "title": "The yard on a windy, sunny day",
-      "note": "Designer (agent) 11/11 vẽ bằng SVG, xuất JPEG 1024×768 (Duy 10/11 cho vẽ khi không có ảnh miễn phí hợp lệ); cùng nét hình tự vẽ của Hô hấp, Não bộ: màu chuyển nhẹ, bóng mềm, không viền đen, không chữ, không số, không nét mặt người; trẻ vẽ từ phía sau."
+      "title": "The picture, with the warm sea marked",
+      "note": "SK-063 (designer 22/11): vẽ giấy cắt style E bằng SVG (lớp giấy chồng, bóng đổ paperE nướng sẵn; không nét viền, không gradient, không chữ, không nét mặt người, trẻ vẽ từ phía sau), xuất JPEG 1024x410. Cùng tranh câu q4; vùng biển bên trái phủ một lớp giấy vàng nhạt trong mờ có quầng sáng vàng hoè quanh mép; bờ biển và núi giữ màu thường."
     },
-    "q4.q4_storm": {
+    "q4.q4_coast": {
       "own": {
-        "file": "content/images/own/thoi-tiet-va-thien-tai/mua-mua-bao.q4.q4_storm.jpg",
+        "file": "content/images/own/thoi-tiet-va-thien-tai/mua-mua-bao.q4.q4_coast.jpg",
         "method": "drawn"
       },
-      "title": "The yard in a storm",
-      "note": "Designer (agent) 11/11 vẽ bằng SVG, xuất JPEG 1024×768 (Duy 10/11 cho vẽ khi không có ảnh miễn phí hợp lệ); cùng nét hình tự vẽ của Hô hấp, Não bộ: màu chuyển nhẹ, bóng mềm, không viền đen, không chữ, không số, không nét mặt người; trẻ vẽ từ phía sau."
+      "title": "The picture, with the coast marked",
+      "note": "SK-063 (designer 22/11): vẽ giấy cắt style E bằng SVG (lớp giấy chồng, bóng đổ paperE nướng sẵn; không nét viền, không gradient, không chữ, không nét mặt người, trẻ vẽ từ phía sau), xuất JPEG 1024x410. Cùng tranh câu q4; bãi cát và mấy mái nhà ở giữa phủ lớp giấy vàng nhạt trong mờ có quầng sáng vàng hoè quanh mép; biển và núi giữ màu thường."
+    },
+    "q4.q4_mountains": {
+      "own": {
+        "file": "content/images/own/thoi-tiet-va-thien-tai/mua-mua-bao.q4.q4_mountains.jpg",
+        "method": "drawn"
+      },
+      "title": "The picture, with the mountains marked",
+      "note": "SK-063 (designer 22/11): vẽ giấy cắt style E bằng SVG (lớp giấy chồng, bóng đổ paperE nướng sẵn; không nét viền, không gradient, không chữ, không nét mặt người, trẻ vẽ từ phía sau), xuất JPEG 1024x410. Cùng tranh câu q4; dãy núi bên phải phủ lớp giấy vàng nhạt trong mờ có quầng sáng vàng hoè quanh mép; biển và bờ biển giữ màu thường."
     },
     "q5": {
-      "same_as": "w1_sky",
-      "lesson": "be-mat-trai-dat/cac-chau-luc-va-dai-duong"
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hurricane_Isabel_from_ISS.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/04/Hurricane_Isabel_from_ISS.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Hurricane Isabel from ISS",
+      "author": "Image courtesy of Mike Trenchard, Earth Sciences & Image Analysis Laboratory, NASA Johnson Space Center.",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Hurricane_Isabel_from_ISS.jpg",
+      "crop": {
+        "left": 0.21,
+        "top": 0.28,
+        "width": 0.635,
+        "height": 0.72
+      },
+      "note": "SK-063 (designer 22/11): bão Isabel trên Đại Tây Dương chụp từ Trạm vũ trụ quốc tế (2003): mây trắng xoáy quanh mắt bão; cắt bỏ đường chân trời cong và nền vũ trụ đen, khung chỉ còn mây và biển; không đất liền, không phần trạm."
     },
     "q6": {
       "own": {
@@ -214,24 +273,64 @@
       "title": "A calm yard after strong wind",
       "note": "Designer (agent) 11/11 vẽ bằng SVG, xuất JPEG 1024×768 (Duy 10/11 cho vẽ khi không có ảnh miễn phí hợp lệ); cùng nét hình tự vẽ của Hô hấp, Não bộ: màu chuyển nhẹ, bóng mềm, không viền đen, không chữ, không số, không nét mặt người; trẻ vẽ từ phía sau."
     },
-    "vocab.storm": {
+    "vocab.typhoon": {
       "same_as": "learn.explore.explore_storm"
     },
-    "vocab.season": {
-      "same_as": "q1.q1_rainy"
+    "vocab.eye": {
+      "same_as": "learn.explore.explore_eye"
     },
-    "vocab.forecast": {
-      "same_as": "learn.explore.explore_forecast"
-    },
-    "vocab.typhoon": {
-      "same_as": "q1_storm",
+    "vocab.spin": {
+      "same_as": "q1.q1_storm",
       "lesson": "khung-long/vi-sao-khung-long-bien-mat"
     },
+    "vocab.hurricane": {
+      "same_as": "q5"
+    },
     "vocab.calm": {
-      "same_as": "learn.explore.explore_eye"
+      "same_as": "q6"
     },
     "reward.numbered_storms": {
       "same_as": "learn.explore.explore_eye"
+    },
+    "tray.tray_dark": {
+      "own": {
+        "file": "content/images/own/thoi-tiet-va-thien-tai/mua-mua-bao.tray.tray_dark.jpg",
+        "method": "drawn"
+      },
+      "title": "Dark clouds over the rice fields",
+      "note": "Designer (agent) 11/11 vẽ bằng SVG, xuất JPEG 1024×768 (Duy 10/11 cho vẽ khi không có ảnh miễn phí hợp lệ); cùng nét hình tự vẽ của Hô hấp, Não bộ: màu chuyển nhẹ, bóng mềm, không viền đen, không chữ, không số, không nét mặt người; trẻ vẽ từ phía sau. SK-063 (designer 22/11): mục cũ, bài ba viết lại không còn chỗ này; giữ vì bài một nang-mua-gio-may (q2.q2_clouds, q3) còn same_as tới."
+    },
+    "learn.explore.explore_forecast": {
+      "own": {
+        "file": "content/images/own/thoi-tiet-va-thien-tai/mua-mua-bao.learn.explore.explore_forecast.jpg",
+        "method": "drawn"
+      },
+      "title": "A weather forecast on TV",
+      "note": "Designer (agent) 11/11 vẽ bằng SVG, xuất JPEG 1024×768 (Duy 10/11 cho vẽ khi không có ảnh miễn phí hợp lệ); cùng nét hình tự vẽ của Hô hấp, Não bộ: màu chuyển nhẹ, bóng mềm, không viền đen, không chữ, không số, không nét mặt người; trẻ vẽ từ phía sau. SK-063 (designer 22/11): mục cũ, bài ba viết lại không còn chỗ này; giữ vì bài lưu kho an-toan-khi-co-bao-lu (explore_listen, tray_listen) còn same_as tới."
+    },
+    "tray.tray_leaves": {
+      "own": {
+        "file": "content/images/own/thoi-tiet-va-thien-tai/mua-mua-bao.tray.tray_leaves.jpg",
+        "method": "drawn"
+      },
+      "title": "Leaves flying in the wind",
+      "note": "Designer (agent) 11/11 vẽ bằng SVG, xuất JPEG 1024×768 (Duy 10/11 cho vẽ khi không có ảnh miễn phí hợp lệ); cùng nét hình tự vẽ của Hô hấp, Não bộ: màu chuyển nhẹ, bóng mềm, không viền đen, không chữ, không số, không nét mặt người; trẻ vẽ từ phía sau. SK-063 (designer 22/11): mục cũ, bài ba viết lại không còn chỗ này; giữ vì bài lưu kho an-toan-khi-co-bao-lu (q2.q2_wind) còn same_as tới."
+    },
+    "tray.tray_bend": {
+      "own": {
+        "file": "content/images/own/thoi-tiet-va-thien-tai/mua-mua-bao.tray.tray_bend.jpg",
+        "method": "drawn"
+      },
+      "title": "Trees bending low in strong wind",
+      "note": "Designer (agent) 11/11 vẽ bằng SVG, xuất JPEG 1024×768 (Duy 10/11 cho vẽ khi không có ảnh miễn phí hợp lệ); cùng nét hình tự vẽ của Hô hấp, Não bộ: màu chuyển nhẹ, bóng mềm, không viền đen, không chữ, không số, không nét mặt người; trẻ vẽ từ phía sau. SK-063 (designer 22/11): mục cũ, bài ba viết lại không còn chỗ này; giữ vì bài lưu kho an-toan-khi-co-bao-lu (q5) còn same_as tới."
+    },
+    "q4.q4_storm": {
+      "own": {
+        "file": "content/images/own/thoi-tiet-va-thien-tai/mua-mua-bao.q4.q4_storm.jpg",
+        "method": "drawn"
+      },
+      "title": "The yard in a storm",
+      "note": "Designer (agent) 11/11 vẽ bằng SVG, xuất JPEG 1024×768 (Duy 10/11 cho vẽ khi không có ảnh miễn phí hợp lệ); cùng nét hình tự vẽ của Hô hấp, Não bộ: màu chuyển nhẹ, bóng mềm, không viền đen, không chữ, không số, không nét mặt người; trẻ vẽ từ phía sau. SK-063 (designer 22/11): mục cũ, bài ba viết lại không còn chỗ này; giữ vì bài lưu kho an-toan-khi-co-bao-lu (q4) còn same_as tới."
     }
   }
 }

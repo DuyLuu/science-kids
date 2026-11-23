@@ -34,7 +34,7 @@ Bé Explorer 5–7 tuổi nhìn ảnh phong cảnh mà gọi tên và nhận ra 
 
 - Vì sao, thế nào: núi hình thành ra sao, phù sa bồi đắp, hang do nước bào mòn đá vôi, vòng tuần hoàn nước. Phần này để Discoverer #9, Scientist #3 (mức **biết**, **hiểu**).
 - Núi lửa, động đất, châu lục, tên đại dương (Discoverer #1); thác nước, hẻm núi, nước ngầm (Discoverer #9); đá, đất (Discoverer #6); biển đảo Việt Nam và chủ quyền (Discoverer #8 bài 7).
-- Đường đi của nước từ suối ra sông, ra biển (#10 bài 3); bài an toàn gần nước đầy đủ (#10 bài 6). *(19/11 lượt 2, [SK-061](SK-061-explorer-10-sky-day-and-night.md): Duy bỏ #10 *Nước quanh em*, ý nước để Discoverer #9; #11 thành #10 và không còn bài "Trái Đất là quả cầu", ý này lên Discoverer #7. Ranh giới của #9 giữ nguyên, content-editor sửa ghi chú trỏ số.)*
+- Đường đi của nước từ suối ra sông, ra biển (#10 bài 3); bài an toàn gần nước đầy đủ (#10 bài 6). *(19/11 lượt 2, [SK-061](SK-061-explorer-10-sky-day-and-night.md): Duy bỏ #10 *Nước quanh em*, ý nước để Discoverer #9; #11 thành #10 và không còn bài "Trái Đất là quả cầu", ý này lên Discoverer #7. Ranh giới của #9 giữ nguyên, content-editor sửa ghi chú trỏ số.)* *(22/11: Discoverer #9 và #10 đổi chỗ, [SK-062](SK-062-discoverer-catalog-2026-11-20.md). Các chỗ "Discoverer #9" ở mục này và trong ghi chú `content/explorer/nui-song-va-bien/` nói về *Sông, hồ và vòng tuần hoàn nước*, nay là Discoverer **#10**; sửa ghi chú ở [SK-063](SK-063-discoverer-pilot-generic-fixes.md) mục D.)*
 - Biển mặn, rạn san hô, biển sâu, con vật biển (đã dạy ở #4 bài 5); rừng ngập mặn, đầm lầy (#4 bài 4).
 - Trái Đất là quả cầu, ảnh Trái Đất từ vũ trụ (#11 bài 6).
 - Trồng lúa, cấy, gặt (Discoverer #11 bài 9 cây lúa).

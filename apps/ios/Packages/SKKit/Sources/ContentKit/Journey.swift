@@ -5,7 +5,7 @@ import Foundation
 /// Every topic of the syllabus is here, written or not; none is locked.
 public struct JourneyTopic: Sendable, Equatable, Identifiable {
     public let ageGroup: Topic.AgeGroup
-    /// Syllabus key (`healthy-eating`), or the content slug of a topic the syllabus does not list.
+    /// Syllabus key (`rocks-and-soils`), or the content slug of a topic the syllabus does not list.
     /// Unique across the groups: the Topic route uses it.
     public let key: String
     /// Place in the group, 1…n.
@@ -19,7 +19,8 @@ public struct JourneyTopic: Sendable, Equatable, Identifiable {
     public let content: TopicContent?
     public let lessons: [JourneyLesson]
     /// UK school year of the syllabus's Oak unit; `nil` for a topic of our own (`new-…`) and for a
-    /// topic only the content has. SK-034: stages of the journey map (`JourneyProgress.segments`).
+    /// topic only the content has. Data of the syllabus: no longer used to cut the journey map into
+    /// stages (SK-064; it was from SK-034).
     public let oakYear: Int?
 
     public init(

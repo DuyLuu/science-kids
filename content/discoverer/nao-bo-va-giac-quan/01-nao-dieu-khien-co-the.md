@@ -115,51 +115,53 @@ feedback_false.vi: Mắt, tai, mũi, lưỡi, da, mỗi thứ một giác quan.
 ### w3
 id: 778dbf58-e2a5-4098-9716-3a289fc721ac
 format: single_choice
-version: 1
+version: 2
 dok: 1
 recall_from.kind: lesson
-recall_from.lesson: ho-hap/giu-phoi-khoe
-prompt.en: Which one helps keep dust out of your nose?
-prompt.vi: Thứ nào giúp ngăn bụi bay vào mũi em?
-image.brief: Dùng lại hình `explore_dust` ở bài `ho-hap/giu-phoi-khoe`
-image.alt.en: A dusty road
-image.alt.vi: Con đường bụi mù
-hint.en: Remember the lesson about healthy lungs.
-hint.vi: Em nhớ lại bài giữ cho phổi khoẻ nhé.
-explanation_correct.en: A mask covers both your nose and your mouth.
-explanation_correct.vi: Khẩu trang che kín cả mũi lẫn miệng.
-explanation_wrong.en: A mask helps stop dust going into your nose.
-explanation_wrong.vi: Khẩu trang giúp ngăn bụi bay vào mũi.
-> Thêm theo rà chữ tester 10/11: *Hô hấp* đã có id, nên bài một có câu ôn bài trước (bài bốn *Hô hấp*, ý chính hai của bài đó). Câu ôn lại, không dạy lại ý của *Hô hấp*. Mũi nối sang giác quan của chủ đề này.
-> Ba lựa chọn dùng lại ba ảnh của câu q1 bài `ho-hap/giu-phoi-khoe`, trỏ về hình gốc, cùng kiểu: một vật trên mặt bàn gỗ. Thứ tự khác câu q1 của *Hô hấp* (ở đó khẩu trang đứng thứ ba), để bé không chọn theo chỗ đã nhớ.
+recall_from.lesson: ho-hap/moi-loai-tho-mot-kieu
+prompt.en: Which animal can also breathe through its wet skin?
+prompt.vi: Con nào thở được cả qua làn da ẩm?
+image.brief: Dùng lại hình `w1` ở bài `ho-hap/vi-sao-ta-phai-tho`. Từ khoá tìm ảnh (EN): rice field wind waves Vietnam
+image.alt.en: Wind blowing over a rice field
+image.alt.vi: Gió thổi trên cánh đồng lúa
+hint.en: Remember the lesson on how animals breathe.
+hint.vi: Em nhớ lại bài các con vật thở thế nào nhé.
+explanation_correct.en: A frog breathes with lungs and through its wet skin.
+explanation_correct.vi: Ếch thở bằng phổi, và thở cả qua làn da ẩm.
+explanation_wrong.en: Frogs can breathe through their wet skin.
+explanation_wrong.vi: Ếch thở được qua làn da ẩm.
+> SK-063 (22/11, nháp AI): trỏ lại về bài mới `ho-hap/moi-loai-tho-mot-kieu` (bài bốn *Hô hấp* mới, vẫn là bài ngay trước bài này, khoảng một ngày). Bài cũ `ho-hap/giu-phoi-khoe` đã lưu kho (SK-062). Câu cũ hỏi khẩu trang ngăn bụi; câu mới hỏi ý chính hai của bài mới (ếch thở cả qua da). Giữ `id`, `version` 2; ba lựa chọn mới.
+> Câu ôn lại, không dạy lại ý của *Hô hấp*. Vẫn là `single_choice`, nên bảng Đáp án Đúng/Sai của chủ đề không đổi. Hình câu hỏi là lúa nghiêng theo gió (câu w1 bài một *Hô hấp*), không có con vật nào trong ba lựa chọn.
+> Ba lựa chọn là ba ảnh con vật cả con, cùng kiểu ảnh chụp, đều là hình gốc ở bài khác; mèo và chim sẻ là hai con thở bằng phổi quen thuộc. Bài này không dùng ba ảnh đó ở chỗ nào khác.
+> Câu này trỏ về một bài mới: phiên chính chạy `ids` cho `ho-hap/moi-loai-tho-mot-kieu` trước khi `validate` bài này.
 
-#### option w3_mask
+#### option w3_cat
+correct: false
+feedback.en: A cat breathes air with its lungs.
+feedback.vi: Mèo thở không khí bằng phổi.
+label.en: cat
+label.vi: con mèo
+image.brief: Dùng lại hình `w3_cat` ở bài `khung-long/khung-long-la-gi`. Từ khoá tìm ảnh (EN): tabby cat on step side view
+image.alt.en: A cat on a step
+image.alt.vi: Con mèo trên bậc thềm
+
+#### option w3_frog
 correct: true
-label.en: mask
-label.vi: khẩu trang
-image.brief: Dùng lại hình `explore_mask` ở bài `ho-hap/giu-phoi-khoe`
-image.alt.en: A cloth mask on a table
-image.alt.vi: Chiếc khẩu trang vải trên bàn
+label.en: frog
+label.vi: con ếch
+image.brief: Dùng lại hình `tray_frog` ở bài `khung-long/trai-dat-rat-lau-ve-truoc`. Từ khoá tìm ảnh (EN): green frog sitting on lotus leaf
+image.alt.en: A frog on a lotus leaf
+image.alt.vi: Con ếch trên lá sen
 
-#### option w3_hat
+#### option w3_sparrow
 correct: false
-feedback.en: A sun hat shades your head from the sun.
-feedback.vi: Mũ vải che nắng cho đầu em.
-label.en: sun hat
-label.vi: mũ vải
-image.brief: Dùng lại hình `q1_hat` ở bài `ho-hap/giu-phoi-khoe`
-image.alt.en: A sun hat on a table
-image.alt.vi: Chiếc mũ vải trên bàn
-
-#### option w3_raincoat
-correct: false
-feedback.en: A raincoat keeps rain off your body.
-feedback.vi: Áo mưa che mưa cho người em.
-label.en: raincoat
-label.vi: áo mưa
-image.brief: Dùng lại hình `q1_raincoat` ở bài `ho-hap/giu-phoi-khoe`
-image.alt.en: A raincoat on a table
-image.alt.vi: Chiếc áo mưa trên bàn
+feedback.en: A sparrow breathes air with its lungs.
+feedback.vi: Chim sẻ thở không khí bằng phổi.
+label.en: sparrow
+label.vi: chim sẻ
+image.brief: Dùng lại hình `tray_sparrow` ở bài `ho-hap/vi-sao-ta-phai-tho`. Từ khoá tìm ảnh (EN): Eurasian tree sparrow perched branch
+image.alt.en: A sparrow on a branch
+image.alt.vi: Chim sẻ đậu trên cành
 
 ## Học
 
@@ -197,7 +199,7 @@ label.vi: Suy nghĩ và ghi nhớ
 color: cham
 sentence.en: Your brain helps you think, learn and remember.
 sentence.vi: Bộ não giúp em suy nghĩ, học và ghi nhớ.
-image.brief: [hình vẽ] Đôi tay một bạn nhỏ đang ghép tranh xếp hình trên mặt bàn gỗ, vẽ từ trên xuống, chỉ thấy hai bàn tay và các mảnh ghép; hình trên mảnh ghép không có chữ, không có nhân vật hoạt hình; không thấy mặt. Món Chơi `tray_puzzle` (bài một, bài bốn) và từ `remember` dùng lại hình này. Từ khoá tìm ảnh (EN): child hands jigsaw puzzle table top view
+image.brief: [hình vẽ] Đôi tay một bạn nhỏ đang ghép tranh xếp hình trên mặt bàn gỗ, vẽ từ trên xuống, chỉ thấy hai bàn tay và các mảnh ghép; hình trên mảnh ghép không có chữ, không có nhân vật hoạt hình; không thấy mặt. Món Chơi `tray_puzzle` (bài một; bài lưu kho *Ngủ đủ giấc và đội mũ bảo hiểm*) và từ `remember` dùng lại hình này. Từ khoá tìm ảnh (EN): child hands jigsaw puzzle table top view
 image.alt.en: Hands doing a jigsaw puzzle
 image.alt.vi: Đôi tay đang ghép tranh
 examples.1.en: do a puzzle
@@ -241,7 +243,7 @@ examples.3.en: you dream at night
 examples.3.vi: em mơ khi ngủ
 examples.4.en: you blink without trying
 examples.4.vi: em chớp mắt mà không cần nghĩ
-> Rà chữ tester 10/11 (chéo với *Hô hấp*): dùng chung hình vẽ bạn nhỏ ngủ trong màn của *Hô hấp* thay cho hình vẽ riêng; `alt` chép của hình gốc. Câu q3 bài này, câu w1 bài hai, câu w3, ô `explore_dream` và từ `dream` bài bốn trỏ thẳng về hình gốc đó.
+> Rà chữ tester 10/11 (chéo với *Hô hấp*): dùng chung hình vẽ bạn nhỏ ngủ trong màn của *Hô hấp* thay cho hình vẽ riêng; `alt` chép của hình gốc. Câu q3 bài này, câu w1 bài hai, câu w3 bài bốn (và ô `explore_dream`, từ `dream` của bài lưu kho *Ngủ đủ giấc và đội mũ bảo hiểm*) trỏ thẳng về hình gốc đó.
 > Rà chữ tester 10/11 (n17): ví dụ bốn cũ "no need to think about it" là lời bình; nay là một việc cơ thể làm (chớp mắt). Không lấy ví dụ dạ dày tiêu hoá thức ăn như tester gợi ý, vì ruột và dạ dày phần lớn có hệ thần kinh riêng, nói "bộ não lo" dễ sai.
 > [CẦN KIỂM] Thân não giữ nhịp tim; vùng dưới đồi điều khiển đổ mồ hôi để làm mát cơ thể; chớp mắt phần lớn tự động (biên tập nhớ). Không lấy ví dụ "thở" để khỏi lặp *Hô hấp* (`_topic.md`, mục "Không lặp với *Hô hấp*").
 
@@ -312,7 +314,7 @@ role: limit
 label.en: Read a book
 label.vi: Đọc sách
 group: tray_think
-image.brief: [hình vẽ] Một bạn nhỏ ngồi trên ghế đá dưới gốc cây đọc sách, vẽ từ phía sau lưng, hơi xa; không vẽ nét mặt, không có chữ trên trang sách hay bìa sách; không có logo. Bài hai (câu w1) và bài bốn (món Chơi, câu q3) dùng lại hình này. Từ khoá tìm ảnh (EN): child reading book bench from behind
+image.brief: [hình vẽ] Một bạn nhỏ ngồi trên ghế đá dưới gốc cây đọc sách, vẽ từ phía sau lưng, hơi xa; không vẽ nét mặt, không có chữ trên trang sách hay bìa sách; không có logo. Bài hai (câu w1) và bài lưu kho *Ngủ đủ giấc và đội mũ bảo hiểm* (món Chơi, câu q3) dùng lại hình này. Từ khoá tìm ảnh (EN): child reading book bench from behind
 image.alt.en: A child reading a book
 image.alt.vi: Bạn nhỏ đang đọc sách
 
@@ -328,7 +330,7 @@ image.alt.vi: Chiếc quạt điện đang quay
 label.en: Ride a bike
 label.vi: Đạp xe
 group: tray_move
-image.brief: [hình vẽ] Một bạn nhỏ đội mũ bảo hiểm đã cài quai, đạp xe đạp trên con đường làng hay ngõ vắng, vẽ từ phía sau; không vẽ nét mặt, không có logo trên xe hay trên mũ, không có chữ. Bạn phải đội mũ, vì bài bốn dạy đội mũ trên mọi chuyến đi. Câu q3, q4 và câu w1 bài hai dùng lại hình này. Từ khoá tìm ảnh (EN): child riding bicycle helmet back view
+image.brief: [hình vẽ] Một bạn nhỏ đội mũ bảo hiểm đã cài quai, đạp xe đạp trên con đường làng hay ngõ vắng, vẽ từ phía sau; không vẽ nét mặt, không có logo trên xe hay trên mũ, không có chữ. Bạn đội mũ như mọi hình trẻ đi xe của app (bài lưu kho *Ngủ đủ giấc và đội mũ bảo hiểm* từng dạy ý này; bài bốn mới không dạy). Câu q3, q4 và câu w1 bài hai dùng lại hình này. Từ khoá tìm ảnh (EN): child riding bicycle helmet back view
 image.alt.en: A child riding a bike
 image.alt.vi: Bạn nhỏ đang đạp xe
 
@@ -589,7 +591,7 @@ image.alt.vi: Dạ dày
 ### q5
 id: 67f61dd9-15cf-4a2e-90bc-19fb972005c1
 format: single_choice
-version: 1
+version: 2
 dok: 2
 prompt.en: Which one is most like your skull?
 prompt.vi: Vật nào giống hộp sọ của em nhất?
@@ -599,11 +601,13 @@ image.alt.vi: Hộp sọ
 hint.en: Think what your skull does for your brain.
 hint.vi: Em nghĩ xem hộp sọ làm gì cho bộ não nhé.
 > Rà chữ tester 10/11 (n5): gợi ý cũ nói sẵn tiêu chí "cứng"; gợi ý mới chỉ cách nghĩ (việc hộp sọ làm).
-explanation_correct.en: A helmet is a hard shell, just like your skull.
-explanation_correct.vi: Mũ bảo hiểm là lớp vỏ cứng, giống hộp sọ.
-explanation_wrong.en: A hard helmet guards your head, like your skull.
-explanation_wrong.vi: Mũ bảo hiểm cứng, che chở đầu như hộp sọ.
-> DOK 2: so sánh theo đặc điểm (cứng, che chở). Gối là bẫy "đỡ đầu", mũ vải là bẫy "đội trên đầu". Câu chuẩn bị cho bài bốn. Ba ảnh cùng kiểu: một vật đặt trên nền trơn, chụp chéo, cùng cỡ.
+explanation_correct.en: A coconut's hard shell guards the soft inside.
+explanation_correct.vi: Vỏ dừa cứng che chở phần cùi mềm bên trong.
+explanation_wrong.en: A hard coconut shell guards the inside, like your skull.
+explanation_wrong.vi: Vỏ dừa cứng che chở phần bên trong, như hộp sọ.
+> DOK 2: so sánh theo đặc điểm (vỏ cứng, che chở thứ mềm bên trong). Gối là bẫy "đỡ đầu", mũ vải là bẫy "đội trên đầu".
+> SK-063 (22/11, nháp AI; tester lượt 1, N5): đáp án cũ "helmet" · "mũ bảo hiểm" là chỗ an toàn cuối cùng còn sót trong chủ đề sau khi bài bốn cũ lưu kho (G2, G3). Đáp án mới là một vật tự nhiên có vỏ cứng che chở phần mềm bên trong: quả dừa (quen với bé Việt Nam, có ở mọi vùng biển nhiệt đới; không dùng mai rùa vì mai rùa là món bẫy "Không phải giác quan" ở bài bốn). Giữ ý "hộp sọ che chở bộ não". Giữ `id`, **`version` 2**; lựa chọn đúng đổi key `q5_helmet` → `q5_coconut`. Câu hỏi, gợi ý, hai lựa chọn sai không đổi. **Chạy lại `tts`** cho nhãn lựa chọn mới và hai lời giải thích.
+> Ba ảnh cùng kiểu: một vật đặt trên nền trơn, chụp chéo, cùng cỡ.
 
 #### option q5_pillow
 correct: false
@@ -625,13 +629,14 @@ image.brief: [ảnh] Một chiếc mũ vải tai bèo màu xanh hay be đặt tr
 image.alt.en: A cloth hat
 image.alt.vi: Chiếc mũ vải
 
-#### option q5_helmet
+#### option q5_coconut
 correct: true
-label.en: helmet
-label.vi: mũ bảo hiểm
-image.brief: [ảnh] Một chiếc mũ bảo hiểm xe máy nửa đầu, kiểu quen ở Việt Nam, màu trơn, đặt trên nền trơn, chụp chéo; không có logo, tem, nhãn hiệu hay chữ (cắt hoặc chọn ảnh khác), không có người đội. Bài bốn dùng lại ảnh này (hình câu q4, từ `helmet`). Từ khoá tìm ảnh (EN): motorcycle half helmet plain background
-image.alt.en: A helmet
-image.alt.vi: Chiếc mũ bảo hiểm
+label.en: coconut
+label.vi: quả dừa
+image.brief: [ảnh] Nửa quả dừa già bổ đôi đặt trên nền trơn, chụp chéo, thấy rõ lớp vỏ cứng màu nâu bao quanh lớp cùi trắng bên trong; không có dao, tay người, ống hút, nhãn hiệu hay chữ; cùng kiểu với ảnh gối, mũ vải của câu này (một vật trên nền trơn, chụp chéo, cùng cỡ). Từ khoá tìm ảnh (EN): coconut half shell white flesh plain background
+image.alt.en: Half a coconut
+image.alt.vi: Nửa quả dừa
+> SK-063: thay `q5_helmet`. Ảnh mũ bảo hiểm cũ vẫn là hình gốc của bài lưu kho `ngu-du-giac-va-doi-mu-bao-hiem` (câu q4, từ `helmet`); designer giữ mục đó cho bài lưu kho nếu cần, như đã làm với các bài lưu kho khác.
 
 ### q6
 id: 3629e4d3-7b96-497a-9789-18ee041b3542
@@ -654,7 +659,7 @@ answer: false
 image.brief: Dùng lại hình `q3_hammock` ở bài `ho-hap/tho-khi-chay-nhay`
 image.alt.en: A hammock between two trees
 image.alt.vi: Cái võng mắc giữa hai cây
-> Rà chữ tester 10/11 (chéo với *Hô hấp*): dùng chung ảnh võng trống của *Hô hấp* (cùng dòng từ khoá với brief cũ); `alt` chép của hình gốc. Món `tray_nap` và từ `nap` bài bốn trỏ thẳng về hình gốc đó.
+> Rà chữ tester 10/11 (chéo với *Hô hấp*): dùng chung ảnh võng trống của *Hô hấp* (cùng dòng từ khoá với brief cũ); `alt` chép của hình gốc. Món `tray_nap` và từ `nap` của bài lưu kho *Ngủ đủ giấc và đội mũ bảo hiểm* trỏ thẳng về hình gốc đó.
 hint.en: Feel your wrist while you lie still.
 hint.vi: Em đặt ngón tay lên cổ tay lúc nằm yên nhé.
 > SK-047 (15/11, nháp AI): gợi ý cũ trỏ ô "All the time" · "Suốt ngày đêm": tên ô và câu của ô chính là lời bác bỏ. Gợi ý mới cho bé tự thấy bằng chứng (mạch vẫn đập khi nằm nghỉ), rồi nối với "não giữ cho tim đập".
@@ -686,8 +691,9 @@ id: f75c587b-f035-400a-a1fe-bfb6965f7f5a
 tier: core
 term.en: skull
 term.vi: hộp sọ
-example.en: Your skull is hard, like a helmet.
-example.vi: Hộp sọ cứng, giống như mũ bảo hiểm.
+example.en: Your skull is hard, like a coconut shell.
+example.vi: Hộp sọ cứng, giống như vỏ dừa.
+> SK-063 (22/11): câu ví dụ cũ "Your skull is hard, like a helmet." · "Hộp sọ cứng, giống như mũ bảo hiểm." đổi theo đáp án mới của câu q5. **Chạy lại `tts`** cho câu ví dụ.
 image.brief: Dùng lại hình `nao-dieu-khien-co-the/q2`
 image.alt.en: A skull
 image.alt.vi: Hộp sọ
@@ -749,13 +755,13 @@ image.alt.vi: Bộ não
 - **Loại hình** (Quy ước hình ở `_topic.md`): đồ vật, cảnh là ảnh chụp thật; bộ phận cơ thể, cơ quan bên trong và cảnh trẻ ngủ là hình tự vẽ (`[hình vẽ]`). Hình không có chữ, không nhãn chữ song ngữ.
 - **Ba bộ hình vẽ gốc ở bài này**, mỗi bộ cùng nét, cùng nền kem trơn, cùng cỡ trong khung:
   - bộ giác quan: `w1_eye`, `w1_ear` (mũi dùng lại `tray_nose` của *Hô hấp*; vẽ mắt, tai cùng nét hình mũi đó; bài hai thêm bàn tay, bàn chân, đầu ngón tay; bài ba thêm lưỡi);
-  - bộ khuôn người nhìn nghiêng: hình câu q1 và ba bản tô vàng `q1_chest`, `q1_head`, `q1_tummy` (bài hai thêm bản tô lưng và bản có dây thần kinh; bài bốn vẽ ba cách đội mũ trên khuôn đầu và vai). Designer vẽ một khuôn rồi tô, ra bốn file;
+  - bộ khuôn người nhìn nghiêng: hình câu q1 và ba bản tô vàng `q1_chest`, `q1_head`, `q1_tummy` (bài hai thêm bản tô lưng và bản có dây thần kinh; bài lưu kho *Ngủ đủ giấc và đội mũ bảo hiểm* vẽ ba cách đội mũ trên khuôn đầu và vai). Designer vẽ một khuôn rồi tô, ra bốn file;
   - bộ cơ quan: `q2_brain` và hộp sọ `q2` (rà chữ 10/11: hình vẽ, thay ảnh mô hình nhựa); trái tim, dạ dày dùng lại `tray_heart`, `tray_stomach` của *Hô hấp*, nên vẽ bộ não, hộp sọ cùng nét hai hình đó (bài hai thêm một dây thần kinh, cùng nét).
   - `explore_head` vẽ cùng khuôn đầu với bộ khuôn người, hộp sọ bên trong cùng nét hình `q2`.
-- **Dùng chung với *Hô hấp*** (rà chữ tester 10/11): `explore_always` (bạn ngủ trong màn) là `q1` của bài `ho-hap/vi-sao-ta-phai-tho`; `q6` (võng trống) là `q3_hammock` của bài `ho-hap/tho-khi-chay-nhay`; `w1_nose`, `q2_heart`, `q2_stomach`, `q4_heart`, `q4_stomach` là `tray_nose`, `tray_heart`, `tray_stomach` của bài `ho-hap/duong-di-cua-khong-khi`; câu w3 dùng lại `explore_dust`, `explore_mask`, `q1_hat`, `q1_raincoat` của bài `ho-hap/giu-phoi-khoe`.
+- **Dùng chung với *Hô hấp*** (rà chữ tester 10/11): `explore_always` (bạn ngủ trong màn) là `q1` của bài `ho-hap/vi-sao-ta-phai-tho`; `q6` (võng trống) là `q3_hammock` của bài `ho-hap/tho-khi-chay-nhay`; `w1_nose`, `q2_heart`, `q2_stomach`, `q4_heart`, `q4_stomach` là `tray_nose`, `tray_heart`, `tray_stomach` của bài `ho-hap/duong-di-cua-khong-khi`; câu w3 (SK-063, 22/11) dùng lại `w1`, `tray_sparrow` của bài `ho-hap/vi-sao-ta-phai-tho`, `tray_frog` của bài `khung-long/trai-dat-rat-lau-ve-truoc`, `w3_cat` của bài `khung-long/khung-long-la-gi` (trước dùng bốn hình của bài lưu kho `ho-hap/giu-phoi-khoe`).
 - **An toàn:** không có trẻ nhận ra mặt (ảnh chụp từ phía sau, chỉ thấy tay, chân; hình vẽ không vẽ nét mặt). Hình bộ não, hộp sọ, trái tim không có máu, không mổ xẻ; hốc mắt hộp sọ vẽ nhạt. Bạn nhỏ đạp xe đội mũ bảo hiểm đã cài quai.
-- **Các lựa chọn trong một câu cùng kiểu:** w1 ba hình vẽ giác quan; w3 ba hình vẽ đồ vật trên bàn gỗ (của *Hô hấp*); q1 ba bản tô của cùng một khuôn; q2 ba hình vẽ cơ quan, hình câu hỏi cũng là hình vẽ; q3 bốn hình vẽ của kệ Chơi; q4 ba hình vẽ cơ quan; q5 ba ảnh đồ vật trên nền trơn. Kệ Chơi chín hình vẽ (theo hình designer 10/11).
-- **Ảnh chụp (sáu, theo file chọn ảnh 10/11):** gà trống gáy (cận đầu), hoa nhài (Khởi động); đá bóng (Học); gối, mũ vải, mũ bảo hiểm (câu q5; mũ có quai buông).
+- **Các lựa chọn trong một câu cùng kiểu:** w1 ba hình vẽ giác quan; w3 ba ảnh con vật cả con (SK-063); q1 ba bản tô của cùng một khuôn; q2 ba hình vẽ cơ quan, hình câu hỏi cũng là hình vẽ; q3 bốn hình vẽ của kệ Chơi; q4 ba hình vẽ cơ quan; q5 ba ảnh đồ vật trên nền trơn. Kệ Chơi chín hình vẽ (theo hình designer 10/11).
+- **Ảnh chụp (sáu, theo file chọn ảnh 10/11):** gà trống gáy (cận đầu), hoa nhài (Khởi động); đá bóng (Học); gối, mũ vải (câu q5). SK-063: lựa chọn đúng của câu q5 đổi từ mũ bảo hiểm sang nửa quả dừa (`q5_coconut`, ảnh mới cần tìm).
 - **Hình tự vẽ (mười tám):** mắt, tai; khuôn người và ba bản tô; bộ não; hộp sọ; `explore_head`; ghép tranh (`explore_think`); tám món kệ Chơi (sách, quạt, xe đạp, bắt mạch, mưa, mồ hôi, dây nhảy, đồng hồ).
 - **Dùng lại trong bài:** `explore_think` (món `tray_puzzle`, từ `remember`); `explore_head` (từ `in_charge`); `tray_pulse`, `tray_book`, `tray_bike`, `tray_sweat` (câu q3; `tray_bike` cả câu q4; `tray_pulse` cả từ `heartbeat`); `q2_brain` (câu q4, từ `brain`, thẻ thưởng); `q2` (câu q5, từ `skull`).
 - **Dùng lại từ chủ đề khác:** *Hô hấp* như trên. `tray_clock` nay là ảnh riêng (rà chữ 10/11, n11), không dùng lại `w1_clock` của *Bề mặt Trái Đất*.
@@ -767,11 +773,11 @@ image.alt.vi: Bộ não
 - **Block và format:**
   - Học: `explore_groups` (`explore`, bốn nhóm), `word_list` (`new_words`, ba từ core).
   - Chơi: `build_tray` (`tray`): ba chỗ, ba nhóm `required`, một nhóm `limit`, chín món.
-  - Khởi động: `single_choice` (w1, `prior_knowledge`), `true_false` (w2, `prior_knowledge`, đáp án Đúng), `single_choice` (w3, ôn `ho-hap/giu-phoi-khoe`; khối mới, `id:` trống).
+  - Khởi động: `single_choice` (w1, `prior_knowledge`), `true_false` (w2, `prior_knowledge`, đáp án Đúng), `single_choice` (w3, ôn `ho-hap/moi-loai-tho-mot-kieu`; SK-063 trỏ lại từ bài lưu kho `ho-hap/giu-phoi-khoe`, giữ `id`, `version` 2).
   - Quiz: `single_choice` (q1, q4, q5), `fill_blank_bank` (q2, một ô trống, ba thẻ từ có hình), `multi_choice` (q3), `true_false` (q6, `speaker: na`, đáp án Sai). Bốn format, đều hiện được ở app 0.1.0.
   - DOK từ q1 tới q6: 1, 1, 2, 2, 2, 3. Câu có `misconception`: q6, key `brain_stops_when_resting`.
 - **Vị trí đáp án đúng:** hết hiệu lực 15/11 (SK-047, app xáo lựa chọn).
-- **Tham chiếu:** `topic: nao-bo-va-giac-quan`; `misconception: brain_stops_when_resting`; `recall_from.lesson: ho-hap/giu-phoi-khoe` (w3, đã có id).
+- **Tham chiếu:** `topic: nao-bo-va-giac-quan`; `misconception: brain_stops_when_resting`; `recall_from.lesson: ho-hap/moi-loai-tho-mot-kieu` (w3; bài mới SK-063, chạy `ids` cho bài đó trước khi `validate` bài này).
 - **Bộ thẻ `set: body`:** mới, riêng của chủ đề này (*Hô hấp* dùng `set: breathing`). Đề xuất ios-dev thêm khoá `collectible.set.body` "Body cards" · "Thẻ cơ thể".
 - **Màn Chơi, ví dụ để kiểm:**
   - chạm Đọc sách, Đạp xe, Tim đập → đạt (`balanced`);
@@ -782,5 +788,5 @@ image.alt.vi: Bộ não
 - **Số từ EN trên một màn** (đếm như các chủ đề trước):
   - Học khoảng ba mươi ba từ: mục tiêu 10, hướng dẫn 3, bốn nhãn 10, câu dài nhất 9, ô Từ mới 5. Vượt ba mươi vì có ô thứ tư.
   - Khởi động và Quiz: nhiều nhất là q3 (khoảng hai mươi tám) và q6 (khoảng hai mươi tám).
-- **Từ EN có thể ngoài Starters/Movers:** brain, skull, heartbeat, in charge, pedal, sweat, stomach, hammock, pillow, helmet, puzzle, challenge. Phần lớn có hình đi kèm.
+- **Từ EN có thể ngoài Starters/Movers:** brain, skull, heartbeat, in charge, pedal, sweat, stomach, hammock, pillow, coconut, puzzle, challenge. Phần lớn có hình đi kèm.
 - **Không dùng dấu "—"**, không ký hiệu trong chuỗi tiếng Việt. Số viết bằng chữ.

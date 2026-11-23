@@ -6,7 +6,7 @@ order: 5
 stage: review
 est_minutes: 8
 sensitive: false
-archived: false
+archived: true
 ai_draft: true
 ---
 

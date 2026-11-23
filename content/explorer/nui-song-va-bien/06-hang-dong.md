@@ -20,7 +20,7 @@ en: I can say what a cave is like.
 vi: Em nói được hang động trông như thế nào.
 > Trạng thái: **nháp do AI soạn (content-editor), chưa duyệt.** Ngày 19/11/2026. Ticket SK-058. Mọi dòng `id:` khác để trống.
 > Bài `review`: phần mới là hang (khoảng trống lớn trong núi đá, tối và mát); Khởi động ôn trộn bài 5, 2, 3; kệ Chơi và câu q4 ôn cả chủ đề (đất cao, nơi có nước, núi xuống biển).
-> Không dạy hang hình thành thế nào, nhũ đá hình thành thế nào (nước bào mòn đá vôi: Discoverer #9, Scientist #3); không tiếng vọng, dơi định vị (Discoverer #13); không thác trong hang. Một câu an toàn ở ô Học (khuyến nghị 7). Tên Phong Nha, Sơn Đoòng chỉ vào chữ bé nghe khi có ảnh đúng nơi (khuyến nghị 6); từ 19/11 chỉ còn Sơn Đoòng (thẻ thưởng), Phong Nha bỏ vì ảnh không chắc đúng nơi.
+> Không dạy hang hình thành thế nào, nhũ đá hình thành thế nào (nước bào mòn đá vôi: Discoverer #10, Scientist #3); không tiếng vọng, dơi định vị (Discoverer #13); không thác trong hang. Một câu an toàn ở ô Học (khuyến nghị 7). Tên Phong Nha, Sơn Đoòng chỉ vào chữ bé nghe khi có ảnh đúng nơi (khuyến nghị 6); từ 19/11 chỉ còn Sơn Đoòng (thẻ thưởng), Phong Nha bỏ vì ảnh không chắc đúng nơi.
 
 ## Ý chính
 1.en: A cave is a big space inside rock.
@@ -466,7 +466,7 @@ explanation_correct.en: Yes! The land gets lower near the sea.
 explanation_correct.vi: Đúng rồi! Gần biển, đất thấp dần.
 explanation_wrong.en: The order is mountain, plain, then beach.
 explanation_wrong.vi: Thứ tự là núi, đồng bằng, rồi bãi biển.
-> DOK 2, ôn cả chủ đề (bài 2 núi, bài 3 đồng bằng, bài 5 bãi biển): xếp ba nơi từ cao xuống thấp, như hình toàn cảnh bài 1. Đây là đi trên **đất**, không phải đường đi của nước (Discoverer #9 *Sông, hồ và vòng tuần hoàn nước*). `prompt` nêu đầu núi; gợi ý chỉ nhắc đầu kia. Thẻ trong file không theo thứ tự đúng. Ba thẻ là ảnh chụp, khung vuông.
+> DOK 2, ôn cả chủ đề (bài 2 núi, bài 3 đồng bằng, bài 5 bãi biển): xếp ba nơi từ cao xuống thấp, như hình toàn cảnh bài 1. Đây là đi trên **đất**, không phải đường đi của nước (Discoverer #10 *Sông, hồ và vòng tuần hoàn nước*). `prompt` nêu đầu núi; gợi ý chỉ nhắc đầu kia. Thẻ trong file không theo thứ tự đúng. Ba thẻ là ảnh chụp, khung vuông.
 > [CẦN KIỂM] "Gần biển, đất thấp dần" đúng ở mức thấy (núi phía tây, đồng bằng, rồi bờ biển); có nơi núi ra sát biển (bài không nói).
 
 #### item q4_plain

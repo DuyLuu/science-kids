@@ -1,0 +1,278 @@
+{
+  "note": "SK-063 (Discoverer #6 bài 4, bài mới). Designer (agent) chọn và vẽ 22/11/2026, chờ Duy duyệt. Ảnh nguồn chỉ CC0, Public domain, PDM, CC BY (ghi công), đã kiểm ở trang gốc; hình tự vẽ ở content/images/own/da-va-dat/ (tiền tố da-sinh-ra-the-nao.), hình ghép ở content/images/composed/da-va-dat/.",
+  "images": {
+    "w1": {
+      "same_as": "learn.explore.explore_properties",
+      "lesson": "da-va-dat/da-nao-cung-hon"
+    },
+    "w2": {
+      "same_as": "q1",
+      "lesson": "be-mat-trai-dat/nui-lua"
+    },
+    "w2.w2_magma": {
+      "own": {
+        "file": "content/images/own/da-va-dat/da-sinh-ra-the-nao.w2.w2_magma.jpg",
+        "method": "drawn"
+      },
+      "title": "Melted rock deep under the ground",
+      "note": "SK-063 (designer 22/11): tester SK-063 N2: chép nguyên hình vẽ `q4_underground` của *Núi lửa* (không vẽ lại), chỉ đặt lại khung 5:2: cả sơ đồ thu về cao 410 px, hai bên nối thêm dải nền trời, đất của chính hình. Lý do: ba lựa chọn câu w2 là thẻ 5:2; để nguyên khung 4:3 thì app cắt giữa, mất đỉnh núi và gần hết túi mác-ma, và hai hình mới (dung nham, tro) mất phần chính. Ba thẻ cùng khung, cùng tỉ lệ."
+    },
+    "w2.w2_lava": {
+      "own": {
+        "file": "content/images/own/da-va-dat/da-sinh-ra-the-nao.w2.w2_lava.jpg",
+        "method": "drawn"
+      },
+      "title": "Lava flowing down the side of a volcano",
+      "note": "SK-063 (designer 22/11): tester SK-063 N2: cùng sơ đồ `explore_magma`/`q4_underground` của *Núi lửa* (ghép từ chính hai hình đó, bỏ mũi tên): miệng núi lửa đầy dung nham, dòng dung nham đỏ cam chảy rõ xuống sườn phải (tô dày thêm); túi mác-ma và ống dẫn tô nhạt hẳn (còn khoảng 20% màu); không tro, không mũi tên, không chữ. Khung 5:2 như `w2_magma`."
+    },
+    "w2.w2_ash": {
+      "own": {
+        "file": "content/images/own/da-va-dat/da-sinh-ra-the-nao.w2.w2_ash.jpg",
+        "method": "drawn"
+      },
+      "title": "Grey ash rising from a volcano",
+      "note": "SK-063 (designer 22/11): tester SK-063 N2: cùng sơ đồ `q4_underground` của *Núi lửa*: cột tro xám cuộn lên từ miệng núi lửa, loe dần lên trên; không dung nham bên ngoài; túi mác-ma và ống dẫn tô nhạt hẳn; không mũi tên, không chữ. Khung 5:2 như `w2_magma`."
+    },
+    "learn.explore.explore_cooled": {
+      "same_as": "learn.explore.explore_new_rock",
+      "lesson": "be-mat-trai-dat/nui-lua"
+    },
+    "learn.explore.explore_layers": {
+      "same_as": "learn.explore.explore_slow",
+      "lesson": "da-va-dat/lam-quen-voi-da"
+    },
+    "learn.explore.explore_changed": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Interbedded_metagraywacke-slate_(Lake_Vermilion_Formation,_Neoarchean,_2.695-2.722_Ga;_Rt._169_roadcut_between_Tower_and_Peyla,_Minnesota,_USA)_5_(20963580034).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/37/Interbedded_metagraywacke-slate_%28Lake_Vermilion_Formation%2C_Neoarchean%2C_2.695-2.722_Ga%3B_Rt._169_roadcut_between_Tower_and_Peyla%2C_Minnesota%2C_USA%29_5_%2820963580034%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Interbedded metagraywacke-slate (Lake Vermilion Formation, Neoarchean, 2.695-2.722 Ga; Rt. 169 roadcut between Tower and Peyla, Minnesota, USA) 5 (20963580034)",
+      "author": "James St. John",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "note": "SK-063 (designer 22/11): vách đá biến chất lộ ngoài trời (metagraywacke xen đá phiến, Minnesota, Mỹ), các dải sáng tối uốn lượn như bị bóp lại; không người, không búa, không thước."
+    },
+    "learn.explore.explore_clues": {
+      "composed": {
+        "file": "content/images/composed/da-va-dat/da-sinh-ra-the-nao.learn.explore.explore_clues.jpg",
+        "parts": [
+          {
+            "same_as": "vocab.pumice",
+            "lesson": "da-va-dat/nhin-ky-cac-loai-da"
+          },
+          {
+            "same_as": "tray.tray_sandstone",
+            "lesson": "da-va-dat/nhin-ky-cac-loai-da"
+          },
+          {
+            "same_as": "vocab.granite",
+            "lesson": "da-va-dat/nhin-ky-cac-loai-da"
+          }
+        ]
+      },
+      "title": "Three different rocks in a row",
+      "note": "SK-063 (designer 22/11): ghép ba mẫu đá của bài hai (đá bọt, sa thạch, đá hoa cương; ba hình đã tách nền) thành một hàng ngang trên nền kem, cùng cỡ, như `explore_properties` của bài ba; không chữ, không số, không mũi tên."
+    },
+    "tray.tray_basalt": {
+      "same_as": "tray.tray_dark_rock",
+      "lesson": "be-mat-trai-dat/nui-lua"
+    },
+    "tray.tray_rock_sugar": {
+      "same_as": "tray.tray_rock_sugar",
+      "lesson": "da-va-dat/nhin-ky-cac-loai-da"
+    },
+    "tray.tray_sandstone": {
+      "same_as": "tray.tray_sandstone",
+      "lesson": "da-va-dat/nhin-ky-cac-loai-da"
+    },
+    "tray.tray_marble": {
+      "same_as": "vocab.marble",
+      "lesson": "da-va-dat/da-nao-cung-hon"
+    },
+    "tray.tray_concrete": {
+      "same_as": "tray.tray_concrete",
+      "lesson": "da-va-dat/lam-quen-voi-da"
+    },
+    "tray.tray_pumice": {
+      "same_as": "vocab.pumice",
+      "lesson": "da-va-dat/nhin-ky-cac-loai-da"
+    },
+    "tray.tray_slate": {
+      "same_as": "tray.tray_slate",
+      "lesson": "da-va-dat/nhin-ky-cac-loai-da"
+    },
+    "tray.tray_brick": {
+      "same_as": "tray.tray_brick",
+      "lesson": "da-va-dat/lam-quen-voi-da"
+    },
+    "tray.tray_chalk": {
+      "same_as": "vocab.chalk",
+      "lesson": "da-va-dat/da-nao-cung-hon"
+    },
+    "q1": {
+      "same_as": "learn.explore.explore_erupt",
+      "lesson": "be-mat-trai-dat/nui-lua"
+    },
+    "q1.q1_basalt": {
+      "same_as": "tray.tray_dark_rock",
+      "lesson": "be-mat-trai-dat/nui-lua"
+    },
+    "q1.q1_chalk": {
+      "same_as": "vocab.chalk",
+      "lesson": "da-va-dat/da-nao-cung-hon"
+    },
+    "q1.q1_soapstone": {
+      "same_as": "tray.tray_soapstone",
+      "lesson": "da-va-dat/da-nao-cung-hon"
+    },
+    "q2": {
+      "same_as": "learn.explore.explore_clues"
+    },
+    "q2.q2_pressure": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Kneading.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Kneading.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Kneading",
+      "author": "Anonymous friend of ElinorD",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Kneading.jpg",
+      "crop": {
+        "left": 0,
+        "top": 0.03,
+        "width": 1,
+        "height": 0.8
+      },
+      "note": "SK-063 (designer 22/11): hai bàn tay người lớn ấn mạnh một khối bột mềm xuống mặt bàn, chụp từ trên xuống, chỉ thấy tay. Lệch brief: là bột nhào bánh, không phải đất nặn (ảnh tay ấn đất nặn hợp lệ không tìm được trên Commons và Openverse); đề xuất content-editor sửa alt. Cắt khung gần 9:10 cho thẻ từ 1:1 và thẻ Từ mới 4:3 (dưới ngưỡng 1,6)."
+    },
+    "q2.q2_rain": {
+      "same_as": "q1.q1_rain",
+      "lesson": "be-mat-trai-dat/nui-lua"
+    },
+    "q2.q2_wind": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Palm_trees_wind_(Unsplash).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/10/Palm_trees_wind_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Palm trees wind (Unsplash)",
+      "author": "Kelley Bozarth kelleybdeal",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "note": "SK-063 (designer 22/11): một hàng cây cọ nghiêng hẳn về một phía, tàu lá bị gió thổi tung, chụp ngoài trời dưới trời sáng; không người, không nhà đổ, không chữ."
+    },
+    "q3": {
+      "same_as": "learn.explore.explore_magma",
+      "lesson": "be-mat-trai-dat/nui-lua"
+    },
+    "q3.q3_pumice": {
+      "same_as": "vocab.pumice",
+      "lesson": "da-va-dat/nhin-ky-cac-loai-da"
+    },
+    "q3.q3_sandstone": {
+      "same_as": "tray.tray_sandstone",
+      "lesson": "da-va-dat/nhin-ky-cac-loai-da"
+    },
+    "q3.q3_granite": {
+      "same_as": "vocab.granite",
+      "lesson": "da-va-dat/nhin-ky-cac-loai-da"
+    },
+    "q3.q3_slate": {
+      "same_as": "tray.tray_slate",
+      "lesson": "da-va-dat/nhin-ky-cac-loai-da"
+    },
+    "q4": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Gneiss_2_(33239757534).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Gneiss_2_%2833239757534%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Gneiss 2 (33239757534)",
+      "author": "James St. John",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "note": "SK-063 (designer 22/11): cận cảnh hòn đá gơ-nai có dải sáng tối uốn cong (mẫu đá, mặt vỡ tự nhiên) trên nền đen trơn; không nhãn, không thước."
+    },
+    "q4.q4_lava": {
+      "same_as": "learn.explore.explore_new_rock",
+      "lesson": "be-mat-trai-dat/nui-lua"
+    },
+    "q4.q4_layers": {
+      "same_as": "learn.explore.explore_slow",
+      "lesson": "da-va-dat/lam-quen-voi-da"
+    },
+    "q4.q4_changed": {
+      "same_as": "learn.explore.explore_changed"
+    },
+    "q5": {
+      "same_as": "tray.tray_sand",
+      "lesson": "da-va-dat/dat-gom-nhung-gi"
+    },
+    "q5.q5_press": {
+      "own": {
+        "file": "content/images/own/da-va-dat/da-sinh-ra-the-nao.q5.q5_press.jpg",
+        "method": "drawn"
+      },
+      "title": "Bottom layers pressed into rock",
+      "note": "SK-063 (designer 22/11): bộ \"Mặt cắt lòng đất\" (cùng chỗ đáy biển, cùng nét các khung của bài bảy): nhiều lớp cát bùn chồng dày, lớp dưới cùng vàng nâu rắn như đá, vân lớp rõ. vẽ bằng SVG, xuất JPEG (1024×768, hoặc 1024×410 cho khung 5:2), cùng nét hình tự vẽ của chủ đề: màu chuyển nhẹ, bóng mềm, không viền đen, không chữ."
+    },
+    "q5.q5_settle": {
+      "own": {
+        "file": "content/images/own/da-va-dat/da-sinh-ra-the-nao.q5.q5_settle.jpg",
+        "method": "drawn"
+      },
+      "title": "Sand sinking to the sea floor",
+      "note": "SK-063 (designer 22/11): bộ \"Mặt cắt lòng đất\": hạt cát chìm dần trong nước, đáy mới có một lớp cát mỏng. vẽ bằng SVG, xuất JPEG (1024×768, hoặc 1024×410 cho khung 5:2), cùng nét hình tự vẽ của chủ đề: màu chuyển nhẹ, bóng mềm, không viền đen, không chữ."
+    },
+    "q5.q5_pile": {
+      "own": {
+        "file": "content/images/own/da-va-dat/da-sinh-ra-the-nao.q5.q5_pile.jpg",
+        "method": "drawn"
+      },
+      "title": "Several layers of sand and mud",
+      "note": "SK-063 (designer 22/11): bộ \"Mặt cắt lòng đất\": bốn lớp cát và bùn khác màu chồng lên nhau, chưa lớp nào rắn như đá. vẽ bằng SVG, xuất JPEG (1024×768, hoặc 1024×410 cho khung 5:2), cùng nét hình tự vẽ của chủ đề: màu chuyển nhẹ, bóng mềm, không viền đen, không chữ."
+    },
+    "q6": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Coquina_2.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/35/Coquina_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Coquina 2",
+      "author": "James St. John",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "note": "SK-063 (designer 22/11): mẫu đá vôi vỏ sò (coquina) màu vàng xám, đầy vỏ sò nhỏ còn gần nguyên hình gắn chặt vào nhau, chụp gần trên nền xám trơn; không nhãn, không thước. Khác ảnh phiến đá vỏ sò hoá thạch explore_not_dino của bài bảy."
+    },
+    "vocab.form": {
+      "same_as": "learn.explore.explore_clues"
+    },
+    "vocab.pressure": {
+      "same_as": "q2.q2_pressure"
+    },
+    "vocab.heat": {
+      "same_as": "q5.q5_hot",
+      "lesson": "be-mat-trai-dat/ben-trong-trai-dat"
+    },
+    "vocab.igneous_rock": {
+      "same_as": "vocab.granite",
+      "lesson": "da-va-dat/nhin-ky-cac-loai-da"
+    },
+    "vocab.sedimentary_rock": {
+      "same_as": "tray.tray_sandstone",
+      "lesson": "da-va-dat/nhin-ky-cac-loai-da"
+    },
+    "vocab.metamorphic_rock": {
+      "same_as": "vocab.marble",
+      "lesson": "da-va-dat/da-nao-cung-hon"
+    },
+    "reward.marble_card": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Gouverneur_Marble_(Mesoproterozoic,_~1.1_Ga;_Route_11_roadcut_north_of_Antwerp,_New_York_State,_USA)_16.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Gouverneur_Marble_%28Mesoproterozoic%2C_~1.1_Ga%3B_Route_11_roadcut_north_of_Antwerp%2C_New_York_State%2C_USA%29_16.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Gouverneur Marble (Mesoproterozoic, ~1.1 Ga; Route 11 roadcut north of Antwerp, New York State, USA) 16",
+      "author": "James St. John",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0,
+        "top": 0.14,
+        "width": 1,
+        "height": 0.86
+      },
+      "note": "SK-063 (designer 22/11): những khối đá cẩm thạch trắng lộ tự nhiên bên sườn cỏ (vết cắt đường ở New York, Mỹ), mặt đá vỡ tự nhiên có vân xám; cắt bỏ mép trên (có một ngôi nhà xa). Khác ảnh mẫu `marble` của bài ba."
+    }
+  }
+}

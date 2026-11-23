@@ -1,0 +1,772 @@
+---
+id: 89838997-a0a7-4e75-a862-a4f2136700df
+topic: da-va-dat
+slug: hoa-thach-hinh-thanh-the-nao
+order: 7
+stage: core
+est_minutes: 8
+sensitive: false
+archived: false
+ai_draft: true
+---
+
+## Tiêu đề
+en: How fossils are formed
+vi: Hoá thạch hình thành thế nào?
+> Khớp từng chữ SK-062 bảng 1c, bài 7 (`oak_lessons`: `how-fossils-are-formed`, `more-about-fossil-formation`).
+
+## Mục tiêu
+en: I can describe three ways fossils form.
+vi: Em kể được ba cách hoá thạch hình thành.
+> Trạng thái: **nháp do AI soạn (content-editor), chưa duyệt.** Soạn ở SK-039 (11/11/2026, bài tám cũ); **gộp ở SK-063 bảng B (22/11/2026)**: nhận nội dung bài lưu kho `09-nhieu-cach-tao-thanh-hoa-thach.md` (hổ phách, chất khoáng lấp đầy). Giữ `id`, `slug`, file của bài tám cũ (SK-062 Quyết định 4). Ba cách: xương, vỏ hoá thành đá; dấu in; con vật trong nhựa cây.
+> Không lấy câu Khởi động của bài chín cũ (câu đó trỏ bài lưu kho `thang-do-cung-mohs`). Không lấy misconception `old_things_are_fossils` của bài chín cũ (giữ trong `_topic.md` cho bài lưu kho); câu q6 vẫn gắn `only_dinosaurs_fossils`.
+> Nối *Khủng long* bài ba, không lặp góc của bài đó: bên đó dạy "hoá thạch cho ta biết gì về khủng long" (xương, răng, trứng, dấu chân; xương bị vùi dần hoá thành đá). Bài này nhắc ý đó ở w2 rồi đi sâu vào **cách** hoá thạch hình thành: phân huỷ, trầm tích vùi lấp, chất khoáng lấp đầy, dấu in, hổ phách. Không câu nào lặp câu q1, q5 của bài đó.
+> Một câu về người tìm ra bộ xương bò sát biển (ý của bài lưu kho *Mary Anning*, SK-063 cho phép): câu ví dụ của từ `fossil`. Tên bài, Mục tiêu, ý chính không có tên người (G2).
+> Không dùng chữ "tiến hoá", "tổ tiên"; nói "mục đi", "phân huỷ", không nói nấm, vi khuẩn (mục "Để dành" ở `_topic.md`). Không nhắc chuyện "lấy khủng long từ muỗi trong hổ phách".
+
+## Ý chính
+1.en: Minerals slowly turn buried bones and shells to rock.
+1.vi: Chất khoáng dần biến xương, vỏ bị vùi lấp thành đá.
+2.en: Some fossils are just an imprint, like a leaf shape.
+2.vi: Có hoá thạch chỉ là dấu in, như hình chiếc lá trên đá.
+3.en: Sticky tree resin can trap a small animal in amber.
+3.vi: Nhựa cây dính có thể giữ một con vật nhỏ trong hổ phách.
+> Ba ý là ba cách hoá thạch hình thành, đi từ cách bé đã nghe ở *Khủng long* (xương hoá đá) tới hai cách mới (dấu in, hổ phách).
+> [CẦN KIỂM] Giản lược: phần mềm phân huỷ; trầm tích vùi lấp phần cứng; chất khoáng trong nước ngấm vào, lấp đầy rồi thay dần phần xương, vỏ, gỗ; dấu in là hình của sinh vật in lại trên đá; nhựa cây bọc kín côn trùng rồi cứng dần thành hổ phách qua hàng triệu năm.
+
+## Khởi động
+
+> Hai câu, DOK 1 (bảng Khởi động mới ở `_topic.md`):
+> - w1 ôn bài sáu (hôm trước; trước SK-062 là bài bảy): dòng sông mang cát đi xa là xói mòn.
+> - w2 ôn *Khủng long* bài ba (rất xa, khoảng một tháng): "Buried bones can slowly turn to rock." (Đúng). Câu là nền cho ô Hoá thành đá hôm nay.
+
+### w1
+id: a0854d70-ac53-4d75-99df-d309c3fffd6c
+format: single_choice
+version: 2
+dok: 1
+recall_from.kind: lesson
+recall_from.lesson: da-va-dat/da-bi-bao-mon-theo-thoi-gian
+prompt.en: What do we call a river carrying sand away?
+prompt.vi: Sông mang cát đi xa, việc đó gọi là gì?
+image.brief: Dùng lại hình `tray_stream` ở bài `be-mat-trai-dat/dat-va-nuoc-tren-trai-dat`. Từ khoá tìm ảnh (EN): stream small rocks clear water
+image.alt.en: A small stream over rocks
+image.alt.vi: Con suối nhỏ chảy qua đá
+hint.en: Remember lesson six. Breaking and carrying are different.
+hint.vi: Em nhớ lại bài sáu nhé. Làm vỡ và mang đi là hai việc khác nhau.
+explanation_correct.en: Rivers drop the sand far away, sometimes at the sea.
+explanation_correct.vi: Sông thả cát ở nơi xa, có khi tận biển.
+explanation_wrong.en: Erosion carries bits of rock to new places.
+explanation_wrong.vi: Xói mòn mang mảnh đá vụn đi tới nơi khác.
+> SK-063: gợi ý đổi "lesson seven" · "bài bảy" thành "lesson six" · "bài sáu" (bài *Đá bị bào mòn theo thời gian* nay là bài sáu, SK-062). Chạy lại `tts` cho hai chuỗi gợi ý.
+> Hình câu hỏi là con suối (tình huống), không phải hình của đáp án. Gợi ý chỉ cách nghĩ, không gọi tên ô "Erosion" · "Xói mòn" (tên ô trùng nhãn đáp án).
+
+#### option w1_erosion
+correct: true
+label.en: erosion
+label.vi: xói mòn
+image.brief: Dùng lại hình `explore_erosion` ở bài `da-va-dat/da-bi-bao-mon-theo-thoi-gian`. Từ khoá tìm ảnh (EN): muddy river eroded riverbank
+image.alt.en: A river with a worn bank
+image.alt.vi: Dòng sông có bờ bị lở
+
+#### option w1_weathering
+correct: false
+feedback.en: Weathering breaks rock but leaves the bits in place.
+feedback.vi: Phong hoá làm vỡ đá, mảnh vẫn ở tại chỗ.
+label.en: weathering
+label.vi: phong hoá
+image.brief: Dùng lại hình `explore_weathering` ở bài `da-va-dat/da-bi-bao-mon-theo-thoi-gian`. Từ khoá tìm ảnh (EN): banyan tree roots old stone wall
+image.alt.en: Tree roots over an old stone wall
+image.alt.vi: Rễ cây trùm lên bức tường đá cũ
+
+#### option w1_erupt
+correct: false
+feedback.en: An eruption is lava coming out of a volcano.
+feedback.vi: Phun trào là dung nham trào ra từ núi lửa.
+label.en: eruption
+label.vi: phun trào
+image.brief: Dùng lại hình `explore_erupt` ở bài `be-mat-trai-dat/nui-lua`. Từ khoá tìm ảnh (EN): volcano erupting lava night distant
+image.alt.en: A volcano with red lava
+image.alt.vi: Núi lửa có dung nham đỏ
+> `alt` sửa so với gốc ("A volcano erupting" · "Núi lửa đang phun trào"), vì gốc chứa đúng chữ của nhãn.
+
+### w2
+id: 6ec1dc97-3fca-40dd-ae02-daf804701910
+format: true_false
+version: 1
+dok: 1
+recall_from.kind: lesson
+recall_from.lesson: khung-long/hoa-thach-ke-chuyen-khung-long
+prompt.en: Buried bones can slowly turn to rock.
+prompt.vi: Xương bị vùi kín có thể dần hoá thành đá.
+image.brief: Dùng lại hình `q4` ở bài `khung-long/hoa-thach-ke-chuyen-khung-long`. Từ khoá tìm ảnh (EN): paleontology tools hammer chisel brush
+image.alt.en: Tools for finding fossils
+image.alt.vi: Dụng cụ tìm hoá thạch
+answer: true
+hint.en: Remember how fossils formed in the dinosaur lessons.
+hint.vi: Em nhớ lại hoá thạch khủng long hình thành ra sao nhé.
+explanation_correct.en: Minerals slowly fill the bone and turn it to rock.
+explanation_correct.vi: Khoáng vật dần lấp đầy xương, biến xương thành đá.
+explanation_wrong.en: Over millions of years, buried bones turn to rock.
+explanation_wrong.vi: Xương bị vùi kín hoá đá qua hàng triệu năm.
+feedback_false.en: Dinosaur bones in museums were once buried bones.
+feedback_false.vi: Xương khủng long ở bảo tàng từng bị vùi kín.
+> Đúng chữ EN ở bảng Đúng/Sai (đáp án Đúng). Câu khẳng định khớp ý chính hai của *Khủng long* bài ba. Hình là bộ dụng cụ tìm hoá thạch, không có hoá thạch.
+> Ghi chú cho người duyệt: `explanation_correct.vi` dùng "khoáng vật" (chữ của bài lưu kho *Thang độ cứng Mohs*); ô Hoá thành đá hôm nay dùng "chất khoáng" (bảng Tên gọi: "chất khoáng (trong nước)"). Đề xuất đổi thành "Chất khoáng dần lấp đầy xương, biến xương thành đá." khi chạy lại `tts` (không đổi chữ EN).
+
+## Học
+
+> Bốn ô: "không chỉ khủng long" (cái gì thành hoá thạch, sửa `only_dinosaurs_fossils`), rồi ba cách hoá thạch hình thành ứng với ba ý chính: hoá thành đá, dấu in, trong hổ phách.
+> SK-063: ô Phân huỷ (`explore_decay`) gộp vào ô Hoá thành đá (ví dụ một, hai); hình vẽ khung một của bộ "Mặt cắt lòng đất" chuyển sang thẻ `q4_decay` (hình gốc) và từ `decay`. Ô Trầm tích (`explore_sediment`) giữ key và hình (khung hai), đổi tên ô và câu. Ô Trong hổ phách mới, nhận ý chính một của bài chín cũ.
+> Bộ "Mặt cắt lòng đất" vẫn có gốc ở bài này; bài bốn mới vẽ thêm ba khung cùng nét (câu q5 bài bốn).
+
+### explore
+id: 1753f391-cc6f-4680-bec3-01f846474465
+type: explore_groups
+version: 2
+prompt.en: Tap each picture
+prompt.vi: Chạm từng hình
+complete_when: all_seen
+
+#### group explore_not_dino
+label.en: Not just dinosaurs
+label.vi: Không chỉ khủng long
+color: gi_dong
+sentence.en: Shells, fish, plants and insects can become fossils too.
+sentence.vi: Vỏ sò, cá, cây, côn trùng cũng thành được hoá thạch.
+image.brief: [ảnh] Một phiến đá có rất nhiều vỏ sò hoá thạch nằm sát nhau, chụp thẳng gần vừa; mẫu vật trong bảo tàng hay bộ sưu tập; không có nhãn mẫu vật, thước đo, tay người hay chữ. Câu q4 dùng lại ảnh này (hình câu hỏi). Từ khoá tìm ảnh (EN): fossil shells in rock slab
+image.alt.en: Many shells in a slab of rock
+image.alt.vi: Nhiều vỏ sò trong một phiến đá
+examples.1.en: seashells
+examples.1.vi: vỏ sò
+examples.2.en: fish
+examples.2.vi: cá
+examples.3.en: fern leaves
+examples.3.vi: lá dương xỉ
+examples.4.en: insects
+examples.4.vi: côn trùng
+
+#### group explore_sediment
+label.en: Turned to rock
+label.vi: Hoá thành đá
+color: cham
+sentence.en: Mud buries bones and shells. Minerals slowly turn them to rock.
+sentence.vi: Bùn vùi lấp xương và vỏ. Chất khoáng dần biến chúng thành đá.
+image.brief: [hình vẽ] Bộ "Mặt cắt lòng đất", khung hai: cùng chỗ đáy biển ở khung một, nhìn cắt ngang lòng đất; chiếc vỏ xoắn nằm dưới nhiều lớp bùn cát màu khác nhau chồng lên nhau (nâu, xám, vàng nhạt), lớp dưới cùng đậm màu và trông rắn như đá; không có chữ, không có mũi tên. Câu q4 (thẻ `q4_layers`) và từ `pressure` dùng lại hình này.
+image.alt.en: Layers of mud and sand over a shell
+image.alt.vi: Nhiều lớp bùn cát phủ lên chiếc vỏ
+examples.1.en: soft parts decay first
+examples.1.vi: phần mềm phân huỷ trước
+examples.2.en: sediment covers the hard parts
+examples.2.vi: trầm tích phủ lên phần cứng
+examples.3.en: minerals in water fill every gap
+examples.3.vi: chất khoáng trong nước lấp đầy từng khe
+examples.4.en: wood can turn to rock, too
+examples.4.vi: gỗ cũng có thể hoá thành đá
+> SK-063: ô đổi tên từ "Sediment" · "Trầm tích" sang "Turned to rock" · "Hoá thành đá" (ý chính một), gộp ô Phân huỷ cũ và ô "Filled with minerals" của bài chín cũ. Câu hai câu, mỗi câu tối đa mười từ. Gợi ý câu q2 không còn trỏ tên ô này. Không dùng tên "đá trầm tích" ở đây (bài bốn để tên đó ở từ đọc thêm).
+> [CẦN KIỂM] Chất khoáng trong nước ngấm vào, thay dần phần xương, vỏ, gỗ (gỗ hoá đá); chỉ một phần rất nhỏ sinh vật thành hoá thạch.
+
+#### group explore_imprint
+label.en: Imprint
+label.vi: Dấu in
+color: do_son
+sentence.en: Some fossils are just a shape pressed into rock.
+sentence.vi: Có hoá thạch chỉ là một hình in lên đá.
+image.brief: [hình vẽ] Đôi bàn tay trẻ em (chỉ thấy tay) vừa nhấc một vỏ ốc lên khỏi miếng đất nặn màu be, trên đất nặn còn in rõ hình vỏ ốc; nền bàn trơn; không vẽ mặt, không có chữ. Đây là thí nghiệm ở nhà của bài (mục Thí nghiệm ở nhà ở `_topic.md`).
+image.alt.en: Hands pressing a shell into play dough
+image.alt.vi: Đôi tay ấn vỏ ốc vào đất nặn
+examples.1.en: press a shell into play dough
+examples.1.vi: ấn vỏ ốc vào đất nặn
+examples.2.en: a leaf shape in rock
+examples.2.vi: hình chiếc lá trên đá
+examples.3.en: a feather shape in rock
+examples.3.vi: hình chiếc lông chim trên đá
+examples.4.en: a footprint in rock
+examples.4.vi: dấu chân trên đá
+> Ô này dạy "dấu in" và ví dụ "hình chiếc lá trên đá", ý được ôn ở bài tám w1 cũ (nay không còn; bảng Khởi động mới). Ví dụ bốn nhắc dấu chân khủng long của *Khủng long* bài ba, không dạy lại.
+
+#### group explore_amber
+label.en: In amber
+label.vi: Trong hổ phách
+color: vang_hoe
+sentence.en: Sticky resin traps a small animal, then hardens into amber.
+sentence.vi: Nhựa cây dính giữ chặt con vật nhỏ, rồi cứng dần thành hổ phách.
+image.brief: [ảnh] Một con côn trùng nhỏ (ruồi hay muỗi) nằm trong miếng hổ phách vàng trong đã đánh bóng, chụp gần trên nền trơn; hổ phách vùng biển Ban-tích hay nguồn khác, **không lấy hổ phách Myanmar**; không có nhãn, thước đo, giá tiền hay chữ; không phải đồ trang sức. Designer dùng lại nguồn ảnh `tray_amber_insect` của bài lưu kho `09-nhieu-cach-tao-thanh-hoa-thach.md` nếu đã có. Món Chơi `tray_amber_insect` dùng lại ảnh này. Từ khoá tìm ảnh (EN): insect in Baltic amber
+image.alt.en: An insect in amber
+image.alt.vi: Côn trùng trong hổ phách
+examples.1.en: resin drips down a tree
+examples.1.vi: nhựa chảy trên thân cây
+examples.2.en: a small insect gets stuck
+examples.2.vi: con côn trùng nhỏ bị dính lại
+examples.3.en: the resin slowly hardens
+examples.3.vi: nhựa cứng dần lại
+examples.4.en: it takes millions of years
+examples.4.vi: phải mất hàng triệu năm
+> SK-063: ô mới, nhận ô "Amber" của bài chín cũ (ảnh chụp thay hình vẽ hai khung của bài đó, để ô Học không cần hình vẽ mới). [CẦN KIỂM] Nhựa cây cứng lại thành hổ phách qua hàng triệu năm.
+
+### new_words
+id: 322f7738-e564-47ad-a852-ca5abd231138
+type: word_list
+version: 2
+title.en: New words
+title.vi: Từ mới
+term_keys: sediment, decay, imprint, amber
+> SK-063: thêm `amber` (từ core của bài chín cũ). Bốn từ core, đúng giới hạn Discoverer.
+
+## Chơi
+
+> SK-063: kệ đổi thành "Tìm ba cách hoá thạch hình thành" (ba ý chính): một hoá thạch hoá thành đá, một dấu in, một con vật trong hổ phách. Không chọn thứ còn mới. Ý "không chỉ khủng long" vẫn có ở kệ: không món nào là khủng long.
+> - Giữ năm món cũ: cúc đá, hình lá dương xỉ, hình chiếc lá (món đúng); vỏ ốc trên cát, lá khô vừa rụng (món bẫy). Thêm: khúc gỗ hoá đá, côn trùng trong hổ phách, nhện trong hổ phách (món đúng); mật ong (món bẫy, vàng óng và dính như nhựa cây). Bỏ: vỏ sò trong đá, cá in trên đá, chuồn chuồn in trên đá, cá khô.
+> - Mỗi món bẫy giống một nhóm: vỏ ốc trên cát (giống vỏ hoá đá), lá khô (giống dấu lá), mật ong (giống hổ phách). Bé phải hỏi "thứ này đã thành hoá thạch chưa".
+> - Nhãn món tả vật, không có chữ "fossil" · "hoá thạch". Cả kệ là ảnh chụp. Hổ phách không lấy nguồn Myanmar.
+
+### tray
+id: 8d88ffd4-8581-4ea9-af52-d8bd1855bd6b
+type: build_tray
+version: 2
+prompt.en: Find three ways fossils form
+prompt.vi: Tìm ba cách hoá thạch hình thành
+capacity: 3
+success_when: all_required_and_no_limit
+messages.start.en: Find one fossil for each way.
+messages.start.vi: Em tìm một hoá thạch cho mỗi cách nhé.
+messages.full.en: No more room! Tap one to take it off.
+messages.full.vi: Hết chỗ rồi! Em chạm vào để bỏ ra nhé.
+messages.balanced.en: Great! Rock, imprints and amber can all keep fossils.
+messages.balanced.vi: Tuyệt! Đá, dấu in và hổ phách đều giữ được hoá thạch.
+messages.has_limited.en: That is new, not a fossil from long ago.
+messages.has_limited.vi: Thứ đó còn mới, không phải hoá thạch từ rất lâu.
+messages.missing.tray_rock_group.en: You still need something turned to rock.
+messages.missing.tray_rock_group.vi: Em còn thiếu một thứ đã hoá thành đá.
+messages.missing.tray_imprint_group.en: You still need an imprint in rock.
+messages.missing.tray_imprint_group.vi: Em còn thiếu một dấu in trên đá.
+messages.missing.tray_amber_group.en: You still need an animal in amber.
+messages.missing.tray_amber_group.vi: Em còn thiếu một con vật trong hổ phách.
+
+#### group tray_rock_group
+label.en: Turned to rock
+label.vi: Hoá thành đá
+color: cham
+role: required
+
+#### group tray_imprint_group
+label.en: Imprints
+label.vi: Dấu in
+color: do_son
+role: required
+
+#### group tray_amber_group
+label.en: In amber
+label.vi: Trong hổ phách
+color: vang_hoe
+role: required
+
+#### group tray_not_fossils
+label.en: Not fossils
+label.vi: Không phải hoá thạch
+color: nau_dat
+role: limit
+
+#### item tray_ammonite
+label.en: Spiral shell in rock
+label.vi: Vỏ xoắn trong đá
+group: tray_rock_group
+image.brief: [ảnh] Một con cúc đá hoá thạch nguyên vẹn, vỏ xoắn ốc có gân rõ, còn nằm trong một mảng đá xám, chụp thẳng trên nền trơn; mẫu vật bảo tàng, không có nhãn mẫu vật, thước đo hay chữ. Hình gốc của bảng Hình dùng chung; bài lưu kho *Mary Anning* dùng lại. Từ khoá tìm ảnh (EN): ammonite fossil specimen
+image.alt.en: A spiral shell in rock
+image.alt.vi: Vỏ xoắn trong đá
+> [CẦN KIỂM] Cúc đá là con vật biển có vỏ xoắn, sống cùng thời khủng long; vỏ hoá thạch thường được chất khoáng lấp đầy.
+
+#### item tray_honey
+label.en: Honey
+label.vi: Mật ong
+group: tray_not_fossils
+image.brief: [ảnh] Mật ong vàng óng đang chảy từ một cái muỗng gỗ xuống, chụp gần trên nền trơn; không có lọ có nhãn, không có tay, không có chữ. Từ khoá tìm ảnh (EN): honey dripping wooden dipper
+image.alt.en: Golden honey dripping
+image.alt.vi: Mật ong vàng óng đang chảy
+> SK-063: món bẫy mới thay cá khô; mật ong vàng, dính như nhựa cây, nên giống nhóm "Trong hổ phách".
+
+#### item tray_leaf_fossil
+label.en: Fern shape in rock
+label.vi: Hình lá dương xỉ trên đá
+group: tray_imprint_group
+image.brief: [ảnh] Dấu một chiếc lá dương xỉ in rõ trên mặt phiến đá xám đen, chụp thẳng từ trên xuống; mẫu vật bảo tàng, không có nhãn mẫu vật, thước đo hay chữ. Hình gốc của bảng Hình dùng chung (bài lưu kho *Nhiều cách tạo thành hoá thạch* dùng lại); từ `imprint` dùng lại ảnh này. Từ khoá tìm ảnh (EN): fern leaf fossil imprint rock
+image.alt.en: A fern shape in rock
+image.alt.vi: Hình lá dương xỉ trên đá
+
+#### item tray_stone_wood
+label.en: Wood turned to rock
+label.vi: Gỗ hoá thành đá
+group: tray_rock_group
+image.brief: [ảnh] Một khúc gỗ hoá đá nằm ngoài trời, thấy rõ vân gỗ và vòng tuổi nhưng màu và mặt như đá, chụp chéo gần vừa; không có người, không có biển, rào hay chữ. Designer dùng lại nguồn ảnh `tray_stone_wood` của bài lưu kho `09-nhieu-cach-tao-thanh-hoa-thach.md` nếu đã có. Từ khoá tìm ảnh (EN): petrified wood log
+image.alt.en: A log turned to rock
+image.alt.vi: Khúc gỗ hoá thành đá
+> [CẦN KIỂM] Gỗ hoá đá: chất khoáng trong nước ngấm vào, thay dần phần gỗ.
+
+#### item tray_shell
+label.en: Seashell on the sand
+label.vi: Vỏ ốc biển trên cát
+group: tray_not_fossils
+image.brief: Dùng lại hình `tray_shell` ở bài `be-mat-trai-dat/nui-lua`. Từ khoá tìm ảnh (EN): seashell white sand
+image.alt.en: A seashell on the sand
+image.alt.vi: Vỏ ốc biển trên cát
+
+#### item tray_amber_insect
+label.en: Insect in amber
+label.vi: Côn trùng trong hổ phách
+group: tray_amber_group
+image.brief: Dùng lại hình `explore_amber`. Từ khoá tìm ảnh (EN): insect in Baltic amber
+image.alt.en: An insect in amber
+image.alt.vi: Côn trùng trong hổ phách
+
+#### item tray_leaf_print
+label.en: Leaf shape in rock
+label.vi: Hình chiếc lá trên đá
+group: tray_imprint_group
+image.brief: [ảnh] Dấu một chiếc lá bản rộng (ví dụ lá bạch quả) in trên phiến đá màu nâu nhạt, thấy rõ gân lá, chụp thẳng từ trên xuống; khác ảnh lá dương xỉ; không có nhãn, thước đo hay chữ. Từ khoá tìm ảnh (EN): leaf fossil imprint rock ginkgo
+image.alt.en: A leaf shape in rock
+image.alt.vi: Hình chiếc lá trên đá
+
+#### item tray_dry_leaf
+label.en: Dry fallen leaf
+label.vi: Lá khô vừa rụng
+group: tray_not_fossils
+image.brief: [ảnh] Một chiếc lá khô màu nâu vàng vừa rụng nằm trên mặt đất, chụp thẳng từ trên xuống, cùng góc chụp với ảnh lá in trên đá; không có người, không có chữ. Từ khoá tìm ảnh (EN): dry fallen leaf on ground top view
+image.alt.en: A dry fallen leaf
+image.alt.vi: Chiếc lá khô vừa rụng
+
+#### item tray_amber_spider
+label.en: Spider in amber
+label.vi: Nhện trong hổ phách
+group: tray_amber_group
+image.brief: [ảnh] Một con nhện nhỏ nằm trong miếng hổ phách vàng trong, chụp gần trên nền trơn; không lấy hổ phách Myanmar; không có nhãn, thước đo, giá tiền hay chữ. Designer dùng lại nguồn ảnh `tray_amber_spider` của bài lưu kho `09-nhieu-cach-tao-thanh-hoa-thach.md` nếu đã có. Từ khoá tìm ảnh (EN): spider in amber
+image.alt.en: A spider in amber
+image.alt.vi: Nhện trong hổ phách
+
+## Quiz
+
+> Sáu câu, dễ tới khó. DOK q1 tới q6: 1, 1, 2, 2, 2, 3. Năm format: `single_choice` (q1, q5), `fill_blank_bank` (q2), `multi_choice` (q3, ba đáp án đúng), `order_sequence` (q4, `version` 2), `true_false` (q6). Mọi câu có hình ở câu hỏi; mọi lựa chọn, thẻ có hình; một câu một kiểu hình.
+> SK-063: q1, q2, q3, q4, q6 giữ chữ (q2 đổi gợi ý vì ô Trầm tích đổi tên; q4 thẻ `q4_decay` nay là hình gốc). Câu q5 cũ (vỏ sò nào dễ thành hoá thạch nhất) thay bằng câu về hổ phách (ý chính ba), giữ id. Ý "vùi lấp nhanh thì dễ thành hoá thạch" của câu q5 cũ vẫn có ở câu q4 và ô Hoá thành đá.
+
+### q1
+id: b8cb0a4d-af31-4b43-be79-e2b33150a43a
+format: single_choice
+version: 1
+dok: 1
+prompt.en: Which one is a fossil?
+prompt.vi: Cái nào là hoá thạch?
+image.brief: Dùng lại hình `q2_museum` ở bài `khung-long/hoa-thach-ke-chuyen-khung-long`. Từ khoá tìm ảnh (EN): natural history museum gallery interior display cases
+image.alt.en: Inside a museum
+image.alt.vi: Bên trong bảo tàng
+hint.en: Remember the three groups in today's game.
+hint.vi: Em nhớ lại ba nhóm ở trò chơi hôm nay nhé.
+explanation_correct.en: A dragonfly's thin wings can leave a print in rock.
+explanation_correct.vi: Cánh mỏng của chuồn chuồn cũng in lại được trên đá.
+explanation_wrong.en: The dragonfly shape has turned to rock.
+explanation_wrong.vi: Hình chuồn chuồn đã hoá thành đá.
+> DOK 1: nhận ra hoá thạch. Câu phân loại: nhãn và `alt` tả vật, không có chữ "fossil" · "hoá thạch". Ba hình là hình vẽ cùng nét, nhìn từ trên xuống.
+
+#### option q1_shell
+correct: false
+feedback.en: This shell on the sand is new, not rock.
+feedback.vi: Vỏ ốc trên cát còn mới, chưa hoá đá.
+label.en: seashell on the sand
+label.vi: vỏ ốc biển trên cát
+image.brief: [hình vẽ] Một vỏ ốc biển xoắn màu kem có vân nâu nằm trên cát trắng, vẽ thẳng từ trên xuống, cùng nét và cùng góc với hai hình kia của câu; không có tay người, không có chữ.
+image.alt.en: A seashell on the sand
+image.alt.vi: Vỏ ốc biển trên cát
+
+#### option q1_insect
+correct: true
+label.en: dragonfly shape in rock
+label.vi: hình chuồn chuồn trên đá
+image.brief: [hình vẽ] Dấu một con chuồn chuồn hoá thạch in trên phiến đá màu kem, thấy rõ bốn cánh và thân dài, vẽ thẳng từ trên xuống, cùng nét hai hình kia của câu; không có nhãn, thước hay chữ.
+image.alt.en: A dragonfly shape in rock
+image.alt.vi: Hình chuồn chuồn trên đá
+
+#### option q1_mud_print
+correct: false
+feedback.en: A print in wet mud has not turned to rock.
+feedback.vi: Dấu lá trên bùn ướt chưa hoá thành đá.
+label.en: leaf print in wet mud
+label.vi: dấu lá trên bùn ướt
+image.brief: [hình vẽ] Dấu một chiếc lá in rõ trên mặt bùn ướt màu nâu, còn bóng nước, vẽ thẳng từ trên xuống, cùng nét và cùng góc với hai hình kia; không có chiếc lá nằm trên bùn, không có dấu chân, người hay chữ.
+image.alt.en: A leaf print in wet mud
+image.alt.vi: Dấu lá trên bùn ướt
+
+### q2
+id: 1f2a5c65-38e9-4b31-b0d5-93ecc5a8203b
+format: fill_blank_bank
+version: 2
+dok: 1
+prompt.en: Pick the missing word
+prompt.vi: Chọn từ còn thiếu
+image.brief: Dùng lại hình `q1_mud` ở bài `khung-long/hoa-thach-ke-chuyen-khung-long`. Từ khoá tìm ảnh (EN): wet brown mud texture close up
+image.alt.en: Wet brown mud
+image.alt.vi: Bùn nâu ướt
+sentence.en: Mud and sand that settle in layers are called {1}.
+sentence.vi: Bùn cát lắng thành từng lớp gọi là {1}.
+answers: q2_sediment
+hint.en: Remember the layers in today's pictures.
+hint.vi: Em nhớ lại những lớp bùn cát trong hình bài học nhé.
+explanation_correct.en: Sediment settles in layers and slowly buries things.
+explanation_correct.vi: Trầm tích lắng thành từng lớp và dần vùi lấp mọi thứ.
+explanation_wrong.en: Sediment is mud and sand settling in layers.
+explanation_wrong.vi: Trầm tích là bùn cát lắng thành từng lớp.
+> DOK 1: nhớ lại ví dụ hai ô Hoá thành đá và từ `sediment`. Câu không có gốc từ "sediment". Gợi ý giữ chữ cũ (không gọi tên ô); ô nay tên "Turned to rock", không trùng nhãn đáp án. Hai thẻ sai có sức hút: "soil" · "đất", "lava" · "dung nham". Ba thẻ là ảnh chụp.
+
+#### bank q2_sediment
+label.en: sediment
+label.vi: trầm tích
+image.brief: [ảnh] Một vách đất ven sông hay ven biển thấy rõ nhiều lớp bùn, cát mỏng màu khác nhau nằm chồng lên nhau, chụp thẳng gần vừa; không có người, không có chữ. Từ `sediment` dùng lại ảnh này. Từ khoá tìm ảnh (EN): sediment layers riverbank close up
+image.alt.en: Layers of mud and sand
+image.alt.vi: Nhiều lớp bùn và cát
+
+#### bank q2_soil
+label.en: soil
+label.vi: đất
+feedback.en: Soil is the top layer where plants grow.
+feedback.vi: Đất là lớp trên cùng, nơi cây mọc.
+image.brief: Dùng lại hình `tray_red_soil` ở bài `be-mat-trai-dat/nui-lua`. Từ khoá tìm ảnh (EN): red soil field Vietnam basalt
+image.alt.en: Red soil in a field
+image.alt.vi: Đất đỏ trên ruộng
+
+#### bank q2_lava
+label.en: lava
+label.vi: dung nham
+feedback.en: Lava is hot melted rock from a volcano.
+feedback.vi: Dung nham là đá nóng chảy từ núi lửa.
+image.brief: Dùng lại hình `q4_slope` ở bài `be-mat-trai-dat/nui-lua`. Từ khoá tìm ảnh (EN): lava flow volcano slope
+image.alt.en: Red-hot lava on a volcano
+image.alt.vi: Dung nham đỏ rực trên sườn núi lửa
+
+### q3
+id: 3005c910-c025-4365-8a0b-2d70d9f704f2
+format: multi_choice
+version: 1
+dok: 2
+prompt.en: Which ones can become fossils?
+prompt.vi: Những thứ nào có thể thành hoá thạch?
+instruction.en: Pick all the right answers.
+instruction.vi: Chọn tất cả đáp án đúng
+image.brief: Dùng lại hình `q2_rice` ở bài `khung-long/trai-dat-rat-lau-ve-truoc`. Từ khoá tìm ảnh (EN): green rice paddy field Vietnam wide view
+image.alt.en: A green rice field
+image.alt.vi: Ruộng lúa xanh
+hint.en: Think beyond dinosaurs. What else lived long ago?
+hint.vi: Em nghĩ rộng hơn khủng long nhé. Còn những gì từng sống thời xa xưa?
+explanation_correct.en: Living things of many kinds can leave fossils.
+explanation_correct.vi: Nhiều loại sinh vật đều có thể để lại hoá thạch.
+explanation_wrong.en: The fern, the dragonfly and the fish were alive.
+explanation_wrong.vi: Cây dương xỉ, chuồn chuồn và cá đều từng sống.
+> DOK 2: phân loại sinh vật đang sống mà bé chưa gặp trong bài hôm nay; ba đáp án đúng. Khủng long đồ chơi trông giống khủng long nhất, nhưng không thể thành hoá thạch (đồ nhựa, chưa từng sống: phần còn lại của ý "chỉ những gì từng sống" của bài chín cũ). Bốn hình dùng lại ảnh của *Khủng long*, cùng là ảnh chụp.
+
+#### option q3_toy
+correct: false
+feedback.en: A toy dinosaur is plastic and was never alive.
+feedback.vi: Khủng long đồ chơi bằng nhựa, chưa từng sống.
+label.en: toy dinosaur
+label.vi: khủng long đồ chơi
+image.brief: Dùng lại hình `q6` ở bài `khung-long/trai-dat-rat-lau-ve-truoc`. Từ khoá tìm ảnh (EN): plastic toy dinosaur on table
+image.alt.en: A toy dinosaur on a table
+image.alt.vi: Khủng long đồ chơi trên bàn
+
+#### option q3_fern
+correct: true
+label.en: fern
+label.vi: cây dương xỉ
+image.brief: Dùng lại hình `tray_fern` ở bài `khung-long/trai-dat-rat-lau-ve-truoc`. Từ khoá tìm ảnh (EN): fern plant close up forest floor
+image.alt.en: A fern
+image.alt.vi: Cây dương xỉ
+
+#### option q3_dragonfly
+correct: true
+label.en: dragonfly
+label.vi: con chuồn chuồn
+image.brief: Dùng lại hình `tray_dragonfly` ở bài `khung-long/trai-dat-rat-lau-ve-truoc`. Từ khoá tìm ảnh (EN): dragonfly perched on stem side view
+image.alt.en: A dragonfly
+image.alt.vi: Con chuồn chuồn
+
+#### option q3_fish
+correct: true
+label.en: fish
+label.vi: con cá
+image.brief: Dùng lại hình `q1_fish` ở bài `khung-long/khung-long-la-gi`. Từ khoá tìm ảnh (EN): common carp side view
+image.alt.en: A fish
+image.alt.vi: Con cá
+
+### q4
+id: c1357c03-7311-4e3e-98e1-dca86334267b
+format: order_sequence
+version: 2
+dok: 2
+prompt.en: How does a shell become a fossil?
+prompt.vi: Vỏ ốc thành hoá thạch ra sao?
+image.brief: Dùng lại hình `explore_not_dino`. Từ khoá tìm ảnh (EN): fossil shells in rock slab
+image.alt.en: Many shells in a slab of rock
+image.alt.vi: Nhiều vỏ sò trong một phiến đá
+answer: q4_snail, q4_decay, q4_layers, q4_found
+hint.en: Find the first step, then the next one.
+hint.vi: Em tìm bước đầu tiên, rồi bước tiếp theo nhé.
+explanation_correct.en: The shell lies under layers for a very long time.
+explanation_correct.vi: Vỏ nằm dưới các lớp rất lâu rồi mới hoá đá.
+explanation_wrong.en: The body decays, layers cover the shell, then someone digs.
+explanation_wrong.vi: Thân mềm phân huỷ, bùn phủ lên, rồi người ta đào thấy.
+> DOK 2: xếp thứ tự các bước của cách "hoá thành đá". Bốn thẻ bộ "Mặt cắt lòng đất". Thẻ trong file không theo thứ tự đúng. `order_sequence` không có `feedback`; app đọc `hint`.
+
+#### item q4_layers
+label.en: layers press it into rock
+label.vi: các lớp đè lên ép thành đá
+image.brief: Dùng lại hình `explore_sediment`.
+image.alt.en: Layers of mud and sand over a shell
+image.alt.vi: Nhiều lớp bùn cát phủ lên chiếc vỏ
+
+#### item q4_snail
+label.en: a snail on the sea floor
+label.vi: con ốc nằm trên đáy biển
+image.brief: [hình vẽ] Bộ "Mặt cắt lòng đất", khung không: đáy biển nước xanh nhạt, một con ốc biển còn nguyên thân mềm (thấy phần thân thò khỏi miệng vỏ) nằm yên trên lớp bùn mịn, cùng chỗ và cùng nét với khung một; không có con vật nào ăn nó, không có chữ, không có mũi tên.
+image.alt.en: A sea snail on the sea floor
+image.alt.vi: Con ốc biển dưới đáy biển
+
+#### item q4_decay
+label.en: its soft body decays away
+label.vi: phần thân mềm của nó phân huỷ
+image.brief: [hình vẽ] Bộ "Mặt cắt lòng đất", khung một: đáy biển nước xanh nhạt, một chiếc vỏ ốc biển xoắn đã rỗng (phần thân mềm không còn) nằm trên lớp bùn mịn màu nâu xám, vài cọng rong nhỏ; nhìn ngang như một lát cắt; không có con vật sống, không có xác con vật, không có chữ, không có mũi tên. Từ `decay` dùng lại hình này.
+image.alt.en: An empty shell on the sea floor
+image.alt.vi: Chiếc vỏ rỗng dưới đáy biển
+> SK-063: hình gốc chuyển từ ô Học `explore_decay` (đã gộp) sang thẻ này; cùng một hình vẽ designer đã làm 11/11. Designer đổi key trong file chọn ảnh từ `explore_decay` sang `q4_decay`.
+
+#### item q4_found
+label.en: a fossil hunter finds it
+label.vi: người săn hoá thạch tìm thấy nó
+image.brief: [hình vẽ] Bộ "Mặt cắt lòng đất", khung bốn: rất lâu sau, vách đá nhiều lớp trên bờ biển, chiếc vỏ xoắn đã hoá đá lộ ra giữa một lớp đá; một bàn tay người lớn (chỉ thấy tay và tay áo) cầm chổi nhỏ chải đá quanh vỏ; không vẽ mặt, không có chữ.
+image.alt.en: A hand brushing a shell in rock
+image.alt.vi: Bàn tay chải đá quanh chiếc vỏ
+
+### q5
+id: 16993a13-9b29-43e7-8b05-3702f85e1f1b
+format: single_choice
+version: 2
+dok: 2
+prompt.en: Which ant is most likely to become a fossil?
+prompt.vi: Con kiến nào dễ thành hoá thạch nhất?
+image.brief: [hình vẽ] Một con kiến đen nhỏ đứng trên nền kem trơn, vẽ nghiêng, gần như thật, cùng nét với ba hình lựa chọn; không có chữ.
+image.alt.en: A small black ant
+image.alt.vi: Con kiến đen nhỏ
+hint.en: Think what could keep it from rotting.
+hint.vi: Em nghĩ xem điều gì giữ cho nó khỏi mục nhé.
+explanation_correct.en: Resin seals it in, then slowly hardens into amber.
+explanation_correct.vi: Nhựa cây bọc kín, rồi dần cứng lại thành hổ phách.
+explanation_wrong.en: Ants stuck in resin can end up in amber.
+explanation_wrong.vi: Kiến dính trong nhựa cây có thể nằm lại trong hổ phách.
+> Sửa 22/11 (cảnh báo `age_words_en`): bỏ chữ "tree" cho câu EN dưới mười từ; câu VI giữ. Chạy lại `tts` cho chuỗi EN.
+> SK-063: câu mới thay câu q5 cũ, giữ id; áp ý chính ba vào ba tình huống mới (khuôn "most likely" như câu q5 cũ). Mật ong có sức hút (vàng, dính như nhựa cây). Ba hình vẽ cùng nét, cùng cỡ con kiến, chỉ khác chỗ con kiến ở.
+> [CẦN KIỂM] Mật ong không cứng lại thành hổ phách; côn trùng chết ngoài trời phân huỷ nhanh.
+
+#### option q5_leaf
+correct: false
+feedback.en: Out in the open, its soft body soon decays.
+feedback.vi: Ở ngoài trời, thân mềm của kiến sớm phân huỷ.
+label.en: walking on a leaf
+label.vi: đang bò trên lá
+image.brief: [hình vẽ] Một con kiến đen nhỏ bò trên chiếc lá xanh, vẽ gần, cùng nét với hai hình kia; nền kem trơn; không có chữ.
+image.alt.en: An ant on a green leaf
+image.alt.vi: Con kiến trên chiếc lá xanh
+
+#### option q5_resin
+correct: true
+label.en: stuck in tree resin
+label.vi: dính trong nhựa cây
+image.brief: [hình vẽ] Một con kiến đen nhỏ mắc trong giọt nhựa cây vàng óng đang chảy trên thân cây, vẽ gần, cùng nét với hai hình kia; không có chữ.
+image.alt.en: An ant in a drop of tree resin
+image.alt.vi: Con kiến trong giọt nhựa cây
+
+#### option q5_honey
+correct: false
+feedback.en: Honey never hardens into amber.
+feedback.vi: Mật ong không cứng lại thành hổ phách.
+label.en: in a jar of honey
+label.vi: trong lọ mật ong
+image.brief: [hình vẽ] Một con kiến đen nhỏ trong lọ thuỷ tinh đựng mật ong vàng, lọ không có nhãn, vẽ gần, cùng nét với hai hình kia; nền kem trơn; không có chữ.
+image.alt.en: An ant in a jar of honey
+image.alt.vi: Con kiến trong lọ mật ong
+
+### q6
+id: 45b5e026-2d9a-4b52-bd1f-e601c78c09c5
+format: true_false
+version: 1
+dok: 3
+misconception: only_dinosaurs_fossils
+prompt.en: Is Na right?
+prompt.vi: Na nói đúng không?
+instruction.en: Challenge: check Na's idea
+instruction.vi: Thử thách: kiểm tra ý của Na
+statement.en: Snails are not dinosaurs, so they cannot become fossils.
+statement.vi: Ốc không phải khủng long, nên không thể thành hoá thạch.
+speaker: na
+labels.true.en: Yes
+labels.true.vi: Na đúng
+labels.false.en: No
+labels.false.vi: Na chưa đúng
+answer: false
+image.brief: [ảnh] Một con ốc sên đang bò trên chiếc lá xanh sau mưa, chụp gần; không có người, không có chữ. Từ khoá tìm ảnh (EN): snail crawling on leaf
+image.alt.en: A snail on a leaf
+image.alt.vi: Con ốc sên trên chiếc lá
+hint.en: What kinds of fossils did you find today?
+hint.vi: Hôm nay em đã tìm thấy những loại hoá thạch nào?
+explanation_correct.en: Many fossils are shells of sea animals.
+explanation_correct.vi: Nhiều hoá thạch là vỏ của con vật biển.
+explanation_wrong.en: A snail's hard shell can become a fossil, too.
+explanation_wrong.vi: Vỏ ốc cứng cũng có thể thành hoá thạch.
+feedback_true.en: A snail's hard shell can be buried in mud.
+feedback_true.vi: Vỏ ốc cứng cũng có thể bị bùn vùi kín.
+> DOK 3: bắt lỗi một lập luận ("không phải khủng long nên không thành hoá thạch") về một con vật mới (ốc sên trên cạn). Bé áp ô Không chỉ khủng long và ô Hoá thành đá. Đáp án Sai.
+> [CẦN KIỂM] Vỏ ốc sên trên cạn cũng có thể thành hoá thạch (biên tập nhớ có hoá thạch ốc cạn).
+
+## Từ vựng
+
+### sediment
+id: 090e6518-e720-41fd-8a96-24995173d4aa
+tier: core
+term.en: sediment
+term.vi: trầm tích
+example.en: Sediment slowly covered the shell.
+example.vi: Trầm tích dần phủ kín chiếc vỏ.
+image.brief: Dùng lại hình `q2_sediment`. Từ khoá tìm ảnh (EN): sediment layers riverbank close up
+image.alt.en: Layers of mud and sand
+image.alt.vi: Nhiều lớp bùn và cát
+
+### decay
+id: 0e0983ac-1a70-4f66-be20-4cfed3927856
+tier: core
+term.en: decay
+term.vi: phân huỷ
+example.en: Fallen leaves decay on the ground.
+example.vi: Lá rụng phân huỷ dần trên mặt đất.
+image.brief: Dùng lại hình `q4_decay`.
+image.alt.en: An empty shell on the sea floor
+image.alt.vi: Chiếc vỏ rỗng dưới đáy biển
+
+### imprint
+id: 14c4f2e5-a7b1-427e-8cf5-c848786ac90b
+tier: core
+term.en: imprint
+term.vi: dấu in
+example.en: The fern left an imprint in the rock.
+example.vi: Lá dương xỉ để lại dấu in trên đá.
+image.brief: Dùng lại hình `tray_leaf_fossil`. Từ khoá tìm ảnh (EN): fern leaf fossil imprint rock
+image.alt.en: A fern shape in rock
+image.alt.vi: Hình lá dương xỉ trên đá
+
+### amber
+id: 630a848a-e29a-407a-878a-0fd7edffa9c9
+tier: core
+term.en: amber
+term.vi: hổ phách
+example.en: Amber is tree resin that hardened long ago.
+example.vi: Hổ phách là nhựa cây đã cứng lại từ rất lâu.
+image.brief: [ảnh] Nhiều mẩu hổ phách vùng biển Ban-tích nhiều màu (vàng, cam, nâu), không có côn trùng bên trong, đặt trên nền đen, chụp gần; không lấy hổ phách Myanmar; không có nhãn, giá tiền hay chữ; không phải đồ trang sức. Designer dùng lại nguồn ảnh của từ `amber` ở bài lưu kho `09-nhieu-cach-tao-thanh-hoa-thach.md` nếu đã có. Từ khoá tìm ảnh (EN): amber pieces polished
+image.alt.en: Pieces of amber
+image.alt.vi: Mấy mẩu hổ phách
+> SK-063: từ core mới, nhận từ bài chín cũ (`id:` trống, mục mới trong bài này).
+
+### fossil
+id: 00bdd80e-81b9-40ad-aa03-11799f259a45
+tier: extra
+term.en: fossil
+term.vi: hoá thạch
+example.en: Mary Anning found sea reptile fossils in seaside cliffs.
+example.vi: Mary Anning đã tìm thấy hoá thạch bò sát biển ở vách đá ven biển.
+image.brief: [ảnh] Bộ xương bò sát biển hoá thạch (thằn lằn cá) nằm nguyên trong một phiến đá, trưng bày ở bảo tàng, chụp thẳng; không có nhãn, biển tên, thước đo, người hay chữ. Designer dùng lại nguồn ảnh `explore_finds` của bài lưu kho `10-mary-anning-nguoi-san-hoa-thach.md` nếu đã có. Từ khoá tìm ảnh (EN): ichthyosaur skeleton fossil museum
+image.alt.en: A sea reptile skeleton in rock
+image.alt.vi: Bộ xương bò sát biển trong đá
+> SK-063 bảng B: câu duy nhất về người tìm ra bộ xương bò sát biển (ý của bài lưu kho *Mary Anning*); câu ví dụ cũ "A fossil can be a shell, leaf or fish." nhường chỗ (ý đó đã có ở ô Không chỉ khủng long). Hình đổi từ `tray_ammonite` sang bộ xương bò sát biển cho khớp câu. Chạy lại `tts` cho hai chuỗi ví dụ. "Mary Anning" trong chuỗi VI cần dòng `READINGS` (đề xuất cũ ở `_topic.md`: "me-ri a-ninh", nghe thử rồi chốt).
+> [CẦN KIỂM] Mary Anning (khoảng năm một nghìn bảy trăm chín mươi chín tới năm một nghìn tám trăm bốn mươi bảy) tìm thấy bộ xương thằn lằn cá và bò sát biển cổ dài ở vách đá ven biển Lyme Regis, nước Anh. Chữ cho trẻ chỉ nói "bò sát biển", không nói tên loài.
+
+### pressure
+id: 5e58ae0f-9dbe-4e55-8a49-93cb48cd2ecf
+tier: extra
+term.en: pressure
+term.vi: sức ép
+example.en: The pressure of the layers turned mud into rock.
+example.vi: Sức ép của các lớp bên trên ép bùn thành đá.
+image.brief: Dùng lại hình `explore_sediment`.
+image.alt.en: Layers of mud and sand over a shell
+image.alt.vi: Nhiều lớp bùn cát phủ lên chiếc vỏ
+> Ôn có chủ ý: `pressure` là từ core ở bài bốn mới (SK-063). Dùng "sức ép", không dùng "áp lực".
+
+### resin
+id: d1547bd4-5dea-4d2d-bff8-587c86a4ae99
+tier: extra
+term.en: resin
+term.vi: nhựa cây
+example.en: Sticky resin drips down a pine tree.
+example.vi: Nhựa thông dính chảy xuống thân cây thông.
+image.brief: [ảnh] Những giọt nhựa thông vàng óng chảy trên vỏ một thân cây thông, chụp gần; không có côn trùng trong nhựa, không có người, không có chữ. Designer dùng lại nguồn ảnh của từ `resin` ở bài lưu kho `09-nhieu-cach-tao-thanh-hoa-thach.md` nếu đã có. Từ khoá tìm ảnh (EN): pine resin dripping tree trunk
+image.alt.en: Resin on a pine tree
+image.alt.vi: Nhựa thông trên thân cây
+> SK-063: từ đọc thêm mới (bài chín cũ để ở core). Bài tám câu w1 dùng lại hình này.
+
+### minerals
+id: 218ba122-c7c8-4a33-a8fb-1428be0a581c
+tier: extra
+term.en: minerals
+term.vi: chất khoáng
+example.en: Minerals in water can slowly turn wood to rock.
+example.vi: Chất khoáng trong nước có thể dần biến gỗ thành đá.
+image.brief: Dùng lại hình `tray_stone_wood`. Từ khoá tìm ảnh (EN): petrified wood log
+image.alt.en: A log turned to rock
+image.alt.vi: Khúc gỗ hoá thành đá
+> SK-063: từ đọc thêm mới, vì ý chính một dùng chữ "minerals" mà bài lưu kho *Thang độ cứng Mohs* (nơi từng dạy "mineral" · "khoáng vật") không còn. Dùng "chất khoáng" theo bảng Tên gọi (chất khoáng trong nước). Bài có tám từ vựng, đúng giới hạn.
+
+## Thưởng
+
+### ammonite_card
+id: bb15ff53-06b5-4785-80da-8325abd637b4
+set: rocks
+rarity: common
+name.en: Ammonite
+name.vi: Cúc đá
+tag.en: Sea animal
+tag.vi: Con vật biển
+fact.en: Ammonites lived in the sea in dinosaur times. Their curly shells became fossils.
+fact.vi: Cúc đá sống ở biển cùng thời khủng long. Vỏ xoắn của chúng đã thành hoá thạch.
+> [CẦN KIỂM] Cúc đá sống ở biển, tuyệt chủng cùng thời khủng long; tên "cúc đá" theo sách (bảng Tên gọi, bảng Bộ thẻ ở `_topic.md`).
+image.brief: [ảnh] Một con cúc đá hoá thạch được cắt đôi và đánh bóng mặt cắt, thấy rõ các ngăn nhỏ xếp xoắn ốc bên trong, chụp thẳng trên nền tối trơn; khác ảnh `tray_ammonite` (cúc đá nguyên con trong đá); không có nhãn, thước đo, giá tiền hay chữ; không phải đồ trang sức. Từ khoá tìm ảnh (EN): ammonite cut in half chambers polished
+image.alt.en: An ammonite cut in half
+image.alt.vi: Cúc đá cắt đôi
+> Thẻ giữ như trước. Thẻ `amber_insect_card` của bài chín cũ nằm lại ở bài lưu kho, không gộp sang (mỗi bài một thẻ; bộ `rocks` còn mười bốn thẻ, `_topic.md`).
+
+## Ghi chú cho hoạ sĩ
+
+- **SK-063 (22/11), hình đổi so với bản 11/11:**
+  - **Chuyển key (không vẽ lại):** hình vẽ khung một `explore_decay` → thẻ `q4_decay` (gốc), từ `decay` trỏ `q4_decay`.
+  - **Bỏ:** `tray_shells_rock`, `tray_fish_fossil`, `tray_insect_rock`, `tray_dried_fish` (kệ Chơi); ba hình vẽ câu q5 cũ (`q5_waves`, `q5_jar`, `q5_mud`) và ảnh vỏ nghêu hình câu q5 cũ.
+  - **Ảnh lấy nguồn bài lưu kho `09-nhieu-cach-tao-thanh-hoa-thach.md` (designer chép mục, đổi sang file chọn ảnh của bài này):** côn trùng trong hổ phách (`explore_amber`), nhện trong hổ phách (`tray_amber_spider`), gỗ hoá đá (`tray_stone_wood`), mẩu hổ phách (từ `amber`), nhựa thông (từ `resin`). Từ bài lưu kho `10-mary-anning-nguoi-san-hoa-thach.md`: bộ xương bò sát biển (từ `fossil`).
+  - **Ảnh mới:** mật ong đang chảy (`tray_honey`). **Hình tự vẽ mới (bốn):** con kiến (hình câu q5), kiến trên lá, kiến trong giọt nhựa cây, kiến trong lọ mật ong (ba lựa chọn q5, cùng nét).
+- **Loại hình:** kệ Chơi, ô Học (trừ ô Hoá thành đá, ô Dấu in), câu q2, q3, q6 là ảnh chụp; bộ "Mặt cắt lòng đất" (ô Hoá thành đá, câu q4), ô Dấu in, câu q1, câu q5 là hình tự vẽ. Một câu một loại hình. Hình không có chữ, không nhãn mẫu vật.
+- **Bộ "Mặt cắt lòng đất"** (gốc bài này; bài bốn mới vẽ thêm ba khung cùng nét): khung không `q4_snail`, khung một `q4_decay`, khung hai `explore_sediment`, khung bốn `q4_found`.
+- **Hổ phách:** không lấy nguồn Myanmar (`_topic.md`).
+- **Dùng lại trong bài:** `explore_not_dino` (hình câu q4), `explore_sediment` (thẻ `q4_layers`, từ `pressure`), `explore_amber` (món `tray_amber_insect`), `q4_decay` (từ `decay`), `tray_leaf_fossil` (từ `imprint`), `q2_sediment` (từ `sediment`).
+- **Dùng lại từ bài khác:** `explore_erosion`, `explore_weathering` (bài sáu); `explore_erupt`, `tray_shell`, `tray_red_soil`, `q4_slope` (*Núi lửa*); `tray_stream` (*Đất và nước trên Trái Đất*); `q4`, `q2_museum`, `q1_mud` (*Hoá thạch kể chuyện khủng long*); `q2_rice`, `q6`, `tray_fern`, `tray_dragonfly` (*Trái Đất rất lâu về trước*); `q1_fish` (*Khủng long là gì*).
+- **Bài khác dùng lại hình của bài này:** `tray_leaf_fossil`, `tray_ammonite` (bài lưu kho); `resin` (bài tám câu w1, SK-063); bộ "Mặt cắt lòng đất" (cùng nét, bài bốn câu q5).
+- **Màu:** Học: Không chỉ khủng long `gi_dong`, Hoá thành đá `cham`, Dấu in `do_son`, Trong hổ phách `vang_hoe`. Chơi: Hoá thành đá `cham`, Dấu in `do_son`, Trong hổ phách `vang_hoe`, nhóm `limit` `nau_dat`.
+
+## Ghi chú cho dev
+
+- **Block và format:**
+  - Học: `explore_groups` (`explore`, bốn nhóm), `word_list` (`new_words`, bốn từ core: sediment, decay, imprint, amber).
+  - Chơi: `build_tray` (`tray`): ba chỗ, ba nhóm `required` mỗi nhóm hai món, một nhóm `limit` ba món, chín món.
+  - Khởi động: `single_choice` (w1 ôn bài sáu), `true_false` (w2 ôn *Khủng long* bài ba, Đúng).
+  - Quiz: `single_choice` (q1, q5), `fill_blank_bank` (q2), `multi_choice` (q3, ba đáp án), `order_sequence` (q4, `version` 2), `true_false` (q6, `speaker: na`, Sai, `only_dinosaurs_fossils`). Năm format. DOK 1, 1, 2, 2, 2, 3.
+- **`version` (tester SK-063 N1, 22/11):** w1 2 (gợi ý), `explore` 2, `new_words` 2, `tray` 2 (gộp bài chín cũ), q2 2 (gợi ý), q5 2 (câu mới thay câu cũ). w2, q1, q3, q6 giữ 1; q4 giữ 2 (chỉ đổi key hình, chữ không đổi).
+- **Id (SK-063):** giữ mọi id cũ (bài, w1, w2, block, q1 tới q6, năm từ vựng cũ, thẻ). Ba từ mới `amber`, `resin`, `minerals` có `id:` trống (bài có tám từ vựng: bốn core, bốn extra). Ô Học, món Chơi, lựa chọn không có id riêng.
+- **Tham chiếu:** `recall_from.lesson` trỏ `da-va-dat/da-bi-bao-mon-theo-thoi-gian` (w1), `khung-long/hoa-thach-ke-chuyen-khung-long` (w2); cả hai có id.
+- **`READINGS`:** "Mary Anning" trong chuỗi VI của từ `fossil` (như bài lưu kho *Mary Anning*).
+- **Màn Chơi, ví dụ để kiểm:**
+  - chạm Vỏ xoắn trong đá, Hình lá dương xỉ trên đá, Côn trùng trong hổ phách → đạt;
+  - chạm Mật ong → `has_limited`;
+  - chạm Gỗ hoá thành đá, Hình chiếc lá trên đá, Vỏ xoắn trong đá (thiếu hổ phách) → `missing.tray_amber_group`; chạm Nhện trong hổ phách → `full`; bỏ Vỏ xoắn trong đá, đặt Nhện trong hổ phách → đạt.
+- **Dòng điều kiện màn Chơi:** "Cần đủ Hoá thành đá, Dấu in, Trong hổ phách · Không phải hoá thạch".
+- **Số từ EN trên một màn:** Học khoảng ba mươi từ (mục tiêu 7, hướng dẫn 3, bốn nhãn 9, câu dài nhất 10, ô Từ mới 4). Quiz nhiều nhất: q4 (khoảng ba mươi hai, bốn bước dài), q3 (khoảng hai mươi hai), q6 (mười tám).
+- **Từ EN có thể ngoài Starters/Movers:** sediment, decay, imprint, amber, resin, pressure, fossil, minerals, ammonite, fern, dragonfly, honey, reptile, cliff, play dough.
+- **Giọng đọc:** nghe thử EN "sediment", "ammonite", "Mary Anning"; VI "trầm tích", "cúc đá", "Mary Anning" (cần `READINGS`).
+- **Bộ thẻ:** `set: rocks`.

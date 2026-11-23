@@ -299,6 +299,13 @@ enum StrandText {
         }
     }
 
+    /// What goes between the strand's question and what follows in a spoken label: the known
+    /// strands' questions end with "?" (EN and VI, `CollectionAppTests.strandQuestionsEndWithAQuestionMark`),
+    /// so a space; the fallback "A science question" takes ". " (`SpokenJoin`).
+    static func afterQuestion(_ strand: Topic.Strand) -> String {
+        strand.isKnown ? " " : ". "
+    }
+
     static func name(_ strand: Topic.Strand) -> LocalizedStringKey {
         switch strand {
         case .plantsAnimals: "strand.plants_animals.name"

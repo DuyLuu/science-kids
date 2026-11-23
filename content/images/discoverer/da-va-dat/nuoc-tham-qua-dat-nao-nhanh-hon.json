@@ -2,7 +2,7 @@
   "note": "SK-039. Designer (agent, bài 8–15) chọn và vẽ 11/11/2026, chờ Duy duyệt. Ảnh nguồn chỉ CC0, Public domain, PDM, CC BY (ghi công), kiểm ở trang gốc; hình tự vẽ ở content/images/own/da-va-dat/ (tiền tố bNN-); trang duyệt content/.build/images/da-va-dat/b8-15/<bài>.html. Bộ \"Thí nghiệm chai\" toàn hình vẽ; câu q5 (lựa chọn) dùng các hình vẽ đất của bài 11.",
   "images": {
     "w1": {
-      "same_as": "explore_healthy",
+      "same_as": "learn.explore.explore_humus",
       "lesson": "da-va-dat/the-nao-la-dat-tot"
     },
     "w1.w1_earthworm": {

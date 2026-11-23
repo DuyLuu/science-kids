@@ -277,7 +277,8 @@ enum PackLabels {
                 }
             }
         }
-        #expect(banks.count == 80, "40 fill_blank_bank × EN, VI")
+        // Pack of 22/11 (SK-062, SK-063: 37 Discoverer lessons, the archived ones left out); was 80.
+        #expect(banks.count == 70, "35 fill_blank_bank × EN, VI")
         for machine in Machine.brief + [Machine.slideOver] {
             for bank in banks {
                 let fits: (CGFloat) -> Bool = { width in

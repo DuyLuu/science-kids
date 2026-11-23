@@ -1,0 +1,482 @@
+{
+  "note": "SK-063 (designer, agent) 22/11: bài 12 mới. Ảnh chụp cho kệ Chơi, ảnh chụp gần từng lớp, cát, sỏi; bốn ô Học và ba thẻ câu q2 theo phương án thay của brief (giấy cắt style E, không có ảnh vách đất hợp lệ thấy đủ bốn lớp). Mỗi câu một kiểu hình. Xem SK-063 mục \"#6 bài 12–14\".",
+  "images": {
+    "w1": {
+      "same_as": "learn.explore.explore_setup",
+      "lesson": "da-va-dat/nuoc-tham-qua-dat-nao-nhanh-hon"
+    },
+    "w1.w1_sandy": {
+      "same_as": "q4.q4_pale",
+      "lesson": "da-va-dat/cac-loai-dat-o-viet-nam"
+    },
+    "w1.w1_clay": {
+      "same_as": "vocab.clay",
+      "lesson": "da-va-dat/dat-gom-nhung-gi"
+    },
+    "w1.w1_garden": {
+      "same_as": "q4.q4_dark",
+      "lesson": "da-va-dat/cac-loai-dat-o-viet-nam"
+    },
+    "w2": {
+      "same_as": "learn.explore.explore_slow",
+      "lesson": "da-va-dat/da-bi-bao-mon-theo-thoi-gian"
+    },
+    "w3": {
+      "same_as": "learn.explore.explore_jar",
+      "lesson": "da-va-dat/dat-gom-nhung-gi"
+    },
+    "w3.w3_sand": {
+      "same_as": "tray.tray_sand",
+      "lesson": "da-va-dat/dat-gom-nhung-gi"
+    },
+    "w3.w3_leaves": {
+      "same_as": "tray.tray_rotting_leaves",
+      "lesson": "da-va-dat/dat-gom-nhung-gi"
+    },
+    "w3.w3_rain": {
+      "same_as": "tray.tray_rain",
+      "lesson": "da-va-dat/dat-gom-nhung-gi"
+    },
+    "learn.explore.explore_topsoil": {
+      "own": {
+        "file": "content/images/own/da-va-dat/duoi-lop-dat-la-gi.learn.explore.explore_topsoil.jpg",
+        "method": "drawn"
+      },
+      "title": "A cut in the ground, the dark top layer",
+      "note": "Designer (agent) 22/11 vẽ giấy cắt style E bằng SVG (Duy cho phép 20/11, bản rà 20/11 mục 6 câu 3c; SK-063 mục E): mảng giấy chồng lớp, bóng paperE nướng sẵn, không nét viền, không gradient, không chữ, không số, không mũi tên, không châu lục, bản đồ, bờ biển. Nguồn SVG: design/illustrations/da-va-dat/duoi-lop-dat-la-gi.learn.explore.*.svg. Phương án thay ở brief ô explore_topsoil (designer đã tìm 22/11 trên Commons, Openverse: 'soil profile', 'soil horizons', 'soil over bedrock', 'road cut soil', 'saprolite', 'regolith'; ảnh có thì thiếu lớp, có thước đo, người hay bảng chữ; không ảnh hợp lệ nào thấy đủ bốn lớp). Mặt cắt khoảnh đất: cỏ, đất mặt nâu sẫm có rễ trắng mảnh và một con giun, lớp đất dưới vàng nâu nhạt, đá vụn góc cạnh lẫn đất, đá gốc liền khối dưới cùng. Đá vụn, đá gốc tô cùng màu nâu đá của vỏ Trái Đất (#6F4C2C, mảng sáng xám nâu) thay vì xám như brief, để khớp vỏ Trái Đất ở bài 13, 14 và Bên trong Trái Đất (đá gốc là phần trên của vỏ). 1024×1024. Bản này giữ rõ lớp đất mặt (và dải cỏ), các lớp khác nhạt đi (pha 64 % màu giấy)."
+    },
+    "learn.explore.explore_subsoil": {
+      "own": {
+        "file": "content/images/own/da-va-dat/duoi-lop-dat-la-gi.learn.explore.explore_subsoil.jpg",
+        "method": "drawn"
+      },
+      "title": "A cut in the ground, the paler soil layer",
+      "note": "Designer (agent) 22/11 vẽ giấy cắt style E bằng SVG (Duy cho phép 20/11, bản rà 20/11 mục 6 câu 3c; SK-063 mục E): mảng giấy chồng lớp, bóng paperE nướng sẵn, không nét viền, không gradient, không chữ, không số, không mũi tên, không châu lục, bản đồ, bờ biển. Nguồn SVG: design/illustrations/da-va-dat/duoi-lop-dat-la-gi.learn.explore.*.svg. Phương án thay ở brief ô explore_topsoil (designer đã tìm 22/11 trên Commons, Openverse: 'soil profile', 'soil horizons', 'soil over bedrock', 'road cut soil', 'saprolite', 'regolith'; ảnh có thì thiếu lớp, có thước đo, người hay bảng chữ; không ảnh hợp lệ nào thấy đủ bốn lớp). Mặt cắt khoảnh đất: cỏ, đất mặt nâu sẫm có rễ trắng mảnh và một con giun, lớp đất dưới vàng nâu nhạt, đá vụn góc cạnh lẫn đất, đá gốc liền khối dưới cùng. Đá vụn, đá gốc tô cùng màu nâu đá của vỏ Trái Đất (#6F4C2C, mảng sáng xám nâu) thay vì xám như brief, để khớp vỏ Trái Đất ở bài 13, 14 và Bên trong Trái Đất (đá gốc là phần trên của vỏ). 1024×1024. Bản này giữ rõ lớp đất dưới, các lớp khác nhạt đi (pha 64 % màu giấy)."
+    },
+    "learn.explore.explore_broken_rock": {
+      "own": {
+        "file": "content/images/own/da-va-dat/duoi-lop-dat-la-gi.learn.explore.explore_broken_rock.jpg",
+        "method": "drawn"
+      },
+      "title": "A cut in the ground, the broken rock layer",
+      "note": "Designer (agent) 22/11 vẽ giấy cắt style E bằng SVG (Duy cho phép 20/11, bản rà 20/11 mục 6 câu 3c; SK-063 mục E): mảng giấy chồng lớp, bóng paperE nướng sẵn, không nét viền, không gradient, không chữ, không số, không mũi tên, không châu lục, bản đồ, bờ biển. Nguồn SVG: design/illustrations/da-va-dat/duoi-lop-dat-la-gi.learn.explore.*.svg. Phương án thay ở brief ô explore_topsoil (designer đã tìm 22/11 trên Commons, Openverse: 'soil profile', 'soil horizons', 'soil over bedrock', 'road cut soil', 'saprolite', 'regolith'; ảnh có thì thiếu lớp, có thước đo, người hay bảng chữ; không ảnh hợp lệ nào thấy đủ bốn lớp). Mặt cắt khoảnh đất: cỏ, đất mặt nâu sẫm có rễ trắng mảnh và một con giun, lớp đất dưới vàng nâu nhạt, đá vụn góc cạnh lẫn đất, đá gốc liền khối dưới cùng. Đá vụn, đá gốc tô cùng màu nâu đá của vỏ Trái Đất (#6F4C2C, mảng sáng xám nâu) thay vì xám như brief, để khớp vỏ Trái Đất ở bài 13, 14 và Bên trong Trái Đất (đá gốc là phần trên của vỏ). 1024×1024. Bản này giữ rõ lớp đá vụn, các lớp khác nhạt đi (pha 64 % màu giấy)."
+    },
+    "learn.explore.explore_bedrock": {
+      "own": {
+        "file": "content/images/own/da-va-dat/duoi-lop-dat-la-gi.learn.explore.explore_bedrock.jpg",
+        "method": "drawn"
+      },
+      "title": "A cut in the ground, the solid rock at the bottom",
+      "note": "Designer (agent) 22/11 vẽ giấy cắt style E bằng SVG (Duy cho phép 20/11, bản rà 20/11 mục 6 câu 3c; SK-063 mục E): mảng giấy chồng lớp, bóng paperE nướng sẵn, không nét viền, không gradient, không chữ, không số, không mũi tên, không châu lục, bản đồ, bờ biển. Nguồn SVG: design/illustrations/da-va-dat/duoi-lop-dat-la-gi.learn.explore.*.svg. Phương án thay ở brief ô explore_topsoil (designer đã tìm 22/11 trên Commons, Openverse: 'soil profile', 'soil horizons', 'soil over bedrock', 'road cut soil', 'saprolite', 'regolith'; ảnh có thì thiếu lớp, có thước đo, người hay bảng chữ; không ảnh hợp lệ nào thấy đủ bốn lớp). Mặt cắt khoảnh đất: cỏ, đất mặt nâu sẫm có rễ trắng mảnh và một con giun, lớp đất dưới vàng nâu nhạt, đá vụn góc cạnh lẫn đất, đá gốc liền khối dưới cùng. Đá vụn, đá gốc tô cùng màu nâu đá của vỏ Trái Đất (#6F4C2C, mảng sáng xám nâu) thay vì xám như brief, để khớp vỏ Trái Đất ở bài 13, 14 và Bên trong Trái Đất (đá gốc là phần trên của vỏ). 1024×1024. Bản này giữ rõ đá gốc, các lớp khác nhạt đi (pha 64 % màu giấy)."
+    },
+    "tray.tray_road_cut": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Structurally_tilted_sedimentary_rocks_(Price_Formation,_Lower_Mississippian;_Cloyds_Mountain_roadcut,_Valley_Coalfield,_Virginia,_USA)_4_(30461823815).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Structurally_tilted_sedimentary_rocks_%28Price_Formation%2C_Lower_Mississippian%3B_Cloyds_Mountain_roadcut%2C_Valley_Coalfield%2C_Virginia%2C_USA%29_4_%2830461823815%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Structurally tilted sedimentary rocks (Price Formation, Lower Mississippian; Cloyds Mountain roadcut, Valley Coalfield, Virginia, USA) 4 (30461823815)",
+      "author": "James St. John",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.22,
+        "top": 0.0,
+        "width": 0.659,
+        "height": 1.0
+      },
+      "note": "Designer (agent) 22/11: vách đồi bị xẻ bên đường (Virginia, Hoa Kỳ), các lớp đá nghiêng, cây trên đỉnh, mép đường ở dưới; không xe, không người, không biển chữ. Cắt vuông. Dùng cho câu q3 (ẩn vì lựa chọn có hình) và từ layer."
+    },
+    "tray.tray_lawn": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Lawn_of_grass.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Lawn_of_grass.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Lawn of grass",
+      "author": "ProtoKiwi",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "crop": {
+        "left": 0.219,
+        "top": 0.0,
+        "width": 0.562,
+        "height": 1.0
+      },
+      "note": "Designer (agent) 22/11: bãi cỏ xanh phẳng chụp chéo, không thấy đất, không người, không đồ vật. Cắt vuông."
+    },
+    "tray.tray_riverbank": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Gulkana_cutbanks_(46708921855).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Gulkana_cutbanks_%2846708921855%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Gulkana cutbanks (46708921855)",
+      "author": "BLM Alaska",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Gulkana_cutbanks_(46708921855).jpg",
+      "crop": {
+        "left": 0.57,
+        "top": 0.33,
+        "width": 0.43,
+        "height": 0.615
+      },
+      "note": "Designer (agent) 22/11: bờ sông Gulkana (Alaska) bị nước bào thành vách đứng, lớp đất sẫm và rễ cây trên cùng, các lớp đất bên dưới, mặt sông ở chân vách (ảnh BLM, phạm vi công cộng). Ảnh gốc có hai thuyền kayak và người ở nửa trái dưới: cắt vuông góc phải trên, không còn người, thuyền."
+    },
+    "tray.tray_soil_pit": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Soil_Profile_Showing_1912_ash_layer_and_ash_C,_Archeological_Compliance_Excavation_Near_Brooks_Camp_Visitor_Center_(13542983894).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/42/Soil_Profile_Showing_1912_ash_layer_and_ash_C%2C_Archeological_Compliance_Excavation_Near_Brooks_Camp_Visitor_Center_%2813542983894%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Soil Profile Showing 1912 ash layer and ash C, Archeological Compliance Excavation Near Brooks Camp Visitor Center (13542983894)",
+      "author": "Katmai National Park and Preserve",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Soil_Profile_Showing_1912_ash_layer_and_ash_C,_Archeological_Compliance_Excavation_Near_Brooks_Camp_Visitor_Center_(13542983894).jpg",
+      "crop": {
+        "left": 0.113,
+        "top": 0.1,
+        "width": 0.675,
+        "height": 0.9
+      },
+      "note": "Designer (agent) 22/11: nhìn chéo xuống thành một hố khảo sát đào vuông, thấy các lớp đất màu khác nhau (có một lớp tro núi lửa trắng; Alaska, ảnh NPS, phạm vi công cộng). Không người, không thước; cắt bỏ cờ đánh dấu hồng ở mép trên. Ảnh hố khảo sát USDA NRCS trên Commons đều có người, thước hay bảng chữ."
+    },
+    "tray.tray_puddle": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Puddle_on_the_track_...Portugal_(33302067164).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/07/Puddle_on_the_track_...Portugal_%2833302067164%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Puddle on the track ...Portugal (33302067164)",
+      "author": "peterichman from York, Yorkshire",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.288,
+        "top": 0.0,
+        "width": 0.664,
+        "height": 1.0
+      },
+      "note": "Designer (agent) 22/11: vũng nước mưa trên đường đất phẳng giữa đồng (Bồ Đào Nha), chụp chéo; không người, không xe. Cắt vuông quanh vũng nước."
+    },
+    "tray.tray_red_cut": {
+      "source": "Openverse/Flickr",
+      "openverse_id": "058ea098-5c7b-4919-8220-dbe0d20daca5",
+      "source_url": "https://www.flickr.com/photos/59724445@N07/52603673699",
+      "file_url": "https://live.staticflickr.com/65535/52603673699_55e591e77b_b.jpg",
+      "title": "Red soils of Oklahoma City",
+      "author": "vlitvinov",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0.4,
+        "top": 0.3,
+        "width": 0.371,
+        "height": 0.638
+      },
+      "note": "Designer (agent) 22/11: vách đất đỏ dày bên một con đường (Oklahoma, Hoa Kỳ; CC0), chụp từ bên kia đường; cắt vuông sát vách đất, bỏ biển báo ở mép trái (ảnh gốc 1024 px nên bản cắt chỉ 380 px, đủ cho ô kệ). Không có ảnh vách đất đỏ Tây Nguyên hợp giấy phép (ảnh đất đỏ Việt Nam trên Commons, Openverse không thấy vách ven đường). Không xe, không người."
+    },
+    "tray.tray_stream_bank": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Cut_bank_at_the_Hidden_Valley_Rockshelter.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/44/Cut_bank_at_the_Hidden_Valley_Rockshelter.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Cut bank at the Hidden Valley Rockshelter",
+      "author": "Nyttend",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Cut_bank_at_the_Hidden_Valley_Rockshelter.jpg",
+      "crop": {
+        "left": 0.288,
+        "top": 0.0,
+        "width": 0.664,
+        "height": 1.0
+      },
+      "note": "Designer (agent) 22/11: con suối nhỏ, bờ đất bên phải bị nước khoét thành vách thấp có rễ cây lộ ra (Hidden Valley Rockshelter, Ohio, Hoa Kỳ; Nyttend, phạm vi công cộng). Cắt vuông lấy dòng suối và bờ khoét."
+    },
+    "tray.tray_rice_field": {
+      "same_as": "q2.q2_rice",
+      "lesson": "khung-long/trai-dat-rat-lau-ve-truoc"
+    },
+    "tray.tray_well": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hole_112.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Hole_112.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Hole 112",
+      "author": "УмныйПёс",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0,
+        "top": 0.27,
+        "width": 1,
+        "height": 0.73
+      },
+      "note": "Designer (agent) 22/11: phương án thay của brief (không có ảnh giếng đất mới đào chưa xây thành mà không có người: ảnh Commons 'Women digging the well' có hai người dưới đáy). Ảnh này: nhìn từ miệng xuống một hố đào tròn sâu trong đất, vách đất thấy rõ, đáy tối; cắt bỏ hộp diêm có chữ ở mép trên. Đề nghị content-editor đổi nhãn thành «Round dug hole» · «Hố đào tròn» và alt (brief đã ghi phương án này), cùng câu messages/ghi chú dev nhắc «Giếng mới đào»."
+    },
+    "q1": {
+      "same_as": "tray.tray_lawn"
+    },
+    "q1.q1_topsoil": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Soil_Health_NR_09_(39041079692).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Soil_Health_NR_09_%2839041079692%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Soil Health NR 09 (39041079692)",
+      "author": "USDA NRCS Montana",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Soil_Health_NR_09_(39041079692).jpg",
+      "crop": {
+        "left": 0.0,
+        "top": 0.148,
+        "width": 1.0,
+        "height": 0.603
+      },
+      "note": "Designer (agent) 22/11: mảng đất mặt nâu sẫm tơi thành cục, có cỏ ở mép, chụp từ trên xuống (USDA NRCS, phạm vi công cộng); không tay, không dụng cụ. Cắt 5:2 cho thẻ ba lựa chọn; q4.q4_topsoil (vuông) và vocab.topsoil (4:3) là bản cắt khác của cùng ảnh."
+    },
+    "q1.q1_bedrock": {
+      "source": "Openverse/Flickr",
+      "openverse_id": "49a26633-0179-44ec-bb95-87fcaf5bb70e",
+      "source_url": "https://www.flickr.com/photos/47445767@N05/51943242913",
+      "file_url": "https://live.staticflickr.com/65535/51943242913_4e7a62b656_b.jpg",
+      "title": "Schist (Hartland Formation, Cambrian-Ordovician; Manhattan, New York State, USA) 15",
+      "author": "James St. John",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "crop": {
+        "left": 0.0,
+        "top": 0.233,
+        "width": 1.0,
+        "height": 0.534
+      },
+      "note": "Designer (agent) 22/11: mặt đá gốc xám sẫm liền khối chụp gần (đá phiến lộ thiên, Manhattan, New York; James St. John, CC BY 2.0; Flickr qua Openverse); không người, búa, chữ. Ảnh granit lộ thiên Mt. Airy (Commons, 1128 px) bị Commons trả HTTP 429 nhiều lượt khi tải ảnh gốc nên đổi. Cắt 5:2 cho thẻ ba lựa chọn; q4.q4_bedrock (vuông), vocab.bedrock (4:3) là bản cắt khác; bài vo-trai-dat, xuong-toi-loi-trai-dat dùng lại."
+    },
+    "q1.q1_broken": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Gravel_texture.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Gravel_texture.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Gravel texture",
+      "author": "Titus Tscharntke",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Gravel_texture.jpg",
+      "crop": {
+        "left": 0.0,
+        "top": 0.233,
+        "width": 1.0,
+        "height": 0.533
+      },
+      "note": "Designer (agent) 22/11: mảnh đá góc cạnh to nhỏ lẫn đất nâu nhạt, chụp từ trên xuống; không cỏ, không tay. Cắt 5:2 cho thẻ ba lựa chọn; q4.q4_broken là bản vuông của cùng ảnh."
+    },
+    "q2": {
+      "same_as": "tray.tray_soil_pit"
+    },
+    "q2.q2_topsoil": {
+      "same_as": "learn.explore.explore_topsoil"
+    },
+    "q2.q2_bedrock": {
+      "same_as": "learn.explore.explore_bedrock"
+    },
+    "q2.q2_subsoil": {
+      "same_as": "learn.explore.explore_subsoil"
+    },
+    "q3": {
+      "same_as": "tray.tray_road_cut"
+    },
+    "q3.q3_worm": {
+      "same_as": "vocab.earthworm",
+      "lesson": "da-va-dat/the-nao-la-dat-tot"
+    },
+    "q3.q3_roots": {
+      "source": "Openverse/Flickr",
+      "openverse_id": "f7ad7577-8b72-492a-b1a4-0b44fd16ea00",
+      "source_url": "https://www.flickr.com/photos/94837166@N00/4945357350",
+      "file_url": "https://live.staticflickr.com/4127/4945357350_82e02f6d39_b.jpg",
+      "title": "9: Uprooted plant ready to be plated",
+      "author": "fra-NCIS",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "crop": {
+        "left": 0.08,
+        "top": 0.52,
+        "width": 0.84,
+        "height": 0.448
+      },
+      "note": "Designer (agent) 22/11: cùng ảnh explore_roots của bài the-nao-la-dat-tot (brief: dùng lại), cắt 5:2 riêng cho thẻ ba lựa chọn (bản 1:1 của bài đó lệch khung 5:2 ×2,5): chùm rễ chằng chịt trong đất mùn sẫm."
+    },
+    "q3.q3_solid_rock": {
+      "same_as": "vocab.quarry",
+      "lesson": "da-va-dat/lam-quen-voi-da"
+    },
+    "q4": {
+      "same_as": "tray.tray_well"
+    },
+    "q4.q4_broken": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Gravel_texture.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Gravel_texture.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Gravel texture",
+      "author": "Titus Tscharntke",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Gravel_texture.jpg",
+      "crop": {
+        "left": 0.125,
+        "top": 0.0,
+        "width": 0.75,
+        "height": 1.0
+      },
+      "note": "Cùng ảnh q1_broken, cắt vuông cho thẻ xếp thứ tự."
+    },
+    "q4.q4_topsoil": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Soil_Health_NR_09_(39041079692).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Soil_Health_NR_09_%2839041079692%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Soil Health NR 09 (39041079692)",
+      "author": "USDA NRCS Montana",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Soil_Health_NR_09_(39041079692).jpg",
+      "crop": {
+        "left": 0.119,
+        "top": 0.0,
+        "width": 0.662,
+        "height": 1.0
+      },
+      "note": "Cùng ảnh q1_topsoil, cắt vuông cho thẻ xếp thứ tự."
+    },
+    "q4.q4_bedrock": {
+      "source": "Openverse/Flickr",
+      "openverse_id": "49a26633-0179-44ec-bb95-87fcaf5bb70e",
+      "source_url": "https://www.flickr.com/photos/47445767@N05/51943242913",
+      "file_url": "https://live.staticflickr.com/65535/51943242913_4e7a62b656_b.jpg",
+      "title": "Schist (Hartland Formation, Cambrian-Ordovician; Manhattan, New York State, USA) 15",
+      "author": "James St. John",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "crop": {
+        "left": 0.126,
+        "top": 0.0,
+        "width": 0.748,
+        "height": 1.0
+      },
+      "note": "Cùng ảnh q1_bedrock, cắt vuông cho thẻ xếp thứ tự."
+    },
+    "q4.q4_subsoil": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Soil_Health_NR_03_(27294448529).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/84/Soil_Health_NR_03_%2827294448529%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Soil Health NR 03 (27294448529)",
+      "author": "USDA NRCS Montana",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Soil_Health_NR_03_(27294448529).jpg",
+      "crop": {
+        "left": 0.0,
+        "top": 0.0,
+        "width": 0.497,
+        "height": 0.75
+      },
+      "note": "Designer (agent) 22/11: khối đất nhạt màu, chặt, nứt, ít rễ (đất lớp dưới bị nén; USDA NRCS, phạm vi công cộng), chụp gần; cắt bỏ lá ngô ở góc phải. Không có ảnh đất sét vàng chụp gần hợp lệ mà không thước, nhãn. Cắt vuông cho thẻ xếp thứ tự; vocab.subsoil (4:3) và w1_subsoil của bài vo-trai-dat (5:2) là bản cắt khác."
+    },
+    "q5": {
+      "same_as": "learn.explore.explore_organic",
+      "lesson": "da-va-dat/dat-gom-nhung-gi"
+    },
+    "q5.q5_humus": {
+      "source": "Openverse/Flickr",
+      "openverse_id": "bcae21ac-36b6-46dc-a18e-0ff155eb431a",
+      "source_url": "https://www.flickr.com/photos/33917831@N00/6171543997",
+      "file_url": "https://live.staticflickr.com/6151/6171543997_1110a0d07d_b.jpg",
+      "title": "Leaves are Litter",
+      "author": "Orin Zebest",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "crop": {
+        "left": 0,
+        "top": 0.2,
+        "width": 1,
+        "height": 0.6
+      },
+      "note": "Designer (agent) 22/11: cùng ảnh explore_humus của bài the-nao-la-dat-tot (brief: dùng lại), cắt 5:2 riêng cho thẻ ba lựa chọn: lá nâu đang mục trên đất mùn sẫm."
+    },
+    "q5.q5_sand": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Texture_-_Sand_(15528010591).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Texture_-_Sand_%2815528010591%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Texture - Sand (15528010591)",
+      "author": "Andrew Beeston",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.0,
+        "top": 0.198,
+        "width": 1.0,
+        "height": 0.603
+      },
+      "note": "Designer (agent) 22/11: cát vàng nhạt khô chụp gần thấy hạt; không vỏ ốc, không dấu chân. Cắt 5:2 cho thẻ ba lựa chọn."
+    },
+    "q5.q5_stones": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Gray_Gravel_Rock_Texture_by_Photos_Public_Domain.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Gray_Gravel_Rock_Texture_by_Photos_Public_Domain.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Gray Gravel Rock Texture by Photos Public Domain",
+      "author": "Photos Public Domain authors (no names given)",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0.0,
+        "top": 0.2,
+        "width": 1.0,
+        "height": 0.6
+      },
+      "note": "Designer (agent) 22/11: sỏi nhỏ xám góc cạnh chụp gần. Cắt 5:2."
+    },
+    "q6": {
+      "same_as": "q6",
+      "lesson": "da-va-dat/dat-gom-nhung-gi"
+    },
+    "vocab.topsoil": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Soil_Health_NR_09_(39041079692).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Soil_Health_NR_09_%2839041079692%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Soil Health NR 09 (39041079692)",
+      "author": "USDA NRCS Montana",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Soil_Health_NR_09_(39041079692).jpg",
+      "crop": {
+        "left": 0.058,
+        "top": 0.0,
+        "width": 0.883,
+        "height": 1.0
+      },
+      "note": "Cùng ảnh q1_topsoil, cắt 4:3 cho thẻ từ."
+    },
+    "vocab.subsoil": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Soil_Health_NR_03_(27294448529).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/84/Soil_Health_NR_03_%2827294448529%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Soil Health NR 03 (27294448529)",
+      "author": "USDA NRCS Montana",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Soil_Health_NR_03_(27294448529).jpg",
+      "crop": {
+        "left": 0.0,
+        "top": 0.1,
+        "width": 0.5,
+        "height": 0.566
+      },
+      "note": "Cùng ảnh q4_subsoil, cắt 4:3 cho thẻ từ."
+    },
+    "vocab.bedrock": {
+      "source": "Openverse/Flickr",
+      "openverse_id": "49a26633-0179-44ec-bb95-87fcaf5bb70e",
+      "source_url": "https://www.flickr.com/photos/47445767@N05/51943242913",
+      "file_url": "https://live.staticflickr.com/65535/51943242913_4e7a62b656_b.jpg",
+      "title": "Schist (Hartland Formation, Cambrian-Ordovician; Manhattan, New York State, USA) 15",
+      "author": "James St. John",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "crop": {
+        "left": 0.001,
+        "top": 0.0,
+        "width": 0.997,
+        "height": 1.0
+      },
+      "note": "Cùng ảnh q1_bedrock, cắt 4:3 cho thẻ từ."
+    },
+    "vocab.layer": {
+      "same_as": "tray.tray_road_cut"
+    },
+    "vocab.humus": {
+      "same_as": "learn.explore.explore_humus",
+      "lesson": "da-va-dat/the-nao-la-dat-tot"
+    },
+    "reward.topsoil_card": {
+      "same_as": "learn.explore.explore_topsoil"
+    }
+  }
+}

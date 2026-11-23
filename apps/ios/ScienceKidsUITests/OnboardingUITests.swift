@@ -11,11 +11,18 @@ import XCTest
 ///
 /// Set `SK_SCREENSHOT_DIR` (as `TEST_RUNNER_SK_SCREENSHOT_DIR` for xcodebuild) to save the
 /// screens for the canvas comparison (`testScreenshots`).
+///
+/// SK-062: the topic these tests open is the sample lesson's (`LessonFixture`: Discoverer #1
+/// *Bề mặt Trái Đất*, lesson 1 *Đất và nước trên Trái Đất*), its titles read from the built pack;
+/// it was Ăn uống lành mạnh (#9), which left the syllabus.
 @MainActor
 final class OnboardingUITests: XCTestCase {
+    private var fixture: LessonFixture!
+
     override func setUp() async throws {
         continueAfterFailure = false
         XCUIDevice.shared.orientation = .portrait
+        fixture = try LessonFixture.load()
     }
 
     // MARK: - Helpers
@@ -57,8 +64,8 @@ final class OnboardingUITests: XCTestCase {
     }
 
     /// Home keeps its scroll position when the child comes back from a topic (SK-030). After a topic
-    /// far down the journey (#9), the "Học tiếp" card sits under the status bar: XCUITest then taps
-    /// it without scrolling and the status bar takes the tap (tester 9/11). Scroll Home back to the
+    /// far down the journey, the "Học tiếp" card sits under the status bar: XCUITest then taps it
+    /// without scrolling and the status bar takes the tap (tester 9/11). Scroll Home back to the
     /// top until `element` is clear of the top edge.
     private func scrollHomeToTop(_ app: XCUIApplication, showing element: XCUIElement) {
         let clearOfStatusBar = app.windows.firstMatch.frame.minY + 100
@@ -72,7 +79,8 @@ final class OnboardingUITests: XCTestCase {
     /// SK-060: the syllabus the app bundles (`content/syllabus.json`), read through `#filePath`, so
     /// the topic counts and "a topic with no lesson written" follow the content as it is written.
     private struct SyllabusGroup {
-        let topics: [(key: String, lessons: Int, written: Bool)]
+        /// `writtenNumbers`: the lessons with a `lesson_id` (SK-062).
+        let topics: [(key: String, lessons: Int, written: Bool, writtenNumbers: Set<Int>)]
     }
 
     private static func syllabus(file: String = #filePath) throws -> [String: SyllabusGroup] {
@@ -86,7 +94,8 @@ final class OnboardingUITests: XCTestCase {
         for group in json["groups"] as? [[String: Any]] ?? [] {
             let topics = (group["topics"] as? [[String: Any]] ?? []).map { topic in
                 let lessons = topic["lessons"] as? [[String: Any]] ?? []
-                return (key: topic["key"] as? String ?? "", lessons: lessons.count, written: lessons.contains { $0["lesson_id"] != nil })
+                let written = Set(lessons.filter { $0["lesson_id"] != nil }.compactMap { $0["number"] as? Int })
+                return (key: topic["key"] as? String ?? "", lessons: lessons.count, written: !written.isEmpty, writtenNumbers: written)
             }
             groups[group["age_group"] as? String ?? ""] = SyllabusGroup(topics: topics)
         }
@@ -100,9 +109,21 @@ final class OnboardingUITests: XCTestCase {
     }
 
     private func openTopic(_ app: XCUIApplication) {
-        // SK-030: Ăn uống lành mạnh is Discoverer #9 (the tap scrolls to it).
-        app.buttons["home.topic.healthy-eating"].tap()
+        // SK-062: the sample lesson's topic, Discoverer #1 (was Ăn uống lành mạnh, #9).
+        app.buttons["home.topic.\(fixture.topicKey)"].tap()
         XCTAssertTrue(app.staticTexts["topic.title"].waitForExistence(timeout: 5), "Topic did not open")
+    }
+
+    /// Opens the topic `key` from Home. The map draws its stops lazily: scroll to it first.
+    private func openTopicOnMap(_ app: XCUIApplication, key: String) {
+        let stop = app.buttons["home.topic.\(key)"]
+        var swipes = 0
+        while !stop.isHittable, swipes < 12 {
+            swipes < 6 ? app.swipeUp() : app.swipeDown()
+            swipes += 1
+        }
+        stop.tap()
+        XCTAssertTrue(app.staticTexts["topic.title"].waitForExistence(timeout: 5), "an unwritten topic opens (\(key))")
     }
 
     // MARK: - Acceptance
@@ -130,7 +151,8 @@ final class OnboardingUITests: XCTestCase {
         XCTAssertEqual(again.staticTexts["home.greeting"].label, "Chào Minh!")
         XCTAssertFalse(again.buttons["welcome.next"].exists, "no Welcome after a relaunch")
         // en_first: names in English on Home.
-        XCTAssertTrue(again.buttons["home.topic.healthy-eating"].label.contains("Healthy eating"))
+        let stop = again.buttons["home.topic.\(fixture.topicKey)"]
+        XCTAssertTrue(stop.label.contains(fixture.topicTitleEN), stop.label)
     }
 
     /// Criterion 3: Song ngữ → Cả hai. Changing the mode back and forth follows it until the
@@ -177,45 +199,50 @@ final class OnboardingUITests: XCTestCase {
         XCTAssertTrue(element(app, "profile.world").label.contains("Discoverer"), element(app, "profile.world").label)
     }
 
-    /// Criterion 4, SK-030: Home → Topic: title, big question, 10 lessons, none locked. Lesson 2
-    /// (written) opens; an unwritten lesson is a button that only shows a note.
+    /// Criterion 4, SK-030: Home → Topic: title, big question, every lesson of the syllabus, none
+    /// locked. The sample lesson (written) opens; an unwritten lesson is a button that only shows a
+    /// note. SK-062: the topic and which of its lessons are written come from the pack and
+    /// `content/syllabus.json`; Discoverer #1 has every lesson written, so its note is checked on
+    /// an unwritten topic by `testEveryGroupAndAnUnwrittenTopic` instead.
     func testTopicListsEveryLessonNoneLocked() throws {
+        let topic = try XCTUnwrap(try Self.syllabus()["discoverer"]?.topics.first { $0.key == fixture.topicKey }, fixture.topicKey)
         let app = launch(reset: true)
         createProfile(app, mode: "bilingual")
         openTopic(app)
-        XCTAssertEqual(app.staticTexts["topic.title"].label, "Ăn uống lành mạnh")
-        XCTAssertEqual(app.staticTexts["topic.question"].label, "What should we eat to stay healthy?")
-        XCTAssertTrue(app.staticTexts["Ta cần ăn gì để khoẻ mạnh?"].exists, "VI line under the question")
-        let lesson = app.buttons["topic.lesson.2"]
-        XCTAssertTrue(lesson.label.contains("Thức ăn cho ta những gì?"), lesson.label)
-        // Lesson 6 is written in the pack (Mâm cơm cân bằng), not in the fixtures.
-        XCTAssertTrue(app.buttons["topic.lesson.6"].exists || app.buttons["topic.lesson.soon.6"].exists, "lesson 6 row")
-        if app.buttons["topic.lesson.6"].exists {
-            XCTAssertTrue(app.buttons["topic.lesson.6"].label.contains("Mâm cơm cân bằng"), app.buttons["topic.lesson.6"].label)
-        }
-        for number in [1, 3, 4, 5, 7, 8, 9, 10] {
-            let soon = app.buttons["topic.lesson.soon.\(number)"]
-            XCTAssertTrue(soon.exists, "lesson \(number) row")
-            XCTAssertTrue(soon.label.contains("Chưa có nội dung"), soon.label)
+        XCTAssertEqual(app.staticTexts["topic.title"].label, fixture.topicTitleVI)
+        XCTAssertEqual(app.staticTexts["topic.question"].label, fixture.topicQuestionEN)
+        XCTAssertTrue(app.staticTexts[fixture.topicQuestionVI].exists, "VI line under the question")
+        let lesson = app.buttons["topic.lesson.\(fixture.lessonNumber)"]
+        XCTAssertTrue(lesson.label.contains(fixture.lessonTitleVI), lesson.label)
+        for number in 1...topic.lessons {
+            if topic.writtenNumbers.contains(number) {
+                XCTAssertTrue(app.buttons["topic.lesson.\(number)"].exists, "lesson \(number) row (written)")
+            } else {
+                let soon = app.buttons["topic.lesson.soon.\(number)"]
+                XCTAssertTrue(soon.exists, "lesson \(number) row")
+                XCTAssertTrue(soon.label.contains("Chưa có nội dung"), soon.label)
+            }
         }
         XCTAssertFalse(app.descendants(matching: .any).matching(NSPredicate(format: "identifier BEGINSWITH 'topic.lesson.locked'")).firstMatch.exists, "no locked lesson")
         XCTAssertFalse(app.staticTexts.matching(NSPredicate(format: "label CONTAINS[c] 'mở sau bài'")).firstMatch.exists)
-        app.buttons["topic.lesson.soon.1"].tap()
-        XCTAssertTrue(app.staticTexts["Bài này đang được soạn, sắp có nhé."].waitForExistence(timeout: 2), "the note")
-        XCTAssertFalse(element(app, "lesson.progress").exists, "an unwritten lesson opened")
-        XCTAssertTrue(app.staticTexts["topic.title"].exists)
+        if let unwritten = (1...topic.lessons).first(where: { !topic.writtenNumbers.contains($0) }) {
+            app.buttons["topic.lesson.soon.\(unwritten)"].tap()
+            XCTAssertTrue(app.staticTexts["Bài này đang được soạn, sắp có nhé."].waitForExistence(timeout: 2), "the note")
+            XCTAssertFalse(element(app, "lesson.progress").exists, "an unwritten lesson opened")
+            XCTAssertTrue(app.staticTexts["topic.title"].exists)
+        }
 
         lesson.tap()
         // SK-043: the lesson opens on its first Khởi động question (no title screen).
-        XCTAssertTrue(lessonOpened(app), "lesson 2 did not open")
-        XCTAssertTrue(element(app, "lesson.warmup.tag").exists, "lesson 2 opens on Khởi động")
+        XCTAssertTrue(lessonOpened(app), "lesson \(fixture.lessonNumber) did not open")
+        XCTAssertTrue(element(app, "lesson.warmup.tag").exists, "lesson \(fixture.lessonNumber) opens on Khởi động")
         app.buttons["lesson.back"].tap()
         app.buttons["header.back"].tap()
         XCTAssertTrue(app.staticTexts["home.greeting"].waitForExistence(timeout: 5))
         // The play button on the Home card opens the lesson the card names: the first written
         // lesson of the journey (SK-035 tester #1: which one moves as content is written, so it is
-        // read from the card, not written here). Home is still scrolled down to topic #9: bring the
-        // card back first.
+        // read from the card, not written here). Bring the card back on screen first, in case Home
+        // kept a scroll position.
         let start = app.buttons["home.start_lesson"]
         scrollHomeToTop(app, showing: start)
         XCTAssertGreaterThan(start.frame.minY, app.windows.firstMatch.frame.minY + 60, "the card is clear of the status bar")
@@ -251,14 +278,7 @@ final class OnboardingUITests: XCTestCase {
         XCTAssertEqual(element(app, "home.journey.title").label, "Hành trình Year 4")
 
         // The map draws its stops lazily: scroll to the unwritten topic.
-        let stop = app.buttons["home.topic.\(unwritten.key)"]
-        var swipes = 0
-        while !stop.isHittable, swipes < 12 {
-            swipes < 6 ? app.swipeUp() : app.swipeDown()
-            swipes += 1
-        }
-        stop.tap()
-        XCTAssertTrue(app.staticTexts["topic.title"].waitForExistence(timeout: 5), "an unwritten topic opens (\(unwritten.key))")
+        openTopicOnMap(app, key: unwritten.key)
         for number in 1...unwritten.lessons {
             XCTAssertTrue(app.buttons["topic.lesson.soon.\(number)"].exists, "lesson \(number)")
         }
@@ -317,8 +337,8 @@ final class OnboardingUITests: XCTestCase {
         let app = launch(reset: true)
         createProfile(app, mode: "en_first")
         openTopic(app)
-        XCTAssertEqual(app.staticTexts["topic.title"].label, "Healthy eating")
-        XCTAssertFalse(app.staticTexts["Ta cần ăn gì để khoẻ mạnh?"].exists)
+        XCTAssertEqual(app.staticTexts["topic.title"].label, fixture.topicTitleEN)
+        XCTAssertFalse(app.staticTexts[fixture.topicQuestionVI].exists)
         XCTAssertFalse(app.buttons["topic.show_second_language"].exists)
     }
 
@@ -333,7 +353,13 @@ final class OnboardingUITests: XCTestCase {
         XCTAssertTrue(app.buttons["Journey"].exists)
         openTopic(app)
         // Song ngữ: the topic is named in Vietnamese, whatever the device language.
-        XCTAssertEqual(app.staticTexts["topic.title"].label, "Ăn uống lành mạnh")
+        XCTAssertEqual(app.staticTexts["topic.title"].label, fixture.topicTitleVI)
+        // SK-062: every lesson of the sample topic is written; "Coming soon" is read on the first
+        // unwritten Discoverer topic of the syllabus.
+        let unwritten = try XCTUnwrap(try Self.syllabus()["discoverer"]?.topics.first { !$0.written }, "every Discoverer topic has a lesson")
+        app.buttons["header.back"].tap()
+        XCTAssertTrue(app.staticTexts["home.greeting"].waitForExistence(timeout: 5))
+        openTopicOnMap(app, key: unwritten.key)
         XCTAssertTrue(app.buttons["topic.lesson.soon.1"].label.contains("Coming soon"), app.buttons["topic.lesson.soon.1"].label)
     }
 
@@ -525,7 +551,7 @@ final class OnboardingUITests: XCTestCase {
         try shot("5-topic")
         app.swipeUp()
         try shot("5-topic-bottom")
-        app.buttons["topic.lesson.2"].tap()
+        app.buttons["topic.lesson.\(fixture.lessonNumber)"].tap()
         XCTAssertTrue(lessonOpened(app))
         try shot("6-lesson-warmup")
         app.buttons["lesson.back"].tap()

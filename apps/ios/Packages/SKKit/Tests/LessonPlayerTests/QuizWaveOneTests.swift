@@ -210,7 +210,7 @@ func packSession(_ lesson: Lesson, presentation: LessonPresentation, directory: 
 @Suite struct OrderLockTests {
     static let answer = ["q4_snail", "q4_decay", "q4_layers", "q4_found"]
 
-    /// `da-va-dat/08` q4: snail, layers, decay, found → snail (place 1) and found (place 4) stay
+    /// `da-va-dat/08` q4 (file `07-…` since SK-062; q4 unchanged by SK-063): snail, layers, decay, found → snail (place 1) and found (place 4) stay
     /// and are locked; decay and layers go back.
     @Test func rightPlacesLockAfterAWrongTry() {
         let wrong = ["q4_snail", "q4_layers", "q4_decay", "q4_found"]
@@ -240,7 +240,7 @@ func packSession(_ lesson: Lesson, presentation: LessonPresentation, directory: 
     }
 
     /// The session's scoring does not change: right on the second try is right with 0 points, and
-    /// `answer` keeps both tries (`da-va-dat/08` when the pack is built).
+    /// `answer` keeps both tries (`da-va-dat/08`, file `07-…` since SK-062, when the pack is built).
     @Test(.enabled(if: EmbeddedPack.isBuilt)) func secondTryRightScoresAsBefore() async throws {
         let lesson = try EmbeddedPack.lesson("da-va-dat", "hoa-thach-hinh-thanh-the-nao", in: try await EmbeddedPack.library())
         let directory = FileManager.default.temporaryDirectory.appendingPathComponent("OrderLockTests-\(UUID().uuidString)")
@@ -586,29 +586,44 @@ func packSession(_ lesson: Lesson, presentation: LessonPresentation, directory: 
     /// *People* picture, and "the young start a new life cycle" took the old banyan tree). They
     /// were kept out of this table until content-editor reworded the two Học groups (lượt 3);
     /// they now take `[2, 1, 4]` and `[1, 4, 3]` and are in the table like the rest.
+    ///
+    /// SK-062 (ios-dev 22/11): eight rows left with their lessons, archived (`archived: true`, the
+    /// library leaves them out, so the count below would miss them): `an-uong-lanh-manh/mam-com-can-bang`
+    /// [2, 1, 3], `da-va-dat/da-dung-lam-gi` [1, 4, 3], `da-va-dat/nhieu-cach-tao-thanh-hoa-thach`
+    /// [1, 2, 4], `da-va-dat/mary-anning-nguoi-san-hoa-thach` [1, 2, 4], `da-va-dat/nha-dia-chat-lam-gi`
+    /// [1, 3, 4], `ho-hap/giu-phoi-khoe` [2, 3, 4], `nao-bo-va-giac-quan/ngu-du-giac-va-doi-mu-bao-hiem`
+    /// [1, 3, 4], `thoi-tiet-va-thien-tai/an-toan-khi-co-bao-lu` [1, 2, 4].
+    ///
+    /// SK-063 (ios-dev 22/11, pack of 22/11 21:12): the app's matcher run on the Mac on every lesson
+    /// of the pack (the 39 rows SK-063 did not touch came out as before), each new row read
+    /// against its Học groups. Reworked lessons: `cac-chau-luc-va-dai-duong` [1, 3, 5] → [1, 3, 2]
+    /// (key point 3 is now the seven continents and five oceans, it takes "More continents"),
+    /// `lam-quen-voi-da` [1, 2, 4] → [1, 3, 4], `hoa-thach-hinh-thanh-the-nao` (merged) [1, 2, 4] →
+    /// [2, 3, 4], `mua-mua-bao` [1, 2, 4] → [2, 3, 4]; `cac-loai-dat-o-viet-nam` now keeps 1, 2, 3
+    /// and left the table. New lessons that move: five rows below; `da-sinh-ra-the-nao`,
+    /// `moi-loai-tho-mot-kieu` and `sat-lo-dat-va-lu-quet` keep 1, 2, 3.
     static let table: [String: [Int]] = [
-        "an-uong-lanh-manh/mam-com-can-bang": [2, 1, 3],
         "be-mat-trai-dat/dat-va-nuoc-tren-trai-dat": [1, 3, 2],
-        "be-mat-trai-dat/cac-chau-luc-va-dai-duong": [1, 3, 5],
-        "da-va-dat/lam-quen-voi-da": [1, 2, 4],
+        "be-mat-trai-dat/cac-chau-luc-va-dai-duong": [1, 3, 2],
+        "da-va-dat/lam-quen-voi-da": [1, 3, 4],
         "da-va-dat/da-nao-cung-hon": [1, 2, 4],
         "da-va-dat/da-nao-tham-nuoc": [1, 2, 4],
-        "da-va-dat/da-dung-lam-gi": [1, 4, 3],
-        "da-va-dat/hoa-thach-hinh-thanh-the-nao": [1, 2, 4],
-        "da-va-dat/nhieu-cach-tao-thanh-hoa-thach": [1, 2, 4],
-        "da-va-dat/mary-anning-nguoi-san-hoa-thach": [1, 2, 4],
+        "da-va-dat/hoa-thach-hinh-thanh-the-nao": [2, 3, 4],
         "da-va-dat/dat-gom-nhung-gi": [1, 4, 3],
-        "da-va-dat/cac-loai-dat-o-viet-nam": [3, 1, 2],
         "da-va-dat/the-nao-la-dat-tot": [1, 2, 4],
-        "da-va-dat/nha-dia-chat-lam-gi": [1, 3, 4],
-        "ho-hap/giu-phoi-khoe": [2, 3, 4],
         "khung-long/hoa-thach-ke-chuyen-khung-long": [1, 3, 4],
         "nao-bo-va-giac-quan/nao-dieu-khien-co-the": [1, 2, 4],
         "nao-bo-va-giac-quan/day-than-kinh-truyen-tin": [1, 2, 4],
-        "nao-bo-va-giac-quan/ngu-du-giac-va-doi-mu-bao-hiem": [1, 3, 4],
         "thoi-tiet-va-thien-tai/nang-mua-gio-may": [1, 3, 4],
-        "thoi-tiet-va-thien-tai/mua-mua-bao": [1, 2, 4],
-        "thoi-tiet-va-thien-tai/an-toan-khi-co-bao-lu": [1, 2, 4],
+        "thoi-tiet-va-thien-tai/mua-mua-bao": [2, 3, 4],
+        // SK-063 new lessons (ios-dev 22/11). Weak but not wrong: in `giac-quan-cua-con-vat` key
+        // point 3 ("their senses help them find food and stay safe") shares no two words with a
+        // group and takes the one left, "Night eyes".
+        "da-va-dat/duoi-lop-dat-la-gi": [1, 2, 4],
+        "da-va-dat/vo-trai-dat": [2, 3, 4],
+        "da-va-dat/xuong-toi-loi-trai-dat": [2, 3, 4],
+        "nao-bo-va-giac-quan/giac-quan-cua-con-vat": [1, 4, 3],
+        "thoi-tiet-va-thien-tai/giong-sam-va-set": [1, 3, 4],
         "chuoi-thuc-an/con-vat-kiem-an-the-nao": [1, 2, 4],
         "chuoi-thuc-an/chuoi-thuc-an-la-gi": [1, 4, 3],
         "chuoi-thuc-an/moi-loai-mot-vai": [1, 2, 4],

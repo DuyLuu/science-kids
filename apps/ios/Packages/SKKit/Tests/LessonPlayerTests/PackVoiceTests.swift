@@ -6,10 +6,12 @@ import Testing
 @testable import LessonPlayer
 
 /// SK-025 on the real pack (`content/.build/pack`, content-cli build of SK-024), when it is built on
-/// this machine; skipped otherwise (the pack is not in git). Lesson 1 as the app plays it.
+/// this machine; skipped otherwise (the pack is not in git). The sample lesson as the app plays it:
+/// SK-062, Discoverer #1 lesson 1 *Đất và nước trên Trái Đất* (lesson 1 of Ăn uống lành mạnh is
+/// archived, the app no longer opens it).
 @MainActor
 @Suite struct PackVoiceTests {
-    static let lessonID = UUID(uuidString: "4b11eb40-9a47-4e5e-b4b5-bea60264ded3")!
+    static let lessonID = UUID(uuidString: "87429abc-33e3-403c-a228-4d4510da6e53")!
 
     /// `content/.build/pack` above this file, if built.
     nonisolated static let builtPack: URL? = {
@@ -26,7 +28,7 @@ import Testing
         let root = try #require(builtPack)
         let pack = try await ContentPack.load(from: DirectoryPackSource(root: root), appVersion: nil)
         #expect(pack.rejected.isEmpty, "\(pack.rejected)")
-        let lesson = try #require(pack.library.lesson(id: lessonID)?.lesson, "lesson 1 in the pack")
+        let lesson = try #require(pack.library.lesson(id: lessonID)?.lesson, "the sample lesson in the pack")
         return (pack, lesson)
     }
 

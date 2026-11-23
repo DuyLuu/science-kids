@@ -37,12 +37,10 @@ if [[ -f "$pack" ]]; then
   echo "==> Content pack found: content/.build/pack (embedded at build time)"
 else
   echo "warning: no content pack at content/.build/pack: the app will run on the fixtures, without audio." >&2
-  echo "         Build it for lesson 1 (tools/content-cli/README.md; no network once content/.audio has the clips):" >&2
-  echo "           cd tools/content-cli && npm install          # from the repo root" >&2
-  echo "           F=../../packages/content-schema/fixtures/valid/discoverer/an-uong-lanh-manh" >&2
-  echo "           T=../../content/.build/tts/discoverer/an-uong-lanh-manh" >&2
-  echo "           npm run tts -- \$F/topic.json \$F/01-thuc-an-cho-ta-nhung-gi.json --out \$T" >&2
-  echo "           npm run build -- \$T/topic.json \$T/01-thuc-an-cho-ta-nhung-gi.json --out ../../content/.build/pack" >&2
+  echo "         The fixture topic is no longer in the syllabus (SK-062): it shows after the listed topics," >&2
+  echo "         and the lesson UI tests need the pack. Build it with tools/content-cli for every topic of" >&2
+  echo "         content/ (tools/content-cli/README.md, \"Đường đi đầy đủ\": import, tts --lang en," >&2
+  echo "         tts --lang vi, build; no network once content/.audio has the clips)." >&2
   echo "         Then build the app again (the build phase \"Embed content pack\" copies it)." >&2
 fi
 

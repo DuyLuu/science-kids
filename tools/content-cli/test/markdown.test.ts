@@ -4,6 +4,8 @@
 // added or be mid-edit without turning them red. When _topic.md or lesson 1 changes, regenerate
 // (README "Markdown", Fixture): packages/content-schema fixtures by `import`, then
 // `node scripts/make-invalid-fixtures.mjs` there, then the copy in test/fixtures/markdown/valid.
+// SK-062 (20/11): the topic and lesson 1 are archived in content/ (`archived: true`); the fixtures keep
+// `archived: false` (app tests need a lesson that shows), so that one line is the only allowed difference.
 import assert from "node:assert/strict";
 import { spawnSync } from "node:child_process";
 import { cpSync, existsSync, mkdirSync, mkdtempSync, readdirSync, readFileSync, renameSync, rmSync, writeFileSync } from "node:fs";
@@ -109,13 +111,17 @@ const mdOptions = (root: string, inputs: string[]) => ({
 });
 const listAll = (dir: string): string[] =>
   existsSync(dir) ? readdirSync(dir, { recursive: true, withFileTypes: true }).filter((entry) => entry.isFile()).map((entry) => path.join(entry.parentPath, entry.name)) : [];
+/** A file of content/ as the fixtures hold it: `archived: true` (SK-062) read as `archived: false`. */
+const unarchived = (text: string) => text.replace(/^archived: true$/m, "archived: false");
+const contentFile = (name: string) => unarchived(readFileSync(path.join(CONTENT_TOPIC, name), "utf8"));
+
 /** _topic.md + lesson 1 of content/, copied alone into <scratch>/<name>/discoverer/an-uong-lanh-manh/ (content root <scratch>/<name>). */
 function lesson1FromContent(name: string): string {
   const root = path.join(scratch, name);
   const dir = path.join(root, TOPIC_REL);
   rmSync(root, { recursive: true, force: true });
   mkdirSync(dir, { recursive: true });
-  for (const file of ["_topic.md", "01-thuc-an-cho-ta-nhung-gi.md"]) cpSync(path.join(CONTENT_TOPIC, file), path.join(dir, file));
+  for (const file of ["_topic.md", "01-thuc-an-cho-ta-nhung-gi.md"]) writeFileSync(path.join(dir, file), contentFile(file));
   return root;
 }
 
@@ -141,9 +147,9 @@ describe("bài 1: markdown -> JSON khớp fixture (A1, A2)", () => {
     assert.equal(`${JSON.stringify(topic!.lessons[0]!.data, null, 2)}\n`, readFileSync(LESSON_FILE, "utf8"), "01-thuc-an-cho-ta-nhung-gi.json");
   });
 
-  test("bản chép trong test/fixtures/markdown/valid trùng content/ (sinh lại khi bài 1 đổi)", () => {
+  test("bản chép trong test/fixtures/markdown/valid trùng content/ (sinh lại khi bài 1 đổi; khác duy nhất dòng archived, SK-062)", () => {
     for (const name of ["_topic.md", "01-thuc-an-cho-ta-nhung-gi.md"]) {
-      assert.equal(readFileSync(path.join(VALID, TOPIC_REL, name), "utf8"), readFileSync(path.join(CONTENT_TOPIC, name), "utf8"), name);
+      assert.equal(readFileSync(path.join(VALID, TOPIC_REL, name), "utf8"), contentFile(name), name);
     }
   });
 
@@ -156,6 +162,21 @@ describe("bài 1: markdown -> JSON khớp fixture (A1, A2)", () => {
     ]);
     assert.match(warningsOf(report)[0]!.message, /2 dòng \[CẦN KIỂM\] \(dòng 46, 55\)/);
     assert.match(warningsOf(report)[1]!.message, /5 dòng \[CẦN KIỂM\] \(dòng 41, 74, 162, 463, 643\)/);
+  });
+
+  test("SK-062: bài lưu kho không có md_needs_check; chủ đề lưu kho thì cả _topic.md và bài; lỗi vẫn báo như cũ", () => {
+    const archive = (file: string): Edit => ({ file, replace: ["\narchived: false\n", "\narchived: true\n"] });
+    const lessonOnly = check(materialize("archived-lesson", [archive(LESSON_REL)]));
+    assert.deepEqual(errorsOf(lessonOnly), []);
+    assert.deepEqual(warningsOf(lessonOnly).map(brief), [{ file: `${TOPIC_REL}/_topic.md`, line: 46, pointer: "/", code: "md_needs_check" }]);
+
+    const wholeTopic = check(materialize("archived-topic", [archive(`${TOPIC_REL}/_topic.md`)]));
+    assert.deepEqual(errorsOf(wholeTopic), []);
+    assert.deepEqual(warningsOf(wholeTopic), []);
+
+    // A broken archived lesson still fails: only the finishing warning is skipped.
+    const broken = check(materialize("archived-broken", [archive(LESSON_REL), { file: LESSON_REL, replace: ["### q1\nid: 1462983f-bd03-44ee-a91b-65b4ee731e51\nformat: single_choice\n", "### q1\nid: 1462983f-bd03-44ee-a91b-65b4ee731e51\nformat: single_choise\n"] }]));
+    assert.deepEqual(errorsOf(broken).map((issue) => issue.code), ["md_unknown_format"]);
   });
 
   test("CLI import (spawn): exit 0, ghi <age_group>/<slug>/topic.json + 01-….json trùng fixture, in lệnh tts/build tiếp theo", () => {
@@ -393,7 +414,10 @@ describe("gọi lệnh (D2) và không nạp tts (D1)", () => {
     // Lesson 1 only (its _topic.md comes along): other lessons of content/ do not decide this test.
     const result = run(["validate", path.relative(REPO, path.join(CONTENT_TOPIC, "01-thuc-an-cho-ta-nhung-gi.md"))], { cwd: REPO });
     assert.equal(result.status, 0, result.out + result.err);
-    assert.match(result.out, /^content\/discoverer\/an-uong-lanh-manh\/01-thuc-an-cho-ta-nhung-gi\.md:41 \/ \[md_needs_check\]/m);
+    // SK-062: this lesson is archived, so its [CẦN KIỂM] lines are no longer reported (md_needs_check);
+    // the summary line still shows the paths relative to the repo root.
+    assert.match(result.out, /^validate: 2 file markdown \(1 topic, 1 bài\) · nhóm discoverer · 0 lỗi · .* · gốc nội dung content · /m);
+    assert.ok(!result.out.includes(REPO), result.out);
     const readme = readFileSync(path.join(CLI_ROOT, "README.md"), "utf8");
     assert.ok(readme.includes("npm --prefix tools/content-cli run validate -- content/discoverer/an-uong-lanh-manh"));
     for (const code of Object.keys(MD_CODES)) assert.ok(readme.includes(`\`${code}\``), `README thiếu ${code}`);

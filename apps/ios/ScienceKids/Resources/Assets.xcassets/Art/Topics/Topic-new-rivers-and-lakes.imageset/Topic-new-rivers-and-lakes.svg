@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <!-- Science Kids · topic icon · new-rivers-and-lakes · mây trắng rơi mưa xuống đồi, con sông chảy trên vách đá đổ thành thác xuống hồ (vòng nước: mây, mưa, sông, thác, hồ; khác new-mountains-rivers-and-seas: không núi nhọn, không đồng lúa, không biển, không thuyền; khác new-weather: mây sáng nhỏ, không sét; khác introduction-to-states-of-matter-and-changing-states: không khối băng, không hơi nước). Style E, paper layers bottom to top, no filter: the app adds shadow.paper_1 (journey-roadmap-spec.md). -->
+  <g fill="#2F5B57"><path d="M28 46 C 34 37, 42 31.6, 50 32 C 56 32.4, 60 37, 62 42 V46 Z"/></g>
+  <g fill="#D7C8A5"><path d="M40 22.4 C 35.6 22.4, 34.6 16.8, 38.8 15.8 C 38.8 11, 44 8.8, 47.4 11.6 C 49.6 7.4, 56.4 7.6, 57.4 12.6 C 61.4 12.6, 63 17.4, 60.4 20 C 61.6 21.6, 60.6 22.4, 59 22.4 Z"/></g>
+  <g fill="#E2D4B4"><path d="M39 20.4 C 34.6 20.4, 33.6 14.8, 37.8 13.8 C 37.8 9, 43 6.8, 46.4 9.6 C 48.6 5.4, 55.4 5.6, 56.4 10.6 C 60.4 10.6, 62 15.4, 59.4 18 C 60.6 19.6, 59.6 20.4, 58 20.4 Z"/></g>
+  <g fill="#2E4A6E"><path d="M44 25.4 C 44 25.4, 45.7 27.4, 45.7 29 A1.7 1.7 0 0 1 42.3 29 C 42.3 27.4, 44 25.4, 44 25.4 Z"/><path d="M52 27.6 C 52 27.6, 53.7 29.6, 53.7 31.2 A1.7 1.7 0 0 1 50.3 31.2 C 50.3 29.6, 52 27.6, 52 27.6 Z"/></g>
+  <g fill="#3B6E6A"><path d="M2 15.6 C 8 14.8, 14 16.4, 20 18.2 C 24 19.4, 27 20.4, 28.4 22.2 C 28.8 22.8, 29 23.8, 29 24.8 L29.6 33 L28.4 36.4 L29.8 47 H2 Z"/></g>
+  <g fill="#2F5B57"><path d="M21 26.4 C 24.4 26, 27.4 26.6, 29 27.4 L29.6 33 L28.4 36.4 L29.8 47 H21.6 C 22.6 40, 22.6 33, 21 26.4 Z"/></g>
+  <g fill="#2E4A6E"><ellipse cx="34" cy="52.6" rx="28" ry="8.6"/><path d="M2 18.8 C 8 18.2, 14 19.4, 20 21 C 23.6 22, 26.4 22.6, 28.6 23.6 L28.9 27.2 C 25 26, 21 25.4, 16 24.2 C 11 23, 6 22.4, 2 22.6 Z"/></g>
+  <g fill="#24395A"><path d="M7 54.6 C 18 58.4, 50 58.4, 61 54.6 C 58 58.8, 47 61.2, 34 61.2 C 21 61.2, 10 58.8, 7 54.6 Z"/></g>
+  <g fill="#CFDCD8"><path d="M27 22.6 C 30 22.2, 33 22.8, 34.6 24 C 34.4 31, 35 39, 36.8 47.4 H27.4 C 27.8 39, 27.8 31, 27 22.6 Z"/></g>
+  <g fill="#FBF6EA"><circle cx="28.4" cy="47.4" r="2.4"/><circle cx="32.2" cy="46.4" r="2.6"/><circle cx="36" cy="47.6" r="2.2"/><path d="M44 52 C 47 50.8, 51 50.8, 54 52 C 51 51.4, 47 51.4, 44 52 Z"/><path d="M13 53.4 C 16 52.2, 20 52.2, 23 53.4 C 20 52.8, 16 52.8, 13 53.4 Z"/></g>
+</svg>

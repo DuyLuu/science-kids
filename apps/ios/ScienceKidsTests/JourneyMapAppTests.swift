@@ -10,12 +10,13 @@ import UIKit
 /// a topic, the items of the map for each group, the seals stamped once.
 @MainActor
 @Suite struct JourneyMapAppTests {
-    /// The 43 icons of the designer are in the catalog as `Topic-<key>`, one for every topic of the
-    /// bundled syllabus (no more "•••" on the journey).
+    /// The 40 icons of the designer (SK-062) are in the catalog as `Topic-<key>`, one for every
+    /// topic of the bundled syllabus (no more "•••" on the journey). The syllabus alone: the
+    /// fixture topic is no longer listed (SK-062) and has no icon of its own.
     @Test func everySyllabusTopicHasItsIcon() throws {
-        let content = BundledContent.fixtures()
-        let topics = Topic.AgeGroup.known.flatMap { content.journey(for: $0) }
-        #expect(topics.count == 43)
+        let syllabus = try #require(BundledContent.bundledSyllabus())
+        let topics = Topic.AgeGroup.known.flatMap { Journey.topics(for: $0, syllabus: syllabus, library: .empty) }
+        #expect(topics.count == 40)
         for topic in topics {
             #expect(UIImage(named: TopicIcon.assetName(key: topic.key)) != nil, "Topic-\(topic.key)")
             #expect(TopicIcon.name(key: topic.key, strand: topic.strand) == "Topic-\(topic.key)", "\(topic.key) uses its own icon")
@@ -27,10 +28,10 @@ import UIKit
 
     /// The icon of a topic: its own when the catalog has it, else its strand's, else none.
     @Test func iconFallsBackToTheStrand() {
-        let catalog: Set<String> = ["Topic-new-dinosaurs", "Topic-healthy-eating", "Topic-earth-sun-and-moon"]
+        let catalog: Set<String> = ["Topic-new-dinosaurs", "Topic-human-body-parts", "Topic-earth-sun-and-moon"]
         let exists = { (name: String) in catalog.contains(name) }
         #expect(TopicIcon.name(key: "new-dinosaurs", strand: .earthSky, exists: exists) == "Topic-new-dinosaurs")
-        #expect(TopicIcon.name(key: "a-topic-only-the-content-has", strand: .humansHealth, exists: exists) == "Topic-healthy-eating")
+        #expect(TopicIcon.name(key: "a-topic-only-the-content-has", strand: .humansHealth, exists: exists) == "Topic-human-body-parts")
         #expect(TopicIcon.name(key: "another", strand: .earthSky, exists: exists) == "Topic-earth-sun-and-moon")
         #expect(TopicIcon.name(key: "another", strand: .materials, exists: exists) == nil, "strand icon missing")
         #expect(TopicIcon.name(key: "another", strand: Topic.Strand(rawValue: "future"), exists: exists) == nil, "unknown strand")
@@ -38,23 +39,26 @@ import UIKit
     }
 
     /// The map of each group: a post per stage then its topics, the flag at the end; ids unique,
-    /// topics in journey order. Discoverer 3 stages (5 + 6 + 6), Explorer 6 (1 + 2 + 2 + 2 + 1 + 2, SK-061), Scientist 3.
+    /// topics in journey order. SK-064 (stages of 4–5 topics): Discoverer 3 stages (5 + 5 + 4),
+    /// Explorer 2 (5 + 5), Scientist 4 (4 × 4); until SK-064 they were cut by Oak year (Discoverer
+    /// 7 stages after SK-062, Explorer 6, Scientist 3). The fixture grafted on Discoverer #6
+    /// (`fixturesOnTheSyllabus`): 14 topics, nothing appended.
     @Test func mapItemsOfEachGroup() throws {
-        let content = BundledContent.fixtures()
+        let content = BundledContentTests.fixturesOnTheSyllabus()
         func entries(_ group: Topic.AgeGroup) -> [JourneyMapEntry] {
             JourneyMapEntry.entries(JourneyProgress(topics: content.journey(for: group), progress: .empty))
         }
         let discoverer = entries(.discoverer)
-        #expect(discoverer.count == 3 + 17 + 1)
-        #expect(discoverer.map(\.index) == Array(0..<21))
-        #expect(Set(discoverer.map(\.id)).count == 21)
+        #expect(discoverer.count == 3 + 14 + 1)
+        #expect(discoverer.map(\.index) == Array(0..<18))
+        #expect(Set(discoverer.map(\.id)).count == 18)
         let posts: [Int] = discoverer.enumerated().compactMap { offset, entry in
             if case .milestone = entry.kind { return offset }
             return nil
         }
-        #expect(posts == [0, 6, 13])
+        #expect(posts == [0, 6, 12])
         if case .flag(let topics, let done) = try #require(discoverer.last).kind {
-            #expect(topics == 17 && done == 0)
+            #expect(topics == 14 && done == 0)
         } else {
             Issue.record("the map ends on the flag")
         }
@@ -63,7 +67,7 @@ import UIKit
             return nil
         }
         #expect(keys == content.journey(for: .discoverer).map(\.key))
-        // On a new profile the first written topic is the one of "Học tiếp" (the fixtures: #9).
+        // On a new profile the first written topic is the one of "Học tiếp" (the grafted fixture: #6).
         let current: [String] = discoverer.compactMap { entry in
             if case .stop(let stop, _) = entry.kind, stop.isCurrent { return stop.topic.key }
             return nil
@@ -71,13 +75,39 @@ import UIKit
         let firstWritten = content.journey(for: .discoverer).first { $0.firstPlayable != nil }?.key
         #expect(firstWritten != nil)
         #expect(current == [firstWritten].compactMap { $0 })
-        // Explorer since SK-061 (Duy 20/11): six stages (Year 1, 2, new, 1, 2, new), 10 stops, the flag.
-        #expect(entries(.explorer).count == 6 + 10 + 1)
-        #expect(entries(.scientist).count == 3 + 16 + 1)
+        // SK-064: Explorer two stages of 5, 10 stops, the flag; Scientist four stages of 4.
+        #expect(entries(.explorer).count == 2 + 10 + 1)
+        #expect(entries(.scientist).count == 4 + 16 + 1)
         #expect(JourneyMapEntry.entries(JourneyProgress(topics: [], progress: .empty)).isEmpty)
-        // Laid out on a 390 phone, the map is the canvas's 2430 tall (rows at their minimum).
+        #expect(firstWritten == BundledContentTests.graftKey)
+        // Laid out on a 390 phone with the rows at their minimum (spec 6): 34 to the first post,
+        // per stage 96 to its first stop then 124 per stop, 104 from a stage's last stop to the
+        // next post, 110 to the flag, 54 under it. The canvas's 3 stages (5 + 6 + 6) were 2430;
+        // SK-064's 3 stages (5 + 5 + 4): 34 + (592 + 592 + 468) + 2 × 104 + 110 + 54 = 2058.
         let map = JourneyMapGeometry.layout(discoverer.map(\.item), width: 390)
-        #expect(map.size.height == 2430)
+        #expect(map.size.height == 2058)
+    }
+
+    /// The map's VoiceOver label is the topic's name then its state: ". " between them, but no
+    /// extra full stop after a name that ends a sentence (22/11: "Cây sống thế nào?. Sắp có").
+    @Test func spokenNameTakesNoSecondMark() {
+        #expect(SpokenJoin.sentence("Đá và đất") == "Đá và đất. ")
+        #expect(SpokenJoin.sentence("Cây sống thế nào?") == "Cây sống thế nào? ")
+        #expect(SpokenJoin.sentence("How plants live?") == "How plants live? ")
+        #expect(SpokenJoin.sentence("Wow!") == "Wow! ")
+        #expect(SpokenJoin.sentence("The end.") == "The end. ")
+        #expect(SpokenJoin.sentence("Và rồi…") == "Và rồi… ")
+        #expect(SpokenJoin.sentence("Is Na right?\u{201D}") == "Is Na right?\u{201D} ", "a closing quote after the mark")
+        #expect(SpokenJoin.sentence("Đá và đất  ") == "Đá và đất. ", "trailing spaces dropped")
+        #expect(SpokenJoin.sentence("Earth's surface: volcanoes, earthquakes and oceans") == "Earth's surface: volcanoes, earthquakes and oceans. ")
+        #expect(SpokenJoin.sentence("") == "")
+        // Every Discoverer title of the syllabus that ends with "?" takes no second mark.
+        let syllabus = BundledContent.bundledSyllabus()
+        for topic in syllabus?.topics(for: .discoverer) ?? [] {
+            for title in [topic.title.en, topic.title.vi].compactMap({ $0 }) {
+                #expect(!SpokenJoin.sentence(title).contains("?."), "\(topic.key): \(title)")
+            }
+        }
     }
 
     /// A topic's seal is stamped in only the first time Home shows it done: nothing at the first

@@ -284,7 +284,7 @@ private struct BadgeButton: View {
             .contentShape(Rectangle())
         }
         .buttonStyle(.paperPress)
-        .accessibilityLabel(Text(StrandText.question(badge.strand)) + Text(verbatim: ". ") + BadgeStatus.spoken(badge))
+        .accessibilityLabel(Text(StrandText.question(badge.strand)) + Text(verbatim: StrandText.afterQuestion(badge.strand)) + BadgeStatus.spoken(badge))
         .accessibilityAddTraits(isSelected ? .isSelected : [])
         .accessibilityIdentifier("badges.badge.\(badge.strand.rawValue)")
     }
@@ -403,7 +403,7 @@ private struct BadgeCaption: View {
         .paperSurface(Tokens.Role.surfacePaper, shadow: Tokens.Shadow.paper2, cornerRadius: Tokens.Radius.tag)
         .accessibilityElement(children: .ignore)
         .accessibilityLabel(
-            Text(StrandText.question(badge.strand)) + Text(verbatim: ". ") + BadgeStatus.spoken(badge) + Text(verbatim: ". ")
+            Text(StrandText.question(badge.strand)) + Text(verbatim: StrandText.afterQuestion(badge.strand)) + BadgeStatus.spoken(badge) + Text(verbatim: ". ")
                 + Text(StrandText.name(badge.strand)) + Text(verbatim: ": ")
                 + Text(verbatim: badge.stops.map { mode.name($0.topic.title) }.joined(separator: ", "))
         )

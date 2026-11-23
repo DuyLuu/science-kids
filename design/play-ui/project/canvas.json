@@ -510,8 +510,8 @@
       "x": 940,
       "y": 13550,
       "w": 390,
-      "h": 3000,
-      "title": "Bản đồ A · cả trang cuộn (17 chủ đề)",
+      "h": 2628,
+      "title": "Bản đồ A · cả trang cuộn (14 chủ đề, 3 chặng)",
       "radius": 24,
       "is_interactive": true
     },
@@ -519,8 +519,8 @@
       "x": 1410,
       "y": 13550,
       "w": 390,
-      "h": 2286,
-      "title": "Bản đồ B · cả trang cuộn (17 chủ đề)",
+      "h": 2028,
+      "title": "Bản đồ B · cả trang cuộn (14 chủ đề, 3 chặng)",
       "radius": 24,
       "is_interactive": true
     },
@@ -805,14 +805,14 @@
     "discovererRoadmapTitle": {
       "x": 0,
       "y": 13300,
-      "text": "Discoverer · 5 Bản đồ hành trình (designer 10/11, chờ Duy chọn A hoặc B; màn 4 cũ giữ nguyên tới khi chốt)",
+      "text": "Discoverer · 5 Bản đồ hành trình (designer 10/11; Duy chọn A ngày 10/11, SK-034; chặng chia đều 4–5 chủ đề ngày 22/11, SK-064)",
       "kind": "title1",
       "maxW": 3320
     },
     "discovererRoadmapRules": {
       "x": 3400,
       "y": 13550,
-      "text": "Bản đồ hành trình (Duy góp ý 10/11: \"phải nhìn như road map\", \"không có dấu hiệu gì là đã xong\")\n• Một dải giấy sáng uốn lượn nối các chặng, đọc từ trên xuống; mỗi chủ đề là một chặng có icon riêng (bảng icon bên cạnh)\n• Không khoá: chặng nào cũng bấm được, kể cả \"Sắp có\" (mở màn Chủ đề với các bài \"Chưa có nội dung\")\n• Đã xong: mảnh lót và triện lá tre có dấu tích, 3 sao, \"Đã xong · 5/5 bài\" chữ than tre. Phương án: triện đỏ son (xem chú giải)\n• Đang học (thẻ Học tiếp): đĩa to 80, mảnh lót vàng hoè, vòng bài (lá tre đã xong, vàng hoè bài kế, giấy lõm còn lại), avatar của bé đứng cạnh\n• Chưa học: giấy sáng, icon đủ màu, \"Mức 2 · 0/2 bài\". Sắp có: giấy lõm, icon xám nhạt, tên chữ phụ, \"Sắp có\"\n• Cột cây số chia chặng theo năm Oak trong syllabus.json (chủ đề mới · Year 3 · Year 4), mỗi chặng ghi x/n xong; cuối đường có cờ đích\n• A: đường quanh co trái–phải, đĩa 64, nhìn ra bản đồ nhất, khoảng 124pt một chặng. B: đường mòn sát trái, đĩa 56, gọn (86pt một chặng), tên dài dễ đọc hơn\n• Màu đường đi không đổi theo tiến độ: không khoá nên bé có thể xong chặng 9 trước chặng 1\n• Motion: một lượt hiện cho phần trên màn; triện đóng chỉ khi chủ đề vừa xong; chuyển động lặp duy nhất vẫn là nút chơi của thẻ Học tiếp; giảm chuyển động tắt hết\n• Spec cho ios-dev: design/play-ui/journey-roadmap-spec.md"
+      "text": "Bản đồ hành trình (Duy góp ý 10/11: \"phải nhìn như road map\", \"không có dấu hiệu gì là đã xong\")\n• Một dải giấy sáng uốn lượn nối các chặng, đọc từ trên xuống; mỗi chủ đề là một điểm dừng có icon riêng (bảng icon bên cạnh)\n• Không khoá: chủ đề nào cũng bấm được, kể cả \"Sắp có\" (mở màn Chủ đề với các bài \"Chưa có nội dung\")\n• Đã xong: mảnh lót và triện lá tre có dấu tích, 3 sao, \"Đã xong · 5/5 bài\" chữ than tre. Phương án: triện đỏ son (xem chú giải)\n• Đang học (thẻ Học tiếp): đĩa to 80, mảnh lót vàng hoè, vòng bài (lá tre đã xong, vàng hoè bài kế, giấy lõm còn lại), avatar của bé đứng cạnh\n• Chưa học: giấy sáng, icon đủ màu, \"Mức 2 · 0/2 bài\". Sắp có: giấy lõm, icon xám nhạt, tên chữ phụ, \"Sắp có\"\n• Cột cây số chia chặng đều, tối đa 5 chủ đề một chặng (SK-064, 22/11): số chặng = ⌈N/5⌉, chia đều, dư cho các chặng đầu; không theo năm Oak, không ghi Year. Discoverer 14 chủ đề = 3 chặng 5 · 5 · 4; Explorer 10 = 5 · 5; Scientist 16 = 4 · 4 · 4 · 4. Cột mốc ghi \"Chặng n\" và \"x/n xong\"; cuối đường có cờ đích\n• A: đường quanh co trái–phải, đĩa 64, nhìn ra bản đồ nhất, khoảng 124pt một chặng. B: đường mòn sát trái, đĩa 56, gọn (86pt một chặng), tên dài dễ đọc hơn\n• Tình huống vẽ (danh mục 22/11): #1 đang học 3/5, #2 đã xong, #3–#6 chưa học (đã có bài), #7–#14 sắp có\n• Màu đường đi không đổi theo tiến độ: không khoá nên bé có thể xong chủ đề 9 trước chủ đề 1\n• Motion: một lượt hiện cho phần trên màn; triện đóng chỉ khi chủ đề vừa xong; chuyển động lặp duy nhất vẫn là nút chơi của thẻ Học tiếp; giảm chuyển động tắt hết\n• Spec cho ios-dev: design/play-ui/journey-roadmap-spec.md"
     },
     "discovererRoadmapIpad": {
       "x": 3400,

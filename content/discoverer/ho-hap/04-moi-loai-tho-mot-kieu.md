@@ -1,0 +1,782 @@
+---
+id: d63c5743-4e2e-4434-a58d-17a76a9c506e
+topic: ho-hap
+slug: moi-loai-tho-mot-kieu
+order: 4
+stage: review
+est_minutes: 8
+sensitive: false
+archived: false
+ai_draft: true
+---
+
+## Tiêu đề
+en: Different ways animals breathe
+vi: Mỗi loài thở một kiểu: phổi, mang, da
+> Đúng từng chữ bảng 1b của SK-062 (#3 bài 4). Nghe thử giọng VI đọc dấu hai chấm trong tiêu đề như một chỗ ngắt.
+
+## Mục tiêu
+en: I can say how different animals breathe.
+vi: Em kể được các con vật khác nhau thở bằng cách nào.
+> Trạng thái: **nháp do AI soạn (content-editor), chưa duyệt.** Ticket SK-063, ngày 22/11/2026. Bài mới thay bài `giu-phoi-khoe` (đã lưu kho ở SK-062, lý do G3: bài sức khoẻ, lối sống). Mọi dòng `id:` để trống; phiên chính chạy `ids` cho bài này **trước** bài `nao-bo-va-giac-quan/giac-quan-cua-con-vat` và trước khi `validate` bài `nao-bo-va-giac-quan/nao-dieu-khien-co-the` (hai bài đó có câu Khởi động trỏ về đây).
+> G1, G2: tên bài, Mục tiêu, ý chính nói về một hiện tượng của tự nhiên (con vật thở), không tên nước, người, nghề, dụng cụ. G3: bài không có câu an toàn. G5: ví dụ trộn khắp nơi (cá mập, rùa biển, cá voi, sa mạc Xa-ha-ra) đứng cạnh ví dụ quen (cua đồng, cái ao, ếch).
+> Bài cuối chủ đề (`review`): Khởi động ôn bài ba, bài hai (câu "Em nghĩ sao?" `air_goes_to_belly`) và *Bề mặt Trái Đất* bài một; ô Học cuối gom cả chủ đề (phổi của người ở bài một, hai, ba đặt cạnh mang, da, lỗ thở).
+
+## Ý chính
+1.en: Fish use gills to take oxygen from water.
+1.vi: Cá dùng mang để lấy khí ô-xi trong nước.
+> [CẦN KIỂM] Cá lấy khí ô-xi hoà tan trong nước: nước vào qua miệng, chảy qua mang, ra ở khe dưới nắp mang hai bên đầu. Cùng cách nói với `fish_do_not_breathe` ở `_topic.md`.
+2.en: Frogs breathe with lungs and through their wet skin.
+2.vi: Ếch thở bằng phổi, và thở cả qua làn da ẩm.
+> [CẦN KIỂM] Ếch trưởng thành thở bằng phổi và trao đổi khí qua da (và niêm mạc miệng); da phải ẩm thì khí mới đi qua được. Nòng nọc thở bằng mang. Giun đất thở qua da ẩm. Chữ cho trẻ không nói "trao đổi khí".
+3.en: Insects breathe through tiny holes along their body.
+3.vi: Côn trùng thở qua những lỗ rất nhỏ dọc thân.
+> [CẦN KIỂM] Côn trùng không có phổi: không khí vào qua các lỗ thở dọc hai bên thân, rồi theo hệ ống khí đi khắp cơ thể. Tên "lỗ thở" theo sách Sinh học; chữ cho trẻ không dùng "ống khí", "khí quản côn trùng".
+> Ba ý đi từ cụ thể tới trừu tượng: mang cá bé thấy được (nắp mang phập phồng), da ếch bé thấy ướt nhưng không thấy khí đi qua, lỗ thở của côn trùng rất nhỏ và ống khí bên trong không nhìn thấy.
+> Kế thừa Explorer (bản rà 20/11 mục 8.1, 8.3): Explorer #1 bài 4 và bài một chủ đề này đã dạy "cá thở bằng mang" ở mức thấy. Bài này coi đó là ý ôn (ô đầu nhắc lại một câu), rồi đào sâu: nước đi đường nào qua mang, ếch thở qua da, côn trùng có lỗ thở. Bé chưa học Explorer vẫn theo được, vì ô đầu nói lại ý nền.
+
+## Khởi động
+
+> Ba câu, giãn cách theo syllabus-progression mục 7; DOK một; mọi câu và mọi lựa chọn có hình.
+> - w1 ôn bài ba (bài trước, khoảng một ngày): việc nào làm em thở nhanh nhất. Ba lựa chọn là ba hình của bài ba, cùng vai như ở bài ba (nhảy dây đúng; cờ vua, võng sai).
+> - w2 ôn bài hai (hai bài trước): câu "Em nghĩ sao?" của bài một (`air_goes_to_belly`), hỏi lại dạng `true_false`, đáp án Sai, để bé tự so với lần đầu. Không gắn key: luật chỉ đếm câu misconception ở Quiz.
+> - w3 ôn *Bề mặt Trái Đất* bài một (mốc xa nhất, khoảng hai tới bốn tuần tuỳ nhịp học): nước phủ phần lớn Trái Đất. Giải thích khi đúng bắc cầu sang bài này: rất nhiều con vật sống và thở dưới nước. Câu giữ đúng chữ và ba hình của câu w2 bài `be-mat-trai-dat/dong-dat-va-song-than` (cũng là câu "Em nghĩ sao?" của bài đó). Gợi ý đủ để bé chưa học chủ đề một vẫn làm được.
+> - Thay ba câu Khởi động của bài lưu kho `giu-phoi-khoe`: w1, w2 giữ chữ như bài đó (id mới), w3 đổi từ *Núi lửa* (tro, nối sang bụi) sang bài một chủ đề một (nước, nối sang con vật dưới nước).
+
+### w1
+id: 69518db6-5368-467f-a514-4c2e719eb584
+format: single_choice
+version: 1
+dok: 1
+recall_from.kind: lesson
+recall_from.lesson: ho-hap/tho-khi-chay-nhay
+prompt.en: Which one makes you breathe fastest?
+prompt.vi: Việc nào làm em thở nhanh nhất?
+image.brief: Dùng lại hình `q1` ở bài `ho-hap/tho-khi-chay-nhay`. Từ khoá tìm ảnh (EN): empty schoolyard Vietnam trees
+image.alt.en: An empty schoolyard
+image.alt.vi: Sân trường vắng
+hint.en: Remember the bar chart in the last lesson.
+hint.vi: Em nhớ lại biểu đồ cột ở bài trước nhé.
+explanation_correct.en: Skipping works your leg muscles hard. They need more oxygen.
+explanation_correct.vi: Nhảy dây làm cơ bắp ở chân làm việc nhiều. Cơ bắp cần thêm ô-xi.
+explanation_wrong.en: Skipping works your leg muscles the hardest.
+explanation_wrong.vi: Nhảy dây làm cơ bắp ở chân làm việc nhiều nhất.
+> Giải thích khi đúng nhắc ý chính ba của bài ba (cơ bắp cần thêm ô-xi), cầu nối sang ý "con vật nào cũng cần ô-xi" của bài này.
+> Ba lựa chọn, bỏ "đi bộ" của câu w1 bài lưu kho (hình đó là hình riêng của bài lưu kho); ba hình còn lại là hình gốc của bài ba, cùng kiểu hình vẽ.
+
+#### option w1_chess
+correct: false
+feedback.en: In chess, your body sits still at the table.
+feedback.vi: Chơi cờ thì người em ngồi yên bên bàn.
+label.en: playing chess
+label.vi: chơi cờ vua
+image.brief: Dùng lại hình `q3_chess` ở bài `ho-hap/tho-khi-chay-nhay`. Từ khoá tìm ảnh (EN): chess board game in progress wooden table
+image.alt.en: A chess board
+image.alt.vi: Bàn cờ vua
+
+#### option w1_hammock
+correct: false
+feedback.en: In a hammock, your body rests.
+feedback.vi: Nằm võng là lúc cơ thể em nghỉ.
+label.en: lying in a hammock
+label.vi: nằm võng
+image.brief: Dùng lại hình `q3_hammock` ở bài `ho-hap/tho-khi-chay-nhay`. Từ khoá tìm ảnh (EN): empty hammock between trees garden
+image.alt.en: A hammock between two trees
+image.alt.vi: Cái võng mắc giữa hai cây
+
+#### option w1_skipping
+correct: true
+label.en: skipping
+label.vi: nhảy dây
+image.brief: Dùng lại hình `tray_rope` ở bài `ho-hap/tho-khi-chay-nhay`. Từ khoá tìm ảnh (EN): skipping rope wooden handles ground
+image.alt.en: A skipping rope
+image.alt.vi: Sợi dây nhảy
+
+### w2
+id: a8c88e98-7ac9-4066-a709-97bcda948dfc
+format: true_false
+version: 1
+dok: 1
+recall_from.kind: lesson
+recall_from.lesson: ho-hap/duong-di-cua-khong-khi
+prompt.en: When we breathe in, the air goes into our belly.
+prompt.vi: Khi mình hít vào, không khí đi vào bụng.
+image.brief: Dùng lại hình `q6` ở bài `ho-hap/duong-di-cua-khong-khi`.
+image.alt.en: A child lying down with a teddy on the belly
+image.alt.vi: Bạn nhỏ nằm ngửa, gấu bông trên bụng
+answer: false
+hint.en: Put a hand on your chest and breathe in.
+hint.vi: Em đặt tay lên ngực rồi hít vào nhé.
+explanation_correct.en: Your belly moves, but the air goes into your lungs.
+explanation_correct.vi: Bụng em nhấp nhô, còn không khí đi vào phổi.
+explanation_wrong.en: The air goes down your windpipe into your lungs.
+explanation_wrong.vi: Không khí đi xuống khí quản, vào phổi.
+feedback_true.en: Food goes to your belly, but air takes another path.
+feedback_true.vi: Thức ăn xuống bụng, còn không khí đi đường khác.
+> Câu giữ đúng chữ `statement` của `air_goes_to_belly`, cũng là câu "Em nghĩ sao?" đề xuất ở bài một. Khi schema có `think_first` (v1.1), app hiện được câu trả lời ở bài một cạnh câu trả lời ở câu này.
+> Hình gấu bông trên bụng là hình câu q6 bài hai, cho thấy bụng nhấp nhô (vế đúng của misconception), không cho thấy không khí đi đâu. Gợi ý cho bé tự thử, không trỏ ô Học có câu phán quyết (SK-047). Giải thích khi đúng đứng một mình được (thẻ ôn "Ý sai → Ý đúng").
+
+### w3
+id: 2530155c-757c-4dae-9bc1-fda0d2a3de88
+format: single_choice
+version: 1
+dok: 1
+recall_from.kind: lesson
+recall_from.lesson: be-mat-trai-dat/dat-va-nuoc-tren-trai-dat
+prompt.en: Does Earth have more land or more water?
+prompt.vi: Trái Đất có nhiều đất hơn hay nhiều nước hơn?
+image.brief: Dùng lại hình `w2` ở bài `be-mat-trai-dat/dong-dat-va-song-than`. Từ khoá tìm ảnh (EN): balance scale brass empty
+image.alt.en: A balance scale
+image.alt.vi: Cái cân đĩa
+hint.en: Think of a globe. Which colour covers the most?
+hint.vi: Em nghĩ tới quả địa cầu. Màu nào phủ nhiều nhất?
+explanation_correct.en: Water covers most of Earth, and many animals breathe there.
+explanation_correct.vi: Nước phủ phần lớn Trái Đất, nhiều con vật thở dưới nước.
+explanation_wrong.en: Most of a globe is blue water.
+explanation_wrong.vi: Phần lớn quả địa cầu là nước xanh dương.
+> Ảnh câu hỏi là cái cân đĩa (so nhiều hay ít), không phải quả địa cầu: ảnh quả địa cầu sẽ lộ đáp án. Ba lựa chọn dùng lại ba hình của câu q5 bài một *Bề mặt Trái Đất*, như câu w2 bài năm chủ đề đó.
+> Giải thích khi đúng là cầu nối sang ô Học Mang: phần lớn Trái Đất là nước, nên có rất nhiều con vật thở dưới nước.
+
+#### option w3_land
+correct: false
+feedback.en: Land is only the green and brown patches.
+feedback.vi: Đất chỉ là những mảng xanh lá và nâu.
+label.en: More land
+label.vi: Nhiều đất hơn
+image.brief: Dùng lại hình `explore_land` ở bài `be-mat-trai-dat/dat-va-nuoc-tren-trai-dat`. Từ khoá tìm ảnh (EN): hills tea plantation Vietnam village
+image.alt.en: Hills, mountains and a village
+image.alt.vi: Đồi, núi và làng quê
+
+#### option w3_water
+correct: true
+label.en: More water
+label.vi: Nhiều nước hơn
+image.brief: Dùng lại hình `tray_sea` ở bài `be-mat-trai-dat/dat-va-nuoc-tren-trai-dat`. Từ khoá tìm ảnh (EN): sea horizon fishing boat
+image.alt.en: The wide blue sea
+image.alt.vi: Biển xanh rộng
+
+#### option w3_same
+correct: false
+feedback.en: Land and water on Earth are not the same size.
+feedback.vi: Đất và nước trên Trái Đất không rộng bằng nhau.
+label.en: About the same
+label.vi: Gần bằng nhau
+image.brief: Dùng lại hình `q5_same` ở bài `be-mat-trai-dat/dat-va-nuoc-tren-trai-dat`. Từ khoá tìm ảnh (EN): coastline aerial beach sea land
+image.alt.en: Half land and half sea
+image.alt.vi: Nửa là đất, nửa là biển
+
+## Học
+
+> Bốn ô, từ cụ thể tới trừu tượng:
+> - Mang (ý chính một): **ô đầu nhắc lại ý nền** "cá thở bằng mang" (Explorer #1 bài 4, bài một chủ đề này) bằng một câu, rồi đào sâu bằng ví dụ: nước đi từ miệng, qua mang, ra hai bên đầu; cá mập và cua cũng có mang;
+> - Da ẩm (ý chính hai): ếch thở bằng phổi và qua da; da phải ẩm; giun đất cũng thở qua da; nòng nọc lúc đầu thở bằng mang;
+> - Lỗ thở nhỏ (ý chính ba): côn trùng không có mũi, không có phổi; ống nhỏ đưa khí vào trong;
+> - Con nào cũng cần ô-xi: ô tổng kết, gom phổi (bài một, hai, ba), mang, da, lỗ thở thành một ý trừu tượng "mỗi loài một cách", và sửa `all_animals_have_lungs` trước câu q6.
+>
+> Không dùng `sentence_card` (app chỉ hiện `explore_groups` đầu tiên và `word_list` đầu tiên). Hình ô Học không có chữ. Nhãn nhóm không có dấu phẩy.
+
+### explore
+id: 73bfd6cc-6d46-4964-87b1-1406887f854b
+type: explore_groups
+version: 1
+prompt.en: Tap each picture
+prompt.vi: Chạm từng hình
+complete_when: all_seen
+
+#### group explore_gills
+label.en: Gills
+label.vi: Mang
+color: cham
+sentence.en: Fish breathe with gills that take oxygen from water.
+sentence.vi: Cá thở bằng mang, mang lấy khí ô-xi trong nước.
+image.brief: Dùng lại hình `q2_gills` ở bài `ho-hap/vi-sao-ta-phai-tho`. Từ khoá tìm ảnh (EN): fish gill cover close up
+image.alt.en: A close-up of fish gills
+image.alt.vi: Cận cảnh mang cá
+examples.1.en: water goes in at the mouth
+examples.1.vi: nước vào qua miệng cá
+examples.2.en: it flows over the gills
+examples.2.vi: nước chảy qua mang
+examples.3.en: then out at the sides
+examples.3.vi: rồi ra ở hai bên đầu
+examples.4.en: sharks and crabs have gills too
+examples.4.vi: cá mập và cua cũng có mang
+> Câu của ô nhắc lại ý nền (một câu), bốn ví dụ là phần đào sâu: đường đi của nước (ví dụ một tới ba, chuẩn bị câu q5), mang không chỉ có ở cá (ví dụ bốn, chuẩn bị câu q3).
+> [CẦN KIỂM] Cua, tôm thở bằng mang (cua đồng giữ nước trong khoang mang để thở được trên cạn một lúc). Cá mập có năm tới bảy khe mang mỗi bên.
+
+#### group explore_skin
+label.en: Wet skin
+label.vi: Da ẩm
+color: gi_dong
+sentence.en: Frogs breathe with lungs and through their wet skin.
+sentence.vi: Ếch thở bằng phổi, và thở cả qua làn da ẩm.
+image.brief: [ảnh] Cận cảnh một con ếch ngồi trên hòn đá ẩm hoặc khúc gỗ ven suối, da bóng ướt, thấy rõ mắt, lưng và chân trước; nền mờ, không thấy ao, lá sen hay mặt nước rộng (câu q4 dùng ảnh này làm hình câu hỏi, có lựa chọn "bờ ao"); không có người, tay người, không có chữ; khác ảnh ếch trên lá sen của bài `khung-long/trai-dat-rat-lau-ve-truoc`. Từ khoá tìm ảnh (EN): frog wet skin close up rock
+image.alt.en: A frog with shiny wet skin
+image.alt.vi: Con ếch da bóng ướt
+> Theo hình designer chọn (ghi chú designer 22/11, mục 4): ếch trên phiến đá lát cạnh luống cây, không phải đá ven suối; da bóng ướt, không thấy ao. `alt` vẫn đúng, không đổi.
+examples.1.en: frogs stay near water
+examples.1.vi: ếch hay ở gần nước
+examples.2.en: their skin must stay wet
+examples.2.vi: da ếch phải luôn ẩm
+examples.3.en: earthworms breathe through skin too
+examples.3.vi: giun đất cũng thở qua da
+examples.4.en: tadpoles first breathe with gills
+examples.4.vi: nòng nọc lúc đầu thở bằng mang
+> [CẦN KIỂM] như ý chính hai. Ví dụ bốn: nòng nọc thở bằng mang, lớn lên mới có phổi (biên tập nhớ; có loài nòng nọc có cả phổi từ sớm). Câu q3 có lựa chọn nòng nọc.
+
+#### group explore_holes
+label.en: Tiny holes
+label.vi: Lỗ thở nhỏ
+color: vang_hoe
+sentence.en: Insects breathe through tiny holes along their body.
+sentence.vi: Côn trùng thở qua những lỗ rất nhỏ dọc thân.
+image.brief: [ảnh] Cận cảnh thân một con sâu bướm to (sâu của bướm đêm hay bướm phượng), nhìn nghiêng, thấy rõ một hàng chấm tròn nhỏ dọc hai bên thân (lỗ thở); nền lá xanh; không có tay người, không có chữ, không có mũi tên hay vòng khoanh. Từ khoá tìm ảnh (EN): caterpillar spiracles side close up
+image.alt.en: A caterpillar with a row of tiny dots on its side
+image.alt.vi: Sâu bướm có một hàng chấm nhỏ dọc thân
+examples.1.en: no nose and no lungs
+examples.1.vi: không có mũi, không có phổi
+examples.2.en: thin tubes take air inside
+examples.2.vi: những ống nhỏ đưa khí vào trong
+examples.3.en: ants, bees and grasshoppers
+examples.3.vi: kiến, ong và châu chấu
+examples.4.en: caterpillars too
+examples.4.vi: cả sâu bướm
+> [CẦN KIỂM] như ý chính ba. Sâu bướm là ấu trùng của bướm, thuộc côn trùng; lỗ thở của sâu bướm to thấy được bằng mắt thường. Ảnh chọn con sâu không có lông độc, không phải loài gây ngứa.
+
+#### group explore_all
+label.en: Oxygen for all
+label.vi: Con nào cũng cần ô-xi
+color: do_son
+sentence.en: Every animal takes in oxygen, each in its own way.
+sentence.vi: Con vật nào cũng lấy khí ô-xi, mỗi loài một cách.
+image.brief: Dùng lại hình `whale` ở bài `ho-hap/vi-sao-ta-phai-tho`. Từ khoá tìm ảnh (EN): whale blow spout surface NOAA
+image.alt.en: A whale breathing out at the top of the sea
+image.alt.vi: Cá voi thở ra trên mặt biển
+examples.1.en: people, birds and whales use lungs
+examples.1.vi: người, chim và cá voi thở bằng phổi
+examples.2.en: fish, crabs and shrimps use gills
+examples.2.vi: cá, cua và tôm thở bằng mang
+examples.3.en: frogs and earthworms use skin too
+examples.3.vi: ếch và giun đất thở cả qua da
+examples.4.en: insects use tiny holes
+examples.4.vi: côn trùng thở qua lỗ thở nhỏ
+> Ô tổng kết của cả chủ đề: phổi (bài một, hai, ba) đứng cạnh ba cách mới. Sửa `all_animals_have_lungs` trước câu q6. Ảnh cá voi thở trên mặt biển (thẻ thưởng bài một) cho thấy một con vật sống dưới nước mà vẫn thở bằng phổi, đúng ý "mỗi loài một cách".
+
+### new_words
+id: bbb38128-ddbc-445a-b5b5-3ffdc8db5c86
+type: word_list
+version: 1
+title.en: New words
+title.vi: Từ mới
+term_keys: insect, breathing_holes, skin
+> Ba từ `core` (luật Discoverer ba tới bốn). `gills` là từ `core` của bài một, ở đây là từ `extra` để ôn.
+
+## Chơi
+
+> Bé chọn ba con vật thở theo ba cách khác nhau: một con thở bằng mang, một con thở qua da ẩm, một con thở qua lỗ thở. Đạt khi đủ ba nhóm và không chọn con nào chỉ thở bằng phổi. Chạm hình đã chọn để bỏ ra.
+> Trò chơi dùng ngay ba ô Học đầu. Hai món bẫy (cá voi, rùa biển) sống dưới nước như con thở bằng mang, nhưng thở không khí bằng phổi: bé phải nghĩ "con này thở bằng gì", không chọn theo chỗ sống. Bẫy nhắm ý sai "con nào sống dưới nước cũng thở bằng mang" (không làm key riêng; thẻ cá voi bài một đã nói ngược ý này). Con cua đứng trên bùn ở nhóm Mang là chiều ngược lại: sống cả trên cạn mà vẫn thở bằng mang.
+> Nhãn nhóm `limit` "Only lungs" · "Chỉ thở bằng phổi" gọi tên loại, không gọi tên món bẫy. Không dùng dạng "Not lungs" · "Không có phổi" như các bài trước, vì ếch (nhóm bắt buộc) cũng có phổi.
+> Kệ tám món, toàn ảnh chụp, đều là hình gốc ở bài khác (không cần ảnh mới). App xáo kệ mỗi lượt học.
+
+### tray
+id: d9a91ba6-6ba4-407d-b932-87f2c3c8fa62
+type: build_tray
+version: 1
+prompt.en: Pick three animals that breathe in different ways
+prompt.vi: Chọn ba con vật thở theo ba cách khác nhau
+capacity: 3
+success_when: all_required_and_no_limit
+messages.start.en: Find one animal for each way to breathe.
+messages.start.vi: Em tìm cho mỗi cách thở một con vật nhé.
+messages.full.en: No more room! Tap one to take it off.
+messages.full.vi: Hết chỗ rồi! Em chạm vào để bỏ ra nhé.
+messages.balanced.en: Great! Three animals, three ways to take in oxygen.
+messages.balanced.vi: Tuyệt! Ba con vật, ba cách lấy khí ô-xi.
+messages.has_limited.en: That animal breathes air with lungs, like you.
+messages.has_limited.vi: Con này thở không khí bằng phổi, giống em.
+messages.missing.tray_gills.en: You still need an animal with gills.
+messages.missing.tray_gills.vi: Em còn thiếu một con thở bằng mang.
+messages.missing.tray_skin.en: You still need an animal that breathes through skin.
+messages.missing.tray_skin.vi: Em còn thiếu một con thở qua da.
+messages.missing.tray_holes.en: You still need an animal with breathing holes.
+messages.missing.tray_holes.vi: Em còn thiếu một con thở qua lỗ thở.
+> Lời nhắn `has_limited` đúng cho cả hai món bẫy (cá voi, rùa biển). Lời nhắn đạt nhắc ý ô tổng kết. Ba cách thở hiện ở dòng điều kiện (tên ba nhóm), nên `start` không kể lại.
+
+#### group tray_gills
+label.en: Gills
+label.vi: Mang
+color: cham
+role: required
+
+#### group tray_skin
+label.en: Wet skin
+label.vi: Da ẩm
+color: gi_dong
+role: required
+
+#### group tray_holes
+label.en: Tiny holes
+label.vi: Lỗ thở nhỏ
+color: vang_hoe
+role: required
+
+#### group tray_lungs
+label.en: Only lungs
+label.vi: Chỉ thở bằng phổi
+color: do_son
+role: limit
+> Dòng điều kiện sẽ là "Cần đủ Mang, Da ẩm, Lỗ thở nhỏ · Chỉ thở bằng phổi". Nhờ tester xem trên máy bé có hiểu nhầm nhãn `limit` là điều phải chọn không; nếu có, đổi thành "Lungs, not gills" · "Phổi, không có mang" (có dấu phẩy, phải hỏi PM vì nhãn nhóm không có dấu phẩy).
+
+#### item tray_goldfish
+label.en: Goldfish
+label.vi: Cá vàng
+group: tray_gills
+image.brief: Dùng lại hình `tray_goldfish` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): goldfish aquarium plants side view
+image.alt.en: A goldfish in a tank
+image.alt.vi: Cá vàng trong bể
+
+#### item tray_whale
+label.en: Whale
+label.vi: Cá voi
+group: tray_lungs
+image.brief: Dùng lại hình `whale` ở bài `ho-hap/vi-sao-ta-phai-tho`. Từ khoá tìm ảnh (EN): whale blow spout surface NOAA
+image.alt.en: A whale breathing out at the top of the sea
+image.alt.vi: Cá voi thở ra trên mặt biển
+
+#### item tray_frog
+label.en: Frog
+label.vi: Con ếch
+group: tray_skin
+image.brief: Dùng lại hình `tray_frog` ở bài `khung-long/trai-dat-rat-lau-ve-truoc`. Từ khoá tìm ảnh (EN): green frog sitting on lotus leaf
+image.alt.en: A frog on a lotus leaf
+image.alt.vi: Con ếch trên lá sen
+
+#### item tray_ant
+label.en: Ant
+label.vi: Con kiến
+group: tray_holes
+image.brief: Dùng lại hình `tray_ant` ở bài `goi-ten-va-nhom-dong-vat/con-trung-va-con-vat-nhieu-chan`. Từ khoá tìm ảnh (EN): weaver ant on leaf close up
+image.alt.en: An ant on a leaf
+image.alt.vi: Con kiến trên lá
+
+#### item tray_crab
+label.en: Crab
+label.vi: Con cua
+group: tray_gills
+image.brief: Dùng lại hình `explore_crabs` ở bài `goi-ten-va-nhom-dong-vat/con-trung-va-con-vat-nhieu-chan`. Từ khoá tìm ảnh (EN): freshwater rice field crab mud
+image.alt.en: A crab on the mud
+image.alt.vi: Con cua trên bùn
+> Cua đồng đứng trên bùn, không ở dưới nước: bé phải nhớ ví dụ "cua cũng có mang", không chọn theo chỗ sống. [CẦN KIỂM] như ô Mang.
+
+#### item tray_earthworm
+label.en: Earthworm
+label.vi: Giun đất
+group: tray_skin
+image.brief: Dùng lại hình `q1_worm` ở bài `goi-ten-va-nhom-dong-vat/con-vat-an-gi`. Từ khoá tìm ảnh (EN): earthworm on moist soil
+image.alt.en: A worm on the soil
+image.alt.vi: Con giun trên đất
+
+#### item tray_turtle
+label.en: Sea turtle
+label.vi: Rùa biển
+group: tray_lungs
+image.brief: Dùng lại hình `tray_sea_turtle` ở bài `noi-song-tren-trai-dat/bien-va-dai-duong`. Từ khoá tìm ảnh (EN): Chelonia mydas green sea turtle swimming
+image.alt.en: A sea turtle swimming
+image.alt.vi: Rùa biển đang bơi
+> [CẦN KIỂM] Rùa biển thở bằng phổi, phải ngoi lên mặt nước để thở.
+
+#### item tray_grasshopper
+label.en: Grasshopper
+label.vi: Con châu chấu
+group: tray_holes
+image.brief: Dùng lại hình `explore_insects` ở bài `goi-ten-va-nhom-dong-vat/con-trung-va-con-vat-nhieu-chan`. Từ khoá tìm ảnh (EN): grasshopper on leaf side view
+image.alt.en: A grasshopper on a leaf
+image.alt.vi: Con châu chấu trên lá
+
+## Quiz
+
+> Sáu câu, dễ tới khó. DOK từ q1 tới q6: 1, 1, 2, 2, 2, 3 (Discoverer 2·3·1). Bốn format: `true_false` (q1, q6), `fill_blank_bank` (q2, câu Từ mới), `multi_choice` (q3, ba đáp án đúng), `single_choice` (q4, q5). Đúng một câu misconception (q6, `all_animals_have_lungs`). Không câu nào hỏi về an toàn, sức khoẻ.
+> Mọi câu có hình ở câu hỏi; mọi lựa chọn, mọi thẻ từ có hình; trong một câu, các lựa chọn cùng là ảnh chụp.
+
+### q1
+id: 9680e366-1fd2-41da-9bd5-e9dbd1767c61
+format: true_false
+version: 1
+dok: 1
+prompt.en: Frogs can breathe through their skin.
+prompt.vi: Ếch có thể thở qua da.
+image.brief: Dùng lại hình `tray_frog` ở bài `khung-long/trai-dat-rat-lau-ve-truoc`. Từ khoá tìm ảnh (EN): green frog sitting on lotus leaf
+image.alt.en: A frog on a lotus leaf
+image.alt.vi: Con ếch trên lá sen
+answer: true
+hint.en: Think about why frogs stay near water.
+hint.vi: Em nghĩ xem vì sao ếch hay ở gần nước nhé.
+explanation_correct.en: A frog's wet skin lets oxygen pass into its body.
+explanation_correct.vi: Da ếch ẩm cho khí ô-xi đi qua, vào trong cơ thể.
+explanation_wrong.en: Frogs breathe with lungs and through their wet skin.
+explanation_wrong.vi: Ếch thở bằng phổi, và thở cả qua làn da ẩm.
+feedback_false.en: A frog's skin must stay wet so it can breathe.
+feedback_false.vi: Da ếch phải luôn ẩm để ếch thở được.
+> Câu nhớ lại ý chính hai. Câu khẳng định, đáp án Đúng (bảng Đáp án Đúng/Sai ở `_topic.md`). Gợi ý chỉ tới một điều bé thấy (ếch hay ở gần nước), không trỏ ô Học có câu phán quyết.
+
+### q2
+id: 1e41b8e6-0685-458c-a6f2-46c65ca3aff1
+format: fill_blank_bank
+version: 1
+dok: 1
+prompt.en: Pick the missing word
+prompt.vi: Chọn từ còn thiếu
+image.brief: Dùng lại hình `explore_insects` ở bài `goi-ten-va-nhom-dong-vat/con-trung-va-con-vat-nhieu-chan`. Từ khoá tìm ảnh (EN): grasshopper on leaf side view
+image.alt.en: A grasshopper on a leaf
+image.alt.vi: Con châu chấu trên lá
+sentence.en: Insects take in air through tiny {1}.
+sentence.vi: Côn trùng lấy không khí qua những {1} rất nhỏ.
+answers: q2_holes
+hint.en: Insects have no nose and no lungs.
+hint.vi: Côn trùng không có mũi, cũng không có phổi.
+explanation_correct.en: Thin tubes then carry the air all through the insect.
+explanation_correct.vi: Rồi những ống nhỏ đưa không khí đi khắp thân côn trùng.
+explanation_wrong.en: Insects have no lungs. Air goes in through breathing holes.
+explanation_wrong.vi: Côn trùng không có phổi. Không khí vào qua lỗ thở.
+> Câu Từ mới (SK-047): ô trống là từ `core` `breathing_holes` của bài. Câu không chứa gốc từ của đáp án ("breathe", "hole" không có trong câu EN; "thở", "lỗ" không có trong câu VI). Ô trống ở cùng chỗ trong câu EN và câu VI.
+> Ba thẻ cùng số nhiều, cùng là bộ phận của con vật, cùng ảnh chụp. Mang hấp dẫn vì bé vừa học mang lấy ô-xi; cánh hấp dẫn vì côn trùng hay có cánh. Gợi ý nêu một bằng chứng của ô Lỗ thở nhỏ (ví dụ một: không mũi, không phổi), không gọi tên thẻ đúng, không trỏ hình sâu bướm của thẻ đúng (SK-047).
+
+#### bank q2_holes
+label.en: breathing holes
+label.vi: lỗ thở
+image.brief: Dùng lại hình `explore_holes`. Từ khoá tìm ảnh (EN): caterpillar spiracles side close up
+image.alt.en: A caterpillar with a row of tiny dots on its side
+image.alt.vi: Sâu bướm có một hàng chấm nhỏ dọc thân
+
+#### bank q2_gills
+label.en: gills
+label.vi: mang
+feedback.en: Gills work in water, but insects take in air.
+feedback.vi: Mang làm việc dưới nước, còn côn trùng lấy không khí.
+image.brief: Dùng lại hình `q2_gills` ở bài `ho-hap/vi-sao-ta-phai-tho`. Từ khoá tìm ảnh (EN): fish gill cover close up
+image.alt.en: A close-up of fish gills
+image.alt.vi: Cận cảnh mang cá
+
+#### bank q2_wings
+label.en: wings
+label.vi: cánh
+feedback.en: Wings help insects fly, not breathe.
+feedback.vi: Cánh giúp côn trùng bay, không giúp thở.
+image.brief: Dùng lại hình `tray_dragonfly` ở bài `khung-long/trai-dat-rat-lau-ve-truoc`. Từ khoá tìm ảnh (EN): dragonfly perched on stem side view
+image.alt.en: A dragonfly with clear wings
+image.alt.vi: Con chuồn chuồn với đôi cánh trong
+> `alt` thêm "with clear wings" · "với đôi cánh trong" so với chỗ gốc ("A dragonfly"), để thẻ từ "cánh" tả đúng điều cần nhìn.
+
+### q3
+id: 7ec02e74-6540-45d1-9609-b9898955e99d
+format: multi_choice
+version: 1
+dok: 2
+prompt.en: Which animals breathe with gills?
+prompt.vi: Những con nào thở bằng mang?
+instruction.en: Pick all the right answers.
+instruction.vi: Chọn tất cả đáp án đúng
+image.brief: Dùng lại hình `q4` ở bài `ho-hap/vi-sao-ta-phai-tho`. Từ khoá tìm ảnh (EN): coral reef underwater fish NOAA
+image.alt.en: A coral reef under the sea
+image.alt.vi: Rạn san hô dưới biển
+hint.en: Lungs need air, but gills work under water.
+hint.vi: Phổi cần không khí, còn mang làm việc dưới nước.
+explanation_correct.en: Even a tadpole uses gills before it grows lungs.
+explanation_correct.vi: Cả nòng nọc cũng thở bằng mang, trước khi có phổi.
+explanation_wrong.en: Sharks, shrimps and tadpoles have gills. Sea turtles have lungs.
+explanation_wrong.vi: Cá mập, tôm và nòng nọc có mang. Rùa biển thở bằng phổi.
+> DOK 2: phân loại con vật theo cách thở, đưa "mang" ra khỏi khuôn "chỉ có cá" (tôm, nòng nọc). Ba đáp án đúng (luật phân bố MC của chủ đề, mục "Câu `multi_choice`" ở `_topic.md`). Bẫy rùa biển: sống dưới nước, nhưng thở bằng phổi, cùng vai sai như món bẫy ở kệ Chơi.
+> Hình câu hỏi là rạn san hô (câu q4 bài một), không có con vật nào trong bốn lựa chọn.
+> Bốn lựa chọn đều là ảnh chụp. Lựa chọn đúng không là ảnh duy nhất bé đã gặp ở Học hay Chơi: chỉ rùa biển (lựa chọn sai) có ở kệ Chơi.
+
+#### option q3_shark
+correct: true
+label.en: shark
+label.vi: cá mập
+image.brief: [ảnh] Một con cá mập rạn san hô (ví dụ cá mập vây đen) bơi ngang trên nền nước xanh, nhìn nghiêng, thấy rõ các khe mang sau đầu; không có thợ lặn, người, móc câu, lưới hay chữ; không há miệng thấy răng. Ưu tiên ảnh NOAA hoặc USFWS trên Commons (public domain), không kèm logo cơ quan. Từ khoá tìm ảnh (EN): reef shark swimming side view gill slits
+image.alt.en: A shark swimming
+image.alt.vi: Cá mập đang bơi
+> Hình gốc; từ `gills` dùng lại. Không chọn ảnh cá mập há miệng, máu, con mồi.
+
+#### option q3_turtle
+correct: false
+feedback.en: Sea turtles swim up to breathe air with lungs.
+feedback.vi: Rùa biển ngoi lên mặt nước để thở bằng phổi.
+label.en: sea turtle
+label.vi: rùa biển
+image.brief: Dùng lại hình `tray_sea_turtle` ở bài `noi-song-tren-trai-dat/bien-va-dai-duong`. Từ khoá tìm ảnh (EN): Chelonia mydas green sea turtle swimming
+image.alt.en: A sea turtle swimming
+image.alt.vi: Rùa biển đang bơi
+
+#### option q3_shrimp
+correct: true
+label.en: shrimp
+label.vi: con tôm
+image.brief: Dùng lại hình `tray_shrimp` ở bài `ho-hap/vi-sao-ta-phai-tho`. Từ khoá tìm ảnh (EN): freshwater shrimp alive underwater side view
+image.alt.en: A shrimp in water
+image.alt.vi: Con tôm dưới nước
+
+#### option q3_tadpole
+correct: true
+label.en: tadpole
+label.vi: nòng nọc
+image.brief: Dùng lại hình `explore_tadpoles` ở bài `goi-ten-va-nhom-dong-vat/ca-va-luong-cu`. Từ khoá tìm ảnh (EN): tadpoles swimming shallow water
+image.alt.en: Tadpoles in water
+image.alt.vi: Nòng nọc dưới nước
+> Nhãn số ít như ba lựa chọn kia; ảnh gốc là một đàn nòng nọc. Nếu tester thấy lệch, designer cắt sát một con nòng nọc từ cùng ảnh (mục chọn ảnh thêm `crop`), `alt` đổi thành "A tadpole in water" · "Con nòng nọc dưới nước".
+
+### q4
+id: 27ec8d6e-ba0e-4fb6-8454-0075d425bbb9
+format: single_choice
+version: 1
+dok: 2
+prompt.en: Which place is best for a frog?
+prompt.vi: Nơi nào hợp với con ếch nhất?
+image.brief: Dùng lại hình `explore_skin`. Từ khoá tìm ảnh (EN): frog wet skin close up rock
+image.alt.en: A frog with shiny wet skin
+image.alt.vi: Con ếch da bóng ướt
+hint.en: Think about what a frog's skin needs.
+hint.vi: Em nghĩ xem da ếch cần gì nhé.
+explanation_correct.en: By a pond, a frog keeps its skin wet.
+explanation_correct.vi: Bên bờ ao, ếch giữ được làn da luôn ẩm.
+explanation_wrong.en: A frog needs damp places, so its skin stays wet.
+explanation_wrong.vi: Ếch cần nơi ẩm ướt, để da luôn ẩm.
+> DOK 2: áp ý "da ếch phải ẩm để thở" vào việc chọn nơi sống. Ba nơi cùng là ảnh phong cảnh, không có con ếch nào trong ảnh (ảnh cái ao chọn bản không có ếch). Hình câu hỏi là con ếch (vật được hỏi), nền không thấy ao.
+> G5: cái ao làng (Việt Nam) đứng cạnh sa mạc Xa-ha-ra (châu Phi) và đất khô nứt nẻ (ảnh chụp ở Hawaii).
+
+#### option q4_desert
+correct: false
+feedback.en: Hot, dry sand would dry out a frog's skin.
+feedback.vi: Cát nóng và khô sẽ làm da ếch bị khô.
+label.en: desert
+label.vi: sa mạc
+image.brief: Dùng lại hình `explore_sahara` ở bài `noi-song-tren-trai-dat/sa-mac`. Từ khoá tìm ảnh (EN): Sahara dunes
+image.alt.en: Big sand dunes in the Sahara
+image.alt.vi: Những đồi cát lớn ở Xa-ha-ra
+
+#### option q4_pond
+correct: true
+label.en: pond
+label.vi: bờ ao
+image.brief: Dùng lại hình `tray_pond` ở bài `be-mat-trai-dat/dat-va-nuoc-tren-trai-dat`. Từ khoá tìm ảnh (EN): pond village lotus leaves
+image.alt.en: A small pond with lotus leaves
+image.alt.vi: Cái ao nhỏ có lá sen
+> Nếu ảnh ao đã chọn có con ếch, designer dùng ảnh ao khác không có ếch cho câu này (để không chọn được chỉ bằng cách thấy con ếch), và ghi lại ở file chọn ảnh.
+
+#### option q4_dry_ground
+correct: false
+feedback.en: Cracked ground has no water to keep skin wet.
+feedback.vi: Đất nứt nẻ không có nước để giữ da ẩm.
+label.en: dry ground
+label.vi: đất khô nứt nẻ
+image.brief: Dùng lại hình `q2` ở bài `be-mat-trai-dat/dong-dat-va-song-than`. Từ khoá tìm ảnh (EN): mud cracked dry ground
+image.alt.en: Dry ground cracked into pieces
+image.alt.vi: Mặt đất khô nứt thành nhiều mảng
+
+### q5
+id: fc2e0215-3455-4aad-a2a8-bb11ebab6315
+format: single_choice
+version: 1
+dok: 2
+prompt.en: Why does a fish keep opening its mouth?
+prompt.vi: Vì sao cá cứ há miệng rồi ngậm lại?
+image.brief: Dùng lại hình `tray_goldfish` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): goldfish aquarium plants side view
+image.alt.en: A goldfish in a tank
+image.alt.vi: Cá vàng trong bể
+hint.en: Remember where the water goes after the mouth.
+hint.vi: Em nhớ lại nước đi đâu sau khi vào miệng cá nhé.
+explanation_correct.en: Water goes in the mouth and out over the gills.
+explanation_correct.vi: Nước vào qua miệng cá, rồi chảy qua mang ra ngoài.
+explanation_wrong.en: The fish is breathing as water flows over its gills.
+explanation_wrong.vi: Cá đang thở, nước chảy qua mang của cá.
+> DOK 2: giải thích một điều bé đã thấy ở bể cá (cá há miệng liên tục) bằng đường đi của nước ở ô Mang (ví dụ một tới ba). Bẫy "thổi bong bóng": bé hay thấy bọt khí trong bể cá và nghĩ cá thổi ra.
+> [CẦN KIỂM] Cá há miệng, ngậm miệng và mở nắp mang để bơm nước qua mang. Bọt khí trong bể phần lớn từ máy sục khí; cá đôi khi nhả bọt nhỏ.
+> Ba lựa chọn là ba ảnh chụp mới, cùng khung; không ảnh nào bé đã gặp. Theo hình designer chọn 22/11: hai ảnh chụp trong nước (cá koi há miệng, bọt khí), ảnh thức ăn là viên thức ăn trong chậu (không có ảnh hợp lệ thức ăn nổi trên mặt nước). Ảnh thức ăn khác nền với hai ảnh kia, nhưng là lựa chọn sai, nên không làm nổi đáp án đúng; nhờ tester xem trên máy.
+
+#### option q5_eat
+correct: false
+feedback.en: A fish eats now and then, not all the time.
+feedback.vi: Cá chỉ ăn lúc có thức ăn, không ăn suốt.
+label.en: to eat
+label.vi: để ăn
+image.brief: [ảnh] Mấy viên thức ăn cho cá nổi trên mặt nước bể hoặc mặt ao, chụp gần; không có cá đang đớp, không có tay người, không có bao bì, nhãn hiệu hay chữ. Từ khoá tìm ảnh (EN): fish food pellets floating water
+image.alt.en: Fish food pellets
+image.alt.vi: Những viên thức ăn cho cá
+> Theo hình designer chọn (SK-063, ghi chú designer 22/11, mục 1): không có ảnh hợp lệ thức ăn cá nổi trên mặt nước mà không có cá đang đớp; ảnh đang dùng là viên thức ăn cá trong chậu nhựa, chụp từ trên xuống (CC0). `alt` đổi theo ảnh (trước: "Fish food floating on the water" · "Thức ăn cho cá nổi trên mặt nước"). Nhãn "to eat" · "để ăn", `feedback` và câu q5 không đổi, vẫn đúng nghĩa: ảnh là thức ăn của cá. Brief giữ, phòng khi sau này có ảnh đúng brief. `alt` không có trong chữ bé nghe, không cần chạy lại `tts`.
+
+#### option q5_breathe
+correct: true
+label.en: to breathe
+label.vi: để thở
+image.brief: [ảnh] Cận đầu một con cá (cá chép, cá koi hay cá vàng) nhìn thẳng hoặc hơi chếch, miệng đang mở, thấy mép nắp mang hơi hé; trong nước, không có thức ăn, không có bọt khí to; không có tay người, không có chữ. Từ khoá tìm ảnh (EN): fish mouth open close up underwater
+image.alt.en: A fish with its mouth open
+image.alt.vi: Con cá đang há miệng
+> Theo hình designer chọn (SK-063, ghi chú designer 22/11, mục 2): cá koi há miệng rõ, không thấy nắp mang hé. `alt` và chữ của câu q5 không nói nắp mang (giải thích chỉ nói nước chảy qua mang), nên không đổi; không cần chạy lại `tts`.
+
+#### option q5_bubbles
+correct: false
+feedback.en: A fish opens its mouth even with no bubbles.
+feedback.vi: Cá vẫn há miệng cả khi không có bọt nào.
+label.en: to blow bubbles
+label.vi: để thổi bong bóng
+image.brief: [ảnh] Chuỗi bọt khí nổi lên trong nước trong, nền xanh mờ, chụp gần; không có cá, không có máy sục khí hay ống dây thấy rõ, không có chữ. Khác ảnh bể cá sục khí (từ `oxygen` bài một). Từ khoá tìm ảnh (EN): air bubbles rising water close up
+image.alt.en: Bubbles rising in water
+image.alt.vi: Bọt khí nổi lên trong nước
+
+### q6
+id: d917043b-51ca-40e7-b7ec-6d48a8291bf4
+format: true_false
+version: 1
+dok: 3
+misconception: all_animals_have_lungs
+prompt.en: Is Na right?
+prompt.vi: Na nói đúng không?
+instruction.en: Challenge: check Na's idea
+instruction.vi: Thử thách: kiểm tra ý của Na
+statement.en: An ant breathes with tiny lungs, just like me.
+statement.vi: Con kiến thở bằng phổi tí hon, giống như mình.
+speaker: na
+labels.true.en: Yes
+labels.true.vi: Na đúng
+labels.false.en: No
+labels.false.vi: Na chưa đúng
+answer: false
+image.brief: Dùng lại hình `tray_ant` ở bài `goi-ten-va-nhom-dong-vat/con-trung-va-con-vat-nhieu-chan`. Từ khoá tìm ảnh (EN): weaver ant on leaf close up
+image.alt.en: An ant on a leaf
+image.alt.vi: Con kiến trên lá
+hint.en: Think about which group an ant belongs to.
+hint.vi: Em nghĩ xem con kiến thuộc nhóm con vật nào nhé.
+explanation_correct.en: Ants have no lungs. Air goes in through tiny holes.
+explanation_correct.vi: Kiến không có phổi. Không khí vào qua những lỗ rất nhỏ.
+explanation_wrong.en: An ant is an insect, so it uses breathing holes.
+explanation_wrong.vi: Kiến là côn trùng, nên kiến thở qua lỗ thở.
+feedback_true.en: Insects like ants have no lungs at all.
+feedback_true.vi: Côn trùng như kiến không hề có phổi.
+> Lời Na chín từ EN, mười chữ VI. Na chưa đúng (bảng Đáp án Đúng/Sai ở `_topic.md`: câu sáu bốn bài là Sai, Đúng, Đúng, Sai).
+> DOK 3: bé đánh giá một lời nói bằng hai bước suy luận: kiến là côn trùng (ví dụ ô Lỗ thở nhỏ, kệ Chơi), côn trùng thở qua lỗ thở, không có phổi. Lời Na "giống như mình" là chỗ của misconception: bé nghĩ con nào cũng thở như người. Gợi ý chỉ cách nghĩ (con kiến thuộc nhóm nào), không trỏ ô có câu phán quyết.
+> Giải thích khi đúng đứng một mình được (thẻ ôn "Ý sai → Ý đúng", SK-047), không mở đầu bằng "Yes!".
+> Hình con kiến là vật Na nói tới; ảnh không cho thấy lỗ thở, nên không đưa sẵn bằng chứng.
+
+## Từ vựng
+
+### insect
+id: c4f7120c-6897-4964-9316-27036190c583
+tier: core
+term.en: insect
+term.vi: côn trùng
+example.en: A grasshopper is an insect with six legs.
+example.vi: Châu chấu là côn trùng, có sáu chân.
+image.brief: Dùng lại hình `explore_insects` ở bài `goi-ten-va-nhom-dong-vat/con-trung-va-con-vat-nhieu-chan`. Từ khoá tìm ảnh (EN): grasshopper on leaf side view
+image.alt.en: A grasshopper on a leaf
+image.alt.vi: Con châu chấu trên lá
+
+### breathing_holes
+id: ca5ee936-7849-4472-83a3-19f8709ae0f0
+tier: core
+term.en: breathing holes
+term.vi: lỗ thở
+example.en: A caterpillar has a row of breathing holes.
+example.vi: Sâu bướm có một hàng lỗ thở dọc thân.
+image.brief: Dùng lại hình `explore_holes`. Từ khoá tìm ảnh (EN): caterpillar spiracles side close up
+image.alt.en: A caterpillar with a row of tiny dots on its side
+image.alt.vi: Sâu bướm có một hàng chấm nhỏ dọc thân
+> Từ hai chữ, viết số nhiều như nhãn thẻ đúng của câu q2. Nghe thử giọng EN đọc "breathing holes".
+
+### skin
+id: e4fe8136-4fe5-4acc-b068-3640d9f2c919
+tier: core
+term.en: skin
+term.vi: da
+example.en: A frog's skin must stay wet.
+example.vi: Da ếch phải luôn ẩm.
+image.brief: Dùng lại hình `explore_skin`. Từ khoá tìm ảnh (EN): frog wet skin close up rock
+image.alt.en: A frog with shiny wet skin
+image.alt.vi: Con ếch da bóng ướt
+
+### gills
+id: 38c2e085-148b-48b9-8e47-dce2c08da96e
+tier: extra
+term.en: gills
+term.vi: mang
+example.en: Sharks breathe with gills, too.
+example.vi: Cá mập cũng thở bằng mang.
+image.brief: Dùng lại hình `q3_shark`. Từ khoá tìm ảnh (EN): reef shark swimming side view gill slits
+image.alt.en: A shark swimming
+image.alt.vi: Cá mập đang bơi
+> Từ `core` của bài một, ở đây là từ `extra` để ôn; không vào `word_list`.
+
+### earthworm
+id: 9fbd14b2-60a0-422c-8f02-488d5068d518
+tier: extra
+term.en: earthworm
+term.vi: giun đất
+example.en: An earthworm breathes through its skin.
+example.vi: Giun đất thở qua da.
+image.brief: Dùng lại hình `q1_worm` ở bài `goi-ten-va-nhom-dong-vat/con-vat-an-gi`. Từ khoá tìm ảnh (EN): earthworm on moist soil
+image.alt.en: A worm on the soil
+image.alt.vi: Con giun trên đất
+
+## Thưởng
+
+### mudskipper
+id: 8daefd25-509a-41bd-8029-46f44a4678c2
+set: breathing
+rarity: common
+name.en: Mudskipper
+name.vi: Cá thòi lòi
+tag.en: Fish on land
+tag.vi: Cá lên cạn
+fact.en: A mudskipper is a fish that walks on mud. It breathes through its wet skin, too.
+fact.vi: Cá thòi lòi là loài cá biết bò trên bùn. Nó còn thở được qua làn da ẩm.
+image.brief: [ảnh] Một con cá thòi lòi nằm trên bãi bùn ướt ở rừng ngập mặn, vây ngực chống trên bùn, mắt lồi trên đỉnh đầu, chụp ngang tầm thấp; không có người, tay người, không có chữ. Từ khoá tìm ảnh (EN): mudskipper on mud mangrove
+image.alt.en: A mudskipper on wet mud
+image.alt.vi: Cá thòi lòi trên bãi bùn ướt
+> [CẦN KIỂM] Cá thòi lòi sống ở bãi bùn, rừng ngập mặn châu Á, châu Phi, châu Đại Dương; khi lên cạn, cá giữ nước trong khoang mang và thở qua da, qua lớp trong miệng (biên tập nhớ). "Biết bò" là cách nói cho trẻ: cá dùng vây ngực để trườn, nhảy trên bùn.
+> Điều bất ngờ nối hai ô Học: một con cá (mang) mà thở được cả qua da ẩm như ếch. G5: loài có ở nhiều châu lục, quen với bé miền Tây và ven biển Việt Nam (Explorer *Những nơi sống trên Trái Đất* bài 4 cũng nhắc cá thòi lòi).
+> Bộ thẻ `set: breathing` (khoá `collectible.set.breathing` đã đề xuất ở SK-036). Key thẻ không trùng key nào trong bài.
+
+## Ghi chú cho hoạ sĩ
+
+- **Loại hình:** ảnh chụp thật là chính (CC0, PD, PDM, CC BY có ghi công; không BY-SA, NC, ND; không AI). Không có hình tự vẽ mới. Riêng câu w1, w2 dùng lại hình của bài ba, bài hai (đúng như câu cũ ở bài lưu kho; phần lớn là hình tự vẽ của designer 10/11). Hình không có chữ.
+- **Ảnh mới cần tìm (bảy):**
+  - Học: `explore_skin` (ếch da bóng ướt, không thấy ao); `explore_holes` (sâu bướm thấy hàng lỗ thở).
+  - Quiz: `q3_shark` (cá mập bơi nghiêng, thấy khe mang); `q5_eat` (viên thức ăn cá nổi); `q5_breathe` (cận đầu cá há miệng); `q5_bubbles` (chuỗi bọt khí, không có cá).
+  - Thưởng: `mudskipper` (cá thòi lòi trên bùn).
+- **Dùng lại** (mọi "Dùng lại hình" trỏ thẳng hình gốc):
+  - *Hô hấp*: `vi-sao-ta-phai-tho/q2_gills` (ô Mang, thẻ q2_gills), `whale` (ô Con nào cũng cần ô-xi, món tray_whale), `tray_shrimp` (q3), `q4` (hình câu q3); `duong-di-cua-khong-khi/q6` (w2); `tho-khi-chay-nhay/q1`, `q3_chess`, `q3_hammock`, `tray_rope` (w1).
+  - *Khủng long*: `trai-dat-rat-lau-ve-truoc/tray_frog` (món tray_frog, câu q1), `tray_dragonfly` (thẻ q2_wings).
+  - *Bề mặt Trái Đất*: `dat-va-nuoc-tren-trai-dat/explore_land`, `tray_sea`, `q5_same`, `tray_pond` (w3, q4); `dong-dat-va-song-than/w2`, `q2` (w3, q4).
+  - Explorer: `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha/tray_goldfish`, `con-trung-va-con-vat-nhieu-chan/tray_ant`, `explore_crabs`, `explore_insects`, `con-vat-an-gi/q1_worm`, `ca-va-luong-cu/explore_tadpoles`; `noi-song-tren-trai-dat/bien-va-dai-duong/tray_sea_turtle`, `sa-mac/explore_sahara`.
+  - Trong bài: `explore_skin` (q4, từ `skin`), `explore_holes` (thẻ q2_holes, từ `breathing_holes`), `q3_shark` (từ `gills`).
+- **Cùng kiểu trong một câu:** w3, q2, q3, q4, q5 toàn ảnh chụp; w1 ba hình của bài ba, cùng kiểu như ở câu q3 và kệ Chơi bài ba. Kệ Chơi tám món toàn ảnh chụp.
+- **Vai của một ảnh trong bài:** rùa biển sai ở cả kệ Chơi và q3; con kiến đúng ở kệ Chơi, là hình câu q6 (không là lựa chọn); ảnh mang cá là ô Học và thẻ sai q2 (Học không có vai đúng sai).
+- **Không lộ đáp án:** hình câu q3 là rạn san hô không có con vật trong lựa chọn; hình câu q4 là con ếch, nền không thấy ao; ảnh ao ở q4 không có ếch (xem dòng `>` dưới `q4_pond`); hình câu q6 là con kiến, không thấy lỗ thở.
+- **An toàn:** không cá chết, cá trên thớt, máu; cá mập không há miệng thấy răng; sâu bướm không phải loài có lông độc; không có người nhận ra mặt.
+- **Màu:** Học: Mang `cham`, Da ẩm `gi_dong`, Lỗ thở nhỏ `vang_hoe`, Con nào cũng cần ô-xi `do_son`. Chơi: Mang `cham`, Da ẩm `gi_dong`, Lỗ thở nhỏ `vang_hoe`, Chỉ thở bằng phổi `do_son`.
+- Ý chính chưa có trường hình. Gợi ý nếu sau này có màn tóm tắt: mang cá; ếch da ướt; sâu bướm có lỗ thở.
+
+## Ghi chú cho dev
+
+- **Block và format:**
+  - Học: `explore_groups` (`explore`, bốn nhóm), `word_list` (`new_words`, ba từ core: insect, breathing holes, skin).
+  - Chơi: `build_tray` (`tray`): ba chỗ, ba nhóm `required`, một nhóm `limit`, tám món.
+  - Khởi động: `single_choice` (w1, w3), `true_false` (w2, đáp án Sai). DOK một. `recall_from.lesson`: `ho-hap/tho-khi-chay-nhay`, `ho-hap/duong-di-cua-khong-khi`, `be-mat-trai-dat/dat-va-nuoc-tren-trai-dat` (đều đã có id).
+  - Quiz: `true_false` (q1 Đúng, q6 Sai, `speaker: na`), `fill_blank_bank` (q2, một ô trống, ba thẻ có hình), `multi_choice` (q3, bốn lựa chọn, ba đúng), `single_choice` (q4, q5, ba lựa chọn). Bốn format, đều hiện được ở app hiện tại.
+  - DOK từ q1 tới q6: 1, 1, 2, 2, 2, 3.
+  - Câu có `misconception`: q6, key `all_animals_have_lungs` (key mới ở `_topic.md`, `id:` trống, chạy `ids` cho `_topic.md`).
+- **`order: 4`** trùng `order` với bài lưu kho `04-giu-phoi-khoe.md` (`archived: true`). Nếu `validate`, `ids` hay `build` báo trùng thì dừng, báo PM (phương án dự phòng ở SK-063 mục A: đổi `order` bài lưu kho thành 91–99).
+- **Thứ tự chạy `ids`:** bài này trước `nao-bo-va-giac-quan/giac-quan-cua-con-vat` (câu w2) và trước khi kiểm `nao-bo-va-giac-quan/nao-dieu-khien-co-the` (câu w3 trỏ lại về đây).
+- **Màn Chơi, ví dụ để kiểm:**
+  - mở màn → `start`;
+  - Cá vàng, Con ếch, Con kiến → `balanced`;
+  - Cá voi → `has_limited`;
+  - Cá vàng, Con cua, Con ếch (thiếu nhóm Lỗ thở nhỏ) → `missing.tray_holes`;
+  - rồi chạm Con châu chấu → `full`;
+  - bỏ Con cua, đặt Con châu chấu → `balanced`.
+- **Số từ EN trên một màn** (đếm như các bài trước):
+  - Học khoảng ba mươi: mục tiêu 7, hướng dẫn 3, bốn nhãn 7, câu dài nhất 10, ô Từ mới 5.
+  - Quiz nhiều nhất là q3 (khoảng hai mươi tám: câu hỏi 5, hướng dẫn 5, bốn nhãn 6, giải thích sai 10) và q6 (khoảng hai mươi tám).
+  - Chơi khoảng bốn mươi lăm: tám tên 10, bốn chip 8, dòng điều kiện khoảng 10, lời nhắn dài nhất 10, lệnh 8. Chờ PM chốt cách đếm màn Chơi như các bài trước.
+- **Từ EN có thể ngoài Starters/Movers** (theo trí nhớ, cần đối chiếu): insect, breathing holes, gills, tadpole, earthworm, grasshopper, caterpillar, mudskipper, shark, sea turtle, shrimp, goldfish, desert, oxygen, lungs, tubes.
+- **Giọng đọc:** EN nghe thử "breathing holes", "mudskipper", "tadpole". VI "ô-xi" đọc "ô xi"; "Xa-ha-ra" chỉ ở `alt`. Không có ký hiệu, không có dấu "—" trong chuỗi VI.
+- **Bộ thẻ `set: breathing`:** như bài một (khoá `collectible.set.breathing`).
+- **Asset:** không có audio, `asset` trong markdown; máy điền khi chạy `tts` và `assets`.

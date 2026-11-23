@@ -68,6 +68,11 @@ Bé Explorer 5–7 tuổi ngước lên trời mà gọi tên được Mặt Tr�
 | 5 Nước đá tan, nước sôi bốc hơi | Discoverer #10 *Nước đổi dạng* bài 3, 5 |
 | 6 Nước sạch, an toàn gần nước | Discoverer #9 bài 7 (khi sông bị ô nhiễm). An toàn gần nước: đề xuất thêm vào Discoverer #9 khi soạn |
 
+*(22/11)* Bảng trên dùng số chủ đề của lộ trình 18/11. Theo lộ trình chốt 20/11, sửa 22/11 ([bản rà Discoverer](../discoverer-review-2026-11-20.md) mục 7, 8):
+- *Sông, hồ và vòng tuần hoàn nước* là Discoverer **#10** (bài 1, 4, 5, 6 như bảng); *Nước đổi dạng* là **#9** (bài 3, 5, 6).
+- Ô nhiễm sông gộp về #14 bài 4; an toàn gần nước là ô "Cùng người lớn" ở #10 bài 2, 4.
+- "Nổi hay chìm" không thành bài; chỉ còn ý băng nổi ở #9 bài 7.
+
 ### Phần B · Soạn 6 bài Explorer #10 *Bầu trời ngày và đêm*
 
 - Thư mục `content/explorer/bau-troi-ngay-va-dem/` (tên đã định ở SK-057, quyết định 3): `_topic.md` và 6 bài; file chọn ảnh `content/images/explorer/bau-troi-ngay-va-dem/*.json`.
@@ -246,8 +251,8 @@ Bé Explorer 5–7 tuổi ngước lên trời mà gọi tên được Mặt Tr�
 9. *(PM 19/11, auto)* Bộ thẻ `set: sky`, "Sky cards" · "Thẻ bầu trời".
 
 **Câu hỏi còn mở (cho Duy, không chặn ticket):**
-1. **"Nổi hay chìm"** (bài 4 của #10 cũ) không còn chỗ trong lộ trình 18/11, vì *Lực và nam châm* đã bỏ. PM đề xuất để trống tới khi Duy chốt lộ trình Discoverer. Nếu Duy muốn giữ thì thêm vào Discoverer #9 (vật trôi trên sông, hồ).
-2. **An toàn gần nước:** PM đề xuất thêm một bài, hoặc một ý chính, vào Discoverer #9 khi soạn. Hiện Explorer chỉ có ba câu ở #9.
+1. **"Nổi hay chìm"** (bài 4 của #10 cũ) không còn chỗ trong lộ trình 18/11, vì *Lực và nam châm* đã bỏ. PM đề xuất để trống tới khi Duy chốt lộ trình Discoverer. Nếu Duy muốn giữ thì thêm vào Discoverer #9 (vật trôi trên sông, hồ). *(22/11, Duy chốt [bản rà Discoverer](../discoverer-review-2026-11-20.md) mục 8.5: không thành bài riêng; chỉ còn ý "băng nổi trên nước, tảng băng trôi" ở Discoverer #9 bài 7 *Băng ở hai cực và trên núi cao*, chủ đề *Nước đổi dạng*.)*
+2. **An toàn gần nước:** PM đề xuất thêm một bài, hoặc một ý chính, vào Discoverer #9 khi soạn. Hiện Explorer chỉ có ba câu ở #9. *(20/11, Duy chốt cùng [bản rà Discoverer 20/11](../discoverer-review-2026-11-20.md) mục 4, #9: không thành bài, là ô "Cùng người lớn" ở bài 2 và bài 4 của *Sông, hồ và vòng tuần hoàn nước*. 22/11: chủ đề này nay là Discoverer #10, do #9 và #10 đổi chỗ.)*
 3. Sáu bài và các quyết định 4–8 do PM chốt theo chế độ auto. Duy xem lại khi review ticket; đổi tên bài sau này chỉ là sửa danh mục.
 
 ## Ghi chú content-editor lượt 1 (19/11)
@@ -784,8 +789,8 @@ Chỗ đáng lưu ý nhất: **`06:q1` "Which one do we see at night?"** có ba 
 1. **[CẦN KIỂM] cần người chuyên môn đọc:** 50 dòng (`_topic.md` 15 dòng, sáu bài 35 dòng); năm misconception chưa có nguồn dẫn (`safe_to_look_at_sun`, `everyone_sleeps_at_night`, `sun_stays_still`, `moon_only_at_night`, `stars_are_tiny`). Tester đọc không thấy chỗ sai. Không chặn review, nhưng phải xong trước khi phát hành.
 2. **Nghe clip VI:** chưa ai nghe. PM đề xuất Duy nghe ít nhất bài 1 (câu an toàn mắt) và bài 3 (Mục tiêu đã sửa).
 3. **Hai bài PM đã thay** (chế độ auto, Quyết định 4, 5): bài 3 *Bóng nắng đổi theo giờ* thành *Mặt Trời mọc, Mặt Trời lặn*; bài 6 *Trái Đất là một quả cầu lớn* thành *Trên bầu trời có gì?* (ý quả cầu lên Discoverer #7 bài 1). Duy giữ hay đổi.
-4. **"Nổi hay chìm" chưa có chỗ trong lộ trình.** PM đề xuất để trống tới khi chốt lộ trình Discoverer; nếu muốn giữ thì đưa vào Discoverer #9.
-5. **An toàn gần nước ở Discoverer #9.** PM đề xuất thêm một ý chính hoặc một bài khi soạn #9. Hiện Explorer chỉ còn ba câu ở #9 bài 4–6.
+4. ~~**"Nổi hay chìm" chưa có chỗ trong lộ trình.**~~ PM đề xuất để trống tới khi chốt lộ trình Discoverer; nếu muốn giữ thì đưa vào Discoverer #9. **Duy chốt 22/11** ([bản rà Discoverer](../discoverer-review-2026-11-20.md) mục 8.5): không thành bài; chỉ còn ý "băng nổi trên nước, tảng băng trôi" ở Discoverer #9 bài 7 *Băng ở hai cực và trên núi cao* (*Nước đổi dạng*).
+5. ~~**An toàn gần nước ở Discoverer #9.**~~ PM đề xuất thêm một ý chính hoặc một bài khi soạn #9. Hiện Explorer chỉ còn ba câu ở #9 bài 4–6. **Duy chốt 20/11:** ô "Cùng người lớn" ở bài 2, 4 của *Sông, hồ và vòng tuần hoàn nước*, không thành bài. Từ 22/11 chủ đề này là Discoverer **#10** (#9 và #10 đổi chỗ).
 6. **Mục nhỏ không chặn còn lại.** PM đề xuất chấp nhận cả nhóm, chỉ sửa a và b trong một lượt nhỏ trước khi commit:
    - a. content-editor sửa alt: B8 `q3_countryside` ("Stars above two dark roofs"), B10 `day_moon_card` (bỏ chữ "half"); thêm `sunrise_card` vào Quy ước hình số hai.
    - b. Duy xem bằng mắt trên máy: thẻ `sunrise_card` hình vẽ mới, tab Thẻ "Thẻ bầu trời 1/6".

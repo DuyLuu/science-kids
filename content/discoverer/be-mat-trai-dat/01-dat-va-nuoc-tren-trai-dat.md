@@ -689,9 +689,10 @@ name.en: Ha Long Bay
 name.vi: Vịnh Hạ Long
 tag.en: Land and water
 tag.vi: Đất và nước
-fact.en: Ha Long Bay has more than a thousand islands. Each one has sea all around it.
-fact.vi: Vịnh Hạ Long có hơn một nghìn hòn đảo. Hòn đảo nào cũng có biển bao quanh.
+fact.en: Ha Long Bay has more than a thousand islands. Each one has sea all around it. Greece and Norway have thousands of islands, too.
+fact.vi: Vịnh Hạ Long có hơn một nghìn hòn đảo. Hòn đảo nào cũng có biển bao quanh. Hy Lạp và Na Uy cũng có hàng nghìn hòn đảo.
 > [CẦN KIỂM] Số đảo ở vịnh Hạ Long: biên tập nhớ tài liệu UNESCO ghi khoảng một nghìn sáu trăm đảo lớn nhỏ, có nguồn ghi gần hai nghìn khi tính cả vùng rộng hơn. Viết "hơn một nghìn" để đúng với cả hai cách đếm.
+> SK-063 (22/11, tester lượt 1, bảng G5 dòng 5): thêm câu ba, để Hạ Long không là ví dụ duy nhất của ý "đảo là phần đất có biển bao quanh". Thẻ, tên, hình giữ. **Chạy lại `tts`** cho `fact` (EN và VI). [CẦN KIỂM] Hy Lạp có khoảng sáu nghìn đảo lớn nhỏ, Na Uy có rất nhiều đảo ven bờ (biên tập nhớ, con số tuỳ cách đếm); câu chỉ nói "hàng nghìn". Nghe thử giọng EN đọc "Norway", giọng VI đọc "Na Uy".
 > Nghe thử giọng EN đọc "Ha Long Bay".
 image.brief: [ảnh] Vịnh Hạ Long chụp từ trên cao hoặc từ đỉnh núi trên đảo: nhiều đảo đá vôi phủ cây xanh nhô lên khỏi mặt nước xanh ngọc; có thuyền buồm nâu thì tốt; không có người nhận ra mặt, biển quảng cáo hay chữ; không phải bản đồ. Từ khoá tìm ảnh (EN): Ha Long Bay aerial islands
 image.alt.en: Islands in Ha Long Bay

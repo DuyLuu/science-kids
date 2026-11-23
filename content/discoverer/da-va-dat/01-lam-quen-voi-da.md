@@ -13,30 +13,31 @@ ai_draft: true
 ## Tiêu đề
 en: Introduction to rocks
 vi: Làm quen với đá
-> Giữ đúng tên ở `content/syllabus.json` (`rocks-and-soils`, bài số một).
+> Khớp từng chữ SK-062 bảng 1c, bài 1 (`content/syllabus.json`, `rocks-and-soils`, bài số một).
 
 ## Mục tiêu
 en: I can say that rock is a natural material.
 vi: Em nói được đá là vật liệu có sẵn trong tự nhiên.
-> Trạng thái: **nháp do AI soạn (content-editor, người soạn A), chưa duyệt.** Ticket SK-039 bước 2, ngày 11/11/2026. Chưa chạy `ids`, `validate`; mọi dòng `id:` để trống.
-> Bài mở chủ đề (`opener`), theo Oak lesson 1 `introduction-to-rocks`: vật liệu; đá có sẵn trong tự nhiên, đào lên từ lòng đất; gạch, bê tông, nhựa đường do con người làm ra. Sửa `bricks_are_rocks` ở ý chính ba, ô "Made by people", nhóm `limit` của phần Chơi, câu q3 (viên gạch là lựa chọn sai), câu q4 và câu q6 (gắn key, Na chưa đúng).
-> Lệch Oak: video mỏ đá và video nhà máy thành ảnh mỏ đá, ảnh lò gạch; hoạt động "săn đá" thành phần Chơi; ví dụ trong quiz của Oak (tượng, bia mộ, mái nhà) không dùng, thay bằng bậc thềm, cối giã, cối xay, tường rào đá. Không hỏi độ cứng, độ thấm (bài ba, bài năm).
+> Trạng thái: **nháp do AI soạn (content-editor), chưa duyệt.** Soạn ở SK-039 (11/11/2026); **sửa ở SK-063 bảng B (22/11/2026)**: ý chính một, ba bỏ ý con người dùng đá, gạch, bê tông (G3), đổi sang "đá có ở khắp nơi trong tự nhiên" và "tự nhiên làm ra đá rất chậm". Phân biệt đá tự nhiên với gạch, bê tông còn một câu (ví dụ bốn của ô Từ lòng đất) và nhóm bẫy của kệ Chơi. Giữ `id`, `slug`, Mục tiêu, ý chính hai, câu w1, w2, q2, q4 và các id cũ; ô Học, kệ Chơi, câu q1, q3, q5, q6 soạn lại.
+> Câu q6 đổi misconception: từ `bricks_are_rocks` (bài xoay quanh gạch) sang `neat_rocks_made_by_people` (mới, `_topic.md`): tự nhiên cũng làm ra đá có hình đều đặn (cột đá ba-dan). `bricks_are_rocks` giữ trong `_topic.md`, không câu nào gắn key nữa; câu w2 bài hai ("Concrete is a natural rock.") vẫn ôn đúng câu ví dụ bốn ô Từ lòng đất.
+> Theo Oak lesson 1 `introduction-to-rocks`: vật liệu, đá có sẵn trong tự nhiên, trong lòng Trái Đất. Lệch Oak (SK-063): bỏ phần "mỗi loại đá được dùng vào nhiều việc" (G3); phần gạch, bê tông, nhựa đường thu lại một câu.
+> G5: mỗi ô có ví dụ chung của thế giới; vịnh Hạ Long là ví dụ Việt Nam đứng cạnh.
 
 ## Ý chính
-1.en: People use rock to build and make many things.
-1.vi: Con người dùng đá để xây nhà và làm ra nhiều đồ vật.
+1.en: Rock is all around us in nature.
+1.vi: Đá có ở khắp nơi trong tự nhiên.
 2.en: Rock is natural. It comes from inside Earth.
 2.vi: Đá có sẵn trong tự nhiên, trong lòng Trái Đất.
-3.en: People make bricks and concrete. They are not natural rock.
-3.vi: Gạch và bê tông do con người làm ra, không phải đá tự nhiên.
-> Giữ nguyên chữ của `_topic.md`. Đi từ cụ thể (đồ vật bằng đá quanh em) tới trừu tượng (tự nhiên khác với do con người làm ra).
-> [CẦN KIỂM] Ý chính ba: gạch nung từ đất sét; bê tông trộn từ xi măng, cát, đá dăm và nước; nhựa đường là nhựa bi-tum trộn đá dăm (biên tập nhớ). Chữ cho trẻ chỉ nói "do con người làm ra, không phải đá tự nhiên", không nói "không có chút đá nào". Câu hỏi nào trong bài cũng không hỏi "bê tông, nhựa đường có làm bằng đá không".
+3.en: Most rock forms very slowly, over a very long time.
+3.vi: Phần lớn đá hình thành rất chậm, trong thời gian rất dài.
+> Đi từ cụ thể (đá bé thấy ở núi, suối, biển) tới trừu tượng (đá có sẵn trong lòng đất, tự nhiên làm ra đá trong thời gian rất dài). Ý chính ba nói "phần lớn" vì dung nham nguội thành đá khá nhanh (câu w2).
+> [CẦN KIỂM] Phần lớn đá trên mặt đất có tuổi hàng triệu năm; đá mới vẫn đang hình thành (dung nham nguội, cát bùn lắng); dung nham nguội thành đá trong vài ngày tới vài năm (biên tập nhớ). Chữ cho trẻ không đưa số.
 
 ## Khởi động
 
-> Hai câu, đúng bảng Khởi động ở `_topic.md`:
-> - w1 kiến thức nền (`prior_knowledge`): vật nào làm bằng gỗ. Câu dẫn vào chữ "vật liệu" của ô Học thứ ba.
-> - w2 ôn bài *Núi lửa* của *Bề mặt Trái Đất* (khoảng một tháng trước): dung nham nguội thành đá mới. Câu nối sang ý chính hai: đá có từ trong lòng Trái Đất.
+> Hai câu, giữ như trước SK-063 (bảng Khởi động ở `_topic.md`):
+> - w1 kiến thức nền (`prior_knowledge`): vật nào làm bằng gỗ. Câu dẫn vào chữ "vật liệu" (ô Từ lòng đất, từ `material`).
+> - w2 ôn bài *Núi lửa* của *Bề mặt Trái Đất* (rất xa, khoảng một tháng trước): dung nham nguội thành đá mới. Câu nối sang ý chính ba và câu q6 (cột đá do dung nham nguội).
 
 ### w1
 id: de30aa33-45b2-4e94-a420-caf13cf6c447
@@ -58,7 +59,7 @@ explanation_correct.vi: Cái ghế gỗ này từng là một phần của cây.
 explanation_wrong.en: The chair is made of wood from trees.
 explanation_wrong.vi: Cái ghế làm bằng gỗ, gỗ lấy từ cây.
 > Nhãn và `alt` chỉ gọi tên đồ vật và màu, không gọi tên vật liệu ("chair" · "cái ghế", không "wooden chair" · "ghế gỗ"), để bé phải nhìn hình. Ở Việt Nam ghế nhựa rất phổ biến, nên nhãn "cái ghế" không lộ đáp án; bé phải nhìn vân gỗ. Gợi ý trỏ tới đồ gỗ quen ở nhà, không gọi tên lựa chọn.
-> Ba ảnh cùng kiểu: một đồ vật trên nền trơn, chụp ngang, cùng cỡ trong khung. Ghế và chậu được ghép lại ở ô Học "Materials".
+> Ba ảnh cùng kiểu: một đồ vật trên nền trơn, chụp ngang, cùng cỡ trong khung. "Bài bốn câu q5" trong brief là bài lưu kho `04-thang-do-cung-mohs.md` (SK-062).
 
 #### option w1_cup
 correct: false
@@ -74,7 +75,7 @@ image.alt.vi: Cái cốc trong suốt
 correct: true
 label.en: chair
 label.vi: cái ghế
-image.brief: [hình vẽ] Một chiếc ghế gỗ đơn giản có tựa lưng, thấy rõ vân gỗ màu nâu, đặt trên nền trơn, vẽ chéo; cùng cỡ trong khung như cái cốc và cái chậu; không có người, không có nệm, không có chữ. Ô Học `explore_materials` ghép lại ảnh này. Từ khoá tìm ảnh (EN): simple wooden chair plain background
+image.brief: [hình vẽ] Một chiếc ghế gỗ đơn giản có tựa lưng, thấy rõ vân gỗ màu nâu, đặt trên nền trơn, vẽ chéo; cùng cỡ trong khung như cái cốc và cái chậu; không có người, không có nệm, không có chữ. Từ `material` ghép lại hình này. Từ khoá tìm ảnh (EN): simple wooden chair plain background
 image.alt.en: A brown chair
 image.alt.vi: Cái ghế màu nâu
 
@@ -84,7 +85,7 @@ feedback.en: This basin is made of plastic.
 feedback.vi: Cái chậu này làm bằng nhựa.
 label.en: basin
 label.vi: cái chậu
-image.brief: [hình vẽ] Một cái chậu nhựa tròn màu xanh dương, kiểu chậu rửa rau quen ở Việt Nam, đặt trên nền trơn, vẽ chéo từ trên xuống; cùng cỡ trong khung như cái cốc và cái ghế; không có nhãn hiệu, không có chữ. Ô Học `explore_materials` ghép lại ảnh này. Từ khoá tìm ảnh (EN): round plastic basin blue plain background
+image.brief: [hình vẽ] Một cái chậu nhựa tròn màu xanh dương, kiểu chậu rửa rau quen ở Việt Nam, đặt trên nền trơn, vẽ chéo từ trên xuống; cùng cỡ trong khung như cái cốc và cái ghế; không có nhãn hiệu, không có chữ. Từ `material` ghép lại hình này. Từ khoá tìm ảnh (EN): round plastic basin blue plain background
 image.alt.en: A blue basin
 image.alt.vi: Cái chậu màu xanh
 
@@ -109,93 +110,100 @@ explanation_wrong.en: Hot lava cools and hardens into new rock.
 explanation_wrong.vi: Dung nham nóng nguội đi, cứng lại thành đá mới.
 feedback_false.en: Cooled lava gets hard, just like rock.
 feedback_false.vi: Dung nham nguội đi thì cứng như đá.
-> Câu Đúng/Sai dùng đúng chữ EN ở bảng Khởi động và bảng Đáp án Đúng/Sai của `_topic.md` (đáp án Đúng). Bài *Núi lửa* dạy đúng ý này ở ý chính ba và ô "New rock" · "Đá mới" ("Lava cools into new rock and new land.").
+> Câu Đúng/Sai dùng đúng chữ EN ở bảng Khởi động và bảng Đáp án Đúng/Sai của `_topic.md` (đáp án Đúng). Bài *Núi lửa* dạy đúng ý này ở ý chính ba và ô "New rock" · "Đá mới".
 > Gợi ý chỉ trỏ tới bài *Núi lửa*, không gọi tên ô "New rock" (tên ô trùng chữ của câu). Ảnh câu hỏi là dung nham còn đỏ, chưa cho thấy đá đã nguội.
 
 ## Học
 
-> Bốn ô, theo kế hoạch bài một ở `_topic.md`: đá quanh em (ý chính một), từ lòng đất (ý chính hai, có mỏ đá), vật liệu (khái niệm "material"), do con người làm ra (ý chính ba, sửa `bricks_are_rocks`).
-> Ảnh ô Học không có chữ. Ô "Materials" là hình ghép ba ảnh của câu w1 và phần Chơi.
+> Bốn ô (SK-063): đá trên núi và vách đá, đá dưới suối, sông, biển (ý chính một); đá từ lòng đất, vật liệu tự nhiên (ý chính hai; một câu phân biệt với gạch, bê tông); tự nhiên làm ra đá rất chậm (ý chính ba).
+> Ô Từ lòng đất giữ key và tên ô cũ, vì câu w1 bài hai và câu w2 bài ba gợi ý "Remember the From the ground picture in lesson one." Ô Do con người làm ra, ô Đá quanh em (tường rào, bậc thềm, cối đá) và ô Vật liệu cũ bỏ hẳn (G3).
+> Ảnh ô Học không có chữ.
 
 ### explore
 id: db614371-f8bd-4337-ad6b-c5fbc1835e3e
 type: explore_groups
-version: 1
+version: 2
 prompt.en: Tap each picture
 prompt.vi: Chạm từng hình
 complete_when: all_seen
 
-#### group explore_around
-label.en: Rock around us
-label.vi: Đá quanh em
+#### group explore_mountains
+label.en: Mountains and cliffs
+label.vi: Núi và vách đá
 color: do_son
-sentence.en: People use rock to build and make many things.
-sentence.vi: Con người dùng đá để xây nhà và làm đồ vật.
-image.brief: [ảnh] Một bức tường rào xếp bằng những hòn đá tự nhiên, không trát vữa, giữa bãi cỏ (không có ảnh Việt Nam hợp giấy phép; ảnh đã chọn là tường đá xếp khô ở nước ngoài), chụp ngang tầm mắt; không có người, không có biển chữ, không có số nhà. Món Chơi `tray_wall`, câu q1 và bài hai câu w1 dùng lại ảnh này. Từ khoá tìm ảnh (EN): dry stone wall village path
-image.alt.en: An old wall in the grass
-image.alt.vi: Bức tường rào cũ giữa bãi cỏ
-examples.1.en: stone steps
-examples.1.vi: bậc thềm đá
-examples.2.en: a stone mortar
-examples.2.vi: cối giã bằng đá
-examples.3.en: a stone garden wall
-examples.3.vi: tường rào bằng đá
-examples.4.en: a stone hand mill
-examples.4.vi: cối xay bằng đá
-> `alt` không có chữ "stone" · "đá", vì món `tray_wall` của phần Chơi (bé xếp thứ làm bằng đá) dùng lại ảnh này.
+sentence.en: Mountains and cliffs are made of rock.
+sentence.vi: Núi và vách đá được tạo nên từ đá.
+image.brief: [ảnh] Những đỉnh núi đá trơ trụi, xám, nhọn, ít cây (như dãy Đô-lô-mít ở Ý hay một dãy núi đá ở nơi khác), chụp xa, trời xanh; không có người, không có đường, nhà, cáp treo, không có chữ. Câu w1 bài hai (hình câu hỏi) và món Chơi `tray_peak` dùng lại ảnh này. Từ khoá tìm ảnh (EN): bare rocky mountain peaks
+image.alt.en: Bare, rocky mountain tops
+image.alt.vi: Những đỉnh núi đá trơ trụi
+examples.1.en: rocky mountain tops
+examples.1.vi: đỉnh núi đá
+examples.2.en: cliffs by the sea
+examples.2.vi: vách đá ven biển
+examples.3.en: limestone islands, like Ha Long Bay
+examples.3.vi: đảo đá vôi, như vịnh Hạ Long
+examples.4.en: rock towers in deserts
+examples.4.vi: cột đá giữa sa mạc
+> G5: ảnh và ba ví dụ là ví dụ chung; vịnh Hạ Long đứng cạnh. [Nghe thử] ví dụ ba có dấu phẩy.
+
+#### group explore_water
+label.en: Rivers and seas
+label.vi: Sông và biển
+color: cham
+sentence.en: Rocks lie in streams, rivers and under the sea.
+sentence.vi: Đá nằm dưới suối, dưới sông và dưới đáy biển.
+image.brief: [ảnh] Đáy biển nông nhìn dưới nước, nhiều tảng đá phủ rong, vài con cá nhỏ, nước trong xanh; ưu tiên ảnh NOAA (phạm vi công cộng), không logo; không có thợ lặn, không có rác, không có chữ. Món Chơi `tray_sea_floor` dùng lại ảnh này. Từ khoá tìm ảnh (EN): rocky sea floor underwater shallow NOAA
+image.alt.en: Rocks on the sea floor, underwater
+image.alt.vi: Đá dưới đáy biển, nhìn dưới nước
+examples.1.en: pebbles in a stream bed
+examples.1.vi: hòn cuội dưới lòng suối
+examples.2.en: big rocks in a river
+examples.2.vi: tảng đá lớn giữa sông
+examples.3.en: rocks on the sea floor
+examples.3.vi: đá dưới đáy biển
+examples.4.en: rocky shores
+examples.4.vi: bờ biển nhiều đá
+> Ví dụ ba nối món "ocean floor" ở ô Vỏ Trái Đất của *Bên trong Trái Đất*.
 
 #### group explore_ground
 label.en: From the ground
 label.vi: Từ lòng đất
 color: gi_dong
-sentence.en: Rock is natural and comes from inside Earth.
-sentence.vi: Đá có sẵn trong tự nhiên, trong lòng Trái Đất.
+sentence.en: Rock is a natural material from inside Earth.
+sentence.vi: Đá là vật liệu có sẵn trong tự nhiên, từ lòng Trái Đất.
 image.brief: Dùng lại hình `quarry`. Từ khoá tìm ảnh (EN): open pit stone quarry terraces
 image.alt.en: An open quarry
 image.alt.vi: Mỏ đá lộ thiên
-examples.1.en: rocky mountains
-examples.1.vi: núi đá
-examples.2.en: pebbles in a stream
-examples.2.vi: hòn cuội dưới suối
-examples.3.en: a quarry, where people dig out rock
-examples.3.vi: mỏ đá, nơi người ta đào đá lên
-> Ví dụ ba dạy ý mà bài hai câu w1 ôn lại ("người ta đào đá lên ở đâu"). [Nghe thử] ví dụ ba có dấu phẩy.
+examples.1.en: under the soil, there is rock
+examples.1.vi: dưới lớp đất là đá
+examples.2.en: a quarry shows the rock below
+examples.2.vi: mỏ đá cho thấy đá nằm bên dưới
+examples.3.en: a material is what things are made of
+examples.3.vi: vật liệu là thứ làm nên đồ vật
+examples.4.en: bricks and concrete are made by people
+examples.4.vi: gạch, bê tông do con người làm ra
+> Ô dạy chữ "material" (ví dụ ba) và câu duy nhất phân biệt đá tự nhiên với gạch, bê tông (ví dụ bốn, SK-063 bảng B). Ví dụ một mở đường cho bài mười hai (dưới lớp đất là gì). [Nghe thử] ví dụ một có dấu phẩy.
+> [CẦN KIỂM] Gạch nung từ đất sét; bê tông trộn từ xi măng, cát, đá dăm và nước (ghi chú của `bricks_are_rocks`). Chữ cho trẻ chỉ nói "do con người làm ra".
 
-#### group explore_materials
-label.en: Materials
-label.vi: Vật liệu
+#### group explore_slow
+label.en: Made slowly by nature
+label.vi: Tự nhiên làm rất chậm
 color: vang_hoe
-sentence.en: We make things from materials.
-sentence.vi: Ta làm ra đồ vật từ các vật liệu.
-image.brief: [hình vẽ] Ghế gỗ, chậu nhựa xanh và cối đá có chày vẽ cạnh nhau trên nền kem, cùng cỡ, cùng nét với hình ghế và chậu của câu w1; không có chữ, không có mũi tên.
-> Theo hình designer 11/11: ghế và chậu là hình vẽ, nên ô này vẽ cả ba đồ thay cho hình ghép ảnh.
-image.alt.en: A wooden chair, a plastic basin and a stone mortar
-image.alt.vi: Ghế gỗ, chậu nhựa và cối đá
-examples.1.en: a chair made of wood
-examples.1.vi: cái ghế làm bằng gỗ
-examples.2.en: a basin made of plastic
-examples.2.vi: cái chậu làm bằng nhựa
-examples.3.en: a mortar made of rock
-examples.3.vi: cái cối làm bằng đá
-> Ô dạy chữ "material" (Oak: vật liệu là thứ dùng để làm ra đồ vật). Câu q2 hỏi lại ý này bằng câu khác ("Wood and rock are both …"), nên câu ở ô và ví dụ từ vựng không có đúng câu đó.
-
-#### group explore_made
-label.en: Made by people
-label.vi: Do con người làm ra
-color: cham
-sentence.en: People make bricks and concrete, which are not natural rock.
-sentence.vi: Gạch và bê tông do người làm, không phải đá tự nhiên.
-image.brief: [ảnh] Những lò gạch thủ công bên sông Hậu ở Việt Nam, chụp rộng; cắt bỏ phần có bóng người ở xa; không có biển chữ, không có xe có biển số. Câu q1 dùng lại ảnh này. Từ khoá tìm ảnh (EN): brick kiln stacked red bricks Vietnam
-image.alt.en: Brick kilns by a river
-image.alt.vi: Những lò gạch bên sông
-> Theo hình designer 11/11: ảnh lò gạch bên sông Hậu (phạm vi công cộng), không thấy rõ chồng gạch, nên brief và `alt` đổi theo ảnh.
-examples.1.en: bricks baked from clay
-examples.1.vi: gạch nung từ đất sét
-examples.2.en: concrete mixed by people
-examples.2.vi: bê tông do con người trộn
-examples.3.en: roads covered in tarmac
-examples.3.vi: mặt đường trải nhựa
-> [CẦN KIỂM] Gạch nung từ đất sét (như ghi chú ở ý chính ba). Ví dụ không nói bê tông, nhựa đường "không có đá".
+sentence.en: Most rock forms very slowly, over a very long time.
+sentence.vi: Phần lớn đá hình thành rất chậm, trong thời gian rất dài.
+image.brief: [ảnh] Vách một hẻm núi rất cao có nhiều lớp đá màu khác nhau nằm chồng lên nhau (như hẻm núi Grand Canyon ở Mỹ), chụp xa; không có người, không có lan can, đường đi, không có chữ. Bài bốn (ô `explore_layers`, lựa chọn câu q4) dùng lại ảnh này. Từ khoá tìm ảnh (EN): layered rock canyon wall
+image.alt.en: A cliff with many layers of rock
+image.alt.vi: Vách đá có nhiều lớp
+examples.1.en: many rocks are millions of years old
+examples.1.vi: nhiều loại đá đã có từ hàng triệu năm
+examples.2.en: some are older than the dinosaurs
+examples.2.vi: có loại đá còn có trước cả khủng long
+examples.3.en: new rock still forms today
+examples.3.vi: ngày nay đá mới vẫn đang hình thành
+examples.4.en: lava can cool into new rock
+examples.4.vi: dung nham có thể nguội thành đá mới
+> Ô này nói "đá thay đổi rất chậm" theo chiều đá hình thành; câu "Em nghĩ sao?" ("Rocks stay the same forever.") vẫn để bài sáu trả lời (đá bị bào mòn). Ví dụ hai nối *Khủng long* bài một (Trái Đất rất lâu về trước). Ví dụ bốn ôn câu w2.
+> [CẦN KIỂM] Như ghi chú ở Ý chính; lớp đá ở hẻm núi lớn có tuổi hàng trăm triệu năm, nhiều lớp có trước thời khủng long.
 
 ### new_words
 id: a25d0896-4823-4756-9f16-00202c7857b7
@@ -207,50 +215,50 @@ term_keys: rock, material, natural
 
 ## Chơi
 
-> Bé chọn ba thứ làm bằng đá: một thứ trong tự nhiên (đảo đá giữa biển, lòng suối), một thứ trong nhà cửa (bậc thềm, tường rào), một đồ dùng (cối giã, cối xay). Không được chọn thứ do con người làm ra mà trông giống đá (viên gạch, khối bê tông, mặt đường nhựa).
-> - Ba món bẫy chạm `bricks_are_rocks`; mỗi món giống một nhóm: viên gạch giống tường rào, khối bê tông xám giống hòn đá, mặt đường nhựa giống bậc thềm, lối đi lát đá.
-> - Nhãn món chỉ gọi tên đồ vật, không có chữ "stone" · "đá" (nhãn "Cối giã", không "Cối đá"), để bé phải nhìn hình. `alt` của món bắt buộc cũng không có chữ "rock", "stone" · "đá".
-> - Cả kệ là ảnh chụp.
+> "Tìm đá ở ba nơi trong tự nhiên" (SK-063): một nơi trên núi, một nơi dưới suối hay sông, một nơi ở biển. Không chọn thứ do con người làm ra mà trông giống đá (chồng gạch, khối bê tông, mặt đường nhựa). Trò chơi dùng ngay ý chính một; nhóm bẫy là phần còn lại của câu "gạch, bê tông do con người làm ra".
+> - Mỗi nhóm một ví dụ chung của thế giới và một ví dụ Việt Nam khi có ảnh (G5): núi đá trơ trụi và núi đá vôi Ninh Bình; con suối và tảng đá giữa sông; đáy biển nhiều đá và vịnh Hạ Long.
+> - Ba món bẫy giữ key, ảnh của bài cũ (bài bốn, bài chín dùng lại). Mỗi món giống một nhóm ở một điểm: chồng gạch đỏ như vách đá, khối bê tông xám như tảng đá, mặt đường nhựa đen như đá dưới nước.
+> - Nhãn món tả nơi chốn, không có chữ "rock" · "đá" ở món đúng (trừ "Rocky" khi đó là tên cảnh), để bé phải nhìn hình. Cả kệ là ảnh chụp.
 
 ### tray
 id: 8e3910f9-40ac-42f2-9a0f-795ab77285a0
 type: build_tray
-version: 1
-prompt.en: Find three things made of rock
-prompt.vi: Tìm ba thứ làm bằng đá
+version: 2
+prompt.en: Find rock in three places in nature
+prompt.vi: Tìm đá ở ba nơi trong tự nhiên
 capacity: 3
 success_when: all_required_and_no_limit
-messages.start.en: Find rock in nature, in buildings and in tools.
-messages.start.vi: Em tìm đá trong tự nhiên, trong nhà cửa và trong đồ dùng nhé.
+messages.start.en: Find rock on mountains, in rivers and at the sea.
+messages.start.vi: Em tìm đá trên núi, dưới sông và ở biển nhé.
 messages.full.en: No more room! Tap one to take it off.
 messages.full.vi: Hết chỗ rồi! Em chạm vào để bỏ ra nhé.
-messages.balanced.en: Great! Rock is natural, and people use it a lot.
-messages.balanced.vi: Tuyệt! Đá có sẵn trong tự nhiên, người dùng đá rất nhiều.
+messages.balanced.en: Great! Rock is everywhere in nature.
+messages.balanced.vi: Tuyệt! Đá có ở khắp nơi trong tự nhiên.
 messages.has_limited.en: People make that. It is not natural rock.
 messages.has_limited.vi: Thứ đó do con người làm ra, không phải đá tự nhiên.
-messages.missing.tray_in_nature.en: You still need rock in nature.
-messages.missing.tray_in_nature.vi: Em còn thiếu đá trong tự nhiên.
-messages.missing.tray_in_buildings.en: You still need rock in a building.
-messages.missing.tray_in_buildings.vi: Em còn thiếu đá trong nhà cửa.
-messages.missing.tray_tools.en: You still need a tool made of rock.
-messages.missing.tray_tools.vi: Em còn thiếu một đồ dùng làm bằng đá.
+messages.missing.tray_mountain_group.en: You still need rock on a mountain.
+messages.missing.tray_mountain_group.vi: Em còn thiếu đá trên núi.
+messages.missing.tray_water_group.en: You still need rock in a stream or river.
+messages.missing.tray_water_group.vi: Em còn thiếu đá dưới suối hay dưới sông.
+messages.missing.tray_sea_group.en: You still need rock at the sea.
+messages.missing.tray_sea_group.vi: Em còn thiếu đá ở biển.
 
-#### group tray_in_nature
-label.en: In nature
-label.vi: Trong tự nhiên
-color: gi_dong
-role: required
-
-#### group tray_in_buildings
-label.en: In buildings
-label.vi: Trong nhà cửa
+#### group tray_mountain_group
+label.en: On mountains
+label.vi: Trên núi
 color: do_son
 role: required
 
-#### group tray_tools
-label.en: Tools
-label.vi: Đồ dùng
-color: vang_hoe
+#### group tray_water_group
+label.en: In streams and rivers
+label.vi: Dưới suối và sông
+color: cham
+role: required
+
+#### group tray_sea_group
+label.en: At the sea
+label.vi: Ở biển
+color: gi_dong
 role: required
 
 #### group tray_not_natural
@@ -262,7 +270,7 @@ role: limit
 #### item tray_islands
 label.en: Islands in the sea
 label.vi: Đảo giữa biển
-group: tray_in_nature
+group: tray_sea_group
 image.brief: Dùng lại hình `ha_long` ở bài `be-mat-trai-dat/dat-va-nuoc-tren-trai-dat`. Từ khoá tìm ảnh (EN): Ha Long Bay aerial islands
 image.alt.en: Islands in Ha Long Bay
 image.alt.vi: Các hòn đảo ở vịnh Hạ Long
@@ -271,142 +279,139 @@ image.alt.vi: Các hòn đảo ở vịnh Hạ Long
 label.en: Stack of bricks
 label.vi: Chồng gạch
 group: tray_not_natural
-image.brief: [ảnh] Mấy viên gạch đỏ nung đặc (không phải gạch ống có lỗ, dễ lẫn với đá có lỗ ở bài hai) xếp chồng, chụp chéo; không có chữ, không có dấu in trên gạch. Câu q3, bài sáu câu w3 và bài chín câu q3 dùng lại ảnh này. Từ khoá tìm ảnh (EN): red clay brick plain background
+image.brief: [ảnh] Mấy viên gạch đỏ nung đặc (không phải gạch ống có lỗ, dễ lẫn với đá có lỗ ở bài hai) xếp chồng, chụp chéo; không có chữ, không có dấu in trên gạch. Bài bốn (món bẫy) và bài lưu kho `06-da-dung-lam-gi.md` dùng lại ảnh này. Từ khoá tìm ảnh (EN): red clay brick plain background
 image.alt.en: Red bricks in a stack
 image.alt.vi: Mấy viên gạch xếp chồng
-> Theo hình designer 11/11: không có ảnh một viên gạch đơn hợp lệ; ảnh chồng gạch (CC BY 2.0). Nhãn đổi "Brick" · "Viên gạch" thành "Stack of bricks" · "Chồng gạch" cho khớp ảnh; cùng dạng với hai món bẫy kia (tên một vật).
+> Theo hình designer 11/11: ảnh chồng gạch (CC BY 2.0). Key, ảnh, nhãn giữ như trước SK-063.
 
-#### item tray_steps
-label.en: Steps
-label.vi: Bậc thềm
-group: tray_in_buildings
-image.brief: [ảnh] Mấy bậc thềm bằng đá hoa cương hồng xám ngoài trời, có tay vịn, chụp chéo; thấy rõ mặt đá lốm đốm; không có người, không có chữ, không có biển. Câu q3 và bài sáu (ô, thẻ q2, từ `suitable`) dùng lại ảnh này, nên phải là đá hoa cương, không phải đá mài hay gạch men. Từ khoá tìm ảnh (EN): granite stone steps entrance
-image.alt.en: Stone steps with a handrail
-image.alt.vi: Bậc đá có tay vịn
-> Theo hình designer 11/11: ảnh bậc đá hoa cương ngoài trời có tay vịn (CC0), không có ảnh bậc thềm trước cửa hợp lệ. `alt` theo đúng chữ designer ("Stone steps with a handrail" · "Bậc đá có tay vịn"), khớp chỗ bài sáu đã chép (main session 11/11). Đánh đổi đã biết: ở kệ "Tìm ba thứ làm bằng đá", VoiceOver đọc chữ "stone" · "đá" cho món này; nhãn hiện trên màn vẫn chỉ là "Steps" · "Bậc thềm". Câu q3 dùng ảnh này làm hình câu hỏi, không phải lựa chọn, nên không ảnh hưởng.
-
-#### item tray_mortar
-label.en: Mortar
-label.vi: Cối giã
-group: tray_tools
-image.brief: [ảnh] Một cái cối giã bằng đá xám kèm chày đá (ảnh đã chọn là cối đá trong bảo tàng), chụp chéo; không có thức ăn trong cối, không có tay người, không có chữ, không có biển tên. Câu q3 và bài chín câu q3 dùng lại ảnh này. Từ khoá tìm ảnh (EN): granite mortar and pestle
-image.alt.en: A grey mortar and pestle
-image.alt.vi: Cối và chày màu xám
+#### item tray_peak
+label.en: Bare mountain peaks
+label.vi: Đỉnh núi trơ trụi
+group: tray_mountain_group
+image.brief: Dùng lại hình `explore_mountains`. Từ khoá tìm ảnh (EN): bare rocky mountain peaks
+image.alt.en: Bare, rocky mountain tops
+image.alt.vi: Những đỉnh núi đá trơ trụi
 
 #### item tray_concrete
 label.en: Concrete block
 label.vi: Khối bê tông
 group: tray_not_natural
-image.brief: [ảnh] Một khối bê tông xám đúc vuông vức, mặt hơi sần, đặt trên nền trơn hoặc nền đất, chụp chéo; trông hơi giống một hòn đá xám; không có chữ, không có nhãn. Từ `concrete` và bài hai câu w2 dùng lại ảnh này. Từ khoá tìm ảnh (EN): concrete block plain background
+image.brief: [ảnh] Một khối bê tông xám đúc vuông vức, mặt hơi sần, đặt trên nền trơn hoặc nền đất, chụp chéo; trông hơi giống một hòn đá xám; không có chữ, không có nhãn. Bài hai câu w2 và bài bốn (món bẫy) dùng lại ảnh này. Từ khoá tìm ảnh (EN): concrete block plain background
 image.alt.en: A grey concrete block
 image.alt.vi: Khối bê tông màu xám
 
 #### item tray_stream
 label.en: Stream bed
 label.vi: Lòng suối
-group: tray_in_nature
+group: tray_water_group
 image.brief: Dùng lại hình `tray_stream` ở bài `be-mat-trai-dat/dat-va-nuoc-tren-trai-dat`. Từ khoá tìm ảnh (EN): stream small rocks clear water
 image.alt.en: A small clear stream
 image.alt.vi: Con suối nhỏ nước trong
-> `alt` đổi so với chỗ gốc ("A small stream over rocks" · "Con suối nhỏ chảy qua đá"), để VoiceOver không đọc chữ "rocks" · "đá" ở trò chơi chọn thứ làm bằng đá.
+> `alt` đổi so với chỗ gốc ("A small stream over rocks" · "Con suối nhỏ chảy qua đá"), để VoiceOver không đọc chữ "rocks" · "đá" ở trò chơi tìm đá.
+
+#### item tray_sea_floor
+label.en: Under the sea
+label.vi: Dưới đáy biển
+group: tray_sea_group
+image.brief: Dùng lại hình `explore_water`. Từ khoá tìm ảnh (EN): rocky sea floor underwater shallow NOAA
+image.alt.en: Rocks on the sea floor, underwater
+image.alt.vi: Đá dưới đáy biển, nhìn dưới nước
 
 #### item tray_road
 label.en: Tarmac road
 label.vi: Mặt đường nhựa
 group: tray_not_natural
-image.brief: [ảnh] Mặt đường nhựa màu đen xám chụp gần từ trên xuống, thấy những hạt đá dăm nhỏ lẫn trong nhựa; không có vạch sơn, không có chữ, không có xe, không có người. Bài mười hai (món bẫy "Not soil") dùng lại ảnh này. Từ khoá tìm ảnh (EN): asphalt road surface close up
+image.brief: [ảnh] Mặt đường nhựa màu đen xám chụp gần từ trên xuống, thấy những hạt đá dăm nhỏ lẫn trong nhựa; không có vạch sơn, không có chữ, không có xe, không có người. Bài chín (món bẫy "Not soil") dùng lại ảnh này. Từ khoá tìm ảnh (EN): asphalt road surface close up
 image.alt.en: A tarmac road up close
 image.alt.vi: Mặt đường nhựa chụp gần
 
-#### item tray_wall
-label.en: Garden wall
-label.vi: Tường rào
-group: tray_in_buildings
-image.brief: Dùng lại hình `explore_around`. Từ khoá tìm ảnh (EN): dry stone wall village path
-image.alt.en: An old wall in the grass
-image.alt.vi: Bức tường rào cũ giữa bãi cỏ
+#### item tray_limestone_hill
+label.en: Limestone hills
+label.vi: Núi đá vôi
+group: tray_mountain_group
+image.brief: Dùng lại hình `rock` ở bài `be-mat-trai-dat/ben-trong-trai-dat`. Từ khoá tìm ảnh (EN): limestone karst Ninh Binh river
+image.alt.en: A grey rocky mountain
+image.alt.vi: Núi đá vôi màu xám
 
-#### item tray_mill
-label.en: Hand mill
-label.vi: Cối xay
-group: tray_tools
-image.brief: [ảnh] Một cái cối xay bột bằng đá hai tầng tròn, có tay quay bằng gỗ, kiểu cối xay bột nước làm bánh ở làng quê Việt Nam, chụp chéo; không có người, không có chữ. Câu q3 dùng lại ảnh này. Từ khoá tìm ảnh (EN): stone hand mill quern
-image.alt.en: A round hand mill
-image.alt.vi: Cái cối xay tròn
+#### item tray_river_rocks
+label.en: Boulders in a river
+label.vi: Tảng đá giữa sông
+group: tray_water_group
+image.brief: [ảnh] Một khúc sông có nhiều tảng đá lớn tròn nhẵn nằm giữa dòng, nước chảy quanh, chụp gần vừa; không có người, không có thuyền, cầu, không có chữ. Từ khoá tìm ảnh (EN): river boulders flowing water
+image.alt.en: Big round boulders in a river
+image.alt.vi: Những tảng đá tròn lớn giữa sông
 
 ## Quiz
 
-> Sáu câu, dễ tới khó. DOK từ q1 tới q6: 1, 1, 2, 2, 2, 3. Bốn format: `single_choice` (q1, q4, q5), `fill_blank_bank` (q2), `multi_choice` (q3), `true_false` (q6). Mọi câu có hình ở câu hỏi; mọi lựa chọn, thẻ từ có hình; trong một câu các lựa chọn cùng là ảnh chụp.
-> Vị trí đáp án đúng: hết hiệu lực 15/11 (SK-047, app xáo lựa chọn).
+> Sáu câu, dễ tới khó. DOK từ q1 tới q6: 1, 1, 2, 2, 2, 3. Bốn format: `single_choice` (q1, q4, q5), `fill_blank_bank` (q2), `multi_choice` (q3, hai đáp án đúng), `true_false` (q6). Mọi câu có hình ở câu hỏi; mọi lựa chọn, thẻ từ có hình; một câu một kiểu hình.
+> SK-063: q1, q3, q5, q6 soạn lại (giữ id); q2, q4 giữ chữ, chỉ sửa gợi ý và hình câu hỏi q2 (ô Vật liệu cũ đã bỏ). Không câu nào hỏi công dụng của đá (G3).
 
 ### q1
 id: 43e528cd-ba13-4828-ab5c-2cf3e08756a2
 format: single_choice
-version: 1
+version: 2
 dok: 1
-prompt.en: Where do people dig out rock?
-prompt.vi: Người ta đào đá lên ở đâu?
-image.brief: Dùng lại hình `explore_around`. Từ khoá tìm ảnh (EN): dry stone wall village path
-image.alt.en: An old wall in the grass
-image.alt.vi: Bức tường rào cũ giữa bãi cỏ
-hint.en: Remember the From the ground picture.
-hint.vi: Em nhớ lại ô Từ lòng đất nhé.
-explanation_correct.en: Rock from a quarry builds roads and houses.
-explanation_correct.vi: Đá ở mỏ đá được dùng làm đường, xây nhà.
-explanation_wrong.en: People dig rock out of the ground at a quarry.
-explanation_wrong.vi: Người ta đào đá từ lòng đất lên ở mỏ đá.
-> Ba nơi lấy hay làm ra vật liệu: xưởng gỗ (gỗ), lò gạch (gạch, bẫy nối `bricks_are_rocks`), mỏ đá (đá). Hình câu hỏi là bức tường đá: đá này lấy từ đâu ra, mà không cho thấy nơi nào.
-> Mỏ đá và lò gạch là hai ảnh bé đã thấy ở Học; xưởng gỗ là ảnh mới. Ba ảnh cùng là cảnh rộng.
+prompt.en: What are mountains made of?
+prompt.vi: Núi được tạo nên từ gì?
+image.brief: Dùng lại hình `tray_mountain` ở bài `be-mat-trai-dat/dat-va-nuoc-tren-trai-dat`. Từ khoá tìm ảnh (EN): mountain green clouds peak
+image.alt.en: A green mountain
+image.alt.vi: Ngọn núi xanh
+hint.en: Think what is under the trees and soil.
+hint.vi: Em nghĩ xem dưới cây cối và đất là gì nhé.
+explanation_correct.en: Under the trees and soil, mountains are rock.
+explanation_correct.vi: Dưới cây cối và đất, núi là đá.
+explanation_wrong.en: Mountains are made of rock, under a thin cover.
+explanation_wrong.vi: Núi được tạo nên từ đá, phủ một lớp mỏng bên ngoài.
+> DOK 1: nhớ lại câu ô Núi và vách đá. Hình câu hỏi là ngọn núi phủ cây xanh (không phải núi đá trơ trụi của ô Học), nên đất và cây có sức hút. Ba lựa chọn là ba ảnh chụp gần một vật liệu, cùng khung.
 
-#### option q1_sawmill
-correct: false
-feedback.en: A sawmill cuts logs into planks of wood.
-feedback.vi: Xưởng gỗ là nơi cưa gỗ thành tấm.
-label.en: sawmill
-label.vi: xưởng gỗ
-image.brief: [ảnh] Bãi gỗ của một xưởng cưa: nhiều khúc gỗ tròn xếp chồng ngay ngắn, chụp rộng; không có người, không có máy có chữ hay logo, không có biển hiệu. Từ khoá tìm ảnh (EN): sawmill log yard stacked logs
-image.alt.en: Logs piled up at a sawmill
-image.alt.vi: Gỗ tròn xếp chồng ở xưởng gỗ
-
-#### option q1_kiln
-correct: false
-feedback.en: A brick kiln bakes clay into bricks.
-feedback.vi: Lò gạch nung đất sét thành gạch.
-label.en: brick kiln
-label.vi: lò gạch
-image.brief: Dùng lại hình `explore_made`. Từ khoá tìm ảnh (EN): brick kiln stacked red bricks Vietnam
-image.alt.en: Brick kilns by a river
-image.alt.vi: Những lò gạch bên sông
-
-#### option q1_quarry
+#### option q1_rock
 correct: true
-label.en: quarry
-label.vi: mỏ đá
-image.brief: Dùng lại hình `quarry`. Từ khoá tìm ảnh (EN): open pit stone quarry terraces
-image.alt.en: An open quarry
-image.alt.vi: Mỏ đá lộ thiên
+label.en: rock
+label.vi: đá
+image.brief: [ảnh] Chụp gần một mặt đá xám liền khối ngoài trời, có vài vết nứt, không có cây cỏ, cùng khung với hai ảnh kia; không có người, không có chữ. Từ khoá tìm ảnh (EN): grey rock surface close up
+image.alt.en: A grey rock surface
+image.alt.vi: Mặt đá màu xám
+
+#### option q1_soil
+correct: false
+feedback.en: Soil is only a thin cover on mountains.
+feedback.vi: Đất chỉ là lớp mỏng phủ trên núi.
+label.en: soil
+label.vi: đất
+image.brief: Dùng lại hình `soil` ở bài `da-va-dat/dat-gom-nhung-gi`. Từ khoá tìm ảnh (EN): hand holding garden soil
+image.alt.en: Garden soil in a hand
+image.alt.vi: Nắm đất vườn trong lòng bàn tay
+
+#### option q1_ice
+correct: false
+feedback.en: Some peaks have ice, but rock is underneath.
+feedback.vi: Có đỉnh núi phủ băng, nhưng bên dưới là đá.
+label.en: ice
+label.vi: nước đá
+image.brief: Dùng lại hình `q1_ice` ở bài `be-mat-trai-dat/nui-lua`. Từ khoá tìm ảnh (EN): ice cubes glass
+image.alt.en: Ice in a glass
+image.alt.vi: Nước đá trong cốc
 
 ### q2
 id: 611bb6a6-1132-496b-8cc8-ed1227c1a900
 format: fill_blank_bank
-version: 1
+version: 2
 dok: 1
 prompt.en: Pick the missing word
 prompt.vi: Chọn từ còn thiếu
-image.brief: Dùng lại hình `explore_materials`.
+image.brief: Dùng lại hình `material`.
 image.alt.en: A wooden chair, a plastic basin and a stone mortar
 image.alt.vi: Ghế gỗ, chậu nhựa và cối đá
 sentence.en: Wood and rock are both {1}.
 sentence.vi: Gỗ và đá đều là {1}.
 answers: q2_materials
-hint.en: Think of the chair, the basin and the mortar.
-hint.vi: Em nghĩ tới cái ghế, cái chậu và cái cối nhé.
+hint.en: Think what things around you are made from.
+hint.vi: Em nghĩ xem đồ vật quanh em làm từ gì nhé.
 explanation_correct.en: We make chairs and steps from these materials.
 explanation_correct.vi: Ta làm ghế, bậc thềm từ những vật liệu này.
 explanation_wrong.en: We make things from materials like wood and rock.
 explanation_wrong.vi: Ta làm ra đồ vật từ vật liệu như gỗ, đá.
-> Gợi ý không nói tên ô "Materials" (trùng nhãn đáp án), chỉ nhắc ba đồ vật của ô đó. Thẻ sai có sức hút: "tools" (bé vừa gặp nhóm Đồ dùng ở trò chơi), "plants" (gỗ lấy từ cây).
-> Ba thẻ đều là ảnh mới, cùng kiểu chụp trên nền trơn.
+> SK-063: hình câu hỏi trỏ hình của từ `material` (hình vẽ ghế, chậu, cối của ô Vật liệu cũ, nay là hình gốc của từ vựng). Gợi ý cũ nhắc ba đồ vật của ô đã bỏ; gợi ý mới là cách nghĩ. Thẻ sai có sức hút: "tools" (đồ dùng), "plants" (gỗ lấy từ cây). Ba thẻ cùng là hình vẽ.
 
 #### bank q2_materials
 label.en: materials
@@ -436,79 +441,77 @@ image.alt.vi: Cây non trong chậu
 ### q3
 id: a569afc0-1631-4cef-85c7-43b83370583c
 format: multi_choice
-version: 1
+version: 2
 dok: 2
 prompt.en: Which ones are made of rock?
-prompt.vi: Những đồ vật nào làm bằng đá?
+prompt.vi: Những thứ nào làm bằng đá?
 instruction.en: Pick all the right answers.
 instruction.vi: Chọn tất cả đáp án đúng
-image.brief: Dùng lại hình `tray_steps`. Từ khoá tìm ảnh (EN): granite stone steps entrance
-image.alt.en: Stone steps with a handrail
-image.alt.vi: Bậc đá có tay vịn
-hint.en: Think what each one is made from.
-hint.vi: Em nghĩ xem mỗi thứ làm bằng gì nhé.
-explanation_correct.en: Rock is hard, so it is good for grinding.
-explanation_correct.vi: Đá cứng nên dùng tốt để giã và xay.
-explanation_wrong.en: The mortar and the hand mill are carved from rock.
-explanation_wrong.vi: Cối giã và cối xay được đục từ đá.
-> DOK 2: phân loại đồ vật theo vật liệu. Bẫy: cái thớt gỗ (vật liệu khác), viên gạch (nối `bricks_are_rocks`, trông cứng như đá). Nhãn chỉ gọi tên đồ vật; `alt` tả màu, hình dáng, không có chữ "rock", "stone" · "đá".
-> Rà chữ tester 11/11 (n3): gợi ý cũ trỏ ô "Rock around us", mà ô đó liệt kê sẵn hai đáp án ("a stone mortar", "a stone hand mill"); nay gợi ý là cách nghĩ, theo đề xuất của tester.
-> Cối giã, cối xay, viên gạch là ảnh của phần Chơi; cái thớt là ảnh mới. Hai đáp án đúng không phải những ảnh duy nhất bé đã thấy (viên gạch cũng đã thấy). Bốn ảnh cùng là đồ vật chụp gần.
+image.brief: Dùng lại hình `explore_slow`. Từ khoá tìm ảnh (EN): layered rock canyon wall
+image.alt.en: A cliff with many layers of rock
+image.alt.vi: Vách đá có nhiều lớp
+hint.en: Some look hard but can melt or rot.
+hint.vi: Có thứ trông cứng nhưng sẽ tan hay mục đi.
+explanation_correct.en: Cliffs and pebbles are both natural rock.
+explanation_correct.vi: Vách đá và hòn cuội đều là đá tự nhiên.
+explanation_wrong.en: The cliff and the pebble are made of rock.
+explanation_wrong.vi: Vách đá và hòn cuội làm bằng đá.
+> SK-063: câu cũ phân loại đồ dùng (cối, thớt, gạch) đổi thành phân loại bốn vật **trong tự nhiên**: hai vật là đá, hai vật cứng, xám mà không phải đá (tảng băng trôi, khúc gỗ trôi dạt). DOK 2. Nhãn không có chữ "rock" · "đá" ở hai đáp án ("sea cliff" · "vách núi ven biển", "pebble" · "hòn cuội"); `alt` chỉ tả màu, hình dáng. Bốn ảnh chụp.
 
-#### option q3_mortar
+#### option q3_cliff
 correct: true
-label.en: mortar
-label.vi: cối giã
-image.brief: Dùng lại hình `tray_mortar`. Từ khoá tìm ảnh (EN): granite mortar and pestle
-image.alt.en: A grey mortar and pestle
-image.alt.vi: Cối và chày màu xám
+label.en: sea cliff
+label.vi: vách núi ven biển
+image.brief: [ảnh] Một vách núi cao dựng đứng bên biển, sóng trắng vỗ chân vách, chụp từ xa; không có người, nhà, thuyền, không có chữ. Từ `cliff` dùng lại ảnh này. Từ khoá tìm ảnh (EN): sea cliff waves coast
+image.alt.en: A tall cliff by the sea
+image.alt.vi: Vách núi cao bên biển
 
-#### option q3_board
+#### option q3_iceberg
 correct: false
-feedback.en: This cutting board is made of wood.
-feedback.vi: Cái thớt này làm bằng gỗ.
-label.en: cutting board
-label.vi: cái thớt
-image.brief: [ảnh] Một cái thớt gỗ hình chữ nhật có cán, thấy rõ vân gỗ, đặt trên nền trơn, chụp chéo; không có dao, không có thức ăn, không có chữ. Từ khoá tìm ảnh (EN): round wooden cutting board plain background
-image.alt.en: A cutting board with a handle
-image.alt.vi: Cái thớt có cán
-> Theo hình designer 11/11: ảnh thớt chữ nhật có cán (CC0). Designer đề xuất `alt` "A wooden cutting board" · "Cái thớt gỗ"; bài này không ghi "wooden" · "gỗ", vì câu hỏi chính là "làm bằng gì".
+feedback.en: An iceberg is frozen water, not rock.
+feedback.vi: Tảng băng là nước đông lại, không phải đá.
+label.en: iceberg
+label.vi: tảng băng trôi
+image.brief: Dùng lại hình `tray_iceberg` ở bài `da-va-dat/vo-trai-dat`. Từ khoá tìm ảnh (EN): iceberg floating sea
+image.alt.en: An iceberg floating in the sea
+image.alt.vi: Tảng băng trôi trên biển
 
-#### option q3_brick
-correct: false
-feedback.en: Bricks are baked clay, made by people.
-feedback.vi: Gạch là đất sét nung, do người làm ra.
-label.en: stack of bricks
-label.vi: chồng gạch
-image.brief: Dùng lại hình `tray_brick`. Từ khoá tìm ảnh (EN): red clay brick plain background
-image.alt.en: Red bricks in a stack
-image.alt.vi: Mấy viên gạch xếp chồng
-
-#### option q3_mill
+#### option q3_pebble
 correct: true
-label.en: hand mill
-label.vi: cối xay
-image.brief: Dùng lại hình `tray_mill`. Từ khoá tìm ảnh (EN): stone hand mill quern
-image.alt.en: A round hand mill
-image.alt.vi: Cái cối xay tròn
+label.en: pebble
+label.vi: hòn cuội
+image.brief: Dùng lại hình `w1_stone` ở bài `ho-hap/vi-sao-ta-phai-tho`. Từ khoá tìm ảnh (EN): smooth pebble stone sand
+image.alt.en: A smooth stone
+image.alt.vi: Hòn đá cuội
+> `alt` chép đúng gốc; chữ "stone" · "đá" trong `alt` đọc qua VoiceOver là đánh đổi đã biết (như món `tray_steps` cũ), nhãn hiện trên màn chỉ là "pebble" · "hòn cuội".
+
+#### option q3_driftwood
+correct: false
+feedback.en: Driftwood was once part of a tree.
+feedback.vi: Khúc gỗ trôi dạt từng là một phần của cây.
+label.en: driftwood
+label.vi: khúc gỗ trôi dạt
+image.brief: [ảnh] Một khúc gỗ trôi dạt bạc màu, nhẵn, xám như đá, nằm trên bãi cát, chụp gần vừa; không có người, không có chữ. Từ khoá tìm ảnh (EN): grey driftwood log beach
+image.alt.en: A grey, smooth log on the sand
+image.alt.vi: Khúc gỗ xám nhẵn trên cát
 
 ### q4
 id: 5a080daf-cd23-4c85-8adf-406608840b35
 format: single_choice
-version: 1
+version: 2
 dok: 2
 prompt.en: Which thing from the garden is natural?
 prompt.vi: Thứ nào nhặt trong vườn có sẵn trong tự nhiên?
 image.brief: [hình vẽ] Một góc vườn nhà ở làng quê, mặt đất có cỏ và vài chiếc lá rụng, vẽ gần mặt đất; không có hòn cuội, viên ngói hay viên bi nào trong ảnh; không có người, không có chữ. Từ khoá tìm ảnh (EN): garden ground grass fallen leaves close up
 image.alt.en: A corner of a garden
 image.alt.vi: Một góc vườn
-hint.en: Remember the Made by people picture.
-hint.vi: Em nhớ lại ô Do con người làm ra nhé.
+hint.en: Think about where each one came from.
+hint.vi: Em nghĩ xem mỗi thứ từ đâu mà có nhé.
 explanation_correct.en: Flowing water slowly shaped this pebble, not people.
 explanation_correct.vi: Nước chảy mài tròn hòn cuội, không phải con người.
 explanation_wrong.en: Nobody made the pebble, so it is natural rock.
 explanation_wrong.vi: Không ai làm ra hòn cuội, nên nó là đá tự nhiên.
-> DOK 2: áp ý "tự nhiên khác do con người làm ra" vào ba vật mới, cùng nhỏ, cứng, nhặt được ngoài vườn. Viên bi thuỷ tinh tròn nhẵn như hòn cuội; viên ngói đỏ cứng như đá. Cả ba hình vẽ mới, cùng một vật trên nền trơn (không dùng ảnh hòn cuội trên cát của *Hô hấp*, vì nền cát lộ "trong tự nhiên").
+> DOK 2: áp ý "đá có sẵn trong tự nhiên" vào ba vật mới, cùng nhỏ, cứng, nhặt được ngoài vườn. Đây là câu duy nhất của Quiz về "tự nhiên hay do con người làm ra" (Mục tiêu của bài). SK-063: gợi ý cũ trỏ ô "Made by people" đã bỏ; gợi ý mới là cách nghĩ.
 > [CẦN KIỂM] Ngói nung từ đất sét (biên tập nhớ).
 
 #### option q4_pebble
@@ -542,82 +545,82 @@ image.alt.vi: Viên bi thuỷ tinh
 ### q5
 id: dac0831d-fbc1-4eb4-bcdc-eef72a3535cd
 format: single_choice
-version: 1
+version: 2
 dok: 2
-prompt.en: Which material lasts longest for steps outside?
-prompt.vi: Làm bậc thềm ngoài sân, vật liệu nào bền nhất?
-image.brief: Dùng lại hình `tray_rain_roof` ở bài `nao-bo-va-giac-quan/giac-quan-gui-tin-ve-nao`. Từ khoá tìm ảnh (EN): rain on corrugated metal roof close up
-image.alt.en: Rain on a roof
-image.alt.vi: Mưa rơi trên mái nhà
-hint.en: Think of very old steps you have seen.
-hint.vi: Em nghĩ tới những bậc thềm rất cũ em từng thấy nhé.
-explanation_correct.en: Stone steps at old temples can last hundreds of years.
-explanation_correct.vi: Bậc đá ở chùa cổ có thể bền hàng trăm năm.
-explanation_wrong.en: Rock stays strong in sun and rain for years.
-explanation_wrong.vi: Đá vẫn bền chắc qua nắng mưa nhiều năm.
-> DOK 2: chọn vật liệu cho một việc (ý chính một: con người dùng đá để xây). Câu hỏi độ bền dưới nắng mưa, không hỏi độ cứng hay độ thấm (bài ba, bài năm). Gỗ và tre đều có sức hút vì nhà sàn, cầu thang gỗ, cầu tre quen với trẻ. Hình câu hỏi là mưa, không cho thấy vật liệu nào.
-> [CẦN KIỂM] Gỗ, tre để ngoài trời lâu ngày bị mục; bậc đá bền nhiều năm (kinh nghiệm phổ thông).
+prompt.en: Which one is the oldest?
+prompt.vi: Thứ nào có tuổi lớn nhất?
+image.brief: Dùng lại hình `tray_stream` ở bài `be-mat-trai-dat/dat-va-nuoc-tren-trai-dat`. Từ khoá tìm ảnh (EN): stream small rocks clear water
+image.alt.en: A small clear stream
+image.alt.vi: Con suối nhỏ nước trong
+hint.en: Think how slowly nature makes rock.
+hint.vi: Em nghĩ xem tự nhiên làm ra đá chậm thế nào nhé.
+explanation_correct.en: Most mountain rock is millions of years old.
+explanation_correct.vi: Đá của núi phần lớn đã có hàng triệu năm.
+explanation_wrong.en: Mountain rock is much older than any tree or animal.
+explanation_wrong.vi: Đá của núi già hơn mọi cây cối, con vật rất nhiều.
+> SK-063: câu cũ (vật liệu nào bền nhất để làm bậc thềm) là câu về công dụng (G3), thay bằng câu so tuổi, áp ý chính ba. Cây đa cổ thụ và rùa khổng lồ đều nổi tiếng sống rất lâu, nên có sức hút. Ba ảnh mới, cùng là cảnh chụp ngoài trời; đáp án không là ảnh duy nhất bé đã thấy.
+> [CẦN KIỂM] Cây đa có thể sống hàng trăm năm; rùa khổng lồ có thể sống hơn một trăm năm; đá ở núi phần lớn có tuổi hàng triệu năm trở lên.
 
-#### option q5_rock
+#### option q5_mountain
 correct: true
-label.en: rock
-label.vi: đá
-image.brief: [hình vẽ] Một phiến đá xám phẳng, kiểu tấm đá lát bậc, đặt trên nền trơn, vẽ chéo; cùng cỡ trong khung như tấm ván và bó tre; không có chữ. Từ khoá tìm ảnh (EN): flat grey stone slab plain background
-image.alt.en: A flat grey slab
-image.alt.vi: Tấm đá phẳng màu xám
+label.en: a rocky mountain
+label.vi: núi đá
+image.brief: [ảnh] Một ngọn núi đá xám lớn, sườn trơ đá, chụp xa, khác ảnh `explore_mountains` và `tray_limestone_hill`; không có người, nhà, đường, không có chữ. Từ khoá tìm ảnh (EN): granite mountain bare rock face
+image.alt.en: A big grey mountain of rock
+image.alt.vi: Ngọn núi đá xám lớn
 
-#### option q5_wood
+#### option q5_banyan
 correct: false
-feedback.en: Wood left out in the rain slowly rots.
-feedback.vi: Gỗ để ngoài mưa lâu ngày sẽ mục.
-label.en: wood
-label.vi: gỗ
-image.brief: [hình vẽ] Một tấm ván gỗ nâu, thấy rõ vân gỗ, đặt trên nền trơn, vẽ chéo; cùng cỡ trong khung như tấm đá và bó tre; không có chữ, không có đinh. Từ khoá tìm ảnh (EN): wooden plank plain background
-image.alt.en: A brown plank
-image.alt.vi: Tấm ván màu nâu
+feedback.en: A banyan can live hundreds of years. Rock is older.
+feedback.vi: Cây đa sống được hàng trăm năm. Đá còn già hơn.
+label.en: an old banyan tree
+label.vi: cây đa cổ thụ
+image.brief: [ảnh] Một cây đa cổ thụ rất to, nhiều rễ phụ thả xuống, chụp xa thấy cả cây; không có người, không có miếu, bát hương, không có chữ; khác ảnh cây đa câu q2 bài sáu. Từ khoá tìm ảnh (EN): ancient banyan tree aerial roots
+image.alt.en: A huge old banyan tree
+image.alt.vi: Cây đa cổ thụ rất to
 
-#### option q5_bamboo
+#### option q5_tortoise
 correct: false
-feedback.en: Bamboo cracks and rots after years of sun and rain.
-feedback.vi: Tre gặp nắng mưa lâu sẽ nứt và mục.
-label.en: bamboo
-label.vi: tre
-image.brief: [hình vẽ] Mấy đoạn tre khô cắt ngắn bó lại, đặt trên nền trơn, vẽ chéo; cùng cỡ trong khung như tấm đá và tấm ván; không có chữ. Từ khoá tìm ảnh (EN): dry bamboo poles bundle plain background
-image.alt.en: A bundle of bamboo poles
-image.alt.vi: Bó tre khô
+feedback.en: A tortoise lives long, but rock is far older.
+feedback.vi: Rùa sống rất lâu, nhưng đá còn già hơn nhiều.
+label.en: a giant tortoise
+label.vi: con rùa khổng lồ
+image.brief: [ảnh] Một con rùa cạn khổng lồ già đang bò trên cỏ, chụp ngang; không có người, không có chuồng có chữ, không có chữ. Từ khoá tìm ảnh (EN): giant tortoise old walking grass
+image.alt.en: A giant tortoise on the grass
+image.alt.vi: Con rùa khổng lồ trên cỏ
 
 ### q6
 id: 24e7cccf-6b42-4a5d-912c-c7d15ce69360
 format: true_false
-version: 1
+version: 2
 dok: 3
-misconception: bricks_are_rocks
+misconception: neat_rocks_made_by_people
 prompt.en: Is Na right?
 prompt.vi: Na nói đúng không?
 instruction.en: Challenge: check Na's idea
 instruction.vi: Thử thách: kiểm tra ý của Na
-statement.en: Bricks are as hard as rock, so they are rock.
-statement.vi: Gạch cứng như đá, vậy gạch là một loại đá.
+statement.en: Such neat rock columns must be made by people.
+statement.vi: Những cột đá đều đặn thế này chắc do người làm ra.
 speaker: na
 labels.true.en: Yes
 labels.true.vi: Na đúng
 labels.false.en: No
 labels.false.vi: Na chưa đúng
 answer: false
-image.brief: [hình vẽ] Một bức tường gạch đỏ chưa trát, vẽ thẳng, thấy rõ từng viên gạch và mạch vữa; không có người, không có chữ, không có hình vẽ hay biển trên tường. Từ khoá tìm ảnh (EN): red brick wall unplastered
-image.alt.en: A red brick wall
-image.alt.vi: Bức tường gạch đỏ
-hint.en: Think about where bricks come from.
-hint.vi: Em nghĩ xem gạch từ đâu mà có nhé.
-explanation_correct.en: Bricks are hard, but people make them from clay.
-explanation_correct.vi: Gạch cứng, nhưng gạch do con người làm từ đất sét.
-explanation_wrong.en: People bake bricks from clay, so bricks are not rock.
-explanation_wrong.vi: Gạch do người nung từ đất sét, nên không phải đá.
-feedback_true.en: Being hard does not make something a rock.
-feedback_true.vi: Cứng như đá chưa chắc đã là đá.
-> DOK 3: bé đánh giá một lập luận nghe có lý (cứng như đá thì là đá) bằng điều đã học (đá có sẵn trong tự nhiên, gạch do con người làm ra). Lời Na đúng chữ bảng "Câu sáu, lời Na" ở `_topic.md`. Đáp án Sai; giải thích khi đúng không mở đầu bằng "Yes!".
-> Hình là tình huống (bức tường gạch), không phải bằng chứng. Ảnh mới, không dùng lại `tray_brick` (ảnh đó đã là lựa chọn sai ở câu q3; `_topic.md` cho phép "ảnh tường gạch").
-> Cả màn khoảng mười bảy từ EN (prompt ba, instruction bốn, lời Na mười).
+image.brief: [ảnh] Hàng nghìn cột đá ba-dan sẫm màu hình sáu cạnh xếp sát nhau như tổ ong ở bờ biển (như Giant's Causeway ở Bắc Ai-len, hay Gành Đá Đĩa ở Việt Nam), chụp gần vừa từ trên xuống; không có người, không có biển chỉ dẫn, rào, không có chữ. Nhiều ảnh Gành Đá Đĩa trên Commons là CC BY-SA, phải loại; dùng ảnh nơi khác được. Từ khoá tìm ảnh (EN): basalt columns hexagonal coast
+image.alt.en: Many neat, six-sided rock columns
+image.alt.vi: Rất nhiều cột đá sáu cạnh đều đặn
+hint.en: Remember what lava does when it cools.
+hint.vi: Em nhớ lại dung nham nguội đi thì thành gì nhé.
+explanation_correct.en: Nature made these columns when lava cooled and cracked.
+explanation_correct.vi: Tự nhiên tạo ra những cột này khi dung nham nguội và nứt ra.
+explanation_wrong.en: Cooling lava cracked into these columns, with no people.
+explanation_wrong.vi: Dung nham nguội rồi nứt thành cột, không ai làm cả.
+feedback_true.en: Nature can make neat shapes, too.
+feedback_true.vi: Tự nhiên cũng tạo được hình đều đặn.
+> DOK 3: bé đánh giá một lập luận nghe có lý ("đều đặn thế thì phải do người làm") bằng điều đã học (đá có sẵn trong tự nhiên; dung nham nguội thành đá, câu w2). Tình huống mới, không có ở ô Học. Misconception `neat_rocks_made_by_people` (mới, SK-063). Đáp án Sai; `explanation_correct` đứng một mình được. Lời Na tám từ; cả màn khoảng mười lăm từ EN.
+> Gợi ý trỏ câu w2 (bằng chứng), không nói đáp án. Hình là tình huống.
+> [CẦN KIỂM] Cột đá ba-dan hình thành khi lớp dung nham dày nguội chậm, co lại và nứt thành cột, phần lớn sáu cạnh (Giant's Causeway, Bắc Ai-len; Gành Đá Đĩa, Việt Nam). Chữ cho trẻ không nêu tên hai nơi này; tên chỉ ở brief. Không dùng tên tỉnh (tỉnh vừa sáp nhập).
 
 ## Từ vựng
 
@@ -640,9 +643,10 @@ term.en: material
 term.vi: vật liệu
 example.en: This chair's material is wood.
 example.vi: Vật liệu làm nên cái ghế này là gỗ.
-image.brief: Dùng lại hình `explore_materials`.
+image.brief: [hình vẽ] Ghế gỗ, chậu nhựa xanh và cối đá có chày vẽ cạnh nhau trên nền kem, cùng cỡ, cùng nét với hình ghế và chậu của câu w1; không có chữ, không có mũi tên. Câu q2 dùng lại hình này (hình câu hỏi).
 image.alt.en: A wooden chair, a plastic basin and a stone mortar
 image.alt.vi: Ghế gỗ, chậu nhựa và cối đá
+> SK-063: brief chuyển từ ô Học `explore_materials` (đã bỏ) sang đây; cùng một hình vẽ designer đã làm 11/11. Designer đổi key trong file chọn ảnh từ `explore_materials` sang `material`.
 
 ### natural
 id: 84074495-f82c-4863-9fe3-5512dbc6f7a9
@@ -662,20 +666,22 @@ term.en: quarry
 term.vi: mỏ đá
 example.en: People dig rock out at a quarry.
 example.vi: Người ta đào đá lên ở mỏ đá.
-image.brief: [ảnh] Một mỏ đá lộ thiên nhìn rộng: vách đá xám bị cắt thành nhiều bậc, đáy mỏ có vài khối đá; chụp từ xa; không có người, không có máy móc có chữ hay logo, không có biển báo. Ô Học `explore_ground`, câu q1, bài hai câu w1 và câu q4, bài mười ba câu w1 dùng lại ảnh này. Từ khoá tìm ảnh (EN): open pit stone quarry terraces
+image.brief: [ảnh] Một mỏ đá lộ thiên nhìn rộng: vách đá xám bị cắt thành nhiều bậc, đáy mỏ có vài khối đá; chụp từ xa; không có người, không có máy móc có chữ hay logo, không có biển báo. Ô Học `explore_ground`, bài hai câu w1 và câu q4, bài mười câu w1, bài mười một câu w2, bài mười hai câu q3 dùng lại ảnh này. Từ khoá tìm ảnh (EN): open pit stone quarry terraces
 image.alt.en: An open quarry
 image.alt.vi: Mỏ đá lộ thiên
+> Giữ từ đọc thêm và câu ví dụ: bài hai câu w1 ôn đúng ý này ("Where do people dig rock out of the ground?").
 
-### concrete
-id: c7a04497-7641-41b9-8ada-1beab27dd59b
+### cliff
+id: a013f21f-ad3e-40dd-9d9a-24e6796bc8f4
 tier: extra
-term.en: concrete
-term.vi: bê tông
-example.en: People mix concrete to build houses.
-example.vi: Người ta trộn bê tông để xây nhà.
-image.brief: Dùng lại hình `tray_concrete`. Từ khoá tìm ảnh (EN): concrete block plain background
-image.alt.en: A grey concrete block
-image.alt.vi: Khối bê tông màu xám
+term.en: cliff
+term.vi: vách đá
+example.en: Rocky cliffs stand tall by the sea.
+example.vi: Những vách đá đứng cao bên bờ biển.
+image.brief: Dùng lại hình `q3_cliff`. Từ khoá tìm ảnh (EN): sea cliff waves coast
+image.alt.en: A tall cliff by the sea
+image.alt.vi: Vách núi cao bên biển
+> SK-063: thay từ đọc thêm `concrete` (đã bỏ, cùng ô Do con người làm ra). Nhãn câu q3 dùng "vách núi ven biển" để chữ VI không có "đá"; từ vựng gọi đúng tên "vách đá".
 
 ## Thưởng
 
@@ -689,28 +695,25 @@ tag.en: Rolled smooth
 tag.vi: Được nước mài nhẵn
 fact.en: A pebble was once part of a bigger rock. Stream water rolled it smooth.
 fact.vi: Hòn cuội từng là một phần của một tảng đá lớn hơn. Nước suối lăn mãi làm nó tròn nhẵn.
-> [CẦN KIỂM] Hòn cuội là mảnh đá vỡ ra từ tảng đá lớn, bị nước suối, sóng biển lăn và mài lâu ngày nên tròn nhẵn (biên tập nhớ). Ý này nối bài bảy (phong hoá, xói mòn), không dùng hai chữ đó ở đây.
+> [CẦN KIỂM] Hòn cuội là mảnh đá vỡ ra từ tảng đá lớn, bị nước suối, sóng biển lăn và mài lâu ngày nên tròn nhẵn (biên tập nhớ). Ý này nối bài sáu (phong hoá, xói mòn), không dùng hai chữ đó ở đây.
 image.brief: Dùng lại hình `w1_stone` ở bài `ho-hap/vi-sao-ta-phai-tho`. Từ khoá tìm ảnh (EN): smooth pebble stone sand
 image.alt.en: A smooth stone
 image.alt.vi: Hòn đá cuội
-> Key thẻ theo bảng Bộ thẻ ở `_topic.md`. Ảnh dùng lại theo bảng Hình dùng chung (hòn cuội vàng nâu trên cát); thẻ không phải câu hỏi nên nền cát không làm lộ gì.
+> Key thẻ theo bảng Bộ thẻ ở `_topic.md`. Cùng ảnh với lựa chọn `q3_pebble` (lựa chọn đúng, cùng vai "đá tự nhiên").
 
 ## Ghi chú cho hoạ sĩ
 
-- **Loại hình (theo hình designer 11/11):** kệ Chơi, ô `explore_around`, `explore_made`, câu q1, q3 và từ `quarry` là ảnh chụp; câu w1, q2, q4, q5, hình câu q6 và ô `explore_materials` là hình tự vẽ (mỗi câu một loại hình). Hình không có chữ.
-- **Ảnh (mười một):** tường đá xếp khô giữa bãi cỏ (`explore_around`); lò gạch bên sông Hậu (`explore_made`); bậc đá hoa cương có tay vịn, cối giã bằng đá, cối xay tay bằng đá, chồng gạch đỏ, khối bê tông, mặt đường nhựa (Chơi); xưởng gỗ (q1); thớt gỗ có cán (q3); mỏ đá (`quarry`).
-- **Hình tự vẽ (mười sáu):** gian bếp quê, cốc, ghế, chậu (w1); ghế, chậu, cối cạnh nhau (`explore_materials`); mẫu vật liệu, đồ dùng nhà bếp, cây non (q2); góc vườn, hòn cuội, viên ngói, viên bi (q4); tấm đá, tấm ván, bó tre (q5); tường gạch (q6).
-- **Ghi chú ảnh:** khối bê tông (`tray_concrete`) là khối rỗng có ba lỗ; nếu sợ bé lẫn với "đá có lỗ" của bài hai thì cần ảnh khác (bài hai câu w2 dùng ảnh này làm hình câu hỏi).
-- **Dùng lại trong bài:** `explore_around` (món `tray_wall`, câu q1); `explore_made` (lựa chọn `q1_kiln`); `explore_materials` (câu q2, từ `material`); `quarry` (ô `explore_ground`, lựa chọn `q1_quarry`); `tray_steps` (câu q3); `tray_mortar`, `tray_mill`, `tray_brick` (lựa chọn q3); `tray_concrete` (từ `concrete`).
-- **Dùng lại từ bài khác:** *Bề mặt Trái Đất* `nui-lua/q4_slope` (w2), `dat-va-nuoc-tren-trai-dat/ha_long` (món `tray_islands`), `dat-va-nuoc-tren-trai-dat/tray_stream` (món `tray_stream`, từ `natural`), `ben-trong-trai-dat/rock` (từ `rock`); *Não bộ* `giac-quan-gui-tin-ve-nao/tray_rain_roof` (q5); *Hô hấp* `vi-sao-ta-phai-tho/w1_stone` (thẻ `pebble_card`).
-- **Gốc cho bài sau (bảng Hình dùng chung):** `quarry` (bài hai w1, bài mười ba w1), `tray_brick` (bài sáu w3), `tray_concrete` (bài hai w2), `tray_road` (bài mười hai), `tray_steps` (bài sáu). Thêm ngoài bảng: `explore_around` (bài hai w1, hình câu hỏi), `w1` (bài bốn q5, hình câu hỏi), `tray_mortar` (bài chín q3). `q4_pebble`, `q4_marble` nay là hình vẽ nên bài hai, bài bốn không dùng lại (theo hình designer 11/11).
-- **Khó tìm và phương án thay:**
-  - Tường rào đá ở vùng núi đá phía Bắc: ảnh Việt Nam trên Commons phần lớn là CC BY-SA. Không có thì lấy tường đá xếp ở nước khác (CC0), miễn không có chữ.
-  - Lò gạch Việt Nam: tương tự; thay bằng ảnh lò gạch nước khác có chồng gạch đỏ.
-  - Cối xay bột bằng đá kiểu Việt Nam: thay bằng cối xay tay bằng đá (quern) ở bảo tàng, không có biển tên.
-  - Bậc thềm phải là đá hoa cương thật (bài sáu dùng lại cho nhóm "Granite"); không chọn bậc đá mài, gạch men.
-- **Cùng kiểu trong một câu:** w1, q2, q4, q5 toàn hình vẽ trên nền trơn; q1 ba ảnh cảnh rộng; q3 bốn ảnh đồ vật chụp gần.
-- **Màu:** Học: đá quanh em `do_son`, từ lòng đất `gi_dong`, vật liệu `vang_hoe`, do con người làm ra `cham`. Chơi: trong tự nhiên `gi_dong`, trong nhà cửa `do_son`, đồ dùng `vang_hoe`, nhóm `limit` `nau_dat`.
+- **SK-063 (22/11), hình đổi so với bản 11/11:**
+  - **Bỏ** (không còn trong bài): `explore_around` (tường đá xếp khô), `explore_made` (lò gạch), `tray_steps`, `tray_mortar`, `tray_wall`, `tray_mill`, `q1_sawmill`, `q1_kiln`, `q1_quarry`, `q3_mortar`, `q3_board`, `q3_brick`, `q3_mill`, `q5_rock`, `q5_wood`, `q5_bamboo`, hình câu q6 cũ (tường gạch), từ `concrete`. Hai bài lưu kho `06-da-dung-lam-gi.md`, `09-nhieu-cach-tao-thanh-hoa-thach.md` còn trỏ `tray_steps`, `tray_mortar`: bài lưu kho không vào gói; designer giữ hai mục đó trong file chọn ảnh nếu `images fetch` của bài lưu kho cần, hoặc báo phiên chính.
+  - **Chuyển key:** hình vẽ ô `explore_materials` cũ nay là hình của từ `material` (không vẽ lại).
+  - **Ảnh mới cần tìm (chín):** đỉnh núi đá trơ trụi (`explore_mountains`), đáy biển nhiều đá (`explore_water`, NOAA), vách hẻm núi nhiều lớp (`explore_slow`), tảng đá giữa sông (`tray_river_rocks`), mặt đá xám chụp gần (`q1_rock`), vách núi ven biển (`q3_cliff`), khúc gỗ trôi dạt (`q3_driftwood`), núi đá xám lớn, cây đa cổ thụ, rùa khổng lồ (câu q5), cột đá ba-dan (câu q6).
+  - **Giữ:** w1 (bếp, cốc, ghế, chậu), `q2_*`, `q4_*` (hình vẽ), `quarry`, `tray_brick`, `tray_concrete`, `tray_road`, `tray_islands`, `tray_stream`.
+- **Loại hình:** kệ Chơi, ô Học, câu q1, q3, q5, q6 là ảnh chụp; câu w1, q2, q4 và từ `material` là hình tự vẽ (mỗi câu một loại hình). Hình không có chữ.
+- **Dùng lại trong bài:** `explore_mountains` (món `tray_peak`), `explore_water` (món `tray_sea_floor`), `explore_slow` (hình câu q3), `quarry` (ô `explore_ground`), `material` (hình câu q2), `q3_cliff` (từ `cliff`).
+- **Dùng lại từ bài khác:** *Bề mặt Trái Đất* `nui-lua/q4_slope` (w2), `nui-lua/q1_ice` (q1), `dat-va-nuoc-tren-trai-dat/ha_long` (món `tray_islands`), `dat-va-nuoc-tren-trai-dat/tray_stream` (món, câu q5, từ `natural`), `dat-va-nuoc-tren-trai-dat/tray_mountain` (hình câu q1), `ben-trong-trai-dat/rock` (món `tray_limestone_hill`, từ `rock`); *Hô hấp* `vi-sao-ta-phai-tho/w1_stone` (q3, thẻ); bài tám `soil` (q1); bài mười ba `tray_iceberg` (q3).
+- **Gốc cho bài sau:** `explore_slow` (bài bốn ô `explore_layers`, câu q4); `explore_mountains` (bài hai câu w1, hình câu hỏi); `quarry`, `tray_brick`, `tray_concrete`, `tray_road` như trước.
+- **G5:** ảnh ô Học và ảnh câu q6 ưu tiên nơi khác trên thế giới; vịnh Hạ Long, núi đá vôi Ninh Bình là ví dụ Việt Nam đứng cạnh ở kệ Chơi.
+- **Màu:** Học: Núi và vách đá `do_son`, Sông và biển `cham`, Từ lòng đất `gi_dong`, Tự nhiên làm rất chậm `vang_hoe`. Chơi: Trên núi `do_son`, Dưới suối và sông `cham`, Ở biển `gi_dong`, nhóm `limit` `nau_dat`.
 
 ## Ghi chú cho dev
 
@@ -718,18 +721,16 @@ image.alt.vi: Hòn đá cuội
   - Học: `explore_groups` (`explore`, bốn nhóm), `word_list` (`new_words`, ba từ core).
   - Chơi: `build_tray` (`tray`): ba chỗ, ba nhóm `required` mỗi nhóm hai món, một nhóm `limit` ba món, chín món.
   - Khởi động: `single_choice` (w1, `prior_knowledge`), `true_false` (w2, ôn `be-mat-trai-dat/nui-lua`, đáp án Đúng).
-  - Quiz: `single_choice` (q1, q4, q5), `fill_blank_bank` (q2), `multi_choice` (q3), `true_false` (q6, `speaker: na`, đáp án Sai). Bốn format.
-  - DOK từ q1 tới q6: 1, 1, 2, 2, 2, 3. Câu có `misconception`: q6, key `bricks_are_rocks`.
-- **Vị trí đáp án đúng:** hết hiệu lực 15/11 (SK-047, app xáo lựa chọn và kho thẻ từ).
-- **Tham chiếu:** `recall_from.lesson` trỏ `be-mat-trai-dat/nui-lua` (w2), đã có id.
-- **Câu "Em nghĩ sao?"** (đề xuất schema v1.1 `think_first`, như các chủ đề trước): "Rocks stay the same forever. What do you think?" · "Đá giữ nguyên mãi mãi. Em nghĩ sao?"; lựa chọn không chấm điểm "True" · "Đúng", "False" · "Sai", "I am not sure" · "Em chưa chắc". Bài bảy dạy ý này; bài mười lăm hỏi lại ở w3 (đáp án Sai). Misconception `rocks_never_change`, không gắn key ở câu nào.
+  - Quiz: `single_choice` (q1, q4, q5), `fill_blank_bank` (q2), `multi_choice` (q3, hai đáp án đúng), `true_false` (q6, `speaker: na`, đáp án Sai). Bốn format. DOK 1, 1, 2, 2, 2, 3. Câu có `misconception`: q6, key `neat_rocks_made_by_people` (mới ở `_topic.md`, `id:` trống; chạy `ids` cho `_topic.md` trước khi `validate` bài này).
+- **`version` (tester SK-063 N1, 22/11):** giữ id, tăng `version` cho mọi câu, khối có chữ bé nghe đổi: `explore` 2, `tray` 2, q1 2, q3 2, q5 2, q6 2 (soạn lại), q2 2, q4 2 (đổi gợi ý, hình câu hỏi). w1, w2, `new_words` giữ 1.
+- **Id:** mọi id cũ giữ (bài, câu, block, từ vựng, thẻ). Từ `cliff` mới, `id:` trống. Từ `concrete` (id c7a04497…) đã xoá cùng với các món, lựa chọn cũ (không có id riêng).
+- **Tham chiếu:** `recall_from.lesson` trỏ `be-mat-trai-dat/nui-lua` (w2), đã có id. Câu q3 dùng lại hình `tray_iceberg` của bài mười ba (bài mới): designer làm bài mười ba trước hay cùng lúc.
+- **Câu "Em nghĩ sao?"** (đề xuất schema v1.1 `think_first`, như các chủ đề trước): "Rocks stay the same forever. What do you think?" · "Đá giữ nguyên mãi mãi. Em nghĩ sao?"; lựa chọn không chấm điểm "True" · "Đúng", "False" · "Sai", "I am not sure" · "Em chưa chắc". Bài sáu dạy ý này. Câu hỏi lại ở w3 của bài cuối cũ (bài lưu kho `15-nha-dia-chat-lam-gi.md`) không còn; bài mười bốn mới không hỏi lại, để giữ luật mỗi bài một câu Đúng, một câu Sai (xem `_topic.md`, mục Còn mở). Misconception `rocks_never_change`, không gắn key.
 - **Màn Chơi, ví dụ để kiểm:**
-  - chạm Đảo giữa biển, Bậc thềm, Cối giã → đạt;
+  - chạm Đỉnh núi trơ trụi, Lòng suối, Đảo giữa biển → đạt;
   - chạm Chồng gạch → `has_limited`;
-  - chạm Lòng suối, Tường rào, Bậc thềm (thiếu đồ dùng) → `full` khi chạm món thứ tư; bỏ Bậc thềm, đặt Cối xay → đạt.
-- **Dòng điều kiện màn Chơi:** "Cần đủ Trong tự nhiên, Trong nhà cửa, Đồ dùng · Không phải đá tự nhiên".
-- **Số từ EN trên một màn:**
-  - Học khoảng ba mươi bốn từ: mục tiêu 9, hướng dẫn 3, bốn nhãn 10, câu dài nhất 10, ô Từ mới 2. Vượt ba mươi vì có ô thứ tư, như các chủ đề trước.
-  - Khởi động và Quiz: nhiều nhất là q3 (khoảng mười bảy: câu hỏi 6, hướng dẫn 5, bốn nhãn 6), q4 (khoảng mười bảy) và q6 (khoảng mười bảy).
-- **Từ EN có thể ngoài Starters/Movers:** rock, material, natural, quarry, concrete, tarmac, brick, kiln, sawmill, mortar, hand mill, pebble, roof tile, marble, basin, cutting board, bamboo, clay, lava. Phần lớn có hình đi kèm.
-- **Giọng đọc:** chuỗi VI không có chữ số, ký hiệu, dấu "—". Nghe thử EN "Ha Long Bay", "tarmac", "quarry".
+  - chạm Núi đá vôi, Đỉnh núi trơ trụi, Tảng đá giữa sông (thiếu biển) → `missing.tray_sea_group`; chạm Dưới đáy biển → `full`; bỏ Núi đá vôi, đặt Dưới đáy biển → đạt.
+- **Dòng điều kiện màn Chơi:** "Cần đủ Trên núi, Dưới suối và sông, Ở biển · Không phải đá tự nhiên".
+- **Số từ EN trên một màn:** Học khoảng ba mươi từ (mục tiêu 9, hướng dẫn 3, bốn nhãn 11, câu dài nhất 10, ô Từ mới 2). Quiz nhiều nhất: q3 (câu hỏi 6, hướng dẫn 5, bốn nhãn 6), q6 (khoảng mười lăm).
+- **Từ EN có thể ngoài Starters/Movers:** rock, material, natural, quarry, cliff, pebble, boulder, iceberg, driftwood, tortoise, banyan, column, lava, concrete, tarmac, brick, roof tile, marble, basin.
+- **Giọng đọc:** chuỗi VI không có chữ số, ký hiệu, dấu "—". Nghe thử EN "Ha Long Bay", "quarry", "tarmac".

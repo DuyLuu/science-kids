@@ -18,8 +18,9 @@
       "lesson": "nao-bo-va-giac-quan/nao-dieu-khien-co-the"
     },
     "w2": {
-      "same_as": "q3",
-      "lesson": "be-mat-trai-dat/dong-dat-va-song-than"
+      "same_as": "w3",
+      "lesson": "thoi-tiet-va-thien-tai/an-toan-khi-co-bao-lu",
+      "note": "SK-063 (designer 22/11): ảnh lớp học của câu q3 cũ bài dong-dat-va-song-than, nay chép ở bài lưu kho an-toan-khi-co-bao-lu (w3)."
     },
     "w3": {
       "same_as": "q1",
@@ -175,8 +176,14 @@
       "same_as": "learn.explore.explore_sleep"
     },
     "q4": {
-      "same_as": "q5.q5_helmet",
-      "lesson": "nao-bo-va-giac-quan/nao-dieu-khien-co-the"
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Helm-alt-01.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/18/Helm-alt-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Helm-alt-01",
+      "author": "Priwo",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Helm-alt-01.jpg",
+      "note": "Mũ nửa đầu màu trắng ngà, không logo; quai buông (không có ảnh mũ nửa đầu quai đã cài hợp giấy phép trong lượt tìm). SK-063 (designer 22/11): chép từ mục q5.q5_helmet của nao-bo-va-giac-quan/nao-dieu-khien-co-the (bài đó đổi lựa chọn sang quả dừa)."
     },
     "q4.q4_back": {
       "own": {
@@ -247,8 +254,7 @@
       "note": "Ngõ nhỏ gần sông Hồng, Hà Nội, không người; cắt bỏ tấm biển nhỏ trên cổng bên phải."
     },
     "vocab.helmet": {
-      "same_as": "q5.q5_helmet",
-      "lesson": "nao-bo-va-giac-quan/nao-dieu-khien-co-the"
+      "same_as": "q4"
     },
     "vocab.strap": {
       "same_as": "learn.explore.explore_strap"

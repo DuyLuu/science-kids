@@ -145,7 +145,7 @@ final class IPadLayoutUITests: XCTestCase {
             XCTAssertLessThan(journeyTab.frame.maxX, 341, "regular: in the 340pt sidebar")
             XCTAssertGreaterThan(element(app, "home.greeting").frame.minX, 340, "regular: the greeting in the content column")
             // SK-034 spec 11: the map in the content column, the stages on the sidebar.
-            XCTAssertGreaterThan(app.buttons["home.topic.healthy-eating"].frame.minX, 340, "regular: the journey map in the content column")
+            XCTAssertGreaterThan(app.buttons["home.topic.\(fixture.topicKey)"].frame.minX, 340, "regular: the journey map in the content column")
             XCTAssertLessThan(app.buttons["home.sidebar.segment.1"].frame.maxX, 341, "regular: the stages on the sidebar")
         } else {
             XCTAssertGreaterThan(journeyTab.frame.minY, window.height / 2, "compact: the bottom strip")
@@ -157,8 +157,8 @@ final class IPadLayoutUITests: XCTestCase {
         XCTAssertTrue(element(app, "cards.title").waitForExistence(timeout: 5))
         if isPad { XCTAssertGreaterThan(element(app, "cards.title").frame.minX, 340) }
         tap(app, "tab.journey")
-        // Chủ đề: the phone layout in the paper frame.
-        tap(app, "home.topic.healthy-eating")
+        // Chủ đề: the phone layout in the paper frame (SK-062: the sample lesson's topic).
+        tap(app, "home.topic.\(fixture.topicKey)")
         checkPaperFrame(app, anchor: "topic.title", "Chủ đề")
         try shot("05-topic")
         tap(app, "header.back")
@@ -179,18 +179,21 @@ final class IPadLayoutUITests: XCTestCase {
         }
         try shotBothWays("09-learn-words")
         toPlay(app)
-        // SK-059: picked by a drag; a tap on the tray takes it off.
-        PlayDrag.pick(app, "tray_rice")
+        // SK-059: picked by a drag; a tap on the tray takes it off. SK-062: the items of the sample
+        // lesson's tray (the first of a balanced tray, and a shelf picture not picked).
+        let picked = try XCTUnwrap(fixture.balancedTray.first)
+        let onShelf = try XCTUnwrap(fixture.trayItems.first { $0 != picked })
+        PlayDrag.pick(app, picked)
         checkPaperFrame(app, anchor: "lesson.play.message", "Chơi")
         // SK-059: the shelf cell is 96–132 on a phone (`PlayShelf.compactCell…`), bigger on iPad.
-        let cell = app.buttons["lesson.shelf.tray_bread"].frame
+        let cell = app.buttons["lesson.shelf.\(onShelf)"].frame
         if isPad {
             XCTAssertGreaterThanOrEqual(cell.height, 124, "shelf cell \(cell)")
         } else {
             XCTAssertTrue((95...133).contains(cell.height), "shelf cell \(cell)")
         }
         try shotBothWays("10-play")
-        PlayDrag.unpick(app, "tray_rice")
+        PlayDrag.unpick(app, picked)
         toQuiz(app)
         checkPaperFrame(app, anchor: "lesson.prompt", "Quiz")
         // A2 `q1-ask`: three picture cards, 136 high one under the other (iPad: one row, 200).
@@ -218,8 +221,10 @@ final class IPadLayoutUITests: XCTestCase {
         try shotBothWays("13-reward")
     }
 
-    /// Ticket: at quiz question 5 with answers picked, turn the iPad from portrait to landscape and
-    /// back: same question, the picks are still there.
+    /// Ticket: at the multi choice question with answers picked (question 5 of Ăn uống lành mạnh;
+    /// SK-062: question 3 of the sample lesson, found by its format), turn the iPad from portrait to
+    /// landscape and back: same question, the picks are still there. Two cards are picked (not
+    /// checked), right or not, so the question stays open.
     func testRotationKeepsTheQuizState() throws {
         try XCTSkipUnless(isPad, "iPhone is portrait only")
         let app = launch()
@@ -227,28 +232,28 @@ final class IPadLayoutUITests: XCTestCase {
         try toLearn(app)
         toPlay(app)
         toQuiz(app)
-        for question in fixture.quiz.prefix(4) { answer(question, check: true, in: app) }
+        let index = try XCTUnwrap(fixture.quiz.firstIndex { $0.format == "multi_choice" }, "the sample lesson has a multi choice question")
+        let number = "Câu \(index + 1) trên \(fixture.quiz.count)"
+        for question in fixture.quiz.prefix(index) { answer(question, check: true, in: app) }
         A2Lesson.waitQuiz(app)
         let counter = element(app, "lesson.progress")
-        XCTAssertEqual(counter.label, "Câu 5 trên 6")
-        let q5 = fixture.quiz[4]
-        XCTAssertEqual(q5.format, "multi_choice")
-        let picks = Array(q5.right.prefix(2))
+        XCTAssertEqual(counter.label, number)
+        let question = fixture.quiz[index]
+        let picks = Array(question.options.prefix(2))
         for key in picks { tap(app, "lesson.choice.\(key)") }
         for key in picks { XCTAssertTrue(app.buttons["lesson.choice.\(key)"].isSelected, "\(key) picked") }
 
         for orientation in [UIDeviceOrientation.landscapeLeft, .portrait, .landscapeRight, .portrait] {
             XCUIDevice.shared.orientation = orientation
             sleep(1)
-            XCTAssertEqual(counter.label, "Câu 5 trên 6", "after turning to \(orientation.rawValue)")
+            XCTAssertEqual(counter.label, number, "after turning to \(orientation.rawValue)")
             for key in picks {
                 XCTAssertTrue(app.buttons["lesson.choice.\(key)"].isSelected, "\(key) still picked after turning to \(orientation.rawValue)")
             }
-            let others = q5.right.dropFirst(2) + q5.wrongs[0]
-            for key in others { XCTAssertFalse(app.buttons["lesson.choice.\(key)"].isSelected, "\(key) not picked") }
+            for key in question.options.dropFirst(2) { XCTAssertFalse(app.buttons["lesson.choice.\(key)"].isSelected, "\(key) not picked") }
             checkPaperFrame(app, anchor: "lesson.prompt", "Quiz \(orientation.rawValue)")
         }
-        print("rotation: 'Câu 5 trên 6' and picks \(picks) kept through landscape left, portrait, landscape right, portrait")
+        print("rotation: '\(number)' and picks \(picks) kept through landscape left, portrait, landscape right, portrait")
     }
 
     /// Every button ≥ 56 × 56 on Trang chủ in both orientations (sidebar rows, chips, journey).

@@ -180,6 +180,20 @@ const CASES = [
     [`${HE}/lessons/0/lesson_id syllabus_lesson_ref`],
   ],
   ["lesson_id under a topic without topic_id", (d) => delete d.groups[1].topics[1].topic_id, [`${HE}/lessons/1/lesson_id syllabus_lesson_ref`, `${HE}/lessons/2/lesson_id syllabus_lesson_ref`]],
+  // archived content (SK-062): the app does not show it, so a slot must not point at it
+  ["lesson_id of an archived lesson", (_, i) => (i.lessons[0].archived = true), [`${HE}/lessons/1/lesson_id syllabus_lesson_ref`]],
+  ["archived lesson, archived: false elsewhere", (_, i) => Object.assign(i.lessons[1], { archived: false }) && (i.lessons[0].archived = true), [`${HE}/lessons/1/lesson_id syllabus_lesson_ref`]],
+  ["topic_id of an archived topic (its lessons are not blamed again)", (_, i) => (i.topics[0].archived = true), [`${HE}/topic_id syllabus_topic_ref`]],
+  [
+    "archived topic with archived lessons: one error, on the topic",
+    (_, i) => {
+      i.topics[0].archived = true;
+      i.lessons[0].archived = true;
+      i.lessons[1].archived = true;
+    },
+    [`${HE}/topic_id syllabus_topic_ref`],
+  ],
+  ["no content index: archived is not looked at", (_, i) => (i.lessons[0].archived = true), [], { refs: false }],
   // without the index nothing is looked up
   ["no content index: unknown ids pass", (d) => (d.groups[1].topics[1].lessons[1].lesson_id = UNKNOWN), [], { refs: false }],
 ];
@@ -264,6 +278,41 @@ describe("syllabus.schema.json + scripts/lib/syllabus.mjs (mẫu nhỏ)", () => 
     assert.match(lesson.message, /^discoverer, chủ đề 2 "healthy-eating": bài "an-bao-nhieu" \(content\/discoverer\/an-uong-lanh-manh\/03-an-bao-nhieu\.md\) có trong content nhưng chưa ô nào trỏ tới: ghi lesson_id 99999999-/);
   });
 
+  test("ô trỏ tới nội dung lưu kho (SK-062): thông báo nêu bài hoặc chủ đề, file và archived", () => {
+    const lessonIndex = index();
+    lessonIndex.lessons[1].archived = true;
+    const [lesson] = validateSyllabus(sample(), { content: lessonIndex }).issues;
+    assert.equal(lesson.pointer, `${HE}/lessons/2/lesson_id`);
+    assert.equal(
+      lesson.message,
+      `discoverer, chủ đề 2 "healthy-eating", bài 3 "Nutrient-rich meal": lesson_id ${L2} là bài "mam-com-can-bang" (content/discoverer/an-uong-lanh-manh/mam-com-can-bang.md) đã lưu kho (archived: true), app không hiện: bỏ lesson_id khỏi ô này (ô thành bài chưa soạn), hoặc bỏ archived nếu bài còn dùng`,
+    );
+    const topicIndex = index();
+    topicIndex.topics[0].archived = true;
+    const [topic] = validateSyllabus(sample(), { content: topicIndex }).issues;
+    assert.equal(topic.pointer, `${HE}/topic_id`);
+    assert.match(topic.message, /^discoverer, chủ đề 2 "healthy-eating": topic_id d3a514ef-\S+ là chủ đề "an-uong-lanh-manh" \(content\/discoverer\/an-uong-lanh-manh\/_topic\.md\) đã lưu kho \(archived: true\), app không hiện: /);
+  });
+
+  test("nội dung lưu kho mà không ô nào trỏ tới (SK-062): không cảnh báo syllabus_unlisted; bài chưa lưu kho vẫn cảnh báo", () => {
+    const content = index();
+    const archivedTopic = "12345678-1234-4234-8234-123456789abc";
+    // An archived lesson in a listed topic.
+    content.lessons.push({ id: UNKNOWN, slug: "an-bao-nhieu", topic_id: T1, topic_slug: "an-uong-lanh-manh", archived: true, file: "content/discoverer/an-uong-lanh-manh/03-an-bao-nhieu.md" });
+    // An archived topic: neither it nor its lessons (archived or not) are reported.
+    content.topics.push({ id: archivedTopic, slug: "cu", age_group: "discoverer", archived: true, file: "content/discoverer/cu/_topic.md" });
+    content.lessons.push({ id: "22222222-2222-4222-8222-222222222222", slug: "bai-cu", topic_id: archivedTopic, topic_slug: "cu", archived: false, file: "content/discoverer/cu/01-bai-cu.md" });
+    content.lessons.push({ id: "33333333-3333-4333-8333-333333333333", slug: "bai-cu-2", topic_id: archivedTopic, topic_slug: "cu", archived: true, file: "content/discoverer/cu/02-bai-cu-2.md" });
+    let report = validateSyllabus(sample(), { content });
+    assert.deepEqual(report.issues, []);
+    assert.equal(report.ok, true);
+
+    // Control: the same lesson with archived: false is unlisted.
+    content.lessons[3].archived = false;
+    report = validateSyllabus(sample(), { content });
+    assert.deepEqual(at(report.issues, "warning"), [`${HE}/lessons syllabus_unlisted`]);
+  });
+
   test("lỗi trước cảnh báo, theo thứ tự trong file (chỉ số mảng so như số: 9 trước 10)", () => {
     const data = sample();
     const topics = data.groups[1].topics;
@@ -307,17 +356,31 @@ describe("content/syllabus.json (file thật)", () => {
   // new-life becomes #8, three new earth_sky topics #9-#11 (6 lessons each): 11 topics / 70 lessons, total 381.
   // SK-061 (19/11): Explorer drops new-water-around-us (6 lessons, moved to Discoverer), new-sky-day-and-night
   // becomes #10 (level 1): 10 topics / 64 lessons, total 375.
-  test("nghiệm thu SK-030, số đếm SK-061: 3 nhóm explorer, discoverer, scientist; 10, 17, 16 chủ đề; 64, 155, 156 bài, tổng 375", () => {
+  // SK-062 (Duy 20/11, sửa 22/11): Discoverer 17 -> 14 topics, 155 -> 97 lessons (drops 6 Oak units incl.
+  // healthy-eating, adds new-solar-system, new-oceans, new-rivers-and-lakes; 12 extension lessons): total 40
+  // topics, 317 lessons; 93 lessons with lesson_id (the 11 archived ones left the catalogue).
+  test("nghiệm thu SK-030, số đếm SK-062: 3 nhóm explorer, discoverer, scientist; 10, 14, 16 chủ đề; 64, 97, 156 bài, tổng 40 chủ đề, 317 bài", () => {
     const { counts } = validateSyllabus(data);
     assert.deepEqual(
       counts.byGroup.map((group) => [group.age_group, group.topics, group.lessons]),
       [
         ["explorer", 10, 64],
-        ["discoverer", 17, 155],
+        ["discoverer", 14, 97],
         ["scientist", 16, 156],
       ],
     );
-    assert.equal(counts.lessons, 375);
+    assert.equal(counts.topics, 40);
+    assert.equal(counts.lessons, 317);
+  });
+
+  test("SK-062: không ô nào trỏ tới nội dung lưu kho, và nội dung lưu kho không gây syllabus_unlisted", async () => {
+    const content = await contentIndexOf(CONTENT);
+    const archivedTopics = new Set(content.topics.filter((topic) => topic.archived).map((topic) => topic.id));
+    const archived = new Set([...archivedTopics, ...content.lessons.filter((lesson) => lesson.archived || archivedTopics.has(lesson.topic_id)).map((lesson) => lesson.id)]);
+    const slots = data.groups.flatMap((group) => group.topics).flatMap((topic) => [topic.topic_id, ...topic.lessons.map((lesson) => lesson.lesson_id)]);
+    assert.deepEqual(slots.filter((id) => archived.has(id)), []);
+    const unlisted = validateSyllabus(data, { content }).issues.filter((issue) => issue.code === "syllabus_unlisted");
+    for (const id of archived) assert.ok(!unlisted.some((issue) => issue.message.includes(id)), `nội dung lưu kho ${id} bị báo syllabus_unlisted`);
   });
 
   test("tên: chủ đề luôn có vi (schema); bài còn vi null thì đếm được (nghiệm thu: 0 sau khi gộp tên của content-editor)", (t) => {

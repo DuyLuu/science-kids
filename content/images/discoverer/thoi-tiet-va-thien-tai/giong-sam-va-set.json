@@ -1,0 +1,342 @@
+{
+  "note": "SK-063 (designer 22/11). Bài mới #5 bài 2 Giông, sấm và sét. Ảnh chỉ CC0, Public domain, PDM, CC BY (ghi công); hình tự vẽ giấy cắt style E ở content/images/own/thoi-tiet-va-thien-tai/giong-sam-va-set.*.jpg. Bài 3 (w1, q2_thunderstorm) và bài 5 (q3) trỏ sang các mục explore_cloud, q3_tree, q3_bush, q3_flowers, tray_dark_base của file này.",
+  "images": {
+    "w1": {
+      "same_as": "learn.explore.explore_cloudy",
+      "lesson": "thoi-tiet-va-thien-tai/nang-mua-gio-may"
+    },
+    "w2": {
+      "same_as": "q3.q3_rain",
+      "lesson": "nao-bo-va-giac-quan/day-than-kinh-truyen-tin"
+    },
+    "w3": {
+      "same_as": "q1",
+      "lesson": "be-mat-trai-dat/nui-lua"
+    },
+    "w3.w3_rock": {
+      "same_as": "q4.q4_slope",
+      "lesson": "be-mat-trai-dat/nui-lua"
+    },
+    "w3.w3_ice": {
+      "same_as": "q1.q1_ice",
+      "lesson": "be-mat-trai-dat/nui-lua"
+    },
+    "w3.w3_fire": {
+      "same_as": "q3.q3_fire",
+      "lesson": "be-mat-trai-dat/nui-lua"
+    },
+    "learn.explore.explore_cloud": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Cumulonimbus_incus_cloud_Jan2008.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Cumulonimbus_incus_cloud_Jan2008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Cumulonimbus incus cloud Jan2008",
+      "author": "Karen Hedley",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Cumulonimbus_incus_cloud_Jan2008.jpg",
+      "crop": {
+        "left": 0.19,
+        "top": 0.18,
+        "width": 0.67,
+        "height": 0.62
+      },
+      "note": "SK-063 (designer 22/11): mây giông hình đe (vũ tích) ở Canberra: thân mây vươn cao, đỉnh xoè phẳng, chân mây xám sẫm, trời xanh; cắt bỏ nhà, xe, cột đèn, cây bên trái; mặt đất còn dải núi xa mỏng ở mép dưới."
+    },
+    "learn.explore.explore_ice": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:A_field_of_hailstones.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/41/A_field_of_hailstones.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "A field of hailstones",
+      "author": "Nerdybeng at English Wikipedia",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:A_field_of_hailstones.jpg",
+      "crop": {
+        "left": 0.0,
+        "top": 0.44,
+        "width": 1.0,
+        "height": 0.56
+      },
+      "note": "SK-063 (designer 22/11): hạt mưa đá trắng đục rải dày trên bãi cỏ xanh, chụp gần; cắt lấy nửa dưới ảnh (bỏ hàng cây, hàng rào)."
+    },
+    "learn.explore.explore_lightning": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Lightning_bolt,_Johnston,_Iowa_(27661834650).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/61/Lightning_bolt%2C_Johnston%2C_Iowa_%2827661834650%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Lightning bolt, Johnston, Iowa (27661834650)",
+      "author": "NOAA Photo Library",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Lightning_bolt,_Johnston,_Iowa_(27661834650).jpg",
+      "crop": {
+        "left": 0.1,
+        "top": 0.0,
+        "width": 0.84,
+        "height": 1.0
+      },
+      "note": "SK-063 (designer 22/11): một tia sét ngoằn ngoèo đánh xuống bờ xa bên kia mặt nước, ban đêm, NOAA; không thấy chỗ sét chạm vào là cây, nhà hay cột; cắt bớt hai bên cho gần 5:4."
+    },
+    "learn.explore.explore_tall": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Artemis_I_Prelaunch_(NHQ202208270005).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/10/Artemis_I_Prelaunch_%28NHQ202208270005%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Artemis I Prelaunch (NHQ202208270005)",
+      "author": "Bill Ingalls",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Artemis_I_Prelaunch_(NHQ202208270005).jpg",
+      "crop": {
+        "left": 0.62,
+        "top": 0.0,
+        "width": 0.38,
+        "height": 0.78
+      },
+      "note": "SK-063 (designer 22/11): tia sét đánh trúng đỉnh một cột thu sét bằng thép giữa vùng đất thấp ven biển dưới trời giông xám (NASA, bãi phóng 39B); cắt lấy cột bên phải, bỏ tên lửa, các cột khác và bụi cây; không người, không chữ. Thay ảnh \"Lightning Strikes at Pad 39B (KSC-20190809…)\" (983×616, ban ngày): Commons trả 429 ở mọi lượt tải ảnh gốc ≤ 1280 px (22/11, 18:00–20:45)."
+    },
+    "learn.explore.explore_grown_up": {
+      "own": {
+        "file": "content/images/own/thoi-tiet-va-thien-tai/giong-sam-va-set.learn.explore.explore_grown_up.jpg",
+        "method": "drawn"
+      },
+      "title": "A child and a grown-up going inside",
+      "note": "SK-063 (designer 22/11): vẽ giấy cắt style E bằng SVG (lớp giấy chồng, bóng đổ paperE nướng sẵn; không nét viền, không gradient, không chữ, không nét mặt người, trẻ vẽ từ phía sau), xuất JPEG 1024x1024. Khung vuông 1:1: bạn nhỏ nắm tay người lớn (cả hai từ phía sau) đi về cửa nhà đang mở có ánh đèn vàng; sau lưng là cánh đồng, rặng tre dưới đám mây giông đen kịt; chưa mưa, chưa sét; nhà nguyên vẹn. Cùng bộ người với ô Cùng người lớn bài năm."
+    },
+    "tray.tray_tall_cloud": {
+      "same_as": "learn.explore.explore_cloud"
+    },
+    "tray.tray_fireflies": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Lupines_and_Fireflies_No._4_(14505155544).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Lupines_and_Fireflies_No._4_%2814505155544%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Lupines and Fireflies No. 4 (14505155544)",
+      "author": "Mike Lewinski from Tres Piedras, NM, United States",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "note": "SK-063 (designer 22/11): chép mục Explorer bau-troi-ngay-va-dem/ngay-va-dem tray.tray_firefly_item (same_as không sang nhóm tuổi khác); đom đóm phát sáng thành đốm và vệt ngắn trên bãi cỏ, hoa lupin ban đêm; không người, không đèn."
+    },
+    "tray.tray_bolt": {
+      "same_as": "learn.explore.explore_lightning"
+    },
+    "tray.tray_rain": {
+      "same_as": "q1.q1_rain",
+      "lesson": "be-mat-trai-dat/nui-lua"
+    },
+    "tray.tray_white_cloud": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Cumulus_Humilis_Clouds_-_Tennessee,_USA_-_July_7,_2014.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Cumulus_Humilis_Clouds_-_Tennessee%2C_USA_-_July_7%2C_2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Cumulus Humilis Clouds - Tennessee, USA - July 7, 2014",
+      "author": "Lee Ann Ratledge",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "note": "SK-063 (designer 22/11): mấy đám mây trắng nhỏ, xốp, rời nhau (mây tích ngày đẹp trời) trên nền trời xanh, không thấy mặt đất."
+    },
+    "tray.tray_dark_base": {
+      "source": "Openverse/Flickr",
+      "openverse_id": "cfafd423-caa0-4c49-940d-ad1354e73430",
+      "source_url": "https://www.flickr.com/photos/183939796@N07/50772162733",
+      "file_url": "https://live.staticflickr.com/65535/50772162733_a54cde3488_b.jpg",
+      "title": "Shelf cloud",
+      "author": "otrow_photography",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0.02,
+        "top": 0.0,
+        "width": 0.83,
+        "height": 1.0
+      },
+      "note": "SK-063 (designer 22/11): dải mây thềm đen, dày, sà thấp đang kéo tới trên mặt biển, màn mưa xám phía xa, chưa thấy sét; cắt bỏ mép phải có hai chấm người bơi rất nhỏ; còn một đoạn kè bê tông ở góc trái."
+    },
+    "tray.tray_cloud_flash": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Cloud-to-cloud_lightning2_-_NOAA.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Cloud-to-cloud_lightning2_-_NOAA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Cloud-to-cloud lightning2 - NOAA",
+      "author": "Unknown",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Cloud-to-cloud_lightning2_-_NOAA.jpg",
+      "crop": {
+        "left": 0.3,
+        "top": 0.08,
+        "width": 0.66,
+        "height": 0.72
+      },
+      "note": "SK-063 (designer 22/11): ban đêm, cả đám mây giông sáng rực hồng tím từ bên trong vì sét giữa các đám mây (NOAA); không thấy tia sét chạm đất, không đèn, không người; cắt lấy đám mây."
+    },
+    "tray.tray_sun": {
+      "same_as": "q3.q3_sun",
+      "lesson": "be-mat-trai-dat/nui-lua"
+    },
+    "tray.tray_hail": {
+      "same_as": "learn.explore.explore_ice"
+    },
+    "q1": {
+      "same_as": "w1.w1_sky",
+      "lesson": "be-mat-trai-dat/cac-chau-luc-va-dai-duong"
+    },
+    "q1.q1_tall": {
+      "same_as": "learn.explore.explore_cloud"
+    },
+    "q1.q1_white": {
+      "same_as": "tray.tray_white_cloud"
+    },
+    "q1.q1_thin": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Cirrus_fibratus_c._floccus.JPG",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Cirrus_fibratus_c._floccus.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Cirrus fibratus c. floccus",
+      "author": "Eryn Blaire",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "note": "SK-063 (designer 22/11): mây ti mỏng như sợi tơ trên nền trời xanh, không mây dày, không thấy mặt đất."
+    },
+    "q2": {
+      "same_as": "learn.explore.explore_cloud"
+    },
+    "q2.q2_lightning": {
+      "same_as": "learn.explore.explore_lightning"
+    },
+    "q2.q2_hail": {
+      "same_as": "learn.explore.explore_ice"
+    },
+    "q2.q2_rain": {
+      "same_as": "q1.q1_rain",
+      "lesson": "be-mat-trai-dat/nui-lua"
+    },
+    "q3": {
+      "same_as": "tray.tray_dark_base"
+    },
+    "q3.q3_tree": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:A_lone_spruce_tree_in_a_grassy_meadow_(8ac97ae4-0422-4f25-a250-d828e19a9d8d).JPG",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/A_lone_spruce_tree_in_a_grassy_meadow_%288ac97ae4-0422-4f25-a250-d828e19a9d8d%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "A lone spruce tree in a grassy meadow (8ac97ae4-0422-4f25-a250-d828e19a9d8d)",
+      "author": "NPS",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:A_lone_spruce_tree_in_a_grassy_meadow_(8ac97ae4-0422-4f25-a250-d828e19a9d8d).JPG",
+      "note": "SK-063 (designer 22/11): một cây vân sam đứng một mình giữa đồng cỏ rộng, trời xanh mây trắng; rừng ở rất xa thấp hơn cây; không người, không con vật."
+    },
+    "q3.q3_tower": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Trig_Hill_Telecommunication_Towers_@_Sandakan.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/61/Trig_Hill_Telecommunication_Towers_%40_Sandakan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Trig Hill Telecommunication Towers @ Sandakan",
+      "author": "thienzieyung",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.5,
+        "top": 0.05,
+        "width": 0.45,
+        "height": 0.95
+      },
+      "note": "SK-063 (designer 22/11): tháp ăng-ten thép trên đỉnh đồi phủ rừng, trời xanh; cắt lấy ngọn tháp cao nhất bên phải (bỏ ba tháp bên trái); không biển, không chữ."
+    },
+    "q3.q3_peak": {
+      "same_as": "tray.tray_mountain",
+      "lesson": "be-mat-trai-dat/dat-va-nuoc-tren-trai-dat"
+    },
+    "q3.q3_bush": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Derivaatgemeenschap_met_Amerikaanse_vogelkers_binnen_het_Dicrano-Pinion.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Derivaatgemeenschap_met_Amerikaanse_vogelkers_binnen_het_Dicrano-Pinion.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Derivaatgemeenschap met Amerikaanse vogelkers binnen het Dicrano-Pinion",
+      "author": "Industrees",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "note": "SK-063 (designer 22/11): những bụi cây thấp mọc dưới hàng thông cao trong rừng, thấy cả bụi cây và thân thông cao vút phía trên; không người, không chữ."
+    },
+    "q3.q3_flowers": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Toa_Payoh_HDB,_Garden.JPG",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Toa_Payoh_HDB%2C_Garden.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Toa Payoh HDB, Garden",
+      "author": "Terence Ong",
+      "license": "CC BY 2.5",
+      "license_url": "https://creativecommons.org/licenses/by/2.5",
+      "note": "SK-063 (designer 22/11): khu vườn nhỏ có luống hoa, bụi cây giữa hai dãy chung cư cao tầng (Toa Payoh, Singapore); nhà cao hai bên, quần áo phơi nhỏ ở ban công; không người, không biển hiệu đọc được. Luống hoa đỏ ở góc phải dưới, không thật nổi bật."
+    },
+    "q4": {
+      "own": {
+        "file": "content/images/own/thoi-tiet-va-thien-tai/giong-sam-va-set.q4.jpg",
+        "method": "drawn"
+      },
+      "title": "A village by the fields",
+      "note": "SK-063 (designer 22/11): vẽ giấy cắt style E bằng SVG (lớp giấy chồng, bóng đổ paperE nướng sẵn; không nét viền, không gradient, không chữ, không nét mặt người, trẻ vẽ từ phía sau), xuất JPEG 1024x768. Khung 4:3: làng quê bên cánh đồng (nhà mái ngói, cây bàng, cau, rặng tre, ruộng), trời xám nhạt đều, không Mặt Trời, trăng sao hay mây giông. Ba lựa chọn là ba bản cùng cảnh, cắt khung 5:2."
+    },
+    "q4.q4_afternoon": {
+      "own": {
+        "file": "content/images/own/thoi-tiet-va-thien-tai/giong-sam-va-set.q4.q4_afternoon.jpg",
+        "method": "drawn"
+      },
+      "title": "The village on a hot afternoon",
+      "note": "SK-063 (designer 22/11): vẽ giấy cắt style E bằng SVG (lớp giấy chồng, bóng đổ paperE nướng sẵn; không nét viền, không gradient, không chữ, không nét mặt người, trẻ vẽ từ phía sau), xuất JPEG 1024x410. Khung 5:2, cùng cảnh hình câu hỏi: nắng chiều, Mặt Trời vàng, những đám mây trắng vươn cao thành tháp sau rặng tre, hai dải hơi nước mờ trên ruộng; chưa mưa, chưa sét."
+    },
+    "q4.q4_morning": {
+      "own": {
+        "file": "content/images/own/thoi-tiet-va-thien-tai/giong-sam-va-set.q4.q4_morning.jpg",
+        "method": "drawn"
+      },
+      "title": "The village on a cold morning",
+      "note": "SK-063 (designer 22/11): vẽ giấy cắt style E bằng SVG (lớp giấy chồng, bóng đổ paperE nướng sẵn; không nét viền, không gradient, không chữ, không nét mặt người, trẻ vẽ từ phía sau), xuất JPEG 1024x410. Khung 5:2, cùng cảnh: sáng mùa đông, trời trong nhợt không mây, Mặt Trời nhạt thấp, cây bàng trụi lá, ruộng khô vàng rơm, rặng tre xám xanh; không sương mù dày."
+    },
+    "q4.q4_night": {
+      "own": {
+        "file": "content/images/own/thoi-tiet-va-thien-tai/giong-sam-va-set.q4.q4_night.jpg",
+        "method": "drawn"
+      },
+      "title": "The village on a clear night",
+      "note": "SK-063 (designer 22/11): vẽ giấy cắt style E bằng SVG (lớp giấy chồng, bóng đổ paperE nướng sẵn; không nét viền, không gradient, không chữ, không nét mặt người, trẻ vẽ từ phía sau), xuất JPEG 1024x410. Khung 5:2, cùng cảnh: đêm trời quang đầy sao, trăng khuyết, không mây, cửa sổ sáng đèn vàng ấm."
+    },
+    "q5": {
+      "same_as": "tray.tray_cloud_flash"
+    },
+    "q6": {
+      "source": "Openverse/Flickr",
+      "openverse_id": "a189b070-db5b-4950-a7b3-261c881ae49d",
+      "source_url": "https://www.flickr.com/photos/34739556@N04/14773491852",
+      "file_url": "https://live.staticflickr.com/5555/14773491852_53a4ba2153_b.jpg",
+      "title": "Lightning Oak",
+      "author": "rawdonfox",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "crop": {
+        "left": 0.15,
+        "top": 0.0,
+        "width": 0.85,
+        "height": 1.0
+      },
+      "note": "SK-063 (designer 22/11): cây sồi to còn sống giữa bãi cỏ, thân có một hốc sẫm dài do sét đánh từ lâu (vết cháy cũ, không lửa, không khói); cắt bớt hàng cây bên trái."
+    },
+    "vocab.thunderstorm": {
+      "same_as": "learn.explore.explore_cloud"
+    },
+    "vocab.lightning": {
+      "same_as": "learn.explore.explore_lightning"
+    },
+    "vocab.spark": {
+      "own": {
+        "file": "content/images/own/thoi-tiet-va-thien-tai/giong-sam-va-set.vocab.spark.jpg",
+        "method": "drawn"
+      },
+      "title": "Tiny sparks from a wool sweater",
+      "note": "SK-063 (designer 22/11): vẽ giấy cắt style E bằng SVG (lớp giấy chồng, bóng đổ paperE nướng sẵn; không nét viền, không gradient, không chữ, không nét mặt người, trẻ vẽ từ phía sau), xuất JPEG 1024x768. Khung 4:3: hai bàn tay (thấy mu bàn tay, không thấy mặt) cầm gấu một chiếc áo len trơn màu đỏ son trong phòng tối; vài tia lửa xanh nhạt nhỏ xíu loé ở gấu áo giữa các sợi len; không chữ, không hoa văn. Không có ảnh chụp hợp lệ nên vẽ (brief ghi hình vẽ)."
+    },
+    "vocab.hail": {
+      "same_as": "learn.explore.explore_ice"
+    },
+    "reward.lightning_lake": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Catatumbo_Lightning_(127737829).jpeg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/35/Catatumbo_Lightning_%28127737829%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Catatumbo Lightning",
+      "author": "Fernando Flores",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "crop": {
+        "left": 0.0,
+        "top": 0.0,
+        "width": 0.667,
+        "height": 1.0
+      },
+      "note": "SK-063 (designer 22/11): sét Catatumbo loé trên hồ Maracaibo ban đêm, chụp từ làng nổi Congo Mirador; cắt vuông bên trái, bỏ nhà sàn và thuyền bên phải, còn một cọc gỗ giữa nước; không người, không chữ."
+    }
+  }
+}

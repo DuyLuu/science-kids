@@ -22,8 +22,15 @@
       "lesson": "thoi-tiet-va-thien-tai/lu-lut-va-han-han"
     },
     "w3": {
-      "same_as": "q3",
-      "lesson": "be-mat-trai-dat/dong-dat-va-song-than"
+      "source": "Openverse/Flickr",
+      "openverse_id": "5fee8498-0dbe-42af-915d-0eb550b358f0",
+      "source_url": "https://www.flickr.com/photos/96241457@N07/49847286071",
+      "file_url": "https://live.staticflickr.com/65535/49847286071_b2133a0da9_b.jpg",
+      "title": "2020_05_1_Corona_Photo_Gallery-42",
+      "author": "UNSomalia",
+      "license": "PDM 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "note": "Openverse/Flickr (UNSomalia): đã mở trang gốc 10/11, Flickr ghi license 10 = Public Domain Mark. SK-063 (designer 22/11): chép từ mục q3 cũ của be-mat-trai-dat/dong-dat-va-song-than (bài đó đổi câu q3), để bài lưu kho này giữ đúng hình."
     },
     "learn.explore.explore_listen": {
       "same_as": "explore_forecast",
@@ -69,8 +76,12 @@
       "same_as": "learn.explore.explore_inside"
     },
     "tray.tray_window": {
-      "same_as": "tray_window",
-      "lesson": "be-mat-trai-dat/dong-dat-va-song-than"
+      "own": {
+        "file": "content/images/own/be-mat-trai-dat/dong-dat-va-song-than.tray.tray_window.jpg",
+        "method": "drawn"
+      },
+      "title": "A child stands by a glass window",
+      "note": "designer (agent) vẽ 10/11 bằng SVG, xuất JPEG; bạn nhỏ đứng sát cửa sổ kính lớn nhìn ra cây xanh, vẽ từ phía sau; kính nguyên, không chữ. SK-063 (designer 22/11): chép từ mục tray.tray_window của be-mat-trai-dat/dong-dat-va-song-than (bài đó bỏ kệ an toàn)."
     },
     "tray.tray_bring_in": {
       "own": {
@@ -147,8 +158,12 @@
       "note": "Designer (agent) 11/11 vẽ bằng SVG, xuất JPEG 1024×768 (Duy 10/11 cho vẽ khi không có ảnh miễn phí hợp lệ); cùng nét hình tự vẽ của Hô hấp, Não bộ: màu chuyển nhẹ, bóng mềm, không viền đen, không chữ, không số, không nét mặt người; trẻ vẽ từ phía sau."
     },
     "q3": {
-      "same_as": "q3",
-      "lesson": "thoi-tiet-va-thien-tai/mua-mua-bao"
+      "own": {
+        "file": "content/images/own/thoi-tiet-va-thien-tai/mua-mua-bao.q3.jpg",
+        "method": "drawn"
+      },
+      "title": "A quiet yard in the afternoon",
+      "note": "Designer (agent) 11/11 vẽ bằng SVG, xuất JPEG 1024×768 (Duy 10/11 cho vẽ khi không có ảnh miễn phí hợp lệ); cùng nét hình tự vẽ của Hô hấp, Não bộ: màu chuyển nhẹ, bóng mềm, không viền đen, không chữ, không số, không nét mặt người; trẻ vẽ từ phía sau. SK-063 (designer 22/11): chuyển từ mua-mua-bao.json (mục q3 cũ) sang đây, vì bài ba viết lại dùng khoá q3 cho hình mắt bão; file vẽ giữ nguyên tên."
     },
     "q3.q3_kite": {
       "own": {
@@ -159,8 +174,7 @@
       "note": "Designer (agent) 11/11 vẽ bằng SVG, xuất JPEG 1024×768 (Duy 10/11 cho vẽ khi không có ảnh miễn phí hợp lệ); cùng nét hình tự vẽ của Hô hấp, Não bộ: màu chuyển nhẹ, bóng mềm, không viền đen, không chữ, không số, không nét mặt người; trẻ vẽ từ phía sau."
     },
     "q3.q3_window": {
-      "same_as": "tray.tray_window",
-      "lesson": "be-mat-trai-dat/dong-dat-va-song-than"
+      "same_as": "tray.tray_window"
     },
     "q3.q3_torch": {
       "own": {

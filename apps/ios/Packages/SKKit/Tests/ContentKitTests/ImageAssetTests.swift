@@ -9,7 +9,8 @@ import UniformTypeIdentifiers
 /// SK-033 (image contract, 9/11): image assets in the manifest (`kind: "image"`, `width`,
 /// `height`, `credit`) and their bytes read through `ContentPack`, checked like the clips.
 @Suite struct ImageAssetTests {
-    static let lessonID = ContentPackTests.lessonID
+    /// The made pack is the schema fixture (lesson 1 of Ăn uống lành mạnh).
+    static let lessonID = ContentPackTests.Sample.fixture.lessonID
 
     static var fullCredit: [String: Any] { [
         "title": "Sweet potatoes at a market", "author": "Nguyen Van A", "license": "CC BY 4.0",

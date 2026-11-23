@@ -34,8 +34,9 @@ declare module "@science-kids/content-schema/syllabus" {
   export type SyllabusIssue = { pointer: string; code: SyllabusCode; severity: "error" | "warning"; message: string };
   export type ContentIndex = {
     root?: string;
-    topics: { id: string; slug?: string; age_group?: string; file?: string }[];
-    lessons: { id: string; slug?: string; topic_id?: string; topic_slug?: string; file?: string }[];
+    /** `archived`: the file says archived: true (SK-062); a lesson of an archived topic counts as archived. */
+    topics: { id: string; slug?: string; age_group?: string; archived?: boolean; file?: string }[];
+    lessons: { id: string; slug?: string; topic_id?: string; topic_slug?: string; archived?: boolean; file?: string }[];
   };
   export type SyllabusCounts = {
     groups: number;

@@ -1,0 +1,777 @@
+---
+id: 09e29d9b-d674-4bd6-bdf5-931a49fd24f2
+topic: da-va-dat
+slug: the-nao-la-dat-tot
+order: 10
+stage: core
+est_minutes: 8
+sensitive: false
+archived: false
+ai_draft: true
+---
+
+## Tiêu đề
+en: Life in the soil
+vi: Sự sống trong đất
+> Khớp từng chữ SK-062 bảng 1c, bài 10. SK-063 bảng B đổi tên (trước: *Healthy soil* · *Thế nào là đất tốt?*). Slug, tên file giữ (`the-nao-la-dat-tot`) vì `recall_from`, file chọn ảnh và tiến độ của bé dựa vào slug (SK-062 Quyết định 4).
+
+## Mục tiêu
+en: I can name life in soil and what it does.
+vi: Em kể được sự sống trong đất và việc chúng làm.
+> Trạng thái: **nháp do AI soạn (content-editor), chưa duyệt.** Soạn ở SK-039 (11/11/2026); **viết lại góc bài ở SK-063 bảng B (22/11/2026)**: bỏ góc "đất tốt cho cây trồng" và "khí hậu thay đổi" (nghiêng về trồng trọt, môi trường); đổi sang giun, kiến, rễ cây, lá mục thành mùn. Giữ `id`, `slug`, id của mọi câu, block, từ `earthworm`, `nutrient`, thẻ `earthworm_card`.
+> **Kế thừa Explorer (SK-063 khuyến nghị 9, bản rà 20/11 mục 8.3):** Explorer #2 bài 6 *Những nơi sống nhỏ xíu* đã cho bé thấy giun, kiến sống trong đất (mức thấy). Ô đầu nhắc lại ý đó một câu (giun, kiến, rễ cây đều sống trong đất); ba ô sau đào sâu ở mức biết: chúng làm gì cho đất (đào hầm, rễ len lỏi, lá mục thành mùn). Bài không giả định bé đã học Explorer.
+> Misconception: bỏ `weather_is_climate` (không còn hợp góc bài; giữ trong `_topic.md`, không câu nào gắn key). Câu q6 gắn misconception mới `dead_leaves_rot_alone` (Na nói đúng).
+> Lệch Oak (lesson 13 `healthy-soil-non-statutory-climate-change-and-sustainability`): bài giữ phần "con vật trộn đất, phân huỷ chất hữu cơ" của lesson đó; bỏ phần thời tiết, khí hậu và biến đổi khí hậu (Scientist #9 dạy). Không nói nấm, vi khuẩn (để dành *Nấm*); nói "những sinh vật rất nhỏ".
+
+## Ý chính
+1.en: Worms, ants and plant roots all live in soil.
+1.vi: Giun, kiến và rễ cây đều sống trong đất.
+2.en: Worm and ant tunnels let air and water in.
+2.vi: Đường hầm của giun và kiến cho không khí, nước vào đất.
+3.en: Dead leaves and roots rot into dark humus.
+3.vi: Lá rụng và rễ chết mục dần thành mùn sẫm màu.
+> Ba ý đi từ thứ bé thấy (con vật, rễ trong đất), tới việc chúng làm (đào hầm), tới điều xảy ra chậm, khó thấy (lá, rễ mục thành mùn).
+> [CẦN KIỂM] Giun đất, kiến đào đường hầm, trộn đất, giúp không khí và nước xuống sâu; rễ chết và lá rụng được giun và các sinh vật rất nhỏ phân huỷ thành mùn (chất hữu cơ sẫm màu); mùn làm đất sẫm màu, tơi xốp, giữ nước và chất dinh dưỡng.
+
+## Khởi động
+
+> Ba câu, DOK 1 (bảng Khởi động mới ở `_topic.md`):
+> - w1 ôn bài chín (hôm trước), bốn lựa chọn: nơi nào có đất phù sa. Giữ câu; sửa giải thích khi đúng (G5).
+> - w2 ôn bài chín: đất nào cũng giống nhau (Sai). Giữ câu; sửa gợi ý (tên bài mới) và giải thích khi đúng (bỏ ý "hợp với cây").
+> - w3 ôn *Hô hấp* bài 1 *Vì sao ta phải thở?* (rất xa, khoảng hai mươi hai bài trước): con vật nào cần không khí để sống. SK-063 trỏ lại: trước là bài lưu kho *Đo thời tiết*. Câu nối sang ý chính hai (đường hầm đưa không khí xuống cho con vật, rễ cây trong đất).
+
+### w1
+id: 15f59f2c-830a-4782-9375-c06fcdffcbf5
+format: single_choice
+version: 2
+dok: 1
+recall_from.kind: lesson
+recall_from.lesson: da-va-dat/cac-loai-dat-o-viet-nam
+prompt.en: Where do you find alluvial soil?
+prompt.vi: Ở đâu có đất phù sa?
+image.brief: Dùng lại hình `alluvial_soil` ở bài `da-va-dat/cac-loai-dat-o-viet-nam`. Từ khoá tìm ảnh (EN): alluvial soil field close up Mekong Delta
+image.alt.en: Soft grey-brown soil in a field
+image.alt.vi: Đất nâu xám mềm trên ruộng
+hint.en: Remember the Alluvial soil picture in the last lesson.
+hint.vi: Em nhớ lại ô Đất phù sa ở bài trước nhé.
+explanation_correct.en: Big rivers like the Nile and Mekong leave alluvial soil.
+explanation_correct.vi: Sông lớn như sông Nin, sông Mê Kông bồi nên đất phù sa.
+explanation_wrong.en: Rivers bring silt to delta rice fields.
+explanation_wrong.vi: Sông mang bùn mịn về bồi cho ruộng lúa đồng bằng.
+> SK-063 (G5): giải thích khi đúng cũ "Vietnam grows much of its rice on alluvial soil." chỉ có ví dụ Việt Nam; câu mới có ví dụ thế giới. Chạy lại `tts` cho hai chuỗi.
+> Bốn lựa chọn đều là ảnh cảnh chụp rộng bé đã gặp (ba ảnh ở bài chín, mỏ đá ở bài một).
+
+#### option w1_coffee
+correct: false
+feedback.en: Coffee hills have red soil from old volcanoes.
+feedback.vi: Đồi cà phê có đất đỏ từ núi lửa xưa.
+label.en: a coffee hill
+label.vi: đồi cà phê
+image.brief: Dùng lại hình `tray_coffee` ở bài `da-va-dat/cac-loai-dat-o-viet-nam`. Từ khoá tìm ảnh (EN): coffee plantation red soil rows
+image.alt.en: Rows of coffee plants on a hill
+image.alt.vi: Những hàng cà phê trên đồi
+
+#### option w1_casuarina
+correct: false
+feedback.en: Casuarina forests grow on sandy soil by the sea.
+feedback.vi: Rừng phi lao mọc trên đất cát ven biển.
+label.en: a casuarina forest
+label.vi: rừng phi lao trên cát
+image.brief: Dùng lại hình `tray_casuarina` ở bài `da-va-dat/cac-loai-dat-o-viet-nam`. Từ khoá tìm ảnh (EN): casuarina trees sand coast Vietnam
+image.alt.en: Casuarina trees growing on sand
+image.alt.vi: Rừng phi lao mọc trên cát
+
+#### option w1_quarry
+correct: false
+feedback.en: A quarry is where people dig out rock.
+feedback.vi: Mỏ đá là nơi người ta đào lấy đá.
+label.en: a quarry
+label.vi: mỏ đá
+image.brief: Dùng lại hình `quarry` ở bài `da-va-dat/lam-quen-voi-da`. Từ khoá tìm ảnh (EN): open pit stone quarry terraces
+image.alt.en: An open quarry
+image.alt.vi: Mỏ đá lộ thiên
+
+#### option w1_rice
+correct: true
+label.en: a delta rice field
+label.vi: ruộng lúa đồng bằng
+image.brief: Dùng lại hình `q2_rice` ở bài `khung-long/trai-dat-rat-lau-ve-truoc`. Từ khoá tìm ảnh (EN): green rice paddy field Vietnam wide view
+image.alt.en: A green rice field
+image.alt.vi: Ruộng lúa xanh
+
+### w2
+id: 29c97b8b-def6-49ef-a984-25166a54b726
+format: true_false
+version: 2
+dok: 1
+recall_from.kind: lesson
+recall_from.lesson: da-va-dat/cac-loai-dat-o-viet-nam
+prompt.en: All soils are the same.
+prompt.vi: Đất nào cũng giống nhau.
+image.brief: Dùng lại hình `soil` ở bài `da-va-dat/dat-gom-nhung-gi`. Từ khoá tìm ảnh (EN): hand holding garden soil
+image.alt.en: Garden soil in a hand
+image.alt.vi: Nắm đất vườn trong lòng bàn tay
+answer: false
+hint.en: Remember the last lesson about kinds of soil.
+hint.vi: Em nhớ lại bài Các loại đất nhé.
+explanation_correct.en: Each kind of soil has its own colour and grains.
+explanation_correct.vi: Mỗi loại đất có màu và cỡ hạt riêng.
+explanation_wrong.en: Red, sandy and alluvial soils are different.
+explanation_wrong.vi: Đất đỏ, đất cát và đất phù sa khác nhau.
+feedback_true.en: Red soil and sandy soil look very different.
+feedback_true.vi: Đất đỏ và đất cát trông rất khác nhau.
+> SK-063: gợi ý cũ gọi tên bài cũ ("soils in Vietnam" · "Các loại đất ở Việt Nam"); giải thích khi đúng cũ nói về cây trồng. Câu mới theo tên bài chín mới và ý chính ba của bài đó. Chạy lại `tts` cho bốn chuỗi.
+
+### w3
+id: 3a1b9b85-0603-41f3-b7af-28268ddf28f0
+format: single_choice
+version: 2
+dok: 1
+recall_from.kind: lesson
+recall_from.lesson: ho-hap/vi-sao-ta-phai-tho
+prompt.en: Which one needs air to live?
+prompt.vi: Thứ nào cần không khí để sống?
+image.brief: Dùng lại hình `w1` ở bài `ho-hap/vi-sao-ta-phai-tho`. Từ khoá tìm ảnh (EN): rice field wind waves Vietnam
+image.alt.en: Wind blowing over a rice field
+image.alt.vi: Gió thổi trên cánh đồng lúa
+hint.en: Think back to the lesson about breathing.
+hint.vi: Em nhớ lại bài học về hơi thở nhé.
+explanation_correct.en: Earthworms breathe through their damp skin.
+explanation_correct.vi: Giun đất thở qua lớp da ẩm.
+explanation_wrong.en: An earthworm is an animal, so it needs air.
+explanation_wrong.vi: Giun đất là con vật, nên cần không khí.
+> SK-063: câu cũ (dụng cụ đo mưa) trỏ bài lưu kho `thoi-tiet-va-thien-tai/do-thoi-tiet`; giữ id, đổi cả chữ câu. Ôn ý chính hai của *Vì sao ta phải thở?* ("People and animals breathe, even fish in water.") với một con vật mới (giun đất). Bóng bay có sức hút (chứa đầy không khí), hòn cuội là lựa chọn ít sức hút hơn. Hai ảnh lựa chọn sai là ảnh câu w1 của bài đó. Chạy lại `tts` cho cả câu.
+> [CẦN KIỂM] Giun đất thở qua da ẩm (không có phổi). *Hô hấp* bài 4 mới (*Mỗi loài thở một kiểu*) có thể nói thêm ý này; câu ở đây chỉ là giải thích khi đúng.
+
+#### option w3_earthworm
+correct: true
+label.en: an earthworm
+label.vi: giun đất
+image.brief: Dùng lại hình `earthworm`. Từ khoá tìm ảnh (EN): earthworm on moist soil close up
+image.alt.en: An earthworm on damp soil
+image.alt.vi: Con giun đất trên đất ẩm
+
+#### option w3_balloon
+correct: false
+feedback.en: A balloon holds air, but it is not alive.
+feedback.vi: Bóng bay chứa không khí, nhưng không sống.
+label.en: a balloon
+label.vi: quả bóng bay
+image.brief: Dùng lại hình `w1_balloon` ở bài `ho-hap/vi-sao-ta-phai-tho`. Từ khoá tìm ảnh (EN): red balloon plain background
+image.alt.en: A red balloon
+image.alt.vi: Quả bóng bay đỏ
+
+#### option w3_stone
+correct: false
+feedback.en: A stone is not alive, so it does not breathe.
+feedback.vi: Hòn đá không sống, nên không thở.
+label.en: a stone
+label.vi: hòn đá
+image.brief: Dùng lại hình `w1_stone` ở bài `ho-hap/vi-sao-ta-phai-tho`. Từ khoá tìm ảnh (EN): smooth pebble stone sand
+image.alt.en: A smooth stone
+image.alt.vi: Hòn đá cuội
+
+## Học
+
+> Bốn ô: ô đầu nhắc lại Explorer #2 bài 6 (giun, kiến, rễ cây sống trong đất), rồi ba ô đào sâu: đường hầm, rễ cây, mùn. Ô một là hình vẽ mặt cắt đất (không chụp được); ba ô sau là ảnh chụp.
+> Ô Rễ cây không nói "rễ cây giữ đất" (ý chính của *Sạt lở đất và lũ quét*, #5 bài 5, G4); ô nói rễ len trong đất, rễ cần không khí, rễ chết mục vào đất.
+
+### explore
+id: 401b4ce0-0597-4327-b67c-316d9c357ffc
+type: explore_groups
+version: 2
+prompt.en: Tap each picture
+prompt.vi: Chạm từng hình
+complete_when: all_seen
+
+#### group explore_living
+label.en: Living in soil
+label.vi: Sống trong đất
+color: vang_hoe
+sentence.en: Worms, ants and plant roots all live in soil.
+sentence.vi: Giun, kiến và rễ cây đều sống trong đất.
+image.brief: [hình vẽ] Mặt cắt một khoảnh đất vườn nhìn ngang, gần như thật: trên mặt có cỏ và vài chiếc lá rụng; trong đất có một con giun hồng nâu, một tổ kiến với vài đường hầm nhỏ và mấy con kiến, rễ cỏ, rễ cây len xuống; đất nâu sẫm ở trên, nhạt dần xuống dưới; nền kem quanh khung; không có người, không có chữ, không có mũi tên. Câu q5 dùng lại hình này (hình câu hỏi).
+image.alt.en: A slice of soil with a worm, ants and roots
+image.alt.vi: Mặt cắt đất có giun, kiến và rễ cây
+examples.1.en: earthworms
+examples.1.vi: giun đất
+examples.2.en: ants and their nests
+examples.2.vi: kiến và tổ kiến
+examples.3.en: tiny bugs you can hardly see
+examples.3.vi: những con bọ nhỏ xíu khó nhìn thấy
+examples.4.en: plant roots
+examples.4.vi: rễ cây
+> Nhắc lại ý Explorer #2 bài 6 ở mức thấy, một câu. Ví dụ ba mở đường cho "những sinh vật rất nhỏ" ở ô Mùn.
+
+#### group explore_tunnels
+label.en: Tunnels
+label.vi: Đường hầm
+color: cham
+sentence.en: Worm and ant tunnels let air and water in.
+sentence.vi: Đường hầm của giun và kiến cho không khí, nước vào đất.
+image.brief: [ảnh] Một ụ tổ kiến trên mặt đất, đất vụn đùn lên quanh mấy lỗ nhỏ, vài con kiến đang tha hạt đất, chụp gần; không có người, không có tay, không có chữ. Từ `tunnel` dùng lại ảnh này. Từ khoá tìm ảnh (EN): ant nest entrance soil mound close up
+image.alt.en: A mound of soil dug up by ants
+image.alt.vi: Ụ đất kiến đào đùn lên
+examples.1.en: worms mix the soil as they move
+examples.1.vi: giun bò đi, trộn đều đất
+examples.2.en: ants carry soil up from below
+examples.2.vi: kiến tha đất từ dưới lên
+examples.3.en: rain soaks down the tunnels
+examples.3.vi: nước mưa thấm theo đường hầm
+examples.4.en: roots grow along them
+examples.4.vi: rễ cây mọc theo đường hầm
+> [CẦN KIỂM] Giun đất, kiến đào đường hầm làm đất tơi, giúp không khí và nước xuống sâu; kiến đưa đất từ dưới lên mặt.
+> Ảnh thật (designer 22/11, SK-063): ụ đất kiến đùn quanh miệng tổ, không thấy con kiến. Giữ ảnh, `alt` sửa theo ảnh (từ `tunnel` chép theo); brief giữ. Câu ô và bốn ví dụ vẫn khớp (ụ đất là đất kiến tha từ dưới lên), chữ bé nghe không đổi.
+
+#### group explore_roots
+label.en: Roots
+label.vi: Rễ cây
+color: gi_dong
+sentence.en: Roots spread through soil and leave spaces when they rot.
+sentence.vi: Rễ cây len khắp đất, rễ mục để lại khe hở.
+image.brief: [ảnh] Rễ cây chằng chịt lộ ra trong một mảng đất nâu (một khóm cây vừa nhổ lên còn bám đất, hoặc rễ lộ ra ở mép đất), chụp gần; không có tay, dụng cụ, không có chữ; khác ảnh `explore_roots` của *Sạt lở đất và lũ quét* (bờ đất dốc). Câu q3 (hình câu hỏi) dùng lại ảnh này; bài mười hai (câu q3) dùng lại. Từ khoá tìm ảnh (EN): plant roots in soil close up
+image.alt.en: Plant roots spreading through soil
+image.alt.vi: Rễ cây len trong đất
+examples.1.en: roots grow down and sideways
+examples.1.vi: rễ mọc xuống và toả ra
+examples.2.en: roots need air and water, too
+examples.2.vi: rễ cũng cần không khí và nước
+examples.3.en: dead roots rot into the soil
+examples.3.vi: rễ chết mục dần vào đất
+> Ví dụ hai nối ví dụ bốn ô Khe hở nhỏ của bài tám ("roots need air and water"). [CẦN KIỂM] Rễ chết mục đi để lại kênh nhỏ trong đất.
+
+#### group explore_humus
+label.en: Humus
+label.vi: Mùn
+color: do_son
+sentence.en: Dead leaves rot into dark humus, part of the soil.
+sentence.vi: Lá rụng mục dần thành mùn sẫm màu, một phần của đất.
+image.brief: [ảnh] Mặt đất rừng: lớp lá rụng nâu đang mục, bới ra thấy lớp đất mùn đen sẫm, tơi bên dưới, chụp gần từ trên xuống; không có người, không có tay, không có nấm to, không có chữ. Từ `humus` dùng lại ảnh này; bài mười hai (câu q5, từ `humus`) dùng lại. Từ khoá tìm ảnh (EN): leaf litter humus forest floor close up
+image.alt.en: Dark, rotting leaves on the forest floor
+image.alt.vi: Lá mục sẫm màu trên mặt đất rừng
+examples.1.en: leaves fall every year
+examples.1.vi: năm nào lá cũng rụng
+examples.2.en: worms pull leaves underground
+examples.2.vi: giun kéo lá xuống đất
+examples.3.en: tiny living things break them down
+examples.3.vi: những sinh vật rất nhỏ làm lá mục ra
+examples.4.en: humus makes soil dark and soft
+examples.4.vi: mùn làm đất sẫm màu và tơi xốp
+> Ô không nói "không có sinh vật thì lá chất đống": câu q6 để bé tự suy ra (rút kinh nghiệm SK-036 N2). Không nói nấm, vi khuẩn.
+> [CẦN KIỂM] Giun đất kéo lá xuống hang; mùn là chất hữu cơ sẫm màu do lá, rễ mục tạo thành. Tên "mùn" hay "chất mùn" theo sách Khoa học (bảng Tên gọi, như "chất hữu cơ" của bài tám).
+
+### new_words
+id: 1b4f40fe-ae9d-4f60-aae4-5075cd68341d
+type: word_list
+version: 2
+title.en: New words
+title.vi: Từ mới
+term_keys: earthworm, tunnel, humus
+> SK-063: bỏ `climate`, `nutrient` khỏi dải Từ mới; thêm `tunnel`, `humus`. `nutrient` còn là từ đọc thêm.
+
+## Chơi
+
+> "Tìm ba kiểu sự sống trong đất": một con vật đào đất, một loại rễ cây, một thứ đang mục. Không chọn thứ chưa từng sống. Trò chơi dùng ngay ba ý chính.
+> - Ba món bẫy chưa từng sống, mỗi món giống một nhóm ở một điểm: sợi dây ni-lông (giống rễ), dây chun (giống con giun), túi ni-lông (giống lá rụng). Lời nhắn `has_limited` nói chúng không mục thành mùn được.
+> - Cả kệ là hình vẽ, cùng nét (như kệ bài mười cũ); giữ ba hình vẽ cũ (giun, kiến, lá mục), vẽ thêm sáu món. Không có người, không có tay.
+> - SK-063: bỏ các món của góc "đất tốt" cũ (phân ủ, nước tưới gốc, rãnh thoát nước, đất nứt nẻ, vườn ngập, pin cũ).
+
+### tray
+id: e0687e2f-1c36-4e33-a850-19c670454cc1
+type: build_tray
+version: 2
+prompt.en: Find three kinds of life in soil
+prompt.vi: Tìm ba kiểu sự sống trong đất
+capacity: 3
+success_when: all_required_and_no_limit
+messages.start.en: Find a digger, some roots and something rotting.
+messages.start.vi: Em tìm một con vật đào đất, rễ cây và một thứ đang mục nhé.
+messages.full.en: No more room! Tap one to take it off.
+messages.full.vi: Hết chỗ rồi! Em chạm vào để bỏ ra nhé.
+messages.balanced.en: Great! Soil is full of life.
+messages.balanced.vi: Tuyệt! Trong đất đầy sự sống.
+messages.has_limited.en: That was never alive. It cannot rot into humus.
+messages.has_limited.vi: Thứ đó chưa từng sống, nên không mục thành mùn được.
+messages.missing.tray_diggers_group.en: You still need an animal that digs.
+messages.missing.tray_diggers_group.vi: Em còn thiếu một con vật đào đất.
+messages.missing.tray_roots_group.en: You still need some plant roots.
+messages.missing.tray_roots_group.vi: Em còn thiếu rễ cây.
+messages.missing.tray_rotting_group.en: You still need something rotting.
+messages.missing.tray_rotting_group.vi: Em còn thiếu một thứ đang mục.
+
+#### group tray_diggers_group
+label.en: Diggers
+label.vi: Con vật đào đất
+color: cham
+role: required
+
+#### group tray_roots_group
+label.en: Roots
+label.vi: Rễ cây
+color: gi_dong
+role: required
+
+#### group tray_rotting_group
+label.en: Rotting things
+label.vi: Thứ đang mục
+color: do_son
+role: required
+
+#### group tray_never_alive
+label.en: Never alive
+label.vi: Chưa từng sống
+color: nau_dat
+role: limit
+
+#### item tray_earthworm
+label.en: Earthworm
+label.vi: Giun đất
+group: tray_diggers_group
+image.brief: [hình vẽ] Một con giun đất hồng nâu bò trên mặt đất ẩm, vẽ gần, cùng nét với tám món kia của kệ; nền đất nâu; không có tay người, không có chữ.
+image.alt.en: An earthworm on damp soil
+image.alt.vi: Con giun đất trên đất ẩm
+
+#### item tray_string
+label.en: Nylon string
+label.vi: Sợi dây ni-lông
+group: tray_never_alive
+image.brief: [hình vẽ] Một đoạn dây ni-lông mảnh màu nâu nhạt nằm quăn queo trên mặt đất, trông hơi giống rễ cây, vẽ gần, cùng nét kệ; không có chữ, không có nhãn.
+image.alt.en: A thin string on the ground
+image.alt.vi: Sợi dây mảnh trên mặt đất
+
+#### item tray_tree_roots
+label.en: Tree roots
+label.vi: Rễ cây to
+group: tray_roots_group
+image.brief: [hình vẽ] Mặt cắt đất dưới gốc một cái cây, rễ to rễ nhỏ toả xuống và sang hai bên, vẽ ngang, cùng nét kệ; không có người, không có chữ.
+image.alt.en: Tree roots spreading in the soil
+image.alt.vi: Rễ cây toả ra trong đất
+
+#### item tray_rotting_leaves
+label.en: Rotting leaves
+label.vi: Lá mục
+group: tray_rotting_group
+image.brief: Dùng lại hình `tray_rotting_leaves` ở bài `da-va-dat/dat-gom-nhung-gi`. Từ khoá tìm ảnh (EN): rotting leaves on soil close up
+image.alt.en: A pile of rotting leaves
+image.alt.vi: Một nắm lá mục
+
+#### item tray_rubber_band
+label.en: Rubber band
+label.vi: Dây chun
+group: tray_never_alive
+image.brief: [hình vẽ] Một sợi dây chun màu hồng nâu nằm cong trên mặt đất, trông hơi giống con giun, vẽ gần, cùng nét kệ; không có chữ.
+image.alt.en: A rubber band on the ground
+image.alt.vi: Dây chun trên mặt đất
+
+#### item tray_ants
+label.en: Ants
+label.vi: Kiến
+group: tray_diggers_group
+image.brief: [hình vẽ] Một đàn kiến nhỏ bò quanh miệng tổ trên mặt đất, quanh miệng tổ có đất vụn đùn lên, vẽ gần; không có người, không có chữ. Từ khoá tìm ảnh (EN): ants nest entrance soil close up
+image.alt.en: Ants by their nest in the soil
+image.alt.vi: Đàn kiến bên tổ trong đất
+
+#### item tray_rotting_log
+label.en: Rotting log
+label.vi: Khúc gỗ mục
+group: tray_rotting_group
+image.brief: [hình vẽ] Một khúc gỗ mục nằm trên mặt đất rừng, vỏ bong, gỗ nâu sẫm vỡ vụn thành bột ở một đầu, vẽ gần, cùng nét kệ; không có nấm to, không có người, không có chữ.
+image.alt.en: A crumbling old log on the ground
+image.alt.vi: Khúc gỗ mục vỡ vụn trên mặt đất
+
+#### item tray_plastic_bag
+label.en: Plastic bag
+label.vi: Túi ni-lông
+group: tray_never_alive
+image.brief: Dùng lại hình `tray_plastic_bag` ở bài `da-va-dat/dat-gom-nhung-gi`. Từ khoá tìm ảnh (EN): plastic bag litter on ground
+image.alt.en: A plastic bag on the ground
+image.alt.vi: Túi nhựa nằm trên đất
+> Nhãn VI "Túi ni-lông"; `alt` chép đúng gốc ("Túi nhựa"). Từ khoá chép theo câu q3 của bài tám (cùng hình).
+
+#### item tray_grass_roots
+label.en: Grass roots
+label.vi: Rễ cỏ
+group: tray_roots_group
+image.brief: [hình vẽ] Một khóm cỏ vừa nhổ lên, chùm rễ trắng mảnh chằng chịt còn bám đất, vẽ gần, cùng nét kệ; không có tay, không có chữ.
+image.alt.en: A clump of grass with its roots
+image.alt.vi: Khóm cỏ còn nguyên chùm rễ
+
+## Quiz
+
+> Sáu câu, dễ tới khó. DOK từ q1 tới q6: 1, 1, 2, 2, 2, 3 (Discoverer 2·3·1). Bốn format: `single_choice` (q1, q4, q5), `fill_blank_bank` (q2), `multi_choice` (q3, ba đáp án đúng), `true_false` (q6). Mọi câu có hình ở câu hỏi; mọi lựa chọn, thẻ từ có hình; một câu một kiểu hình.
+> SK-063: giữ id sáu câu. q4 giữ chữ (giun và đất nén chặt hợp góc mới). q1, q2, q3, q5, q6 soạn lại theo góc "sự sống trong đất". Không câu nào hỏi lũ, hạn, khí hậu hay cây trồng.
+
+### q1
+id: a14b1215-fac2-47a1-b7ba-b1d776471829
+format: single_choice
+version: 2
+dok: 1
+prompt.en: What do dead leaves slowly rot into?
+prompt.vi: Lá rụng mục dần thành gì?
+image.brief: Dùng lại hình `tray_rotting_leaves` ở bài `da-va-dat/dat-gom-nhung-gi`. Từ khoá tìm ảnh (EN): rotting leaves on soil close up
+image.alt.en: A pile of rotting leaves
+image.alt.vi: Một nắm lá mục
+hint.en: Think of the dark layer under old leaves.
+hint.vi: Em nghĩ tới lớp đất sẫm màu dưới lá cũ nhé.
+explanation_correct.en: Humus puts nutrients back into the soil.
+explanation_correct.vi: Mùn trả lại chất dinh dưỡng cho đất.
+explanation_wrong.en: Dead leaves rot into dark humus.
+explanation_wrong.vi: Lá rụng mục dần thành mùn sẫm màu.
+> DOK 1: nhớ lại ý chính ba. Ba lựa chọn là ba hình vẽ cùng khung (bàn tay đeo găng cầm nắm đất) của bài chín câu q4: đất sẫm màu (mùn), đất vàng nhạt (cát), đất đỏ. Gợi ý không gọi tên ô "Humus" (trùng nhãn đáp án).
+
+#### option q1_humus
+correct: true
+label.en: dark humus
+label.vi: mùn sẫm màu
+image.brief: Dùng lại hình `q4_dark` ở bài `da-va-dat/cac-loai-dat-o-viet-nam`.
+image.alt.en: A handful of dark crumbly soil
+image.alt.vi: Nắm đất nâu sẫm tơi xốp
+
+#### option q1_sand
+correct: false
+feedback.en: Sand is tiny bits of broken rock.
+feedback.vi: Cát là những mảnh đá vụn rất nhỏ.
+label.en: sand
+label.vi: cát
+image.brief: Dùng lại hình `q4_pale` ở bài `da-va-dat/cac-loai-dat-o-viet-nam`.
+image.alt.en: A handful of pale soil with big grains
+image.alt.vi: Nắm đất nhạt màu, hạt to
+
+#### option q1_red
+correct: false
+feedback.en: Red soil comes from old lava rock, not leaves.
+feedback.vi: Đất đỏ có từ đá dung nham xưa, không từ lá.
+label.en: red soil
+label.vi: đất đỏ
+image.brief: Dùng lại hình `q4_red` ở bài `da-va-dat/cac-loai-dat-o-viet-nam`.
+image.alt.en: A handful of red crumbly soil
+image.alt.vi: Nắm đất đỏ tơi xốp
+
+### q2
+id: e4233dac-d37f-4089-b006-931433249a09
+format: fill_blank_bank
+version: 2
+dok: 1
+prompt.en: Pick the missing word
+prompt.vi: Chọn từ còn thiếu
+image.brief: Dùng lại hình `explore_organic` ở bài `da-va-dat/dat-gom-nhung-gi`. Từ khoá tìm ảnh (EN): topsoil roots organic matter soil profile
+image.alt.en: Dark topsoil with roots and bits of leaf
+image.alt.vi: Lớp đất mặt sẫm màu có rễ cây và vụn lá
+sentence.en: Earthworms dig {1} that let air into the soil.
+sentence.vi: Giun đất đào những {1} cho không khí vào đất.
+answers: q2_tunnels
+hint.en: Think how a worm moves under the ground.
+hint.vi: Em nghĩ xem giun di chuyển dưới đất thế nào nhé.
+explanation_correct.en: Tunnels also help rain soak deep into the soil.
+explanation_correct.vi: Đường hầm còn giúp nước mưa thấm sâu vào đất.
+explanation_wrong.en: Earthworms dig tunnels that let air into soil.
+explanation_wrong.vi: Giun đất đào đường hầm cho không khí vào đất.
+> Câu Từ mới: ô trống là từ core `tunnel` (số nhiều "tunnels" vẫn tính, SK-047). Câu không có gốc từ "tunnel". Hai thẻ sai là hai thứ cũng có trong đất (lá, rễ), có sức hút. Ba thẻ là ảnh chụp. Hình câu hỏi là lớp đất mặt có rễ, vụn lá của bài tám (không thấy lỗ giun).
+
+#### bank q2_leaves
+label.en: leaves
+label.vi: lá cây
+feedback.en: Worms pull leaves down, but they do not dig them.
+feedback.vi: Giun kéo lá xuống đất, nhưng không đào ra lá.
+image.brief: Dùng lại hình `tray_dry_leaf` ở bài `da-va-dat/hoa-thach-hinh-thanh-the-nao`. Từ khoá tìm ảnh (EN): dry fallen leaf on ground top view
+image.alt.en: A dry fallen leaf
+image.alt.vi: Chiếc lá khô vừa rụng
+
+#### bank q2_tunnels
+label.en: tunnels
+label.vi: đường hầm
+image.brief: [ảnh] Mặt đất ẩm có nhiều lỗ giun nhỏ, quanh mỗi lỗ là những cục đất giun đùn lên, chụp gần từ trên xuống; không thấy con giun, không có tay, không có chữ. Từ khoá tìm ảnh (EN): earthworm burrow holes castings soil
+image.alt.en: Soil a worm pushed up from its tunnel
+image.alt.vi: Đất giun đùn lên từ đường hầm
+> Ảnh thật (designer 22/11, SK-063): một ụ đất giun đùn trên bãi cỏ, lỗ giun bị cỏ che. Giữ ảnh (ụ đất nằm ngay miệng hầm, nối được với chữ "tunnels"); `alt` sửa theo ảnh, nói rõ đất từ đường hầm lên; brief giữ. Không cần ảnh mặt cắt hang giun của USDA. Chữ bé nghe không đổi.
+
+#### bank q2_roots
+label.en: roots
+label.vi: rễ cây
+feedback.en: Roots grow by themselves. Worms do not dig them.
+feedback.vi: Rễ cây tự mọc, giun không đào ra rễ.
+image.brief: Dùng lại hình `explore_roots`. Từ khoá tìm ảnh (EN): plant roots in soil close up
+image.alt.en: Plant roots spreading through soil
+image.alt.vi: Rễ cây len trong đất
+
+### q3
+id: f2d2c276-e54d-4d78-9ab6-7bf6478da524
+format: multi_choice
+version: 2
+dok: 2
+prompt.en: Which animals dig tunnels in soil?
+prompt.vi: Những con vật nào đào đường hầm trong đất?
+instruction.en: Pick all the right answers.
+instruction.vi: Chọn tất cả đáp án đúng
+image.brief: Dùng lại hình `explore_humus`. Từ khoá tìm ảnh (EN): leaf litter humus forest floor close up
+image.alt.en: Dark, rotting leaves on the forest floor
+image.alt.vi: Lá mục sẫm màu trên mặt đất rừng
+hint.en: Think about who lives under the ground.
+hint.vi: Em nghĩ xem con nào sống dưới mặt đất nhé.
+explanation_correct.en: A mole digs tunnels with its big front paws.
+explanation_correct.vi: Chuột chũi đào hầm bằng hai chân trước to khoẻ.
+explanation_wrong.en: Worms, ants and moles all dig tunnels in soil.
+explanation_wrong.vi: Giun, kiến và chuột chũi đều đào hầm trong đất.
+> DOK 2: áp ý chính hai vào một con vật mới (chuột chũi, chưa có ở ô Học). Chuồn chuồn có sức hút (cũng là con vật nhỏ ở vườn, ao). Ba đáp án đúng. Bốn ảnh chụp con vật.
+> [CẦN KIỂM] Chuột chũi sống trong đất, đào hầm bằng chân trước; có ở Việt Nam và nhiều nơi trên thế giới.
+
+#### option q3_earthworm
+correct: true
+label.en: earthworm
+label.vi: giun đất
+image.brief: Dùng lại hình `earthworm`. Từ khoá tìm ảnh (EN): earthworm on moist soil close up
+image.alt.en: An earthworm on damp soil
+image.alt.vi: Con giun đất trên đất ẩm
+
+#### option q3_dragonfly
+correct: false
+feedback.en: A dragonfly flies over ponds. It does not dig.
+feedback.vi: Chuồn chuồn bay trên ao, không đào đất.
+label.en: dragonfly
+label.vi: chuồn chuồn
+image.brief: Dùng lại hình `tray_dragonfly` ở bài `khung-long/trai-dat-rat-lau-ve-truoc`. Từ khoá tìm ảnh (EN): dragonfly perched on stem side view
+image.alt.en: A dragonfly
+image.alt.vi: Con chuồn chuồn
+
+#### option q3_ant
+correct: true
+label.en: ant
+label.vi: kiến
+image.brief: [ảnh] Mấy con kiến đang tha những hạt đất nhỏ ra khỏi miệng tổ, chụp rất gần; khác ảnh `explore_tunnels` (ảnh này thấy rõ con kiến hơn); không có tay, không có chữ. Từ khoá tìm ảnh (EN): ants carrying soil grains macro
+image.alt.en: Ants on the soil by their nest
+image.alt.vi: Kiến trên đất cạnh tổ
+> Ảnh thật (designer 22/11, SK-063): kiến bò trên đất tơi cạnh tổ, chụp rất gần, không thấy rõ hạt đất trong hàm. Giữ ảnh, `alt` sửa theo ảnh; brief giữ. Câu hỏi chỉ cần nhận ra con kiến, chữ bé nghe không đổi.
+
+#### option q3_mole
+correct: true
+label.en: mole
+label.vi: chuột chũi
+image.brief: [ảnh] Một con chuột chũi thò nửa người lên khỏi đống đất mới đùn, thấy rõ đôi chân trước to, chụp gần; không có tay người, không có chữ. Từ khoá tìm ảnh (EN): mole emerging from molehill soil
+image.alt.en: A mole coming out of the soil
+image.alt.vi: Chuột chũi chui lên khỏi đất
+
+### q4
+id: 61dcbb89-5ae4-43cc-b497-132b18fdb39d
+format: single_choice
+version: 1
+dok: 2
+prompt.en: Without earthworms, what is garden soil likely like?
+prompt.vi: Vườn không có giun, đất dễ thành ra sao?
+image.brief: Dùng lại hình `q6` ở bài `da-va-dat/dat-gom-nhung-gi`. Từ khoá tìm ảnh (EN): vegetable garden beds village Vietnam
+image.alt.en: A vegetable garden
+image.alt.vi: Góc vườn rau
+hint.en: What do earthworm tunnels do for soil?
+hint.vi: Đường hầm của giun đất giúp gì cho đất?
+explanation_correct.en: No tunnels means less air and water get in.
+explanation_correct.vi: Không có đường hầm, ít không khí và nước vào đất.
+explanation_wrong.en: No worms means no tunnels, so soil packs hard.
+explanation_wrong.vi: Không giun, không đường hầm, nên đất nén chặt.
+> SK-063: giữ chữ, giữ ba hình vẽ. DOK 2: suy ngược từ ô Đường hầm sang trường hợp không có giun.
+> [CẦN KIỂM] Đất vườn thiếu giun dễ bị nén chặt, kém thoáng khí.
+
+#### option q4_airy
+correct: false
+feedback.en: Airy soil needs tunnels to let air in.
+feedback.vi: Đất thoáng khí cần đường hầm cho không khí vào.
+label.en: soft and airy
+label.vi: tơi và thoáng khí
+image.brief: [hình vẽ] Mặt cắt một khoảnh đất vườn, mặt đất ở trên có vài cây rau nhỏ: đất nâu tơi, nhiều khe hở nhỏ màu kem giữa các hạt; vẽ ngang, nền kem trơn; không có giun, không có mũi tên, không có chữ; cùng khung với hai lựa chọn kia.
+image.alt.en: A soil cut with many tiny spaces
+image.alt.vi: Mặt cắt đất có nhiều khe hở nhỏ
+
+#### option q4_rich
+correct: false
+feedback.en: Rich soil needs helpers to mix in rotting leaves.
+feedback.vi: Đất màu mỡ cần giun trộn lá mục vào.
+label.en: dark and rich
+label.vi: sẫm màu và màu mỡ
+image.brief: [hình vẽ] Cùng khung với `q4_airy`: đất nâu sẫm, lẫn nhiều vụn lá mục, khe hở vừa phải; không có giun, không có chữ.
+image.alt.en: A dark soil cut with bits of leaf
+image.alt.vi: Mặt cắt đất sẫm màu lẫn vụn lá
+
+#### option q4_hard
+correct: true
+label.en: hard and packed
+label.vi: cứng và chặt
+image.brief: [hình vẽ] Cùng khung với `q4_airy`: đất nâu nhạt nén chặt thành khối, gần như không có khe hở, rễ rau ở trên ngắn; không có giun, không có vết nứt khô (để không lẫn với đất khô hạn), không có chữ.
+image.alt.en: A soil cut packed tight with few spaces
+image.alt.vi: Mặt cắt đất nén chặt, ít khe hở
+
+### q5
+id: 4032c56c-f0fd-4eed-84d7-7834d17ca27c
+format: single_choice
+version: 2
+dok: 2
+prompt.en: Where is humus most likely to form?
+prompt.vi: Mùn dễ hình thành ở đâu nhất?
+image.brief: Dùng lại hình `explore_living`.
+image.alt.en: A slice of soil with a worm, ants and roots
+image.alt.vi: Mặt cắt đất có giun, kiến và rễ cây
+hint.en: Think where lots of leaves fall and rot.
+hint.vi: Em nghĩ xem nơi nào nhiều lá rụng và mục đi nhé.
+explanation_correct.en: Every year, new leaves fall and add more humus.
+explanation_correct.vi: Năm nào lá mới cũng rụng, thêm mùn cho đất.
+explanation_wrong.en: Humus forms where many leaves fall and rot.
+explanation_wrong.vi: Mùn hình thành ở nơi nhiều lá rụng và mục đi.
+> SK-063: câu mới thay câu "nắm đất nào là đất tốt" (góc cũ), giữ id. DOK 2: áp ý chính ba vào ba nơi bé đã thấy ở bài trước (sa mạc của bài chín, mặt đá của bài một) và một nơi ở ô Học (rừng). Ba ảnh chụp.
+> Ba lựa chọn là ảnh bé đã thấy; đáp án không là ảnh duy nhất đã thấy.
+
+#### option q5_forest
+correct: true
+label.en: a forest floor
+label.vi: mặt đất rừng
+image.brief: Dùng lại hình `explore_humus`. Từ khoá tìm ảnh (EN): leaf litter humus forest floor close up
+image.alt.en: Fallen leaves on the forest floor
+image.alt.vi: Lá rụng trên mặt đất rừng
+> `alt` sửa so với gốc (bỏ chữ "dark, rotting" · "mục sẫm màu", gần với đáp án).
+
+#### option q5_rock
+correct: false
+feedback.en: Bare rock has no leaves to rot.
+feedback.vi: Mặt đá trơ không có lá để mục.
+label.en: bare rock
+label.vi: mặt đá trơ
+image.brief: Dùng lại hình `q1_rock` ở bài `da-va-dat/lam-quen-voi-da`. Từ khoá tìm ảnh (EN): grey rock surface close up
+image.alt.en: A grey rock surface
+image.alt.vi: Mặt đá màu xám
+
+#### option q5_desert
+correct: false
+feedback.en: A dry desert has few plants to rot.
+feedback.vi: Sa mạc khô có rất ít cây để mục.
+label.en: a dry desert
+label.vi: sa mạc khô
+image.brief: Dùng lại hình `tray_desert` ở bài `da-va-dat/cac-loai-dat-o-viet-nam`. Từ khoá tìm ảnh (EN): desert sand dunes sparse shrubs
+image.alt.en: Sand dunes in a dry desert
+image.alt.vi: Đồi cát giữa sa mạc khô
+
+### q6
+id: b6f2e251-354d-4502-93b3-76b50c5e75f5
+format: true_false
+version: 2
+dok: 3
+misconception: dead_leaves_rot_alone
+prompt.en: Is Na right?
+prompt.vi: Na nói đúng không?
+instruction.en: Challenge: check Na's idea
+instruction.vi: Thử thách: kiểm tra ý của Na
+statement.en: Without soil life, dead leaves would just pile up.
+statement.vi: Không có sinh vật trong đất, lá rụng sẽ chất đống mãi.
+speaker: na
+labels.true.en: Yes
+labels.true.vi: Na đúng
+labels.false.en: No
+labels.false.vi: Na chưa đúng
+answer: true
+image.brief: [ảnh] Một lớp lá rụng dày phủ kín mặt đất dưới tán rừng mùa thu, chụp gần vừa; không có người, không có đường đi, không có chữ. Khác ảnh `explore_humus` (ảnh này chỉ thấy lá, không thấy đất mùn). Từ khoá tìm ảnh (EN): thick fallen leaves forest floor autumn
+image.alt.en: A thick layer of fallen leaves
+image.alt.vi: Lớp lá rụng dày trên mặt đất
+hint.en: Think who eats and breaks down dead leaves.
+hint.vi: Em nghĩ xem ai ăn và làm vụn lá rụng nhé.
+explanation_correct.en: Worms and tiny living things turn dead leaves into humus.
+explanation_correct.vi: Giun và sinh vật nhỏ biến lá rụng thành mùn.
+explanation_wrong.en: Soil life breaks dead leaves down into humus.
+explanation_wrong.vi: Sinh vật trong đất làm lá rụng mục thành mùn.
+feedback_false.en: Worms and tiny living things eat dead leaves.
+feedback_false.vi: Giun và những sinh vật nhỏ ăn lá rụng.
+> DOK 3: bé suy luận ngược ("nếu không có…") từ ý chính ba và ô Mùn; ô Học không nói câu này. Bé còn nghĩ lá tự mục, tự biến mất (misconception `dead_leaves_rot_alone`) sẽ chọn "Na chưa đúng". Lời Na chín từ; cả màn khoảng mười sáu từ EN. Đáp án Đúng (câu `true_false` Khởi động của bài là Sai).
+> [CẦN KIỂM] Không có sinh vật phân huỷ (giun, côn trùng nhỏ, các sinh vật rất nhỏ) thì lá rụng phân huỷ rất chậm và chất đống (biên tập nhớ). Chữ cho trẻ không nói nấm, vi khuẩn.
+
+## Từ vựng
+
+### earthworm
+id: 52fa5ea5-c2ec-4b41-8fd0-052e378c6cff
+tier: core
+term.en: earthworm
+term.vi: giun đất
+example.en: Earthworms dig tunnels in damp soil.
+example.vi: Giun đất đào đường hầm trong đất ẩm.
+image.brief: [ảnh] Một con giun đất hồng nâu bò trên mặt đất ẩm, chụp gần; không có tay người, không có chữ. Câu w3, q3 và thẻ `earthworm_card` dùng lại; bài mười một (câu w1) và bài mười hai (câu q3) dùng lại. Món `tray_earthworm` là hình vẽ riêng (kệ toàn hình vẽ). Từ khoá tìm ảnh (EN): earthworm on moist soil close up
+image.alt.en: An earthworm on damp soil
+image.alt.vi: Con giun đất trên đất ẩm
+
+### tunnel
+id: 91db0d00-1c2e-45bb-9501-3cc6ef0b7260
+tier: core
+term.en: tunnel
+term.vi: đường hầm
+example.en: Ants dig tunnels under the ground.
+example.vi: Kiến đào đường hầm dưới mặt đất.
+image.brief: Dùng lại hình `explore_tunnels`. Từ khoá tìm ảnh (EN): ant nest entrance soil mound close up
+image.alt.en: A mound of soil dug up by ants
+image.alt.vi: Ụ đất kiến đào đùn lên
+
+### humus
+id: 9f0b4878-62e9-4166-b271-6da1cfa394f5
+tier: core
+term.en: humus
+term.vi: mùn
+example.en: Humus makes soil dark and soft.
+example.vi: Mùn làm đất sẫm màu và tơi xốp.
+image.brief: Dùng lại hình `explore_humus`. Từ khoá tìm ảnh (EN): leaf litter humus forest floor close up
+image.alt.en: Dark, rotting leaves on the forest floor
+image.alt.vi: Lá mục sẫm màu trên mặt đất rừng
+> Nghe thử EN "humus" (dễ nghe thành món ăn "hummus"). [CẦN KIỂM] "mùn" hay "chất mùn".
+
+### nutrient
+id: deb17c51-1283-4b8c-835f-5d184e417f9c
+tier: extra
+term.en: nutrient
+term.vi: chất dinh dưỡng
+example.en: Rotting leaves put nutrients back into the soil.
+example.vi: Lá mục trả lại chất dinh dưỡng cho đất.
+image.brief: Dùng lại hình `tray_rotting_leaves` ở bài `da-va-dat/dat-gom-nhung-gi`. Từ khoá tìm ảnh (EN): rotting leaves on soil close up
+image.alt.en: A pile of rotting leaves
+image.alt.vi: Một nắm lá mục
+> SK-063: `core` → `extra` (dải Từ mới nay là earthworm, tunnel, humus).
+
+## Thưởng
+
+### earthworm_card
+id: b358125e-b633-4f46-9155-23e312dac2a6
+set: rocks
+rarity: common
+name.en: Earthworm
+name.vi: Giun đất
+tag.en: Soil helper
+tag.vi: Bạn của đất
+fact.en: Earthworm tunnels help air and water reach plant roots.
+fact.vi: Đường hầm của giun đất giúp không khí và nước xuống tới rễ cây.
+> [CẦN KIỂM] như `_topic.md`, bảng Bộ thẻ thưởng.
+image.brief: Dùng lại hình `earthworm`. Từ khoá tìm ảnh (EN): earthworm on moist soil close up
+image.alt.en: An earthworm on damp soil
+image.alt.vi: Con giun đất trên đất ẩm
+
+## Ghi chú cho hoạ sĩ
+
+- **SK-063 (22/11), hình đổi so với bản 11/11 (file chọn ảnh `content/images/discoverer/da-va-dat/the-nao-la-dat-tot.json`):**
+  - **Bỏ:** ô `explore_healthy`, `explore_helpers`, `explore_climate` (cánh đồng sương mù), `explore_wet_dry` (dùng lại của *Thời tiết*); kệ `tray_compost`, `tray_watering`, `tray_cracked`, `tray_flooded`, `tray_ditch`, `tray_batteries`; câu w3 cũ (ba hình *Đo thời tiết*); `q1_*`, `q2_*`, `q3_*`, `q5_hard`, `q5_wet` cũ; đồi thông câu q6 cũ; từ `climate`, `weather`, `compost`.
+  - **Giữ:** `earthworm`, `tray_earthworm`, `tray_ants`, ba hình vẽ câu q4.
+  - **Ảnh mới (bảy):** tổ kiến (`explore_tunnels`), rễ cây trong đất (`explore_roots`), mặt đất rừng lá mục, đất mùn (`explore_humus`), lỗ giun và đất đùn (`q2_tunnels`), kiến tha đất (`q3_ant`), chuột chũi (`q3_mole`), lớp lá rụng dày (câu q6).
+  - **Ảnh thật khác brief (designer 22/11), giữ ảnh, `alt` đã sửa:** `explore_tunnels` (+ từ `tunnel`) là ụ đất kiến đùn quanh miệng tổ, không thấy kiến; `q2_tunnels` là một ụ đất giun đùn trên cỏ, lỗ bị cỏ che; `q3_ant` là kiến trên đất cạnh tổ, không thấy hạt đất trong hàm.
+  - **Hình tự vẽ mới (bảy):** mặt cắt đất có giun, kiến, rễ (`explore_living`); kệ: dây ni-lông, rễ cây to, dây chun, khúc gỗ mục, khóm rễ cỏ (cùng nét hình vẽ kệ cũ); túi ni-lông dùng lại hình vẽ bài tám.
+- **Loại hình:** ô `explore_living`, kệ Chơi, câu q1, q4 là hình vẽ; ba ô Học sau, câu w1, w2, w3, q2, q3, q5, q6 là ảnh chụp. Một câu một kiểu hình. Hình không có chữ.
+- **Không có:** nấm to (để dành *Nấm*), cảnh lũ, hạn, đất nứt nẻ, pin, rác ngoài túi ni-lông.
+- **Dùng lại từ bài khác:** bài một `quarry`, `q1_rock`; bài bảy `tray_dry_leaf`; bài tám `soil`, `explore_organic`, `tray_rotting_leaves`, `tray_plastic_bag`, `q6`; bài chín `alluvial_soil`, `tray_coffee`, `tray_casuarina`, `q4_dark`, `q4_pale`, `q4_red`, `tray_desert`; *Khủng long* `q2_rice`, `tray_dragonfly`; *Hô hấp* bài một `w1`, `w1_balloon`, `w1_stone`.
+- **Gốc cho bài sau:** `earthworm` (bài mười một câu w1, bài mười hai câu q3); `explore_roots` (bài mười hai câu q3); `explore_humus` (bài mười hai câu q5, từ `humus`).
+- **Màu:** Học: Sống trong đất `vang_hoe`, Đường hầm `cham`, Rễ cây `gi_dong`, Mùn `do_son`. Chơi: Con vật đào đất `cham`, Rễ cây `gi_dong`, Thứ đang mục `do_son`, nhóm `limit` `nau_dat`.
+
+## Ghi chú cho dev
+
+- **Block và format:**
+  - Học: `explore_groups` (`explore`, bốn nhóm), `word_list` (`new_words`, ba từ core: earthworm, tunnel, humus).
+  - Chơi: `build_tray` (`tray`): ba chỗ, ba nhóm `required` mỗi nhóm hai món, một nhóm `limit` ba món, chín món.
+  - Khởi động: `single_choice` (w1 bốn lựa chọn, w3 ba lựa chọn), `true_false` (w2, Sai). DOK 1. `recall_from.lesson`: `da-va-dat/cac-loai-dat-o-viet-nam` (w1, w2), `ho-hap/vi-sao-ta-phai-tho` (w3, SK-063; có id).
+  - Quiz: `single_choice` (q1, q4, q5; ba lựa chọn), `fill_blank_bank` (q2, ba thẻ), `multi_choice` (q3, bốn lựa chọn, ba đúng), `true_false` (q6 Đúng, `speaker: na`, `misconception: dead_leaves_rot_alone`). Bốn format.
+- **`version` (tester SK-063 N1, 22/11):** w1 2, w2 2 (gợi ý, giải thích), w3 2 (đổi cả câu), `explore` 2, `new_words` 2, `tray` 2, q1 2, q2 2, q3 2, q5 2, q6 2 (soạn lại). q4 giữ 1 (chữ không đổi).
+- **Id (SK-063):** giữ id bài, ba câu Khởi động, sáu câu Quiz, hai block, `new_words`, từ `earthworm`, `nutrient`, thẻ. Từ `tunnel`, `humus` mới, `id:` trống. Xoá từ `climate` (41cc0808…), `weather` (70605bf9…), `compost` (0e02d79c…). Misconception `dead_leaves_rot_alone` mới ở `_topic.md`.
+- **`tts`:** chạy lại gần hết bài (tên, Mục tiêu, ý chính, Học, Chơi, Quiz trừ q4, từ mới, câu w1, w2 phần đổi, cả câu w3).
+- **Màn Chơi, ví dụ để kiểm:**
+  - mở màn → `start`;
+  - Giun đất, Rễ cỏ, Lá mục → `balanced`;
+  - Dây chun → `has_limited`;
+  - Kiến, Rễ cây to, Giun đất (thiếu thứ đang mục) → `missing.tray_rotting_group`; rồi chạm Khúc gỗ mục → `full`; bỏ Giun đất, đặt Khúc gỗ mục → `balanced`.
+- **Dòng điều kiện màn Chơi:** "Cần đủ Con vật đào đất, Rễ cây, Thứ đang mục · Chưa từng sống".
+- **Số từ EN trên một màn:** Học khoảng hai mươi tám (mục tiêu 10, hướng dẫn 3, bốn nhãn 5, câu dài nhất 10, ô Từ mới 3). Quiz nhiều chữ nhất: q3 (câu hỏi 6, hướng dẫn 5, bốn nhãn 5), q6 (khoảng mười sáu).
+- **Từ EN có thể ngoài Starters/Movers:** earthworm, tunnel, humus, nutrient, roots, rot, mole, dragonfly, rubber band, nylon, log, forest floor, alluvial soil, casuarina, quarry, balloon.
+- **Giọng đọc:** chuỗi VI không có chữ số, không ký hiệu, không dấu "—". Nghe thử EN "humus".

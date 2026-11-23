@@ -14,6 +14,7 @@ Một bé 7–9 tuổi cầm iPhone hoặc iPad chơi trọn **bài 1 "Thức ă
   - "Mâm cơm cân bằng" ở ô bài 6.
 - Bài khác hiện tên và "Chưa có nội dung".
 - "Bài 1" trong kế hoạch này là file `01-thuc-an-cho-ta-nhung-gi.md`; trong danh mục 9/11 bài đó nằm ở ô bài 2.
+- *(20/11)* Khi [SK-062](backlog/SK-062-discoverer-catalog-2026-11-20.md) xong, *Ăn uống lành mạnh* ra khỏi danh mục, hai bài lưu kho, app không hiện. Bài của luồng vàng (SK-019) và UI test phải đổi; PM đề xuất *Đất và nước trên Trái Đất* (Discoverer #1 bài 1), chờ Duy (SK-062, câu 2). Discoverer khi đó có 14 chủ đề, 97 bài.
 
 ## Cắt gì để nhanh
 

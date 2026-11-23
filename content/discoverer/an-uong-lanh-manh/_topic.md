@@ -15,7 +15,7 @@ prerequisites: []
 is_free: true
 oak_unit_ref: healthy-eating
 sensitive: false
-archived: false
+archived: true
 ai_draft: true
 ---
 

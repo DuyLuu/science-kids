@@ -26,7 +26,7 @@ vi: Hô hấp
 ## Câu hỏi lớn
 en: Why do we breathe? Where does the air go?
 vi: Vì sao mình phải thở? Không khí mình hít vào đi đâu?
-> Hai câu ngắn. Vế một là bài một (cơ thể cần khí ô-xi) và bài ba (chạy nhảy cần nhiều ô-xi hơn). Vế hai là bài hai (mũi, khí quản, phổi) và bài bốn (bụi và khói cũng theo đường đó vào phổi, nên phải giữ phổi khoẻ).
+> Hai câu ngắn. Vế một là bài một (cơ thể cần khí ô-xi) và bài ba (chạy nhảy cần nhiều ô-xi hơn). Vế hai là bài hai (mũi, khí quản, phổi). Bài bốn mới (SK-063, *Mỗi loài thở một kiểu*) mở rộng cả hai vế sang con vật: con nào cũng cần ô-xi, không khí (hay nước) đi vào qua phổi, mang, da hoặc lỗ thở. Câu hỏi lớn giữ nguyên.
 
 ## Misconceptions
 
@@ -55,7 +55,7 @@ statement.vi: Cá sống dưới nước nên cá không thở.
 correction.en: Fish breathe, too. Their gills take oxygen from the water.
 correction.vi: Cá cũng thở. Mang cá lấy khí ô-xi từ nước.
 > [CẦN KIỂM] Cá, tôm thở bằng mang, lấy ô-xi hoà tan trong nước. Câu cho trẻ nói "cá thở dưới nước bằng mang", không nói "cá thở không khí".
-note: Trẻ gắn "thở" với mũi, miệng và không khí, nên nghĩ con vật dưới nước không thở. Không gắn key ở câu nào (bài một dành câu q6 cho `breathe_out_same_air`). Sửa ở bài một: ý chính hai, ô Học "Con vật", nhóm "Sống dưới nước" ở phần Chơi (cá chép, con tôm; món bẫy cá đồ chơi bằng nhựa), câu q2 (cá thở bằng mang). Bài hai ôn ở Khởi động w1, bài ba ôn ở Khởi động w2 ("Only animals on land need to breathe.", Sai). Thẻ thưởng bài một (cá voi sống dưới biển nhưng thở bằng không khí) là điều bất ngờ ngược chiều. Kinh nghiệm phổ thông, chưa có nguồn nghiên cứu. Thêm 10/11/2026, nháp AI.
+note: Trẻ gắn "thở" với mũi, miệng và không khí, nên nghĩ con vật dưới nước không thở. Không gắn key ở câu nào (bài một dành câu q6 cho `breathe_out_same_air`). Sửa ở bài một: ý chính hai, ô Học "Con vật", nhóm "Sống dưới nước" ở phần Chơi (cá chép, con tôm; món bẫy cá đồ chơi bằng nhựa), câu q2 (cá thở bằng mang). Bài hai ôn ở Khởi động w1, bài ba ôn ở Khởi động w2 ("Only animals on land need to breathe.", Sai). Thẻ thưởng bài một (cá voi sống dưới biển nhưng thở bằng không khí) là điều bất ngờ ngược chiều. Bài bốn mới (SK-063) đào sâu ý này ở ô Học Mang (nước vào miệng, chảy qua mang, ra hai bên đầu) và câu q5 (vì sao cá cứ há miệng), không gắn key. Kinh nghiệm phổ thông, chưa có nguồn nghiên cứu. Thêm 10/11/2026, nháp AI.
 
 ### only_lungs_need_oxygen
 id: aae7aaa6-ee2a-47fe-8a31-1f268f5415e5
@@ -73,7 +73,7 @@ statement.vi: Trời trông trong thì không khí không có bụi.
 correction.en: Some dust is too tiny to see. Air that looks clear can still have it.
 correction.vi: Có loại bụi nhỏ tới mức mắt không nhìn thấy. Không khí trông trong vẫn có thể có bụi đó.
 > [CẦN KIỂM] Bụi mịn (PM2.5) có đường kính nhỏ hơn khoảng hai phẩy năm phần nghìn mi-li-mét, nhỏ hơn sợi tóc khoảng hai mươi tới ba mươi lần (biên tập nhớ). Chữ cho trẻ nói "nhỏ hơn sợi tóc rất nhiều", không đưa số, không đưa tên "PM2.5".
-note: Trẻ (và nhiều người lớn) đánh giá không khí bằng mắt: thấy khói, thấy bụi mù mới cho là bẩn. Ở Hà Nội và các thành phố lớn, phụ huynh hay xem chỉ số chất lượng không khí trên điện thoại. Sửa ở bài bốn: ý chính ba, ô Học "Bụi mịn", câu q4 (hôm trời nhiều khói bụi nên chơi ở đâu), và câu q6 gắn key này (lời Na: "Hôm nay trời trông thật trong. Vậy trong không khí không có bụi."; Na chưa đúng). Kinh nghiệm phổ thông, chưa có nguồn nghiên cứu. Thêm 10/11/2026, nháp AI.
+note: **Bài lưu kho (SK-062, 20/11):** key này thuộc bài `giu-phoi-khoe` (`archived: true`); giữ trong file này vì bài lưu kho vẫn qua `validate`. Bài bốn mới không dùng key này. Trẻ (và nhiều người lớn) đánh giá không khí bằng mắt: thấy khói, thấy bụi mù mới cho là bẩn. Ở Hà Nội và các thành phố lớn, phụ huynh hay xem chỉ số chất lượng không khí trên điện thoại. Sửa ở bài bốn cũ: ý chính ba, ô Học "Bụi mịn", câu q4 (hôm trời nhiều khói bụi nên chơi ở đâu), và câu q6 gắn key này (lời Na: "Hôm nay trời trông thật trong. Vậy trong không khí không có bụi."; Na chưa đúng). Kinh nghiệm phổ thông, chưa có nguồn nghiên cứu. Thêm 10/11/2026, nháp AI.
 
 ### smoke_only_hurts_smoker
 id: ee774ffc-f2f4-4885-a650-74f06fee9f69
@@ -82,11 +82,22 @@ statement.vi: Khói thuốc lá chỉ có hại cho người hút.
 correction.en: Smoke spreads in the air. People nearby breathe it in, too.
 correction.vi: Khói thuốc lan ra trong không khí. Người ở gần cũng hít phải.
 > [CẦN KIỂM] Khói thuốc lá thụ động có hại cho người ở gần, nhất là trẻ em (biên tập nhớ khuyến cáo của Tổ chức Y tế Thế giới và Bộ Y tế, chưa tra nguồn).
-note: Thêm để người duyệt thấy ý này nằm ở đâu, nhưng không gắn key ở câu nào, và không làm thành câu hỏi: nhiều bé có bố, ông, chú hút thuốc trong nhà, nên câu hỏi về khói thuốc dễ thành chuyện chê người thân. Nói nhẹ ở bài bốn: ô Học "Khói" (ví dụ "cigarette smoke nearby" và "move away to fresh air"), món bẫy "Khói thuốc lá" ở phần Chơi (hình điếu thuốc trên gạt tàn, không có người). Mục An toàn ở Ghi chú. Thêm 10/11/2026, nháp AI.
+note: **Bài lưu kho (SK-062, 20/11):** chỉ dùng ở bài `giu-phoi-khoe` (`archived: true`); giữ vì bài lưu kho vẫn qua `validate`. Thêm để người duyệt thấy ý này nằm ở đâu, nhưng không gắn key ở câu nào, và không làm thành câu hỏi: nhiều bé có bố, ông, chú hút thuốc trong nhà, nên câu hỏi về khói thuốc dễ thành chuyện chê người thân. Nói nhẹ ở bài bốn cũ: ô Học "Khói" (ví dụ "cigarette smoke nearby" và "move away to fresh air"), món bẫy "Khói thuốc lá" ở phần Chơi (hình điếu thuốc trên gạt tàn, không có người). Mục An toàn ở Ghi chú. Thêm 10/11/2026, nháp AI.
+
+### all_animals_have_lungs
+id: 44952181-6804-461e-839e-d60b0f4d98be
+statement.en: Every animal breathes with lungs, like we do.
+statement.vi: Con vật nào cũng thở bằng phổi, giống như mình.
+correction.en: Fish use gills, insects use tiny breathing holes, and frogs also breathe through their wet skin.
+correction.vi: Cá thở bằng mang, côn trùng thở qua những lỗ thở rất nhỏ, còn ếch thở cả qua làn da ẩm.
+> [CẦN KIỂM] Côn trùng không có phổi, thở qua lỗ thở và hệ ống khí; ếch trưởng thành thở bằng phổi và qua da; cá, cua, tôm, nòng nọc thở bằng mang (biên tập nhớ).
+note: Ba bài đầu chủ đề dạy phổi của người, nên trẻ dễ coi phổi là cách thở duy nhất, nhất là với con vật nhỏ như kiến, muỗi. Sửa ở bài bốn mới `moi-loai-tho-mot-kieu` (SK-063): ba ý chính, ô Học "Con nào cũng cần ô-xi" (người, chim, cá voi thở bằng phổi; cá, cua, tôm thở bằng mang; ếch, giun đất thở cả qua da; côn trùng thở qua lỗ thở), phần Chơi (ba nhóm Mang, Da ẩm, Lỗ thở nhỏ; nhóm `limit` "Chỉ thở bằng phổi"), và câu q6 gắn key này (Na: "An ant breathes with tiny lungs, just like me." · "Con kiến thở bằng phổi tí hon, giống như mình."; Na chưa đúng). Không trùng key Discoverer nào (kể cả bài lưu kho); khác `fish_do_not_breathe` (cá có thở không) ở chỗ hỏi thở bằng gì. Kinh nghiệm phổ thông, chưa có nguồn nghiên cứu. Thêm 22/11/2026 (SK-063), nháp AI.
 
 ## Ghi chú
 
 > Trạng thái: **nháp do AI soạn (content-editor), chưa duyệt.** Ticket SK-036, ngày 10/11/2026. Mọi dòng `id:` để trống; phiên chính chạy `ids` (bài một trước, vì bài hai, ba, bốn có câu Khởi động trỏ về bài một).
+> **SK-063 (22/11/2026, nháp AI): thay bài bốn** theo bản rà `docs/discoverer-review-2026-11-20.md` (mục 3, #3; mục 8.1): bài cũ *Giữ phổi khoẻ: khói bụi, khói thuốc, khẩu trang* (`04-giu-phoi-khoe.md`) là bài sức khoẻ, lối sống (G3), đã lưu kho ở SK-062 (`archived: true`, giữ nguyên file). Bài mới **`04-moi-loai-tho-mot-kieu.md`**, slug `moi-loai-tho-mot-kieu`, `order: 4`, *Different ways animals breathe* · *Mỗi loài thở một kiểu: phổi, mang, da* (đúng tên SK-062 bảng 1b), `id:` trống. Key misconception mới `all_animals_have_lungs`. Hai key của bài cũ (`clear_air_is_clean`, `smoke_only_hurts_smoker`) giữ trong file này vì bài lưu kho vẫn qua `validate`. Những dòng dưới đây nói "bài bốn" mà nhắc bụi, khói, khẩu trang là bài bốn cũ (lưu kho); chỗ đã cập nhật theo bài mới có ghi "SK-063".
+> Thứ tự `ids`: chạy `ids` cho `_topic.md` (key mới) và bài `moi-loai-tho-mot-kieu` trước bài `nao-bo-va-giac-quan/giac-quan-cua-con-vat` và trước khi `validate` bài `nao-bo-va-giac-quan/nao-dieu-khien-co-the` (hai bài đó có câu Khởi động trỏ về bài bốn mới).
 
 **Nguồn**
 - Chủ đề mới, không có sườn Oak (Oak dạy hô hấp ở KS3). Mục tiêu và ý chính tự dựng theo bốn bài nháp ở `syllabus-lessons.md` (Discoverer số ba) và ticket SK-036.
@@ -113,11 +124,13 @@ note: Thêm để người duyệt thấy ý này nằm ở đâu, nhưng không
 | 1 · Why we breathe · Vì sao ta phải thở? (`opener`)<br>`vi-sao-ta-phai-tho` | I can say why my body needs air.<br>Em nói được vì sao cơ thể em cần không khí. | 1. We breathe in and out, even when we sleep. · Mình hít vào, thở ra suốt ngày đêm, cả khi đang ngủ.<br>2. People and animals breathe, even fish in water. · Người và con vật đều thở, cả cá sống dưới nước.<br>3. Our body takes oxygen from the air we breathe. · Cơ thể mình lấy khí ô-xi từ không khí mình hít vào. | breathe, oxygen, chest · gills | `breathe_out_same_air` (câu sáu, Na chưa đúng). `fish_do_not_breathe` sửa ở ý hai, không gắn key.<br>Học: bốn ô. "In and out" · "Hít vào và thở ra" (ngực phồng lên, xẹp xuống, cả lúc ngủ); "Animals" · "Con vật" (cá thở bằng mang); "Oxygen" · "Khí ô-xi" (thợ lặn mang bình khí); "Breathing out" · "Hơi thở ra" (ấm và ẩm, cơ thể giữ lại một ít ô-xi).<br>Chơi: "Pick three animals that breathe" · "Chọn ba con vật biết thở". Ba nhóm bắt buộc: "Sống trên cạn" (mèo, trâu), "Sống dưới nước" (cá chép, tôm), "Biết bay" (chim sẻ, cò). Nhóm `limit` "Does not breathe" · "Không biết thở": bóng bay, cá đồ chơi bằng nhựa, cánh diều. Mỗi món bẫy giống một nhóm bắt buộc (diều và bóng bay ở trên trời, cá đồ chơi ở dưới nước). |
 | 2 · The journey of air · Đường đi của không khí: mũi, khí quản, phổi (`core`)<br>`duong-di-cua-khong-khi` | I can say how air gets to my lungs.<br>Em kể được không khí đi tới phổi như thế nào. | 1. Air goes in through your nose or mouth. · Không khí đi vào qua mũi hoặc miệng.<br>2. Then it goes down a tube called the windpipe. · Rồi không khí đi xuống một cái ống gọi là khí quản.<br>3. The windpipe takes air to your lungs, in your chest. · Khí quản đưa không khí vào hai lá phổi trong lồng ngực. | nostril, windpipe, lungs · ribs, stomach | `air_goes_to_belly` (câu sáu, Na nói đúng).<br>Học: bốn ô trên một sơ đồ tự vẽ, mỗi ô tô một phần. "Nose" · "Mũi" (làm ấm, làm sạch; lông mũi giữ bụi); "Windpipe" · "Khí quản" (ống ở cổ, chia làm hai ống nhỏ, thức ăn đi ống khác); "Lungs" · "Phổi" (mềm xốp, xương sườn che chở, căng lên khi hít vào); "Food and air" · "Thức ăn và không khí" (bụng nhấp nhô vì một cơ dưới phổi).<br>Chơi: "Help the air get to the lungs" · "Giúp không khí đi tới phổi". Ba nhóm bắt buộc: "Lối vào" (mũi, miệng), "Ống dẫn khí" (khí quản), "Nơi không khí tới" (phổi). Nhóm `limit` "Not on the air path" · "Không phải đường của không khí": thực quản, dạ dày, tim, xương sườn. |
 | 3 · Breathing and exercise · Thở khi chạy nhảy (`apply`)<br>`tho-khi-chay-nhay` | I can say why I breathe faster when I run.<br>Em giải thích được vì sao khi chạy nhảy, em thở nhanh hơn. | 1. When you run and jump, you breathe faster. · Khi em chạy nhảy, em thở nhanh hơn.<br>2. When you rest, your breathing slows down again. · Khi em nghỉ, hơi thở chậm lại như cũ.<br>3. Working muscles need more oxygen, so you breathe faster. · Cơ bắp khi vận động cần nhiều ô-xi hơn, nên em thở nhanh hơn. | exercise, muscle, blood · heart, breath | `only_lungs_need_oxygen` (câu sáu, Na nói đúng).<br>Học: bốn ô. "Faster" · "Nhanh hơn" (nhảy dây, đá cầu, chạy thi; tim cũng đập nhanh hơn); "Rest" · "Nghỉ ngơi" (vài phút sau hơi thở chậm lại; thấy khó thở thì báo người lớn); "Muscles" · "Cơ bắp" (máu mang ô-xi tới chân); "Count" · "Thử đếm" (đếm số lần thở trong một phút, trước và sau khi nhảy, đếm lại đúng cách cũ).<br>Chơi: "Pick three games that make you breathe fast" · "Chọn ba trò chơi làm em thở nhanh". Ba nhóm bắt buộc: "Trò nhảy" (nhảy dây, nhảy lò cò), "Trò đá" (đá cầu, đá bóng), "Trò chạy" (chạy thi, chạy tiếp sức). Nhóm `limit` "Not moving much" · "Không vận động nhiều": đọc truyện, tô màu, câu cá. |
-| 4 · Keeping lungs healthy · Giữ phổi khoẻ: khói bụi, khói thuốc, khẩu trang (`review`)<br>`giu-phoi-khoe` | I can name ways to keep my lungs healthy.<br>Em kể được những cách giữ cho phổi khoẻ. | 1. Dust and smoke in the air can hurt your lungs. · Bụi và khói trong không khí có thể làm hại phổi.<br>2. A mask helps stop dust going into your nose. · Khẩu trang giúp ngăn bụi đi vào mũi.<br>3. Some dust is too tiny to see. · Có loại bụi nhỏ tới mức mắt không nhìn thấy. | dust, smoke, mask · fresh air, healthy | `clear_air_is_clean` (câu sáu, Na chưa đúng). Ôn trộn: Khởi động ôn bài ba (w1), bài hai (w2, `air_goes_to_belly`, không gắn key), *Núi lửa* (w3); Quiz q2 ôn bài một (ô-xi), q5 ôn bài hai (đường đi của không khí).<br>Học: bốn ô. "Dust" · "Bụi" (đường đông xe, công trường, ngày hanh khô); "Smoke" · "Khói" (đốt rơm rạ, bếp than tổ ong, khói thuốc lá ở gần; tránh ra chỗ thoáng); "Mask" · "Khẩu trang" (khi ngồi sau xe máy, che kín mũi và miệng); "Tiny dust" · "Bụi mịn" (nhỏ hơn sợi tóc rất nhiều, trời trông trong vẫn có thể có).<br>Chơi: "Pick three ways to keep your lungs healthy" · "Chọn ba cách giữ cho phổi khoẻ". Ba nhóm bắt buộc: "Keep dust away" · "Tránh bụi" (đeo khẩu trang, lau bụi bằng khăn ẩm), "Không khí trong lành" (công viên nhiều cây, cánh đồng lúa), "Vận động" (nhảy dây, đá bóng). Nhóm `limit` "Not good for lungs" · "Không tốt cho phổi": khói rơm rạ, khói thuốc lá, bếp than tổ ong. |
+| 4 · Different ways animals breathe · Mỗi loài thở một kiểu: phổi, mang, da (`review`)<br>`moi-loai-tho-mot-kieu` *(SK-063, bài mới)* | I can say how different animals breathe.<br>Em kể được các con vật khác nhau thở bằng cách nào. | 1. Fish use gills to take oxygen from water. · Cá dùng mang để lấy khí ô-xi trong nước.<br>2. Frogs breathe with lungs and through their wet skin. · Ếch thở bằng phổi, và thở cả qua làn da ẩm.<br>3. Insects breathe through tiny holes along their body. · Côn trùng thở qua những lỗ rất nhỏ dọc thân. | insect, breathing holes, skin · gills, earthworm | `all_animals_have_lungs` (câu sáu, Na chưa đúng: "An ant breathes with tiny lungs, just like me."). Ôn trộn: Khởi động ôn bài ba (w1), bài hai (w2, câu "Em nghĩ sao?" `air_goes_to_belly`, không gắn key), *Bề mặt Trái Đất* bài một (w3, nước phủ phần lớn Trái Đất).<br>Học: bốn ô. "Gills" · "Mang" (ô đầu nhắc lại "cá thở bằng mang" của Explorer #1 bài 4 và bài một, rồi đào sâu: nước vào miệng, qua mang, ra hai bên đầu; cá mập, cua cũng có mang); "Wet skin" · "Da ẩm" (ếch, giun đất; nòng nọc lúc đầu thở bằng mang); "Tiny holes" · "Lỗ thở nhỏ" (côn trùng không có mũi, không có phổi; sâu bướm); "Oxygen for all" · "Con nào cũng cần ô-xi" (ô tổng kết cả chủ đề).<br>Chơi: "Pick three animals that breathe in different ways" · "Chọn ba con vật thở theo ba cách khác nhau". Ba nhóm bắt buộc: "Mang" (cá vàng, cua), "Da ẩm" (ếch, giun đất), "Lỗ thở nhỏ" (kiến, châu chấu). Nhóm `limit` "Only lungs" · "Chỉ thở bằng phổi": cá voi, rùa biển (sống dưới nước mà thở bằng phổi). |
+| ~~4 · Keeping lungs healthy · Giữ phổi khoẻ: khói bụi, khói thuốc, khẩu trang (`review`)<br>`giu-phoi-khoe`~~ *(lưu kho SK-062; giữ hàng để đối chiếu)* | I can name ways to keep my lungs healthy.<br>Em kể được những cách giữ cho phổi khoẻ. | 1. Dust and smoke in the air can hurt your lungs. · Bụi và khói trong không khí có thể làm hại phổi.<br>2. A mask helps stop dust going into your nose. · Khẩu trang giúp ngăn bụi đi vào mũi.<br>3. Some dust is too tiny to see. · Có loại bụi nhỏ tới mức mắt không nhìn thấy. | dust, smoke, mask · fresh air, healthy | `clear_air_is_clean` (câu sáu, Na chưa đúng). Ôn trộn: Khởi động ôn bài ba (w1), bài hai (w2, `air_goes_to_belly`, không gắn key), *Núi lửa* (w3); Quiz q2 ôn bài một (ô-xi), q5 ôn bài hai (đường đi của không khí).<br>Học: bốn ô. "Dust" · "Bụi" (đường đông xe, công trường, ngày hanh khô); "Smoke" · "Khói" (đốt rơm rạ, bếp than tổ ong, khói thuốc lá ở gần; tránh ra chỗ thoáng); "Mask" · "Khẩu trang" (khi ngồi sau xe máy, che kín mũi và miệng); "Tiny dust" · "Bụi mịn" (nhỏ hơn sợi tóc rất nhiều, trời trông trong vẫn có thể có).<br>Chơi: "Pick three ways to keep your lungs healthy" · "Chọn ba cách giữ cho phổi khoẻ". Ba nhóm bắt buộc: "Keep dust away" · "Tránh bụi" (đeo khẩu trang, lau bụi bằng khăn ẩm), "Không khí trong lành" (công viên nhiều cây, cánh đồng lúa), "Vận động" (nhảy dây, đá bóng). Nhóm `limit` "Not good for lungs" · "Không tốt cho phổi": khói rơm rạ, khói thuốc lá, bếp than tổ ong. |
 
-- **Vì sao thứ tự này:** bài một trả lời "vì sao" ở mức cơ thể cần ô-xi; bài hai cho thấy không khí đi đường nào; bài ba vận dụng cả hai (chạy nhảy thì cơ bắp cần thêm ô-xi, nên thở nhanh), có kỹ năng đếm và so sánh; bài bốn nối mọi bài trước: bụi và khói theo đúng đường của bài hai vào phổi, chạy nhảy (bài ba) thì hít vào nhiều không khí hơn, nên chọn chỗ không khí sạch. Bốn bài đúng tên và thứ tự ở `syllabus-lessons.md`; biên tập không đề xuất đổi.
+- **Vì sao thứ tự này:** bài một trả lời "vì sao" ở mức cơ thể cần ô-xi; bài hai cho thấy không khí đi đường nào; bài ba vận dụng cả hai (chạy nhảy thì cơ bắp cần thêm ô-xi, nên thở nhanh), có kỹ năng đếm và so sánh; bài bốn (SK-063) mở rộng ra con vật: con nào cũng cần ô-xi (bài một), nhưng không phải con nào cũng có mũi, khí quản, phổi như bài hai; mang, da, lỗ thở là ba cách khác. Bài bốn nối ý "cả cá cũng thở" của bài một và thẻ cá voi. Thứ tự và tên bài theo SK-062 bảng 1b.
 - **Từ vựng** theo luật Discoverer: ba từ `core` mỗi bài, tổng bốn đến năm từ; chỉ từ `core` vào `word_list`.
-- **Không lặp *Não bộ và giác quan* (SK-037, soạn song song):** bài hai dạy mũi là lối vào của không khí, không dạy mũi ngửi mùi (giác quan). Bài bốn không nói mũ bảo hiểm (bài bốn của SK-037); câu q1 bài bốn dùng mũ vải và áo mưa làm lựa chọn sai. Chủ đề này không nói não, dây thần kinh.
+- **Không lặp *Não bộ và giác quan* (SK-037, soạn song song):** bài hai dạy mũi là lối vào của không khí, không dạy mũi ngửi mùi (giác quan). Chủ đề này không nói não, dây thần kinh. SK-063: bài bốn mới *Hô hấp* (cách con vật thở) và bài bốn mới *Não bộ* (*Giác quan của con vật*) cùng nói con vật nhưng khác ý: bên này thở bằng gì, bên kia cảm nhận bằng gì. Kiến có ở cả hai (bên này thở qua lỗ thở, bên kia ngửi bằng râu); câu w2 bài bốn *Não bộ* ôn ý chính ba của bài bốn bên này.
+- **Không lặp Explorer (bản rà 20/11 mục 8.1):** Explorer #1 bài 4 (*Cá và lưỡng cư*) đã dạy "cá thở dưới nước bằng mang" ở mức thấy. Bài bốn coi đó là ý ôn (ô đầu nhắc một câu), rồi đào sâu. Không dạy lại phân nhóm lưỡng cư.
 
 **Tên gọi thống nhất cả chủ đề** (nháp AI). Đổi một tên thì đổi đồng bộ bốn bài và file này.
 
@@ -139,7 +152,12 @@ note: Thêm để người duyệt thấy ý này nằm ở đâu, nhưng không
 | tim | heart | tim | Chỉ nói "tim bơm máu", "tim đập nhanh hơn". |
 | máu | blood | máu | Hình không có máu chảy; sơ đồ mạch máu nét mềm (từ `blood`, bài ba). |
 | cơ bắp | muscle, muscles | cơ bắp | |
-| mang cá | gills | mang | "Cá thở dưới nước bằng mang." |
+| mang cá | gills | mang | "Cá thở dưới nước bằng mang." Bài bốn (SK-063): "Cá dùng mang để lấy khí ô-xi trong nước."; từ `extra` ôn. |
+| lỗ thở | breathing holes | lỗ thở; "những lỗ rất nhỏ" trong câu | SK-063, từ `core` bài bốn. Không dùng "spiracles", "ống khí" trong chữ cho trẻ ("thin tubes" · "những ống nhỏ" chỉ ở ví dụ). [CẦN KIỂM] tên theo sách Sinh học. |
+| côn trùng | insect, insects | côn trùng | SK-063, từ `core` bài bốn. |
+| da · da ẩm | skin · wet skin | da · làn da ẩm | SK-063, từ `core` bài bốn. Không viết "da ướt"; nhãn nhóm "Da ẩm". |
+| giun đất · nòng nọc · sâu bướm | earthworm · tadpole · caterpillar | giun đất · nòng nọc · sâu bướm | SK-063, bài bốn. |
+| cá thòi lòi | mudskipper | cá thòi lòi | SK-063, thẻ thưởng bài bốn. |
 | vận động · tập thể dục | exercise; run and jump; move | vận động; chạy nhảy | Tiêu đề bài ba giữ "Thở khi chạy nhảy". |
 | nghỉ ngơi | rest | nghỉ ngơi; nghỉ | |
 | bụi · bụi mịn | dust · tiny dust | bụi · bụi mịn | Không đưa "PM2.5" vào chữ cho trẻ. |
@@ -166,7 +184,8 @@ note: Thêm để người duyệt thấy ý này nằm ở đâu, nhưng không
    - Ảnh chụp: chỉ thấy tay, chân, hoặc dáng ở xa, ngược sáng, quay lưng.
    - Hình vẽ có trẻ (Mai, Lan, Nam): vẽ từ phía sau hoặc nghiêng, không vẽ nét mặt.
    - Thợ lặn chụp từ phía sau dưới nước (ảnh NOAA, public domain), mặt nạ che mặt.
-4. **Khói thuốc:** không có người hút thuốc trong hình, không thấy tay cầm điếu thuốc, không thấy bao thuốc hay nhãn hiệu. Chỉ một hình: điếu thuốc đang cháy trên gạt tàn, khói mỏng (món bẫy ở phần Chơi bài bốn).
+4. **Khói thuốc:** không có người hút thuốc trong hình, không thấy tay cầm điếu thuốc, không thấy bao thuốc hay nhãn hiệu. Chỉ một hình: điếu thuốc đang cháy trên gạt tàn, khói mỏng (món bẫy ở phần Chơi bài bốn cũ, nay lưu kho; bài bốn mới SK-063 không có hình khói, bụi).
+4b. **Con vật ở bài bốn mới (SK-063):** toàn ảnh chụp thật, phần lớn là hình gốc ở chủ đề khác (danh sách ở bảng Hình dùng chung). Không cá chết, cá trên thớt, máu; cá mập không há miệng thấy răng; sâu bướm không phải loài có lông độc. Kệ Chơi tám món toàn ảnh chụp; mỗi câu một kiểu hình.
 5. **Đường phố Việt Nam** (bụi, xe máy): chụp từ trên cao hoặc từ xa, xe nhỏ, không đọc được biển số, không nhận ra mặt người, không có biển hiệu, quảng cáo, chữ. Không có ảnh hợp lệ thì designer vẽ (`[hình vẽ]`), và đổi cả các lựa chọn cùng câu sang hình vẽ.
 6. **Không lộ đáp án:**
    - hình câu hỏi tả tình huống, không tả đáp án hay bằng chứng của gợi ý (ví dụ câu q5 bài một hỏi kính lạnh sẽ ra sao: hình câu hỏi là kính còn trong);
@@ -207,6 +226,11 @@ note: Thêm để người duyệt thấy ý này nằm ở đâu, nhưng không
 | `tho-khi-chay-nhay/tray_ball`: quả bóng trên sân cỏ | 3 | 4 (tray_ball, từ `healthy`) |
 | `tho-khi-chay-nhay/q3_chess`, `q3_hammock`: bàn cờ vua, cái võng | 3 | 4 (w1) |
 | `tho-khi-chay-nhay/q1`: sân trường vắng | 3 | 3 (q3); 4 (w1) |
+| `vi-sao-ta-phai-tho/q2_gills`: cận mang cá | 1 | 4 mới (ô `explore_gills`, thẻ q2_gills; SK-063) |
+| `vi-sao-ta-phai-tho/whale`: cá voi thở trên mặt biển | 1 | 4 mới (ô `explore_all`, món tray_whale; SK-063) |
+| `vi-sao-ta-phai-tho/tray_shrimp`, `q4`, `tray_sparrow`, `w1` | 1 | 4 mới (q3_shrimp, hình câu q3); *Não bộ* bài một (w3_sparrow, hình câu w3; SK-063) |
+| `moi-loai-tho-mot-kieu/explore_skin`, `explore_holes`, `q3_shark` (ảnh mới SK-063) | 4 mới | 4 mới (q4, thẻ q2_holes, từ `skin`, `breathing_holes`, `gills`) |
+| Hình của chủ đề khác dùng ở bài bốn mới (SK-063) | — | `khung-long/trai-dat-rat-lau-ve-truoc/tray_frog`, `tray_dragonfly`; `be-mat-trai-dat/dat-va-nuoc-tren-trai-dat/explore_land`, `tray_sea`, `q5_same`, `tray_pond`; `be-mat-trai-dat/dong-dat-va-song-than/w2`, `q2`; Explorer `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha/tray_goldfish`, `con-trung-va-con-vat-nhieu-chan/tray_ant`, `explore_crabs`, `explore_insects`, `con-vat-an-gi/q1_worm`, `ca-va-luong-cu/explore_tadpoles`, `noi-song-tren-trai-dat/bien-va-dai-duong/tray_sea_turtle`, `sa-mac/explore_sahara` |
 
 **Đáp án Đúng/Sai** (rút kinh nghiệm SK-031 N1: không theo một kiểu; đã đối chiếu `answer` của bốn bài)
 
@@ -221,15 +245,17 @@ note: Thêm để người duyệt thấy ý này nằm ở đâu, nhưng không
 | 3 | w2 "Only animals on land need to breathe." | Sai |
 | 3 | q5 "After a race, your breathing stays fast all day." | Sai |
 | 3 | q6 `only_lungs_need_oxygen` | Đúng |
-| 4 | w2 "When we breathe in, the air goes into our belly." | Sai |
-| 4 | w3 "Volcanoes can throw ash high into the sky." (ôn *Núi lửa*) | Đúng |
-| 4 | q6 `clear_air_is_clean` | Sai |
+| 4 (mới, SK-063) | w2 "When we breathe in, the air goes into our belly." | Sai |
+| 4 (mới, SK-063) | q1 "Frogs can breathe through their skin." | Đúng |
+| 4 (mới, SK-063) | q6 `all_animals_have_lungs` ("An ant breathes with tiny lungs, just like me.") | Sai |
 
-Sáu câu Đúng, sáu câu Sai. Câu sáu là Sai, Đúng, Đúng, Sai. Trong mỗi bài có cả Đúng lẫn Sai. Câu `true_false` thêm sau này thì giữ cân bằng này.
+Sáu câu Đúng, sáu câu Sai. Câu sáu là Sai, Đúng, Đúng, Sai. Trong mỗi bài có cả Đúng lẫn Sai. Câu `true_false` thêm sau này thì giữ cân bằng này. (Bài bốn cũ, lưu kho: w2 Sai, w3 "Volcanoes can throw ash high into the sky." Đúng, q6 `clear_air_is_clean` Sai; bài mới giữ đúng số câu Đúng, Sai.)
 
 **Vị trí đáp án đúng:** hết hiệu lực 15/11 (SK-047, app xáo lựa chọn). Bảng cân vị trí bằng tay đã bỏ; thứ tự `####` trong file không còn là thứ tự trên màn.
 
-**Câu `multi_choice` (SK-047, 15/11):** trong chủ đề, không số đáp án đúng nào chiếm quá một nửa số câu MC (luật `multi_choice_correct_spread`). Bốn câu: bài 1 q3 hai đúng, bài 2 q4 hai đúng, bài 3 q3 một đúng, bài 4 q3 ba đúng. Câu hướng dẫn giữ "Pick all the right answers.", không báo số.
+**Câu `multi_choice` (SK-047, 15/11):** trong chủ đề, không số đáp án đúng nào chiếm quá một nửa số câu MC (luật `multi_choice_correct_spread`). Bốn câu: bài 1 q3 hai đúng, bài 2 q4 hai đúng, bài 3 q3 một đúng, bài 4 q3 ba đúng (bài bốn mới SK-063: "Which animals breathe with gills?", cá mập, tôm, nòng nọc đúng, rùa biển sai). Câu hướng dẫn giữ "Pick all the right answers.", không báo số.
+
+**Câu Từ mới (SK-047):** câu `fill_blank_bank` ở Quiz điền một từ `core` của chính bài. Bài bốn mới: "breathing holes" (q2).
 
 **Khi soạn bốn bài** (áp cho cả bốn bài; rút kinh nghiệm SK-031, SK-032, SK-033)
 
@@ -248,21 +274,24 @@ Sáu câu Đúng, sáu câu Sai. Câu sáu là Sai, Đúng, Đúng, Sai. Trong m
   | 1 | `prior_knowledge`, `single_choice`: vật nào chứa đầy không khí (bóng bay, cốc nước, hòn đá) | `khung-long/vi-sao-khung-long-bien-mat`, `true_false`: "Some kinds of animals lived on and still live today." (Đúng; đúng chữ câu của ô Sống sót) | không có |
   | 2 | `ho-hap/vi-sao-ta-phai-tho`, `single_choice`: con nào thở bằng mang (mèo, chim sẻ, cá chép) | `ho-hap/vi-sao-ta-phai-tho`, `true_false`: "The air you breathe out is warm and wet." (Đúng) | không có |
   | 3 | `ho-hap/duong-di-cua-khong-khi`, `single_choice`: bộ phận nào làm ấm và làm sạch không khí (phổi, mũi, khí quản) | `ho-hap/vi-sao-ta-phai-tho`, `true_false`: "Only animals on land need to breathe." (Sai) | không có |
-  | 4 | `ho-hap/tho-khi-chay-nhay`, `single_choice`: việc nào làm em thở nhanh nhất (đi bộ, cờ vua, nằm võng, nhảy dây) | `ho-hap/duong-di-cua-khong-khi`, `true_false`: "When we breathe in, the air goes into our belly." (Sai; câu "Em nghĩ sao?" của bài một, không gắn key) | `be-mat-trai-dat/nui-lua`, `true_false`: "Volcanoes can throw ash high into the sky." (Đúng; khoảng một tháng trước) |
+  | 4 (mới, SK-063) | `ho-hap/tho-khi-chay-nhay`, `single_choice`: việc nào làm em thở nhanh nhất (cờ vua, nằm võng, nhảy dây); một ngày | `ho-hap/duong-di-cua-khong-khi`, `true_false`: "When we breathe in, the air goes into our belly." (Sai; câu "Em nghĩ sao?" của bài một, không gắn key); hai, ba ngày | `be-mat-trai-dat/dat-va-nuoc-tren-trai-dat`, `single_choice`: "Does Earth have more land or more water?" (nhiều nước hơn; giải thích nối sang con vật thở dưới nước); mốc xa nhất, khoảng hai tới bốn tuần |
+
+  Bài bốn cũ (lưu kho) có w3 ôn *Núi lửa* (tro, nối sang bụi). Bài mới đổi w3 sang *Bề mặt Trái Đất* bài một (nước, nối sang con vật dưới nước) và dùng `single_choice`, để bảng Đúng/Sai giữ sáu, sáu.
 
 - **Câu "Em nghĩ sao?"** (đề xuất schema v1.1 `think_first`, như hai chủ đề trước): bài một hỏi "When you breathe in, the air goes into your belly. What do you think?" · "Khi em hít vào, không khí đi vào bụng. Em nghĩ sao?". Bài bốn hỏi lại ở w2, dạng `true_false`, đáp án Sai.
 - **Câu sáu, lời Na** (mỗi câu EN tối đa mười từ):
   - Bài một: "I breathe out the same air I breathe in." · "Không khí mình thở ra y hệt không khí mình hít vào." (Na chưa đúng). Hình: chiếc chong chóng.
   - Bài hai: "My belly moves out, but air fills my lungs." · "Bụng mình phình ra, nhưng không khí thì đi vào phổi." (Na nói đúng; chín từ, rút gọn theo rà chữ tester 10/11 n3). Hình: bạn nhỏ nằm ngửa, gấu bông nhấp nhô trên bụng.
   - Bài ba: "Running legs need more oxygen, so I breathe faster." · "Khi chạy, chân cần thêm ô-xi, nên mình thở nhanh hơn." (Na nói đúng; một câu, rút theo ngân sách A2 ngày 14/11). Hình: bóng mấy bạn đá bóng lúc hoàng hôn.
-  - Bài bốn: "The air looks clear today, so it has no dust." · "Trời trông thật trong, vậy không khí không có bụi." (Na chưa đúng; một câu, rút theo ngân sách A2 ngày 14/11). Hình: trời xanh trong trên những mái nhà.
+  - Bài bốn mới (SK-063): "An ant breathes with tiny lungs, just like me." · "Con kiến thở bằng phổi tí hon, giống như mình." (Na chưa đúng; chín từ EN). Hình: con kiến trên lá (Explorer `con-trung-va-con-vat-nhieu-chan/tray_ant`). Bài bốn cũ (lưu kho): "The air looks clear today, so it has no dust." (Na chưa đúng).
 - **Thẻ thưởng:** bộ thẻ mới `set: breathing`. Cần ios-dev thêm khoá `collectible.set.breathing` (đề xuất "Breathing cards" · "Thẻ hô hấp"); chưa có thì app hiện tên chung "Thẻ". Mỗi bài một thẻ, số liệu cần kiểm:
   - bài một: "Whale" · "Cá voi", "Whales live in the sea, but they breathe air." [CẦN KIỂM];
   - bài hai: "Elephant" · "Con voi", vòi là mũi, voi bơi giơ vòi lên để thở [CẦN KIỂM];
   - bài ba: "Busy lungs" · "Lá phổi chăm chỉ", "You breathe more than 20,000 times every day." [CẦN KIỂM];
-  - bài bốn: "Banyan tree" · "Cây đa", cây nhả ô-xi, lá giữ lại một ít bụi [CẦN KIỂM].
+  - bài bốn mới (SK-063): "Mudskipper" · "Cá thòi lòi" (`mudskipper`), "A mudskipper is a fish that walks on mud. It breathes through its wet skin, too." [CẦN KIỂM]. Thẻ bài bốn cũ (lưu kho): "Banyan tree" · "Cây đa".
 
 **An toàn và nhạy cảm**
+- **SK-063:** bài bốn mới không có câu an toàn, sức khoẻ (G3). Các dòng nói khói thuốc, khẩu trang, ngày nhiều khói bụi dưới đây áp cho bài bốn cũ (lưu kho); giữ để người duyệt đối chiếu.
 - **Không thay lời khuyên của bác sĩ.** Chủ đề không nói về bệnh (hen suyễn, viêm phổi), thuốc, hay cách chữa. Câu duy nhất gần với sức khoẻ cá nhân là ví dụ ở ô "Nghỉ ngơi" bài ba: "If it is hard to breathe, tell a grown-up." · "Thấy khó thở thì báo ngay cho người lớn." [CẦN KIỂM, chuyên môn y khoa duyệt]. Bé bị hen suyễn có thể thở khó khi chạy; câu này không nói "thở nhanh là bình thường" cho mọi trường hợp.
 - **Không cảnh bệnh tật đáng sợ:** không phổi đen, không phổi bệnh, không ống thở, không bệnh viện, không người ho. Hình Lan ngạt mũi (bài hai q3) chỉ là bạn nhỏ cầm khăn tay, không ốm nặng.
 - **Khói thuốc nói nhẹ:** chỉ ở bài bốn, một ví dụ ở ô Học và một món bẫy ở phần Chơi. Không có câu hỏi riêng về thuốc lá, không chê người hút, không nói "bố hút thuốc là xấu". Lời khuyên cho bé là việc bé tự làm được: tránh ra chỗ thoáng. Không nói tác hại cụ thể (ung thư) với trẻ bảy đến chín tuổi.
@@ -279,7 +308,7 @@ Sáu câu Đúng, sáu câu Sai. Câu sáu là Sai, Đúng, Đúng, Sai. Trong m
 - ***Hệ tiêu hoá* (Discoverer số mười hai):** thực quản, dạ dày. Bài hai chủ đề này chỉ nói "thức ăn đi ống khác, xuống dạ dày".
 - ***Giữ gìn sức khoẻ* (Scientist số mười hai):** thuốc lá và chất gây nghiện (phụ huynh bật tắt).
 - ***Cây làm gì và cần gì* (Discoverer số mười):** cây nhả khí ô-xi. Chủ đề này chỉ nói ở thẻ thưởng bài bốn.
-- ***Sinh vật và môi trường* (Discoverer số mười sáu):** mang cá, cách các con vật khác nhau thở.
+- ~~***Sinh vật và môi trường* (Discoverer số mười sáu):** mang cá, cách các con vật khác nhau thở.~~ SK-063: cách các con vật khác nhau thở nay dạy ở bài bốn chủ đề này (mức biết). Lộ trình 22/11 không còn chủ đề số mười sáu; phân loại động vật để Scientist (bản rà 20/11 mục 8.3).
 
 **Đề xuất cho người khác** (biên tập không sửa vùng này)
 - **PM, phiên chính:** `level: 3` cho `new-breathing` đã gắn vào `content/syllabus.json` (main session 10/11, tester n12). Chạy `ids` cho bài một trước ba bài kia (đã chạy).
@@ -289,5 +318,9 @@ Sáu câu Đúng, sáu câu Sai. Câu sáu là Sai, Đúng, Đúng, Sai. Trong m
 
 **Còn mở** (chờ Duy hoặc PM)
 1. **Mức của chủ đề:** đã chốt Mức 3 (main session 10/11 gắn `level: 3` vào `content/syllabus.json`).
-2. **Chữ có thể nhạy cảm, chờ Duy xem:** món bẫy "Khói thuốc lá" ở phần Chơi bài bốn (thay được bằng "Burning rubbish" · "Đốt rác"); món "Bếp than tổ ong" (nhiều gia đình còn dùng; thay được bằng "Đốt rác"); ví dụ "If it is hard to breathe, tell a grown-up." ở bài ba (chờ chuyên môn y khoa).
+2. **Chữ có thể nhạy cảm, chờ Duy xem:** ví dụ "If it is hard to breathe, tell a grown-up." ở bài ba (chờ chuyên môn y khoa). Hai món "Khói thuốc lá", "Bếp than tổ ong" thuộc bài bốn cũ, nay lưu kho (SK-062): không còn chờ.
 3. **Tên "ô-xi" hay "oxygen" trong chữ VI** (mục Nguồn).
+4. **SK-063, bài bốn mới:**
+   - nhãn nhóm `limit` "Only lungs" · "Chỉ thở bằng phổi" khác dạng "Not …" của ba bài trước (vì ếch cũng có phổi); nhờ tester xem trên máy bé có hiểu nhầm là điều phải chọn không;
+   - mọi `[CẦN KIỂM]` của bài (mang, da ếch, lỗ thở, nòng nọc, cua, rùa biển, cá thòi lòi) chờ người chuyên môn;
+   - `order: 4` trùng bài lưu kho `04-giu-phoi-khoe.md`: nếu máy báo trùng, PM chọn phương án dự phòng ở SK-063 mục A.

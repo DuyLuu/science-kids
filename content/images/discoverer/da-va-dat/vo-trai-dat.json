@@ -1,0 +1,380 @@
+{
+  "note": "SK-063 (designer, agent) 22/11: bài 13 mới. Năm hình giấy cắt style E theo brief (explore_under_feet, ba lựa chọn q4, thẻ mountain_roots_card), ba hình vẽ q5 (trứng, cam, dưa hấu, cùng nét giấy cắt), ảnh chụp cho kệ Chơi, đáy biển, tàu; hình ghép explore_thick_thin. Mỗi câu một kiểu hình.",
+  "images": {
+    "w1": {
+      "same_as": "tray.tray_road_cut",
+      "lesson": "da-va-dat/duoi-lop-dat-la-gi"
+    },
+    "w1.w1_bedrock": {
+      "same_as": "q1.q1_bedrock",
+      "lesson": "da-va-dat/duoi-lop-dat-la-gi"
+    },
+    "w1.w1_topsoil": {
+      "same_as": "q1.q1_topsoil",
+      "lesson": "da-va-dat/duoi-lop-dat-la-gi"
+    },
+    "w1.w1_subsoil": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Soil_Health_NR_03_(27294448529).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/84/Soil_Health_NR_03_%2827294448529%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Soil Health NR 03 (27294448529)",
+      "author": "USDA NRCS Montana",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Soil_Health_NR_03_(27294448529).jpg",
+      "crop": {
+        "left": 0.0,
+        "top": 0.3,
+        "width": 0.5,
+        "height": 0.302
+      },
+      "note": "Cùng ảnh q4_subsoil của bài duoi-lop-dat-la-gi (brief: dùng lại), cắt 5:2 cho thẻ ba lựa chọn (bản vuông lệch khung 5:2 quá ×2,2)."
+    },
+    "w2": {
+      "same_as": "w2",
+      "lesson": "be-mat-trai-dat/ben-trong-trai-dat"
+    },
+    "w3": {
+      "same_as": "q4.q4_slope",
+      "lesson": "be-mat-trai-dat/nui-lua"
+    },
+    "w3.w3_basalt": {
+      "same_as": "tray.tray_dark_rock",
+      "lesson": "be-mat-trai-dat/nui-lua"
+    },
+    "w3.w3_sandstone": {
+      "same_as": "tray.tray_sandstone",
+      "lesson": "da-va-dat/nhin-ky-cac-loai-da"
+    },
+    "w3.w3_marble": {
+      "same_as": "vocab.marble",
+      "lesson": "da-va-dat/da-nao-cung-hon"
+    },
+    "learn.explore.explore_under_feet": {
+      "own": {
+        "file": "content/images/own/da-va-dat/vo-trai-dat.learn.explore.explore_under_feet.jpg",
+        "method": "drawn"
+      },
+      "title": "A slice of ground, mostly rock under a thin soil",
+      "note": "Designer (agent) 22/11 vẽ giấy cắt style E bằng SVG (Duy cho phép 20/11, bản rà 20/11 mục 6 câu 3c; SK-063 mục E): mảng giấy chồng lớp, bóng paperE nướng sẵn, không nét viền, không gradient, không chữ, không số, không mũi tên, không châu lục, bản đồ, bờ biển. Nguồn SVG: design/illustrations/da-va-dat/vo-trai-dat.learn.explore.explore_under_feet.svg. Mặt cắt khoảnh đất nhìn thẳng: dải cỏ mỏng, dải đất nâu sẫm mỏng, dải đá vỏ Trái Đất nâu (#6F4C2C, mảng đá xám nâu) dày chiếm gần hết hình, dưới đáy hé dải manti đỏ son (như đá nóng, không chảy, không sủi bọt). Trên mặt đất: bạn nhỏ quay lưng (chỉ thấy dáng, tóc, áo đỏ son) đứng cạnh một cái cây. Cùng màu đá gốc của bài 12 và vỏ của Bên trong Trái Đất. 1024×1024."
+    },
+    "learn.explore.explore_eggshell": {
+      "same_as": "learn.explore.explore_crust",
+      "lesson": "be-mat-trai-dat/ben-trong-trai-dat"
+    },
+    "learn.explore.explore_thick_thin": {
+      "composed": {
+        "file": "content/images/composed/da-va-dat/vo-trai-dat.learn.explore.explore_thick_thin.jpg",
+        "parts": [
+          {
+            "same_as": "tray.tray_himalaya"
+          },
+          {
+            "same_as": "tray.tray_deep_ocean"
+          }
+        ]
+      },
+      "title": "High mountains next to a deep ocean",
+      "note": "Designer (agent) 22/11 ghép theo brief [sơ đồ ghép ảnh]: hai ảnh cạnh nhau cùng cỡ (thẻ dọc 440×640, bo góc, bóng giấy) trên nền giấy #FBF6EA: trái dãy núi phủ tuyết tray_himalaya, phải đại dương không thấy bờ tray_deep_ocean. Không chữ, không mũi tên, không bản đồ. 1024×1024; khung dọc của ô Học (0,8–0,89) chỉ cắt lề giấy hai bên. Ghép bằng scratchpad/draw/compose.mjs."
+    },
+    "learn.explore.explore_deep_hole": {
+      "same_as": "reward.deep_hole",
+      "lesson": "be-mat-trai-dat/ben-trong-trai-dat"
+    },
+    "tray.tray_himalaya": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Himalayas,_Cholatse,_Nepal.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/68/Himalayas%2C_Cholatse%2C_Nepal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Himalayas, Cholatse, Nepal",
+      "author": "Vyacheslav Argenberg",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "crop": {
+        "left": 0.333,
+        "top": 0.0,
+        "width": 0.666,
+        "height": 1.0
+      },
+      "note": "Designer (agent) 22/11: dãy Hy-ma-lay-a (vùng núi Cholatse, Nepal) phủ tuyết, trời xanh, chụp xa; không người, lều, cờ. Cắt vuông lấy đỉnh lớn."
+    },
+    "tray.tray_moon": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Apollo_15_St._2_boulder.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Apollo_15_St._2_boulder.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Apollo 15 St. 2 boulder",
+      "author": "NASA",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Apollo_15_St._2_boulder.jpg",
+      "crop": {
+        "left": 0.02,
+        "top": 0.22,
+        "width": 0.7,
+        "height": 0.7
+      },
+      "note": "Designer (agent) 22/11: mặt đất Mặt Trăng xám đầy đá với một tảng đá lớn (Apollo 15, ảnh NASA, phạm vi công cộng); cắt vuông bỏ que đo màu ở mép phải; không nhà du hành, cờ, xe, logo. (Ảnh Apollo 14 nhỏ 904 px bị Commons trả HTTP 429 khi tải gốc nên đổi.)"
+    },
+    "tray.tray_plain": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ruts_and_swales_with_curved_prairie_horizon_on_private_land_near_the_Cimarron_National_Grassland_(f640b4aeb8354a1a9561ce0e74d4d4a8).JPG",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Ruts_and_swales_with_curved_prairie_horizon_on_private_land_near_the_Cimarron_National_Grassland_%28f640b4aeb8354a1a9561ce0e74d4d4a8%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Ruts and swales with curved prairie horizon on private land near the Cimarron National Grassland",
+      "author": "National Trails Office ( US National Park Service )",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Ruts_and_swales_with_curved_prairie_horizon_on_private_land_near_the_Cimarron_National_Grassland_(f640b4aeb8354a1a9561ce0e74d4d4a8).JPG",
+      "crop": {
+        "left": 0.219,
+        "top": 0.0,
+        "width": 0.562,
+        "height": 1.0
+      },
+      "note": "Designer (agent) 22/11: đồng cỏ phẳng rộng tới chân trời (Comanche National Grassland, Colorado; ảnh National Trails Office, phạm vi công cộng); không núi, không biển, không người, nhà, dây điện. Cắt vuông."
+    },
+    "tray.tray_deep_ocean": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Pacific_Ocean_-_panoramio_-_---%3DXEON%3D---_(1).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/86/Pacific_Ocean_-_panoramio_-_---%3DXEON%3D---_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Pacific Ocean - panoramio - ---=XEON=--- (1)",
+      "author": "---=XEON=---",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "crop": {
+        "left": 0.125,
+        "top": 0.0,
+        "width": 0.75,
+        "height": 1.0
+      },
+      "note": "Designer (agent) 22/11: mặt Thái Bình Dương xanh thẫm tới chân trời, không đất liền, đảo hay thuyền. Cắt vuông."
+    },
+    "tray.tray_clouds": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Cloud-shrouded_mountain_in_Banff_(Unsplash).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/44/Cloud-shrouded_mountain_in_Banff_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Cloud-shrouded mountain in Banff (Unsplash)",
+      "author": "Chris Osmond chrisosmond",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0.177,
+        "top": 0.0,
+        "width": 0.646,
+        "height": 1.0
+      },
+      "note": "Designer (agent) 22/11: mây trắng dày phủ gần kín một ngọn núi (Banff, Canada; Unsplash, CC0), chụp xa; không người, không chữ. Cắt vuông."
+    },
+    "tray.tray_andes": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2._El_Aconcagua_nevado_desde_un_avi%C3%B3n._Cordillera_de_los_Andes._Argentina.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/55/2._El_Aconcagua_nevado_desde_un_avi%C3%B3n._Cordillera_de_los_Andes._Argentina.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "2. El Aconcagua nevado desde un avión. Cordillera de los Andes. Argentina",
+      "author": "CARLOS TEIXIDOR CADENAS",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "crop": {
+        "left": 0.225,
+        "top": 0.0,
+        "width": 0.75,
+        "height": 1.0
+      },
+      "note": "Designer (agent) 22/11: dãy An-đét (quanh đỉnh Aconcagua, Ác-hen-ti-na) chụp từ máy bay: núi đá trơ, đỉnh có tuyết; khác ảnh tray_himalaya (không phủ tuyết dày); không người, không đường. Cắt vuông."
+    },
+    "tray.tray_rice": {
+      "same_as": "q2.q2_rice",
+      "lesson": "khung-long/trai-dat-rat-lau-ve-truoc"
+    },
+    "tray.tray_iceberg": {
+      "source": "Openverse/StockSnap",
+      "openverse_id": "497100cb-0f9f-4354-ab79-0f643f454b15",
+      "source_url": "https://stocksnap.io/photo/iceberg-ocean-SADCRYGJ8O",
+      "file_url": "https://cdn.stocksnap.io/img-thumbs/960w/SADCRYGJ8O.jpg",
+      "title": "Iceberg Ocean",
+      "author": "Travel Photographer",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0.287,
+        "top": 0.0,
+        "width": 0.666,
+        "height": 1.0
+      },
+      "note": "Designer (agent) 22/11: tảng băng trôi trắng nổi trên biển xanh, chụp xa (StockSnap, CC0; Openverse); không tàu, không người. Cắt vuông quanh tảng băng."
+    },
+    "tray.tray_whale_ocean": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sperm_whale_starting_to_dive_(1).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Sperm_whale_starting_to_dive_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Sperm whale starting to dive (1)",
+      "author": "David Csepp, NOAA/NMFS/AKFSC/ABL",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Sperm_whale_starting_to_dive_(1).jpg",
+      "crop": {
+        "left": 0.124,
+        "top": 0.0,
+        "width": 0.592,
+        "height": 1.0
+      },
+      "note": "Designer (agent) 22/11: đuôi cá nhà táng nhô lên giữa đại dương trước khi lặn (ảnh NOAA, phạm vi công cộng); không đất liền, thuyền, người. Cắt vuông quanh đuôi."
+    },
+    "q1": {
+      "same_as": "vocab.crust",
+      "lesson": "be-mat-trai-dat/ben-trong-trai-dat"
+    },
+    "q1.q1_rock": {
+      "same_as": "vocab.granite",
+      "lesson": "da-va-dat/nhin-ky-cac-loai-da"
+    },
+    "q1.q1_soil": {
+      "same_as": "vocab.soil",
+      "lesson": "da-va-dat/dat-gom-nhung-gi"
+    },
+    "q1.q1_water": {
+      "same_as": "q5.q5_water",
+      "lesson": "be-mat-trai-dat/nui-lua"
+    },
+    "q2": {
+      "same_as": "learn.explore.explore_crust",
+      "lesson": "be-mat-trai-dat/ben-trong-trai-dat"
+    },
+    "q2.q2_mountains": {
+      "same_as": "tray.tray_andes"
+    },
+    "q2.q2_ocean_floor": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Fish8624_(27388633463).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Fish8624_%2827388633463%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Fish8624 (27388633463)",
+      "author": "NOAA Photo Library",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Fish8624_(27388633463).jpg",
+      "crop": {
+        "left": 0.217,
+        "top": 0.0,
+        "width": 0.666,
+        "height": 1.0
+      },
+      "note": "Designer (agent) 22/11: đáy biển sâu nhìn dưới nước: nền bùn đá sẫm, ánh sáng xanh mờ, vài bọt biển và san hô nước sâu (ảnh NOAA, phạm vi công cộng); không thợ lặn, rác, chữ. Cắt vuông. (Ảnh 700 px trước đó bị Commons trả HTTP 429 khi tải gốc nên đổi.)"
+    },
+    "q2.q2_desert": {
+      "same_as": "tray.tray_desert",
+      "lesson": "da-va-dat/cac-loai-dat-o-viet-nam"
+    },
+    "q3": {
+      "same_as": "learn.explore.explore_under_feet"
+    },
+    "q3.q3_mountains": {
+      "same_as": "tray.tray_himalaya"
+    },
+    "q3.q3_ocean": {
+      "same_as": "tray.tray_deep_ocean"
+    },
+    "q3.q3_plain": {
+      "same_as": "tray.tray_plain"
+    },
+    "q3.q3_whale": {
+      "same_as": "tray.tray_whale_ocean"
+    },
+    "q4": {
+      "same_as": "learn.explore.explore_thick_thin"
+    },
+    "q4.q4_right": {
+      "own": {
+        "file": "content/images/own/da-va-dat/vo-trai-dat.q4.q4_right.jpg",
+        "method": "drawn"
+      },
+      "title": "Thick crust under land, thin crust under sea",
+      "note": "Designer (agent) 22/11 vẽ giấy cắt style E bằng SVG (Duy cho phép 20/11, bản rà 20/11 mục 6 câu 3c; SK-063 mục E): mảng giấy chồng lớp, bóng paperE nướng sẵn, không nét viền, không gradient, không chữ, không số, không mũi tên, không châu lục, bản đồ, bờ biển. Nguồn SVG: design/illustrations/da-va-dat/vo-trai-dat.q4.*.svg. Hai cột đất đá tách rời, cùng chiều cao, cùng đáy: cột trái núi xanh nâu có chỏm tuyết, dưới là dải vỏ; cột phải dải nước biển, dưới là dải vỏ; dưới cả hai là manti đỏ son. Ba lựa chọn cùng khung 1024×410 (5:2), cùng màu, chỉ khác độ dày hai dải vỏ. Bản này: vỏ dưới núi dày, vỏ dưới biển mỏng. Hai dải vỏ cùng màu nâu #6F4C2C (brief ghi vỏ dưới biển xám đen; designer giữ một màu cho một lớp để bé so độ dày, khớp vỏ ở Bên trong Trái Đất)."
+    },
+    "q4.q4_same": {
+      "own": {
+        "file": "content/images/own/da-va-dat/vo-trai-dat.q4.q4_same.jpg",
+        "method": "drawn"
+      },
+      "title": "Crust just as thick under land and sea",
+      "note": "Designer (agent) 22/11 vẽ giấy cắt style E bằng SVG (Duy cho phép 20/11, bản rà 20/11 mục 6 câu 3c; SK-063 mục E): mảng giấy chồng lớp, bóng paperE nướng sẵn, không nét viền, không gradient, không chữ, không số, không mũi tên, không châu lục, bản đồ, bờ biển. Nguồn SVG: design/illustrations/da-va-dat/vo-trai-dat.q4.*.svg. Cùng khung, cùng màu với q4_right; hai dải vỏ dày như nhau (dày vừa). 1024×410."
+    },
+    "q4.q4_flipped": {
+      "own": {
+        "file": "content/images/own/da-va-dat/vo-trai-dat.q4.q4_flipped.jpg",
+        "method": "drawn"
+      },
+      "title": "Thin crust under land, thick crust under sea",
+      "note": "Designer (agent) 22/11 vẽ giấy cắt style E bằng SVG (Duy cho phép 20/11, bản rà 20/11 mục 6 câu 3c; SK-063 mục E): mảng giấy chồng lớp, bóng paperE nướng sẵn, không nét viền, không gradient, không chữ, không số, không mũi tên, không châu lục, bản đồ, bờ biển. Nguồn SVG: design/illustrations/da-va-dat/vo-trai-dat.q4.*.svg. Cùng khung, cùng màu với q4_right; vỏ dưới núi mỏng, vỏ dưới biển dày. 1024×410."
+    },
+    "q5": {
+      "same_as": "q2",
+      "lesson": "be-mat-trai-dat/ben-trong-trai-dat"
+    },
+    "q5.q5_egg": {
+      "own": {
+        "file": "content/images/own/da-va-dat/vo-trai-dat.q5.q5_egg.jpg",
+        "method": "drawn"
+      },
+      "title": "Half an egg with its shell",
+      "note": "Designer (agent) 22/11 vẽ bằng SVG (brief [hình vẽ]; Duy 10/11 cho vẽ khi không có ảnh hợp lệ cùng nét): nửa quả trứng luộc bổ dọc nhìn thẳng mặt cắt, vỏ nâu nhạt mỏng thấy rõ ở mép và ở cạnh dưới, lòng trắng, lòng đỏ. Cùng nét giấy cắt, cùng cỡ với q5_orange, q5_melon (ba hình mới, không dùng lại quả trứng của Bên trong Trái Đất). Nền giấy #FBF6EA, 1024×410 (5:2). Nguồn SVG: design/illustrations/da-va-dat/vo-trai-dat.q5.q5_egg.svg"
+    },
+    "q5.q5_orange": {
+      "own": {
+        "file": "content/images/own/da-va-dat/vo-trai-dat.q5.q5_orange.jpg",
+        "method": "drawn"
+      },
+      "title": "Half an orange with its peel",
+      "note": "Designer (agent) 22/11 vẽ bằng SVG (brief [hình vẽ]): nửa quả cam bổ ngang nhìn thẳng mặt cắt, vỏ cam dày, cùi trắng, mười múi; cạnh vỏ thấy ở dưới. Cùng nét, cùng cỡ với q5_egg, q5_melon. Nền giấy, 1024×410. Nguồn SVG: design/illustrations/da-va-dat/vo-trai-dat.q5.q5_orange.svg"
+    },
+    "q5.q5_melon": {
+      "own": {
+        "file": "content/images/own/da-va-dat/vo-trai-dat.q5.q5_melon.jpg",
+        "method": "drawn"
+      },
+      "title": "A slice of watermelon with its rind",
+      "note": "Designer (agent) 22/11 vẽ bằng SVG (brief [hình vẽ]): miếng dưa hấu nửa tròn bổ từ quả tròn nhỏ, nhìn thẳng mặt cắt, vỏ xanh và cùi trắng xanh dày, ruột đỏ có hạt. Cùng nét, cùng cỡ với q5_egg, q5_orange. Nền giấy, 1024×410. Nguồn SVG: design/illustrations/da-va-dat/vo-trai-dat.q5.q5_melon.svg"
+    },
+    "q6": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:NOAA_Ship_Thomas_Jefferson_(4505637567).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/NOAA_Ship_Thomas_Jefferson_%284505637567%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "NOAA Ship Thomas Jefferson (4505637567)",
+      "author": "NOAA's National Ocean Service",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.0,
+        "top": 0.031,
+        "width": 1.0,
+        "height": 0.937
+      },
+      "note": "Designer (agent) 22/11: tàu khoa học NOAA Thomas Jefferson chạy giữa biển, chụp từ trên cao, không thấy đất liền (NOAA, CC BY 2.0); chữ trên thân tàu nhỏ, khó đọc ở cỡ hình câu hỏi; không người nhận ra mặt. Cắt 4:3. (Ảnh tàu Oscar Dyson 1024 px bị Commons trả HTTP 429 khi tải gốc nên đổi.)"
+    },
+    "vocab.ocean_floor": {
+      "same_as": "q2.q2_ocean_floor"
+    },
+    "vocab.thick": {
+      "same_as": "tray.tray_himalaya"
+    },
+    "vocab.thin": {
+      "own": {
+        "file": "content/images/own/da-va-dat/vo-trai-dat.vocab.thin.jpg",
+        "method": "drawn"
+      },
+      "title": "Half an egg with its shell",
+      "note": "Cùng bản vẽ q5_egg, khung 4:3 (1024×768) cho thẻ từ vựng. Nguồn SVG: design/illustrations/da-va-dat/vo-trai-dat.vocab.thin.svg"
+    },
+    "vocab.drill": {
+      "same_as": "reward.deep_hole",
+      "lesson": "be-mat-trai-dat/ben-trong-trai-dat"
+    },
+    "vocab.crust": {
+      "own": {
+        "file": "content/images/own/da-va-dat/vo-trai-dat.vocab.crust.jpg",
+        "method": "drawn"
+      },
+      "title": "A slice of ground, mostly rock under a thin soil",
+      "note": "Cùng bản vẽ explore_under_feet, khung 4:3 (1024×768) cho thẻ từ vựng (khung vuông bị cắt mất dải manti). Nguồn SVG: design/illustrations/da-va-dat/vo-trai-dat.vocab.crust.svg"
+    },
+    "reward.mountain_roots_card": {
+      "own": {
+        "file": "content/images/own/da-va-dat/vo-trai-dat.reward.mountain_roots_card.jpg",
+        "method": "drawn"
+      },
+      "title": "A mountain with deep roots of crust below",
+      "note": "Designer (agent) 22/11 vẽ giấy cắt style E bằng SVG (Duy cho phép 20/11, bản rà 20/11 mục 6 câu 3c; SK-063 mục E): mảng giấy chồng lớp, bóng paperE nướng sẵn, không nét viền, không gradient, không chữ, không số, không mũi tên, không châu lục, bản đồ, bờ biển. Nguồn SVG: design/illustrations/da-va-dat/vo-trai-dat.reward.mountain_roots_card.svg. Mặt cắt dãy núi nhìn thẳng: núi và đồng hai bên là một mảng vỏ nâu #6F4C2C liền, dưới chân núi vỏ lồi sâu xuống như rễ, hai bên mỏng dần; dưới cùng manti đỏ son (không chảy, không sủi bọt); cỏ xanh trên đồng, tuyết trên đỉnh. 1024×1024."
+    }
+  }
+}

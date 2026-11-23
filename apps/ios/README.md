@@ -32,7 +32,7 @@ Scheme `ScienceKids` chạy 10 bundle test trong một lệnh: `ScienceKidsTests
 
 `TEST_RUNNER_SK_SCREENSHOT_DIR` phải là **biến môi trường của tiến trình `xcodebuild`**, đặt trước lệnh: `TEST_RUNNER_SK_SCREENSHOT_DIR=/đường/dẫn xcodebuild test …`. Viết sau `xcodebuild` như một build setting (`xcodebuild test … TEST_RUNNER_SK_SCREENSHOT_DIR=…`) thì test runner không nhận và không ra ảnh nào (tester SK-035).
 
-UI test mở bài fixture (`LessonFixture`, bài "Thức ăn cho ta những gì?") qua màn Chủ đề của nó (`LessonFixture.open(in:)`, vị trí đọc từ `content/syllabus.json`), không qua nút "Học tiếp": nút đó mở bài đã soạn đầu tiên của hành trình, bài này đổi mỗi khi có nội dung mới (SK-035).
+UI test mở bài mẫu (`LessonFixture`: từ SK-062 là Discoverer #1 bài 1 "Đất và nước trên Trái Đất", đọc từ gói đã build `content/.build/pack`; trước đó là "Thức ăn cho ta những gì?" của fixture, chủ đề này đã lưu kho) qua màn Chủ đề của nó (`LessonFixture.open(in:)`, vị trí đọc từ `content/syllabus.json`), không qua nút "Học tiếp": nút đó mở bài đã soạn đầu tiên của hành trình, bài này đổi mỗi khi có nội dung mới (SK-035). Vì vậy UI test bài học cần gói đã build.
 
 ## Luồng mở app và hồ sơ (SK-011)
 
@@ -50,7 +50,7 @@ UI test mở bài fixture (`LessonFixture`, bài "Thức ăn cho ta những gì?
 - Ảnh thật (SK-033): gói có asset `kind: "image"` (JPEG `assets/<sha256>.jpg`, `width`, `height`, `credit`) thì mọi chỗ có `Image.asset` trùng sha256 vẽ ảnh (`DesignSystem.ContentPicture`), không có thì vẽ `PlaceholderArt` như cũ. Ảnh đọc qua `ContentPack.imageData(for:)` (kiểm sha256), giải mã ở cỡ hiển thị ngoài main thread và giữ trong `PictureStore` (`NSCache`, tối đa 64 MB). Màn "Nguồn hình" · "Image credits" mở từ dòng cuối danh sách hành trình ở Trang chủ, chỉ hiện khi gói có ảnh; địa chỉ trang gốc và giấy phép là chữ, không bấm được (chưa có cổng phụ huynh). Mỗi thẻ là một ảnh gốc (`ImageCreditItem.group`: cùng `source_url`, hoặc cùng mọi trường trừ `changes` khi không có `source_url`), dòng thay đổi gộp mọi thay đổi của các file; màn mở ở đầu danh sách (tiêu đề, lời dẫn, các thẻ là hàng của một `LazyVStack`) (SK-052).
 - Danh mục syllabus (SK-030): `content/syllabus.json` vào bundle thành `syllabus.json` (khai trong `project.yml`, đọc tại chỗ như `rules.json`). `ContentKit.Journey` đặt nội dung lên danh mục theo `topic_id`, `lesson_id`: Trang chủ hiện mọi chủ đề của nhóm theo `number` (mặc định nhóm của hồ sơ, ba chip để xem nhóm khác), màn Chủ đề hiện mọi bài; bài đã soạn chơi được, bài chưa soạn hiện "Chưa có nội dung". Không khoá bài nào. Nhãn "Miễn phí" tắt khi gói trả phí tắt (`AppFeatures.paidPlanEnabled`). Thiếu hoặc hỏng file danh mục thì app ghi log và chỉ hiện các chủ đề có nội dung.
 - Hình (giấy cắt từ canvas, đã bỏ filter `paperE`) là SVG trong `Assets.xcassets/Art`; tạo lại bằng `python3 apps/ios/scripts/extract-canvas-art.py` (chạy từ gốc repo) khi designer đổi hình trên canvas.
-- Biểu tượng chủ đề (SK-034, 43 icon của designer ở `design/icons/topics/<key>.svg`) nằm trong `Assets.xcassets/Art/Topics/Topic-<key>.imageset` (giữ vector, một cỡ); chép lại bằng `sh apps/ios/scripts/import-topic-icons.sh` khi designer sửa icon. Chủ đề chưa có icon dùng icon của mạch (`TopicIcon.strandIcons`).
+- Biểu tượng chủ đề (SK-034; 40 icon của designer ở `design/icons/topics/<key>.svg` từ SK-062) nằm trong `Assets.xcassets/Art/Topics/Topic-<key>.imageset` (giữ vector, một cỡ); chép lại bằng `sh apps/ios/scripts/import-topic-icons.sh` khi designer sửa icon. Script không xoá imageset của icon đã chuyển sang `design/icons/topics/_retired/`: xoá tay rồi chạy `./bootstrap.sh`. Chủ đề chưa có icon dùng icon của mạch (`TopicIcon.strandIcons`).
 
 ## Thẻ, Huy hiệu, Từ vựng (SK-035)
 
@@ -68,7 +68,7 @@ UI test mở bài fixture (`LessonFixture`, bài "Thức ăn cho ta những gì?
   cat "$D"/in_progress/*.json; cat "$D/history.json"
   ```
 - `-SKResetProfile YES` xoá cả hồ sơ lẫn thư mục `lessons/`.
-- UI test: `-only-testing:ScienceKidsUITests/LessonUITests` (luồng vàng, 4/6, dừng giữa bài, 7 lời nhắn mâm cơm, vùng chạm, audit, ảnh). Đáp án và chữ mong đợi đọc từ fixture và `content/rules.json` (`ScienceKidsUITests/LessonFixture.swift`). `testGoldenPathWithSystemReduceMotion` chỉ chạy khi simulator bật Reduce Motion.
+- UI test: `-only-testing:ScienceKidsUITests/LessonUITests` (luồng vàng, 4/6, dừng giữa bài, 7 lời nhắn của khay Chơi, vùng chạm, audit, ảnh). Đáp án và chữ mong đợi đọc từ gói đã build (`content/.build/pack`) và `content/rules.json` (`ScienceKidsUITests/LessonFixture.swift`, bài mẫu SK-062). `testGoldenPathWithSystemReduceMotion` chỉ chạy khi simulator bật Reduce Motion.
 
 ## Quiz Đợt 1 (SK-047)
 

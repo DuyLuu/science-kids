@@ -5,6 +5,10 @@ import Testing
 
 /// SK-030: `Journey` lays the content over the syllabus. The real `content/syllabus.json` and the
 /// schema fixtures (lesson 1 of Ăn uống lành mạnh only) are read from the repo through `#filePath`.
+///
+/// SK-062: Ăn uống lành mạnh left the syllabus (its content is archived); the fixture stays a
+/// fixture. To lay it on a topic of the real syllabus, the tests graft it (`syllabusWithFixture`):
+/// Đá và đất (Discoverer #6) takes the fixture's topic id and its lesson 2 the fixture lesson's id.
 @Suite struct JourneyTests {
     static let syllabusURL: URL = {
         var dir = URL(fileURLWithPath: #filePath).deletingLastPathComponent()
@@ -18,7 +22,11 @@ import Testing
 
     static let topicID = ContentLibraryTests.topicID
     static let lessonOne = ContentLibraryTests.lessonID
-    static let mealLesson = UUID(uuidString: "23603940-87a2-435b-bf7d-c6c18f79e349")!
+    /// The topic of the real syllabus the fixture is grafted onto, and the slot of its lesson.
+    static let graftKey = "rocks-and-soils"
+    static let graftNumber = 2
+    /// Đá và đất lesson 7 (the merged fossil lesson, SK-062): a real id the fixtures do not have.
+    static let fossilLesson = UUID(uuidString: "89838997-a0a7-4e75-a862-a4f2136700df")!
 
     static func syllabus() throws -> Syllabus {
         try Syllabus.decode(from: Data(contentsOf: syllabusURL))
@@ -28,60 +36,102 @@ import Testing
         LocalContentLibrary.load(from: ContentLibraryTests.fixturesValid).library
     }
 
-    /// Every topic of every group, by number; nothing hidden.
+    /// The real syllabus with the fixture grafted on `graftKey`: that topic takes the fixture's
+    /// topic id and its lesson `graftNumber` the fixture lesson's id. Its other lessons keep their
+    /// ids, lessons the fixtures do not have (unwritten on the journey).
+    static func syllabusWithFixture() throws -> Syllabus {
+        let syllabus = try syllabus()
+        return Syllabus(
+            schemaVersion: syllabus.schemaVersion, syllabusVersion: syllabus.syllabusVersion, aiDraft: syllabus.aiDraft,
+            groups: syllabus.groups.map { group in
+                Syllabus.Group(ageGroup: group.ageGroup, oakYears: group.oakYears, topics: group.topics.map { topic in
+                    guard topic.key == Self.graftKey else { return topic }
+                    return Syllabus.TopicEntry(
+                        key: topic.key, number: topic.number, title: topic.title, strand: topic.strand, level: topic.level,
+                        topicId: Self.topicID,
+                        lessons: topic.lessons.map { lesson in
+                            Syllabus.LessonEntry(
+                                number: lesson.number, title: lesson.title, statutory: lesson.statutory, sensitive: lesson.sensitive,
+                                lessonId: lesson.number == Self.graftNumber ? Self.lessonOne : lesson.lessonId
+                            )
+                        },
+                        oakYear: topic.oakYear
+                    )
+                })
+            }
+        )
+    }
+
+    /// Every topic of every group, by number; nothing hidden. SK-062: 40 topics, 317 lessons.
     @Test func everyTopicOfTheSyllabus() throws {
-        let journeys = Journey.all(syllabus: try Self.syllabus(), library: Self.fixtures())
+        let journeys = Journey.all(syllabus: try Self.syllabus(), library: .empty)
         #expect(journeys[.explorer]?.count == 10)
-        #expect(journeys[.discoverer]?.count == 17)
+        #expect(journeys[.discoverer]?.count == 14)
         #expect(journeys[.scientist]?.count == 16)
-        #expect(journeys.values.flatMap { $0 }.reduce(0) { $0 + $1.lessons.count } == 375, "content/syllabus.json 20/11 (SK-061)")
+        #expect(journeys.values.flatMap { $0 }.reduce(0) { $0 + $1.lessons.count } == 317, "content/syllabus.json 22/11 (SK-062)")
         for (group, topics) in journeys {
             #expect(topics.map(\.number) == Array(1..<topics.count + 1), "\(group.rawValue)")
             #expect(topics.allSatisfy { $0.ageGroup == group })
         }
     }
 
-    /// Discoverer #9 takes the written topic; lesson 2 is the written lesson with its content
-    /// title; lesson 6 points at a lesson the fixtures do not have, so it stays unwritten.
-    @Test func healthyEatingWithTheFixtures() throws {
+    /// SK-062: the fixture topic is no longer in the syllabus, so with the plain fixtures (the app
+    /// without a pack) it is content the syllabus does not list: after the 14 Discoverer topics.
+    @Test func fixtureTopicIsNoLongerListed() throws {
         let topics = Journey.topics(for: .discoverer, syllabus: try Self.syllabus(), library: Self.fixtures())
-        let topic = try #require(topics.first { $0.key == "healthy-eating" })
-        #expect(topic.number == 9)
+        #expect(topics.count == 15)
+        let last = try #require(topics.last)
+        #expect(last.key == "an-uong-lanh-manh")
+        #expect(last.number == 15)
+        #expect(last.content?.id == Self.topicID)
+        #expect(last.oakYear == nil)
+        #expect(last.lessons.compactMap(\.lesson).map(\.id) == [Self.lessonOne])
+        #expect(topics.dropLast().allSatisfy { $0.content == nil }, "no syllabus topic has fixture content")
+    }
+
+    /// Discoverer #6 takes the grafted topic; lesson 2 is the written lesson with its content
+    /// title; lesson 7 points at a lesson the fixtures do not have, so it stays unwritten.
+    @Test func graftedTopicWithTheFixtures() throws {
+        let topics = Journey.topics(for: .discoverer, syllabus: try Self.syllabusWithFixture(), library: Self.fixtures())
+        #expect(topics.count == 14, "nothing appended: the fixture topic is listed")
+        let topic = try #require(topics.first { $0.key == Self.graftKey })
+        #expect(topic.number == 6)
         #expect(topic.content?.id == Self.topicID)
-        #expect(topic.title == Syllabus.Title(en: "Healthy eating", vi: "Ăn uống lành mạnh"))
+        #expect(topic.title == Syllabus.Title(en: "Healthy eating", vi: "Ăn uống lành mạnh"), "the content's title")
         #expect(topic.level == 2, "the content's level")
-        #expect(topic.lessons.map(\.number) == Array(1...10))
+        #expect(topic.oakYear == 3, "the syllabus's year")
+        #expect(topic.lessons.map(\.number) == Array(1...14))
         #expect(topic.lessons.compactMap(\.lesson).map(\.id) == [Self.lessonOne])
         let two = topic.lessons[1]
         #expect(two.lesson?.id == Self.lessonOne)
         #expect(two.title == Syllabus.Title(en: "What does food give us?", vi: "Thức ăn cho ta những gì?"), "the content's title")
-        #expect(topic.lessons[5].lesson == nil, "the meal lesson is not in the fixtures")
-        #expect(topic.lessons[5].title.en == "Nutrient-rich meal", "the syllabus title")
+        #expect(topic.lessons[6].lesson == nil, "the fossil lesson is not in the fixtures")
+        #expect(topic.lessons[6].title.en == "How fossils are formed", "the syllabus title")
         #expect(topic.firstPlayable?.number == 2)
         #expect(topic.wordCount == 8)
         // Every other topic has no content and nothing to play.
-        #expect(topics.filter { $0.content != nil }.map(\.key) == ["healthy-eating"])
-        #expect(topics.filter { $0.key != "healthy-eating" }.allSatisfy { $0.firstPlayable == nil && $0.wordCount == 0 })
+        #expect(topics.filter { $0.content != nil }.map(\.key) == [Self.graftKey])
+        #expect(topics.filter { $0.key != Self.graftKey }.allSatisfy { $0.firstPlayable == nil && $0.wordCount == 0 })
     }
 
-    /// With both lessons written (as in the pack), 2 and 6 are playable and nothing is appended.
+    /// With two written lessons (2 and 7), both are playable and nothing is appended.
     @Test func bothWrittenLessonsTakeTheirSlots() throws {
         let fixtures = Self.fixtures()
         let topic = try #require(fixtures.topic(id: Self.topicID))
         let one = try #require(topic.lessons.first)
-        let meal = try Self.copyOfLessonOne(id: Self.mealLesson, order: 2)
-        let library = ContentLibrary(topics: [TopicContent(topic: topic.topic, lessons: [one, meal])])
-        let journey = Journey.topics(for: .discoverer, syllabus: try Self.syllabus(), library: library)
-        let healthy = try #require(journey.first { $0.key == "healthy-eating" })
-        #expect(healthy.lessons.count == 10)
-        #expect(healthy.lessons.filter { $0.lesson != nil }.map(\.number) == [2, 6])
-        #expect(journey.count == 17)
+        let fossil = try Self.copyOfLessonOne(id: Self.fossilLesson, order: 2)
+        let library = ContentLibrary(topics: [TopicContent(topic: topic.topic, lessons: [one, fossil])])
+        let journey = Journey.topics(for: .discoverer, syllabus: try Self.syllabusWithFixture(), library: library)
+        let grafted = try #require(journey.first { $0.key == Self.graftKey })
+        #expect(grafted.lessons.count == 14)
+        #expect(grafted.lessons.filter { $0.lesson != nil }.map(\.number) == [2, 7])
+        #expect(journey.count == 14)
     }
 
     @Test func continueTargetIsTheFirstWrittenLesson() throws {
-        let topics = Journey.topics(for: .discoverer, syllabus: try Self.syllabus(), library: Self.fixtures())
+        let topics = Journey.topics(for: .discoverer, syllabus: try Self.syllabusWithFixture(), library: Self.fixtures())
         let target = try #require(Journey.continueTarget(in: topics))
-        #expect(target.topic.key == "healthy-eating")
+        #expect(target.topic.key == Self.graftKey)
         #expect(target.lesson.number == 2)
         #expect(target.lesson.lesson?.estMinutes == 8)
         #expect(Journey.continueTarget(in: Journey.topics(for: .explorer, syllabus: try Self.syllabus(), library: Self.fixtures())) == nil)
@@ -146,7 +196,7 @@ import Testing
         #expect(withExtra.last?.lessons.first?.lesson?.id == Self.lessonOne)
     }
 
-    /// The fixture lesson with another id and order (the meal lesson is not a fixture).
+    /// The fixture lesson with another id and order (a second written lesson for the tests).
     static func copyOfLessonOne(id: UUID, order: Int) throws -> Lesson {
         let url = ContentLibraryTests.fixturesValid.appendingPathComponent("discoverer/an-uong-lanh-manh/01-thuc-an-cho-ta-nhung-gi.json")
         var object = try #require(JSONSerialization.jsonObject(with: Data(contentsOf: url)) as? [String: Any])

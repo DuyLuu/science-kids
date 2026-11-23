@@ -48,8 +48,9 @@ import Testing
         #expect(try buildTray(block: tray.trayRules, tray: ["tray_ant"], taps: ["tray_ant"]).get().tray.isEmpty)
     }
 
-    /// Every tray of the pack (20/11, SK-061 pack with "Bầu trời ngày và đêm": 104 trays, 64 Explorer,
-    /// 40 Discoverer; counted from `content/.build/pack`): one item of each required group, in the
+    /// Every tray of the pack (22/11, SK-062/SK-063 pack: 101 trays, 64 Explorer, 37 Discoverer, the
+    /// archived lessons left out; counted from `content/.build/pack`; was 104 on the pack of 20/11,
+    /// SK-061): one item of each required group, in the
     /// content's order or the other way round, balances; no required group is empty and the tray
     /// has room for one of each. So the harness' choice is right for every lesson.
     @Test(.enabled(if: EmbeddedPack.isBuilt))
@@ -72,7 +73,7 @@ import Testing
                 }
             }
         }
-        #expect(trays == 104, "pack of 20/11 (SK-061)")
+        #expect(trays == 101, "pack of 22/11 (SK-062, SK-063): Discoverer #1–#6, 37 lessons")
         #expect(explorer == 64, "pack of 20/11 (SK-061): 10 Explorer topics written")
     }
 }

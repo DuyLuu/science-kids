@@ -2,7 +2,7 @@
   "note": "SK-039. Designer (agent, phần bài 1–7) chọn và vẽ 11/11/2026, chờ Duy duyệt. Ảnh nguồn chỉ CC0, Public domain, PDM, CC BY (ghi công), đã kiểm ở trang gốc; hình tự vẽ ở content/images/own/da-va-dat/ (tiền tố b0N-), hình ghép ở content/images/composed/da-va-dat/; trang duyệt content/.build/images/da-va-dat/<bài>/review.html.",
   "images": {
     "w1": {
-      "same_as": "explore_around",
+      "same_as": "learn.explore.explore_mountains",
       "lesson": "da-va-dat/lam-quen-voi-da"
     },
     "w1.w1_quarry": {

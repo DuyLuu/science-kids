@@ -18,14 +18,18 @@ vi: Các châu lục và đại dương
 en: I can name some continents and oceans.
 vi: Em kể tên được một số châu lục và đại dương.
 > Giữ chữ "some / một số": bài giới thiệu đủ bảy châu lục và năm đại dương theo cách chia của sách tiếng Anh (Duy chốt 9/11), nhưng sau một bài chỉ mong bé nhận ra và gọi được tên một số châu lục, đại dương. Quiz không hỏi con số.
+> SK-063 (22/11, nháp AI; bản rà 20/11 mục 3, G2): ý chính ba cũ "Vietnam is in Asia, next to the East Sea." · "Việt Nam ở châu Á, bên bờ Biển Đông." là ý về một quốc gia, đổi thành ý chung về cả Trái Đất. Ô Học `explore_vietnam` (bản đồ Việt Nam) giữ làm ví dụ gần nhà, đứng cạnh các ví dụ châu lục, đại dương khắp thế giới (G5). Câu q2, q4, q5 và lời nhắn khi đạt ở phần Chơi giữ nguyên: ví dụ Việt Nam được dùng trong Chơi, Quiz (G2). `id`, `slug` không đổi; tên bài, Mục tiêu không đổi.
 
 ## Ý chính
 1.en: Continents are very big areas of land.
 1.vi: Châu lục là những vùng đất rất rộng lớn.
 2.en: Oceans are very big areas of salty water.
 2.vi: Đại dương là những vùng nước mặn rất rộng lớn.
-3.en: Vietnam is in Asia, next to the East Sea.
-3.vi: Việt Nam ở châu Á, bên bờ Biển Đông.
+3.en: Earth has seven continents and five oceans.
+3.vi: Trái Đất có bảy châu lục và năm đại dương.
+> SK-063: ý chính ba mới, theo ví dụ của SK-063 bảng B. Hai con số theo cách chia của sách tiếng Anh (Duy chốt 9/11); câu nhẹ nhàng "sách ở trường em có thể chia khác" vẫn ở ô `explore_more_oceans`. Ý này ứng với hai ô `explore_more_continents`, `explore_more_oceans`. Quiz vẫn không hỏi con số.
+> [CẦN KIỂM] Như hai ô đó: sách giáo khoa Việt Nam hiện hành dạy mấy châu lục, mấy đại dương (biên tập nhớ sáu châu lục, bốn đại dương), để ý chính này và câu "sách ở trường có thể chia khác" không làm bé thấy hai nguồn "cãi nhau".
+> Ba ý vẫn đi từ cụ thể tới trừu tượng: một vùng đất rộng, một vùng nước rộng, rồi cả Trái Đất được chia thành bảy vùng đất và năm vùng nước.
 > "Land" dịch là "đất" như bài một. "Country" dịch là "quốc gia", không dịch là "nước", vì bài này nói nhiều về nước mặn: "một nước" dễ nghe thành "một vùng nước".
 > [CẦN KIỂM] Sách giáo khoa Việt Nam phân biệt "châu lục" với "lục địa"; tiếng Anh chỉ có một từ "continent". Bài dịch "continent" là "châu lục" trong mọi câu, kể cả khi gọi Bắc Mỹ, Nam Mỹ là hai châu lục theo sách tiếng Anh. Xem `_topic.md`, misconception `continent_is_country`, và bảng Tên gọi ở mục Ghi chú của `_topic.md` (tên bảy châu lục, năm đại dương dùng chung cả chủ đề).
 
@@ -107,7 +111,7 @@ feedback_false.vi: Người ta xây nhà, trồng cây trên đảo.
 
 ## Học
 
-> Năm ô ứng với ba ý chính, từ cụ thể tới trừu tượng: hai ô Châu lục dạy ý một, hai ô Đại dương dạy ý hai, ô Việt Nam dạy ý ba.
+> Năm ô ứng với ba ý chính, từ cụ thể tới trừu tượng: ô Châu lục dạy ý một, ô Đại dương dạy ý hai, hai ô "Các châu lục khác", "Các đại dương khác" đủ bảy và năm (ý ba, SK-063). Ô Việt Nam là ví dụ gần nhà cho cả ba ý (một quốc gia ở trên một châu lục, bên một vùng biển), không còn là ý chính (SK-063, G2, G5).
 > Vì sao năm ô: Duy chốt 9/11 dạy đủ bảy châu lục và năm đại dương theo sách tiếng Anh, mà mỗi ô chỉ có tối đa bốn món ví dụ. Bảy châu lục chia bốn cộng ba, năm đại dương chia ba cộng hai. Lưới hai cột trên iPhone: hàng một là hai ô châu lục (cùng màu nâu đất), hàng hai là hai ô đại dương (cùng màu chàm), hàng ba là ô Việt Nam.
 > Câu nói sách ở trường có thể chia khác: đúng một câu, ở ô `explore_more_oceans`, sau khi bé đã nghe cả hai con số (Duy chốt 9/11).
 > Không dùng `sentence_card`: app vẫn chỉ hiện `explore_groups` đầu tiên và `word_list` đầu tiên ở màn Học (`LessonSession.swift`, như bài một).
@@ -115,7 +119,7 @@ feedback_false.vi: Người ta xây nhà, trồng cây trên đảo.
 ### explore
 id: 17040bee-5f0e-4569-9e06-5d299876e7cd
 type: explore_groups
-version: 1
+version: 2
 prompt.en: Tap each picture
 prompt.vi: Chạm từng hình
 complete_when: all_seen
@@ -210,6 +214,13 @@ examples.1.en: Asia
 examples.1.vi: châu Á
 examples.2.en: East Sea
 examples.2.vi: Biển Đông
+examples.3.en: Japan is in Asia too
+examples.3.vi: Nhật Bản cũng ở châu Á
+examples.4.en: Brazil is in South America
+examples.4.vi: Bra-xin ở Nam Mỹ
+> SK-063 (tester lượt 1, bảng G5 dòng 1): thêm ví dụ ba, bốn, để Việt Nam không là ví dụ duy nhất của ý "một quốc gia nằm trên một châu lục". Nhật Bản đã có ở kệ Chơi (lá cờ, nhóm quốc gia) và lời Na câu q6; ví dụ ba không lộ đáp án câu q6, vì lời Na đã nêu cả hai quốc gia. Bra-xin là ví dụ ở châu lục khác. Khối `explore` lên `version` 2. **Chạy lại `tts`** cho hai ví dụ mới. Nghe thử giọng VI đọc "Bra-xin", giọng EN đọc "Brazil".
+> [CẦN KIỂM] Cách viết tên nước "Bra-xin" theo sách giáo khoa hiện hành (có nơi viết "Brazil", "Braxin").
+> SK-063 (22/11): ô giữ nguyên chữ và hình, làm ví dụ gần nhà (Duy chốt 20/11, bản rà mục 3: "Ô bản đồ Việt Nam giữ làm ví dụ"). Câu của ô không còn là ý chính ba.
 > [CẦN KIỂM] Duyệt pháp lý trước khi phát hành (Duy chốt 9/11): hình này là bản đồ có vùng Đông Nam Á, phải là bản đồ chính thức của Việt Nam, đủ chủ quyền, kể cả quần đảo Hoàng Sa và Trường Sa; người duyệt chốt nguồn bản đồ, khung cắt và chữ trên hình. Đây là hình bản đồ khu vực duy nhất của bài.
 > [CẦN KIỂM] Giấy phép (SK-033): bản đồ của nhà xuất bản nhà nước có thể không mang giấy phép CC0, phạm vi công cộng hay CC BY như quy tắc nguồn ảnh. Cần Duy chốt một cách: xin phép hoặc mua quyền dùng từ đơn vị phát hành; hoặc hoạ sĩ người thật vẽ lại bản đồ đơn giản theo đúng bản đồ chính thức, rồi qua duyệt pháp lý.
 
@@ -224,7 +235,7 @@ term_keys: continent, ocean, asia, pacific_ocean
 ## Chơi
 
 > Bé chọn hình từ kệ vào ba chỗ. Đạt khi có châu Á (châu lục của mình), thêm một châu lục khác và một đại dương, và không có quốc gia nào. Chạm hình đã chọn để bỏ ra.
-> Trò chơi dùng ngay phần Học: phân biệt châu lục (đất) với đại dương (nước), và nhận ra Việt Nam ở châu Á (ý ba). Hai lá cờ (Việt Nam, Nhật Bản) là bẫy có chủ ý cho misconception `continent_is_country`: Việt Nam là đất, ở châu Á, nhưng là một quốc gia, không phải châu lục. Lời nhắn `has_limited` sửa thẳng ý này.
+> Trò chơi dùng ngay phần Học: phân biệt châu lục (đất) với đại dương (nước), và nhận ra Việt Nam ở châu Á (ví dụ ở ô Việt Nam). Hai lá cờ (Việt Nam, Nhật Bản) là bẫy có chủ ý cho misconception `continent_is_country`: Việt Nam là đất, ở châu Á, nhưng là một quốc gia, không phải châu lục. Lời nhắn `has_limited` sửa thẳng ý này.
 > Châu Nam Cực (đất phủ băng) và Bắc Băng Dương (băng trôi trên nước) đứng cạnh nhau ở hàng hai của kệ để bé so; câu q3 hỏi lại.
 > Kệ không có châu Đại Dương (xem ghi chú ở ô Châu lục). Không có Thái Lan, vì "Thái Lan" và "Thái Bình Dương" cùng chữ "Thái" sẽ thành một bẫy chữ không thuộc mục tiêu bài.
 > Thứ tự nhắc khi thiếu nhóm theo thứ tự các `#### group`: châu lục của mình, châu lục khác, đại dương.
@@ -245,7 +256,7 @@ messages.full.vi: Hết chỗ rồi! Em chạm vào để bỏ ra nhé.
 > Lời nhắn không gọi tên vật chứa ("tray", "mâm", "khay"), như bài một.
 messages.balanced.en: Great! Vietnam is in Asia, next to the East Sea.
 messages.balanced.vi: Tuyệt! Việt Nam ở châu Á, bên bờ Biển Đông.
-> Lời nhắn đạt nhắc lại ý chính ba ngay trước Quiz (câu q2, q5).
+> Lời nhắn đạt nhắc lại ví dụ ở ô Việt Nam ngay trước Quiz (câu q2, q5). Từ SK-063 câu này không còn là ý chính ba; giữ nguyên chữ (ví dụ Việt Nam được dùng ở Chơi).
 messages.has_limited.en: That is a country, not a continent or an ocean. Tap it to take it off.
 messages.has_limited.vi: Đó là một quốc gia, không phải châu lục hay đại dương. Em chạm vào để bỏ ra nhé.
 messages.missing.tray_our_continent.en: You still need our continent. Vietnam is in it.
@@ -573,7 +584,7 @@ explanation_correct.en: The East Sea is part of the Pacific Ocean.
 explanation_correct.vi: Biển Đông là một phần của Thái Bình Dương.
 explanation_wrong.en: Da Nang is right next to the East Sea.
 explanation_wrong.vi: Đà Nẵng nằm ngay bên bờ Biển Đông.
-> Câu vận dụng ý ba vào một chuyến đi biển quen thuộc. Câu hỏi nói "Where", không nói "Which sea", để chữ "Sea" trong câu không lộ đáp án.
+> Câu vận dụng ví dụ ở ô Việt Nam vào một chuyến đi biển quen thuộc (trước SK-063 là ý chính ba). Câu hỏi nói "Where", không nói "Which sea", để chữ "Sea" trong câu không lộ đáp án.
 > [CẦN KIỂM] Tên "Đà Nẵng" vẫn dùng sau khi sáp nhập tỉnh từ ngày một tháng bảy năm hai nghìn không trăm hai mươi lăm (biên tập nhớ Quảng Nam nhập vào thành phố Đà Nẵng). Hình có cảnh trẻ bơi: có người lớn đi cùng, bơi chỗ nông.
 
 #### option q5_arctic
@@ -810,7 +821,7 @@ image.alt.vi: Trái Đất với Thái Bình Dương rộng mênh mông
 - Ý chính chưa có trường hình trong schema v1. Gợi ý nếu sau này có màn tóm tắt:
   1. ảnh Trái Đất thấy nhiều châu lục (không thấy vùng Đông Nam Á);
   2. ảnh Trái Đất phía Thái Bình Dương, nước nối liền nhau;
-  3. hình `explore_vietnam` (cùng yêu cầu bản đồ chuẩn).
+  3. hai ảnh Trái Đất của `explore_more_continents` và thẻ Thái Bình Dương đặt cạnh nhau (bảy châu lục, năm đại dương; SK-063 đổi ý chính ba, không dùng bản đồ Việt Nam cho ý này).
 
 ## Ghi chú cho dev
 

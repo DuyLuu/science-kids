@@ -35,27 +35,28 @@ vi: Em so sánh được các loại đá qua vẻ ngoài.
 
 > Hai câu ôn bài một (một ngày trước), đúng bảng Khởi động ở `_topic.md`:
 > - w1: người ta đào đá lên ở đâu (mỏ đá · ruộng lúa · cái ao), đáp án thứ nhất. Bài một dạy ý này ở ô "From the ground" và từ `quarry`.
-> - w2: "Concrete is a natural rock." (Sai). Bài một dạy ý này ở ý chính ba và ô "Made by people".
+> - w2: "Concrete is a natural rock." (Sai). Bài một dạy ý này ở ví dụ bốn ô "From the ground" và nhóm bẫy kệ Chơi (SK-063: ô "Made by people" đã bỏ).
 
 ### w1
 id: 46500bbd-da54-48dd-a381-24e8f40a82ab
 format: single_choice
-version: 1
+version: 2
 dok: 1
 recall_from.kind: lesson
 recall_from.lesson: da-va-dat/lam-quen-voi-da
 prompt.en: Where do people dig rock out of the ground?
 prompt.vi: Người ta đào đá từ lòng đất lên ở đâu?
-image.brief: Dùng lại hình `explore_around` ở bài `da-va-dat/lam-quen-voi-da`. Từ khoá tìm ảnh (EN): dry stone wall village path
-image.alt.en: An old wall in the grass
-image.alt.vi: Bức tường rào cũ giữa bãi cỏ
+image.brief: Dùng lại hình `explore_mountains` ở bài `da-va-dat/lam-quen-voi-da`. Từ khoá tìm ảnh (EN): bare rocky mountain peaks
+image.alt.en: Bare, rocky mountain tops
+image.alt.vi: Những đỉnh núi đá trơ trụi
 hint.en: Remember the From the ground picture in lesson one.
 hint.vi: Em nhớ lại ô Từ lòng đất ở bài một nhé.
 explanation_correct.en: At a quarry, people cut rock from the ground.
 explanation_correct.vi: Ở mỏ đá, người ta cắt đá từ lòng đất.
 explanation_wrong.en: People dig rock out of the ground at a quarry.
 explanation_wrong.vi: Người ta đào đá từ lòng đất lên ở mỏ đá.
-> Ruộng lúa và cái ao cũng là nơi người ta đào đất, nên có sức hút. Ba ảnh cùng là cảnh rộng, chụp ngoài trời. Hình câu hỏi là bức tường đá của bài một: đá này lấy từ đâu ra.
+> Ruộng lúa và cái ao cũng là nơi người ta đào đất, nên có sức hút. Ba ảnh cùng là cảnh rộng, chụp ngoài trời.
+> SK-063 (22/11): bài một bỏ ô tường đá `explore_around`; hình câu hỏi đổi sang đỉnh núi đá của ô Núi và vách đá bài một (đá trong tự nhiên, không cho thấy mỏ đá). Câu hỏi, lựa chọn, giải thích giữ: bài một vẫn dạy mỏ đá ở ô Từ lòng đất ("a quarry shows the rock below") và từ `quarry`. Chữ bé nghe không đổi, không cần chạy lại `tts`.
 
 #### option w1_quarry
 correct: true
@@ -714,7 +715,7 @@ image.alt.vi: Đá bọt nổi trên mặt nước
   - Thưởng: đá bọt nổi trên mặt nước.
 - **Hình ghép (một):** câu q6, đá ba-dan và đá phiến cạnh nhau, cùng tông xám.
 - **Dùng lại trong bài:** `granite` (ô `explore_grains`, món `tray_granite`, câu q3, từ `grain`); `pumice` (ô `explore_holes`, món `tray_pumice`, câu q3); `tray_sandstone` (ô `explore_layers`, câu q3); `tray_slate` (câu q4, hình ghép q6); `tray_pink_granite` (câu q4); `tray_rock_sugar`, `tray_sponge` (câu q5); `explore_look` (câu q3); `magnifying_glass` (câu q2); `q1` (từ `compare`).
-- **Dùng lại từ bài khác:** bài một `explore_around` (w1), `quarry` (w1, q4), `tray_concrete` (w2); bài ba `chalk` (q4, dùng trước khi bài ba có ảnh, cùng một ảnh gốc); *Khủng long* `trai-dat-rat-lau-ve-truoc/q2_rice` (w1); *Bề mặt Trái Đất* `dat-va-nuoc-tren-trai-dat/tray_pond` (w1), `nui-lua/tray_dark_rock` (món Chơi, q3, hình ghép q6), `ben-trong-trai-dat/rock` (q5); *Hô hấp* `vi-sao-ta-phai-tho/w1_stone` (q5).
+- **Dùng lại từ bài khác:** bài một `explore_mountains` (w1, SK-063 thay `explore_around`), `quarry` (w1, q4), `tray_concrete` (w2); bài ba `chalk` (q4, dùng trước khi bài ba có ảnh, cùng một ảnh gốc); *Khủng long* `trai-dat-rat-lau-ve-truoc/q2_rice` (w1); *Bề mặt Trái Đất* `dat-va-nuoc-tren-trai-dat/tray_pond` (w1), `nui-lua/tray_dark_rock` (món Chơi, q3, hình ghép q6), `ben-trong-trai-dat/rock` (q5); *Hô hấp* `vi-sao-ta-phai-tho/w1_stone` (q5).
 - **Khó tìm và phương án thay:**
   - Đá phiến thấy rõ mép tách lớp: nếu ảnh mẫu đá phiến chỉ thấy một mặt phẳng, chọn ảnh chụp chéo có mép. Không dùng ảnh mái lợp đá phiến (để dành bài sáu, và Oak dùng ví dụ mái nhà).
   - Bánh bò: ảnh bánh bò trên Commons ít; thay bằng ảnh lát bánh mì nhiều lỗ hay miếng bánh bông lan cắt ngang (cùng ý "lỗ"), giữ là đồ ăn chụp gần cho cùng kiểu với hai thẻ kia.
@@ -732,6 +733,7 @@ image.alt.vi: Đá bọt nổi trên mặt nước
   - DOK từ q1 tới q6: 1, 1, 2, 2, 2, 3. Câu có `misconception`: q6, key `rocks_all_look_same`.
 - **Vị trí đáp án đúng:** hết hiệu lực 15/11 (SK-047, app xáo lựa chọn và kho thẻ từ).
 - **Tham chiếu:** `recall_from.lesson` trỏ `da-va-dat/lam-quen-voi-da` (w1, w2); bài một phải có id trước.
+- **`version` (tester SK-063 N1, 22/11):** w1 lên 2 (đổi hình câu hỏi; chữ giữ, nhưng thống nhất cả đợt). Câu, khối khác giữ.
 - **Màn Chơi, ví dụ để kiểm:**
   - chạm Đá hoa cương hồng, Đá bọt, Sa thạch → đạt;
   - chạm Cục đường phèn → `has_limited`;

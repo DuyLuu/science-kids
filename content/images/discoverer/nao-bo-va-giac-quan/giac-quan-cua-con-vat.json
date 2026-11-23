@@ -1,0 +1,365 @@
+{
+  "note": "SK-063. Designer (agent) chọn 22/11/2026, chờ Duy duyệt. Bài mới nao-bo-va-giac-quan/giac-quan-cua-con-vat: 9 ảnh mới (explore_nose, explore_special, q1, q2_whiskers, q2_tail, q2_paws, q3_bear, q5, catfish_card), còn lại dùng lại hình bài khác (bộ hình vẽ giác quan của chủ đề ở w1, q4). Ảnh Explorer được chép mục (same_as không qua nhóm tuổi). Ảnh nguồn chỉ CC0, Public domain, PDM, CC BY (ghi công); đã kiểm giấy phép ở trang gốc từng ảnh mới.",
+  "images": {
+    "w1": {
+      "same_as": "tray.tray_rain_roof",
+      "lesson": "nao-bo-va-giac-quan/giac-quan-gui-tin-ve-nao"
+    },
+    "w1.w1_nose": {
+      "same_as": "tray.tray_nose",
+      "lesson": "ho-hap/duong-di-cua-khong-khi"
+    },
+    "w1.w1_tongue": {
+      "same_as": "q1.q1_tongue",
+      "lesson": "nao-bo-va-giac-quan/giac-quan-gui-tin-ve-nao"
+    },
+    "w1.w1_ear": {
+      "same_as": "w1.w1_ear",
+      "lesson": "nao-bo-va-giac-quan/nao-dieu-khien-co-the"
+    },
+    "w2": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Differential_grasshopper_(25673035101).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/37/Differential_grasshopper_%2825673035101%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Differential grasshopper (25673035101)",
+      "author": "Melissa McMasters from Memphis, TN, United States",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.0269,
+        "top": 0.1602,
+        "width": 0.7462,
+        "height": 0.8398
+      },
+      "note": "SK-063 (designer 22/11): chép mục `learn.explore.explore_insects` của Explorer `goi-ten-va-nhom-dong-vat/con-trung-va-con-vat-nhieu-chan` (same_as chỉ trỏ được trong cùng nhóm tuổi)."
+    },
+    "w3": {
+      "same_as": "q1",
+      "lesson": "ho-hap/vi-sao-ta-phai-tho"
+    },
+    "learn.explore.explore_like_you": {
+      "same_as": "learn.explore.explore_five",
+      "lesson": "nao-bo-va-giac-quan/giac-quan-gui-tin-ve-nao"
+    },
+    "learn.explore.explore_nose": {
+      "source": "Openverse/Flickr",
+      "openverse_id": "28af66c5-aa67-4cd7-bf38-77685d4422a2",
+      "source_url": "https://www.flickr.com/photos/26344495@N05/50036558928",
+      "file_url": "https://live.staticflickr.com/65535/50036558928_893585bd9f_b.jpg",
+      "title": "Close-up picture of brown dog's nose",
+      "author": "Ivan Radic",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "crop": {
+        "left": 0.23,
+        "top": 0,
+        "width": 0.667,
+        "height": 1
+      },
+      "note": "SK-063 (designer 22/11): cận mũi một chú chó lông nâu, thấy rõ hai lỗ mũi ướt, đầu mõm và ria, mắt mờ phía sau; không người, không vòng cổ, không chữ. Crop vuông quanh mũi (ô Học, kệ, thẻ q3 4:5, thẻ từ 4:3). Thay ảnh Commons «Dog nose 0002» (1200 px, upload.wikimedia.org trả HTTP 429 sáu lần khi tải ảnh gốc, việc của SK-056). Openverse/Flickr: đã mở trang gốc 22/11, Flickr ghi license 4 = CC BY 2.0, tiêu đề như trên, realname «Ivan Radic»."
+    },
+    "learn.explore.explore_night": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Great_horned_owl_along_lower_Columbia_River_(51904109965).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Great_horned_owl_along_lower_Columbia_River_%2851904109965%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Great horned owl along lower Columbia River (51904109965)",
+      "author": "USFWS Pacific",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Great_horned_owl_along_lower_Columbia_River_(51904109965).jpg",
+      "note": "SK-063 (designer 22/11): chép mục `learn.explore.explore_owl` của Explorer `bau-troi-ngay-va-dem/ngay-va-dem` (same_as chỉ trỏ được trong cùng nhóm tuổi)."
+    },
+    "learn.explore.explore_special": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Crotalus_atrox_diamantklapperschlange_kopf.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/99/Crotalus_atrox_diamantklapperschlange_kopf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Crotalus atrox diamantklapperschlange kopf",
+      "author": "Holger Krisp",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "crop": {
+        "left": 0.31,
+        "top": 0,
+        "width": 0.6667,
+        "height": 1
+      },
+      "note": "SK-063 (designer 22/11): đầu rắn đuôi chuông lưng kim cương (Crotalus atrox, một loài rắn lục có hố) nhìn nghiêng, thấy rõ mắt, lỗ mũi và hố cảm nhiệt nằm giữa mắt và lỗ mũi; miệng khép, không nanh, không con mồi, không người; nền cam mờ. Mắt đục vì sắp lột da. Crop vuông lấy trọn đầu (ô Học, kệ, thẻ từ 4:3). Giấy phép kiểm ở trang gốc (Commons API): CC BY 3.0."
+    },
+    "tray.tray_dog_nose": {
+      "same_as": "learn.explore.explore_nose"
+    },
+    "tray.tray_turtle_shell": {
+      "same_as": "q3.q3_turtle",
+      "lesson": "khung-long/vi-sao-khung-long-bien-mat"
+    },
+    "tray.tray_owl_eyes": {
+      "same_as": "learn.explore.explore_night"
+    },
+    "tray.tray_mosquito": {
+      "same_as": "learn.explore.explore_to_brain",
+      "lesson": "nao-bo-va-giac-quan/day-than-kinh-truyen-tin"
+    },
+    "tray.tray_ant_feelers": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Weaver_ant_(Oecophylla_smaragdina)%E0%B4%AA%E0%B5%81%E0%B4%B3%E0%B4%BF%E0%B4%AF%E0%B5%81%E0%B4%B1%E0%B5%81%E0%B4%AE%E0%B5%8D%E0%B4%AA%E0%B5%8D_(15280824806).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Weaver_ant_%28Oecophylla_smaragdina%29%E0%B4%AA%E0%B5%81%E0%B4%B3%E0%B4%BF%E0%B4%AF%E0%B5%81%E0%B4%B1%E0%B5%81%E0%B4%AE%E0%B5%8D%E0%B4%AA%E0%B5%8D_%2815280824806%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Weaver ant (Oecophylla smaragdina)പുളിയുറുമ്പ് (15280824806)",
+      "author": "Rison Thumboor from Thrissur, India",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.211,
+        "top": 0.1247,
+        "width": 0.548,
+        "height": 0.7307
+      },
+      "note": "SK-063 (designer 22/11): chép mục `q4.q4_ant` của Explorer `goi-ten-va-nhom-dong-vat/con-trung-va-con-vat-nhieu-chan` (same_as chỉ trỏ được trong cùng nhóm tuổi)."
+    },
+    "tray.tray_snake_pits": {
+      "same_as": "learn.explore.explore_special"
+    },
+    "tray.tray_egret_wings": {
+      "same_as": "tray.tray_egret",
+      "lesson": "ho-hap/vi-sao-ta-phai-tho"
+    },
+    "tray.tray_cat_whiskers": {
+      "same_as": "q2.q2_whiskers"
+    },
+    "q1": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Open_forest_at_dusk_7th_Brigade_Park_Chermside_P1250488.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Open_forest_at_dusk_7th_Brigade_Park_Chermside_P1250488.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Open forest at dusk 7th Brigade Park Chermside P1250488",
+      "author": "John Robert McPherson",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0.12,
+        "top": 0,
+        "width": 0.74,
+        "height": 0.74
+      },
+      "note": "SK-063 (designer 22/11): hàng cây đen in trên nền trời tím sẫm lúc chạng vạng, ánh sáng còn rất ít; không con vật, không người, nhà, đèn, chữ. Crop 4:3 bỏ cột điện nhỏ ở chân trời. Giấy phép kiểm ở trang gốc (Commons API): CC0."
+    },
+    "q1.q1_hen": {
+      "same_as": "w3.w3_hen",
+      "lesson": "khung-long/khung-long-la-gi"
+    },
+    "q1.q1_owl": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Asian_Barred_Owlet_(29595655707).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/90/Asian_Barred_Owlet_%2829595655707%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Asian Barred Owlet (29595655707)",
+      "author": "Mike Prince from Bangalore, India",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.0006,
+        "top": 0.3335,
+        "width": 0.9994,
+        "height": 0.533
+      },
+      "note": "SK-063 (designer 22/11): chép mục `q1.q1_owl` của Explorer `chuoi-thuc-an/con-vat-kiem-an-the-nao` (same_as chỉ trỏ được trong cùng nhóm tuổi). Mục cắt 5:2 của Explorer (thẻ ba lựa chọn)."
+    },
+    "q1.q1_butterfly": {
+      "same_as": "tray.tray_butterfly",
+      "lesson": "nao-bo-va-giac-quan/giac-quan-gui-tin-ve-nao"
+    },
+    "q2": {
+      "same_as": "w3.w3_cat",
+      "lesson": "khung-long/khung-long-la-gi"
+    },
+    "q2.q2_whiskers": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Golden_tabby_and_white_kitten_n01.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Golden_tabby_and_white_kitten_n01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Golden tabby and white kitten n01",
+      "author": "Marie-Lan Nguyen",
+      "license": "CC BY 2.5",
+      "license_url": "https://creativecommons.org/licenses/by/2.5",
+      "crop": {
+        "left": 0.18,
+        "top": 0.06,
+        "width": 0.34,
+        "height": 0.508
+      },
+      "note": "SK-063 (designer 22/11): mèo con lông vàng trắng đứng trên bờ tường, nền cây xanh mờ. Ba thẻ q2 cắt từ cùng một ảnh, cùng một con mèo (brief): thẻ này cắt vuông mặt mèo, thấy rõ những sợi ria trắng dài hai bên mũi. Không người, không vòng cổ, không chữ. Giấy phép kiểm ở trang gốc (Commons API): CC BY 2.5."
+    },
+    "q2.q2_tail": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Golden_tabby_and_white_kitten_n01.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Golden_tabby_and_white_kitten_n01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Golden tabby and white kitten n01",
+      "author": "Marie-Lan Nguyen",
+      "license": "CC BY 2.5",
+      "license_url": "https://creativecommons.org/licenses/by/2.5",
+      "crop": {
+        "left": 0.67,
+        "top": 0.36,
+        "width": 0.32,
+        "height": 0.478
+      },
+      "note": "SK-063 (designer 22/11): cùng ảnh mèo con của q2_whiskers, cắt vuông cái đuôi cong lên (kèm một phần chân sau)."
+    },
+    "q2.q2_paws": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Golden_tabby_and_white_kitten_n01.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Golden_tabby_and_white_kitten_n01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Golden tabby and white kitten n01",
+      "author": "Marie-Lan Nguyen",
+      "license": "CC BY 2.5",
+      "license_url": "https://creativecommons.org/licenses/by/2.5",
+      "crop": {
+        "left": 0.22,
+        "top": 0.552,
+        "width": 0.3,
+        "height": 0.448
+      },
+      "note": "SK-063 (designer 22/11): cùng ảnh mèo con của q2_whiskers, cắt vuông hai chân trước và bàn chân trắng trên bờ tường."
+    },
+    "q3": {
+      "same_as": "tray.tray_corn",
+      "lesson": "nao-bo-va-giac-quan/giac-quan-gui-tin-ve-nao"
+    },
+    "q3.q3_dog": {
+      "same_as": "learn.explore.explore_nose"
+    },
+    "q3.q3_hen": {
+      "same_as": "w3.w3_hen",
+      "lesson": "khung-long/khung-long-la-gi"
+    },
+    "q3.q3_bear": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Subadult_Sniffs_the_Air_(53290888588).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/94/Subadult_Sniffs_the_Air_%2853290888588%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Subadult Sniffs the Air (53290888588)",
+      "author": "KatmaiNPS",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Subadult_Sniffs_the_Air_(53290888588).jpg",
+      "crop": {
+        "left": 0.08,
+        "top": 0,
+        "width": 0.5344,
+        "height": 1
+      },
+      "note": "SK-063 (designer 22/11): gấu nâu non (vườn quốc gia Katmai, ảnh NPS) đi trên đồng cỏ, mõm hếch lên đánh hơi, thấy cả con, chụp từ xa; không người, xe, lồng, hàng rào, con mồi, chữ. Crop 4:5 cho thẻ bốn lựa chọn. Giấy phép kiểm ở trang gốc (Commons API): Public domain (NPS)."
+    },
+    "q3.q3_ant": {
+      "same_as": "tray.tray_ant_feelers"
+    },
+    "q4": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Asian_Barred_Owlet_(29595655707).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/90/Asian_Barred_Owlet_%2829595655707%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Asian Barred Owlet (29595655707)",
+      "author": "Mike Prince from Bangalore, India",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.4175,
+        "top": 0.25,
+        "width": 0.525,
+        "height": 0.7
+      },
+      "note": "SK-063 (designer 22/11): chép mục `learn.explore.explore_hunt` của Explorer `chuoi-thuc-an/con-vat-kiem-an-the-nao` (same_as chỉ trỏ được trong cùng nhóm tuổi)."
+    },
+    "q4.q4_seeing": {
+      "same_as": "w1.w1_eye",
+      "lesson": "nao-bo-va-giac-quan/nao-dieu-khien-co-the"
+    },
+    "q4.q4_hearing": {
+      "same_as": "w1.w1_ear",
+      "lesson": "nao-bo-va-giac-quan/nao-dieu-khien-co-the"
+    },
+    "q4.q4_tasting": {
+      "same_as": "q1.q1_tongue",
+      "lesson": "nao-bo-va-giac-quan/giac-quan-gui-tin-ve-nao"
+    },
+    "q5": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Small_animal_burrow_at_Charlie%27s_Creek.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Small_animal_burrow_at_Charlie%27s_Creek.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Small animal burrow at Charlie's Creek",
+      "author": "Rriley1101",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0.15,
+        "top": 0.42,
+        "width": 0.6,
+        "height": 0.3375
+      },
+      "note": "SK-063 (designer 22/11): cửa một cái hang nhỏ của con vật trên nền đất rừng, cạnh một đoạn rễ cây, bên trong tối đen; không thấy con vật, người, chữ. Crop 4:3 quanh cửa hang. Hình câu hỏi q5 (app ẩn khi mọi lựa chọn có hình). Thay ảnh «Rabbit burrow entrance» (1200 px, upload.wikimedia.org trả HTTP 429 khi tải ảnh gốc, SK-056). Giấy phép kiểm ở trang gốc (Commons API): CC0."
+    },
+    "q5.q5_cat": {
+      "same_as": "w3.w3_cat",
+      "lesson": "khung-long/khung-long-la-gi"
+    },
+    "q5.q5_snake": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Trimeresurus_albolabris_235096542.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Trimeresurus_albolabris_235096542.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Trimeresurus albolabris 235096542",
+      "author": "Nadezhda Bortnikova",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "crop": {
+        "left": 0,
+        "top": 0.18,
+        "width": 1,
+        "height": 0.6023
+      },
+      "note": "SK-063 (designer 22/11, sửa theo content-editor): rắn lục mép trắng (Trimeresurus albolabris, loài rắn lục có hố cảm nhiệt, có ở Việt Nam) cuộn tròn nằm yên trên lá, ban ngày, thấy cả con; miệng khép, không nanh, không con mồi, không người, không chữ. Thay ảnh rắn roi Philippines (Dendrelaphis) chép từ Explorer chim-va-bo-sat q5, loài đó không có hố cảm nhiệt. Khác ảnh đầu rắn đuôi chuông của ô explore_special. Crop 5:2 lấy trọn vòng cuộn. Giấy phép kiểm ở trang gốc (Commons API): CC BY 4.0."
+    },
+    "q5.q5_butterfly": {
+      "same_as": "tray.tray_butterfly",
+      "lesson": "nao-bo-va-giac-quan/giac-quan-gui-tin-ve-nao"
+    },
+    "q6": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Jack_Russell_Terrier_lying_on_the_floor_(2008).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/84/Jack_Russell_Terrier_lying_on_the_floor_%282008%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Jack Russell Terrier lying on the floor (2008)",
+      "author": "JazTan",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "crop": {
+        "left": 0.0,
+        "top": 0.0,
+        "width": 1.0,
+        "height": 1.0
+      },
+      "note": "SK-063 (designer 22/11): chép mục `learn.explore.explore_pets` của Explorer `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha` (same_as chỉ trỏ được trong cùng nhóm tuổi)."
+    },
+    "vocab.whiskers": {
+      "same_as": "q2.q2_whiskers"
+    },
+    "vocab.sniff": {
+      "same_as": "learn.explore.explore_nose"
+    },
+    "vocab.warmth": {
+      "same_as": "learn.explore.explore_special"
+    },
+    "vocab.feelers": {
+      "same_as": "tray.tray_ant_feelers"
+    },
+    "vocab.owl": {
+      "same_as": "learn.explore.explore_night"
+    },
+    "reward.catfish_card": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Aquarium_tropical_de_Pierrefitte-Nestalas_03082018_Clarias_batrachus_4.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Aquarium_tropical_de_Pierrefitte-Nestalas_03082018_Clarias_batrachus_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Aquarium tropical de Pierrefitte-Nestalas 03082018 Clarias batrachus 4",
+      "author": "Vassil",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0.46,
+        "top": 0.12,
+        "width": 0.478,
+        "height": 0.7
+      },
+      "note": "SK-063 (designer 22/11): cá trê (Clarias batrachus, walking catfish) nằm sát đáy sỏi trong bể nước trong, nhìn nghiêng, thấy rõ những sợi râu dài quanh miệng; không lưới, móc câu, tay người, không chữ. Crop vuông lấy đầu, râu và nửa thân trước (thẻ thưởng). Giấy phép kiểm ở trang gốc (Commons API): CC0."
+    }
+  }
+}

@@ -1,0 +1,765 @@
+---
+id: ab69269f-aa85-42b7-bf83-b8768f408e7f
+topic: thoi-tiet-va-thien-tai
+slug: giong-sam-va-set
+order: 2
+stage: core
+est_minutes: 8
+sensitive: false
+archived: false
+ai_draft: true
+---
+
+## Tiêu đề
+en: Thunderstorms and lightning
+vi: Giông, sấm và sét
+> Đúng từng chữ danh mục SK-062 bảng 1b (#5 bài 2). Bài mới của SK-063, đứng ở chỗ bài lưu kho `02-do-thoi-tiet.md` (file đó giữ nguyên, `archived: true`).
+
+## Mục tiêu
+en: I can explain lightning and where it strikes.
+vi: Em giải thích được sét là gì và sét hay đánh vào đâu.
+> Trạng thái: **nháp do AI soạn (content-editor), chưa duyệt.** Ticket SK-063, ngày 22/11/2026. Mọi dòng `id:` để trống. Phiên chính chạy `ids` cho bài này **trước** bài ba, vì câu w1 bài ba trỏ về đây.
+> G1–G5 (bản rà 20/11 mục 1): tên bài, Mục tiêu, ý chính chỉ nói hiện tượng tự nhiên; không người, nghề, dụng cụ, nước nào. Câu an toàn chỉ ở ô "Cùng người lớn" (SK-063 Quyết định 4); không câu Khởi động, Quiz nào hỏi về an toàn.
+> **Không dạy "thấy chớp trước, nghe sấm sau"** (bản rà 20/11 mục 8.2 ý 2): ý đó dạy ở #13 bài 4. Bài này nhắc sấm đúng một câu, ở ví dụ ba ô "Tia sét". Không so tốc độ ánh sáng và âm thanh, không đếm giây, không câu Khởi động, Quiz nào hỏi về sấm.
+> Ý nhiệt kế của bài hai cũ chuyển sang Discoverer #9 bài 4 (số mới 22/11), không dạy ở đây.
+
+## Ý chính
+1.en: Thunderstorm clouds are very tall and dark.
+1.vi: Mây giông cao vút và tối sẫm.
+2.en: Lightning is a giant spark of electricity.
+2.vi: Sét là một tia lửa điện khổng lồ.
+3.en: Lightning often strikes the tallest thing around.
+3.vi: Sét hay đánh vào vật cao nhất ở xung quanh.
+> Ba ý đi từ thứ nhìn thấy (đám mây giông), tới thứ phải hiểu qua so sánh (sét là điện, như tia lửa lách tách ở áo len), tới một quy luật bé dùng để đoán (sét hay đánh vào vật cao nhất).
+> [CẦN KIỂM] Ý ba: sét hay đánh vào vật cao, nhọn, đứng riêng, nhưng không phải lúc nào cũng vậy; chữ cho trẻ nói "hay" · "often".
+
+## Khởi động
+
+> Ba câu, ba mốc (syllabus-progression mục 7), DOK một, mọi câu có hình:
+> - w1 ôn bài một (một ngày): hỏi lại ý `clouds_are_smoke`, không gắn key (luật chỉ đếm câu misconception ở Quiz). Giải thích khi đúng giữ đúng chữ ý chính ba bài một.
+> - w2 ôn *Não bộ và giác quan* bài hai (khoảng một tuần): da gửi tin về não. Giải thích khi đúng bắc cầu sang cơn giông (gió mát ùa tới trước khi mưa). Gợi ý đủ để bé chưa học chủ đề đó vẫn làm được.
+> - w3 ôn *Bề mặt Trái Đất* bài bốn (khoảng một tháng): núi lửa trào ra đá nóng chảy. Giải thích khi đúng bắc cầu sang sét (mây tro núi lửa cũng sinh ra sét), nối với ô "Băng trong mây".
+
+### w1
+id: d3346025-3241-4ec0-ad7d-b54dabf3ea99
+format: true_false
+version: 1
+dok: 1
+recall_from.kind: lesson
+recall_from.lesson: thoi-tiet-va-thien-tai/nang-mua-gio-may
+prompt.en: Clouds are made of smoke.
+prompt.vi: Mây được làm từ khói.
+image.brief: Dùng lại hình `explore_cloudy` ở bài `thoi-tiet-va-thien-tai/nang-mua-gio-may`. Từ khoá tìm ảnh (EN): cloudy sky grey white clouds countryside
+image.alt.en: White and grey clouds over the fields
+image.alt.vi: Mây trắng và mây xám trên cánh đồng
+answer: false
+hint.en: Think of the fog on cold glass.
+hint.vi: Em nghĩ tới lớp mờ trên mặt kính lạnh nhé.
+explanation_correct.en: Clouds are made of tiny drops of water.
+explanation_correct.vi: Mây gồm rất nhiều giọt nước nhỏ li ti.
+explanation_wrong.en: Clouds are tiny water drops that can fall as rain.
+explanation_wrong.vi: Mây là những giọt nước li ti, có thể rơi thành mưa.
+feedback_true.en: Smoke comes from fires, and it brings no rain.
+feedback_true.vi: Khói bay lên từ lửa, khói không mang mưa tới.
+> Câu khẳng định, đáp án Sai; giải thích khi đúng đứng một mình được (thẻ ôn "Ý sai → Ý đúng", SK-047), giữ đúng chữ ý chính ba bài một. Gợi ý trỏ bằng chứng (ví dụ ba ô "Trời nhiều mây" bài một: lớp mờ trên kính lạnh là giọt nước), không trỏ câu của ô.
+> Hình câu hỏi là ảnh mây của ô "Trời nhiều mây" bài một: vật được hỏi, không cho thấy mây làm bằng gì.
+
+### w2
+id: 19490c41-34d4-4c15-b34d-045280047254
+format: true_false
+version: 1
+dok: 1
+recall_from.kind: lesson
+recall_from.lesson: nao-bo-va-giac-quan/day-than-kinh-truyen-tin
+prompt.en: Nerves carry a message from your skin to your brain.
+prompt.vi: Dây thần kinh mang tin từ da em về não.
+image.brief: Dùng lại hình `q3_rain` ở bài `nao-bo-va-giac-quan/day-than-kinh-truyen-tin`. Từ khoá tìm ảnh (EN): raindrops on arm skin close up
+image.alt.en: Raindrops on an arm
+image.alt.vi: Giọt mưa trên cánh tay
+answer: true
+hint.en: Remember the mosquito on your arm.
+hint.vi: Em nhớ lại con muỗi đậu trên tay nhé.
+explanation_correct.en: Before a thunderstorm, your skin can feel a cool gust.
+explanation_correct.vi: Trước cơn giông, da em có thể thấy gió mát ùa tới.
+explanation_wrong.en: Skin sends messages to your brain along nerves.
+explanation_wrong.vi: Da gửi tin về não theo dây thần kinh.
+feedback_false.en: That is how you feel a mosquito land.
+feedback_false.vi: Nhờ vậy em thấy ngay khi muỗi đậu.
+> Câu giữ đúng chữ câu ô `explore_to_brain` của *Não bộ và giác quan* bài hai. Gợi ý trỏ ví dụ con muỗi của bài đó (như câu w2 bài lưu kho `do-thoi-tiet`, đã qua SK-047). Câu này là câu mới, key và `id` mới.
+> [CẦN KIỂM] Trước khi mưa giông tới thường có một đợt gió mát, giật mạnh (luồng không khí lạnh từ mây giông đổ xuống rồi toả ra).
+
+### w3
+id: f9d6e560-5eb2-4bf6-a213-fa4e44a3d358
+format: single_choice
+version: 1
+dok: 1
+recall_from.kind: lesson
+recall_from.lesson: be-mat-trai-dat/nui-lua
+prompt.en: What comes out when a volcano erupts?
+prompt.vi: Núi lửa phun trào thì thứ gì trào ra?
+image.brief: Dùng lại hình `q1` ở bài `be-mat-trai-dat/nui-lua`. Từ khoá tìm ảnh (EN): volcano cone quiet landscape
+image.alt.en: A quiet volcano
+image.alt.vi: Núi lửa đang yên lặng
+hint.en: Remember what flows down the side of a volcano.
+hint.vi: Em nhớ lại thứ chảy xuống sườn núi lửa nhé.
+explanation_correct.en: Ash clouds from volcanoes can even make lightning.
+explanation_correct.vi: Mây tro núi lửa còn có thể sinh ra sét.
+explanation_wrong.en: A volcano pours out hot melted rock called lava.
+explanation_wrong.vi: Núi lửa trào ra đá nóng chảy, gọi là dung nham.
+> Ba ảnh của *Núi lửa* (cùng là ảnh chụp). Củi đang cháy có sức hút vì `volcano_is_fire`; nước đá có sức hút vì ngược hẳn (bé chọn bừa). Hình câu hỏi là núi lửa đang yên lặng của bài đó, không cho thấy thứ gì trào ra.
+> [CẦN KIỂM] Mây tro núi lửa có thể sinh ra sét (hạt tro va vào nhau, giống hạt băng trong mây giông).
+
+#### option w3_rock
+correct: true
+label.en: hot melted rock
+label.vi: đá nóng chảy
+image.brief: Dùng lại hình `q4_slope` ở bài `be-mat-trai-dat/nui-lua`. Từ khoá tìm ảnh (EN): lava flow volcano slope
+image.alt.en: Red-hot lava on a volcano
+image.alt.vi: Dung nham đỏ rực trên sườn núi lửa
+
+#### option w3_ice
+correct: false
+feedback.en: Ice is frozen water, but a volcano is very hot.
+feedback.vi: Nước đá thì lạnh, còn núi lửa rất nóng.
+label.en: ice
+label.vi: nước đá
+image.brief: Dùng lại hình `q1_ice` ở bài `be-mat-trai-dat/nui-lua`. Từ khoá tìm ảnh (EN): ice cubes glass
+image.alt.en: Ice in a glass
+image.alt.vi: Nước đá trong cốc
+
+#### option w3_fire
+correct: false
+feedback.en: A volcano has melted rock, not burning wood.
+feedback.vi: Núi lửa có đá nóng chảy, không có củi cháy.
+label.en: burning wood
+label.vi: củi đang cháy
+image.brief: Dùng lại hình `q3_fire` ở bài `be-mat-trai-dat/nui-lua`. Từ khoá tìm ảnh (EN): campfire flames wood
+image.alt.en: A wood fire burning
+image.alt.vi: Đống lửa củi đang cháy
+
+## Học
+
+> Năm ô: bốn ô tự nhiên, từ cụ thể tới trừu tượng, rồi ô "Cùng người lớn".
+> - Mây giông (ý chính một). Ví dụ một nhắc lại Explorer *Thời tiết và các mùa* bài 4 ("The rainy season often has afternoon rain."), một câu, mức thấy; ba ví dụ sau đào sâu ở mức biết. Bé chưa học Explorer vẫn hiểu.
+> - Băng trong mây: sét lấy điện từ đâu (hạt băng va vào nhau). Ô nói rõ là hạt băng *bên trong một đám mây*, để không nuôi ý "hai đám mây va vào nhau".
+> - Tia sét (ý chính hai): so sánh với tia lửa lách tách ở áo len; câu duy nhất về sấm ở ví dụ ba.
+> - Vật cao (ý chính ba). Ô **không** nói "sét đánh nhiều lần vào một chỗ" (câu q6 để bé tự suy ra) và **không** liệt kê các lựa chọn của câu q3 (để câu q3 là áp dụng).
+> - Cùng người lớn: câu an toàn khi có giông sét (G3). Ô không doạ: không nói "bị sét đánh", "chết", "cháy nhà".
+> App 0.1.0 chỉ hiện `explore_groups` đầu tiên và `word_list` đầu tiên, nên ô "Cùng người lớn" là nhóm thứ năm của cùng khối `explore`, không phải khối riêng.
+
+### explore
+id: 0904121c-d55c-4d66-9ac8-466f3ff5b06c
+type: explore_groups
+version: 1
+prompt.en: Tap each picture
+prompt.vi: Chạm từng hình
+complete_when: all_seen
+
+#### group explore_cloud
+label.en: Storm clouds
+label.vi: Mây giông
+color: nau_dat
+sentence.en: Thunderstorm clouds are very tall and dark.
+sentence.vi: Mây giông cao vút và tối sẫm.
+image.brief: [ảnh] Một đám mây giông khổng lồ (mây vũ tích) chụp từ rất xa: thân mây trắng xám vươn cao như cái tháp, đỉnh xoè phẳng như cái đe, chân mây tối sẫm, có thể thấy màn mưa xám dưới chân mây; trời xanh hai bên; mặt đất hay mặt biển chỉ là một dải mỏng ở mép dưới; không có tia sét, không có người, không có nhà gần, không có chữ; ưu tiên ảnh public domain của NOAA hoặc NASA. Món kệ `tray_tall_cloud`, câu q1 (đáp án), câu q2 (hình câu hỏi), từ thunderstorm; câu w1 và thẻ q2_thunderstorm của bài ba dùng lại ảnh này. Từ khoá tìm ảnh (EN): cumulonimbus anvil cloud tower
+image.alt.en: A very tall storm cloud
+image.alt.vi: Đám mây giông cao vút
+examples.1.en: rainy seasons often bring afternoon storms
+examples.1.vi: mùa mưa hay có mưa giông buổi chiều
+examples.2.en: they grow on hot, wet days
+examples.2.vi: mây giông lớn lên vào những ngày nóng ẩm
+examples.3.en: some grow taller than the highest mountain
+examples.3.vi: có đám cao hơn cả ngọn núi cao nhất
+examples.4.en: they bring heavy rain and gusty wind
+examples.4.vi: mây giông mang mưa rất to và gió giật
+> [CẦN KIỂM] Đỉnh mây vũ tích thường cao khoảng mười tới mười lăm cây số, có khi hơn; đỉnh Everest cao khoảng tám phẩy tám cây số. Ví dụ ba nói "có đám" · "some", không nói mọi đám mây giông.
+> [CẦN KIỂM] Giông nhiệt hay hình thành vào chiều và chập tối những ngày nóng ẩm (ví dụ một, hai; câu q4).
+
+#### group explore_ice
+label.en: Ice inside
+label.vi: Băng trong mây
+color: cham
+sentence.en: Bits of ice in the cloud bump and make electricity.
+sentence.vi: Hạt băng trong mây va vào nhau, tạo ra điện.
+image.brief: [ảnh] Những hạt mưa đá trắng đục to cỡ hạt đậu nằm rải trên bãi cỏ xanh ngay sau cơn giông, chụp gần; vài hạt đang tan; không có người, không có tay, không có thước đo hay đồng xu để so cỡ, không có chữ. Thẻ q2_hail của câu q2, món kệ `tray_hail` và từ hail dùng lại ảnh này. Từ khoá tìm ảnh (EN): hailstones on green grass
+image.alt.en: Hailstones on the grass
+image.alt.vi: Hạt mưa đá trên bãi cỏ
+examples.1.en: the top of the cloud is freezing cold
+examples.1.vi: đỉnh mây giông lạnh buốt
+examples.2.en: strong wind tosses ice up and down
+examples.2.vi: gió trong mây tung hạt băng lên xuống
+examples.3.en: sometimes the ice falls as hail
+examples.3.vi: có khi băng rơi xuống thành mưa đá
+examples.4.en: the cloud slowly fills with electricity
+examples.4.vi: đám mây tích dần đầy điện
+> [CẦN KIỂM] Trong mây giông, hạt băng nhỏ và hạt băng xốp va vào nhau khi gió đưa lên xuống, làm các phần của đám mây mang điện khác nhau. Chữ cho trẻ nói gọn "va vào nhau, tạo ra điện". Mưa đá hình thành trong mây giông.
+> Ảnh hạt mưa đá là thứ thật, chụp được, của bên trong đám mây; không vẽ sơ đồ điện tích. Tên ô ngắn để màn Học không quá dài chữ.
+
+#### group explore_lightning
+label.en: Lightning
+label.vi: Tia sét
+color: vang_hoe
+sentence.en: Lightning is a giant spark of electricity.
+sentence.vi: Sét là một tia lửa điện khổng lồ.
+image.brief: [ảnh] Một tia sét ngoằn ngoèo từ đám mây đen đánh xuống một cánh đồng trống hoặc mặt biển, lúc chạng vạng hay ban đêm, chụp từ rất xa; không thấy chỗ sét chạm vào là cây, nhà hay cột (để khác ô "Vật cao"); không có người, không có nhà gần, không có chữ, không có dấu bản quyền in trên ảnh; ưu tiên ảnh public domain của NOAA. Thẻ q2_lightning của câu q2, món kệ `tray_bolt` và từ lightning dùng lại ảnh này. Từ khoá tìm ảnh (EN): lightning bolt night sky field
+image.alt.en: A lightning bolt in the night sky
+image.alt.vi: Tia sét trên bầu trời đêm
+examples.1.en: like a sweater's tiny crackle, but huge
+examples.1.vi: như tia lửa lách tách ở áo len, nhưng khổng lồ
+examples.2.en: it flashes with very bright light
+examples.2.vi: sét loé lên ánh sáng rất chói
+examples.3.en: thunder is the sound lightning makes
+examples.3.vi: tiếng sấm là tiếng nổ do tia sét tạo ra
+examples.4.en: most lightning stays inside the clouds
+examples.4.vi: phần lớn tia sét chỉ loé trong mây
+> Ví dụ ba là **câu duy nhất của bài nói về sấm** (SK-063 bảng A). Không thêm câu nào về khoảng cách, thời gian giữa chớp và sấm.
+> Ví dụ hai nối #12 bài 2 *Nguồn sáng trong tự nhiên: Mặt Trời, tia sét, đom đóm* (sét là một nguồn sáng). Bài này không dạy nguồn sáng; món bẫy đom đóm ở kệ Chơi là "không có trong cơn giông", không phải "không phát sáng".
+> [CẦN KIỂM] Tia lửa lách tách khi cởi áo len trong phòng tối và tia sét cùng là điện phóng qua không khí, khác nhau rất xa về độ lớn. Phần lớn tia sét loé trong mây hoặc giữa các đám mây; ít hơn mới đánh xuống đất. Tiếng sấm do tia sét làm không khí nóng lên và nở ra rất nhanh.
+
+#### group explore_tall
+label.en: Tall things
+label.vi: Vật cao
+color: gi_dong
+sentence.en: Lightning often strikes the tallest thing around.
+sentence.vi: Sét hay đánh vào vật cao nhất ở xung quanh.
+image.brief: [ảnh] Tia sét đánh trúng đỉnh một ngọn tháp ăng-ten cao đứng giữa vùng đất thấp, chụp từ rất xa lúc trời tối; thấy rõ tia sét chạm vào đỉnh tháp; không có chữ, logo, người; không thấy cháy nổ; tháp không phải công trình nổi tiếng có tên (để ảnh không thành ảnh về một địa danh). Từ khoá tìm ảnh (EN): lightning strike tower top night
+image.alt.en: Lightning hitting the top of a tall tower
+image.alt.vi: Tia sét đánh vào đỉnh một ngọn tháp cao
+examples.1.en: a tall pole in an open field
+examples.1.vi: cây cột cao giữa bãi đất trống
+examples.2.en: the roof of a tall building
+examples.2.vi: nóc một toà nhà cao tầng
+examples.3.en: tall things are closer to the cloud
+examples.3.vi: vật cao ở gần đám mây hơn
+examples.4.en: it can split a tree trunk
+examples.4.vi: sét có thể làm toác thân cây
+> Ví dụ một, hai cố ý khác các lựa chọn của câu q3 (cây đứng một mình, tháp trên đồi, đỉnh núi): câu q3 là áp dụng quy luật, không phải nhớ lại danh sách. Ô không nói "sét đánh nhiều lần vào cùng một chỗ" (câu q6).
+> Designer 22/11 (SK-063, lệch brief 1): ảnh là cột thép thu sét cao ở vùng đất trũng ven biển, trời giông xám chưa tối hẳn (không có ảnh hợp lệ tháp không tên lúc trời tối). Biên tập kiểm 22/11: `alt` "Lightning hitting the top of a tall tower" · "Tia sét đánh vào đỉnh một ngọn tháp cao" vẫn đúng với ảnh, giữ; ảnh còn khớp ví dụ một ("a tall pole"). Không đổi chữ bé nghe.
+> [CẦN KIỂM] "Vật cao gần mây hơn nên sét hay đánh vào" là cách nói giản lược. Sét làm toác, sém thân cây là có thật; ví dụ bốn không nói cháy.
+
+#### group explore_grown_up
+label.en: With grown-ups
+label.vi: Cùng người lớn
+color: do_son
+sentence.en: When a thunderstorm comes, go inside with a grown-up.
+sentence.vi: Khi có giông, em cùng người lớn vào trong nhà.
+image.brief: [hình vẽ] Một bạn nhỏ nắm tay một người lớn đi vào cửa một ngôi nhà, vẽ cả hai từ phía sau, không vẽ nét mặt; xa xa sau lưng là cánh đồng dưới đám mây giông đen kịt, chưa có sét, chưa mưa; nhà cửa nguyên vẹn; không có chữ. Cùng nét các hình vẽ có trẻ của chủ đề (hình `explore_inside`, `tray_dry` ở bài lưu kho `an-toan-khi-co-bao-lu`).
+image.alt.en: A child and a grown-up going inside
+image.alt.vi: Bạn nhỏ cùng người lớn vào nhà
+examples.1.en: keep away from trees, even a row of them
+examples.1.vi: tránh xa cây cao, kể cả một hàng cây
+> SK-063 (22/11, tester rà lượt 1, góp ý 3): ví dụ cũ "keep away from tall, lone trees" · "tránh xa cây cao đứng một mình" cộng với `feedback` của `q3_bush` ("Hàng cây cao bên cạnh gần đám mây hơn.") dễ làm bé hiểu đứng dưới hàng cây cao là an toàn. Ví dụ mới nói tránh xa mọi cây cao. Chạy lại `tts` EN và VI cho dòng này.
+examples.2.en: get out of pools, lakes and the sea
+examples.2.vi: đang tắm ao, hồ, biển thì lên bờ
+examples.3.en: stay inside until the storm has passed
+examples.3.vi: ở trong nhà tới khi cơn giông qua hẳn
+examples.4.en: do what grown-ups say
+examples.4.vi: làm theo lời người lớn dặn
+> Ô "Cùng người lớn" (G3; SK-063 Quyết định 4 cho bài này một ô như vậy). Câu an toàn chỉ ở đây; không câu Khởi động, Quiz nào hỏi về an toàn. Ô không nhắc sấm (sấm chỉ một câu ở ô "Tia sét").
+> [CẦN KIỂM] Lời khuyên khi có giông sét cho trẻ theo khuyến cáo hiện hành của cơ quan phòng chống thiên tai Việt Nam: vào nhà kiên cố, không trú dưới cây cao đứng một mình, lên khỏi mặt nước, chờ giông tan hẳn mới ra ngoài. Biên tập nhớ cơ quan khí tượng Mỹ khuyên chờ ba mươi phút sau tiếng sấm cuối; chữ cho trẻ không đưa số.
+
+### new_words
+id: 7206476c-59f5-4fd0-a864-52a096879e8a
+type: word_list
+version: 1
+title.en: New words
+title.vi: Từ mới
+term_keys: thunderstorm, lightning, spark
+
+## Chơi
+
+> "Tìm ba thứ có trong cơn giông": một đám mây giông, một tia sét, và mưa hoặc mưa đá. Đạt khi đủ ba nhóm và không chọn thứ của ngày êm trời. Chạm hình đã chọn để bỏ ra. Trò dùng ngay ý chính một, hai và ô "Băng trong mây".
+> Ba món bẫy, mỗi món giống một nhóm: đám mây trắng nhỏ (cũng là mây), đom đóm phát sáng (cũng là ánh sáng loé trong đêm), nắng chói (cũng sáng như tia sét). Lời nhắn `has_limited` nói một lý do chung cho cả ba.
+> Cả kệ là ảnh chụp (Quy ước hình mục hai ở `_topic.md`): mây giông, sét, mưa đá, đom đóm đều có ảnh public domain hoặc CC BY.
+
+### tray
+id: c9ce5e4a-7ce3-4661-85fc-47b3e20a8027
+type: build_tray
+version: 1
+prompt.en: Find three parts of a thunderstorm
+prompt.vi: Tìm ba thứ có trong cơn giông
+capacity: 3
+success_when: all_required_and_no_limit
+messages.start.en: Find a storm cloud, lightning, and rain or hail.
+messages.start.vi: Em tìm mây giông, tia sét, và mưa hoặc mưa đá nhé.
+messages.full.en: No more room! Tap one to take it off.
+messages.full.vi: Hết chỗ rồi! Em chạm vào để bỏ ra nhé.
+messages.balanced.en: Great! A thunderstorm has all three.
+messages.balanced.vi: Tuyệt! Cơn giông có đủ cả ba thứ này.
+messages.has_limited.en: That belongs to calm weather, not a storm.
+messages.has_limited.vi: Thứ đó có lúc trời êm, không có trong cơn giông.
+messages.missing.tray_cloud.en: You still need a storm cloud.
+messages.missing.tray_cloud.vi: Em còn thiếu mây giông.
+messages.missing.tray_flash.en: You still need lightning.
+messages.missing.tray_flash.vi: Em còn thiếu tia sét.
+messages.missing.tray_falling.en: You still need rain or hail.
+messages.missing.tray_falling.vi: Em còn thiếu mưa hoặc mưa đá.
+
+#### group tray_cloud
+label.en: Storm cloud
+label.vi: Mây giông
+color: nau_dat
+role: required
+
+#### group tray_flash
+label.en: Lightning
+label.vi: Tia sét
+color: vang_hoe
+role: required
+
+#### group tray_falling
+label.en: Rain or hail
+label.vi: Mưa hoặc mưa đá
+color: cham
+role: required
+
+#### group tray_calm
+label.en: Not from a storm
+label.vi: Không có trong giông
+color: do_son
+role: limit
+> Nhãn `limit` dạng "Not …" · "Không …", gọi tên loại, không gọi tên món bẫy. Dòng điều kiện sẽ là "Cần đủ Mây giông, Tia sét, Mưa hoặc mưa đá · Không có trong giông".
+
+#### item tray_tall_cloud
+label.en: A tall storm cloud
+label.vi: Đám mây giông cao vút
+group: tray_cloud
+image.brief: Dùng lại hình `explore_cloud`. Từ khoá tìm ảnh (EN): cumulonimbus anvil cloud tower
+image.alt.en: A very tall storm cloud
+image.alt.vi: Đám mây giông cao vút
+
+#### item tray_fireflies
+label.en: Fireflies glowing
+label.vi: Đom đóm phát sáng
+group: tray_calm
+image.brief: [ảnh] Đom đóm phát sáng ban đêm trên bãi cỏ hay ven rừng: nhiều đốm sáng vàng xanh lơ lửng trên nền cỏ cây tối; không có người, đèn điện, chữ; phơi sáng vừa phải, đốm sáng tròn hoặc vệt ngắn. Explorer `bau-troi-ngay-va-dem/ngay-va-dem` đã chọn một ảnh đom đóm; `same_as` không sang nhóm tuổi khác, nên designer chép mục đó (giữ ghi công) nếu hợp. Từ khoá tìm ảnh (EN): fireflies glowing night grass
+image.alt.en: Fireflies glowing at night
+image.alt.vi: Đom đóm phát sáng ban đêm
+
+#### item tray_bolt
+label.en: Lightning to the ground
+label.vi: Sét đánh xuống đất
+group: tray_flash
+image.brief: Dùng lại hình `explore_lightning`. Từ khoá tìm ảnh (EN): lightning bolt night sky field
+image.alt.en: A lightning bolt in the night sky
+image.alt.vi: Tia sét trên bầu trời đêm
+
+#### item tray_rain
+label.en: Heavy rain
+label.vi: Mưa như trút nước
+group: tray_falling
+image.brief: Dùng lại hình `q1_rain` ở bài `be-mat-trai-dat/nui-lua`. Từ khoá tìm ảnh (EN): heavy rain house garden
+image.alt.en: Heavy rain falling
+image.alt.vi: Mưa to đang rơi
+
+#### item tray_white_cloud
+label.en: A small white cloud
+label.vi: Đám mây trắng nhỏ
+group: tray_calm
+image.brief: [ảnh] Vài đám mây trắng nhỏ, xốp, rời nhau trên nền trời xanh ngày nắng đẹp; mây thấp, dẹt, không vươn cao thành tháp, chân mây không tối; mặt đất chỉ là dải mỏng ở mép dưới hoặc không thấy; không có chữ. Câu q1 dùng lại ảnh này. Từ khoá tìm ảnh (EN): fair weather cumulus clouds
+image.alt.en: Small white clouds in a blue sky
+image.alt.vi: Mấy đám mây trắng nhỏ trên trời xanh
+> Không dùng ảnh "đám mây trắng lớn" `q2_cloud` của *Đất và nước trên Trái Đất*: mây trắng lớn có thể lớn dần thành mây giông, câu q1 sẽ có hai đáp án.
+
+#### item tray_dark_base
+label.en: Dark clouds rolling in
+label.vi: Mây đen ùn ùn kéo tới
+group: tray_cloud
+image.brief: [ảnh] Một dải mây đen dày, dài, sà thấp (mây thềm trước cơn giông) đang kéo tới trên một cánh đồng trống hoặc mặt biển, phía trước còn trời sáng; chưa thấy tia sét; không có người, xe, nhà gần, không có chữ. Câu q3 dùng lại ảnh này làm hình câu hỏi. Từ khoá tìm ảnh (EN): shelf cloud storm approaching field
+image.alt.en: Dark clouds rolling in
+image.alt.vi: Mây đen ùn ùn kéo tới
+
+#### item tray_cloud_flash
+label.en: Lightning inside a cloud
+label.vi: Sét loé trong mây
+group: tray_flash
+image.brief: [ảnh] Ban đêm, cả một đám mây sáng rực từ bên trong vì sét, không thấy tia sét chạm đất; không có đèn thành phố gần, không có người, không có chữ. Câu q5 dùng lại ảnh này làm hình câu hỏi. Từ khoá tìm ảnh (EN): intracloud lightning cloud glowing night
+image.alt.en: A cloud lit up by lightning
+image.alt.vi: Đám mây sáng rực vì sét
+
+#### item tray_sun
+label.en: Bright sunshine
+label.vi: Nắng chói chang
+group: tray_calm
+image.brief: Dùng lại hình `q3_sun` ở bài `be-mat-trai-dat/nui-lua`. Từ khoá tìm ảnh (EN): sun bright blue sky
+image.alt.en: The bright sun in the sky
+image.alt.vi: Mặt Trời chói sáng trên trời
+
+#### item tray_hail
+label.en: Hailstones
+label.vi: Hạt mưa đá
+group: tray_falling
+image.brief: Dùng lại hình `explore_ice`. Từ khoá tìm ảnh (EN): hailstones on green grass
+image.alt.en: Hailstones on the grass
+image.alt.vi: Hạt mưa đá trên bãi cỏ
+
+## Quiz
+
+> Sáu câu, dễ tới khó. DOK từ q1 tới q6: 1, 1, 2, 2, 2, 3 (Discoverer 2·3·1). Bốn format: `single_choice` (q1, q4), `fill_blank_bank` (q2), `multi_choice` (q3, ba đáp án đúng), `true_false` (q5 Sai, q6 Đúng). Mọi câu có hình ở câu hỏi; mọi lựa chọn, mọi thẻ từ có hình.
+> Không câu nào hỏi về sấm, về khoảng cách giữa chớp và sấm, hay về an toàn.
+> Vai của hình: ảnh mây giông đúng ở kệ Chơi và câu q1; ảnh mây trắng nhỏ sai ở kệ và câu q1 (cùng vai). Ảnh mưa, mưa đá đúng ở kệ (có trong cơn giông) và là thẻ sai ở câu q2 (không phải tia lửa điện): hai ý khác nhau, không trái nhau. Không hai câu nào dùng chung một hình lựa chọn.
+
+### q1
+id: 35153339-fa7d-4417-ace1-558505beef3e
+format: single_choice
+version: 1
+dok: 1
+prompt.en: Which cloud can bring a thunderstorm?
+prompt.vi: Đám mây nào có thể mang giông tới?
+image.brief: Dùng lại hình `w1_sky` ở bài `be-mat-trai-dat/cac-chau-luc-va-dai-duong`. Từ khoá tìm ảnh (EN): sky blue clear clouds
+image.alt.en: A blue sky
+image.alt.vi: Bầu trời xanh
+hint.en: Think of the clouds on hot, wet afternoons.
+hint.vi: Em nghĩ tới những đám mây chiều nóng ẩm nhé.
+explanation_correct.en: Tall storm clouds hold lots of water and ice.
+explanation_correct.vi: Mây giông cao vút chứa rất nhiều nước và băng.
+explanation_wrong.en: A very tall, dark cloud can bring a thunderstorm.
+explanation_wrong.vi: Đám mây rất cao, tối sẫm có thể mang giông tới.
+> Câu nhớ lại ý chính một. Ba ảnh mây cùng chụp trên nền trời: đáp án và đám mây trắng nhỏ đã gặp ở kệ Chơi, mây mỏng trên cao là ảnh mới (lựa chọn sai), nên đáp án không là ảnh duy nhất bé đã thấy. Ba nhãn cùng số ít.
+
+#### option q1_tall
+correct: true
+label.en: a tall, dark cloud
+label.vi: đám mây cao, tối sẫm
+image.brief: Dùng lại hình `explore_cloud`. Từ khoá tìm ảnh (EN): cumulonimbus anvil cloud tower
+image.alt.en: A very tall storm cloud
+image.alt.vi: Đám mây giông cao vút
+
+#### option q1_white
+correct: false
+feedback.en: A small white cloud is too small for a storm.
+feedback.vi: Đám mây trắng nhỏ quá bé, chưa thành giông.
+label.en: a small white cloud
+label.vi: đám mây trắng nhỏ
+image.brief: Dùng lại hình `tray_white_cloud`. Từ khoá tìm ảnh (EN): fair weather cumulus clouds
+image.alt.en: Small white clouds in a blue sky
+image.alt.vi: Mấy đám mây trắng nhỏ trên trời xanh
+
+#### option q1_thin
+correct: false
+feedback.en: A thin, high cloud is too thin for a storm.
+feedback.vi: Mây mỏng trên cao quá mỏng, không thành giông.
+label.en: a thin, high cloud
+label.vi: đám mây mỏng trên cao
+image.brief: [ảnh] Những dải mây ti mỏng như sợi lông trắng trên nền trời xanh cao, không có mây dày nào; không thấy mặt đất hoặc chỉ dải mỏng ở mép dưới; không có máy bay, vệt khói máy bay, không có chữ. Từ khoá tìm ảnh (EN): cirrus clouds thin wispy blue sky
+image.alt.en: Thin, wispy clouds high in the sky
+image.alt.vi: Mây mỏng như sợi tơ trên cao
+> [CẦN KIỂM] Mây ti ở rất cao, mỏng, gồm tinh thể băng, không cho mưa giông.
+
+### q2
+id: 23261cb3-7956-444f-832b-aa34171b19d2
+format: fill_blank_bank
+version: 1
+dok: 1
+prompt.en: Pick the missing word
+prompt.vi: Chọn từ còn thiếu
+image.brief: Dùng lại hình `explore_cloud`. Từ khoá tìm ảnh (EN): cumulonimbus anvil cloud tower
+image.alt.en: A very tall storm cloud
+image.alt.vi: Đám mây giông cao vút
+sentence.en: In a storm, {1} is a giant spark of electricity.
+sentence.vi: Trong cơn giông, {1} là tia lửa điện khổng lồ.
+answers: q2_lightning
+hint.en: Think of the bright flash in a storm.
+hint.vi: Em nghĩ tới vệt sáng chói trong cơn giông nhé.
+explanation_correct.en: Lightning lights up the whole sky for a moment.
+explanation_correct.vi: Tia sét làm sáng rực cả bầu trời trong chốc lát.
+explanation_wrong.en: Lightning is the spark, while hail and rain fall.
+explanation_wrong.vi: Sét là tia lửa điện, còn mưa đá và mưa thì rơi xuống.
+> Câu Từ mới (SK-047): ô trống là từ core `lightning`; câu là ý chính hai, không chứa gốc từ "lightning". Ba thẻ cùng là danh từ không đếm được, cùng là ảnh chụp; hai thẻ sai là hai thứ cũng rơi từ mây giông (có sức hút). Câu VI đặt chỗ trống giữa câu, đọc xuôi với cả ba thẻ.
+> Hình câu hỏi là đám mây giông (ở A2 hình này ẩn vì mọi thẻ từ có hình), không có tia sét.
+
+#### bank q2_lightning
+label.en: lightning
+label.vi: tia sét
+image.brief: Dùng lại hình `explore_lightning`. Từ khoá tìm ảnh (EN): lightning bolt night sky field
+image.alt.en: A lightning bolt in the night sky
+image.alt.vi: Tia sét trên bầu trời đêm
+
+#### bank q2_hail
+label.en: hail
+label.vi: mưa đá
+feedback.en: Hail is balls of ice falling from the cloud.
+feedback.vi: Mưa đá là những viên băng rơi từ mây xuống.
+image.brief: Dùng lại hình `explore_ice`. Từ khoá tìm ảnh (EN): hailstones on green grass
+image.alt.en: Hailstones on the grass
+image.alt.vi: Hạt mưa đá trên bãi cỏ
+
+#### bank q2_rain
+label.en: rain
+label.vi: mưa
+feedback.en: Rain is drops of water, not a spark.
+feedback.vi: Mưa là giọt nước, không phải tia lửa điện.
+image.brief: Dùng lại hình `q1_rain` ở bài `be-mat-trai-dat/nui-lua`. Từ khoá tìm ảnh (EN): heavy rain house garden
+image.alt.en: Heavy rain falling
+image.alt.vi: Mưa to đang rơi
+
+### q3
+id: 02cd7a1a-491f-48a1-bc2f-6d5c13fcf322
+format: multi_choice
+version: 1
+dok: 2
+prompt.en: Where does lightning often strike?
+prompt.vi: Sét hay đánh vào những chỗ nào?
+instruction.en: Pick all the right answers.
+instruction.vi: Chọn tất cả đáp án đúng
+image.brief: Dùng lại hình `tray_dark_base`. Từ khoá tìm ảnh (EN): shelf cloud storm approaching field
+image.alt.en: Dark clouds rolling in
+image.alt.vi: Mây đen ùn ùn kéo tới
+hint.en: Think of what stands closest to the cloud.
+hint.vi: Em nghĩ xem thứ gì đứng gần đám mây nhất nhé.
+explanation_correct.en: Each one is the tallest thing in its place.
+explanation_correct.vi: Mỗi thứ là vật cao nhất ở chỗ của nó.
+explanation_wrong.en: The lone tree, tower and peak stand tallest.
+explanation_wrong.vi: Cây đứng một mình, ngọn tháp và đỉnh núi cao nhất.
+> DOK 2: áp dụng ý chính ba vào năm cảnh mới (ô Học dùng ví dụ khác: cột cao, nóc nhà cao). Ba đáp án đúng (luật phân bố MC của chủ đề, `_topic.md`). Hai lựa chọn sai là hai thứ thấp đứng cạnh thứ cao hơn: bé phải nhìn cả cảnh, không chỉ nhìn vật.
+> Năm ảnh chụp cùng cỡ cảnh, chụp ngang từ xa. Nhãn cùng dạng cụm danh từ số ít.
+> [CẦN KIỂM] Sét hay đánh vào cây đứng riêng, tháp, đỉnh núi; bụi cây thấp dưới hàng cây cao, khu vườn nhỏ giữa nhà cao tầng ít khi bị đánh trực tiếp hơn vật cao bên cạnh.
+
+#### option q3_tree
+correct: true
+label.en: a lone tree in a field
+label.vi: cây đứng một mình giữa đồng
+image.brief: [ảnh] Một cây to đứng một mình giữa cánh đồng cỏ hay ruộng rộng, trời quang, chụp ngang từ xa; quanh cây không có cây, nhà hay cột nào cao hơn; thân cây không có vết sét; không có người, con vật, chữ. Câu w1 bài ba dùng lại ảnh này. Từ khoá tìm ảnh (EN): lone tree field
+image.alt.en: A lone tree in a field
+image.alt.vi: Cây đứng một mình giữa đồng
+
+#### option q3_tower
+correct: true
+label.en: a tall tower on a hill
+label.vi: tháp cao trên đồi
+image.brief: [ảnh] Một ngọn tháp ăng-ten bằng thép đứng trên đỉnh một ngọn đồi, chụp từ xa, trời xanh; không có biển, logo, chữ, không có người; không có tia sét. Từ khoá tìm ảnh (EN): antenna tower on hilltop
+image.alt.en: A tall tower on a hill
+image.alt.vi: Ngọn tháp cao trên đồi
+
+#### option q3_peak
+correct: true
+label.en: a mountain top
+label.vi: đỉnh núi
+image.brief: Dùng lại hình `tray_mountain` ở bài `be-mat-trai-dat/dat-va-nuoc-tren-trai-dat`. Từ khoá tìm ảnh (EN): mountain green clouds peak
+image.alt.en: A green mountain
+image.alt.vi: Ngọn núi xanh
+
+#### option q3_bush
+correct: false
+feedback.en: The tall trees beside it are closer to the cloud.
+feedback.vi: Hàng cây cao bên cạnh gần đám mây hơn.
+label.en: a bush under tall trees
+label.vi: bụi cây dưới hàng cây cao
+image.brief: [ảnh] Một bụi cây thấp mọc dưới tán mấy cây cao trong vườn hay ven rừng, chụp ngang, thấy cả bụi cây và thân cây cao phía trên; không có người, chữ. Câu w1 bài ba dùng lại ảnh này. Từ khoá tìm ảnh (EN): small bush under tall trees
+image.alt.en: A small bush under tall trees
+image.alt.vi: Bụi cây nhỏ dưới hàng cây cao
+
+#### option q3_flowers
+correct: false
+feedback.en: The tall houses around are closer to the cloud.
+feedback.vi: Những ngôi nhà cao xung quanh gần đám mây hơn.
+label.en: a garden between tall houses
+label.vi: vườn nhỏ giữa những nhà cao
+image.brief: [ảnh] Một khu vườn nhỏ (luống hoa, bụi cây, vài cây thấp) trên khoảng sân hẹp giữa hai dãy nhà nhiều tầng, chụp ngang thấy cả vườn và nhà cao hai bên; không có biển hiệu, chữ, số nhà, người. Câu w1 bài ba dùng lại ảnh này. Từ khoá tìm ảnh (EN): flower bed between tall buildings
+image.alt.en: A small garden between tall houses
+image.alt.vi: Khu vườn nhỏ giữa những nhà cao
+> Designer 22/11 (SK-063, lệch brief 2): ảnh chọn được là khu vườn nhỏ giữa hai dãy chung cư cao tầng, luống hoa không nổi bật. Nhãn và `alt` đổi theo ảnh ("flowers between tall houses" · "luống hoa giữa những nhà cao" thành "a garden between tall houses" · "vườn nhỏ giữa những nhà cao"); `feedback` giữ. Key `q3_flowers` giữ để file chọn ảnh không đổi. Chạy lại `tts` EN và VI cho nhãn và `alt` mới. Câu w1 bài ba sửa cùng.
+
+### q4
+id: 828bc504-d0b6-4122-be19-26ead1c7ca40
+format: single_choice
+version: 1
+dok: 2
+prompt.en: When do thunderstorms often grow?
+prompt.vi: Giông hay hình thành vào lúc nào?
+image.brief: [hình vẽ] Một làng quê bên cánh đồng, vẽ nhìn ngang: mấy mái nhà, hàng cây, ruộng phía trước; trời xám nhạt đều, không thấy Mặt Trời, trăng sao hay mây giông; không có người, không có chữ. Ba lựa chọn là ba bản của cảnh này.
+image.alt.en: A village by the fields
+image.alt.vi: Làng quê bên cánh đồng
+hint.en: Think of when the sun has warmed the ground longest.
+hint.vi: Em nghĩ xem lúc nào mặt đất được nắng sưởi lâu nhất nhé.
+explanation_correct.en: Warm, wet air rises fast and builds tall clouds.
+explanation_correct.vi: Không khí ấm, ẩm bốc lên nhanh, dựng thành mây cao.
+explanation_wrong.en: Thunderstorms often grow on hot, wet afternoons.
+explanation_wrong.vi: Giông hay hình thành vào những buổi chiều nóng ẩm.
+> DOK 2: chọn cảnh hợp với điều kiện ở ô "Mây giông" (ngày nóng ẩm, mùa mưa hay có giông buổi chiều). Ba bản cùng một cảnh, chỉ khác giờ và thời tiết, như câu q4 bài bốn. Gợi ý không nói chữ "nóng", "chiều" của nhãn đáp án.
+> [CẦN KIỂM] Giông nhiệt hay hình thành chiều và chập tối; ở vài nơi giông có cả ban đêm (thẻ thưởng hồ Maracaibo), nhưng lựa chọn "đêm" ở đây là đêm trời quang, không có mây.
+
+#### option q4_afternoon
+correct: true
+label.en: a hot, wet afternoon
+label.vi: buổi chiều nóng ẩm
+image.brief: [hình vẽ] Cùng cảnh làng quê của hình câu hỏi: buổi chiều nắng nóng, hơi nước mờ mờ trên ruộng, những đám mây trắng đang vươn cao thành tháp ở phía xa; chưa mưa, chưa có sét; không có người, không có chữ.
+image.alt.en: The village on a hot afternoon
+image.alt.vi: Làng quê một buổi chiều nóng
+
+#### option q4_morning
+correct: false
+feedback.en: Cold, dry air rarely builds tall storm clouds.
+feedback.vi: Không khí lạnh, khô ít khi dựng được mây giông.
+label.en: a cold, dry morning
+label.vi: buổi sáng lạnh, hanh khô
+image.brief: [hình vẽ] Cùng cảnh làng quê: buổi sáng mùa đông, trời trong và nhợt, cây khô lá, ruộng khô, không có mây, không có sương mù dày; không có người, không có chữ.
+image.alt.en: The village on a cold morning
+image.alt.vi: Làng quê một buổi sáng lạnh
+
+#### option q4_night
+correct: false
+feedback.en: A clear night sky has no tall clouds.
+feedback.vi: Đêm trời quang không có đám mây cao nào.
+label.en: a cool, clear night
+label.vi: đêm mát, trời quang
+image.brief: [hình vẽ] Cùng cảnh làng quê: ban đêm, trời quang đầy sao, trăng khuyết, không có mây; vài ô cửa sổ sáng đèn ấm; không có người, không có chữ.
+image.alt.en: The village on a clear night
+image.alt.vi: Làng quê một đêm trời quang
+> `alt` ba lựa chọn cùng khuôn "The village on …" · "Làng quê một …".
+
+### q5
+id: f3271b98-0ae3-4fb6-988f-6bbf60fb2cdd
+format: true_false
+version: 1
+dok: 2
+prompt.en: Lightning is fire falling from the sky.
+prompt.vi: Sét là lửa từ trên trời rơi xuống.
+image.brief: Dùng lại hình `tray_cloud_flash`. Từ khoá tìm ảnh (EN): intracloud lightning cloud glowing night
+image.alt.en: A cloud lit up by lightning
+image.alt.vi: Đám mây sáng rực vì sét
+answer: false
+hint.en: Think of the tiny crackle of a wool sweater.
+hint.vi: Em nghĩ tới tiếng lách tách của áo len nhé.
+explanation_correct.en: Lightning is a giant spark of electricity, not fire.
+explanation_correct.vi: Sét là tia lửa điện khổng lồ, không phải lửa.
+explanation_wrong.en: Lightning is electricity, though it can start a fire.
+explanation_wrong.vi: Sét là điện, dù sét có thể gây cháy.
+feedback_true.en: Lightning glows like fire, but it is electricity.
+feedback_true.vi: Sét sáng như lửa, nhưng sét là điện.
+> DOK 2: áp dụng ý chính hai để bác một cách hiểu quen (có nơi gọi sét là "lửa trời"). Câu khẳng định, đáp án Sai; giải thích khi đúng đứng một mình được. Gợi ý trỏ so sánh áo len ở ô "Tia sét" (bằng chứng), không trỏ câu của ô. Không gắn key misconception (bài chỉ một câu misconception, ở q6).
+> [CẦN KIỂM] Sét có thể làm cháy cây, cháy rừng; sét là dòng điện phóng qua không khí, không phải ngọn lửa.
+
+### q6
+id: bbee32e9-ea8e-4842-8da7-402b920fb440
+format: true_false
+version: 1
+dok: 3
+misconception: lightning_never_strikes_twice
+prompt.en: Is Na right?
+prompt.vi: Na nói đúng không?
+image.brief: [ảnh] Một cây to đứng một mình giữa bãi cỏ hay cánh đồng, trên thân có vết sẹo do sét đánh (hốc cháy sẫm hay rãnh bong vỏ dọc thân), cây vẫn sống, trời quang sau cơn giông; quanh cây không có gì cao hơn; không có lửa, khói, người, chữ. Khác cây của lựa chọn q3_tree. Từ khoá tìm ảnh (EN): lightning scar tree trunk
+image.alt.en: A big tree with a dark scar on its trunk
+image.alt.vi: Cây to có vết sẹo sẫm trên thân
+> Designer 22/11 (SK-063, lệch brief 3): ảnh là cây sồi to còn sống, vết sét là hốc cháy sẫm dọc thân, không phải rãnh bong vỏ từ ngọn xuống gốc. `alt` đổi theo ảnh (trước: "A tall tree with a long scar" · "Cây cao có vết sẹo dài trên thân"); brief sửa cho khớp. Lời Na vẫn đúng với ảnh ("this tall tree"). Chạy lại `tts` cho `alt` nếu `alt` có tiếng.
+instruction.en: Challenge: check Na's idea
+instruction.vi: Thử thách: kiểm tra ý của Na
+statement.en: Lightning can hit this tall tree again, like before.
+statement.vi: Sét có thể đánh lại cây cao này, như lần trước.
+speaker: na
+labels.true.en: Yes
+labels.true.vi: Na đúng
+labels.false.en: No
+labels.false.vi: Na chưa đúng
+answer: true
+hint.en: Look at how tall the tree is in the field.
+hint.vi: Em nhìn xem cây này cao thế nào giữa cánh đồng nhé.
+explanation_correct.en: Lightning can strike the same tall tree many times.
+explanation_correct.vi: Sét có thể đánh nhiều lần vào cùng một cây cao.
+explanation_wrong.en: The tree is still the tallest, so lightning may return.
+explanation_wrong.vi: Cây vẫn cao nhất, nên sét có thể đánh lại.
+feedback_false.en: A tall tree stays tall after lightning hits it.
+feedback_false.vi: Bị sét đánh xong, cây vẫn cao như cũ.
+> DOK 3: bé đánh giá một dự đoán. Bé còn tin "sét không bao giờ đánh hai lần vào một chỗ" sẽ chọn "Na chưa đúng". Ô "Vật cao" chỉ nói sét hay đánh vào vật cao nhất; bé phải tự nối: cây bị đánh rồi vẫn là vật cao nhất, nên sét vẫn có thể đánh lại. Ô Học không có câu "đánh nhiều lần".
+> Na nói đúng, kiểu "lập luận từ quy luật" (khác bài bốn: lập luận từ dấu hiệu). Câu nói về tự nhiên (sét đánh vào đâu), không nói việc bé phải làm.
+> [CẦN KIỂM] Sét có thể đánh nhiều lần vào cùng một chỗ, nhất là vật cao; biên tập nhớ cơ quan khí tượng Mỹ ghi toà nhà Empire State ở New York bị sét đánh khoảng hai mươi tới hai mươi lăm lần mỗi năm. Chữ cho trẻ không đưa tên, số.
+
+## Từ vựng
+
+### thunderstorm
+id: 2529b97f-0b44-4aff-a420-e1e2c412047e
+tier: core
+term.en: thunderstorm
+term.vi: cơn giông
+example.en: A thunderstorm brings rain, wind and lightning.
+example.vi: Cơn giông mang mưa, gió và sét tới.
+image.brief: Dùng lại hình `explore_cloud`. Từ khoá tìm ảnh (EN): cumulonimbus anvil cloud tower
+image.alt.en: A very tall storm cloud
+image.alt.vi: Đám mây giông cao vút
+> Nghe thử giọng EN đọc "thunderstorm". Tiếng Việt dùng "giông" (không viết "dông"); xem bảng Tên gọi ở `_topic.md`.
+
+### lightning
+id: 819f4fe9-76ac-4e80-bf62-fa8ac0a56a3f
+tier: core
+term.en: lightning
+term.vi: tia sét
+example.en: Lightning lights up the dark sky.
+example.vi: Tia sét làm sáng rực bầu trời tối.
+image.brief: Dùng lại hình `explore_lightning`. Từ khoá tìm ảnh (EN): lightning bolt night sky field
+image.alt.en: A lightning bolt in the night sky
+image.alt.vi: Tia sét trên bầu trời đêm
+
+### spark
+id: d3764d99-0548-4d4b-a7dc-283fd7582282
+tier: core
+term.en: spark
+term.vi: tia lửa điện
+example.en: A wool sweater can make a tiny spark.
+example.vi: Áo len có thể tạo ra một tia lửa điện nhỏ xíu.
+image.brief: [hình vẽ] Cận cảnh hai bàn tay đang kéo một chiếc áo len trơn ra trong phòng tối, vài tia lửa xanh nhỏ xíu loé giữa các sợi len; chỉ thấy tay, không thấy mặt; không có chữ, nhãn hiệu, hoa văn thành chữ. Không có ảnh chụp hợp lệ cho cảnh này (tia lửa quá nhỏ, chụp khó), nên vẽ.
+image.alt.en: Tiny sparks from a wool sweater
+image.alt.vi: Tia lửa nhỏ xíu từ áo len
+> [CẦN KIỂM] Cởi áo len trong phòng tối, khô có thể thấy tia lửa nhỏ và nghe lách tách (tĩnh điện). Ở nơi ẩm ít thấy hơn.
+
+### hail
+id: 9bab0fd8-d11a-4ef7-9963-de9a1b74e402
+tier: extra
+term.en: hail
+term.vi: mưa đá
+example.en: Hail is ice that falls from storm clouds.
+example.vi: Mưa đá là băng rơi xuống từ mây giông.
+image.brief: Dùng lại hình `explore_ice`. Từ khoá tìm ảnh (EN): hailstones on green grass
+image.alt.en: Hailstones on the grass
+image.alt.vi: Hạt mưa đá trên bãi cỏ
+
+## Thưởng
+
+### lightning_lake
+id: 5e362abe-06c9-4048-8338-e2abe1bb65f1
+set: weather
+rarity: common
+name.en: Lightning lake
+name.vi: Hồ sét
+tag.en: Lightning
+tag.vi: Tia sét
+fact.en: A lake in Venezuela gets more lightning than anywhere else. Storms flash there on many nights.
+fact.vi: Một hồ nước ở Vê-nê-xu-ê-la có nhiều sét nhất thế giới. Ở đó, nhiều đêm trời loé sét liên hồi.
+> [CẦN KIỂM] Hồ Maracaibo (Venezuela), chỗ sông Catatumbo đổ vào: dữ liệu vệ tinh của NASA cho thấy đây là nơi có mật độ sét cao nhất Trái Đất; số đêm có giông mỗi năm mỗi nguồn ghi một khác (khoảng một trăm bốn mươi tới hai trăm sáu mươi). Thẻ không nêu số, không nêu tên hồ. Nghe thử giọng VI đọc "Vê-nê-xu-ê-la".
+> G5: ví dụ của thế giới, không phải Việt Nam.
+image.brief: [ảnh] Sét loé trên một hồ nước rộng lúc đêm, chụp từ bờ ở rất xa; ưu tiên ảnh sét Catatumbo trên hồ Maracaibo; không có người, không có thuyền gần, không có chữ, logo hay dấu bản quyền in trên ảnh. Từ khoá tìm ảnh (EN): Catatumbo lightning lake night
+image.alt.en: Lightning over a lake at night
+image.alt.vi: Sét loé trên hồ nước ban đêm
+
+## Ghi chú cho hoạ sĩ
+
+- **Loại hình:** gần như toàn ảnh chụp: mây giông, sét, mưa đá chụp đẹp và có nhiều ảnh public domain (NOAA, NASA). Hình vẽ chỉ ở ô "Cùng người lớn" (có trẻ), câu q4 (bốn bản của một cảnh làng) và từ `spark` (tia lửa áo len). Câu w2 là hình vẽ của *Não bộ*.
+- **File chọn ảnh mới:** `content/images/discoverer/thoi-tiet-va-thien-tai/giong-sam-va-set.json`. Bài ba (câu w1, thẻ q2_thunderstorm) và bài năm (hình câu q3) trỏ sang file này, nên làm file này trước.
+- **Ảnh mới cần tìm (mười lăm):** mây giông hình đe (`explore_cloud`); hạt mưa đá trên cỏ (`explore_ice`); tia sét đánh xuống đồng trống (`explore_lightning`); tia sét đánh đỉnh tháp (`explore_tall`); đom đóm (`tray_fireflies`, chép mục Explorer nếu hợp); mây trắng nhỏ ngày đẹp trời (`tray_white_cloud`); mây thềm đen kéo tới (`tray_dark_base`); đám mây sáng rực vì sét bên trong (`tray_cloud_flash`); mây ti mỏng (`q1_thin`); cây đứng một mình, tháp trên đồi, bụi cây dưới hàng cây cao, khu vườn nhỏ giữa nhà cao (q3, bốn ảnh); cây có vết sét (`q6`); sét trên hồ ban đêm (thẻ thưởng).
+- **Hình vẽ mới (sáu):** bạn nhỏ cùng người lớn vào nhà trước cơn giông (`explore_grown_up`); cảnh làng quê (hình câu q4) và ba bản chiều, sáng, đêm (`q4_afternoon`, `q4_morning`, `q4_night`); tay kéo áo len có tia lửa nhỏ (từ `spark`).
+- **Dùng lại:** từ bài một `explore_cloudy` (w1); từ *Não bộ* `day-than-kinh-truyen-tin/q3_rain` (w2); từ *Núi lửa* `q1`, `q4_slope`, `q1_ice`, `q3_fire` (w3), `q1_rain` (kệ, thẻ q2_rain), `q3_sun` (kệ); từ *Đất và nước trên Trái Đất* `tray_mountain` (q3_peak); từ *Các châu lục và đại dương* `w1_sky` (hình câu q1). Trong bài: `explore_cloud` (kệ, q1, q2, từ), `explore_ice` (kệ, q2, từ), `explore_lightning` (kệ, q2, từ), `tray_white_cloud` (q1), `tray_dark_base` (q3), `tray_cloud_flash` (q5).
+- **Bài khác dùng lại hình của bài này:** bài ba câu w1 (`explore_cloud` làm hình câu hỏi; `q3_tree`, `q3_bush`, `q3_flowers` làm ba lựa chọn), câu q2 bài ba (`explore_cloud`, thẻ thunderstorm); bài năm câu q3 (`tray_dark_base`, hình câu hỏi).
+- **Không gây sợ:** không có người bị sét đánh, không cây cháy, nhà cháy, không người dưới trời giông. Ảnh sét chụp từ rất xa. Ảnh cây có vết sét: cây vẫn sống, trời đã quang.
+- **Không có chữ, logo:** tháp ăng-ten không có biển, logo; ảnh sét không có dấu bản quyền in trên ảnh (hay gặp ở ảnh sét); khu vườn giữa nhà cao không thấy biển hiệu, số nhà.
+- **Các lựa chọn trong một câu cùng khung, cùng kiểu:** w3 ba ảnh của *Núi lửa*; q1 ba ảnh mây trên nền trời; q2 ba ảnh chụp (sét, mưa đá, mưa); q3 năm ảnh phong cảnh chụp ngang từ xa; q4 ba bản của một cảnh vẽ.
+- **Màu:** Học: mây giông `nau_dat`, băng trong mây `cham`, tia sét `vang_hoe`, vật cao `gi_dong`, cùng người lớn `do_son`. Chơi: mây giông `nau_dat`, tia sét `vang_hoe`, mưa hoặc mưa đá `cham`, nhóm "Không có trong giông" `do_son`.
+
+## Ghi chú cho dev
+
+- **Block và format:**
+  - Học: `explore_groups` (`explore`, năm nhóm: bốn ô tự nhiên và ô "Cùng người lớn"), `word_list` (`new_words`, ba từ core: thunderstorm, lightning, spark).
+  - Chơi: `build_tray` (`tray`): ba chỗ, ba nhóm `required` (2-2-2 món), một nhóm `limit` (ba món), chín món.
+  - Khởi động: `true_false` (w1 Sai, `recall_from.lesson: thoi-tiet-va-thien-tai/nang-mua-gio-may`; w2 Đúng, `nao-bo-va-giac-quan/day-than-kinh-truyen-tin`), `single_choice` (w3, `be-mat-trai-dat/nui-lua`). Ba bài được trỏ đều đã có id. DOK một.
+  - Quiz: `single_choice` (q1, q4), `fill_blank_bank` (q2, ba thẻ có hình), `multi_choice` (q3, năm lựa chọn, ba đúng), `true_false` (q5 Sai; q6 Đúng, `speaker: na`).
+  - DOK từ q1 tới q6: 1, 1, 2, 2, 2, 3. Câu có `misconception`: q6, key `lightning_never_strikes_twice` (key mới, thêm ở `_topic.md`).
+- **`ids`:** chạy cho bài này sau `_topic.md` (misconception mới) và trước bài ba (câu w1 bài ba trỏ về đây).
+- **Màn Chơi, ví dụ để kiểm:**
+  - mở màn → `start`;
+  - Đám mây giông cao vút, Sét đánh xuống đất, Hạt mưa đá → `balanced`;
+  - Đom đóm phát sáng → `has_limited`;
+  - Mây đen ùn ùn kéo tới, Sét loé trong mây, Đám mây giông cao vút (thiếu mưa hoặc mưa đá) → `missing.tray_falling`;
+  - rồi chạm Mưa như trút nước → `full`; bỏ Mây đen ùn ùn kéo tới, đặt Mưa như trút nước → `balanced`.
+- **Nhãn dài:** "Lightning inside a cloud", "Dark clouds rolling in", "Đám mây giông cao vút", "Mây đen ùn ùn kéo tới" (món Chơi), "Không có trong giông" (chip nhóm), "a garden between tall houses", "cây đứng một mình giữa đồng" (q3). Nhờ tester xem trên iPhone bề rộng nhỏ nhất.
+- **Số từ EN trên một màn:** Học khoảng ba mươi tư (mục tiêu 8, hướng dẫn 3, năm nhãn 9, câu dài nhất 10, ô Từ mới 4), cao hơn ngân sách hai mươi lăm tới ba mươi vì có ô thứ năm "Cùng người lớn"; các bài ba, bốn, năm cũng vậy. Nhiều chữ nhất ở Quiz là q3 (khoảng ba mươi: câu hỏi 5, hướng dẫn 5, năm nhãn 21).
+- **Từ EN có thể ngoài Starters/Movers:** từ mới thunderstorm, lightning, spark, hail; electricity, crackle, sweater, wool, gusty, gust, freezing, tosses, split, trunk, pole, lone, peak, bush, fireflies, glowing, Venezuela, nerves.
+- **Giọng đọc:** EN "thunderstorm", "Venezuela"; VI "Vê-nê-xu-ê-la", "ăng-ten" (chỉ ở brief). Chuỗi VI không có chữ số, ký hiệu, dấu "—".
+- **Asset:** không có audio, `asset` trong markdown.

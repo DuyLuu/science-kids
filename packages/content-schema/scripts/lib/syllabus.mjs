@@ -11,9 +11,13 @@
 //                        `extension` lesson (Duy 13/11): only in an Oak topic, oak_lessons [],
 //                        statutory false, not the only kind; anywhere in the topic (SK-051, 18/11:
 //                        it may stand between Oak lessons, no longer only after them)
-//   syllabus_topic_ref   topic_id not in the content, or a topic of another age group
-//   syllabus_lesson_ref  lesson_id not in the content, in another topic, or under a topic without topic_id
-//   syllabus_unlisted    (warning) a topic or lesson of the content that no slot points at
+//   syllabus_topic_ref   topic_id not in the content, a topic of another age group, or an archived topic
+//                        (archived: true, SK-062: the app does not show it)
+//   syllabus_lesson_ref  lesson_id not in the content, in another topic, under a topic without topic_id,
+//                        or an archived lesson (SK-062; under an archived topic only the topic is reported)
+//   syllabus_unlisted    (warning) a topic or lesson of the content that no slot points at; archived content
+//                        (an archived topic, an archived lesson, every lesson of an archived topic) is skipped
+//                        (SK-062: archived content stays in content/ with its id, the catalogue drops it)
 // syllabus_json (file is not JSON) is reported by the caller that reads the file.
 import { readFileSync } from "node:fs";
 import Ajv2020 from "ajv/dist/2020.js";
@@ -56,8 +60,10 @@ function schemaValidator() {
 
 /**
  * @typedef {{pointer: string, code: keyof typeof SYLLABUS_CODES, severity: "error"|"warning", message: string}} SyllabusIssue
- * @typedef {{id: string, slug?: string, age_group?: string, file?: string}} ContentTopic
- * @typedef {{id: string, slug?: string, topic_id?: string, topic_slug?: string, file?: string}} ContentLesson
+ * @typedef {{id: string, slug?: string, age_group?: string, archived?: boolean, file?: string}} ContentTopic
+ * @typedef {{id: string, slug?: string, topic_id?: string, topic_slug?: string, archived?: boolean, file?: string}} ContentLesson
+ *   `archived`: the file's own front matter says archived: true. A lesson of an archived topic is archived
+ *   too (found through topic_id), whatever its own flag says.
  * @typedef {{root?: string, topics: ContentTopic[], lessons: ContentLesson[]}} ContentIndex
  * @typedef {{groups: number, topics: number, lessons: number, byGroup: {age_group: string, topics: number, lessons: number}[], linkedTopics: number, linkedLessons: number, untranslatedLessons: number}} SyllabusCounts
  */
@@ -99,7 +105,7 @@ function issue(data, pointer, code, message) {
 const isObject = (value) => value !== null && typeof value === "object" && !Array.isArray(value);
 const scalar = (value) => typeof value === "string" || typeof value === "number";
 
-/** "discoverer, chủ đề 9 "healthy-eating", bài 2 "Types of food"" for a pointer inside that lesson. */
+/** "discoverer, chủ đề 6 "rocks-and-soils", bài 7 "How fossils are formed"" for a pointer inside that lesson. */
 export function placeOf(data, pointer) {
   const tokens = pointer.split("/").slice(1);
   const parts = [];
@@ -228,6 +234,9 @@ function references(data, content) {
   const lessons = new Map();
   for (const lesson of content.lessons) if (!lessons.has(lesson.id)) lessons.set(lesson.id, lesson);
   const where = (entry) => (entry.file ? ` (${entry.file})` : "");
+  // SK-062: archived content keeps its file and id but the app never shows it.
+  const archivedTopic = (id) => id !== undefined && topics.get(id)?.archived === true;
+  const archivedLesson = (lesson) => lesson.archived === true || archivedTopic(lesson.topic_id);
 
   const linkedTopics = new Map();
   const linkedLessons = new Set();
@@ -239,6 +248,8 @@ function references(data, content) {
         add(`${topicPointer}/topic_id`, "syllabus_topic_ref", `topic_id ${topic.topic_id} không có trong ${root}: không _topic.md nào có id này`);
       } else if (found.age_group !== undefined && found.age_group !== group.age_group) {
         add(`${topicPointer}/topic_id`, "syllabus_topic_ref", `topic_id ${topic.topic_id} là chủ đề "${found.slug}"${where(found)} của nhóm ${found.age_group}, không phải nhóm ${group.age_group}`);
+      } else if (found.archived === true) {
+        add(`${topicPointer}/topic_id`, "syllabus_topic_ref", `topic_id ${topic.topic_id} là chủ đề "${found.slug}"${where(found)} đã lưu kho (archived: true), app không hiện: bỏ topic_id (và lesson_id các bài) khỏi ô này, hoặc bỏ archived nếu chủ đề còn dùng`);
       }
     }
     for (const [l, lesson] of topic.lessons.entries()) {
@@ -251,17 +262,20 @@ function references(data, content) {
       } else if (topics.has(topic.topic_id) && found.topic_id !== topic.topic_id) {
         // Only under a topic_id that resolves: a wrong topic_id is reported once, on the topic.
         add(at, "syllabus_lesson_ref", `lesson_id ${lesson.lesson_id} là bài "${found.slug}"${where(found)} của chủ đề "${found.topic_slug}", không thuộc topic_id ${topic.topic_id} của chủ đề này`);
+      } else if (found.archived === true && !archivedTopic(topic.topic_id)) {
+        // Under an archived topic the topic slot already says so, once.
+        add(at, "syllabus_lesson_ref", `lesson_id ${lesson.lesson_id} là bài "${found.slug}"${where(found)} đã lưu kho (archived: true), app không hiện: bỏ lesson_id khỏi ô này (ô thành bài chưa soạn), hoặc bỏ archived nếu bài còn dùng`);
       }
     }
   }
 
-  // Content no slot points at: the app would never show it.
+  // Content no slot points at: the app would never show it. Archived content is meant to be hidden.
   for (const topic of topics.values()) {
-    if (linkedTopics.has(topic.id)) continue;
+    if (linkedTopics.has(topic.id) || topic.archived === true) continue;
     add("", "syllabus_unlisted", `chủ đề "${topic.slug}"${where(topic)} có trong ${root} nhưng chưa ô nào trỏ tới: ghi topic_id ${topic.id} vào chủ đề tương ứng`);
   }
   for (const lesson of lessons.values()) {
-    if (linkedLessons.has(lesson.id)) continue;
+    if (linkedLessons.has(lesson.id) || archivedLesson(lesson)) continue;
     const topicPointer = lesson.topic_id !== undefined ? linkedTopics.get(lesson.topic_id) : undefined;
     add(topicPointer ? `${topicPointer}/lessons` : "", "syllabus_unlisted", `bài "${lesson.slug}"${where(lesson)} có trong ${root} nhưng chưa ô nào trỏ tới: ghi lesson_id ${lesson.id} vào bài tương ứng`);
   }

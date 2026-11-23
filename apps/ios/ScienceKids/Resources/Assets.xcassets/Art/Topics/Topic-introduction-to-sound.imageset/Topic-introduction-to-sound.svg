@@ -1,7 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
-  <!-- Science Kids · topic icon · introduction-to-sound · trống trường + sóng âm. Style E, paper layers bottom to top, no filter: the app adds shadow.paper_1 (journey-roadmap-spec.md). -->
-  <g fill="#8A5E3B"><rect x="20" y="4" width="3.4" height="30" rx="1.7" transform="rotate(-30 21.7 19)"/><rect x="30" y="4" width="3.4" height="30" rx="1.7" transform="rotate(26 31.7 19)"/><circle cx="14" cy="7.5" r="3"/><circle cx="39" cy="7.2" r="3"/></g>
-  <g fill="#A93A27"><path d="M6 33 V53 A19 6.5 0 0 0 44 53 V33 Z"/></g>
-  <g fill="#E2D4B4"><ellipse cx="25" cy="33" rx="19" ry="6.5"/></g>
-  <g fill="#E2A52A"><rect x="6" y="42" width="38" height="3" /><path d="M50 26 A16 16 0 0 1 50 52 L47.6 49.6 A12.6 12.6 0 0 0 47.6 28.4 Z"/><path d="M55 20 A23 23 0 0 1 55 58 L52.6 55.6 A19.6 19.6 0 0 0 52.6 22.4 Z"/></g>
+  <!-- Science Kids · topic icon · introduction-to-sound · chim nhỏ đỏ son đậu trên cành há mỏ hót, sóng âm vàng hoè toả ra (Âm thanh quanh ta: âm thanh trong tự nhiên; vẽ lại 22/11, bỏ trống trường). Style E, paper layers bottom to top, no filter: the app adds shadow.paper_1 (journey-roadmap-spec.md). -->
+  <g fill="#8A5E3B"><path d="M2 50 C 14 47.4, 28 46, 44 46.4 C 50 46.6, 56 47.6, 60 48.6 L59.4 51 C 55 50, 50 49.2, 44 49 C 28 48.8, 14 50.2, 2.6 52.8 Z"/><path d="M44 47 C 47 43, 50 41.4, 54 40.6 L54.4 42.4 C 51 43.2, 48.6 44.8, 46.4 47.6 Z"/></g>
+  <g fill="#3B6E6A"><path d="M54 41.6 C 55 36.4, 58.6 34, 62 34.4 C 61.4 39.4, 58.4 42.4, 54 41.6 Z"/><path d="M10 51.2 C 9.4 55.6, 11.4 59, 14.6 60 C 15.6 56.4, 13.8 53, 10 51.2 Z"/></g>
+  <g fill="#6E2216"><path d="M8 44 L19.6 36 L23 42 L11.6 48.6 C 9.6 49.6, 7 47.6, 8 44 Z"/></g>
+  <g fill="#A93A27"><path d="M17 37 C 17 29, 22.6 22.4, 29.6 22 C 31.6 15.6, 38 13.6, 42 17.4 C 44.6 20, 44.6 24.6, 42.6 28 C 42.4 36.6, 36.4 44.6, 27 45.4 C 20.6 45.8, 17 42, 17 37 Z"/></g>
+  <g fill="#6E2216"><path d="M20 36.4 C 22 30, 28 27, 34 28.6 C 33 35.4, 28 40.6, 21 41.6 C 19.6 40.4, 19.4 38.4, 20 36.4 Z"/></g>
+  <g fill="#C9B993"><path d="M42.6 28 C 42.4 36.6, 36.4 44.6, 27 45.4 C 33.6 41.6, 38.6 35, 39.6 27.4 Z"/></g>
+  <g fill="#E2A52A"><path d="M42.8 19.4 L50.4 18.2 L43.4 22.6 Z"/><path d="M43.2 23.6 L49.6 25.8 L42.4 26 Z"/><path d="M28.4 44.6 H30.4 V47.8 H28.4 Z"/><path d="M32.6 43.8 H34.6 V47.4 H32.6 Z"/><path d="M54 16.3 A9.4 9.4 0 0 1 54 28.9 L52.1 27.2 A6.8 6.8 0 0 0 52.1 18 Z"/><path d="M59.6 12.1 A16.4 16.4 0 0 1 59.6 33.1 L57.6 31.5 A13.8 13.8 0 0 0 57.6 13.7 Z"/></g>
+  <g fill="#1E1B18"><circle cx="37.4" cy="19.8" r="1.5"/></g>
 </svg>

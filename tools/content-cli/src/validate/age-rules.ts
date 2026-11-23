@@ -3,6 +3,9 @@
 // `build`, on documents that already passed packages/content-schema (shape + cross-file checks).
 // Pure: no I/O, the caller prints. One line per issue:
 //   <file> <JSON pointer> [<code>] <message>      (warnings: message starts with "cảnh báo: ")
+// Archived content (SK-062: `archived: true` on the lesson or on its topic) stays in content/ but the
+// app does not show it: topic-level rules (multi_choice_correct_spread) leave it out, and the
+// finishing warnings (ARCHIVED_SKIPS) are not reported on it. Per-lesson rules still run on it.
 import { compareAppVersions, maxAppVersion } from "../app-version.ts";
 import { authoringOf, type Authoring, type ImageSlot, type Range, type Rules } from "../build/rules.ts";
 import { briefKeywords, composedPartSearches, composedReuses, crossReuse, imageRefs, isComposedBrief, isOwnBrief, isReuseBrief, KEYWORDS_LABEL, reuseTarget, type Here } from "../images/slots.ts";
@@ -52,6 +55,12 @@ export const ISSUE_LEVELS: Readonly<Record<IssueCode, Severity | "build: error, 
 
 /** SK-033 codes: build folds them into one count line per file instead of one line each. */
 export const IMAGE_WARNING_CODES: ReadonlySet<IssueCode> = new Set(["image_missing", "image_brief_keywords"]);
+
+/**
+ * SK-062: finishing warnings (pictures still to find) that mean nothing for archived content, which
+ * is never published. The markdown check skips md_needs_check on it the same way.
+ */
+export const ARCHIVED_SKIPS: ReadonlySet<IssueCode> = new Set(["image_missing", "image_brief_keywords"]);
 
 export type Issue = { file: string; pointer: string; code: IssueCode; severity: Severity; message: string };
 export type AgeDoc = { display: string; data: Record<string, unknown> & { kind: ContentKind } };
@@ -124,8 +133,13 @@ export function checkAgeRules(docs: AgeDoc[], rules: Rules, options: AgeRulesOpt
     const group = String(topic.data.age_group);
     const authoring = authoringOf(rules, group);
     const own = lessons.filter((lesson) => lesson.data.topic_id === topic.data.id);
-    const push = (doc: AgeDoc, pointer: string, code: IssueCode, message: string, severity: Severity = ISSUE_LEVELS[code] === "warning" ? "warning" : "error") =>
+    // SK-062: an archived topic archives all of its lessons.
+    const archived = (doc: AgeDoc) => topic.data.archived === true || doc.data.archived === true;
+    const live = own.filter((lesson) => !archived(lesson));
+    const push = (doc: AgeDoc, pointer: string, code: IssueCode, message: string, severity: Severity = ISSUE_LEVELS[code] === "warning" ? "warning" : "error") => {
+      if (ARCHIVED_SKIPS.has(code) && archived(doc)) return;
       issues.push({ file: doc.display, pointer, code, severity, message });
+    };
 
     if (!authoring) {
       const why = Object.hasOwn(rules, group) ? `nhóm tuổi ${group} chưa có authoring trong ${options.rulesDisplay}` : `nhóm tuổi ${group} không có trong ${options.rulesDisplay}`;
@@ -156,7 +170,7 @@ export function checkAgeRules(docs: AgeDoc[], rules: Rules, options: AgeRulesOpt
       if (authoring) checkTray(lesson, lesson.data.play as Tray | undefined, authoring, group, push);
       if (authoring?.vocab_item_uses_lesson_word === true) checkVocabItems(lesson, push);
     }
-    if (authoring?.multi_choice_correct_spread !== undefined) checkCorrectSpread(topic, own, authoring.multi_choice_correct_spread, group, push);
+    if (authoring?.multi_choice_correct_spread !== undefined) checkCorrectSpread(topic, live, authoring.multi_choice_correct_spread, group, push);
     if (authoring?.image_search_keywords === true) {
       for (const doc of [topic, ...own]) checkBriefs(doc, { topic: String(topic.data.slug), slug: doc.data.kind === "lesson" ? String(doc.data.slug) : undefined, order: doc.data.kind === "lesson" ? Number(doc.data.order) : undefined }, push);
     }
@@ -314,7 +328,8 @@ export function correctSpreadLimit(n: number, ratio: number): number {
  * SK-047 (proposal 4.6, 4.7): a topic-level rule. Gathers every multi_choice of the topic's
  * lessons in this call, warm-up and quiz, and counts them by number of right answers. A number
  * of right answers held by more than correctSpreadLimit items gets one line on the topic file.
- * Only the lessons in the call count: run it on the whole topic folder.
+ * Only the lessons in the call count: run it on the whole topic folder. `lessons` are the lessons
+ * the child can play: archived ones (SK-062) are left out by the caller.
  */
 function checkCorrectSpread(topic: AgeDoc, lessons: AgeDoc[], ratio: number, group: string, push: Push) {
   const items: { where: string; right: number }[] = [];

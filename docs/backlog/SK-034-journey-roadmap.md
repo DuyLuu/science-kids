@@ -19,6 +19,7 @@ Màn Hành trình trông như một bản đồ đường đi. Mỗi chủ đề
   - Dấu "Đã xong" màu lá tre (nới luật "lá tre chỉ báo đúng"); chữ "Đã xong" dùng `text_primary` cho đủ tương phản.
   - Sao chủ đề: 0–3 sao theo trung bình sao các bài, làm tròn xuống, chỉ để hiển thị.
   - Tên chặng "Chặng 1, 2, 3", không ghi Year.
+- **Duy 22/11 (chốt theo PM, [SK-064](SK-064-journey-stages-even-split.md)):** chặng không còn chia theo năm Oak mà chia đều, tối đa 5 chủ đề một chặng, dư cho chặng đầu: Discoverer 3 chặng (5 · 5 · 4), Explorer 2 (5 · 5), Scientist 4 (4 · 4 · 4 · 4). Spec mục 2 và bốn artboard `Discoverer-Home-Roadmap*` đã sửa theo (14 chủ đề); spec mục 13 câu 4 đã chốt. Số "45 biểu tượng" ở trên nay là 40 (SK-062).
 - **Main session 10/11** (Duy không chọn, theo đề xuất của designer):
   - giữ vài mảnh cảnh nhạt hai bên đường (phương án A);
   - cho dùng vài màu tự nhiên ngoài token trong icon (não, ruột, màu da, băng) để dễ nhận ra.

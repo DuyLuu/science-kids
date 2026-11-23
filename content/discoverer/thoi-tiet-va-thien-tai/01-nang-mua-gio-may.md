@@ -19,6 +19,7 @@ vi: Nắng, mưa, gió, mây
 en: I can say what the weather is like today.
 vi: Em nói được thời tiết hôm nay ra sao.
 > Trạng thái: **nháp do AI soạn (content-editor), chưa duyệt.** Ticket SK-038, ngày 11/11/2026. Mọi dòng `id:` để trống; phiên chính chạy `ids` cho file này ngay sau `_topic.md`, vì bài hai, ba, bốn có câu Khởi động trỏ về bài này.
+> SK-063 (22/11): bài này không đổi chữ. Bài hai cũ *Đo thời tiết* (`do-thoi-tiet`) đã lưu kho; các ghi chú "bài hai" trong `brief` của `tray_puddle`, `tray_shadow`, `tray_kite` là bài cũ đó. Bài hai mới *Giông, sấm và sét* dùng lại `explore_cloudy` (câu w1, hỏi lại `clouds_are_smoke`). Món `tray_fan` vẫn trỏ hình của bài lưu kho `do-thoi-tiet`; thẻ q2_clouds và hình câu q3 vẫn trỏ `tray_dark` của bài ba, chỗ đó bài ba mới không còn dùng: designer giữ hai mục đó trong file chọn ảnh (xem Quy ước hình mục chín ở `_topic.md`).
 > Bài mở màn (`opener`): gọi tên thời tiết bé thấy hằng ngày, rồi đi từ thứ thấy được (nắng, mưa) tới thứ không thấy (gió là không khí) và thứ ẩn bên trong (mây là giọt nước). Câu q6 sửa `trees_make_wind`; câu q2 sửa `clouds_are_smoke` (không gắn key).
 > 14/11 (SK-044, ngân sách chữ Discoverer A2): thêm `feedback` cho mọi lựa chọn sai và `feedback_true/false`; hai lời giải thích còn một câu, bỏ "Yes!" · "Đúng rồi!" và "The answer is…" · "Đáp án là…"; câu hỏi tối đa mười chữ VI, lời Na một câu tối đa mười hai chữ. Nháp AI.
 
@@ -193,7 +194,7 @@ examples.3.en: wet leaves and roofs
 examples.3.vi: lá cây, mái nhà ướt sũng
 examples.4.en: lots of rain in the rainy season
 examples.4.vi: mùa mưa thì mưa nhiều
-> Ví dụ hai và ba là hai dấu hiệu của mưa ở phần Chơi (vũng nước, lá ướt). Ví dụ bốn mở đường cho bài ba (mùa mưa bão).
+> Ví dụ hai và ba là hai dấu hiệu của mưa ở phần Chơi (vũng nước, lá ướt). Ví dụ bốn mở đường cho bài hai (mưa giông mùa mưa) và bài ba (bão).
 
 #### group explore_windy
 label.en: Windy
@@ -425,7 +426,7 @@ image.alt.vi: Mặt ao phẳng lặng
 ### q2
 id: ec3d16b0-7dd3-4bb3-805e-81652b17bd54
 format: fill_blank_bank
-version: 2
+version: 3
 dok: 1
 prompt.en: Pick the missing word
 prompt.vi: Chọn từ còn thiếu
@@ -439,8 +440,9 @@ hint.en: Look up at the sky before a storm.
 hint.vi: Em nhìn lên trời lúc sắp có mưa giông nhé.
 explanation_correct.en: Clouds are tiny water drops; big drops fall as rain.
 explanation_correct.vi: Mây là giọt nước li ti, giọt to thì rơi thành mưa.
-explanation_wrong.en: Dark clouds are full of water, ready to fall as rain.
+explanation_wrong.en: Dark clouds are full of water, ready to rain.
 explanation_wrong.vi: Mây đen chứa nhiều nước, sắp rơi xuống thành mưa.
+> SK-063 (22/11): câu EN cũ "Dark clouds are full of water, ready to fall as rain." mười một từ (`age_words_en`); rút còn chín từ, giữ nghĩa. Câu VI giữ. Chạy lại `tts` EN cho dòng này. `version` 2 → 3 (tester rà lượt 1, N1: `p_correct` tính theo cặp `id` và `version`, `technical-plan.md:260`).
 > SK-047 (15/11, nháp AI): câu Từ mới phải điền một từ core của bài (weather, wind, cloud); câu cũ điền "water". Câu mới là câu ví dụ của từ `cloud`. Giữ hai thẻ sai cũ (khói, bông), hai ý của `clouds_are_smoke`, không gắn key; giải thích khi đúng giữ ý chính ba (mây là giọt nước li ti). Hình câu hỏi cũ là ảnh mây (lộ đáp án, `alt` có chữ "clouds"), nay là vũng nước sau mưa của kệ Chơi. `version` 2; thẻ `q2_water` bỏ, thêm `q2_clouds`. Gợi ý cũ trỏ ô "Cloudy", tên ô gần như là đáp án.
 
 #### bank q2_smoke
@@ -716,7 +718,7 @@ image.alt.vi: Đám mây trắng trên trời
 - **Ảnh nguồn mới (một):** bầu trời nhiều mây trắng và xám (`explore_cloudy`, CC BY 2.0, Flickr).
 - **Hình tự vẽ (mười chín):** khăn len (w1); vũng nước, bóng cây, cánh diều hình chim, vòi hoa sen, lá đọng mưa, đèn bàn, thóc phơi, hàng dừa nghiêng (kệ Chơi, tám món); áo bay trên dây phơi, đường ướt, mặt ao lặng (q1); khói mái bếp, bông gòn, giọt nước trên kính (q2); chum sành, ớt phơi, chậu cây (q3); áo ướt trên móc (hình câu q4).
 - **Dùng lại:** từ *Bề mặt Trái Đất* `nui-lua/q3_sun` (ô nắng, q4, từ `weather`), `nui-lua/q1_rain` (w1, ô mưa, q4), `cac-chau-luc-va-dai-duong/w1_sky` (q1), `dat-va-nuoc-tren-trai-dat/q2_cloud` (thẻ thưởng); từ *Hô hấp* `vi-sao-ta-phai-tho/w1` (ô gió, từ `wind`), `q5` và ba ô kính (w2), `giu-phoi-khoe/q1_hat`, `q1_raincoat` (w1); từ bài hai `tray_fan` (kệ Chơi); từ bài ba `tray_dark` (hình câu q3). Trong bài: `explore_cloudy` (q2, q4, từ `cloud`), `tray_kite` (q5), `tray_rice` (q3), `tray_bending` (q6), `tray_puddle`, `tray_shadow` (từ vựng).
-- **Bài khác dùng lại hình của bài này:** bài hai câu w1 (`explore_cloudy`, `tray_puddle`, `tray_shadow`, `tray_kite`), bài ba câu w3 (`tray_bending`), bài bốn câu w2 (`explore_cloudy`).
+- **Bài khác dùng lại hình của bài này:** bài hai mới câu w1 (`explore_cloudy`; SK-063), bài ba câu w3 (`tray_bending`), bài bốn câu w2 (`explore_cloudy`). Bài lưu kho `do-thoi-tiet` câu w1 dùng `explore_cloudy`, `tray_puddle`, `tray_shadow`, `tray_kite`.
 - **Các lựa chọn trong một câu cùng khung, cùng kiểu:**
   - w1: ba thứ mặc trên cùng một kiểu bàn gỗ, vẽ chéo từ trên xuống.
   - w2: ba ô kính cùng khung cửa gỗ (của *Hô hấp*).
@@ -738,7 +740,7 @@ image.alt.vi: Đám mây trắng trên trời
   - Câu có `misconception`: q6, key `trees_make_wind`.
 - **Tham chiếu:** chạy `ids` cho `_topic.md` rồi bài này, trước bài hai, ba, bốn (Khởi động của ba bài đó trỏ về đây).
 - **Vị trí đáp án đúng:** hết hiệu lực 15/11 (SK-047, app xáo lựa chọn và kho thẻ từ).
-- **q2 (15/11, SK-047):** câu Từ mới "clouds", `version` 2.
+- **q2 (15/11, SK-047):** câu Từ mới "clouds", `version` 2. SK-063 (22/11): rút giải thích khi sai còn chín từ, `version` 3.
 - **Màn Chơi, ví dụ để kiểm:**
   - mở màn → `start`;
   - Vũng nước mưa, Bóng cây trên sân, Cánh diều bay cao → `balanced`;
@@ -746,7 +748,7 @@ image.alt.vi: Đám mây trắng trên trời
   - Vũng nước mưa, Chiếc lá ướt mưa, Thóc phơi trên sân (thiếu gió) → `missing.tray_windy`;
   - rồi chạm Cây nghiêng theo gió → `full`; bỏ Chiếc lá ướt mưa, đặt Cây nghiêng theo gió → `balanced`.
 - **Nhãn dài:** "Rice drying in the sun" (món Chơi), "chiếc áo bay phấp phới", "Không phải thời tiết" (chip nhóm). Nhờ tester xem trên iPhone bề rộng nhỏ nhất.
-- **Câu "Em nghĩ sao?"** (đề xuất schema v1.1 `think_first`): đầu bài hỏi "It is sunny here. Can the river flood?" · "Ở đây trời nắng. Sông có thể dâng lũ không?", hai lựa chọn "Yes" · "Có", "No" · "Không", không chấm điểm. Bài bốn dạy (câu q6), bài năm hỏi lại ở w2 dạng Đúng/Sai. Khi có `think_first`, app hiện được câu trả lời ở đầu chủ đề cạnh câu trả lời ở bài năm.
+- **Câu "Em nghĩ sao?"** (đề xuất schema v1.1 `think_first`): đầu bài hỏi "It is sunny here. Can the river flood?" · "Ở đây trời nắng. Sông có thể dâng lũ không?", hai lựa chọn "Yes" · "Có", "No" · "Không", không chấm điểm. Bài bốn dạy (câu q6), bài năm hỏi lại ở w1 dạng Đúng/Sai (SK-063: bài năm mới *Sạt lở đất và lũ quét*; bài năm cũ hỏi ở w2, đã lưu kho). Khi có `think_first`, app hiện được câu trả lời ở đầu chủ đề cạnh câu trả lời ở bài năm.
 - **Số từ EN trên một màn:** Học khoảng ba mươi mốt (mục tiêu 9, hướng dẫn 3, bốn nhãn 4, câu dài nhất 10, ô Từ mới 5), như các chủ đề trước. Nhiều chữ nhất ở Quiz là q3 (khoảng hai mươi tám: câu hỏi 9, hướng dẫn 5, bốn nhãn 12, giải thích 7 đến 8) và q6 (khoảng hai mươi lăm).
 - **Từ EN có thể ngoài Starters/Movers:** từ mới weather, wind, cloud, puddle, shadow; foggy, dusty, scarf, flapping, chillies, jar, rainwater, kite (có trong Movers), branches, drops, tiny, elephants.
 - **Giọng đọc:** "100" ở thẻ thưởng (EN); `term.vi` có dấu phẩy ở `cloud`, `shadow`. Chuỗi VI không có chữ số, ký hiệu, dấu "—".

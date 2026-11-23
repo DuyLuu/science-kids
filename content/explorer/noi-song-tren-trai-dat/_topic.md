@@ -700,7 +700,7 @@ Thứ tự đúng của các câu `order_sequence` (mỗi câu đúng một th�
 - **Con vật nguy hiểm:** cá sấu, sư tử, gấu trắng chỉ là ảnh; không câu nào rủ bé lại gần. Ếch phi tiêu độc: ví dụ ô Học có "only look, never touch" · "chỉ nhìn, không chạm vào".
 - **Không bọ cạp** (theo nếp an toàn của #2; bỏ phương án bọ cạp của proposal ở bài 7).
 - **Mỡ của con vật:** nói "lớp mỡ dày giữ ấm" như một bộ phận giúp con vật; không so với cơ thể người, không đùa về béo, gầy.
-- **Thiên tai, môi trường:** không băng tan, biến đổi khí hậu, cháy rừng, lũ, phá rừng, động vật gặp nguy, khu bảo tồn (Discoverer #16). Không nói "sắp tuyệt chủng".
+- **Thiên tai, môi trường:** không băng tan, biến đổi khí hậu, cháy rừng, lũ, phá rừng, động vật gặp nguy, khu bảo tồn (Discoverer #14). Không nói "sắp tuyệt chủng".
 - **Con người:** không người sống ở vùng cực, sa mạc; không người cho khỉ, thú ăn; không thuyền du lịch, xe safari.
 - **Tên nơi xa:** nói "rất xa", "châu Phi", "tận phía bắc", "tận phía nam" bằng lời; không bản đồ, quả địa cầu.
 
@@ -715,7 +715,7 @@ Thứ tự đúng của các câu `order_sequence` (mỗi câu đúng một th�
 - ***Lớn lên* (#8 trong danh mục, SK-053, SK-057; trước 18/11 tên *Sự sống mới*):** không vòng đời, không ấp trứng.
 - ***Núi, sông và biển* (#9, SK-058; thêm 19/11):** #9 dạy hình dạng mặt đất ở mức thấy (núi, đồi, đồng bằng, sông, hồ, bãi biển, đảo, vịnh, hang), không dạy lại biển mặn, rạn san hô, biển sâu, con vật biển (bài 5) hay rừng ngập mặn, đầm lầy (bài 4); chỉ ôn bài 5 (biển mặn), bài 2 (đất phủ băng), bài 4 (đầm lầy nước ngọt) ở Khởi động.
 - **Discoverer #1 *Bề mặt Trái Đất*:** châu lục, đại dương, bản đồ để dành; Bắc Cực không nói là đất liền, Nam Cực không nói là biển.
-- **Discoverer #5, #16, #17; Scientist #14:** thời tiết, khí hậu; mối đe doạ, bảo tồn; kẻ săn mồi, con mồi; thích nghi: để dành.
+- **Discoverer #5, #14; Scientist #14:** thời tiết, khí hậu; mối đe doạ, bảo tồn; kẻ săn mồi, con mồi; thích nghi: để dành (số chủ đề Discoverer theo lộ trình 22/11: #5 *Thời tiết và thiên tai*, #14 *Bảo vệ thiên nhiên*).
 
 ### Lệch so với sườn Oak và đề xuất PM
 

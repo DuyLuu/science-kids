@@ -2,8 +2,9 @@
   "note": "SK-038. Designer (agent) chọn và vẽ 11/11/2026, chờ Duy duyệt. Ảnh nguồn chỉ CC0, Public domain, PDM, CC BY (ghi công); hình tự vẽ ở content/images/own/thoi-tiet-va-thien-tai/; trang duyệt content/.build/images/thoi-tiet-va-thien-tai/<bài>/review.html.",
   "images": {
     "w1": {
-      "same_as": "explore_forecast",
-      "lesson": "thoi-tiet-va-thien-tai/mua-mua-bao"
+      "same_as": "q6",
+      "lesson": "thoi-tiet-va-thien-tai/mua-mua-bao",
+      "note": "SK-063 (designer 22/11): câu w1 mới ôn bài ba, dùng hình sân lặng gió qua cửa kính (trước trỏ explore_forecast)."
     },
     "w1.w1_sea": {
       "same_as": "tray_sea",
@@ -71,6 +72,11 @@
       },
       "title": "A flooded field next to a dry field",
       "note": "Designer (agent) 11/11 ghép hai hình vẽ của bài: trái ô Lũ, phải ruộng khô nứt nẻ của kệ Chơi, mỗi nửa 509 px, khe giấy 6 px; không chữ, không mũi tên."
+    },
+    "learn.explore.explore_grown_up": {
+      "same_as": "tray.tray_dry",
+      "lesson": "thoi-tiet-va-thien-tai/an-toan-khi-co-bao-lu",
+      "note": "SK-063 (designer 22/11): ô Cùng người lớn mới, dùng lại hình vẽ bạn nhỏ trên bậc cao khô ráo của bài lưu kho."
     },
     "tray.tray_fields": {
       "own": {

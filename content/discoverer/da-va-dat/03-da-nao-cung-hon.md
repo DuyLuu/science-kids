@@ -21,6 +21,7 @@ vi: Em thử được đá nào cứng, đá nào mềm.
 > Trạng thái: **nháp do AI soạn (content-editor, người soạn A), chưa duyệt.** Ticket SK-039 bước 2, ngày 11/11/2026. Chưa chạy `ids`, `validate`; mọi dòng `id:` để trống.
 > Theo Oak lesson 3 `physical-properties-of-rocks-hardness`: tính chất là đặc điểm nhìn, sờ hay đo được; độ cứng là một tính chất của đá; so sánh, xếp nhóm đá theo độ cứng. Sửa `all_rocks_are_hard` ở ý chính hai, ô "Soft rocks", nhóm "Fingernail scratches it" của phần Chơi và câu q6 (gắn key, Na chưa đúng). Vế "đá nặng thì cứng" để bài bốn.
 > Lệch Oak: Oak thử cào bằng đinh; bài này dùng móng tay và cán thìa inox, có người lớn ở bên (mục An toàn ở `_topic.md`); không đập đá, không dùng dao, đinh, búa. Ví dụ trong quiz của Oak (giá tiền, đồ trang trí bằng đá xà phòng, mặt bàn bếp) không dùng; mặt bàn bếp đá hoa cương để bài sáu. Không nhắc thang Mohs, "mineral", "geologist" (bài bốn).
+> SK-063 (22/11): bài bốn *Thang độ cứng Mohs* lưu kho (SK-062); bài này nhận một câu của bài đó (kim cương cứng nhất, ví dụ ba ô Đá cứng). Phần còn lại giữ. Các ghi chú dưới đây nhắc "bài bốn" là bài lưu kho đó.
 > Rà chữ tester 11/11 (N6, main session chốt: bài ba nói về đá, bài bốn nói về khoáng vật): bỏ thạch cao khỏi bài này. Đá mềm thứ hai nay là đá xà phòng (một loại đá thật, rất mềm, gồm chủ yếu là hoạt thạch; bài bốn nối lại). Oak chỉ nhắc đá xà phòng như vật liệu làm đồ trang trí trong quiz; bài này dùng mẫu đá, không dùng đồ trang trí, không chép câu hỏi của Oak. Ảnh tinh thể thạch cao chuyển sang bài bốn (gốc `tray_gypsum` ở bài `da-va-dat/thang-do-cung-mohs`). Món bẫy bánh xà phòng đổi thành cục đất nặn, để trong một kệ không có cả "đá xà phòng" lẫn "bánh xà phòng".
 
 ## Ý chính
@@ -118,7 +119,7 @@ feedback_false.vi: Đá hình thành trong tự nhiên, không do nhà máy.
 ### explore
 id: dd66b6fd-7718-4a8e-a333-5de2eb06f2be
 type: explore_groups
-version: 1
+version: 2
 prompt.en: Tap each picture
 prompt.vi: Chạm từng hình
 complete_when: all_seen
@@ -173,11 +174,13 @@ examples.1.en: granite
 examples.1.vi: đá hoa cương
 examples.2.en: basalt
 examples.2.vi: đá ba-dan
-examples.3.en: a fingernail cannot scratch granite
-examples.3.vi: móng tay không cào xước được đá hoa cương
+examples.3.en: diamond is the hardest thing in nature
+examples.3.vi: kim cương là thứ cứng nhất trong tự nhiên
 examples.4.en: a spoon scratches marble, but not granite
 examples.4.vi: thìa cào xước được đá cẩm thạch, nhưng không xước đá hoa cương
 > Ví dụ bốn cho thấy có mức "vừa" (thìa cào được, móng tay không), để bé hiểu nhóm thứ hai của phần Chơi. [Nghe thử] ví dụ bốn dài và có dấu phẩy.
+> SK-063 bảng B (22/11): ví dụ ba đổi từ "a fingernail cannot scratch granite" · "móng tay không cào xước được đá hoa cương" sang câu nhận từ bài lưu kho *Thang độ cứng Mohs*: kim cương là thứ cứng nhất trong tự nhiên. Ý "móng tay không cào xước đá hoa cương" vẫn có ở nhóm "Too hard to scratch" của kệ Chơi và ví dụ bốn. Bài năm câu w1 ôn câu mới này. Chạy lại `tts` cho hai chuỗi ví dụ ba.
+> [CẦN KIỂM] Kim cương là khoáng vật tự nhiên cứng nhất (bậc mười thang Mohs; biên tập nhớ). Chữ cho trẻ không nhắc thang Mohs.
 
 #### group explore_properties
 label.en: Properties
@@ -735,6 +738,7 @@ image.alt.vi: Vách đá phấn trắng bên bờ biển
   - DOK từ q1 tới q6: 1, 1, 2, 2, 2, 3. Câu có `misconception`: q6, key `all_rocks_are_hard`.
 - **Vị trí đáp án đúng:** hết hiệu lực 15/11 (SK-047, app xáo lựa chọn và kho thẻ từ).
 - **Tham chiếu:** `recall_from.lesson` trỏ `da-va-dat/nhin-ky-cac-loai-da` (w1), `da-va-dat/lam-quen-voi-da` (w2); hai bài đó phải có id trước.
+- **`version` (tester SK-063 N1, 22/11):** `explore` lên 2 (ví dụ ba ô Đá cứng đổi sang kim cương). Câu, khối khác giữ.
 - **Màn Chơi, ví dụ để kiểm:**
   - chạm Đá phấn, Đá vôi, Đá hoa cương → đạt;
   - chạm Miếng đậu phụ → `has_limited`;

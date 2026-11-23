@@ -138,10 +138,10 @@ Danh mục `content/syllabus.json` và app khớp lộ trình Explorer Duy chố
 3. *(PM)* Key ba chủ đề theo luật `new-` và tên EN ở `syllabus.md` mục 3. Thư mục nội dung đề xuất khi soạn: `nui-song-va-bien`, `nuoc-quanh-em`, `bau-troi-ngay-va-dem`.
 4. *(PM, theo SK-053 "Còn mở cho Duy" mục 5, phương án a)* `new-life` giữ `level: 2` trong lượt đổi danh mục này; Mức chỉ để tham khảo.
 5. *(PM)* `level` của ba chủ đề mới là tạm, content-editor chấm lại khi soạn; đổi thì dev sửa danh mục cùng lượt ghi id.
-6. *(PM)* Icon mặc định của mạch `materials` chuyển sang `introduction-to-states-of-matter-and-changing-states`, vì chủ đề này còn trong bản rà (Discoverer #10).
+6. *(PM)* Icon mặc định của mạch `materials` chuyển sang `introduction-to-states-of-matter-and-changing-states`, vì chủ đề này còn trong bản rà (Discoverer #10; từ 22/11 là #9, SK-062).
 
 **Câu hỏi còn mở (cho Duy):**
-1. **Chặng bản đồ Explorer.** Theo luật hiện hành ra 6 chặng, chặng 5 chỉ có *Lớn lên*. Ba cách:
+1. *(22/11)* **Đã xét lại cho cả ba nhóm: Duy chốt chia đều theo PM ([SK-064](SK-064-journey-stages-even-split.md)).** Tối đa 5 chủ đề một chặng, nhãn "Chặng n": Explorer nay 2 chặng (5 · 5), Discoverer 3, Scientist 4. Phần dưới giữ làm lịch sử. **Chặng bản đồ Explorer.** Theo luật hiện hành ra 6 chặng, chặng 5 chỉ có *Lớn lên*. Ba cách:
    - (A) giữ luật chia theo năm Oak, nhận 6 chặng. Không đổi code. Chặng 1 cũng chỉ có một chủ đề, nên một chặng một chủ đề không phải ca mới.
    - (B) Explorer chia đều, khoảng 3–4 chủ đề một chặng. Phải sửa `JourneySegment`, spec và nhãn cột mốc (bỏ "Year n").
    - (C) ghi chặng tay trong danh mục (trường mới). Phải đổi schema, validate, app.

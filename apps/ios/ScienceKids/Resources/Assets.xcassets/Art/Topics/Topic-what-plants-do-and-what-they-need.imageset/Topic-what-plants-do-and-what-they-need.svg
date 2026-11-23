@@ -1,7 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
-  <!-- Science Kids · topic icon · what-plants-do-and-what-they-need · cây trong chậu + nắng. Style E, paper layers bottom to top, no filter: the app adds shadow.paper_1 (journey-roadmap-spec.md). -->
-  <g fill="#E2A52A"><circle cx="49" cy="14" r="8.5"/></g>
-  <g fill="#3B6E6A"><rect x="30.6" y="18" width="2.8" height="24" rx="1.4"/><path d="M32 30 C 26 30, 17 27, 14 18 C 22 17, 30 21, 32 30 Z"/><path d="M32 24 C 36 20, 43 19, 48 23 C 44 29, 37 29, 32 24 Z"/><path d="M32 18 C 29 14, 29 9, 32 6 C 35 9, 35 14, 32 18 Z"/></g>
-  <g fill="#A93A27"><path d="M18 44 H46 L42.5 60 H21.5 Z"/></g>
-  <g fill="#6E2216"><rect x="15" y="40" width="34" height="6.5" rx="1.5"/></g>
+  <!-- Science Kids · topic icon · what-plants-do-and-what-they-need · cây non có nụ hoa đỏ son, lát cắt đất thấy rễ và giọt nước, nắng (Cây sống thế nào?: rễ hút nước, thân, lá, hoa; vẽ lại 22/11, bỏ chậu). Style E, paper layers bottom to top, no filter: the app adds shadow.paper_1 (journey-roadmap-spec.md). -->
+  <g fill="#E2A52A"><circle cx="50" cy="13" r="8.4"/></g>
+  <g fill="#8A5E3B"><path d="M2 38 C 12 35.4, 22 36.6, 32 36 C 42 35.4, 52 36.6, 62 35.6 V56 C 62 59.4, 60 61.6, 56.6 61.6 H7.4 C 4 61.6, 2 59.4, 2 56 Z"/></g>
+  <g fill="#E2D4B4"><path d="M30.8 36 H33.2 L33.6 44 C 37 47, 41 48, 45 52 L43.8 53.4 C 40 50, 36.4 48.6, 33.4 46.6 L33 56 H31 L30.6 46.6 C 27.6 48.6, 24 50, 20.2 53.4 L19 52 C 23 48, 27 47, 30.4 44 Z"/><path d="M38.6 47.6 L40.2 46.6 L42.4 52.4 L40.8 53 Z"/><path d="M25.4 47.6 L23.8 46.6 L21.6 52.4 L23.2 53 Z"/></g>
+  <g fill="#2E4A6E"><path d="M14 43 C 14 43, 16.2 45.6, 16.2 47.6 A2.2 2.2 0 0 1 11.8 47.6 C 11.8 45.6, 14 43, 14 43 Z"/><path d="M50 44.4 C 50 44.4, 52.2 47, 52.2 49 A2.2 2.2 0 0 1 47.8 49 C 47.8 47, 50 44.4, 50 44.4 Z"/><path d="M41 56.2 C 41 56.2, 42.6 58.1, 42.6 59.6 A1.6 1.6 0 0 1 39.4 59.6 C 39.4 58.1, 41 56.2, 41 56.2 Z"/></g>
+  <g fill="#3B6E6A"><path d="M30.8 14 H33.2 V37 H30.8 Z"/><path d="M32 32 C 25.6 32.4, 15.6 29.4, 12.4 19.6 C 21 18.2, 29.8 22.2, 32 32 Z"/><path d="M32 25.4 C 36.4 20.2, 44.4 18.8, 50 23.2 C 45.6 30.2, 38 30.4, 32 25.4 Z"/></g>
+  <g fill="#2F5B57"><path d="M31 31 C 26 28, 20 24.6, 15 21 L15.8 20.4 C 21 23.8, 26.6 27, 31.4 30.2 Z"/><path d="M33 25.4 C 37.6 23.8, 43 23.2, 48.4 23.4 L48.4 24.4 C 43 24.2, 37.6 24.8, 33.4 26.2 Z"/></g>
+  <g fill="#A93A27"><path d="M32 4 C 35.4 6.6, 36.4 11, 34.6 14.4 H29.4 C 27.6 11, 28.6 6.6, 32 4 Z"/></g>
 </svg>

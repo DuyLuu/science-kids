@@ -12,7 +12,7 @@ import { loadRules, type Rules } from "../build/rules.ts";
 import { displayPointer, parsePointer } from "../json-pointer.ts";
 import { checkAgeRules, type AgeDoc } from "../validate/age-rules.ts";
 import { convertLesson, convertTopic, type Converted } from "./convert.ts";
-import { contentRootFor, discover, readParsed, scanRoot, type IdOccurrence } from "./files.ts";
+import { contentRootFor, discover, isArchived, readParsed, scanRoot, type IdOccurrence } from "./files.ts";
 import { parentPointer } from "./locator.ts";
 import { MD_CODES, NEEDS_CHECK, type MdIssue } from "./source.ts";
 import type { ParsedMd } from "./syntax.ts";
@@ -69,11 +69,15 @@ export function checkMarkdown(options: MdCheckOptions): MdReport {
   const allConverted = converted.flatMap((entry) => [entry.topic, ...entry.lessons]);
   for (const conv of allConverted) issues.push(...withoutShadowed(conv.doc, [...conv.doc.issues, ...conv.issues]));
   issues.push(...duplicateIds(allConverted, index.ids));
-  for (const conv of allConverted) {
-    const missing = idMissing(conv, options.idsCommand);
-    if (missing) issues.push(missing);
-    const check = needsCheck(conv.doc);
-    if (check) issues.push(check);
+  for (const { topic, lessons } of converted) {
+    for (const conv of [topic, ...lessons]) {
+      const missing = idMissing(conv, options.idsCommand);
+      if (missing) issues.push(missing);
+      // SK-062: archived content (the file or its topic says archived: true) is never published.
+      if (isArchived(topic.doc) || isArchived(conv.doc)) continue;
+      const check = needsCheck(conv.doc);
+      if (check) issues.push(check);
+    }
   }
 
   // Steps 2 and 3, per topic.

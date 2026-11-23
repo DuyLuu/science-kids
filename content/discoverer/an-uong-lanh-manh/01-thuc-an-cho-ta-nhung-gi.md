@@ -6,7 +6,7 @@ order: 1
 stage: opener
 est_minutes: 8
 sensitive: false
-archived: false
+archived: true
 ai_draft: true
 ---
 

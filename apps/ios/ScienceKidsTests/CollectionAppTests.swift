@@ -22,6 +22,22 @@ import Testing
         try ChildProfile.create(displayName: name, avatar: "ech", grade: 3, languageMode: .bilingual, voiceMode: .both)
     }
 
+    // MARK: Spoken labels
+
+    /// The badge labels put a space, not ". ", after a known strand's question
+    /// (`StrandText.afterQuestion`): every such question ends with "?" in EN and VI.
+    @Test func strandQuestionsEndWithAQuestionMark() throws {
+        for language in ["en", "vi"] {
+            let bundle = try InfoPlistTests.bundle(language)
+            for strand in Topic.Strand.known {
+                let question = bundle.localizedString(forKey: "strand.\(strand.rawValue).question", value: "<missing>", table: nil)
+                #expect(question != "<missing>" && SpokenJoin.endsSentence(question), "\(language) \(strand.rawValue): '\(question)'")
+                #expect(StrandText.afterQuestion(strand) == " ")
+            }
+        }
+        #expect(StrandText.afterQuestion(Topic.Strand(rawValue: "future")) == ". ", "the fallback question has no mark")
+    }
+
     // MARK: Known words
 
     /// One file per child; a missing, broken or misnamed file reads as nothing known.
@@ -90,17 +106,18 @@ import Testing
     // MARK: Each child its own tabs
 
     /// The tabs read the child's own lessons: Minh finished lesson 1 (card won, a deck of 8 words,
-    /// stars and its strand started); Lan, on the same device, has nothing.
+    /// stars and its strand started); Lan, on the same device, has nothing. SK-062: the fixture
+    /// grafted on Đá và đất (#6), which takes the fixture's strand (humans_health).
     @Test func tabsFollowTheChild() throws {
         let dir = Self.tempDir()
         defer { try? FileManager.default.removeItem(at: dir) }
         let attempts = AttemptStore(directory: dir.appendingPathComponent("lessons"))
-        let fixtures = BundledContent.fixtures()
+        let fixtures = BundledContentTests.fixturesOnTheSyllabus()
         let minh = try Self.profile("Minh"), lan = try Self.profile("Lan")
         let model = AppModel(store: nil, library: fixtures.library, syllabus: fixtures.syllabus, attempts: attempts)
 
         let empty = model.cardCollection(for: minh)
-        #expect(empty.sets.map(\.id) == ["healthy-eating"])
+        #expect(empty.sets.map(\.id) == [BundledContentTests.graftKey])
         #expect(empty.earnedCount == 0 && empty.totalCount == 1)
         #expect(empty.laterTopics > 0, "the topics of the syllabus with nothing written")
         #expect(model.wordDecks(for: minh).isEmpty)
@@ -118,7 +135,8 @@ import Testing
         #expect(badges.count == 6, "Discoverer has topics in every strand")
         let health = try #require(badges.first { $0.strand == .humansHealth })
         #expect(health.state == .started || health.state == .done)
-        #expect(health.topicCount == 5)
+        // SK-062: Hô hấp, Não bộ và giác quan, and #6 with the fixture's strand.
+        #expect(health.topicCount == 3)
 
         #expect(model.cardCollection(for: lan).earnedCount == 0)
         #expect(model.wordDecks(for: lan).isEmpty)

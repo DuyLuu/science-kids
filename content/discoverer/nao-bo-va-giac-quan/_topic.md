@@ -26,7 +26,7 @@ vi: Não bộ và giác quan
 ## Câu hỏi lớn
 en: How does your brain know what is around you?
 vi: Làm sao bộ não biết quanh em có những gì?
-> Chín từ. Sợi chỉ xuyên chủ đề: bộ não chỉ huy (bài một), tin đi theo dây thần kinh (bài hai), giác quan gửi tin về não (bài ba), rồi giữ cho bộ não khoẻ và an toàn (bài bốn).
+> Chín từ. Sợi chỉ xuyên chủ đề: bộ não chỉ huy (bài một), tin đi theo dây thần kinh (bài hai), giác quan gửi tin về não (bài ba), rồi con vật cảm nhận mọi thứ quanh chúng ra sao (bài bốn mới, SK-063; bài bốn cũ "giữ cho bộ não khoẻ và an toàn" đã lưu kho). Câu hỏi lớn giữ nguyên.
 
 ## Misconceptions
 
@@ -37,7 +37,7 @@ statement.vi: Khi em nằm nghỉ hay ngủ, bộ não ngừng làm việc.
 correction.en: Your brain works all the time. It keeps your heart beating, even when you sleep.
 correction.vi: Bộ não làm việc suốt ngày đêm. Bộ não giữ cho tim em đập, cả khi em ngủ.
 > [CẦN KIỂM] Thân não điều khiển nhịp tim (và nhịp thở) không cần ý thức; khi ngủ, não vẫn hoạt động, có lúc rất mạnh (giai đoạn mơ). Chữ cho trẻ chỉ nói "tim đập", không nói thở (để khỏi lặp *Hô hấp*).
-note: Trẻ hay nghĩ bộ não chỉ dùng để "học bài, suy nghĩ", nên lúc nằm nghỉ hay ngủ thì não tắt như cái quạt. Sửa ở bài một: ý chính ba, ô Học "All the time", nhóm bắt buộc "Without thinking" ở phần Chơi, câu q3 (Mai đang ngủ), và câu q6 gắn key này (Na nằm võng: "Bộ não của mình không làm việc."; Na chưa đúng). Câu "Em nghĩ sao?" của bài một dùng ý này; bài bốn hỏi lại ở Khởi động w3 ("When you sleep, your brain switches off.", Sai, không gắn key) và ô Học "While you sleep". Kinh nghiệm phổ thông, chưa có nguồn nghiên cứu. Thêm 10/11/2026, nháp AI.
+note: Trẻ hay nghĩ bộ não chỉ dùng để "học bài, suy nghĩ", nên lúc nằm nghỉ hay ngủ thì não tắt như cái quạt. Sửa ở bài một: ý chính ba, ô Học "All the time", nhóm bắt buộc "Without thinking" ở phần Chơi, câu q3 (Mai đang ngủ), và câu q6 gắn key này (Na nằm võng: "Bộ não của mình không làm việc."; Na chưa đúng). Câu "Em nghĩ sao?" của bài một dùng ý này; bài bốn hỏi lại ở Khởi động w3 ("When you sleep, your brain switches off.", Sai, không gắn key; bài bốn mới SK-063 giữ câu này, ô Học "While you sleep" thuộc bài bốn cũ đã lưu kho). Kinh nghiệm phổ thông, chưa có nguồn nghiên cứu. Thêm 10/11/2026, nháp AI.
 
 ### nerve_messages_slow
 id: fb5dd146-ed85-4611-a613-bdffb16d647b
@@ -82,10 +82,22 @@ statement.vi: Chỉ khi đi xa hay đi nhanh mới cần đội mũ bảo hiểm
 correction.en: Wear a helmet on every ride, even a short one.
 correction.vi: Đi xe lần nào cũng đội mũ bảo hiểm, cả khi đi gần nhà.
 > [CẦN KIỂM] Luật giao thông Việt Nam bắt buộc trẻ từ sáu tuổi trở lên ngồi xe máy phải đội mũ bảo hiểm (biên tập nhớ, chưa tra văn bản hiện hành). Đi xe đạp thường thì biên tập không chắc luật có bắt buộc; bài chỉ nói "nên đội", không nói "luật bắt buộc". Chữ cho trẻ không nhắc luật, phạt hay công an.
-note: Cảnh quen ở Việt Nam: chở con ra chợ, tới trường gần nhà mà không đội mũ, hoặc treo mũ trên tay lái. Sửa ở bài bốn: ý chính một, ô Học "Helmet" (ví dụ "even on short rides"), món "Helmet on a short ride" ở nhóm bắt buộc và hai món bẫy "Helmet on the handlebars", "Strap left open" ở phần Chơi, câu q1 (nón lá, mũ lưỡi trai không che chở đầu khi đi xe), và câu q6 gắn key này (Na nói đúng: "Trường ở rất gần. Mình vẫn đội mũ bảo hiểm."). Kinh nghiệm phổ thông, chưa có nguồn nghiên cứu. Thêm 10/11/2026, nháp AI.
+note: **Bài lưu kho (SK-062, 20/11):** key này thuộc bài `ngu-du-giac-va-doi-mu-bao-hiem` (`archived: true`); giữ trong file này vì bài lưu kho vẫn qua `validate`. Bài bốn mới (SK-063) không dùng key này. Cảnh quen ở Việt Nam: chở con ra chợ, tới trường gần nhà mà không đội mũ, hoặc treo mũ trên tay lái. Sửa ở bài bốn cũ: ý chính một, ô Học "Helmet" (ví dụ "even on short rides"), món "Helmet on a short ride" ở nhóm bắt buộc và hai món bẫy "Helmet on the handlebars", "Strap left open" ở phần Chơi, câu q1 (nón lá, mũ lưỡi trai không che chở đầu khi đi xe), và câu q6 gắn key này (Na nói đúng: "Trường ở rất gần. Mình vẫn đội mũ bảo hiểm."). Kinh nghiệm phổ thông, chưa có nguồn nghiên cứu. Thêm 10/11/2026, nháp AI.
+
+### animals_sense_like_us
+id: 3d5786a3-ef6b-4367-b443-99a4b5729092
+statement.en: Animals sense the world just like we do.
+statement.vi: Con vật cảm nhận mọi thứ y như mình.
+correction.en: Many animals smell, see or hear far better than us. Some feel warmth we cannot feel.
+correction.vi: Nhiều con vật ngửi, nhìn hay nghe giỏi hơn mình rất nhiều. Có con còn cảm nhận được hơi ấm mà mình không cảm thấy.
+> [CẦN KIỂM] Chó ngửi nhạy hơn người rất nhiều; cú nhìn rõ khi rất ít ánh sáng và nghe được tiếng rất nhỏ; rắn lục, trăn có hố cảm nhiệt (biên tập nhớ).
+note: Trẻ lấy cơ thể mình làm chuẩn: mình không ngửi thấy thì con chó cũng không, trời tối mình không thấy thì con vật nào cũng không. Sửa ở bài bốn mới `giac-quan-cua-con-vat` (SK-063): ô Học "Like you" (ví dụ "but some senses are much sharper"), "Strong noses", "Night eyes", "Special senses", phần Chơi (ba nhóm Ngửi, Trong bóng tối, Hơi ấm), câu q5 (con nào cảm nhận được hơi ấm của chuột trong hang tối) và câu q6 gắn key này (Na nói đúng: "My dog can smell things that I cannot smell." · "Chó nhà mình ngửi được những mùi mình không ngửi thấy."). Bé còn tin "con vật cảm nhận y như mình" sẽ chọn "Na chưa đúng". Khác `senses_know_alone` (giác quan tự biết, không cần não) và `taste_only_tongue` (bộ phận nếm). Không trùng key Discoverer nào (kể cả bài lưu kho). Kinh nghiệm phổ thông, chưa có nguồn nghiên cứu. Thêm 22/11/2026 (SK-063), nháp AI.
 
 ## Ghi chú
 
+> **SK-063 (22/11/2026, nháp AI): thay bài bốn** theo bản rà `docs/discoverer-review-2026-11-20.md` (mục 3, #4; mục 8.3): bài cũ *Ngủ đủ giấc và đội mũ bảo hiểm* (`04-ngu-du-giac-va-doi-mu-bao-hiem.md`) là bài an toàn, lối sống (G3), đã lưu kho ở SK-062 (`archived: true`, giữ nguyên file). Bài mới **`04-giac-quan-cua-con-vat.md`**, slug `giac-quan-cua-con-vat`, `order: 4`, *Animal senses* · *Giác quan của con vật* (đúng tên SK-062 bảng 1b), `id:` trống. Key misconception mới `animals_sense_like_us`; key `helmet_only_long_rides` của bài cũ giữ trong file này vì bài lưu kho vẫn qua `validate`. Câu Khởi động w3 bài một trỏ lại từ bài lưu kho `ho-hap/giu-phoi-khoe` sang bài mới `ho-hap/moi-loai-tho-mot-kieu`. Những dòng dưới đây nói "bài bốn" mà nhắc mũ bảo hiểm, giấc ngủ là bài bốn cũ (lưu kho); chỗ đã cập nhật theo bài mới có ghi "SK-063".
+> Thứ tự `ids`: `ho-hap/moi-loai-tho-mot-kieu` trước, rồi `_topic.md` (key mới) và bài `giac-quan-cua-con-vat`.
+> SK-063 (tester lượt 1, N5): bài một câu q5 ("Which one is most like your skull?") đổi đáp án từ mũ bảo hiểm sang quả dừa (vật tự nhiên có vỏ cứng che chở phần mềm bên trong), `version` 2; câu ví dụ của từ `skull` đổi theo. Sau lượt này chủ đề không còn câu nào về mũ bảo hiểm ngoài bài lưu kho.
 > Trạng thái: **nháp do AI soạn (content-editor), chưa duyệt.** Ticket SK-037, ngày 10/11/2026. Bốn bài soạn cùng lúc; đã chạy `ids`. Sửa theo rà chữ tester 10/11 (ticket SK-037, mục "content-editor 10/11 · sửa theo tester"): *Hô hấp* (SK-036) nay đã có id, nên bài một có câu ôn bài bốn *Hô hấp* (w3), bài hai ôn bài ba *Hô hấp* (w2), và năm hình trùng được dùng chung (Quy ước hình, mục tám). Không lặp ý: xem mục "Không lặp với *Hô hấp*".
 
 **Nguồn**
@@ -112,11 +124,12 @@ note: Cảnh quen ở Việt Nam: chở con ra chợ, tới trường gần nhà
 | 1 · The brain is in charge · Não điều khiển cơ thể (`opener`)<br>`nao-dieu-khien-co-the` | I can say what my brain does for my body.<br>Em kể được bộ não làm những việc gì cho cơ thể. | 1. Your brain is inside your head, under your skull. · Bộ não nằm trong đầu em, dưới hộp sọ.<br>2. Your brain helps you think, remember and move. · Bộ não giúp em suy nghĩ, ghi nhớ và cử động.<br>3. Your brain works all the time, even when you sleep. · Bộ não làm việc suốt ngày đêm, cả khi em ngủ. | brain, skull, heartbeat · remember, in charge | `brain_stops_when_resting` (câu sáu, Na chưa đúng).<br>Học: bốn ô "In your head", "Think and remember", "Move", "All the time".<br>Chơi: "Find three jobs of the brain" · "Tìm ba việc của bộ não". Ba nhóm bắt buộc: "Think and remember" (đọc sách, ghép tranh), "Move" (đạp xe, nhảy dây), "Without thinking" (tim đập, đổ mồ hôi khi nóng). Nhóm `limit` "Not done by your body" · "Không phải việc cơ thể em làm": quạt quay, mưa rơi, kim đồng hồ chạy. Bẫy chính là kim đồng hồ và quạt: tự chạy, "không cần nghĩ", nhưng không phải việc của cơ thể. |
 | 2 · Nerves carry messages · Dây thần kinh truyền tin (`core`)<br>`day-than-kinh-truyen-tin` | I can say how nerves carry messages around my body.<br>Em kể được dây thần kinh truyền tin đi khắp cơ thể ra sao. | 1. Nerves are thin threads that go all over your body. · Dây thần kinh là những sợi rất mảnh, chạy khắp cơ thể em.<br>2. Nerves carry messages to and from your brain. · Dây thần kinh mang tin về não, và mang tin từ não đi ra.<br>3. Nerve messages are very fast, faster than a blink. · Tin đi trên dây thần kinh rất nhanh, nhanh hơn một cái chớp mắt. | nerve, message, spinal cord · backbone | `nerve_messages_slow` (câu sáu, Na nói đúng). `veins_are_nerves` là món bẫy ở phần Chơi, không gắn key.<br>Học: bốn ô "Nerves" (có tuỷ sống trong xương sống), "To the brain" (con muỗi đậu trên tay), "From the brain" (gãi chỗ ngứa), "Very fast".<br>Chơi: "Build the path of a message" · "Dựng đường đi của tin". Ba nhóm bắt buộc: "Feels it" (da trên cánh tay, đầu ngón tay), "Carries it" (dây thần kinh, tuỷ sống), "Gets it" (bộ não). Nhóm `limit` "Not part of the path" · "Không thuộc đường đi này": dây điện, gân xanh ở cổ tay, điện thoại ống bơ. |
 | 3 · Senses send messages to the brain · Giác quan gửi tin về não (`apply`)<br>`giac-quan-gui-tin-ve-nao` | I can tell how senses send messages to my brain.<br>Em kể được các giác quan gửi tin về não ra sao. | 1. Your eyes, ears, nose, tongue and skin sense things. · Mắt, tai, mũi, lưỡi và da giúp em cảm nhận mọi thứ quanh mình.<br>2. Each sense sends messages to your brain along nerves. · Mỗi giác quan gửi tin về não theo dây thần kinh.<br>3. Your brain joins the messages and works it out. · Bộ não ghép các tin lại và nhận ra đó là gì. | sense, smell, taste · tongue, blocked nose | `taste_only_tongue` (câu sáu, Na chưa đúng). `senses_know_alone` sửa ở ô Học, câu q3, q5, không gắn key.<br>Học: bốn ô "Five senses", "To the brain" (tiếng trống trường), "Put together" (quả xoài chín; câu q5 hỏi quả dâu tây, chưa gặp ở Học), "Nose and taste" (bát phở lúc bị cảm).<br>Chơi: "Eyes closed! Find three messages" · "Nhắm mắt lại! Tìm ba tin". Mai nhắm mắt ở nhà bà. Ba nhóm bắt buộc: "Ears" (gà gáy, mưa trên mái nhà), "Nose" (hoa nhài, ngô nướng), "Skin" (lông mèo con, nước mát trên tay). Nhóm `limit` "Not with eyes closed" · "Không nhận ra khi nhắm mắt": cầu vồng, cánh bướm. |
-| 4 · Sleep and protecting your head · Ngủ đủ giấc và đội mũ bảo hiểm (`review`)<br>`ngu-du-giac-va-doi-mu-bao-hiem` | I can say how sleep and helmets help my brain.<br>Em kể được giấc ngủ và mũ bảo hiểm giúp bộ não ra sao. | 1. A helmet keeps your brain safe on every ride. · Mũ bảo hiểm che chở bộ não của em trên mọi chuyến đi.<br>2. Your brain needs a good sleep every night. · Bộ não cần được ngủ đủ giấc mỗi đêm.<br>3. While you sleep, your brain sorts what you learned. · Khi em ngủ, bộ não sắp xếp lại những điều em đã học. | helmet, strap, bedtime · nap, dream | `helmet_only_long_rides` (câu sáu, Na nói đúng). Ôn trộn: Khởi động ôn bài ba (w1), bài năm *Bề mặt Trái Đất* (w2, che đầu khi động đất), câu "Em nghĩ sao?" của bài một (w3, `brain_stops_when_resting`, không gắn key); Quiz q3 ôn bài một (đọc sách, ghép tranh).<br>Học: bốn ô "Helmet", "Wear it right", "Sleep", "While you sleep".<br>Chơi: "A good day for your brain" · "Một ngày tốt cho bộ não". Ba nhóm bắt buộc: "Helmet on" (cài quai, đội mũ cả khi đi gần), "Good sleep" (đi ngủ sớm, ngủ trưa), "Use your brain" (đọc sách, ghép tranh). Nhóm `limit` "Not good for your brain" · "Không tốt cho bộ não": mũ treo trên tay lái, quai để hở, chơi điện tử tới khuya. |
+| 4 · Animal senses · Giác quan của con vật (`review`)<br>`giac-quan-cua-con-vat` *(SK-063, bài mới)* | I can say how some animals sense the world.<br>Em kể được một số con vật cảm nhận mọi thứ quanh chúng ra sao. | 1. Some animals see, smell or hear much better than us. · Có con vật nhìn, ngửi hay nghe giỏi hơn mình rất nhiều.<br>2. Some animals feel warmth or air that we cannot feel. · Có con vật cảm nhận được hơi ấm, làn gió mà mình không cảm thấy.<br>3. Their senses help them find food and stay safe. · Giác quan giúp con vật tìm thức ăn và tránh nguy hiểm. | whiskers, sniff, warmth · feelers, owl | `animals_sense_like_us` (câu sáu, Na nói đúng). Ôn trộn: Khởi động ôn bài ba (w1), *Hô hấp* bài bốn mới (w2), câu "Em nghĩ sao?" của bài một (w3, `brain_stops_when_resting`, không gắn key); câu q4 dùng lại bộ hình vẽ giác quan.<br>Học: bốn ô "Like you" (ô đầu nhắc năm giác quan, Explorer *Cơ thể của em* bài bốn tới sáu), "Strong noses" (chó, gấu, kiến), "Night eyes" (cú, mèo), "Special senses" (rắn cảm nhận hơi ấm, muỗi, ria mèo). Không dùng dơi, cá heo (Discoverer #13 bài 6).<br>Chơi: "Find three animal senses" · "Tìm ba giác quan của con vật". Ba nhóm bắt buộc: "Smell" (mũi chó, râu kiến), "In the dark" (mắt cú, ria mèo), "Warmth" (hố cảm nhiệt của rắn, râu muỗi). Nhóm `limit` "Not a sense" · "Không phải giác quan": mai rùa, cánh cò. |
+| ~~4 · Sleep and protecting your head · Ngủ đủ giấc và đội mũ bảo hiểm (`review`)<br>`ngu-du-giac-va-doi-mu-bao-hiem`~~ *(lưu kho SK-062; giữ hàng để đối chiếu)* | I can say how sleep and helmets help my brain.<br>Em kể được giấc ngủ và mũ bảo hiểm giúp bộ não ra sao. | 1. A helmet keeps your brain safe on every ride. · Mũ bảo hiểm che chở bộ não của em trên mọi chuyến đi.<br>2. Your brain needs a good sleep every night. · Bộ não cần được ngủ đủ giấc mỗi đêm.<br>3. While you sleep, your brain sorts what you learned. · Khi em ngủ, bộ não sắp xếp lại những điều em đã học. | helmet, strap, bedtime · nap, dream | `helmet_only_long_rides` (câu sáu, Na nói đúng). Ôn trộn: Khởi động ôn bài ba (w1), bài năm *Bề mặt Trái Đất* (w2, che đầu khi động đất), câu "Em nghĩ sao?" của bài một (w3, `brain_stops_when_resting`, không gắn key); Quiz q3 ôn bài một (đọc sách, ghép tranh).<br>Học: bốn ô "Helmet", "Wear it right", "Sleep", "While you sleep".<br>Chơi: "A good day for your brain" · "Một ngày tốt cho bộ não". Ba nhóm bắt buộc: "Helmet on" (cài quai, đội mũ cả khi đi gần), "Good sleep" (đi ngủ sớm, ngủ trưa), "Use your brain" (đọc sách, ghép tranh). Nhóm `limit` "Not good for your brain" · "Không tốt cho bộ não": mũ treo trên tay lái, quai để hở, chơi điện tử tới khuya. |
 
-- **Thứ tự bốn bài giữ đúng danh mục** (`syllabus-lessons.md`, `content/syllabus.json`). Bài một nói bộ não làm gì; bài hai nói tin đi bằng đường nào; bài ba áp đường đi đó vào năm giác quan bé đã biết; bài bốn giữ cho bộ não khoẻ, an toàn, và ôn cả chủ đề.
+- **Thứ tự bốn bài giữ đúng danh mục** (SK-062 bảng 1b). Bài một nói bộ não làm gì; bài hai nói tin đi bằng đường nào; bài ba áp đường đi đó vào năm giác quan bé đã biết; bài bốn (SK-063) mở sang con vật: giác quan của chúng giống mình mà có khi tinh hơn, hoặc cảm nhận được điều mình không cảm thấy; bài này ôn cả chủ đề.
 - **`stage`:** bài ba là `apply` (bài áp chót: dự đoán, thí nghiệm nhỏ "bịt mũi ăn táo"), bài bốn là `review` (bài cuối: ôn trộn, quay lại câu "Em nghĩ sao?" của bài một), theo syllabus-progression mục 6.
-- **Ý chính bài bốn** xếp mũ bảo hiểm trước giấc ngủ (khác thứ tự chữ trong tên bài), để đi từ cụ thể (mũ, quai mũ) tới trừu tượng (não sắp xếp điều đã học khi ngủ). Tên bài giữ theo danh mục.
+- **Ý chính bài bốn mới** đi từ giác quan giống mình nhưng tinh hơn (chó, cú), tới giác quan mình không có (hơi ấm, ria), tới ý chung (giác quan hợp với cách sống). Ô Học đầu nhắc lại năm giác quan bằng một câu (kế thừa Explorer, bản rà 20/11 mục 8.3).
 - **Từ vựng** theo luật Discoverer: ba từ `core` mỗi bài, tổng bốn tới năm từ; chỉ từ `core` vào `word_list`.
 
 **Tên gọi thống nhất cả chủ đề** (nháp AI). Đổi một tên thì đổi đồng bộ cả bốn bài và file này.
@@ -143,7 +156,12 @@ note: Cảnh quen ở Việt Nam: chở con ra chợ, tới trường gần nhà
 | tay lái | handlebars | tay lái | Món bẫy "Mũ treo trên tay lái". Không dùng "ghi-đông". |
 | giờ đi ngủ · ngủ trưa | bedtime · nap | giờ đi ngủ · ngủ trưa | Ngủ trưa ở trường là nếp quen ở Việt Nam. Không nêu giờ đi ngủ cụ thể ("chín giờ") trong chữ cho trẻ (rà chữ 10/11, n14). |
 | màn | mosquito net | màn | Chỉ ở `alt` và `brief`. |
-| võng | hammock | võng | Bài một câu q6, bài bốn món ngủ trưa (ảnh của *Hô hấp*). |
+| võng | hammock | võng | Bài một câu q6, bài bốn cũ món ngủ trưa (ảnh của *Hô hấp*). |
+| ria (mèo) | whiskers | ria; ria mèo | SK-063, từ `core` bài bốn. Không viết "râu mèo", để khỏi lẫn với "râu" của côn trùng. |
+| râu (côn trùng) | feelers | râu; râu kiến, râu muỗi; từ vựng "râu côn trùng" | SK-063, từ `extra` bài bốn. Không dùng "antennae", "xúc tu" trong chữ cho trẻ. |
+| đánh hơi | sniff | đánh hơi | SK-063, từ `core` bài bốn. |
+| hơi ấm · hố cảm nhiệt | warmth · heat pits | hơi ấm · hố cảm nhiệt | SK-063, bài bốn. "Hố cảm nhiệt" chỉ ở nhãn món Chơi; câu ô Học nói "những hố nhỏ gần mũi rắn". |
+| tinh hơn · giỏi hơn | sharper · better | tinh hơn; giỏi hơn | SK-063, bài bốn: "much sharper" · "tinh hơn mình nhiều"; "much better than us" · "giỏi hơn mình rất nhiều". |
 
 - **Đọc bằng máy:** chữ VI chỉ dùng âm tiết tiếng Việt. Số viết bằng chữ ("chín đến mười hai tiếng"). Không có ký hiệu, không viết tắt. Chuỗi EN không có chữ có dấu tiếng Việt.
 - **Chính tả Anh:** colour, grey. Không có từ khác chính tả Mỹ ở bốn bài.
@@ -185,7 +203,7 @@ note: Cảnh quen ở Việt Nam: chở con ra chợ, tới trường gần nhà
    | `nao-dieu-khien-co-the/w1_eye`: hình vẽ mắt | 1 | 3 (`explore_five`, q1_eye, q3_eye) |
    | `nao-dieu-khien-co-the/w1`: gà trống gáy | 1 | 3 (tray_rooster) |
    | `nao-dieu-khien-co-the/w2`: khóm hoa nhài | 1 | 3 (tray_jasmine, từ `smell`) |
-   | `nao-dieu-khien-co-the/q5_helmet`: mũ bảo hiểm nửa đầu | 1 | 4 (hình câu q4, từ `helmet`) |
+   | ~~`nao-dieu-khien-co-the/q5_helmet`: mũ bảo hiểm nửa đầu~~ | 1 | bài lưu kho (hình câu q4, từ `helmet`). SK-063: bài một câu q5 đổi đáp án sang `q5_coconut` (nửa quả dừa), không còn dùng ảnh mũ bảo hiểm |
    | `nao-dieu-khien-co-the/q5_pillow`: cái gối | 1 | 3 (q4_pillow) |
    | `nao-dieu-khien-co-the/tray_book`: bạn nhỏ đọc sách | 1 | 2 (w1_read); 4 (tray_book, q3_book) |
    | `nao-dieu-khien-co-the/explore_think`: đôi tay ghép tranh | 1 | 4 (tray_puzzle) |
@@ -212,10 +230,17 @@ note: Cảnh quen ở Việt Nam: chở con ra chợ, tới trường gần nhà
    | `duong-di-cua-khong-khi/tray_nose`: hình vẽ mũi nghiêng | 1 (w1_nose); 3 (`explore_five`, từ `blocked_nose`); 4 (w1_nose) |
    | `duong-di-cua-khong-khi/tray_heart`: hình vẽ trái tim | 1 (q2_heart, q4_heart); 2 (q4_heart); 3 (w1_heart) |
    | `duong-di-cua-khong-khi/tray_stomach`: hình vẽ dạ dày | 1 (q2_stomach, q4_stomach); 2 (q4_stomach); 3 (w1_stomach) |
-   | `giu-phoi-khoe/explore_dust`, `explore_mask`, `q1_hat`, `q1_raincoat` | 1 (câu w3 và ba lựa chọn) |
+   | ~~`giu-phoi-khoe/explore_dust`, `explore_mask`, `q1_hat`, `q1_raincoat`~~ | ~~1 (câu w3 và ba lựa chọn)~~ SK-063: câu w3 bài một nay dùng lại `vi-sao-ta-phai-tho/w1`, `tray_sparrow` (và `khung-long/khung-long-la-gi/w3_cat`, `khung-long/trai-dat-rat-lau-ve-truoc/tray_frog`) |
    | `tho-khi-chay-nhay/q1`, `tray_book`, `tray_rope`, `q1_sleeping` | 2 (câu w2 và ba lựa chọn) |
+   | `vi-sao-ta-phai-tho/tray_egret` (SK-063) | 4 mới (món `tray_egret_wings`) |
 
-   Dùng chung với chủ đề khác: bài bốn câu w2 dùng lại `q3` ở bài `be-mat-trai-dat/dong-dat-va-song-than`. Bài một `tray_clock` nay là ảnh riêng (không dùng lại `w1_clock` của *Bề mặt Trái Đất*, vì ảnh đó có chữ số); bài hai không còn dùng hình *Khủng long* (câu w2 đổi sang ôn *Hô hấp*).
+   **Bài bốn mới (SK-063).** Cột "Bài dùng lại" ghi "4" ở hai bảng trên là bài bốn cũ (lưu kho), trừ: `giac-quan-gui-tin-ve-nao/tray_rain_roof` (w1), `q1_tongue` (w1, q4), `nao-dieu-khien-co-the/w1_ear` (w1, q4), `vi-sao-ta-phai-tho/q1` (w3), `duong-di-cua-khong-khi/tray_nose` (w1): bài mới vẫn dùng. Bài mới dùng lại thêm:
+   - trong chủ đề: `giac-quan-gui-tin-ve-nao/explore_five` (ô Like you), `tray_corn` (hình câu q3), `tray_butterfly` (q1, q5); `nao-dieu-khien-co-the/w1_eye` (q4); `day-than-kinh-truyen-tin/explore_to_brain` (món râu muỗi);
+   - chủ đề khác: `khung-long/khung-long-la-gi/w3_hen`, `w3_cat`; `khung-long/vi-sao-khung-long-bien-mat/q3_turtle`; Explorer `bau-troi-ngay-va-dem/ngay-va-dem/explore_owl`, `chuoi-thuc-an/con-vat-kiem-an-the-nao/explore_hunt`, `goi-ten-va-nhom-dong-vat/con-trung-va-con-vat-nhieu-chan/tray_ant`, `explore_insects`, `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha/explore_pets`;
+   - ảnh mới (mười): `explore_nose`, `explore_special` (rắn đuôi chuông), hình câu q1, `q2_whiskers`, `q2_tail`, `q2_paws`, `q3_bear`, hình câu q5, `q5_snake` (rắn lục mép trắng, có hố cảm nhiệt; designer đổi 22/11, thay ảnh rắn roi của Explorer), thẻ `catfish_card`.
+   - Kệ Chơi bài bốn mới toàn ảnh chụp; câu q4 là bộ hình vẽ giác quan (một câu một loại hình).
+
+   Dùng chung với chủ đề khác: bài bốn cũ (lưu kho) câu w2 dùng lại `q3` ở bài `be-mat-trai-dat/dong-dat-va-song-than` (từ SK-063 key `q3` của bài đó là câu mới; xem Ghi chú cho hoạ sĩ bài đó). Bài một `tray_clock` nay là ảnh riêng (không dùng lại `w1_clock` của *Bề mặt Trái Đất*, vì ảnh đó có chữ số); bài hai không còn dùng hình *Khủng long* (câu w2 đổi sang ôn *Hô hấp*).
 
    **Số hình cả chủ đề (theo file chọn ảnh designer 10/11):** ảnh nguồn hai mươi ba (bài một sáu, bài hai năm, bài ba mười một, bài bốn một); hình tự vẽ sáu mươi ba (mười tám, mười sáu, chín, hai mươi); hình ghép một (`explore_five` bài ba, hai hàng trong ảnh vuông); 0 chỗ trống. Kệ Chơi bài một, hai, bốn toàn hình vẽ; kệ bài ba toàn ảnh. Mỗi câu một loại hình.
 
@@ -228,17 +253,17 @@ note: Cảnh quen ở Việt Nam: chở con ra chợ, tới trường gần nhà
 | 2 | q6 `nerve_messages_slow` (Na: "My toe is far away, but I feel it fast.") | Đúng |
 | 3 | w2 "The blue lines on your wrist are nerves." (`veins_are_nerves`, không gắn key) | Sai |
 | 3 | q6 `taste_only_tongue` (Na: "My nose is blocked, but my pho tastes the same.") | Sai |
-| 4 | w2 "In an earthquake, cover your head with your arm." (ôn *Bề mặt Trái Đất*) | Đúng |
-| 4 | w3 "When you sleep, your brain switches off." (câu "Em nghĩ sao?" của bài một) | Sai |
-| 4 | q6 `helmet_only_long_rides` (Na: "School is very close, but I still wear my helmet.") | Đúng |
+| 4 (mới, SK-063) | w2 "Insects breathe through tiny holes along their body." (ôn *Hô hấp* bài bốn mới) | Đúng |
+| 4 (mới, SK-063) | w3 "When you sleep, your brain switches off." (câu "Em nghĩ sao?" của bài một) | Sai |
+| 4 (mới, SK-063) | q6 `animals_sense_like_us` (Na: "My dog can smell things that I cannot smell.") | Đúng |
 
-Bốn câu Đúng, bốn câu Sai. Câu sáu là Sai, Đúng, Sai, Đúng. Không bài nào có câu Đúng/Sai ở q1 tới q5. Rà chữ 10/11 thêm hai câu Khởi động ôn *Hô hấp* (bài một w3, bài hai w2), cả hai `single_choice`, nên bảng không đổi. Câu Đúng/Sai thêm sau này thì giữ cân bằng này. Giải thích khi đúng của câu đáp án Sai không mở đầu bằng "Yes!" · "Đúng rồi!"; giải thích khi sai nói "This is false" · "Câu này sai", "This is true" · "Câu này đúng", "Na is right" · "Na nói đúng" hoặc "Na is not right" · "Na chưa đúng". **Hết hiệu lực 14/11** (SK-044, ngân sách A2): màn đã chỉ đáp án, nên hai lời giải thích bỏ "Yes!", "This is …", "Na is …", "The answer is …", mỗi lời còn một câu nêu lý do; phía bé chọn nhầm có `feedback_true` hoặc `feedback_false`.
+(Bài bốn cũ, lưu kho: w2 "In an earthquake, cover your head with your arm." Đúng, w3 như trên, q6 `helmet_only_long_rides` Đúng; bài mới giữ đúng số câu Đúng, Sai.) Bốn câu Đúng, bốn câu Sai. Câu sáu là Sai, Đúng, Sai, Đúng. Không bài nào có câu Đúng/Sai ở q1 tới q5. Rà chữ 10/11 thêm hai câu Khởi động ôn *Hô hấp* (bài một w3, bài hai w2), cả hai `single_choice`, nên bảng không đổi. Câu Đúng/Sai thêm sau này thì giữ cân bằng này. Giải thích khi đúng của câu đáp án Sai không mở đầu bằng "Yes!" · "Đúng rồi!"; giải thích khi sai nói "This is false" · "Câu này sai", "This is true" · "Câu này đúng", "Na is right" · "Na nói đúng" hoặc "Na is not right" · "Na chưa đúng". **Hết hiệu lực 14/11** (SK-044, ngân sách A2): màn đã chỉ đáp án, nên hai lời giải thích bỏ "Yes!", "This is …", "Na is …", "The answer is …", mỗi lời còn một câu nêu lý do; phía bé chọn nhầm có `feedback_true` hoặc `feedback_false`.
 
 **Vị trí đáp án đúng:** hết hiệu lực 15/11 (SK-047, app xáo lựa chọn và kho thẻ từ). Bảng cân vị trí bằng tay đã bỏ.
 
-**Câu `multi_choice` (SK-047, 15/11):** trong chủ đề, không số đáp án đúng nào chiếm quá một nửa số câu MC. Bốn câu q3: bài 1 một đúng, bài 2 hai đúng, bài 3 hai đúng, bài 4 ba đúng.
+**Câu `multi_choice` (SK-047, 15/11):** trong chủ đề, không số đáp án đúng nào chiếm quá một nửa số câu MC. Bốn câu q3: bài 1 một đúng, bài 2 hai đúng, bài 3 hai đúng, bài 4 ba đúng (bài bốn mới SK-063: "Which animals find food mostly by smell?", chó, gấu, kiến đúng, gà sai).
 
-**Câu Từ mới (SK-047, 15/11):** câu `fill_blank_bank` ở Quiz điền một từ `tier: core` của chính bài (từ trong dải Từ mới). Bài 1 "brain", bài 2 "messages", bài 3 "senses" (đổi 15/11), bài 4 "strap".
+**Câu Từ mới (SK-047, 15/11):** câu `fill_blank_bank` ở Quiz điền một từ `tier: core` của chính bài (từ trong dải Từ mới). Bài 1 "brain", bài 2 "messages", bài 3 "senses" (đổi 15/11), bài 4 "whiskers" (bài bốn mới SK-063; bài cũ là "strap").
 
 **Khi soạn bốn bài** (nháp AI; rút kinh nghiệm SK-031, SK-032, SK-033, áp cho cả bốn bài)
 
@@ -261,13 +286,14 @@ Bốn câu Đúng, bốn câu Sai. Câu sáu là Sai, Đúng, Sai, Đúng. Khôn
 
 | Bài | w1 | w2 | w3 |
 | --- | --- | --- | --- |
-| 1 | `prior_knowledge`, `single_choice`: em dùng bộ phận nào để nghe (tai, mắt, mũi) | `prior_knowledge`, `true_false`: "We have five senses." (Đúng) | `ho-hap/giu-phoi-khoe` (khoảng một ngày trước), `single_choice`: thứ nào giúp ngăn bụi bay vào mũi (khẩu trang, mũ vải, áo mưa) |
+| 1 | `prior_knowledge`, `single_choice`: em dùng bộ phận nào để nghe (tai, mắt, mũi) | `prior_knowledge`, `true_false`: "We have five senses." (Đúng) | `ho-hap/moi-loai-tho-mot-kieu` (khoảng một ngày trước; SK-063 trỏ lại từ bài lưu kho `ho-hap/giu-phoi-khoe`), `single_choice`: con nào thở được cả qua làn da ẩm (ếch, mèo, chim sẻ) |
 | 2 | `nao-bo-va-giac-quan/nao-dieu-khien-co-the`, `single_choice`: khi Mai ngủ, bộ não vẫn làm gì (giữ tim đập, đạp xe, đọc sách) | `ho-hap/tho-khi-chay-nhay` (khoảng một tuần trước), `single_choice`: việc nào làm em thở nhanh nhất (đọc truyện, nhảy dây, ngủ) | không có |
 | 3 | `nao-bo-va-giac-quan/nao-dieu-khien-co-the`, `single_choice`: bộ phận nào bảo chân em đá bóng (tim, não, dạ dày) | `nao-bo-va-giac-quan/day-than-kinh-truyen-tin`, `true_false`: "The blue lines on your wrist are nerves." (Sai) | không có |
-| 4 | `nao-bo-va-giac-quan/giac-quan-gui-tin-ve-nao`, `single_choice`: giác quan nào báo cho não biết trời đang mưa trên mái nhà (mũi, lưỡi, tai) | `be-mat-trai-dat/dong-dat-va-song-than`, `true_false`: "In an earthquake, cover your head with your arm." (Đúng) | `nao-bo-va-giac-quan/nao-dieu-khien-co-the`, `true_false`: câu "Em nghĩ sao?" "When you sleep, your brain switches off." (Sai, không gắn key) |
+| 4 (mới, SK-063) | `nao-bo-va-giac-quan/giac-quan-gui-tin-ve-nao`, `single_choice`: giác quan nào báo cho não biết trời đang mưa trên mái nhà (mũi, lưỡi, tai) | `ho-hap/moi-loai-tho-mot-kieu`, `true_false`: "Insects breathe through tiny holes along their body." (Đúng; thay câu an toàn động đất của bài cũ) | `nao-bo-va-giac-quan/nao-dieu-khien-co-the`, `true_false`: câu "Em nghĩ sao?" "When you sleep, your brain switches off." (Sai, không gắn key) |
 
-- Rà chữ tester 10/11 (mục "Hết hiệu lực"): *Hô hấp* đã có id, nên bài một thêm w3 ôn bài bốn *Hô hấp* (mốc một ngày), bài hai đổi w2 từ *Khủng long* sang bài ba *Hô hấp* (lấp mốc một tuần). Hai câu ôn lại ý của *Hô hấp*, không dạy lại; dùng lại ảnh của chính câu đó ở *Hô hấp*, thứ tự lựa chọn khác.
-- Giãn cách sau khi sửa: một ngày (bài một w3, bài hai w1, bài ba w2, bài bốn w1), hai tới ba ngày (bài ba w1, bài bốn w3), một tuần (bài hai w2), một tháng (bài bốn w2), kiến thức nền (bài một w1, w2).
+- Rà chữ tester 10/11 (mục "Hết hiệu lực"): *Hô hấp* đã có id, nên bài một thêm w3 ôn bài bốn *Hô hấp* (mốc một ngày), bài hai đổi w2 từ *Khủng long* sang bài ba *Hô hấp* (lấp mốc một tuần). Hai câu ôn lại ý của *Hô hấp*, không dạy lại.
+- SK-063 (22/11): bài bốn *Hô hấp* đổi thành `moi-loai-tho-mot-kieu`, nên câu w3 bài một trỏ lại về bài mới (giữ `id`, `version` 2, câu và lựa chọn mới, vẫn `single_choice`). Bài bốn mới ôn *Hô hấp* bài bốn ở w2 (mốc một tuần), thay câu ôn an toàn động đất (bài `be-mat-trai-dat/dong-dat-va-song-than` nay không dạy an toàn ở Quiz).
+- Giãn cách sau khi sửa: một ngày (bài một w3, bài hai w1, bài ba w2, bài bốn w1), hai tới ba ngày (bài ba w1, bài bốn w3), một tuần (bài hai w2, bài bốn w2), kiến thức nền (bài một w1, w2). Mốc một tháng không còn ở chủ đề này (câu ôn *Bề mặt Trái Đất* đã bỏ cùng bài bốn cũ).
 
 **Câu "Em nghĩ sao?"** (đề xuất schema v1.1 `think_first`, như các chủ đề trước): bài một hỏi "When you sleep, your brain switches off. What do you think?" · "Khi em ngủ, bộ não tắt hẳn. Em nghĩ sao?"; lựa chọn không chấm điểm "True" · "Đúng", "False" · "Sai", "I am not sure" · "Em chưa chắc". Bài bốn hỏi lại đúng câu khẳng định này ở w3 (đáp án Sai), để bé tự so.
 
@@ -276,21 +302,23 @@ Bốn câu Đúng, bốn câu Sai. Câu sáu là Sai, Đúng, Sai, Đúng. Khôn
 - Bài một: "I am resting, so my brain is not working." · "Mình đang nằm nghỉ, nên não mình không làm việc." Na chưa đúng. Hình: võng trống mắc giữa hai thân cây.
 - Bài hai: "My toe is far away, but I feel it fast." · "Ngón chân ở xa não, nhưng mình vẫn thấy ngay." Na nói đúng. Hình: đôi bàn chân trần trên lối sỏi.
 - Bài ba: "My nose is blocked, but my pho tastes the same." · "Mũi mình bị nghẹt, nhưng phở vẫn ngon như mọi khi." Na chưa đúng. Hình: bát phở bốc khói.
-- Bài bốn: "School is very close, but I still wear my helmet." · "Trường ở rất gần, nhưng mình vẫn đội mũ bảo hiểm." Na nói đúng. Hình: ngõ nhỏ vắng người, không biển chữ.
+- Bài bốn mới (SK-063): "My dog can smell things that I cannot smell." · "Chó nhà mình ngửi được những mùi mình không ngửi thấy." Na nói đúng. Hình: chú chó nằm trên sàn nhà (Explorer `con-vat-nuoi-trong-nha/explore_pets`). Bài bốn cũ (lưu kho): "School is very close, but I still wear my helmet." (Na nói đúng).
 
 **Thẻ thưởng:** bộ thẻ mới `set: body`, riêng của chủ đề này (*Hô hấp* dùng `set: breathing`, tester 10/11 kiểm). Đề xuất ios-dev thêm khoá `collectible.set.body` "Body cards" · "Thẻ cơ thể" (mục Đề xuất). Mỗi bài một thẻ, mọi số liệu cần kiểm:
 - bài một: "Brain" · "Bộ não", "A grown-up's brain weighs about as much as a pineapple." · "Bộ não của người lớn nặng cỡ một quả dứa." [CẦN KIỂM];
 - bài hai: "Nerves" · "Dây thần kinh", "Some nerve messages go faster than a speeding car." · "Có những tin trên dây thần kinh đi nhanh hơn cả ô tô đang chạy rất nhanh." [CẦN KIỂM];
 - bài ba: "Tongue" · "Cái lưỡi", "Your tongue has thousands of tiny taste buds." · "Lưỡi của em có hàng nghìn nụ vị giác rất nhỏ." [CẦN KIỂM];
-- bài bốn: "Helmet" · "Mũ bảo hiểm", "Foam inside a helmet squashes to soak up bumps." · "Lớp xốp bên trong mũ bảo hiểm bị nén lại để đỡ cú va." [CẦN KIỂM].
-- Key thẻ có đuôi `_card` (`brain_card`, `nerves_card`, `tongue_card`, `helmet_card`), vì key không được trùng trong bài mà từ vựng đã có `brain`, `tongue`, `helmet`.
+- bài bốn mới (SK-063): "Catfish" · "Cá trê" (`catfish_card`), "A catfish has taste buds all over its skin. It can taste food before it bites." · "Cá trê có nụ vị giác ở khắp lớp da. Cá nếm được thức ăn trước cả khi đớp." [CẦN KIỂM]. Thẻ bài bốn cũ (lưu kho): "Helmet" · "Mũ bảo hiểm".
+- Key thẻ có đuôi `_card` (`brain_card`, `nerves_card`, `tongue_card`, `catfish_card`; bài cũ `helmet_card`), vì key không được trùng trong bài mà từ vựng đã có `brain`, `tongue`, `helmet`.
 
 **Thí nghiệm ở nhà** (chỉ ghi cho người duyệt; schema v1 chưa có block thí nghiệm, GĐ 3)
 - Bịt mũi ăn một miếng táo, rồi bỏ tay ra (bài ba, `taste_only_tongue`).
-- Bắt thước rơi: một người thả thước, người kia bắt; thử lại sau khi ngủ đủ và khi buồn ngủ (bài hai, bài bốn). [CẦN KIỂM] cách làm an toàn, thước nhựa.
+- Bắt thước rơi: một người thả thước, người kia bắt; thử lại sau khi ngủ đủ và khi buồn ngủ (bài hai; bài bốn cũ đã lưu kho). [CẦN KIỂM] cách làm an toàn, thước nhựa.
+- Bài bốn mới (SK-063): nhìn một hàng kiến bò trong bếp, đặt một mẩu đường gần đó và xem kiến tìm tới (kiến đi theo vệt mùi). Chỉ quan sát, không bắt kiến, không xịt thuốc.
 - Có người lớn đi cùng; không thử với đồ nóng.
 
 **An toàn và nhạy cảm**
+- **SK-063:** bài bốn mới không có câu an toàn, sức khoẻ (G3). Các dòng về mũ bảo hiểm, va đập, giấc ngủ, màn hình dưới đây áp cho bài bốn cũ (lưu kho); giữ để người duyệt đối chiếu. Bài bốn mới: ảnh rắn không há miệng, không nanh, không cảnh săn mồi; gấu ở xa; không con vật bị thương.
 - **Mũ bảo hiểm:** nói theo hướng tích cực (đội mũ, cài quai, đi gần cũng đội). Không cảnh tai nạn, không máu, không "nếu không đội thì…", không số người bị thương. Không nhắc luật, phạt, công an. Không chê bố mẹ không đội mũ; lời nhắn nói với bé.
 - **Va đập ở đầu:** chỉ nói "cú va", "bị ngã", không nói chấn thương sọ não, chảy máu, hôn mê. Không khuyên bé tự xử lý khi bị va đầu; nếu cần, chỉ nói "báo ngay cho người lớn" (bài này không cần).
 - **Giấc ngủ không doạ:** không nói "ngủ ít thì não bị hỏng", "ngủ ít sẽ ốm". Nói lợi ích: ngủ đủ thì tỉnh táo, nhớ bài. Số giờ ngủ chỉ ở ô Học "Sleep", có [CẦN KIỂM]; quiz không hỏi con số. Không bàn chuyện mất ngủ, ác mộng, thuốc ngủ.
@@ -305,6 +333,7 @@ Bốn câu Đúng, bốn câu Sai. Câu sáu là Sai, Đúng, Sai, Đúng. Khôn
 - Việc não tự làm (bài một) lấy ví dụ tim đập, đổ mồ hôi, chớp mắt, không lấy ví dụ thở.
 - Hình dùng chung với *Hô hấp* (mũi, tim, dạ dày, bạn ngủ trong màn, võng trống): bên *Hô hấp* là hình gốc, bên này chỉ dùng lại (Quy ước hình, mục tám).
 - Vận động chỉ là ví dụ "cử động" (đá bóng, nhảy dây, đạp xe), không nói tim đập nhanh, thở nhanh khi chạy.
+- SK-063: bài bốn mới (*Giác quan của con vật*) và bài bốn mới *Hô hấp* (*Mỗi loài thở một kiểu*) cùng nói con vật, khác ý: bên này cảm nhận bằng gì, bên kia thở bằng gì. Kiến có ở cả hai (bên này ngửi bằng râu, bên kia thở qua lỗ thở). Câu w2 bài bốn ôn ý chính ba của bài bên kia, không dạy lại.
 
 **Để dành cho chủ đề khác**
 - *Bộ xương và cơ bắp* (Discoverer số bảy): cơ kéo xương, xương sống chi tiết. Bài hai chỉ nói "tuỷ sống nằm trong xương sống".
@@ -312,6 +341,7 @@ Bốn câu Đúng, bốn câu Sai. Câu sáu là Sai, Đúng, Sai, Đúng. Khôn
 - *Âm thanh* (Discoverer số mười lăm): rung động đi vào tai.
 - *Hệ tuần hoàn* (Scientist số mười): tim, máu, mạch máu.
 - *Giữ gìn sức khoẻ* (Scientist số mười hai): chất gây nghiện và não.
+- **Discoverer #13 *Âm thanh quanh ta* bài 6** (*Dơi và cá heo "nhìn" bằng âm thanh*): bài bốn mới không dùng dơi, cá heo (SK-063 mục A).
 
 **Đề xuất cho người khác** (biên tập không sửa vùng này)
 - **PM, phiên chính:**
@@ -324,5 +354,9 @@ Bốn câu Đúng, bốn câu Sai. Câu sáu là Sai, Đúng, Sai, Đúng. Khôn
 
 **Còn mở** (chờ Duy hoặc PM)
 1. **Mức của chủ đề:** mười điểm, Mức 3 (hoặc mười một nếu chấm C = 3).
-2. **Số giờ ngủ** ở ô Học bài bốn ("nine to twelve hours", theo khuyến nghị biên tập nhớ của Viện Hàn lâm Y học Giấc ngủ Hoa Kỳ cho trẻ sáu tới mười hai tuổi, tính cả ngủ trưa): cần chuyên gia nhi khoa hoặc khuyến nghị của Bộ Y tế. Nếu Duy muốn không có con số, thay câu bằng "Children need more sleep than grown-ups." · "Trẻ em cần ngủ nhiều hơn người lớn."
-3. **Câu "Bộ não làm việc cả khi ngủ"** và "khi ngủ, não sắp xếp điều đã học" cần người chuyên môn xác nhận cách nói cho trẻ bảy đến chín tuổi.
+2. ~~**Số giờ ngủ** ở ô Học bài bốn~~: thuộc bài bốn cũ, nay lưu kho (SK-062); không còn chờ.
+3. **Câu "Bộ não làm việc cả khi ngủ"** cần người chuyên môn xác nhận cách nói cho trẻ bảy đến chín tuổi (ý "khi ngủ, não sắp xếp điều đã học" thuộc bài bốn cũ, lưu kho).
+4. **SK-063, bài bốn mới:**
+   - mọi `[CẦN KIỂM]` của bài (chó ngửi nhạy, cú nhìn khi ít ánh sáng và nghe tiếng rất nhỏ, rắn có hố cảm nhiệt, muỗi cảm nhận hơi ấm bằng râu, kiến ngửi bằng râu, gà nhìn kém khi tối, cá trê có nụ vị giác trên da) chờ người chuyên môn;
+   - nhãn món "Hố cảm nhiệt của rắn" dài nhất kệ, nhờ ios-dev xem không bị cắt;
+   - `order: 4` trùng bài lưu kho `04-ngu-du-giac-va-doi-mu-bao-hiem.md`: nếu máy báo trùng, PM chọn phương án dự phòng ở SK-063 mục A.

@@ -19,7 +19,7 @@ vi: Sông và hồ
 en: I can tell rivers and lakes apart.
 vi: Em phân biệt được sông và hồ.
 > Trạng thái: **nháp do AI soạn (content-editor), chưa duyệt.** Ngày 19/11/2026. Ticket SK-058. Mọi dòng `id:` khác để trống.
-> SK-058 khuyến nghị 2: chỉ dạy nhận ra sông (dài, nước chảy) và hồ (bờ bao quanh, nước đứng yên). Không dạy nước chảy từ đâu tới đâu (suối → sông → biển), không mưa, không nước ngầm, thác: để Discoverer #9 *Sông, hồ và vòng tuần hoàn nước* (SK-061; mưa ở mức thấy đã có ở Explorer #5). Một câu an toàn ở ô Học (khuyến nghị 7), không thành câu hỏi.
+> SK-058 khuyến nghị 2: chỉ dạy nhận ra sông (dài, nước chảy) và hồ (bờ bao quanh, nước đứng yên). Không dạy nước chảy từ đâu tới đâu (suối → sông → biển), không mưa, không nước ngầm, thác: để Discoverer #10 *Sông, hồ và vòng tuần hoàn nước* (SK-061; mưa ở mức thấy đã có ở Explorer #5). Một câu an toàn ở ô Học (khuyến nghị 7), không thành câu hỏi.
 
 ## Ý chính
 1.en: A river is long. Its water flows.
@@ -504,7 +504,7 @@ explanation_wrong.vi: Câu này sai. Nước sông chảy đi.
 feedback_true.en: Ripples show this water is moving.
 feedback_true.vi: Gợn sóng cho thấy nước đang chảy.
 > Câu misconception (`river_water_still`), bằng hình, DOK 2: bé nghĩ sông là "cái hồ dài" sẽ chạm gật đầu. Câu chỉ kiểm một việc: nước sông có chảy không. Hình là dòng sông có gợn chảy (đúng vật được nói tới). `explanation_correct` là đúng câu `correction` ở `_topic.md`. Gợi ý (chiếc lá trôi) và phản hồi (gợn sóng) không lặp ý.
-> Không nói nước chảy về đâu (Discoverer #9 *Sông, hồ và vòng tuần hoàn nước*).
+> Không nói nước chảy về đâu (Discoverer #10 *Sông, hồ và vòng tuần hoàn nước*).
 
 ## Từ vựng
 

@@ -565,7 +565,7 @@ Thứ tự đúng của các câu `order_sequence` (mỗi câu đúng một th�
 
 ### Ranh giới với chủ đề khác
 
-- **Discoverer #5 *Thời tiết và thiên tai ở Việt Nam*:** gió là không khí chuyển động, mây là giọt nước, dụng cụ đo (nhiệt kế, ống đo mưa), mùa mưa bão, lũ, hạn hán, an toàn: để dành. Không trùng key misconception (`trees_make_wind`, `clouds_are_smoke`, `feel_tells_temperature`, `calm_means_storm_over`, `flood_only_where_it_rains`, `drought_is_one_hot_day`, `shallow_floodwater_safe`). Dùng chung bộ thẻ `weather`, khác key thẻ.
+- **Discoverer #5 *Thời tiết và thiên tai*** (bỏ "ở Việt Nam" từ SK-062, 22/11): gió là không khí chuyển động, mây là giọt nước, giông và sét, bão sinh ra thế nào, lũ, hạn hán, sạt lở đất và lũ quét: để dành. (Bài đo thời tiết của #5 đã lưu kho; ý nhiệt kế chuyển sang Discoverer #9 *Nước đổi dạng* bài 4. Câu an toàn của #5 chỉ ở ô Cùng người lớn.) Không trùng key misconception (`trees_make_wind`, `clouds_are_smoke`, `feel_tells_temperature`, `calm_means_storm_over`, `flood_only_where_it_rains`, `drought_is_one_hot_day`, `shallow_floodwater_safe`). Dùng chung bộ thẻ `weather`, khác key thẻ.
 - **Scientist #6 *Trái Đất, Mặt Trời, Mặt Trăng*:** vì sao có mùa, trục nghiêng, ngày dài ngắn, Mặt Trăng và lịch âm: để dành. Không "gần Mặt Trời", "closer to the Sun", "nghiêng", "tilt".
 - **Scientist #16:** biến đổi khí hậu; chủ đề không dùng chữ "khí hậu", "climate".
 - ***Cây quanh em* (#7):** cây rụng lá, cây thường xanh, bộ phận cây: để dành. Bài 2, 3 chỉ nói "nhiều cây ra lộc", "có cây lá vàng", "lá bàng đỏ rồi rụng".

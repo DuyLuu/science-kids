@@ -7,8 +7,9 @@ import Testing
 @Suite struct JourneyMapGeometryTests {
     typealias G = JourneyMapGeometry
 
-    /// Discoverer as on the canvas: post, the topic of "Học tiếp" then 4 topics (stage 1), post,
-    /// 6 topics (stage 2), post, 6 topics (stage 3), flag.
+    /// Discoverer as on the canvas of 10/11: post, the topic of "Học tiếp" then 4 topics (stage 1),
+    /// post, 6 topics (stage 2), post, 6 topics (stage 3), flag. Pure geometry, not the syllabus
+    /// (the app's stages are 5 + 5 + 4 since SK-064, `JourneyMapAppTests`).
     static let discoverer: [G.Item] = {
         var items: [G.Item] = [.milestone, .stop(isCurrent: true)]
         items += Array(repeating: .stop(isCurrent: false), count: 4)

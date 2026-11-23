@@ -2,21 +2,8 @@
   "note": "SK-039. Designer (agent, phần bài 1–7) chọn và vẽ 11/11/2026, chờ Duy duyệt. Ảnh nguồn chỉ CC0, Public domain, PDM, CC BY (ghi công), đã kiểm ở trang gốc; hình tự vẽ ở content/images/own/da-va-dat/ (tiền tố b0N-), hình ghép ở content/images/composed/da-va-dat/; trang duyệt content/.build/images/da-va-dat/<bài>/review.html. Kệ Chơi (tám món), lựa chọn câu q1, q3, q5 và ô Học `explore_forces` là hình vẽ; Kệ Chơi vẽ cả tám món: Commons 11/11 không có ảnh hợp lệ gầu máy xúc đang xúc đá (chỉ có gầu rỗng) và tay đục đá không thấy mặt; Ghi chú cho hoạ sĩ bài bảy dặn khi đó vẽ cả kệ.",
   "images": {
     "w1": {
-      "same_as": "q2",
-      "lesson": "da-va-dat/da-dung-lam-gi"
-    },
-    "w1.w1_limestone": {
-      "same_as": "tray_limestone",
-      "lesson": "da-va-dat/da-nao-cung-hon"
-    },
-    "w1.w1_laterite": {
-      "same_as": "q5_laterite",
-      "lesson": "da-va-dat/da-dung-lam-gi",
-      "note": "A2 14/11 (designer, SK-043): trỏ sang q5_laterite (bản cắt 5:2) thay cho vocab.laterite."
-    },
-    "w1.w1_granite": {
-      "same_as": "granite",
-      "lesson": "da-va-dat/nhin-ky-cac-loai-da"
+      "same_as": "q4",
+      "lesson": "be-mat-trai-dat/dat-va-nuoc-tren-trai-dat"
     },
     "w2": {
       "same_as": "explore_scratch",
@@ -270,7 +257,13 @@
       "author": "Bobjgalindo",
       "license": "CC BY 4.0",
       "license_url": "https://creativecommons.org/licenses/by/4.0",
-      "note": "Vết nứt sâu chạy dọc tảng đá xám ở bờ biển Oregon; không cây, không người."
+      "crop": {
+        "left": 0,
+        "top": 0.05,
+        "width": 1,
+        "height": 0.85
+      },
+      "note": "Vết nứt sâu chạy dọc tảng đá xám ở bờ biển Oregon; không cây, không người. SK-063 (designer 22/11): cắt bớt trên dưới (khung gần 0,88:1) để thẻ Từ mới 4:3 không lệch quá ngưỡng 1,6."
     },
     "vocab.cave": {
       "same_as": "reward.phong_nha_card"
@@ -284,6 +277,34 @@
       "license": "CC BY 4.0",
       "license_url": "https://creativecommons.org/licenses/by/4.0",
       "note": "Bên trong động Phong Nha: thạch nhũ, vòm đá vôi; không người, không biển chữ."
+    },
+    "w1.w1_marble": {
+      "same_as": "vocab.marble",
+      "lesson": "da-va-dat/da-nao-cung-hon"
+    },
+    "w1.w1_slate": {
+      "same_as": "tray.tray_slate",
+      "lesson": "da-va-dat/nhin-ky-cac-loai-da"
+    },
+    "w1.w1_chalk": {
+      "same_as": "vocab.chalk",
+      "lesson": "da-va-dat/da-nao-cung-hon"
+    },
+    "w3": {
+      "same_as": "explore_where",
+      "lesson": "thoi-tiet-va-thien-tai/sat-lo-dat-va-lu-quet"
+    },
+    "w3.w3_roots": {
+      "same_as": "explore_roots",
+      "lesson": "thoi-tiet-va-thien-tai/sat-lo-dat-va-lu-quet"
+    },
+    "w3.w3_rain": {
+      "same_as": "tray_hill_rain",
+      "lesson": "thoi-tiet-va-thien-tai/sat-lo-dat-va-lu-quet"
+    },
+    "w3.w3_loose_soil": {
+      "same_as": "tray_loose_soil",
+      "lesson": "thoi-tiet-va-thien-tai/sat-lo-dat-va-lu-quet"
     }
   }
 }

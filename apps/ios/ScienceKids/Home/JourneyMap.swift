@@ -377,9 +377,10 @@ private struct MapStopRow: View {
         }
     }
 
-    /// "Khủng long và Trái Đất thời xa xưa. Đã xong, 5 trên 5 bài, 3 sao" (spec 10).
+    /// "Khủng long và Trái Đất thời xa xưa. Đã xong, 5 trên 5 bài, 3 sao" (spec 10). A title that
+    /// ends a sentence takes no extra full stop: "Cây sống thế nào? Sắp có" (`SpokenJoin`).
     private var accessibilityText: Text {
-        Text(verbatim: mode.name(topic.title) + ". ") + accessibilityState
+        Text(verbatim: SpokenJoin.sentence(mode.name(topic.title))) + accessibilityState
     }
 
     private var accessibilityState: Text {

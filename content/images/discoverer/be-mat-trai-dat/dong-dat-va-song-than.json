@@ -1,13 +1,25 @@
 {
-  "note": "SK-033. Designer (agent) chọn 10/11/2026, chờ Duy duyệt; chưa fetch. 10 ảnh riêng, 11 chỗ dùng lại, 31 chỗ chưa có ảnh (không ghi trong file, xem review.html). Mục có «CẦN MỞ TAY» là ảnh Openverse ngoài Commons chưa xác nhận được ở trang gốc. Designer 10/11: thêm q2.q2_core, q2.q2_mantle, q2.q2_crust dùng lại hình ghép sơ đồ mặt cắt của bài ben-trong-trai-dat. Designer (agent) 10/11 chiều: thêm 30 chỗ (hình tự vẽ, hình ghép, ảnh mới, dùng lại); chi tiết ở review.html.",
+  "note": "SK-033. Designer (agent) chọn 10/11/2026, chờ Duy duyệt; chưa fetch. 10 ảnh riêng, 11 chỗ dùng lại, 31 chỗ chưa có ảnh (không ghi trong file, xem review.html). Mục có «CẦN MỞ TAY» là ảnh Openverse ngoài Commons chưa xác nhận được ở trang gốc. Designer 10/11: thêm q2.q2_core, q2.q2_mantle, q2.q2_crust dùng lại hình ghép sơ đồ mặt cắt của bài ben-trong-trai-dat. Designer (agent) 10/11 chiều: thêm 30 chỗ (hình tự vẽ, hình ghép, ảnh mới, dùng lại); chi tiết ở review.html. Designer (agent) 22/11 (SK-063, bài sửa nhiều): kệ Chơi mới tám món toàn hình vẽ (năm hình vẽ mới tray_rocks, tray_seafloor, tray_lamp, tray_drawback, tray_wind_waves; ba dùng lại q1_shake, q1_rain, explore_tsunami); q3, q5, q6 mới; thêm q3_ship (hình vẽ), từ sea_floor. Bỏ 17 mục không còn chỗ dùng: q5.q5_shells, tray.tray_kneel, tray.tray_window, tray.tray_table, tray.tray_outside, tray.tray_leg, tray.tray_shelf, tray.tray_arms, tray.tray_lift, q3.q3_desk, q3.q3_leg, q3.q3_stairs, q3.q3_arms, q5.q5_watch, q5.q5_hill, vocab.safe, vocab.high_ground (file hình tự vẽ cũ vẫn ở content/images/own/, bài lưu kho an-toan-khi-co-bao-lu còn dùng tray_window qua mục chép).",
   "images": {
     "w1": {
       "same_as": "q1",
       "lesson": "be-mat-trai-dat/nui-lua"
     },
-    "w1.w1_lava": {
-      "same_as": "q4.q4_slope",
+    "w1.w1_magma": {
+      "same_as": "q4.q4_underground",
       "lesson": "be-mat-trai-dat/nui-lua"
+    },
+    "w1.w1_sand": {
+      "own": {
+        "file": "content/images/own/be-mat-trai-dat/dong-dat-va-song-than.w1.w1_sand.jpg",
+        "method": "drawn"
+      },
+      "title": "Sand up close",
+      "note": "Designer (agent) 22/11 (SK-063, tester N3) vẽ bằng SVG, xuất JPEG 1024×768; brief ghi [hình vẽ]; cùng nét q4_lava và q4_underground (màu chuyển nhẹ, bóng mềm, không viền đen). Đống cát mịn vàng nhạt trên nền trơn xám be, vẽ gần, hạt cát rời rõ ở mép và chân đống; không tay người, dấu chân, xẻng, xô, chữ. Đống cát nằm giữa khung để thẻ 5:2 thấy trọn. Thay ảnh đống cát dùng lại của khung-long/hoa-thach-ke-chuyen-khung-long (q1_sand), để ba lựa chọn câu w1 cùng là hình vẽ."
+    },
+    "w1.w1_lava": {
+      "same_as": "q4.q4_lava",
+      "note": "SK-063 (designer 22/11, tester N3): ba lựa chọn câu w1 cùng là hình vẽ; dùng lại hình vẽ dòng dung nham q4_lava."
     },
     "w2": {
       "source": "Wikimedia Commons",
@@ -34,6 +46,14 @@
       "same_as": "tray.tray_asia",
       "lesson": "be-mat-trai-dat/cac-chau-luc-va-dai-duong"
     },
+    "learn.explore.explore_plates": {
+      "own": {
+        "file": "content/images/own/be-mat-trai-dat/dong-dat-va-song-than.learn.explore.explore_plates.jpg",
+        "method": "drawn"
+      },
+      "title": "A cracked boiled egg on a table",
+      "note": "designer (agent) vẽ 10/11 bằng SVG, xuất JPEG; quả trứng luộc nằm trên mặt bàn gỗ, vỏ nứt thành sáu mảng chưa bóc. Chỉ có quả trứng (brief: chưa có hình Trái Đất có ranh giới mảng được duyệt)."
+    },
     "learn.explore.explore_quake": {
       "source": "Wikimedia Commons",
       "source_url": "https://commons.wikimedia.org/wiki/File:Oblique_slip_fault.PNG",
@@ -48,6 +68,71 @@
         "width": 1,
         "height": 0.86
       }
+    },
+    "learn.explore.explore_tsunami": {
+      "own": {
+        "file": "content/images/own/be-mat-trai-dat/dong-dat-va-song-than.learn.explore.explore_tsunami.jpg",
+        "method": "drawn"
+      },
+      "title": "A big wave starts from the sea floor",
+      "note": "designer (agent) vẽ 10/11 bằng SVG, xuất JPEG; sơ đồ mặt cắt tự vẽ theo ý sơ đồ USGS «Eq-gen» (bản Commons là SVG 210 px/JPEG 580 px, đường ảnh không nhận): mảng đại dương trượt dưới mảng lục địa, chỗ vỡ phát sáng, mũi tên đẩy nước lên, sóng lan ra hai phía về bờ. Không người, nhà, thuyền, không chữ."
+    },
+    "learn.explore.explore_safe": {
+      "own": {
+        "file": "content/images/own/be-mat-trai-dat/dong-dat-va-song-than.learn.explore.explore_safe.jpg",
+        "method": "drawn"
+      },
+      "title": "A child under a desk holds on",
+      "note": "designer (agent) vẽ 10/11 bằng SVG, xuất JPEG; lớp học có bảng xanh trống: bạn nhỏ quỳ dưới gầm bàn, một tay vòng che đầu và gáy, tay kia nắm chân bàn; vẽ nhìn ngang, mặt cúi, không có nét mặt. Không tìm được tranh FEMA/USGS/ready.gov public domain trên Commons/Openverse (Duy 10/11 cho tự vẽ khi thiếu)."
+    },
+    "tray.tray_rocks": {
+      "own": {
+        "file": "content/images/own/be-mat-trai-dat/dong-dat-va-song-than.tray.tray_rocks.jpg",
+        "method": "drawn"
+      },
+      "title": "Two blocks of rock slip under the ground",
+      "note": "Designer (agent) 22/11 (SK-063) vẽ bằng SVG, xuất JPEG 1024×768 (Duy 10/11 cho vẽ khi không có ảnh miễn phí hợp lệ; brief ghi [hình vẽ]); cùng nét các hình tự vẽ của bài (màu chuyển nhẹ, bóng mềm, không viền đen, không chữ, không người). Chủ thể nằm giữa khung để cắt vuông (ô kệ) và 5:2 (thẻ lựa chọn) vẫn thấy đủ. Mặt cắt dưới đất theo ý sơ đồ `explore_quake`: hai khối đất đá nhiều lớp áp sát, khối phải tụt xuống nên các lớp lệch nhau ở khe nứt; hai mũi tên kem ngược chiều dọc khe (một lên, một xuống); trên mặt đất có cỏ, hai cây, vài bụi; không nhà, không người."
+    },
+    "tray.tray_wind_waves": {
+      "own": {
+        "file": "content/images/own/be-mat-trai-dat/dong-dat-va-song-than.tray.tray_wind_waves.jpg",
+        "method": "drawn"
+      },
+      "title": "Big waves on a windy day",
+      "note": "Designer (agent) 22/11 (SK-063) vẽ bằng SVG, xuất JPEG 1024×768 (Duy 10/11 cho vẽ khi không có ảnh miễn phí hợp lệ; brief ghi [hình vẽ]); cùng nét các hình tự vẽ của bài (màu chuyển nhẹ, bóng mềm, không viền đen, không chữ, không người). Chủ thể nằm giữa khung để cắt vuông (ô kệ) và 5:2 (thẻ lựa chọn) vẫn thấy đủ. Nhìn từ bãi cát ra biển ngày gió to: nhiều hàng sóng bạc đầu, hàng gần to hơn và tung bọt; hai cây dừa trên bờ nghiêng theo gió, tàu lá bay về một phía; mây kéo dài, vài vệt gió. Không mặt cắt, không thấy đáy biển (khác sơ đồ sóng thần); không người, thuyền, nhà. Câu q6 dùng lại."
+    },
+    "tray.tray_glass": {
+      "same_as": "q1.q1_shake"
+    },
+    "tray.tray_seafloor": {
+      "own": {
+        "file": "content/images/own/be-mat-trai-dat/dong-dat-va-song-than.tray.tray_seafloor.jpg",
+        "method": "drawn"
+      },
+      "title": "The sea floor slips under a calm sea",
+      "note": "Designer (agent) 22/11 (SK-063) vẽ bằng SVG, xuất JPEG 1024×768 (Duy 10/11 cho vẽ khi không có ảnh miễn phí hợp lệ; brief ghi [hình vẽ]); cùng nét các hình tự vẽ của bài (màu chuyển nhẹ, bóng mềm, không viền đen, không chữ, không người). Chủ thể nằm giữa khung để cắt vuông (ô kệ) và 5:2 (thẻ lựa chọn) vẫn thấy đủ. Cùng bố cục, cùng màu sơ đồ `explore_tsunami`: mảng đáy biển (xám nâu) chui xuống dưới mảng đất liền (nâu, cỏ xanh trên bờ), chỗ tiếp giáp có ngôi sao vàng phát sáng, hai mũi tên kem ngược chiều (mảng biển trượt xuống, mép đất liền bật lên); mặt biển phẳng lặng, không có sóng; không người, nhà, thuyền. Lựa chọn q3_seafloor và từ `sea_floor` dùng lại."
+    },
+    "tray.tray_rain": {
+      "same_as": "q1.q1_rain"
+    },
+    "tray.tray_lamp": {
+      "own": {
+        "file": "content/images/own/be-mat-trai-dat/dong-dat-va-song-than.tray.tray_lamp.jpg",
+        "method": "drawn"
+      },
+      "title": "A lamp swinging from the ceiling",
+      "note": "Designer (agent) 22/11 (SK-063) vẽ bằng SVG, xuất JPEG 1024×768 (Duy 10/11 cho vẽ khi không có ảnh miễn phí hợp lệ; brief ghi [hình vẽ]); cùng nét các hình tự vẽ của bài (màu chuyển nhẹ, bóng mềm, không viền đen, không chữ, không người). Chủ thể nằm giữa khung để cắt vuông (ô kệ) và 5:2 (thẻ lựa chọn) vẫn thấy đủ. Phòng khách gọn gàng tường kem: đèn treo chụp nâu đỏ lệch sang một bên trên dây treo nghiêng, bốn nét rung nâu nhạt hai bên đèn (cùng kiểu nét rung của `q1_shake`); tủ gỗ thấp, chậu cây, hai cuốn sách nằm (không chữ), tranh phong cảnh nhỏ, thảm; mọi đồ nằm yên, không rơi đổ; không người."
+    },
+    "tray.tray_tsunami": {
+      "same_as": "learn.explore.explore_tsunami"
+    },
+    "tray.tray_drawback": {
+      "own": {
+        "file": "content/images/own/be-mat-trai-dat/dong-dat-va-song-than.tray.tray_drawback.jpg",
+        "method": "drawn"
+      },
+      "title": "A beach where the sea has pulled far back",
+      "note": "Designer (agent) 22/11 (SK-063) vẽ bằng SVG, xuất JPEG 1024×768 (Duy 10/11 cho vẽ khi không có ảnh miễn phí hợp lệ; brief ghi [hình vẽ]); cùng nét các hình tự vẽ của bài (màu chuyển nhẹ, bóng mềm, không viền đen, không chữ, không người). Chủ thể nằm giữa khung để cắt vuông (ô kệ) và 5:2 (thẻ lựa chọn) vẫn thấy đủ. Bãi biển vắng: mặt biển phẳng chỉ còn một dải xa ở chân trời, lộ dải cát ướt rộng có vệt sáng, ba vũng nước, mấy tảng đá có rong; gần ta là cát khô với vệt rong đánh dấu chỗ nước thường lên tới; trời xanh, nắng nhẹ; không sóng lớn, không người, nhà, thuyền; không gây sợ."
     },
     "q1": {
       "source": "Wikimedia Commons",
@@ -65,6 +150,14 @@
       },
       "title": "Heavy rain",
       "note": "Designer (agent) 10/11 chiều vẽ bằng SVG, xuất JPEG (Duy 10/11 cho vẽ khi không có ảnh miễn phí hợp lệ); cùng nét các hình tự vẽ trước: màu chuyển nhẹ, bóng mềm, không viền đen, không chữ, không nét mặt người. Vẽ thêm để ba lựa chọn của câu q1 cùng kiểu với q1_shake (cốc nước gợn, hình tự vẽ): mưa to trắng xoá trút xuống căn nhà mái ngói giữa vườn cây, vũng nước gợn; không người. Thay ảnh dùng lại của bài Núi lửa ở câu này. 1024×768."
+    },
+    "q1.q1_shake": {
+      "own": {
+        "file": "content/images/own/be-mat-trai-dat/dong-dat-va-song-than.q1.q1_shake.jpg",
+        "method": "drawn"
+      },
+      "title": "Water shaking in a glass",
+      "note": "designer (agent) vẽ 10/11 bằng SVG, xuất JPEG; cốc nước thuỷ tinh trên bàn gỗ, mặt nước gợn vòng tròn, hai bên có nét rung nhỏ; không người, không nhãn hiệu."
     },
     "q1.q1_lava": {
       "own": {
@@ -89,21 +182,30 @@
       "same_as": "learn.explore.explore_plates"
     },
     "q2.q2_waves": {
-      "same_as": "vocab.wave"
+      "same_as": "tray.tray_wind_waves",
+      "note": "SK-063 (designer 22/11, tester N3): ba thẻ câu q2 cùng là hình vẽ (quả trứng nứt, sóng do gió, núi lửa phun)."
     },
     "q2.q2_volcanoes": {
       "same_as": "q1.q1_lava"
     },
     "q3": {
-      "source": "Openverse/Flickr",
-      "openverse_id": "5fee8498-0dbe-42af-915d-0eb550b358f0",
-      "source_url": "https://www.flickr.com/photos/96241457@N07/49847286071",
-      "file_url": "https://live.staticflickr.com/65535/49847286071_b2133a0da9_b.jpg",
-      "title": "2020_05_1_Corona_Photo_Gallery-42",
-      "author": "UNSomalia",
-      "license": "PDM 1.0",
-      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
-      "note": "Openverse/Flickr (UNSomalia): đã mở trang gốc 10/11, Flickr ghi license 10 = Public Domain Mark."
+      "same_as": "tray.tray_sea",
+      "lesson": "be-mat-trai-dat/dat-va-nuoc-tren-trai-dat",
+      "note": "SK-063: câu q3 mới (ý tự nhiên) dùng biển khơi yên của bài một. Ảnh lớp học của câu q3 cũ đã chép sang hai bài lưu kho còn trỏ tới (thoi-tiet-va-thien-tai/an-toan-khi-co-bao-lu w3, nao-bo-va-giac-quan/ngu-du-giac-va-doi-mu-bao-hiem w2)."
+    },
+    "q3.q3_rain": {
+      "same_as": "q1.q1_rain"
+    },
+    "q3.q3_seafloor": {
+      "same_as": "tray.tray_seafloor"
+    },
+    "q3.q3_ship": {
+      "own": {
+        "file": "content/images/own/be-mat-trai-dat/dong-dat-va-song-than.q3.q3_ship.jpg",
+        "method": "drawn"
+      },
+      "title": "A big ship at sea",
+      "note": "Designer (agent) 22/11 (SK-063) vẽ bằng SVG, xuất JPEG 1024×768 (Duy 10/11 cho vẽ khi không có ảnh miễn phí hợp lệ; brief ghi [hình vẽ]); cùng nét các hình tự vẽ của bài (màu chuyển nhẹ, bóng mềm, không viền đen, không chữ, không người). Chủ thể nằm giữa khung để cắt vuông (ô kệ) và 5:2 (thẻ lựa chọn) vẫn thấy đủ. Tàu chở hàng nhìn chếch từ trên cao giữa biển khơi: thân đỏ sẫm, boong xếp container nhiều màu (không chữ, không số), ca-bin trắng phía đuôi; vệt sóng chữ V trắng phía sau, bọt nhỏ ở mũi; mặt biển có gợn nhỏ, dải trời mỏng ở trên. Không cờ, không tên tàu, không logo, không người."
     },
     "q4": {
       "same_as": "q1"
@@ -116,199 +218,35 @@
       "title": "Red-hot lava on a volcano",
       "note": "Designer (agent) 10/11 chiều vẽ bằng SVG, xuất JPEG (Duy 10/11 cho vẽ khi không có ảnh miễn phí hợp lệ); cùng nét các hình tự vẽ trước: màu chuyển nhẹ, bóng mềm, không viền đen, không chữ, không nét mặt người. Vẽ thêm để bốn thẻ từ của câu q4 cùng kiểu: dòng dung nham đỏ rực chảy xuống sườn núi lửa tối, vỏ nguội sẫm màu nứt thành mảng, khe nứt sáng cam; không người. 1024×768."
     },
+    "q4.q4_shakes": {
+      "same_as": "q1.q1_shake"
+    },
     "q4.q4_erupts": {
       "same_as": "q1.q1_lava",
       "note": "Hình tự vẽ núi lửa phun trào (10/11 chiều), để bốn thẻ từ của câu q4 cùng kiểu: hai đáp án đúng (q4_shakes, q4_tsunami) là hình tự vẽ, trước đây hai thẻ sai là ảnh chụp."
     },
-    "q5": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Wet_Sand_(4027636655).jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/30/Wet_Sand_%284027636655%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Wet Sand (4027636655)",
-      "author": "Damian Gadal",
-      "license": "CC BY 2.0",
-      "license_url": "https://creativecommons.org/licenses/by/2.0",
-      "crop": {
-        "left": 0,
-        "top": 0.12,
-        "width": 0.6,
-        "height": 0.88
-      },
-      "note": "Khác ý brief. Alt đề xuất: EN «A wide beach of wet sand, the sea far away» · VI «Bãi cát ướt rộng, biển ở xa»."
-    },
-    "q5.q5_shells": {
-      "source": "Openverse/Flickr",
-      "openverse_id": "0c6f2c0d-f2d7-41e1-ac8c-dcf252d42924",
-      "source_url": "https://www.flickr.com/photos/47121680@N00/51852034388",
-      "file_url": "https://live.staticflickr.com/65535/51852034388_e775f6616b_b.jpg",
-      "title": "Seashells found on the beach",
-      "author": "joncutrer",
-      "license": "CC0 1.0",
-      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-      "note": "Khác ý brief. Alt đề xuất: EN «A hand holding seashells at the beach» · VI «Bàn tay cầm vỏ sò ở bãi biển». Openverse/Flickr: đã mở trang gốc 10/11, Flickr ghi license 9 = CC0. A2 14/11 (designer, SK-043): crop đổi cho khung 5:2 (crop cũ null).",
-      "crop": {
-        "left": 0,
-        "top": 0.5,
-        "width": 1.0,
-        "height": 0.3
-      }
-    },
-    "vocab.wave": {
-      "source": "Openverse/StockSnap",
-      "openverse_id": "86cef367-374d-4c8f-991f-f23639ec477a",
-      "source_url": "https://stocksnap.io/photo/sunset-dusk-40BD003D1B",
-      "file_url": "https://cdn.stocksnap.io/img-thumbs/960w/40BD003D1B.jpg",
-      "title": "Sunset Dusk",
-      "author": "Dana Cristea",
-      "license": "CC0 1.0",
-      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-      "note": "Khác ý brief. Alt đề xuất: EN «Children playing at the edge of the waves» · VI «Các bạn nhỏ chơi ở mép sóng». Câu ví dụ «Mình nhảy qua những con sóng nhỏ ở bãi biển.» vẫn hợp; nếu muốn khớp ảnh hơn: «Mình chơi ở mép sóng trên bãi biển.» (content-editor quyết). Openverse/StockSnap CC0: trang gốc chặn bot, CẦN MỞ TAY xác nhận trước khi fetch."
-    },
-    "w1.w1_magma": {
-      "same_as": "q4.q4_underground",
-      "lesson": "be-mat-trai-dat/nui-lua"
-    },
-    "w1.w1_sand": {
-      "same_as": "q1.q1_sand",
-      "lesson": "khung-long/hoa-thach-ke-chuyen-khung-long"
-    },
-    "learn.explore.explore_plates": {
-      "own": {
-        "file": "content/images/own/be-mat-trai-dat/dong-dat-va-song-than.learn.explore.explore_plates.jpg",
-        "method": "drawn"
-      },
-      "title": "A cracked boiled egg on a table",
-      "note": "designer (agent) vẽ 10/11 bằng SVG, xuất JPEG; quả trứng luộc nằm trên mặt bàn gỗ, vỏ nứt thành sáu mảng chưa bóc. Chỉ có quả trứng (brief: chưa có hình Trái Đất có ranh giới mảng được duyệt)."
-    },
-    "learn.explore.explore_tsunami": {
-      "own": {
-        "file": "content/images/own/be-mat-trai-dat/dong-dat-va-song-than.learn.explore.explore_tsunami.jpg",
-        "method": "drawn"
-      },
-      "title": "A big wave starts from the sea floor",
-      "note": "designer (agent) vẽ 10/11 bằng SVG, xuất JPEG; sơ đồ mặt cắt tự vẽ theo ý sơ đồ USGS «Eq-gen» (bản Commons là SVG 210 px/JPEG 580 px, đường ảnh không nhận): mảng đại dương trượt dưới mảng lục địa, chỗ vỡ phát sáng, mũi tên đẩy nước lên, sóng lan ra hai phía về bờ. Không người, nhà, thuyền, không chữ."
-    },
-    "learn.explore.explore_safe": {
-      "own": {
-        "file": "content/images/own/be-mat-trai-dat/dong-dat-va-song-than.learn.explore.explore_safe.jpg",
-        "method": "drawn"
-      },
-      "title": "A child under a desk holds on",
-      "note": "designer (agent) vẽ 10/11 bằng SVG, xuất JPEG; lớp học có bảng xanh trống: bạn nhỏ quỳ dưới gầm bàn, một tay vòng che đầu và gáy, tay kia nắm chân bàn; vẽ nhìn ngang, mặt cúi, không có nét mặt. Không tìm được tranh FEMA/USGS/ready.gov public domain trên Commons/Openverse (Duy 10/11 cho tự vẽ khi thiếu)."
-    },
-    "tray.tray_kneel": {
-      "own": {
-        "file": "content/images/own/be-mat-trai-dat/dong-dat-va-song-than.tray.tray_kneel.jpg",
-        "method": "drawn"
-      },
-      "title": "A child kneels down low",
-      "note": "designer (agent) vẽ 10/11 bằng SVG, xuất JPEG; bạn nhỏ quỳ thấp, hai tay chống sàn, cạnh bàn gỗ, chưa chui vào gầm; cùng bạn nhỏ, cùng phòng với tray_table, tray_arms, tray_leg."
-    },
-    "tray.tray_window": {
-      "own": {
-        "file": "content/images/own/be-mat-trai-dat/dong-dat-va-song-than.tray.tray_window.jpg",
-        "method": "drawn"
-      },
-      "title": "A child stands by a glass window",
-      "note": "designer (agent) vẽ 10/11 bằng SVG, xuất JPEG; bạn nhỏ đứng sát cửa sổ kính lớn nhìn ra cây xanh, vẽ từ phía sau; kính nguyên, không chữ."
-    },
-    "tray.tray_table": {
-      "own": {
-        "file": "content/images/own/be-mat-trai-dat/dong-dat-va-song-than.tray.tray_table.jpg",
-        "method": "drawn"
-      },
-      "title": "A child gets under a strong table",
-      "note": "designer (agent) vẽ 10/11 bằng SVG, xuất JPEG; bạn nhỏ đã chui xuống gầm bàn gỗ to, cúi đầu, một tay vòng lên che đầu; nhìn ngang tầm sàn."
-    },
-    "tray.tray_outside": {
-      "own": {
-        "file": "content/images/own/be-mat-trai-dat/dong-dat-va-song-than.tray.tray_outside.jpg",
-        "method": "drawn"
-      },
-      "title": "A child runs out of the door",
-      "note": "designer (agent) vẽ 10/11 bằng SVG, xuất JPEG; bạn nhỏ chạy qua cửa ra sân sáng, vẽ từ phía sau trong nhà; không đổ vỡ."
-    },
-    "tray.tray_leg": {
-      "own": {
-        "file": "content/images/own/be-mat-trai-dat/dong-dat-va-song-than.tray.tray_leg.jpg",
-        "method": "drawn"
-      },
-      "title": "A hand holds a table leg",
-      "note": "designer (agent) vẽ 10/11 bằng SVG, xuất JPEG; cận cảnh bàn tay trẻ nắm chặt chân bàn gỗ dưới gầm bàn; chỉ thấy bàn tay, cổ tay, tay áo."
-    },
-    "tray.tray_shelf": {
-      "own": {
-        "file": "content/images/own/be-mat-trai-dat/dong-dat-va-song-than.tray.tray_shelf.jpg",
-        "method": "drawn"
-      },
-      "title": "A child stands by a tall shelf",
-      "note": "designer (agent) vẽ 10/11 bằng SVG, xuất JPEG; bạn nhỏ đứng cạnh tủ sách cao đầy sách và đồ vật, vẽ từ phía sau; gáy sách không có chữ."
-    },
-    "tray.tray_arms": {
-      "own": {
-        "file": "content/images/own/be-mat-trai-dat/dong-dat-va-song-than.tray.tray_arms.jpg",
-        "method": "drawn"
-      },
-      "title": "A child covers their head with one arm",
-      "note": "designer (agent) vẽ 10/11 bằng SVG, xuất JPEG; cận phần đầu và vai bạn nhỏ dưới gầm bàn (thấy mép bàn ở trên), một tay vòng che đầu và gáy, mặt cúi."
-    },
-    "tray.tray_lift": {
-      "own": {
-        "file": "content/images/own/be-mat-trai-dat/dong-dat-va-song-than.tray.tray_lift.jpg",
-        "method": "drawn"
-      },
-      "title": "A hand presses the lift button",
-      "note": "designer (agent) vẽ 10/11 bằng SVG, xuất JPEG; bàn tay trẻ bấm nút gọi thang máy cạnh cửa inox; nút chỉ có hình tam giác, không số tầng, không tên hãng, không chữ."
-    },
-    "q1.q1_shake": {
-      "own": {
-        "file": "content/images/own/be-mat-trai-dat/dong-dat-va-song-than.q1.q1_shake.jpg",
-        "method": "drawn"
-      },
-      "title": "Water shaking in a glass",
-      "note": "designer (agent) vẽ 10/11 bằng SVG, xuất JPEG; cốc nước thuỷ tinh trên bàn gỗ, mặt nước gợn vòng tròn, hai bên có nét rung nhỏ; không người, không nhãn hiệu."
-    },
-    "q3.q3_desk": {
-      "same_as": "tray.tray_table"
-    },
-    "q3.q3_leg": {
-      "same_as": "tray.tray_leg"
-    },
-    "q3.q3_stairs": {
-      "own": {
-        "file": "content/images/own/be-mat-trai-dat/dong-dat-va-song-than.q3.q3_stairs.jpg",
-        "method": "drawn"
-      },
-      "title": "A child runs down the stairs",
-      "note": "designer (agent) vẽ 10/11 bằng SVG, xuất JPEG; bạn nhỏ đang chạy xuống cầu thang có tay vịn, vẽ nhìn ngang, đầu quay đi chỉ thấy tóc; không biển chỉ dẫn."
-    },
-    "q3.q3_arms": {
-      "same_as": "tray.tray_arms"
-    },
-    "q4.q4_shakes": {
-      "same_as": "q1.q1_shake"
-    },
     "q4.q4_tsunami": {
       "same_as": "learn.explore.explore_tsunami"
     },
-    "q5.q5_watch": {
-      "own": {
-        "file": "content/images/own/be-mat-trai-dat/dong-dat-va-song-than.q5.q5_watch.jpg",
-        "method": "drawn"
-      },
-      "title": "A child looks at the sea",
-      "note": "designer (agent) vẽ 10/11 bằng SVG, xuất JPEG; bạn nhỏ đứng một mình trên bãi cát nhìn ra biển êm, vẽ từ phía sau; không người lớn, không thấy dải cát nước rút, không chữ."
+    "q5": {
+      "same_as": "learn.explore.explore_quake",
+      "note": "SK-063: câu q5 mới dùng sơ đồ đứt gãy của ô Động đất (không có quả bơ, không lộ đáp án)."
     },
-    "q5.q5_hill": {
-      "own": {
-        "file": "content/images/own/be-mat-trai-dat/dong-dat-va-song-than.q5.q5_hill.jpg",
-        "method": "drawn"
-      },
-      "title": "A child goes up steps on a hill",
-      "note": "designer (agent) vẽ 10/11 bằng SVG, xuất JPEG; lối bậc đá lên đồi xanh cây cạnh biển, bạn nhỏ đang bước lên, vẽ từ phía sau; không chữ, không biển chỉ dẫn."
+    "q5.q5_flesh": {
+      "same_as": "tray.tray_avocado_flesh",
+      "lesson": "be-mat-trai-dat/ben-trong-trai-dat"
+    },
+    "q5.q5_skin": {
+      "same_as": "tray.tray_avocado_skin",
+      "lesson": "be-mat-trai-dat/ben-trong-trai-dat"
+    },
+    "q5.q5_seed": {
+      "same_as": "tray.tray_avocado_seed",
+      "lesson": "be-mat-trai-dat/ben-trong-trai-dat"
     },
     "q6": {
-      "same_as": "q1.q1_shake"
+      "same_as": "tray.tray_wind_waves",
+      "note": "SK-063: câu q6 mới (Na nói sóng thần do gió) dùng hình sóng do gió, không dùng sơ đồ sóng thần."
     },
     "vocab.earthquake": {
       "same_as": "q1.q1_shake"
@@ -327,16 +265,19 @@
       "title": "A window shakes as a truck goes by",
       "note": "designer (agent) vẽ 10/11 bằng SVG, xuất JPEG; cửa sổ nhìn từ trong nhà, ngoài đường xe tải chạy qua (không chữ, không biển số), khung cửa hơi nhoè và có nét rung nhỏ."
     },
-    "vocab.safe": {
-      "same_as": "tray.tray_table"
+    "vocab.wave": {
+      "source": "Openverse/StockSnap",
+      "openverse_id": "86cef367-374d-4c8f-991f-f23639ec477a",
+      "source_url": "https://stocksnap.io/photo/sunset-dusk-40BD003D1B",
+      "file_url": "https://cdn.stocksnap.io/img-thumbs/960w/40BD003D1B.jpg",
+      "title": "Sunset Dusk",
+      "author": "Dana Cristea",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "note": "Khác ý brief. Alt đề xuất: EN «Children playing at the edge of the waves» · VI «Các bạn nhỏ chơi ở mép sóng». Câu ví dụ «Mình nhảy qua những con sóng nhỏ ở bãi biển.» vẫn hợp; nếu muốn khớp ảnh hơn: «Mình chơi ở mép sóng trên bãi biển.» (content-editor quyết). Openverse/StockSnap CC0: trang gốc chặn bot, CẦN MỞ TAY xác nhận trước khi fetch."
     },
-    "vocab.high_ground": {
-      "own": {
-        "file": "content/images/own/be-mat-trai-dat/dong-dat-va-song-than.vocab.high_ground.jpg",
-        "method": "drawn"
-      },
-      "title": "A high hill next to the sea",
-      "note": "designer (agent) vẽ 10/11 bằng SVG, xuất JPEG; ngọn đồi cao xanh cây ngay sau làng ven biển (nhà mái ngói đỏ), bãi cát, hai thuyền nhỏ; không người, không chữ."
+    "vocab.sea_floor": {
+      "same_as": "tray.tray_seafloor"
     },
     "reward.seismograph": {
       "source": "Wikimedia Commons",

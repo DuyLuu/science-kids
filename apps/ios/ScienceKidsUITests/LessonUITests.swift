@@ -1,8 +1,9 @@
 import XCTest
 
-/// SK-012: lesson 1 played on the simulator, Home → Chủ đề → Khởi động → Học → Chơi → Quiz → Thưởng.
-/// Answers, tray foods and expected texts come from the bundled fixture and `content/rules.json`
-/// (`LessonFixture`), not from the test.
+/// SK-012: the sample lesson played on the simulator, Home → Chủ đề → Khởi động → Học → Chơi → Quiz
+/// → Thưởng. Answers, tray items and expected texts come from the built pack and `content/rules.json`
+/// (`LessonFixture`), not from the test. SK-062: the sample lesson is Discoverer #1 lesson 1, *Đất và
+/// nước trên Trái Đất* (was lesson 1 of Ăn uống lành mạnh, archived).
 ///
 /// Set `SK_SCREENSHOT_DIR` (as `TEST_RUNNER_SK_SCREENSHOT_DIR` for xcodebuild) to save the six
 /// screens for the canvas comparison (`testScreenshots`).
@@ -185,7 +186,7 @@ final class LessonUITests: XCTestCase {
             let hint = element(app, "lesson.hint")
             XCTAssertTrue(hint.waitForExistence(timeout: 8), "\(question.key): no hint after the first wrong try")
             // A2 point 4: the slip prints the option's feedback, or the hint without one (EN in Song ngữ).
-            XCTAssertTrue(hint.label.contains(question.hintEN), "\(question.key) hint: \(hint.label)")
+            XCTAssertTrue(hint.label.contains(question.retryEN), "\(question.key) slip: \(hint.label)")
             print("\(question.key) try 1 wrong → hint '\(hint.label)'")
             // No "Thử lại" since SK-043: answer again. Multi choice keeps the right picks and a
             // tried card cannot be tapped again: tap only what the second wrong answer adds.
@@ -262,8 +263,26 @@ final class LessonUITests: XCTestCase {
     }
 
     /// Criterion 4 (app part): the seven tray messages, in one sequence of taps. Missing groups follow
-    /// the block's `groups` order (Duy 29/10); `balanced` > `full` > `has_limited` > `start` > `missing`.
+    /// the block's `groups` order (Duy 29/10); `balanced` > `full` > `has_limited` > `start` > `missing`
+    /// (`buildTray`: `full` only right after a refused item).
+    ///
+    /// SK-062: written for the sample lesson's tray, read from the pack: three required groups r0,
+    /// r1, r2, a limit group, room for exactly one item per required group (the food tray of
+    /// Ăn uống lành mạnh had room for four).
     func testSevenTrayMessages() throws {
+        let required = fixture.requiredGroups
+        try XCTSkipUnless(required.count == 3 && fixture.trayCapacity == 3 && !fixture.limitGroups.isEmpty,
+                          "the sequence is written for 3 required groups, room for 3 and a limit group: \(required), \(fixture.trayCapacity), \(fixture.limitGroups)")
+        func item(_ group: String, _ index: Int = 0) throws -> String {
+            let items = fixture.itemsByGroup[group] ?? []
+            guard items.indices.contains(index) else { throw XCTSkip("group \(group) has no item \(index + 1)") }
+            return items[index]
+        }
+        let r0 = try item(required[0]), r1 = try item(required[1]), r2 = try item(required[2])
+        let limited = try item(fixture.limitGroups[0])
+        // The last refusal: any other shelf picture (the sample lesson's sea group has one picture).
+        let other0 = try XCTUnwrap(fixture.trayItems.first { ![r0, r1, r2, limited].contains($0) }, "a fifth shelf picture")
+
         let app = launch(reset: true)
         createProfile(app)
         startLesson(app)
@@ -279,36 +298,35 @@ final class LessonUITests: XCTestCase {
             print("tray[\(seen.count + 1)] \(step) → \(key): \(message.label)")
             seen.append(key)
         }
-        // Foods by group, from the fixture: carb, protein (two), veg, sweet.
-        let carb = "tray_rice", bread = "tray_bread", fish = "tray_fish", egg = "tray_egg", greens = "tray_greens", candy = "tray_candy"
         expect("prompt", after: "empty tray (A2 prints the prompt)")
         // SK-059: a drag onto the tray picks; a tap on the tray takes off.
-        PlayDrag.pick(app, carb)
-        expect("missing.tray_protein", after: "+ rice")
-        PlayDrag.pick(app, fish)
-        expect("missing.tray_veg", after: "+ braised fish")
-        PlayDrag.pick(app, greens)
-        expect("balanced", after: "+ water spinach")
+        PlayDrag.pick(app, r0)
+        expect("missing.\(required[1])", after: "+ \(r0)")
+        PlayDrag.pick(app, r1)
+        expect("missing.\(required[2])", after: "+ \(r1)")
+        PlayDrag.pick(app, r2)
+        expect("balanced", after: "+ \(r2) (tray full, 3/3)")
         XCTAssertTrue(app.buttons["lesson.play.done"].exists, "balanced tray: the quiz button shows")
-        PlayDrag.pick(app, candy)
-        expect("has_limited", after: "+ sweets (tray full, 4/4)")
-        PlayDrag.pick(app, egg, expectOnTray: false)
-        expect("full", after: "+ egg refused (no room)")
-        XCTAssertFalse(app.buttons["lesson.tray.\(egg)"].exists, "a full tray does not take the egg")
-        PlayDrag.unpick(app, carb)
-        expect("has_limited", after: "− rice")
-        PlayDrag.unpick(app, candy)
-        expect("missing.tray_carb", after: "− sweets")
+        // Decision 3, T2: a balanced tray that is full keeps "Great!" when one more item is refused.
+        PlayDrag.pick(app, limited, expectOnTray: false)
+        expect("balanced", after: "+ \(limited) refused, tray balanced")
+        XCTAssertFalse(app.buttons["lesson.tray.\(limited)"].exists, "the refused item stays on the shelf")
+        PlayDrag.unpick(app, r0)
+        expect("missing.\(required[0])", after: "− \(r0)")
+        PlayDrag.pick(app, limited)
+        expect("has_limited", after: "+ \(limited) (tray full, 3/3)")
+        PlayDrag.pick(app, r0, expectOnTray: false)
+        expect("full", after: "+ \(r0) refused (no room)")
+        XCTAssertFalse(app.buttons["lesson.tray.\(r0)"].exists, "a full tray does not take \(r0)")
         XCTAssertEqual(Set(seen).count, 7, "all seven messages: \(seen)")
 
-        // Decision 3, T2: a balanced tray that is full keeps "Great!" when a fifth food is refused.
-        PlayDrag.pick(app, carb)
-        expect("balanced", after: "+ rice")
-        PlayDrag.pick(app, bread)
-        expect("balanced", after: "+ bread (tray full, 4/4)")
-        PlayDrag.pick(app, egg, expectOnTray: false)
-        expect("balanced", after: "+ egg refused, tray balanced")
-        XCTAssertFalse(app.buttons["lesson.tray.\(egg)"].exists, "the refused food stays on the shelf")
+        PlayDrag.unpick(app, limited)
+        expect("missing.\(required[0])", after: "− \(limited)")
+        PlayDrag.pick(app, r0)
+        expect("balanced", after: "+ \(r0) (tray full, 3/3)")
+        PlayDrag.pick(app, other0, expectOnTray: false)
+        expect("balanced", after: "+ \(other0) refused, tray balanced")
+        XCTAssertFalse(app.buttons["lesson.tray.\(other0)"].exists, "the refused item stays on the shelf")
         XCTAssertTrue(app.buttons["lesson.play.done"].exists)
     }
 
@@ -389,7 +407,8 @@ final class LessonUITests: XCTestCase {
                     if issue.auditType == .dynamicType, issue.compactDescription.contains("partially") { return true }
                     if let frame = issue.element?.frame, !window.insetBy(dx: -1, dy: -1).contains(frame) { return true }
                     if let reason = Self.allowed(issue.auditType, label: label, identifier: issue.element?.identifier ?? "", screen: screen,
-                                                    groupLabels: self.fixture.trayGroupLabels) {
+                                                    groupLabels: self.fixture.trayGroupLabels,
+                                                    vangHoeLabels: self.fixture.lowContrastGroupLabels) {
                         print("audit[\(screen)]: allowed (\(reason)): '\(label)'")
                         return true
                     }
@@ -500,18 +519,20 @@ final class LessonUITests: XCTestCase {
     /// - SK-060 (phiên chính 20/11, cách b): contrast on Chơi's "VI" button (`listen.vi.*`): its
     ///   touch area (56 × 56) is larger than the paper chip (56 × 28), so the audit compares the
     ///   chip's paper with the điệp under it; the letters, chàm on giấy, are 8.39:1;
-    /// - SK-060 (cách b): contrast on the Chơi group chip "Carbohydrates" (`lesson.meter.*`): the
-    ///   audit measures the vàng hoè dot on giấy (2.02:1), the pair SK-011 allows on Home; the
-    ///   name is than tre on giấy (15.89:1).
-    ///   The audit reports these as the text inside the button (type 48, label "VI" /
-    ///   "Carbohydrates", no identifier), so each is matched on Chơi by its identifier when there is
-    ///   one, else by that exact text.
+    /// - SK-060 (cách b): contrast on the Chơi group chip drawn in vàng hoè (`lesson.meter.*`;
+    ///   "Carbohydrates" in Ăn uống lành mạnh, "Lakes and ponds" in the SK-062 sample lesson, read
+    ///   from the pack as `lowContrastGroupLabels`): the audit measures the vàng hoè dot on giấy
+    ///   (2.02:1), the pair SK-011 allows on Home; the name is than tre on giấy (15.89:1).
+    ///   The audit reports these as the text inside the button (type 48, label "VI" or the group's
+    ///   name, no identifier), so each is matched on Chơi by its identifier when there is one, else
+    ///   by that exact text.
     /// - SK-060 (phiên chính 20/11, cách b, B7.8 "Dynamic Type có giới hạn trên để không vỡ bố cục
     ///   giấy"): Dynamic Type "unsupported" on a Chơi group chip (`lesson.meter.*`, or with no id
     ///   one of the lesson's tray group names): a two-line name already fills its chip, so
     ///   `WordFit` keeps it at the same drawn size when the text grows.
     private static func allowed(
-        _ type: XCUIAccessibilityAuditType, label: String, identifier: String, screen: String, groupLabels: Set<String>
+        _ type: XCUIAccessibilityAuditType, label: String, identifier: String, screen: String, groupLabels: Set<String>,
+        vangHoeLabels: Set<String>
     ) -> String? {
         if type == .contrast, label.contains("\u{2007}?\u{2007}") { return "empty blank, sunken background" }
         if type == .textClipped, label == "fish" { return "SK-008 known finding" }
@@ -523,7 +544,7 @@ final class LessonUITests: XCTestCase {
         if identifier.hasPrefix("listen.vi.") || (identifier.isEmpty && label == "VI") {
             return "SK-060: VI touch area larger than its paper chip"
         }
-        if (identifier.hasPrefix("lesson.meter.") || identifier.isEmpty) && label == "Carbohydrates" {
+        if (identifier.hasPrefix("lesson.meter.") || identifier.isEmpty) && vangHoeLabels.contains(label) {
             return "SK-060: vàng hoè dot on giấy, as SK-011"
         }
         return nil
@@ -608,22 +629,27 @@ final class LessonUITests: XCTestCase {
         next(app)
         try shot("09-learn")
         A2Lesson.learn(app)
-        PlayDrag.pick(app, "tray_rice")
+        // SK-062: the items come from the sample lesson's tray (the first of the balanced tray, then
+        // an item of the limit group), no longer the food keys of Ăn uống lành mạnh.
+        let first = try XCTUnwrap(fixture.balancedTray.first)
+        let limited = try XCTUnwrap(fixture.limitGroups.first.flatMap { fixture.itemsByGroup[$0]?.first })
+        PlayDrag.pick(app, first)
         try shot("10-play")
-        PlayDrag.pick(app, "tray_candy")
-        try shot("10-play-sweets")
-        PlayDrag.unpick(app, "tray_candy")
-        for food in fixture.balancedTray where food != "tray_rice" { PlayDrag.pick(app, food) }
+        PlayDrag.pick(app, limited)
+        try shot("10-play-limited")
+        PlayDrag.unpick(app, limited)
+        for item in fixture.balancedTray where item != first { PlayDrag.pick(app, item) }
         try shot("10-play-balanced")
         tap(app, "lesson.play.done")
         for question in fixture.quiz {
-            if question.key == "q5" {
-                try shot("11-quiz-q5")
+            if question.format == "multi_choice" {
+                // A wrong try, then the right picks with "Xong" (the multi choice of the lesson).
+                try shot("11-quiz-\(question.key)")
                 answer(question, question.wrongs[0], check: true, in: app)
-                try shot("11-quiz-q5-wrong")
+                try shot("11-quiz-\(question.key)-wrong")
                 for key in question.right where !question.wrongs[0].contains(key) { tap(app, "lesson.choice.\(key)") }
                 tap(app, "lesson.check")
-                try shot("11-quiz-q5-right-later")
+                try shot("11-quiz-\(question.key)-right-later")
                 next(app)
                 continue
             }

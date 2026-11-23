@@ -1,5 +1,5 @@
 {
-  "note": "SK-037. Designer (agent) chọn 10/11/2026, chờ Duy duyệt. Ảnh nguồn chỉ CC0, Public domain, PDM, CC BY (ghi công); hình tự vẽ ở content/images/own/nao-bo-va-giac-quan/; chi tiết và chỗ còn trống ở content/.build/images/nao-bo-va-giac-quan/<bài>/review.html.",
+  "note": "SK-037. Designer (agent) chọn 10/11/2026, chờ Duy duyệt. Ảnh nguồn chỉ CC0, Public domain, PDM, CC BY (ghi công); hình tự vẽ ở content/images/own/nao-bo-va-giac-quan/; chi tiết và chỗ còn trống ở content/.build/images/nao-bo-va-giac-quan/<bài>/review.html. Designer (agent) 22/11 (SK-063): câu w3 trỏ lại bài ho-hap/moi-loai-tho-mot-kieu; hình câu hỏi và ba lựa chọn (mèo, ếch, chim sẻ) dùng lại ảnh chụp của Khủng long, Hô hấp; bỏ ba mục w3_mask, w3_hat, w3_raincoat của câu cũ. Designer (agent) 22/11 (SK-063, tester N5): q5 bỏ mũ bảo hiểm, thêm ảnh nửa quả dừa q5_coconut; mục mũ bảo hiểm chép sang bài lưu kho ngu-du-giac-va-doi-mu-bao-hiem (q4, vocab.helmet).",
   "images": {
     "w1": {
       "source": "Wikimedia Commons",
@@ -41,20 +41,21 @@
       "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
     },
     "w3": {
-      "same_as": "learn.explore.explore_dust",
-      "lesson": "ho-hap/giu-phoi-khoe"
+      "same_as": "w1",
+      "lesson": "ho-hap/vi-sao-ta-phai-tho",
+      "note": "SK-063 (designer 22/11): câu w3 đổi sang ôn ho-hap/moi-loai-tho-mot-kieu; hình câu hỏi là lúa nghiêng theo gió (câu w1 bài một Hô hấp), không có con vật nào trong ba lựa chọn."
     },
-    "w3.w3_mask": {
-      "same_as": "learn.explore.explore_mask",
-      "lesson": "ho-hap/giu-phoi-khoe"
+    "w3.w3_cat": {
+      "same_as": "w3.w3_cat",
+      "lesson": "khung-long/khung-long-la-gi"
     },
-    "w3.w3_hat": {
-      "same_as": "q1.q1_hat",
-      "lesson": "ho-hap/giu-phoi-khoe"
+    "w3.w3_frog": {
+      "same_as": "tray.tray_frog",
+      "lesson": "khung-long/trai-dat-rat-lau-ve-truoc"
     },
-    "w3.w3_raincoat": {
-      "same_as": "q1.q1_raincoat",
-      "lesson": "ho-hap/giu-phoi-khoe"
+    "w3.w3_sparrow": {
+      "same_as": "tray.tray_sparrow",
+      "lesson": "ho-hap/vi-sao-ta-phai-tho"
     },
     "learn.explore.explore_head": {
       "own": {
@@ -266,15 +267,21 @@
       "license": "Public domain",
       "license_url": "https://commons.wikimedia.org/wiki/File:Marimekko_Bucket_Hat_Worn_by_Phyllis_Weber_-_DPLA_-_4a8c69c18acbe5807400172d80d0f461_(page_1).jpg"
     },
-    "q5.q5_helmet": {
+    "q5.q5_coconut": {
       "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Helm-alt-01.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/18/Helm-alt-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Helm-alt-01",
-      "author": "Priwo",
-      "license": "Public domain",
-      "license_url": "https://commons.wikimedia.org/wiki/File:Helm-alt-01.jpg",
-      "note": "Mũ nửa đầu màu trắng ngà, không logo; quai buông (không có ảnh mũ nửa đầu quai đã cài hợp giấy phép trong lượt tìm)."
+      "source_url": "https://commons.wikimedia.org/wiki/File:Coconut_(halved)_(3330701660).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/63/Coconut_%28halved%29_%283330701660%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Coconut (halved) (3330701660)",
+      "author": "Chandrika Nair from Cochin, India",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0,
+        "top": 0.07,
+        "width": 1,
+        "height": 0.5333
+      },
+      "note": "SK-063 (designer 22/11, tester N5): nửa quả dừa già bổ đôi trên nền xám trơn, chụp chéo, thấy lớp vỏ nâu xơ cứng bao quanh lớp cùi trắng; không dao, tay, ống hút, chữ; cùng kiểu với ảnh gối, mũ vải (một vật trên nền trơn). Thay q5_helmet (mục mũ bảo hiểm đã chép sang bài lưu kho ngu-du-giac-va-doi-mu-bao-hiem). Crop 5:2 lệch lên trên để thấy vành vỏ nâu quanh cùi. Giấy phép kiểm ở trang gốc (Commons API): CC BY 2.0."
     },
     "q6": {
       "same_as": "q3.q3_hammock",

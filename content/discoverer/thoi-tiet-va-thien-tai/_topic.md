@@ -19,14 +19,14 @@ ai_draft: true
 ---
 
 ## Tiêu đề
-en: Weather and natural hazards in Vietnam
-vi: Thời tiết và thiên tai ở Việt Nam
-> Giữ đúng tên ở syllabus.md mục 4 và `content/syllabus.json` (key `new-weather`).
+en: Weather and natural hazards
+vi: Thời tiết và thiên tai
+> Đúng từng chữ `content/syllabus.json` (key `new-weather`) và SK-062 bảng 1a. SK-063 (22/11): bỏ "ở Việt Nam" · "in Vietnam" (G2, bản rà 20/11 mục 3, #5).
 
 ## Câu hỏi lớn
-en: How does the weather change? How do we stay safe?
-vi: Thời tiết thay đổi ra sao? Mình giữ an toàn thế nào khi có bão lũ?
-> Hai câu ngắn. Vế một là bài một (nắng, mưa, gió, mây), bài hai (đo thời tiết) và bài ba (mùa mưa bão). Vế hai là bài bốn (lũ lụt, hạn hán) và bài năm (an toàn khi có bão lũ).
+en: How does the weather change? What causes storms and floods?
+vi: Thời tiết thay đổi ra sao? Vì sao có giông bão, lũ lụt?
+> SK-063: vế hai cũ "How do we stay safe?" · "Mình giữ an toàn thế nào khi có bão lũ?" là câu về an toàn (G3); nay hỏi nguyên nhân tự nhiên. Vế một là bài một; vế hai là bài hai (giông), bài ba (bão), bài bốn (lũ lụt, hạn hán), bài năm (sạt lở, lũ quét).
 
 ## Misconceptions
 
@@ -37,7 +37,7 @@ statement.vi: Cây tạo ra gió bằng cách vẫy cành.
 correction.en: Wind is moving air. It pushes the trees. Wind blows over the sea, too.
 correction.vi: Gió là không khí đang chuyển động. Gió đẩy cây lay động. Ngoài biển không có cây vẫn có gió.
 > [CẦN KIỂM] Biên tập nhớ Piaget có ghi nhận trẻ nhỏ cho rằng cây cối vẫy cành làm ra gió (sách "The Child's Conception of the World"), chưa tra lại nguồn.
-note: Trẻ thấy cây lay động cùng lúc với gió thổi nên đảo ngược nguyên nhân. Sửa ở bài một: ý chính hai, ô Học "Trời có gió" (ví dụ "gió đẩy lá cây và cánh diều", "gió đẩy mây trôi đi"), câu q5 (diều cần gió), câu q6 gắn key này (lời Na: "Hàng cây vẫy cành, nên chính cây tạo ra gió."; Na chưa đúng). Bài ba hỏi lại ở Khởi động w3 dạng Đúng/Sai (đáp án Sai), không gắn key. Thêm 11/11/2026, nháp AI.
+note: Trẻ thấy cây lay động cùng lúc với gió thổi nên đảo ngược nguyên nhân. Sửa ở bài một: ý chính hai, ô Học "Trời có gió", câu q5 (diều cần gió), câu q6 gắn key này (Na chưa đúng). Bài ba hỏi lại ở Khởi động w3 dạng Đúng/Sai (đáp án Sai), không gắn key. Thêm 11/11/2026, nháp AI.
 
 ### clouds_are_smoke
 id: 9d895ee1-de31-48b6-800b-90ec3b89b419
@@ -45,8 +45,8 @@ statement.en: Clouds are made of smoke or cotton.
 statement.vi: Mây được làm từ khói hoặc từ bông.
 correction.en: Clouds are made of tiny drops of water. Rain falls from them.
 correction.vi: Mây gồm rất nhiều giọt nước nhỏ li ti. Mưa rơi xuống từ mây.
-> [CẦN KIỂM] Mây gồm những giọt nước rất nhỏ hoặc tinh thể băng (mây ở rất cao). Chữ cho trẻ chỉ nói giọt nước, không nói băng, không nói mây hình thành ra sao (để dành *Các thể của vật chất*, Discoverer số mười ba).
-note: Tranh truyện vẽ mây như cục bông, và khói bếp, khói rơm bay lên trời trông giống mây, nên trẻ hay nghĩ mây là khói hoặc bông. Không gắn key ở câu nào (bài một dành câu q6 cho `trees_make_wind`). Sửa ở bài một: ý chính ba, ô Học "Trời nhiều mây" (ví dụ "giống lớp mờ trên mặt kính lạnh", nối với câu w2 ôn *Hô hấp*), câu q2 (thẻ khói và thẻ bông là hai thẻ sai). Bài bốn ôn ở Khởi động w3 ("Mưa là nước rơi xuống từ những đám mây.", Đúng). Kinh nghiệm phổ thông, chưa có nguồn nghiên cứu. Thêm 11/11/2026, nháp AI.
+> [CẦN KIỂM] Mây gồm những giọt nước rất nhỏ hoặc tinh thể băng (mây ở rất cao). Bài một chỉ nói giọt nước; bài hai nói thêm đỉnh mây giông có băng. Mây hình thành ra sao để dành *Nước đổi dạng* (Discoverer #9).
+note: Tranh truyện vẽ mây như cục bông, khói bếp, khói rơm bay lên trông giống mây. Không gắn key ở câu nào. Sửa ở bài một: ý chính ba, ô Học "Trời nhiều mây", câu q2 (thẻ khói, thẻ bông là thẻ sai). Bài hai hỏi lại ở Khởi động w1 ("Clouds are made of smoke.", Sai; SK-063); bài bốn ôn ở w3 ("Rain is water that falls from clouds.", Đúng). Kinh nghiệm phổ thông, chưa có nguồn nghiên cứu. Thêm 11/11/2026, nháp AI.
 
 ### feel_tells_temperature
 id: 9cbe5cd2-9c0b-4c62-be13-2873d77c16e9
@@ -55,7 +55,7 @@ statement.vi: Mình thấy nóng tới đâu thì không khí nóng tới đó.
 correction.en: How we feel can change, for example after running. A thermometer measures the air.
 correction.vi: Cảm giác nóng lạnh của mình có thể thay đổi, ví dụ sau khi chạy. Nhiệt kế mới đo được không khí.
 > [CẦN KIỂM] Cảm giác nóng lạnh phụ thuộc vào cơ thể (vừa vận động, vừa tắm, mặc dày hay mỏng) và gió, độ ẩm; nhiệt kế đặt trong bóng râm, nơi thoáng mới đo đúng nhiệt độ không khí.
-note: Trẻ đánh giá thời tiết bằng cảm giác của chính mình. Sửa ở bài hai: ý chính ba, ô Học "Cảm giác của mình" (hai bạn cùng ngồi một chỗ, một bạn thấy lạnh, một bạn thấy nóng), câu q6 gắn key này (lời Na: "Chạy xong mình thấy nóng, vậy không khí nóng lên rồi."; Na chưa đúng). Nối với *Não bộ và giác quan* (da gửi tin về não, câu w2) và *Hô hấp* bài ba (chạy nhảy, hình câu q6). Kinh nghiệm phổ thông, chưa có nguồn nghiên cứu. Thêm 11/11/2026, nháp AI.
+note: Chỉ dùng ở bài lưu kho `do-thoi-tiet` (câu q6; SK-062 lưu kho 20/11). Giữ key vì bài lưu kho vẫn qua `validate`; không bài đang chơi nào gắn key này. Ý nhiệt kế chuyển sang *Nước đổi dạng* bài 4 (Discoverer #9); chủ đề đó soạn thì xét có dùng lại key không. Thêm 11/11/2026, nháp AI.
 
 ### calm_means_storm_over
 id: 65ac75ad-286b-466b-ac82-3373683ea176
@@ -63,8 +63,8 @@ statement.en: When the wind stops, the storm is over.
 statement.vi: Gió lặng là bão đã qua.
 correction.en: The calm middle of a storm can pass over you. Then strong wind comes back.
 correction.vi: Vùng lặng gió ở giữa cơn bão có thể đi qua chỗ mình. Sau đó gió mạnh lại thổi tới.
-> [CẦN KIỂM] Mắt bão: vùng giữa cơn bão lặng gió, trời có khi hửng; khi mắt bão đi qua, gió mạnh thổi trở lại, thường từ hướng ngược lại. Biên tập nhớ cơ quan phòng chống thiên tai ở Việt Nam hay nhắc "không chủ quan khi gió lặng, chờ thông báo bão đã qua". Chuyên môn xác nhận cách nói cho trẻ.
-note: Trẻ (và cả người lớn) thấy gió lặng thì ra ngoài xem, dọn dẹp. Sửa ở bài ba: ô Học "Mắt bão" (lặng một lúc, rồi gió mạnh trở lại), câu q6 gắn key này (lời Na: "Gió bỗng lặng hẳn, nhưng mình vẫn ở yên trong nhà."; Na nói đúng). Ô Học không có ví dụ "ở yên trong nhà", để câu q6 là việc vận dụng, không phải nhắc lại. Bài năm dạy lại ở ô "Ở trong nhà". Thêm 11/11/2026, nháp AI.
+> [CẦN KIỂM] Mắt bão: vùng giữa cơn bão lặng gió, trời có khi hửng; khi mắt bão đi qua, gió mạnh thổi trở lại, thường từ hướng ngược lại. Chuyên môn xác nhận cách nói cho trẻ.
+note: Trẻ (và cả người lớn) thấy gió lặng thì nghĩ bão đã qua. Sửa ở bài ba: ô Học "Mắt bão" (mắt bão ở giữa, lặng gió, vòng gió mạnh nhất quanh mắt) và ô "Vào đất liền" (bão di chuyển); câu q6 gắn key này (lời Na: "The wind has stopped, so the typhoon is over." · "Gió đã lặng rồi, vậy là bão đã qua."; Na chưa đúng). SK-063 (22/11): câu q6 cũ hỏi việc làm ("vẫn ở yên trong nhà", Na đúng) là câu an toàn, trái G3, nên đổi thành câu về tự nhiên; ô "Mắt bão" bỏ ví dụ "rồi gió mạnh lại thổi tới" để câu q6 là việc suy luận. Thêm 11/11/2026, nháp AI.
 
 ### flood_only_where_it_rains
 id: 7ef9b3fb-ca1a-47e4-9faf-1ab45df44f50
@@ -73,7 +73,7 @@ statement.vi: Sông chỉ dâng lũ khi trời mưa ngay tại chỗ mình.
 correction.en: Rain in the mountains can flow down rivers. It can flood places far away.
 correction.vi: Mưa trên núi có thể theo sông chảy về. Lũ có thể đến ở những nơi rất xa.
 > [CẦN KIỂM] Lũ ở hạ lưu có thể đến khi trời đang nắng, do mưa lớn ở thượng nguồn, do hồ chứa xả lũ, hoặc do triều cường. Chữ cho trẻ chỉ nói mưa ở nơi xa, không nói hồ thuỷ điện xả lũ.
-note: Misconception chính của chủ đề. Trẻ gắn lũ với mưa ngay trước mắt. Bài một đề xuất câu "Em nghĩ sao?" về ý này (Ghi chú cho dev bài một). Sửa ở bài bốn: ý chính ba, ô Học "Mưa ở nơi xa", câu q4 (chỗ nào ngập trước), câu q6 gắn key này (lời Na: "Ở đây trời nắng, nhưng sông vẫn có thể dâng lũ."; Na nói đúng). Bài năm hỏi lại ở Khởi động w2 dạng Đúng/Sai (câu giống `statement`, đáp án Sai), không gắn key. Thêm 11/11/2026, nháp AI.
+note: Misconception chính của chủ đề. Bài một đề xuất câu "Em nghĩ sao?" về ý này (Ghi chú cho dev bài một). Sửa ở bài bốn: ý chính ba, ô Học "Mưa ở nơi xa", câu q4, câu q6 gắn key này (Na nói đúng). Bài năm (SK-063) hỏi lại ở Khởi động w1 (câu giống `statement`, đáp án Sai, không gắn key) và đưa sang lũ quét ở câu q5 ("A flash flood can rush down on a sunny day.", Đúng, không gắn key). Thêm 11/11/2026, nháp AI.
 
 ### drought_is_one_hot_day
 id: d1eddb98-63ec-4b0f-9701-98c90cdb5ad6
@@ -82,7 +82,7 @@ statement.vi: Hạn hán là một ngày nắng rất nóng.
 correction.en: A drought is a long time with too little rain.
 correction.vi: Hạn hán là khi trời mưa quá ít trong một thời gian dài.
 > [CẦN KIỂM] Hạn hán là thời kỳ dài thiếu mưa, làm thiếu nước; nắng nóng làm hạn hán nặng hơn nhưng một ngày nắng nóng không phải hạn hán.
-note: Trẻ lẫn hạn hán với nắng nóng. Không gắn key ở câu nào. Sửa ở bài bốn: ý chính hai, ô Học "Hạn hán" (ví dụ "nhiều tuần, nhiều tháng ít mưa"), câu q2 (thẻ "nắng" là thẻ sai). Kinh nghiệm phổ thông, chưa có nguồn nghiên cứu. Thêm 11/11/2026, nháp AI.
+note: Trẻ lẫn hạn hán với nắng nóng. Không gắn key ở câu nào. Sửa ở bài bốn: ý chính hai, ô Học "Hạn hán", câu q2. Kinh nghiệm phổ thông, chưa có nguồn nghiên cứu. Thêm 11/11/2026, nháp AI.
 
 ### shallow_floodwater_safe
 id: e288e7ae-e6b5-43f4-9ec8-2dd283dd4580
@@ -90,52 +90,79 @@ statement.en: Shallow flood water is safe to play in.
 statement.vi: Nước lũ nông thì chơi trong đó cũng an toàn.
 correction.en: Flood water can be fast and dirty. It can hide holes and wires. Stay out of it.
 correction.vi: Nước lũ có thể chảy xiết và rất bẩn, có thể che giấu hố sâu và dây điện. Em tránh xa nước lũ.
-> [CẦN KIỂM] Biên tập nhớ khuyến cáo của cơ quan khí tượng Mỹ: nước chảy sâu khoảng mười lăm xăng-ti-mét đã có thể làm người lớn ngã. Chữ cho trẻ không đưa số. Chuyên môn xác nhận lời khuyên cho trẻ Việt Nam (không lội, không bơi, không chơi trong nước lũ).
-note: Sau mưa to, trẻ hay lội nước ngập trên đường, trong ngõ. Sửa ở bài năm: ý chính ba, ô Học "Nước lũ" (chảy xiết, bẩn, che giấu hố sâu và vật sắc), món bẫy "Lội nước lũ chơi" ở phần Chơi, câu q6 gắn key này (lời Na: "Nước lũ chỉ tới mắt cá chân, nên mình chơi được."; Na chưa đúng). Ô Học không nói "kể cả khi nước nông", để câu q6 là việc vận dụng. Thêm 11/11/2026, nháp AI.
+> [CẦN KIỂM] Biên tập nhớ khuyến cáo của cơ quan khí tượng Mỹ: nước chảy sâu khoảng mười lăm xăng-ti-mét đã có thể làm người lớn ngã. Chuyên môn xác nhận lời khuyên cho trẻ Việt Nam.
+note: Chỉ gắn key ở bài lưu kho `an-toan-khi-co-bao-lu` (câu q6; SK-062 lưu kho 20/11). Giữ key vì bài lưu kho vẫn qua `validate`. SK-063: ý này nay là ví dụ một, hai của ô "Cùng người lớn" bài bốn ("keep out of flood water, deep or shallow"), không thành câu Khởi động, Quiz (G3). Thêm 11/11/2026, nháp AI.
+
+### lightning_never_strikes_twice
+id: 0ac1646a-94d6-40ae-b216-e55f7e6eee20
+statement.en: Lightning never strikes the same place twice.
+statement.vi: Sét không bao giờ đánh hai lần vào cùng một chỗ.
+correction.en: Lightning often hits tall things, again and again.
+correction.vi: Sét hay đánh vào vật cao, có khi đánh nhiều lần.
+> [CẦN KIỂM] Sét có thể đánh nhiều lần vào cùng một chỗ, nhất là vật cao, nhọn, đứng riêng; biên tập nhớ cơ quan khí tượng Mỹ (NOAA) xếp câu "sét không đánh hai lần một chỗ" đầu danh sách quan niệm sai về sét, và ghi toà nhà Empire State bị sét đánh khoảng hai mươi tới hai mươi lăm lần mỗi năm.
+note: Câu nói quen, cả trẻ lẫn người lớn tin. Sửa ở bài hai: ý chính ba, ô Học "Vật cao" (sét hay đánh vào vật cao nhất), câu q3 (sét hay đánh vào đâu); câu q6 gắn key này (lời Na: "Lightning can hit this tall tree again, like before." · "Sét có thể đánh lại cây cao này, như lần trước."; Na nói đúng). Ô Học không nói "đánh nhiều lần", để câu q6 là việc suy luận. Bài ba hỏi lại ý chính ba ở Khởi động w1, không gắn key. Thêm 22/11/2026 (SK-063), nháp AI.
+
+### trees_make_hills_slide
+id: b34ee512-fda6-420f-b751-11a06b56ba84
+statement.en: Heavy trees make a hill slide more easily.
+statement.vi: Cây nặng làm đồi dễ sạt hơn.
+correction.en: Tree roots hold soil together. Bare hills slide more easily.
+correction.vi: Rễ cây giữ đất lại với nhau. Đồi trọc dễ sạt hơn.
+> [CẦN KIỂM] Cây cối, nhất là rễ, làm giảm sạt lở nông trên sườn dốc; với sạt lở rất sâu, rễ không giữ được. Chữ cho trẻ là cách nói giản lược.
+note: Trẻ lập luận theo sức nặng ("bỏ cây đi đồi nhẹ hơn") và không nghĩ tới phần rễ dưới đất. Sửa ở bài năm: ý chính ba, ô Học "Rễ cây", kệ Chơi (rễ cây, rừng trên đồi, đồi phủ kín cỏ là ba món "Không gây sạt lở"); câu q6 gắn key này (lời Na: "Without heavy trees, this hill will slide less." · "Bỏ bớt cây nặng đi, đồi này sẽ ít sạt hơn."; Na chưa đúng). Ô Học không nói "đồi trọc dễ sạt hơn". Kinh nghiệm phổ thông, chưa có nguồn nghiên cứu. Thêm 22/11/2026 (SK-063), nháp AI.
 
 ## Ghi chú
 
-> Trạng thái: **nháp do AI soạn (content-editor), chưa duyệt.** Ticket SK-038, ngày 11/11/2026. Mọi dòng `id:` để trống. Phiên chính chạy `ids` theo thứ tự `_topic.md`, bài một, bài hai, bài ba, bài bốn, bài năm, vì Khởi động của bài sau trỏ về bài trước trong chủ đề (bảng Khởi động ở dưới).
+> Trạng thái: **nháp do AI soạn (content-editor), chưa duyệt.** SK-038 soạn 11/11/2026; SK-063 sửa 22/11/2026 theo bản rà Discoverer 20/11 (`docs/discoverer-review-2026-11-20.md`, mục 1, 3, 7, 8; Duy chốt 20/11 và 22/11):
+> - tên chủ đề bỏ "ở Việt Nam";
+> - bài hai mới *Giông, sấm và sét* thay bài lưu kho *Đo thời tiết* (`do-thoi-tiet`);
+> - bài ba sửa thành *Bão sinh ra thế nào?* (giữ `id`, `slug` `mua-mua-bao`);
+> - bài bốn thêm ô "Cùng người lớn", câu w1 đổi theo bài ba;
+> - bài năm mới *Sạt lở đất và lũ quét* thay bài lưu kho *An toàn khi có bão lũ* (`an-toan-khi-co-bao-lu`).
+> Hai bài lưu kho giữ nguyên file, `id`, `order`, `archived: true` (SK-062). Phiên chính chạy `ids` theo thứ tự: `_topic.md` (hai misconception mới), bài hai, bài ba (ba từ vựng mới), bài năm.
 
 **Nguồn**
-- Chủ đề mới, không có sườn Oak. Oak chỉ có hai bài thời tiết cực đoan (không bắt buộc) trong *Living things and their habitats* (Year 4), xếp vào *Sinh vật và môi trường* (Discoverer số mười sáu); chủ đề này không dùng hai bài đó. Mục tiêu và ý chính tự dựng theo năm bài nháp ở `syllabus-lessons.md` (Discoverer số năm), ticket SK-038 và mục Thời tiết của sách bách khoa thiếu nhi Duy gửi.
-- [CẦN KIỂM] CT GDPT 2018, Tự nhiên và Xã hội lớp hai có chủ đề "Trái Đất và bầu trời": một số hiện tượng thời tiết, thiên tai (bão, lũ, lụt, giông sét, hạn hán) và cách phòng tránh rủi ro thiên tai. Biên tập nhớ, chưa đối chiếu sách. Nếu đúng, trẻ lớp hai, lớp ba đã có nền; chủ đề này cho bé học lại bằng tiếng Anh và nâng lên "vì sao" (gió là không khí chuyển động, mây là giọt nước, đo bằng dụng cụ, lũ từ mưa ở nơi xa).
-- [CẦN KIỂM] Số liệu khí tượng cả chủ đề (mùa bão, mắt bão, cách đánh số bão, mùa nước nổi, lời khuyên an toàn) ghi ở dòng `>` ngay dưới từng trường; chữ cho trẻ gần như không có con số.
+- Chủ đề mới, không có sườn Oak. Mục tiêu và ý chính tự dựng theo bản rà 20/11 mục 3 (#5), danh mục SK-062 bảng 1b, ticket SK-063 bảng A, B và mục Thời tiết của sách bách khoa thiếu nhi Duy gửi.
+- [CẦN KIỂM] CT GDPT 2018, Tự nhiên và Xã hội lớp hai có chủ đề "Trái Đất và bầu trời": một số hiện tượng thời tiết, thiên tai (bão, lũ, lụt, giông sét, hạn hán) và cách phòng tránh rủi ro thiên tai. Biên tập nhớ, chưa đối chiếu sách.
+- [CẦN KIỂM] Số liệu và khẳng định khoa học cả chủ đề ghi ở dòng `>` ngay dưới từng trường; chữ cho trẻ gần như không có con số.
 
 **Frontmatter**
-- **Không có dòng `oak_unit_ref`**, như bốn chủ đề trước.
-- **`order: 5`**, **`strand: earth_sky`** theo syllabus.md mục 4.
-- **`level: 2`, `difficulty` 2-1-2-2-2 = chín điểm** (rubric syllabus-progression mục 3, thứ tự A-B-C-D-E). `content/syllabus.json` để `level: null`; PM ghi Mức.
-  - A = 2: nắng, mưa, gió, mây nhìn thấy được; mắt bão, mùa bão, lũ từ mưa ở nơi xa phải hiểu qua ảnh vệ tinh và tranh phong cảnh, nhưng vẫn gần đời sống. Nếu PM chấm A = 3 (bão ở thang không gian rất lớn) thì tổng là mười, Mức 3.
-  - B = 1: chỉ cần trải nghiệm đời sống. Khởi động có câu ôn *Bề mặt Trái Đất*, *Hô hấp*, *Não bộ và giác quan*, đều có gợi ý để bé chưa học vẫn làm được.
-  - C = 2: có quan niệm sai (cây làm ra gió, mây là khói, gió lặng là bão qua, lũ chỉ đến khi mưa tại chỗ), sửa được bằng quan sát và lập luận. Không thuộc nhóm "cứng đầu" của rubric.
-  - D = 2: ba từ mới mỗi bài, phần lớn dễ đọc: weather, wind, cloud, storm, flood, torch. Khó hơn một chút: thermometer, temperature, rain gauge, drought, forecast. Nếu PM chấm D = 3 thì tổng là mười, Mức 3.
-  - E = 2: đo bằng dụng cụ, đọc ba ống đo mưa, chọn chỗ đặt ống đo cho đúng (bài hai), lập luận từ dấu hiệu (bài một, bài bốn).
-  - Bốn chủ đề trước đều Mức 3. Quy tắc "Mức không giảm khi đi xuống danh sách" (syllabus-progression mục 3) sẽ lệch nếu giữ Mức 2. App không khoá theo Mức nên không chặn gì; PM chốt.
-- **`prerequisites: []`.**
-- **`is_free: false`:** gói trả phí đang tạm tắt (syllabus.md mục 6).
-- **`sensitive: false`:** không phải nội dung dậy thì. Bão lũ nói nhẹ nhàng (mục An toàn).
+- Không có dòng `oak_unit_ref`. `order: 5`, `strand: earth_sky` theo danh mục. `prerequisites: []`. `is_free: false`. `sensitive: false` (không phải nội dung dậy thì; thiên tai nói nhẹ nhàng, mục "Cùng người lớn" dưới đây).
+- **`level: 2`, `difficulty` 2-1-2-2-2 = chín điểm** (rubric syllabus-progression mục 3). Không đổi ở SK-063, nhưng biên tập đề xuất PM chấm lại: bài hai (sét là điện, hạt băng va vào nhau) và bài ba (mắt bão, vì sao bão yếu dần) trừu tượng hơn bài hai, ba cũ, nên A có thể là 3 (mười điểm, Mức 3, như bốn chủ đề trước). E (kỹ năng khoa học) bỏ phần đo bằng dụng cụ của bài hai cũ, thay bằng dự đoán (bài ba q4, bài năm q4) và lập luận (câu sáu), vẫn 2.
 
 **Kế hoạch năm bài** (nháp AI, chưa duyệt). Bảng ghi đúng chữ đang dùng trong năm bài.
 
 | Bài (`stage`) · slug | Mục tiêu "I can…" | Ý chính, từ cụ thể tới trừu tượng | Từ vựng EN (core · extra) | Misconception · Học · Chơi |
 | --- | --- | --- | --- | --- |
-| 1 · Kinds of weather · Nắng, mưa, gió, mây (`opener`)<br>`nang-mua-gio-may` | I can say what the weather is like today.<br>Em nói được thời tiết hôm nay ra sao. | 1. Outside, the weather can be sunny, rainy, windy or cloudy. · Ngoài trời, thời tiết có thể nắng, mưa, có gió hoặc nhiều mây.<br>2. Wind is air that is moving. · Gió là không khí đang chuyển động.<br>3. Clouds are made of tiny drops of water. · Mây gồm rất nhiều giọt nước nhỏ li ti. | weather, wind, cloud · puddle, shadow | `trees_make_wind` (câu sáu, Na chưa đúng). `clouds_are_smoke` sửa ở ý ba và câu q2, không gắn key.<br>Học: bốn ô "Sunny" · "Trời nắng", "Rainy" · "Trời mưa", "Windy" · "Trời có gió", "Cloudy" · "Trời nhiều mây".<br>Chơi: "Find a sign of each weather" · "Tìm dấu hiệu của từng kiểu thời tiết". Ba nhóm bắt buộc: nắng (bóng cây, thóc phơi), mưa (vũng nước, lá ướt), gió (cánh diều, cây nghiêng). Nhóm `limit` "Not weather" · "Không phải thời tiết": quạt bàn, vòi hoa sen, đèn bàn (ở trong nhà, mỗi món giống một nhóm). |
-| 2 · Measuring the weather · Đo thời tiết: nhiệt kế, đo mưa, hướng gió (`core`)<br>`do-thoi-tiet` | I can use tools to measure the weather.<br>Em biết dùng dụng cụ để đo thời tiết. | 1. A thermometer measures how hot or cold the air is. · Nhiệt kế đo xem không khí nóng hay lạnh tới mức nào.<br>2. A rain gauge measures how much rain falls. · Ống đo mưa đo xem mưa rơi xuống nhiều hay ít.<br>3. How we feel can change, so we use tools. · Cảm giác nóng lạnh của mình có thể thay đổi, nên mình dùng dụng cụ để đo. | thermometer, temperature, rain gauge · windsock, measure | `feel_tells_temperature` (câu sáu, Na chưa đúng).<br>Học: bốn ô "Thermometer" · "Nhiệt kế", "Rain gauge" · "Ống đo mưa", "Wind direction" · "Hướng gió" (ống gió), "Our feelings" · "Cảm giác của mình".<br>Chơi: "Pack a weather kit" · "Chuẩn bị bộ đồ đo thời tiết". Ba nhóm bắt buộc: nóng lạnh (nhiệt kế), mưa (ống đo mưa, ống đo mưa làm từ chai), hướng gió (ống gió, dải ruy băng trên que). Nhóm `limit` "Does not measure" · "Không dùng để đo": quạt bàn, cái ô, phích nước nóng. |
-| 3 · Storm season in Vietnam · Mùa mưa bão ở Việt Nam (`core`)<br>`mua-mua-bao` | I can say what happens in the storm season.<br>Em kể được những gì xảy ra trong mùa mưa bão. | 1. A storm brings strong winds and heavy rain. · Bão mang tới gió rất mạnh và mưa rất to.<br>2. Many storms come from the sea in the rainy season. · Nhiều cơn bão từ biển đi vào đất liền trong mùa mưa.<br>3. Forecasters watch storms and warn us early. · Các cô chú dự báo thời tiết theo dõi bão và báo trước cho mọi người. | storm, season, forecast · typhoon, calm | `calm_means_storm_over` (câu sáu, Na nói đúng).<br>Học: bốn ô "Storm" · "Bão", "Storm season" · "Mùa mưa bão" (ảnh cơn bão chụp từ vũ trụ), "The eye" · "Mắt bão", "Forecast" · "Dự báo".<br>Chơi: "What does a storm bring?" · "Bão mang tới những gì?". Ba nhóm bắt buộc: gió mạnh, mưa to, mây đen. Nhóm `limit` "Not from a storm" · "Không do bão gây ra": dung nham, mặt đất rung lắc (*Bề mặt Trái Đất*), nắng chói chang. |
-| 4 · Floods and droughts · Lũ lụt và hạn hán (`apply`)<br>`lu-lut-va-han-han` | I can say how floods and droughts are different.<br>Em nói được lũ lụt và hạn hán khác nhau thế nào. | 1. In a flood, water covers land that is usually dry. · Khi có lũ lụt, nước tràn ngập những nơi thường ngày khô ráo.<br>2. A drought is a long time with too little rain. · Hạn hán là khi trời mưa quá ít trong một thời gian dài.<br>3. Rain far away can make a river flood here. · Mưa ở nơi xa cũng có thể làm sông ở đây dâng lũ. | flood, drought, rise · crop, store | `flood_only_where_it_rains` (câu sáu, Na nói đúng; misconception chính). `drought_is_one_hot_day` sửa ở ý hai và câu q2, không gắn key.<br>Học: bốn ô "Flood" · "Lũ lụt", "Drought" · "Hạn hán", "Rain far away" · "Mưa ở nơi xa", "Two seasons" · "Hai mùa".<br>Chơi: "Too much or too little water?" · "Quá nhiều hay quá ít nước?". Ba nhóm bắt buộc: lũ lụt, hạn hán, trữ nước. Nhóm `limit` "Not saving water" · "Không giữ nước": vòi nước chảy mãi, ống nước rò, xịt nước ra đường. |
-| 5 · Staying safe in storms and floods · An toàn khi có bão lũ (`review`)<br>`an-toan-khi-co-bao-lu` | I can stay safe in storms and floods.<br>Em biết giữ an toàn khi có bão lũ. | 1. Before a storm, listen to grown-ups and the news. · Trước khi bão tới, em nghe lời người lớn và nghe tin tức.<br>2. In a storm, stay inside and away from windows. · Khi có bão, em ở yên trong nhà, tránh xa cửa kính.<br>3. Stay away from flood water and fallen power lines. · Em tránh xa nước lũ và dây điện bị đứt. | warning, power line, torch · safe, danger | `shallow_floodwater_safe` (câu sáu, Na chưa đúng). Ôn trộn: Khởi động ôn bài hai (w1), bài bốn (w2 hỏi lại `flood_only_where_it_rains`) và *Động đất và sóng thần* (w3); q5 ôn bài một (gió là không khí chuyển động).<br>Học: bốn ô "Listen" · "Lắng nghe", "Stay inside" · "Ở trong nhà", "Flood water" · "Nước lũ", "Power lines" · "Dây điện".<br>Chơi: "Stay safe before, during and after" · "An toàn trước, trong và sau cơn bão". Ba nhóm bắt buộc: trước bão (nghe tin bão, cất đồ vào nhà), trong bão (ở yên trong nhà), sau bão (đứng ở chỗ khô ráo, tránh xa dây điện). Nhóm `limit` "Not safe" · "Không an toàn": trú dưới gốc cây to, đứng cạnh cửa kính, lội nước lũ chơi. |
+| 1 · Kinds of weather · Nắng, mưa, gió, mây (`opener`)<br>`nang-mua-gio-may` | I can say what the weather is like today.<br>Em nói được thời tiết hôm nay ra sao. | 1. Outside, the weather can be sunny, rainy, windy or cloudy. · Ngoài trời, thời tiết có thể nắng, mưa, có gió hoặc nhiều mây.<br>2. Wind is air that is moving. · Gió là không khí đang chuyển động.<br>3. Clouds are made of tiny drops of water. · Mây gồm rất nhiều giọt nước nhỏ li ti. | weather, wind, cloud · puddle, shadow | `trees_make_wind` (q6, Na chưa đúng). Học: bốn ô Trời nắng, Trời mưa, Trời có gió, Trời nhiều mây. Chơi: tìm dấu hiệu nắng, mưa, gió; bẫy là đồ trong nhà. Không đổi ở SK-063. |
+| 2 · Thunderstorms and lightning · Giông, sấm và sét (`core`)<br>`giong-sam-va-set` *(mới, SK-063)* | I can explain lightning and where it strikes.<br>Em giải thích được sét là gì và sét hay đánh vào đâu. | 1. Thunderstorm clouds are very tall and dark. · Mây giông cao vút và tối sẫm.<br>2. Lightning is a giant spark of electricity. · Sét là một tia lửa điện khổng lồ.<br>3. Lightning often strikes the tallest thing around. · Sét hay đánh vào vật cao nhất ở xung quanh. | thunderstorm, lightning, spark · hail | `lightning_never_strikes_twice` (q6, Na nói đúng). Học: năm ô Mây giông, Băng trong mây, Tia sét (câu duy nhất về sấm), Vật cao, Cùng người lớn. Chơi: "Tìm ba thứ có trong cơn giông" (mây giông, tia sét, mưa hoặc mưa đá; bẫy: mây trắng nhỏ, đom đóm, nắng chói). |
+| 3 · How typhoons form · Bão sinh ra thế nào? (`core`)<br>`mua-mua-bao` *(sửa, SK-063)* | I can say where typhoons start and why they weaken.<br>Em kể được bão sinh ra ở đâu, vì sao yếu dần. | 1. Typhoons start over warm seas. · Bão sinh ra trên vùng biển ấm.<br>2. Strong winds spin around a calm eye. · Gió rất mạnh xoay tròn quanh mắt bão lặng gió.<br>3. Over land, a typhoon slowly gets weaker. · Vào đất liền, bão yếu dần. | typhoon, eye, spin · hurricane, calm | `calm_means_storm_over` (q6, Na chưa đúng). Học: năm ô Bão (G5: hurricane gần châu Mỹ, cyclone gần Ấn Độ, Ô-xtrây-li-a, miền Trung nước ta đứng cạnh), Biển ấm (một câu về người dự báo), Mắt bão, Vào đất liền, Cùng người lớn. Chơi: "Điều gì giúp bão lớn lên?" (biển ấm, mây mưa, gió xoáy; bẫy: núi cao, biển băng giá, sa mạc khô). |
+| 4 · Floods and droughts · Lũ lụt và hạn hán (`apply`)<br>`lu-lut-va-han-han` | I can say how floods and droughts are different.<br>Em nói được lũ lụt và hạn hán khác nhau thế nào. | 1. In a flood, water covers land that is usually dry. · Khi có lũ lụt, nước tràn ngập những nơi thường ngày khô ráo.<br>2. A drought is a long time with too little rain. · Hạn hán là khi trời mưa quá ít trong một thời gian dài.<br>3. Rain far away can make a river flood here. · Mưa ở nơi xa cũng có thể làm sông ở đây dâng lũ. | flood, drought, rise · crop, store | `flood_only_where_it_rains` (q6, Na nói đúng). Học: bốn ô Lũ lụt, Hạn hán, Mưa ở nơi xa, Hai mùa; SK-063 thêm ô Cùng người lớn (nước lũ, dây điện). Chơi: "Quá nhiều hay quá ít nước?" (giữ). |
+| 5 · Landslides and flash floods · Sạt lở đất và lũ quét (`review`)<br>`sat-lo-dat-va-lu-quet` *(mới, SK-063)* | I can explain why landslides and flash floods happen.<br>Em giải thích được vì sao có sạt lở đất và lũ quét. | 1. Heavy rain can make a steep hillside slide down. · Mưa lớn có thể làm sườn đồi dốc sạt xuống.<br>2. A flash flood is rain water rushing down very fast. · Lũ quét là nước mưa đổ xuống rất nhanh, rất mạnh.<br>3. Tree roots hold the soil together. · Rễ cây giữ chặt đất lại với nhau. | landslide, flash flood, root · slope, mud | `trees_make_hills_slide` (q6, Na chưa đúng). Ôn trộn: w1 (câu "Em nghĩ sao?" của bài một), w2 (bài ba), q2, q4, q5 (bài bốn), món "Bão đang tới" (bài ba). Học: năm ô Sạt lở đất, Lũ quét, Rễ cây, Nơi đất dốc (G5: Hi-ma-lay-a, Nhật Bản, Pê-ru, vùng núi phía bắc nước ta), Cùng người lớn. Chơi: "Điều gì làm đất dễ sạt lở?" (mưa nhiều, sườn dốc, đất trống; bẫy: rễ cây, rừng trên đồi, đồi phủ kín cỏ). |
 
-- **Vì sao thứ tự này:** bài một gọi tên thời tiết bé thấy hằng ngày; bài hai đo thời tiết bằng dụng cụ (cách nhà khí tượng biết trước bão ở bài ba); bài ba ghép gió mạnh và mưa to thành cơn bão, đặt vào mùa mưa ở Việt Nam; bài bốn đi tiếp hậu quả của mưa nhiều (lũ) và mưa quá ít (hạn hán), vận dụng "mưa ở nơi xa"; bài năm tổng kết bằng việc bé làm được. Năm bài đúng tên và thứ tự ở `syllabus-lessons.md`; biên tập không đề xuất đổi.
-- **`stage`:** bài bốn là `apply` (bài áp chót, vận dụng: chỗ nào ngập trước, lập luận lũ đến khi trời nắng); bài năm là `review`.
-- **Từ vựng** theo luật Discoverer: ba từ `core` mỗi bài, tổng năm từ; chỉ từ `core` vào `word_list`.
-- **Không lặp ý với chủ đề khác:**
-  - *Bề mặt Trái Đất* (động đất, sóng thần): không dạy lại. Bài ba w2 ôn "động đất dưới đáy biển gây sóng thần" để tách sóng thần khỏi bão; bài năm w3 ôn "tránh xa cửa kính khi có động đất" rồi mở sang bão. Phần Chơi bài ba dùng dung nham và mặt đất rung lắc làm món bẫy "Không do bão gây ra".
-  - *Hô hấp*: bài một w2 ôn "hà hơi vào kính lạnh, kính bị mờ" để bắc cầu sang "mây là giọt nước li ti". Không nói khói bụi, khẩu trang.
-  - *Não bộ và giác quan*: bài hai w2 ôn "dây thần kinh mang tin từ da về não" để bắc cầu sang "cảm giác nóng lạnh". Không dạy giác quan.
-  - *Đá và đất* (SK-039, soạn song song): chủ đề này không nói phong hoá, xói mòn, phù sa, đất. Thẻ thưởng bài bốn nói "rich mud" · "phù sa" một lần, không giải thích.
-  - *Các thể của vật chất* (Discoverer số mười ba): không dạy bay hơi, ngưng tụ, vòng tuần hoàn của nước. Mây chỉ nói "giọt nước li ti", không nói mây hình thành ra sao.
-  - *Sinh vật và môi trường* (Discoverer số mười sáu, có hai bài thời tiết cực đoan): không nói lũ và hạn hán ảnh hưởng tới sinh vật, không nói biến đổi khí hậu, cháy rừng.
+- **Vì sao thứ tự này:** bài một gọi tên thời tiết hằng ngày; bài hai đi sâu vào cơn giông (hiện tượng nhỏ, gần, bé thấy nhiều nhất trong mùa mưa); bài ba là cơn bão (lớn hơn giông rất nhiều, sinh ra trên biển); bài bốn là hậu quả của mưa nhiều và mưa quá ít (lũ, hạn); bài năm là hậu quả của mưa lớn trên vùng đồi núi (sạt lở, lũ quét) và ôn cả chủ đề. Đúng thứ tự danh mục SK-062.
+- **`stage`:** bài bốn `apply` (dự đoán chỗ ngập trước, lập luận lũ đến khi trời nắng); bài năm `review` (ôn trộn, hỏi lại câu "Em nghĩ sao?" của bài một) nhưng vẫn dạy một hiện tượng mới, như bài năm cũ.
+- **Từ vựng:** ba từ `core` mỗi bài, tổng bốn tới năm từ; chỉ từ `core` vào `word_list`.
+- **Kế thừa Explorer** (Duy chốt 22/11, bản rà mục 8): không giả định bé đã học Explorer. Ô đầu của mỗi bài sửa, bài mới nhắc lại ngắn một ý Explorer (một câu, mức thấy), phần còn lại đào sâu ở mức biết:
+  - bài hai, ô "Mây giông", ví dụ một: E5 bài 4 ("The rainy season often has afternoon rain.");
+  - bài ba, ô "Bão", ví dụ một: E5 bài 1 (trời mưa, trời có gió);
+  - bài năm, ô "Sạt lở đất", ví dụ một: E9 bài 2 ("Mountains are very high and steep.").
+- **G5, ví dụ chung của thế giới** (Duy chốt 22/11): mỗi ý có ví dụ Việt Nam thì có ví dụ nơi khác đứng cạnh:
+  - bài hai: không có ví dụ Việt Nam; thẻ thưởng là hồ Maracaibo (Vê-nê-xu-ê-la);
+  - bài ba, ô "Bão": hurricane gần châu Mỹ, cyclone gần Ấn Độ và Ô-xtrây-li-a, rồi miền Trung nước ta; câu q5; thẻ thưởng "Tên của bão" (mọi cơn bão đều có tên, Việt Nam góp tên);
+  - bài năm, ô "Nơi đất dốc": dãy Hi-ma-lay-a, Nhật Bản, Pê-ru, rồi vùng núi phía bắc nước ta;
+  - bài một: tester rà lượt 1 (22/11) chấm Đạt;
+  - bài bốn: bảng G5 của tester chỉ ra thẻ "Mùa nước nổi" là ví dụ Việt Nam đứng một mình; đã thêm sông Nin (Ai Cập) vào `fact`.
+- **Không lặp ý với chủ đề khác** (G4):
+  - *Bề mặt Trái Đất* (động đất, sóng thần, núi lửa): không dạy lại. Bài ba w2 ôn "động đất dưới đáy biển gây sóng thần" để tách sóng thần khỏi sóng lớn do bão; bài hai w3 ôn núi lửa, bắc cầu sang sét trong mây tro núi lửa.
+  - *Hô hấp*: bài một w2 ôn "hà hơi vào kính lạnh, kính bị mờ". *Não bộ và giác quan*: bài hai w2 ôn "da gửi tin về não".
+  - *Đá và đất* (Discoverer #6): bài năm nối bài 6 *Đá bị bào mòn theo thời gian* bằng một ví dụ (mưa cũng bào mòn đất từ từ), không dùng chữ "phong hoá", "xói mòn". Đề xuất cho người soạn #6 ở mục "Đề xuất" dưới đây.
+  - *Âm thanh quanh ta* (Discoverer #13) bài 4 *To và nhỏ, gần và xa: tiếng sấm*: ý "thấy chớp trước, nghe sấm sau" dạy ở đó. Bài hai chủ đề này chỉ có một câu về sấm (ô "Tia sét", ví dụ ba); không câu nào nói khoảng cách, thời gian giữa chớp và sấm (bản rà 20/11 mục 8.2 ý 2).
+  - *Ánh sáng, bóng và cầu vồng* (Discoverer #12) bài 2 *Nguồn sáng trong tự nhiên*: bài hai chỉ nói sét loé ánh sáng rất chói, không dạy nguồn sáng.
+  - *Nước đổi dạng* (Discoverer #9): bay hơi, ngưng tụ, mây hình thành ra sao, nhiệt kế (bài 4, nhận từ bài hai cũ). Chủ đề này không dạy.
+  - *Sông, hồ và vòng tuần hoàn nước* (Discoverer #10): vòng tuần hoàn nước; an toàn gần nước là ô "Cùng người lớn" ở bài 2, 4 của chủ đề đó.
+  - *Cây sống thế nào?* (Discoverer #11) bài 1 *Rễ hút nước*: bài năm chỉ dạy rễ giữ đất.
+  - *Bảo vệ thiên nhiên* (Discoverer #14): phá rừng, biến đổi khí hậu không nói ở đây.
 
 **Tên gọi thống nhất cả chủ đề** (nháp AI). Đổi một tên thì đổi đồng bộ năm bài và file này.
 
@@ -145,176 +172,193 @@ note: Sau mưa to, trẻ hay lội nước ngập trên đường, trong ngõ. S
 | trời nắng · trời mưa · trời có gió · trời nhiều mây | sunny · rainy · windy · cloudy | trời nắng · trời mưa · trời có gió · trời nhiều mây | Nhãn ô Học bài một. |
 | gió | wind | gió | "Gió là không khí đang chuyển động." Không nói "luồng khí". |
 | mây · đám mây | cloud, clouds | mây; đám mây | "Mây gồm rất nhiều giọt nước nhỏ li ti." |
-| vũng nước | puddle | vũng nước; vũng nước mưa | |
-| bóng cây | shadow | bóng cây | |
-| nhiệt kế | thermometer | nhiệt kế | Nhiệt kế đo không khí, không phải cặp nhiệt độ đo sốt. |
-| nhiệt độ | temperature | nhiệt độ | Đơn vị "độ"; chữ cho trẻ không viết ký hiệu độ C. |
-| ống đo mưa | rain gauge | ống đo mưa | [CẦN KIỂM] tên gọi trong sách (vũ kế, thùng đo mưa). |
-| ống gió | windsock | ống gió | [CẦN KIỂM] tên gọi (ống gió, túi gió). Từ `extra`. |
-| đo | measure | đo | |
-| bão · bão lớn | storm · typhoon | bão · bão lớn | "Typhoon" là từ `extra` bài ba. [CẦN KIỂM] dịch "typhoon" là "bão lớn" hay "bão nhiệt đới". |
-| mùa mưa · mùa khô · mùa mưa bão | rainy season · dry season · storm season | mùa mưa · mùa khô · mùa mưa bão | Miền Bắc có bốn mùa; chữ cho trẻ chỉ nói mùa mưa, mùa khô khi nói về bão lũ [CẦN KIỂM]. |
-| mắt bão | the eye (of a storm) | mắt bão | |
-| dự báo thời tiết · người dự báo | forecast · forecasters | dự báo thời tiết · các cô chú dự báo thời tiết | |
-| cảnh báo | warning | cảnh báo; tin cảnh báo bão | |
-| loa phát thanh | village loudspeaker | loa phát thanh làng | Bài ba q3. Rà chữ tester 11/11 (N3): bỏ chữ "của" để bốn nhãn câu q3 dài bằng nhau. |
-| lũ lụt · nước lũ · dâng lũ | flood · flood water · flood (động từ) | lũ lụt · nước lũ · dâng lũ | Chữ cho trẻ dùng "lũ lụt" cho hiện tượng, "nước lũ" cho nước. Không dùng "ngập úng". |
-| hạn hán | drought | hạn hán | Nghe thử giọng EN đọc "drought". |
+| giông · cơn giông · mây giông | thunderstorm · storm cloud | giông; cơn giông; mây giông | Viết "giông", không viết "dông". Từ core bài hai. |
+| sét · tia sét | lightning | sét; tia sét | Không dùng "chớp" cho tia sét (chữ "chớp" để dành #13 bài 4). |
+| sấm · tiếng sấm | thunder | tiếng sấm | Đúng một câu, ở bài hai (ô "Tia sét"). |
+| tia lửa điện | spark | tia lửa điện | Từ core bài hai. So sánh: "tia lửa lách tách ở áo len". |
+| điện | electricity | điện | Không nói "điện tích", "tĩnh điện" trong chữ cho trẻ. |
+| băng · hạt băng | ice · bits of ice | băng; hạt băng | Không gọi "đá" cho ice (trùng *Đá và đất*), trừ "nước đá" ở câu w3 bài hai (đúng nhãn của *Núi lửa*). |
+| mưa đá | hail · hailstones | mưa đá; hạt mưa đá | |
+| bão | typhoon | bão | Từ core bài ba. EN bài ba dùng "typhoon"; "storm" chỉ còn trong cụm chung ("storm cloud", "spinning storm"). [CẦN KIỂM] dịch "typhoon" là "bão" hay "bão nhiệt đới". |
+| tên gọi khác của bão | hurricane · cyclone | giữ tên tiếng Anh trong chuỗi VI | G5, bài ba. Nghe thử giọng VI. |
+| mắt bão | eye | mắt bão | Từ core bài ba. |
+| xoay tròn · gió xoáy | spin · spinning wind | xoay tròn; gió xoáy | Từ core bài ba. |
+| lặng gió | calm | lặng gió; yên lặng | |
+| biển ấm · đất liền | warm sea · land | biển ấm, vùng biển ấm · đất liền | |
+| người dự báo | forecasters | người dự báo thời tiết | Một câu ở bài ba (ô "Biển ấm"). |
+| lũ lụt · nước lũ · dâng lũ | flood · flood water · flood (động từ) | lũ lụt · nước lũ · dâng lũ | Không dùng "ngập úng". |
+| hạn hán | drought | hạn hán | |
 | dâng lên | rise | dâng lên | |
 | trữ nước · chum | store water · jar | trữ nước · chum | |
 | cây trồng | crops | cây trồng | |
-| dây điện | power line, power lines | dây điện; dây điện bị đứt | |
-| đèn pin | torch | đèn pin | Tiếng Anh kiểu Anh: "torch" (không "flashlight"). |
-| người lớn | grown-ups | người lớn | |
-| chỗ khô ráo | dry ground | chỗ khô ráo | Bài năm dùng "dry ground" ở cả ô Nước lũ và món kệ "Stay on dry ground" (rà chữ tester 11/11, N4 sửa ví dụ ô Nước lũ cho khớp). Không dùng "high ground" · "chỗ cao" ở bài năm: "lên chỗ cao" khi lũ là việc sơ tán do người lớn quyết, việc bé làm được là đứng ở chỗ khô ráo, tránh xa nước; "chỗ cao" để riêng cho lời khuyên sóng thần của *Bề mặt Trái Đất*, để bé khỏi lẫn hai tình huống. [CẦN KIỂM] cách nói này với chuyên môn phòng chống thiên tai. |
+| sạt lở đất | landslide | sạt lở đất; sạt lở | Từ core bài năm. |
+| lũ quét | flash flood | lũ quét | Từ core bài năm. "Nhanh hơn lũ sông rất nhiều." |
+| rễ cây | root, roots | rễ cây; rễ | Từ core bài năm: rễ giữ đất. |
+| sườn dốc · sườn đồi · đồi trọc | slope · hillside · bare hill | sườn dốc · sườn đồi · đồi trọc | |
+| bùn | mud | bùn | |
+| dây điện | power line, power lines | dây điện; dây điện bị đứt | Ô "Cùng người lớn" bài bốn. |
+| đèn pin | torch | đèn pin | Tiếng Anh kiểu Anh: "torch". Ô "Cùng người lớn" bài ba. |
+| người lớn · cùng người lớn | grown-up · With grown-ups | người lớn · Cùng người lớn | Nhãn ô an toàn bài hai tới năm (SK-063). |
+| chỗ khô ráo | dry ground | chỗ khô ráo | Không dùng "high ground" · "chỗ cao" cho lũ (việc sơ tán do người lớn quyết; "chỗ cao" để riêng cho sóng thần ở *Bề mặt Trái Đất*). [CẦN KIỂM] với chuyên môn phòng chống thiên tai. |
 | đồng bằng sông Cửu Long | Mekong Delta | đồng bằng sông Cửu Long | Thẻ thưởng bài bốn. |
 
-- **Chuỗi EN không có dấu tiếng Việt** (rút kinh nghiệm SK-037 N9): "Mekong Delta". (Bài ba đã bỏ lựa chọn "Tet" khi sửa theo rà chữ tester 11/11, N7.)
-- **Chính tả Anh:** colour, grey, torch. Không có từ chính tả Mỹ.
-- **Đọc bằng máy:** nghe thử giọng EN đọc thermometer, gauge, windsock, drought, typhoon, "TV"; giọng VI đọc "ti vi". Chuỗi VI không có chữ số, không có ký hiệu, không có dấu "—" hay "…".
+- Tên dụng cụ đo (nhiệt kế, ống đo mưa, ống gió), "loa phát thanh làng", "cảnh báo" chỉ còn ở bài lưu kho `do-thoi-tiet`, `an-toan-khi-co-bao-lu` và bản cũ của bài ba; bảng không giữ nữa.
+- **Chuỗi EN không có dấu tiếng Việt:** "Mekong Delta", "Son Tinh", "Vietnam".
+- **Chính tả Anh:** colour, grey, torch.
+- **Đọc bằng máy:** nghe thử giọng EN đọc thunderstorm, typhoon, hurricane, cyclone, drought, Venezuela, Himalayas, Vetiver, Son Tinh; giọng VI đọc "hurricane", "cyclone", "typhoon" (chuỗi VI bài ba), "Vê-nê-xu-ê-la", "Ô-xtrây-li-a", "Hi-ma-lay-a", "Pê-ru". Chuỗi VI không có chữ số, ký hiệu, dấu "—" hay "…".
 
 **Quy ước hình cả chủ đề** (theo TEMPLATE mục A "Hình", SK-033; nháp AI)
 
-1. **Chỗ nào cũng có hình:** mọi câu Khởi động và Quiz ở cấp câu, mọi `#### option`, mọi `#### bank`, mọi `#### item`, mọi `#### group` ở phần Học, mọi từ vựng, mọi thẻ thưởng.
-2. **Một câu, một kệ Chơi chỉ một loại hình** (rút kinh nghiệm SK-036, SK-037). Món nào chỉ vẽ được thì cả câu, cả kệ vẽ. Đã tính trước:
-   - Dụng cụ đo (nhiệt kế, ống đo mưa) luôn có số trên vạch chia, mà hình không được có chữ số, nên vẽ. Vì vậy kệ Chơi bài hai và các câu có dụng cụ đo ở bài hai, ba là hình vẽ.
-   - Cảnh có trẻ làm việc an toàn hay chưa an toàn (bài năm) là hình vẽ, như kệ Chơi *Động đất và sóng thần*. Cả kệ Chơi và mọi lựa chọn bài năm là hình vẽ.
-   - Kệ Chơi bài ba, bài bốn: món bẫy dùng lại hình vẽ của *Bề mặt Trái Đất*, *Khủng long*, và các cảnh bão, lũ, hạn hán khó có ảnh không người, nên cả kệ vẽ.
-   - Bài một: theo hình designer làm 11/11, kệ Chơi, các lựa chọn câu q1, q2, q3 và hình câu q4 cũng là hình vẽ (không có ảnh hợp lệ cho đèn bàn, áo trên dây phơi, khói mái bếp, bông, chum, chậu cây, áo ướt). Ảnh chụp còn ở ô Học, câu q4 và vài hình câu hỏi. Bài bốn: ô Lũ lụt, câu q1 và thẻ thưởng là hình vẽ (ảnh lũ Việt Nam có biển chữ hoặc có người gặp nạn).
-   - Hình câu hỏi (cấp câu) không cần cùng loại với lựa chọn (như các chủ đề trước).
-3. **Người trong hình:** không có người nhận ra mặt. Trẻ (Mai, Nam, Lan) chỉ vẽ từ phía sau, không vẽ nét mặt. Ảnh chụp có người thì người ở rất xa.
-4. **Bão lũ không gây sợ:** không có người bị thương, không có xác người hay con vật, không có nhà sập, mái tốc, cây đổ đè nhà, xe bị cuốn, người dưới nước sâu. Nhà cửa luôn nguyên vẹn, cửa đóng kín. Không dùng ảnh một trận bão lũ có thật có người gặp nạn. Dây điện đứt không có tia lửa, không có ai chạm vào.
-5. **Không có bản đồ Việt Nam** (SK-038, chờ Duy chốt bản đồ nhà nước). Ảnh vệ tinh cơn bão chỉ thấy mây và biển, không thấy đất liền (dùng lại ảnh cơn bão Nam Đại Tây Dương của *Khủng long*). Màn hình ti vi dự báo chỉ có hình xoáy mây trên biển, không có bản đồ. Tranh "Mưa ở nơi xa" là phong cảnh, không phải bản đồ, không có tên nơi chốn.
-6. **Không có chữ trong hình,** kể cả chữ số trên nhiệt kế, ống đo mưa, đồng hồ; nhãn hiệu trên quạt, đèn, bồn nước, phích; chữ trên sách, áo; biển báo.
+1. **Chỗ nào cũng có hình:** mọi câu Khởi động và Quiz ở cấp câu, mọi `#### option`, mọi `#### bank`, mọi `#### item`, mọi `#### group` ở phần Học, mọi từ vựng, mọi thẻ thưởng. Ảnh thật CC0, PD, PDM, CC BY có ghi công; không AI, không Pinterest; mở trang gốc kiểm (SK-063 mục E).
+2. **Một câu, một kệ Chơi chỉ một loại hình** (rút kinh nghiệm SK-036, SK-037):
+   - kệ Chơi bài một, bài bốn: hình vẽ (như SK-038);
+   - kệ Chơi bài hai, bài ba, bài năm (SK-063): ảnh chụp (mây giông, sét, mưa đá, biển, sa mạc, sườn đồi, rễ cây đều có ảnh hợp lệ);
+   - câu q4 bài hai và câu q4 bài ba: các bản vẽ của một cảnh, như câu q4 bài bốn;
+   - hình câu hỏi (cấp câu) không cần cùng loại với lựa chọn.
+3. **Người trong hình:** không có người nhận ra mặt. Trẻ chỉ vẽ từ phía sau, không vẽ nét mặt. Ô "Cùng người lớn" (bài hai tới năm) là hình vẽ có trẻ đi cùng người lớn; bài ba, bài bốn dùng lại hình vẽ của bài lưu kho `an-toan-khi-co-bao-lu` (`explore_inside`, `tray_dry`). Ảnh chụp có người thì người ở rất xa.
+4. **Thiên tai không gây sợ:** không có người bị thương, bị sét đánh, xác người hay con vật, nhà sập, mái tốc, cây đổ đè nhà, xe bị cuốn, người dưới nước sâu, cây hay nhà đang cháy. Ảnh sét, lũ quét, sạt lở chụp từ rất xa, không có nhà, người. Không dùng ảnh một trận bão, lũ, sạt lở có thật có người gặp nạn. Dây điện đứt không có tia lửa, không ai chạm vào.
+5. **Không có bản đồ** (SK-038, chờ Duy chốt bản đồ nhà nước): ảnh vệ tinh cơn bão chỉ thấy mây và biển, không thấy đất liền. Tranh "Mưa ở nơi xa" (bài bốn), tranh câu q4 và hình `explore_land` (bài ba) là phong cảnh vẽ nghiêng, không phải bản đồ, không có tên nơi chốn.
+6. **Không có chữ trong hình,** kể cả dấu bản quyền in trên ảnh sét, biển chỉ dẫn, cọc đo có số ở ảnh công viên, logo trên tháp ăng-ten.
 7. **Không lộ đáp án:**
-   - hình câu hỏi tả tình huống, không tả đáp án hay bằng chứng của gợi ý (ví dụ câu q6 bài bốn không vẽ núi có mây đen; câu w1 bài bốn không dùng ảnh bão trên biển vì đáp án là "biển");
+   - hình câu hỏi tả tình huống, không tả đáp án hay bằng chứng của gợi ý;
    - các lựa chọn cùng kiểu hình, cùng khung; không để đáp án đúng là hình duy nhất bé đã thấy ở màn Học hay màn Chơi trong khi lựa chọn sai là hình mới;
-   - một hình không mang hai vai trái nhau trong một bài (đúng ở chỗ này, sai cho cùng ý ở chỗ khác); hai câu trong một bài không dùng chung một hình với cùng vai, để bé không trả lời bằng trí nhớ câu trước;
-   - nhãn lựa chọn trong một câu cùng dạng câu, cùng số vế, cùng số ít hay số nhiều; nhãn không chỉ phân biệt bằng màu (bài hai q4 gọi ống theo vị trí trong hình: trái, giữa, phải).
-8. **Dùng lại hình:** brief "Dùng lại hình `key` ở bài `chủ-đề/slug`.", luôn trỏ thẳng hình gốc, chép từ khoá của chỗ gốc khi có; `alt` chép của chỗ gốc. Một vật dùng một ảnh; trừ khi kệ hay câu phải toàn hình vẽ mà ảnh gốc là ảnh chụp (ví dụ cánh diều bài một vẽ lại thay ảnh diều của *Hô hấp*; ruộng lúa bài bốn q1 dùng hình vẽ của *Hô hấp* thay ảnh của *Khủng long*), ghi rõ ở dòng `>`.
-9. **Nguồn và giấy phép:** SK-033 (CC0, public domain, PDM, CC BY). Ảnh vệ tinh NASA lấy bản trên Commons, không kèm logo.
+   - một hình không mang hai vai trái nhau trong một bài; hai câu trong một bài không dùng chung một hình với cùng vai;
+   - nhãn lựa chọn trong một câu cùng dạng câu, cùng số vế, cùng số ít hay số nhiều.
+8. **Dùng lại hình:** brief "Dùng lại hình `key` ở bài `chủ-đề/slug`.", luôn trỏ thẳng hình gốc (content-cli chỉ đi một bước sang file khác), chép từ khoá và `alt` của chỗ gốc. `same_as` không sang nhóm tuổi khác: ảnh đom đóm bài hai (đã có ở Explorer) thì designer chép mục.
+9. **Mục cũ trong file chọn ảnh** (SK-063): bài ba không còn các chỗ `tray_dark`, `tray_leaves`, `tray_bend`, `explore_forecast`, `q4_storm`, nhưng bài một và bài lưu kho `an-toan-khi-co-bao-lu` còn `same_as` tới; không xoá các mục đó trong `mua-mua-bao.json` (hoặc chuyển mục `own` sang bài đang trỏ tới). Chi tiết ở Ghi chú cho hoạ sĩ bài ba.
 
-**Hình dùng chung** (mỗi hình chỉ tìm một lần; chỗ khác ghi "Dùng lại hình …")
+**Hình dùng chung** (mỗi hình chỉ tìm một lần; chỗ khác ghi "Dùng lại hình …"). Chỉ ghi hình dùng ở từ hai bài trở lên.
 
 | Hình gốc | Loại | Dùng ở |
 | --- | --- | --- |
-| `be-mat-trai-dat/nui-lua` `q3_sun`: Mặt Trời chói trên trời xanh | ảnh | 1 (`explore_sunny`, q4_sunny, từ `weather`); 2 (câu q1, thẻ q2_sun, từ `temperature`); 4 (thẻ q2_sun, câu q3) |
-| `be-mat-trai-dat/nui-lua` `q1_rain`: mưa to trên nhà gỗ | ảnh | 1 (câu w1, `explore_rainy`, q4_rainy); 2 (thẻ q2_rain); 4 (câu w3, thẻ q2_rain); 5 (câu w1) |
-| `ho-hap/vi-sao-ta-phai-tho` `w1`: lúa nghiêng theo gió | ảnh | 1 (`explore_windy`, từ `wind`); 2 (thẻ q2_wind); 3 (câu w1); 4 (thẻ q2_wind) |
-| `ho-hap/vi-sao-ta-phai-tho` `q5`, `q5_clear`, `q5_foggy`, `q5_dusty`: Mai bên cửa kính lạnh, ba ô kính | hình vẽ | 1 (câu w2) |
-| `ho-hap/giu-phoi-khoe` `q1_hat`, `q1_raincoat`: mũ vải, áo mưa trên bàn gỗ | hình vẽ | 1 (câu w1) |
-| `ho-hap/giu-phoi-khoe` `tray_rice`: ruộng lúa xanh (hình vẽ) | hình vẽ | 4 (q1_green; theo hình designer 11/11) |
-| `ho-hap/tho-khi-chay-nhay` `explore_faster`: các bạn nhỏ chơi lúc hoàng hôn | ảnh | 2 (câu q6) |
-| `nao-bo-va-giac-quan/day-than-kinh-truyen-tin` `q3_rain`: giọt mưa trên cánh tay | hình vẽ | 2 (câu w2) |
-| `be-mat-trai-dat/dat-va-nuoc-tren-trai-dat` `q2_cloud`: đám mây trắng | ảnh | 1 (thẻ thưởng) |
-| `be-mat-trai-dat/dat-va-nuoc-tren-trai-dat` `tray_sea`, `tray_mountain`, `tray_forest`, `tray_lake`, `tray_pond`, `tray_river` | ảnh | 3 (câu w2: biển); 4 (câu w1: biển, núi, rừng; w2, q1, q5) |
-| `be-mat-trai-dat/cac-chau-luc-va-dai-duong` `w1_sky`: bầu trời xanh | ảnh | 1 (câu q1); 2 (câu q3); 3 (câu q5) |
-| `be-mat-trai-dat/dong-dat-va-song-than` `q1_shake`, `q4_lava`: cốc nước rung, dung nham | hình vẽ | 3 (kệ Chơi) |
-| `be-mat-trai-dat/dong-dat-va-song-than` `q1_rain`: mưa to trên nhà mái ngói | hình vẽ | 3 (kệ Chơi `tray_pour`, thẻ q2_rain) |
-| `be-mat-trai-dat/dong-dat-va-song-than` `q2`: đất khô nứt nẻ | ảnh | 4 (`explore_drought`, từ `drought`) |
-| `be-mat-trai-dat/dong-dat-va-song-than` `tray_window`, `q3`: bạn nhỏ cạnh cửa kính, lớp học | hình vẽ, ảnh | 5 (món bẫy `tray_window`; câu w3) |
-| `khung-long/vi-sao-khung-long-bien-mat` `q1_storm`: cơn bão nhìn từ vũ trụ | ảnh | 3 (`explore_season`, câu q2, từ `typhoon`); 5 (câu q2) |
-| `khung-long/vi-sao-khung-long-bien-mat` `q2_sun`: Mặt Trời (hình vẽ) | hình vẽ | 3 (kệ Chơi) |
-| `khung-long/trai-dat-rat-lau-ve-truoc` `q2_rice`: ruộng lúa xanh | ảnh | 4 (từ `crop`) |
-| `nang-mua-gio-may/explore_cloudy` (ảnh); `tray_puddle`, `tray_shadow`, `tray_kite`, `tray_bending` (hình vẽ) | ảnh, hình vẽ | 1 (trong bài); 2 (câu w1); 3 (câu w3); 4 (câu w2, `explore_cloudy`; rà chữ tester 11/11, n11) |
-| `do-thoi-tiet/explore_thermometer`, `explore_rain_gauge`, `explore_windsock`, `tray_umbrella`, `tray_fan` | hình vẽ | 1 (kệ Chơi `tray_fan`); 2 (trong bài); 3 (câu w1, q3); 5 (câu w1: ba hình dụng cụ) |
-| `nao-bo-va-giac-quan/nao-dieu-khien-co-the` `tray_clock`: đồng hồ treo tường không chữ số | hình vẽ | 3 (w1_clock); bài 2 q3_clock đã bỏ 15/11 (SK-047) |
-| `mua-mua-bao/explore_storm`, `explore_forecast`, `tray_bend`, `tray_leaves`, `tray_dark`, `q3`, `q4_storm` | hình vẽ | 1 (câu q3, `tray_dark`); 3 (trong bài); 4 (câu w1); 5 (Học, kệ Chơi, câu q1, q2, q3, q4, q5) |
-| `lu-lut-va-han-han/q6` | hình vẽ | 4 (trong bài); 5 (câu w2) |
+| `be-mat-trai-dat/nui-lua` `q3_sun`: Mặt Trời chói | ảnh | 1 (`explore_sunny`, q4, từ weather); 2 (kệ `tray_sun`); 4 (q3); 5 (q1_sun) |
+| `be-mat-trai-dat/nui-lua` `q1_rain`: mưa to trên nhà gỗ | ảnh | 1 (w1, `explore_rainy`, q4); 2 (kệ, thẻ q2_rain); 3 (q3_rain); 4 (w3, q2); 5 (hình câu w3) |
+| `be-mat-trai-dat/nui-lua` `q1`, `q1_ice`, `q4_slope`, `q3_fire`, `q4_ash`, `w3` | ảnh | 2 (w3); 3 (q3_lava, q3_ash); 5 (q3_beach) |
+| `be-mat-trai-dat/dat-va-nuoc-tren-trai-dat` `tray_sea`, `tray_mountain`, `tray_forest`, `tray_island`, `tray_lake`, `tray_pond`, `tray_river`, `tray_stream`, `explore_land` | ảnh | 2 (q3_peak); 3 (w2, kệ, q1); 4 (w1, w2, q1, q5); 5 (w3, kệ, q3, q4, q5) |
+| `be-mat-trai-dat/cac-chau-luc-va-dai-duong` `w1_sky` | ảnh | 1 (q1); 2 (hình câu q1) |
+| `be-mat-trai-dat/dong-dat-va-song-than` `q2`: đất khô nứt nẻ | ảnh | 4 (`explore_drought`, từ drought); 5 (thẻ q2_drought) |
+| `khung-long/vi-sao-khung-long-bien-mat` `q1_storm`: cơn bão nhìn từ vũ trụ | ảnh | 3 (`explore_season`, kệ, thẻ q2_typhoon, từ spin); 5 (kệ `tray_typhoon`, hình câu q2) |
+| `khung-long/trai-dat-rat-lau-ve-truoc` `q2_rice` | ảnh | 4 (từ crop); 5 (q3_field) |
+| `ho-hap/vi-sao-ta-phai-tho` `w1`: lúa nghiêng theo gió | ảnh | 1 (`explore_windy`, từ wind); 3 (thẻ q2_breeze); 5 (q1_wind) |
+| `nao-bo-va-giac-quan/day-than-kinh-truyen-tin` `q3_rain` | hình vẽ | 2 (w2) |
+| `nang-mua-gio-may` `explore_cloudy`, `tray_bending` | ảnh, hình vẽ | 2 (w1); 3 (w3); 4 (w2) |
+| `giong-sam-va-set` `explore_cloud`, `q3_tree`, `q3_bush`, `q3_flowers`, `tray_dark_base` | ảnh | 2 (trong bài); 3 (w1, thẻ q2_thunderstorm); 5 (hình câu q3) |
+| `mua-mua-bao` `explore_storm` | hình vẽ | 3 (trong bài); 4 (thẻ q2_storm); 5 (hình câu w2) |
+| `mua-mua-bao` `q6`: sân lặng gió qua cửa kính | hình vẽ | 3 (q6, từ calm); 4 (hình câu w1) |
+| `mua-mua-bao` `tray_dark` (mục cũ, xem Quy ước mục chín) | hình vẽ | 1 (thẻ q2_clouds, hình câu q3) |
+| `lu-lut-va-han-han` `q6`: sông nâu ngày nắng | hình vẽ | 4 (trong bài); 5 (hình câu w1) |
+| `an-toan-khi-co-bao-lu` (lưu kho) `explore_inside`, `tray_dry` | hình vẽ | 3 (ô Cùng người lớn); 4 (ô Cùng người lớn) |
+| `do-thoi-tiet` (lưu kho) `tray_fan` | hình vẽ | 1 (kệ Chơi) |
 
-**Đáp án Đúng/Sai** (rút kinh nghiệm SK-031 N1: không theo một kiểu; đã đối chiếu `answer` của năm bài)
+**Đáp án Đúng/Sai** (đã đối chiếu `answer` của năm bài sau SK-063)
 
 | Bài | Câu `true_false` | Đáp án |
 | --- | --- | --- |
 | 1 | q5 "A kite needs wind to fly high." | Đúng |
 | 1 | q6 `trees_make_wind` | Sai |
+| 2 | w1 "Clouds are made of smoke." (ôn bài một) | Sai |
 | 2 | w2 "Nerves carry a message from your skin to your brain." (ôn *Não bộ*) | Đúng |
-| 2 | q5 "A rain gauge works well under a big tree." | Sai |
-| 2 | q6 `feel_tells_temperature` | Sai |
+| 2 | q5 "Lightning is fire falling from the sky." | Sai |
+| 2 | q6 `lightning_never_strikes_twice` | Đúng |
 | 3 | w2 "An earthquake under the sea can make a tsunami." (ôn *Động đất và sóng thần*) | Đúng |
 | 3 | w3 "Trees make the wind by waving their branches." (ôn bài một) | Sai |
-| 3 | q5 "A blue sky today means tomorrow will be sunny, too." | Sai |
-| 3 | q6 `calm_means_storm_over` | Đúng |
+| 3 | q5 "Hurricanes and typhoons are the same kind of storm." | Đúng |
+| 3 | q6 `calm_means_storm_over` | Sai |
 | 4 | w3 "Rain is water that falls from clouds." (ôn bài một) | Đúng |
 | 4 | q5 "A lake full of water is a flood." | Sai |
 | 4 | q6 `flood_only_where_it_rains` | Đúng |
-| 5 | w2 "A river can only flood when it rains right here." (ôn bài bốn) | Sai |
-| 5 | w3 "In an earthquake, stay away from windows." (ôn *Động đất và sóng thần*) | Đúng |
-| 5 | q5 "Storm wind is air that moves very fast." | Đúng |
-| 5 | q6 `shallow_floodwater_safe` | Sai |
+| 5 | w1 "A river can only flood when it rains right here." (ôn bài bốn) | Sai |
+| 5 | w2 "Over land, a typhoon slowly gets weaker." (ôn bài ba) | Đúng |
+| 5 | q5 "A flash flood can rush down on a sunny day." | Đúng |
+| 5 | q6 `trees_make_hills_slide` | Sai |
 
-Tám câu Đúng, tám câu Sai. Câu sáu là Sai, Sai, Đúng, Đúng, Sai. Mỗi bài có cả Đúng lẫn Sai. Hai câu sáu Na nói đúng có hai kiểu khác nhau (bài ba: Na thận trọng; bài bốn: Na lập luận từ dấu hiệu), để bé không học mẹo "Na cẩn thận thì Na đúng". Câu `true_false` thêm sau này thì giữ cân bằng này.
+Chín câu Đúng, tám câu Sai. Câu sáu là Sai, Đúng, Sai, Đúng, Sai. Mỗi bài có cả Đúng lẫn Sai. Hai câu sáu Na nói đúng có hai kiểu khác nhau (bài hai: Na lập luận từ quy luật; bài bốn: Na lập luận từ dấu hiệu); ba câu Na chưa đúng cũng ba kiểu (đảo nhân quả, kết luận vội từ điều thấy trước mắt, lập luận theo sức nặng). Câu `true_false` thêm sau này thì giữ cân bằng này.
 
-**Vị trí đáp án đúng:** hết hiệu lực 15/11 (SK-047, app xáo lựa chọn và kho thẻ từ). Bảng cân vị trí bằng tay đã bỏ.
+**Vị trí đáp án đúng:** hết hiệu lực 15/11 (SK-047, app xáo lựa chọn và kho thẻ từ).
 
-**Câu `multi_choice` (SK-047, 15/11):** trong chủ đề, không số đáp án đúng nào chiếm quá một nửa số câu MC. Năm câu q3: bài 1 hai đúng, bài 2 ba đúng, bài 3 ba đúng, bài 4 hai đúng, bài 5 một đúng.
+**Câu `multi_choice` (SK-047):** không số đáp án đúng nào chiếm quá một nửa số câu MC. Năm câu q3: bài 1 hai đúng, bài 2 ba đúng, bài 3 ba đúng, bài 4 hai đúng, bài 5 một đúng.
 
-**Câu Từ mới (SK-047, 15/11):** câu `fill_blank_bank` ở Quiz điền một từ `tier: core` của chính bài: bài 1 "clouds", bài 2 "rain gauge", bài 3 "storm", bài 4 "drought", bài 5 "warning". Luật "không hình nào vừa đúng vừa sai" vẫn giữ: thẻ sai dùng lại hình đã là lựa chọn sai ở câu khác (cái ô, phích nước ở bài 2) hoặc món bẫy của kệ.
+**Câu Từ mới (SK-047):** câu `fill_blank_bank` ở Quiz điền một từ `tier: core` của chính bài: bài 1 "clouds", bài 2 "lightning", bài 3 "typhoon", bài 4 "drought", bài 5 "flash flood".
 
-**Khi soạn năm bài** (áp cho cả năm bài; rút kinh nghiệm SK-031, SK-032, SK-033, SK-036, SK-037)
+**Khi soạn năm bài** (rút kinh nghiệm SK-031, SK-032, SK-033, SK-036, SK-037, SK-044, SK-047)
 
-- **Đúng/Sai:** theo bảng trên. Câu đáp án Sai thì giải thích khi đúng không mở đầu bằng "Yes!" · "Đúng rồi!"; giải thích khi sai nói "This is false" · "Câu này sai" hoặc "Na is not right" · "Na chưa đúng". Câu đáp án Đúng thì giải thích khi sai nói "This is true" · "Câu này đúng" hoặc "Na is right" · "Na nói đúng". Câu Đúng/Sai viết dạng khẳng định, tránh "not", "cannot" (tránh phủ định hai lần khi đáp án là Sai). **Phần "This is …" / "Na is …" hết hiệu lực 14/11** (SK-044, ngân sách A2): màn đã chỉ đáp án, nên hai lời giải thích bỏ "Yes!", "This is …", "Na is …", "The answer is …", mỗi lời còn một câu nêu lý do; phía bé chọn nhầm có `feedback_true` hoặc `feedback_false`.
-- **Gợi ý** chỉ chỗ cần nhớ (ô Học nào, trò Chơi nào, bài nào) hoặc cách nghĩ. Không hỏi một câu mà câu trả lời chính là đáp án, không đọc lại các lựa chọn, không nhắc đúng chữ của nhãn đáp án, kể cả chữ VI (ví dụ bài ba q1 không nói "ô Mùa mưa bão" vì đáp án là "mùa mưa").
-- **Lựa chọn:** mục Quy ước hình, mục bảy. Lựa chọn sai có sức hút, nối với misconception hay liên tưởng có thật: quạt bàn "cũng có gió", vòi hoa sen "cũng là nước rơi" (bài một); phích nước nóng, quạt bàn "cũng nói về nóng lạnh", đồng hồ "có kim chỉ hướng" (bài hai); mưa, mây "cũng do bão mang tới" (bài ba q2), "quanh năm" (bài ba q1, ý "bão tới lúc nào cũng được"), nhiệt kế ở nhà (bài ba q3); hồ đầy nước "trông như ngập" (bài bốn); thả diều trước bão vì có gió, tiếng gió và tiếng ếch "báo mưa" (bài năm).
-- **Độ dài nhãn** (rà chữ tester 11/11, N3, n2): trong một câu, nhãn đúng không dài hay ngắn hơn hẳn nhãn sai, kiểm cả bản VI (chữ trẻ Việt nghe), không chỉ bản EN.
-- **Câu sáu:** `instruction` "Challenge: check Na's idea" · "Thử thách: kiểm tra ý của Na"; `labels` "Yes" · "Na đúng", "No" · "Na chưa đúng"; `speaker: na`; DOK ba; gắn key misconception. Ô Học không chứa sẵn lời Na hay kết luận của câu sáu (rút kinh nghiệm SK-036 N2): bé phải tự nối.
-- **Phần Chơi:** `build_tray` ba chỗ, ba nhóm `required`, một nhóm `limit`, tám đến chín món, món nào cũng có hình. `messages.full` "No more room! Tap one to take it off." · "Hết chỗ rồi! Em chạm vào để bỏ ra nhé.". Nhãn `limit` dạng "Not …" · "Không …" (bài hai "Does not measure"), gọi tên loại, không gọi tên món bẫy. `has_limited` nói lý do, không nhắc chạm để bỏ ra. Nhắc thiếu nhóm nói "You still need…" · "Em còn thiếu…". Lời nhắn không gọi tên vật chứa.
+- **Đúng/Sai:** câu khẳng định, tránh "not", "cannot" (tránh phủ định hai lần khi đáp án là Sai). Hai lời giải thích mỗi lời một câu nêu lý do, không "Yes!", "This is …", "Na is …", "The answer is …"; phía bé chọn nhầm có `feedback_true` hoặc `feedback_false`. Câu đáp án Sai và câu sáu: `explanation_correct` đứng một mình được (thẻ ôn "Ý sai → Ý đúng").
+- **Gợi ý** chỉ chỗ cần nhớ hoặc cách nghĩ, không trỏ một ô, một lời Na mà câu của nó là phán quyết; không hỏi câu có hay không; không nhắc đúng chữ của nhãn đáp án, kể cả chữ VI.
+- **Lựa chọn:** mục Quy ước hình, mục bảy. Lựa chọn sai có sức hút, nối với misconception hay liên tưởng có thật: củi cháy (bài hai w3, `volcano_is_fire`), mưa đá và mưa "cũng rơi từ mây giông" (bài hai q2), bụi cây, khu vườn nhỏ đứng cạnh vật cao hơn (bài hai q3), núi "làm bão yếu đi" (bài ba q1), giông và gió nhẹ "cũng có gió" (bài ba q2), dung nham, tro núi lửa (bài ba q3), sạt lở đất "cũng là từ mới" (bài năm q2), sông rộng (bài năm q4).
+- **Độ dài nhãn:** trong một câu, nhãn đúng không dài hay ngắn hơn hẳn nhãn sai, kiểm cả bản VI.
+- **Câu sáu:** `instruction` "Challenge: check Na's idea" · "Thử thách: kiểm tra ý của Na"; `labels` "Yes" · "Na đúng", "No" · "Na chưa đúng"; `speaker: na`; DOK ba; gắn key misconception. Ô Học không chứa sẵn lời Na hay kết luận của câu sáu.
+- **Phần Chơi:** `build_tray` ba chỗ, ba nhóm `required`, một nhóm `limit`, tám đến chín món, món nào cũng có hình. `messages.full` chung. Nhãn `limit` dạng "Not …" · "Không …". `has_limited` nói lý do. Nhắc thiếu nhóm nói "You still need…" · "Em còn thiếu…".
 - **Nhãn nhóm** ở Học và Chơi không có dấu phẩy (app nối tên nhóm bằng dấu phẩy).
-- **Học:** `explore_groups` bốn ô và `word_list` ba từ `core`. Không dùng `sentence_card`.
-- **Format:** chỉ bốn format app 0.1.0 hiện được: `single_choice`, `multi_choice`, `true_false`, `fill_blank_bank`. Không dùng `order_sequence`, `picture_bar_chart`. Ba ống đo mưa ở bài hai là hình vẽ trong câu `single_choice`. Mỗi bài dùng đủ bốn format. DOK từ q1 tới q6: 1, 1, 2, 2, 2, 3.
+- **Học:** `explore_groups` (bốn ô tự nhiên; bài hai tới năm thêm ô thứ năm "Cùng người lớn" trong cùng khối) và `word_list` ba từ `core`. Không dùng `sentence_card` (app 0.1.0 chỉ hiện khối `explore_groups` và `word_list` đầu tiên).
+- **Format:** chỉ bốn format app 0.1.0 hiện được: `single_choice`, `multi_choice`, `true_false`, `fill_blank_bank`. Mỗi bài dùng đủ bốn format. DOK từ q1 tới q6: 1, 1, 2, 2, 2, 3.
 - **Mỗi câu EN tối đa mười từ** (kể cả gợi ý, giải thích, lời nhắn, ví dụ ở Học, nhãn).
 
-**Khởi động** (giãn cách theo syllabus-progression mục 7; DOK một; mọi câu có hình)
+**Khởi động** (giãn cách theo syllabus-progression mục 7; DOK một; mọi câu có hình). SK-063 rà lại mốc của bài hai, ba, bốn, năm.
 
 | Bài | w1 | w2 | w3 |
 | --- | --- | --- | --- |
-| 1 | `prior_knowledge`, `single_choice`: trời mưa thì mặc gì (mũ vải, áo mưa, khăn len) | `ho-hap/vi-sao-ta-phai-tho`, `single_choice`: Mai hà hơi vào kính lạnh thì thấy gì (kính bám bụi, kính trong, kính bị mờ); khoảng một tuần | không có |
-| 2 | `thoi-tiet-va-thien-tai/nang-mua-gio-may`, `single_choice`: dấu hiệu trời vừa mưa (bóng cây, cánh diều, vũng nước); một ngày | `nao-bo-va-giac-quan/day-than-kinh-truyen-tin`, `true_false`: "Nerves carry a message from your skin to your brain." (Đúng; đúng chữ câu của ô Tin về não); khoảng một tuần | không có |
-| 3 | `thoi-tiet-va-thien-tai/do-thoi-tiet`, `single_choice`: dụng cụ nào cho biết hướng gió (ống gió, ống đo mưa, đồng hồ); một ngày | `be-mat-trai-dat/dong-dat-va-song-than`, `true_false`: "An earthquake under the sea can make a tsunami." (Đúng; đúng chữ ý chính ba của bài đó); khoảng một tháng | `thoi-tiet-va-thien-tai/nang-mua-gio-may`, `true_false`: "Trees make the wind by waving their branches." (Sai; hỏi lại misconception bài một); hai, ba ngày |
-| 4 | `thoi-tiet-va-thien-tai/mua-mua-bao`, `fill_blank_bank`: "Many storms come from the {1}." (biển, núi, rừng); một ngày | `be-mat-trai-dat/dat-va-nuoc-tren-trai-dat`, `single_choice`: hình nào là dòng sông (hồ, ao, sông); khoảng một tháng | `thoi-tiet-va-thien-tai/nang-mua-gio-may`, `true_false`: "Rain is water that falls from clouds." (Đúng; đúng chữ câu ô Trời mưa); ba, bốn ngày |
-| 5 | `thoi-tiet-va-thien-tai/do-thoi-tiet`, `single_choice`: dụng cụ nào đo được mưa nhiều hay ít (nhiệt kế treo tường, ống đo mưa, ống gió); khoảng một tuần (rà chữ tester 11/11, n10: trước ôn bài bốn) | `thoi-tiet-va-thien-tai/lu-lut-va-han-han`, `true_false`: "A river can only flood when it rains right here." (Sai; câu "Em nghĩ sao?" của bài một, không gắn key); một ngày | `be-mat-trai-dat/dong-dat-va-song-than`, `true_false`: "In an earthquake, stay away from windows." (Đúng; ví dụ của ô Giữ an toàn); khoảng một tháng |
+| 1 | `prior_knowledge`, `single_choice`: trời mưa thì mặc gì (mũ vải, áo mưa, khăn len) | `ho-hap/vi-sao-ta-phai-tho`, `single_choice`: Mai hà hơi vào kính lạnh thì thấy gì; khoảng một tuần | không có |
+| 2 | `thoi-tiet-va-thien-tai/nang-mua-gio-may`, `true_false`: "Clouds are made of smoke." (Sai); một ngày | `nao-bo-va-giac-quan/day-than-kinh-truyen-tin`, `true_false`: "Nerves carry a message from your skin to your brain." (Đúng); khoảng một tuần | `be-mat-trai-dat/nui-lua`, `single_choice`: núi lửa phun trào thì thứ gì trào ra (đá nóng chảy, nước đá, củi cháy); khoảng một tháng |
+| 3 | `thoi-tiet-va-thien-tai/giong-sam-va-set`, `single_choice`: sét hay đánh vào đâu (cây đứng một mình, bụi cây dưới hàng cây cao, vườn nhỏ giữa những nhà cao); một ngày. *SK-063 trỏ lại, trước là bài lưu kho `do-thoi-tiet`.* | `be-mat-trai-dat/dong-dat-va-song-than`, `true_false`: "An earthquake under the sea can make a tsunami." (Đúng); khoảng một tháng | `thoi-tiet-va-thien-tai/nang-mua-gio-may`, `true_false`: "Trees make the wind by waving their branches." (Sai); hai, ba ngày |
+| 4 | `thoi-tiet-va-thien-tai/mua-mua-bao`, `fill_blank_bank`: "Typhoons start over the warm {1}." (biển, núi, rừng); một ngày. *SK-063 đổi câu theo bài ba mới.* | `be-mat-trai-dat/dat-va-nuoc-tren-trai-dat`, `single_choice`: hình nào là dòng sông (hồ, ao, sông); khoảng một tháng | `thoi-tiet-va-thien-tai/nang-mua-gio-may`, `true_false`: "Rain is water that falls from clouds." (Đúng); ba, bốn ngày |
+| 5 | `thoi-tiet-va-thien-tai/lu-lut-va-han-han`, `true_false`: "A river can only flood when it rains right here." (Sai; câu "Em nghĩ sao?" của bài một); một ngày | `thoi-tiet-va-thien-tai/mua-mua-bao`, `true_false`: "Over land, a typhoon slowly gets weaker." (Đúng); hai ngày | `be-mat-trai-dat/dat-va-nuoc-tren-trai-dat`, `single_choice`: hình nào là ngọn núi (hòn đảo, ngọn núi, khu rừng); khoảng một tháng |
 
-**Câu "Em nghĩ sao?"** (đề xuất schema v1.1 `think_first`, như các chủ đề trước): bài một hỏi "It is sunny here. Can the river flood?" · "Ở đây trời nắng. Sông có thể dâng lũ không?" (Ghi chú cho dev bài một). Bài bốn dạy (câu q6), bài năm hỏi lại ở w2 dạng `true_false`, đáp án Sai.
+- **Mốc "hôm trước":** bài hai tới năm đều có một câu ôn đúng bài liền trước.
+- **Mốc "khoảng một tuần":** chỉ bài một (*Hô hấp*) và bài hai (*Não bộ*) có. Bài ba, bốn, năm có câu ôn bài của chủ đề này cách hai tới bốn ngày, đứng giữa mốc một ngày và một tuần; đổi sang một câu ôn *Hô hấp* hay *Não bộ* thì mất câu hỏi lại `trees_make_wind` (bài ba) hay câu "Em nghĩ sao?" (bài năm). Biên tập giữ; PM chốt nếu muốn đúng ba mốc.
+- **Mốc "khoảng một tháng":** bài hai, ba, bốn, năm ôn *Bề mặt Trái Đất*.
+- Không bài nào có câu Khởi động trỏ bài lưu kho (`do-thoi-tiet`, `an-toan-khi-co-bao-lu`).
 
-**Câu sáu, lời Na** (mỗi câu EN tối đa mười từ)
-- 14/11 (ngân sách A2): lời Na một câu, tối đa mười từ EN và mười hai chữ VI; năm lời dưới đây đã rút, giữ ý và đáp án.
+**Câu "Em nghĩ sao?"** (đề xuất schema v1.1 `think_first`): bài một hỏi "It is sunny here. Can the river flood?" · "Ở đây trời nắng. Sông có thể dâng lũ không?" (Ghi chú cho dev bài một). Bài bốn dạy (câu q6); bài năm hỏi lại ở w1 dạng `true_false` (đáp án Sai) và đưa sang lũ quét ở q5.
+
+**Câu sáu, lời Na** (một câu, tối đa mười từ EN và mười hai chữ VI)
 - Bài một: "The trees are waving, so they make the wind." · "Hàng cây vẫy cành, nên chính cây tạo ra gió." (Na chưa đúng). Hình: hàng cây nghiêng trong gió.
-- Bài hai: "I feel hot after running, so the air got hotter." · "Chạy xong mình thấy nóng, vậy không khí nóng lên rồi." (Na chưa đúng). Hình: các bạn nhỏ chơi lúc hoàng hôn (ảnh của *Hô hấp*).
-- Bài ba: "The wind suddenly stopped, but I will stay inside." · "Gió bỗng lặng hẳn, nhưng mình vẫn ở yên trong nhà." (Na nói đúng). Hình: nhìn qua cửa kính, sân lặng gió.
-- Bài bốn: "It is sunny here, but the river can still flood." · "Ở đây trời nắng, nhưng sông vẫn có thể dâng lũ." (Na nói đúng). Hình: dòng sông nước nâu ngày nắng, không thấy núi.
-- Bài năm: "The flood water is only ankle-deep, so I can play." · "Nước lũ chỉ tới mắt cá chân, nên mình chơi được." (Na chưa đúng). Hình: con ngõ ngập nước nông, không người.
+- Bài hai: "Lightning can hit this tall tree again, like before." · "Sét có thể đánh lại cây cao này, như lần trước." (Na nói đúng). Hình: cây cao đứng một mình có vết sét dọc thân.
+- Bài ba: "The wind has stopped, so the typhoon is over." · "Gió đã lặng rồi, vậy là bão đã qua." (Na chưa đúng). Hình: nhìn qua cửa kính, sân lặng gió.
+- Bài bốn: "It is sunny here, but the river can still flood." · "Ở đây trời nắng, nhưng sông vẫn có thể dâng lũ." (Na nói đúng). Hình: dòng sông nước nâu ngày nắng.
+- Bài năm: "Without heavy trees, this hill will slide less." · "Bỏ bớt cây nặng đi, đồi này sẽ ít sạt hơn." (Na chưa đúng). Hình: đồi dốc phủ rừng trong mưa.
 
-**Thẻ thưởng:** bộ thẻ mới `set: weather`. Cần ios-dev thêm khoá `collectible.set.weather` (đề xuất "Weather cards" · "Thẻ thời tiết"); chưa có thì app hiện tên chung "Thẻ". Mỗi bài một thẻ, số liệu cần kiểm:
+**Thẻ thưởng:** bộ thẻ `set: weather` (cần ios-dev thêm khoá `collectible.set.weather`, đề xuất "Weather cards" · "Thẻ thời tiết"; chưa có thì app hiện tên chung "Thẻ"). Mỗi bài một thẻ, số liệu cần kiểm:
 - bài một: "Big white cloud" · "Đám mây trắng khổng lồ", một đám mây lớn có thể nặng bằng một trăm con voi [CẦN KIỂM];
-- bài hai: "Weather box" · "Lều khí tượng", lều gỗ trắng giữ nhiệt kế trong bóng râm [CẦN KIỂM];
-- bài ba: "Numbered storms" · "Bão được đánh số", ở Việt Nam bão được đánh số theo thứ tự trong năm [CẦN KIỂM];
-- bài bốn: "Floating season" · "Mùa nước nổi", lũ hằng năm ở đồng bằng sông Cửu Long mang cá và phù sa [CẦN KIỂM];
-- bài năm: "Storm kit" · "Túi đồ phòng bão", đèn pin, nước uống, đồ ăn [CẦN KIỂM].
+- bài hai: "Lightning lake" · "Hồ sét", một hồ nước ở Vê-nê-xu-ê-la có nhiều sét nhất thế giới [CẦN KIỂM] (thẻ mới, SK-063);
+- bài ba: "Storm names" · "Tên của bão", mọi cơn bão đều được đặt tên, Việt Nam góp tên như Sơn Tinh [CẦN KIỂM] (giữ key `numbered_storms` và `id`, đổi nội dung theo G5);
+- bài bốn: "Floating season" · "Mùa nước nổi", lũ hằng năm ở đồng bằng sông Cửu Long mang cá và phù sa; ngày xưa lũ sông Nin ở Ai Cập cũng vậy [CẦN KIỂM] (SK-063, bảng G5 của tester: thêm sông Nin đứng cạnh);
+- bài năm: "Vetiver grass" · "Cỏ hương bài", rễ mọc sâu hơn chiều cao một người lớn [CẦN KIỂM] (thẻ mới, SK-063).
+- Thẻ của hai bài lưu kho (`weather_box` "Lều khí tượng", `storm_kit` "Túi đồ phòng bão") còn trong file bài lưu kho; app không hiện bài lưu kho. Câu hỏi cho ios-dev, PM ở mục "Còn mở".
 
-**An toàn và nhạy cảm**
-- **Không gây sợ:** mục Quy ước hình, mục bốn. Chữ cho trẻ không nói số người thương vong, không nêu tên hay năm của một trận bão lũ có thật, không nói "chết", "bị cuốn trôi". Lý do an toàn nói bằng điều bé hiểu được: nước lũ chảy xiết, bẩn, che giấu hố sâu; cây to có thể đổ; cửa kính có thể vỡ khi rung mạnh.
-- **An toàn là việc bé làm được:** nghe lời người lớn và nghe tin tức, cất đồ vào nhà, chuẩn bị đèn pin, ở yên trong nhà, ở phòng phía trong, tránh xa cửa kính, không ra ban công, không trú dưới gốc cây to, tránh xa nước lũ, đứng ở chỗ khô ráo, tránh xa dây điện đứt và báo ngay cho người lớn. Không giao cho bé việc của người lớn (chằng chống nhà, sơ tán, cắt điện).
-- [CẦN KIỂM] Mọi lời khuyên an toàn của bài năm theo khuyến cáo hiện hành của cơ quan phòng chống thiên tai Việt Nam, nhất là: ở phòng phía trong, không ra ban công; không trú dưới gốc cây to; tránh xa nước lũ dù nông; tránh xa dây điện đứt và vũng nước gần đó.
-- **Nến khi mất điện:** không có câu nào chê việc thắp nến (nhiều nhà vẫn dùng). Bài năm chỉ khen chuẩn bị đèn pin.
-- **Giông sét:** chủ đề không dạy sét (khuyến cáo về sét chi tiết, dễ gây sợ). Món bẫy "Trú dưới gốc cây to" chỉ nói lý do cây có thể đổ khi gió mạnh. Đề xuất ở mục Còn mở.
-- **Sạt lở đất, lũ quét ở miền núi:** chưa đưa vào (dễ gây sợ, cần chuyên môn). Đề xuất ở mục Còn mở.
-- **Không chê một vùng hay một nhóm người:** nói "làng ven biển", "đồng bằng sông Cửu Long", không nói tỉnh nào hay bị bão lũ.
+**Cùng người lớn, an toàn và nhạy cảm** (G3; SK-063)
+- **Câu an toàn chỉ ở ô "Cùng người lớn"**, ô thứ năm của khối Học ở bài hai, ba, bốn, năm; không câu Khởi động, Quiz nào hỏi về an toàn. Nội dung chuyển từ bài lưu kho `an-toan-khi-co-bao-lu`:
+  - bài hai (giông sét): vào nhà cùng người lớn, tránh xa cây cao kể cả một hàng cây (tester rà lượt 1, góp ý 3), lên bờ khi đang tắm ao hồ biển, ở trong nhà tới khi giông qua hẳn;
+  - bài ba (bão): ở trong nhà cùng người lớn, giúp cất đồ vào nhà, tránh xa cửa kính, để sẵn đèn pin, tránh xa cây to;
+  - bài bốn (lũ): ở chỗ khô ráo cùng người lớn, tránh xa nước lũ dù nông hay sâu, nước lũ che giấu hố sâu và bẩn, tránh xa dây điện đứt;
+  - bài năm (sạt lở, lũ quét): tránh xa suối và sườn dốc khi mưa lớn, tránh xa nước chảy xiết, thấy đất nứt mới báo người lớn, đi tới nơi người lớn bảo là an toàn, cùng cả nhà nghe tin cảnh báo.
+- **An toàn là việc bé làm được:** không giao cho bé việc của người lớn (chằng chống nhà, sơ tán, cắt điện). Không nói "chết", "bị cuốn trôi", "bị sét đánh", số người thương vong, tên hay năm của một trận bão lũ có thật.
+- [CẦN KIỂM] Mọi lời khuyên ở bốn ô "Cùng người lớn" theo khuyến cáo hiện hành của cơ quan phòng chống thiên tai Việt Nam.
+- **Nến khi mất điện:** không câu nào chê việc thắp nến. Bài ba chỉ nói "để sẵn đèn pin".
+- **Không chê một vùng hay một nhóm người:** nói "miền Trung nước ta", "vùng núi phía bắc nước ta", không nói tỉnh nào hay bị bão lũ, sạt lở.
 
 **Để dành cho chủ đề khác**
-- ***Các thể của vật chất* (Discoverer số mười ba):** bay hơi, ngưng tụ, mây hình thành ra sao, vòng tuần hoàn của nước.
-- ***Đá và đất* (Discoverer số sáu):** mưa và gió làm mòn đá (phong hoá, xói mòn), phù sa.
-- ***Sinh vật và môi trường* (Discoverer số mười sáu):** lũ, nắng nóng, cháy rừng ảnh hưởng tới sinh vật; biến đổi khí hậu.
-- ***Ánh sáng và bóng tối* (Discoverer số mười một):** vì sao trời nắng thì bóng đậm.
-- **Explorer số năm *Thời tiết và các mùa* (thay hai chủ đề mùa cũ từ 17/11):** bốn mùa ở miền Bắc, mùa mưa và mùa khô ở miền Nam, mười hai tháng.
+- *Âm thanh quanh ta* (Discoverer #13) bài 4: thấy chớp trước, nghe sấm sau; tiếng sấm to nhỏ, gần xa.
+- *Ánh sáng, bóng và cầu vồng* (Discoverer #12) bài 2: sét là một nguồn sáng tự nhiên; vì sao trời nắng thì bóng đậm.
+- *Nước đổi dạng* (Discoverer #9): bay hơi, ngưng tụ, mây hình thành ra sao; nhiệt kế (bài 4).
+- *Sông, hồ và vòng tuần hoàn nước* (Discoverer #10): vòng tuần hoàn của nước; an toàn gần nước.
+- *Đá và đất* (Discoverer #6): phong hoá, xói mòn (bài 6), phù sa, các loại đất.
+- *Cây sống thế nào?* (Discoverer #11): rễ hút nước.
+- *Bảo vệ thiên nhiên* (Discoverer #14): con người thay đổi nơi sống (phá rừng). Biến đổi khí hậu để Scientist.
+- Explorer #5 *Thời tiết và các mùa*: bốn mùa ở miền Bắc, mùa mưa và mùa khô ở miền Nam, mười hai tháng.
 
 **Đề xuất cho người khác** (biên tập không sửa vùng này)
-- **PM:** ghi `level` cho `new-weather` (chín điểm, Mức 2; mười điểm, Mức 3 nếu chấm A = 3 hoặc D = 3); xem lại quy tắc "Mức không giảm". Chạy `ids` theo thứ tự ở dòng Trạng thái.
+- **PM:**
+  - chấm lại `level` (mục Frontmatter);
+  - thống nhất nhãn ô an toàn trong cả đợt SK-063: chủ đề này dùng "With grown-ups" · "Cùng người lớn" làm nhóm thứ năm của khối `explore`; *Bề mặt Trái Đất* bài 5 (người soạn khác) nên dùng cùng nhãn, cùng cách;
+  - xét kệ Chơi bài bốn (nhóm "Trữ nước", bẫy "Không giữ nước": vòi nước chảy mãi, ống rò, xịt nước ra đường) có phải "lối sống" theo G3 không; bản rà 20/11 chấm bài bốn Đạt nên đợt này không đổi.
+- **Người soạn *Đá và đất* (SK-063):** câu w1 của bài 6 *Đá bị bào mòn theo thời gian* đang trỏ bài lưu kho `da-dung-lam-gi`; một lựa chọn là trỏ `thoi-tiet-va-thien-tai/sat-lo-dat-va-lu-quet` (cách khoảng một tuần), ví dụ câu Đúng/Sai "Tree roots hold the soil together." (ý chính ba bài năm), để bài 6 nối với sạt lở như bảng A của SK-063. Bài năm cần có id trước.
+- **designer (SK-063 mục E):** danh sách hình ở Ghi chú cho hoạ sĩ của bài hai, ba, bốn, năm; giữ mục cũ của `mua-mua-bao.json` (Quy ước hình mục chín).
 - **ios-dev:** khoá `collectible.set.weather` "Weather cards" · "Thẻ thời tiết".
-- **designer (SK-038):** khoảng một nửa số hình là hình tự vẽ (dụng cụ đo, cảnh bão lũ, cảnh an toàn có trẻ). Danh sách ở Ghi chú cho hoạ sĩ của từng bài.
-- **dev:** không cần sửa gì. Nếu giọng VI đọc "ti vi" lạ thì thêm dòng vào `READINGS`.
+- **dev:** nghe thử giọng VI đọc "hurricane", "cyclone", "typhoon", "Hi-ma-lay-a", "Vê-nê-xu-ê-la"; lạ thì thêm vào `READINGS`.
 
 **Còn mở** (chờ Duy hoặc PM)
-1. **Mức của chủ đề:** chín điểm, Mức 2 (mục Frontmatter).
-2. **Bộ thẻ:** `set: weather` mới, hay dùng chung `set: earth` (đã có khoá trong app, không cần ios-dev).
-3. **Sét và sạt lở đất:** chưa dạy. Nếu Duy muốn, đề xuất thêm một ô Học "Giông sét" ở bài ba và một món bẫy ở bài năm, có chuyên môn duyệt.
-4. **Tên dụng cụ** "ống đo mưa", "ống gió" (bảng Tên gọi).
+1. **Mức của chủ đề:** chín điểm, Mức 2; có thể lên Mức 3 (mục Frontmatter).
+2. **Bộ thẻ:** `set: weather` mới, hay dùng chung `set: earth`.
+3. **Thẻ của bài lưu kho:** bé đã nhận thẻ "Lều khí tượng", "Túi đồ phòng bão" ở bản chạy thử thì bộ thẻ có còn hiện không.
+4. **Chuỗi VI có tên tiếng Anh** (hurricane, cyclone, typhoon ở bài ba): giữ, vì đó là điều bé học; nếu giọng VI đọc lạ thì viết phiên âm hay thêm `READINGS`.
+5. **Mốc "khoảng một tuần"** ở Khởi động bài ba, bốn, năm (bảng Khởi động).

@@ -351,6 +351,52 @@ describe("SK-047: luật phân bố đáp án MC và câu Từ mới", () => {
     assert.match(warm[0]!.message, /2\/3 câu multi_choice có 2 đáp án đúng; .* Các câu: 02-bai-2 w3, 02-bai-2 q5$/);
   });
 
+  // SK-062: archived content stays in content/, the app does not show it.
+  test("SK-062: bài lưu kho không tính vào multi_choice_correct_spread; chủ đề lưu kho thì không kiểm", () => {
+    // da-va-dat 22/11: 10/19 with archived lessons, 7/14 without; here [2, 1, 2, 2] -> 3/4 over 2.
+    assert.equal(spread(topicWith([2, 1, 2, 2])).length, 1);
+    const archiveLast = (lessons: any[]) => {
+      lessons[2].archived = true;
+      lessons[3].archived = true;
+    };
+    assert.deepEqual(spread(topicWith([2, 1, 2, 2], archiveLast)), []);
+    // The line names live lessons only: lesson 3 is archived.
+    const named = spread(topicWith([3, 3, 3, 1], (lessons) => (lessons[2].archived = true)));
+    assert.equal(named.length, 1);
+    assert.match(named[0]!.message, /2\/3 câu multi_choice có 3 đáp án đúng; .* Các câu: 01-bai-1 q5, 02-bai-2 q5$/);
+    // archived: false counts as usual.
+    assert.equal(spread(topicWith([2, 1, 2, 2], (lessons) => lessons.forEach((lesson) => (lesson.archived = false)))).length, 1);
+    // Archived topic: none of its lessons count.
+    const [topic, ...lessons] = topicWith([2, 2, 2, 2]);
+    assert.deepEqual(spread([{ ...topic!, data: { ...topic!.data, archived: true } }, ...lessons]), []);
+  });
+
+  test("SK-062: nội dung lưu kho không có image_missing, image_brief_keywords; luật từng bài vẫn chạy", () => {
+    const finishing = (issues: Issue[]) => issues.filter((issue) => issue.code === "image_missing" || issue.code === "image_brief_keywords").map((issue) => issue.file);
+    const all = (docs: AgeDoc[]) => checkAgeRules(docs, rules!, { minAppVersion: "0.1.0", mode: "validate", rulesDisplay: "content/rules.json" });
+    const live = all(topicWith([1, 2]));
+    assert.ok(finishing(live).includes("01-bai-1.json") && finishing(live).includes("02-bai-2.json"), "fixture bài 1 phải có cảnh báo hình để test có nghĩa");
+
+    // Lesson 2 archived and given a wrong first DOK: its picture warnings go, its error stays.
+    const archivedLesson = all(
+      topicWith([1, 2], (lessons) => {
+        lessons[1].archived = true;
+        lessons[1].quiz[0].dok = 2;
+      }),
+    );
+    assert.ok(!finishing(archivedLesson).includes("02-bai-2.json"));
+    assert.ok(finishing(archivedLesson).includes("01-bai-1.json"));
+    assert.ok(archivedLesson.some((issue) => issue.file === "02-bai-2.json" && issue.code === "age_first_item_dok" && issue.severity === "error"));
+
+    // Archived topic: no picture warning on the topic or any lesson.
+    const [topic, ...lessons] = topicWith([1, 2]);
+    assert.deepEqual(finishing(all([{ ...topic!, data: { ...topic!.data, archived: true } }, ...lessons])), []);
+
+    // build: the same, so the per-file picture count line disappears too.
+    const inBuild = checkAgeRules(topicWith([1, 2], (list) => list.forEach((lesson) => (lesson.archived = true))), rules!, { minAppVersion: "0.1.0", mode: "build", rulesDisplay: "content/rules.json" });
+    assert.ok(finishing(inBuild).every((file) => file === "topic.json"));
+  });
+
   test("nhóm không có khoá multi_choice_correct_spread thì không kiểm", () => {
     const rulesNoKey = structuredClone(rules!);
     delete (rulesNoKey.discoverer!.authoring as Record<string, unknown>).multi_choice_correct_spread;

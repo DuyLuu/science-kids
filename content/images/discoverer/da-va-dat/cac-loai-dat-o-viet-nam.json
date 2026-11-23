@@ -44,11 +44,20 @@
       "lesson": "be-mat-trai-dat/nui-lua"
     },
     "learn.explore.explore_sandy": {
-      "same_as": "vocab.sandy_soil"
-    },
-    "learn.explore.explore_feel": {
-      "same_as": "magnifying_glass",
-      "lesson": "da-va-dat/nhin-ky-cac-loai-da"
+      "composed": {
+        "file": "content/images/composed/da-va-dat/cac-loai-dat-o-viet-nam.learn.explore.explore_sandy.jpg",
+        "parts": [
+          {
+            "same_as": "q4.q4_pale"
+          },
+          {
+            "same_as": "vocab.clay",
+            "lesson": "da-va-dat/dat-gom-nhung-gi"
+          }
+        ]
+      },
+      "title": "Pale sandy soil next to a lump of clay",
+      "note": "SK-063 (designer 22/11): ghép hai hình vẽ đã có (nắm đất cát nhạt màu `q4_pale` bên trái, khối đất sét `clay` của bài tám bên phải) trên nền kem, cùng cỡ; không chữ, không mũi tên."
     },
     "tray.tray_rice": {
       "same_as": "q2_rice",
@@ -84,35 +93,9 @@
       "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
       "note": "Mặt sân xi măng xám (ảnh mẫu bề mặt, CC0); không dùng hình vẽ sân xi măng của bài 6 vì kệ bài 12 toàn ảnh chụp."
     },
-    "tray.tray_orchard": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Durian_plantation_out_of_season_2.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Durian_plantation_out_of_season_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Rows of fruit trees",
-      "author": "Mx. Granger",
-      "license": "CC0 1.0",
-      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-      "note": "Vườn sầu riêng trồng thành hàng (CC0); không có ảnh vườn cây bên mương ở đồng bằng sông Cửu Long hợp lệ."
-    },
     "tray.tray_red_soil": {
       "same_as": "tray_red_soil",
       "lesson": "be-mat-trai-dat/nui-lua"
-    },
-    "tray.tray_watermelon": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Watermelon_on_the_ground_in_a_farm.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Watermelon_on_the_ground_in_a_farm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "A watermelon growing on the ground",
-      "author": "Abza1",
-      "license": "CC0 1.0",
-      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-      "crop": {
-        "left": 0.0,
-        "top": 0.42,
-        "width": 1.0,
-        "height": 0.58
-      },
-      "note": "Quả dưa hấu trên đất cát nâu nhạt; cắt bỏ ruộng ngô phía sau."
     },
     "tray.tray_road": {
       "same_as": "tray_road",
@@ -129,13 +112,7 @@
       "note": "Nền gạch đỏ lát (ảnh mẫu bề mặt, CC0)."
     },
     "q1": {
-      "same_as": "vocab.sandy_soil"
-    },
-    "q1.q1_coffee": {
-      "same_as": "tray.tray_coffee"
-    },
-    "q1.q1_watermelon": {
-      "same_as": "tray.tray_watermelon"
+      "same_as": "vocab.texture"
     },
     "q1.q1_casuarina": {
       "same_as": "tray.tray_casuarina"
@@ -163,36 +140,15 @@
       "same_as": "q2_rice",
       "lesson": "khung-long/trai-dat-rat-lau-ve-truoc"
     },
-    "q3.q3_pepper": {
+    "q4": {
       "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Plantation_road_Coorg_Karnataka.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/09/Plantation_road_Coorg_Karnataka.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Plantation road Coorg Karnataka",
-      "author": "Dcrjsr",
-      "license": "CC BY 3.0",
-      "license_url": "https://creativecommons.org/licenses/by/3.0",
-      "note": "Vườn hồ tiêu leo trụ ở Coorg, Ấn Độ."
-    },
-    "q3.q3_fruit": {
-      "same_as": "tray.tray_orchard"
-    },
-    "q3.q3_vegetables": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:8887Grasslands,_trees,_paddy_and_vegetable_fields_Angat_River_39.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/10/8887Grasslands%2C_trees%2C_paddy_and_vegetable_fields_Angat_River_39.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Vegetable fields by a river",
-      "author": "Judgefloro",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Glacial_Ridge_National_Wildlife_Refuge_-_Prairie_03.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Glacial_Ridge_National_Wildlife_Refuge_-_Prairie_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Glacial Ridge National Wildlife Refuge - Prairie 03",
+      "author": "Jasper Shide",
       "license": "CC0 1.0",
       "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-      "note": "Ruộng rau, lúa bên sông Angat, Philippines (CC0)."
-    },
-    "q4": {
-      "own": {
-        "file": "content/images/own/da-va-dat/b12-q4.jpg",
-        "method": "drawn"
-      },
-      "title": "A coffee branch with green berries",
-      "note": "Designer (agent) 11/11 vẽ bằng SVG, xuất JPEG 1024×768 (Duy 10/11 cho vẽ khi không có ảnh miễn phí hợp lệ); cùng nét hình tự vẽ của Hô hấp, Não bộ, Thời tiết: màu chuyển nhẹ, bóng mềm, không viền đen, không chữ, không số, không nét mặt người; trẻ vẽ từ phía sau. Không có ảnh cành cà phê chỉ có quả xanh hợp lệ; hình câu hỏi vẽ."
+      "note": "SK-063 (designer 22/11): đồng cỏ xanh rộng tới chân trời (Minnesota, Mỹ), cỏ cao lẫn hoa dại, không cây lớn, không thấy đất; không người, không nhà, không dây điện."
     },
     "q4.q4_red": {
       "own": {
@@ -275,8 +231,20 @@
       "note": "Mặt ruộng vừa cày, đất nâu mịn, chụp gần."
     },
     "vocab.red_soil": {
-      "same_as": "tray_red_soil",
-      "lesson": "be-mat-trai-dat/nui-lua"
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Terra_roxa_(Sao_Paulo,_Brazil).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/10/Terra_roxa_%28Sao_Paulo%2C_Brazil%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Red basalt soil in a ploughed field",
+      "author": "Roundabout",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0.3,
+        "top": 0.73,
+        "width": 0.3,
+        "height": 0.27
+      },
+      "note": "SK-063 (designer 22/11): chép mục `tray.tray_red_soil` của *Núi lửa* (cùng ảnh đất đỏ ba-dan São Paulo), cắt hẹp hơn (khung gần 5:3) cho thẻ Từ mới 4:3; mục gốc cắt 2,2:1 lệch quá ngưỡng 1,6 của thẻ từ."
     },
     "vocab.sandy_soil": {
       "source": "Wikimedia Commons",
@@ -300,8 +268,64 @@
       "same_as": "soil",
       "lesson": "da-va-dat/dat-gom-nhung-gi"
     },
-    "reward.coffee_card": {
+    "q3.q3_coffee": {
       "same_as": "tray.tray_coffee"
+    },
+    "reward.red_soil_card": {
+      "same_as": "tray.tray_red_soil",
+      "lesson": "be-mat-trai-dat/nui-lua"
+    },
+    "learn.explore.explore_black": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Schwarzerde_Acker_bei_Asel.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/54/Schwarzerde_Acker_bei_Asel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Schwarzerde Acker bei Asel",
+      "author": "Axel Hindemith",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "crop": {
+        "left": 0,
+        "top": 0,
+        "width": 0.9,
+        "height": 1
+      },
+      "note": "SK-063 (designer 22/11): cánh đồng đất đen vừa cày lật (Schwarzerde, vùng Börde, Đức) trải tới chân trời, giữa là một dải cỏ xanh; không người, không máy cày, không chữ. Lệch brief: nơi chụp ở châu Âu, đồng cỏ chỉ là dải cỏ; ảnh đồng cỏ Bắc Mỹ hay Trung Á có dải đất cày đen hợp lệ không tìm được. Cắt bỏ mép phải (một tua-bin gió nhỏ phía xa)."
+    },
+    "tray.tray_nile": {
+      "source": "Openverse/Flickr",
+      "openverse_id": "d85f353c-b681-43d3-9689-cc94a76f79fd",
+      "source_url": "https://www.flickr.com/photos/15164743@N05/2796408270",
+      "file_url": "https://live.staticflickr.com/3223/2796408270_f756a3dfb0_b.jpg",
+      "title": "Banana Field",
+      "author": "zolakoma",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "note": "SK-063 (designer 22/11): ruộng chuối xanh và hàng chà là trải dọc bờ sông Nin (thẻ trang gốc: egypt, banana, nile), sông rộng ở phía trước (Flickr \"Banana Field\", trang gốc ghi CC BY 2.0, đã mở kiểm 22/11); không người, không thuyền, không chữ; trên bờ có một chòi gỗ nhỏ. Lệch brief: không thấy dải sa mạc phía xa (ảnh Nin có cả ruộng, sông và sa mạc hợp lệ không tìm được; ảnh vệ tinh không dùng)."
+    },
+    "tray.tray_desert": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Low_dunes_with_scattered_shrubs_below_a_brown_ridge,_Mesquite_Flat_Sand_Dunes,_Death_Valley_National_Park.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Low_dunes_with_scattered_shrubs_below_a_brown_ridge%2C_Mesquite_Flat_Sand_Dunes%2C_Death_Valley_National_Park.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Low dunes with scattered shrubs below a brown ridge, Mesquite Flat Sand Dunes, Death Valley National Park",
+      "author": "Z3lvs",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0,
+        "top": 0.25,
+        "width": 1,
+        "height": 0.75
+      },
+      "note": "SK-063 (designer 22/11): đồi cát thấp màu vàng xám nhạt, lác đác bụi cây thấp (Thung lũng Chết, Mỹ), chụp ngang tầm mắt; không người, không xe, không chữ. Cắt bớt bầu trời trống phía trên."
+    },
+    "q1.q1_desert": {
+      "same_as": "tray.tray_desert"
+    },
+    "q1.q1_grassland": {
+      "same_as": "q4"
+    },
+    "q3.q3_nile": {
+      "same_as": "tray.tray_nile"
     }
   }
 }

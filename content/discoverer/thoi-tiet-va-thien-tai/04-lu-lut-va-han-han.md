@@ -22,6 +22,7 @@ vi: Em nói được lũ lụt và hạn hán khác nhau thế nào.
 > Bài vận dụng (`apply`, bài áp chót): bé dùng điều đã học (mưa từ mây, mùa mưa bão) để phân biệt lũ lụt với hạn hán, dự đoán chỗ ngập trước (câu q4) và lập luận "lũ có thể đến khi trời nắng" (câu q6).
 > Bài sửa `flood_only_where_it_rains` (misconception chính của chủ đề) ở ý chính ba, ô "Mưa ở nơi xa", câu q4 và câu q6 (gắn key, Na nói đúng). `drought_is_one_hot_day` sửa ở ý chính hai, ô "Hạn hán" và câu q2, không gắn key.
 > 14/11 (SK-044, ngân sách chữ Discoverer A2): thêm `feedback` cho mọi lựa chọn sai và `feedback_true/false`; hai lời giải thích còn một câu, bỏ "Yes!" · "Đúng rồi!" và "The answer is…" · "Đáp án là…"; câu hỏi tối đa mười chữ VI, lời Na và câu ô Học một câu tối đa mười hai chữ. Nháp AI.
+> 22/11 (SK-063, nháp AI): bài giữ tên, Mục tiêu, ý chính (bản rà 20/11: Đạt). Ba chỗ sửa: (1) câu w1 theo bài ba mới (bão sinh ra trên biển ấm; hình câu hỏi đổi vì bài ba bỏ ô "Dự báo"); (2) thêm ô "Cùng người lớn" ở phần Học, nhận các câu an toàn về nước lũ, dây điện của bài lưu kho `an-toan-khi-co-bao-lu`; (3) ghi chú trỏ bài năm cũ sửa theo bài năm mới *Sạt lở đất và lũ quét*. Không câu Khởi động, Quiz nào hỏi về an toàn (đã rà: q1–q6 chỉ hỏi hiện tượng).
 
 ## Ý chính
 1.en: In a flood, water covers land that is usually dry.
@@ -36,33 +37,34 @@ vi: Em nói được lũ lụt và hạn hán khác nhau thế nào.
 ## Khởi động
 
 > Ba câu, đúng bảng Khởi động ở `_topic.md`.
-> - w1 ôn bài ba (khoảng một ngày trước): bão đến từ biển. Dạng điền từ.
+> - w1 ôn bài ba (khoảng một ngày trước): bão sinh ra trên biển ấm. Dạng điền từ. SK-063: câu đổi theo bài ba mới (`version` 3).
 > - w2 ôn bài một *Bề mặt Trái Đất* (khoảng một tháng trước): dòng sông, nơi lũ bắt đầu ở bài này. Gợi ý đủ để bé chưa học chủ đề đó vẫn làm được.
 > - w3 ôn bài một (ba, bốn ngày trước): mưa là nước rơi từ mây; giải thích khi đúng bắc cầu sang "mưa nhiều thì sông đầy nước".
 
 ### w1
 id: 3bb982df-bb8e-48a5-befa-b966639e547d
 format: fill_blank_bank
-version: 2
+version: 3
 dok: 1
 recall_from.kind: lesson
 recall_from.lesson: thoi-tiet-va-thien-tai/mua-mua-bao
 prompt.en: Pick the missing word
 prompt.vi: Chọn từ còn thiếu
-image.brief: Dùng lại hình `explore_forecast` ở bài `thoi-tiet-va-thien-tai/mua-mua-bao`.
-image.alt.en: A weather forecast on TV
-image.alt.vi: Bản tin dự báo thời tiết trên ti vi
-sentence.en: Many storms come from the {1}.
-sentence.vi: Nhiều cơn bão kéo tới từ {1}.
+image.brief: Dùng lại hình `q6` ở bài `thoi-tiet-va-thien-tai/mua-mua-bao`.
+image.alt.en: A calm yard after strong wind
+image.alt.vi: Sân nhà lặng gió sau cơn gió mạnh
+sentence.en: Typhoons start over the warm {1}.
+sentence.vi: Bão sinh ra trên vùng {1} ấm.
 answers: w1_sea
-hint.en: Think of the storm photo taken from space.
+hint.en: Think of the typhoon photo taken from space.
 hint.vi: Em nghĩ tới tấm ảnh cơn bão chụp từ vũ trụ nhé.
-> SK-047 (16/11, nháp AI, quét cùng loại): gợi ý cũ "Remember the Storm season card." · "Em nhớ lại ô Mùa mưa bão nhé." trỏ ô có câu "Many storms come from the sea in the rainy season.", tức chính câu này có sẵn đáp án. Gợi ý mới trỏ bằng chứng: ảnh vệ tinh cơn bão của ô đó chỉ thấy mây xoáy trên biển. `version` 2.
-explanation_correct.en: Storms start over the warm sea.
-explanation_correct.vi: Bão hình thành trên vùng biển ấm.
-explanation_wrong.en: Storms form over the sea, then move to land.
-explanation_wrong.vi: Bão hình thành trên biển, rồi đi vào đất liền.
-> Hình câu hỏi là ti vi dự báo, không dùng ảnh cơn bão trên biển (ảnh đó cho thấy biển, lộ đáp án). Ba thẻ là ba ảnh nơi chốn của phần Chơi bài *Đất và nước trên Trái Đất*, cùng số ít, cùng ảnh chụp.> Rà chữ tester 11/11 (N8): bỏ thẻ "city" · "thành phố" (ảnh thành phố mù bụi của *Hô hấp*, `alt` "Thành phố mù bụi" đưa ý khói bụi vào bài; `_topic.md` đã hẹn không nhắc). Thẻ "mountains" đổi thành "mountain" cho cùng số ít với hai thẻ kia. Lệch đề xuất một chỗ: tester đề xuất thẻ "lake" (hồ nước); ảnh hồ đã là lựa chọn sai ở câu w2 ("Which one is a river?"), dùng thêm ở đây thành hai câu trong một bài chung một hình cùng vai (`_topic.md`, Quy ước hình mục bảy). Nên thẻ thứ ba là "forest" · "rừng" (ảnh khu rừng cùng phần Chơi đó).
+> SK-047 (16/11, nháp AI, quét cùng loại): gợi ý cũ "Remember the Storm season card." · "Em nhớ lại ô Mùa mưa bão nhé." trỏ ô có câu chứa sẵn đáp án. Gợi ý trỏ bằng chứng: ảnh vệ tinh cơn bão ở ô "Biển ấm" bài ba chỉ thấy mây xoáy trên biển. `version` 2.
+explanation_correct.en: Warm sea water helps a typhoon grow strong.
+explanation_correct.vi: Nước biển ấm giúp bão lớn mạnh.
+explanation_wrong.en: Typhoons form over warm seas, then move to land.
+explanation_wrong.vi: Bão sinh ra trên biển ấm, rồi đi vào đất liền.
+> SK-063 (22/11, nháp AI): câu đổi theo ý chính một của bài ba mới ("Typhoons start over warm seas."), `version` 3. Câu EN đọc xuôi với cả ba thẻ ("the warm sea", "the warm mountain", "the warm forest"); câu VI đặt chỗ trống trước chữ "ấm", đọc xuôi với "biển", "núi", "rừng". Hình câu hỏi đổi từ ti vi dự báo (bài ba bỏ ô "Dự báo") sang sân nhà lặng gió của câu q6 bài ba: cảnh trong cơn bão, không cho thấy biển (ảnh bão trên biển sẽ lộ đáp án).
+> Câu q1 bài ba hỏi cùng ý bằng ba ảnh này (một ngày trước): đây là câu nhớ lại có giãn cách, cố ý. Ba thẻ là ba ảnh nơi chốn của phần Chơi bài *Đất và nước trên Trái Đất*, cùng số ít, cùng ảnh chụp.> Rà chữ tester 11/11 (N8): bỏ thẻ "city" · "thành phố" (ảnh thành phố mù bụi của *Hô hấp*, `alt` "Thành phố mù bụi" đưa ý khói bụi vào bài; `_topic.md` đã hẹn không nhắc). Thẻ "mountains" đổi thành "mountain" cho cùng số ít với hai thẻ kia. Lệch đề xuất một chỗ: tester đề xuất thẻ "lake" (hồ nước); ảnh hồ đã là lựa chọn sai ở câu w2 ("Which one is a river?"), dùng thêm ở đây thành hai câu trong một bài chung một hình cùng vai (`_topic.md`, Quy ước hình mục bảy). Nên thẻ thứ ba là "forest" · "rừng" (ảnh khu rừng cùng phần Chơi đó).
 
 #### bank w1_sea
 label.en: sea
@@ -74,8 +76,8 @@ image.alt.vi: Biển xanh rộng
 #### bank w1_mountain
 label.en: mountain
 label.vi: núi
-feedback.en: Mountains get rain, but storms do not start there.
-feedback.vi: Núi có mưa, nhưng bão không hình thành trên núi.
+feedback.en: Mountains get rain, but typhoons do not start there.
+feedback.vi: Núi có mưa, nhưng bão không sinh ra trên núi.
 image.brief: Dùng lại hình `tray_mountain` ở bài `be-mat-trai-dat/dat-va-nuoc-tren-trai-dat`. Từ khoá tìm ảnh (EN): mountain green clouds peak
 image.alt.en: A green mountain
 image.alt.vi: Ngọn núi xanh
@@ -83,8 +85,8 @@ image.alt.vi: Ngọn núi xanh
 #### bank w1_forest
 label.en: forest
 label.vi: rừng
-feedback.en: A forest is on land, far from where storms form.
-feedback.vi: Rừng ở trên đất liền, xa nơi bão hình thành.
+feedback.en: A forest is on land, far from where typhoons form.
+feedback.vi: Rừng ở trên đất liền, xa nơi bão sinh ra.
 image.brief: Dùng lại hình `tray_forest` ở bài `be-mat-trai-dat/dat-va-nuoc-tren-trai-dat`. Từ khoá tìm ảnh (EN): forest green canopy aerial
 image.alt.en: A green forest
 image.alt.vi: Khu rừng xanh
@@ -166,13 +168,14 @@ feedback_false.vi: Mây chứa giọt nước nhỏ, rơi xuống thành mưa.
 > - Lũ lụt (ý chính một) và Hạn hán (ý chính hai): hai ảnh thật, một cảnh quá nhiều nước, một cảnh quá ít nước;
 > - Mưa ở nơi xa (ý chính ba): mưa trên núi chảy xuống suối, ra sông, đi rất xa; ô không nói "nơi lũ về có khi trời vẫn nắng" (để câu q6 là việc vận dụng), không nói "chỗ trũng ngập trước" (để câu q4 là việc vận dụng);
 > - Hai mùa: mùa mưa có thể gây lũ, mùa khô có thể gây hạn; nhiều nhà trữ nước cho ngày hạn (chuẩn bị phần Chơi).
+> - Cùng người lớn (SK-063, ô thứ năm): câu an toàn với nước lũ và dây điện đứt, lấy từ bài lưu kho `an-toan-khi-co-bao-lu` (ý chính ba, ô "Nước lũ", ô "Dây điện"). Không câu Khởi động, Quiz nào hỏi về an toàn.
 >
 > Ảnh lũ lụt không có người, nhà cửa nguyên vẹn (`_topic.md`, Quy ước hình mục bốn). Tranh "Mưa ở nơi xa" là phong cảnh, không phải bản đồ.
 
 ### explore
 id: 7fa362f3-d01d-410d-82de-456ba0f8589d
 type: explore_groups
-version: 1
+version: 2
 prompt.en: Tap each picture
 prompt.vi: Chạm từng hình
 complete_when: all_seen
@@ -195,7 +198,7 @@ examples.3.en: roads and fields under water
 examples.3.vi: đường sá, ruộng đồng ngập nước
 examples.4.en: the water is brown and muddy
 examples.4.vi: nước lũ đục ngầu
-> Ví dụ bốn chuẩn bị ô "Nước lũ" của bài năm (nước lũ bẩn).
+> Ví dụ bốn chuẩn bị ô "Cùng người lớn" của bài này (nước lũ bẩn, che giấu hố sâu); trước SK-063 là ô "Nước lũ" của bài năm cũ, nay lưu kho.
 
 #### group explore_drought
 label.en: Drought
@@ -257,6 +260,27 @@ examples.4.en: families store water for dry days
 examples.4.vi: nhiều nhà trữ nước cho những ngày hạn
 > [CẦN KIỂM] Ví dụ ba: nhiều vùng ở Việt Nam (miền Trung, đồng bằng sông Cửu Long) có thể gặp lũ vào mùa mưa và hạn vào mùa khô.
 > Ví dụ bốn chuẩn bị nhóm "Trữ nước" ở phần Chơi (chum hứng nước mưa, bồn chứa nước).
+
+#### group explore_grown_up
+label.en: With grown-ups
+label.vi: Cùng người lớn
+color: nau_dat
+sentence.en: In a flood, stay on dry ground with a grown-up.
+sentence.vi: Khi có lũ, em cùng người lớn ở chỗ khô ráo.
+image.brief: Dùng lại hình `tray_dry` ở bài `thoi-tiet-va-thien-tai/an-toan-khi-co-bao-lu`.
+image.alt.en: A child on a dry, high step
+image.alt.vi: Bạn nhỏ đứng trên bậc thềm cao, khô ráo
+examples.1.en: keep out of flood water, deep or shallow
+examples.1.vi: tránh xa nước lũ, dù nông hay sâu
+examples.2.en: it can hide holes and sharp things
+examples.2.vi: nước lũ có thể che giấu hố sâu, vật sắc
+examples.3.en: flood water can be dirty, with germs
+examples.3.vi: nước lũ bẩn, có thể mang mầm bệnh
+examples.4.en: keep far away from fallen power lines
+examples.4.vi: tránh thật xa dây điện bị đứt
+> Ô mới (SK-063): các câu an toàn của bài lưu kho `an-toan-khi-co-bao-lu` (ý chính ba, ô "Nước lũ", ô "Dây điện", misconception `shallow_floodwater_safe`). G3: không câu Khởi động, Quiz nào hỏi về an toàn. Hình dùng lại hình vẽ của bài lưu kho (bạn nhỏ nắm tay người lớn trên bậc thềm khô, nhìn ra đường ngập ở xa).
+> Câu ô dùng "dry ground" · "chỗ khô ráo", không dùng "high ground" · "chỗ cao" (bảng Tên gọi ở `_topic.md`).
+> [CẦN KIỂM] như `shallow_floodwater_safe` ở `_topic.md`; lời khuyên tránh xa dây điện đứt và vũng nước gần đó; nước lũ có thể mang mầm bệnh.
 
 ### new_words
 id: c22a37d2-2536-4865-8f82-37da10b6d6eb
@@ -724,9 +748,10 @@ name.en: Floating season
 name.vi: Mùa nước nổi
 tag.en: Floods
 tag.vi: Lũ lụt
-fact.en: Each year, Mekong floods bring fish and rich mud. Farmers wait for them.
-fact.vi: Mỗi năm, mùa nước nổi ở đồng bằng sông Cửu Long mang về cá tôm và phù sa. Nhà nông mong mùa nước về.
-> [CẦN KIỂM] Mùa nước nổi (khoảng tháng tám tới tháng mười một) ở đồng bằng sông Cửu Long là lũ hằng năm, mang phù sa bồi đắp ruộng đồng và nhiều cá, tôm; lũ quá lớn vẫn gây hại. Chuyên môn xác nhận cách nói "nhà nông mong mùa nước về". Thẻ cho bé thấy lũ không chỉ có hại; "phù sa" để dành *Đá và đất* bài mười hai, ở đây chỉ nhắc một lần.
+fact.en: Each year, Mekong floods bring fish and rich mud. Long ago, Nile floods did the same in Egypt.
+fact.vi: Mỗi năm, mùa nước nổi ở đồng bằng sông Cửu Long mang về cá tôm và phù sa. Ngày xưa, lũ sông Nin ở Ai Cập cũng bồi phù sa như vậy.
+> [CẦN KIỂM] Mùa nước nổi (khoảng tháng tám tới tháng mười một) ở đồng bằng sông Cửu Long là lũ hằng năm, mang phù sa bồi đắp ruộng đồng và nhiều cá, tôm; lũ quá lớn vẫn gây hại. Thẻ cho bé thấy lũ không chỉ có hại; "phù sa" để dành *Đá và đất*, ở đây chỉ nhắc.
+> SK-063 (22/11, bảng G5 của tester, dòng 4): thêm ví dụ sông Nin đứng cạnh đồng bằng sông Cửu Long; bỏ câu "Farmers wait for them." · "Nhà nông mong mùa nước về." để thẻ không dài thêm. Tester đề xuất thì hiện tại ("The Nile leaves rich mud after its flood"); biên tập viết "Long ago" · "Ngày xưa" vì từ khi có đập cao Aswan (khoảng năm một nghìn chín trăm bảy mươi) lũ hằng năm của sông Nin không còn tràn tới đồng ruộng Ai Cập. [CẦN KIỂM] mốc đập Aswan và cách nói này. Chữ "sông Nin" bé đã gặp ở *Đá và đất* bài 9, 10 (đứng sau chủ đề này; ở đây là lần gặp đầu nếu bé học theo thứ tự, không cần biết trước). Không cần hình mới (hình mùa nước nổi giữ). Chạy lại `tts` EN và VI cho `fact`.
 image.brief: [hình vẽ] Cánh đồng ngập nước mênh mông mùa nước nổi ở đồng bằng sông Cửu Long, hai hàng cây xanh nhô lên khỏi mặt nước, một chiếc xuồng nhỏ ở rất xa; không có người, trời trong; không có nhà ngập, không có chữ. Từ khoá tìm ảnh (EN): Mekong Delta flooded fields boat
 > Theo hình designer 11/11: ảnh mùa nước nổi hợp giấy phép chỉ có ảnh vệ tinh thấy đất liền (gần như bản đồ) hoặc ảnh có người, nên vẽ.
 image.alt.en: Flooded fields in the Mekong Delta
@@ -734,7 +759,7 @@ image.alt.vi: Cánh đồng mùa nước nổi ở đồng bằng sông Cửu Lo
 
 ## Ghi chú cho hoạ sĩ
 
-- **Loại hình (theo hình designer làm 11/11):** câu w1, w2, q2, q5 và ô Hạn hán là ảnh chụp (dùng lại của chủ đề khác); ô Lũ lụt, ô Mưa ở nơi xa, kệ Chơi, câu q1, q3, q4, q6 và thẻ thưởng là hình tự vẽ (`_topic.md`, Quy ước hình mục hai). Ô "Hai mùa" là hình ghép từ hai hình vẽ. Từ `crop` và `drought` giữ ảnh chụp (không nằm trong câu nào phải toàn hình vẽ).
+- **Loại hình (theo hình designer làm 11/11):** ba thẻ câu w1, câu w2, q2, q5 và ô Hạn hán là ảnh chụp (dùng lại của chủ đề khác); ô Lũ lụt, ô Mưa ở nơi xa, kệ Chơi, câu q1, q3, q4, q6 và thẻ thưởng là hình tự vẽ (`_topic.md`, Quy ước hình mục hai). Ô "Hai mùa" là hình ghép từ hai hình vẽ. Từ `crop` và `drought` giữ ảnh chụp (không nằm trong câu nào phải toàn hình vẽ). SK-063: hình câu hỏi w1 nay là hình vẽ (sân lặng gió của bài ba), ô "Cùng người lớn" là hình vẽ có trẻ của bài lưu kho.
 - **Ảnh nguồn mới:** không có. Hai ảnh brief cần tìm (lũ không người, mùa nước nổi) đều không có ảnh hợp lệ, nên vẽ.
 - **Hình tự vẽ (hai mươi mốt):**
   - Học (hai): cánh đồng và đường làng ngập nước đục (`explore_flood`); tranh phong cảnh mưa trên núi chảy xuống sông (`explore_far_rain`).
@@ -742,17 +767,19 @@ image.alt.vi: Cánh đồng mùa nước nổi ở đồng bằng sông Cửu Lo
   - Chơi (chín): ruộng ngập nước; vòi nước chảy tràn chậu; ruộng khô nứt nẻ; chum hứng nước mưa dưới máng mái ngói; sông tràn bờ; ống nước rò dưới bồn rửa; ao cạn; ống tưới xịt nước ra đường; bồn nước inox trên mái.
   - Quiz (chín): phố ngập nước, ao tràn nước, giếng gần cạn, đồng cỏ úa vàng (q3; hai hình sau thay sông cạn và luống ngô theo rà chữ tester 11/11, n8); phong cảnh đồi núi, sông, ruộng trũng, đường đắp cao, đồi nhỏ, và ba bản đánh dấu một chỗ (q4, bốn hình); dòng sông nước nâu ngày nắng (q6).
 - **Hình ghép (một):** `explore_seasons`, ghép `explore_flood` (trái) với `tray_cracked` (phải), hai nửa đều là hình vẽ.
-- **Dùng lại:** từ *Bề mặt Trái Đất* `dong-dat-va-song-than/q2` (ô Hạn hán, từ `drought`), `dat-va-nuoc-tren-trai-dat/tray_sea`, `tray_mountain`, `tray_forest`, `tray_lake`, `tray_pond`, `tray_river` (w1, w2, hình câu q1, q5), `nui-lua/q1_rain`, `q3_sun` (w3, q2, q3); từ *Hô hấp* `vi-sao-ta-phai-tho/w1` (q2), `giu-phoi-khoe/tray_rice` (q1_green, hình vẽ); từ *Khủng long* `trai-dat-rat-lau-ve-truoc/q2_rice` (từ `crop`); từ bài một `explore_cloudy` (w2); từ bài ba `explore_forecast` (w1). Trong bài: `explore_flood` (q1, từ `flood`, ô Hai mùa), `tray_cracked` (q1_cracked, ô Hai mùa), `tray_dry_pond` (q2), `tray_river_over` (từ `rise`), `tray_jar` (từ `store`).
-- **Bài khác dùng lại hình của bài này:** bài năm câu w2 (`q6`). Câu w1 bài năm nay ôn bài hai (rà chữ tester 11/11, n10), không còn dùng `tray_tap`, `tray_jar`, `tray_leak`.
+- **Dùng lại:** từ *Bề mặt Trái Đất* `dong-dat-va-song-than/q2` (ô Hạn hán, từ `drought`), `dat-va-nuoc-tren-trai-dat/tray_sea`, `tray_mountain`, `tray_forest`, `tray_lake`, `tray_pond`, `tray_river` (w1, w2, hình câu q1, q5), `nui-lua/q1_rain`, `q3_sun` (w3, q2, q3); từ *Hô hấp* `vi-sao-ta-phai-tho/w1` (q2), `giu-phoi-khoe/tray_rice` (q1_green, hình vẽ); từ *Khủng long* `trai-dat-rat-lau-ve-truoc/q2_rice` (từ `crop`); từ bài một `explore_cloudy` (w2); từ bài ba `q6` (w1, SK-063: thay `explore_forecast`, bài ba đã bỏ ô "Dự báo"), `explore_storm` (thẻ q2_storm); từ bài lưu kho `an-toan-khi-co-bao-lu` `tray_dry` (ô Cùng người lớn, SK-063). Trong bài: `explore_flood` (q1, từ `flood`, ô Hai mùa), `tray_cracked` (q1_cracked, ô Hai mùa), `tray_dry_pond` (q2), `tray_river_over` (từ `rise`), `tray_jar` (từ `store`).
+- **SK-063, hình:** không cần hình mới. Hai chỗ đổi trong file chọn ảnh `lu-lut-va-han-han.json`: `w1` đổi `same_as` sang `q6` ở bài `mua-mua-bao`; thêm `learn.explore.explore_grown_up` `same_as` `tray_dry` ở bài `an-toan-khi-co-bao-lu`.
+- **Bài khác dùng lại hình của bài này:** bài năm mới câu w1 (`q6`, hình câu hỏi). *Đá và đất* `the-nao-la-dat-tot` dùng `explore_seasons` (giữ nguyên).
 - **Không gây sợ** (`_topic.md`, Quy ước hình mục bốn): cảnh lũ không có người lội nước, không có nhà đổ, xe trôi, con vật chết; cảnh hạn không có cá chết, con vật gầy; nhà cửa nguyên vẹn.
 - **Tranh không phải bản đồ:** `explore_far_rain` và câu q4 là phong cảnh vẽ nghiêng, không có tên nơi chốn, không có đường biên giới.
 - **Các lựa chọn trong một câu cùng khung, cùng kiểu:** w1 ba ảnh nơi chốn của cùng phần Chơi *Đất và nước trên Trái Đất* (biển, núi, rừng); w2 ba ảnh nơi có nước; q1 ba hình vẽ một cánh đồng ở ba trạng thái; q2 ba ảnh thời tiết; q3 bốn hình vẽ cảnh cùng cỡ; q4 ba bản của cùng một hình.
-- **Màu:** Học: lũ lụt `cham`, hạn hán `vang_hoe`, mưa ở nơi xa `gi_dong`, hai mùa `do_son`. Chơi: lũ lụt `cham`, hạn hán `vang_hoe`, trữ nước `gi_dong`, nhóm "Không giữ nước" `do_son`.
+- **Màu:** Học: lũ lụt `cham`, hạn hán `vang_hoe`, mưa ở nơi xa `gi_dong`, hai mùa `do_son`, cùng người lớn `nau_dat`. Chơi: lũ lụt `cham`, hạn hán `vang_hoe`, trữ nước `gi_dong`, nhóm "Không giữ nước" `do_son`.
 
 ## Ghi chú cho dev
 
+- **SK-063 (22/11):** đổi câu w1 (`version` 3) và khối `explore` (`version` 2, thêm nhóm `explore_grown_up`); không có dòng `id:` mới. Chạy lại `tts` EN và VI cho câu w1, ô "Cùng người lớn" và hai thẻ sai của câu w1 (feedback đổi chữ "storms" thành "typhoons").
 - **Block và format:**
-  - Học: `explore_groups` (`explore`, bốn nhóm), `word_list` (`new_words`, ba từ core: flood, drought, rise).
+  - Học: `explore_groups` (`explore`, năm nhóm: bốn ô tự nhiên và ô "Cùng người lớn"), `word_list` (`new_words`, ba từ core: flood, drought, rise).
   - Chơi: `build_tray` (`tray`): ba chỗ, ba nhóm `required`, một nhóm `limit`, chín món.
   - Khởi động: `fill_blank_bank` (w1, `recall_from.lesson: thoi-tiet-va-thien-tai/mua-mua-bao`), `single_choice` (w2, `recall_from.lesson: be-mat-trai-dat/dat-va-nuoc-tren-trai-dat`, đã có id), `true_false` (w3 Đúng, `recall_from.lesson: thoi-tiet-va-thien-tai/nang-mua-gio-may`). DOK một.
   - Quiz: `single_choice` (q1; q4 ba bản của một hình vẽ), `fill_blank_bank` (q2, ba thẻ có hình), `multi_choice` (q3, bốn lựa chọn, hai đúng), `true_false` (q5 Sai; q6 Đúng, `speaker: na`).
@@ -769,7 +796,7 @@ image.alt.vi: Cánh đồng mùa nước nổi ở đồng bằng sông Cửu Lo
   - rồi chạm Ao cạn khô → `full`; bỏ Sông tràn bờ, đặt Ao cạn khô → `balanced`.
 - **Nhãn dài:** "A river over its banks", "Vòi nước để chảy mãi" (món Chơi), "đường phố ngập nước", "streets fill with water" (q3), "con đường đắp cao" (q4). Nhờ tester xem trên iPhone bề rộng nhỏ nhất.
 - **Câu q4:** như câu q4 bài hai, ba bản của một hình, đánh dấu bằng vầng sáng; nhãn gọi tên chỗ. Nhờ tester xem ba bản đủ khác nhau trên iPhone.
-- **Số từ EN trên một màn:** Học khoảng ba mươi tư (mục tiêu 9, hướng dẫn 3, bốn nhãn 7, câu dài nhất 10, ô Từ mới 5), như các chủ đề trước. Nhiều chữ nhất ở Quiz là q3 (khoảng ba mươi: câu hỏi 7, hướng dẫn 5, bốn nhãn 12, giải thích 8 đến 10) và q4 (khoảng hai mươi lăm).
+- **Số từ EN trên một màn:** Học khoảng ba mươi sáu (mục tiêu 9, hướng dẫn 3, năm nhãn 9, câu dài nhất 10, ô Từ mới 5); hai từ thêm là nhãn ô "Cùng người lớn" (SK-063), như bài hai, ba, năm. Nhiều chữ nhất ở Quiz là q3 (khoảng ba mươi: câu hỏi 7, hướng dẫn 5, bốn nhãn 12, giải thích 8 đến 10) và q4 (khoảng hai mươi lăm).
 - **Từ EN có thể ngoài Starters/Movers:** từ mới flood, drought, rise, crop, store; covers, usually, mountains, streams, spreads, seasons, tap, leaking, pipe, hosing, tank, banks, overflow, wells, Mekong, farmers, mud.
-- **Giọng đọc:** EN "drought", "Mekong"; VI `term.vi` có dấu phẩy ở `store`. Chuỗi VI không có chữ số, ký hiệu, dấu "—".
+- **Giọng đọc:** EN "drought", "Mekong", "Nile", "Egypt" (thẻ thưởng, SK-063); VI "sông Nin", "Ai Cập"; VI `term.vi` có dấu phẩy ở `store`. Chuỗi VI không có chữ số, ký hiệu, dấu "—".
 - **Asset:** không có audio, `asset` trong markdown.

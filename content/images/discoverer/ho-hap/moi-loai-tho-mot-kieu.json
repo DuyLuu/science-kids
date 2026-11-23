@@ -1,0 +1,367 @@
+{
+  "note": "SK-063. Designer (agent) chọn 22/11/2026, chờ Duy duyệt. Bài mới ho-hap/moi-loai-tho-mot-kieu: 7 ảnh mới (explore_skin, explore_holes, q3_shark, q5_eat, q5_breathe, q5_bubbles, mudskipper; vocab.gills là cùng ảnh cá mập với khung 4:3), còn lại dùng lại hình bài khác. Ảnh Explorer được chép mục (same_as không qua nhóm tuổi). Ảnh nguồn chỉ CC0, Public domain, PDM, CC BY (ghi công); đã mở trang gốc từng ảnh mới.",
+  "images": {
+    "w1": {
+      "same_as": "q1",
+      "lesson": "ho-hap/tho-khi-chay-nhay"
+    },
+    "w1.w1_chess": {
+      "same_as": "q3.q3_chess",
+      "lesson": "ho-hap/tho-khi-chay-nhay"
+    },
+    "w1.w1_hammock": {
+      "same_as": "q3.q3_hammock",
+      "lesson": "ho-hap/tho-khi-chay-nhay"
+    },
+    "w1.w1_skipping": {
+      "same_as": "tray.tray_rope",
+      "lesson": "ho-hap/tho-khi-chay-nhay"
+    },
+    "w2": {
+      "same_as": "q6",
+      "lesson": "ho-hap/duong-di-cua-khong-khi"
+    },
+    "w3": {
+      "same_as": "w2",
+      "lesson": "be-mat-trai-dat/dong-dat-va-song-than"
+    },
+    "w3.w3_land": {
+      "same_as": "learn.explore.explore_land",
+      "lesson": "be-mat-trai-dat/dat-va-nuoc-tren-trai-dat"
+    },
+    "w3.w3_water": {
+      "same_as": "tray.tray_sea",
+      "lesson": "be-mat-trai-dat/dat-va-nuoc-tren-trai-dat"
+    },
+    "w3.w3_same": {
+      "same_as": "q5.q5_same",
+      "lesson": "be-mat-trai-dat/dat-va-nuoc-tren-trai-dat"
+    },
+    "learn.explore.explore_gills": {
+      "same_as": "q2.q2_gills",
+      "lesson": "ho-hap/vi-sao-ta-phai-tho"
+    },
+    "learn.explore.explore_skin": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Frog_on_rock_01.JPG",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Frog_on_rock_01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Frog on rock 01",
+      "author": "J. Carmichael",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Frog_on_rock_01.JPG",
+      "crop": {
+        "left": 0.21,
+        "top": 0.06,
+        "width": 0.66,
+        "height": 0.88
+      },
+      "note": "SK-063 (designer 22/11): con ếch ngồi trên phiến đá (Rindge, New Hampshire), da lưng và đầu bóng ướt rõ, thấy mắt, lưng, chân trước; nền cây lá, không ao, không lá sen, không mặt nước (câu q4 có lựa chọn ao). Khác ảnh ếch trên lá sen của khung-long/trai-dat-rat-lau-ve-truoc. Crop vuông lấy trọn con ếch. Giấy phép kiểm ở trang gốc (Commons API): Public domain, tác giả tự phát hành."
+    },
+    "learn.explore.explore_holes": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Antheraea_polyphemus_polyphemus_(Polyphemus_Moth)_larva_-_30357132387.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Antheraea_polyphemus_polyphemus_%28Polyphemus_Moth%29_larva_-_30357132387.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Antheraea polyphemus polyphemus (Polyphemus Moth) larva - 30357132387",
+      "author": "Kristof Zyskowski & Yulia Bereshpolova",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.25,
+        "top": 0,
+        "width": 0.6668,
+        "height": 1
+      },
+      "note": "SK-063 (designer 22/11): sâu của bướm đêm Polyphemus nhìn nghiêng trên lá sồi, thấy rõ hàng chấm bầu dục màu cam dọc thân (lỗ thở); loài không có lông độc; không tay người, không chữ, không mũi tên. Crop vuông lấy đầu và phần lớn thân (đuôi ngoài khung). Giấy phép kiểm ở trang gốc (Commons API): CC BY 2.0."
+    },
+    "learn.explore.explore_all": {
+      "same_as": "reward.whale",
+      "lesson": "ho-hap/vi-sao-ta-phai-tho"
+    },
+    "tray.tray_goldfish": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Aquarium_tropical_de_Pierrefitte-Nestalas_03082018_Carassius_auratus_Lionhead_goldfish_2.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Aquarium_tropical_de_Pierrefitte-Nestalas_03082018_Carassius_auratus_Lionhead_goldfish_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Aquarium tropical de Pierrefitte-Nestalas 03082018 Carassius auratus Lionhead goldfish 2",
+      "author": "Vassil",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0.121,
+        "top": 0.0366,
+        "width": 0.6879,
+        "height": 0.9634
+      },
+      "note": "SK-063 (designer 22/11): chép mục `tray.tray_goldfish` của Explorer `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha` (same_as chỉ trỏ được trong cùng nhóm tuổi)."
+    },
+    "tray.tray_whale": {
+      "same_as": "reward.whale",
+      "lesson": "ho-hap/vi-sao-ta-phai-tho"
+    },
+    "tray.tray_frog": {
+      "same_as": "tray.tray_frog",
+      "lesson": "khung-long/trai-dat-rat-lau-ve-truoc"
+    },
+    "tray.tray_ant": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Weaver_ant_(Oecophylla_smaragdina)%E0%B4%AA%E0%B5%81%E0%B4%B3%E0%B4%BF%E0%B4%AF%E0%B5%81%E0%B4%B1%E0%B5%81%E0%B4%AE%E0%B5%8D%E0%B4%AA%E0%B5%8D_(15280824806).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Weaver_ant_%28Oecophylla_smaragdina%29%E0%B4%AA%E0%B5%81%E0%B4%B3%E0%B4%BF%E0%B4%AF%E0%B5%81%E0%B4%B1%E0%B5%81%E0%B4%AE%E0%B5%8D%E0%B4%AA%E0%B5%8D_%2815280824806%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Weaver ant (Oecophylla smaragdina)പുളിയുറുമ്പ് (15280824806)",
+      "author": "Rison Thumboor from Thrissur, India",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.211,
+        "top": 0.1247,
+        "width": 0.548,
+        "height": 0.7307
+      },
+      "note": "SK-063 (designer 22/11): chép mục `q4.q4_ant` của Explorer `goi-ten-va-nhom-dong-vat/con-trung-va-con-vat-nhieu-chan` (same_as chỉ trỏ được trong cùng nhóm tuổi)."
+    },
+    "tray.tray_crab": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Freshwater_crab_-_Potamonautidae.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Freshwater_crab_-_Potamonautidae.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Freshwater crab - Potamonautidae",
+      "author": "Brian Gratwicke",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.1269,
+        "top": 0.1301,
+        "width": 0.7462,
+        "height": 0.8398
+      },
+      "note": "SK-063 (designer 22/11): chép mục `learn.explore.explore_crabs` của Explorer `goi-ten-va-nhom-dong-vat/con-trung-va-con-vat-nhieu-chan` (same_as chỉ trỏ được trong cùng nhóm tuổi)."
+    },
+    "tray.tray_earthworm": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Aporrectodea_rosea_258682963.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/96/Aporrectodea_rosea_258682963.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Aporrectodea rosea 258682963",
+      "author": "Поляков Александр",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "crop": {
+        "left": 0.06,
+        "top": 0,
+        "width": 0.88,
+        "height": 1
+      },
+      "note": "SK-063 (designer 22/11): chép mục `q1.q1_worm` của Explorer `goi-ten-va-nhom-dong-vat/con-vat-an-gi` (same_as chỉ trỏ được trong cùng nhóm tuổi). Crop mới (gần 4:3, cả con giun) cho ô kệ 1:1 và thẻ từ 4:3; mục gốc cắt 5:2."
+    },
+    "tray.tray_turtle": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sea_Turtle_in_Apo_Island.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/17/Sea_Turtle_in_Apo_Island.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Sea Turtle in Apo Island",
+      "author": "Anna Varona",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "crop": {
+        "left": 0.32,
+        "top": 0.12,
+        "width": 0.567,
+        "height": 0.85
+      },
+      "note": "SK-063 (designer 22/11): chép mục `tray.tray_sea_turtle` của Explorer `noi-song-tren-trai-dat/bien-va-dai-duong` (same_as chỉ trỏ được trong cùng nhóm tuổi)."
+    },
+    "tray.tray_grasshopper": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Differential_grasshopper_(25673035101).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/37/Differential_grasshopper_%2825673035101%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Differential grasshopper (25673035101)",
+      "author": "Melissa McMasters from Memphis, TN, United States",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.0269,
+        "top": 0.1602,
+        "width": 0.7462,
+        "height": 0.8398
+      },
+      "note": "SK-063 (designer 22/11): chép mục `learn.explore.explore_insects` của Explorer `goi-ten-va-nhom-dong-vat/con-trung-va-con-vat-nhieu-chan` (same_as chỉ trỏ được trong cùng nhóm tuổi)."
+    },
+    "q1": {
+      "same_as": "tray.tray_frog",
+      "lesson": "khung-long/trai-dat-rat-lau-ve-truoc"
+    },
+    "q2": {
+      "same_as": "tray.tray_grasshopper"
+    },
+    "q2.q2_holes": {
+      "same_as": "learn.explore.explore_holes"
+    },
+    "q2.q2_gills": {
+      "same_as": "q2.q2_gills",
+      "lesson": "ho-hap/vi-sao-ta-phai-tho"
+    },
+    "q2.q2_wings": {
+      "same_as": "tray.tray_dragonfly",
+      "lesson": "khung-long/trai-dat-rat-lau-ve-truoc"
+    },
+    "q3": {
+      "same_as": "q4",
+      "lesson": "ho-hap/vi-sao-ta-phai-tho"
+    },
+    "q3.q3_shark": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Head_and_Trunk_of_Caribbean_Reef_Shark_at_Tiger_Beach_Bahamas.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Head_and_Trunk_of_Caribbean_Reef_Shark_at_Tiger_Beach_Bahamas.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Head and Trunk of Caribbean Reef Shark at Tiger Beach Bahamas",
+      "author": "Dennis Hipp ( Zepto )",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0.19,
+        "top": 0,
+        "width": 0.6,
+        "height": 1
+      },
+      "note": "SK-063 (designer 22/11): cá mập rạn san hô Caribe bơi ngang trên nền cát, nước xanh, thấy rõ năm khe mang sau đầu, vây lưng; miệng khép, không thấy răng; không thợ lặn, không móc câu, không chữ. Crop 4:5 cho thẻ bốn lựa chọn (đầu, khe mang, vây lưng). Giấy phép kiểm ở trang gốc (Commons API): CC0."
+    },
+    "q3.q3_turtle": {
+      "same_as": "tray.tray_turtle"
+    },
+    "q3.q3_shrimp": {
+      "same_as": "tray.tray_shrimp",
+      "lesson": "ho-hap/vi-sao-ta-phai-tho"
+    },
+    "q3.q3_tadpole": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Tadpoles-338633.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Tadpoles-338633.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Tadpoles-338633",
+      "author": "Huskyherz",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0.2,
+        "top": 0,
+        "width": 0.53,
+        "height": 1
+      },
+      "note": "SK-063 (designer 22/11): chép mục `learn.explore.explore_tadpoles` của Explorer `goi-ten-va-nhom-dong-vat/ca-va-luong-cu` (same_as chỉ trỏ được trong cùng nhóm tuổi). Crop mới 4:5 cho thẻ bốn lựa chọn, lấy nhóm nòng nọc ở giữa (alt số nhiều)."
+    },
+    "q4": {
+      "same_as": "learn.explore.explore_skin"
+    },
+    "q4.q4_desert": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Erg_chebbi_sunrise.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Erg_chebbi_sunrise.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Erg chebbi sunrise",
+      "author": "JanSuchy",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Erg_chebbi_sunrise.jpg",
+      "crop": {
+        "left": 0,
+        "top": 0.05,
+        "width": 1,
+        "height": 0.5724
+      },
+      "note": "SK-063 (designer 22/11): chép mục `learn.explore.explore_sahara` của Explorer `noi-song-tren-trai-dat/sa-mac` (same_as chỉ trỏ được trong cùng nhóm tuổi). Crop 5:2 cho thẻ ba lựa chọn (đỉnh cồn cát và chân trời), như mục cắt 5:2 của Explorer moi-con-vat-mot-noi-song."
+    },
+    "q4.q4_pond": {
+      "same_as": "tray.tray_pond",
+      "lesson": "be-mat-trai-dat/dat-va-nuoc-tren-trai-dat",
+      "note": "Ao súng nia ở Bình Quới: đã xem, không có con ếch nào (brief q4_pond)."
+    },
+    "q4.q4_dry_ground": {
+      "same_as": "q2",
+      "lesson": "be-mat-trai-dat/dong-dat-va-song-than"
+    },
+    "q5": {
+      "same_as": "tray.tray_goldfish"
+    },
+    "q5.q5_eat": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Fish_feed.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/72/Fish_feed.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Fish feed",
+      "author": "Judethedeus",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0,
+        "top": 0.42,
+        "width": 1,
+        "height": 0.3
+      },
+      "note": "SK-063 (designer 22/11): KHÁC BRIEF. Viên thức ăn cho cá màu nâu đổ trong chậu nhựa hồng, chụp gần từ trên xuống; không cá, không tay người, không bao bì, không chữ. Không tìm được ảnh hợp lệ thức ăn cá nổi trên mặt nước mà không có cá đang đớp (Commons, Openverse, 22/11). Đề xuất alt: EN «Fish food pellets» · VI «Những viên thức ăn cho cá» (content-editor quyết). Crop 5:2 lấy đống viên thức ăn. Giấy phép kiểm ở trang gốc (Commons API): CC0."
+    },
+    "q5.q5_breathe": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Koi_Carp._(9962457875).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Koi_Carp._%289962457875%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Koi Carp. (9962457875)",
+      "author": "Bernard Spragg. NZ from Christchurch, New Zealand",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0,
+        "top": 0.3,
+        "width": 1,
+        "height": 0.6017
+      },
+      "note": "SK-063 (designer 22/11): cận đầu một con cá chép koi trắng đỏ trong ao, nhìn thẳng, miệng đang mở tròn; không có thức ăn, không bọt khí to, không tay người, không chữ. Không thấy rõ nắp mang (ảnh hợp lệ có cả miệng mở và nắp mang hé không tìm được). Crop 5:2 lấy đầu cá. Giấy phép kiểm ở trang gốc (Commons API): CC0."
+    },
+    "q5.q5_bubbles": {
+      "source": "Openverse/Flickr",
+      "openverse_id": "8d5aa1cc-d025-4ba3-838b-8ab1a52cad26",
+      "source_url": "https://www.flickr.com/photos/11599314@N00/399970490",
+      "file_url": "https://live.staticflickr.com/145/399970490_8c2421e199_b.jpg",
+      "title": "H2O",
+      "author": "Luz Adriana Villa A.",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "crop": {
+        "left": 0,
+        "top": 0.25,
+        "width": 1,
+        "height": 0.5333
+      },
+      "note": "SK-063 (designer 22/11): nhiều bọt khí to nhỏ nổi trong nước xanh, chụp gần; không cá, không máy sục khí, không ống dây, không chữ (khác ảnh bể cá sục khí của từ `oxygen` bài một). Crop 5:2. Openverse/Flickr: đã mở trang gốc 22/11, Flickr ghi license 4 = CC BY 2.0, tiêu đề «H2O», realname «Luz Adriana Villa»."
+    },
+    "q6": {
+      "same_as": "tray.tray_ant"
+    },
+    "vocab.insect": {
+      "same_as": "tray.tray_grasshopper"
+    },
+    "vocab.breathing_holes": {
+      "same_as": "learn.explore.explore_holes"
+    },
+    "vocab.skin": {
+      "same_as": "learn.explore.explore_skin"
+    },
+    "vocab.gills": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Head_and_Trunk_of_Caribbean_Reef_Shark_at_Tiger_Beach_Bahamas.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Head_and_Trunk_of_Caribbean_Reef_Shark_at_Tiger_Beach_Bahamas.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Head and Trunk of Caribbean Reef Shark at Tiger Beach Bahamas",
+      "author": "Dennis Hipp ( Zepto )",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "note": "SK-063 (designer 22/11): cùng ảnh cá mập của q3_shark, để nguyên khung 4:3 cho thẻ từ (thẻ từ 4:3, khung 4:5 của q3 lệch quá ngưỡng 1,6)."
+    },
+    "vocab.earthworm": {
+      "same_as": "tray.tray_earthworm"
+    },
+    "reward.mudskipper": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Periophthalmus_chrysospilos_12341802.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/db/Periophthalmus_chrysospilos_12341802.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Periophthalmus chrysospilos 12341802",
+      "author": "anukma",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "crop": {
+        "left": 0.14,
+        "top": 0.1,
+        "width": 0.6816,
+        "height": 0.85
+      },
+      "note": "SK-063 (designer 22/11): cá thòi lòi đốm vàng (Periophthalmus chrysospilos) trên bãi bùn ướt, hai vây ngực chống trên bùn, mắt lồi trên đỉnh đầu, chụp ngang tầm thấp; không người, không chữ. Crop vuông cho thẻ thưởng. Giấy phép kiểm ở trang gốc (Commons API): CC BY 4.0."
+    }
+  }
+}
