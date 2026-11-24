@@ -71,6 +71,11 @@ export function commonsSearchUrl(query: string, limit = 20): string {
  * and is enough for the pack (longest edge <= 1024 after crop and resize).
  */
 export const COMMONS_THUMB_WIDTH = 1280;
+/**
+ * Second standard width (SK-066), for JPEG/PNG/WebP originals 961–1280 px wide: they have no
+ * 1280 px copy, so they come as Commons' 960 px copy (commonsSmallThumbWidthFor).
+ */
+export const COMMONS_SMALL_THUMB_WIDTH = 960;
 /** Formats fetch may download as they are; others (TIFF…) always come as Commons' JPEG/PNG rendering. */
 const DIRECT_MIME = new Set(["image/jpeg", "image/png", "image/webp"]);
 
@@ -136,6 +141,21 @@ function commonsFileOf(page: Record<string, unknown>): CommonsFile | undefined {
 export function commonsDownloadUrl(file: Pick<CommonsFile, "url" | "thumb_url" | "width" | "mime">, width = COMMONS_THUMB_WIDTH): string {
   if (!file.thumb_url) return file.url;
   return file.width > width || !DIRECT_MIME.has(file.mime) ? file.thumb_url : file.url;
+}
+
+/**
+ * SK-066 (23/11): width of the second imageinfo lookup `images fetch` makes for a file, or
+ * undefined when the first answer (asked at COMMONS_THUMB_WIDTH) is enough.
+ * upload.wikimedia.org answers HTTP 429 to originals for hours, while standard thumbnail widths
+ * come from its cache. commonsDownloadUrl gives the original for a JPEG/PNG/WebP no wider than
+ * 1280 px; when that original is wider than COMMONS_SMALL_THUMB_WIDTH, ask again at that width
+ * and download its thumburl (commonsDownloadUrl(second answer, COMMONS_SMALL_THUMB_WIDTH)).
+ * An original no wider than 960 px (and any file without thumburl in the second answer) is still
+ * downloaded as the original, so it can still meet a 429.
+ */
+export function commonsSmallThumbWidthFor(file: Pick<CommonsFile, "url" | "thumb_url" | "width" | "mime">): number | undefined {
+  if (commonsDownloadUrl(file) !== file.url) return undefined;
+  return file.width > COMMONS_SMALL_THUMB_WIDTH ? COMMONS_SMALL_THUMB_WIDTH : undefined;
 }
 
 /** The one file of a commonsFileInfoUrl answer; undefined when the page is missing. */

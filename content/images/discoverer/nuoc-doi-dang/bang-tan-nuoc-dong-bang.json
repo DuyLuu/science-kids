@@ -1,0 +1,427 @@
+{
+  "note": "SK-067 (designer 24/11). Discoverer #9 Nước đổi dạng. Ảnh chỉ CC0, Public domain, PDM, CC BY (ghi công), đã mở trang gốc; ảnh cơ quan Mỹ đọc dòng credit (NPS Alaska Region trên Flickr là CC BY 2.0). Hình giấy cắt style E ở content/images/own/nuoc-doi-dang/ (script design/illustrations/nuoc-doi-dang/render.mjs, samples.mjs).",
+  "images": {
+    "w1": {
+      "same_as": "q6",
+      "lesson": "nuoc-doi-dang/khong-khi-o-quanh-ta"
+    },
+    "w1.w1_water": {
+      "same_as": "q3.q3_waterfall",
+      "lesson": "nuoc-doi-dang/the-ran-long-va-khi"
+    },
+    "w1.w1_air": {
+      "same_as": "learn.explore.explore_sky",
+      "lesson": "nuoc-doi-dang/khong-khi-o-quanh-ta"
+    },
+    "w1.w1_sand": {
+      "same_as": "tray.tray_sand",
+      "lesson": "nuoc-doi-dang/the-ran-long-va-khi"
+    },
+    "w2": {
+      "same_as": "learn.explore.explore_ice",
+      "lesson": "thoi-tiet-va-thien-tai/giong-sam-va-set"
+    },
+    "w3": {
+      "same_as": "learn.explore.explore_around",
+      "lesson": "nuoc-doi-dang/the-ran-long-va-khi"
+    },
+    "w3.w3_honey": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Honey_dripper_load.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/48/Honey_dripper_load.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Honey dripper load",
+      "author": "Matankic",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0.0,
+        "top": 0.2904,
+        "width": 1.0,
+        "height": 0.3191
+      },
+      "note": "Cùng ảnh tray.tray_honey của bài the-ran-long-va-khi, cắt riêng cho lựa chọn 5:2."
+    },
+    "w3.w3_ice": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Diamond_Beach_-_Flickr_-_great.escape.photos.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Diamond_Beach_-_Flickr_-_great.escape.photos.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Diamond Beach - Flickr - great.escape.photos",
+      "author": "Nils H.",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.0,
+        "top": 0.3,
+        "width": 1.0,
+        "height": 0.3999
+      },
+      "note": "Cùng ảnh q3.q3_ice của bài the-ran-long-va-khi, cắt riêng cho lựa chọn 5:2."
+    },
+    "w3.w3_bubbles": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Oceanbubblecloud.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/83/Oceanbubblecloud.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Oceanbubblecloud",
+      "author": "Duncan Rawlinson at www.thelastminuteblog.com",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.0,
+        "top": 0.2333,
+        "width": 1.0,
+        "height": 0.5333
+      },
+      "note": "Cùng ảnh learn.explore.explore_gas của bài the-ran-long-va-khi, cắt riêng cho lựa chọn 5:2."
+    },
+    "learn.explore.explore_poles": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Three_Ad%C3%A9lie_penguins.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Three_Ad%C3%A9lie_penguins.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Three Adélie penguins",
+      "author": "John Hardin",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "crop": {
+        "left": 0.1813,
+        "top": 0.0,
+        "width": 0.6375,
+        "height": 1.0
+      },
+      "note": "John Hardin (CC BY 4.0), Nam Cực: ba chim cánh cụt A-đê-li đứng trên băng biển phủ tuyết, biển sẫm phía sau; không người. Vòng 3 (tester vòng 2, phiên chính 24/11): thay ảnh Gentoo Penguins of Danco Island (có ba du khách, nền sỏi trần)."
+    },
+    "learn.explore.explore_melt": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Rock_Creek_-_Flickr_-_treegrow_(4).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/38/Rock_Creek_-_Flickr_-_treegrow_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Rock Creek - Flickr - treegrow (4)",
+      "author": "Katja Schulz from Washington, D. C., USA",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.1813,
+        "top": 0.0,
+        "width": 0.6375,
+        "height": 1.0
+      },
+      "note": "Katja Schulz (CC BY 2.0), Rock Creek: nước tan chảy thành dòng suối len giữa hai bờ tuyết, cây trơ lá; không người, nhà, đường. (Bản đầu chọn 'Melting snow - Norway.jpg': nhìn như tranh trắng đen, khó nhận ra, đã đổi.)"
+    },
+    "learn.explore.explore_freeze": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Frozen_Lake_Superior_shoreline_(6264ee06-e64a-49e9-ac7f-0e8d9dc53694).JPG",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/32/Frozen_Lake_Superior_shoreline_%286264ee06-e64a-49e9-ac7f-0e8d9dc53694%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Frozen Lake Superior shoreline",
+      "author": "NPS",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Frozen_Lake_Superior_shoreline_(6264ee06-e64a-49e9-ac7f-0e8d9dc53694).JPG",
+      "crop": {
+        "left": 0.1812,
+        "top": 0.0,
+        "width": 0.6375,
+        "height": 1.0
+      },
+      "note": "NPS (PD), hồ Superior: mặt hồ đóng băng có vết nứt, bờ tuyết, trời xanh; không người trượt băng, lều, xe."
+    },
+    "learn.explore.explore_same": {
+      "same_as": "learn.explore.explore_three",
+      "lesson": "nuoc-doi-dang/the-ran-long-va-khi"
+    },
+    "learn.explore.explore_lava": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Waves_breaking_at_Holei_Sea_Arch_(52018487478).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Waves_breaking_at_Holei_Sea_Arch_%2852018487478%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Waves breaking at Holei Sea Arch (52018487478)",
+      "author": "Hawai‘i Volcanoes NPS",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Waves_breaking_at_Holei_Sea_Arch_(52018487478).jpg",
+      "crop": {
+        "left": 0.4109,
+        "top": 0.0,
+        "width": 0.4781,
+        "height": 1.0
+      },
+      "note": "Chép mục be-mat-trai-dat/nui-lua learn.explore.explore_new_rock (discoverer), cắt riêng cho ô Học dọc 0,85."
+    },
+    "tray.tray_frozen_lake": {
+      "same_as": "learn.explore.explore_freeze"
+    },
+    "tray.tray_drip": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Icicle_-_with_water_drop_(3239749615).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/02/Icicle_-_with_water_drop_%283239749615%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Icicle - with water drop (3239749615)",
+      "author": "Serge Melki from Indianapolis, USA",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.0,
+        "top": 0.3569,
+        "width": 1.0,
+        "height": 0.5262
+      },
+      "note": "Serge Melki (CC BY 2.0): đầu một cột băng đang nhỏ giọt, giọt nước treo ở đầu; không mái nhà trong khung, người. Lệch brief nhẹ: không thấy mỏm đá."
+    },
+    "tray.tray_pebbles": {
+      "same_as": "learn.explore.explore_solid",
+      "lesson": "nuoc-doi-dang/the-ran-long-va-khi"
+    },
+    "tray.tray_frozen_puddle": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Frozen_puddle,_Ehrenbach.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Frozen_puddle%2C_Ehrenbach.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Frozen puddle, Ehrenbach",
+      "author": "Gerda Arendt",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0.125,
+        "top": 0.0,
+        "width": 0.75,
+        "height": 1.0
+      },
+      "note": "Gerda Arendt (CC0): vũng nước trên đường đất đã đóng băng, viền băng trắng, lá khô quanh mép, chụp từ trên; không chân người, bánh xe."
+    },
+    "tray.tray_snowmelt": {
+      "same_as": "learn.explore.explore_melt"
+    },
+    "tray.tray_sand": {
+      "same_as": "tray.tray_sand",
+      "lesson": "nuoc-doi-dang/the-ran-long-va-khi"
+    },
+    "q1": {
+      "same_as": "learn.explore.explore_poles"
+    },
+    "q1.q1_frozen_lake": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Frozen_Lake_Superior_shoreline_(6264ee06-e64a-49e9-ac7f-0e8d9dc53694).JPG",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/32/Frozen_Lake_Superior_shoreline_%286264ee06-e64a-49e9-ac7f-0e8d9dc53694%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Frozen Lake Superior shoreline",
+      "author": "NPS",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Frozen_Lake_Superior_shoreline_(6264ee06-e64a-49e9-ac7f-0e8d9dc53694).JPG",
+      "crop": {
+        "left": 0.0,
+        "top": 0.2333,
+        "width": 1.0,
+        "height": 0.5333
+      },
+      "note": "Cùng ảnh learn.explore.explore_freeze, cắt riêng cho lựa chọn 5:2."
+    },
+    "q1.q1_melt": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Rock_Creek_-_Flickr_-_treegrow_(4).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/38/Rock_Creek_-_Flickr_-_treegrow_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Rock Creek - Flickr - treegrow (4)",
+      "author": "Katja Schulz from Washington, D. C., USA",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.0,
+        "top": 0.2333,
+        "width": 1.0,
+        "height": 0.5333
+      },
+      "note": "Cùng ảnh learn.explore.explore_melt, cắt riêng cho lựa chọn 5:2."
+    },
+    "q1.q1_pebbles": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ganges_river_pebbles_diff_16k_(Amal_Kumar_via_Poly_Haven).png",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Ganges_river_pebbles_diff_16k_%28Amal_Kumar_via_Poly_Haven%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Ganges river pebbles diff 16k (Amal Kumar via Poly Haven)",
+      "author": "Amal Kumar ( https://polyhaven.com/all?a=Amal%20Kumar / https://web.archive.org/web/20230902205408/https://polyhaven.com/all?a=Amal%20Kumar ) via Poly Haven",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0.0,
+        "top": 0.3,
+        "width": 1.0,
+        "height": 0.4
+      },
+      "note": "Cùng ảnh learn.explore.explore_solid của bài the-ran-long-va-khi, cắt riêng cho lựa chọn 5:2."
+    },
+    "q2": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Walden_Pond,_2010.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Walden_Pond%2C_2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Walden Pond, 2010",
+      "author": "ptwo from Allahabad, India",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.0567,
+        "top": 0.0,
+        "width": 0.8865,
+        "height": 1.0
+      },
+      "note": "ptwo (CC BY 2.0), ao Walden cuối thu: mặt nước phẳng, chưa có băng, cây thay lá. Hình câu bị ẩn (mọi thẻ có hình); trời xanh chứ không xám như brief."
+    },
+    "q2.q2_melts": {
+      "same_as": "tray.tray_drip"
+    },
+    "q2.q2_freezes": {
+      "same_as": "tray.tray_frozen_puddle"
+    },
+    "q2.q2_flows": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Coal_Creek_04109.JPG",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Coal_Creek_04109.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Coal Creek 04109",
+      "author": "Walter Siegmund",
+      "license": "CC BY 2.5",
+      "license_url": "https://creativecommons.org/licenses/by/2.5",
+      "crop": {
+        "left": 0.0,
+        "top": 0.2252,
+        "width": 1.0,
+        "height": 0.7496
+      },
+      "note": "Chép mục be-mat-trai-dat/dat-va-nuoc-tren-trai-dat tray.tray_stream (discoverer), cắt riêng cho thẻ từ 1:1."
+    },
+    "q3": {
+      "same_as": "tray.tray_sand",
+      "lesson": "nuoc-doi-dang/the-ran-long-va-khi"
+    },
+    "q3.q3_iceberg": {
+      "same_as": "tray.tray_iceberg",
+      "lesson": "da-va-dat/vo-trai-dat"
+    },
+    "q3.q3_marble": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Tennessee-marble-boulder-tn1.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Tennessee-marble-boulder-tn1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Tennessee-marble-boulder-tn1",
+      "author": "Brian Stansberry",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "crop": {
+        "left": 0.275,
+        "top": 0.0,
+        "width": 0.45,
+        "height": 1.0
+      },
+      "note": "Brian Stansberry (CC BY 3.0), Knoxville: tảng đá cẩm thạch hồng trắng nằm giữa cỏ ngoài trời; không người, chữ. Vòng 3 (tester vòng 2, phiên chính 24/11): thay hình ghép nền studio (một câu một kiểu hình)."
+    },
+    "q3.q3_snow": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_34005_Pine_branch_in_snow.JPG",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/PikiWiki_Israel_34005_Pine_branch_in_snow.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "PikiWiki Israel 34005 Pine branch in snow",
+      "author": "Dror Feitelson",
+      "license": "CC BY 2.5",
+      "license_url": "https://creativecommons.org/licenses/by/2.5",
+      "crop": {
+        "left": 0.2,
+        "top": 0.0,
+        "width": 0.6,
+        "height": 1.0
+      },
+      "note": "Dror Feitelson (CC BY 2.5): tuyết trắng phủ trên cành thông xanh có quả, tuyết đang rơi; không người, nhà."
+    },
+    "q3.q3_shell": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Seashell_on_the_beach_-_Flickr_-_faktor1komma5.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Seashell_on_the_beach_-_Flickr_-_faktor1komma5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Seashell on the beach - Flickr - faktor1komma5",
+      "author": "faktor1komma5 /by Claus P. Heibel from Didim/Aydın, Türkiye",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.2352,
+        "top": 0.0,
+        "width": 0.5296,
+        "height": 1.0
+      },
+      "note": "Chép mục be-mat-trai-dat/nui-lua tray.tray_shell (discoverer), cắt riêng cho lựa chọn 4:5."
+    },
+    "q4": {
+      "own": {
+        "file": "content/images/own/nuoc-doi-dang/bang-tan-nuoc-dong-bang.q4.jpg",
+        "method": "drawn"
+      },
+      "title": "A flat rock in warm sunshine",
+      "note": "Giấy cắt style E (SK-067), designer vẽ 24/11 (design/illustrations/nuoc-doi-dang/render.mjs, samples.mjs)."
+    },
+    "q4.q4_puddle": {
+      "own": {
+        "file": "content/images/own/nuoc-doi-dang/bang-tan-nuoc-dong-bang.q4.q4_puddle.jpg",
+        "method": "drawn"
+      },
+      "title": "A puddle of water on the rock",
+      "note": "Giấy cắt style E (SK-067), designer vẽ 24/11 (design/illustrations/nuoc-doi-dang/render.mjs, samples.mjs)."
+    },
+    "q4.q4_block": {
+      "own": {
+        "file": "content/images/own/nuoc-doi-dang/bang-tan-nuoc-dong-bang.q4.q4_block.jpg",
+        "method": "drawn"
+      },
+      "title": "A big block of ice on the rock",
+      "note": "Giấy cắt style E (SK-067), designer vẽ 24/11 (design/illustrations/nuoc-doi-dang/render.mjs, samples.mjs)."
+    },
+    "q4.q4_smaller": {
+      "own": {
+        "file": "content/images/own/nuoc-doi-dang/bang-tan-nuoc-dong-bang.q4.q4_smaller.jpg",
+        "method": "drawn"
+      },
+      "title": "Smaller ice with water around it",
+      "note": "Giấy cắt style E (SK-067), designer vẽ 24/11 (design/illustrations/nuoc-doi-dang/render.mjs, samples.mjs)."
+    },
+    "q5": {
+      "same_as": "learn.explore.explore_new_rock",
+      "lesson": "be-mat-trai-dat/nui-lua"
+    },
+    "q6": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:The_Breaking_Up_of_the_Ice_on_the_Teno_River_-_51260424877.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/The_Breaking_Up_of_the_Ice_on_the_Teno_River_-_51260424877.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "The Breaking Up of the Ice on the Teno River - 51260424877",
+      "author": "Ninara",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.0556,
+        "top": 0.0,
+        "width": 0.8888,
+        "height": 1.0
+      },
+      "note": "Cùng ảnh learn.explore.explore_three của bài the-ran-long-va-khi, cắt riêng cho hình câu 4:3."
+    },
+    "vocab.melt": {
+      "same_as": "tray.tray_drip"
+    },
+    "vocab.freeze": {
+      "same_as": "tray.tray_frozen_puddle"
+    },
+    "vocab.ice": {
+      "same_as": "tray.tray_iceberg",
+      "lesson": "da-va-dat/vo-trai-dat"
+    },
+    "vocab.icicle": {
+      "same_as": "reward.icicle_card"
+    },
+    "vocab.snow": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_34005_Pine_branch_in_snow.JPG",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/PikiWiki_Israel_34005_Pine_branch_in_snow.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "PikiWiki Israel 34005 Pine branch in snow",
+      "author": "Dror Feitelson",
+      "license": "CC BY 2.5",
+      "license_url": "https://creativecommons.org/licenses/by/2.5",
+      "note": "Cùng ảnh q3.q3_snow, cắt riêng cho thẻ từ vựng 4:3."
+    },
+    "reward.icicle_card": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Icicles,_rock_and_tress._(4e7fee8621074de29960067e72d86ff9).JPG",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Icicles%2C_rock_and_tress._%284e7fee8621074de29960067e72d86ff9%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Icicles",
+      "author": "Steve Redman ( MORA )",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Icicles,_rock_and_tress._(4e7fee8621074de29960067e72d86ff9).JPG",
+      "crop": {
+        "left": 0.125,
+        "top": 0.0,
+        "width": 0.75,
+        "height": 1.0
+      },
+      "note": "Steve Redman, NPS NPGallery (PD), Mount Rainier: hàng cột băng dài rủ từ mỏm đá phủ tuyết cạnh cây thông, không nhỏ giọt; không mái nhà, người."
+    }
+  }
+}

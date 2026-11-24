@@ -1,0 +1,411 @@
+{
+  "note": "SK-066 bài 5. Designer (agent, bài 5–8) chọn 23/11/2026, chờ Duy duyệt. Ảnh nguồn chỉ CC0, Public domain, CC BY, đã mở trang gốc; ảnh NOAA đọc dòng credit. Cá lồng đèn (không có ảnh sống hợp lệ) đổi thành cá rìu biển sâu và thẻ bạch tuộc Dumbo; q3_squid đổi thành q3_jelly (phiên chính chốt 23/11, xem ticket). explore_light là giấy cắt do designer bài 1–4 vẽ.",
+  "images": {
+    "w1": {
+      "same_as": "tray.tray_atlantic",
+      "lesson": "be-mat-trai-dat/cac-chau-luc-va-dai-duong"
+    },
+    "w1.w1_shallow": {
+      "same_as": "tray_shallows",
+      "lesson": "dai-duong/day-bien-co-gi"
+    },
+    "w1.w1_icy": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Arctic_ice.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/68/Arctic_ice.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Arctic ice",
+      "author": "Patrick Kelley",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0,
+        "top": 0.22,
+        "width": 1,
+        "height": 0.6023
+      },
+      "note": "Chép mục noi-song-tren-trai-dat/bac-cuc q3.q3_ice (Explorer; same_as chỉ trỏ trong cùng nhóm tuổi). Giữ crop 5:2 của mục gốc (thẻ ba lựa chọn)."
+    },
+    "w1.w1_river": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Song_Lo_@Nam_TpHaGiang%272005.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Song_Lo_%40Nam_TpHaGiang%272005.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Song Lo @Nam TpHaGiang'2005",
+      "author": "BacLuong at Vietnamese Wikipedia",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Song_Lo_@Nam_TpHaGiang%272005.jpg",
+      "crop": {
+        "left": 0,
+        "top": 0.3083,
+        "width": 1,
+        "height": 0.6917
+      },
+      "note": "Chép mục nui-song-va-bien/song-va-ho learn.explore.explore_river (Explorer; same_as chỉ trỏ trong cùng nhóm tuổi). Crop 5:2 quanh mặt sông và bờ tre (thẻ ba lựa chọn)."
+    },
+    "w2": {
+      "same_as": "q1.q1_moon",
+      "lesson": "he-mat-troi/trai-dat-quay-quanh-mat-troi-mot-nam"
+    },
+    "w3": {
+      "same_as": "learn.explore.explore_night",
+      "lesson": "nao-bo-va-giac-quan/giac-quan-cua-con-vat"
+    },
+    "learn.explore.explore_far_below": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Soleil_%C3%A0_travers_un_paysage_sous-marin_de_Bretagne_(Ifremer_00378-48922_-_912).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Soleil_%C3%A0_travers_un_paysage_sous-marin_de_Bretagne_%28Ifremer_00378-48922_-_912%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Soleil à travers un paysage sous-marin de Bretagne (Ifremer 00378-48922 - 912)",
+      "author": "Olivier Dugornay",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "crop": {
+        "left": 0,
+        "top": 0,
+        "width": 1,
+        "height": 0.7852
+      },
+      "note": "Ifremer (CC BY 4.0), chụp dưới nước biển Bretagne: nắng ở trên, nước sẫm dần xuống dưới, không người, không chữ. Ảnh dọc, crop 0,85:1 phần trên; dùng cho ô Học, q1, q3 (ẩn), w3 bài 6, q4 bài 8 (ẩn)."
+    },
+    "learn.explore.explore_light": {
+      "own": {
+        "file": "content/images/own/dai-duong/bien-sau-toi-tam.learn.explore.explore_light.jpg",
+        "method": "drawn"
+      },
+      "title": "Sea layers from bright blue to almost black",
+      "note": "Giấy cắt style E (SK-066), designer bài 1–4 vẽ 23/11 (script design/illustrations/dai-duong/render.mjs, bộ mảnh sea.mjs); designer bài 5–8 nối mục own. Không mũi tên, chữ, số."
+    },
+    "learn.explore.explore_cold": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Dumbo-hires_(cropped).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Dumbo-hires_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Dumbo-hires (cropped)",
+      "author": "NOAA Okeanos Explorer",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Dumbo-hires_(cropped).jpg",
+      "crop": {
+        "left": 0.1202,
+        "top": 0,
+        "width": 0.7195,
+        "height": 1
+      },
+      "note": "NOAA Okeanos Explorer EX1402 (PD): bạch tuộc Dumbo (Grimpoteuthis) sống, bơi trong nước tối; bản Commons đã cắt sẵn, không chữ, không chấm laser, không tay máy. Crop 0,85:1."
+    },
+    "learn.explore.explore_glow": {
+      "own": {
+        "file": "content/images/own/dai-duong/bien-sau-toi-tam.learn.explore.explore_glow.jpg",
+        "method": "drawn"
+      },
+      "title": "A small fish and a jellyfish with glowing spots",
+      "note": "Giấy cắt style E (SK-066), designer bài 1–4 vẽ (tester vòng 1 lỗi 3: ảnh sứa NOAA quá nhỏ cho ô Học). Ảnh sứa chuyển xuống tray.tray_glow_jelly."
+    },
+    "learn.explore.explore_no_plants": {
+      "same_as": "tray_deep_mud",
+      "lesson": "dai-duong/day-bien-co-gi"
+    },
+    "tray.tray_kelp": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:MBNMS_-_kelp_forest_(28127778655).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/MBNMS_-_kelp_forest_%2828127778655%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "MBNMS - kelp forest (28127778655)",
+      "author": "National Marine Sanctuaries",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:MBNMS_-_kelp_forest_(28127778655).jpg",
+      "crop": {
+        "left": 0.0866,
+        "top": 0,
+        "width": 0.6669,
+        "height": 1
+      },
+      "note": "NOAA MBNMS (Chad King/NOAA, PD): rừng tảo bẹ có nắng xuyên, vài con cá, không thợ lặn. Crop vuông."
+    },
+    "tray.tray_hatchetfish": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hatchetfish_bioluminescence.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Hatchetfish_bioluminescence.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Hatchetfish bioluminescence",
+      "author": "HulloThere",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "crop": {
+        "left": 0.0846,
+        "top": 0,
+        "width": 0.6707,
+        "height": 1
+      },
+      "note": "HulloThere (CC BY 4.0): cá rìu biển sâu (Argyropelecus olfersii) phát ánh xanh từ các đốm sáng dọc bụng, nền tối; ánh sáng là của chính con cá. Ảnh hơi mờ (chụp trong tối). Thay cá lồng đèn: không có ảnh cá lồng đèn sống hợp lệ (phiên chính chốt 23/11). Crop vuông (kệ, q3 4:5, từ vựng)."
+    },
+    "tray.tray_seagrass": {
+      "same_as": "tray_seagrass",
+      "lesson": "dai-duong/day-bien-co-gi"
+    },
+    "tray.tray_dumbo": {
+      "same_as": "learn.explore.explore_cold"
+    },
+    "tray.tray_snow": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Marine_snow.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/59/Marine_snow.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Marine snow",
+      "author": "NOAA National Ocean Service",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Marine_snow.jpg",
+      "note": "NOAA National Ocean Service (PD): tuyết biển, những mẩu trắng lơ lửng trong nước xanh; vuông 720 px, không chữ. Nước xanh sáng hơn brief (không tìm được ảnh tuyết biển tối hợp lệ)."
+    },
+    "tray.tray_reef": {
+      "same_as": "tray.tray_reef_fish",
+      "lesson": "dai-duong/ran-san-ho"
+    },
+    "tray.tray_glow_jelly": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Expl2285_-_Flickr_-_NOAA_Photo_Library.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/00/Expl2285_-_Flickr_-_NOAA_Photo_Library.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Expl2285 - Flickr - NOAA Photo Library",
+      "author": "IFE, URI-IAO, UW, Lost City Science Party; NOAA/OAR/OER; The Lost City 2005 Expedition.",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Expl2285_-_Flickr_-_NOAA_Photo_Library.jpg",
+      "crop": {
+        "left": 0.4375,
+        "top": 0.0407,
+        "width": 0.1771,
+        "height": 0.3704
+      },
+      "note": "NOAA Photo Library expl2285 (Lost City 2005, NOAA/OAR/OER cùng IFE, URI-IAO, UW; trang ghi PD): \"a lone bioluminescent jellyfish\" trong nước tối. Khung video nhỏ, crop chặt quanh con sứa (khoảng 227×267 px sau fetch): ảnh mềm, chỉ dùng ở ô kệ, thẻ 4:5 q3, thẻ xếp q4 (ô nhỏ). Trước đây là nguồn của ô Học explore_glow (nay là giấy cắt)."
+    },
+    "tray.tray_sea_cucumber": {
+      "same_as": "tray_deep_mud",
+      "lesson": "dai-duong/day-bien-co-gi"
+    },
+    "q1": {
+      "same_as": "learn.explore.explore_far_below"
+    },
+    "q1.q1_warm": {
+      "source": "Openverse/Flickr",
+      "openverse_id": "b8e027ed-9368-4e92-b7c3-ef84d3edd6c4",
+      "source_url": "https://www.flickr.com/photos/51647007@N08/5015135610",
+      "file_url": "https://live.staticflickr.com/4152/5015135610_baf5917cfd_b.jpg",
+      "title": "reef4436",
+      "author": "NOAA Photo Library",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "crop": {
+        "left": 0,
+        "top": 0.27,
+        "width": 1,
+        "height": 0.3
+      },
+      "note": "Chép mục dai-duong/ran-san-ho tray.tray_reef_fish (cần khung cắt riêng). Crop 5:2 dải rạn san hô và mặt nước có nắng (thẻ ba lựa chọn; w1 bài 7 trỏ tới). Thay ảnh sea fans PNG (ho-hap q4): Commons trả HTTP 429 liên tục với file đó khi fetch 23/11."
+    },
+    "q1.q1_cold_dark": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Bathykorus_bouilloni.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Bathykorus_bouilloni.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Bathykorus bouilloni",
+      "author": "Kevin Raskoff",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Bathykorus_bouilloni.jpg",
+      "crop": {
+        "left": 0,
+        "top": 0.22,
+        "width": 1,
+        "height": 0.4
+      },
+      "note": "Chép mục noi-song-tren-trai-dat/bien-va-dai-duong learn.explore.explore_deep (Explorer; same_as chỉ trỏ trong cùng nhóm tuổi). Crop 5:2 quanh chuông sứa cho thẻ ba lựa chọn."
+    },
+    "q1.q1_seaweed": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:MBNMS_-_kelp_forest_(28127778655).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/MBNMS_-_kelp_forest_%2828127778655%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "MBNMS - kelp forest (28127778655)",
+      "author": "National Marine Sanctuaries",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:MBNMS_-_kelp_forest_(28127778655).jpg",
+      "crop": {
+        "left": 0,
+        "top": 0.1501,
+        "width": 1,
+        "height": 0.5998
+      },
+      "note": "Cùng ảnh tray_kelp, crop 5:2 cho thẻ ba lựa chọn."
+    },
+    "q2": {
+      "same_as": "tray.tray_atlantic",
+      "lesson": "be-mat-trai-dat/cac-chau-luc-va-dai-duong"
+    },
+    "q2.q2_reef": {
+      "same_as": "tray.tray_reef_fish",
+      "lesson": "dai-duong/ran-san-ho"
+    },
+    "q2.q2_deep_sea": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Bathykorus_bouilloni.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Bathykorus_bouilloni.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Bathykorus bouilloni",
+      "author": "Kevin Raskoff",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Bathykorus_bouilloni.jpg",
+      "note": "Chép mục noi-song-tren-trai-dat/bien-va-dai-duong learn.explore.explore_deep (Explorer; same_as chỉ trỏ trong cùng nhóm tuổi). Ảnh vuông, không crop (thẻ từ 1:1, từ vựng)."
+    },
+    "q2.q2_beach": {
+      "source": "Openverse/Flickr",
+      "openverse_id": "50fafe28-ce1e-4cf1-a5a7-db7d8654e83b",
+      "source_url": "https://www.flickr.com/photos/85675121@N04/7848767300",
+      "file_url": "https://live.staticflickr.com/8304/7848767300_609fb198f4_b.jpg",
+      "title": "Qui Nhon Beach",
+      "author": "Loi Nguyen Duc",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "crop": {
+        "left": 0.0665,
+        "top": 0,
+        "width": 0.667,
+        "height": 1
+      },
+      "note": "Chép mục nui-song-va-bien/bai-bien-dao-va-vinh learn.explore.explore_sandy (Explorer; same_as chỉ trỏ trong cùng nhóm tuổi). Crop vuông quanh bãi cát."
+    },
+    "q3": {
+      "same_as": "learn.explore.explore_far_below"
+    },
+    "q3.q3_hatchetfish": {
+      "same_as": "tray.tray_hatchetfish"
+    },
+    "q3.q3_jelly": {
+      "same_as": "tray.tray_glow_jelly"
+    },
+    "q3.q3_moon": {
+      "same_as": "q1.q1_moon",
+      "lesson": "he-mat-troi/trai-dat-quay-quanh-mat-troi-mot-nam"
+    },
+    "q3.q3_silver_fish": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Jack_mackerel_school.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Jack_mackerel_school.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Silver fish flashing in the sunlight",
+      "author": "NMFS/Southwest Fisheries Science Center",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Jack_mackerel_school.jpg",
+      "crop": {
+        "left": 0.2167,
+        "top": 0,
+        "width": 0.5665,
+        "height": 1
+      },
+      "note": "NOAA NMFS Southwest Fisheries Science Center (PD, fish2500): đàn cá nục (jack mackerel) vảy bạc loé sáng trong nước xanh, không lưới, không người. Crop 0,85:1 (thẻ bốn lựa chọn 4:5, ô kệ và thẻ xếp bài 8)."
+    },
+    "q4": {
+      "same_as": "tray_sunny_sea",
+      "lesson": "thoi-tiet-va-thien-tai/mua-mua-bao"
+    },
+    "q4.q4_black": {
+      "same_as": "tray.tray_glow_jelly"
+    },
+    "q4.q4_bright": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Soleil_%C3%A0_travers_un_paysage_sous-marin_de_Bretagne_(Ifremer_00378-48922_-_910).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Soleil_%C3%A0_travers_un_paysage_sous-marin_de_Bretagne_%28Ifremer_00378-48922_-_910%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Soleil à travers un paysage sous-marin de Bretagne (Ifremer 00378-48922 - 910)",
+      "author": "Olivier Dugornay",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "crop": {
+        "left": 0.25,
+        "top": 0.0537,
+        "width": 0.5,
+        "height": 0.3926
+      },
+      "note": "Ifremer (Olivier Dugornay, CC BY 4.0), biển Bretagne: chụp ngay dưới mặt nước, nắng toả thành tia trong nước xanh. Crop 0,85:1 quanh vùng nắng (sáng nhất loạt ảnh: độ sáng trung bình 42/255). Dùng ở thẻ xếp q4, từ sunlight, thẻ từ w1 bài 6."
+    },
+    "q4.q4_dim": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Soleil_%C3%A0_travers_un_paysage_sous-marin_de_Bretagne_(Ifremer_00378-48922_-_907).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Soleil_%C3%A0_travers_un_paysage_sous-marin_de_Bretagne_%28Ifremer_00378-48922_-_907%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Soleil à travers un paysage sous-marin de Bretagne (Ifremer 00378-48922 - 907)",
+      "author": "Olivier Dugornay",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "crop": {
+        "left": 0,
+        "top": 0.2448,
+        "width": 0.45,
+        "height": 0.4172
+      },
+      "note": "Ifremer (Olivier Dugornay, CC BY 4.0), cùng loạt ảnh Bretagne với q4_bright nhưng ảnh khác (907): crop 0,72 ở mép trái phía dưới, chỉ còn tia nắng nhạt ở góc trên, nước xanh thẫm tối dần; không thấy mặt nước, không thấy Mặt Trời, không cá (sửa lỗi 1 tester vòng 1)."
+    },
+    "q5": {
+      "same_as": "tray.tray_snow"
+    },
+    "q5.q5_turtle": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Chelonia_mydas_(green_sea_turtle)_(San_Salvador_Island,_Bahamas)_6_(15561499144).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Chelonia_mydas_%28green_sea_turtle%29_%28San_Salvador_Island%2C_Bahamas%29_6_%2815561499144%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Chelonia mydas (green sea turtle) (San Salvador Island, Bahamas) 6 (15561499144)",
+      "author": "James St. John",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0,
+        "top": 0.2268,
+        "width": 1,
+        "height": 0.5463
+      },
+      "note": "James St. John (CC BY 2.0), Bahamas: rùa xanh bơi sát thảm cỏ biển nông có nắng; không thẻ gắn trên mai. Crop 5:2."
+    },
+    "q5.q5_sea_cucumber": {
+      "same_as": "tray_deep_mud",
+      "lesson": "dai-duong/day-bien-co-gi"
+    },
+    "q5.q5_clownfish": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Common_clownfish.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Common_clownfish.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Clownfish in an anemone",
+      "author": "Janderk",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Common_clownfish.jpg",
+      "crop": {
+        "left": 0,
+        "top": 0.1533,
+        "width": 1,
+        "height": 0.5333
+      },
+      "note": "Chép mục noi-song-tren-trai-dat/bien-va-dai-duong tray.tray_clownfish (Explorer; same_as chỉ trỏ trong cùng nhóm tuổi). Crop 5:2 quanh cá hề."
+    },
+    "q6": {
+      "same_as": "tray.tray_kelp"
+    },
+    "vocab.deep_sea": {
+      "same_as": "q2.q2_deep_sea"
+    },
+    "vocab.sunlight": {
+      "same_as": "q4.q4_bright"
+    },
+    "vocab.glow": {
+      "own": {
+        "file": "content/images/own/dai-duong/bien-sau-toi-tam.vocab.glow.jpg",
+        "method": "drawn"
+      },
+      "title": "A small fish and a jellyfish with glowing spots",
+      "note": "Giấy cắt style E (SK-066), designer bài 1–4 23/11 (tester vòng 2 lỗi 5): bản 4:3 cắt riêng của explore_glow cho thẻ từ, cá rìu trên trái, sứa bên phải, xúc tu không chạm mép dưới; không same_as tới ô Học vuông."
+    },
+    "vocab.seaweed": {
+      "same_as": "tray.tray_kelp"
+    },
+    "vocab.hatchetfish": {
+      "same_as": "tray.tray_hatchetfish"
+    },
+    "reward.dumbo_octopus_card": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Mar22-1-hires.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/69/Mar22-1-hires.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "An octopus with two fins, swimming above the sea floor",
+      "author": "NOAA Okeanos Explorer",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Mar22-1-hires.jpg",
+      "crop": {
+        "left": 0.2987,
+        "top": 0,
+        "width": 0.5625,
+        "height": 1
+      },
+      "note": "NOAA Okeanos Explorer (PD), Mar22-1-hires: bạch tuộc Dumbo (Grimpoteuthis) sống, bơi bằng hai vây trên đáy biển sâu; con khác, dáng khác ảnh explore_cold; không chữ, không chấm laser, không tay máy. Ảnh gốc 1920×1080, crop vuông quanh con vật (≥720 px sau fetch). Thay Grimpoteuthis_bathynectes.jpg (gốc 1280×720, cắt vuông chỉ còn 405 px)."
+    }
+  }
+}

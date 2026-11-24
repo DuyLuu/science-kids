@@ -1,0 +1,443 @@
+{
+  "note": "SK-067 (designer 24/11). Discoverer #9 Nước đổi dạng. Ảnh chỉ CC0, Public domain, PDM, CC BY (ghi công), đã mở trang gốc; ảnh cơ quan Mỹ đọc dòng credit (NPS Alaska Region trên Flickr là CC BY 2.0). Hình giấy cắt style E ở content/images/own/nuoc-doi-dang/ (script design/illustrations/nuoc-doi-dang/render.mjs, samples.mjs).",
+  "images": {
+    "w1": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Waterhole_Okaukuejo_Camp_in_Etosha_National_Park.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/47/Waterhole_Okaukuejo_Camp_in_Etosha_National_Park.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Waterhole Okaukuejo Camp in Etosha National Park",
+      "author": "Hka1987",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "note": "Cùng ảnh learn.explore.explore_faster của bài nuoc-bay-hoi, cắt riêng cho hình câu 4:3."
+    },
+    "w2": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Pangetkon,_Shan_Hills,_Myanmar,_Single_tree_in_the_field,_blue_sky,_landscape_in_remote_Myanmar.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Pangetkon%2C_Shan_Hills%2C_Myanmar%2C_Single_tree_in_the_field%2C_blue_sky%2C_landscape_in_remote_Myanmar.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Pangetkon, Shan Hills, Myanmar, Single tree in the field, blue sky, landscape in remote Myanmar",
+      "author": "Vyacheslav Argenberg",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "crop": {
+        "left": 0.2053,
+        "top": 0.0,
+        "width": 0.7493,
+        "height": 1.0
+      },
+      "note": "Cùng ảnh learn.explore.explore_sky của bài khong-khi-o-quanh-ta, cắt riêng cho hình câu 4:3."
+    },
+    "w3": {
+      "same_as": "learn.explore.explore_cloudy",
+      "lesson": "thoi-tiet-va-thien-tai/nang-mua-gio-may"
+    },
+    "learn.explore.explore_into_air": {
+      "same_as": "learn.explore.explore_evaporate",
+      "lesson": "nuoc-doi-dang/nuoc-bay-hoi"
+    },
+    "learn.explore.explore_condense": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Bison_breath_on_a_cool_morning_(33792426748).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Bison_breath_on_a_cool_morning_%2833792426748%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Bison breath on a cool morning (33792426748)",
+      "author": "Yellowstone National Park",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Bison_breath_on_a_cool_morning_(33792426748).jpg",
+      "crop": {
+        "left": 0.1367,
+        "top": 0.0,
+        "width": 0.5666,
+        "height": 1.0
+      },
+      "note": "Yellowstone National Park (NPS, PD): bò rừng bison đi trên đường tuyết buổi sáng lạnh, thở ra làn trắng từ mũi, nắng sớm chiếu; không người, hàng rào. Brief cho phép ngựa, bò, dê; không tìm được ảnh ngựa hợp lệ (24/11). alt bài nói 'horse', cần sửa, xem ticket."
+    },
+    "learn.explore.explore_dew": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:SpiderWebWithDew.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/SpiderWebWithDew.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "SpiderWebWithDew",
+      "author": "Abhijitsmiles",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "crop": {
+        "left": 0.1428,
+        "top": 0.0,
+        "width": 0.7144,
+        "height": 1.0
+      },
+      "note": "Abhijitsmiles (CC BY 3.0): mạng nhện đọng đầy giọt sương tròn, nền xanh mờ; không người."
+    },
+    "learn.explore.explore_fog": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Vallee-brouillard.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/46/Vallee-brouillard.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Vallee-brouillard",
+      "author": "Thomas Bresson",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "crop": {
+        "left": 0.2224,
+        "top": 0.0,
+        "width": 0.5552,
+        "height": 1.0
+      },
+      "note": "Thomas Bresson (CC BY 3.0), dãy Jura (Pháp): sương mù trắng phủ kín thung lũng, đồi rừng nhô lên, nhìn từ trên cao lúc sáng sớm; không người, nhà, đường."
+    },
+    "tray.tray_dew_web": {
+      "same_as": "learn.explore.explore_dew"
+    },
+    "tray.tray_stream": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Coal_Creek_04109.JPG",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Coal_Creek_04109.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Coal Creek 04109",
+      "author": "Walter Siegmund",
+      "license": "CC BY 2.5",
+      "license_url": "https://creativecommons.org/licenses/by/2.5",
+      "crop": {
+        "left": 0.0,
+        "top": 0.2252,
+        "width": 1.0,
+        "height": 0.7496
+      },
+      "note": "Chép mục be-mat-trai-dat/dat-va-nuoc-tren-trai-dat tray.tray_stream (discoverer), cắt riêng cho kệ 1:1."
+    },
+    "tray.tray_valley_fog": {
+      "same_as": "learn.explore.explore_fog"
+    },
+    "tray.tray_white_cloud": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Cumulus_congestus_clouds_(27075262952).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Cumulus_congestus_clouds_%2827075262952%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Cumulus congestus clouds (27075262952)",
+      "author": "HO JJ from Taipei, Taiwan",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0.1665,
+        "top": 0.0,
+        "width": 0.6669,
+        "height": 1.0
+      },
+      "note": "Chép mục be-mat-trai-dat/dat-va-nuoc-tren-trai-dat q2.q2_cloud (discoverer), cắt riêng cho kệ 1:1."
+    },
+    "tray.tray_dew_grass": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Drops_of_Dew_on_Prairie_Cordgrass_(12757967783).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/84/Drops_of_Dew_on_Prairie_Cordgrass_%2812757967783%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Drops of Dew on Prairie Cordgrass (12757967783)",
+      "author": "USFWS Mountain-Prairie",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Drops_of_Dew_on_Prairie_Cordgrass_(12757967783).jpg",
+      "crop": {
+        "left": 0.1313,
+        "top": 0.0,
+        "width": 0.6373,
+        "height": 1.0
+      },
+      "note": "USFWS Mountain-Prairie (PD): giọt sương tròn trong veo trên ngọn cỏ, nền xanh mờ."
+    },
+    "tray.tray_waterfall": {
+      "source": "Openverse/StockSnap",
+      "openverse_id": "a5965540-a4c2-4f15-b448-38cf87385967",
+      "source_url": "https://stocksnap.io/photo/waterfall-forest-I9KYDCMQK0",
+      "file_url": "https://cdn.stocksnap.io/img-thumbs/960w/I9KYDCMQK0.jpg",
+      "title": "Waterfall Forest",
+      "author": "Bonnie Moreland",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0.1672,
+        "top": 0.0,
+        "width": 0.6656,
+        "height": 1.0
+      },
+      "note": "Chép mục dai-duong/song-va-thuy-trieu tray.tray_waterfall (discoverer), cắt riêng cho kệ 1:1."
+    },
+    "tray.tray_sea_fog": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Bering_sea_in_mist_foggy_scenics.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Bering_sea_in_mist_foggy_scenics.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Bering sea in mist foggy scenics",
+      "author": "Sowls Art, U.S. Fish and Wildlife Service",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Bering_sea_in_mist_foggy_scenics.jpg",
+      "crop": {
+        "left": 0.0638,
+        "top": 0.0,
+        "width": 0.6723,
+        "height": 1.0
+      },
+      "note": "Sowls Art, U.S. Fish and Wildlife Service (PD): sương mù dày phủ vách đá ven biển Bering, mặt nước mờ; không tàu, nhà, đèn biển, người."
+    },
+    "tray.tray_peak_cloud": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ergaki,_Peak_Ptitsa,_Peak_Zvezdny,_Mountain_ridge_in_clouds,_Sayan_Mountains,_Siberia,_Russia.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/20/Ergaki%2C_Peak_Ptitsa%2C_Peak_Zvezdny%2C_Mountain_ridge_in_clouds%2C_Sayan_Mountains%2C_Siberia%2C_Russia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Ergaki, Peak Ptitsa, Peak Zvezdny, Mountain ridge in clouds, Sayan Mountains, Siberia, Russia",
+      "author": "Vyacheslav Argenberg",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "crop": {
+        "left": 0.0167,
+        "top": 0.0,
+        "width": 0.6666,
+        "height": 1.0
+      },
+      "note": "Vyacheslav Argenberg (CC BY 4.0), dãy Ergaki (Xi-bia): mây trắng vắt ngang đỉnh núi đá xám, ảnh màu; không người. Vòng 3 (tester vòng 2, phiên chính 24/11): thay ảnh đen trắng."
+    },
+    "q1": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Natural_landscape_of_Bangladesh._%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A7%87%E0%A6%B0_%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%95%E0%A7%83%E0%A6%A4%E0%A6%BF%E0%A6%95_%E0%A6%A6%E0%A7%83%E0%A6%B6%E0%A7%8D%E0%A6%AF.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Natural_landscape_of_Bangladesh._%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A7%87%E0%A6%B0_%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%95%E0%A7%83%E0%A6%A4%E0%A6%BF%E0%A6%95_%E0%A6%A6%E0%A7%83%E0%A6%B6%E0%A7%8D%E0%A6%AF.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Natural landscape of Bangladesh. বাংলাদেশের প্রাকৃতিক দৃশ্য",
+      "author": "Ashikul Islam Anik",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "note": "Chép mục bau-troi-ngay-va-dem/mat-troi-moc-mat-troi-lan learn.explore.explore_sunrise (explorer), chép nguyên (bài gốc thuộc nhóm Explorer, same_as không sang nhóm khác được)."
+    },
+    "q1.q1_sand": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sand_close_up_-_Flickr_-_S._Rae.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Sand_close_up_-_Flickr_-_S._Rae.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Sand close up - Flickr - S. Rae",
+      "author": "S. Rae from Scotland, UK",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.0,
+        "top": 0.2645,
+        "width": 1.0,
+        "height": 0.471
+      },
+      "note": "Chép mục dai-duong/ca-voi-va-rua-bien-di-xa w1.w1_sand (discoverer), cắt riêng cho lựa chọn 5:2."
+    },
+    "q1.q1_dew": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:SpiderWebWithDew.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/SpiderWebWithDew.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "SpiderWebWithDew",
+      "author": "Abhijitsmiles",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "crop": {
+        "left": 0.0,
+        "top": 0.2621,
+        "width": 1.0,
+        "height": 0.4758
+      },
+      "note": "Cùng ảnh learn.explore.explore_dew, cắt riêng cho lựa chọn 5:2."
+    },
+    "q1.q1_salt": {
+      "source": "Openverse/Flickr",
+      "openverse_id": "269ea883-12d0-4cc3-b551-852e2e65f416",
+      "source_url": "https://www.flickr.com/photos/12357841@N02/40054041895",
+      "file_url": "https://live.staticflickr.com/4781/40054041895_17ce179b42_b.jpg",
+      "title": "Do These Look Like Ice Cubes?",
+      "author": "Me in ME",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "crop": {
+        "left": 0.0,
+        "top": 0.2202,
+        "width": 1.0,
+        "height": 0.5595
+      },
+      "note": "Chép mục dai-duong/vi-sao-nuoc-bien-man vocab.crystal (discoverer), cắt riêng cho lựa chọn 5:2."
+    },
+    "q2": {
+      "same_as": "q1.q1_ice",
+      "lesson": "be-mat-trai-dat/nui-lua"
+    },
+    "q2.q2_evaporate": {
+      "same_as": "learn.explore.explore_evaporate",
+      "lesson": "nuoc-doi-dang/nuoc-bay-hoi"
+    },
+    "q2.q2_condense": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Cold_water_(1733066814).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Cold_water_%281733066814%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Cold water (1733066814)",
+      "author": "くーさん",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.0,
+        "top": 0.125,
+        "width": 1.0,
+        "height": 0.75
+      },
+      "note": "くーさん (CC BY 2.0): cốc thuỷ tinh trơn đựng nước đá, mặt ngoài mờ hơi lạnh và đọng giọt nước, trên bàn gỗ; không nhãn, ống hút. Vòng 3 (tester vòng 2, phiên chính 24/11): thẻ q2 trùng ảnh hình câu q6; thẻ q2 (và từ condense) đổi sang ảnh này, hình câu q6 giữ ảnh cũ."
+    },
+    "q2.q2_melt": {
+      "same_as": "learn.explore.explore_melt",
+      "lesson": "nuoc-doi-dang/bang-tan-nuoc-dong-bang"
+    },
+    "q3": {
+      "same_as": "tray.tray_lake",
+      "lesson": "be-mat-trai-dat/dat-va-nuoc-tren-trai-dat"
+    },
+    "q3.q3_cloud": {
+      "source": "Openverse/Flickr",
+      "openverse_id": "e9b7cf8e-e9ae-4b4e-9cb8-604b8727f197",
+      "source_url": "https://www.flickr.com/photos/58411470@N00/54221197912",
+      "file_url": "https://live.staticflickr.com/65535/54221197912_94425a7332_b.jpg",
+      "title": "Cumulus cloud formation over rural landscape",
+      "author": "kewl",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "crop": {
+        "left": 0.2328,
+        "top": 0.0,
+        "width": 0.5343,
+        "height": 1.0
+      },
+      "note": "Chép mục thoi-tiet-va-thien-tai/nang-mua-gio-may learn.explore.explore_cloudy (discoverer), cắt riêng cho lựa chọn 4:5."
+    },
+    "q3.q3_snow": {
+      "source": "Openverse/Flickr",
+      "openverse_id": "9a430aa0-e962-4f49-b446-2655c356965f",
+      "source_url": "https://www.flickr.com/photos/40883175@N06/52323730905",
+      "file_url": "https://live.staticflickr.com/65535/52323730905_123e013f77_b.jpg",
+      "title": "Snow Gums",
+      "author": "blachswan",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "crop": {
+        "left": 0.2332,
+        "top": 0.0,
+        "width": 0.5335,
+        "height": 1.0
+      },
+      "note": "Chép mục he-mat-troi/trai-dat-quay-quanh-mat-troi-mot-nam tray.tray_snow (discoverer), cắt riêng cho lựa chọn 4:5."
+    },
+    "q3.q3_breath": {
+      "same_as": "learn.explore.explore_condense"
+    },
+    "q3.q3_river": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:River_and_tourists_boats,_northern_Vietnam.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/River_and_tourists_boats%2C_northern_Vietnam.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "River and tourists boats, northern Vietnam",
+      "author": "Quangpraha",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0.2332,
+        "top": 0.0,
+        "width": 0.5335,
+        "height": 1.0
+      },
+      "note": "Chép mục be-mat-trai-dat/dat-va-nuoc-tren-trai-dat tray.tray_river (discoverer), cắt riêng cho lựa chọn 4:5."
+    },
+    "q4": {
+      "own": {
+        "file": "content/images/own/nuoc-doi-dang/suong-may-va-giot-nuoc.q4.jpg",
+        "method": "drawn"
+      },
+      "title": "A spider web between two twigs",
+      "note": "Giấy cắt style E (SK-067), designer vẽ 24/11 (design/illustrations/nuoc-doi-dang/render.mjs, samples.mjs)."
+    },
+    "q4.q4_noon": {
+      "own": {
+        "file": "content/images/own/nuoc-doi-dang/suong-may-va-giot-nuoc.q4.q4_noon.jpg",
+        "method": "drawn"
+      },
+      "title": "A dry web under a high sun",
+      "note": "Giấy cắt style E (SK-067), designer vẽ 24/11 (design/illustrations/nuoc-doi-dang/render.mjs, samples.mjs)."
+    },
+    "q4.q4_dawn": {
+      "own": {
+        "file": "content/images/own/nuoc-doi-dang/suong-may-va-giot-nuoc.q4.q4_dawn.jpg",
+        "method": "drawn"
+      },
+      "title": "A web full of drops at sunrise",
+      "note": "Giấy cắt style E (SK-067), designer vẽ 24/11 (design/illustrations/nuoc-doi-dang/render.mjs, samples.mjs)."
+    },
+    "q4.q4_morning": {
+      "own": {
+        "file": "content/images/own/nuoc-doi-dang/suong-may-va-giot-nuoc.q4.q4_morning.jpg",
+        "method": "drawn"
+      },
+      "title": "A web with a few drops left",
+      "note": "Giấy cắt style E (SK-067), designer vẽ 24/11 (design/illustrations/nuoc-doi-dang/render.mjs, samples.mjs)."
+    },
+    "q5": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Vallee-brouillard.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/46/Vallee-brouillard.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Vallee-brouillard",
+      "author": "Thomas Bresson",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "crop": {
+        "left": 0.0645,
+        "top": 0.0,
+        "width": 0.8709,
+        "height": 1.0
+      },
+      "note": "Cùng ảnh learn.explore.explore_fog, cắt riêng cho hình câu 4:3."
+    },
+    "q6": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E5%B7%9D%E8%B6%8A_%E6%B0%B4_(5071234910).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/%E5%B7%9D%E8%B6%8A_%E6%B0%B4_%285071234910%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "川越 水 (5071234910)",
+      "author": "ume-y",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.057,
+        "top": 0.0,
+        "width": 0.8859,
+        "height": 1.0
+      },
+      "note": "ume-y (CC BY 2.0): cốc nước đá mờ hơi lạnh, giọt nước đọng và chảy dài ngoài thành cốc, trên bàn gỗ; không nhãn, ống hút, tay. Vòng 3 (tester vòng 2, phiên chính 24/11): giữ ảnh này cho hình câu q6, thẻ q2 đổi ảnh khác."
+    },
+    "vocab.condense": {
+      "same_as": "q2.q2_condense"
+    },
+    "vocab.dew": {
+      "same_as": "tray.tray_dew_grass"
+    },
+    "vocab.droplet": {
+      "same_as": "learn.explore.explore_cloudy",
+      "lesson": "thoi-tiet-va-thien-tai/nang-mua-gio-may"
+    },
+    "vocab.fog": {
+      "same_as": "tray.tray_sea_fog"
+    },
+    "vocab.mist": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Bison_breath_on_a_cool_morning_(33792426748).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Bison_breath_on_a_cool_morning_%2833792426748%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Bison breath on a cool morning (33792426748)",
+      "author": "Yellowstone National Park",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Bison_breath_on_a_cool_morning_(33792426748).jpg",
+      "crop": {
+        "left": 0.0,
+        "top": 0.0,
+        "width": 0.8888,
+        "height": 1.0
+      },
+      "note": "Cùng ảnh learn.explore.explore_condense, cắt riêng cho thẻ từ vựng 4:3."
+    },
+    "reward.dewdrops_card": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Dew_on_spiderweb_1_(6197250901).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Dew_on_spiderweb_1_%286197250901%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Dew on spiderweb 1 (6197250901)",
+      "author": "Line Sabroe from Denmark",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.1251,
+        "top": 0.0,
+        "width": 0.7498,
+        "height": 1.0
+      },
+      "note": "Line Sabroe (CC BY 2.0): cận cảnh giọt sương tròn trên sợi tơ nhện, mỗi giọt soi bóng; khác explore_dew (cả mạng) và tray_dew_grass (ngọn cỏ)."
+    }
+  }
+}

@@ -64,7 +64,7 @@ import {
   type ResolvedComposed,
   type ResolvedPart,
 } from "./selection.ts";
-import { commonsCredit, commonsDownloadUrl, commonsFileInfoUrl, COMMONS_THUMB_WIDTH, openverseCandidate, openverseDetailUrl, parseCommonsFile, type CommonsFile } from "./sources.ts";
+import { commonsCredit, commonsDownloadUrl, commonsFileInfoUrl, commonsSmallThumbWidthFor, COMMONS_THUMB_WIDTH, openverseCandidate, openverseDetailUrl, parseCommonsFile, type CommonsFile } from "./sources.ts";
 
 export type FetchOptions = {
   inputs: string[];
@@ -223,6 +223,19 @@ export async function runImagesFetch(options: FetchOptions): Promise<number> {
     return file;
   }
 
+  /**
+   * URL to download for a Commons file (SK-066, 23/11): the 1280 px copy, or for a JPEG/PNG/WebP
+   * original 961–1280 px wide the 960 px copy, which costs one more imageinfo call (through
+   * `polite`, after the licence check). An original no wider than 960 px is still downloaded as
+   * the original (commonsSmallThumbWidthFor). Used by both the Commons and the Openverse path.
+   */
+  async function commonsCachedUrl(title: string, file: CommonsFile): Promise<string> {
+    const width = commonsSmallThumbWidthFor(file);
+    if (width === undefined) return commonsDownloadUrl(file);
+    const small = parseCommonsFile(await getJson(polite, commonsFileInfoUrl(title, width)));
+    return small ? commonsDownloadUrl(small, width) : file.url;
+  }
+
   /** Licence at Commons must be accepted and equal to the selection's. */
   function checkCommons(file: CommonsFile, picked: Picked): { license: string; author: string; notes: string[] } {
     const { verdict, author, title } = commonsCredit(file);
@@ -243,7 +256,7 @@ export async function runImagesFetch(options: FetchOptions): Promise<number> {
       if (commonsTitle(file.page_url) !== title) throw new Refused(`Commons chuyển ${title} sang ${commonsTitle(file.page_url)}; chạy lại images search`);
       if (normalizeUrl(file.url) !== normalizeUrl(picked.file_url)) throw new Refused(`file_url khác URL file trên Commons (${file.url}); chạy lại images search`);
       const checked = checkCommons(file, picked);
-      return { downloadUrl: commonsDownloadUrl(file), via: ["Wikimedia Commons API (extmetadata)"], license: checked.license, authorAtSource: checked.author, notes: checked.notes };
+      return { downloadUrl: await commonsCachedUrl(title, file), via: ["Wikimedia Commons API (extmetadata)"], license: checked.license, authorAtSource: checked.author, notes: checked.notes };
     }
     // Openverse/<provider>
     if (!quota.take()) throw new Refused(`hết ${quota.limit} lượt Openverse hôm nay; chạy lại ngày mai`);
@@ -266,8 +279,8 @@ export async function runImagesFetch(options: FetchOptions): Promise<number> {
       const checked = checkCommons(file, picked);
       notes.push(...checked.notes);
       via.push("Wikimedia Commons API (extmetadata)");
-      // Same file at Commons: take Commons' 1280 px copy instead of the original Openverse points to.
-      if (normalizeUrl(file.url) === normalizeUrl(found.file_url)) downloadUrl = commonsDownloadUrl(file);
+      // Same file at Commons: take Commons' 1280 or 960 px copy instead of the original Openverse points to.
+      if (normalizeUrl(file.url) === normalizeUrl(found.file_url)) downloadUrl = await commonsCachedUrl(title, file);
     } else {
       reminders.push(`${picked.source_url} (${found.source}): giấy phép mới kiểm qua Openverse; mở trang gốc xác nhận ${picked.license} trước khi phát hành`);
     }

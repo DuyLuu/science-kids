@@ -148,7 +148,7 @@ Tên EN · VI khớp từng chữ danh mục (bài 7 theo tên EN mới, SK-065 
 | 7 · `07-sao-choi-thien-thach-va-sao-bang.md` | Comets, meteorites and shooting stars · Sao chổi, thiên thạch và sao băng | `core` | Sao chổi là khối băng lẫn bụi đá, gần Mặt Trời thì có đuôi sáng · sao băng là đá nhỏ cháy sáng trong không khí · đá không cháy hết rơi xuống là thiên thạch, có thể tạo hố | `shooting_star_is_a_star` · **đúng** | comet, shooting star, meteorite · tail, meteor shower | `comet_card` |
 | 8 · `08-nhat-thuc-va-nguyet-thuc.md` | Solar and lunar eclipses · Nhật thực và nguyệt thực | `review` | Nhật thực: trăng ở giữa, che Mặt Trời · nguyệt thực: Trái Đất ở giữa, bóng Trái Đất phủ trăng, chỉ vào đêm trăng tròn · trăng nhỏ hơn nhiều nhưng ở gần hơn nhiều nên che vừa Mặt Trời | `moon_too_small_to_block_sun` · chưa đúng | solar eclipse, lunar eclipse, block · shadow, line up | `total_eclipse_card` |
 
-- Dòng bài 5 tới 8 là gợi ý lúc mở chủ đề. Bản thực (từ `core` bài 5 có `rust`, bài 8 bỏ `eclipse`; câu q6 bài 7 Na nói đúng; bốn thẻ `mars_card`, `saturn_card`, `comet_card`, `total_eclipse_card`) ở mục "Ghi chú content-editor (bài 5–8)" của SK-065; phiên chính gom vào bảng này cùng các bảng Khởi động, Đúng/Sai, `multi_choice`, Thẻ thưởng, Danh sách hình giấy cắt.
+- Dòng bài 5 tới 8 đã theo bản thực (từ `core` bài 5 có `rust`, bài 8 bỏ `eclipse`; câu q6 bài 7 Na nói đúng; bốn thẻ `mars_card`, `saturn_card`, `comet_card`, `total_eclipse_card`), gom từ mục "Ghi chú content-editor (bài 5–8)" của SK-065, cùng các bảng Khởi động, Đúng/Sai, `multi_choice`, Thẻ thưởng, Danh sách hình giấy cắt.
 - Slug giữ đúng phần sau `nn-` của tên file ở bảng (không rút slug nào).
 - Bài 1 có đề xuất câu "Em nghĩ sao?" (`think_first`, chưa có trong schema; ghi ở Ghi chú cho dev của bài 1): "When it is day here, is it day everywhere?" · "Khi ở đây là ban ngày, mọi nơi trên Trái Đất có đều là ban ngày không?". **Bài 8 hỏi lại câu này ở Khởi động** (SK-065 bài 8).
 - Thứ tự các bài giữ như danh mục (Quyết định 14).
@@ -294,7 +294,7 @@ Hai mươi ba hình giấy cắt ở bài 1 tới 4 (`explore_spin` và bốn th
 | `q3_night` · bài 1 | Đồi lúc trời vừa tối, vài ngôi sao | Hills under a dark blue sky · Đồi dưới bầu trời xanh thẫm |
 | `q3_autumn` · bài 1 | Hàng cây lá vàng đỏ | Trees with yellow and red leaves · Hàng cây lá vàng, lá đỏ |
 | `explore_orbit`, `explore_system` · bài 2 | Giấy cắt quỹ đạo, hệ Mặt Trời | xem bài 2 |
-| `q1_moon` · bài 2 | Trăng tròn rõ nét trên nền đen | A bright full Moon in a black sky · Trăng tròn sáng trên nền trời đen |
+| `q1_moon` · bài 2 | Hình ghép: ảnh trăng tròn rõ nét đặt giữa, hai bên đệm nền đen, khung 1,6:1 | A bright full Moon in a black sky · Trăng tròn sáng trên nền trời đen |
 | `explore_star` · bài 3 | Mặt Trời chụp từ vũ trụ (SDO) | The Sun, photographed from space · Mặt Trời chụp từ vũ trụ |
 | `explore_far_suns` · bài 3 | Trời đầy sao trên đồi | Countless stars above dark hills · Vô số ngôi sao trên dãy đồi tối |
 | `explore_shapes` · bài 4 | Trăng lưỡi liềm lúc chạng vạng | A thin curve of Moon at dusk · Vầng trăng mảnh lúc chạng vạng |
@@ -405,10 +405,10 @@ Key `solar_system`, tên "Solar System cards" · "Thẻ hệ Mặt Trời" (SK-0
 
 ### Còn mở
 
-1. *(phiên chính, bước H2)* `level` chấm ra 4, danh mục đang ghi 3: đổi `content/syllabus.json` khối `new-solar-system` thành `level: 4`.
+1. *(xong 23/11)* `level` chấm ra 4; phiên chính đã đổi `content/syllabus.json` khối `new-solar-system` thành `level: 4` ở bước H2.
 2. *(phiên chính hoặc biên tập viên bài 5–8)* `alt` của `explore_moon_orbit` đổi 23/11 thành "The Moon at eight places around Earth" · "Mặt Trăng ở tám chỗ quanh Trái Đất" (theo mẫu tám vị trí phiên chính duyệt). Bài 8 dùng lại hình này ở hai chỗ (câu q4 hình câu hỏi và một chỗ nữa), đã sửa theo `alt` mới (23/11, biên tập viên bài 5–8).
-3. *(designer)* `explore_size` bài 3 vẽ cả đĩa Mặt Trời với hàng chấm Trái Đất ngang qua đường kính (dạy đúng câu "khoảng một trăm Trái Đất xếp hàng"), khác gợi ý "cung Mặt Trời ở mép khung" của ticket; kiểu cung ở mép dùng cho lựa chọn đúng câu q4. Không vẽ được hàng chấm đọc rõ thì dùng kiểu cung và ghi lệch.
-4. *(phiên chính)* Gom các dòng bài 5 tới 8 (bảng Kế hoạch, Khởi động, Đúng/Sai, `multi_choice`, Thẻ thưởng, Danh sách hình giấy cắt, Hình dùng chung, Tên gọi) từ mục "Ghi chú content-editor (bài 5–8)" của SK-065 vào file này. Biên tập viên bài 1 tới 4 đã áp bốn góp ý của mục 3 ở đó (sửa `correction.en` của `venus_is_a_star`, `note` của bốn key bài 5 tới 8, số hình giấy cắt).
+3. *(xong 23/11)* `explore_size` bài 3: hàng một trăm chấm thu nhỏ thành một đường kẻ ở cỡ ô Học, nên designer vẽ lại kiểu cung (cung Mặt Trời rất lớn ở mép trái, một chấm Trái Đất), như phiên chính quyết sau tester lượt 1; ý "khoảng một trăm Trái Đất xếp hàng" chỉ nói bằng lời. Lựa chọn đúng câu q4 (`q4_huge_sun`) vẽ bố cục khác (cung nhô từ mép dưới) sau tester lượt 2.
+4. *(xong 23/11)* Các dòng bài 5 tới 8 (bảng Kế hoạch, Khởi động, Đúng/Sai, `multi_choice`, Thẻ thưởng, Danh sách hình giấy cắt, Hình dùng chung) đã gom từ mục "Ghi chú content-editor (bài 5–8)" của SK-065 vào file này. Biên tập viên bài 1 tới 4 đã áp bốn góp ý của mục 3 ở đó (sửa `correction.en` của `venus_is_a_star`, `note` của bốn key bài 5 tới 8, số hình giấy cắt).
 5. *(PM)* Số từ EN trên màn Học của bài 1 tới 4 khoảng ba mươi hai tới ba mươi sáu (năm ô, nhãn ngắn), hơi quá mức ba mươi như #5 bài 2; ghi ở Ghi chú cho dev từng bài. Bài 6 tới 8 cũng quá (ghi ở ticket).
 6. *(dev, PM)* Câu "Em nghĩ sao?" (`think_first`) của bài 1 vẫn là đề xuất schema v1.1; bài 8 hỏi lại bằng một câu Khởi động thường (w2, Đúng).
 7. *(chuyên môn)* `[CẦN KIỂM]` của cả chủ đề; nghe clip VI tên hành tinh, "Diêm Vương", "bán nguyệt".

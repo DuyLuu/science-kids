@@ -1,0 +1,465 @@
+{
+  "note": "SK-066 bài 6. Designer (agent, bài 5–8) chọn 23/11/2026, chờ Duy duyệt. Ảnh nguồn chỉ CC0, Public domain, CC BY, đã mở trang gốc. explore_migrate là giấy cắt do designer bài 1–4 vẽ.",
+  "images": {
+    "w1": {
+      "same_as": "tray_deep_mud",
+      "lesson": "dai-duong/day-bien-co-gi"
+    },
+    "w1.w1_sand": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sand_close_up_-_Flickr_-_S._Rae.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Sand_close_up_-_Flickr_-_S._Rae.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Sand close up - Flickr - S. Rae",
+      "author": "S. Rae from Scotland, UK",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.0754,
+        "top": 0,
+        "width": 0.8492,
+        "height": 1
+      },
+      "note": "S. Rae (CC BY 2.0): cát biển Gullane chụp rất gần, thấy từng hạt; không vỏ ốc lớn, không chữ. Crop vuông."
+    },
+    "w1.w1_sunlight": {
+      "same_as": "q4.q4_bright",
+      "lesson": "dai-duong/bien-sau-toi-tam"
+    },
+    "w1.w1_salt": {
+      "same_as": "explore_dried",
+      "lesson": "dai-duong/vi-sao-nuoc-bien-man"
+    },
+    "w2": {
+      "same_as": "tray.tray_pacific",
+      "lesson": "be-mat-trai-dat/cac-chau-luc-va-dai-duong"
+    },
+    "w3": {
+      "same_as": "learn.explore.explore_far_below",
+      "lesson": "dai-duong/bien-sau-toi-tam"
+    },
+    "learn.explore.explore_air": {
+      "same_as": "whale",
+      "lesson": "ho-hap/vi-sao-ta-phai-tho"
+    },
+    "learn.explore.explore_migrate": {
+      "own": {
+        "file": "content/images/own/dai-duong/ca-voi-va-rua-bien-di-xa.learn.explore.explore_migrate.jpg",
+        "method": "drawn"
+      },
+      "title": "Whales swimming from a cold sea to a warm sea",
+      "note": "Giấy cắt style E (SK-066), designer bài 1–4 vẽ 23/11 (script design/illustrations/dai-duong/render.mjs, bộ mảnh sea.mjs); designer bài 5–8 nối mục own. Không mũi tên, chữ, số."
+    },
+    "learn.explore.explore_humpback": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:HIHWNMS_--_Whale_And_Calf_(35991441536).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/HIHWNMS_--_Whale_And_Calf_%2835991441536%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "A big whale and a baby whale swimming",
+      "author": "National Marine Sanctuaries",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:HIHWNMS_--_Whale_And_Calf_(35991441536).jpg",
+      "crop": {
+        "left": 0.1167,
+        "top": 0,
+        "width": 0.6666,
+        "height": 1
+      },
+      "note": "NOAA Hawaiian Islands Humpback Whale NMS (PD): cá voi lưng gù mẹ và con trong nước xanh trong, không người, không chữ, không số giấy phép in trên ảnh. Crop vuông (ô Học, kệ, từ vựng; kệ và q3 bài 8)."
+    },
+    "learn.explore.explore_turtle": {
+      "same_as": "tray.tray_turtle",
+      "lesson": "ho-hap/moi-loai-tho-mot-kieu"
+    },
+    "learn.explore.explore_babies": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Loggerhead_sea_turtle_hatchlings_caretta_caretta.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/31/Loggerhead_sea_turtle_hatchlings_caretta_caretta.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Loggerhead sea turtle hatchlings caretta caretta",
+      "author": "U.S. Fish and Wildlife Service",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Loggerhead_sea_turtle_hatchlings_caretta_caretta.jpg",
+      "crop": {
+        "left": 0.1625,
+        "top": 0,
+        "width": 0.675,
+        "height": 1
+      },
+      "note": "Chép mục lon-len/con-vat-de-trung tray.tray_turtles (Explorer; same_as chỉ trỏ trong cùng nhóm tuổi). Crop 0,9:1 cho ô Học."
+    },
+    "tray.tray_desert": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Erg_chebbi_sunrise.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Erg_chebbi_sunrise.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Erg chebbi sunrise",
+      "author": "JanSuchy",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Erg_chebbi_sunrise.jpg",
+      "crop": {
+        "left": 0.1506,
+        "top": 0,
+        "width": 0.6988,
+        "height": 1
+      },
+      "note": "Chép mục noi-song-tren-trai-dat/sa-mac learn.explore.explore_sahara (Explorer; same_as chỉ trỏ trong cùng nhóm tuổi). Crop vuông cho ô kệ."
+    },
+    "tray.tray_tail": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Humpback_Whale_Tail_Dive_Tongass_HEH_19b_(52502029662).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Humpback_Whale_Tail_Dive_Tongass_HEH_19b_%2852502029662%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "A whale tail rising from a cold, grey sea",
+      "author": "Forest Service Alaska Region, USDA",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Humpback_Whale_Tail_Dive_Tongass_HEH_19b_(52502029662).jpg",
+      "crop": {
+        "left": 0.1662,
+        "top": 0,
+        "width": 0.6677,
+        "height": 1
+      },
+      "note": "USDA Forest Service Alaska (PD), Tongass: đuôi cá voi lưng gù trên biển xám, núi tuyết phía sau; không thuyền, không người. Crop vuông."
+    },
+    "tray.tray_nest": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:View_of_loggerhead_sea_turtle_eggs_being_relocated_into_a_new_nesting_cavity.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/View_of_loggerhead_sea_turtle_eggs_being_relocated_into_a_new_nesting_cavity.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Round white eggs in a hole in the sand",
+      "author": "Hillebrand Steve, U.S. Fish and Wildlife Service",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:View_of_loggerhead_sea_turtle_eggs_being_relocated_into_a_new_nesting_cavity.jpg",
+      "crop": {
+        "left": 0.1667,
+        "top": 0,
+        "width": 0.6667,
+        "height": 1
+      },
+      "note": "U.S. Fish and Wildlife Service (Steve Hillebrand, PD): trứng rùa biển trong hố cát nhìn từ trên; không tay, không thước. Trang gốc nói hố là tổ dời chỗ (ảnh chỉ thấy trứng trong cát). Crop vuông."
+    },
+    "tray.tray_icy_sea": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Arctic_ice.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/68/Arctic_ice.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Arctic ice",
+      "author": "Patrick Kelley",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.168,
+        "top": 0,
+        "width": 0.6641,
+        "height": 1
+      },
+      "note": "Chép mục noi-song-tren-trai-dat/bac-cuc q3.q3_ice (Explorer; same_as chỉ trỏ trong cùng nhóm tuổi). Crop vuông (mục gốc là 5:2)."
+    },
+    "tray.tray_pond": {
+      "same_as": "tray_pond",
+      "lesson": "be-mat-trai-dat/dat-va-nuoc-tren-trai-dat"
+    },
+    "tray.tray_calf": {
+      "same_as": "learn.explore.explore_humpback"
+    },
+    "tray.tray_tracks": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sea_turtle_crawl_(5343670110).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/09/Sea_turtle_crawl_%285343670110%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Turtle tracks across a sandy beach",
+      "author": "U. S. Fish and Wildlife Service - Northeast Region",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Sea_turtle_crawl_(5343670110).jpg",
+      "crop": {
+        "left": 0,
+        "top": 0.175,
+        "width": 1,
+        "height": 0.75
+      },
+      "note": "U.S. Fish and Wildlife Service (PD), Back Bay NWR: vệt rùa biển bò lên bãi từ mép nước; không con rùa, không người, không cọc. Crop vuông."
+    },
+    "q1": {
+      "same_as": "tray.tray_atlantic",
+      "lesson": "be-mat-trai-dat/cac-chau-luc-va-dai-duong"
+    },
+    "q1.q1_food": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Krill_swarm.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Krill_swarm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "A swarm of tiny pink shrimp",
+      "author": "Jamie Hall",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Krill_swarm.jpg",
+      "crop": {
+        "left": 0,
+        "top": 0.2084,
+        "width": 1,
+        "height": 0.5832
+      },
+      "note": "NOAA Gulf of the Farallones (Jamie Hall, credit NOAA; PD): rất nhiều con krill trong nước tối. Crop 5:2."
+    },
+    "q1.q1_babies": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:HIHWNMS_--_Whale_And_Calf_(35991441536).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/HIHWNMS_--_Whale_And_Calf_%2835991441536%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "A big whale and a baby whale swimming",
+      "author": "National Marine Sanctuaries",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:HIHWNMS_--_Whale_And_Calf_(35991441536).jpg",
+      "crop": {
+        "left": 0,
+        "top": 0.15,
+        "width": 1,
+        "height": 0.6001
+      },
+      "note": "Cùng ảnh explore_humpback, crop 5:2 giữ cả mẹ và con."
+    },
+    "q1.q1_eggs": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:View_of_loggerhead_sea_turtle_eggs_being_relocated_into_a_new_nesting_cavity.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/View_of_loggerhead_sea_turtle_eggs_being_relocated_into_a_new_nesting_cavity.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Round white eggs in a hole in the sand",
+      "author": "Hillebrand Steve, U.S. Fish and Wildlife Service",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:View_of_loggerhead_sea_turtle_eggs_being_relocated_into_a_new_nesting_cavity.jpg",
+      "crop": {
+        "left": 0,
+        "top": 0.2,
+        "width": 1,
+        "height": 0.6
+      },
+      "note": "Cùng ảnh tray_nest, crop 5:2."
+    },
+    "q2": {
+      "same_as": "tray.tray_tracks"
+    },
+    "q2.q2_wave": {
+      "same_as": "explore_wind",
+      "lesson": "dai-duong/song-va-thuy-trieu"
+    },
+    "q2.q2_nest": {
+      "same_as": "tray.tray_nest"
+    },
+    "q2.q2_cave": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Phongnhakebang2.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Phongnhakebang2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Phongnhakebang2",
+      "author": "Genghiskhanviet",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Phongnhakebang2.jpg",
+      "crop": {
+        "left": 0.125,
+        "top": 0,
+        "width": 0.75,
+        "height": 1
+      },
+      "note": "Chép mục nui-song-va-bien/hang-dong learn.explore.explore_cave (Explorer; same_as chỉ trỏ trong cùng nhóm tuổi). Crop vuông quanh cửa hang, bỏ tấm biển ở mép trái."
+    },
+    "q3": {
+      "same_as": "q5.q5_here"
+    },
+    "q3.q3_crab": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ocypode_cursor_1.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/be/Ocypode_cursor_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Ocypode cursor 1",
+      "author": "Gideon Pisanty ( Gidip ) גדעון פיזנטי",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "crop": {
+        "left": 0,
+        "top": 0.17,
+        "width": 1,
+        "height": 0.56
+      },
+      "note": "Gideon Pisanty (CC BY 3.0), Israel: cua ma đứng trên cát khô, mắt dựng; không người. Crop 5:2."
+    },
+    "q3.q3_turtle": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sea_Turtle_in_Apo_Island.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/17/Sea_Turtle_in_Apo_Island.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Sea Turtle in Apo Island",
+      "author": "Anna Varona",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "crop": {
+        "left": 0,
+        "top": 0.15,
+        "width": 1,
+        "height": 0.6
+      },
+      "note": "Chép mục ho-hap/moi-loai-tho-mot-kieu tray.tray_turtle (cần khung cắt riêng). Crop 5:2 quanh con rùa."
+    },
+    "q3.q3_dolphin": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Anim1069_-_Flickr_-_NOAA_Photo_Library.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/28/Anim1069_-_Flickr_-_NOAA_Photo_Library.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "A dolphin jumping out of the sea",
+      "author": "NOAA Photo Library",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Anim1069_-_Flickr_-_NOAA_Photo_Library.jpg",
+      "crop": {
+        "left": 0,
+        "top": 0.1512,
+        "width": 1,
+        "height": 0.5975
+      },
+      "note": "Chép mục goi-ten-va-nhom-dong-vat/dong-vat-co-vu tray.tray_dolphin (Explorer; same_as chỉ trỏ trong cùng nhóm tuổi). Crop 5:2 quanh cá heo."
+    },
+    "q4": {
+      "same_as": "tray.tray_turtle",
+      "lesson": "ho-hap/moi-loai-tho-mot-kieu"
+    },
+    "q4.q4_hatch": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Emergence_de_b%C3%A9b%C3%A9s_tortues_vertes_(Chelonia_mydas)_(Ifremer_00568-67964).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Emergence_de_b%C3%A9b%C3%A9s_tortues_vertes_%28Chelonia_mydas%29_%28Ifremer_00568-67964%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Emergence de bébés tortues vertes (Chelonia mydas) (Ifremer 00568-67964)",
+      "author": "Jerome Bourjea",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "crop": {
+        "left": 0.1153,
+        "top": 0.225,
+        "width": 0.3694,
+        "height": 0.75
+      },
+      "note": "Ifremer (Jerome Bourjea, CC BY 4.0), quần đảo Glorieuses: rùa xanh con chui lên khỏi hố tổ trên cát; không tay người. Crop dọc 0,75."
+    },
+    "q4.q4_mother": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Green_sea_turtle_laying_eggs_(4202525004).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/30/Green_sea_turtle_laying_eggs_%284202525004%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Green sea turtle laying eggs (4202525004)",
+      "author": "Peter Wilton",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.0631,
+        "top": 0,
+        "width": 0.4737,
+        "height": 1
+      },
+      "note": "Peter Wilton (CC BY 2.0): rùa xanh mẹ trên đụn cát, vệt bò kéo dài phía dưới; ban ngày, không người, không đèn. Crop dọc 0,75."
+    },
+    "q4.q4_to_sea": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Loggerhead_sea_turtle_hatchlings_caretta_caretta.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/31/Loggerhead_sea_turtle_hatchlings_caretta_caretta.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Loggerhead sea turtle hatchlings caretta caretta",
+      "author": "U.S. Fish and Wildlife Service",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Loggerhead_sea_turtle_hatchlings_caretta_caretta.jpg",
+      "crop": {
+        "left": 0.23,
+        "top": 0,
+        "width": 0.54,
+        "height": 1
+      },
+      "note": "Chép mục lon-len/con-vat-de-trung tray.tray_turtles (Explorer; same_as chỉ trỏ trong cùng nhóm tuổi). Brief: cắt dọc 0,72 quanh rùa con (mục gốc không crop)."
+    },
+    "q4.q4_eggs": {
+      "same_as": "tray.tray_nest"
+    },
+    "q5": {
+      "same_as": "learn.explore.explore_babies"
+    },
+    "q5.q5_deep": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Pacific_Ocean_-_panoramio_-_---%3DXEON%3D---_(1).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/86/Pacific_Ocean_-_panoramio_-_---%3DXEON%3D---_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Pacific Ocean - panoramio - ---=XEON=--- (1)",
+      "author": "---=XEON=---",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "crop": {
+        "left": 0,
+        "top": 0.2333,
+        "width": 1,
+        "height": 0.5333
+      },
+      "note": "Chép mục da-va-dat/vo-trai-dat tray.tray_deep_ocean (cần khung cắt riêng). Crop 5:2 biển khơi và chân trời."
+    },
+    "q5.q5_here": {
+      "source": "Openverse/Flickr",
+      "openverse_id": "50fafe28-ce1e-4cf1-a5a7-db7d8654e83b",
+      "source_url": "https://www.flickr.com/photos/85675121@N04/7848767300",
+      "file_url": "https://live.staticflickr.com/8304/7848767300_609fb198f4_b.jpg",
+      "title": "Qui Nhon Beach",
+      "author": "Loi Nguyen Duc",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "crop": {
+        "left": 0,
+        "top": 0.4001,
+        "width": 1,
+        "height": 0.5997
+      },
+      "note": "Chép mục nui-song-va-bien/bai-bien-dao-va-vinh learn.explore.explore_sandy (Explorer; same_as chỉ trỏ trong cùng nhóm tuổi). Crop 5:2 dải cát và mép nước."
+    },
+    "q5.q5_river": {
+      "same_as": "w1.w1_river",
+      "lesson": "dai-duong/bien-sau-toi-tam"
+    },
+    "q6": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Green_sea_turtle_laying_eggs_(4202525004).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/30/Green_sea_turtle_laying_eggs_%284202525004%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Green sea turtle laying eggs (4202525004)",
+      "author": "Peter Wilton",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0,
+        "top": 0,
+        "width": 1,
+        "height": 0.9895
+      },
+      "note": "Cùng ảnh q4_mother, crop ngang 1,6 cho hình câu Na."
+    },
+    "vocab.migrate": {
+      "own": {
+        "file": "content/images/own/dai-duong/ca-voi-va-rua-bien-di-xa.vocab.migrate.jpg",
+        "method": "drawn"
+      },
+      "title": "Whales swimming from a cold sea to a warm sea",
+      "note": "Giấy cắt style E (SK-066), designer bài 1–4 vẽ 23/11 (script design/illustrations/dai-duong/render.mjs, bộ mảnh sea.mjs); designer bài 5–8 nối mục own. Không mũi tên, chữ, số. Bản 4:3 cắt riêng cho thẻ từ vựng (_topic.md Quy ước hình), không same_as tới ô Học."
+    },
+    "vocab.journey": {
+      "same_as": "tray.tray_tail"
+    },
+    "vocab.nest": {
+      "same_as": "tray.tray_nest"
+    },
+    "vocab.humpback_whale": {
+      "same_as": "learn.explore.explore_humpback"
+    },
+    "vocab.hatch": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Emergence_de_b%C3%A9b%C3%A9s_tortues_vertes_(Chelonia_mydas)_(Ifremer_00568-67964).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Emergence_de_b%C3%A9b%C3%A9s_tortues_vertes_%28Chelonia_mydas%29_%28Ifremer_00568-67964%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Emergence de bébés tortues vertes (Chelonia mydas) (Ifremer 00568-67964)",
+      "author": "Jerome Bourjea",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "crop": {
+        "left": 0.0216,
+        "top": 0.225,
+        "width": 0.6568,
+        "height": 0.75
+      },
+      "note": "Cùng ảnh q4_hatch, crop 4:3 cho thẻ từ vựng."
+    },
+    "reward.humpback_whale_card": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:HIHWNMS_humpback_whale_(48771144812)_(cropped).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/02/HIHWNMS_humpback_whale_%2848771144812%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "A whale with very long white flippers",
+      "author": "National Marine Sanctuaries",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:HIHWNMS_humpback_whale_(48771144812)_(cropped).jpg",
+      "crop": {
+        "left": 0,
+        "top": 0,
+        "width": 1,
+        "height": 0.7781
+      },
+      "note": "NOAA HIHWNMS (Ed Lyman/NOAA, PD), bản Commons đã cắt: cá voi lưng gù dưới nước, vây ngực trắng dài; một con, không người. Crop vuông."
+    }
+  }
+}

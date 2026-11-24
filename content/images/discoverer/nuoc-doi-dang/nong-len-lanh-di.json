@@ -1,0 +1,369 @@
+{
+  "note": "SK-067 (designer 24/11). Discoverer #9 Nước đổi dạng. Ảnh chỉ CC0, Public domain, PDM, CC BY (ghi công), đã mở trang gốc; ảnh cơ quan Mỹ đọc dòng credit (NPS Alaska Region trên Flickr là CC BY 2.0). Hình giấy cắt style E ở content/images/own/nuoc-doi-dang/ (script design/illustrations/nuoc-doi-dang/render.mjs, samples.mjs).",
+  "images": {
+    "w1": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:The_Breaking_Up_of_the_Ice_on_the_Teno_River_-_51260424877.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/The_Breaking_Up_of_the_Ice_on_the_Teno_River_-_51260424877.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "The Breaking Up of the Ice on the Teno River - 51260424877",
+      "author": "Ninara",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.0556,
+        "top": 0.0,
+        "width": 0.8888,
+        "height": 1.0
+      },
+      "note": "Cùng ảnh learn.explore.explore_three của bài the-ran-long-va-khi, cắt riêng cho hình câu 4:3."
+    },
+    "w2": {
+      "same_as": "learn.explore.explore_star",
+      "lesson": "he-mat-troi/mat-troi-la-ngoi-sao-gan-ta-nhat"
+    },
+    "w3": {
+      "same_as": "q3.q3_sun",
+      "lesson": "be-mat-trai-dat/nui-lua"
+    },
+    "learn.explore.explore_recall": {
+      "same_as": "learn.explore.explore_melt",
+      "lesson": "nuoc-doi-dang/bang-tan-nuoc-dong-bang"
+    },
+    "learn.explore.explore_thermometer": {
+      "own": {
+        "file": "content/images/own/nuoc-doi-dang/nong-len-lanh-di.learn.explore.explore_thermometer.jpg",
+        "method": "drawn"
+      },
+      "title": "A thermometer in winter and in summer",
+      "note": "Giấy cắt style E (SK-067), designer vẽ 24/11 (design/illustrations/nuoc-doi-dang/render.mjs, samples.mjs)."
+    },
+    "learn.explore.explore_zero": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Frozen_alpine_puddle_(22280135126).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/04/Frozen_alpine_puddle_%2822280135126%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Frozen alpine puddle (22280135126)",
+      "author": "Ruth Hartnup from Vancouver, Canada",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.0,
+        "top": 0.0802,
+        "width": 1.0,
+        "height": 0.8395
+      },
+      "note": "Ruth Hartnup (CC BY 2.0), Vancouver: lớp băng mỏng trong suốt đang hình thành sát bờ cỏ, ngay cạnh phần nước chưa đóng băng; khung dọc sẵn; không người, nhiệt kế."
+    },
+    "learn.explore.explore_boil": {
+      "own": {
+        "file": "content/images/own/nuoc-doi-dang/nong-len-lanh-di.learn.explore.explore_boil.jpg",
+        "method": "drawn"
+      },
+      "title": "Water boiling hard in a glass pot",
+      "note": "Giấy cắt style E (SK-067), designer vẽ 24/11: nồi thuỷ tinh trên mặt bếp trơn, bọt to trồi lên, làn trắng mỏng phía trên; không lửa, không thang số. Phiên chính 24/11 thay ảnh suối nước nóng (suối sôi ở khoảng chín mươi ba độ C, lệch câu một trăm độ C). alt bài cần sửa, xem ticket."
+    },
+    "learn.explore.explore_different": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Stromboli_sciara_del_fuoco_2014-09-19.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/92/Stromboli_sciara_del_fuoco_2014-09-19.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Stromboli sciara del fuoco 2014-09-19",
+      "author": "Unukorno",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "crop": {
+        "left": 0.2169,
+        "top": 0.0,
+        "width": 0.5661,
+        "height": 1.0
+      },
+      "note": "Chép mục be-mat-trai-dat/nui-lua q4.q4_slope (discoverer), cắt riêng cho ô Học dọc 0,85."
+    },
+    "learn.explore.explore_grown_up": {
+      "own": {
+        "file": "content/images/own/nuoc-doi-dang/nong-len-lanh-di.learn.explore.explore_grown_up.jpg",
+        "method": "drawn"
+      },
+      "title": "A grown-up at the stove, a child far back",
+      "note": "Giấy cắt style E (SK-067), designer vẽ 24/11 (design/illustrations/nuoc-doi-dang/render.mjs, samples.mjs)."
+    },
+    "tray.tray_drip": {
+      "same_as": "tray.tray_drip",
+      "lesson": "nuoc-doi-dang/bang-tan-nuoc-dong-bang"
+    },
+    "tray.tray_frozen_lake": {
+      "same_as": "learn.explore.explore_freeze",
+      "lesson": "nuoc-doi-dang/bang-tan-nuoc-dong-bang"
+    },
+    "tray.tray_lava": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Stromboli_sciara_del_fuoco_2014-09-19.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/92/Stromboli_sciara_del_fuoco_2014-09-19.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Stromboli sciara del fuoco 2014-09-19",
+      "author": "Unukorno",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "crop": {
+        "left": 0.167,
+        "top": 0.0,
+        "width": 0.666,
+        "height": 1.0
+      },
+      "note": "Chép mục be-mat-trai-dat/nui-lua q4.q4_slope (discoverer), cắt riêng cho kệ 1:1."
+    },
+    "tray.tray_rice": {
+      "same_as": "w1",
+      "lesson": "ho-hap/vi-sao-ta-phai-tho"
+    },
+    "tray.tray_frozen_puddle": {
+      "same_as": "tray.tray_frozen_puddle",
+      "lesson": "nuoc-doi-dang/bang-tan-nuoc-dong-bang"
+    },
+    "tray.tray_hot_spring": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Geysers_steam_boiling_Yellowstone.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/27/Geysers_steam_boiling_Yellowstone.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Geysers steam boiling Yellowstone",
+      "author": "Jon Sullivan",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Geysers_steam_boiling_Yellowstone.jpg",
+      "crop": {
+        "left": 0.1754,
+        "top": 0.0,
+        "width": 0.7492,
+        "height": 1.0
+      },
+      "note": "Jon Sullivan (PD), Yellowstone: vũng suối nước nóng tự nhiên sủi bọt, làn trắng mỏng; không người, lối đi, biển báo. Kệ toàn ảnh chụp nên không dùng lại hình vẽ explore_boil (một kệ một kiểu hình)."
+    },
+    "q1": {
+      "same_as": "learn.explore.explore_melt",
+      "lesson": "nuoc-doi-dang/bang-tan-nuoc-dong-bang"
+    },
+    "q1.q1_stream": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Coal_Creek_04109.JPG",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Coal_Creek_04109.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Coal Creek 04109",
+      "author": "Walter Siegmund",
+      "license": "CC BY 2.5",
+      "license_url": "https://creativecommons.org/licenses/by/2.5",
+      "crop": {
+        "left": 0.0,
+        "top": 0.4501,
+        "width": 1.0,
+        "height": 0.2998
+      },
+      "note": "Chép mục be-mat-trai-dat/dat-va-nuoc-tren-trai-dat tray.tray_stream (discoverer), cắt riêng cho lựa chọn 5:2."
+    },
+    "q1.q1_frozen_lake": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Frozen_Lake_Superior_shoreline_(6264ee06-e64a-49e9-ac7f-0e8d9dc53694).JPG",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/32/Frozen_Lake_Superior_shoreline_%286264ee06-e64a-49e9-ac7f-0e8d9dc53694%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Frozen Lake Superior shoreline",
+      "author": "NPS",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Frozen_Lake_Superior_shoreline_(6264ee06-e64a-49e9-ac7f-0e8d9dc53694).JPG",
+      "crop": {
+        "left": 0.0,
+        "top": 0.2333,
+        "width": 1.0,
+        "height": 0.5333
+      },
+      "note": "Cùng ảnh learn.explore.explore_freeze của bài bang-tan-nuoc-dong-bang, cắt riêng cho lựa chọn 5:2."
+    },
+    "q1.q1_shallows": {
+      "source": "Openverse/Flickr",
+      "openverse_id": "6291e5e4-18b0-41f9-bdd4-50b15e27c1f7",
+      "source_url": "https://www.flickr.com/photos/71401718@N00/3542448305",
+      "file_url": "https://live.staticflickr.com/2340/3542448305_7622c0d4d2_b.jpg",
+      "title": "Sea water, clear, clean, green, sunlight, over white sand, near La Paz, Baja California Sur, Mexico",
+      "author": "Wonderlane",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "crop": {
+        "left": 0.0,
+        "top": 0.1993,
+        "width": 1.0,
+        "height": 0.6014
+      },
+      "note": "Chép mục dai-duong/day-bien-co-gi tray.tray_shallows (discoverer), cắt riêng cho lựa chọn 5:2."
+    },
+    "q2": {
+      "same_as": "learn.explore.explore_zero"
+    },
+    "q2.q2_wind": {
+      "same_as": "w1",
+      "lesson": "ho-hap/vi-sao-ta-phai-tho"
+    },
+    "q2.q2_temperature": {
+      "same_as": "tray.tray_drip",
+      "lesson": "nuoc-doi-dang/bang-tan-nuoc-dong-bang"
+    },
+    "q2.q2_rain": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Dirty_Raindrops_(56193806).jpeg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Dirty_Raindrops_%2856193806%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Dirty Raindrops",
+      "author": "Mediopathin",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "crop": {
+        "left": 0.1675,
+        "top": 0.0,
+        "width": 0.665,
+        "height": 1.0
+      },
+      "note": "Mediopathin (CC BY 3.0, nhập từ 500px): giọt mưa rơi xuống vũng nước nâu, mặt nước đầy vòng sóng tròn; không nhà, người. Vòng 3 (tester vòng 2, phiên chính 24/11): thay ảnh mưa có căn nhà gỗ làm chủ thể."
+    },
+    "q3": {
+      "same_as": "learn.explore.explore_melt",
+      "lesson": "nuoc-doi-dang/bang-tan-nuoc-dong-bang"
+    },
+    "q3.q3_ice": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ice_cubes_on_water.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Ice_cubes_on_water.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Ice cubes on water",
+      "author": "Cleiton Andrade Andrade from Alfenas, Brasil",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0.0,
+        "top": 0.0,
+        "width": 1.0,
+        "height": 0.8332
+      },
+      "note": "Chép mục be-mat-trai-dat/nui-lua q1.q1_ice (discoverer), cắt riêng cho lựa chọn 4:5."
+    },
+    "q3.q3_rock": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Vesicular_basalt_(Quaternary;_Snake_River_Plain,_Idaho,_USA)_3.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Vesicular_basalt_%28Quaternary%3B_Snake_River_Plain%2C_Idaho%2C_USA%29_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Vesicular basalt (Quaternary; Snake River Plain, Idaho, USA) 3",
+      "author": "James St. John",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.2301,
+        "top": 0.0,
+        "width": 0.5398,
+        "height": 1.0
+      },
+      "note": "Chép mục be-mat-trai-dat/nui-lua tray.tray_dark_rock (discoverer), cắt riêng cho lựa chọn 4:5."
+    },
+    "q3.q3_chocolate": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Chocolaffe_(216539497).jpeg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Chocolaffe_%28216539497%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Chocolaffe",
+      "author": "Vanesa López",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "crop": {
+        "left": 0.0034,
+        "top": 0.0,
+        "width": 0.5332,
+        "height": 1.0
+      },
+      "note": "Vanesa López (CC BY 3.0): vài miếng sô-cô-la nâu xếp chồng trên tấm gỗ trơn, không vỏ, không nhãn; cắt dọc quanh sô-cô-la, bỏ cốc và bánh."
+    },
+    "q3.q3_snow": {
+      "same_as": "q3.q3_snow",
+      "lesson": "nuoc-doi-dang/bang-tan-nuoc-dong-bang"
+    },
+    "q4": {
+      "same_as": "learn.explore.explore_thermometer"
+    },
+    "q4.q4_sunny": {
+      "own": {
+        "file": "content/images/own/nuoc-doi-dang/nong-len-lanh-di.q4.q4_sunny.jpg",
+        "method": "drawn"
+      },
+      "title": "A green field under the sun",
+      "note": "Giấy cắt style E (SK-067), designer vẽ 24/11 (design/illustrations/nuoc-doi-dang/render.mjs, samples.mjs)."
+    },
+    "q4.q4_lava": {
+      "own": {
+        "file": "content/images/own/nuoc-doi-dang/nong-len-lanh-di.q4.q4_lava.jpg",
+        "method": "drawn"
+      },
+      "title": "Red-hot lava flowing down a slope",
+      "note": "Giấy cắt style E (SK-067), designer vẽ 24/11 (design/illustrations/nuoc-doi-dang/render.mjs, samples.mjs)."
+    },
+    "q4.q4_icy": {
+      "own": {
+        "file": "content/images/own/nuoc-doi-dang/nong-len-lanh-di.q4.q4_icy.jpg",
+        "method": "drawn"
+      },
+      "title": "A frozen lake below snowy hills",
+      "note": "Giấy cắt style E (SK-067), designer vẽ 24/11 (design/illustrations/nuoc-doi-dang/render.mjs, samples.mjs)."
+    },
+    "q5": {
+      "same_as": "learn.explore.explore_light",
+      "lesson": "he-mat-troi/mat-troi-la-ngoi-sao-gan-ta-nhat"
+    },
+    "q6": {
+      "own": {
+        "file": "content/images/own/nuoc-doi-dang/nong-len-lanh-di.q6.jpg",
+        "method": "drawn"
+      },
+      "title": "Small ice in the sun, big ice in the shade",
+      "note": "Giấy cắt style E (SK-067), designer vẽ 24/11 (design/illustrations/nuoc-doi-dang/render.mjs, samples.mjs)."
+    },
+    "vocab.temperature": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Frozen_alpine_puddle_(22280135126).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/04/Frozen_alpine_puddle_%2822280135126%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Frozen alpine puddle (22280135126)",
+      "author": "Ruth Hartnup from Vancouver, Canada",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.0,
+        "top": 0.2324,
+        "width": 1.0,
+        "height": 0.5352
+      },
+      "note": "Cùng ảnh learn.explore.explore_zero, cắt riêng cho thẻ từ vựng 4:3."
+    },
+    "vocab.thermometer": {
+      "own": {
+        "file": "content/images/own/nuoc-doi-dang/nong-len-lanh-di.vocab.thermometer.jpg",
+        "method": "drawn"
+      },
+      "title": "A thermometer in winter and in summer",
+      "note": "Giấy cắt style E (SK-067), bản 4:3 của explore_thermometer cho thẻ từ (samples.mjs)."
+    },
+    "vocab.boil": {
+      "same_as": "learn.explore.explore_boil"
+    },
+    "vocab.degree": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Frozen_Lake_Superior_shoreline_(6264ee06-e64a-49e9-ac7f-0e8d9dc53694).JPG",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/32/Frozen_Lake_Superior_shoreline_%286264ee06-e64a-49e9-ac7f-0e8d9dc53694%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Frozen Lake Superior shoreline",
+      "author": "NPS",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Frozen_Lake_Superior_shoreline_(6264ee06-e64a-49e9-ac7f-0e8d9dc53694).JPG",
+      "note": "Cùng ảnh learn.explore.explore_freeze của bài bang-tan-nuoc-dong-bang, cắt riêng cho thẻ từ vựng 4:3."
+    },
+    "vocab.heat": {
+      "same_as": "q4.q4_slope",
+      "lesson": "be-mat-trai-dat/nui-lua"
+    },
+    "reward.frozen_waterfall_card": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Frozen_Zapata_Falls_(40406618631).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Frozen_Zapata_Falls_%2840406618631%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Frozen Zapata Falls (40406618631)",
+      "author": "Great Sand Dunes National Park and Preserve",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Frozen_Zapata_Falls_(40406618631).jpg",
+      "crop": {
+        "left": 0.0,
+        "top": 0.125,
+        "width": 1.0,
+        "height": 0.75
+      },
+      "note": "NPS, Great Sand Dunes National Park and Preserve (PD): thác Zapata đóng băng hoàn toàn thành cột và rèm băng xanh trắng trong khe đá, không thấy nước chảy; không người, dây. Vòng 3 (tester vòng 2, phiên chính 24/11): thay ảnh thác Peričnik (nước còn chảy)."
+    }
+  }
+}

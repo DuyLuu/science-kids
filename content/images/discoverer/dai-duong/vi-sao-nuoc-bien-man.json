@@ -1,0 +1,256 @@
+{
+  "note": "SK-066 (designer 23/11). Discoverer #8 Đại dương. Ảnh chỉ CC0, Public domain, PDM, CC BY (ghi công), đã mở trang gốc; ảnh NOAA đọc dòng credit (loại ảnh đối tác, 'courtesy of' người ngoài NOAA); không rawpixel. Hình giấy cắt style E ở content/images/own/dai-duong/ (script design/illustrations/dai-duong/render.mjs).",
+  "images": {
+    "w1": {
+      "same_as": "explore_seamount",
+      "lesson": "dai-duong/day-bien-co-gi"
+    },
+    "w2": {
+      "same_as": "tray_atlantic",
+      "lesson": "be-mat-trai-dat/cac-chau-luc-va-dai-duong"
+    },
+    "w3": {
+      "same_as": "tray_river",
+      "lesson": "be-mat-trai-dat/dat-va-nuoc-tren-trai-dat"
+    },
+    "learn.explore.explore_fresh_salty": {
+      "composed": {
+        "file": "content/images/composed/dai-duong/vi-sao-nuoc-bien-man.learn.explore.explore_fresh_salty.jpg",
+        "parts": [
+          {
+            "same_as": "tray_deep_ocean",
+            "lesson": "da-va-dat/vo-trai-dat"
+          },
+          {
+            "same_as": "tray_lake",
+            "lesson": "be-mat-trai-dat/dat-va-nuoc-tren-trai-dat"
+          }
+        ]
+      },
+      "title": "A wide sea and a calm lake",
+      "note": "SK-066 (designer 23/11): hai ảnh xếp trên dưới trên nền điệp, 1024×1024, mỗi ô 760×420 nằm trong x 132–892 (vừa khung dọc 0,8–0,89): trên đại dương, dưới hồ (compose.mjs)."
+    },
+    "learn.explore.explore_dissolved": {
+      "same_as": "tray_shallows",
+      "lesson": "dai-duong/day-bien-co-gi"
+    },
+    "learn.explore.explore_rivers": {
+      "same_as": "explore_water",
+      "lesson": "be-mat-trai-dat/dat-va-nuoc-tren-trai-dat"
+    },
+    "learn.explore.explore_salt_stays": {
+      "source": "Openverse/Flickr",
+      "openverse_id": "d4f891e3-f383-42cc-89fe-9911aba42174",
+      "source_url": "https://www.flickr.com/photos/29001414@N00/10494737573",
+      "file_url": "https://live.staticflickr.com/3678/10494737573_c25c649728_b.jpg",
+      "title": "Dead Sea Salt-2",
+      "author": "zeevveez",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "note": "SK-066 (designer 23/11): Biển Chết: khối muối trắng đọng giữa nước xanh nhạt, chụp gần vừa; không người, công trình, chữ; không phải ruộng muối."
+    },
+    "learn.explore.explore_dried": {
+      "source": "Openverse/Flickr",
+      "openverse_id": "33a731cb-098c-4bf2-b6bd-1ea4d0a95bc1",
+      "source_url": "https://www.flickr.com/photos/47445767@N05/16031480525",
+      "file_url": "https://live.staticflickr.com/7486/16031480525_69cbef8869_b.jpg",
+      "title": "Halite in storm wave splash pool (Green Cay, offshore San Salvador Island, Bahamas) 1",
+      "author": "James St. John",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "note": "SK-066 (designer 23/11): James St. John: hõm đá ven biển ở Green Cay (Ba-ha-ma) nơi nước biển do sóng bão tạt vào khô đi, để lại muối trắng kết tinh giữa hõm; không người, không chữ."
+    },
+    "tray.tray_rain_rocks": {
+      "source": "Openverse/Flickr",
+      "openverse_id": "390080b5-7c8f-4c8b-9776-cf69bba1e37f",
+      "source_url": "https://www.flickr.com/photos/88123769@N02/31037186080",
+      "file_url": "https://live.staticflickr.com/5460/31037186080_081f0fc33d_b.jpg",
+      "title": "After the rain. Milford Sound NZ.",
+      "author": "Bernard Spragg",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "note": "SK-066 (designer 23/11): Bernard Spragg (CC0): vách đá ướt sau mưa ở Milford Sound (Niu Di-lân), nước mưa chảy thành dòng trên mặt đá; không người, nhà, đường, chữ."
+    },
+    "tray.tray_whale": {
+      "same_as": "tray_pacific",
+      "lesson": "be-mat-trai-dat/cac-chau-luc-va-dai-duong"
+    },
+    "tray.tray_stream": {
+      "same_as": "tray_stream",
+      "lesson": "be-mat-trai-dat/dat-va-nuoc-tren-trai-dat"
+    },
+    "tray.tray_open_sea": {
+      "same_as": "tray_deep_ocean",
+      "lesson": "da-va-dat/vo-trai-dat"
+    },
+    "tray.tray_rocky_peaks": {
+      "same_as": "tray_andes",
+      "lesson": "da-va-dat/vo-trai-dat"
+    },
+    "tray.tray_fish_school": {
+      "source": "Openverse/Flickr",
+      "openverse_id": "cfbac205-e29e-4270-9c28-e6c738a55ab1",
+      "source_url": "https://www.flickr.com/photos/93242958@N00/5712995037",
+      "file_url": "https://live.staticflickr.com/2700/5712995037_842c8207c0_b.jpg",
+      "title": "Mixed school of fish, probably striped chub (Kyphosus analogus) and rainbow chub (Sectator ocyurus), Galapagos Islands, Ecuador",
+      "author": "Derek Keats",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "crop": {
+        "left": 0.045,
+        "top": 0.045,
+        "width": 0.93,
+        "height": 0.9
+      },
+      "note": "SK-066 (designer 23/11): Derek Keats: một đàn cá biển (cá chub) bơi dày đặc giữa làn nước xanh ở Ga-la-pa-gốt, chụp dưới nước, không phải bể nuôi; cắt bỏ viền đen quanh ảnh; không người, lưới, chữ."
+    },
+    "tray.tray_big_river": {
+      "same_as": "tray_river",
+      "lesson": "be-mat-trai-dat/dat-va-nuoc-tren-trai-dat"
+    },
+    "tray.tray_clear_sea": {
+      "same_as": "tray_shallows",
+      "lesson": "dai-duong/day-bien-co-gi"
+    },
+    "q1": {
+      "same_as": "q4",
+      "lesson": "be-mat-trai-dat/dat-va-nuoc-tren-trai-dat"
+    },
+    "q1.q1_river": {
+      "same_as": "tray_river",
+      "lesson": "be-mat-trai-dat/dat-va-nuoc-tren-trai-dat"
+    },
+    "q1.q1_sea": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Pacific_Ocean_-_panoramio_-_---%3DXEON%3D---_(1).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/86/Pacific_Ocean_-_panoramio_-_---%3DXEON%3D---_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Pacific Ocean - panoramio - ---=XEON=--- (1)",
+      "author": "---=XEON=---",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "crop": {
+        "left": 0.125,
+        "top": 0.3,
+        "width": 0.75,
+        "height": 0.4
+      },
+      "note": "SK-066 (designer 23/11): bản cắt 5:2 riêng cho thẻ ba lựa chọn (chép mục tray_deep_ocean của da-va-dat/vo-trai-dat, cùng ảnh, cắt dải giữa)."
+    },
+    "q1.q1_lake": {
+      "same_as": "tray_lake",
+      "lesson": "be-mat-trai-dat/dat-va-nuoc-tren-trai-dat"
+    },
+    "q2": {
+      "own": {
+        "file": "content/images/own/dai-duong/vi-sao-nuoc-bien-man.q2.jpg",
+        "method": "drawn"
+      },
+      "title": "A glass of clear water",
+      "note": "SK-066 (designer 23/11): giấy cắt style E, 1024×768: một cốc thuỷ tinh đầy nước trong trên mặt bàn, không muối, thìa, đá, lửa; cùng cốc, cùng mặt bàn với ba thẻ q2_freeze, q2_dissolve, q2_burn, để câu q2 chỉ một kiểu hình (thay same_as tray_shallows)."
+    },
+    "q2.q2_freeze": {
+      "own": {
+        "file": "content/images/own/dai-duong/vi-sao-nuoc-bien-man.q2.q2_freeze.jpg",
+        "method": "drawn"
+      },
+      "title": "Ice in a glass",
+      "note": "SK-066 (designer 23/11): giấy cắt style E: cốc nước có mấy viên đá. Cả ba thẻ của câu q2 là giấy cắt vì không có ảnh chụp muối đang tan trong cốc nước với giấy phép nhận được (Commons, Openverse 23/11); một câu một kiểu hình, nên thẻ này không dùng ảnh q1_ice nữa."
+    },
+    "q2.q2_dissolve": {
+      "own": {
+        "file": "content/images/own/dai-duong/vi-sao-nuoc-bien-man.q2.q2_dissolve.jpg",
+        "method": "drawn"
+      },
+      "title": "Salt going into a glass of water",
+      "note": "SK-066 (designer 23/11): giấy cắt style E: thìa nghiêng đổ muối vào cốc nước, hạt muối chìm xuống nhỏ dần, mờ dần (giấy trong mờ xếp bậc); không tay người, không chữ. Không có ảnh chụp hợp lệ (đã tìm 'salt dissolving water', 'salt in water', 'spoon of salt', 'stirring glass of water spoon', Commons category)."
+    },
+    "q2.q2_burn": {
+      "own": {
+        "file": "content/images/own/dai-duong/vi-sao-nuoc-bien-man.q2.q2_burn.jpg",
+        "method": "drawn"
+      },
+      "title": "A candle flame burning",
+      "note": "SK-066 (designer 23/11): giấy cắt style E: một cây nến đang cháy, ngọn lửa ba lớp vàng hoè; cùng kiểu hình với hai thẻ kia của câu q2."
+    },
+    "q3": {
+      "same_as": "tray_deep_ocean",
+      "lesson": "da-va-dat/vo-trai-dat"
+    },
+    "q3.q3_stream": {
+      "same_as": "tray_stream",
+      "lesson": "be-mat-trai-dat/dat-va-nuoc-tren-trai-dat"
+    },
+    "q3.q3_whale": {
+      "same_as": "tray_pacific",
+      "lesson": "be-mat-trai-dat/cac-chau-luc-va-dai-duong"
+    },
+    "q3.q3_rain": {
+      "same_as": "q1_rain",
+      "lesson": "be-mat-trai-dat/nui-lua"
+    },
+    "q3.q3_sun": {
+      "same_as": "q3_sun",
+      "lesson": "be-mat-trai-dat/nui-lua"
+    },
+    "q3.q3_fish": {
+      "same_as": "tray.tray_fish_school"
+    },
+    "q4": {
+      "same_as": "learn.explore.explore_salt_stays"
+    },
+    "q4.q4_river": {
+      "same_as": "tray_river",
+      "lesson": "be-mat-trai-dat/dat-va-nuoc-tren-trai-dat"
+    },
+    "q4.q4_sea": {
+      "same_as": "tray_deep_ocean",
+      "lesson": "da-va-dat/vo-trai-dat"
+    },
+    "q4.q4_rock": {
+      "same_as": "tray.tray_rain_rocks"
+    },
+    "q5": {
+      "same_as": "tray_river",
+      "lesson": "be-mat-trai-dat/dat-va-nuoc-tren-trai-dat"
+    },
+    "q6": {
+      "same_as": "tray.tray_fish_school"
+    },
+    "vocab.salt": {
+      "same_as": "learn.explore.explore_dried"
+    },
+    "vocab.salty": {
+      "same_as": "tray_deep_ocean",
+      "lesson": "da-va-dat/vo-trai-dat"
+    },
+    "vocab.dissolve": {
+      "same_as": "q2.q2_dissolve"
+    },
+    "vocab.fresh_water": {
+      "same_as": "tray_lake",
+      "lesson": "be-mat-trai-dat/dat-va-nuoc-tren-trai-dat"
+    },
+    "vocab.crystal": {
+      "source": "Openverse/Flickr",
+      "openverse_id": "269ea883-12d0-4cc3-b551-852e2e65f416",
+      "source_url": "https://www.flickr.com/photos/12357841@N02/40054041895",
+      "file_url": "https://live.staticflickr.com/4781/40054041895_17ce179b42_b.jpg",
+      "title": "Do These Look Like Ice Cubes?",
+      "author": "Me in ME",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "note": "SK-066 (designer 23/11): tinh thể muối ăn hình khối vuông chụp rất gần trên nền tối (mô tả trang gốc: crystals of table salt); không thìa, bao bì, chữ."
+    },
+    "reward.sea_salt_card": {
+      "source": "Openverse/Flickr",
+      "openverse_id": "50834f5c-cdf5-4fb3-b3b0-d429d72ca930",
+      "source_url": "https://www.flickr.com/photos/47445767@N05/16030798412",
+      "file_url": "https://live.staticflickr.com/8678/16030798412_53dfa910b5_b.jpg",
+      "title": "Halite in storm wave splash pool (Green Cay, offshore San Salvador Island, Bahamas) 10",
+      "author": "James St. John",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "note": "SK-066 (designer 23/11): James St. John: lớp muối biển trắng kết tinh tự nhiên trên đá sẫm trong hõm sóng tạt (Green Cay, Ba-ha-ma), chụp gần; khác ảnh explore_dried (ảnh đó thấy cả hõm đá); không phải ruộng muối."
+    }
+  }
+}

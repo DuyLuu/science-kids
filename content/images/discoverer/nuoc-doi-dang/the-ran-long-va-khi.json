@@ -1,0 +1,399 @@
+{
+  "note": "SK-067 (designer 24/11). Discoverer #9 Nước đổi dạng. Ảnh chỉ CC0, Public domain, PDM, CC BY (ghi công), đã mở trang gốc; ảnh cơ quan Mỹ đọc dòng credit (NPS Alaska Region trên Flickr là CC BY 2.0). Hình giấy cắt style E ở content/images/own/nuoc-doi-dang/ (script design/illustrations/nuoc-doi-dang/render.mjs, samples.mjs).",
+  "images": {
+    "w1": {
+      "same_as": "learn.explore.explore_comet",
+      "lesson": "he-mat-troi/sao-choi-thien-thach-va-sao-bang"
+    },
+    "w2": {
+      "same_as": "learn.explore.explore_cloudy",
+      "lesson": "thoi-tiet-va-thien-tai/nang-mua-gio-may"
+    },
+    "w3": {
+      "same_as": "learn.explore.explore_two_parts",
+      "lesson": "da-va-dat/xuong-toi-loi-trai-dat"
+    },
+    "learn.explore.explore_around": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Boulder_Canyon_Trail,_looking_back_up_trail_towards_Boulder_Basin_and_Palamino_Mountain_(3299555180).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Boulder_Canyon_Trail%2C_looking_back_up_trail_towards_Boulder_Basin_and_Palamino_Mountain_%283299555180%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Boulder Canyon Trail, looking back up trail towards Boulder Basin and Palamino Mountain (3299555180)",
+      "author": "Deborah Lee Soltesz from Flagstaff, AZ",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0.1813,
+        "top": 0.0,
+        "width": 0.6375,
+        "height": 1.0
+      },
+      "note": "Deborah Lee Soltesz (CC0), Arizona: lòng suối đá cuội lớn trong thung lũng núi, trời xanh có mây; không người, cầu, nhà."
+    },
+    "learn.explore.explore_solid": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ganges_river_pebbles_diff_16k_(Amal_Kumar_via_Poly_Haven).png",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Ganges_river_pebbles_diff_16k_%28Amal_Kumar_via_Poly_Haven%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Ganges river pebbles diff 16k (Amal Kumar via Poly Haven)",
+      "author": "Amal Kumar ( https://polyhaven.com/all?a=Amal%20Kumar / https://web.archive.org/web/20230902205408/https://polyhaven.com/all?a=Amal%20Kumar ) via Poly Haven",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0.075,
+        "top": 0.0,
+        "width": 0.85,
+        "height": 1.0
+      },
+      "note": "Amal Kumar qua Poly Haven (CC0): ảnh chụp thẳng từ trên xuống bãi đá cuội sông khô, đủ cỡ, đủ màu; không tay, thước."
+    },
+    "learn.explore.explore_liquid": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Coal_Creek_04109.JPG",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Coal_Creek_04109.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Coal Creek 04109",
+      "author": "Walter Siegmund",
+      "license": "CC BY 2.5",
+      "license_url": "https://creativecommons.org/licenses/by/2.5",
+      "crop": {
+        "left": 0.0,
+        "top": 0.1181,
+        "width": 1.0,
+        "height": 0.8819
+      },
+      "note": "Chép mục be-mat-trai-dat/dat-va-nuoc-tren-trai-dat tray.tray_stream (discoverer), cắt riêng cho ô Học dọc 0,85."
+    },
+    "learn.explore.explore_gas": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Oceanbubblecloud.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/83/Oceanbubblecloud.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Oceanbubblecloud",
+      "author": "Duncan Rawlinson at www.thelastminuteblog.com",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.1813,
+        "top": 0.0,
+        "width": 0.6375,
+        "height": 1.0
+      },
+      "note": "Duncan Rawlinson (CC BY 2.0): đám bọt khí tròn nổi lên trong nước trong, nắng chiếu từ trên; không thợ lặn, chai lọ. Chụp ở biển, không phải suối (brief cho phép suối hay hồ; đám bọt ngoài biển vẫn đúng ý)."
+    },
+    "learn.explore.explore_three": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:The_Breaking_Up_of_the_Ice_on_the_Teno_River_-_51260424877.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/The_Breaking_Up_of_the_Ice_on_the_Teno_River_-_51260424877.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "The Breaking Up of the Ice on the Teno River - 51260424877",
+      "author": "Ninara",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.2167,
+        "top": 0.0,
+        "width": 0.5666,
+        "height": 1.0
+      },
+      "note": "Ninara (CC BY 2.0), sông Teno (Phần Lan) đầu xuân: những mảng băng trắng trôi trên nước sẫm, đồi rừng phía sau; không người, thuyền, sương mù."
+    },
+    "tray.tray_pebbles": {
+      "same_as": "learn.explore.explore_solid"
+    },
+    "tray.tray_honey": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Honey_dripper_load.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/48/Honey_dripper_load.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Honey dripper load",
+      "author": "Matankic",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0.0,
+        "top": 0.051,
+        "width": 1.0,
+        "height": 0.7979
+      },
+      "note": "Matankic (CC0): mật ong vàng chảy thành dòng từ que lấy mật xuống lọ thuỷ tinh trơn, không nhãn. Lệch brief: không có ảnh hợp lệ mật ong nhỏ giọt từ tổ (tìm 24/11: chỉ có tổ ong khô, lọ có nhãn); ảnh này cho thấy rõ mật ong chảy (đúng ý chất lỏng)."
+    },
+    "tray.tray_rainbow": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Elk_Meadow_off_Squaw_Pass_Rd.JPG",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Elk_Meadow_off_Squaw_Pass_Rd.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Elk Meadow off Squaw Pass Rd",
+      "author": "Ace2209 ( talk )",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Elk_Meadow_off_Squaw_Pass_Rd.JPG",
+      "crop": {
+        "left": 0.0,
+        "top": 0.075,
+        "width": 1.0,
+        "height": 0.75
+      },
+      "note": "Ace2209 (PD), Colorado: cầu vồng trên đồng cỏ và đồi xanh, trời mây xám; không người, nhà."
+    },
+    "tray.tray_bubbles": {
+      "same_as": "learn.explore.explore_gas"
+    },
+    "tray.tray_sand": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sand_Avalanche_and_Ripples_(39428290505).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Sand_Avalanche_and_Ripples_%2839428290505%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Sand Avalanche and Ripples (39428290505)",
+      "author": "Great Sand Dunes National Park and Preserve",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Sand_Avalanche_and_Ripples_(39428290505).jpg",
+      "crop": {
+        "left": 0.0,
+        "top": 0.125,
+        "width": 1.0,
+        "height": 0.75
+      },
+      "note": "Great Sand Dunes National Park and Preserve (NPS, PD): một dòng cát khô vừa trượt xuống sườn đồi cát thành hình quạt, gợn cát phía dưới; không người, dấu chân."
+    },
+    "tray.tray_stream": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Coal_Creek_04109.JPG",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Coal_Creek_04109.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Coal Creek 04109",
+      "author": "Walter Siegmund",
+      "license": "CC BY 2.5",
+      "license_url": "https://creativecommons.org/licenses/by/2.5",
+      "crop": {
+        "left": 0.0,
+        "top": 0.2252,
+        "width": 1.0,
+        "height": 0.7496
+      },
+      "note": "Chép mục be-mat-trai-dat/dat-va-nuoc-tren-trai-dat tray.tray_stream (discoverer), cắt riêng cho kệ 1:1."
+    },
+    "tray.tray_sunbeams": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sunlight_Through_The_Trees_(Unsplash).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Sunlight_Through_The_Trees_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Sunlight Through The Trees (Unsplash)",
+      "author": "Darren Bockman bockman",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0.167,
+        "top": 0.0,
+        "width": 0.666,
+        "height": 1.0
+      },
+      "note": "Chép mục he-mat-troi/mat-troi-la-ngoi-sao-gan-ta-nhat learn.explore.explore_light (discoverer), cắt riêng cho kệ 1:1."
+    },
+    "tray.tray_wind": {
+      "same_as": "w1",
+      "lesson": "ho-hap/vi-sao-ta-phai-tho"
+    },
+    "q1": {
+      "same_as": "learn.explore.explore_around"
+    },
+    "q1.q1_log": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Giant_driftwood_logs_rialto_beach_c_bubar_march_06-2015_(16691261054).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/46/Giant_driftwood_logs_rialto_beach_c_bubar_march_06-2015_%2816691261054%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Giant driftwood logs rialto beach c bubar march 06-2015 (16691261054)",
+      "author": "Olympic National Park",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Giant_driftwood_logs_rialto_beach_c_bubar_march_06-2015_(16691261054).jpg",
+      "crop": {
+        "left": 0.0,
+        "top": 0.4037,
+        "width": 1.0,
+        "height": 0.5963
+      },
+      "note": "Chép mục da-va-dat/lam-quen-voi-da q3.q3_driftwood (discoverer), cắt riêng cho lựa chọn 5:2."
+    },
+    "q1.q1_honey": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Honey_dripper_load.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/48/Honey_dripper_load.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Honey dripper load",
+      "author": "Matankic",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0.0,
+        "top": 0.2904,
+        "width": 1.0,
+        "height": 0.3191
+      },
+      "note": "Cùng ảnh tray.tray_honey, cắt riêng cho lựa chọn 5:2."
+    },
+    "q1.q1_ice": {
+      "same_as": "q1.q1_ice",
+      "lesson": "be-mat-trai-dat/nui-lua"
+    },
+    "q2": {
+      "same_as": "learn.explore.explore_gas"
+    },
+    "q2.q2_liquid": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Coal_Creek_04109.JPG",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Coal_Creek_04109.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Coal Creek 04109",
+      "author": "Walter Siegmund",
+      "license": "CC BY 2.5",
+      "license_url": "https://creativecommons.org/licenses/by/2.5",
+      "crop": {
+        "left": 0.0,
+        "top": 0.2252,
+        "width": 1.0,
+        "height": 0.7496
+      },
+      "note": "Chép mục be-mat-trai-dat/dat-va-nuoc-tren-trai-dat tray.tray_stream (discoverer), cắt riêng cho thẻ từ 1:1."
+    },
+    "q2.q2_solid": {
+      "same_as": "w1.w1_stone",
+      "lesson": "ho-hap/vi-sao-ta-phai-tho"
+    },
+    "q2.q2_gas": {
+      "same_as": "w1",
+      "lesson": "ho-hap/vi-sao-ta-phai-tho"
+    },
+    "q3": {
+      "same_as": "learn.explore.explore_around"
+    },
+    "q3.q3_sand": {
+      "same_as": "tray.tray_sand"
+    },
+    "q3.q3_waterfall": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Whirinaki_Forest_Iconic_Waterfall.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Whirinaki_Forest_Iconic_Waterfall.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Whirinaki Forest Iconic Waterfall",
+      "author": "Graeme Churchard",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.0,
+        "top": 0.0312,
+        "width": 1.0,
+        "height": 0.9375
+      },
+      "note": "Graeme Churchard (CC BY 2.0), rừng Whirinaki (Niu Di-lân): thác nước trắng đổ xuống vách đá giữa rừng dương xỉ; không người, cầu, biển báo."
+    },
+    "q3.q3_pebbles": {
+      "same_as": "learn.explore.explore_solid"
+    },
+    "q3.q3_sea": {
+      "source": "Openverse/Flickr",
+      "openverse_id": "9ee31337-acdf-4772-8ed9-2173495aaf78",
+      "source_url": "https://www.flickr.com/photos/32019135@N03/3375982065",
+      "file_url": "https://live.staticflickr.com/3653/3375982065_05b69c5a55_b.jpg",
+      "title": "Stormy Waves",
+      "author": "Travels with a dog and a Camera :)",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "crop": {
+        "left": 0.2322,
+        "top": 0.0,
+        "width": 0.5356,
+        "height": 1.0
+      },
+      "note": "Chép mục dai-duong/song-va-thuy-trieu learn.explore.explore_wind (discoverer), cắt riêng cho lựa chọn 4:5."
+    },
+    "q3.q3_ice": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Diamond_Beach_-_Flickr_-_great.escape.photos.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Diamond_Beach_-_Flickr_-_great.escape.photos.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Diamond Beach - Flickr - great.escape.photos",
+      "author": "Nils H.",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.1,
+        "top": 0.0,
+        "width": 0.8,
+        "height": 1.0
+      },
+      "note": "Nils H. (CC BY 2.0), bãi Kim Cương (Ai-xơ-len): tảng băng trong suốt trên cát đen, vài tảng nhỏ phía sau; không người, dấu chân."
+    },
+    "q4": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Potholes_in_Jurassic_sandstone_(upper_Ute_Canyon_overlook,_Colorado_National_Monument,_Colorado,_USA)_1_(23626438359).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Potholes_in_Jurassic_sandstone_%28upper_Ute_Canyon_overlook%2C_Colorado_National_Monument%2C_Colorado%2C_USA%29_1_%2823626438359%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Potholes in Jurassic sandstone (upper Ute Canyon overlook, Colorado National Monument, Colorado, USA) 1 (23626438359)",
+      "author": "James St. John",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.0572,
+        "top": 0.0,
+        "width": 0.8855,
+        "height": 1.0
+      },
+      "note": "James St. John (CC BY 2.0), Colorado: các hốc tròn khô trên mặt đá cát, trong hốc chưa có nước; không người, chữ."
+    },
+    "q5": {
+      "same_as": "q4.q4_slope",
+      "lesson": "be-mat-trai-dat/nui-lua"
+    },
+    "q6": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Avalanche_Slope_on_Dunes_(46116909755).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Avalanche_Slope_on_Dunes_%2846116909755%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Avalanche Slope on Dunes (46116909755)",
+      "author": "Great Sand Dunes National Park and Preserve",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Avalanche_Slope_on_Dunes_(46116909755).jpg",
+      "note": "NPS, Great Sand Dunes National Park and Preserve (PD): sườn đồi cát dốc có nhiều vệt cát khô vừa trượt xuống; không người. Vòng 3 (tester vòng 2, phiên chính 24/11): hình câu q6 trùng ảnh thẻ q3_sand, đổi sang ảnh cát chảy khác."
+    },
+    "vocab.solid": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Diamond_Beach_-_Flickr_-_great.escape.photos.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Diamond_Beach_-_Flickr_-_great.escape.photos.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Diamond Beach - Flickr - great.escape.photos",
+      "author": "Nils H.",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.0,
+        "top": 0.125,
+        "width": 1.0,
+        "height": 0.75
+      },
+      "note": "Cùng ảnh q3.q3_ice, cắt riêng cho thẻ từ vựng 4:3."
+    },
+    "vocab.liquid": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Whirinaki_Forest_Iconic_Waterfall.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Whirinaki_Forest_Iconic_Waterfall.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Whirinaki Forest Iconic Waterfall",
+      "author": "Graeme Churchard",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.0,
+        "top": 0.2188,
+        "width": 1.0,
+        "height": 0.5625
+      },
+      "note": "Cùng ảnh q3.q3_waterfall, cắt riêng cho thẻ từ vựng 4:3."
+    },
+    "vocab.gas": {
+      "same_as": "w1",
+      "lesson": "ho-hap/vi-sao-ta-phai-tho"
+    },
+    "vocab.shape": {
+      "same_as": "q4"
+    },
+    "vocab.pour": {
+      "same_as": "tray.tray_honey"
+    },
+    "reward.snowflake_card": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Real_snowflake_-_Flickr_-_Alexey_Kljatov_(6).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Real_snowflake_-_Flickr_-_Alexey_Kljatov_%286%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Real snowflake - Flickr - Alexey Kljatov (6)",
+      "author": "Alexey Kljatov",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "crop": {
+        "left": 0.125,
+        "top": 0.0,
+        "width": 0.75,
+        "height": 1.0
+      },
+      "note": "Alexey Kljatov (CC BY 4.0): bông tuyết thật sáu nhánh chụp phóng to trên nền xanh trơn; không chữ, khung. Brief ưu tiên NOAA: không có ảnh NOAA hợp lệ đủ lớn, ảnh này rõ hơn."
+    }
+  }
+}

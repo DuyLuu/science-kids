@@ -1,0 +1,262 @@
+{
+  "note": "SK-066 (designer 23/11). Discoverer #8 Đại dương. Ảnh chỉ CC0, Public domain, PDM, CC BY (ghi công), đã mở trang gốc; ảnh NOAA đọc dòng credit (loại ảnh đối tác, 'courtesy of' người ngoài NOAA); không rawpixel. Hình giấy cắt style E ở content/images/own/dai-duong/ (script design/illustrations/dai-duong/render.mjs).",
+  "images": {
+    "w1": {
+      "same_as": "explore_thick_thin",
+      "lesson": "da-va-dat/vo-trai-dat"
+    },
+    "w2": {
+      "same_as": "surface",
+      "lesson": "be-mat-trai-dat/dat-va-nuoc-tren-trai-dat"
+    },
+    "w2.w2_land": {
+      "same_as": "explore_land",
+      "lesson": "be-mat-trai-dat/dat-va-nuoc-tren-trai-dat"
+    },
+    "w2.w2_salty": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Pacific_Ocean_-_panoramio_-_---%3DXEON%3D---_(1).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/86/Pacific_Ocean_-_panoramio_-_---%3DXEON%3D---_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Pacific Ocean - panoramio - ---=XEON=--- (1)",
+      "author": "---=XEON=---",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "crop": {
+        "left": 0.125,
+        "top": 0.3,
+        "width": 0.75,
+        "height": 0.4
+      },
+      "note": "SK-066 (designer 23/11): bản cắt 5:2 riêng cho thẻ ba lựa chọn (chép mục tray_deep_ocean của da-va-dat/vo-trai-dat, cùng ảnh, cắt dải giữa); không đổi mục gốc vì các chỗ khác dùng bản vuông."
+    },
+    "w2.w2_lake": {
+      "same_as": "tray_lake",
+      "lesson": "be-mat-trai-dat/dat-va-nuoc-tren-trai-dat"
+    },
+    "w3": {
+      "same_as": "tray_island",
+      "lesson": "be-mat-trai-dat/dat-va-nuoc-tren-trai-dat"
+    },
+    "learn.explore.explore_ocean": {
+      "same_as": "tray_deep_ocean",
+      "lesson": "da-va-dat/vo-trai-dat"
+    },
+    "learn.explore.explore_shelf": {
+      "source": "Openverse/Flickr",
+      "openverse_id": "8b278c2e-e4b4-4ed2-b692-31ee940e3fb1",
+      "source_url": "https://www.flickr.com/photos/79289037@N02/19766286368",
+      "file_url": "https://live.staticflickr.com/511/19766286368_a294a5292f_b.jpg",
+      "title": "Maui Kanaha Beach James Brennan Hawaii",
+      "author": "James Brennan Molokai Hawaii",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "note": "SK-066 (designer 23/11): nhìn từ trên cao bờ biển Maui (Ha-oai): bãi cát và cây ở mép trái, sát bờ nước nông xanh ngọc thấy đáy cát và mảng đá, xa dần chuyển xanh thẫm; không người, nhà, thuyền, chữ; ảnh máy bay, không phải ảnh vệ tinh."
+    },
+    "learn.explore.explore_trench": {
+      "own": {
+        "file": "content/images/own/dai-duong/day-bien-co-gi.learn.explore.explore_trench.jpg",
+        "method": "drawn"
+      },
+      "title": "The ocean floor, from shore to deep trench",
+      "note": "SK-066 (designer 23/11): giấy cắt style E, mặt cắt đáy biển (bờ, thềm, dốc, đồng bằng sâu rộng, núi ngầm, đảo núi lửa có cây, vực), 1024×1024; mọi chủ thể trong x 120–907 cho khung dọc 0,8–0,89. Mẫu đã qua phiên chính 23/11 (sửa: đồng bằng rộng gấp đôi, đáy hạ thấp)."
+    },
+    "learn.explore.explore_seamount": {
+      "source": "Openverse/Flickr",
+      "openverse_id": "1a8dbb66-4a45-40d8-8999-75c33ca58f33",
+      "source_url": "https://www.flickr.com/photos/51647007@N08/9667398334",
+      "file_url": "https://live.staticflickr.com/7391/9667398334_be0dcf5575_b.jpg",
+      "title": "expl1220",
+      "author": "NOAA Photo Library",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "note": "SK-066 (designer 23/11): NOAA Photo Library expl1220 (Ring of Fire 2002, đỉnh một núi lửa ngầm vòng cung Ma-ri-a-na): san hô mềm biển sâu hồng cam và bọt biển trên đá sẫm, nền nước tối; credit trang gốc là NOAA (không đối tác); không chữ, không chấm laser."
+    },
+    "learn.explore.explore_volcano_island": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Surtsey_eruption_1963.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Surtsey_eruption_1963.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Surtsey eruption 1963",
+      "author": "Howell Williams, NOAA",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Surtsey_eruption_1963.jpg",
+      "crop": {
+        "left": 0.16,
+        "top": 0.0,
+        "width": 0.84,
+        "height": 1.0
+      },
+      "note": "SK-066 (designer 23/11): Surtsey đang mọc lên từ biển năm 1963, chụp từ máy bay: nón núi lửa sẫm giữa biển, cột hơi nước trắng, không dung nham đỏ; Commons ghi phạm vi công cộng (NOAA NGDC, Howell Williams). Cắt bỏ mép cánh máy bay đỏ ở bên trái."
+    },
+    "tray.tray_shallows": {
+      "source": "Openverse/Flickr",
+      "openverse_id": "6291e5e4-18b0-41f9-bdd4-50b15e27c1f7",
+      "source_url": "https://www.flickr.com/photos/71401718@N00/3542448305",
+      "file_url": "https://live.staticflickr.com/2340/3542448305_7622c0d4d2_b.jpg",
+      "title": "Sea water, clear, clean, green, sunlight, over white sand, near La Paz, Baja California Sur, Mexico",
+      "author": "Wonderlane",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "note": "SK-066 (designer 23/11): nước biển nông trong vắt gần La Paz (Mê-hi-cô): nắng thành vệt sáng lăn tăn trên đáy cát trắng; không người, không chữ."
+    },
+    "tray.tray_land_mountain": {
+      "same_as": "tray_mountain",
+      "lesson": "be-mat-trai-dat/dat-va-nuoc-tren-trai-dat"
+    },
+    "tray.tray_dark_floor": {
+      "same_as": "q2_ocean_floor",
+      "lesson": "da-va-dat/vo-trai-dat"
+    },
+    "tray.tray_seamount": {
+      "same_as": "learn.explore.explore_seamount"
+    },
+    "tray.tray_seagrass": {
+      "source": "Openverse/Flickr",
+      "openverse_id": "faf7b17e-2410-4607-a03d-a821430d1379",
+      "source_url": "https://www.flickr.com/photos/51647007@N08/5077876455",
+      "file_url": "https://live.staticflickr.com/4130/5077876455_90be616e60_b.jpg",
+      "title": "sanc0209",
+      "author": "NOAA Photo Library",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "note": "SK-066 (designer 23/11): NOAA Photo Library sanc0209: thảm cỏ biển xanh dày ở Florida Keys National Marine Sanctuary, nước xanh trong; photographer Heather Dine (nhiếp ảnh gia của khu bảo tồn NOAA), trang Flickr ghi CC BY 2.0."
+    },
+    "tray.tray_desert": {
+      "same_as": "tray_desert",
+      "lesson": "da-va-dat/cac-loai-dat-o-viet-nam"
+    },
+    "tray.tray_deep_mud": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Campagne_BIOZAIRE_2_-_Holothurie_rampante_blanche_(Ifremer_00557-66904).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/12/Campagne_BIOZAIRE_2_-_Holothurie_rampante_blanche_%28Ifremer_00557-66904%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Campagne BIOZAIRE 2 - Holothurie rampante blanche (Ifremer 00557-66904)",
+      "author": "null",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "note": "SK-066 (designer 23/11): Ifremer, chiến dịch BIOZAIRE 2 (biển sâu Đại Tây Dương ngoài khơi châu Phi): một con hải sâm trắng trên đáy bùn xám phẳng trong vùng đèn, xung quanh tối; không cánh tay máy, không chữ. Không có ảnh NOAA hợp lệ (ảnh NOAA tìm được có credit đối tác hoặc không có đáy bùn); ảnh này CC BY 4.0 ở Commons."
+    },
+    "tray.tray_volcano_island": {
+      "same_as": "learn.explore.explore_volcano_island"
+    },
+    "q1": {
+      "same_as": "tray_deep_ocean",
+      "lesson": "da-va-dat/vo-trai-dat"
+    },
+    "q1.q1_deep_mud": {
+      "same_as": "tray.tray_deep_mud"
+    },
+    "q1.q1_seagrass": {
+      "same_as": "tray.tray_seagrass"
+    },
+    "q1.q1_seamount": {
+      "same_as": "learn.explore.explore_seamount"
+    },
+    "q2": {
+      "same_as": "tray_deep_ocean",
+      "lesson": "da-va-dat/vo-trai-dat"
+    },
+    "q2.q2_shelf": {
+      "same_as": "tray.tray_shallows"
+    },
+    "q2.q2_seamount": {
+      "same_as": "learn.explore.explore_seamount"
+    },
+    "q2.q2_island": {
+      "same_as": "learn.explore.explore_volcano_island"
+    },
+    "q3": {
+      "same_as": "learn.explore.explore_shelf"
+    },
+    "q3.q3_seamount": {
+      "same_as": "learn.explore.explore_seamount"
+    },
+    "q3.q3_shallows": {
+      "same_as": "tray.tray_shallows"
+    },
+    "q3.q3_island": {
+      "same_as": "learn.explore.explore_volcano_island"
+    },
+    "q3.q3_deep_mud": {
+      "same_as": "tray.tray_deep_mud"
+    },
+    "q3.q3_land": {
+      "same_as": "tray_mountain",
+      "lesson": "be-mat-trai-dat/dat-va-nuoc-tren-trai-dat"
+    },
+    "q4": {
+      "own": {
+        "file": "content/images/own/dai-duong/day-bien-co-gi.q4.jpg",
+        "method": "drawn"
+      },
+      "title": "The sea from the shore, its floor hidden",
+      "note": "SK-066 (designer 23/11): giấy cắt style E, nhìn ngang từ bờ ra biển, dưới mặt nước là một lớp giấy chàm trơn, không thấy đáy; 1024×768."
+    },
+    "q4.q4_trench": {
+      "own": {
+        "file": "content/images/own/dai-duong/day-bien-co-gi.q4.q4_trench.jpg",
+        "method": "drawn"
+      },
+      "title": "A narrow, very deep trench",
+      "note": "SK-066 (designer 23/11): giấy cắt style E, thẻ dọc 768×1024, vực hẹp, đáy vực cách mép dưới khoảng 80 px."
+    },
+    "q4.q4_shelf": {
+      "own": {
+        "file": "content/images/own/dai-duong/day-bien-co-gi.q4.q4_shelf.jpg",
+        "method": "drawn"
+      },
+      "title": "Shallow floor sloping gently from the beach",
+      "note": "SK-066 (designer 23/11): giấy cắt style E, thẻ dọc 768×1024 (thẻ ~0,72:1), cắt riêng từ bộ mảnh, không same_as tới explore_trench."
+    },
+    "q4.q4_plain": {
+      "own": {
+        "file": "content/images/own/dai-duong/day-bien-co-gi.q4.q4_plain.jpg",
+        "method": "drawn"
+      },
+      "title": "A wide, flat floor under deep water",
+      "note": "SK-066 (designer 23/11): giấy cắt style E, thẻ dọc 768×1024, lớp nước dày, đáy phẳng."
+    },
+    "q5": {
+      "same_as": "tray_himalaya",
+      "lesson": "da-va-dat/vo-trai-dat"
+    },
+    "q6": {
+      "same_as": "tray.tray_shallows"
+    },
+    "vocab.shelf": {
+      "same_as": "learn.explore.explore_shelf"
+    },
+    "vocab.trench": {
+      "own": {
+        "file": "content/images/own/dai-duong/day-bien-co-gi.vocab.trench.jpg",
+        "method": "drawn"
+      },
+      "title": "A narrow, very deep trench",
+      "note": "SK-066 (designer 23/11): giấy cắt style E, bản 4:3 cắt riêng cho thẻ từ (brief cho phép thay same_as q4_trench), vực ở giữa, đáy vực không chạm mép."
+    },
+    "vocab.seamount": {
+      "same_as": "learn.explore.explore_seamount"
+    },
+    "vocab.ocean_floor": {
+      "same_as": "q2_ocean_floor",
+      "lesson": "da-va-dat/vo-trai-dat"
+    },
+    "vocab.plain": {
+      "same_as": "tray.tray_deep_mud"
+    },
+    "reward.seamount_card": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Coral_garden_Sibelius_Seamount.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/83/Coral_garden_Sibelius_Seamount.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Coral garden Sibelius Seamount",
+      "author": "NOAA Office of Ocean Exploration and Research, Deep-Sea Symphony: Exploring the Musicians Seamounts",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Coral_garden_Sibelius_Seamount.jpg",
+      "crop": {
+        "left": 0.22,
+        "top": 0.0,
+        "width": 0.5625,
+        "height": 1.0
+      },
+      "note": "SK-066 (designer 23/11): sửa sau tester vòng 1 (lỗi 12): NOAA Office of Ocean Exploration and Research (Deep-Sea Symphony, Okeanos Explorer ex1708), Commons ghi phạm vi công cộng: vườn san hô biển sâu (quạt biển hồng, san hô tre) trên sườn đá sẫm của núi ngầm Sibelius, sâu 2 465 m, nền nước tối; thấy rõ sườn núi; không chữ, không chấm laser, không cánh tay máy. Khác ảnh explore_seamount. Crop vuông (tester vòng 2 lỗi 6) giữ quạt biển hồng và sườn đá phủ san hô. Ảnh cũ (san hô đen DeepCAST) không thấy núi ngầm, đã bỏ."
+    }
+  }
+}

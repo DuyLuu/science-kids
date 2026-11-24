@@ -1512,7 +1512,7 @@
             "vi": "Đại dương"
           },
           "strand": "earth_sky",
-          "level": 2,
+          "level": 3,
           "source": {
             "kind": "new"
           },
@@ -1524,7 +1524,8 @@
                 "vi": "Đáy biển có gì: thềm, vực sâu, núi ngầm"
               },
               "oak_lessons": [],
-              "statutory": false
+              "statutory": false,
+              "lesson_id": "ebe16024-eda6-4f58-a605-d68fc5a3241f"
             },
             {
               "number": 2,
@@ -1533,7 +1534,8 @@
                 "vi": "Vì sao nước biển mặn?"
               },
               "oak_lessons": [],
-              "statutory": false
+              "statutory": false,
+              "lesson_id": "193e8165-43ad-4b9f-87f5-12f5f35b8468"
             },
             {
               "number": 3,
@@ -1542,7 +1544,8 @@
                 "vi": "Sóng và thuỷ triều"
               },
               "oak_lessons": [],
-              "statutory": false
+              "statutory": false,
+              "lesson_id": "78bf7344-92c4-4932-a9c8-3dac98dc44d2"
             },
             {
               "number": 4,
@@ -1551,7 +1554,8 @@
                 "vi": "Rạn san hô"
               },
               "oak_lessons": [],
-              "statutory": false
+              "statutory": false,
+              "lesson_id": "3d6b16ed-98ad-46f4-8511-89ed151b411f"
             },
             {
               "number": 5,
@@ -1560,7 +1564,8 @@
                 "vi": "Biển sâu tối tăm và những con vật lạ"
               },
               "oak_lessons": [],
-              "statutory": false
+              "statutory": false,
+              "lesson_id": "6ab262d4-252a-42e5-9c25-e24c245179f4"
             },
             {
               "number": 6,
@@ -1569,7 +1574,8 @@
                 "vi": "Cá voi và rùa biển đi xa"
               },
               "oak_lessons": [],
-              "statutory": false
+              "statutory": false,
+              "lesson_id": "e9a935f0-48c0-42f5-9bfb-46f55842e6e0"
             },
             {
               "number": 7,
@@ -1578,7 +1584,8 @@
                 "vi": "Bờ biển và vùng triều: cua, ốc, sao biển"
               },
               "oak_lessons": [],
-              "statutory": false
+              "statutory": false,
+              "lesson_id": "bb5e39d6-fc1c-4339-8526-9c8d37adad21"
             },
             {
               "number": 8,
@@ -1587,9 +1594,11 @@
                 "vi": "Sinh vật phù du: những sinh vật tí hon nuôi cả đại dương"
               },
               "oak_lessons": [],
-              "statutory": false
+              "statutory": false,
+              "lesson_id": "807454f3-ebd6-47a8-8772-8fec4a0c3fc9"
             }
-          ]
+          ],
+          "topic_id": "00724845-f14f-4b50-b099-a7d205759f65"
         },
         {
           "key": "introduction-to-states-of-matter-and-changing-states",
@@ -1617,7 +1626,8 @@
                 "properties-of-solids-liquids-and-gases",
                 "comparing-and-grouping-solids-liquids-and-gases"
               ],
-              "statutory": true
+              "statutory": true,
+              "lesson_id": "1b18ff89-402d-4a09-b34e-4f9511d9a643"
             },
             {
               "number": 2,
@@ -1627,7 +1637,8 @@
               },
               "oak_lessons": [],
               "statutory": false,
-              "extension": true
+              "extension": true,
+              "lesson_id": "e4db198a-ee3b-4a77-8705-a0415c313ae8"
             },
             {
               "number": 3,
@@ -1640,7 +1651,8 @@
                 "changing-state-liquid-to-solid",
                 "everyday-examples-of-changing-state-solids-and-liquids-non-statutory"
               ],
-              "statutory": true
+              "statutory": true,
+              "lesson_id": "cacff4cb-7d8e-465a-bef0-5e8a5837d2de"
             },
             {
               "number": 4,
@@ -1654,7 +1666,8 @@
                 "melting-temperatures-do-and-review",
                 "melting-temperatures-research"
               ],
-              "statutory": true
+              "statutory": true,
+              "lesson_id": "6e6f9a4c-4315-4cec-81a7-7ae4b9ebc40e"
             },
             {
               "number": 5,
@@ -1667,7 +1680,8 @@
                 "temperature-and-evaporation-plan",
                 "temperature-and-evaporation-do-and-review"
               ],
-              "statutory": true
+              "statutory": true,
+              "lesson_id": "1f550f2c-c648-49c3-bcc4-f0169128d317"
             },
             {
               "number": 6,
@@ -1679,7 +1693,8 @@
                 "changing-state-gas-to-liquid",
                 "everyday-examples-of-evaporation-and-condensation-non-statutory"
               ],
-              "statutory": true
+              "statutory": true,
+              "lesson_id": "79d4c1f8-1c91-48ba-99d1-0aef99869e94"
             },
             {
               "number": 7,
@@ -1690,9 +1705,11 @@
               "oak_lessons": [
                 "melting-ice-caps-and-glaciers-non-statutory-climate-change-and-sustainability"
               ],
-              "statutory": false
+              "statutory": false,
+              "lesson_id": "1bb31921-1b65-4e56-93a3-edfbc21f55dc"
             }
-          ]
+          ],
+          "topic_id": "34e5a4cd-bb21-403e-8de1-02d784cfc8c4"
         },
         {
           "key": "new-rivers-and-lakes",

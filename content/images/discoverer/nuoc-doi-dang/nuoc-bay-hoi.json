@@ -1,0 +1,361 @@
+{
+  "note": "SK-067 (designer 24/11). Discoverer #9 Nước đổi dạng. Ảnh chỉ CC0, Public domain, PDM, CC BY (ghi công), đã mở trang gốc; ảnh cơ quan Mỹ đọc dòng credit (NPS Alaska Region trên Flickr là CC BY 2.0). Hình giấy cắt style E ở content/images/own/nuoc-doi-dang/ (script design/illustrations/nuoc-doi-dang/render.mjs, samples.mjs).",
+  "images": {
+    "w1": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Frozen_alpine_puddle_(22280135126).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/04/Frozen_alpine_puddle_%2822280135126%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Frozen alpine puddle (22280135126)",
+      "author": "Ruth Hartnup from Vancouver, Canada",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.0,
+        "top": 0.2324,
+        "width": 1.0,
+        "height": 0.5352
+      },
+      "note": "Cùng ảnh learn.explore.explore_zero của bài nong-len-lanh-di, cắt riêng cho hình câu 4:3."
+    },
+    "w2": {
+      "same_as": "tray.tray_low_rocks",
+      "lesson": "dai-duong/song-va-thuy-trieu"
+    },
+    "w3": {
+      "same_as": "q2",
+      "lesson": "be-mat-trai-dat/dong-dat-va-song-than"
+    },
+    "learn.explore.explore_salt_left": {
+      "source": "Openverse/Flickr",
+      "openverse_id": "33a731cb-098c-4bf2-b6bd-1ea4d0a95bc1",
+      "source_url": "https://www.flickr.com/photos/47445767@N05/16031480525",
+      "file_url": "https://live.staticflickr.com/7486/16031480525_69cbef8869_b.jpg",
+      "title": "Halite in storm wave splash pool (Green Cay, offshore San Salvador Island, Bahamas) 1",
+      "author": "James St. John",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "crop": {
+        "left": 0.1812,
+        "top": 0.0,
+        "width": 0.6375,
+        "height": 1.0
+      },
+      "note": "Chép mục dai-duong/vi-sao-nuoc-bien-man learn.explore.explore_dried (discoverer), cắt riêng cho ô Học dọc 0,85."
+    },
+    "learn.explore.explore_evaporate": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Single_dandelion_seed_in_the_water_and_trees_and_a_dramatic_sky_in_the_blurry_background_(51145067415).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Single_dandelion_seed_in_the_water_and_trees_and_a_dramatic_sky_in_the_blurry_background_%2851145067415%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Single dandelion seed in the water and trees and a dramatic sky in the blurry background (51145067415)",
+      "author": "Ivan Radic",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.0,
+        "top": 0.0594,
+        "width": 1.0,
+        "height": 0.8811
+      },
+      "note": "Ivan Radic (CC BY 2.0): vũng nước nông còn lại trên nền bùn nứt nẻ đang khô, mép vũng sẫm ướt, cây xa; khung dọc sẵn; không người, chữ."
+    },
+    "learn.explore.explore_faster": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Waterhole_Okaukuejo_Camp_in_Etosha_National_Park.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/47/Waterhole_Okaukuejo_Camp_in_Etosha_National_Park.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Waterhole Okaukuejo Camp in Etosha National Park",
+      "author": "Hka1987",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0.1312,
+        "top": 0.0,
+        "width": 0.6375,
+        "height": 1.0
+      },
+      "note": "Hka1987 (CC0), vũng nước Okaukuejo, Etosha (Na-mi-bi-a) mùa khô: vũng nước nhỏ giữa bãi đá khô, cây keo, thú ở xa rất nhỏ; không người, xe."
+    },
+    "learn.explore.explore_still_there": {
+      "same_as": "tray.tray_deep_ocean",
+      "lesson": "da-va-dat/vo-trai-dat"
+    },
+    "learn.explore.explore_salt_flat": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Badwater_Basin_-_Flickr_-_Joe_Parks.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Badwater_Basin_-_Flickr_-_Joe_Parks.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Badwater Basin - Flickr - Joe Parks",
+      "author": "Joe Parks from Berkeley, CA",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.2167,
+        "top": 0.0,
+        "width": 0.5666,
+        "height": 1.0
+      },
+      "note": "Joe Parks (CC BY 2.0), lòng chảo muối Badwater, thung lũng Chết: mặt muối trắng phẳng nứt thành ô, núi xa lúc chạng vạng; không người, lối đi, biển. Brief ưu tiên ảnh NPS: ảnh NPS tìm được có biển chỉ dẫn hay lối ván."
+    },
+    "tray.tray_bright_sun": {
+      "same_as": "q3.q3_sun",
+      "lesson": "be-mat-trai-dat/nui-lua"
+    },
+    "tray.tray_rain": {
+      "same_as": "q2.q2_rain",
+      "lesson": "nuoc-doi-dang/nong-len-lanh-di"
+    },
+    "tray.tray_windy_field": {
+      "same_as": "w1",
+      "lesson": "ho-hap/vi-sao-ta-phai-tho"
+    },
+    "tray.tray_hot_desert": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Low_dunes_with_scattered_shrubs_below_a_brown_ridge,_Mesquite_Flat_Sand_Dunes,_Death_Valley_National_Park.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Low_dunes_with_scattered_shrubs_below_a_brown_ridge%2C_Mesquite_Flat_Sand_Dunes%2C_Death_Valley_National_Park.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Low dunes with scattered shrubs below a brown ridge, Mesquite Flat Sand Dunes, Death Valley National Park",
+      "author": "Z3lvs",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0.125,
+        "top": 0.0,
+        "width": 0.75,
+        "height": 1.0
+      },
+      "note": "Chép mục da-va-dat/cac-loai-dat-o-viet-nam tray.tray_desert (discoverer), cắt riêng cho kệ 1:1."
+    },
+    "tray.tray_cloudy": {
+      "source": "Openverse/Flickr",
+      "openverse_id": "e9b7cf8e-e9ae-4b4e-9cb8-604b8727f197",
+      "source_url": "https://www.flickr.com/photos/58411470@N00/54221197912",
+      "file_url": "https://live.staticflickr.com/65535/54221197912_94425a7332_b.jpg",
+      "title": "Cumulus cloud formation over rural landscape",
+      "author": "kewl",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "crop": {
+        "left": 0.166,
+        "top": 0.0,
+        "width": 0.6679,
+        "height": 1.0
+      },
+      "note": "Chép mục thoi-tiet-va-thien-tai/nang-mua-gio-may learn.explore.explore_cloudy (discoverer), cắt riêng cho kệ 1:1."
+    },
+    "tray.tray_windy_sea": {
+      "source": "Openverse/Flickr",
+      "openverse_id": "9ee31337-acdf-4772-8ed9-2173495aaf78",
+      "source_url": "https://www.flickr.com/photos/32019135@N03/3375982065",
+      "file_url": "https://live.staticflickr.com/3653/3375982065_05b69c5a55_b.jpg",
+      "title": "Stormy Waves",
+      "author": "Travels with a dog and a Camera :)",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "crop": {
+        "left": 0.1652,
+        "top": 0.0,
+        "width": 0.6695,
+        "height": 1.0
+      },
+      "note": "Chép mục dai-duong/song-va-thuy-trieu learn.explore.explore_wind (discoverer), cắt riêng cho kệ 1:1."
+    },
+    "q1": {
+      "same_as": "tray.tray_lake",
+      "lesson": "be-mat-trai-dat/dat-va-nuoc-tren-trai-dat"
+    },
+    "q2": {
+      "same_as": "q3.q3_sun",
+      "lesson": "be-mat-trai-dat/nui-lua"
+    },
+    "q2.q2_freeze": {
+      "same_as": "learn.explore.explore_freeze",
+      "lesson": "nuoc-doi-dang/bang-tan-nuoc-dong-bang"
+    },
+    "q2.q2_evaporate": {
+      "same_as": "learn.explore.explore_evaporate"
+    },
+    "q2.q2_melt": {
+      "same_as": "learn.explore.explore_melt",
+      "lesson": "nuoc-doi-dang/bang-tan-nuoc-dong-bang"
+    },
+    "q3": {
+      "same_as": "w1",
+      "lesson": "ho-hap/vi-sao-ta-phai-tho"
+    },
+    "q3.q3_waterhole": {
+      "same_as": "learn.explore.explore_faster"
+    },
+    "q3.q3_rain": {
+      "same_as": "q2.q2_rain",
+      "lesson": "nuoc-doi-dang/nong-len-lanh-di"
+    },
+    "q3.q3_salt_flat": {
+      "same_as": "learn.explore.explore_salt_flat"
+    },
+    "q3.q3_waterfall": {
+      "source": "Openverse/StockSnap",
+      "openverse_id": "a5965540-a4c2-4f15-b448-38cf87385967",
+      "source_url": "https://stocksnap.io/photo/waterfall-forest-I9KYDCMQK0",
+      "file_url": "https://cdn.stocksnap.io/img-thumbs/960w/I9KYDCMQK0.jpg",
+      "title": "Waterfall Forest",
+      "author": "Bonnie Moreland",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0.2338,
+        "top": 0.0,
+        "width": 0.5325,
+        "height": 1.0
+      },
+      "note": "Chép mục dai-duong/song-va-thuy-trieu tray.tray_waterfall (discoverer), cắt riêng cho lựa chọn 4:5."
+    },
+    "q3.q3_rocks": {
+      "source": "Openverse/Flickr",
+      "openverse_id": "40f49549-cbda-4bf0-a7eb-f2c09aef4dbe",
+      "source_url": "https://www.flickr.com/photos/38869431@N00/155631429",
+      "file_url": "https://live.staticflickr.com/66/155631429_226f6fe493_b.jpg",
+      "title": "Overlooking the bay (low tide)",
+      "author": "juhansonin",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "crop": {
+        "left": 0.2,
+        "top": 0.0,
+        "width": 0.6,
+        "height": 1.0
+      },
+      "note": "Chép mục dai-duong/song-va-thuy-trieu tray.tray_low_rocks (discoverer), cắt riêng cho lựa chọn 4:5."
+    },
+    "q4": {
+      "own": {
+        "file": "content/images/own/nuoc-doi-dang/nuoc-bay-hoi.q4.jpg",
+        "method": "drawn"
+      },
+      "title": "Dry hills under a hot sun",
+      "note": "Giấy cắt style E (SK-067), designer vẽ 24/11 (design/illustrations/nuoc-doi-dang/render.mjs, samples.mjs)."
+    },
+    "q4.q4_salt": {
+      "own": {
+        "file": "content/images/own/nuoc-doi-dang/nuoc-bay-hoi.q4.q4_salt.jpg",
+        "method": "drawn"
+      },
+      "title": "Flat white salt below dry hills",
+      "note": "Giấy cắt style E (SK-067), designer vẽ 24/11 (design/illustrations/nuoc-doi-dang/render.mjs, samples.mjs)."
+    },
+    "q4.q4_lake": {
+      "own": {
+        "file": "content/images/own/nuoc-doi-dang/nuoc-bay-hoi.q4.q4_lake.jpg",
+        "method": "drawn"
+      },
+      "title": "A blue lake below dry hills",
+      "note": "Giấy cắt style E (SK-067), designer vẽ 24/11 (design/illustrations/nuoc-doi-dang/render.mjs, samples.mjs)."
+    },
+    "q4.q4_shrink": {
+      "own": {
+        "file": "content/images/own/nuoc-doi-dang/nuoc-bay-hoi.q4.q4_shrink.jpg",
+        "method": "drawn"
+      },
+      "title": "A small lake with a white rim",
+      "note": "Giấy cắt style E (SK-067), designer vẽ 24/11 (design/illustrations/nuoc-doi-dang/render.mjs, samples.mjs)."
+    },
+    "q5": {
+      "own": {
+        "file": "content/images/own/nuoc-doi-dang/nuoc-bay-hoi.q5.jpg",
+        "method": "drawn"
+      },
+      "title": "A yard, half in sun and half in shade",
+      "note": "Giấy cắt style E (SK-067), designer vẽ 24/11 (design/illustrations/nuoc-doi-dang/render.mjs, samples.mjs)."
+    },
+    "q5.q5_sizes": {
+      "own": {
+        "file": "content/images/own/nuoc-doi-dang/nuoc-bay-hoi.q5.q5_sizes.jpg",
+        "method": "drawn"
+      },
+      "title": "A wide dish next to a deep cup",
+      "note": "Giấy cắt style E (SK-067), designer vẽ 24/11 (design/illustrations/nuoc-doi-dang/render.mjs, samples.mjs)."
+    },
+    "q5.q5_same": {
+      "own": {
+        "file": "content/images/own/nuoc-doi-dang/nuoc-bay-hoi.q5.q5_same.jpg",
+        "method": "drawn"
+      },
+      "title": "Two matching dishes of water",
+      "note": "Giấy cắt style E (SK-067), designer vẽ 24/11 (design/illustrations/nuoc-doi-dang/render.mjs, samples.mjs)."
+    },
+    "q5.q5_amounts": {
+      "own": {
+        "file": "content/images/own/nuoc-doi-dang/nuoc-bay-hoi.q5.q5_amounts.jpg",
+        "method": "drawn"
+      },
+      "title": "Two matching dishes, one full, one half full",
+      "note": "Giấy cắt style E (SK-067), designer vẽ 24/11 (design/illustrations/nuoc-doi-dang/render.mjs, samples.mjs)."
+    },
+    "q6": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Waterhole_Okaukuejo_Camp_in_Etosha_National_Park.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/47/Waterhole_Okaukuejo_Camp_in_Etosha_National_Park.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Waterhole Okaukuejo Camp in Etosha National Park",
+      "author": "Hka1987",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "note": "Cùng ảnh learn.explore.explore_faster, cắt riêng cho hình câu 4:3."
+    },
+    "vocab.evaporate": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Single_dandelion_seed_in_the_water_and_trees_and_a_dramatic_sky_in_the_blurry_background_(51145067415).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Single_dandelion_seed_in_the_water_and_trees_and_a_dramatic_sky_in_the_blurry_background_%2851145067415%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Single dandelion seed in the water and trees and a dramatic sky in the blurry background (51145067415)",
+      "author": "Ivan Radic",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.0,
+        "top": 0.2191,
+        "width": 1.0,
+        "height": 0.5617
+      },
+      "note": "Cùng ảnh learn.explore.explore_evaporate, cắt riêng cho thẻ từ vựng 4:3."
+    },
+    "vocab.water_vapour": {
+      "same_as": "tray.tray_deep_ocean",
+      "lesson": "da-va-dat/vo-trai-dat"
+    },
+    "vocab.dry": {
+      "same_as": "tray.tray_low_rocks",
+      "lesson": "dai-duong/song-va-thuy-trieu"
+    },
+    "vocab.puddle": {
+      "same_as": "tray.tray_puddle",
+      "lesson": "da-va-dat/duoi-lop-dat-la-gi"
+    },
+    "vocab.salt_flat": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Badwater_Basin_-_Flickr_-_Joe_Parks.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Badwater_Basin_-_Flickr_-_Joe_Parks.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Badwater Basin - Flickr - Joe Parks",
+      "author": "Joe Parks from Berkeley, CA",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.0556,
+        "top": 0.0,
+        "width": 0.8888,
+        "height": 1.0
+      },
+      "note": "Cùng ảnh learn.explore.explore_salt_flat, cắt riêng cho thẻ từ vựng 4:3."
+    },
+    "reward.salt_flat_card": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Salar_de_Uyuni-5_(53641294827).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/73/Salar_de_Uyuni-5_%2853641294827%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Salar de Uyuni-5 (53641294827)",
+      "author": "Otávio Nogueira from Fortaleza, BR",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.1663,
+        "top": 0.0,
+        "width": 0.6673,
+        "height": 1.0
+      },
+      "note": "Otávio Nogueira (CC BY 2.0), Uy-u-ni mùa mưa: lớp nước mỏng trên muối soi bóng trời và mây như gương, thấy ô muối dưới nước; không người, xe."
+    }
+  }
+}

@@ -1,0 +1,415 @@
+{
+  "note": "SK-066 bài 8. Designer (agent, bài 5–8) chọn 23/11/2026, chờ Duy duyệt. Ảnh nguồn chỉ CC0, Public domain, CC BY, đã mở trang gốc. explore_two_kinds là hình ghép hai ảnh phóng to ở content/images/composed/dai-duong/.",
+  "images": {
+    "w1": {
+      "same_as": "learn.explore.explore_pool",
+      "lesson": "dai-duong/bo-bien-va-vung-trieu"
+    },
+    "w1.w1_starfish": {
+      "same_as": "q1.q1_cling",
+      "lesson": "dai-duong/bo-bien-va-vung-trieu"
+    },
+    "w1.w1_hermit": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Pagurus_longicarpus_431566839.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/71/Pagurus_longicarpus_431566839.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Pagurus longicarpus 431566839",
+      "author": "Tyler Ekholm",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "crop": {
+        "left": 0,
+        "top": 0.3822,
+        "width": 1,
+        "height": 0.3355
+      },
+      "note": "Cùng ảnh tray_hermit bài 7, crop 5:2."
+    },
+    "w1.w1_barnacles": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Acorn_Barnacles_(a536691ceef1440ea0e9dd8b7b034417).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Acorn_Barnacles_%28a536691ceef1440ea0e9dd8b7b034417%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Many small white barnacles on a rock",
+      "author": "NPS",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Acorn_Barnacles_(a536691ceef1440ea0e9dd8b7b034417).jpg",
+      "crop": {
+        "left": 0,
+        "top": 0.2333,
+        "width": 1,
+        "height": 0.5333
+      },
+      "note": "Cùng ảnh tray_barnacles bài 7, crop 5:2."
+    },
+    "w2": {
+      "same_as": "tray_deep_ocean",
+      "lesson": "da-va-dat/vo-trai-dat"
+    },
+    "w3": {
+      "same_as": "q4",
+      "lesson": "ho-hap/vi-sao-ta-phai-tho"
+    },
+    "learn.explore.explore_chain": {
+      "same_as": "tray.tray_grasshopper",
+      "lesson": "ho-hap/moi-loai-tho-mot-kieu"
+    },
+    "learn.explore.explore_drift": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Fis01016_(28136522286).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Fis01016_%2828136522286%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Fis01016 (28136522286)",
+      "author": "NOAA Photo Library",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.1813,
+        "top": 0,
+        "width": 0.6375,
+        "height": 1
+      },
+      "note": "NOAA Photo Library fis01016 (Dr. Jeff Napp, NOAA/NMFS/AFSC; CC BY 2.0 theo Flickr NOAA): krill và giáp xác chân chèo dưới kính phóng to. Chỉ có con vật phù du, không có tảo silic như brief (không tìm được ảnh trộn hợp lệ; ảnh tảo silic NOAA corp2365 loại vì credit giáo sư Stony Brook). Crop 0,85:1."
+    },
+    "learn.explore.explore_two_kinds": {
+      "composed": {
+        "file": "content/images/composed/dai-duong/sinh-vat-phu-du.learn.explore.explore_two_kinds.jpg",
+        "parts": [
+          {
+            "same_as": "tray.tray_green"
+          },
+          {
+            "same_as": "tray.tray_copepod"
+          }
+        ]
+      },
+      "title": "Two kinds of plankton, magnified many times",
+      "note": "Designer ghép 23/11: tray_green (trên) và tray_copepod (dưới) xếp dọc, cách nhau dải giấy điệp, khung 0,85:1; không chữ, nhãn, mũi tên, vạch tỉ lệ."
+    },
+    "learn.explore.explore_eaters": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Blue-whale.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/16/Blue-whale.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "A huge blue whale at the top of the sea",
+      "author": "NOAA Fisheries/Lisa Conger",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Blue-whale.jpg",
+      "crop": {
+        "left": 0.1665,
+        "top": 0,
+        "width": 0.5669,
+        "height": 1
+      },
+      "note": "NOAA Fisheries (Lisa Conger, PD): cá voi xanh nổi sát mặt biển nhìn từ trên cao; không thuyền, không chữ. Crop 0,85:1."
+    },
+    "learn.explore.explore_glow_sea": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Meeresleuchten_auf_Norderney_01.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Meeresleuchten_auf_Norderney_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Meeresleuchten auf Norderney 01",
+      "author": "Stephan Sprinz",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "crop": {
+        "left": 0.1667,
+        "top": 0,
+        "width": 0.5666,
+        "height": 1
+      },
+      "note": "Stephan Sprinz (CC BY 4.0), Norderney: sóng sáng xanh vì phù du phát sáng trên bãi biển đêm, trời sao; phơi sáng lâu. Ánh cam mờ ở chân trời là đèn xa. Crop 0,85:1."
+    },
+    "tray.tray_humpbacks": {
+      "same_as": "learn.explore.explore_humpback",
+      "lesson": "dai-duong/ca-voi-va-rua-bien-di-xa"
+    },
+    "tray.tray_diatoms": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Back_to_the_basics.png",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/15/Back_to_the_basics.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Tiny glassy shapes, magnified many times",
+      "author": "Nicholas Wedige",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Back_to_the_basics.png",
+      "crop": {
+        "left": 0.0149,
+        "top": 0,
+        "width": 0.5702,
+        "height": 1
+      },
+      "note": "Nicholas Wedige (PD): vỏ tảo silic hình tam giác, thoi, que dưới kính hiển vi, nền xám trơn; không vạch tỉ lệ. Crop vuông."
+    },
+    "tray.tray_grass": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Flocking_Back_to_the_Hills_of_Cronan_Ranch_(41210199325).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Flocking_Back_to_the_Hills_of_Cronan_Ranch_%2841210199325%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Thick green grass in the sun",
+      "author": "blmcalifornia",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Flocking_Back_to_the_Hills_of_Cronan_Ranch_(41210199325).jpg",
+      "crop": {
+        "left": 0.1678,
+        "top": 0,
+        "width": 0.6645,
+        "height": 1
+      },
+      "note": "BLM California (PD), Cronan Ranch: cỏ xanh dày trên đồi dưới nắng, chụp sát mặt cỏ; crop bỏ đàn cừu, người ở xa. Crop vuông."
+    },
+    "tray.tray_krill": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Krill_swarm.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Krill_swarm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "A swarm of tiny pink shrimp",
+      "author": "Jamie Hall",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Krill_swarm.jpg",
+      "crop": {
+        "left": 0.157,
+        "top": 0,
+        "width": 0.6859,
+        "height": 1
+      },
+      "note": "Cùng ảnh q1_food bài 6 (NOAA), crop vuông (kệ, thẻ xếp, từ vựng)."
+    },
+    "tray.tray_copepod": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Aerjalgne_(Copepoda).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/24/Aerjalgne_%28Copepoda%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Aerjalgne (Copepoda)",
+      "author": "Janek Lass",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "crop": {
+        "left": 0.1667,
+        "top": 0,
+        "width": 0.6665,
+        "height": 1
+      },
+      "note": "Janek Lass (CC BY 4.0): giáp xác chân chèo dưới kính, nền tối, thấy râu dài, chân, chấm mắt. Mẫu lấy ở ao (nước ngọt); ảnh chỉ dùng để thấy hình con vật. Crop vuông."
+    },
+    "tray.tray_grasshopper": {
+      "same_as": "tray.tray_grasshopper",
+      "lesson": "ho-hap/moi-loai-tho-mot-kieu"
+    },
+    "tray.tray_green": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:CSIRO_ScienceImage_7595_Dunaliella.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/08/CSIRO_ScienceImage_7595_Dunaliella.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "CSIRO ScienceImage 7595 Dunaliella",
+      "author": "CSIRO, CSIRO",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "crop": {
+        "left": 0.183,
+        "top": 0.012,
+        "width": 0.634,
+        "height": 0.976
+      },
+      "note": "CSIRO ScienceImage 7595 (CC BY 3.0): tảo lục Dunaliella (sống ở nước mặn) dưới kính, nhiều tế bào xanh vàng trên nền sáng trơn; không vạch tỉ lệ, không chữ. Crop vuông (kệ, hình câu q5, phần trên hình ghép explore_two_kinds). Designer bài 1–4 (tester vòng 2 lỗi 4, 23/11): crop bắt đầu từ 0,012 chiều cao để bỏ 2–3 hàng điểm ảnh sẫm ở mép trên của ảnh gốc, vẫn vuông. Hình ghép explore_two_kinds làm từ bản cũ, không đổi (dải sẫm nằm ngoài ô trên của hình ghép)."
+    },
+    "tray.tray_fish": {
+      "same_as": "q3.q3_silver_fish",
+      "lesson": "dai-duong/bien-sau-toi-tam"
+    },
+    "q1": {
+      "same_as": "tray.tray_atlantic",
+      "lesson": "be-mat-trai-dat/cac-chau-luc-va-dai-duong"
+    },
+    "q1.q1_sand": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sand_close_up_-_Flickr_-_S._Rae.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Sand_close_up_-_Flickr_-_S._Rae.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Sand close up - Flickr - S. Rae",
+      "author": "S. Rae from Scotland, UK",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0,
+        "top": 0.2645,
+        "width": 1,
+        "height": 0.4711
+      },
+      "note": "Cùng ảnh w1_sand bài 6, crop 5:2."
+    },
+    "q1.q1_plankton": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Fis01016_(28136522286).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Fis01016_%2828136522286%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Fis01016 (28136522286)",
+      "author": "NOAA Photo Library",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0,
+        "top": 0.2333,
+        "width": 1,
+        "height": 0.5333
+      },
+      "note": "Cùng ảnh explore_drift, crop 5:2."
+    },
+    "q1.q1_bubbles": {
+      "same_as": "q5_bubbles",
+      "lesson": "ho-hap/moi-loai-tho-mot-kieu"
+    },
+    "q2": {
+      "same_as": "tray.tray_diatoms"
+    },
+    "q2.q2_fly": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Mewa,_flight.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/36/Mewa%2C_flight.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Mewa, flight",
+      "author": "Zalasem1",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "crop": {
+        "left": 0.125,
+        "top": 0,
+        "width": 0.75,
+        "height": 1
+      },
+      "note": "Zalasem1 (CC BY 4.0): mòng biển sải cánh bay trên mặt biển Baltic. Crop vuông."
+    },
+    "q2.q2_drift": {
+      "same_as": "q2.q2_deep_sea",
+      "lesson": "dai-duong/bien-sau-toi-tam"
+    },
+    "q2.q2_dig": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ocypode_madagascariensis.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Ocypode_madagascariensis.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Ocypode madagascariensis",
+      "author": "gailhampshire from Cradley, Malvern, U.K",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "crop": {
+        "left": 0.0841,
+        "top": 0,
+        "width": 0.7319,
+        "height": 1
+      },
+      "note": "gailhampshire (CC BY 3.0): cua ma ôm cát ra khỏi miệng hang trên bãi cát; crop vuông bỏ đám rác gỗ khô ở góc dưới trái."
+    },
+    "q3": {
+      "same_as": "learn.explore.explore_drift"
+    },
+    "q3.q3_humpbacks": {
+      "same_as": "learn.explore.explore_humpback",
+      "lesson": "dai-duong/ca-voi-va-rua-bien-di-xa"
+    },
+    "q3.q3_seagrass": {
+      "same_as": "tray_seagrass",
+      "lesson": "dai-duong/day-bien-co-gi"
+    },
+    "q3.q3_barnacles": {
+      "same_as": "tray.tray_barnacles",
+      "lesson": "dai-duong/bo-bien-va-vung-trieu"
+    },
+    "q3.q3_fish": {
+      "same_as": "q3.q3_silver_fish",
+      "lesson": "dai-duong/bien-sau-toi-tam"
+    },
+    "q4": {
+      "same_as": "learn.explore.explore_far_below",
+      "lesson": "dai-duong/bien-sau-toi-tam"
+    },
+    "q4.q4_small_fish": {
+      "same_as": "q3.q3_silver_fish",
+      "lesson": "dai-duong/bien-sau-toi-tam"
+    },
+    "q4.q4_tuna": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Yellowfin_tuna_nurp.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Yellowfin_tuna_nurp.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "A big tuna swimming in blue water",
+      "author": "OAR/National Undersea Research Program (NURP)",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Yellowfin_tuna_nurp.jpg",
+      "crop": {
+        "left": 0.3644,
+        "top": 0,
+        "width": 0.5111,
+        "height": 1
+      },
+      "note": "NOAA OAR/NURP (PD): cá ngừ vây vàng bơi giữa làn nước xanh ở dòng Gulf Stream, không lưới, không người. Crop dọc 0,72 quanh một con."
+    },
+    "q4.q4_plankton": {
+      "same_as": "tray.tray_diatoms"
+    },
+    "q4.q4_krill": {
+      "same_as": "tray.tray_krill"
+    },
+    "q5": {
+      "same_as": "tray.tray_green"
+    },
+    "q5.q5_floor": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Campagne_BIOZAIRE_2_-_Holothurie_rampante_blanche_(Ifremer_00557-66904).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/12/Campagne_BIOZAIRE_2_-_Holothurie_rampante_blanche_%28Ifremer_00557-66904%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Campagne BIOZAIRE 2 - Holothurie rampante blanche (Ifremer 00557-66904)",
+      "author": "null",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "crop": {
+        "left": 0,
+        "top": 0.2333,
+        "width": 1,
+        "height": 0.5333
+      },
+      "note": "Chép mục dai-duong/day-bien-co-gi tray.tray_deep_mud (cần khung cắt riêng). Crop 5:2 đáy bùn sâu có hải sâm. Không dùng q2_ocean_floor của Vỏ Trái Đất vì ảnh đó có san hô, bọt biển màu cam (dễ đọc thành 'cây')."
+    },
+    "q5.q5_beach": {
+      "same_as": "q5.q5_here",
+      "lesson": "dai-duong/ca-voi-va-rua-bien-di-xa"
+    },
+    "q5.q5_top": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Soleil_%C3%A0_travers_un_paysage_sous-marin_de_Bretagne_(Ifremer_00378-48922_-_913).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/93/Soleil_%C3%A0_travers_un_paysage_sous-marin_de_Bretagne_%28Ifremer_00378-48922_-_913%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Soleil à travers un paysage sous-marin de Bretagne (Ifremer 00378-48922 - 913)",
+      "author": "Olivier Dugornay",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "crop": {
+        "left": 0,
+        "top": 0,
+        "width": 1,
+        "height": 0.5993
+      },
+      "note": "Cùng ảnh q4_bright bài 5 (Ifremer, CC BY 4.0), crop 5:2 dải mặt nước và nắng."
+    },
+    "q6": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Blue-whale.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/16/Blue-whale.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Blue-whale",
+      "author": "NOAA Fisheries/Lisa Conger",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Blue-whale.jpg",
+      "note": "Cùng ảnh explore_eaters, không crop (ảnh 3:2 cho hình câu Na)."
+    },
+    "vocab.plankton": {
+      "same_as": "tray.tray_copepod"
+    },
+    "vocab.drift": {
+      "same_as": "q2.q2_deep_sea",
+      "lesson": "dai-duong/bien-sau-toi-tam"
+    },
+    "vocab.food_chain": {
+      "same_as": "learn.explore.explore_eaters"
+    },
+    "vocab.krill": {
+      "same_as": "tray.tray_krill"
+    },
+    "vocab.magnify": {
+      "same_as": "learn.explore.explore_drift"
+    },
+    "reward.glowing_sea_card": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Meeresleuchten_am_Strand_Norderneys_02.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Meeresleuchten_am_Strand_Norderneys_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Meeresleuchten am Strand Norderneys 02",
+      "author": "Stephan Sprinz",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "note": "Stephan Sprinz (CC BY 4.0), Norderney: mép sóng và bãi biển đêm sáng xanh vì phù du phát sáng, trời sao; ảnh vuông, góc khác explore_glow_sea."
+    }
+  }
+}

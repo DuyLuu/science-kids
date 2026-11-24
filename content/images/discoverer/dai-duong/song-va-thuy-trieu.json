@@ -1,0 +1,267 @@
+{
+  "note": "SK-066 (designer 23/11). Discoverer #8 Đại dương. Ảnh chỉ CC0, Public domain, PDM, CC BY (ghi công), đã mở trang gốc; ảnh NOAA đọc dòng credit (loại ảnh đối tác, 'courtesy of' người ngoài NOAA); không rawpixel. Hình giấy cắt style E ở content/images/own/dai-duong/ (script design/illustrations/dai-duong/render.mjs).",
+  "images": {
+    "w1": {
+      "same_as": "explore_water",
+      "lesson": "be-mat-trai-dat/dat-va-nuoc-tren-trai-dat"
+    },
+    "w2": {
+      "same_as": "q1_moon",
+      "lesson": "he-mat-troi/trai-dat-quay-quanh-mat-troi-mot-nam"
+    },
+    "w3": {
+      "same_as": "q3_wind",
+      "lesson": "thoi-tiet-va-thien-tai/mua-mua-bao"
+    },
+    "learn.explore.explore_moving": {
+      "source": "Openverse/Flickr",
+      "openverse_id": "ad94479b-6047-4f64-aa5c-ad6ba930ef50",
+      "source_url": "https://www.flickr.com/photos/28585409@N04/2848235119",
+      "file_url": "https://live.staticflickr.com/3227/2848235119_478f2848da_b.jpg",
+      "title": "Hoh River mouth",
+      "author": "Sam Beebe",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "note": "SK-066 (designer 23/11): Sam Beebe: nhìn từ trên cao bờ biển gần cửa sông Hoh (Oa-sinh-tơn), những hàng sóng trắng nối nhau xô vào bãi dài; không người, nhà, thuyền, chữ; ảnh máy bay, không phải ảnh vệ tinh."
+    },
+    "learn.explore.explore_wind": {
+      "source": "Openverse/Flickr",
+      "openverse_id": "9ee31337-acdf-4772-8ed9-2173495aaf78",
+      "source_url": "https://www.flickr.com/photos/32019135@N03/3375982065",
+      "file_url": "https://live.staticflickr.com/3653/3375982065_05b69c5a55_b.jpg",
+      "title": "Stormy Waves",
+      "author": "Travels with a dog and a Camera :)",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "note": "SK-066 (designer 23/11): biển một ngày gió bão: sóng bạc đầu, bọt trắng tung khỏi ngọn sóng; không thuyền, người, công trình, chữ."
+    },
+    "learn.explore.explore_tide": {
+      "own": {
+        "file": "content/images/own/dai-duong/song-va-thuy-trieu.learn.explore.explore_tide.jpg",
+        "method": "drawn"
+      },
+      "title": "The same beach at high tide and low tide",
+      "note": "SK-066 (designer 23/11): giấy cắt style E (phương án dự phòng của brief): không có cặp ảnh thật cùng chỗ, cùng góc với giấy phép nhận được (cặp Hall's Harbour có thuyền làm chủ thể; cặp Hopewell Rocks khác góc, khác mùa; cặp Fundy nổi tiếng là BY-SA). Hai khung xếp trên dưới cùng một bãi cát, mốc chung là tảng đá có cây và hàng cây trên bờ; trên triều lên, dưới triều xuống; không Mặt Trăng, không Mặt Trời, không mũi tên."
+    },
+    "learn.explore.explore_moon": {
+      "same_as": "tray_full_sea",
+      "lesson": "he-mat-troi/mat-trang-trang-tron-trang-khuyet"
+    },
+    "learn.explore.explore_grown_up": {
+      "own": {
+        "file": "content/images/own/dai-duong/song-va-thuy-trieu.learn.explore.explore_grown_up.jpg",
+        "method": "drawn"
+      },
+      "title": "A child and a grown-up on the beach",
+      "note": "SK-066 (designer 23/11): giấy cắt style E: người lớn (áo gỉ đồng) và bạn nhỏ (áo đỏ son) nắm tay đứng trên cát khô nhìn ra biển có sóng nhỏ, vẽ từ phía sau, không nét mặt, không ai dưới nước, không Mặt Trời trong khung."
+    },
+    "tray.tray_breaking_wave": {
+      "source": "Openverse/Flickr",
+      "openverse_id": "7583a258-b66f-4f7c-82b7-a658925d2aa6",
+      "source_url": "https://www.flickr.com/photos/17228441@N00/2551854931",
+      "file_url": "https://live.staticflickr.com/3108/2551854931_d42dfb56df_b.jpg",
+      "title": "Curling waves",
+      "author": "Killian77",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "note": "SK-066 (designer 23/11): những con sóng cuộn và vỡ bọt trắng gần bờ, chụp ngang; không người lướt sóng, không thuyền, chữ."
+    },
+    "tray.tray_waterfall": {
+      "source": "Openverse/StockSnap",
+      "openverse_id": "a5965540-a4c2-4f15-b448-38cf87385967",
+      "source_url": "https://stocksnap.io/photo/waterfall-forest-I9KYDCMQK0",
+      "file_url": "https://cdn.stocksnap.io/img-thumbs/960w/I9KYDCMQK0.jpg",
+      "title": "Waterfall Forest",
+      "author": "Bonnie Moreland",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "note": "SK-066 (designer 23/11): thác nước đổ qua vách đá giữa rừng xanh, CC0 (StockSnap); không người, cầu, biển chỉ dẫn, chữ."
+    },
+    "tray.tray_high_tide": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hopewell,_NB,_Canada_-_panoramio.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Hopewell%2C_NB%2C_Canada_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Hopewell, NB, Canada - panoramio",
+      "author": "rokker",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "crop": {
+        "left": 0.12,
+        "top": 0.0,
+        "width": 0.6,
+        "height": 1.0
+      },
+      "note": "SK-066 (designer 23/11): sửa sau tester vòng 1 (lỗi 13): Hopewell Rocks, vịnh Fundy (Ca-na-đa) lúc triều lên, mùa hè: nước biển nâu đỏ dâng bao quanh chân các cột đá có cây, không còn bãi; cắt bỏ lan can gỗ ở góc phải dưới. Cùng nơi, cùng mùa với tray_low_tide, chỉ khác mực nước."
+    },
+    "tray.tray_low_rocks": {
+      "source": "Openverse/Flickr",
+      "openverse_id": "40f49549-cbda-4bf0-a7eb-f2c09aef4dbe",
+      "source_url": "https://www.flickr.com/photos/38869431@N00/155631429",
+      "file_url": "https://live.staticflickr.com/66/155631429_226f6fe493_b.jpg",
+      "title": "Overlooking the bay (low tide)",
+      "author": "juhansonin",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "note": "SK-066 (designer 23/11): bãi đá phủ rong lộ ra lúc triều xuống, vũng nước giữa đá, mép biển ở xa; khác chỗ với cặp Hopewell Rocks; không người, không chữ."
+    },
+    "tray.tray_whitecaps": {
+      "same_as": "learn.explore.explore_wind"
+    },
+    "tray.tray_stream": {
+      "same_as": "tray_stream",
+      "lesson": "be-mat-trai-dat/dat-va-nuoc-tren-trai-dat"
+    },
+    "tray.tray_low_tide": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Flowerpot_sea_stacks_and_the_Bay_of_Fundy_at_low_tide,_Hopewell_Rocks,_Hopewell_Cape,_New_Brunswick.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Flowerpot_sea_stacks_and_the_Bay_of_Fundy_at_low_tide%2C_Hopewell_Rocks%2C_Hopewell_Cape%2C_New_Brunswick.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Flowerpot sea stacks and the Bay of Fundy at low tide, Hopewell Rocks, Hopewell Cape, New Brunswick",
+      "author": "Z3lvs",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "note": "SK-066 (designer 23/11): sửa sau tester vòng 1 (lỗi 13): Hopewell Rocks, vịnh Fundy lúc triều xuống, mùa hè: các cột đá có cây đứng trên đáy biển lộ ra, gờ đá phủ rong, mép nước lùi ra xa; cùng nơi, cùng mùa với tray_high_tide; không người, không chữ."
+    },
+    "tray.tray_high_shore": {
+      "source": "Openverse/Flickr",
+      "openverse_id": "ddc3c6aa-b893-4042-8101-2d517d507549",
+      "source_url": "https://www.flickr.com/photos/22979102@N04/38087600862",
+      "file_url": "https://live.staticflickr.com/4487/38087600862_b7409a4189_b.jpg",
+      "title": "Dennis Beach, NB at high tide",
+      "author": "James P. Mann",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "note": "SK-066 (designer 23/11): James P. Mann: bãi Dennis (New Brunswick, Ca-na-đa) lúc triều lên, sóng nhỏ lên sát chân bờ rong và đá, không còn bãi cát khô; không người, nhà, thuyền, chữ. (Ảnh Nai Harn chọn lúc đầu: trang Flickr gốc đã mất (404), không kiểm được giấy phép, đã bỏ.)"
+    },
+    "q1": {
+      "same_as": "q3_waves",
+      "lesson": "thoi-tiet-va-thien-tai/mua-mua-bao"
+    },
+    "q1.q1_moon": {
+      "same_as": "q1_moon",
+      "lesson": "he-mat-troi/trai-dat-quay-quanh-mat-troi-mot-nam"
+    },
+    "q1.q1_wind": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:US_Navy_050709-N-0000B-005_Hurricane_Dennis_batters_palm_trees_and_floods_parts_of_Naval_Air_Station_(NAS)_Key_West%27s_Truman_Annex.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/29/US_Navy_050709-N-0000B-005_Hurricane_Dennis_batters_palm_trees_and_floods_parts_of_Naval_Air_Station_%28NAS%29_Key_West%27s_Truman_Annex.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "US Navy 050709-N-0000B-005 Hurricane Dennis batters palm trees and floods parts of Naval Air Station (NAS) Key West's Truman Annex",
+      "author": "U.S. Navy photo by Jim Brooks",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:US_Navy_050709-N-0000B-005_Hurricane_Dennis_batters_palm_trees_and_floods_parts_of_Naval_Air_Station_(NAS)_Key_West%27s_Truman_Annex.jpg",
+      "crop": {
+        "left": 0.35,
+        "top": 0.304,
+        "width": 0.65,
+        "height": 0.391
+      },
+      "note": "SK-066 (designer 23/11): bản cắt 5:2 riêng cho thẻ ba lựa chọn (chép mục q3_wind của thoi-tiet-va-thien-tai/mua-mua-bao, cùng ảnh, cắt dải hàng dừa nghiêng trong gió)."
+    },
+    "q1.q1_rain": {
+      "same_as": "q1_rain",
+      "lesson": "be-mat-trai-dat/nui-lua"
+    },
+    "q2": {
+      "same_as": "learn.explore.explore_moving"
+    },
+    "q2.q2_wave": {
+      "same_as": "tray.tray_breaking_wave"
+    },
+    "q2.q2_tide": {
+      "same_as": "tray.tray_low_tide"
+    },
+    "q2.q2_wind": {
+      "same_as": "q3_wind",
+      "lesson": "thoi-tiet-va-thien-tai/mua-mua-bao"
+    },
+    "q3": {
+      "same_as": "tray_full_sea",
+      "lesson": "he-mat-troi/mat-trang-trang-tron-trang-khuyet"
+    },
+    "q3.q3_wave": {
+      "same_as": "tray.tray_breaking_wave"
+    },
+    "q3.q3_low_rocks": {
+      "same_as": "tray.tray_low_rocks"
+    },
+    "q3.q3_whitecaps": {
+      "same_as": "learn.explore.explore_wind"
+    },
+    "q3.q3_waterfall": {
+      "same_as": "tray.tray_waterfall"
+    },
+    "q4": {
+      "same_as": "q3_wind",
+      "lesson": "thoi-tiet-va-thien-tai/mua-mua-bao"
+    },
+    "q4.q4_big": {
+      "same_as": "q3_waves",
+      "lesson": "thoi-tiet-va-thien-tai/mua-mua-bao"
+    },
+    "q4.q4_calm": {
+      "source": "Openverse/Flickr",
+      "openverse_id": "528ab8a2-ea4a-4cca-bcff-15ff9a6f47c1",
+      "source_url": "https://www.flickr.com/photos/62001345@N00/20550728474",
+      "file_url": "https://live.staticflickr.com/5784/20550728474_6fd66428ee_b.jpg",
+      "title": "Sunset sea, calm sea horizon same color sea and sky",
+      "author": "dimsis",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "note": "SK-066 (designer 23/11): mặt biển lặng như gương, chân trời thẳng ở khoảng giữa khung, trời và biển cùng màu; không thuyền, người, đảo, chữ."
+    },
+    "q4.q4_small": {
+      "source": "Openverse/Flickr",
+      "openverse_id": "dedc4f79-b228-4e95-9742-e4a2b3c538d2",
+      "source_url": "https://www.flickr.com/photos/43205168@N06/16589102596",
+      "file_url": "https://live.staticflickr.com/8589/16589102596_e5ccde7655_b.jpg",
+      "title": "Blue Skies, Clouds Swooping in, Gentle Waves Lapping the Shore",
+      "author": "jchristin",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "note": "SK-066 (designer 23/11): mặt biển có những con sóng nhỏ gợn đều, không bạc đầu, chụp ngang, trời xanh có mây; không thuyền, người, chữ; khác rõ q4_calm."
+    },
+    "q5": {
+      "same_as": "learn.explore.explore_moving"
+    },
+    "q5.q5_high": {
+      "same_as": "tray.tray_high_tide"
+    },
+    "q5.q5_low": {
+      "same_as": "tray.tray_low_tide"
+    },
+    "q5.q5_storm": {
+      "same_as": "q3_waves",
+      "lesson": "thoi-tiet-va-thien-tai/mua-mua-bao"
+    },
+    "q6": {
+      "same_as": "tray.tray_high_tide"
+    },
+    "vocab.wave": {
+      "same_as": "learn.explore.explore_wind"
+    },
+    "vocab.tide": {
+      "same_as": "tray_full_sea",
+      "lesson": "he-mat-troi/mat-trang-trang-tron-trang-khuyet"
+    },
+    "vocab.high_tide": {
+      "same_as": "tray.tray_high_tide"
+    },
+    "vocab.low_tide": {
+      "same_as": "tray.tray_low_tide"
+    },
+    "vocab.wind": {
+      "same_as": "q3_wind",
+      "lesson": "thoi-tiet-va-thien-tai/mua-mua-bao"
+    },
+    "reward.big_wave_card": {
+      "source": "Openverse/Flickr",
+      "openverse_id": "1b64a41d-5ae3-4ef9-a176-6aa1feb34534",
+      "source_url": "https://www.flickr.com/photos/16932921@N08/2161046983",
+      "file_url": "https://live.staticflickr.com/2267/2161046983_4122373b3a_b.jpg",
+      "title": "The tube",
+      "author": "sub_lime79",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "note": "SK-066 (designer 23/11): một con sóng lớn cuộn tròn, nước xanh trong, bọt trắng trên ngọn, chụp ngang mặt nước; không người lướt sóng; khác ảnh tray_breaking_wave."
+    }
+  }
+}

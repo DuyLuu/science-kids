@@ -329,12 +329,13 @@ image.alt.en: Stars above dark sand dunes
 image.alt.vi: Sao trên những đồi cát tối
 
 #### item tray_lantern
-label.en: Glowing paper lanterns
-label.vi: Đèn lồng giấy sáng rực
+label.en: Glowing paper lantern
+label.vi: Đèn lồng giấy đang sáng
 group: tray_not_star
-image.brief: [ảnh] Nhiều đèn lồng giấy tròn đang sáng treo trên dây ban đêm (như ở phố cổ Hội An hoặc lễ hội đèn lồng ở nước khác); không có chữ trên đèn, biển hiệu, người nhận ra mặt. Bài bốn dùng lại ở kệ Chơi. Từ khoá tìm ảnh (EN): glowing paper lanterns night
-image.alt.en: Round paper lanterns glowing at night
-image.alt.vi: Đèn lồng giấy tròn sáng ban đêm
+image.brief: [ảnh] Một đèn lồng giấy tròn đang sáng treo trên dây ban đêm (ảnh đã chọn: một đèn lồng xanh, bản Commons CC0); không có chữ trên đèn, biển hiệu, người nhận ra mặt. Bài bốn dùng lại ở kệ Chơi. Từ khoá tìm ảnh (EN): glowing paper lanterns night
+image.alt.en: A round paper lantern glowing at night
+image.alt.vi: Chiếc đèn lồng giấy tròn sáng ban đêm
+> SK-066 mục F2 (23/11): ảnh chỉ có một đèn (designer thay ảnh rawpixel ở SK-065), nên nhãn, `alt` và brief đổi sang số ít. **Chạy lại `tts`** cho `label.en`, `label.vi` (và `alt` nếu `alt` có tiếng).
 
 #### item tray_sun_sky
 label.en: The Sun in a blue sky

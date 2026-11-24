@@ -40,7 +40,7 @@ import {
   type ResolvedOwn,
 } from "../src/images/selection.ts";
 import { briefKeywords, composedPartSearches, composedReuses, crossReuse, imageKeyOf, imageRefs, isComposedBrief, isOwnBrief, isReuseBrief, parseReuse, reuseTarget } from "../src/images/slots.ts";
-import { commonsDownloadUrl, commonsFileInfoUrl, commonsSearchUrl, openverseCategory, openverseDetailUrl, openverseSearchUrl, parseCommonsSearch, parseOpenverseSearch, type Candidate } from "../src/images/sources.ts";
+import { COMMONS_SMALL_THUMB_WIDTH, commonsDownloadUrl, commonsFileInfoUrl, commonsSearchUrl, commonsSmallThumbWidthFor, openverseCategory, openverseDetailUrl, openverseSearchUrl, parseCommonsSearch, parseOpenverseSearch, type Candidate } from "../src/images/sources.ts";
 import { DEFAULT_RULES_FILE } from "../src/paths.ts";
 import { checkAgeRules, type AgeDoc, type Issue } from "../src/validate/age-rules.ts";
 import { CLI_ROOT, LESSON_FILE, readJson, TOPIC_FILE } from "./helpers.ts";
@@ -927,6 +927,26 @@ describe("đọc kết quả Commons và Openverse (fixture)", () => {
     assert.equal(commonsDownloadUrl({ url, thumb_url: undefined, width: 4608, mime: "image/jpeg" }), url, "API không trả thumburl: url gốc");
   });
 
+  test("commonsSmallThumbWidthFor (SK-066): JPEG/PNG/WebP gốc rộng 961–1280 px thì hỏi lại ở 960, còn lại không", () => {
+    const url = "https://upload.wikimedia.org/wikipedia/commons/6/6d/Red_hot_iron.jpg";
+    const thumb = "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Red_hot_iron.jpg/1280px-Red_hot_iron.jpg";
+    const thumb960 = "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Red_hot_iron.jpg/960px-Red_hot_iron.jpg";
+    assert.equal(COMMONS_SMALL_THUMB_WIDTH, 960);
+    // Commons' thumburl at 1280 for an original no wider than that is the original URL itself.
+    assert.equal(commonsSmallThumbWidthFor({ url, thumb_url: url, width: 1200, mime: "image/jpeg" }), 960);
+    assert.equal(commonsSmallThumbWidthFor({ url, thumb_url: url, width: 1280, mime: "image/png" }), 960);
+    assert.equal(commonsSmallThumbWidthFor({ url, thumb_url: url, width: 961, mime: "image/webp" }), 960);
+    assert.equal(commonsSmallThumbWidthFor({ url, thumb_url: undefined, width: 1100, mime: "image/jpeg" }), 960, "không có thumburl ở lượt đầu: vẫn hỏi 960");
+    assert.equal(commonsSmallThumbWidthFor({ url, thumb_url: url, width: 960, mime: "image/jpeg" }), undefined, "960: tải bản gốc, không hỏi lại");
+    assert.equal(commonsSmallThumbWidthFor({ url, thumb_url: url, width: 800, mime: "image/png" }), undefined);
+    assert.equal(commonsSmallThumbWidthFor({ url, thumb_url: thumb, width: 1281, mime: "image/jpeg" }), undefined, "1281: đã có bản 1280");
+    const tiffThumb = "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Map.tif/lossy-page1-1000px-Map.tif.jpg";
+    assert.equal(commonsSmallThumbWidthFor({ url: url.replace(".jpg", ".tif"), thumb_url: tiffThumb, width: 1000, mime: "image/tiff" }), undefined, "TIFF: bản JPEG của Commons");
+    // The second answer (asked at 960) carries the original's width: its thumburl is the 960 px copy.
+    assert.equal(commonsDownloadUrl({ url, thumb_url: thumb960, width: 1200, mime: "image/jpeg" }, 960), thumb960);
+    assert.equal(commonsDownloadUrl({ url, thumb_url: undefined, width: 1200, mime: "image/jpeg" }, 960), url, "lượt hai không có thumburl: url gốc");
+  });
+
   test("pickCandidates: xen kẽ hai nguồn, bỏ trùng trang gốc, tối đa n; selectionEntry hợp schema", () => {
     const commons = parseCommonsSearch(COMMONS_SEARCH, "q").candidates;
     const openverse = parseOpenverseSearch(OPENVERSE_SEARCH, "q").candidates;
@@ -1283,7 +1303,7 @@ describe("images fetch (API giả, ảnh sinh bằng sharp)", () => {
   const seaPage = (meta: Record<string, string> = { ObjectName: "Blue sea horizon", Artist: "Example Author A", LicenseShortName: "CC0", License: "cc0" }, url = COMMONS_PICK.file_url) =>
     commonsPage("File:Blue sea horizon.jpg", url, 4000, 3000, meta, SEA_THUMB);
   const lakePage = (meta: Record<string, string> = { Artist: "Example Author B", LicenseShortName: "CC BY 4.0", License: "cc-by-4.0", LicenseUrl: "https://creativecommons.org/licenses/by/4.0/" }) =>
-    commonsPage("File:Calm lake with trees.jpg", LAKE_PICK.file_url, 1200, 900, meta);
+    commonsPage("File:Calm lake with trees.jpg", LAKE_PICK.file_url, 800, 600, meta); // no wider than 960 px: downloaded as the original
   const riverRecord = (edit: Record<string, unknown> = {}) => ({ ...OPENVERSE_SEARCH.results[1], ...edit });
   const lakeRecord = (edit: Record<string, unknown> = {}) => ({
     ...OPENVERSE_SEARCH.results[6],
@@ -1489,7 +1509,10 @@ describe("images fetch (API giả, ảnh sinh bằng sharp)", () => {
     assert.equal(result, 0, out);
     assert.ok(calls.every((url) => /api\.php|api\.openverse\.org|\/thumb\//.test(url)), `chỉ API và bản thu nhỏ:\n${calls.join("\n")}`);
     assert.ok(!calls.includes(COMMONS_PICK.file_url) && !calls.includes(LAKE_PICK.file_url));
-    for (const url of calls.filter((url) => url.includes("api.php"))) assert.match(url, /iiurlwidth=1280/);
+    // Both originals are wider than 1280 px: one imageinfo lookup per job (sea twice: whole and cropped), at 1280, none at 960.
+    const lookups = calls.filter((url) => url.includes("api.php"));
+    assert.equal(lookups.length, 3, lookups.join("\n"));
+    for (const url of lookups) assert.match(url, /iiurlwidth=1280&/);
 
     const cache = new ImageCache(path.join(root, "thumb", "cache"));
     const half = cache.usable(imageCacheKey({ ...COMMONS_PICK, crop })) as SourceEntry;
@@ -1505,6 +1528,83 @@ describe("images fetch (API giả, ảnh sinh bằng sharp)", () => {
     assert.deepEqual(lake.verified.via, ["Openverse API (detail)", "Wikimedia Commons API (extmetadata)"]);
     // Three downloads from upload.wikimedia.org: the 2nd and 3rd wait for the 3 s gap (minus the few ms of processing).
     assert.equal(sleeps.filter((ms) => ms > 2000 && ms <= 3000).length, 2, sleeps.join(", "));
+  });
+
+  test("SK-066: ảnh gốc rộng 961–1280 px tải bản 960 px (hai lượt imageinfo), cả đường Commons lẫn Openverse; 960, 1281, TIFF, thiếu thumburl giữ như cũ", async () => {
+    const CC0_META = { Artist: "Example Author A", LicenseShortName: "CC0", License: "cc0" };
+    const fileUrl = (name: string) => `https://upload.wikimedia.org/wikipedia/commons/c/c1/${name}`;
+    const thumbUrl = (name: string, width: number) => `https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/${name}/${width}px-${name}${name.endsWith(".tif") ? ".jpg" : ""}`;
+    const pick = (name: string): Picked => ({ ...COMMONS_PICK, source_url: `https://commons.wikimedia.org/wiki/File:${name}`, file_url: fileUrl(name), title: name });
+    /** imageinfo answer; thumb undefined: no thumburl at all. */
+    const info = (name: string, width: number, mime: string, thumb: string | undefined, url = fileUrl(name), meta: Record<string, string> = CC0_META) => ({
+      batchcomplete: true,
+      query: {
+        pages: [
+          {
+            ns: 6,
+            title: `File:${name}`,
+            imageinfo: [{ ...(thumb ? { thumburl: thumb } : {}), url, descriptionurl: `https://commons.wikimedia.org/wiki/File:${name}`, width, height: Math.round((width * 3) / 4), mime, extmetadata: Object.fromEntries(Object.entries(meta).map(([k, v]) => [k, { value: v }])) }],
+          },
+        ],
+      },
+    });
+    const at = (name: string, width = 1280) => commonsFileInfoUrl(`File:${name}`, width);
+    const LAKE_META = { Artist: "Example Author B", LicenseShortName: "CC BY 4.0", License: "cc-by-4.0", LicenseUrl: "https://creativecommons.org/licenses/by/4.0/" };
+    const LAKE_960 = "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Calm_lake_with_trees.jpg/960px-Calm_lake_with_trees.jpg";
+    const LAKE_INFO = commonsFileInfoUrl("File:Calm lake with trees.jpg");
+    const image = await sourceJpeg(960, 720);
+    const json: Record<string, unknown> = {
+      // 1200 px JPEG: the 1280 answer's thumburl is the original; asked again at 960.
+      [at("Mid.jpg")]: info("Mid.jpg", 1200, "image/jpeg", fileUrl("Mid.jpg")),
+      [at("Mid.jpg", 960)]: info("Mid.jpg", 1200, "image/jpeg", thumbUrl("Mid.jpg", 960)),
+      // 960 px: the original, one lookup.
+      [at("Edge.jpg")]: info("Edge.jpg", 960, "image/jpeg", fileUrl("Edge.jpg")),
+      // 1281 px: the 1280 px copy, one lookup.
+      [at("Wide.jpg")]: info("Wide.jpg", 1281, "image/jpeg", thumbUrl("Wide.jpg", 1280)),
+      // TIFF 1000 px: Commons' JPEG rendering from the first answer, one lookup.
+      [at("Map.tif")]: info("Map.tif", 1000, "image/tiff", thumbUrl("Map.tif", 1280)),
+      // 1100 px, no thumburl in either answer: the original after the second lookup.
+      [at("Bare.jpg")]: info("Bare.jpg", 1100, "image/jpeg", undefined),
+      [at("Bare.jpg", 960)]: info("Bare.jpg", 1100, "image/jpeg", undefined),
+      // Openverse record pointing at the same Commons file, 1200 px.
+      [LAKE_INFO]: info("Calm lake with trees.jpg", 1200, "image/jpeg", LAKE_PICK.file_url, LAKE_PICK.file_url, LAKE_META),
+      [commonsFileInfoUrl("File:Calm lake with trees.jpg", 960)]: info("Calm lake with trees.jpg", 1200, "image/jpeg", LAKE_960, LAKE_PICK.file_url, LAKE_META),
+    };
+    const images = new Set([thumbUrl("Mid.jpg", 960), fileUrl("Edge.jpg"), thumbUrl("Wide.jpg", 1280), thumbUrl("Map.tif", 1280), fileUrl("Bare.jpg"), LAKE_960]);
+    const base = handlerFor();
+    const { http, calls } = fakeHttp((url) => (url in json ? jsonResponse(url, json[url]) : images.has(url) ? imageResponse(url, image) : base(url)));
+    const names = ["Mid.jpg", "Edge.jpg", "Wide.jpg", "Map.tif", "Bare.jpg"];
+    const file = writeSelection("small", { ...Object.fromEntries(names.map((name) => [`tray.tray_${name.split(".")[0]!.toLowerCase()}`, pick(name)])), "tray.tray_lake": LAKE_PICK });
+    const { result, out } = await fetchRun("small", [file], http);
+    assert.equal(result, 0, out);
+    assert.deepEqual(calls, [
+      at("Mid.jpg"),
+      at("Mid.jpg", 960),
+      thumbUrl("Mid.jpg", 960),
+      at("Edge.jpg"),
+      fileUrl("Edge.jpg"),
+      at("Wide.jpg"),
+      thumbUrl("Wide.jpg", 1280),
+      at("Map.tif"),
+      thumbUrl("Map.tif", 1280),
+      at("Bare.jpg"),
+      at("Bare.jpg", 960),
+      fileUrl("Bare.jpg"),
+      openverseDetailUrl(LAKE_ID),
+      LAKE_INFO,
+      commonsFileInfoUrl("File:Calm lake with trees.jpg", 960),
+      LAKE_960,
+    ]);
+    for (const url of calls.filter((url) => url.includes("api.php"))) assert.match(url, /iiurlwidth=(1280|960)&/);
+    const cache = new ImageCache(path.join(root, "small", "cache"));
+    const downloaded = (picked: Picked) => (cache.usable(imageCacheKey(picked)) as SourceEntry).downloaded_url;
+    assert.equal(downloaded(pick("Mid.jpg")), thumbUrl("Mid.jpg", 960));
+    assert.match(downloaded(pick("Mid.jpg")), /\/960px-Mid\.jpg$/);
+    assert.equal(downloaded(pick("Edge.jpg")), fileUrl("Edge.jpg"));
+    assert.equal(downloaded(pick("Wide.jpg")), thumbUrl("Wide.jpg", 1280));
+    assert.equal(downloaded(pick("Map.tif")), thumbUrl("Map.tif", 1280));
+    assert.equal(downloaded(pick("Bare.jpg")), fileUrl("Bare.jpg"));
+    assert.equal(downloaded(LAKE_PICK), LAKE_960);
   });
 
   test("429/503: chờ Retry-After (hoặc backoff) rồi thử lại; hết lượt thử thì KHÔNG DÙNG như cũ", async () => {

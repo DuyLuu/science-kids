@@ -422,8 +422,9 @@ correct: true
 label.en: a tall, dark cloud
 label.vi: đám mây cao, tối sẫm
 image.brief: Dùng lại hình `explore_cloud`. Từ khoá tìm ảnh (EN): cumulonimbus anvil cloud tower
-image.alt.en: A very tall storm cloud
-image.alt.vi: Đám mây giông cao vút
+image.alt.en: A dark storm cloud pouring rain
+image.alt.vi: Đám mây giông tối sẫm đang trút mưa
+> SK-066 mục F3 (23/11): `alt` cũ "A very tall storm cloud" · "Đám mây giông cao vút" không khớp khung thẻ 5:2 (mục chọn ảnh `q1.q1_tall` cắt riêng, bỏ đỉnh tháp mây, còn khối mây tối, chân mây phẳng và màn mưa xám rơi xuống biển). `alt` mới tả đúng phần thấy trong khung. Nhãn "a tall, dark cloud" giữ (khung vẫn còn phần dưới thân tháp mây). Brief giữ "Dùng lại hình `explore_cloud`" vì cùng ảnh gốc; file chọn ảnh đã có mục cắt riêng. Chạy lại `tts` cho `alt` nếu `alt` có tiếng.
 
 #### option q1_white
 correct: false

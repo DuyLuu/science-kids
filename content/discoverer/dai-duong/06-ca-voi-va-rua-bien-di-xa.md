@@ -1,0 +1,738 @@
+---
+id: e9a935f0-48c0-42f5-9bfb-46f55842e6e0
+topic: dai-duong
+slug: ca-voi-va-rua-bien-di-xa
+order: 6
+stage: core
+est_minutes: 8
+sensitive: false
+archived: false
+ai_draft: true
+---
+
+## Tiêu đề
+en: Whales and turtles travel far
+vi: Cá voi và rùa biển đi xa
+> Khớp từng chữ SK-066 mục A, bài 6.
+
+## Mục tiêu
+en: I can tell how whales and sea turtles migrate.
+vi: Em kể được cá voi và rùa biển di cư thế nào.
+> Trạng thái: **nháp do AI soạn (content-editor, biên tập viên bài 5–8), chưa duyệt.** Ticket SK-066 mục B, bài 6, ngày 23/11/2026. Mọi dòng `id:` để trống; phiên chính chạy `ids` theo thứ tự `_topic.md`, bài 1 … bài 8 (câu w1 trỏ bài 5, w3 trỏ bài 1).
+> Không dạy (SK-066 Quyết định 9): thở (*Hô hấp*, chỉ nhắc ở ô đầu); "cá voi không phải cá"; tiếng cá voi (#13 bài 3); cách tìm đường, từ trường (mức hiểu; chỉ một câu "vẫn đang tìm hiểu"); vòng đời rùa chi tiết (Explorer #8, Scientist #7); săn bắt, loài nguy cấp (#14 bài 5); thiết bị theo dõi (G2). "Di cư" dạy lần đầu ở đây; #10 bài 4 (chim di cư) dùng lại.
+> Con vật là con vật thật (luật chung 10): không "cá voi buồn", "rùa mẹ nhớ nhà"; dùng "nó", "rùa mẹ", "cá voi mẹ".
+
+## Ý chính
+1.en: Some sea animals swim far each year, then return. They migrate.
+1.vi: Có con vật biển mỗi năm bơi rất xa rồi quay về. Đó là di cư.
+2.en: Humpback whales feed in cold seas. They swim to warm seas to have babies.
+2.vi: Cá voi lưng gù kiếm ăn ở biển lạnh. Chúng bơi tới biển ấm để sinh con.
+3.en: Sea turtles live at sea. Mother turtles come to the beach to lay eggs.
+3.vi: Rùa biển sống ngoài biển. Rùa mẹ lên bãi biển để đẻ trứng.
+> Mỗi ý là hai câu ngắn, câu dài nhất chín từ EN. Mỗi ý chính trùng nguyên câu chính của ô Học tương ứng (bảng ghép ở ticket).
+> [CẦN KIỂM] Một số đàn cá voi lưng gù đi khoảng tám nghìn ki-lô-mét mỗi chiều (giữa vùng biển gần Nam Cực và vùng biển ấm gần nước Úc; giữa A-lát-xca và Ha-oai); cá voi con sinh ra ở vùng biển ấm. Rùa biển cái thường quay về đẻ trứng ở vùng bãi biển nơi nó nở ra; rùa đực gần như không lên bờ.
+
+## Khởi động
+
+> Ba câu, DOK 1, đủ ba mốc:
+> - w1 ôn bài 5 (hôm trước), `fill_blank_bank`: biển sâu không có cây vì không có ánh nắng (từ core `sunlight` của bài 5).
+> - w2 ôn *Hô hấp* bài 4 (ba mươi bảy bài trước, rất xa), `true_false` Đúng: cá voi ngoi lên để thở. Là nền cho ô đầu hôm nay, không dạy lại thở.
+> - w3 ôn bài 1 (năm bài trước, khoảng một tuần), `true_false` Đúng: chỗ biển sâu nhất sâu hơn núi cao nhất. Câu khẳng định đáp án Đúng, khác câu q5 bài 1 (đáp án Sai).
+
+### w1
+id: 9f493aa0-e7e6-47f6-ab10-58f0ab7479cd
+format: fill_blank_bank
+version: 1
+dok: 1
+recall_from.kind: lesson
+recall_from.lesson: dai-duong/bien-sau-toi-tam
+prompt.en: Pick the missing word
+prompt.vi: Chọn từ còn thiếu
+image.brief: Dùng lại hình `tray_deep_mud` ở bài `dai-duong/day-bien-co-gi`. Từ khoá tìm ảnh (EN): NOAA abyssal plain sea cucumber deep seafloor
+image.alt.en: A sea cucumber on flat, dark mud
+image.alt.vi: Hải sâm trên đáy bùn phẳng, tối
+> Đổi 23/11 (SK-066): không dùng `q2_ocean_floor` của *Vỏ Trái Đất* (ảnh có san hô, bọt biển màu cam, dễ đọc thành "cây" ngay ở câu "không có cây").
+sentence.en: No plants grow in the deep sea. There is no {1}.
+sentence.vi: Ở biển sâu không có cây nào mọc. Vì dưới đó không có {1}.
+answers: w1_sunlight
+hint.en: Remember the plant in a dark cupboard.
+hint.vi: Em nhớ lại cái cây để trong tủ tối nhé.
+explanation_correct.en: Deep sea animals eat food that sinks from above.
+explanation_correct.vi: Con vật biển sâu ăn thức ăn từ trên chìm xuống.
+explanation_wrong.en: There is no sunlight, so no plants can grow.
+explanation_wrong.vi: Không có ánh nắng nên không cây nào mọc được.
+> Ôn ô Không có cây và câu q6 bài 5 (gợi ý chép cảnh "cây trong tủ tối" của q6). Ba thẻ là danh từ chỉ thứ có trong tự nhiên, cùng là ảnh chụp; cát và muối đều có ở biển sâu nên là bẫy hợp lý. Hình câu hỏi là đáy biển sâu tối (cùng ảnh ô Không có cây bài 5), không phải thẻ nào.
+
+#### bank w1_sand
+label.en: sand
+label.vi: cát
+feedback.en: The deep ocean floor has sand and mud.
+feedback.vi: Đáy biển sâu có cát và bùn.
+image.brief: [ảnh] Cát mịn chụp rất gần, thấy rõ từng hạt, nền chỉ có cát; không vỏ ốc lớn, không dấu chân, không chữ. Câu q1 bài 8 dùng lại. Từ khoá tìm ảnh (EN): sand grains close up macro
+image.alt.en: Grains of sand up close
+image.alt.vi: Những hạt cát chụp gần
+
+#### bank w1_sunlight
+label.en: sunlight
+label.vi: ánh nắng
+image.brief: Dùng lại hình `q4_bright` ở bài `dai-duong/bien-sau-toi-tam`. Từ khoá tìm ảnh (EN): sunbeams underwater ocean surface
+image.alt.en: Sunbeams shining down into blue water
+image.alt.vi: Tia nắng chiếu xuống làn nước xanh
+
+#### bank w1_salt
+label.en: salt
+label.vi: muối
+feedback.en: The deep sea is salty, like all the sea.
+feedback.vi: Biển sâu cũng mặn như mọi vùng biển.
+image.brief: Dùng lại hình `explore_dried` ở bài `dai-duong/vi-sao-nuoc-bien-man`. Từ khoá tìm ảnh (EN): sea salt crust dried rock pool
+image.alt.en: White salt left on a dry rock
+image.alt.vi: Muối trắng đọng lại trên tảng đá khô
+
+### w2
+id: 0c5bac0f-7517-4a07-a89d-0f292cdffb1b
+format: true_false
+version: 1
+dok: 1
+recall_from.kind: lesson
+recall_from.lesson: ho-hap/moi-loai-tho-mot-kieu
+prompt.en: A whale comes up to breathe air.
+prompt.vi: Cá voi ngoi lên mặt nước để thở.
+image.brief: Dùng lại hình `explore_open_sea` ở bài `noi-song-tren-trai-dat/bien-va-dai-duong`. Từ khoá tìm ảnh (EN): humpback whale breaching ocean
+image.alt.en: A whale in a wide blue ocean
+image.alt.vi: Cá voi giữa đại dương xanh
+answer: true
+hint.en: Think about what a whale breathes with.
+hint.vi: Em nghĩ xem cá voi thở bằng gì nhé.
+explanation_correct.en: Whales breathe with lungs, so they need air.
+explanation_correct.vi: Cá voi thở bằng phổi nên cần không khí.
+explanation_wrong.en: A whale must come up for air.
+explanation_wrong.vi: Cá voi phải ngoi lên để lấy không khí.
+feedback_false.en: Whales have lungs, not gills. They need air.
+feedback_false.vi: Cá voi có phổi, không có mang. Cá voi cần không khí.
+> Ôn ô `explore_all` của *Hô hấp* bài 4 (cá voi thở ra trên mặt biển). Hình câu hỏi là cá voi giữa biển (vật được nói tới), không phải ảnh cá voi đang phun hơi (bằng chứng).
+
+### w3
+id: dc53227b-fe74-4b1b-a340-b1c39c9591c9
+format: true_false
+version: 1
+dok: 1
+recall_from.kind: lesson
+recall_from.lesson: dai-duong/day-bien-co-gi
+prompt.en: The deepest sea is deeper than the tallest mountain.
+prompt.vi: Chỗ biển sâu nhất còn sâu hơn ngọn núi cao nhất.
+image.brief: Dùng lại hình `explore_far_below` ở bài `dai-duong/bien-sau-toi-tam`. Từ khoá tìm ảnh (EN): open ocean underwater looking down deep blue
+image.alt.en: Sunlight fading into deep blue water
+image.alt.vi: Nắng nhạt dần trong làn nước xanh thẳm
+answer: true
+hint.en: Remember the cut-away drawing of the ocean floor.
+hint.vi: Em nhớ lại hình vẽ mặt cắt đáy biển nhé.
+explanation_correct.en: The tallest mountain would fit inside the deepest trench.
+explanation_correct.vi: Đặt ngọn núi cao nhất vào vực sâu nhất, nước vẫn phủ kín đỉnh núi.
+explanation_wrong.en: The deepest trench is deeper than the tallest mountain.
+explanation_wrong.vi: Vực sâu nhất còn sâu hơn ngọn núi cao nhất.
+feedback_false.en: Deep trenches go down farther than mountains go up.
+feedback_false.vi: Vực sâu đi xuống còn xa hơn núi vươn lên.
+> Ôn ý chính hai bài 1 ("vực sâu nhất chứa trọn được núi cao nhất", `_topic.md` Kế hoạch). Gợi ý trỏ sơ đồ `explore_trench` bài 1. Hình câu hỏi là nước xanh thẳm (không thấy đáy, không thấy núi).
+> [CẦN KIỂM] Vực Ma-ri-a-na sâu khoảng mười một ki-lô-mét; đỉnh Ê-vơ-rét cao khoảng tám phẩy tám ki-lô-mét (đã ghi ở bài 1).
+
+## Học
+
+> Năm ô: nhắc lại (cá voi, rùa biển ngoi lên thở; rùa con bò ra biển), ý một (di cư), ý hai (cá voi lưng gù), ý ba (rùa biển), rồi ô Rùa con (nửa sau hành trình của rùa, nền cho câu q4, q5).
+> Ô Di cư là sơ đồ giấy cắt (SK-066 mục E: biển lạnh và biển ấm nối bằng dải đường đi, cá voi ở ba vị trí mờ dần, không bản đồ). Bốn ô còn lại là ảnh chụp.
+> Chữ cần dạy trước khi hỏi: "to have babies" (q1) ở ô Cá voi lưng gù; "nest" (q2) ở ví dụ một ô Rùa biển; "where she hatched" (q5) ở ví dụ hai ô Rùa biển; bốn bước của câu q4 ở ô Rùa biển và ô Rùa con.
+
+### explore
+id: c3ea059b-4066-44d9-9714-63b2eca3a184
+type: explore_groups
+version: 1
+prompt.en: Tap each picture
+prompt.vi: Chạm từng hình
+complete_when: all_seen
+
+#### group explore_air
+label.en: Air breathers
+label.vi: Thở bằng không khí
+color: gi_dong
+sentence.en: Whales and sea turtles come up to breathe air.
+sentence.vi: Cá voi và rùa biển ngoi lên mặt nước để thở.
+image.brief: Dùng lại hình `whale` ở bài `ho-hap/vi-sao-ta-phai-tho`. Từ khoá tìm ảnh (EN): whale blow spout surface NOAA
+image.alt.en: A whale breathing out at the top of the sea
+image.alt.vi: Cá voi thở ra trên mặt biển
+examples.1.en: a whale breathes out a tall spray
+examples.1.vi: cá voi thở ra một cột hơi nước phun cao
+examples.2.en: baby turtles crawl to the sea
+examples.2.vi: rùa con bò ra biển
+examples.3.en: both can swim very, very far
+examples.3.vi: cả hai đều bơi được rất, rất xa
+> Nhắc lại *Hô hấp* bài 1, 4 (thở bằng phổi) và Explorer #9 bài 5 Khởi động (rùa con bò ra biển), không dạy lại. Ví dụ ba dẫn sang ô Di cư.
+
+#### group explore_migrate
+label.en: Migration
+label.vi: Di cư
+color: vang_hoe
+sentence.en: Some sea animals swim far each year, then return. They migrate.
+sentence.vi: Có con vật biển mỗi năm bơi rất xa rồi quay về. Đó là di cư.
+image.brief: [hình vẽ] Giấy cắt style E (SK-066), khung dọc vừa khung ô Học 0,8 tới 0,89 trên 1, nhìn nghiêng từ trên cao xuống mặt biển: nửa trên là biển lạnh (nước chàm nhạt, vài tảng băng trắng trôi, một đám chấm hồng nhỏ là thức ăn); nửa dưới là biển ấm (nước gỉ đồng sáng, vài đảo tròn xanh lá không giống nơi thật nào; "ấm" chỉ thể hiện bằng màu nước, không vẽ Mặt Trời vì nhìn từ trên xuống bé sẽ đọc thành vật tròn nổi trên biển). Một dải đường đi màu kem nhạt cong mềm nối biển lạnh với biển ấm. Trên dải có ba con cá voi lưng gù giấy cắt (thân sẫm, vây ngực dài trắng), bản gần biển lạnh mờ nhất, bản ở biển ấm rõ nhất và có một cá voi con nhỏ bơi sát bên. Không Mặt Trời, không bản đồ, không đất liền thật, không bờ biển thật, không mũi tên, không chữ, không số, không mặt người trên con vật. Mọi chủ thể cách mép khung dọc 0,8 ít nhất ba mươi lăm điểm ảnh. Từ `migrate` dùng lại.
+image.alt.en: Whales swimming from a cold sea to a warm sea
+image.alt.vi: Cá voi bơi từ biển lạnh tới biển ấm
+examples.1.en: a long trip, made again every year
+examples.1.vi: một chuyến đi dài, năm nào cũng lặp lại
+examples.2.en: they travel to find food or a place for babies
+examples.2.vi: chúng đi tìm thức ăn, hay tìm chỗ để sinh con
+examples.3.en: some fish and birds migrate, too
+examples.3.vi: có loài cá và loài chim cũng di cư
+> Hình chỉ tả một chiều đi (lạnh tới ấm) bằng bản mờ dần; chiều về nằm ở chữ ("then return", ví dụ một). Không vẽ mũi tên (SK-066 mục E).
+
+#### group explore_humpback
+label.en: Humpback whales
+label.vi: Cá voi lưng gù
+color: cham
+sentence.en: Humpback whales feed in cold seas. They swim to warm seas to have babies.
+sentence.vi: Cá voi lưng gù kiếm ăn ở biển lạnh. Chúng bơi tới biển ấm để sinh con.
+image.brief: [ảnh] Cá voi lưng gù mẹ và cá voi con bơi sát nhau dưới làn nước xanh trong của vùng biển ấm, chụp dưới nước; ảnh NOAA Fisheries phạm vi công cộng (thường chụp theo giấy phép nghiên cứu; đọc dòng credit, loại ảnh "Courtesy of" người ngoài); không người, không thuyền, không chữ, không số giấy phép in trên ảnh. Món kệ `tray_calf`, lựa chọn câu q1, từ `humpback_whale`, món kệ bài 8 dùng lại. Từ khoá tìm ảnh (EN): humpback whale mother calf underwater NOAA
+image.alt.en: A big whale and a baby whale swimming
+image.alt.vi: Cá voi mẹ và cá voi con bơi cạnh nhau
+examples.1.en: cold seas are full of food
+examples.1.vi: biển lạnh có rất nhiều thức ăn
+examples.2.en: some swim from near Antarctica to near Australia
+examples.2.vi: có đàn bơi từ vùng biển gần Nam Cực tới gần nước Úc
+examples.3.en: others swim from Alaska to Hawaii
+examples.3.vi: có đàn bơi từ A-lát-xca tới Ha-oai
+examples.4.en: the calf grows, then swims back with its mother
+examples.4.vi: cá voi con lớn lên rồi theo mẹ bơi về
+> G5: hai đường đi ở hai đại dương khác nhau, không gắn với Việt Nam. Ví dụ là tên nơi, không vẽ thành bản đồ.
+> [CẦN KIỂM] như dòng `>` dưới Ý chính; cá voi con lớn lên ở biển ấm rồi theo mẹ về biển lạnh.
+
+#### group explore_turtle
+label.en: Sea turtles
+label.vi: Rùa biển
+color: do_son
+sentence.en: Sea turtles live at sea. Mother turtles come to the beach to lay eggs.
+sentence.vi: Rùa biển sống ngoài biển. Rùa mẹ lên bãi biển để đẻ trứng.
+image.brief: Dùng lại hình `tray_sea_turtle` ở bài `noi-song-tren-trai-dat/bien-va-dai-duong`. Từ khoá tìm ảnh (EN): Chelonia mydas; green sea turtle swimming
+image.alt.en: A sea turtle swimming
+image.alt.vi: Rùa biển đang bơi
+examples.1.en: she digs a nest in the sand
+examples.1.vi: rùa mẹ đào tổ trong cát
+examples.2.en: she often returns near the beach where she hatched
+examples.2.vi: rùa mẹ thường quay về gần bãi biển nơi nó đã nở ra
+examples.3.en: green turtles nest in Costa Rica, Australia and Vietnam
+examples.3.vi: rùa xanh đẻ trứng ở Cô-xta Ri-ca, nước Úc và Côn Đảo của Việt Nam
+examples.4.en: scientists still study how they find the way
+examples.4.vi: các nhà khoa học vẫn đang tìm hiểu chúng tìm đường thế nào
+> Ô sửa `sea_turtles_live_on_beach` (câu q6). G5: Côn Đảo (đảo ven bờ, luật SK-058) đứng cạnh Cô-xta Ri-ca và nước Úc. Ví dụ bốn là câu duy nhất về cách tìm đường (ticket bài 6), không nói từ trường.
+> [CẦN KIỂM] Rùa xanh đẻ trứng ở Côn Đảo, Cô-xta Ri-ca (Tortuguero), nước Úc; rùa cái thường quay về vùng bãi biển nơi nó nở ra.
+
+#### group explore_babies
+label.en: Baby turtles
+label.vi: Rùa con
+color: nau_dat
+sentence.en: Baby turtles hatch and crawl straight to the sea.
+sentence.vi: Rùa con nở ra rồi bò thẳng ra biển.
+image.brief: Dùng lại hình `tray_turtles` ở bài `lon-len/con-vat-de-trung`. Từ khoá tìm ảnh (EN): sea turtle hatchlings beach; Chelonia mydas hatchlings; baby sea turtles crawling sand
+image.alt.en: Baby turtles on the sand
+image.alt.vi: Rùa con bò trên cát
+examples.1.en: they hatch from eggs in warm sand
+examples.1.vi: rùa con nở từ trứng trong cát ấm
+examples.2.en: they head for the bright sea
+examples.2.vi: chúng bò về phía mặt biển sáng
+examples.3.en: they swim far and grow for many years
+examples.3.vi: rùa con bơi ra xa và lớn lên trong nhiều năm
+examples.4.en: years later, mothers come back to nest
+examples.4.vi: nhiều năm sau, rùa mẹ quay về làm tổ
+> Nửa sau hành trình của rùa; câu q4 xếp bốn bước. Không tả nguy hiểm trên đường ra biển (không cảnh ăn mồi, luật chung 10).
+> [CẦN KIỂM] Rùa con mới nở bò về phía chân trời sáng hơn (mặt biển); rùa xanh mất nhiều năm mới trưởng thành (rùa cái khoảng 25 tới 35 năm, NOAA Fisheries; bản trước ghi "hai mươi năm hay hơn", sửa theo tester SK-066 vòng 3).
+
+### new_words
+id: 680ffef3-bcd9-4e6e-9fa8-cd11d8bcfb36
+type: word_list
+version: 1
+title.en: New words
+title.vi: Từ mới
+term_keys: migrate, journey, nest
+
+## Chơi
+
+> "Ba chặng của hành trình": kệ bảy ảnh chụp, khay ba chỗ. Ba nhóm `required`: Biển lạnh để kiếm ăn (ý hai), Biển ấm để sinh con (ý hai), Bãi biển để rùa đẻ trứng (ý ba). Một nhóm `limit` "Không có trên hành trình" có hai bẫy: đồi cát sa mạc (có cát như bãi biển nhưng không có biển), cái ao nhỏ (có nước nhưng là nước ngọt, nhỏ). Bé phải nghĩ mỗi nơi dùng để làm gì trên hành trình.
+> Cả kệ là ảnh chụp.
+
+### tray
+id: f1cbb999-3bde-47cc-bf67-87929eac267e
+type: build_tray
+version: 1
+prompt.en: Find three places on their journeys
+prompt.vi: Tìm ba nơi trên hành trình của cá voi và rùa biển
+capacity: 3
+success_when: all_required_and_no_limit
+messages.start.en: Whales need two seas. Turtles need a beach.
+messages.start.vi: Cá voi cần hai vùng biển. Rùa cần một bãi biển.
+messages.full.en: No more room! Tap one to take it off.
+messages.full.vi: Hết chỗ rồi! Em chạm vào để bỏ ra nhé.
+messages.balanced.en: Great! Cold sea, warm sea and a nesting beach.
+messages.balanced.vi: Tuyệt! Biển lạnh, biển ấm và bãi biển đẻ trứng.
+messages.has_limited.en: That place is not on their journey.
+messages.has_limited.vi: Nơi đó không có trên hành trình của chúng.
+messages.missing.tray_cold_group.en: You still need the cold sea where whales feed.
+messages.missing.tray_cold_group.vi: Em còn thiếu vùng biển lạnh nơi cá voi kiếm ăn.
+messages.missing.tray_warm_group.en: You still need the warm sea for whale babies.
+messages.missing.tray_warm_group.vi: Em còn thiếu vùng biển ấm để cá voi sinh con.
+messages.missing.tray_beach_group.en: You still need a beach for turtle eggs.
+messages.missing.tray_beach_group.vi: Em còn thiếu bãi biển để rùa đẻ trứng.
+
+#### group tray_cold_group
+label.en: Cold sea for food
+label.vi: Biển lạnh để kiếm ăn
+color: cham
+role: required
+
+#### group tray_warm_group
+label.en: Warm sea for babies
+label.vi: Biển ấm để sinh con
+color: vang_hoe
+role: required
+
+#### group tray_beach_group
+label.en: Beach for turtle eggs
+label.vi: Bãi biển để rùa đẻ trứng
+color: nau_dat
+role: required
+
+#### group tray_not_group
+label.en: Not on their journey
+label.vi: Không có trên hành trình
+color: do_son
+role: limit
+
+#### item tray_desert
+label.en: Sand dunes in a desert
+label.vi: Đồi cát giữa sa mạc
+group: tray_not_group
+image.brief: Dùng lại hình `explore_sahara` ở bài `noi-song-tren-trai-dat/sa-mac`. Từ khoá tìm ảnh (EN): Sahara dunes
+image.alt.en: Big sand dunes in the Sahara
+image.alt.vi: Những đồi cát lớn ở Xa-ha-ra
+
+#### item tray_tail
+label.en: Whale tail in cold water
+label.vi: Đuôi cá voi giữa biển lạnh
+group: tray_cold_group
+image.brief: [ảnh] Đuôi cá voi lưng gù nhô lên khỏi mặt biển xám lạnh, phía xa có núi phủ tuyết hay sông băng để thấy rõ đây là vùng lạnh; ảnh NOAA (A-lát-xca) hay Nam Cực, phạm vi công cộng; không thuyền, không người, không chữ, không số giấy phép in trên ảnh. Từ `journey` dùng lại. Từ khoá tìm ảnh (EN): humpback whale fluke cold water glacier
+image.alt.en: A whale tail rising from a cold, grey sea
+image.alt.vi: Đuôi cá voi nhô lên giữa biển lạnh, xám
+
+#### item tray_nest
+label.en: Eggs in a sandy nest
+label.vi: Trứng trong tổ cát
+group: tray_beach_group
+image.brief: [ảnh] Tổ rùa biển mở trong cát, thấy nhiều quả trứng tròn trắng như quả bóng bàn; ảnh U.S. Fish and Wildlife Service, NPS hay NOAA phạm vi công cộng, hay CC BY; không tay người, không găng tay, không thước, không cọc, biển báo, không chữ. Lựa chọn câu q1, thẻ câu q4, thẻ ngân hàng câu q2, từ `nest` dùng lại; bài 7 câu q2 dùng lại. Từ khoá tìm ảnh (EN): sea turtle nest eggs sand
+image.alt.en: Round white eggs in a hole in the sand
+image.alt.vi: Những quả trứng tròn trắng trong hố cát
+
+#### item tray_icy_sea
+label.en: Icy sea
+label.vi: Biển có băng
+group: tray_cold_group
+image.brief: Dùng lại hình `q3_ice` ở bài `noi-song-tren-trai-dat/bien-va-dai-duong`. Từ khoá tìm ảnh (EN): Arctic sea ice
+image.alt.en: Sea ice on a cold sea
+image.alt.vi: Băng nổi trên biển lạnh
+
+#### item tray_pond
+label.en: Small pond
+label.vi: Cái ao nhỏ
+group: tray_not_group
+image.brief: Dùng lại hình `tray_pond` ở bài `be-mat-trai-dat/dat-va-nuoc-tren-trai-dat`. Từ khoá tìm ảnh (EN): pond village lotus leaves
+image.alt.en: A small pond with lotus leaves
+image.alt.vi: Cái ao nhỏ có lá sen
+
+#### item tray_calf
+label.en: Mother and baby whale
+label.vi: Cá voi mẹ và cá voi con
+group: tray_warm_group
+image.brief: Dùng lại hình `explore_humpback`. Từ khoá tìm ảnh (EN): humpback whale mother calf underwater NOAA
+image.alt.en: A big whale and a baby whale swimming
+image.alt.vi: Cá voi mẹ và cá voi con bơi cạnh nhau
+
+#### item tray_tracks
+label.en: Turtle tracks on a beach
+label.vi: Vết rùa bò trên bãi cát
+group: tray_beach_group
+image.brief: [ảnh] Vệt bò rộng của một con rùa biển mẹ in trên bãi cát, từ mép nước kéo lên phía bờ (vệt hai hàng dấu chân chèo và rãnh giữa); không con rùa, không người, không dấu chân người, không cọc đánh dấu, không chữ. Hình câu hỏi q2, câu w1 bài 7 dùng lại. Từ khoá tìm ảnh (EN): sea turtle tracks beach sand
+image.alt.en: Turtle tracks across a sandy beach
+image.alt.vi: Vết rùa bò ngang bãi cát
+
+## Quiz
+
+> Sáu câu, dễ tới khó. DOK q1 tới q6: 1, 1, 2, 2, 2, 3. Format: `single_choice` (q1, q5), `fill_blank_bank` (q2, câu Từ mới, từ `nest`), `multi_choice` (q3, ba lựa chọn, **một** đáp án đúng), `order_sequence` (q4, bốn thẻ, gợi ý của ticket), `true_false` (q6, lời Na, Sai). Năm format.
+> Kiểu hình: cả sáu câu là ảnh chụp.
+> Đáp án: q1 để sinh con; q2 nest; q3 rùa biển; q4 rùa mẹ lên bãi, trứng trong tổ, rùa con nở, rùa con bò ra biển; q5 bãi biển gần nơi này; q6 Sai.
+
+### q1
+id: 26a7c74e-3490-4514-90ca-df3f2075b01c
+format: single_choice
+version: 1
+dok: 1
+prompt.en: Why do humpback whales swim to warm seas?
+prompt.vi: Vì sao cá voi lưng gù bơi tới biển ấm?
+image.brief: Dùng lại hình `ocean` ở bài `noi-song-tren-trai-dat/bien-va-dai-duong`. Từ khoá tìm ảnh (EN): Atlantic Ocean waves
+image.alt.en: Big waves on a wide ocean
+image.alt.vi: Sóng lớn giữa đại dương rộng
+hint.en: Think what each sea is best for.
+hint.vi: Em nghĩ xem mỗi vùng biển hợp với việc gì nhé.
+explanation_correct.en: Calves are born and grow strong in warm water.
+explanation_correct.vi: Cá voi con chào đời và lớn khoẻ ở vùng nước ấm.
+explanation_wrong.en: The answer is to have babies.
+explanation_wrong.vi: Đáp án là để sinh con.
+> DOK 1: nhớ lại ý hai. Hình câu hỏi là mặt đại dương, không thấy cá voi con. Lựa chọn sai: kiếm ăn (đúng việc, sai nơi), đẻ trứng (việc của rùa).
+
+#### option q1_food
+correct: false
+feedback.en: Whales find most of their food in cold seas.
+feedback.vi: Cá voi kiếm được nhiều thức ăn nhất ở biển lạnh.
+label.en: to find food
+label.vi: để kiếm ăn
+image.brief: [ảnh] Một đàn tôm tí hon (nhuyễn thể, krill) dày đặc màu hồng trong làn nước lạnh, chụp dưới nước, thấy rõ từng con nhỏ; ảnh NOAA phạm vi công cộng hay CC BY; không lưới, không xô, không tay người, không chữ. Món kệ và thẻ câu q4 bài 8, từ `krill` bài 8 dùng lại. Từ khoá tìm ảnh (EN): Antarctic krill swarm underwater
+image.alt.en: A swarm of tiny pink shrimp
+image.alt.vi: Một đàn tôm tí hon màu hồng
+
+#### option q1_babies
+correct: true
+label.en: to have babies
+label.vi: để sinh con
+image.brief: Dùng lại hình `explore_humpback`. Từ khoá tìm ảnh (EN): humpback whale mother calf underwater NOAA
+image.alt.en: A big whale and a baby whale swimming
+image.alt.vi: Cá voi mẹ và cá voi con bơi cạnh nhau
+
+#### option q1_eggs
+correct: false
+feedback.en: Whales do not lay eggs. Their babies are born in water.
+feedback.vi: Cá voi không đẻ trứng. Cá voi con sinh ra dưới nước.
+label.en: to lay eggs
+label.vi: để đẻ trứng
+image.brief: Dùng lại hình `tray_nest`. Từ khoá tìm ảnh (EN): sea turtle nest eggs sand
+image.alt.en: Round white eggs in a hole in the sand
+image.alt.vi: Những quả trứng tròn trắng trong hố cát
+
+### q2
+id: f059e1d5-1894-4dee-878d-1051185f5165
+format: fill_blank_bank
+version: 1
+dok: 1
+prompt.en: Pick the missing word
+prompt.vi: Chọn từ còn thiếu
+image.brief: Dùng lại hình `tray_tracks`. Từ khoá tìm ảnh (EN): sea turtle tracks beach sand
+image.alt.en: Turtle tracks across a sandy beach
+image.alt.vi: Vết rùa bò ngang bãi cát
+sentence.en: A mother turtle lays her eggs in a {1}.
+sentence.vi: Rùa mẹ đẻ trứng vào một cái {1}.
+answers: q2_nest
+hint.en: Remember what she digs in the sand first.
+hint.vi: Em nhớ lại rùa mẹ đào gì trong cát trước nhé.
+explanation_correct.en: She covers the nest with sand, then returns to sea.
+explanation_correct.vi: Rùa mẹ lấp cát lên tổ rồi quay về biển.
+explanation_wrong.en: The answer is nest, a hole dug in sand.
+explanation_wrong.vi: Đáp án là tổ, một cái hố đào trong cát.
+> Câu Từ mới: ô trống là từ core `nest`; câu không có chữ "nest". Ba thẻ là danh từ số ít chỉ nơi chốn, cùng là ảnh chụp. Hình câu hỏi là vệt rùa bò (không thấy tổ, không thấy trứng).
+> [CẦN KIỂM] Rùa mẹ lấp cát lên tổ trước khi về biển.
+
+#### bank q2_wave
+label.en: wave
+label.vi: con sóng
+feedback.en: A wave is moving sea water. Eggs would wash away.
+feedback.vi: Sóng là nước biển đang chuyển động. Trứng sẽ bị cuốn trôi.
+image.brief: Dùng lại hình `explore_wind` ở bài `dai-duong/song-va-thuy-trieu`. Từ khoá tìm ảnh (EN): windy sea whitecaps spray
+image.alt.en: Windy sea with white-topped waves
+image.alt.vi: Biển ngày gió, sóng bạc đầu
+
+#### bank q2_nest
+label.en: nest
+label.vi: tổ
+image.brief: Dùng lại hình `tray_nest`. Từ khoá tìm ảnh (EN): sea turtle nest eggs sand
+image.alt.en: Round white eggs in a hole in the sand
+image.alt.vi: Những quả trứng tròn trắng trong hố cát
+
+#### bank q2_cave
+label.en: cave
+label.vi: hang
+feedback.en: Sea turtles do not nest in caves. They dig in sand.
+feedback.vi: Rùa biển không làm tổ trong hang. Rùa đào tổ trong cát.
+image.brief: Dùng lại hình `explore_cave` ở bài `nui-song-va-bien/hang-dong`. Từ khoá tìm ảnh (EN): cave entrance limestone
+image.alt.en: A dark opening in a rocky hill
+image.alt.vi: Cửa tối trong vách núi đá
+
+### q3
+id: 3393ac55-c0a5-490c-ba2c-4294af873381
+format: multi_choice
+version: 1
+dok: 2
+prompt.en: Which one comes onto the beach only to lay eggs?
+prompt.vi: Con nào chỉ lên bãi biển để đẻ trứng?
+instruction.en: Pick all the right answers.
+instruction.vi: Chọn tất cả đáp án đúng
+image.brief: Dùng lại hình `explore_sandy` ở bài `nui-song-va-bien/bai-bien-dao-va-vinh`. Từ khoá tìm ảnh (EN): white sand beach Vietnam
+image.alt.en: Soft, pale sand by calm water
+image.alt.vi: Bãi cát trắng mịn bên làn nước lặng
+hint.en: Think where each animal spends most of its days.
+hint.vi: Em nghĩ xem mỗi con vật sống phần lớn thời gian ở đâu nhé.
+explanation_correct.en: Only mother sea turtles come onto beaches, to nest.
+explanation_correct.vi: Chỉ rùa biển mẹ lên bãi biển, để làm tổ đẻ trứng.
+explanation_wrong.en: The answer is the sea turtle. Mothers nest on beaches.
+explanation_wrong.vi: Đáp án là rùa biển. Rùa mẹ lên bãi biển làm tổ.
+> DOK 2: so ba con vật biển theo nơi sống. **Một** đáp án đúng (`_topic.md` bảng `multi_choice`). Bẫy: cá heo (sống cả đời dưới nước), cua cát (ở bãi cát hằng ngày). Cả ba ảnh chụp; ảnh rùa là rùa đang bơi, không phải rùa trên cát (để không lộ đáp án bằng hình).
+
+#### option q3_crab
+correct: false
+feedback.en: This crab runs on the beach every day.
+feedback.vi: Con cua này chạy trên bãi cát hằng ngày.
+label.en: beach crab
+label.vi: cua cát
+image.brief: [ảnh] Một con cua cát (cua ma, Ocypode) đứng trên bãi cát khô, chụp ngang tầm thấp, thấy rõ đôi mắt dựng; không người, không tay, không chữ. Từ khoá tìm ảnh (EN): ghost crab Ocypode beach sand
+image.alt.en: A pale crab standing on dry sand
+image.alt.vi: Con cua màu nhạt đứng trên cát khô
+> [CẦN KIỂM] Cua cát đào hang, sống trên bãi cát, ra khỏi hang hằng ngày (thường về đêm).
+
+#### option q3_turtle
+correct: true
+label.en: sea turtle
+label.vi: rùa biển
+image.brief: Dùng lại hình `tray_sea_turtle` ở bài `noi-song-tren-trai-dat/bien-va-dai-duong`. Từ khoá tìm ảnh (EN): Chelonia mydas; green sea turtle swimming
+image.alt.en: A sea turtle swimming
+image.alt.vi: Rùa biển đang bơi
+
+#### option q3_dolphin
+correct: false
+feedback.en: Dolphins live in the water their whole lives.
+feedback.vi: Cá heo sống dưới nước suốt cả đời.
+label.en: dolphin
+label.vi: cá heo
+image.brief: Dùng lại hình `tray_dolphin` ở bài `noi-song-tren-trai-dat/bien-va-dai-duong`. Từ khoá tìm ảnh (EN): dolphin jumping out of sea NOAA
+image.alt.en: A dolphin jumping out of the sea
+image.alt.vi: Cá heo nhảy lên khỏi mặt biển
+
+### q4
+id: 757539a2-92f2-48fa-b4f6-2cbe19acb164
+format: order_sequence
+version: 1
+dok: 2
+prompt.en: Put the sea turtle's story in order.
+prompt.vi: Xếp câu chuyện của rùa biển theo thứ tự.
+image.brief: Dùng lại hình `tray_sea_turtle` ở bài `noi-song-tren-trai-dat/bien-va-dai-duong`. Từ khoá tìm ảnh (EN): Chelonia mydas; green sea turtle swimming
+image.alt.en: A sea turtle swimming
+image.alt.vi: Rùa biển đang bơi
+answer: q4_mother, q4_eggs, q4_hatch, q4_to_sea
+hint.en: Think what must happen before babies can hatch.
+hint.vi: Em nghĩ xem phải có gì trước thì rùa con mới nở được nhé.
+explanation_correct.en: The babies swim off. Years later, mothers return.
+explanation_correct.vi: Rùa con bơi đi. Nhiều năm sau, rùa mẹ quay về.
+explanation_wrong.en: First the mother comes up and lays eggs. Babies hatch, then crawl to sea.
+explanation_wrong.vi: Đầu tiên rùa mẹ lên bãi đẻ trứng. Rùa con nở ra rồi bò ra biển.
+> DOK 2: xếp bốn bước hành trình của rùa (gợi ý của ticket bài 6). Thẻ trong file không theo thứ tự đúng. `order_sequence` không có `feedback`; app đọc `hint`. Bốn thẻ ảnh chụp, cắt dọc khoảng 0,72 trên 1; không thẻ nào trỏ `same_as` tới hình ghép ngang. Hình câu hỏi là rùa đang bơi giữa biển, không phải thẻ nào.
+
+#### item q4_hatch
+label.en: babies hatching
+label.vi: rùa con đang nở
+image.brief: [ảnh] Rùa biển con đang chui lên khỏi cát từ tổ, vài vỏ trứng rách bên cạnh, chụp gần mặt cát; ảnh U.S. Fish and Wildlife Service, NPS phạm vi công cộng hay CC BY; không tay người, không găng tay, không chữ. Ảnh dọc hay vuông (thẻ dọc 0,72 trên 1). Từ `hatch` dùng lại. Từ khoá tìm ảnh (EN): sea turtle hatchlings emerging nest sand
+image.alt.en: Baby turtles climbing out of the sand
+image.alt.vi: Rùa con đang chui lên khỏi cát
+
+#### item q4_mother
+label.en: mother comes up the beach
+label.vi: rùa mẹ bò lên bãi cát
+image.brief: [ảnh] Một con rùa biển mẹ to đang bò lên bãi cát từ mép nước, lúc sáng sớm hay chạng vạng (không ảnh đèn chớp ban đêm), thấy vệt bò phía sau; không người, không đèn pin, không cọc, không chữ. Ảnh dọc hay vuông. Hình câu hỏi q6 dùng lại. Từ khoá tìm ảnh (EN): green sea turtle nesting crawling beach
+image.alt.en: A big turtle crawling up the sand
+image.alt.vi: Con rùa lớn bò lên bãi cát
+
+#### item q4_to_sea
+label.en: babies crawl to the sea
+label.vi: rùa con bò ra biển
+image.brief: Dùng lại hình `tray_turtles` ở bài `lon-len/con-vat-de-trung`. Từ khoá tìm ảnh (EN): sea turtle hatchlings beach
+image.alt.en: Baby turtles on the sand
+image.alt.vi: Rùa con bò trên cát
+> Ảnh gốc là ảnh ngang có khoảng trống: designer cắt dọc 0,72 trên 1 quanh vài chú rùa con, ghi `crop` ở file chọn ảnh bài này (không đổi mục gốc).
+
+#### item q4_eggs
+label.en: eggs in a nest
+label.vi: trứng trong tổ
+image.brief: Dùng lại hình `tray_nest`. Từ khoá tìm ảnh (EN): sea turtle nest eggs sand
+image.alt.en: Round white eggs in a hole in the sand
+image.alt.vi: Những quả trứng tròn trắng trong hố cát
+
+### q5
+id: 3bcf43f1-782b-4aa5-9cce-02639af5a627
+format: single_choice
+version: 1
+dok: 2
+prompt.en: A turtle hatched on this beach. Years later, where will she nest?
+prompt.vi: Một con rùa nở ra trên bãi biển này. Nhiều năm sau, nó sẽ làm tổ ở đâu?
+image.brief: Dùng lại hình `tray_turtles` ở bài `lon-len/con-vat-de-trung`. Từ khoá tìm ảnh (EN): sea turtle hatchlings beach
+image.alt.en: Baby turtles on the sand
+image.alt.vi: Rùa con bò trên cát
+hint.en: Remember the mother turtle's long trip back.
+hint.vi: Em nhớ lại chuyến đi dài trở về của rùa mẹ nhé.
+explanation_correct.en: Mothers often nest near the beach where they hatched.
+explanation_correct.vi: Rùa mẹ thường làm tổ gần bãi biển nơi nó đã nở ra.
+explanation_wrong.en: The answer is a beach near here.
+explanation_wrong.vi: Đáp án là một bãi biển gần nơi này.
+> DOK 2: áp ví dụ hai ô Rùa biển vào một tình huống mới. Hình câu hỏi là rùa con trên cát (tình huống), không phải lựa chọn nào. Cả bốn ảnh chụp.
+
+#### option q5_deep
+correct: false
+feedback.en: Turtle eggs need dry sand. They cannot hatch underwater.
+feedback.vi: Trứng rùa cần cát khô. Trứng không nở được dưới nước.
+label.en: far out at sea
+label.vi: ngoài biển khơi
+image.brief: Dùng lại hình `tray_deep_ocean` ở bài `da-va-dat/vo-trai-dat`. Từ khoá tìm ảnh (EN): open ocean deep blue horizon no land
+image.alt.en: Deep blue ocean with no land
+image.alt.vi: Đại dương xanh thẫm, không thấy đất liền
+
+#### option q5_here
+correct: true
+label.en: a beach near here
+label.vi: bãi biển gần nơi này
+image.brief: Dùng lại hình `explore_sandy` ở bài `nui-song-va-bien/bai-bien-dao-va-vinh`. Từ khoá tìm ảnh (EN): white sand beach Vietnam
+image.alt.en: Soft, pale sand by calm water
+image.alt.vi: Bãi cát trắng mịn bên làn nước lặng
+
+#### option q5_river
+correct: false
+feedback.en: Sea turtles nest on sea beaches, not by rivers.
+feedback.vi: Rùa biển làm tổ trên bãi biển, không ở bờ sông.
+label.en: by a river
+label.vi: bên bờ sông
+image.brief: Dùng lại hình `explore_river` ở bài `nui-song-va-bien/song-va-ho`. Từ khoá tìm ảnh (EN): wide river ripples
+image.alt.en: A wide river with ripples
+image.alt.vi: Dòng sông rộng gợn sóng
+
+### q6
+id: 203a49f5-15f9-4f0e-bed6-971dabf39c0e
+format: true_false
+version: 1
+dok: 3
+misconception: sea_turtles_live_on_beach
+prompt.en: Is Na right?
+prompt.vi: Na nói đúng không?
+instruction.en: Challenge: check Na's idea
+instruction.vi: Thử thách: kiểm tra ý của Na
+statement.en: I saw sea turtles on the beach. They must live there.
+statement.vi: Mình thấy rùa biển trên bãi cát. Chắc chúng sống ở đó.
+speaker: na
+labels.true.en: Yes
+labels.true.vi: Na đúng
+labels.false.en: No
+labels.false.vi: Na chưa đúng
+answer: false
+image.brief: Dùng lại hình `q4_mother`. Từ khoá tìm ảnh (EN): green sea turtle nesting crawling beach
+image.alt.en: A big turtle crawling up the sand
+image.alt.vi: Con rùa lớn bò lên bãi cát
+hint.en: Think why a turtle would come onto the sand.
+hint.vi: Em nghĩ xem vì sao một con rùa lại lên bãi cát nhé.
+explanation_correct.en: Sea turtles live at sea. Mothers come ashore to lay eggs.
+explanation_correct.vi: Rùa biển sống ngoài biển. Chỉ rùa mẹ lên bờ để đẻ trứng.
+explanation_wrong.en: Sea turtles spend almost all their lives at sea.
+explanation_wrong.vi: Rùa biển sống gần như cả đời ngoài biển.
+feedback_true.en: Those turtles were mothers nesting, or new babies.
+feedback_true.vi: Những con rùa đó là rùa mẹ lên đẻ trứng, hoặc rùa con mới nở.
+> DOK 3: bắt lỗi một suy luận từ điều thấy được (thấy rùa trên bãi cát nên nghĩ rùa sống ở đó). Hình câu hỏi là điều Na thấy (rùa mẹ bò lên bãi cát), không phải bằng chứng bác lời Na.
+> `explanation_correct` đúng chữ `correction` của key ở `_topic.md` (năm và sáu từ EN), đứng một mình được.
+
+## Từ vựng
+
+### migrate
+id: aea35edc-aebd-4a2f-abae-dddab5fd4153
+tier: core
+term.en: migrate
+term.vi: di cư
+example.en: Humpback whales migrate between cold and warm seas.
+example.vi: Cá voi lưng gù di cư giữa biển lạnh và biển ấm.
+image.brief: Dùng lại hình `explore_migrate` (sơ đồ khung dọc, cắt riêng bản 4:3 cho thẻ từ).
+image.alt.en: Whales swimming from a cold sea to a warm sea
+image.alt.vi: Cá voi bơi từ biển lạnh tới biển ấm
+
+### journey
+id: 833b149d-f877-4fe0-b3db-a049c37dc8c4
+tier: core
+term.en: journey
+term.vi: hành trình
+example.en: A whale's journey can take many weeks.
+example.vi: Hành trình của cá voi có thể kéo dài nhiều tuần.
+image.brief: Dùng lại hình `tray_tail`. Từ khoá tìm ảnh (EN): humpback whale fluke cold water glacier
+image.alt.en: A whale tail rising from a cold, grey sea
+image.alt.vi: Đuôi cá voi nhô lên giữa biển lạnh, xám
+> [CẦN KIỂM] Chuyến di cư một chiều của cá voi lưng gù kéo dài khoảng một tới hai tháng.
+
+### nest
+id: 211891e6-726e-47b2-9574-45a444c10ebc
+tier: core
+term.en: nest
+term.vi: tổ
+example.en: A sea turtle digs her nest in the sand.
+example.vi: Rùa biển đào tổ trong cát.
+image.brief: Dùng lại hình `tray_nest`. Từ khoá tìm ảnh (EN): sea turtle nest eggs sand
+image.alt.en: Round white eggs in a hole in the sand
+image.alt.vi: Những quả trứng tròn trắng trong hố cát
+
+### humpback_whale
+id: 6d857fed-f7a6-48ba-8098-2d72fc21a327
+tier: extra
+term.en: humpback whale
+term.vi: cá voi lưng gù
+example.en: A humpback whale has very long flippers.
+example.vi: Cá voi lưng gù có đôi vây ngực rất dài.
+image.brief: Dùng lại hình `explore_humpback`. Từ khoá tìm ảnh (EN): humpback whale mother calf underwater NOAA
+image.alt.en: A big whale and a baby whale swimming
+image.alt.vi: Cá voi mẹ và cá voi con bơi cạnh nhau
+
+### hatch
+id: bf4a2510-9304-4718-906d-37c1b5cd8d1d
+tier: extra
+term.en: hatch
+term.vi: nở
+example.en: Baby turtles hatch from eggs in the sand.
+example.vi: Rùa con nở ra từ trứng trong cát.
+image.brief: Dùng lại hình `q4_hatch`. Từ khoá tìm ảnh (EN): sea turtle hatchlings emerging nest sand
+image.alt.en: Baby turtles climbing out of the sand
+image.alt.vi: Rùa con đang chui lên khỏi cát
+> Ba từ `core` (migrate, journey, nest), hai từ `extra`. Lệch gợi ý ticket: bỏ `extra` "sea turtle" (Explorer đã dạy, `_topic.md` không cần), thêm `extra` "hatch" cho câu q4. "Migrate" dạy lần đầu ở đây, #10 bài 4 dùng lại.
+
+## Thưởng
+
+### humpback_whale_card
+id: 1df076be-bcbb-41f8-a99f-8cb24f8fc8bb
+set: ocean
+rarity: common
+name.en: Humpback whale
+name.vi: Cá voi lưng gù
+tag.en: Long flippers
+tag.vi: Vây ngực dài
+fact.en: Its front flippers can be a third of its body.
+fact.vi: Đôi vây ngực của nó dài tới một phần ba thân mình.
+> [CẦN KIỂM] Vây ngực cá voi lưng gù dài tới khoảng một phần ba chiều dài thân, dài nhất trong các loài cá voi. Key không dùng `whale` (đã có ở bộ `breathing`, SK-066 Quyết định 6).
+image.brief: [ảnh] Cá voi lưng gù dưới nước, dang đôi vây ngực dài màu trắng, thấy rõ cả thân; khác `explore_humpback` (không có cá voi con) và khác ảnh cá voi nhảy của Explorer; ảnh NOAA phạm vi công cộng (đọc credit, số giấy phép không in trên ảnh); không người, không thuyền, không chữ. Từ khoá tìm ảnh (EN): humpback whale long pectoral fins underwater
+image.alt.en: A whale with very long white flippers
+image.alt.vi: Cá voi có đôi vây ngực trắng rất dài
+
+## Ghi chú cho hoạ sĩ
+
+- **Hình giấy cắt style E mới (một, SK-066):** `explore_migrate`, biển lạnh và biển ấm nối bằng dải đường đi, cá voi ở ba vị trí mờ dần, khung dọc. Không bản đồ, không đất liền thật, không mũi tên, không chữ, không số (SK-066 mục E). Từ `migrate` dùng lại.
+- **Ảnh mới cần tìm (mười):** `explore_humpback` (cá voi mẹ và con dưới nước), `tray_tail` (đuôi cá voi ở biển lạnh có núi tuyết), `tray_nest` (tổ trứng rùa), `tray_tracks` (vệt rùa bò), `q1_food` (đàn tôm tí hon), `q3_crab` (cua cát), `q4_hatch` (rùa con chui lên khỏi cát), `q4_mother` (rùa mẹ bò lên bãi), `w1_sand` (cát chụp gần), `humpback_whale_card`. Ảnh rùa đẻ trứng ban đêm có đèn chớp, có người cầm đèn, có người chạm rùa: loại (mục E).
+- **Dùng lại:** *Vỏ Trái Đất* `tray_deep_ocean`; bài 1 `tray_deep_mud`; bài 2 `explore_dried`, bài 3 `explore_wind`, bài 5 `q4_bright`, `explore_far_below`; *Hô hấp* `whale`; Explorer *Nơi sống trên Trái Đất* bài 5 `ocean`, `explore_open_sea`, `tray_sea_turtle`, `tray_dolphin`, `q3_ice`; Explorer *Sa mạc* `explore_sahara`; *Đất và nước trên Trái Đất* `tray_pond`; Explorer *Lớn lên* `tray_turtles`; Explorer *Sông và hồ* `explore_river`; Explorer *Bãi biển, đảo và vịnh* `explore_sandy`; Explorer *Hang động* `explore_cave`.
+- **Thẻ `order_sequence` (q4):** bốn ảnh cắt dọc khoảng 0,72 trên 1. `q4_to_sea` lấy ảnh ngang của Explorer: thêm `crop` ở file chọn ảnh bài này, không sửa mục gốc.
+- **Một câu, một kệ, một kiểu hình:** kệ Chơi và mọi câu Khởi động, Quiz là ảnh chụp. Hình giấy cắt duy nhất ở ô Học `explore_migrate` và từ `migrate`.
+- **Không dùng:** bản đồ, đường di cư vẽ trên bản đồ; thiết bị theo dõi gắn trên mai rùa hay lưng cá voi; thuyền xem cá voi; rùa nuôi, trạm cứu hộ; rùa con trong tay người, trong xô.
+- **Màu ô Học:** Thở bằng không khí `gi_dong`, Di cư `vang_hoe`, Cá voi lưng gù `cham`, Rùa biển `do_son`, Rùa con `nau_dat`. **Chơi:** Biển lạnh `cham`, Biển ấm `vang_hoe`, Bãi biển `nau_dat`, nhóm `limit` `do_son`.
+
+## Ghi chú cho dev
+
+- **Block và format:**
+  - Học: `explore_groups` (`explore`, năm nhóm), `word_list` (`new_words`, ba từ core: migrate, journey, nest).
+  - Chơi: `build_tray` (`tray`): ba chỗ, ba nhóm `required` (hai, một, hai món), một nhóm `limit` hai món, bảy món.
+  - Khởi động: `fill_blank_bank` (w1), `true_false` (w2 Đúng, w3 Đúng). DOK 1.
+  - Quiz: `single_choice` (q1, q5), `fill_blank_bank` (q2), `multi_choice` (q3, ba lựa chọn, một đúng), `order_sequence` (q4, bốn thẻ), `true_false` (q6 Sai, `speaker: na`, `misconception: sea_turtles_live_on_beach`). Năm format. DOK 1, 1, 2, 2, 2, 3.
+- **Tham chiếu:** `recall_from.lesson` trỏ `dai-duong/bien-sau-toi-tam` (bài 5), `ho-hap/moi-loai-tho-mot-kieu`, `dai-duong/day-bien-co-gi` (bài 1). Hình dùng lại trỏ bài 2 `explore_dried`, bài 3 `explore_wind` (key lấy từ bảng Hình dùng chung của `_topic.md`; bài đổi key thì sửa brief ở đây).
+- **Màn Chơi, ví dụ để kiểm:**
+  - chạm Biển có băng, Cá voi mẹ và cá voi con, Trứng trong tổ cát → `balanced`;
+  - chạm Đồi cát giữa sa mạc → `has_limited`;
+  - chạm Đuôi cá voi giữa biển lạnh, Biển có băng, Vết rùa bò → `missing.tray_warm_group` (khay đủ ba món); chạm Cá voi mẹ và cá voi con → `full`; bỏ một món biển lạnh, đặt Cá voi mẹ và cá voi con → `balanced`.
+- **Dòng điều kiện màn Chơi:** "Cần đủ Biển lạnh, Biển ấm, Bãi biển · Không: Không có trên hành trình".
+- **Số từ EN trên màn Học:** khoảng ba mươi chín (mục tiêu 9, hướng dẫn 3, năm nhãn 9, chữ dài nhất là ô Cá voi lưng gù 14 (hai câu sáu và tám từ), ô Từ mới 3). Quá ba mươi như #7 (SK-065 Quyết định PM 2); mỗi câu vẫn tối đa mười từ. Nếu PM muốn gần ba mươi: bỏ ô Thở bằng không khí, đưa câu nhắc lại vào ví dụ một ô Di cư (bớt hai từ nhãn); không gộp hai câu của ô Cá voi lưng gù vì gộp sẽ quá mười từ.
+- **Từ EN có thể ngoài Starters, Movers:** migrate, migration, journey, nest, hatch, humpback, calf, flippers, ashore, Antarctica, Alaska, Hawaii, Costa Rica, Australia. Nghe thử giọng EN "humpback", "Costa Rica"; giọng VI "lưng gù", "A-lát-xca", "Ha-oai", "Cô-xta Ri-ca", "Côn Đảo", "nước Úc".
+- **Giọng đọc:** chuỗi VI không chữ số, không ký hiệu, không dấu "—".
+- **Bộ thẻ:** `set: ocean`.

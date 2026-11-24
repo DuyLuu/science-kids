@@ -1,0 +1,447 @@
+{
+  "note": "SK-066 bài 7. Designer (agent, bài 5–8) chọn 23/11/2026, chờ Duy duyệt. Ảnh nguồn chỉ CC0, Public domain, CC BY, đã mở trang gốc. explore_zone, explore_safe là giấy cắt do designer bài 1–4 vẽ. q3_dumbo dùng lại explore_cold bài 5 (thay q3_anglerfish, phiên chính chốt 23/11).",
+  "images": {
+    "w1": {
+      "same_as": "tray.tray_turtle",
+      "lesson": "ho-hap/moi-loai-tho-mot-kieu"
+    },
+    "w1.w1_deep": {
+      "same_as": "q1.q1_cold_dark",
+      "lesson": "dai-duong/bien-sau-toi-tam"
+    },
+    "w1.w1_beach": {
+      "same_as": "q5.q5_here",
+      "lesson": "dai-duong/ca-voi-va-rua-bien-di-xa"
+    },
+    "w1.w1_reef": {
+      "same_as": "q1.q1_warm",
+      "lesson": "dai-duong/bien-sau-toi-tam"
+    },
+    "w2": {
+      "same_as": "tray_low_rocks",
+      "lesson": "dai-duong/song-va-thuy-trieu"
+    },
+    "w3": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Boulders_Beach,_South_Africa.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Boulders_Beach%2C_South_Africa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Boulders Beach, South Africa",
+      "author": "jeffgreenca",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0.0964,
+        "top": 0,
+        "width": 0.8072,
+        "height": 1
+      },
+      "note": "Chép mục nui-song-va-bien/bai-bien-dao-va-vinh learn.explore.explore_rocky (Explorer; same_as chỉ trỏ trong cùng nhóm tuổi). Crop ngang 1,6 cho hình câu Đúng/Sai."
+    },
+    "learn.explore.explore_tides": {
+      "same_as": "tray_low_rocks",
+      "lesson": "dai-duong/song-va-thuy-trieu"
+    },
+    "learn.explore.explore_zone": {
+      "own": {
+        "file": "content/images/own/dai-duong/bo-bien-va-vung-trieu.learn.explore.explore_zone.jpg",
+        "method": "drawn"
+      },
+      "title": "The same rocky shore, under water and then dry",
+      "note": "Giấy cắt style E (SK-066), designer bài 1–4 vẽ 23/11 (script design/illustrations/dai-duong/render.mjs, bộ mảnh sea.mjs); designer bài 5–8 nối mục own. Không mũi tên, chữ, số."
+    },
+    "learn.explore.explore_tough": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:King_Tides,_Oregon_-_Flickr_-_Bonnie_Moreland_(free_images).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/King_Tides%2C_Oregon_-_Flickr_-_Bonnie_Moreland_%28free_images%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Waves crashing onto dark rocks",
+      "author": "Bonnie Moreland from Oregon, United States",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:King_Tides,_Oregon_-_Flickr_-_Bonnie_Moreland_(free_images).jpg",
+      "crop": {
+        "left": 0.1164,
+        "top": 0,
+        "width": 0.5673,
+        "height": 1
+      },
+      "note": "Bonnie Moreland (PD, Flickr 'free images'), Shore Acres, Oregon: ảnh màu, sóng trắng đập vào tảng đá sẫm, trời xanh; crop 0,85:1 bỏ vách đá có lan can ở mép phải; không người, không thuyền. Không thấy rõ vẹm, hà (không tìm được ảnh màu có cả sóng lẫn vẹm, hà với giấy phép nhận được). Sửa lỗi 11 tester vòng 1 (ảnh cũ đen trắng)."
+    },
+    "learn.explore.explore_hold": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Pisaster_ochraceus_(9787123101).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/91/Pisaster_ochraceus_%289787123101%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Pisaster ochraceus (9787123101)",
+      "author": "NOAA Photo Library",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.1985,
+        "top": 0,
+        "width": 0.563,
+        "height": 1
+      },
+      "note": "NOAA Photo Library fish4613 (Dr. Dwayne Meadows, NOAA/NMFS; CC BY 2.0 theo Flickr NOAA), vùng Bodega Bay: hai con sao biển cam và tím bám chặt trên đá ướt có vỏ hà, ốc nhỏ; không tay người. Gốc 3320×2199 (tải bản 1280), crop 0,85:1 còn khoảng 721×848. Thay ảnh NPS 900×625 (quá nhỏ, Commons chặn tải bản gốc)."
+    },
+    "learn.explore.explore_pool": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Tidal_pool_at_San_Simeon_Point_with_purple_starfish_and_green_sea_anemones_(19590418240).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/63/Tidal_pool_at_San_Simeon_Point_with_purple_starfish_and_green_sea_anemones_%2819590418240%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "A rocky pool full of sea life",
+      "author": "NOAA Photo Library",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Tidal_pool_at_San_Simeon_Point_with_purple_starfish_and_green_sea_anemones_(19590418240).jpg",
+      "crop": {
+        "left": 0.2677,
+        "top": 0,
+        "width": 0.5647,
+        "height": 1
+      },
+      "note": "NOAA Photo Library amer0328 (Robert Schwemmer, NOAA ONMS; PD), San Simeon: vũng triều trong có sao biển tím, hải quỳ xanh; không người, không ốc mượn hồn (câu w1 bài 8 hỏi con vật đó). Crop 0,85:1."
+    },
+    "learn.explore.explore_safe": {
+      "own": {
+        "file": "content/images/own/dai-duong/bo-bien-va-vung-trieu.learn.explore.explore_safe.jpg",
+        "method": "drawn"
+      },
+      "title": "A grown-up and child looking at a tide pool",
+      "note": "Giấy cắt style E (SK-066), designer bài 1–4 vẽ 23/11 (script design/illustrations/dai-duong/render.mjs, bộ mảnh sea.mjs); designer bài 5–8 nối mục own. Không mũi tên, chữ, số."
+    },
+    "tray.tray_crab": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Crab_standing_in_rock_crevice_(Niue).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Crab_standing_in_rock_crevice_%28Niue%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Crab standing in rock crevice (Niue)",
+      "author": "Pseudopanax at English Wikipedia",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Crab_standing_in_rock_crevice_(Niue).jpg",
+      "crop": {
+        "left": 0.1397,
+        "top": 0,
+        "width": 0.6207,
+        "height": 1
+      },
+      "note": "Pseudopanax (PD), Niue: cua đá đứng trong khe đá; không người. Crop vuông."
+    },
+    "tray.tray_carp": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%D0%9A%D0%B0%D1%80%D0%BF.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/%D0%9A%D0%B0%D1%80%D0%BF.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "A carp swimming",
+      "author": "Роман АлексеевичЕ",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0.2488,
+        "top": 0,
+        "width": 0.5625,
+        "height": 1
+      },
+      "note": "Chép mục goi-ten-va-nhom-dong-vat/ca-va-luong-cu tray.tray_carp (Explorer; same_as chỉ trỏ trong cùng nhóm tuổi). Giữ crop vuông của mục gốc."
+    },
+    "tray.tray_starfish": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Pisaster_ochraceus_(2806825367).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/da/Pisaster_ochraceus_%282806825367%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Pisaster ochraceus (2806825367)",
+      "author": "Ed Bierman from CA, usa",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.165,
+        "top": 0,
+        "width": 0.67,
+        "height": 1
+      },
+      "note": "Ed Bierman (CC BY 2.0), Monterey: một con sao biển cam bám trên đá ướt giữa rong, nhìn từ trên, thấy đủ năm cánh. Crop vuông (kệ, q3 4:5, từ vựng cling)."
+    },
+    "tray.tray_mussels": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:California_Mussels_002.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/44/California_Mussels_002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "California Mussels 002",
+      "author": "Sharon Mollerus",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.1167,
+        "top": 0,
+        "width": 0.6667,
+        "height": 1
+      },
+      "note": "Sharon Mollerus (CC BY 2.0): cụm vẹm đen xanh khép vỏ, bám trên đá ở bờ biển California. Crop vuông. (Ảnh NOAA line7059 loại vì credit 'Courtesy of' người ngoài NOAA.)"
+    },
+    "tray.tray_hermit": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Pagurus_longicarpus_431566839.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/71/Pagurus_longicarpus_431566839.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Pagurus longicarpus 431566839",
+      "author": "Tyler Ekholm",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "crop": {
+        "left": 0,
+        "top": 0.0806,
+        "width": 1,
+        "height": 0.8389
+      },
+      "note": "Tyler Ekholm, iNaturalist (CC BY 4.0): ốc mượn hồn thu mình trong vỏ ốc trên cát dưới làn nước nông, chỉ ló càng, chân. Crop vuông."
+    },
+    "tray.tray_tadpoles": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Tadpoles-338633.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Tadpoles-338633.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Tadpoles-338633",
+      "author": "Huskyherz",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0.0219,
+        "top": 0.023,
+        "width": 0.8162,
+        "height": 0.924
+      },
+      "note": "Chép mục goi-ten-va-nhom-dong-vat/ca-va-luong-cu learn.explore.explore_tadpoles (Explorer; same_as chỉ trỏ trong cùng nhóm tuổi). Giữ crop của mục gốc (cả nhóm nòng nọc)."
+    },
+    "tray.tray_snail": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Tegula_eiseni-basal.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Tegula_eiseni-basal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Tegula eiseni-basal",
+      "author": "peterwchen",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "crop": {
+        "left": 0.125,
+        "top": 0,
+        "width": 0.75,
+        "height": 1
+      },
+      "note": "peterwchen, iNaturalist (CC BY 4.0), vũng triều Point Loma: ốc tegula lật ngửa, nắp miệng vỏ (vảy miệng) đóng kín. Không phải ốc nằm trên đá khô như brief (không có ảnh hợp lệ rõ nắp hơn). Crop vuông."
+    },
+    "tray.tray_barnacles": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Acorn_Barnacles_(a536691ceef1440ea0e9dd8b7b034417).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Acorn_Barnacles_%28a536691ceef1440ea0e9dd8b7b034417%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Acorn Barnacles",
+      "author": "NPS",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Acorn_Barnacles_(a536691ceef1440ea0e9dd8b7b034417).jpg",
+      "crop": {
+        "left": 0.125,
+        "top": 0,
+        "width": 0.75,
+        "height": 1
+      },
+      "note": "NPS (PD): cận cảnh nhiều con hà trên đá ở bờ biển; không người, không tàu. Crop vuông."
+    },
+    "q1": {
+      "same_as": "learn.explore.explore_tough"
+    },
+    "q1.q1_swim": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Oligocottus_maculosus_317361085.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Oligocottus_maculosus_317361085.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Oligocottus maculosus 317361085",
+      "author": "Guerric Haché",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0,
+        "top": 0.2333,
+        "width": 1,
+        "height": 0.5333
+      },
+      "note": "Guerric Haché, iNaturalist (CC0): cá bống vũng triều (tidepool sculpin) giữa đá cuội trong nước trong. Crop 5:2."
+    },
+    "q1.q1_cling": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Pisaster_ochraceus,_Purple_Sea_Star_(8dc9a97e-a715-e773-e385-ab0d8b7699c3).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/df/Pisaster_ochraceus%2C_Purple_Sea_Star_%288dc9a97e-a715-e773-e385-ab0d8b7699c3%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "A starfish holding on to a wet rock",
+      "author": "NPS photo",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Pisaster_ochraceus,_Purple_Sea_Star_(8dc9a97e-a715-e773-e385-ab0d8b7699c3).jpg",
+      "crop": {
+        "left": 0,
+        "top": 0.2336,
+        "width": 1,
+        "height": 0.5328
+      },
+      "note": "NPS (PD): sao biển tím lớn bám trên đá cuội ướt. Ảnh khác tray_starfish vì con sao biển cam của tray_starfish bị cắt mất cánh ở khung 5:2; ảnh này dùng cho thẻ ba lựa chọn q1, q5 và w1 bài 8."
+    },
+    "q1.q1_float": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Lines_of_sargassum_Sargasso_Sea.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Lines_of_sargassum_Sargasso_Sea.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Loose seaweed floating on the water",
+      "author": "Unknown author",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Lines_of_sargassum_Sargasso_Sea.jpg",
+      "crop": {
+        "left": 0,
+        "top": 0.55,
+        "width": 1,
+        "height": 0.3
+      },
+      "note": "NOAA Ocean Explorer (PD): dải rong mơ (sargassum) đứt rời nổi trên mặt biển xanh, chụp từ tàu (không thấy tàu). Ảnh 600×800, crop 5:2 chỉ còn 600×240 px: mềm."
+    },
+    "q2": {
+      "same_as": "tray_low_tide",
+      "lesson": "dai-duong/song-va-thuy-trieu"
+    },
+    "q2.q2_nest": {
+      "same_as": "tray.tray_nest",
+      "lesson": "dai-duong/ca-voi-va-rua-bien-di-xa"
+    },
+    "q2.q2_shell": {
+      "same_as": "tray.tray_snail"
+    },
+    "q2.q2_fin": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Selawik_River_sheefish_(8027389073).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Selawik_River_sheefish_%288027389073%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "A fish's fin spread open",
+      "author": "USFWSAlaska",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Selawik_River_sheefish_(8027389073).jpg",
+      "crop": {
+        "left": 0.2688,
+        "top": 0.245,
+        "width": 0.5625,
+        "height": 0.75
+      },
+      "note": "USFWS Alaska (Katrina Mueller, PD): cận cảnh vây lưng xoè của cá sheefish dưới nước, thấy rõ tia vây; cá nước ngọt (thẻ từ chỉ cần 'vây'). Crop vuông."
+    },
+    "q3": {
+      "same_as": "tray.tray_mussels"
+    },
+    "q3.q3_starfish": {
+      "same_as": "tray.tray_starfish"
+    },
+    "q3.q3_dumbo": {
+      "same_as": "learn.explore.explore_cold",
+      "lesson": "dai-duong/bien-sau-toi-tam"
+    },
+    "q3.q3_anemone": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Anthopleura_xanthogrammica_(giant_green_anemone)_(tidal_pool_at_Yaquina_Head,_Oregon,_USA)_7.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Anthopleura_xanthogrammica_%28giant_green_anemone%29_%28tidal_pool_at_Yaquina_Head%2C_Oregon%2C_USA%29_7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Anthopleura xanthogrammica (giant green anemone) (tidal pool at Yaquina Head, Oregon, USA) 7",
+      "author": "James St. John",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.2343,
+        "top": 0,
+        "width": 0.5313,
+        "height": 1
+      },
+      "note": "James St. John (CC BY 2.0), Yaquina Head: một con hải quỳ xanh lá xoè tua trong vũng triều, chụp từ trên; không cá hề. Crop 4:5."
+    },
+    "q3.q3_hermit": {
+      "same_as": "tray.tray_hermit"
+    },
+    "q4": {
+      "same_as": "tray_low_rocks",
+      "lesson": "dai-duong/song-va-thuy-trieu"
+    },
+    "q4.q4_top": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Pink_granite_boulder_shore,_surf_and_open_sea_at_Ringing_Beach,_Black_Brook_Cove,_Cape_Breton_Highlands_National_Park,_Nova_Scotia.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/86/Pink_granite_boulder_shore%2C_surf_and_open_sea_at_Ringing_Beach%2C_Black_Brook_Cove%2C_Cape_Breton_Highlands_National_Park%2C_Nova_Scotia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "The bare, sunny top of a rock",
+      "author": "Z3lvs",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0,
+        "top": 0.4567,
+        "width": 1,
+        "height": 0.5433
+      },
+      "note": "Z3lvs (CC0), Cape Breton: đá granit hồng khô dưới nắng ở bờ biển, không con vật. Crop 5:2 phần đá phía trước."
+    },
+    "q4.q4_crack": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Crab_standing_in_rock_crevice_(Niue).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Crab_standing_in_rock_crevice_%28Niue%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "A crab peeking out of a rock crack",
+      "author": "Pseudopanax at English Wikipedia",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Crab_standing_in_rock_crevice_(Niue).jpg",
+      "crop": {
+        "left": 0,
+        "top": 0.1778,
+        "width": 1,
+        "height": 0.6444
+      },
+      "note": "Cùng ảnh tray_crab, crop 5:2 (q4, q5)."
+    },
+    "q4.q4_sand": {
+      "same_as": "q5.q5_here",
+      "lesson": "dai-duong/ca-voi-va-rua-bien-di-xa"
+    },
+    "q5": {
+      "same_as": "w3"
+    },
+    "q5.q5_crab": {
+      "same_as": "q4.q4_crack"
+    },
+    "q5.q5_snail": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Tegula_eiseni-basal.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Tegula_eiseni-basal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Tegula eiseni-basal",
+      "author": "peterwchen",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "crop": {
+        "left": 0,
+        "top": 0.1533,
+        "width": 1,
+        "height": 0.5333
+      },
+      "note": "Cùng ảnh tray_snail, crop 5:2 quanh nắp vỏ."
+    },
+    "q5.q5_starfish": {
+      "same_as": "q1.q1_cling"
+    },
+    "q6": {
+      "same_as": "learn.explore.explore_pool"
+    },
+    "vocab.shore": {
+      "same_as": "tray_low_rocks",
+      "lesson": "dai-duong/song-va-thuy-trieu"
+    },
+    "vocab.tide_pool": {
+      "same_as": "learn.explore.explore_pool"
+    },
+    "vocab.shell": {
+      "same_as": "tray.tray_snail"
+    },
+    "vocab.cling": {
+      "same_as": "tray.tray_starfish"
+    },
+    "vocab.hermit_crab": {
+      "same_as": "tray.tray_hermit"
+    },
+    "vocab.barnacle": {
+      "same_as": "tray.tray_barnacles"
+    },
+    "reward.hermit_crab_card": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hermit_Crab_(Pagurus_samuelis)_(3108615732).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/88/Hermit_Crab_%28Pagurus_samuelis%29_%283108615732%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Hermit Crab (Pagurus samuelis) (3108615732)",
+      "author": "Jerry Kirkhart from Los Osos, Calif.",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.1187,
+        "top": 0,
+        "width": 0.6626,
+        "height": 1
+      },
+      "note": "Jerry Kirkhart (CC BY 2.0), California: ốc mượn hồn trong vỏ ốc nón, ló càng và chân bò trên đá; khác con ở tray_hermit. Crop vuông."
+    }
+  }
+}

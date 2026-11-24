@@ -1,6 +1,6 @@
 # SK-065 · Soạn Discoverer #7 *Hệ Mặt Trời* (The Solar System, 8 bài); kèm lượt sửa nhỏ #5 bài 2, #6 bài 14
 
-Trạng thái: review (23/11: PM nghiệm thu 30/31 tiêu chí, chờ Duy review và commit; xem "Nghiệm thu PM" cuối ticket) · Ngày: 2026-11-23 · Phụ trách: content-editor (`_topic.md`, 8 bài, sửa TEMPLATE, #6 bài 14) · designer (ảnh, hình giấy cắt, ảnh mây #5 bài 2) · phiên chính (danh mục, chạy lệnh `content-cli`, chạy thử) · ios-dev (test đếm, khoá bộ thẻ mới) · Tester: tester
+Trạng thái: done (23/11: Duy commit `edcae64` và chọn "Commit, làm #8". Trước đó PM nghiệm thu 30/31 tiêu chí, xem "Nghiệm thu PM" cuối ticket. Còn mở không thuộc ticket: `[CẦN KIỂM]`, clip VI, mở #5 bài 2 trên máy, theo dõi ở `docs/tasks.md` mục 5; dọn nhỏ mục 3 và lượt `chk.py`, `ban.py` chuyển sang SK-066 mục F, J) · Ngày: 2026-11-23 · Phụ trách: content-editor (`_topic.md`, 8 bài, sửa TEMPLATE, #6 bài 14) · designer (ảnh, hình giấy cắt, ảnh mây #5 bài 2) · phiên chính (danh mục, chạy lệnh `content-cli`, chạy thử) · ios-dev (test đếm, khoá bộ thẻ mới) · Tester: tester
 Nguồn:
 - Duy 22/11: "làm đi, ko cần confirm thêm"; Duy 23/11, sau khi commit SK-062, SK-063, SK-064 (`2a13db4`): "ok làm tiếp đi". Chế độ auto: câu còn mở PM chốt theo khuyến nghị, ghi ở "Quyết định đã ghi".
 - `content/syllabus.json` key `new-solar-system` (#7, 8 bài, `earth_sky`, `level: 3` tạm, `source.kind: new`).
@@ -1335,7 +1335,7 @@ Phần chưa qua script của tester: chữ mới chưa chạy `chk.py` và `ban
    - app: các file test và `Localizable.xcstrings` trong `apps/ios/`;
    - tài liệu: `docs/`, `syllabus.md`, `prd.md`, `technical-plan.md`.
    - `variants.json` đổi vì `tts` VI thêm mục cho các câu VI mới của #7; ví dụ dòng 7393 "Diêm Vương còn nhỏ hơn cả Mặt Trăng.", dòng 34382 "…nằm ở Na-mi-bi-a".
-8. **Đề xuất chủ đề kế: Discoverer #8 *Đại dương*** (`new-oceans`, 8 bài, mạch Trái Đất & bầu trời). PM mở SK-066 khi Duy nói làm tiếp; theo chế độ auto thì mở ngay sau khi Duy commit SK-065.
+8. **Đề xuất chủ đề kế: Discoverer #8 *Đại dương*** (`new-oceans`, 8 bài, mạch Trái Đất & bầu trời). PM mở SK-066 khi Duy nói làm tiếp; theo chế độ auto thì mở ngay sau khi Duy commit SK-065. *(23/11: đã mở [SK-066](SK-066-discoverer-8-oceans.md); câu thuỷ triều chốt ở Quyết định 3 của SK-066.)*
    - Tám bài theo [bản rà 20/11](../discoverer-review-2026-11-20.md) mục 7:
      1. Đáy biển có gì: thềm, vực sâu, núi ngầm
      2. Vì sao nước biển mặn?

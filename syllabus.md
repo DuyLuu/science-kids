@@ -2,6 +2,10 @@
 
 > Bản copy để review từ artifact tab "Syllabus & nội dung" (https://claude.ai/artifact/LvMccnKLBikQZFfJYuX2fe).
 > **File này là nguồn review chính — sửa trực tiếp ở đây; khi plan chốt sẽ publish lại artifact.**
+> **24/11/2026 (lượt 2): Discoverer #9 *Nước đổi dạng* soạn xong, chờ Duy review ([SK-067](docs/backlog/SK-067-discoverer-9-states-of-water.md)).** Discoverer có 60 bài đã soạn trên 97 bài; 124 bài trong cả app có `lesson_id`. Sửa mục 0, 4.
+>
+> **24/11/2026: Discoverer #8 *Đại dương* soạn xong, chờ Duy review ([SK-066](docs/backlog/SK-066-discoverer-8-oceans.md)).** Discoverer có 53 bài đã soạn trên 97 bài; 117 bài trong cả app có `lesson_id`. Sửa mục 0, 4.
+>
 > **23/11/2026: Discoverer #7 *Hệ Mặt Trời* soạn xong, chờ Duy review ([SK-065](docs/backlog/SK-065-discoverer-7-solar-system.md)).** Discoverer có 45 bài đã soạn trên 97 bài; 109 bài trong cả app có `lesson_id`. Sửa mục 0, 4.
 >
 > **22/11/2026 (lượt 2): đợt sửa Discoverer làm xong, chờ Duy review.** Danh mục mới đã vào `content/syllabus.json` ([SK-062](docs/backlog/SK-062-discoverer-catalog-2026-11-20.md)): 40 chủ đề, 317 bài. Sáu chủ đề pilot đã sửa xong ([SK-063](docs/backlog/SK-063-discoverer-pilot-generic-fixes.md)): 37 bài chơi được trong app. Duy chốt theo PM: chặng bản đồ chia đều tối đa 5 chủ đề, cả ba nhóm ([SK-064](docs/backlog/SK-064-journey-stages-even-split.md)); bài mẫu chuẩn chất lượng là *Đất và nước trên Trái Đất*. Sửa mục 0, 4, 8.
@@ -66,6 +70,8 @@ Sườn là khung Year 1–6 của Oak, gom thành **3 nhóm tuổi**. Mỗi uni
 - *22/11 (lượt 2), SK-062, SK-063, SK-064 làm xong (chờ Duy review):* `content/syllabus.json` là **40 chủ đề, 317 bài** (`validate` 0 lỗi, 101 bài có `lesson_id`). Discoverer #1–#6 đủ **37 bài** đã sửa, chơi được; #7–#14 (60 bài) chưa soạn. Bản đồ chia chặng đều, tối đa 5 chủ đề một chặng, không theo năm Oak (Duy chốt theo PM): Explorer 2 chặng, Discoverer 3, Scientist 4.
 - *23/11, Duy commit SK-062, SK-063, SK-064 (`2a13db4`) và nói "ok làm tiếp đi":* mở [SK-065](docs/backlog/SK-065-discoverer-7-solar-system.md) soạn Discoverer #7 *Hệ Mặt Trời* (8 bài). PM chốt theo chế độ auto: bài 7 đổi tên EN thành *Comets, meteorites and shooting stars*; hình vẽ mới từ #7 là giấy cắt style E, không mũi tên. Số đếm danh mục không đổi (40 / 317).
 - *23/11 (lượt 2), SK-065 làm xong (chờ Duy review):* #7 *Hệ Mặt Trời* đã soạn 8 bài, chơi được trong app, `level` 4. `validate` 0 lỗi, **109 bài có `lesson_id`**. Discoverer có **45 bài đã soạn** (#1–#7), 52 bài chưa soạn (#8–#14). Pilot vẫn là 37 bài của #1–#6; #7 nằm ngoài pilot.
+- *24/11, SK-066 làm xong (chờ Duy review; Duy commit SK-065 23/11, `edcae64`):* #8 *Đại dương* đã soạn 8 bài, chơi được trong app, `level` 3 (danh mục ghi 2 tạm, đổi theo `_topic.md`). `validate` 0 lỗi, **117 bài có `lesson_id`**. Discoverer có **53 bài đã soạn** (#1–#8), 44 bài chưa soạn (#9–#14). Pilot vẫn là 37 bài của #1–#6.
+- *24/11 (lượt 2), SK-067 làm xong (chờ Duy review):* #9 *Nước đổi dạng* đã soạn 7 bài, chơi được trong app, `level` 4. `validate` 0 lỗi, **124 bài có `lesson_id`**. Discoverer có **60 bài đã soạn** (#1–#9), 37 bài chưa soạn (#10–#14). Ghi chép Oak ở `docs/oak/introduction-to-states-of-matter-and-changing-states.md`.
 
 ## 1. Ba nhóm tuổi & format bài học
 
@@ -195,16 +201,16 @@ Bản 17/11 có 12 chủ đề, 79 bài. Bỏ các chủ đề *Vật liệu qua
 | 4 | Não bộ và giác quan | The brain and senses | Mới | Con người & sức khoẻ | 4 | Đã soạn, **đã sửa xong 22/11**: bài 4 thay bằng *Giác quan của con vật*; bài 1 câu q5 đổi mũ bảo hiểm sang quả dừa (SK-063) |
 | 5 | Thời tiết và thiên tai *(20/11: bỏ "ở Việt Nam")* | Weather and natural hazards | Mới | Trái Đất & bầu trời | 5 | Đã soạn, **đã sửa xong 22/11**: bài 2, 5 thay (*Giông, sấm và sét*, *Sạt lở đất và lũ quét*), bài 3 sửa thành *Bão sinh ra thế nào?*, bài 4 thêm ví dụ thế giới (SK-063) |
 | 6 | Đá và đất | Rocks and soils | Oak Y3 #1 | Trái Đất & bầu trời | 14 | Đã soạn, **đã sửa xong 22/11**: thứ tự mới và 5 bài lưu kho (SK-062); 4 bài mới (4, 12, 13, 14), bài 7 gộp bài 8 + 9 cũ, sửa bài 1, 3, 9, 10, bài 6 thêm ví dụ thế giới (SK-063). Ngoại lệ trần 10 bài, Duy chốt 20/11 |
-| 7 | Hệ Mặt Trời | The Solar System | **Mới** (vũ trụ mức 2) | Trái Đất & bầu trời | 8 | **Đã soạn 23/11**, chờ Duy review ([SK-065](docs/backlog/SK-065-discoverer-7-solar-system.md)): 8 bài chơi được; `level` 4; bài 7 tên EN *Comets, meteorites and shooting stars*; hình vẽ mới là giấy cắt style E, không mũi tên |
-| 8 | Đại dương | Oceans | **Mới** | Trái Đất & bầu trời | 8 | |
-| 9 | Nước đổi dạng: rắn, lỏng, khí *(22/11: từ #10 lên #9)* | Water changes: solid, liquid, gas | #13 cũ, rút gọn | Chất & vật liệu | 7 | |
+| 7 | Hệ Mặt Trời | The Solar System | **Mới** (vũ trụ mức 2) | Trái Đất & bầu trời | 8 | **Đã soạn 23/11**, Duy commit 23/11 (`edcae64`, [SK-065](docs/backlog/SK-065-discoverer-7-solar-system.md)): 8 bài chơi được; `level` 4; bài 7 tên EN *Comets, meteorites and shooting stars*; hình vẽ mới là giấy cắt style E, không mũi tên |
+| 8 | Đại dương | Oceans | **Mới** | Trái Đất & bầu trời | 8 | Xong, chờ Duy review ([SK-066](docs/backlog/SK-066-discoverer-8-oceans.md), 24/11): thư mục `dai-duong`, `level` 3; thuỷ triều ở mức biết, ô nhiễm để #14; bộ thẻ `ocean` |
+| 9 | Nước đổi dạng: rắn, lỏng, khí *(22/11: từ #10 lên #9)* | Water changes: solid, liquid, gas | #13 cũ, rút gọn | Chất & vật liệu | 7 | Xong, chờ Duy review ([SK-067](docs/backlog/SK-067-discoverer-9-states-of-water.md), 24/11): thư mục `nuoc-doi-dang`, `level` 4; 16 lesson Oak gom vào 7 bài (lộ trình 20/11); bộ thẻ `water_states` |
 | 10 | Sông, hồ và vòng tuần hoàn nước *(22/11: từ #9 xuống #10)* | Rivers, lakes and the water cycle | **Mới** | Trái Đất & bầu trời | 7 | |
 | 11 | Cây sống thế nào? | How plants live | #10 cũ + phần cây của Scientist #7 cũ; *(22/11)* bài 4, 7, 9 đổi góc vì trùng Explorer | Thực vật & động vật | 9 | |
 | 12 | Ánh sáng, bóng và cầu vồng | Light, shadows and rainbows | #11 cũ + Scientist #15 cũ | Năng lượng & lực | 8 | |
 | 13 | Âm thanh quanh ta | Sounds in nature | #15 cũ, rút gọn | Năng lượng & lực | 7 | |
 | 14 | Bảo vệ thiên nhiên | Caring for nature | #16 + #17 cũ; *(20/11)* sáu bài về việc con người làm gộp còn ba; *(22/11)* bài 1, 2 đổi góc thành *Lưới thức ăn*, *Săn mồi và cân bằng tự nhiên* | Sinh vật & môi trường | 6 | |
 
-Tổng: **97 bài**. *(23/11, SK-065)* **45 bài đã soạn**: 37 bài của #1–#6 (sửa xong 22/11; SK-063: 29 bài giữ hoặc sửa, 8 bài soạn mới; 9 bài lưu kho ở SK-062) và 8 bài của #7. Còn 52 bài #8–#14 chưa soạn. *(Trước 23/11: 37 đã soạn, 60 chưa soạn.)* Bản rà 18/11 có 101 bài: #6 15 → 14 (gộp bài 8 và 9, bỏ *Mary Anning*, thêm *Vỏ Trái Đất*), #14 9 → 6; 101 − 1 − 3 = 97. Bản 17/11 có 17 chủ đề, 155 bài.
+Tổng: **97 bài**. *(24/11, SK-067)* **60 bài đã soạn**: 37 bài của #1–#6 (sửa xong 22/11; SK-063: 29 bài giữ hoặc sửa, 8 bài soạn mới; 9 bài lưu kho ở SK-062), 8 bài của #7, 8 bài của #8 và 7 bài của #9. Còn 37 bài #10–#14 chưa soạn. *(24/11 lượt 1, SK-066: 53 đã soạn, 44 chưa soạn.)* *(23/11, SK-065: 45 đã soạn, 52 chưa soạn. Trước 23/11: 37 đã soạn, 60 chưa soạn.)* Bản rà 18/11 có 101 bài: #6 15 → 14 (gộp bài 8 và 9, bỏ *Mary Anning*, thêm *Vỏ Trái Đất*), #14 9 → 6; 101 − 1 − 3 = 97. Bản 17/11 có 17 chủ đề, 155 bài.
 
 *Ghi chú 19/11 (SK-061; Duy bỏ *Nước quanh em* khỏi Explorer, "phần này sẽ được đào sâu ở Discover"):* khi soạn, Discoverer nhận lại ý của Explorer #10 cũ. Các đề xuất dưới đây là của PM; Duy chốt 20/11 cùng lộ trình Discoverer, và chốt "Nổi hay chìm" ngày 22/11. Số chủ đề dưới đây là số mới từ 22/11 (#9 và #10 đổi chỗ):
 - **#10 *Sông, hồ và vòng tuần hoàn nước*** đào sâu ý nước. Nước ở đâu quanh em: bài 1, 4, 5. Mưa: bài 6. Suối chảy ra sông, ra biển: bài 1. *(20/11)* Ý giữ nước sạch, ô nhiễm sông gộp về #14 bài 4; #10 bài 7 thành *Sinh vật ở sông và hồ*. *(20/11, Duy chốt)* **An toàn gần nước** là ô "Cùng người lớn" ở #10 bài 2 (thác) và bài 4 (hồ), không thành bài riêng (tiêu chí G3).

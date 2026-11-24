@@ -75,6 +75,8 @@ import Testing
     /// lessons written before keep their ids in their new slots (7 is the merged fossil lesson, the
     /// old 8). SK-063 (22/11) wrote 4 and 12–14: every lesson of Discoverer #1–#6 has its id now
     /// (37 lessons). SK-065 (23/11) wrote #7 *Hệ Mặt Trời*: 8 lessons, all with ids (45 for #1–#7).
+    /// SK-066 (23/11) wrote #8 *Đại dương*: 8 lessons, all with ids (53 for #1–#8, 117 in the syllabus).
+    /// SK-067 (24/11) wrote #9 *Nước đổi dạng*: 7 lessons, all with ids (60 for #1–#9, 124 in the syllabus).
     /// Ăn uống lành mạnh left the syllabus: no slot points at its ids.
     @Test func rocksAndSoilsCarriesTheWrittenLessons() throws {
         let topics = try Self.syllabus().topics(for: .discoverer)
@@ -110,6 +112,31 @@ import Testing
         #expect(solar.lessons.allSatisfy { $0.lessonId != nil }, "every lesson of #7 has its id")
         #expect(solar.lessons.first { $0.number == 7 }?.title.en == "Comets, meteorites and shooting stars")
         #expect(topics.prefix(7).flatMap(\.lessons).compactMap(\.lessonId).count == 45)
+        // SK-066: #8 Đại dương, its topic id and its 8 lesson ids.
+        let oceans = try #require(topics.first { $0.number == 8 })
+        #expect(oceans.key == "new-oceans")
+        #expect(oceans.topicId == UUID(uuidString: "00724845-f14f-4b50-b099-a7d205759f65"))
+        #expect(oceans.title.vi == "Đại dương")
+        #expect(oceans.lessons.count == 8)
+        #expect(oceans.lessons.allSatisfy { $0.lessonId != nil }, "every lesson of #8 has its id")
+        #expect(oceans.lessons.first { $0.number == 1 }?.lessonId == UUID(uuidString: "ebe16024-eda6-4f58-a605-d68fc5a3241f"))
+        #expect(topics.prefix(8).flatMap(\.lessons).compactMap(\.lessonId).count == 53)
+        // SK-067: #9 Nước đổi dạng, its topic id and its 7 lesson ids.
+        let water = try #require(topics.first { $0.number == 9 })
+        #expect(water.key == "introduction-to-states-of-matter-and-changing-states")
+        #expect(water.topicId == UUID(uuidString: "34e5a4cd-bb21-403e-8de1-02d784cfc8c4"))
+        #expect(water.lessons.count == 7)
+        let waterIds = [
+            "1b18ff89-402d-4a09-b34e-4f9511d9a643", "e4db198a-ee3b-4a77-8705-a0415c313ae8",
+            "cacff4cb-7d8e-465a-bef0-5e8a5837d2de", "6e6f9a4c-4315-4cec-81a7-7ae4b9ebc40e",
+            "1f550f2c-c648-49c3-bcc4-f0169128d317", "79d4c1f8-1c91-48ba-99d1-0aef99869e94",
+            "1bb31921-1b65-4e56-93a3-edfbc21f55dc",
+        ].map { UUID(uuidString: $0) }
+        #expect(water.lessons.map(\.lessonId) == waterIds, "every lesson of #9 has its id, in order")
+        #expect(water.lessons.first { $0.number == 3 }?.title.en == "Melting and freezing")
+        #expect(topics.prefix(9).flatMap(\.lessons).compactMap(\.lessonId).count == 60)
+        #expect(topics.dropFirst(9).allSatisfy { $0.lessons.allSatisfy { $0.lessonId == nil } }, "#10–#14 not written yet")
+        #expect(try Self.syllabus().groups.flatMap(\.topics).flatMap(\.lessons).compactMap(\.lessonId).count == 124, "64 Explorer + 60 Discoverer")
         // Ăn uống lành mạnh (topic d3a514ef…, lessons 4b11eb40…, 23603940…) is archived (SK-062).
         let gone = ["d3a514ef-02cd-4386-a358-f01e425a10f8", "4b11eb40-9a47-4e5e-b4b5-bea60264ded3", "23603940-87a2-435b-bf7d-c6c18f79e349"]
             .compactMap { UUID(uuidString: $0) }

@@ -1,0 +1,335 @@
+{
+  "note": "SK-067 (designer 24/11). Discoverer #9 Nước đổi dạng. Ảnh chỉ CC0, Public domain, PDM, CC BY (ghi công), đã mở trang gốc; ảnh cơ quan Mỹ đọc dòng credit (NPS Alaska Region trên Flickr là CC BY 2.0). Hình giấy cắt style E ở content/images/own/nuoc-doi-dang/ (script design/illustrations/nuoc-doi-dang/render.mjs, samples.mjs).",
+  "images": {
+    "w1": {
+      "same_as": "tray.tray_dew_grass",
+      "lesson": "nuoc-doi-dang/suong-may-va-giot-nuoc"
+    },
+    "w2": {
+      "same_as": "tray.tray_sand",
+      "lesson": "nuoc-doi-dang/the-ran-long-va-khi"
+    },
+    "w3": {
+      "same_as": "tray.tray_frozen_puddle",
+      "lesson": "nuoc-doi-dang/bang-tan-nuoc-dong-bang"
+    },
+    "learn.explore.explore_frozen": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Corp2458_-_Flickr_-_NOAA_Photo_Library.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/30/Corp2458_-_Flickr_-_NOAA_Photo_Library.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Corp2458 - Flickr - NOAA Photo Library",
+      "author": "Michael Van Woert, NOAA NESDIS, ORA.",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Corp2458_-_Flickr_-_NOAA_Photo_Library.jpg",
+      "crop": {
+        "left": 0.0,
+        "top": 0.1123,
+        "width": 1.0,
+        "height": 0.7753
+      },
+      "note": "Michael Van Woert, NOAA NESDIS (NOAA Photo Library, PD), biển Ross: một chim cánh cụt A-đê-li đi trên mặt băng biển phủ tuyết trải tới chân trời; khung dọc sẵn; không người. Vòng 3 (tester vòng 2, phiên chính 24/11): thay ảnh Gentoo Penguins of Danco Island."
+    },
+    "learn.explore.explore_all_year": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Glacier_National_Park_Shooting_Star_4283.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Glacier_National_Park_Shooting_Star_4283.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Glacier National Park Shooting Star 4283",
+      "author": "National Park Service Digital Image Archives",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Glacier_National_Park_Shooting_Star_4283.jpg",
+      "crop": {
+        "left": 0.1667,
+        "top": 0.0,
+        "width": 0.5666,
+        "height": 1.0
+      },
+      "note": "NPS Digital Image Archives (PD), Vườn quốc gia Glacier: hoa dại mùa hè ở tiền cảnh, đỉnh núi còn tuyết và băng phía sau; không người, nhà."
+    },
+    "learn.explore.explore_glacier": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Glacier_Bay_National_Park_Aerial_Survey_La_Perouse_Glacier-Alaska.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Glacier_Bay_National_Park_Aerial_Survey_La_Perouse_Glacier-Alaska.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Glacier Bay National Park Aerial Survey La Perouse Glacier-Alaska",
+      "author": "Forest Service Alaska Region, USDA",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0.1812,
+        "top": 0.0,
+        "width": 0.6375,
+        "height": 1.0
+      },
+      "note": "USDA Forest Service, Alaska Region (CC0): sông băng La Perouse chảy giữa hai sườn núi, thấy rõ dòng băng có vệt, chụp từ máy bay; không người, công trình (cánh máy bay không lọt khung)."
+    },
+    "learn.explore.explore_iceberg": {
+      "own": {
+        "file": "content/images/own/nuoc-doi-dang/bang-o-hai-cuc-va-tren-nui-cao.learn.explore.explore_iceberg.jpg",
+        "method": "drawn"
+      },
+      "title": "An iceberg cut away to show it under water",
+      "note": "Giấy cắt style E (SK-067), designer vẽ 24/11 (design/illustrations/nuoc-doi-dang/render.mjs, samples.mjs)."
+    },
+    "learn.explore.explore_melting_faster": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Meltwater_at_the_terminus_of_the_Athabasca_Glacier,_Jasper_National_Park,_Alberta,_Canada.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/77/Meltwater_at_the_terminus_of_the_Athabasca_Glacier%2C_Jasper_National_Park%2C_Alberta%2C_Canada.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Meltwater at the terminus of the Athabasca Glacier, Jasper National Park, Alberta, Canada",
+      "author": "Ethan Sahagun",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "crop": {
+        "left": 0.2085,
+        "top": 0.0,
+        "width": 0.5829,
+        "height": 1.0
+      },
+      "note": "Ethan Sahagun (CC BY 4.0): chân sông băng Athabasca, dòng nước băng tan xám đục chảy ra giữa bãi đá cuội, núi tuyết phía sau; không người, biển báo, cột mốc năm."
+    },
+    "tray.tray_penguins": {
+      "same_as": "learn.explore.explore_poles",
+      "lesson": "nuoc-doi-dang/bang-tan-nuoc-dong-bang"
+    },
+    "tray.tray_rice": {
+      "same_as": "q2.q2_rice",
+      "lesson": "khung-long/trai-dat-rat-lau-ve-truoc"
+    },
+    "tray.tray_himalaya": {
+      "same_as": "tray.tray_himalaya",
+      "lesson": "da-va-dat/vo-trai-dat"
+    },
+    "tray.tray_sea_ice": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Arctic_ice.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/68/Arctic_ice.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Arctic ice",
+      "author": "Patrick Kelley",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.1676,
+        "top": 0.0,
+        "width": 0.6647,
+        "height": 1.0
+      },
+      "note": "Chép mục noi-song-tren-trai-dat/bac-cuc q3.q3_ice (explorer), cắt riêng cho kệ 1:1."
+    },
+    "tray.tray_desert": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Low_dunes_with_scattered_shrubs_below_a_brown_ridge,_Mesquite_Flat_Sand_Dunes,_Death_Valley_National_Park.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Low_dunes_with_scattered_shrubs_below_a_brown_ridge%2C_Mesquite_Flat_Sand_Dunes%2C_Death_Valley_National_Park.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Low dunes with scattered shrubs below a brown ridge, Mesquite Flat Sand Dunes, Death Valley National Park",
+      "author": "Z3lvs",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0.125,
+        "top": 0.0,
+        "width": 0.75,
+        "height": 1.0
+      },
+      "note": "Chép mục da-va-dat/cac-loai-dat-o-viet-nam tray.tray_desert (discoverer), cắt riêng cho kệ 1:1."
+    },
+    "tray.tray_summer_peaks": {
+      "same_as": "learn.explore.explore_all_year"
+    },
+    "q1": {
+      "same_as": "q1.q1_ice",
+      "lesson": "be-mat-trai-dat/nui-lua"
+    },
+    "q1.q1_beach": {
+      "source": "Openverse/Flickr",
+      "openverse_id": "50fafe28-ce1e-4cf1-a5a7-db7d8654e83b",
+      "source_url": "https://www.flickr.com/photos/85675121@N04/7848767300",
+      "file_url": "https://live.staticflickr.com/8304/7848767300_609fb198f4_b.jpg",
+      "title": "Qui Nhon Beach",
+      "author": "Loi Nguyen Duc",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "crop": {
+        "left": 0.0,
+        "top": 0.3503,
+        "width": 1.0,
+        "height": 0.5994
+      },
+      "note": "Chép mục nui-song-va-bien/bai-bien-dao-va-vinh learn.explore.explore_sandy (explorer), cắt riêng cho lựa chọn 5:2."
+    },
+    "q1.q1_peaks": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Himalayas,_Cholatse,_Nepal.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/68/Himalayas%2C_Cholatse%2C_Nepal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Himalayas, Cholatse, Nepal",
+      "author": "Vyacheslav Argenberg",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "crop": {
+        "left": 0.0,
+        "top": 0.2004,
+        "width": 1.0,
+        "height": 0.5991
+      },
+      "note": "Chép mục da-va-dat/vo-trai-dat tray.tray_himalaya (discoverer), cắt riêng cho lựa chọn 5:2."
+    },
+    "q1.q1_rice": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Rice_Field_in_Vietnam_-_panoramio.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Rice_Field_in_Vietnam_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Rice Field in Vietnam - panoramio",
+      "author": "Gonzo Gooner",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "crop": {
+        "left": 0.0,
+        "top": 0.2333,
+        "width": 1.0,
+        "height": 0.5333
+      },
+      "note": "Chép mục khung-long/trai-dat-rat-lau-ve-truoc q2.q2_rice (discoverer), cắt riêng cho lựa chọn 5:2."
+    },
+    "q2": {
+      "same_as": "tray.tray_himalaya",
+      "lesson": "da-va-dat/vo-trai-dat"
+    },
+    "q2.q2_iceberg": {
+      "same_as": "tray.tray_iceberg",
+      "lesson": "da-va-dat/vo-trai-dat"
+    },
+    "q2.q2_glacier": {
+      "same_as": "learn.explore.explore_glacier"
+    },
+    "q2.q2_waterfall": {
+      "source": "Openverse/StockSnap",
+      "openverse_id": "a5965540-a4c2-4f15-b448-38cf87385967",
+      "source_url": "https://stocksnap.io/photo/waterfall-forest-I9KYDCMQK0",
+      "file_url": "https://cdn.stocksnap.io/img-thumbs/960w/I9KYDCMQK0.jpg",
+      "title": "Waterfall Forest",
+      "author": "Bonnie Moreland",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0.1672,
+        "top": 0.0,
+        "width": 0.6656,
+        "height": 1.0
+      },
+      "note": "Chép mục dai-duong/song-va-thuy-trieu tray.tray_waterfall (discoverer), cắt riêng cho thẻ từ 1:1."
+    },
+    "q3": {
+      "same_as": "learn.explore.explore_melting_faster"
+    },
+    "q3.q3_sea": {
+      "same_as": "tray.tray_deep_ocean",
+      "lesson": "da-va-dat/vo-trai-dat"
+    },
+    "q3.q3_iceberg": {
+      "same_as": "learn.explore.explore_more_oceans",
+      "lesson": "be-mat-trai-dat/cac-chau-luc-va-dai-duong"
+    },
+    "q3.q3_fog": {
+      "same_as": "learn.explore.explore_fog",
+      "lesson": "nuoc-doi-dang/suong-may-va-giot-nuoc"
+    },
+    "q3.q3_rain": {
+      "same_as": "q2.q2_rain",
+      "lesson": "nuoc-doi-dang/nong-len-lanh-di"
+    },
+    "q4": {
+      "own": {
+        "file": "content/images/own/nuoc-doi-dang/bang-o-hai-cuc-va-tren-nui-cao.q4.jpg",
+        "method": "drawn"
+      },
+      "title": "A cold sea below mountains",
+      "note": "Giấy cắt style E (SK-067), designer vẽ 24/11 (design/illustrations/nuoc-doi-dang/render.mjs, samples.mjs)."
+    },
+    "q4.q4_iceberg": {
+      "own": {
+        "file": "content/images/own/nuoc-doi-dang/bang-o-hai-cuc-va-tren-nui-cao.q4.q4_iceberg.jpg",
+        "method": "drawn"
+      },
+      "title": "A white iceberg on a dark sea",
+      "note": "Giấy cắt style E (SK-067), designer vẽ 24/11 (design/illustrations/nuoc-doi-dang/render.mjs, samples.mjs)."
+    },
+    "q4.q4_snow": {
+      "own": {
+        "file": "content/images/own/nuoc-doi-dang/bang-o-hai-cuc-va-tren-nui-cao.q4.q4_snow.jpg",
+        "method": "drawn"
+      },
+      "title": "Thick snow on a mountain top",
+      "note": "Giấy cắt style E (SK-067), designer vẽ 24/11 (design/illustrations/nuoc-doi-dang/render.mjs, samples.mjs)."
+    },
+    "q4.q4_glacier": {
+      "own": {
+        "file": "content/images/own/nuoc-doi-dang/bang-o-hai-cuc-va-tren-nui-cao.q4.q4_glacier.jpg",
+        "method": "drawn"
+      },
+      "title": "Ice filling a valley down to the sea",
+      "note": "Giấy cắt style E (SK-067), designer vẽ 24/11 (design/illustrations/nuoc-doi-dang/render.mjs, samples.mjs)."
+    },
+    "q5": {
+      "same_as": "learn.explore.explore_iceberg"
+    },
+    "q6": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Diamond_Beach_-_Flickr_-_great.escape.photos.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Diamond_Beach_-_Flickr_-_great.escape.photos.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Diamond Beach - Flickr - great.escape.photos",
+      "author": "Nils H.",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.0,
+        "top": 0.125,
+        "width": 1.0,
+        "height": 0.75
+      },
+      "note": "Cùng ảnh q3.q3_ice của bài the-ran-long-va-khi, cắt riêng cho hình câu 4:3."
+    },
+    "vocab.glacier": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Glacier_Bay_National_Park_Aerial_Survey_La_Perouse_Glacier-Alaska.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Glacier_Bay_National_Park_Aerial_Survey_La_Perouse_Glacier-Alaska.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Glacier Bay National Park Aerial Survey La Perouse Glacier-Alaska",
+      "author": "Forest Service Alaska Region, USDA",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "note": "Cùng ảnh learn.explore.explore_glacier, cắt riêng cho thẻ từ vựng 4:3."
+    },
+    "vocab.iceberg": {
+      "same_as": "tray.tray_iceberg",
+      "lesson": "da-va-dat/vo-trai-dat"
+    },
+    "vocab.float": {
+      "same_as": "learn.explore.explore_more_oceans",
+      "lesson": "be-mat-trai-dat/cac-chau-luc-va-dai-duong"
+    },
+    "vocab.pole": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Three_Ad%C3%A9lie_penguins.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Three_Ad%C3%A9lie_penguins.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Three Adélie penguins",
+      "author": "John Hardin",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "note": "Cùng ảnh learn.explore.explore_poles của bài bang-tan-nuoc-dong-bang, cắt riêng cho thẻ từ vựng 4:3."
+    },
+    "vocab.snow": {
+      "same_as": "tray.tray_snow",
+      "lesson": "he-mat-troi/trai-dat-quay-quanh-mat-troi-mot-nam"
+    },
+    "reward.iceberg_card": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Icebergs._Southern_Ocean_-_Flickr_-_NOAA_Photo_Library.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Icebergs._Southern_Ocean_-_Flickr_-_NOAA_Photo_Library.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Icebergs. Southern Ocean - Flickr - NOAA Photo Library",
+      "author": "Lieutenant Elizabeth Crapo, NOAA Corps.",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Icebergs._Southern_Ocean_-_Flickr_-_NOAA_Photo_Library.jpg",
+      "crop": {
+        "left": 0.0476,
+        "top": 0.0,
+        "width": 0.6648,
+        "height": 1.0
+      },
+      "note": "Lieutenant Elizabeth Crapo, NOAA Corps (NOAA Photo Library, PD), Nam Đại Dương: tảng băng trôi phẳng đỉnh rất lớn, vách trắng xanh trên biển xanh sẫm; không tàu, người, con vật. Khác tray_iceberg, explore_more_oceans."
+    }
+  }
+}

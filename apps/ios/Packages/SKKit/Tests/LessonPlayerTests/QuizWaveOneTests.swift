@@ -687,6 +687,33 @@ func packSession(_ lesson: Lesson, presentation: LessonPresentation, directory: 
         // shares "comet", "ice", "dust" with the "Comet" group and no longer takes "Night sky".
         "he-mat-troi/sao-choi-thien-thach-va-sao-bang": [2, 3, 4],
         "he-mat-troi/nhat-thuc-va-nguyet-thuc": [2, 3, 4],
+        // SK-066 (ios-dev 23/11): *Đại dương*, each key point read against its Học groups on the
+        // pack of 23/11 (the app's matcher run on the Mac on every lesson of the pack: the 61 rows
+        // above came out as before). Every lesson opens on a context group (Ocean, Fresh or salty,
+        // Moving sea, Warm seas, Far below, Air breathers, Tides, Food chains) that no key point
+        // names, so all eight take groups 2, 3, 4, each the group that says the same thing.
+        "dai-duong/day-bien-co-gi": [2, 3, 4],
+        "dai-duong/vi-sao-nuoc-bien-man": [2, 3, 4],
+        "dai-duong/song-va-thuy-trieu": [2, 3, 4],
+        "dai-duong/ran-san-ho": [2, 3, 4],
+        "dai-duong/bien-sau-toi-tam": [2, 3, 4],
+        "dai-duong/ca-voi-va-rua-bien-di-xa": [2, 3, 4],
+        "dai-duong/bo-bien-va-vung-trieu": [2, 3, 4],
+        "dai-duong/sinh-vat-phu-du": [2, 3, 4],
+        // SK-067 (ios-dev 24/11): *Nước đổi dạng*, each key point read against its Học groups on the
+        // pack of 24/11 (the app's matcher, built from `LessonRecap.swift`, run on the Mac on every
+        // lesson of the pack: the 69 rows above came out as before). Six lessons open on a context
+        // group (All around us, Breathing, Icy poles, Salt left behind, Into the air, Frozen water)
+        // that no key point names, so they take groups 2, 3, 4; *Nóng lên, lạnh đi* opens on two
+        // (Melt and freeze, Thermometer) and takes 3, 4, 5. Every key point shares four words or
+        // more with the group it takes: none is weak.
+        "nuoc-doi-dang/the-ran-long-va-khi": [2, 3, 4],
+        "nuoc-doi-dang/khong-khi-o-quanh-ta": [2, 3, 4],
+        "nuoc-doi-dang/bang-tan-nuoc-dong-bang": [2, 3, 4],
+        "nuoc-doi-dang/nong-len-lanh-di": [3, 4, 5],
+        "nuoc-doi-dang/nuoc-bay-hoi": [2, 3, 4],
+        "nuoc-doi-dang/suong-may-va-giot-nuoc": [2, 3, 4],
+        "nuoc-doi-dang/bang-o-hai-cuc-va-tren-nui-cao": [2, 3, 4],
     ]
 
     @Test func wordsAndStems() {

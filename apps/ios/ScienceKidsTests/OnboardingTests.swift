@@ -409,7 +409,9 @@ import UIKit
     /// new order, the merged fossil lesson at 7 of 14), and the sample lesson has its Vietnamese voice.
     /// SK-063 (pack of 22/11): every lesson of Discoverer #1–#6 is in the pack, 37 to play, no
     /// "Chưa có nội dung" row there; a lesson `build` left out shows up here first. SK-065 (pack of
-    /// 23/11): #7 *Hệ Mặt Trời* too, 8 lessons, 45 to play on #1–#7.
+    /// 23/11): #7 *Hệ Mặt Trời* too, 8 lessons, 45 to play on #1–#7. SK-066 (pack of 23/11): #8
+    /// *Đại dương*, 8 lessons, 53 to play on #1–#8. SK-067 (pack of 24/11): #9 *Nước đổi dạng*,
+    /// 7 lessons, 60 to play on #1–#9.
     @Test(.enabled(if: hasPack)) func packLessonsTakeTheirSlots() async throws {
         let content = try #require(await BundledContent.load().ready)
         let syllabus = try #require(content.syllabus)
@@ -422,17 +424,25 @@ import UIKit
                 }
             }
         }
-        let firstSeven = content.journey(for: .discoverer).prefix(7)
-        #expect(firstSeven.map(\.lessons.count) == [5, 5, 4, 4, 5, 14, 8])
-        for topic in firstSeven {
+        let firstNine = content.journey(for: .discoverer).prefix(9)
+        #expect(firstNine.map(\.lessons.count) == [5, 5, 4, 4, 5, 14, 8, 8, 7])
+        for topic in firstNine {
             let missing = topic.lessons.filter { $0.lesson == nil }.map(\.number)
             #expect(missing.isEmpty, "\(topic.key): lessons \(missing) not in the pack")
         }
-        #expect(firstSeven.flatMap(\.lessons).compactMap(\.lesson).count == 45)
+        #expect(firstNine.flatMap(\.lessons).compactMap(\.lesson).count == 60)
         let solar = try #require(content.journeyTopic(key: "new-solar-system"))
         #expect(solar.number == 7)
         #expect(solar.content?.topic.slug == "he-mat-troi")
         #expect(solar.lessons.compactMap(\.lesson).count == 8, "SK-065: #7 has 8 lessons to play")
+        let oceans = try #require(content.journeyTopic(key: "new-oceans"))
+        #expect(oceans.number == 8)
+        #expect(oceans.content?.topic.slug == "dai-duong")
+        #expect(oceans.lessons.compactMap(\.lesson).count == 8, "SK-066: #8 has 8 lessons to play")
+        let water = try #require(content.journeyTopic(key: "introduction-to-states-of-matter-and-changing-states"))
+        #expect(water.number == 9)
+        #expect(water.content?.topic.slug == "nuoc-doi-dang")
+        #expect(water.lessons.compactMap(\.lesson).count == 7, "SK-067: #9 has 7 lessons to play")
         let rocks = try #require(content.journeyTopic(key: "rocks-and-soils"))
         #expect(rocks.lessons.count == 14)
         #expect(rocks.lessons[6].lesson?.id == Self.fossilLesson, "SK-062: the merged fossil lesson is 7")

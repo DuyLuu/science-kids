@@ -336,12 +336,13 @@ image.alt.en: A thin curve of Moon at dusk
 image.alt.vi: Vầng trăng mảnh lúc chạng vạng
 
 #### item tray_lantern
-label.en: Glowing paper lanterns
-label.vi: Đèn lồng giấy sáng rực
+label.en: Glowing paper lantern
+label.vi: Đèn lồng giấy đang sáng
 group: tray_own_light
 image.brief: Dùng lại hình `tray_lantern` ở bài `he-mat-troi/mat-troi-la-ngoi-sao-gan-ta-nhat`. Từ khoá tìm ảnh (EN): glowing paper lanterns night
-image.alt.en: Round paper lanterns glowing at night
-image.alt.vi: Đèn lồng giấy tròn sáng ban đêm
+image.alt.en: A round paper lantern glowing at night
+image.alt.vi: Chiếc đèn lồng giấy tròn sáng ban đêm
+> SK-066 mục F2 (23/11): nhãn, `alt` đổi sang số ít như chỗ gốc ở bài ba (ảnh chỉ có một đèn). **Chạy lại `tts`** cho `label.en`, `label.vi` (và `alt` nếu `alt` có tiếng).
 
 #### item tray_half_day
 label.en: Half Moon in a blue sky

@@ -1357,6 +1357,24 @@
         }
       }
     },
+    "collectible.set.ocean" : {
+      "comment" : "Name of the collectible set ocean (Discoverer #8 Đại dương, SK-066).",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ocean cards"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Thẻ đại dương"
+          }
+        }
+      }
+    },
     "collectible.set.plants" : {
       "comment" : "Name of the collectible set plants (Explorer #7 Cây quanh em, SK-051).",
       "extractionState" : "manual",
@@ -1425,6 +1443,24 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Thẻ hệ Mặt Trời"
+          }
+        }
+      }
+    },
+    "collectible.set.water_states" : {
+      "comment" : "Name of the collectible set water_states (Discoverer #9 Nước đổi dạng, SK-067).",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Water and ice cards"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Thẻ nước và băng"
           }
         }
       }

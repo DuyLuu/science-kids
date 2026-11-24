@@ -1,0 +1,419 @@
+{
+  "note": "SK-067 (designer 24/11). Discoverer #9 Nước đổi dạng. Ảnh chỉ CC0, Public domain, PDM, CC BY (ghi công), đã mở trang gốc; ảnh cơ quan Mỹ đọc dòng credit (NPS Alaska Region trên Flickr là CC BY 2.0). Hình giấy cắt style E ở content/images/own/nuoc-doi-dang/ (script design/illustrations/nuoc-doi-dang/render.mjs, samples.mjs).",
+  "images": {
+    "w1": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Oceanbubblecloud.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/83/Oceanbubblecloud.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Oceanbubblecloud",
+      "author": "Duncan Rawlinson at www.thelastminuteblog.com",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "note": "Cùng ảnh learn.explore.explore_gas của bài the-ran-long-va-khi, cắt riêng cho hình câu 4:3."
+    },
+    "w2": {
+      "same_as": "tray.tray_deep_ocean",
+      "lesson": "da-va-dat/vo-trai-dat"
+    },
+    "w3": {
+      "same_as": "learn.explore.explore_around",
+      "lesson": "nuoc-doi-dang/the-ran-long-va-khi"
+    },
+    "w3.w3_balloon": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Loneliness_(16590654240).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Loneliness_%2816590654240%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Loneliness (16590654240)",
+      "author": "Jevgenijs Slihto",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.0,
+        "top": 0.0975,
+        "width": 1.0,
+        "height": 0.555
+      },
+      "note": "Chép mục ho-hap/vi-sao-ta-phai-tho w1.w1_balloon (discoverer), cắt riêng cho lựa chọn 5:2."
+    },
+    "w3.w3_sparrow": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sparrow_(136201105).jpeg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Sparrow_%28136201105%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Sparrow",
+      "author": "Vitalii Shmorgun",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "crop": {
+        "left": 0.0,
+        "top": 0.1997,
+        "width": 1.0,
+        "height": 0.6005
+      },
+      "note": "Chép mục ho-hap/vi-sao-ta-phai-tho tray.tray_sparrow (discoverer), cắt riêng cho lựa chọn 5:2."
+    },
+    "w3.w3_shell": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Seashell_on_the_beach_-_Flickr_-_faktor1komma5.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Seashell_on_the_beach_-_Flickr_-_faktor1komma5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Seashell on the beach - Flickr - faktor1komma5",
+      "author": "faktor1komma5 /by Claus P. Heibel from Didim/Aydın, Türkiye",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.0,
+        "top": 0.1979,
+        "width": 1.0,
+        "height": 0.6041
+      },
+      "note": "Chép mục be-mat-trai-dat/nui-lua tray.tray_shell (discoverer), cắt riêng cho lựa chọn 5:2."
+    },
+    "learn.explore.explore_breathe": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Dusky_Dolphin_on_the_surface.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Dusky_Dolphin_on_the_surface.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Dusky Dolphin on the surface",
+      "author": "Pseudopanax at English Wikipedia",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Dusky_Dolphin_on_the_surface.jpg",
+      "crop": {
+        "left": 0.3167,
+        "top": 0.0,
+        "width": 0.5666,
+        "height": 1.0
+      },
+      "note": "Pseudopanax (PD), Kaikoura (Niu Di-lân): cá heo sẫm hoang dã nhô lên mặt biển, thấy lưng và đầu, bọt nước nhỏ; không tàu, người."
+    },
+    "learn.explore.explore_sky": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Pangetkon,_Shan_Hills,_Myanmar,_Single_tree_in_the_field,_blue_sky,_landscape_in_remote_Myanmar.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Pangetkon%2C_Shan_Hills%2C_Myanmar%2C_Single_tree_in_the_field%2C_blue_sky%2C_landscape_in_remote_Myanmar.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Pangetkon, Shan Hills, Myanmar, Single tree in the field, blue sky, landscape in remote Myanmar",
+      "author": "Vyacheslav Argenberg",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "crop": {
+        "left": 0.3411,
+        "top": 0.0,
+        "width": 0.4777,
+        "height": 1.0
+      },
+      "note": "Vyacheslav Argenberg (CC BY 4.0), cao nguyên Shan: trời xanh trong không mây trên cánh đồng cỏ xanh, một cây đơn độc; không người, nhà, dây điện. Ảnh phong cảnh, không phải bản đồ hay ảnh vệ tinh."
+    },
+    "learn.explore.explore_space": {
+      "own": {
+        "file": "content/images/own/nuoc-doi-dang/khong-khi-o-quanh-ta.learn.explore.explore_space.jpg",
+        "method": "drawn"
+      },
+      "title": "A shell under water, with bubbles coming out",
+      "note": "Giấy cắt style E (SK-067), designer vẽ 24/11 (design/illustrations/nuoc-doi-dang/render.mjs, samples.mjs)."
+    },
+    "learn.explore.explore_signs": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Cascades_in_Kleanza_Creek_Provincial_Park.png",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Cascades_in_Kleanza_Creek_Provincial_Park.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Cascades in Kleanza Creek Provincial Park",
+      "author": "Extemporalist",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0.1809,
+        "top": 0.0,
+        "width": 0.6382,
+        "height": 1.0
+      },
+      "note": "Extemporalist (CC0), Kleanza Creek (Ca-na-đa): nước suối chảy xiết sủi bọt trắng giữa tảng đá xám; không người, thuyền."
+    },
+    "learn.explore.explore_soil": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Soil_Health_NR_07_(39041186902).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Soil_Health_NR_07_%2839041186902%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Garden soil in a hand",
+      "author": "USDA NRCS Montana",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Soil_Health_NR_07_(39041186902).jpg",
+      "crop": {
+        "left": 0.2186,
+        "top": 0.0,
+        "width": 0.5627,
+        "height": 1.0
+      },
+      "note": "Chép mục da-va-dat/dat-gom-nhung-gi vocab.soil (discoverer), cắt riêng cho ô Học dọc 0,85."
+    },
+    "tray.tray_pond_bubbles": {
+      "same_as": "learn.explore.explore_gas",
+      "lesson": "nuoc-doi-dang/the-ran-long-va-khi"
+    },
+    "tray.tray_still_lake": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Mount_Hood_reflected_in_Mirror_Lake,_Oregon.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Mount_Hood_reflected_in_Mirror_Lake%2C_Oregon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Mount Hood reflected in Mirror Lake, Oregon",
+      "author": "Oregon's Mt. Hood Territory.",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Mount_Hood_reflected_in_Mirror_Lake,_Oregon.jpg",
+      "crop": {
+        "left": 0.103,
+        "top": 0.0,
+        "width": 0.7939,
+        "height": 1.0
+      },
+      "note": "Oregon's Mt. Hood Territory (PD): mặt hồ Mirror phẳng lặng soi bóng núi tuyết và rừng thông; không người, thuyền."
+    },
+    "tray.tray_kite": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sky,_Cloud_and_Kite_(10359735263).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Sky%2C_Cloud_and_Kite_%2810359735263%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Sky, Cloud and Kite (10359735263)",
+      "author": "Yoshikazu TAKADA from Tokyo, Japan",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.2667,
+        "top": 0.0,
+        "width": 0.6666,
+        "height": 1.0
+      },
+      "note": "Yoshikazu TAKADA (CC BY 2.0), Tokyo: chuỗi diều tam giác nhiều màu bay cao trên nền trời mây; không người. Vòng 3 (tester vòng 2, phiên chính 24/11): thay ảnh bạn nhỏ thả diều (người là chủ thể)."
+    },
+    "tray.tray_foam": {
+      "same_as": "learn.explore.explore_signs"
+    },
+    "tray.tray_raindrops": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Lotus_Drop.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Lotus_Drop.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Lotus Drop",
+      "author": "Daichungus",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "crop": {
+        "left": 0.0,
+        "top": 0.0,
+        "width": 0.75,
+        "height": 1.0
+      },
+      "note": "Daichungus (CC BY 4.0): giọt nước tròn lớn đọng trên lá sen xanh, chụp gần; không người, côn trùng."
+    },
+    "tray.tray_rice_wind": {
+      "same_as": "w1",
+      "lesson": "ho-hap/vi-sao-ta-phai-tho"
+    },
+    "tray.tray_seeds": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Borrowing_the_sky_-_Flickr_-_frankieleon.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Borrowing_the_sky_-_Flickr_-_frankieleon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Borrowing the sky - Flickr - frankieleon",
+      "author": "frankieleon",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.125,
+        "top": 0.0,
+        "width": 0.75,
+        "height": 1.0
+      },
+      "note": "frankieleon (CC BY 2.0): cụm hạt bồ công anh lông trắng to trên nền trời xanh, vài hạt đã rời. Lệch brief nhẹ: hạt chưa bay tung (ảnh hạt bay đều có người thổi; tìm 24/11)."
+    },
+    "q1": {
+      "same_as": "learn.explore.explore_gas",
+      "lesson": "nuoc-doi-dang/the-ran-long-va-khi"
+    },
+    "q1.q1_water": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Mount_Hood_reflected_in_Mirror_Lake,_Oregon.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Mount_Hood_reflected_in_Mirror_Lake%2C_Oregon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Mount Hood reflected in Mirror Lake, Oregon",
+      "author": "Oregon's Mt. Hood Territory.",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Mount_Hood_reflected_in_Mirror_Lake,_Oregon.jpg",
+      "crop": {
+        "left": 0.0,
+        "top": 0.2481,
+        "width": 1.0,
+        "height": 0.5038
+      },
+      "note": "Cùng ảnh tray.tray_still_lake, cắt riêng cho lựa chọn 5:2."
+    },
+    "q1.q1_air": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Pangetkon,_Shan_Hills,_Myanmar,_Single_tree_in_the_field,_blue_sky,_landscape_in_remote_Myanmar.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Pangetkon%2C_Shan_Hills%2C_Myanmar%2C_Single_tree_in_the_field%2C_blue_sky%2C_landscape_in_remote_Myanmar.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Pangetkon, Shan Hills, Myanmar, Single tree in the field, blue sky, landscape in remote Myanmar",
+      "author": "Vyacheslav Argenberg",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "crop": {
+        "left": 0.0,
+        "top": 0.1441,
+        "width": 1.0,
+        "height": 0.7117
+      },
+      "note": "Cùng ảnh learn.explore.explore_sky, cắt riêng cho lựa chọn 5:2."
+    },
+    "q1.q1_sand": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sand_Avalanche_and_Ripples_(39428290505).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Sand_Avalanche_and_Ripples_%2839428290505%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Sand Avalanche and Ripples (39428290505)",
+      "author": "Great Sand Dunes National Park and Preserve",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Sand_Avalanche_and_Ripples_(39428290505).jpg",
+      "crop": {
+        "left": 0.0,
+        "top": 0.35,
+        "width": 1.0,
+        "height": 0.3
+      },
+      "note": "Cùng ảnh tray.tray_sand của bài the-ran-long-va-khi, cắt riêng cho lựa chọn 5:2."
+    },
+    "q2": {
+      "same_as": "learn.explore.explore_wind",
+      "lesson": "dai-duong/song-va-thuy-trieu"
+    },
+    "q2.q2_blue": {
+      "same_as": "tray.tray_deep_ocean",
+      "lesson": "da-va-dat/vo-trai-dat"
+    },
+    "q2.q2_invisible": {
+      "same_as": "w1",
+      "lesson": "ho-hap/vi-sao-ta-phai-tho"
+    },
+    "q2.q2_hard": {
+      "same_as": "q3.q3_driftwood",
+      "lesson": "da-va-dat/lam-quen-voi-da"
+    },
+    "q3": {
+      "same_as": "learn.explore.explore_breathe"
+    },
+    "q3.q3_kite": {
+      "same_as": "tray.tray_kite"
+    },
+    "q3.q3_pebble": {
+      "same_as": "w1.w1_stone",
+      "lesson": "ho-hap/vi-sao-ta-phai-tho"
+    },
+    "q3.q3_seeds": {
+      "same_as": "tray.tray_seeds"
+    },
+    "q3.q3_turtle": {
+      "source": "Openverse/Flickr",
+      "openverse_id": "823e4a56-133a-411b-968d-8523b1e6ddbb",
+      "source_url": "https://www.flickr.com/photos/37707866@N00/2796414636",
+      "file_url": "https://live.staticflickr.com/3252/2796414636_eea6fcba83_b.jpg",
+      "title": "Juvenile Green Sea Turtle",
+      "author": "prilfish",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "crop": {
+        "left": 0.2,
+        "top": 0.0,
+        "width": 0.6,
+        "height": 1.0
+      },
+      "note": "Chép mục dai-duong/ran-san-ho tray.tray_turtle (discoverer), cắt riêng cho lựa chọn 4:5."
+    },
+    "q4": {
+      "own": {
+        "file": "content/images/own/nuoc-doi-dang/khong-khi-o-quanh-ta.q4.jpg",
+        "method": "drawn"
+      },
+      "title": "Small waves coming up a sandy shore",
+      "note": "Giấy cắt style E (SK-067), designer vẽ 24/11 (design/illustrations/nuoc-doi-dang/render.mjs, samples.mjs)."
+    },
+    "q4.q4_bubbles": {
+      "own": {
+        "file": "content/images/own/nuoc-doi-dang/khong-khi-o-quanh-ta.q4.q4_bubbles.jpg",
+        "method": "drawn"
+      },
+      "title": "A shell under water, giving off bubbles",
+      "note": "Giấy cắt style E (SK-067), designer vẽ 24/11 (design/illustrations/nuoc-doi-dang/render.mjs, samples.mjs)."
+    },
+    "q4.q4_full": {
+      "own": {
+        "file": "content/images/own/nuoc-doi-dang/khong-khi-o-quanh-ta.q4.q4_full.jpg",
+        "method": "drawn"
+      },
+      "title": "A shell resting quietly under water",
+      "note": "Giấy cắt style E (SK-067), designer vẽ 24/11 (design/illustrations/nuoc-doi-dang/render.mjs, samples.mjs)."
+    },
+    "q4.q4_dry": {
+      "own": {
+        "file": "content/images/own/nuoc-doi-dang/khong-khi-o-quanh-ta.q4.q4_dry.jpg",
+        "method": "drawn"
+      },
+      "title": "An empty shell on dry sand",
+      "note": "Giấy cắt style E (SK-067), designer vẽ 24/11 (design/illustrations/nuoc-doi-dang/render.mjs, samples.mjs)."
+    },
+    "q5": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Dry_Cracked_Mud_(4957b8b2-f52c-43b0-acc2-ead42cf6f03b).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Dry_Cracked_Mud_%284957b8b2-f52c-43b0-acc2-ead42cf6f03b%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Dry Cracked Mud",
+      "author": "Andrew Cattoir (Lake Mead National Recreation Area)",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Dry_Cracked_Mud_(4957b8b2-f52c-43b0-acc2-ead42cf6f03b).jpg",
+      "crop": {
+        "left": 0.0556,
+        "top": 0.0,
+        "width": 0.8888,
+        "height": 1.0
+      },
+      "note": "Andrew Cattoir, NPS Lake Mead (PD): đất khô nứt nẻ thành nhiều mảng, chụp gần từ trên xuống; không người, không tay. Vòng 4 (phiên chính chạy thử iPhone 16, 24/11): thay ảnh mượn `soil` của da-va-dat (bàn tay chiếm gần hết khung)."
+    },
+    "q6": {
+      "own": {
+        "file": "content/images/own/nuoc-doi-dang/khong-khi-o-quanh-ta.q6.jpg",
+        "method": "drawn"
+      },
+      "title": "An empty, clear glass bottle on a rock outdoors",
+      "note": "Giấy cắt style E (SK-067), designer vẽ 24/11 (render.mjs bottle43): chai thuỷ tinh trong suốt, rỗng, không nắp, không nhãn, đứng trên phiến đá ngoài trời. Vòng 4 (phiên chính chạy thử iPhone 16, 24/11): ảnh chai cũ còn nhãn có chữ 'SALU…', không cắt bỏ được (nhãn ở giữa thân chai); bài 3 w1 dùng lại hình này."
+    },
+    "vocab.air": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Pangetkon,_Shan_Hills,_Myanmar,_Single_tree_in_the_field,_blue_sky,_landscape_in_remote_Myanmar.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Pangetkon%2C_Shan_Hills%2C_Myanmar%2C_Single_tree_in_the_field%2C_blue_sky%2C_landscape_in_remote_Myanmar.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Pangetkon, Shan Hills, Myanmar, Single tree in the field, blue sky, landscape in remote Myanmar",
+      "author": "Vyacheslav Argenberg",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "crop": {
+        "left": 0.2053,
+        "top": 0.0,
+        "width": 0.7493,
+        "height": 1.0
+      },
+      "note": "Cùng ảnh learn.explore.explore_sky, cắt riêng cho thẻ từ vựng 4:3."
+    },
+    "vocab.bubble": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Cascades_in_Kleanza_Creek_Provincial_Park.png",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Cascades_in_Kleanza_Creek_Provincial_Park.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Cascades in Kleanza Creek Provincial Park",
+      "author": "Extemporalist",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0.0,
+        "top": 0.0006,
+        "width": 1.0,
+        "height": 0.9988
+      },
+      "note": "Cùng ảnh learn.explore.explore_signs, cắt riêng cho thẻ từ vựng 4:3."
+    },
+    "vocab.invisible": {
+      "same_as": "w1",
+      "lesson": "ho-hap/vi-sao-ta-phai-tho"
+    },
+    "vocab.breeze": {
+      "same_as": "tray.tray_seeds"
+    },
+    "reward.air_bubbles_card": {
+      "own": {
+        "file": "content/images/own/nuoc-doi-dang/khong-khi-o-quanh-ta.reward.air_bubbles_card.jpg",
+        "method": "drawn"
+      },
+      "title": "Round air bubbles rising through clear water",
+      "note": "Giấy cắt style E (SK-067), designer vẽ 24/11 (render.mjs bubblesCard). Vòng 3 (tester vòng 2, phiên chính 24/11): ảnh sóng vỡ không thấy bọt, nửa dưới là san hô; không có ảnh chụp hợp lệ mà bọt khí là chủ thể rõ (tìm 24/11: ảnh bọt có cây, người, bình lặn, viên sủi có chữ), thẻ thưởng được dùng hình vẽ."
+    }
+  }
+}

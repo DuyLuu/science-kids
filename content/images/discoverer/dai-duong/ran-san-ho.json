@@ -1,0 +1,281 @@
+{
+  "note": "SK-066 (designer 23/11). Discoverer #8 Đại dương. Ảnh chỉ CC0, Public domain, PDM, CC BY (ghi công), đã mở trang gốc; ảnh NOAA đọc dòng credit (loại ảnh đối tác, 'courtesy of' người ngoài NOAA); không rawpixel. Hình giấy cắt style E ở content/images/own/dai-duong/ (script design/illustrations/dai-duong/render.mjs).",
+  "images": {
+    "w1": {
+      "same_as": "tray_high_tide",
+      "lesson": "dai-duong/song-va-thuy-trieu"
+    },
+    "w1.w1_wind": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:US_Navy_050709-N-0000B-005_Hurricane_Dennis_batters_palm_trees_and_floods_parts_of_Naval_Air_Station_(NAS)_Key_West%27s_Truman_Annex.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/29/US_Navy_050709-N-0000B-005_Hurricane_Dennis_batters_palm_trees_and_floods_parts_of_Naval_Air_Station_%28NAS%29_Key_West%27s_Truman_Annex.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "US Navy 050709-N-0000B-005 Hurricane Dennis batters palm trees and floods parts of Naval Air Station (NAS) Key West's Truman Annex",
+      "author": "U.S. Navy photo by Jim Brooks",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:US_Navy_050709-N-0000B-005_Hurricane_Dennis_batters_palm_trees_and_floods_parts_of_Naval_Air_Station_(NAS)_Key_West%27s_Truman_Annex.jpg",
+      "crop": {
+        "left": 0.35,
+        "top": 0.304,
+        "width": 0.65,
+        "height": 0.391
+      },
+      "note": "SK-066 (designer 23/11): bản cắt 5:2 riêng cho thẻ ba lựa chọn (chép mục q3_wind của thoi-tiet-va-thien-tai/mua-mua-bao, cùng ảnh, cắt dải hàng dừa nghiêng trong gió)."
+    },
+    "w1.w1_moon": {
+      "same_as": "q1_moon",
+      "lesson": "he-mat-troi/trai-dat-quay-quanh-mat-troi-mot-nam"
+    },
+    "w1.w1_rain": {
+      "same_as": "q1_rain",
+      "lesson": "be-mat-trai-dat/nui-lua"
+    },
+    "w2": {
+      "same_as": "explore_light",
+      "lesson": "he-mat-troi/mat-troi-la-ngoi-sao-gan-ta-nhat"
+    },
+    "w3": {
+      "same_as": "tray_deep_ocean",
+      "lesson": "da-va-dat/vo-trai-dat"
+    },
+    "learn.explore.explore_warm": {
+      "source": "Openverse/Flickr",
+      "openverse_id": "b4fc32f7-6de1-4ef2-8e3e-0947bfd4cb29",
+      "source_url": "https://www.flickr.com/photos/47445767@N05/15513720893",
+      "file_url": "https://live.staticflickr.com/7464/15513720893_d82237f299_b.jpg",
+      "title": "Acropora palmata (elkhorn coral) (San Salvador Island, Bahamas) 2",
+      "author": "James St. John",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "note": "SK-066 (designer 23/11): James St. John: rạn san hô sừng nai vàng nâu ngay dưới mặt nước nông, nước trong có nắng (San Salvador, Ba-ha-ma); không người, thuyền, san hô trắng bệch, chữ."
+    },
+    "learn.explore.explore_polyp": {
+      "source": "Openverse/Flickr",
+      "openverse_id": "641ae6e3-4415-4d54-8d3e-3504a5619d81",
+      "source_url": "https://www.flickr.com/photos/93242958@N00/5620041222",
+      "file_url": "https://live.staticflickr.com/5029/5620041222_9d9b71f72d_b.jpg",
+      "title": "Coral polyps out at night",
+      "author": "Derek Keats",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "note": "SK-066 (designer 23/11): Derek Keats: chụp rất gần một mảng san hô sống ban đêm, nhiều pô-líp nhỏ xoè xúc tu như những bông hoa; không tay người, chữ, thước."
+    },
+    "learn.explore.explore_skeleton": {
+      "source": "Openverse/Flickr",
+      "openverse_id": "312f9c55-8452-4173-9a00-80eeb7f7d4a2",
+      "source_url": "https://www.flickr.com/photos/47445767@N05/51943217215",
+      "file_url": "https://live.staticflickr.com/65535/51943217215_9de4fe4951_b.jpg",
+      "title": "Montastraea cavernosa (great star coral) (St. Thomas, Virgin Islands)",
+      "author": "James St. John",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "note": "SK-066 (designer 23/11): James St. John: cận cảnh khối san hô sao lớn (Montastraea cavernosa) còn sống, mặt cứng có nhiều ô tròn, mỗi ô là chỗ ở một pô-líp; màu nâu vàng tự nhiên, không trắng bệch."
+    },
+    "learn.explore.explore_reef_home": {
+      "source": "Openverse/Flickr",
+      "openverse_id": "c95bea74-984c-4ee6-a0a1-38492aacbc36",
+      "source_url": "https://www.flickr.com/photos/94820671@N06/8634011239",
+      "file_url": "https://live.staticflickr.com/8253/8634011239_caaf8eb288_b.jpg",
+      "title": "Sea Turtle on the Great Barrier Reef",
+      "author": "gjhamley",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "note": "SK-066 (designer 23/11): rùa biển bơi trên rạn san hô Great Barrier, quanh có cá nhỏ; không người, thợ lặn, san hô trắng bệch, chữ."
+    },
+    "tray.tray_branch_coral": {
+      "source": "Openverse/Flickr",
+      "openverse_id": "7b38e25b-7429-4c71-89be-b0cc9919922e",
+      "source_url": "https://www.flickr.com/photos/50838842@N06/5123997274",
+      "file_url": "https://live.staticflickr.com/4068/5123997274_1bebe71b93_b.jpg",
+      "title": "Chromis reef fish and staghorn coral at Palmyra Atoll NWR",
+      "author": "USFWS Headquarters",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "note": "SK-066 (designer 23/11): USFWS: san hô nhánh sừng hươu vàng nâu còn sống và đàn cá thia ở Palmyra Atoll NWR, nước nông có nắng; không trắng bệch, không người."
+    },
+    "tray.tray_polar_bear": {
+      "same_as": "tray_arctic",
+      "lesson": "be-mat-trai-dat/cac-chau-luc-va-dai-duong"
+    },
+    "tray.tray_reef_fish": {
+      "source": "Openverse/Flickr",
+      "openverse_id": "b8e027ed-9368-4e92-b7c3-ef84d3edd6c4",
+      "source_url": "https://www.flickr.com/photos/51647007@N08/5015135610",
+      "file_url": "https://live.staticflickr.com/4152/5015135610_baf5917cfd_b.jpg",
+      "title": "reef4436",
+      "author": "NOAA Photo Library",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "note": "SK-066 (designer 23/11): NOAA Photo Library reef4436 (Fiji, 2008; photographer Julie Bedford, NOAA PA): rạn san hô nhiều loài, cá rạn nhỏ nhiều màu; không người, chữ."
+    },
+    "tray.tray_turtle": {
+      "source": "Openverse/Flickr",
+      "openverse_id": "823e4a56-133a-411b-968d-8523b1e6ddbb",
+      "source_url": "https://www.flickr.com/photos/37707866@N00/2796414636",
+      "file_url": "https://live.staticflickr.com/3252/2796414636_eea6fcba83_b.jpg",
+      "title": "Juvenile Green Sea Turtle",
+      "author": "prilfish",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "note": "SK-066 (designer 23/11): rùa biển xanh non bơi trên rạn, thấy cả mai và chân chèo; không người chạm, không bể nuôi, không chữ."
+    },
+    "tray.tray_hard_coral": {
+      "same_as": "learn.explore.explore_skeleton"
+    },
+    "tray.tray_parrotfish": {
+      "source": "Openverse/Flickr",
+      "openverse_id": "cde4a7df-6539-465e-9d89-c9a8d8b4b06a",
+      "source_url": "https://www.flickr.com/photos/40467171@N00/2056529523",
+      "file_url": "https://live.staticflickr.com/2079/2056529523_b81bf579c7_b.jpg",
+      "title": "Blue-Barred Parrotfish",
+      "author": "laszlo-photo",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "note": "SK-066 (designer 23/11): cá vẹt sọc xanh nhiều màu bơi sát rạn, thấy rõ miệng như mỏ vẹt; không người, chữ."
+    },
+    "tray.tray_penguins": {
+      "same_as": "tray_antarctica",
+      "lesson": "be-mat-trai-dat/cac-chau-luc-va-dai-duong"
+    },
+    "tray.tray_shrimp": {
+      "source": "Openverse/Flickr",
+      "openverse_id": "fa49052f-674d-48c8-96da-337f742e207a",
+      "source_url": "https://www.flickr.com/photos/40467171@N00/8438455490",
+      "file_url": "https://live.staticflickr.com/8498/8438455490_539e37ae4a_b.jpg",
+      "title": "Tiny Cleaner Shrimp",
+      "author": "laszlo-photo",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "note": "SK-066 (designer 23/11): tôm dọn dẹp sọc đỏ trắng đứng trên san hô cam, chụp gần; không tay người, chữ."
+    },
+    "q1": {
+      "same_as": "learn.explore.explore_reef_home"
+    },
+    "q1.q1_plant": {
+      "same_as": "tray_seagrass",
+      "lesson": "dai-duong/day-bien-co-gi"
+    },
+    "q1.q1_animal": {
+      "same_as": "learn.explore.explore_polyp"
+    },
+    "q1.q1_rock": {
+      "same_as": "tray_shore_rocks",
+      "lesson": "be-mat-trai-dat/nui-lua"
+    },
+    "q2": {
+      "same_as": "learn.explore.explore_warm"
+    },
+    "q2.q2_shell": {
+      "same_as": "tray_shell",
+      "lesson": "be-mat-trai-dat/nui-lua"
+    },
+    "q2.q2_polyp": {
+      "source": "Openverse/Flickr",
+      "openverse_id": "f4814ce0-3283-46c9-a023-b06ec05f14c9",
+      "source_url": "https://www.flickr.com/photos/93242958@N00/6234323223",
+      "file_url": "https://live.staticflickr.com/6101/6234323223_3221ba0e70_b.jpg",
+      "title": "Soft coral polyps at Marsa Shouna, Red Sea, Egypt #SCUBA",
+      "author": "Derek Keats",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "note": "SK-066 (designer 23/11): Derek Keats: chụp rất gần một pô-líp san hô mềm đang xoè xúc tu trắng như lông chim, thấy miệng ở giữa, nền tối (Marsa Shouna, Biển Đỏ); khác ảnh explore_polyp (nhiều pô-líp)."
+    },
+    "q2.q2_pebble": {
+      "same_as": "w1_stone",
+      "lesson": "ho-hap/vi-sao-ta-phai-tho",
+      "note": "SK-066 (designer 23/11): dùng lại hòn cuội nhẵn (ảnh CC0) như các bài Đá và đất."
+    },
+    "q3": {
+      "same_as": "learn.explore.explore_reef_home"
+    },
+    "q3.q3_branch": {
+      "same_as": "tray.tray_branch_coral"
+    },
+    "q3.q3_fish": {
+      "same_as": "tray.tray_reef_fish"
+    },
+    "q3.q3_hard": {
+      "same_as": "learn.explore.explore_skeleton"
+    },
+    "q3.q3_turtle": {
+      "same_as": "tray.tray_turtle"
+    },
+    "q4": {
+      "same_as": "tray.tray_turtle"
+    },
+    "q4.q4_reef": {
+      "source": "Openverse/Flickr",
+      "openverse_id": "8a8073a8-305f-474a-8ce9-ebdb8934a49f",
+      "source_url": "https://www.flickr.com/photos/51647007@N08/5179052223",
+      "file_url": "https://live.staticflickr.com/1417/5179052223_f7c8217350_b.jpg",
+      "title": "line1501",
+      "author": "NOAA Photo Library",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "note": "SK-066 (designer 23/11): NOAA Photo Library line1501: Buck Island Reef National Monument (St. Croix, Quần đảo Virgin thuộc Mỹ, biển Ca-ri-bê) nhìn từ máy bay: rạn san hô nâu xanh ôm quanh đảo không người ở trong nước xanh ngọc; photographer Sean Linehan, NOAA NGS; không phải ảnh vệ tinh, không thuyền, không nhà, không chữ."
+    },
+    "q4.q4_polyp": {
+      "same_as": "q2.q2_polyp"
+    },
+    "q4.q4_coral": {
+      "same_as": "tray.tray_branch_coral"
+    },
+    "q5": {
+      "same_as": "tray.tray_reef_fish"
+    },
+    "q5.q5_icy": {
+      "source": "Openverse/StockSnap",
+      "openverse_id": "497100cb-0f9f-4354-ab79-0f643f454b15",
+      "source_url": "https://stocksnap.io/photo/iceberg-ocean-SADCRYGJ8O",
+      "file_url": "https://cdn.stocksnap.io/img-thumbs/960w/SADCRYGJ8O.jpg",
+      "title": "Iceberg Ocean",
+      "author": "Travel Photographer",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0.0,
+        "top": 0.16,
+        "width": 1.0,
+        "height": 0.6
+      },
+      "note": "SK-066 (designer 23/11): bản cắt 5:2 riêng cho thẻ ba lựa chọn (chép mục tray_iceberg của da-va-dat/vo-trai-dat, cùng ảnh, cắt cả bề ngang, từ đỉnh tảng băng xuống mặt biển)."
+    },
+    "q5.q5_warm": {
+      "same_as": "learn.explore.explore_warm"
+    },
+    "q5.q5_river": {
+      "same_as": "tray_river",
+      "lesson": "be-mat-trai-dat/dat-va-nuoc-tren-trai-dat"
+    },
+    "q6": {
+      "same_as": "tray.tray_branch_coral"
+    },
+    "vocab.coral": {
+      "same_as": "tray.tray_branch_coral"
+    },
+    "vocab.reef": {
+      "same_as": "q4.q4_reef"
+    },
+    "vocab.polyp": {
+      "same_as": "q2.q2_polyp"
+    },
+    "vocab.skeleton": {
+      "same_as": "learn.explore.explore_skeleton"
+    },
+    "vocab.algae": {
+      "same_as": "tray.tray_green",
+      "lesson": "dai-duong/sinh-vat-phu-du",
+      "note": "SK-066 (designer 23/11): sửa sau tester vòng 1 (lỗi 14): thẻ từ algae dùng ảnh tảo xanh tí hon phóng to của bài 8 (CSIRO, Dunaliella), thấy rõ tảo; thay same_as explore_warm (ảnh rạn, không thấy tảo)."
+    },
+    "reward.brain_coral_card": {
+      "source": "Openverse/Flickr",
+      "openverse_id": "cb304d32-e6cc-4ab9-8092-93a3e5cf01e2",
+      "source_url": "https://www.flickr.com/photos/47445767@N05/15510809984",
+      "file_url": "https://live.staticflickr.com/7569/15510809984_8a86c70728_b.jpg",
+      "title": "Diploria strigosa (symmetrical brain coral) (San Salvador Island, Bahamas) 1",
+      "author": "James St. John",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "note": "SK-066 (designer 23/11): James St. John: một khối san hô não tròn còn sống (Diploria strigosa) màu vàng cam dưới nước nông ở San Salvador (Ba-ha-ma), cạnh quạt biển; không trắng bệch, không người."
+    }
+  }
+}

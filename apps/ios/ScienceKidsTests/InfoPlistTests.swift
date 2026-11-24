@@ -190,12 +190,13 @@ import UIKit
     /// SK-031: the card names its set (`collectible.set.<set>`); a set the app has no name for yet
     /// shows the generic "Cards" · "Thẻ", never the raw key. SK-032 (Duy 9/11) adds `dinosaurs`,
     /// SK-053 (Explorer #8 "Lớn lên") `life_cycles`, SK-058 (Explorer #9 "Núi, sông và biển") `landforms`,
-    /// SK-061 (Explorer #10 "Bầu trời ngày và đêm") `sky`, SK-065 (Discoverer #7 "Hệ Mặt Trời") `solar_system`.
+    /// SK-061 (Explorer #10 "Bầu trời ngày và đêm") `sky`, SK-065 (Discoverer #7 "Hệ Mặt Trời") `solar_system`,
+    /// SK-066 (Discoverer #8 "Đại dương") `ocean`, SK-067 (Discoverer #9 "Nước đổi dạng") `water_states`.
     @Test(arguments: [
-        ("en", "Earth cards", "Food cards", "Dinosaur cards", "Life cycle cards", "Landform cards", "Sky cards", "Solar System cards", "Cards"),
-        ("vi", "Thẻ Trái Đất", "Thẻ thực phẩm", "Thẻ khủng long", "Thẻ vòng đời", "Thẻ núi sông", "Thẻ bầu trời", "Thẻ hệ Mặt Trời", "Thẻ"),
+        ("en", "Earth cards", "Food cards", "Dinosaur cards", "Life cycle cards", "Landform cards", "Sky cards", "Solar System cards", "Ocean cards", "Water and ice cards", "Cards"),
+        ("vi", "Thẻ Trái Đất", "Thẻ thực phẩm", "Thẻ khủng long", "Thẻ vòng đời", "Thẻ núi sông", "Thẻ bầu trời", "Thẻ hệ Mặt Trời", "Thẻ đại dương", "Thẻ nước và băng", "Thẻ"),
     ])
-    func collectibleSetNames(language: String, earth: String, food: String, dinosaurs: String, lifeCycles: String, landforms: String, sky: String, solarSystem: String, generic: String) throws {
+    func collectibleSetNames(language: String, earth: String, food: String, dinosaurs: String, lifeCycles: String, landforms: String, sky: String, solarSystem: String, ocean: String, waterStates: String, generic: String) throws {
         let bundle = try Self.bundle(language)
         func name(_ set: String) -> String {
             bundle.localizedString(forKey: CollectibleSetName.key(for: set, in: bundle), value: "<missing>", table: nil)
@@ -213,6 +214,10 @@ import UIKit
         #expect(name("sky") == sky)
         #expect(CollectibleSetName.key(for: "solar_system", in: bundle) == "collectible.set.solar_system")
         #expect(name("solar_system") == solarSystem)
+        #expect(CollectibleSetName.key(for: "ocean", in: bundle) == "collectible.set.ocean")
+        #expect(name("ocean") == ocean)
+        #expect(CollectibleSetName.key(for: "water_states", in: bundle) == "collectible.set.water_states")
+        #expect(name("water_states") == waterStates)
         #expect(CollectibleSetName.key(for: "volcanoes", in: bundle) == CollectibleSetName.genericKey)
         #expect(name("volcanoes") == generic)
         #expect(name("") == generic)
