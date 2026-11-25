@@ -300,29 +300,34 @@ struct ExplorerTests {
         #expect(done.clips == item.explanationCorrect.voiceClips(for: .both))
     }
 
-    /// Bài 4 of Explorer #1: `capacity: 2`, two required groups; the tray succeeds with one of each.
-    @Test func twoPlaceTraySucceedsWithOneOfEachGroup() throws {
+    /// SK-072: Explorer `fill_no_limit` (as `sinh-vat-song-o-dau/01`, `capacity: 2`): any two
+    /// right items fill the tray, even of one group; a `limit` item is refused and never goes on.
+    @Test func twoPlaceTrayFillsWithAnyTwoRightItems() throws {
         var object = try #require(try JSONSerialization.jsonObject(with: Data(contentsOf: Self.lessonURL)) as? [String: Any])
         var play = try #require(object["play"] as? [String: Any])
+        #expect(play["success_when"] as? String == "fill_no_limit")
         play["capacity"] = 2
         var groups = try #require(play["groups"] as? [[String: Any]])
-        var second = groups[0]
-        second["key"] = "tray_plant"
-        second["label"] = ["en": "Plant", "vi": "Cây"]
-        groups.append(second)
+        var plant = groups[0]
+        plant["key"] = "tray_plant"
+        plant["label"] = ["en": "Plant", "vi": "Cây"]
+        groups.append(plant)
+        var rock = groups[0]
+        rock["key"] = "tray_rock"
+        rock["label"] = ["en": "Not alive", "vi": "Không sống"]
+        rock["role"] = "limit"
+        groups.append(rock)
         play["groups"] = groups
         var items = try #require(play["items"] as? [[String: Any]])
-        var plant = items[0]
-        plant["key"] = "tray_grass"
-        plant["label"] = ["en": "grass", "vi": "cỏ"]
-        plant["group"] = "tray_plant"
-        items.append(plant)
+        var cow = items[0]
+        cow["key"] = "tray_cow"
+        cow["label"] = ["en": "cow", "vi": "bò"]
+        var stone = items[0]
+        stone["key"] = "tray_stone"
+        stone["label"] = ["en": "stone", "vi": "đá"]
+        stone["group"] = "tray_rock"
+        items += [cow, stone]
         play["items"] = items
-        var messages = try #require(play["messages"] as? [String: Any])
-        var missing = try #require(messages["missing"] as? [String: Any])
-        missing["tray_plant"] = ["en": "Add a plant.", "vi": "Thêm một cây."]
-        messages["missing"] = missing
-        play["messages"] = messages
         object["play"] = play
         let lesson = try ContentDecoder().decodeLesson(from: JSONSerialization.data(withJSONObject: object))
         let session = LessonSession(
@@ -330,12 +335,22 @@ struct ExplorerTests {
             context: .init(childId: UUID(), timeZone: .current, languageMode: .bilingual, voiceMode: .both, presentation: .explorer),
             store: AttemptStore(directory: directory)
         )
-        #expect(session.tray?.capacity == 2)
-        session.tapTrayItem("tray_hen")
+        let tray = try #require(session.tray)
+        #expect(tray.successWhen == .fillNoLimit)
+        #expect(tray.messages.full == nil && tray.messages.missing == nil)
+        #expect(session.addToTray("tray_hen") == .added)
         #expect(session.trayState?.success == false)
-        session.tapTrayItem("tray_grass")
+        #expect(session.trayState?.message == .start, "fill_no_limit: not yet full is `start`, never `missing`")
+        #expect(session.trayState?.missing == [])
+        #expect(session.trayMessage == tray.messages.start)
+        #expect(session.addToTray("tray_stone") == .refused)
+        #expect(session.trayState?.tray == ["tray_hen"])
+        #expect(session.trayState?.refused == true)
+        #expect(session.trayMessage == tray.messages.hasLimited)
+        #expect(session.addToTray("tray_cow") == .added, "two animals, no plant: still right")
         #expect(session.trayState?.success == true)
-        #expect(session.trayState?.tray.count == 2)
+        #expect(session.trayState?.refused == false)
+        #expect(session.trayState?.tray == ["tray_hen", "tray_cow"])
     }
 
     // MARK: Reward (D1)

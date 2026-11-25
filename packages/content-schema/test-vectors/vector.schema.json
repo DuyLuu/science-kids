@@ -130,6 +130,10 @@
         "id": { "type": "string" },
         "description": { "type": "string", "minLength": 20 },
         "status": { "enum": ["confirmed", "proposed"] },
+        "source": {
+          "description": "Ticket thêm hoặc sửa case này, khi khác ticket gốc của bộ (ví dụ SK-072 cho các case khay từ chối món limit).",
+          "type": "string", "pattern": "^SK-[0-9]{3}$"
+        },
         "decision": {
           "anyOf": [
             { "$ref": "#/$defs/DecisionRef" },
@@ -235,10 +239,14 @@
     },
 
     "TrayBlock": {
-      "description": "Phần luật của block build_tray (SK-001): chỉ key, role, group, capacity. Chữ hiển thị bỏ đi.",
-      "type": "object", "required": ["capacity", "groups", "items"], "additionalProperties": false,
+      "description": "Phần luật của block build_tray (SK-001): chỉ key, role, group, capacity, success_when. Chữ hiển thị bỏ đi.",
+      "type": "object", "required": ["capacity", "success_when", "groups", "items"], "additionalProperties": false,
       "properties": {
         "capacity": { "type": "integer", "minimum": 1 },
+        "success_when": {
+          "description": "SK-072 B: all_required_and_no_limit (Discoverer) = đủ mỗi nhóm required và không có món limit; fill_no_limit (Explorer) = đủ capacity món và không có món limit, missing luôn rỗng.",
+          "enum": ["all_required_and_no_limit", "fill_no_limit"]
+        },
         "groups": { "type": "array", "minItems": 1, "items": {
           "type": "object", "required": ["key", "role"], "additionalProperties": false,
           "properties": { "key": { "$ref": "#/$defs/Key" }, "role": { "enum": ["required", "limit", "neutral"] } } } },
@@ -256,10 +264,14 @@
       }
     },
     "BuildTrayResult": {
-      "type": "object", "required": ["tray", "full", "missing", "has_limited", "success", "message"], "additionalProperties": false,
+      "type": "object", "required": ["tray", "full", "refused", "missing", "has_limited", "success", "message"], "additionalProperties": false,
       "properties": {
         "tray": { "type": "array", "items": { "$ref": "#/$defs/Key" } },
         "full": { "type": "boolean" },
+        "refused": {
+          "description": "SK-072 A: lần chạm cuối là một món limit mới nên bị từ chối (mâm không đổi, món không bao giờ có dấu chọn). Không bao giờ cùng true với full.",
+          "type": "boolean"
+        },
         "missing": { "type": "array", "uniqueItems": true, "items": { "$ref": "#/$defs/Key" } },
         "has_limited": { "type": "boolean" },
         "success": { "type": "boolean" },

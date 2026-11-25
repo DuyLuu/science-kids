@@ -304,8 +304,9 @@ messages.full.en: No more room! Tap one to take it off.
 messages.full.vi: Hết chỗ rồi! Em chạm vào để bỏ ra nhé.
 messages.balanced.en: Great! All four are much bigger than Earth.
 messages.balanced.vi: Tuyệt! Cả bốn đều to hơn Trái Đất rất nhiều.
-messages.has_limited.en: That is not a giant planet. Tap it to take it off.
-messages.has_limited.vi: Đó không phải hành tinh khổng lồ. Em chạm vào để bỏ ra nhé.
+messages.has_limited.en: That is not a giant planet.
+messages.has_limited.vi: Đó không phải hành tinh khổng lồ.
+> SK-072 (25/11): bỏ vế "Tap it to take it off." · "Em chạm vào để bỏ ra nhé." Món sai giờ không vào khay, nên không có gì để bỏ ra. Sinh lại hai clip.
 messages.missing.tray_jupiter_group.en: You still need the biggest planet.
 messages.missing.tray_jupiter_group.vi: Em còn thiếu hành tinh to nhất.
 messages.missing.tray_saturn_group.en: You still need the planet with the widest rings.

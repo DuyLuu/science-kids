@@ -574,23 +574,23 @@
       "id": "aeb7debc-28ed-4fd8-a192-8a9e5a581455",
       "key": "q2",
       "format": "single_choice",
-      "version": 1,
+      "version": 2,
       "dok": 1,
       "prompt": {
         "en": "Pick the missing word",
         "vi": "Chọn từ còn thiếu"
       },
       "hint": {
-        "en": "Rice helps you run and play. What does it give you?",
-        "vi": "Cơm giúp em chạy nhảy, vui chơi. Cơm cho em thứ gì?"
+        "en": "Think what helps your body grow and stay well.",
+        "vi": "Em nghĩ xem thứ gì giúp cơ thể lớn và khoẻ nhé."
       },
       "explanation_correct": {
-        "en": "Carbohydrates give us energy to run and play.",
-        "vi": "Chất bột đường cho ta năng lượng để chạy nhảy, vui chơi."
+        "en": "Nutrients help your body grow, move and stay well.",
+        "vi": "Chất dinh dưỡng giúp cơ thể lớn lên, vận động và khoẻ mạnh."
       },
       "explanation_wrong": {
-        "en": "The answer is energy. Rice and bread give us energy.",
-        "vi": "Đáp án là năng lượng. Cơm và bánh mì cho ta năng lượng."
+        "en": "Food gives us nutrients, like protein, fat and vitamins.",
+        "vi": "Thức ăn cho ta chất dinh dưỡng, như đạm, béo, vitamin."
       },
       "options": [
         {
@@ -812,12 +812,12 @@
         "vi": "Na nói đúng không?"
       },
       "instruction": {
-        "en": "Challenge: spot the mistake",
-        "vi": "Thử thách: bắt lỗi sai"
+        "en": "Challenge: check Na's idea",
+        "vi": "Thử thách: kiểm tra ý của Na"
       },
       "hint": {
-        "en": "Remember: fats give us energy and keep us warm.",
-        "vi": "Nhớ lại phần học: Chất béo cho ta năng lượng và giữ ấm cơ thể."
+        "en": "Think about what fat does for your body.",
+        "vi": "Em nghĩ xem chất béo làm gì cho cơ thể nhé."
       },
       "explanation_correct": {
         "en": "A little fat gives us energy and keeps us warm.",

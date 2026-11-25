@@ -223,7 +223,7 @@ term_keys: antarctic, huddle
 
 ## Chơi
 
-> Bé chọn ba con vật Nam Cực: một con chim cánh cụt, một con hải cẩu, một con cá voi. Cả ba kiếm ăn dưới biển (ý chính hai). Đạt khi đủ ba nhóm và không chọn con vật nơi khác.
+> Bé chọn ba con vật Nam Cực: một con chim cánh cụt, một con hải cẩu, một con cá voi. Cả ba kiếm ăn dưới biển (ý chính hai). Đạt khi khay có đủ ba con vật Nam Cực (SK-072, `fill_no_limit`: không cần mỗi nhóm một con; hai con chim cánh cụt và một con hải cẩu vẫn đạt). Con vật nơi khác không vào khay: nó trượt về kệ và app đọc `has_limited`. Bỏ "đủ nhóm" không làm mất ý chính: ý chính hai đúng với mọi bộ ba đạt.
 > Món bẫy là ba con vật Bắc Cực của bài 1, mỗi con giống một nhóm: gấu trắng (đúng ý misconception: nơi băng giá nào cũng có gấu trắng), hải mã (thân to nằm trên băng, giống hải cẩu), cú tuyết (chim trên nền tuyết, giống chim cánh cụt). Bé phải nghĩ về nơi sống, không chọn theo nền băng hay theo dáng.
 > Kệ bảy món, toàn ảnh chụp. Hai món chim cánh cụt (hoàng đế, Adélie) cùng nhóm; nhãn món Adélie là "Penguin" · "Chim cánh cụt", tên loài chỉ ở `brief`.
 
@@ -234,22 +234,15 @@ version: 1
 prompt.en: Pick three Antarctic animals
 prompt.vi: Chọn ba con vật sống ở Nam Cực
 capacity: 3
-success_when: all_required_and_no_limit
-messages.start.en: Find a penguin, a seal and a whale.
-messages.start.vi: Em tìm một con chim cánh cụt, một con hải cẩu và một con cá voi nhé.
-messages.full.en: No more room! Tap one to take it off.
-messages.full.vi: Hết chỗ rồi! Em chạm vào để bỏ ra nhé.
+success_when: fill_no_limit
+messages.start.en: Pick three Antarctic animals.
+messages.start.vi: Em chọn ba con vật sống ở Nam Cực nhé.
 messages.balanced.en: Great! They all find food in the sea.
 messages.balanced.vi: Tuyệt! Cả ba con đều tìm thức ăn dưới biển.
 messages.has_limited.en: That one does not live in the Antarctic.
 messages.has_limited.vi: Con này không sống ở Nam Cực.
-messages.missing.tray_penguins.en: You still need a penguin.
-messages.missing.tray_penguins.vi: Em còn thiếu một con chim cánh cụt.
-messages.missing.tray_seals.en: You still need a seal.
-messages.missing.tray_seals.vi: Em còn thiếu một con hải cẩu.
-messages.missing.tray_whales.en: You still need a whale.
-messages.missing.tray_whales.vi: Em còn thiếu một con cá voi.
 > Lời nhắn `has_limited` đúng với cả ba món bẫy. Lời nhắn `balanced` đúng với mọi bộ ba đạt (chim cánh cụt nào, hải cẩu, cá voi đều kiếm ăn dưới biển).
+> SK-072 (25/11): `success_when` đổi sang `fill_no_limit`; bỏ `messages.full` và ba `messages.missing.*`. `start` cũ "Find a penguin, a seal and a whale." · "Em tìm một con chim cánh cụt, một con hải cẩu và một con cá voi nhé." nêu tên ba nhóm, đổi thành lời mời chọn ba con. Sinh lại hai clip `start`.
 > [CẦN KIỂM] Gấu trắng, hải mã, cú tuyết không sống ở Nam Cực; cá voi lưng gù tới biển Nam Cực kiếm ăn.
 
 #### group tray_penguins
@@ -648,7 +641,7 @@ image.alt.vi: Chim cánh cụt hoàng đế trên băng
 
 - **Block và format:** Học `explore_groups` bốn nhóm + `word_list` (antarctic, huddle). Chơi `build_tray` ba chỗ, ba nhóm `required`, một nhóm `limit`, bảy món. Khởi động `single_choice` (w1, hai lựa chọn), `true_false` (w2 Đúng). Quiz `single_choice` (q1, q3, q4; ba lựa chọn), `true_false` (q2 Đúng, q5 Đúng, q6 Sai). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`polar_bears_in_antarctic`). Không có `labels` ở câu `true_false`.
 - **Vị trí đáp án:** app xáo lựa chọn (SK-047). Thứ tự trong file theo bảng ở `_topic.md`: w1 đáp án ở chỗ một, q1 chỗ hai, q3 chỗ ba, q4 chỗ một.
-- **Màn Chơi, ví dụ để kiểm:** Chim cánh cụt hoàng đế, Hải cẩu, Cá voi → `balanced`; Chim cánh cụt, Hải mã, Cá voi → `has_limited`; Chim cánh cụt hoàng đế, Chim cánh cụt, Hải cẩu → `missing.tray_whales`; Gấu trắng, Hải cẩu, Cá voi → `has_limited`.
+- **Màn Chơi, ví dụ để kiểm (SK-072, `fill_no_limit`):** Chim cánh cụt hoàng đế, Hải cẩu, Cá voi → `balanced`; Chim cánh cụt hoàng đế, Chim cánh cụt, Hải cẩu → `balanced`; Hải cẩu, Cá voi (hai món) → `start`; đưa Gấu trắng, Hải mã hay Cú tuyết vào → món bị từ chối, trượt về kệ, app đọc `has_limited`, khay không đổi.
 - **Key:** nhóm Chơi là `tray_penguins`, `tray_seals`, `tray_whales`, `tray_not`; món là `tray_emperor`, `tray_adelie`, `tray_seal`, `tray_whale`, `tray_bear`, `tray_walrus`, `tray_owl` (không trùng key nhóm).
 - **Khởi động trỏ sang bài khác:** w1 → `noi-song-tren-trai-dat/bac-cuc` (bài 1 phải có id trước: chạy `ids` cho `_topic.md`, bài 1, rồi bài này); w2 → `goi-ten-va-nhom-dong-vat/chim-va-bo-sat` (đã có id).
 - **Từ EN có thể ngoài Starters/Movers:** Antarctic, Arctic, icy, huddle, huddling, emperor penguin, penguin, seal, whale, walrus, reindeer, snowy owl, douc, buffalo, flippers, dive, layer, warmest, underwater. Nghe thử giọng EN đọc "Antarctic", "huddle", "emperor penguin".

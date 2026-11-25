@@ -192,8 +192,8 @@ term_keys: human, feature
 
 ## Chơi
 
-> Bé chọn ba loài động vật có lông hoặc có tóc: một thú cưng (mèo, chó), một vật nuôi trong chuồng (trâu), và con người. Đạt khi đủ ba nhóm và không chọn con nào không có lông, không có tóc.
-> Nhóm People bắt buộc: muốn đạt, bé phải đặt con người cạnh mèo và trâu (sửa `humans_not_animals`). Món bẫy là con vật bé quen nhưng không có lông hay tóc (cá chép, ếch, thằn lằn); không có con chim (chữ "lông" trong tiếng Việt). Bảy món, cả kệ ảnh chụp.
+> Bé chọn ba loài động vật có lông hoặc có tóc; kệ có thú cưng (mèo, chó), vật nuôi trong chuồng (trâu) và con người. Đạt khi khay có đủ ba loài có lông hay tóc, không cần mỗi nhóm một món (`fill_no_limit`, SK-072); con không có lông, không có tóc bị từ chối, không lên khay.
+> Trước SK-072, nhóm People bắt buộc: muốn đạt, bé phải đặt con người cạnh mèo và trâu (sửa `humans_not_animals`). Nay không bắt buộc nữa (xem ghi chú ở khối `tray`). Món bẫy là con vật bé quen nhưng không có lông hay tóc (cá chép, ếch, thằn lằn); không có con chim (chữ "lông" trong tiếng Việt). Bảy món, cả kệ ảnh chụp.
 
 ### tray
 id: e77c4a9b-d479-40b8-a642-5dfee179287e
@@ -202,22 +202,16 @@ version: 1
 prompt.en: Pick three animals with hair or fur
 prompt.vi: Chọn ba loài động vật có lông hoặc có tóc
 capacity: 3
-success_when: all_required_and_no_limit
-messages.start.en: Find a pet, a farm animal and people.
-messages.start.vi: Em tìm một thú cưng, một vật nuôi trong chuồng và con người nhé.
-messages.full.en: No more room! Tap one to take it off.
-messages.full.vi: Hết chỗ rồi! Em chạm vào để bỏ ra nhé.
+success_when: fill_no_limit
+messages.start.en: Pick three. People have hair, too!
+messages.start.vi: Em chọn ba loài nhé. Con người cũng có tóc đó!
 messages.balanced.en: Great! They are all mammals, like you.
 messages.balanced.vi: Tuyệt! Cả ba đều là động vật có vú, giống em.
 messages.has_limited.en: That one has no hair or fur.
 messages.has_limited.vi: Con này không có lông, cũng không có tóc.
-messages.missing.tray_pet.en: You still need a pet.
-messages.missing.tray_pet.vi: Em còn thiếu một thú cưng.
-messages.missing.tray_farm.en: You still need a farm animal.
-messages.missing.tray_farm.vi: Em còn thiếu một vật nuôi trong chuồng.
-messages.missing.tray_people.en: You still need people. People are mammals, too.
-messages.missing.tray_people.vi: Em còn thiếu con người. Con người cũng là động vật có vú.
 > Lời nhắn `has_limited` đúng với cả ba món bẫy (cá chép có vảy, ếch da trơn, thằn lằn có vảy).
+> SK-072: bỏ `messages.full`, `messages.missing.*` (cả câu `missing.tray_people` "People are mammals, too."). `start` cũ "Find a pet, a farm animal and people." nêu ba nhóm, đã đổi; câu mới nhắc con người cũng có tóc, để bé nghĩ tới món con người mà không bắt buộc. `balanced` "like you" đúng với mọi khay ba loài có lông, tóc nên giữ.
+> **SK-072, Chơi mất ý chính:** nhóm People không còn bắt buộc. Bé chọn mèo, chó, trâu vẫn đạt mà không đặt con người vào khay, nên Chơi không còn sửa `humans_not_animals` (ý chính ba). Ý này vẫn có ở ô Học Mammals, People, câu q4, q6 và lời `balanced` "like you". Chờ SK-071 (xếp vào giỏ).
 
 #### group tray_pet
 label.en: Pet
@@ -590,6 +584,6 @@ image.alt.vi: Mái tóc của bạn nhỏ, nhìn từ phía sau
 
 - **Block và format:** Học `explore_groups` bốn nhóm + `word_list` (human, feature). Chơi `build_tray` ba chỗ, ba nhóm `required`, một nhóm `limit`, bảy món. Khởi động `true_false` (w1 Sai), `single_choice` (w2, hai lựa chọn). Quiz `single_choice` (q1, q3, q4; ba lựa chọn), `true_false` (q2 Đúng, q5 Đúng, q6 Sai). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`humans_not_animals`). Không có `labels` ở câu `true_false`.
 - **Vị trí đáp án:** app xáo lựa chọn (SK-047). Thứ tự trong file theo bảng ở `_topic.md`: w2 chỗ một (trên hai), q1 chỗ hai, q3 chỗ ba, q4 chỗ một.
-- **Màn Chơi, ví dụ để kiểm:** Con mèo, Con trâu, Con người → `balanced`; Con chó, Con trâu, Con ếch → `has_limited`; Con mèo, Con chó, Con người → `missing.tray_farm`; Con mèo, Con trâu, Thằn lằn → `has_limited`.
+- **Màn Chơi, ví dụ để kiểm (`fill_no_limit`, SK-072):** Con mèo, Con trâu, Con người → `balanced`; Con mèo, Con chó, Con trâu → `balanced` (không cần con người); Con chó, Con người → `start`; kéo Cá chép, Con ếch hay Thằn lằn vào khay → bị từ chối, đọc `has_limited`, khay không đổi.
 - **Khởi động trỏ sang chủ đề khác:** w1 → `goi-ten-va-nhom-dong-vat/dong-vat-co-vu`, w2 → `goi-ten-va-nhom-dong-vat/co-the-cac-con-vat` (hai bài đã có id).
 - **Từ EN có thể ngoài Starters/Movers:** human, feature, mammal, mammals, features, form groups, trunk, fins, feathers, scales, puppies, kittens, buffalo, buffaloes, carp, lizard, goldfish, stream, rice grains. Nghe thử giọng EN đọc "buffaloes", "mammals", "features".

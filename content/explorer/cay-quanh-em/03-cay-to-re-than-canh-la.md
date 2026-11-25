@@ -176,32 +176,26 @@ term_keys: tree, tree_trunk, branch
 
 ## Chơi
 
-> Bé tìm ba bộ phận của cây to: rễ, thân cây (thân cây to hoặc vỏ cây), lá (lá bàng xanh hoặc lá bàng đỏ). Đạt khi đủ ba nhóm và không chọn con vật.
+> Bé tìm ba bộ phận của cây to: rễ, thân cây (thân cây to hoặc vỏ cây), lá (lá bàng xanh hoặc lá bàng đỏ). Đạt khi khay có đủ ba bộ phận của cây, không cần mỗi nhóm một món (`fill_no_limit`, SK-072); con vật bị từ chối, không lên khay.
 > Món bẫy: chim sẻ, con ve: hay gặp trên cây nhưng không phải bộ phận của cây. Kệ bảy món, toàn ảnh chụp. Ảnh con ve có vỏ cây làm nền: nhãn món là "Cicada" · "Con ve", con ve to rõ giữa khung.
 
 ### tray
 id: 8749887f-df1e-4427-b2c3-9158708161da
 type: build_tray
 version: 1
-prompt.en: Find the roots, trunk and leaves
-prompt.vi: Tìm rễ, thân cây và lá
+prompt.en: Find the parts of a tree
+prompt.vi: Tìm các bộ phận của cây
 capacity: 3
-success_when: all_required_and_no_limit
-messages.start.en: Go from the ground up the tree.
-messages.start.vi: Em tìm từ dưới đất lên ngọn cây nhé.
-messages.full.en: No more room! Tap one to take it off.
-messages.full.vi: Hết chỗ rồi! Em chạm vào để bỏ ra nhé.
-messages.balanced.en: Great! You found three parts of a tree.
-messages.balanced.vi: Tuyệt! Em đã tìm được ba bộ phận của cây.
+success_when: fill_no_limit
+messages.start.en: Pick three parts of a tree.
+messages.start.vi: Em chọn ba bộ phận của cây nhé.
+messages.balanced.en: Great! These are all parts of a tree.
+messages.balanced.vi: Tuyệt! Đây đều là bộ phận của cây.
 messages.has_limited.en: That animal just visits the tree.
 messages.has_limited.vi: Con vật này chỉ đến chơi trên cây thôi.
-messages.missing.tray_root.en: You still need the roots.
-messages.missing.tray_root.vi: Em còn thiếu rễ cây.
-messages.missing.tray_trunk.en: You still need the trunk.
-messages.missing.tray_trunk.vi: Em còn thiếu thân cây.
-messages.missing.tray_leaves.en: You still need some leaves.
-messages.missing.tray_leaves.vi: Em còn thiếu lá cây.
-> Lời nhắn `has_limited` đúng với cả hai món bẫy.
+> Lời nhắn `has_limited` đúng với cả hai món bẫy (chim sẻ, con ve).
+> SK-072: bỏ `messages.full`, `messages.missing.*`. `prompt` cũ "Find the roots, trunk and leaves" · "Tìm rễ, thân cây và lá" nêu ba nhóm; `start` cũ "Go from the ground up the tree." mời đi đủ từ rễ lên lá; `balanced` cũ "You found three parts of a tree." sai khi khay có vỏ cây và thân cây (cùng là thân). Cả ba đã đổi.
+> **SK-072, Chơi mất ý chính:** bỏ "đủ nhóm" thì khay không còn đòi đủ rễ, thân, lá (bé chọn vỏ cây, thân cây to, lá bàng xanh vẫn đạt, không có rễ). Ý "rễ nằm dưới đất" (ý chính hai) không còn ở Chơi; vẫn có ở Học và Quiz. Chờ SK-071 (xếp vào giỏ).
 
 #### group tray_root
 label.en: Roots
@@ -567,7 +561,7 @@ image.alt.vi: Hoa đỏ trên cây trụi lá
 
 - **Block và format:** Học `explore_groups` bốn nhóm + `word_list` (tree, tree_trunk, branch). Chơi `build_tray` ba chỗ, ba nhóm `required`, một nhóm `limit`, bảy món. Khởi động `true_false` (w1 Sai, w2 Đúng). Quiz `single_choice` (q1, q5; ba lựa chọn), `true_false` (q2 Đúng, q3 Sai, q6 Sai), `order_sequence` (q4). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`trees_not_plants`). Không có `labels` ở câu `true_false`.
 - **`order_sequence` q4:** thứ tự đúng `q4_roots`, `q4_trunk`, `q4_leaves`.
-- **Màn Chơi, ví dụ để kiểm:** Rễ to ở gốc, Thân cây to, Lá bàng xanh → `balanced`; Rễ to ở gốc, Vỏ cây, Lá bàng đỏ → `balanced`; Thân cây to, Vỏ cây, Lá bàng xanh → `missing.tray_root`; Rễ to ở gốc, Thân cây to, Chim sẻ → `has_limited`. Nhãn món "Big roots", "Thick trunk" khác nhãn nhóm "Roots", "Trunk" (sửa 18/11 theo rà chữ tester N4).
+- **Màn Chơi, ví dụ để kiểm (`fill_no_limit`, SK-072):** Rễ to ở gốc, Thân cây to, Lá bàng xanh → `balanced`; Thân cây to, Vỏ cây, Lá bàng xanh → `balanced` (không cần đủ nhóm); Rễ to ở gốc, Lá bàng đỏ → `start`; kéo Chim sẻ hay Con ve vào khay → bị từ chối, đọc `has_limited`, khay không đổi. Nhãn món "Big roots", "Thick trunk" khác nhãn nhóm "Roots", "Trunk" (sửa 18/11 theo rà chữ tester N4).
 - **Khởi động trỏ:** w1 → `cay-quanh-em/cay-can-gi-de-lon` (bài 2 phải có id trước), w2 → `sinh-vat-song-o-dau/nhung-noi-song-nho-xiu` (đã có id).
 - **Từ vựng:** key `tree_trunk`, `term.en` "trunk". Không trùng key `trunk` của *Gọi tên và nhóm động vật* bài 5 (key chỉ cần duy nhất trong bài; đặt khác để dễ tra).
 - **Từ EN có thể ngoài Starters/Movers:** trunk, branch, bark, roots, shade, nests, Indian almond, kapok, beetles, cicada, sparrow, bare, underground.

@@ -11,6 +11,7 @@ import SwiftUI
 /// group's touch target. A tap on the veil closes; the sheet itself does not. A picked item
 /// carries the đỏ son check seal on the sheet's corner. VoiceOver: a modal; focus on the
 /// picture (its label is the name), then the speaker, then close; the escape gesture closes.
+/// SK-072: the caller fades the whole view (veil and sheet together) in and out; nothing scales.
 struct PlayZoomSheet: View {
     let item: TrayItem
     let picked: Bool

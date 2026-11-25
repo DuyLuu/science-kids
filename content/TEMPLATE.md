@@ -593,11 +593,11 @@ type: build_tray
 prompt.en: …
 prompt.vi: …
 capacity: 4
-success_when: all_required_and_no_limit
+success_when: all_required_and_no_limit   (Discoverer, Scientist; Explorer dùng fill_no_limit, xem đoạn "Luật khay" ngay dưới khung)
 messages.start.en: …   messages.balanced.*   messages.has_limited.*
-messages.full.en: No more room! Tap one to take it off.   (chữ chung mọi bài, khớp nhãn "tap one to take it off · chạm vào để bỏ ra" của app; lời nhắn không gọi tên vật chứa: tray, mâm, khay)
+messages.full.en: No more room! Tap one to take it off.   (chỉ khi all_required_and_no_limit; chữ chung mọi bài, khớp nhãn "tap one to take it off · chạm vào để bỏ ra" của app; lời nhắn không gọi tên vật chứa: tray, mâm, khay)
 messages.full.vi: Hết chỗ rồi! Em chạm vào để bỏ ra nhé.
-messages.missing.<key nhóm required>.en: …
+messages.missing.<key nhóm required>.en: …   (chỉ khi all_required_and_no_limit)
 #### group tray_carb
 label.en: …
 label.vi: …
@@ -613,6 +613,17 @@ image.alt.vi: …
 ````
 
 (Ghi chú trong ngoặc ở mục C chỉ để giải thích, không chép vào bài. Mỗi `messages.*` viết thành hai dòng `.en` và `.vi` riêng.)
+
+**Luật khay `build_tray` (SK-072, 25/11)** *(nháp AI)*
+- **Món sai không vào khay, ở mọi nhóm tuổi.** Bé đưa món thuộc nhóm `role: limit` vào khay thì món bị từ chối: trượt về kệ, không có dấu chọn, app đọc `messages.has_limited`. Bé không bao giờ phải tự bỏ món sai ra.
+- **`messages.has_limited`** là phản hồi cho món vừa đưa vào, phát mỗi lần bé chọn một món bẫy. Câu nói vì sao món không hợp và phải đúng với **từng** món bẫy (một câu chung cho cả nhóm `limit`). Không nói "Tap it to take it off" · "chạm vào để bỏ ra", không nói "khay có…", "trên khay…": món sai không bao giờ nằm trên khay.
+- **Explorer: `success_when: fill_no_limit`.** Khay đạt khi đủ `capacity` món và không món nào thuộc nhóm `limit`; không đòi mỗi nhóm `required` một món. Vì vậy:
+  - **không viết** `messages.full.*` và `messages.missing.*` (không bao giờ phát; `validate` cảnh báo nếu còn);
+  - `messages.start` là lời mời chọn đủ món đúng chủ đề, có số món, không nêu tên nhóm con (ví dụ "Pick three Arctic animals." · "Em chọn ba con vật sống ở Bắc Cực nhé."); câu này phát cả khi khay đã có một, hai món;
+  - `prompt` và `messages.balanced` phải đúng khi bé chọn đủ món đúng mà cùng một nhóm (ba con lông dày vẫn đạt). Không viết "ba con khác nhau", "một con đi, một con bơi, một con bay";
+  - nhóm `required` vẫn giữ để chia kệ và cho SK-071; số món không thuộc nhóm `limit` phải từ `capacity` trở lên (`validate` báo `tray_unreachable` nếu thiếu).
+- **Discoverer, Scientist: `success_when: all_required_and_no_limit`** như cũ (đủ mỗi nhóm `required`, không món `limit`); vẫn cần `messages.full` và `messages.missing.<key nhóm required>`.
+- Dòng "Màn Chơi, ví dụ để kiểm" trong Ghi chú của bài Explorer chỉ dùng `start`, `has_limited`, `balanced`.
 
 ## D. Bảng ánh xạ markdown → trường SK-001
 
@@ -714,7 +725,7 @@ image.alt.vi: …
 | `explore_groups` | `prompt.*` · `complete_when:` · mỗi `#### group <key>`: `label.*` · `color:` · `sentence.*` · `fact.*` (không bắt buộc, SK-070) · `image.*` · `examples.<n>.*` | `prompt` · `complete_when` · `groups[]`: `key` · `label` · `color` · `sentence` · `fact?` (cặp `en`/`vi`, có thì đủ hai thứ tiếng) · `image?` · `examples[n-1]` |
 | `sentence_card` | `text.*` · `image.*` | `text` · `image?` |
 | `word_list` | `title.*` · `term_keys: k1, k2` | `title?` · `term_keys[]` (key trong `## Từ vựng`) |
-| `build_tray` | `prompt.*` · `capacity:` · `success_when:` · `messages.start.*` · `messages.full.*` · `messages.balanced.*` · `messages.has_limited.*` · `messages.missing.<key nhóm>.*` · mỗi `#### group <key>`: `label.*` · `color:` · `role:` · mỗi `#### item <key>`: `label.*` · `group:` · `image.*` | `prompt` · `capacity` · `success_when` · `messages.start` · `.full` · `.balanced` · `.has_limited` · `.missing.<key nhóm>` · `groups[]`: `key` · `label` · `color` · `role` · `items[]`: `key` · `label` · `group` · `image?` |
+| `build_tray` | `prompt.*` · `capacity:` · `success_when:` (`all_required_and_no_limit` hoặc `fill_no_limit`, SK-072) · `messages.start.*` · `messages.full.*` (bỏ khi `fill_no_limit`) · `messages.balanced.*` · `messages.has_limited.*` · `messages.missing.<key nhóm>.*` (bỏ khi `fill_no_limit`) · mỗi `#### group <key>`: `label.*` · `color:` · `role:` · mỗi `#### item <key>`: `label.*` · `group:` · `image.*` | `prompt` · `capacity` · `success_when` · `messages.start` · `.full` · `.balanced` · `.has_limited` · `.missing.<key nhóm>` · `groups[]`: `key` · `label` · `color` · `role` · `items[]`: `key` · `label` · `group` · `image?` |
 
 **VocabTerm** (dưới `## Từ vựng`)
 

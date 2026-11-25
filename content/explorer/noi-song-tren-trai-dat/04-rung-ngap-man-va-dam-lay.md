@@ -217,7 +217,7 @@ term_keys: swamp, mud
 
 ## Chơi
 
-> Bé chọn ba con vật sống ở nơi lầy lội: một con cá, một con cua, một con chim. Đạt khi đủ ba nhóm và không chọn con vật nơi khác.
+> Bé chọn ba con vật sống ở nơi lầy lội; kệ có cá, cua và chim. Đạt khi khay có đủ ba con vật nơi lầy lội (SK-072, `fill_no_limit`: không cần mỗi nhóm một con; cá thòi lòi, cá rô đồng, con cò vẫn đạt). Con vật nơi khác không vào khay: nó trượt về kệ và app đọc `has_limited`. Bỏ "đủ nhóm" không làm mất ý chính (nơi lầy lội có nhiều con vật).
 > Món bẫy giống một nhóm nhưng sống nơi khác: cá heo bơi như cá nhưng sống ngoài biển; chim hồng hoàng là chim của rừng mưa (bài 3); chim cánh cụt hoàng đế là chim của Nam Cực (bài 2). Bé phải nghĩ về nơi sống, không chọn theo dáng.
 > Năm món đúng (cá thòi lòi, cá rô đồng, con còng, con sếu, con cò) cho bé thấy nơi lầy lội có rất nhiều con vật: sửa `swamps_have_no_life` thêm một lần bằng tay. Kệ tám món, toàn ảnh chụp.
 > Không có bẫy giống nhóm "Cua" (tester n7, 16/11, giữ): cua đồng, cua biển bé quen đều hay sống ở bùn ruộng, bùn ven biển, nên một món bẫy "cua không sống ở nơi lầy lội" sẽ nước đôi. Hai bẫy chim (hồng hoàng, chim cánh cụt hoàng đế) khác nhau rõ về nơi sống (rừng, băng).
@@ -229,22 +229,15 @@ version: 1
 prompt.en: Pick three animals from muddy places
 prompt.vi: Chọn ba con vật sống ở nơi lầy lội
 capacity: 3
-success_when: all_required_and_no_limit
-messages.start.en: Find a fish, a crab and a bird.
-messages.start.vi: Em tìm một con cá, một con cua và một con chim nhé.
-messages.full.en: No more room! Tap one to take it off.
-messages.full.vi: Hết chỗ rồi! Em chạm vào để bỏ ra nhé.
+success_when: fill_no_limit
+messages.start.en: Pick three animals from muddy places.
+messages.start.vi: Em chọn ba con vật sống ở nơi lầy lội nhé.
 messages.balanced.en: Great! They all live in muddy places.
 messages.balanced.vi: Tuyệt! Cả ba con đều sống ở nơi lầy lội.
 messages.has_limited.en: That one does not live in muddy places.
 messages.has_limited.vi: Con này không sống ở nơi lầy lội.
-messages.missing.tray_fish.en: You still need a fish.
-messages.missing.tray_fish.vi: Em còn thiếu một con cá.
-messages.missing.tray_crab.en: You still need a crab.
-messages.missing.tray_crab.vi: Em còn thiếu một con cua.
-messages.missing.tray_bird.en: You still need a bird.
-messages.missing.tray_bird.vi: Em còn thiếu một con chim.
-> Lời nhắn `has_limited` đúng với cả ba món bẫy (cá heo trong ảnh là cá heo biển khơi; chim hồng hoàng, chim cánh cụt hoàng đế). Lời nhắn `balanced` đúng với mọi bộ ba hợp lệ (cá rô đồng sống ở ruộng, đầm; cò kiếm ăn ở ruộng, đầm, rừng ngập mặn).
+> Lời nhắn `has_limited` đúng với cả ba món bẫy (cá heo trong ảnh là cá heo biển khơi; chim hồng hoàng, chim cánh cụt hoàng đế). Lời nhắn `balanced` đúng với mọi bộ ba hợp lệ, kể cả ba con cùng nhóm (cá rô đồng sống ở ruộng, đầm; cò kiếm ăn ở ruộng, đầm, rừng ngập mặn).
+> SK-072 (25/11): `success_when` đổi sang `fill_no_limit`; bỏ `messages.full` và ba `messages.missing.*`. `start` cũ "Find a fish, a crab and a bird." · "Em tìm một con cá, một con cua và một con chim nhé." nêu tên ba nhóm, đổi thành lời mời chọn ba con. Sinh lại hai clip `start`.
 > [CẦN KIỂM] Vài loài cá heo (cá heo Irrawaddy) sống ở cửa sông, có khi vào vùng rừng ngập mặn; ảnh `tray_dolphin` là cá heo nhảy giữa biển khơi, nên lời nhắn đúng với ảnh.
 
 #### group tray_fish
@@ -648,6 +641,6 @@ image.alt.vi: Con sếu đứng trong nước nông
 
 - **Block và format:** Học `explore_groups` bốn nhóm + `word_list` (swamp, mud). Chơi `build_tray` ba chỗ, ba nhóm `required`, một nhóm `limit`, tám món. Khởi động `single_choice` (w1, hai lựa chọn), `true_false` (w2 Đúng). Quiz `single_choice` (q1, q3, q4; ba lựa chọn), `true_false` (q2 Đúng, q5 Đúng, q6 Sai). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`swamps_have_no_life`). Không có `labels` ở câu `true_false`.
 - **Thứ tự lựa chọn trong file** (theo bảng ở `_topic.md`; app xáo trên màn, SK-047): w1 đáp án ở chỗ một, q1 chỗ hai, q3 chỗ ba, q4 chỗ một.
-- **Màn Chơi, ví dụ để kiểm:** Cá thòi lòi, Con còng, Con sếu → `balanced`; Cá rô đồng, Con còng, Con cò → `balanced`; Cá rô đồng, Con còng, Cá heo → `has_limited`; Cá thòi lòi, Cá rô đồng, Con cò → `missing.tray_crab`; Cá thòi lòi, Con còng, Chim hồng hoàng → `has_limited`.
+- **Màn Chơi, ví dụ để kiểm (SK-072, `fill_no_limit`):** Cá thòi lòi, Con còng, Con sếu → `balanced`; Cá thòi lòi, Cá rô đồng, Con cò → `balanced`; Con sếu, Con cò (hai món) → `start`; đưa Cá heo, Chim hồng hoàng hay Chim cánh cụt hoàng đế vào → món bị từ chối, trượt về kệ, app đọc `has_limited`, khay không đổi.
 - **Khởi động trỏ sang bài khác:** w1 → `noi-song-tren-trai-dat/rung-mua-nhiet-doi` (bài 3 phải có id trước khi chạy `ids` bài này); w2 → `sinh-vat-song-o-dau/noi-song-cua-cay` (đã có id).
 - **Từ EN có thể ngoài Starters/Movers:** mangrove, swamp, muddy, mud, sticky, fiddler crab, claw, crane, egret, gibbon, branch, poison dart frog, lotus, grass roots, emperor penguin, snowy owl, sloth, seal, hornbill, dolphin, climbing perch, mudskipper, crocodile, shallow, fresh, salty, rivers. Nghe thử giọng EN đọc "fiddler crab", "mudskipper", "egret"; giọng VI đọc "con còng", "sếu đầu đỏ".

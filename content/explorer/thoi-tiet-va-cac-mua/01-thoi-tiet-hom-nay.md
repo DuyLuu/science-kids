@@ -196,7 +196,8 @@ term_keys: weather, sunny, rainy
 
 ## Chơi
 
-> Bé chọn đồ cho ba kiểu thời tiết: một món cho ngày nắng (nón lá, áo cộc tay), một món cho ngày mưa (áo mưa, ủng cao su), một món cho ngày lạnh (áo khoác, khăn len). Đạt khi đủ ba nhóm và không chọn món bẫy.
+> Bé chọn ba món hợp với thời tiết; kệ có đồ cho ngày nắng (nón lá, áo cộc tay), ngày mưa (áo mưa, ủng cao su), ngày lạnh (áo khoác, khăn len). Đạt khi khay có đủ ba món đúng (SK-072, `fill_no_limit`: không cần mỗi kiểu thời tiết một món; nón lá, áo cộc tay, áo khoác ấm vẫn đạt). Món bẫy không vào khay: nó trượt về kệ và app đọc `has_limited`.
+> SK-072 (25/11): bỏ "đủ nhóm" làm Chơi **mất một phần ý của trò** (chọn đồ cho cả ba kiểu thời tiết). Ý chính ba ("We dress for the weather") vẫn còn: món nào trên khay cũng là đồ dùng cho một kiểu thời tiết, khác hai món bẫy. `prompt` cũ "Dress for sun, rain and cold" · "Chọn đồ cho ngày nắng, ngày mưa, ngày lạnh" và `balanced` cũ "Great! You are ready for any weather." · "Tuyệt! Em đã sẵn sàng cho mọi thời tiết." sai khi khay thiếu một kiểu; đổi cả hai. Đã báo trong ticket SK-072.
 > Món bẫy giống đồ dùng hằng ngày nhưng không giúp gì khi nắng, mưa hay lạnh: cái gối mềm như khăn len, quả bóng là đồ chơi ngoài trời. Không có "cái ô" (che cả nắng lẫn mưa, nước đôi).
 > Kệ tám món, toàn ảnh chụp, đồ vật không có người mặc.
 
@@ -204,25 +205,18 @@ term_keys: weather, sunny, rainy
 id: 391e85b1-eddc-4c1b-add8-8d8bc345cb25
 type: build_tray
 version: 1
-prompt.en: Dress for sun, rain and cold
-prompt.vi: Chọn đồ cho ngày nắng, ngày mưa, ngày lạnh
+prompt.en: Pick three things for the weather
+prompt.vi: Chọn ba món hợp với thời tiết
 capacity: 3
-success_when: all_required_and_no_limit
-messages.start.en: Pick one for sun, rain and cold.
-messages.start.vi: Em chọn một món cho ngày nắng, một món cho ngày mưa, một món cho ngày lạnh nhé.
-messages.full.en: No more room! Tap one to take it off.
-messages.full.vi: Hết chỗ rồi! Em chạm vào để bỏ ra nhé.
-messages.balanced.en: Great! You are ready for any weather.
-messages.balanced.vi: Tuyệt! Em đã sẵn sàng cho mọi thời tiết.
+success_when: fill_no_limit
+messages.start.en: Pick three things for the weather.
+messages.start.vi: Em chọn ba món hợp với thời tiết nhé.
+messages.balanced.en: Great! We dress for the weather.
+messages.balanced.vi: Tuyệt! Mình mặc quần áo hợp với thời tiết.
 messages.has_limited.en: That one does not help with weather.
 messages.has_limited.vi: Món này không giúp gì khi nắng, mưa hay lạnh.
-messages.missing.tray_sunny.en: You still need something for sunny days.
-messages.missing.tray_sunny.vi: Em còn thiếu một món cho ngày nắng.
-messages.missing.tray_rainy.en: You still need something for rainy days.
-messages.missing.tray_rainy.vi: Em còn thiếu một món cho ngày mưa.
-messages.missing.tray_cold.en: You still need something for cold days.
-messages.missing.tray_cold.vi: Em còn thiếu một món cho ngày lạnh.
-> Lời nhắn `has_limited` đúng với cả hai món bẫy (gối, quả bóng).
+> Lời nhắn `has_limited` đúng với cả hai món bẫy (gối, quả bóng). Lời nhắn `balanced` đúng chữ ý chính ba, đúng với mọi bộ ba đạt.
+> SK-072 (25/11): `success_when` đổi sang `fill_no_limit`; bỏ `messages.full` và ba `messages.missing.*`. Đổi `prompt`, `start` (cũ "Pick one for sun, rain and cold." · "Em chọn một món cho ngày nắng, một món cho ngày mưa, một món cho ngày lạnh nhé.") và `balanced` (ghi chú ở mục Chơi). Sinh lại sáu clip (`prompt`, `start`, `balanced`, EN và VI).
 
 #### group tray_sunny
 label.en: Sunny
@@ -612,7 +606,7 @@ image.alt.vi: Cầu vồng trên cánh đồng
 ## Ghi chú cho dev
 
 - **Block và format:** Học `explore_groups` bốn nhóm + `word_list` (weather, sunny, rainy). Chơi `build_tray` ba chỗ, ba nhóm `required`, một nhóm `limit`, tám món. Khởi động `single_choice` (w1, hai lựa chọn), `true_false` (w2 Sai). Quiz `single_choice` (q1, q3 ba lựa chọn; q4 hai lựa chọn), `true_false` (q2 Đúng, q5 Sai, q6 Sai). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`sun_gone_when_cloudy`). Không có `labels` ở câu `true_false`.
-- **Màn Chơi, ví dụ để kiểm:** Nón lá, Áo mưa, Áo khoác ấm → `balanced`; Áo cộc tay, Ủng cao su, Khăn len → `balanced`; Nón lá, Áo mưa, Cái gối → `has_limited`; Nón lá, Áo cộc tay, Áo mưa → `missing.tray_cold`; Quả bóng, Áo mưa, Khăn len → `has_limited`.
+- **Màn Chơi, ví dụ để kiểm (SK-072, `fill_no_limit`):** Nón lá, Áo mưa, Áo khoác ấm → `balanced`; Nón lá, Áo cộc tay, Áo mưa → `balanced`; Áo mưa, Khăn len (hai món) → `start`; đưa Cái gối hay Quả bóng vào → món bị từ chối, trượt về kệ, app đọc `has_limited`, khay không đổi.
 - **Khởi động trỏ sang chủ đề khác:** w1 → `noi-song-tren-trai-dat/bac-cuc`, w2 → `goi-ten-va-nhom-dong-vat/chim-va-bo-sat` (hai bài đã có id).
 - **Thẻ thưởng:** `rainbow_card`, bộ `weather` (đã có khoá giao diện; không thêm khoá).
 - **Từ EN có thể ngoài Starters/Movers:** weather, sunny, cloudy, rainy, raincoat, scarf, rubber boots, puddles, croak, sunbeams, conical hat, pillow, Arctic, Sahara, penguin. Nghe thử giọng EN đọc "Sahara", "sunbeams", "croak"; giọng VI đọc "áo cộc tay", "ủng cao su", "Xa-ha-ra".

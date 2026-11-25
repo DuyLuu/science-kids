@@ -191,7 +191,7 @@ term_keys: day, night
 
 ## Chơi
 
-> Bé tìm ba con vật thức ban đêm: cú, dơi, đom đóm. Món bẫy là con vật, con người hoạt động ban ngày: gà trống, bướm, các bạn nhỏ đi bộ ban ngày. Đạt khi đủ ba nhóm và không chọn món bẫy.
+> Bé tìm ba con vật thức ban đêm: cú, dơi, đom đóm. Món bẫy là con vật, con người hoạt động ban ngày: gà trống, bướm, các bạn nhỏ đi bộ ban ngày. Đạt khi khay có đủ ba món đúng (`fill_no_limit`, SK-072); món bẫy bị từ chối, không lên khay.
 > Mỗi nhóm bắt buộc một món; nhãn nhóm là dấu hiệu (mắt to, ngủ treo ngược, phát sáng), không là tên con vật (lượt 2, tester n2). Kệ sáu món, toàn ảnh chụp (SK-059: hai cột).
 
 ### tray
@@ -201,22 +201,15 @@ version: 1
 prompt.en: Find who is awake at night
 prompt.vi: Tìm con vật thức ban đêm
 capacity: 3
-success_when: all_required_and_no_limit
+success_when: fill_no_limit
 messages.start.en: Pick three animals awake at night.
 messages.start.vi: Em chọn ba con vật thức ban đêm nhé.
-messages.full.en: No more room! Tap one to take it off.
-messages.full.vi: Hết chỗ rồi! Em chạm vào để bỏ ra nhé.
 messages.balanced.en: Great! They all wake up at night.
 messages.balanced.vi: Tuyệt! Cả ba đều thức dậy ban đêm.
 messages.has_limited.en: That one is busy in the day.
 messages.has_limited.vi: Bạn này bận rộn vào ban ngày.
-messages.missing.tray_owl.en: You still need a big-eyed night bird.
-messages.missing.tray_owl.vi: Em còn thiếu con chim mắt to thức đêm.
-messages.missing.tray_bat.en: You still need an upside-down sleeper.
-messages.missing.tray_bat.vi: Em còn thiếu con vật ngủ treo ngược trên cành.
-messages.missing.tray_firefly.en: You still need a glowing bug.
-messages.missing.tray_firefly.vi: Em còn thiếu một con bọ phát sáng.
-> Lời `missing` tả con vật bằng điều nhìn thấy, không đọc lại tên nhóm. Lời `has_limited` đúng với cả ba món bẫy (gà trống, bướm, các bạn nhỏ đi bộ); chữ "bạn" dùng chung cho con vật và người, giọng thân với bé.
+> Lời `has_limited` đúng với cả ba món bẫy (gà trống, bướm, các bạn nhỏ đi bộ); chữ "bạn" dùng chung cho con vật và người, giọng thân với bé.
+> SK-072: bỏ `messages.full`, `messages.missing.*`. Kệ chỉ có ba món đúng, nên khay đạt vẫn là cú, dơi, đom đóm như trước.
 
 #### group tray_owl
 label.en: Big night eyes
@@ -578,7 +571,7 @@ image.alt.vi: Thị trấn yên tĩnh dưới trăng
 
 - **Block và format:** Học `explore_groups` bốn nhóm + `word_list` (day, night). Chơi `build_tray` ba chỗ, ba nhóm `required` (mỗi nhóm một món), một nhóm `limit` (ba món), sáu món. Khởi động `true_false` (w1 Đúng), `single_choice` (w2, hai lựa chọn). Quiz `single_choice` (q1 hai lựa chọn; q3, q4 ba lựa chọn), `true_false` (q2 Đúng, q5 Sai, q6 Sai). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`everyone_sleeps_at_night`).
 - **Key món khác key nhóm:** `tray_owl_item`, `tray_bat_item`, `tray_firefly_item` (nhóm là `tray_owl`, `tray_bat`, `tray_firefly`).
-- **Màn Chơi, ví dụ để kiểm:** Con cú, Con dơi, Đom đóm → `balanced`; Con cú, Con dơi, Con bướm → `has_limited`; Con cú, Đom đóm → `missing.tray_bat`; Gà trống, Con dơi, Đom đóm → `has_limited`.
+- **Màn Chơi, ví dụ để kiểm (`fill_no_limit`, SK-072):** Con cú, Con dơi, Đom đóm → `balanced`; Con cú, Đom đóm → `start`; kéo Gà trống, Con bướm hay Đi bộ ban ngày vào khay → bị từ chối, đọc `has_limited`, khay không đổi.
 - **Khởi động trỏ:** w1 → bài 1 của chủ đề này; w2 → `chuoi-thuc-an/con-vat-kiem-an-the-nao` (đã có id).
 - **Hình vẽ:** hai mục `own` trong `content/images/explorer/bau-troi-ngay-va-dem/ngay-va-dem.json`.
 - **Từ EN có thể ngoài Starters/Movers:** awake, dusk, fireflies, glow, hoots, mosquito net, furry, flyer, daylight. Nghe thử giọng VI đọc "lập loè", "chập tối", "nghe ngóng".

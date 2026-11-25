@@ -194,32 +194,26 @@ term_keys: seedling, pod
 
 ## Chơi
 
-> Bé chọn ba chặng của cây: một hạt (đậu xanh hoặc hạt mít), một cây con (cây đậu con hoặc hàng cây non), một quả có hạt (quả đậu hoặc cà chua bổ đôi). Đạt khi đủ ba nhóm và không chọn vật không phải của cây.
+> Bé chọn ba thứ trong vòng đời của cây; kệ chia ba chặng: hạt (đậu xanh, hạt mít), cây con (cây đậu con, hàng cây non), quả có hạt (quả đậu, cà chua bổ đôi). Đạt khi khay có đủ ba món của cây (SK-072, `fill_no_limit`: không cần mỗi chặng một món; hạt đậu xanh, hạt mít, cây đậu con vẫn đạt). Vật không phải của cây không vào khay: nó trượt về kệ và app đọc `has_limited`.
+> SK-072 (25/11): **Chơi mất ý chính của bài** (các chặng của vòng đời cây: hạt, cây con, quả có hạt). Trước đây bé phải chọn mỗi chặng một món; nay trò chơi chỉ còn kiểm "của cây hay không phải của cây". `prompt` cũ "Seed, seedling and fruit" · "Hạt, cây con và quả" và `balanced` cũ "Great! The fruit holds new seeds." · "Tuyệt! Trong quả lại có hạt mới." sai khi khay không có quả; đổi cả hai. Đã báo trong ticket SK-072, chờ SK-071 (xếp vào giỏ theo chặng).
 > Món bẫy: bi thuỷ tinh (tròn như hạt) và hòn đá cuội (nằm trên đất như hạt). Khác bẫy của *Cây quanh em* bài 1 (bi, bóng cao su) ở một món. Kệ tám món, toàn ảnh chụp.
 
 ### tray
 id: 455c1137-35a3-4338-b288-f070b17e64a7
 type: build_tray
 version: 1
-prompt.en: Seed, seedling and fruit
-prompt.vi: Hạt, cây con và quả
+prompt.en: Pick three from a plant's life cycle
+prompt.vi: Chọn ba thứ trong vòng đời của cây
 capacity: 3
-success_when: all_required_and_no_limit
-messages.start.en: Find a seed, a seedling and a fruit.
-messages.start.vi: Em tìm một hạt, một cây con và một quả nhé.
-messages.full.en: No more room! Tap one to take it off.
-messages.full.vi: Hết chỗ rồi! Em chạm vào để bỏ ra nhé.
-messages.balanced.en: Great! The fruit holds new seeds.
-messages.balanced.vi: Tuyệt! Trong quả lại có hạt mới.
+success_when: fill_no_limit
+messages.start.en: Pick three from a plant's life cycle.
+messages.start.vi: Em chọn ba thứ trong vòng đời của cây nhé.
+messages.balanced.en: Great! A seed grows into a new plant.
+messages.balanced.vi: Tuyệt! Hạt lại mọc thành cây mới.
 messages.has_limited.en: That one is not part of a plant.
 messages.has_limited.vi: Món này không phải của cây.
-messages.missing.tray_seed.en: You still need a seed.
-messages.missing.tray_seed.vi: Em còn thiếu một hạt.
-messages.missing.tray_young.en: You still need a seedling.
-messages.missing.tray_young.vi: Em còn thiếu một cây con.
-messages.missing.tray_fruit.en: You still need a fruit.
-messages.missing.tray_fruit.vi: Em còn thiếu một quả.
-> Lời nhắn `has_limited` đúng với cả hai món bẫy.
+> Lời nhắn `has_limited` đúng với cả hai món bẫy (bi thuỷ tinh, hòn đá cuội). Lời nhắn `balanced` là câu chung về vòng đời cây (ý chính một và ba), không nói riêng món trên khay, nên đúng với mọi bộ ba đạt.
+> SK-072 (25/11): `success_when` đổi sang `fill_no_limit`; bỏ `messages.full` và ba `messages.missing.*`. Đổi `prompt`, `start` (cũ "Find a seed, a seedling and a fruit." · "Em tìm một hạt, một cây con và một quả nhé.") và `balanced` (ghi chú ở mục Chơi). Sinh lại sáu clip (`prompt`, `start`, `balanced`, EN và VI).
 
 #### group tray_seed
 label.en: Seed
@@ -595,7 +589,7 @@ image.alt.vi: Quả đậu có hạt bên trong
 
 - **Block và format:** Học `explore_groups` bốn nhóm + `word_list` (seedling, pod). Chơi `build_tray` ba chỗ, ba nhóm `required`, một nhóm `limit`, tám món. Khởi động `true_false` (w1 Đúng), `single_choice` hai lựa chọn (w2). Quiz `single_choice` (q1, q5; ba lựa chọn), `true_false` (q2 Đúng, q3 Sai, q6 Sai), `order_sequence` (q4). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`seeds_not_from_plants`). Không có `labels` ở câu `true_false`.
 - **`order_sequence` q4:** thứ tự đúng `q4_seeds`, `q4_seedling`, `q4_flowers`.
-- **Màn Chơi, ví dụ để kiểm:** Hạt đậu xanh, Cây đậu con, Quả đậu → `balanced`; Hạt mít, Hàng cây non, Quả cà chua → `balanced`; Hạt đậu xanh, Hạt mít, Quả đậu → `missing.tray_young`; Hòn đá cuội, Cây đậu con, Quả đậu → `has_limited`.
+- **Màn Chơi, ví dụ để kiểm (SK-072, `fill_no_limit`):** Hạt đậu xanh, Cây đậu con, Quả đậu → `balanced`; Hạt đậu xanh, Hạt mít, Quả đậu → `balanced`; Hàng cây non, Quả cà chua (hai món) → `start`; đưa Hòn đá cuội hay Bi thuỷ tinh vào → món bị từ chối, trượt về kệ, app đọc `has_limited`, khay không đổi.
 - **Khởi động trỏ:** w1 → `cay-quanh-em/cay-co-hoa-re-than-la-hoa` (đã có id), w2 → `lon-len/con-vat-doi-hinh-dang` (chạy `ids` bài 4 trước).
 - **Thưởng:** `set: life_cycles`.
 - **Từ EN có thể ngoài Starters/Movers:** seedling, pod, bean, sprouts, chrysalis, butterfly, caterpillar, cabbage, pumpkin vine, carrot, water spinach, mango, marbles, pebble.

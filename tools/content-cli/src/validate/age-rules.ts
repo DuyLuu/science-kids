@@ -33,7 +33,11 @@ export type IssueCode =
   | "fact_words_en"
   | "fact_same_as_sentence"
   | "fact_same_as_reward"
-  | "fact_not_explorer";
+  | "fact_not_explorer"
+  | "explorer_tray_rule"
+  | "tray_rule_age"
+  | "tray_message_unused"
+  | "tray_unreachable";
 
 /** Level of each code. format_not_rendered: error in build, warning in validate. */
 export const ISSUE_LEVELS: Readonly<Record<IssueCode, Severity | "build: error, validate: warning">> = {
@@ -60,6 +64,11 @@ export const ISSUE_LEVELS: Readonly<Record<IssueCode, Severity | "build: error, 
   fact_same_as_sentence: "error",
   fact_same_as_reward: "warning",
   fact_not_explorer: "warning",
+  // SK-072: success_when of build_tray per age group, and a tray the child can always finish.
+  explorer_tray_rule: "error",
+  tray_rule_age: "error",
+  tray_message_unused: "warning",
+  tray_unreachable: "error",
 };
 
 /** SK-033 codes: build folds them into one count line per file instead of one line each. */
@@ -177,6 +186,7 @@ export function checkAgeRules(docs: AgeDoc[], rules: Rules, options: AgeRulesOpt
       }
       if (authoring) checkQuiz(lesson, (lesson.data.quiz ?? []) as QuizItem[], authoring, group, push);
       if (authoring) checkTray(lesson, lesson.data.play as Tray | undefined, authoring, group, push);
+      checkTrayRule(lesson, lesson.data.play as Tray | undefined, group, push);
       if (authoring?.vocab_item_uses_lesson_word === true) checkVocabItems(lesson, push);
     }
     if (authoring?.multi_choice_correct_spread !== undefined) checkCorrectSpread(topic, live, authoring.multi_choice_correct_spread, group, push);
@@ -216,7 +226,9 @@ function checkItem(doc: AgeDoc, item: QuizItem, pointer: string, sectionName: st
 }
 
 type Missing = { pointer: string; slot: ImageSlot; key: string };
-type Tray = { type?: string; items?: Entry[] };
+type TrayGroup = { key: string; role?: string };
+type TrayItem = Entry & { group?: string };
+type Tray = { type?: string; capacity?: number; groups?: TrayGroup[]; items?: TrayItem[]; messages?: Record<string, unknown>; success_when?: string };
 
 /** What each slot is called: [noun for the message, "mọi …" for the rule]. */
 const SLOT_WORDS: Readonly<Record<ImageSlot, [string, string]>> = {
@@ -260,6 +272,53 @@ function checkTray(doc: AgeDoc, play: Tray | undefined, authoring: Authoring, gr
   const missing: Missing[] = [];
   play.items?.forEach((item, j) => item.image === undefined && missing.push({ pointer: `/play/items/${j}`, slot: "tray_item", key: item.key }));
   reportMissing(doc, missing, authoring, group, push);
+}
+
+/** SK-072: success_when of build_tray per age group; a group not listed uses TRAY_RULE_DEFAULT. */
+export const TRAY_RULE_BY_AGE: Readonly<Record<string, string>> = { explorer: "fill_no_limit" };
+export const TRAY_RULE_DEFAULT = "all_required_and_no_limit";
+export const trayRuleFor = (group: string): string => TRAY_RULE_BY_AGE[group] ?? TRAY_RULE_DEFAULT;
+
+/**
+ * SK-072, build_tray of ## Chơi (lessons that already passed content-schema):
+ * - explorer_tray_rule (error): an Explorer tray whose success_when is not fill_no_limit.
+ * - tray_rule_age (error): a Discoverer / Scientist tray whose success_when is not all_required_and_no_limit.
+ * - tray_message_unused (warning): fill_no_limit with messages.full or messages.missing, which the
+ *   app never says (the tray starts empty, nothing is ever "missing"). One line per field.
+ * - tray_unreachable (error): the child can never finish the tray. For every success_when: fewer
+ *   items outside the limit groups than capacity (one line at /play/capacity). For
+ *   all_required_and_no_limit also: a required group with no item (one line at the group).
+ */
+function checkTrayRule(doc: AgeDoc, play: Tray | undefined, group: string, push: Push) {
+  if (play?.type !== "build_tray") return;
+  const rule = trayRuleFor(group);
+  if (play.success_when !== rule) {
+    const code: IssueCode = group === "explorer" ? "explorer_tray_rule" : "tray_rule_age";
+    const why = rule === "fill_no_limit" ? "chọn đủ capacity món đúng là đạt, không đòi đủ từng nhóm" : "mỗi nhóm required phải có món";
+    push(doc, "/play/success_when", code, `success_when ${String(play.success_when)}; nhóm ${group} dùng ${rule} (${why}, SK-072)`);
+  }
+  if (play.success_when === "fill_no_limit") {
+    for (const name of ["full", "missing"] as const) {
+      if (play.messages?.[name] !== undefined) {
+        push(doc, `/play/messages/${name}`, "tray_message_unused", `fill_no_limit không bao giờ đọc messages.${name} (khay bắt đầu rỗng, không đòi đủ nhóm); bỏ messages.${name}${name === "missing" ? ".*" : ""} (SK-072)`);
+      }
+    }
+  }
+  const groups = play.groups ?? [];
+  const items = play.items ?? [];
+  const limits = new Set(groups.filter((entry) => entry.role === "limit").map((entry) => entry.key));
+  const usable = items.filter((item) => !limits.has(String(item.group))).length;
+  const capacity = Number(play.capacity);
+  if (usable < capacity) {
+    push(doc, "/play/capacity", "tray_unreachable", `khay ${capacity} chỗ mà chỉ có ${usable} món không thuộc nhóm limit: bé không bao giờ đạt; thêm món đúng hoặc giảm capacity (SK-072)`);
+  }
+  if (play.success_when === "all_required_and_no_limit") {
+    groups.forEach((entry, g) => {
+      if (entry.role === "required" && !items.some((item) => item.group === entry.key)) {
+        push(doc, `/play/groups/${g}`, "tray_unreachable", `nhóm required ${entry.key} không có món nào: all_required_and_no_limit không bao giờ đạt (SK-072)`);
+      }
+    });
+  }
 }
 
 /**

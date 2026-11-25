@@ -234,8 +234,9 @@ messages.full.vi: Hết chỗ rồi! Em chạm vào để bỏ ra nhé.
 > Lời nhắn không gọi tên vật chứa ("tray", "mâm", "khay"), như bài một. Rà chữ 9/11: "tap one", "chạm vào để bỏ ra" như nhãn của app (ios-dev 9/11).
 messages.balanced.en: Great! Your model has all three layers.
 messages.balanced.vi: Tuyệt! Mô hình của em có đủ ba lớp rồi.
-messages.has_limited.en: There is no sea of melted rock just below us. Tap it to take it off.
-messages.has_limited.vi: Ngay dưới chân mình không có biển đá nóng chảy đâu. Em chạm vào để bỏ ra nhé.
+messages.has_limited.en: There is no sea of melted rock just below us.
+messages.has_limited.vi: Ngay dưới chân mình không có biển đá nóng chảy đâu.
+> SK-072 (25/11): bỏ vế "Tap it to take it off." · "Em chạm vào để bỏ ra nhé." Món sai giờ không vào khay, nên không có gì để bỏ ra. Sinh lại hai clip.
 > [CẦN KIỂM] "Ngay dưới chân mình không có biển đá nóng chảy": ngay dưới chân là vỏ Trái Đất bằng đất đá rắn; lớp manti phần lớn rắn; đá chỉ nóng chảy ở một số nơi (bài bốn). Cùng ý với correction của `inside_is_lava` trong `_topic.md` và câu q6.
 > Rà chữ 9/11 (tester, lỗi nhỏ 6): câu cũ "There is no sea of melted rock under the crust" nói tuyệt đối, trong khi bài bốn dạy mác-ma có ở một số nơi sâu dưới đất. Câu mới bám câu q6 ("just below us"), vẫn không nói "inside Earth", để không mâu thuẫn với nhân ngoài là kim loại lỏng.
 messages.missing.tray_crust.en: You still need a part for the crust.

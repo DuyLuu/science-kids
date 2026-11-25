@@ -216,7 +216,7 @@ term_keys: fish, amphibian, gills
 
 ## Chơi
 
-> Bé chọn một con cá và một con lưỡng cư. Đạt khi đủ hai nhóm và không chọn con nào khác. Kệ chỉ hai chỗ: bài này có hai nhóm, không ghép thêm nhóm thứ ba cho đủ ba chỗ.
+> Bé chọn hai con cá hoặc lưỡng cư; kệ có cá (cá chép, cá rô đồng), lưỡng cư (ếch, cóc). Đạt khi khay có đủ hai con đúng, không cần mỗi nhóm một con (`fill_no_limit`, SK-072); con khác bị từ chối, không lên khay. Kệ chỉ hai chỗ: bài này có hai nhóm, không ghép thêm nhóm thứ ba cho đủ ba chỗ.
 > Dùng ngay ô "Fish" và ô "Amphibians". Món bẫy:
 > - cá heo bơi như cá, tên tiếng Việt có chữ "cá", nhưng là động vật có vú (`water_animals_are_fish`, bài hai);
 > - thằn lằn bốn chân, nhỏ, trông như ếch, nhưng là bò sát (bài ba);
@@ -227,23 +227,19 @@ term_keys: fish, amphibian, gills
 id: 190f454f-3215-4269-b70f-7f99748a5ff8
 type: build_tray
 version: 1
-prompt.en: Pick a fish and an amphibian
-prompt.vi: Chọn một con cá và một con lưỡng cư
+prompt.en: Pick fish or amphibians
+prompt.vi: Chọn cá hoặc lưỡng cư
 capacity: 2
-success_when: all_required_and_no_limit
-messages.start.en: Pick one fish and one amphibian.
-messages.start.vi: Em chọn một con cá và một con lưỡng cư nhé.
-messages.full.en: No more room! Tap one to take it off.
-messages.full.vi: Hết chỗ rồi! Em chạm vào để bỏ ra nhé.
+success_when: fill_no_limit
+messages.start.en: Pick two fish or amphibians.
+messages.start.vi: Em chọn hai con cá hoặc lưỡng cư nhé.
 messages.balanced.en: Great! Both can live in water.
 messages.balanced.vi: Tuyệt! Cả hai con đều sống được dưới nước.
 messages.has_limited.en: That one is not a fish or amphibian.
 messages.has_limited.vi: Con này không phải cá, cũng không phải lưỡng cư.
-messages.missing.tray_fish.en: You still need a fish.
-messages.missing.tray_fish.vi: Em còn thiếu một con cá.
-messages.missing.tray_amph.en: You still need an amphibian.
-messages.missing.tray_amph.vi: Em còn thiếu một con lưỡng cư.
 > Lời nhắn `has_limited` gọi lại tên hai nhóm của bài, đúng cho cả ba món bẫy (cá heo, thằn lằn, vịt). Câu EN bảy từ.
+> SK-072: bỏ `messages.full`, `messages.missing.*`. `prompt` cũ "Pick a fish and an amphibian" · "Chọn một con cá và một con lưỡng cư" và `start` cũ "Pick one fish and one amphibian." đòi mỗi nhóm một con, sai khi bé chọn hai con cá; đã đổi. `balanced` đúng cả khi khay có hai con cá hay hai con lưỡng cư nên giữ.
+> **SK-072, Chơi mất một phần ý chính:** khay không còn đòi một con cá và một con lưỡng cư (hai nhóm của bài); bé chọn cá chép, cá rô đồng vẫn đạt. Bẫy cá heo (`water_animals_are_fish`) còn nguyên. Chờ SK-071 (xếp vào giỏ).
 
 #### group tray_fish
 label.en: Fish
@@ -639,5 +635,5 @@ image.alt.vi: Con ếch nhìn từ phía trước
   - Khởi động: `single_choice` (w1, hai lựa chọn, ôn bài ba), `true_false` (w2 Sai, ôn bài ba; w3 Đúng, ôn bài hai).
   - Quiz: `single_choice` (q1, q3, q5), `true_false` (q2 Đúng, q6 Sai), `order_sequence` (q4). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`water_animals_are_fish`).
 - **Vị trí đáp án đúng:** hết hiệu lực 15/11 (SK-047, app xáo lựa chọn và thẻ xếp thứ tự). q4 thứ tự đúng: trứng ếch, nòng nọc, ếch.
-- **Màn Chơi, ví dụ để kiểm:** Cá chép, Con cóc → `balanced`; Cá heo, Con ếch → `has_limited`; Cá rô đồng, Cá chép → `missing.tray_amph`; rồi chạm Con ếch → `full`.
+- **Màn Chơi, ví dụ để kiểm (`fill_no_limit`, SK-072, khay hai chỗ):** Cá chép, Con cóc → `balanced`; Cá rô đồng, Cá chép → `balanced` (không cần đủ hai nhóm); Con ếch → `start`; kéo Cá heo, Thằn lằn hay Con vịt vào khay → bị từ chối, đọc `has_limited`, khay không đổi; khay đã đạt hai con mà chạm thêm Con ếch → cờ `full`, lời nhắn vẫn `balanced` (khay đã đạt).
 - **Từ EN có thể ngoài Starters/Movers:** amphibian, gills, fins, tadpole, toad, perch, carp, dolphin.

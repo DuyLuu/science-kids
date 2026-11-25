@@ -143,7 +143,7 @@ extension LessonSession {
             guard let tray else { return [] }
             let messages = tray.messages
             return [tray.prompt] + tray.groups.map(\.label) + tray.items.map(\.label)
-                + [messages.start, messages.full, messages.balanced, messages.hasLimited]
+                + [messages.start, messages.full, messages.balanced, messages.hasLimited].compactMap { $0 }
                 + tray.missingMessagesInGroupOrder.map(\.message)
         case .recap:
             let recap = recap
@@ -317,6 +317,12 @@ extension LessonSession {
     /// after the tap), in one utterance. Call after `tapTrayItem`.
     public func explorerTrayTapUtterance(_ item: TrayItem) -> Utterance {
         utterance("play.tap.\(item.key).\(progress.tray.count)", item.label, trayMessage)
+    }
+
+    /// Chơi (SK-072): a `limit` item the tray refused says its name, then `has_limited`, always:
+    /// the answer to that item, even when the tray's own message stays `balanced`.
+    public func trayRefusedUtterance(_ item: TrayItem) -> Utterance {
+        utterance("play.refused.\(item.key)", item.label, tray?.messages.hasLimited)
     }
 
     private func phaseOf(_ item: QuizItem) -> QuestionPhase {

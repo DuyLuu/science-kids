@@ -275,8 +275,9 @@ messages.full.vi: Hết chỗ rồi! Em chạm vào để bỏ ra nhé.
 messages.balanced.en: Great! Frogs and dragonflies lived in dinosaur times, too.
 messages.balanced.vi: Tuyệt! Ếch và chuồn chuồn cũng đã có từ thời khủng long đấy.
 > Lời nhắn khi đạt nói điều bất ngờ của bài, đúng với mọi cảnh đạt (cảnh nào cũng có ếch hoặc chuồn chuồn). [CẦN KIỂM] như ví dụ ba của ô Thời xa xưa.
-messages.has_limited.en: That one is not from dinosaur times. Tap it to take it off.
-messages.has_limited.vi: Cái em vừa chọn chưa có vào thời khủng long. Em chạm vào để bỏ ra nhé.
+messages.has_limited.en: That one is not from dinosaur times.
+messages.has_limited.vi: Cái em vừa chọn chưa có vào thời khủng long.
+> SK-072 (25/11): bỏ vế "Tap it to take it off." · "Em chạm vào để bỏ ra nhé." Món sai giờ không vào khay, nên không có gì để bỏ ra. "Cái em vừa chọn" vẫn đúng: câu phát ngay khi bé đưa món vào. Sinh lại hai clip.
 > Một lời nhắn chung cho cả ba món của nhóm `limit`, cùng ý với nhãn "Không phải thời khủng long". Riêng bạn nhỏ thả diều, câu q6 nói rõ hơn ("Khủng long đã tuyệt chủng hàng triệu năm trước khi có con người").
 messages.missing.tray_plants.en: You still need a plant from back then.
 messages.missing.tray_plants.vi: Em còn thiếu một loài cây thời đó.

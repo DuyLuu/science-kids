@@ -184,8 +184,9 @@ public struct BuildTray: ContentBlock, Codable, Hashable {
     public let groups: [TrayGroup]
     public let items: [TrayItem]
     public let messages: TrayMessages
-    /// `"all_required_and_no_limit"` in v1.
-    public let successWhen: String
+    /// When the tray is done (SK-072): Discoverer `all_required_and_no_limit`, Explorer
+    /// `fill_no_limit`.
+    public let successWhen: TraySuccessRule
 
     enum CodingKeys: String, CodingKey {
         case id, key, version
@@ -200,15 +201,31 @@ public struct BuildTray: ContentBlock, Codable, Hashable {
         public let message: Spoken
     }
 
-    /// The `messages.missing` prompts in the order of `groups`, required groups only.
+    /// The `messages.missing` prompts in the order of `groups`, required groups only; empty when
+    /// the block has none (`fill_no_limit`, SK-072).
     ///
     /// `JSONDecoder` does not keep the key order of a JSON object, so the order in which the tray
     /// checks for a missing group comes from `groups` (SK-009 decision 1).
     public var missingMessagesInGroupOrder: [MissingMessage] {
         groups.compactMap { group in
-            guard group.role == .required, let message = messages.missing[group.key] else { return nil }
+            guard group.role == .required, let message = messages.missing?[group.key] else { return nil }
             return MissingMessage(group: group, message: message)
         }
+    }
+}
+
+/// `success_when` of `build_tray` (SK-072). An unknown value decodes as
+/// `all_required_and_no_limit`, the stricter rule (the schema already refuses it), so a newer pack
+/// still opens.
+public enum TraySuccessRule: String, Codable, Hashable, Sendable, CaseIterable {
+    /// Discoverer: one item of each `required` group, no `limit` item.
+    case allRequiredAndNoLimit = "all_required_and_no_limit"
+    /// Explorer: `capacity` items, none of a `limit` group.
+    case fillNoLimit = "fill_no_limit"
+
+    public init(from decoder: Decoder) throws {
+        let raw = try decoder.singleValueContainer().decode(String.self)
+        self = TraySuccessRule(rawValue: raw) ?? .allRequiredAndNoLimit
     }
 }
 
@@ -241,11 +258,15 @@ public struct TrayItem: Codable, Hashable, Sendable {
 
 public struct TrayMessages: Codable, Hashable, Sendable {
     public let start: Spoken
-    public let full: Spoken
+    /// Required with `all_required_and_no_limit`; Explorer `fill_no_limit` lessons leave it out
+    /// (SK-072: never said, the app's tray always starts empty).
+    public let full: Spoken?
     public let balanced: Spoken
+    /// Said each time a `limit` item is refused (SK-072), and while one is on the tray.
     public let hasLimited: Spoken
     /// Prompt per required group key. Unordered: use `BuildTray.missingMessagesInGroupOrder`.
-    public let missing: [Key: Spoken]
+    /// Optional as `full`.
+    public let missing: [Key: Spoken]?
 
     enum CodingKeys: String, CodingKey {
         case start, full, balanced

@@ -289,8 +289,9 @@ messages.balanced.en: Great! Many kinds of dinosaurs lived at different times.
 messages.balanced.vi: Tuyệt! Có rất nhiều loài khủng long, sống vào những thời khác nhau.
 > Lời nhắn đạt nhắc lại ý chính một ngay trước Quiz.
 > Rà chữ tester 9/11 (n8): kệ là phòng trưng bày, không phải một cảnh sống chung, nên bé có thể xếp khủng long bạo chúa cạnh khủng long phiến sừng. Câu cũ "There were many kinds of dinosaurs." không nói gì thêm, nên dễ hiểu là các loài này sống cùng nhau, ngược thẻ thưởng bài một ("They never met."). Câu mới nói chung "nhiều loài, sống vào những thời khác nhau", không nói riêng ba con bé vừa chọn, vì có cách xếp đạt mà cả ba con cùng sống một thời (ví dụ khủng long cổ dài, khủng long nhỏ cỡ con gà và khủng long phiến sừng, cùng kỷ Jura [CẦN KIỂM]).
-messages.has_limited.en: That is not a dinosaur. Tap it to take it off.
-messages.has_limited.vi: Con vật đó không phải khủng long. Em chạm vào để bỏ ra nhé.
+messages.has_limited.en: That is not a dinosaur.
+messages.has_limited.vi: Con vật đó không phải khủng long.
+> SK-072 (25/11): bỏ vế "Tap it to take it off." · "Em chạm vào để bỏ ra nhé." Món sai giờ không vào khay, nên không có gì để bỏ ra. Sinh lại hai clip.
 messages.missing.tray_giant.en: You still need a giant, like a long-necked dinosaur.
 messages.missing.tray_giant.vi: Em còn thiếu một khủng long khổng lồ, như con cổ dài.
 messages.missing.tray_small.en: You still need a small dinosaur.

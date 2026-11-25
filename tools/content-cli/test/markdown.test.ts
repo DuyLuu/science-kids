@@ -678,3 +678,57 @@ describe("SK-070 fact của #### group explore_groups", () => {
     assert.equal(quiet(() => runMarkdownValidate(mdOptions(root, [TOPIC_REL]))).status, 0);
   });
 });
+
+// SK-072: success_when fill_no_limit (Explorer) lets ### tray leave out messages.full and messages.missing.*.
+describe("SK-072 ### tray: success_when theo nhóm tuổi, full/missing tuỳ luật", () => {
+  const LESSON = LESSON_REL;
+  const TOPIC = `${TOPIC_REL}/_topic.md`;
+  const explorer: Edit = { file: TOPIC, replace: ["age_group: discoverer\n", "age_group: explorer\n"] };
+  const fillRule: Edit = { file: LESSON, replace: ["success_when: all_required_and_no_limit\n", "success_when: fill_no_limit\n"] };
+  // messages.full.* (with its > note) and every messages.missing.* line of the tray.
+  const dropFullAndMissing: Edit[] = [
+    { file: LESSON, cut: ["messages.full.en:", "messages.balanced.en:"] },
+    { file: LESSON, cut: ["messages.missing.tray_protein.en:", "\n#### group tray_protein"] },
+  ];
+  const lineOf = (root: string, start: string) => readFileSync(path.join(root, LESSON), "utf8").split("\n").findIndex((line) => line.startsWith(start)) + 1;
+  const trayIssues = (report: { issues: MdIssue[] }) => report.issues.filter((issue) => issue.pointer.startsWith("/play"));
+
+  test("fill_no_limit không có full, missing: import ra JSON không có hai khoá đó, đúng thứ tự khoá, không lỗi schema", () => {
+    const root = materialize("tray-fill-ok", [explorer, fillRule, ...dropFullAndMissing]);
+    const report = check(root);
+    assert.deepEqual(errorsOf(report).filter((issue) => issue.code === "schema" || issue.code.startsWith("md_")).map(brief), []);
+    const play = (report.topics[0]!.lessons[0]!.data as any).play;
+    assert.equal(play.success_when, "fill_no_limit");
+    assert.deepEqual(Object.keys(play.messages), ["start", "balanced", "has_limited"]);
+    assert.deepEqual(trayIssues(report).map(brief), []);
+  });
+
+  test("all_required_and_no_limit thiếu messages.missing: lỗi schema như cũ", () => {
+    const root = materialize("tray-required-no-missing", [dropFullAndMissing[1]!]);
+    const report = check(root);
+    assert.ok(errorsOf(report).some((issue) => issue.code === "schema" && issue.pointer === "/play/messages/missing"), JSON.stringify(errorsOf(report).map(brief)));
+  });
+
+  test("Explorer dùng all_required_and_no_limit: explorer_tray_rule ở dòng success_when", () => {
+    const root = materialize("tray-explorer-required", [explorer]);
+    const report = check(root);
+    assert.deepEqual(trayIssues(report).map(brief), [{ file: LESSON, line: lineOf(root, "success_when:"), pointer: "/play/success_when", code: "explorer_tray_rule" }]);
+  });
+
+  test("Discoverer dùng fill_no_limit: tray_rule_age ở dòng success_when", () => {
+    const root = materialize("tray-discoverer-fill", [fillRule, ...dropFullAndMissing]);
+    const report = check(root);
+    assert.deepEqual(trayIssues(report).map(brief), [{ file: LESSON, line: lineOf(root, "success_when:"), pointer: "/play/success_when", code: "tray_rule_age" }]);
+  });
+
+  test("Explorer fill_no_limit còn full, missing: hai cảnh báo tray_message_unused, không lỗi ở /play", () => {
+    const root = materialize("tray-explorer-unused", [explorer, fillRule]);
+    const report = check(root);
+    const issues = trayIssues(report);
+    assert.deepEqual(issues.map(({ pointer, code, severity }) => ({ pointer, code, severity })), [
+      { pointer: "/play/messages/full", code: "tray_message_unused", severity: "warning" },
+      { pointer: "/play/messages/missing", code: "tray_message_unused", severity: "warning" },
+    ]);
+    assert.equal(issues[0]!.line, lineOf(root, "messages.full.en:"));
+  });
+});

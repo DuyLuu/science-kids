@@ -207,7 +207,7 @@ term_keys: role, mouse
 
 ## Chơi
 
-> Bé ghép một chuỗi thức ăn ba món: một cây đứng đầu, một con ở giữa, một con ở cuối. Đạt khi đủ ba vai và không chọn thứ không phải vật sống.
+> Bé chọn ba cây, con vật có trong chuỗi thức ăn; kệ có cây đứng đầu, con ở giữa, con ở cuối. Đạt khi khay có đủ ba món đang sống, không cần đủ ba vai (`fill_no_limit`, SK-072); thứ không phải vật sống bị từ chối, không lên khay. Trước SK-072, khay đòi đủ ba vai nên luôn thành một chuỗi có thật (dòng dưới).
 > Mọi cách ghép đúng đều là chuỗi có thật: (lúa hoặc cỏ) → (chuột hoặc châu chấu) → cú. Nhóm cuối chỉ có con cú, vì cú ăn cả chuột lẫn châu chấu; thêm ếch thì "lúa, chuột, ếch" thành chuỗi sai.
 > Món bẫy giống một nhóm: chuột đồ chơi giống con chuột; tượng cú bằng gỗ giống con cú.
 > [CẦN KIỂM] Cú (nhất là cú mèo) ăn cả châu chấu và côn trùng lớn; chuột đồng ăn cả hạt cỏ (biên tập nhớ).
@@ -216,24 +216,19 @@ term_keys: role, mouse
 id: 5d3c9ac8-5073-45ff-8ff3-05b07b377dff
 type: build_tray
 version: 1
-prompt.en: Make a food chain: start, middle, end
-prompt.vi: Xếp một chuỗi thức ăn: đầu, giữa, cuối
+prompt.en: Find what is in a food chain
+prompt.vi: Tìm cây, con vật trong chuỗi thức ăn
 capacity: 3
-success_when: all_required_and_no_limit
-messages.start.en: Pick a start, a middle and an end.
-messages.start.vi: Em chọn một cây đứng đầu, một con ở giữa và một con ở cuối nhé.
-messages.full.en: No more room! Tap one to take it off.
-messages.full.vi: Hết chỗ rồi! Em chạm vào để bỏ ra nhé.
+success_when: fill_no_limit
+messages.start.en: Pick three plants or animals.
+messages.start.vi: Em chọn ba cây hoặc con vật nhé.
 messages.balanced.en: Great! Each one has a role.
 messages.balanced.vi: Tuyệt! Cây và con vật nào cũng có vai của mình.
 messages.has_limited.en: That one is not alive. It is not food.
 messages.has_limited.vi: Thứ này không phải vật sống. Nó không làm thức ăn được.
-messages.missing.tray_start.en: Every chain starts with a plant.
-messages.missing.tray_start.vi: Chuỗi nào cũng bắt đầu từ một cây.
-messages.missing.tray_middle.en: You still need one in the middle.
-messages.missing.tray_middle.vi: Em còn thiếu một con ở giữa chuỗi.
-messages.missing.tray_end.en: You still need one at the end.
-messages.missing.tray_end.vi: Em còn thiếu một con ở cuối chuỗi.
+> Lời nhắn `has_limited` đúng với cả hai món bẫy (tượng cú bằng gỗ, chuột đồ chơi).
+> SK-072: bỏ `messages.full`, `messages.missing.*`. `prompt` cũ "Make a food chain: start, middle, end" · "Xếp một chuỗi thức ăn: đầu, giữa, cuối" và `start` cũ "Pick a start, a middle and an end." đòi đủ ba vai, sai khi bé chọn cây lúa, cỏ, con chuột (vẫn đạt), nên đổi. `balanced` nói chung (cây, con vật nào cũng có vai) nên giữ.
+> **SK-072, Chơi mất ý chính:** khay không còn là một chuỗi thức ăn. Bé chọn cây lúa, cỏ, con chuột vẫn đạt, mà ba món đó không thành chuỗi. Ý ba vai (đầu, giữa, cuối) và "mỗi con cần con đứng trước" không còn ở Chơi; vẫn có ở Học và Quiz. Chờ SK-071; bài này hợp với dạng xếp thứ tự hơn là xếp vào giỏ.
 
 #### group tray_start
 label.en: Start
@@ -629,6 +624,6 @@ image.alt.vi: Con chuột trên mặt đất
   - Khởi động: `single_choice` (w1, hai lựa chọn, ôn bài hai), `true_false` (w2 Đúng, ôn bài một; w3 Sai, ôn chủ đề số một bài ba).
   - Quiz: `single_choice` (q1, q3, q4), `true_false` (q2 Sai, q6 Đúng), `order_sequence` (q5). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`end_animal_matters_most`).
 - **Vị trí đáp án đúng:** hết hiệu lực 15/11 (SK-047, app xáo lựa chọn và thẻ xếp thứ tự). q5 thứ tự đúng: lúa, châu chấu, ếch.
-- **Màn Chơi, ví dụ để kiểm:** Cây lúa, Con chuột, Con cú → `balanced`; Cỏ, Con châu chấu, Chuột đồ chơi → `has_limited`; Cây lúa, Cỏ, Con cú → `missing.tray_middle`.
+- **Màn Chơi, ví dụ để kiểm (`fill_no_limit`, SK-072):** Cây lúa, Con chuột, Con cú → `balanced`; Cây lúa, Cỏ, Con cú → `balanced` (không cần đủ ba vai); Cỏ, Con châu chấu → `start`; kéo Chuột đồ chơi hay Tượng cú bằng gỗ vào khay → bị từ chối, đọc `has_limited`, khay không đổi.
 - **Tên bài mới:** đã có trong `content/syllabus.json` (phiên chính đổi 14/11).
 - **Từ EN có thể ngoài Starters/Movers:** role, owl, grasshopper, wooden, carved, ripe.

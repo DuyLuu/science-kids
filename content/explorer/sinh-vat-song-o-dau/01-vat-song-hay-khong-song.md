@@ -186,7 +186,8 @@ term_keys: living_thing, non_living
 
 ## Chơi
 
-> Bé chọn hai vật sống: một con vật và một cái cây. Đạt khi đủ hai nhóm và không chọn đồ vật nào.
+> Bé chọn hai vật sống; kệ có con vật (gà mái, ếch) và cây (cây non, hoa sen). Đạt khi khay có đủ hai vật sống (SK-072, `fill_no_limit`: không cần một con vật và một cây; con gà mái và con ếch vẫn đạt). Đồ vật không vào khay: nó trượt về kệ và app đọc `has_limited`.
+> SK-072 (25/11): bỏ "đủ nhóm" làm Chơi **mất một phần ý chính một** (cây cũng là vật sống; sửa `plants_not_alive`): bé có thể chọn hai con vật, không chọn cây nào. Lời `balanced` vẫn nói "con vật và cây đều là vật sống", nên bé vẫn nghe ý này khi đạt. Ý chính ba (vật không sống không lớn lên) còn nguyên nhờ ba bẫy. Đã báo trong ticket SK-072.
 > Món bẫy giống một nhóm bắt buộc: khủng long đồ chơi trông như con vật; bình tưới cây đi cùng cây; ô tô đồ chơi chạy được. Bé phải hỏi "nó có lớn lên không", không chọn theo dáng.
 > Kệ bảy món, toàn ảnh chụp. Hai chỗ (hai nhóm bắt buộc), như bài bốn chủ đề trước.
 
@@ -197,19 +198,16 @@ version: 1
 prompt.en: Pick two living things
 prompt.vi: Chọn hai vật sống
 capacity: 2
-success_when: all_required_and_no_limit
-messages.start.en: Find an animal and a plant.
-messages.start.vi: Em tìm một con vật và một cái cây nhé.
-messages.full.en: No more room! Tap one to take it off.
-messages.full.vi: Hết chỗ rồi! Em chạm vào để bỏ ra nhé.
-messages.balanced.en: Great! Animals and plants are alive.
-messages.balanced.vi: Tuyệt! Con vật và cây đều là vật sống.
+success_when: fill_no_limit
+messages.start.en: Pick two living things.
+messages.start.vi: Em chọn hai vật sống nhé.
+messages.balanced.en: Great! Both can grow, so both are alive.
+messages.balanced.vi: Tuyệt! Cả hai đều lớn lên được, nên đều là vật sống.
 messages.has_limited.en: That one is not alive. It is a thing.
 messages.has_limited.vi: Thứ này không phải vật sống. Nó là đồ vật.
-messages.missing.tray_animal.en: You still need an animal.
-messages.missing.tray_animal.vi: Em còn thiếu một con vật.
-messages.missing.tray_plant.en: You still need a plant.
-messages.missing.tray_plant.vi: Em còn thiếu một cái cây.
+> Lời nhắn `has_limited` đúng với cả ba món bẫy (khủng long đồ chơi, ô tô đồ chơi, bình tưới cây). Lời nhắn `balanced` tả đúng hai món bé vừa chọn, với mọi bộ đạt (hai con vật, hai cây, hay một con một cây): con gà mái, con ếch, cây non, hoa sen đều lớn lên được. Câu dùng ý chính ba (vật sống lớn lên).
+> Sửa theo tester SK-072 (25/11, góp ý 5): `balanced` cũ "Great! Animals and plants are alive." · "Tuyệt! Con vật và cây đều là vật sống." đúng chung nhưng phát cả khi khay chỉ có hai con vật, nên không tả bộ bé chọn. Câu mới không còn nhắc "cây cũng là vật sống" (`plants_not_alive`); ý đó vẫn có ở Học và Quiz. Sinh lại hai clip `balanced`.
+> SK-072 (25/11): `success_when` đổi sang `fill_no_limit`; bỏ `messages.full` và hai `messages.missing.*`. `start` cũ "Find an animal and a plant." · "Em tìm một con vật và một cái cây nhé." nêu tên hai nhóm, đổi thành lời mời chọn hai vật sống. Sinh lại hai clip `start`.
 
 #### group tray_animal
 label.en: Animal
@@ -621,7 +619,7 @@ image.alt.vi: Bụi tre xanh
 
 - **Block và format:** Học `explore_groups` bốn nhóm + `word_list` (living thing, non-living). Chơi `build_tray` hai chỗ, hai nhóm `required`, một nhóm `limit`, bảy món. Khởi động `single_choice` (w1, hai lựa chọn), `true_false` (w2 Đúng). Quiz `single_choice` (q1, q3, q4, q5, q6), `true_false` (q2 Sai). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`plants_not_alive`).
 - **Vị trí đáp án đúng:** hết hiệu lực 15/11 (SK-047, app xáo lựa chọn).
-- **Màn Chơi, ví dụ để kiểm:** Con gà mái, Cây non → `balanced` (nhóm `limit` nay tên "Non-living" · "Vật không sống"); Con ếch, Khủng long đồ chơi → `has_limited`; Con gà mái, Con ếch → `missing.tray_plant`.
+- **Màn Chơi, ví dụ để kiểm (SK-072, `fill_no_limit`, khay hai chỗ):** Con gà mái, Cây non → `balanced` (nhóm `limit` nay tên "Non-living" · "Vật không sống"); Con gà mái, Con ếch → `balanced`; Hoa sen (một món) → `start`; đưa Khủng long đồ chơi, Ô tô đồ chơi hay Bình tưới cây vào → món bị từ chối, trượt về kệ, app đọc `has_limited`, khay không đổi.
 - **Câu hỏi chiều phủ định** (rà chữ tester 14/11 n4): q4 "Which one is non-living?" · "Cái nào là vật không sống?" không viết khẳng định được; đề xuất ios-dev cho giọng đọc chậm và nhấn "non-living" · "không" (như SK-041 13/11 n13).
 - **Thẻ thưởng:** bộ mới `set: living_things`; đề xuất khoá `collectible.set.living_things` "Living things cards" · "Thẻ sinh vật".
 - **Từ EN có thể ngoài Starters/Movers:** living thing, non-living, alive, grow, sandals, toy dinosaur, watering can, lotus, bamboo, seedlings (không dùng trong chữ bé nghe, chỉ trong từ khoá tìm ảnh).

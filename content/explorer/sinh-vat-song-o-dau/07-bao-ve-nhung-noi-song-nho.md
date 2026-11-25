@@ -209,7 +209,7 @@ term_keys: protect, rubbish
 
 ## Chơi
 
-> Bé chọn ba cách giúp con vật nhỏ: một chỗ trốn, một chỗ có nước, một luống hoa. Đạt khi đủ ba nhóm và không chọn việc gây hại.
+> Bé chọn ba cách giúp con vật nhỏ; kệ có chỗ trốn (đống cành khô, bó ống tre), chỗ có nước (đĩa nước), luống hoa. Đạt khi khay có đủ ba cách giúp (SK-072, `fill_no_limit`: không cần mỗi nhóm một món; đống cành khô, bó ống tre, luống hoa vẫn đạt). Việc gây hại không vào khay: nó trượt về kệ và app đọc `has_limited`. Bỏ "đủ nhóm" chỉ bớt một phần ý chính ba (mỗi con vật nhỏ cần một kiểu chỗ ở khác nhau): kệ có bốn món đúng nên bộ ba nào cũng có ít nhất hai kiểu chỗ. Ý chính một, hai (rác và lửa làm hại; mình giữ an toàn được) còn nguyên.
 > Món bẫy là việc gây hại do con người làm: vứt rác, đốt lá, phun thuốc sâu. Không có món "lũ lụt" (lũ không phải lỗi của bé hay của người).
 > Kệ bảy món, toàn ảnh chụp; mỗi món là một vật (không có người làm việc đó trong ảnh).
 
@@ -220,21 +220,15 @@ version: 1
 prompt.en: Pick three ways to help tiny animals
 prompt.vi: Chọn ba cách giúp con vật nhỏ
 capacity: 3
-success_when: all_required_and_no_limit
-messages.start.en: Find a hiding place, water and flowers.
-messages.start.vi: Em tìm một chỗ trốn, một chỗ có nước và một luống hoa nhé.
-messages.full.en: No more room! Tap one to take it off.
-messages.full.vi: Hết chỗ rồi! Em chạm vào để bỏ ra nhé.
+success_when: fill_no_limit
+messages.start.en: Pick three ways to help tiny animals.
+messages.start.vi: Em chọn ba cách giúp con vật nhỏ nhé.
 messages.balanced.en: Great! Now tiny animals have safe places.
 messages.balanced.vi: Tuyệt! Giờ con vật nhỏ có chỗ ở an toàn.
 messages.has_limited.en: That one harms tiny animals.
 messages.has_limited.vi: Thứ này làm hại con vật nhỏ.
-messages.missing.tray_hide.en: You still need a hiding place.
-messages.missing.tray_hide.vi: Em còn thiếu một chỗ trốn.
-messages.missing.tray_water.en: You still need some water.
-messages.missing.tray_water.vi: Em còn thiếu một chỗ có nước.
-messages.missing.tray_flowers.en: You still need some flowers.
-messages.missing.tray_flowers.vi: Em còn thiếu một luống hoa.
+> Lời nhắn `has_limited` đúng với cả ba món bẫy (rác nhựa, đốt lá khô, thuốc sâu). Lời nhắn `balanced` đúng với mọi bộ ba đạt.
+> SK-072 (25/11): `success_when` đổi sang `fill_no_limit`; bỏ `messages.full` và ba `messages.missing.*`. `start` cũ "Find a hiding place, water and flowers." · "Em tìm một chỗ trốn, một chỗ có nước và một luống hoa nhé." nêu tên ba nhóm, đổi thành lời mời chọn ba cách giúp. Sinh lại hai clip `start`.
 
 #### group tray_hide
 label.en: Hiding place
@@ -632,6 +626,6 @@ image.alt.vi: Con đom đóm trên lá
 
 - **Block và format:** Học `explore_groups` bốn nhóm + `word_list` (protect, rubbish). Chơi `build_tray` ba chỗ, ba nhóm `required`, một nhóm `limit`, bảy món. Khởi động `single_choice` (w1, hai lựa chọn), `true_false` (w2 Đúng, w3 Sai). Quiz `single_choice` (q1, q3, q5, q6), `true_false` (q2 Đúng, q4 Sai). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`tiny_animals_same_place`).
 - **Vị trí đáp án đúng:** hết hiệu lực 15/11 (SK-047, app xáo lựa chọn).
-- **Màn Chơi, ví dụ để kiểm:** Đống cành khô, Đĩa nước, Luống hoa → `balanced`; Bó ống tre, Đĩa nước, Đốt lá khô → `has_limited`; Đống cành khô, Bó ống tre, Luống hoa → `missing.tray_water`.
+- **Màn Chơi, ví dụ để kiểm (SK-072, `fill_no_limit`):** Đống cành khô, Đĩa nước, Luống hoa → `balanced`; Đống cành khô, Bó ống tre, Luống hoa → `balanced`; Bó ống tre, Đĩa nước (hai món) → `start`; đưa Rác nhựa, Đốt lá khô hay Thuốc sâu vào → món bị từ chối, trượt về kệ, app đọc `has_limited`, khay không đổi.
 - **An toàn (cho người duyệt, không vào chữ bé nghe):** dưới đá, đống lá có thể có rết, bọ cạp, rắn; vì vậy mọi lời rủ quan sát đều kèm "đi cùng người lớn", và không câu nào bảo bé tự lật đá.
 - **Từ EN có thể ngoài Starters/Movers:** protect, rubbish, harm, habitat, bug spray, bamboo tubes, firefly, scaly, damp, grown-up.

@@ -179,7 +179,8 @@ term_keys: land, sea
 
 ## Chơi
 
-> Bé chọn ba nơi: một chỗ đất cao (núi, đồi), một chỗ đất bằng (ruộng lúa), một nơi có nước (biển, sông). Đạt khi đủ ba nhóm và không chọn món bẫy.
+> Bé chọn ba nơi; kệ chia đất cao (núi, đồi), đất bằng (ruộng lúa), nơi có nước (biển, sông). Đạt khi khay có đủ ba nơi đúng (SK-072, `fill_no_limit`: không cần mỗi nhóm một nơi; ngọn núi, quả đồi, ruộng lúa vẫn đạt). Món bẫy không vào khay: nó trượt về kệ và app đọc `has_limited`.
+> SK-072 (25/11): **Chơi mất ý chính của bài** (chia mặt đất thành đất cao, đất bằng và nơi có nước; ý chính hai, ba). Nay trò chơi chỉ còn kiểm "nơi tự nhiên hay do người làm ra" (nguyên tắc N1). `prompt` cũ "Find high land, flat land and water" · "Tìm đất cao, đất bằng và nơi có nước" và `balanced` cũ "Great! You found land and water." · "Tuyệt! Em đã tìm được đất và nước." sai khi khay chỉ có đất; đổi cả hai. Lệnh mới không nói "of nature" · "của tự nhiên", vì ruộng lúa (món đúng) do người làm trên đồng bằng. Đã báo trong ticket SK-072, chờ SK-071.
 > Món bẫy là thứ do người làm ra nhưng trông giống nơi tự nhiên: toà nhà cao vươn lên như núi, bể bơi chứa nước như hồ. Bẫy dạy nguyên tắc N1 (núi, sông, biển là của tự nhiên).
 > Kệ bảy món, toàn ảnh chụp, cùng kiểu chụp từ xa.
 
@@ -187,25 +188,18 @@ term_keys: land, sea
 id: 845c3aa9-d904-4f5a-96a6-9e3a1be40b6b
 type: build_tray
 version: 1
-prompt.en: Find high land, flat land and water
-prompt.vi: Tìm đất cao, đất bằng và nơi có nước
+prompt.en: Pick three pictures of land or water
+prompt.vi: Chọn ba hình đất liền hoặc mặt nước
 capacity: 3
-success_when: all_required_and_no_limit
-messages.start.en: Pick high land, flat land and water.
-messages.start.vi: Em chọn một chỗ đất cao, một chỗ đất bằng và một nơi có nước nhé.
-messages.full.en: No more room! Tap one to take it off.
-messages.full.vi: Hết chỗ rồi! Em chạm vào để bỏ ra nhé.
-messages.balanced.en: Great! You found land and water.
-messages.balanced.vi: Tuyệt! Em đã tìm được đất và nước.
+success_when: fill_no_limit
+messages.start.en: Pick three pictures of land or water.
+messages.start.vi: Em chọn ba hình đất liền hoặc mặt nước nhé.
+messages.balanced.en: Great! You can see these from up high.
+messages.balanced.vi: Tuyệt! Từ trên cao, mình thấy được những nơi này.
 messages.has_limited.en: People made that one.
 messages.has_limited.vi: Cái này do người làm ra.
-messages.missing.tray_high.en: You still need some high land.
-messages.missing.tray_high.vi: Em còn thiếu một chỗ đất cao.
-messages.missing.tray_flat.en: You still need some flat land.
-messages.missing.tray_flat.vi: Em còn thiếu một chỗ đất bằng.
-messages.missing.tray_water.en: You still need some water.
-messages.missing.tray_water.vi: Em còn thiếu một nơi có nước.
-> Lời nhắn `has_limited` đúng với cả hai món bẫy (toà nhà, bể bơi).
+> Lời nhắn `has_limited` đúng với cả hai món bẫy (toà nhà, bể bơi). Lời nhắn `balanced` nối ý chính một ("From up high, we see land and sea"), đúng với mọi bộ ba đạt: năm món đúng đều là cảnh chụp từ xa, nhìn được từ trên cao.
+> SK-072 (25/11): `success_when` đổi sang `fill_no_limit`; bỏ `messages.full` và ba `messages.missing.*`. Đổi `prompt`, `start` (cũ "Pick high land, flat land and water." · "Em chọn một chỗ đất cao, một chỗ đất bằng và một nơi có nước nhé.") và `balanced` (ghi chú ở mục Chơi). Bể bơi cũng là mặt nước, nên vẫn là món bẫy trông hợp lệnh, như trước (giống nhóm "Water"); `has_limited` giải thích. Sinh lại sáu clip (`prompt`, `start`, `balanced`, EN và VI).
 
 #### group tray_high
 label.en: High land
@@ -590,7 +584,7 @@ image.alt.vi: Dải đất chìa ra biển
 ## Ghi chú cho dev
 
 - **Block và format:** Học `explore_groups` bốn nhóm + `word_list` (land, sea). Chơi `build_tray` ba chỗ, ba nhóm `required`, một nhóm `limit`, bảy món. Khởi động `true_false` (w1 Đúng, w2 Sai). Quiz `single_choice` (q1, q3, q4; ba lựa chọn), `true_false` (q2 Đúng, q5 Sai, q6 Sai). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`land_all_flat`). Không có `labels` ở câu `true_false`.
-- **Màn Chơi, ví dụ để kiểm:** Ngọn núi, Ruộng lúa, Biển → `balanced`; Quả đồi, Ruộng lúa, Dòng sông → `balanced`; Ngọn núi, Quả đồi, Biển → `missing.tray_flat`; Toà nhà cao, Ruộng lúa, Biển → `has_limited`; Ngọn núi, Ruộng lúa, Bể bơi → `has_limited`.
+- **Màn Chơi, ví dụ để kiểm (SK-072, `fill_no_limit`):** Ngọn núi, Ruộng lúa, Biển → `balanced`; Ngọn núi, Quả đồi, Ruộng lúa → `balanced`; Biển, Dòng sông (hai món) → `start`; đưa Toà nhà cao hay Bể bơi vào → món bị từ chối, trượt về kệ, app đọc `has_limited`, khay không đổi.
 - **Khởi động trỏ sang chủ đề khác:** w1 → `noi-song-tren-trai-dat/bien-va-dai-duong`, w2 → `noi-song-tren-trai-dat/nam-cuc` (hai bài đã có id).
 - **Thẻ thưởng:** `cape_card`, bộ mới `landforms` (cần khoá `collectible.set.landforms`).
 - **Hình vẽ:** bốn mục `own` trong file chọn ảnh `content/images/explorer/nui-song-va-bien/dat-lien-va-bien.json`.

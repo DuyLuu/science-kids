@@ -224,9 +224,10 @@ term_keys: rainforest, treetop
 
 ## Chơi
 
-> Bé chọn ba con vật rừng mưa ở ba tầng: một con leo trèo trên cây (con lười, con vượn), một con biết bay (chim hồng hoàng, vẹt đuôi dài), một con trên mặt đất (ếch phi tiêu độc). Đạt khi đủ ba nhóm và không chọn con vật nơi khác. Trò chơi chính là ý chính ba: rừng mưa có con vật cả trên cao lẫn dưới thấp.
+> Bé chọn ba con vật rừng mưa ở ba tầng: một con leo trèo trên cây (con lười, con vượn), một con biết bay (chim hồng hoàng, vẹt đuôi dài), một con trên mặt đất (ếch phi tiêu độc). Đạt khi khay có đủ ba con vật rừng mưa (SK-072, `fill_no_limit`: không cần mỗi tầng một con; con lười, con vượn, chim hồng hoàng vẫn đạt). Con vật nơi khác không vào khay: nó trượt về kệ và app đọc `has_limited`.
+> SK-072 (25/11): **Chơi mất một phần ý của trò** (con vật rừng mưa sống cả trên cao lẫn dưới thấp, mỗi tầng một con). Nay bé chọn ba con trên cây vẫn đạt, nên trò chơi chủ yếu kiểm "con nào sống ở rừng mưa". Ý chính ba "Many animals live high in the trees" vẫn còn (bốn trong năm món đúng sống trên cây hoặc bay). Lời `balanced` nói chung về con vật rừng mưa, đúng với mọi bộ ba đạt. Đã báo trong ticket SK-072, chờ SK-071 (xếp vào giỏ theo tầng).
 > Món bẫy giống một nhóm nhưng sống nơi khác: cú tuyết (biết bay, giống nhóm chim), cáo Bắc Cực (đi trên mặt đất, giống nhóm trên mặt đất), chim cánh cụt hoàng đế (chim). Cả ba là con vật bài 1, bài 2.
-> Kệ tám món, toàn ảnh chụp. Lời nhắn mở đầu không kể tên ba nhóm, để bé tự nhìn tầng sống.
+> Kệ tám món, toàn ảnh chụp. Lời nhắn mở đầu chỉ mời chọn ba con, không kể tên ba nhóm (SK-072).
 
 ### tray
 id: e5c9d7ea-bc70-40d4-8893-6e0181ed845b
@@ -235,22 +236,15 @@ version: 1
 prompt.en: Pick three rainforest animals
 prompt.vi: Chọn ba con vật sống ở rừng mưa nhiệt đới
 capacity: 3
-success_when: all_required_and_no_limit
-messages.start.en: Look up high and down on the ground.
-messages.start.vi: Em nhìn cả lên cây cao lẫn xuống mặt đất nhé.
-messages.full.en: No more room! Tap one to take it off.
-messages.full.vi: Hết chỗ rồi! Em chạm vào để bỏ ra nhé.
+success_when: fill_no_limit
+messages.start.en: Pick three rainforest animals.
+messages.start.vi: Em chọn ba con vật sống ở rừng mưa nhiệt đới nhé.
 messages.balanced.en: Great! Rainforest animals live high and low.
 messages.balanced.vi: Tuyệt! Con vật rừng mưa sống cả trên cao lẫn dưới thấp.
 messages.has_limited.en: That one does not live in the rainforest.
 messages.has_limited.vi: Con này không sống ở rừng mưa nhiệt đới.
-messages.missing.tray_climb.en: You still need an animal that climbs.
-messages.missing.tray_climb.vi: Em còn thiếu một con biết leo trèo.
-messages.missing.tray_fly.en: You still need an animal that flies.
-messages.missing.tray_fly.vi: Em còn thiếu một con biết bay.
-messages.missing.tray_ground.en: You still need an animal on the ground.
-messages.missing.tray_ground.vi: Em còn thiếu một con sống trên mặt đất.
-> Lời nhắn `has_limited` đúng với cả ba món bẫy. Lời nhắn `balanced` đúng với mọi bộ ba đạt (một con trên cây, một con bay, một con trên mặt đất).
+> Lời nhắn `has_limited` đúng với cả ba món bẫy. Lời nhắn `balanced` là câu chung về con vật rừng mưa (ý chính ba), không nói riêng ba con trên khay, nên vẫn đúng khi bé chọn ba con cùng tầng.
+> SK-072 (25/11): `success_when` đổi sang `fill_no_limit`; bỏ `messages.full` và ba `messages.missing.*`. `start` cũ "Look up high and down on the ground." · "Em nhìn cả lên cây cao lẫn xuống mặt đất nhé." gợi ba tầng (nhóm con), đổi thành lời mời chọn ba con. Sinh lại hai clip `start`.
 > Nhãn nhóm "On the ground" · "Trên mặt đất" trùng nhãn ô Học (một ý một nhãn). Nhóm "Climbs trees" theo bảng Chơi chung; ô Học "Up in the trees" gồm cả con leo trèo lẫn chim.
 > Sửa 16/11 (tester C1, n4): chữ VI "dưới mặt đất" đổi thành "trên mặt đất" ở nhãn, lời nhắn; lời nhắn mở đầu VI theo sát EN ("nhìn lên … xuống mặt đất"); lệnh và nhãn nhóm `limit` VI viết đủ "rừng mưa nhiệt đới" (lần nhắc đầu trên màn Chơi).
 
@@ -673,7 +667,7 @@ image.alt.vi: Chim hồng hoàng đậu trên cành
 
 - **Block và format:** Học `explore_groups` bốn nhóm + `word_list` (rainforest, treetop). Chơi `build_tray` ba chỗ, ba nhóm `required`, một nhóm `limit`, tám món. Khởi động `single_choice` (w1, hai lựa chọn), `true_false` (w2 Đúng). Quiz `single_choice` (q1, q4, q5; ba lựa chọn), `true_false` (q2 Sai, q3 Đúng, q6 Sai). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`forest_animals_on_ground`). Không có `labels` ở câu `true_false`.
 - **Vị trí đáp án:** app xáo lựa chọn (SK-047). Thứ tự trong file theo bảng ở `_topic.md`: w1 đáp án ở chỗ hai, q1 chỗ ba, q4 chỗ một, q5 chỗ hai.
-- **Màn Chơi, ví dụ để kiểm:** Con lười, Chim hồng hoàng, Ếch phi tiêu độc → `balanced`; Con vượn, Vẹt đuôi dài, Cáo Bắc Cực → `has_limited`; Con lười, Con vượn, Chim hồng hoàng → `missing.tray_ground`; Cú tuyết, Con lười, Ếch phi tiêu độc → `has_limited`.
+- **Màn Chơi, ví dụ để kiểm (SK-072, `fill_no_limit`):** Con lười, Chim hồng hoàng, Ếch phi tiêu độc → `balanced`; Con lười, Con vượn, Chim hồng hoàng → `balanced`; Con vượn, Vẹt đuôi dài (hai món) → `start`; đưa Cú tuyết, Cáo Bắc Cực hay Chim cánh cụt hoàng đế vào → món bị từ chối, trượt về kệ, app đọc `has_limited`, khay không đổi.
 - **Key:** nhóm Chơi là `tray_climb`, `tray_fly`, `tray_ground`, `tray_not`; món là `tray_sloth`, `tray_gibbon`, `tray_hornbill`, `tray_macaw`, `tray_dart_frog`, `tray_owl`, `tray_fox`, `tray_emperor` (không trùng key nhóm).
 - **Khởi động trỏ sang bài khác:** w1 → `noi-song-tren-trai-dat/nam-cuc` (bài 2 phải có id trước: chạy `ids` cho `_topic.md`, bài 1, bài 2, rồi bài này); w2 → `sinh-vat-song-o-dau/noi-song-cua-con-vat` (đã có id).
 - **Từ EN có thể ngoài Starters/Movers:** rainforest, treetop, Amazon, Vietnam, sloth, gibbon, hornbill, macaw, poison dart frog, douc, huddle, emperor penguin, walrus, seal, Arctic fox, snowy owl, claws, figs, branch, rainy. Nghe thử giọng EN đọc "hornbill", "gibbon", "macaw", "Amazon"; giọng VI đọc "A-ma-dôn", "ếch phi tiêu độc".

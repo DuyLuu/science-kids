@@ -219,7 +219,7 @@ term_keys: taste, touch
 
 ## Chơi
 
-> Bé chọn ba món ăn, mỗi món một vị: ngọt (xoài chín, nải chuối), chua (quả chanh, xoài xanh), mặn (muối). Đạt khi đủ ba nhóm và không chọn món bẫy.
+> Bé chọn ba món ăn; kệ có món ngọt (xoài chín, nải chuối), chua (quả chanh, xoài xanh), mặn (muối). Đạt khi khay có đủ ba món ăn, không cần mỗi vị một món (`fill_no_limit`, SK-072); món bẫy bị từ chối, không lên khay.
 > Món bẫy là đồ trông như kẹo nhưng không phải đồ ăn (bi thuỷ tinh, xà phòng): dạy "không phải đồ ăn thì không cho vào miệng". Kệ không có đường (bát đường và bát muối trông giống nhau). Xoài chín vàng và xoài xanh khác màu rõ.
 > Bảy món, cả kệ ảnh chụp.
 
@@ -227,25 +227,19 @@ term_keys: taste, touch
 id: f21a84a2-f66a-4a7e-8d46-9c3d48ce178f
 type: build_tray
 version: 1
-prompt.en: Pick sweet, sour and salty foods
-prompt.vi: Chọn món ngọt, món chua và món mặn
+prompt.en: Pick three foods
+prompt.vi: Chọn ba món ăn
 capacity: 3
-success_when: all_required_and_no_limit
-messages.start.en: Find sweet, sour and salty.
-messages.start.vi: Em tìm vị ngọt, vị chua và vị mặn nhé.
-messages.full.en: No more room! Tap one to take it off.
-messages.full.vi: Hết chỗ rồi! Em chạm vào để bỏ ra nhé.
-messages.balanced.en: Great! Your tongue knows all three tastes.
-messages.balanced.vi: Tuyệt! Lưỡi em nhận ra đủ ba vị.
+success_when: fill_no_limit
+messages.start.en: Which ones are food?
+messages.start.vi: Thứ nào là đồ ăn nhỉ?
+messages.balanced.en: Great! Your tongue can taste all of these.
+messages.balanced.vi: Tuyệt! Lưỡi em nếm được hết những món này.
 messages.has_limited.en: That is not food. Never taste it.
 messages.has_limited.vi: Thứ này không phải đồ ăn. Em đừng cho vào miệng.
-messages.missing.tray_sweet.en: You still need something sweet.
-messages.missing.tray_sweet.vi: Em còn thiếu một món ngọt.
-messages.missing.tray_sour.en: You still need something sour.
-messages.missing.tray_sour.vi: Em còn thiếu một món chua.
-messages.missing.tray_salty.en: You still need something salty.
-messages.missing.tray_salty.vi: Em còn thiếu một món mặn.
 > Lời nhắn `has_limited` đúng với cả hai món bẫy (bi thuỷ tinh, xà phòng đều không phải đồ ăn).
+> SK-072: bỏ `messages.full`, `messages.missing.*`. `prompt` cũ "Pick sweet, sour and salty foods" · "Chọn món ngọt, món chua và món mặn", `start` cũ "Find sweet, sour and salty." nêu ba vị; `balanced` cũ "Your tongue knows all three tastes." · "Lưỡi em nhận ra đủ ba vị." sai khi khay có hai món ngọt. Cả ba đã đổi.
+> **SK-072, Chơi mất một phần ý chính:** khay không còn đòi đủ ba vị (ngọt, chua, mặn; ý chính một). Kệ có hai món ngọt, hai món chua, một món mặn, nên ba món đúng nào cũng có ít nhất hai vị. Ý an toàn "không phải đồ ăn thì không cho vào miệng" (món bẫy) còn nguyên. Chờ SK-071 (xếp vào giỏ).
 
 #### group tray_sweet
 label.en: Sweet
@@ -636,6 +630,6 @@ image.alt.vi: Đôi bàn chân trần trên bãi cỏ
 
 - **Block và format:** Học `explore_groups` bốn nhóm + `word_list` (taste, touch). Chơi `build_tray` ba chỗ, ba nhóm `required`, một nhóm `limit`, bảy món. Khởi động `true_false` (w1 Đúng, w3 Đúng), `single_choice` (w2, hai lựa chọn). Quiz `single_choice` (q1, q3, q4; ba lựa chọn), `true_false` (q2 Sai, q5 Đúng, q6 Sai). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`one_sense_at_a_time`). Không có `labels` ở câu `true_false`.
 - **Thứ tự trong file** (app xáo, SK-047): w2 đáp án chỗ một, q1 chỗ một, q3 chỗ hai, q4 chỗ ba.
-- **Màn Chơi, ví dụ để kiểm:** Xoài chín, Quả chanh, Muối → `balanced`; Nải chuối, Xoài xanh, Xà phòng → `has_limited`; Xoài chín, Nải chuối, Quả chanh → `missing.tray_salty`; Muối, Quả chanh, Bi thuỷ tinh → `has_limited`.
+- **Màn Chơi, ví dụ để kiểm (`fill_no_limit`, SK-072):** Xoài chín, Quả chanh, Muối → `balanced`; Xoài chín, Nải chuối, Quả chanh → `balanced` (không cần đủ ba vị); Muối, Xoài xanh → `start`; kéo Bi thuỷ tinh hay Xà phòng vào khay → bị từ chối, đọc `has_limited`, khay không đổi.
 - **Khởi động trỏ bài khác:** w1 → `co-the-cua-em/nhin-ngui-va-nghe`, w2 → `co-the-cua-em/bo-phan-ben-trong-co-the` (bài 3 do biên tập viên khác viết song song), w3 → `chuoi-thuc-an/con-vat-kiem-an-the-nao` (đã có id). Chạy `ids` cho bài 1 đến 5 trước bài này.
 - **Từ EN có thể ngoài Starters/Movers:** sense, senses, tongue, skin, sour, salty, bitter, bitter melon, prickly, jackfruit, pebble, pillow, fluffy, squeeze, bumps, grown-up, pho, burnt, stomach, tummy, chest, marbles, soap, lime. Nghe thử giọng EN đọc "bitter melon", "jackfruit", "prickly", "pho"; VI "mướp đắng", "sần sùi", "mùi khét".

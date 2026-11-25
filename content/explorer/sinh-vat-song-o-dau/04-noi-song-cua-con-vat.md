@@ -221,7 +221,7 @@ term_keys: habitat, pond, forest
 
 ## Chơi
 
-> Bé chọn ba con vật sống ở ao: một con cá, một con lưỡng cư, một con côn trùng (ôn ba nhóm của chủ đề trước). Đạt khi đủ ba nhóm và không chọn con vật nơi khác.
+> Bé chọn ba con vật sống ở ao; kệ có cá (cá rô đồng, cá chép), lưỡng cư (ếch), côn trùng (chuồn chuồn) (ôn ba nhóm của chủ đề trước). Đạt khi khay có đủ ba con vật sống ở ao (SK-072, `fill_no_limit`: không cần mỗi nhóm một con; cá rô đồng, cá chép, con ếch vẫn đạt). Con vật nơi khác không vào khay: nó trượt về kệ và app đọc `has_limited`. Bỏ "đủ nhóm" không làm mất ý chính (con vật sống ở nơi có thứ nó cần); chỉ bớt phần ôn ba nhóm con vật của chủ đề trước.
 > Món bẫy giống một nhóm nhưng sống nơi khác: cá heo bơi như cá nhưng sống ở biển, sông lớn; sao biển sống dưới nước nhưng là nước mặn; voọc sống trong rừng. Bé phải nghĩ về nơi sống, không chọn theo dáng.
 > Kệ bảy món, toàn ảnh chụp.
 
@@ -232,21 +232,15 @@ version: 1
 prompt.en: Pick three animals from the pond
 prompt.vi: Chọn ba con vật sống ở ao
 capacity: 3
-success_when: all_required_and_no_limit
-messages.start.en: Find a fish, an amphibian and an insect.
-messages.start.vi: Em tìm một con cá, một con lưỡng cư, một con côn trùng nhé.
-messages.full.en: No more room! Tap one to take it off.
-messages.full.vi: Hết chỗ rồi! Em chạm vào để bỏ ra nhé.
+success_when: fill_no_limit
+messages.start.en: Pick three animals from the pond.
+messages.start.vi: Em chọn ba con vật sống ở ao nhé.
 messages.balanced.en: Great! They all live in the pond.
 messages.balanced.vi: Tuyệt! Cả ba con đều sống ở ao.
 messages.has_limited.en: That one does not live in a pond.
 messages.has_limited.vi: Con này không sống ở ao.
-messages.missing.tray_fish.en: You still need a fish.
-messages.missing.tray_fish.vi: Em còn thiếu một con cá.
-messages.missing.tray_amph.en: You still need an amphibian.
-messages.missing.tray_amph.vi: Em còn thiếu một con lưỡng cư.
-messages.missing.tray_insect.en: You still need an insect.
-messages.missing.tray_insect.vi: Em còn thiếu một con côn trùng.
+> Lời nhắn `has_limited` đúng với cả ba món bẫy (cá heo, sao biển, voọc). Lời nhắn `balanced` đúng với mọi bộ ba đạt.
+> SK-072 (25/11): `success_when` đổi sang `fill_no_limit`; bỏ `messages.full` và ba `messages.missing.*`. `start` cũ "Find a fish, an amphibian and an insect." · "Em tìm một con cá, một con lưỡng cư, một con côn trùng nhé." nêu tên ba nhóm, đổi thành lời mời chọn ba con vật sống ở ao. Sinh lại hai clip `start`.
 
 #### group tray_fish
 label.en: Fish
@@ -625,5 +619,5 @@ image.alt.vi: Con cá thòi lòi trên bùn
 
 - **Block và format:** Học `explore_groups` bốn nhóm + `word_list` (habitat, pond, forest). Chơi `build_tray` ba chỗ, ba nhóm `required`, một nhóm `limit`, bảy món. Khởi động `single_choice` (w1, w3; hai lựa chọn), `true_false` (w2 Sai). Quiz `single_choice` (q1, q3, q4), `true_false` (q2 Đúng, q5 Sai, q6 Đúng). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`habitat_is_a_home`).
 - **Vị trí đáp án đúng:** hết hiệu lực 15/11 (SK-047, app xáo lựa chọn).
-- **Màn Chơi, ví dụ để kiểm:** Cá rô đồng, Con ếch, Chuồn chuồn → `balanced`; Cá chép, Con ếch, Cá heo → `has_limited`; Cá chép, Cá rô đồng, Con ếch → `missing.tray_insect`.
+- **Màn Chơi, ví dụ để kiểm (SK-072, `fill_no_limit`):** Cá rô đồng, Con ếch, Chuồn chuồn → `balanced`; Cá chép, Cá rô đồng, Con ếch → `balanced`; Cá chép, Con ếch (hai món) → `start`; đưa Cá heo, Sao biển hay Con voọc vào → món bị từ chối, trượt về kệ, app đọc `has_limited`, khay không đổi.
 - **Từ EN có thể ngoài Starters/Movers:** habitat, pond, forest, mangrove, mudskipper, amphibian, insect, douc, coral, salty, hiding places.

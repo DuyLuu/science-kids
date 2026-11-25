@@ -253,8 +253,9 @@ messages.full.vi: Hết chỗ rồi! Em chạm vào để bỏ ra nhé.
 messages.balanced.en: Great! Old volcanoes made all of these. Vietnam has them too.
 messages.balanced.vi: Tuyệt! Núi lửa đã tắt tạo ra tất cả những thứ này. Ở Việt Nam cũng có đủ cả.
 > SK-033 (10/11 tối): sửa lời nhắn (trước: "Great! Old volcanoes in Vietnam made all of these." · "Tuyệt! Núi lửa đã tắt ở Việt Nam tạo ra tất cả những thứ này."). Mọi tổ hợp đạt đều có món `tray_red_soil`, mà ảnh món này chụp ở Brasil; ảnh `tray_dark_rock` cũng chụp ở Mỹ. Câu cũ nói chính những thứ trong khay do núi lửa ở Việt Nam tạo ra, nên sai với ảnh. Câu mới tách hai ý: núi lửa đã tắt tạo ra những thứ này (đúng với cả bốn ảnh đá, đất, miệng núi lửa); Việt Nam cũng có đủ ba loại (đá ba-dan, đất đỏ ba-dan, miệng núi lửa Thới Lới), nên vẫn sửa `volcanoes_far_away`. Câu EN dài nhất năm từ. Cần sinh lại hai clip (EN, VI).
-messages.has_limited.en: A volcano did not make that. Tap it to take it off.
-messages.has_limited.vi: Núi lửa không tạo ra thứ này. Em chạm vào để bỏ ra nhé.
+messages.has_limited.en: A volcano did not make that.
+messages.has_limited.vi: Núi lửa không tạo ra thứ này.
+> SK-072 (25/11): bỏ vế "Tap it to take it off." · "Em chạm vào để bỏ ra nhé." Món sai giờ không vào khay, nên không có gì để bỏ ra. Sinh lại hai clip.
 messages.missing.tray_rocks.en: You still need lava rock.
 messages.missing.tray_rocks.vi: Em còn thiếu đá từ dung nham.
 messages.missing.tray_soils.en: You still need red soil.

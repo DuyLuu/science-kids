@@ -288,8 +288,9 @@ messages.full.vi: Hết chỗ rồi! Em chạm vào để bỏ ra nhé.
 > Lời nhắn không gọi tên vật chứa ("tray", "mâm", "khay"), theo rút kinh nghiệm SK-031.
 messages.balanced.en: Great! You found three kinds of fossils. All of them turned to rock.
 messages.balanced.vi: Tuyệt! Em đã tìm đủ ba loại hoá thạch. Tất cả đều đã hoá thành đá.
-messages.has_limited.en: It has not turned to rock. Tap it to take it off.
-messages.has_limited.vi: Thứ này chưa hoá thành đá. Em chạm vào để bỏ ra nhé.
+messages.has_limited.en: It has not turned to rock.
+messages.has_limited.vi: Thứ này chưa hoá thành đá.
+> SK-072 (25/11): bỏ vế "Tap it to take it off." · "Em chạm vào để bỏ ra nhé." Món sai giờ không vào khay, nên không có gì để bỏ ra. Sinh lại hai clip.
 > Rà chữ tester 9/11 (N4): câu cũ "That is not a fossil." chỉ nhắc lại nhãn nhóm, không nói vì sao, trong khi bài vừa dạy dấu chân cũng có thể thành hoá thạch. Câu mới nói đúng lý do, và đúng cho cả ba món bẫy: xương gà, dấu chân trên cát ướt, đồ chơi bằng nhựa đều chưa hoá thành đá. Câu vẫn cùng ý với nhãn "Không phải hoá thạch" (luật nhãn `limit`, `_topic.md`), vì hoá thạch là thứ đã hoá thành đá.
 messages.missing.tray_bones.en: You still need a fossil bone or tooth.
 messages.missing.tray_bones.vi: Em còn thiếu xương hoặc răng hoá thạch.

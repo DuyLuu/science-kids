@@ -198,7 +198,7 @@ term_keys: autumn, winter
 
 ## Chơi
 
-> Bé chọn ba thứ cho ngày đông lạnh: quần áo ấm (áo khoác hoặc mũ len), khăn quàng (khăn len), giường ấm (chăn bông). Đạt khi đủ ba nhóm và không chọn đồ ngày nóng.
+> Bé chọn ba thứ cho ngày đông lạnh; kệ có quần áo ấm (áo khoác, mũ len), khăn quàng (khăn len), giường ấm (chăn bông). Đạt khi khay có đủ ba thứ đúng (SK-072, `fill_no_limit`: không cần mỗi nhóm một món; áo khoác, mũ len, khăn len vẫn đạt). Đồ ngày nóng không vào khay: nó trượt về kệ và app đọc `has_limited`. Bỏ "đủ nhóm" không làm mất ý chính (mùa đông lạnh, mình mặc áo ấm).
 > Món bẫy là đồ ngày nóng, giống nhóm bắt buộc về dáng hay chỗ dùng: nón lá, áo cộc tay là đồ mặc, đội như mũ len, áo khoác; quạt nan là đồ dùng trong nhà như chăn bông. Bé gặp nón lá, áo cộc tay ở bài 1.
 > Kệ bảy món, toàn ảnh chụp: áo khoác, mũ len, khăn len, chăn bông, nón lá, quạt nan, áo cộc tay.
 
@@ -209,23 +209,15 @@ version: 1
 prompt.en: Pick three things for cold winter days
 prompt.vi: Chọn ba thứ cho những ngày đông lạnh
 capacity: 3
-success_when: all_required_and_no_limit
-messages.start.en: Find warm clothes, a scarf and a quilt.
-messages.start.vi: Em tìm quần áo ấm, khăn quàng và chăn bông nhé.
-messages.full.en: No more room! Tap one to take it off.
-messages.full.vi: Hết chỗ rồi! Em chạm vào để bỏ ra nhé.
+success_when: fill_no_limit
+messages.start.en: Pick three things for cold days.
+messages.start.vi: Em chọn ba thứ cho những ngày đông lạnh nhé.
 messages.balanced.en: Great! You will stay warm all winter.
 messages.balanced.vi: Tuyệt! Cả mùa đông em sẽ thật ấm.
 messages.has_limited.en: That one is for hot days.
 messages.has_limited.vi: Món này dùng khi trời nóng.
-messages.missing.tray_clothes.en: You still need some warm clothes.
-messages.missing.tray_clothes.vi: Em còn thiếu quần áo ấm.
-messages.missing.tray_wrap.en: You still need a scarf.
-messages.missing.tray_wrap.vi: Em còn thiếu khăn quàng.
-messages.missing.tray_bed.en: You still need something for a warm bed.
-messages.missing.tray_bed.vi: Em còn thiếu đồ cho giường ấm.
-> Lời nhắn `has_limited` đúng với cả ba món bẫy (nón lá, quạt nan, áo cộc tay đều dùng khi trời nóng), đúng chữ ở `_topic.md`.
-> Lời nhắn `start` tám từ EN: "warm clothes", "scarf" đúng chữ hai nhóm; nhóm "Warm bed" chỉ có một món nên gọi thẳng "a quilt" · "chăn bông" (vật có trên kệ), thay "a warm bed" vốn gượng và không có trên kệ (sửa 17/11 theo rà chữ g12).
+> Lời nhắn `has_limited` đúng với cả ba món bẫy (nón lá, quạt nan, áo cộc tay đều dùng khi trời nóng), đúng chữ ở `_topic.md`. Lời nhắn `balanced` đúng với mọi bộ ba đạt.
+> SK-072 (25/11): `success_when` đổi sang `fill_no_limit`; bỏ `messages.full` và ba `messages.missing.*`. `start` cũ "Find warm clothes, a scarf and a quilt." · "Em tìm quần áo ấm, khăn quàng và chăn bông nhé." nêu tên ba nhóm, đổi thành lời mời chọn ba thứ. Sinh lại hai clip `start`.
 
 #### group tray_clothes
 label.en: Warm clothes
@@ -613,6 +605,6 @@ image.alt.vi: Những chùm hoa nhỏ màu trắng
 
 - **Block và format:** Học `explore_groups` bốn nhóm + `word_list` (autumn, winter). Chơi `build_tray` ba chỗ, ba nhóm `required`, một nhóm `limit`, bảy món. Khởi động `single_choice` (w1, hai lựa chọn), `true_false` (w2 Đúng). Quiz `single_choice` (q1, q5; ba lựa chọn), `true_false` (q2 Đúng, q3 Sai, q6 Sai), `order_sequence` (q4, ba thẻ). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`winter_means_snow`). Không có `labels` ở câu `true_false`.
 - **`order_sequence`:** Explorer `order_sequence` có renderer từ app 0.1.0 (SK-040); `build` không báo `format_not_rendered`. Chủ đề dùng ở q4 bài 3, 5, 6 (bài 4 q4 đổi sang `single_choice` 18/11).
-- **Màn Chơi, ví dụ để kiểm:** Áo khoác, Khăn len, Chăn bông → `balanced`; Mũ len, Khăn len, Chăn bông → `balanced`; Áo khoác, Mũ len, Khăn len → `missing.tray_bed`; Áo khoác, Khăn len, Quạt nan → `has_limited`; Nón lá, Khăn len, Chăn bông → `has_limited`.
+- **Màn Chơi, ví dụ để kiểm (SK-072, `fill_no_limit`):** Áo khoác, Khăn len, Chăn bông → `balanced`; Áo khoác, Mũ len, Khăn len → `balanced`; Khăn len, Chăn bông (hai món) → `start`; đưa Nón lá, Quạt nan hay Áo cộc tay vào → món bị từ chối, trượt về kệ, app đọc `has_limited`, khay không đổi.
 - **Khởi động trỏ:** w1 → `thoi-tiet-va-cac-mua/mua-xuan-va-mua-he` (bài 2 phải có id trước), w2 → `sinh-vat-song-o-dau/dang-song-da-chet-chua-tung-song` (đã có id).
 - **Từ EN có thể ngoài Starters/Movers:** autumn, Mid-Autumn, star lanterns, blackboard tree, Indian almond, foggy, scarves, quilt, wool hat, hand fan, flame tree, peach blossom, cicada, Hanoi. Nghe thử giọng EN đọc "Hanoi", "Mid-Autumn", "Indian almond", "blackboard tree".

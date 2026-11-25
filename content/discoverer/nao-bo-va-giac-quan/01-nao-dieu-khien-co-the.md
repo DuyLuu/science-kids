@@ -276,8 +276,9 @@ messages.full.en: No more room! Tap one to take it off.
 messages.full.vi: Hết chỗ rồi! Em chạm vào để bỏ ra nhé.
 messages.balanced.en: Great! Your brain does all these jobs.
 messages.balanced.vi: Tuyệt! Bộ não của em làm hết những việc này.
-messages.has_limited.en: Your body does not do that. Tap it to take it off.
-messages.has_limited.vi: Việc đó không phải cơ thể em làm. Em chạm vào để bỏ ra nhé.
+messages.has_limited.en: Your body does not do that.
+messages.has_limited.vi: Việc đó không phải cơ thể em làm.
+> SK-072 (25/11): bỏ vế "Tap it to take it off." · "Em chạm vào để bỏ ra nhé." Món sai giờ không vào khay, nên không có gì để bỏ ra. Sinh lại hai clip.
 messages.missing.tray_think.en: You still need a thinking job.
 messages.missing.tray_think.vi: Em còn thiếu một việc cần suy nghĩ.
 messages.missing.tray_move.en: You still need a moving job.

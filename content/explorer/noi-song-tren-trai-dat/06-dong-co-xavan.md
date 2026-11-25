@@ -205,7 +205,7 @@ term_keys: savanna, herd
 
 ## Chơi
 
-> Bé chọn ba con vật sống ở đồng cỏ xavan, mỗi con ăn một thứ: ăn cỏ (ngựa vằn, linh dương đầu bò), ăn lá cây (hươu cao cổ, voi), ăn thịt (sư tử). Đạt khi đủ ba nhóm và không chọn con vật nơi khác.
+> Bé chọn ba con vật sống ở đồng cỏ xavan; kệ chia theo thức ăn: ăn cỏ (ngựa vằn, linh dương đầu bò), ăn lá cây (hươu cao cổ, voi), ăn thịt (sư tử). Đạt khi khay có đủ ba con vật xavan (SK-072, `fill_no_limit`: không cần mỗi nhóm một con; ngựa vằn, linh dương đầu bò, con voi vẫn đạt). Con vật nơi khác không vào khay: nó trượt về kệ và app đọc `has_limited`. Bỏ "đủ nhóm" không làm mất ý chính (ba ý chính nói về cỏ, mùa, đàn thú; nhóm thức ăn chỉ là cách chia kệ).
 > Món bẫy giống một nhóm về cách ăn nhưng sống nơi khác: con trâu ăn cỏ (ở ruộng, chuồng quê mình), con lười ăn lá (rừng mưa, bài 3), gấu trắng ăn thịt (Bắc Cực, bài 1). Bé phải nghĩ về nơi sống, không chọn chỉ theo thức ăn. Cả ba bẫy là con vật bé đã gặp.
 > Nhóm ăn thịt chỉ nói bằng lời "ăn thịt"; ảnh sư tử nằm nghỉ; không chuỗi, không mũi tên, không cảnh săn mồi (ranh giới *Chuỗi thức ăn*; `_topic.md` Còn mở số ba chờ PM xác nhận).
 > Kệ tám món, toàn ảnh chụp.
@@ -217,22 +217,15 @@ version: 1
 prompt.en: Pick three savanna animals
 prompt.vi: Chọn ba con vật sống ở đồng cỏ xavan
 capacity: 3
-success_when: all_required_and_no_limit
-messages.start.en: Find animals that eat grass, leaves and meat.
-messages.start.vi: Em tìm con ăn cỏ, con ăn lá cây và con ăn thịt nhé.
-messages.full.en: No more room! Tap one to take it off.
-messages.full.vi: Hết chỗ rồi! Em chạm vào để bỏ ra nhé.
+success_when: fill_no_limit
+messages.start.en: Pick three savanna animals.
+messages.start.vi: Em chọn ba con vật sống ở đồng cỏ xavan nhé.
 messages.balanced.en: Great! They all live on the savanna.
 messages.balanced.vi: Tuyệt! Cả ba con đều sống ở đồng cỏ xavan.
 messages.has_limited.en: That one does not live on the savanna.
 messages.has_limited.vi: Con này không sống ở đồng cỏ xavan.
-messages.missing.tray_grass.en: You still need an animal that eats grass.
-messages.missing.tray_grass.vi: Em còn thiếu một con ăn cỏ.
-messages.missing.tray_leaves.en: You still need an animal that eats leaves.
-messages.missing.tray_leaves.vi: Em còn thiếu một con ăn lá cây.
-messages.missing.tray_meat.en: You still need an animal that eats meat.
-messages.missing.tray_meat.vi: Em còn thiếu một con ăn thịt.
-> Lời nhắn `has_limited` đúng với cả ba món bẫy (trâu, con lười, gấu trắng đều không sống ở đồng cỏ xavan).
+> Lời nhắn `has_limited` đúng với cả ba món bẫy (trâu, con lười, gấu trắng đều không sống ở đồng cỏ xavan). Lời nhắn `balanced` đúng với mọi bộ ba đạt.
+> SK-072 (25/11): `success_when` đổi sang `fill_no_limit`; bỏ `messages.full` và ba `messages.missing.*`. `start` cũ "Find animals that eat grass, leaves and meat." · "Em tìm con ăn cỏ, con ăn lá cây và con ăn thịt nhé." nêu tên ba nhóm, đổi thành lời mời chọn ba con. Sinh lại hai clip `start`.
 > [CẦN KIỂM] Ảnh bẫy là trâu nước (Bubalus bubalis, con trâu quê mình), không sống ở xavan châu Phi. Xavan châu Phi có trâu rừng châu Phi (Syncerus caffer), một loài khác, tiếng Anh cũng gọi là "buffalo". Vì vậy nhãn EN ghi "Water buffalo" (VI giữ "Con trâu"), để không lẫn với trâu rừng châu Phi.
 
 #### group tray_grass
@@ -671,7 +664,7 @@ image.alt.vi: Hươu cao cổ trên đồng cỏ rộng
 
 - **Block và format:** Học `explore_groups` bốn nhóm + `word_list` (savanna, herd). Chơi `build_tray` ba chỗ, ba nhóm `required`, một nhóm `limit`, tám món. Khởi động `true_false` (w1 Sai, w2 Sai). Quiz `single_choice` (q1, q3, q5; ba lựa chọn), `true_false` (q2 Đúng, q6 Sai), `order_sequence` (q4, ba thẻ, `answer: q4_zebra, q4_elephant, q4_giraffe`). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`lions_live_in_jungle`). Không có `labels` ở câu `true_false`.
 - **Vị trí đáp án:** app xáo lựa chọn (SK-047). Thứ tự trong file theo bảng ở `_topic.md`: q1 đáp án ở chỗ hai, q3 chỗ ba, q5 chỗ một. Thẻ `order_sequence` trong file không theo thứ tự đúng.
-- **Màn Chơi, ví dụ để kiểm:** Ngựa vằn, Hươu cao cổ, Sư tử → `balanced`; Linh dương đầu bò, Con voi, Sư tử → `balanced`; Con trâu, Hươu cao cổ, Sư tử → `has_limited`; Ngựa vằn, Con lười, Gấu trắng → `has_limited`; Ngựa vằn, Linh dương đầu bò, Sư tử → `missing.tray_leaves`.
+- **Màn Chơi, ví dụ để kiểm (SK-072, `fill_no_limit`):** Ngựa vằn, Hươu cao cổ, Sư tử → `balanced`; Ngựa vằn, Linh dương đầu bò, Sư tử → `balanced`; Hươu cao cổ, Con voi (hai món) → `start`; đưa Con trâu, Con lười hay Gấu trắng vào → món bị từ chối, trượt về kệ, app đọc `has_limited`, khay không đổi.
 - **Khởi động trỏ sang bài khác:** w1 → `noi-song-tren-trai-dat/bien-va-dai-duong` (bài 5, cần có id trước: chạy `ids` theo thứ tự bài), w2 → `goi-ten-va-nhom-dong-vat/con-vat-an-gi` (đã có id).
 - **Key món khác key nhóm:** nhóm `tray_grass`, `tray_leaves`, `tray_meat`, `tray_not`; món `tray_zebra`, `tray_wildebeest`, `tray_giraffe`, `tray_elephant`, `tray_lion`, `tray_buffalo`, `tray_sloth`, `tray_bear`.
 - **Từ EN có thể ngoài Starters/Movers:** savanna, herd, wildebeest, zebra, giraffe, coral reef, crocodile, jaws, emperor penguin, sloth, fiddler crab, rainforest, sea ice, plain, season, pools, spots, shady, grassy. Nghe thử giọng EN đọc "savanna", "wildebeest"; giọng VI đọc "xavan", "linh dương đầu bò".

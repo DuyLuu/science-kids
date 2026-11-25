@@ -242,7 +242,7 @@ term_keys: desert, camel
 
 ## Chơi
 
-> Bé chọn ba con vật sống ở sa mạc, mỗi con một điều nhìn thấy: tai to (cáo fennec), có bướu (lạc đà), có vảy (thằn lằn). Đạt khi đủ ba nhóm và không chọn con vật nơi khác.
+> Bé chọn ba con vật sống ở sa mạc, mỗi con một điều nhìn thấy: tai to (cáo fennec), có bướu (lạc đà), có vảy (thằn lằn). Đạt khi khay có đủ ba con vật sa mạc (SK-072, `fill_no_limit`). Kệ chỉ có đúng ba món đúng, nên bộ đạt duy nhất vẫn là cả ba con; bỏ "đủ nhóm" không đổi gì ở bài này. Con vật nơi khác không vào khay: nó trượt về kệ và app đọc `has_limited`.
 > Món bẫy giống một nhóm nhưng sống nơi khác (đúng bảng Chơi ở `_topic.md`): cáo Bắc Cực (cũng là cáo, nhưng tai nhỏ, sống nơi lạnh), hươu cao cổ (to, chân dài như lạc đà, sống ở xavan), cá sấu (có vảy như thằn lằn, sống ở sông, đầm), gấu trắng (nơi lạnh nhất, bẫy dễ nhất). Cả bốn là con vật bé đã gặp.
 > Mỗi nhóm bắt buộc chỉ có một món, nên bé phải bỏ qua cả bốn bẫy. Kệ bảy món, toàn ảnh chụp.
 
@@ -253,22 +253,15 @@ version: 1
 prompt.en: Pick three desert animals
 prompt.vi: Chọn ba con vật sống ở sa mạc
 capacity: 3
-success_when: all_required_and_no_limit
-messages.start.en: Find big ears, a hump and scales.
-messages.start.vi: Em tìm con có tai to, con có bướu và con có vảy nhé.
-messages.full.en: No more room! Tap one to take it off.
-messages.full.vi: Hết chỗ rồi! Em chạm vào để bỏ ra nhé.
+success_when: fill_no_limit
+messages.start.en: Pick three desert animals.
+messages.start.vi: Em chọn ba con vật sống ở sa mạc nhé.
 messages.balanced.en: Great! All three live in the desert.
 messages.balanced.vi: Tuyệt! Cả ba con đều sống ở sa mạc.
 messages.has_limited.en: That one does not live in the desert.
 messages.has_limited.vi: Con này không sống ở sa mạc.
-messages.missing.tray_ears.en: You still need an animal with big ears.
-messages.missing.tray_ears.vi: Em còn thiếu một con có tai to.
-messages.missing.tray_hump.en: You still need an animal with a hump.
-messages.missing.tray_hump.vi: Em còn thiếu một con có bướu.
-messages.missing.tray_scales.en: You still need an animal with scales.
-messages.missing.tray_scales.vi: Em còn thiếu một con có vảy.
 > Lời nhắn `has_limited` đúng với cả bốn món bẫy, hiểu theo loài trong ảnh (cáo Bắc Cực, hươu cao cổ ở Nairobi, cá sấu Xiêm, gấu trắng).
+> SK-072 (25/11): `success_when` đổi sang `fill_no_limit`; bỏ `messages.full` và ba `messages.missing.*`. `start` cũ "Find big ears, a hump and scales." · "Em tìm con có tai to, con có bướu và con có vảy nhé." nêu tên ba nhóm, đổi thành lời mời chọn ba con. Sinh lại hai clip `start`.
 > [CẦN KIỂM] Có vài nhóm nhỏ ở rìa: hươu cao cổ ở vùng khô hạn phía tây bắc Namibia, cá sấu ở vài hồ nước giữa Xa-ha-ra (Mauritania, Chad). Câu "không sống ở sa mạc" nói chung cho trẻ năm tới bảy tuổi; người chuyên môn xác nhận cách nói này chấp nhận được.
 
 #### group tray_ears
@@ -675,7 +668,7 @@ image.alt.vi: Con cáo màu cát
 
 - **Block và format:** Học `explore_groups` bốn nhóm + `word_list` (desert, camel). Chơi `build_tray` ba chỗ, ba nhóm `required` (mỗi nhóm một món), một nhóm `limit` (bốn món), bảy món. Khởi động `single_choice` (w1, hai lựa chọn), `true_false` (w2 Đúng, w3 Đúng). Quiz `single_choice` (q1 ba lựa chọn; q3, q5 hai lựa chọn), `true_false` (q2 Sai, q6 Sai), `order_sequence` (q4, ba thẻ, `answer: q4_desert, q4_savanna, q4_rainforest`). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`camel_hump_water`). Không có `labels` ở câu `true_false`.
 - **Vị trí đáp án:** app xáo lựa chọn (SK-047). Thứ tự trong file theo bảng ở `_topic.md`: w1 đáp án ở chỗ hai (trên hai), q1 chỗ ba, q3 chỗ một (trên hai), q5 chỗ hai (trên hai). Thẻ `order_sequence` trong file không theo thứ tự đúng.
-- **Màn Chơi, ví dụ để kiểm:** Cáo fennec, Lạc đà, Thằn lằn → `balanced`; Cáo Bắc Cực, Lạc đà, Thằn lằn → `has_limited`; Cáo fennec, Lạc đà, Cá sấu → `has_limited`; Cáo fennec, Hươu cao cổ, Thằn lằn → `has_limited`. Mỗi nhóm bắt buộc chỉ có một món, nên ba món đủ chỗ mà không có bẫy luôn là `balanced`; các lời nhắn `missing` chỉ hiện nếu app báo khi chưa đủ ba món.
+- **Màn Chơi, ví dụ để kiểm (SK-072, `fill_no_limit`):** Cáo fennec, Lạc đà, Thằn lằn → `balanced` (bộ đạt duy nhất); Cáo fennec, Lạc đà (hai món) → `start`; đưa Cáo Bắc Cực, Hươu cao cổ, Cá sấu hay Gấu trắng vào → món bị từ chối, trượt về kệ, app đọc `has_limited`, khay không đổi.
 - **Khởi động trỏ sang bài khác:** w1 → `noi-song-tren-trai-dat/dong-co-xavan` (bài 6), w3 → `noi-song-tren-trai-dat/bac-cuc` (bài 1): hai bài này cần có id trước, chạy `ids` theo thứ tự bài; w2 → `goi-ten-va-nhom-dong-vat/chim-va-bo-sat` (đã có id).
 - **Key món khác key nhóm:** nhóm `tray_ears`, `tray_hump`, `tray_scales`, `tray_not`; món `tray_fennec`, `tray_camel`, `tray_lizard`, `tray_fox`, `tray_giraffe`, `tray_croc`, `tray_bear`.
 - **Từ EN có thể ngoài Starters/Movers:** desert, Sahara, oasis, date palms, dunes, camel, hump, fat, fennec fox, Arctic fox, lizard, scales, reptiles, spiny, wildebeest, herd, sloth, walrus, sea turtle, savanna, rainforest, rare, huge. Nghe thử giọng EN đọc "Sahara", "oasis", "fennec"; giọng VI đọc "Xa-ha-ra", "cáo fennec", "ốc đảo".

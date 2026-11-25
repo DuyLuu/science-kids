@@ -273,8 +273,9 @@ messages.full.en: No more room! Tap one to take it off.
 messages.full.vi: Hết chỗ rồi! Em chạm vào để bỏ ra nhé.
 messages.balanced.en: Great! These clues show how plant-eaters lived.
 messages.balanced.vi: Tuyệt! Những manh mối này cho biết khủng long ăn thực vật sống ra sao.
-messages.has_limited.en: That is a meat-eater clue. Tap it to take it off.
-messages.has_limited.vi: Đó là manh mối của khủng long ăn thịt. Em chạm vào để bỏ ra nhé.
+messages.has_limited.en: That is a meat-eater clue.
+messages.has_limited.vi: Đó là manh mối của khủng long ăn thịt.
+> SK-072 (25/11): bỏ vế "Tap it to take it off." · "Em chạm vào để bỏ ra nhé." Món sai giờ không vào khay, nên không có gì để bỏ ra. Sinh lại hai clip.
 messages.missing.tray_teeth.en: You still need plant-eater teeth.
 messages.missing.tray_teeth.vi: Em còn thiếu răng của khủng long ăn thực vật.
 messages.missing.tray_food.en: You still need a plant to eat.

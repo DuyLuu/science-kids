@@ -491,6 +491,50 @@ final class SK047FlowUITests: XCTestCase {
         XCTAssertTrue(app.buttons["lesson.tray.\(first)"].firstMatch.waitForNonExistence(timeout: 3), "a drag out of the tray takes it off")
     }
 
+    /// SK-072 on Explorer *Bắc Cực* (`fill_no_limit`): no group chips; a `limit` item dropped on
+    /// the tray never goes on it (no check on the shelf, the voice and the bubble say
+    /// `has_limited`); three right items of one group fill the tray; a `limit` item after that
+    /// still bounces back, the tray stays done (message `balanced`, arrow kept); a tap on a pick
+    /// takes it off. Needs the pack built after SK-072 (skipped on an older pack).
+    func testSK072ExplorerTrayRefusesWrongItems() throws {
+        let lesson = try pack.lesson("bac-cuc")
+        try XCTSkipUnless(lesson.traySuccessWhen == "fill_no_limit", "pack before SK-072: \(lesson.traySuccessWhen)")
+        let app = launch(openLesson: lesson.id)
+        open(lesson, in: app)
+        playWarmupLearnPlay(lesson, in: app, stopAtPlay: true)
+        let message = element(app, "lesson.play.message")
+        func says(_ key: String) -> Bool {
+            let text = lesson.trayMessage(key)
+            return message.label.contains(text.en) || message.label.contains(text.vi)
+        }
+        XCTAssertTrue(app.buttons.matching(NSPredicate(format: "identifier BEGINSWITH 'lesson.meter.'")).count == 0,
+                      "Explorer: no group chips")
+        let limit = try XCTUnwrap(lesson.trayGroups(role: "limit").first.flatMap { lesson.trayItems(of: $0).first }, "a trap item")
+        let fullGroup = try XCTUnwrap(lesson.trayGroups(role: "required").first { lesson.trayItems(of: $0).count >= lesson.trayCapacity },
+                                      "a group with \(lesson.trayCapacity) items")
+        let same = Array(lesson.trayItems(of: fullGroup).prefix(lesson.trayCapacity))
+
+        PlayDrag.pick(app, limit, expectOnTray: false)
+        XCTAssertFalse(app.buttons["lesson.tray.\(limit)"].waitForExistence(timeout: 1.5), "the trap item never goes on the tray")
+        XCTAssertFalse(app.buttons["lesson.shelf.\(limit)"].isSelected, "no check on the trap item")
+        XCTAssertTrue(says("has_limited"), "refused: \(message.label)")
+        shot(app, "sk072-01-explorer-refused")
+
+        for key in same { PlayDrag.pick(app, key) }
+        let done = app.buttons["lesson.play.done"].firstMatch
+        XCTAssertTrue(done.waitForExistence(timeout: 5), "\(same) (one group) fill the tray")
+        XCTAssertTrue(says("balanced"), "done: \(message.label)")
+        PlayDrag.pick(app, limit, expectOnTray: false)
+        XCTAssertFalse(app.buttons["lesson.tray.\(limit)"].waitForExistence(timeout: 1.5))
+        XCTAssertTrue(done.exists, "a refused item after success keeps the arrow")
+        XCTAssertTrue(says("balanced"), "the tray's message stays balanced: \(message.label)")
+        shot(app, "sk072-02-explorer-done-refused")
+
+        PlayDrag.unpick(app, same[0])
+        XCTAssertTrue(app.buttons["lesson.tray.\(same[0])"].waitForNonExistence(timeout: 3), "a tap on a pick takes it off")
+        XCTAssertTrue(says("start"), "fill_no_limit, not full: start (\(message.label))")
+    }
+
     /// `reset`: as after a fresh install (`-SKResetProfile`, then `-SKTestProfile` saves the test
     /// profile again), so a lesson another test left in the middle is not opened again at launch (B7.6).
     /// `gateOff`: `-SKLearnGateOff YES` (SK-070), on except in the test of the gate.
@@ -677,12 +721,35 @@ struct Pack {
         var trayRequired: [String] {
             (play?["groups"] as? [[String: Any]] ?? []).filter { $0["role"] as? String == "required" }.compactMap { $0["key"] as? String }
         }
-        /// One food of every required group: a balanced tray (`buildTray`).
+        /// One food of every required group: a balanced tray (`buildTray`). SK-072: with
+        /// `fill_no_limit` (Explorer) topped up to `capacity` with other items not of a limit group.
         var trayOneOfEachGroup: [String] {
             let items = play?["items"] as? [[String: Any]] ?? []
-            return trayRequired.compactMap { group in
+            var keys = trayRequired.compactMap { group in
                 items.first { $0["group"] as? String == group }?["key"] as? String
             }
+            if traySuccessWhen == "fill_no_limit" {
+                let limit = Set(trayGroups(role: "limit"))
+                let others = items.filter { !limit.contains($0["group"] as? String ?? "") }
+                    .compactMap { $0["key"] as? String }.filter { !keys.contains($0) }
+                keys += others.prefix(max(0, trayCapacity - keys.count))
+            }
+            return keys
+        }
+        /// SK-072: `success_when` of the tray (`all_required_and_no_limit` when absent).
+        var traySuccessWhen: String { play?["success_when"] as? String ?? "all_required_and_no_limit" }
+        var trayCapacity: Int { play?["capacity"] as? Int ?? 0 }
+        func trayGroups(role: String) -> [String] {
+            (play?["groups"] as? [[String: Any]] ?? []).filter { $0["role"] as? String == role }.compactMap { $0["key"] as? String }
+        }
+        /// Item keys of a tray group, in the content's order.
+        func trayItems(of group: String) -> [String] {
+            (play?["items"] as? [[String: Any]] ?? []).filter { $0["group"] as? String == group }.compactMap { $0["key"] as? String }
+        }
+        /// A tray message (`start`, `balanced`, `has_limited`…), EN and VI.
+        func trayMessage(_ key: String) -> (en: String, vi: String) {
+            let text = (play?["messages"] as? [String: Any])?[key] as? [String: Any]
+            return (text?["en"] as? String ?? "<no \(key)>", text?["vi"] as? String ?? "<no \(key)>")
         }
         func item(_ key: String) -> Item? { (warmup + quiz).first { $0.key == key } }
         func statement(of key: String) -> String {

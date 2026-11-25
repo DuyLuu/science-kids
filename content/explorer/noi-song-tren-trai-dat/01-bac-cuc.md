@@ -211,7 +211,8 @@ term_keys: arctic, ice
 
 ## Chơi
 
-> Bé chọn ba con vật Bắc Cực, mỗi con giữ ấm một cách: lông dày (gấu trắng, cáo Bắc Cực, tuần lộc), lông vũ dày (cú tuyết), lớp mỡ dày (hải mã). Đạt khi đủ ba nhóm và không chọn con vật nơi khác.
+> Bé chọn ba con vật Bắc Cực, mỗi con giữ ấm một cách: lông dày (gấu trắng, cáo Bắc Cực, tuần lộc), lông vũ dày (cú tuyết), lớp mỡ dày (hải mã). Đạt khi khay có đủ ba con vật Bắc Cực (SK-072, `fill_no_limit`: không cần mỗi nhóm một con; ba con lông dày vẫn đạt). Con vật nơi khác không vào khay: nó trượt về kệ và app đọc `has_limited`.
+> SK-072 (25/11): bỏ luật "đủ nhóm" không làm mất ý chính (ý chính hai "Thick fur and fat keep animals warm" vẫn đúng với mọi bộ ba đạt; ý chính ba "gấu trắng và chim cánh cụt sống xa nhau" vẫn ở bẫy chim cánh cụt). Chỉ mất ý phụ "mỗi con giữ ấm một cách" (lông vũ của cú tuyết). Hàng chip nhóm không còn hiện ở Explorer; ba nhóm giữ để chia kệ và cho SK-071.
 > Món bẫy giống một nhóm nhưng sống nơi khác: chim cánh cụt có lông vũ dày, sau lưng là băng vụn và núi tuyết (đúng ý misconception: nơi lạnh nào cũng có chim cánh cụt); voọc có lông nhưng sống ở rừng ấm; cá sấu thân to nằm bên mép nước như hải mã. Bé phải nghĩ về nơi sống, không chọn theo nền tuyết hay theo dáng.
 > Cú tuyết cho bé thấy Bắc Cực có chim, chỉ là không có chim cánh cụt. Kệ tám món, toàn ảnh chụp.
 
@@ -222,22 +223,15 @@ version: 1
 prompt.en: Pick three Arctic animals
 prompt.vi: Chọn ba con vật sống ở Bắc Cực
 capacity: 3
-success_when: all_required_and_no_limit
-messages.start.en: Find thick fur, feathers and fat.
-messages.start.vi: Em tìm con có lông dày, con có lông vũ dày và con có lớp mỡ dày nhé.
-messages.full.en: No more room! Tap one to take it off.
-messages.full.vi: Hết chỗ rồi! Em chạm vào để bỏ ra nhé.
+success_when: fill_no_limit
+messages.start.en: Pick three Arctic animals.
+messages.start.vi: Em chọn ba con vật sống ở Bắc Cực nhé.
 messages.balanced.en: Great! They all keep warm in the Arctic.
 messages.balanced.vi: Tuyệt! Cả ba con đều giữ ấm được ở Bắc Cực.
 messages.has_limited.en: That one does not live in the Arctic.
 messages.has_limited.vi: Con này không sống ở Bắc Cực.
-messages.missing.tray_fur.en: You still need an animal with thick fur.
-messages.missing.tray_fur.vi: Em còn thiếu một con có lông dày.
-messages.missing.tray_feathers.en: You still need a bird with thick feathers.
-messages.missing.tray_feathers.vi: Em còn thiếu một con chim có lông vũ dày.
-messages.missing.tray_fat.en: You still need an animal with thick fat.
-messages.missing.tray_fat.vi: Em còn thiếu một con có lớp mỡ dày.
 > Lời nhắn `has_limited` đúng với cả ba món bẫy (chim cánh cụt, voọc, cá sấu đều không sống ở Bắc Cực).
+> SK-072 (25/11): `success_when` đổi sang `fill_no_limit`; bỏ `messages.full` và ba `messages.missing.*`. `start` cũ "Find thick fur, feathers and fat." · "Em tìm con có lông dày, con có lông vũ dày và con có lớp mỡ dày nhé." nêu tên ba nhóm, đổi thành lời mời chọn ba con. `prompt`, `balanced` đúng cả khi ba con cùng nhóm lông dày. Sinh lại hai clip `start`.
 
 #### group tray_fur
 label.en: Thick fur
@@ -648,6 +642,6 @@ image.alt.vi: Gấu trắng trên tảng băng trôi
 
 - **Block và format:** Học `explore_groups` bốn nhóm + `word_list` (arctic, ice). Chơi `build_tray` ba chỗ, ba nhóm `required`, một nhóm `limit`, tám món. Khởi động `true_false` (w1 Đúng), `single_choice` (w2, hai lựa chọn). Quiz `single_choice` (q1, q3, q4; ba lựa chọn), `true_false` (q2 Đúng, q5 Đúng, q6 Sai). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`polar_bears_eat_penguins`). Không có `labels` ở câu `true_false`.
 - **Vị trí đáp án:** app xáo lựa chọn (SK-047). Thứ tự trong file theo bảng ở `_topic.md`: w2 đáp án ở chỗ hai, q1 chỗ ba, q3 chỗ một, q4 chỗ hai.
-- **Màn Chơi, ví dụ để kiểm:** Gấu trắng, Cú tuyết, Hải mã → `balanced`; Cáo Bắc Cực, Chim cánh cụt, Hải mã → `has_limited`; Gấu trắng, Tuần lộc, Hải mã → `missing.tray_feathers`; Cú tuyết, Hải mã, Con voọc → `has_limited`.
+- **Màn Chơi, ví dụ để kiểm (SK-072, `fill_no_limit`):** Gấu trắng, Cú tuyết, Hải mã → `balanced`; Gấu trắng, Cáo Bắc Cực, Tuần lộc (cùng nhóm lông dày) → `balanced`; Gấu trắng, Hải mã (hai món) → `start`; đưa Chim cánh cụt, Con voọc hay Cá sấu vào (khay rỗng, khay hai món, hay khay đã đạt) → món bị từ chối, trượt về kệ, app đọc `has_limited`, khay không đổi.
 - **Khởi động trỏ sang chủ đề khác:** w1 → `sinh-vat-song-o-dau/noi-song-cua-con-vat`, w2 → `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha` (hai bài đã có id).
 - **Từ EN có thể ngoài Starters/Movers:** Arctic, icy, walrus, tusks, reindeer, snowy owl, seals, penguins, freezer, fluffy, layer, habitat, hiding places, douc, mudskipper, crocodile, buffalo. Nghe thử giọng EN đọc "walrus", "reindeer", "Arctic fox".

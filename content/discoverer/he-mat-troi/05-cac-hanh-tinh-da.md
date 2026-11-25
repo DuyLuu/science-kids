@@ -282,8 +282,9 @@ messages.full.en: No more room! Tap one to take it off.
 messages.full.vi: Hết chỗ rồi! Em chạm vào để bỏ ra nhé.
 messages.balanced.en: Great! Mercury, Venus, Earth and Mars are rocky.
 messages.balanced.vi: Tuyệt! Sao Thuỷ, Sao Kim, Trái Đất và Sao Hoả là hành tinh đá.
-messages.has_limited.en: That is not a rocky planet. Tap it to take it off.
-messages.has_limited.vi: Đó không phải hành tinh đá. Em chạm vào để bỏ ra nhé.
+messages.has_limited.en: That is not a rocky planet.
+messages.has_limited.vi: Đó không phải hành tinh đá.
+> SK-072 (25/11): bỏ vế "Tap it to take it off." · "Em chạm vào để bỏ ra nhé." Món sai giờ không vào khay, nên không có gì để bỏ ra. Sinh lại hai clip.
 messages.missing.tray_nearest.en: You still need the planet nearest the Sun.
 messages.missing.tray_nearest.vi: Em còn thiếu hành tinh gần Mặt Trời nhất.
 messages.missing.tray_hottest.en: You still need the hottest planet.

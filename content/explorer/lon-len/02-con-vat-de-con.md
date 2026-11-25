@@ -215,7 +215,7 @@ term_keys: baby, adult
 
 ## Chơi
 
-> Bé chọn ba con non bú sữa mẹ: một mèo con, một nghé, một lợn con. Đạt khi đủ ba nhóm và không chọn con non nở ra từ trứng.
+> Bé chọn ba con non bú sữa mẹ; kệ có mèo con, nghé, lợn con. Đạt khi khay có đủ ba con non bú sữa (SK-072, `fill_no_limit`: không cần mỗi loài một con; đàn mèo con, mèo con, nghé vẫn đạt). Con non nở từ trứng không vào khay: nó trượt về kệ và app đọc `has_limited`. Bỏ "đủ nhóm" không làm mất ý chính (bé vẫn phải tách con non bú sữa khỏi con non nở từ trứng).
 > Món bẫy: gà con và nòng nọc, cũng là con non nhưng nở từ trứng, không bú sữa (nối sang bài 3, bài 4). Kệ bảy món, toàn ảnh chụp.
 
 ### tray
@@ -225,22 +225,15 @@ version: 1
 prompt.en: Babies that drink milk
 prompt.vi: Con non bú sữa mẹ
 capacity: 3
-success_when: all_required_and_no_limit
-messages.start.en: Find a kitten, a calf and a piglet.
-messages.start.vi: Em tìm một mèo con, một nghé và một lợn con nhé.
-messages.full.en: No more room! Tap one to take it off.
-messages.full.vi: Hết chỗ rồi! Em chạm vào để bỏ ra nhé.
+success_when: fill_no_limit
+messages.start.en: Pick three babies that drink milk.
+messages.start.vi: Em chọn ba con non bú sữa mẹ nhé.
 messages.balanced.en: Great! All three drink their mum's milk.
 messages.balanced.vi: Tuyệt! Cả ba đều bú sữa mẹ.
 messages.has_limited.en: That baby hatched from an egg.
 messages.has_limited.vi: Con non này nở ra từ trứng.
-messages.missing.tray_kitten.en: You still need a kitten.
-messages.missing.tray_kitten.vi: Em còn thiếu một mèo con.
-messages.missing.tray_calf.en: You still need a calf.
-messages.missing.tray_calf.vi: Em còn thiếu một con nghé.
-messages.missing.tray_piglet.en: You still need a piglet.
-messages.missing.tray_piglet.vi: Em còn thiếu một lợn con.
-> Lời nhắn `has_limited` đúng với cả hai món bẫy (gà con, nòng nọc).
+> Lời nhắn `has_limited` đúng với cả hai món bẫy (gà con, nòng nọc). Lời nhắn `balanced` đúng với mọi bộ ba đạt, kể cả hai món mèo con.
+> SK-072 (25/11): `success_when` đổi sang `fill_no_limit`; bỏ `messages.full` và ba `messages.missing.*`. `start` cũ "Find a kitten, a calf and a piglet." · "Em tìm một mèo con, một nghé và một lợn con nhé." nêu tên ba nhóm, đổi thành lời mời chọn ba con non bú sữa. Sinh lại hai clip `start`.
 
 #### group tray_kitten
 label.en: Kitten
@@ -607,7 +600,7 @@ image.alt.vi: Đàn lợn con đang bú
 
 - **Block và format:** Học `explore_groups` bốn nhóm + `word_list` (baby, adult). Chơi `build_tray` ba chỗ, ba nhóm `required`, một nhóm `limit`, bảy món. Khởi động `single_choice` hai lựa chọn (w1, w2). Quiz `single_choice` (q1, q5; ba lựa chọn), `true_false` (q2 Đúng, q3 Sai, q6 Sai), `order_sequence` (q4). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`grown_ups_never_babies`). Không có `labels` ở câu `true_false`.
 - **`order_sequence` q4:** thứ tự đúng `q4_baby`, `q4_child`, `q4_adult`; ba thẻ hình vẽ.
-- **Màn Chơi, ví dụ để kiểm:** Đàn mèo con, Nghé (bú sữa), Lợn con → `balanced`; Mèo con, Nghé (trên đồng), Lợn con → `balanced`; Mèo con, Đàn mèo con, Nghé → `missing.tray_piglet`; Gà con, Nghé, Lợn con → `has_limited`.
+- **Màn Chơi, ví dụ để kiểm (SK-072, `fill_no_limit`):** Đàn mèo con, Nghé (bú sữa), Lợn con → `balanced`; Mèo con, Đàn mèo con, Nghé → `balanced`; Nghé, Lợn con (hai món) → `start`; đưa Gà con hay Nòng nọc vào → món bị từ chối, trượt về kệ, app đọc `has_limited`, khay không đổi.
 - **Khởi động trỏ:** w1 → `goi-ten-va-nhom-dong-vat/dong-vat-co-vu` (đã có id), w2 → `lon-len/vat-song-nao-cung-co-vong-doi` (chạy `ids` bài 1 trước).
 - **Thưởng:** `set: life_cycles`.
 - **Từ EN có thể ngoài Starters/Movers:** piglet, calf, kitten, buffalo, born, give birth, hatched, grown-up, adult, tadpoles, petting.

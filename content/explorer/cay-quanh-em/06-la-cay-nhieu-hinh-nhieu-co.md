@@ -192,7 +192,7 @@ term_keys: leaf, shape
 
 ## Chơi
 
-> Bé chọn ba chiếc lá khác hình: một lá dài (lá chuối), một lá tròn (lá bàng xanh hoặc lá bàng đỏ), một lá li ti (lá phượng hoặc lá trinh nữ). Đạt khi đủ ba nhóm và không chọn thứ không phải lá.
+> Bé chọn ba chiếc lá khác hình: một lá dài (lá chuối), một lá tròn (lá bàng xanh hoặc lá bàng đỏ), một lá li ti (lá phượng hoặc lá trinh nữ). Đạt khi khay có đủ ba chiếc lá, không cần mỗi hình một lá (`fill_no_limit`, SK-072); thứ không phải lá bị từ chối, không lên khay.
 > Món bẫy: hoa sen, quả xoài xanh: cũng là bộ phận của cây, có màu xanh hay hồng, nhưng không phải lá. Kệ bảy món, toàn ảnh chụp. Lá dừa không lên kệ (nước đôi giữa "dài" và "xẻ nhỏ").
 > Sửa 18/11 lượt 2 (tester B2, phiên chính chốt): lá trinh nữ (`tray_mimosa`, dùng lại ảnh `q5_mimosa`) lên kệ, nhóm Tiny leaves, để bé đã thấy ảnh này trước câu q5. Trước đó lá trinh nữ không lên kệ để giữ câu q5 là tình huống mới; nay ưu tiên luật "đáp án không là ảnh mới duy nhất".
 
@@ -200,25 +200,19 @@ term_keys: leaf, shape
 id: 0d976184-c9d0-4e5c-aa56-91d668facfb9
 type: build_tray
 version: 1
-prompt.en: Choose long, round and tiny leaves
-prompt.vi: Chọn lá dài, lá tròn và lá li ti
+prompt.en: Choose three leaves
+prompt.vi: Chọn ba chiếc lá
 capacity: 3
-success_when: all_required_and_no_limit
+success_when: fill_no_limit
 messages.start.en: Look closely at each leaf.
 messages.start.vi: Em nhìn kỹ từng chiếc lá nhé.
-messages.full.en: No more room! Tap one to take it off.
-messages.full.vi: Hết chỗ rồi! Em chạm vào để bỏ ra nhé.
 messages.balanced.en: Great! Leaves come in many shapes.
 messages.balanced.vi: Tuyệt! Lá cây có nhiều hình dáng.
 messages.has_limited.en: That one is not a leaf.
 messages.has_limited.vi: Món này không phải là lá.
-messages.missing.tray_long.en: You still need a long leaf.
-messages.missing.tray_long.vi: Em còn thiếu một lá dài.
-messages.missing.tray_round.en: You still need a round leaf.
-messages.missing.tray_round.vi: Em còn thiếu một lá tròn.
-messages.missing.tray_tiny.en: You still need tiny leaves.
-messages.missing.tray_tiny.vi: Em còn thiếu lá li ti.
-> Lời nhắn `has_limited` đúng với cả hai món bẫy.
+> Lời nhắn `has_limited` đúng với cả hai món bẫy (hoa sen, quả xoài xanh).
+> SK-072: bỏ `messages.full`, `messages.missing.*`. `prompt` cũ "Choose long, round and tiny leaves" · "Chọn lá dài, lá tròn và lá li ti" nêu ba nhóm, đã đổi. `start` không nêu nhóm nên giữ. Kệ có một lá dài, hai lá tròn, hai lá li ti: ba lá đúng nào cũng có ít nhất hai hình, nên `balanced` "nhiều hình dáng" vẫn đúng.
+> **SK-072, Chơi mất một phần ý chính:** khay không còn đòi đủ ba hình lá (dài, tròn, li ti); bé chọn hai lá bàng và một lá phượng vẫn đạt. Khay vẫn có ít nhất hai hình lá nên ý "lá nhiều hình" (sửa `all_leaves_look_same`) còn, nhưng yếu hơn. Chờ SK-071 (xếp vào giỏ).
 
 #### group tray_long
 label.en: Long leaves
@@ -568,6 +562,6 @@ image.alt.vi: Tàu lá dừa xẻ nhiều lá nhỏ
 ## Ghi chú cho dev
 
 - **Block và format:** Học `explore_groups` bốn nhóm + `word_list` (leaf, shape). Chơi `build_tray` ba chỗ, ba nhóm `required`, một nhóm `limit`, bảy món (thêm `tray_mimosa` 18/11 lượt 2). Khởi động `single_choice` (w1, hai lựa chọn), `true_false` (w2 Đúng). Quiz `single_choice` (q1, q5; ba lựa chọn), `true_false` (q2 Đúng, q3 Sai, q4 Sai, q6 Sai). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`all_leaves_look_same`). Không có `labels` ở câu `true_false`.
-- **Màn Chơi, ví dụ để kiểm:** Lá chuối, Lá bàng, Lá phượng → `balanced`; Lá chuối, Lá bàng đỏ, Lá trinh nữ → `balanced`; Lá bàng, Lá bàng đỏ, Lá phượng → `missing.tray_long`; Lá chuối, Lá bàng, Lá trinh nữ → `balanced`; Lá chuối, Lá bàng, Hoa sen → `missing.tray_tiny`; Lá chuối, Lá trinh nữ, Hoa sen → `has_limited`.
+- **Màn Chơi, ví dụ để kiểm (`fill_no_limit`, SK-072):** Lá chuối, Lá bàng, Lá phượng → `balanced`; Lá bàng, Lá bàng đỏ, Lá phượng → `balanced` (không cần đủ ba hình); Lá chuối, Lá trinh nữ → `start`; kéo Hoa sen hay Quả xoài xanh vào khay → bị từ chối, đọc `has_limited`, khay không đổi.
 - **Khởi động trỏ:** w1 → `cay-quanh-em/rau-qua-ta-an-la-phan-nao-cua-cay` (bài 5 phải có id trước), w2 → `cay-quanh-em/cay-to-re-than-canh-la` (bài 3).
 - **Từ EN có thể ngoài Starters/Movers:** shape, round, wide, strips, coconut palm, banana leaf, Indian almond, flame tree, feather, sway, sensitive plant, mustard greens.

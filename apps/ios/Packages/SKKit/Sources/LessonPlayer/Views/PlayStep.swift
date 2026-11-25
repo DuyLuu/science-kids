@@ -7,9 +7,9 @@ import SwiftUI
 
 /// Chơi (canvas Discoverer 10): the `build_tray` block (a meal tray in *Ăn uống lành mạnh*,
 /// places with water in *Bề mặt Trái Đất*…). The engine (`buildTray`) decides the tray, the `full`
-/// flag and the message (Duy, 29/10: missing groups in `groups` order;
-/// `balanced` > `full` > `has_limited` > `start` > `missing`); this screen only shows them. The
-/// group chips follow `groups` too. "Xong rồi! Làm quiz" appears once the tray succeeds. The
+/// and `refused` flags and the message (Duy, 29/10: missing groups in `groups` order; SK-072:
+/// `balanced` > refused `has_limited` > `full` > `has_limited` > `start` > `missing`); this screen
+/// only shows them. The Discoverer group chips follow `groups` too. "Xong rồi! Làm quiz" appears once the tray succeeds. The
 /// interface words stay generic (SK-031: no "mâm", "món"); what the picks are comes from the content.
 /// The shelf is neutral (SK-031): no group colour, no content order before the pick.
 ///
@@ -24,6 +24,16 @@ import SwiftUI
 /// - VoiceOver: double tap = see it big; actions "Pick it" / "Remove it".
 /// - First time per child on this device: the mascot's hint and the hand; again once after three
 ///   big views with no pick (`PlayHintState`).
+///
+/// SK-072 (Duy 25/11):
+/// - An item of a `limit` group never goes on the tray (engine `refused`): dropped on the tray it
+///   bounces straight home (it never flies into a place), never gets the check, its shelf cell
+///   shows the wrong feedback for a moment, and the voice says `messages.has_limited` (the answer
+///   to that item, even when the tray's own message stays `balanced`). Reduce Motion: it is back
+///   at its place at once, only the wrong feedback shows. The picks no longer bob for it (only
+///   for `full`, Discoverer).
+/// - Explorer (`fill_no_limit`): no group chips; the tray's places are the counter.
+/// - The big view only fades in and out (veil and sheet together), no growing from the cell.
 struct PlayStep<Header: View>: View {
     let session: LessonSession
     let tray: BuildTray
@@ -44,6 +54,9 @@ struct PlayStep<Header: View>: View {
     @State private var liftCount = 0
     @State private var overTrayCount = 0
     @State private var nudge = 0
+    /// SK-072: the shelf cell of the `limit` item just refused shows the wrong feedback a moment.
+    @State private var refusedKey: String?
+    @State private var refusedCount = 0
     /// (1) The bubble's height with the hint and with the lesson's own message (measured hidden
     /// under the hint), so the shelf is laid out for the message, not the hint.
     @State private var hintRowHeight: CGFloat?
@@ -52,9 +65,6 @@ struct PlayStep<Header: View>: View {
     @State private var lockedShelf: PlayShelfLayout.Shelf?
     /// (2) VoiceOver goes back to the cell the big view was opened from.
     @AccessibilityFocusState private var focusedCell: String?
-    /// (5) The big view grows from its cell: the cell's centre on the screen.
-    @State private var zoomAnchor: UnitPoint = .center
-    @State private var screenSize: CGSize = .zero
     /// The long press that lifted this item also ends as a tap on its button: skip that tap.
     @State private var skipTap: String?
     @GestureState private var pressing = false
@@ -86,7 +96,8 @@ struct PlayStep<Header: View>: View {
                     .reveal(order: 0)
                 message.reveal(order: 1)
                 trayRow.reveal(order: 2)
-                meters.reveal(order: 3)
+                // SK-072: Explorer has no group chips (any `capacity` right items will do).
+                if !session.isExplorer { meters.reveal(order: 3) }
                 shelf.reveal(order: 4)
             }
             .coordinateSpace(.named(PlayDragMetrics.space))
@@ -99,14 +110,14 @@ struct PlayStep<Header: View>: View {
         } action: { bottom in
             visibleBottom = bottom
         }
-        .onGeometryChange(for: CGSize.self) { $0.size } action: { screenSize = $0 }
         .overlay {
             if let key = zoomKey, let item = item(key) {
                 PlayZoomSheet(
                     item: item, picked: picked.contains(key), isExplorer: session.isExplorer, mode: mode,
                     showsSecond: showsSecond, onListen: { sayName(item) }, onClose: closeZoom
                 )
-                .transition(reduced ? .opacity : .scale(scale: PlayDragMetrics.zoomFromScale, anchor: zoomAnchor).combined(with: .opacity))
+                // SK-072 (Duy 25/11): the veil and the sheet fade in together, no growing from the cell.
+                .transition(.opacity)
                 .zIndex(1)
             }
         }
@@ -117,8 +128,9 @@ struct PlayStep<Header: View>: View {
             if !now, let drag, !drag.returning, !drag.landing { slideBack() }
         }
         .onChange(of: state?.message.code) { _, code in
-            // Content-editor 19/11: the picks bob once while `full` / `has_limited` says "tap one".
-            if code == TrayMessage.full.code || code == TrayMessage.hasLimited.code, !reduced { nudge += 1 }
+            // Content-editor 19/11: the picks bob once while `full` says "tap one". SK-072: not for
+            // `has_limited` any more (the refused item never is on the tray).
+            if code == TrayMessage.full.code, !reduced { nudge += 1 }
         }
         .onAppear(perform: startHint)
     }
@@ -161,9 +173,10 @@ struct PlayStep<Header: View>: View {
     }
 
     /// Discoverer A2 (`play-start`): before the first pick the bubble prints the tray's prompt
-    /// (one short sentence) instead of `messages.start`; the opening voice says both.
+    /// (one short sentence) instead of `messages.start`; the opening voice says both. SK-072: a
+    /// refused item on the empty tray prints `has_limited` (the message is no longer `start`).
     private var bubbleText: Spoken? {
-        if !session.isExplorer, state.map({ $0.tray.isEmpty }) ?? true { return tray.prompt }
+        if !session.isExplorer, state.map({ $0.tray.isEmpty && $0.message == .start }) ?? true { return tray.prompt }
         return session.trayMessage
     }
 
@@ -383,7 +396,7 @@ struct PlayStep<Header: View>: View {
                 .padding(Tokens.Space.s6)
                 .frame(maxWidth: .infinity, minHeight: cell)
         }
-        .buttonStyle(PaperChoiceStyle(state: onTray ? .selected : .idle))
+        .buttonStyle(PaperChoiceStyle(state: onTray ? .selected : (refusedKey == item.key ? .wrong : .idle)))
         .opacity(lifted ? 0 : 1)
         .background {
             // The lifted picture leaves a hole (diệp thẫm, sunken) so the shelf does not move.
@@ -401,7 +414,6 @@ struct PlayStep<Header: View>: View {
             }
         }
         .onGeometryChange(for: CGRect.self) { $0.frame(in: .named(PlayDragMetrics.space)) } action: { frames[payload.encoded] = $0 }
-        .onGeometryChange(for: CGRect.self) { $0.frame(in: .global) } action: { frames["global:" + payload.encoded] = $0 }
         .accessibilityFocused($focusedCell, equals: item.key)
         // A picked item does not lift from the shelf (SK-059 §2): it only opens big.
         .simultaneousGesture(liftGesture(payload), including: onTray ? .subviews : .all)
@@ -410,7 +422,15 @@ struct PlayStep<Header: View>: View {
         .accessibilityHint(Text("lesson.play.a11y.shelf_hint"))
         .accessibilityAddTraits(onTray ? .isSelected : [])
         .accessibilityAction(named: Text(onTray ? "lesson.play.a11y.unpick" : "lesson.play.a11y.pick")) {
-            if onTray { session.removeFromTray(item.key) } else if session.addToTray(item.key) { hint.didPick() }
+            if onTray {
+                session.removeFromTray(item.key)
+            } else {
+                switch session.addToTray(item.key) {
+                case .added: hint.didPick()
+                case .refused: showRefused(item); return
+                case .full, .unchanged: break
+                }
+            }
             announceMessage()
         }
         .accessibilityIdentifier("lesson.shelf.\(item.key)")
@@ -424,10 +444,7 @@ struct PlayStep<Header: View>: View {
 
     private func openZoom(_ item: TrayItem) {
         hint.dismiss()
-        if let cell = frames["global:" + PlayDragPayload(key: item.key, source: .shelf).encoded], screenSize.width > 0, screenSize.height > 0 {
-            zoomAnchor = UnitPoint(x: cell.midX / screenSize.width, y: cell.midY / screenSize.height)
-        }
-        withAnimation(reduced ? .easeInOut(duration: PlayDragMetrics.zoomReduced) : .timingCurve(0.2, 0.8, 0.2, 1, duration: PlayDragMetrics.zoomOpen)) {
+        withAnimation(.easeInOut(duration: reduced ? PlayDragMetrics.zoomReduced : PlayDragMetrics.zoomOpen)) {
             zoomKey = item.key
         }
         sayName(item)
@@ -440,7 +457,7 @@ struct PlayStep<Header: View>: View {
     private func closeZoom() {
         speech?.stop()
         let opened = zoomKey
-        withAnimation(reduced ? .easeInOut(duration: PlayDragMetrics.zoomReduced) : .easeIn(duration: PlayDragMetrics.zoomClose)) {
+        withAnimation(.easeInOut(duration: reduced ? PlayDragMetrics.zoomReduced : PlayDragMetrics.zoomClose)) {
             zoomKey = nil
         }
         hint.zoomClosed()
@@ -503,7 +520,12 @@ struct PlayStep<Header: View>: View {
         let place = PlayDrop.at(point, trayFrame: trayFrame)
         switch place.effect(of: current.payload, onTray: picked.contains(item.key)) {
         case .add:
-            if picked.count < tray.capacity, !reduced, let slot = frames["slot:0"] {
+            if session.addOutcome(item.key) == .refused {
+                // SK-072: a `limit` item never reaches a place: it bounces home from the drop.
+                session.addToTray(item.key)
+                slideBack(bounce: true)
+                showRefused(item)
+            } else if picked.count < tray.capacity, !reduced, let slot = frames["slot:0"] {
                 // (4) Into the next place, 220 ms, then it is picked (the place pops as before).
                 var landing = current
                 landing.landing = true
@@ -514,7 +536,7 @@ struct PlayStep<Header: View>: View {
                     pick(item)
                     if drag?.landing == true { drag = nil }
                 }
-            } else if session.addToTray(item.key) {
+            } else if session.addToTray(item.key) == .added {
                 hint.didPick()
                 drag = nil
                 speech?.play(session.explorerTrayTapUtterance(item))
@@ -536,19 +558,23 @@ struct PlayStep<Header: View>: View {
     }
 
     private func pick(_ item: TrayItem) {
-        if session.addToTray(item.key) { hint.didPick() }
+        if session.addToTray(item.key) == .added { hint.didPick() }
         speech?.play(session.explorerTrayTapUtterance(item))
         announceMessage()
     }
 
-    /// Back to its place (`lay`-like 280 ms); Reduce Motion: shown at its place at once.
-    private func slideBack() {
+    /// Back to its place (`lay`-like 280 ms; SK-072 a refused item: a light bounce); Reduce
+    /// Motion: shown at its place at once.
+    private func slideBack(bounce: Bool = false) {
         guard var current = drag else { return }
         guard !reduced else { drag = nil; return }
         current.returning = true
         current.overTray = false
         drag = current
-        withAnimation(.timingCurve(0.2, 0.8, 0.2, 1, duration: PlayDragMetrics.slideBack)) {
+        let curve: Animation = bounce
+            ? .spring(duration: PlayDragMetrics.refusedBack, bounce: PlayDragMetrics.refusedBounce)
+            : .timingCurve(0.2, 0.8, 0.2, 1, duration: PlayDragMetrics.slideBack)
+        withAnimation(curve) {
             drag?.location = CGPoint(x: current.home.midX, y: current.home.midY)
         } completion: {
             if drag?.returning == true { drag = nil }
@@ -590,6 +616,21 @@ struct PlayStep<Header: View>: View {
         guard let text = session.trayMessage else { return }
         AccessibilityNotification.Announcement(mode.sentence(text)).post()
     }
+
+    /// SK-072: a refused `limit` item. Its shelf cell shows the wrong feedback a moment (no check,
+    /// no shake); the voice and VoiceOver say `has_limited`, whatever the tray's message is.
+    private func showRefused(_ item: TrayItem) {
+        hint.dismiss()
+        refusedKey = item.key
+        refusedCount += 1
+        let count = refusedCount
+        Task { @MainActor in
+            try? await Task.sleep(for: .seconds(PlayDragMetrics.refusedFlash))
+            if refusedCount == count { refusedKey = nil }
+        }
+        speech?.play(session.trayRefusedUtterance(item))
+        AccessibilityNotification.Announcement(mode.sentence(tray.messages.hasLimited)).post()
+    }
 }
 
 /// A picture being dragged: where it came from, where it is.
@@ -618,13 +659,16 @@ enum PlayDragMetrics {
     static let lightUp: Double = 0.12
     static let slideBack: Double = 0.28
     static let flyIn: Double = 0.22
-    /// The big view starts at this scale, from its cell's centre.
-    static let zoomFromScale: CGFloat = 0.3
+    /// The big view fades in / out (SK-072), ease-in-out.
     static let zoomOpen: Double = 0.32
     static let zoomClose: Double = 0.24
     static let zoomReduced: Double = 0.15
     static let nudgeScale: CGFloat = 1.08
     static let nudgeStep: Double = 0.14
+    /// SK-072: a refused item's way home (a light bounce) and how long its cell shows "wrong".
+    static let refusedBack: Double = 0.36
+    static let refusedBounce: Double = 0.3
+    static let refusedFlash: Double = 0.9
 }
 
 extension PlayStep {

@@ -203,5 +203,32 @@
     "context": [
       "fixtures/valid/discoverer/an-uong-lanh-manh/topic.json"
     ]
+  },
+  {
+    "file": "fixtures/invalid/tray-success-when-unknown.json",
+    "description": "build_tray có success_when lạ (SK-072: chỉ all_required_and_no_limit hoặc fill_no_limit)",
+    "stage": "schema",
+    "pointer": "/play/success_when",
+    "context": [
+      "fixtures/valid/discoverer/an-uong-lanh-manh/topic.json"
+    ]
+  },
+  {
+    "file": "fixtures/invalid/tray-required-rule-no-missing.json",
+    "description": "build_tray all_required_and_no_limit thiếu messages.missing (SK-072: vẫn bắt buộc với luật này)",
+    "stage": "schema",
+    "pointer": "/play/messages/missing",
+    "context": [
+      "fixtures/valid/discoverer/an-uong-lanh-manh/topic.json"
+    ]
+  },
+  {
+    "file": "fixtures/invalid/tray-required-rule-no-full.json",
+    "description": "build_tray all_required_and_no_limit thiếu messages.full (SK-072: vẫn bắt buộc với luật này)",
+    "stage": "schema",
+    "pointer": "/play/messages/full",
+    "context": [
+      "fixtures/valid/discoverer/an-uong-lanh-manh/topic.json"
+    ]
   }
 ]

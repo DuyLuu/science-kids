@@ -216,7 +216,7 @@ term_keys: sky, near
 
 ## Chơi
 
-> Bé chọn thứ trên trời ban ngày (Mặt Trời, cầu vồng) và thứ trên trời ban đêm (trăng, sao). Món bẫy là đồ người làm ra trông giống trăng, sao: đèn ông sao, đèn lồng tròn. Đạt khi đủ hai nhóm và không chọn món bẫy.
+> Bé chọn thứ trên trời ban ngày (Mặt Trời, cầu vồng) và thứ trên trời ban đêm (trăng, sao). Món bẫy là đồ người làm ra trông giống trăng, sao: đèn ông sao, đèn lồng tròn. Đạt khi khay có đủ ba món đúng (`fill_no_limit`, SK-072); món bẫy bị từ chối, không lên khay.
 > **Cả kệ là hình vẽ giấy cắt** (SK-061 khuyến nghị designer 5), sáu món cùng nét, cùng bảng màu, cùng cỡ, nền trơn (SK-059: hai cột).
 
 ### tray
@@ -226,20 +226,15 @@ version: 1
 prompt.en: Find things in the day and night sky
 prompt.vi: Tìm những thứ trên trời ban ngày và ban đêm
 capacity: 3
-success_when: all_required_and_no_limit
-messages.start.en: Pick one for day, one for night.
-messages.start.vi: Em chọn một thứ trên trời ban ngày và một thứ trên trời ban đêm nhé.
-messages.full.en: No more room! Tap one to take it off.
-messages.full.vi: Hết chỗ rồi! Em chạm vào để bỏ ra nhé.
+success_when: fill_no_limit
+messages.start.en: Pick three things up in the sky.
+messages.start.vi: Em chọn ba thứ ở trên bầu trời nhé.
 messages.balanced.en: Great! You know the day and night sky.
 messages.balanced.vi: Tuyệt! Em biết bầu trời ngày và đêm rồi.
 messages.has_limited.en: People made that one.
 messages.has_limited.vi: Cái này do người làm ra.
-messages.missing.tray_day.en: You still need something from the day sky.
-messages.missing.tray_day.vi: Em còn thiếu một thứ trên trời ban ngày.
-messages.missing.tray_night.en: You still need something from the night sky.
-messages.missing.tray_night.vi: Em còn thiếu một thứ trên trời ban đêm.
 > Lời nhắn `has_limited` đúng với cả hai món bẫy (đèn ông sao, đèn lồng tròn), cùng chữ với *Núi, sông và biển*.
+> SK-072: bỏ `messages.full`, `messages.missing.*`. Câu `start` cũ mời chọn hai món (một ngày, một đêm), nay khay cần ba món nên đổi. Kệ có hai món trời ngày, hai món trời đêm: ba món đúng nào cũng có cả ngày lẫn đêm, nên `balanced` vẫn đúng.
 
 #### group tray_day
 label.en: Day sky
@@ -593,7 +588,7 @@ image.alt.vi: Nửa vầng trăng mờ trên trời xanh
 ## Ghi chú cho dev
 
 - **Block và format:** Học `explore_groups` bốn nhóm + `word_list` (sky, near). Chơi `build_tray` ba chỗ, hai nhóm `required`, một nhóm `limit`, sáu món (toàn hình vẽ). Khởi động `true_false` (w1 Đúng, w2 Sai), `single_choice` hai lựa chọn (w3). Quiz `single_choice` (q1, q5; ba lựa chọn), `true_false` (q2 Đúng, q3 Đúng, q6 Sai), `order_sequence` (q4, ba thẻ). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`moon_follows_me`).
-- **Màn Chơi, ví dụ để kiểm:** Mặt Trời, Trăng → `balanced`; Cầu vồng, Các vì sao → `balanced`; Mặt Trời, Cầu vồng → `missing.tray_night`; Đèn ông sao, Mặt Trời, Trăng → `has_limited`; Đèn lồng tròn, Cầu vồng → `has_limited`.
+- **Màn Chơi, ví dụ để kiểm (`fill_no_limit`, SK-072):** Mặt Trời, Cầu vồng, Trăng → `balanced`; Mặt Trời, Trăng, Các vì sao → `balanced`; Mặt Trời, Trăng → `start` (khay ba chỗ); kéo Đèn ông sao hay Đèn lồng tròn vào khay → bị từ chối, đọc `has_limited`, khay không đổi.
 - **Khởi động trỏ:** w1 → bài 5, w2 → bài 2, w3 → bài 3 của chủ đề này.
 - **Hình vẽ:** năm mục `own` mới trong `content/images/explorer/bau-troi-ngay-va-dem/tren-bau-troi-co-gi.json`; `tray_star_lantern` trỏ hình đã có.
 - **Thẻ thưởng:** `day_moon_card`, `rare`.

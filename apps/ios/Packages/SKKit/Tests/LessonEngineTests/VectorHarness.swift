@@ -200,7 +200,8 @@ enum Harness {
         }
     }
 
-    /// `input.block` of `build-tray`: `capacity`, `groups[].key/role`, `items[].key/group`.
+    /// `input.block` of `build-tray`: `capacity`, `groups[].key/role`, `items[].key/group`,
+    /// `success_when` (SK-072; missing counts as `all_required_and_no_limit`).
     static func trayRules(_ value: JSONValue) throws -> TrayRules {
         guard let block = value.object, let capacity = block["capacity"]?.int,
               let groups = block["groups"]?.array, let items = block["items"]?.array
@@ -218,7 +219,8 @@ enum Harness {
                     throw HarnessError("item without key or group")
                 }
                 return TrayRules.Item(key: key, group: group)
-            }
+            },
+            successWhen: TrayRules.SuccessRule(block["success_when"]?.string ?? "all_required_and_no_limit")
         )
     }
 
@@ -295,6 +297,7 @@ enum Harness {
             .object([
                 "tray": .array(state.tray.map(JSONValue.string)),
                 "full": .bool(state.full),
+                "refused": .bool(state.refused),
                 "missing": .array(state.missing.map(JSONValue.string)),
                 "has_limited": .bool(state.hasLimited),
                 "success": .bool(state.success),

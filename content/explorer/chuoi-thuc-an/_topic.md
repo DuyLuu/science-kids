@@ -102,7 +102,7 @@ note: Theo sườn bài 4. Dạy ở bài 4: ô Học Eats many foods (ếch ăn
 
 - **Khởi động:** hai hoặc ba câu, DOK 1, `single_choice` (hai lựa chọn) và `true_false`.
 - **Học:** một `explore_groups` bốn ô (`prompt` "Tap each picture" · "Chạm từng hình") và một `word_list` (hai hoặc ba từ `core`).
-- **Chơi:** một `build_tray` ba chỗ, ba nhóm `required`, một nhóm `limit` màu `do_son`, kệ bảy món (bài 1 bảy, bài 2 bảy, bài 3 bảy, bài 4 bảy).
+- **Chơi:** một `build_tray` ba chỗ, `success_when: fill_no_limit` (SK-072), ba nhóm `required`, một nhóm `limit` màu `do_son`, kệ bảy món (bài 1 bảy, bài 2 bảy, bài 3 bảy, bài 4 bảy).
 - **Quiz:** sáu câu, DOK 1·1·1·2·2·2. Bài 1 hai format (`single_choice`, `true_false`); bài 2, 3, 4 ba format (thêm `order_sequence` ba thẻ: xếp một chuỗi thức ăn).
 - **Từ vựng:** bốn từ mỗi bài, hai hoặc ba từ `core`.
 - **Thưởng:** một thẻ, bộ `set: animals` (bộ đã có từ chủ đề số một).
@@ -270,14 +270,15 @@ Thứ tự đúng của các câu `order_sequence` (để tra, không liên quan
 
 | Bài | Lệnh | Nhóm bắt buộc (món) | Nhóm `limit` (món bẫy) |
 | --- | --- | --- | --- |
-| 1 | "Pick three animals that get food differently" · "Chọn ba con vật kiếm ăn khác nhau" | Gặm cỏ (trâu); Săn mồi (cú, cò); Được người cho ăn (cá vàng, chó) | Không phải vật sống: cánh diều hình chim (giống chim săn mồi), vịt cao su (giống con vật nuôi) |
-| 2 | "Find food for each animal" · "Tìm thức ăn cho từng con vật" | Thức ăn của ếch (châu chấu, giun); Thức ăn của sâu (lá cải); Thức ăn của trâu (cỏ, rơm) | Không phải thức ăn: châu chấu lá dừa (giống châu chấu), nón lá (làm từ lá) |
-| 3 | "Make a food chain: start, middle, end" · "Xếp một chuỗi thức ăn: đầu, giữa, cuối" | Đầu chuỗi (lúa, cỏ); Giữa chuỗi (chuột, châu chấu); Cuối chuỗi (cú) | Không phải vật sống: chuột đồ chơi (giống chuột), tượng cú bằng gỗ (giống cú) |
+| 1 | "Find animals that need food" · "Tìm con vật cần thức ăn" (SK-072; cũ "Pick three animals that get food differently") | Gặm cỏ (trâu); Săn mồi (cú, cò); Được người cho ăn (cá vàng, chó) | Không phải vật sống: cánh diều hình chim (giống chim săn mồi), vịt cao su (giống con vật nuôi) |
+| 2 | "Find food for animals" · "Tìm thức ăn cho con vật" (SK-072; cũ "Find food for each animal") | Thức ăn của ếch (châu chấu, giun); Thức ăn của sâu (lá cải); Thức ăn của trâu (cỏ, rơm) | Không phải thức ăn: châu chấu lá dừa (giống châu chấu), nón lá (làm từ lá) |
+| 3 | "Find what is in a food chain" · "Tìm cây, con vật trong chuỗi thức ăn" (SK-072; cũ "Make a food chain: start, middle, end") | Đầu chuỗi (lúa, cỏ); Giữa chuỗi (chuột, châu chấu); Cuối chuỗi (cú) | Không phải vật sống: chuột đồ chơi (giống chuột), tượng cú bằng gỗ (giống cú) |
 | 4 | "Pick three animals that eat rice" · "Chọn ba con vật ăn lúa" | Côn trùng (châu chấu); Động vật có vú (chuột); Chim (chim sẻ, gà mái, vịt) | Chỉ ăn thịt: cú, cò (đều là chim, giống nhóm "Chim") |
 
 - Nhãn `limit` bài 4 là "Eats only meat" · "Chỉ ăn thịt" (câu khẳng định, như "Has a backbone" của chủ đề số một), vì "Not a rice-eater" khó nghe. Màu `do_son` cả bốn bài.
 - Bài 4 không dùng con mèo làm món bẫy: ở Việt Nam nhiều nhà cho mèo ăn cơm trộn cá, bé có thể cho là mèo ăn lúa.
-- `messages.full` chung: "No more room! Tap one to take it off." · "Hết chỗ rồi! Em chạm vào để bỏ ra nhé.".
+- **SK-072 (25/11):** cả bốn khay `success_when: fill_no_limit`: đạt khi khay có đủ ba món đúng, không cần mỗi nhóm một món; món bẫy bị từ chối, không lên khay. Bỏ `messages.full` chung (trước là "No more room! Tap one to take it off." · "Hết chỗ rồi! Em chạm vào để bỏ ra nhé.") và mọi `messages.missing.*`. Lệnh bài 1, 2, 3 đã đổi (bảng trên); bài 4 giữ. Bảng trên vẫn ghi nhóm để hoạ sĩ, dev biết món nào đúng.
+- **SK-072, Chơi mất ý chính:** bài 1 (ba cách kiếm ăn), bài 2 (thức ăn của từng con; tên con vật chỉ ở chip, Explorer bỏ chip), bài 3 (khay không còn là một chuỗi). Bài 4 giữ được ý (lúa là thức ăn của nhiều con). Chờ SK-071.
 
 ### Thẻ thưởng (bộ `set: animals`)
 

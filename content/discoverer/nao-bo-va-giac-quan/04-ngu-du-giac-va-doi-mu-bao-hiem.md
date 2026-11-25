@@ -253,8 +253,9 @@ messages.full.en: No more room! Tap one to take it off.
 messages.full.vi: Hết chỗ rồi! Em chạm vào để bỏ ra nhé.
 messages.balanced.en: Great! Your brain is safe, rested and learning.
 messages.balanced.vi: Tuyệt! Bộ não của em được an toàn, được nghỉ ngơi và được học điều mới.
-messages.has_limited.en: That is not good for your brain. Tap it to take it off.
-messages.has_limited.vi: Việc đó không tốt cho bộ não. Em chạm vào để bỏ ra nhé.
+messages.has_limited.en: That is not good for your brain.
+messages.has_limited.vi: Việc đó không tốt cho bộ não.
+> SK-072 (25/11): bỏ vế "Tap it to take it off." · "Em chạm vào để bỏ ra nhé." Món sai giờ không vào khay, nên không có gì để bỏ ra. Sinh lại hai clip.
 messages.missing.tray_helmet.en: You still need something for helmets.
 messages.missing.tray_helmet.vi: Em còn thiếu một việc về mũ bảo hiểm.
 messages.missing.tray_sleep.en: You still need something for sleep.

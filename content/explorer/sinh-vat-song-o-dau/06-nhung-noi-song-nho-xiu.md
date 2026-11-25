@@ -209,7 +209,7 @@ term_keys: microhabitat, earthworm
 
 ## Chơi
 
-> Bé chọn ba con vật nhỏ xíu có số chân khác nhau: một con sáu chân, một con tám chân, một con không có chân. Đạt khi đủ ba nhóm và không chọn con vật quá to.
+> Bé chọn ba con vật nhỏ xíu; kệ có con sáu chân (kiến, dế), tám chân (nhện), không có chân (giun đất). Đạt khi khay có đủ ba con vật nhỏ xíu (SK-072, `fill_no_limit`: không cần mỗi nhóm một con; con kiến, con dế, con nhện vẫn đạt). Con vật quá to không vào khay: nó trượt về kệ và app đọc `has_limited`. Bỏ "đủ nhóm" không làm mất ý của trò: kệ chỉ có hai côn trùng, nên bộ ba nào cũng có nhện hoặc giun (không phải con nào cũng là côn trùng).
 > Dùng ngay ý của bài: con vật nhỏ ở nơi sống nhỏ không phải con nào cũng là côn trùng (nhện tám chân, giun không có chân). Món bẫy là con vật to (trâu, voi, voọc) không chui vào được nơi sống nhỏ.
 > Kệ bảy món, toàn ảnh chụp.
 
@@ -220,21 +220,16 @@ version: 1
 prompt.en: Pick three tiny animals
 prompt.vi: Chọn ba con vật nhỏ xíu
 capacity: 3
-success_when: all_required_and_no_limit
-messages.start.en: Find six legs, eight legs and no legs.
-messages.start.vi: Em tìm một con sáu chân, một con tám chân, một con không có chân nhé.
-messages.full.en: No more room! Tap one to take it off.
-messages.full.vi: Hết chỗ rồi! Em chạm vào để bỏ ra nhé.
+success_when: fill_no_limit
+messages.start.en: Pick three tiny animals.
+messages.start.vi: Em chọn ba con vật nhỏ xíu nhé.
 messages.balanced.en: Great! Tiny animals come in many kinds.
 messages.balanced.vi: Tuyệt! Con vật nhỏ xíu có nhiều loại khác nhau.
-messages.has_limited.en: That one is too big for here.
-messages.has_limited.vi: Con này quá to, không ở được chỗ nhỏ xíu.
-messages.missing.tray_six.en: You still need one with six legs.
-messages.missing.tray_six.vi: Em còn thiếu một con sáu chân.
-messages.missing.tray_eight.en: You still need one with eight legs.
-messages.missing.tray_eight.vi: Em còn thiếu một con tám chân.
-messages.missing.tray_none.en: You still need one with no legs.
-messages.missing.tray_none.vi: Em còn thiếu một con không có chân.
+messages.has_limited.en: That animal is big, not tiny.
+messages.has_limited.vi: Con vật này to, không nhỏ xíu.
+> Lời nhắn `has_limited` đúng với cả ba món bẫy (trâu, voi, voọc): cả ba là con vật to, không phải con vật nhỏ xíu như lệnh hỏi.
+> Sửa theo tester SK-072 (25/11, góp ý 6): câu cũ "That one is too big for here." · "Con này quá to, không ở được chỗ nhỏ xíu." nói chuyện chỗ ở, không nói đúng lý do món bị từ chối (con này không phải con vật nhỏ xíu); EN cũng mơ hồ ("here" là đâu). Câu mới bám lệnh "Pick three tiny animals", EN và VI cùng nghĩa. Sinh lại hai clip `has_limited`. Lời nhắn `balanced` đúng với mọi bộ ba đạt (bộ nào cũng có ít nhất hai loại).
+> SK-072 (25/11): `success_when` đổi sang `fill_no_limit`; bỏ `messages.full` và ba `messages.missing.*`. `start` cũ "Find six legs, eight legs and no legs." · "Em tìm một con sáu chân, một con tám chân, một con không có chân nhé." nêu tên ba nhóm, đổi thành lời mời chọn ba con. Sinh lại hai clip `start`.
 
 #### group tray_six
 label.en: Six legs
@@ -619,5 +614,5 @@ image.alt.vi: Con dế trên mặt đất
 
 - **Block và format:** Học `explore_groups` bốn nhóm + `word_list` (microhabitat, earthworm). Chơi `build_tray` ba chỗ, ba nhóm `required`, một nhóm `limit`, bảy món. Khởi động `single_choice` (w1, hai lựa chọn), `true_false` (w2 Sai, w3 Đúng). Quiz `single_choice` (q1, q3, q4), `true_false` (q2 Đúng, q6 Sai), `order_sequence` (q5). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`small_animals_are_insects`).
 - **Vị trí đáp án đúng:** hết hiệu lực 15/11 (SK-047, app xáo lựa chọn và thẻ xếp thứ tự). q5 thứ tự đúng: dưới hòn đá, ao, biển.
-- **Màn Chơi, ví dụ để kiểm:** Con kiến, Con nhện, Giun đất → `balanced`; Con dế, Con nhện, Con voi → `has_limited`; Con kiến, Con dế, Con nhện → `missing.tray_none`.
+- **Màn Chơi, ví dụ để kiểm (SK-072, `fill_no_limit`):** Con kiến, Con nhện, Giun đất → `balanced`; Con kiến, Con dế, Con nhện → `balanced`; Con dế, Con nhện (hai món) → `start`; đưa Con trâu, Con voi hay Con voọc vào → món bị từ chối, trượt về kệ, app đọc `has_limited`, khay không đổi.
 - **Từ EN có thể ngoài Starters/Movers:** microhabitat, habitat, earthworm, moss, cricket, millipede, bark, trunk, beetle, damp, insect.

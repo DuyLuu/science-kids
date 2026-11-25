@@ -217,7 +217,8 @@ term_keys: change, warm
 
 ## Chơi
 
-> Bé chọn đồ cho ba mùa: mùa đông miền Bắc (áo khoác, khăn len), mùa hè (nón lá, áo cộc tay), mùa mưa miền Nam (áo mưa, ủng cao su). Đạt khi đủ ba nhóm và không chọn đồ không liên quan thời tiết.
+> Bé chọn ba món hợp với các mùa; kệ có đồ mùa đông miền Bắc (áo khoác, khăn len), mùa hè (nón lá, áo cộc tay), mùa mưa miền Nam (áo mưa, ủng cao su). Đạt khi khay có đủ ba món đúng (SK-072, `fill_no_limit`: không cần mỗi mùa một món; áo khoác, khăn len, nón lá vẫn đạt). Đồ không liên quan thời tiết không vào khay: nó trượt về kệ và app đọc `has_limited`.
+> SK-072 (25/11): bỏ "đủ nhóm" làm Chơi **mất một phần ý của bài ôn** (chọn đồ cho cả ba mùa; ý chính một "thời tiết thay đổi theo mùa"). Ý chính ba ("We dress to suit each season") vẫn còn: món nào trên khay cũng là đồ của một mùa, khác hai bẫy. `prompt` cũ "Pick clothes for three seasons" · "Chọn đồ cho ba mùa" và `balanced` cũ "Great! You are ready for every season." · "Tuyệt! Mùa nào em cũng sẵn sàng." sai khi khay thiếu một mùa; đổi cả hai. Đã báo trong ticket SK-072.
 > Món bẫy là cái gối (mềm như khăn len) và quả bóng (đồ chơi ngoài trời), như bài 1. Kệ tám món, toàn ảnh dùng lại.
 > Lời nhắn `has_limited` đúng với cả hai món bẫy (`_topic.md` mục Phần Chơi).
 
@@ -225,24 +226,17 @@ term_keys: change, warm
 id: 69f4ddf3-8336-49d0-aab1-a4ae2178be08
 type: build_tray
 version: 1
-prompt.en: Pick clothes for three seasons
-prompt.vi: Chọn đồ cho ba mùa
+prompt.en: Pick three things for the seasons
+prompt.vi: Chọn ba món hợp với các mùa
 capacity: 3
-success_when: all_required_and_no_limit
-messages.start.en: Find one thing for each season.
-messages.start.vi: Em tìm cho mỗi mùa một món nhé.
-messages.full.en: No more room! Tap one to take it off.
-messages.full.vi: Hết chỗ rồi! Em chạm vào để bỏ ra nhé.
-messages.balanced.en: Great! You are ready for every season.
-messages.balanced.vi: Tuyệt! Mùa nào em cũng sẵn sàng.
+success_when: fill_no_limit
+messages.start.en: Pick three things for the seasons.
+messages.start.vi: Em chọn ba món hợp với các mùa nhé.
+messages.balanced.en: Great! We dress to suit each season.
+messages.balanced.vi: Tuyệt! Mỗi mùa mình mặc cho hợp.
 messages.has_limited.en: That one does not help with weather.
 messages.has_limited.vi: Món này không giúp gì khi nắng, mưa hay lạnh.
-messages.missing.tray_north_winter.en: Now find one for a cold winter.
-messages.missing.tray_north_winter.vi: Em tìm thêm một món cho mùa đông lạnh nhé.
-messages.missing.tray_summer.en: Now find one for hot summer days.
-messages.missing.tray_summer.vi: Em tìm thêm một món cho những ngày hè nóng nhé.
-messages.missing.tray_south_rain.en: Now find one for the rainy season.
-messages.missing.tray_south_rain.vi: Em tìm thêm một món cho mùa mưa nhé.
+> SK-072 (25/11): `success_when` đổi sang `fill_no_limit`; bỏ `messages.full` và ba `messages.missing.*`. Đổi `prompt`, `start` (cũ "Find one thing for each season." · "Em tìm cho mỗi mùa một món nhé.") và `balanced` (ghi chú ở mục Chơi). `balanced` mới đúng chữ ý chính ba, đúng với mọi bộ ba đạt. Sinh lại sáu clip (`prompt`, `start`, `balanced`, EN và VI).
 
 #### group tray_north_winter
 label.en: Winter in the north
@@ -662,7 +656,7 @@ image.alt.vi: Chiếc đèn ông sao bằng giấy đỏ
 
 - **Block và format:** Học `explore_groups` bốn nhóm + `word_list` (change, warm). Chơi `build_tray` ba chỗ, ba nhóm `required`, một nhóm `limit`, tám món. Khởi động `single_choice` (w1, hai lựa chọn), `true_false` (w2 Sai, w3 Sai). Quiz `single_choice` (q1, q3, q5; ba lựa chọn), `true_false` (q2 Đúng, q6 Sai), `order_sequence` (q4, ba thẻ). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`same_weather_all_year`). Không có `labels` ở câu `true_false`.
 - **Thứ tự đúng q4:** `q4_coat`, `q4_long_sleeve`, `q4_tshirt`. Thẻ trong file không theo thứ tự đúng.
-- **Màn Chơi, ví dụ để kiểm:** Áo khoác, Nón lá, Áo mưa → `balanced`; Khăn len, Áo cộc tay, Quả bóng → `has_limited`; Áo khoác, Khăn len, Áo cộc tay → `missing.tray_south_rain`; Nón lá, Áo mưa, Ủng cao su → `missing.tray_north_winter`; Áo khoác, Ủng cao su, Cái gối → `has_limited`.
+- **Màn Chơi, ví dụ để kiểm (SK-072, `fill_no_limit`):** Áo khoác, Nón lá, Áo mưa → `balanced`; Áo khoác, Khăn len, Áo cộc tay → `balanced`; Nón lá, Ủng cao su (hai món) → `start`; đưa Quả bóng hay Cái gối vào → món bị từ chối, trượt về kệ, app đọc `has_limited`, khay không đổi.
 - **Khởi động trỏ bài khác:** w1 → `thoi-tiet-va-cac-mua/muoi-hai-thang`, w2 → `thoi-tiet-va-cac-mua/mua-xuan-va-mua-he` (hai bài này phải có id trước khi chạy `ids` bài 6), w3 → `goi-ten-va-nhom-dong-vat/con-vat-an-gi` (đã có id).
 - **Hình dùng lại bài 1 tới 4:** brief trỏ sang bài gốc chỉ hợp lệ khi bài gốc đặt đúng key ở bảng Hình dùng chung (`explore_cold`, `tray_scarf`, `tray_raincoat`, `tray_boots`, `tray_pillow`, `tray_tshirt`, `explore_seasons`, `explore_spring`, `explore_summer`, `explore_buds`, `tray_banh_chung`, `explore_autumn`, `explore_winter`, `explore_rainy_season`, `explore_dry_season`). `tray_pillow` dùng đúng từ khoá và `alt` của bài 1 (bảng `alt` ở `_topic.md` đã có dòng này, 17/11).
 - **Hình gốc ở bài này:** `explore_south`, `explore_clothes` (hình ghép, mục `composed`), `q4_long_sleeve`, `star_lantern_card` (từ 18/11 là `[hình vẽ]`, mục `own`, `method: "drawn"`, như `explore_months` bài 5; bỏ mục ảnh đèn ông sao đã chọn trong file chọn ảnh).

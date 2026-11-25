@@ -189,32 +189,26 @@ term_keys: elbow, knee
 
 ## Chơi
 
-> Bé chọn ba bộ phận cho ba việc: cầm nắm (bàn tay, ngón tay), co duỗi (khuỷu tay, đầu gối), đi lại (bàn chân, đôi chân). Đạt khi đủ ba nhóm và không chọn thứ không phải bộ phận cơ thể.
+> Bé chọn ba bộ phận cơ thể; kệ có bộ phận cho ba việc: cầm nắm (bàn tay, ngón tay), co duỗi (khuỷu tay, đầu gối), đi lại (bàn chân, đôi chân). Đạt khi khay có đủ ba bộ phận, không cần mỗi việc một bộ phận (`fill_no_limit`, SK-072); thứ không phải bộ phận cơ thể bị từ chối, không lên khay.
 > Món bẫy giống bộ phận: găng tay có hình bàn tay, đôi dép đi ở bàn chân. Tám món, cả kệ hình vẽ cùng nét, nền kem (bộ giác quan của *Não bộ và giác quan*). Ba việc, ba bộ phận: sửa `body_is_one_part`.
 
 ### tray
 id: 37c5c422-1a33-49d3-b223-fc3059835c4b
 type: build_tray
 version: 1
-prompt.en: Pick parts to hold, bend and walk
-prompt.vi: Chọn bộ phận để cầm, để co và để đi
+prompt.en: Pick parts of your body
+prompt.vi: Chọn bộ phận cơ thể em
 capacity: 3
-success_when: all_required_and_no_limit
-messages.start.en: Find one part for each job.
-messages.start.vi: Em tìm cho mỗi việc một bộ phận nhé.
-messages.full.en: No more room! Tap one to take it off.
-messages.full.vi: Hết chỗ rồi! Em chạm vào để bỏ ra nhé.
+success_when: fill_no_limit
+messages.start.en: Pick three parts of your body.
+messages.start.vi: Em chọn ba bộ phận cơ thể nhé.
 messages.balanced.en: Great! Each part has its own job.
 messages.balanced.vi: Tuyệt! Mỗi bộ phận làm một việc riêng.
 messages.has_limited.en: That one is not part of your body.
 messages.has_limited.vi: Thứ này không phải bộ phận cơ thể em.
-messages.missing.tray_hold.en: You still need a part to hold.
-messages.missing.tray_hold.vi: Em còn thiếu một bộ phận để cầm nắm.
-messages.missing.tray_bend.en: You still need a part that bends.
-messages.missing.tray_bend.vi: Em còn thiếu một bộ phận để co duỗi.
-messages.missing.tray_walk.en: You still need a part to walk.
-messages.missing.tray_walk.vi: Em còn thiếu một bộ phận để đi lại.
 > Lời nhắn `has_limited` đúng với cả hai món bẫy (găng tay, đôi dép là đồ dùng, không phải bộ phận cơ thể).
+> SK-072: bỏ `messages.full`, `messages.missing.*`. `prompt` cũ "Pick parts to hold, bend and walk" · "Chọn bộ phận để cầm, để co và để đi" và `start` cũ "Find one part for each job." đòi mỗi việc một bộ phận, đã đổi. `balanced` nói chung (mỗi bộ phận một việc riêng), vẫn đúng khi khay có bàn tay và ngón tay cùng nhóm cầm nắm.
+> **SK-072, Chơi mất một phần ý chính:** khay không còn đòi ba việc, ba bộ phận (sửa `body_is_one_part`). Kệ có hai món mỗi việc, nên ba món đúng nào cũng có ít nhất hai việc khác nhau; ý "mỗi bộ phận một việc" yếu hơn. Chờ SK-071 (xếp vào giỏ).
 
 #### group tray_hold
 label.en: Hold
@@ -615,6 +609,6 @@ image.alt.vi: Đầu ngón tay chạm mặt bàn
 - **Block và format:** Học `explore_groups` bốn nhóm + `word_list` (elbow, knee). Chơi `build_tray` ba chỗ, ba nhóm `required`, một nhóm `limit`, tám món. Khởi động `single_choice` (w1, hai lựa chọn), `true_false` (w2 Đúng). Quiz `single_choice` (q1, q3, q5; ba lựa chọn), `true_false` (q2 Đúng, q6 Sai), `order_sequence` (q4, ba thẻ). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`body_is_one_part`). Không có `labels` ở câu `true_false`.
 - **Thứ tự đúng `order_sequence` q4:** `q4_ear`, `q4_knee`, `q4_foot` (thẻ trong file: `q4_knee`, `q4_foot`, `q4_ear`).
 - **Vị trí đáp án:** app xáo lựa chọn (SK-047). Thứ tự trong file theo bảng ở `_topic.md`: w1 chỗ hai (trên hai), q1 chỗ ba, q3 chỗ một, q5 chỗ hai.
-- **Màn Chơi, ví dụ để kiểm:** Bàn tay, Khuỷu tay, Bàn chân → `balanced`; Ngón tay, Đầu gối, Găng tay → `has_limited`; Bàn tay, Ngón tay, Đôi chân → `missing.tray_bend`; Khuỷu tay, Đầu gối, Đôi dép → `has_limited`.
+- **Màn Chơi, ví dụ để kiểm (`fill_no_limit`, SK-072):** Bàn tay, Khuỷu tay, Bàn chân → `balanced`; Bàn tay, Ngón tay, Đôi chân → `balanced` (không cần đủ ba việc); Ngón tay, Đầu gối → `start`; kéo Găng tay hay Đôi dép vào khay → bị từ chối, đọc `has_limited`, khay không đổi.
 - **Khởi động:** w1 → `co-the-cua-em/con-nguoi-cung-la-dong-vat` (bài 1; cần chạy `ids` cho bài 1 trước, nếu không `validate` báo `md_ref_unknown` "chưa có id"), w2 → `goi-ten-va-nhom-dong-vat/chim-va-bo-sat` (đã có id).
 - **Từ EN có thể ngoài Starters/Movers:** elbow, elbows, knee, knees, ankles, toe, toes, fingers, fingerprints, handlebars, pedals, bend, bends, wiggle, glove, sandals, puzzle piece, halfway, sink, beak, wings, stool. Nghe thử giọng EN "elbow", "knee", "ankles"; giọng VI "khuỷu tay", "tay lái".

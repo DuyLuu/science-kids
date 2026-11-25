@@ -146,7 +146,7 @@ note: Bài mở rộng 8. Tên tiếng Anh "starfish", "jellyfish" có chữ "fi
 
 - **Khởi động:** hai hoặc ba câu, DOK 1, chỉ `single_choice` (hai đến ba lựa chọn) và `true_false`. Mọi câu có hình ở câu hỏi; mọi lựa chọn có hình.
 - **Học:** một `explore_groups` bốn ô (bài 7 năm ô: xương sống và bốn nhóm chân khớp; `prompt` "Tap each picture" · "Chạm từng hình") và một `word_list` (ba từ `core`). Không `sentence_card`.
-- **Chơi:** một `build_tray`, mỗi món một ảnh con vật (hay đồ vật bẫy), kệ bảy đến tám món (bài 7 tám, bài 8 bảy). Bài 4 chỉ hai chỗ (hai nhóm bắt buộc), các bài khác ba chỗ. Nhóm `limit` luôn màu `do_son`.
+- **Chơi:** một `build_tray`, `success_when: fill_no_limit` (SK-072), mỗi món một ảnh con vật (hay đồ vật bẫy), kệ bảy đến tám món (bài 7 tám, bài 8 bảy). Bài 4 chỉ hai chỗ (hai nhóm bắt buộc), các bài khác ba chỗ. Nhóm `limit` luôn màu `do_son`.
 - **Quiz:** sáu câu, DOK 1·1·1·2·2·2 (Explorer 3·3·0). Bài 1, 6, 8 dùng hai format (`single_choice`, `true_false`); bài 2 đến 5 và bài 7 dùng ba format (thêm `order_sequence` ba thẻ ở q4).
 - **Từ vựng:** bốn hoặc năm từ, hai đến ba từ `core` (vào `word_list`), còn lại `extra`.
 - **Thưởng:** một thẻ, bộ mới `set: animals`.
@@ -344,17 +344,18 @@ Chủ đề Explorer đầu tiên nên không có câu ôn chủ đề trước.
 | --- | --- | --- | --- |
 | 1 | "Pick three pets" · "Chọn ba con thú cưng" | Biết đi (chó, mèo); Biết bay (vẹt); Biết bơi (cá vàng) | Không phải thú cưng: voọc (giống nhóm đi), cò (giống nhóm bay), cá sấu (giống nhóm bơi) |
 | 2 | "Pick three mammals" · "Chọn ba con vật có vú" | Trên cạn (trâu, mèo); Trên trời (dơi); Dưới nước (cá heo) | Không phải động vật có vú: thằn lằn, chim sẻ, cá vàng |
-| 3 | "Pick two birds and a reptile" · "Chọn hai con chim và một con bò sát" | Chim biết bay (chim sẻ, cò); Chim biết bơi (chim cánh cụt; vịt đã bỏ, rà chữ tester 12/11 N6); Bò sát (thạch sùng, rùa) | Không phải chim hay bò sát: dơi, ếch |
-| 4 | "Pick a fish and an amphibian" · "Chọn một con cá và một con lưỡng cư" | Cá (cá chép, cá rô đồng); Lưỡng cư (ếch, cóc) | Không phải cá hay lưỡng cư: cá heo, thằn lằn, vịt |
-| 5 | "Pick three animals with different legs" · "Chọn ba con vật có số chân khác nhau" | Không có chân (rắn, cá chép); Hai chân (gà mái, cò); Bốn chân (mèo, ếch) | Không phải con vật: ghế đẩu, vịt cao su |
-| 6 | "Pick three animals that eat differently" · "Chọn ba con vật ăn khác nhau" | Ăn thực vật (trâu, thỏ); Ăn thịt (cá sấu, cò); Ăn tạp (gà mái, vịt) | Không phải vật sống: tượng sư tử đá, cánh diều |
+| 3 | "Pick birds and reptiles" · "Chọn chim và bò sát" (SK-072; cũ "Pick two birds and a reptile") | Chim biết bay (chim sẻ, cò); Chim biết bơi (chim cánh cụt; vịt đã bỏ, rà chữ tester 12/11 N6); Bò sát (thạch sùng, rùa) | Không phải chim hay bò sát: dơi, ếch |
+| 4 | "Pick fish or amphibians" · "Chọn cá hoặc lưỡng cư" (SK-072; cũ "Pick a fish and an amphibian") | Cá (cá chép, cá rô đồng); Lưỡng cư (ếch, cóc) | Không phải cá hay lưỡng cư: cá heo, thằn lằn, vịt |
+| 5 | "Pick three animals" · "Chọn ba con vật" (SK-072; cũ "Pick three animals with different legs") | Không có chân (rắn, cá chép); Hai chân (gà mái, cò); Bốn chân (mèo, ếch) | Không phải con vật: ghế đẩu, vịt cao su |
+| 6 | "Pick three real animals" · "Chọn ba con vật thật" (SK-072; cũ "Pick three animals that eat differently") | Ăn thực vật (trâu, thỏ); Ăn thịt (cá sấu, cò); Ăn tạp (gà mái, vịt) | Không phải vật sống: tượng sư tử đá, cánh diều |
 | 7 | "Pick three animals with no backbone" · "Chọn ba con vật không có xương sống" | Sáu chân (kiến, bướm); Tám chân (nhện); Nhiều hơn tám chân (cua, tôm, cuốn chiếu; đổi tên theo rà chữ tester 13/11 N3) | Có xương sống: chim sẻ, thằn lằn |
 | 8 | "Pick three animals with no backbone" · "Chọn ba con vật không có xương sống" | Thân mềm (bạch tuộc, ốc sên); Da có gai (sao biển, nhím biển); Thân đầy lỗ (bọt biển) | Có xương sống: cá ngựa, cá heo |
 
 - Bài 7, 8: nhãn `limit` là "Has a backbone" · "Có xương sống", không theo dạng "Not …" (dạng đó thành phủ định hai lần: "Not without a backbone"); tester 13/11 đồng ý giữ. Màu nhóm `limit` của cả tám bài là `do_son` (rà chữ tester 13/11 N1).
 
 - Mỗi món bẫy giống một nhóm bắt buộc (cùng chỗ sống, cùng dáng), để bé phải nghĩ theo ý của bài, không chọn theo chỗ ở.
-- Nhãn `limit` dạng "Not …" · "Không …", gọi tên loại. Nhãn nhóm không có dấu phẩy. `messages.full` chung: "No more room! Tap one to take it off." · "Hết chỗ rồi! Em chạm vào để bỏ ra nhé.".
+- Nhãn `limit` dạng "Not …" · "Không …", gọi tên loại. Nhãn nhóm không có dấu phẩy.
+- **SK-072 (25/11):** cả tám khay `success_when: fill_no_limit`: đạt khi khay có đủ món đúng (bài 4 hai món, các bài khác ba món), không cần mỗi nhóm một món; món bẫy bị từ chối, không lên khay; bỏ `messages.full` chung (trước là "No more room! Tap one to take it off." · "Hết chỗ rồi! Em chạm vào để bỏ ra nhé.") và mọi `messages.missing.*`; `has_limited` không mời bỏ ra. Cả tám `messages.start` đổi thành lời mời chọn đủ món, không nêu nhóm con. Bảng trên vẫn ghi nhóm để hoạ sĩ, dev biết món nào đúng. Bỏ đủ nhóm làm Chơi mất ý chính ở bài 3 (chim cánh cụt không còn bắt buộc, `all_birds_fly`) và bài 6 (ba kiểu ăn); mất một phần ở bài 1, 2, 4, 5, 7, 8. Chờ SK-071 (bước 1 thay khay bài 1).
 - Lệnh và lời nhắn đều ngắn, vì app tự đọc cho bé (Ghi chú cho dev từng bài; câu hỏi cho ios-dev ở ticket).
 
 ### Thẻ thưởng (bộ mới `set: animals`)
@@ -397,7 +398,7 @@ Cần ios-dev thêm khoá `collectible.set.animals` (đề xuất "Animal cards"
 - **Bài 4:** nòng nọc không xếp như một loài lưỡng cư riêng; nói "A tadpole is a baby frog." (ô Học "Baby frogs", q3, q4). Theo `[CẦN KIỂM]` của sườn.
 - **Bài 5:** không làm câu "con nào bị xếp sai nhóm lông vũ" (sườn có `[CẦN KIỂM]` về chim cánh cụt). Bộ phận cơ thể dạy qua việc nó giúp con vật làm (bay, bơi, nhảy, ăn), không dùng chữ "structure".
 - **Bài 6:** tên nhóm VI "ăn thực vật", không "ăn cỏ".
-- **Hoạt động Oak** (xếp hình vào vòng, đi sở thú, quan sát chim ngoài trời, cắt dán) thành phần Chơi `build_tray`. Oak dùng phân nhóm kéo thả; app Explorer chưa có `sort_into_groups` (GĐ 2), nên phần Chơi là "chọn đủ nhóm, tránh món bẫy".
+- **Hoạt động Oak** (xếp hình vào vòng, đi sở thú, quan sát chim ngoài trời, cắt dán) thành phần Chơi `build_tray`. Oak dùng phân nhóm kéo thả; app Explorer chưa có `sort_into_groups` (GĐ 2), nên phần Chơi là "chọn đủ nhóm, tránh món bẫy". Từ SK-072 (25/11) Explorer chỉ cần chọn đủ món đúng, không cần đủ nhóm; món bẫy bị từ chối.
 
 ### Đề xuất cho người khác (biên tập không sửa vùng này)
 

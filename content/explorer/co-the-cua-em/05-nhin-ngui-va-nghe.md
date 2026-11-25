@@ -187,7 +187,7 @@ term_keys: smell, sound, danger
 
 ## Chơi
 
-> Bé tìm ba dấu hiệu nguy hiểm, mỗi giác quan một dấu hiệu: đèn đỏ (nhìn), mùi khét (ngửi), còi xe cứu thương (nghe). Đạt khi đủ ba nhóm và không chọn món an toàn.
+> Bé tìm ba dấu hiệu nguy hiểm, mỗi giác quan một dấu hiệu: đèn đỏ (nhìn), mùi khét (ngửi), còi xe cứu thương (nghe). Đạt khi khay có đủ ba dấu hiệu nguy hiểm (`fill_no_limit`, SK-072); món an toàn bị từ chối, không lên khay.
 > Mỗi món bẫy cùng giác quan với một nhóm bắt buộc nhưng vô hại: bánh mì thơm cạnh bánh mì cháy, hoa nhài cạnh mùi khét, gà gáy cạnh còi, cầu vồng cạnh đèn đỏ. Bé phải nghĩ "có nguy hiểm không", không chọn theo giác quan. Sửa `senses_not_for_safety`.
 > Bảy món, cả kệ ảnh chụp.
 
@@ -198,22 +198,15 @@ version: 1
 prompt.en: Find three danger signs
 prompt.vi: Tìm ba dấu hiệu nguy hiểm
 capacity: 3
-success_when: all_required_and_no_limit
-messages.start.en: Find one to see, smell and hear.
-messages.start.vi: Em tìm một dấu hiệu nhìn thấy, một ngửi thấy, một nghe thấy nhé.
-messages.full.en: No more room! Tap one to take it off.
-messages.full.vi: Hết chỗ rồi! Em chạm vào để bỏ ra nhé.
+success_when: fill_no_limit
+messages.start.en: Which ones warn you of danger?
+messages.start.vi: Thứ nào báo cho em biết có nguy hiểm?
 messages.balanced.en: Well done! Now tell a grown-up.
 messages.balanced.vi: Giỏi lắm! Giờ em báo cho người lớn nhé.
 messages.has_limited.en: That one is safe, not a danger.
 messages.has_limited.vi: Thứ này an toàn, không nguy hiểm.
-messages.missing.tray_see.en: You still need a danger you see.
-messages.missing.tray_see.vi: Em còn thiếu một dấu hiệu nhìn thấy.
-messages.missing.tray_smell.en: You still need a danger you smell.
-messages.missing.tray_smell.vi: Em còn thiếu một dấu hiệu ngửi thấy.
-messages.missing.tray_hear.en: You still need a danger you hear.
-messages.missing.tray_hear.vi: Em còn thiếu một dấu hiệu nghe thấy.
 > Lời nhắn `has_limited` đúng với cả bốn món bẫy (bánh mì thơm, hoa nhài, gà gáy, cầu vồng đều an toàn). Lời `balanced` nhắc lại ý chính ba (báo người lớn).
+> SK-072: bỏ `messages.full`, `messages.missing.*`. `start` cũ "Find one to see, smell and hear." nêu ba nhóm, đã đổi. Kệ chỉ có ba món đúng (mỗi giác quan một món), nên khay đạt vẫn là đèn đỏ, mùi khét, còi xe cứu thương như trước; ý bài không mất.
 
 #### group tray_see
 label.en: See
@@ -608,6 +601,6 @@ image.alt.vi: Cái mũi
 
 - **Block và format:** Học `explore_groups` bốn nhóm + `word_list` (smell, sound, danger). Chơi `build_tray` ba chỗ, ba nhóm `required` (mỗi nhóm một món), một nhóm `limit` (bốn món), bảy món. Khởi động `single_choice` (w1, hai lựa chọn), `true_false` (w2 Đúng). Quiz `single_choice` (q1, q4, q5 ba lựa chọn; q3 hai lựa chọn), `true_false` (q2 Đúng, q6 Sai). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`senses_not_for_safety`). Không có `labels` ở câu `true_false`.
 - **Thứ tự trong file** (app xáo, SK-047): w1 đáp án chỗ một, q1 chỗ ba, q3 chỗ hai (trên hai), q4 chỗ một, q5 chỗ hai.
-- **Màn Chơi, ví dụ để kiểm:** Đèn đỏ, Mùi khét, Còi xe cứu thương → `balanced`; Đèn đỏ, Mùi khét, Gà gáy → `has_limited`; Đèn đỏ, Còi xe cứu thương, Bánh mì mới nướng → `has_limited`; Đèn đỏ, Mùi khét (hai món) → `missing.tray_hear`.
+- **Màn Chơi, ví dụ để kiểm (`fill_no_limit`, SK-072):** Đèn đỏ, Mùi khét, Còi xe cứu thương → `balanced`; Đèn đỏ, Mùi khét → `start`; kéo Gà gáy, Bánh mì mới nướng, Hoa nhài hay Cầu vồng vào khay → bị từ chối, đọc `has_limited`, khay không đổi.
 - **Khởi động trỏ bài khác:** w1 → `co-the-cua-em/nam-giac-quan-cua-em`, w2 → `co-the-cua-em/bo-phan-ben-ngoai-co-the` (bài 2 do biên tập viên khác viết song song; chạy `ids` cho bài 1 đến 4 trước bài này).
 - **Từ EN có thể ngoài Starters/Movers:** sense, senses, warn, danger, siren, ambulance, jasmine, lemongrass, rooster, crows, burnt, burning, smoke, grown-up, elbow, crossroads, cart, yummy, calm. Nghe thử giọng EN đọc "siren", "jasmine", "burnt bread"; VI "mùi khét", "còi xe cứu thương".

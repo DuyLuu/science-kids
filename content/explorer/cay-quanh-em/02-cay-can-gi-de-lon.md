@@ -192,7 +192,7 @@ term_keys: water, light
 
 ## Chơi
 
-> Bé nhìn ba cây và nói cây nào cần gì: một cây khoẻ (chậu cây bên cửa sổ hoặc hàng rau non), một cây thiếu nước (cỏ khô mùa khô), một cây thiếu ánh sáng (giá đỗ). Đạt khi đủ ba nhóm và không chọn vật không còn sống.
+> Bé nhìn ba cây và nói cây nào cần gì: một cây khoẻ (chậu cây bên cửa sổ hoặc hàng rau non), một cây thiếu nước (cỏ khô mùa khô), một cây thiếu ánh sáng (giá đỗ). Đạt khi khay có đủ ba cây đang sống, không cần mỗi nhóm một cây (`fill_no_limit`, SK-072); món bẫy bị từ chối, không lên khay.
 > Món bẫy: cành cây khô (trông như một phần của cây, nhưng đã chết, không lớn được nữa) và ô tô đồ chơi. Kệ sáu món, toàn ảnh chụp. Nhãn nhóm "No water", "No light" trùng nhãn ô Học (một ý một nhãn).
 > Sửa 18/11 (SK-051 quyết định 12): bỏ món chậu cây rũ lá (`tray_wilted`, hình vẽ duy nhất trên kệ, lại là món đúng); thay bằng ảnh chụp cỏ khô mùa khô (`tray_dry_grass`) bé đã gặp ở *Nơi sống trên Trái Đất* bài *Đồng cỏ xavan*. Cỏ khô vàng vì thiếu mưa (thiếu nước), khác cành khô đã chết ở nhóm bẫy: cỏ vẫn sống, có mưa lại xanh.
 > [CẦN KIỂM] Cỏ xavan mùa khô vàng úa nhưng gốc vẫn sống, mùa mưa xanh lại (để xếp vào "No water", không vào "Not alive").
@@ -201,25 +201,19 @@ term_keys: water, light
 id: 3785a998-2f8c-452e-af58-00fd23c87e49
 type: build_tray
 version: 1
-prompt.en: Find a healthy, dry and pale plant
-prompt.vi: Tìm một cây khoẻ, một cây khô héo, một cây vàng nhợt
+prompt.en: Find the living plants
+prompt.vi: Tìm những cây đang sống
 capacity: 3
-success_when: all_required_and_no_limit
-messages.start.en: Look at the leaves of each plant.
-messages.start.vi: Em nhìn lá của từng cây nhé.
-messages.full.en: No more room! Tap one to take it off.
-messages.full.vi: Hết chỗ rồi! Em chạm vào để bỏ ra nhé.
-messages.balanced.en: Great! You can see what plants need.
-messages.balanced.vi: Tuyệt! Em nhìn ra được cây cần gì rồi.
+success_when: fill_no_limit
+messages.start.en: Pick three plants that are alive.
+messages.start.vi: Em chọn ba cây đang sống nhé.
+messages.balanced.en: Great! Living plants need water and light.
+messages.balanced.vi: Tuyệt! Cây đang sống cần nước và ánh sáng.
 messages.has_limited.en: That one is not alive.
 messages.has_limited.vi: Món này không phải vật sống.
-messages.missing.tray_healthy.en: You still need a healthy plant.
-messages.missing.tray_healthy.vi: Em còn thiếu một cây khoẻ mạnh.
-messages.missing.tray_no_water.en: You still need a plant with no water.
-messages.missing.tray_no_water.vi: Em còn thiếu một cây thiếu nước.
-messages.missing.tray_no_light.en: You still need a plant with no light.
-messages.missing.tray_no_light.vi: Em còn thiếu một cây thiếu ánh sáng.
 > Lời nhắn `has_limited` đúng với cả hai món bẫy (cành khô đã chết; ô tô chưa từng sống).
+> SK-072: bỏ `messages.full`, `messages.missing.*`. `prompt` cũ "Find a healthy, dry and pale plant" · "Tìm một cây khoẻ, một cây khô héo, một cây vàng nhợt" nêu ba nhóm, sai khi bé chọn hai cây khoẻ, nên đổi; `start` cũ "Look at the leaves of each plant." chỉ có ích khi phải chia nhóm, đổi thành lời mời; `balanced` cũ "You can see what plants need." đổi vì khay có thể chỉ có cây khoẻ.
+> **SK-072, Chơi mất ý chính:** bỏ "đủ nhóm" thì khay không còn đòi một cây thiếu nước, một cây thiếu ánh sáng (ý chính hai, ba). Khay chỉ còn ý "cây đang sống; cành khô, ô tô thì không". Dấu hiệu thiếu nước, thiếu ánh sáng vẫn có ở Học và Quiz. Chờ SK-071 (xếp vào giỏ).
 
 #### group tray_healthy
 label.en: Healthy
@@ -246,12 +240,13 @@ color: do_son
 role: limit
 
 #### item tray_dry_grass
-label.en: Dry grass
-label.vi: Cỏ khô
+label.en: Thirsty grass
+label.vi: Cỏ thiếu nước
 group: tray_no_water
 image.brief: Dùng lại hình `explore_dry` ở bài `noi-song-tren-trai-dat/dong-co-xavan`. Từ khoá tìm ảnh (EN): savanna dry season
 image.alt.en: Yellow grass in the dry season
 image.alt.vi: Cỏ vàng mùa khô
+> Sửa theo tester SK-072 (25/11, góp ý 7): nhãn cũ "Dry grass" · "Cỏ khô" đứng cạnh món bẫy "Dry stick" · "Cành khô" (không phải vật sống), nên bé năm tới bảy tuổi khó hiểu vì sao "khô" bên này sống, bên kia không; "cỏ khô" trong tiếng Việt còn hay chỉ cỏ phơi khô cho trâu ăn, tức là đã chết. Nhãn mới nói thẳng cỏ đang sống nhưng thiếu nước, trùng ý nhóm "Thiếu nước" và ý chính hai của bài. Không đổi key, nhóm, ảnh, `alt`; `prompt`, `start`, `balanced`, `has_limited` giữ nguyên. Sinh lại hai clip nhãn món (nếu nhãn món có clip).
 
 #### item tray_stick
 label.en: Dry stick
@@ -595,7 +590,7 @@ image.alt.vi: Giá đỗ trắng
 
 - **Block và format:** Học `explore_groups` bốn nhóm + `word_list` (water, light). Chơi `build_tray` ba chỗ, ba nhóm `required`, một nhóm `limit`, sáu món. Khởi động `true_false` (w1 Đúng), `single_choice` (w2, hai lựa chọn). Quiz `single_choice` (q1, q5 ba lựa chọn; q3 hai lựa chọn), `true_false` (q2 Sai, q6 Sai), `order_sequence` (q4). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`more_water_is_better`). Không có `labels` ở câu `true_false`.
 - **`order_sequence` q4:** thứ tự đúng `q4_fresh`, `q4_drooping`, `q4_dry`.
-- **Màn Chơi, ví dụ để kiểm:** Chậu cây xanh, Cỏ khô, Giá đỗ → `balanced`; Hàng rau non, Cỏ khô, Giá đỗ → `balanced`; Chậu cây xanh, Hàng rau non, Giá đỗ → `missing.tray_no_water`; Cành khô, Cỏ khô, Giá đỗ → `has_limited`.
+- **Màn Chơi, ví dụ để kiểm (`fill_no_limit`, SK-072):** Chậu cây xanh, Cỏ thiếu nước, Giá đỗ → `balanced`; Chậu cây xanh, Hàng rau non, Giá đỗ → `balanced` (không cần đủ nhóm); Cỏ thiếu nước, Giá đỗ → `start`; kéo Cành khô hay Ô tô đồ chơi vào khay → bị từ chối, đọc `has_limited`, khay không đổi.
 - **Key đổi 18/11:** món kệ `tray_wilted` → `tray_dry_grass`; lựa chọn q5 `q5_grass` → `q5_sprouts`.
 - **Đổi 18/11 lượt 2 (không đổi key):** hình câu q2 dùng lại `explore_needs` (trước là `explore_dark`); q5 đổi `prompt`, `hint`.
 - **Khởi động trỏ:** w1 → `sinh-vat-song-o-dau/noi-song-cua-cay` (đã có id), w2 → `cay-quanh-em/cay-moc-len-tu-hat` (bài 1 phải có id trước).

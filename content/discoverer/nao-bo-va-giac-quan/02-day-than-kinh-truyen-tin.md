@@ -246,8 +246,9 @@ messages.full.vi: Hết chỗ rồi! Em chạm vào để bỏ ra nhé.
 messages.balanced.en: Great! Skin feels it, nerves carry it, the brain gets it.
 messages.balanced.vi: Tuyệt! Da cảm thấy, dây thần kinh mang tin, bộ não nhận tin.
 > Lời nhắn khi đạt đúng với mọi cảnh đạt: chọn đầu ngón tay thay da cánh tay, hay tuỷ sống thay dây thần kinh, câu vẫn đúng (đầu ngón tay cũng là da; tuỷ sống cũng là dây thần kinh).
-messages.has_limited.en: That does not carry nerve messages. Tap it to take it off.
-messages.has_limited.vi: Cái đó không mang tin của dây thần kinh. Em chạm vào để bỏ ra nhé.
+messages.has_limited.en: That does not carry nerve messages.
+messages.has_limited.vi: Cái đó không mang tin của dây thần kinh.
+> SK-072 (25/11): bỏ vế "Tap it to take it off." · "Em chạm vào để bỏ ra nhé." Món sai giờ không vào khay, nên không có gì để bỏ ra. Sinh lại hai clip.
 messages.missing.tray_feel.en: You still need a part that feels it.
 messages.missing.tray_feel.vi: Em còn thiếu chỗ cảm thấy.
 messages.missing.tray_carry.en: You still need something that carries the message.

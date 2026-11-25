@@ -179,7 +179,7 @@ term_keys: moon, full_moon
 
 ## Chơi
 
-> Bé chọn trăng tròn và trăng lưỡi liềm. Món bẫy là đồ ở gần mình có hình giống trăng: đèn lồng tròn (như trăng tròn), quả chuối (cong như trăng lưỡi liềm). Đạt khi đủ hai nhóm và không chọn món bẫy.
+> Bé chọn trăng tròn và trăng lưỡi liềm. Món bẫy là đồ ở gần mình có hình giống trăng: đèn lồng tròn (như trăng tròn), quả chuối (cong như trăng lưỡi liềm). Đạt khi khay có đủ ba món đúng (`fill_no_limit`, SK-072); món bẫy bị từ chối, không lên khay.
 > Kệ sáu món, toàn ảnh chụp (SK-059: hai cột).
 
 ### tray
@@ -189,20 +189,15 @@ version: 1
 prompt.en: Find round and thin Moons
 prompt.vi: Tìm trăng tròn và trăng lưỡi liềm
 capacity: 3
-success_when: all_required_and_no_limit
-messages.start.en: Pick a round Moon and a thin Moon.
-messages.start.vi: Em chọn một vầng trăng tròn và một vầng trăng lưỡi liềm nhé.
-messages.full.en: No more room! Tap one to take it off.
-messages.full.vi: Hết chỗ rồi! Em chạm vào để bỏ ra nhé.
+success_when: fill_no_limit
+messages.start.en: Pick three Moons in the sky.
+messages.start.vi: Em chọn ba vầng trăng trên trời nhé.
 messages.balanced.en: Great! The Moon has many shapes.
 messages.balanced.vi: Tuyệt! Trăng có nhiều hình dạng.
 messages.has_limited.en: That one is near us, not up high.
 messages.has_limited.vi: Cái này ở gần mình, không ở tít trên cao.
-messages.missing.tray_round.en: You still need a round Moon.
-messages.missing.tray_round.vi: Em còn thiếu một vầng trăng tròn.
-messages.missing.tray_thin.en: You still need a thin Moon.
-messages.missing.tray_thin.vi: Em còn thiếu một vầng trăng lưỡi liềm.
 > Lời nhắn `has_limited` đúng với cả hai món bẫy (đèn lồng, quả chuối). Nhãn "Near us" · "Ở gần mình" dùng lại ở bài 5 và ô Học bài 6 (một ý một nhãn).
+> SK-072: bỏ `messages.full`, `messages.missing.*`. Câu `start` cũ mời chọn hai món (một trăng tròn, một trăng lưỡi liềm), nay khay cần ba món nên đổi. Kệ có hai trăng tròn, hai trăng lưỡi liềm: ba món đúng nào cũng có cả hai hình, nên `balanced` vẫn đúng.
 
 #### group tray_round
 label.en: Round Moon
@@ -554,7 +549,7 @@ image.alt.vi: Vầng trăng vàng lớn sau những chiếc đèn lồng
 ## Ghi chú cho dev
 
 - **Block và format:** Học `explore_groups` bốn nhóm + `word_list` (moon, full_moon). Chơi `build_tray` ba chỗ, hai nhóm `required`, một nhóm `limit`, sáu món. Khởi động `true_false` (w1 Đúng, w2 Sai). Quiz `single_choice` (q1, q5; ba lựa chọn), `true_false` (q2 Đúng, q3 Đúng, q6 Sai), `order_sequence` (q4, ba thẻ). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`moon_only_at_night`).
-- **Màn Chơi, ví dụ để kiểm:** Trăng tròn, Trăng lưỡi liềm → `balanced`; Trăng trên mái nhà, Trăng trên rặng cây → `balanced`; Trăng tròn, Trăng trên mái nhà → `missing.tray_thin`; Đèn lồng tròn, Trăng lưỡi liềm, Trăng tròn → `has_limited`; Quả chuối, Trăng tròn → `has_limited`.
+- **Màn Chơi, ví dụ để kiểm (`fill_no_limit`, SK-072):** Trăng tròn, Trăng trên mái nhà, Trăng lưỡi liềm → `balanced`; Trăng tròn, Trăng lưỡi liềm, Trăng trên rặng cây → `balanced`; Trăng tròn, Trăng lưỡi liềm → `start` (khay ba chỗ); kéo Đèn lồng tròn hay Quả chuối vào khay → bị từ chối, đọc `has_limited`, khay không đổi.
 - **Khởi động trỏ:** w1 → bài 3, w2 → bài 1 của chủ đề này.
 - **Thẻ thưởng:** `mid_autumn_moon_card`, `rare`.
 - **Từ EN có thể ngoài Starters/Movers:** crescent, Mid-Autumn, mooncakes, lantern, pale, patches, curved, palms. Nghe thử giọng EN đọc "Mid-Autumn", "crescent"; giọng VI đọc "vành vạnh", "lưỡi liềm", "bánh trung thu".

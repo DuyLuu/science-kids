@@ -139,7 +139,7 @@ note: Theo sườn bài 7 (Oak: con vật nhỏ nào cũng cần cùng điều k
 
 - **Khởi động:** hai hoặc ba câu, DOK 1, chỉ `single_choice` hai lựa chọn và `true_false`. Mọi câu có hình ở câu hỏi; mọi lựa chọn có hình.
 - **Học:** một `explore_groups` ba ô (bài 3) hoặc bốn ô, `prompt` "Tap each picture" · "Chạm từng hình"; một `word_list` hai từ `core`. Không `sentence_card`.
-- **Chơi:** một `build_tray`, kệ bảy hoặc tám món, mỗi món một ảnh. Bài 1, 3 hai chỗ (hai nhóm bắt buộc); các bài khác ba chỗ. Nhóm `limit` luôn màu `do_son`, và `do_son` không dùng cho nhóm bắt buộc nào (rà chữ tester SK-041 13/11 N1).
+- **Chơi:** một `build_tray`, `success_when: fill_no_limit` (SK-072, xem đoạn cuối mục Phần Chơi), kệ bảy hoặc tám món, mỗi món một ảnh. Bài 1, 3 hai chỗ (hai nhóm bắt buộc); các bài khác ba chỗ. Nhóm `limit` luôn màu `do_son`, và `do_son` không dùng cho nhóm bắt buộc nào (rà chữ tester SK-041 13/11 N1).
 - **Quiz:** sáu câu, DOK 1·1·1·2·2·2 (Explorer 3·3·0). Bài 1, 4, 7 hai format (`single_choice`, `true_false`); bài 2, 3, 5, 6 ba format (thêm `order_sequence` ba thẻ).
 - **Phản hồi (SK-044):** mọi lựa chọn sai có `feedback.en/.vi` (một câu, tối đa tám từ, nói về chính vật bé chọn, không nói đáp án); `true_false` có `feedback_true` (đáp án Sai) hoặc `feedback_false` (đáp án Đúng); `explanation_correct` luôn có thêm một ý. Câu `true_false` không dùng câu phủ định, không dùng "never" · "chưa từng" trong câu hỏi.
 - **Từ vựng:** bốn hoặc năm từ, hai đến ba từ `core` (vào `word_list`), còn lại `extra`.
@@ -311,15 +311,16 @@ Thứ tự đúng của các câu `order_sequence` (để tra, không liên quan
 | Bài | Lệnh | Nhóm bắt buộc (món) | Nhóm `limit` (món bẫy) |
 | --- | --- | --- | --- |
 | 1 | "Pick two living things" · "Chọn hai vật sống" | Con vật (gà mái, ếch); Cây (cây non, hoa sen) | Vật không sống: khủng long đồ chơi (giống con vật), bình tưới cây (đi cùng cây), ô tô đồ chơi |
-| 2 | "Pick three animals that move differently" · "Chọn ba con vật di chuyển khác nhau" | Biết đi (mèo, chó); Biết bơi (cá chép); Biết bay (chim sẻ, cò) | Không phải vật sống: ô tô đồ chơi (chạy), bóng bay (bay lên), khủng long đồ chơi |
-| 3 | "Pick one alive and one dead" · "Chọn một vật đang sống và một vật đã chết" | Đang sống (ốc sên, cây non); Đã chết (lá khô, cành khô) | Chưa từng sống: hòn đá, chai nhựa, bi thuỷ tinh |
+| 2 | "Pick three animals that move" · "Chọn ba con vật biết di chuyển" (SK-072; trước: "Pick three animals that move differently" · "Chọn ba con vật di chuyển khác nhau") | Biết đi (mèo, chó); Biết bơi (cá chép); Biết bay (chim sẻ, cò) | Không phải vật sống: ô tô đồ chơi (chạy), bóng bay (bay lên), khủng long đồ chơi |
+| 3 | "Pick two that are or were alive" · "Chọn hai vật đang sống hoặc đã từng sống" (SK-072; trước: "Pick one alive and one dead" · "Chọn một vật đang sống và một vật đã chết") | Đang sống (ốc sên, cây non); Đã chết (lá khô, cành khô) | Chưa từng sống: hòn đá, chai nhựa, bi thuỷ tinh |
 | 4 | "Pick three animals from the pond" · "Chọn ba con vật sống ở ao" | Cá (cá rô đồng, cá chép); Lưỡng cư (ếch); Côn trùng (chuồn chuồn) | Không sống ở ao: sao biển (dưới nước, nhưng nước mặn), cá heo (bơi), voọc |
 | 5 | "Pick three plants that grow in water" · "Chọn ba cây mọc ở chỗ ngập nước" | Ao (hoa sen, bèo tây); Ruộng lúa (cây lúa); Bùn nước mặn (cây đước) | Không mọc trong nước: xương rồng, dương xỉ (thích ẩm), tre |
 | 6 | "Pick three tiny animals" · "Chọn ba con vật nhỏ xíu" | Sáu chân (kiến, dế); Tám chân (nhện); Không có chân (giun đất) | Quá to: trâu, voi, voọc |
 | 7 | "Pick three ways to help tiny animals" · "Chọn ba cách giúp con vật nhỏ" | Chỗ trốn (đống cành khô, bó ống tre); Nước (đĩa nước); Hoa (luống hoa) | Gây hại: rác nhựa, đốt lá khô, thuốc sâu |
 
 - Mỗi món bẫy giống một nhóm bắt buộc (cùng dáng, cùng chỗ, cùng cách cử động), để bé phải nghĩ theo ý của bài.
-- Nhãn `limit` gọi tên loại; bài 1, 2, 4, 5 dạng "Not …" · "Không …"; bài 3 "Never alive", bài 6 "Too big", bài 7 "Harmful" (dạng "Not …" ở ba bài này sẽ sai nghĩa hoặc thành phủ định hai lần; cách của bài 7, 8 chủ đề trước). Nhãn nhóm không có dấu phẩy. `messages.full` chung: "No more room! Tap one to take it off." · "Hết chỗ rồi! Em chạm vào để bỏ ra nhé.".
+- Nhãn `limit` gọi tên loại; bài 1, 2, 4, 5 dạng "Not …" · "Không …"; bài 3 "Never alive", bài 6 "Too big", bài 7 "Harmful" (dạng "Not …" ở ba bài này sẽ sai nghĩa hoặc thành phủ định hai lần; cách của bài 7, 8 chủ đề trước). Nhãn nhóm không có dấu phẩy. Từ SK-072 (25/11) không viết `messages.full`, `messages.missing.*` (trước: `messages.full` chung "No more room! Tap one to take it off." · "Hết chỗ rồi! Em chạm vào để bỏ ra nhé.").
+- **SK-072 (25/11), luật `fill_no_limit`:** mọi khay `success_when: fill_no_limit`: đạt khi đủ hai (bài 1, 3) hoặc ba món đúng, không cần mỗi nhóm một món; món nhóm `limit` không vào khay, app đọc `has_limited`. Nhóm bắt buộc ở bảng trên nay chỉ để chia kệ (và cho SK-071). `messages.start` mời chọn đủ món, không nêu tên nhóm; `prompt`, `balanced` đúng cả khi các món cùng một nhóm. Bài mất một phần ý khi bỏ "đủ nhóm": bài 1 (có thể không chọn cây; `plants_not_alive`), bài 2 (đi, bơi, bay), bài 3 (có thể không chọn vật đã chết). Bài 4, 5, 6, 7 giữ ý chính. Bài 2 đổi cả `has_limited` thành "Things can move, but they are not alive." · "Đồ vật có thể cử động, nhưng không phải vật sống." (câu cũ "That one moves…" sai với khủng long đồ chơi).
 - Bài 2 có cấu trúc ba nhóm đi, bơi, bay giống bài 1 chủ đề trước; ý khác (món bẫy là đồ vật biết cử động). Bài 6 có nhóm theo số chân giống bài 7 chủ đề trước; ý khác (con vật nhỏ không phải con nào cũng là côn trùng).
 
 ### Thẻ thưởng (bộ mới `set: living_things`)

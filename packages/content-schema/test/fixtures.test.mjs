@@ -31,6 +31,16 @@ test("fixtures/invalid covers every case named in SK-001", () => {
   for (const name of required) assert.ok(TABLE.some((row) => row.file === `fixtures/invalid/${name}.json`), name);
 });
 
+test("fixtures/invalid + variants cover SK-072 (success_when enum, full/missing by rule)", () => {
+  for (const name of ["tray-success-when-unknown", "tray-required-rule-no-missing", "tray-required-rule-no-full"]) {
+    assert.ok(TABLE.some((row) => row.file === `fixtures/invalid/${name}.json`), name);
+  }
+  const variant = readJson("fixtures/variants/tray-fill-no-limit.json").play;
+  assert.equal(variant.success_when, "fill_no_limit");
+  assert.equal(variant.messages.full, undefined);
+  assert.equal(variant.messages.missing, undefined);
+});
+
 for (const row of TABLE) {
   test(`${row.file}: ${row.description} -> ${row.pointer} (${row.stage})`, () => {
     const report = validateDocuments([...row.context.map(load), load(row.file)]);

@@ -306,8 +306,9 @@ messages.full.en: No more room! Tap one to take it off.
 messages.full.vi: Hết chỗ rồi! Em chạm vào để bỏ ra nhé.
 messages.balanced.en: Great! You found both kinds of eclipse.
 messages.balanced.vi: Tuyệt! Em đã tìm đủ nhật thực và nguyệt thực.
-messages.has_limited.en: That is not an eclipse. Tap it to take it off.
-messages.has_limited.vi: Đó không phải nhật thực hay nguyệt thực. Em chạm vào để bỏ ra nhé.
+messages.has_limited.en: That is not an eclipse.
+messages.has_limited.vi: Đó không phải nhật thực hay nguyệt thực.
+> SK-072 (25/11): bỏ vế "Tap it to take it off." · "Em chạm vào để bỏ ra nhé." Món sai giờ không vào khay, nên không có gì để bỏ ra. Sinh lại hai clip.
 messages.missing.tray_solar_group.en: You still need the Moon hiding the Sun.
 messages.missing.tray_solar_group.vi: Em còn thiếu hình Mặt Trăng che Mặt Trời.
 messages.missing.tray_lunar_group.en: You still need Earth's shadow on the Moon.

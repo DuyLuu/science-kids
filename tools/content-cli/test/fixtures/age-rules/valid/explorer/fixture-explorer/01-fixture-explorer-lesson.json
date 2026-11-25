@@ -182,10 +182,6 @@
         "en": "Pick one.",
         "vi": "Chọn một nhé."
       },
-      "full": {
-        "en": "The tray is full.",
-        "vi": "Khay đầy rồi."
-      },
       "balanced": {
         "en": "Well done.",
         "vi": "Giỏi lắm."
@@ -193,15 +189,9 @@
       "has_limited": {
         "en": "Try again.",
         "vi": "Thử lại nhé."
-      },
-      "missing": {
-        "tray_animal": {
-          "en": "Add an animal.",
-          "vi": "Thêm một con vật."
-        }
       }
     },
-    "success_when": "all_required_and_no_limit"
+    "success_when": "fill_no_limit"
   },
   "quiz": [
     {

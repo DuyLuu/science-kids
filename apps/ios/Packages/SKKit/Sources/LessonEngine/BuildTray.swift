@@ -39,15 +39,37 @@ public struct TrayRules: Hashable, Sendable {
         }
     }
 
+    /// `success_when` of the block (SK-072): when the tray is done.
+    public enum SuccessRule: Hashable, Sendable {
+        /// Discoverer: one item of each `required` group, no `limit` item.
+        case allRequiredAndNoLimit
+        /// Explorer: `capacity` items, none of a `limit` group; the groups do not matter.
+        case fillNoLimit
+
+        /// The schema's name; an unknown name counts as `all_required_and_no_limit`, the stricter rule.
+        public init(_ name: String) {
+            self = name == "fill_no_limit" ? .fillNoLimit : .allRequiredAndNoLimit
+        }
+
+        public var code: String {
+            switch self {
+            case .allRequiredAndNoLimit: "all_required_and_no_limit"
+            case .fillNoLimit: "fill_no_limit"
+            }
+        }
+    }
+
     public var capacity: Int
     /// In the block's order: `missing` and the missing message follow it (Duy, 29/10).
     public var groups: [Group]
     public var items: [Item]
+    public var successWhen: SuccessRule
 
-    public init(capacity: Int, groups: [Group], items: [Item]) {
+    public init(capacity: Int, groups: [Group], items: [Item], successWhen: SuccessRule = .allRequiredAndNoLimit) {
         self.capacity = capacity
         self.groups = groups
         self.items = items
+        self.successWhen = successWhen
     }
 }
 
@@ -76,20 +98,28 @@ public enum TrayMessage: Hashable, Sendable {
 public struct TrayState: Hashable, Sendable {
     /// Item keys in the order they were put on the tray.
     public var tray: [String]
-    /// The last tap tried to add an item to a tray already at `capacity` (the tray did not change).
-    /// A short-lived flag: the next tap that changes the tray turns it off (T1).
+    /// The last tap tried to add a new item (not of a `limit` group) to a tray already at
+    /// `capacity` (the tray did not change). About the last tap only: never true with `refused`.
     public var full: Bool
-    /// Required groups with no item on the tray, in `groups` order.
+    /// The last tap tried to add a new item of a `limit` group: refused, the tray did not change
+    /// (SK-072). About the last tap only: never true with `full`.
+    public var refused: Bool
+    /// Required groups with no item on the tray, in `groups` order; always empty with
+    /// `fill_no_limit`.
     public var missing: [String]
-    /// An item of a `limit` group is on the tray.
+    /// An item of a `limit` group is on the tray (only from the starting tray since SK-072).
     public var hasLimited: Bool
-    /// `success_when = all_required_and_no_limit`.
+    /// The block's `success_when` holds.
     public var success: Bool
     public var message: TrayMessage
 
-    public init(tray: [String], full: Bool, missing: [String], hasLimited: Bool, success: Bool, message: TrayMessage) {
+    public init(
+        tray: [String], full: Bool, refused: Bool = false, missing: [String], hasLimited: Bool, success: Bool,
+        message: TrayMessage
+    ) {
         self.tray = tray
         self.full = full
+        self.refused = refused
         self.missing = missing
         self.hasLimited = hasLimited
         self.success = success
@@ -107,44 +137,68 @@ public enum TrayError: String, Error, Hashable, Sendable, CaseIterable {
     public var code: String { rawValue }
 }
 
-/// The meal tray of `build_tray` (SK-012, vector `build-tray`; Duy 29/10).
+/// The meal tray of `build_tray` (SK-012, vector `build-tray`; Duy 29/10; SK-072).
 ///
-/// Each tap: an item already on the tray comes off; a new item goes on at the end while there is
-/// room; a new item on a tray at `capacity` changes nothing and raises `full`. Any tap that
-/// changes the tray lowers `full`. With no taps the tray is only evaluated.
+/// Each tap: an item already on the tray comes off (a `limit` one from the starting tray too); a
+/// new item of a `limit` group is refused, before any room check (`refused`, the tray does not
+/// change); a new item on a tray at `capacity` changes nothing and raises `full`; any other new
+/// item goes on at the end. `refused` and `full` describe the last tap only: a tap that changes
+/// the tray lowers both. With no taps the tray is only evaluated.
 ///
-/// Message, first that applies: `balanced` when the tray succeeds (even right after a refused
-/// tap, `full` stays true), `full`, `has_limited`, `start` on an empty tray, then
-/// `missing.<first missing group in groups order>`. The order of groups comes from the block,
-/// never from code.
+/// Success follows `successWhen`: `all_required_and_no_limit` (one item of each required group,
+/// no limit item) or `fill_no_limit` (`capacity` items, no limit item; `missing` stays empty).
+///
+/// Message, first that applies: `balanced` when the tray succeeds (even right after a refused or
+/// a full tap), `has_limited` after a refused tap, `full`, `has_limited` while a limit item is on
+/// the tray, `start` on an empty tray, then `missing.<first missing group in groups order>`
+/// (`start` with `fill_no_limit`). The order of groups comes from the block, never from code.
 public func buildTray(block: TrayRules, tray: [String], taps: [String]) -> Result<TrayState, TrayError> {
     var groupOf: [String: String] = [:]
     for item in block.items { groupOf[item.key] = item.group }
     guard (tray + taps).allSatisfy({ groupOf[$0] != nil }) else { return .failure(.unknownItem) }
     guard Set(tray).count == tray.count, tray.count <= block.capacity else { return .failure(.invalidTray) }
+    let limitGroups = Set(block.groups.filter { $0.role == .limit }.map(\.key))
+    func isLimit(_ key: String) -> Bool { groupOf[key].map(limitGroups.contains) ?? false }
 
     var current = tray
     var full = false
+    var refused = false
     for key in taps {
         if let index = current.firstIndex(of: key) {
             current.remove(at: index)
             full = false
+            refused = false
+        } else if isLimit(key) {
+            refused = true
+            full = false
         } else if current.count >= block.capacity {
             full = true
+            refused = false
         } else {
             current.append(key)
             full = false
+            refused = false
         }
     }
 
     let present = Set(current.compactMap { groupOf[$0] })
-    let missing = block.groups.filter { $0.role == .required && !present.contains($0.key) }.map(\.key)
-    let hasLimited = block.groups.contains { $0.role == .limit && present.contains($0.key) }
-    let success = missing.isEmpty && !hasLimited
+    let hasLimited = !present.isDisjoint(with: limitGroups)
+    let missing: [String]
+    let success: Bool
+    switch block.successWhen {
+    case .allRequiredAndNoLimit:
+        missing = block.groups.filter { $0.role == .required && !present.contains($0.key) }.map(\.key)
+        success = missing.isEmpty && !hasLimited
+    case .fillNoLimit:
+        missing = []
+        success = current.count == block.capacity && !hasLimited
+    }
 
     let message: TrayMessage
     if success {
         message = .balanced
+    } else if refused {
+        message = .hasLimited
     } else if full {
         message = .full
     } else if hasLimited {
@@ -154,10 +208,12 @@ public func buildTray(block: TrayRules, tray: [String], taps: [String]) -> Resul
     } else if let first = missing.first {
         message = .missing(group: first)
     } else {
-        // Not reachable: not success, no limit item, not empty means a required group is missing.
+        // `fill_no_limit` not yet full; with `all_required_and_no_limit` not reachable (not
+        // success, no limit item, not empty means a required group is missing).
         message = .start
     }
     return .success(TrayState(
-        tray: current, full: full, missing: missing, hasLimited: hasLimited, success: success, message: message
+        tray: current, full: full, refused: refused, missing: missing, hasLimited: hasLimited, success: success,
+        message: message
     ))
 }

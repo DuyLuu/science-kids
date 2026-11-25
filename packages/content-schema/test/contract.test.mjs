@@ -30,7 +30,7 @@ const CONTRACT = {
   BuildTray: `${BLOCK_BASE} prompt capacity groups items messages success_when`,
   TrayGroup: "key label color role",
   TrayItem: "key label group image?",
-  TrayMessages: "start full balanced has_limited missing",
+  TrayMessages: "start full? balanced has_limited missing?",
   QuizBase: QUIZ_BASE,
   ChoiceOption: "key label image? correct feedback?",
   SingleChoice: `${QUIZ_BASE} options`,
@@ -63,6 +63,7 @@ const ENUMS = {
   "Topic.strand": ["plants_animals", "living_environment", "humans_health", "materials", "energy_forces", "earth_sky"],
   "Lesson.stage": ["opener", "core", "apply", "review"],
   "TrayGroup.role": ["required", "limit", "neutral"],
+  "BuildTray.success_when": ["all_required_and_no_limit", "fill_no_limit"],
   "VocabTerm.tier": ["core", "extra"],
   "Collectible.rarity": ["common", "rare"],
 };

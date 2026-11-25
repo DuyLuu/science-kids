@@ -64,6 +64,7 @@ Bé chơi trọn bài 1 trên simulator iPhone theo đúng 6 màn của canvas. 
    - **T3 · Thứ tự nhắc nhóm thiếu theo canvas: đạm → rau và quả → bột đường.** Luật engine giữ nguyên "theo thứ tự `groups`" (nội dung là dữ liệu, không khoá thứ tự trong code). Phiên chính đã đảo `groups` của bài 1 thành `tray_protein`, `tray_veg`, `tray_carb`, `tray_sweet` ở cả `content/discoverer/an-uong-lanh-manh/01-thuc-an-cho-ta-nhung-gi.md` và fixture. Hệ quả: hàng nhãn nhóm trên màn Chơi (vẽ theo `groups`) đọc Đạm · Rau và quả · Bột đường, khác canvas (Bột đường · Đạm · Rau & quả); designer sửa canvas cho khớp khi rảnh.
    - **T1 · "Mâm đầy rồi" chỉ hiện khi bé chạm thêm món lúc mâm đã đủ `capacity`** (như canvas, giữ nguyên vector).
    - **T2 · Mâm đạt thì "Tuyệt!" thắng.** Thứ tự ưu tiên mới: `balanced` (khi `success`) > `full` > `has_limited` > `start` (mâm trống) > `missing.<nhóm>`. Khác canvas dòng 251–257 ở chỗ `full` không còn che `balanced`.
+   - *(25/11, [SK-072](SK-072-play-tray-refuse-wrong-fade-zoom.md), theo góp ý Duy)* T1, T2 giữ. Thêm: món mới thuộc nhóm `limit` bị từ chối, không lên khay (cờ `refused`, lời `has_limited`), xét trước khi xét chỗ. Thứ tự lời nhắn thành `balanced` > `has_limited` (vừa bị từ chối) > `full` > `has_limited` (khay có món `limit`) > `start` > `missing.<nhóm>`. `success_when` có thêm `fill_no_limit` cho Explorer.
 
 **Câu hỏi còn mở**
 - ~~Thứ tự ưu tiên lời nhắn khi mâm vừa đầy vừa có đồ ngọt~~ Đã chốt, xem quyết định 3.

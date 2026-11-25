@@ -218,7 +218,7 @@ term_keys: herbivore, carnivore, omnivore
 
 ## Chơi
 
-> Bé chọn ba con vật: một con ăn thực vật, một con ăn thịt, một con ăn tạp. Đạt khi đủ ba nhóm và không chọn vật nào không sống.
+> Bé chọn ba con vật thật; kệ có con ăn thực vật, con ăn thịt, con ăn tạp. Đạt khi khay có đủ ba con vật, không cần mỗi kiểu ăn một con (`fill_no_limit`, SK-072); vật không sống bị từ chối, không lên khay.
 > Dùng ngay ba ô Học. Món bẫy giống một nhóm: tượng sư tử đá trông như con thú ăn thịt; cánh diều hình chim trông như con cò. Bé phải nghĩ "thứ này có sống, có ăn không" trước khi xếp.
 > Gà, vịt ăn tạp; cò, cá sấu ăn thịt; trâu, thỏ ăn thực vật. Kệ tám món, toàn ảnh chụp.
 
@@ -226,24 +226,19 @@ term_keys: herbivore, carnivore, omnivore
 id: adf6dfd5-df6b-4484-92da-c144f03e183b
 type: build_tray
 version: 1
-prompt.en: Pick three animals that eat differently
-prompt.vi: Chọn ba con vật ăn khác nhau
+prompt.en: Pick three real animals
+prompt.vi: Chọn ba con vật thật
 capacity: 3
-success_when: all_required_and_no_limit
-messages.start.en: Plants, meat, or both? Pick one each.
-messages.start.vi: Em chọn một con ăn thực vật, một con ăn thịt, một con ăn tạp nhé.
-messages.full.en: No more room! Tap one to take it off.
-messages.full.vi: Hết chỗ rồi! Em chạm vào để bỏ ra nhé.
+success_when: fill_no_limit
+messages.start.en: Pick three. What does each one eat?
+messages.start.vi: Em chọn ba con nhé. Mỗi con ăn gì nhỉ?
 messages.balanced.en: Great! Animals eat different foods.
 messages.balanced.vi: Tuyệt! Các con vật ăn những thức ăn khác nhau.
 messages.has_limited.en: That one is not alive. It does not eat.
 messages.has_limited.vi: Thứ này không phải vật sống. Nó không ăn.
-messages.missing.tray_plants.en: You still need a plant-eater.
-messages.missing.tray_plants.vi: Em còn thiếu một con ăn thực vật.
-messages.missing.tray_meat.en: You still need a meat-eater.
-messages.missing.tray_meat.vi: Em còn thiếu một con ăn thịt.
-messages.missing.tray_both.en: You still need one that eats both.
-messages.missing.tray_both.vi: Em còn thiếu một con ăn tạp.
+> Lời nhắn `has_limited` đúng với cả hai món bẫy (sư tử đá, cánh diều).
+> SK-072: bỏ `messages.full`, `messages.missing.*`. `prompt` cũ "Pick three animals that eat differently" · "Chọn ba con vật ăn khác nhau" và `start` cũ "Plants, meat, or both? Pick one each." đòi mỗi kiểu ăn một con, đã đổi. Kệ có hai con mỗi kiểu ăn, nên ba con đúng nào cũng có ít nhất hai kiểu: `balanced` vẫn đúng.
+> **SK-072, Chơi mất ý chính:** khay không còn là trò xếp ba kiểu ăn (ăn thực vật, ăn thịt, ăn tạp), là ý của cả bài. Bé chọn trâu, thỏ, gà mái vẫn đạt. Khay chỉ còn ý "con vật thật thì ăn; tượng, diều thì không"; câu `start` mới hỏi "mỗi con ăn gì" để bé vẫn nghĩ tới thức ăn. Chờ SK-071 (xếp vào giỏ).
 
 #### group tray_plants
 label.en: Plant-eater
@@ -666,6 +661,6 @@ image.alt.vi: Con trâu gặm cỏ
   - Khởi động: `true_false` (w1 Sai, ôn bài năm), `single_choice` (w2, hai lựa chọn, ôn bài ba), `true_false` (w3 Đúng, ôn bài hai và câu "Em nghĩ sao?" của bài một).
   - Quiz: `single_choice` (q1, q3, q4, q6), `true_false` (q2 Sai, q5 Đúng). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`all_animals_eat_same`).
 - **Vị trí đáp án đúng:** hết hiệu lực 15/11 (SK-047, app xáo lựa chọn và thẻ xếp thứ tự).
-- **Màn Chơi, ví dụ để kiểm:** Con trâu, Cá sấu, Con gà mái → `balanced`; Con thỏ, Con cò, Sư tử đá → `has_limited`; Con trâu, Con thỏ, Con vịt → `missing.tray_meat`.
+- **Màn Chơi, ví dụ để kiểm (`fill_no_limit`, SK-072):** Con trâu, Cá sấu, Con gà mái → `balanced`; Con trâu, Con thỏ, Con vịt → `balanced` (không cần đủ ba kiểu ăn); Con thỏ, Con cò → `start`; kéo Sư tử đá hay Cánh diều vào khay → bị từ chối, đọc `has_limited`, khay không đổi.
 - **"Em nghĩ sao?" quay lại:** w3 là câu hỏi lại của bài một. Nếu sau này app lưu câu trả lời "Em nghĩ sao?" (đề xuất schema v1.1 `think_first`), màn này có thể nhắc "Lúc đầu em nghĩ…" (đề xuất, chưa có trong schema; không thêm vào chữ cho bé trước khi có `think_first`).
 - **Từ EN có thể ngoài Starters/Movers:** herbivore, carnivore, omnivore, plant-eater, meat-eater, sugar cane, egret, worm, nibble (gợi ý q2).

@@ -190,7 +190,7 @@ term_keys: food_chain, arrow
 
 ## Chơi
 
-> Bé tìm thức ăn cho ba con vật: con ếch, con sâu, con trâu. Đạt khi mỗi con có một món và không chọn thứ không phải thức ăn.
+> Bé tìm thức ăn của con vật; kệ có thức ăn của con ếch, con sâu, con trâu. Đạt khi khay có đủ ba món là thức ăn, không cần mỗi con một món (`fill_no_limit`, SK-072); thứ không phải thức ăn bị từ chối, không lên khay.
 > Dùng ngay cách nói "là thức ăn của" của ô "Arrow": mỗi nhóm là một con vật, mỗi món là thức ăn của con đó. Nhóm ếch có hai món (châu chấu, giun), nhóm trâu hai món (cỏ, rơm), nhóm sâu một món (lá cải).
 > Món bẫy giống một nhóm: châu chấu đan bằng lá dừa trông như châu chấu thật; nón lá làm từ lá. Cả hai không phải thức ăn của con vật.
 
@@ -198,24 +198,19 @@ term_keys: food_chain, arrow
 id: f33899a0-4688-4b24-9d6d-f3898d1c954e
 type: build_tray
 version: 1
-prompt.en: Find food for each animal
-prompt.vi: Tìm thức ăn cho từng con vật
+prompt.en: Find food for animals
+prompt.vi: Tìm thức ăn cho con vật
 capacity: 3
-success_when: all_required_and_no_limit
-messages.start.en: Find food for the frog, caterpillar and buffalo.
-messages.start.vi: Em tìm thức ăn cho con ếch, con sâu và con trâu nhé.
-messages.full.en: No more room! Tap one to take it off.
-messages.full.vi: Hết chỗ rồi! Em chạm vào để bỏ ra nhé.
+success_when: fill_no_limit
+messages.start.en: Pick three foods for animals.
+messages.start.vi: Em chọn ba món là thức ăn của con vật nhé.
 messages.balanced.en: Great! Each one is food for an animal.
 messages.balanced.vi: Tuyệt! Thứ nào cũng là thức ăn của một con vật.
 messages.has_limited.en: That one is not food for animals.
 messages.has_limited.vi: Thứ này không phải thức ăn của con vật.
-messages.missing.tray_frog.en: The frog still needs food.
-messages.missing.tray_frog.vi: Con ếch còn thiếu thức ăn.
-messages.missing.tray_caterpillar.en: The caterpillar still needs food.
-messages.missing.tray_caterpillar.vi: Con sâu còn thiếu thức ăn.
-messages.missing.tray_buffalo.en: The buffalo still needs food.
-messages.missing.tray_buffalo.vi: Con trâu còn thiếu thức ăn.
+> Lời nhắn `has_limited` đúng với cả hai món bẫy (nón lá, châu chấu lá dừa).
+> SK-072: bỏ `messages.full`, `messages.missing.*`. `prompt` cũ "Find food for each animal" · "Tìm thức ăn cho từng con vật" và `start` cũ "Find food for the frog, caterpillar and buffalo." đòi mỗi con một món, đã đổi. `balanced` đúng với mọi khay ba món đúng nên giữ.
+> **SK-072, Chơi mất ý chính:** khay không còn đòi thức ăn cho đủ ếch, sâu, trâu. Tên ba con vật chỉ nằm ở nhãn nhóm (chip), mà Explorer bỏ hàng chip, nên bé không còn thấy món nào là thức ăn của con nào. Khay chỉ còn ý "thức ăn của con vật; đồ đan, nón lá thì không". Cách đọc "là thức ăn của" vẫn có ở Học và Quiz. Chờ SK-071 (xếp vào giỏ, mỗi giỏ một con vật).
 
 #### group tray_frog
 label.en: Food for the frog
@@ -619,7 +614,7 @@ image.alt.vi: Con sâu trên lá cải
   - Khởi động: `single_choice` (w1, hai lựa chọn, ôn bài một), `true_false` (w2 Đúng, ôn chủ đề số một bài hai).
   - Quiz: `single_choice` (q1, q3, q5), `true_false` (q2 Đúng, q6 Sai), `order_sequence` (q4). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`arrow_means_eats`).
 - **Vị trí đáp án đúng:** hết hiệu lực 15/11 (SK-047, app xáo lựa chọn và thẻ xếp thứ tự). q4 thứ tự đúng: lá cải, sâu, chim sẻ.
-- **Màn Chơi, ví dụ để kiểm:** Con châu chấu, Lá cải, Rơm → `balanced`; Con giun, Lá cải, Châu chấu lá dừa → `has_limited`; Con châu chấu, Cỏ, Rơm → `missing.tray_caterpillar`.
+- **Màn Chơi, ví dụ để kiểm (`fill_no_limit`, SK-072):** Con châu chấu, Lá cải, Rơm → `balanced`; Con châu chấu, Cỏ, Rơm → `balanced` (không cần đủ ba con); Con giun, Lá cải → `start`; kéo Châu chấu lá dừa hay Chiếc nón lá vào khay → bị từ chối, đọc `has_limited`, khay không đổi.
 - **`order_sequence` Explorer:** đề xuất ô đặt thẻ có mũi tên chỉ sang phải giữa các ô (`_topic.md`, Đề xuất cho ios-dev). Nếu app xáo thẻ thì càng tốt.
 - **q6 dùng hình câu hỏi:** câu `true_false` Explorer hiện hình câu (khung 4:3), nên hình chuỗi ngược phải hiện đủ. Nhờ kiểm trên iPhone nhỏ: ba món nhỏ vẫn nhận ra được.
 - **Từ EN có thể ngoài Starters/Movers:** food chain, arrow, grasshopper, caterpillar, cabbage, sparrow, egret, straw, tongue, eater.

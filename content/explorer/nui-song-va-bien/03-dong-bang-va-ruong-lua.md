@@ -195,7 +195,8 @@ term_keys: plain, rice_field
 
 ## Chơi
 
-> Bé chọn ba thứ có trên đồng bằng: ruộng lúa, một làng quê, một dòng sông. Đạt khi đủ ba nhóm và không chọn món bẫy.
+> Bé chọn ba thứ có trên đồng bằng; kệ có ruộng lúa (ruộng lúa, lúa non), làng quê, dòng sông. Đạt khi khay có đủ ba thứ đúng (SK-072, `fill_no_limit`: không cần mỗi nhóm một món; ruộng lúa, lúa non, dòng sông vẫn đạt). Đất cao không vào khay: nó trượt về kệ và app đọc `has_limited`.
+> SK-072 (25/11): bỏ "đủ nhóm" làm Chơi **mất một phần ý chính ba** (trên đồng bằng có cả ruộng, làng, sông; sửa `plain_is_one_field`): bé có thể chọn hai món ruộng lúa và dòng sông, không có làng. Kệ chỉ có bốn món đúng nên bộ ba nào cũng có ít nhất hai nhóm. Ý chính một (đồng bằng khác đất cao) vẫn còn nhờ bẫy núi, đồi. Đã báo trong ticket SK-072.
 > Món bẫy là đất cao (núi, đồi): cũng là đất, cũng xanh, nhưng không phải đồng bằng. Kệ nhắc lại ý bài 1, 2.
 > Kệ sáu món, toàn ảnh chụp. Lượt sửa 19/11 (tester C2): bỏ món `tray_plain` (ảnh toàn cảnh đồng bằng có làng `explore_plain` từng nằm trong nhóm "Ruộng lúa", ngược câu q1, q6). Ảnh `explore_plain` không vào kệ nữa.
 
@@ -206,22 +207,15 @@ version: 1
 prompt.en: Find what is on a plain
 prompt.vi: Tìm những gì có trên đồng bằng
 capacity: 3
-success_when: all_required_and_no_limit
-messages.start.en: Pick rice fields, a village and a river.
-messages.start.vi: Em chọn ruộng lúa, một làng quê và một dòng sông nhé.
-messages.full.en: No more room! Tap one to take it off.
-messages.full.vi: Hết chỗ rồi! Em chạm vào để bỏ ra nhé.
+success_when: fill_no_limit
+messages.start.en: Pick three things on a plain.
+messages.start.vi: Em chọn ba thứ có trên đồng bằng nhé.
 messages.balanced.en: Great! A plain has all of these.
 messages.balanced.vi: Tuyệt! Đồng bằng có đủ những thứ này.
 messages.has_limited.en: That is high land, not a plain.
 messages.has_limited.vi: Đó là đất cao, không phải đồng bằng.
-messages.missing.tray_ricefields.en: You still need some rice fields.
-messages.missing.tray_ricefields.vi: Em còn thiếu ruộng lúa.
-messages.missing.tray_villages.en: You still need a village.
-messages.missing.tray_villages.vi: Em còn thiếu một làng quê.
-messages.missing.tray_rivers.en: You still need a river.
-messages.missing.tray_rivers.vi: Em còn thiếu một dòng sông.
-> Lời nhắn `has_limited` đúng với cả hai món bẫy (núi, đồi). Lời nhắn `balanced` nhắc ý chính ba.
+> Lời nhắn `has_limited` đúng với cả hai món bẫy (núi, đồi). Lời nhắn `balanced` nhắc ý chính ba; "những thứ này" chỉ ba món trên khay, đúng với mọi bộ ba đạt (kể cả hai món ruộng lúa).
+> SK-072 (25/11): `success_when` đổi sang `fill_no_limit`; bỏ `messages.full` và ba `messages.missing.*`. `start` cũ "Pick rice fields, a village and a river." · "Em chọn ruộng lúa, một làng quê và một dòng sông nhé." nêu tên ba nhóm, đổi thành lời mời chọn ba thứ. Sinh lại hai clip `start`.
 
 #### group tray_ricefields
 label.en: Rice fields
@@ -552,7 +546,7 @@ image.alt.vi: Chiếc xuồng nhỏ trên kênh rợp dừa nước
 ## Ghi chú cho dev
 
 - **Block và format:** Học `explore_groups` bốn nhóm + `word_list` (plain, rice_field). Chơi `build_tray` ba chỗ, ba nhóm `required`, một nhóm `limit`, sáu món. Khởi động `single_choice` (w1, hai lựa chọn), `true_false` (w2 Sai). Quiz `single_choice` (q1 ba lựa chọn, q4 hai lựa chọn), `true_false` (q2 Đúng, q3 Đúng, q5 Sai, q6 Sai). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`plain_is_one_field`). Không có `labels` ở câu `true_false`.
-- **Màn Chơi, ví dụ để kiểm:** Ruộng lúa, Làng quê, Dòng sông → `balanced`; Lúa non, Làng quê, Dòng sông → `balanced`; Ruộng lúa, Lúa non, Dòng sông → `missing.tray_villages`; Ngọn núi, Làng quê, Dòng sông → `has_limited`; Ruộng lúa, Quả đồi, Dòng sông → `has_limited`.
+- **Màn Chơi, ví dụ để kiểm (SK-072, `fill_no_limit`):** Ruộng lúa, Làng quê, Dòng sông → `balanced`; Ruộng lúa, Lúa non, Dòng sông → `balanced`; Làng quê, Dòng sông (hai món) → `start`; đưa Ngọn núi hay Quả đồi vào → món bị từ chối, trượt về kệ, app đọc `has_limited`, khay không đổi.
 - **Khởi động:** w1 → `nui-song-va-bien/nui-va-doi` (id có sẵn); w2 → `thoi-tiet-va-cac-mua/mua-mua-va-mua-kho` (đã có id).
 - **Thẻ thưởng:** `mekong_delta_card` (dự phòng `canal_card`), bộ `landforms`.
 - **Từ EN có thể ngoài Starters/Movers:** plain, plains, steeper, slopes, egrets, golden, villages, towns, banyan, canal, Mekong Delta, Hanoi. Nghe thử giọng EN đọc "Mekong Delta", "Hanoi", "egrets"; giọng VI đọc "tít tắp", "Cửu Long".

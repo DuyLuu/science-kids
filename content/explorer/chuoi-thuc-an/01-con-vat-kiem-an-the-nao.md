@@ -212,7 +212,7 @@ term_keys: food, hunt, graze
 
 ## Chơi
 
-> Bé chọn ba con vật: một con gặm cỏ, một con săn mồi, một con được người cho ăn. Đạt khi đủ ba nhóm và không chọn thứ không phải vật sống.
+> Bé chọn ba con vật cần thức ăn; kệ có con gặm cỏ, con săn mồi, con được người cho ăn. Đạt khi khay có đủ ba con vật, không cần mỗi cách kiếm ăn một con (`fill_no_limit`, SK-072); thứ không phải vật sống bị từ chối, không lên khay.
 > Món bẫy giống một nhóm: cánh diều hình chim trông như chim săn mồi; vịt cao su trông như con vật nuôi. Nhóm "Không phải vật sống" nối sang chủ đề *Sinh vật sống ở đâu?*.
 > Trâu là vật nuôi nên cũng có lúc được cho rơm; ở kệ này trâu thuộc nhóm "Gặm cỏ". Bé nghĩ trâu "được người cho ăn" mà chọn trâu cùng cú và cá vàng thì vẫn đạt (trâu tính vào nhóm gặm cỏ), nên app không nói điều trái với ý bé.
 
@@ -220,24 +220,19 @@ term_keys: food, hunt, graze
 id: 9dd3f315-6420-4ea0-9806-cd1b8c114f57
 type: build_tray
 version: 1
-prompt.en: Pick three animals that get food differently
-prompt.vi: Chọn ba con vật kiếm ăn khác nhau
+prompt.en: Find animals that need food
+prompt.vi: Tìm con vật cần thức ăn
 capacity: 3
-success_when: all_required_and_no_limit
-messages.start.en: Graze, hunt, or fed? Pick one each.
-messages.start.vi: Em chọn một con gặm cỏ, một con săn mồi, một con được người cho ăn nhé.
-messages.full.en: No more room! Tap one to take it off.
-messages.full.vi: Hết chỗ rồi! Em chạm vào để bỏ ra nhé.
+success_when: fill_no_limit
+messages.start.en: Pick three animals that need food.
+messages.start.vi: Em chọn ba con vật cần ăn để sống nhé.
 messages.balanced.en: Great! Animals get food in many ways.
 messages.balanced.vi: Tuyệt! Con vật kiếm ăn bằng nhiều cách.
 messages.has_limited.en: That one is not alive. It does not eat.
 messages.has_limited.vi: Thứ này không phải vật sống. Nó không ăn.
-messages.missing.tray_graze.en: You still need one that grazes.
-messages.missing.tray_graze.vi: Em còn thiếu một con gặm cỏ.
-messages.missing.tray_hunt.en: You still need one that hunts.
-messages.missing.tray_hunt.vi: Em còn thiếu một con săn mồi.
-messages.missing.tray_fed.en: You still need one people feed.
-messages.missing.tray_fed.vi: Em còn thiếu một con được người cho ăn.
+> Lời nhắn `has_limited` đúng với cả hai món bẫy (cánh diều, vịt cao su).
+> SK-072: bỏ `messages.full`, `messages.missing.*`. `prompt` cũ "Pick three animals that get food differently" · "Chọn ba con vật kiếm ăn khác nhau" và `start` cũ "Graze, hunt, or fed? Pick one each." đòi mỗi cách một con, đã đổi. Kệ có một con gặm cỏ, hai con săn mồi, hai con được người cho ăn: ba con đúng nào cũng có ít nhất hai cách kiếm ăn và ít nhất một con tự kiếm ăn, nên `balanced` vẫn đúng.
+> **SK-072, Chơi mất ý chính:** khay không còn đòi đủ ba cách kiếm ăn (gặm cỏ, săn mồi, được người cho ăn; ý chính hai, ba). Bé chọn cú, cò, chó vẫn đạt. Ý "con vật cần thức ăn, thứ không sống thì không ăn" còn. Chờ SK-071 (xếp vào giỏ).
 
 #### group tray_graze
 label.en: Grazes
@@ -613,6 +608,6 @@ image.alt.vi: Con cú đậu trên cành
   - Khởi động: `single_choice` (w1, hai lựa chọn, ôn chủ đề số một bài sáu), `true_false` (w2 Đúng, ôn chủ đề số một bài một; w3 Sai, ôn chủ đề số một bài bảy).
   - Quiz: `single_choice` (q1, q3, q4), `true_false` (q2 Đúng, q5 Đúng, q6 Sai). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`people_feed_all_animals`).
 - **Vị trí đáp án đúng:** hết hiệu lực 15/11 (SK-047, app xáo lựa chọn).
-- **Màn Chơi, ví dụ để kiểm:** Con trâu, Con cú, Cá vàng → `balanced`; Con cò, Con chó, Cánh diều → `has_limited`; Con cú, Con cò, Con chó → `missing.tray_graze`.
+- **Màn Chơi, ví dụ để kiểm (`fill_no_limit`, SK-072):** Con trâu, Con cú, Cá vàng → `balanced`; Con cú, Con cò, Con chó → `balanced` (không cần đủ ba cách); Con cò, Con chó → `start`; kéo Cánh diều hay Vịt cao su vào khay → bị từ chối, đọc `has_limited`, khay không đổi.
 - **Chạy `ids`:** sau `_topic.md`. Bài 2, 3 trỏ Khởi động về bài này.
 - **Từ EN có thể ngoài Starters/Movers:** graze, hunt, owl, egret, douc, silkworm, mulberry, flat, quietly, scratches.

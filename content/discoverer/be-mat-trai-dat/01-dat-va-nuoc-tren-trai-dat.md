@@ -209,8 +209,9 @@ messages.full.vi: Hết chỗ rồi! Em chạm vào để bỏ ra nhé.
 > Lời nhắn không gọi tên vật chứa ("tray", "mâm", "khay"), để vẫn đúng khi app đổi chữ giao diện màn Chơi.
 messages.balanced.en: Great! Seas, rivers and lakes all hold water.
 messages.balanced.vi: Tuyệt! Biển, sông và hồ đều chứa nước.
-messages.has_limited.en: That is land, not water. Tap it to take it off.
-messages.has_limited.vi: Đó là đất, không phải nước. Em chạm vào để bỏ ra nhé.
+messages.has_limited.en: That is land, not water.
+messages.has_limited.vi: Đó là đất, không phải nước.
+> SK-072 (25/11): bỏ vế "Tap it to take it off." · "Em chạm vào để bỏ ra nhé." Món sai giờ không vào khay, nên không có gì để bỏ ra. Sinh lại hai clip.
 > Một lời nhắn chung cho mọi hình thuộc nhóm đất. Riêng hòn đảo, câu q3 giải thích thêm ("có nước bao quanh nhưng vẫn là đất").
 messages.missing.tray_seas.en: You still need a sea.
 messages.missing.tray_seas.vi: Em còn thiếu biển.

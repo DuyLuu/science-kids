@@ -55,15 +55,23 @@ export const TrayItem = z.strictObject({
   image: Image.optional(),
 });
 
+/** SK-072: full and missing are required only when success_when is all_required_and_no_limit (BuildTray check). */
 export const TrayMessages = z.strictObject({
   start: Spoken,
-  full: Spoken,
+  full: Spoken.optional(),
   balanced: Spoken,
   has_limited: Spoken,
-  missing: z.record(Key, Spoken).refine((value) => Object.keys(value).length >= 1, {
-    message: "cần ít nhất 1 lời nhắc",
-  }),
+  missing: z
+    .record(Key, Spoken)
+    .refine((value) => Object.keys(value).length >= 1, {
+      message: "cần ít nhất 1 lời nhắc",
+    })
+    .optional(),
 });
+
+/** SK-072: all_required_and_no_limit (Discoverer, Scientist) | fill_no_limit (Explorer). */
+export const TRAY_SUCCESS_WHEN = ["all_required_and_no_limit", "fill_no_limit"] as const;
+const TRAY_MESSAGES_RULE = "success_when all_required_and_no_limit cần messages.full và messages.missing (fill_no_limit thì không, SK-072)";
 
 export const BuildTray = BlockBase.extend({
   type: z.literal("build_tray"),
@@ -72,7 +80,13 @@ export const BuildTray = BlockBase.extend({
   groups: z.array(TrayGroup).min(1),
   items: z.array(TrayItem).min(1),
   messages: TrayMessages,
-  success_when: z.literal("all_required_and_no_limit"),
+  success_when: z.enum(TRAY_SUCCESS_WHEN),
+}).superRefine((block, ctx) => {
+  // JSON Schema: if/then on BuildTray. One issue per missing field, at the field (like Ajv `required`).
+  if (block.success_when !== "all_required_and_no_limit") return;
+  for (const name of ["full", "missing"] as const) {
+    if (block.messages[name] === undefined) ctx.addIssue({ code: "custom", path: ["messages", name], message: TRAY_MESSAGES_RULE });
+  }
 });
 
 export const LearnBlock = z.discriminatedUnion("type", [ExploreGroups, SentenceCard, WordList]);

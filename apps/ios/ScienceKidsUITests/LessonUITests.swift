@@ -263,8 +263,9 @@ final class LessonUITests: XCTestCase {
     }
 
     /// Criterion 4 (app part): the seven tray messages, in one sequence of taps. Missing groups follow
-    /// the block's `groups` order (Duy 29/10); `balanced` > `full` > `has_limited` > `start` > `missing`
-    /// (`buildTray`: `full` only right after a refused item).
+    /// the block's `groups` order (Duy 29/10). SK-072: a `limit` item never goes on the tray
+    /// (`refused`, before the room check); message order `balanced` > refused `has_limited` >
+    /// `full` > `has_limited` > `start` > `missing`.
     ///
     /// SK-062: written for the sample lesson's tray, read from the pack: three required groups r0,
     /// r1, r2, a limit group, room for exactly one item per required group (the food tray of
@@ -280,8 +281,11 @@ final class LessonUITests: XCTestCase {
         }
         let r0 = try item(required[0]), r1 = try item(required[1]), r2 = try item(required[2])
         let limited = try item(fixture.limitGroups[0])
-        // The last refusal: any other shelf picture (the sample lesson's sea group has one picture).
-        let other0 = try XCTUnwrap(fixture.trayItems.first { ![r0, r1, r2, limited].contains($0) }, "a fifth shelf picture")
+        // Fills the third place without r0's group, so the tray is full but not done.
+        let r0Group = Set(fixture.itemsByGroup[required[0]] ?? [])
+        let limitItems = Set(fixture.limitGroups.flatMap { fixture.itemsByGroup[$0] ?? [] })
+        let other = try XCTUnwrap(fixture.trayItems.first { ![r1, r2].contains($0) && !r0Group.contains($0) && !limitItems.contains($0) },
+                                  "a shelf picture of neither r0's group nor a limit group")
 
         let app = launch(reset: true)
         createProfile(app)
@@ -298,6 +302,10 @@ final class LessonUITests: XCTestCase {
             print("tray[\(seen.count + 1)] \(step) → \(key): \(message.label)")
             seen.append(key)
         }
+        func refused(_ key: String) {
+            XCTAssertFalse(app.buttons["lesson.tray.\(key)"].waitForExistence(timeout: 1), "\(key) never goes on the tray")
+            XCTAssertFalse(app.buttons["lesson.shelf.\(key)"].isSelected, "\(key) has no check")
+        }
         expect("prompt", after: "empty tray (A2 prints the prompt)")
         // SK-059: a drag onto the tray picks; a tap on the tray takes off.
         PlayDrag.pick(app, r0)
@@ -307,26 +315,38 @@ final class LessonUITests: XCTestCase {
         PlayDrag.pick(app, r2)
         expect("balanced", after: "+ \(r2) (tray full, 3/3)")
         XCTAssertTrue(app.buttons["lesson.play.done"].exists, "balanced tray: the quiz button shows")
-        // Decision 3, T2: a balanced tray that is full keeps "Great!" when one more item is refused.
+        // Decision 3, T2: a balanced tray keeps "Great!" when the limit item is refused.
         PlayDrag.pick(app, limited, expectOnTray: false)
+        refused(limited)
         expect("balanced", after: "+ \(limited) refused, tray balanced")
-        XCTAssertFalse(app.buttons["lesson.tray.\(limited)"].exists, "the refused item stays on the shelf")
+        XCTAssertTrue(app.buttons["lesson.play.done"].exists)
         PlayDrag.unpick(app, r0)
         expect("missing.\(required[0])", after: "− \(r0)")
-        PlayDrag.pick(app, limited)
-        expect("has_limited", after: "+ \(limited) (tray full, 3/3)")
+        // SK-072: the limit item is refused on a tray with room too.
+        PlayDrag.pick(app, limited, expectOnTray: false)
+        refused(limited)
+        expect("has_limited", after: "+ \(limited) refused (2/3)")
+        PlayDrag.pick(app, other)
+        expect("missing.\(required[0])", after: "+ \(other) (tray full, 3/3, no \(required[0]))")
         PlayDrag.pick(app, r0, expectOnTray: false)
         expect("full", after: "+ \(r0) refused (no room)")
         XCTAssertFalse(app.buttons["lesson.tray.\(r0)"].exists, "a full tray does not take \(r0)")
+        // SK-072: refused before the room check: `has_limited`, not `full`.
+        PlayDrag.pick(app, limited, expectOnTray: false)
+        refused(limited)
+        expect("has_limited", after: "+ \(limited) refused (tray full)")
+        PlayDrag.unpick(app, r1)
+        expect("missing.\(required[0])", after: "− \(r1)")
         XCTAssertEqual(Set(seen).count, 7, "all seven messages: \(seen)")
+        PlayDrag.unpick(app, r2)
+        PlayDrag.unpick(app, other)
+        expect("prompt", after: "tray emptied again (A2: the prompt, not `start`)")
+        PlayDrag.pick(app, limited, expectOnTray: false)
+        refused(limited)
+        expect("has_limited", after: "+ \(limited) refused on the empty tray")
 
-        PlayDrag.unpick(app, limited)
-        expect("missing.\(required[0])", after: "− \(limited)")
-        PlayDrag.pick(app, r0)
-        expect("balanced", after: "+ \(r0) (tray full, 3/3)")
-        PlayDrag.pick(app, other0, expectOnTray: false)
-        expect("balanced", after: "+ \(other0) refused, tray balanced")
-        XCTAssertFalse(app.buttons["lesson.tray.\(other0)"].exists, "the refused item stays on the shelf")
+        for key in [r0, r1, r2] { PlayDrag.pick(app, key) }
+        expect("balanced", after: "+ \(r0), \(r1), \(r2)")
         XCTAssertTrue(app.buttons["lesson.play.done"].exists)
     }
 
@@ -635,9 +655,9 @@ final class LessonUITests: XCTestCase {
         let limited = try XCTUnwrap(fixture.limitGroups.first.flatMap { fixture.itemsByGroup[$0]?.first })
         PlayDrag.pick(app, first)
         try shot("10-play")
-        PlayDrag.pick(app, limited)
+        // SK-072: the limit item bounces back, the bubble says `has_limited`.
+        PlayDrag.pick(app, limited, expectOnTray: false)
         try shot("10-play-limited")
-        PlayDrag.unpick(app, limited)
         for item in fixture.balancedTray where item != first { PlayDrag.pick(app, item) }
         try shot("10-play-balanced")
         tap(app, "lesson.play.done")

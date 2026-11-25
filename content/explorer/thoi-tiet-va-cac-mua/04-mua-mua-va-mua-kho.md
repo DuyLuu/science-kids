@@ -197,7 +197,7 @@ term_keys: rainy_season, dry_season
 
 ## Chơi
 
-> Bé chuẩn bị đồ cho cả hai mùa: một món che mưa (áo mưa hoặc ủng cao su), một món che nắng (nón lá), một món tưới cây (bình tưới cây). Đạt khi đủ ba nhóm và không chọn đồ mùa đông lạnh.
+> Bé chuẩn bị đồ cho cả hai mùa; kệ có đồ che mưa (áo mưa, ủng cao su), che nắng (nón lá), tưới cây (bình tưới cây). Đạt khi khay có đủ ba món đúng (SK-072, `fill_no_limit`: không cần mỗi nhóm một món; áo mưa, ủng cao su, nón lá vẫn đạt). Đồ mùa đông lạnh không vào khay: nó trượt về kệ và app đọc `has_limited`. Bỏ "đủ nhóm" không làm mất ý chính: kệ có hai món mùa mưa và hai món mùa khô, nên bộ ba nào cũng có đồ cho cả hai mùa.
 > Món bẫy là đồ mùa đông bé vừa gặp ở bài 3 (áo khoác, khăn len, chăn bông): cũng là đồ mặc, đồ dùng như nhóm khác, nhưng miền Nam ấm quanh năm, không cần. Kệ bảy món, toàn ảnh chụp.
 
 ### tray
@@ -207,22 +207,15 @@ version: 1
 prompt.en: Get ready for rainy and dry seasons
 prompt.vi: Chuẩn bị cho mùa mưa và mùa khô
 capacity: 3
-success_when: all_required_and_no_limit
-messages.start.en: Find things for rain, sun and plants.
-messages.start.vi: Em tìm đồ che mưa, đồ che nắng và đồ tưới cây nhé.
-messages.full.en: No more room! Tap one to take it off.
-messages.full.vi: Hết chỗ rồi! Em chạm vào để bỏ ra nhé.
+success_when: fill_no_limit
+messages.start.en: Pick three things for the two seasons.
+messages.start.vi: Em chọn ba món cho mùa mưa và mùa khô nhé.
 messages.balanced.en: Great! You are ready for both seasons.
 messages.balanced.vi: Tuyệt! Em đã sẵn sàng cho cả hai mùa.
 messages.has_limited.en: That one is for cold winters.
 messages.has_limited.vi: Món này dùng cho mùa đông lạnh.
-messages.missing.tray_rain_off.en: You still need something for the rain.
-messages.missing.tray_rain_off.vi: Em còn thiếu đồ che mưa.
-messages.missing.tray_sun_off.en: You still need something for the sun.
-messages.missing.tray_sun_off.vi: Em còn thiếu đồ che nắng.
-messages.missing.tray_water.en: You still need something for the plants.
-messages.missing.tray_water.vi: Em còn thiếu đồ tưới cây.
-> Lời nhắn `has_limited` đúng với cả ba món bẫy, đúng chữ ở `_topic.md`.
+> Lời nhắn `has_limited` đúng với cả ba món bẫy (áo khoác, khăn len, chăn bông), đúng chữ ở `_topic.md`. Lời nhắn `balanced` đúng với mọi bộ ba đạt (bộ nào cũng có đồ mùa mưa và đồ mùa khô).
+> SK-072 (25/11): `success_when` đổi sang `fill_no_limit`; bỏ `messages.full` và ba `messages.missing.*`. `start` cũ "Find things for rain, sun and plants." · "Em tìm đồ che mưa, đồ che nắng và đồ tưới cây nhé." nêu tên ba nhóm, đổi thành lời mời chọn ba món. Sinh lại hai clip `start`.
 
 #### group tray_rain_off
 label.en: Keeps rain off
@@ -584,7 +577,7 @@ image.alt.vi: Những quả xoài trên cây
 
 - **Block và format:** Học `explore_groups` bốn nhóm + `word_list` (rainy_season, dry_season). Chơi `build_tray` ba chỗ, ba nhóm `required`, một nhóm `limit`, bảy món. Khởi động `single_choice` (w1, hai lựa chọn), `true_false` (w2 Đúng). Quiz `single_choice` (q1 ba lựa chọn; q3, q4 hai lựa chọn), `true_false` (q2 Sai, q5 Đúng, q6 Sai). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`four_seasons_everywhere`). Không có `labels` ở câu `true_false`.
 - **q4 đổi format (18/11):** `order_sequence` → `single_choice`, giữ `id`, `version: 1` (bài chưa publish). Khối `#### item` đổi thành `#### option` có `correct`; bỏ `answer`; bỏ thẻ mưa to. Hai lựa chọn mới không có dòng `id` (lựa chọn không mang id).
-- **Màn Chơi, ví dụ để kiểm:** Áo mưa, Nón lá, Bình tưới cây → `balanced`; Ủng cao su, Nón lá, Bình tưới cây → `balanced`; Áo mưa, Ủng cao su, Nón lá → `missing.tray_water`; Áo mưa, Nón lá, Chăn bông → `has_limited`; Khăn len, Nón lá, Bình tưới cây → `has_limited`.
+- **Màn Chơi, ví dụ để kiểm (SK-072, `fill_no_limit`):** Áo mưa, Nón lá, Bình tưới cây → `balanced`; Áo mưa, Ủng cao su, Nón lá → `balanced`; Nón lá, Bình tưới cây (hai món) → `start`; đưa Áo khoác, Khăn len hay Chăn bông vào → món bị từ chối, trượt về kệ, app đọc `has_limited`, khay không đổi.
 - **Khởi động trỏ:** w1 → `thoi-tiet-va-cac-mua/mua-thu-va-mua-dong` (bài 3 phải có id trước), w2 → `noi-song-tren-trai-dat/dong-co-xavan` (đã có id).
 - **Hình chép từ Discoverer:** `explore_fields` dùng `q2_rice` của `khung-long/trai-dat-rat-lau-ve-truoc`; `same_as` không sang nhóm tuổi khác, file chọn ảnh chép mục.
 - **Từ EN có thể ngoài Starters/Movers:** season, rainy season, dry season, afternoon, puddle, dark clouds, rice fields, savanna, watering can, conical hat, raincoat, rubber boots, quilt, mango, ripe, bunches, Ho Chi Minh City. Nghe thử giọng EN đọc "Ho Chi Minh City", "savanna".

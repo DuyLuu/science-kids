@@ -297,12 +297,20 @@ func play(_ session: LessonSession, quizTries: (QuizItem) -> [Try]) {
         #expect(session.trayMessage == tray.messages.start)
         session.tapTrayItem("tray_rice")
         #expect(session.trayState?.message == .missing(group: "tray_protein"), "groups order: protein first (Duy 29/10)")
-        #expect(session.trayMessage == tray.messages.missing["tray_protein"])
-        for key in ["tray_fish", "tray_greens", "tray_candy", "tray_egg"] { session.tapTrayItem(key) }
+        #expect(session.trayMessage == tray.messages.missing?["tray_protein"])
+        // A full tray with no vegetable: SK-072, the candy (limit) is refused before the room
+        // check (`has_limited`, not `full`); the greens then meet the full tray (`full`).
+        for key in ["tray_fish", "tray_egg", "tray_bread", "tray_candy"] { session.tapTrayItem(key) }
+        #expect(session.trayState?.refused == true)
+        #expect(session.trayState?.full == false)
+        #expect(session.trayState?.message == .hasLimited)
+        #expect(session.trayMessage == tray.messages.hasLimited)
+        session.tapTrayItem("tray_greens")
         #expect(session.trayState?.full == true)
+        #expect(session.trayState?.refused == false)
         #expect(session.trayState?.message == .full)
         #expect(session.trayMessage == tray.messages.full)
-        #expect(session.progress.tray == ["tray_rice", "tray_fish", "tray_greens", "tray_candy"])
+        #expect(session.progress.tray == ["tray_rice", "tray_fish", "tray_egg", "tray_bread"])
     }
 
     // MARK: Chơi shelf (SK-031, kệ trung tính)

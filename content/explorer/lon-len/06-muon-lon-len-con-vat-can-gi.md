@@ -202,32 +202,26 @@ term_keys: air, need
 
 ## Chơi
 
-> Bé chọn ba thứ con vật nào cũng cần: một món thức ăn (cỏ hoặc chuối), nước, không khí (khăn phơi bay trong gió; ảnh đổi 19/11). Đạt khi đủ ba nhóm và không chọn đồ chơi.
+> Bé chọn ba thứ con vật cần; kệ có thức ăn (cỏ, chuối), nước, không khí (khăn phơi bay trong gió; ảnh đổi 19/11). Đạt khi khay có đủ ba món con vật cần (SK-072, `fill_no_limit`: không cần mỗi nhóm một món; cỏ tươi, nải chuối, cốc nước vẫn đạt). Đồ chơi không vào khay: nó trượt về kệ và app đọc `has_limited`.
+> SK-072 (25/11): **Chơi mất ý chính của bài** (con vật nào cũng cần cả ba: thức ăn, nước, không khí). Kệ có hai món thức ăn, nên bé chọn hai món ăn và nước (hay hai món ăn và không khí) vẫn đạt, bỏ sót một thứ cần. `prompt` cũ "Food, water and air" · "Thức ăn, nước và không khí" và `balanced` cũ "Great! Every animal needs all three." · "Tuyệt! Con vật nào cũng cần cả ba thứ." ("cả ba thứ" chỉ ba món trên khay) sai khi khay thiếu một thứ; đổi cả hai. Đã báo trong ticket SK-072, chờ SK-071.
 > Món bẫy: ô tô đồ chơi, bóng cao su. Không đặt cá lên kệ (ảnh cá có cả nước, dễ nước đôi giữa "Food" và "Water"). Kệ sáu món, toàn ảnh chụp.
 
 ### tray
 id: 6e672b1c-809e-45f4-a6cb-5b2bebc40050
 type: build_tray
 version: 1
-prompt.en: Food, water and air
-prompt.vi: Thức ăn, nước và không khí
+prompt.en: Pick three things animals need
+prompt.vi: Chọn ba thứ con vật cần
 capacity: 3
-success_when: all_required_and_no_limit
-messages.start.en: Pick food, water and air for animals.
-messages.start.vi: Em chọn thức ăn, nước và không khí cho con vật nhé.
-messages.full.en: No more room! Tap one to take it off.
-messages.full.vi: Hết chỗ rồi! Em chạm vào để bỏ ra nhé.
-messages.balanced.en: Great! Every animal needs all three.
-messages.balanced.vi: Tuyệt! Con vật nào cũng cần cả ba thứ.
+success_when: fill_no_limit
+messages.start.en: Pick three things animals need.
+messages.start.vi: Em chọn ba thứ con vật cần nhé.
+messages.balanced.en: Great! Animals need food, water and air.
+messages.balanced.vi: Tuyệt! Con vật cần thức ăn, nước và không khí.
 messages.has_limited.en: Animals do not need toys to live.
 messages.has_limited.vi: Con vật không cần đồ chơi để sống.
-messages.missing.tray_food.en: You still need some food.
-messages.missing.tray_food.vi: Em còn thiếu thức ăn.
-messages.missing.tray_water.en: You still need some water.
-messages.missing.tray_water.vi: Em còn thiếu nước.
-messages.missing.tray_air.en: You still need some air.
-messages.missing.tray_air.vi: Em còn thiếu không khí.
-> Lời nhắn `has_limited` đúng với cả hai món bẫy.
+> Lời nhắn `has_limited` đúng với cả hai món bẫy (ô tô đồ chơi, bóng cao su). Lời nhắn `balanced` là câu chung nhắc đủ ba thứ con vật cần, không nói riêng món trên khay, nên đúng với mọi bộ ba đạt (kể cả khi khay thiếu nước hay không khí, câu khen vẫn nhắc lại đủ ba).
+> SK-072 (25/11): `success_when` đổi sang `fill_no_limit`; bỏ `messages.full` và ba `messages.missing.*`. Đổi `prompt`, `start` (cũ "Pick food, water and air for animals." · "Em chọn thức ăn, nước và không khí cho con vật nhé.") và `balanced` (ghi chú ở mục Chơi). Sinh lại sáu clip (`prompt`, `start`, `balanced`, EN và VI).
 
 #### group tray_food
 label.en: Food
@@ -567,7 +561,7 @@ image.alt.vi: Con voi dưới nước
 ## Ghi chú cho dev
 
 - **Block và format:** Học `explore_groups` bốn nhóm + `word_list` (air, need). Chơi `build_tray` ba chỗ, ba nhóm `required`, một nhóm `limit`, sáu món. Khởi động `true_false` (w1 Đúng, w2 Sai, w3 Sai). Quiz `single_choice` (q1, q4; ba lựa chọn), `true_false` (q2 Đúng, q3 Sai, q5 Đúng, q6 Sai). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`animals_need_different_things`). Không có `labels` ở câu `true_false`.
-- **Màn Chơi, ví dụ để kiểm:** Cỏ tươi, Cốc nước, Không khí → `balanced`; Nải chuối, Cốc nước, Không khí → `balanced`; Cỏ tươi, Nải chuối, Cốc nước → `missing.tray_air`; Ô tô đồ chơi, Cốc nước, Không khí → `has_limited`.
+- **Màn Chơi, ví dụ để kiểm (SK-072, `fill_no_limit`):** Cỏ tươi, Cốc nước, Không khí → `balanced`; Cỏ tươi, Nải chuối, Cốc nước → `balanced`; Cốc nước, Không khí (hai món) → `start`; đưa Ô tô đồ chơi hay Bóng cao su vào → món bị từ chối, trượt về kệ, app đọc `has_limited`, khay không đổi.
 - **Khởi động trỏ:** w1 → `lon-len/vong-doi-cua-cay` (chạy `ids` bài 5 trước), w2 → `lon-len/vat-song-nao-cung-co-vong-doi`, w3 → `co-the-cua-em/bo-phan-ben-trong-co-the` (đã có id).
 - **Thưởng:** `set: life_cycles`, `rarity: rare`.
 - **Từ EN có thể ngoài Starters/Movers:** breathe, air, need, buffalo, pants, gills, lungs, stomach, bubbles, elephant, trunk, pebble.

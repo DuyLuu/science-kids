@@ -198,7 +198,7 @@ term_keys: body_part, wing, fin
 
 ## Chơi
 
-> Bé chọn ba con vật có số chân khác nhau: một con không có chân, một con hai chân, một con bốn chân. Đạt khi đủ ba nhóm và không chọn đồ vật nào.
+> Bé chọn ba con vật rồi đếm chân; kệ có con không có chân (rắn, cá chép), hai chân (gà mái, cò), bốn chân (mèo, ếch). Đạt khi khay có đủ ba con vật, không cần mỗi kiểu chân một con (`fill_no_limit`, SK-072); đồ vật bị từ chối, không lên khay.
 > Dùng ngay ô "Legs" (`all_animals_four_legs`): bé phải đếm chân, và thấy có con không chân (rắn, cá), có con hai chân (gà, cò).
 > Món bẫy là đồ vật giống con vật: ghế đẩu cũng có bốn chân; vịt cao su trông như con vịt. Bé phải nghĩ "đây có phải con vật không" trước khi đếm chân.
 > Kệ tám món, toàn ảnh chụp.
@@ -207,24 +207,19 @@ term_keys: body_part, wing, fin
 id: f475a460-e4d7-48b7-91f9-560dcd9eda56
 type: build_tray
 version: 1
-prompt.en: Pick three animals with different legs
-prompt.vi: Chọn ba con vật có số chân khác nhau
+prompt.en: Pick three animals
+prompt.vi: Chọn ba con vật
 capacity: 3
-success_when: all_required_and_no_limit
-messages.start.en: Find no legs, two legs and four legs.
-messages.start.vi: Em tìm một con không có chân, một con hai chân, một con bốn chân nhé.
-messages.full.en: No more room! Tap one to take it off.
-messages.full.vi: Hết chỗ rồi! Em chạm vào để bỏ ra nhé.
-messages.balanced.en: Great! Animals have different legs.
-messages.balanced.vi: Tuyệt! Mỗi con vật có số chân khác nhau.
+success_when: fill_no_limit
+messages.start.en: Pick three animals, then count their legs.
+messages.start.vi: Em chọn ba con vật, rồi đếm chân nhé.
+messages.balanced.en: Great! Not every animal has four legs.
+messages.balanced.vi: Tuyệt! Đâu phải con nào cũng có bốn chân.
 messages.has_limited.en: That one is not alive. It is a thing.
 messages.has_limited.vi: Thứ này không phải vật sống. Nó là đồ vật.
-messages.missing.tray_none.en: You still need an animal with no legs.
-messages.missing.tray_none.vi: Em còn thiếu một con vật không có chân.
-messages.missing.tray_two.en: You still need an animal with two legs.
-messages.missing.tray_two.vi: Em còn thiếu một con vật có hai chân.
-messages.missing.tray_four.en: You still need an animal with four legs.
-messages.missing.tray_four.vi: Em còn thiếu một con vật có bốn chân.
+> Lời nhắn `has_limited` đúng với cả hai món bẫy (ghế đẩu, vịt cao su).
+> SK-072: bỏ `messages.full`, `messages.missing.*`. `prompt` cũ "Pick three animals with different legs" · "Chọn ba con vật có số chân khác nhau" và `start` cũ "Find no legs, two legs and four legs." đòi đủ ba kiểu chân; `balanced` VI cũ "Mỗi con vật có số chân khác nhau." sai khi khay có hai con bốn chân. Cả ba đã đổi. Kệ chỉ có hai con bốn chân (mèo, ếch), nên khay đạt luôn có ít nhất một con không chân hay hai chân: `balanced` mới luôn đúng và nhắc lại `all_animals_four_legs`.
+> **SK-072, Chơi mất một phần ý chính:** khay không còn đòi đủ ba kiểu chân (không chân, hai chân, bốn chân); bé chọn rắn, cá chép, gà mái vẫn đạt. Ý "không phải con nào cũng bốn chân" còn.
 
 #### group tray_none
 label.en: No legs
@@ -663,5 +658,5 @@ image.alt.vi: Chim bói cá đậu trên cành
   - Khởi động: `single_choice` (w1, ba lựa chọn, ôn bài bốn), `true_false` (w2 Đúng, ôn bài hai).
   - Quiz: `single_choice` (q1, q3, q5, q6), `true_false` (q2 Sai), `order_sequence` (q4). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`all_animals_four_legs`).
 - **Vị trí đáp án đúng:** hết hiệu lực 15/11 (SK-047, app xáo lựa chọn và thẻ xếp thứ tự). q4 thứ tự đúng: cá vàng, chim cánh cụt, trâu.
-- **Màn Chơi, ví dụ để kiểm:** Con rắn, Con gà mái, Con mèo → `balanced`; Cá chép, Con cò, Ghế đẩu → `has_limited`; Con rắn, Cá chép, Con ếch → `missing.tray_two`.
+- **Màn Chơi, ví dụ để kiểm (`fill_no_limit`, SK-072):** Con rắn, Con gà mái, Con mèo → `balanced`; Con rắn, Cá chép, Con ếch → `balanced` (không cần đủ ba kiểu chân); Cá chép, Con cò → `start`; kéo Ghế đẩu hay Vịt cao su vào khay → bị từ chối, đọc `has_limited`, khay không đổi.
 - **Từ EN có thể ngoài Starters/Movers:** body part, wing, fin, shell, trunk, horns, beak, stool, rubber duck, kingfisher.

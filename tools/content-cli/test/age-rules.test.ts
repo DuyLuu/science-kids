@@ -38,7 +38,7 @@ const run = (...args: string[]) => {
 const LESSON1 = [path.relative(CLI_ROOT, TOPIC_FILE), path.relative(CLI_ROOT, LESSON_FILE)];
 
 describe("bảng mã và bảng format → bản app", () => {
-  test("11 mã của SK-026, 2 mã cảnh báo hình của SK-033, 2 mã của SK-047 và 4 mã fact của SK-070, đúng mức", () => {
+  test("11 mã của SK-026, 2 mã cảnh báo hình của SK-033, 2 mã của SK-047, 4 mã fact của SK-070 và 4 mã khay của SK-072, đúng mức", () => {
     assert.deepEqual(ISSUE_LEVELS, {
       age_rules_missing: "error",
       age_format_not_allowed: "error",
@@ -61,6 +61,11 @@ describe("bảng mã và bảng format → bản app", () => {
       fact_same_as_sentence: "error",
       fact_same_as_reward: "warning",
       fact_not_explorer: "warning",
+      // SK-072: build_tray success_when per age group, unreachable tray.
+      explorer_tray_rule: "error",
+      tray_rule_age: "error",
+      tray_message_unused: "warning",
+      tray_unreachable: "error",
     });
   });
 
@@ -135,6 +140,11 @@ describe("fixture một lỗi (test/fixtures/age-rules/invalid)", () => {
       "discoverer-no-misconception",
       "scientist-3-misconceptions",
       "discoverer-2-formats",
+      // SK-072
+      "explorer-tray-required-rule",
+      "discoverer-tray-fill-rule",
+      "explorer-tray-unreachable",
+      "discoverer-tray-required-group-empty",
     ]) assert.ok(names.includes(name), name);
   });
 
@@ -190,13 +200,15 @@ describe("content-cli validate", () => {
       "/quiz/3/options/0 [age_image_required]",
       "/quiz/5 [age_image_required]",
       "/quiz [age_dok_mix]",
+      "/play/success_when [explorer_tray_rule]",
     ]) assert.ok(result.lines.some((line) => line.startsWith(`${lesson} ${tail} `)), `${tail}\n${result.out}`);
     // Warnings come after errors and never count as errors.
     const firstWarning = result.lines.findIndex((line) => line.includes("] cảnh báo: "));
     const lastError = result.lines.findLastIndex((line) => /\] (?!cảnh báo: )/.test(line) && line.includes(" [age_"));
     assert.ok(firstWarning > lastError, result.out);
     // 9 age_words_en (Explorer: 8 words); SK-047 rewrote q2 of lesson 1, whose sentences pass 8 words.
-    assert.match(result.out, /8 lỗi · 9 cảnh báo/);
+    // SK-072: + explorer_tray_rule (the Discoverer tray is all_required_and_no_limit).
+    assert.match(result.out, /9 lỗi · 9 cảnh báo/);
   });
 
   test("rules.json thiếu authoring của nhóm, hoặc thiếu cả nhóm: [age_rules_missing], exit 1", () => {
@@ -516,5 +528,54 @@ describe("SK-047: luật phân bố đáp án MC và câu Từ mới", () => {
     } finally {
       rmSync(root, { recursive: true, force: true });
     }
+  });
+});
+
+// SK-072: build_tray success_when per age group (explorer_tray_rule, tray_rule_age), unused messages, unreachable tray.
+describe("SK-072: luật khay theo nhóm tuổi", () => {
+  const explorerFiles = EXPECTED.valid.find((row) => row.group === "explorer")!.files;
+  const scientistFiles = EXPECTED.valid.find((row) => row.group === "scientist")!.files;
+  /** The valid fixture of the group with its lesson's play edited; returns every tray issue. */
+  const trayIssues = (files: string[], edit: (play: any) => void, mode: "build" | "validate" = "validate") => {
+    const docs = files.map(doc);
+    const lesson = docs.find((d) => d.data.kind === "lesson")!;
+    edit((lesson.data as any).play);
+    return checkAgeRules(docs, RULES_026, { minAppVersion: "0.1.0", mode, rulesDisplay: "content/rules.json" })
+      .filter((issue) => issue.pointer.startsWith("/play"))
+      .map(({ pointer, code, severity }) => ({ pointer, code, severity }));
+  };
+
+  test("fixture hợp lệ: Explorer fill_no_limit không có full/missing, Discoverer và Scientist all_required_and_no_limit: không dòng nào ở /play", () => {
+    for (const row of EXPECTED.valid) assert.deepEqual(trayIssues(row.files, () => {}), [], row.group);
+    const play = doc(explorerFiles[1]!).data.play as any;
+    assert.equal(play.success_when, "fill_no_limit");
+    assert.equal(play.messages.full, undefined);
+    assert.equal(play.messages.missing, undefined);
+  });
+
+  test("Explorer fill_no_limit còn messages.full và missing: hai cảnh báo tray_message_unused, không lỗi, kể cả ở build", () => {
+    const keep = (play: any) => {
+      play.messages = { start: play.messages.start, full: { en: "Full.", vi: "Đầy rồi." }, balanced: play.messages.balanced, has_limited: play.messages.has_limited, missing: { tray_animal: { en: "Add one.", vi: "Thêm một." } } };
+    };
+    const expected = [
+      { pointer: "/play/messages/full", code: "tray_message_unused", severity: "warning" },
+      { pointer: "/play/messages/missing", code: "tray_message_unused", severity: "warning" },
+    ];
+    assert.deepEqual(trayIssues(explorerFiles, keep), expected);
+    assert.deepEqual(trayIssues(explorerFiles, keep, "build"), expected);
+  });
+
+  test("Scientist dùng fill_no_limit: tray_rule_age (không phải explorer_tray_rule)", () => {
+    assert.deepEqual(trayIssues(scientistFiles, (play) => ((play.success_when = "fill_no_limit"), delete play.messages.full, delete play.messages.missing)), [
+      { pointer: "/play/success_when", code: "tray_rule_age", severity: "error" },
+    ]);
+  });
+
+  test("tray_unreachable: capacity 2 với 1 món đúng (fill_no_limit và all_required_and_no_limit); món limit không được đếm", () => {
+    assert.deepEqual(trayIssues(explorerFiles, (play) => (play.capacity = 2)), [{ pointer: "/play/capacity", code: "tray_unreachable", severity: "error" }]);
+    assert.deepEqual(trayIssues(scientistFiles, (play) => (play.capacity = 2)), [{ pointer: "/play/capacity", code: "tray_unreachable", severity: "error" }]);
+    // Same capacity, a second correct item: reachable.
+    const twoRight = (play: any) => ((play.capacity = 2), play.items.push({ key: "tray_cow", label: { en: "cow", vi: "con bò" }, group: "tray_animal", image: { alt: { en: "A cow", vi: "Con bò" } } }));
+    assert.deepEqual(trayIssues(explorerFiles, twoRight), []);
   });
 });

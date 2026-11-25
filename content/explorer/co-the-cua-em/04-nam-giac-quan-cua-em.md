@@ -205,7 +205,7 @@ term_keys: sense, tongue, skin
 
 ## Chơi
 
-> Bé chọn ba thứ, mỗi thứ cho một giác quan: một tiếng để nghe (gà gáy, mưa trên mái nhà), một mùi để ngửi (hoa nhài, sả), một vị để nếm (chanh chua, đường ngọt). Đạt khi đủ ba nhóm và không chọn món bẫy.
+> Bé chọn ba thứ nghe, ngửi hay nếm được; kệ có tiếng để nghe (gà gáy, mưa trên mái nhà), mùi để ngửi (hoa nhài, sả), vị để nếm (chanh chua, đường ngọt). Đạt khi khay có đủ ba món đúng, không cần mỗi giác quan một món (`fill_no_limit`, SK-072); món bẫy bị từ chối, không lên khay.
 > Món bẫy là thứ chỉ nhìn thấy được, không nghe, không ngửi, không nếm, không sờ được: cầu vồng, mây trắng. Khác kệ Discoverer *Não bộ và giác quan* bài 3 (Tai, Mũi, Da).
 > Tám món, cả kệ ảnh chụp. Nhãn món nói rõ giác quan ("Rooster crowing", "Jasmine smell") vì app xếp món theo nhóm trong dữ liệu.
 
@@ -213,25 +213,19 @@ term_keys: sense, tongue, skin
 id: 04dd482a-d352-441f-addb-516087b3c836
 type: build_tray
 version: 1
-prompt.en: Pick things to hear, smell and taste
-prompt.vi: Chọn thứ để nghe, để ngửi và để nếm
+prompt.en: Pick things to hear, smell or taste
+prompt.vi: Chọn thứ để nghe, để ngửi hay để nếm
 capacity: 3
-success_when: all_required_and_no_limit
-messages.start.en: Find one for ears, nose and tongue.
-messages.start.vi: Em tìm một thứ cho tai, một cho mũi, một cho lưỡi nhé.
-messages.full.en: No more room! Tap one to take it off.
-messages.full.vi: Hết chỗ rồi! Em chạm vào để bỏ ra nhé.
-messages.balanced.en: Great! Ears, nose and tongue all helped.
-messages.balanced.vi: Tuyệt! Tai, mũi và lưỡi đều giúp em.
+success_when: fill_no_limit
+messages.start.en: Pick three things to hear, smell or taste.
+messages.start.vi: Em chọn ba thứ nghe, ngửi hay nếm được nhé.
+messages.balanced.en: Great! You hear, smell or taste these.
+messages.balanced.vi: Tuyệt! Em nghe, ngửi hay nếm được những thứ này.
 messages.has_limited.en: You can only see that one.
 messages.has_limited.vi: Thứ này em chỉ nhìn thấy được thôi.
-messages.missing.tray_hear.en: You still need something to hear.
-messages.missing.tray_hear.vi: Em còn thiếu một thứ để nghe.
-messages.missing.tray_smell.en: You still need something to smell.
-messages.missing.tray_smell.vi: Em còn thiếu một thứ để ngửi.
-messages.missing.tray_taste.en: You still need something to taste.
-messages.missing.tray_taste.vi: Em còn thiếu một thứ để nếm.
 > Lời nhắn `has_limited` đúng với cả hai món bẫy (cầu vồng, mây trắng đều chỉ nhìn thấy).
+> SK-072: bỏ `messages.full`, `messages.missing.*`. `prompt` đổi "and" · "và" thành "or" · "hay" (không còn đòi đủ ba giác quan); `start` cũ "Find one for ears, nose and tongue." nêu ba nhóm; `balanced` cũ "Ears, nose and tongue all helped." sai khi khay có hai tiếng và một mùi. Cả ba đã đổi.
+> **SK-072, Chơi mất một phần ý chính:** khay không còn đòi mỗi giác quan một thứ (tai, mũi, lưỡi; ý chính hai). Kệ có hai món mỗi giác quan, nên ba món đúng nào cũng dùng ít nhất hai giác quan. Ý "nhiều hơn đôi mắt" (món bẫy chỉ nhìn thấy) còn. Chờ SK-071 (xếp vào giỏ).
 
 #### group tray_hear
 label.en: Hear
@@ -637,6 +631,6 @@ image.alt.vi: Một con mắt
 
 - **Block và format:** Học `explore_groups` năm nhóm + `word_list` (sense, tongue, skin). Chơi `build_tray` ba chỗ, ba nhóm `required`, một nhóm `limit`, tám món. Khởi động `single_choice` (w1, hai lựa chọn), `true_false` (w2 Đúng). Quiz `single_choice` (q1, q3, q4; ba lựa chọn), `true_false` (q2 Đúng, q6 Sai), `order_sequence` (q5, ba thẻ). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`touch_only_hands`). Không có `labels` ở câu `true_false`.
 - **Thứ tự trong file** (app xáo, SK-047): w1 đáp án chỗ hai, q1 chỗ hai, q3 chỗ ba, q4 chỗ một. `order_sequence` q5 đúng: `q5_eye`, `q5_nose`, `q5_tongue` (thẻ trong file: lưỡi, mắt, mũi).
-- **Màn Chơi, ví dụ để kiểm:** Tiếng gà gáy, Mùi hoa nhài, Chanh chua → `balanced`; Tiếng mưa trên mái nhà, Mùi sả, Cầu vồng → `has_limited`; Tiếng gà gáy, Tiếng mưa trên mái nhà, Đường ngọt → `missing.tray_smell`; Mùi hoa nhài, Mùi sả, Mây trắng → `has_limited`.
+- **Màn Chơi, ví dụ để kiểm (`fill_no_limit`, SK-072):** Tiếng gà gáy, Mùi hoa nhài, Chanh chua → `balanced`; Tiếng gà gáy, Tiếng mưa trên mái nhà, Đường ngọt → `balanced` (không cần đủ ba giác quan); Mùi sả, Chanh chua → `start`; kéo Cầu vồng hay Mây trắng vào khay → bị từ chối, đọc `has_limited`, khay không đổi.
 - **Khởi động trỏ bài khác:** w1 → `co-the-cua-em/bo-phan-ben-trong-co-the`, w2 → `co-the-cua-em/con-nguoi-cung-la-dong-vat` (hai bài cùng chủ đề, do biên tập viên khác viết song song; chạy `ids` cho bài 1 đến 3 trước bài này).
 - **Từ EN có thể ngoài Starters/Movers:** sense, senses, tongue, skin, lemongrass, jasmine, rooster, crowing, skull, lungs, brain, mammals, puppies, cheeks, bush, blinking. Nghe thử giọng EN đọc "tongue", "lemongrass", "jasmine"; VI "lưỡi", "mùi sả".

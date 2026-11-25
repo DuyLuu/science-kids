@@ -171,7 +171,8 @@ term_keys: dead, never_alive
 
 ## Chơi
 
-> Bé chọn một vật đang sống và một vật đã chết. Đạt khi đủ hai nhóm và không chọn vật chưa từng sống.
+> Bé chọn hai vật đang sống hoặc đã từng sống; kệ có vật đang sống (ốc sên, cây non) và vật đã chết (lá khô, cành khô). Đạt khi khay có đủ hai món (SK-072, `fill_no_limit`: không cần một vật sống và một vật đã chết; con ốc sên và cây non vẫn đạt). Vật chưa từng sống không vào khay: nó trượt về kệ và app đọc `has_limited`.
+> SK-072 (25/11): bỏ "đủ nhóm" làm Chơi **mất một phần ý chính hai** (lá khô đã từng sống, nay đã chết): bé có thể chọn hai vật đang sống, không chọn vật đã chết nào. Phần sửa quan niệm "vật không sống là vật đã chết" vẫn còn, vì ba bẫy chưa từng sống bị từ chối kèm lời `has_limited`. `prompt` cũ "Pick one alive and one dead" · "Chọn một vật đang sống và một vật đã chết" và `balanced` cũ "Great! The dead one was alive once." · "Tuyệt! Vật đã chết từng có lúc sống." sai khi khay không có vật đã chết; đổi cả hai. Đã báo trong ticket SK-072.
 > Món bẫy là vật chưa từng sống (hòn đá, chai nhựa, viên bi): bé mang quan niệm "vật không sống là vật đã chết" sẽ chọn chúng vào nhóm "Đã chết". Lời nhắn `has_limited` sửa ngay quan niệm đó.
 > Kệ bảy món, toàn ảnh chụp, hai chỗ.
 
@@ -179,22 +180,18 @@ term_keys: dead, never_alive
 id: 742c7155-f279-4ee9-a727-7391d8471e36
 type: build_tray
 version: 1
-prompt.en: Pick one alive and one dead
-prompt.vi: Chọn một vật đang sống và một vật đã chết
+prompt.en: Pick two that are or were alive
+prompt.vi: Chọn hai vật đang sống hoặc đã từng sống
 capacity: 2
-success_when: all_required_and_no_limit
-messages.start.en: Find something alive and something dead.
-messages.start.vi: Em tìm một vật đang sống và một vật đã chết nhé.
-messages.full.en: No more room! Tap one to take it off.
-messages.full.vi: Hết chỗ rồi! Em chạm vào để bỏ ra nhé.
-messages.balanced.en: Great! The dead one was alive once.
-messages.balanced.vi: Tuyệt! Vật đã chết từng có lúc sống.
+success_when: fill_no_limit
+messages.start.en: Pick two that are or were alive.
+messages.start.vi: Em chọn hai vật đang sống hoặc đã từng sống nhé.
+messages.balanced.en: Great! Both of these are or were alive.
+messages.balanced.vi: Tuyệt! Cả hai đều đang sống hoặc đã từng sống.
 messages.has_limited.en: That one was never alive.
 messages.has_limited.vi: Vật này chưa bao giờ sống.
-messages.missing.tray_alive.en: You still need something alive.
-messages.missing.tray_alive.vi: Em còn thiếu một vật đang sống.
-messages.missing.tray_dead.en: You still need something dead.
-messages.missing.tray_dead.vi: Em còn thiếu một vật đã chết.
+> Lời nhắn `has_limited` đúng với cả ba món bẫy (chai nhựa, hòn đá, bi thuỷ tinh). Lời nhắn `balanced` đúng với mọi cặp đạt (hai vật sống, hai vật đã chết, hay mỗi thứ một).
+> SK-072 (25/11): `success_when` đổi sang `fill_no_limit`; bỏ `messages.full` và hai `messages.missing.*`. Đổi `prompt`, `start` (cũ "Find something alive and something dead." · "Em tìm một vật đang sống và một vật đã chết nhé.") và `balanced` (ghi chú ở mục Chơi). Lệnh mới nói "are or were alive" · "đang sống hoặc đã từng sống": vẫn gọi tên hai loại nhưng nối bằng "or" · "hoặc", không đòi mỗi loại một món. Sinh lại sáu clip (`prompt`, `start`, `balanced`, EN và VI).
 
 #### group tray_alive
 label.en: Alive
@@ -564,7 +561,7 @@ image.alt.vi: Lá bàng chuyển màu đỏ
 
 - **Block và format:** Học `explore_groups` ba nhóm + `word_list` (dead, never alive). Chơi `build_tray` hai chỗ, hai nhóm `required`, một nhóm `limit`, bảy món. Khởi động `single_choice` (w1, hai lựa chọn), `true_false` (w2 Đúng). Quiz `single_choice` (q1, q3, q5), `true_false` (q2 Đúng, q6 Sai), `order_sequence` (q4). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`non_living_means_dead`).
 - **Vị trí đáp án đúng:** hết hiệu lực 15/11 (SK-047, app xáo lựa chọn và thẻ xếp thứ tự). q4 thứ tự đúng: lá xanh, lá vàng, lá khô.
-- **Màn Chơi, ví dụ để kiểm:** Con ốc sên, Lá khô → `balanced`; Cây non, Hòn đá → `has_limited`; Cây non, Con ốc sên → `missing.tray_dead`.
+- **Màn Chơi, ví dụ để kiểm (SK-072, `fill_no_limit`, khay hai chỗ):** Con ốc sên, Lá khô → `balanced`; Cây non, Con ốc sên → `balanced`; Cành khô (một món) → `start`; đưa Hòn đá, Chai nhựa hay Bi thuỷ tinh vào → món bị từ chối, trượt về kệ, app đọc `has_limited`, khay không đổi.
 - **Câu hỏi chiều phủ định** (rà chữ tester 14/11 n4): q3 "Which one was never alive?" · "Cái nào chưa từng sống?" không viết khẳng định được; đề xuất ios-dev cho giọng đọc chậm và nhấn "never" · "chưa từng".
 - **Giọng đọc:** chữ "dead" · "đã chết" đọc bình thường, không nhấn; không thêm âm thanh buồn ở màn này.
 - **Từ EN có thể ngoài Starters/Movers:** alive, dead, never alive, plastic, marble, stick, Indian almond tree, factory.

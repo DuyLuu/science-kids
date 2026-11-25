@@ -184,7 +184,7 @@ term_keys: dry, wet
 
 ## Chơi
 
-> Bé chọn ba cây sống ở chỗ có nhiều nước: một cây ở ao, một cây ở ruộng lúa, một cây ở bùn nước mặn. Đạt khi đủ ba nhóm và không chọn cây mọc trên đất khô hơn.
+> Bé chọn ba cây sống ở chỗ có nhiều nước; kệ có cây ở ao (sen, bèo tây), ở ruộng lúa (lúa), ở bùn nước mặn (đước). Đạt khi khay có đủ ba cây mọc ở chỗ ngập nước (SK-072, `fill_no_limit`: không cần mỗi nơi một cây; hoa sen, bèo tây, cây lúa vẫn đạt). Cây mọc trên đất khô hơn không vào khay: nó trượt về kệ và app đọc `has_limited`. Bỏ "đủ nhóm" không làm mất ý chính (mỗi loài cây cần một nơi sống: cây cần nhiều nước khác cây ở đất khô); chỉ bớt phần "ao, ruộng, bùn mặn đều là chỗ ngập nước".
 > Món bẫy: xương rồng (đồi cát), dương xỉ (đất ẩm, không ngập nước), tre (đất liền). Dương xỉ là bẫy khó nhất: thích ẩm nhưng không sống trong nước.
 > Kệ bảy món, toàn ảnh chụp.
 
@@ -195,21 +195,15 @@ version: 1
 prompt.en: Pick three plants that grow in water
 prompt.vi: Chọn ba cây mọc ở chỗ ngập nước
 capacity: 3
-success_when: all_required_and_no_limit
-messages.start.en: Find a pond, a field and salty mud.
-messages.start.vi: Em tìm một cây ở ao, một cây ở ruộng, một cây ở bùn nước mặn nhé.
-messages.full.en: No more room! Tap one to take it off.
-messages.full.vi: Hết chỗ rồi! Em chạm vào để bỏ ra nhé.
+success_when: fill_no_limit
+messages.start.en: Pick three plants that grow in water.
+messages.start.vi: Em chọn ba cây mọc ở chỗ ngập nước nhé.
 messages.balanced.en: Great! These plants all need lots of water.
 messages.balanced.vi: Tuyệt! Những cây này đều cần nhiều nước.
 messages.has_limited.en: That plant does not grow in water.
 messages.has_limited.vi: Cây này không mọc trong nước.
-messages.missing.tray_pond.en: You still need a pond plant.
-messages.missing.tray_pond.vi: Em còn thiếu một cây ở ao.
-messages.missing.tray_field.en: You still need a rice field plant.
-messages.missing.tray_field.vi: Em còn thiếu một cây ở ruộng lúa.
-messages.missing.tray_salty.en: You still need a salty mud plant.
-messages.missing.tray_salty.vi: Em còn thiếu một cây ở bùn nước mặn.
+> Lời nhắn `has_limited` đúng với cả ba món bẫy (xương rồng, dương xỉ, tre). Lời nhắn `balanced` đúng với mọi bộ ba đạt.
+> SK-072 (25/11): `success_when` đổi sang `fill_no_limit`; bỏ `messages.full` và ba `messages.missing.*`. `start` cũ "Find a pond, a field and salty mud." · "Em tìm một cây ở ao, một cây ở ruộng, một cây ở bùn nước mặn nhé." nêu tên ba nhóm, đổi thành lời mời chọn ba cây. Sinh lại hai clip `start`.
 
 #### group tray_pond
 label.en: Pond
@@ -592,5 +586,5 @@ image.alt.vi: Giọt nước trên lá sen
 
 - **Block và format:** Học `explore_groups` bốn nhóm + `word_list` (dry, wet). Chơi `build_tray` ba chỗ, ba nhóm `required`, một nhóm `limit`, bảy món. Khởi động `single_choice` (w1, hai lựa chọn), `true_false` (w2 Đúng). Quiz `single_choice` (q1, q3, q5), `true_false` (q2 Sai, q6 Sai), `order_sequence` (q4). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`plants_grow_anywhere`).
 - **Vị trí đáp án đúng:** hết hiệu lực 15/11 (SK-047, app xáo lựa chọn và thẻ xếp thứ tự). q4 thứ tự đúng: đồi cát, rừng râm mát, ao.
-- **Màn Chơi, ví dụ để kiểm:** Hoa sen, Cây lúa, Cây đước → `balanced`; Bèo tây, Cây lúa, Cây dương xỉ → `has_limited`; Hoa sen, Bèo tây, Cây lúa → `missing.tray_salty`.
+- **Màn Chơi, ví dụ để kiểm (SK-072, `fill_no_limit`):** Hoa sen, Cây lúa, Cây đước → `balanced`; Hoa sen, Bèo tây, Cây lúa → `balanced`; Bèo tây, Cây đước (hai món) → `start`; đưa Xương rồng, Cây dương xỉ hay Cây tre vào → món bị từ chối, trượt về kệ, app đọc `has_limited`, khay không đổi.
 - **Từ EN có thể ngoài Starters/Movers:** habitat, cactus, fern, mangrove, water hyacinth, lotus, shade, damp, salty, spines, moss.

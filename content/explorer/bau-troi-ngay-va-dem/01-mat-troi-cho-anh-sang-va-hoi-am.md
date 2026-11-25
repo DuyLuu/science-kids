@@ -177,7 +177,7 @@ term_keys: sun, sunshine
 
 ## Chơi
 
-> Bé chọn ba việc nắng giúp: một thứ được phơi khô, một cây xanh, một con vật sưởi nắng. Đạt khi đủ ba nhóm và không chọn món bẫy.
+> Bé chọn ba việc nắng giúp: một thứ được phơi khô, một cây xanh, một con vật sưởi nắng. Đạt khi khay có đủ ba món đúng, không cần mỗi nhóm một món (`fill_no_limit`, SK-072). Món bẫy bị từ chối, không lên khay.
 > Món bẫy là đồ chạy bằng điện làm việc giống nắng: đèn bàn cho ánh sáng, máy sấy tóc làm khô. Bẫy dạy: ánh sáng, hơi ấm này đến từ điện, không phải từ Mặt Trời.
 > Kệ sáu món, toàn ảnh chụp (SK-059: hai cột trên iPhone).
 
@@ -188,22 +188,15 @@ version: 1
 prompt.en: Find what sunshine helps with
 prompt.vi: Tìm những việc nắng giúp mình
 capacity: 3
-success_when: all_required_and_no_limit
-messages.start.en: Pick something drying, a plant and an animal.
-messages.start.vi: Em chọn một thứ đang phơi, một cây xanh và một con vật sưởi nắng nhé.
-messages.full.en: No more room! Tap one to take it off.
-messages.full.vi: Hết chỗ rồi! Em chạm vào để bỏ ra nhé.
+success_when: fill_no_limit
+messages.start.en: Pick three things sunshine helps with.
+messages.start.vi: Em chọn ba việc nắng giúp mình nhé.
 messages.balanced.en: Great! Sunshine helps in many ways.
 messages.balanced.vi: Tuyệt! Nắng giúp mình nhiều việc lắm.
 messages.has_limited.en: That one uses electricity, not sunshine.
 messages.has_limited.vi: Cái này chạy bằng điện, không nhờ nắng.
-messages.missing.tray_dry.en: You still need something drying.
-messages.missing.tray_dry.vi: Em còn thiếu một thứ đang phơi.
-messages.missing.tray_grow.en: You still need a growing plant.
-messages.missing.tray_grow.vi: Em còn thiếu một cây xanh.
-messages.missing.tray_warm.en: You still need something keeping warm.
-messages.missing.tray_warm.vi: Em còn thiếu một con vật sưởi nắng.
-> Lời nhắn `has_limited` đúng với cả hai món bẫy (đèn bàn, máy sấy tóc).
+> Lời nhắn `has_limited` đúng với cả hai món bẫy (đèn bàn, máy sấy tóc); app đọc nó mỗi lần bé đưa món bẫy vào khay.
+> SK-072: bỏ `messages.full` và `messages.missing.*` (luật `fill_no_limit` không phát hai lời này). Câu `start` cũ nêu tên ba nhóm, đã đổi. Ba món đúng nào cũng có ít nhất hai việc khác nhau (nhóm Phơi khô chỉ có hai món), nên `balanced` "nhiều việc" vẫn đúng.
 
 #### group tray_dry
 label.en: Dried by the sun
@@ -563,7 +556,7 @@ image.alt.vi: Vầng tròn dịu trên bầu trời mờ sương
 ## Ghi chú cho dev
 
 - **Block và format:** Học `explore_groups` bốn nhóm + `word_list` (sun, sunshine). Chơi `build_tray` ba chỗ, ba nhóm `required`, một nhóm `limit`, sáu món. Khởi động `true_false` (w1 Đúng, w2 Đúng). Quiz `single_choice` (q1 hai lựa chọn; q3, q4 ba lựa chọn), `true_false` (q2 Đúng, q5 Sai, q6 Sai). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`safe_to_look_at_sun`). Không có `labels` ở câu `true_false`.
-- **Màn Chơi, ví dụ để kiểm:** Phơi quần áo, Vườn rau, Mèo sưởi nắng → `balanced`; Phơi thóc, Vườn rau, Mèo sưởi nắng → `balanced`; Phơi quần áo, Phơi thóc, Vườn rau → `missing.tray_warm`; Đèn bàn, Vườn rau, Mèo sưởi nắng → `has_limited`; Máy sấy tóc, Vườn rau, Mèo sưởi nắng → `has_limited`.
+- **Màn Chơi, ví dụ để kiểm (`fill_no_limit`, SK-072):** Phơi quần áo, Vườn rau, Mèo sưởi nắng → `balanced`; Phơi quần áo, Phơi thóc, Vườn rau → `balanced` (không cần đủ nhóm); Phơi thóc, Mèo sưởi nắng → `start`; kéo Đèn bàn hay Máy sấy tóc vào khay → bị từ chối, đọc `has_limited`, khay không đổi.
 - **Khởi động trỏ sang chủ đề khác:** w1 → `thoi-tiet-va-cac-mua/thoi-tiet-hom-nay`, w2 → `cay-quanh-em/cay-can-gi-de-lon` (đã có id).
 - **Thẻ thưởng:** `sun_card`, bộ mới `sky` (cần khoá `collectible.set.sky`).
 - **Từ EN có thể ngoài Starters/Movers:** sunshine, warmth, sunglasses, daylight, cupboard, sandals, damp, dim, electricity, hair dryer, haze. Nghe thử giọng VI đọc "sáng bừng", "tối om", "sưởi nắng".

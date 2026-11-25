@@ -14,14 +14,14 @@ Thư mục này thuộc tester. Dev đọc, không sửa: thấy case sai thì g
 | `streak.json` | `compute_streak(studied_dates, today, rules)` | `computeStreak` | 18 | app, server |
 | `local-date.json` | `local_date(completed_at, timezone)` | `localDate` | 13 | app, server |
 | `warmup-selection.json` | `select_warmup(history, current_lesson, today, rules)` | `selectWarmup` | 27 | server, app khi offline |
-| `build-tray.json` | `build_tray(block, tray, taps)` (SK-012, không nhận `rules`) | `buildTray` | 39 | app |
+| `build-tray.json` | `build_tray(block, tray, taps)` (SK-012, SK-072; không nhận `rules`) | `buildTray` | 55 | app |
 | `vector.schema.json` | JSON Schema 2020-12 cho định dạng file | | | |
 | `tools/` | Công cụ của tester, không phải code sản phẩm (xem dưới) | | | |
 
 **Bộ nào chạy ở đâu** (trường `platforms` của từng file ghi đúng như vậy):
 - `item-scoring` chỉ chạy trên app. MVP chưa có bảng `cms_*` ở server (B8.0), nên server không có đáp án để chấm lại và phải tin cờ `correct` app gửi lên. Câu hỏi này còn mở ở SK-003.
 - `lesson-score`, `stars`, `streak`, `local-date` chạy cả hai nơi. App tính tạm để hiện thưởng ngay, server chốt trong `submit_attempts`.
-- `build-tray` chỉ chạy trên app (mini-game, không có luật ở server). Luật gốc ở `docs/backlog/SK-012-ios-lesson-player.md` mục "Vector mâm cơm" (T1–T4, T1–T3 đã chốt 29/10); khác các bộ kia, bộ này không dùng `rules` (`default_rules` vẫn phải có cho đủ hình dạng file).
+- `build-tray` chỉ chạy trên app (mini-game, không có luật ở server). Luật gốc ở `docs/backlog/SK-012-ios-lesson-player.md` mục "Vector mâm cơm" (T1–T4, T1–T3 đã chốt 29/10), sửa ở `docs/backlog/SK-072-play-tray-refuse-wrong-fade-zoom.md` (món `limit` bị từ chối, cờ `refused`, `success_when` hai giá trị); khác các bộ kia, bộ này không dùng `rules` (`default_rules` vẫn phải có cho đủ hình dạng file).
 - `warmup-selection` chạy ở server (`get_warmup_items`). App chỉ chạy bộ này nếu app tự chọn câu khởi động khi offline (`app_offline`).
 
 ## Chạy kiểm
@@ -79,7 +79,15 @@ node test-vectors/tools/run-reference.mjs   # chạy mọi case qua bản cài t
 3. So kết quả với `expected` bằng so sánh sâu chính xác: object đúng tập khoá, không thừa không thiếu; mảng theo đúng thứ tự (`try_results`, `rest_days` tăng dần, `items` của khởi động theo thứ tự chọn); `null` khác với không có khoá. Lỗi trả `{ "error": "<mã>" }`, không ném exception. `local-date` trả chuỗi `"YYYY-MM-DD"`, không bọc object.
 4. Bỏ qua `description`, `status`, `decision`, `derived`, `notes`, `context`, `source`. Case `proposed` vẫn chạy như case khác; nhãn này chỉ đánh dấu case cần xem lại khi Duy chốt.
 
-**`build-tray`:** harness gọi `build_tray(input.block, input.tray, input.taps)`, không truyền `rules`. `block` chỉ có `capacity`, `groups[].key/role`, `items[].key/group`; `message` là khoá lời nhắn (`start`, `full`, `balanced`, `has_limited`, `missing.<nhóm>`), không phải chữ. Lỗi là `{ "error": "unknown_item" | "invalid_tray" }`. Mâm là mảng key món theo thứ tự đặt, so sánh đúng thứ tự. Thứ tự ưu tiên lời nhắn (Duy chốt 29/10): `balanced` (khi `success`, kể cả khi cờ `full` đang bật; cờ `full` vẫn true) > `full` > `has_limited` > `start` > `missing.<nhóm đầu theo thứ tự groups của block>`; `full` chỉ bật khi chạm thêm món lúc mâm đã đủ `capacity`. Thứ tự xét `missing` lấy từ `groups`, không khoá theo canvas: các case có block tự đặt (key không tiền tố `tray_`) bắt lỗi khoá cứng. T1–T3 đã chốt nên case của chúng là `confirmed`; chỉ T4 (dữ liệu hỏng) còn là quyết định tạm `SK-012/T4`, ghi ở mục "Vector mâm cơm" của SK-012.
+**`build-tray`:** harness gọi `build_tray(input.block, input.tray, input.taps)`, không truyền `rules`. `block` chỉ có `capacity`, `success_when`, `groups[].key/role`, `items[].key/group`; `message` là khoá lời nhắn (`start`, `full`, `balanced`, `has_limited`, `missing.<nhóm>`), không phải chữ. Lỗi là `{ "error": "unknown_item" | "invalid_tray" }`. Mâm là mảng key món theo thứ tự đặt, so sánh đúng thứ tự.
+
+Luật từ chối (SK-072 A, mọi nhóm tuổi): một món **mới** thuộc nhóm `role: limit` bị từ chối **trước khi xét chỗ** — mâm không đổi, `refused: true`, `full: false`. `refused` và `full` đều chỉ mô tả **lần chạm cuối** nên không bao giờ cùng `true`: chạm món thường mới lúc mâm đã đủ `capacity` thì `full: true`, `refused: false`; chạm làm đổi mâm (thêm món, hoặc bỏ một món đang ở trên mâm) thì cả hai về `false`. `has_limited` vẫn nghĩa là "trên mâm có món `limit`", từ SK-072 chỉ xảy ra khi `input.tray` đã có món đó; chạm món `limit` đang nằm trên mâm thì bỏ ra như mọi món.
+
+`success_when` (SK-072 B) có hai giá trị: `all_required_and_no_limit` (Discoverer) đạt khi mỗi nhóm `required` có ít nhất một món và không có món `limit`; `fill_no_limit` (Explorer) đạt khi mâm có đúng `capacity` món và không món nào thuộc nhóm `limit`, không đòi đủ từng nhóm, `missing` luôn `[]`.
+
+Thứ tự ưu tiên lời nhắn (SK-072 A, lấy cái đầu tiên đúng; thay một phần T2–T3 Duy chốt 29/10): 1. `balanced` khi `success`, kể cả khi `refused` hay `full` đang bật; 2. `has_limited` khi `refused`; 3. `full` khi `full`; 4. `has_limited` khi trên mâm có món `limit`; 5. `start` khi mâm rỗng; 6. `missing.<nhóm đầu theo thứ tự groups của block>`. Với `fill_no_limit`, mọi trường hợp chưa đạt còn lại đều là `start`, kể cả khi mâm đã có 1–2 món.
+
+Thứ tự xét `missing` lấy từ `groups`, không khoá theo canvas: các case có block tự đặt (key không tiền tố `tray_`) bắt lỗi khoá cứng. T1–T3 đã chốt nên case của chúng là `confirmed`; chỉ T4 (dữ liệu hỏng) còn là quyết định tạm `SK-012/T4`, ghi ở mục "Vector mâm cơm" của SK-012. Case thêm hoặc sửa theo SK-072 có `"source": "SK-072"`: 16 case mới `build-tray-040`…`055` (Explorer `fill_no_limit`, đường từ chối) và 4 case cũ đổi expected (`018`, `021`, `026`, `028`). `check-vectors` kiểm thêm: `success` tính theo `success_when`; `refused` và `full` không cùng `true`; `refused` mà chưa `success` thì `message` là `has_limited`; `fill_no_limit` thì `missing: []` và số món không thuộc `limit` không nhỏ hơn `capacity`.
 
 **Quy ước:**
 - Ngày là `YYYY-MM-DD` theo `local_date`. Thời điểm là ISO 8601 có `Z`, có thể có phần lẻ giây (`local-date-012`). Múi giờ là tên IANA.

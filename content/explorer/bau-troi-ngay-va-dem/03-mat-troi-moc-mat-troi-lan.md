@@ -206,7 +206,7 @@ term_keys: sunrise, sunset
 
 ## Chơi
 
-> Bé chọn một cảnh buổi sáng và một cảnh chiều tối. Món bẫy là hai cảnh buổi trưa (cũng là một buổi trong ngày). Đạt khi đủ hai nhóm và không chọn món bẫy.
+> Bé chọn ba cảnh buổi sáng hoặc chiều tối. Món bẫy là hai cảnh buổi trưa (cũng là một buổi trong ngày). Đạt khi khay có đủ ba món đúng (`fill_no_limit`, SK-072); món bẫy bị từ chối, không lên khay.
 > Kệ sáu món (lượt 2 thêm `tray_noon_rest`), **toàn hình vẽ giấy cắt** từ lượt 4 (designer 20/11), có dấu hiệu đời sống để nhận ra buổi (gà gáy, sương sớm; đèn đường, cửa sổ sáng đèn). **Không có ảnh hoàng hôn trên kệ** (dễ lẫn với bình minh).
 
 ### tray
@@ -216,19 +216,14 @@ version: 1
 prompt.en: Find morning and evening
 prompt.vi: Tìm buổi sáng và chiều tối
 capacity: 3
-success_when: all_required_and_no_limit
-messages.start.en: Pick a morning and an evening.
-messages.start.vi: Em chọn một cảnh buổi sáng và một cảnh chiều tối nhé.
-messages.full.en: No more room! Tap one to take it off.
-messages.full.vi: Hết chỗ rồi! Em chạm vào để bỏ ra nhé.
+success_when: fill_no_limit
+messages.start.en: Pick three morning or evening pictures.
+messages.start.vi: Em chọn ba cảnh buổi sáng hoặc chiều tối nhé.
 messages.balanced.en: Great! You found morning and evening.
 messages.balanced.vi: Tuyệt! Em tìm được buổi sáng và chiều tối.
 messages.has_limited.en: That is midday, when the Sun is high.
 messages.has_limited.vi: Đó là buổi trưa, lúc Mặt Trời lên cao.
-messages.missing.tray_morning.en: You still need a morning.
-messages.missing.tray_morning.vi: Em còn thiếu một cảnh buổi sáng.
-messages.missing.tray_evening.en: You still need an evening.
-messages.missing.tray_evening.vi: Em còn thiếu một cảnh chiều tối.
+> SK-072: bỏ `messages.full`, `messages.missing.*`. Câu `start` cũ "Pick a morning and an evening." mời chọn hai món, nay khay cần đủ ba món nên đổi. Kệ có hai cảnh sáng, hai cảnh chiều tối: ba món đúng nào cũng có cả sáng lẫn chiều tối, nên `balanced` vẫn đúng. `has_limited` đúng với cả hai món bẫy (nắng trưa, nghỉ trưa).
 
 #### group tray_morning
 label.en: Morning
@@ -581,7 +576,7 @@ image.alt.vi: Bác nông dân ra đồng lúc bình minh
 ## Ghi chú cho dev
 
 - **Block và format:** Học `explore_groups` bốn nhóm + `word_list` (sunrise, sunset). Chơi `build_tray` ba chỗ, hai nhóm `required`, một nhóm `limit` (hai món), sáu món. Khởi động `single_choice` hai lựa chọn (w1, w2). Quiz `true_false` (q1 Đúng, q3 Đúng, q6 Sai), `single_choice` (q2, q5; ba lựa chọn), `order_sequence` (q4, ba thẻ). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`sun_stays_still`).
-- **Màn Chơi, ví dụ để kiểm:** Gà trống gáy, Đèn đường bật → `balanced`; Bình minh có sương, Cửa sổ sáng đèn → `balanced`; Gà trống gáy, Bình minh có sương → `missing.tray_evening`; Gà trống gáy, Nắng trưa, Đèn đường bật → `has_limited`; Đường làng buổi trưa, Bình minh có sương, Cửa sổ sáng đèn → `has_limited`.
+- **Màn Chơi, ví dụ để kiểm (`fill_no_limit`, SK-072):** Gà trống gáy, Bình minh có sương, Đèn đường bật → `balanced`; Bình minh có sương, Đèn đường bật, Cửa sổ sáng đèn → `balanced`; Gà trống gáy, Đèn đường bật → `start` (khay ba chỗ, còn thiếu một món); kéo Nắng trưa hay Nghỉ trưa vào khay → bị từ chối, đọc `has_limited`, khay không đổi.
 - **Khởi động trỏ:** w1 → bài 2 của chủ đề này; w2 → `co-the-cua-em/nam-giac-quan-cua-em` (đã có id).
 - **Hình vẽ:** ba mục `own` trong `content/images/explorer/bau-troi-ngay-va-dem/mat-troi-moc-mat-troi-lan.json`.
 - **Từ EN có thể ngoài Starters/Movers:** sunrise, sunset, noon, midday, misty, blazing, streetlights, crow, glow. Nghe thử giọng VI đọc "chang chang", "ửng cam", "chạng vạng".

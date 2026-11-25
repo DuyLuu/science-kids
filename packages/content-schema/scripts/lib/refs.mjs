@@ -198,23 +198,29 @@ function checkBarChart(item, pointer, file, report) {
   }
 }
 
+// SK-072: capacity vs required groups and a missing message per required group only matter for
+// all_required_and_no_limit. fill_no_limit (Explorer) never says missing.*; if the lesson still has
+// messages.missing, its keys must still name required groups (content-cli warns tray_message_unused).
 function checkBuildTray(block, pointer, file, report) {
   const groups = new Map(block.groups.map((group) => [group.key, group]));
   const required = block.groups.filter((group) => group.role === "required");
+  const everyGroup = block.success_when === "all_required_and_no_limit";
   if (required.length === 0) report(file, `${pointer}/groups`, 'cần ít nhất một nhóm role "required"');
-  if (block.capacity < required.length) {
+  if (everyGroup && block.capacity < required.length) {
     report(file, `${pointer}/capacity`, `capacity ${block.capacity} nhỏ hơn số nhóm required (${required.length}), mâm không bao giờ đạt`);
   }
   block.items.forEach((item, index) => {
     if (!groups.has(item.group)) report(file, `${pointer}/items/${index}/group`, `không có nhóm nào có key "${item.group}"`);
   });
-  for (const key of Object.keys(block.messages.missing)) {
+  const missing = block.messages.missing ?? {};
+  for (const key of Object.keys(missing)) {
     if (groups.get(key)?.role !== "required") {
       report(file, join(`${pointer}/messages/missing`, key), `"${key}" không phải key của một nhóm role "required"`);
     }
   }
+  if (!everyGroup) return;
   for (const group of required) {
-    if (!(group.key in block.messages.missing)) {
+    if (!(group.key in missing)) {
       report(file, `${pointer}/messages/missing`, `thiếu lời nhắc cho nhóm required "${group.key}"`);
     }
   }

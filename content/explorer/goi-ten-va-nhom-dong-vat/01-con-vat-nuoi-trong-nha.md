@@ -212,9 +212,9 @@ term_keys: animal, pet, wild_animal
 
 ## Chơi
 
-> Bé chọn ba thú cưng: một con biết đi, một con biết bay, một con biết bơi. Đạt khi đủ ba nhóm và không chọn con vật hoang dã nào. Chạm hình đã chọn để bỏ ra.
+> Bé chọn ba thú cưng; kệ có con biết đi (chó, mèo), biết bay (vẹt), biết bơi (cá vàng). Đạt khi khay có đủ ba thú cưng, không cần mỗi cách di chuyển một con (`fill_no_limit`, SK-072); con vật hoang dã bị từ chối, không lên khay.
 > Dùng ngay ô "Pets" và ô "Wild animals":
-> - nhóm biết bay và biết bơi buộc bé chọn vẹt, cá vàng: thú cưng không chỉ là con bốn chân (`pets_have_four_legs`);
+> - kệ chỉ có hai thú cưng biết đi, nên khay đạt luôn có vẹt hoặc cá vàng: thú cưng không chỉ là con bốn chân (`pets_have_four_legs`). Trước SK-072, nhóm biết bay và biết bơi buộc bé chọn cả hai;
 > - mỗi món bẫy giống một nhóm: voọc đi, trèo như chó mèo; cò bay như vẹt; cá sấu bơi như cá vàng. Bé phải nghĩ "con này có sống cùng nhà với người không", không chọn theo cách di chuyển.
 > Vì sao là `build_tray`: schema v1 chỉ có block này ở phần Chơi. Kệ bảy món, toàn ảnh chụp.
 
@@ -225,21 +225,17 @@ version: 1
 prompt.en: Pick three pets
 prompt.vi: Chọn ba con thú cưng
 capacity: 3
-success_when: all_required_and_no_limit
-messages.start.en: Pick one that walks, flies and swims.
-messages.start.vi: Em chọn một con biết đi, một con biết bay, một con biết bơi nhé.
-messages.full.en: No more room! Tap one to take it off.
-messages.full.vi: Hết chỗ rồi! Em chạm vào để bỏ ra nhé.
+success_when: fill_no_limit
+messages.start.en: Which ones live in our homes?
+messages.start.vi: Con nào sống cùng nhà với mình nhỉ?
 messages.balanced.en: Great! Pets can walk, fly or swim.
 messages.balanced.vi: Tuyệt! Thú cưng có con biết đi, có con biết bay, có con biết bơi.
 messages.has_limited.en: That one is wild. It lives free.
 messages.has_limited.vi: Con này là động vật hoang dã. Nó sống tự do.
-messages.missing.tray_walk.en: You still need a pet that walks.
-messages.missing.tray_walk.vi: Em còn thiếu một thú cưng biết đi.
-messages.missing.tray_fly.en: You still need a pet that flies.
-messages.missing.tray_fly.vi: Em còn thiếu một thú cưng biết bay.
-messages.missing.tray_swim.en: You still need a pet that swims.
-messages.missing.tray_swim.vi: Em còn thiếu một thú cưng biết bơi.
+> Lời nhắn `has_limited` đúng với cả ba món bẫy (voọc, cò, cá sấu đều hoang dã).
+> SK-072: bỏ `messages.full`, `messages.missing.*`. `start` cũ "Pick one that walks, flies and swims." nêu ba nhóm, đã đổi; câu mới hỏi đúng điều bé phải nghĩ (sống cùng nhà hay không). Kệ chỉ có hai thú cưng biết đi (chó, mèo), nên ba thú cưng nào cũng có vẹt hoặc cá vàng; `balanced` nói chung về thú cưng nên giữ.
+> **SK-072, Chơi mất một phần ý chính:** khay không còn buộc chọn cả vẹt lẫn cá vàng; ý sửa `pets_have_four_legs` yếu hơn nhưng còn (khay đạt luôn có ít nhất một thú cưng không bốn chân).
+> Khối này tạm thời: SK-071 bước 1 sẽ thay khay bài này bằng `sort_into_groups`.
 
 #### group tray_walk
 label.en: Walks
@@ -656,7 +652,7 @@ image.alt.vi: Con voọc trên cây
   - Quiz: `true_false` (q1 Đúng, q3 Sai), `single_choice` (q2, q4, q5, q6, mỗi câu ba lựa chọn). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`pets_have_four_legs`).
   - `true_false` không có `labels` (Explorer hiện biểu tượng gật đầu, lắc đầu).
 - **Vị trí đáp án đúng:** hết hiệu lực 15/11 (SK-047, app xáo lựa chọn).
-- **Màn Chơi, ví dụ để kiểm:** mở màn → `start`; Con chó, Vẹt yến phụng, Cá vàng → `balanced`; Con mèo, Con chó, Cá vàng (thiếu nhóm bay) → `missing.tray_fly`; chạm thêm Con cò → `full`; bỏ Con mèo, đặt Con cò → `has_limited`.
+- **Màn Chơi, ví dụ để kiểm (`fill_no_limit`, SK-072):** mở màn → `start`; Con chó, Vẹt yến phụng, Cá vàng → `balanced`; Con mèo, Con chó, Cá vàng → `balanced` (không cần đủ ba nhóm); Con chó, Con mèo → `start`; kéo Con voọc, Con cò hay Cá sấu vào khay (kể cả khi khay đã đạt) → bị từ chối, đọc `has_limited`, khay không đổi.
 - **Số từ EN trên một màn (Explorer tối đa mười lăm):** Khởi động và Quiz đều dưới mười lăm nếu chỉ tính câu hỏi (hình không chữ, lựa chọn không chữ). Màn nhiều chữ nhất là q4 (tám từ câu hỏi). Gợi ý và giải thích hiện sau khi chạm, nên tính riêng. Màn Học: mỗi ô một câu tối đa tám từ. Màn Chơi: lệnh ba từ, lời nhắn tối đa tám từ, nhưng nhãn bảy món và bốn chip nhóm cộng lại vượt mười lăm; xem câu hỏi cho ios-dev ở ticket.
 - **Câu "Em nghĩ sao?"** (đề xuất schema v1.1 `think_first`, như các chủ đề Discoverer), đặt trước phần Học:
   - Câu: "Are people animals? What do you think?" · "Con người có phải là động vật không? Em nghĩ sao?"

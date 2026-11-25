@@ -201,32 +201,26 @@ term_keys: life_cycle, born
 
 ## Chơi
 
-> Bé chọn ba vật sống ở ba chặng: một con còn nhỏ (chó con mới sinh hoặc gà con), một con đã lớn (mèo hoặc gà mái), một vật sống đã già (chó già hoặc cây già). Đạt khi đủ ba nhóm và không chọn đồ chơi.
+> Bé chọn ba vật sống; kệ chia ba chặng: còn nhỏ (chó con mới sinh, gà con), đã lớn (mèo, gà mái), đã già (chó già, cây già). Đạt khi khay có đủ ba vật sống (SK-072, `fill_no_limit`: không cần mỗi chặng một món; chó con mới sinh, gà con, con mèo vẫn đạt). Đồ chơi không vào khay: nó trượt về kệ và app đọc `has_limited`.
+> SK-072 (25/11): **Chơi mất ý chính của bài** (kể các chặng của vòng đời: còn nhỏ, đã lớn, đã già). Trước đây bé phải chọn mỗi chặng một món; nay trò chơi chỉ còn kiểm "vật sống hay đồ chơi" (ôn *Sinh vật sống ở đâu?* bài một). `prompt` cũ "Young, grown-up and old" · "Còn nhỏ, đã lớn và đã già" và `balanced` cũ "Great! Born, grown up, then old." · "Tuyệt! Sinh ra, lớn lên, rồi già đi." nói ba chặng nên sai khi bé chọn ba món cùng chặng; đổi cả hai. Đã báo trong ticket SK-072, chờ SK-071 (xếp vào giỏ theo chặng).
 > Món bẫy: khủng long đồ chơi và vịt cao su, trông như con vật nhưng không sinh ra, không lớn lên, không già đi. Kệ tám món, toàn ảnh chụp.
 
 ### tray
 id: 88212ce5-9a1f-4a62-9866-ff659da501a3
 type: build_tray
 version: 1
-prompt.en: Young, grown-up and old
-prompt.vi: Còn nhỏ, đã lớn và đã già
+prompt.en: Pick three living things
+prompt.vi: Chọn ba vật sống
 capacity: 3
-success_when: all_required_and_no_limit
-messages.start.en: Find one baby, one grown-up, one old.
-messages.start.vi: Em tìm ba vật sống: còn nhỏ, đã lớn và đã già nhé.
-messages.full.en: No more room! Tap one to take it off.
-messages.full.vi: Hết chỗ rồi! Em chạm vào để bỏ ra nhé.
-messages.balanced.en: Great! Born, grown up, then old.
-messages.balanced.vi: Tuyệt! Sinh ra, lớn lên, rồi già đi.
+success_when: fill_no_limit
+messages.start.en: Pick three living things.
+messages.start.vi: Em chọn ba vật sống nhé.
+messages.balanced.en: Great! Living things are born and grow.
+messages.balanced.vi: Tuyệt! Vật sống sinh ra rồi lớn lên.
 messages.has_limited.en: That toy is not alive. It never grows.
 messages.has_limited.vi: Đồ chơi không phải vật sống, không bao giờ lớn lên.
-messages.missing.tray_baby.en: You still need a baby.
-messages.missing.tray_baby.vi: Em còn thiếu một vật sống còn nhỏ.
-messages.missing.tray_grown.en: You still need a grown-up.
-messages.missing.tray_grown.vi: Em còn thiếu một con vật đã lớn.
-messages.missing.tray_old.en: You still need an old one.
-messages.missing.tray_old.vi: Em còn thiếu một vật sống đã già.
-> Lời nhắn `has_limited` đúng với cả hai món bẫy.
+> Lời nhắn `has_limited` đúng với cả hai món bẫy (khủng long đồ chơi, vịt cao su). Lời nhắn `balanced` đúng chữ ý chính một, đúng với mọi bộ ba đạt (chó con, gà con, gà mái, mèo, chó già, cây già đều sinh ra rồi lớn lên).
+> SK-072 (25/11): `success_when` đổi sang `fill_no_limit`; bỏ `messages.full` và ba `messages.missing.*`. Đổi `prompt`, `start` (cũ "Find one baby, one grown-up, one old." · "Em tìm ba vật sống: còn nhỏ, đã lớn và đã già nhé.") và `balanced` (ghi chú ở mục Chơi). Sinh lại sáu clip (`prompt`, `start`, `balanced`, EN và VI).
 
 #### group tray_baby
 label.en: Baby
@@ -609,7 +603,7 @@ image.alt.vi: Chó mẹ và đàn chó con
 
 - **Block và format:** Học `explore_groups` năm nhóm + `word_list` (life_cycle, born). Chơi `build_tray` ba chỗ, ba nhóm `required`, một nhóm `limit`, tám món. Khởi động `true_false` (w1 Sai, w2 Đúng). Quiz `single_choice` (q1, q5; ba lựa chọn), `true_false` (q2 Đúng, q3 Sai, q6 Sai), `order_sequence` (q4). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`life_cycle_two_stages`). Không có `labels` ở câu `true_false`.
 - **`order_sequence` q4:** thứ tự đúng `q4_born`, `q4_grow`, `q4_old`.
-- **Màn Chơi, ví dụ để kiểm:** Chó con mới sinh, Con mèo, Chó già → `balanced`; Gà con, Gà mái, Cây già → `balanced`; Gà con, Chó con mới sinh, Chó già → `missing.tray_grown`; Vịt cao su, Gà mái, Chó già → `has_limited`.
+- **Màn Chơi, ví dụ để kiểm (SK-072, `fill_no_limit`):** Chó con mới sinh, Con mèo, Chó già → `balanced`; Gà con, Chó con mới sinh, Chó già → `balanced`; Gà mái, Cây già (hai món) → `start`; đưa Vịt cao su hay Khủng long đồ chơi vào → món bị từ chối, trượt về kệ, app đọc `has_limited`, khay không đổi.
 - **Khởi động trỏ:** w1 → `sinh-vat-song-o-dau/vat-song-hay-khong-song`, w2 → `cay-quanh-em/cay-moc-len-tu-hat` (đều đã có id).
 - **Thưởng:** bộ mới `set: life_cycles`; cần khoá `collectible.set.life_cycles` (ios-dev, SK-053).
 - **Từ EN có thể ngoài Starters/Movers:** life cycle, born, newborn, grown-up, puppies, grey, mango, seed, dinosaur, rubber duck, trunk, rough, branches.

@@ -192,32 +192,26 @@ term_keys: stem, flower
 
 ## Chơi
 
-> Bé tìm ba chặng của cây có hoa: một nụ, một bông hoa (hoa mười giờ hoặc hoa bí), một quả (quả bí non hoặc quả xoài xanh). Đạt khi đủ ba nhóm và không chọn thứ không từ cây.
+> Bé tìm ba chặng của cây có hoa: một nụ, một bông hoa (hoa mười giờ hoặc hoa bí), một quả (quả bí non hoặc quả xoài xanh). Đạt khi khay có đủ ba món mọc ra từ cây, không cần mỗi chặng một món (`fill_no_limit`, SK-072); món bẫy bị từ chối, không lên khay.
 > Món bẫy: trứng (tròn như quả, nhưng do gà đẻ; câu starter quiz của sườn Y2 L7 "trứng không phải bộ phận của cây"), bi thuỷ tinh (tròn như quả nhỏ). Kệ bảy món, toàn ảnh chụp.
 
 ### tray
 id: 88761314-fcbe-440b-a823-136f11060dc7
 type: build_tray
 version: 1
-prompt.en: Find a bud, a flower and a fruit
-prompt.vi: Tìm một nụ, một bông hoa và một quả
+prompt.en: Find what grows on a plant
+prompt.vi: Tìm những thứ mọc ra từ cây
 capacity: 3
-success_when: all_required_and_no_limit
+success_when: fill_no_limit
 messages.start.en: Look closely at each picture.
 messages.start.vi: Em nhìn kỹ từng hình nhé.
-messages.full.en: No more room! Tap one to take it off.
-messages.full.vi: Hết chỗ rồi! Em chạm vào để bỏ ra nhé.
 messages.balanced.en: Great! A bud becomes a flower, then fruit.
 messages.balanced.vi: Tuyệt! Nụ thành hoa, rồi thành quả.
 messages.has_limited.en: That one is not from a plant.
 messages.has_limited.vi: Món này không phải từ cây mà ra.
-messages.missing.tray_buds.en: You still need a bud.
-messages.missing.tray_buds.vi: Em còn thiếu một nụ hoa.
-messages.missing.tray_flowers.en: You still need a flower.
-messages.missing.tray_flowers.vi: Em còn thiếu một bông hoa.
-messages.missing.tray_fruits.en: You still need a fruit.
-messages.missing.tray_fruits.vi: Em còn thiếu một quả.
-> Lời nhắn `has_limited` đúng với cả hai món bẫy.
+> Lời nhắn `has_limited` đúng với cả hai món bẫy (trứng, bi thuỷ tinh).
+> SK-072: bỏ `messages.full`, `messages.missing.*`. `prompt` cũ "Find a bud, a flower and a fruit" · "Tìm một nụ, một bông hoa và một quả" đòi mỗi nhóm một món, đã đổi. `start` không nêu nhóm nên giữ. `balanced` nói chung về cây (nụ thành hoa, rồi thành quả), vẫn đúng khi khay có hai bông hoa và một quả.
+> **SK-072, Chơi mất ý chính:** bỏ "đủ nhóm" thì khay không còn đòi đủ nụ, hoa, quả (ý chính ba "nụ, rồi hoa, rồi quả"). Khay chỉ còn ý "thứ mọc ra từ cây; trứng, bi thì không". Ý ba chặng vẫn có ở câu q4 (`order_sequence`) và lời `balanced`. Chờ SK-071 (xếp vào giỏ).
 
 #### group tray_buds
 label.en: Bud
@@ -611,6 +605,6 @@ image.alt.vi: Hoa tươi màu có lá mọng
 
 - **Block và format:** Học `explore_groups` bốn nhóm + `word_list` (stem, flower). Chơi `build_tray` ba chỗ, ba nhóm `required`, một nhóm `limit`, bảy món. Khởi động `single_choice` (w1, hai lựa chọn), `true_false` (w2 Sai). Quiz `single_choice` (q1, q3, q5; ba lựa chọn), `true_false` (q2 Đúng, q6 Sai), `order_sequence` (q4). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`plant_same_all_year`). Không có `labels` ở câu `true_false`.
 - **`order_sequence` q4:** thứ tự đúng `q4_bud`, `q4_flower`, `q4_pumpkin`.
-- **Màn Chơi, ví dụ để kiểm:** Nụ hoa bí, Hoa bí, Quả bí non → `balanced`; Nụ hoa bí, Hoa mười giờ, Quả xoài xanh → `balanced`; Hoa bí, Hoa mười giờ, Quả bí non → `missing.tray_buds`; Nụ hoa bí, Hoa bí, Trứng → `has_limited`.
+- **Màn Chơi, ví dụ để kiểm (`fill_no_limit`, SK-072):** Nụ hoa bí, Hoa bí, Quả bí non → `balanced`; Hoa bí, Hoa mười giờ, Quả bí non → `balanced` (không cần đủ ba chặng); Nụ hoa bí, Quả xoài xanh → `start`; kéo Trứng hay Bi thuỷ tinh vào khay → bị từ chối, đọc `has_limited`, khay không đổi.
 - **Khởi động trỏ:** w1 → `cay-quanh-em/cay-to-re-than-canh-la` (bài 3 phải có id trước), w2 → `sinh-vat-song-o-dau/vat-song-nao-cung-cu-dong` (đã có id).
 - **Từ EN có thể ngoài Starters/Movers:** stem, bud, flowering plant, hand lens, hollow, water spinach, chilli, pumpkin, vine, petals, sensitive plant, ten o'clock flower.

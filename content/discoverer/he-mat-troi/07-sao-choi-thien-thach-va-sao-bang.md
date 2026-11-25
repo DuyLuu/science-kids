@@ -306,8 +306,9 @@ messages.full.en: No more room! Tap one to take it off.
 messages.full.vi: Hết chỗ rồi! Em chạm vào để bỏ ra nhé.
 messages.balanced.en: Great! All three come from space.
 messages.balanced.vi: Tuyệt! Cả ba đều đến từ vũ trụ.
-messages.has_limited.en: That one is not from space. Tap it to take it off.
-messages.has_limited.vi: Thứ đó không đến từ vũ trụ. Em chạm vào để bỏ ra nhé.
+messages.has_limited.en: That one is not from space.
+messages.has_limited.vi: Thứ đó không đến từ vũ trụ.
+> SK-072 (25/11): bỏ vế "Tap it to take it off." · "Em chạm vào để bỏ ra nhé." Món sai giờ không vào khay, nên không có gì để bỏ ra. Sinh lại hai clip.
 messages.missing.tray_comet_group.en: You still need an icy comet with a tail.
 messages.missing.tray_comet_group.vi: Em còn thiếu một sao chổi có đuôi.
 messages.missing.tray_shooting_group.en: You still need a shooting star.

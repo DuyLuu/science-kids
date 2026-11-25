@@ -199,7 +199,8 @@ term_keys: move, alive
 
 ## Chơi
 
-> Bé chọn ba con vật di chuyển khác nhau: một con biết đi, một con biết bơi, một con biết bay. Đạt khi đủ ba nhóm và không chọn đồ vật nào.
+> Bé chọn ba con vật biết di chuyển; kệ có con biết đi (mèo, chó), biết bơi (cá chép), biết bay (chim sẻ, cò). Đạt khi khay có đủ ba con vật (SK-072, `fill_no_limit`: không cần mỗi kiểu di chuyển một con; con mèo, con chó, chim sẻ vẫn đạt). Đồ vật không vào khay: nó trượt về kệ và app đọc `has_limited`.
+> SK-072 (25/11): bỏ "đủ nhóm" làm Chơi **mất một phần ý chính một** (con vật di chuyển nhiều kiểu: đi, bơi, bay): bé có thể chọn hai con biết đi và một con biết bay. Ý chính ba (có thứ cử động được nhưng không phải vật sống) còn nguyên nhờ ba bẫy. `prompt` cũ "Pick three animals that move differently" · "Chọn ba con vật di chuyển khác nhau" và `balanced` cũ "Great! They each move in their own way." · "Tuyệt! Mỗi con di chuyển một kiểu." sai khi hai con cùng kiểu; đổi cả hai. Đã báo trong ticket SK-072.
 > Món bẫy cử động giống một nhóm: ô tô đồ chơi chạy (giống "Biết đi"), bóng bay bay lên (giống "Biết bay"), khủng long đồ chơi có chân. Không có món bẫy cho nhóm "Biết bơi" vì đồ chơi nổi (vịt nhựa) là ví dụ của nguồn tham khảo.
 > Kệ tám món, toàn ảnh chụp. Cấu trúc ba nhóm đi, bơi, bay giống kệ bài một chủ đề trước; ý khác: ở đây món bẫy là đồ vật biết cử động.
 
@@ -207,24 +208,18 @@ term_keys: move, alive
 id: 9d91a8ae-c2a5-4742-b563-9a15234c3801
 type: build_tray
 version: 1
-prompt.en: Pick three animals that move differently
-prompt.vi: Chọn ba con vật di chuyển khác nhau
+prompt.en: Pick three animals that move
+prompt.vi: Chọn ba con vật biết di chuyển
 capacity: 3
-success_when: all_required_and_no_limit
-messages.start.en: Find one that walks, swims and flies.
-messages.start.vi: Em tìm một con biết đi, một con biết bơi, một con biết bay nhé.
-messages.full.en: No more room! Tap one to take it off.
-messages.full.vi: Hết chỗ rồi! Em chạm vào để bỏ ra nhé.
-messages.balanced.en: Great! They each move in their own way.
-messages.balanced.vi: Tuyệt! Mỗi con di chuyển một kiểu.
-messages.has_limited.en: That one moves, but it is not alive.
-messages.has_limited.vi: Thứ này cử động được, nhưng không phải vật sống.
-messages.missing.tray_walk.en: You still need one that walks.
-messages.missing.tray_walk.vi: Em còn thiếu một con biết đi.
-messages.missing.tray_swim.en: You still need one that swims.
-messages.missing.tray_swim.vi: Em còn thiếu một con biết bơi.
-messages.missing.tray_fly.en: You still need one that flies.
-messages.missing.tray_fly.vi: Em còn thiếu một con biết bay.
+success_when: fill_no_limit
+messages.start.en: Pick three animals that move.
+messages.start.vi: Em chọn ba con vật biết di chuyển nhé.
+messages.balanced.en: Great! All three are alive and move.
+messages.balanced.vi: Tuyệt! Cả ba đều là vật sống và biết di chuyển.
+messages.has_limited.en: Things can move, but they are not alive.
+messages.has_limited.vi: Đồ vật có thể cử động, nhưng không phải vật sống.
+> Lời nhắn `has_limited` đúng với cả ba món bẫy (ô tô đồ chơi, bóng bay, khủng long đồ chơi). SK-072 đổi câu cũ "That one moves, but it is not alive." · "Thứ này cử động được, nhưng không phải vật sống.": giờ câu phát mỗi lần bé đưa một món bẫy vào, mà khủng long đồ chơi tự nó không cử động. Câu mới nói chung về đồ vật (ý chính ba), đúng với cả ba món. Lời nhắn `balanced` đối lại `has_limited` (sống và di chuyển), đúng với mọi bộ ba đạt.
+> SK-072 (25/11): `success_when` đổi sang `fill_no_limit`; bỏ `messages.full` và ba `messages.missing.*`. Đổi `prompt`, `start` (cũ "Find one that walks, swims and flies." · "Em tìm một con biết đi, một con biết bơi, một con biết bay nhé.") và `balanced` (ghi chú ở mục Chơi), `has_limited` (ghi chú ngay trên). Sinh lại tám clip (`prompt`, `start`, `balanced`, `has_limited`, EN và VI).
 
 #### group tray_walk
 label.en: Walks
@@ -617,5 +612,5 @@ image.alt.vi: Cây trinh nữ có hoa màu hồng
 
 - **Block và format:** Học `explore_groups` bốn nhóm + `word_list` (move, alive). Chơi `build_tray` ba chỗ, ba nhóm `required`, một nhóm `limit`, tám món. Khởi động `single_choice` (w1, w2; hai lựa chọn). Quiz `single_choice` (q1, q3, q6), `true_false` (q2 Đúng, q5 Sai), `order_sequence` (q4). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`moving_means_alive`).
 - **Vị trí đáp án đúng:** hết hiệu lực 15/11 (SK-047, app xáo lựa chọn và thẻ xếp thứ tự). q4 thứ tự đúng: dây mướp, ốc sên, con cò.
-- **Màn Chơi, ví dụ để kiểm:** Con mèo, Cá chép, Chim sẻ → `balanced`; Con chó, Cá chép, Quả bóng bay → `has_limited`; Con mèo, Con chó, Con cò → `missing.tray_swim`.
+- **Màn Chơi, ví dụ để kiểm (SK-072, `fill_no_limit`):** Con mèo, Cá chép, Chim sẻ → `balanced`; Con mèo, Con chó, Con cò → `balanced`; Con chó, Cá chép (hai món) → `start`; đưa Quả bóng bay, Ô tô đồ chơi hay Khủng long đồ chơi vào → món bị từ chối, trượt về kệ, app đọc `has_limited`, khay không đổi.
 - **Từ EN có thể ngoài Starters/Movers:** move, alive, slowly, sensitive plant, vine, egret, carp, balloon, swing, fold.

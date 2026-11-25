@@ -124,23 +124,62 @@ import Testing
         defer { harness.cleanUp() }
         let session = harness.session()
         let tray = try #require(session.tray)
-        #expect(session.addToTray("tray_rice"))
-        #expect(!session.addToTray("tray_rice"), "already in: no change (the old tap would take it out)")
+        #expect(session.addToTray("tray_rice") == .added)
+        #expect(session.addToTray("tray_rice") == .unchanged, "already in: no change (the old tap would take it out)")
         #expect(session.trayState?.tray == ["tray_rice"])
         session.removeFromTray("tray_fish")
         #expect(session.trayState?.tray == ["tray_rice"], "not in: no change")
         session.removeFromTray("tray_rice")
         #expect(session.trayState?.tray == [])
         // Fill the tray, then one more: the tray stays, the engine says `full`.
-        let keys = tray.items.map(\.key)
-        for key in keys.prefix(tray.capacity) { session.addToTray(key) }
+        let limitGroups = Set(tray.groups.filter { $0.role == .limit }.map(\.key))
+        let keys = tray.items.filter { !limitGroups.contains($0.group) }.map(\.key)
+        for key in keys.prefix(tray.capacity) { #expect(session.addToTray(key) == .added) }
         let full = session.trayState?.tray
         #expect(full?.count == tray.capacity)
         if let extra = keys.dropFirst(tray.capacity).first {
-            #expect(!session.addToTray(extra))
+            #expect(session.addOutcome(extra) == .full)
+            #expect(session.addToTray(extra) == .full)
             #expect(session.trayState?.tray == full)
             #expect(session.trayState?.message == .full)
         }
+    }
+
+    /// SK-072: a `limit` item never goes on the tray, before any room check, and is never ticked;
+    /// the flag is about the last tap only, and a tray that already succeeded stays `balanced`.
+    @Test func limitItemIsRefused() throws {
+        let harness = try SessionHarness()
+        defer { harness.cleanUp() }
+        let session = harness.session()
+        let tray = try #require(session.tray)
+        #expect(tray.successWhen == .allRequiredAndNoLimit)
+        #expect(session.addOutcome("tray_candy") == .refused)
+        #expect(session.trayState?.refused == false, "addOutcome only looks")
+        #expect(session.addToTray("tray_candy") == .refused)
+        #expect(session.trayState?.tray == [])
+        #expect(session.trayState?.refused == true)
+        #expect(session.trayState?.full == false)
+        #expect(session.trayState?.hasLimited == false, "nothing of the limit group is on the tray")
+        #expect(session.trayState?.message == .hasLimited)
+        #expect(session.trayMessage == tray.messages.hasLimited)
+        #expect(session.progress.tray == [])
+        #expect(session.addToTray("tray_candy") == .refused, "twice: still refused, tray unchanged")
+        #expect(session.trayState?.tray == [])
+        #expect(session.addToTray("tray_rice") == .added)
+        #expect(session.trayState?.refused == false)
+        // Fill to the tray's capacity and success, then try the limit item again.
+        for key in ["tray_fish", "tray_greens"] { session.addToTray(key) }
+        #expect(session.trayState?.success == true)
+        #expect(session.addToTray("tray_soda") == .refused)
+        #expect(session.trayState?.success == true)
+        #expect(session.trayState?.refused == true)
+        #expect(session.trayState?.message == .balanced, "T2: the tray's message stays balanced")
+        #expect(session.trayState?.tray == ["tray_rice", "tray_fish", "tray_greens"])
+        // The voice for the refused item is always `has_limited`, after its name.
+        let soda = try #require(tray.items.first { $0.key == "tray_soda" })
+        #expect(session.trayRefusedUtterance(soda).id == "play.refused.tray_soda")
+        #expect(session.trayRefusedUtterance(soda).clips
+                == session.utterance("x", soda.label, tray.messages.hasLimited).clips)
     }
 
     /// The hint flag goes in the attempts' folder, per child.

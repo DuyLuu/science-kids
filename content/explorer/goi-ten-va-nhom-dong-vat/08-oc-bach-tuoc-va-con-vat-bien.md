@@ -221,7 +221,7 @@ term_keys: octopus, starfish, sponge
 
 ## Chơi
 
-> Bé chọn ba con không có xương sống: một con thân mềm, một con da có gai, một con thân đầy lỗ. Đạt khi đủ ba nhóm và không chọn con có xương sống.
+> Bé chọn ba con không có xương sống; kệ có con thân mềm (bạch tuộc, ốc sên), da có gai (sao biển, nhím biển), thân đầy lỗ (bọt biển). Đạt khi khay có đủ ba con không xương sống, không cần mỗi nhóm một con (`fill_no_limit`, SK-072); con có xương sống bị từ chối, không lên khay.
 > Món bẫy: cá ngựa trông không giống cá nhưng là cá, có xương sống; cá heo sống dưới biển nhưng là động vật có vú (bài hai, bốn).
 > Sứa không có ở kệ (không thuộc ba nhóm của kệ). Nhãn `limit` "Has a backbone" · "Có xương sống" như bài bảy (lý do ghi ở bài bảy), màu `do_son` như mọi nhóm bẫy.
 > Kệ bảy món, toàn ảnh chụp.
@@ -233,21 +233,16 @@ version: 1
 prompt.en: Pick three animals with no backbone
 prompt.vi: Chọn ba con vật không có xương sống
 capacity: 3
-success_when: all_required_and_no_limit
-messages.start.en: Find a soft body, spiny skin and holes.
-messages.start.vi: Em tìm một con thân mềm, một con da có gai, một con thân đầy lỗ nhé.
-messages.full.en: No more room! Tap one to take it off.
-messages.full.vi: Hết chỗ rồi! Em chạm vào để bỏ ra nhé.
+success_when: fill_no_limit
+messages.start.en: Pick three animals without a backbone.
+messages.start.vi: Em chọn ba con vật không có xương sống nhé.
 messages.balanced.en: Great! None of them has a backbone.
 messages.balanced.vi: Tuyệt! Không con nào có xương sống.
 messages.has_limited.en: That one has a backbone.
 messages.has_limited.vi: Con này có xương sống.
-messages.missing.tray_soft.en: You still need a soft body.
-messages.missing.tray_soft.vi: Em còn thiếu một con thân mềm.
-messages.missing.tray_spiny.en: You still need one with spiny skin.
-messages.missing.tray_spiny.vi: Em còn thiếu một con da có gai.
-messages.missing.tray_holes.en: You still need one full of holes.
-messages.missing.tray_holes.vi: Em còn thiếu một con thân đầy lỗ.
+> Lời nhắn `has_limited` đúng với cả hai món bẫy (cá ngựa, cá heo).
+> SK-072: bỏ `messages.full`, `messages.missing.*`. `start` cũ "Find a soft body, spiny skin and holes." nêu ba nhóm, đã đổi (cùng câu với bài bảy, dùng chung clip). `prompt`, `balanced` đúng với mọi khay ba con không xương sống nên giữ.
+> **SK-072, Chơi mất một phần ý chính:** khay không còn đòi đủ thân mềm, da có gai, thân đầy lỗ; bé chọn bạch tuộc, ốc sên, sao biển vẫn đạt. Ý "không có xương sống" (và bẫy cá ngựa, cá heo) còn nguyên. Chờ SK-071 (xếp vào giỏ).
 
 #### group tray_soft
 label.en: Soft body
@@ -653,6 +648,6 @@ image.alt.vi: Con bạch tuộc dưới biển
 - **q4 và q5 chỉ khác chữ "không"** ("Which animal has no backbone?" rồi "Which one has a backbone?"; rà chữ tester 13/11 n13): đề xuất ios-dev cho giọng đọc chậm hơn ở hai câu này hoặc nhấn chữ "no" · "không" (ví dụ chèn khoảng lặng ngắn trước chữ đó khi sinh giọng). Giữ thứ tự q4 trước q5.
 - **Khoá `q3`** (n16, không đổi): hình gốc bãi biển mang khoá của câu hỏi `q3` bài này (khoá câu theo luật `q1`…`q6`, không đổi tên được). Câu q4 trỏ `q3` không có `ở bài`; câu q5 trỏ `q3` ở bài `ho-hap/vi-sao-ta-phai-tho` (sân nhà). Designer lưu ý khi dựng `same_as`.
 - **Vị trí đáp án đúng:** hết hiệu lực 15/11 (SK-047, app xáo lựa chọn).
-- **Màn Chơi, ví dụ để kiểm:** Bạch tuộc, Sao biển, Bọt biển → `balanced`; Con ốc sên, Nhím biển, Cá ngựa → `has_limited`; Bạch tuộc, Con ốc sên, Sao biển → `missing.tray_holes`.
+- **Màn Chơi, ví dụ để kiểm (`fill_no_limit`, SK-072):** Bạch tuộc, Sao biển, Bọt biển → `balanced`; Bạch tuộc, Con ốc sên, Sao biển → `balanced` (không cần đủ ba nhóm); Con ốc sên, Nhím biển → `start`; kéo Cá ngựa hay Cá heo vào khay → bị từ chối, đọc `has_limited`, khay không đổi.
 - **Syllabus:** bài mới, chưa có trong `content/syllabus.json`.
 - **Từ EN có thể ngoài Starters/Movers:** octopus, starfish, sponge, jellyfish, sea urchin, seahorse, squid, mollusc, spiny, sting.

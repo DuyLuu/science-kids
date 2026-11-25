@@ -39,11 +39,17 @@ import Testing
         for order in [["tray_crab", "tray_ant", "tray_spider"], ["tray_spider", "tray_crab", "tray_ant"]] {
             #expect(try buildTray(block: tray.trayRules, tray: [], taps: order).get().success, "\(order)")
         }
-        // The screen of the failure: the ant's tap lost, spider and crab on the tray.
+        // The screen of the failure: the ant's tap lost, spider and crab on the tray. SK-072: with
+        // `fill_no_limit` (the pack after SK-072) the message is `start`, no group is "missing".
         let withoutAnt = try buildTray(block: tray.trayRules, tray: [], taps: ["tray_spider", "tray_crab"]).get()
         #expect(!withoutAnt.success)
-        #expect(withoutAnt.message == .missing(group: "tray_six"))
-        #expect(tray.text(for: withoutAnt.message)?.en == "You still need an animal with six legs.")
+        if tray.successWhen == .fillNoLimit {
+            #expect(withoutAnt.message == .start)
+            #expect(withoutAnt.missing.isEmpty)
+        } else {
+            #expect(withoutAnt.message == .missing(group: "tray_six"))
+            #expect(tray.text(for: withoutAnt.message)?.en == "You still need an animal with six legs.")
+        }
         // A tap on a picture already on the tray takes it off (a resumed attempt the harness taps again).
         #expect(try buildTray(block: tray.trayRules, tray: ["tray_ant"], taps: ["tray_ant"]).get().tray.isEmpty)
     }
@@ -76,11 +82,24 @@ import Testing
                 if topic.topic.slug == "song-ho-va-vong-tuan-hoan-nuoc" { rivers += 1 }
                 let required = tray.groups.filter { $0.role.rawValue == "required" }
                 #expect(required.count <= tray.capacity, "\(lesson.slug)")
-                let picks = required.compactMap { group in tray.items.first { $0.group == group.key }?.key }
+                var picks = required.compactMap { group in tray.items.first { $0.group == group.key }?.key }
                 #expect(picks.count == required.count, "\(lesson.slug): a required group with no item")
+                // SK-072: Explorer `fill_no_limit` needs `capacity` items, whatever their groups.
+                let limitGroups = Set(tray.groups.filter { $0.role.rawValue == "limit" }.map(\.key))
+                let right = tray.items.filter { !limitGroups.contains($0.group) }.map(\.key)
+                if tray.successWhen == .fillNoLimit {
+                    picks += right.filter { !picks.contains($0) }.prefix(max(0, tray.capacity - picks.count))
+                }
                 for taps in [picks, Array(picks.reversed())] {
                     let state = try buildTray(block: tray.trayRules, tray: [], taps: taps).get()
                     #expect(state.success, "\(lesson.slug) \(taps): \(state.message.code)")
+                }
+                // SK-072: every `limit` item is refused, on an empty tray and on a done one.
+                for item in tray.items where limitGroups.contains(item.group) {
+                    let empty = try buildTray(block: tray.trayRules, tray: [], taps: [item.key]).get()
+                    #expect(empty.refused && empty.tray.isEmpty && empty.message == .hasLimited, "\(lesson.slug) \(item.key)")
+                    let done = try buildTray(block: tray.trayRules, tray: [], taps: picks + [item.key]).get()
+                    #expect(done.refused && done.success && done.message == .balanced, "\(lesson.slug) \(item.key)")
                 }
             }
         }

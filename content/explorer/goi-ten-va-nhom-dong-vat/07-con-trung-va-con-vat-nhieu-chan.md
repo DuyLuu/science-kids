@@ -241,7 +241,7 @@ term_keys: backbone, insect, spider
 
 ## Chơi
 
-> Bé chọn ba con không có xương sống: một con sáu chân, một con tám chân, một con nhiều hơn tám chân. Đạt khi đủ ba nhóm và không chọn con có xương sống.
+> Bé chọn ba con không có xương sống; kệ có con sáu chân (kiến, bướm), tám chân (nhện), nhiều hơn tám chân (cua, tôm, cuốn chiếu). Đạt khi khay có đủ ba con không xương sống, không cần mỗi nhóm một con (`fill_no_limit`, SK-072); con có xương sống bị từ chối, không lên khay.
 > Dùng ngay các ô Học: bé đếm chân để xếp. Món bẫy giống một nhóm: chim sẻ bay như con bướm; thằn lằn nhỏ bò trên tường như con nhện. Bé phải nghĩ "con này có xương sống không".
 > Rà chữ tester 13/11 (N3), chọn phương án (a): nhóm thứ ba đổi tên thành "More than eight legs" · "Nhiều hơn tám chân", gồm cua, tôm (mười chân) và cuốn chiếu. Tên cũ "Rất nhiều chân" trùng tên ô Học chỉ có cuốn chiếu và rết. Giữ cua, tôm (không chọn (b)): kệ vẫn đủ tám món như khuôn chung, và "nhiều hơn tám" là điều bé đếm được, cả khi bé đếm cua ra tám chân bò cộng hai càng.
 > Nhãn `limit` là "Has a backbone" · "Có xương sống" (tester 13/11 đồng ý giữ, vì "Not without a backbone" là phủ định hai lần); màu `do_son` như nhóm bẫy của sáu bài trước (N1).
@@ -254,22 +254,16 @@ version: 1
 prompt.en: Pick three animals with no backbone
 prompt.vi: Chọn ba con vật không có xương sống
 capacity: 3
-success_when: all_required_and_no_limit
-messages.start.en: Find six legs, eight legs and more.
-messages.start.vi: Em tìm một con sáu chân, một con tám chân, một con nhiều chân hơn nữa nhé.
-messages.full.en: No more room! Tap one to take it off.
-messages.full.vi: Hết chỗ rồi! Em chạm vào để bỏ ra nhé.
+success_when: fill_no_limit
+messages.start.en: Pick three animals without a backbone.
+messages.start.vi: Em chọn ba con vật không có xương sống nhé.
 messages.balanced.en: Great! None of them has a backbone.
 messages.balanced.vi: Tuyệt! Không con nào có xương sống.
 messages.has_limited.en: That one has a backbone.
 messages.has_limited.vi: Con này có xương sống.
-messages.missing.tray_six.en: You still need an animal with six legs.
-messages.missing.tray_six.vi: Em còn thiếu một con sáu chân.
-messages.missing.tray_eight.en: You still need an animal with eight legs.
-messages.missing.tray_eight.vi: Em còn thiếu một con tám chân.
-messages.missing.tray_lots.en: You still need one with more legs.
-messages.missing.tray_lots.vi: Em còn thiếu một con nhiều chân hơn nữa.
-> `messages.start.en` sáu từ.
+> `messages.start.en` sáu từ. Lời nhắn `has_limited` đúng với cả hai món bẫy (chim sẻ, thằn lằn).
+> SK-072: bỏ `messages.full`, `messages.missing.*`. `start` cũ "Find six legs, eight legs and more." nêu ba nhóm, đã đổi. `prompt`, `balanced` đúng với mọi khay ba con không xương sống nên giữ.
+> **SK-072, Chơi mất một phần ý chính:** khay không còn đòi đếm chân để có đủ sáu chân, tám chân, nhiều hơn tám chân; bé chọn cua, tôm, cuốn chiếu vẫn đạt. Ý "không có xương sống" còn nguyên. Chờ SK-071 (xếp vào giỏ).
 
 #### group tray_six
 label.en: Six legs
@@ -651,7 +645,7 @@ image.alt.vi: Đàn kiến vàng làm tổ bằng lá
 
 - **Block và format:** Học `explore_groups` năm nhóm + `word_list` (backbone, insect, spider). Chơi `build_tray` ba chỗ, ba nhóm `required`, một nhóm `limit`, tám món. Khởi động `single_choice` (w1, hai lựa chọn), `true_false` (w2 Sai, w3 Đúng). Quiz `single_choice` (q1, q5), `true_false` (q2 Đúng, q3 Sai, q6 Đúng), `order_sequence` (q4). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`bugs_not_animals`).
 - **Vị trí đáp án đúng:** hết hiệu lực 15/11 (SK-047, app xáo lựa chọn và thẻ xếp thứ tự). q4 thứ tự đúng: kiến, nhện, cuốn chiếu.
-- **Màn Chơi, ví dụ để kiểm:** Con kiến, Con nhện, Con cua → `balanced`; Con bướm, Con nhện, Thằn lằn → `has_limited`; Con kiến, Con bướm, Con tôm → `missing.tray_eight`.
+- **Màn Chơi, ví dụ để kiểm (`fill_no_limit`, SK-072):** Con kiến, Con nhện, Con cua → `balanced`; Con kiến, Con bướm, Con tôm → `balanced` (không cần đủ ba nhóm); Con bướm, Con nhện → `start`; kéo Chim sẻ hay Thằn lằn vào khay → bị từ chối, đọc `has_limited`, khay không đổi.
 - **Bộ thẻ** `set: animals` như sáu bài trước.
 - **Syllabus:** bài mới, chưa có trong `content/syllabus.json`; PM/phiên chính thêm trước khi chạy `ids` (không có `oak_lessons`).
 - **Từ EN có thể ngoài Starters/Movers:** backbone, insect, joints, millipede, centipede, scorpion, grasshopper, arthropod, claws, weaver ant.

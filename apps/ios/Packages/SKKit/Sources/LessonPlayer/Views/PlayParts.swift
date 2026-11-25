@@ -7,7 +7,7 @@ import SwiftUI
 /// SK-059 designer round 2 (Duy 19/11: a shelf of ≤ 6 items is always 2 columns on iPhone, "Cả
 /// hai" included, no scrolling): the part above the shelf is made compact. Canvas `x59-shelf2`,
 /// `x59-shelf2-done`. Explorer on iPhone: header 72 (the companion 56 in its right slot), message
-/// row 112, tray 88, chips 72, gaps 10: 384 pt above the shelf. Discoverer: header 56, message row
+/// row 112, tray 88, gaps 10 (SK-072: no chips row any more). Discoverer: header 56, message row
 /// 64 (English only), tray 76, chips 56.
 struct PlayLayout: Equatable {
     /// Between the blocks of the screen.

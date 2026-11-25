@@ -242,7 +242,8 @@ term_keys: earth, hot, cold
 
 ## Chơi
 
-> Bé chọn ba con vật hoang dã, mỗi con ở một kiểu nơi: nơi lạnh (gấu trắng, chim cánh cụt hoàng đế), nóng và khô (cáo fennec, thằn lằn), nóng và ướt (con lười, chim hồng hoàng). Đạt khi đủ ba nhóm và không chọn vật nuôi.
+> Bé chọn ba con vật hoang dã; kệ chia ba kiểu nơi: nơi lạnh (gấu trắng, chim cánh cụt hoàng đế), nóng và khô (cáo fennec, thằn lằn), nóng và ướt (con lười, chim hồng hoàng). Đạt khi khay có đủ ba con vật hoang dã (SK-072, `fill_no_limit`: không cần mỗi nơi một con; gấu trắng, chim cánh cụt hoàng đế, con lười vẫn đạt). Vật nuôi không vào khay: nó trượt về kệ và app đọc `has_limited`.
+> SK-072 (25/11): **Chơi mất ý chính một** ("Earth has hot, cold, wet and dry places"): trước đây bé phải tìm con vật ở ba kiểu nơi, nay chọn ba con nơi lạnh vẫn đạt. Ý chính ba ("Wild animals need their own wild places") vẫn còn, nhờ hai bẫy vật nuôi. `prompt` cũ "Pick animals from three places" · "Chọn con vật ở ba nơi khác nhau" sai với luật mới nên đổi. Đã báo trong ticket SK-072, chờ SK-071 (xếp vào giỏ theo nơi).
 > Món bẫy là vật nuôi trong chuồng trại ở quê mình (con trâu, con gà mái). Cả hai sống ở Việt Nam nóng và mưa nhiều, nên bé phải nghĩ "nơi sống hoang dã hay chuồng trại" (ý chính ba), không chọn theo nóng, ướt. Con gà mái còn giống chim hồng hoàng, chim cánh cụt (có lông vũ).
 > Lệch `_topic.md` (nhóm "Hot and dry" ghi cáo fennec, lạc đà): dùng thằn lằn (`tray_lizard`, bài 7) thay lạc đà. Lý do: bài 7 dạy "most camels live with people" · "phần lớn lạc đà do người nuôi", và chủ đề không gọi lạc đà là động vật hoang dã; đặt lạc đà ở nhóm bắt buộc ngay cạnh nhãn bẫy "Farm animal" · "Vật nuôi trong chuồng" làm bé lúng túng (lạc đà cũng là vật nuôi). Thằn lằn đuôi gai là con vật hoang dã của sa mạc bé đã gặp ở bài 7 (kệ Chơi, câu q1). Nếu PM muốn giữ lạc đà thì đổi lại món `tray_lizard` thành `tray_camel` (hình `explore_camel`), chữ khác không đổi.
 > Kệ tám món, toàn ảnh dùng lại.
@@ -251,25 +252,18 @@ term_keys: earth, hot, cold
 id: 5c98af49-4277-4152-ae1c-6c38b41d82e7
 type: build_tray
 version: 1
-prompt.en: Pick animals from three places
-prompt.vi: Chọn con vật ở ba nơi khác nhau
+prompt.en: Pick three wild animals
+prompt.vi: Chọn ba con vật hoang dã
 capacity: 3
-success_when: all_required_and_no_limit
-messages.start.en: Find one animal for each place.
-messages.start.vi: Em tìm cho mỗi nơi một con vật nhé.
-messages.full.en: No more room! Tap one to take it off.
-messages.full.vi: Hết chỗ rồi! Em chạm vào để bỏ ra nhé.
+success_when: fill_no_limit
+messages.start.en: Pick three wild animals.
+messages.start.vi: Em chọn ba con vật hoang dã nhé.
 messages.balanced.en: Great! Each one lives in its own place.
 messages.balanced.vi: Tuyệt! Mỗi con sống ở đúng nơi của nó.
 messages.has_limited.en: That one lives on a farm.
 messages.has_limited.vi: Con này sống ở chuồng trại.
-messages.missing.tray_cold.en: Now find one from a cold place.
-messages.missing.tray_cold.vi: Em tìm thêm một con ở nơi lạnh nhé.
-messages.missing.tray_hot_dry.en: Now find one from a hot, dry place.
-messages.missing.tray_hot_dry.vi: Em tìm thêm một con ở nơi nóng và khô nhé.
-messages.missing.tray_hot_wet.en: Now find one from a hot, wet place.
-messages.missing.tray_hot_wet.vi: Em tìm thêm một con ở nơi nóng và ướt nhé.
-> Lời nhắn `has_limited` đúng với cả hai món bẫy (trâu và gà mái đều sống ở chuồng trại). Lời nhắn `balanced` không gọi các con là "động vật hoang dã" (đúng cả khi PM đổi lại lạc đà).
+> Lời nhắn `has_limited` đúng với cả hai món bẫy (trâu và gà mái đều sống ở chuồng trại). Lời nhắn `balanced` không gọi các con là "động vật hoang dã" (đúng cả khi PM đổi lại lạc đà), và đúng cả khi ba con cùng một kiểu nơi (gấu trắng và chim cánh cụt hoàng đế cùng nơi lạnh nhưng mỗi con một nơi riêng).
+> SK-072 (25/11): `success_when` đổi sang `fill_no_limit`; bỏ `messages.full` và ba `messages.missing.*`. `prompt` cũ "Pick animals from three places" · "Chọn con vật ở ba nơi khác nhau" và `start` cũ "Find one animal for each place." · "Em tìm cho mỗi nơi một con vật nhé." đòi mỗi nơi một con, đổi thành lời mời chọn ba con vật hoang dã (từ "wild" của ý chính ba). Sáu món đúng đều là con vật hoang dã (thằn lằn thay lạc đà, ghi chú trên); nếu PM đổi lại lạc đà thì `prompt`, `start` phải viết lại, vì chủ đề không gọi lạc đà là động vật hoang dã. Sinh lại bốn clip (`prompt`, `start`, EN và VI).
 
 #### group tray_cold
 label.en: Cold
@@ -698,7 +692,7 @@ image.alt.vi: Con lười treo trên cành cây
 - **Block và format:** Học `explore_groups` bốn nhóm + `word_list` (earth, hot, cold). Chơi `build_tray` ba chỗ, ba nhóm `required`, một nhóm `limit`, tám món. Khởi động `single_choice` (w1, hai lựa chọn), `true_false` (w2 Đúng, w3 Đúng). Quiz `single_choice` (q1, q3, q5; ba lựa chọn), `true_false` (q2 Đúng, q6 Sai), `order_sequence` (q4, ba thẻ). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`animals_live_anywhere`). Không có `labels` ở câu `true_false`.
 - **Thứ tự đúng q4:** `q4_desert`, `q4_swamp`, `q4_ocean`. Thẻ trong file không theo thứ tự đúng.
 - **Vị trí đáp án:** app xáo lựa chọn (SK-047). Thứ tự trong file theo bảng ở `_topic.md`: w1 chỗ một, q1 chỗ ba, q3 chỗ hai, q5 chỗ một.
-- **Màn Chơi, ví dụ để kiểm:** Gấu trắng, Cáo fennec, Con lười → `balanced`; Chim cánh cụt hoàng đế, Thằn lằn, Con trâu → `has_limited`; Gấu trắng, Chim cánh cụt hoàng đế, Chim hồng hoàng → `missing.tray_hot_dry`; Cáo fennec, Thằn lằn, Con lười → `missing.tray_cold`; Gấu trắng, Cáo fennec, Con gà mái → `has_limited`.
+- **Màn Chơi, ví dụ để kiểm (SK-072, `fill_no_limit`):** Gấu trắng, Cáo fennec, Con lười → `balanced`; Gấu trắng, Chim cánh cụt hoàng đế, Chim hồng hoàng → `balanced`; Cáo fennec, Thằn lằn (hai món) → `start`; đưa Con trâu hay Con gà mái vào → món bị từ chối, trượt về kệ, app đọc `has_limited`, khay không đổi.
 - **Khởi động trỏ bài khác:** w1 → `noi-song-tren-trai-dat/sa-mac`, w2 → `noi-song-tren-trai-dat/nam-cuc` (hai bài này phải có id trước khi chạy `ids` bài 8), w3 → `sinh-vat-song-o-dau/noi-song-cua-cay` (đã có id).
 - **Hình dùng lại bài 1 tới 7:** mọi brief trỏ sang bài gốc của chủ đề này chỉ hợp lệ khi bài gốc đặt đúng key ở bảng Hình dùng chung (`explore_ice`, `explore_walrus`, `explore_fox`, `explore_sea_food`, `tray_emperor`, `explore_seal`, `explore_vietnam`, `explore_trees`, `tray_hornbill`, `explore_swamp`, `explore_sahara`, `explore_camel`, `explore_fennec`, `tray_lizard`). Phiên chính đối chiếu sau khi bài 2 tới 7 xong.
 - **Từ vựng trùng chủ đề trước:** `habitat` (cố ý, `extra`) trùng key với *Sinh vật sống ở đâu?* bài bốn.

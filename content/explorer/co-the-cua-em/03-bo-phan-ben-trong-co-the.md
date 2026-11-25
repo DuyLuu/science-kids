@@ -209,7 +209,7 @@ term_keys: heart, lungs, stomach
 
 ## Chơi
 
-> Bé tìm ba bộ phận bên trong: một trong đầu (bộ não), một trong lồng ngực (tim hoặc phổi), một trong bụng (dạ dày). Đạt khi đủ ba nhóm và không chọn bộ phận bên ngoài.
+> Bé tìm ba bộ phận bên trong; kệ có bộ phận trong đầu (bộ não), trong lồng ngực (tim, phổi), trong bụng (dạ dày). Đạt khi khay có đủ ba bộ phận bên trong, không cần mỗi chỗ một món (`fill_no_limit`, SK-072); bộ phận bên ngoài bị từ chối, không lên khay.
 > Món bẫy là bộ phận bên ngoài, cùng chỗ với nhóm bắt buộc (tai, mũi ở đầu như bộ não; bàn tay): bé phải nghĩ trong hay ngoài (sửa `body_parts_only_outside`). Bảy món, cả kệ hình vẽ cùng nét, nền kem.
 
 ### tray
@@ -219,22 +219,15 @@ version: 1
 prompt.en: Find three parts inside your body
 prompt.vi: Tìm ba bộ phận ở bên trong cơ thể em
 capacity: 3
-success_when: all_required_and_no_limit
-messages.start.en: Find one in your head, chest and tummy.
-messages.start.vi: Em tìm một bộ phận trong đầu, một trong lồng ngực, một trong bụng nhé.
-messages.full.en: No more room! Tap one to take it off.
-messages.full.vi: Hết chỗ rồi! Em chạm vào để bỏ ra nhé.
+success_when: fill_no_limit
+messages.start.en: Pick three parts hidden inside you.
+messages.start.vi: Em chọn ba bộ phận nằm bên trong cơ thể nhé.
 messages.balanced.en: Great! They are all hidden inside you.
 messages.balanced.vi: Tuyệt! Cả ba đều nằm bên trong cơ thể em.
 messages.has_limited.en: You can see that one outside.
 messages.has_limited.vi: Bộ phận này ở bên ngoài, em nhìn thấy được.
-messages.missing.tray_head.en: You still need a part in your head.
-messages.missing.tray_head.vi: Em còn thiếu một bộ phận trong đầu.
-messages.missing.tray_chest.en: You still need a part in your chest.
-messages.missing.tray_chest.vi: Em còn thiếu một bộ phận trong lồng ngực.
-messages.missing.tray_tummy.en: You still need a part in your tummy.
-messages.missing.tray_tummy.vi: Em còn thiếu một bộ phận trong bụng.
 > Lời nhắn `has_limited` đúng với cả ba món bẫy (tai, mũi, bàn tay đều ở bên ngoài, nhìn thấy được).
+> SK-072: bỏ `messages.full`, `messages.missing.*`. `start` cũ "Find one in your head, chest and tummy." nêu ba nhóm, đã đổi. `prompt`, `balanced` đúng với mọi khay ba bộ phận bên trong nên giữ. Ý chính (trong hay ngoài, sửa `body_parts_only_outside`) nằm ở món bẫy nên còn nguyên.
 
 #### group tray_head
 label.en: In your head
@@ -636,7 +629,7 @@ image.alt.vi: Trái tim
 - **Block và format:** Học `explore_groups` năm nhóm + `word_list` (heart, lungs, stomach). Chơi `build_tray` ba chỗ, ba nhóm `required`, một nhóm `limit`, bảy món. Khởi động `single_choice` (w1, hai lựa chọn), `true_false` (w2 Đúng). Quiz `single_choice` (q1, q3, q5; ba lựa chọn), `true_false` (q2 Đúng, q6 Sai), `order_sequence` (q4, ba thẻ). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`body_parts_only_outside`). Không có `labels` ở câu `true_false`.
 - **Thứ tự đúng `order_sequence` q4:** `q4_banana`, `q4_mouth`, `q4_stomach` (thẻ trong file: `q4_stomach`, `q4_banana`, `q4_mouth`).
 - **Vị trí đáp án:** app xáo lựa chọn (SK-047). Thứ tự trong file theo bảng ở `_topic.md`: w1 chỗ một (trên hai), q1 chỗ một, q3 chỗ hai, q5 chỗ ba.
-- **Màn Chơi, ví dụ để kiểm:** Bộ não, Trái tim, Dạ dày → `balanced`; Bộ não, Phổi, Tai → `has_limited`; Trái tim, Phổi, Dạ dày → `missing.tray_head`; Mũi, Trái tim, Dạ dày → `has_limited`.
+- **Màn Chơi, ví dụ để kiểm (`fill_no_limit`, SK-072):** Bộ não, Trái tim, Dạ dày → `balanced`; Trái tim, Phổi, Dạ dày → `balanced` (không cần đủ ba chỗ); Bộ não, Phổi → `start`; kéo Tai, Mũi hay Bàn tay vào khay → bị từ chối, đọc `has_limited`, khay không đổi.
 - **Khởi động:** w1 → `co-the-cua-em/bo-phan-ben-ngoai-co-the` (bài 2; cần chạy `ids` cho bài 2 trước, nếu không `validate` báo `md_ref_unknown` "chưa có id"), w2 → `sinh-vat-song-o-dau/vat-song-hay-khong-song` (đã có id).
 - **Năm ô Học** (phiên chính chốt 17/11); `est_minutes` vẫn 6 (Còn mở 3 ở `_topic.md`).
 - **Từ EN có thể ngoài Starters/Movers:** heart, lungs, stomach, brain, skull, blood, pumps, breathe, rumble, hidden, mixes, swallow, chest, tummy, jigsaw puzzle, balloon, fist, grown-ups. Nghe thử giọng EN "lungs", "stomach", "rumble"; giọng VI "lồng ngực", "ùng ục", "dạ dày".

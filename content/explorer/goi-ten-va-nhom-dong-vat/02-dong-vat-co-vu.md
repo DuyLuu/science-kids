@@ -205,7 +205,7 @@ term_keys: mammal, milk, fur
 
 ## Chơi
 
-> Bé chọn ba con vật có vú: một con trên cạn, một con trên trời, một con dưới nước. Đạt khi đủ ba nhóm và không chọn con nào không phải động vật có vú.
+> Bé chọn ba con vật có vú; kệ có con trên cạn (trâu, mèo), trên trời (dơi), dưới nước (cá heo). Đạt khi khay có đủ ba con có vú, không cần mỗi nơi một con (`fill_no_limit`, SK-072); con không phải động vật có vú bị từ chối, không lên khay.
 > Dùng ngay ô "Big and small": nhóm trên trời chỉ có dơi, nhóm dưới nước chỉ có cá heo. Mỗi món bẫy giống một nhóm: thằn lằn bò trên cạn, chim sẻ bay, cá vàng bơi. Bé phải nghĩ "con này có lông, có bú sữa mẹ không", không chọn theo chỗ sống.
 > Cá heo ở nhóm "Dưới nước" đặt nền cho câu q6 bài bốn (`water_animals_are_fish`).
 
@@ -216,22 +216,16 @@ version: 1
 prompt.en: Pick three mammals
 prompt.vi: Chọn ba con vật có vú
 capacity: 3
-success_when: all_required_and_no_limit
-messages.start.en: Pick one from land, air and water.
-messages.start.vi: Em chọn một con trên cạn, một con trên trời, một con dưới nước nhé.
-messages.full.en: No more room! Tap one to take it off.
-messages.full.vi: Hết chỗ rồi! Em chạm vào để bỏ ra nhé.
+success_when: fill_no_limit
+messages.start.en: Whose babies drink their mother's milk?
+messages.start.vi: Con non của con nào bú sữa mẹ nhỉ?
 messages.balanced.en: Great! Mammals live in many places.
 messages.balanced.vi: Tuyệt! Động vật có vú sống ở nhiều nơi.
 messages.has_limited.en: Its babies do not drink milk.
 messages.has_limited.vi: Con non của nó không bú sữa mẹ.
-messages.missing.tray_land.en: You still need a mammal from land.
-messages.missing.tray_land.vi: Em còn thiếu một con vật có vú sống trên cạn.
-messages.missing.tray_air.en: You still need a mammal that flies.
-messages.missing.tray_air.vi: Em còn thiếu một con vật có vú biết bay.
-messages.missing.tray_water.en: You still need a mammal from water.
-messages.missing.tray_water.vi: Em còn thiếu một con vật có vú sống dưới nước.
 > Lời nhắn `has_limited` nói lý do, đúng cho cả ba món bẫy (thằn lằn, chim sẻ nở từ trứng; cá vàng nở từ trứng).
+> SK-072: bỏ `messages.full`, `messages.missing.*`. `start` cũ "Pick one from land, air and water." nêu ba nhóm, đã đổi; câu mới hỏi đúng dấu hiệu bé phải nghĩ (bú sữa mẹ), khớp `has_limited`. Kệ chỉ có hai con trên cạn (trâu, mèo), nên ba con có vú nào cũng có dơi hoặc cá heo: `balanced` "nhiều nơi" vẫn đúng.
+> **SK-072, Chơi mất một phần ý chính:** khay không còn buộc chọn cả dơi lẫn cá heo (con có vú biết bay, sống dưới nước). Vẫn luôn có ít nhất một trong hai.
 
 #### group tray_land
 label.en: On land
@@ -608,5 +602,5 @@ image.alt.vi: Con dơi treo trên cành
   - Quiz: `single_choice` (q1, q5), `true_false` (q2 Đúng, q3 Sai, q6 Đúng), `order_sequence` (q4, ba thẻ). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`people_not_animals`).
   - `order_sequence` cần renderer của SK-040 (bản 0.1.0 chưa hiện được; `build --min-app-version 0.1.0` sẽ báo `format_not_rendered`).
 - **Vị trí đáp án đúng:** hết hiệu lực 15/11 (SK-047, app xáo lựa chọn và thẻ xếp thứ tự). q4 thứ tự đúng: mèo, trâu, voi.
-- **Màn Chơi, ví dụ để kiểm:** Con trâu, Con dơi, Cá heo → `balanced`; Con mèo, Con dơi, Cá vàng → `has_limited`; Con trâu, Con mèo, Con dơi → `missing.tray_water`.
+- **Màn Chơi, ví dụ để kiểm (`fill_no_limit`, SK-072):** Con trâu, Con dơi, Cá heo → `balanced`; Con trâu, Con mèo, Con dơi → `balanced` (không cần đủ ba nơi); Con mèo, Cá heo → `start`; kéo Chim sẻ, Thằn lằn hay Cá vàng vào khay → bị từ chối, đọc `has_limited`, khay không đổi.
 - **Từ EN có thể ngoài Starters/Movers:** mammal, fur, bat, dolphin, kitten, sparrow, egret.

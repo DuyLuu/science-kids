@@ -194,9 +194,9 @@ term_keys: bird, reptile, feathers
 
 ## Chơi
 
-> Bé chọn ba con: một con chim biết bay, một con chim biết bơi, một con bò sát. Đạt khi đủ ba nhóm và không chọn con nào không phải chim hay bò sát.
+> Bé chọn ba con chim hoặc bò sát; kệ có chim biết bay (chim sẻ, cò), chim biết bơi (chim cánh cụt), bò sát (thạch sùng, rùa). Đạt khi khay có đủ ba con chim hoặc bò sát, không cần mỗi nhóm một con (`fill_no_limit`, SK-072); con không phải chim hay bò sát bị từ chối, không lên khay.
 > Dùng ngay ô "Some birds cannot fly" và ô "Reptiles":
-> - nhóm "Chim biết bơi" chỉ có chim cánh cụt: chim không chỉ là con biết bay (`all_birds_fly`);
+> - nhóm "Chim biết bơi" chỉ có chim cánh cụt: chim không chỉ là con biết bay (`all_birds_fly`). Trước SK-072 nhóm này bắt buộc; nay không (xem ghi chú khối `tray`);
 > - dơi là bẫy cho nhóm biết bay (bé đã học ở bài hai: dơi là động vật có vú);
 > - ếch là bẫy cho nhóm bò sát: bốn chân, nhỏ, trông như thằn lằn, nhưng da trơn, không vảy (ý "lưỡng cư và bò sát là một" của sườn; bài bốn dạy ếch).
 > Kệ bảy món, toàn ảnh chụp.
@@ -205,24 +205,20 @@ term_keys: bird, reptile, feathers
 id: 5517b6e5-f3e3-46c7-b910-64cc8c3fd412
 type: build_tray
 version: 1
-prompt.en: Pick two birds and a reptile
-prompt.vi: Chọn hai con chim và một con bò sát
+prompt.en: Pick birds and reptiles
+prompt.vi: Chọn chim và bò sát
 capacity: 3
-success_when: all_required_and_no_limit
-messages.start.en: One bird flies, one swims. Add a reptile.
-messages.start.vi: Một con chim biết bay, một con chim biết bơi, thêm một con bò sát nhé.
-messages.full.en: No more room! Tap one to take it off.
-messages.full.vi: Hết chỗ rồi! Em chạm vào để bỏ ra nhé.
-messages.balanced.en: Great! Birds have feathers. Reptiles have scales.
-messages.balanced.vi: Tuyệt! Chim có lông vũ. Bò sát có vảy.
+success_when: fill_no_limit
+messages.start.en: Pick three birds or reptiles.
+messages.start.vi: Em chọn ba con chim hoặc bò sát nhé.
+messages.balanced.en: Great! Each one has feathers or scales.
+messages.balanced.vi: Tuyệt! Con nào cũng có lông vũ hoặc vảy.
 messages.has_limited.en: That one has no feathers or scales.
 messages.has_limited.vi: Con này không có lông vũ, cũng không có vảy.
-messages.missing.tray_fly.en: You still need a bird that flies.
-messages.missing.tray_fly.vi: Em còn thiếu một con chim biết bay.
-messages.missing.tray_swim.en: You still need a bird that swims.
-messages.missing.tray_swim.vi: Em còn thiếu một con chim biết bơi.
-messages.missing.tray_reptile.en: You still need a reptile.
-messages.missing.tray_reptile.vi: Em còn thiếu một con bò sát.
+> Lời nhắn `has_limited` đúng với cả hai món bẫy (dơi có lông mao, ếch da trơn).
+> SK-072: bỏ `messages.full`, `messages.missing.*`. `prompt` cũ "Pick two birds and a reptile" · "Chọn hai con chim và một con bò sát" sai khi bé chọn hai bò sát và một chim; `start` cũ "One bird flies, one swims. Add a reptile." nêu ba nhóm. Cả hai đã đổi.
+> Sửa theo tester SK-072 (25/11, góp ý 5): `balanced` cũ "Great! Birds have feathers. Reptiles have scales." · "Tuyệt! Chim có lông vũ. Bò sát có vảy." đúng chung nhưng phát cả khi khay chỉ có ba con chim (hay chỉ có bò sát), nên không tả bộ bé chọn. Câu mới đúng với mọi bộ đạt (chim có lông vũ; thạch sùng, rùa có vảy) và là cặp đối với `has_limited` ("không có lông vũ, cũng không có vảy"). Sinh lại hai clip `balanced`.
+> **SK-072, Chơi mất ý chính:** khay không còn buộc chọn chim cánh cụt (nhóm "Chim biết bơi", sửa `all_birds_fly`). Bé chọn chim sẻ, con cò, thạch sùng vẫn đạt. Ý "có chim không biết bay" vẫn có ở ô Học và câu q6. Chờ SK-071 (xếp vào giỏ).
 > Rà chữ tester 12/11 (N6), chọn phương án (a): bỏ món vịt. Vịt vừa bay vừa bơi; bé chọn vịt làm "con biết bay" rồi thêm chim cánh cụt sẽ bị nhắc thiếu chim biết bay, khó hiểu. Không chọn (b) đổi tên nhóm thành "Chim trên trời · Chim dưới nước": tên nhóm sẽ nói chỗ ở, mất ý chính của kệ là "có chim không biết bay" (`all_birds_fly`). Nhóm "Chim biết bơi" nay chỉ có chim cánh cụt, giống bài hai (nhóm "Trên trời" chỉ có dơi).
 
 #### group tray_fly
@@ -661,5 +657,5 @@ image.alt.vi: Con thạch sùng trên tường
   - Khởi động: `single_choice` (w1, hai lựa chọn, ôn bài hai), `true_false` (w2, Sai, ôn bài một).
   - Quiz: `single_choice` (q1, q3, q5, q6), `true_false` (q2, Đúng), `order_sequence` (q4). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`all_birds_fly`).
 - **Vị trí đáp án đúng:** hết hiệu lực 15/11 (SK-047, app xáo lựa chọn và thẻ xếp thứ tự). q4 thứ tự đúng: trứng, gà con, gà mái.
-- **Màn Chơi, ví dụ để kiểm:** Chim sẻ, Chim cánh cụt, Thạch sùng → `balanced`; Con cò, Chim cánh cụt, Con ếch → `has_limited`; Chim sẻ, Con cò, Con rùa → `missing.tray_swim`.
+- **Màn Chơi, ví dụ để kiểm (`fill_no_limit`, SK-072):** Chim sẻ, Chim cánh cụt, Thạch sùng → `balanced`; Chim sẻ, Con cò, Con rùa → `balanced` (không cần chim cánh cụt); Con cò, Chim cánh cụt → `start`; kéo Con dơi hay Con ếch vào khay → bị từ chối, đọc `has_limited`, khay không đổi.
 - **Từ EN có thể ngoài Starters/Movers:** reptile, feathers, scales, beak, penguin, gecko, ostrich, dragonfly, egret.

@@ -326,7 +326,7 @@
       "unevaluatedProperties": false
     },
     "BuildTray": {
-      "description": "Chơi: chọn món vào mâm, ràng buộc theo nhóm (Discoverer Chơi)",
+      "description": "Chơi: chọn món vào mâm, ràng buộc theo nhóm; món nhóm limit bị từ chối, không lên mâm (SK-072)",
       "$ref": "#/$defs/BlockBase",
       "type": "object",
       "properties": {
@@ -359,7 +359,12 @@
           "$ref": "#/$defs/TrayMessages"
         },
         "success_when": {
-          "const": "all_required_and_no_limit"
+          "description": "Luật đạt (SK-072). all_required_and_no_limit: mỗi nhóm required có ít nhất một món và không món limit (Discoverer, Scientist). fill_no_limit: mâm có đúng capacity món và không món limit, không đòi đủ từng nhóm (Explorer)",
+          "type": "string",
+          "enum": [
+            "all_required_and_no_limit",
+            "fill_no_limit"
+          ]
         }
       },
       "required": [
@@ -369,6 +374,32 @@
         "items",
         "messages",
         "success_when"
+      ],
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "success_when": {
+                "const": "all_required_and_no_limit"
+              }
+            },
+            "required": [
+              "success_when"
+            ]
+          },
+          "then": {
+            "properties": {
+              "messages": {
+                "description": "success_when all_required_and_no_limit cần messages.full và messages.missing (fill_no_limit thì không, SK-072)",
+                "type": "object",
+                "required": [
+                  "full",
+                  "missing"
+                ]
+              }
+            }
+          }
+        }
       ],
       "unevaluatedProperties": false
     },
@@ -427,6 +458,7 @@
       "additionalProperties": false
     },
     "TrayMessages": {
+      "description": "full và missing bắt buộc khi success_when là all_required_and_no_limit (if/then ở BuildTray); fill_no_limit không phát hai lời này (SK-072)",
       "type": "object",
       "properties": {
         "start": {
@@ -455,10 +487,8 @@
       },
       "required": [
         "start",
-        "full",
         "balanced",
-        "has_limited",
-        "missing"
+        "has_limited"
       ],
       "additionalProperties": false
     }

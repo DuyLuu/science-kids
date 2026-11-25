@@ -85,7 +85,8 @@ final class RecordingLog: ContentLog, @unchecked Sendable {
         }
         #expect(tray.items.count == 8)
         #expect(tray.capacity >= 3)
-        #expect(tray.messages.missing.count == 3)
+        #expect(tray.messages.missing?.count == 3)
+        #expect(tray.successWhen == .allRequiredAndNoLimit)
 
         #expect(lesson.quiz.count == 6)
         #expect(lesson.quiz.map(\.key) == ["q1", "q2", "q3", "q4", "q5", "q6"])
@@ -414,6 +415,36 @@ final class RecordingLog: ContentLog, @unchecked Sendable {
     #expect(reversedTray.missingMessagesInGroupOrder.map(\.group.key) == reversedOrder)
     let messages = Dictionary(uniqueKeysWithValues: tray.missingMessagesInGroupOrder.map { ($0.group.key, $0.message.en) })
     #expect(reversedTray.missingMessagesInGroupOrder.first?.message.en == messages[reversedOrder[0]])
+}
+
+/// SK-072: `success_when` is an enum: `fill_no_limit` (Explorer) decodes, its `messages.full` and
+/// `missing` may be left out; an unknown value decodes as the stricter `all_required_and_no_limit`.
+@Test func traySuccessRuleDecodes() throws {
+    func tray(_ edit: (inout [String: Any]) -> Void) throws -> BuildTray {
+        var object = try Fixtures.lessonObject()
+        var play = try #require(object["play"] as? [String: Any])
+        edit(&play)
+        object["play"] = play
+        let lesson = try ContentDecoder().decodeLesson(from: Fixtures.data(object))
+        guard case .buildTray(let tray) = lesson.play else { throw CocoaError(.coderInvalidValue) }
+        return tray
+    }
+    #expect(try tray { _ in }.successWhen == .allRequiredAndNoLimit)
+    let fill = try tray { play in
+        play["success_when"] = "fill_no_limit"
+        var messages = play["messages"] as? [String: Any] ?? [:]
+        messages["full"] = nil
+        messages["missing"] = nil
+        play["messages"] = messages
+    }
+    #expect(fill.successWhen == .fillNoLimit)
+    #expect(fill.messages.full == nil)
+    #expect(fill.messages.missing == nil)
+    #expect(fill.missingMessagesInGroupOrder.isEmpty)
+    #expect(try tray { $0["success_when"] = "something_else" }.successWhen == .allRequiredAndNoLimit)
+    // Encoding writes the schema's name back.
+    let encoded = try JSONEncoder().encode(TraySuccessRule.fillNoLimit)
+    #expect(String(decoding: encoded, as: UTF8.self) == "\"fill_no_limit\"")
 }
 
 @Test func fillBlankSegments() throws {

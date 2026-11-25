@@ -217,7 +217,7 @@ term_keys: star, twinkle
 
 ## Chơi
 
-> Bé chọn những thứ sáng ở rất xa trên trời: các vì sao và Mặt Trăng. Món bẫy là ánh sáng ở gần mình: đom đóm, đèn đường, pháo hoa (cùng sáng ban đêm nhưng không phải sao). Đạt khi đủ hai nhóm và không chọn món bẫy.
+> Bé chọn những thứ sáng ở rất xa trên trời: các vì sao và Mặt Trăng. Món bẫy là ánh sáng ở gần mình: đom đóm, đèn đường, pháo hoa (cùng sáng ban đêm nhưng không phải sao). Đạt khi khay có đủ ba món đúng (`fill_no_limit`, SK-072); món bẫy bị từ chối, không lên khay.
 > Kệ sáu món, toàn ảnh chụp (SK-059: hai cột).
 
 ### tray
@@ -227,20 +227,15 @@ version: 1
 prompt.en: Find what shines far up in the sky
 prompt.vi: Tìm những thứ sáng tít trên bầu trời
 capacity: 3
-success_when: all_required_and_no_limit
-messages.start.en: Pick stars and the Moon, far away.
-messages.start.vi: Em chọn sao và trăng, ở tít trên cao nhé.
-messages.full.en: No more room! Tap one to take it off.
-messages.full.vi: Hết chỗ rồi! Em chạm vào để bỏ ra nhé.
+success_when: fill_no_limit
+messages.start.en: Pick three things that shine far away.
+messages.start.vi: Em chọn ba thứ sáng ở tít trên cao nhé.
 messages.balanced.en: Great! Stars and the Moon are far away.
 messages.balanced.vi: Tuyệt! Sao và trăng đều ở rất xa.
 messages.has_limited.en: That light is near us, not far away.
 messages.has_limited.vi: Ánh sáng đó ở gần mình, không ở rất xa.
-messages.missing.tray_stars.en: You still need some stars.
-messages.missing.tray_stars.vi: Em còn thiếu các vì sao.
-messages.missing.tray_moon.en: You still need the Moon.
-messages.missing.tray_moon.vi: Em còn thiếu Mặt Trăng.
 > Lời nhắn `has_limited` đúng với cả ba món bẫy (đom đóm, đèn đường, pháo hoa). Nhãn "Near us" · "Ở gần mình" như bài 4.
+> SK-072: bỏ `messages.full`, `messages.missing.*`. Kệ chỉ có ba món đúng (hai ảnh sao, một trăng tròn), nên khay đạt luôn có cả sao lẫn trăng và `balanced` vẫn đúng. Câu `start` cũ mời chọn "sao và trăng" (hai món là đủ ở luật cũ), nay cần đủ ba món nên đổi.
 
 #### group tray_stars
 label.en: Stars
@@ -585,6 +580,6 @@ image.alt.vi: Bầu trời dày đặc những đốm sáng
 ## Ghi chú cho dev
 
 - **Block và format:** Học `explore_groups` bốn nhóm + `word_list` (star, twinkle). Chơi `build_tray` ba chỗ, hai nhóm `required`, một nhóm `limit`, sáu món. Khởi động `single_choice` hai lựa chọn (w1), `true_false` (w2 Sai, w3 Đúng). Quiz `single_choice` (q1, q4 ba lựa chọn; q3 hai lựa chọn), `true_false` (q2 Đúng, q5 Sai, q6 Sai). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`stars_are_tiny`).
-- **Màn Chơi, ví dụ để kiểm:** Trời đầy sao, Trăng tròn → `balanced`; Sao sáng, Trời đầy sao, Trăng tròn → `balanced`; Trời đầy sao, Sao sáng → `missing.tray_moon`; Pháo hoa, Trăng tròn, Sao sáng → `has_limited`; Đom đóm, Trăng tròn → `has_limited`.
+- **Màn Chơi, ví dụ để kiểm (`fill_no_limit`, SK-072):** Sao sáng, Trời đầy sao, Trăng tròn → `balanced`; Trời đầy sao, Trăng tròn → `start` (khay ba chỗ); kéo Pháo hoa, Đom đóm hay Đèn đường vào khay → bị từ chối, đọc `has_limited`, khay không đổi.
 - **Khởi động trỏ:** w1 → bài 4, w2 → bài 3, w3 → bài 1 của chủ đề này.
 - **Từ EN có thể ngoài Starters/Movers:** twinkle, countryside, stargazing, flicker, sparkles, fireflies, fireworks, sparks, gazing. Nghe thử giọng EN đọc "stargazing"; giọng VI đọc "các vì sao", "lập loè", "nhấp nháy".

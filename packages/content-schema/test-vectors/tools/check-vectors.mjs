@@ -47,7 +47,8 @@ const SUITES = {
   streak: { fn: 'compute_streak', min: 14, platforms: ['app', 'server'] },
   'local-date': { fn: 'local_date', min: 5, platforms: ['app', 'server'] },
   'warmup-selection': { fn: 'select_warmup', min: 10, platforms: ['server', 'app_offline'] },
-  'build-tray': { fn: 'build_tray', min: 20, platforms: ['app'] }, // SK-012; luật ở SK-012 T1–T4 và quyết định 3 (Duy chốt 29/10)
+  // SK-012; luật ở SK-012 T1–T4 và quyết định 3 (Duy chốt 29/10). SK-003 đòi ≥ 20 case; SK-072 nâng lên 39 cũ + 12 mới.
+  'build-tray': { fn: 'build_tray', min: 51, platforms: ['app'] },
 };
 const REQUIRED_FILES = [...Object.keys(SUITES).map((s) => `${s}.json`), 'vector.schema.json', 'README.md'];
 // D1–D6 của PM (ticket), T1–T6 của tester (ghi trong ticket, mục "Quyết định đã ghi").
@@ -460,6 +461,11 @@ const INVARIANTS = {
     for (const i of b.items) if (!(i.group in roles)) fail('/input/block/items', `món ${i.key} trỏ tới nhóm không có (${i.group})`);
     const required = b.groups.filter((g) => g.role === 'required').map((g) => g.key);
     if (b.capacity < required.length) fail('/input/block/capacity', 'capacity không nhỏ hơn số nhóm required (SK-001)');
+    // SK-072 B: với fill_no_limit, khay chỉ đạt khi đủ capacity món không phải limit; thiếu món thì bài không bao giờ đạt.
+    const fill = b.success_when === 'fill_no_limit';
+    if (fill && b.items.filter((i) => roles[i.group] !== 'limit').length < b.capacity) {
+      fail('/input/block/items', 'fill_no_limit mà số món không thuộc nhóm limit nhỏ hơn capacity: khay không bao giờ đạt (tray_unreachable)');
+    }
     const e = c.expected;
     if ('error' in e) return;
     const kinds = new Map(b.items.map((i) => [i.key, i.group]));
@@ -467,23 +473,42 @@ const INVARIANTS = {
     if (new Set(e.tray).size !== e.tray.length) fail('/expected/tray', 'món trùng trong mâm');
     if (e.tray.some((k) => !kinds.has(k))) fail('/expected/tray', 'có món không thuộc block');
     const present = new Set(e.tray.map((k) => kinds.get(k)));
-    const missing = required.filter((k) => !present.has(k));
-    if (!deepEqual(e.missing, missing)) fail('/expected/missing', `phải là các nhóm required chưa có theo thứ tự groups: ${JSON.stringify(missing)}`);
-    const limited = b.groups.some((g) => g.role === 'limit' && present.has(g.key));
-    if (e.has_limited !== limited) fail('/expected/has_limited', 'phải là true khi có món thuộc nhóm limit');
-    if (e.success !== (missing.length === 0 && !limited)) fail('/expected/success', 'success = đủ nhóm required và không có nhóm limit (success_when)');
-    if (e.full && c.input.taps.length === 0) fail('/expected/full', 'full chỉ bật bởi lần chạm bị từ chối, không có taps thì không full');
-    if (e.message.startsWith('missing.')) {
-      if (e.full || e.success || e.has_limited || e.tray.length === 0) fail('/expected/message', 'missing.* chỉ khi không full, không success, không đồ ngọt, mâm không rỗng');
-      if (e.message !== `missing.${missing[0]}`) fail('/expected/message', `phải là missing.${missing[0]} (nhóm đầu của missing)`);
+    // fill_no_limit: missing luôn rỗng (SK-072 B).
+    const missing = fill ? [] : required.filter((k) => !present.has(k));
+    if (!deepEqual(e.missing, missing)) {
+      fail('/expected/missing', fill ? 'fill_no_limit thì missing luôn rỗng (SK-072 B)'
+        : `phải là các nhóm required chưa có theo thứ tự groups: ${JSON.stringify(missing)}`);
     }
-    // T2 (Duy chốt 29/10): balanced > full > has_limited > start > missing. Cờ full có thể true cùng message balanced.
-    if (e.success && e.message !== 'balanced') fail('/expected/message', 'success thì lời nhắn luôn là balanced, kể cả khi cờ full bật (T2)');
-    if (e.message === 'balanced' && !e.success) fail('/expected/message', 'balanced cần success');
-    if (e.message === 'has_limited' && (!e.has_limited || e.full)) fail('/expected/message', 'has_limited cần có đồ ngọt và không full');
-    if (e.message === 'start' && e.tray.length !== 0) fail('/expected/message', 'start chỉ khi mâm rỗng');
-    if (e.message === 'full' && (!e.full || e.success)) fail('/expected/message', 'full cần cờ full và chưa success (T2)');
-    if (e.full && !e.success && e.message !== 'full') fail('/expected/message', 'full true mà chưa success thì lời nhắn là full (T2)');
+    const limited = b.groups.some((g) => g.role === 'limit' && present.has(g.key));
+    if (e.has_limited !== limited) fail('/expected/has_limited', 'phải là true khi có món thuộc nhóm limit trên mâm');
+    const success = fill ? (e.tray.length === b.capacity && !limited) : (missing.length === 0 && !limited);
+    if (e.success !== success) {
+      fail('/expected/success', fill ? 'fill_no_limit: success = đủ capacity món và không có món limit (SK-072 B)'
+        : 'all_required_and_no_limit: success = đủ nhóm required và không có nhóm limit');
+    }
+    // SK-072 A: full và refused đều chỉ mô tả lần chạm cuối.
+    if (e.full && e.refused) fail('/expected/refused', 'refused và full cùng mô tả lần chạm cuối nên không bao giờ cùng true (SK-072 A)');
+    if (e.full && c.input.taps.length === 0) fail('/expected/full', 'full chỉ bật bởi lần chạm bị từ chối vì hết chỗ, không có taps thì không full');
+    if (e.refused && c.input.taps.length === 0) fail('/expected/refused', 'refused chỉ bật bởi lần chạm bị từ chối, không có taps thì không refused');
+    const last = c.input.taps.at(-1);
+    if (last && kinds.has(last)) {
+      const lastIsLimit = roles[kinds.get(last)] === 'limit';
+      if (e.refused && !lastIsLimit) fail('/expected/refused', `refused chỉ bật khi lần chạm cuối là món thuộc nhóm limit (${last} thuộc ${kinds.get(last)})`);
+      if (e.refused && e.tray.includes(last)) fail('/expected/refused', 'món bị từ chối không bao giờ nằm trên mâm');
+      // Món limit mới (không có ở mâm khởi đầu, không có ở mâm cuối) chạm cuối cùng thì chắc chắn bị từ chối.
+      if (!e.refused && lastIsLimit && !c.input.tray.includes(last) && !e.tray.includes(last)) {
+        fail('/expected/refused', `lần chạm cuối là món limit mới (${last}) nên phải refused true (SK-072 A)`);
+      }
+    }
+    // SK-072 A, thứ tự lời nhắn: balanced > has_limited (refused) > full > has_limited (trên mâm) > start > missing.
+    let want;
+    if (e.success) want = 'balanced';
+    else if (e.refused) want = 'has_limited';
+    else if (e.full) want = 'full';
+    else if (limited) want = 'has_limited';
+    else if (e.tray.length === 0) want = 'start';
+    else want = fill ? 'start' : `missing.${missing[0]}`;
+    if (e.message !== want) fail('/expected/message', `theo thứ tự lời nhắn SK-072 A phải là ${want}, vector ghi ${e.message}`);
   },
   'lesson-score'(c, r, fail) {
     const e = c.expected;
@@ -586,7 +611,12 @@ if (existsSync(FIXTURE_L1) && files['build-tray']) {
   const tray = lesson.play?.type === 'build_tray' ? lesson.play : null;
   if (!tray) err('build-tray.json', '', 'không thấy block build_tray trong fixture bài 1 để đối chiếu');
   else {
-    const want = { capacity: tray.capacity, groups: tray.groups.map((g) => ({ key: g.key, role: g.role })), items: tray.items.map((i) => ({ key: i.key, group: i.group })) };
+    const want = {
+      capacity: tray.capacity,
+      success_when: tray.success_when, // SK-072 B: bài 1 là Discoverer nên phải là all_required_and_no_limit
+      groups: tray.groups.map((g) => ({ key: g.key, role: g.role })),
+      items: tray.items.map((i) => ({ key: i.key, group: i.group })),
+    };
     const blocks = files['build-tray'].cases.map((c) => c.input?.block).filter((b) => b && b.groups?.[0]?.key === want.groups[0].key);
     const bad = blocks.filter((b) => !deepEqual(b, want));
     if (bad.length || blocks.length === 0) err('build-tray.json', '/cases', `block bài 1 trong vector không khớp fixture (${blocks.length} case dùng, ${bad.length} lệch)`);
@@ -660,10 +690,10 @@ const COVERAGE = [
   ['build-tray', 'thiếu từng nhóm bắt buộc: carb, protein, veg', ['build-tray-006', 'build-tray-007', 'build-tray-008'],
     (id) => /^missing\./.test(byId.get(id)?.c.expected?.message) && byId.get(id).c.expected.missing.length === 1],
   ['build-tray', 'đủ 7 lời nhắn (start, full, balanced, has_limited, 3 missing)', ['build-tray-001', 'build-tray-019', 'build-tray-003', 'build-tray-013', 'build-tray-006', 'build-tray-007', 'build-tray-008']],
-  ['build-tray', 'quá capacity → full, mâm giữ nguyên', ['build-tray-018', 'build-tray-019'], (id) => byId.get(id)?.c.expected?.full === true],
+  ['build-tray', 'quá capacity → full, mâm giữ nguyên', ['build-tray-019', 'build-tray-050'], (id) => byId.get(id)?.c.expected?.full === true],
   ['build-tray', 'món trùng (hai món cùng nhóm; mâm có món trùng → lỗi)', ['build-tray-011', 'build-tray-032']],
   ['build-tray', 'món không thuộc block → unknown_item', ['build-tray-029', 'build-tray-030', 'build-tray-031'], (id) => byId.get(id)?.c.expected?.error === 'unknown_item'],
-  ['build-tray', 'mâm đầy + success + vừa bị từ chối → balanced, cờ full true (T2 mới)', ['build-tray-018', 'build-tray-027', 'build-tray-037'],
+  ['build-tray', 'mâm đầy + success + vừa bị từ chối vì hết chỗ → balanced, cờ full true (T2 mới)', ['build-tray-027', 'build-tray-037'],
     (id) => byId.get(id)?.c.expected?.full === true && byId.get(id).c.expected.message === 'balanced'],
   ['build-tray', 'mâm đầy + chưa đạt + vừa bị từ chối → full (thắng has_limited, missing)', ['build-tray-019', 'build-tray-038'],
     (id) => byId.get(id)?.c.expected?.full === true && byId.get(id).c.expected.message === 'full'],
@@ -676,6 +706,37 @@ const COVERAGE = [
     }],
   ['build-tray', 'đồ ngọt (limit) làm success false', ['build-tray-013'], (id) => byId.get(id)?.c.expected?.success === false],
   ['build-tray', 'nhóm neutral không ảnh hưởng', ['build-tray-015', 'build-tray-016']],
+  // SK-072: món limit bị từ chối ở mọi nhóm tuổi; Explorer dùng fill_no_limit.
+  ['build-tray', 'chạm món limit mới → refused true, full false, mâm không đổi', ['build-tray-040', 'build-tray-045', 'build-tray-048', 'build-tray-051'],
+    (id) => { const { input: i, expected: e } = byId.get(id).c; return e.refused === true && e.full === false && deepEqual(e.tray, i.tray); }],
+  ['build-tray', 'refused thắng full: mâm đầy rồi chạm món limit', ['build-tray-021', 'build-tray-045', 'build-tray-049'],
+    (id) => { const { input: i, expected: e } = byId.get(id).c; return e.refused === true && e.full === false && i.tray.length === i.block.capacity; }],
+  ['build-tray', 'refused chưa đạt → message has_limited', ['build-tray-040', 'build-tray-021', 'build-tray-045', 'build-tray-048'],
+    (id) => { const e = byId.get(id).c.expected; return e.refused === true && e.success === false && e.message === 'has_limited'; }],
+  ['build-tray', 'mâm đã đạt rồi chạm món limit → balanced, refused true', ['build-tray-018', 'build-tray-028', 'build-tray-049', 'build-tray-051'],
+    (id) => { const e = byId.get(id).c.expected; return e.refused === true && e.success === true && e.message === 'balanced'; }],
+  ['build-tray', 'refused tắt khi lần chạm sau đổi được mâm (thêm món, bỏ món)', ['build-tray-046', 'build-tray-047'],
+    (id) => byId.get(id)?.c.expected?.refused === false && byId.get(id).c.input.taps.length === 2],
+  ['build-tray', 'từ chối rồi chạm món thường lúc mâm đầy → full true, refused false', ['build-tray-050'],
+    (id) => { const e = byId.get(id).c.expected; return e.full === true && e.refused === false && e.message === 'full'; }],
+  ['build-tray', 'fill_no_limit: ba món đúng cùng một nhóm vẫn đạt', ['build-tray-041', 'build-tray-044'],
+    (id) => { const { input: i, expected: e } = byId.get(id).c;
+      return i.block.success_when === 'fill_no_limit' && e.success === true && new Set(e.tray.map((k) => i.block.items.find((x) => x.key === k).group)).size === 1; }],
+  ['build-tray', 'fill_no_limit: chưa đủ chỗ → start, missing rỗng', ['build-tray-042', 'build-tray-055'],
+    (id) => { const { input: i, expected: e } = byId.get(id).c;
+      return i.block.success_when === 'fill_no_limit' && e.message === 'start' && e.missing.length === 0 && e.tray.length > 0; }],
+  ['build-tray', 'fill_no_limit khay 2 chỗ (kiểu sinh-vat-song-o-dau/01)', ['build-tray-043', 'build-tray-044'],
+    (id) => byId.get(id)?.c.input.block.capacity === 2 && byId.get(id).c.input.block.success_when === 'fill_no_limit'],
+  ['build-tray', 'mâm khởi đầu có món limit: has_limited, chạm thì bỏ ra được', ['build-tray-012', 'build-tray-052', 'build-tray-053', 'build-tray-055'],
+    (id) => { const { input: i, expected: e } = byId.get(id).c;
+      const roles = Object.fromEntries(i.block.groups.map((g) => [g.key, g.role]));
+      const kinds = Object.fromEntries(i.block.items.map((x) => [x.key, x.group]));
+      return i.tray.some((k) => roles[kinds[k]] === 'limit') && e.refused === false; }],
+  ['build-tray', 'fill_no_limit, mâm khởi đầu có món limit và đủ capacity: chưa đạt; chạm thêm thì full', ['build-tray-053', 'build-tray-054'],
+    (id) => { const { input: i, expected: e } = byId.get(id).c;
+      return i.block.success_when === 'fill_no_limit' && i.tray.length === i.block.capacity && e.success === false; }],
+  ['build-tray', 'cả hai giá trị success_when đều có case', ['build-tray-003', 'build-tray-040'],
+    (id) => ['all_required_and_no_limit', 'fill_no_limit'].includes(byId.get(id)?.c.input.block.success_when)],
 ];
 let covered = 0;
 for (const [suite, need, ids, pred] of COVERAGE) {

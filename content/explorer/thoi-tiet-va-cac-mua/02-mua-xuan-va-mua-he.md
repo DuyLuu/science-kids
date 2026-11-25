@@ -198,7 +198,7 @@ term_keys: season, spring, summer
 
 ## Chơi
 
-> Bé chọn ba dấu hiệu của mùa xuân và mùa hè: một loài hoa (hoa đào, hoa phượng hoặc hoa sen), một con vật (con ve), một món ngày Tết (bánh chưng). Đạt khi đủ ba nhóm và không chọn đồ ngày lạnh.
+> Bé chọn ba dấu hiệu của mùa xuân và mùa hè; kệ có hoa (hoa đào, hoa phượng, hoa sen), con vật (con ve), món ngày Tết (bánh chưng). Đạt khi khay có đủ ba dấu hiệu đúng (SK-072, `fill_no_limit`: không cần mỗi nhóm một món; ba loài hoa vẫn đạt). Đồ ngày lạnh không vào khay: nó trượt về kệ và app đọc `has_limited`. Bỏ "đủ nhóm" không làm mất ý chính (ba loài hoa cũng là hoa của cả hai mùa, vẫn sửa `flowers_only_in_spring`).
 > Nhóm Hoa có hoa của cả hai mùa (sửa `flowers_only_in_spring`). Món bẫy là áo khoác, khăn len bé đã gặp ở bài 1: cũng là đồ của một mùa, nhưng là mùa lạnh.
 > Kệ bảy món, toàn ảnh chụp.
 
@@ -209,22 +209,15 @@ version: 1
 prompt.en: Pick three signs of spring and summer
 prompt.vi: Chọn ba dấu hiệu của mùa xuân và mùa hè
 capacity: 3
-success_when: all_required_and_no_limit
-messages.start.en: Find a flower, an animal and Tet food.
-messages.start.vi: Em tìm một loài hoa, một con vật và một món ngày Tết nhé.
-messages.full.en: No more room! Tap one to take it off.
-messages.full.vi: Hết chỗ rồi! Em chạm vào để bỏ ra nhé.
+success_when: fill_no_limit
+messages.start.en: Pick three signs of spring and summer.
+messages.start.vi: Em chọn ba dấu hiệu của mùa xuân và mùa hè nhé.
 messages.balanced.en: Great! These are signs of spring and summer.
 messages.balanced.vi: Tuyệt! Đây đều là dấu hiệu của mùa xuân và mùa hè.
 messages.has_limited.en: That one is for cold days.
 messages.has_limited.vi: Món này dùng khi trời lạnh.
-messages.missing.tray_flowers.en: You still need a flower.
-messages.missing.tray_flowers.vi: Em còn thiếu một loài hoa.
-messages.missing.tray_animal.en: You still need an animal.
-messages.missing.tray_animal.vi: Em còn thiếu một con vật.
-messages.missing.tray_tet_food.en: You still need a Tet food.
-messages.missing.tray_tet_food.vi: Em còn thiếu một món ngày Tết.
-> Lời nhắn `has_limited` đúng với cả hai món bẫy (áo khoác, khăn len).
+> Lời nhắn `has_limited` đúng với cả hai món bẫy (áo khoác, khăn len). Lời nhắn `balanced` đúng với mọi bộ ba đạt.
+> SK-072 (25/11): `success_when` đổi sang `fill_no_limit`; bỏ `messages.full` và ba `messages.missing.*`. `start` cũ "Find a flower, an animal and Tet food." · "Em tìm một loài hoa, một con vật và một món ngày Tết nhé." nêu tên ba nhóm, đổi thành lời mời chọn ba dấu hiệu. Sinh lại hai clip `start`.
 
 #### group tray_flowers
 label.en: Flowers
@@ -636,7 +629,7 @@ image.alt.vi: Hoa đỏ trên cây to
 ## Ghi chú cho dev
 
 - **Block và format:** Học `explore_groups` bốn nhóm + `word_list` (season, spring, summer). Chơi `build_tray` ba chỗ, ba nhóm `required`, một nhóm `limit`, bảy món. Khởi động `true_false` (w1 Đúng), `single_choice` (w2, hai lựa chọn). Quiz `single_choice` (q1, q3, q4, q5; ba lựa chọn), `true_false` (q2 Đúng, q6 Sai). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`flowers_only_in_spring`). Không có `labels` ở câu `true_false`.
-- **Màn Chơi, ví dụ để kiểm:** Hoa đào, Con ve, Bánh chưng → `balanced`; Hoa sen, Con ve, Bánh chưng → `balanced`; Hoa phượng, Con ve, Khăn len → `has_limited`; Hoa đào, Hoa phượng, Con ve → `missing.tray_tet_food`; Áo khoác ấm, Con ve, Bánh chưng → `has_limited`.
+- **Màn Chơi, ví dụ để kiểm (SK-072, `fill_no_limit`):** Hoa đào, Con ve, Bánh chưng → `balanced`; Hoa đào, Hoa phượng, Hoa sen → `balanced`; Con ve, Bánh chưng (hai món) → `start`; đưa Áo khoác ấm hay Khăn len vào → món bị từ chối, trượt về kệ, app đọc `has_limited`, khay không đổi.
 - **Khởi động:** w1 → `thoi-tiet-va-cac-mua/thoi-tiet-hom-nay` (bài 1 cần có id trước: chạy `ids` bài 1 trước bài này); w2 → `sinh-vat-song-o-dau/noi-song-cua-cay` (đã có id).
 - **Thẻ thưởng:** `flame_tree_card`, bộ `weather` (đã có khoá giao diện; không thêm khoá).
 - **Từ EN có thể ngoài Starters/Movers:** season, spring, peach, bloom, blossom, Tet, banh chung, drizzle, flame tree, cicada, lotus, conical hat, scarf, favourite. Nghe thử giọng EN đọc "Tet", "banh chung", "Hanoi", "cicada", "flame tree"; giọng VI đọc "mưa phùn lất phất", "râm ran".

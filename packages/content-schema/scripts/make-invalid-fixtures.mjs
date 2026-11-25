@@ -242,9 +242,31 @@ const MUTATIONS = [
       return `/learn/${b}/groups/0/fact/source`;
     },
   },
+  {
+    name: "tray-success-when-unknown",
+    description: "build_tray có success_when lạ (SK-072: chỉ all_required_and_no_limit hoặc fill_no_limit)",
+    stage: "schema",
+    mutate: (lesson) => ((lesson.play.success_when = "something_else"), "/play/success_when"),
+  },
+  {
+    name: "tray-required-rule-no-missing",
+    description: "build_tray all_required_and_no_limit thiếu messages.missing (SK-072: vẫn bắt buộc với luật này)",
+    stage: "schema",
+    mutate: (lesson) => {
+      if (lesson.play.success_when !== "all_required_and_no_limit") throw new Error("valid sample tray is not all_required_and_no_limit");
+      delete lesson.play.messages.missing;
+      return "/play/messages/missing";
+    },
+  },
+  {
+    name: "tray-required-rule-no-full",
+    description: "build_tray all_required_and_no_limit thiếu messages.full (SK-072: vẫn bắt buộc với luật này)",
+    stage: "schema",
+    mutate: (lesson) => (delete lesson.play.messages.full, "/play/messages/full"),
+  },
 ];
 
-// Valid variants (SK-070): the valid lesson with ONE optional field added. Not in fixtures/valid,
+// Valid variants (SK-070, SK-072): the valid lesson with ONE optional field added (or one rule switched). Not in fixtures/valid,
 // which the iOS app bundles as its fallback content; ios-dev reads them in decode tests.
 const VARIANTS = [
   {
@@ -258,6 +280,16 @@ const VARIANTS = [
         audio: { en: "a".repeat(64), vi: "b".repeat(64) },
       };
       return `/learn/${b}/groups/0/fact`;
+    },
+  },
+  {
+    name: "tray-fill-no-limit",
+    description: "build_tray fill_no_limit (SK-072, Explorer) không có messages.full và messages.missing",
+    mutate: (lesson) => {
+      lesson.play.success_when = "fill_no_limit";
+      delete lesson.play.messages.full;
+      delete lesson.play.messages.missing;
+      return "/play";
     },
   },
 ];

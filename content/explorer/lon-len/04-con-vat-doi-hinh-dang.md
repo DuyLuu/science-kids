@@ -199,7 +199,8 @@ term_keys: tadpole, caterpillar, butterfly
 
 ## Chơi
 
-> Bé chọn ba con sẽ còn đổi hình dạng: một ếch non (nòng nọc, nòng nọc mọc chân hoặc ếch con còn đuôi), một con sâu, một cái nhộng. Đạt khi đủ ba nhóm và không chọn con non đã giống mẹ.
+> Bé chọn ba con sẽ còn đổi hình dạng; kệ có ếch non (nòng nọc, nòng nọc mọc chân, ếch con còn đuôi), con sâu, cái nhộng. Đạt khi khay có đủ ba con sẽ còn đổi hình dạng (SK-072, `fill_no_limit`: không cần mỗi nhóm một món; nòng nọc, nòng nọc mọc chân, ếch con vẫn đạt). Con non đã giống mẹ không vào khay: nó trượt về kệ và app đọc `has_limited`.
+> SK-072 (25/11): bỏ "đủ nhóm" làm Chơi **mất một phần ý của bài**: bé có thể chọn ba chặng của ếch mà bỏ qua con bướm (mục tiêu "how frogs and butterflies change"). Ý "con non đổi hình dạng, khác con non giống mẹ" vẫn còn. Đã báo trong ticket SK-072.
 > Món bẫy: mèo con và nghé, trông giống mẹ, lớn lên chỉ to ra (ý ô Like mum). Kệ bảy món, toàn ảnh chụp (`tray_froglet` là ảnh; nếu designer phải vẽ thì đổi món này khỏi kệ, xem Ghi chú cho hoạ sĩ).
 
 ### tray
@@ -209,22 +210,16 @@ version: 1
 prompt.en: They will change shape
 prompt.vi: Sẽ còn đổi hình dạng
 capacity: 3
-success_when: all_required_and_no_limit
-messages.start.en: Find a young frog, a caterpillar, a chrysalis.
-messages.start.vi: Em tìm một ếch non, một con sâu và một cái nhộng nhé.
-messages.full.en: No more room! Tap one to take it off.
-messages.full.vi: Hết chỗ rồi! Em chạm vào để bỏ ra nhé.
-messages.balanced.en: Great! All three will change shape.
-messages.balanced.vi: Tuyệt! Cả ba sẽ còn đổi hình dạng.
+success_when: fill_no_limit
+messages.start.en: Pick three animals that will change shape.
+messages.start.vi: Em chọn ba con sẽ còn đổi hình dạng nhé.
+messages.balanced.en: Great! They will change to look like mum.
+messages.balanced.vi: Tuyệt! Các con này sẽ đổi dần để giống mẹ.
 messages.has_limited.en: That baby already looks like its mum.
 messages.has_limited.vi: Con non này đã giống mẹ rồi.
-messages.missing.tray_young_frog.en: You still need a young frog.
-messages.missing.tray_young_frog.vi: Em còn thiếu một ếch non.
-messages.missing.tray_larva.en: You still need a caterpillar.
-messages.missing.tray_larva.vi: Em còn thiếu một con sâu.
-messages.missing.tray_pupa.en: You still need a chrysalis.
-messages.missing.tray_pupa.vi: Em còn thiếu một cái nhộng.
-> Lời nhắn `has_limited` đúng với cả hai món bẫy (mèo con, nghé).
+> Lời nhắn `has_limited` đúng với cả hai món bẫy (mèo con, nghé). Lời nhắn `balanced` tả đúng mọi bộ ba đạt, kể cả ba chặng ếch: nòng nọc, nòng nọc mọc chân, ếch con còn đuôi đều chưa giống ếch mẹ và sẽ đổi dần cho giống; sâu, nhộng sẽ thành bướm như mẹ. Câu này là cặp đối với `has_limited` ("đã giống mẹ rồi").
+> Sửa theo tester SK-072 (25/11, góp ý 5): `balanced` cũ "Great! All three will change shape." · "Tuyệt! Cả ba sẽ còn đổi hình dạng." tính cả ếch con, mà ếch con chỉ còn rụng đuôi, đã gần giống ếch mẹ; "đổi hình dạng" nghe như đổi hẳn dáng. Câu mới nói đích đến (giống mẹ), đúng với từng món. Sinh lại hai clip `balanced`.
+> SK-072 (25/11): `success_when` đổi sang `fill_no_limit`; bỏ `messages.full` và ba `messages.missing.*`. `start` cũ "Find a young frog, a caterpillar, a chrysalis." · "Em tìm một ếch non, một con sâu và một cái nhộng nhé." nêu tên ba nhóm, đổi thành lời mời chọn ba con. Sinh lại hai clip `start`.
 
 #### group tray_young_frog
 label.en: Young frog
@@ -598,7 +593,7 @@ image.alt.vi: Con bướm trắng trên bông hoa
 
 - **Block và format:** Học `explore_groups` bốn nhóm + `word_list` (tadpole, caterpillar, butterfly). Chơi `build_tray` ba chỗ, ba nhóm `required`, một nhóm `limit`, bảy món. Khởi động `true_false` (w1 Đúng), `single_choice` hai lựa chọn (w2). Quiz `single_choice` (q1, q5; ba lựa chọn), `true_false` (q2 Sai, q3 Đúng, q6 Sai), `order_sequence` (q4). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`young_look_like_parents`). Không có `labels` ở câu `true_false`.
 - **`order_sequence` q4:** thứ tự đúng `q4_caterpillar`, `q4_chrysalis`, `q4_butterfly`.
-- **Màn Chơi, ví dụ để kiểm:** Nòng nọc, Con sâu, Nhộng → `balanced`; Ếch con, Con sâu, Nhộng → `balanced`; Nòng nọc, Nòng nọc mọc chân, Con sâu → `missing.tray_pupa`; Mèo con, Con sâu, Nhộng → `has_limited`.
+- **Màn Chơi, ví dụ để kiểm (SK-072, `fill_no_limit`):** Nòng nọc, Con sâu, Nhộng → `balanced`; Nòng nọc, Nòng nọc mọc chân, Con sâu → `balanced`; Con sâu, Nhộng (hai món) → `start`; đưa Mèo con hay Nghé vào → món bị từ chối, trượt về kệ, app đọc `has_limited`, khay không đổi.
 - **Hình ghép:** `explore_frog`, `explore_butterfly` (mục `composed` trong file chọn ảnh).
 - **Khởi động trỏ:** w1 → `goi-ten-va-nhom-dong-vat/ca-va-luong-cu` (đã có id), w2 → `lon-len/con-vat-de-trung` (chạy `ids` bài 3 trước).
 - **Thưởng:** `set: life_cycles`, `rarity: rare`.

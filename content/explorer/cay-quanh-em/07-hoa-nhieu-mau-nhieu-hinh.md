@@ -218,32 +218,26 @@ term_keys: petal, colour
 
 ## Chơi
 
-> Bé chọn ba bông hoa ba màu: một hoa hồng (hoa sen hoặc hoa giấy), một hoa vàng (hướng dương hoặc hoa mai), một hoa đỏ (hoa phượng). Đạt khi đủ ba nhóm và không chọn cây không có hoa.
+> Bé chọn ba bông hoa ba màu: một hoa hồng (hoa sen hoặc hoa giấy), một hoa vàng (hướng dương hoặc hoa mai), một hoa đỏ (hoa phượng). Đạt khi khay có đủ ba bông hoa, không cần mỗi màu một bông (`fill_no_limit`, SK-072); cây không có hoa bị từ chối, không lên khay.
 > Món bẫy: dương xỉ, rêu: cũng là cây, xanh tươi, nhưng không có hoa (sửa `all_plants_have_flowers`). Kệ bảy món, toàn ảnh chụp. Kệ có hoa mai, không có hoa đào (luật không đặt hoa đào cạnh hoa mai). Nhãn nhóm `limit` "No flowers" trùng nhãn ô Học.
 
 ### tray
 id: 51014ca1-8e88-4bba-b50b-f4480a39a96b
 type: build_tray
 version: 1
-prompt.en: Choose pink, yellow and red flowers
-prompt.vi: Chọn hoa màu hồng, màu vàng và màu đỏ
+prompt.en: Choose three flowers
+prompt.vi: Chọn ba bông hoa
 capacity: 3
-success_when: all_required_and_no_limit
-messages.start.en: Find one flower of each colour.
-messages.start.vi: Em tìm mỗi màu một bông hoa nhé.
-messages.full.en: No more room! Tap one to take it off.
-messages.full.vi: Hết chỗ rồi! Em chạm vào để bỏ ra nhé.
+success_when: fill_no_limit
+messages.start.en: Pick three plants with flowers.
+messages.start.vi: Em chọn ba cây có hoa nhé.
 messages.balanced.en: Great! Flowers come in many colours.
 messages.balanced.vi: Tuyệt! Hoa có thật nhiều màu.
 messages.has_limited.en: That plant has no flowers.
 messages.has_limited.vi: Cây này không có hoa.
-messages.missing.tray_pink.en: You still need a pink flower.
-messages.missing.tray_pink.vi: Em còn thiếu một hoa màu hồng.
-messages.missing.tray_yellow.en: You still need a yellow flower.
-messages.missing.tray_yellow.vi: Em còn thiếu một hoa màu vàng.
-messages.missing.tray_red.en: You still need a red flower.
-messages.missing.tray_red.vi: Em còn thiếu một hoa màu đỏ.
-> Lời nhắn `has_limited` đúng với cả hai món bẫy.
+> Lời nhắn `has_limited` đúng với cả hai món bẫy (dương xỉ, rêu).
+> SK-072: bỏ `messages.full`, `messages.missing.*`. `prompt` cũ "Choose pink, yellow and red flowers" · "Chọn hoa màu hồng, màu vàng và màu đỏ" và `start` cũ "Find one flower of each colour." · "Em tìm mỗi màu một bông hoa nhé." đòi mỗi màu một bông, đã đổi. Kệ có hai hoa hồng, hai hoa vàng, một hoa đỏ: ba bông đúng nào cũng có ít nhất hai màu, nên `balanced` "nhiều màu" vẫn đúng.
+> **SK-072, Chơi mất một phần ý chính:** khay không còn đòi đủ ba màu; bé chọn hoa sen, hoa giấy, hoa mai vẫn đạt (hai màu). Ý chính một (có cây không có hoa: dương xỉ, rêu bị từ chối) còn nguyên; ý "hoa nhiều màu" yếu hơn. Chờ SK-071 (xếp vào giỏ).
 
 #### group tray_pink
 label.en: Pink
@@ -614,7 +608,7 @@ image.alt.vi: Cây dương xỉ
 ## Ghi chú cho dev
 
 - **Block và format:** Học `explore_groups` bốn nhóm + `word_list` (petal, colour). Chơi `build_tray` ba chỗ, ba nhóm `required`, một nhóm `limit`, bảy món. Khởi động `single_choice` (w1, hai lựa chọn), `true_false` (w2 Sai, w3 Đúng). Quiz `single_choice` (q1, q4, q5; ba lựa chọn), `true_false` (q2 Đúng, q3 Sai, q6 Sai). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`all_plants_have_flowers`). Không có `labels` ở câu `true_false`.
-- **Màn Chơi, ví dụ để kiểm:** Hoa sen, Hoa hướng dương, Hoa phượng → `balanced`; Hoa giấy, Hoa mai, Hoa phượng → `balanced`; Hoa sen, Hoa giấy, Hoa phượng → `missing.tray_yellow`; Hoa sen, Hoa mai, Dương xỉ → `has_limited`.
+- **Màn Chơi, ví dụ để kiểm (`fill_no_limit`, SK-072):** Hoa sen, Hoa hướng dương, Hoa phượng → `balanced`; Hoa sen, Hoa giấy, Hoa phượng → `balanced` (không cần đủ ba màu); Hoa giấy, Hoa mai → `start`; kéo Dương xỉ hay Rêu vào khay → bị từ chối, đọc `has_limited`, khay không đổi.
 - **Khởi động trỏ:** w1 → `cay-quanh-em/la-cay-nhieu-hinh-nhieu-co` (bài 6 phải có id trước), w2 → `cay-quanh-em/cay-to-re-than-canh-la`, w3 → `thoi-tiet-va-cac-mua/mua-xuan-va-mua-he` (đã có id).
 - **Hình chép từ Discoverer:** ô `explore_no_flowers` dùng `tray_fern` của `khung-long/trai-dat-rat-lau-ve-truoc`; file chọn ảnh chép mục.
 - **Từ EN có thể ngoài Starters/Movers:** petal, colour, bloom, fern, moss, sunflower, bougainvillea, peach blossoms, yellow apricot blossoms, thorns, damp, shady.

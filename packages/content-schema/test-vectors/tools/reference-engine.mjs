@@ -179,32 +179,44 @@ export function selectWarmup(history, currentLesson, today, rules) {
   return { items: out.slice(0, W.max) };
 }
 
-// ---------------------------------------------------------------- build_tray (SK-012)
-// Chạy lần lượt từng lần chạm trên mâm. full là cờ tạm: bật khi chạm món chưa có lúc mâm đã đủ capacity,
-// tắt ở lần chạm kế tiếp làm đổi mâm (T1). Ưu tiên lời nhắn: balanced > full > has_limited > start > missing (T2, Duy chốt 29/10:
-// mâm đạt thì "Tuyệt!" thắng, cờ full vẫn true). Thứ tự xét missing theo groups của block, không khoá theo canvas (T3). Dữ liệu hỏng trả lỗi, không đoán (T4).
+// ---------------------------------------------------------------- build_tray (SK-012, SK-072)
+// Chạy lần lượt từng lần chạm trên mâm. full và refused là cờ của LẦN CHẠM CUỐI, không bao giờ cùng true (SK-072 A):
+//   chạm món đang trên mâm → bỏ ra, cả hai tắt; chạm món mới thuộc nhóm limit → bị từ chối (refused, mâm không đổi),
+//   xét TRƯỚC chỗ trống; chạm món mới thường khi mâm đã đủ capacity → full; thêm được món → cả hai tắt.
+// has_limited = trên mâm có món limit: từ SK-072 chỉ xảy ra khi mâm ban đầu (tray) đã có món đó.
+// Luật đạt theo block.success_when (SK-072 B): fill_no_limit = đủ capacity món, không món limit, missing luôn [];
+//   mọi giá trị khác (all_required_and_no_limit, hay giá trị lạ) = mỗi nhóm required có món và không món limit.
+// Ưu tiên lời nhắn: balanced (khi success, kể cả refused/full, T2 SK-012) > has_limited khi refused > full >
+//   has_limited khi mâm có món limit > start khi mâm rỗng > start (fill_no_limit) | missing.<nhóm required đầu theo groups>.
+// Dữ liệu hỏng trả lỗi, không đoán (T4).
 export function buildTray(block, tray, taps) {
   const groupOf = new Map(block.items.map((i) => [i.key, i.group]));
   if ([...tray, ...taps].some((k) => !groupOf.has(k))) return { error: 'unknown_item' };
   if (new Set(tray).size !== tray.length || tray.length > block.capacity) return { error: 'invalid_tray' };
+  const roleOf = new Map(block.groups.map((g) => [g.key, g.role]));
+  const isLimit = (k) => roleOf.get(groupOf.get(k)) === 'limit';
   let cur = [...tray];
   let full = false;
+  let refused = false;
   for (const k of taps) {
-    if (cur.includes(k)) { cur = cur.filter((x) => x !== k); full = false; }
-    else if (cur.length >= block.capacity) full = true;
-    else { cur.push(k); full = false; }
+    if (cur.includes(k)) { cur = cur.filter((x) => x !== k); full = false; refused = false; }
+    else if (isLimit(k)) { refused = true; full = false; }
+    else if (cur.length >= block.capacity) { full = true; refused = false; }
+    else { cur.push(k); full = false; refused = false; }
   }
+  const fill = block.success_when === 'fill_no_limit';
   const present = new Set(cur.map((k) => groupOf.get(k)));
-  const missing = block.groups.filter((g) => g.role === 'required' && !present.has(g.key)).map((g) => g.key);
+  const missing = fill ? [] : block.groups.filter((g) => g.role === 'required' && !present.has(g.key)).map((g) => g.key);
   const hasLimited = block.groups.some((g) => g.role === 'limit' && present.has(g.key));
-  const success = missing.length === 0 && !hasLimited;
+  const success = !hasLimited && (fill ? cur.length === block.capacity : missing.length === 0);
   let message;
   if (success) message = 'balanced';
+  else if (refused) message = 'has_limited';
   else if (full) message = 'full';
   else if (hasLimited) message = 'has_limited';
-  else if (cur.length === 0) message = 'start';
+  else if (cur.length === 0 || fill) message = 'start';
   else message = `missing.${missing[0]}`;
-  return { tray: cur, full, missing, has_limited: hasLimited, success, message };
+  return { tray: cur, full, refused, missing, has_limited: hasLimited, success, message };
 }
 
 // ---------------------------------------------------------------- bảng gọi theo suite

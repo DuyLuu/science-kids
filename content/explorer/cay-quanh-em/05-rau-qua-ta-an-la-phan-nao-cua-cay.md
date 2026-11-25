@@ -193,32 +193,26 @@ term_keys: vegetable, fruit
 
 ## Chơi
 
-> Bé bày mâm cơm có ba bộ phận của cây: một món là rễ (cà rốt hoặc củ cải trắng), một món là hoa (súp lơ hoặc hoa bí), một món là hạt (hạt lạc hoặc hạt sen). Đạt khi đủ ba nhóm và không chọn món có từ con vật.
+> Bé bày mâm cơm có ba bộ phận của cây: một món là rễ (cà rốt hoặc củ cải trắng), một món là hoa (súp lơ hoặc hoa bí), một món là hạt (hạt lạc hoặc hạt sen). Đạt khi khay có đủ ba món từ cây, không cần mỗi bộ phận một món (`fill_no_limit`, SK-072); món có từ con vật bị từ chối, không lên khay.
 > Món bẫy: trứng, cá: cũng là món trong mâm cơm, nhưng có từ con vật (vì vậy ý chính một nói "rau và quả", không nói "thức ăn"). Kệ tám món, toàn ảnh chụp.
 
 ### tray
 id: fe51e03e-3ffe-4a68-b724-56de74f199d9
 type: build_tray
 version: 1
-prompt.en: Make a meal with three plant parts
-prompt.vi: Làm mâm cơm có ba bộ phận của cây
+prompt.en: Make a meal from plants
+prompt.vi: Làm mâm cơm từ cây
 capacity: 3
-success_when: all_required_and_no_limit
-messages.start.en: Choose a root, a flower and a seed.
-messages.start.vi: Em chọn một món là rễ, một món là hoa, một món là hạt nhé.
-messages.full.en: No more room! Tap one to take it off.
-messages.full.vi: Hết chỗ rồi! Em chạm vào để bỏ ra nhé.
+success_when: fill_no_limit
+messages.start.en: Pick three foods from plants.
+messages.start.vi: Em chọn ba món từ cây nhé.
 messages.balanced.en: Great! These three foods come from plants.
 messages.balanced.vi: Tuyệt! Ba món này đều từ cây mà ra.
 messages.has_limited.en: That food comes from an animal.
 messages.has_limited.vi: Món này có từ con vật.
-messages.missing.tray_roots.en: You still need a root.
-messages.missing.tray_roots.vi: Em còn thiếu một món là rễ.
-messages.missing.tray_flowers.en: You still need a flower.
-messages.missing.tray_flowers.vi: Em còn thiếu một món là hoa.
-messages.missing.tray_seeds.en: You still need some seeds.
-messages.missing.tray_seeds.vi: Em còn thiếu một món là hạt.
-> Lời nhắn `has_limited` đúng với cả hai món bẫy.
+> Lời nhắn `has_limited` đúng với cả hai món bẫy (trứng, cá).
+> SK-072: bỏ `messages.full`, `messages.missing.*`. `prompt` cũ "Make a meal with three plant parts" · "Làm mâm cơm có ba bộ phận của cây" (ba bộ phận khác nhau) và `start` cũ "Choose a root, a flower and a seed." nêu ba nhóm, đã đổi. `balanced` đúng với mọi khay ba món từ cây nên giữ.
+> **SK-072, Chơi mất ý chính:** bỏ "đủ nhóm" thì khay không còn đòi mỗi bộ phận một món (rễ, hoa, hạt; ý chính hai, ba, mục tiêu "mình ăn bộ phận nào của cây"). Khay còn ý chính một (rau quả từ cây, trứng, cá từ con vật). Bộ phận nào được ăn vẫn có ở Học và Quiz. Chờ SK-071 (xếp vào giỏ).
 
 #### group tray_roots
 label.en: Root
@@ -622,7 +616,7 @@ image.alt.vi: Những cây mía tím
 ## Ghi chú cho dev
 
 - **Block và format:** Học `explore_groups` bốn nhóm + `word_list` (vegetable, fruit). Chơi `build_tray` ba chỗ, ba nhóm `required`, một nhóm `limit`, tám món. Khởi động `single_choice` (w1, hai lựa chọn), `true_false` (w2 Sai). Quiz `single_choice` (q1, q3, q4, q5; ba lựa chọn), `true_false` (q2 Đúng, q6 Sai). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`food_not_from_plants`). Không có `labels` ở câu `true_false`.
-- **Màn Chơi, ví dụ để kiểm:** Cà rốt, Súp lơ, Hạt lạc → `balanced`; Củ cải trắng, Hoa bí, Hạt sen → `balanced`; Cà rốt, Củ cải trắng, Hạt lạc → `missing.tray_flowers`; Cà rốt, Súp lơ, Trứng → `has_limited`.
+- **Màn Chơi, ví dụ để kiểm (`fill_no_limit`, SK-072):** Cà rốt, Súp lơ, Hạt lạc → `balanced`; Cà rốt, Củ cải trắng, Hạt lạc → `balanced` (không cần đủ nhóm); Củ cải trắng, Hoa bí → `start`; kéo Trứng hay Cá vào khay → bị từ chối, đọc `has_limited`, khay không đổi.
 - **Khởi động trỏ:** w1 → `cay-quanh-em/cay-co-hoa-re-than-la-hoa` (bài 4 phải có id trước), w2 → `co-the-cua-em/nem-va-so` (đã có id).
 - **Danh mục:** bài này `oak_lessons: []`, `statutory: false`, `extension: true` (SK-051; dev đã nới luật `extension`).
 - **Từ EN có thể ngoài Starters/Movers:** vegetable, root, stem, cauliflower, buds, sugarcane, juicy, water spinach, mustard greens, lettuce, radish, peanuts, lotus seeds, factory, crunchy, grown-up.

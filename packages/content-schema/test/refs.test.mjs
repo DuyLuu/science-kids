@@ -160,3 +160,19 @@ test("build_tray: groups, items, missing messages and capacity agree", () => {
     assert.ok(report.errors.some((e) => e.pointer === pointer && e.stage === "refs"), `${pointer}: ${JSON.stringify(report.errors)}`);
   }
 });
+test("build_tray fill_no_limit (SK-072): no missing per required group, capacity below required count is fine; stray missing keys still caught", () => {
+  const fill = (mutate) => {
+    const lesson = validLesson();
+    lesson.play.success_when = "fill_no_limit";
+    delete lesson.play.messages.full;
+    delete lesson.play.messages.missing;
+    mutate?.(lesson.play);
+    return check([lesson]);
+  };
+  assert.deepEqual(fill().errors, []);
+  assert.deepEqual(fill((b) => (b.capacity = 1)).errors, []);
+  const limit = validLesson().play.groups.find((g) => g.role === "limit").key;
+  const stray = fill((b) => (b.messages.missing = { [limit]: { en: "x", vi: "x" } }));
+  assert.deepEqual(stray.errors.map(({ pointer, stage }) => ({ pointer, stage })), [{ pointer: `/play/messages/missing/${limit}`, stage: "refs" }]);
+});
+

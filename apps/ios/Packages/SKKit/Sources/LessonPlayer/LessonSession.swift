@@ -450,14 +450,39 @@ public final class LessonSession {
         }
     }
 
+    /// What putting an item on the tray does (SK-072).
+    public enum TrayAddOutcome: Hashable, Sendable {
+        /// It went on the tray.
+        case added
+        /// An item of a `limit` group: never on the tray; the engine's flag `refused`, message
+        /// `has_limited` (unless the tray already succeeded: `balanced`).
+        case refused
+        /// The tray is at `capacity`: message `full`.
+        case full
+        /// Already on the tray, or a key the block does not have: nothing changes.
+        case unchanged
+    }
+
+    /// SK-072: what `addToTray(key)` would do, without doing it, so the screen can send a refused
+    /// item home before it ever reaches a place on the tray.
+    public func addOutcome(_ key: String) -> TrayAddOutcome {
+        guard let tray, !progress.tray.contains(key),
+              let state = try? buildTray(block: tray.trayRules, tray: progress.tray, taps: [key]).get()
+        else { return .unchanged }
+        if state.refused { return .refused }
+        if state.full { return .full }
+        return state.tray.contains(key) ? .added : .unchanged
+    }
+
     /// SK-059: an item dropped on the tray (or chosen with VoiceOver "Pick it"). Already in: no
-    /// change (the old tap would take it out). Returns whether it went in; a full tray stays
-    /// as it is and the engine's message is `full`.
+    /// change (the old tap would take it out). A full tray stays as it is and the engine's message
+    /// is `full`; SK-072: a `limit` item is refused, the tray stays as it is.
     @discardableResult
-    public func addToTray(_ key: String) -> Bool {
-        guard !progress.tray.contains(key) else { return false }
+    public func addToTray(_ key: String) -> TrayAddOutcome {
+        let outcome = addOutcome(key)
+        guard outcome != .unchanged else { return outcome }
         tapTrayItem(key)
-        return progress.tray.contains(key)
+        return outcome
     }
 
     /// SK-059: an item dragged out of the tray (or VoiceOver "Remove it"). Not in: no change.

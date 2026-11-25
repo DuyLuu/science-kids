@@ -52,19 +52,20 @@ extension BuildTray {
         TrayRules(
             capacity: capacity,
             groups: groups.map { TrayRules.Group(key: $0.key, role: TrayRules.Role($0.role.rawValue)) },
-            items: items.map { TrayRules.Item(key: $0.key, group: $0.group) }
+            items: items.map { TrayRules.Item(key: $0.key, group: $0.group) },
+            successWhen: TrayRules.SuccessRule(successWhen.rawValue)
         )
     }
 
     /// The text of a message key from `messages`; `nil` when the block has no text for it
-    /// (`missing.<group>` of a group without a prompt).
+    /// (`missing.<group>` of a group without a prompt, `full` / `missing` of a `fill_no_limit` block).
     public func text(for message: TrayMessage) -> Spoken? {
         switch message {
         case .start: messages.start
         case .full: messages.full
         case .balanced: messages.balanced
         case .hasLimited: messages.hasLimited
-        case .missing(let group): messages.missing[group]
+        case .missing(let group): messages.missing?[group]
         }
     }
 }

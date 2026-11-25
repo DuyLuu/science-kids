@@ -223,7 +223,8 @@ term_keys: cave, rock
 
 ## Chơi
 
-> Bài `review`: kệ ôn cả chủ đề. Bé chọn một cái hang, một chỗ đất cao (bài 1, 2), một nơi có nước (bài 1, 4, 5). Đạt khi đủ ba nhóm và không chọn món bẫy.
+> Bài `review`: kệ ôn cả chủ đề; kệ có hang (cửa hang, nhũ đá), đất cao (bài 1, 2; núi, đồi), nơi có nước (bài 1, 4, 5; sông, biển). Đạt khi khay có đủ ba nơi tự nhiên (SK-072, `fill_no_limit`: không cần mỗi nhóm một món; ngọn núi, quả đồi, biển vẫn đạt). Món bẫy không vào khay: nó trượt về kệ và app đọc `has_limited`.
+> SK-072 (25/11): **Chơi mất ý chính của bài**: bé có thể đạt mà không chọn cái hang nào (phần mới của bài là hang), và không còn phải ôn đủ đất cao, nơi có nước. Trò chơi chỉ còn kiểm "tự nhiên hay người làm" (đường hầm tối như cửa hang vẫn bắt ý hang). `prompt` cũ "Find a cave, high land and water" · "Tìm hang, đất cao và nơi có nước" và `balanced` cũ "Great! You know land, water and caves." · "Tuyệt! Em đã biết đất, nước và hang." (sai khi khay không có hang hay nước) đổi. Sáu món đúng đều là nơi tự nhiên (không có ruộng lúa), nên lệnh nói "nature made" · "tự nhiên tạo ra" được. Đã báo trong ticket SK-072, chờ SK-071.
 > Món bẫy do người làm ra nhưng trông giống nơi tự nhiên: đường hầm tối như cửa hang, bể bơi chứa nước như hồ.
 > Kệ tám món, toàn ảnh chụp.
 
@@ -231,25 +232,18 @@ term_keys: cave, rock
 id: d31ad335-ce09-4189-877b-8cb720802e10
 type: build_tray
 version: 1
-prompt.en: Find a cave, high land and water
-prompt.vi: Tìm hang, đất cao và nơi có nước
+prompt.en: Pick three places nature made
+prompt.vi: Chọn ba nơi do tự nhiên tạo ra
 capacity: 3
-success_when: all_required_and_no_limit
-messages.start.en: Pick a cave, high land and water.
-messages.start.vi: Em chọn một cái hang, một chỗ đất cao và một nơi có nước nhé.
-messages.full.en: No more room! Tap one to take it off.
-messages.full.vi: Hết chỗ rồi! Em chạm vào để bỏ ra nhé.
-messages.balanced.en: Great! You know land, water and caves.
-messages.balanced.vi: Tuyệt! Em đã biết đất, nước và hang.
+success_when: fill_no_limit
+messages.start.en: Pick three places nature made.
+messages.start.vi: Em chọn ba nơi do tự nhiên tạo ra nhé.
+messages.balanced.en: Great! Nature made all three.
+messages.balanced.vi: Tuyệt! Cả ba nơi đều do tự nhiên tạo ra.
 messages.has_limited.en: People made that one.
 messages.has_limited.vi: Cái này do người làm ra.
-messages.missing.tray_caves.en: You still need a cave.
-messages.missing.tray_caves.vi: Em còn thiếu một cái hang.
-messages.missing.tray_high.en: You still need some high land.
-messages.missing.tray_high.vi: Em còn thiếu một chỗ đất cao.
-messages.missing.tray_water.en: You still need some water.
-messages.missing.tray_water.vi: Em còn thiếu một nơi có nước.
-> Lời nhắn `has_limited` đúng với cả hai món bẫy (đường hầm, bể bơi). Nhãn và lời nhắn "High land", "Water", "Made by people" giữ đúng chữ của bài 1.
+> Lời nhắn `has_limited` đúng với cả hai món bẫy (đường hầm, bể bơi). Nhãn và lời nhắn "High land", "Water", "Made by people" giữ đúng chữ của bài 1. Lời nhắn `balanced` đúng với mọi bộ ba đạt (hang, núi, đồi, sông, biển đều do tự nhiên tạo ra).
+> SK-072 (25/11): `success_when` đổi sang `fill_no_limit`; bỏ `messages.full` và ba `messages.missing.*`. Đổi `prompt`, `start` (cũ "Pick a cave, high land and water." · "Em chọn một cái hang, một chỗ đất cao và một nơi có nước nhé.") và `balanced` (ghi chú ở mục Chơi). Sinh lại sáu clip (`prompt`, `start`, `balanced`, EN và VI).
 
 #### group tray_caves
 label.en: Cave
@@ -645,7 +639,7 @@ image.alt.vi: Khu rừng trong lòng hang khổng lồ
 ## Ghi chú cho dev
 
 - **Block và format:** Học `explore_groups` bốn nhóm + `word_list` (cave, rock). Chơi `build_tray` ba chỗ, ba nhóm `required`, một nhóm `limit`, tám món. Khởi động `true_false` (w1 Đúng, w2 Sai), `single_choice` (w3, hai lựa chọn). Quiz `single_choice` (q1 ba lựa chọn; q3, q5 hai lựa chọn), `true_false` (q2 Đúng, q6 Sai), `order_sequence` (q4, ba thẻ). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`caves_are_small`). Không có `labels` ở câu `true_false`.
-- **Màn Chơi, ví dụ để kiểm:** Cửa hang, Ngọn núi, Dòng sông → `balanced`; Nhũ đá, Quả đồi, Biển → `balanced`; Cửa hang, Nhũ đá, Biển → `missing.tray_high`; Đường hầm, Ngọn núi, Biển → `has_limited`; Cửa hang, Quả đồi, Bể bơi → `has_limited`.
+- **Màn Chơi, ví dụ để kiểm (SK-072, `fill_no_limit`):** Cửa hang, Ngọn núi, Dòng sông → `balanced`; Cửa hang, Nhũ đá, Biển → `balanced`; Ngọn núi, Quả đồi, Biển → `balanced` (không có hang); Nhũ đá, Quả đồi (hai món) → `start`; đưa Đường hầm hay Bể bơi vào → món bị từ chối, trượt về kệ, app đọc `has_limited`, khay không đổi.
 - **Khởi động:** w1 → `nui-song-va-bien/bai-bien-dao-va-vinh`, w2 → `nui-song-va-bien/nui-va-doi`, w3 → `nui-song-va-bien/dong-bang-va-ruong-lua` (ba bài có id sẵn).
 - **Thẻ thưởng:** `son_doong_card` (dự phòng `phong_nha_card`, rồi `stalactite_card`), bộ `landforms`, `rarity: rare`.
 - **Từ EN có thể ngoài Starters/Movers:** cave, rock, stalactite, stalactites, torch, damp, drips, hall, huge, tunnel, dug, Phong Nha, Son Doong, jungle. Nghe thử giọng EN đọc "Phong Nha", "Son Doong", "stalactites"; giọng VI đọc "Sơn Đoòng", "nhũ đá", "gồ ghề", "nhỏ giọt".

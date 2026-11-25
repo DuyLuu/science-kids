@@ -194,7 +194,8 @@ term_keys: mountain, hill
 
 ## Chơi
 
-> Bé chọn một ngọn núi, một quả đồi, một chỗ đất bằng. Đạt khi đủ ba nhóm và không chọn món bẫy.
+> Bé chọn ba hình vùng đất; kệ có núi (đỉnh núi dốc, Phan Xi Păng), đồi (đồi xanh, đồi cỏ), đất bằng (ruộng lúa). Đạt khi khay có đủ ba vùng đất (SK-072, `fill_no_limit`: không cần mỗi nhóm một món; hai ngọn núi và một quả đồi vẫn đạt). Món bẫy không vào khay: nó trượt về kệ và app đọc `has_limited`.
+> SK-072 (25/11): **Chơi mất ý chính của bài** (núi cao và dốc, đồi thấp và tròn hơn; bé phải chọn cả núi lẫn đồi để so). Nay bé chọn hai quả đồi và ruộng lúa vẫn đạt; trò chơi chỉ còn kiểm "vùng đất hay đồ do người làm ra". `prompt` cũ "Find a mountain, a hill and flat land" · "Tìm núi, đồi và đất bằng" và `balanced` cũ "Great! You know high and flat land." · "Tuyệt! Em đã biết đất cao và đất bằng." (sai khi khay không có đất bằng) đổi. Đã báo trong ticket SK-072, chờ SK-071.
 > Món bẫy do người làm ra nhưng trông giống đất cao: đống rơm tròn như quả đồi, toà nhà cao vươn lên như núi.
 > Kệ bảy món, toàn ảnh chụp.
 
@@ -202,25 +203,18 @@ term_keys: mountain, hill
 id: 61de1ad2-f0be-402e-a354-83f74814aa92
 type: build_tray
 version: 1
-prompt.en: Find a mountain, a hill and flat land
-prompt.vi: Tìm núi, đồi và đất bằng
+prompt.en: Pick three pictures of land
+prompt.vi: Chọn ba hình vùng đất
 capacity: 3
-success_when: all_required_and_no_limit
-messages.start.en: Pick a mountain, a hill and flat land.
-messages.start.vi: Em chọn một ngọn núi, một quả đồi và một chỗ đất bằng nhé.
-messages.full.en: No more room! Tap one to take it off.
-messages.full.vi: Hết chỗ rồi! Em chạm vào để bỏ ra nhé.
-messages.balanced.en: Great! You know high and flat land.
-messages.balanced.vi: Tuyệt! Em đã biết đất cao và đất bằng.
+success_when: fill_no_limit
+messages.start.en: Pick three pictures of land.
+messages.start.vi: Em chọn ba hình vùng đất nhé.
+messages.balanced.en: Great! Land can be high or flat.
+messages.balanced.vi: Tuyệt! Đất có chỗ cao, có chỗ bằng.
 messages.has_limited.en: People made that one.
 messages.has_limited.vi: Cái này do người làm ra.
-messages.missing.tray_mountains.en: You still need a mountain.
-messages.missing.tray_mountains.vi: Em còn thiếu một ngọn núi.
-messages.missing.tray_hills.en: You still need a hill.
-messages.missing.tray_hills.vi: Em còn thiếu một quả đồi.
-messages.missing.tray_flat.en: You still need some flat land.
-messages.missing.tray_flat.vi: Em còn thiếu một chỗ đất bằng.
-> Lời nhắn `has_limited` đúng với cả hai món bẫy (đống rơm, toà nhà).
+> Lời nhắn `has_limited` đúng với cả hai món bẫy (đống rơm, toà nhà). Lời nhắn `balanced` là câu chung (ôn ý chính hai của bài 1), không nói riêng món trên khay, nên đúng với mọi bộ ba đạt.
+> SK-072 (25/11): `success_when` đổi sang `fill_no_limit`; bỏ `messages.full` và ba `messages.missing.*`. Đổi `prompt`, `start` (cũ "Pick a mountain, a hill and flat land." · "Em chọn một ngọn núi, một quả đồi và một chỗ đất bằng nhé.") và `balanced` (ghi chú ở mục Chơi). Sinh lại sáu clip (`prompt`, `start`, `balanced`, EN và VI).
 
 #### group tray_mountains
 label.en: Mountain
@@ -582,7 +576,7 @@ image.alt.vi: Phan Xi Păng cao vút, mờ sương
 ## Ghi chú cho dev
 
 - **Block và format:** Học `explore_groups` bốn nhóm + `word_list` (mountain, hill). Chơi `build_tray` ba chỗ, ba nhóm `required`, một nhóm `limit`, bảy món. Khởi động `true_false` (w1 Đúng), `single_choice` (w2, hai lựa chọn). Quiz `single_choice` (q1 ba lựa chọn, q5 hai lựa chọn), `true_false` (q2 Sai, q3 Đúng, q6 Sai), `order_sequence` (q4, ba thẻ). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`mountain_top_warmer`). Không có `labels` ở câu `true_false`.
-- **Màn Chơi, ví dụ để kiểm:** Đỉnh núi dốc, Đồi tròn, Ruộng lúa → `balanced`; Phan Xi Păng, Đồi cỏ, Ruộng lúa → `balanced`; Đỉnh núi dốc, Phan Xi Păng, Ruộng lúa → `missing.tray_hills`; Đống rơm, Đỉnh núi dốc, Ruộng lúa → `has_limited`; Toà nhà cao, Đồi tròn, Ruộng lúa → `has_limited`.
+- **Màn Chơi, ví dụ để kiểm (SK-072, `fill_no_limit`):** Đỉnh núi dốc, Đồi tròn, Ruộng lúa → `balanced`; Đỉnh núi dốc, Phan Xi Păng, Ruộng lúa → `balanced`; Đồi tròn, Đồi cỏ (hai món) → `start`; đưa Đống rơm hay Toà nhà cao vào → món bị từ chối, trượt về kệ, app đọc `has_limited`, khay không đổi.
 - **Khởi động:** w1 → `nui-song-va-bien/dat-lien-va-bien` (id có sẵn ở frontmatter bài 1); w2 → `thoi-tiet-va-cac-mua/thoi-tiet-hom-nay` (đã có id).
 - **Thẻ thưởng:** `fansipan_card`, bộ `landforms`.
 - **Từ EN có thể ngoài Starters/Movers:** steep, peak, rounder, tallest, Fansipan, chilly, kites, hilltops, straw, grassy. Nghe thử giọng EN đọc "Fansipan", "Sa Pa"; giọng VI đọc "Phan Xi Păng", "thoai thoải", "dốc đứng".

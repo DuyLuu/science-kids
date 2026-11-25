@@ -289,8 +289,9 @@ messages.full.vi: Hết chỗ rồi! Em chạm vào để bỏ ra nhé.
 messages.balanced.en: Great! Dust hid the Sun. Plants died. Dinosaurs went hungry.
 messages.balanced.vi: Tuyệt! Bụi che Mặt Trời. Cây cối chết. Khủng long bị đói.
 > Lời nhắn khi đạt đọc lại cả chuỗi nguyên nhân theo đúng thứ tự ba nhóm.
-messages.has_limited.en: That did not happen then. Tap it to take it off.
-messages.has_limited.vi: Lúc đó không có chuyện này. Em chạm vào để bỏ ra nhé.
+messages.has_limited.en: That did not happen then.
+messages.has_limited.vi: Lúc đó không có chuyện này.
+> SK-072 (25/11): bỏ vế "Tap it to take it off." · "Em chạm vào để bỏ ra nhé." Món sai giờ không vào khay, nên không có gì để bỏ ra. Sinh lại hai clip.
 > Ba món bẫy dùng chung một lời nhắn (schema chỉ có một `has_limited`); câu đúng cho cả ba: sau khi khối đá đâm xuống, trời không còn nắng chói, cây không còn xanh tốt, khủng long không còn nhiều thức ăn.
 messages.missing.tray_sky.en: You still need a picture of the sky.
 messages.missing.tray_sky.vi: Em còn thiếu hình về bầu trời.

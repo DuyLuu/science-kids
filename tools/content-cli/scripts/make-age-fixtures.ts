@@ -57,8 +57,26 @@ function topic(n: number, slug: string, ageGroup: string, misconceptions: [strin
   };
 }
 
-/** Everything a lesson needs besides warmup and quiz, kept small and short (≤ 8 words a sentence). */
-function lesson(n: number, topicId: string, slug: string, warmup: Json[], quiz: Json[]): Json {
+/** The tray rule of each age group (SK-072): Explorer fill_no_limit, others all_required_and_no_limit. */
+type TrayRule = "all_required_and_no_limit" | "fill_no_limit";
+/** Key order of TrayMessages in the schema: start, full, balanced, has_limited, missing. */
+const trayMessages = (trayRule: TrayRule): Json => {
+  const all: Json = {
+    start: sp("Pick one.", "Chọn một nhé."),
+    full: sp("The tray is full.", "Khay đầy rồi."),
+    balanced: sp("Well done.", "Giỏi lắm."),
+    has_limited: sp("Try again.", "Thử lại nhé."),
+    missing: { tray_animal: sp("Add an animal.", "Thêm một con vật.") },
+  };
+  if (trayRule === "fill_no_limit") (delete all.full, delete all.missing);
+  return all;
+};
+
+/**
+ * Everything a lesson needs besides warmup and quiz, kept small and short (≤ 8 words a sentence).
+ * fill_no_limit (SK-072): no messages.full / messages.missing, the app never says them.
+ */
+function lesson(n: number, topicId: string, slug: string, warmup: Json[], quiz: Json[], trayRule: TrayRule = "all_required_and_no_limit"): Json {
   return {
     kind: "lesson",
     schema_version: 1,
@@ -82,14 +100,8 @@ function lesson(n: number, topicId: string, slug: string, warmup: Json[], quiz: 
       capacity: 1,
       groups: [{ key: "tray_animal", label: sp("Animal", "Con vật"), color: "do_son", role: "required" }],
       items: [{ key: "tray_hen", label: sp("hen", "gà mái"), group: "tray_animal", image: img("A hen", "Gà mái") }],
-      messages: {
-        start: sp("Pick one.", "Chọn một nhé."),
-        full: sp("The tray is full.", "Khay đầy rồi."),
-        balanced: sp("Well done.", "Giỏi lắm."),
-        has_limited: sp("Try again.", "Thử lại nhé."),
-        missing: { tray_animal: sp("Add an animal.", "Thêm một con vật.") },
-      },
-      success_when: "all_required_and_no_limit",
+      messages: trayMessages(trayRule),
+      success_when: trayRule,
     },
     quiz,
     vocab: ["bird", "fish", "cow", "hen"].map((word, i) => ({
@@ -115,7 +127,7 @@ const explorerLesson = lesson(110, explorerTopic.id, "fixture-explorer-lesson", 
   base(133, "q4", "order_sequence", 2, ["Put them in order.", "Xếp theo thứ tự."], { items: [card("q4_egg", "egg", "quả trứng"), card("q4_chick", "chick", "gà con"), card("q4_hen", "hen", "gà mái")], answer: ["q4_egg", "q4_chick", "q4_hen"] }),
   base(134, "q5", "single_choice", 2, ["What does a cow eat?", "Con bò ăn gì?"], { options: [option("q5_grass", "grass", "cỏ", true), option("q5_fish", "fish", "cá", false), option("q5_meat", "meat", "thịt", false)] }),
   base(135, "q6", "true_false", 2, ["A bat is a bird.", "Con dơi là chim."], { image: img("A bat", "Con dơi"), misconception_id: explorerTopic.misconceptions[0].id, answer: false }),
-]);
+], "fill_no_limit");
 
 // Scientist: DOK 1·3·2, 2 misconceptions (the upper bound: valid), 4 formats, single_choice 4 options.
 const scientistTopic = topic(200, "fixture-scientist", "scientist", [["heavy_falls_faster", "Heavy things fall faster."], ["food_from_soil", "Plants get food from soil."]]);
@@ -181,6 +193,51 @@ const MUTATIONS: Mutation[] = [
     mutate: (l) => (l.quiz[3].items.push(card("q4_rooster", "rooster", "gà trống")), l.quiz[3].answer.push("q4_rooster"), err("/quiz/3/items", "age_option_count")),
   },
   { name: "explorer-dok-mix", description: "Explorer q6 thành DOK 3 (phân bổ 3·2·1)", group: "explorer", mutate: (l) => ((l.quiz[5].dok = 3), err("/quiz", "age_dok_mix")) },
+  // SK-072: success_when per age group, and a tray the child can always finish.
+  {
+    name: "explorer-tray-required-rule",
+    description: "Explorer build_tray dùng all_required_and_no_limit (có full, missing như Discoverer)",
+    group: "explorer",
+    mutate: (l) => {
+      l.play.success_when = "all_required_and_no_limit";
+      l.play.messages = trayMessages("all_required_and_no_limit");
+      return err("/play/success_when", "explorer_tray_rule");
+    },
+  },
+  {
+    name: "discoverer-tray-fill-rule",
+    description: "Discoverer build_tray dùng fill_no_limit (bỏ full, missing)",
+    group: "discoverer",
+    mutate: (l) => {
+      l.play.success_when = "fill_no_limit";
+      delete l.play.messages.full;
+      delete l.play.messages.missing;
+      return err("/play/success_when", "tray_rule_age");
+    },
+  },
+  {
+    name: "explorer-tray-unreachable",
+    description: "Explorer khay capacity 3 mà chỉ 2 món không thuộc nhóm limit (thêm 1 món đúng, 1 nhóm limit và 1 món bẫy)",
+    group: "explorer",
+    mutate: (l) => {
+      l.play.capacity = 3;
+      l.play.groups.push({ key: "tray_toy", label: sp("Toy", "Đồ chơi"), color: "cham", role: "limit" });
+      l.play.items.push({ key: "tray_cow", label: sp("cow", "con bò"), group: "tray_animal", image: img("A cow", "Con bò") });
+      l.play.items.push({ key: "tray_car", label: sp("toy car", "ô tô đồ chơi"), group: "tray_toy", image: img("A toy car", "Ô tô đồ chơi") });
+      return err("/play/capacity", "tray_unreachable");
+    },
+  },
+  {
+    name: "discoverer-tray-required-group-empty",
+    description: "Discoverer all_required_and_no_limit: nhóm required tray_veg không còn món nào (vẫn đủ 4 món không limit)",
+    group: "discoverer",
+    mutate: (l) => {
+      const g = l.play.groups.findIndex((entry: Json) => entry.key === "tray_veg");
+      if (g < 0) throw new Error("Discoverer sample tray has no tray_veg group; adjust this mutation");
+      l.play.items = l.play.items.filter((item: Json) => item.group !== "tray_veg");
+      return err(`/play/groups/${g}`, "tray_unreachable");
+    },
+  },
   { name: "explorer-2-misconceptions", description: "Explorer có 2 câu misconception", group: "explorer", mutate: (l) => ((l.quiz[4].misconception_id = explorerTopic.misconceptions[0].id), err("/quiz", "age_misconception_count")) },
 ];
 

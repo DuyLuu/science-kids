@@ -203,7 +203,8 @@ term_keys: month, year
 
 ## Chơi
 
-> Bé chọn ba món, mỗi món cho một dịp trong năm: Tết (bánh chưng, hoa mai), nghỉ hè (xô và xẻng, phao bơi), khai giảng (cặp sách). Đạt khi đủ ba nhóm và không chọn đồ dùng hằng ngày.
+> Bé chọn ba món cho những dịp đặc biệt trong năm; kệ có đồ Tết (bánh chưng, hoa mai), nghỉ hè (xô và xẻng, phao bơi), khai giảng (cặp sách). Đạt khi khay có đủ ba món đúng (SK-072, `fill_no_limit`: không cần mỗi dịp một món; bánh chưng, hoa mai, cặp sách vẫn đạt). Đồ dùng hằng ngày không vào khay: nó trượt về kệ và app đọc `has_limited`.
+> SK-072 (25/11): bỏ "đủ nhóm" làm Chơi **mất một phần ý chính ba** (năm nào cũng có Tết, có nghỉ hè): bé có thể chọn hai món Tết và cặp sách, không có món nghỉ hè. Ý "món của một dịp khác món của mọi ngày" vẫn còn nhờ hai bẫy. `prompt` cũ "Pick things for three times of year" · "Chọn đồ cho ba dịp trong năm" và `balanced` cũ "Great! One thing for each time of year." · "Tuyệt! Mỗi dịp trong năm có một món." sai khi hai món cùng dịp; đổi cả hai. Đã báo trong ticket SK-072.
 > Món bẫy là đồ ngày nào cũng dùng (bàn chải đánh răng, bát cơm). Bát cơm là món ăn như bánh chưng, nên bé phải nghĩ "món của một dịp" hay "món của mọi ngày".
 > Lời nhắn `has_limited` đúng với cả hai món bẫy. Cặp sách cũng dùng nhiều ngày trong năm học; nhóm của nó là "Back to school" (cặp sách mới, ví dụ hai ô Back to school), không trùng nhãn bẫy "Every day".
 > Không thêm cành đào vào nhóm Tết (luật không đặt hoa đào cạnh hoa mai).
@@ -212,24 +213,17 @@ term_keys: month, year
 id: 522b5191-81f8-4827-a7af-fa763ec3cca4
 type: build_tray
 version: 1
-prompt.en: Pick things for three times of year
-prompt.vi: Chọn đồ cho ba dịp trong năm
+prompt.en: Pick three things for special times
+prompt.vi: Chọn ba món cho những dịp đặc biệt
 capacity: 3
-success_when: all_required_and_no_limit
-messages.start.en: Find one thing for each time of year.
-messages.start.vi: Em tìm cho mỗi dịp một món nhé.
-messages.full.en: No more room! Tap one to take it off.
-messages.full.vi: Hết chỗ rồi! Em chạm vào để bỏ ra nhé.
-messages.balanced.en: Great! One thing for each time of year.
-messages.balanced.vi: Tuyệt! Mỗi dịp trong năm có một món.
+success_when: fill_no_limit
+messages.start.en: Pick three things for special times.
+messages.start.vi: Em chọn ba món cho những dịp đặc biệt trong năm nhé.
+messages.balanced.en: Great! These are for special times of year.
+messages.balanced.vi: Tuyệt! Đây là đồ cho những dịp đặc biệt trong năm.
 messages.has_limited.en: We use that one every day.
 messages.has_limited.vi: Món này ngày nào mình cũng dùng.
-messages.missing.tray_tet.en: Now find one thing for Tet.
-messages.missing.tray_tet.vi: Em tìm thêm một món cho Tết nhé.
-messages.missing.tray_holiday.en: Now find one for the summer holiday.
-messages.missing.tray_holiday.vi: Em tìm thêm một món cho kỳ nghỉ hè nhé.
-messages.missing.tray_school.en: Now find one for back to school.
-messages.missing.tray_school.vi: Em tìm thêm một món cho ngày khai giảng nhé.
+> SK-072 (25/11): `success_when` đổi sang `fill_no_limit`; bỏ `messages.full` và ba `messages.missing.*`. Đổi `prompt`, `start` (cũ "Find one thing for each time of year." · "Em tìm cho mỗi dịp một món nhé.") và `balanced` (ghi chú ở mục Chơi). "Special times" · "dịp đặc biệt" đối lại nhãn bẫy "Every day" · "Ngày nào cũng dùng"; `balanced` đúng với mọi bộ ba đạt. Sinh lại sáu clip (`prompt`, `start`, `balanced`, EN và VI).
 
 #### group tray_tet
 label.en: Tet
@@ -640,7 +634,7 @@ image.alt.vi: Hai chiếc bánh vuông gói lá
 
 - **Block và format:** Học `explore_groups` bốn nhóm + `word_list` (month, year). Chơi `build_tray` ba chỗ, ba nhóm `required`, một nhóm `limit`, bảy món. Khởi động `single_choice` (w1, hai lựa chọn), `true_false` (w2 Sai). Quiz `single_choice` (q1, q3, q5; ba lựa chọn), `true_false` (q2 Đúng, q6 Sai), `order_sequence` (q4, ba thẻ). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`months_stop_after_december`). Không có `labels` ở câu `true_false`.
 - **Thứ tự đúng q4:** `q4_tet`, `q4_holiday`, `q4_school`. Thẻ trong file không theo thứ tự đúng.
-- **Màn Chơi, ví dụ để kiểm:** Bánh chưng, Xô và xẻng, Cặp sách → `balanced`; Hoa mai, Phao bơi, Bát cơm → `has_limited`; Bánh chưng, Hoa mai, Cặp sách → `missing.tray_holiday`; Xô và xẻng, Phao bơi, Cặp sách → `missing.tray_tet`; Hoa mai, Phao bơi, Bàn chải đánh răng → `has_limited`.
+- **Màn Chơi, ví dụ để kiểm (SK-072, `fill_no_limit`):** Bánh chưng, Xô và xẻng, Cặp sách → `balanced`; Bánh chưng, Hoa mai, Cặp sách → `balanced`; Hoa mai, Phao bơi (hai món) → `start`; đưa Bát cơm hay Bàn chải đánh răng vào → món bị từ chối, trượt về kệ, app đọc `has_limited`, khay không đổi.
 - **Khởi động trỏ bài khác:** w1 → `thoi-tiet-va-cac-mua/mua-mua-va-mua-kho`, w2 → `thoi-tiet-va-cac-mua/mua-xuan-va-mua-he` (hai bài này phải có id trước khi chạy `ids` bài 5).
 - **Hình dùng lại bài 1 tới 4:** brief trỏ sang bài gốc chỉ hợp lệ khi bài gốc đặt đúng key ở bảng Hình dùng chung (`explore_cold`, `tray_raincoat`, `explore_spring`, `explore_summer`, `tray_banh_chung`, `explore_seasons`, `tray_watering_can`). Phiên chính đối chiếu sau khi bài 1 tới 4 xong.
 - **Hình gốc ở bài này:** `explore_months` (hình vẽ, mục `own`, `method: "drawn"`), `explore_tet`, `explore_school`, `tray_bucket`, `tray_swim_ring`, `tray_toothbrush`, `tray_rice_bowl`. Bài 6 không dùng lại hình gốc nào của bài này (w1 bài 6 dùng `tray_banh_chung` của bài 2 và bãi biển của chủ đề số một).

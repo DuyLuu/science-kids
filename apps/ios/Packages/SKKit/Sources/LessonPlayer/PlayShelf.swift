@@ -84,7 +84,8 @@ public enum PlayDrop: Equatable, Sendable {
     public static let trayDropOutset: CGFloat = 16
 
     public enum Effect: Equatable, Sendable {
-        /// `tapTrayItem(key)`: the item goes in (or, tray full, the engine says `full`).
+        /// `addToTray(key)`: the item goes in (or, tray full, the engine says `full`; SK-072: a
+        /// `limit` item is refused and goes home).
         case add
         /// `tapTrayItem(key)` on an item already in: it comes out.
         case remove

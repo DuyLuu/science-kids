@@ -220,7 +220,8 @@ term_keys: beach, island, bay
 
 ## Chơi
 
-> Bé chọn ba nơi ở biển: một bãi cát, một bãi đá, một hòn đảo. Đạt khi đủ ba nhóm và không chọn món bẫy.
+> Bé chọn ba nơi ở biển; kệ có bãi cát, bãi đá, đảo (đảo xanh, đảo đá). Đạt khi khay có đủ ba nơi ở biển (SK-072, `fill_no_limit`: không cần mỗi nhóm một món; bãi cát, đảo xanh, đảo đá vẫn đạt). Sông, hồ không vào khay: nó trượt về kệ và app đọc `has_limited`.
+> SK-072 (25/11): bỏ "đủ nhóm" làm Chơi **mất một phần ý chính một** (bãi biển có bãi cát, có bãi đá): bé có thể chọn hai hòn đảo và một bãi, bỏ qua bãi kia. Kệ chỉ có bốn món đúng nên bộ ba nào cũng có ít nhất hai nhóm. `prompt` cũ "Find beaches and an island" · "Tìm bãi biển và hòn đảo" nêu nhóm (và sai số nhiều khi chỉ có một bãi) nên đổi. Đã báo trong ticket SK-072.
 > Món bẫy là sông và hồ của bài 4: cũng có nước, có bờ, nhưng không ở biển.
 > Kệ sáu món, toàn ảnh chụp.
 
@@ -228,25 +229,18 @@ term_keys: beach, island, bay
 id: a10b1328-1c6f-4d04-853e-c3ebccb9263c
 type: build_tray
 version: 1
-prompt.en: Find beaches and an island
-prompt.vi: Tìm bãi biển và hòn đảo
+prompt.en: Pick three places by the sea
+prompt.vi: Chọn ba nơi ở biển
 capacity: 3
-success_when: all_required_and_no_limit
-messages.start.en: Pick sand, rocks and an island.
-messages.start.vi: Em chọn một bãi cát, một bãi đá và một hòn đảo nhé.
-messages.full.en: No more room! Tap one to take it off.
-messages.full.vi: Hết chỗ rồi! Em chạm vào để bỏ ra nhé.
+success_when: fill_no_limit
+messages.start.en: Pick three places by the sea.
+messages.start.vi: Em chọn ba nơi ở biển nhé.
 messages.balanced.en: Great! All three are by the sea.
 messages.balanced.vi: Tuyệt! Cả ba nơi đều ở biển.
 messages.has_limited.en: That is a river or a lake.
 messages.has_limited.vi: Đó là sông hoặc hồ, không phải biển.
-messages.missing.tray_sandy.en: You still need a sandy beach.
-messages.missing.tray_sandy.vi: Em còn thiếu một bãi cát.
-messages.missing.tray_rocky.en: You still need a rocky beach.
-messages.missing.tray_rocky.vi: Em còn thiếu một bãi đá.
-messages.missing.tray_islands.en: You still need an island.
-messages.missing.tray_islands.vi: Em còn thiếu một hòn đảo.
-> Lời nhắn `has_limited` đúng với cả hai món bẫy (sông, hồ). EN "Pick sand, rocks and an island." rút gọn để còn sáu từ; VI nói đủ.
+> Lời nhắn `has_limited` đúng với cả hai món bẫy (sông, hồ). Lời nhắn `balanced` đúng với mọi bộ ba đạt.
+> SK-072 (25/11): `success_when` đổi sang `fill_no_limit`; bỏ `messages.full` và ba `messages.missing.*`. Đổi `prompt` và `start` (cũ "Pick sand, rocks and an island." · "Em chọn một bãi cát, một bãi đá và một hòn đảo nhé.") thành lời mời chọn ba nơi ở biển. Sinh lại bốn clip (`prompt`, `start`, EN và VI).
 
 #### group tray_sandy
 label.en: Sandy beach
@@ -602,7 +596,7 @@ image.alt.vi: Những đảo đá ở vịnh Hạ Long
 ## Ghi chú cho dev
 
 - **Block và format:** Học `explore_groups` bốn nhóm + `word_list` (beach, island, bay). Chơi `build_tray` ba chỗ, ba nhóm `required`, một nhóm `limit`, sáu món. Khởi động `single_choice` (w1, hai lựa chọn), `true_false` (w2 Đúng, w3 Đúng). Quiz `single_choice` (q1 ba lựa chọn; q3, q4 hai lựa chọn), `true_false` (q2 Đúng, q5 Sai, q6 Sai). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`islands_float`). Không có `labels` ở câu `true_false`.
-- **Màn Chơi, ví dụ để kiểm:** Bãi cát, Bãi đá, Đảo xanh → `balanced`; Bãi cát, Bãi đá, Đảo đá → `balanced`; Bãi cát, Đảo xanh, Đảo đá → `missing.tray_rocky`; Dòng sông, Bãi đá, Đảo xanh → `has_limited`; Bãi cát, Cái hồ, Đảo đá → `has_limited`.
+- **Màn Chơi, ví dụ để kiểm (SK-072, `fill_no_limit`):** Bãi cát, Bãi đá, Đảo xanh → `balanced`; Bãi cát, Đảo xanh, Đảo đá → `balanced`; Bãi đá, Đảo xanh (hai món) → `start`; đưa Dòng sông hay Cái hồ vào → món bị từ chối, trượt về kệ, app đọc `has_limited`, khay không đổi.
 - **Khởi động:** w1 → `nui-song-va-bien/song-va-ho` (id có sẵn); w2 → `lon-len/con-vat-de-trung` (đã có id); w3 → `nui-song-va-bien/dat-lien-va-bien` (id có sẵn).
 - **Thẻ thưởng:** `ha_long_bay_card` (dự phòng `rock_islands_card`), bộ `landforms`, `rarity: rare`.
 - **Từ EN có thể ngoài Starters/Movers:** sandy, rocky, foam, slippery, sandcastle, island, bay, curving, hug, Cat Ba, Phu Quoc, Ly Son, Ha Long, drifting, turtles, hatch. Nghe thử giọng EN đọc "Cat Ba, Phu Quoc, Ly Son", "Ha Long Bay", "sandcastle"; giọng VI đọc "Lý Sơn", "trơn trượt", "lâu đài cát".

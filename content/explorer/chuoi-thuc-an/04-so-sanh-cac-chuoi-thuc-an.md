@@ -210,7 +210,7 @@ term_keys: compare, same, different
 
 ## Chơi
 
-> Bé chọn ba con vật ăn lúa: một con côn trùng, một con động vật có vú, một con chim. Đạt khi đủ ba nhóm và không chọn con chỉ ăn thịt.
+> Bé chọn ba con vật ăn lúa; kệ có một con côn trùng, một con động vật có vú, ba con chim. Đạt khi khay có đủ ba con ăn lúa, không cần mỗi nhóm một con (`fill_no_limit`, SK-072); con chỉ ăn thịt bị từ chối, không lên khay.
 > Dùng ngay ô "Food for many": lúa có mặt ở đầu nhiều chuỗi. Ba nhóm theo tên nhóm của chủ đề số một, để bé ôn luôn cách nhóm con vật.
 > Món bẫy là hai con chim chỉ ăn thịt (cú, cò), giống nhóm "Chim": bé phải nghĩ con đó ăn gì, không chọn theo dáng chim. Không dùng con mèo làm món bẫy (nhiều nhà cho mèo ăn cơm trộn cá).
 
@@ -221,21 +221,15 @@ version: 1
 prompt.en: Pick three animals that eat rice
 prompt.vi: Chọn ba con vật ăn lúa
 capacity: 3
-success_when: all_required_and_no_limit
-messages.start.en: Find an insect, a mammal and a bird.
-messages.start.vi: Em tìm một con côn trùng, một con động vật có vú và một con chim nhé.
-messages.full.en: No more room! Tap one to take it off.
-messages.full.vi: Hết chỗ rồi! Em chạm vào để bỏ ra nhé.
+success_when: fill_no_limit
+messages.start.en: Find three animals that eat rice.
+messages.start.vi: Em tìm ba con vật ăn lúa nhé.
 messages.balanced.en: Great! Rice is food for all three.
 messages.balanced.vi: Tuyệt! Lúa là thức ăn của cả ba con.
 messages.has_limited.en: That one eats meat, not rice.
 messages.has_limited.vi: Con này ăn thịt, không ăn lúa.
-messages.missing.tray_insect.en: You still need an insect.
-messages.missing.tray_insect.vi: Em còn thiếu một con côn trùng.
-messages.missing.tray_mammal.en: You still need a mammal.
-messages.missing.tray_mammal.vi: Em còn thiếu một con động vật có vú.
-messages.missing.tray_bird.en: You still need a bird.
-messages.missing.tray_bird.vi: Em còn thiếu một con chim.
+> Lời nhắn `has_limited` đúng với cả hai món bẫy (cú, cò).
+> SK-072: bỏ `messages.full`, `messages.missing.*`. `start` cũ "Find an insect, a mammal and a bird." nêu ba nhóm, đã đổi. `prompt` và `balanced` đúng với mọi khay ba con ăn lúa (kể cả gà, vịt, chim sẻ cùng nhóm chim) nên giữ. Ý chính của khay (lúa là thức ăn của nhiều con, ô "Food for many") còn nguyên; chỉ mất phần ôn cách nhóm con vật của chủ đề số một.
 
 #### group tray_insect
 label.en: Insect
@@ -632,5 +626,5 @@ image.alt.vi: Con cò bên cạnh con trâu
   - Khởi động: `single_choice` (w1, hai lựa chọn, ôn bài ba), `true_false` (w2 Đúng, ôn bài hai; w3 Sai, ôn chủ đề số một bài sáu).
   - Quiz: `single_choice` (q1, q3, q4), `true_false` (q2 Đúng, q6 Sai), `order_sequence` (q5). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`chain_shows_all_food`).
 - **Vị trí đáp án đúng:** hết hiệu lực 15/11 (SK-047, app xáo lựa chọn và thẻ xếp thứ tự). q5 thứ tự đúng: lúa, châu chấu, gà mái.
-- **Màn Chơi, ví dụ để kiểm:** Con châu chấu, Con chuột, Con vịt → `balanced`; Con chuột, Chim sẻ, Con cú → `has_limited`; Con gà mái, Chim sẻ, Con chuột → `missing.tray_insect`.
+- **Màn Chơi, ví dụ để kiểm (`fill_no_limit`, SK-072):** Con châu chấu, Con chuột, Con vịt → `balanced`; Con gà mái, Chim sẻ, Con vịt → `balanced` (không cần đủ ba nhóm); Con chuột, Chim sẻ → `start`; kéo Con cú hay Con cò vào khay → bị từ chối, đọc `has_limited`, khay không đổi.
 - **Từ EN có thể ngoài Starters/Movers:** compare, different, egret, grasshopper, insect, mammal, peck, grains.

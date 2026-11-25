@@ -185,7 +185,8 @@ term_keys: river, lake
 
 ## Chơi
 
-> Bé chọn ba nơi có nước: một dòng sông, một cái hồ, biển. Đạt khi đủ ba nhóm và không chọn món bẫy.
+> Bé chọn ba nơi có nước; kệ có sông (sông rộng, sông nhìn từ trên cao), hồ (hồ lặng, hồ Ba Bể), biển. Đạt khi khay có đủ ba nơi có nước đúng (SK-072, `fill_no_limit`: không cần mỗi nhóm một món; hai dòng sông và biển vẫn đạt). Món bẫy không vào khay: nó trượt về kệ và app đọc `has_limited`.
+> SK-072 (25/11): **Chơi mất ý chính của bài** (mục tiêu "phân biệt được sông và hồ"; ý chính một, hai). Nay bé chọn hai dòng sông và biển, hay hai cái hồ và biển, vẫn đạt; trò chơi chỉ còn kiểm "tự nhiên hay người làm". `prompt` cũ "Find a river, a lake and the sea" · "Tìm sông, hồ và biển" và `balanced` cũ "Great! You found three kinds of water." · "Tuyệt! Em đã tìm được ba nơi có nước." (sai khi hai món cùng loại) đổi. Đã báo trong ticket SK-072, chờ SK-071.
 > Món bẫy chứa nước nhưng do người làm ra: bể bơi, bể cá. Cả hai lặng như hồ, nên bé phải nghĩ "tự nhiên hay người làm".
 > Kệ bảy món, toàn ảnh chụp.
 
@@ -193,25 +194,18 @@ term_keys: river, lake
 id: f43a0299-85e6-4373-960e-97c8480c85fc
 type: build_tray
 version: 1
-prompt.en: Find a river, a lake and the sea
-prompt.vi: Tìm sông, hồ và biển
+prompt.en: Pick three pictures of water
+prompt.vi: Chọn ba hình nơi có nước
 capacity: 3
-success_when: all_required_and_no_limit
-messages.start.en: Pick a river, a lake and the sea.
-messages.start.vi: Em chọn một dòng sông, một cái hồ và biển nhé.
-messages.full.en: No more room! Tap one to take it off.
-messages.full.vi: Hết chỗ rồi! Em chạm vào để bỏ ra nhé.
-messages.balanced.en: Great! You found three kinds of water.
-messages.balanced.vi: Tuyệt! Em đã tìm được ba nơi có nước.
+success_when: fill_no_limit
+messages.start.en: Pick three pictures of water.
+messages.start.vi: Em chọn ba hình nơi có nước nhé.
+messages.balanced.en: Great! Water can flow or be still.
+messages.balanced.vi: Tuyệt! Nước có chỗ chảy đi, có chỗ đứng yên.
 messages.has_limited.en: People made that one.
 messages.has_limited.vi: Cái này do người làm ra.
-messages.missing.tray_rivers.en: You still need a river.
-messages.missing.tray_rivers.vi: Em còn thiếu một dòng sông.
-messages.missing.tray_lakes.en: You still need a lake.
-messages.missing.tray_lakes.vi: Em còn thiếu một cái hồ.
-messages.missing.tray_seas.en: You still need the sea.
-messages.missing.tray_seas.vi: Em còn thiếu biển.
-> Lời nhắn `has_limited` đúng với cả hai món bẫy (bể bơi, bể cá).
+> Lời nhắn `has_limited` đúng với cả hai món bẫy (bể bơi, bể cá). Lời nhắn `balanced` là câu chung gộp ý chính một và hai (nước sông chảy, nước hồ đứng yên), không nói riêng món trên khay, nên đúng với mọi bộ ba đạt.
+> SK-072 (25/11): `success_when` đổi sang `fill_no_limit`; bỏ `messages.full` và ba `messages.missing.*`. Đổi `prompt`, `start` (cũ "Pick a river, a lake and the sea." · "Em chọn một dòng sông, một cái hồ và biển nhé.") và `balanced` (ghi chú ở mục Chơi). Bể bơi, bể cá cũng có nước, nên vẫn là món bẫy trông hợp lệnh như trước; `has_limited` giải thích. Sinh lại sáu clip (`prompt`, `start`, `balanced`, EN và VI).
 
 #### group tray_rivers
 label.en: River
@@ -585,7 +579,7 @@ image.alt.vi: Hồ nước xanh giữa núi rừng
 ## Ghi chú cho dev
 
 - **Block và format:** Học `explore_groups` bốn nhóm + `word_list` (river, lake). Chơi `build_tray` ba chỗ, ba nhóm `required`, một nhóm `limit`, bảy món. Khởi động `true_false` (w1 Đúng, w2 Sai). Quiz `single_choice` (q1 ba lựa chọn; q3, q5 hai lựa chọn), `true_false` (q2 Đúng, q6 Sai), `order_sequence` (q4, ba thẻ). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`river_water_still`). Không có `labels` ở câu `true_false`.
-- **Màn Chơi, ví dụ để kiểm:** Sông rộng, Hồ lặng, Biển → `balanced`; Sông nhìn từ trên cao, Hồ Ba Bể, Biển → `balanced`; Sông rộng, Hồ lặng, Hồ Ba Bể → `missing.tray_seas`; Bể bơi, Hồ lặng, Biển → `has_limited`; Sông rộng, Bể cá, Biển → `has_limited`.
+- **Màn Chơi, ví dụ để kiểm (SK-072, `fill_no_limit`):** Sông rộng, Hồ lặng, Biển → `balanced`; Sông rộng, Hồ lặng, Hồ Ba Bể → `balanced`; Sông nhìn từ trên cao, Biển (hai món) → `start`; đưa Bể bơi hay Bể cá vào → món bị từ chối, trượt về kệ, app đọc `has_limited`, khay không đổi.
 - **Khởi động:** w1 → `nui-song-va-bien/dong-bang-va-ruong-lua` (id có sẵn); w2 → `noi-song-tren-trai-dat/rung-ngap-man-va-dam-lay` (đã có id).
 - **Thẻ thưởng:** `ba_be_card` (dự phòng `mountain_lake_card`), bộ `landforms`.
 - **Từ EN có thể ngoài Starters/Movers:** ripples, flows, still, pond, riverbank, goods, Mekong, Hoan Kiem, Red River, swamp, lotus, ribbon, winds, goldfish, tank. Nghe thử giọng EN đọc "Mekong", "Hoan Kiem Lake", "Ba Be"; giọng VI đọc "Mê Kông", "Hồ Gươm", "Ba Bể", "ngược xuôi".

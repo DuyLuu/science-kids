@@ -257,8 +257,9 @@ messages.full.vi: Hết chỗ rồi! Em chạm vào để bỏ ra nhé.
 messages.balanced.en: Great! Vietnam is in Asia, next to the East Sea.
 messages.balanced.vi: Tuyệt! Việt Nam ở châu Á, bên bờ Biển Đông.
 > Lời nhắn đạt nhắc lại ví dụ ở ô Việt Nam ngay trước Quiz (câu q2, q5). Từ SK-063 câu này không còn là ý chính ba; giữ nguyên chữ (ví dụ Việt Nam được dùng ở Chơi).
-messages.has_limited.en: That is a country, not a continent or an ocean. Tap it to take it off.
-messages.has_limited.vi: Đó là một quốc gia, không phải châu lục hay đại dương. Em chạm vào để bỏ ra nhé.
+messages.has_limited.en: That is a country, not a continent or an ocean.
+messages.has_limited.vi: Đó là một quốc gia, không phải châu lục hay đại dương.
+> SK-072 (25/11): bỏ vế "Tap it to take it off." · "Em chạm vào để bỏ ra nhé." Món sai giờ không vào khay, nên không có gì để bỏ ra. Sinh lại hai clip.
 messages.missing.tray_our_continent.en: You still need our continent. Vietnam is in it.
 messages.missing.tray_our_continent.vi: Em còn thiếu châu lục của mình. Việt Nam nằm ở châu lục đó.
 messages.missing.tray_continents.en: You still need one more continent.

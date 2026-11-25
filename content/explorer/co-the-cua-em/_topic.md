@@ -158,7 +158,7 @@ note: Ý thứ hai trong misconception Oak lesson 6 more-about-taste-and-touch (
 - **Frontmatter bài:** `topic: co-the-cua-em`, `slug` và `order` theo bảng Tổng quan, `stage` theo bảng, `est_minutes: 6`, `sensitive: false`, `archived: false`, `ai_draft: true`, mọi `id:` để trống.
 - **Khởi động:** hai câu (bài 6 ba câu), DOK 1, chỉ `single_choice` hai lựa chọn và `true_false`. Mỗi câu có `recall_from.kind: lesson` và `recall_from.lesson` (bảng Khởi động). Mọi câu có hình ở câu hỏi; mọi lựa chọn có hình.
 - **Học:** một `explore_groups` (`prompt` "Tap each picture" · "Chạm từng hình", `complete_when: all_seen`): bài 1, 2, 5, 6 bốn ô; bài 3, 4 năm ô. Mỗi ô một câu chính (bản chốt ở mục Ô Học) và ba ví dụ (được bốn), mỗi ví dụ tối đa tám từ EN. Rồi một `word_list` (`title` "New words" · "Từ mới") gồm đúng các từ `core`. Không `sentence_card`.
-- **Chơi:** một `build_tray`, `capacity: 3`, `success_when: all_required_and_no_limit`, ba nhóm `required`, một nhóm `limit` màu `do_son` (nhóm `required` không dùng `do_son`), kệ bảy hoặc tám món, mỗi món một hình, **cả kệ một loại hình** (cả ảnh chụp hoặc cả hình vẽ). `messages.full` chung: "No more room! Tap one to take it off." · "Hết chỗ rồi! Em chạm vào để bỏ ra nhé." Key món khác key nhóm.
+- **Chơi:** một `build_tray`, `capacity: 3`, `success_when: fill_no_limit` (SK-072: đạt khi khay có đủ ba món đúng, không cần mỗi nhóm một món; món bẫy bị từ chối, không lên khay; không có `messages.full`, `messages.missing.*`; `has_limited` không mời bỏ ra), ba nhóm `required`, một nhóm `limit` màu `do_son` (nhóm `required` không dùng `do_son`), kệ bảy hoặc tám món, mỗi món một hình, **cả kệ một loại hình** (cả ảnh chụp hoặc cả hình vẽ). Key món khác key nhóm.
 - **Quiz:** sáu câu, DOK 1·1·1·2·2·2, đúng theo mục Khung Quiz. Bài 1, 5, 6 hai format (`single_choice`, `true_false`); bài 2, 3, 4 ba format (thêm `order_sequence` ba thẻ).
 - **Hình câu `single_choice` và `order_sequence`** (Khởi động và Quiz): hàng rào tre trung tính (`w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`), vì app Explorer ẩn hình câu hỏi khi mọi lựa chọn hay mọi thẻ có hình (SK-043). Vì vậy `prompt` phải tự đủ nghĩa khi chỉ nghe.
 - **Từ vựng:** bốn hoặc năm từ, hai đến ba từ `core` (vào `word_list`), còn lại `extra` (mục Từ vựng từng bài).
@@ -651,9 +651,11 @@ Thứ tự đúng của các câu `order_sequence` (mỗi câu đúng một th�
 
 ### Phần Chơi sáu bài (`build_tray`)
 
-Chữ `prompt`, nhãn nhóm, nhãn món, `messages.start`, `messages.has_limited` là bản chốt; `messages.balanced`, `messages.missing.*` người viết soạn theo nếp ("You still need …" · "Em còn thiếu …"). Mỗi món: key · nhãn EN · VI · nhóm · hình.
+Chữ `prompt`, nhãn nhóm, nhãn món, `messages.start`, `messages.has_limited` là bản chốt; `messages.balanced` người viết soạn. Mỗi món: key · nhãn EN · VI · nhóm · hình.
 
-**Bài 1** · "Pick three animals with hair or fur" · "Chọn ba loài động vật có lông hoặc có tóc" · start "Find a pet, a farm animal and people." · "Em tìm một thú cưng, một vật nuôi trong chuồng và con người nhé." · has_limited "That one has no hair or fur." · "Con này không có lông, cũng không có tóc."
+**SK-072 (25/11):** cả sáu khay `success_when: fill_no_limit`: đạt khi khay có đủ ba món đúng, không cần mỗi nhóm một món; món bẫy bị từ chối, không lên khay; bỏ `messages.full` và `messages.missing.*`; `has_limited` không mời bỏ ra. Chữ `prompt`, `start` dưới đây đã theo SK-072 (bản cũ ghi trong ghi chú khối `tray` của từng bài). Bảng nhóm giữ để hoạ sĩ, dev biết món nào đúng. Bỏ đủ nhóm làm Chơi mất ý chính ở bài 1 (con người không còn bắt buộc, `humans_not_animals`); mất một phần ở bài 2 (ba việc), 4 (ba giác quan), 6 (ba vị). Bài 3, 5 giữ ý (bài 5 chỉ có ba món đúng). Chờ SK-071.
+
+**Bài 1** · "Pick three animals with hair or fur" · "Chọn ba loài động vật có lông hoặc có tóc" · start "Pick three. People have hair, too!" · "Em chọn ba loài nhé. Con người cũng có tóc đó!" · has_limited "That one has no hair or fur." · "Con này không có lông, cũng không có tóc."
 
 | Nhóm (key · nhãn EN · VI · màu · vai) | Món |
 | --- | --- |
@@ -662,9 +664,9 @@ Chữ `prompt`, nhãn nhóm, nhãn món, `messages.start`, `messages.has_limited
 | `tray_people` · People · Loài người · `cham` · required | `tray_person` Person · Con người (`explore_humans`) |
 | `tray_no_hair` · No hair or fur · Không có lông hay tóc · `do_son` · limit | `tray_carp` Carp · Cá chép (`explore_fish`); `tray_frog` Frog · Con ếch (`q4_frog`); `tray_lizard` Lizard · Thằn lằn (`w3_lizard`) |
 
-- Nhóm People bắt buộc: muốn đạt, bé phải đặt con người cạnh mèo và trâu (sửa `humans_not_animals`). Bẫy không có con chim (chữ "lông" trong tiếng Việt). Bảy món, cả kệ ảnh chụp.
+- Trước SK-072, nhóm People bắt buộc: muốn đạt, bé phải đặt con người cạnh mèo và trâu (sửa `humans_not_animals`). Từ SK-072 không bắt buộc nữa; câu `start` nhắc con người cũng có tóc. Bẫy không có con chim (chữ "lông" trong tiếng Việt). Bảy món, cả kệ ảnh chụp.
 
-**Bài 2** · "Pick parts to hold, bend and walk" · "Chọn bộ phận để cầm, để co và để đi" · start "Find one part for each job." · "Em tìm cho mỗi việc một bộ phận nhé." · has_limited "That one is not part of your body." · "Thứ này không phải bộ phận cơ thể em."
+**Bài 2** · "Pick parts of your body" · "Chọn bộ phận cơ thể em" · start "Pick three parts of your body." · "Em chọn ba bộ phận cơ thể nhé." · has_limited "That one is not part of your body." · "Thứ này không phải bộ phận cơ thể em."
 
 | Nhóm | Món |
 | --- | --- |
@@ -675,7 +677,7 @@ Chữ `prompt`, nhãn nhóm, nhãn món, `messages.start`, `messages.has_limited
 
 - Bẫy giống bộ phận: găng tay có hình bàn tay, đôi dép đi ở bàn chân. Tám món, cả kệ hình vẽ cùng nét (nếu designer không vẽ được hai món bẫy, phương án thay: mũ vải `q1_hat` và khẩu trang `explore_mask` ở bài `ho-hap/giu-phoi-khoe`, cũng là hình vẽ; nhãn "Sun hat" · "Mũ vải", "Mask" · "Khẩu trang").
 
-**Bài 3** · "Find three parts inside your body" · "Tìm ba bộ phận ở bên trong cơ thể em" · start "Find one in your head, chest and tummy." · "Em tìm một bộ phận trong đầu, một trong lồng ngực, một trong bụng nhé." · has_limited "You can see that one outside." · "Bộ phận này ở bên ngoài, em nhìn thấy được."
+**Bài 3** · "Find three parts inside your body" · "Tìm ba bộ phận ở bên trong cơ thể em" · start "Pick three parts hidden inside you." · "Em chọn ba bộ phận nằm bên trong cơ thể nhé." · has_limited "You can see that one outside." · "Bộ phận này ở bên ngoài, em nhìn thấy được."
 
 | Nhóm | Món |
 | --- | --- |
@@ -686,7 +688,7 @@ Chữ `prompt`, nhãn nhóm, nhãn món, `messages.start`, `messages.has_limited
 
 - Bẫy là bộ phận bên ngoài, cùng chỗ với nhóm bắt buộc (tai, mũi ở đầu như bộ não): bé phải nghĩ trong hay ngoài (sửa `body_parts_only_outside`). Bảy món, cả kệ hình vẽ. Key món trùng key hình gốc của *Hô hấp* (`tray_heart`, `tray_lungs`, `tray_stomach`, `tray_nose`): `brief` vẫn phải ghi đủ "Dùng lại hình `<key>` ở bài `ho-hap/duong-di-cua-khong-khi`".
 
-**Bài 4** · "Pick things to hear, smell and taste" · "Chọn thứ để nghe, để ngửi và để nếm" · start "Find one for ears, nose and tongue." · "Em tìm một thứ cho tai, một cho mũi, một cho lưỡi nhé." · has_limited "You can only see that one." · "Thứ này em chỉ nhìn thấy được thôi."
+**Bài 4** · "Pick things to hear, smell or taste" · "Chọn thứ để nghe, để ngửi hay để nếm" · start "Pick three things to hear, smell or taste." · "Em chọn ba thứ nghe, ngửi hay nếm được nhé." · has_limited "You can only see that one." · "Thứ này em chỉ nhìn thấy được thôi."
 
 | Nhóm | Món |
 | --- | --- |
@@ -697,7 +699,7 @@ Chữ `prompt`, nhãn nhóm, nhãn món, `messages.start`, `messages.has_limited
 
 - Khác kệ của Discoverer *Não bộ và giác quan* bài 3 (Tai, Mũi, Da; bẫy cầu vồng, cánh bướm): ở đây là Nghe, Ngửi, Nếm; bẫy cầu vồng và mây. Tám món, cả kệ ảnh chụp. Nhãn món nói rõ giác quan ("Rooster crowing", "Jasmine smell") vì app xếp món theo dữ liệu nhóm, không theo ý bé.
 
-**Bài 5** · "Find three danger signs" · "Tìm ba dấu hiệu nguy hiểm" · start "Find one to see, smell and hear." · "Em tìm một dấu hiệu nhìn thấy, một ngửi thấy, một nghe thấy nhé." · has_limited "That one is safe, not a danger." · "Thứ này an toàn, không nguy hiểm."
+**Bài 5** · "Find three danger signs" · "Tìm ba dấu hiệu nguy hiểm" · start "Which ones warn you of danger?" · "Thứ nào báo cho em biết có nguy hiểm?" · has_limited "That one is safe, not a danger." · "Thứ này an toàn, không nguy hiểm."
 
 | Nhóm | Món |
 | --- | --- |
@@ -709,7 +711,7 @@ Chữ `prompt`, nhãn nhóm, nhãn món, `messages.start`, `messages.has_limited
 - Mỗi bẫy cùng giác quan với một nhóm bắt buộc nhưng vô hại (bánh mì thơm cạnh bánh mì cháy; hoa nhài; gà gáy cạnh còi; cầu vồng cạnh đèn đỏ). Bảy món, cả kệ ảnh chụp. Sửa `senses_not_for_safety`.
 - Kệ này cố ý mỗi giác quan đúng một dấu hiệu nguy hiểm (ba món đúng trên bảy): ranh giới an toàn của SK-049 chỉ cho khói, mùi khét, còi, đèn đỏ, nên không thêm dấu hiệu mới; thêm khói rơm rạ làm món Ngửi thứ hai thì hai món Ngửi đều đúng, không thêm lựa chọn thật cho bé. Phần khó của màn là bốn bẫy vô hại cùng giác quan (tester 17/11 mục n2, giữ).
 
-**Bài 6** · "Pick sweet, sour and salty foods" · "Chọn món ngọt, món chua và món mặn" · start "Find sweet, sour and salty." · "Em tìm vị ngọt, vị chua và vị mặn nhé." · has_limited "That is not food. Never taste it." · "Thứ này không phải đồ ăn. Em đừng cho vào miệng."
+**Bài 6** · "Pick three foods" · "Chọn ba món ăn" · start "Which ones are food?" · "Thứ nào là đồ ăn nhỉ?" · has_limited "That is not food. Never taste it." · "Thứ này không phải đồ ăn. Em đừng cho vào miệng."
 
 | Nhóm | Món |
 | --- | --- |
@@ -721,7 +723,7 @@ Chữ `prompt`, nhãn nhóm, nhãn món, `messages.start`, `messages.has_limited
 - Bẫy là đồ trông như kẹo nhưng không phải đồ ăn (an toàn: không cho vào miệng). Kệ không có đường (bát đường và bát muối trông giống nhau). Bảy món, cả kệ ảnh chụp.
 
 - **Màu:** nhóm `limit` luôn `do_son`; ba nhóm bắt buộc trong `vang_hoe`, `gi_dong`, `cham`, `nau_dat`, khớp màu ô Học cùng ý khi có (bài 2 Hold `vang_hoe` như ô Hands; bài 4, 5 Nghe `vang_hoe`, Ngửi `gi_dong` như ô Học). Nhãn nhóm không có dấu phẩy.
-- **Ghi chú cho dev** mỗi bài có ba ví dụ kiểm (`balanced`, `has_limited`, `missing.*`), như các chủ đề trước.
+- **Ghi chú cho dev** mỗi bài có ví dụ kiểm theo luật `fill_no_limit` (SK-072): khay đủ món đúng → `balanced` (kể cả cùng một nhóm), khay chưa đủ → `start`, kéo món bẫy → bị từ chối, đọc `has_limited`. Không còn `missing.*`.
 
 ### Thẻ thưởng (bộ `set: body`)
 

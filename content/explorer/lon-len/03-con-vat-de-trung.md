@@ -193,7 +193,7 @@ term_keys: egg, hatch
 
 ## Chơi
 
-> Bé chọn ba con non nở ra từ trứng: một chim non (gà con hoặc vịt con), một rùa con, một cá con. Đạt khi đủ ba nhóm và không chọn con non do mẹ đẻ ra.
+> Bé chọn ba con non nở ra từ trứng; kệ có chim non (gà con, vịt con), rùa con, cá con. Đạt khi khay có đủ ba con non nở từ trứng (SK-072, `fill_no_limit`: không cần mỗi nhóm một con; gà con, vịt con, rùa biển con vẫn đạt). Con non do mẹ đẻ ra không vào khay: nó trượt về kệ và app đọc `has_limited`. Bỏ "đủ nhóm" không làm mất ý chính: kệ chỉ có bốn món đúng, nên bộ ba nào cũng có ít nhất hai loài khác nhau (ý chính một), và bé vẫn phải tách nở từ trứng với mẹ đẻ ra.
 > Món bẫy: mèo con và lợn con (do mẹ đẻ ra, bú sữa; ý bài 2). Kệ sáu món, toàn ảnh chụp.
 
 ### tray
@@ -203,22 +203,15 @@ version: 1
 prompt.en: Babies from eggs
 prompt.vi: Con non nở từ trứng
 capacity: 3
-success_when: all_required_and_no_limit
-messages.start.en: Find a baby bird, turtle and fish.
-messages.start.vi: Em tìm một chim non, một rùa con và một cá con nhé.
-messages.full.en: No more room! Tap one to take it off.
-messages.full.vi: Hết chỗ rồi! Em chạm vào để bỏ ra nhé.
+success_when: fill_no_limit
+messages.start.en: Pick three babies from eggs.
+messages.start.vi: Em chọn ba con non nở từ trứng nhé.
 messages.balanced.en: Great! All three hatched from eggs.
 messages.balanced.vi: Tuyệt! Cả ba đều nở ra từ trứng.
 messages.has_limited.en: That baby was born, not hatched.
 messages.has_limited.vi: Con non này do mẹ đẻ ra.
-messages.missing.tray_bird.en: You still need a baby bird.
-messages.missing.tray_bird.vi: Em còn thiếu một chim non.
-messages.missing.tray_turtle.en: You still need a baby turtle.
-messages.missing.tray_turtle.vi: Em còn thiếu một rùa con.
-messages.missing.tray_fish.en: You still need a baby fish.
-messages.missing.tray_fish.vi: Em còn thiếu một cá con.
-> Lời nhắn `has_limited` đúng với cả hai món bẫy (mèo con, lợn con).
+> Lời nhắn `has_limited` đúng với cả hai món bẫy (mèo con, lợn con). Lời nhắn `balanced` đúng với mọi bộ ba đạt.
+> SK-072 (25/11): `success_when` đổi sang `fill_no_limit`; bỏ `messages.full` và ba `messages.missing.*`. `start` cũ "Find a baby bird, turtle and fish." · "Em tìm một chim non, một rùa con và một cá con nhé." nêu tên ba nhóm, đổi thành lời mời chọn ba con non nở từ trứng. Sinh lại hai clip `start`.
 
 #### group tray_bird
 label.en: Baby bird
@@ -581,7 +574,7 @@ image.alt.vi: Con vịt đứng trên bãi cỏ
 
 - **Block và format:** Học `explore_groups` bốn nhóm + `word_list` (egg, hatch). Chơi `build_tray` ba chỗ, ba nhóm `required`, một nhóm `limit`, sáu món. Khởi động `true_false` (w1 Đúng), `single_choice` hai lựa chọn (w2). Quiz `single_choice` (q1, q5; ba lựa chọn), `true_false` (q2 Đúng, q3 Sai, q6 Sai), `order_sequence` (q4). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`egg_hatches_adult`). Không có `labels` ở câu `true_false`.
 - **`order_sequence` q4:** thứ tự đúng `q4_egg`, `q4_ducklings`, `q4_duck`.
-- **Màn Chơi, ví dụ để kiểm:** Gà con, Rùa biển con, Cá con → `balanced`; Vịt con, Rùa biển con, Cá con → `balanced`; Gà con, Vịt con, Cá con → `missing.tray_turtle`; Mèo con, Rùa biển con, Cá con → `has_limited`.
+- **Màn Chơi, ví dụ để kiểm (SK-072, `fill_no_limit`):** Gà con, Rùa biển con, Cá con → `balanced`; Gà con, Vịt con, Cá con → `balanced`; Rùa biển con, Cá con (hai món) → `start`; đưa Mèo con hay Lợn con vào → món bị từ chối, trượt về kệ, app đọc `has_limited`, khay không đổi.
 - **Khởi động trỏ:** w1 → `goi-ten-va-nhom-dong-vat/chim-va-bo-sat` (đã có id), w2 → `lon-len/con-vat-de-con` (chạy `ids` bài 2 trước).
 - **Thưởng:** `set: life_cycles`.
 - **Từ EN có thể ngoài Starters/Movers:** hatch, chick, duckling, sea turtle, rooster, sparrow, feathers, shell, pecks, calf, piglets.

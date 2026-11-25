@@ -200,7 +200,8 @@ term_keys: ocean, coral_reef
 
 ## Chơi
 
-> Bé chọn ba con vật biển, mỗi con ở một vùng: rạn san hô (cá hề, rùa biển), biển khơi (cá voi, cá heo), biển sâu (con sứa). Đạt khi đủ ba vùng và không chọn con vật nước ngọt.
+> Bé chọn ba con vật biển; kệ chia ba vùng: rạn san hô (cá hề, rùa biển), biển khơi (cá voi, cá heo), biển sâu (con sứa). Đạt khi khay có đủ ba con vật biển (SK-072, `fill_no_limit`: không cần mỗi vùng một con; cá hề, rùa biển, cá voi vẫn đạt). Con vật nước ngọt không vào khay: nó trượt về kệ và app đọc `has_limited`.
+> SK-072 (25/11): bỏ "đủ nhóm" làm Chơi **mất phần sửa `sea_same_everywhere`** (mỗi vùng biển có con vật riêng): bé không còn phải tìm con vật ở ba vùng. Ý chính về biển (con vật sống ở biển, khác con vật nước ngọt) vẫn còn. Ghi chú ở mục Học (dòng đầu) và câu q4, q6 còn nói "phần Chơi (ba vùng)"; SK-072 không sửa Học, Quiz, nên để nguyên. Đã báo trong ticket SK-072.
 > Món bẫy cũng bơi giỏi nhưng sống ở nước ngọt, bé đã gặp ở chủ đề trước và bài 4: cá chép (bơi như cá hề), ếch (bơi, sống ở ao), cá sấu (thân to, bơi như rùa biển). Bé phải nghĩ về nơi sống, không chọn theo dáng hay theo nền nước.
 > Ba nhóm theo vùng biển là cách sửa `sea_same_everywhere` bằng tay: mỗi vùng có con vật riêng. Kệ tám món, toàn ảnh chụp.
 
@@ -211,22 +212,15 @@ version: 1
 prompt.en: Pick three sea animals
 prompt.vi: Chọn ba con vật sống ở biển
 capacity: 3
-success_when: all_required_and_no_limit
-messages.start.en: Find animals from three parts of the sea.
-messages.start.vi: Em tìm con vật ở ba vùng biển khác nhau nhé.
-messages.full.en: No more room! Tap one to take it off.
-messages.full.vi: Hết chỗ rồi! Em chạm vào để bỏ ra nhé.
+success_when: fill_no_limit
+messages.start.en: Pick three sea animals.
+messages.start.vi: Em chọn ba con vật sống ở biển nhé.
 messages.balanced.en: Great! They all live in the sea.
 messages.balanced.vi: Tuyệt! Cả ba con đều sống ở biển.
 messages.has_limited.en: That one does not live in the sea.
 messages.has_limited.vi: Con này không sống ở biển.
-messages.missing.tray_reef.en: You still need a coral reef animal.
-messages.missing.tray_reef.vi: Em còn thiếu một con vật ở rạn san hô.
-messages.missing.tray_open.en: You still need an open sea animal.
-messages.missing.tray_open.vi: Em còn thiếu một con vật ở biển khơi.
-messages.missing.tray_deep.en: You still need a deep sea animal.
-messages.missing.tray_deep.vi: Em còn thiếu một con vật ở biển sâu.
-> Lời nhắn `has_limited` đúng với cả ba món bẫy (cá chép, ếch, cá sấu Xiêm trong ảnh đều sống ở nước ngọt).
+> Lời nhắn `has_limited` đúng với cả ba món bẫy (cá chép, ếch, cá sấu Xiêm trong ảnh đều sống ở nước ngọt). Lời nhắn `balanced` đúng với mọi bộ ba đạt, kể cả ba con cùng vùng.
+> SK-072 (25/11): `success_when` đổi sang `fill_no_limit`; bỏ `messages.full` và ba `messages.missing.*`. `start` cũ "Find animals from three parts of the sea." · "Em tìm con vật ở ba vùng biển khác nhau nhé." đòi ba vùng (nhóm con), đổi thành lời mời chọn ba con. Sinh lại hai clip `start`.
 > [CẦN KIỂM] Cá sấu nước mặn (cá sấu hoa cà) sống được ở cửa sông, ven biển; ảnh `tray_croc` (bài 1, từ 16/11 thay `q1_reptiles` của *Khủng long*) là cá sấu Xiêm nước ngọt, nên lời nhắn đúng với ảnh.
 
 #### group tray_reef
@@ -659,6 +653,6 @@ image.alt.vi: Rùa biển đang bơi
 
 - **Block và format:** Học `explore_groups` bốn nhóm + `word_list` (ocean, coral_reef). Chơi `build_tray` ba chỗ, ba nhóm `required`, một nhóm `limit`, tám món. Khởi động `true_false` (w1 Sai, w2 Đúng). Quiz `single_choice` (q1, q3, q5; ba lựa chọn), `true_false` (q2 Đúng, q6 Sai), `order_sequence` (q4, ba thẻ, `answer: q4_beach, q4_reef, q4_deep`). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`sea_same_everywhere`). Không có `labels` ở câu `true_false`.
 - **Thứ tự lựa chọn trong file** (theo bảng ở `_topic.md`; app xáo trên màn, SK-047): q1 đáp án ở chỗ ba, q3 chỗ hai, q5 chỗ một. Thẻ q4 trong file: rạn san hô, biển sâu, biển nông (không theo thứ tự đúng).
-- **Màn Chơi, ví dụ để kiểm:** Cá hề, Cá voi, Con sứa → `balanced`; Rùa biển, Cá heo, Con sứa → `balanced`; Rùa biển, Cá heo, Cá chép → `has_limited`; Cá hề, Rùa biển, Cá voi → `missing.tray_deep`; Cá voi, Cá heo, Con sứa → `missing.tray_reef`.
+- **Màn Chơi, ví dụ để kiểm (SK-072, `fill_no_limit`):** Cá hề, Cá voi, Con sứa → `balanced`; Cá voi, Cá heo, Con sứa → `balanced`; Rùa biển, Cá heo (hai món) → `start`; đưa Cá chép, Ếch hay Cá sấu vào → món bị từ chối, trượt về kệ, app đọc `has_limited`, khay không đổi.
 - **Khởi động trỏ sang bài khác:** w1 → `noi-song-tren-trai-dat/rung-ngap-man-va-dam-lay` (bài 4 phải có id trước khi chạy `ids` bài này); w2 → `goi-ten-va-nhom-dong-vat/dong-vat-co-vu` (đã có id).
 - **Từ EN có thể ngoài Starters/Movers:** ocean, coral reef, reef, deep sea, open sea, shallow, sandy, bottom, colours, clownfish, sea turtle, whale, dolphin, mammal, breathe, jellyfish, glow, waves, swamp, lotus, carp, mudskipper, mangrove, crocodile, sea ice, sunlight, darker. Nghe thử giọng EN đọc "clownfish", "jellyfish", "coral reef"; giọng VI đọc "rạn san hô", "biển khơi".

@@ -179,7 +179,7 @@ term_keys: seed, shoot
 
 ## Chơi
 
-> Bé chọn ba chặng của hạt: một hạt (hạt đậu xanh hoặc hạt mít), một hạt nảy mầm (giá đỗ), một cây non (cây đậu con hoặc hàng rau non). Đạt khi đủ ba nhóm và không chọn vật không lớn lên được.
+> Bé chọn ba chặng của hạt: một hạt (hạt đậu xanh hoặc hạt mít), một hạt nảy mầm (giá đỗ), một cây non (cây đậu con hoặc hàng rau non). Đạt khi khay có đủ ba món lớn lên được, không cần mỗi chặng một món (`fill_no_limit`, SK-072); món bẫy bị từ chối, không lên khay.
 > Món bẫy: bi thuỷ tinh (tròn, nhỏ như hạt) và bóng cao su (tròn, nhiều màu): trông giống hạt nhưng không bao giờ nảy mầm. Kệ bảy món, toàn ảnh chụp.
 > Sửa 18/11 (SK-051 quyết định 13): món `tray_sprout` đổi từ hình vẽ hạt nảy mầm (món đúng duy nhất là hình vẽ trên kệ) sang ảnh giá đỗ (giá đỗ là hạt đậu xanh nảy mầm), dùng lại `explore_dark` của bài 2. Key món giữ `tray_sprout`. Cây đậu con trên kệ là ảnh chụp gốc `tray_seedling`.
 
@@ -190,22 +190,16 @@ version: 1
 prompt.en: From seed to young plant
 prompt.vi: Từ hạt tới cây non
 capacity: 3
-success_when: all_required_and_no_limit
-messages.start.en: Find a seed, a sprout, a young plant.
-messages.start.vi: Em tìm một hạt, một hạt nảy mầm và một cây non nhé.
-messages.full.en: No more room! Tap one to take it off.
-messages.full.vi: Hết chỗ rồi! Em chạm vào để bỏ ra nhé.
+success_when: fill_no_limit
+messages.start.en: Pick three things that can grow.
+messages.start.vi: Em chọn ba thứ lớn lên được nhé.
 messages.balanced.en: Great! A seed sprouts, then it grows.
 messages.balanced.vi: Tuyệt! Hạt nảy mầm, rồi lớn lên.
 messages.has_limited.en: That one cannot grow.
 messages.has_limited.vi: Món này không lớn lên được.
-messages.missing.tray_seed.en: You still need a seed.
-messages.missing.tray_seed.vi: Em còn thiếu một hạt.
-messages.missing.tray_sprouting.en: You still need a sprouting seed.
-messages.missing.tray_sprouting.vi: Em còn thiếu một hạt nảy mầm.
-messages.missing.tray_young.en: You still need a young plant.
-messages.missing.tray_young.vi: Em còn thiếu một cây non.
-> Lời nhắn `has_limited` đúng với cả hai món bẫy.
+> Lời nhắn `has_limited` đúng với cả hai món bẫy (bi thuỷ tinh, bóng cao su).
+> SK-072: bỏ `messages.full`, `messages.missing.*`; câu `start` cũ nêu tên ba chặng, đã đổi. `balanced` nói chung về hạt nên vẫn đúng khi khay có hai hạt và một cây non.
+> **SK-072, Chơi mất ý chính:** bỏ "đủ nhóm" thì khay không còn đòi đủ ba chặng hạt → hạt nảy mầm → cây non (bé chọn hạt đậu, hạt mít, cây đậu con vẫn đạt). Khay chỉ còn ý "hạt, cây lớn lên được; bi, bóng thì không". Ý ba chặng vẫn có ở câu q4 (`order_sequence`). Chờ SK-071 (xếp vào giỏ).
 
 #### group tray_seed
 label.en: Seed
@@ -581,7 +575,7 @@ image.alt.vi: Quả mít trên thân cây
 
 - **Block và format:** Học `explore_groups` bốn nhóm + `word_list` (seed, shoot). Chơi `build_tray` ba chỗ, ba nhóm `required`, một nhóm `limit`, bảy món. Khởi động `true_false` (w1 Sai, w2 Sai). Quiz `single_choice` (q1, q5; ba lựa chọn), `true_false` (q2 Đúng, q3 Sai, q6 Sai), `order_sequence` (q4). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`trees_not_from_seeds`). Không có `labels` ở câu `true_false`.
 - **`order_sequence` q4:** thứ tự đúng `q4_seed`, `q4_sprout`, `q4_seedling`.
-- **Màn Chơi, ví dụ để kiểm:** Hạt đậu xanh, Giá đỗ, Cây đậu con → `balanced`; Hạt mít, Giá đỗ, Hàng rau non → `balanced`; Hạt đậu xanh, Hạt mít, Cây đậu con → `missing.tray_sprouting`; Bi thuỷ tinh, Giá đỗ, Cây đậu con → `has_limited`.
+- **Màn Chơi, ví dụ để kiểm (`fill_no_limit`, SK-072):** Hạt đậu xanh, Giá đỗ, Cây đậu con → `balanced`; Hạt đậu xanh, Hạt mít, Cây đậu con → `balanced` (không cần đủ ba chặng); Giá đỗ, Hàng rau non → `start`; kéo Bi thuỷ tinh hay Bóng cao su vào khay → bị từ chối, đọc `has_limited`, khay không đổi.
 - **Hình đổi 18/11:** món `tray_sprout` (key giữ) nay dùng lại `explore_dark` bài 2; `tray_seedling` thành ảnh gốc (thay `q4_seedling`); `q4_seed`, `q4_seedling` là hình vẽ.
 - **Khởi động trỏ:** w1 → `sinh-vat-song-o-dau/vat-song-hay-khong-song`, w2 → `co-the-cua-em/nem-va-so` (đều đã có id).
 - **Thưởng:** bộ mới `set: plants`; cần khoá `collectible.set.plants` (ios-dev, SK-051).

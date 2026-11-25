@@ -6,5 +6,13 @@
     "context": [
       "fixtures/valid/discoverer/an-uong-lanh-manh/topic.json"
     ]
+  },
+  {
+    "file": "fixtures/variants/tray-fill-no-limit.json",
+    "description": "build_tray fill_no_limit (SK-072, Explorer) không có messages.full và messages.missing",
+    "pointer": "/play",
+    "context": [
+      "fixtures/valid/discoverer/an-uong-lanh-manh/topic.json"
+    ]
   }
 ]
