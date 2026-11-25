@@ -1,6 +1,6 @@
 # SK-067 · Soạn Discoverer #9 *Nước đổi dạng: rắn, lỏng, khí* (Water changes: solid, liquid, gas, 7 bài)
 
-Trạng thái: review · Ngày: 2026-11-24 (PM nghiệm thu 24/11) · Phụ trách: content-editor (`_topic.md`, 7 bài, mục G) · designer (ảnh, hình giấy cắt) · phiên chính (ghi chép Oak, danh mục, chạy lệnh `content-cli`, chạy thử) · ios-dev (test đếm, khoá bộ thẻ mới) · dev (mục K, không chặn) · Tester: tester
+Trạng thái: done (Duy commit cceed3a, 24/11. Trước đó PM nghiệm thu 32/33 tiêu chí, xem "Nghiệm thu PM" cuối ticket. Còn mở không thuộc ticket: nghe clip VI, `[CẦN KIỂM]`, mục K của dev chuyển sang SK-068 mục K, xem `docs/tasks.md` mục 5) · Ngày: 2026-11-24 (PM nghiệm thu 24/11) · Phụ trách: content-editor (`_topic.md`, 7 bài, mục G) · designer (ảnh, hình giấy cắt) · phiên chính (ghi chép Oak, danh mục, chạy lệnh `content-cli`, chạy thử) · ios-dev (test đếm, khoá bộ thẻ mới) · dev (mục K, không chặn) · Tester: tester
 Nguồn:
 - Duy 24/11: "tiếp tục" sau khi SK-066 (#8 *Đại dương*) xong (SK-066 đang `review`, chưa commit). Chế độ auto (Duy 22/11 "làm đi, ko cần confirm thêm"): câu còn mở PM chốt theo khuyến nghị, ghi ở "Quyết định đã ghi"; câu thuộc Duy liệt kê ở "Câu hỏi còn mở", không chặn.
 - `content/syllabus.json` key `introduction-to-states-of-matter-and-changing-states` (#9, 7 bài, `materials`, `level: 4`, `source.kind: oak`, `unit_slug` cùng tên, `year: 4`, `unit_index: 2`). Tên 7 bài đã là tên sau bản rà 20/11, không đổi.

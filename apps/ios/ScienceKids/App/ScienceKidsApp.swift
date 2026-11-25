@@ -35,6 +35,7 @@ struct RootView: View {
             .environment(\.ageGroup, Tokens.AgeGroup(rawValue: AppFeatures.trialWorld.rawValue) ?? .discoverer)
             .environment(\.reduceMotionOverride, options.reducesMotion)
             .environment(\.speechPlayer, app.speech)
+            .environment(\.learnListenGateOff, options.learnGateOff)
             .environment(\.pictureStore, app.content.ready?.pictures)
             .dynamicTypeSize(...Tokens.Typography.DynamicType.maxCategory)
             .overlay(alignment: .topLeading) { probe }

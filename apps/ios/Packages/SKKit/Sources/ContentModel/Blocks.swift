@@ -131,6 +131,10 @@ public struct ExploreGroup: Codable, Hashable, Sendable {
     public let sentence: Spoken
     public let image: ContentImage?
     public let examples: [Spoken]
+    /// SK-070 "Bé có biết?": one surprising, true line about the group (Explorer), printed under
+    /// the mascot's bubble and read after the sentence instead of the examples. Optional: content
+    /// without it decodes as before (no key, never `null`).
+    public let fact: Spoken?
 }
 
 /// Learn: one sentence with a picture.

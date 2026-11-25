@@ -119,14 +119,16 @@ explanation_wrong.en: This is true. The fox has small, round ears.
 explanation_wrong.vi: Câu này đúng. Cáo Bắc Cực có đôi tai nhỏ và tròn.
 feedback_false.en: Its ears are short and furry.
 feedback_false.vi: Tai cáo ngắn và nhiều lông.
-> Nhớ lại ví dụ ba ô "Arctic fox" của bài 1 ("small, round ears"). Câu này chuẩn bị câu q5 (so tai cáo Bắc Cực với tai cáo fennec).
+> Nhớ lại `fact` ô "Arctic fox" của bài 1 ("Small ears and furry feet keep it warm.", từ SK-070; trước là ví dụ ba "small, round ears"). Câu này chuẩn bị câu q5 (so tai cáo Bắc Cực với tai cáo fennec).
 > [CẦN KIỂM] Tai nhỏ giúp cáo Bắc Cực giữ ấm (ít mất nhiệt); tai cáo Bắc Cực ngắn, có lông.
 
 ## Học
 
 > Bốn ô: nơi sống (đồi cát Xa-ha-ra), chỗ có nước (ốc đảo), rồi hai con vật, mỗi con sống được ở sa mạc nhờ một điều nhìn thấy (lạc đà đi xa trên cát nóng; cáo fennec tai to, trốn nắng). Thằn lằn đuôi gai gặp ở phần Chơi.
-> "Ban đêm lạnh" chỉ nói bằng lời (ví dụ ba ô "Sahara"); không ảnh sa mạc ban đêm. Không bọ cạp, không chuột nhảy, không linh dương Dorcas, không xương rồng, không con người sống ở sa mạc. Không gọi lạc đà là động vật hoang dã.
+> "Ban đêm lạnh" chỉ nói bằng lời (ví dụ ba ô "Sahara"; từ SK-070 là `fact` của ô đó); không ảnh sa mạc ban đêm. Không bọ cạp, không chuột nhảy, không linh dương Dorcas, không xương rồng, không con người sống ở sa mạc. Không gọi lạc đà là động vật hoang dã.
 > Không thêm ví dụ "Việt Nam không có sa mạc" (`_topic.md` Còn mở số sáu, chờ PM).
+> SK-070 (25/11, nháp AI): mỗi ô có thêm `fact` ("Bé có biết?"); ô có `fact` thì app không đọc `examples` nữa. Ý cần đã chuyển: "rất khô" (ý chính một; câu q2, q4; bài 8 câu q4) vào câu chính ô "Sahara"; "ban đêm lạnh" (ý chính hai) vào `fact` ô "Sahara"; "bướu chứa mỡ" (câu q6) vào `fact` ô "Camel"; "ngủ trong hang suốt ban ngày" (ý chính ba) vào `fact` ô "Fennec fox". Ý "phần lớn lạc đà do người nuôi" (ví dụ ba ô "Camel") không câu nào hỏi; bài vẫn không gọi lạc đà là động vật hoang dã. Bảng hệ quả ở SK-070.
+> Ghép ý chính với ô Học (`KeyPointPictures.match`) tính lại sau khi đổi câu chính ô "Sahara": ý 1 → Sahara (hai từ chung: desert, dry; trước một từ), ý 2 và ý 3 không ô nào chung từ hai từ trở lên nên lấy ô cùng thứ tự (Oasis, Camel), như trước. Kết quả ghép không đổi.
 
 ### explore
 id: d58e6dad-6725-4255-9604-58d618b8fe3e
@@ -140,8 +142,13 @@ complete_when: all_seen
 label.en: Sahara
 label.vi: Xa-ha-ra
 color: vang_hoe
-sentence.en: The Sahara is a huge, hot desert.
-sentence.vi: Sa mạc Xa-ha-ra rất rộng và rất nóng.
+sentence.en: The Sahara is a huge, hot, dry desert.
+sentence.vi: Sa mạc Xa-ha-ra rất rộng, rất nóng và rất khô.
+fact.en: At night, the sand can get cold.
+fact.vi: Ban đêm, cát nóng ở đây có thể trở nên lạnh.
+> [CẦN KIỂM] Ở Xa-ha-ra, ban ngày nóng nhưng ban đêm nhiệt độ hạ nhanh, có thể lạnh (mùa đông có đêm gần không độ C). Nguồn (đã mở 25/11): NASA Earth Observatory, "Dust plumes off western Africa", https://science.nasa.gov/earth/earth-observatory/dust-plumes-off-western-africa-39014/ (trang nói nhiệt độ mặt đất Xa-ha-ra đi từ mức đóng băng ban đêm tới hơn năm mươi tư độ C ban ngày).
+> Câu chính đổi 25/11 (SK-070 B4): bản trước "The Sahara is a huge, hot desert." · "Sa mạc Xa-ha-ra rất rộng và rất nóng." Ý "khô, ít mưa" chỉ có ở ví dụ hai, mà câu q2 ("Deserts get lots of rain."), câu q4 (khô tới ướt) và bài 8 câu q4 cần ý này. `fact` mang ý của ví dụ ba (ý chính hai, ban đêm lạnh), không ảnh đêm.
+> **Ngoại lệ ghi ở TEMPLATE (25/11, tester Nên sửa 2):** `fact` này gần trùng ý chính hai ("Days are hot. Nights can be cold."). Giữ, vì ý chính chỉ đọc ở Tổng kết (sau Quiz) và ô Học không còn chỗ nào khác nói ban đêm lạnh: đổi sang ý khác thì bé không nghe ý chính hai trước Tổng kết. Câu chính đã dài tám từ, không thêm được. Chưa có ý thay nào có nguồn mở.
 image.brief: [ảnh] Những đồi cát lớn màu vàng cam ở sa mạc Xa-ha-ra, chụp rộng, ảnh ngang, trời xanh, nắng gắt, thấy gợn sóng trên cát; không có người, lạc đà, xe, lều, đường, cây xương rồng hay chữ, không thấy dấu chân người rõ. Trang gốc phải ghi chụp ở Xa-ha-ra (ví dụ đồi cát Erg Chebbi ở Ma Rốc, hay ở Algeria, Libya); nếu ảnh không chụp ở Xa-ha-ra thì bỏ tên nơi: alt đổi thành Big sand dunes in a desert và Những đồi cát lớn ở sa mạc ở mọi chỗ dùng. Không dùng ảnh đồi cát Việt Nam (Mũi Né, Ninh Thuận): đồi cát Việt Nam không phải sa mạc. Từ khoá tìm ảnh (EN): Sahara dunes; Erg Chebbi; Sahara desert
 image.alt.en: Big sand dunes in the Sahara
 image.alt.vi: Những đồi cát lớn ở Xa-ha-ra
@@ -161,6 +168,10 @@ label.vi: Ốc đảo
 color: gi_dong
 sentence.en: An oasis has water and date palms.
 sentence.vi: Ốc đảo có nước và cây chà là.
+fact.en: Its water comes from deep under the ground.
+fact.vi: Nước ở ốc đảo đến từ sâu dưới lòng đất.
+> [CẦN KIỂM] Phần lớn ốc đảo có nước từ mạch nước ngầm (tầng chứa nước dưới lòng đất). Nguồn (đã mở 25/11): National Geographic Education, "Oasis", https://education.nationalgeographic.org/resource/oasis/ (trang nói phần lớn ốc đảo được cấp nước từ các mạch nước ngầm gọi là tầng chứa nước).
+> `fact` đổi 25/11 theo tester (LC1, LC2): bản trước "Tiny fish can live in some oasis ponds." · "Ở vài hồ nước trong ốc đảo có cả những chú cá nhỏ." có link hỏng, và không trang mở được nào nói có cá trong hồ ốc đảo (trang cá pupfish nói suối sa mạc ở Mỹ). Câu mới mang ý ví dụ một ("water from deep under the ground"), không còn được đọc; ý bất ngờ với bé: giữa sa mạc khô vẫn có nước, vì nước ở dưới đất. "Its" là ốc đảo của ô. Hợp ảnh (thấy mặt nước), không trùng câu chính ("An oasis has water and date palms."). Không câu Khởi động, Chơi, Quiz nào dựa vào ý cá ở hồ ốc đảo (đã rà 25/11).
 image.brief: [ảnh] Một ốc đảo giữa sa mạc: hàng cây chà là xanh mọc quanh một hồ nước nhỏ, xung quanh là cát; chụp rộng, ảnh ngang, trời nắng; mặt nước phải nhìn thấy rõ (ảnh là đáp án câu q3 hỏi con vật tìm nước ở đâu); không có người, nhà, lều, xe, đường, lạc đà có yên, cây xương rồng hay chữ. Trang gốc ghi Xa-ha-ra hay Bắc Phi thì tốt, không bắt buộc (brief và alt không ghi tên nơi). Từ khoá tìm ảnh (EN): oasis date palms; oasis Sahara; oasis Libya
 image.alt.en: Palm trees in the desert
 image.alt.vi: Hàng cây chà là giữa sa mạc
@@ -180,6 +191,10 @@ label.vi: Lạc đà
 color: nau_dat
 sentence.en: A camel can walk far on hot sand.
 sentence.vi: Lạc đà đi được rất xa trên cát nóng.
+fact.en: Its hump stores fat, like a lunchbox.
+fact.vi: Bướu lạc đà chứa mỡ, như một hộp cơm mang theo.
+> [CẦN KIỂM] Bướu lạc đà chứa mỡ, là nguồn năng lượng dự trữ cơ thể dùng dần khi thiếu thức ăn; bướu không chứa nước. Cách so "như hộp cơm mang theo" người chuyên môn xác nhận chấp nhận được. Nguồn (đã mở 25/11): San Diego Zoo Wildlife Alliance, "Camel", https://animals.sandiegozoo.org/animals/camel (trang nói lạc đà trữ mỡ, không trữ nước, trong bướu; mỡ thành nguồn năng lượng cho lạc đà).
+> `fact` mang ý của ví dụ một ("its hump stores fat"), vì câu q6 (`camel_hump_water`) cần ý này (SK-070 B4). Câu không nói "không phải nước", để câu q6 vẫn bắt bé nghĩ; ý "thức ăn để dành" khớp gợi ý câu q6. Không so mỡ với người.
 image.brief: [ảnh] Một con lạc đà một bướu đứng hoặc đi trên cát sa mạc, nhìn ngang, thấy cả con, rõ cái bướu, đôi chân dài và bàn chân; ảnh ngang có khoảng trống quanh con vật (dùng khung vuông Học, kệ Chơi, hình câu q6, từ camel và từ hump); không có yên, dây cương, dây buộc, chuông, khăn trang trí, người, xe, nhà, hàng rào hay chữ; không phải lạc đà hai bướu. Một con là tốt nhất; ảnh có nhiều con thì designer cắt một con. Ảnh khó: phần lớn ảnh lạc đà có người và yên cương. Từ khoá tìm ảnh (EN): Camelus dromedarius; dromedary desert; dromedary camel
 image.alt.en: A camel on the sand
 image.alt.vi: Lạc đà trên cát
@@ -199,6 +214,11 @@ label.vi: Cáo fennec
 color: cham
 sentence.en: Big ears help a fennec fox stay cool.
 sentence.vi: Đôi tai to giúp cáo fennec mát mẻ.
+fact.en: It sleeps under the sand all day.
+fact.vi: Cả ngày, cáo fennec ngủ trong hang dưới cát.
+> [CẦN KIỂM] Cáo fennec đào hang trong cát, ngủ trong hang ban ngày, ra ngoài ban đêm. Nguồn: Smithsonian's National Zoo, "Fennec fox", https://nationalzoo.si.edu/animals/fennec-fox
+> `fact` mang ý của ví dụ một (ý chính ba "Some animals hide from the sun all day"), vì ý chính này chỉ có ở `examples` (SK-070 B4). Không trùng `fact` thẻ ("It has the biggest ears of any fox.").
+> **Ngoại lệ ghi ở TEMPLATE (25/11, tester Nên sửa 2):** `fact` này gần ý chính ba. Giữ, vì ý chính chỉ đọc ở Tổng kết (sau Quiz), ô Học không còn chỗ nào khác nói con vật trốn nắng, và câu chính ("Big ears help a fennec fox stay cool.") phải giữ cho bài 8 câu q5. Đổi sang ý khác thì bé không nghe ý chính ba trước Tổng kết. Câu cụ thể (cáo fennec ngủ dưới cát) vẫn là điều bé tò mò, không chép chữ của ý chính.
 image.brief: [ảnh] Một con cáo fennec ngồi hoặc đứng trên cát, nhìn thẳng hoặc hơi nghiêng, thấy cả con, rõ đôi tai rất to và bộ lông màu cát; nền cát, không phải nền tuyết hay cỏ; ảnh ngang có khoảng trống quanh con vật (dùng khung vuông Học, kệ Chơi, thẻ hai lựa chọn câu q5, từ fennec fox, thẻ thưởng); con vật hoang dã: không chuồng, lưới, kính, vòng cổ, dây, tay người, nền gạch, cỏ trồng hay đồ chơi của sở thú, không chữ. Ảnh khó: nhiều ảnh cáo fennec chụp ở sở thú. Từ khoá tìm ảnh (EN): Vulpes zerda; fennec fox desert
 image.alt.en: A sandy-coloured fox
 image.alt.vi: Con cáo màu cát
@@ -547,7 +567,7 @@ explanation_wrong.en: This is false. The hump stores fat.
 explanation_wrong.vi: Câu này sai. Bướu lạc đà chứa mỡ.
 feedback_true.en: A camel drinks lots of water at once.
 feedback_true.vi: Lạc đà uống rất nhiều nước trong một lần.
-> Câu misconception (`camel_hump_water`), bằng hình, DOK 2: bé đã nghe "lạc đà trữ nước trong bướu" sẽ chạm gật đầu. Bé áp điều đã học (ví dụ một ô "Camel": "its hump stores fat") để bác câu nói. Câu chỉ kiểm một việc: trong bướu có gì.
+> Câu misconception (`camel_hump_water`), bằng hình, DOK 2: bé đã nghe "lạc đà trữ nước trong bướu" sẽ chạm gật đầu. Bé áp điều đã học (`fact` ô "Camel": "Its hump stores fat, like a lunchbox.", từ SK-070; trước là ví dụ một) để bác câu nói. Câu chỉ kiểm một việc: trong bướu có gì.
 > Hình là lạc đà đứng trên cát, thấy bướu; ảnh không làm bằng chứng cho phía nào. Gợi ý là cách nghĩ (mỡ là thức ăn để dành cho chuyến đi xa), không trỏ tới ô "Camel" (ví dụ một của ô là phán quyết). Phản hồi nói chỗ nước thật sự đi vào (lạc đà uống rất nhiều một lần), không lặp ý gợi ý.
 > `explanation_correct` đứng một mình được, đúng chữ `correction.en` ở `_topic.md`: "A camel keeps water in its hump." → "A camel's hump is full of fat.".
 > [CẦN KIỂM] Bướu lạc đà chứa mỡ, là thức ăn để dành khi đi xa; lạc đà uống được rất nhiều nước trong một lần.

@@ -118,7 +118,7 @@ Luật theo nhóm tuổi (format được dùng, số lựa chọn, hình bắt 
 
 | `type` | Nhóm | Trường riêng |
 | --- | --- | --- |
-| `explore_groups` | learn | `prompt`, `groups[2..6]: { key, label, color: ColorToken, sentence, image?, examples: Spoken[1..4] }`, `complete_when: "all_seen"` |
+| `explore_groups` | learn | `prompt`, `groups[2..6]: { key, label, color: ColorToken, sentence, image?, examples: Spoken[1..4], fact?: Spoken }`, `complete_when: "all_seen"`. `fact` (SK-070): câu "Bé có biết?" của Explorer, tuỳ chọn; gói cũ không có vẫn hợp lệ |
 | `sentence_card` | learn | `text`, `image?` |
 | `word_list` | learn | `title?`, `term_keys: Key[1..]` (không trùng) |
 | `build_tray` | play | `prompt`, `capacity` (≥ 1), `groups[1..]: { key, label, color, role: required · limit · neutral }`, `items[1..]: { key, label, group: Key, image? }`, `messages: { start, full, balanced, has_limited, missing: { <key nhóm>: Spoken } }`, `success_when: "all_required_and_no_limit"` |
@@ -175,6 +175,7 @@ scripts/lib/            ajv.mjs · zod.mjs · refs.mjs · core.mjs · pointer.mj
 scripts/make-invalid-fixtures.mjs   sinh fixtures/invalid/ + test/invalid-fixtures.json
 fixtures/valid/         bài mẫu Discoverer "Ăn uống lành mạnh", bài 1: chép tay 1:1 từ content/discoverer/an-uong-lanh-manh/ (_topic.md, 01-….md)
 fixtures/invalid/       mỗi file sai đúng một lỗi (sinh bằng script, đừng sửa tay)
+fixtures/variants/      bài mẫu thêm đúng một trường tuỳ chọn, vẫn hợp lệ (sinh bằng script; SK-070: explore-group-fact.json có groups[0].fact kèm audio). Không nằm trong fixtures/valid vì app iOS đóng gói nguyên thư mục đó
 test/                   node:test: fixture, parity, hợp đồng trường, require-assets, kiểm chéo, CLI
 test-vectors/           SK-003, thuộc tester (luật chấm điểm), không thuộc schema
 ```

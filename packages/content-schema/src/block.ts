@@ -18,6 +18,8 @@ export const ExploreGroup = z.strictObject({
   sentence: Spoken,
   image: Image.optional(),
   examples: z.array(Spoken).min(1).max(4),
+  /** SK-070: "Bé có biết?" (Explorer). Optional: packs without it stay valid. */
+  fact: Spoken.optional(),
 });
 
 export const ExploreGroups = BlockBase.extend({

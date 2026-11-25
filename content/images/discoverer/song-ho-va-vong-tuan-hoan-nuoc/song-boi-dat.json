@@ -1,0 +1,241 @@
+{
+  "note": "SK-068 (designer 24/11). Discoverer #10 Sông, hồ và vòng tuần hoàn nước. Ảnh chỉ CC0, Public domain, CC BY (ghi công), đã mở trang gốc (wikitext, extmetadata), credit qua hàm của content-cli. Hình giấy cắt style E ở content/images/own/song-ho-va-vong-tuan-hoan-nuoc/ (script design/illustrations/song-ho-va-vong-tuan-hoan-nuoc/render.mjs). Ảnh mượn chủ đề khác đã mở lại (luật ảnh 10); tray_pond (be-mat-trai-dat) và explore_fish (ca-va-luong-cu) có lỗi nên thay bằng mục riêng ở đây.",
+  "images": {
+    "w1": {
+      "same_as": "explore_recall",
+      "lesson": "song-ho-va-vong-tuan-hoan-nuoc/thac-nuoc-va-hem-nui"
+    },
+    "w2": {
+      "own": {
+        "file": "content/images/own/song-ho-va-vong-tuan-hoan-nuoc/song-boi-dat.w2.jpg",
+        "method": "drawn"
+      },
+      "title": "A red ploughed field below a low, round hill",
+      "note": "SK-068 designer sửa theo tester vòng 2 (25/11). Mục riêng thay ảnh mượn tray_red_soil của be-mat-trai-dat/nui-lua (499×228 sau cắt, dưới 600 px; tester vòng 2 lỗi 5). Không có ảnh đất đỏ ba-dan giấy phép hợp lệ đủ lớn, sạch (Terra roxa chỉ có dải ruộng 228 px; ảnh đất đỏ khác có rào, cột điện, đường sỏi hoặc là đất đỏ do đá cát, không do núi lửa). Khung 4:3: ruộng đất đỏ vừa cày, luống chạy về phía xa, mầm xanh thưa; xa là ngọn núi lửa cũ thấp, tròn, phủ cỏ, đỉnh hơi lõm. Câu tả ảnh thật: \"A red ploughed field below a low, round hill\" · \"Ruộng đất đỏ vừa cày dưới một ngọn đồi tròn thấp\". Giấy cắt style E, script design/illustrations/song-ho-va-vong-tuan-hoan-nuoc/render.mjs (cảnh ở scenes.mjs); không chữ, số, mũi tên, nét viền."
+    },
+    "w3": {
+      "same_as": "explore_join",
+      "lesson": "song-ho-va-vong-tuan-hoan-nuoc/song-bat-dau-tu-dau"
+    },
+    "learn.explore.explore_recall": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:ArialViewIquazuFallsTurbidRiver.JPG",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/34/ArialViewIquazuFallsTurbidRiver.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "ArialViewIquazuFallsTurbidRiver",
+      "author": "Spouse of Leonard G.",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:ArialViewIquazuFallsTurbidRiver.JPG",
+      "note": "SK-068 (designer 24/11). PD (Spouse of Leonard G.), sông I-goa-xu phía trên thác. Lệch brief: ảnh máy bay, hai bờ là rừng phẳng chứ không đồi. Câu tả ảnh thật: \"A wide, muddy brown river between green forests, from the air\" · \"Dòng sông rộng nước nâu đục giữa rừng xanh, nhìn từ trên cao\"."
+    },
+    "learn.explore.explore_settle": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Meandering_river_aerial_photography.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/47/Meandering_river_aerial_photography.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Meandering river aerial photography",
+      "author": "Hillebrand Steve, U.S. Fish and Wildlife Service",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Meandering_river_aerial_photography.jpg",
+      "note": "SK-068 (designer 24/11). USFWS / Steve Hillebrand (PD), A-lát-xca. Khác ảnh bài 1. Câu tả ảnh thật: \"A river bend with a pale sandbank on the inside, from above\" · \"Khúc sông cong có bãi cát bồi nhạt màu ở bờ trong, nhìn từ trên cao\"."
+    },
+    "learn.explore.explore_high_water": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Floresta_inundada_-_panoramio_(1).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/15/Floresta_inundada_-_panoramio_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Floresta inundada - panoramio (1)",
+      "author": "James Martins",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "note": "SK-068 (designer 24/11). James Martins (CC BY 3.0), rừng ngập nước, Bra-xin. Không nhà, người. Câu tả ảnh thật: \"Brown river water spreading into a green forest\" · \"Nước sông nâu tràn vào rừng xanh\"."
+    },
+    "learn.explore.explore_delta": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sea_Grant_-_Wax_Lake_Outlet.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/87/Sea_Grant_-_Wax_Lake_Outlet.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Sea Grant - Wax Lake Outlet",
+      "author": "Louisiana Sea Grant",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "note": "SK-068 (designer 24/11). Louisiana Sea Grant (CC BY 2.0), châu thổ Wax Lake, Mỹ, chụp từ máy bay; khung dọc. Câu tả ảnh thật: \"A brown river splitting into many branches as it reaches the sea\" · \"Sông nâu chia nhiều nhánh khi ra tới biển\"."
+    },
+    "tray.tray_sandbar": {
+      "same_as": "learn.explore.explore_settle"
+    },
+    "tray.tray_rapids": {
+      "same_as": "explore_signs",
+      "lesson": "nuoc-doi-dang/khong-khi-o-quanh-ta"
+    },
+    "tray.tray_dunes": {
+      "same_as": "tray_sand",
+      "lesson": "nuoc-doi-dang/the-ran-long-va-khi"
+    },
+    "tray.tray_delta": {
+      "same_as": "reward.delta_card"
+    },
+    "tray.tray_mountain_stream": {
+      "same_as": "explore_around",
+      "lesson": "nuoc-doi-dang/the-ran-long-va-khi"
+    },
+    "tray.tray_volcano": {
+      "same_as": "explore_erupt",
+      "lesson": "be-mat-trai-dat/nui-lua"
+    },
+    "q1": {
+      "same_as": "learn.explore.explore_recall"
+    },
+    "q1.q1_lava": {
+      "same_as": "explore_erupt",
+      "lesson": "be-mat-trai-dat/nui-lua"
+    },
+    "q1.q1_silt": {
+      "same_as": "explore_downhill",
+      "lesson": "song-ho-va-vong-tuan-hoan-nuoc/song-bat-dau-tu-dau"
+    },
+    "q1.q1_wind_sand": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sand_Avalanche_and_Ripples_(39428290505).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Sand_Avalanche_and_Ripples_%2839428290505%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Sand Avalanche and Ripples (39428290505)",
+      "author": "Great Sand Dunes National Park and Preserve",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Sand_Avalanche_and_Ripples_(39428290505).jpg",
+      "crop": {
+        "left": 0.0,
+        "top": 0.35,
+        "width": 1.0,
+        "height": 0.3
+      },
+      "note": "SK-068 (designer 24/11): chép mục nuoc-doi-dang/the-ran-long-va-khi tray.tray_sand (luật ảnh 10: đã mở lại), cắt riêng 5:2 cho chỗ dùng này. Great Sand Dunes National Park and Preserve (NPS, PD): một dòng cát khô vừa trượt xuống sườn đồi cát thành hình quạt, gợn cát phía dưới; không người, dấu chân."
+    },
+    "q2": {
+      "same_as": "learn.explore.explore_recall"
+    },
+    "q2.q2_float": {
+      "same_as": "explore_three",
+      "lesson": "nuoc-doi-dang/the-ran-long-va-khi"
+    },
+    "q2.q2_freeze": {
+      "same_as": "explore_freeze",
+      "lesson": "nuoc-doi-dang/bang-tan-nuoc-dong-bang"
+    },
+    "q2.q2_settle": {
+      "same_as": "learn.explore.explore_settle"
+    },
+    "q3": {
+      "same_as": "explore_downhill",
+      "lesson": "song-ho-va-vong-tuan-hoan-nuoc/song-bat-dau-tu-dau"
+    },
+    "q3.q3_delta": {
+      "same_as": "learn.explore.explore_delta"
+    },
+    "q3.q3_canyon": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Colorado_River_as_Seen_from_Plateau_Point_off_the_Bright_Angel_Trail_-_Grand_Canyon_National_Park_2130.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Colorado_River_as_Seen_from_Plateau_Point_off_the_Bright_Angel_Trail_-_Grand_Canyon_National_Park_2130.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Colorado River as Seen from Plateau Point off the Bright Angel Trail - Grand Canyon National Park 2130",
+      "author": "Grand Canyon NPS",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "note": "SK-068 (designer 24/11): chép mục song-ho-va-vong-tuan-hoan-nuoc/thac-nuoc-va-hem-nui learn.explore.explore_canyon (luật ảnh 10: đã mở lại), cắt riêng 4:5 cho chỗ dùng này. SK-068 (designer 24/11). Grand Canyon NPS (CC BY 2.0 trên trang; ghi công Grand Canyon NPS), nhìn từ Plateau Point. Không người, lan can. Câu tả ảnh thật: \"A deep canyon with a green river far below\" ",
+      "crop": {
+        "left": 0.135,
+        "top": 0.0,
+        "width": 0.45,
+        "height": 1.0
+      }
+    },
+    "q3.q3_plain": {
+      "same_as": "learn.explore.explore_high_water"
+    },
+    "q3.q3_glacier": {
+      "same_as": "explore_glacier",
+      "lesson": "nuoc-doi-dang/bang-o-hai-cuc-va-tren-nui-cao"
+    },
+    "q4": {
+      "own": {
+        "file": "content/images/own/song-ho-va-vong-tuan-hoan-nuoc/song-boi-dat.q4.jpg",
+        "method": "drawn"
+      },
+      "title": "A brown, muddy river",
+      "note": "SK-068 (designer 24/11). Giấy cắt style E, script design/illustrations/song-ho-va-vong-tuan-hoan-nuoc/render.mjs (cảnh ở scenes.mjs); không chữ, số, mũi tên, nét viền."
+    },
+    "q4.q4_clear": {
+      "own": {
+        "file": "content/images/own/song-ho-va-vong-tuan-hoan-nuoc/song-boi-dat.q4.q4_clear.jpg",
+        "method": "drawn"
+      },
+      "title": "A jar of clear water, mud at the bottom",
+      "note": "SK-068 (designer 24/11). Giấy cắt style E, script design/illustrations/song-ho-va-vong-tuan-hoan-nuoc/render.mjs (cảnh ở scenes.mjs); không chữ, số, mũi tên, nét viền."
+    },
+    "q4.q4_cloudy": {
+      "own": {
+        "file": "content/images/own/song-ho-va-vong-tuan-hoan-nuoc/song-boi-dat.q4.q4_cloudy.jpg",
+        "method": "drawn"
+      },
+      "title": "A jar of cloudy, brown water",
+      "note": "SK-068 (designer 24/11). Giấy cắt style E, script design/illustrations/song-ho-va-vong-tuan-hoan-nuoc/render.mjs (cảnh ở scenes.mjs); không chữ, số, mũi tên, nét viền."
+    },
+    "q4.q4_settling": {
+      "own": {
+        "file": "content/images/own/song-ho-va-vong-tuan-hoan-nuoc/song-boi-dat.q4.q4_settling.jpg",
+        "method": "drawn"
+      },
+      "title": "A jar, lighter at the top, darker below",
+      "note": "SK-068 (designer 24/11). Giấy cắt style E, script design/illustrations/song-ho-va-vong-tuan-hoan-nuoc/render.mjs (cảnh ở scenes.mjs); không chữ, số, mũi tên, nét viền."
+    },
+    "q5": {
+      "same_as": "explore_signs",
+      "lesson": "nuoc-doi-dang/khong-khi-o-quanh-ta"
+    },
+    "q6": {
+      "same_as": "explore_erosion",
+      "lesson": "da-va-dat/da-bi-bao-mon-theo-thoi-gian"
+    },
+    "vocab.delta": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sea_Grant_-_Wax_Lake_Outlet.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/87/Sea_Grant_-_Wax_Lake_Outlet.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Sea Grant - Wax Lake Outlet",
+      "author": "Louisiana Sea Grant",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "note": "SK-068 (designer 24/11): chép mục song-ho-va-vong-tuan-hoan-nuoc/song-boi-dat learn.explore.explore_delta (luật ảnh 10: đã mở lại), cắt riêng 4:3 cho chỗ dùng này. SK-068 (designer 24/11). Louisiana Sea Grant (CC BY 2.0), châu thổ Wax Lake, Mỹ, chụp từ máy bay; khung dọc. Câu tả ảnh thật: \"A brown river splitting into many branches as it reaches the sea\" · \"Sông",
+      "crop": {
+        "left": 0.0,
+        "top": 0.3523,
+        "width": 1.0,
+        "height": 0.5354
+      }
+    },
+    "vocab.silt": {
+      "same_as": "explore_downhill",
+      "lesson": "song-ho-va-vong-tuan-hoan-nuoc/song-bat-dau-tu-dau"
+    },
+    "vocab.settle": {
+      "own": {
+        "file": "content/images/own/song-ho-va-vong-tuan-hoan-nuoc/song-boi-dat.vocab.settle.jpg",
+        "method": "drawn"
+      },
+      "title": "A jar of clear water, mud at the bottom",
+      "note": "SK-068 (designer 24/11). Giấy cắt style E, script design/illustrations/song-ho-va-vong-tuan-hoan-nuoc/render.mjs (cảnh ở scenes.mjs); không chữ, số, mũi tên, nét viền. Bản 4:3 riêng cho thẻ từ."
+    },
+    "vocab.plain": {
+      "same_as": "learn.explore.explore_high_water"
+    },
+    "reward.delta_card": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sea_Grant_-_Wax_Lake_Pass.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/55/Sea_Grant_-_Wax_Lake_Pass.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Sea Grant - Wax Lake Pass",
+      "author": "Louisiana Sea Grant",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.08,
+        "top": 0.1,
+        "width": 0.92,
+        "height": 0.9
+      },
+      "note": "SK-068 (designer 24/11). Louisiana Sea Grant (CC BY 2.0), Wax Lake Pass. Cắt bỏ mép cửa sổ máy bay ở góc trên trái. Câu tả ảnh thật: \"Brown river channels around new muddy land\" · \"Các nhánh sông nâu quanh bãi bùn mới\"."
+    }
+  }
+}

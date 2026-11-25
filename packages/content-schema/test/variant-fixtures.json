@@ -1,0 +1,10 @@
+[
+  {
+    "file": "fixtures/variants/explore-group-fact.json",
+    "description": "group explore_groups có fact (SK-070), kèm audio như sau tts; group khác không có",
+    "pointer": "/learn/0/groups/0/fact",
+    "context": [
+      "fixtures/valid/discoverer/an-uong-lanh-manh/topic.json"
+    ]
+  }
+]

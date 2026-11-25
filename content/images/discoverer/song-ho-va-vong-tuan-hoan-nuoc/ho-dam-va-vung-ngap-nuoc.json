@@ -1,0 +1,299 @@
+{
+  "note": "SK-068 (designer 24/11). Discoverer #10 Sông, hồ và vòng tuần hoàn nước. Ảnh chỉ CC0, Public domain, CC BY (ghi công), đã mở trang gốc (wikitext, extmetadata), credit qua hàm của content-cli. Hình giấy cắt style E ở content/images/own/song-ho-va-vong-tuan-hoan-nuoc/ (script design/illustrations/song-ho-va-vong-tuan-hoan-nuoc/render.mjs). Ảnh mượn chủ đề khác đã mở lại (luật ảnh 10); tray_pond (be-mat-trai-dat) và explore_fish (ca-va-luong-cu) có lỗi nên thay bằng mục riêng ở đây.",
+  "images": {
+    "w1": {
+      "same_as": "explore_recall",
+      "lesson": "song-ho-va-vong-tuan-hoan-nuoc/song-boi-dat"
+    },
+    "w2": {
+      "same_as": "tray.tray_turtle",
+      "lesson": "ho-hap/moi-loai-tho-mot-kieu"
+    },
+    "w3": {
+      "same_as": "explore_glacier",
+      "lesson": "nuoc-doi-dang/bang-o-hai-cuc-va-tren-nui-cao"
+    },
+    "learn.explore.explore_recall": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Lower_Twin_Lake.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Lower_Twin_Lake.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Lower Twin Lake",
+      "author": "Lake Clark National Park & Preserve",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Lower_Twin_Lake.jpg",
+      "crop": {
+        "left": 0.33,
+        "top": 0.12,
+        "width": 0.4866,
+        "height": 0.73
+      },
+      "note": "SK-068 designer sửa theo tester vòng 2 (25/11). Lake Clark NP (PD), hồ Lower Twin, A-lát-xca, chụp từ trên cao: hồ dài nằm giữa thung lũng, núi và đất bao quanh. Thay Lake in Glacial Valley (nguồn 1050 px, luật 1). Cắt vuông quanh hồ, bỏ đáy ảnh (mỏm đá có thể có người tí hon). q1, q6 dùng lại. Nguồn 5025x3350. Câu tả ảnh thật: \"A long lake in a valley between mountains\" · \"Hồ dài nằm trong thung lũng giữa núi\"."
+    },
+    "learn.explore.explore_hollow": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Crater_Lake_National_Park_-_HCP_-_October_13,_2022_-_020.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/20/Crater_Lake_National_Park_-_HCP_-_October_13%2C_2022_-_020.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Crater Lake National Park - HCP - October 13, 2022 - 020",
+      "author": "Vulturesong",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "note": "SK-068 (designer 24/11). Vulturesong (CC0), hồ Crây-tơ; không phải ảnh NPS. Cây thông ở tiền cảnh phải. Câu tả ảnh thật: \"A deep blue lake inside a round rim of rock, with a small island\" · \"Hồ xanh thẫm trong vành đá tròn, có đảo nhỏ\"."
+    },
+    "learn.explore.explore_sponge": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sawgrass_Prairie_NPS_Photo_G_Gardner_(42295786392).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Sawgrass_Prairie_NPS_Photo_G_Gardner_%2842295786392%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Sawgrass Prairie NPS Photo G Gardner (42295786392)",
+      "author": "evergladesnps",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Sawgrass_Prairie_NPS_Photo_G_Gardner_(42295786392).jpg",
+      "note": "SK-068 (designer 24/11). NPS Everglades / G. Gardner (PD). Câu tả ảnh thật: \"Tall grass in shallow water with a thin channel\" · \"Cỏ cao mọc trong nước nông, có lạch nước nhỏ\"."
+    },
+    "learn.explore.explore_birds": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sandhill_cranes_in_a_shallow_wetland_at_Sherburne_National_Wildlife_Refuge_(38413763761).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Sandhill_cranes_in_a_shallow_wetland_at_Sherburne_National_Wildlife_Refuge_%2838413763761%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Sandhill cranes in a shallow wetland at Sherburne National Wildlife Refuge (38413763761)",
+      "author": "USFWS Midwest Region from United States",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.2,
+        "top": 0,
+        "width": 0.6667,
+        "height": 1
+      },
+      "note": "SK-068 designer sửa theo tester vòng 2 (25/11). USFWS Midwest (CC BY 2.0), Sherburne NWR, Minnesota: đàn sếu cát (và vài ngỗng) dừng chân trong vùng ngập nước nông mùa di cư; lau sậy vàng, rừng thu. Thay Egrets Feeding in Marsh (nguồn 1024 px ở ô Học, luật 1). Cắt vuông. vocab.migrate dùng lại; q1_wetland cắt riêng 5:2. Nguồn 5760x3840. Câu tả ảnh thật: \"A big flock of cranes resting in a shallow wetland\" · \"Đàn sếu lớn nghỉ chân trong vùng ngập nước nông\"."
+    },
+    "learn.explore.explore_grown_up": {
+      "own": {
+        "file": "content/images/own/song-ho-va-vong-tuan-hoan-nuoc/ho-dam-va-vung-ngap-nuoc.learn.explore.explore_grown_up.jpg",
+        "method": "drawn"
+      },
+      "title": "A grown-up and a child on a lakeside path",
+      "note": "SK-068 (designer 24/11). Giấy cắt style E, script design/illustrations/song-ho-va-vong-tuan-hoan-nuoc/render.mjs (cảnh ở scenes.mjs); không chữ, số, mũi tên, nét viền."
+    },
+    "tray.tray_oxbow": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%D0%A1%D0%B5%D1%80%D0%B4%D1%86%D0%B5_%D0%AE%D0%B3%D1%80%D1%8B.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/26/%D0%A1%D0%B5%D1%80%D0%B4%D1%86%D0%B5_%D0%AE%D0%B3%D1%80%D1%8B.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Сердце Югры",
+      "author": "Ted.ns",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "note": "SK-068 (designer 24/11). Ted.ns (CC BY 4.0), Khanty-Mansi, Nga (Tây Xi-bia, châu Á; không phải ảnh vệ tinh). Brief ghi ngoài châu Á: PM xem. Câu tả ảnh thật: \"A curved, heart-shaped lake beside a winding river, from above\" · \"Hồ cong hình móng ngựa cạnh dòng sông uốn khúc, nhìn từ trên cao\"."
+    },
+    "tray.tray_rapids": {
+      "same_as": "explore_signs",
+      "lesson": "nuoc-doi-dang/khong-khi-o-quanh-ta"
+    },
+    "tray.tray_crater": {
+      "same_as": "learn.explore.explore_hollow"
+    },
+    "tray.tray_glacier_lake": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Kenai_Glacier_and_Glacial_Lake.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/49/Kenai_Glacier_and_Glacial_Lake.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Kenai Glacier and Glacial Lake",
+      "author": "Steve Hillebrand",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Kenai_Glacier_and_Glacial_Lake.jpg",
+      "note": "SK-068 (designer 24/11). USFWS / Steve Hillebrand (PD), Skilak Glacier, A-lát-xca. Câu tả ảnh thật: \"A grey-green lake with ice chunks below a glacier\" · \"Hồ xanh xám có tảng băng nhỏ dưới chân sông băng\"."
+    },
+    "tray.tray_falls": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Small_Waterfall_near_Virginia_Falls_(54005567295).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Small_Waterfall_near_Virginia_Falls_%2854005567295%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Small Waterfall near Virginia Falls (54005567295)",
+      "author": "GlacierNPS",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Small_Waterfall_near_Virginia_Falls_(54005567295).jpg",
+      "crop": {
+        "left": 0.2,
+        "top": 0,
+        "width": 0.6667,
+        "height": 1
+      },
+      "note": "SK-068 designer sửa theo tester vòng 2 (25/11). GlacierNPS (PD), thác nhỏ gần Virginia Falls, Glacier NP: nước đổ qua những bậc đá nhiều lớp xuống vũng nước, rừng thông phía trên; không người, lối đi. Mục riêng thay tray_waterfall của dai-duong/song-va-thuy-trieu (StockSnap 960w, cắt vuông còn 639 px; luật 1). Cắt vuông. Nguồn 6007x4005. Câu tả ảnh thật: \"A waterfall pouring over rock steps into a pool\" · \"Thác nước đổ qua những bậc đá xuống vũng nước\"."
+    },
+    "tray.tray_bien_ho": {
+      "composed": {
+        "file": "content/images/composed/song-ho-va-vong-tuan-hoan-nuoc/ho-dam-va-vung-ngap-nuoc.tray.tray_bien_ho.jpg",
+        "parts": [
+          {
+            "source": "Wikimedia Commons",
+            "source_url": "https://commons.wikimedia.org/wiki/File:West_Ukinrek_Maar_1995.jpg",
+            "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/West_Ukinrek_Maar_1995.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "title": "West Ukinrek Maar 1995",
+            "author": "McGimsey, Game",
+            "license": "Public domain",
+            "license_url": "https://commons.wikimedia.org/wiki/File:West_Ukinrek_Maar_1995.jpg"
+          }
+        ]
+      },
+      "title": "A small muddy lake inside a bare crater",
+      "note": "SK-068 designer sửa theo tester vòng 2 (25/11). Cùng ảnh maar West Ukinrek (USGS/AVO, PD, nguồn 3072x2048); tester vòng 2 lỗi 3: có người đứng trên vành. Bản ghép xoá hai bóng người tí hon trên vành miệng (tô bằng màu trời ngay cạnh, trời trắng đục đồng màu), cắt vuông bỏ viền phim và dấu ngày in đỏ; không đổi gì khác. Script design/illustrations/song-ho-va-vong-tuan-hoan-nuoc/compose.mjs. q3_bien_ho dùng lại. Câu tả ảnh thật: \"A small muddy lake inside a bare, steep crater\" · \"Hồ nhỏ nước đục trong lòng hố trơ trụi, vách dốc\"."
+    },
+    "q1": {
+      "same_as": "learn.explore.explore_recall"
+    },
+    "q1.q1_peaks": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Denali_National_Park_and_Preserve_AK2006-0377.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/73/Denali_National_Park_and_Preserve_AK2006-0377.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Denali National Park and Preserve AK2006-0377",
+      "author": "National Park Service Digital Image Archives",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Denali_National_Park_and_Preserve_AK2006-0377.jpg",
+      "crop": {
+        "left": 0,
+        "top": 0.17,
+        "width": 1,
+        "height": 0.6
+      },
+      "note": "SK-068 designer sửa theo tester vòng 2 (25/11). NPS (PD), Denali: dãy núi phủ tuyết, băng trắng dưới trời xanh trong, dưới là rừng thông và cây lá. Thay hoa shooting star mờ (tester vòng 2 lỗi 4). Cắt 5:2 bỏ đám mây nhỏ góc trên trái (bài 6 có lựa chọn \"mây\"). Mục giống hệt ở vong-tuan-hoan-cua-nuoc q1.q1_peaks. Nguồn 3072x2048. Câu tả ảnh thật: \"Snowy, icy mountain peaks above a green forest\" · \"Đỉnh núi phủ tuyết, băng trên rừng cây xanh\"."
+    },
+    "q1.q1_wetland": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sandhill_cranes_in_a_shallow_wetland_at_Sherburne_National_Wildlife_Refuge_(38413763761).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Sandhill_cranes_in_a_shallow_wetland_at_Sherburne_National_Wildlife_Refuge_%2838413763761%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Sandhill cranes in a shallow wetland at Sherburne National Wildlife Refuge (38413763761)",
+      "author": "USFWS Midwest Region from United States",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0,
+        "top": 0.38,
+        "width": 1,
+        "height": 0.6
+      },
+      "note": "SK-068 designer sửa theo tester vòng 2 (25/11). Cùng ảnh đàn sếu của explore_birds (USFWS Midwest, CC BY 2.0), cắt riêng 5:2 lấy dải nước có đàn chim. Bài 4 dùng ảnh này 3 chỗ (ô Học, q1, từ migrate). Nguồn 5760x3840. Câu tả ảnh thật: \"Many cranes standing in shallow wetland water\" · \"Rất nhiều sếu đứng trong nước nông của vùng ngập nước\"."
+    },
+    "q1.q1_dunes": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sand_Avalanche_and_Ripples_(39428290505).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Sand_Avalanche_and_Ripples_%2839428290505%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Sand Avalanche and Ripples (39428290505)",
+      "author": "Great Sand Dunes National Park and Preserve",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Sand_Avalanche_and_Ripples_(39428290505).jpg",
+      "crop": {
+        "left": 0.0,
+        "top": 0.35,
+        "width": 1.0,
+        "height": 0.3
+      },
+      "note": "SK-068 (designer 24/11): chép mục nuoc-doi-dang/the-ran-long-va-khi tray.tray_sand (luật ảnh 10: đã mở lại), cắt riêng 5:2 cho chỗ dùng này. Great Sand Dunes National Park and Preserve (NPS, PD): một dòng cát khô vừa trượt xuống sườn đồi cát thành hình quạt, gợn cát phía dưới; không người, dấu chân."
+    },
+    "q2": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:N%C3%A9nuphars_%26_roseaux_@_%C3%89tang_de_Crosagny_@_Albens_(50866215626).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/71/N%C3%A9nuphars_%26_roseaux_%40_%C3%89tang_de_Crosagny_%40_Albens_%2850866215626%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Nénuphars & roseaux @ Étang de Crosagny @ Albens (50866215626)",
+      "author": "Guilhem Vellut from Annecy, France",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "note": "SK-068 designer sửa theo tester vòng 2 (25/11). Guilhem Vellut (CC BY 2.0), ao Crosagny, Pháp: mặt ao phủ lá súng, vài hoa súng trắng, lau sậy và hàng cây ở bờ; không người, cầu, nhà. Thay Water lily pads ponds (nguồn 1000 px, có lá nong tằm). Để nguyên khung 4:3. vocab.pond dùng lại; bài 7 q3_pond cùng ảnh (khung 5:2). Nguồn 4864x3648. Câu tả ảnh thật: \"A pond covered in water lily leaves, with reeds\" · \"Ao phủ đầy lá súng, có lau sậy quanh bờ\"."
+    },
+    "q2.q2_waterfall": {
+      "same_as": "q3_waterfall",
+      "lesson": "nuoc-doi-dang/the-ran-long-va-khi"
+    },
+    "q2.q2_wetland": {
+      "same_as": "learn.explore.explore_sponge"
+    },
+    "q2.q2_volcano": {
+      "same_as": "explore_erupt",
+      "lesson": "be-mat-trai-dat/nui-lua"
+    },
+    "q3": {
+      "same_as": "vocab.marsh"
+    },
+    "q3.q3_crater": {
+      "same_as": "learn.explore.explore_hollow"
+    },
+    "q3.q3_oxbow": {
+      "same_as": "tray.tray_oxbow"
+    },
+    "q3.q3_bien_ho": {
+      "same_as": "tray.tray_bien_ho"
+    },
+    "q3.q3_baikal": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Olkhon_Island,_Capes,_cliffs_at_sunset,_Lake_Baikal,_Russia.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/47/Olkhon_Island%2C_Capes%2C_cliffs_at_sunset%2C_Lake_Baikal%2C_Russia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Olkhon Island, Capes, cliffs at sunset, Lake Baikal, Russia",
+      "author": "Vyacheslav Argenberg",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "note": "SK-068 (designer 24/11). Vyacheslav Argenberg (CC BY 4.0 qua template người dùng), đảo Olkhon, hồ Bai-can. Câu tả ảnh thật: \"Golden rocky cliffs beside a huge lake at sunset\" · \"Vách đá vàng bên một hồ rất lớn lúc hoàng hôn\"."
+    },
+    "q4": {
+      "own": {
+        "file": "content/images/own/song-ho-va-vong-tuan-hoan-nuoc/ho-dam-va-vung-ngap-nuoc.q4.jpg",
+        "method": "drawn"
+      },
+      "title": "A wide wetland with a stream flowing out",
+      "note": "SK-068 (designer 24/11). Giấy cắt style E, script design/illustrations/song-ho-va-vong-tuan-hoan-nuoc/render.mjs (cảnh ở scenes.mjs); không chữ, số, mũi tên, nét viền."
+    },
+    "q4.q4_pools": {
+      "own": {
+        "file": "content/images/own/song-ho-va-vong-tuan-hoan-nuoc/ho-dam-va-vung-ngap-nuoc.q4.q4_pools.jpg",
+        "method": "drawn"
+      },
+      "title": "Small pools left, a thin stream still flowing",
+      "note": "SK-068 (designer 24/11). Giấy cắt style E, script design/illustrations/song-ho-va-vong-tuan-hoan-nuoc/render.mjs (cảnh ở scenes.mjs); không chữ, số, mũi tên, nét viền."
+    },
+    "q4.q4_full": {
+      "own": {
+        "file": "content/images/own/song-ho-va-vong-tuan-hoan-nuoc/ho-dam-va-vung-ngap-nuoc.q4.q4_full.jpg",
+        "method": "drawn"
+      },
+      "title": "A wetland brimming with water under rain clouds",
+      "note": "SK-068 (designer 24/11). Giấy cắt style E, script design/illustrations/song-ho-va-vong-tuan-hoan-nuoc/render.mjs (cảnh ở scenes.mjs); không chữ, số, mũi tên, nét viền."
+    },
+    "q4.q4_lower": {
+      "own": {
+        "file": "content/images/own/song-ho-va-vong-tuan-hoan-nuoc/ho-dam-va-vung-ngap-nuoc.q4.q4_lower.jpg",
+        "method": "drawn"
+      },
+      "title": "Lower water, mud showing around the reeds",
+      "note": "SK-068 (designer 24/11). Giấy cắt style E, script design/illustrations/song-ho-va-vong-tuan-hoan-nuoc/render.mjs (cảnh ở scenes.mjs); không chữ, số, mũi tên, nét viền."
+    },
+    "q5": {
+      "same_as": "tray.tray_glacier_lake"
+    },
+    "q6": {
+      "same_as": "learn.explore.explore_recall"
+    },
+    "vocab.wetland": {
+      "same_as": "learn.explore.explore_sponge"
+    },
+    "vocab.pond": {
+      "same_as": "q2"
+    },
+    "vocab.migrate": {
+      "same_as": "learn.explore.explore_birds"
+    },
+    "vocab.marsh": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Cattail_marsh_at_north_end_of_Morse_Pond,_2025-11-08.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/04/Cattail_marsh_at_north_end_of_Morse_Pond%2C_2025-11-08.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Cattail marsh at north end of Morse Pond, 2025-11-08",
+      "author": "Peter Cooper Jr.",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "note": "SK-068 (designer 24/11). Peter Cooper Jr. (CC0), mùa thu. Lệch brief: chụp qua thân cây, lau đã ngả nâu. Câu tả ảnh thật: \"A marsh of brown reeds and cattails seen between trees\" · \"Đầm lau sậy, cỏ nến màu nâu nhìn qua hàng cây\"."
+    },
+    "reward.wetland_birds_card": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Group_of_Waterfowl_Flying_up_from_a_Prairie_Pond_Lake_Andes_Wetland_Management_District_South_Dakota_(52391325880).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Group_of_Waterfowl_Flying_up_from_a_Prairie_Pond_Lake_Andes_Wetland_Management_District_South_Dakota_%2852391325880%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Group of Waterfowl Flying up from a Prairie Pond Lake Andes Wetland Management District South Dakota (52391325880)",
+      "author": "USFWS Mountain Prairie",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Group_of_Waterfowl_Flying_up_from_a_Prairie_Pond_Lake_Andes_Wetland_Management_District_South_Dakota_(52391325880).jpg",
+      "note": "SK-068 (designer 24/11). USFWS Mountain-Prairie (PD), Lake Andes. Không thấy mặt nước phản chiếu như brief. Câu tả ảnh thật: \"A big flock of ducks taking off over a wetland\" · \"Đàn vịt trời lớn bay lên trên vùng ngập nước\"."
+    }
+  }
+}

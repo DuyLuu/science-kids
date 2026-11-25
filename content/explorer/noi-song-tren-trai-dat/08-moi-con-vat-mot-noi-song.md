@@ -130,8 +130,9 @@ feedback_false.vi: Lá sen nổi trên mặt nước ao.
 ## Học
 
 > Bốn ô, toàn hình dùng lại: ba kiểu nơi trên cạn (lạnh; nóng và khô; nóng và ướt) và nơi dưới nước. Mỗi ô một câu chính nói điều giúp con vật sống ở nơi đó (ý chính hai), ba ví dụ gọi lại con vật của bài 1 tới 7.
-> Chữ dạy trước cho Quiz: ví dụ hai ô "Cold" (hải mã, q1); ví dụ hai ô "Hot and wet" (con lười trên cây cao, q2); ví dụ hai ô "In the water" (rùa biển ở rạn san hô, q3); ví dụ một ô "Hot and dry" và ví dụ ba ô "In the water" (ít nước, nhiều nước, q4); ví dụ hai ô "Hot and dry" (tai to giúp cáo fennec mát, q5); ví dụ ba ô "Hot and dry" (bộ lông dày quá nóng ở sa mạc, q6).
+> Chữ dạy trước cho Quiz: xem dòng SK-070 ngay dưới (bản 25/11). Bản cũ (16/11, khi app còn đọc `examples`) dựa vào ví dụ của các ô; từ SK-070 app không đọc `examples` ở ô có `fact`, nên bản cũ không còn đúng và không dùng làm mẫu cho các lô sau.
 > Không con người, không bản đồ, không mùa, không cảnh săn mồi.
+> SK-070 (25/11, nháp AI): mỗi ô có thêm `fact` ("Bé có biết?"); ô có `fact` thì app không đọc `examples` nữa, nên dòng "Chữ dạy trước cho Quiz" ở trên đổi như sau. q1 (hải mã): ảnh hải mã trên băng, câu chính ô "Cold" (lớp mỡ), bài 1. q2 (con lười): câu chính ô "Hot and wet" (leo cây cao), bài 3. q3 (rùa biển ở rạn san hô): câu chính ô "In the water" (rùa biển bơi ở biển), ảnh rạn san hô của ô đó, `fact` ô "Coral reef" bài 5. q4 (ít nước, nhiều nước): câu chính ô "Sahara" bài 7 ("dry", từ SK-070), `fact` ô "In the water". q5 (tai to giúp mát): câu chính ô "Fennec fox" bài 7, ảnh. q6 (lông dày quá nóng ở sa mạc): `fact` ô "Hot and dry". Bảng hệ quả ở SK-070.
 
 ### explore
 id: 5e784ef4-4da0-4c1f-832e-849bb208aa79
@@ -147,6 +148,10 @@ label.vi: Nơi lạnh
 color: cham
 sentence.en: Thick fur, feathers and fat keep animals warm.
 sentence.vi: Lông dày, lông vũ dày và lớp mỡ dày giữ ấm cho con vật.
+fact.en: The Antarctic is colder than the Arctic.
+fact.vi: Nam Cực còn lạnh hơn cả Bắc Cực.
+> [CẦN KIỂM] Nam Cực lạnh hơn Bắc Cực (nói chung, không nêu số độ). Nguồn (đã mở 25/11): NASA Science for Kids, "Which pole is colder?", https://science.nasa.gov/kids/earth/which-pole-is-colder/ (trang nói Nam Cực lạnh hơn Bắc Cực rất nhiều) và Woods Hole Oceanographic Institution, Polar Discovery, "The Poles", https://polardiscovery.whoi.edu/poles/index.html (trang giải thích vì sao Nam Cực lạnh hơn Bắc Cực).
+> Ý này trước là ví dụ hai ô "Icy land" bài 2, nay bài 2 không còn đọc; bài tổng kết đặt hai vùng cực cạnh nhau nên nhắc ở đây.
 image.brief: Dùng lại hình `explore_ice` ở bài `noi-song-tren-trai-dat/bac-cuc`. Từ khoá tìm ảnh (EN): Arctic sea ice
 image.alt.en: Sea ice on a cold sea
 image.alt.vi: Băng nổi trên biển lạnh
@@ -165,6 +170,10 @@ label.vi: Nóng và khô
 color: vang_hoe
 sentence.en: Desert animals hide from the hot sun.
 sentence.vi: Con vật ở sa mạc trốn nắng nóng.
+fact.en: Here, thick fur feels like a winter coat.
+fact.vi: Ở sa mạc, bộ lông dày nóng như mặc áo khoác mùa đông.
+> [CẦN KIỂM] Bộ lông dày và lớp mỡ dày giữ nhiệt, nên con vật nơi lạnh (như gấu trắng) dễ bị quá nóng ở sa mạc nóng. Nguồn (đã mở 25/11): San Diego Zoo Wildlife Alliance, "Polar bear", https://animals.sandiegozoo.org/animals/polar-bear (trang nói gấu trắng được "làm ra" để giữ ấm ở nơi lạnh, có khi bị quá nóng ngay ở Bắc Cực; bộ lông dày hai lớp giữ ấm). **Nguồn đỡ một phần:** trang đỡ ý "lông dày giữ nhiệt, con vật lông dày dễ bị quá nóng"; ý "ở sa mạc, lông dày nóng như áo khoác mùa đông" là suy ra, không trang nào nói nguyên văn. Người duyệt chuyên môn xem.
+> `fact` mang ý của ví dụ ba ("too hot for thick, warm fur"), vì câu q6 (`animals_live_anywhere`) cần ý này (SK-070 B4). So với áo khoác mùa đông bé quen; không gọi tên gấu trắng để bé tự nối với ô "Cold".
 image.brief: Dùng lại hình `explore_sahara` ở bài `noi-song-tren-trai-dat/sa-mac`. Từ khoá tìm ảnh (EN): Sahara dunes
 image.alt.en: Big sand dunes in the Sahara
 image.alt.vi: Những đồi cát lớn ở Xa-ha-ra
@@ -184,6 +193,10 @@ label.vi: Nóng và ướt
 color: gi_dong
 sentence.en: Rainforest animals climb tall, leafy trees.
 sentence.vi: Con vật ở rừng mưa nhiệt đới leo lên những cây cao, rậm lá.
+fact.en: Rainforests have the most kinds of land animals.
+fact.vi: Rừng mưa có nhiều loài con vật trên cạn nhất.
+> [CẦN KIỂM] Rừng mưa nhiệt đới có nhiều loài động vật trên cạn hơn mọi kiểu nơi sống khác (hơn một nửa số loài trên cạn). Nguồn: Britannica, "tropical rainforest", https://www.britannica.com/science/tropical-rainforest và National Geographic Education, "Rain forest", https://education.nationalgeographic.org/resource/rain-forest/
+> VI viết "rừng mưa" vì câu chính cùng ô đã nói đủ "rừng mưa nhiệt đới" (bảng Tên gọi).
 image.brief: Dùng lại hình `explore_vietnam` ở bài `noi-song-tren-trai-dat/rung-mua-nhiet-doi`. Từ khoá tìm ảnh (EN): Cat Tien forest
 image.alt.en: Tall trees in a thick forest
 image.alt.vi: Cây cao trong khu rừng rậm
@@ -202,6 +215,10 @@ label.vi: Dưới nước
 color: nau_dat
 sentence.en: Fish, turtles and whales swim in the sea.
 sentence.vi: Cá, rùa biển và cá voi bơi dưới biển.
+fact.en: The sea covers most of the Earth.
+fact.vi: Biển bao phủ phần lớn Trái Đất.
+> [CẦN KIỂM] Đại dương phủ khoảng bảy mươi mốt phần trăm bề mặt Trái Đất. Nguồn: NOAA Ocean Service, "How much water is in the ocean?", https://oceanservice.noaa.gov/facts/oceanwater.html
+> `fact` thay ví dụ ba ("water as far as you can see") cho câu q4 (đại dương là nơi nhiều nước nhất) bằng một điều bé tò mò hơn (SK-070 B4).
 image.brief: Dùng lại hình `q4` ở bài `ho-hap/vi-sao-ta-phai-tho`. Từ khoá tìm ảnh (EN): coral reef underwater fish NOAA
 image.alt.en: A coral reef under the sea
 image.alt.vi: Rạn san hô dưới biển
@@ -211,7 +228,7 @@ examples.2.en: sea turtles rest on the reef
 examples.2.vi: rùa biển nghỉ trên rạn san hô
 examples.3.en: water as far as you can see
 examples.3.vi: nhìn đâu cũng thấy nước
-> Gom bài 5 (biển và đại dương). Ví dụ hai dạy trước câu q3; ví dụ ba chuẩn bị câu q4 ("nhiều nước nhất"). Câu chính nói "turtles" · "rùa biển" (không phải con rùa nước ngọt của chủ đề số một).
+> Gom bài 5 (biển và đại dương). Ví dụ hai dạy trước câu q3; ví dụ ba chuẩn bị câu q4 ("nhiều nước nhất"). Từ SK-070 (25/11) app không đọc hai ví dụ này: câu q3 dựa vào câu chính, ảnh rạn san hô và `fact` ô "Coral reef" bài 5; câu q4 dựa vào `fact` của ô này. Câu chính nói "turtles" · "rùa biển" (không phải con rùa nước ngọt của chủ đề số một).
 > Màu `nau_dat` cho ô này để ba ô kia giữ cùng màu với ba nhóm của kệ Chơi (lạnh `cham`, nóng và khô `vang_hoe`, nóng và ướt `gi_dong`); designer đổi được.
 > [CẦN KIỂM] Rùa biển xanh nghỉ ở rạn san hô (như bài 5).
 
@@ -368,7 +385,7 @@ explanation_correct.en: Yes! Thick fat keeps a walrus warm.
 explanation_correct.vi: Đúng rồi! Lớp mỡ dày giữ ấm cho hải mã.
 explanation_wrong.en: The answer is the walrus. It rests on ice.
 explanation_wrong.vi: Đáp án là con hải mã. Hải mã nằm nghỉ trên băng.
-> DOK 1: nhớ lại ô "Cold" (ví dụ hai). Ba con của ba kiểu nơi khác nhau (lạnh, nóng và khô, nóng và ướt), khác hẳn bằng mắt; cả ba bé đã gặp ở bài 1, 3, 7 và ở w1 hôm nay.
+> DOK 1: nhớ lại ô "Cold" (câu chính: lớp mỡ giữ ấm; ảnh băng) và ô "Walrus" bài 1 (ảnh hải mã trên băng, câu chính "Thick fat keeps the walrus warm."). Từ SK-070 (25/11) app không đọc ví dụ hai ô "Cold" ("walruses and seals rest on the ice") nữa. Ba con của ba kiểu nơi khác nhau (lạnh, nóng và khô, nóng và ướt), khác hẳn bằng mắt; cả ba bé đã gặp ở bài 1, 3, 7 và ở w1 hôm nay.
 > Gợi ý trỏ tới điều giúp con vật sống ở nơi lạnh (lớp mỡ, nước lạnh giá), không gọi tên đáp án.
 
 #### option q1_camel
@@ -418,7 +435,7 @@ explanation_wrong.en: This is true. It hangs high on a branch.
 explanation_wrong.vi: Câu này đúng. Con lười treo mình trên cành cao.
 feedback_false.en: Sloths sleep and eat up in the trees.
 feedback_false.vi: Con lười ngủ và ăn ngay trên cây.
-> DOK 1: nhớ lại ô "Hot and wet" (ví dụ hai) và bài 3. Hình là con lười treo trên cành (đúng vật được nói tới). Giải thích khi đúng thêm một ý của ý chính hai (bộ phận cơ thể giúp con vật sống ở nơi đó).
+> DOK 1: nhớ lại ô "Hot and wet" (câu chính: con vật leo cây cao, nhiều lá) và ô "Up in the trees" bài 3 (câu chính "A sloth lives high in the trees."). Từ SK-070 (25/11) app không đọc ví dụ hai ô "Hot and wet" nữa. Hình là con lười treo trên cành (đúng vật được nói tới). Giải thích khi đúng thêm một ý của ý chính hai (bộ phận cơ thể giúp con vật sống ở nơi đó).
 > `prompt.vi` sửa 16/11 (tester n4): viết đủ "rừng mưa nhiệt đới" vì là lần nhắc đầu trên màn.
 > [CẦN KIỂM] Con lười có móng dài, cong để bám cành; con lười ngủ và ăn trên cây.
 
@@ -438,7 +455,7 @@ explanation_correct.en: Yes! The reef is warm and full of fish.
 explanation_correct.vi: Đúng rồi! Rạn san hô ấm và có rất nhiều cá.
 explanation_wrong.en: The answer is the coral reef. Sea turtles rest there.
 explanation_wrong.vi: Đáp án là rạn san hô. Rùa biển nghỉ ở đó.
-> DOK 1: nhớ lại ô "In the water" (ví dụ hai) và bài 5. Ba cảnh khác nhau rõ bằng mắt (cát, nước có san hô, băng); cả ba là cảnh bé đã gặp, đáp án không là ảnh lạ duy nhất.
+> DOK 1: nhớ lại ô "In the water" (câu chính "Fish, turtles and whales swim in the sea.", ảnh rạn san hô) và bài 5 (`fact` ô "Coral reef": "Sea turtles sleep underwater on the reef."). Từ SK-070 (25/11) app không đọc ví dụ hai ô "In the water" nữa. Ba cảnh khác nhau rõ bằng mắt (cát, nước có san hô, băng); cả ba là cảnh bé đã gặp, đáp án không là ảnh lạ duy nhất.
 > `alt` của rạn san hô và của băng biển đều có chữ "sea" · "biển", nên chữ "sea turtle" của câu hỏi không chỉ về một lựa chọn.
 > [CẦN KIỂM] Rùa biển xanh sống ở vùng biển ấm, nghỉ ở rạn san hô.
 
@@ -487,7 +504,7 @@ explanation_correct.en: Yes! Dry sand, wet mud, then the ocean.
 explanation_correct.vi: Đúng rồi! Cát khô, rồi bùn ướt, rồi tới đại dương.
 explanation_wrong.en: The order is desert, swamp, then ocean.
 explanation_wrong.vi: Thứ tự là sa mạc, đầm lầy, rồi đại dương.
-> DOK 2: so sánh ba nơi sống theo lượng nước. Mỗi cảnh bé đã gặp làm ô Học hay câu hỏi ở bài 4, 5, 7; "ít nước", "nhiều nước" dạy ở ví dụ ô "Hot and dry" và ô "In the water". Đúng một thứ tự đúng.
+> DOK 2: so sánh ba nơi sống theo lượng nước. Mỗi cảnh bé đã gặp làm ô Học hay câu hỏi ở bài 4, 5, 7; "ít nước" dạy ở câu chính ô "Sahara" bài 7 ("dry", từ SK-070), "nhiều nước" ở `fact` ô "In the water" ("The sea covers most of the Earth."); trước SK-070 là ví dụ của hai ô này, nay app không đọc. Đúng một thứ tự đúng.
 > Gợi ý chỉ nhắc một đầu dải (sa mạc Xa-ha-ra rất khô, bé học ở bài 7), như câu q4 bài 5; đầm lầy và đại dương bé tự so. Sửa 16/11 (tester N2): gợi ý cũ "Think where a camel and a whale live." gọi tên cả hai đầu dải, nên lộ luôn thứ tự ba thẻ (`hint` hiện trước khi bé trả lời, SK-047). Nếu ảnh `explore_sahara` không chụp ở Xa-ha-ra (dòng ghi chú ở ô "Hot and dry"), gợi ý đổi thành "Remember how dry a desert is." · "Em nhớ sa mạc khô thế nào nhé.". Không đọc các thẻ theo thứ tự. Thẻ trong file không theo thứ tự đúng.
 > Khác câu q4 của *Sinh vật sống ở đâu?* bài năm (đồi cát, rừng râm mát, cái ao) và câu q4 bài 7 (sa mạc, đồng cỏ xavan, rừng mưa): ba nơi khác, có nơi toàn là nước.
 
@@ -529,7 +546,7 @@ explanation_correct.en: Yes! Fennec foxes also sleep in holes all day.
 explanation_correct.vi: Đúng rồi! Cáo fennec còn ngủ trong hang suốt ban ngày.
 explanation_wrong.en: The answer is the fennec fox. Big ears help it stay cool.
 explanation_wrong.vi: Đáp án là cáo fennec. Đôi tai to giúp cáo fennec mát.
-> DOK 2: so sánh một bộ phận nhìn thấy (tai) của ba con vật và nối với nơi nóng (ý chính hai). Chữ "tai to giúp mát" đã dạy ở câu chính ô "Fennec fox" bài 7 và ví dụ hai ô "Hot and dry" hôm nay.
+> DOK 2: so sánh một bộ phận nhìn thấy (tai) của ba con vật và nối với nơi nóng (ý chính hai). Chữ "tai to giúp mát" đã dạy ở câu chính ô "Fennec fox" bài 7 ("Big ears help a fennec fox stay cool."). Ví dụ hai ô "Hot and dry" hôm nay từ SK-070 (25/11) không còn được đọc; gợi ý trỏ vào cỡ tai trong ảnh.
 > Hai con cáo trong một câu: khác rõ bằng mắt (màu lông, cỡ tai, nền cát và nền tuyết) và câu hỏi hỏi đúng điều nhìn thấy (luật Explorer số bảy), như câu q5 bài 7. Hải cẩu không có vành tai to, khác hẳn hai con kia.
 > `alt` cáo fennec không có chữ "ears" (bảng `_topic.md`).
 > `explanation_correct.en` sửa 16/11 (tester n1): bản trước mở đầu "It" không có chủ ngữ, VI gọi tên cáo fennec; nay EN cũng gọi tên (tám từ sau "Yes!"), VI giữ nguyên.
@@ -583,7 +600,7 @@ explanation_wrong.en: This is false. Deserts are too hot for polar bears.
 explanation_wrong.vi: Câu này sai. Sa mạc quá nóng với gấu trắng.
 feedback_true.en: A desert is very hot and dry.
 feedback_true.vi: Sa mạc rất nóng và rất khô.
-> Câu misconception (`animals_live_anywhere`), bằng hình, DOK 2: bé còn nghĩ "con vật nào cũng sống được ở bất cứ đâu" sẽ chạm gật đầu. Bé áp ý chính hai (bộ lông dày, lớp mỡ dày giữ ấm ở nơi lạnh) vào một nơi khác hẳn (ví dụ ba ô "Hot and dry"). Câu chỉ kiểm một việc: gấu trắng có sống được ở sa mạc không.
+> Câu misconception (`animals_live_anywhere`), bằng hình, DOK 2: bé còn nghĩ "con vật nào cũng sống được ở bất cứ đâu" sẽ chạm gật đầu. Bé áp ý chính hai (bộ lông dày, lớp mỡ dày giữ ấm ở nơi lạnh) vào một nơi khác hẳn (`fact` ô "Hot and dry" từ SK-070, trước là ví dụ ba). Câu chỉ kiểm một việc: gấu trắng có sống được ở sa mạc không.
 > Hình là gấu trắng một mình trên băng (đúng vật được nói tới), không có ảnh sa mạc, không làm bằng chứng cho phía nào. Gợi ý trỏ tới bộ lông dày, không nói thẳng "quá nóng"; phản hồi nói về sa mạc, không lặp gợi ý.
 > `explanation_correct` đứng một mình được cho thẻ "Ý sai → Ý đúng" ở bước Tổng kết: "A polar bear could live in a desert." → "A polar bear needs a cold, icy place.".
 > [CẦN KIỂM] Gấu trắng không sống được ở sa mạc nóng: bộ lông dày và lớp mỡ dày giữ nhiệt nên gấu dễ bị quá nóng.

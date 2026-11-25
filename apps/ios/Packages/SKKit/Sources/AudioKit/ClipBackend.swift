@@ -10,6 +10,15 @@ public protocol ClipBackend: AnyObject {
     func stop()
     /// Players sounding now (0 or 1 by design).
     var playingCount: Int { get }
+    /// How long the clip `data` lasts, if the backend can tell without playing it (SK-070).
+    func duration(of data: Data) -> TimeInterval?
+    /// How far the clip sounding is, 0…1, if the backend can tell (SK-070).
+    var currentProgress: Double? { get }
+}
+
+extension ClipBackend {
+    public func duration(of data: Data) -> TimeInterval? { nil }
+    public var currentProgress: Double? { nil }
 }
 
 public enum ClipBackendError: Error, Equatable, Sendable {
@@ -46,6 +55,16 @@ public final class AVClipBackend: NSObject, ClipBackend {
 
     public var playingCount: Int {
         slots.players.filter(\.isPlaying).count
+    }
+
+    public var currentProgress: Double? {
+        guard let player = slots.players.first(where: \.isPlaying), player.duration > 0 else { return nil }
+        return min(max(player.currentTime / player.duration, 0), 1)
+    }
+
+    public func duration(of data: Data) -> TimeInterval? {
+        guard let player = try? AVAudioPlayer(data: data, fileTypeHint: AVFileType.m4a.rawValue), player.duration > 0 else { return nil }
+        return player.duration
     }
 
     fileprivate func ended(_ player: AVAudioPlayer) {

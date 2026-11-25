@@ -46,6 +46,15 @@ import Testing
         #expect(LaunchOptions(arguments: ["app"]).openLesson == nil)
     }
 
+    /// SK-070: `-SKLearnGateOff YES` lets UI tests run through Học without waiting for the voice;
+    /// the test host keeps the gate.
+    @Test func learnGateOff() {
+        #expect(LaunchOptions(arguments: ["app", "-SKLearnGateOff", "YES"]).learnGateOff)
+        #expect(!LaunchOptions(arguments: ["app", "-SKLearnGateOff", "NO"]).learnGateOff)
+        #expect(!LaunchOptions(arguments: ["app"]).learnGateOff)
+        #expect(!LaunchOptions.current.learnGateOff)
+    }
+
     /// SK-047 (tester 16/11): `-SKTestProfile YES` or a language mode saves a test profile when
     /// there is none, so a UI test on a fresh install skips Welcome.
     @Test func testProfile() {

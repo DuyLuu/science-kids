@@ -25,7 +25,7 @@ final class IPadLayoutUITests: XCTestCase {
         let app = XCUIApplication()
         app.launchArguments = [
             "-AppleLanguages", "(vi)", "-AppleLocale", "vi_VN", "-SKResetProfile", "YES", "-SKReduceMotion", "YES", "-SKSyncOff", "YES",
-        ] + PlayDrag.noHint
+        ] + PlayDrag.noHint + LearnGate.off
         app.launch()
         return app
     }

@@ -1,0 +1,344 @@
+{
+  "note": "SK-068 (designer 24/11). Discoverer #10 Sông, hồ và vòng tuần hoàn nước. Ảnh chỉ CC0, Public domain, CC BY (ghi công), đã mở trang gốc (wikitext, extmetadata), credit qua hàm của content-cli. Hình giấy cắt style E ở content/images/own/song-ho-va-vong-tuan-hoan-nuoc/ (script design/illustrations/song-ho-va-vong-tuan-hoan-nuoc/render.mjs). Ảnh mượn chủ đề khác đã mở lại (luật ảnh 10); tray_pond (be-mat-trai-dat) và explore_fish (ca-va-luong-cu) có lỗi nên thay bằng mục riêng ở đây.",
+  "images": {
+    "w1": {
+      "same_as": "explore_sponge",
+      "lesson": "song-ho-va-vong-tuan-hoan-nuoc/ho-dam-va-vung-ngap-nuoc"
+    },
+    "w2": {
+      "same_as": "q5",
+      "lesson": "nuoc-doi-dang/khong-khi-o-quanh-ta"
+    },
+    "w3": {
+      "same_as": "tray_sandstone",
+      "lesson": "da-va-dat/nhin-ky-cac-loai-da"
+    },
+    "learn.explore.explore_recall": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sand_and_weeds_for_use_as_texture.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/10/Sand_and_weeds_for_use_as_texture.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Sand and weeds for use as texture",
+      "author": "Titus Tscharntke",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Sand_and_weeds_for_use_as_texture.jpg",
+      "crop": {
+        "left": 0,
+        "top": 0,
+        "width": 0.75,
+        "height": 1
+      },
+      "note": "SK-068 designer sửa theo tester vòng 2 (25/11). Titus Tscharntke (PD), mặt đất cát hạt to nhìn gần, vài sỏi nhỏ, vài cây non. Thay Sandy soil surface (800×460, ô Học; luật 1). Cắt vuông. q3_sand cắt riêng 4:5. Nguồn 2560x1920. Câu tả ảnh thật: \"Sandy ground with big grains and tiny green plants\" · \"Mặt đất cát hạt to, có vài cây non nhỏ\"."
+    },
+    "learn.explore.explore_soak": {
+      "own": {
+        "file": "content/images/own/song-ho-va-vong-tuan-hoan-nuoc/nuoc-ngam.learn.explore.explore_soak.jpg",
+        "method": "drawn"
+      },
+      "title": "A cut-away hill, with rain soaking into the soil",
+      "note": "SK-068 (designer 24/11). Giấy cắt style E, script design/illustrations/song-ho-va-vong-tuan-hoan-nuoc/render.mjs (cảnh ở scenes.mjs); không chữ, số, mũi tên, nét viền."
+    },
+    "learn.explore.explore_groundwater": {
+      "own": {
+        "file": "content/images/own/song-ho-va-vong-tuan-hoan-nuoc/nuoc-ngam.learn.explore.explore_groundwater.jpg",
+        "method": "drawn"
+      },
+      "title": "Water filling the gaps between grains of sand",
+      "note": "SK-068 (designer 24/11). Giấy cắt style E, script design/illustrations/song-ho-va-vong-tuan-hoan-nuoc/render.mjs (cảnh ở scenes.mjs); không chữ, số, mũi tên, nét viền."
+    },
+    "learn.explore.explore_spring": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Blautopf_in_Blaubeuren_(4).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Blautopf_in_Blaubeuren_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Blautopf in Blaubeuren (4)",
+      "author": "Immanuel Giel",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0.0,
+        "top": 0.12,
+        "width": 0.85,
+        "height": 0.88
+      },
+      "note": "SK-068 (designer 24/11). Immanuel Giel (CC0), Blautopf, nguồn sông Blau, Đức. Cắt bỏ mái nhà, lan can góc trên phải. Lệch brief: không thấy khe đá, nước ló ra; là hồ mạch. Chưa chắc đúng khoa học ở mắt bé: tester xem. Câu tả ảnh thật: \"A clear blue pool where spring water rises from deep underground\" · \"Hồ nước xanh biếc nơi nước mạch từ sâu dưới đất trồi lên\"."
+    },
+    "learn.explore.explore_oasis": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Oasis_in_Libya.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Oasis_in_Libya.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Oasis in Libya",
+      "author": "Sfivat",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Oasis_in_Libya.jpg",
+      "note": "SK-068 (designer 24/11). Sfivat (PD, tự phát hành), Um el Ma, Xa-ha-ra, Li-bi. Câu tả ảnh thật: \"A pool with palm trees and reeds below tall sand dunes\" · \"Hồ nước có cây cọ, lau sậy dưới đồi cát cao\"."
+    },
+    "tray.tray_seep": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Lost_Maples_Spring_2022.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Lost_Maples_Spring_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Lost Maples Spring 2022",
+      "author": "Larry D. Moore",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "crop": {
+        "left": 0.3,
+        "top": 0,
+        "width": 0.5625,
+        "height": 1
+      },
+      "note": "SK-068 designer sửa theo tester vòng 2 (25/11). Larry D. Moore (CC BY 4.0), mạch nước Lost Maples, Texas: nước rỉ ra dưới gờ đá vôi có dương xỉ, chảy thành dòng mảnh xuống vũng nước trong; không ống, máng, người. Thay Cave Spring mượn bài 1 (tester vòng 2: không thấy nước). Cắt vuông. q2_groundwater dùng lại. Nguồn 3556x2000. Câu tả ảnh thật: \"Spring water trickling from under a rock into a pool\" · \"Nước mạch rỉ ra dưới tảng đá, chảy vào vũng nước\"."
+    },
+    "tray.tray_puddle": {
+      "same_as": "tray_puddle",
+      "lesson": "da-va-dat/duoi-lop-dat-la-gi"
+    },
+    "tray.tray_oasis": {
+      "same_as": "learn.explore.explore_oasis"
+    },
+    "tray.tray_spring_pool": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Blautopf_in_Blaubeuren_(3).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Blautopf_in_Blaubeuren_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Blautopf in Blaubeuren (3)",
+      "author": "Immanuel Giel",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "note": "SK-068 (designer 24/11). Immanuel Giel (CC0), Blautopf, góc khác. Lệch brief: không thấy đáy cát gợn. Câu tả ảnh thật: \"A clear blue spring pool seen between tree trunks\" · \"Hồ mạch nước xanh biếc nhìn qua các thân cây\"."
+    },
+    "tray.tray_rain": {
+      "same_as": "q2.q2_rain",
+      "lesson": "nuoc-doi-dang/nong-len-lanh-di"
+    },
+    "tray.tray_oasis2": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:49_Palms_Oasis_(53732413071).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/49_Palms_Oasis_%2853732413071%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "49 Palms Oasis (53732413071)",
+      "author": "Joshua Tree National Park",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:49_Palms_Oasis_(53732413071).jpg",
+      "note": "SK-068 (designer 24/11). NPS Joshua Tree (PD), ốc đảo 49 Palms, Mỹ. Lệch brief: không thấy vũng nước (nước mạch nằm dưới tán cọ), không phải sa mạc cát, chụp ngang tầm. Câu tả ảnh thật: \"A grove of green palm trees among dry, rocky desert hills\" · \"Một khóm cọ xanh giữa đồi đá khô sa mạc\"."
+    },
+    "q1": {
+      "same_as": "explore_around",
+      "lesson": "nuoc-doi-dang/the-ran-long-va-khi"
+    },
+    "q1.q1_waterfall": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Whirinaki_Forest_Iconic_Waterfall.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Whirinaki_Forest_Iconic_Waterfall.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Whirinaki Forest Iconic Waterfall",
+      "author": "Graeme Churchard",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.0,
+        "top": 0.275,
+        "width": 1.0,
+        "height": 0.2999
+      },
+      "note": "SK-068 (designer 24/11): chép mục nuoc-doi-dang/the-ran-long-va-khi q3.q3_waterfall (luật ảnh 10: đã mở lại), cắt riêng 5:2 cho chỗ dùng này. Graeme Churchard (CC BY 2.0), rừng Whirinaki (Niu Di-lân): thác nước trắng đổ xuống vách đá giữa rừng dương xỉ; không người, cầu, biển báo."
+    },
+    "q1.q1_spring": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:NiagaraSpringsIdaho.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/85/NiagaraSpringsIdaho.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "NiagaraSpringsIdaho",
+      "author": "Samoht27",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0.08,
+        "top": 0.26,
+        "width": 0.9,
+        "height": 0.64
+      },
+      "note": "SK-068 designer sửa theo tester vòng 2 (25/11). Cùng ảnh Niagara Springs (Samoht27, CC0) với bài 1 tray_spring: nước ngầm tự tuôn ra giữa sườn dốc phủ rêu, không có sông phía trên. Thay Blautopf (tester vòng 2: trông như cái ao, không thấy nước trồi). Cắt riêng 5:2. Nguồn 4000x2250. Câu tả ảnh thật: \"Spring water gushing out of a mossy hillside\" · \"Nước mạch tuôn ra từ sườn đồi phủ rêu\"."
+    },
+    "q1.q1_puddle": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Puddle_on_the_track_...Portugal_(33302067164).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/07/Puddle_on_the_track_...Portugal_%2833302067164%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Puddle on the track ...Portugal (33302067164)",
+      "author": "peterichman from York, Yorkshire",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.288,
+        "top": 0.3502,
+        "width": 0.664,
+        "height": 0.3995
+      },
+      "note": "SK-068 (designer 24/11): chép mục da-va-dat/duoi-lop-dat-la-gi tray.tray_puddle (luật ảnh 10: đã mở lại), cắt riêng 5:2 cho chỗ dùng này. Designer (agent) 22/11: vũng nước mưa trên đường đất phẳng giữa đồng (Bồ Đào Nha), chụp chéo; không người, không xe. Cắt vuông quanh vũng nước."
+    },
+    "q2": {
+      "same_as": "q2.q2_rain",
+      "lesson": "nuoc-doi-dang/nong-len-lanh-di"
+    },
+    "q2.q2_sea_water": {
+      "same_as": "tray_deep_ocean",
+      "lesson": "da-va-dat/vo-trai-dat"
+    },
+    "q2.q2_groundwater": {
+      "same_as": "tray.tray_seep"
+    },
+    "q2.q2_river_water": {
+      "same_as": "explore_water",
+      "lesson": "be-mat-trai-dat/dat-va-nuoc-tren-trai-dat"
+    },
+    "q3": {
+      "same_as": "explore_sponge",
+      "lesson": "song-ho-va-vong-tuan-hoan-nuoc/ho-dam-va-vung-ngap-nuoc"
+    },
+    "q3.q3_sand": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sand_and_weeds_for_use_as_texture.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/10/Sand_and_weeds_for_use_as_texture.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Sand and weeds for use as texture",
+      "author": "Titus Tscharntke",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Sand_and_weeds_for_use_as_texture.jpg",
+      "crop": {
+        "left": 0.2,
+        "top": 0,
+        "width": 0.6,
+        "height": 1
+      },
+      "note": "SK-068 designer sửa theo tester vòng 2 (25/11). Titus Tscharntke (PD), mặt đất cát hạt to nhìn gần, vài sỏi nhỏ, vài cây non. Thay Sandy soil surface (800×460, ô Học; luật 1). Cắt riêng 4:5. Bốn lựa chọn q3 nay cùng kiểu cận cảnh mặt đất, mặt đá (tester vòng 2). Nguồn 2560x1920. Câu tả ảnh thật: \"Sandy ground with big grains and tiny green plants\" · \"Mặt đất cát hạt to, có vài cây non nhỏ\"."
+    },
+    "q3.q3_clay": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Natural_Texture_in_Mud_(f4420e90-b757-4b6a-afdb-71398a608c3f).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Natural_Texture_in_Mud_%28f4420e90-b757-4b6a-afdb-71398a608c3f%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Natural Texture in Mud",
+      "author": "Andrew Cattoir (Lake Mead National Recreation Area)",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Natural_Texture_in_Mud_(f4420e90-b757-4b6a-afdb-71398a608c3f).jpg",
+      "crop": {
+        "left": 0.1,
+        "top": 0.3,
+        "width": 0.82,
+        "height": 0.683
+      },
+      "note": "SK-068 designer sửa theo tester vòng 2 (25/11, lượt hai theo content-editor): Andrew Cattoir / Lake Mead NRA (PD), mặt bùn sét ướt, mịn, bóng, gợn sóng mềm, nhìn gần; không nứt mảng, không rác, người, vật nhân tạo. Thay Mud Cracks Close Up (vết nứt rộng dễ làm bé hiểu \"khe rộng = thấm nhanh\", trùng ý đất nứt của w2). Cắt 4:5, bỏ góc trên phải có nền tối. Nguồn 3648x5472. Câu tả ảnh thật: \"Smooth, wet, shiny clay mud seen up close\" · \"Bùn đất sét ướt, mịn, bóng nhìn gần\"."
+    },
+    "q3.q3_pebbles": {
+      "same_as": "explore_solid",
+      "lesson": "nuoc-doi-dang/the-ran-long-va-khi"
+    },
+    "q3.q3_granite": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Vernal_Pools_Enchanted_Rock_SNA_Texas_2023.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Vernal_Pools_Enchanted_Rock_SNA_Texas_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Vernal Pools Enchanted Rock SNA Texas 2023",
+      "author": "Larry D. Moore",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "crop": {
+        "left": 0.22,
+        "top": 0,
+        "width": 0.5068,
+        "height": 0.95
+      },
+      "note": "SK-068 designer sửa theo tester vòng 2 (25/11). Larry D. Moore (CC BY 4.0), Enchanted Rock, Texas: mặt đá hoa cương hồng liền khối có nhiều hõm đọng nước mưa, nhìn gần, không trời, cây. Thay Panholes granite Corsica (tester vòng 2 lỗi 7: búa địa chất). Cắt 4:5, bỏ góc dưới phải có mảng tối. Nguồn 2999x2000. Câu tả ảnh thật: \"Rainwater lying in hollows on pink granite rock\" · \"Nước mưa đọng trong các hõm trên mặt đá hoa cương hồng\"."
+    },
+    "q4": {
+      "own": {
+        "file": "content/images/own/song-ho-va-vong-tuan-hoan-nuoc/nuoc-ngam.q4.jpg",
+        "method": "drawn"
+      },
+      "title": "A cut-away hill with a stream at its foot",
+      "note": "SK-068 (designer 24/11). Giấy cắt style E, script design/illustrations/song-ho-va-vong-tuan-hoan-nuoc/render.mjs (cảnh ở scenes.mjs); không chữ, số, mũi tên, nét viền."
+    },
+    "q4.q4_spring": {
+      "own": {
+        "file": "content/images/own/song-ho-va-vong-tuan-hoan-nuoc/nuoc-ngam.q4.q4_spring.jpg",
+        "method": "drawn"
+      },
+      "title": "Water flowing out at the foot of the hill",
+      "note": "SK-068 (designer 24/11). Giấy cắt style E, script design/illustrations/song-ho-va-vong-tuan-hoan-nuoc/render.mjs (cảnh ở scenes.mjs); không chữ, số, mũi tên, nét viền."
+    },
+    "q4.q4_soak": {
+      "own": {
+        "file": "content/images/own/song-ho-va-vong-tuan-hoan-nuoc/nuoc-ngam.q4.q4_soak.jpg",
+        "method": "drawn"
+      },
+      "title": "Water in the dark top soil",
+      "note": "SK-068 (designer 24/11). Giấy cắt style E, script design/illustrations/song-ho-va-vong-tuan-hoan-nuoc/render.mjs (cảnh ở scenes.mjs); không chữ, số, mũi tên, nét viền."
+    },
+    "q4.q4_rain": {
+      "own": {
+        "file": "content/images/own/song-ho-va-vong-tuan-hoan-nuoc/nuoc-ngam.q4.q4_rain.jpg",
+        "method": "drawn"
+      },
+      "title": "Rain falling on a grassy hilltop",
+      "note": "SK-068 (designer 24/11). Giấy cắt style E, script design/illustrations/song-ho-va-vong-tuan-hoan-nuoc/render.mjs (cảnh ở scenes.mjs); không chữ, số, mũi tên, nét viền."
+    },
+    "q4.q4_deep": {
+      "own": {
+        "file": "content/images/own/song-ho-va-vong-tuan-hoan-nuoc/nuoc-ngam.q4.q4_deep.jpg",
+        "method": "drawn"
+      },
+      "title": "Water deep in the sand layer",
+      "note": "SK-068 (designer 24/11). Giấy cắt style E, script design/illustrations/song-ho-va-vong-tuan-hoan-nuoc/render.mjs (cảnh ở scenes.mjs); không chữ, số, mũi tên, nét viền."
+    },
+    "q5": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Big_Bend_Campground_-_Lower_Crooked_(42601237342).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Big_Bend_Campground_-_Lower_Crooked_%2842601237342%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Big Bend Campground - Lower Crooked (42601237342)",
+      "author": "BLM Oregon & Washington",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Big_Bend_Campground_-_Lower_Crooked_(42601237342).jpg",
+      "note": "SK-068 (designer 24/11). BLM Oregon & Washington (PD), sông Lower Crooked. Lệch brief: sông chứ không suối nhỏ; đồi có thông, không toàn cỏ vàng. Câu tả ảnh thật: \"A river between dry grass and pine-covered hills\" · \"Dòng sông giữa bờ cỏ khô và đồi thông\"."
+    },
+    "q6": {
+      "same_as": "learn.explore.explore_oasis"
+    },
+    "vocab.groundwater": {
+      "own": {
+        "file": "content/images/own/song-ho-va-vong-tuan-hoan-nuoc/nuoc-ngam.vocab.groundwater.jpg",
+        "method": "drawn"
+      },
+      "title": "Water filling the gaps between grains of sand",
+      "note": "SK-068 (designer 24/11). Giấy cắt style E, script design/illustrations/song-ho-va-vong-tuan-hoan-nuoc/render.mjs (cảnh ở scenes.mjs); không chữ, số, mũi tên, nét viền. Bản 4:3 riêng cho thẻ từ."
+    },
+    "vocab.soak": {
+      "own": {
+        "file": "content/images/own/song-ho-va-vong-tuan-hoan-nuoc/nuoc-ngam.vocab.soak.jpg",
+        "method": "drawn"
+      },
+      "title": "A cut-away hill, with rain soaking into the soil",
+      "note": "SK-068 (designer 24/11). Giấy cắt style E, script design/illustrations/song-ho-va-vong-tuan-hoan-nuoc/render.mjs (cảnh ở scenes.mjs); không chữ, số, mũi tên, nét viền. Bản 4:3 riêng cho thẻ từ."
+    },
+    "vocab.spring": {
+      "own": {
+        "file": "content/images/own/song-ho-va-vong-tuan-hoan-nuoc/nuoc-ngam.vocab.spring.jpg",
+        "method": "drawn"
+      },
+      "title": "A cut-away hill, with water flowing out at its foot",
+      "note": "SK-068 designer sửa theo tester vòng 2 (25/11). Thay ảnh Cave Spring (tester vòng 2: thẻ từ mạch nước mà không thấy nước). Khung 4:3 phóng to chân sườn đồi của hình gốc lát cắt (explore_soak): lớp cát ngấm nước gặp sườn dốc, nước chảy ra thành suối nhỏ. Bài 1 vocab.spring dùng lại. Câu tả ảnh thật: \"A cut-away hill, with water flowing out at its foot\" · \"Sườn đồi cắt ngang, nước chảy ra ở chân đồi\". Giấy cắt style E, script design/illustrations/song-ho-va-vong-tuan-hoan-nuoc/render.mjs (cảnh ở scenes.mjs); không chữ, số, mũi tên, nét viền."
+    },
+    "vocab.oasis": {
+      "same_as": "reward.oasis_card",
+      "note": "SK-068 designer sửa theo tester vòng 2 (25/11): thẻ từ oasis dùng ảnh hồ Gaberoun (thấy nước) thay khóm cọ 49 Palms (không thấy nước); 49 Palms chỉ còn ở kệ."
+    },
+    "vocab.well": {
+      "own": {
+        "file": "content/images/own/song-ho-va-vong-tuan-hoan-nuoc/nuoc-ngam.vocab.well.jpg",
+        "method": "drawn"
+      },
+      "title": "Looking down an old stone well to the water",
+      "note": "SK-068 (designer 24/11). Giấy cắt style E, script design/illustrations/song-ho-va-vong-tuan-hoan-nuoc/render.mjs (cảnh ở scenes.mjs); không chữ, số, mũi tên, nét viền. Bản 4:3 riêng cho thẻ từ."
+    },
+    "reward.oasis_card": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Lake_Gaberoun_(5282881127).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/07/Lake_Gaberoun_%285282881127%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Lake Gaberoun (5282881127)",
+      "author": "David Stanley from Nanaimo, Canada",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "note": "SK-068 (designer 24/11). David Stanley (CC BY 2.0), hồ Gaberoun, Li-bi. Lệch brief: không thấy hàng cọ soi bóng rõ. Ảnh hồ Mandara (CC BY 2.0) bị loại vì trang không ghi tác giả. Câu tả ảnh thật: \"A desert lake with palm trees and a tall sand dune behind\" · \"Hồ giữa sa mạc có cây cọ, đồi cát cao phía sau\"."
+    }
+  }
+}

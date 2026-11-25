@@ -1,6 +1,6 @@
 # SK-066 · Soạn Discoverer #8 *Đại dương* (Oceans, 8 bài); kèm dọn nhỏ sau SK-065 và năm luật hình vào `TEMPLATE.md`
 
-Trạng thái: review · Ngày: 2026-11-23 (PM nghiệm thu 24/11) · Phụ trách: content-editor (`_topic.md`, 8 bài, F1–F3, G) · designer (ảnh, hình giấy cắt) · phiên chính (danh mục, chạy lệnh `content-cli`, chạy thử) · ios-dev (test đếm, khoá bộ thẻ mới) · Tester: tester
+Trạng thái: done (Duy commit cceed3a, 24/11. Trước đó PM nghiệm thu 31/32 tiêu chí, xem "Nghiệm thu PM" cuối ticket. Còn mở không thuộc ticket: nghe clip VI, `[CẦN KIỂM]`, xem `docs/tasks.md` mục 5) · Ngày: 2026-11-23 (PM nghiệm thu 24/11) · Phụ trách: content-editor (`_topic.md`, 8 bài, F1–F3, G) · designer (ảnh, hình giấy cắt) · phiên chính (danh mục, chạy lệnh `content-cli`, chạy thử) · ios-dev (test đếm, khoá bộ thẻ mới) · Tester: tester
 Nguồn:
 - Duy 22/11: "làm đi, ko cần confirm thêm". Duy 23/11 commit SK-065 (`edcae64`) và chọn "Commit, làm #8". Chế độ auto: câu còn mở PM chốt theo khuyến nghị, ghi ở "Quyết định đã ghi".
 - `content/syllabus.json` key `new-oceans` (#8, 8 bài, `earth_sky`, `level: 2` tạm, `source.kind: new`). Tên 8 bài trong danh mục đã là tên sau bản rà (SK-062 đã sửa), không phải đổi.

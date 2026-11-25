@@ -27,7 +27,7 @@ final class SK061SkyRunUITests: XCTestCase {
     func testSkyTopicRun() throws {
         let app = XCUIApplication()
         app.launchArguments = ["-AppleLanguages", "(vi)", "-AppleLocale", "vi_VN", "-SKSyncOff", "YES",
-                               "-SKReduceMotion", "YES", "-SKTestProfile", "YES", "-SKResetProfile", "YES"] + PlayDrag.noHint
+                               "-SKReduceMotion", "YES", "-SKTestProfile", "YES", "-SKResetProfile", "YES"] + PlayDrag.noHint + LearnGate.off
         app.launch()
 
         // Explorer map.
@@ -143,7 +143,7 @@ final class SK061SkyRunUITests: XCTestCase {
         app.terminate()
         let again = XCUIApplication()
         again.launchArguments = ["-AppleLanguages", "(vi)", "-AppleLocale", "vi_VN", "-SKSyncOff", "YES",
-                                 "-SKReduceMotion", "YES", "-SKTestProfile", "YES", "-SKOpenLesson", lesson2.id] + PlayDrag.noHint
+                                 "-SKReduceMotion", "YES", "-SKTestProfile", "YES", "-SKOpenLesson", lesson2.id] + PlayDrag.noHint + LearnGate.off
         again.launch()
         for item in lesson2.warmup {
             _ = element(again, "lesson.explorer.bubble").waitForExistence(timeout: 15)

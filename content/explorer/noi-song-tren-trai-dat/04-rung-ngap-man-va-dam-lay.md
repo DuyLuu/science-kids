@@ -107,6 +107,7 @@ feedback_false.vi: Rễ cây rừng ngập mặn đứng trong nước biển m�
 > Bốn ô: hai nơi (rừng ngập mặn nước mặn, đầm lầy nước ngọt), rồi hai con vật Việt Nam sống ở nơi lầy lội (con còng trong bùn, con sếu ở chỗ nước nông).
 > Ô "Mangrove" dùng lại ảnh và nhãn của *Sinh vật sống ở đâu?* bài bốn, nhưng câu chính và ba ví dụ đều mới (không chép "trees with roots in water", "soft, wet mud", "crabs dig holes in the mud", "strong roots hold the mud", "fish hide between the roots"). Câu chính ô "Fiddler crab" gần với một ví dụ cũ của bài đó; ở đây là bé gặp lại, có ảnh con còng thật.
 > Không có cá sấu ở Học, để câu q5 là DOK 2. Không dạy mùa (sếu về Tràm Chim theo mùa khô).
+> SK-070 (25/11, nháp AI): mỗi ô có thêm `fact` ("Bé có biết?"); ô có `fact` thì app không đọc `examples` nữa. Ý quiz cần đã chuyển: "frogs and fish live here" (câu q6) thay bằng `fact` ô "Swamp" (ếch kêu ban đêm); "walks slowly in the swamp" (câu q1 nối sếu với đầm lầy) thay bằng `fact` ô "Crane" (sếu nhảy múa giữa đầm lầy). Cò đậu trong rừng ngập mặn (món Chơi "Egret") không cần cho đạt Chơi: cò thuộc nhóm "Bird", bé đã biết cò ở ruộng, đầm từ chủ đề số một. Bảng hệ quả ở SK-070.
 
 ### explore
 id: dec4fb79-afd2-49e8-88ab-f985331c6704
@@ -122,6 +123,10 @@ label.vi: Rừng ngập mặn
 color: nau_dat
 sentence.en: Sea water makes mangrove water salty.
 sentence.vi: Nước biển làm cho nước ở rừng ngập mặn có vị mặn.
+fact.en: Mangrove trees stand on roots like long legs.
+fact.vi: Cây đước đứng trên những bộ rễ trông như đôi chân dài.
+> [CẦN KIỂM] Cây đước (Rhizophora) có rễ chống mọc từ thân xuống bùn, nhìn như những cái chân dài. Nguồn: NOAA Ocean Service, "What is a mangrove forest?", https://oceanservice.noaa.gov/facts/mangroves.html
+> Chỉ tả hình dáng rễ (thấy trong ảnh rừng đước lúc nước ròng), không dạy lại "rễ giữ bùn" của *Sinh vật sống ở đâu?* bài bốn.
 image.brief: Dùng lại hình `explore_mangrove` ở bài `sinh-vat-song-o-dau/noi-song-cua-con-vat`. Từ khoá tìm ảnh (EN): mangrove forest roots mud Vietnam
 image.alt.en: Mangrove trees in the mud
 image.alt.vi: Rừng cây đước trên bùn
@@ -141,6 +146,10 @@ label.vi: Đầm lầy
 color: cham
 sentence.en: Swamp water is fresh, like a pond.
 sentence.vi: Nước đầm lầy là nước ngọt, giống nước ao.
+fact.en: At night, frogs here sing very loudly.
+fact.vi: Ban đêm, ếch ở đây kêu rất to.
+> [CẦN KIỂM] Ếch nhái ở đầm lầy nước ngọt kêu vang nhiều nhất vào ban đêm. Nguồn (đã mở 25/11): National Park Service, Everglades, "Amphibians", https://www.nps.gov/ever/learn/nature/amphibians.htm (trang nói ếch, cóc ở đây thường cất tiếng kêu đồng thanh rất to; cóc phương nam kêu vang trong đêm). Everglades là vùng đầm lầy nước ngọt, đúng kiểu đầm lầy của bài.
+> `fact` giữ ý "đầm lầy có con vật sống" của ví dụ ba ("frogs and fish live here") cho câu q6 (`swamps_have_no_life`), bằng một điều bé tò mò hơn (SK-070 B4). Ảnh không thấy ếch; câu nói ban đêm nên không trái ảnh ban ngày.
 image.brief: [ảnh] Đầm lầy nước ngọt chụp rộng: mặt nước nông lấp ló giữa rất nhiều lá sen, vài bông sen, cỏ năng và cỏ cao mọc dày, xa xa có vài cây tràm hoặc bụi cây; ảnh ngang, trời sáng; không thấy con vật nào (ảnh là hình câu q2, q6 và lựa chọn sai câu q4, nên không làm bằng chứng cho câu nào); không có người, thuyền, nhà, cột điện, biển chữ hay chữ. Phải khác rõ ảnh ao làng có bèo (`ca-va-luong-cu` `q1`) ở cùng câu q4: đầm rộng, cây mọc dày, không thấy bờ ao. Không dùng rừng ngập mặn, ruộng lúa hay hồ sen trong công viên có lối đi. Ưu tiên Tràm Chim (Đồng Tháp) hoặc Láng Sen (Long An); nếu ảnh không chụp ở đó thì bỏ tên nơi, dùng đầm lầy nước ngọt khác. Từ khoá tìm ảnh (EN): freshwater marsh lotus; Tram Chim; lotus swamp
 image.alt.en: A swamp with lotus plants
 image.alt.vi: Đầm lầy có cây sen
@@ -150,7 +159,7 @@ examples.2.en: rain fills it with water
 examples.2.vi: nước mưa đổ đầy đầm lầy
 examples.3.en: frogs and fish live here
 examples.3.vi: ếch và cá sống ở đây
-> Hình gốc của cả chủ đề (bài 5 w1, bài 8 q4 và từ `habitat` dùng lại): giữ đúng key, `alt` và truy vấn đầu. Ví dụ ba mang ý sửa `swamps_have_no_life`; ví dụ hai cho bé lý do nước đầm lầy ngọt.
+> Hình gốc của cả chủ đề (bài 5 w1, bài 8 q4 và từ `habitat` dùng lại): giữ đúng key, `alt` và truy vấn đầu. Ví dụ ba mang ý sửa `swamps_have_no_life`; ví dụ hai cho bé lý do nước đầm lầy ngọt. Từ SK-070 (25/11) app không đọc `examples` ở ô có `fact`: ý "đầm lầy có con vật sống" bé nghe ở `fact` ô này (ếch kêu ban đêm), ô "Fiddler crab", ô "Crane" và kệ Chơi. Ý của ví dụ hai (mưa làm đầy đầm lầy) nay chỉ ở gợi ý và giải thích câu q2, dưới dạng cách nghĩ (nước mưa là nước ngọt); bé không cần nghe trước ở Học.
 > `brief` sửa 16/11 theo ảnh thật (designer): bỏ "ở châu Á". Ảnh đã chọn là đầm sen nước ngọt xanh tốt ở Mỹ (lá sen phủ kín, vài bông sen, hàng cây phía sau, không thấy con vật); Tràm Chim, Láng Sen, Vân Long không có ảnh dùng được. Chữ bé nghe không nêu tên nơi nên không đổi; `alt` giữ.
 > [CẦN KIỂM] Nước đầm lầy ngọt nhờ nước mưa và nước sông; sen, cỏ năng mọc ở đầm lầy nước ngọt; ếch, cá sống ở đó.
 
@@ -160,6 +169,10 @@ label.vi: Con còng
 color: vang_hoe
 sentence.en: Fiddler crabs dig holes in the mud.
 sentence.vi: Con còng đào hang trong bùn.
+fact.en: At high tide, it shuts its hole.
+fact.vi: Khi nước triều lên, còng đóng kín cửa hang.
+> [CẦN KIỂM] Khi nước triều lên ngập bãi, còng chui vào hang và lấy bùn bịt kín miệng hang. Nguồn (đã mở 25/11): National Park Service, Fort Matanzas, "Fiddler crabs", https://home.nps.gov/foma/learn/nature/fiddler-crabs.htm (trang nói khi triều cao tràn ngập bãi còng, còng rút vào hang và lấy bùn bịt kín hang).
+> Sửa 25/11 theo tester (LC1, LC2, Nên sửa 1): bản trước EN "It closes its hole with a mud door." · VI "Khi nước lên, còng lấy bùn đóng kín cửa hang." lệch nhau (VI có ý triều, EN không), link cũ hỏng và trang cũ không nói ý triều. Nay EN và VI cùng một ý (triều lên thì còng đóng cửa hang), có nguồn nói đúng ý. Ý "bằng bùn" bỏ ở cả hai để EN giữ tám từ trở xuống. Chữ "high tide" · "nước triều lên" không phải khái niệm mới: câu w2 cùng bài vừa ôn "The sea comes into the mangrove forest." · "Nước biển tràn vào rừng ngập mặn."
 image.brief: [ảnh] Một con còng đực trên bãi bùn ướt, nhìn ngang hoặc hơi chếch từ trên xuống, thấy cả con, rõ một chiếc càng rất to và một càng nhỏ, có thể thấy miệng hang trên bùn; ảnh ngang có khoảng trống quanh con vật (dùng cả khung vuông ở Học, kệ Chơi và thẻ ba lựa chọn rất ngang câu q3); không có tay người, xô, chậu, chữ. Ưu tiên ảnh iNaturalist trên Commons (CC BY) chụp ở rừng ngập mặn hay bãi bùn châu Á. Từ khoá tìm ảnh (EN): fiddler crab; fiddler crab mud; fiddler crab mangrove
 image.alt.en: A fiddler crab on the mud
 image.alt.vi: Con còng trên bùn
@@ -178,6 +191,10 @@ label.vi: Con sếu
 color: gi_dong
 sentence.en: Cranes find food in shallow water.
 sentence.vi: Sếu kiếm ăn ở chỗ nước nông.
+fact.en: Cranes dance and jump in the swamp!
+fact.vi: Sếu nhảy múa, bật cao giữa đầm lầy đấy!
+> [CẦN KIỂM] Sếu đầu đỏ "nhảy múa": cúi đầu, xoè cánh, bật nhảy, kêu vang, ở vùng đất ngập nước. Nguồn (đã mở 25/11): International Crane Foundation, "Field Guide to Crane Behavior" (PDF), https://savingcranes.org/wp-content/uploads/2024/11/Field-Guide-to-Crane-Behavior.pdf (trang nói điệu múa của sếu gồm cúi chào, ưỡn mình, tung que và bật nhảy; phần lớn loài sếu thích sống ở vùng đất ngập nước) và International Crane Foundation, "Sarus crane", https://savingcranes.org/species-field-guide/sarus-crane/ (trang nói nơi sống của sếu đầu đỏ, không nói múa).
+> `fact` nối sếu với chữ "swamp" cho câu q1 ("Which bird finds food in the swamp?"), thay ví dụ hai ("walks slowly in the swamp") không còn được đọc (SK-070 B4). Không trùng `fact` thẻ sếu ("It can be as tall as a grown-up.").
 image.brief: [ảnh] Một con sếu đầu đỏ (hoặc một đôi) đứng hay bước trong đồng cỏ ngập nước nông, nhìn ngang, thấy cả con từ đầu tới chân: đầu và cổ trên màu đỏ, thân xám, chân dài đứng trong nước; chụp hơi xa để thấy chân; ảnh ngang có khoảng trống quanh con chim (dùng cả khung vuông ở Học, kệ Chơi, thẻ thưởng và thẻ ba lựa chọn rất ngang câu q1); chim hoang dã: không chuồng, lưới, vòng chân, người hay chữ; không có con mồi trong mỏ. Ưu tiên ảnh chụp ở Tràm Chim; ảnh Ấn Độ, Campuchia dùng được, khi đó `brief` và `alt` không ghi tên nơi. Từ khoá tìm ảnh (EN): Antigone antigone; sarus crane wetland
 image.alt.en: A crane in shallow water
 image.alt.vi: Con sếu đứng trong nước nông
@@ -187,7 +204,7 @@ examples.2.en: walks slowly in the swamp
 examples.2.vi: thong thả bước trong đầm lầy
 examples.3.en: digs up grass roots to eat
 examples.3.vi: đào rễ cỏ dưới bùn để ăn
-> Hình gốc của cả chủ đề (thẻ thưởng, từ `crane`). Ví dụ hai dạy chữ "swamp" đi cùng con sếu, chỗ dựa cho câu q1 ("Which bird finds food in the swamp?"). Ví dụ ba nói con vật ăn gì ở mức nhẹ (ăn rễ cỏ), không chuỗi thức ăn.
+> Hình gốc của cả chủ đề (thẻ thưởng, từ `crane`). Ví dụ hai dạy chữ "swamp" đi cùng con sếu, chỗ dựa cho câu q1 ("Which bird finds food in the swamp?"); từ SK-070 (25/11) chỗ dựa này là `fact` của ô ("Cranes dance and jump in the swamp!"). Ví dụ ba nói con vật ăn gì ở mức nhẹ (ăn rễ cỏ), không chuỗi thức ăn.
 > [CẦN KIỂM] Sếu đầu đỏ có đầu và cổ trên màu đỏ, chân dài; kiếm ăn ở chỗ nước nông; ở Tràm Chim sếu đào củ cỏ năng dưới bùn để ăn.
 
 ### new_words
@@ -320,7 +337,7 @@ group: tray_bird
 image.brief: Dùng lại hình `tray_egret` ở bài `ho-hap/vi-sao-ta-phai-tho`. Từ khoá tìm ảnh (EN): white egret flying over grass
 image.alt.en: An egret flying over the grass
 image.alt.vi: Con cò bay trên bãi cỏ
-> Ảnh gốc là cò bay trên bãi cỏ, không phải trên bùn: bé chọn cò vì đã biết cò ở ruộng, đầm (chủ đề số một) và vì ví dụ ba ô "Mangrove".
+> Ảnh gốc là cò bay trên bãi cỏ, không phải trên bùn: bé chọn cò vì đã biết cò ở ruộng, đầm (chủ đề số một). Ví dụ ba ô "Mangrove" ("egrets rest on the branches") từ SK-070 (25/11) không còn được đọc; không cần cho đạt Chơi, vì cò thuộc nhóm "Bird" (xếp theo loài) và không lời nhắn nào sai khi bé bỏ qua cò.
 
 ## Quiz
 
@@ -344,7 +361,7 @@ explanation_correct.en: Yes! Long legs help a crane walk in water.
 explanation_correct.vi: Đúng rồi! Đôi chân dài giúp sếu lội nước.
 explanation_wrong.en: The answer is the crane. Cranes walk in swamps.
 explanation_wrong.vi: Đáp án là con sếu. Sếu lội trong đầm lầy.
-> DOK 1: nhớ lại ô "Crane" (câu chính và ví dụ "walks slowly in the swamp"). Ba con chim khác nhau rõ bằng mắt và khác nền (băng, tuyết, nước nông). Gợi ý trỏ tới nền ảnh, không gọi tên con nào. Nói "giúp", không nói con vật "thay đổi để".
+> DOK 1: nhớ lại ô "Crane" (câu chính và `fact` "Cranes dance and jump in the swamp!" từ SK-070; trước là ví dụ "walks slowly in the swamp"). Ba con chim khác nhau rõ bằng mắt và khác nền (băng, tuyết, nước nông). Gợi ý trỏ tới nền ảnh, không gọi tên con nào. Nói "giúp", không nói con vật "thay đổi để".
 > [CẦN KIỂM] Đôi chân dài giúp sếu lội ở chỗ nước nông.
 
 #### option q1_emperor
@@ -510,7 +527,7 @@ explanation_wrong.en: This is true. Crocodiles swim in swamp water.
 explanation_wrong.vi: Câu này đúng. Cá sấu bơi trong nước đầm lầy.
 feedback_false.en: A crocodile rests on muddy banks.
 feedback_false.vi: Cá sấu nằm nghỉ trên bờ bùn.
-> DOK 2: Học không có cá sấu. Bé áp điều đã biết về cá sấu (chủ đề số một: sống ở nước và bờ sông, ăn thịt) vào ô "Swamp" (nước ngọt, có cá). Gợi ý là cách nghĩ "nơi sống cho con vật những gì nó cần" của *Sinh vật sống ở đâu?* bài bốn.
+> DOK 2: Học không có cá sấu. Bé áp điều đã biết về cá sấu (chủ đề số một: sống ở nước và bờ sông, ăn thịt) vào ô "Swamp" (nước ngọt; `fact` "At night, frogs here sing very loudly." cho thấy đầm lầy có con vật sống; trước SK-070 là ví dụ "frogs and fish live here"). Gợi ý là cách nghĩ "nơi sống cho con vật những gì nó cần" của *Sinh vật sống ở đâu?* bài bốn.
 > Ảnh cá sấu nằm trên bờ sông, không làm bằng chứng cho phía nào (không thấy đầm lầy). "Có cá để ăn" là lời, không cảnh săn mồi.
 > [CẦN KIỂM] Cá sấu Xiêm sống ở đầm lầy, sông nước ngọt (Bàu Sấu, Cát Tiên); ăn cá; nằm nghỉ trên bờ bùn.
 
@@ -534,7 +551,7 @@ explanation_wrong.en: This is false. Many animals live in swamps.
 explanation_wrong.vi: Câu này sai. Rất nhiều con vật sống ở đầm lầy.
 feedback_true.en: Cranes and fish find food in swamps.
 feedback_true.vi: Sếu và cá kiếm được thức ăn ở đầm lầy.
-> Câu misconception (`swamps_have_no_life`), bằng hình, DOK 2: bé còn nghĩ "chỗ bùn lầy thì chẳng có gì sống" sẽ chạm gật đầu. Bé áp điều đã học (ô "Swamp" ví dụ ba, ô "Fiddler crab", ô "Crane", kệ Chơi) để bác câu nói. Câu khẳng định, không có chữ phủ định; chỉ kiểm một việc: con vật có sống ở đầm lầy không.
+> Câu misconception (`swamps_have_no_life`), bằng hình, DOK 2: bé còn nghĩ "chỗ bùn lầy thì chẳng có gì sống" sẽ chạm gật đầu. Bé áp điều đã học (ô "Swamp" với `fact` ếch kêu ban đêm từ SK-070, trước là ví dụ ba; ô "Fiddler crab", ô "Crane", kệ Chơi) để bác câu nói. Câu khẳng định, không có chữ phủ định; chỉ kiểm một việc: con vật có sống ở đầm lầy không.
 > Hình là đầm lầy có sen, không thấy con vật: không làm bằng chứng cho phía nào (cây sen cho thấy nơi này có sự sống, nhưng không phải con vật). Gợi ý trỏ tới các con vật bé vừa gặp, không gọi tên con nào.
 > `explanation_correct` đứng một mình được cho thẻ "Ý sai → Ý đúng" ở bước Tổng kết: "Animals stay away from muddy swamps." → "Swamps are full of birds, fish and plants." (chữ sửa của key trong `_topic.md`).
 > `prompt.vi` sửa 16/11 (tester N3): "đầm lầy lầy lội" lặp âm, nghe vấp; nay "đầm lầy đầy bùn", khớp chữ "muddy" của EN.

@@ -26,7 +26,7 @@ final class LessonUITests: XCTestCase {
         var arguments = ["-AppleLanguages", "(vi)", "-AppleLocale", "vi_VN", "-SKSyncOff", "YES"]
         if reset { arguments += ["-SKResetProfile", "YES"] }
         if !motion { arguments += ["-SKReduceMotion", "YES"] }
-        app.launchArguments = arguments + PlayDrag.noHint
+        app.launchArguments = arguments + PlayDrag.noHint + LearnGate.off
         app.launch()
         return app
     }

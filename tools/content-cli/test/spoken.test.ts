@@ -2,7 +2,8 @@ import assert from "node:assert/strict";
 import { describe, test } from "node:test";
 import { SchemaWalker } from "../src/schema-walk.ts";
 import { collectSpoken } from "../src/spoken.ts";
-import { LESSON_FILE, readJson, TOPIC_FILE } from "./helpers.ts";
+import path from "node:path";
+import { CLI_ROOT, LESSON_FILE, readJson, TOPIC_FILE } from "./helpers.ts";
 
 describe("chuỗi Spoken lấy theo schema", () => {
   const topic = collectSpoken("topic", readJson(TOPIC_FILE));
@@ -14,6 +15,18 @@ describe("chuỗi Spoken lấy theo schema", () => {
     assert.equal(lesson.length, 128);
     assert.equal(new Set([...topic, ...lesson].map(({ node }) => node.en)).size, 110);
     assert.deepEqual(topic.map(({ pointer }) => pointer), ["/title", "/question"]);
+  });
+
+  test("SK-070: fact của group explore_groups là Spoken (tts đọc, build gắn audio); bài không có fact không đổi", () => {
+    const variant = readJson(path.resolve(CLI_ROOT, "../../packages/content-schema/fixtures/variants/explore-group-fact.json"));
+    const refs = collectSpoken("lesson", variant);
+    assert.equal(refs.length, lesson.length + 1);
+    const at = refs.findIndex(({ pointer }) => pointer === "/learn/0/groups/0/fact");
+    assert.ok(at !== -1);
+    // Document order: after the group's examples, before the next group.
+    assert.equal(refs[at - 1]!.pointer, "/learn/0/groups/0/examples/2");
+    assert.equal(refs[at + 1]!.pointer, "/learn/0/groups/1/label");
+    assert.equal(lesson.some(({ pointer }) => pointer.endsWith("/fact") && pointer.startsWith("/learn/")), false);
   });
 
   test("không lấy Text: alt, recall_from.note, statement/correction của misconception", () => {

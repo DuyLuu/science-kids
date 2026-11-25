@@ -76,7 +76,7 @@ final class AudioUITests: XCTestCase {
         let app = XCUIApplication()
         var arguments = ["-AppleLanguages", "(vi)", "-AppleLocale", "vi_VN", "-SKReduceMotion", "YES", "-SKAudioProbe", "YES", "-SKSyncOff", "YES"]
         if reset { arguments += ["-SKResetProfile", "YES"] }
-        app.launchArguments = arguments + PlayDrag.noHint + extra
+        app.launchArguments = arguments + PlayDrag.noHint + LearnGate.off + extra
         app.launch()
         return app
     }

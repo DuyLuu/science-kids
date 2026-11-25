@@ -576,3 +576,105 @@ describe("SK-044 feedback cho lựa chọn sai", () => {
     assert.ok(codes.some(([pointer, code]) => pointer === "/quiz/0" && code === "md_unknown_field"), JSON.stringify(codes));
   });
 });
+
+// SK-070: `fact.en` / `fact.vi` under a #### group of explore_groups ("Bé có biết?", Explorer).
+// The fixture is Discoverer; the Explorer cases switch _topic.md to age_group: explorer, which adds
+// unrelated age_* lines (Discoverer quiz under Explorer rules), so they look at fact_* codes only.
+describe("SK-070 fact của #### group explore_groups", () => {
+  const LESSON = LESSON_REL;
+  const TOPIC = `${TOPIC_REL}/_topic.md`;
+  const factAfter = (examples3vi: string, en: string, vi?: string): Edit => ({
+    file: LESSON,
+    replace: [`examples.3.vi: ${examples3vi}\n`, `examples.3.vi: ${examples3vi}\nfact.en: ${en}\n${vi === undefined ? "" : `fact.vi: ${vi}\n`}`],
+  });
+  const explorer: Edit = { file: TOPIC, replace: ["age_group: discoverer\n", "age_group: explorer\n"] };
+  const ok = factAfter("khoai lang", "Rice and bread give us energy to play.", "Cơm và bánh mì cho ta sức để chơi.");
+  /** Line of `fact.en:` of the group whose examples.3.vi is `examples3vi`, in the materialized lesson. */
+  const factLine = (root: string, examples3vi: string) => {
+    const lines = readFileSync(path.join(root, LESSON), "utf8").split("\n");
+    const at = lines.indexOf(`examples.3.vi: ${examples3vi}`);
+    assert.ok(at !== -1 && lines[at + 1]!.startsWith("fact.en: "));
+    return at + 2;
+  };
+  const factIssues = (report: { issues: MdIssue[] }) => report.issues.filter((issue) => issue.code.startsWith("fact_") || issue.pointer.includes("/fact"));
+
+  test("import đọc fact thành Spoken sau examples; group không có fact thì không có khoá fact", () => {
+    const report = check(materialize("fact-ok", [ok]));
+    assert.deepEqual(errorsOf(report).map(brief), []);
+    const lesson = report.topics[0]!.lessons[0]!.data as any;
+    const groups = lesson.learn[0].groups;
+    assert.deepEqual(groups[0].fact, { en: "Rice and bread give us energy to play.", vi: "Cơm và bánh mì cho ta sức để chơi." });
+    assert.deepEqual(Object.keys(groups[0]), ["key", "label", "color", "sentence", "image", "examples", "fact"]);
+    for (const group of groups.slice(1)) assert.equal(group.fact, undefined);
+  });
+
+  test("bài không phải Explorer có fact: chỉ cảnh báo fact_not_explorer ở dòng fact.en", () => {
+    const root = materialize("fact-discoverer", [ok]);
+    const report = check(root);
+    assert.deepEqual(errorsOf(report).map(brief), []);
+    assert.deepEqual(factIssues(report).map(brief), [{ file: LESSON, line: factLine(root, "khoai lang"), pointer: "/learn/0/groups/0/fact", code: "fact_not_explorer" }]);
+    assert.equal(factIssues(report)[0]!.severity, "warning");
+  });
+
+  test("Explorer: fact đủ 8 từ không có dòng fact_*; không cảnh báo fact_not_explorer", () => {
+    const eight = factAfter("khoai lang", "Rice and bread give us lots of energy.", "Cơm và bánh mì cho ta nhiều năng lượng.");
+    const report = check(materialize("fact-explorer-8", [explorer, eight]));
+    assert.deepEqual(factIssues(report).map(brief), []);
+  });
+
+  test("Explorer: fact EN 9 từ là lỗi fact_words_en đúng dòng fact.en; không có thêm dòng age_words_en cho fact", () => {
+    const nine = factAfter("khoai lang", "Rice and bread give us lots of good energy.", "Cơm và bánh mì cho ta nhiều năng lượng.");
+    const root = materialize("fact-explorer-9", [explorer, nine]);
+    const report = check(root);
+    const issues = factIssues(report);
+    assert.deepEqual(issues.map(brief), [{ file: LESSON, line: factLine(root, "khoai lang"), pointer: "/learn/0/groups/0/fact/en", code: "fact_words_en" }]);
+    assert.equal(issues[0]!.severity, "error");
+    assert.match(issues[0]!.message, /9 từ, nhóm explorer tối đa 8/);
+  });
+
+  test("thiếu fact.vi: lỗi schema ở dòng fact.en (bước 2 dừng)", () => {
+    const root = materialize("fact-missing-vi", [explorer, factAfter("khoai lang", "Rice and bread give us energy to play.")]);
+    const report = check(root);
+    const errors = errorsOf(report);
+    assert.deepEqual(errors.map(brief), [{ file: LESSON, line: factLine(root, "khoai lang"), pointer: "/learn/0/groups/0/fact/vi", code: "schema" }]);
+    assert.match(errors[0]!.message, /fact\.vi/);
+  });
+
+  test("thiếu fact.en: lỗi schema ở dòng fact.vi", () => {
+    const root = materialize("fact-missing-en", [{ file: LESSON, replace: ["examples.3.vi: khoai lang\n", "examples.3.vi: khoai lang\nfact.vi: Cơm cho ta sức để chơi.\n"] }]);
+    const report = check(root);
+    const lines = readFileSync(path.join(root, LESSON), "utf8").split("\n");
+    assert.deepEqual(errorsOf(report).map(brief), [{ file: LESSON, line: lines.indexOf("fact.vi: Cơm cho ta sức để chơi.") + 1, pointer: "/learn/0/groups/0/fact/en", code: "schema" }]);
+  });
+
+  test("khoá lạ (fact.source) dưới #### group: md_unknown_field", () => {
+    const odd: Edit = { file: LESSON, replace: ["examples.3.vi: khoai lang\n", "examples.3.vi: khoai lang\nfact.en: Rice gives us energy to play.\nfact.vi: Cơm cho ta sức để chơi.\nfact.source: https://example.org\n"] };
+    const report = check(materialize("fact-unknown-key", [odd]));
+    assert.ok(errorsOf(report).some((issue) => issue.code === "md_unknown_field" && issue.message.includes("fact.source")), JSON.stringify(errorsOf(report)));
+  });
+
+  test("fact trùng sentence (EN hoặc VI, không kể hoa thường và dấu câu): lỗi fact_same_as_sentence; trùng sentence của group khác cũng là lỗi", () => {
+    const sameOwn = factAfter("đậu phụ", "protein helps our body grow and repair", "Chất đạm giúp ta lớn.");
+    const sameOther = factAfter("quả bơ", "Đậu phụ có đạm.", "Chất bột đường cho ta năng lượng!");
+    const root = materialize("fact-same-sentence", [explorer, sameOwn, sameOther]);
+    const report = check(root);
+    const issues = factIssues(report).filter((issue) => issue.code === "fact_same_as_sentence");
+    assert.deepEqual(issues.map(brief), [
+      { file: LESSON, line: factLine(root, "đậu phụ"), pointer: "/learn/0/groups/1/fact/en", code: "fact_same_as_sentence" },
+      { file: LESSON, line: factLine(root, "quả bơ") + 1, pointer: "/learn/0/groups/2/fact/vi", code: "fact_same_as_sentence" },
+    ]);
+    assert.ok(issues.every((issue) => issue.severity === "error"));
+    assert.match(issues[1]!.message, /group explore_carb/);
+  });
+
+  test("fact trùng fact của thẻ thưởng: chỉ cảnh báo fact_same_as_reward, validate vẫn exit 0", () => {
+    const reward = factAfter("sữa", "Water spinach has vitamins and fibre.", "Rau muống có vitamin.");
+    const root = materialize("fact-same-reward", [reward]);
+    const report = check(root);
+    assert.deepEqual(errorsOf(report).map(brief), []);
+    const issues = factIssues(report).filter((issue) => issue.code === "fact_same_as_reward");
+    assert.deepEqual(issues.map(brief), [{ file: LESSON, line: factLine(root, "sữa"), pointer: "/learn/0/groups/3/fact/en", code: "fact_same_as_reward" }]);
+    assert.equal(issues[0]!.severity, "warning");
+    assert.equal(quiet(() => runMarkdownValidate(mdOptions(root, [TOPIC_REL]))).status, 0);
+  });
+});

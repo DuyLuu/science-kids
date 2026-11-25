@@ -50,6 +50,11 @@ public struct LessonPlayerView: View {
             .modifier(PresentationLook(presentation: session.presentation))
             .onChange(of: session.step, initial: true) { _, step in
                 speech?.preload(session.clipsToPreload(at: step))
+                if step == .learn {
+                    // SK-070: Học plays its page itself once its listen gate is set
+                    // (`ExplorerLearnStep`, `LearnGateDriver`), so the end is never missed.
+                    return
+                }
                 if let opening = session.autoplayUtterance(for: step) {
                     speech?.autoplay(opening)
                 } else {

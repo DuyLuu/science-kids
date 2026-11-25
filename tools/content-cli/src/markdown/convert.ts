@@ -429,6 +429,8 @@ const exploreGroup: ChildBuilder = (_ctx, child, reader) => {
   const sentence = reader.pair("sentence", `${p}/sentence`);
   const image = reader.image("image", `${p}/image`);
   const examples = reader.numbered("examples", `${p}/examples`);
+  // SK-070: "Bé có biết?" (Explorer); optional. age-rules checks length, repeats and age group.
+  const fact = reader.pair("fact", `${p}/fact`);
   return assemble([
     ["key", child.key],
     ["label", label],
@@ -436,6 +438,7 @@ const exploreGroup: ChildBuilder = (_ctx, child, reader) => {
     ["sentence", sentence],
     ["image", image],
     ["examples", examples],
+    ["fact", fact],
   ]);
 };
 

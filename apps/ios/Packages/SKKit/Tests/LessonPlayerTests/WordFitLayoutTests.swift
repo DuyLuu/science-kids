@@ -277,10 +277,10 @@ enum PackLabels {
                 }
             }
         }
-        // Pack of 24/11 (SK-067: 60 Discoverer lessons, the archived ones left out; #9 adds 8 banks);
-        // was 106 on the SK-066 pack (#8 added 9), 88 on the SK-065 pack (#7 added 9), 70 on the pack
-        // of 22/11 (SK-062, SK-063), 80 before.
-        #expect(banks.count == 122, "61 fill_blank_bank × EN, VI")
+        // Pack of 25/11 (SK-068: 67 Discoverer lessons, the archived ones left out; #10 adds 7 banks,
+        // one a lesson); was 122 on the SK-067 pack (#9 added 8), 106 on the SK-066 pack (#8 added 9),
+        // 88 on the SK-065 pack (#7 added 9), 70 on the pack of 22/11 (SK-062, SK-063), 80 before.
+        #expect(banks.count == 136, "68 fill_blank_bank × EN, VI")
         for machine in Machine.brief + [Machine.slideOver] {
             for bank in banks {
                 let fits: (CGFloat) -> Bool = { width in

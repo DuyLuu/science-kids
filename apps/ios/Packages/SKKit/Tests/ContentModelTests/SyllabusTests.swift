@@ -77,6 +77,8 @@ import Testing
     /// (37 lessons). SK-065 (23/11) wrote #7 *Hệ Mặt Trời*: 8 lessons, all with ids (45 for #1–#7).
     /// SK-066 (23/11) wrote #8 *Đại dương*: 8 lessons, all with ids (53 for #1–#8, 117 in the syllabus).
     /// SK-067 (24/11) wrote #9 *Nước đổi dạng*: 7 lessons, all with ids (60 for #1–#9, 124 in the syllabus).
+    /// SK-068 (25/11) wrote #10 *Sông, hồ và vòng tuần hoàn nước*: 7 lessons, all with ids (67 for
+    /// #1–#10, 131 in the syllabus).
     /// Ăn uống lành mạnh left the syllabus: no slot points at its ids.
     @Test func rocksAndSoilsCarriesTheWrittenLessons() throws {
         let topics = try Self.syllabus().topics(for: .discoverer)
@@ -135,8 +137,22 @@ import Testing
         #expect(water.lessons.map(\.lessonId) == waterIds, "every lesson of #9 has its id, in order")
         #expect(water.lessons.first { $0.number == 3 }?.title.en == "Melting and freezing")
         #expect(topics.prefix(9).flatMap(\.lessons).compactMap(\.lessonId).count == 60)
-        #expect(topics.dropFirst(9).allSatisfy { $0.lessons.allSatisfy { $0.lessonId == nil } }, "#10–#14 not written yet")
-        #expect(try Self.syllabus().groups.flatMap(\.topics).flatMap(\.lessons).compactMap(\.lessonId).count == 124, "64 Explorer + 60 Discoverer")
+        // SK-068: #10 Sông, hồ và vòng tuần hoàn nước, its topic id and its 7 lesson ids.
+        let rivers = try #require(topics.first { $0.number == 10 })
+        #expect(rivers.key == "new-rivers-and-lakes")
+        #expect(rivers.topicId == UUID(uuidString: "cfa274b0-3f14-4458-8a8b-aa3e2cd45174"))
+        #expect(rivers.lessons.count == 7)
+        let riverIds = [
+            "afd5b77a-1a85-414a-b144-06443c94e30e", "4df3f5b6-98be-40af-ad96-53e74aa46d33",
+            "e4cac1dd-b05f-4bcb-ae6d-b76910694791", "7cacdc28-bd25-46e3-be67-71b1748c3766",
+            "9feaab59-b6ee-4a5a-88d6-56ee5f360043", "f2afeece-94d7-4d04-a929-b08d99becfa2",
+            "ba39c5af-34f2-44c6-b4bc-87dbf94f28c8",
+        ].map { UUID(uuidString: $0) }
+        #expect(rivers.lessons.map(\.lessonId) == riverIds, "every lesson of #10 has its id, in order")
+        #expect(rivers.lessons.first { $0.number == 6 }?.title.en == "The water cycle")
+        #expect(topics.prefix(10).flatMap(\.lessons).compactMap(\.lessonId).count == 67)
+        #expect(topics.dropFirst(10).allSatisfy { $0.lessons.allSatisfy { $0.lessonId == nil } }, "#11–#14 not written yet")
+        #expect(try Self.syllabus().groups.flatMap(\.topics).flatMap(\.lessons).compactMap(\.lessonId).count == 131, "64 Explorer + 67 Discoverer")
         // Ăn uống lành mạnh (topic d3a514ef…, lessons 4b11eb40…, 23603940…) is archived (SK-062).
         let gone = ["d3a514ef-02cd-4386-a358-f01e425a10f8", "4b11eb40-9a47-4e5e-b4b5-bea60264ded3", "23603940-87a2-435b-bf7d-c6c18f79e349"]
             .compactMap { UUID(uuidString: $0) }

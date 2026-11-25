@@ -108,6 +108,8 @@ feedback_false.vi: Cây rừng mọc cao và có rất nhiều cành.
 > Chữ VI cho "on the ground" là "trên mặt đất" ở cả bài (sửa theo tester C1, 16/11): "dưới mặt đất" là dưới lòng đất, còn "sống dưới đất" dễ hiểu là sống trong đất như con giun.
 > Voọc, vượn, chim hồng hoàng chỉ nhắc ở ví dụ ô Việt Nam; vượn, chim hồng hoàng, vẹt đuôi dài gặp ảnh ở kệ Chơi.
 > Không xích đạo, không bản đồ, không "khí hậu". Không phá rừng, không động vật gặp nguy.
+> SK-070 (25/11, nháp AI): mỗi ô có thêm `fact` ("Bé có biết?"); ô có `fact` thì app không đọc `examples` nữa. Ý "hot, rainy" (ý chính một; câu q2, q5; bài 7 câu q4) trước chỉ có ở ví dụ một ô Việt Nam, nay vào câu chính ô đó. Lời dặn an toàn "only look, never touch" vào `fact` ô "On the ground". Vượn và chim sống trên cao (câu q4, q6) đã có ở kệ Chơi (nhóm "Climbs trees", "Flies", lời nhắn `balanced`). Bảng hệ quả ở SK-070. Từ 25/11 (sửa theo tester) `fact` ô Việt Nam nói vượn hát buổi sáng, nên bé gặp tên con vượn ngay ở Học.
+> Ghép ý chính với ô Học (`KeyPointPictures.match`) tính lại sau khi đổi câu chính ô Việt Nam: ý 1 → Rainforest in Vietnam (ba từ chung: rainforest, hot, rainy; trước một từ), ý 2 → The Amazon (hai), ý 3 → Up in the trees (ba). Kết quả ghép không đổi.
 
 ### explore
 id: dcb3cf89-1398-494c-a4a6-b3c590e596a7
@@ -121,8 +123,13 @@ complete_when: all_seen
 label.en: Rainforest in Vietnam
 label.vi: Rừng mưa ở Việt Nam
 color: gi_dong
-sentence.en: Vietnam has rainforests with very tall trees.
-sentence.vi: Việt Nam có rừng mưa nhiệt đới với nhiều cây rất cao.
+sentence.en: Vietnam has rainforests. They are hot and rainy.
+sentence.vi: Việt Nam có rừng mưa nhiệt đới. Ở đó nóng và mưa nhiều.
+fact.en: Gibbons here sing loudly in the morning.
+fact.vi: Vượn ở đây hát vang vào buổi sáng sớm.
+> [CẦN KIỂM] Vượn ở rừng mưa Việt Nam (chi vượn mào *Nomascus*) hát đôi rất to vào lúc bình minh. Nguồn (đã mở 25/11): Wisconsin National Primate Research Center, Primate Info Net, "White-cheeked gibbon", https://primate.wisc.edu/primate-info-net/pin-factsheets/pin-factsheet-white-cheeked-gibbon/ (trang nói vượn má trắng sống ở rừng Việt Nam; bài hát đôi buổi sáng diễn ra lúc bình minh, dài và to). **Nguồn đỡ một phần:** trang nói về vượn má trắng (miền Bắc); ảnh ô này chụp ở Cát Tiên, nơi có vượn đen má vàng (*Nomascus gabriellae*), cùng chi, cũng hát đôi buổi sáng. Người duyệt chuyên môn xác nhận chữ "here" đúng với cả hai loài.
+> `fact` đổi 25/11 theo tester (LC chưa kiểm): bản trước "Some roots here are taller than you!" · "Ở đây có cây mọc rễ cao hơn cả em." chỉ có nguồn Britannica (máy không mở được) và Wikipedia; không có nguồn mở ưu tiên nói chiều cao rễ bạnh. Câu mới nối với ví dụ hai ("doucs and gibbons live here") nay không còn được đọc, nên bé gặp con vượn ngay ở Học trước kệ Chơi và câu q4. Câu không nói vượn sống trên cao, để câu q4 ("cần cây cao để sống") vẫn bắt bé nghĩ. Gần ý câu ví dụ của từ `gibbon` ("A gibbon calls loudly in the morning."): từ vựng đến sau, nhắc lại ý cho bé nhớ, không làm mất bất ngờ.
+> Câu chính đổi 25/11 (SK-070 B4): bản trước "Vietnam has rainforests with very tall trees." · "Việt Nam có rừng mưa nhiệt đới với nhiều cây rất cao." Ý "nóng, mưa nhiều" chỉ có ở ví dụ một, nay `examples` không còn được đọc, mà câu q2, q5 và bài 7 câu q4 cần ý này. "Cây cao" vẫn thấy rõ trong ảnh (gợi ý câu q3 trỏ vào đó). Câu q3 ("Vietnam has rainforests, too.") vẫn khớp câu đầu.
 image.brief: [ảnh] Bên trong rừng mưa nhiệt đới ở vườn quốc gia Cát Tiên (trang gốc ghi đúng nơi), ảnh ngang thấy rõ nhiều tầng cây: gốc cây cổ thụ rất to có rễ bạnh, thân cây cao, dây leo, cây nhỏ và cây bụi lá xanh phía dưới; không có con vật nổi bật trên mặt đất (ảnh là hình câu q6, không được đẩy bé về phía "con vật sống trên mặt đất"); không người, đường mòn có biển, cầu gỗ, chữ; chụp từ trong rừng, không chụp từ trên cao (khác ảnh `tray_forest` bé đã gặp). Từ khoá tìm ảnh (EN): Cat Tien forest; tropical rainforest Vietnam
 image.alt.en: Tall trees in a thick forest
 image.alt.vi: Cây cao trong khu rừng rậm
@@ -144,6 +151,10 @@ label.vi: Rừng A-ma-dôn
 color: cham
 sentence.en: The Amazon is the biggest rainforest of all.
 sentence.vi: Rừng A-ma-dôn là rừng mưa nhiệt đới lớn nhất.
+fact.en: Pink dolphins swim in the Amazon River.
+fact.vi: Ở sông A-ma-dôn có cá heo màu hồng.
+> [CẦN KIỂM] Cá heo sông A-ma-dôn (boto) sống ở nước ngọt; nhiều con, nhất là con đực trưởng thành, có màu hồng. Nguồn (đã mở 25/11): National Geographic, "Amazon river dolphin", https://www.nationalgeographic.com/animals/mammals/facts/amazon-river-dolphin (trang nói cá heo sông màu hồng của A-ma-dôn tìm mồi trong sông; con đực có thể màu hồng).
+> Ảnh thấy sông ở phía xa, không thấy cá heo; câu không trái ảnh. Cá heo bé đã gặp ở chủ đề số một (cá heo biển), nên câu không thêm khái niệm mới.
 image.brief: [ảnh] Rừng A-ma-dôn chụp từ trên cao: tán rừng xanh kín, có sông ở phía xa; ảnh ngang; trang gốc phải ghi ảnh chụp ở vùng A-ma-dôn; không đường sá, nhà, khói, khoảng rừng bị chặt hay đốt, máy bay, người, chữ. Từ khoá tìm ảnh (EN): Amazon rainforest aerial; Amazon river forest
 image.alt.en: A huge forest with a river
 image.alt.vi: Khu rừng rộng lớn có dòng sông
@@ -164,6 +175,10 @@ label.vi: Trên cây cao
 color: vang_hoe
 sentence.en: A sloth lives high in the trees.
 sentence.vi: Con lười sống trên cây cao.
+fact.en: A slow sloth is a good swimmer!
+fact.vi: Con lười chậm chạp lại bơi rất giỏi đấy!
+> [CẦN KIỂM] Con lười đi rất chậm trên cây nhưng bơi giỏi. Nguồn: Smithsonian's National Zoo, "Two-toed sloth", https://nationalzoo.si.edu/animals/two-toed-sloth
+> Không trùng `fact` thẻ con lười ở bài 8 ("A sloth hangs upside down to sleep.").
 image.brief: [ảnh] Một con lười (ba ngón hoặc hai ngón) treo mình trên cành cây cao giữa tán lá xanh, nhìn ngang, thấy cả con, rõ móng vuốt dài bám cành; ảnh ngang có khoảng trống quanh con vật (dùng ở khung vuông kệ Chơi và thẻ lựa chọn ở bài 4, 6, 8); con vật hoang dã: không người bế, không dây, lưới, chuồng, chữ. Từ khoá tìm ảnh (EN): Bradypus sloth; Choloepus sloth tree
 image.alt.en: A sloth hanging from a branch
 image.alt.vi: Con lười treo trên cành cây
@@ -182,6 +197,10 @@ label.vi: Trên mặt đất
 color: nau_dat
 sentence.en: Poison dart frogs hop on the ground.
 sentence.vi: Ếch phi tiêu độc nhảy trên mặt đất.
+fact.en: Its bright skin says: look, but never touch.
+fact.vi: Da sặc sỡ của ếch như muốn nói: chỉ nhìn thôi, đừng chạm vào.
+> [CẦN KIỂM] Màu da sặc sỡ của ếch phi tiêu độc báo cho con vật khác biết ếch có độc; da ếch độc nên người chỉ nhìn, không chạm. Nguồn: Smithsonian's National Zoo, "Poison frogs", https://nationalzoo.si.edu/animals/poison-frogs
+> `fact` giữ lời dặn an toàn bắt buộc của ví dụ ba ("only look, never touch", `_topic.md` mục An toàn), vì `examples` không còn được đọc (SK-070 B4). Không nói vì sao ếch độc.
 image.brief: [ảnh] Một con ếch phi tiêu độc màu sặc sỡ (xanh dương, vàng, hoặc đỏ và đen) ngồi trên lớp lá rụng nâu ở mặt đất rừng, chụp gần nhưng thấy cả con; ảnh ngang có khoảng trống quanh con ếch (dùng ở khung vuông kệ Chơi); ếch hoang dã: không bể kính, không nền rêu nhân tạo, không tay người, không chữ. Từ khoá tìm ảnh (EN): Dendrobates; poison dart frog leaf litter
 image.alt.en: A tiny frog on fallen leaves
 image.alt.vi: Con ếch nhỏ trên lá rụng
@@ -401,7 +420,7 @@ explanation_wrong.en: This is false. It rains a lot there.
 explanation_wrong.vi: Câu này sai. Ở đó trời mưa rất nhiều.
 feedback_true.en: A big river flows through this forest.
 feedback_true.vi: Một dòng sông lớn chảy qua khu rừng này.
-> DOK 1: nhớ lại ý chính một (ô Việt Nam ví dụ một "hot, rainy and very green"). Câu khẳng định, không chữ phủ định; "dry" bé đã học ở *Sinh vật sống ở đâu?*.
+> DOK 1: nhớ lại ý chính một (câu chính ô Việt Nam "They are hot and rainy." từ SK-070; trước là ví dụ một "hot, rainy and very green"). Câu khẳng định, không chữ phủ định; "dry" bé đã học ở *Sinh vật sống ở đâu?*.
 > Hình là rừng A-ma-dôn: ảnh nghiêng về phía đáp án đúng (xanh, có sông), không làm bằng chứng cho phía sai. Gợi ý trỏ tới màu cây trong ảnh; `feedback_true` trỏ tới dòng sông; `explanation_wrong` nói mưa: ba câu không lặp ý.
 > `explanation_correct` đứng một mình được cho thẻ "Ý sai → Ý đúng": "A rainforest is very dry." → "A rainforest is wet, with lots of rain.".
 
@@ -444,7 +463,7 @@ explanation_correct.en: Yes! A gibbon swings from branch to branch.
 explanation_correct.vi: Đúng rồi! Vượn đu từ cành này sang cành khác.
 explanation_wrong.en: The answer is the gibbon. It lives high up.
 explanation_wrong.vi: Đáp án là con vượn. Vượn sống trên cây cao.
-> DOK 2: ô Học nói con lười sống "high in the trees" và "gibbons ... live up here, too"; câu hỏi đổi góc nhìn thành "cần cây cao để sống". Bé áp ý chính ba vào ba con vật, so tay chân (tay dài để đu cành, chân chạy trên tuyết, chân chèo) để chọn con không sống được nếu thiếu cây. Cáo Bắc Cực, hải cẩu bé đã học ở bài 1, bài 2.
+> DOK 2: ô Học nói con lười sống "high in the trees"; vượn ở nhóm "Climbs trees" của kệ Chơi (từ SK-070 app không đọc ví dụ "gibbons ... live up here, too" nữa); câu hỏi đổi góc nhìn thành "cần cây cao để sống". Bé áp ý chính ba vào ba con vật, so tay chân (tay dài để đu cành, chân chạy trên tuyết, chân chèo) để chọn con không sống được nếu thiếu cây. Cáo Bắc Cực, hải cẩu bé đã học ở bài 1, bài 2.
 > `alt` của đáp án đã đổi để không có chữ "tree" của câu hỏi (ghi chú dưới món `tray_gibbon`).
 > [CẦN KIỂM] Vượn đu từ cành này sang cành khác bằng đôi tay dài, sống gần như suốt đời trên cây.
 

@@ -90,6 +90,7 @@ feedback_false.vi: Cá heo mẹ cho cá heo con bú sữa.
 > Bốn ô xếp từ nông tới sâu, đúng thứ tự câu q4: biển nông gần bờ, rạn san hô, biển khơi, biển sâu. Mỗi ô có con vật của vùng đó, để phần Chơi (ba vùng) và câu q5 có chỗ dựa.
 > Ví dụ ô rạn san hô có "sea turtles rest on the reef", để món rùa biển ở nhóm rạn san hô không nước đôi. Ví dụ ô biển khơi có "dolphins swim here, too" cho món cá heo.
 > Không cá lồng đèn, không bò biển. Không nói rác biển, san hô bị hại, con vật gặp nguy.
+> SK-070 (25/11, nháp AI): mỗi ô có thêm `fact` ("Bé có biết?"); ô có `fact` thì app không đọc `examples` nữa. Ý quiz và Chơi cần đã chuyển sang `fact`: nắng chiếu tới đáy cát (gợi ý câu q2, q3; câu q4) ở ô "Shallow water"; rùa biển ở rạn san hô (nhóm món rùa biển ở Chơi; bài 8 câu q3) ở ô "Coral reef"; cá heo ở biển khơi (nhóm món cá heo ở Chơi) ở ô "Open sea"; sứa ở biển sâu (câu q5; nhóm món sứa) ở ô "Deep sea". Cá hề ở rạn san hô: ảnh món Chơi thấy cá hề trong hải quỳ, lời nhắn `missing.tray_reef` dẫn bé. Bảng hệ quả ở SK-070.
 
 ### explore
 id: 653b5999-813f-42be-b6d7-e2b6f67dcbdd
@@ -105,6 +106,10 @@ label.vi: Biển nông
 color: nau_dat
 sentence.en: Near the beach, the water is shallow.
 sentence.vi: Gần bãi biển, nước biển nông.
+fact.en: Sunlight shines all the way to the sand.
+fact.vi: Ánh nắng chiếu xuyên xuống tận lớp cát dưới đáy.
+> [CẦN KIỂM] Ở chỗ nước nông gần bờ, ánh nắng xuyên tới đáy; càng xuống sâu càng ít ánh sáng. Nguồn: NOAA Ocean Service, "How far does light travel in the ocean?", https://oceanservice.noaa.gov/facts/light_travel.html
+> `fact` mang ý của ví dụ một, vì gợi ý câu q2, q3 và câu q4 (xếp từ nông tới sâu, tối dần) dựa vào ý "chỗ nông có nắng tới đáy" (SK-070 B4).
 image.brief: Dùng lại hình `q3` ở bài `goi-ten-va-nhom-dong-vat/oc-bach-tuoc-va-con-vat-bien`. Từ khoá tìm ảnh (EN): empty beach blue sea
 image.alt.en: A beach by the sea
 image.alt.vi: Bãi biển vắng
@@ -123,6 +128,10 @@ label.vi: Rạn san hô
 color: vang_hoe
 sentence.en: Coral reefs are warm and full of fish.
 sentence.vi: Rạn san hô ấm và có rất nhiều cá.
+fact.en: Sea turtles sleep underwater on the reef.
+fact.vi: Rùa biển ngủ ngay dưới nước, trên rạn san hô.
+> [CẦN KIỂM] Rùa biển xanh ngủ dưới nước nhiều giờ, thường nằm dưới gờ đá ở rạn san hô. Nguồn (đã mở 25/11): NOAA Fisheries, "10 tremendous turtle facts", https://www.fisheries.noaa.gov/feature-story/10-tremendous-turtle-facts (trang nói rùa biển ngủ cả dưới nước) và NOAA Office of National Marine Sanctuaries, "Green sea turtle", https://sanctuaries.noaa.gov/vr/hawaii-humpback-whale/green-sea-turtle (trang nói rùa xanh kiếm ăn quanh rạn san hô, thỉnh thoảng nằm nghỉ dưới gờ đá hay trong hốc). **Nguồn đỡ một phần:** không trang nào nói trọn "ngủ dưới nước, trên rạn san hô"; câu ghép hai trang (ngủ dưới nước, nghỉ ở rạn). Người duyệt chuyên môn xem.
+> `fact` mang ý của ví dụ ba ("sea turtles rest on the reef"): món rùa biển ở kệ Chơi thuộc nhóm "Coral reef", bài 8 câu q3 hỏi rùa biển sống ở đâu (SK-070 B4). Không trùng `fact` thẻ rùa biển ("Sea turtles swim very far across the sea.").
 image.brief: Dùng lại hình `q4` ở bài `ho-hap/vi-sao-ta-phai-tho`. Từ khoá tìm ảnh (EN): coral reef underwater fish NOAA
 image.alt.en: A coral reef under the sea
 image.alt.vi: Rạn san hô dưới biển
@@ -142,6 +151,10 @@ label.vi: Biển khơi
 color: gi_dong
 sentence.en: Whales swim in the wide open sea.
 sentence.vi: Cá voi bơi giữa biển khơi rộng lớn.
+fact.en: Whales and dolphins breathe air, just like you.
+fact.vi: Cá voi và cá heo cũng hít thở không khí, giống như em.
+> [CẦN KIỂM] Cá voi, cá heo là động vật có vú, thở bằng phổi, phải ngoi lên mặt nước để hít không khí. Nguồn (đã mở 25/11): NOAA Fisheries, "11 cool cetacean facts", https://www.fisheries.noaa.gov/feature-story/11-cool-cetaceans-facts (trang nói cá voi và cá heo vẫn cần hít thở không khí) và NOAA, "Marine mammals", https://www.noaa.gov/resource-collections/marine-mammals (trang nói thú biển thở không khí bằng phổi).
+> `fact` gộp ví dụ hai ("dolphins swim here, too") và ba ("whales come up to breathe air"): món cá heo ở kệ Chơi thuộc nhóm "Open sea" (SK-070 B4). Nối với câu w2 (cá heo là động vật có vú).
 image.brief: Dùng lại hình `tray_pacific` ở bài `be-mat-trai-dat/cac-chau-luc-va-dai-duong`. Từ khoá tìm ảnh (EN): humpback whale breaching ocean
 image.alt.en: A whale in a wide blue ocean
 image.alt.vi: Cá voi giữa đại dương xanh
@@ -160,6 +173,10 @@ label.vi: Biển sâu
 color: cham
 sentence.en: The deep sea is dark and cold.
 sentence.vi: Biển sâu tối và lạnh.
+fact.en: Some jellyfish down here glow like lamps.
+fact.vi: Có loài sứa ở dưới sâu phát sáng như những ngọn đèn.
+> [CẦN KIỂM] Nhiều loài sứa biển sâu tự phát sáng (phát quang sinh học). Nguồn: NOAA Ocean Exploration, "What is bioluminescence?", https://oceanexplorer.noaa.gov/facts/bioluminescence.html
+> `fact` mang ý của ví dụ ba và gọi tên con sứa trên ô "Deep sea": câu q5 ("Which animal lives in the dark deep sea?") và món sứa ở nhóm "Deep sea" cần nối sứa với biển sâu, mà câu chính không nhắc sứa (SK-070 B4). "Some" vì chưa chắc con sứa trong ảnh NOAA phát sáng.
 image.brief: [ảnh] Một con sứa biển sâu trong suốt trôi giữa làn nước tối gần như đen, ảnh NOAA (phạm vi công cộng), trang gốc ghi độ sâu hoặc ghi là sứa biển sâu; thấy rõ thân sứa và tua, sứa sáng lên trên nền tối; ảnh ngang, sứa ở giữa có khoảng trống xung quanh (dùng cả khung vuông ở Học, kệ Chơi, thẻ sắp thứ tự câu q4 và thẻ ba lựa chọn rất ngang câu q3, q5); không có máy móc, dây cáp, thước đo, chữ, logo, rác. Không dùng sứa ở vùng nước nông, sứa dạt bãi biển, sứa trong bể kính; không dùng cá lồng đèn; không đặt cạnh ảnh sứa `explore_jelly` của chủ đề số một. Từ khoá tìm ảnh (EN): deep sea jellyfish NOAA; Okeanos Explorer jellyfish
 image.alt.en: A see-through jellyfish
 image.alt.vi: Con sứa trong suốt
@@ -284,7 +301,7 @@ group: tray_reef
 image.brief: [ảnh] Một con rùa biển xanh đang bơi trong nước biển xanh trong, nhìn ngang hoặc hơi chếch từ trên xuống, thấy cả mai, bốn chân chèo và đầu; ưu tiên ảnh rùa bơi ngang qua hoặc nằm nghỉ trên rạn san hô, không có thì ảnh rùa bơi giữa nước xanh cũng được; ảnh ngang có khoảng trống quanh con vật (dùng cả khung vuông kệ Chơi, từ `sea_turtle`, thẻ thưởng và thẻ ba lựa chọn rất ngang câu q5; bài 7 còn dùng); không có thợ lặn, người, tay người, thiết bị gắn trên mai, lưới, rác, túi ni lông, chữ hay logo; không phải rùa nằm trên bãi cát. Ảnh chụp ở Côn Đảo thì tốt; nếu ảnh không chụp ở đó thì bỏ tên nơi. Từ khoá tìm ảnh (EN): Chelonia mydas; green sea turtle swimming
 image.alt.en: A sea turtle swimming
 image.alt.vi: Rùa biển đang bơi
-> Hình gốc của cả chủ đề: giữ đúng key, `alt` và truy vấn đầu. Rùa biển cũng bơi ra biển khơi; nhóm của món này dựa vào ví dụ ba ô "Coral reef".
+> Hình gốc của cả chủ đề: giữ đúng key, `alt` và truy vấn đầu. Rùa biển cũng bơi ra biển khơi; nhóm của món này dựa vào `fact` ô "Coral reef" (từ SK-070; trước là ví dụ ba).
 
 #### item tray_croc
 label.en: Crocodile
@@ -393,7 +410,7 @@ explanation_correct.en: Yes! Clownfish and sea turtles live there.
 explanation_correct.vi: Đúng rồi! Cá hề và rùa biển sống ở đó.
 explanation_wrong.en: The answer is the coral reef. Its water is warm.
 explanation_wrong.vi: Đáp án là rạn san hô. Nước ở đó ấm.
-> DOK 1: nhớ lại câu chính ô "Coral reef". Ba cảnh khác nhau rõ bằng mắt: nước tối có con sứa (biển sâu, ô Học hôm nay), rạn san hô nhiều màu, băng biển trắng (bài 1). Gợi ý nối với ví dụ một ô "Shallow water" (nắng chiếu tới đáy), không trỏ tới ô "Coral reef".
+> DOK 1: nhớ lại câu chính ô "Coral reef". Ba cảnh khác nhau rõ bằng mắt: nước tối có con sứa (biển sâu, ô Học hôm nay), rạn san hô nhiều màu, băng biển trắng (bài 1). Gợi ý nối với `fact` ô "Shallow water" (nắng chiếu tới đáy; trước SK-070 là ví dụ một), không trỏ tới ô "Coral reef".
 > `alt` của đáp án không có chữ "warm", "fish".
 
 #### option q3_deep

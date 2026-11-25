@@ -329,6 +329,21 @@ final class RecordingLog: ContentLog, @unchecked Sendable {
         #expect(jsonError?.path == "/")
     }
 
+    /// SK-070: `fixtures/variants/explore-group-fact.json` (dev 25/11): a group with `fact` (text
+    /// and clips) next to groups without the key.
+    @Test func exploreGroupFactVariant() throws {
+        let url = Fixtures.root.appendingPathComponent("variants/explore-group-fact.json")
+        let lesson = try ContentDecoder().decodeLesson(from: Data(contentsOf: url))
+        guard case .exploreGroups(let explore) = try #require(lesson.learn.first { $0.type == "explore_groups" }) else {
+            Issue.record("no explore_groups")
+            return
+        }
+        let fact = try #require(explore.groups.first?.fact)
+        #expect(!fact.en.isEmpty && !fact.vi.isEmpty)
+        #expect(fact.audio?.en != nil && fact.audio?.vi != nil)
+        #expect(explore.groups.dropFirst().allSatisfy { $0.fact == nil })
+    }
+
     /// The CLI rejects every file in fixtures/invalid/. The app must not crash on any of them: it
     /// either decodes (it reads more loosely) or throws with a path. Where the app rejects a
     /// missing field, its path must equal the CLI pointer in test/invalid-fixtures.json.
@@ -337,6 +352,8 @@ final class RecordingLog: ContentLog, @unchecked Sendable {
             "spoken-missing-vi.json": "/learn/0/groups/1/sentence/vi",
             "image-missing-alt.json": "/learn/0/groups/0/image/alt",
             "uuid-bad-format.json": "/misconceptions/0/id",
+            // SK-070: `fact` is a `Spoken`, both languages required (dev 25/11).
+            "explore-fact-missing-vi.json": "/learn/0/groups/0/fact/vi",
         ]
         let files = Fixtures.jsonFiles(in: Fixtures.invalid)
         #expect(files.count >= 19)

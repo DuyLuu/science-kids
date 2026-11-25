@@ -185,5 +185,23 @@
     "context": [
       "fixtures/valid/discoverer/an-uong-lanh-manh/topic.json"
     ]
+  },
+  {
+    "file": "fixtures/invalid/explore-fact-missing-vi.json",
+    "description": "fact của một group explore_groups thiếu vi (SK-070: có fact thì cần cả en và vi)",
+    "stage": "schema",
+    "pointer": "/learn/0/groups/0/fact/vi",
+    "context": [
+      "fixtures/valid/discoverer/an-uong-lanh-manh/topic.json"
+    ]
+  },
+  {
+    "file": "fixtures/invalid/explore-fact-unknown-key.json",
+    "description": "fact của một group explore_groups có khoá lạ (SK-070: fact là Spoken, chỉ en, vi, audio)",
+    "stage": "schema",
+    "pointer": "/learn/0/groups/0/fact/source",
+    "context": [
+      "fixtures/valid/discoverer/an-uong-lanh-manh/topic.json"
+    ]
   }
 ]

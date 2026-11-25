@@ -1719,7 +1719,7 @@
             "vi": "Sông, hồ và vòng tuần hoàn nước"
           },
           "strand": "earth_sky",
-          "level": 2,
+          "level": 4,
           "source": {
             "kind": "new"
           },
@@ -1731,7 +1731,8 @@
                 "vi": "Sông bắt đầu từ đâu?"
               },
               "oak_lessons": [],
-              "statutory": false
+              "statutory": false,
+              "lesson_id": "afd5b77a-1a85-414a-b144-06443c94e30e"
             },
             {
               "number": 2,
@@ -1740,7 +1741,8 @@
                 "vi": "Thác nước và hẻm núi"
               },
               "oak_lessons": [],
-              "statutory": false
+              "statutory": false,
+              "lesson_id": "4df3f5b6-98be-40af-ad96-53e74aa46d33"
             },
             {
               "number": 3,
@@ -1749,7 +1751,8 @@
                 "vi": "Sông bồi đất: đồng bằng và châu thổ"
               },
               "oak_lessons": [],
-              "statutory": false
+              "statutory": false,
+              "lesson_id": "e4cac1dd-b05f-4bcb-ae6d-b76910694791"
             },
             {
               "number": 4,
@@ -1758,7 +1761,8 @@
                 "vi": "Hồ, đầm và vùng ngập nước"
               },
               "oak_lessons": [],
-              "statutory": false
+              "statutory": false,
+              "lesson_id": "7cacdc28-bd25-46e3-be67-71b1748c3766"
             },
             {
               "number": 5,
@@ -1767,7 +1771,8 @@
                 "vi": "Nước ngầm: nước chảy dưới lòng đất"
               },
               "oak_lessons": [],
-              "statutory": false
+              "statutory": false,
+              "lesson_id": "9feaab59-b6ee-4a5a-88d6-56ee5f360043"
             },
             {
               "number": 6,
@@ -1776,7 +1781,8 @@
                 "vi": "Vòng tuần hoàn của nước"
               },
               "oak_lessons": [],
-              "statutory": false
+              "statutory": false,
+              "lesson_id": "f2afeece-94d7-4d04-a929-b08d99becfa2"
             },
             {
               "number": 7,
@@ -1785,9 +1791,11 @@
                 "vi": "Sinh vật ở sông và hồ: cá, ếch, chuồn chuồn"
               },
               "oak_lessons": [],
-              "statutory": false
+              "statutory": false,
+              "lesson_id": "ba39c5af-34f2-44c6-b4bc-87dbf94f28c8"
             }
-          ]
+          ],
+          "topic_id": "cfa274b0-3f14-4458-8a8b-aa3e2cd45174"
         },
         {
           "key": "what-plants-do-and-what-they-need",

@@ -1,0 +1,276 @@
+{
+  "note": "SK-068 (designer 24/11). Discoverer #10 Sông, hồ và vòng tuần hoàn nước. Ảnh chỉ CC0, Public domain, CC BY (ghi công), đã mở trang gốc (wikitext, extmetadata), credit qua hàm của content-cli. Hình giấy cắt style E ở content/images/own/song-ho-va-vong-tuan-hoan-nuoc/ (script design/illustrations/song-ho-va-vong-tuan-hoan-nuoc/render.mjs). Ảnh mượn chủ đề khác đã mở lại (luật ảnh 10); tray_pond (be-mat-trai-dat) và explore_fish (ca-va-luong-cu) có lỗi nên thay bằng mục riêng ở đây.",
+  "images": {
+    "w1": {
+      "same_as": "explore_recall",
+      "lesson": "song-ho-va-vong-tuan-hoan-nuoc/song-bat-dau-tu-dau"
+    },
+    "w2": {
+      "same_as": "explore_forces",
+      "lesson": "da-va-dat/da-bi-bao-mon-theo-thoi-gian"
+    },
+    "w3": {
+      "same_as": "explore_properties",
+      "lesson": "da-va-dat/da-nao-cung-hon"
+    },
+    "learn.explore.explore_recall": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Priest_Hole_Recreation_Site_(27804520653).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/70/Priest_Hole_Recreation_Site_%2827804520653%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Priest Hole Recreation Site (27804520653)",
+      "author": "BLM Oregon & Washington",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Priest_Hole_Recreation_Site_(27804520653).jpg",
+      "note": "SK-068 (designer 24/11). BLM Oregon & Washington (PD), Priest Hole. Đá tròn nhẵn cỡ to, nhìn gần; không thấy lòng suối rộng. Câu tả ảnh thật: \"Clear water flowing over smooth, round stones\" · \"Nước trong chảy qua những hòn đá tròn nhẵn\"."
+    },
+    "learn.explore.explore_waterfall": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Iguazu_D%C3%A9cembre_2007_-_Panorama_4.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Iguazu_D%C3%A9cembre_2007_-_Panorama_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Iguazu Décembre 2007 - Panorama 4",
+      "author": "Martin St-Amant ( S23678 )",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "crop": {
+        "left": 0.22,
+        "top": 0,
+        "width": 0.7257,
+        "height": 1
+      },
+      "note": "SK-068 designer sửa theo tester vòng 2 (25/11). Martin St-Amant (CC BY 3.0), thác I-goa-xu phía Ác-hen-ti-na: nhiều dòng thác đổ qua vách đá giữa rừng xuống sông, bãi sỏi, mỏm đá rừng phủ. Đã soi bản 1920 px: không cầu, lối đi, sàn ngắm, nhà, người (vành thác trên cùng chỉ có cây, đá; bãi sỏi có một khúc gỗ trôi). Thay Iguazu-Falls-January-2013 (tester vòng 2 lỗi 2). Cắt vuông, tray_iguazu dùng lại. Nguồn 2716x1971. Câu tả ảnh thật: \"Many waterfalls pour over cliffs into a forest river\" · \"Nhiều dòng thác đổ qua vách đá xuống sông giữa rừng\"."
+    },
+    "learn.explore.explore_steps": {
+      "own": {
+        "file": "content/images/own/song-ho-va-vong-tuan-hoan-nuoc/thac-nuoc-va-hem-nui.learn.explore.explore_steps.jpg",
+        "method": "drawn"
+      },
+      "title": "Hard rock on top, soft rock worn away below",
+      "note": "SK-068 (designer 24/11). Giấy cắt style E, script design/illustrations/song-ho-va-vong-tuan-hoan-nuoc/render.mjs (cảnh ở scenes.mjs); không chữ, số, mũi tên, nét viền."
+    },
+    "learn.explore.explore_canyon": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Colorado_River_as_Seen_from_Plateau_Point_off_the_Bright_Angel_Trail_-_Grand_Canyon_National_Park_2130.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Colorado_River_as_Seen_from_Plateau_Point_off_the_Bright_Angel_Trail_-_Grand_Canyon_National_Park_2130.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Colorado River as Seen from Plateau Point off the Bright Angel Trail - Grand Canyon National Park 2130",
+      "author": "Grand Canyon NPS",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "note": "SK-068 (designer 24/11). Grand Canyon NPS (CC BY 2.0 trên trang; ghi công Grand Canyon NPS), nhìn từ Plateau Point. Không người, lan can. Câu tả ảnh thật: \"A deep canyon with a green river far below\" · \"Hẻm núi sâu, dòng sông xanh tít dưới đáy\"."
+    },
+    "learn.explore.explore_grown_up": {
+      "own": {
+        "file": "content/images/own/song-ho-va-vong-tuan-hoan-nuoc/thac-nuoc-va-hem-nui.learn.explore.explore_grown_up.jpg",
+        "method": "drawn"
+      },
+      "title": "A grown-up and a child far from a waterfall",
+      "note": "SK-068 (designer 24/11). Giấy cắt style E, script design/illustrations/song-ho-va-vong-tuan-hoan-nuoc/render.mjs (cảnh ở scenes.mjs); không chữ, số, mũi tên, nét viền."
+    },
+    "tray.tray_gorge": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Verdon_Trescaire.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/98/Verdon_Trescaire.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Verdon Trescaire",
+      "author": "Benh LIEU SONG",
+      "license": "CC BY 2.5",
+      "license_url": "https://creativecommons.org/licenses/by/2.5",
+      "note": "SK-068 (designer 24/11). Benh LIEU SONG (CC BY 2.5), hẻm Verdon, Pháp (không có ảnh hẻm Tu Sản giấy phép hợp lệ). Câu tả ảnh thật: \"A narrow, deep gorge with a river far below\" · \"Hẻm núi hẹp, sâu, dòng sông tít dưới đáy\"."
+    },
+    "tray.tray_volcano": {
+      "same_as": "explore_erupt",
+      "lesson": "be-mat-trai-dat/nui-lua"
+    },
+    "tray.tray_iguazu": {
+      "same_as": "learn.explore.explore_waterfall"
+    },
+    "tray.tray_dunes": {
+      "same_as": "tray_sand",
+      "lesson": "nuoc-doi-dang/the-ran-long-va-khi"
+    },
+    "tray.tray_grand": {
+      "same_as": "learn.explore.explore_canyon"
+    },
+    "tray.tray_forest_falls": {
+      "same_as": "q3_waterfall",
+      "lesson": "nuoc-doi-dang/the-ran-long-va-khi"
+    },
+    "q1": {
+      "same_as": "vocab.cliff"
+    },
+    "q1.q1_rapids": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Cascades_in_Kleanza_Creek_Provincial_Park.png",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Cascades_in_Kleanza_Creek_Provincial_Park.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Cascades in Kleanza Creek Provincial Park",
+      "author": "Extemporalist",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0.1809,
+        "top": 0.33,
+        "width": 0.6382,
+        "height": 0.3401
+      },
+      "note": "SK-068 (designer 24/11): chép mục nuoc-doi-dang/khong-khi-o-quanh-ta learn.explore.explore_signs (luật ảnh 10: đã mở lại), cắt riêng 5:2 cho chỗ dùng này. Extemporalist (CC0), Kleanza Creek (Ca-na-đa): nước suối chảy xiết sủi bọt trắng giữa tảng đá xám; không người, thuyền."
+    },
+    "q1.q1_lake": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Mount_Hood_reflected_in_Mirror_Lake,_Oregon.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Mount_Hood_reflected_in_Mirror_Lake%2C_Oregon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Mount Hood reflected in Mirror Lake, Oregon",
+      "author": "Oregon's Mt. Hood Territory.",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Mount_Hood_reflected_in_Mirror_Lake,_Oregon.jpg",
+      "crop": {
+        "left": 0.103,
+        "top": 0.3,
+        "width": 0.7939,
+        "height": 0.4
+      },
+      "note": "SK-068 (designer 24/11): chép mục nuoc-doi-dang/khong-khi-o-quanh-ta tray.tray_still_lake (luật ảnh 10: đã mở lại), cắt riêng 5:2 cho chỗ dùng này. Oregon's Mt. Hood Territory (PD): mặt hồ Mirror phẳng lặng soi bóng núi tuyết và rừng thông; không người, thuyền."
+    },
+    "q1.q1_falls": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Iguazu_D%C3%A9cembre_2007_-_Panorama_4.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Iguazu_D%C3%A9cembre_2007_-_Panorama_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Iguazu Décembre 2007 - Panorama 4",
+      "author": "Martin St-Amant ( S23678 )",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "crop": {
+        "left": 0,
+        "top": 0.05,
+        "width": 1,
+        "height": 0.551
+      },
+      "note": "SK-068 designer sửa theo tester vòng 2 (25/11). Cùng ảnh thác I-goa-xu của explore_waterfall (Martin St-Amant, CC BY 3.0), cắt riêng 5:2 lấy dải thác và vách đá. Bài 2 dùng ảnh này 3 chỗ (ô Học, kệ, q1). Nguồn 2716x1971. Câu tả ảnh thật: \"Many waterfalls pouring over cliffs in a forest\" · \"Nhiều dòng thác đổ qua vách đá giữa rừng\"."
+    },
+    "q2": {
+      "same_as": "learn.explore.explore_recall"
+    },
+    "q2.q2_cliff": {
+      "same_as": "vocab.cliff"
+    },
+    "q2.q2_canyon": {
+      "same_as": "learn.explore.explore_canyon"
+    },
+    "q2.q2_volcano": {
+      "same_as": "explore_erupt",
+      "lesson": "be-mat-trai-dat/nui-lua"
+    },
+    "q3": {
+      "same_as": "learn.explore.explore_recall"
+    },
+    "q3.q3_granite": {
+      "same_as": "vocab.granite",
+      "lesson": "da-va-dat/nhin-ky-cac-loai-da"
+    },
+    "q3.q3_chalk": {
+      "same_as": "vocab.chalk",
+      "lesson": "da-va-dat/da-nao-cung-hon"
+    },
+    "q3.q3_basalt": {
+      "composed": {
+        "file": "content/images/composed/song-ho-va-vong-tuan-hoan-nuoc/thac-nuoc-va-hem-nui.q3.q3_basalt.jpg",
+        "parts": [
+          {
+            "source": "Wikimedia Commons",
+            "source_url": "https://commons.wikimedia.org/wiki/File:Vesicular_basalt_(Quaternary;_Snake_River_Plain,_Idaho,_USA)_1.jpg",
+            "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Vesicular_basalt_%28Quaternary%3B_Snake_River_Plain%2C_Idaho%2C_USA%29_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "title": "Vesicular basalt (Quaternary; Snake River Plain, Idaho, USA) 1",
+            "author": "James St. John",
+            "license": "CC BY 2.0",
+            "license_url": "https://creativecommons.org/licenses/by/2.0"
+          }
+        ]
+      },
+      "title": "A dark grey rock with round holes",
+      "note": "SK-068 designer sửa theo tester vòng 2 (25/11). Mẫu ba-dan rỗ (James St. John, CC BY 2.0, Snake River Plain, Idaho, nguồn 2481x1608) tách khỏi nền trắng, đặt giữa nền trắng ngà #F7F6F4 có bóng mềm, cùng kiểu cắt rời với q3_granite, q3_chalk (tester vòng 2: ảnh cũ lấp kín khung, khác kiểu). Script design/illustrations/song-ho-va-vong-tuan-hoan-nuoc/compose.mjs. Câu tả ảnh thật: \"A dark grey rock with round holes\" · \"Hòn đá xám sẫm có nhiều lỗ tròn\"."
+    },
+    "q4": {
+      "own": {
+        "file": "content/images/own/song-ho-va-vong-tuan-hoan-nuoc/thac-nuoc-va-hem-nui.q4.jpg",
+        "method": "drawn"
+      },
+      "title": "A rock wall with many coloured layers",
+      "note": "SK-068 (designer 24/11). Giấy cắt style E, script design/illustrations/song-ho-va-vong-tuan-hoan-nuoc/render.mjs (cảnh ở scenes.mjs); không chữ, số, mũi tên, nét viền."
+    },
+    "q4.q4_deep": {
+      "own": {
+        "file": "content/images/own/song-ho-va-vong-tuan-hoan-nuoc/thac-nuoc-va-hem-nui.q4.q4_deep.jpg",
+        "method": "drawn"
+      },
+      "title": "A river deep down in a canyon",
+      "note": "SK-068 (designer 24/11). Giấy cắt style E, script design/illustrations/song-ho-va-vong-tuan-hoan-nuoc/render.mjs (cảnh ở scenes.mjs); không chữ, số, mũi tên, nét viền."
+    },
+    "q4.q4_shallow": {
+      "own": {
+        "file": "content/images/own/song-ho-va-vong-tuan-hoan-nuoc/thac-nuoc-va-hem-nui.q4.q4_shallow.jpg",
+        "method": "drawn"
+      },
+      "title": "A river flowing across high, flat land",
+      "note": "SK-068 (designer 24/11). Giấy cắt style E, script design/illustrations/song-ho-va-vong-tuan-hoan-nuoc/render.mjs (cảnh ở scenes.mjs); không chữ, số, mũi tên, nét viền."
+    },
+    "q4.q4_deeper": {
+      "own": {
+        "file": "content/images/own/song-ho-va-vong-tuan-hoan-nuoc/thac-nuoc-va-hem-nui.q4.q4_deeper.jpg",
+        "method": "drawn"
+      },
+      "title": "A river in a valley, a few layers showing",
+      "note": "SK-068 (designer 24/11). Giấy cắt style E, script design/illustrations/song-ho-va-vong-tuan-hoan-nuoc/render.mjs (cảnh ở scenes.mjs); không chữ, số, mũi tên, nét viền."
+    },
+    "q5": {
+      "same_as": "tray.tray_gorge"
+    },
+    "q6": {
+      "same_as": "q3_waterfall",
+      "lesson": "nuoc-doi-dang/the-ran-long-va-khi"
+    },
+    "vocab.waterfall": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Whirinaki_Forest_Iconic_Waterfall.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Whirinaki_Forest_Iconic_Waterfall.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Whirinaki Forest Iconic Waterfall",
+      "author": "Graeme Churchard",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.0,
+        "top": 0.1719,
+        "width": 1.0,
+        "height": 0.5624
+      },
+      "note": "SK-068 (designer 24/11): chép mục nuoc-doi-dang/the-ran-long-va-khi q3.q3_waterfall (luật ảnh 10: đã mở lại), cắt riêng 4:3 cho chỗ dùng này. Graeme Churchard (CC BY 2.0), rừng Whirinaki (Niu Di-lân): thác nước trắng đổ xuống vách đá giữa rừng dương xỉ; không người, cầu, biển báo."
+    },
+    "vocab.canyon": {
+      "same_as": "tray.tray_gorge"
+    },
+    "vocab.cliff": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Parc_Rives_du_Loup_river_bend_2.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/96/Parc_Rives_du_Loup_river_bend_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Parc Rives du Loup river bend 2",
+      "author": "DimiTalen",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "note": "SK-068 (designer 24/11). DimiTalen (CC0), sông Loup, Pháp. Vách đá ở một bên khung, chụp từ bãi sỏi bên này. Câu tả ảnh thật: \"A tall rock cliff above a river with a gravel bank\" · \"Vách đá cao bên sông có bãi sỏi\"."
+    },
+    "vocab.wear_away": {
+      "own": {
+        "file": "content/images/own/song-ho-va-vong-tuan-hoan-nuoc/thac-nuoc-va-hem-nui.vocab.wear_away.jpg",
+        "method": "drawn"
+      },
+      "title": "Hard rock on top, soft rock worn away below",
+      "note": "SK-068 (designer 24/11). Giấy cắt style E, script design/illustrations/song-ho-va-vong-tuan-hoan-nuoc/render.mjs (cảnh ở scenes.mjs); không chữ, số, mũi tên, nét viền. Bản 4:3 riêng cho thẻ từ."
+    },
+    "reward.canyon_card": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Entrenched_meandering_river_(Goosenecks_of_the_San_Juan_River,_Utah,_USA)_14_(49101828698).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Entrenched_meandering_river_%28Goosenecks_of_the_San_Juan_River%2C_Utah%2C_USA%29_14_%2849101828698%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Entrenched meandering river (Goosenecks of the San Juan River, Utah, USA) 14 (49101828698)",
+      "author": "James St. John",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "note": "SK-068 (designer 24/11). James St. John (CC BY 2.0), Goosenecks sông San Juan, Utah. Câu tả ảnh thật: \"A river looping deep inside a canyon with layered rock walls\" · \"Dòng sông uốn vòng sâu trong hẻm núi có vách đá nhiều lớp\"."
+    }
+  }
+}

@@ -38,7 +38,7 @@ const run = (...args: string[]) => {
 const LESSON1 = [path.relative(CLI_ROOT, TOPIC_FILE), path.relative(CLI_ROOT, LESSON_FILE)];
 
 describe("bảng mã và bảng format → bản app", () => {
-  test("11 mã của SK-026, 2 mã cảnh báo hình của SK-033 và 2 mã của SK-047, đúng mức", () => {
+  test("11 mã của SK-026, 2 mã cảnh báo hình của SK-033, 2 mã của SK-047 và 4 mã fact của SK-070, đúng mức", () => {
     assert.deepEqual(ISSUE_LEVELS, {
       age_rules_missing: "error",
       age_format_not_allowed: "error",
@@ -56,6 +56,11 @@ describe("bảng mã và bảng format → bản app", () => {
       // SK-047: a warning while content-editor reworked the 40 Discoverer lessons, an error since 15/11.
       multi_choice_correct_spread: "error",
       vocab_item_uses_lesson_word: "warning",
+      // SK-070: fact of an explore_groups group.
+      fact_words_en: "error",
+      fact_same_as_sentence: "error",
+      fact_same_as_reward: "warning",
+      fact_not_explorer: "warning",
     });
   });
 

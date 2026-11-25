@@ -48,10 +48,10 @@ import Testing
         #expect(try buildTray(block: tray.trayRules, tray: ["tray_ant"], taps: ["tray_ant"]).get().tray.isEmpty)
     }
 
-    /// Every tray of the pack (24/11, SK-067 pack: 124 trays, 64 Explorer, 60 Discoverer, 8 of them
-    /// Discoverer #7 *Hệ Mặt Trời*, 8 Discoverer #8 *Đại dương* and 7 Discoverer #9 *Nước đổi dạng*,
-    /// the archived lessons left out; counted from `content/.build/pack`; was 117 on the SK-066 pack
-    /// of 23/11, 109 on the SK-065 pack of 23/11, 101 on the pack of 22/11, SK-062/SK-063, and 104 on
+    /// Every tray of the pack (25/11, SK-068 pack: 131 trays, 64 Explorer, 67 Discoverer, 8 of them
+    /// Discoverer #7 *Hệ Mặt Trời*, 8 Discoverer #8 *Đại dương*, 7 Discoverer #9 *Nước đổi dạng* and
+    /// 7 Discoverer #10 *Sông, hồ và vòng tuần hoàn nước*, the archived lessons left out; counted from
+    /// `content/.build/pack`; was 124 on the SK-067 pack of 24/11, 117 on the SK-066 pack of 23/11, 109 on the SK-065 pack of 23/11, 101 on the pack of 22/11, SK-062/SK-063, and 104 on
     /// the pack of 20/11, SK-061): one item
     /// of each required group, in the
     /// content's order or the other way round, balances; no required group is empty and the tray
@@ -64,6 +64,7 @@ import Testing
         var solarSystem = 0
         var ocean = 0
         var water = 0
+        var rivers = 0
         for topic in library.topics {
             for lesson in topic.lessons {
                 guard case .buildTray(let tray) = lesson.play else { continue }
@@ -72,6 +73,7 @@ import Testing
                 if topic.topic.slug == "he-mat-troi" { solarSystem += 1 }
                 if topic.topic.slug == "dai-duong" { ocean += 1 }
                 if topic.topic.slug == "nuoc-doi-dang" { water += 1 }
+                if topic.topic.slug == "song-ho-va-vong-tuan-hoan-nuoc" { rivers += 1 }
                 let required = tray.groups.filter { $0.role.rawValue == "required" }
                 #expect(required.count <= tray.capacity, "\(lesson.slug)")
                 let picks = required.compactMap { group in tray.items.first { $0.group == group.key }?.key }
@@ -82,10 +84,11 @@ import Testing
                 }
             }
         }
-        #expect(trays == 124, "pack of 24/11 (SK-067): Discoverer #1–#9, 60 lessons")
+        #expect(trays == 131, "pack of 25/11 (SK-068): Discoverer #1–#10, 67 lessons")
         #expect(solarSystem == 8, "pack of 23/11 (SK-065): Discoverer #7 Hệ Mặt Trời, 8 lessons")
         #expect(ocean == 8, "pack of 23/11 (SK-066): Discoverer #8 Đại dương, 8 lessons")
         #expect(water == 7, "pack of 24/11 (SK-067): Discoverer #9 Nước đổi dạng, 7 lessons")
+        #expect(rivers == 7, "pack of 25/11 (SK-068): Discoverer #10 Sông, hồ và vòng tuần hoàn nước, 7 lessons")
         #expect(explorer == 64, "pack of 20/11 (SK-061): 10 Explorer topics written")
     }
 }

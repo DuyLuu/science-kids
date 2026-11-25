@@ -1,0 +1,297 @@
+{
+  "note": "SK-068 (designer 24/11). Discoverer #10 Sông, hồ và vòng tuần hoàn nước. Ảnh chỉ CC0, Public domain, CC BY (ghi công), đã mở trang gốc (wikitext, extmetadata), credit qua hàm của content-cli. Hình giấy cắt style E ở content/images/own/song-ho-va-vong-tuan-hoan-nuoc/ (script design/illustrations/song-ho-va-vong-tuan-hoan-nuoc/render.mjs). Ảnh mượn chủ đề khác đã mở lại (luật ảnh 10); tray_pond (be-mat-trai-dat) và explore_fish (ca-va-luong-cu) có lỗi nên thay bằng mục riêng ở đây.",
+  "images": {
+    "w1": {
+      "same_as": "explore_glacier",
+      "lesson": "nuoc-doi-dang/bang-o-hai-cuc-va-tren-nui-cao"
+    },
+    "w2": {
+      "same_as": "q3_ice",
+      "lesson": "nuoc-doi-dang/the-ran-long-va-khi"
+    },
+    "w3": {
+      "same_as": "q2_rain",
+      "lesson": "nuoc-doi-dang/nong-len-lanh-di"
+    },
+    "learn.explore.explore_recall": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:A_Meandering_River_in_Costa_Rica_-_aerial_photo.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/ad/A_Meandering_River_in_Costa_Rica_-_aerial_photo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "A Meandering River in Costa Rica - aerial photo",
+      "author": "Luke Jones (Accretion Disc on Flickr) https://www.flickr.com/photos/befuddledsenses/",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.12,
+        "top": 0.3,
+        "width": 0.66,
+        "height": 0.7
+      },
+      "note": "SK-068 (designer 24/11). Costa Rica (Luke Jones, CC BY 2.0). Cắt bỏ phần trên có vệt phản chiếu cửa sổ máy bay. Có đồng cỏ chăn thả (không nhà, không đường thấy rõ). Lệch brief: chụp từ máy bay, không từ đồi; có biển ở mép trên. Câu tả ảnh thật: \"A river winding through green fields and forest towards the sea, from a plane\" · \"Dòng sông uốn khúc qua đồng cỏ, rừng xanh ra phía biển, nhìn từ máy bay\"."
+    },
+    "learn.explore.explore_source": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:McCarthy_Creek_Headwaters_(21602383192).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/39/McCarthy_Creek_Headwaters_%2821602383192%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "McCarthy Creek Headwaters (21602383192)",
+      "author": "National Park Service, Alaska Region",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:McCarthy_Creek_Headwaters_(21602383192).jpg",
+      "note": "SK-068 (designer 24/11). NPS Alaska / Jacob W. Frank (PD, PD-USGov-NPS), đầu nguồn suối McCarthy, ảnh máy bay. Lệch brief: thấy sông băng, bãi tuyết và thung lũng, dòng suối nhỏ chỉ thấy mờ ở đáy thung lũng. Câu tả ảnh thật: \"Snowy, icy peaks above a bare gravel valley where a creek begins\" · \"Đỉnh núi phủ tuyết, băng trên thung lũng sỏi trơ, nơi một con suối bắt đầu\"."
+    },
+    "learn.explore.explore_join": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Alatna.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/98/Alatna.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Alatna",
+      "author": "Steve Hillebrand, U.S. Fish and Wildlife Service",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Alatna.jpg",
+      "note": "SK-068 (designer 24/11). USFWS / Steve Hillebrand (PD), sông Alatna đổ vào sông Koyukuk, A-lát-xca, ảnh máy bay. Hai dòng cùng màu nước. Câu tả ảnh thật: \"Two rivers meeting and winding on across a wide green valley\" · \"Hai con sông gặp nhau rồi uốn khúc qua thung lũng xanh rộng\"."
+    },
+    "learn.explore.explore_downhill": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Rakaia_River_mouth,_NZ.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/57/Rakaia_River_mouth%2C_NZ.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Rakaia River mouth, NZ",
+      "author": "Phillip Capper from Wellington, New Zealand",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "note": "SK-068 (designer 24/11). Phillip Capper (CC BY 2.0), cửa sông Rakaia, Niu Di-lân, chụp từ máy bay. Có ruộng phía trái (ví dụ, không chủ thể). Nước sông xám nhạt hơn là nâu. Câu tả ảnh thật: \"A wide, braided river spreading into the blue sea\" · \"Dòng sông rộng nhiều nhánh loang ra biển xanh\"."
+    },
+    "tray.tray_snowmelt": {
+      "same_as": "explore_melt",
+      "lesson": "nuoc-doi-dang/bang-tan-nuoc-dong-bang"
+    },
+    "tray.tray_valley_river": {
+      "same_as": "learn.explore.explore_recall"
+    },
+    "tray.tray_sea_end": {
+      "same_as": "learn.explore.explore_downhill"
+    },
+    "tray.tray_spring": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:NiagaraSpringsIdaho.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/85/NiagaraSpringsIdaho.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "NiagaraSpringsIdaho",
+      "author": "Samoht27",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0.22,
+        "top": 0,
+        "width": 0.5625,
+        "height": 1
+      },
+      "note": "SK-068 designer sửa theo tester vòng 2 (25/11). Samoht27 (CC0), Niagara Springs, hẻm sông Snake, Idaho: nước ngầm tự tuôn ra giữa sườn dốc đá ba-dan phủ rêu (không có sông, thác phía trên; không ống, máng, người). Thay Cave Spring (tester vòng 2: không thấy nước). Cắt vuông quanh dải mạch nước. q3_spring dùng lại (khung 4:5 cắt bớt hai bên). Nguồn 4000x2250. Câu tả ảnh thật: \"Spring water gushing out of a mossy hillside\" · \"Nước mạch tuôn ra từ sườn đồi phủ rêu\"."
+    },
+    "tray.tray_bank": {
+      "same_as": "explore_erosion",
+      "lesson": "da-va-dat/da-bi-bao-mon-theo-thoi-gian"
+    },
+    "tray.tray_lake_end": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hurricane_River_Flowing_into_Lake_Superior_(6a2cb927-d675-41b2-8804-17308b627143).JPG",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Hurricane_River_Flowing_into_Lake_Superior_%286a2cb927-d675-41b2-8804-17308b627143%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Hurricane River Flowing into Lake Superior",
+      "author": "NPS",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Hurricane_River_Flowing_into_Lake_Superior_(6a2cb927-d675-41b2-8804-17308b627143).JPG",
+      "note": "SK-068 (designer 24/11). NPS (PD), sông Hurricane đổ vào hồ Superior. Lệch brief: chụp ngang tầm, không từ trên cao. Câu tả ảnh thật: \"A small river running over rocks into a big lake\" · \"Con sông nhỏ chảy qua đá đổ vào một hồ lớn\"."
+    },
+    "q1": {
+      "same_as": "learn.explore.explore_join"
+    },
+    "q1.q1_field": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Pangetkon,_Shan_Hills,_Myanmar,_Single_tree_in_the_field,_blue_sky,_landscape_in_remote_Myanmar.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Pangetkon%2C_Shan_Hills%2C_Myanmar%2C_Single_tree_in_the_field%2C_blue_sky%2C_landscape_in_remote_Myanmar.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Pangetkon, Shan Hills, Myanmar, Single tree in the field, blue sky, landscape in remote Myanmar",
+      "author": "Vyacheslav Argenberg",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "crop": {
+        "left": 0.3411,
+        "top": 0.38,
+        "width": 0.4777,
+        "height": 0.3399
+      },
+      "note": "SK-068 (designer 24/11): chép mục nuoc-doi-dang/khong-khi-o-quanh-ta learn.explore.explore_sky (luật ảnh 10: đã mở lại), cắt riêng 5:2 cho chỗ dùng này. Vyacheslav Argenberg (CC BY 4.0), cao nguyên Shan: trời xanh trong không mây trên cánh đồng cỏ xanh, một cây đơn độc; không người, nhà, dây điện. Ảnh phong cảnh, không phải bản đồ hay ảnh vệ tinh."
+    },
+    "q1.q1_mountain": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Boulder_Canyon_Trail,_looking_back_up_trail_towards_Boulder_Basin_and_Palamino_Mountain_(3299555180).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Boulder_Canyon_Trail%2C_looking_back_up_trail_towards_Boulder_Basin_and_Palamino_Mountain_%283299555180%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Boulder Canyon Trail, looking back up trail towards Boulder Basin and Palamino Mountain (3299555180)",
+      "author": "Deborah Lee Soltesz from Flagstaff, AZ",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0.1813,
+        "top": 0.38,
+        "width": 0.6375,
+        "height": 0.34
+      },
+      "note": "SK-068 (designer 24/11): chép mục nuoc-doi-dang/the-ran-long-va-khi learn.explore.explore_around (luật ảnh 10: đã mở lại), cắt riêng 5:2 cho chỗ dùng này. Deborah Lee Soltesz (CC0), Arizona: lòng suối đá cuội lớn trong thung lũng núi, trời xanh có mây; không người, cầu, nhà."
+    },
+    "q1.q1_sea": {
+      "same_as": "tray_shallows",
+      "lesson": "dai-duong/day-bien-co-gi"
+    },
+    "q2": {
+      "same_as": "q3_waterfall",
+      "lesson": "nuoc-doi-dang/the-ran-long-va-khi"
+    },
+    "q2.q2_mouth": {
+      "same_as": "learn.explore.explore_downhill"
+    },
+    "q2.q2_source": {
+      "same_as": "learn.explore.explore_source"
+    },
+    "q2.q2_cloud": {
+      "same_as": "explore_cloudy",
+      "lesson": "thoi-tiet-va-thien-tai/nang-mua-gio-may"
+    },
+    "q3": {
+      "same_as": "tray_stream",
+      "lesson": "be-mat-trai-dat/dat-va-nuoc-tren-trai-dat"
+    },
+    "q3.q3_snow": {
+      "same_as": "explore_melt",
+      "lesson": "nuoc-doi-dang/bang-tan-nuoc-dong-bang"
+    },
+    "q3.q3_waves": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Northern_coast_Crete_rocks_waves_detail.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Northern_coast_Crete_rocks_waves_detail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Northern coast Crete rocks waves detail",
+      "author": "Jebulon",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "note": "SK-068 (designer 24/11). Jebulon (CC0), bờ bắc Crete. Lệch brief: bãi cát lẫn đá, không bãi cát trơn. Câu tả ảnh thật: \"Waves breaking on a stony beach\" · \"Sóng vỗ vào bãi biển có đá\"."
+    },
+    "q3.q3_rain": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Thunderstorm_over_Yellowstone_Lake,_Mt_(686aaa1f-a36d-4470-a6ef-aad316832529).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/77/Thunderstorm_over_Yellowstone_Lake%2C_Mt_%28686aaa1f-a36d-4470-a6ef-aad316832529%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Thunderstorm over Yellowstone Lake, Mt",
+      "author": "NPS/Jim Peaco",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Thunderstorm_over_Yellowstone_Lake,_Mt_(686aaa1f-a36d-4470-a6ef-aad316832529).jpg",
+      "crop": {
+        "left": 0.2,
+        "top": 0,
+        "width": 0.5333,
+        "height": 1
+      },
+      "note": "SK-068 designer sửa theo tester vòng 2 (25/11). NPS/Jim Peaco (PD), dông trên hồ Yellowstone: màn mưa xám rơi rõ từ mây đen xuống hồ, núi tuyết xa. Thay \"Rain shower in the distance\" (hàng rào ống thép, dây điện, cột điện). Cắt 4:5 quanh màn mưa. Bài 6 q6 dùng cùng ảnh (mục riêng, khung 4:3). Nguồn 2000x1333. Câu tả ảnh thật: \"Heavy rain falling from dark clouds over a lake\" · \"Mưa nặng hạt rơi từ mây đen xuống mặt hồ\"."
+    },
+    "q3.q3_sand": {
+      "same_as": "tray_sand",
+      "lesson": "nuoc-doi-dang/the-ran-long-va-khi"
+    },
+    "q3.q3_spring": {
+      "same_as": "tray.tray_spring"
+    },
+    "q4": {
+      "own": {
+        "file": "content/images/own/song-ho-va-vong-tuan-hoan-nuoc/song-bat-dau-tu-dau.q4.jpg",
+        "method": "drawn"
+      },
+      "title": "A snowy mountain top under a blue sky",
+      "note": "SK-068 (designer 24/11). Giấy cắt style E, script design/illustrations/song-ho-va-vong-tuan-hoan-nuoc/render.mjs (cảnh ở scenes.mjs); không chữ, số, mũi tên, nét viền."
+    },
+    "q4.q4_plain": {
+      "own": {
+        "file": "content/images/own/song-ho-va-vong-tuan-hoan-nuoc/song-bat-dau-tu-dau.q4.q4_plain.jpg",
+        "method": "drawn"
+      },
+      "title": "A wide river bending across flat land",
+      "note": "SK-068 (designer 24/11). Giấy cắt style E, script design/illustrations/song-ho-va-vong-tuan-hoan-nuoc/render.mjs (cảnh ở scenes.mjs); không chữ, số, mũi tên, nét viền."
+    },
+    "q4.q4_source": {
+      "own": {
+        "file": "content/images/own/song-ho-va-vong-tuan-hoan-nuoc/song-bat-dau-tu-dau.q4.q4_source.jpg",
+        "method": "drawn"
+      },
+      "title": "A thin stream starting below the snow",
+      "note": "SK-068 (designer 24/11). Giấy cắt style E, script design/illustrations/song-ho-va-vong-tuan-hoan-nuoc/render.mjs (cảnh ở scenes.mjs); không chữ, số, mũi tên, nét viền."
+    },
+    "q4.q4_mouth": {
+      "own": {
+        "file": "content/images/own/song-ho-va-vong-tuan-hoan-nuoc/song-bat-dau-tu-dau.q4.q4_mouth.jpg",
+        "method": "drawn"
+      },
+      "title": "A river pouring into the sea",
+      "note": "SK-068 (designer 24/11). Giấy cắt style E, script design/illustrations/song-ho-va-vong-tuan-hoan-nuoc/render.mjs (cảnh ở scenes.mjs); không chữ, số, mũi tên, nét viền."
+    },
+    "q4.q4_streams": {
+      "own": {
+        "file": "content/images/own/song-ho-va-vong-tuan-hoan-nuoc/song-bat-dau-tu-dau.q4.q4_streams.jpg",
+        "method": "drawn"
+      },
+      "title": "Two forest streams joining into one",
+      "note": "SK-068 (designer 24/11). Giấy cắt style E, script design/illustrations/song-ho-va-vong-tuan-hoan-nuoc/render.mjs (cảnh ở scenes.mjs); không chữ, số, mũi tên, nét viền."
+    },
+    "q5": {
+      "same_as": "learn.explore.explore_join"
+    },
+    "q6": {
+      "same_as": "learn.explore.explore_recall"
+    },
+    "vocab.source": {
+      "same_as": "learn.explore.explore_source"
+    },
+    "vocab.stream": {
+      "same_as": "tray_stream",
+      "lesson": "be-mat-trai-dat/dat-va-nuoc-tren-trai-dat"
+    },
+    "vocab.downhill": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Whirinaki_Forest_Iconic_Waterfall.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Whirinaki_Forest_Iconic_Waterfall.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Whirinaki Forest Iconic Waterfall",
+      "author": "Graeme Churchard",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.0,
+        "top": 0.1719,
+        "width": 1.0,
+        "height": 0.5624
+      },
+      "note": "SK-068 (designer 24/11): chép mục nuoc-doi-dang/the-ran-long-va-khi q3.q3_waterfall (luật ảnh 10: đã mở lại), cắt riêng 4:3 cho chỗ dùng này. Graeme Churchard (CC BY 2.0), rừng Whirinaki (Niu Di-lân): thác nước trắng đổ xuống vách đá giữa rừng dương xỉ; không người, cầu, biển báo."
+    },
+    "vocab.river_mouth": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Elwha_river_mouth_coast_delta_restoration_project_science_aerial_NPS_photo_2005_(17325108891).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/11/Elwha_river_mouth_coast_delta_restoration_project_science_aerial_NPS_photo_2005_%2817325108891%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "A river flowing into the sea",
+      "author": "Olympic National Park",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Elwha_river_mouth_coast_delta_restoration_project_science_aerial_NPS_photo_2005_(17325108891).jpg",
+      "crop": {
+        "left": 0.15,
+        "top": 0.281,
+        "width": 0.64,
+        "height": 0.719
+      },
+      "note": "SK-068 designer sửa theo tester vòng 2 (25/11). Mục riêng (luật 10, không sửa da-va-dat/da-bi-bao-mon-theo-thoi-gian q4): cùng ảnh cửa sông Elwha (Olympic NP, PD, bản gốc 1280×854), cắt lại bỏ dải trên có xóm nhà, ruộng, cột ăng-ten; còn sông đổ ra biển, bãi bồi, rừng bờ bên kia. Câu tả ảnh thật: \"A river flowing out into the misty sea\" · \"Dòng sông chảy ra biển có sương mờ\"."
+    },
+    "vocab.spring": {
+      "same_as": "vocab.spring",
+      "lesson": "song-ho-va-vong-tuan-hoan-nuoc/nuoc-ngam",
+      "note": "SK-068 designer sửa theo tester vòng 2 (25/11): thẻ từ spring dùng hình giấy cắt chân đồi có nước ngầm chảy ra (bài 5), thay ảnh Cave Spring không thấy nước."
+    },
+    "reward.mountain_stream_card": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Water_scenery_along_the_Bradley_Fork_Trail_(57af438b-ef74-46ff-9f92-1aaa57d4b04c).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Water_scenery_along_the_Bradley_Fork_Trail_%2857af438b-ef74-46ff-9f92-1aaa57d4b04c%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Water scenery along the Bradley Fork Trail",
+      "author": "NPS Photo",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Water_scenery_along_the_Bradley_Fork_Trail_(57af438b-ef74-46ff-9f92-1aaa57d4b04c).jpg",
+      "note": "SK-068 (designer 24/11). NPS (PD), Bradley Fork, Great Smoky Mountains. Đá ít rêu hơn brief. Câu tả ảnh thật: \"A clear stream running over rocks in a green forest\" · \"Suối trong chảy qua đá giữa rừng xanh\"."
+    }
+  }
+}

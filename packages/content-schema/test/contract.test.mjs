@@ -24,7 +24,7 @@ const CONTRACT = {
   Reward: "collectible?",
   BlockBase: BLOCK_BASE,
   ExploreGroups: `${BLOCK_BASE} prompt groups complete_when`,
-  ExploreGroup: "key label color sentence image? examples",
+  ExploreGroup: "key label color sentence image? examples fact?",
   SentenceCard: `${BLOCK_BASE} text image?`,
   WordList: `${BLOCK_BASE} title? term_keys`,
   BuildTray: `${BLOCK_BASE} prompt capacity groups items messages success_when`,

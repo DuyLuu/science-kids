@@ -264,6 +264,10 @@
           },
           "minItems": 1,
           "maxItems": 4
+        },
+        "fact": {
+          "$ref": "common.schema.json#/$defs/Spoken",
+          "description": "Bé có biết? Một câu gây tò mò của trang (SK-070, Explorer). Tuỳ chọn; có thì app in ra và đọc sau sentence, không đọc examples."
         }
       },
       "required": [

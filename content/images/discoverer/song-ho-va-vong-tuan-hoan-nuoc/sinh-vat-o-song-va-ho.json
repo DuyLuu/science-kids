@@ -1,0 +1,302 @@
+{
+  "note": "SK-068 (designer 24/11). Discoverer #10 Sông, hồ và vòng tuần hoàn nước. Ảnh chỉ CC0, Public domain, CC BY (ghi công), đã mở trang gốc (wikitext, extmetadata), credit qua hàm của content-cli. Hình giấy cắt style E ở content/images/own/song-ho-va-vong-tuan-hoan-nuoc/ (script design/illustrations/song-ho-va-vong-tuan-hoan-nuoc/render.mjs). Ảnh mượn chủ đề khác đã mở lại (luật ảnh 10); tray_pond (be-mat-trai-dat) và explore_fish (ca-va-luong-cu) có lỗi nên thay bằng mục riêng ở đây.",
+  "images": {
+    "w1": {
+      "same_as": "explore_freeze",
+      "lesson": "nuoc-doi-dang/bang-tan-nuoc-dong-bang"
+    },
+    "w2": {
+      "same_as": "tray_stream",
+      "lesson": "be-mat-trai-dat/dat-va-nuoc-tren-trai-dat"
+    },
+    "w3": {
+      "same_as": "explore_oasis",
+      "lesson": "song-ho-va-vong-tuan-hoan-nuoc/nuoc-ngam"
+    },
+    "learn.explore.explore_recall": {
+      "same_as": "tray_frog",
+      "lesson": "khung-long/trai-dat-rat-lau-ve-truoc"
+    },
+    "learn.explore.explore_fresh": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Coho_salmon_Big_Quilcene_River_4_December_2021.png",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/12/Coho_salmon_Big_Quilcene_River_4_December_2021.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Coho salmon Big Quilcene River 4 December 2021",
+      "author": "Roger Tabor/USFWS",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Coho_salmon_Big_Quilcene_River_4_December_2021.png",
+      "note": "SK-068 (designer 24/11). Roger Tabor / USFWS (PD), sông Big Quilcene. Lệch brief: cá hồi lớn, không cá nhỏ; không thấy cây thuỷ sinh. Câu tả ảnh thật: \"Many salmon swimming over pebbles in a clear river\" · \"Đàn cá hồi bơi trên nền sỏi trong sông trong\"."
+    },
+    "learn.explore.explore_young": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:A_teneral_Odonate_emerging_from_nymph_01.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/70/A_teneral_Odonate_emerging_from_nymph_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "A teneral Odonate emerging from nymph 01",
+      "author": "Kingshuk Mondal",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "note": "SK-068 (designer 24/11). Kingshuk Mondal (CC BY 4.0). Bám trên cọc gỗ, nền đen (đèn chớp). Chưa chắc là chuồn chuồn ngô hay chuồn chuồn kim: tester xem. Câu tả ảnh thật: \"A new dragonfly with soft, shiny wings beside its empty skin, at night\" · \"Chuồn chuồn vừa lột xác, cánh còn mềm óng, cạnh lớp vỏ cũ, lúc ban đêm\"."
+    },
+    "learn.explore.explore_fast_still": {
+      "composed": {
+        "file": "content/images/composed/song-ho-va-vong-tuan-hoan-nuoc/sinh-vat-o-song-va-ho.learn.explore.explore_fast_still.jpg",
+        "parts": [
+          {
+            "same_as": "q5"
+          },
+          {
+            "same_as": "q3.q3_pond"
+          }
+        ]
+      },
+      "title": "A rushing stream above a still pond",
+      "note": "SK-068 designer sửa theo tester vòng 2 (25/11). Ghép lại (script design/illustrations/song-ho-va-vong-tuan-hoan-nuoc/compose.mjs), cùng bố cục nền giấy kem: trên là suối xiết (q5), dưới là ao Crosagny phủ lá súng có lau sậy (q3_pond mới); không chữ, mũi tên. Câu tả ảnh thật: \"A rushing stream above a still pond with lily leaves\" · \"Suối chảy xiết ở trên, ao lặng phủ lá súng ở dưới\"."
+    },
+    "learn.explore.explore_bank": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:River_Otter_(Lontra_canadensis).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/River_Otter_%28Lontra_canadensis%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "River Otter (Lontra canadensis)",
+      "author": "Neal Herbert",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:River_Otter_(Lontra_canadensis).jpg",
+      "note": "SK-068 (designer 24/11). Neal Herbert / NPS (PD), Yellowstone. Lệch brief: bơi trên nước, không ngồi trên đá. Câu tả ảnh thật: \"A river otter swimming with its head above the water\" · \"Rái cá bơi, đầu nhô trên mặt nước\"."
+    },
+    "tray.tray_starfish": {
+      "same_as": "tray_starfish",
+      "lesson": "dai-duong/bo-bien-va-vung-trieu"
+    },
+    "tray.tray_lotus": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Lotus_flower_(978659).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Lotus_flower_%28978659%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Lotus flower (978659)",
+      "author": "Hong Zhang ( jennyzhh2008 )",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "note": "SK-068 (designer 24/11): chép mục goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha w1.w1_lotus (nhóm tuổi khác, same_as không trỏ được; luật ảnh 10: đã mở lại). SK-043 (designer 13/11): crop cho khung thẻ 3 lựa chọn 5:2, con vật nằm trọn trong khung."
+    },
+    "tray.tray_nymph": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Dragonfly_Larva_-_Flickr_-_treegrow.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Dragonfly_Larva_-_Flickr_-_treegrow.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Dragonfly Larva - Flickr - treegrow",
+      "author": "Katja Schulz from Washington, D. C., USA",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "note": "SK-068 designer sửa theo tester vòng 2 (25/11). Cùng ảnh ấu trùng chuồn chuồn (Katja Schulz, CC BY 2.0; tester đã xác nhận đúng Anisoptera), cắt vuông sát con vật (tester vòng 2: ở ô 101 px lẫn vào nền bùn). Câu tả ảnh thật: \"A young dragonfly underwater on a muddy stone\" · \"Ấu trùng chuồn chuồn dưới nước trên hòn đá bùn\".",
+      "crop": {
+        "left": 0.27,
+        "top": 0.25,
+        "width": 0.5,
+        "height": 0.6667
+      }
+    },
+    "tray.tray_carp": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Karpfen_(159381151).jpeg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Karpfen_%28159381151%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Karpfen",
+      "author": "Sven Riewe",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "note": "SK-068 (designer 24/11). Sven Riewe (CC0, nguồn 500px). Thay ảnh 'Карп' (ca-va-luong-cu explore_fish: nền đen, nghi trong bể nuôi). Câu tả ảnh thật: \"A carp swimming in green lake water\" · \"Cá chép bơi trong nước hồ xanh\"."
+    },
+    "tray.tray_reef_fish": {
+      "same_as": "tray_reef_fish",
+      "lesson": "dai-duong/ran-san-ho"
+    },
+    "tray.tray_water_lily": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:American_White_Waterlily_Nymphaea_Odorata_Moraine_Hills_State_Park_Illinois_2024-0133.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/American_White_Waterlily_Nymphaea_Odorata_Moraine_Hills_State_Park_Illinois_2024-0133.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "American White Waterlily Nymphaea Odorata Moraine Hills State Park Illinois 2024-0133",
+      "author": "Prburley",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "note": "SK-068 (designer 24/11). Prburley (CC BY 4.0), Nymphaea odorata, Illinois; nhìn từ trên xuống. Câu tả ảnh thật: \"A white water lily among floating leaves\" · \"Hoa súng trắng giữa những lá nổi\"."
+    },
+    "tray.tray_tadpoles": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Tadpoles_in_Viksjoen_Ale_municipality_Vastergotland_Sweden_on_May_16_2024.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Tadpoles_in_Viksjoen_Ale_municipality_Vastergotland_Sweden_on_May_16_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Tadpoles in Viksjoen Ale municipality Vastergotland Sweden on May 16 2024",
+      "author": "R. Henrik Nilsson",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "note": "SK-068 (designer 24/11). R. Henrik Nilsson (CC BY 4.0), hồ Viksjön, Thuỵ Điển. Thay ảnh Tadpoles-338633 (ca-va-luong-cu explore_tadpoles: bản xử lý chỉ 576–597 px, dưới ngưỡng 600). Câu tả ảnh thật: \"Many black tadpoles in clear, shallow lake water\" · \"Rất nhiều nòng nọc đen trong nước hồ nông, trong\"."
+    },
+    "tray.tray_pond_fish": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Bluegill_fish_lepomis_macrochirus_freshwater_fish_underwater_in_natural_habitat.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Bluegill_fish_lepomis_macrochirus_freshwater_fish_underwater_in_natural_habitat.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Bluegill fish lepomis macrochirus freshwater fish underwater in natural habitat",
+      "author": "Tetzner Tom, U.S. Fish and Wildlife Service",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Bluegill_fish_lepomis_macrochirus_freshwater_fish_underwater_in_natural_habitat.jpg",
+      "note": "SK-068 (designer 24/11). Tom Tetzner / USFWS (PD). Nước ngả vàng; không thấy cây thuỷ sinh. Câu tả ảnh thật: \"A bluegill sunfish swimming in golden water\" · \"Cá thái dương bơi trong làn nước vàng\"."
+    },
+    "q1": {
+      "same_as": "learn.explore.explore_fresh"
+    },
+    "q1.q1_turtle": {
+      "same_as": "tray_turtle",
+      "lesson": "dai-duong/ran-san-ho"
+    },
+    "q1.q1_carp": {
+      "same_as": "tray.tray_carp"
+    },
+    "q1.q1_whale": {
+      "same_as": "tray_pacific",
+      "lesson": "be-mat-trai-dat/cac-chau-luc-va-dai-duong"
+    },
+    "q2": {
+      "same_as": "tray.tray_water_lily"
+    },
+    "q2.q2_tide": {
+      "same_as": "tray_low_rocks",
+      "lesson": "dai-duong/song-va-thuy-trieu"
+    },
+    "q2.q2_current": {
+      "same_as": "explore_signs",
+      "lesson": "nuoc-doi-dang/khong-khi-o-quanh-ta"
+    },
+    "q2.q2_wave": {
+      "same_as": "explore_wind",
+      "lesson": "dai-duong/song-va-thuy-trieu"
+    },
+    "q3": {
+      "same_as": "tray.tray_nymph"
+    },
+    "q3.q3_pool": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Tidal_pool_at_San_Simeon_Point_with_purple_starfish_and_green_sea_anemones_(19590418240).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/63/Tidal_pool_at_San_Simeon_Point_with_purple_starfish_and_green_sea_anemones_%2819590418240%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "A rocky pool full of sea life",
+      "author": "NOAA Photo Library",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Tidal_pool_at_San_Simeon_Point_with_purple_starfish_and_green_sea_anemones_(19590418240).jpg",
+      "crop": {
+        "left": 0.2677,
+        "top": 0.3799,
+        "width": 0.5647,
+        "height": 0.3402
+      },
+      "note": "SK-068 (designer 24/11): chép mục dai-duong/bo-bien-va-vung-trieu learn.explore.explore_pool (luật ảnh 10: đã mở lại), cắt riêng 5:2 cho chỗ dùng này. NOAA Photo Library amer0328 (Robert Schwemmer, NOAA ONMS; PD), San Simeon: vũng triều trong có sao biển tím, hải quỳ xanh; không người, không ốc mượn hồn (câu w1 bài 8 hỏi con vật đó). Crop 0,85:1."
+    },
+    "q3.q3_pond": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:N%C3%A9nuphars_%26_roseaux_@_%C3%89tang_de_Crosagny_@_Albens_(50866215626).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/71/N%C3%A9nuphars_%26_roseaux_%40_%C3%89tang_de_Crosagny_%40_Albens_%2850866215626%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Nénuphars & roseaux @ Étang de Crosagny @ Albens (50866215626)",
+      "author": "Guilhem Vellut from Annecy, France",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0,
+        "top": 0.4,
+        "width": 1,
+        "height": 0.5333
+      },
+      "note": "SK-068 designer sửa theo tester vòng 2 (25/11). Cùng ảnh ao Crosagny (Guilhem Vellut, CC BY 2.0) với bài 4 q2; cắt riêng 5:2 lấy lau sậy và mặt ao phủ lá súng. Thay Water lily pads ponds (nguồn 1000 px). Phần dưới hình ghép explore_fast_still dùng lại. Nguồn 4864x3648. Câu tả ảnh thật: \"A pond covered in water lily leaves, with reeds\" · \"Ao phủ đầy lá súng, có lau sậy quanh bờ\"."
+    },
+    "q3.q3_sea": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Pacific_Ocean_-_panoramio_-_---%3DXEON%3D---_(1).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/86/Pacific_Ocean_-_panoramio_-_---%3DXEON%3D---_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Pacific Ocean - panoramio - ---=XEON=--- (1)",
+      "author": "---=XEON=---",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "crop": {
+        "left": 0.125,
+        "top": 0.3,
+        "width": 0.75,
+        "height": 0.4
+      },
+      "note": "SK-068 (designer 24/11): chép mục da-va-dat/vo-trai-dat tray.tray_deep_ocean (luật ảnh 10: đã mở lại), cắt riêng 5:2 cho chỗ dùng này. Designer (agent) 22/11: mặt Thái Bình Dương xanh thẫm tới chân trời, không đất liền, đảo hay thuyền. Cắt vuông."
+    },
+    "q4": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Great_Pond_Snail_._Lymnaea_stagnalis_(42777690721).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/74/Great_Pond_Snail_._Lymnaea_stagnalis_%2842777690721%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Great Pond Snail . Lymnaea stagnalis (42777690721)",
+      "author": "gailhampshire from Cradley, Malvern, U.K",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "note": "SK-068 (designer 24/11). gailhampshire (CC BY 2.0), Lymnaea stagnalis, Anh. Lệch brief: trên đáy, không trên lá. Câu tả ảnh thật: \"A pond snail on the muddy bottom of a pond\" · \"Ốc ao bò trên đáy ao bùn\"."
+    },
+    "q4.q4_bar_stream": {
+      "same_as": "explore_around",
+      "lesson": "nuoc-doi-dang/the-ran-long-va-khi"
+    },
+    "q4.q4_bar_river": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Rocks_and_Small_Rapids_in_the_Conasauga_River_(5812230456).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Rocks_and_Small_Rapids_in_the_Conasauga_River_%285812230456%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Rocks and Small Rapids in the Conasauga River (5812230456)",
+      "author": "U.S. Fish and Wildlife Service Southeast Region",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Rocks_and_Small_Rapids_in_the_Conasauga_River_(5812230456).jpg",
+      "note": "SK-068 (designer 24/11). USFWS (PD), sông Conasauga. Câu tả ảnh thật: \"A calm river with rocks and green forest on the far bank\" · \"Dòng sông lặng có đá và rừng xanh ở bờ bên kia\"."
+    },
+    "q4.q4_bar_pond": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Friends_Pond_(10997925726).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Friends_Pond_%2810997925726%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Friends Pond (10997925726)",
+      "author": "USFWS Mountain-Prairie",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.08,
+        "top": 0,
+        "width": 0.92,
+        "height": 1
+      },
+      "note": "SK-068 designer sửa theo tester vòng 2 (25/11). USFWS Mountain-Prairie (CC BY 2.0), Friends Pond: ao lặng có lau sậy ở tiền cảnh, bóng cây và trời in trên mặt nước; cảnh rộng cùng kiểu cột \"suối\", \"sông\" (tester vòng 2: ảnh cũ là cận cảnh hoa sen). Cắt bỏ mép trái có mái nhà xa. Nguồn 1600x1200. Câu tả ảnh thật: \"A still pond with reeds and trees reflected\" · \"Ao nước lặng có lau sậy, bóng cây in trên mặt nước\"."
+    },
+    "q5": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Cascade_creek_teton_20100822_122124_1.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Cascade_creek_teton_20100822_122124_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Cascade creek teton 20100822 122124 1",
+      "author": "G. Edward Johnson",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "note": "SK-068 (designer 24/11). G. Edward Johnson (CC BY 3.0), Cascade Creek, Grand Teton. Câu tả ảnh thật: \"A fast stream foaming over rocks in a forest\" · \"Suối chảy xiết sủi bọt qua đá giữa rừng\"."
+    },
+    "q6": {
+      "same_as": "tray_dragonfly",
+      "lesson": "khung-long/trai-dat-rat-lau-ve-truoc"
+    },
+    "vocab.freshwater": {
+      "same_as": "learn.explore.explore_fresh"
+    },
+    "vocab.dragonfly": {
+      "same_as": "tray_dragonfly",
+      "lesson": "khung-long/trai-dat-rat-lau-ve-truoc",
+      "note": "SK-068 designer sửa theo tester vòng 2 (25/11): thẻ từ dragonfly dùng ảnh chuồn chuồn trưởng thành đậu cành (q6, cùng trỏ tray_dragonfly của khung-long/trai-dat-rat-lau-ve-truoc) thay con vừa lột xác chụp đêm; ảnh lột xác chỉ còn ở ô Học explore_young."
+    },
+    "vocab.current": {
+      "same_as": "explore_signs",
+      "lesson": "nuoc-doi-dang/khong-khi-o-quanh-ta"
+    },
+    "vocab.tadpole": {
+      "same_as": "tray.tray_tadpoles"
+    },
+    "vocab.otter": {
+      "same_as": "learn.explore.explore_bank"
+    },
+    "reward.platypus_card": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ornithorhynchus_anatinus_254191145.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Ornithorhynchus_anatinus_254191145.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Ornithorhynchus anatinus 254191145",
+      "author": "george_vaughan",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "note": "SK-068 (designer 24/11). george_vaughan (CC0, iNaturalist), ngoài tự nhiên. Câu tả ảnh thật: \"A platypus swimming at the top of a dark river\" · \"Thú mỏ vịt bơi trên mặt sông sẫm\"."
+    }
+  }
+}

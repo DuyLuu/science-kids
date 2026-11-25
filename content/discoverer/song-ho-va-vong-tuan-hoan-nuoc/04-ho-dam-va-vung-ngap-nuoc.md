@@ -1,0 +1,699 @@
+---
+id: 7cacdc28-bd25-46e3-be67-71b1748c3766
+topic: song-ho-va-vong-tuan-hoan-nuoc
+slug: ho-dam-va-vung-ngap-nuoc
+order: 4
+stage: core
+est_minutes: 9
+sensitive: false
+archived: false
+ai_draft: true
+---
+
+## Tiêu đề
+en: Lakes, ponds and wetlands
+vi: Hồ, đầm và vùng ngập nước
+> Khớp từng chữ danh mục (`new-rivers-and-lakes` bài 4). `est_minutes: 9` vì có năm ô Học (một ô "Cùng người lớn").
+
+## Mục tiêu
+en: I can tell how lakes form and what wetlands do.
+vi: Em kể được hồ hình thành thế nào và vùng ngập nước làm gì.
+> Trạng thái: **nháp do AI soạn (content-editor), chưa duyệt.** Ticket SK-068, ngày 24/11/2026. Mọi dòng `id:` để trống.
+> G1–G5: ý chính chỉ có hồ, chỗ trũng, sông băng, núi lửa, sông, vùng ngập nước, chim. Ví dụ nơi khác (hồ Crây-tơ, Ngũ Đại Hồ, Ê-vơ-glây ở Bắc Mỹ; hồ Bai-can ở Nga; Pan-ta-nan ở Nam Mỹ) đứng cạnh hồ Ba Bể, Biển Hồ Plây-cu, Tràm Chim.
+> Kế thừa: ô Học đầu nhắc lại Explorer *Núi, sông và biển* bài 4 (hồ có đất bao quanh) và Explorer *Rừng ngập mặn và đầm lầy* (đầm lầy có chim, cá, cua), mỗi ý một câu, chỉ ở ô Học. Ô Chim dừng chân dùng lại từ `migrate` của *Cá voi và rùa biển đi xa*.
+> "Đầm" trong tên bài là vùng nước nông có cây (đầm sen); "đầm lầy" là marsh, swamp (bảng Tên gọi ở `_topic.md`).
+> Không dạy: hồ nhân tạo, hồ chứa, đập (#14); hồ nước mặn (*Đại dương* bài 2 đã dùng); rừng ngập mặn, cây thích nghi (#11 bài 9); bảo tồn, khu Ramsar (#14 bài 6); hồ do đứt gãy (hồ Bai-can chỉ một câu ở `feedback` câu q3).
+> An toàn: chỉ ở ô "Cùng người lớn" (SK-068 mục D). Không câu Khởi động, Quiz nào hỏi về an toàn, bơi, lội.
+
+## Ý chính
+1.en: A lake fills a low hollow in the land. Glaciers, volcanoes or rivers make the hollow.
+1.vi: Hồ là chỗ trũng đầy nước. Sông băng, núi lửa hay dòng sông tạo ra chỗ trũng ấy.
+2.en: A wetland soaks up water like a sponge. Then it lets the water out slowly.
+2.vi: Vùng ngập nước giữ nước như miếng bọt biển, rồi nhả nước ra dần dần.
+3.en: Migrating birds stop at wetlands to rest and feed.
+3.vi: Chim di cư dừng chân ở vùng ngập nước để nghỉ và kiếm ăn.
+> Ba ý của SK-068 mục B bài 4 (bản rà 20/11 mục 8.1), sửa chữ, không đổi ý. Ý một tách hai câu (chín và tám từ EN); ý hai tách hai câu (tám và bảy từ).
+> [CẦN KIỂM] Phần lớn hồ trên Trái Đất do sông băng khoét (vùng Ca-na-đa, Bắc Âu): **chưa có nguồn** (tester vòng 1, 24/11: USGS không nói câu này; người duyệt tra). Hồ miệng núi lửa, hồ hình móng ngựa do sông (National Geographic Education, mục "Lake"). Chữ cho trẻ không nói "phần lớn hồ do sông băng"; chỉ nói "phần lớn hồ là hồ tự nhiên" (câu q6). Vùng ngập nước giữ nước "như miếng bọt biển": cách nói của U.S. EPA ("Wetlands function as natural sponges") và USGS.
+
+## Khởi động
+
+> Ba câu `true_false`, DOK một, trỏ ba bài Discoverer (bảng Khởi động ở `_topic.md`). Bài này là bài thứ sáu mươi tư của Discoverer.
+> - w1 ôn bài 3 (hôm trước): sông chậm lại thì cát bùn lắng (ý chính một bài 3).
+> - w2 ôn *Cá voi và rùa biển đi xa* (mười ba bài trước): rùa biển sống ngoài biển. Đáp án Sai (quan niệm `sea_turtles_live_on_beach`). Nhắc từ `migrate` trước ô Chim dừng chân.
+> - w3 ôn *Băng ở hai cực và trên núi cao* (bốn bài trước): sông băng là lớp băng dày trượt xuống núi. Giải thích khi đúng bắc cầu sang ý chính một (sông băng khoét chỗ trũng).
+
+### w1
+id: 790737d2-e50c-4445-92d8-482fadb5223d
+format: true_false
+version: 1
+dok: 1
+recall_from.kind: lesson
+recall_from.lesson: song-ho-va-vong-tuan-hoan-nuoc/song-boi-dat
+prompt.en: When a river slows, its sand and mud settle.
+prompt.vi: Sông chảy chậm lại thì cát và bùn lắng xuống.
+image.brief: Dùng lại hình `explore_recall` ở bài `song-ho-va-vong-tuan-hoan-nuoc/song-boi-dat`. Từ khoá tìm ảnh (EN): muddy brown river green hills
+image.alt.en: A wide, muddy brown river between green forests
+image.alt.vi: Dòng sông rộng nước nâu đục giữa rừng xanh
+answer: true
+hint.en: Think of a still jar of muddy water.
+hint.vi: Em nghĩ tới lọ nước bùn để yên nhé.
+explanation_correct.en: Yes! That is how sandbanks and deltas grow.
+explanation_correct.vi: Đúng rồi! Nhờ thế mà bãi bồi và châu thổ lớn dần.
+explanation_wrong.en: Slow water drops its sand and mud. They settle.
+explanation_wrong.vi: Nước chậm thả cát và bùn xuống. Cát bùn lắng lại.
+feedback_false.en: Slow water cannot carry mud, so the mud settles.
+feedback_false.vi: Nước chậm không cuốn được bùn, nên bùn lắng xuống.
+> Câu khẳng định đúng nguyên ý chính một bài 3.
+
+### w2
+id: 811e1796-59ca-4393-8525-f2b21b1aebc8
+format: true_false
+version: 1
+dok: 1
+recall_from.kind: lesson
+recall_from.lesson: dai-duong/ca-voi-va-rua-bien-di-xa
+prompt.en: Sea turtles spend their whole lives on the beach.
+prompt.vi: Rùa biển sống cả đời trên bãi biển.
+image.brief: Dùng lại hình `explore_turtle` ở bài `dai-duong/ca-voi-va-rua-bien-di-xa`. Từ khoá tìm ảnh (EN): Chelonia mydas; green sea turtle swimming
+image.alt.en: A sea turtle swimming
+image.alt.vi: Rùa biển đang bơi
+answer: false
+hint.en: Think where a mother turtle goes after laying eggs.
+hint.vi: Em nghĩ xem đẻ trứng xong, rùa mẹ đi đâu nhé.
+explanation_correct.en: Sea turtles live at sea. Mother turtles come to the beach to lay eggs.
+explanation_correct.vi: Rùa biển sống ngoài biển. Rùa mẹ lên bãi biển để đẻ trứng.
+explanation_wrong.en: Sea turtles live and swim at sea. They migrate far.
+explanation_wrong.vi: Rùa biển sống và bơi ngoài biển. Chúng di cư rất xa.
+feedback_true.en: Turtles come ashore only to lay eggs, then swim away.
+feedback_true.vi: Rùa chỉ lên bờ để đẻ trứng, rồi lại bơi đi.
+> Đáp án Sai; `explanation_correct` đúng nguyên ý chính ba của bài được ôn (hai câu, năm và chín từ EN), đứng một mình được. `explanation_wrong` nhắc chữ "migrate" trước ô Chim dừng chân.
+
+### w3
+id: 3c5ac70e-0545-43b3-a939-7c2992214580
+format: true_false
+version: 1
+dok: 1
+recall_from.kind: lesson
+recall_from.lesson: nuoc-doi-dang/bang-o-hai-cuc-va-tren-nui-cao
+prompt.en: A glacier is thick ice that slides slowly downhill.
+prompt.vi: Sông băng là lớp băng rất dày, trượt rất chậm xuống núi.
+image.brief: Dùng lại hình `explore_glacier` ở bài `nuoc-doi-dang/bang-o-hai-cuc-va-tren-nui-cao`. Từ khoá tìm ảnh (EN): valley glacier Alaska NPS
+image.alt.en: A wide band of ice between mountains
+image.alt.vi: Dải băng rộng nằm giữa những ngọn núi
+answer: true
+hint.en: Think what glaciers are made of, and how they move.
+hint.vi: Em nghĩ xem sông băng làm bằng gì, trôi thế nào nhé.
+explanation_correct.en: Yes! As glaciers slide, they can dig deep hollows.
+explanation_correct.vi: Đúng rồi! Sông băng trượt đi, khoét nên những chỗ trũng sâu.
+explanation_wrong.en: A glacier is thick ice. It slides very slowly downhill.
+explanation_wrong.vi: Sông băng là lớp băng rất dày. Nó trượt rất chậm xuống núi.
+feedback_false.en: Glacier ice is thick, and it slides down mountains.
+feedback_false.vi: Băng của sông băng rất dày, trượt chậm xuống núi.
+> Câu khẳng định đúng nguyên câu chính ô `explore_glacier` của bài được ôn.
+> [CẦN KIỂM] Sông băng khoét đá thành chỗ trũng, sau khi băng tan thành hồ (NSIDC, mục "Glacier landforms"; USGS).
+
+## Học
+
+> Năm ô: ô đầu nhắc lại, ba ô ứng với ba ý chính, ô cuối "Cùng người lớn":
+> - Hồ và đầm lầy (nhắc lại hai ý Explorer, mỗi ý một câu; hồ Ba Bể, hồ Bai-can; ví dụ bốn là câu hỏi dẫn vào bài).
+> - Hồ hình thành thế nào (ý chính một): hồ Crây-tơ, Biển Hồ Plây-cu (núi lửa), Ngũ Đại Hồ (sông băng), hồ móng ngựa (sông).
+> - Như miếng bọt biển (ý chính hai): mùa mưa, mùa khô; ao, đầm sen; Pan-ta-nan.
+> - Chim dừng chân (ý chính ba): Ê-vơ-glây, Tràm Chim.
+> - Cùng người lớn (an toàn, SK-068 mục D): nhóm cuối của khối `explore`, màu `nau_dat`.
+> Ghép ý chính với ô (`KeyPointPictures.match`, tính tay, bảng ở `_topic.md`): ý một ghép ô How lakes form (chín từ; ô Lakes and swamps hai từ), ý hai ghép ô Like a sponge (sáu từ; ô How lakes form không từ nào), ý ba ghép ô Resting birds (sáu từ; ô Like a sponge một từ). Ô Lakes and swamps, With grown-ups không ghép.
+
+### explore
+id: 274ca94a-c5af-408b-aa04-dcebc415d3fa
+type: explore_groups
+version: 1
+prompt.en: Tap each picture
+prompt.vi: Chạm từng hình
+complete_when: all_seen
+
+#### group explore_recall
+label.en: Lakes and swamps
+label.vi: Hồ và đầm lầy
+color: vang_hoe
+sentence.en: A lake has land all around it.
+sentence.vi: Hồ có đất bao quanh.
+image.brief: [ảnh] Một hồ dài nằm trong thung lũng giữa núi, thấy đất và núi bao quanh hồ (designer sửa theo tester vòng 2, 25/11, đã chọn hồ Lower Twin, A-lát-xca: `Lower Twin Lake.jpg`, phạm vi công cộng, Lake Clark National Park and Preserve, nguồn 5025 điểm ảnh; thay `Lake in Glacial Valley.jpg` vì nguồn chỉ khoảng một nghìn điểm ảnh mà dùng ba chỗ; không có ảnh hồ Ba Bể giấy phép hợp lệ, nên `alt` không gọi tên Ba Bể; Ba Bể chỉ là ví dụ chữ một của ô); không thuyền, nhà, người, chữ. Hình câu q1 (app ẩn), hình câu q6 dùng lại. Từ khoá tìm ảnh (EN): long lake valley mountains Alaska
+image.alt.en: A long lake in a valley between mountains
+image.alt.vi: Hồ dài nằm trong thung lũng giữa núi
+examples.1.en: Ba Be Lake in Vietnam lies among mountains
+examples.1.vi: hồ Ba Bể ở nước ta nằm giữa núi rừng
+examples.2.en: Lake Baikal in Russia is the deepest lake
+examples.2.vi: hồ Bai-can ở Nga là hồ sâu nhất
+examples.3.en: swamps are full of birds, fish and crabs
+examples.3.vi: đầm lầy có rất nhiều chim, cá, cua
+examples.4.en: but how did each lake get there?
+examples.4.vi: nhưng mỗi cái hồ từ đâu mà có?
+> Câu chính nhắc Explorer *Núi, sông và biển* bài 4 (đúng nguyên câu); ví dụ ba nhắc Explorer *Rừng ngập mặn và đầm lầy* (quan niệm `swamps_have_no_life`). Ví dụ một, hai: G5 (Việt Nam đứng cạnh Nga). Không nói Ba Bể hình thành thế nào.
+> [CẦN KIỂM] Hồ Bai-can sâu nhất thế giới và cổ nhất (UNESCO, mục "Lake Baikal", ghi sâu khoảng một nghìn bảy trăm mét; số đo khác thường gặp là một nghìn sáu trăm bốn mươi hai mét, nguồn Britannica; tester vòng 1, 24/11); hồ Ba Bể là hồ nước ngọt tự nhiên lớn nhất Việt Nam (Vườn quốc gia Ba Bể). Chữ cho trẻ không có số.
+
+#### group explore_hollow
+label.en: How lakes form
+label.vi: Hồ hình thành thế nào
+color: gi_dong
+sentence.en: A lake fills a low hollow in the land. Glaciers, volcanoes or rivers make the hollow.
+sentence.vi: Hồ là chỗ trũng đầy nước. Sông băng, núi lửa hay dòng sông tạo ra chỗ trũng ấy.
+image.brief: [ảnh] Hồ Crây-tơ (Crater Lake, Mỹ): hồ xanh thẫm, tròn, nằm trong vành đá của miệng một núi lửa cũ, có đảo nhỏ, chụp từ vành hồ, cây thông ở tiền cảnh phải (designer đã chọn `Crater Lake National Park - HCP - October 13, 2022 - 020.jpg`, CC0, Vulturesong; không phải ảnh NPS); phải đúng hồ miệng núi lửa (luật ảnh 9); không người, lan can, đường, thuyền, chữ. Món kệ `tray_crater`, lựa chọn `q3_crater` dùng lại. Từ khoá tìm ảnh (EN): Crater Lake Oregon caldera NPS
+image.alt.en: A deep blue lake inside a round, rocky rim
+image.alt.vi: Hồ xanh thẫm nằm trong vành đá tròn
+> `alt` rút còn chín từ EN ngày 25/11 (tester vòng 2: bản cũ mười một từ); bỏ "with an island" (đảo không phải điều cần nhìn), không nói "núi lửa" (lựa chọn `q3_crater` không lộ đáp án).
+examples.1.en: Crater Lake in the USA fills an old volcano
+examples.1.vi: hồ Crây-tơ ở Mỹ nằm trong miệng một núi lửa cũ
+examples.2.en: Bien Ho in Pleiku fills an old volcano, too
+examples.2.vi: Biển Hồ ở Plây-cu cũng nằm trong miệng núi lửa cũ
+examples.3.en: glaciers dug the Great Lakes of North America
+examples.3.vi: sông băng khoét nên Ngũ Đại Hồ ở Bắc Mỹ
+examples.4.en: a river bend can be cut off as a lake
+examples.4.vi: một khúc sông cong có thể bị tách ra thành hồ
+> Ba cách tạo chỗ trũng, mỗi cách ít nhất một ví dụ; Biển Hồ (Việt Nam) đứng cạnh hồ Crây-tơ. Ví dụ ba nối *Nước đổi dạng* bài 7 (sông băng). Ví dụ bốn dẫn sang món kệ hồ hình móng ngựa.
+> [CẦN KIỂM] Hồ Crây-tơ nằm trong miệng núi lửa Ma-da-ma đã sụp (NPS, mục "Crater Lake geology"); Biển Hồ (hồ T'Nưng, Plây-cu, Gia Lai) là miệng núi lửa cũ (tỉnh Gia Lai, nguồn du lịch, chưa có nguồn khoa học); Ngũ Đại Hồ do sông băng khoét (USGS, EPA "Great Lakes"); hồ hình móng ngựa hình thành khi khúc sông uốn bị cắt rời (USGS).
+
+#### group explore_sponge
+label.en: Like a sponge
+label.vi: Như miếng bọt biển
+color: cham
+sentence.en: A wetland soaks up water like a sponge. Then it lets the water out slowly.
+sentence.vi: Vùng ngập nước giữ nước như miếng bọt biển, rồi nhả nước ra dần dần.
+image.brief: [ảnh] Một vùng ngập nước rộng: cỏ cao mọc trong nước nông, có một lạch nước nhỏ (designer đã chọn `Sawgrass Prairie NPS Photo G Gardner (42295786392).jpg`, phạm vi công cộng, NPS Ê-vơ-glây); không người, thuyền, lối gỗ, tháp ngắm chim, chữ. Thẻ `q2_wetland`, từ `wetland` dùng lại. Từ khoá tìm ảnh (EN): wetland marsh shallow water grass Everglades NPS
+image.alt.en: Tall grass in shallow water with a thin channel
+image.alt.vi: Cỏ cao mọc trong nước nông, có lạch nước nhỏ
+examples.1.en: it fills up in the rainy season
+examples.1.vi: mùa mưa, vùng ngập nước đầy nước
+examples.2.en: it gives water back slowly in the dry season
+examples.2.vi: mùa khô, nó nhả nước ra dần dần
+examples.3.en: ponds and lotus marshes are shallow wetlands, too
+examples.3.vi: ao, đầm sen cũng là vùng ngập nước nông
+examples.4.en: the Pantanal in Brazil is a huge wetland
+examples.4.vi: vùng Pan-ta-nan ở Bra-xin là vùng ngập nước rất rộng
+> Ví dụ ba là chỗ dạy "đầm" trong tên bài (đầm sen) và từ `pond`. Không nói vùng ngập nước giúp chống lũ (để #14).
+> [CẦN KIỂM] Pan-ta-nan là một trong những vùng ngập nước ngọt lớn nhất thế giới, ngập theo mùa mưa (UNESCO, mục "Pantanal Conservation Area"; tester vòng 1, 24/11: UNESCO không nói "rộng nhất"). Chữ cho trẻ nói "rất rộng"; vùng ngập nước nhả nước dần cho sông, suối mùa khô (USGS Water Science School, mục "Wetlands").
+
+#### group explore_birds
+label.en: Resting birds
+label.vi: Chim dừng chân
+color: do_son
+sentence.en: Migrating birds stop at wetlands to rest and feed.
+sentence.vi: Chim di cư dừng chân ở vùng ngập nước để nghỉ và kiếm ăn.
+image.brief: [ảnh] Một đàn sếu lớn đứng nghỉ chân trong nước nông của một vùng ngập nước, chụp từ xa vừa (designer sửa theo tester vòng 2, 25/11, đã chọn đàn sếu đồi cát ở khu bảo tồn Sherburne, Mỹ: `Sandhill cranes in a shallow wetland at Sherburne National Wildlife Refuge (38413763761).jpg`, CC BY 2.0, USFWS Midwest Region, nguồn 5760 điểm ảnh; thay ảnh đàn cò `Egrets Feeding in Marsh` vì nguồn chỉ 1024 điểm ảnh mà dùng ba chỗ); khác thẻ `wetland_birds_card` (đàn chim đang bay); sếu đồi cát, không phải sếu đầu đỏ (đã có `sarus_crane_card` ở Explorer); không người, tháp ngắm chim, chữ; không chim bị bắt, đeo vòng. Lựa chọn `q1_wetland` cùng ảnh (mục riêng, cắt 5:2), từ `migrate` dùng lại. Từ khoá tìm ảnh (EN): cranes resting shallow wetland USFWS
+image.alt.en: A big flock of cranes resting in a shallow wetland
+image.alt.vi: Đàn sếu lớn nghỉ chân trong vùng ngập nước nông
+examples.1.en: they fly very far each year
+examples.1.vi: mỗi năm chúng bay rất, rất xa
+examples.2.en: many wading birds visit the Everglades in the USA
+examples.2.vi: nhiều loài chim lội nước ghé vùng Ê-vơ-glây ở Mỹ
+examples.3.en: sarus cranes visit Tram Chim in Vietnam
+examples.3.vi: sếu đầu đỏ ghé Tràm Chim ở Đồng Tháp nước ta
+examples.4.en: a wetland is like a rest stop
+examples.4.vi: vùng ngập nước như một trạm nghỉ chân
+> Từ `migrate` dùng lại từ *Cá voi và rùa biển đi xa* (ở đó nói "some fish and birds migrate, too"). Không nói sếu đầu đỏ ít dần (để #14).
+> [CẦN KIỂM] Sếu đầu đỏ về Tràm Chim mùa khô, khoảng tháng mười hai tới tháng năm (Vườn quốc gia Tràm Chim); Ê-vơ-glây là nơi trú đông của nhiều loài chim lội nước (NPS, mục "Birds").
+
+#### group explore_grown_up
+label.en: With grown-ups
+label.vi: Cùng người lớn
+color: nau_dat
+sentence.en: Go near lakes only with a grown-up.
+sentence.vi: Chỉ ra gần hồ cùng người lớn nhé.
+image.brief: [hình vẽ] Giấy cắt style E (SK-068): bờ hồ có lau sậy, mặt hồ gỉ đồng; người lớn (áo gỉ đồng) và bạn nhỏ (áo đỏ son) đứng trên một lối đi khô cách xa mép nước, vẽ từ phía sau, không nét mặt; vài con chim ở xa trên mặt hồ; không trẻ lội, bơi, đứng mép nước. Không mũi tên, không chữ, không số.
+image.alt.en: A grown-up and a child on a lakeside path
+image.alt.vi: Người lớn và bạn nhỏ trên lối đi bên hồ
+examples.1.en: lake edges can be soft, sticky mud
+examples.1.vi: mép hồ có thể là bùn mềm, lún chân
+examples.2.en: water can get deep very suddenly
+examples.2.vi: nước có thể sâu xuống rất bất ngờ
+examples.3.en: watch birds from the path, not the edge
+examples.3.vi: em ngắm chim từ lối đi, không ra sát mép nước
+> Ô "Cùng người lớn" (G3; SK-068 mục D, Quyết định 8). Câu chính đúng câu gợi ý của ticket (như Explorer *Núi, sông và biển* bài 4 ví dụ ba). Câu an toàn chỉ ở đây; không câu Khởi động, Quiz nào hỏi về an toàn. Ô không doạ, không nói tai nạn.
+
+### new_words
+id: ca29459e-dfc4-4870-833c-613388548cf9
+type: word_list
+version: 1
+title.en: New words
+title.vi: Từ mới
+term_keys: wetland, pond, migrate
+
+## Chơi
+
+> "Hồ này do đâu mà có?". Bé chọn ba cái hồ, mỗi hồ một cách hình thành: hồ trong miệng núi lửa cũ, hồ dưới sông băng, hồ hình móng ngựa do sông để lại. Nhóm `limit` "Nước đang chảy": suối, thác (không phải hồ). Trò chơi dùng ngay ý chính một.
+> Ba nhóm `required`, ba chỗ. Cả kệ là ảnh chụp.
+
+### tray
+id: f583cacc-ab7c-4422-88c8-c3ba0914e11e
+type: build_tray
+version: 1
+prompt.en: How was each lake made?
+prompt.vi: Mỗi cái hồ hình thành thế nào?
+capacity: 3
+success_when: all_required_and_no_limit
+messages.start.en: Find three lakes, each made a different way.
+messages.start.vi: Em tìm ba cái hồ, mỗi hồ hình thành một cách khác nhau nhé.
+messages.full.en: No more room! Tap one to take it off.
+messages.full.vi: Hết chỗ rồi! Em chạm vào để bỏ ra nhé.
+messages.balanced.en: Great! Volcanoes, ice and rivers all make lakes.
+messages.balanced.vi: Tuyệt! Núi lửa, sông băng và dòng sông đều tạo nên hồ.
+messages.has_limited.en: That water is flowing. It is not a lake.
+messages.has_limited.vi: Nước ở đó đang chảy, không phải hồ.
+messages.missing.tray_volcano_group.en: You still need a lake made by a volcano.
+messages.missing.tray_volcano_group.vi: Em còn thiếu một hồ do núi lửa tạo ra.
+messages.missing.tray_ice_group.en: You still need a lake dug by ice.
+messages.missing.tray_ice_group.vi: Em còn thiếu một hồ do sông băng khoét.
+messages.missing.tray_river_group.en: You still need a lake left by a river.
+messages.missing.tray_river_group.vi: Em còn thiếu một hồ do dòng sông để lại.
+
+#### group tray_volcano_group
+label.en: Volcano lake
+label.vi: Hồ núi lửa
+color: do_son
+role: required
+
+#### group tray_ice_group
+label.en: Glacier lake
+label.vi: Hồ sông băng
+color: cham
+role: required
+
+#### group tray_river_group
+label.en: River lake
+label.vi: Hồ do sông
+color: gi_dong
+role: required
+
+#### group tray_flowing_group
+label.en: Flowing water
+label.vi: Nước đang chảy
+color: vang_hoe
+role: limit
+> Dòng điều kiện sẽ là "Cần đủ Hồ núi lửa, Hồ sông băng, Hồ do sông · Nước đang chảy".
+
+#### item tray_oxbow
+label.en: Horseshoe lake
+label.vi: Hồ hình móng ngựa
+group: tray_river_group
+image.brief: [ảnh] Một hồ cong (hồ khúc uốn) nằm cạnh một dòng sông uốn khúc, chụp từ máy bay, thấy rõ hồ đã tách khỏi sông (designer đã chọn `Сердце Югры.jpg`, CC BY 4.0, Ted.ns, Tây Xi-bia, Nga; PM chốt 24/11 giữ ảnh này); không ảnh vệ tinh thấy Đông Nam Á; không thuyền, nhà, ruộng, đường, chữ. Lựa chọn `q3_oxbow` dùng lại. Từ khoá tìm ảnh (EN): oxbow lake aerial meandering river
+image.alt.en: A curved, heart-shaped lake beside a winding river
+image.alt.vi: Hồ cong hình trái tim cạnh dòng sông uốn khúc
+
+#### item tray_rapids
+label.en: Rushing stream
+label.vi: Suối chảy xiết
+group: tray_flowing_group
+image.brief: Dùng lại hình `explore_signs` ở bài `nuoc-doi-dang/khong-khi-o-quanh-ta`. Từ khoá tìm ảnh (EN): white water stream foam rapids rocks
+image.alt.en: White, bubbly water rushing over rocks
+image.alt.vi: Nước suối sủi bọt trắng chảy qua đá
+
+#### item tray_crater
+label.en: Crater Lake
+label.vi: Hồ Crây-tơ
+group: tray_volcano_group
+image.brief: Dùng lại hình `explore_hollow`. Từ khoá tìm ảnh (EN): Crater Lake Oregon caldera NPS
+image.alt.en: A deep blue lake inside a round, rocky rim
+image.alt.vi: Hồ xanh thẫm nằm trong vành đá tròn
+
+#### item tray_glacier_lake
+label.en: Lake below a glacier
+label.vi: Hồ dưới sông băng
+group: tray_ice_group
+image.brief: [ảnh] Một hồ xanh xám có tảng băng nhỏ nổi, nằm dưới chân sông băng, thấy rõ sông băng phía sau (designer đã chọn `Kenai Glacier and Glacial Lake.jpg`, phạm vi công cộng, USFWS, A-lát-xca); phải là hồ do sông băng thật (luật ảnh 9); không người, thuyền, lều, chữ. Hình câu q5 dùng lại. Từ khoá tìm ảnh (EN): glacial lake below glacier NPS
+image.alt.en: A grey-green lake with ice chunks below a glacier
+image.alt.vi: Hồ xanh xám có tảng băng nhỏ dưới chân sông băng
+
+#### item tray_falls
+label.en: Waterfall
+label.vi: Thác nước
+group: tray_flowing_group
+image.brief: [ảnh] Một thác nước nhỏ đổ qua những bậc đá xuống một vũng nước giữa rừng (designer sửa theo tester vòng 2, 25/11, đã chọn `Small Waterfall near Virginia Falls (54005567295).jpg`, phạm vi công cộng, GlacierNPS, nguồn 6007 điểm ảnh; thay ảnh `tray_waterfall` của *Sóng và thuỷ triều* vì là bản rộng chín trăm sáu mươi, cắt vuông còn dưới sáu trăm bốn mươi); không người, cầu, lối đi, lan can, chữ (luật ảnh 6). Từ khoá tìm ảnh (EN): small waterfall rock steps pool forest
+image.alt.en: A waterfall pouring over rock steps into a pool
+image.alt.vi: Thác nước đổ qua những bậc đá xuống vũng nước
+
+#### item tray_bien_ho
+label.en: Small muddy lake
+label.vi: Hồ nhỏ nước đục
+group: tray_volcano_group
+image.brief: [ảnh ghép] Một hồ nước đục nhỏ nằm trong miệng núi lửa trơ trụi (maar), chụp từ máy bay (designer đã chọn `West Ukinrek Maar 1995.jpg`, phạm vi công cộng, McGimsey, Game, USGS AVO, A-lát-xca; designer sửa theo tester vòng 2, 25/11: hình ghép đã xoá hai bóng người tí hon trên vành, cắt vuông bỏ viền phim và dấu ngày, không đổi gì khác); trông khác hẳn hồ Crây-tơ; không người, nhà, đường, chữ (luật ảnh 6: bài có ô an toàn). Không có ảnh Biển Hồ giấy phép hợp lệ, và Biển Hồ ở Đông Nam Á: PM chốt 24/11 đổi nhãn theo ảnh, không gọi tên Biển Hồ; Biển Hồ chỉ còn ở ví dụ hai ô Hồ hình thành thế nào (chữ, G5). Khoá `tray_bien_ho` giữ nguyên (đã có id, file chọn ảnh). Lựa chọn `q3_bien_ho` dùng lại. Từ khoá tìm ảnh (EN): Ukinrek maar crater lake Alaska
+> [CẦN KIỂM] Hai maar Ukinrek hình thành trong đợt phun năm một nghìn chín trăm bảy mươi bảy (USGS Alaska Volcano Observatory). Nhãn không nói "núi lửa cũ" vì hồ này còn trẻ.
+image.alt.en: A small muddy lake in a bare, rocky bowl
+image.alt.vi: Hồ nước đục nhỏ trong một lòng chảo đất đá trơ trụi
+
+## Quiz
+
+> Sáu câu, dễ tới khó. DOK q1 tới q6: 1, 1, 2, 2, 2, 3. Năm format: `single_choice` (q1), `fill_blank_bank` (q2), `multi_choice` (q3, hai đáp án đúng), `order_sequence` (q4), `true_false` (q5, q6). Mọi câu có hình ở câu hỏi; mọi lựa chọn, thẻ từ, thẻ xếp thứ tự có hình.
+> Kiểu hình: q4 toàn giấy cắt (hình câu hỏi và ba thẻ); mọi câu khác toàn ảnh chụp.
+> **Không câu nào hỏi về an toàn, bơi, lội** (G1, G3; mục D).
+
+### q1
+id: ccc5f2da-e762-42c7-a675-9dc999d0aaa2
+format: single_choice
+version: 1
+dok: 1
+prompt.en: Where do migrating birds stop to rest and feed?
+prompt.vi: Chim di cư dừng chân ở đâu để nghỉ và kiếm ăn?
+image.brief: Dùng lại hình `explore_recall`. Từ khoá tìm ảnh (EN): long lake valley mountains Alaska
+image.alt.en: A long lake in a valley between mountains
+image.alt.vi: Hồ dài nằm trong thung lũng giữa núi
+hint.en: Think where birds find water, fish and bugs.
+hint.vi: Em nghĩ xem chim tìm nước, cá, sâu bọ ở đâu nhé.
+explanation_correct.en: Yes! Wetlands are full of food for tired birds.
+explanation_correct.vi: Đúng rồi! Vùng ngập nước đầy thức ăn cho chim mỏi cánh.
+explanation_wrong.en: The answer is the wetland. It has water and food.
+explanation_wrong.vi: Đáp án là vùng ngập nước. Ở đó có nước và thức ăn.
+> DOK 1: nhớ lại ý chính ba. Hai bẫy: đỉnh núi băng, đồi cát khô (ít nước, ít thức ăn cho chim lội nước). Ba ảnh chụp.
+
+#### option q1_peaks
+correct: false
+feedback.en: Icy peaks are cold, with little food for wading birds.
+feedback.vi: Đỉnh núi băng lạnh giá, ít thức ăn cho chim lội nước.
+label.en: icy mountain peaks
+label.vi: đỉnh núi phủ băng
+image.brief: [ảnh] Dãy đỉnh núi phủ tuyết, băng dưới trời xanh trong, rừng cây xanh ở dưới (designer sửa theo tester vòng 2, 25/11, đã chọn núi Denali, A-lát-xca: `Denali National Park and Preserve AK2006-0377.jpg`, phạm vi công cộng, NPS Digital Image Archives; cắt 5:2 bỏ đám mây nhỏ; thay ảnh `explore_all_year` của *Nước đổi dạng* vì khung cắt chỉ còn một bông hoa tím nhoè); không người, lều, đường, chữ. Bài 6 `q1_peaks` cùng ảnh. Từ khoá tìm ảnh (EN): snowy icy mountain peaks clear sky
+image.alt.en: Snowy, icy mountain peaks above a green forest
+image.alt.vi: Đỉnh núi phủ tuyết, băng trên rừng cây xanh
+
+#### option q1_wetland
+correct: true
+label.en: wetland
+label.vi: vùng ngập nước
+image.brief: Dùng lại hình `explore_birds` (cùng ảnh đàn sếu, mục riêng cắt 5:2). Từ khoá tìm ảnh (EN): cranes resting shallow wetland USFWS
+image.alt.en: Many cranes standing in shallow wetland water
+image.alt.vi: Rất nhiều sếu đứng trong nước nông của vùng ngập nước
+
+#### option q1_dunes
+correct: false
+feedback.en: Dry dunes have no water and little food.
+feedback.vi: Đồi cát khô không có nước, rất ít thức ăn.
+label.en: dry sand dunes
+label.vi: đồi cát khô
+image.brief: Dùng lại hình `tray_sand` ở bài `nuoc-doi-dang/the-ran-long-va-khi`. Từ khoá tìm ảnh (EN): dry sand flowing down dune close up
+image.alt.en: Dry sand trickling down a dune
+image.alt.vi: Cát khô chảy xuống sườn đồi cát
+
+### q2
+id: 90ea89f9-2fd0-4eb7-adac-cbd6a8e587c8
+format: fill_blank_bank
+version: 1
+dok: 1
+prompt.en: Pick the missing word
+prompt.vi: Chọn từ còn thiếu
+image.brief: [ảnh] Một cái ao lặng phủ đầy lá súng, lau sậy quanh bờ (designer sửa theo tester vòng 2, 25/11, đã chọn ao Crosagny, Pháp: `Nénuphars & roseaux @ Étang de Crosagny @ Albens (50866215626).jpg`, CC BY 2.0, Guilhem Vellut, nguồn 4864 điểm ảnh; thay `Water lily pads ponds.jpg` vì nguồn chỉ một nghìn điểm ảnh mà vào cả ô Học bài 7 qua hình ghép); không người, cầu, nhà, chữ. Từ `pond` dùng lại; bài 7 `q3_pond` và nửa dưới hình ghép `explore_fast_still` cùng ảnh. Từ khoá tìm ảnh (EN): water lily pads still pond reeds
+image.alt.en: A pond covered in water lily leaves, with reeds
+image.alt.vi: Ao phủ đầy lá súng, có lau sậy quanh bờ
+sentence.en: A {1} soaks up rain like a sponge.
+sentence.vi: Như miếng bọt biển, {1} giữ lấy nước mưa.
+answers: q2_wetland
+hint.en: Think what fills up in the rainy season.
+hint.vi: Em nghĩ xem nơi nào đầy nước vào mùa mưa nhé.
+explanation_correct.en: Yes! Then it lets water out slowly in the dry season.
+explanation_correct.vi: Đúng rồi! Rồi mùa khô, nó nhả nước ra dần dần.
+explanation_wrong.en: The answer is wetland. It holds water, then lets it out.
+explanation_wrong.vi: Đáp án là vùng ngập nước. Nó giữ nước, rồi nhả ra dần.
+> Câu Từ mới (SK-047): ô trống là từ core `wetland`. Câu EN, VI không chứa gốc từ của đáp án ("wet" chỉ có trong đáp án). Ba thẻ cùng là danh từ chỉ cảnh tự nhiên, cùng ảnh chụp ngoài trời. Câu VI đảo vế để ô trống không đứng đầu câu (khỏi lo viết hoa).
+
+#### bank q2_waterfall
+label.en: waterfall
+label.vi: thác nước
+feedback.en: A waterfall lets water fall away fast.
+feedback.vi: Thác nước để nước đổ đi rất nhanh.
+image.brief: Dùng lại hình `q3_waterfall` ở bài `nuoc-doi-dang/the-ran-long-va-khi`. Từ khoá tìm ảnh (EN): waterfall forest cliff
+image.alt.en: A waterfall pouring over a cliff
+image.alt.vi: Thác nước đổ xuống vách đá
+
+#### bank q2_wetland
+label.en: wetland
+label.vi: vùng ngập nước
+image.brief: Dùng lại hình `explore_sponge`. Từ khoá tìm ảnh (EN): wetland marsh shallow water grass Everglades NPS
+image.alt.en: Tall grass in shallow water with a thin channel
+image.alt.vi: Cỏ cao mọc trong nước nông, có lạch nước nhỏ
+
+#### bank q2_volcano
+label.en: volcano
+label.vi: núi lửa
+feedback.en: A volcano is a mountain made by lava.
+feedback.vi: Núi lửa là ngọn núi do dung nham tạo nên.
+image.brief: Dùng lại hình `explore_erupt` ở bài `be-mat-trai-dat/nui-lua`. Từ khoá tìm ảnh (EN): volcano erupting lava night distant
+image.alt.en: A volcano with red lava
+image.alt.vi: Núi lửa có dung nham đỏ
+
+### q3
+id: e7572a95-0121-4f1b-b814-5edd30360de8
+format: multi_choice
+version: 1
+dok: 2
+prompt.en: Which lakes fill a hollow made by a volcano?
+prompt.vi: Những hồ nào nằm trong chỗ trũng do núi lửa tạo ra?
+instruction.en: Pick all the right answers.
+instruction.vi: Chọn tất cả đáp án đúng
+image.brief: Dùng lại hình `marsh`. Từ khoá tìm ảnh (EN): reed marsh shallow water
+image.alt.en: Brown reeds and cattails in a marsh, seen between trees
+image.alt.vi: Đầm lau sậy, cỏ nến màu nâu nhìn qua hàng cây
+hint.en: A volcano lake often sits inside a round rim.
+hint.vi: Hồ núi lửa thường nằm trong một vành đất đá tròn.
+explanation_correct.en: Yes! Volcanoes made the hollows of both lakes.
+explanation_correct.vi: Đúng rồi! Núi lửa đã tạo ra chỗ trũng của cả hai hồ.
+explanation_wrong.en: Crater Lake and the small muddy lake. Volcanoes made both.
+explanation_wrong.vi: Đáp án là hồ Crây-tơ và hồ nhỏ nước đục. Núi lửa tạo ra cả hai.
+> DOK 2: phân loại bốn hồ theo cách hình thành (ý chính một). **Hai đáp án đúng** (bảng `multi_choice` ở `_topic.md`): hồ Crây-tơ (hồ xanh thẫm trong vành đá) và hồ nhỏ nước đục trong miệng núi lửa trơ trụi (maar Ukinrek, A-lát-xca) trông khác hẳn nhau; `alt` không chung chữ gọi tên đáp án, không nói "núi lửa".
+> PM chốt 24/11: không còn ảnh Biển Hồ (và Biển Hồ ở Đông Nam Á), nên nhãn lựa chọn đổi theo ảnh ("small muddy lake"), câu hỏi đổi "fill an old volcano" thành "fill a hollow made by a volcano" (maar Ukinrek còn trẻ, không phải "núi lửa cũ"; chữ "hollow" khớp ý chính một). `feedback` của hai lựa chọn sai giữ nguyên (vẫn đúng ý câu mới). Biển Hồ vẫn là ví dụ chữ ở ô Hồ hình thành thế nào.
+> `hint` trỏ dấu hiệu nhìn thấy (vành tròn), không trỏ tên hồ. Hồ Bai-can dài giữa vách đá, hồ móng ngựa cong cạnh sông.
+
+#### option q3_crater
+correct: true
+label.en: Crater Lake
+label.vi: hồ Crây-tơ
+image.brief: Dùng lại hình `explore_hollow`. Từ khoá tìm ảnh (EN): Crater Lake Oregon caldera NPS
+image.alt.en: A deep blue lake inside a round, rocky rim
+image.alt.vi: Hồ xanh thẫm nằm trong vành đá tròn
+
+#### option q3_oxbow
+correct: false
+feedback.en: A river bend made this curved lake.
+feedback.vi: Một khúc sông cong đã tạo nên cái hồ cong này.
+label.en: horseshoe lake
+label.vi: hồ hình móng ngựa
+image.brief: Dùng lại hình `tray_oxbow`. Từ khoá tìm ảnh (EN): oxbow lake aerial meandering river
+image.alt.en: A curved, heart-shaped lake beside a winding river
+image.alt.vi: Hồ cong hình trái tim cạnh dòng sông uốn khúc
+
+#### option q3_bien_ho
+correct: true
+label.en: small muddy lake
+label.vi: hồ nhỏ nước đục
+image.brief: Dùng lại hình `tray_bien_ho`. Từ khoá tìm ảnh (EN): Ukinrek maar crater lake Alaska
+image.alt.en: A small muddy lake in a bare, rocky bowl
+image.alt.vi: Hồ nước đục nhỏ trong một lòng chảo đất đá trơ trụi
+
+#### option q3_baikal
+correct: false
+feedback.en: Lake Baikal fills a deep crack in the land.
+feedback.vi: Hồ Bai-can nằm trong một vết nứt rất sâu của mặt đất.
+label.en: Lake Baikal
+label.vi: hồ Bai-can
+image.brief: [ảnh] Hồ Bai-can (Nga): vách đá vàng bên mặt hồ rất rộng lúc hoàng hôn, đảo Olkhon (designer đã chọn `Olkhon Island, Capes, cliffs at sunset, Lake Baikal, Russia.jpg`, CC BY 4.0, Vyacheslav Argenberg); không người, thuyền, xe, nhà, chữ. Từ khoá tìm ảnh (EN): Lake Baikal shore mountains summer
+image.alt.en: Golden rocky cliffs beside a huge lake at sunset
+image.alt.vi: Vách đá vàng bên một hồ rất lớn lúc hoàng hôn
+> [CẦN KIỂM] Hồ Bai-can nằm trong một vùng nứt tách của vỏ Trái Đất (UNESCO; USGS). Chữ cho trẻ nói "vết nứt rất sâu của mặt đất", chỉ ở `feedback` này (không dạy cách thứ tư).
+
+### q4
+id: 3e1d3e60-0cb1-4bf7-a201-fe5e74994e84
+format: order_sequence
+version: 1
+dok: 2
+prompt.en: Put the wetland in order, from rainy to dry season.
+prompt.vi: Xếp vùng ngập nước theo thứ tự, từ mùa mưa tới mùa khô.
+image.brief: [hình vẽ] Giấy cắt style E (SK-068), khung 4:3, cùng bộ mảnh với ba thẻ nhưng nhìn xa, khung ngang: cả vùng ngập nước có lau sậy, một con cò trắng, một dòng suối nhỏ chảy ra ở mép; mực nước vừa phải, trời không mưa, không nắng gắt. Không mũi tên, không chữ, không số, không người.
+image.alt.en: A wide wetland with a stream flowing out
+image.alt.vi: Vùng ngập nước rộng có dòng suối chảy ra
+answer: q4_full, q4_lower, q4_pools
+hint.en: In the dry season, the water goes down slowly.
+hint.vi: Mùa khô, nước rút xuống từ từ.
+explanation_correct.en: Yes! The stream keeps flowing, even in the dry season.
+explanation_correct.vi: Đúng rồi! Kể cả mùa khô, dòng suối vẫn chảy.
+explanation_wrong.en: Full after rain, then lower, then small pools.
+explanation_wrong.vi: Đầy nước sau mưa, rồi rút dần, rồi chỉ còn vũng nhỏ.
+> DOK 2: quan sát theo thời gian, xếp ba khung vùng ngập nước qua hai mùa (ý chính hai). Ba thẻ giấy cắt cùng cảnh, cùng góc (luật ảnh 4: cặp ảnh đầy, cạn cùng cảnh; không có ảnh thật thì chuỗi khung giấy cắt). Thẻ dọc khoảng 0,72:1. Mọi thẻ đều có dòng suối chảy ra (ý "nhả nước ra dần"). **Mọi thẻ và hình câu hỏi cùng một màu nền trời**; mùa chỉ đọc qua mây mưa, Mặt Trời, mực nước (designer vẽ lại theo tester vòng 2, 25/11: bản trước thẻ cuối `q4_pools` nền kem, chỉ điểm thẻ cuối bằng màu). Thẻ trong file không theo thứ tự đúng. `order_sequence` không có `feedback`; app đọc `hint`.
+
+#### item q4_pools
+label.en: small pools, stream still flowing
+label.vi: còn vũng nhỏ, suối vẫn chảy
+image.brief: [hình vẽ] Giấy cắt style E (SK-068), thẻ dọc khoảng 0,72:1, cùng cảnh với hai thẻ kia: Mặt Trời giấy cao, bùn ở rìa khô nhạt màu, chỉ còn vài vũng nước giữa lau sậy, dòng suối mảnh vẫn chảy ra ở mép. Không mũi tên, không chữ, không số, không người.
+image.alt.en: Small pools left, a thin stream still flowing
+image.alt.vi: Còn vài vũng nhỏ, dòng suối mảnh vẫn chảy
+
+#### item q4_full
+label.en: full after the rains
+label.vi: đầy nước sau mùa mưa
+image.brief: [hình vẽ] Giấy cắt style E (SK-068), thẻ dọc khoảng 0,72:1, cùng cảnh: mây xám, vệt mưa giấy mảnh, mặt nước gỉ đồng rộng phủ quá chân lau sậy, dòng suối chảy ra ở mép to và đầy. Không mũi tên, không chữ, không số, không người.
+image.alt.en: A wetland brimming with water under rain clouds
+image.alt.vi: Vùng ngập nước đầy ắp dưới mây mưa
+
+#### item q4_lower
+label.en: water slowly going down
+label.vi: nước rút dần
+image.brief: [hình vẽ] Giấy cắt style E (SK-068), thẻ dọc khoảng 0,72:1, cùng cảnh: trời quang, Mặt Trời giấy, mặt nước thấp hơn, lộ bùn quanh chân lau sậy, dòng suối vẫn chảy ra. Không mũi tên, không chữ, không số, không người.
+image.alt.en: Lower water, mud showing around the reeds
+image.alt.vi: Nước thấp hơn, lộ bùn quanh chân lau sậy
+
+### q5
+id: 7cfba5fa-2c22-4a3f-a415-4851b71e8f1d
+format: true_false
+version: 1
+dok: 2
+prompt.en: Ice dug the hollow for this lake.
+prompt.vi: Băng đã khoét nên chỗ trũng cho cái hồ này.
+image.brief: Dùng lại hình `tray_glacier_lake`. Từ khoá tìm ảnh (EN): glacial lake below glacier NPS
+image.alt.en: A grey-green lake with ice chunks below a glacier
+image.alt.vi: Hồ xanh xám có tảng băng nhỏ dưới chân sông băng
+answer: true
+hint.en: Look at what lies just above the lake.
+hint.vi: Em nhìn xem ngay phía trên hồ có gì nhé.
+explanation_correct.en: Yes! A glacier dug the hollow, then meltwater filled it.
+explanation_correct.vi: Đúng rồi! Sông băng khoét chỗ trũng, rồi nước băng tan đổ đầy.
+explanation_wrong.en: A glacier dug this hollow. Melted ice filled it.
+explanation_wrong.vi: Sông băng đã khoét chỗ trũng này. Băng tan đổ đầy nước.
+feedback_false.en: The glacier above shows that ice made this hollow.
+feedback_false.vi: Sông băng phía trên cho thấy băng đã khoét chỗ trũng này.
+> DOK 2: dùng bằng chứng trong ảnh (sông băng ngay trên hồ) để áp ý chính một vào một hồ mới. `alt` nói "below a glacier" là điều thấy trong ảnh, đúng là bằng chứng bé cần nhìn; người duyệt thấy lộ quá thì đổi `alt` thành "A grey-green lake in the mountains". Câu khẳng định, đáp án Đúng.
+
+### q6
+id: 14d13973-83d1-47b0-b01a-a3ac1821e042
+format: true_false
+version: 1
+dok: 3
+misconception: all_lakes_dug_by_people
+prompt.en: Is Na right?
+prompt.vi: Na nói đúng không?
+instruction.en: Challenge: check Na's idea
+instruction.vi: Thử thách: kiểm tra ý của Na
+statement.en: Lakes are big holes full of water. So people dug every lake.
+statement.vi: Hồ là những cái hố lớn đầy nước. Vậy hồ nào cũng do người đào.
+speaker: na
+labels.true.en: Yes
+labels.true.vi: Na đúng
+labels.false.en: No
+labels.false.vi: Na chưa đúng
+answer: false
+image.brief: Dùng lại hình `explore_recall`. Từ khoá tìm ảnh (EN): long lake valley mountains Alaska
+image.alt.en: A long lake in a valley between mountains
+image.alt.vi: Hồ dài nằm trong thung lũng giữa núi
+hint.en: Think of the lakes in old volcanoes.
+hint.vi: Em nghĩ tới những cái hồ trong miệng núi lửa cũ nhé.
+explanation_correct.en: Most lakes are natural. Glaciers, volcanoes and rivers made their hollows.
+explanation_correct.vi: Phần lớn hồ là hồ tự nhiên. Sông băng, núi lửa và dòng sông tạo ra chỗ trũng.
+explanation_wrong.en: Volcanoes, glaciers and rivers made most lakes, not people.
+explanation_wrong.vi: Núi lửa, sông băng và dòng sông tạo nên phần lớn hồ, không phải con người.
+feedback_true.en: No one dug Crater Lake. It fills an old volcano.
+feedback_true.vi: Không ai đào hồ Crây-tơ. Hồ nằm trong miệng núi lửa cũ.
+> DOK 3: bắt lỗi một lập luận (hố thì do người đào, nên hồ nào cũng do người đào) bằng ví dụ ngược (hồ núi lửa, hồ sông băng). Lời Na hai câu, bảy và năm từ EN.
+> `explanation_correct` đúng chữ `correction` của `all_lakes_dug_by_people`, đứng một mình được. Không nói tới hồ do người làm (hồ chứa, đập: #14, Quyết định 9); chữ "phần lớn" để không sai khi bé lớn lên học hồ nhân tạo. Hình là một hồ tự nhiên trong thung lũng núi (ảnh ô `explore_recall`, hồ Lower Twin; tình huống), không phải bằng chứng.
+
+## Từ vựng
+
+### wetland
+id: 4d7ff2cc-11ad-4802-b09b-608ad56cbf12
+tier: core
+term.en: wetland
+term.vi: vùng ngập nước
+example.en: A wetland holds water like a sponge.
+example.vi: Vùng ngập nước giữ nước như miếng bọt biển.
+image.brief: Dùng lại hình `explore_sponge`. Từ khoá tìm ảnh (EN): wetland marsh shallow water grass Everglades NPS
+image.alt.en: Tall grass in shallow water with a thin channel
+image.alt.vi: Cỏ cao mọc trong nước nông, có lạch nước nhỏ
+
+### pond
+id: e0ef88af-2b8e-403d-9088-855e272efce2
+tier: core
+term.en: pond
+term.vi: ao
+example.en: A pond is like a small, shallow lake.
+example.vi: Ao giống một cái hồ nhỏ và nông.
+image.brief: Dùng lại hình `q2`. Từ khoá tìm ảnh (EN): water lily pads still pond reeds
+image.alt.en: A pond covered in water lily leaves, with reeds
+image.alt.vi: Ao phủ đầy lá súng, có lau sậy quanh bờ
+> `pond` là từ core Explorer *Nơi sống của con vật*. Dùng lại làm core theo ticket (luật Discoverer cho dùng lại, ghi lý do): Discoverer chưa có từ này, và tên bài có "đầm" (vùng nước nông) cần một từ chỉ vùng nước nhỏ, nông.
+
+### migrate
+id: 1e2f8cdb-30af-48d9-9aaf-b082c134822a
+tier: core
+term.en: migrate
+term.vi: di cư
+example.en: Many birds migrate to warm wetlands each year.
+example.vi: Nhiều loài chim di cư tới vùng ngập nước ấm áp mỗi năm.
+image.brief: Dùng lại hình `explore_birds`. Từ khoá tìm ảnh (EN): cranes resting shallow wetland USFWS
+image.alt.en: A big flock of cranes resting in a shallow wetland
+image.alt.vi: Đàn sếu lớn nghỉ chân trong vùng ngập nước nông
+> `migrate` là từ core *Cá voi và rùa biển đi xa* (`dai-duong/_topic.md` ghi #10 bài 4 dùng lại). Ở đây là từ core thứ ba của bài để câu Khởi động w2 và ý chính ba nối nhau.
+
+### marsh
+id: 34502f22-4621-4f85-8d72-4d3ab8e4b337
+tier: extra
+term.en: marsh
+term.vi: đầm lầy
+example.en: Tall reeds grow in the marsh.
+example.vi: Lau sậy mọc cao trong đầm lầy.
+image.brief: [ảnh] Một đầm lầy lau sậy, cỏ nến màu nâu mùa thu, chụp ngang tầm qua hàng cây (designer đã chọn `Cattail marsh at north end of Morse Pond, 2025-11-08.jpg`, CC0, Peter Cooper Jr.); khác `explore_sponge` (ảnh đó chụp rộng từ cao); không người, thuyền, lối gỗ, chữ. Hình câu q3 (app ẩn) dùng lại. Từ khoá tìm ảnh (EN): reed marsh shallow water
+image.alt.en: Brown reeds and cattails in a marsh, seen between trees
+image.alt.vi: Đầm lau sậy, cỏ nến màu nâu nhìn qua hàng cây
+> Ticket gợi ý thêm `crater`; biên tập bỏ vì `crater` là từ core *Mặt Trăng tròn, trăng khuyết* (miệng hố trên Mặt Trăng), dễ lẫn nghĩa. Bài có bốn từ.
+
+## Thưởng
+
+### wetland_birds_card
+id: a7db63d9-ae33-4ce0-90e4-2497571efb1e
+set: rivers_lakes
+rarity: common
+name.en: Wetland birds
+name.vi: Chim ở vùng ngập nước
+tag.en: A rest stop for travellers
+tag.vi: Trạm nghỉ của chim di cư
+fact.en: Some wetland birds fly across a whole ocean without stopping.
+fact.vi: Có loài chim bay qua cả một đại dương mà không dừng nghỉ.
+image.brief: [ảnh] Một đàn vịt trời lớn bay lên trên vùng ngập nước (designer đã chọn `Group of Waterfowl Flying up from a Prairie Pond Lake Andes Wetland Management District South Dakota (52391325880).jpg`, phạm vi công cộng, USFWS Mountain-Prairie); ảnh U.S. Fish and Wildlife Service phạm vi công cộng (đọc dòng credit); khác `explore_birds` (đàn sếu đứng nghỉ trong nước); không sếu đầu đỏ; không người, tháp ngắm chim, chữ. Thẻ vuông: đàn chim ở giữa khung. Từ khoá tìm ảnh (EN): flock migrating birds flying over wetland USFWS
+image.alt.en: A big flock of ducks taking off over a wetland
+image.alt.vi: Đàn vịt trời lớn bay lên trên vùng ngập nước
+> [CẦN KIỂM] Chim choắt mỏ thẳng đuôi vằn (bar-tailed godwit) bay thẳng từ A-lát-xca tới Niu Di-lân qua Thái Bình Dương, không nghỉ (USGS Alaska Science Center, mục "Bar-tailed godwit"). Bộ `set: rivers_lakes`; key không trùng thẻ đã có.
+
+## Ghi chú cho hoạ sĩ
+
+- **Hình giấy cắt style E (năm, SK-068 mục E):**
+  - ô Học `explore_grown_up`: bờ hồ, người lớn và bạn nhỏ trên lối đi khô xa mép nước, vẽ từ phía sau.
+  - hình câu q4 (vùng ngập nước nhìn xa, khung ngang) và ba thẻ q4 `q4_full`, `q4_lower`, `q4_pools` (thẻ dọc khoảng 0,72:1, cùng cảnh, cùng góc, cùng màu nền trời; chỉ khác mực nước, mây mưa, Mặt Trời; mọi thẻ có dòng suối chảy ra). Biên tập thêm, ticket chưa ghi (ticket chỉ ghi ô "Cùng người lớn" và sơ đồ ba cách hồ hình thành khi không có ảnh; bài này đủ ảnh thật cho ba cách nên không vẽ sơ đồ đó).
+  - Không mũi tên, không chữ, không số.
+- **Designer đợt 2 (24/11) đã chọn đủ ảnh; `alt`, brief đã sửa theo câu tả ảnh thật (hồ A-lát-xca thay Ba Bể, maar Ukinrek thay Biển Hồ, ao súng thay ảnh `tray_pond` có người).**
+- **Designer sửa theo tester vòng 2 (25/11); `alt`, brief đã sửa cùng ngày:** hồ Lower Twin thay `Lake in Glacial Valley` (ô Học, hình câu q1, q6); đàn sếu Sherburne thay đàn cò `Egrets` (ô Học, `q1_wetland` mục riêng 5:2, từ `migrate`); Denali thay ảnh hoa tím nhoè (`q1_peaks`, bài 6 cùng ảnh); ao Crosagny thay `Water lily pads ponds` (hình câu q2, từ `pond`; bài 7 `q3_pond`); thác gần Virginia Falls thay `tray_waterfall` của *Sóng và thuỷ triều* (`tray_falls`); maar Ukinrek thành hình ghép đã xoá hai bóng người (`tray_bien_ho`, `q3_bien_ho`); chuỗi q4 cùng màu nền trời. Con cò chỉ còn ở hình giấy cắt câu q4.
+- **Danh sách lúc giao (đợt 1):**
+- **Ảnh mới cần tìm (chín):** ô Học `explore_recall` (hồ Ba Bể, ảnh mới), `explore_hollow` (hồ Crây-tơ, NPS), `explore_sponge` (vùng ngập nước rộng), `explore_birds` (đàn chim lội nước kiếm ăn, USFWS); món kệ `tray_oxbow` (hồ móng ngựa từ máy bay), `tray_glacier_lake` (hồ dưới sông băng), `tray_bien_ho` (Biển Hồ Plây-cu); lựa chọn `q3_baikal` (hồ Bai-can); từ `marsh` (đầm lau sậy); thẻ `wetland_birds_card` (đàn chim bay trên vùng ngập nước).
+- **Ảnh phải đúng khoa học (luật ảnh 9):** `explore_hollow` đúng hồ miệng núi lửa; `tray_glacier_lake` thấy sông băng thật phía trên hồ; `tray_oxbow` là hồ móng ngựa thật cạnh sông uốn khúc (không phải ao, kênh); `tray_bien_ho` đúng Biển Hồ T'Nưng (không lẫn Biển Hồ chè, hồ khác ở Gia Lai). Ảnh nào designer không chắc thì ghi "chưa chắc đúng khoa học" vào ticket.
+- **Ảnh mượn (luật ảnh 10):** bài 3 `explore_recall`; *Cá voi và rùa biển đi xa* `explore_turtle`; *Nước đổi dạng* `explore_glacier`, `tray_sand`, `q3_waterfall` (bài 1), `explore_signs` (bài 2); *Núi lửa* `explore_erupt`. Không dùng nữa (đã thay bằng ảnh riêng): *Nước đổi dạng* `explore_all_year`, *Sóng và thuỷ triều* `tray_waterfall`, *Đất và nước trên Trái Đất* `tray_pond`.
+- **Số chỗ dùng mỗi ảnh trong bài (tối đa ba; không ảnh nào hiện hai lần trong lượt quiz):**
+  - `explore_recall` (hồ Lower Twin): ô Học, hình câu q1 (app ẩn), hình câu q6 (ba).
+  - `explore_hollow`: ô Học, món `tray_crater`, lựa chọn `q3_crater` (ba).
+  - `explore_sponge`: ô Học, thẻ `q2_wetland`, từ `wetland` (ba).
+  - `explore_birds` (đàn sếu Sherburne): ô Học, lựa chọn `q1_wetland` (mục riêng 5:2), từ `migrate` (ba).
+  - `tray_bien_ho` (hình ghép): món kệ, lựa chọn `q3_bien_ho` (hai).
+  - `tray_oxbow`: món kệ, lựa chọn `q3_oxbow` (hai).
+  - `tray_glacier_lake`: món kệ, hình câu q5 (hai).
+  - `q2` (ao Crosagny): hình câu q2 (app ẩn), từ `pond` (hai).
+  - `q1_peaks` (Denali), `tray_falls` (thác gần Virginia Falls): một chỗ mỗi ảnh.
+  - `marsh`: từ vựng, hình câu q3 (app ẩn) (hai).
+  - Mọi ảnh khác: một chỗ.
+- **Ảnh ở bài có ô an toàn (luật ảnh 6):** không người tí hon trên bờ hồ, lối gỗ, thuyền ở hồ Ba Bể, Biển Hồ, hồ Crây-tơ, Ê-vơ-glây.
+- **Màu:** Học: Hồ và đầm lầy `vang_hoe`, Hồ hình thành thế nào `gi_dong`, Như miếng bọt biển `cham`, Chim dừng chân `do_son`, Cùng người lớn `nau_dat`. Chơi: Hồ núi lửa `do_son`, Hồ sông băng `cham`, Hồ do sông `gi_dong`, nhóm `limit` `vang_hoe`.
+
+## Ghi chú cho dev
+
+- **Block và format:**
+  - Học: `explore_groups` (`explore`, năm nhóm; nhóm cuối là "Cùng người lớn"), `word_list` (`new_words`, ba từ core: wetland, pond, migrate).
+  - Chơi: `build_tray` (`tray`): **ba chỗ, ba nhóm `required`** (hồ núi lửa hai món, hồ sông băng một món, hồ do sông một món), một nhóm `limit` hai món, bảy món. Kệ có ba nhóm `required` lần đầu ở Discoverer: dev kiểm app xếp đủ ba nhãn nhóm, dòng điều kiện không tràn trên iPhone 16.
+  - Khởi động: ba câu `true_false` (w1 Đúng, `recall_from.lesson: song-ho-va-vong-tuan-hoan-nuoc/song-boi-dat`; w2 Sai, `dai-duong/ca-voi-va-rua-bien-di-xa`; w3 Đúng, `nuoc-doi-dang/bang-o-hai-cuc-va-tren-nui-cao`). DOK 1. Bài 3 chủ đề này chưa có id: chạy `ids` theo thứ tự.
+  - Quiz: `single_choice` (q1, ba lựa chọn), `fill_blank_bank` (q2), `multi_choice` (q3, bốn lựa chọn, hai đúng), `order_sequence` (q4, ba thẻ), `true_false` (q5 Đúng; q6 Sai, `speaker: na`, `misconception: all_lakes_dug_by_people`). Năm format. DOK 1, 1, 2, 2, 2, 3.
+- **Tham chiếu:** `topic: song-ho-va-vong-tuan-hoan-nuoc`; `misconception: all_lakes_dug_by_people` (key mới ở `_topic.md`).
+- **Màn Chơi, ví dụ để kiểm:**
+  - chạm Hồ Crây-tơ, Hồ dưới sông băng, Hồ hình móng ngựa → đạt;
+  - chạm Suối chảy xiết → `has_limited`;
+  - chạm Hồ Crây-tơ, Hồ nhỏ nước đục, Hồ dưới sông băng → `full` và `missing.tray_river_group`; bỏ Hồ nhỏ nước đục, đặt Hồ hình móng ngựa → đạt.
+- **Dòng điều kiện màn Chơi:** "Cần đủ Hồ núi lửa, Hồ sông băng, Hồ do sông · Nước đang chảy".
+- **Số từ EN trên một màn:** Học khoảng năm mươi từ (mục tiêu mười, hướng dẫn ba, năm nhãn mười hai, câu dài nhất mười bảy ở ô How lakes form (hai câu), ô Từ mới khoảng năm), quá ba mươi; bài có ô "Cùng người lớn" được vượt (SK-068 mục B luật 6). Quiz nhiều chữ nhất: q6 (khoảng hai mươi lăm).
+- **Giọng đọc:** chuỗi VI không chữ số, không ký hiệu, không dấu "—". Nghe thử VI "Bai-can", "Crây-tơ", "Plây-cu", "Biển Hồ", "Pan-ta-nan", "Bra-xin", "Ê-vơ-glây", "Tràm Chim", "sếu đầu đỏ", "vùng ngập nước", "lau sậy". Nghe thử EN "Baikal", "Crater Lake", "Bien Ho", "Pleiku", "Pantanal", "Everglades", "Tram Chim", "wetland", "migrate".
+- **Từ EN có thể ngoài Starters/Movers:** wetland, pond, migrate, marsh, hollow, glacier, volcano, sponge, wading, crane, reeds, sticky, suddenly.

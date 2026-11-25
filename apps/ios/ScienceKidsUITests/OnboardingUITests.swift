@@ -34,7 +34,7 @@ final class OnboardingUITests: XCTestCase {
         var arguments = ["-AppleLanguages", "(\(language))", "-AppleLocale", language == "vi" ? "vi_VN" : "en_US", "-SKSyncOff", "YES"]
         if reset { arguments += ["-SKResetProfile", "YES"] }
         if !motion { arguments += ["-SKReduceMotion", "YES"] }
-        app.launchArguments = arguments
+        app.launchArguments = arguments + LearnGate.off
         app.launch()
         return app
     }

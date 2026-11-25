@@ -258,3 +258,74 @@ struct FakeLoader: ClipLoader {
         #expect(player.stats.finished.isEmpty)
     }
 }
+
+/// SK-070: the ends of utterances, for Học's listen gate: finished, cut by another utterance (its
+/// id), or stopped with nothing after it.
+@MainActor
+@Suite struct SpeechEndTests {
+    final class Owner {}
+
+    final class Log {
+        var ends: [SpeechEnd] = []
+    }
+
+    @Test func endsAreReported() async {
+        let backend = FakeBackend()
+        let player = SpeechPlayer(loader: FakeLoader(clips: ["en1", "en2"]), backend: backend, isVoiceOverRunning: { false })
+        let owner = Owner()
+        let log = Log()
+        player.observeEnds(by: owner) { log.ends.append($0) }
+
+        player.play(SpeechPlayerTests.utterance("a", "en1"))
+        await SpeechPlayerTests.settle { backend.played == ["en1"] }
+        player.play(SpeechPlayerTests.utterance("b", "en2"))
+        #expect(log.ends == [SpeechEnd(id: "a", outcome: .interrupted(next: "b"))])
+        await SpeechPlayerTests.settle { backend.played == ["en1", "en2"] }
+        backend.endClip()
+        await SpeechPlayerTests.settle { player.speaking == nil }
+        #expect(log.ends.last == SpeechEnd(id: "b", outcome: .finished))
+
+        player.play(SpeechPlayerTests.utterance("c", "en1"))
+        player.stop()
+        #expect(log.ends.last == SpeechEnd(id: "c", outcome: .interrupted(next: nil)))
+
+        // A missing clip is skipped: the utterance still finishes.
+        player.play(SpeechPlayerTests.utterance("d", "missing"))
+        await SpeechPlayerTests.settle { player.speaking == nil }
+        #expect(log.ends.last == SpeechEnd(id: "d", outcome: .finished))
+
+        player.stopObservingEnds(by: owner)
+        player.play(SpeechPlayerTests.utterance("e", "en1"))
+        player.stop()
+        #expect(log.ends.last?.id == "d", "no ends after stopObservingEnds")
+    }
+
+    /// The "listening" strip of Học: clips over / clips of the utterance speaking; a new play
+    /// starts from 0, a stop empties it.
+    @Test func clipCountersFollowThePlay() async {
+        let backend = FakeBackend()
+        let player = SpeechPlayer(loader: FakeLoader(clips: ["en1", "en2"]), backend: backend, isVoiceOverRunning: { false })
+        player.play(SpeechPlayerTests.utterance("a", "en1", "missing", "en2"))
+        #expect(player.clipsTotal == 3)
+        #expect(player.clipsDone == 0)
+        await SpeechPlayerTests.settle { backend.played == ["en1"] }
+        backend.endClip()
+        await SpeechPlayerTests.settle { backend.played == ["en1", "en2"] }
+        #expect(player.clipsDone == 2, "en1 played, the missing clip skipped")
+        player.play(SpeechPlayerTests.utterance("a", "en1"))
+        #expect(player.clipsDone == 0)
+        #expect(player.clipsTotal == 1)
+        player.stop()
+        #expect(player.clipsTotal == 0)
+        #expect(player.currentClipProgress == nil, "the fake cannot tell")
+    }
+
+    @Test func knownDurationNeedsEveryClipRead() async {
+        let player = SpeechPlayer(loader: FakeLoader(clips: ["en1"]), backend: FakeBackend(), isVoiceOverRunning: { false })
+        // The fake backend cannot tell a clip's length.
+        player.preload(["en1"])
+        await SpeechPlayerTests.settle { player.preloaded == ["en1"] }
+        #expect(player.knownDuration(of: SpeechPlayerTests.utterance("a", "en1")) == nil)
+        #expect(player.knownDuration(of: Utterance(id: "x", clips: [])) == nil)
+    }
+}

@@ -714,6 +714,19 @@ func packSession(_ lesson: Lesson, presentation: LessonPresentation, directory: 
         "nuoc-doi-dang/nuoc-bay-hoi": [2, 3, 4],
         "nuoc-doi-dang/suong-may-va-giot-nuoc": [2, 3, 4],
         "nuoc-doi-dang/bang-o-hai-cuc-va-tren-nui-cao": [2, 3, 4],
+        // SK-068 (ios-dev 25/11): *Sông, hồ và vòng tuần hoàn nước*, each key point read against its
+        // Học groups (the app's matcher, built from `LessonRecap.swift`, run on the Mac on the seven
+        // lessons of `content/.build/json` of 25/11). Every lesson opens on a context group (Rivers
+        // flow, Water moves rock, Carried away, Lakes and swamps, Sand and clay, Vapour and drops,
+        // Gills and skin) that no key point names, so all seven take groups 2, 3, 4. Every key point
+        // shares five words or more with the group it takes: none is weak.
+        "song-ho-va-vong-tuan-hoan-nuoc/song-bat-dau-tu-dau": [2, 3, 4],
+        "song-ho-va-vong-tuan-hoan-nuoc/thac-nuoc-va-hem-nui": [2, 3, 4],
+        "song-ho-va-vong-tuan-hoan-nuoc/song-boi-dat": [2, 3, 4],
+        "song-ho-va-vong-tuan-hoan-nuoc/ho-dam-va-vung-ngap-nuoc": [2, 3, 4],
+        "song-ho-va-vong-tuan-hoan-nuoc/nuoc-ngam": [2, 3, 4],
+        "song-ho-va-vong-tuan-hoan-nuoc/vong-tuan-hoan-cua-nuoc": [2, 3, 4],
+        "song-ho-va-vong-tuan-hoan-nuoc/sinh-vat-o-song-va-ho": [2, 3, 4],
     ]
 
     @Test func wordsAndStems() {

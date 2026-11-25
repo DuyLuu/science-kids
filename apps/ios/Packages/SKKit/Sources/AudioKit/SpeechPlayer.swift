@@ -71,6 +71,27 @@ public struct SpeechStats: Codable, Sendable, Equatable {
     public init() {}
 }
 
+/// How an utterance stopped, for the screens that wait for it (SK-070: Học opens its arrow once
+/// the page has been heard).
+public struct SpeechEnd: Equatable, Sendable {
+    public enum Outcome: Equatable, Sendable {
+        /// Played to its last clip (clips that could not load or play are skipped: they still end).
+        case finished
+        /// Stopped before its end. `next`: the utterance that took its place (a listen button
+        /// tapped, a page turned); `nil` when nothing did (`stop()`: leaving the lesson, the app
+        /// going to the background; autoplay skipped for VoiceOver).
+        case interrupted(next: String?)
+    }
+
+    public let id: String
+    public let outcome: Outcome
+
+    public init(id: String, outcome: Outcome) {
+        self.id = id
+        self.outcome = outcome
+    }
+}
+
 /// Plays the voice of the lesson (SK-016, B7.3): one utterance at a time. A new request stops the
 /// one playing, so tapping five listen buttons fast plays only the last. Clips that cannot be
 /// loaded are skipped quietly (the text stays on screen).
@@ -84,6 +105,10 @@ public struct SpeechStats: Codable, Sendable, Equatable {
 public final class SpeechPlayer {
     /// Id of the utterance playing (or loading its next clip).
     public private(set) var speaking: String?
+    /// Clips of the utterance speaking that are over (played or skipped), and how many it has:
+    /// Học's "listening" strip (SK-070). Left as they were when it finishes; 0 when stopped.
+    public private(set) var clipsDone = 0
+    public private(set) var clipsTotal = 0
     public private(set) var stats = SpeechStats()
     /// SK-042 (Duy 13/11): in "Cả hai" only this language plays by itself and on the main listen
     /// buttons and taps (`play`, `autoplay`); the other language plays on its own small button
@@ -104,6 +129,8 @@ public final class SpeechPlayer {
     @ObservationIgnored private var cache: [String: Data] = [:]
     @ObservationIgnored private var wanted: Set<String> = []
     @ObservationIgnored private var loading: [String: Task<Data?, Never>] = [:]
+    @ObservationIgnored private var durations: [String: TimeInterval] = [:]
+    @ObservationIgnored private var endObservers: [ObjectIdentifier: @MainActor (SpeechEnd) -> Void] = [:]
     @ObservationIgnored private let log = Logger(subsystem: Bundle.main.bundleIdentifier ?? "ScienceKids", category: "audio")
 
     public init(
@@ -147,13 +174,15 @@ public final class SpeechPlayer {
     }
 
     private func start(_ utterance: Utterance) {
-        interrupt()
+        interrupt(next: utterance.isEmpty ? nil : utterance.id)
         guard !utterance.isEmpty else { return }
         stats.requested += 1
         generation += 1
         current = utterance
         queue = utterance.clips[...]
         currentSounded = false
+        clipsDone = 0
+        clipsTotal = utterance.clips.count
         speaking = utterance.id
         log.debug("speak \(utterance.id, privacy: .public): \(utterance.clips.count) clip(s)")
         playNextClip(generation)
@@ -163,11 +192,11 @@ public final class SpeechPlayer {
     /// either way (it belonged to the screen before).
     public func autoplay(_ utterance: Utterance) {
         guard !utterance.isEmpty else {
-            interrupt()
+            interrupt(next: nil)
             return
         }
         if isVoiceOverRunning() {
-            interrupt()
+            interrupt(next: nil)
             stats.autoplaySkipped.append(utterance.id)
             log.notice("autoplay skipped (VoiceOver): \(utterance.id, privacy: .public)")
             return
@@ -178,16 +207,39 @@ public final class SpeechPlayer {
 
     /// Silence (leaving a lesson, the app going to the background).
     public func stop() {
-        interrupt()
+        interrupt(next: nil)
     }
 
-    private func interrupt() {
+    /// `next`: the utterance about to start in its place, if any (`SpeechEnd`).
+    private func interrupt(next: String?) {
         generation += 1
         backend.stop()
-        if let current { stats.interrupted.append(current.id) }
+        let stopped = current
         current = nil
         queue = []
         speaking = nil
+        clipsDone = 0
+        clipsTotal = 0
+        if let stopped {
+            stats.interrupted.append(stopped.id)
+            notify(SpeechEnd(id: stopped.id, outcome: .interrupted(next: next)))
+        }
+    }
+
+    // MARK: Ends
+
+    /// Calls `handler` each time an utterance ends, finished or stopped (SK-070), until
+    /// `stopObservingEnds(by:)` with the same `owner`. One handler per owner.
+    public func observeEnds(by owner: AnyObject, _ handler: @escaping @MainActor (SpeechEnd) -> Void) {
+        endObservers[ObjectIdentifier(owner)] = handler
+    }
+
+    public func stopObservingEnds(by owner: AnyObject) {
+        endObservers[ObjectIdentifier(owner)] = nil
+    }
+
+    private func notify(_ end: SpeechEnd) {
+        for handler in endObservers.values { handler(end) }
     }
 
     private func playNextClip(_ token: Int) {
@@ -196,6 +248,7 @@ public final class SpeechPlayer {
             stats.finished.append(utterance.id)
             current = nil
             speaking = nil
+            notify(SpeechEnd(id: utterance.id, outcome: .finished))
             return
         }
         if let data = cache[clip.hash] {
@@ -232,12 +285,14 @@ public final class SpeechPlayer {
 
     private func clipEnded(_ token: Int) {
         guard token == generation else { return }
+        clipsDone += 1
         playNextClip(token)
     }
 
     /// A clip that cannot play is skipped quietly: the next clip (or nothing) follows.
     private func skip(_ clip: Utterance.Clip, token: Int, reason: String) {
         stats.failed.append(clip.label)
+        clipsDone += 1
         log.error("clip skipped \(clip.language, privacy: .public) \(clip.hash.prefix(12), privacy: .public): \(reason, privacy: .public)")
         playNextClip(token)
     }
@@ -256,6 +311,26 @@ public final class SpeechPlayer {
 
     /// Clips read ahead and kept (tests).
     public var preloaded: Set<String> { Set(cache.keys) }
+
+    /// How far the clip sounding is (0…1), when the backend can tell (SK-070 strip).
+    public var currentClipProgress: Double? { backend.currentProgress }
+
+    /// How long `utterance` sounds, when every one of its clips is already read (SK-070: the
+    /// safety delay of Học); `nil` otherwise, or when the backend cannot tell.
+    public func knownDuration(of utterance: Utterance) -> TimeInterval? {
+        guard !utterance.isEmpty else { return nil }
+        var total: TimeInterval = 0
+        for clip in utterance.clips {
+            if let known = durations[clip.hash] {
+                total += known
+                continue
+            }
+            guard let data = cache[clip.hash], let seconds = backend.duration(of: data) else { return nil }
+            durations[clip.hash] = seconds
+            total += seconds
+        }
+        return total
+    }
 
     private func load(_ hash: String) async -> Data? {
         if let data = cache[hash] { return data }

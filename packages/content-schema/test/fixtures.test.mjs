@@ -50,3 +50,33 @@ for (const row of TABLE) {
     }
   });
 }
+
+// SK-070: valid variants (fixtures/variants/, not bundled by the app): Ajv and zod both accept.
+const VARIANTS = readJson("test/variant-fixtures.json");
+
+test("fixtures/variants: every file listed in test/variant-fixtures.json, has explore-group-fact", () => {
+  const onDisk = readdirSync(`${ROOT}fixtures/variants`).filter((name) => name.endsWith(".json")).map((name) => `fixtures/variants/${name}`).sort();
+  assert.deepEqual(onDisk, VARIANTS.map((row) => row.file).sort());
+  assert.ok(VARIANTS.some((row) => row.file === "fixtures/variants/explore-group-fact.json"));
+});
+
+for (const row of VARIANTS) {
+  test(`${row.file}: ${row.description} -> hợp lệ`, () => {
+    const report = validateDocuments([...row.context.map(load), load(row.file)]);
+    assert.equal(report.ok, true, JSON.stringify(report.errors, null, 2));
+    const result = report.results.find((entry) => entry.file === row.file);
+    assert.deepEqual(result.ajv, [], "Ajv");
+    assert.deepEqual(result.zod, [], "zod");
+  });
+}
+
+test("SK-070: fact có audio vẫn hợp lệ với --require-assets ở đúng chỗ; thiếu audio thì báo đúng /fact/audio", () => {
+  const row = VARIANTS.find((entry) => entry.file === "fixtures/variants/explore-group-fact.json");
+  const lesson = JSON.parse(readFileSync(`${ROOT}${row.file}`, "utf8"));
+  const report = validateDocuments([...row.context.map(load), { file: row.file, text: JSON.stringify(lesson) }], { requireAssets: true });
+  const factErrors = report.errors.filter((error) => error.pointer.startsWith(`${row.pointer}`));
+  assert.deepEqual(factErrors, [], "fact có audio.en + audio.vi");
+  delete lesson.learn[0].groups[0].fact.audio;
+  const bare = validateDocuments([...row.context.map(load), { file: row.file, text: JSON.stringify(lesson) }], { requireAssets: true });
+  assert.ok(bare.errors.some((error) => error.pointer === `${row.pointer}/audio`), JSON.stringify(bare.errors.filter((e) => e.pointer.includes("fact"))));
+});

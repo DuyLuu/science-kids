@@ -20,6 +20,8 @@ enum ExplorerMetrics {
     static let speakerBadge: CGFloat = 48
     static let speakerGlyph: CGFloat = 26
     static let speakerBadgeOffset = CGSize(width: 10, height: -14)
+    /// SK-070: speaker 72, gap 4, VI chip 36 (`PlayLayout.vi`).
+    static let compactColumn: CGFloat = 112
     /// Picture of the question (QuizTF: sheet `height: 214px`, art `196 × 196`).
     static let questionSheetHeight: CGFloat = 214
     /// SK-043 Explorer-A: the true / false photo (`336 × 250`).
@@ -276,6 +278,9 @@ struct ExplorerSpeechRow: View {
     let showsSecond: Bool
     let listen: Utterance
     let sways: Bool
+    /// SK-070 (Học, designer 25/11 spec 1): the speaker column is 112 high in "Cả hai": the VI
+    /// chip is drawn 72 × 36 under the speaker and its 72 × 72 touch area hangs below the row.
+    var compactColumn = false
     @Environment(\.speechPlayer) private var speech
     @Environment(\.layoutMetrics) private var metrics
     @Environment(\.ageGroup) private var ageGroup
@@ -347,8 +352,13 @@ struct ExplorerSpeechRow: View {
                     .accessibilityLabel(Text("lesson.listen"))
                     .accessibilityAddTraits(.startsMediaSession)
                     .accessibilityIdentifier("lesson.explorer.listen")
-                    SecondVoiceButton(listen)
+                    if compactColumn {
+                        CompactSecondVoiceButton(listen)
+                    } else {
+                        SecondVoiceButton(listen)
+                    }
                 }
+                .frame(height: compactColumn && speech?.secondVoice(of: listen) != nil ? ExplorerMetrics.compactColumn : nil, alignment: .top)
             }
         }
     }
@@ -411,18 +421,189 @@ struct ExplorerTopBar: View {
 
 /// Big đỏ son button across the width with only an arrow (A): to the next question, or to the
 /// reward after the last. It nudges, the screen's one loop once the question is done.
+///
+/// SK-070 (designer 25/11, spec 4): `held` while Học's page is still being heard. Same frame and
+/// width; giấy lõm face (`TwoLayerButtonFace(isEnabled: false)` in a button that still takes the
+/// tap, never `.disabled`), a small speaker before the arrow, both lifted over the "listening"
+/// strip (`listening`: one cell per clip of the play counted). No nudge while held. Once open:
+/// đỏ son in 160 ms, the arrow pops once (380 ms), then the nudge as before. Reduce Motion: the
+/// colour changes at once, no pop, no nudge.
 struct ExplorerNextButton: View {
     let label: LocalizedStringKey
+    var held = false
+    /// The page's play the gate counts: its utterance id and the cells before it starts.
+    var listening: (id: String, clips: Int)?
     let action: () -> Void
     @Environment(\.ageGroup) private var ageGroup
+    @ReducedMotion private var reduced
+    @State private var opens = 0
 
     var body: some View {
-        TwoLayerButton(role: .primary, action: action) {
-            // Discoverer A2 uses the same arrow-only button with a smaller arrow.
-            PaperIconView(.arrowForward, size: ageGroup == .explorer ? ExplorerMetrics.nextIcon : DiscovererMetrics.arrowIcon, color: Tokens.Role.textOnAccent)
+        let look = HeldButtonMetrics.of(ageGroup)
+        Button(action: action) {
+            HStack(spacing: held ? look.iconGap : 0) {
+                if held {
+                    PaperIconView(.speaker, size: look.speaker, color: Tokens.Role.textOnDisabled)
+                }
+                PaperIconView(.arrowForward, size: held ? look.heldArrow : look.arrow, color: held ? Tokens.Role.textOnDisabled : Tokens.Role.textOnAccent)
+                    .keyframeAnimator(initialValue: CGFloat(1), trigger: opens) { view, scale in
+                        view.scaleEffect(scale)
+                    } keyframes: { _ in
+                        KeyframeTrack {
+                            MoveKeyframe(0.4)
+                            CubicKeyframe(1.12, duration: Tokens.Motion.Preset.pop.duration * 0.7)
+                            CubicKeyframe(1, duration: Tokens.Motion.Preset.pop.duration * 0.3)
+                        }
+                    }
+            }
+            .offset(y: held ? -look.iconLift : 0)
+        }
+        .buttonStyle(HeldAwareButtonStyle(held: held))
+        .overlay(alignment: .bottom) {
+            if held, let listening {
+                ListeningStrip(id: listening.id, clips: listening.clips, look: look)
+                    .padding(.horizontal, look.stripInset)
+                    .padding(.bottom, look.stripBottom + HeldButtonMetrics.underOffset)
+                    .allowsHitTesting(false)
+                    .accessibilityHidden(true)
+            }
+        }
+        .modifier(LoopMotion(preset: Tokens.Motion.Preset.nudge, active: !held))
+        .onChange(of: held) { was, now in
+            if was, !now, !reduced { opens += 1 }
         }
         .accessibilityLabel(Text(label, bundle: .main))
+        .accessibilityValue(held ? Text("lesson.learn.listening", bundle: .main) : Text(verbatim: ""))
+        .accessibilityHint(held ? Text("lesson.learn.locked_hint", bundle: .main) : Text(verbatim: ""))
         .accessibilityIdentifier("lesson.explorer.next")
-        .motion(Tokens.Motion.Preset.nudge)
+    }
+}
+
+/// The primary paper face, greyed while `held` but still pressable (the screen shakes it).
+private struct HeldAwareButtonStyle: ButtonStyle {
+    let held: Bool
+
+    func makeBody(configuration: Configuration) -> some View {
+        TwoLayerButtonFace(role: .primary, isPressed: configuration.isPressed && !held, isEnabled: !held) {
+            configuration.label
+        }
+    }
+}
+
+/// SK-070 spec 4: sizes of the held arrow button (Explorer / Discoverer), and its shake.
+struct HeldButtonMetrics: Equatable {
+    var speaker: CGFloat
+    var iconGap: CGFloat
+    var heldArrow: CGFloat
+    /// The arrow once open (as before SK-070).
+    var arrow: CGFloat
+    /// The icons sit this much higher while the strip shows.
+    var iconLift: CGFloat
+    var stripInset: CGFloat
+    var stripBottom: CGFloat
+    var stripHeight: CGFloat
+    static let stripGap: CGFloat = 3
+
+    static func of(_ ageGroup: Tokens.AgeGroup) -> HeldButtonMetrics {
+        if ageGroup == .explorer {
+            return HeldButtonMetrics(speaker: 26, iconGap: 10, heldArrow: 40, arrow: ExplorerMetrics.nextIcon,
+                                     iconLift: 12, stripInset: 18, stripBottom: 10, stripHeight: 8)
+        }
+        return HeldButtonMetrics(speaker: 22, iconGap: 8, heldArrow: 30, arrow: DiscovererMetrics.arrowIcon,
+                                 iconLift: 10, stripInset: 16, stripBottom: 8, stripHeight: 6)
+    }
+
+    /// The lower layer of the paper button sticks out under its face by this much.
+    static var underOffset: CGFloat {
+        Tokens.Shadow.buttonUnder.layers.first { $0.blur == 0 }?.y ?? 0
+    }
+
+    /// The shake of a tap on the held arrow: −2°, +2°, −1°, 0° in 320 ms, about the bottom edge's
+    /// middle, curve (0.3, 0.7, 0.3, 1). No token yet (designer: `motion.preset.wobble` later).
+    static let shakeAngles: [Double] = [-2, 2, -1, 0]
+    static let shakeDuration: TimeInterval = 0.32
+    static let shakeCurve = UnitCurve.bezier(startControlPoint: UnitPoint(x: 0.3, y: 0.7), endControlPoint: UnitPoint(x: 0.3, y: 1))
+}
+
+/// The "listening" strip of the held arrow: one cell per clip of the play counted, filling with
+/// đỏ son as the clips play (the clip sounding fills by its time when the backend can tell;
+/// Reduce Motion: whole cells only). A new play of the page empties it.
+struct ListeningStrip: View {
+    let id: String
+    let clips: Int
+    let look: HeldButtonMetrics
+    @Environment(\.speechPlayer) private var speech
+    @ReducedMotion private var reduced
+
+    var body: some View {
+        let owns = speech.map { $0.speaking == id || $0.speaking == id + ".second" } ?? false
+        let total = max(owns ? (speech?.clipsTotal ?? clips) : clips, 1)
+        let done = owns ? (speech?.clipsDone ?? 0) : 0
+        Group {
+            if owns, !reduced {
+                TimelineView(.animation(minimumInterval: 0.1)) { _ in
+                    cells(total: total, done: done, partial: speech?.currentClipProgress ?? 0)
+                }
+            } else {
+                cells(total: total, done: done, partial: 0)
+            }
+        }
+        .frame(height: look.stripHeight)
+        .animation(reduced ? nil : .easeOut(duration: 0.16), value: done)
+    }
+
+    private func cells(total: Int, done: Int, partial: Double) -> some View {
+        HStack(spacing: HeldButtonMetrics.stripGap) {
+            ForEach(0..<total, id: \.self) { index in
+                let fill: Double = index < done ? 1 : (index == done ? partial : 0)
+                GeometryReader { proxy in
+                    ZStack(alignment: .leading) {
+                        RoundedRectangle(cornerRadius: Tokens.Radius.bar, style: .continuous)
+                            .fill(Tokens.Palette.giayLomDeep)
+                            .paperShadow(Tokens.Shadow.sunkenS, in: RoundedRectangle(cornerRadius: Tokens.Radius.bar, style: .continuous))
+                        RoundedRectangle(cornerRadius: Tokens.Radius.bar, style: .continuous)
+                            .fill(Tokens.Role.actionPrimary)
+                            .frame(width: proxy.size.width * fill)
+                    }
+                }
+            }
+        }
+    }
+}
+
+/// SK-070 (as Chơi's, SK-059 / SK-060 finding 7): the "VI" chip of "Cả hai" drawn at the age
+/// group's `PlayLayout.vi` size (72 × 36 Explorer) right under the speaker; its touch area is the
+/// age group's target, top-aligned, so it hangs below the drawn chip.
+struct CompactSecondVoiceButton: View {
+    private let utterance: Utterance
+    @Environment(\.speechPlayer) private var speech
+    @Environment(\.ageGroup) private var ageGroup
+
+    init(_ utterance: Utterance) {
+        self.utterance = utterance
+    }
+
+    var body: some View {
+        if let speech, speech.secondVoice(of: utterance) != nil {
+            let size = PlayLayout.of(ageGroup).vi
+            Button {
+                speech.playSecond(utterance)
+            } label: {
+                HStack(spacing: Tokens.Space.s2) {
+                    PaperIconView(.speaker, size: PaperMetrics.headerChipIcon, color: Tokens.Palette.cham)
+                    Text(verbatim: "VI")
+                        .typography(Tokens.Typography.label, fixedBox: true)
+                        .foregroundStyle(Tokens.Palette.cham)
+                }
+                .frame(width: size.width, height: size.height)
+                .paperSurface(Tokens.Role.surfacePaper, shadow: Tokens.Shadow.paper2, cornerRadius: Tokens.Radius.tag)
+                .frame(minWidth: ageGroup.touchTarget, minHeight: ageGroup.touchTarget, alignment: .top)
+                .contentShape(Rectangle())
+            }
+            .buttonStyle(.paperPress)
+            .accessibilityLabel(Text("lesson.listen.vi", bundle: .main))
+            .accessibilityAddTraits(.startsMediaSession)
+            .accessibilityIdentifier("listen.vi.\(utterance.id)")
+        }
     }
 }

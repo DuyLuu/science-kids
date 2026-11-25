@@ -73,16 +73,21 @@ public final class LessonSession {
         public var voiceMode: VoiceMode
         /// From the topic's `age_group` (SK-040).
         public var presentation: LessonPresentation
+        /// The topic's `age_group` as written (`explorer`, `discoverer`, `scientist`): Scientist
+        /// plays as Discoverer but keeps its own switches (SK-070: no listen gate). Defaults to
+        /// the presentation's.
+        public var ageGroup: String
 
         public init(
             childId: UUID, timeZone: TimeZone, languageMode: LanguageMode, voiceMode: VoiceMode,
-            presentation: LessonPresentation = .discoverer
+            presentation: LessonPresentation = .discoverer, ageGroup: String? = nil
         ) {
             self.childId = childId
             self.timeZone = timeZone
             self.languageMode = languageMode
             self.voiceMode = voiceMode
             self.presentation = presentation
+            self.ageGroup = ageGroup ?? presentation.rawValue
         }
     }
 
@@ -113,6 +118,9 @@ public final class LessonSession {
     public private(set) var summary: LessonSummary?
     /// Tiếng Anh trước: the Vietnamese lines show only after the child asks for them.
     public var showsSecondLanguage: Bool
+    /// Học (SK-070): the page shown, whether its arrow waits for the voice, and the pages heard in
+    /// this attempt (not saved: leaving the lesson and opening it again waits again).
+    public internal(set) var learnGate = LearnListenGate()
 
     @ObservationIgnored private let store: AttemptStore?
     @ObservationIgnored private let now: @Sendable () -> Date

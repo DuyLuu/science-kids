@@ -15,6 +15,9 @@ import SwiftUI
 ///   dots. Pages slide; with Reduce Motion they cross-fade.
 /// - Opening a page marks its group seen (`complete_when: all_seen`); the button after the last
 ///   page goes to Chơi (or the quiz).
+/// - SK-070: a group page's arrow (and the swipe forward) waits until the page has been heard
+///   (`LearnListenGate`); held, it is greyed with a speaker on it and shakes once when tapped.
+///   An Explorer group with a `fact` shows it under the bubble ("Bé có biết?").
 struct ExplorerLearnStep: View {
     let session: LessonSession
     let onBack: () -> Void
@@ -26,9 +29,15 @@ struct ExplorerLearnStep: View {
 
     @State private var page: Int
     @State private var forward = true
+    @State private var gate: LearnGateDriver?
+    /// Taps on the held arrow (each one shakes it once).
+    @State private var heldTaps = 0
+    /// A tap while the arrow shakes is ignored.
+    @State private var shakeEnds = Date.distantPast
     @ReducedMotion private var reduced
     @Environment(\.speechPlayer) private var speech
     @Environment(\.layoutMetrics) private var metrics
+    @Environment(\.learnListenGateOff) private var gateOff
 
     init(session: LessonSession, onBack: @escaping () -> Void) {
         self.session = session
@@ -64,11 +73,31 @@ struct ExplorerLearnStep: View {
             }
             // Swipe left / right turns the page too (main session 13/11: buttons and swipe).
             .contentShape(Rectangle())
-            .gesture(DragGesture(minimumDistance: Tokens.Space.s20 * 2).onEnded { drag in
-                guard abs(drag.translation.width) > abs(drag.translation.height) else { return }
-                turn(to: current + (drag.translation.width < 0 ? 1 : -1), pages: pages)
+            // Simultaneous: a page that scrolls (SK-070, large text) still turns on a swipe, and so
+            // does a swipe that starts on a button (the bubble, a speaker, the VI chip: tester
+            // 25/11 #7). Forward still waits for the page's voice (`swipeAction`).
+            .simultaneousGesture(DragGesture(minimumDistance: Tokens.Space.s20 * 2).onEnded { drag in
+                guard let direction = Self.swipeDirection(drag.translation) else { return }
+                // After the touch's other actions: a button the swipe started on and ended over
+                // may still fire its tap (it says its page again); the page turns after it, so the
+                // new page's voice is the one that plays, and the tap never plays the page left.
+                Task { @MainActor in swipe(direction, pages: pages) }
             })
         }
+        .onAppear {
+            // The page that opens reads itself here, after the gate is set (LessonPlayerView
+            // leaves Học's opening voice to this step, SK-070). Showing again: not read again;
+            // `attach` keeps the page waiting for its voice still playing, or opens it (tester
+            // 25/11 #5: an end missed while away must not hold it for good).
+            if let gate {
+                gate.attach()
+                return
+            }
+            let driver = LearnGateDriver(session: session, speech: speech, gateOff: gateOff)
+            gate = driver
+            if pages.indices.contains(current) { show(pages[current], with: driver) } else { speech?.stop() }
+        }
+        .onDisappear { gate?.detach() }
         .safeAreaInset(edge: .bottom, spacing: 0) {
             BottomBar {
                 HStack(spacing: Tokens.Space.s12) {
@@ -78,9 +107,16 @@ struct ExplorerLearnStep: View {
                             .accessibilityIdentifier("lesson.learn.prev")
                     }
                     if current < pages.count - 1 {
-                        ExplorerNextButton(label: "lesson.learn.next_page") { turn(to: current + 1, pages: pages) }
+                        ExplorerNextButton(label: "lesson.learn.next_page", held: held, listening: listening) {
+                            forwardOrHold { turn(to: current + 1, pages: pages) }
+                        }
+                        .modifier(HeldShake(trigger: heldTaps, reduced: reduced))
                     } else if session.learnComplete {
-                        ExplorerNextButton(label: session.tray == nil ? "lesson.explorer.play.next" : "lesson.explorer.learn.next", action: session.advance)
+                        // A lesson without "Từ mới" ends on a group page: that arrow waits too.
+                        ExplorerNextButton(label: session.tray == nil ? "lesson.explorer.play.next" : "lesson.explorer.learn.next", held: held, listening: listening) {
+                            forwardOrHold(session.advance)
+                        }
+                        .modifier(HeldShake(trigger: heldTaps, reduced: reduced))
                     }
                 }
             }
@@ -95,18 +131,84 @@ struct ExplorerLearnStep: View {
         )
     }
 
+    /// The page shown waits for its voice (SK-070).
+    private var held: Bool { session.learnGate.isLocked }
+
+    /// The play the held arrow's strip follows.
+    private var listening: (id: String, clips: Int)? {
+        session.learnGate.page.map { ($0.utteranceID, $0.clipCount) }
+    }
+
+    /// Forward (arrow or swipe): `go` once the page has been heard; held, the arrow shakes once and
+    /// nothing else happens (no page turn, no voice again, no sound).
+    private func forwardOrHold(_ go: () -> Void) {
+        if held { shakeHeld() } else { go() }
+    }
+
+    private func shakeHeld() {
+        let now = Date()
+        guard now >= shakeEnds else { return }
+        shakeEnds = now.addingTimeInterval(HeldButtonMetrics.shakeDuration)
+        heldTaps += 1
+    }
+
+    enum SwipeDirection: Equatable { case forward, back }
+
+    enum SwipeAction: Equatable {
+        case turn(to: Int)
+        /// Forward on a page still waiting for its voice: the arrow shakes, the page stays.
+        case hold
+        case stay
+    }
+
+    /// A horizontal drag: to the left is forward. Mostly vertical (a page that scrolls): `nil`.
+    static func swipeDirection(_ translation: CGSize) -> SwipeDirection? {
+        guard translation.width != 0, abs(translation.width) > abs(translation.height) else { return nil }
+        return translation.width < 0 ? .forward : .back
+    }
+
+    /// What a swipe does on page `current` of `pageCount`: back is never held; forward waits for
+    /// the page's voice like the arrow (SK-070 A2), even past the last page (the arrow shakes).
+    static func swipeAction(_ direction: SwipeDirection, current: Int, pageCount: Int, held: Bool) -> SwipeAction {
+        switch direction {
+        case .back:
+            return current > 0 ? .turn(to: current - 1) : .stay
+        case .forward:
+            if held { return .hold }
+            return current + 1 < pageCount ? .turn(to: current + 1) : .stay
+        }
+    }
+
+    private func swipe(_ direction: SwipeDirection, pages: [Page]) {
+        let current = min(page, max(pages.count - 1, 0))
+        switch Self.swipeAction(direction, current: current, pageCount: pages.count, held: held) {
+        case .turn(let index): turn(to: index, pages: pages)
+        case .hold: shakeHeld()
+        case .stay: break
+        }
+    }
+
     private func turn(to index: Int, pages: [Page]) {
         guard pages.indices.contains(index) else { return }
         forward = index > page
         withAnimation(MotionPolicy.animation(.easeInOut(duration: Tokens.Motion.Preset.slide.duration), reduced: reduced)) {
             page = index
         }
-        switch pages[index] {
+        show(pages[index], with: gate)
+    }
+
+    /// Marks a group page seen, sets its gate and plays it; "Từ mới" is silent and not held.
+    private func show(_ page: Page, with driver: LearnGateDriver?) {
+        switch page {
         case .group(let group):
             session.selectGroup(group.key)
-            speech?.autoplay(session.explorerGroupUtterance(group))
+            if let driver {
+                driver.show(group)
+            } else {
+                speech?.autoplay(session.explorerGroupUtterance(group))
+            }
         case .words:
-            speech?.stop()
+            if let driver { driver.showWords() } else { speech?.stop() }
         }
     }
 
@@ -217,15 +319,36 @@ struct ExplorerLearnStep: View {
         .padding(.trailing, metrics.gridTrailingInset)
     }
 
+    /// SK-070 P2 (designer 25/11): the bubble, the picture, then the "Bé có biết?" note under it.
+    /// Text is never cut or shrunk: the picture takes what is left, within
+    /// `[pagePictureMin, pagePictureMax] × illustration`; when even the least picture does not fit
+    /// (large Dynamic Type, long lines, small phones), the picture stays at its least and the page
+    /// scrolls (header, page bar and arrow stay put; the horizontal swipe still turns the page).
     private func groupPage(_ group: ExploreGroup) -> some View {
-        VStack(alignment: .leading, spacing: Tokens.Space.s14) {
-            // Explorer-A: the bubble over the picture; the speaker 72 on its right.
+        ViewThatFits(in: .vertical) {
+            groupPageContent(group, pictureHeight: nil)
+            ScrollView(.vertical) {
+                groupPageContent(group, pictureHeight: metrics.illustration(PictureBookMetrics.pagePictureMin))
+            }
+            .scrollIndicators(.hidden)
+        }
+        .accessibilityElement(children: .contain)
+        .accessibilityIdentifier("lesson.learn.group.\(group.key)")
+    }
+
+    /// `pictureHeight`: fixed (in the scrolling page), or `nil` to take the room left.
+    private func groupPageContent(_ group: ExploreGroup, pictureHeight: CGFloat?) -> some View {
+        let least = metrics.illustration(PictureBookMetrics.pagePictureMin)
+        let most = metrics.illustration(PictureBookMetrics.pagePictureMax)
+        return VStack(alignment: .leading, spacing: Tokens.Space.s14) {
+            // Explorer-A: the bubble over the picture; the speaker 72 on its right. SK-070: the
+            // row is 112 high in "Cả hai" (the VI chip's touch area hangs below it).
             ExplorerSpeechRow(
                 mood: .talk, lines: [group.sentence], mode: mode, showsSecond: session.showsSecondLanguage,
-                listen: session.explorerGroupUtterance(group), sways: false
+                listen: session.explorerGroupUtterance(group), sways: false, compactColumn: true
             )
             GeometryReader { proxy in
-                let height = min(max(proxy.size.height, PictureBookMetrics.pagePictureMin), metrics.illustration(PictureBookMetrics.pagePictureMax))
+                let height = min(max(proxy.size.height, least), most)
                 ContentPicture(image: group.image, color: nil, size: height - 2 * Tokens.Space.s8, box: .fillWidth)
                     .clipShape(RoundedRectangle(cornerRadius: Tokens.Radius.explorer - Tokens.Space.s8, style: .continuous))
                     .padding(Tokens.Space.s8)
@@ -244,10 +367,15 @@ struct ExplorerLearnStep: View {
                             .accessibilityAddTraits(.isHeader)
                     }
             }
-            .frame(minHeight: PictureBookMetrics.pagePictureMin, maxHeight: metrics.illustration(PictureBookMetrics.pagePictureMax))
+            .frame(minHeight: pictureHeight ?? least, maxHeight: pictureHeight ?? most)
+            // Taps go through to the VI chip's touch area that hangs over the picture's top.
+            .allowsHitTesting(false)
+            if let fact = group.fact {
+                LearnFactNote(fact: fact, mode: mode, showsSecond: session.showsSecondLanguage)
+                    .padding(.trailing, metrics.gridTrailingInset)
+                    .reveal(order: 2)
+            }
         }
-        .accessibilityElement(children: .contain)
-        .accessibilityIdentifier("lesson.learn.group.\(group.key)")
     }
 
     /// "Từ mới": the lesson's words as picture cards; a tap says the word (EN, then VI in Cả hai on
@@ -292,6 +420,77 @@ extension ExplorerLearnStep.Page {
         switch self {
         case .group(let group): group.color.color
         case .words: Tokens.Role.actionPrimary
+        }
+    }
+}
+
+// MARK: - SK-070 pieces
+
+/// "Bé có biết?" (SK-070 P2, designer 25/11 spec 2): a paper note under the picture, as wide as
+/// it, a than tre cut tag "Did you know?" over its top edge (interface text, never read aloud),
+/// the fact in the bubble's language mode, never cut or shrunk. Not a button: the big speaker
+/// replays the whole page, the fact included. VoiceOver reads it after the picture.
+struct LearnFactNote: View {
+    let fact: Spoken
+    let mode: LanguageMode
+    let showsSecond: Bool
+
+    /// The tag's place from the note's top-left corner (half over the top edge).
+    static let tagOffset = CGSize(width: 14, height: -13)
+
+    var body: some View {
+        VStack(alignment: .leading, spacing: Tokens.Space.s2) {
+            Text(verbatim: mode.sentence(fact))
+                .typography(Tokens.Typography.itemTitle)
+                .foregroundStyle(Tokens.Role.textPrimary)
+                .fixedSize(horizontal: false, vertical: true)
+            if showsSecond {
+                Text(verbatim: mode.secondSentence(fact))
+                    .typography(Tokens.Typography.bodyS)
+                    .foregroundStyle(Tokens.Role.textSecondary)
+                    .fixedSize(horizontal: false, vertical: true)
+            }
+        }
+        .multilineTextAlignment(.leading)
+        .padding(EdgeInsets(top: Tokens.Space.s16, leading: Tokens.Space.s14, bottom: Tokens.Space.s12, trailing: Tokens.Space.s14))
+        .frame(maxWidth: .infinity, alignment: .leading)
+        .paperSurface(Tokens.Role.surfacePaper, shadow: Tokens.Shadow.paper2, cornerRadius: Tokens.Radius.bubble)
+        .overlay(alignment: .topLeading) {
+            PaperTag(Text("lesson.learn.fact_tag"), style: .cut(fill: Tokens.Palette.thanTre, text: Tokens.Role.textOnAccent, eyebrow: true))
+                .rotationEffect(Tokens.Shape.tiltTag)
+                .offset(Self.tagOffset)
+                .accessibilityHidden(true)
+        }
+        .accessibilityElement(children: .ignore)
+        .accessibilityLabel(Text("lesson.learn.fact_a11y \(showsSecond ? "\(mode.sentence(fact)) \(mode.secondSentence(fact))" : mode.sentence(fact))"))
+        .accessibilityAddTraits(.isStaticText)
+        .accessibilityIdentifier("lesson.learn.fact")
+    }
+}
+
+/// One shake of the held arrow per tap (SK-070 spec 4): −2°, +2°, −1°, 0° in 320 ms about the
+/// bottom edge's middle. None with Reduce Motion.
+struct HeldShake: ViewModifier {
+    let trigger: Int
+    let reduced: Bool
+
+    func body(content: Content) -> some View {
+        if reduced {
+            content
+        } else {
+            content.keyframeAnimator(initialValue: 0.0, trigger: trigger) { view, degrees in
+                view.rotationEffect(.degrees(degrees), anchor: .bottom)
+            } keyframes: { _ in
+                let angles = HeldButtonMetrics.shakeAngles
+                let step = HeldButtonMetrics.shakeDuration / Double(angles.count)
+                let curve = HeldButtonMetrics.shakeCurve
+                KeyframeTrack {
+                    LinearKeyframe(angles[0], duration: step, timingCurve: curve)
+                    LinearKeyframe(angles[1], duration: step, timingCurve: curve)
+                    LinearKeyframe(angles[2], duration: step, timingCurve: curve)
+                    LinearKeyframe(angles[3], duration: step, timingCurve: curve)
+                }
+            }
         }
     }
 }

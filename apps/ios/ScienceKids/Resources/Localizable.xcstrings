@@ -1393,6 +1393,24 @@
         }
       }
     },
+    "collectible.set.rivers_lakes" : {
+      "comment" : "Name of the collectible set rivers_lakes (Discoverer #10 Sông, hồ và vòng tuần hoàn nước, SK-068).",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "River and lake cards"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Thẻ sông và hồ"
+          }
+        }
+      }
+    },
     "collectible.set.rocks" : {
       "comment" : "Name of the collectible set rocks (đá và đất).",
       "extractionState" : "manual",
@@ -3003,6 +3021,78 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Đã mở"
+          }
+        }
+      }
+    },
+    "lesson.learn.fact_a11y %@" : {
+      "comment" : "Học (picture book, Explorer): VoiceOver label of the \"Did you know?\" note; the fact from the content (SK-070).",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Did you know? %@"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bé có biết? %@"
+          }
+        }
+      }
+    },
+    "lesson.learn.fact_tag" : {
+      "comment" : "Học (picture book, Explorer): the cut tag of the \"Did you know?\" note under the mascot's bubble (SK-070). Interface text, never read aloud by the voice.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Did you know?"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bé có biết?"
+          }
+        }
+      }
+    },
+    "lesson.learn.listening" : {
+      "comment" : "Học (picture book): VoiceOver value of the next-page arrow while it waits for the page's voice to finish (SK-070).",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Listening"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Đang nghe"
+          }
+        }
+      }
+    },
+    "lesson.learn.locked_hint" : {
+      "comment" : "Học (picture book): VoiceOver hint of the next-page arrow while it waits for the page's voice (SK-070).",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Listen to the page first"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nghe hết trang rồi mới sang trang"
           }
         }
       }

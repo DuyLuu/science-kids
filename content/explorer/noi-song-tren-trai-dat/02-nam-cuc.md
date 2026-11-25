@@ -106,6 +106,7 @@ feedback_false.vi: Chim cánh cụt vỗ cánh khi ở dưới nước.
 > Bốn ô: nơi sống (đất phủ băng), cách giữ ấm của chim cánh cụt hoàng đế (đứng sát nhau), nơi con vật kiếm ăn (biển), rồi một con vật giữ ấm bằng lớp mỡ (hải cẩu). Cá voi chỉ nhắc ở ví dụ và gặp ở kệ Chơi.
 > Ô "Icy land" mang ý sửa misconception (ví dụ ba "no polar bears live here"). Ví dụ hai so với Bắc Cực của bài 1.
 > Không dạy mùa, không vòng đời, không con người, không băng tan. Không nói Nam Cực là biển.
+> SK-070 (25/11, nháp AI): mỗi ô có thêm `fact` ("Bé có biết?"); ô có `fact` thì app không đọc `examples` nữa. Ý quiz cần đã chuyển sang `fact`: "no polar bears live here" (câu q6) vào `fact` ô "Icy land"; "seals swim under the ice" (câu q4, trước ở ô "Food in the sea") vào `fact` ô "Seal". Bảng hệ quả ở SK-070.
 
 ### explore
 id: 290ea993-4ac8-42c7-879c-86a8adcc7507
@@ -121,6 +122,10 @@ label.vi: Đất phủ băng
 color: gi_dong
 sentence.en: The Antarctic is icy land, far south.
 sentence.vi: Nam Cực là vùng đất phủ băng, ở tận phía nam.
+fact.en: Penguins live here, but polar bears do not.
+fact.vi: Ở đây có chim cánh cụt, nhưng không có gấu trắng.
+> [CẦN KIỂM] Nam Cực có chim cánh cụt; gấu trắng không sống ở Nam Cực ngoài tự nhiên. Nguồn (đã mở 25/11): Woods Hole Oceanographic Institution, Polar Discovery, "The Poles", https://polardiscovery.whoi.edu/poles/index.html (trang nói gấu trắng chỉ có ở Bắc Cực, chim cánh cụt chỉ có ở Nam Cực) và Australian Antarctic Division, "Penguins", https://www.antarctica.gov.au/about-antarctica/animals/penguins/ (trang nói chim cánh cụt chỉ có ở nửa phía nam Trái Đất).
+> `fact` mang ý của ví dụ ba ("no polar bears live here"), vì câu q6 (`polar_bears_in_antarctic`) cần ý này (SK-070 B4).
 image.brief: [ảnh] Vùng đất Nam Cực phủ băng tuyết: đỉnh núi phủ tuyết, cánh đồng băng trắng trải rộng, trời xanh; nhìn rõ là đất liền, không phải biển; không có người, không trạm, không lều, không xe, không cờ, không máy bay; không có con vật. Từ khoá tìm ảnh (EN): Transantarctic Mountains; Antarctica ice sheet
 image.alt.en: Snowy mountains on icy land
 image.alt.vi: Núi tuyết trên vùng đất phủ băng
@@ -141,6 +146,10 @@ label.vi: Đứng sát nhau
 color: vang_hoe
 sentence.en: Emperor penguins huddle to keep warm.
 sentence.vi: Chim cánh cụt hoàng đế đứng sát nhau cho ấm.
+fact.en: Emperor penguins slide on their tummies over ice.
+fact.vi: Chim cánh cụt hoàng đế nằm sấp, trượt bụng trên băng.
+> [CẦN KIỂM] Chim cánh cụt hoàng đế nằm sấp trượt trên băng tuyết, đẩy bằng chân và cánh. Nguồn (đã mở 25/11): Woods Hole Oceanographic Institution, "Why do emperor penguins toboggan?", https://www.whoi.edu/know-your-ocean/did-you-know/did-you-know-why-do-emperor-penguins-toboggan/ (trang nói chim cánh cụt hoàng đế trượt bằng bụng trên băng khi di chuyển, gọi là "toboggan").
+> Ảnh ô này là đàn đứng sát nhau, không thấy con nào đang trượt; câu không trái ảnh vì nói một việc chim làm được, không tả ảnh.
 image.brief: [ảnh] Một đàn chim cánh cụt hoàng đế trưởng thành đứng sát vào nhau trên băng, ảnh ngang chụp từ xa vừa đủ thấy cả đàn, nhiều con quay lưng ra ngoài; có thể có tuyết bay; không thấy trứng trên chân, không có chim non nổi bật, không có người, trạm nghiên cứu hay chữ. Từ khoá tìm ảnh (EN): emperor penguin huddle; Aptenodytes forsteri colony
 image.alt.en: A big group of emperor penguins
 image.alt.vi: Một đàn chim cánh cụt hoàng đế đông đúc
@@ -162,6 +171,10 @@ label.vi: Thức ăn dưới biển
 color: cham
 sentence.en: Antarctic animals find food in the sea.
 sentence.vi: Con vật ở Nam Cực tìm thức ăn dưới biển.
+fact.en: Penguins jump out of the sea onto ice.
+fact.vi: Chim cánh cụt nhảy vọt từ dưới biển lên mặt băng.
+> [CẦN KIỂM] Chim cánh cụt Adélie bơi nhanh rồi phóng khỏi mặt nước, đáp lên mép băng. Nguồn (đã mở 25/11): SeaWorld Parks, "Penguin adaptations", https://seaworld.org/animals/all-about/penguin/adaptations/ (trang nói chim Adélie bơi đủ nhanh để nhảy vọt khỏi nước lên tảng băng nổi). **Nguồn đỡ một phần:** trang là của công viên thuỷ cung, không phải cơ quan khoa học nhà nước; trang nói về chim Adélie, câu nói "Penguins" chung (ảnh ô này là chim Adélie). Chưa tìm được trang nhà nước mở được nói ý này. Người duyệt chuyên môn xem.
+> Hợp ảnh: chim Adélie đứng ở mép băng sát mặt biển.
 image.brief: [ảnh] Một hoặc hai con chim cánh cụt Adélie (lưng đen, bụng trắng, vòng trắng quanh mắt, mỏ đen) đứng ở mép băng sát mặt biển xanh thẫm, như sắp nhảy xuống nước hoặc vừa lên khỏi nước; thấy rõ cả mép băng và mặt biển; ảnh ngang có khoảng trống quanh con chim (dùng cả khung vuông kệ Chơi); không đàn đông, không hải cẩu hay con vật khác, không cảnh bắt mồi, không người, tàu hay chữ; đúng loài Adélie, không phải chim cánh cụt Gentoo (mỏ cam). Từ khoá tìm ảnh (EN): Pygoscelis adeliae; Adelie penguin ice edge
 image.alt.en: A penguin at the edge of the sea
 image.alt.vi: Chim cánh cụt bên mép biển
@@ -172,7 +185,7 @@ examples.2.vi: hải cẩu bơi dưới lớp băng
 examples.3.en: whales come to eat
 examples.3.vi: cá voi tới đây kiếm ăn
 > Hình gốc (kệ Chơi món `tray_adelie`, câu q5 bài này; bài 8 câu w2 dùng lại).
-> Ví dụ hai là chữ cần dạy trước câu q4 ("Which one swims under the ice to eat?"). Ví dụ ba nói cá voi bằng lời (ảnh cá voi gặp ở kệ Chơi); không nói mùa.
+> Ví dụ hai là chữ cần dạy trước câu q4 ("Which one swims under the ice to eat?"); từ SK-070 app không đọc `examples` nữa, ý này bé nghe ở `fact` ô "Seal". Ví dụ ba nói cá voi bằng lời (ảnh cá voi gặp ở kệ Chơi); không nói mùa.
 > "Bắt cá" là chữ trung tính như "bắt" của bài 1; ảnh không có con mồi.
 > [CẦN KIỂM] Chim cánh cụt lặn bắt cá, mực, nhuyễn thể nhỏ; hải cẩu Weddell bơi và kiếm ăn dưới lớp băng; cá voi lưng gù tới biển Nam Cực kiếm ăn (theo mùa, bài không nói mùa).
 
@@ -182,6 +195,11 @@ label.vi: Hải cẩu
 color: nau_dat
 sentence.en: Thick fat keeps the seal warm.
 sentence.vi: Lớp mỡ dày giữ ấm cho hải cẩu.
+fact.en: Seals swim under ice, then breathe at holes.
+fact.vi: Hải cẩu bơi dưới lớp băng, rồi tìm lỗ trên băng để thở.
+> [CẦN KIỂM] Hải cẩu Weddell bơi, kiếm ăn dưới lớp băng và ngoi lên thở ở những lỗ thở trên băng. Nguồn: Australian Antarctic Division, "Weddell seal", https://www.antarctica.gov.au/about-antarctica/animals/seals/weddell-seal/ (tester mở được 25/11, không báo lỗi) và Britannica, "Weddell seal", https://www.britannica.com/animal/Weddell-seal (máy không mở được, người duyệt mở bằng trình duyệt).
+> `fact` gộp ví dụ ba ô này ("breathes at holes in the ice") với ví dụ hai ô "Food in the sea" ("seals swim under the ice"), vì câu q4 ("Which one swims under the ice to eat?") cần ý hải cẩu bơi dưới băng (SK-070 B4). Không nói hải cẩu dùng răng giữ lỗ thở.
+> Sửa 25/11 theo tester (Nên sửa 1): bản trước EN "Under the ice, seals breathe at small holes." thiếu ý "bơi dưới lớp băng" mà câu q4 cần, VI lại có. Nay EN và VI cùng hai ý: bơi dưới băng, thở ở lỗ trên băng. VI bỏ chữ "ngoi" (máy nghe nhầm thành "ngồi").
 image.brief: [ảnh] Một con hải cẩu Weddell nằm nghỉ một mình trên mặt băng phẳng, nhìn ngang, thấy cả thân dài tròn, bộ lông xám có đốm và khuôn mặt tròn; ảnh ngang có khoảng trống quanh con vật (dùng ở khung vuông kệ Chơi và thẻ ba lựa chọn: câu q4 bài này, câu w1 và q4 bài 3); không thẻ gắn, vết sơn đánh dấu, vòng đeo nghiên cứu, máu, người hay chữ; không phải hải cẩu báo đang há miệng; không có ngà, để khác hẳn hải mã. Từ khoá tìm ảnh (EN): Weddell seal Antarctica; Leptonychotes weddellii
 image.alt.en: A seal resting on the ice
 image.alt.vi: Hải cẩu nằm nghỉ trên băng
@@ -459,7 +477,7 @@ explanation_correct.en: Yes! A seal can stay underwater a long time.
 explanation_correct.vi: Đúng rồi! Hải cẩu ở dưới nước được rất lâu.
 explanation_wrong.en: The answer is the seal. It swims and dives.
 explanation_wrong.vi: Đáp án là con hải cẩu. Hải cẩu bơi và lặn rất giỏi.
-> DOK 2: ô "Seal" nói lớp mỡ và chân chèo; ý "bơi dưới lớp băng" là ví dụ ở ô khác ("Food in the sea"). Bé so ba thân hình (chân chèo, bốn chân có móng, cánh) để chọn con bơi được. Ba con đều nằm, đứng trên băng tuyết, nên nền ảnh không chỉ ra đáp án.
+> DOK 2: ô "Seal" nói lớp mỡ (câu chính) và hải cẩu thở ở lỗ trên băng (`fact`, SK-070; trước là ví dụ ba ô này và ví dụ hai ô "Food in the sea"). Bé so ba thân hình (chân chèo, bốn chân có móng, cánh) để chọn con bơi được. Ba con đều nằm, đứng trên băng tuyết, nên nền ảnh không chỉ ra đáp án.
 > Tuần lộc và cú tuyết bé đã gặp ở bài 1 (kệ Chơi, câu q4); hải cẩu bé vừa gặp ở Học và Chơi.
 > `alt` của đáp án ("A seal resting on the ice") có chữ "ice" như câu hỏi. Giữ theo bảng `alt` chung vì chữ đó chỉ tả nền (hai lựa chọn kia nền tuyết), không nói con nào bơi; phiên chính quyết nếu cần đổi.
 > Ảnh `tray_reindeer` designer đã chọn là đàn tuần lộc trên sườn đồi tuyết; `alt.en` đổi 16/11 thành "Reindeer in the snow" (bỏ "A", vì ảnh có nhiều con), `alt.vi` giữ. Ở câu này cả ba lựa chọn đều trên nền băng tuyết, nên nền tuyết không chỉ ra đáp án; khác bài 1 q4 (đã đổi sang ảnh riêng không tuyết).
@@ -536,7 +554,7 @@ explanation_wrong.en: This is false. Polar bears live in the Arctic.
 explanation_wrong.vi: Câu này sai. Gấu trắng sống ở Bắc Cực.
 feedback_true.en: Penguins and seals live on the Antarctic ice.
 feedback_true.vi: Chim cánh cụt và hải cẩu sống trên băng Nam Cực.
-> Câu misconception (`polar_bears_in_antarctic`, misconception của sườn), bằng hình, DOK 2: bé còn nghĩ "nơi băng giá nào cũng có gấu trắng" sẽ chạm gật đầu. Bé áp điều đã học (ví dụ ba ô "Icy land", món bẫy gấu trắng ở Chơi, "far north" của bài 1) để bác câu nói. Câu chỉ kiểm một việc: gấu trắng có sống ở Nam Cực không.
+> Câu misconception (`polar_bears_in_antarctic`, misconception của sườn), bằng hình, DOK 2: bé còn nghĩ "nơi băng giá nào cũng có gấu trắng" sẽ chạm gật đầu. Bé áp điều đã học (`fact` ô "Icy land" từ SK-070, trước là ví dụ ba; món bẫy gấu trắng ở Chơi; `fact` ô "Polar bear" bài 1) để bác câu nói. Câu chỉ kiểm một việc: gấu trắng có sống ở Nam Cực không.
 > Hình là gấu trắng một mình trên băng trôi (Bắc Cực), không có chim cánh cụt, không cảnh săn mồi. Ảnh băng trôi giống băng ở Nam Cực, nên ảnh không làm bằng chứng cho phía nào.
 > Gợi ý trỏ tới các con vật bé gặp hôm nay (chim cánh cụt, hải cẩu, cá voi), không trỏ tới ô "Icy land". `feedback_true` nói con vật thật sự sống ở Nam Cực, không lặp `explanation_wrong`.
 > `explanation_correct` đứng một mình được cho thẻ "Ý sai → Ý đúng" ở bước Tổng kết: "Polar bears live in the Antarctic." → "Polar bears live far north, in the Arctic.".

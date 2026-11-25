@@ -103,6 +103,7 @@ image.alt.vi: Con voọc trên cây
 > Bốn ô: nơi sống (băng biển), rồi ba con vật mà mỗi con giữ ấm một cách nhìn thấy được (lông trắng dày, lông dày và đuôi xù, lớp mỡ dày). Cú tuyết và tuần lộc gặp ở phần Chơi.
 > Ô "Polar bear" mang ý sửa misconception: gấu trắng bắt hải cẩu (chỉ bằng lời, không có ảnh hải cẩu, không cảnh săn mồi) và ví dụ ba "no penguins live here".
 > Không dạy mùa, không băng tan, không con người. Không nói Bắc Cực là đất liền.
+> SK-070 (25/11, nháp AI): mỗi ô có thêm `fact` ("Bé có biết?"). Ô có `fact` thì app đọc tên ô, câu chính, rồi `fact`; `examples` vẫn giữ trong dữ liệu nhưng không đọc nữa. Ý quiz cần mà trước chỉ có ở `examples` đã chuyển sang `fact` (bảng hệ quả ở SK-070): "no penguins live here" (câu q6) vào `fact` ô "Polar bear"; "small, round ears" (bài 7 câu w3, q5) vào `fact` ô "Arctic fox".
 
 ### explore
 id: e2953142-60e8-4403-8506-1a6f79cb2bec
@@ -118,6 +119,9 @@ label.vi: Băng và tuyết
 color: cham
 sentence.en: The Arctic is icy and very cold.
 sentence.vi: Bắc Cực rất lạnh, khắp nơi là băng và tuyết.
+fact.en: Here, even the sea freezes into ice.
+fact.vi: Ở đây lạnh tới mức nước biển cũng đóng thành băng.
+> [CẦN KIỂM] Mặt Bắc Băng Dương đóng băng thành băng biển (băng biển là nước biển đóng băng, khác núi băng). Nguồn: NSIDC, "Sea ice", https://nsidc.org/learn/parts-cryosphere/sea-ice
 image.brief: [ảnh] Băng biển ở Bắc Cực: nhiều mảng băng trắng, phẳng, phủ tuyết, nổi sát nhau trên mặt biển xanh thẫm, có khe nước giữa các mảng; ảnh ngang chụp rộng, trời sáng; không có con vật, không có người, không có tàu, không có cờ, không có chữ; không phải núi băng cao, không phải đất liền phủ tuyết, không phải ảnh chụp từ vũ trụ. Ưu tiên ảnh phạm vi công cộng của NOAA, NASA hoặc USGS mà trang gốc ghi chụp ở Bắc Băng Dương. Từ khoá tìm ảnh (EN): Arctic sea ice; sea ice floes
 image.alt.en: Sea ice on a cold sea
 image.alt.vi: Băng nổi trên biển lạnh
@@ -137,6 +141,10 @@ label.vi: Gấu trắng
 color: vang_hoe
 sentence.en: Polar bears catch seals on the sea ice.
 sentence.vi: Gấu trắng bắt hải cẩu trên băng biển.
+fact.en: Wild polar bears never meet penguins.
+fact.vi: Ngoài tự nhiên, gấu trắng không bao giờ gặp chim cánh cụt.
+> [CẦN KIỂM] Gấu trắng sống tự nhiên chỉ ở vùng Bắc Cực; mọi loài chim cánh cụt sống ở nửa phía nam Trái Đất, nên ngoài tự nhiên hai loài không gặp nhau. Nguồn (đã mở 25/11): Woods Hole Oceanographic Institution, Polar Discovery, "The Poles", https://polardiscovery.whoi.edu/poles/index.html (trang nói gấu trắng chỉ có ở Bắc Cực, chim cánh cụt chỉ có ở Nam Cực) và Australian Antarctic Division, "Penguins", https://www.antarctica.gov.au/about-antarctica/animals/penguins/ (trang nói chim cánh cụt chỉ có ở nửa phía nam Trái Đất).
+> `fact` mang ý của ví dụ ba ("no penguins live here"), vì câu q6 (`polar_bears_eat_penguins`) cần ý này mà `examples` không còn được đọc (SK-070 B4). Câu nói ý đúng, không lặp chữ câu q6.
 image.brief: [ảnh] Một con gấu trắng hoang dã đi trên băng biển Bắc Cực, sát mặt nước, nhìn ngang, thấy cả con và bộ lông trắng dày; ảnh ngang có khoảng trống quanh con vật (dùng cả khung vuông ở Học, kệ Chơi, từ, thẻ thưởng và khung 4:3 của câu q5, q6); gấu không há miệng nhe nanh; không có con mồi, máu, chim cánh cụt, vòng đeo cổ, thẻ tai, người, thuyền, trực thăng hay chữ; tên ảnh ở trang gốc không nói băng tan hay biến đổi khí hậu (tên này hiện ở màn Nguồn hình). Ưu tiên ảnh phạm vi công cộng của cơ quan Mỹ (USFWS, NOAA). Từ khoá tìm ảnh (EN): polar bear sea ice; Ursus maritimus
 image.alt.en: A polar bear on floating ice
 image.alt.vi: Gấu trắng trên tảng băng trôi
@@ -156,6 +164,10 @@ label.vi: Cáo Bắc Cực
 color: gi_dong
 sentence.en: Thick fur keeps the Arctic fox warm.
 sentence.vi: Bộ lông dày giữ ấm cho cáo Bắc Cực.
+fact.en: Small ears and furry feet keep it warm.
+fact.vi: Đôi tai nhỏ và bàn chân đầy lông cũng giúp cáo giữ ấm.
+> [CẦN KIỂM] Cáo Bắc Cực có tai ngắn, nhỏ (ít mất nhiệt) và lông phủ dưới bàn chân. Nguồn (đã mở 25/11): Columbus Zoo and Aquarium, "Arctic fox", https://columbuszoo.org/animals/arctic-fox (trang nói tai nhỏ, phủ lông giúp giữ nhiệt; mùa đông bàn chân phủ lông dày) và National Geographic Kids, "Arctic fox", https://kids.nationalgeographic.com/animals/mammals/facts/arctic-fox (trang nói tai nhỏ để bớt mất nhiệt; chân có lớp lông dày như giày đi tuyết). **Nguồn đỡ một phần:** ý "tai nhỏ giữ ấm" có câu nói thẳng; ý "chân đầy lông giữ ấm" là suy ra (trang chỉ nói chân phủ lông dày, như giày đi tuyết). Người duyệt chuyên môn xem.
+> `fact` mang ý của ví dụ hai, ba (lông dưới bàn chân, tai nhỏ), vì bài 7 câu w3 và q5 dựa vào "tai nhỏ" của cáo Bắc Cực (SK-070 B4).
 image.brief: [ảnh] Một con cáo Bắc Cực bộ lông trắng dày, ngồi hoặc nằm cuộn tròn trên tuyết, nhìn ngang, thấy cả con, rõ cái đuôi xù và đôi tai nhỏ; ảnh ngang có khoảng trống quanh con vật (dùng cả khung vuông và thẻ ba lựa chọn); con vật hoang dã: không thấy chuồng, lưới, vòng cổ, thẻ tai, người hay chữ; không có con mồi. Từ khoá tìm ảnh (EN): Vulpes lagopus; Arctic fox snow
 image.alt.en: An Arctic fox in the snow
 image.alt.vi: Cáo Bắc Cực trên tuyết
@@ -174,6 +186,9 @@ label.vi: Hải mã
 color: nau_dat
 sentence.en: Thick fat keeps the walrus warm.
 sentence.vi: Lớp mỡ dày giữ ấm cho hải mã.
+fact.en: Walruses use their tusks to climb onto ice.
+fact.vi: Hải mã dùng ngà để kéo mình leo lên băng.
+> [CẦN KIỂM] Hải mã cắm ngà xuống băng để kéo mình từ dưới nước lên tảng băng. Nguồn (đã mở 25/11): Alaska Department of Fish and Game, "Walrus", https://www.adfg.alaska.gov/index.cfm?adfg=walrus.main (trang nói hải mã dùng ngà để kéo mình lên đá hoặc băng, giúp leo lên băng).
 image.brief: [ảnh] Một con hải mã (hoặc hai, ba con) nằm nghỉ trên tảng băng nổi, nhìn ngang, thấy rõ thân tròn to và hai chiếc ngà dài; ảnh ngang có khoảng trống quanh con vật; không có người, thuyền, máu, con mồi hay chữ. Ưu tiên ảnh phạm vi công cộng của cơ quan Mỹ (NOAA, USFWS). Từ khoá tìm ảnh (EN): walrus ice Odobenus; Odobenus rosmarus
 image.alt.en: A walrus resting on the ice
 image.alt.vi: Hải mã nằm nghỉ trên băng
@@ -534,7 +549,7 @@ explanation_wrong.en: This is false. No penguins live in the Arctic.
 explanation_wrong.vi: Câu này sai. Ở Bắc Cực không có chim cánh cụt.
 feedback_true.en: Polar bears catch seals on the sea ice.
 feedback_true.vi: Gấu trắng bắt hải cẩu trên băng biển.
-> Câu misconception (`polar_bears_eat_penguins`, misconception của sườn), bằng hình, DOK 2: bé còn nghĩ "nơi lạnh nào cũng có chim cánh cụt" sẽ chạm gật đầu. Bé áp điều đã học (ví dụ ba ô "Polar bear", món bẫy chim cánh cụt ở Chơi) để bác câu nói. Câu chỉ kiểm một việc: gấu trắng và chim cánh cụt có ở cùng một nơi không.
+> Câu misconception (`polar_bears_eat_penguins`, misconception của sườn), bằng hình, DOK 2: bé còn nghĩ "nơi lạnh nào cũng có chim cánh cụt" sẽ chạm gật đầu. Bé áp điều đã học (`fact` ô "Polar bear" từ SK-070, trước là ví dụ ba; món bẫy chim cánh cụt ở Chơi) để bác câu nói. Câu chỉ kiểm một việc: gấu trắng và chim cánh cụt có ở cùng một nơi không.
 > Hình là gấu trắng một mình trên băng, không có chim cánh cụt, không cảnh săn mồi; ảnh không làm bằng chứng cho phía nào. Gợi ý trỏ tới các con vật bé đã gặp trên băng Bắc Cực (gấu trắng, cáo, hải mã, cú tuyết), không nói thẳng.
 > `explanation_correct` đứng một mình được cho thẻ "Ý sai → Ý đúng" ở bước Tổng kết: "Polar bears eat penguins." → "Penguins live far away from polar bears.".
 

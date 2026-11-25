@@ -114,7 +114,8 @@ private struct LessonRoute: View {
                     languageMode: profile.languageMode,
                     voiceMode: profile.voiceMode,
                     // SK-026, SK-040: the screens follow the topic's age group, not the profile's.
-                    presentation: LessonPresentation(ageGroup: topic.topic.ageGroup.rawValue)
+                    presentation: LessonPresentation(ageGroup: topic.topic.ageGroup.rawValue),
+                    ageGroup: topic.topic.ageGroup.rawValue
                 ),
                 store: app.attempts,
                 contentVersion: contentVersion

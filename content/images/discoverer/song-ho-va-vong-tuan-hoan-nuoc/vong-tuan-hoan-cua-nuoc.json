@@ -1,0 +1,309 @@
+{
+  "note": "SK-068 (designer 24/11). Discoverer #10 Sông, hồ và vòng tuần hoàn nước. Ảnh chỉ CC0, Public domain, CC BY (ghi công), đã mở trang gốc (wikitext, extmetadata), credit qua hàm của content-cli. Hình giấy cắt style E ở content/images/own/song-ho-va-vong-tuan-hoan-nuoc/ (script design/illustrations/song-ho-va-vong-tuan-hoan-nuoc/render.mjs). Ảnh mượn chủ đề khác đã mở lại (luật ảnh 10); tray_pond (be-mat-trai-dat) và explore_fish (ca-va-luong-cu) có lỗi nên thay bằng mục riêng ở đây.",
+  "images": {
+    "w1": {
+      "same_as": "explore_soak",
+      "lesson": "song-ho-va-vong-tuan-hoan-nuoc/nuoc-ngam"
+    },
+    "w2": {
+      "same_as": "tray_peak_cloud",
+      "lesson": "nuoc-doi-dang/suong-may-va-giot-nuoc"
+    },
+    "w3": {
+      "same_as": "learn.explore.explore_clouds"
+    },
+    "learn.explore.explore_recall": {
+      "same_as": "tray_dew_grass",
+      "lesson": "nuoc-doi-dang/suong-may-va-giot-nuoc"
+    },
+    "learn.explore.explore_evaporate": {
+      "own": {
+        "file": "content/images/own/song-ho-va-vong-tuan-hoan-nuoc/vong-tuan-hoan-cua-nuoc.learn.explore.explore_evaporate.jpg",
+        "method": "drawn"
+      },
+      "title": "Sun shining on the sea, a lake and wet land",
+      "note": "SK-068 (designer 24/11). Giấy cắt style E, script design/illustrations/song-ho-va-vong-tuan-hoan-nuoc/render.mjs (cảnh ở scenes.mjs); không chữ, số, mũi tên, nét viền."
+    },
+    "learn.explore.explore_clouds": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Rain_over_the_Wrangell_Mountains_(40029449241).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/08/Rain_over_the_Wrangell_Mountains_%2840029449241%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Rain over the Wrangell Mountains (40029449241)",
+      "author": "National Park Service, Alaska Region",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Rain_over_the_Wrangell_Mountains_(40029449241).jpg",
+      "note": "SK-068 (designer 24/11). NPS Alaska / Neal Herbert (PD), dãy Wrangell. Câu tả ảnh thật: \"Grey rain falling from dark clouds onto mountains\" · \"Màn mưa xám rơi từ mây đen xuống núi\"."
+    },
+    "learn.explore.explore_cycle": {
+      "own": {
+        "file": "content/images/own/song-ho-va-vong-tuan-hoan-nuoc/vong-tuan-hoan-cua-nuoc.learn.explore.explore_cycle.jpg",
+        "method": "drawn"
+      },
+      "title": "Sea, clouds, snowy mountains and a river in one loop",
+      "note": "SK-068 (designer 24/11). Giấy cắt style E, script design/illustrations/song-ho-va-vong-tuan-hoan-nuoc/render.mjs (cảnh ở scenes.mjs); không chữ, số, mũi tên, nét viền."
+    },
+    "learn.explore.explore_three": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:A_view_towards_Torres_Del_Paine.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/A_view_towards_Torres_Del_Paine.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "A view towards Torres Del Paine",
+      "author": "Winky from Oxford, UK",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "note": "SK-068 (designer 24/11). Winky (CC BY 2.0), Torres del Paine, Chi-lê. Câu tả ảnh thật: \"A blue lake below snowy, jagged peaks and white clouds\" · \"Hồ xanh dưới những đỉnh núi nhọn phủ tuyết và mây trắng\"."
+    },
+    "tray.tray_hail": {
+      "same_as": "explore_ice",
+      "lesson": "thoi-tiet-va-thien-tai/giong-sam-va-set"
+    },
+    "tray.tray_sea": {
+      "same_as": "tray_deep_ocean",
+      "lesson": "da-va-dat/vo-trai-dat"
+    },
+    "tray.tray_stream": {
+      "same_as": "tray_stream",
+      "lesson": "be-mat-trai-dat/dat-va-nuoc-tren-trai-dat"
+    },
+    "tray.tray_peak_cloud": {
+      "same_as": "tray_peak_cloud",
+      "lesson": "nuoc-doi-dang/suong-may-va-giot-nuoc"
+    },
+    "tray.tray_dunes": {
+      "same_as": "tray_desert",
+      "lesson": "da-va-dat/cac-loai-dat-o-viet-nam"
+    },
+    "tray.tray_rain": {
+      "same_as": "q2.q2_rain",
+      "lesson": "nuoc-doi-dang/nong-len-lanh-di"
+    },
+    "tray.tray_lake": {
+      "same_as": "tray_lake",
+      "lesson": "be-mat-trai-dat/dat-va-nuoc-tren-trai-dat"
+    },
+    "tray.tray_cloud": {
+      "same_as": "explore_cloudy",
+      "lesson": "thoi-tiet-va-thien-tai/nang-mua-gio-may"
+    },
+    "tray.tray_river": {
+      "same_as": "explore_water",
+      "lesson": "be-mat-trai-dat/dat-va-nuoc-tren-trai-dat"
+    },
+    "tray.tray_snow": {
+      "same_as": "q3_snow",
+      "lesson": "nuoc-doi-dang/bang-tan-nuoc-dong-bang"
+    },
+    "q1": {
+      "same_as": "tray_lake",
+      "lesson": "be-mat-trai-dat/dat-va-nuoc-tren-trai-dat"
+    },
+    "q1.q1_peaks": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Denali_National_Park_and_Preserve_AK2006-0377.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/73/Denali_National_Park_and_Preserve_AK2006-0377.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Denali National Park and Preserve AK2006-0377",
+      "author": "National Park Service Digital Image Archives",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Denali_National_Park_and_Preserve_AK2006-0377.jpg",
+      "crop": {
+        "left": 0,
+        "top": 0.17,
+        "width": 1,
+        "height": 0.6
+      },
+      "note": "SK-068 designer sửa theo tester vòng 2 (25/11). NPS (PD), Denali: dãy núi phủ tuyết, băng trắng dưới trời xanh trong, dưới là rừng. Thay hoa shooting star mờ (tester vòng 2 lỗi 4). Cắt 5:2 bỏ đám mây nhỏ góc trên trái (câu này có lựa chọn \"mây\"). Mục giống hệt ở ho-dam-va-vung-ngap-nuoc q1.q1_peaks. Nguồn 3072x2048. Câu tả ảnh thật: \"Snowy, icy mountain peaks above a green forest\" · \"Đỉnh núi phủ tuyết, băng trên rừng cây xanh\"."
+    },
+    "q1.q1_clouds": {
+      "same_as": "explore_cloudy",
+      "lesson": "thoi-tiet-va-thien-tai/nang-mua-gio-may"
+    },
+    "q1.q1_sea": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Pacific_Ocean_-_panoramio_-_---%3DXEON%3D---_(1).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/86/Pacific_Ocean_-_panoramio_-_---%3DXEON%3D---_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Pacific Ocean - panoramio - ---=XEON=--- (1)",
+      "author": "---=XEON=---",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "crop": {
+        "left": 0.125,
+        "top": 0.3,
+        "width": 0.75,
+        "height": 0.4
+      },
+      "note": "SK-068 (designer 24/11): chép mục da-va-dat/vo-trai-dat tray.tray_deep_ocean (luật ảnh 10: đã mở lại), cắt riêng 5:2 cho chỗ dùng này. Designer (agent) 22/11: mặt Thái Bình Dương xanh thẫm tới chân trời, không đất liền, đảo hay thuyền. Cắt vuông."
+    },
+    "q2": {
+      "same_as": "tray_lake",
+      "lesson": "be-mat-trai-dat/dat-va-nuoc-tren-trai-dat"
+    },
+    "q2.q2_rainbow": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Rainbow_over_Hanalei_National_Wildlife_Refuge_(54108999762).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Rainbow_over_Hanalei_National_Wildlife_Refuge_%2854108999762%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Rainbow over Hanalei National Wildlife Refuge",
+      "author": "USFWS Pacific",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Rainbow_over_Hanalei_National_Wildlife_Refuge_(54108999762).jpg",
+      "crop": {
+        "left": 0.335,
+        "top": 0.0,
+        "width": 0.665,
+        "height": 1
+      },
+      "note": "SK-068 (designer 24/11): chép mục thoi-tiet-va-cac-mua/thoi-tiet-hom-nay reward.rainbow_card (nhóm tuổi khác, same_as không trỏ được; luật ảnh 10: đã mở lại). SK-050 (designer 17/11): cầu vồng rõ màu trên ruộng khoai nước, núi và trời xám mưa phía sau (Hanalei, Kauaʻi; USFWS, Public domain); không người, không xe, không chữ. Crop vuông bên phải: đỉnh cung v"
+    },
+    "q2.q2_cycle": {
+      "same_as": "learn.explore.explore_three"
+    },
+    "q2.q2_mouth": {
+      "same_as": "explore_water",
+      "lesson": "be-mat-trai-dat/dat-va-nuoc-tren-trai-dat"
+    },
+    "q3": {
+      "same_as": "tray_peak_cloud",
+      "lesson": "nuoc-doi-dang/suong-may-va-giot-nuoc"
+    },
+    "q3.q3_hail": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:A_field_of_hailstones.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/41/A_field_of_hailstones.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "A field of hailstones",
+      "author": "Nerdybeng at English Wikipedia",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:A_field_of_hailstones.jpg",
+      "crop": {
+        "left": 0.3,
+        "top": 0.58,
+        "width": 0.4267,
+        "height": 0.4
+      },
+      "note": "SK-068 designer sửa theo tester vòng 2 (25/11). Mục riêng (luật 10, không sửa thoi-tiet-va-thien-tai/giong-sam-va-set explore_ice): cùng ảnh \"A field of hailstones\" (PD), cắt sát góc dưới để thấy rõ từng viên đá tròn (tester vòng 2: ở cỡ thẻ trông như hoa trắng trên cỏ). Cắt 4:5. Nguồn 1920x2560. Câu tả ảnh thật: \"Round white hailstones lying on green grass\" · \"Những viên mưa đá tròn trắng nằm trên cỏ xanh\"."
+    },
+    "q3.q3_rain": {
+      "same_as": "q2.q2_rain",
+      "lesson": "nuoc-doi-dang/nong-len-lanh-di"
+    },
+    "q3.q3_snow": {
+      "same_as": "tray_snow",
+      "lesson": "he-mat-troi/trai-dat-quay-quanh-mat-troi-mot-nam"
+    },
+    "q3.q3_stream": {
+      "same_as": "tray_stream",
+      "lesson": "be-mat-trai-dat/dat-va-nuoc-tren-trai-dat"
+    },
+    "q3.q3_glacier": {
+      "same_as": "explore_glacier",
+      "lesson": "nuoc-doi-dang/bang-o-hai-cuc-va-tren-nui-cao"
+    },
+    "q4": {
+      "own": {
+        "file": "content/images/own/song-ho-va-vong-tuan-hoan-nuoc/vong-tuan-hoan-cua-nuoc.q4.jpg",
+        "method": "drawn"
+      },
+      "title": "A sea, mountains and a river under the sun",
+      "note": "SK-068 (designer 24/11). Giấy cắt style E, script design/illustrations/song-ho-va-vong-tuan-hoan-nuoc/render.mjs (cảnh ở scenes.mjs); không chữ, số, mũi tên, nét viền."
+    },
+    "q4.q4_river": {
+      "own": {
+        "file": "content/images/own/song-ho-va-vong-tuan-hoan-nuoc/vong-tuan-hoan-cua-nuoc.q4.q4_river.jpg",
+        "method": "drawn"
+      },
+      "title": "A river running back to the sea",
+      "note": "SK-068 (designer 24/11). Giấy cắt style E, script design/illustrations/song-ho-va-vong-tuan-hoan-nuoc/render.mjs (cảnh ở scenes.mjs); không chữ, số, mũi tên, nét viền."
+    },
+    "q4.q4_cloud": {
+      "own": {
+        "file": "content/images/own/song-ho-va-vong-tuan-hoan-nuoc/vong-tuan-hoan-cua-nuoc.q4.q4_cloud.jpg",
+        "method": "drawn"
+      },
+      "title": "White clouds over the sea and the mountains",
+      "note": "SK-068 (designer 24/11). Giấy cắt style E, script design/illustrations/song-ho-va-vong-tuan-hoan-nuoc/render.mjs (cảnh ở scenes.mjs); không chữ, số, mũi tên, nét viền."
+    },
+    "q4.q4_sea": {
+      "own": {
+        "file": "content/images/own/song-ho-va-vong-tuan-hoan-nuoc/vong-tuan-hoan-cua-nuoc.q4.q4_sea.jpg",
+        "method": "drawn"
+      },
+      "title": "The sun shining on the sea",
+      "note": "SK-068 (designer 24/11). Giấy cắt style E, script design/illustrations/song-ho-va-vong-tuan-hoan-nuoc/render.mjs (cảnh ở scenes.mjs); không chữ, số, mũi tên, nét viền."
+    },
+    "q4.q4_fall": {
+      "own": {
+        "file": "content/images/own/song-ho-va-vong-tuan-hoan-nuoc/vong-tuan-hoan-cua-nuoc.q4.q4_fall.jpg",
+        "method": "drawn"
+      },
+      "title": "Rain and snow falling on the mountains",
+      "note": "SK-068 (designer 24/11). Giấy cắt style E, script design/illustrations/song-ho-va-vong-tuan-hoan-nuoc/render.mjs (cảnh ở scenes.mjs); không chữ, số, mũi tên, nét viền."
+    },
+    "q5": {
+      "same_as": "explore_freeze",
+      "lesson": "nuoc-doi-dang/bang-tan-nuoc-dong-bang"
+    },
+    "q6": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Thunderstorm_over_Yellowstone_Lake,_Mt_(686aaa1f-a36d-4470-a6ef-aad316832529).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/77/Thunderstorm_over_Yellowstone_Lake%2C_Mt_%28686aaa1f-a36d-4470-a6ef-aad316832529%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Thunderstorm over Yellowstone Lake, Mt",
+      "author": "NPS/Jim Peaco",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Thunderstorm_over_Yellowstone_Lake,_Mt_(686aaa1f-a36d-4470-a6ef-aad316832529).jpg",
+      "crop": {
+        "left": 0.05,
+        "top": 0,
+        "width": 0.8889,
+        "height": 1
+      },
+      "note": "SK-068 designer sửa theo tester vòng 2 (25/11). Cùng ảnh dông trên hồ Yellowstone (NPS/Jim Peaco, PD) với bài 1 q3_rain; mục riêng khung 4:3. Màn mưa rơi rõ từ mây đen; không hàng rào, dây điện, cột điện (ảnh cũ có). Nguồn 2000x1333. Câu tả ảnh thật: \"Heavy rain falling from dark clouds over a lake\" · \"Mưa nặng hạt rơi từ mây đen xuống mặt hồ\"."
+    },
+    "vocab.water_cycle": {
+      "own": {
+        "file": "content/images/own/song-ho-va-vong-tuan-hoan-nuoc/vong-tuan-hoan-cua-nuoc.vocab.water_cycle.jpg",
+        "method": "drawn"
+      },
+      "title": "Sea, clouds, snowy mountains and a river in one loop",
+      "note": "SK-068 (designer 24/11). Giấy cắt style E, script design/illustrations/song-ho-va-vong-tuan-hoan-nuoc/render.mjs (cảnh ở scenes.mjs); không chữ, số, mũi tên, nét viền. Bản 4:3 riêng cho thẻ từ."
+    },
+    "vocab.evaporate": {
+      "own": {
+        "file": "content/images/own/song-ho-va-vong-tuan-hoan-nuoc/vong-tuan-hoan-cua-nuoc.vocab.evaporate.jpg",
+        "method": "drawn"
+      },
+      "title": "Sun shining on the sea, a lake and wet land",
+      "note": "SK-068 (designer 24/11). Giấy cắt style E, script design/illustrations/song-ho-va-vong-tuan-hoan-nuoc/render.mjs (cảnh ở scenes.mjs); không chữ, số, mũi tên, nét viền. Bản 4:3 riêng cho thẻ từ."
+    },
+    "vocab.condense": {
+      "same_as": "explore_cloudy",
+      "lesson": "thoi-tiet-va-thien-tai/nang-mua-gio-may"
+    },
+    "vocab.hail": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:A_field_of_hailstones.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/41/A_field_of_hailstones.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "A field of hailstones",
+      "author": "Nerdybeng at English Wikipedia",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:A_field_of_hailstones.jpg",
+      "crop": {
+        "left": 0.15,
+        "top": 0.58,
+        "width": 0.7111,
+        "height": 0.4
+      },
+      "note": "SK-068 designer sửa theo tester vòng 2 (25/11). Mục riêng (luật 10, không sửa thoi-tiet-va-thien-tai/giong-sam-va-set explore_ice): cùng ảnh \"A field of hailstones\" (PD), cắt sát góc dưới để thấy rõ từng viên đá tròn (tester vòng 2: ở cỡ thẻ trông như hoa trắng trên cỏ). Cắt 4:3. Nguồn 1920x2560. Câu tả ảnh thật: \"Round white hailstones lying on green grass\" · \"Những viên mưa đá tròn trắng nằm trên cỏ xanh\"."
+    },
+    "vocab.snow": {
+      "same_as": "tray_snow",
+      "lesson": "he-mat-troi/trai-dat-quay-quanh-mat-troi-mot-nam"
+    },
+    "reward.rain_over_sea_card": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Rain_over_the_sea_-_Sochi.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Rain_over_the_sea_-_Sochi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Rain over the sea - Sochi",
+      "author": "Dmitry Karyshev",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "note": "SK-068 (designer 24/11). Dmitry Karyshev (CC BY 2.0), Sochi. Không thuyền, chữ. Câu tả ảnh thật: \"A curtain of rain falling from clouds onto the sea\" · \"Màn mưa rơi từ mây xuống biển\"."
+    }
+  }
+}

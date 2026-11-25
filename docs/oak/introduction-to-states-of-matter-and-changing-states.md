@@ -7,7 +7,7 @@
   - Mọi ý đều viết lại bằng lời mình, không chép nguyên văn Oak.
   - Keyword giữ tiếng Anh như Oak, kèm nghĩa tiếng Việt ngắn; định nghĩa đã diễn lại.
   - Ghi chép do máy rút từ trang, câu chữ có thể lệch trang gốc.
-  - Lesson 8, 9, 10, 14 chỉ có câu mục tiêu lấy từ trang unit; chưa mở trang lesson.
+  - Lesson 8, 9, 10 chỉ có câu mục tiêu lấy từ trang unit; chưa mở trang lesson. Lesson 14 mở thêm ngày 24/11 cho SK-068 (#10 bài 6).
 
 ## Unit
 
@@ -33,7 +33,7 @@
 | 11 | Changing state: liquid to gas | có | Thấy nước lỏng thành khí | water vapour (hơi nước: nước ở thể khí, không nhìn thấy), evaporation (bay hơi: lỏng → khí). Oak dặn đừng nói nước "biến mất", hãy nói nước vẫn còn ở dạng hơi | Nước không thể là khí |
 | 12 | Changing state: gas to liquid | có | Thấy hơi nước thành lỏng khi lạnh đi | condensation (ngưng tụ: khí → lỏng). Thí nghiệm: cốc nước đá, gương | Nước không thể là khí; ngưng tụ là mưa, chỉ xảy ra khi trời lạnh; sương là nước từ trong lá thoát ra |
 | 13 | Everyday examples of evaporation and condensation | không | Kể ví dụ đời thường bay hơi, ngưng tụ | Vũng nước khô, quần áo khô (bay hơi); gương, cửa kính, kính đeo mờ hơi (ngưng tụ) | Gọi giọt nước là "condensation"; Oak gọi là "giọt nước", còn condensation là sự đổi thể |
-| 14 | Evaporation and condensation in the water cycle | có | Vai trò bay hơi, ngưng tụ trong vòng tuần hoàn nước | (chưa mở) | (chưa mở). App để ở #10 bài 6 |
+| 14 | Evaporation and condensation in the water cycle | có | Chỉ ra vai trò của bay hơi và ngưng tụ trong vòng tuần hoàn nước. Ý chính (diễn lại): nước không rời khỏi bầu khí quyển mà đi vòng mãi; nước bay hơi từ biển, sông và cả mặt đất; trên đường đi nước ở cả ba thể (lỏng, hơi nước, băng); hơi nước bốc lên, lạnh đi, ngưng tụ thành mây; nước rơi xuống thành mưa, tuyết, mưa tuyết rồi vòng tiếp tục | evaporation, water vapour, water cycle (hành trình của nước từ biển hay đất liền lên bầu trời rồi trở về), condensation, precipitation (nước ở thể lỏng hay rắn rơi từ trên trời xuống: mưa, tuyết, mưa tuyết) | Vòng tuần hoàn chỉ xảy ra khi trời nóng, nắng; nước bay hơi là biến mất; "precipitation" chỉ là mưa; nước chỉ có ở thể lỏng. Mẹo Oak: ở mỗi chặng hỏi nước từ đâu tới, đi đâu tiếp, đang ở thể nào. Trang mở 24/11 cho SK-068. **App để ở #10 bài 6** |
 | 15 | Temperature and evaporation: plan | có | Lên kế hoạch thí nghiệm nhiệt độ và tốc độ bay hơi | evaporation, temperature, affect, variables (thí nghiệm công bằng chỉ đổi một thứ). Bay hơi xảy ra ở mọi nhiệt độ | Không thấy hơi nước nên không tin có; chỉ nóng mới bay hơi |
 | 16 | Temperature and evaporation: do and review | có | Làm thí nghiệm: nước bay hơi cả khi lạnh, nóng hơn thì nhanh hơn | conclusion (kết luận) | Như lesson 15 |
 

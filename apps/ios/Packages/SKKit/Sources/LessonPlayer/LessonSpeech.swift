@@ -130,7 +130,9 @@ extension LessonSession {
             var spoken: [Spoken] = [lesson.title, lesson.objective]
             if let explore = exploreBlock {
                 spoken.append(explore.prompt)
-                for group in explore.groups { spoken += [group.label, group.sentence] + group.examples }
+                // SK-070: `fact` too (Explorer reads it); the examples stay for Discoverer and
+                // the Explorer groups without a fact.
+                for group in explore.groups { spoken += [group.label, group.sentence] + group.examples + [group.fact].compactMap { $0 } }
             }
             if let list = wordList {
                 if let title = list.title { spoken.append(title) }
@@ -297,10 +299,18 @@ extension LessonSession {
         (warmupItems + quizItems).first { if case .trueFalse = $0.answer { true } else { false } }?.id == item.id
     }
 
-    /// Học, Explorer: a page says the group's name, its sentence, then its examples (SK-043, A-final
+    /// Học: a page says the group's name, its sentence, then its examples (SK-043, A-final
     /// "Explorer · Học": the examples are not printed, the voice reads them after the sentence).
+    /// SK-070 (Quyết định 11): an Explorer group with a `fact` says the name, the sentence, then the
+    /// fact, and no longer the examples (kept in the data). Discoverer does not change.
     public func explorerGroupUtterance(_ group: ExploreGroup) -> Utterance {
-        utterance("learn.explore.\(group.key)", list: [group.label, group.sentence] + group.examples)
+        utterance("learn.explore.\(group.key)", list: Self.groupSpoken(group, explorer: isExplorer))
+    }
+
+    /// What a Học page reads, in order (`explorerGroupUtterance`).
+    public static func groupSpoken(_ group: ExploreGroup, explorer: Bool) -> [Spoken] {
+        if explorer, let fact = group.fact { return [group.label, group.sentence, fact] }
+        return [group.label, group.sentence] + group.examples
     }
 
     /// Chơi, Explorer: a tapped item says its name, then the mascot's new message (the engine's,

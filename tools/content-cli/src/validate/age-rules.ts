@@ -29,7 +29,11 @@ export type IssueCode =
   | "image_missing"
   | "image_brief_keywords"
   | "multi_choice_correct_spread"
-  | "vocab_item_uses_lesson_word";
+  | "vocab_item_uses_lesson_word"
+  | "fact_words_en"
+  | "fact_same_as_sentence"
+  | "fact_same_as_reward"
+  | "fact_not_explorer";
 
 /** Level of each code. format_not_rendered: error in build, warning in validate. */
 export const ISSUE_LEVELS: Readonly<Record<IssueCode, Severity | "build: error, validate: warning">> = {
@@ -51,6 +55,11 @@ export const ISSUE_LEVELS: Readonly<Record<IssueCode, Severity | "build: error, 
   multi_choice_correct_spread: "error",
   // SK-047 wave 1: an approximation (label vs vocab term), so it stays a warning.
   vocab_item_uses_lesson_word: "warning",
+  // SK-070: `fact` ("Bé có biết?") of an explore_groups group.
+  fact_words_en: "error",
+  fact_same_as_sentence: "error",
+  fact_same_as_reward: "warning",
+  fact_not_explorer: "warning",
 };
 
 /** SK-033 codes: build folds them into one count line per file instead of one line each. */
@@ -177,6 +186,7 @@ export function checkAgeRules(docs: AgeDoc[], rules: Rules, options: AgeRulesOpt
     if (authoring?.max_words_en !== undefined) {
       for (const doc of [topic, ...own]) checkWords(doc, authoring.max_words_en, group, push);
     }
+    for (const lesson of own) checkFacts(lesson, authoring?.max_words_en, group, push);
   }
   return issues;
 }
@@ -307,9 +317,72 @@ function checkQuiz(doc: AgeDoc, quiz: QuizItem[], authoring: Authoring, group: s
 
 function checkWords(doc: AgeDoc, max: number, group: string, push: Push) {
   for (const { pointer, node } of collectSpoken(doc.data.kind, doc.data)) {
+    // SK-070: a group fact has its own rule (fact_words_en, an error): one line per problem.
+    if (GROUP_FACT.test(pointer)) continue;
     for (const sentence of sentencesOf(node.en)) {
       const n = countWords(sentence);
       if (n > max) push(doc, `${pointer}/en`, "age_words_en", `câu EN ${n} từ, nhóm ${group} tối đa ${max}: "${sentence}"`);
+    }
+  }
+}
+
+/** JSON pointer of the fact of an explore_groups group: /learn/<b>/groups/<g>/fact. */
+const GROUP_FACT = /^\/learn\/\d+\/groups\/\d+\/fact$/;
+
+/** SK-070: age group that shows `fact` on the Learn page ("Bé có biết?"). Others: fact_not_explorer. */
+export const FACT_AGE_GROUPS: ReadonlySet<string> = new Set(["explorer"]);
+
+/** Text compared for "same as": lower case, letters and digits only, single spaces. */
+export function factKey(text: string): string {
+  return text.toLowerCase().normalize("NFC").replace(/[^\p{L}\p{N}]+/gu, " ").trim();
+}
+
+type SpokenText = { en?: string; vi?: string };
+type Group = { key: string; sentence?: SpokenText; fact?: SpokenText };
+
+/**
+ * SK-070: `fact` of every explore_groups group of the lesson.
+ * - fact_words_en (error): EN words of the whole fact (countWords, as age_words_en counts a sentence)
+ *   above max_words_en of the age group. A fact is one sentence, so its words are not split by sentence.
+ * - fact_same_as_sentence (error): EN or VI equal (factKey) to the sentence of a group of the lesson.
+ * - fact_same_as_reward (warning): EN or VI equal to reward.collectible.fact.
+ * - fact_not_explorer (warning): a fact in a lesson whose age group does not show it (FACT_AGE_GROUPS).
+ * A fact missing en or vi is a content-schema error (Spoken needs both).
+ */
+function checkFacts(lesson: AgeDoc, max: number | undefined, group: string, push: Push) {
+  const learn = (lesson.data.learn ?? []) as { type?: string; groups?: Group[] }[];
+  const sentences: { key: string; sentence: SpokenText }[] = [];
+  const facts: { pointer: string; key: string; fact: SpokenText }[] = [];
+  learn.forEach((block, b) => {
+    if (block.type !== "explore_groups") return;
+    (block.groups ?? []).forEach((entry, g) => {
+      if (entry.sentence) sentences.push({ key: entry.key, sentence: entry.sentence });
+      if (entry.fact) facts.push({ pointer: `/learn/${b}/groups/${g}/fact`, key: entry.key, fact: entry.fact });
+    });
+  });
+  if (facts.length === 0) return;
+  const reward = ((lesson.data.reward as { collectible?: { fact?: SpokenText } } | undefined)?.collectible?.fact) ?? undefined;
+  const same = (a: SpokenText, b: SpokenText): "en" | "vi" | undefined => {
+    for (const lang of ["en", "vi"] as const) {
+      if (a[lang] !== undefined && b[lang] !== undefined && factKey(a[lang]!) !== "" && factKey(a[lang]!) === factKey(b[lang]!)) return lang;
+    }
+    return undefined;
+  };
+  for (const { pointer, key, fact } of facts) {
+    if (!FACT_AGE_GROUPS.has(group)) {
+      push(lesson, pointer, "fact_not_explorer", `nhóm ${group} chưa hiện "Bé có biết?" (fact), app bỏ qua; fact chỉ dành cho ${[...FACT_AGE_GROUPS].join(", ")} (SK-070)`);
+    }
+    if (max !== undefined && fact.en !== undefined) {
+      const n = countWords(fact.en);
+      if (n > max) push(lesson, `${pointer}/en`, "fact_words_en", `fact EN ${n} từ, nhóm ${group} tối đa ${max}: "${fact.en}"`);
+    }
+    for (const other of sentences) {
+      const lang = same(fact, other.sentence);
+      if (lang) push(lesson, `${pointer}/${lang}`, "fact_same_as_sentence", `fact.${lang} trùng sentence.${lang} của group ${other.key}${other.key === key ? " (chính group này)" : ""}: fact phải là điều mới, không nhắc lại câu chính`);
+    }
+    if (reward) {
+      const lang = same(fact, reward);
+      if (lang) push(lesson, `${pointer}/${lang}`, "fact_same_as_reward", `fact.${lang} trùng fact.${lang} của thẻ thưởng: bé sẽ mất điều bất ngờ của thẻ`);
     }
   }
 }

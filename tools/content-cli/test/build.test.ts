@@ -236,6 +236,39 @@ describe("build (cache giả, không cần model)", () => {
     assert.match(missing.stdout + missing.stderr, new RegExp(`/quiz/${q}/options/${j}/feedback thiếu audio\\.en`));
   });
 
+  test("fact của group explore_groups (SK-070): là Spoken, vào gói ở lessons[].learn[].groups[].fact kèm audio; check-pack.sh OK; thiếu audio thì exit 1 ở pointer fact", () => {
+    const dir = path.join(root, "fact", "an-uong-lanh-manh");
+    mkdirSync(dir, { recursive: true });
+    const lesson = readJsonFile(ws.files[1]!);
+    const b = lesson.learn.findIndex((block: { type: string }) => block.type === "explore_groups");
+    // Reuse a text that is already in the fake cache (a quiz hint), not the group sentence (fact_same_as_sentence).
+    lesson.learn[b].groups[0].fact = structuredClone(lesson.quiz[0].hint);
+    const pointer = `/learn/${b}/groups/0/fact`;
+    assert.ok(collectSpoken("lesson", lesson).some((ref) => ref.pointer === pointer), "tts and build see fact as Spoken");
+    cpSync(ws.files[0]!, path.join(dir, "topic.json"));
+    writeFileSync(path.join(dir, "lesson.json"), JSON.stringify(lesson));
+    const out = path.join(root, "pack-fact");
+    const run = runCli(path.join(dir, "topic.json"), path.join(dir, "lesson.json"), "--out", out, "--cache", ws.cacheDir);
+    assert.equal(run.status, 0, run.stdout + run.stderr);
+    // Discoverer topic: a fact is only a warning there (fact_not_explorer), build goes on.
+    assert.match(run.stdout + run.stderr, /fact_not_explorer/);
+    const [topic] = readJsonFile(path.join(out, "catalog/v1/manifest.json")).topics;
+    const pack = readJsonFile(path.join(out, topic.path));
+    const group = pack.lessons[0].learn[b].groups[0];
+    assert.deepEqual(group.fact, lesson.quiz[0].hint);
+    assert.deepEqual(Object.keys(group).slice(-2), ["examples", "fact"]);
+    assert.equal(pack.lessons[0].learn[b].groups[1].fact, undefined, "a group without fact has no fact key");
+    assert.ok(existsSync(path.join(out, "assets", `${group.fact.audio.en}.m4a`)));
+    const check = spawnSync("sh", [path.join(CLI_ROOT, "scripts", "check-pack.sh"), out], { encoding: "utf8" });
+    assert.equal(check.status, 0, check.stdout + check.stderr);
+
+    delete lesson.learn[b].groups[0].fact.audio;
+    writeFileSync(path.join(dir, "lesson.json"), JSON.stringify(lesson));
+    const missing = runCli(path.join(dir, "topic.json"), path.join(dir, "lesson.json"), "--out", path.join(root, "pack-fact-missing"), "--cache", ws.cacheDir);
+    assert.equal(missing.status, 1, missing.stdout);
+    assert.match(missing.stdout + missing.stderr, new RegExp(`${pointer} thiếu audio\\.en`));
+  });
+
   test("Image có asset viết sẵn trong nội dung: exit 1 (asset do build điền từ file chọn ảnh)", () => {
     const dir = path.join(root, "with-image", "an-uong-lanh-manh");
     mkdirSync(dir, { recursive: true });

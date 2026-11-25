@@ -60,10 +60,10 @@ Duy chốt 9/11: trẻ học chủ yếu bằng hình. Hình là ảnh chụp th
 **Hình vẽ giấy cắt style E cho hình nội dung** (Duy 19/11 ở SK-058, Duy 20/11 ở SK-063; SK-065 Quyết định 1–3, PM chốt 23/11 theo chế độ auto Duy giao) *(nháp AI, 23/11)*:
 - Ảnh chụp thật luôn đứng trước. Hình vẽ chỉ dùng khi không có ảnh hợp lệ, hoặc khi hình là sơ đồ mô hình mà ảnh không chụp được (ví dụ vị trí Mặt Trời, Trái Đất, Mặt Trăng; quỹ đạo; vì sao trăng đổi hình).
 - **Từ Discoverer #7 *Hệ Mặt Trời* trở đi** (cả #8 tới #14, trừ khi ticket của chủ đề ghi khác), mọi hình vẽ mới là **giấy cắt style E**: lớp giấy chồng, không nét viền, không gradient, màu từ design tokens, bóng giấy nướng sẵn. Không dùng hình vẽ nét cũ (gần thực tế, màu chuyển nhẹ, bóng mềm) trong các chủ đề này. Hình vẽ cũ của Discoverer #1 tới #6 giữ nguyên nét, không vẽ lại.
-- Chỗ đã dùng giấy cắt trước #7, ghi trong ticket và mục Quy ước hình của `_topic.md`, từng hình một: Explorer *Núi, sông và biển* bài 1 (toàn cảnh đất liền và biển, SK-058, Duy 19/11); Explorer *Bầu trời ngày và đêm* (SK-061); Discoverer *Thời tiết và thiên tai* bài 2, 3, 5 (SK-063); Discoverer *Đá và đất* bài 12 tới 14 (các lớp Trái Đất, chỉ khi không có ảnh thật hợp lệ, SK-063, Duy 20/11). Đã cho phép cả chủ đề: Discoverer #7 *Hệ Mặt Trời* (SK-065), Discoverer #8 *Đại dương* (SK-066), Discoverer #9 *Nước đổi dạng* (SK-067). Chỗ khác của Explorer và của Discoverer #1 tới #6 muốn dùng thì hỏi PM trước.
+- Chỗ đã dùng giấy cắt trước #7, ghi trong ticket và mục Quy ước hình của `_topic.md`, từng hình một: Explorer *Núi, sông và biển* bài 1 (toàn cảnh đất liền và biển, SK-058, Duy 19/11); Explorer *Bầu trời ngày và đêm* (SK-061); Discoverer *Thời tiết và thiên tai* bài 2, 3, 5 (SK-063); Discoverer *Đá và đất* bài 12 tới 14 (các lớp Trái Đất, chỉ khi không có ảnh thật hợp lệ, SK-063, Duy 20/11). Đã cho phép cả chủ đề: Discoverer #7 *Hệ Mặt Trời* (SK-065), Discoverer #8 *Đại dương* (SK-066), Discoverer #9 *Nước đổi dạng* (SK-067), Discoverer #10 *Sông, hồ và vòng tuần hoàn nước* (SK-068). Chỗ khác của Explorer và của Discoverer #1 tới #6 muốn dùng thì hỏi PM trước.
 - Brief mở đầu bằng nhãn `[hình vẽ]`, rồi ghi rõ "giấy cắt style E" và ticket, ví dụ "giấy cắt style E (SK-065)". Từ #7, mục Quy ước hình của `_topic.md` liệt kê từng hình giấy cắt.
 - Luật đi kèm:
-  - trong một câu quiz và trên một kệ Chơi chỉ dùng một kiểu hình (cùng là giấy cắt, hoặc cùng là ảnh chụp);
+  - trong một câu quiz và trên một kệ Chơi chỉ dùng một kiểu hình (cùng là giấy cắt, hoặc cùng là ảnh chụp). Ảnh đen trắng, ảnh gần đơn sắc và hình cắt rời trên nền studio (mẫu vật chụp trên nền trơn) tính là kiểu khác với ảnh màu chụp ngoài trời; không trộn chúng trong một câu, một kệ (lỗi `tray_peak_cloud`, `q3_marble` của SK-067; SK-068 mục E luật 5) *(nháp AI, 24/11)*;
   - đáp án đúng không được là hình vẽ duy nhất giữa các ảnh chụp, và ngược lại;
   - **không mũi tên**, không chữ, không số trong hình giấy cắt (SK-065 Quyết định 2). Chuyển động thể hiện bằng dải quỹ đạo (dải giấy mảnh khép kín), nhiều vị trí trên một hình (bản trước mờ hơn), chuỗi khung (hai tới bốn khung cùng cảnh), dấu "chỗ em đứng". Ô nào designer thấy không đọc được nếu thiếu mũi tên thì ghi lệch vào ticket kèm ảnh, PM quyết; không tự thêm mũi tên;
   - không vẽ hình Trái Đất từ vũ trụ, bản đồ, bờ biển Việt Nam; hình cắt lớp Trái Đất không vẽ châu lục, bản đồ, bờ biển. **Ngoại lệ cho sơ đồ của Discoverer #7** (SK-065 Quyết định 3): được vẽ Trái Đất là quả cầu biển xanh, vài mảng đất xanh lá tròn méo không giống châu lục thật nào, vài dải mây trắng; vẫn không châu lục thật, không bản đồ, không bờ biển.
@@ -97,7 +97,7 @@ Duy chốt 10/11: đồ vật, cảnh không có ảnh miễn phí hợp lệ th
 - **Bản đồ, quả địa cầu** (Duy chốt 9/11): hình thấy vùng Đông Nam Á chỉ dùng bản đồ chính thức của Việt Nam (nguồn nhà nước), có quần đảo Hoàng Sa, Trường Sa; không dùng bản đồ nước ngoài; thêm dòng `> [CẦN KIỂM]` để duyệt pháp lý. Mọi quả địa cầu, ảnh Trái Đất khác không thấy vùng Đông Nam Á, kể cả ở mép ảnh. Tên ảnh ở nguồn hiện ở màn "Nguồn hình", nên ảnh có Biển Đông, Hoàng Sa, Trường Sa thì người chọn ảnh kiểm tên gọi trước khi chọn.
 - **Khó tìm ảnh thật** (hai vật hiếm khi cùng khung, vật hay có logo): ghi phương án thay trong `brief` hoặc một dòng `>`. Không đổi chữ trẻ đọc chỉ để dễ tìm ảnh.
 
-**Khung ảnh, ghép ý chính, nguồn ảnh** (luật 1–5 rút từ SK-065, ghi vào đây ở SK-066 mục G; luật 6–8 rút từ SK-066, ghi vào đây ở SK-067 mục G; để chủ đề sau không phải đọc lại ticket) *(nháp AI, 23/11 và 24/11)*:
+**Khung ảnh, ghép ý chính, nguồn ảnh** (luật 1–5 rút từ SK-065, ghi vào đây ở SK-066 mục G; luật 6–8 rút từ SK-066, ghi vào đây ở SK-067 mục G; luật 9–12 rút từ SK-067 (tester vòng 2, designer sửa vòng 2, chạy thử), ghi vào đây ở SK-068 mục G; để chủ đề sau không phải đọc lại ticket) *(nháp AI, 23/11 và 24/11)*:
 1. **Hình ghép ở ô Học vừa khung dọc 0,8 tới 0,89 trên 1** (trang Học trên iPhone 16). Ghép hai ảnh thì xếp trên dưới, không xếp cạnh nhau. Hình ghép (hay hình vẽ) ngang hoặc vuông thì mọi chủ thể nằm trong vùng an toàn giữa, khoảng tám mươi phần trăm bề ngang (khung 1024 điểm ảnh: x từ 157 tới 867). Designer xem thử ở khung 0,8 và 0,89 trước khi giao. Chủ thể không chạm mép ở mọi khung mà ảnh được dùng (ô Học, câu hỏi 4:3, thẻ lựa chọn 5:2, thẻ từ 4:3, món Chơi, thẻ thưởng vuông); ảnh dùng ở hai khung quá khác nhau thì brief ghi "cắt riêng bản …".
 2. **Thẻ `order_sequence` không trỏ `same_as` tới hình ghép ngang.** Thẻ xếp thứ tự là thẻ dọc khoảng 0,72 trên 1. Cần cùng ảnh thì tách mục riêng, cắt dọc quanh chủ thể; brief của thẻ ghi "thẻ dọc khoảng 0,72:1". Hình ghép, sơ đồ khung dọc của ô Học cũng không dùng thẳng cho thẻ từ 4:3: dùng ảnh khác hoặc ghi "cắt riêng bản 4:3".
 3. **`alt` của hình câu hỏi không lộ đáp án.** Ở Discoverer, app ẩn hình câu hỏi khi mọi lựa chọn có hình, nhưng `alt` vẫn có trong gói và VoiceOver vẫn đọc. Dùng lại một hình mà `alt` gốc gọi tên đáp án thì sửa `alt` (đoạn **Dùng lại hình**); designer báo khi ảnh buộc `alt` phải nói tên đáp án. Hình câu hỏi cũng không trùng ảnh một lựa chọn, một thẻ của chính câu đó.
@@ -106,6 +106,14 @@ Duy chốt 10/11: đồ vật, cảnh không có ảnh miễn phí hợp lệ th
 6. **Ảnh đủ lớn** (SK-067 mục E luật 1–2; lỗi ảnh sứa 227 điểm ảnh của SK-066). Ảnh nguồn và ảnh sau khi cắt đều có cạnh dài từ sáu trăm điểm ảnh trở lên (ngưỡng `MIN_EDGE` của `tools/content-cli/src/images/sources.ts`); không dùng ảnh nhỏ hơn. Ảnh Commons rộng từ chín trăm sáu mươi mốt tới một nghìn hai trăm tám mươi điểm ảnh nay được tải bản rộng chín trăm sáu mươi; vì vậy ảnh dùng ở ô Học, hay dùng từ ba chỗ trở lên trong một bài, chọn ảnh nguồn rộng hơn một nghìn hai trăm tám mươi điểm ảnh, hoặc chấp nhận bản chín trăm sáu mươi. Không dùng một ảnh nhỏ cho nhiều chỗ.
 7. **Một ảnh, một vai trong câu hỏi; hai đáp án đúng không giống nhau** (SK-067 mục E luật 3–4; lỗi câu q3 bài 5 của SK-066). Một ảnh dùng tối đa ba chỗ trong một bài (ô Học, món Chơi, hình câu hỏi, lựa chọn, thẻ, từ vựng đều tính là một chỗ). Một ảnh không vừa là lựa chọn của câu này vừa là thẻ (thẻ từ, thẻ xếp thứ tự) của câu khác trong cùng một bài. Hai đáp án đúng của một câu không được trông giống nhau (màu, nền, bố cục), để bé phải hiểu mới chọn được; `alt` của các lựa chọn đúng không chung một chữ gọi tên đáp án. Biên tập ghi bảng "số chỗ dùng mỗi ảnh" ở Ghi chú cho hoạ sĩ của bài.
 8. **Cặp ảnh so sánh cùng cảnh** (SK-067 mục E luật 5; lỗi cặp ảnh triều Hopewell Rocks của SK-066). Cặp hay chuỗi ảnh so sánh trước và sau (băng trước và sau khi tan, đĩa nước nắng và râm, mặt hồ mùa hè và mùa đông, triều lên và triều xuống) phải cùng cảnh, cùng góc, cùng mùa, cùng ánh sáng, chỉ khác đúng điều được so. Không có ảnh thật như vậy với giấy phép nhận được thì dùng chuỗi khung giấy cắt style E (hai tới bốn khung cùng cảnh), không ghép hai ảnh khác nơi.
+9. **Không bàn tay, không người làm chủ thể; không vật có nhãn, chữ** (SK-068 mục E luật 7–8; lỗi ảnh diều có bạn nhỏ, bàn tay cầm đất, chai có nhãn "SALU…" của SK-067). Không ảnh nào có bàn tay hay người làm chủ thể, kể cả chụp từ sau lưng, kể cả bàn tay cầm vật. Ảnh "nắm đất", "nắm cát", "cốc nước trên tay" thay bằng cảnh tự nhiên hay hình giấy cắt. Không vật có nhãn, chữ dù nhỏ hay ở mép ảnh: chai, cốc, biển báo, tên thuyền, cột mốc, bảng tên thác, chữ khắc trên đá. Không cắt bỏ được thì đổi ảnh hoặc vẽ giấy cắt. Brief ghi rõ "không người làm chủ thể, không tay, không chữ, không nhãn". **Ngoại lệ duy nhất:** hình giấy cắt của ô "Cùng người lớn" (ô an toàn, G3) được vẽ một người lớn và một bạn nhỏ làm chủ thể, đúng brief: vẽ từ phía sau, không nét mặt, đứng trên lối đi xa mép nước; không lội, bơi, trèo, đứng mép thác, mép hồ (SK-068 tester vòng 2 góp ý 6). Ảnh chụp ở bài có ô này vẫn theo luật trên, không có người tí hon giữa cảnh.
+10. **Ảnh đúng khoa học, không chỉ đúng hình** (SK-068 mục E luật 9; lỗi bọt khí, thác "đóng băng" mà nước vẫn chảy, suối nóng chín mươi ba độ C dùng cho "nước sôi" của SK-067). Ảnh phải đúng điều câu chữ nói, không chỉ trông giống. Ví dụ: "mạch nước" là nước tự trồi lên, không ống, vòi, máng; "châu thổ" là châu thổ thật nhiều nhánh, không phải cửa sông thường; "hồ miệng núi lửa" đúng là miệng núi lửa; "nguồn sông" là suối đầu nguồn, không phải khúc sông giữa đồng; "mưa" thấy rõ hạt hay màn mưa; con vật đúng loài, đúng giai đoạn (ấu trùng chuồn chuồn không nhầm phù du, cà cuống). Brief ghi điều ảnh phải đúng; ảnh nào designer không chắc thì ghi "chưa chắc đúng khoa học" vào ticket để tester đối chiếu.
+11. **Ảnh mượn xem lại như ảnh mới; một ảnh không hiện hai lần trong một lượt quiz** (SK-068 mục E luật 10–11; lỗi chim cánh cụt có ba du khách, mưa có nhà gỗ làm chủ thể, `q3_sand`/`q6` bài 1, `q2_condense`/`q6` bài 6 của SK-067).
+    - Ảnh mượn từ chủ đề khác ("Dùng lại hình … ở bài …"): designer mở lại trang gốc và file, phóng to, xét đủ luật như ảnh mới. Lỗi ở ảnh mượn: làm mục riêng trong chủ đề đang soạn, không sửa file chủ đề khác, ghi vào ticket cho PM.
+    - Trong một lượt Quiz (sáu câu), một ảnh chỉ hiện một lần, tính cả hình câu `true_false` (app hiện hình này), lựa chọn, thẻ từ, thẻ xếp thứ tự. Hình câu hỏi app ẩn (mọi lựa chọn có hình) không tính.
+    - Hai ô Học của hai bài không chung một ảnh và một `alt`. Một ảnh không làm hình cho hai từ vựng khác nghĩa.
+    - Biên tập ghi bảng "số chỗ dùng mỗi ảnh" ở Ghi chú cho hoạ sĩ (luật 7) và kiểm luôn luật này.
+12. **`alt` khớp ảnh thật sau khi chọn** (SK-068 mục E luật 12; lỗi "green hills" cho cánh đồng phẳng, "icy land" cho bãi sỏi của SK-067). Ghi chú designer ở ticket có cột "câu tả ảnh thật" (EN · VI) cho **mọi** ảnh lệch brief, kể cả lệch nhỏ. Biên tập sửa `alt` và brief theo cột này (ở chỗ gốc và mọi chỗ "Dùng lại hình") trước tester vòng 2.
 
 **Quiz (syllabus-progression mục 7; luật theo nhóm tuổi: SK-026)**
 
@@ -208,6 +216,40 @@ Bảy luật dưới đây áp cho mọi câu Explorer, ở cả Khởi động 
    - Kiểm (người duyệt): đặt các `image.brief` cạnh nhau, che `label`: vẫn chỉ ra được thẻ nào là vật nào.
    - Đạt: `prompt.en: Which one is a fish?` · `prompt.vi: Con nào là cá?` · ba thẻ hình: cá rô đồng, ếch đồng, con vịt.
    - Không đạt: `prompt.en: Which one is a carp?` · ba thẻ hình: cá chép, cá rô phi, cá trắm. Ba con cá trông gần giống nhau; chỉ đọc nhãn mới biết thẻ nào là cá chép.
+
+**Câu "Bé có biết?" (`fact`) ở Học Explorer (SK-070)** *(nháp AI, 25/11)*
+
+Duy 25/11: màn Học "thêm hook hay là fact gì đó phù hợp lứa tuổi", và bé phải nghe hết mỗi trang mới bấm sang trang sau. Mỗi `#### group` của block `explore_groups` có thể có một câu `fact`: hai dòng `fact.en:` / `fact.vi:` đặt **ngay sau `sentence.vi`**, rồi một dòng `> [CẦN KIỂM]` có link nguồn. Trường không bắt buộc, nhưng làm theo lô thì mọi ô của bài đều có. Tên `fact` giống `fact.*` của thẻ thưởng; hai trường ở hai chỗ khác nhau (`groups[].fact`, `reward.collectible.fact`) nên không lẫn.
+
+App làm gì với `fact` (Explorer):
+- In ra (theo chế độ ngôn ngữ, như câu chính) và đọc lên. Nhãn "Bé có biết?" · "Did you know?" là chữ giao diện, không đọc, không viết vào bài.
+- Ô có `fact`: app đọc tên ô, câu chính, rồi `fact`. **`examples` không đọc nữa** (vẫn giữ trong dữ liệu, không in ra). Ô chưa có `fact` đọc như cũ: tên, câu chính, `examples`.
+- Nút sang trang chỉ mở khi lượt đọc của trang chạy hết, nên trang dài là bé phải chờ.
+- Discoverer, Scientist chưa dùng `fact` ở Học (máy cảnh báo nếu có).
+
+Luật viết:
+1. **Một câu.** EN tối đa `max_words_en` của nhóm tuổi (Explorer tám từ, đếm như câu chính), thì hiện tại, từ quen (Starters/Movers cộng từ của chính bài). VI viết tự nhiên để nghe, không cần dịch sát, nhưng **cùng nội dung với EN**: không thêm ý EN không có, không bỏ ý EN có (bé ở chế độ "English" chỉ nghe EN, ở "Tiếng Việt" chỉ nghe VI; câu hỏi cần ý nào thì cả hai thứ tiếng phải có). EN không đủ chỗ cho một ý thì bỏ ý đó ở cả hai (tester SK-070, 25/11).
+2. **Gây tò mò.** Một điều bất ngờ, hay một việc con vật làm được, gắn với vật trên trang ("Walruses use their tusks to climb onto ice."). Số đo thì so với vật bé quen (bàn tay em, một chiếc ô tô, quả chuối, áo khoác mùa đông, hộp cơm), không đơn vị lạ (tấn, ki-lô-mét). Tối đa một con số, số đó không quá mười. Không thêm khái niệm mới phải giải thích.
+3. **Đúng khoa học.** Mỗi câu có một dòng `> [CẦN KIỂM] <điều cần kiểm>. Nguồn: <tổ chức>, "<tên trang>", <link> (trang nói gì, một câu ngắn)` với link nguồn mở (NOAA, NASA, USGS, USFWS, NPS, NSIDC, Smithsonian, National Geographic, San Diego Zoo, cơ quan Nam Cực Úc, Woods Hole…). Không chắc loài trong ảnh thì viết "some" · "có loài". Thêm từ SK-070 (tester 25/11):
+   - Link phải mở được và **trang phải nói đúng ý của câu**, không chỉ nói về con vật đó. Ghi "đã mở <ngày>" khi chính mình đã mở; chưa mở được thì ghi rõ "chưa mở", để tester mở.
+   - Britannica, WWF, ocean.si.edu, fws.gov hay chặn máy (403): dùng được làm nguồn phụ, nhưng phải có thêm một nguồn mở được.
+   - Nguồn chỉ đỡ một phần (ý suy ra, trang nói loài khác cùng nhóm, trang không phải cơ quan khoa học) thì ghi "**Nguồn đỡ một phần:** …" và nói phần nào là suy ra, để người duyệt chuyên môn xem.
+4. **Không lặp.** Không trùng `sentence`, ý chính, `fact` của thẻ thưởng trong bài (để không làm mất bất ngờ của thẻ), không chép lại `examples`. Hai ngoại lệ:
+   - ý bé cần cho Khởi động, Chơi, Quiz (kể cả bài sau) mà trước chỉ nằm trong `examples`, theo luật 6; khi đó ghi một dòng `>` nói `fact` mang ý của ví dụ nào và câu nào cần;
+   - ý chính mà ở Học trước chỉ nằm trong `examples` (ý chính chỉ đọc ở Tổng kết, sau Quiz), và câu chính của ô không thêm được (đã đủ tám từ, hay phải giữ cho câu hỏi khác). Khi đó `fact` được mang ý chính đó, nói cụ thể hơn (một con vật, một việc), không chép chữ của ý chính; ghi một dòng `> **Ngoại lệ ghi ở TEMPLATE**` nói ý chính nào và vì sao không đổi được. Ví dụ: bài *Sa mạc* (`noi-song-tren-trai-dat/07`) ô "Sahara" ("At night, the sand can get cold." ≈ ý chính hai) và ô "Fennec fox" ("It sleeps under the sand all day." ≈ ý chính ba) (tester SK-070 Nên sửa 2, 25/11). Đổi sang ý khác thì bé không nghe ý chính trước Tổng kết.
+5. **An toàn, phù hợp tuổi, G1–G5.** Không bạo lực, máu, cảnh săn mồi chi tiết, cái chết. Không so con vật với người theo kiểu gây sợ ("to hơn bố em", "ăn được người"); so với em, với người lớn theo kiểu vui thì được ("It can be as tall as a grown-up.", thẻ sếu đầu đỏ). Không thảm hoạ, băng tan, biến đổi khí hậu, "sắp tuyệt chủng". Ví dụ chung của thế giới, không xoay quanh Việt Nam. Lời dặn an toàn bắt buộc của chủ đề (ví dụ ếch độc: chỉ nhìn, không chạm) trước nằm ở `examples` thì đưa vào `fact`.
+6. **Bảng hệ quả.** Thêm `fact` thì `examples` thôi được đọc. Trước khi giao, rà mọi câu Khởi động, Chơi (món, nhóm, lời nhắn), Quiz, kể cả của các bài sau trong chủ đề và câu Khởi động của chủ đề sau, tìm ý chỉ có ở `examples`. Mỗi ý đó chuyển vào `fact`, vào câu chính (sửa câu chính thì tính lại ghép ý chính, luật 4 đoạn **Khung ảnh**), hoặc ghi rõ ý đã có ở chỗ khác bé nghe, thấy được (ảnh, món Chơi, lời nhắn). Ghi bảng (bài, ô, ý, câu cần, cách xử lý) vào ticket; sửa dòng `>` nhắc "ví dụ …" ở câu hỏi trong bài.
+7. **Không trái ảnh.** Không cần ảnh mới. Câu nói điều nhìn thấy được thì phải khớp ảnh đang có; câu nói điều ảnh không thấy (ban đêm, dưới nước) thì ghi một dòng `>`.
+8. **Thời lượng.** Giọng đầu của trang (EN ở "Cả hai" và "English", VI ở "Tiếng Việt"), gồm tên ô, câu chính, `fact`, nên tối đa mười hai giây. Ước lượng khi soạn: EN khoảng 0,4 giây mỗi từ, VI khoảng 0,27 giây mỗi âm tiết, cộng 0,4 giây nghỉ mỗi đoạn; số thật đo từ clip sau `tts`. Trang dài hơn thì rút câu. Chữ EN in trên trang (câu chính cộng `fact`, không tính tên ô) giữ tối đa mười lăm từ, như ngân sách một màn của Explorer.
+
+Máy kiểm (`validate`, `build`; SK-070 mục Dev): thiếu `fact.en` hoặc `fact.vi` là lỗi `schema`; khoá lạ (ví dụ `fact.source:`) là lỗi `md_unknown_field`; `fact.en` dài hơn `max_words_en` (đếm cả câu như `age_words_en`) là lỗi `fact_words_en`; `fact` (EN hoặc VI) trùng `sentence` của một ô trong bài là lỗi `fact_same_as_sentence`; trùng `fact` của thẻ thưởng trong bài là cảnh báo `fact_same_as_reward`; có `fact` ở bài không phải Explorer là cảnh báo `fact_not_explorer`. Máy không so với `examples`, ý chính, không kiểm nguồn, không kiểm thời lượng: người duyệt kiểm theo tám luật trên.
+
+Đạt: ô "Walrus", câu chính "Thick fat keeps the walrus warm." · `fact.en: Walruses use their tusks to climb onto ice.` · `fact.vi: Hải mã dùng ngà để kéo mình leo lên băng.` · `> [CẦN KIỂM] … Nguồn (đã mở 25/11): Alaska Department of Fish and Game, "Walrus", https://www.adfg.alaska.gov/index.cfm?adfg=walrus.main (trang nói hải mã dùng ngà để kéo mình lên đá hoặc băng).`
+
+Không đạt:
+- `fact.en: A walrus is heavier than two cars.` (con số kèm so sánh khó hình dung, hai ý cân nặng).
+- `fact.en: A walrus has two long tusks.` (chép ví dụ, không bất ngờ, không cần cho câu nào).
+- `fact.en: Polar bears hunt and eat seals.` (cảnh săn mồi, lặp câu chính).
 
 **Bảng luật theo nhóm tuổi** *(nháp AI)*
 
@@ -523,10 +565,13 @@ label.vi: …
 color: vang_hoe                  (do_son · vang_hoe · gi_dong · cham · nau_dat)
 sentence.en: …
 sentence.vi: …
+fact.en: …                       (không bắt buộc; Explorer, câu "Bé có biết?", SK-070; luật ở mục A, đoạn `fact`)
+fact.vi: …
+> [CẦN KIỂM] … Nguồn: <tên trang>, <link nguồn mở>
 image.brief: …
 image.alt.en: …
 image.alt.vi: …
-examples.1.en: …                 (1–4 món, đánh số 1, 2, 3, 4)
+examples.1.en: …                 (1–4 món, đánh số 1, 2, 3, 4; Explorer: ô có `fact` thì app không đọc `examples`)
 examples.1.vi: …
 
 ### card
@@ -666,7 +711,7 @@ image.alt.vi: …
 
 | `type` | Chỗ trong markdown | Trường SK-001 |
 | --- | --- | --- |
-| `explore_groups` | `prompt.*` · `complete_when:` · mỗi `#### group <key>`: `label.*` · `color:` · `sentence.*` · `image.*` · `examples.<n>.*` | `prompt` · `complete_when` · `groups[]`: `key` · `label` · `color` · `sentence` · `image?` · `examples[n-1]` |
+| `explore_groups` | `prompt.*` · `complete_when:` · mỗi `#### group <key>`: `label.*` · `color:` · `sentence.*` · `fact.*` (không bắt buộc, SK-070) · `image.*` · `examples.<n>.*` | `prompt` · `complete_when` · `groups[]`: `key` · `label` · `color` · `sentence` · `fact?` (cặp `en`/`vi`, có thì đủ hai thứ tiếng) · `image?` · `examples[n-1]` |
 | `sentence_card` | `text.*` · `image.*` | `text` · `image?` |
 | `word_list` | `title.*` · `term_keys: k1, k2` | `title?` · `term_keys[]` (key trong `## Từ vựng`) |
 | `build_tray` | `prompt.*` · `capacity:` · `success_when:` · `messages.start.*` · `messages.full.*` · `messages.balanced.*` · `messages.has_limited.*` · `messages.missing.<key nhóm>.*` · mỗi `#### group <key>`: `label.*` · `color:` · `role:` · mỗi `#### item <key>`: `label.*` · `group:` · `image.*` | `prompt` · `capacity` · `success_when` · `messages.start` · `.full` · `.balanced` · `.has_limited` · `.missing.<key nhóm>` · `groups[]`: `key` · `label` · `color` · `role` · `items[]`: `key` · `label` · `group` · `image?` |

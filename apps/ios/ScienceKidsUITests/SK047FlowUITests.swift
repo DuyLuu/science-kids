@@ -20,6 +20,82 @@ final class SK047FlowUITests: XCTestCase {
 
     // MARK: - Tests
 
+    /// SK-070 (no `-SKLearnGateOff`): Học's first page holds its arrow while it reads itself; a tap
+    /// and a swipe forward do not turn the page; once the voice ends the arrow opens and turns it.
+    /// Back to page 1 (heard) and forward again turns at once. Interface English, Song ngữ ("Cả
+    /// hai": the gate waits for the English voice only). Needs the pack's clips.
+    func testLearnWaitsForTheVoice() throws {
+        let lesson = try pack.lesson("vi-sao-ta-phai-tho")
+        let groups = lesson.exploreGroupKeys
+        XCTAssertGreaterThanOrEqual(groups.count, 2, "two Học pages at least")
+        let app = launch(openLesson: lesson.id, reset: true, gateOff: false)
+        open(lesson, in: app)
+        for item in lesson.warmup {
+            answerRight(item, in: app)
+            tapNext(app)
+        }
+        let first = element(app, "lesson.learn.group.\(groups[0])")
+        let second = element(app, "lesson.learn.group.\(groups[1])")
+        XCTAssertTrue(first.waitForExistence(timeout: 10), "Học page 1; \(screenNow(app))")
+        let next = app.buttons["lesson.explorer.next"].firstMatch
+        XCTAssertTrue(next.waitForExistence(timeout: 5))
+        let openedAt = Date()
+        let heldValue = next.value as? String ?? ""
+        guard !heldValue.isEmpty else {
+            throw XCTSkip("Học page 1 is not held: no clips in this build's pack (the gate lets it through)")
+        }
+        XCTAssertEqual(heldValue, "Listening", "held arrow's VoiceOver value")
+        shot(app, "sk070-01-learn-held")
+
+        // Held: the arrow and the swipe forward stay on page 1.
+        next.tap()
+        sleep(1)
+        XCTAssertTrue(first.exists, "a tap on the held arrow turned the page")
+        XCTAssertFalse(second.exists)
+        app.swipeLeft()
+        sleep(1)
+        XCTAssertTrue(first.exists, "a swipe forward turned the held page")
+        XCTAssertFalse(second.exists)
+
+        // The voice ends (or the safety delay, at most 25 s): the arrow opens.
+        var waited = 0
+        while !(next.value as? String ?? "").isEmpty, waited < 300 {
+            usleep(100_000)
+            waited += 1
+        }
+        let openSeconds = Date().timeIntervalSince(openedAt)
+        print("SK-070 gate: page 1 held for \(String(format: "%.1f", openSeconds)) s")
+        XCTAssertTrue((next.value as? String ?? "").isEmpty, "the arrow never opened (\(openSeconds) s)")
+        XCTAssertLessThanOrEqual(openSeconds, 26, "held past the 25 s cap")
+        shot(app, "sk070-02-learn-open")
+        next.tap()
+        XCTAssertTrue(second.waitForExistence(timeout: 5), "the open arrow did not turn to page 2")
+
+        // Back is never held; page 1 was heard, so forward again is open at once.
+        app.buttons["lesson.learn.prev"].firstMatch.tap()
+        XCTAssertTrue(first.waitForExistence(timeout: 5), "back to page 1")
+        XCTAssertTrue((next.value as? String ?? "").isEmpty, "page 1 heard: not held again")
+        next.tap()
+        XCTAssertTrue(second.waitForExistence(timeout: 5), "page 1 heard: forward at once")
+        app.terminate()
+
+        // Explorer (*Bắc Cực*): the first Học page is held the same way (shot for the ticket).
+        let arctic = try pack.lesson("bac-cuc")
+        let explorer = launch(openLesson: arctic.id, reset: true, gateOff: false)
+        open(arctic, in: explorer)
+        for item in arctic.warmup {
+            _ = element(explorer, "lesson.explorer.bubble").waitForExistence(timeout: 15)
+            answerRight(item, in: explorer)
+            tapNext(explorer)
+        }
+        let arcticFirst = element(explorer, "lesson.learn.group.\(arctic.exploreGroupKeys.first ?? "")")
+        XCTAssertTrue(arcticFirst.waitForExistence(timeout: 10), "Bắc Cực Học; \(screenNow(explorer))")
+        let arcticNext = explorer.buttons["lesson.explorer.next"].firstMatch
+        XCTAssertEqual(arcticNext.value as? String ?? "", "Listening", "Explorer page 1 held")
+        sleep(2)
+        shot(explorer, "sk070-03-explorer-held")
+    }
+
     /// The golden flow of a Discoverer lesson: Khởi động → Học → Chơi → Quiz → Tổng kết (2 pages)
     /// → Thưởng, with the hint opened on q4 (SK-047: the point still counts).
     func testDiscovererGoldenFlowWithHintAndRecap() throws {
@@ -235,9 +311,9 @@ final class SK047FlowUITests: XCTestCase {
     // MARK: - SK-062 / SK-064 run-through (ios-dev 22/11)
 
     /// SK-062 and SK-064 (ios-dev 22/11): the run-through on the built pack, with screenshots. Home
-    /// Discoverer: 14 topics in 3 stages (5 · 5 · 4), #1–#9 every lesson playable (60; #9 *Nước đổi
-    /// dạng* from SK-067, 24/11; #8 *Đại dương* from SK-066, 53; #7 *Hệ Mặt Trời* from SK-065, 45;
-    /// was #1–#6, 37), #10–#14 "Sắp có",
+    /// Discoverer: 14 topics in 3 stages (5 · 5 · 4), #1–#10 every lesson playable (67; #10 *Sông,
+    /// hồ và vòng tuần hoàn nước* from SK-068, 25/11; #9 *Nước đổi dạng* from SK-067, 60; #8 *Đại
+    /// dương* from SK-066, 53; #7 *Hệ Mặt Trời* from SK-065, 45; was #1–#6, 37), #11–#14 "Sắp có",
     /// no *Ăn uống lành mạnh*; the new
     /// lessons of #3, #4, #5 open on their pictures; #6 lesson 14 played to Thưởng; the Explorer map in 2 stages. Vietnamese interface, Song ngữ.
     ///
@@ -282,14 +358,14 @@ final class SK047FlowUITests: XCTestCase {
             let label = labels[topic.key] ?? "<not on the map>"
             print("SK-062 run-through stop \(index + 1) \(topic.key): \(label)")
             XCTAssertNotEqual(label, "<not on the map>", topic.key)
-            XCTAssertEqual(label.contains("Sắp có"), index >= 9, "\(topic.key): '\(label)'")
+            XCTAssertEqual(label.contains("Sắp có"), index >= 10, "\(topic.key): '\(label)'")
             XCTAssertFalse(label.contains("?."), "\(topic.key): '\(label)'")
         }
         XCTAssertFalse(app.buttons["home.topic.healthy-eating"].exists || app.buttons["home.topic.an-uong-lanh-manh"].exists, "Ăn uống lành mạnh on the map")
 
-        // #1–#9: every lesson of the syllabus is a playable row, none "Sắp có".
+        // #1–#10: every lesson of the syllabus is a playable row, none "Sắp có".
         var playable = 0
-        for topic in discoverer.prefix(9) {
+        for topic in discoverer.prefix(10) {
             openTopicOnMap(topic.key, in: app)
             for number in 1...topic.lessons {
                 let row = app.buttons["topic.lesson.\(number)"].firstMatch
@@ -302,7 +378,7 @@ final class SK047FlowUITests: XCTestCase {
             app.buttons["header.back"].firstMatch.tap()
             XCTAssertTrue(app.staticTexts["home.greeting"].waitForExistence(timeout: 5))
         }
-        XCTAssertEqual(playable, 60, "#1–#9 playable lessons (SK-067)")
+        XCTAssertEqual(playable, 67, "#1–#10 playable lessons (SK-068)")
 
         // Explorer: two stages of five (SK-064).
         app.buttons["home.group.explorer"].firstMatch.tap()
@@ -357,7 +433,7 @@ final class SK047FlowUITests: XCTestCase {
     private func launchVietnamese(openLesson: String? = nil) -> XCUIApplication {
         let app = XCUIApplication()
         app.launchArguments = ["-AppleLanguages", "(vi)", "-AppleLocale", "vi_VN", "-SKSyncOff", "YES", "-SKReduceMotion", "YES",
-                               "-SKTestProfile", "YES", "-SKResetProfile", "YES"] + PlayDrag.noHint
+                               "-SKTestProfile", "YES", "-SKResetProfile", "YES"] + PlayDrag.noHint + LearnGate.off
         if let openLesson { app.launchArguments += ["-SKOpenLesson", openLesson] }
         app.launch()
         return app
@@ -417,9 +493,11 @@ final class SK047FlowUITests: XCTestCase {
 
     /// `reset`: as after a fresh install (`-SKResetProfile`, then `-SKTestProfile` saves the test
     /// profile again), so a lesson another test left in the middle is not opened again at launch (B7.6).
-    private func launch(openLesson: String? = nil, reset: Bool = false) -> XCUIApplication {
+    /// `gateOff`: `-SKLearnGateOff YES` (SK-070), on except in the test of the gate.
+    private func launch(openLesson: String? = nil, reset: Bool = false, gateOff: Bool = true) -> XCUIApplication {
         let app = XCUIApplication()
-        app.launchArguments = ["-AppleLanguages", "(en)", "-AppleLocale", "en_US", "-SKSyncOff", "YES", "-SKReduceMotion", "YES", "-SKTestProfile", "YES"] + PlayDrag.noHint
+        app.launchArguments = ["-AppleLanguages", "(en)", "-AppleLocale", "en_US", "-SKSyncOff", "YES", "-SKReduceMotion", "YES", "-SKTestProfile", "YES"]
+            + PlayDrag.noHint + (gateOff ? LearnGate.off : [])
         if reset { app.launchArguments += ["-SKResetProfile", "YES"] }
         if let openLesson { app.launchArguments += ["-SKOpenLesson", openLesson] }
         app.launch()
@@ -586,6 +664,11 @@ struct Pack {
         var warmup: [Item] { (raw["warmup"] as? [[String: Any]] ?? []).map(Item.init) }
         var quiz: [Item] { (raw["quiz"] as? [[String: Any]] ?? []).map(Item.init) }
         var learn: [[String: Any]] { raw["learn"] as? [[String: Any]] ?? [] }
+        /// Keys of the Học pages (`explore_groups`), in order.
+        var exploreGroupKeys: [String] {
+            let explore = learn.first { $0["type"] as? String == "explore_groups" }
+            return (explore?["groups"] as? [[String: Any]] ?? []).compactMap { $0["key"] as? String }
+        }
         var words: [String] {
             guard let list = learn.first(where: { $0["type"] as? String == "word_list" }) else { return [] }
             return list["term_keys"] as? [String] ?? []

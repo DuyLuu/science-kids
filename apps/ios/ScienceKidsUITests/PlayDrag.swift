@@ -1,5 +1,12 @@
 import XCTest
 
+/// SK-070: Học's arrow waits for each page's voice. UI tests that run through Học without
+/// checking that launch with `-SKLearnGateOff YES` (debug builds only);
+/// `SK047FlowUITests.testLearnWaitsForTheVoice` runs without it.
+enum LearnGate {
+    nonisolated static let off = ["-SKLearnGateOff", "YES"]
+}
+
 /// SK-059: on Chơi a tap on a shelf picture opens it big; a picture is picked by a long press
 /// then a drag onto the tray. UI tests that only need foods on the tray use `pick`.
 @MainActor

@@ -88,8 +88,9 @@ feedback_true.vi: Cá sấu bắt cá dưới sông.
 
 ## Học
 
-> Bốn ô, từ cảnh tới con vật: nơi sống (cỏ cao, ít cây, nóng), mùa khô (một ô nói cả hai mùa bằng lời, chỉ có ảnh mùa khô), đàn thú đi xa tìm nước, hươu cao cổ (con vật ăn lá cây cao, chuẩn bị câu q4 và thẻ thưởng).
+> Bốn ô, từ cảnh tới con vật: nơi sống (cỏ cao, ít cây, nóng), mùa khô (một ô nói cả hai mùa bằng lời, chỉ có ảnh mùa khô), đàn thú đi xa tìm nước, hươu cao cổ (con vật ăn lá cây cao, chuẩn bị câu q4).
 > Ô "Savanna" mang ý sửa misconception: ví dụ ba "lions rest in the tall grass". Ảnh ô này không có sư tử (cảnh trống, là đáp án câu q5).
+> SK-070 (25/11, nháp AI): mỗi ô có thêm `fact` ("Bé có biết?"); ô có `fact` thì app không đọc `examples` nữa. Ý quiz cần đã chuyển sang `fact`: sư tử sống ở đồng cỏ (câu q6, giải thích câu q5) ở ô "Savanna"; mùa mưa (ý chính hai; bài 7 câu q4) ở ô "Herd"; hươu cao cổ cao hơn voi (câu q4) ở ô "Giraffe". Bảng hệ quả ở SK-070.
 > Không nói Việt Nam có xavan, không so mùa ở xavan với mùa ở miền Nam nước mình (`_topic.md` mục Đúng khoa học còn `[CẦN KIỂM]`; mùa ở Việt Nam dạy ở chủ đề Explorer số năm *Thời tiết và các mùa*, bài 4 của chủ đề đó có câu Khởi động ôn ô này bằng ý "mùa khô", không nói miền Nam giống xavan).
 
 ### explore
@@ -106,6 +107,11 @@ label.vi: Đồng cỏ xavan
 color: vang_hoe
 sentence.en: A savanna has tall grass and few trees.
 sentence.vi: Đồng cỏ xavan có cỏ cao và ít cây.
+fact.en: Lions here sleep most of the day.
+fact.vi: Sư tử ở đây ngủ gần như cả ngày.
+> [CẦN KIỂM] Sư tử châu Phi sống ở xavan, đồng cỏ; phần lớn thời gian trong ngày là ngủ, nằm nghỉ. Nguồn (đã mở 25/11): San Diego Zoo Wildlife Alliance, "Lion", https://animals.sandiegozoo.org/animals/lion (trang nói sư tử dành phần lớn đời mình để ngủ và nằm nghỉ, tổng cộng tới khoảng hai mươi mốt giờ mỗi ngày; sống ở rừng thưa, đồng cỏ rậm).
+> `fact` giữ ý "sư tử ở đồng cỏ" của ví dụ ba ("lions rest in the tall grass") cho câu q6 (`lions_live_in_jungle`) và giải thích câu q5 (SK-070 B4): chữ "here" · "ở đây" là đồng cỏ xavan của ô. Ảnh ô này không có sư tử; câu nói chung về sư tử ở xavan, không tả ảnh.
+> VI sửa 25/11 theo tester (Nên sửa 1): bản trước "Sư tử sống ở đây và ngủ gần như suốt ngày." có thêm "sống ở đây" mà EN không có. Nay VI cùng nội dung với EN.
 image.brief: [ảnh] Đồng cỏ xavan ở châu Phi chụp rộng, ảnh ngang, trời nắng: thảm cỏ cao trải tới chân trời, cây keo tán rộng và phẳng đứng thưa, đồi thấp phía xa, nhìn rõ là nhiều cỏ và rất ít cây; không có con vật, không có người, xe, đường, lều, khói, lửa hay chữ. Trang gốc phải ghi chụp ở châu Phi, vì ví dụ một của ô nói "ở châu Phi" (alt không có tên nơi). Phải khác hẳn ảnh ô Mùa khô: không cùng ảnh, không cùng góc. Từ khoá tìm ảnh (EN): savanna acacia tree; Masai Mara plains
 image.alt.en: A wide plain with a few trees
 image.alt.vi: Đồng bằng rộng có vài cây
@@ -127,6 +133,10 @@ label.vi: Mùa khô
 color: nau_dat
 sentence.en: In the dry season, the grass turns yellow.
 sentence.vi: Vào mùa khô, cỏ chuyển sang màu vàng.
+fact.en: Elephants dig in sand to find water.
+fact.vi: Voi biết đào cát để tìm nước.
+> [CẦN KIỂM] Mùa khô, voi châu Phi đào lòng sông cạn đầy cát để lấy nước ngầm. Nguồn (đã mở 25/11): National Geographic, "African savanna elephant", https://www.nationalgeographic.com/animals/mammals/facts/african-savanna-elephant (trang nói mùa khô voi đào đất để lộ mạch nước ngầm) và ElephantVoices, "Dig water", https://www.elephantvoices.org/the-elephant-ethogram/dig-water (trang nói voi đào giếng để lấy nước dưới mặt lòng sông đầy cát).
+> Ảnh cỏ vàng không có voi, không có lòng sông; câu nói một việc voi làm được trong mùa khô, không tả ảnh. Voi bé gặp ở kệ Chơi và câu q4.
 image.brief: [ảnh] Đồng cỏ xavan châu Phi vào mùa khô: thảm cỏ khô màu vàng, cao, phủ kín phần gần, vài cây thưa ở xa, trời nắng; ảnh ngang chụp rộng; không có con vật, không có người, xe, khói, lửa, đất cháy đen hay chữ. Khác hẳn ảnh ô Đồng cỏ xavan: không cùng ảnh, không cùng góc. Không cần ảnh cặp mùa mưa (proposal mục 7 đã bỏ). Từ khoá tìm ảnh (EN): savanna dry season; dry grass savanna; dry savanna grassland
 image.alt.en: Yellow grass in the dry season
 image.alt.vi: Cỏ vàng mùa khô
@@ -146,6 +156,10 @@ label.vi: Đàn thú
 color: cham
 sentence.en: Big herds walk far to find water.
 sentence.vi: Những đàn thú lớn đi rất xa để tìm nước.
+fact.en: They follow the rain to find green grass.
+fact.vi: Cả đàn đi theo những cơn mưa để tìm cỏ xanh.
+> [CẦN KIỂM] Đàn linh dương đầu bò đi theo mưa tới nơi cỏ mới mọc xanh. Nguồn (đã mở 25/11): NASA Earth Observatory, "Circling the Serengeti", https://science.nasa.gov/earth/earth-observatory/circling-the-serengeti-145568/ (trang nói đàn linh dương đầu bò đi vòng quanh đồng bằng, theo những cơn mưa và đám cỏ xanh tốt mà mưa làm mọc lên).
+> `fact` mang ý của ví dụ ba, vì ý chính hai (có mùa mưa) và bài 7 câu q4 (xavan đứng giữa sa mạc và rừng mưa, giải thích nói "rainy and dry seasons") cần chữ "mưa" ở bài này, mà ví dụ nói mùa mưa ở ô "Dry season" không còn được đọc (SK-070 B4).
 image.brief: [ảnh] Một đàn linh dương đầu bò rất đông trên đồng cỏ xavan, ảnh ngang, thấy rõ rất nhiều con đứng, đi sát nhau; vài con ngựa vằn đi lẫn trong đàn cũng được; không có cảnh lội qua sông, không cá sấu, không sư tử, không con vật bị thương hay nằm chết, không có người, xe, khinh khí cầu hay chữ. Ảnh dùng ở khung vuông (Học; món Chơi cần một mục cắt vuông riêng thấy rõ vài con), thẻ ba lựa chọn rất ngang (câu q3) và thẻ hai lựa chọn ở bài 7. Từ khoá tìm ảnh (EN): wildebeest herd; Connochaetes taurinus; wildebeest migration
 image.alt.en: Many wildebeest together
 image.alt.vi: Rất nhiều linh dương đầu bò
@@ -165,6 +179,10 @@ label.vi: Hươu cao cổ
 color: gi_dong
 sentence.en: Giraffes eat leaves from tall trees.
 sentence.vi: Hươu cao cổ ăn lá trên những cây cao.
+fact.en: A giraffe is even taller than an elephant.
+fact.vi: Hươu cao cổ còn cao hơn cả con voi.
+> [CẦN KIỂM] Hươu cao cổ trưởng thành cao hơn voi châu Phi (đo tới đỉnh đầu). Nguồn (đã mở 25/11): National Geographic, "Giraffe", https://www.nationalgeographic.com/animals/mammals/facts/giraffe (trang nói hươu cao cổ là loài thú cao nhất thế giới) và San Diego Zoo Wildlife Alliance, "Giraffe", https://animals.sandiegozoo.org/animals/giraffe (trang nói hươu cao cổ là con vật cao nhất trên cạn). **Nguồn đỡ một phần:** không trang nào nói thẳng "cao hơn voi"; câu suy ra vì voi cũng là con vật trên cạn. Người duyệt chuyên môn xem; muốn câu so sánh trực tiếp thì cần thêm nguồn.
+> `fact` mang ý của ví dụ hai, vì câu q4 (xếp ngựa vằn, voi, hươu cao cổ từ thấp tới cao) cần ý này (SK-070 B4). Từ 25/11 (tester Nên sửa 3) `fact` thẻ `giraffe_card` đổi sang ý khác (cái lưỡi), nên ô này và thẻ không còn gần trùng.
 image.brief: Dùng lại hình `tray_africa` ở bài `be-mat-trai-dat/cac-chau-luc-va-dai-duong`. Từ khoá tìm ảnh (EN): savanna giraffe acacia
 image.alt.en: A giraffe on wide grassland
 image.alt.vi: Hươu cao cổ trên đồng cỏ rộng
@@ -174,7 +192,7 @@ examples.2.en: even taller than an elephant
 examples.2.vi: còn cao hơn cả con voi
 examples.3.en: big brown spots all over
 examples.3.vi: những đốm nâu to khắp mình
-> Ảnh gốc ở vườn quốc gia Nairobi (châu Phi), chụp từ xa cạnh cây tán rộng (`_topic.md` mục Hình của chủ đề khác). Ví dụ hai chuẩn bị câu q4 (xếp từ thấp tới cao) và thẻ thưởng.
+> Ảnh gốc ở vườn quốc gia Nairobi (châu Phi), chụp từ xa cạnh cây tán rộng (`_topic.md` mục Hình của chủ đề khác). Ví dụ hai chuẩn bị câu q4 (xếp từ thấp tới cao); từ SK-070 ý này bé nghe ở `fact` của ô. Thẻ thưởng (từ 25/11) nói cái lưỡi, không nói chiều cao.
 > [CẦN KIỂM] Hươu cao cổ ăn lá cây cao (cây keo); cao hơn voi châu Phi (tính tới đỉnh đầu).
 
 ### new_words
@@ -452,7 +470,7 @@ explanation_correct.en: Yes! A long neck makes the giraffe tallest.
 explanation_correct.vi: Đúng rồi! Nhờ cái cổ dài, hươu cao cổ cao nhất.
 explanation_wrong.en: The order is zebra, elephant, giraffe.
 explanation_wrong.vi: Thứ tự là ngựa vằn, voi, hươu cao cổ.
-> DOK 2: so sánh ba con vật theo hiểu biết ngoài đời (ví dụ hai ô "Giraffe": "even taller than an elephant"). Ba thẻ phải cho con vật cùng cỡ trong khung vuông (Ghi chú cho hoạ sĩ), để bé không xếp theo cỡ hình. Thẻ trong file không theo thứ tự đúng; chỉ một thứ tự đúng.
+> DOK 2: so sánh ba con vật theo hiểu biết ngoài đời (`fact` ô "Giraffe": "A giraffe is even taller than an elephant.", từ SK-070; trước là ví dụ hai). Ba thẻ phải cho con vật cùng cỡ trong khung vuông (Ghi chú cho hoạ sĩ), để bé không xếp theo cỡ hình. Thẻ trong file không theo thứ tự đúng; chỉ một thứ tự đúng.
 > Gợi ý nói "ngoài đời" để bé không nhìn cỡ hình (như câu q4 của *Gọi tên và nhóm động vật* bài hai). `order_sequence` không có `feedback`.
 > [CẦN KIỂM] Ngựa vằn thấp hơn voi châu Phi, voi thấp hơn hươu cao cổ (đo tới đỉnh đầu).
 
@@ -546,7 +564,7 @@ explanation_wrong.en: This is false. Lions live where grass is tall.
 explanation_wrong.vi: Câu này sai. Sư tử sống ở nơi có cỏ cao.
 feedback_true.en: The rainforest is shady under thick trees.
 feedback_true.vi: Rừng mưa nhiệt đới râm mát dưới tán cây dày.
-> Câu misconception (`lions_live_in_jungle`), bằng hình, DOK 2: bé còn nhớ câu "sư tử là chúa tể rừng xanh" sẽ chạm gật đầu. Bé áp điều đã học (ví dụ ba ô "Savanna", sư tử ở kệ Chơi đồng cỏ, giải thích câu q5) để bác câu nói. Câu chỉ kiểm một việc: sư tử sống ở rừng mưa rậm hay không.
+> Câu misconception (`lions_live_in_jungle`), bằng hình, DOK 2: bé còn nhớ câu "sư tử là chúa tể rừng xanh" sẽ chạm gật đầu. Bé áp điều đã học (`fact` ô "Savanna" từ SK-070, trước là ví dụ ba; sư tử ở kệ Chơi đồng cỏ; giải thích câu q5) để bác câu nói. Câu chỉ kiểm một việc: sư tử sống ở rừng mưa rậm hay không.
 > Hình là mục cắt riêng của `tray_lion`: sát con sư tử, nền mờ, không thấy cỏ hay cây (`_topic.md` Quy ước hình số tám), nên ảnh không làm bằng chứng cho phía nào.
 > Gợi ý là cách nghĩ (sư tử nằm phơi nắng), phản hồi nói rừng mưa râm mát dưới tán cây: hai câu không lặp ý, ghép lại thành lý do.
 > `explanation_correct` đứng một mình được, đúng chữ `correction.en` ở `_topic.md`: "Lions live in the thick rainforest." → "Lions live on the grassy savanna.".
@@ -620,12 +638,13 @@ name.en: Giraffe
 name.vi: Hươu cao cổ
 tag.en: Eats from the treetops
 tag.vi: Ăn lá trên ngọn cây
-fact.en: It is the tallest animal on land.
-fact.vi: Hươu cao cổ là con vật cao nhất trên cạn.
+fact.en: Its long tongue grabs leaves like a hand.
+fact.vi: Cái lưỡi dài của hươu cao cổ cuốn lá như một bàn tay.
 image.brief: Dùng lại hình `tray_africa` ở bài `be-mat-trai-dat/cac-chau-luc-va-dai-duong`. Từ khoá tìm ảnh (EN): savanna giraffe acacia
 image.alt.en: A giraffe on wide grassland
 image.alt.vi: Hươu cao cổ trên đồng cỏ rộng
-> [CẦN KIỂM] Hươu cao cổ là con vật cao nhất trên cạn.
+> [CẦN KIỂM] Hươu cao cổ có lưỡi dài, cầm nắm được (lưỡi quấn quanh cành, kéo lá vào miệng). Nguồn (đã mở 25/11, phiên chính): Giraffe Conservation Foundation, "How long is a giraffe's tongue?", https://giraffeconservation.org/facts-about-giraffe/how-long-is-a-giraffes-tongue-what-color-is-it/ — trang nói lưỡi cầm nắm được, dùng như bàn tay, quấn cành để tuốt lá. Nguồn phụ, đỡ một phần: National Geographic "Giraffe" (lưỡi giúp bứt lá trên cành), https://www.nationalgeographic.com/animals/mammals/facts/giraffe.
+> `fact` đổi 25/11 theo tester (Nên sửa 3): bản trước "It is the tallest animal on land." · "Hươu cao cổ là con vật cao nhất trên cạn." gần trùng `fact` ô Học "Giraffe" ("A giraffe is even taller than an elephant."), làm mất bất ngờ của thẻ. Ô Học giữ ý "cao hơn voi" vì câu q4 cần. Câu mới nói điều bé chưa nghe ở bài, nối với `tag` "Eats from the treetops"; so với bàn tay em (vật quen), không con số.
 > Bộ `set: animals` đã có; hươu cao cổ chưa có thẻ. `tag` dùng lại "treetops" (từ `core` của bài 3).
 
 ## Ghi chú cho hoạ sĩ

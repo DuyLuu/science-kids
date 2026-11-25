@@ -54,6 +54,9 @@ struct LaunchOptions: Equatable {
     /// Profile (SK-047, tester 16/11). A saved profile is kept as it is. With `-SKResetProfile YES`
     /// every launch starts from a clean test profile.
     var testProfile: LanguageMode?
+    /// `-SKLearnGateOff YES`: Học's arrow never waits for the page's voice (SK-070), for the UI
+    /// tests that run through Học without checking the gate.
+    var learnGateOff = false
 
     init(arguments: [String], environment: [String: String] = [:]) {
         #if DEBUG
@@ -63,6 +66,7 @@ struct LaunchOptions: Equatable {
         resetsProfile = Self.flag("-SKResetProfile", in: arguments)
         showsAudioProbe = Self.flag("-SKAudioProbe", in: arguments)
         assumesVoiceOver = Self.flag("-SKAssumeVoiceOver", in: arguments)
+        learnGateOff = Self.flag("-SKLearnGateOff", in: arguments)
         syncOff = Self.flag("-SKSyncOff", in: arguments) || environment["XCTestConfigurationFilePath"] != nil
         resendLastAttempt = Self.value("-SKResendLastAttempt", in: arguments).flatMap(Int.init) ?? 0
         showsSyncProbe = Self.flag("-SKSyncProbe", in: arguments)

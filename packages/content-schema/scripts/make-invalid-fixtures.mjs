@@ -1,5 +1,6 @@
 #!/usr/bin/env node
-// Regenerates fixtures/invalid/*.json + test/invalid-fixtures.json from the valid sample.
+// Regenerates fixtures/invalid/*.json + test/invalid-fixtures.json from the valid sample,
+// and fixtures/variants/*.json + test/variant-fixtures.json (valid, one optional field added).
 // Each fixture = the valid lesson (or topic) with exactly ONE mutation. The expected
 // pointer is written by hand next to each mutation, never computed by the validator.
 // Run after the valid sample changes: node scripts/make-invalid-fixtures.mjs
@@ -221,6 +222,44 @@ const MUTATIONS = [
       return `/quiz/${q}/${side}`;
     },
   },
+  {
+    name: "explore-fact-missing-vi",
+    description: "fact của một group explore_groups thiếu vi (SK-070: có fact thì cần cả en và vi)",
+    stage: "schema",
+    mutate: (lesson) => {
+      const b = learnIndex(lesson, "explore_groups");
+      lesson.learn[b].groups[0].fact = { en: "Some foods give us lots of energy." };
+      return `/learn/${b}/groups/0/fact/vi`;
+    },
+  },
+  {
+    name: "explore-fact-unknown-key",
+    description: "fact của một group explore_groups có khoá lạ (SK-070: fact là Spoken, chỉ en, vi, audio)",
+    stage: "schema",
+    mutate: (lesson) => {
+      const b = learnIndex(lesson, "explore_groups");
+      lesson.learn[b].groups[0].fact = { en: "Some foods give us lots of energy.", vi: "Có món cho ta nhiều năng lượng.", source: "https://example.org" };
+      return `/learn/${b}/groups/0/fact/source`;
+    },
+  },
+];
+
+// Valid variants (SK-070): the valid lesson with ONE optional field added. Not in fixtures/valid,
+// which the iOS app bundles as its fallback content; ios-dev reads them in decode tests.
+const VARIANTS = [
+  {
+    name: "explore-group-fact",
+    description: "group explore_groups có fact (SK-070), kèm audio như sau tts; group khác không có",
+    mutate: (lesson) => {
+      const b = learnIndex(lesson, "explore_groups");
+      lesson.learn[b].groups[0].fact = {
+        en: "Some foods give us lots of energy.",
+        vi: "Có món ăn cho ta rất nhiều năng lượng.",
+        audio: { en: "a".repeat(64), vi: "b".repeat(64) },
+      };
+      return `/learn/${b}/groups/0/fact`;
+    },
+  },
 ];
 
 const OUT = new URL("fixtures/invalid/", root);
@@ -236,3 +275,16 @@ const table = MUTATIONS.map(({ name, description, base = "lesson", stage, mutate
 });
 writeFileSync(new URL("test/invalid-fixtures.json", root), `${JSON.stringify(table, null, 2)}\n`);
 console.log(`${table.length} file trong fixtures/invalid/ (${readdirSync(OUT).length} trên đĩa), bảng mong đợi ở test/invalid-fixtures.json`);
+
+const VARIANT_OUT = new URL("fixtures/variants/", root);
+rmSync(VARIANT_OUT, { recursive: true, force: true });
+mkdirSync(VARIANT_OUT, { recursive: true });
+const variants = VARIANTS.map(({ name, description, mutate }) => {
+  const doc = read(LESSON);
+  const pointer = mutate(doc);
+  const file = `fixtures/variants/${name}.json`;
+  writeFileSync(new URL(file, root), `${JSON.stringify(doc, null, 2)}\n`);
+  return { file, description, pointer, context: [TOPIC] };
+});
+writeFileSync(new URL("test/variant-fixtures.json", root), `${JSON.stringify(variants, null, 2)}\n`);
+console.log(`${variants.length} file trong fixtures/variants/ (hợp lệ), bảng ở test/variant-fixtures.json`);
