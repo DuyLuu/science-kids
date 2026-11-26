@@ -104,6 +104,7 @@ image.alt.vi: Cái ao ở làng quê
 > Bốn ô: khung bốn mùa của miền Bắc, rồi ba dấu hiệu nhìn thấy được (hoa đào, lộc non của mùa xuân; hoa phượng của mùa hè).
 > Ô "Summer" mang ý sửa misconception: câu chính hoa phượng, ví dụ ba hoa sen (hai loài hoa nở mùa hè). Ví dụ ba ô "Summer" đổi gợi ý "short, heavy showers" · "có những cơn mưa rào" thành hoa sen (ví dụ không bắt buộc, người viết được tự soạn): hoa sen là món của nhóm Hoa ở kệ Chơi, lựa chọn ở q1 và `feedback_true` ở q6, nên cần dạy trước "sen nở mùa hè".
 > Ô "New leaves" nói "many trees", không "all trees" (cây rụng lá, cây thường xanh để dành *Cây quanh em*).
+> SK-070 lô 2 (26/11, nháp AI): mỗi ô có thêm `fact`; ô có `fact` thì app không đọc `examples`. Ô "Summer" có ba ý trước chỉ ở ví dụ: tiếng ve (câu q2, DOK 1), hoa sen nở mùa hè (lựa chọn q1, `feedback_true` q6, câu w1 của *Cây quanh em* bài bảy) và "trời tối muộn" (ý chính ba). `fact` ô "Summer" mang ý hoa sen ("Lotus flowers open in summer, too.", chốt nguồn 26/11); ý tiếng ve không còn ở Học (chỉ một nguồn), nên câu q2 đổi 26/11 sang ý hoa sen nở mùa hè (tester lô 2 LC1, xem dòng `>` dưới q2). Ý "ngày hè dài" chỉ còn ở ý chính ba (Tổng kết) và câu chính ô "Short days" bài 3 ("Winter days are short."); không câu hỏi nào trong bài cần. Ý "trời ấm dần" (ý chính hai, ví dụ một ô "Spring") chỉ còn ở ý chính hai (Tổng kết); không câu hỏi nào cần. App không đọc câu ví dụ từ vựng (tester lô 2 Nên sửa 1), nên câu ví dụ từ `summer`, `spring` không là căn cứ. Bảng hệ quả ở SK-070 mục "Content-editor lô 2".
 
 ### explore
 id: 29bb29aa-0819-4efe-ac3a-9c78d49ba505
@@ -119,6 +120,10 @@ label.vi: Bốn mùa
 color: cham
 sentence.en: The north has spring, summer, autumn and winter.
 sentence.vi: Miền Bắc có mùa xuân, mùa hè, mùa thu, mùa đông.
+fact.en: When we have summer, Australia has winter.
+fact.vi: Mình đang mùa hè thì nước Úc đang mùa đông.
+> [CẦN KIỂM] Khi nửa phía bắc Trái Đất là mùa hè (khoảng tháng Sáu tới tháng Tám) thì nửa phía nam, như nước Úc, là mùa đông. Nguồn (đã mở 26/11): Arizona State University, Ask A Biologist, "The Reason Earth Has Seasons", https://askabiologist.asu.edu/explore/switching-seasons ("Winter in the northern hemisphere starts in December, but in the southern hemisphere, it starts in June."); Tourism Australia, "Australia's seasons", https://www.australia.com/en/facts-and-planning/when-to-go/australias-seasons.html ("Australia's seasons are at opposite times to those in the Northern Hemisphere." · "Winter: June - August."). Trang hai là cơ quan du lịch chính phủ Úc, không phải cơ quan khoa học. Phụ: NASA Space Place, "What Causes the Seasons?" (đỡ một phần).
+> Ví dụ chung của thế giới (G5). Không dạy vì sao có mùa (`_topic.md`). Luật 7: hình ghép bốn mùa, không thấy nước Úc. Ví dụ ba "spring comes after winter" không chuyển: thứ tự mùa ở câu chính (xuân, hè, thu, đông) và câu chính ô "Again and again" bài 6.
 image.brief: [sơ đồ ghép ảnh] Lưới hai nhân hai, bốn ô vuông bằng nhau, khe mảnh màu giấy điệp giữa các ô, đọc trái → phải, trên → dưới ra xuân, hè, thu, đông: cành hoa đào `explore_spring` (trên trái), cây phượng `explore_summer` (trên phải), lá vàng trên cành `q4_yellow` ở bài `thoi-tiet-va-cac-mua/mua-thu-va-mua-dong` (dưới trái), áo phao `explore_cold` ở bài `thoi-tiet-va-cac-mua/thoi-tiet-hom-nay` (dưới phải); không có chữ, không có số, không có mũi tên, không có tuyết.
 image.alt.en: Four pictures from one year
 image.alt.vi: Bốn hình trong một năm
@@ -138,6 +143,10 @@ label.vi: Mùa xuân
 color: vang_hoe
 sentence.en: Peach trees bloom in spring, at Tet.
 sentence.vi: Hoa đào nở vào mùa xuân, dịp Tết.
+fact.en: Bees come back to the blossoms in spring.
+fact.vi: Mùa xuân, đàn ong lại bay về với những bông hoa.
+> [CẦN KIỂM] Mùa xuân hoa nở rộ, ong bay ra kiếm mật và phấn hoa nhiều hơn sau mùa lạnh. Nguồn (đã mở 26/11): University of Minnesota Bee Lab, "Spring queens", https://nestquest.umn.edu/news/spring-queens ("In spring, bumble bee queens wake up from hibernation" · "The first thing a spring queen must do after emerging is find flowers and eat."); Bumblebee Conservation Trust, "Bumblebees among the trees", https://www.bumblebeeconservation.org/bumblebees-among-the-trees/ ("Apples, cherries, pears and plums provide beautiful blossoms beloved by bumblebees."). Nguồn nói ong nghệ ở vùng ôn đới; cây đào cùng chi với mận, anh đào.
+> Không dùng chữ "days get warmer" của câu ví dụ từ `spring` (bài học lô 1 mục 5). Hợp ảnh cành hoa đào (không thấy ong, luật 7).
 image.brief: [ảnh] Một cành hoa đào hồng đang nở, chụp gần, thấy rõ cánh hoa hồng và vài nụ, nền trời hoặc tường mờ; không có cành mai vàng, không có hoa giả, không có câu đối, bao lì xì hay đồ trang trí có chữ, không có người, không có chữ. Ưu tiên ảnh hoa đào chụp ở miền Bắc Việt Nam nếu có ảnh hợp lệ. Từ khoá tìm ảnh (EN): Prunus persica blossom; peach blossom branch; hoa dao Tet
 image.alt.en: Pink blossoms on a branch
 image.alt.vi: Cành hoa màu hồng
@@ -157,6 +166,10 @@ label.vi: Lộc non
 color: gi_dong
 sentence.en: Many trees grow new leaves in spring.
 sentence.vi: Nhiều cây ra lộc non vào mùa xuân.
+fact.en: Buds keep baby leaves safe in winter.
+fact.vi: Chồi cây giữ cho lá non an toàn suốt mùa đông.
+> [CẦN KIỂM] Ở nhiều cây, lá non nằm sẵn trong chồi từ mùa thu, có vảy chồi bọc ngoài che qua mùa đông, sang xuân mới bung ra. Nguồn (đã mở 26/11): Brooklyn Botanic Garden, "How Do Buds Survive Winter?", https://www.bbg.org/article/how_do_buds_survive_winter ("Next year's leaves and spring-blooming flowers have already formed and are hidden inside the buds" · "Many are protected by tough, weatherproof bud scales"); Arnold Arboretum (Harvard), "Spring is the new fall", https://arboretum.harvard.edu/stories/spring-is-the-new-fall ("Newly formed miniature leaves, waiting for spring, are thus provided with a sheltered space"). Nguồn nói cây vùng ôn đới.
+> Không nói cây rụng lá (để dành *Cây quanh em*). `alt` ảnh không có chữ "new" của câu q3; `fact` không dùng "new" (dùng "baby leaves").
 image.brief: [ảnh] Những chiếc lá non nhỏ màu xanh nhạt vừa nhú trên một cành cây, chụp gần, nền mờ; thấy rõ lá còn nhỏ, mềm, sáng màu; không có hoa, không có lá vàng hay lá khô, không có người, không có chữ. Từ khoá tìm ảnh (EN): leaf buds spring; new leaves twig; young leaves branch
 image.alt.en: Tiny light-green leaves on a twig
 image.alt.vi: Những chiếc lá nhỏ màu xanh nhạt trên cành
@@ -175,6 +188,10 @@ label.vi: Mùa hè
 color: nau_dat
 sentence.en: Flame trees bloom red in summer.
 sentence.vi: Hoa phượng nở đỏ vào mùa hè.
+fact.en: Lotus flowers open in summer, too.
+fact.vi: Hoa sen cũng nở vào mùa hè.
+> [CẦN KIỂM] Hoa sen nở vào mùa hè. Nguồn (đã mở 26/11): NC State Extension, "Nelumbo nucifera", https://plants.ces.ncsu.edu/plants/nelumbo-nucifera/ ("Flowers bloom in the summer (around June and July)"); Royal Horticultural Society, "Nelumbo nucifera", https://www.rhs.org.uk/plants/11438/nelumbo-nucifera/details ("solitary, pink or white, water lily-like flowers … borne on long stalks well above water level in summer"). Hai trang nói sen trồng ở Mỹ, Anh; mùa sen ở miền Bắc Việt Nam (khoảng tháng Năm tới tháng Tám) ghi ở `_topic.md` mục Đúng khoa học.
+> Đổi 26/11 (chốt nguồn): bản trước "Cicadas sing loudly as lotus flowers open." · "Tiếng ve kêu râm ran khi hoa sen nở." chỉ đỡ một phần (mỗi nửa câu có một nguồn; ý ve chỉ có trang Missouri). `fact` mang ý ví dụ ba (hoa sen nở mùa hè: lựa chọn q1, phản hồi q6, câu w1 *Cây quanh em* bài bảy), ngoại lệ một luật 4; không có chi tiết bất ngờ (lệch Quyết định 21). Mất ý ve (ví dụ hai): câu q2 cũ "Cicadas sing loudly in summer." đổi 26/11 sang ý hoa sen (tester lô 2 LC1), nên `fact` này nay là bằng chứng của q2 (DOK 1). Không trùng câu ví dụ từ `cicada` ("A cicada sings on a tree."), `flower`. Hoa sen là phản ví dụ thứ hai của `flowers_only_in_spring`; câu q6 vẫn có câu chính hoa phượng làm bằng chứng chính, như trước. Luật 7: ảnh cây phượng, không thấy ve, sen.
 image.brief: [ảnh] Cây phượng đang nở hoa đỏ rực, thấy tán cây rộng và nhiều chùm hoa đỏ, trời trắng mây phía sau; ảnh ngang có khoảng trống (dùng cả khung vuông ở Học, kệ Chơi, thẻ thưởng và khung 4:3 của câu q6); không có người nhìn rõ mặt, không có biển hiệu, không có chữ. Không có ảnh hợp lệ chụp ở Việt Nam thấy rõ tán; `alt` không nêu tên nơi. Từ khoá tìm ảnh (EN): Delonix regia; flame tree flowers; royal poinciana tree
 image.alt.en: Red flowers on a big tree
 image.alt.vi: Hoa đỏ trên cây to
@@ -185,7 +202,7 @@ examples.2.vi: ve kêu râm ran
 examples.3.en: lotus flowers bloom in ponds
 examples.3.vi: hoa sen nở trong ao
 > Hình gốc của cả chủ đề (kệ Chơi, q1, q5, q6, từ `summer`, thẻ, hình ghép `explore_seasons`; bài 3, 5, 6 dùng lại). `alt` không có chữ "summer".
-> Ví dụ một là ví dụ bắt buộc (ý độ dài ngày, ý chính ba). Ví dụ hai là chữ cần dạy trước cho q2. Ví dụ ba thay gợi ý mưa rào (xem ghi chú đầu mục Học).
+> Ví dụ một là ví dụ bắt buộc (ý độ dài ngày, ý chính ba). Ví dụ hai là chữ cần dạy trước cho q2. Ví dụ ba thay gợi ý mưa rào (xem ghi chú đầu mục Học). Từ SK-070 lô 2: ví dụ ba ở `fact`; ví dụ một, hai không còn được đọc (xử lý ở dòng `>` đầu mục Học và dưới `fact`).
 > [CẦN KIỂM] Hoa phượng nở mùa hè ở cả hai miền; ve kêu mùa hè; hoa sen nở mùa hè.
 
 ### new_words
@@ -358,22 +375,24 @@ id: c0198258-0f59-4b38-93e4-786779e68d7f
 format: true_false
 version: 1
 dok: 1
-prompt.en: Cicadas sing loudly in summer.
-prompt.vi: Mùa hè, ve kêu râm ran.
-image.brief: Dùng lại hình `tray_cicada`. Từ khoá tìm ảnh (EN): cicada tree bark
-image.alt.en: A cicada on tree bark
-image.alt.vi: Con ve trên thân cây
+prompt.en: In summer, lotus flowers open in ponds.
+prompt.vi: Mùa hè, hoa sen nở trong ao.
+image.brief: Dùng lại hình `q1` ở bài `goi-ten-va-nhom-dong-vat/ca-va-luong-cu`. Từ khoá tìm ảnh (EN): village pond duckweed bank
+image.alt.en: A pond in a village
+image.alt.vi: Cái ao ở làng quê
 answer: true
-hint.en: Think of the sounds of hot days.
-hint.vi: Em nghĩ tới âm thanh của những ngày nắng nóng nhé.
-explanation_correct.en: Yes! You can hear them in the trees.
-explanation_correct.vi: Đúng rồi! Em nghe tiếng ve trên những hàng cây.
-explanation_wrong.en: This is true. Cicadas sing in summer.
-explanation_wrong.vi: Câu này đúng. Mùa hè, ve kêu râm ran.
-feedback_false.en: Cicadas buzz in the trees on hot days.
-feedback_false.vi: Ve kêu trên cây vào những ngày nóng.
-> DOK 1: nhớ lại ví dụ hai ô "Summer" (chữ cần dạy trước). Con ve chỉ là dấu hiệu mùa, không phân loại.
-> [CẦN KIỂM] Ve sầu kêu nhiều vào mùa hè ở miền Bắc (ve đực kêu).
+hint.en: Think of big pink flowers on hot days.
+hint.vi: Em nghĩ tới những bông hoa to màu hồng trong ngày nóng nhé.
+explanation_correct.en: Yes! Lotus and flame trees bloom in summer.
+explanation_correct.vi: Đúng rồi! Hoa sen và hoa phượng đều nở vào mùa hè.
+explanation_wrong.en: This is true. Lotus flowers bloom in summer.
+explanation_wrong.vi: Câu này đúng. Hoa sen nở vào mùa hè.
+feedback_false.en: On hot summer days, lotus flowers open.
+feedback_false.vi: Những ngày hè nóng, hoa sen nở.
+> Đổi 26/11 (tester lô 2 LC1): câu cũ "Cicadas sing loudly in summer." · "Mùa hè, ve kêu râm ran." (hình con ve) không còn bằng chứng ở Học: ý ve chỉ ở ví dụ hai ô "Summer" (không còn được đọc), `fact` ô đó đổi sang hoa sen khi chốt nguồn (ý ve chỉ có một nguồn mở được), từ `cicada` không ở `term_keys`, kệ Chơi không nói ve kêu. Câu mới hỏi ý bé nghe ở `fact` ô "Summer" ("Lotus flowers open in summer, too."), giữ dạng `true_false`, đáp án Đúng, DOK 1, id cũ.
+> Hình câu hỏi là ao làng (nơi được nói tới), không có hoa sen, nên không làm bằng chứng. Ảnh này đã dùng ở lựa chọn câu w2 (Khởi động, không tính lượt Quiz), nay hai chỗ. Không dùng ảnh hoa sen `tray_lotus`, vì ảnh đó đã là lựa chọn của câu q1 (một ảnh một lần trong lượt Quiz). Ảnh con ve `tray_cicada` nay chỉ còn ở kệ Chơi và từ `cicada`.
+> Gợi ý trỏ tới bằng chứng quen (bông hoa to màu hồng ngày nóng), không gọi tên hoa sen. Khác câu w1 *Cây quanh em* bài bảy ("Lotus flowers bloom in summer.", gợi ý "Think of hot days by the pond."): chữ khác, cùng ý vì câu đó ôn bài này.
+> [CẦN KIỂM] Hoa sen nở vào mùa hè (nguồn ở dòng `[CẦN KIỂM]` dưới `fact` ô "Summer": NC State Extension, Royal Horticultural Society).
 
 ### q3
 id: 89ab1824-a524-408b-bb2b-dddcdf99e739
@@ -438,7 +457,7 @@ explanation_correct.en: Yes! A hat gives you shade.
 explanation_correct.vi: Đúng rồi! Nón lá che nắng cho em.
 explanation_wrong.en: The answer is the conical hat. It gives shade.
 explanation_wrong.vi: Đáp án là nón lá. Nón lá che nắng.
-> DOK 2: áp ý chính ba ("Summer is hot.") và ví dụ hai ô "Sunny" bài 1 ("wear a hat in the sun") vào việc chọn đồ. Hai lựa chọn sai là đồ ngày lạnh bé đã gặp ở bài 1 và kệ Chơi bài này.
+> DOK 2: áp ý chính ba ("Summer is hot.") và ý "đội nón khi nắng" (hiểu biết đời thường; bài 1: món nón lá ở nhóm Trời nắng của kệ Chơi, giải thích khi đúng câu q2; từ SK-070 lô 2 ví dụ hai ô "Sunny" không còn được đọc, và app không đọc câu ví dụ từ vựng) vào việc chọn đồ. Hai lựa chọn sai là đồ ngày lạnh bé đã gặp ở bài 1 và kệ Chơi bài này.
 
 #### option q4_scarf
 correct: false
@@ -537,7 +556,7 @@ explanation_wrong.vi: Câu này sai. Mùa hè cũng có hoa nở.
 feedback_true.en: Lotus flowers bloom on summer ponds.
 feedback_true.vi: Hoa sen nở trên mặt ao mùa hè.
 > Câu misconception (`flowers_only_in_spring`), bằng hình, DOK 2: bé còn nghĩ "hoa chỉ nở mùa xuân" sẽ chạm gật đầu. Câu chỉ kiểm một việc: có hoa nở ngoài mùa xuân không. "Only" là câu khẳng định, không chữ phủ định.
-> Hình là cây phượng nở hoa (đúng vật được nói tới, phản ví dụ); `explanation_correct` là đúng câu `correction` ở `_topic.md`, đứng một mình cho thẻ "Ý sai → Ý đúng". `feedback_true` đưa phản ví dụ thứ hai (hoa sen, ví dụ ba ô "Summer"), không lặp gợi ý.
+> Hình là cây phượng nở hoa (đúng vật được nói tới, phản ví dụ); `explanation_correct` là đúng câu `correction` ở `_topic.md`, đứng một mình cho thẻ "Ý sai → Ý đúng". `feedback_true` đưa phản ví dụ thứ hai (hoa sen; từ SK-070 lô 2 ở `fact` ô "Summer", ví dụ ba không còn được đọc), không lặp gợi ý.
 
 ## Từ vựng
 

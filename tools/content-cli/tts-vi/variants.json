@@ -2705,6 +2705,25 @@
           ],
           "chosen_at": "2026-11-14T06:36:14.598Z"
         },
+        "Châu chấu nhảy thật xa nhờ đôi chân sau dài.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "châu chấu nhảy thật xa nhờ đôi chân sau dài",
+            "châu chấu nhảy thật xa nhờ đôi chân sau dài"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-11-26T03:45:38.209Z"
+        },
         "Châu thổ đang lớn": {
           "variant": 0,
           "flags_before": [
@@ -3214,6 +3233,25 @@
             4
           ],
           "chosen_at": "2026-11-01T07:03:39.833Z"
+        },
+        "Chồi cây giữ cho lá non an toàn suốt mùa đông.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "trồi cây giữ cho lá non an toàn suốt mùa đông",
+            "trồi cây giữ cho lá non an toàn suốt mùa đông"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-11-26T03:52:47.632Z"
         },
         "Chồng gạch": {
           "variant": 0,
@@ -4370,6 +4408,46 @@
           ],
           "chosen_at": "2026-11-12T09:13:38.852Z"
         },
+        "Con trâu có lông, nhưng chỉ lưa thưa thôi.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "con châu có lông nhưng chỉ lưa thưa thôi",
+            "con châu có lông nhưng chỉ lưa thưa thôi"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-11-26T03:59:17.536Z"
+        },
+        "Con tằm cần con người chăm sóc.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "con tầm cần con người chăm sóc",
+            "con tầm cần con người chăm sóc"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-11-26T03:45:38.208Z"
+        },
         "Con ve": {
           "variant": 4,
           "flags_before": [
@@ -5008,6 +5086,25 @@
             4
           ],
           "chosen_at": "2026-11-17T19:16:41.849Z"
+        },
+        "Con ếch dùng mắt để giúp nuốt thức ăn.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "con ếch dùng mắt để giúp nuốt thức ăn",
+            "con ếch dùng mắt để giúp nuốt thức ăn"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-11-26T03:45:38.209Z"
         },
         "Con ếch là một vật sống.": {
           "variant": 2,
@@ -8461,6 +8558,25 @@
             4
           ],
           "chosen_at": "2026-11-22T10:40:36.332Z"
+        },
+        "Có loài ếch ngủ dưới đất cho tới khi mưa về.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "có loài ếch ngủ dưới đất cho tới khi mưa về",
+            "có loài ếch ngủ dưới đất cho tới khi mưa về"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-11-26T03:52:47.634Z"
         },
         "Có loại đá giữ nước sâu dưới lòng đất. Giếng khoan đưa nước đó lên.": {
           "variant": 0,
@@ -16815,6 +16931,25 @@
           ],
           "chosen_at": "2026-11-23T11:15:07.316Z"
         },
+        "Hai cái tai giúp em biết tiếng động từ đâu tới.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "hai cái tai giúp em biết tiếng động từ đâu tới",
+            "hai cái tai giúp em biết tiếng động từ đâu tới"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-11-26T03:59:17.544Z"
+        },
         "Hai dòng suối gộp lại mang nhiều nước hơn. Dòng sông lớn lên.": {
           "variant": 2,
           "flags_before": [
@@ -18596,6 +18731,25 @@
           ],
           "chosen_at": "2026-11-14T22:28:07.932Z"
         },
+        "Khi ngày ngắn, gà mái đẻ ít trứng hơn.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "khi ngày ngắn gà mái đẻ ít trứng hơn",
+            "khi ngày ngắn gà mái đẻ ít trứng hơn"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-11-26T03:52:47.632Z"
+        },
         "Khi núi lửa phun, tro bay đầy trời.": {
           "variant": 0,
           "flags_before": [
@@ -18770,6 +18924,25 @@
             4
           ],
           "chosen_at": "2026-11-14T22:28:07.933Z"
+        },
+        "Khuôn mặt giúp cú nghe được những tiếng rất nhỏ.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "khuôn mặt giúp cú nghe được những tiếng rất nhỏ",
+            "khuôn mặt giúp cú nghe được những tiếng rất nhỏ"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-11-26T03:45:38.207Z"
         },
         "Khuỷu tay": {
           "variant": 0,
@@ -20518,6 +20691,25 @@
           ],
           "chosen_at": "2026-11-16T11:17:44.961Z"
         },
+        "Loài ong thấy được những màu mà người không thấy.": {
+          "variant": 2,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "loài ong thấy được những màu mà người không thấy",
+            "loài ong thấy được những màu mà người không thấy"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-11-26T03:59:17.543Z"
+        },
         "Loại đá nào hình thành khi dung nham nguội đi?": {
           "variant": 1,
           "flags_before": [
@@ -22189,6 +22381,25 @@
           ],
           "chosen_at": "2026-11-23T11:15:07.334Z"
         },
+        "Muốn giữ thăng bằng, em cần nhiều bộ phận.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "muốn giữ thăng bằng em cần nhiều bộ phận",
+            "muốn giữ thăng bằng em cần nhiều bộ phận"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-11-26T03:59:17.540Z"
+        },
         "Muỗi bay quanh, không đào xới đất.": {
           "variant": 0,
           "flags_before": [
@@ -22880,6 +23091,27 @@
           ],
           "chosen_at": "2026-11-17T18:08:12.638Z"
         },
+        "Mây đen trông tối vì đám mây rất dày.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "mây đen trong tối vì đám mây rất dày",
+            "mây đen trông tối vì đám mây rất dày"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-11-26T03:52:47.634Z"
+        },
         "Mây đen ùn ùn kéo tới": {
           "variant": 1,
           "flags_before": [
@@ -23332,6 +23564,48 @@
             4
           ],
           "chosen_at": "2026-11-17T18:08:12.564Z"
+        },
+        "Mùa xuân, ong lại bay về với những bông hoa.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "mùa xuân ông lại bay về với những bông hoa",
+            "mùa xuân ông lại bay về với những bông hoa"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-11-26T03:52:47.630Z"
+        },
+        "Mùa xuân, đàn ong lại bay về với những bông hoa.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "mùa xuân đàn ông lại bay về với những bông hoa",
+            "mùa xuân đàn ông lại bay về với những bông hoa"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-11-26T05:04:43.810Z"
         },
         "Mùa đông trời lạnh. Mình mặc áo khoác, quàng khăn.": {
           "variant": 1,
@@ -31368,6 +31642,25 @@
             4
           ],
           "chosen_at": "2026-11-18T09:41:13.507Z"
+        },
+        "Sau cơn mưa, mặt đất có một mùi rất riêng.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "sau cơn mưa mặt đất có một mùi rất riêng",
+            "sau cơn mưa mặt đất có một mùi rất riêng"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-11-26T03:52:47.630Z"
         },
         "Sau cơn mưa, trên đường có những vũng nước.": {
           "variant": 0,
@@ -51658,6 +51951,25 @@
           ],
           "chosen_at": "2026-11-22T11:44:53.394Z"
         },
+        "Đám mây được tạo nên từ những giọt nước nhỏ xíu.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "đám mây được tạo nên từ những giọt nước nhỏ xíu",
+            "đám mây được tạo nên từ những giọt nước nhỏ xíu"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-11-26T03:52:47.626Z"
+        },
         "Đáp án là Mặt Trăng. Mặt Trăng kéo nước làm ra thuỷ triều.": {
           "variant": 1,
           "flags_before": [
@@ -57659,6 +57971,27 @@
             4
           ],
           "chosen_at": "2026-11-22T13:31:27.195Z"
+        },
+        "Đầu gối chỉ gập được một chiều.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "đầu gối chỉ gặp được một triều",
+            "đầu gối chỉ gặp được một chiều"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-11-26T03:59:17.536Z"
         },
         "Đầu gối gập lại khi em ngồi hay nhảy.": {
           "variant": 0,

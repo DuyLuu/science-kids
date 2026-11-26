@@ -120,6 +120,7 @@ feedback_true.vi: Cú săn chuột, không ăn cỏ.
 ## Học
 
 > Bốn ô: cùng bắt đầu từ cây (hai chuỗi khác nhau), một cây là thức ăn của nhiều con, một con ăn nhiều thứ, so sánh hai chuỗi cùng có lúa và chuột. Hai ô "Same start" và "Compare" là hình ghép hai hàng.
+> SK-070 lô 2 (26/11, nháp AI): mỗi ô có thêm `fact`; ô có `fact` thì app không đọc `examples`. Ý quiz cần đã chuyển: "chim sẻ ăn lúa" (ví dụ hai ô "Food for many"; câu q3) vào `fact` ô đó; ý chính hai "một con vật có mặt trong nhiều chuỗi" (trước chỉ ở ví dụ ba ô "Compare") vào `fact` ô "Compare" bằng con chuột (ngoại lệ hai luật 4). "Cò ăn ếch" (câu q2) nay ở `fact` ô "Food from animals" bài hai. Ví dụ bốn ô "Eats many foods" ("one chain shows just one food") không chuyển: câu chính "A frog eats many kinds of insects." đủ để bác câu q6; giải thích q6 dạy lại. Bảng hệ quả ở SK-070 mục "Content-editor lô 2".
 
 ### explore
 id: ac4d1bd9-5e2a-449d-a67d-66f35f9090c4
@@ -135,6 +136,10 @@ label.vi: Cùng bắt đầu
 color: gi_dong
 sentence.en: Both chains start with a plant.
 sentence.vi: Cả hai chuỗi đều bắt đầu từ một cây.
+fact.en: In the sea, chains start with tiny plants.
+fact.vi: Dưới biển, chuỗi thức ăn bắt đầu từ cây tí hon.
+> [CẦN KIỂM] Ở biển, chuỗi thức ăn bắt đầu từ thực vật phù du (sinh vật nhỏ xíu giống cây, sống nhờ nắng). Nguồn (đã mở 26/11): NOAA Ocean Service, "What are phytoplankton?", https://oceanservice.noaa.gov/facts/phyto.html ("Phytoplankton are microscopic marine algae." · "Phytoplankton is the base of several aquatic food webs."); NASA Earth Observatory, "What are Phytoplankton?", https://science.nasa.gov/earth/earth-observatory/what-are-phytoplankton ("most are single-celled plants" · "Phytoplankton are the foundation of the aquatic food web"). NOAA gọi là tảo; "tiny plants" là cách nói cho trẻ, NASA đỡ.
+> Ví dụ chung của thế giới (G5). Luật 7: hình ghép hai chuỗi trên cạn, không thấy biển. Cùng khuôn "start with" với câu chính và câu ví dụ từ `same` ("Both chains start with rice."), có chủ ý: bé nghe cùng một quy tắc ở nơi khác.
 image.brief: [sơ đồ ghép ảnh] Khung 4:3, hai hàng thẳng cột. Hàng trên dùng lại nguyên `chuoi-thuc-an-la-gi/explore_chain` (cỏ, châu chấu, ếch). Hàng dưới cùng kiểu: lá cải (`chuoi-thuc-an-la-gi/tray_cabbage`), sâu (`chuoi-thuc-an-la-gi/explore_plant_food`, cắt sát con sâu), chim sẻ (`vi-sao-ta-phai-tho/tray_sparrow`); mũi tên chỉ sang phải; nền giấy trơn; không có chữ, không có số.
 image.alt.en: Two food chains, each starting with a plant
 image.alt.vi: Hai chuỗi thức ăn, chuỗi nào cũng bắt đầu từ cây
@@ -152,6 +157,10 @@ label.vi: Thức ăn của nhiều con
 color: vang_hoe
 sentence.en: Rice is food for many animals.
 sentence.vi: Lúa là thức ăn của nhiều con vật.
+fact.en: Sparrows come in big groups to eat rice.
+fact.vi: Chim sẻ kéo đến thành đàn đông để ăn lúa.
+> [CẦN KIỂM] Chim sẻ cây kiếm ăn theo đàn, ăn thóc lúa ngoài đồng. Nguồn (đã mở 26/11): Hong Kong Bird Watching Society, "Eurasian Tree Sparrow", https://avifauna.hkbws.org.hk/species/0430/052700 ("Larger aggregations of up to around 200 birds are sometimes found at sites where food is abundant … such as at Long Valley when the rice crop is ripe"); IRRI, Rice Today, "Don't scare away the birds", https://ricetoday.irri.org/dont-scare-away-the-birds/ ("Although these birds eat rice grains in at least part of the year"). Ý "đàn lớn" chỉ ở trang HKBWS.
+> `fact` mang ý ví dụ hai ("rice is food for sparrows"): câu q3 ("Which one eats rice, like a mouse?", DOK 1) cần (ngoại lệ một luật 4); chi tiết mới: chim sẻ đến theo đàn. Khớp kệ Chơi (chim sẻ ở nhóm Chim, ăn lúa). Luật 7: ảnh bông lúa, không thấy chim.
 image.brief: Dùng lại hình `explore_start` ở bài `chuoi-thuc-an/moi-loai-mot-vai`. Từ khoá tìm ảnh (EN): ripe rice ears close up paddy
 image.alt.en: Ripe rice in a field
 image.alt.vi: Bông lúa chín ngoài đồng
@@ -169,6 +178,11 @@ label.vi: Ăn nhiều thứ
 color: cham
 sentence.en: A frog eats many kinds of insects.
 sentence.vi: Ếch ăn nhiều loại côn trùng.
+fact.en: A frog uses its eyes to help swallow.
+fact.vi: Con ếch dùng mắt để giúp nuốt thức ăn.
+> [CẦN KIỂM] Khi nuốt, ếch rụt hai mắt vào trong, giúp đẩy thức ăn xuống họng. Nguồn (đã mở 26/11): Museum of Science (Boston), "Can frogs swallow using their eyeballs?", https://www.mos.org/video/can-frogs-swallow-using-their-eyeballs ("frogs have specialized muscles that retract their eyes into their throat to help push food down"); Society for Integrative and Comparative Biology, tóm tắt Levine, Monroy & Brainerd, https://sicb.org/?p=34751 ("Most frogs retract their eyes during swallowing." · eye retraction "may aid swallowing by helping to push food toward the esophagus").
+> Đổi 26/11 (chốt nguồn): bản trước "A frog blinks to help it swallow food." · "Con ếch chớp mắt để giúp nuốt thức ăn xuống."; nguồn nói "rụt mắt", không phải chớp mắt. EN tám từ, chữ in mười lăm.
+> Không trùng chữ câu q6 ("only grasshoppers"). Không nhắc lưỡi (giải thích câu q3 bài hai đã nói lưỡi dài).
 image.brief: Dùng lại hình `q4_frog` ở bài `khung-long/khung-long-la-gi`. Từ khoá tìm ảnh (EN): rice field frog Hoplobatrachus front view
 image.alt.en: A frog seen from the front
 image.alt.vi: Con ếch nhìn từ phía trước
@@ -188,6 +202,10 @@ label.vi: So sánh
 color: nau_dat
 sentence.en: What is the same? What is different?
 sentence.vi: Cái gì giống nhau? Cái gì khác nhau?
+fact.en: Mice are part of lots of food chains.
+fact.vi: Loài chuột có mặt trong rất nhiều chuỗi thức ăn.
+> [CẦN KIỂM] Chuột là thức ăn của nhiều con vật (cú, rắn, mèo, cò, chim ưng), nên có mặt trong nhiều chuỗi. Nguồn (đã mở 26/11): Animal Diversity Web, "Mus musculus", https://animaldiversity.org/accounts/Mus_musculus/ ("House mice are eaten by a wide variety of small predators throughout the world"); Missouri Department of Conservation, "Deer Mouse", https://mdc.mo.gov/discover-nature/field-guide/deer-mouse ("minks, badgers, bobcats, domestic cats, hawks, owls, and snakes" · "Deer mice are very important as a prey species for carnivorous animals.").
+> **Ngoại lệ ghi ở TEMPLATE** (ngoại lệ hai luật 4): ý chính hai ("One animal can be in many chains.") trước chỉ ở ví dụ ba ô này ("the mouse is food for both"). Câu chính là hai câu hỏi của kỹ năng so sánh, không thêm được. `fact` nói cụ thể bằng con chuột, không chép chữ ý chính. Không gọi tên con mèo, nên câu q4 ("Who else eats mice?", DOK 2) bé vẫn phải nhìn hình ghép để tìm.
 image.brief: [sơ đồ ghép ảnh] Khung 4:3, hai hàng thẳng cột. Hàng trên dùng lại nguyên `moi-loai-mot-vai/explore_whole` (lúa, chuột, cú). Hàng dưới cùng kiểu: lúa (`moi-loai-mot-vai/explore_start`), chuột (`chuoi-thuc-an-la-gi/w2`), mèo (`khung-long-la-gi/w3_cat`, cắt vuông thấy cả con); mũi tên chỉ sang phải; nền giấy trơn; không có chữ, không có số, không đánh dấu chỗ giống, chỗ khác.
 image.alt.en: Two food chains with rice and a mouse
 image.alt.vi: Hai chuỗi thức ăn cùng có lúa và chuột
@@ -381,7 +399,7 @@ explanation_wrong.en: This is true. Egrets eat frogs.
 explanation_wrong.vi: Câu này đúng. Cò ăn ếch.
 feedback_false.en: An egret catches frogs with its long beak.
 feedback_false.vi: Cò bắt ếch bằng cái mỏ dài.
-> Ếch có mặt ở một chuỗi khác (ếch là thức ăn của cò), chuẩn bị câu q6: một con vật ở nhiều chuỗi. Bé đã nghe "cò ăn ếch" ở bài hai (ví dụ hai ô "Food from animals") và chủ đề số một bài sáu.
+> Ếch có mặt ở một chuỗi khác (ếch là thức ăn của cò), chuẩn bị câu q6: một con vật ở nhiều chuỗi. Bé đã nghe "cò ăn ếch" ở bài hai (từ SK-070 lô 2: `fact` ô "Food from animals" "Egrets wade in fields to eat frogs."; ví dụ không còn được đọc).
 
 ### q3
 id: 77eecd2e-dbb3-4423-a269-da4616a2d547
@@ -538,7 +556,7 @@ explanation_wrong.vi: Câu này sai. Ếch ăn nhiều loại côn trùng.
 feedback_true.en: A frog eats flies and worms, too.
 feedback_true.vi: Ếch còn ăn cả ruồi và giun.
 > Câu misconception (`chain_shows_all_food`), bằng hình: hình chuỗi chỉ có châu chấu là thức ăn của ếch. Bé còn nghĩ "chuỗi cho thấy hết mọi thứ con vật ăn" sẽ chạm gật đầu.
-> DOK 2: suy ra từ ô "Eats many foods" rằng hình chuỗi chỉ là một phần. "Only" là câu khẳng định, không phải phủ định; nghe thử giọng VI nhấn chữ "chỉ".
+> DOK 2: suy ra từ ô "Eats many foods" (câu chính "many kinds of insects"; từ SK-070 lô 2 ví dụ bốn "one chain shows just one food" không còn được đọc) rằng hình chuỗi chỉ là một phần. "Only" là câu khẳng định, không phải phủ định; nghe thử giọng VI nhấn chữ "chỉ".
 > Hình gốc là hình ghép nên không có dòng từ khoá để chép. Đáp án Sai: giải thích khi đúng không mở đầu bằng "Yes!".
 
 ## Từ vựng

@@ -104,6 +104,7 @@ feedback_true.vi: Chim cánh cụt đi bộ trên cạn và bơi dưới nước
 > Bốn ô, từ điều nhìn thấy trên bầu trời (nắng, mây, mưa) tới điều cảm thấy và cách mặc (lạnh). Gió chỉ nói ở ví dụ ô "Cold" (mục Lệch của `_topic.md`).
 > Ô "Cloudy" mang ý sửa misconception (ví dụ bắt buộc "the Sun is still there"). Ô "Sunny" có ví dụ an toàn bắt buộc "never look straight at the Sun".
 > Chữ cần dạy trước khi hỏi: "clothes dry fast" (q4) ở ô "Sunny", thay gợi ý "drink lots of water"; "wear a hat in the sun" (bài 2 q4) cũng ở ô "Sunny".
+> SK-070 lô 2 (26/11, nháp AI): mỗi ô có thêm `fact`; ô có `fact` thì app không đọc `examples`. Lời dặn an toàn bắt buộc "never look straight at the Sun" (ví dụ một ô "Sunny") nay là `fact` ô đó, nói bằng lý do (luật 5, Quyết định 22). Ba ý khác không chuyển, xử lý ở câu hỏi: "wet clothes dry fast" (câu q4 thành DOK 2 thật: bé suy từ "nắng, nóng" và "mưa làm ướt"); "wear a hat in the sun" (bài 2 q4: hiểu biết đời thường và món nón lá ở nhóm Trời nắng của kệ Chơi bài này); "we wear a raincoat" (câu q1: tên đồ vật "raincoat" · "áo mưa" đã có chữ "mưa", món áo mưa ở nhóm Trời mưa của kệ Chơi). Sửa 26/11 theo tester lô 2 (Nên sửa 1): app không đọc câu ví dụ từ vựng (trang Từ mới chỉ đọc chữ `term`), nên câu ví dụ không là căn cứ. Ý "the Sun is still there" (ô "Cloudy", câu q6): câu chính "Clouds can hide the Sun for a while." và ảnh tia nắng sau mây mang ý sửa; câu q6 vẫn là DOK 2. Gió (ví dụ hai ô "Cold") không còn được đọc ở chủ đề này. Bảng hệ quả ở SK-070 mục "Content-editor lô 2".
 
 ### explore
 id: f9913591-f659-48b6-bb46-1c8e2ce0028a
@@ -119,6 +120,10 @@ label.vi: Trời nắng
 color: vang_hoe
 sentence.en: Sunny days are bright and often hot.
 sentence.vi: Ngày nắng trời sáng và thường nóng.
+fact.en: Looking at the Sun can hurt your eyes.
+fact.vi: Nhìn vào Mặt Trời có thể làm hại mắt em.
+> [CẦN KIỂM] Nhìn thẳng vào Mặt Trời, kể cả trong thời gian ngắn, có thể làm hỏng mắt. Nguồn (đã mở 26/11): NASA Science, "Eclipse Safety", https://science.nasa.gov/eclipses/safety/ ("it is not safe to look directly at the Sun without specialized eye protection for solar viewing."); Cleveland Clinic, "Solar Retinopathy", https://my.clevelandclinic.org/health/diseases/solar-retinopathy ("Staring at the sun … can damage the retinas in your eyes").
+> Lời dặn an toàn bắt buộc của ô (trước là ví dụ một "never look straight at the Sun"), nay nói bằng lý do (luật 5, Quyết định 22), không dùng khuôn "look, but never touch". Không bảo bé nhìn lên trời.
 image.brief: Dùng lại hình `q3_sun` ở bài `be-mat-trai-dat/nui-lua`. Từ khoá tìm ảnh (EN): sun bright blue sky
 image.alt.en: The bright sun in the sky
 image.alt.vi: Mặt Trời chói sáng trên trời
@@ -129,7 +134,7 @@ examples.2.vi: đội nón khi ra nắng
 examples.3.en: wet clothes dry fast
 examples.3.vi: quần áo ướt mau khô
 > Hình của nhóm Discoverer: **chép mục** sang chủ đề này (`same_as` không sang nhóm tuổi khác), giữ `alt` gốc. Đây là ảnh duy nhất của chủ đề có đĩa Mặt Trời (Quy ước hình số sáu); không ảnh người nhìn lên Mặt Trời.
-> Ví dụ hai, ba là chữ cần dạy trước cho bài 2 q4 (nón) và câu q4 bài này (phơi đồ).
+> Ví dụ hai, ba là chữ cần dạy trước cho bài 2 q4 (nón) và câu q4 bài này (phơi đồ). Từ SK-070 lô 2 không còn được đọc; xử lý ở dòng `>` đầu mục Học.
 > [CẦN KIỂM] Nắng làm quần áo ướt mau khô (kinh nghiệm phổ thông).
 
 #### group explore_cloudy
@@ -138,6 +143,10 @@ label.vi: Trời nhiều mây
 color: gi_dong
 sentence.en: Clouds can hide the Sun for a while.
 sentence.vi: Mây có thể che Mặt Trời một lúc.
+fact.en: Clouds are made of tiny water drops.
+fact.vi: Đám mây được tạo nên từ những giọt nước nhỏ xíu.
+> [CẦN KIỂM] Mây gồm rất nhiều giọt nước (hay tinh thể băng) nhỏ xíu. Nguồn (đã mở 26/11): Met Office, "Clouds", https://weather.metoffice.gov.uk/learn-about/weather/types-of-weather/clouds ("The water vapour (gas) then condenses to form tiny water droplets (liquid)."); NOAA NESDIS (K-12), "Types of Clouds", https://www.nesdis.noaa.gov/about/k-12-education/atmosphere/types-of-clouds ("All clouds are made up of basically the same thing: water droplets or ice crystals that float in the sky."). Câu bỏ ý tinh thể băng (mây cao): đơn giản hoá cho trẻ.
+> Không nói chữ "still there", "goes away" của câu q6 (`sun_gone_when_cloudy`, DOK 2). EN bảy từ (câu chính tám từ, chữ in mười lăm). Câu nói "drops of water", không nói tinh thể băng (khái niệm mới). Không trùng câu ví dụ từ `cloudy`, `weather`.
 image.brief: [ảnh] Bầu trời nhiều mây, Mặt Trời nằm sau một đám mây dày, thấy rõ những tia nắng lọt qua mép mây toả xuống; đĩa Mặt Trời bị mây che kín, ảnh không chói; trời xanh quanh đám mây, khung chỉ có trời, không thấy mặt đất; ảnh ngang có khoảng trống (dùng cả khung vuông ở Học và khung 4:3 của câu q6); không có người, không có máy bay, không có cầu vồng, không có chữ; không mây giông đen kịt, không sét. Từ khoá tìm ảnh (EN): sun behind clouds; sunbeams through clouds; crepuscular rays
 image.alt.en: Sunbeams through the clouds
 image.alt.vi: Tia nắng xuyên qua mây
@@ -148,7 +157,7 @@ examples.2.vi: tia nắng lọt qua những đám mây
 examples.3.en: the sky looks grey
 examples.3.vi: bầu trời trông xám
 > Hình gốc của cả chủ đề (bảng Hình dùng chung ở `_topic.md`): câu q6 và từ `weather` dùng lại. Khác ảnh `q3_cloudy` (mây trắng xen mây xám, không thấy nắng) của câu q3.
-> Ví dụ một là ví dụ bắt buộc, chuẩn bị cho câu q6.
+> Ví dụ một là ví dụ bắt buộc, chuẩn bị cho câu q6. Từ SK-070 lô 2 app không đọc ví dụ; câu chính ("che một lúc") và ảnh tia nắng sau mây mang ý sửa, `fact` không nói chữ của q6.
 
 #### group explore_rainy
 label.en: Rainy
@@ -156,6 +165,10 @@ label.vi: Trời mưa
 color: cham
 sentence.en: Rain falls and everything gets wet.
 sentence.vi: Mưa rơi xuống, mọi thứ đều ướt.
+fact.en: After rain, the ground has a special smell.
+fact.vi: Sau cơn mưa, mặt đất có một mùi rất riêng.
+> [CẦN KIỂM] Mưa rơi xuống đất khô làm bay lên một mùi rất riêng (gọi là petrichor; một phần do chất geosmin của vi khuẩn trong đất). Nguồn (đã mở 26/11): MIT News, "Rainfall can release aerosols, study finds" (2015), https://news.mit.edu/2015/rainfall-can-release-aerosols-0114 (petrichor, "the smell released after a light rain"); PBS (video ACS Reactions), https://www.pbs.org/video/whats-that-after-rain-smell-made-of-trvyo8 ("The earthy smell of a gentle rain after a dry spell is so evocative that it has its own word.").
+> Không dùng ý ếch kêu sau mưa (ví dụ ba; lô 1 đã có hai câu ếch kêu, bài học lô 1 mục 3). Luật 7: mùi không thấy trong ảnh. *Cơ thể của em* bài bốn có ví dụ "the ground after rain" ở ô Smell (không còn được đọc từ lô 2): không trùng `fact`.
 image.brief: Dùng lại hình `q1_rain` ở bài `be-mat-trai-dat/nui-lua`. Từ khoá tìm ảnh (EN): heavy rain house garden
 image.alt.en: Heavy rain falling
 image.alt.vi: Mưa to đang rơi
@@ -175,6 +188,10 @@ label.vi: Trời lạnh
 color: nau_dat
 sentence.en: On cold days, we wear a warm coat.
 sentence.vi: Trời lạnh, mình mặc áo khoác ấm.
+fact.en: A coat keeps your own warmth inside.
+fact.vi: Áo khoác giữ hơi ấm của chính em ở bên trong.
+> [CẦN KIỂM] Áo khoác không tự làm ra hơi ấm; nó giữ lớp không khí và hơi ấm của cơ thể lại. Nguồn (đã mở 26/11): Science Learning Hub (New Zealand), "Insulation", https://www.sciencelearn.org.nz/resources/1006-insulation ("Air is trapped between the layers of clothes and reduces the amount of heat energy that is lost."); UNSW Physclips, "Thermal radiation", https://animations.physics.unsw.edu.au/jw/thermal-radiation.htm (lớp cách nhiệt là "the air trapped between you and the fabric").
+> Không nói khăn len (câu q5 "A scarf is good for a hot day.", DOK 2). Gần ý câu ví dụ từ `coat` của bài 3 ("My coat keeps me warm."), khác bài và khác ý (của chính em).
 image.brief: [ảnh] Một chiếc áo phao màu trơn (đỏ) treo trên móc áo, nền trơn tối, thấy cả chiếc áo; không có người mặc, không có nhãn hiệu, không có chữ hay hình in trên áo, không có bao bì, không có tuyết. Từ khoá tìm ảnh (EN): winter coat hanger; puffer jacket hanger; wool coat hanging
 image.alt.en: A warm coat on a hanger
 image.alt.vi: Chiếc áo khoác ấm trên móc
@@ -337,7 +354,7 @@ explanation_correct.en: Yes! A raincoat keeps the rain off.
 explanation_correct.vi: Đúng rồi! Áo mưa che mưa cho em.
 explanation_wrong.en: The answer is the raincoat. It keeps you dry.
 explanation_wrong.vi: Đáp án là áo mưa. Áo mưa giữ cho em khô ráo.
-> Nhớ lại ví dụ một ô "Rainy" ("we wear a raincoat") và nhóm Trời mưa ở kệ Chơi. Lựa chọn sai là áo khoác, áo cộc tay, không có nón lá (nón lá cũng dùng khi mưa, nước đôi; mục Lệch của `_topic.md`).
+> Nhớ lại ví dụ một ô "Rainy" ("we wear a raincoat") và nhóm Trời mưa ở kệ Chơi. Từ SK-070 lô 2 ví dụ không còn được đọc: tên đồ vật "raincoat" · "áo mưa" đã mang chữ "mưa", món áo mưa ở nhóm Trời mưa của kệ Chơi và gợi ý "how to stay dry" đủ cho câu DOK 1 này (app không đọc câu ví dụ từ vựng; `raincoat` không có trong `term_keys`). Lựa chọn sai là áo khoác, áo cộc tay, không có nón lá (nón lá cũng dùng khi mưa, nước đôi; mục Lệch của `_topic.md`).
 
 #### option q1_coat
 correct: false
@@ -451,7 +468,7 @@ explanation_correct.en: Yes! Warm sunshine dries clothes fast.
 explanation_correct.vi: Đúng rồi! Nắng ấm làm quần áo mau khô.
 explanation_wrong.en: The answer is the sunny day. Sunshine dries clothes.
 explanation_wrong.vi: Đáp án là ngày nắng. Nắng làm quần áo mau khô.
-> DOK 2: áp điều đã học (ví dụ ba ô "Sunny": "wet clothes dry fast") vào việc nhà quen thuộc. Hai lựa chọn, hai ảnh trời khác hẳn nhau.
+> DOK 2: áp điều đã học vào việc nhà quen thuộc. Từ SK-070 lô 2 ví dụ ba ô "Sunny" ("wet clothes dry fast") không còn được đọc: bé suy từ câu chính ô "Sunny" (nắng, nóng) và ô "Rainy" (mưa làm mọi thứ ướt); gợi ý và giải thích dạy lại. Hai lựa chọn, hai ảnh trời khác hẳn nhau.
 
 #### option q4_rainy
 correct: false

@@ -101,6 +101,7 @@ feedback_false.vi: Gà mái mổ thức ăn bằng chiếc mỏ cứng.
 
 > Bốn ô theo việc: cầm (bàn tay, ngón tay), co (khuỷu tay, đầu gối), đi (chân, bàn chân), rồi nhiều bộ phận cùng làm việc khi đạp xe (sửa `body_is_one_part`).
 > Không dạy từ "khớp" · "joint" (để dành *Bộ xương và cơ bắp*). Không hỏi đếm ngón tay, ngón chân; ví dụ không khẳng định số ngón.
+> SK-070 lô 2 (26/11, nháp AI): mỗi ô có thêm `fact`; ô có `fact` thì app không đọc `examples`. Câu q1 (cầm thìa) dựa vào câu chính ô Hands ("hold things") và cảnh bữa ăn ở gợi ý; câu q3 (đứng trên bàn chân) dựa vào câu chính ô Legs and feet và việc bé tự biết; câu q4 (từ đầu tới ngón chân) dựa vào ba thẻ hình (tai, đầu gối, bàn chân) và cụm "head to toe" bé quen (`toe` là từ `extra`, không ở `term_keys`, nên trang Từ mới không có; tester lô 2 Nên sửa 1); câu q5 (DOK 2) vẫn dựa vào câu chính ô Elbows and knees. Ví dụ ô Working together (bàn tay, chân, mắt khi đạp xe) không chuyển: câu chính đã nói "many parts work together", câu q6 (DOK 2) áp sang cảnh chạy bắt bóng. Bảng hệ quả ở SK-070 mục "Content-editor lô 2".
 
 ### explore
 id: 99f19d76-4c04-4963-a28c-2962f7c0cd4c
@@ -116,6 +117,10 @@ label.vi: Bàn tay
 color: vang_hoe
 sentence.en: Hands and fingers hold things.
 sentence.vi: Bàn tay và ngón tay cầm nắm đồ vật.
+fact.en: Your thumb can touch your other fingertips.
+fact.vi: Ngón tay cái chạm được vào đầu các ngón tay khác.
+> [CẦN KIỂM] Ngón cái của người xoay đối diện được với các ngón khác, chạm được vào đầu từng ngón, nhờ vậy cầm nắm chắc. Nguồn (đã mở 26/11): Medical News Today, "Is the thumb a finger and what is its function?", https://www.medicalnewstoday.com/articles/is-a-thumb-a-finger ("Its unique position and proportional length allow the thumb to firmly contact the other fingers"); Visible Body, "Fingers and Thumbs", https://www.visiblebody.com/blog/a-digital-post-fingers-and-thumbs ("Then touch the tip of your thumb to the tip of each of your other fingers." · "the opposition of the thumb and digits"). Hai nguồn uy tín trung bình (nguồn y khoa chuẩn chặn máy); tester mở lại.
+> Việc bé tự thử được (chạm ngón cái vào từng đầu ngón). Không đếm ngón (ghi chú trên). Không trùng `fact` thẻ ngón tay (dấu vân tay) và câu ví dụ từ `finger` (cầm bút chì). VI dùng "ngón cái", "ngón tay", không "tay" đứng một mình.
 image.brief: Dùng lại hình `explore_think` ở bài `nao-bo-va-giac-quan/nao-dieu-khien-co-the`. Từ khoá tìm ảnh (EN): child hands jigsaw puzzle table top view
 image.alt.en: Hands doing a jigsaw puzzle
 image.alt.vi: Đôi tay đang ghép tranh
@@ -133,6 +138,10 @@ label.vi: Khuỷu tay và đầu gối
 color: cham
 sentence.en: Elbows and knees help you bend.
 sentence.vi: Khuỷu tay và đầu gối giúp em co cánh tay, co chân.
+fact.en: Your knees can only bend one way.
+fact.vi: Đầu gối chỉ co được về một phía.
+> [CẦN KIỂM] Đầu gối (như khuỷu tay) gập được về một phía, như bản lề cửa. Nguồn (đã mở 26/11): KidsHealth (Nemours), "Your Bones", https://kidshealth.org/en/kids/bones.html ("Hinge joints allow movement in one direction, as seen in the knees and elbows."); Cleveland Clinic, "Knee Joint", https://my.clevelandclinic.org/health/body/24777-knee-joint ("Hinge joints like your knee … open and close in one direction."). Gối còn xoay được chút ít; câu cho trẻ giữ ý chính.
+> Không dạy chữ "khớp", "bản lề" (chỉ ở nguồn). Nói đầu gối, không nói khuỷu tay, để câu q5 ("Which part bends when you brush your teeth?", DOK 2, đáp án khuỷu tay) không bị đẩy về phía nào. Việc bé tự thử được. Ước lượng giọng VI trang này dài nhất bài (nhãn và câu chính dài), nên câu VI giữ ngắn.
 image.brief: [hình vẽ] Đúng khuôn người nhìn nghiêng của `q1` ở bài `nao-bo-va-giac-quan/nao-dieu-khien-co-the`, vẽ lại tư thế đang bước lên bậc (một khuỷu tay và một đầu gối gập), tô hai vùng tròn vàng nghệ ở khuỷu tay và đầu gối; khuôn trơn như mặc áo và quần soóc nhạt; không vẽ nét mặt, không chữ, không mũi tên.
 image.alt.en: A child with the elbow and knee shaded
 image.alt.vi: Bạn nhỏ, khuỷu tay và đầu gối tô màu vàng
@@ -151,6 +160,10 @@ label.vi: Chân và bàn chân
 color: gi_dong
 sentence.en: Legs and feet help you walk and run.
 sentence.vi: Chân và bàn chân giúp em đi và chạy.
+fact.en: Your longest bone is in your leg.
+fact.vi: Khúc xương dài nhất của em nằm ở chân.
+> [CẦN KIỂM] Xương đùi là xương dài nhất cơ thể người. Nguồn (đã mở 26/11): Cleveland Clinic, "Femur", https://my.clevelandclinic.org/health/body/22503-femur ("The femur is the longest, strongest bone in your body."); US National Library of Medicine, MeSH "Femur", https://meshb.nlm.nih.gov/record/ui?ui=D005269 ("The longest and largest bone of the skeleton, it is situated between the hip and the knee.").
+> Không số (không "206 bones"), không chữ "femur". Luật 7: ảnh đôi chân đá bóng, không thấy xương.
 image.brief: Dùng lại hình `explore_move` ở bài `nao-bo-va-giac-quan/nao-dieu-khien-co-the`. Từ khoá tìm ảnh (EN): child legs kicking football grass
 image.alt.en: Legs kicking a ball
 image.alt.vi: Đôi chân đang đá bóng
@@ -167,6 +180,10 @@ label.vi: Cùng làm việc
 color: nau_dat
 sentence.en: Many parts work together to ride a bike.
 sentence.vi: Nhiều bộ phận cùng làm việc khi em đạp xe.
+fact.en: Keeping your balance uses many body parts.
+fact.vi: Muốn giữ thăng bằng, em cần nhiều bộ phận.
+> [CẦN KIỂM] Giữ thăng bằng cần tai trong, mắt, cơ và khớp cùng làm việc. Nguồn (đã mở 26/11): US National Institute on Deafness and Other Communication Disorders, "Balance Disorders", https://www.nidcd.nih.gov/health/balance-disorders ("Your sense of balance relies on a series of signals to your brain from several organs and structures in your body"); Cleveland Clinic, "Vestibular System", https://my.clevelandclinic.org/health/body/vestibular-system ("Your brain integrates this data with sensory information from your eyes, muscles and joints.").
+> Đổi 26/11 (chốt nguồn): bản trước "Even standing still uses lots of parts." · "Cả lúc đứng yên, em cũng dùng nhiều bộ phận." chỉ đỡ một phần (không nguồn nào nói "đứng yên"). Ý bất ngờ: giữ thăng bằng (lúc đạp xe) cần nhiều bộ phận, không chỉ chân. Gần ý `fact` ô Hear bài 4 ("Your ears help you keep your balance."): hai bài khác nhau, ý bổ sung nhau. Không nói "não điều khiển" (ranh giới *Não bộ và giác quan*). Không chữ "one part" của câu q6.
 image.brief: Dùng lại hình `tray_bike` ở bài `nao-bo-va-giac-quan/nao-dieu-khien-co-the`. Từ khoá tìm ảnh (EN): child riding bicycle helmet back view
 image.alt.en: A child riding a bike
 image.alt.vi: Bạn nhỏ đang đạp xe
@@ -323,7 +340,7 @@ explanation_correct.en: Yes! Your fingers hold the spoon tight.
 explanation_correct.vi: Đúng rồi! Các ngón tay giữ chặt chiếc thìa.
 explanation_wrong.en: The answer is the hand. Hands hold things.
 explanation_wrong.vi: Đáp án là bàn tay. Bàn tay cầm nắm đồ vật.
-> DOK 1: nhớ lại ví dụ ô Hands ("hands hold a spoon").
+> DOK 1: nhớ lại ví dụ ô Hands ("hands hold a spoon"; từ SK-070 lô 2 không còn được đọc: bé dựa vào câu chính "Hands and fingers hold things." và cảnh bữa trưa ở gợi ý).
 
 #### option q1_foot
 correct: false
@@ -390,7 +407,7 @@ explanation_correct.en: Yes! Your feet carry you all day.
 explanation_correct.vi: Đúng rồi! Bàn chân đưa em đi suốt cả ngày.
 explanation_wrong.en: The answer is the foot. You stand on it.
 explanation_wrong.vi: Đáp án là bàn chân. Em đứng trên bàn chân.
-> DOK 1: nhớ lại ví dụ ô Legs and feet ("you stand on your feet").
+> DOK 1: nhớ lại ví dụ ô Legs and feet ("you stand on your feet"; từ SK-070 lô 2 không còn được đọc: câu chính "Legs and feet help you walk and run." và việc bé tự biết).
 
 #### option q3_foot
 correct: true
@@ -438,7 +455,7 @@ explanation_correct.vi: Đúng rồi! Đầu gối nằm ở khoảng giữa ch�
 explanation_wrong.en: The order is ear, knee, then foot.
 explanation_wrong.vi: Thứ tự là tai, đầu gối, rồi bàn chân.
 > DOK 2: bé so chỗ ba bộ phận trên cơ thể rồi xếp từ trên xuống. Khi đứng thẳng, tai luôn ở trên đầu gối, đầu gối ở trên bàn chân: đúng một thứ tự. Gợi ý chỉ nhắc một đầu dải. Thẻ trong file không theo thứ tự đúng.
-> "Toe" bé đã gặp ở ví dụ ô Legs and feet và từ `toe`.
+> "Toe" bé đã gặp ở ví dụ ô Legs and feet và từ `toe` (từ SK-070 lô 2 ví dụ không còn được đọc; `toe` không ở `term_keys` nên trang Từ mới cũng không có). Bé xếp nhờ ba thẻ hình và gợi ý "Start with the part on your head."; thẻ bàn chân thấy rõ ngón chân.
 > [CẦN KIỂM] Khi đứng thẳng, tai ở trên đầu gối, đầu gối ở trên bàn chân.
 
 #### item q4_knee

@@ -54,7 +54,7 @@ explanation_correct.en: Yes! You wrap it around your neck.
 explanation_correct.vi: Đúng rồi! Em quàng khăn len quanh cổ.
 explanation_wrong.en: The answer is the scarf. It keeps you warm.
 explanation_wrong.vi: Đáp án là khăn len. Khăn len giữ ấm cho em.
-> Nón lá ở chủ đề này luôn là đồ che nắng; ở đây là lựa chọn sai cho "giữ ấm", không nước đôi (`_topic.md` mục Phần Chơi). Gợi ý nhắc ví dụ "a cold wind blows" của ô Winter bài 3, không trỏ tới câu chính ô.
+> Nón lá ở chủ đề này luôn là đồ che nắng; ở đây là lựa chọn sai cho "giữ ấm", không nước đôi (`_topic.md` mục Phần Chơi). Gợi ý nhắc ví dụ "a cold wind blows" của ô Winter bài 3, không trỏ tới câu chính ô. Từ SK-070 lô 2 ví dụ đó không còn được đọc; gió lạnh mùa đông là cảnh bé quen, gợi ý vẫn dùng được.
 
 #### option w1_hat
 correct: false
@@ -101,8 +101,9 @@ feedback_false.vi: Cỏ trong hình này đã khô rồi.
 ## Học
 
 > Bốn ô: mùa mưa (mưa to rồi tạnh, ở miền Nam), mây đen (mây kéo tới buổi chiều, báo sắp mưa), mùa khô (nắng nhiều, ít mưa), ruộng lúa (mưa làm ruộng xanh). Đúng bốn ô của `_topic.md`.
-> Ý "hai mùa" (sửa `four_seasons_everywhere`) ở ý chính một và ví dụ bắt buộc ô Rainy season ("in the south, like Ho Chi Minh City"). Không ô nào nói "miền Bắc" hay "bốn mùa".
+> Ý "hai mùa" (sửa `four_seasons_everywhere`) ở ý chính một và ví dụ bắt buộc ô Rainy season ("in the south, like Ho Chi Minh City"; từ SK-070 lô 2: "In the south" ở câu chính ô đó; "two seasons" chỉ ở ý chính một, để câu q6 giữ DOK 2). Không ô nào nói "miền Bắc" hay "bốn mùa".
 > Mưa ở bài này luôn là mưa rồi tạnh. Không nói ruộng khô hay ruộng gặt vào mùa khô (`_topic.md` mục Lệch). Mùa khô không phải thiên tai: đường khô, cây xanh, mình tưới cây.
+> SK-070 lô 2 (26/11, nháp AI): mỗi ô có thêm `fact`; ô có `fact` thì app không đọc `examples`. Ví dụ bắt buộc "in the south, like Ho Chi Minh City" là chỗ duy nhất ở Học nói nơi của bài; vì `fact` phải là ví dụ chung của thế giới (G5), ý "miền Nam" chuyển vào **câu chính** ô "Rainy season" ("Heavy rain falls, then it stops." → "In the south, heavy rain falls, then stops."), còn `fact` ô đó (từ 26/11, tester lô 2 Nên sửa 6) nói một điều bất ngờ về giọt mưa, không nói "hai mùa", để câu q6 giữ DOK 2. Gợi ý câu q6 EN đổi "Think of Ho Chi Minh City." → "Think of the south." (trỏ vào câu chính mới; gợi ý VI đã nói "miền Nam", giữ). Ba ý khác không chuyển: "bring a raincoat" (câu q1: tên "raincoat" có chữ "rain"), "puddles on the road" (câu q4, DOK 2: suy luận trước, sau từ câu chính "heavy rain falls, then stops"), "we water the plants" (câu q3 gợi ý, câu q5 DOK 2: hiểu biết đời thường, món bình tưới cây ở kệ Chơi). App không đọc câu ví dụ từ vựng (tester lô 2 Nên sửa 1). Ghép ý chính với ô Học tính lại (`KeyPointPictures.match`): kết quả không đổi (ý chính hai ghép ô "Rainy season", ý chính ba ghép ô "Dry season", ý chính một lấy ô "Dark clouds"); ý chính một nay chung hai từ (south, season) với ô "Rainy season" nhưng ô đó đã thuộc ý chính hai có điểm cao hơn. Bảng hệ quả ở SK-070 mục "Content-editor lô 2".
 
 ### explore
 id: a0f099e7-6e98-4cdc-903b-c5134b6714e1
@@ -116,8 +117,13 @@ complete_when: all_seen
 label.en: Rainy season
 label.vi: Mùa mưa
 color: cham
-sentence.en: Heavy rain falls, then it stops.
-sentence.vi: Mưa to trút xuống, rồi tạnh.
+sentence.en: In the south, heavy rain falls, then stops.
+sentence.vi: Ở miền Nam, mưa to trút xuống rồi tạnh.
+fact.en: Small raindrops are round, like tiny balls.
+fact.vi: Những giọt mưa nhỏ tròn như quả bóng tí hon.
+> [CẦN KIỂM] Giọt mưa nhỏ (dưới khoảng một mi-li-mét) gần như tròn; giọt to dẹt như cái bánh; không giọt nào có hình giọt nước mắt. Nguồn: NASA Global Precipitation Measurement, "Anatomy of a Raindrop", https://gpm.nasa.gov/science/anatomy-of-a-raindrop (đã mở 26/11: "Small raindrops, less than 1 millimeter in size … retain a roughly rounded shape"); Met Office, "Raindrops and radar", https://www.metoffice.gov.uk/research/weather/observations-research/raindrops-and-radar (đã mở 26/11: "tiny raindrops – those smaller than a millimetre across – are almost perfect spheres."). USGS trả lỗi 405; trang GPM "shape-of-a-raindrop" chỉ có video: không dùng.
+> Đổi 26/11 (tester lô 2 Nên sửa 6): bản trước "Many warm places have just two seasons." · "Nhiều nơi ấm áp chỉ có hai mùa." bác thẳng mệnh đề câu q6 ("Every place has four seasons.", DOK 2), ngược cách làm cố ý ở #5/3 (`winter_means_snow`) và #6/4 (`touch_only_hands`). Nay ý "hai mùa" chỉ ở ý chính một (Tổng kết); ở Học bé nghe "In the south" (câu chính) và gặp hai ô "Rainy season", "Dry season", rồi tự suy ra miền Nam không có bốn mùa ở q6. Câu mới là một điều bất ngờ về mưa, ví dụ chung của thế giới (G5). EN bảy từ, chữ in mười lăm. Luật 7: ảnh mưa to thấy vệt mưa, không thấy từng giọt tròn (giọt rơi nhanh trông thành vệt).
+> Câu chính đổi 26/11 (SK-070 lô 2): bản cũ "Heavy rain falls, then it stops." · "Mưa to trút xuống, rồi tạnh." không nói nơi; ý "miền Nam" trước chỉ ở ví dụ bắt buộc một. EN tám từ, chữ in câu chính cộng `fact` mười lăm từ. Ảnh mưa to trên phố chụp ở nước ngoài, câu không gọi tên thành phố nào, nên không trái ảnh. Cần hai clip mới cho câu chính.
 image.brief: [ảnh] Mưa to trên một con phố, thấy rõ vệt mưa rơi và mặt đường ướt; không thấy người, có thể có một chiếc xe đỗ bên lề; nước chỉ ướt mặt đường, không ngập, không cây đổ, không có tia chớp; cắt bỏ biển hiệu và biển số xe, không chữ. Ảnh ngang có khoảng trống để làm khung vuông (Học) và thẻ hai lựa chọn (câu q3). Hình gốc của cả chủ đề (bài 6 ghép lại). Từ khoá tìm ảnh (EN): heavy rain street; rain Ho Chi Minh City street; tropical rain street motorbikes
 image.alt.en: Heavy rain on a street
 image.alt.vi: Mưa to trên phố
@@ -137,6 +143,10 @@ label.vi: Mây đen
 color: nau_dat
 sentence.en: Dark clouds often come in the afternoon.
 sentence.vi: Chiều chiều, mây đen kéo tới.
+fact.en: Dark clouds look dark because they are thick.
+fact.vi: Mây đen nhìn tối vì đám mây rất dày.
+> [CẦN KIỂM] Mây dày, nhiều giọt nước thì ánh nắng khó xuyên qua, nhìn từ dưới lên thấy tối, xám. Nguồn (đã mở 26/11): NOAA, JetStream, "The Color of Clouds", https://www.noaa.gov/node/10326 ("As clouds thicken, sunlight passing through them will diminish or be blocked, giving the cloud a gray color."); Scientific American, "Why do clouds turn gray before it rains?", https://www.scientificamerican.com/article/why-do-clouds-turn-gray-b/ ("It is the thickness, or height of clouds, that makes them look gray.").
+> Không nói "sắp mưa" (ví dụ ba): câu q4 ("What comes after heavy rain?", DOK 2) bé tự suy thứ tự mây đen, mưa, vũng nước từ câu chính ("Dark clouds often come in the afternoon.") và việc bé quen (mây đen kéo tới rồi mưa); app không đọc câu ví dụ từ vựng, `dark_cloud` không ở `term_keys`. Khác `fact` ô "Cloudy" bài 1 (mây là giọt nước) và ô "Winter" bài 3 (sương mù). Hợp ảnh mây đen dày.
 image.brief: [ảnh] Mây đen dày kéo tới trên một dòng sông và một cây lớn ven bờ, trời tối lại nhưng chưa mưa (không thấy vệt mưa); không có tia chớp, không gió giật cây đổ, không người nhìn rõ mặt, không chữ. Hình gốc của cả chủ đề. Từ khoá tìm ảnh (EN): dark rain clouds; dark clouds over river
 image.alt.en: Dark clouds over the river
 image.alt.vi: Mây đen trên dòng sông
@@ -156,6 +166,10 @@ label.vi: Mùa khô
 color: vang_hoe
 sentence.en: The dry season is sunny, with little rain.
 sentence.vi: Mùa khô nắng nhiều, ít mưa.
+fact.en: Some frogs sleep underground until rain comes.
+fact.vi: Có loài ếch ngủ dưới đất cho tới khi mưa về.
+> [CẦN KIỂM] Một số loài ếch (ví dụ ếch giữ nước ở Úc) đào hang xuống đất, ngủ qua mùa khô, có mưa mới chui lên. Nguồn (đã mở 26/11): Animal Diversity Web, "Litoria platycephala", https://animaldiversity.org/accounts/Litoria_platycephala ("During hot, dry conditions, the water-holding frog buries itself in the sandy ground" · "only emerges from deep underground after it rains to breed."); Parks Australia (Uluru-Kata Tjuta), "Water-holding frogs", https://uluru.gov.au/discover/nature/animals/water-holding-frogs (ếch "bury themselves deep in the sand"; khi mưa ngấm xuống, chúng "emerge to breed").
+> Ví dụ chung của thế giới (G5), "some" vì chỉ vài loài. Luật 7: ảnh con đường khô, không thấy ếch. Không nói cây khô héo, đất nứt (mùa khô không phải thiên tai). Câu q5 ("Plants need watering in the dry season.", DOK 2) không bị lộ.
 image.brief: [ảnh] Một con đường đất đỏ khô ráo dưới hàng cây xanh, nắng xuyên qua tán, bóng cây đổ rõ trên mặt đường, không thấy trời; không đất nứt nẻ, không cây chết hay khô héo, không bụi mù, không người nhìn rõ mặt, không biển hiệu, biển số hay chữ; không thấy Mặt Trời chói trong khung. Hình gốc của cả chủ đề (bài 6 ghép lại). Từ khoá tìm ảnh (EN): sunny dry road; village road sunshine Vietnam; tree lined road sunny
 image.alt.en: A dry road in the sunshine
 image.alt.vi: Con đường khô dưới nắng
@@ -175,6 +189,11 @@ label.vi: Ruộng lúa
 color: gi_dong
 sentence.en: Rain makes the rice fields green.
 sentence.vi: Mưa làm ruộng lúa xanh tốt.
+fact.en: Unlike most crops, rice can grow in water.
+fact.vi: Không như phần lớn cây trồng, lúa mọc được trong nước.
+> [CẦN KIỂM] Lúa nước mọc được trên ruộng ngập nước, điều mà các cây lương thực chính khác không chịu được. Nguồn (đã mở 26/11): University of California, Riverside (Plant Biology), "Grains and rain", https://plantbiology.ucr.edu/news/2019/09/18/grains-rain ("Of the major food crops, only rice is currently able to survive flooding."); Purdue University, Janick, *Tropical Horticulture*, Reading 20, https://www.hort.purdue.edu/NEWCROP/hort_403/readings/Reading_20.pdf ("Most rice is grown in paddy fields of standing water").
+> Đổi 26/11 (chốt nguồn): "most plants" · "các loài cây" → "most crops" · "cây trồng" (nguồn so với cây lương thực, không phải mọi loài cây).
+> Hợp ảnh ruộng lúa xanh. Khác `fact` ô "Start" *Chuỗi thức ăn* bài ba (lúa cần nắng). Ví dụ (ếch, cá trong ruộng; cấy lúa) không câu nào cần.
 image.brief: Dùng lại hình `q2_rice` ở bài `khung-long/trai-dat-rat-lau-ve-truoc`. Từ khoá tìm ảnh (EN): green rice paddy field Vietnam wide view
 image.alt.en: A green rice field
 image.alt.vi: Ruộng lúa xanh
@@ -318,7 +337,7 @@ explanation_correct.en: Yes! A raincoat keeps you dry.
 explanation_correct.vi: Đúng rồi! Áo mưa giữ cho em khô ráo.
 explanation_wrong.en: The answer is the raincoat. It keeps rain off.
 explanation_wrong.vi: Đáp án là áo mưa. Áo mưa che mưa cho em.
-> DOK 1: nhớ lại ví dụ hai ô "Rainy season" ("bring a raincoat"). Lựa chọn sai: khăn len (đồ mùa đông, bài 3), bình tưới cây (đồ mùa khô, kệ Chơi hôm nay). Ba vật khác nhau rõ bằng dáng.
+> DOK 1: nhớ lại ví dụ hai ô "Rainy season" ("bring a raincoat"; từ SK-070 lô 2 không còn được đọc: tên "raincoat" · "áo mưa" có sẵn chữ "mưa", bé đã chọn áo mưa ở bài 1 câu q1). Lựa chọn sai: khăn len (đồ mùa đông, bài 3), bình tưới cây (đồ mùa khô, kệ Chơi hôm nay). Ba vật khác nhau rõ bằng dáng.
 
 #### option q1_scarf
 correct: false
@@ -367,7 +386,7 @@ explanation_wrong.en: This is false. The dry season has little rain.
 explanation_wrong.vi: Câu này sai. Mùa khô ít mưa.
 feedback_true.en: Lots of rain comes in the rainy season.
 feedback_true.vi: Mùa mưa mới có nhiều mưa.
-> DOK 1: nhớ lại ý chính ba, kèm quan sát ảnh đường khô (ví dụ hai ô "Dry season"). Ảnh là bằng chứng cho phía đúng. `explanation_correct` đứng một mình được (thẻ "Ý sai → Ý đúng").
+> DOK 1: nhớ lại câu chính ô "Dry season" (ít mưa), kèm quan sát ảnh đường khô (ví dụ hai ô "Dry season" không còn được đọc từ SK-070 lô 2; ảnh vẫn là bằng chứng). Ảnh là bằng chứng cho phía đúng. `explanation_correct` đứng một mình được (thẻ "Ý sai → Ý đúng").
 
 ### q3
 id: 60b520cd-2aa0-4e94-bb2f-1ae22e90c81c
@@ -385,7 +404,7 @@ explanation_correct.en: Yes! The road is dry in the sun.
 explanation_correct.vi: Đúng rồi! Con đường khô ráo dưới nắng.
 explanation_wrong.en: The answer is the sunny road. It is dry.
 explanation_wrong.vi: Đáp án là con đường nắng. Đường khô ráo.
-> Hai lựa chọn (`_topic.md` Khung Quiz): hai ảnh bé vừa xem ở ô Học, khác nhau rõ bằng mắt (đường nắng, trời xanh; mưa to, trời xám). Gợi ý trỏ tới ví dụ một ô "Dry season" (tưới cây), không trỏ tới câu chính ô.
+> Hai lựa chọn (`_topic.md` Khung Quiz): hai ảnh bé vừa xem ở ô Học, khác nhau rõ bằng mắt (đường nắng, trời xanh; mưa to, trời xám). Gợi ý trỏ tới ví dụ một ô "Dry season" (tưới cây), không trỏ tới câu chính ô. Từ SK-070 lô 2 ví dụ không còn được đọc; "tưới cây khi trời không mưa" là việc bé quen, món bình tưới cây ở kệ Chơi cũng gợi ý này (app không đọc câu ví dụ từ vựng).
 > `alt` của đáp án là `alt` riêng, không có chữ "dry" của câu hỏi (sửa 17/11 theo rà chữ g4, Quy ước hình số tám).
 
 #### option q3_rain
@@ -424,7 +443,7 @@ explanation_correct.vi: Đúng rồi! Nước mưa còn đọng lại trên đư
 explanation_wrong.en: The answer is the puddle. Rain leaves water behind.
 explanation_wrong.vi: Đáp án là vũng nước. Mưa tạnh, nước còn đọng lại.
 > Đổi 18/11 từ `order_sequence` ("Put the afternoon rain in order.") sang phương án `single_choice` đã ghi ở `_topic.md` (quyết định phiên chính 18/11): không tìm được ba ảnh mây đen, mưa, vũng nước cùng một cảnh hợp luật. Giữ DOK 2, giữ dòng `id:`.
-> DOK 2: bé suy từ hai ô Học (ô "Dark clouds": mây đen đến trước mưa; ô "Rainy season": mưa to rồi tạnh, ví dụ "puddles on the road") ra điều đến sau cơn mưa. Lựa chọn sai là mây đen: cũng gắn với cơn mưa nhưng đến trước, nên bé phải nghĩ về trước, sau chứ không chỉ nhận mặt ảnh.
+> DOK 2: bé suy từ hai ô Học (ô "Dark clouds": mây đen đến trước mưa; ô "Rainy season": mưa to rồi tạnh; ví dụ "puddles on the road" không còn được đọc từ SK-070 lô 2; vũng nước sau mưa là cảnh bé quen, gợi ý "the road when rain stops" dẫn bé) ra điều đến sau cơn mưa. Từ SK-070 lô 2 ví dụ "rain is coming soon" ô "Dark clouds" cũng không còn được đọc: câu chính ("mây đen kéo tới buổi chiều") cho bé ý mây đen đến trước mưa. App không đọc câu ví dụ từ vựng (`puddle`, `dark_cloud` không ở `term_keys`). Lựa chọn sai là mây đen: cũng gắn với cơn mưa nhưng đến trước, nên bé phải nghĩ về trước, sau chứ không chỉ nhận mặt ảnh.
 > Hai lựa chọn, khác nhau rõ bằng mắt (trời tối kéo mây trên sông; mặt nước đọng phản chiếu trời xanh). Không dùng ảnh mưa to làm lựa chọn (chính là chữ trong câu hỏi). `alt` của đáp án không có chữ "rain", "after" của câu hỏi.
 > `feedback` nói về lựa chọn mây đen (đến trước mưa), không gọi tên đáp án; `hint` trỏ tới một cảnh quen (mặt đường lúc mưa vừa tạnh), không trỏ tới thẻ hay ô Học, không bảo bé nhìn lên trời (SK-044, SK-047; Lỗi hay gặp số mười lăm).
 > Hai lựa chọn với hai lượt chạm: bé đoán vẫn qua ở lượt hai (như q3). Muốn khó hơn thì thêm lựa chọn thứ ba con đường nắng khô (`explore_dry_season`, cần mục chọn ảnh mới `q4.q4_dry`); chưa thêm để không phát sinh ảnh.
@@ -467,7 +486,7 @@ explanation_wrong.en: This is true. With little rain, plants need water.
 explanation_wrong.vi: Câu này đúng. Trời ít mưa thì cây cần được tưới.
 feedback_false.en: We water the plants in the dry season.
 feedback_false.vi: Mùa khô, mình tưới cây.
-> DOK 2: suy từ "ít mưa" (ý chính ba) ra "cây cần tưới", nối với ví dụ một ô "Dry season" và món bình tưới cây ở kệ Chơi. Hình là bình tưới cây (`_topic.md`), không có cây khô héo.
+> DOK 2: suy từ "ít mưa" (câu chính ô "Dry season") ra "cây cần tưới" (từ SK-070 lô 2 ví dụ một không còn được đọc, câu là suy luận thật), nối với món bình tưới cây ở kệ Chơi. Hình là bình tưới cây (`_topic.md`), không có cây khô héo.
 
 ### q6
 id: a54ca0e8-74af-4078-a8d9-fe58a36fe728
@@ -481,7 +500,7 @@ image.brief: Dùng lại hình `explore_seasons` ở bài `thoi-tiet-va-cac-mua/
 image.alt.en: Four pictures from one year
 image.alt.vi: Bốn hình trong một năm
 answer: false
-hint.en: Think of Ho Chi Minh City.
+hint.en: Think of the south.
 hint.vi: Em nghĩ tới miền Nam, như Thành phố Hồ Chí Minh nhé.
 explanation_correct.en: The south has rainy and dry seasons.
 explanation_correct.vi: Miền Nam có mùa mưa và mùa khô.
@@ -490,7 +509,7 @@ explanation_wrong.vi: Câu này sai. Miền Nam có hai mùa.
 feedback_true.en: In the south, it is warm all year.
 feedback_true.vi: Ở miền Nam, trời ấm quanh năm.
 > Câu misconception (`four_seasons_everywhere`), DOK 2: bé vừa học bốn mùa ở bài 2, 3 dễ nghĩ "nơi nào cũng thế" và chạm Đúng. Bé áp ý chính một hôm nay để bác câu nói. Câu chỉ kiểm một việc: mọi nơi có cùng bốn mùa không.
-> Hình là hình ghép bốn mùa của bài 2 (đúng `_topic.md`): đúng vật được nói tới, không tự làm bằng chứng cho phía nào. Gợi ý trỏ tới nơi bé vừa học, không nói thẳng "hai mùa".
+> Hình là hình ghép bốn mùa của bài 2 (đúng `_topic.md`): đúng vật được nói tới, không tự làm bằng chứng cho phía nào. Gợi ý trỏ tới nơi bé vừa học, không nói thẳng "hai mùa". Gợi ý EN đổi 26/11 (SK-070 lô 2): "Think of Ho Chi Minh City." → "Think of the south." (bốn từ; "the south, like Ho Chi Minh City" là chín từ, quá tám). Gợi ý VI giữ ("Em nghĩ tới miền Nam, như Thành phố Hồ Chí Minh nhé."): cùng ý miền Nam, thêm thành phố bé Việt Nam quen. Ví dụ "like Ho Chi Minh City" không còn được đọc; bé nghe "In the south" ở câu chính ô "Rainy season" và gặp hai ô "Rainy season", "Dry season" (cùng lời mời Chơi "Pick three things for the two seasons."), rồi tự bác câu "Every place…". Từ 26/11 (tester lô 2 Nên sửa 6) `fact` ô Rainy season không còn nói "two seasons", như cách làm ở #5/3, #6/4. Cần một clip EN mới (gợi ý).
 > `explanation_correct` là đúng câu `correction` ở `_topic.md`, đứng một mình được: "Every place has four seasons." → "The south has rainy and dry seasons.".
 > `feedback_true` không nhắc miền Bắc (bài 4 chỉ nói miền Nam); dùng ý "ấm quanh năm" của bài 6 ô South.
 > Brief dùng lại hình ghép không có dòng từ khoá (hình gốc là `[sơ đồ ghép ảnh]` toàn phần dùng lại); `validate` có thể cảnh báo `image_brief_keywords`, giữ lại có chủ ý.

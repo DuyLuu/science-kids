@@ -104,6 +104,7 @@ feedback_false.vi: Chiếc lá có màu xanh khi còn đang lớn.
 > Bốn ô: mùa thu (trời mát, trời xanh), mùa đông (lạnh, mặc áo ấm, không tuyết), lá bàng đỏ (dấu hiệu mùa đông nhìn thấy được), ngày ngắn (tối sớm). Đúng bốn ô của `_topic.md`.
 > Ô "Winter" mang ý sửa misconception: ví dụ một bắt buộc "Hanoi is cold, but has no snow". Ảnh ô này là phố Hà Nội mùa đông trong sương mù, không tuyết (cũng là hình câu q6).
 > Không "gió mùa đông bắc" (nói "gió lạnh"); Trung thu chỉ là dấu hiệu, không nói ngày trong lịch; không vì sao ngày ngắn; không nói cây rụng lá hay cây thường xanh (để dành *Cây quanh em*).
+> SK-070 lô 2 (26/11, nháp AI): mỗi ô có thêm `fact`; ô có `fact` thì app không đọc `examples`. Ý "có cây lá chuyển vàng" (ví dụ một ô "Autumn"; câu q2, ý chính một) nay ở `fact` ô "Autumn". Ví dụ bắt buộc "Hanoi is cold, but has no snow" (ô "Winter"; câu q6 `winter_means_snow`) **không chuyển vào `fact`**, để câu q6 (DOK 2) không thành nhớ lại (bài học lô 1 mục 6): câu chính tả mùa đông lạnh có sương mù, ảnh phố mùa đông không tuyết là bằng chứng, gợi ý q6 trỏ mặt đường, giải thích dạy lại. `fact` ô "Winter" nói sương mù (dấu hiệu câu q5). Ý "mặc áo khoác, quàng khăn" (ví dụ hai ô "Winter"; câu q5) có ở câu chính ô "Cold" bài 1 và ý chính hai. Gió lạnh (ví dụ ba) không còn được đọc. Bảng hệ quả ở SK-070 mục "Content-editor lô 2".
 
 ### explore
 id: 88f58cc5-fce5-4429-8daf-67a7dda8a36f
@@ -119,6 +120,10 @@ label.vi: Mùa thu
 color: vang_hoe
 sentence.en: Autumn days are cool, with blue skies.
 sentence.vi: Mùa thu trời mát, bầu trời xanh trong.
+fact.en: Some leaves turn yellow when their green fades.
+fact.vi: Có những chiếc lá ngả vàng khi màu xanh nhạt dần.
+> [CẦN KIỂM] Lá chuyển vàng vì chất màu xanh (diệp lục) mất dần, màu vàng có sẵn trong lá hiện ra. Nguồn (đã mở 26/11): SUNY College of Environmental Science and Forestry, "Why Leaves Change Color", https://www.esf.edu/ecenter/eis/leaves.php ("The chlorophyll breaks down, the green color disappears, and the yellow to orange colors become visible"); Harvard Forest, "Leaf process", https://harvardforest.fas.harvard.edu/leaf-process ("Chlorophylls break down to reveal remaining carotenoids."). Nguồn nói cây vùng ôn đới.
+> `fact` mang ý ví dụ một ("some leaves turn yellow"): câu q2 ("Some leaves turn yellow in autumn.", DOK 1) cần (ngoại lệ một luật 4), thêm chi tiết bất ngờ (màu xanh nhạt đi). Giữ chữ "some" như câu q2. Không chữ "diệp lục" (khái niệm mới). Luật 7: ảnh tán cây xanh dưới trời xanh, không thấy lá vàng (lá vàng ở câu w2, q2).
 image.brief: [ảnh] Tán cây xanh dưới bầu trời xanh trong, nhìn từ dưới lên, nắng nhẹ; không có lá đỏ rực kiểu ôn đới, không tuyết, không người nhìn rõ mặt, không biển hiệu, biển số hay chữ. Hình gốc của cả chủ đề. Từ khoá tìm ảnh (EN): blue sky trees; autumn trees Hanoi; tree lined street blue sky
 image.alt.en: Trees under a clear blue sky
 image.alt.vi: Hàng cây dưới bầu trời xanh trong
@@ -138,6 +143,10 @@ label.vi: Mùa đông
 color: cham
 sentence.en: Winter is cold. Mornings are often foggy.
 sentence.vi: Mùa đông trời lạnh. Sáng sớm thường có sương mù.
+fact.en: Fog is a cloud that touches the ground.
+fact.vi: Sương mù là mây sà xuống sát mặt đất.
+> [CẦN KIỂM] Sương mù là mây (những giọt nước nhỏ) nằm sát mặt đất. Nguồn (đã mở 26/11): NOAA NESDIS (K-12), "What's the difference between fog and clouds?", https://www.nesdis.noaa.gov/about/k-12-education/atmosphere/whats-the-difference-between-fog-and-clouds ("Fog is a kind of cloud that touches the ground."); Met Office, "Fog", https://weather.metoffice.gov.uk/learn-about/weather/types-of-weather/fog ("Fog is essentially a cloud at ground level").
+> Hợp ảnh phố trong sương mù. Nối với `fact` ô "Cloudy" bài 1 (mây là giọt nước). Không nói tuyết (câu q6 vẫn phải suy từ ảnh). Không trùng câu ví dụ từ `winter` ("Winter mornings can be cold and foggy.").
 image.brief: [ảnh] Một khoảng đường ở Hà Nội trong sương mù dày buổi sáng mùa đông, mặt đường ướt, cây mờ trong sương, đèn đường ở xa; không người, không tuyết, không băng, không cây phủ trắng; không biển hiệu, biển số xe, không chữ. Hình gốc của cả chủ đề. Từ khoá tìm ảnh (EN): fog in Hanoi; foggy winter street
 image.alt.en: A foggy winter street
 image.alt.vi: Phố mùa đông trong sương mù
@@ -147,7 +156,7 @@ examples.2.en: we wear coats and scarves
 examples.2.vi: mình mặc áo khoác, quàng khăn
 examples.3.en: a cold wind blows
 examples.3.vi: gió lạnh thổi
-> Ví dụ một bắt buộc (`_topic.md`), dạy sẵn ý đúng của `winter_means_snow` trước câu q6. Câu chính dạy trước dấu hiệu sương mù của câu q5.
+> Ví dụ một bắt buộc (`_topic.md`), dạy sẵn ý đúng của `winter_means_snow` trước câu q6. Câu chính dạy trước dấu hiệu sương mù của câu q5. Từ SK-070 lô 2 ví dụ không còn được đọc (xử lý ở dòng `>` đầu mục Học).
 > Sửa 18/11 theo ảnh mới (designer đổi ảnh phố Hà Nội 2008 sang ảnh sương mù Hà Nội, không người): câu chính nói điều bé thấy trong ảnh (sương mù); "we wear coats and scarves" chuyển xuống ví dụ hai, ý chính hai và kệ Chơi vẫn dạy mặc áo ấm.
 > Câu q6 có gợi ý "nhìn mặt đường": ảnh phải thấy mặt đường không tuyết (ảnh mới thấy mặt đường ướt).
 > [CẦN KIỂM] Hà Nội không có tuyết vào mùa đông; tuyết, băng giá chỉ thỉnh thoảng có ở núi cao phía Bắc (Sa Pa, Mẫu Sơn); sáng sớm mùa đông miền Bắc hay có sương mù.
@@ -158,6 +167,10 @@ label.vi: Lá bàng đỏ
 color: do_son
 sentence.en: Indian almond leaves turn red in winter.
 sentence.vi: Lá bàng chuyển đỏ vào mùa đông.
+fact.en: Cool, sunny days help leaves turn bright red.
+fact.vi: Ngày mát có nắng giúp lá chuyển đỏ rực.
+> [CẦN KIỂM] Thời tiết mát, nhiều nắng (đêm mát nhưng không đóng băng) làm lá đỏ rực nhất. Nguồn (đã mở 26/11): University of Wisconsin–Madison Extension, "Leaf color change in autumn", https://hort.extension.wisc.edu/articles/leaf-color-change-autumn/ ("Cool, sunny weather will result in the brightest foliage colors." · "leaves exposed to direct sunlight are the brightest red."); PBS NewsHour, "Why do leaves change color?", https://www.pbs.org/newshour/science/why-do-leaves-change-color (thời tiết lý tưởng là "a rather dry, cool, sunny autumn … cool but frostless nights"). **Đỡ một phần:** nguồn nói cây ôn đới (phong), không nói cây bàng; chuyên môn xem có áp cho lá bàng được không.
+> Đổi 26/11 (chốt nguồn): "Cold" → "Cool", "lạnh" → "mát" (nguồn nói mát, không đóng băng). Không nói lá rụng (ví dụ một; để dành *Cây quanh em*). Hợp ảnh lá bàng đỏ.
 image.brief: Dùng lại hình `almond_card` ở bài `sinh-vat-song-o-dau/dang-song-da-chet-chua-tung-song`. Từ khoá tìm ảnh (EN): Terminalia catappa red leaves
 image.alt.en: Red leaves on an Indian almond tree
 image.alt.vi: Lá bàng chuyển màu đỏ
@@ -176,6 +189,10 @@ label.vi: Ngày ngắn
 color: nau_dat
 sentence.en: Winter days are short. It gets dark early.
 sentence.vi: Mùa đông ngày ngắn. Trời tối sớm.
+fact.en: Hens lay fewer eggs on short days.
+fact.vi: Khi ngày ngắn, gà mái đẻ ít trứng hơn.
+> [CẦN KIỂM] Gà mái đẻ ít trứng hơn khi ngày ngắn (ít giờ sáng), vào mùa thu, mùa đông. Nguồn (đã mở 26/11): Virginia Cooperative Extension (Virginia Tech), https://www.pubs.ext.vt.edu/2902/2902-1097/2902-1097.html ("Hens require 14 hours of light exposure or day length to sustain egg production." · "Once day length drops below 12 hours, production will decrease"); Penn State Extension, "Artificial Lighting for Winter Egg Production", https://extension.psu.edu/artificial-lighting-for-winter-egg-production ("Without sufficient light, hens will decrease or stop egg production in the winter months.").
+> Không dạy vì sao ngày ngắn, không nói Mặt Trời lặn (câu D3). Luật 7: ảnh đèn đường lúc chiều tối, không thấy gà. Ví dụ một ("street lights come on early") không còn được đọc; gợi ý câu q3 vẫn là cảnh quen, ảnh ô này thấy đèn đường bật.
 image.brief: [ảnh] Một dãy phố ven kênh lúc chiều tối, đèn đường và đèn nhà đã bật sáng, trời còn xanh sẫm (chưa đen hẳn); cắt bỏ số trên thuyền; không người ở gần, không ai nhìn rõ mặt, không biển hiệu, biển số xe đọc được, không đồng hồ, không chữ. Hình gốc của cả chủ đề. Từ khoá tìm ảnh (EN): street lights dusk; street lamps blue hour
 image.alt.en: Street lights on in the evening
 image.alt.vi: Đèn đường sáng lúc chiều tối
@@ -372,7 +389,7 @@ explanation_wrong.en: This is true. Some autumn leaves turn yellow.
 explanation_wrong.vi: Câu này đúng. Mùa thu, có cây lá chuyển vàng.
 feedback_false.en: This leaf has turned from green to yellow.
 feedback_false.vi: Chiếc lá này đã chuyển từ xanh sang vàng.
-> DOK 1: nhớ lại ví dụ một ô "Autumn" (và ý chính một), kèm quan sát ảnh lá vàng. Câu nói "some", không "all" (cây thường xanh để dành *Cây quanh em*).
+> DOK 1: nhớ lại ví dụ một ô "Autumn" (từ SK-070 lô 2 là `fact` ô đó "Some leaves turn yellow when their green fades.") và ý chính một, kèm quan sát ảnh lá vàng. Câu nói "some", không "all" (cây thường xanh để dành *Cây quanh em*).
 
 ### q3
 id: a31176da-9b25-49c7-84db-9722ee081de2
@@ -393,7 +410,7 @@ explanation_wrong.en: This is false. Winter days are short.
 explanation_wrong.vi: Câu này sai. Ngày mùa đông ngắn.
 feedback_true.en: In winter, it gets dark before dinner.
 feedback_true.vi: Mùa đông, chưa tới bữa tối trời đã tối.
-> DOK 1: nhớ lại ô "Short days". Gợi ý trỏ tới ví dụ một của ô (đèn đường bật sớm), là bằng chứng, không trỏ tới câu chính ô. `explanation_correct` đứng một mình được (thẻ "Ý sai → Ý đúng").
+> DOK 1: nhớ lại ô "Short days". Gợi ý trỏ tới ví dụ một của ô (đèn đường bật sớm; từ SK-070 lô 2 ví dụ không còn được đọc, nhưng ảnh ô "Short days" thấy đèn đường đã bật), là bằng chứng, không trỏ tới câu chính ô. `explanation_correct` đứng một mình được (thẻ "Ý sai → Ý đúng").
 
 ### q4
 id: 39ccec28-a0b2-452d-837f-603f66a72332
@@ -454,7 +471,7 @@ explanation_correct.en: Yes! We wear warm coats in winter.
 explanation_correct.vi: Đúng rồi! Mùa đông mình mặc áo khoác ấm.
 explanation_wrong.en: The answer is winter. It is cold and foggy.
 explanation_wrong.vi: Đáp án là mùa đông. Trời lạnh và có sương mù.
-> DOK 2: nghe hai dấu hiệu (lá bàng đỏ, sương mù buổi sáng), nhận ra mùa, rồi chọn ảnh một dấu hiệu khác của cùng mùa (áo khoác ấm, ví dụ hai ô "Winter" và kệ Chơi). Mỗi lựa chọn là ảnh một dấu hiệu, `label` gọi tên mùa (`_topic.md` Khuôn chung). Dấu hiệu trên ảnh không trùng chữ trong `prompt`.
+> DOK 2: nghe hai dấu hiệu (lá bàng đỏ, sương mù buổi sáng), nhận ra mùa, rồi chọn ảnh một dấu hiệu khác của cùng mùa (áo khoác ấm: câu chính ô "Cold" bài 1, ý chính hai, kệ Chơi; từ SK-070 lô 2 ví dụ hai ô "Winter" không còn được đọc). Mỗi lựa chọn là ảnh một dấu hiệu, `label` gọi tên mùa (`_topic.md` Khuôn chung). Dấu hiệu trên ảnh không trùng chữ trong `prompt`.
 > Đổi 18/11: ảnh sương mù nay là ảnh ô Học "Winter" và câu q6 (cùng ảnh gốc), nên thẻ mùa đông đổi sang ảnh áo khoác `explore_cold` (như bài 2 q5) để bé không chọn theo trí nhớ hình vừa xem; `prompt` đổi "warm coats" thành "foggy mornings" để dấu hiệu trên ảnh không trùng chữ câu hỏi.
 > `feedback` nói dấu hiệu trên ảnh bé chọn, không nói tên đáp án (Lỗi hay gặp số mười tám).
 
@@ -507,7 +524,7 @@ explanation_wrong.en: This is false. Hanoi is cold, but has no snow.
 explanation_wrong.vi: Câu này sai. Hà Nội lạnh nhưng không có tuyết.
 feedback_true.en: Snow falls in far, very cold places.
 feedback_true.vi: Tuyết rơi ở những nơi rất lạnh và rất xa.
-> Câu misconception (`winter_means_snow`), bằng hình, DOK 2: bé còn nghĩ "mùa đông là có tuyết" (tranh, phim, thiệp) sẽ chạm Đúng. Bé áp điều đã học (ví dụ một ô "Winter") và nhìn ảnh phố mùa đông không tuyết. Câu chỉ kiểm một việc: mùa đông có nhất thiết có tuyết không.
+> Câu misconception (`winter_means_snow`), bằng hình, DOK 2: bé còn nghĩ "mùa đông là có tuyết" (tranh, phim, thiệp) sẽ chạm Đúng. Bé áp điều đã học và nhìn ảnh phố mùa đông không tuyết. Từ SK-070 lô 2 ví dụ một ô "Winter" ("Hanoi is cold, but has no snow") không còn được đọc và cố ý không đưa vào `fact`: ở Học bé nghe mùa đông lạnh, có sương mù (không nói tuyết) và thấy phố không tuyết; câu này là suy luận từ ảnh, gợi ý trỏ mặt đường, giải thích dạy lại. Câu chỉ kiểm một việc: mùa đông có nhất thiết có tuyết không.
 > Hình là phố Hà Nội một sáng mùa đông trong sương mù, mặt đường ướt, không tuyết (ảnh đổi 18/11, không còn người): là bằng chứng nhìn thấy, không đẩy bé về phía misconception. Gợi ý trỏ tới mặt đường trong ảnh.
 > `explanation_correct` là đúng câu `correction` ở `_topic.md`, đứng một mình được: "Winter always brings snow." → "Hanoi winters are cold, without snow.".
 > `feedback_true` nối với Bắc Cực của *Những nơi sống trên Trái Đất* bài một (nơi rất lạnh, rất xa), không nói Sa Pa để khỏi rối bé.

@@ -104,6 +104,7 @@ image.alt.vi: Con trâu
 
 > Bốn ô, từ cụ thể tới trừu tượng: điều con vật cần (con trâu uống nước), xếp nhóm theo đặc điểm (gà có lông vũ, cá có vây), nhóm động vật có vú (mèo, trâu, con người), rồi con người là động vật.
 > Ô Mammals và ô People mang ý sửa `humans_not_animals`: câu chính ô Mammals đặt con người cạnh mèo và trâu; câu chính ô People nói thẳng "chúng mình cũng là động vật".
+> SK-070 lô 2 (26/11, nháp AI): mỗi ô có thêm `fact`; ô có `fact` thì app không đọc `examples`. Không câu nào chỉ dựa vào ví dụ: q1 dựa vào câu chính ô Needs; q2 vào câu chính ô Needs và ô People (ví dụ "we eat and drink every day" không còn được đọc; gợi ý "do you eat and drink?" là việc bé tự biết); q3 vào ảnh bàn tay vuốt lông mèo và chữ "hair or fur" trong câu hỏi; q4, q5 (bú sữa) vào dấu hiệu "bú sữa" bé đã học ở *Gọi tên và nhóm động vật* bài hai, gợi ý q4 và câu w1; q6 vào câu chính ô People. `fact` không nói chuyện bú sữa, để câu q5 (DOK 2) không thành nhớ lại. Bảng hệ quả ở SK-070 mục "Content-editor lô 2".
 
 ### explore
 id: 4a9f8826-7499-4a21-8b2f-8b9d908a8479
@@ -119,6 +120,10 @@ label.vi: Cần để sống
 color: nau_dat
 sentence.en: Animals need food, water and air.
 sentence.vi: Con vật cần thức ăn, nước và không khí.
+fact.en: Frogs can drink water through their skin.
+fact.vi: Loài ếch uống nước được qua lớp da của mình.
+> [CẦN KIỂM] Ếch không uống nước bằng miệng như mình, mà thấm nước qua da (nhất là vùng da bụng). Nguồn (đã mở 26/11): PBS Nature, "Frog Fact Sheet", https://www.pbs.org/wnet/nature/blog/frog-fact-sheet ("Their skin absorbs water so they don't need to drink water."); Smithsonian's National Zoo, "How to Care for Frogs", https://nationalzoo.si.edu/animals/news/how-care-frogs ("an area on their belly that allows them to absorb water … through their semi-permeable skin"). Nguồn nói "absorb"; "drink" là cách nói cho trẻ.
+> Ví dụ chung của thế giới (G5). Luật 7: ảnh con trâu uống nước bên suối, không thấy ếch. Ếch là món bẫy "không có lông" ở kệ Chơi: `fact` không trái (nói về da trơn thấm nước).
 image.brief: Dùng lại hình `w1_buffalo` ở bài `khung-long/trai-dat-rat-lau-ve-truoc`. Từ khoá tìm ảnh (EN): water buffalo drinking stream horns
 image.alt.en: A water buffalo
 image.alt.vi: Con trâu
@@ -136,6 +141,10 @@ label.vi: Xếp nhóm
 color: cham
 sentence.en: Animals with the same features form groups.
 sentence.vi: Con vật có đặc điểm giống nhau thì xếp chung một nhóm.
+fact.en: Only birds have feathers today.
+fact.vi: Ngày nay, chỉ loài chim có lông vũ.
+> [CẦN KIỂM] Lông vũ chỉ có ở chim (trong các con vật còn sống ngày nay; một số khủng long xưa cũng có). Nguồn (đã mở 26/11): Missouri Department of Conservation, "Bird Feathers", https://mdc.mo.gov/blogs/discover-nature-notes/bird-feathers ("Only birds have feathers, and every bird has them."); Forest Preserve District of Will County, "Nature curiosity: Why do birds have feathers and not fur or scales?", https://www.reconnectwithnature.org/headlines/news/nature-curiosity-why-birds-have-feathers ("All birds have them, but only birds have them.").
+> Một đặc điểm cho một nhóm, đúng ý của ô. "Today" để không trái với khủng long có lông (Discoverer). Hợp ảnh gà mẹ và gà con (thấy lông vũ). Không trùng câu ví dụ từ `feature` ("Soft fur is a feature of a rabbit.").
 image.brief: Dùng lại hình `explore_animals` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): hen with chicks pecking yard
 image.alt.en: A hen and chicks looking for food
 image.alt.vi: Gà mẹ và gà con tìm thức ăn
@@ -153,6 +162,10 @@ label.vi: Động vật có vú
 color: vang_hoe
 sentence.en: Cats, buffaloes and people are mammals.
 sentence.vi: Mèo, trâu và con người đều là động vật có vú.
+fact.en: Buffaloes have hair, but only a little.
+fact.vi: Con trâu có lông, nhưng chỉ lưa thưa thôi.
+> [CẦN KIỂM] Trâu nước có lông rất thưa (nên hay đầm bùn cho khỏi nắng, côn trùng). Nguồn (đã mở 26/11): Animal Diversity Web, "Bubalus bubalis", https://animaldiversity.org/accounts/Bubalus_bubalis/ ("Water buffalo have sparse hair that is long and ashy gray to black."); National Geographic, "Water buffalo", https://www.nationalgeographic.com/animals/mammals/w/water-buffalo/ ("…formidable mammals with sparse gray-black coats."; trang nói trâu rừng).
+> Ý bất ngờ: con trâu trông như không có lông vẫn là động vật có lông (dấu hiệu động vật có vú). Khớp kệ Chơi (trâu ở nhóm "Farm animal", có lông). Không nói bú sữa (câu q5, DOK 2). Không trùng `fact` thẻ tóc (tóc dài ra mỗi ngày). Luật 7: ảnh bàn tay vuốt mèo, không thấy trâu.
 image.brief: [ảnh] Bàn tay người (ưu tiên tay trẻ em) vuốt nhẹ lưng một con mèo đang nằm, chụp gần, chỉ thấy bàn tay, cổ tay và con mèo, rõ bộ lông; không thấy mặt người, không vòng cổ có chữ, không có chữ. Ảnh ngang có khoảng trống quanh con mèo (dùng ở ô Học và thẻ từ 2:1). Từ khoá tìm ảnh (EN): hand stroking cat; child hand petting cat
 image.alt.en: A hand stroking a cat
 image.alt.vi: Bàn tay vuốt lưng con mèo
@@ -171,6 +184,10 @@ label.vi: Con người
 color: gi_dong
 sentence.en: We are animals, just like cats.
 sentence.vi: Chúng mình cũng là động vật, như con mèo.
+fact.en: Bats and whales are mammals, like you!
+fact.vi: Con dơi và cá voi cũng là động vật có vú, giống em!
+> [CẦN KIỂM] Dơi và cá voi đều là động vật có vú. Nguồn (đã mở 26/11): National Park Service, "How Bats Fly", https://www.nps.gov/subjects/bats/how-bats-fly.htm ("Bats are the only mammals capable of true flight."); NOAA, "Marine Mammals", https://www.noaa.gov/resource-collections/marine-mammals ("cetaceans (whales, dolphins, and porpoises)" là một nhóm thú biển).
+> Ý bất ngờ: một con biết bay, một con sống dưới biển, cùng nhóm với em. Không chép chữ câu q6 ("different groups"); câu chính đã nói "We are animals". Dơi bé đã gặp ở *Gọi tên và nhóm động vật* (bài hai, bài năm). Luật 7: ảnh bạn nhỏ nhìn từ sau, không thấy dơi, cá voi.
 image.brief: [ảnh] Một bạn nhỏ nhìn từ phía sau, thấy rõ đầu, tóc, vai và áo; không thấy mặt; nền thiên nhiên đơn giản; không chữ, không logo. Ảnh ngang, người ở giữa (dùng ở ô Học 1:1, món Chơi vuông và ô tròn, hình câu q2 khung 4:3, thẻ từ 2:1). Từ khoá tìm ảnh (EN): child seen from behind; boy back view hair
 image.alt.en: A child seen from behind
 image.alt.vi: Một bạn nhỏ nhìn từ phía sau
@@ -365,7 +382,7 @@ explanation_wrong.en: This is true. People need food, water and air.
 explanation_wrong.vi: Câu này đúng. Con người cần thức ăn, nước và không khí.
 feedback_false.en: You breathe air all day long.
 feedback_false.vi: Cả ngày em đều thở không khí.
-> DOK 1: nhớ lại ví dụ ô People ("we eat and drink every day") và câu chính ô Needs. Hình là bạn nhỏ bé vừa xem ở ô People.
+> DOK 1: nhớ lại ví dụ ô People ("we eat and drink every day"; từ SK-070 lô 2 không còn được đọc) và câu chính ô Needs, ô People ("We are animals"). Hình là bạn nhỏ bé vừa xem ở ô People.
 
 ### q3
 id: 3997e9f8-2369-476b-a19c-784de1ab8f20
@@ -383,7 +400,7 @@ explanation_correct.en: Yes! A rabbit is a mammal, like you.
 explanation_correct.vi: Đúng rồi! Con thỏ là động vật có vú, giống em.
 explanation_wrong.en: The answer is the rabbit. It has soft fur.
 explanation_wrong.vi: Đáp án là con thỏ. Thỏ có bộ lông mềm.
-> DOK 1: nhớ lại ví dụ ô Mammals ("a cat has soft fur", "you have hair on your head") và nhìn hình. Không đặt con chim (tiếng Việt gọi lông gà cũng là "lông").
+> DOK 1: nhớ lại ví dụ ô Mammals ("a cat has soft fur", "you have hair on your head"; từ SK-070 lô 2 không còn được đọc: ảnh ô Mammals thấy bàn tay vuốt lông mèo, `fact` ô đó nói trâu cũng có lông) và nhìn hình. Không đặt con chim (tiếng Việt gọi lông gà cũng là "lông").
 
 #### option q3_goldfish
 correct: false

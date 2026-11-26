@@ -61,7 +61,7 @@ statement.en: You touch and feel only with your hands.
 statement.vi: Em chỉ sờ và cảm nhận được bằng bàn tay.
 correction.en: Skin all over your body can feel.
 correction.vi: Da khắp cơ thể em đều cảm nhận được.
-note: Misconception Oak lesson 4 body-parts-for-our-senses (Oak lesson 6 nhắc lại ý này; ở app chỉ gắn key một lần, ở bài 4). Dạy ở bài 4: ý chính 3, ô Touch (ảnh bàn chân trần trên cỏ; ví dụ bàn chân, má), câu q6 gắn key ("Only your hands can feel things.", Sai). Bài 6 câu q5 ôn lại (bàn chân cảm nhận cỏ ướt, Đúng, không gắn key). Nháp AI 17/11/2026.
+note: Misconception Oak lesson 4 body-parts-for-our-senses (Oak lesson 6 nhắc lại ý này; ở app chỉ gắn key một lần, ở bài 4). Dạy ở bài 4: ý chính 3, ô Touch (ảnh bàn chân trần trên cỏ; ví dụ bàn chân, má, từ SK-070 lô 2 không còn được đọc: bé dựa vào ảnh và câu chính "You feel things with your skin."), câu q6 gắn key ("Only your hands can feel things.", Sai). Bài 6 câu q5 ôn lại (bàn chân cảm nhận cỏ ướt, Đúng, không gắn key). Nháp AI 17/11/2026.
 
 ### senses_not_for_safety
 id: afb41831-9fef-454b-96ca-70575ca15627
@@ -77,7 +77,7 @@ statement.en: You can use only one sense at a time.
 statement.vi: Mỗi lúc em chỉ dùng được một giác quan.
 correction.en: You use many senses at once, like eating.
 correction.vi: Em dùng nhiều giác quan cùng lúc, như khi ăn.
-note: Ý thứ hai trong misconception Oak lesson 6 more-about-taste-and-touch (ý thứ nhất "chỉ sờ bằng bàn tay" đã là touch_only_hands ở bài 4). Không dùng ví dụ của Oak (cánh tay chạm kim loại lạnh, chỉ một giác quan). Dạy ở bài 6: ý chính 3, ô Many senses (ăn xoài: nhìn, ngửi, nếm, sờ), câu q6 gắn key ("You use one sense at a time.", Sai, hình bát phở). Không nói mũi giúp nếm (taste_only_tongue thuộc Discoverer Não bộ và giác quan). Nháp AI 17/11/2026.
+note: Ý thứ hai trong misconception Oak lesson 6 more-about-taste-and-touch (ý thứ nhất "chỉ sờ bằng bàn tay" đã là touch_only_hands ở bài 4). Không dùng ví dụ của Oak (cánh tay chạm kim loại lạnh, chỉ một giác quan). Dạy ở bài 6: ý chính 3, ô Many senses (ăn xoài: nhìn, ngửi, nếm, sờ; từ SK-070 lô 2 bốn việc này ở `fact` "You see, smell, taste and feel it.", ví dụ không còn được đọc), câu q6 gắn key ("You use one sense at a time.", Sai, hình bát phở). Không nói mũi giúp nếm (taste_only_tongue thuộc Discoverer Não bộ và giác quan). Nháp AI 17/11/2026.
 
 ## Ghi chú
 

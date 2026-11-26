@@ -123,6 +123,7 @@ feedback_true.vi: Nhện có tám chân, châu chấu có sáu.
 
 > Bốn ô: cần thức ăn, gặm cỏ, săn mồi, được người cho ăn. Ô "Hunt" nói cả giác quan (cú lắng nghe tiếng chuột; ví dụ ba: mắt, tai, mũi).
 > Tên ô là chữ dễ; câu của ô có từ mới (graze, hunt, feed) ngay cạnh hình.
+> SK-070 lô 2 (26/11, nháp AI): mỗi ô có thêm `fact` ("Bé có biết?"); ô có `fact` thì app không đọc `examples` nữa. Ý "con vật cần thức ăn để lớn" (ý chính một, trước ở ví dụ một ô "Need food") nay ở `fact` ô đó, kèm ý "chim sẻ non ăn côn trùng" giúp câu q4 bài hai (từ chốt nguồn 26/11 câu nói "insects", không nói "caterpillars"). Ví dụ ba ô "Hunt" (mắt, tai, mũi) không chuyển: câu chính đã có "lắng nghe", `fact` nói thêm về tai cú. Câu q4 (cò kiếm ăn giống cú, DOK 2) và câu q5 (gà vừa tự bới giun vừa được cho thóc, DOK 2) không dựa vào ví dụ nữa: q4 bé suy từ `fact` "Crocodiles and egrets like to eat fish." của *Gọi tên và nhóm động vật* bài sáu; q5 bé thấy bàn tay rải thóc cho gà trong ảnh ô "Fed by people". Bảng hệ quả ở SK-070 mục "Content-editor lô 2".
 
 ### explore
 id: 87f7163a-475e-466e-9645-b0708b99e5fb
@@ -138,6 +139,10 @@ label.vi: Cần thức ăn
 color: nau_dat
 sentence.en: All animals need food to live.
 sentence.vi: Con vật nào cũng cần thức ăn để sống.
+fact.en: Baby sparrows eat insects to grow.
+fact.vi: Chim sẻ non ăn côn trùng để lớn lên.
+> [CẦN KIỂM] Sẻ cây lớn ăn hạt là chính, nhưng chim non được mớm toàn côn trùng, nhện trong hai tuần đầu. Nguồn (đã mở 26/11): Woodland Trust, "Tree sparrow", https://www.woodlandtrust.org.uk/trees-woods-and-wildlife/animals/birds/tree-sparrow/ ("The young are fed on a diet made up entirely of insects and spiders for their first two weeks."); Game & Wildlife Conservation Trust, "Tree sparrow", https://gwct.org.uk/farming/big-farmland-bird-count/farmland-birds-to-count/tree-sparrow/ (chicks "are entirely dependent upon insects and spiders for the first two weeks of life.").
+> Đổi 26/11 (chốt nguồn): bản trước "Baby sparrows eat caterpillars to grow." · "Chim sẻ non ăn sâu để lớn lên."; hai nguồn nói côn trùng và nhện, không nói riêng sâu bướm. `fact` mang ý "lớn lên" của ý chính một (trước chỉ ở ví dụ một; ngoại lệ hai luật 4, nói cụ thể bằng một con vật). Câu q4 bài hai (lá cải, sâu, chim sẻ) vẫn xếp được: bé biết chim sẻ ăn côn trùng (ở đây) và sâu ăn lá cải (câu chính bài hai). Luật 7: ảnh chim sẻ lớn mổ thóc, không thấy chim non.
 image.brief: [ảnh] Một con chim sẻ đứng trên mặt đất hoặc sân gạch, cúi mổ hạt thóc rơi vãi, nhìn ngang, thấy cả con; ảnh ngang, nền đơn giản; không có người, không có chữ. Từ khoá tìm ảnh (EN): tree sparrow pecking rice grains ground
 image.alt.en: A sparrow pecking at rice
 image.alt.vi: Chim sẻ mổ thóc
@@ -155,6 +160,10 @@ label.vi: Gặm cỏ
 color: gi_dong
 sentence.en: A buffalo grazes on grass in the field.
 sentence.vi: Trâu gặm cỏ ngoài đồng.
+fact.en: A buffalo has no top front teeth.
+fact.vi: Con trâu không có răng cửa ở hàm trên.
+> [CẦN KIỂM] Trâu, bò (họ Trâu bò) không có răng cửa hàm trên, chỉ có một lớp đệm cứng. Nguồn (đã mở 26/11): Animal Diversity Web, "Bovidae", https://animaldiversity.org/accounts/Bovidae/ ("Their upper incisors are absent…" · "Instead of upper incisors, bovids have an area of tough, thickened tissue known as the dental pad"); Mississippi State University Extension, P2779 "Estimating Cattle Age Using Dentition", https://extension.msstate.edu/sites/default/files/publications/P2779_web.pdf ("The front of the upper jaw is a hard dental pad without teeth"; trang nói bò nhà, ADW nói cả họ gồm trâu).
+> Luật 7: ảnh trâu cúi gặm cỏ, không thấy răng; câu không trái ảnh. Không trái giải thích câu q1 ("big, flat teeth": răng hàm).
 image.brief: Dùng lại hình `explore_plants` ở bài `goi-ten-va-nhom-dong-vat/con-vat-an-gi`. Từ khoá tìm ảnh (EN): water buffalo grazing grass field
 image.alt.en: A buffalo eating grass
 image.alt.vi: Con trâu gặm cỏ
@@ -172,6 +181,10 @@ label.vi: Săn mồi
 color: vang_hoe
 sentence.en: An owl hunts. It listens for mice.
 sentence.vi: Cú săn mồi. Cú lắng nghe tiếng chuột.
+fact.en: Its face helps it hear tiny sounds.
+fact.vi: Khuôn mặt giúp cú nghe được những tiếng rất nhỏ.
+> [CẦN KIỂM] Lông quanh mặt cú tạo thành một cái đĩa hứng và dồn tiếng vào tai, nên cú nghe được tiếng rất nhỏ. Nguồn (đã mở 26/11): Barn Owl Trust, "Barn owl hearing", https://www.barnowltrust.org.uk/barn-owl-facts/barn-owl-hearing/ ("The feathers on the edge of a Barn Owl's heart shaped face create a disc, which works to trap and focus sound" · "so the owl can listen out for tiny sounds"); Audubon, "10 Fun Facts About the American Barn Owl", https://www.audubon.org/magazine/10-fun-facts-about-american-barn-owl ("It functions as the owl's satellite dish, funneling sound towards the ears."). **Đỡ một phần** nếu ảnh chọn là cú mèo (hai nguồn nói cú lợn).
+> Đổi 26/11 (chốt nguồn): bỏ chữ "round" · "tròn" (nguồn tả mặt cú lợn hình trái tim). Không cảnh bắt mồi. Không trùng `fact` thẻ cú (quay đầu ra sau). Tiếp câu chính "listens for mice".
 image.brief: [ảnh] Một con cú (cú lợn hoặc cú mèo) đậu trên một cành cây ngang hoặc cọc tre, mắt mở to, nhìn thẳng; ảnh ngang, chụp hơi xa để cả con cú và một đoạn cành nằm gọn giữa khung, thấy từ đầu tới chân; nền lá mờ; không có con mồi, không có máu, không có lồng, không có găng tay hay người, không có chữ. Từ khoá tìm ảnh (EN): owl perched branch wild
 image.alt.en: An owl on a branch
 image.alt.vi: Con cú đậu trên cành
@@ -190,6 +203,11 @@ label.vi: Được người cho ăn
 color: cham
 sentence.en: People feed farm animals and pets.
 sentence.vi: Người cho vật nuôi và thú cưng ăn.
+fact.en: Silkworms need people to look after them.
+fact.vi: Con tằm cần con người chăm sóc.
+> [CẦN KIỂM] Tằm dâu (*Bombyx mori*) là côn trùng được thuần hoá hoàn toàn, không còn tự sống được ngoài tự nhiên. Nguồn (đã mở 26/11): Saint Louis Zoo, "Silkworm", https://stlzoo.org/animals/invertebrates/silkworm ("They have been so genetically altered by humans that they can no longer survive independently in nature."); NIH PubMed Central, KAIKObase (Nucleic Acids Research 2009), https://pmc.ncbi.nlm.nih.gov/articles/PMC2770533 ("As the only truly domesticated insect, it is completely dependent on humans for survival and reproduction.").
+> Đổi 26/11 (chốt nguồn): bản trước "Silkworms need people to bring them leaves." · "Con tằm cần người mang lá tới cho ăn."; ý "mang lá" là suy ra, câu mới sát hai nguồn.
+> Luật 7: ảnh bàn tay rải thóc cho gà, không thấy tằm. Ý "gà ăn thóc mình rải cho" (ví dụ một, câu q5) bé thấy ngay trong ảnh, nên không chuyển vào `fact`.
 image.brief: [ảnh] Một bàn tay người rải thóc cho đàn gà trong sân đất, chỉ thấy bàn tay và cổ tay ở mép khung, đàn gà đang mổ thóc; ảnh ngang; không thấy mặt người, không có chữ, không có bao bì có nhãn. Từ khoá tìm ảnh (EN): hand feeding chickens grain yard
 image.alt.en: A hand feeding rice to hens
 image.alt.vi: Bàn tay rải thóc cho gà
@@ -451,6 +469,7 @@ explanation_correct.vi: Đúng rồi! Cò săn cá và ếch nhái.
 explanation_wrong.en: The answer is the egret. It hunts, too.
 explanation_wrong.vi: Đáp án là con cò. Cò cũng săn mồi.
 > DOK 2: so sánh cách kiếm ăn của hai con vật khác nhau (cú và cò không giống nhau về hình dáng). Ba lựa chọn là ba cách kiếm ăn của bài: thỏ gặm cỏ, cò săn mồi, chó được cho ăn. Cả ba ảnh bé đã gặp (thỏ ở Khởi động, cò và chó ở phần Chơi).
+> SK-070 lô 2: ví dụ hai ô "Hunt" ("an egret looks for fish") không còn được đọc. Bé suy "cò tự bắt cá" từ `fact` "Crocodiles and egrets like to eat fish." (*Gọi tên và nhóm động vật* bài sáu) và "Egrets can walk in water and fly." (*Sinh vật sống ở đâu?* bài hai); câu vẫn là DOK 2. Không đưa ý cò vào `fact` bài này.
 > Hình câu hỏi là con cú của câu hỏi, không phải đáp án.
 
 #### option q4_rabbit
@@ -500,7 +519,7 @@ explanation_wrong.en: This is true. A hen does both.
 explanation_wrong.vi: Câu này đúng. Gà vừa tự kiếm ăn, vừa được cho ăn.
 feedback_false.en: A hen scratches the ground for worms.
 feedback_false.vi: Gà bới đất tìm giun.
-> DOK 2: ghép hai cách kiếm ăn ở một con vật quen. Hai câu EN bốn và năm từ, cả màn chín từ. Bé đã nghe "gà ăn thóc mình rải cho" (ví dụ một của ô "Fed by people") và "gà ăn thóc và giun" (chủ đề số một, bài sáu).
+> DOK 2: ghép hai cách kiếm ăn ở một con vật quen. Hai câu EN bốn và năm từ, cả màn chín từ. Bé thấy bàn tay rải thóc cho gà ở ảnh ô "Fed by people" (từ SK-070 lô 2 ví dụ một "hens eat the rice we give" không còn được đọc); ý gà tự bới giun là hiểu biết đời thường của bé, gợi ý và giải thích dạy lại.
 > [CẦN KIỂM] Gà nhà vừa được cho thóc, vừa tự bới giun, sâu (biên tập nhớ).
 
 ### q6

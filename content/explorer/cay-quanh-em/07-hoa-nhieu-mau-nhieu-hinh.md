@@ -120,7 +120,7 @@ explanation_wrong.en: This is true. Lotus flowers bloom in summer.
 explanation_wrong.vi: Câu này đúng. Sen nở vào mùa hè.
 feedback_false.en: Pink lotus flowers open on hot days.
 feedback_false.vi: Hoa sen hồng nở vào những ngày nóng.
-> Mốc ôn khoảng một tháng (`_topic.md` mục Khởi động). Ở bài nguồn hoa sen là món nhóm Hoa của kệ Chơi, không là câu hỏi; câu này mới.
+> Mốc ôn khoảng một tháng (`_topic.md` mục Khởi động). Ở bài nguồn hoa sen là món nhóm Hoa của kệ Chơi, không là câu hỏi; câu này mới. SK-070 lô 2 (26/11): ý "sen nở mùa hè" trước chỉ ở ví dụ ba ô Summer bài nguồn; nay ở `fact` ô đó ("Lotus flowers open in summer, too.", chốt nguồn 26/11).
 > [CẦN KIỂM] Hoa sen nở vào mùa hè (đã ghi ở *Thời tiết và các mùa* mục Đúng khoa học).
 
 ## Học

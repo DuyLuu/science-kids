@@ -45,7 +45,7 @@ statement.en: Arrows point from an animal to its food.
 statement.vi: Mũi tên chỉ từ con vật sang thứ nó ăn.
 correction.en: Arrows point from the food to the eater.
 correction.vi: Mũi tên đi từ thức ăn sang con vật ăn nó.
-note: Theo sườn bài 2 (trẻ đọc mũi tên là "ăn" nên vẽ ngược chiều). Dạy ở bài 2: ý chính 3, ô Học Arrow (đọc to "cỏ là thức ăn của châu chấu"; ví dụ "the arrow starts at the food"), câu q6 gắn key (chuỗi đặt ngược châu chấu rồi cỏ, "The arrow starts at the food.", Sai). Bài 3 q2 hỏi lại bằng lời ("The owl is food for the mouse.", Sai), bài 4 w2 ôn. Nháp AI 14/11/2026.
+note: Theo sườn bài 2 (trẻ đọc mũi tên là "ăn" nên vẽ ngược chiều). Dạy ở bài 2: ý chính 3, ô Học Arrow (đọc to "cỏ là thức ăn của châu chấu"; ví dụ "the arrow starts at the food"), câu q6 gắn key (chuỗi đặt ngược châu chấu rồi cỏ, "The arrow starts at the food.", Sai). Bài 3 q2 hỏi lại bằng lời ("The owl is food for the mouse.", Sai), bài 4 w2 ôn. Nháp AI 14/11/2026. SK-070 lô 2 (26/11): app không đọc ví dụ nữa; quy tắc chiều mũi tên nay ở `fact` ô Arrow ("The arrow shows where the food goes.", đổi 26/11 theo tester lô 2), chữ khác câu q6.
 
 ### end_animal_matters_most
 id: e677f5a4-e51c-464b-b5e2-192d7ac09eb1
@@ -61,7 +61,7 @@ statement.en: A food chain shows all an animal eats.
 statement.vi: Một chuỗi thức ăn cho thấy mọi thứ con vật ăn.
 correction.en: Animals eat many foods. A chain shows one.
 correction.vi: Con vật ăn nhiều thứ. Mỗi chuỗi chỉ cho thấy một món.
-note: Theo sườn bài 4. Dạy ở bài 4: ô Học Eats many foods (ếch ăn châu chấu, ruồi, giun), Food for many (lúa là thức ăn của nhiều con), câu q6 gắn key ("A frog eats only grasshoppers.", Sai). Nháp AI 14/11/2026.
+note: Theo sườn bài 4. Dạy ở bài 4: ô Học Eats many foods (ếch ăn châu chấu, ruồi, giun), Food for many (lúa là thức ăn của nhiều con), câu q6 gắn key ("A frog eats only grasshoppers.", Sai). Nháp AI 14/11/2026. SK-070 lô 2 (26/11): app không đọc ví dụ nữa; ô Eats many foods dạy bằng câu chính "A frog eats many kinds of insects.", ô Food for many bằng câu chính và `fact` chim sẻ.
 
 ## Ghi chú
 

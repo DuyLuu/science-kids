@@ -343,7 +343,7 @@ Hình gốc trong chủ đề này:
 | `tray_owl` · 1 | cú tuyết trên tuyết | 1 (tray_owl); 2 (tray_owl, q4_owl); 3 (tray_owl); 4 (q1_owl) |
 | `explore_bear` · 1 | gấu trắng hoang dã đi trên băng biển sát mặt nước, không há miệng nhe nanh (USFWS, Public domain; từ 16/11 thay `be-mat-trai-dat/cac-chau-luc-va-dai-duong` `tray_arctic`) | 1 (`explore_bear`, tray_bear, q5, q6, từ `polar_bear`, thẻ); 2 (tray_bear, q6); 6 (tray_bear); 7 (tray_bear); 8 (tray_bear, q6) |
 | `tray_croc` · 1 | cá sấu Xiêm non hoang dã nằm trên bờ sông bùn, miệng khép (CC0; từ 16/11 thay `khung-long/khung-long-la-gi` `q1_reptiles`, ảnh đó há miệng thấy răng) | 1 (tray_croc, q4_croc); 4 (q5); 5 (tray_croc); 6 (w2); 7 (tray_croc) |
-| `explore_land` · 2 | vùng đất Nam Cực phủ băng tuyết (núi Xuyên Nam Cực, NASA, PD; thêm 16/11 sau kiểm nghiệm thu) | 2 (`explore_land`, từ `antarctic`) |
+| `explore_land` · 2 | vùng đất Nam Cực phủ băng tuyết (núi Xuyên Nam Cực, NASA, PD; thêm 16/11 sau kiểm nghiệm thu) | 2 (`explore_land`, từ `antarctic`, hình câu q4 từ 26/11) |
 | `explore_huddle` · 2 | đàn chim cánh cụt hoàng đế đứng sát nhau | 2 (`explore_huddle`, từ `huddle`); 3 (w1_huddle) |
 | `tray_emperor` · 2 | một con chim cánh cụt hoàng đế đứng trên băng | 2 (tray_emperor, q1_emperor, q2, từ `emperor_penguin`, thẻ); 3 (tray_emperor, q1_emperor); 4 (tray_emperor, q1_emperor); 6 (q1_emperor); 8 (tray_emperor) |
 | `explore_sea_food` · 2 | chim cánh cụt Adélie bên mép băng, sát mặt biển | 2 (`explore_sea_food`, tray_adelie, q5); 8 (w2) |
@@ -440,7 +440,7 @@ Hình của chủ đề khác (đã có ảnh; khoá đã mở file kiểm 16/11
 | `be-mat-trai-dat/cac-chau-luc-va-dai-duong` `tray_atlantic` | sóng lớn giữa đại dương, không tàu; `alt` "Big waves on a wide ocean" | 2 (q3_sea); 5 (q2, q6, từ `ocean`); 8 (q4_ocean) |
 | `be-mat-trai-dat/cac-chau-luc-va-dai-duong` `tray_africa` | hươu cao cổ ở vườn quốc gia Nairobi | 6 (`explore_giraffe`, tray_giraffe, q4_giraffe, từ `giraffe`, thẻ); 7 (tray_giraffe) |
 | `be-mat-trai-dat/dat-va-nuoc-tren-trai-dat` `tray_forest` | "rừng xanh từ trên cao"; ảnh thật là rừng nhiệt đới đảo Barro Colorado (Panama). Bé đã gặp ở #2 với tên "forest" | 1 (q3_forest); 2 (q3_forest); 3 (w2). **Không** dùng làm lựa chọn sai "không phải rừng mưa" ở bài 3, 5 đến 8 |
-| `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha` `w1` | hàng rào tre trước khu vườn | hình câu hỏi mọi câu `single_choice` (Khởi động và Quiz) của tám bài, và hình câu hỏi bốn câu `order_sequence` (q4 bài 5, 6, 7, 8) |
+| `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha` `w1` | hàng rào tre trước khu vườn | hình câu hỏi mọi câu `single_choice` (Khởi động và Quiz) của tám bài, trừ bài 2 q4 (từ 26/11 dùng `explore_land`, SK-070 Quyết định 24), và hình câu hỏi bốn câu `order_sequence` (q4 bài 5, 6, 7, 8) |
 | `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha` `explore_wild` | voọc chà vá chân nâu trên cây | 1 (w2_douc, q1_douc, tray_douc); 2 (w1_douc, q1_douc) |
 | `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha` `w1_lotus` | bông sen hồng trên mặt ao; `alt` "A lotus flower on a pond" · "Bông hoa sen trên mặt ao" | 8 (w3) |
 | `goi-ten-va-nhom-dong-vat/chim-va-bo-sat` `tray_penguin` | chim cánh cụt đứng trên đá (Unsplash, CC0); **designer kiểm loài** | 2 (w2). Câu đó nói chung về chim cánh cụt nên loài nào cũng đúng; nếu là loài sống ở bờ biển ấm thì không dùng ảnh này ở chỗ nào khác của bài 2 |

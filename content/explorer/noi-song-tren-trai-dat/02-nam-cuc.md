@@ -106,7 +106,7 @@ feedback_false.vi: Chim cánh cụt vỗ cánh khi ở dưới nước.
 > Bốn ô: nơi sống (đất phủ băng), cách giữ ấm của chim cánh cụt hoàng đế (đứng sát nhau), nơi con vật kiếm ăn (biển), rồi một con vật giữ ấm bằng lớp mỡ (hải cẩu). Cá voi trước chỉ nhắc ở ví dụ ô "Food in the sea"; từ SK-070 (app không đọc `examples`) bé gặp cá voi ở kệ Chơi.
 > Ô "Icy land" mang ý sửa misconception (`fact` "Penguins live here, but polar bears do not.", từ SK-070; trước là ví dụ ba "no polar bears live here"). Ví dụ hai so với Bắc Cực của bài 1 (không còn được đọc; bài 8 ô "Cold" nhắc lại).
 > Không dạy mùa, không vòng đời, không con người, không băng tan. Không nói Nam Cực là biển.
-> SK-070 (25/11, nháp AI): mỗi ô có thêm `fact` ("Bé có biết?"); ô có `fact` thì app không đọc `examples` nữa. Ý quiz cần đã chuyển sang `fact`: "no polar bears live here" (câu q6) vào `fact` ô "Icy land"; "seals swim under the ice" (câu q4, trước ở ô "Food in the sea") vào `fact` ô "Seal". Bảng hệ quả ở SK-070.
+> SK-070 (25/11, nháp AI): mỗi ô có thêm `fact` ("Bé có biết?"); ô có `fact` thì app không đọc `examples` nữa. Ý quiz cần đã chuyển sang `fact`: "no polar bears live here" (câu q6) vào `fact` ô "Icy land"; "seals swim under the ice" (trước ở ô "Food in the sea") vào `fact` ô "Seal". Câu q4 bản đầu ("Which one swims under the ice to eat?") cần ý này; từ 25/11 (lô 1) q4 hỏi thân hình hợp để bơi (bé so ảnh), không còn cần ý "bơi dưới băng" (SK-070 lô 2, lượt sửa đầu 26/11). Bảng hệ quả ở SK-070.
 
 ### explore
 id: 290ea993-4ac8-42c7-879c-86a8adcc7507
@@ -333,7 +333,7 @@ image.alt.vi: Chim cánh cụt bên mép biển
 ## Quiz
 
 > Sáu câu, dễ tới khó. DOK từ q1 tới q6: 1, 1, 1, 2, 2, 2. Hai format: `single_choice` (q1, q3, q4; ba lựa chọn), `true_false` (q2 Đúng, q5 Đúng, q6 Sai). Không `order_sequence`: các ý của bài không có thứ tự tự nhiên.
-> Hình câu `single_choice` là hàng rào tre trung tính (app Explorer ẩn hình câu hỏi khi mọi lựa chọn có hình). Câu nào cũng tự đủ nghĩa khi chỉ nghe.
+> Hình câu `single_choice` q1, q3 là hàng rào tre trung tính; q4 dùng ảnh ô `explore_land` từ 26/11 (app Explorer ẩn hình câu hỏi khi mọi lựa chọn có hình). Câu nào cũng tự đủ nghĩa khi chỉ nghe.
 > Không câu nào hỏi "chim cánh cụt sống ở đâu" hay "gấu trắng sống ở đâu" theo kiểu ghép của quiz Oak Science; q6 là câu nói để bé bác bỏ. Không có hai loài chim cánh cụt trong cùng một câu.
 
 ### q1
@@ -461,9 +461,9 @@ version: 1
 dok: 2
 prompt.en: Which body is best for swimming?
 prompt.vi: Con nào có thân hình hợp nhất để bơi?
-image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
-image.alt.en: A bamboo fence in a garden
-image.alt.vi: Hàng rào tre trước khu vườn
+image.brief: Dùng lại hình `explore_land`. Từ khoá tìm ảnh (EN): Transantarctic Mountains
+image.alt.en: Snowy mountains on icy land
+image.alt.vi: Núi tuyết trên vùng đất phủ băng
 hint.en: Look at each animal's body and feet.
 hint.vi: Em nhìn kỹ thân hình và đôi chân của từng con nhé.
 explanation_correct.en: Yes! A seal swims with its flippers.
@@ -473,6 +473,7 @@ explanation_wrong.vi: Đáp án là con hải cẩu. Hải cẩu có chân chèo
 > Câu hỏi đổi 25/11 (SK-070 lô 1, tester vòng 2 Nên sửa 3): bản trước "Which one swims under the ice to eat?" · "Con nào bơi dưới lớp băng để kiếm ăn?" gần như nhắc lại `fact` ô "Seal" ("Seals swim under ice, then breathe at holes."), nên câu DOK 2 thành nhớ lại. Giữ ba lựa chọn có hình và gợi ý cũ.
 > DOK 2: bé so ba thân hình nhìn thấy trong ảnh (thân thuôn có chân chèo, bốn chân dài có móng, đôi cánh) để chọn con hợp để bơi. Không câu Học nào nói "flippers" (ví dụ hai ô "Seal" không còn được đọc từ SK-070), nên bé phải suy từ hình; giải thích dạy chữ "flippers" · "chân chèo" sau khi bé chọn. Ba con đều nằm, đứng trên băng tuyết, nên nền ảnh không chỉ ra đáp án. `fact` ô "Seal" (bơi dưới băng) và câu chính ô "Food in the sea" cho bé biết hải cẩu xuống biển, đủ để nghĩ tới chuyện bơi.
 > Tuần lộc và cú tuyết bé đã gặp ở bài 1 (kệ Chơi, câu q4); hải cẩu bé vừa gặp ở Học và Chơi.
+> Hình câu hỏi đổi 26/11 (SK-070 lô 2, lượt sửa đầu; Quyết định 24, góp ý tester lô 1): bản trước dùng lại hàng rào tre của *Gọi tên và nhóm động vật* bài một, `alt` "A bamboo fence in a garden" không hợp câu hỏi Nam Cực mà VoiceOver vẫn đọc. Nay dùng lại ảnh ô `explore_land` (núi tuyết, không có con vật), `alt` chép của chỗ gốc: không nói tên con nào, không có chữ "swim", "body". App Explorer ẩn hình này vì mọi lựa chọn có hình. Ảnh `explore_land` nay dùng ba chỗ trong bài (ô Học, từ `antarctic`, hình câu q4), vừa trần ba (TEMPLATE luật 7); không hiện trong lượt Quiz vì app ẩn. Hình câu q1, q3 vẫn là hàng rào tre trung tính như cả chủ đề (dòng `>` đầu Quiz); brief chỉ giao q4.
 > `alt` của đáp án ("A seal resting on the ice") giữ theo bảng `alt` chung: không có chữ "swim", "body" của câu hỏi (từ 25/11), chỉ tả nền (hai lựa chọn kia nền tuyết).
 > Ảnh `tray_reindeer` designer đã chọn là đàn tuần lộc trên sườn đồi tuyết; `alt.en` đổi 16/11 thành "Reindeer in the snow" (bỏ "A", vì ảnh có nhiều con), `alt.vi` giữ. Ở câu này cả ba lựa chọn đều trên nền băng tuyết, nên nền tuyết không chỉ ra đáp án; khác bài 1 q4 (đã đổi sang ảnh riêng không tuyết).
 > [CẦN KIỂM] Hải cẩu (hải cẩu thật, như hải cẩu Weddell) bơi bằng chân chèo. Nguồn (đã mở 25/11): NOAA Fisheries, "Seals and sea lions", https://www.fisheries.noaa.gov/seals-sea-lions ("At sea, these seals move their rear flippers back and forth like a fish's tail to propel themselves through the water."). Trang AAD về hải cẩu Weddell mở được nhưng không nhắc chân chèo.
@@ -623,11 +624,11 @@ image.alt.vi: Chim cánh cụt hoàng đế trên băng
 ## Ghi chú cho hoạ sĩ
 
 - **Loại hình:** toàn ảnh chụp thật. Không bản đồ, không quả địa cầu, không ảnh Trái Đất từ vũ trụ. Con vật hoang dã: không thẻ gắn, vết sơn đánh dấu, vòng đeo nghiên cứu, người, tàu, trạm nghiên cứu, chữ. Không cảnh săn mồi (không hải cẩu báo bắt chim cánh cụt); gấu trắng và chim cánh cụt không chung một ảnh. Không trứng, chim non nổi bật (vòng đời để dành cho *Lớn lên*, Explorer số 8 trong danh mục).
-- **Ảnh mới (năm):** vùng đất Nam Cực phủ băng, núi Xuyên Nam Cực, NASA, phạm vi công cộng (`explore_land`: ô "Icy land", từ `antarctic`; thêm 16/11 sau kiểm nghiệm thu, crop cắt bỏ cánh máy bay ở mép phải); đàn chim cánh cụt hoàng đế đứng sát nhau (`explore_huddle`); một con chim cánh cụt hoàng đế đứng trên băng (`tray_emperor`); chim cánh cụt Adélie bên mép băng sát mặt biển (`explore_sea_food`); hải cẩu Weddell nằm nghỉ một mình trên băng (`explore_seal`). Bốn ảnh là hình gốc của cả chủ đề (bảng Hình dùng chung ở `_topic.md`): giữ đúng key.
+- **Ảnh mới (năm):** vùng đất Nam Cực phủ băng, núi Xuyên Nam Cực, NASA, phạm vi công cộng (`explore_land`: ô "Icy land", từ `antarctic`, hình câu q4 từ 26/11; thêm 16/11 sau kiểm nghiệm thu, crop cắt bỏ cánh máy bay ở mép phải); đàn chim cánh cụt hoàng đế đứng sát nhau (`explore_huddle`); một con chim cánh cụt hoàng đế đứng trên băng (`tray_emperor`); chim cánh cụt Adélie bên mép băng sát mặt biển (`explore_sea_food`); hải cẩu Weddell nằm nghỉ một mình trên băng (`explore_seal`). Bốn ảnh là hình gốc của cả chủ đề (bảng Hình dùng chung ở `_topic.md`): giữ đúng key.
 - **Ảnh dùng lại:**
   - *Bề mặt Trái Đất* bài hai: `tray_pacific` (cá voi lưng gù: món cá voi), `tray_atlantic` (sóng biển: đáp án q3); *Bề mặt Trái Đất* bài một: `tray_forest` (q3).
   - Bài 1 chủ đề này: `explore_bear` (gấu trắng: món bẫy, q6; từ 16/11 thay `tray_arctic` của *Bề mặt Trái Đất*), `explore_walrus` (w1, món bẫy), `tray_owl` (món bẫy, q4), `tray_reindeer` (q4).
-  - *Gọi tên và nhóm động vật*: `w1` hàng rào tre (hình câu w1, q1, q3, q4), `explore_wild` voọc (w1, q1), `chim-va-bo-sat` `tray_penguin` (w2), `ca-va-luong-cu` `q1` ao làng (q3); *Khủng long*: `w1_buffalo` trâu (q1).
+  - *Gọi tên và nhóm động vật*: `w1` hàng rào tre (hình câu w1, q1, q3; q4 đổi sang `explore_land` 26/11), `explore_wild` voọc (w1, q1), `chim-va-bo-sat` `tray_penguin` (w2), `ca-va-luong-cu` `q1` ao làng (q3); *Khủng long*: `w1_buffalo` trâu (q1).
 - **Một ảnh, nhiều khung:** `tray_emperor` dùng ở khung vuông (kệ Chơi, từ), thẻ ba lựa chọn rất ngang 5:2 (q1 bài này, bài 3, 4, 6), hình câu `true_false` (q2) và thẻ thưởng; `explore_seal` ở khung vuông và thẻ 5:2 (q4 bài này, w1 và q4 bài 3); `explore_sea_food` ở ô Học, khung vuông kệ Chơi và hình câu q5. Chọn ảnh ngang có khoảng trống quanh con vật; làm mục riêng có `crop` riêng cho từng khung.
 - **`alt` đổi so với bảng chung:** `explore_huddle` dùng "A big group of emperor penguins" · "Một đàn chim cánh cụt hoàng đế đông đúc" (ghi chú dưới ô "Huddle").
 - **Ảnh khó:**

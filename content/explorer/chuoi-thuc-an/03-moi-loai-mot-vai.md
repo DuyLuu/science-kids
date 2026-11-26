@@ -122,6 +122,7 @@ feedback_true.vi: Cú có lông vũ mềm, giống các loài chim khác.
 ## Học
 
 > Bốn ô theo chuỗi lúa → chuột → cú: đầu chuỗi, giữa chuỗi, cuối chuỗi, cả chuỗi. Ba ô đầu mỗi ô một ảnh; ô cuối là hình ghép cả chuỗi.
+> SK-070 lô 2 (26/11, nháp AI): mỗi ô có thêm `fact`; ô có `fact` thì app không đọc `examples`. Ví dụ ba ô "The whole chain" ("so the owl needs rice, too") nay là `fact` ô đó, nói bằng chữ khác ("Rice even helps feed the owl!"); câu q6 vẫn áp sang chuỗi khác (cỏ, châu chấu, ếch). Các câu khác dựa vào câu chính: q1 (ô "Start"), q2, q3 (ô "End"), q4 (ô "Middle"). Ví dụ ba ô "End" ("nothing eats the owl") chỉ còn ở phản hồi lựa chọn cú câu q4. Bảng hệ quả ở SK-070 mục "Content-editor lô 2".
 
 ### explore
 id: 2c07e910-67d5-431f-a37b-4724b1339904
@@ -137,6 +138,10 @@ label.vi: Đầu chuỗi
 color: gi_dong
 sentence.en: Rice is food. It starts the chain.
 sentence.vi: Lúa là thức ăn. Lúa đứng đầu chuỗi.
+fact.en: Rice needs lots of sun to grow.
+fact.vi: Cây lúa cần thật nhiều nắng để lớn.
+> [CẦN KIỂM] Cây lúa cần nhiều ánh nắng để lớn và cho hạt. Nguồn (đã mở 26/11): FAO, AGRIS, Mercado và cộng sự 2018 (nghiên cứu lúa ở Philippines), https://agris.fao.org/search/en/records/64746aea425ec3c088f0576a ("Solar radiation is one of the environmental factors that limit the formation of yield components in rice"); National Geographic Education, "Photosynthesis", https://education.nationalgeographic.org/resource/photosynthesis/ ("plants use sunlight, water, and carbon dioxide to create oxygen and energy in the form of sugar."). Phụ (cùng FAO): https://www.fao.org/4/y5682e/y5682e0g.htm ("This climate is favourable for high photosynthetic rates and high rice yields."). **Nguồn hơi yếu:** trang một là bản tóm tắt nghiên cứu, trang hai nói cây nói chung; câu giữ vì hai trang cùng chiều. Tester mở lại; nếu chưa đủ thì đổi câu.
+> Chỉ nói "cây lấy nắng" (brief PM lô 2), không nói "cây tự làm ra thức ăn" (để dành Discoverer, `_topic.md` mục Để dành). Hợp ảnh: lúa chín dưới nắng.
 image.brief: [ảnh] Cận cảnh mấy bông lúa chín vàng trĩu hạt trên ruộng, ảnh ngang, nền ruộng lúa mờ; không có người, không có chim, chuột hay côn trùng, không có chữ. Từ khoá tìm ảnh (EN): ripe rice ears close up paddy
 image.alt.en: Ripe rice in a field
 image.alt.vi: Bông lúa chín ngoài đồng
@@ -152,6 +157,10 @@ label.vi: Giữa chuỗi
 color: vang_hoe
 sentence.en: A mouse eats rice. It is food, too.
 sentence.vi: Chuột ăn lúa. Chuột cũng là thức ăn.
+fact.en: Mice can squeeze through tiny holes.
+fact.vi: Những chú chuột lách được qua lỗ rất nhỏ.
+> [CẦN KIỂM] Chuột lách được qua khe hở rất nhỏ (cỡ hơn sáu mi-li-mét). Nguồn (đã mở 26/11): University of California IPM, "House Mouse", https://ipm.ucanr.edu/home-and-landscape/house-mouse/ ("House mice can squeeze under gaps ¼ inch tall, and through openings 3/8 inch wide."); US Centers for Disease Control and Prevention, "How to Seal Up to Prevent Rodents", https://www.cdc.gov/healthy-pets/rodent-control/seal-up.html ("Mice can fit through a hole the width of a pencil"). Chữ bé nghe không có số.
+> Không trùng `fact` thẻ chuột (răng cửa mọc suốt đời) và câu ví dụ từ `mouse`. Không rủ bé bắt chuột. Luật 7: ảnh chuột ngồi trên đất, không thấy lỗ.
 image.brief: Dùng lại hình `w2` ở bài `chuoi-thuc-an/chuoi-thuc-an-la-gi`. Từ khoá tìm ảnh (EN): rice field rat sitting ground
 image.alt.en: A mouse on the ground
 image.alt.vi: Con chuột trên mặt đất
@@ -169,6 +178,10 @@ label.vi: Cuối chuỗi
 color: cham
 sentence.en: The owl eats the mouse.
 sentence.vi: Cú ăn chuột.
+fact.en: An owl sees well in the dark.
+fact.vi: Con cú nhìn rõ trong bóng tối.
+> [CẦN KIỂM] Cú có đôi mắt rất to, nhìn tốt khi trời tối. Nguồn (đã mở 26/11): Smithsonian's National Zoo, "Barred owl", https://nationalzoo.si.edu/animals/barred-owl ("Like most owls, they have large eyes, allowing them to see well in their nocturnal hunting grounds."); American Bird Conservancy, "Owl Be Seeing You", https://abcbirds.org/news/owl-be-seeing-you-amazing-facts-about-owl-eyes/ ("Owls' enormous eyes help them take in enough light to see, even after the sun sets."). Trang hai cũng nói cú không thấy trong bóng tối hoàn toàn: câu nói "in the dark", không nói "total darkness".
+> Không trùng `fact` thẻ cú bài một (quay đầu) và `fact` ô "Hunt" bài một (mặt hứng tiếng). Ảnh cú mắt mở to: khớp.
 image.brief: Dùng lại hình `explore_hunt` ở bài `chuoi-thuc-an/con-vat-kiem-an-the-nao`. Từ khoá tìm ảnh (EN): owl perched branch wild
 image.alt.en: An owl on a branch
 image.alt.vi: Con cú đậu trên cành
@@ -186,6 +199,10 @@ label.vi: Cả chuỗi
 color: nau_dat
 sentence.en: Each one needs the one before it.
 sentence.vi: Mỗi con đều cần cây hay con vật đứng trước nó.
+fact.en: Rice even helps feed the owl!
+fact.vi: Cây lúa còn giúp nuôi cả con cú đấy!
+> [CẦN KIỂM] Trong chuỗi lúa, chuột, cú, thức ăn (năng lượng) đi từ cây tới con ăn cuối chuỗi. Nguồn (đã mở 26/11): National Geographic Education, "Food Chain", https://education.nationalgeographic.org/resource/food-chain/ ("Each food chain is a possible pathway that energy and nutrients can follow through the ecosystem."); Science Learning Hub (New Zealand), "Marine food webs", https://www.sciencelearn.org.nz/resources/143-food-webs (top predators are "supported by millions of primary producers from the base of the food web"). Nguyên lý chung; không trang nào nói riêng lúa và cú.
+> `fact` mang ý ví dụ ba ("so the owl needs rice, too"), chữ khác, kèm điều bất ngờ (cú không ăn lúa mà vẫn cần lúa). Câu q6 (`end_animal_matters_most`) hỏi cùng ý trên chuỗi khác (ếch cần cỏ), không dùng chữ "needs … too" của `fact`, nên vẫn là áp dụng (DOK 2).
 image.brief: [sơ đồ ghép ảnh] Khung 4:3, ba ảnh vuông cùng cỡ xếp một hàng từ trái sang phải: lúa (`explore_start`), chuột (`chuoi-thuc-an-la-gi/w2`), cú (`con-vat-kiem-an-the-nao/explore_hunt`); giữa hai ảnh là mũi tên chỉ sang phải, cùng kiểu với `chuoi-thuc-an-la-gi/explore_arrow`; nền giấy trơn; không có chữ, không có số.
 image.alt.en: Rice, a mouse, then an owl
 image.alt.vi: Lúa, con chuột, rồi con cú
@@ -195,7 +212,7 @@ examples.2.en: the owl needs mice
 examples.2.vi: cú cần chuột
 examples.3.en: so the owl needs rice, too
 examples.3.vi: vậy cú cũng cần lúa
-> Câu q6 hỏi cùng ý trên một chuỗi khác (cỏ, châu chấu, ếch), để câu đó là áp dụng, không chỉ nhắc lại ví dụ ba.
+> Câu q6 hỏi cùng ý trên một chuỗi khác (cỏ, châu chấu, ếch), để câu đó là áp dụng, không chỉ nhắc lại ví dụ ba (từ SK-070 lô 2 là `fact` ô này).
 
 ### new_words
 id: ef9c2a23-db8a-4de7-91b5-f31b738f8211

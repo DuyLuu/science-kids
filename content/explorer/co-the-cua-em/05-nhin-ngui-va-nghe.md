@@ -101,6 +101,7 @@ feedback_false.vi: Khuỷu tay gập lại khi em đánh răng.
 
 > Bốn ô: ba ô "nhận ra" (mắt thấy màu, to nhỏ, hình dạng; mũi nhận ra mùi bánh mì; tai nhận ra tiếng gà gáy), rồi ô "Keep safe" gom ba dấu hiệu nguy hiểm theo ba giác quan và việc phải làm.
 > Ô "Keep safe" cố ý không dùng `do_son`, để khỏi trùng màu nhóm bẫy "Not a danger" ở kệ Chơi.
+> SK-070 lô 2 (26/11, nháp AI): mỗi ô có thêm `fact`; ô có `fact` thì app không đọc `examples`. Ô "Keep safe" có ba lời dặn ở ví dụ (khói thì báo người lớn, còi xe thì tránh đường, đèn đỏ thì dừng) và ý chính ba ("Stay away and tell a grown-up.") chỉ ở các ví dụ đó. `fact` ô "Keep safe" mang việc phải làm ("Move away from danger, then tell a grown-up."; ngoại lệ hai luật 4, luật 5), không gọi tên khói, còi hay mùi khét để câu q4, q5 (DOK 2) vẫn phải nhận ra dấu hiệu. Câu q3 (đèn đỏ là dừng, DOK 1) dựa vào hiểu biết đời thường và gợi ý "waiting at the crossroads"; câu q1 (tiếng mưa trên mái) loại trừ hai thứ không phát ra tiếng. Bảng hệ quả ở SK-070 mục "Content-editor lô 2".
 
 ### explore
 id: bc139de1-555a-486d-b81f-2a3138f1beec
@@ -116,6 +117,10 @@ label.vi: Nhìn
 color: cham
 sentence.en: Your eyes see colour, size and shape.
 sentence.vi: Mắt giúp em thấy màu sắc, to nhỏ và hình dạng.
+fact.en: Bees can see colours that people cannot.
+fact.vi: Loài ong thấy được những màu mà người không thấy.
+> [CẦN KIỂM] Ong nhìn thấy tia cực tím (một "màu" người không thấy), nhờ đó nhận ra vết chỉ đường trên cánh hoa. Nguồn (đã mở 26/11): NC State University News, "What bees see", https://news.ncsu.edu/2024/07/wms-what-bees-see/ ("they can see in the ultraviolet spectrum (which humans cannot)."); Arizona State University, Ask A Biologist, "Honey Bee Communication", https://askabiologist.asu.edu/honey-bee-communication ("in exchange they can see ultraviolet light").
+> Không chữ "cực tím" (khái niệm mới). So con vật với người theo kiểu vui, không làm bé tự ti. Luật 7: ảnh quả xoài, không thấy ong. Khác `fact` ô "See" bài 4 (mắt cần ánh sáng).
 image.brief: Dùng lại hình `explore_join` ở bài `nao-bo-va-giac-quan/giac-quan-gui-tin-ve-nao`. Từ khoá tìm ảnh (EN): ripe yellow mango whole plain background
 image.alt.en: A ripe yellow mango
 image.alt.vi: Quả xoài chín vàng
@@ -132,6 +137,11 @@ label.vi: Ngửi
 color: gi_dong
 sentence.en: Your nose knows smells, like fresh bread.
 sentence.vi: Mũi giúp em nhận ra mùi, như mùi bánh mì mới nướng.
+fact.en: Dogs know familiar people by their smell.
+fact.vi: Chú chó nhận ra người quen nhờ mùi.
+> [CẦN KIỂM] Não chó phản ứng mạnh nhất với mùi của người quen. Nguồn (đã mở 26/11): Emory Health Sciences (bản tin trên ScienceDaily, 2014), https://www.sciencedaily.com/releases/2014/03/140318112026.htm ("An area of the canine brain associated with reward responds more strongly to the scents of familiar humans"); National Geographic, "Dog Brains Link Pleasure With Owner's Scent", https://www.nationalgeographic.com/animals/article/dogs-animals-pets-science-brains-scents (vùng caudate "was most activated by the scent of the familiar person"). Một nghiên cứu nhỏ (mười hai con chó).
+> Đổi 26/11 (chốt nguồn): bản trước "Dogs know their family by smell." · "Chú chó nhận ra người nhà nhờ mùi."; nguồn nói "familiar humans" (người quen), câu mới sát nguồn.
+> Nối câu chính ("Your nose knows smells") với một con vật quen. Không trùng `fact` thẻ mũi ("thousands of different smells") và câu ví dụ từ `smell`. Luật 7: ảnh ổ bánh mì, không thấy chó.
 image.brief: [ảnh] Một hoặc hai ổ bánh mì Việt Nam vỏ vàng giòn, nguyên ổ chưa cắt, đặt trên giấy, khay hay rổ tre, chụp gần; không nhân, không người, không quầy có biển chữ, không túi in chữ; ảnh ngang có khoảng trống quanh ổ bánh (dùng ở khung vuông ô Học và kệ Chơi, hình câu đúng sai bốn ba câu q2, thẻ ba lựa chọn năm hai câu q4 và bài 6). Từ khoá tìm ảnh (EN): Vietnamese baguette
 image.alt.en: Fresh bread
 image.alt.vi: Ổ bánh mì mới nướng
@@ -150,6 +160,10 @@ label.vi: Nghe
 color: vang_hoe
 sentence.en: Your ears know sounds, like a rooster.
 sentence.vi: Tai giúp em nhận ra tiếng, như tiếng gà gáy.
+fact.en: Two ears tell you where sounds come from.
+fact.vi: Hai cái tai giúp em biết tiếng động từ đâu tới.
+> [CẦN KIỂM] Nhờ có hai tai, não so tiếng tới hai bên để biết tiếng động ở phía nào. Nguồn (đã mở 26/11): Frontiers for Young Minds, bài về định vị âm thanh, https://kids.frontiersin.org/articles/10.3389/frym.2018.00063 ("how, with just two ears, we are able to locate sounds coming from all around us"); Exploratorium, "Find that Sound Activity", https://annex.exploratorium.edu/listen/activities/dean/localize/lg_dean_localize_more.php ("Working together, your two ears can detect a sound's origin.").
+> Một con số (hai). Không nói "não" trong chữ bé nghe (ranh giới *Não bộ và giác quan*). Câu q5 (DOK 2, còi xe là tiếng báo tránh đường) không bị lộ. Không trùng câu ví dụ từ `sound`, `siren`.
 image.brief: Dùng lại hình `w1` ở bài `nao-bo-va-giac-quan/nao-dieu-khien-co-the`. Từ khoá tìm ảnh (EN): rooster crowing farm yard
 image.alt.en: A rooster crowing
 image.alt.vi: Con gà trống đang gáy
@@ -166,6 +180,10 @@ label.vi: Giữ an toàn
 color: nau_dat
 sentence.en: Senses warn you about danger.
 sentence.vi: Giác quan báo cho em biết có nguy hiểm.
+fact.en: Move away from danger, then tell a grown-up.
+fact.vi: Em tránh xa chỗ nguy hiểm, rồi báo cho người lớn.
+> [CẦN KIỂM] Lời dặn an toàn cho trẻ nhỏ: thấy khói, mùi khét hay dấu hiệu nguy hiểm thì tránh xa và báo người lớn, không tự xử lý. Nguồn (đã mở 26/11): US Fire Administration (FEMA), "Children", https://www.usfa.fema.gov/prevention/home-fires/at-risk-audiences/children/ ("Stay low and get to your exit if you smell or see smoke" · "If you find matches or lighters, tell an adult."); KidsHealth (Nemours), "Fire Safety", https://kidshealth.org/en/kids/fire-safety.html ("Never go back into a burning building once safely outside."). **Đỡ một phần:** lời khuyên an toàn, hai trang chỉ nói khói, lửa; không có câu chung "tránh xa rồi báo người lớn". Giữ vì mang ý chính ba của bài (ticket mục "Chốt nguồn 26/11", câu hỏi cho PM).
+> **Ngoại lệ ghi ở TEMPLATE** (ngoại lệ hai luật 4) và luật 5: ý chính ba ("Stay away and tell a grown-up.") trước chỉ ở ba ví dụ ô này; câu chính phải giữ ý chính hai. `fact` nói cụ thể thứ tự việc làm (tránh xa rồi báo), không chép chữ ý chính. Không gọi tên khói, còi, mùi khét (câu q4, q5 là DOK 2). Không cảnh cháy, tai nạn. Khớp lời `balanced` kệ Chơi ("Now tell a grown-up.").
 image.brief: Dùng lại hình `explore_smoke` ở bài `ho-hap/giu-phoi-khoe`. Từ khoá tìm ảnh (EN): burning rice straw field smoke
 image.alt.en: Smoke from burning straw in a field
 image.alt.vi: Khói đốt rơm rạ trên cánh đồng
@@ -312,7 +330,7 @@ explanation_correct.en: Yes! Rain goes tap, tap on the roof.
 explanation_correct.vi: Đúng rồi! Mưa rơi lộp độp trên mái nhà.
 explanation_wrong.en: The answer is the rain. You hear it fall.
 explanation_wrong.vi: Đáp án là mưa trên mái nhà. Em nghe thấy mưa rơi.
-> DOK 1: nhớ lại ví dụ "rain on the roof" (ô Hear bài 4 và bài này). Cầu vồng, xoài là hai thứ chỉ nhìn thấy (xoài còn ngửi được), không phát ra tiếng.
+> DOK 1: nhớ lại ví dụ "rain on the roof" (ô Hear bài 4 và bài này; từ SK-070 lô 2 không còn được đọc: bé loại hai thứ không phát ra tiếng, tiếng mưa là tiếng bé quen). Cầu vồng, xoài là hai thứ chỉ nhìn thấy (xoài còn ngửi được), không phát ra tiếng.
 
 #### option q1_rainbow
 correct: false
@@ -379,7 +397,7 @@ explanation_correct.en: Yes! Your eyes help you stay safe.
 explanation_correct.vi: Đúng rồi! Đôi mắt giúp em đi đường an toàn.
 explanation_wrong.en: The answer is the red light. Stop and wait.
 explanation_wrong.vi: Đáp án là đèn đỏ. Em dừng lại chờ.
-> DOK 1: nhớ lại ví dụ "see a red light, stop and wait" của ô "Keep safe". Hai lựa chọn: đèn xanh là ảnh mới duy nhất nhưng là lựa chọn sai (đúng luật "đáp án không là ảnh mới duy nhất").
+> DOK 1: nhớ lại ví dụ "see a red light, stop and wait" của ô "Keep safe" (từ SK-070 lô 2 không còn được đọc: đèn đỏ là dừng là hiểu biết đời thường của bé, gợi ý "waiting at the crossroads" dẫn bé, giải thích dạy lại). Hai lựa chọn: đèn xanh là ảnh mới duy nhất nhưng là lựa chọn sai (đúng luật "đáp án không là ảnh mới duy nhất").
 
 #### option q3_green
 correct: false
@@ -416,7 +434,7 @@ explanation_correct.en: Yes! A burning smell can mean danger.
 explanation_correct.vi: Đúng rồi! Mùi khét có thể báo nguy hiểm.
 explanation_wrong.en: The answer is the burnt bread. Tell a grown-up.
 explanation_wrong.vi: Đáp án là bánh mì cháy. Em báo người lớn nhé.
-> DOK 2: ô "Keep safe" dạy "khói, mùi khét"; câu đặt bánh mì thơm cạnh bánh mì cháy để bé áp ý "mùi khét báo nguy hiểm" vào một mùi mới. Hai hình bánh mì khác nhau rõ bằng mắt (ổ vàng nguyên, lát cháy đen trên đĩa).
+> DOK 2: ô "Keep safe" dạy "khói, mùi khét" (từ SK-070 lô 2 ví dụ không còn được đọc: bé thấy khói ở ảnh ô "Keep safe", nghe câu chính "Senses warn you about danger." và `fact` "Move away from danger, then tell a grown-up."; mùi khét bé gặp ở kệ Chơi); câu đặt bánh mì thơm cạnh bánh mì cháy để bé áp ý "mùi khét báo nguy hiểm" vào một mùi mới. Hai hình bánh mì khác nhau rõ bằng mắt (ổ vàng nguyên, lát cháy đen trên đĩa).
 > Gợi ý là một cảnh quen (món ăn nấu quá lâu), không trỏ tới ô "Keep safe".
 
 #### option q4_burnt
@@ -463,7 +481,7 @@ explanation_correct.en: Yes! Ambulances need to get by fast.
 explanation_correct.vi: Đúng rồi! Xe cứu thương cần đi thật nhanh.
 explanation_wrong.en: The answer is the siren. Move out of the way.
 explanation_wrong.vi: Đáp án là còi xe cứu thương. Em tránh sang lề nhé.
-> DOK 2: so ba tiếng bé đã gặp (gà gáy, mưa ở ô Học; còi ở ô "Keep safe" và kệ Chơi), chọn tiếng báo phải tránh đường. Không cảnh tai nạn, không người bệnh.
+> DOK 2: so ba tiếng bé đã gặp (gà gáy ở ô Học, mưa; còi ở kệ Chơi; từ SK-070 lô 2 ví dụ "hear a siren, move out of the way" ô "Keep safe" không còn được đọc, `fact` ô đó nói "Move away from danger"), chọn tiếng báo phải tránh đường. Không cảnh tai nạn, không người bệnh.
 
 #### option q5_rooster
 correct: false

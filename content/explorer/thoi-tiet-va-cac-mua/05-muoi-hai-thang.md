@@ -31,7 +31,7 @@ vi: Em biết một năm có mười hai tháng.
 3.en: Every year has Tet and a summer holiday.
 3.vi: Năm nào cũng có Tết, có nghỉ hè.
 > Chữ chốt ở `_topic.md`. Từ cụ thể tới trừu tượng: con số mười hai (nhìn thấy mười hai hạt), rồi ý quay vòng, rồi các mốc lặp lại mỗi năm.
-> Ý chính hai, câu q6 và giải thích khi đúng của q6 (câu `correction` chốt) có tên tháng, đúng như `_topic.md` mục Bài 5 cho phép: đó là câu nói, không phải câu hỏi tên tháng. Ngoài các chỗ này, tên tháng chỉ có ở ví dụ ô Học (ba câu vè ô Twelve months, ví dụ bắt buộc "in September" ở ô Back to school).
+> Ý chính hai, câu q6 và giải thích khi đúng của q6 (câu `correction` chốt) có tên tháng, đúng như `_topic.md` mục Bài 5 cho phép: đó là câu nói, không phải câu hỏi tên tháng. Ngoài các chỗ này, tên tháng chỉ có ở ví dụ ô Học (ba câu vè ô Twelve months, ví dụ bắt buộc "in September" ở ô Back to school) và, từ SK-070 lô 2, ở `fact` ô Twelve months ("The shortest month is February."; câu nói, không hỏi).
 
 ## Khởi động
 
@@ -55,7 +55,7 @@ explanation_correct.en: Yes! Water keeps the plants green.
 explanation_correct.vi: Đúng rồi! Nước giúp cây xanh tốt.
 explanation_wrong.en: The answer is the watering can. It gives water.
 explanation_wrong.vi: Đáp án là bình tưới cây. Bình tưới đưa nước tới cho cây.
-> Ôn ví dụ "we water the plants" ở ô Dry season bài 4. Gợi ý là cách nghĩ (cây cần nước), không trỏ thẳng vào ví dụ có đáp án.
+> Ôn ví dụ "we water the plants" ở ô Dry season bài 4 (từ SK-070 lô 2 ví dụ không còn được đọc; bé dựa vào câu chính ô Dry season bài 4 "little rain", món bình tưới cây ở kệ Chơi bài 4 và việc bé quen; app không đọc câu ví dụ từ vựng). Gợi ý là cách nghĩ (cây cần nước), không trỏ thẳng vào ví dụ có đáp án.
 > `alt.vi` của bình tưới chép đúng bảng `_topic.md` ("Bình tưới cây"), có chữ "cây" của câu hỏi; giữ vì là tên gọi duy nhất của đồ vật, và áo mưa (lựa chọn sai) khác hẳn bằng mắt.
 
 #### option w1_can
@@ -103,8 +103,9 @@ feedback_true.vi: Mùa hè là mùa hoa phượng đỏ.
 ## Học
 
 > Bốn ô, theo `_topic.md` mục Bài 5: vòng mười hai tháng, rồi ba mốc trong năm theo đúng thứ tự Tết, nghỉ hè, khai giảng (thứ tự ô cũng là thứ tự đúng của câu q4).
-> Chữ dạy trước cho Quiz: ví dụ một ô Summer holiday và ảnh xô xẻng ở kệ Chơi (q1); câu chính ô Twelve months (q2); ví dụ hai ô Tet (q3); câu chính ba ô Tet, Summer holiday, Back to school (q4); ví dụ hai ô Summer holiday (q5); ý chính hai, hình vòng hạt và câu ví dụ từ `year` (q6).
+> Chữ dạy trước cho Quiz: ví dụ một ô Summer holiday và ảnh xô xẻng ở kệ Chơi (q1); câu chính ô Twelve months (q2); ví dụ hai ô Tet (q3); câu chính ba ô Tet, Summer holiday, Back to school (q4); ví dụ hai ô Summer holiday (q5); ý chính hai, hình vòng hạt và câu ví dụ từ `year` (q6). Từ SK-070 lô 2 các ví dụ không còn được đọc: q1 dựa vào ảnh bãi biển ô Summer holiday, q3 vào ảnh hoa mai ô Tet, q5 thành suy luận từ bài 2 (xem dòng `>` trên).
 > Không tờ lịch, không chữ số, không đồng hồ trong hình. Không bảng tháng theo mùa.
+> SK-070 lô 2 (26/11, nháp AI): mỗi ô có thêm `fact`; ô có `fact` thì app không đọc `examples`. Hệ quả: (1) bài vè mười hai tháng (ba ví dụ bắt buộc ô "Twelve months") không còn được đọc; câu q6 (`months_stop_after_december`) không dựa vào vè mà dựa vào hình vòng hạt, câu ví dụ từ `year` và gợi ý "Follow the beads all the way round.", như ghi chú gốc; bé nghe tên tháng Mười Hai, tháng Một ở câu q6 và ý chính hai. Nếu PM muốn giữ bài vè, phương án là bỏ `fact` ô này (trang đọc vè dài khoảng mười bốn giây giọng VI, quá mười hai). (2) Hoa mai (ví dụ hai ô "Tet"; câu q3) bé thấy ở ảnh ô "Tet"; `fact` ô đó nói về chính bông hoa. (3) Đi biển (ví dụ một ô "Summer holiday"; câu q1) bé thấy ở ảnh bãi biển; `fact` nói về cát. (4) "Flame trees are red" (ví dụ hai ô "Summer holiday"; câu q5, DOK 2): câu thành suy luận thật từ bài 2 (hoa phượng nở mùa hè) và câu chính ô "Summer holiday". (5) "in September" (ô "Back to school") không còn được đọc; không câu hỏi nào cần. Bảng hệ quả ở SK-070 mục "Content-editor lô 2".
 
 ### explore
 id: 038bd5aa-8954-48a7-9993-4e0814fba9ac
@@ -120,6 +121,10 @@ label.vi: Mười hai tháng
 color: gi_dong
 sentence.en: A year has twelve months.
 sentence.vi: Một năm có mười hai tháng.
+fact.en: The shortest month is February.
+fact.vi: Tháng ngắn nhất trong năm là tháng Hai.
+> [CẦN KIỂM] Tháng Hai dương lịch có hai mươi tám ngày (năm nhuận hai mươi chín), ít hơn mọi tháng khác. Nguồn (đã mở 26/11): Hong Kong Observatory, "Why is February shorter than other months?", https://www.hko.gov.hk/en/education/astronomy-and-time/time-service/00548-Why-is-February-shorter-than-other-months.html ("This also made February the month with the least number of days in a year."); timeanddate.com, "February", https://www.timeanddate.com/calendar/months/february.html ("has 28 days in common years and 29 days in leap years"). Trang hai là trang tham khảo thương mại; ý là quy ước lịch, chắc chắn.
+> Chữ bé nghe không có số ngày. Tên tháng ở `fact` là câu nói, không hỏi tên tháng (`_topic.md` mục Bài 5). Không trùng câu ví dụ từ `month`, `year`. Luật 7: hình vòng hạt không phân biệt tháng.
 image.brief: [hình vẽ] Mười hai hạt tròn cùng cỡ, cùng một màu, xâu trên một sợi dây mảnh thành một vòng tròn khép kín, khoảng cách giữa các hạt đều nhau, nhìn thẳng từ trên xuống, nền trơn sáng; vẽ gần thực tế như chuỗi hạt gỗ thật; không chữ số, không chữ, không mũi tên, không hạt nào khác màu hay to hơn, không nét viền, không tờ lịch, không đồng hồ. Từ khoá tìm ảnh (EN): wooden beads circle
 image.alt.en: Twelve beads in a ring
 image.alt.vi: Mười hai hạt tròn xếp thành vòng
@@ -130,7 +135,7 @@ examples.2.vi: tháng Năm, tháng Sáu, tháng Bảy, tháng Tám
 examples.3.en: September, October, November, December
 examples.3.vi: tháng Chín, tháng Mười, tháng Mười Một, tháng Mười Hai
 > Hình tự vẽ duy nhất của chủ đề (PM đồng ý 17/11, `_topic.md` Quy ước hình số một). Không có ảnh thật cho ý "năm quay vòng"; tờ lịch có chữ số nên không dùng. Dòng từ khoá chỉ để hoạ sĩ tham khảo dáng chuỗi hạt; nhãn `[hình vẽ]` báo máy không tìm ảnh.
-> Ba ví dụ bắt buộc (vè tên tháng, chỉ để nghe, đọc liền ba câu như một bài vè). Tên tháng không vào từ vựng, không có câu hỏi nào hỏi tên tháng hay tháng thứ mấy.
+> Ba ví dụ bắt buộc (vè tên tháng, chỉ để nghe, đọc liền ba câu như một bài vè). Từ SK-070 lô 2 app không đọc vè nữa vì ô có `fact` (câu hỏi cho PM ở dòng `>` đầu mục Học). Tên tháng không vào từ vựng, không có câu hỏi nào hỏi tên tháng hay tháng thứ mấy.
 > Vòng khép kín là chỗ dạy bằng hình cho ý chính hai: tháng cuối nối liền tháng đầu. Hoạ sĩ không đánh dấu hạt "đầu", hạt "cuối".
 > Nghe thử giọng VI "tháng Tư", "tháng Mười Một", "tháng Mười Hai"; giọng EN đọc ba câu vè.
 > [CẦN KIỂM] Viết hoa tên tháng VI ("tháng Một" hay "tháng một"); dùng "tháng Một" cho dương lịch.
@@ -141,6 +146,11 @@ label.vi: Tết
 color: vang_hoe
 sentence.en: Tet comes near the start of the year.
 sentence.vi: Tết đến vào khoảng đầu năm.
+fact.en: Yellow apricot blossoms usually have five petals.
+fact.vi: Hoa mai vàng thường có năm cánh.
+> [CẦN KIỂM] Hoa mai vàng (*Ochna integerrima*) thường có năm cánh (có giống mai nhiều cánh). Nguồn (đã mở 26/11): Flora of China, vol. 12, Ochnaceae (PDF), https://www.iplant.cn/foc/pdf/Ochnaceae.pdf (mục *Ochna integerrima*: "Petals 5(or 7), ovate, 1.3–2 cm"); Wikipedia, "Ochna integerrima", https://en.wikipedia.org/wiki/Ochna_integerrima ("whose flowers have five petals is called mai vàng", dẫn Tạp chí Khoa học Trường Đại học Cần Thơ, 2015). **Đỡ một phần:** chỉ một tổ chức (Flora of China); nguồn hai là Wikipedia. Không có trang tổ chức thứ hai mở được (NParks 404, eFloras 403). Giữ câu, PM chọn (ticket mục "Chốt nguồn 26/11").
+> Đổi 26/11 (tester lô 2 Nên sửa 3): bản trước "Most of these flowers have five petals." · "Phần lớn những bông hoa này có năm cánh." không có chỗ bám trong chữ bé nghe ("these" chỉ trỏ vào ảnh; câu chính không nhắc hoa nào). Câu mới gọi tên hoa bằng đúng tên EN của chủ đề ("yellow apricot blossom", như nhãn lựa chọn câu q3 và bảng Tên gọi `_topic.md`; tên thật là mai vàng *Ochna integerrima*, không phải cây mơ). EN bảy từ, chữ in mười lăm. "Usually" vì có giống mai nhiều cánh (nguồn: "Petals 5(or 7)").
+> Câu cũng trả lại một nửa ý hai miền đã mất (ví dụ bắt buộc "miền Nam có hoa mai vàng"): bé nghe tên hoa mai ở ô Tết. Ý "miền Bắc có hoa đào" bé đã nghe ở câu chính ô Spring bài 2. Bỏ ý so hai miền ở ô này, lý do ở `_topic.md` (ô `explore_tet`). Câu q3 (DOK 1, "Which flower do we see at Tet?") nay có cả ảnh lẫn tên hoa. Một con số (năm). Nói về bông hoa, không xoay quanh phong tục (G5). Không đặt hoa đào cạnh hoa mai.
 image.brief: [ảnh] Một cành hoa mai vàng đang nở (loài Ochna integerrima, hoa năm cánh vàng, nhuỵ dài), chụp gần, nền trời hoặc tường mờ; không lẫn hoa đào, không mai chiếu thuỷ, không có người, không câu đối, không bao lì xì, không chữ. Từ khoá tìm ảnh (EN): Ochna integerrima; yellow mai flower branch
 image.alt.en: Yellow blossoms on a branch
 image.alt.vi: Cành hoa vàng
@@ -163,6 +173,10 @@ label.vi: Nghỉ hè
 color: cham
 sentence.en: School stops for the summer holiday.
 sentence.vi: Nghỉ hè, em được nghỉ học.
+fact.en: Sand is tiny bits of rocks and shells.
+fact.vi: Hạt cát là những mảnh đá và vỏ sò nhỏ xíu.
+> [CẦN KIỂM] Cát gồm những mảnh rất nhỏ của đá (khoáng vật) và vỏ sò, san hô vỡ. Nguồn (đã mở 26/11): NOAA Ocean Service, "How does sand form?", https://oceanservice.noaa.gov/facts/sand.html ("Sand forms when rocks break down from weathering and eroding"); National Park Service, "Coastal sediments: parent material", https://home.nps.gov/articles/coastal-sediments-parent-material.htm ("Biogenic sediments are grains derived from the hard parts of organisms, such as skeletal debris, shells, and teeth."). Ý đá ở NOAA, ý vỏ sò ở NPS.
+> Hợp ảnh bãi biển vắng. Ý "đi chơi biển" (câu q1, DOK 1) bé thấy ở ảnh ô này, và món xô xẻng ở kệ Chơi (app không đọc câu ví dụ từ vựng; `holiday` không ở `term_keys`).
 image.brief: Dùng lại hình `q3` ở bài `goi-ten-va-nhom-dong-vat/oc-bach-tuoc-va-con-vat-bien`. Từ khoá tìm ảnh (EN): empty beach blue sea
 image.alt.en: A beach by the sea
 image.alt.vi: Bãi biển vắng
@@ -172,7 +186,7 @@ examples.2.en: flame trees are red
 examples.2.vi: hoa phượng nở đỏ
 examples.3.en: hot, sunny days
 examples.3.vi: những ngày nắng nóng
-> Ví dụ một dạy trước câu q1 (đồ đi biển); ví dụ hai dạy trước câu q5 (hoa phượng gắn với nghỉ hè). Câu chính VI viết theo cách bé nói ("em được nghỉ học"), cùng ý với EN.
+> Ví dụ một dạy trước câu q1 (đồ đi biển); ví dụ hai dạy trước câu q5 (hoa phượng gắn với nghỉ hè). Từ SK-070 lô 2 không còn được đọc (ảnh bãi biển cho q1; q5 thành suy luận). Câu chính VI viết theo cách bé nói ("em được nghỉ học"), cùng ý với EN.
 > [CẦN KIỂM] Nghỉ hè khoảng tháng Sáu tới tháng Tám, trùng mùa hoa phượng nở.
 
 #### group explore_school
@@ -181,6 +195,10 @@ label.vi: Khai giảng
 color: nau_dat
 sentence.en: After summer, a new school year starts.
 sentence.vi: Hết hè, năm học mới bắt đầu.
+fact.en: Many birds fly somewhere warm after summer.
+fact.vi: Hè qua, nhiều loài chim bay tới nơi ấm áp.
+> [CẦN KIỂM] Cuối hè, sang thu, nhiều loài chim di cư bay về nơi ấm hơn để tránh rét và kiếm ăn. Nguồn (đã mở 26/11): US Fish & Wildlife Service, "Migration: it's a risky journey", https://www.fws.gov/story/migration-its-risky-journey ("many birds are motivated to migrate to warmer regions where these foods are still abundant", bối cảnh "as summer turns to fall"); Stanford University, Stanford Birds (Ehrlich, Dobkin, Wheye), "Migration", https://web.stanford.edu/group/stanfordbirds/text/essays/Migration.html ("fly south to the more hospitable climate…").
+> Ví dụ chung của thế giới (G5). Không nói "south" để khỏi lẫn với "the south" (miền Nam) của bài 4, bài 6. Luật 7: ảnh cặp sách, không thấy chim. Nối với `fact` ô "Again and again" bài 6 (nhiều chim én quay về tổ cũ).
 image.brief: [ảnh] Một chiếc cặp sách đeo lưng màu đen, trơn màu, treo bên bàn trong lớp học, cạnh một chiếc cặp đỏ; cắt bỏ đồng hồ và bảng chữ; không người, không nhãn hiệu, không chữ, không hình in nhân vật hoạt hình. Từ khoá tìm ảnh (EN): school backpack
 image.alt.en: A school bag
 image.alt.vi: Chiếc cặp sách
@@ -330,7 +348,7 @@ explanation_correct.en: Yes! We dig in the sand at the beach.
 explanation_correct.vi: Đúng rồi! Ra biển, mình xúc cát chơi.
 explanation_wrong.en: The answer is the bucket and spade. They are for the beach.
 explanation_wrong.vi: Đáp án là xô và xẻng. Xô và xẻng để chơi cát ở biển.
-> DOK 1: nhớ lại ô Summer holiday (ví dụ một) và kệ Chơi. Ba vật của ba dịp khác nhau, khác hẳn bằng mắt; cả ba bé đã gặp (bánh chưng bài 2, áo khoác bài 1, xô xẻng ở kệ Chơi hôm nay), nên đáp án không là ảnh lạ duy nhất.
+> DOK 1: nhớ lại ô Summer holiday (ảnh bãi biển; ví dụ một không còn được đọc từ SK-070 lô 2) và kệ Chơi. Ba vật của ba dịp khác nhau, khác hẳn bằng mắt; cả ba bé đã gặp (bánh chưng bài 2, áo khoác bài 1, xô xẻng ở kệ Chơi hôm nay), nên đáp án không là ảnh lạ duy nhất.
 > Gợi ý trỏ tới một cảnh quen (ví dụ ô Học), không gọi tên đồ vật.
 
 #### option q1_coat
@@ -398,8 +416,8 @@ explanation_correct.en: Yes! Many families buy them for Tet.
 explanation_correct.vi: Đúng rồi! Nhiều nhà mua hoa mai về đón Tết.
 explanation_wrong.en: The answer is the yellow apricot blossom. It blooms at Tet.
 explanation_wrong.vi: Đáp án là hoa mai. Hoa mai nở dịp Tết.
-> DOK 1: nhớ lại ví dụ hai ô Tet. Hoa sen và hoa phượng là hai lựa chọn sai; không có hoa đào (hoa đào cũng đúng dịp Tết, và luật không đặt hoa đào cạnh hoa mai). Ba hoa khác hẳn màu và dáng (vàng nhỏ trên cành, hồng to trên mặt ao, đỏ trên cây to).
-> `alt` hoa mai không có chữ "Tet". Giải thích khi đúng không nhắc miền Nam (bài chỉ nhắc hai miền ở ô Tet).
+> DOK 1: nhớ lại ô Tet (ảnh cành hoa mai, `fact` "Yellow apricot blossoms usually have five petals." gọi tên hoa; ví dụ hai không còn được đọc từ SK-070 lô 2). Hoa sen và hoa phượng là hai lựa chọn sai; không có hoa đào (hoa đào cũng đúng dịp Tết, và luật không đặt hoa đào cạnh hoa mai). Ba hoa khác hẳn màu và dáng (vàng nhỏ trên cành, hồng to trên mặt ao, đỏ trên cây to).
+> `alt` hoa mai không có chữ "Tet". Giải thích khi đúng không nhắc miền Nam. Từ SK-070 lô 2 (26/11) bài không còn nhắc hai miền ở ô Tet (ví dụ bắt buộc không còn được đọc; quyết định ghi ở `_topic.md`, ô `explore_tet`); bé nghe tên hoa mai ở `fact` ô Tet.
 > [CẦN KIỂM] Nhiều gia đình mua cành mai hay chậu mai chưng Tết (nhất là ở miền Nam).
 
 #### option q3_lotus
@@ -490,7 +508,7 @@ explanation_correct.en: Yes! Flame trees bloom in the summer holiday.
 explanation_correct.vi: Đúng rồi! Hoa phượng nở đúng dịp nghỉ hè.
 explanation_wrong.en: The answer is the summer holiday. Flame trees bloom in summer.
 explanation_wrong.vi: Đáp án là nghỉ hè. Hoa phượng nở vào mùa hè.
-> DOK 2: nối một dấu hiệu mùa (hoa phượng, bài 2) với một mốc trong năm. "Flame trees are red" dạy ở ví dụ hai ô Summer holiday.
+> DOK 2: nối một dấu hiệu mùa (hoa phượng, bài 2) với một mốc trong năm. "Flame trees are red" dạy ở ví dụ hai ô Summer holiday; từ SK-070 lô 2 ví dụ không còn được đọc, bé nối câu chính ô "Summer" bài 2 ("Flame trees bloom red in summer.") với câu chính ô "Summer holiday", gợi ý "hot, sunny days" dẫn bé.
 > Lựa chọn là dịp: ảnh là dấu hiệu cụ thể, `label` gọi tên dịp. Không ảnh hoa phượng nào trong ba lựa chọn (chữ "Flame trees" đã ở `prompt`). Phản hồi nói về dấu hiệu trên ảnh bé chọn, không nói tên đáp án.
 
 #### option q5_tet

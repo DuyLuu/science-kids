@@ -1,6 +1,6 @@
 # SK-070 · Màn Học: nghe hết mới sang trang; thêm câu "Bé có biết?" cho Explorer
 
-Trạng thái: in_progress · **lô 0 done 25/11** (đã commit trong `935e278`; chờ Duy xem trên máy) · **lô 1 done 25/11 (chờ Duy commit / nghe clip VI)**; lô 2–4 chưa làm, kế tiếp lô 2, xem "Nghiệm thu PM lô 1" cuối ticket · Ngày: 2026-11-25 · Phụ trách: ios-dev (chặn nút →, hiện và đọc `fact`), dev (schema, `content-cli`), designer (mẫu màn), content-editor (viết `fact`); phiên chính đóng gói, chạy thử · Tester: tester
+Trạng thái: in_progress · **lô 0 done 25/11** (đã commit trong `935e278`; chờ Duy xem trên máy) · **lô 1 done 25/11** (commit 26/11; chờ Duy nghe clip VI) · **lô 2 done 26/11 (chờ Duy commit / nghe clip VI)**; lô 3–4 chưa làm, kế tiếp lô 3, xem "Nghiệm thu PM lô 2" cuối ticket · Ngày: 2026-11-25 · Phụ trách: ios-dev (chặn nút →, hiện và đọc `fact`), dev (schema, `content-cli`), designer (mẫu màn), content-editor (viết `fact`); phiên chính đóng gói, chạy thử · Tester: tester
 Nguồn: Duy 25/11 (ảnh màn Học Explorer trên iPhone thật: *Bắc Cực* `content/explorer/noi-song-tren-trai-dat/01-bac-cuc.md`, trang 4/5 "Hải mã"); code `apps/ios/Packages/SKKit/Sources/LessonPlayer/Views/ExplorerLearnStep.swift`, `LessonSpeech.swift` (`explorerGroupUtterance`, `autoplayUtterance`), `AudioKit/SpeechPlayer.swift`; SK-043 (Học sách tranh), SK-042 (chế độ "Cả hai" 13/11), SK-016 (không tự đọc khi bật VoiceOver); technical-plan.md B4.1, B4.2; `content/rules.json` (`explorer.authoring.max_words_en` = 8); `content/TEMPLATE.md` (block `explore_groups`); canvas `design/play-ui/options/lesson-less-text/Explorer-A.html`, `Discoverer-A2.html`
 
 Duy nói nguyên văn (25/11): "phần learning này không cho next, phải cho nghe hết ở mỗi slide mới được bấm next. content phần này thêm hook hay là fact gì đó phù hợp lứa tuổi."
@@ -159,7 +159,7 @@ Bé ở màn Học nghe trọn lời của mỗi trang rồi mới sang trang sa
 - [ ] Bản Release lô 0 đã cài lên iPhone của Duy. *(bản Release có lô 0 + lô 1 đã build OK sau lượt sửa tester lô 1; chờ máy của Duy)*
 
 **Các lô 1–4**
-- [ ] Mỗi lô: mọi nhóm có `fact` và `[CẦN KIỂM]`; `validate` 0 lỗi; bảng hệ quả; tester 0 lỗi chặn; gói `check-pack` OK; mở một bài của lô trên iPhone 16. Ghi từng lô vào ticket. *(lô 1 đạt, PM 25/11, "Nghiệm thu PM lô 1"; lô 2–4 chưa làm)*
+- [ ] Mỗi lô: mọi nhóm có `fact` và `[CẦN KIỂM]`; `validate` 0 lỗi; bảng hệ quả; tester 0 lỗi chặn; gói `check-pack` OK; mở một bài của lô trên iPhone 16. Ghi từng lô vào ticket. *(lô 1 đạt, PM 25/11, "Nghiệm thu PM lô 1"; lô 2 đạt, PM 26/11, "Nghiệm thu PM lô 2"; lô 3–4 chưa làm)*
 
 **PM**
 - [x] Cập nhật `technical-plan.md` B4.2 (bảng block dòng `explore_groups`, hình dạng `data` thêm `"fact"`) và B4.1 (luật tự đọc ở Học: nghe xong mới sang trang, các lối thoát). Ghi ngày. *(PM 25/11)*
@@ -209,6 +209,40 @@ Bé ở màn Học nghe trọn lời của mỗi trang rồi mới sang trang sa
 23. **Chữ khung app (nhãn "Did you know?", câu dẫn) theo ngôn ngữ máy, không theo chế độ học: không mở ticket, ghi câu hỏi cho Duy** (câu hỏi 7). Đây là quy ước của cả app từ SK-005, không phải lỗi của SK-070. Đổi nó là quyết định về mô hình ngôn ngữ của sản phẩm.
 24. **Dọn sót nhỏ của lô 0–1 làm ở lượt sửa đầu lô 2**, không đóng gói lại riêng: dòng `>` cũ ở `noi-song-tren-trai-dat/02-nam-cuc.md:109` (vẫn ghi q4 cần ý hải cẩu bơi dưới băng); hình câu hỏi q4 bài Nam Cực có `alt` "A bamboo fence in a garden" (tester lô 1, góp ý). Hình đó app Explorer ẩn nhưng VoiceOver vẫn đọc `alt`, nên phải sửa trong SK-070, không cần ticket riêng.
 
+*Thêm khi nghiệm thu lô 2 (PM 26/11, chế độ auto; chi tiết ở "Nghiệm thu PM lô 2"):*
+
+25. **#5 bài 2 câu q2 đổi sang ý hoa sen nở mùa hè** (phương án c của content-editor; tester lô 2 LC1). Không trả `fact` tiếng ve, vì ý đó chỉ có một nguồn mở được. Không giữ câu ve (phương án a), vì câu DOK 1 mà bé chưa nghe ý đó ở Học.
+26. **Một luật cho câu misconception DOK 2:** `fact` không nói mệnh đề sửa của câu q6 cùng bài. Bằng chứng nằm ở câu chính, tên ô hoặc ảnh ô. Áp cho `winter_means_snow` (#5/3), `touch_only_hands` (#6/4), `four_seasons_everywhere` (#5/4, đã đổi `fact` sang giọt mưa) và mọi bài lô 3–4. Lô 0 (*Bắc Cực*, *Nam Cực* có ý sửa trong `fact`) giữ nguyên, không sửa ngược; xem lại khi Duy góp ý lô 0.
+27. **Tám "ví dụ bắt buộc" của *Thời tiết và các mùa*: xác nhận cả bảng NS2 của content-editor.**
+   - Sunny: chuyển vào `fact`.
+   - Rainy season: "In the south" chuyển vào câu chính.
+   - Tet: giữ một nửa (`fact` gọi tên hoa mai; hoa đào ở câu chính bài 2); bỏ ý so hai miền ở ô này.
+   - Winter: cố ý không đưa vào `fact` (Quyết định 26).
+   - Cloudy, Summer ("trời tối muộn"), Back to school: chấp nhận bỏ.
+   - Vè mười hai tháng: chấp nhận bỏ, giữ `fact` "The shortest month is February." (phương án a). Không câu hỏi nào hỏi tên tháng. Bỏ `fact` để đọc vè thì trang VI khoảng 14 s, quá trần 12 s.
+
+   Các ví dụ này chỉ ghi ở `_topic.md`, không có trong `syllabus.md` (PM grep 26/11), nên PM chốt được. Nếu Duy muốn nghe lại `examples` (câu hỏi mở 3), vè và "Hà Nội không có tuyết" sẽ trở lại.
+28. **5/5 `explore_tet` giữ với một tổ chức đỡ**, ghi "đỡ một phần". Đây là ngoại lệ có ghi của bài học lô 1 mục 1. Lý do:
+   - Flora of China là bộ thực vật chí chuẩn, ghi đúng số cánh ("Petals 5(or 7)");
+   - nguồn hai là Wikipedia, dẫn bài Tạp chí Khoa học ĐH Cần Thơ 2015;
+   - câu có "usually" cho giống mai nhiều cánh.
+
+   Người duyệt chuyên môn mở bài Cần Thơ ở dòng `[CẦN KIỂM]`. Ở lượt sửa đầu lô 3, agent web thử thêm một trang tổ chức (Kew POWO, NParks Flora & Fauna Web, Tropicos): có thì thêm vào dòng, không có thì giữ như hiện nay. Designer chọn ảnh mai đúng loài hoa năm cánh (brief đã ghi).
+29. **Giữ ba câu an toàn ở #6** (6/4 Taste, 6/5 Keep safe, 6/6 Ask first). Không trái G1: G1 nói về **bài** (không làm bài an toàn, nghề, dụng cụ), còn đây là lời dặn trong bài về giác quan (tiền lệ SK-049). Câu 6/4 nói lời dặn kèm lý do, đúng khuôn Quyết định 22 (như ô sứa, ô rết). Góp ý 6 của tester (đổi sang "Your tongue cannot tell what is safe.") không làm: cần nguồn mới, TTS mới mà bé không được thêm gì chắc chắn. Từ lô 3, `fact` chỉ mang lời dặn an toàn khi `_topic.md` có lời dặn bắt buộc mà câu chính chưa mang; tối đa một câu như vậy mỗi bài.
+30. **Từ EN ngoài Starters/Movers** (tester góp ý 3): không đóng gói lại lô 0–2 vì góp ý này.
+   - Từ lô 3: mỗi `fact` có tối đa một từ ngoài Starters/Movers và ngoài từ của chính bài. Bảng bàn giao ghi từ đó kèm lý do.
+   - Lô 0–2: rà chung một lượt sau lô 4 (kế hoạch lô 4).
+   - "Reflect" ở 5/6 `explore_clothes` giữ: VI "hắt lại nhiều nắng" là hình ảnh bé quen (như gương hắt nắng).
+31. **Các góp ý tester lô 2 không đổi chữ:**
+   - Góp ý 4: #6/1 ô Needs ảnh con trâu, `fact` nói con ếch.
+   - Góp ý 5: lặp khuôn "start with" ở #3/4.
+   - Góp ý 7: ô Food from animals ảnh con ếch, `fact` nói cò ăn ếch. Ô này dạy đúng ý "con vật là thức ăn", không có cảnh săn.
+   - Góp ý 9: nguồn 3/3 Start hơi yếu nhưng hai trang cùng chiều; để người chuyên môn xem.
+   - Góp ý 10: VI lô 1 #2/3 "xuống hang của mình". Chữ này đổi ở lô 1 vì máy nghe "giun đất" thành "dùng đất"; "hang" là chỗ dưới đất, sát nguồn MDC ("into its burrows"), không thêm ý mới.
+
+   Không mục nào sai khoa học hay làm bé hiểu sai. Góp ý 4, 5 thành bài học lô 3.
+32. **Câu chính ô Trái tim "Your heart pumps blood around your body." giữ, không mở ticket.** Luật B2 "không máu" nhắm vào cảnh máu, vết thương. Tim bơm máu là kiến thức của bài (SK-049 soạn có chủ ý, dòng `>` dưới ô ghi "không vết thương, không bệnh tim"). Luật "`fact` không chữ máu" của brief lô 2 vẫn áp cho lô 3–4.
+
 **Câu hỏi còn mở cho Duy** (không chặn; PM đã chốt tạm như trên)
 1. Discoverer có thêm "Bé có biết?" không? PM đề xuất: chưa, xem phản hồi lô 0 Explorer trước.
 2. Có cần công tắc trong Góc phụ huynh để tắt chặn (ví dụ khi bé học lại bài cũ) không? PM đề xuất: chưa. Chặn chỉ áp trong một lượt chơi bài, đã có mốc an toàn.
@@ -218,6 +252,7 @@ Bé ở màn Học nghe trọn lời của mỗi trang rồi mới sang trang sa
 6. *(25/11, nghiệm thu lô 0)* Xem lô 0 trên iPhone của Duy (bản Release). Bạn đồng hành lên header (designer đề xuất). Nghe 15 clip VI. Commit. Chi tiết và đề xuất của PM ở "Nghiệm thu PM lô 0" mục 5.
 7. *(25/11, nghiệm thu lô 1)* Ở chế độ chỉ Tiếng Việt, chữ khung app ("Did you know?", "True? Tap the nod…") vẫn hiện theo ngôn ngữ máy. Lựa chọn và đề xuất PM ở "Nghiệm thu PM lô 1" mục 4.
 8. *(25/11, nghiệm thu lô 1)* Nghe clip VI lô 1 (chữ "voọc" có ở 14 clip). Commit lô 1. Chi tiết ở "Nghiệm thu PM lô 1" mục 6.
+9. *(26/11, nghiệm thu lô 2)* Nghe 34 clip VI lô 2 ("đàn ong", "tằm"). Commit lô 2. Chi tiết ở "Nghiệm thu PM lô 2" mục 5.
 
 **Ghi chú PM 25/11:** `technical-plan.md` B4.1 đoạn "Giọng đọc là lựa chọn của hồ sơ" còn ghi `both` = "EN đọc trước, VI đọc nối theo", lệch với SK-042 (Duy 13/11: "Cả hai" chỉ tự đọc EN, VI ở nút nhỏ). PM đã sửa câu đó cùng ngày, ghi nguồn SK-042.
 
@@ -1738,3 +1773,766 @@ Thư mục nghe `/private/tmp/claude-501/-Users-buiduyluu-Documents-personal-sci
 > - đo lại trang VI #1/3 `explore_no_fly`.
 >
 > Cắt clip VI cần nghe từ gói **sau** lượt TTS cuối. Không chạy simulator. Ghi vào mục "Tester lô 2".
+
+## Content-editor lô 2 (26/11)
+
+Trạng thái: **nháp do AI soạn (content-editor), chưa duyệt.** Chế độ auto, làm theo "Brief cho content-editor (lô 2)" và chín điểm "Bài học từ lô 1" (mục 7 trên). Chưa chạy `validate` (phiên này không chạy lệnh; số từ đếm tay theo `countWords`: tách theo khoảng trắng, "grown-up" là một từ). **Chưa mở link nào:** mọi dòng `[CẦN KIỂM]` của `fact` lô 2 ghi "Nguồn đề xuất (chưa mở)"; danh sách ở `docs/backlog/SK-070-lo2-nguon.md` cho agent có web. Không sửa khối `### tray`. Không commit.
+
+**File đã sửa** (chỉ `content/`, cộng hai file ticket):
+- `content/explorer/chuoi-thuc-an/01`…`04`, `_topic.md` (hai note misconception).
+- `content/explorer/thoi-tiet-va-cac-mua/01`…`06`, `_topic.md` (ba note misconception, dòng câu chính ô Rainy season bài 4).
+- `content/explorer/co-the-cua-em/01`…`06`, `_topic.md` (hai note misconception).
+- `content/explorer/noi-song-tren-trai-dat/02-nam-cuc.md`, `_topic.md` (lượt sửa đầu).
+- Dòng `>` ở bài chủ đề khác có Khởi động trỏ sang lô 2: `cay-quanh-em/05` (chanh chua), `cay-quanh-em/07` (sen nở mùa hè).
+- `docs/backlog/SK-070-lo2-nguon.md` (mới).
+
+Mỗi bài có một dòng `> SK-070 lô 2` ở đầu mục Học (ý nào chuyển, ý nào không, vì sao) và các dòng `>` dưới câu hỏi từng nói "ví dụ …" đã sửa.
+
+### 1. Lượt sửa đầu (Quyết định 24)
+
+| Mục | Đã làm | Clip mới |
+| --- | --- | --- |
+| `02-nam-cuc.md` dòng `>` cũ (~109) | Viết lại: ý "seals swim under the ice" ở `fact` ô Seal; câu q4 bản đầu cần ý này, từ 25/11 q4 hỏi thân hình hợp để bơi nên không còn cần. | không |
+| Hình câu q4 bài Nam Cực | `image.brief` đổi sang "Dùng lại hình `explore_land`" (núi tuyết, không có con vật), `alt` chép chỗ gốc "Snowy mountains on icy land" · "Núi tuyết trên vùng đất phủ băng": không nói tên con nào, không có chữ "swim", "body". Schema cho bỏ hình câu hỏi (`image` optional) nhưng `validate` sẽ cảnh báo `image_missing`, nên chọn đổi hình. `explore_land` nay dùng ba chỗ trong bài (ô Học, từ `antarctic`, hình q4), vừa trần ba; app Explorer ẩn hình này nên không tính luật "một ảnh một lần trong lượt quiz". Sửa dòng `>` đầu Quiz, ghi chú hoạ sĩ bài 2, hai dòng bảng ở `_topic.md`. Hình câu q1, q3 vẫn là hàng rào tre như cả chủ đề (brief chỉ giao q4). | không (chỉ `alt`; nếu VoiceOver đọc `alt` từ gói thì cần build lại) |
+| Clip VI Duy báo sai | Chưa có báo. | |
+
+### 2. Sáu mươi sáu câu `fact`
+
+Số từ đếm như câu chính. "Chữ in" = câu chính cộng `fact` (tối đa mười lăm). Cột "Mang ý" ghi khi `fact` mang ý của `examples` (ngoại lệ một luật 4) hay ý chính (ngoại lệ hai), lý do ở dòng `>` dưới ô. Một con số, không quá mười: chỉ "two seasons", "five petals", "two lungs", "Two ears". Lời dặn an toàn nói bằng lý do, không khuôn "look, but never touch".
+
+*Chuỗi thức ăn*
+
+| Bài · ô | `fact.en` (từ) | `fact.vi` | Chữ in | Mang ý |
+| --- | --- | --- | --- | --- |
+| 1 · Need food | Baby sparrows eat caterpillars to grow. (6) | Chim sẻ non ăn sâu để lớn lên. | 12 | ý chính 1 ("grow", ví dụ 1); #3/2 q4 |
+| 1 · Graze | A buffalo has no top front teeth. (7) | Con trâu không có răng cửa ở hàm trên. | 15 | |
+| 1 · Hunt | Its round face helps it hear tiny sounds. (8) | Khuôn mặt tròn giúp cú nghe được những tiếng rất nhỏ. | 15 | |
+| 1 · Fed by people | Silkworms need people to bring them leaves. (7) | Con tằm cần người mang lá tới cho ăn. | 13 | |
+| 2 · Food from plants | Many caterpillars eat their own eggshell first. (7) | Nhiều chú sâu ăn vỏ trứng của mình trước tiên. | 12 | |
+| 2 · Food from animals | Egrets wade in fields to eat frogs. (7) | Con cò lội ruộng tìm ếch để ăn. | 11 | ví dụ 2 (#3/4 q2) |
+| 2 · Arrow | The arrow always points to the eater. (7) | Mũi tên luôn chỉ tới con vật ăn nó. | 13 | ví dụ 1, 2; ý chính 3 (q6) |
+| 2 · Food chain | Grasshoppers jump far with their long back legs. (8) | Châu chấu nhảy thật xa nhờ đôi chân sau dài. | 15 | |
+| 3 · Start | Rice needs lots of sun to grow. (7) | Cây lúa cần thật nhiều nắng để lớn. | 14 | |
+| 3 · Middle | Mice can squeeze through tiny holes. (6) | Những chú chuột lách được qua lỗ rất nhỏ. | 14 | |
+| 3 · End | An owl sees well in the dark. (7) | Con cú nhìn rõ trong bóng tối. | 12 | |
+| 3 · The whole chain | Rice even helps feed the owl! (6) | Cây lúa còn giúp nuôi cả con cú đấy! | 13 | ví dụ 3, chữ khác (q6 áp sang chuỗi khác) |
+| 4 · Same start | In the sea, chains start with tiny plants. (8) | Dưới biển, chuỗi thức ăn bắt đầu từ cây tí hon. | 14 | |
+| 4 · Food for many | Sparrows come in big groups to eat rice. (8) | Chim sẻ kéo đến thành đàn đông để ăn lúa. | 14 | ví dụ 2 (q3) |
+| 4 · Eats many foods | A frog blinks to help it swallow food. (8) | Con ếch chớp mắt để giúp nuốt thức ăn xuống. | 15 | |
+| 4 · Compare | Mice are part of lots of food chains. (8) | Loài chuột có mặt trong rất nhiều chuỗi thức ăn. | 15 | ý chính 2 (ngoại lệ hai) |
+
+*Thời tiết và các mùa*
+
+| Bài · ô | `fact.en` (từ) | `fact.vi` | Chữ in | Mang ý |
+| --- | --- | --- | --- | --- |
+| 1 · Sunny | Looking at the Sun can hurt your eyes. (8) | Nhìn vào Mặt Trời có thể làm hại mắt em. | 15 | ví dụ 1 (lời dặn an toàn bắt buộc) |
+| 1 · Cloudy | Clouds are made of tiny water drops. (7) | Đám mây được tạo nên từ những giọt nước nhỏ xíu. | 15 | |
+| 1 · Rainy | After rain, the ground has a special smell. (8) | Sau cơn mưa, mặt đất có một mùi rất riêng. | 14 | |
+| 1 · Cold | A coat keeps your own warmth inside. (7) | Áo khoác giữ hơi ấm của chính em ở bên trong. | 15 | |
+| 2 · Four seasons | When we have summer, Australia has winter. (7) | Mình đang mùa hè thì nước Úc đang mùa đông. | 15 | |
+| 2 · Spring | Bees come back to the blossoms in spring. (8) | Mùa xuân, ong lại bay về với những bông hoa. | 15 | |
+| 2 · New leaves | Buds keep baby leaves safe in winter. (7) | Chồi cây giữ cho lá non an toàn suốt mùa đông. | 14 | |
+| 2 · Summer | Cicadas sing loudly as lotus flowers open. (7) | Tiếng ve kêu râm ran khi hoa sen nở. | 13 | ví dụ 2, 3 (q2; *Cây quanh em* 7 w1) |
+| 3 · Autumn | Some leaves turn yellow when their green fades. (8) | Có những chiếc lá ngả vàng khi màu xanh nhạt dần. | 15 | ví dụ 1 (q2) |
+| 3 · Winter | Fog is a cloud that touches the ground. (8) | Sương mù là mây sà xuống sát mặt đất. | 15 | |
+| 3 · Red leaves | Cold, sunny days help leaves turn bright red. (8) | Ngày lạnh có nắng giúp lá chuyển đỏ rực. | 15 | |
+| 3 · Short days | Hens lay fewer eggs on short days. (7) | Khi ngày ngắn, gà mái đẻ ít trứng hơn. | 15 | |
+| 4 · Rainy season | Many warm places have just two seasons. (7) | Nhiều nơi ấm áp chỉ có hai mùa. | 15 | ý chính 1 bằng ví dụ thế giới; câu chính đổi (mục 3) |
+| 4 · Dark clouds | Dark clouds look dark because they are thick. (8) | Mây đen trông tối vì đám mây rất dày. | 15 | |
+| 4 · Dry season | Some frogs sleep underground until rain comes. (7) | Có loài ếch ngủ dưới đất cho tới khi mưa về. | 15 | |
+| 4 · Rice fields | Unlike most plants, rice can grow in water. (8) | Không như phần lớn các loài cây, lúa mọc được trong nước. | 14 | |
+| 5 · Twelve months | The shortest month is February. (5) | Tháng ngắn nhất trong năm là tháng Hai. | 11 | |
+| 5 · Tet | Most of these flowers have five petals. (7) | Phần lớn những bông hoa này có năm cánh. | 15 | |
+| 5 · Summer holiday | Sand is tiny bits of rocks and shells. (8) | Hạt cát là những mảnh đá và vỏ sò nhỏ xíu. | 14 | |
+| 5 · Back to school | Many birds fly somewhere warm after summer. (7) | Hè qua, nhiều loài chim bay tới nơi ấm áp. | 14 | |
+| 6 · North | Some winters are colder than a freezer! (7) | Có nơi mùa đông còn lạnh hơn cả ngăn đá tủ lạnh! | 12 | |
+| 6 · South | Snails like to come out on rainy days. (8) | Những chú ốc sên thích bò ra ngoài vào ngày mưa. | 15 | |
+| 6 · Clothes | White clothes stay cooler in the sun. (7) | Quần áo trắng mặc dưới nắng mát hơn. | 15 | |
+| 6 · Again and again | Each spring, swallows return to old nests. (7) | Mỗi mùa xuân, chim én lại bay về tổ cũ. | 13 | |
+
+*Cơ thể của em*
+
+| Bài · ô | `fact.en` (từ) | `fact.vi` | Chữ in | Mang ý |
+| --- | --- | --- | --- | --- |
+| 1 · Needs | Frogs can drink water through their skin. (7) | Loài ếch uống nước được qua lớp da của mình. | 13 | |
+| 1 · Groups | Only birds have feathers today. (5) | Ngày nay, chỉ loài chim có lông vũ. | 12 | |
+| 1 · Mammals | Buffaloes have hair, but only a little. (7) | Con trâu có lông, nhưng chỉ lưa thưa thôi. | 13 | |
+| 1 · People | Bats and whales are mammals, like you! (7) | Con dơi và cá voi cũng là động vật có vú, giống em! | 13 | |
+| 2 · Hands | Your thumb can touch your other fingertips. (7) | Ngón tay cái chạm được vào đầu các ngón tay khác. | 12 | |
+| 2 · Elbows and knees | Your knees can only bend one way. (7) | Đầu gối chỉ gập được một chiều. | 13 | |
+| 2 · Legs and feet | Your longest bone is in your leg. (7) | Khúc xương dài nhất của em nằm ở chân. | 15 | |
+| 2 · Working together | Even standing still uses lots of parts. (7) | Cả lúc đứng yên, em cũng dùng nhiều bộ phận. | 15 | |
+| 3 · Inside you | Tummy rumbles are air moving inside you. (7) | Tiếng bụng sôi là do hơi chuyển động bên trong. | 13 | ví dụ 2 (gợi ý q6) |
+| 3 · Heart | A mouse's heart beats much faster than yours. (8) | Tim của chú chuột đập nhanh hơn tim em rất nhiều. | 15 | |
+| 3 · Lungs | Your two lungs are not the same size. (8) | Hai lá phổi của em không to bằng nhau. | 13 | |
+| 3 · Stomach | It stretches in your tummy as you eat. (8) | Dạ dày căng ra trong bụng em khi em ăn. | 15 | ví dụ 2 (q2) |
+| 3 · Brain | Your brain floats safely inside your hard skull. (8) | Bộ não nằm nổi an toàn trong hộp sọ cứng. | 13 | ví dụ 2 (gợi ý #6/4 w1) |
+| 4 · See | Your eyes need light to see anything. (7) | Mắt em cần có ánh sáng mới nhìn thấy được. | 12 | |
+| 4 · Hear | Your ears help you keep your balance. (7) | Đôi tai giúp em giữ thăng bằng. | 12 | |
+| 4 · Smell | Smells travel through the air to your nose. (8) | Mùi hương bay trong không khí tới mũi em. | 13 | |
+| 4 · Taste | Ask a grown-up, because some things are unsafe. (8) | Em hãy hỏi người lớn, vì có những thứ không an toàn. | 13 | ví dụ 3 (lời dặn an toàn bắt buộc) |
+| 4 · Touch | Your skin sweats to cool you down. (7) | Làn da em đổ mồ hôi để giúp em mát hơn. | 13 | |
+| 5 · See | Bees can see colours that people cannot. (7) | Loài ong thấy được những màu mà người không thấy. | 14 | |
+| 5 · Smell | Dogs know their family by smell. (6) | Chú chó nhận ra người nhà nhờ mùi. | 13 | |
+| 5 · Hear | Two ears tell you where sounds come from. (8) | Hai cái tai giúp em biết tiếng động từ đâu tới. | 15 | |
+| 5 · Keep safe | Move away from danger, then tell a grown-up. (8) | Em tránh xa chỗ nguy hiểm, rồi báo cho người lớn. | 13 | ý chính 3 (ngoại lệ hai; lời dặn an toàn) |
+| 6 · Tastes | Tiny bumps help your tongue taste. (6) | Những nốt nhỏ xíu giúp lưỡi em nếm được vị. | 14 | |
+| 6 · Touch | Jackfruit is the biggest fruit on trees. (7) | Quả mít là loại quả to nhất mọc trên cây. | 15 | |
+| 6 · Many senses | You see, smell, taste and feel it. (7) | Em nhìn, ngửi, nếm và sờ được quả xoài. | 13 | bốn ví dụ bắt buộc (q6) |
+| 6 · Ask first | Some things look tasty but are not food. (8) | Có thứ trông ngon nhưng không phải đồ ăn. | 14 | lý do của lời dặn (khớp hai món bẫy Chơi) |
+
+**Lệch Quyết định 21** (`fact` mang ý cần mà không có chi tiết bất ngờ): #3/2 Arrow (quy ước mũi tên), #5/2 Summer (hai dấu hiệu mùa cho q2 và *Cây quanh em* 7 w1), #6/6 Many senses (bốn ví dụ bắt buộc). Đã thử câu có chi tiết bất ngờ nhưng mất ý cần hoặc quá tám từ.
+
+### 3. Một câu chính đổi, một gợi ý đổi
+
+| Bài · chỗ | Cũ (EN · VI) | Mới (EN · VI) | Lý do |
+| --- | --- | --- | --- |
+| #5/4 ô `explore_rainy_season`, câu chính | Heavy rain falls, then it stops. · Mưa to trút xuống, rồi tạnh. | In the south, heavy rain falls, then stops. (8) · Ở miền Nam, mưa to trút xuống rồi tạnh. | Ý "miền Nam" (ý chính một, câu q6 `four_seasons_everywhere`, gợi ý q6) trước chỉ ở ví dụ bắt buộc một. `fact` phải là ví dụ thế giới (G5) nên đưa "miền Nam" vào câu chính. Ghép ý chính tính lại theo `KeyPointPictures.match`: kết quả không đổi. Không câu Khởi động nào ở chủ đề khác trích câu cũ (grep). |
+| #5/4 q6 `hint.en` | Think of Ho Chi Minh City. | Think of the south. (4) | Thành phố Hồ Chí Minh không còn được đọc ở Học; gợi ý trỏ vào câu chính mới. `hint.vi` giữ ("Em nghĩ tới miền Nam, như Thành phố Hồ Chí Minh nhé."). |
+
+### 4. Bảng soát gần trùng
+
+Soát từng `fact` với câu ví dụ từ vựng, ý chính và `fact` thẻ thưởng **của chính bài** (bài học lô 1 mục 5), rồi với `fact` lô 0–1 và các bài cùng chủ đề. Không câu nào trùng chữ. Các cặp gần ý, giữ có lý do:
+
+| Bài · ô | `fact` | Câu gần | Kết |
+| --- | --- | --- | --- |
+| #3/2 Arrow | The arrow always points to the eater. | Từ `arrow`: "The arrow goes from grass to grasshopper." | Giữ: câu ví dụ nói một chuỗi, `fact` nói quy tắc (q6 cần). Khác chữ. |
+| #3/4 Same start | In the sea, chains start with tiny plants. | Câu chính "Both chains start with a plant."; từ `same`: "Both chains start with rice." | Giữ: cùng khuôn "start with" có chủ ý (một quy tắc ở nơi khác). Tester xem có nghe lặp không. |
+| #3/1 Hunt, #3/3 End | Its round face helps it hear tiny sounds. · An owl sees well in the dark. | Thẻ cú (#3/1): "An owl turns its head to look back."; từ `hunt`: "An owl hunts mice at night." | Khác ý (tai, mắt, đầu). Ba câu về cú trong chủ đề, mỗi câu một giác quan. |
+| #3/3 Middle | Mice can squeeze through tiny holes. | Thẻ chuột: răng cửa mọc suốt đời; từ `mouse`: "A mouse eats rice in the field." | Khác ý. |
+| #5/2 Spring | Bees come back to the blossoms in spring. | Từ `spring`: "In spring, the days get warmer." | Đã tránh chữ "days get warmer" (bản nháp đầu dùng, đổi). |
+| #5/2 Summer | Cicadas sing loudly as lotus flowers open. | Từ `cicada`: "A cicada sings on a tree."; từ `flower`: "A pink lotus flower grows in the pond." | Khác ý (mùa). |
+| #5/4 Dark clouds | Dark clouds look dark because they are thick. | Từ `dark_cloud`: "Dark clouds often bring rain." | Khác ý (vì sao tối / mang mưa). |
+| #5/1 Cold | A coat keeps your own warmth inside. | #5/3 từ `coat`: "My coat keeps me warm." | Khác bài, khác ý ("của chính em"). |
+| #5/1 Cloudy, #5/3 Winter, #5/4 Dark clouds | ba câu về mây | | Ba ý khác nhau (mây là giọt nước; sương mù là mây sát đất; mây đen vì dày), ở ba bài. |
+| #5/4 Dry season, #5/6 South | Some frogs sleep underground until rain comes. · Snails like to come out on rainy days. | | Hai con vật khác nhau, hai bài cách nhau. Không thêm ý "ếch kêu" (bài học lô 1 mục 3). |
+| #5/5 Back to school, #5/6 Again | birds fly somewhere warm · swallows return to old nests | | Hai nửa của một vòng (đi, về), có chủ ý. |
+| #6/3 Lungs | Your two lungs are not the same size. | Từ `lungs`: "Your lungs are inside your chest." | Bản nháp đầu "Your lungs fill most of your chest." gần trùng, đã đổi. |
+| #6/3 Stomach | It stretches in your tummy as you eat. | Từ `stomach`: "My stomach is full after lunch." | Gần ý (no, căng); khác chữ, giữ. |
+| #6/3 Heart | A mouse's heart beats much faster than yours. | Từ `heart`: "Your heart beats all day and night."; thẻ: "Make a fist. Your heart is that big." | Khác ý. |
+| #6/4 Touch | Your skin sweats to cool you down. | Từ `skin`: "Your skin feels the soft wind."; thẻ da #6/6 "from head to toe" | Khác ý. Không dùng "da lớn nhất" (tester 17/11 N5). |
+| #6/4 Taste, #6/6 Ask first | Ask a grown-up, because some things are unsafe. · Some things look tasty but are not food. | Câu chính #6/6 "Ask a grown-up before you taste." | Lặp lời dặn có chủ ý (hai bài), lý do khác nhau. |
+| #6/4 Hear, #6/2 Working together | Your ears help you keep your balance. · Even standing still uses lots of parts. | | Cùng nguồn thăng bằng (NIDCD), khác ý. |
+| #6/2 Hands | Your thumb can touch your other fingertips. | Thẻ ngón tay: dấu vân tay; từ `finger`: cầm bút chì | Khác ý. |
+| #6/1 Mammals | Buffaloes have hair, but only a little. | Thẻ tóc: "Your hair grows a little every day." | Cùng chữ "a little", khác ý. |
+| #6/5 See | Bees can see colours that people cannot. | #6/4 See: "Your eyes need light to see anything." | Khác bài, khác ý. Không dùng khuôn "X can … things people cannot" ở ô Smell (đã đổi sang "Dogs know their family by smell."). |
+
+Với lô 0–1: không câu nào trùng; "Egrets wade in fields to eat frogs." gần "Egrets can walk in water and fly." (#2/2) và "Crocodiles and egrets like to eat fish." (#1/6) nhưng khác ý (ếch).
+
+### 5. Bảng hệ quả B4 (lô 2)
+
+Ý bé cần mà trước chỉ ở `examples`, và chỗ mới. Không dựa vào khay Chơi. Ý chỉ ở giải thích, phản hồi (bé nghe sau khi chọn) không ghi.
+
+| Bài | Ô (ví dụ) | Ý | Câu cần | Cách xử lý |
+| --- | --- | --- | --- | --- |
+| #3/1 | Need food (1) | thức ăn giúp lớn lên | ý chính 1 | `fact` (chim sẻ non ăn sâu để lớn) |
+| #3/1 | Hunt (2) | cò tự bắt cá | q4 (DOK 2); #3/2 w1 | Không chuyển: bé suy từ `fact` #1/6 "Crocodiles and egrets like to eat fish." và #2/2; #3/2 w1 loại được thỏ (ăn thực vật, #1/6) |
+| #3/1 | Hunt (3) | dùng mắt, tai, mũi | (ý sườn, không câu nào) | Không chuyển; `fact` nói tai cú |
+| #3/1 | Fed by people (1) | gà ăn thóc người rải | q5 (DOK 2) | Ảnh ô thấy bàn tay rải thóc cho gà |
+| #3/2 | Food from animals (2) | cò ăn ếch | #3/4 q2 (DOK 1) | `fact` |
+| #3/2 | Food from animals (3) | chim sẻ ăn sâu | q4 (DOK 2) | `fact` #3/1 Need food (bài trước); `fact` không nói thứ tự |
+| #3/2 | Arrow (1, 2) | mũi tên từ thức ăn tới con ăn | q6 `arrow_means_eats` (DOK 2); ý chính 3 | `fact` ("points to the eater"), không chép chữ "starts at the food" của q6 |
+| #3/2 | Food chain (3) | lúa, chuột, cú | q5 (DOK 2) | Không chuyển: bé biết cú săn chuột (câu chính #3/1 Hunt); câu thành suy luận thật |
+| #3/2 | Food from plants (2) | chuột ăn lúa | q5 (câu hỏi tự nói) | Không cần |
+| #3/3 | The whole chain (3) | cú cũng cần lúa | q6 `end_animal_matters_most` (DOK 2) | `fact` chữ khác, chuỗi khác; q6 vẫn là áp dụng |
+| #3/3 | End (3) | trong chuỗi này không con nào ăn cú | phản hồi q4 | Không cần (sau khi chọn) |
+| #3/3 | Middle (3) | châu chấu hay ở giữa | #3/4 q5 (DOK 2) | Không chuyển: bé biết châu chấu ăn cây (#3/2), cây đứng đầu |
+| #3/4 | Food for many (2) | chim sẻ ăn lúa | q3 (DOK 1) | `fact` |
+| #3/4 | Compare (3) | chuột là thức ăn của cả cú lẫn mèo; ý chính 2 | q4 (DOK 2); ý chính 2 | `fact` ("Mice are part of lots of food chains."), không gọi tên mèo |
+| #3/4 | Eats many foods (4) | mỗi chuỗi chỉ cho thấy một món | q6 `chain_shows_all_food` (DOK 2) | Không chuyển: câu chính "many kinds of insects" đủ bác câu q6; giải thích dạy lại |
+| #5/1 | Sunny (1) | đừng nhìn thẳng Mặt Trời | An toàn bắt buộc | `fact`, nói bằng lý do |
+| #5/1 | Sunny (2) | đội nón khi nắng | #5/2 q4 (DOK 2) | Không chuyển: câu ví dụ từ `sunny` "It is sunny, so I wear a hat."; hiểu biết đời thường |
+| #5/1 | Sunny (3) | quần áo ướt mau khô | q4 (DOK 2) | Không chuyển: câu thành suy luận thật (nắng nóng / mưa làm ướt) |
+| #5/1 | Cloudy (1) | Mặt Trời vẫn ở đó | q6 `sun_gone_when_cloudy` (DOK 2) | Không chuyển: câu chính "hide … for a while" và ảnh tia nắng sau mây; `fact` không dùng chữ q6 |
+| #5/1 | Rainy (1) | mặc áo mưa khi mưa | q1 (DOK 1); #5/4 q1 | Không chuyển: tên "raincoat" · "áo mưa" có chữ "mưa"; câu ví dụ từ `raincoat` |
+| #5/1 | Cold (1, 2) | khăn len; gió lạnh | q5 (DOK 2); #5/4 w1 gợi ý | Không chuyển: khăn len ấm là hiểu biết đời thường; `fact` không nói khăn để q5 không thành nhớ lại |
+| #5/2 | Summer (2, 3) | ve kêu mùa hè; sen nở mùa hè | q2 (DOK 1); q1 lựa chọn sen; q6 phản hồi; *Cây quanh em* 7 w1 | `fact` ("Cicadas sing loudly as lotus flowers open.") |
+| #5/2 | Summer (1) | trời tối muộn (ý chính 3) | #5/6 w2 (DOK 1) | Không chuyển: ý chính ba (Tổng kết), câu ví dụ từ `summer` "Summer days are long and hot.", câu chính #5/3 Short days. Câu hỏi trong bài không cần |
+| #5/2 | Spring (1) | trời ấm dần (ý chính 2) | không câu nào | Câu ví dụ từ `spring` |
+| #5/2 | Four seasons (3) | hết đông là xuân | #5/3 q4 (DOK 2) | Không chuyển: thứ tự mùa ở câu chính |
+| #5/3 | Autumn (1) | có cây lá chuyển vàng | q2 (DOK 1); ý chính 1 | `fact` |
+| #5/3 | Winter (1) | Hà Nội lạnh, không tuyết | q6 `winter_means_snow` (DOK 2) | **Cố ý không chuyển** (bài học lô 1 mục 6): ảnh phố không tuyết là bằng chứng, câu chính nói lạnh và sương mù, gợi ý trỏ mặt đường, giải thích dạy lại. PM xem (mục 8) |
+| #5/3 | Winter (2) | mặc áo khoác mùa đông | q5 (DOK 2) | Câu chính #5/1 Cold, ý chính 2 |
+| #5/3 | Short days (1) | đèn đường bật sớm | gợi ý q3 | Ảnh ô thấy đèn đường đã bật |
+| #5/4 | Rainy season (1) | ở miền Nam, như TP HCM (ý chính 1) | q6 `four_seasons_everywhere` (DOK 2), gợi ý q6 | **Câu chính đổi** ("In the south, …"); `fact` nói hai mùa bằng ví dụ thế giới; `hint.en` q6 đổi (mục 3) |
+| #5/4 | Rainy season (2) | mang áo mưa | q1 (DOK 1) | Không chuyển (tên đồ vật) |
+| #5/4 | Rainy season (3) | vũng nước sau mưa | q4 (DOK 2) | Câu ví dụ từ `puddle`; câu là suy luận trước, sau |
+| #5/4 | Dark clouds (3) | sắp mưa | q4 (DOK 2) | Câu chính, câu ví dụ từ `dark_cloud` |
+| #5/4 | Dry season (1) | tưới cây mùa khô | gợi ý q3; q5 (DOK 2); #5/5 w1 | Không chuyển: q5 thành suy luận thật; câu ví dụ từ `dry_season`; việc bé quen |
+| #5/4 | Dry season (2) | đường khô | gợi ý q2 | Ảnh ô thấy đường khô |
+| #5/5 | Twelve months (1–3) | vè mười hai tháng (bắt buộc) | không câu nào hỏi tên tháng; q6 nói "December" | Không chuyển (không vừa `fact`). q6 dựa vào vòng hạt, câu ví dụ từ `year`, gợi ý. **Câu hỏi PM** (mục 8) |
+| #5/5 | Tet (2) | hoa mai ngày Tết ở miền Nam | q3 (DOK 1) | Ảnh ô Tet là cành mai; `fact` nói về bông hoa đó |
+| #5/5 | Summer holiday (1) | đi biển | q1 (DOK 1) | Ảnh ô là bãi biển; câu ví dụ từ `holiday` |
+| #5/5 | Summer holiday (2) | hoa phượng lúc nghỉ hè | q5 (DOK 2) | Không chuyển: suy từ câu chính #5/2 Summer và câu chính ô này |
+| #5/6 | North (2), South (1) | thu mát, đông lạnh; ấm quanh năm | q3, q6 | q3: #5/3 ô Autumn; q6: hai câu chính và hình bốn mùa |
+| #6/1 | People (1) | mình ăn uống mỗi ngày | q2 (DOK 1) | Câu chính ô Needs, People; việc bé tự biết |
+| #6/1 | Mammals (1–3) | lông, tóc; bú sữa | q3 (DOK 1); q4, q5 (DOK 2) | q3: ảnh vuốt lông mèo, `fact` trâu có lông. Bú sữa: #1/2 (lô 1), gợi ý q4; `fact` cố ý không nói bú sữa |
+| #6/2 | Hands (1) | cầm thìa | q1 (DOK 1) | Câu chính "hold things", gợi ý bữa trưa |
+| #6/2 | Legs and feet (1, 2) | đứng trên bàn chân; ngón chân | q3 (DOK 1); q4 | Câu chính; từ `toe` |
+| #6/3 | Stomach (2) | dạ dày trong bụng | q2 (DOK 1) | `fact` |
+| #6/3 | Stomach (1) | thức ăn đi từ miệng xuống | q4 (DOK 2) | Không chuyển: suy luận thật |
+| #6/3 | Lungs (1) | hai lá phổi trong lồng ngực | q5 (DOK 2) | Không chuyển: từ `lungs` "inside your chest", hình ô Inside you, nhóm Chơi; `fact` không nói tim, ngực |
+| #6/3 | Inside you (2) | bụng sôi | gợi ý q6 | `fact` |
+| #6/3 | Brain (2) | hộp sọ che não | #6/4 w1 gợi ý | `fact` |
+| #6/3 | Heart (2) | đặt tay thấy tim đập | #6/6 w2 gợi ý | Không chuyển: việc bé tự làm |
+| #6/4 | Taste (3) | chỉ nếm thứ người lớn đưa | An toàn bắt buộc | `fact`, nói bằng lý do |
+| #6/4 | Touch (1–3) | da khắp cơ thể; bàn chân, má | q6 `touch_only_hands` (DOK 2); ý chính 3 | **Cố ý không chuyển** (bài học lô 1 mục 6): ảnh bàn chân trần, câu chính "with your skin", từ `skin`; gợi ý q6 trỏ ảnh |
+| #6/4 | Smell (1), Hear (1) | hoa nhài; trống trường | q2, q3 (DOK 1) | Câu chính đủ |
+| #6/5 | Keep safe (1–3) | khói báo người lớn; còi tránh đường; đèn đỏ dừng; ý chính 3 | q3 (DOK 1), q4, q5 (DOK 2) | `fact` mang việc phải làm (ý chính 3), không gọi tên dấu hiệu; q3 đèn đỏ là hiểu biết đời thường |
+| #6/5 | Hear (3) | mưa trên mái | q1 (DOK 1) | Loại trừ (cầu vồng, xoài không có tiếng) |
+| #6/6 | Many senses (1–4) | bốn giác quan cùng lúc (bắt buộc) | q6 `one_sense_at_a_time` (DOK 2) | `fact` gộp bốn ý; q6 áp sang bát phở |
+| #6/6 | Tastes (1, 2) | chanh chua; muối mặn | q1, q2 (DOK 1); *Cây quanh em* 5 w1 | Từ `sour` "A lime tastes sour.", ảnh chanh; đường ngọt là hiểu biết đời thường |
+| #6/6 | Touch (1) | mít có gai | q3 (DOK 1); *Cây quanh em* 1 w1 | Câu chính có "prickly", ảnh quả mít, từ `prickly` |
+| #6/6 | Ask first (2) | bi, xà phòng không phải đồ ăn | Chơi (bẫy) | `fact` nói ý chung (trông ngon mà không phải đồ ăn) |
+
+**Câu Khởi động của chủ đề khác trỏ sang #3, #5, #6** (grep `recall_from.lesson`, chín câu): bảy câu dựa vào câu chính, không đổi (*Bầu trời ngày và đêm* 1 w1, 2 w2, 3 w2; *Lớn lên* 6 w3; *Núi, sông và biển* 2 w2, 3 w2; *Cây quanh em* 1 w1). Hai câu dựa vào ví dụ:
+
+| Câu | Trỏ tới | Ý | Xử lý |
+| --- | --- | --- | --- |
+| *Cây quanh em* 7 w1 ("Lotus flowers bloom in summer.") | #5/2 | sen nở mùa hè | `fact` ô Summer; thêm dòng `>` |
+| *Cây quanh em* 5 w1 ("A lime tastes sweet.", Sai) | #6/6 | chanh chua | Từ `sour`, ảnh ô Tastes; thêm dòng `>` |
+
+Không câu Khởi động nào cần viết lại.
+
+### 6. Thời lượng giọng đầu (ước lượng, chưa có clip)
+
+VI 0,35 giây mỗi âm tiết, EN 0,4 giây mỗi từ, cộng 0,4 giây mỗi đoạn (tên ô, từng câu của câu chính, `fact`). Trang dài nhất VI khoảng **9,6 giây**, không trang nào quá mười giây; EN dài nhất khoảng 8,4 giây. Bản nháp đầu có năm trang VI từ 9,95 tới 10,65 giây; đã rút câu VI.
+
+| Bài | Bốn (năm) trang, VI giây | EN dài nhất |
+| --- | --- | --- |
+| #3/1 | Need 8,2 · Graze 6,8 · Hunt 9,3 · Fed 8,6 | 8,0 (Hunt) |
+| #3/2 | Plants 7,9 · Animals 7,2 · Arrow 7,5 · Chain 8,6 | 8,0 (Chain) |
+| #3/3 | Start 7,9 · Middle 8,6 · End 5,4 · Whole 8,9 | 7,6 |
+| #3/4 | Same 9,3 · Many 9,3 · Many foods 7,9 · Compare 8,6 | 8,0 (Many) |
+| #5/1 | Sunny 7,9 · Cloudy 8,9 · Rainy 7,9 · Cold 8,2 | 7,6 |
+| #5/2 | Seasons 9,6 · Spring 8,2 · Buds 8,6 · Summer 7,5 | 8,0 (Seasons) |
+| #5/3 | Autumn 8,6 · Winter 9,0 · Red 7,9 · Short 7,9 | 8,4 (Short) |
+| #5/4 | Rainy 7,9 · Dark 7,2 · Dry 7,9 · Fields 8,6 | 8,0 (Rainy) |
+| #5/5 | Months 7,5 · Tet 6,8 · Holiday 7,9 · School 7,9 | 8,0 (School) |
+| #5/6 | North 7,9 · South 8,6 · Clothes 9,3 · Again 8,2 | 7,6 |
+| #6/1 | Needs 8,9 · Groups 9,3 · Mammals 9,6 · People 9,6 | 7,6 |
+| #6/2 | Hands 8,9 · Bend 9,6 · Legs 8,9 · Together 9,3 | 8,4 (Legs) |
+| #6/3 | Inside 9,3 · Heart 8,6 · Lungs 6,1 · Stomach 8,9 · Brain 7,5 | 7,6 |
+| #6/4 | See 6,5 · Hear 5,4 · Smell 6,1 · Taste 7,2 · Touch 7,5 | 6,4 |
+| #6/5 | See 9,3 · Smell 8,9 · Hear 9,3 · Keep safe 9,3 | 7,6 |
+| #6/6 | Tastes 8,9 · Touch 8,9 · Many senses 8,6 · Ask 7,9 | 7,6 |
+
+Nếu số thật vẫn cao hơn ước lượng như lô 1 (cộng khoảng hai giây), các trang 9,3 tới 9,6 giây có thể chạm mười hai giây: phiên chính đo và báo, content-editor rút câu VI ở lượt sửa theo tester.
+
+### 7. Chữ nên nghe
+
+**Clip cần sinh:** 66 `fact` × EN, VI = 132 clip; câu chính #5/4 Rainy season (EN, VI) = 2; `hint.en` #5/4 q6 = 1. Tổng 135. Hình câu q4 Nam Cực chỉ đổi `alt` (không clip).
+
+**VI** (VieNeu):
+- Tiếng ở đầu câu: đã thêm chữ dẫn trước danh từ một tiếng ("Con trâu", "Con tằm", "Con cò", "Con cú", "Con ếch", "Con dơi", "Những chú chuột", "Loài chuột", "Loài ếch", "Loài ong", "Chú chó", "Đám mây", "Tiếng ve", "Tiếng bụng sôi", "Hạt cát", "Quả mít", "Đôi tai", "Làn da", "Mùi hương", "Ngón tay cái", "Quần áo trắng"; bài học lô 1 mục 8). Vẫn nên nghe đầu câu: "Chim sẻ non" (#3/1), "Châu chấu" (#3/2), "Tim của chú chuột" (#6/3), "Sương mù" (#5/3), "Mây đen" (#5/4).
+- Chữ dễ đọc sai: "tằm", "lách", "răng cửa", "hàm trên", "vỏ trứng", "tí hon", "chớp mắt", "nước Úc", "chồi cây", "râm ran", "sà xuống", "đỏ rực", "gà mái", "lưa thưa", "dơi", "cá voi", "ngón tay cái", "gập", "khúc xương", "bụng sôi", "lá phổi", "căng ra", "nằm nổi", "hộp sọ", "thăng bằng", "mồ hôi", "nốt nhỏ xíu", "ốc sên", "chim én", "tổ cũ", "ngăn đá", "vỏ sò", "tháng Hai", "năm cánh".
+- Câu có dấu chấm than: #3/3 Whole, #5/6 North, #6/1 People (giọng có nhấn không).
+
+**EN** (Kokoro): "caterpillars", "eggshell", "egrets wade", "squeeze", "phytoplankton" (không dùng; câu nói "tiny plants"), "Australia", "blossoms", "cicadas", "lotus", "fades", "fog", "underground", "February", "petals", "swallows", "freezer", "snails", "thumb", "fingertips", "skull", "tummy rumbles", "mouse's", "jackfruit", "grown-up", "unsafe".
+
+### 8. Còn chưa chắc · câu hỏi cho PM
+
+1. **Nguồn:** chưa mở link nào, nhiều link đoán. Câu dễ yếu (ưu tiên mở): tằm (#3/1 Fed), ếch chớp mắt (#3/4), mùi đất sau mưa (#5/1 Rainy), áo giữ hơi ấm (#5/1 Cold), chồi cây (#5/2 Buds), ong mùa xuân (#5/2 Spring), tim chuột (#6/3), chó nhận mùi (#6/5 Smell), hai tai (#6/5 Hear), tháng Hai (#5/5), hoa mai năm cánh (#5/5). Bốn câu có câu thay sẵn trong bài (tằm, ếch, mùi mưa, áo khoác).
+2. **Chuyên môn xem:** "A buffalo has no top front teeth." (cách nói cho trâu nước); "Cold, sunny days help leaves turn bright red." (nguồn là cây ôn đới, áp cho lá bàng); "Buds keep baby leaves safe in winter." (cây ôn đới); "A frog blinks to help it swallow food." ("blinks" là cách nói gần đúng); "Tummy rumbles are air moving inside you." (cả hơi lẫn dịch); "Your brain floats safely inside your hard skull."; "In the sea, chains start with tiny plants." (thực vật phù du "giống cây").
+3. **Hai misconception cố ý không đưa vào `fact`** (`winter_means_snow` #5/3, `touch_only_hands` #6/4): theo bài học lô 1 mục 6, để câu q6 (DOK 2) không thành nhớ lại; Học vẫn có bằng chứng ở ảnh (phố không tuyết, bàn chân trần) và câu chính. Khác cách làm lô 0 (Bắc Cực, Nam Cực đưa ý sửa vào `fact`). PM chọn: giữ như đã soạn (content-editor đề xuất), hoặc thêm ý sửa vào `fact` (ví dụ #5/3 "Many places have cold winters with no snow."; #6/4 "Even your cheeks can feel the wind.") và chấp nhận câu q6 dễ hơn.
+4. **Bài vè mười hai tháng (#5/5 ô Twelve months)** không còn được đọc. Phương án: (a) giữ `fact` "The shortest month is February." (đã soạn); (b) bỏ `fact` ô này để app đọc vè như cũ (trang VI khoảng mười bốn giây, quá mười hai). Content-editor đề xuất (a): câu q6 không dựa vào vè.
+5. **Câu chính #5/4 đổi** và gợi ý q6 đổi (mục 3): ngoài phạm vi "chỉ thêm `fact`" nhưng cần cho B4 vì ví dụ duy nhất nói nơi của bài không còn được đọc. Cần sinh lại ba clip.
+6. **Lệch Quyết định 21** ở ba câu (mục 2).
+7. Ảnh nhiều ô không thấy vật `fact` nói (luật 7, mỗi ô có dòng `>`): bé nghe điều không thấy. Tester xem có ô nào gây rối (ví dụ ô Clothes #5/6 "White clothes": nếu áo trong hình không trắng).
+8. `validate`: chưa chạy. Phiên chính chạy cho #3, #5, #6 và #4 (bài Nam Cực).
+
+### Chốt nguồn 26/11
+
+Ba agent có web đã mở mọi link (kết quả ở scratchpad phiên chính: `sk070-lo2-nguon-1.md`, `-2.md`, `-3.md`). Content-editor đã chốt **66 dòng `[CẦN KIỂM]`**:
+- mỗi dòng ghi "Nguồn (đã mở 26/11)", tên trang, link đã mở, câu trích nguyên văn;
+- link hỏng hay chặn máy đã thay bằng link agent mở được;
+- không còn dòng "chưa mở", "link đoán".
+
+`docs/backlog/SK-070-lo2-nguon.md` viết lại thành bảng chốt (kết quả, link đã mở, danh sách link hỏng).
+
+**Kết quả:**
+- 49 khớp, không đổi câu.
+- 13 câu đổi.
+- 2 giữ câu, ghi "đỡ một phần": 5/5 Tet, 6/5 Keep safe.
+- 2 giữ câu có lưu ý: 3/3 Start (nguồn hơi yếu, tester mở lại), 6/4 Taste (lời khuyên an toàn).
+
+Bảng "Sáu mươi sáu câu `fact`" (mục 2) giữ làm lịch sử; mười ba dòng dưới thay các dòng tương ứng.
+
+**Câu đổi** (đếm từ như câu chính; VI cùng nội dung EN; mỗi câu đã soát lại: EN tối đa tám từ, chữ in tối đa mười lăm, khay Chơi, chữ khoá câu DOK 2, câu ví dụ từ vựng, VI dưới mười giây)
+
+| id | Cũ (EN · VI) | Mới (EN · VI) | Chữ in | VI ước (giây) | Lý do |
+| --- | --- | --- | --- | --- | --- |
+| 3/1 `explore_need` | Baby sparrows eat caterpillars to grow. · Chim sẻ non ăn sâu để lớn lên. | Baby sparrows eat insects to grow. (6) · Chim sẻ non ăn côn trùng để lớn lên. | 12 | 8,6 | Hai nguồn (Woodland Trust, GWCT) nói côn trùng và nhện, không nói sâu bướm. Câu q4 bài hai (lá cải, sâu, chim sẻ) vẫn xếp được, đã sửa dòng `>`. |
+| 3/1 `explore_hunt` | Its round face helps it hear tiny sounds. · Khuôn mặt tròn giúp cú nghe được những tiếng rất nhỏ. | Its face helps it hear tiny sounds. (7) · Khuôn mặt giúp cú nghe được những tiếng rất nhỏ. | 14 | 9,0 | Nguồn tả mặt cú lợn "heart shaped", không tròn. |
+| 3/1 `explore_fed` | Silkworms need people to bring them leaves. · Con tằm cần người mang lá tới cho ăn. | Silkworms need people to look after them. (7) · Con tằm cần con người chăm sóc. | 13 | 7,9 | Nguồn (Saint Louis Zoo, NIH PMC) nói tằm sống hoàn toàn nhờ người; "mang lá" là suy ra. |
+| 3/4 `explore_many_foods` | A frog blinks to help it swallow food. · Con ếch chớp mắt để giúp nuốt thức ăn xuống. | A frog uses its eyes to help swallow. (8) · Con ếch dùng mắt để giúp nuốt thức ăn. | 15 | 7,5 | Nguồn (Museum of Science Boston, SICB) nói ếch rụt mắt, không phải chớp mắt. |
+| 5/2 `explore_summer` | Cicadas sing loudly as lotus flowers open. · Tiếng ve kêu râm ran khi hoa sen nở. | Lotus flowers open in summer, too. (6) · Hoa sen cũng nở vào mùa hè. | 12 | 6,8 | Câu cũ ghép hai ý, mỗi ý một nguồn. Câu mới có hai nguồn (NC State, RHS). **Mất ý tiếng ve** của câu q2 (xem câu hỏi 1 dưới). |
+| 5/3 `explore_red_leaves` | Cold, sunny days help leaves turn bright red. · Ngày lạnh có nắng giúp lá chuyển đỏ rực. | Cool, sunny days help leaves turn bright red. (8) · Ngày mát có nắng giúp lá chuyển đỏ rực. | 15 | 7,9 | Nguồn nói mát, đêm không đóng băng. Vẫn ghi đỡ một phần cho cây bàng. |
+| 5/4 `explore_fields` | Unlike most plants, rice can grow in water. · Không như phần lớn các loài cây, lúa mọc được trong nước. | Unlike most crops, rice can grow in water. (8) · Không như phần lớn cây trồng, lúa mọc được trong nước. | 14 | 8,2 | Nguồn (UC Riverside) so với cây lương thực chính. |
+| 5/6 `explore_south` | Snails like to come out on rainy days. · Những chú ốc sên thích bò ra ngoài vào ngày mưa. | Snails like damp, wet places. (5) · Những chú ốc sên thích nơi ẩm ướt. | 12 | 7,5 | Một nguồn chỉ nói ốc ưa ẩm; câu mới có hai nguồn (MDC, Science Focus). |
+| 5/6 `explore_clothes` | White clothes stay cooler in the sun. · Quần áo trắng mặc dưới nắng mát hơn. | Light-coloured clothes reflect more sunlight. (5) · Quần áo sáng màu hắt nắng nhiều hơn. | 13 | 9,3 | Sát chữ NWS ("light-colored clothing to reflect heat and sunlight"). Câu đề xuất của agent ("Light colors reflect more sunlight than dark ones.") làm chữ in mười sáu, nên dùng bản năm từ. |
+| 5/6 `explore_again` | Each spring, swallows return to old nests. · Mỗi mùa xuân, chim én lại bay về tổ cũ. | Many swallows come back to old nests. (7) · Nhiều chú chim én bay về tổ cũ. | 13 | 7,5 | Nguồn nói "often", "may"; câu cũ quá tuyệt đối. |
+| 6/2 `explore_together` | Even standing still uses lots of parts. · Cả lúc đứng yên, em cũng dùng nhiều bộ phận. | Keeping your balance uses many body parts. (7) · Muốn giữ thăng bằng, em cần nhiều bộ phận. | 15 | 8,9 | Không nguồn nào nói "đứng yên"; câu mới có hai nguồn (NIDCD, Cleveland Clinic). Gần ý `fact` #6/4 Hear (tai giữ thăng bằng): khác bài, ý bổ sung nhau. |
+| 6/3 `explore_inside` | Tummy rumbles are air moving inside you. · Tiếng bụng sôi là do hơi chuyển động bên trong. | Tummy rumbles are food and air moving. (7) · Tiếng bụng sôi là do thức ăn và hơi chuyển động. | 13 | 9,6 | Nguồn (KidsHealth) nói thức ăn, nước và hơi. Không nói ruột. |
+| 6/5 `explore_bread` | Dogs know their family by smell. · Chú chó nhận ra người nhà nhờ mùi. | Dogs know familiar people by their smell. (7) · Chú chó nhận ra người quen nhờ mùi. | 14 | 8,9 | Nguồn nói "familiar humans". |
+
+Trang VI dài nhất vẫn khoảng 9,6 giây (#6/1 Mammals, People; #5/2 Seasons; #6/2 Bend; #6/3 Inside). Không trang nào quá mười giây.
+
+**Câu giữ, có lý do:**
+- **5/5 `explore_tet`** ("Most of these flowers have five petals."): chỉ Flora of China là tổ chức, nguồn hai là Wikipedia (dẫn Tạp chí Khoa học ĐH Cần Thơ 2015). Không có trang tổ chức thứ hai mở được, và không có câu thay có nguồn trong ba file kết quả. Giữ, ghi "đỡ một phần". Câu hỏi 2 dưới.
+- **3/3 `explore_start`** ("Rice needs lots of sun to grow."):
+  - nguồn: FAO AGRIS (bức xạ mặt trời giới hạn năng suất lúa), NatGeo (cây dùng ánh nắng), phụ một trang FAO khác;
+  - agent xếp "đỡ đủ, hơi yếu". Giữ câu; tester mở lại.
+- **Ba câu an toàn** (6/4 Taste, 6/5 Keep safe, 6/6 Ask first): giữ, lý do:
+  - 6/4 Taste là lời dặn an toàn bắt buộc của bài ("chỉ nếm thứ người lớn đưa cho"). Câu chính ô đó ("You taste with your tongue.") không có lời dặn, nên `fact` không lặp. Hai nguồn đỡ đủ (KidsHealth, Minnesota Poison Control).
+  - 6/5 Keep safe mang ý chính ba của bài ("Stay away and tell a grown-up."), nếu bỏ thì bé không nghe ý chính này trước Tổng kết. Đỡ một phần, vì nguồn chỉ nói khói, lửa.
+  - 6/6 Ask first không lặp lời dặn của câu chính. Câu là một sự thật (đồ trông như đồ ăn), làm lý do cho lời dặn, đỡ đủ (Poison Control, Oregon Poison Center).
+  - G1 ("không làm bài an toàn") nói về cả bài; *Nhìn, ngửi và nghe* đã là bài có ô an toàn từ SK-049. Câu hỏi 3 dưới.
+
+**Clip cần sinh thêm:** 13 câu đổi × EN, VI = 26 clip, thay 26 clip `fact` cũ. Lô 2 chưa đóng gói nên tổng clip `fact` vẫn là 132; cộng 3 clip của mục 3 (câu chính và gợi ý #5/4).
+
+**Chữ VI nên nghe** (cập nhật mục 7):
+- Thêm: "côn trùng" (#3/1), "chăm sóc" (#3/1), "dùng mắt" (#3/4), "ngày mát" (#5/3), "cây trồng" (#5/4), "ẩm ướt" (#5/6), "sáng màu", "hắt nắng" (#5/6), "chim én" (#5/6), "thăng bằng" (#6/2, #6/4), "người quen" (#6/5).
+- Bỏ khỏi danh sách (chữ không còn trong `fact`): "chớp mắt", "râm ran". "lách" (#3/3) vẫn nghe.
+
+**EN nên nghe** (thêm): "insects", "look after", "light-coloured", "reflect", "damp", "crops", "familiar".
+
+**Câu hỏi cho PM** (thêm vào mục 8):
+1. **Câu q2 #5/2** ("Cicadas sing loudly in summer.", DOK 1) nay không còn câu nào ở Học nói tiếng ve. Bé dựa vào hiểu biết đời thường, gợi ý "Think of the sounds of hot days." và món con ve ở kệ Chơi. Phương án:
+   - (a) giữ như vậy (content-editor đề xuất, vì tiếng ve mùa hè là cảnh quen của bé);
+   - (b) tìm thêm nguồn thứ hai cho ý ve kêu mùa hè rồi trả `fact` cũ;
+   - (c) đổi câu q2 sang ý hoa sen. Cần thêm clip.
+2. **5/5 `explore_tet`** chỉ có một tổ chức (Flora of China) đỡ ý "năm cánh". Phương án:
+   - (a) nhận Flora of China là đủ, vì là bộ thực vật chí chuẩn; Wikipedia chỉ là nguồn phụ;
+   - (b) người duyệt chuyên môn mở bài Tạp chí ĐH Cần Thơ 2015 làm nguồn hai;
+   - (c) bỏ `fact` ô Tet. App sẽ đọc lại ví dụ, trang dài hơn.
+   Content-editor đề xuất (a) hoặc (b).
+3. **Ba câu an toàn** ở #6 (lý do giữ ở trên). PM xác nhận giữ, hay muốn đổi 6/4 Taste và 6/5 Keep safe sang một sự thật về cơ thể. Nếu đổi 6/5, ý chính ba không còn ở Học.
+
+## Phiên chính: đóng gói và chạy thử lô 2 (26/11)
+
+- **Mở link:** ba agent có web mở link của 66 câu (#3: 14 đỡ đủ, 2 một phần; #5: 20 đủ, 4 một phần; #6: 24 đủ, 2 một phần). Kết quả có trích nguyên văn ở scratchpad `sk070-lo2-nguon-1.md`, `-2.md`, `-3.md`. Content-editor chốt nguồn ("Chốt nguồn 26/11"): 13 câu đổi.
+- `validate content`: 0 lỗi, 152 cảnh báo cũ. TTS lại `chuoi-thuc-an`, `thoi-tiet-va-cac-mua`, `co-the-cua-em`, `noi-song-tren-trai-dat`: exit 0. Whisper còn nghe lệch 4 câu: "tằm" → "tầm", "ong" → "ông", "gập … chiều" → "gặp … triều", "trông" → "trong" (tester đã cắt vào thư mục nghe). Build gói exit 0, `check-pack` OK. Gói có **158 `fact`** (32 lô 0, 60 lô 1, 66 lô 2). Bản Release build OK (chưa cài máy thật).
+- **Chạy thử một lần trên iPhone 16** (bản Debug, gói mới; ảnh ở `/private/tmp/claude-501/-Users-buiduyluu-Documents-personal-science-kids/2e25a331-48c3-4725-8af8-ae524833a084/scratchpad/sk070-l2-shots/`; xong thì tắt simulator):
+  - #6 bài 3 *Bộ phận bên trong cơ thể*, Cả hai. Trang 1/6 *Bên trong em*: mẩu "Did you know?" hiện "Tummy rumbles are food and air moving." (câu đã đổi khi chốt nguồn). **Ảnh chụp lúc nút còn khoá**: thấy loa, nút → mờ và dải "đang nghe" đang chạy (`01-co-the-3-p1-locked-listening.png`). Các trang Trái tim, Phổi, Dạ dày, Bộ não hiện `fact` đúng chữ.
+  - Trang 2/6, khi nút còn khoá: **vuốt trái bắt đầu từ chip VI → app đứng yên ở 2/6** (`02-p2-vi-chip-swipe-held.png`). Sau khi nghe xong, nút → mở; **vuốt bắt đầu từ loa 72 → sang trang 3/6** (`03-…`).
+  - Trang 4/6, khi đã mở: **vuốt từ bong bóng → sang 5/6**. Ngay sau đó, ở trang 5/6 vừa mở và còn khoá, vuốt từ chip VI → **đứng yên ở 5/6** (`04-…`). Hai cú vuốt gửi liền nhau, không có độ trễ công cụ ở giữa.
+  - #4 bài 3 *Rừng mưa nhiệt đới*: trang 1/5 *Rừng mưa ở Việt Nam* hiện `fact` "Gibbons here sing loudly in the morning." Vuốt từ loa 72 **ngay khi trang vừa mở và còn khoá → đứng yên ở 1/5**, dải "đang nghe" đang chạy (`05-rainforest-vn-speaker-swipe-held-locked.png`).
+  - Các lượt vuốt từ loa ở trang 1 và 3 của #6 bài 3 cách lúc mở trang vài giây vì độ trễ công cụ, nên không tính là bằng chứng khoá. Bằng chứng khoá là 02, 04, 05.
+  - Chưa kiểm: VoiceOver, Giảm chuyển động, iPad, chế độ chỉ Tiếng Việt cho lô 2.
+  - Ghi nhận ngoài phạm vi: câu chính ô Trái tim là "Your heart pumps blood around your body." Câu này có sẵn từ trước SK-070. Luật không chữ "máu" chỉ áp cho `fact`; PM xem có cần nhắc ở lần rà #6 sau.
+
+## Tester lô 2 (26/11)
+
+Phạm vi: F1, F2 cho **66 `fact`** của #3 *Chuỗi thức ăn* (16), #5 *Thời tiết và các mùa* (24), #6 *Cơ thể của em* (26), cộng **rà lại lượt sửa lô 1** (12 câu, hai nguồn LC2, đo lại trang VI #1/3). **Không chạy simulator, không `xcodebuild`** (phiên chính đang dùng iPhone 16). Không sửa `content/`, không commit. Mọi số dưới đây là tôi chạy lại, không chép.
+
+Lệnh đã chạy:
+- `npx tsx src/cli.ts validate ../../content` → 163 file (21 topic, 142 bài), **0 lỗi**, 152 cảnh báo (toàn `md_needs_check`, do 66 dòng `[CẦN KIỂM]` còn chờ người duyệt chuyên môn).
+- Script riêng đọc 16 file markdown: đếm từ như `countWords`, kiểm vị trí `fact` và dòng `[CẦN KIỂM]`, đếm số, đối chiếu với khối `### tray`, Quiz, Khởi động, `_topic.md`.
+- Script riêng đọc gói `content/.build/pack`: đối chiếu chữ gói với markdown, kiểm hash audio có file thật, `afinfo` đo giọng đầu **198 clip** (66 trang × tên ô, câu chính, `fact`) cho cả EN và VI.
+- `curl -sL --compressed -A Mozilla/5.0` **133 link** (136 chỗ dẫn) của 66 dòng `[CẦN KIỂM]`, rồi **đọc nội dung từng trang** (HTML lọc thẻ, PDF qua `pdftotext`) và tìm **257 chuỗi trích nguyên văn**.
+- Soát gần trùng bằng máy (Jaccard trên từ, chuẩn hoá cả dấu tiếng Việt) giữa **158 `fact` của cả gói**, và giữa mỗi `fact` lô 2 với **3.925 câu khác của chính bài** (câu chính, ví dụ, ý chính, `fact` thẻ thưởng, câu ví dụ từ vựng); rồi soát lại bằng mắt.
+- Đọc log Whisper `pipeline/tts-l2.log`, khớp từng dòng ⚑ với 66 câu `fact` VI; cắt clip VI cần nghe.
+- Đọc code app để biết chữ nào thật sự được đọc: `LessonSpeech.swift:122–145, 303–313`, `ExplorerLearnStep.swift:278, 384`, `LessonRecap.swift:52`, `RecapStep.swift:366–378`.
+
+### Đạt
+
+**Chữ (66 `fact`)**
+- 66/66 `#### group` của 16 bài có `fact.en` / `fact.vi` đặt **ngay sau `sentence.vi`**, và **đúng một dòng `> [CẦN KIỂM]` ngay dưới `fact.vi`**. Không ô nào lệch vị trí.
+- Số từ EN: 66/66 ≤ 8 (dài nhất đúng 8, 22 câu). **Chữ in mỗi trang (câu chính + `fact`) 10–15 từ, không trang nào vượt 15** (luật 8). Ngắn nhất `#5/5 explore_months` (10).
+- Con số: đúng 5 câu có số (`two seasons`, `five petals`, `one way`, `two lungs`, `Two ears`), mỗi câu một số, đều ≤ 10 (luật 2).
+- EN và VI cùng nội dung ở 66/66 (luật 1); không thấy chỗ VI thêm hay bớt ý (khác lô 1). Chỗ VI nêu tên con vật mà EN dùng "Its"/"It" (`#3/1 explore_hunt`, `#6/3 explore_food`, `#6/6 explore_mango`) là cố ý, không thêm ý.
+- Không câu nào có máu, cảnh săn mồi chi tiết, cái chết, thiên tai, biến đổi khí hậu; không câu nào so sánh cơ thể làm bé tự ti; `#6` không có chữ "máu" trong `fact` và không có số lớn.
+- `validate`: 0 lỗi, không có `fact_words_en`, `fact_same_as_sentence`, `fact_same_as_reward`, `fact_not_explorer`.
+
+**Nguồn**
+- 133 link: **129 trả 200**, 4 chặn máy 403 (CDC seal-up, Harvard Arboretum, fws.gov hai trang). **Mỗi ô có ít nhất một link mở được**, và tôi đọc trang mở được đó thấy **đúng ý của câu**: chuột "squeeze under gaps ¼ inch" (UC IPM), chồi "hidden inside the buds… tough weatherproof bud scales" (Brooklyn Botanic Garden), chim di cư "fly south to the more hospitable climate" (Stanford), chim én "often return to the same nesting sites year after year" (Rutgers). Bốn trang chặn máy chỉ là nguồn thứ hai → **đúng luật 3**.
+- **257 chuỗi trích**: mọi chuỗi gán cho một trang mở được đều **tìm thấy nguyên văn**. 31 chuỗi không khớp đều là tên trang (18), chuỗi lồng dấu nháy do tôi tách (5), chuỗi nằm trên bốn trang chặn máy (6), và câu Oak "We need light to see things." (link không ở trong dòng; tôi mở riêng, 200, **có câu**).
+- Các câu khoa học đáng ngờ nhất đều có câu đỡ đúng chữ: ADW Bovidae ("their upper incisors are absent" · "dental pad"), MSU P2779 ("The front of the upper jaw is a hard dental pad without teeth"), Saint Louis Zoo + PMC2770533 (tằm "completely dependent on humans"), Museum of Science + SICB (ếch rụt mắt khi nuốt), UH "thefloatingbrain.pdf" ("your brain is actually floating inside of your skull"), Merck ("heart rate 450 to 600 beats per minute") + AHA, OpenStax ("the left lung occupies a smaller volume than the right"), UW–Madison ("Cool, sunny weather will result in the brightest foliage colors"), Flora of China ("Petals 5(or 7)"), ScienceDaily/NatGeo (chó nhận mùi người quen), NWS ("light-colored clothing to reflect heat and sunlight").
+- **3/3 `explore_start` (tester mở lại theo yêu cầu):** AGRIS 200, có câu "Solar radiation is one of the environmental factors that limit the formation of yield components in rice"; NatGeo Photosynthesis 200, có câu về cây dùng nắng; phụ FAO y5682e 200. Hai trang cùng chiều, **đủ đỡ nhưng gián tiếp** (một bản ghi tóm tắt nghiên cứu, một trang nói cây nói chung) — xem Góp ý 9.
+
+**Gói đã build (`content/.build/pack`)**
+- **158/158 `fact`** trong gói (32 lô 0 + 60 lô 1 + **66 lô 2**). Chữ `fact` lô 2 trong gói **khớp 66/66 với markdown** (gói đúng bản chốt nguồn 26/11, kể cả 13 câu đổi).
+- **396/396 clip** của 66 trang (tên ô, câu chính, `fact`; EN và VI) có file thật trong `assets/`, **0 thiếu**.
+- Thời lượng giọng đầu (`afinfo`): **66/66 trang ≤ 9,2 s**, cách trần 12 s rất xa. Dài nhất VI **9,15 s** (`#6/2 explore_bend`: 1,98 + 4,64 + 2,53), rồi 9,14 (`#6/1 explore_humans`), 9,07 (`#6/1 explore_mammals`). Dài nhất EN **8,22 s** (`#5/4 explore_dry_season`). **Ước lượng của content-editor (max VI 9,6 s) lần này sát thật** (hơn thật 0,45 s), khác lô 1 (thấp hơn thật 2,2 s) — công thức 0,35 s/âm tiết dùng được.
+
+**Khay Chơi, Quiz, Khởi động**
+- Đọc khối `### tray` của cả 16 bài: **không `fact` nào đẩy bé xếp sai** (bài học lô 1 mục 2). Không câu nào dùng con số hay chữ trùng tên một nhóm Chơi mà vật đó không thuộc. Hai câu còn **đỡ** phần Chơi: `#6/1 explore_mammals` ("Buffaloes have hair") khớp trâu ở nhóm "Farm animal"; `#6/6 explore_ask` ("Some things look tasty but are not food.") khớp hai món bẫy (bi, xà phòng).
+- Chín câu Khởi động của chủ đề khác trỏ sang #3, #5, #6 (`recall_from.lesson`): tôi đọc cả chín. Bảy câu dựa vào câu chính, vẫn đúng. Hai câu dựa vào ví dụ: *Cây quanh em* 7 w1 (sen nở mùa hè) nay có `fact` ô Summer đỡ đúng; *Cây quanh em* 5 w1 (chanh chua) dựa vào ảnh ô Tastes và kệ Chơi (nhóm "Sour" có quả chanh) — **không** dựa vào câu ví dụ từ `sour` như bảng ghi (xem Nên sửa 1).
+- Hai misconception cố ý không đưa vào `fact` (`winter_means_snow`, `touch_only_hands`): tôi đọc q6 và ảnh của hai ô, cách làm nhất quán với bài học lô 1 mục 6. `#5/4` thì ngược lại (xem Nên sửa 6).
+
+**Giọng VI (máy tự kiểm)**
+- Lượt TTS lô 2 sinh **đúng 66 clip `fact` VI mới** (16 + 25 + 26, trong đó #5 có thêm clip câu chính mới), nên **cả 66 câu đều đã qua Whisper hai lượt**. Chỉ **4 clip bị đánh dấu** (6%; lô 1 là 6/60), đúng bốn câu phiên chính báo. Không clip `fact` nào bị "cụt cuối" hay "ngắt quá 0,8 s".
+
+**Rà lại lượt sửa lô 1**
+- **12/12 câu đổi đã vào gói đúng chữ**: cua "A crab's claws are not for walking." · "Cua không dùng càng để bò."; Milk "Only a few mammals lay eggs."; Meat-eaters bỏ "both"; sứa "Keep away from jellyfish on the sand."; dây leo "…to grab something."; giun "Worms breathe through their skin." (hết chữ "damp"); rết "A centipede can bite, so never touch it."; bốn câu VI rút gọn; gợi ý q6 `#2/4` nay "Remember what the pond gives tadpoles." · "…cái ao cho nòng nọc những gì nhé." (`04-noi-song-cua-con-vat.md:542–543`).
+- **Hai nguồn LC2 mở được hôm nay:** PMC7152457 → 200, có đúng câu "Unlike dogs and cats, rabbits lack footpads… their feet are covered with thick coarse fur"; ASU Ask A Biologist → 200, có cả ba câu được trích ("By attaching their tube feet to rocks…", "pull themselves along the rocky bottom", "One thing you can see with both the urchin and the starfish are their tube feet"). Thêm: rabbit.org nay 301 → `…/health/treating-sore-hocks/` 200, có câu "a thick pad of wool". **LC2 đóng.**
+- **Đo lại trang VI `#1/3 explore_no_fly`: 9,77 s** (2,03 + 4,60 + 3,14), giảm 1,4 s so với 11,2 s ở lô 1. Trang VI dài nhất của lô 1 bây giờ là `#2/2 explore_slow_plants` **9,82 s**. Không trang nào của lô 0–2 quá 10 s.
+
+### Lỗi chặn
+
+**LC1 · Câu q2 của #5 bài 2 (DOK 1) không còn bằng chứng nào trong bài.**
+`content/explorer/thoi-tiet-va-cac-mua/02-mua-xuan-va-mua-he.md:191–194` (ô Summer) và `:378` (q2)
+- Bước tái hiện: mở #5 bài 2 → Học bốn trang → Chơi → Quiz câu 2 "Cicadas sing loudly in summer." · "Mùa hè, ve kêu râm ran." (true_false, DOK 1, một lần thử).
+- Mong đợi: ý "ve kêu mùa hè" bé đã nghe ở Học (luật 6; `_topic.md:466` ghi thẳng "bài 2 q2 cần 'cicadas sing loudly' (ví dụ ô Summer)"; luật chung của chủ đề: "câu hỏi chỉ dùng chữ đã dạy trong bài").
+- Thực tế: `fact` ô Summer đổi ngày 26/11 sang hoa sen, nên ý ve mất; `examples.2` ("cicadas sing loudly") không còn được đọc; từ `cicada` có trong `vocab` nhưng **không nằm trong `term_keys`** của bài (`term_keys: season, spring, summer`), nên trang Từ mới không hiện và không đọc nó; kệ Chơi chỉ nói món "Cicada" · "Con ve" thuộc nhóm "Animal" và lời "dấu hiệu của mùa xuân và mùa hè" — không nói ve kêu, không nói riêng mùa hè. Sau khi rà cả bài, **không chỗ nào bé nghe hay thấy ý của câu q2**.
+- Content-editor đã nêu ở "Chốt nguồn 26/11", câu hỏi PM 1; tôi nâng thành lỗi chặn vì đây là câu DOK 1 và là ràng buộc ghi sẵn ở `_topic.md`.
+- Ghi thêm cho ba phương án: tôi thử tìm nguồn thứ hai cho ý "ve kêu mùa hè" bằng máy — MDC "Annual cicadas" mở được ("dog day cicadas because they are present as adults during the so-called dog days of summer"), nhưng UMN Extension 403, NPS 404, PSU Extension 404. Nghĩa là phương án (b) còn phải tìm thêm; (c) đổi q2 sang hoa sen là chắc tay nhất nhưng tốn hai clip (và hoa sen đang là lựa chọn sai của q1).
+
+### Nên sửa
+
+1. **Bảng hệ quả B4 dựa vào "câu ví dụ từ vựng", nhưng app không bao giờ đọc hay in `vocab.example`.** Trang Từ mới chỉ hiện các từ trong `word_list.term_keys` và khi chạm **chỉ đọc `term`**, không đọc câu ví dụ (`ExplorerLearnStep.swift:278, 384` — `session.utterance("word.\(term.key)", term.term)`; `LessonSpeech.swift:139` chỉ thêm `…?.term`; Tổng kết cũng vậy, `RecapStep.swift:369`). Ngoài ra mỗi bài còn 1–3 từ `tier: extra` **không có trong `term_keys`** nên bé không gặp cả từ lẫn câu: `#3/2 caterpillar, grasshopper` · `#5/1 cloudy, raincoat` · `#5/2 flower, cicada` · `#5/4 puddle, dark_cloud` · `#5/5 holiday, festival` · `#6/2 toe, finger` · `#6/6 sour, bitter, prickly`… Các dòng bảng viết "Câu ví dụ từ `sunny`/`raincoat`/`puddle`/`holiday`/`toe`/`sour`/`prickly`/`dry_season`/`spring`/`summer`" vì vậy **không phải bằng chứng**. Tôi rà lại từng dòng: may là mỗi dòng còn ảnh ô, câu chính hoặc kệ Chơi đỡ (q1 #5/1 có món "Raincoat → Rainy"; q1 #6/6 có "Lime → Sour"; q3 #6/6 có "prickly" ở câu chính), nên không có hậu quả thứ hai — nhưng lý do ghi trong bảng sai và lô 3–4 sẽ chép lại. Đề nghị: sửa căn cứ của các dòng đó (ghi ảnh / kệ Chơi / câu chính), và nếu muốn giữ một từ làm bằng chứng thì đưa nó vào `term_keys`. Dòng `>` trong bài cũng cần sửa: `co-the-cua-em/06-nem-va-so.md` (q1, q3) và `cay-quanh-em/05-rau-qua-ta-an-la-phan-nao-cua-cay.md:84` ("bé dựa vào câu ví dụ từ `sour`").
+2. **Sáu "ví dụ bắt buộc" của `_topic.md` nay không còn được đọc mà chưa ghi lại quyết định.** `thoi-tiet-va-cac-mua/_topic.md:142, 143, 154, 161, 178, 179, 181` đánh dấu "Ví dụ bắt buộc" (ràng buộc nội dung của chủ đề, không phải chỉ là gợi ý): ô Cloudy ("the Sun is still there"), ô Summer ("it gets dark late"), ô Winter ("Hanoi is cold, but has no snow"), ô Twelve months (vè ba câu), ô Tet (**hoa đào miền Bắc + hoa mai miền Nam**), ô Back to school ("in September"). Lô 2 chỉ xử lý ô Rainy season (đưa "In the south" vào câu chính) và nêu ô Twelve months cho PM. Nặng nhất là **ô Tet**: cặp ví dụ là chỗ duy nhất bài nhắc cả hai miền, nay im tiếng, mà dòng `>` ở q3 (`05-muoi-hai-thang.md:419`) vẫn ghi "bài chỉ nhắc hai miền ở ô Tet" → ghi chú sai và ý hai miền biến mất. Đề nghị: PM chốt từng ô (chuyển vào câu chính / chấp nhận bỏ), rồi sửa `_topic.md` và dòng `>`.
+3. **`#5/5 explore_tet`: "these flowers" không có chỗ bám trong chữ bé nghe.** `05-muoi-hai-thang.md:149–150`. Trang đọc "Tet · Tet comes near the start of the year. · Most of these flowers have five petals." — câu chính không nhắc hoa nào, nên "these flowers" (VI: "những bông hoa này") chỉ bám vào tấm ảnh. Ở chế độ chỉ nghe, với VoiceOver (`alt` chỉ nói "Yellow blossoms on a branch"), và nếu ảnh chọn là giống mai nhiều cánh thì câu còn trái ảnh. Đề nghị nêu tên hoa: "Mai flowers usually have five petals." (6 từ) · "Hoa mai thường có năm cánh." — cũng trả lại một phần ý "hoa mai" đã mất ở mục 2.
+4. **`#3/2 explore_arrow` chép gần nguyên văn `examples.2`** — `02-chuoi-thuc-an-la-gi.md:163`. `fact` "The arrow always points to the eater." với ví dụ hai "the arrow points to the eater" (máy đo Jaccard **0,86**, chỉ thêm chữ "always"), và gần ý chính ba "The arrow goes from food to eater." (0,62). Đúng loại lỗi "Nên sửa 2" của lô 1 (ô Milk) mà PM đã cho sửa; ngoại lệ một luật 4 cho phép mang **ý**, không phải chép chữ. Đề nghị viết lại, vẫn giữ ý cho q6 (ví dụ "Follow the arrow to find the eater." — cần đếm lại từ và soát chữ của q6).
+5. **`#6/3 explore_breathe` có thể trái ảnh.** `03-bo-phan-ben-trong-co-the.md:166–172`: `fact` "Your two lungs are not the same size.", dòng `>` ghi "Hợp ảnh hai lá phổi tô màu", nhưng ảnh là **dùng lại** `explore_lungs` của *Hô hấp* bài 2 (`discoverer/ho-hap/02-duong-di-cua-khong-khi.md:175`), brief chỉ yêu cầu "hai lá phổi tô đỏ son dịu", không nói lá trái nhỏ hơn. Nếu hoạ sĩ vẽ hai lá cân nhau thì bé nhìn thấy điều ngược với câu vừa nghe (luật 7). Đề nghị: thêm yêu cầu vào brief ở bài *Hô hấp* (vùng `content/`, cần ghi vào ticket để người phụ trách sửa) hoặc đổi dòng `>` thành "ảnh không thể hiện được chênh lệch".
+6. **`#5/4` q6 thành gần như nhớ lại, ngược với cách làm cố ý ở `#5/3` và `#6/4`.** `04-mua-mua-va-mua-kho.md:122` `fact` "Many warm places have just two seasons." đứng cùng bài với q6 (`:496–508`) "Every place has four seasons." (Sai, DOK 2), gợi ý "Think of the south.", giải thích "The south has rainy and dry seasons.". Câu `fact` bác thẳng mệnh đề của q6, chỉ khác chữ. Trong khi đó `winter_means_snow` và `touch_only_hands` **cố ý** không đưa ý sửa vào `fact` để giữ DOK 2. Đề nghị PM chốt một cách làm cho cả lô (nếu giữ DOK 2 thì đổi `fact` ô Rainy season sang một chi tiết khác của mùa mưa).
+7. **`#6/4 explore_see`: câu trích đỡ đủ nhất lại không có link trong dòng.** `04-nam-giac-quan-cua-em.md:123`. Dòng ghi RMG (PDF, có "We see things when light enters our eyes.") + NEI (tự ghi "đỡ một phần"), rồi nói câu "We need light to see things." nằm ở "một bài học khoa học tiểu học Anh (link ở `docs/backlog/SK-070-lo2-nguon.md`)". Luật 3 đòi link ngay trong dòng `[CẦN KIỂM]`. Tôi đã mở trang Oak National Academy (200) và **có đúng câu đó** — đề nghị đưa link Oak vào dòng, thay chỗ NEI.
+8. **Tên trang trong dòng `[CẦN KIỂM]` lệch tên thật ở khoảng mười chỗ** (nội dung trích thì đúng; người duyệt chuyên môn dùng tên để tìm lại): `#3/2 explore_arrow` và `#3/3 explore_whole` ghi "Food chains and food webs" — trang Science Learning Hub tên thật "Marine food webs"; `#5/2 explore_seasons` ghi "What Causes the Seasons?" — ASU tên thật "The Reason Earth Has Seasons"; `#5/5 explore_holiday` ghi "What is sand?" — NOAA tên thật "How does sand form?"; `#5/6 explore_clothes` ghi "Heat Safety Tips and Resources" — NWS tên thật "During a Heat Wave"; `#6/5 explore_bread` ghi "Dogs' brains and scents" — NatGeo tên thật "Dog Brains Link Pleasure With Owner's Scent"; `#6/5 explore_listen` ghi "Localize" — Exploratorium tên thật "Find that Sound Activity"; nhỏ hơn: "Jumping: leg work" (thật "How the legs work"), "Is a thumb a finger?" (thật "Is the thumb a finger and what is its function?"), "All About Heart Rate (Pulse)" (thật "All About Heart Rate"), "Nature curiosity: why birds have feathers" (thật "…Why do birds have feathers and not fur or scales?").
+
+### Góp ý
+
+1. **Bốn clip `fact` VI máy còn đánh dấu** (đã cắt để nghe, mục "Chưa kiểm"): `#3/1 explore_fed` "Con **tằm**…" nghe ra "con tầm"; `#5/2 explore_spring` "Mùa xuân, **ong** lại bay về…" nghe ra "ông"; `#5/4 explore_dark_clouds` "Mây đen **trông** tối…" nghe ra "trong"; `#6/2 explore_bend` "Đầu gối chỉ **gập** được một **chiều**." nghe ra "gặp… triều". Ba trong bốn là tiếng đứng ngay sau dấu phẩy hoặc một tiếng đơn — nếu nghe thấy sai thật thì thêm ngữ cảnh ("con tằm nhà", "đàn ong", "mây đen nhìn tối") như bài học lô 1 mục 8.
+2. **`#5/6 explore_clothes` thêm một khái niệm mới và một chữ VI lạ với bé 5–7 tuổi.** "Light-coloured clothes reflect more sunlight." · "Quần áo sáng màu **hắt nắng** nhiều hơn." Luật 2 nói "không thêm khái niệm mới phải giải thích"; "reflect" / "hắt nắng" là khái niệm vật lý, và bản cũ ("mặc dưới nắng mát hơn") gần bé hơn. Nếu giữ thì cân nhắc VI "Quần áo sáng màu hắt lại nhiều nắng hơn." để câu dễ nghe.
+3. **Vài từ EN của `fact` nằm ngoài Starters/Movers và ngoài từ vựng của chính bài** (luật 1: "từ quen"): `wade`, `fades`, `crops`, `reflect`, `light-coloured`, `fingertips`, `skull`, `rumbles`, `eggshell`, `petals`, `freezer`, `squeeze`, `familiar`, `blossoms`. Ở chế độ "English" bé nghe từ mới mà không có hình riêng. Không phải lỗi (máy không kiểm), nhưng nên có một lượt rà chữ EN cho cả ba lô.
+4. **`#6/1` hai trang liền nhau nói con vật của trang kia**: ô Needs (ảnh **con trâu**) nói "Frogs can drink water through their skin."; ô Mammals (ảnh **con mèo**) nói "Buffaloes have hair, but only a little.". Cả hai đều có dòng `>` luật 7 nên không sai luật, nhưng nghe liền nhau thì dễ lẫn. Đổi chỗ hai câu là xong (ếch sang ô Mammals thì không hợp, nên có thể chỉ đổi ô Needs sang một ý về trâu uống nước).
+5. **`#3/4 explore_same` lặp khuôn ngay trong một trang**: câu chính "Both chains start with a plant." rồi `fact` "In the sea, chains start with tiny plants." (Jaccard 0,36 với câu chính, 0,45 với ý chính). Content-editor đã hỏi "tester xem có nghe lặp không" — nghe trên giấy thì có lặp; chi tiết bất ngờ ("tiny") dễ trôi. Cân nhắc "At sea, the first food is too small to see." (cần nguồn mới) hoặc giữ, ưu tiên thấp.
+6. **`#6/4 explore_taste` là lời dặn, không phải "Bé có biết?"**: "Ask a grown-up, because some things are unsafe." · "Em hãy hỏi người lớn, vì có những thứ không an toàn." Nhãn trên mẩu là "Did you know?" / "Bé có biết?" nên câu mệnh lệnh nghe lệch khung, và nó gần như lặp câu chính của `#6/6` ("Ask a grown-up before you taste."). Luật 5 cho phép (lời dặn bắt buộc của chủ đề, `_topic.md:768`), nên tôi để ở Góp ý; nếu PM muốn giữ lời dặn mà vẫn đúng khung thì nói bằng sự thật, ví dụ "Your tongue cannot tell what is safe." (`#6/6 explore_ask` đã làm đúng kiểu này). Hai câu `explore_warn`, `explore_ask` tôi thấy không trái G1 (G1 nói về **bài**, và bài *Nhìn, ngửi và nghe* có ô an toàn từ SK-049).
+7. **`#3/2 explore_animal_food`**: bé nhìn ảnh **con ếch** (alt "A frog seen from the front") và nghe "Egrets wade in fields to eat frogs." · "Con cò lội ruộng tìm ếch để ăn." Đúng luật (có dòng `>`), đúng chuỗi thức ăn, nhưng là trang duy nhất của lô nói "ăn" chính con vật đang nhìn. Nếu thấy nặng thì đổi ảnh ô sang cảnh cò lội ruộng (ảnh đã có ở `#3/4`).
+8. **`#5/6 explore_again` nên ghi "đỡ một phần"**: trang mở được (Rutgers) nói "return to the same **nesting sites**", còn chữ "old **nests**" chỉ có ở trang FWS đang chặn máy. Câu "Many swallows come back to old nests." vì thế mạnh hơn nguồn mở được một chút.
+9. **`#3/3 explore_start` (nguồn hơi yếu, PM đã biết)**: hai trang mở được nhưng không trang nào nói thẳng "lúa cần **nhiều** nắng" cho người đọc phổ thông — một trang là bản ghi AGRIS của nghiên cứu, một trang nói quang hợp nói chung. Giữ được, nhưng nếu muốn chắc thì tìm trang FAO/IRRI dạng giải thích.
+10. **Lô 1, VI thêm chi tiết EN không có** (sót lại sau lượt sửa): `#2/3 explore_dead` EN "Worms pull dry leaves **underground**." · VI "Giun đất kéo lá khô xuống **hang của mình**." Cùng loại với "được tưới", "thanh tre" đã sửa; rất nhỏ.
+11. **README của thư mục nghe lô 1 còn chữ cũ**: `scratchpad/sk070-l1-nghe-vi/README.txt` vẫn ghi câu cũ cho `01` ("Ngay ngày đầu tiên, gà con…") và `02` ("…xuống dưới đất"), trong khi **file m4a đã là bản mới** (tôi so hash với gói: khớp bản "Những chú gà con mới nở một ngày…" và "…xuống hang của mình"). Chỉ cần sửa README trước khi Duy nghe.
+12. `#5/5 explore_months`: mất vè mười hai tháng nhưng **không câu hỏi nào của chủ đề hỏi tên tháng** (tôi grep cả sáu bài), nên phương án (a) của content-editor không làm hỏng câu nào; đây là quyết định về nội dung bắt buộc (mục Nên sửa 2), không phải về Quiz.
+
+### Chưa kiểm
+
+- **Nghe clip VI**: phiên này không có loa. Tôi cắt **30 clip** vào `/private/tmp/claude-501/-Users-buiduyluu-Documents-personal-science-kids/2e25a331-48c3-4725-8af8-ae524833a084/scratchpad/sk070-l2-nghe-vi/` kèm `README.txt` (chữ, lý do, thời lượng): 01–04 bốn clip máy đánh dấu; 05–16 mười ba câu đổi 26/11 (chữ mới nhất); 17–29 tiếng đầu câu khó ("Châu chấu", "Tim của chú chuột", "Sương mù"), chữ khó ("răng cửa… hàm trên", "lách", "năm cánh", "tháng Hai", "ngăn đá", "lưa thưa", "nằm nổi… hộp sọ", "nốt nhỏ xíu") và ba câu có dấu chấm than; 30 là câu chính mới của `#5/4`.
+- **Clip EN**: máy không tự kiểm EN. Danh sách content-editor đề nghị nghe ("insects", "wade", "eggshell", "light-coloured", "jackfruit", "grown-up", "February", "cicadas"…) chưa ai nghe.
+- **Cân âm lượng (LUFS)** clip `fact` so với câu chính: chưa đo (như lô 0, lô 1).
+- **Ảnh thật của 16 bài**: chưa có file ảnh, tôi chỉ đọc `image.brief` và `alt` để kiểm luật 7. Hai chỗ cần nhìn ảnh mới kết luận được: ảnh mai của `#5/5 explore_tet` (có đúng năm cánh không) và ảnh phổi của `#6/3 explore_breathe` (hai lá có khác cỡ không).
+- **Mọi ca cần máy**: bố cục mẩu "Bé có biết?" với 16 bài mới, Dynamic Type, iPad, VoiceOver, Giảm chuyển động, luồng Học → Chơi → Quiz thật. Phiên này không bật simulator theo luật một máy (phiên chính đang dùng iPhone 16).
+- **Bốn trang chặn máy** (CDC seal-up, Harvard Arboretum, fws.gov ×2): người duyệt chuyên môn mở bằng trình duyệt nếu muốn dùng làm nguồn chính; hiện chỉ là nguồn thứ hai nên không chặn.
+
+### Sửa theo tester lô 2 (content-editor, 26/11)
+
+Nháp do AI soạn, chưa duyệt. Chỉ sửa `content/` và hai file ticket. Không chạy lệnh, không commit. Không sửa khối `### tray`. Không đụng `sk070-l1-nghe-vi/README.txt` (góp ý 11, ngoài vùng).
+
+**Link đã mở sau lượt sửa (agent web, 26/11):**
+- `#5/4 explore_rainy_season`: **đỡ đủ**.
+  - NASA GPM "Anatomy of a Raindrop", https://gpm.nasa.gov/science/anatomy-of-a-raindrop ("Small raindrops, less than 1 millimeter in size … retain a roughly rounded shape").
+  - Met Office "Raindrops and radar", https://www.metoffice.gov.uk/research/weather/observations-research/raindrops-and-radar ("tiny raindrops – those smaller than a millimetre across – are almost perfect spheres.").
+  - Không dùng: USGS (lỗi 405); trang GPM shape-of-a-raindrop (chỉ có video).
+- `#6/3 explore_breathe`: "spongy" có hai nguồn, "soft" không có nguồn, nên **đổi câu lần hai**:
+  - Câu mới: "Your lungs are spongy, like a kitchen sponge." · "Phổi của em xốp như miếng mút rửa bát."
+  - Câu này thay cho câu "soft and spongy" ghi ở bảng mục 3.
+  - Nguồn Cleveland Clinic "Lungs", https://my.clevelandclinic.org/health/body/8960-lungs ("made up of spongy, pinkish-gray tissue").
+  - Nguồn NHLBI, https://www.nhlbi.nih.gov/health/lungs ("the pair of spongy, pinkish-gray organs in your chest").
+  - Không dùng: KidsHealth (không có chữ "spongy"); Britannica (lỗi 403).
+  - Soát luật:
+    - EN bảy từ; câu chính cộng `fact` là mười hai chữ in.
+    - VI chín âm tiết, ước khoảng bốn giây.
+    - Câu không có chữ "chest" hay "heart" của câu q5 (DOK 2) và không nói màu, nên không trái hình.
+    - "kitchen sponge" để bé không lẫn với con bọt biển ở lô 1.
+
+#### 1. LC1 · `#5/2` q2
+
+| Chỗ | Cũ | Mới |
+| --- | --- | --- |
+| `prompt` | Cicadas sing loudly in summer. · Mùa hè, ve kêu râm ran. | In summer, lotus flowers open in ponds. (7) · Mùa hè, hoa sen nở trong ao. |
+| hình câu hỏi | `tray_cicada` (con ve) | ao làng `goi-ten-va-nhom-dong-vat/ca-va-luong-cu` `q1`, `alt` "A pond in a village" · "Cái ao ở làng quê" (không có hoa sen, không làm bằng chứng) |
+| `hint` | Think of the sounds of hot days. · Em nghĩ tới âm thanh của những ngày nắng nóng nhé. | Think of big pink flowers on hot days. (8) · Em nghĩ tới những bông hoa to màu hồng trong ngày nóng nhé. |
+| `explanation_correct` | Yes! You can hear them in the trees. · … | Yes! Lotus and flame trees bloom in summer. · Đúng rồi! Hoa sen và hoa phượng đều nở vào mùa hè. |
+| `explanation_wrong` | This is true. Cicadas sing in summer. · … | This is true. Lotus flowers bloom in summer. · Câu này đúng. Hoa sen nở vào mùa hè. |
+| `feedback_false` | Cicadas buzz in the trees on hot days. · … | On hot summer days, lotus flowers open. · Những ngày hè nóng, hoa sen nở. |
+
+- Giữ `true_false`, đáp án Đúng, DOK 1, `id` cũ.
+- Bằng chứng ở Học: `fact` ô Summer "Lotus flowers open in summer, too.".
+- Luật ảnh:
+  - Không dùng ảnh hoa sen `tray_lotus`, vì ảnh đó là lựa chọn câu q1 (một ảnh một lần trong lượt Quiz).
+  - Ảnh ao làng nay dùng hai chỗ trong bài: lựa chọn câu w2 (Khởi động) và hình q2.
+- Câu khác chữ câu w1 của *Cây quanh em* bài 7 (cùng ý, vì câu đó ôn bài này).
+- Đã sửa ở `_topic.md`: dòng "Chữ cần dạy", Khung Quiz q2, bảng q6/q2, bảng số chỗ dùng `tray_cicada` và ảnh ao.
+- Thay cho phương án (b) tìm nguồn ve: tester cũng không tìm được nguồn hai mở được.
+
+#### 2. Nên sửa
+
+| Mục | Đã làm |
+| --- | --- |
+| NS1 · câu ví dụ từ vựng không phải căn cứ | Sửa mọi dòng `>` dựa vào câu ví dụ từ vựng: `thoi-tiet/01` (đầu Học, q1), `02` (đầu Học, q4), `04` (đầu Học, `fact` Dark clouds, q3, q4), `05` (w1, `fact` Summer holiday), `06` (đầu Học, w2), `co-the/02` (đầu Học, q4), `03` (đầu Học, q5), `04` (q6), `06` (đầu Học, q1), `cay-quanh-em/05` w1. Căn cứ mới là ảnh ô, câu chính, kệ Chơi hoặc hiểu biết đời thường; mỗi dòng ghi "app không đọc câu ví dụ từ vựng". Dòng `>` chỉ để soát trùng ("Không trùng câu ví dụ từ …") giữ nguyên, vì đó không phải căn cứ. Bảng hệ quả mục 5 giữ làm lịch sử; các dòng căn cứ đúng ở bảng dưới. |
+| NS2 · sáu ví dụ bắt buộc | Ghi quyết định ngay tại từng ô ở `thoi-tiet-va-cac-mua/_topic.md`, phần **Học** của bài 1–5. Chi tiết ở bảng dưới. |
+| NS3 · `explore_tet` "these flowers" | Đổi `fact` (bảng câu đổi). |
+| NS4 · `explore_arrow` gần nguyên văn ví dụ hai | Đổi `fact` (bảng câu đổi). |
+| NS5 · `explore_breathe` trái ảnh | Content-editor đã xem `content/images/own/ho-hap/airway-lungs.jpg` (hình `explore_lungs`): hai lá phổi vẽ gần bằng nhau, nên câu cũ trái ảnh. Đổi `fact`; câu mới không cần ảnh thể hiện gì. |
+| NS6 · `#5/4` q6 thành nhớ lại | Đổi `fact` ô Rainy season sang một điều bất ngờ về giọt mưa, bỏ "two seasons". Cách làm nay nhất quán với #5/3, #6/4. Ở Học bé vẫn nghe "In the south" (câu chính) và gặp hai ô Rainy season, Dry season. Lời `start` của kệ Chơi cũng nói "the two seasons". Đã sửa dòng `>` q6, đầu Học, note misconception ở `_topic.md`. |
+| NS7 · `explore_see` thiếu link | Đưa link Oak National Academy "Light enters our eyes" vào dòng `[CẦN KIỂM]` làm nguồn hai; NEI thành nguồn phụ. |
+| NS8 · tên trang lệch | Sửa mười chỗ theo tên thật tester ghi: "Marine food webs" ×2, "The Reason Earth Has Seasons", "How does sand form?", "During a Heat Wave", "Dog Brains Link Pleasure With Owner's Scent", "Find that Sound Activity", "How the legs work", "Is the thumb a finger and what is its function?", "All About Heart Rate", "Nature curiosity: Why do birds have feathers and not fur or scales?". |
+
+**NS2 · quyết định từng ví dụ bắt buộc** (đã ghi ở `_topic.md`; các dòng "chờ PM" cần PM xác nhận)
+
+| Ô | Ví dụ bắt buộc | Quyết định |
+| --- | --- | --- |
+| #5/1 Sunny | never look straight at the Sun | Chuyển vào `fact` (lời dặn có lý do). |
+| #5/1 Cloudy | the Sun is still there | Chấp nhận bỏ: câu chính "hide … for a while" và ảnh tia nắng sau mây mang ý sửa; q6 giữ DOK 2. |
+| #5/2 Summer | it gets dark late | Chấp nhận bỏ ở Học: ý còn ở ý chính ba (Tổng kết) và câu chính Short days bài 3. Không câu hỏi nào trong bài cần. |
+| #5/3 Winter | Hanoi is cold, but has no snow | Cố ý không đưa vào `fact` (DOK 2 của q6); bằng chứng là ảnh. Chờ PM (mục 8 câu 3). |
+| #5/4 Rainy season | in the south, like Ho Chi Minh City | Chuyển "In the south" vào câu chính (đã làm ở lô 2). |
+| #5/5 Twelve months | vè ba câu tên tháng | Đề xuất bỏ (không câu hỏi nào hỏi tên tháng; trang có vè khoảng mười bốn giây VI). Chờ PM. |
+| #5/5 Tet | miền Bắc có hoa đào; miền Nam có hoa mai vàng | Giữ một nửa: `fact` mới gọi tên hoa mai trên ảnh cành mai; hoa đào miền Bắc bé đã nghe ở bài 2. Bỏ ý so hai miền ở ô này, vì: câu chính phải giữ "near the start of the year" (q4, w1 bài 6 cần); `fact` chỉ còn bảy từ; `fact` không làm phong tục vùng miền (G5). Ý hai miền của chủ đề còn ở bài 4, bài 6. Đã sửa dòng `>` q3 (`05-muoi-hai-thang.md`, dòng cũ "bài chỉ nhắc hai miền ở ô Tet"). Chờ PM. |
+| #5/5 Back to school | in September | Chấp nhận bỏ (không câu hỏi nào cần). |
+
+**NS1 · căn cứ đúng cho các dòng bảng hệ quả từng ghi "câu ví dụ từ"**
+
+| Dòng (bảng mục 5) | Căn cứ cũ | Căn cứ đúng |
+| --- | --- | --- |
+| #5/1 Sunny (2) đội nón → #5/2 q4 | từ `sunny` | Hiểu biết đời thường; món nón lá ở nhóm Trời nắng kệ Chơi #5/1 |
+| #5/1 Rainy (1) áo mưa → q1, #5/4 q1 | từ `raincoat` | Tên đồ vật có chữ "rain"/"mưa"; món áo mưa ở nhóm Trời mưa kệ Chơi |
+| #5/2 Summer (1) tối muộn → #5/6 w2 | từ `summer` | Ý chính ba bài 2 (Tổng kết); câu chính Short days bài 3; gợi ý w2 |
+| #5/2 Spring (1) ấm dần | từ `spring` | Ý chính hai (Tổng kết); không câu nào cần |
+| #5/4 Rainy season (3) vũng nước → q4 | từ `puddle` | Suy luận trước, sau từ câu chính "falls, then stops"; gợi ý q4 |
+| #5/4 Dark clouds (3) sắp mưa → q4 | từ `dark_cloud` | Câu chính; việc bé quen |
+| #5/4 Dry season (1) tưới cây → q3, q5, #5/5 w1 | từ `dry_season` | Câu chính "little rain"; món bình tưới cây kệ Chơi; việc bé quen |
+| #5/5 Summer holiday (1) đi biển → q1 | từ `holiday` | Ảnh bãi biển ô Học; món xô xẻng kệ Chơi |
+| #6/2 Legs and feet (2) ngón chân → q4 | từ `toe` | Ba thẻ hình; gợi ý q4 |
+| #6/3 Lungs (1) phổi trong lồng ngực → q5 | từ `lungs` | Hình ô Inside you; nhóm "In your chest" kệ Chơi |
+| #6/4 Touch (1–3) → q6 | từ `skin` | Ảnh bàn chân trần; câu chính "with your skin" |
+| #6/6 Tastes (1) chanh chua → q1, *Cây quanh em* 5 w1 | từ `sour` | Ảnh chanh ô Tastes, câu chính có "sour"; quả chanh ở nhóm "Sour" kệ Chơi |
+
+#### 3. Câu `fact` đổi (cũ → mới)
+
+| id | Cũ (EN · VI) | Mới (EN · VI) | Chữ in | VI ước (giây) | Lý do · nguồn |
+| --- | --- | --- | --- | --- | --- |
+| 3/2 `explore_arrow` | The arrow always points to the eater. · Mũi tên luôn chỉ tới con vật ăn nó. | The arrow shows where the food goes. (7) · Mũi tên cho em thấy thức ăn đi về đâu. | 13 | 7,9 | NS4. Ý chi tiết mới: mũi tên là đường thức ăn đi. Không chữ "starts at" của q6. Cùng hai nguồn đã mở (Science Learning Hub "Marine food webs": "transfer of energy … from the organism being eaten"; CK-12). |
+| 5/4 `explore_rainy_season` | Many warm places have just two seasons. · Nhiều nơi ấm áp chỉ có hai mùa. | Small raindrops are round, like tiny balls. (7) · Những giọt mưa nhỏ tròn như quả bóng tí hon. | 15 | 8,6 | NS6. Hai nguồn đã mở: NASA GPM "Anatomy of a Raindrop" và Met Office "Raindrops and radar". |
+| 5/5 `explore_tet` | Most of these flowers have five petals. · Phần lớn những bông hoa này có năm cánh. | Yellow apricot blossoms usually have five petals. (7) · Hoa mai vàng thường có năm cánh. | 15 | 6,1 | NS3. Tên EN theo nhãn lựa chọn câu q3 và bảng Tên gọi. Cùng nguồn (Flora of China; vẫn "đỡ một phần", chờ PM). |
+| 6/3 `explore_breathe` | Your two lungs are not the same size. · Hai lá phổi của em không to bằng nhau. | Your lungs are spongy, like a kitchen sponge. (7) · Phổi của em xốp như miếng mút rửa bát. | 12 | 4,0 | NS5 (trái ảnh). Đổi lần hai sau khi mở nguồn: bản "soft and spongy" bỏ vì không có nguồn cho "soft". Nguồn: Cleveland Clinic và NHLBI (đã mở). Không nói ngực, tim, xương sườn, cách thở. |
+
+**Chỉ đổi chữ VI** (góp ý 1, 2; EN giữ):
+
+| id | VI cũ | VI mới | Lý do |
+| --- | --- | --- | --- |
+| 5/2 `explore_spring` | Mùa xuân, ong lại bay về với những bông hoa. | Mùa xuân, đàn ong lại bay về với những bông hoa. | Whisper nghe "ong" thành "ông": thêm "đàn" làm ngữ cảnh. |
+| 5/4 `explore_dark_clouds` | Mây đen trông tối vì đám mây rất dày. | Mây đen nhìn tối vì đám mây rất dày. | "trông" bị nghe thành "trong". |
+| 6/2 `explore_bend` | Đầu gối chỉ gập được một chiều. | Đầu gối chỉ co được về một phía. | "gập", "chiều" bị nghe thành "gặp", "triều". Thêm một âm tiết; trang đo cũ 9,15 s, dự đoán khoảng 9,5 s. |
+| 5/6 `explore_clothes` | Quần áo sáng màu hắt nắng nhiều hơn. | Quần áo sáng màu hắt lại nhiều nắng hơn. | Dễ nghe hơn (góp ý 2). Ước 9,6 s. |
+
+#### 4. Góp ý
+
+- **Đã làm:**
+  - góp ý 1: ba trong bốn clip VI máy đánh dấu đã đổi chữ (bảng trên). Clip "tằm" (#3/1 Fed) giữ chữ: đổi ngữ cảnh không chắc sửa được thanh, chờ Duy nghe;
+  - góp ý 2: đổi chữ VI ô Clothes. Ý "reflect" giữ, để PM;
+  - góp ý 8: `explore_again` ghi "đỡ một phần";
+  - góp ý 12: ghi ở NS2.
+- **Để PM:**
+  - góp ý 3: lượt rà chữ EN ngoài Starters/Movers cho cả ba lô;
+  - góp ý 4: đổi ô Needs #6/1 sang ý về trâu, cần nguồn mới;
+  - góp ý 5: lặp khuôn "start with" ở #3/4;
+  - góp ý 6: đổi `explore_taste` sang một sự thật, ví dụ "Your tongue cannot tell what is safe.", cần nguồn mới;
+  - góp ý 7: đổi ảnh ô #3/2 Food from animals, việc của designer;
+  - góp ý 9: tìm nguồn FAO/IRRI dạng giải thích cho #3/3 Start;
+  - góp ý 10: lô 1 #2/3 VI "xuống hang của mình". Bản trước "xuống dưới đất" đã được đổi ở lượt sửa lô 1, nên không tự đổi lại.
+
+#### 5. Clip cần sinh lại (22)
+
+- `fact` EN và VI (8): #3/2 `explore_arrow`, #5/4 `explore_rainy_season`, #5/5 `explore_tet`, #6/3 `explore_breathe`.
+- `fact` chỉ VI (4): #5/2 `explore_spring`, #5/4 `explore_dark_clouds`, #6/2 `explore_bend`, #5/6 `explore_clothes`.
+- #5/2 q2, EN và VI (10): `prompt`, `hint`, `explanation_correct`, `explanation_wrong`, `feedback_false`.
+
+**Chữ nên nghe thêm:**
+- VI: "đàn ong", "nhìn tối", "co được về một phía", "hắt lại", "giọt mưa", "quả bóng tí hon", "hoa mai vàng", "năm cánh", "xốp như miếng mút rửa bát", "hoa sen nở trong ao".
+- EN: "raindrops", "spongy", "kitchen sponge", "yellow apricot blossoms", "petals", "lotus".
+
+## Phiên chính sau sửa theo tester lô 2 (26/11)
+
+- Hai câu mới cần nguồn đã giao agent web mở. 5/4 `explore_rainy_season`: NASA GPM *Anatomy of a Raindrop* và Met Office *Raindrops and radar*, đỡ đủ. 6/3 `explore_breathe`: Cleveland Clinic *Lungs* và NHLBI *How the Lungs Work*. Hai trang này đỡ "spongy" nhưng không đỡ "soft", nên câu đổi thành "Your lungs are spongy, like a kitchen sponge."
+- `validate content`: 0 lỗi, 152 cảnh báo cũ. TTS lại 4 chủ đề: exit 0. Whisper vẫn nghe "đàn ong" thành "đàn ông" (#5/2 `explore_spring`). Build gói exit 0, `check-pack` OK. Câu mới có trong gói. Bản Release build OK (chưa cài máy thật).
+- Thư mục nghe `/private/tmp/claude-501/-Users-buiduyluu-Documents-personal-science-kids/2e25a331-48c3-4725-8af8-ae524833a084/scratchpad/sk070-l2-nghe-vi/`: lấy lại cả 30 clip từ gói mới. Năm clip đổi chữ: 02, 03, 04, 12, 22. Thêm bốn clip: 31 mũi tên, 32 giọt mưa, 33 phổi, 34 câu q2 hoa sen. `README.txt` đã cập nhật.
+- Không chạy lại simulator: lượt này chỉ đổi chữ, nguồn và một câu hỏi true/false, không đổi code (như quyết định PM ở lô 1).
+
+## Nghiệm thu PM lô 2 (26/11)
+
+Chế độ auto (Duy 17/11, 22/11). PM chốt theo khuyến nghị và ghi vào "Quyết định đã ghi" (25–32). Việc thuộc Duy ghi ở "Câu hỏi còn mở" (9), không chặn lô 3.
+
+**Kết luận: lô 2 đạt, done 26/11 (chờ Duy commit / nghe clip VI).** Ticket vẫn `in_progress` cho lô 3–4.
+
+Lô 2 đạt đủ điều kiện ở dòng "Các lô 1–4":
+- 66/66 nhóm có `fact` và một dòng `[CẦN KIỂM]` đã mở nguồn (PM grep `fact.en` ở 16 bài: 66 câu nhóm, khớp bảng chốt `SK-070-lo2-nguon.md`);
+- `validate` 0 lỗi (phiên chính, sau lượt sửa tester);
+- có bảng hệ quả, kèm bảng căn cứ đúng (NS1);
+- tester 0 lỗi chặn còn mở (LC1 đã sửa, bảng 1);
+- gói `check-pack` OK: 158 `fact`, đủ audio en/vi;
+- đã mở #6 bài 3 và #4 bài 3 trên iPhone 16, có ảnh lúc nút còn khoá.
+
+Tester **chưa rà lại** lượt sửa (4 `fact` đổi, 4 câu VI đổi, câu q2 #5/2, các dòng `>` NS1, NS7, NS8). PM đã đối chiếu chữ bằng grep và đọc bài (bảng 1). Phiên chính đã chạy `validate`, TTS, build, `check-pack`. Tester rà lại ở đầu vòng lô 3 (brief mục 6), như cách làm của lô 1.
+
+### 1. Lỗi chặn và "Nên sửa" của tester lô 2
+
+PM mở bài đối chiếu ngày 26/11. Không mục nào còn mở.
+
+| Mục | Kết | Bằng chứng (PM đọc bài) |
+| --- | --- | --- |
+| LC1 · q2 #5/2 "Cicadas sing loudly in summer." không còn bằng chứng ở Học | đã sửa, đúng | `02-mua-xuan-va-mua-he.md:378–395`: q2 nay "In summer, lotus flowers open in ponds." · "Mùa hè, hoa sen nở trong ao.", vẫn DOK 1, đáp án Đúng. Bằng chứng là `fact` ô Summer `:191` "Lotus flowers open in summer, too.". Hình câu hỏi là ao làng, không có hoa sen. `tray_lotus` không dùng lại vì đã là lựa chọn q1. Lưu ý không chặn: Quiz bài này nay nhắc hoa sen ba lần (lựa chọn sai q1 kèm phản hồi, q2, phản hồi q6). Giữ, vì không câu nào lộ đáp án câu khác theo hướng sai |
+| NS1 · câu ví dụ từ vựng không phải căn cứ | đã sửa | PM grep "câu ví dụ từ" ở #3, #5, #6 và `cay-quanh-em`. Các chỗ còn lại đều là ghi chú soát trùng ("Không trùng câu ví dụ từ …") hoặc ghi rõ "không là căn cứ". `cay-quanh-em/05:99`, `co-the-cua-em/06:363`, `04:568`, `thoi-tiet/01:357`, `04:106,149,407`, `05:58,179`, `06:98` đã đổi căn cứ sang ảnh ô, câu chính, hiểu biết đời thường |
+| NS2 · sáu ví dụ bắt buộc không còn được đọc | đã ghi, PM chốt | `thoi-tiet-va-cac-mua/_topic.md:142–181` ghi quyết định ở từng ô. PM xác nhận cả bảng (Quyết định 27). Sót: `_topic.md:137` (luật "Miền") vẫn ghi "bài 5 nhắc cả hai đúng một chỗ (… ví dụ ô Tet)", và các chữ "chờ PM" ở `_topic.md:161, 178, 179`, `05-muoi-hai-thang.md:108, 138, 151`, `co-the-cua-em/05:185`. Đưa vào lượt sửa đầu lô 3; đây là dòng ghi chú, không đổi chữ bé nghe |
+| NS3 · `explore_tet` "these flowers" không có chỗ bám | đã sửa | `05-muoi-hai-thang.md:149–150` "Yellow apricot blossoms usually have five petals." · "Hoa mai vàng thường có năm cánh." Tên EN trùng nhãn lựa chọn q3 (`:436`). "Usually" khớp nguồn "Petals 5(or 7)". Chữ in 15 |
+| NS4 · `explore_arrow` gần nguyên văn ví dụ hai | đã sửa | `02-chuoi-thuc-an-la-gi.md:163–164` "The arrow shows where the food goes." Không còn chữ "points to the eater", không có chữ "starts at" của q6 (`:531`). Vẫn là một trong ba câu lệch Quyết định 21 (mang ý cần, không có chi tiết bất ngờ), như content-editor đã ghi |
+| NS5 · `explore_breathe` trái ảnh | đã sửa | `03-bo-phan-ben-trong-co-the.md:166–170` "Your lungs are spongy, like a kitchen sponge." Content-editor đã mở ảnh `airway-lungs.jpg`. Câu không nói kích cỡ, màu, ngực, tim. Hai nguồn đã mở (Cleveland Clinic, NHLBI) |
+| NS6 · `fact` #5/4 bác thẳng q6 | đã sửa | `04-mua-mua-va-mua-kho.md:122–125` "Small raindrops are round, like tiny balls." (NASA GPM, Met Office). Câu q6 `:497` dựa vào câu chính "In the south…", hai ô mùa mưa, mùa khô và gợi ý "Think of the south." (`:503`). Nay một luật cho cả lô (Quyết định 26) |
+| NS7 · link Oak không ở trong dòng | đã sửa | Link `thenational.academy` có trong dòng `[CẦN KIỂM]` `04-nam-giac-quan-cua-em.md` ô See; `SK-070-lo2-nguon.md:89` |
+| NS8 · mười tên trang lệch | đã sửa | Mười tên thật có trong bài (PM grep). Tên sai cũ không còn. "What Causes the Seasons?" còn ở `02:125` là trang NASA Space Place, tên đúng |
+
+### 2. Góp ý của tester lô 2
+
+| Góp ý | Kết |
+| --- | --- |
+| 1 · bốn clip VI máy đánh dấu | Ba câu đổi chữ ("đàn ong", "nhìn tối", "co được về một phía"). "Tằm" giữ chữ. Sau TTS lại, máy **vẫn** nghe "đàn ong" thành "đàn ông". Cả hai chờ Duy nghe (mục 5) |
+| 2 · "hắt nắng" khó nghe | VI đổi thành "hắt lại nhiều nắng hơn". Ý "reflect" giữ (Quyết định 30) |
+| 3 · từ EN ngoài Starters/Movers | Quyết định 30 |
+| 4, 5, 7, 9, 10 | Giữ, không đổi chữ (Quyết định 31). 4 và 5 thành bài học lô 3 |
+| 6 · câu 6/4 Taste là lời dặn | Giữ (Quyết định 29) |
+| 8 · `explore_again` đỡ một phần | Đã ghi trong bài và bảng nguồn |
+| 11 · README thư mục nghe lô 1 | Phiên chính đã thêm mục "CẬP NHẬT 25/11" cuối `README.txt` với chữ mới của `01`, `02`; phần đầu file vẫn chữ cũ. **[agent] phiên chính:** sửa hai dòng chữ ở `01`, `02` phần đầu cho khỏi nhầm. Không chặn |
+| 12 · vè mười hai tháng | Quyết định 27 |
+
+### 3. Câu content-editor chuyển cho PM
+
+| Câu | Quyết định |
+| --- | --- |
+| `winter_means_snow`, `touch_only_hands` không đưa vào `fact` | Giữ như đã soạn. Quyết định 26: một luật cho mọi bài |
+| Vè mười hai tháng không còn được đọc | Chấp nhận bỏ, giữ `fact` tháng Hai. Quyết định 27 |
+| `explore_tet` chỉ một tổ chức đỡ | Giữ, ghi "đỡ một phần"; agent web thử thêm một nguồn ở lượt sửa đầu lô 3. Quyết định 28 |
+| Ba câu an toàn #6 và G1 | Giữ cả ba, không trái G1. Quyết định 29 |
+| Winter, vè, Tết ở NS2 | Xác nhận cả bảng NS2. Quyết định 27 |
+| Góp ý 3–7, 9, 10 | Quyết định 29–31 |
+| Ngoài phạm vi: "blood" ở câu chính ô Trái tim | Giữ, không mở ticket. Quyết định 32 |
+| Lệch Quyết định 21 ở ba câu (Arrow, Summer, Many senses) | Chấp nhận. Cả ba mang ý quiz cần và đã thử câu có chi tiết bất ngờ mà mất ý hoặc quá tám từ |
+
+### 4. Chưa kiểm
+
+**Cần máy thật của Duy** (không chặn lô 3):
+- nghe 34 clip VI lô 2 (mục 5);
+- VoiceOver: nút → mở ngay; Giảm chuyển động: chạm nút khoá không lắc; iPad: bố cục mẩu "Bé có biết?". Ba việc này mang từ lô 0, nay xem thêm một bài lô 2 (đề xuất #6 bài 3, trang 5 nhóm);
+- bản Release lô 0–2 trên iPhone của Duy (đã build OK, chưa cài).
+
+**Agent làm được, chuyển sang lô 3:**
+- chế độ chỉ Tiếng Việt với một bài lô 2: mở #5 bài 2 trang Summer, rồi câu q2 mới (phiên chính, lượt chạy thử lô 3);
+- nghe clip EN lô 2 ("insects", "wade", "eggshell", "light-coloured", "jackfruit", "grown-up", "February", "raindrops", "spongy", "apricot"): chưa ai nghe; máy không tự kiểm EN. Ghi vào danh sách nghe cho Duy cùng clip VI;
+- đo lại thời lượng VI hai trang đổi chữ: #6/2 `explore_bend` (ước 9,5 s), #5/6 `explore_clothes` (ước 9,6 s). Cả hai vẫn dưới trần 12 s (tester, đầu vòng lô 3);
+- ảnh mai năm cánh (`explore_tet`), cú lợn ở #3/1 `explore_hunt`: designer kiểm khi chọn hoặc xem lại ảnh;
+- LUFS clip `fact`: chưa đo, như lô 0, lô 1.
+
+**Chờ chuyên môn** (`[CẦN KIỂM]`): 66 dòng `fact` lô 2, cộng dòng q2 #5/2. Các câu "đỡ một phần" hoặc cần chuyên môn xem:
+- 3/1 Hunt (nếu ảnh không phải cú lợn);
+- 3/3 Start (nguồn yếu);
+- 5/3 Red leaves (nguồn nói cây ôn đới, áp cho lá bàng);
+- 5/5 Tet (một tổ chức);
+- 5/6 Again;
+- 6/5 Keep safe;
+- 6/4 Taste (lời khuyên).
+
+Nên đọc thêm: "A buffalo has no top front teeth.", "Buds keep baby leaves safe in winter.", "A frog uses its eyes to help swallow.", "Your brain floats safely inside your hard skull.", "In the sea, chains start with tiny plants.".
+
+### 5. Câu cho Duy (không chặn lô 3)
+
+1. **Nghe 34 clip VI lô 2** ở `/private/tmp/claude-501/-Users-buiduyluu-Documents-personal-science-kids/2e25a331-48c3-4725-8af8-ae524833a084/scratchpad/sk070-l2-nghe-vi/` (có `README.txt`).
+   - Đáng nghe nhất: "đàn ong" (`02`, máy nghe thành "đàn ông") và "tằm" (`01`, máy nghe "tầm").
+   - Rồi các câu đổi 26/11: `31` mũi tên, `32` giọt mưa, `33` phổi, `34` câu q2 hoa sen.
+
+   Clip nào sai thì content-editor đổi chữ ở lượt sửa đầu lô 3. Thư mục nằm trong scratchpad, có thể mất khi máy dọn; nếu mất thì phiên chính dựng lại từ gói.
+2. **Commit lô 2.** PM đề xuất một commit SK-070 lô 2, gồm:
+   - `content/explorer/chuoi-thuc-an/`, `thoi-tiet-va-cac-mua/`, `co-the-cua-em/`;
+   - `noi-song-tren-trai-dat/02-nam-cuc.md`, `_topic.md` (lượt sửa đầu, Quyết định 24);
+   - dòng `>` ở `cay-quanh-em/05`, `cay-quanh-em/07`;
+   - `tools/content-cli/tts-vi/variants.json`;
+   - `docs/backlog/SK-070-lo2-nguon.md`, ticket này, `docs/backlog/README.md`, `docs/tasks.md`.
+
+   `apps/ios/Packages/SKKit/Package.resolved` (chưa theo dõi) không thuộc lô 2: anh xem riêng.
+3. **Hệ quả của Quyết định 11 ở lô 2, để anh biết:** app thôi đọc `examples` ở trang có `fact`, nên bài *Mười hai tháng* không còn đọc vè tên tháng, và bài *Mùa thu và mùa đông* không còn câu "Hà Nội lạnh nhưng không có tuyết". PM đã chốt chấp nhận (Quyết định 27). Nếu anh muốn nghe lại ví dụ (câu hỏi mở 3) thì nói trước lô 3.
+4. Các câu cũ vẫn còn: chữ khung ở chế độ Tiếng Việt (A/B/C, PM đề xuất B); nghe clip VI lô 0, lô 1; xem trên máy (bản Release lô 0–2), VoiceOver, Giảm chuyển động, iPad; bạn đồng hành lên header; `fact` cho Discoverer.
+
+### 6. Kế hoạch lô 3 (#7 *Cây quanh em* 7 bài, #8 *Lớn lên* 6 bài)
+
+13 bài, **53 nhóm** `explore_groups` (PM đếm `#### group explore_` ngày 26/11: #7 28 nhóm, mỗi bài 4; #8 25 nhóm, bài 1 có 5). Thư mục: `content/explorer/cay-quanh-em/`, `lon-len/`. Thứ tự lô theo bảng B7.
+
+**Thứ tự** (như lô 2):
+1. **Content-editor, lượt sửa đầu** (chỉ dòng ghi chú, không đổi chữ bé nghe, trừ clip Duy báo sai):
+   - ghi quyết định PM vào các chỗ còn "chờ PM" (bảng 1 dòng NS2);
+   - sửa luật "Miền" ở `thoi-tiet-va-cac-mua/_topic.md:137` (bài 5 không còn nhắc hai miền);
+   - clip VI Duy báo sai (nếu đã có).
+2. **Agent web, song song với 1:** thử thêm một nguồn tổ chức cho 5/5 `explore_tet` (Quyết định 28).
+3. **Content-editor soạn `fact`:** #7 trước, rồi #8. Mỗi câu kèm 2 link, ghi vào `docs/backlog/SK-070-lo3-nguon.md`.
+4. **Phiên chính giao agent có web mở link** (song song với 3). Content-editor chốt `[CẦN KIỂM]` từ kết quả mở link. **Câu nào đổi khi chốt nguồn thì làm lại bảng hệ quả của ô đó** (bài học lô 2 mục 3).
+5. **Phiên chính:** `validate`, rồi `tts` EN, VI, rồi `build --require-lang en,vi`, rồi `check-pack`. Đo thời lượng giọng đầu.
+6. **Tester:** F1–F2 cho lô 3, cộng **rà lại lượt sửa lô 2**. Cắt clip VI cần nghe **sau** lượt TTS cuối.
+7. **Phiên chính, một lượt chạy thử trên iPhone 16** (luật G):
+   - mở một bài lô 3 (đề xuất #8 bài 1, trang 5 nhóm);
+   - chế độ chỉ Tiếng Việt: mở #5 bài 2 trang Summer và làm câu q2 mới;
+   - chụp ít nhất một ảnh lúc nút còn khoá.
+8. **PM nghiệm thu lô 3.**
+
+**Phụ thuộc:**
+- SK-071 bước 2 (56 bài, có #7, #8) chưa mở. Nếu mở trong lúc lô 3 chạy thì hai phiên không sửa cùng file một lúc. Bảng hệ quả lô 3 không dựa vào khay Chơi làm căn cứ duy nhất.
+- SK-051 (#7) và SK-053 (#8) đang chờ Duy review: tên EN của #8, `level`, hai ảnh c12, c15. `fact` không dựa vào tên EN đang chờ chốt. Nếu Duy đổi tên thì content-editor soát lại `fact` cùng ô.
+- `cay-quanh-em/05`, `07` đã có dòng `>` của lô 2 (Khởi động trỏ sang #5, #6): giữ, không viết lại.
+
+**Bài học từ lô 2** (cộng 9 bài học lô 1 ở "Nghiệm thu PM lô 1" mục 7 và 8 bài học lô 0 ở "Nghiệm thu PM lô 0" mục 4)
+1. **App không đọc câu ví dụ từ vựng.** Màn Từ mới chỉ hiện từ trong `word_list.term_keys` và chỉ đọc `term`. Từ `tier: extra` ngoài `term_keys` bé không gặp. Căn cứ hợp lệ cho bảng hệ quả và dòng `>`: tên ô, câu chính, `fact`, ảnh ô, hiểu biết đời thường. Ý chính chỉ tính cho Tổng kết. Kệ Chơi chỉ ghi kèm, không là căn cứ duy nhất (NS1).
+2. **"Ví dụ bắt buộc" ở `_topic.md`:** liệt kê hết trước khi viết. Mỗi ví dụ một cách xử lý (câu chính, `fact`, hay bỏ có lý do), ghi ngay trong bàn giao để PM chốt cùng lô, không đợi tester (NS2). Lô 3 có một chỗ ở `cay-quanh-em/_topic.md`.
+3. **Đổi câu khi chốt nguồn thì soát lại hệ quả của ô đó.** Lô 2: `fact` ô Summer bỏ ý tiếng ve, làm câu q2 mất bằng chứng (LC1).
+4. **`fact` không nói mệnh đề sửa của câu q6 (DOK 2) cùng bài** (Quyết định 26; NS6).
+5. **Chữ trỏ ("these", "this", "it") phải bám vào chữ bé vừa nghe** (tên ô, câu chính), không chỉ bám ảnh. Nhớ chế độ chỉ nghe và VoiceOver (NS3).
+6. **Không chép gần nguyên văn ví dụ hay ý chính, kể cả khi thêm một chữ.** Lô 2: "always" (NS4). Chung hơn nửa số từ với một ví dụ hay ý chính thì viết lại.
+7. **Câu nói điều nhìn thấy được thì mở file ảnh nếu đã có,** nhất là ảnh dùng lại từ chủ đề khác. Không suy từ `image.brief` (lô 2: hai lá phổi, NS5).
+8. **Tên trang trong `[CẦN KIỂM]` chép đúng tiêu đề agent web báo.** Link của câu trích đỡ chính phải nằm trong dòng, không để ở file nguồn (NS7, NS8).
+9. **Mỗi `fact` tối đa một từ EN ngoài Starters/Movers và ngoài từ của bài**, ghi vào bảng (Quyết định 30).
+10. **Hai ô liền nhau không nói con vật hay đồ vật của ảnh ô kia** (lô 2: #6/1 trâu, ếch). **Không lặp khuôn câu chính trong cùng trang** (lô 2: "start with").
+11. **Lời dặn an toàn trong `fact`** chỉ khi `_topic.md` có lời dặn bắt buộc mà câu chính chưa mang; nói bằng lý do; tối đa một câu mỗi bài (Quyết định 29).
+12. **VieNeu lô 2:** "tằm" → "tầm", "ong" → "ông" (kể cả "đàn ong" → "đàn ông"), "trông" → "trong", "gập", "chiều" → "gặp", "triều". Tiếng đơn sau dấu phẩy dễ sai. Ước lượng 0,35 s mỗi âm tiết đúng ở lô 2 (ước 9,6 s, thật 9,15 s): giữ công thức.
+
+**Brief cho content-editor (lô 3)**
+
+> **SK-070 lô 3, Explorer #7 rồi #8, 13 bài, 53 nhóm.**
+>
+> **Đọc trước:**
+> - `content/TEMPLATE.md` đoạn `fact` (luật 1–8, hai ngoại lệ luật 4);
+> - 16 bài lô 2 làm mẫu (`chuoi-thuc-an/`, `thoi-tiet-va-cac-mua/`, `co-the-cua-em/`);
+> - `content/rules.json`; memory G1–G5;
+> - ticket SK-070 mục B, "Bài học" ở "Nghiệm thu PM lô 0" mục 4, "Nghiệm thu PM lô 1" mục 7 và "Nghiệm thu PM lô 2" mục 6, Quyết định 21–32.
+>
+> 1. **Lượt sửa đầu** (dòng ghi chú, không đổi chữ bé nghe):
+>    - ghi "PM chốt 26/11, Quyết định 26–29" vào các chỗ còn "chờ PM": `thoi-tiet-va-cac-mua/_topic.md:161, 178, 179`, `05-muoi-hai-thang.md:108, 138, 151`, `co-the-cua-em/05-nhin-ngui-va-nghe.md:185`;
+>    - sửa luật "Miền" ở `thoi-tiet-va-cac-mua/_topic.md:137`: bài 5 không còn nhắc hai miền ở Học (Quyết định 27);
+>    - clip VI Duy báo sai (nếu có);
+>    - nguồn hai cho 5/5 `explore_tet` nếu agent web tìm được (Quyết định 28).
+> 2. **Soạn `fact`** cho mọi `#### group` của block `explore_groups` ở `cay-quanh-em/` (7 bài), rồi `lon-len/` (6 bài). Mỗi câu kèm **2 link** từ hai tổ chức, ghi vào `docs/backlog/SK-070-lo3-nguon.md`. Chỉ chốt `[CẦN KIỂM]` sau khi có kết quả mở link.
+>    - *Cây quanh em:* không rủ bé hái, nếm lá, quả lạ. Không chữ khoa học mới ("quang hợp", "diệp lục"). Ví dụ cây chung của thế giới (G5). Nói "many", "some" khi điều đó chỉ đúng với một số cây (cây ôn đới, nhiệt đới).
+>    - *Lớn lên:* không cái chết, không giao phối. Không số lớn ("thousands of eggs"). Không so sánh cơ thể bé với bạn. Soát với `fact` lô 1 cùng ý (#1 bài 2 "Only a few mammals lay eggs."; #2 bài 4 nòng nọc, ao).
+>    - Liệt kê và xử lý "ví dụ bắt buộc" của `cay-quanh-em/_topic.md` (bài học lô 2 mục 2).
+> 3. **Đọc khối `### tray` của bài trước khi viết.** Không sửa khối `### tray`.
+> 4. **Bảng hệ quả B4 cho 13 bài,** gồm mọi câu Khởi động (`recall_from.lesson`) của chủ đề khác trỏ sang `examples` của #7, #8 (PM thấy khoảng 18 câu, có ở #9, #10 và trong #7, #8). Căn cứ theo bài học lô 2 mục 1. Câu đổi khi chốt nguồn thì làm lại dòng của ô đó.
+> 5. **Bàn giao** ở mục "Content-editor lô 3" của ticket:
+>    - bảng `fact` (bài · ô · EN số từ · VI · chữ in · "mang ý" · từ EN ngoài Starters/Movers);
+>    - bảng soát gần trùng với câu ví dụ từ vựng, ý chính, `fact` thẻ thưởng của chính bài, và với 158 `fact` lô 0–2;
+>    - bảng "ví dụ bắt buộc";
+>    - bảng hệ quả;
+>    - ước lượng thời lượng (VI 0,35 s/âm tiết);
+>    - danh sách chữ VI và EN nên nghe.
+>
+>    Không chạy lệnh (phiên chính chạy `validate`). Không commit.
+
+**Brief cho tester (lô 3)**
+
+> F1–F2 của SK-070 cho 13 bài lô 3, như tester lô 2:
+> - mở mọi link và đọc nội dung trang;
+> - soát gần trùng bằng máy rồi bằng mắt;
+> - đối chiếu `fact` với khay Chơi, Quiz, Khởi động cùng bài;
+> - đo giọng đầu bằng `afinfo`;
+> - đọc log Whisper.
+>
+> Thêm phần rà lại lượt sửa lô 2:
+> - 4 `fact` đổi (3/2 arrow, 5/4 rainy_season, 5/5 tet, 6/3 breathe) và 4 câu VI đổi (5/2 spring, 5/4 dark_clouds, 6/2 bend, 5/6 clothes);
+> - câu q2 #5/2 mới (chữ, hình, gợi ý, giải thích, luật một ảnh một lần);
+> - dòng `>` NS1, tên trang NS8, link Oak NS7;
+> - đo lại trang VI #6/2 `explore_bend` và #5/6 `explore_clothes`.
+>
+> Cắt clip VI cần nghe từ gói **sau** lượt TTS cuối; ghi kèm clip EN nên nghe. Không chạy simulator. Ghi vào mục "Tester lô 3".

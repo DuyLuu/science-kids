@@ -95,7 +95,7 @@ explanation_wrong.en: This is false. In summer, it gets dark late.
 explanation_wrong.vi: Câu này sai. Mùa hè, trời tối muộn.
 feedback_true.en: Short days come in winter.
 feedback_true.vi: Ngày ngắn là vào mùa đông.
-> Ôn ý chính ba bài 2 ("Summer days are long.") và ví dụ bắt buộc ô Summer ("it gets dark late"); phản hồi nhắc ô Short days bài 3. Hình là hoa phượng (dấu hiệu mùa hè, hình gốc ô Summer bài 2). Không nói vì sao ngày dài, ngày ngắn.
+> Ôn ý chính ba bài 2 ("Summer days are long.") và ví dụ bắt buộc ô Summer ("it gets dark late"; từ SK-070 lô 2 không còn được đọc: bé dựa vào ý chính ba bài 2 ở Tổng kết, câu chính ô Short days bài 3 ("Winter days are short.") và gợi ý chơi ngoài sân chiều hè; app không đọc câu ví dụ từ vựng); phản hồi nhắc ô Short days bài 3. Hình là hoa phượng (dấu hiệu mùa hè, hình gốc ô Summer bài 2). Không nói vì sao ngày dài, ngày ngắn.
 > Gợi ý là một cảnh quen (chơi ngoài sân lúc chiều tối mùa hè), không hỏi "sớm hay muộn".
 
 ### w3
@@ -125,8 +125,9 @@ feedback_true.vi: Con mèo thích ăn cá.
 ## Học
 
 > Bốn ô, theo `_topic.md` mục Bài 6: hai miền (bốn mùa; mùa mưa và mùa khô), quần áo theo mùa, mùa quay lại. Hai ô đầu đặt hai cách chia cạnh nhau; không nói "Việt Nam có bốn mùa" hay "Việt Nam có hai mùa".
-> Chữ dạy trước cho Quiz: câu chính và ví dụ hai ô Clothes (q1, q4); câu chính ô Again and again (q2, q5); ví dụ hai ô North (q3: thu mát; lá vàng đã dạy ở bài 3); ví dụ ô North và ô South (q6).
+> Chữ dạy trước cho Quiz: câu chính và ví dụ hai ô Clothes (q1, q4); câu chính ô Again and again (q2, q5); ví dụ hai ô North (q3: thu mát; lá vàng đã dạy ở bài 3); ví dụ ô North và ô South (q6). Từ SK-070 lô 2 ví dụ không còn được đọc; xem dòng `>` dưới (mỗi câu vẫn có câu chính hay hình để dựa).
 > Không bản đồ, không chữ, không người nhìn rõ mặt.
+> SK-070 lô 2 (26/11, nháp AI): mỗi ô có thêm `fact`; ô có `fact` thì app không đọc `examples`. Không câu nào chỉ dựa vào ví dụ: q1, q4 dựa vào câu chính và hình ô "Clothes"; q2, q5 vào câu chính ô "Again and again"; q3 vào ô "Autumn" bài 3 (câu chính "cool, with blue skies", `fact` lá vàng); q6 vào câu chính hai ô "North", "South" và hình bốn mùa. Ví dụ "thu mát, đông lạnh" (ô "North") và "ấm quanh năm" (ô "South") không còn được đọc; `feedback_true` câu q6 bài 4 vẫn nói "warm all year" sau khi bé chọn. Câu w2 ("Summer days are short.", ôn bài 2) không còn ví dụ "it gets dark late" để dựa: bé dựa vào ý chính ba bài 2 (Tổng kết) và câu chính ô "Short days" bài 3 (app không đọc câu ví dụ từ vựng). Bảng hệ quả ở SK-070 mục "Content-editor lô 2".
 
 ### explore
 id: d4d8ae78-4160-4bf6-b514-3d6e120498fc
@@ -142,6 +143,10 @@ label.vi: Miền Bắc
 color: nau_dat
 sentence.en: The north has four seasons.
 sentence.vi: Miền Bắc có bốn mùa.
+fact.en: Some winters are colder than a freezer!
+fact.vi: Có nơi mùa đông còn lạnh hơn cả ngăn đá tủ lạnh!
+> [CẦN KIỂM] Ngăn đá tủ lạnh để khoảng âm mười tám độ C; ở những nơi rất lạnh (ví dụ vùng Alaska, Siberia) mùa đông thường lạnh hơn mức đó. Nguồn (đã mở 26/11): US Food and Drug Administration, "Are You Storing Food Safely?", https://www.fda.gov/consumers/consumer-updates/are-you-storing-food-safely ("The freezer temperature should be 0° F (-18° C)."); National Weather Service Fairbanks, "January temperature rankings" (PDF), https://www.weather.gov/media/afg/climate/Fairbanks_Rankings_Temp_Jan.pdf ("Normal Temperature: -7.9", độ F, tức khoảng âm hai mươi hai độ C). Ghép hai trang, cả hai đỡ đủ phần của mình.
+> So với vật bé quen (ngăn đá, như gợi ý câu w1 bài 1). Ví dụ chung của thế giới (G5), không nói miền Bắc có tuyết. Luật 7: hình bốn mùa, không thấy nơi rất lạnh.
 image.brief: Dùng lại hình `explore_seasons` ở bài `thoi-tiet-va-cac-mua/mua-xuan-va-mua-he`.
 image.alt.en: Four pictures from one year
 image.alt.vi: Bốn hình trong một năm
@@ -160,6 +165,10 @@ label.vi: Miền Nam
 color: cham
 sentence.en: The south has rainy and dry seasons.
 sentence.vi: Miền Nam có mùa mưa và mùa khô.
+fact.en: Snails like damp, wet places.
+fact.vi: Những chú ốc sên thích nơi ẩm ướt.
+> [CẦN KIỂM] Ốc sên trên cạn ưa chỗ ẩm, mát, bò dễ hơn trên mặt ướt. Nguồn (đã mở 26/11): Missouri Department of Conservation, "Land Snails and Slugs", https://mdc.mo.gov/discover-nature/field-guide/land-snails-slugs ("land snails are sensitive to dry conditions, so they are usually found in moist, shady, cool locations"); BBC Science Focus, "Why do so many snails appear on pavements?", https://www.sciencefocus.com/nature/why-do-so-many-snails-appear-on-pavements/ ("Snails find it much easier to move on wet surfaces than dry ones.").
+> Đổi 26/11 (chốt nguồn): bản trước "Snails like to come out on rainy days." · "Những chú ốc sên thích bò ra ngoài vào ngày mưa." chỉ đỡ một phần (MDC chỉ nói ưa ẩm). Ví dụ chung của thế giới (G5). Không nói "ếch kêu sau mưa" (bài học lô 1 mục 3) và không lặp ý "ếch ngủ chờ mưa" của `fact` ô "Dry season" bài 4. Không rủ bé bắt ốc. Luật 7: hình mưa to và đường nắng, không thấy ốc.
 image.brief: [sơ đồ ghép ảnh] Hai ảnh đã có, cắt cùng cỡ, đặt cạnh nhau thành một hàng, giữa hai ô có khe hở mỏng màu nền: mưa to trên phố `explore_rainy_season` ở bài `thoi-tiet-va-cac-mua/mua-mua-va-mua-kho` (bên trái), con đường khô dưới nắng `explore_dry_season` ở bài `thoi-tiet-va-cac-mua/mua-mua-va-mua-kho` (bên phải); không bản đồ, không chữ, không mũi tên, không viền nét quanh ô.
 image.alt.en: Heavy rain and a sunny road
 image.alt.vi: Mưa to và con đường nắng
@@ -178,6 +187,10 @@ label.vi: Quần áo theo mùa
 color: vang_hoe
 sentence.en: Thin clothes for hot days, coats for cold.
 sentence.vi: Ngày nóng mặc đồ mỏng, ngày lạnh mặc áo khoác.
+fact.en: Light-coloured clothes reflect more sunlight.
+fact.vi: Quần áo sáng màu hắt lại nhiều nắng hơn.
+> [CẦN KIỂM] Màu sáng hắt lại nhiều ánh nắng hơn màu tối. Nguồn (đã mở 26/11): US National Weather Service, "During a Heat Wave", https://www.weather.gov/safety/heat-during ("Wear lightweight, loose fitting, light-colored clothing to reflect heat and sunlight."); Frontiers for Young Minds, https://kids.frontiersin.org/articles/10.3389/frym.2023.1113553 ("The white car reflects a bigger amount of the incoming solar radiation"; trang nói xe, cùng nguyên lý).
+> Đổi 26/11 (chốt nguồn): bản trước "White clothes stay cooler in the sun." · "Quần áo trắng mặc dưới nắng mát hơn." chỉ đỡ một phần (một trang là lời khuyên, một trang nói xe); câu mới sát chữ NWS. "Light-coloured" là một từ (gạch nối); EN năm từ, chữ in mười ba. Không chữ "cold days to hot days" của câu q4 (DOK 2). Không trùng câu ví dụ từ `clothes`, `t_shirt`. Luật 7: hình ba chiếc áo; câu nói chung về màu sáng, không tả áo nào trong hình.
 image.brief: [sơ đồ ghép ảnh] Ba ảnh đồ vật đã có, cắt vuông cùng cỡ, giữa các ô có khe hở mỏng màu nền; hai ô trên: áo phao `explore_cold` ở bài `thoi-tiet-va-cac-mua/thoi-tiet-hom-nay` (trên trái), áo tay dài `q4_long_sleeve` (trên phải); một ô dưới ở giữa: áo cộc tay `tray_tshirt` ở bài `thoi-tiet-va-cac-mua/thoi-tiet-hom-nay`; đọc theo hàng vẫn từ dày tới mỏng. Bản 2:1 của từ `clothes` giữ một hàng ba ô cùng thứ tự. Không người mặc, không chữ, không mũi tên, không viền nét quanh ô.
 image.alt.en: A coat, a shirt and a T-shirt
 image.alt.vi: Áo khoác, áo tay dài và áo cộc tay
@@ -196,6 +209,11 @@ label.vi: Lại về
 color: gi_dong
 sentence.en: Peach trees bloom again every spring.
 sentence.vi: Mùa xuân nào hoa đào cũng lại nở.
+fact.en: Many swallows come back to old nests.
+fact.vi: Nhiều chú chim én bay về tổ cũ.
+> [CẦN KIỂM] Nhiều chim én quay về chỗ làm tổ cũ năm này qua năm khác, có khi dùng lại tổ cũ. Nguồn (đã mở 26/11): Rutgers Cooperative Extension, FS1378, https://extension.rutgers.edu/FS1378/ ("individuals often return to the same nesting sites year after year."); US Fish & Wildlife Service, "Nuisance swallows", https://fws.gov/story/nuisance-swallows ("they may use old nests" · "old nests can be reused … before the birds arrive from winter migration"). Nguồn nói én ở Bắc Mỹ. **Đỡ một phần** (tester lô 2 góp ý 8): trang mở được cho máy (Rutgers) nói "nesting sites", chữ "old nests" chỉ ở trang FWS chặn máy; người duyệt mở FWS bằng trình duyệt.
+> Đổi 26/11 (chốt nguồn): bản trước "Each spring, swallows return to old nests." · "Mỗi mùa xuân, chim én lại bay về tổ cũ." quá tuyệt đối (nguồn nói "often", "may").
+> `fact` thêm một ví dụ "mùa quay lại" (ý chính hai) bằng con vật, không chép ví dụ "after winter, spring again" và chữ câu q2 ("The seasons come back every year."). Nối với `fact` ô "Back to school" bài 5 (chim bay đi khi hè qua). Luật 7: ảnh cành hoa đào, không thấy chim.
 image.brief: Dùng lại hình `explore_spring` ở bài `thoi-tiet-va-cac-mua/mua-xuan-va-mua-he`. Từ khoá tìm ảnh (EN): Prunus persica blossom
 image.alt.en: Pink blossoms on a branch
 image.alt.vi: Cành hoa màu hồng
@@ -417,7 +435,7 @@ explanation_correct.en: Yes! Yellow leaves are a sign of autumn.
 explanation_correct.vi: Đúng rồi! Lá vàng là một dấu hiệu của mùa thu.
 explanation_wrong.en: The answer is the yellow leaf. Some leaves turn yellow in autumn.
 explanation_wrong.vi: Đáp án là chiếc lá vàng. Mùa thu, có cây lá chuyển vàng.
-> DOK 1: nhớ lại bài 3 (ô Autumn, câu q2) và ví dụ hai ô North hôm nay. Ba hình của ba mùa, khác hẳn màu (vàng, hồng, đỏ); cả ba là ảnh quen.
+> DOK 1: nhớ lại bài 3 (ô Autumn: câu chính, `fact` lá vàng; câu q2) và ví dụ hai ô North hôm nay (không còn được đọc từ SK-070 lô 2). Ba hình của ba mùa, khác hẳn màu (vàng, hồng, đỏ); cả ba là ảnh quen.
 > Gợi ý nhắc câu chính ô Autumn bài 3 (trời mát, xanh trong), không nhắc lá; ảnh lá vàng không có trời xanh, nên gợi ý không chỉ thẳng một thẻ.
 > `alt` lá vàng không có chữ "autumn".
 

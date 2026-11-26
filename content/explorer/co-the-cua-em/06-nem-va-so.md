@@ -77,7 +77,7 @@ explanation_correct.en: Yes! Your heart beats all day and night.
 explanation_correct.vi: Đúng rồi! Tim đập suốt ngày đêm.
 explanation_wrong.en: The answer is the heart. It is in your chest.
 explanation_wrong.vi: Đáp án là trái tim. Tim nằm trong lồng ngực.
-> Gợi ý là một việc bé tự làm được (đặt bàn tay lên ngực, thấy tim đập), như ví dụ "feel it beat with your hand" của bài 3. "Lồng ngực" cho bên trong, "ngực" cho bên ngoài (bảng Tên gọi).
+> Gợi ý là một việc bé tự làm được (đặt bàn tay lên ngực, thấy tim đập), như ví dụ "feel it beat with your hand" của bài 3 (từ SK-070 lô 2 ví dụ đó không còn được đọc; việc đặt tay lên ngực bé tự làm được ngay). "Lồng ngực" cho bên trong, "ngực" cho bên ngoài (bảng Tên gọi).
 
 #### option w2_heart
 correct: true
@@ -124,6 +124,7 @@ feedback_false.vi: Đàn gà này đang ăn thóc.
 
 > Bốn ô: các vị (lưỡi), các cảm giác khi chạm (da), một lúc dùng nhiều giác quan (ăn xoài), và lời dặn hỏi người lớn trước khi nếm.
 > Ô "Tastes" chỉ nói vị, không vẽ, không nói vùng lưỡi. Ô "Many senses" nói mũi ngửi thấy mùi thơm, không nói mũi giúp nếm.
+> SK-070 lô 2 (26/11, nháp AI): mỗi ô có thêm `fact`; ô có `fact` thì app không đọc `examples`. Bốn ví dụ bắt buộc ô "Many senses" (nhìn, ngửi, nếm, sờ khi ăn xoài; câu q6 `one_sense_at_a_time`) nay gộp thành `fact` ô đó ("You see, smell, taste and feel it."); câu q6 vẫn là áp dụng sang bát phở (DOK 2). Lời dặn "chỉ nếm thứ người lớn đưa cho" (ví dụ một ô "Ask first") đã ở câu chính ô đó; `fact` thêm lý do (luật 5). Câu q1 (chanh chua) dựa vào ảnh chanh ô "Tastes" (câu chính có "sour"), món quả chanh ở nhóm "Sour" của kệ Chơi và gợi ý (app không đọc câu ví dụ từ vựng; `sour` không ở `term_keys`; tester lô 2 Nên sửa 1); câu q2 (đường không mặn) là hiểu biết đời thường; câu q3 (mít có gai) dựa vào câu chính ô "Touch" ("prickly") và ảnh quả mít. Bảng hệ quả ở SK-070 mục "Content-editor lô 2".
 
 ### explore
 id: 8c524c35-ecdd-4de5-be4b-c68a5c83b298
@@ -139,6 +140,10 @@ label.vi: Các vị
 color: vang_hoe
 sentence.en: Your tongue tastes sweet, sour, salty and bitter.
 sentence.vi: Lưỡi em nếm được vị ngọt, chua, mặn và đắng.
+fact.en: Tiny bumps help your tongue taste.
+fact.vi: Những nốt nhỏ xíu giúp lưỡi em nếm được vị.
+> [CẦN KIỂM] Mặt lưỡi có nhiều nốt nhỏ (gai lưỡi), trong đó có nụ vị giác giúp nếm. Nguồn (đã mở 26/11): KidsHealth (Nemours), "Your Tongue", https://kidshealth.org/en/kids/tongue.html ("the top of your tongue is covered with a layer of bumps called papillae" · "they contain your taste buds"); US National Institute on Deafness and Other Communication Disorders, "Taste Disorders", https://www.nidcd.nih.gov/health/taste-disorders ("Many of the small bumps on the tip of your tongue contain taste buds.").
+> Không chữ "nụ vị giác" (khái niệm mới), không bản đồ lưỡi (nốt có ở khắp lưỡi), không "mũi giúp nếm". Luật 7: ảnh quả chanh, không thấy lưỡi.
 image.brief: Dùng lại hình `q1` ở bài `nao-bo-va-giac-quan/giac-quan-gui-tin-ve-nao`. Từ khoá tìm ảnh (EN): lime cut in half wooden board
 image.alt.en: A lime cut in half
 image.alt.vi: Quả chanh cắt đôi
@@ -158,6 +163,10 @@ label.vi: Sờ
 color: gi_dong
 sentence.en: Your skin feels soft, hard, prickly or cold.
 sentence.vi: Da em cảm nhận được mềm, cứng, có gai hay lạnh.
+fact.en: Jackfruit is the biggest fruit on trees.
+fact.vi: Quả mít là loại quả to nhất mọc trên cây.
+> [CẦN KIỂM] Mít là loại quả mọc trên cây to nhất thế giới. Nguồn (đã mở 26/11): Guinness World Records, "Largest tree-borne fruit", https://www.guinnessworldrecords.com/world-records/503857-largest-tree-bearing-fruit ("The largest tree-borne fruit are those of the jackfruit tree"); Fairchild Tropical Botanic Garden, https://fairchildgarden.org/visit/jackfruit-the-largest-fruit-in-the-world/ ("Jackfruit is the world's largest tree-borne fruit"). Phụ: UF/IFAS Extension Miami-Dade, https://blogs.ifas.ufl.edu/miamidadeco/2021/05/25/tropical-fruit-jackfruit/.
+> Hợp ảnh quả mít. Không chữ "prickly" của câu q3 (DOK 1 vẫn dựa vào câu chính). Không rủ bé bóp, sờ mạnh vỏ mít. Không trùng câu ví dụ từ `prickly`.
 image.brief: [ảnh] Một quả mít nguyên quả (vỏ xanh vàng, đầy gai nhỏ), trên nền trơn hay chiếu, chụp gần thấy rõ gai; không bổ, không dao, không người, không chữ; chỉ có ảnh mít trên cây thì cắt sát quả; ảnh ngang có khoảng trống quanh quả (dùng ở khung vuông ô Học, thẻ ba lựa chọn năm hai câu q3 và thẻ từ hai một). Từ khoá tìm ảnh (EN): jackfruit whole close up
 image.alt.en: A jackfruit
 image.alt.vi: Quả mít
@@ -178,6 +187,10 @@ label.vi: Nhiều giác quan
 color: cham
 sentence.en: Eating a mango uses many senses.
 sentence.vi: Khi ăn xoài, em dùng nhiều giác quan.
+fact.en: You see, smell, taste and feel it.
+fact.vi: Em nhìn, ngửi, nếm và sờ được quả xoài.
+> [CẦN KIỂM] Khi ăn, mình dùng cùng lúc nhiều giác quan: mắt nhìn, mũi ngửi, lưỡi nếm, da cảm nhận. Nguồn (đã mở 26/11): Penn State Extension, Better Kid Care, lesson eat3, https://extension.psu.edu/programs/betterkidcare/lessons/eat3 (khám phá thức ăn bằng "the five basic senses of sight, touch, taste, smell and hearing"); US National Institute on Deafness and Other Communication Disorders, "Taste Disorders", https://www.nidcd.nih.gov/health/taste-disorders ("the sensations of heat, cold, and texture, combine with a food's aroma to produce a perception of flavor."). Ghép hai trang. Câu không nói mũi giúp nếm.
+> `fact` gộp bốn ví dụ bắt buộc (ngoại lệ một luật 4): câu q6 (`one_sense_at_a_time`) cần. Bốn việc, mỗi việc một giác quan, không nói mũi giúp nếm. Không có chi tiết bất ngờ ngoài việc kể đủ bốn giác quan trong một miếng ăn (lệch Quyết định 21, ghi ở bảng `fact`). Câu q6 áp sang bát phở, chữ khác ("one sense at a time"), nên vẫn là DOK 2. "it" là quả xoài (câu chính vừa đọc); bản VI gọi tên.
 image.brief: Dùng lại hình `explore_join` ở bài `nao-bo-va-giac-quan/giac-quan-gui-tin-ve-nao`. Từ khoá tìm ảnh (EN): ripe yellow mango whole plain background
 image.alt.en: A ripe yellow mango
 image.alt.vi: Quả xoài chín vàng
@@ -189,7 +202,7 @@ examples.3.en: your tongue tastes it is sweet
 examples.3.vi: lưỡi nếm thấy vị ngọt
 examples.4.en: hands feel its smooth skin
 examples.4.vi: bàn tay sờ thấy vỏ nhẵn
-> Bốn ví dụ (bắt buộc) là bốn giác quan cùng lúc, mỗi giác quan một việc riêng. Ví dụ mũi chỉ nói "ngửi thấy mùi thơm", không nói mũi giúp nếm.
+> Bốn ví dụ (bắt buộc) là bốn giác quan cùng lúc, mỗi giác quan một việc riêng (từ SK-070 lô 2 gộp vào `fact` ô này). Ví dụ mũi chỉ nói "ngửi thấy mùi thơm", không nói mũi giúp nếm.
 
 #### group explore_ask
 label.en: Ask first
@@ -197,6 +210,10 @@ label.vi: Hỏi người lớn
 color: nau_dat
 sentence.en: Ask a grown-up before you taste.
 sentence.vi: Em hỏi người lớn trước khi nếm.
+fact.en: Some things look tasty but are not food.
+fact.vi: Có thứ trông ngon nhưng không phải đồ ăn.
+> [CẦN KIỂM] Nhiều đồ trong nhà (bi, xà phòng thơm, thuốc, viên giặt) trông giống kẹo, đồ ăn nhưng không ăn được. Nguồn (đã mở 26/11): Poison Control (National Capital Poison Center), "Is it a pill or candy?", https://www.poison.org/articles/is-it-a-pill-or-candy ("Many medicines look like something good to eat or drink." · "A child can't tell these apart."); Oregon Poison Center (OHSU), "Household Products", https://www.ohsu.edu/oregon-poison-center/household-products (viên giặt có "candy-like appearance"; đồ tẩy rửa "look like food and drinks commonly found in the home."). Câu là một sự thật (đồ trông như đồ ăn), làm lý do cho lời dặn ở câu chính, không lặp lời dặn.
+> Lý do của lời dặn ở câu chính (luật 5, Quyết định 22), khớp hai món bẫy kệ Chơi (bi thuỷ tinh, xà phòng trông như kẹo). Không nhắc thuốc, hoá chất trong chữ bé nghe. Khác `fact` ô Taste bài 4 ("Ask a grown-up, because some things are unsafe."). Luật 7: ảnh sạp hoa quả, không thấy đồ giả.
 image.brief: Dùng lại hình `q5` ở bài `nao-bo-va-giac-quan/giac-quan-gui-tin-ve-nao`. Từ khoá tìm ảnh (EN): Vietnam market fruit stall baskets
 image.alt.en: A fruit stall at a market
 image.alt.vi: Sạp hoa quả ở chợ
@@ -206,7 +223,7 @@ examples.2.en: marbles and soap are not food
 examples.2.vi: bi và xà phòng không phải đồ ăn
 examples.3.en: a grown-up washes the fruit first
 examples.3.vi: người lớn rửa quả trước cho em
-> Ví dụ hai báo trước món bẫy của kệ Chơi. Không nhắc thuốc, hoá chất, cây lạ, dị ứng; không bảo bé tự thử nếm ở nhà.
+> Ví dụ hai báo trước món bẫy của kệ Chơi (từ SK-070 lô 2 không còn được đọc; `fact` ô này nói ý chung "trông ngon nhưng không phải đồ ăn"). Không nhắc thuốc, hoá chất, cây lạ, dị ứng; không bảo bé tự thử nếm ở nhà.
 > [CẦN KIỂM] "Xà phòng" (Bắc) hay "xà bông" (Nam); phiên chính chốt giữ "xà phòng".
 
 ### new_words
@@ -343,7 +360,7 @@ explanation_correct.en: Yes! Green mangoes taste sour, too.
 explanation_correct.vi: Đúng rồi! Xoài xanh cũng có vị chua.
 explanation_wrong.en: The answer is the lime. Limes taste sour.
 explanation_wrong.vi: Đáp án là quả chanh. Chanh có vị chua.
-> DOK 1: nhớ lại ví dụ "sour lime" của ô "Tastes" (và bài 4). Đường, bánh mì là hai món bé đã gặp ở bài 4, bài 5. Không có muối trong câu (bát đường và bát muối trông giống nhau).
+> DOK 1: nhớ lại ví dụ "sour lime" của ô "Tastes" (và bài 4; từ SK-070 lô 2 không còn được đọc: ảnh ô "Tastes" là quả chanh cắt đôi, câu chính có "sour", kệ Chơi có quả chanh ở nhóm "Sour"; app không đọc câu ví dụ từ vựng). Đường, bánh mì là hai món bé đã gặp ở bài 4, bài 5. Không có muối trong câu (bát đường và bát muối trông giống nhau).
 
 #### option q1_lime
 correct: true
@@ -392,7 +409,7 @@ explanation_wrong.en: This is false. Sugar tastes sweet.
 explanation_wrong.vi: Câu này sai. Đường có vị ngọt.
 feedback_true.en: Salt is the one that tastes salty.
 feedback_true.vi: Muối mới là thứ có vị mặn.
-> DOK 1: nhớ lại "sweet sugar" (ô Taste bài 4) và "salty salt" (ô Tastes). `explanation_correct` đứng một mình cho thẻ "Ý sai → Ý đúng": "Sugar tastes salty." → "Sugar tastes sweet, not salty.".
+> DOK 1: nhớ lại "sweet sugar" (ô Taste bài 4) và "salty salt" (ô Tastes); từ SK-070 lô 2 hai ví dụ này không còn được đọc: đường ngọt là hiểu biết đời thường, gợi ý (nước chanh đường) dẫn bé, giải thích dạy lại. `explanation_correct` đứng một mình cho thẻ "Ý sai → Ý đúng": "Sugar tastes salty." → "Sugar tastes sweet, not salty.".
 
 ### q3
 id: 164e11e7-a56a-42c5-919c-e0c2db2bfbd3
@@ -410,7 +427,7 @@ explanation_correct.en: Yes! Inside, a jackfruit is soft and sweet.
 explanation_correct.vi: Đúng rồi! Bên trong, múi mít mềm và ngọt.
 explanation_wrong.en: The answer is the jackfruit. Its skin is prickly.
 explanation_wrong.vi: Đáp án là quả mít. Vỏ mít sần sùi, có gai.
-> DOK 1: nhớ lại câu chính và ví dụ "a prickly jackfruit" của ô "Touch". Ba thứ khác nhau rõ bằng mắt (gối trắng mềm, đá viên trong suốt, mít xanh vàng đầy gai). Đá viên là ảnh mới nhưng là lựa chọn sai; mít bé đã thấy ở ô Học.
+> DOK 1: nhớ lại câu chính và ví dụ "a prickly jackfruit" của ô "Touch" (từ SK-070 lô 2 ví dụ không còn được đọc; câu chính có "prickly", ảnh ô là quả mít). Ba thứ khác nhau rõ bằng mắt (gối trắng mềm, đá viên trong suốt, mít xanh vàng đầy gai). Đá viên là ảnh mới nhưng là lựa chọn sai; mít bé đã thấy ở ô Học.
 
 #### option q3_pillow
 correct: false

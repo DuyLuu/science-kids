@@ -96,7 +96,7 @@ explanation_wrong.en: This is false. A lime is sour.
 explanation_wrong.vi: Câu này sai. Chanh có vị chua.
 feedback_true.en: Sugar and ripe mangoes taste sweet.
 feedback_true.vi: Đường và xoài chín mới có vị ngọt.
-> Câu mới, khác câu q1 "Which one tastes sour?" của bài nguồn. Câu nói về vị bé đã học, không rủ bé nếm.
+> Câu mới, khác câu q1 "Which one tastes sour?" của bài nguồn. Câu nói về vị bé đã học, không rủ bé nếm. SK-070 lô 2 (26/11): ví dụ "sour lime" ở bài nguồn không còn được đọc; bé dựa vào ảnh chanh ô Tastes (câu chính có "sour"), quả chanh ở nhóm "Sour" của kệ Chơi bài nguồn và hiểu biết đời thường (sửa 26/11 theo tester lô 2: app không đọc câu ví dụ từ vựng).
 
 ## Học
 

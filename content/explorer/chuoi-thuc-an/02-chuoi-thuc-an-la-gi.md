@@ -101,6 +101,7 @@ feedback_false.vi: Chuột có lông, giống con mèo.
 > Bốn ô: thức ăn từ cây, thức ăn từ con vật, mũi tên (hai món), chuỗi thức ăn (ba món).
 > Ô "Arrow" và "Food chain" là hình ghép từ ảnh đã có, mũi tên chỉ sang phải (`_topic.md`, Quy ước hình mục hai). Câu của ô "Arrow" là câu đọc mũi tên: "Grass is food for the grasshopper."
 > Rà chữ tester 14/11 (n1): nhãn EN đổi "The arrow" thành "Arrow", khớp gợi ý "Remember the Arrow picture." ở bài ba w1, bài bốn w2 và cùng dạng ba ô kia (không mạo từ).
+> SK-070 lô 2 (26/11, nháp AI): mỗi ô có thêm `fact`; ô có `fact` thì app không đọc `examples`. Ý quiz cần đã chuyển: chiều mũi tên (ví dụ một, hai ô "Arrow"; câu q6, ý chính ba) vào `fact` ô "Arrow", không chép chữ "starts at the food" của q6; "cò ăn ếch" (ví dụ hai ô "Food from animals"; câu q2 bài bốn) vào `fact` ô đó. "Chim sẻ ăn sâu" (ví dụ ba ô "Food from animals"; câu q4): `fact` ô "Need food" bài một nói chim sẻ non ăn côn trùng (chốt nguồn 26/11). Ví dụ ba ô "Food chain" ("rice, a mouse, then an owl") không chuyển: câu q5 thành DOK 2 thật (bé biết cú săn chuột từ bài một). Bảng hệ quả ở SK-070 mục "Content-editor lô 2".
 
 ### explore
 id: eaeb1dde-8fe8-463d-a4bd-c6e48fcf18e7
@@ -116,6 +117,10 @@ label.vi: Thức ăn từ cây
 color: gi_dong
 sentence.en: A caterpillar eats cabbage leaves.
 sentence.vi: Con sâu ăn lá cải.
+fact.en: Many caterpillars eat their own eggshell first.
+fact.vi: Nhiều chú sâu ăn vỏ trứng của mình trước tiên.
+> [CẦN KIỂM] Nhiều loài sâu bướm vừa nở ăn vỏ trứng của mình làm bữa đầu tiên (sâu bướm cải trắng cũng vậy). Nguồn (đã mở 26/11): Florida Museum of Natural History, "Butterfly life cycle", https://www.floridamuseum.ufl.edu/educators/resource/butterfly-life-cycle/ ("Its first meal is usually the eggshell, which provides it with important nutrients."); University of Maryland Extension, FS-1144 (bướm vua), https://extension.umd.edu/sites/extension.umd.edu/files/publications/Metamorphosis-Life-Stages-Monarch-Butterfly-Milkweed_FS-1144_ada.pdf ("a larva (caterpillar) hatches and eats the egg shell for nourishment").
+> Không trùng `fact` thẻ sâu (hoá thành bướm). *Lớn lên* bài bốn (lô 3) dùng đúng loài này: lô 3 không lặp ý vỏ trứng. Luật 7: ảnh sâu trên lá cải, không thấy vỏ trứng.
 image.brief: [ảnh] Một con sâu xanh của bướm cải trắng bò trên lá cải, lá có vài lỗ thủng do sâu ăn, chụp cận, sâu chiếm phần lớn khung; ảnh ngang; không có tay người, không có thuốc trừ sâu, không có chữ. Từ khoá tìm ảnh (EN): cabbage white caterpillar eating leaf
 image.alt.en: A caterpillar on a cabbage leaf
 image.alt.vi: Con sâu trên lá cải
@@ -134,6 +139,10 @@ label.vi: Thức ăn từ con vật
 color: vang_hoe
 sentence.en: A frog eats grasshoppers.
 sentence.vi: Ếch ăn châu chấu.
+fact.en: Egrets wade in fields to eat frogs.
+fact.vi: Con cò lội ruộng tìm ếch để ăn.
+> [CẦN KIỂM] Cò ăn cá là chính, ăn cả ếch nhái, lội nước nông để kiếm ăn. Nguồn (đã mở 26/11): Animal Diversity Web, "Ardea alba" (cò ngàng lớn), https://animaldiversity.org/accounts/Ardea_alba/ ("Frogs, snakes, crayfish, fish, mice, crickets…" · "Wading slowly through the water, they are extremely successful at striking and catching fish or insects."); Audubon, "Great Egret", https://www.audubon.org/field-guide/bird/great-egret ("Mostly fish" … "frogs, salamanders" · "Also forages in open fields"). Hai nguồn nói cò ngàng lớn, ăn cá là chính; ếch là một phần thức ăn. Câu nói "Egrets" chung, không nói ếch là món chính.
+> `fact` mang ý ví dụ hai ("an egret eats frogs"): câu q2 bài bốn ("A frog is food for an egret.", DOK 1) cần (ngoại lệ một luật 4). Chi tiết mới: con ếch vừa ăn vừa là thức ăn, báo trước vai "giữa chuỗi" của bài ba. Nói "ăn", không cảnh bắt mồi. Luật 7: ảnh con ếch, không thấy cò.
 image.brief: Dùng lại hình `q4_frog` ở bài `khung-long/khung-long-la-gi`. Từ khoá tìm ảnh (EN): rice field frog Hoplobatrachus front view
 image.alt.en: A frog seen from the front
 image.alt.vi: Con ếch nhìn từ phía trước
@@ -151,6 +160,10 @@ label.vi: Mũi tên
 color: cham
 sentence.en: Grass is food for the grasshopper.
 sentence.vi: Cỏ là thức ăn của châu chấu.
+fact.en: The arrow shows where the food goes.
+fact.vi: Mũi tên cho em thấy thức ăn đi về đâu.
+> [CẦN KIỂM] Mũi tên trong chuỗi thức ăn chỉ đường thức ăn (năng lượng) đi: từ con bị ăn tới con ăn nó. Nguồn (đã mở 26/11): Science Learning Hub (New Zealand), "Marine food webs", https://www.sciencelearn.org.nz/resources/143-food-webs ("The arrows represent the transfer of energy and always point from the organism being eaten"); CK-12 (LibreTexts K12), "12.18 Food Chain", https://k12.libretexts.org/Bookshelves/Science_and_Technology/Life_Science_for_Middle_School_(CK-12)/12%3A_Ecology/12.18%3A_Food_Chain ("The arrow points from the organism being eaten to the organism that eats it."). "Food goes" là cách nói cho trẻ của "transfer of energy".
+> Đổi 26/11 (tester lô 2 Nên sửa 4): bản trước "The arrow always points to the eater." · "Mũi tên luôn chỉ tới con vật ăn nó." gần nguyên văn ví dụ hai ("the arrow points to the eater"). Câu mới mang ý của quy tắc (ý chính ba, câu q6 `arrow_means_eats` DOK 2 cần; ngoại lệ một luật 4) bằng một góc nhìn mới: mũi tên là đường thức ăn đi (cỏ vào bụng châu chấu), chi tiết bất ngờ theo Quyết định 21. Không dùng chữ "starts at" của q6: bé vẫn phải nhìn hình ngược và tự hỏi "thức ăn có đi từ châu chấu sang cỏ không". EN bảy từ, chữ in mười ba. Khác câu ví dụ từ `arrow` ("The arrow goes from grass to grasshopper."; app không đọc câu này).
 image.brief: [sơ đồ ghép ảnh] Khung 4:3, hai ảnh vuông cùng cỡ xếp một hàng: bên trái là cỏ (`con-vat-nuoi-trong-nha/q4_grass`), bên phải là châu chấu (`con-trung-va-con-vat-nhieu-chan/explore_insects`, cắt vuông thấy cả con); ở giữa là một mũi tên đậm chỉ sang phải, từ cỏ tới châu chấu; nền giấy trơn; không có chữ, không có số.
 image.alt.en: Grass, an arrow, then a grasshopper
 image.alt.vi: Cỏ, mũi tên, rồi con châu chấu
@@ -169,6 +182,10 @@ label.vi: Chuỗi thức ăn
 color: nau_dat
 sentence.en: A food chain starts with a plant.
 sentence.vi: Chuỗi thức ăn bắt đầu từ một cây.
+fact.en: Grasshoppers jump far with their long back legs.
+fact.vi: Châu chấu nhảy thật xa nhờ đôi chân sau dài.
+> [CẦN KIỂM] Châu chấu có đôi chân sau to, dài, dùng để bật nhảy xa. Nguồn (đã mở 26/11): BioKIDS (University of Michigan), "Acrididae", https://biokids.umich.edu/critters/Acrididae (grasshoppers have "long hind legs for jumping."); University of St Andrews, "How the legs work", https://www.st-andrews.ac.uk/~wjh/jumping/leg-work.html ("Long legs are an advantage for jumping, because they increase the distance over which the jumper can push on the ground.").
+> Hợp ảnh: châu chấu ở giữa hình ghép, thấy chân sau. Không trùng câu ví dụ từ `grasshopper` ("A grasshopper is food for a frog.").
 image.brief: [sơ đồ ghép ảnh] Khung 4:3, ba ảnh vuông cùng cỡ xếp một hàng từ trái sang phải: cỏ (`con-vat-nuoi-trong-nha/q4_grass`), châu chấu (`con-trung-va-con-vat-nhieu-chan/explore_insects`), ếch (`khung-long-la-gi/q4_frog`); giữa hai ảnh là mũi tên chỉ sang phải, cùng kiểu với `explore_arrow`; nền giấy trơn; không có chữ, không có số.
 image.alt.en: Grass, a grasshopper, then a frog
 image.alt.vi: Cỏ, con châu chấu, rồi con ếch
@@ -432,7 +449,7 @@ explanation_correct.en: Yes! Sparrows feed caterpillars to their babies.
 explanation_correct.vi: Đúng rồi! Chim sẻ bắt sâu cho chim non ăn.
 explanation_wrong.en: The order is cabbage, caterpillar, sparrow.
 explanation_wrong.vi: Thứ tự là lá cải, con sâu, chim sẻ.
-> DOK 2: xếp một chuỗi mới (ở vườn rau), không phải chuỗi của ô Học. Bé dùng hai điều vừa học: chuỗi bắt đầu từ cây; sâu ăn lá, chim ăn sâu (ví dụ ba ô "Food from animals"). Thẻ trong file không theo thứ tự đúng.
+> DOK 2: xếp một chuỗi mới (ở vườn rau), không phải chuỗi của ô Học. Bé dùng hai điều vừa học: chuỗi bắt đầu từ cây; sâu ăn lá (câu chính ô "Food from plants"), chim sẻ ăn côn trùng (từ SK-070 lô 2: `fact` ô "Need food" bài một "Baby sparrows eat insects to grow."; ví dụ ba ô "Food from animals" không còn được đọc). Bé phải tự nối "con sâu là con bọ nhỏ, chim sẻ ăn được", và cây luôn đứng đầu; câu vẫn là DOK 2. Giải thích khi đúng ("Sparrows feed caterpillars to their babies.") đúng ý nguồn (côn trùng gồm cả sâu), giữ. Thẻ trong file không theo thứ tự đúng.
 > [CẦN KIỂM] Chim sẻ bắt sâu cho chim non ăn (biên tập nhớ).
 
 #### item q4_sparrow
@@ -473,7 +490,7 @@ explanation_correct.en: Yes! Owls help farmers by eating mice.
 explanation_correct.vi: Đúng rồi! Cú bắt chuột, giúp nhà nông giữ lúa.
 explanation_wrong.en: The answer is the owl. It eats mice.
 explanation_wrong.vi: Đáp án là con cú. Cú ăn chuột.
-> DOK 2: nối thêm một mắt xích cho chuỗi bé nghe bằng lời. Bé biết cú săn chuột (bài một); ví dụ ba ô "Food chain" đã đọc "lúa, con chuột, rồi con cú". Hai lựa chọn sai là con ăn cây (trâu, châu chấu): bé chọn theo "con to" sẽ chọn trâu.
+> DOK 2: nối thêm một mắt xích cho chuỗi bé nghe bằng lời. Bé biết cú săn chuột (bài một, câu chính ô "Hunt"); từ SK-070 lô 2 ví dụ ba ô "Food chain" ("lúa, con chuột, rồi con cú") không còn được đọc, nên câu là suy luận thật, gợi ý "Who is the mouse food for?" dẫn bé. Hai lựa chọn sai là con ăn cây (trâu, châu chấu): bé chọn theo "con to" sẽ chọn trâu.
 > Hai câu EN ba và bốn từ, cả màn bảy từ.
 > [CẦN KIỂM] Cú bắt chuột đồng, có nơi nhà nông làm tổ cho cú để diệt chuột (biên tập nhớ).
 
@@ -526,7 +543,7 @@ explanation_wrong.vi: Câu này sai. Mũi tên phải bắt đầu từ cỏ.
 feedback_true.en: The grasshopper is not food for grass.
 feedback_true.vi: Châu chấu không phải thức ăn của cỏ.
 > Câu misconception (`arrow_means_eats`), bằng hình: chuỗi đặt ngược (châu chấu rồi cỏ). Bé đọc mũi tên là "ăn" sẽ đọc hình thành "châu chấu ăn cỏ", thấy hình hợp lý nên chạm gật đầu. Bé nắm quy ước thấy mũi tên bắt đầu từ châu chấu, không phải từ thức ăn, và chạm lắc đầu.
-> Rà chữ tester 14/11 (N2): câu hỏi dùng đúng chữ của ví dụ một ô "Arrow" ("the arrow starts at the food"), không dùng "đúng chiều" (chữ chưa dạy). Main session chốt giữ hình chuỗi đặt ngược (Còn mở 3 đã đóng).
+> Rà chữ tester 14/11 (N2): câu hỏi dùng đúng chữ của ví dụ một ô "Arrow" ("the arrow starts at the food"), không dùng "đúng chiều" (chữ chưa dạy). Từ SK-070 lô 2 ví dụ không còn được đọc; bé nghe quy tắc ở `fact` ô "Arrow" ("The arrow shows where the food goes.", đổi 26/11 theo tester lô 2), chữ khác câu hỏi, nên câu vẫn là DOK 2 (bé tự đối chiếu với hình ngược). Main session chốt giữ hình chuỗi đặt ngược (Còn mở 3 đã đóng).
 > DOK 2: bắt lỗi một chuỗi bằng quy ước vừa học, như việc sửa chuỗi sai của bạn trong sườn.
 > Đáp án Sai: giải thích khi đúng không mở đầu bằng "Yes!".
 
