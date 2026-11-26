@@ -36,7 +36,7 @@ statement.en: Polar bears eat penguins.
 statement.vi: Gấu trắng ăn chim cánh cụt.
 correction.en: No penguins live in the Arctic.
 correction.vi: Ở Bắc Cực không có chim cánh cụt.
-note: Misconception của sườn Oak Địa lý Y2 unit 3 lesson 5 arctic-wildlife (bắt buộc theo SK-048). Dạy ở bài 1: ý chính 3, ô Học Polar bear (ví dụ ba), phần Chơi (món bẫy chim cánh cụt, sau lưng là băng và núi tuyết), câu q6 gắn key ("Polar bears eat penguins.", Sai). Chỉ nói bằng lời, gấu trắng và chim cánh cụt luôn ở hai ảnh riêng, không cảnh săn mồi. Nháp AI 16/11/2026.
+note: Misconception của sườn Oak Địa lý Y2 unit 3 lesson 5 arctic-wildlife (bắt buộc theo SK-048). Dạy ở bài 1: ý chính 3, ô Học Polar bear (`fact`, từ SK-070 25/11; trước là ví dụ ba), phần Chơi (món bẫy chim cánh cụt, sau lưng là băng và núi tuyết), câu q6 gắn key ("Polar bears eat penguins.", Sai). Chỉ nói bằng lời, gấu trắng và chim cánh cụt luôn ở hai ảnh riêng, không cảnh săn mồi. Nháp AI 16/11/2026.
 > [CẦN KIỂM] Gấu trắng sống tự nhiên chỉ ở vùng Bắc Cực; mọi loài chim cánh cụt sống ở nửa phía nam Trái Đất (chim cánh cụt Galápagos sống sát xích đạo), nên ngoài tự nhiên hai loài không gặp nhau.
 
 ### polar_bears_in_antarctic
@@ -45,7 +45,7 @@ statement.en: Polar bears live in the Antarctic.
 statement.vi: Gấu trắng sống ở Nam Cực.
 correction.en: Polar bears live only in the Arctic.
 correction.vi: Gấu trắng chỉ sống ở Bắc Cực.
-note: Misconception của sườn Oak Địa lý Y2 unit 3 lesson 6 antarctic-wildlife (bắt buộc theo SK-048). Dạy ở bài 2: ô Học Icy land (ví dụ ba), phần Chơi (món bẫy gấu trắng), câu q6 gắn key ("Polar bears live in the Antarctic.", Sai). Sửa cùng nhầm lẫn với bài 1 từ phía ngược lại. Không dùng key gộp polar_bears_meet_penguins (đã bỏ). Nháp AI 16/11/2026.
+note: Misconception của sườn Oak Địa lý Y2 unit 3 lesson 6 antarctic-wildlife (bắt buộc theo SK-048). Dạy ở bài 2: ô Học Icy land (`fact`, từ SK-070 25/11; trước là ví dụ ba), phần Chơi (món bẫy gấu trắng), câu q6 gắn key ("Polar bears live in the Antarctic.", Sai). Sửa cùng nhầm lẫn với bài 1 từ phía ngược lại. Không dùng key gộp polar_bears_meet_penguins (đã bỏ). Nháp AI 16/11/2026.
 > [CẦN KIỂM] Gấu trắng không có ở Nam Cực ngoài tự nhiên (chỉ tính nơi sống tự nhiên, không tính vườn thú).
 
 ### forest_animals_on_ground
@@ -89,7 +89,7 @@ statement.en: A camel keeps water in its hump.
 statement.vi: Lạc đà chứa nước trong cái bướu.
 correction.en: A camel's hump is full of fat.
 correction.vi: Bướu lạc đà chứa đầy mỡ.
-note: Key ở bảng SK-048 (misconception Oak "không ai sống được ở Xa-ha-ra" nói về con người nên không dùng; nothing_lives_in_desert không dùng vì trùng kiểu swamps_have_no_life của bài 4). Dạy ở bài 7: ô Học Camel (ví dụ "its hump stores fat"), câu q6 gắn key ("A camel keeps water in its hump.", Sai). Nháp AI 16/11/2026.
+note: Key ở bảng SK-048 (misconception Oak "không ai sống được ở Xa-ha-ra" nói về con người nên không dùng; nothing_lives_in_desert không dùng vì trùng kiểu swamps_have_no_life của bài 4). Dạy ở bài 7: ô Học Camel (`fact` "Its hump stores fat, like a lunchbox.", từ SK-070 25/11; trước là ví dụ "its hump stores fat"), câu q6 gắn key ("A camel keeps water in its hump.", Sai). Nháp AI 16/11/2026.
 > [CẦN KIỂM] Bướu lạc đà chứa mỡ (dự trữ năng lượng), không chứa nước.
 
 ### animals_live_anywhere
@@ -171,7 +171,7 @@ note: Key ở bảng SK-048, cặp đôi với plants_grow_anywhere của chủ 
 - Mục tiêu: "I can say what a rainforest is like." · "Em nói được rừng mưa nhiệt đới như thế nào."
 - Ý chính: "A rainforest is hot and very rainy." · "Rừng mưa nhiệt đới nóng và mưa rất nhiều." / "Vietnam has rainforests. The Amazon is huge." · "Việt Nam có rừng mưa nhiệt đới. Rừng A-ma-dôn rất rộng." / "Many animals live high in the trees." · "Nhiều con vật sống trên cây cao."
 - Học (bốn ô): `explore_vietnam` Rainforest in Vietnam · Rừng mưa ở Việt Nam (ảnh mới, rừng Cát Tiên; câu chính từ SK-070 25/11 là "Vietnam has rainforests. They are hot and rainy." · "Việt Nam có rừng mưa nhiệt đới. Ở đó nóng và mưa nhiều."); `explore_amazon` The Amazon · Rừng A-ma-dôn (ảnh mới, nhìn từ trên cao, có sông ở phía xa); `explore_trees` Up in the trees · Trên cây cao (ảnh mới, con lười treo trên cành); `explore_ground` On the ground · Trên mặt đất (ảnh mới, ếch phi tiêu độc trên lá rụng; ví dụ có "only look, never touch" · "chỉ nhìn, không chạm vào"; từ SK-070 lời dặn này ở `fact` của ô).
-- Con vật: con lười, ếch phi tiêu độc, vượn đen má vàng (`tray_gibbon`), chim hồng hoàng (`tray_hornbill`), vẹt đuôi dài đỏ (`tray_macaw`); voọc chỉ nhắc ở ví dụ ô Việt Nam. Bỏ khỉ rú và báo đốm (xem Lệch).
+- Con vật: con lười, ếch phi tiêu độc, vượn đen má vàng (`tray_gibbon`), chim hồng hoàng (`tray_hornbill`), vẹt đuôi dài đỏ (`tray_macaw`); voọc chỉ nhắc ở ví dụ ô Việt Nam (từ SK-070 không còn được đọc; voọc còn ở câu w2) và vượn từ 25/11 có ở `fact` ô đó. Bỏ khỉ rú và báo đốm (xem Lệch).
 - Misconception: `forest_animals_on_ground`.
 
 **Bài 4 · Rừng ngập mặn và đầm lầy · Mangroves and swamps (`core`)**
@@ -424,7 +424,7 @@ Hình gốc trong chủ đề này:
   | bài 1 tray_penguin; bài 3 q5_icy_land | `be-mat-trai-dat/cac-chau-luc-va-dai-duong` `tray_antarctica` | Penguins on a cold, stony beach · Chim cánh cụt trên bãi đá lạnh | Theo ảnh thật (designer 16/11): chim đứng trên bãi sỏi, không trên băng; `alt` gốc "Penguins on icy land" ở bài Discoverer chưa sửa (đề xuất PM báo bài đó) |
   | bài 1 q1_mudskipper; bài 4 tray_mudskipper; bài 5 q1_mudskipper | `sinh-vat-song-o-dau/noi-song-cua-con-vat` `mudskipper` | A mudskipper by the water · Cá thòi lòi bên mép nước | Theo ảnh thật (designer 16/11, SK-046 cũng đã đề xuất): cá thòi lòi trên mỏm đá bùn ven nước; chủ đề #2 chưa sửa `alt` gốc, chủ đề này không sửa bài của chủ đề khác |
 
-- **Giữ `alt` gốc `explore_seal`** "A seal resting on the ice" · "Hải cẩu nằm nghỉ trên băng" ở mọi chỗ, kể cả bài 2 q4 ("Which one swims under the ice to eat?", hải cẩu là đáp án): chữ "ice" chỉ tả nền ảnh, không nói con nào bơi dưới băng; hai lựa chọn sai (tuần lộc, cú tuyết) cũng đứng trên nền tuyết. Phiên chính quyết giữ khi đồng bộ bài (ghi chú ở bài 2 q4).
+- **Giữ `alt` gốc `explore_seal`** "A seal resting on the ice" · "Hải cẩu nằm nghỉ trên băng" ở mọi chỗ, kể cả bài 2 q4 ("Which body is best for swimming?" từ 25/11; hải cẩu là đáp án): chữ "ice" chỉ tả nền ảnh, không nói con nào bơi; hai lựa chọn sai (tuần lộc, cú tuyết) cũng đứng trên nền tuyết. Phiên chính quyết giữ khi đồng bộ bài (ghi chú ở bài 2 q4).
 - **Bài 1 `q4_reindeer` là ảnh riêng, không dùng lại `tray_reindeer`** (tester N1, 16/11): tuần lộc trên vùng đất lạnh không tuyết, `alt` "A reindeer on cold land" · "Tuần lộc trên vùng đất lạnh". Câu hỏi là "Which animal stays warm in the snow?", mà `tray_reindeer` là ảnh duy nhất có tuyết trong ba lựa chọn (Quy ước hình số tám, Lỗi hay gặp số mười hai). Ảnh chỉ dùng ở chỗ đó nên không vào bảng Hình dùng chung. Bài 2 q4_reindeer vẫn dùng `tray_reindeer` (cả ba lựa chọn đều trên băng tuyết).
 - `explore_huddle` và `tray_gibbon` đổi `alt` so với bản đầu (người viết bài 2, bài 3; mọi chỗ dùng, kể cả bài 3 w1_huddle và bài 4 w1_gibbon, đã chép bản mới): `alt` cũ của `explore_huddle` có chữ "đứng sát nhau" của câu bài 3 w1 ("Which ones huddle to keep warm?"); `alt` cũ của `tray_gibbon` có chữ "tree" · "trên cây" của câu bài 3 q4 và bài 4 w1, nơi con vượn là đáp án. `brief` `tray_gibbon` vì vậy đòi ảnh thấy rõ đôi tay dài.
 - Nếu ảnh designer chọn khác `alt` (ví dụ tuần lộc trên đồng rêu, rừng không phải Cúc Phương), designer báo phiên chính; phiên chính sửa bảng này và mọi chỗ dùng một lần.
@@ -487,7 +487,7 @@ Chữ câu hỏi là bản chốt; đáp án, dạng câu, DOK và các lựa ch
 | q1 | SC · 1 | Which animal lives in the Antarctic? · Con nào sống ở Nam Cực? | voọc; chim cánh cụt hoàng đế ✓; con trâu |
 | q2 | TF · 1 | Emperor penguins huddle to keep warm. · Chim cánh cụt hoàng đế đứng sát nhau cho ấm. | Đúng · `tray_emperor` (một con, không phải ảnh đàn) |
 | q3 | SC · 1 | Where do Antarctic animals find food? · Con vật ở Nam Cực tìm thức ăn ở đâu? | khu rừng; cái ao; biển ✓ (`tray_atlantic`) |
-| q4 | SC · 2 | Which one swims under the ice to eat? · Con nào bơi dưới lớp băng để kiếm ăn? | hải cẩu ✓; tuần lộc; cú tuyết |
+| q4 | SC · 2 | Which body is best for swimming? · Con nào có thân hình hợp nhất để bơi? *(đổi 25/11, SK-070 lô 1; bản cũ "Which one swims under the ice to eat?" thành nhớ lại `fact` ô Seal)* | hải cẩu ✓; tuần lộc; cú tuyết |
 | q5 | TF · 2 | Thick feathers keep a penguin warm. · Lông vũ dày giữ ấm cho chim cánh cụt. | Đúng · `explore_sea_food` |
 | q6 | TF · 2 · `polar_bears_in_antarctic` | Polar bears live in the Antarctic. · Gấu trắng sống ở Nam Cực. | Sai · `explore_bear` (bài 1) |
 
@@ -574,7 +574,7 @@ Chữ câu hỏi là bản chốt; đáp án, dạng câu, DOK và các lựa ch
 - SC = `single_choice`, TF = `true_false`, OS = `order_sequence` (ba thẻ).
 - Mỗi bài: DOK 1·1·1·2·2·2; câu 1 DOK 1; đúng một câu misconception ở q6; ít nhất hai format.
 - Chữ cần dạy trước khi hỏi (luật "câu hỏi chỉ dùng chữ đã dạy"): bài 2 q4 cần ví dụ "seals swim under the ice" ở ô `explore_sea_food`; bài 3 q4 cần "high in the trees" ở ô `explore_trees`; bài 5 q3 cần "warm and full of fish" ở ô `explore_reef`; bài 6 q3 cần "walk far" ở ô `explore_herd`; bài 7 q3 cần "water" ở ô `explore_oasis`; bài 7 q6 cần "its hump stores fat" ở ô `explore_camel`; bài 8 q5 cần ý "tai to giúp mát" (đã có ở câu chính ô `explore_fennec` bài 7 "Big ears help a fennec fox stay cool."; ví dụ ô `explore_hot_dry` bài 8 nhắc lại).
-- **SK-070 (25/11, nháp AI):** ô Học Explorer có `fact` thì app không đọc `examples` nữa. Chỗ của các chữ trên đổi thành: bài 2 q4 → `fact` ô `explore_seal` ("Seals swim under ice, then breathe at holes.", sửa 25/11 theo tester để EN có ý "bơi dưới băng"); bài 7 q6 → `fact` ô `explore_camel` ("Its hump stores fat, like a lunchbox."); bài 8 q5 → câu chính ô `explore_fennec` bài 7 (không đổi). Các chữ còn lại đã nằm ở câu chính. Mọi ý khác chuyển từ `examples` sang `fact` hay câu chính: bảng hệ quả ở `docs/backlog/SK-070-learn-listen-gate-and-fact.md`.
+- **SK-070 (25/11, nháp AI):** ô Học Explorer có `fact` thì app không đọc `examples` nữa. Chỗ của các chữ trên đổi thành: bài 2 q4 → từ 25/11 (SK-070 lô 1) q4 đổi thành "Which body is best for swimming?", bé so thân hình trên ảnh, không cần chữ dạy trước (`fact` ô `explore_seal` "Seals swim under ice, then breathe at holes." vẫn giữ cho ý chính hai); bài 7 q6 → `fact` ô `explore_camel` ("Its hump stores fat, like a lunchbox."); bài 8 q5 → câu chính ô `explore_fennec` bài 7 (không đổi). Các chữ còn lại đã nằm ở câu chính. Mọi ý khác chuyển từ `examples` sang `fact` hay câu chính: bảng hệ quả ở `docs/backlog/SK-070-learn-listen-gate-and-fact.md`.
 
 ### Đáp án Đúng/Sai
 
@@ -679,7 +679,7 @@ Thứ tự đúng của các câu `order_sequence` (mỗi câu đúng một th�
 - **Bài 6 món bẫy trâu có nhãn EN "Water buffalo"** (16/11): "Buffalo" trơn có thể hiểu là trâu rừng châu Phi, loài sống ở xavan; nhãn VI giữ "Con trâu".
 - **Nhãn `limit`:** bài 1 đến 7 dạng "Not a/an … animal" · "Không sống ở …" gọi tên nơi; bài 8 "Farm animal" · "Vật nuôi trong chuồng" (câu khẳng định, như "Has a backbone" của #1), lời nhắn `has_limited` bài 8 "That one lives on a farm." · "Con này sống ở chuồng trại." Nhãn nhóm không có dấu phẩy. `has_limited` bài 1 đến 7 dạng "That one does not live in the …" · "Con này không sống ở …".
 - Bài 6 nhóm theo thức ăn chỉ nói "ăn cỏ, ăn lá, ăn thịt" bằng lời; không chuỗi, không mũi tên, ảnh sư tử nằm nghỉ.
-- Bài 5: rùa biển cũng bơi ngoài biển khơi; ô Học rạn san hô có ví dụ "sea turtles rest on the reef" để nhóm của món này rõ. Nếu designer không có ảnh rùa biển ở rạn san hô, ảnh rùa đang bơi vẫn dùng được.
+- Bài 5: rùa biển cũng bơi ngoài biển khơi; ô Học rạn san hô có ví dụ "sea turtles rest on the reef" để nhóm của món này rõ (từ SK-070 25/11 app không đọc `examples`; ý này ở `fact` "Sea turtles sleep underwater on the reef."). Nếu designer không có ảnh rùa biển ở rạn san hô, ảnh rùa đang bơi vẫn dùng được.
 - Màu: nhóm `limit` luôn `do_son`; ba nhóm bắt buộc chọn trong `vang_hoe`, `gi_dong`, `cham`, `nau_dat`.
 - **SK-072 (25/11), luật `fill_no_limit`:** ba nhóm bắt buộc ở bảng trên nay chỉ để chia kệ (và cho SK-071); bé chọn ba món đúng cùng một nhóm vẫn đạt. Bài mất ý của trò khi bỏ "đủ nhóm": bài 8 (mất ý chính một, ba kiểu nơi), bài 5 (mất phần sửa `sea_same_everywhere` bằng ba vùng biển), bài 3 (mất "mỗi tầng một con"; ý chính ba vẫn còn). Bài 7 không đổi gì (kệ chỉ có đúng ba món đúng). Ghi chú `note` của `animals_live_anywhere` và dòng đầu bài 8 vẫn nhắc "phần Chơi (ba nơi khác nhau)"; để nguyên tới khi SK-071 quyết cách Chơi.
 ### Thẻ thưởng (bộ `set: animals`)

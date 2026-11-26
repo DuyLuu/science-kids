@@ -20,7 +20,7 @@ en: I can name animals of the Arctic.
 vi: Em kể được tên con vật sống ở Bắc Cực.
 > Trạng thái: **nháp do AI soạn (content-editor), chưa duyệt.** Ngày 16/11/2026. Ticket SK-048. Mọi dòng `id:` để trống; chạy `ids` sau `_topic.md`.
 > Sườn một phần: Oak Địa lý Year 2, unit 3 *Cold places*, lesson 5 `arctic-wildlife` (`docs/oak/geography-y2-cold-and-hot-places.md`). Dùng ý, viết lại; không chép câu quiz. Bỏ "ngủ đông", băng theo tháng, biến đổi khí hậu.
-> Bài mở chủ đề: nơi xa nhất, lạnh nhất. Sửa `polar_bears_eat_penguins` ở ý chính ba, ví dụ ba của ô Học "Polar bear", món bẫy chim cánh cụt ở phần Chơi và câu q6 (gắn key).
+> Bài mở chủ đề: nơi xa nhất, lạnh nhất. Sửa `polar_bears_eat_penguins` ở ý chính ba, `fact` ô Học "Polar bear" (từ SK-070, 25/11; trước là ví dụ ba, nay app không đọc `examples`), món bẫy chim cánh cụt ở phần Chơi và câu q6 (gắn key).
 
 ## Ý chính
 1.en: The Arctic is icy and very cold.
@@ -101,7 +101,7 @@ image.alt.vi: Con voọc trên cây
 ## Học
 
 > Bốn ô: nơi sống (băng biển), rồi ba con vật mà mỗi con giữ ấm một cách nhìn thấy được (lông trắng dày, lông dày và đuôi xù, lớp mỡ dày). Cú tuyết và tuần lộc gặp ở phần Chơi.
-> Ô "Polar bear" mang ý sửa misconception: gấu trắng bắt hải cẩu (chỉ bằng lời, không có ảnh hải cẩu, không cảnh săn mồi) và ví dụ ba "no penguins live here".
+> Ô "Polar bear" mang ý sửa misconception: gấu trắng bắt hải cẩu (chỉ bằng lời, không có ảnh hải cẩu, không cảnh săn mồi) và `fact` "Wild polar bears never meet penguins." (từ SK-070; trước là ví dụ ba "no penguins live here", nay app không đọc).
 > Không dạy mùa, không băng tan, không con người. Không nói Bắc Cực là đất liền.
 > SK-070 (25/11, nháp AI): mỗi ô có thêm `fact` ("Bé có biết?"). Ô có `fact` thì app đọc tên ô, câu chính, rồi `fact`; `examples` vẫn giữ trong dữ liệu nhưng không đọc nữa. Ý quiz cần mà trước chỉ có ở `examples` đã chuyển sang `fact` (bảng hệ quả ở SK-070): "no penguins live here" (câu q6) vào `fact` ô "Polar bear"; "small, round ears" (bài 7 câu w3, q5) vào `fact` ô "Arctic fox".
 
@@ -166,7 +166,7 @@ sentence.en: Thick fur keeps the Arctic fox warm.
 sentence.vi: Bộ lông dày giữ ấm cho cáo Bắc Cực.
 fact.en: Small ears and furry feet keep it warm.
 fact.vi: Đôi tai nhỏ và bàn chân đầy lông cũng giúp cáo giữ ấm.
-> [CẦN KIỂM] Cáo Bắc Cực có tai ngắn, nhỏ (ít mất nhiệt) và lông phủ dưới bàn chân. Nguồn (đã mở 25/11): Columbus Zoo and Aquarium, "Arctic fox", https://columbuszoo.org/animals/arctic-fox (trang nói tai nhỏ, phủ lông giúp giữ nhiệt; mùa đông bàn chân phủ lông dày) và National Geographic Kids, "Arctic fox", https://kids.nationalgeographic.com/animals/mammals/facts/arctic-fox (trang nói tai nhỏ để bớt mất nhiệt; chân có lớp lông dày như giày đi tuyết). **Nguồn đỡ một phần:** ý "tai nhỏ giữ ấm" có câu nói thẳng; ý "chân đầy lông giữ ấm" là suy ra (trang chỉ nói chân phủ lông dày, như giày đi tuyết). Người duyệt chuyên môn xem.
+> [CẦN KIỂM] Cáo Bắc Cực có tai ngắn, nhỏ (ít mất nhiệt) và lông phủ dưới bàn chân. Nguồn (đã mở 25/11): Columbus Zoo and Aquarium, "Arctic fox", https://columbuszoo.org/animals/arctic-fox (trang nói tai nhỏ, phủ lông giúp giữ nhiệt; mùa đông bàn chân phủ lông dày) và National Geographic Kids, "Arctic fox", https://kids.nationalgeographic.com/animals/mammals/facts/arctic-fox (trang nói tai nhỏ để bớt mất nhiệt; chân có lớp lông dày như giày đi tuyết). **Ý "tai nhỏ giữ ấm": khớp**, Columbus Zoo nói thẳng ("small ears that are heavily lined with fur and a short nose, both of which help keep heat inside its body", tester vòng 2 trích 25/11). **Nguồn đỡ một phần** chỉ cho ý "chân đầy lông giữ ấm": trang nói bàn chân phủ lông dày mùa đông, như giày đi tuyết; "giữ ấm" là suy ra. Người duyệt chuyên môn xem phần này.
 > `fact` mang ý của ví dụ hai, ba (lông dưới bàn chân, tai nhỏ), vì bài 7 câu w3 và q5 dựa vào "tai nhỏ" của cáo Bắc Cực (SK-070 B4).
 image.brief: [ảnh] Một con cáo Bắc Cực bộ lông trắng dày, ngồi hoặc nằm cuộn tròn trên tuyết, nhìn ngang, thấy cả con, rõ cái đuôi xù và đôi tai nhỏ; ảnh ngang có khoảng trống quanh con vật (dùng cả khung vuông và thẻ ba lựa chọn); con vật hoang dã: không thấy chuồng, lưới, vòng cổ, thẻ tai, người hay chữ; không có con mồi. Từ khoá tìm ảnh (EN): Vulpes lagopus; Arctic fox snow
 image.alt.en: An Arctic fox in the snow

@@ -59,7 +59,7 @@ explanation_wrong.en: This is true. Frog eggs float in water.
 explanation_wrong.vi: Câu này đúng. Trứng ếch nổi dưới nước.
 feedback_false.en: Frog eggs float in ponds and rice fields.
 feedback_false.vi: Trứng ếch nổi trên ao, trên ruộng.
-> Câu mới; bài nguồn có ví dụ "they lay eggs in water" ở ô Amphibians, không có câu hỏi này.
+> Câu mới; bài nguồn có ví dụ "they lay eggs in water" ở ô Amphibians, không có câu hỏi này. Từ SK-070 lô 1 (25/11) app không đọc ví dụ đó; ý này nay ở `fact` ô Amphibians ("Frogs lay soft, jelly-like eggs in water.").
 
 ### w2
 id: 78a44c81-b527-422c-9c9d-23e21d807d5e

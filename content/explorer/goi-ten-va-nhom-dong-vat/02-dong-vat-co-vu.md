@@ -19,7 +19,7 @@ vi: Động vật có vú
 en: I can name animals that are mammals.
 vi: Em gọi tên được những con vật là động vật có vú.
 > Trạng thái: **nháp do AI soạn (content-editor), chưa duyệt.** Ticket SK-041, ngày 12/11/2026. Mọi dòng `id:` để trống; chạy `ids` sau bài một (Khởi động trỏ về bài một).
-> Sửa `people_not_animals` ở ý chính ba, ô Học "People" và câu q6 (gắn key). Đặt nền cho `water_animals_are_fish` (bài bốn): ví dụ cá heo ở ô "Big and small", món cá heo ở phần Chơi.
+> Sửa `people_not_animals` ở ý chính ba, ô Học "People" và câu q6 (gắn key). Đặt nền cho `water_animals_are_fish` (bài bốn): cá heo ở ô "Big and small" (từ SK-070 lô 1 là `fact` "Baby dolphins drink milk under the water."; trước là ví dụ bốn), món cá heo ở phần Chơi.
 
 ## Ý chính
 1.en: Mammals have hair or fur.
@@ -112,6 +112,7 @@ image.alt.vi: Con vẹt yến phụng đậu trên thanh gỗ
 
 > Bốn ô, từ cụ thể tới trừu tượng: lông (sờ, thấy được), sữa, động vật có vú to nhỏ đủ kiểu (dơi biết bay, cá heo sống dưới biển), con người.
 > Ô "Big and small" có dơi và cá heo để bé thấy động vật có vú không chỉ là con bốn chân trên cạn (sườn: dùng thật nhiều loài, cả thú hoang). Hai con này có ảnh ở phần Chơi.
+> SK-070 lô 1 (25/11, nháp AI): mỗi ô có thêm `fact` ("Bé có biết?"); ô có `fact` thì app không đọc `examples` nữa. Ý "phần lớn động vật có vú đẻ con, không đẻ trứng" (ví dụ ba ô "Milk", câu q3) nay ở `fact` ô "Milk". Cá heo (nền cho `water_animals_are_fish` bài bốn; câu w2 bài 5 *Những nơi sống trên Trái Đất*) nay ở `fact` ô "Big and small" (cá heo con bú sữa). Dơi chỉ còn ở kệ Chơi, câu q5 và thẻ thưởng; câu q5 là DOK 2 (bé nhìn lông). Bảng hệ quả ở SK-070 mục "Content-editor lô 1".
 
 ### explore
 id: 36c5bab9-7893-488a-a61d-ce09bca4725e
@@ -127,6 +128,10 @@ label.vi: Lông hoặc tóc
 color: vang_hoe
 sentence.en: Mammals have hair or fur.
 sentence.vi: Động vật có vú có lông hoặc có tóc.
+fact.en: A rabbit has thick fur under its feet.
+fact.vi: Thỏ có một lớp lông dày ngay dưới bàn chân.
+> [CẦN KIỂM] Lòng bàn chân thỏ không có đệm thịt, chỉ có lớp lông dày. Nguồn (đã mở 25/11): Vennen K.M., Mitchell M.A., "Rabbits", *Manual of Exotic Pet Practice* (Elsevier, 2009), bản trên PubMed Central, https://pmc.ncbi.nlm.nih.gov/articles/PMC7152457 ("Unlike dogs and cats, rabbits lack footpads" · "their feet are covered with thick coarse fur that protects the plantar and palmar surfaces"); phụ: House Rabbit Society, "Treating sore hocks", https://rabbit.org/treating-sore-hocks/ ("they rely almost exclusively on a thick pad of wool to protect them from impact and friction."; trang này có lúc hết giờ với máy).
+> `fact` đổi 25/11 (chốt nguồn): bản trước "Whiskers help a rabbit feel in the dark." · "Bộ ria giúp thỏ dò đường trong bóng tối." không có trang tổ chức nào mở được nói riêng về ria thỏ. Câu mới nối ý chính một (lông) với chỗ bé không ngờ (dưới bàn chân). Ảnh thỏ ngồi trên cỏ, lòng bàn chân không thấy (luật 7). Chữ in mười ba từ.
 image.brief: [ảnh] Một con thỏ lông trắng ngồi trên bãi cỏ, nhìn nghiêng, thấy rõ bộ lông mềm và cả con; không có chuồng, không có người, không có chữ. Từ khoá tìm ảnh (EN): white rabbit sitting grass
 image.alt.en: A white rabbit on the grass
 image.alt.vi: Con thỏ trắng trên cỏ
@@ -145,6 +150,11 @@ label.vi: Sữa
 color: cham
 sentence.en: Baby mammals drink milk from their mother.
 sentence.vi: Con non của động vật có vú bú sữa mẹ.
+fact.en: Only a few mammals lay eggs.
+fact.vi: Chỉ có rất ít động vật có vú đẻ trứng.
+> [CẦN KIỂM] Phần lớn động vật có vú đẻ con; chỉ thú mỏ vịt và thú lông nhím đẻ trứng. Nguồn (đã mở 25/11): San Diego Zoo Wildlife Alliance, "Platypus", https://animals.sandiegozoo.org/animals/platypus ("Platypuses and echidnas are the only living mammals that lay eggs."); phụ: Animal Diversity Web, "Mammalia", https://animaldiversity.org/accounts/Mammalia/ ("Monotremes (Prototheria) lay eggs…").
+> Đổi 25/11 theo tester lô 1 (Nên sửa 2): bản trước "Most mammals have babies, not eggs." · "Phần lớn động vật có vú đẻ con, không đẻ trứng." chép từng chữ ví dụ ba. Câu mới nói điều bất ngờ (có thú đẻ trứng) mà vẫn cho q3 chỗ dựa: trâu là thú, gần như thú nào cũng đẻ con. Không nêu tên thú mỏ vịt (để dành *Sinh sản ở động vật*, Scientist). Chữ in mười ba từ.
+> `fact` mang ý của ví dụ ba ("most mammals have babies, not eggs"), viết lại: câu q3 ("A baby buffalo comes from an egg.", Sai), câu w1 bài một *Cơ thể của em* ("A mother dog lays eggs.", Sai) và câu w1 bài bốn cần (ngoại lệ luật 4).
 image.brief: [ảnh] Một con mèo mẹ nằm nghiêng cho đàn mèo con bú, chụp ngang tầm thấp, thấy rõ mèo mẹ và các con; nền chăn hoặc sàn trơn; không có người, không có chữ. Từ khoá tìm ảnh (EN): mother cat nursing kittens
 image.alt.en: A cat feeding her kittens
 image.alt.vi: Mèo mẹ cho mèo con bú
@@ -165,6 +175,10 @@ label.vi: To và nhỏ
 color: gi_dong
 sentence.en: Mammals can be big or small.
 sentence.vi: Động vật có vú có con to, có con nhỏ.
+fact.en: Baby dolphins drink milk under the water.
+fact.vi: Cá heo con bú sữa mẹ ngay dưới nước.
+> [CẦN KIỂM] Cá heo là động vật có vú; cá heo con bú sữa mẹ dưới nước. Nguồn (đã mở 25/11): SeaWorld Parks, "Bottlenose dolphin: Care of young", https://seaworld.org/animals/all-about/bottlenose-dolphin/care-of-young/ ("Calves nurse below water, close to the surface."); phụ: NOAA Fisheries, "Common bottlenose dolphin", https://www.fisheries.noaa.gov/species/common-bottlenose-dolphin ("Once calves are born, they nurse for approximately 20 months…"). Vế "dưới nước" chỉ có ở trang SeaWorld (thuỷ cung, không phải cơ quan khoa học nhà nước), nên người duyệt xem.
+> `fact` mang ý của ví dụ bốn ("a dolphin swims in the sea"), cụ thể hơn: cá heo sống dưới nước mà vẫn bú sữa, nên là động vật có vú. Câu w2 bài 5 *Những nơi sống trên Trái Đất* ("A baby dolphin drinks milk from its mum.") và nền của câu q6 bài bốn (`water_animals_are_fish`) cần (ngoại lệ luật 4). Câu không nói thẳng "cá heo không phải cá", để câu q6 bài bốn vẫn phải suy. Luật 7: ảnh con voi, không thấy cá heo.
 image.brief: [ảnh] Một con voi châu Á trưởng thành đứng dưới nước, thấy cả con và vòi, cắt riêng một con từ ảnh cả đàn; không có chuồng, hàng rào, người, chữ. Từ khoá tìm ảnh (EN): Asian elephant standing in water
 image.alt.en: An elephant in the water
 image.alt.vi: Con voi dưới nước
@@ -184,6 +198,10 @@ label.vi: Con người
 color: do_son
 sentence.en: People are mammals, too.
 sentence.vi: Con người cũng là động vật có vú.
+fact.en: Tiny hairs cover almost all of your body.
+fact.vi: Những sợi lông tơ nhỏ phủ gần khắp người em.
+> [CẦN KIỂM] Lông tơ mọc gần khắp cơ thể người, trừ lòng bàn tay, lòng bàn chân, môi. Nguồn (đã mở 25/11): KidsHealth, "Your Hair", https://kidshealth.org/en/kids/hair.html ("Hair grows all over the human body except on the palms of the hands, soles of the feet, and lips.").
+> `fact` thay ví dụ một ("we have hair") bằng một điều bé tò mò hơn, để câu q6 ("You have hair, so you are a mammal.") có chỗ dựa mà không chép chữ câu hỏi. Ý "em bé bú sữa" (ví dụ hai) bé nghe ở câu chính ô "Milk" và gợi ý câu q6. Luật 7: ảnh bàn tay em bé, lông tơ khó thấy.
 image.brief: [ảnh] Bàn tay một em bé nắm lấy ngón tay của người lớn, chụp cận, chỉ thấy hai bàn tay; không thấy mặt, không có nhẫn hay đồng hồ có chữ, không có chữ. Từ khoá tìm ảnh (EN): baby hand holding adult finger
 image.alt.en: A baby's hand holding a finger
 image.alt.vi: Bàn tay em bé nắm ngón tay người lớn
@@ -400,7 +418,7 @@ explanation_wrong.en: This is false. Buffaloes have babies.
 explanation_wrong.vi: Câu này sai. Trâu đẻ con, không đẻ trứng.
 feedback_true.en: A mother buffalo has a baby calf.
 feedback_true.vi: Trâu mẹ đẻ ra một chú nghé con.
-> Câu nhớ lại ví dụ ba của ô "Milk". Đáp án Sai nên giải thích khi đúng không mở đầu bằng "Yes!". Gợi ý cho bé một mắt xích (trâu là động vật có vú), bé phải tự nối với "đẻ con".
+> Câu nhớ lại `fact` ô "Milk" (từ SK-070 lô 1; trước là ví dụ ba, nay app không đọc). Đáp án Sai nên giải thích khi đúng không mở đầu bằng "Yes!". Gợi ý cho bé một mắt xích (trâu là động vật có vú), bé phải tự nối với "đẻ con".
 > Hình gốc, dùng lại ở câu w3 bài bốn.
 
 ### q4

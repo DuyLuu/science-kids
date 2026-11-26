@@ -21,7 +21,7 @@ vi: Em kể được tên con vật sống ở nơi đất ngập nước.
 > Trạng thái: **nháp do AI soạn (content-editor), chưa duyệt.** Ngày 16/11/2026. Ticket SK-048. Mọi dòng `id:` để trống; chạy `ids` sau bài 3 (câu w1 trỏ tới bài 3).
 > Bài ngoài sườn Oak Địa lý KS1 (Địa lý KS1 không có đầm lầy, rừng ngập mặn); mục tiêu, ý chính theo `_topic.md`.
 > Nối *Sinh vật sống ở đâu?* bài bốn, năm (rừng ngập mặn, cá thòi lòi, rễ đước giữ bùn, nước biển lên rồi rút): chỉ dùng lại ở Khởi động, ảnh và kệ Chơi, không dạy lại. Ý mới của bài: đầm lầy nước ngọt, so nước mặn với nước ngọt, và những con vật sống ở nơi lầy lội.
-> Sửa `swamps_have_no_life` ở ý chính ba, ô Học "Swamp" (ví dụ ba), "Fiddler crab", "Crane", phần Chơi và câu q6 (gắn key).
+> Sửa `swamps_have_no_life` ở ý chính ba, ô Học "Swamp" (`fact` ếch kêu ban đêm, từ SK-070 25/11; trước là ví dụ ba, nay app không đọc `examples`), "Fiddler crab", "Crane", phần Chơi và câu q6 (gắn key).
 
 ## Ý chính
 1.en: Some places are wet and muddy.
@@ -36,7 +36,7 @@ vi: Em kể được tên con vật sống ở nơi đất ngập nước.
 
 ## Khởi động
 
-> Hai câu: w1 ôn bài 3 (bài trước, "sống trên cây cao"); w2 ôn *Sinh vật sống ở đâu?* bài năm (mốc khoảng hai, ba tuần; ví dụ "the sea comes in and goes out" ở ô "In salty mud"), dẫn vào ô Học đầu tiên hôm nay.
+> Hai câu: w1 ôn bài 3 (bài trước, "sống trên cây cao"); w2 ôn *Sinh vật sống ở đâu?* bài năm (mốc khoảng hai, ba tuần; ô "In salty mud": trước là ví dụ "the sea comes in and goes out", từ SK-070 lô 1 là `fact` "The sea flows in and out every day."), dẫn vào ô Học đầu tiên hôm nay.
 
 ### w1
 id: 616ddefc-4b14-418c-967d-5f1bc3333b33
@@ -173,6 +173,7 @@ fact.en: At high tide, it shuts its hole.
 fact.vi: Khi nước triều lên, còng đóng kín cửa hang.
 > [CẦN KIỂM] Khi nước triều lên ngập bãi, còng chui vào hang và lấy bùn bịt kín miệng hang. Nguồn (đã mở 25/11): National Park Service, Fort Matanzas, "Fiddler crabs", https://home.nps.gov/foma/learn/nature/fiddler-crabs.htm (trang nói khi triều cao tràn ngập bãi còng, còng rút vào hang và lấy bùn bịt kín hang).
 > Sửa 25/11 theo tester (LC1, LC2, Nên sửa 1): bản trước EN "It closes its hole with a mud door." · VI "Khi nước lên, còng lấy bùn đóng kín cửa hang." lệch nhau (VI có ý triều, EN không), link cũ hỏng và trang cũ không nói ý triều. Nay EN và VI cùng một ý (triều lên thì còng đóng cửa hang), có nguồn nói đúng ý. Ý "bằng bùn" bỏ ở cả hai để EN giữ tám từ trở xuống. Chữ "high tide" · "nước triều lên" không phải khái niệm mới: câu w2 cùng bài vừa ôn "The sea comes into the mangrove forest." · "Nước biển tràn vào rừng ngập mặn."
+> Luật 7 (ảnh không thấy): ảnh ô này là con còng trên bãi bùn ướt; không thấy nước triều dâng, không thấy cửa hang bị đóng. Câu nói chuyện lúc triều lên, không tả ảnh, nên không trái ảnh.
 image.brief: [ảnh] Một con còng đực trên bãi bùn ướt, nhìn ngang hoặc hơi chếch từ trên xuống, thấy cả con, rõ một chiếc càng rất to và một càng nhỏ, có thể thấy miệng hang trên bùn; ảnh ngang có khoảng trống quanh con vật (dùng cả khung vuông ở Học, kệ Chơi và thẻ ba lựa chọn rất ngang câu q3); không có tay người, xô, chậu, chữ. Ưu tiên ảnh iNaturalist trên Commons (CC BY) chụp ở rừng ngập mặn hay bãi bùn châu Á. Từ khoá tìm ảnh (EN): fiddler crab; fiddler crab mud; fiddler crab mangrove
 image.alt.en: A fiddler crab on the mud
 image.alt.vi: Con còng trên bùn

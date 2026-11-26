@@ -36,7 +36,7 @@ vi: Em nói được rừng mưa nhiệt đới như thế nào.
 
 ## Khởi động
 
-> Hai câu: w1 ôn bài ngay trước (bài 2, từ `huddle`); w2 ôn *Sinh vật sống ở đâu?* bài bốn ("rừng" có cây cao để leo, ví dụ ô Forest của bài đó), để nối rừng với rừng mưa. Câu w2 là câu mới, không chép câu cũ.
+> Hai câu: w1 ôn bài ngay trước (bài 2, từ `huddle`); w2 ôn *Sinh vật sống ở đâu?* bài bốn ("rừng" có cây cao để leo; trước là ví dụ ô Forest của bài đó, từ SK-070 lô 1 là `fact` "Doucs climb tall trees to eat leaves."), để nối rừng với rừng mưa. Câu w2 là câu mới, không chép câu cũ.
 
 ### w1
 id: 81cf8f61-b9e7-4dd0-b1ed-45d591d49f37
@@ -99,14 +99,14 @@ explanation_wrong.en: This is true. Animals climb tall forest trees.
 explanation_wrong.vi: Câu này đúng. Con vật leo lên những cây rừng cao.
 feedback_false.en: Forest trees grow tall, with many branches.
 feedback_false.vi: Cây rừng mọc cao và có rất nhiều cành.
-> Ôn ví dụ "tall trees to climb" ở ô "Forest" của bài đó; hình là ảnh từ `forest` bé đã học. Ảnh chụp tán rừng từ trên cao, không thấy con vật leo cây, nên không làm bằng chứng.
+> Ôn ô "Forest" của bài đó (trước là ví dụ "tall trees to climb"; từ SK-070 lô 1, 25/11, là `fact` "Doucs climb tall trees to eat leaves.", nên gợi ý về voọc vẫn khớp); hình là ảnh từ `forest` bé đã học. Ảnh chụp tán rừng từ trên cao, không thấy con vật leo cây, nên không làm bằng chứng.
 > Ảnh `tray_forest` thật ra là rừng nhiệt đới (đảo Barro Colorado). Bài này chỉ dùng ảnh đó ở câu ôn "rừng", không dùng làm lựa chọn "không phải rừng mưa" (`_topic.md` mục Hình dùng chung).
 
 ## Học
 
 > Bốn ô: rừng mưa ở Việt Nam, rừng A-ma-dôn rất xa, rồi hai tầng của rừng (trên cây cao, trên mặt đất). Hai ô cuối cùng sửa misconception: có con sống trên mặt đất, nhưng nhiều con sống trên cây.
 > Chữ VI cho "on the ground" là "trên mặt đất" ở cả bài (sửa theo tester C1, 16/11): "dưới mặt đất" là dưới lòng đất, còn "sống dưới đất" dễ hiểu là sống trong đất như con giun.
-> Voọc, vượn, chim hồng hoàng chỉ nhắc ở ví dụ ô Việt Nam; vượn, chim hồng hoàng, vẹt đuôi dài gặp ảnh ở kệ Chơi.
+> Voọc, vượn, chim hồng hoàng trước chỉ nhắc ở ví dụ ô Việt Nam; từ SK-070 app không đọc `examples`, con vượn nay ở `fact` ô Việt Nam, voọc chỉ còn ở câu w2 (gợi ý, giải thích). Vượn, chim hồng hoàng, vẹt đuôi dài gặp ảnh ở kệ Chơi.
 > Không xích đạo, không bản đồ, không "khí hậu". Không phá rừng, không động vật gặp nguy.
 > SK-070 (25/11, nháp AI): mỗi ô có thêm `fact` ("Bé có biết?"); ô có `fact` thì app không đọc `examples` nữa. Ý "hot, rainy" (ý chính một; câu q2, q5; bài 7 câu q4) trước chỉ có ở ví dụ một ô Việt Nam, nay vào câu chính ô đó. Lời dặn an toàn "only look, never touch" vào `fact` ô "On the ground". Vượn và chim sống trên cao (câu q4, q6) đã có ở kệ Chơi (nhóm "Climbs trees", "Flies", lời nhắn `balanced`). Bảng hệ quả ở SK-070. Từ 25/11 (sửa theo tester) `fact` ô Việt Nam nói vượn hát buổi sáng, nên bé gặp tên con vượn ngay ở Học.
 > Ghép ý chính với ô Học (`KeyPointPictures.match`) tính lại sau khi đổi câu chính ô Việt Nam: ý 1 → Rainforest in Vietnam (ba từ chung: rainforest, hot, rainy; trước một từ), ý 2 → The Amazon (hai), ý 3 → Up in the trees (ba). Kết quả ghép không đổi.
@@ -128,7 +128,8 @@ sentence.vi: Việt Nam có rừng mưa nhiệt đới. Ở đó nóng và mưa 
 fact.en: Gibbons here sing loudly in the morning.
 fact.vi: Vượn ở đây hát vang vào buổi sáng sớm.
 > [CẦN KIỂM] Vượn ở rừng mưa Việt Nam (chi vượn mào *Nomascus*) hát đôi rất to vào lúc bình minh. Nguồn (đã mở 25/11): Wisconsin National Primate Research Center, Primate Info Net, "White-cheeked gibbon", https://primate.wisc.edu/primate-info-net/pin-factsheets/pin-factsheet-white-cheeked-gibbon/ (trang nói vượn má trắng sống ở rừng Việt Nam; bài hát đôi buổi sáng diễn ra lúc bình minh, dài và to). **Nguồn đỡ một phần:** trang nói về vượn má trắng (miền Bắc); ảnh ô này chụp ở Cát Tiên, nơi có vượn đen má vàng (*Nomascus gabriellae*), cùng chi, cũng hát đôi buổi sáng. Người duyệt chuyên môn xác nhận chữ "here" đúng với cả hai loài.
-> `fact` đổi 25/11 theo tester (LC chưa kiểm): bản trước "Some roots here are taller than you!" · "Ở đây có cây mọc rễ cao hơn cả em." chỉ có nguồn Britannica (máy không mở được) và Wikipedia; không có nguồn mở ưu tiên nói chiều cao rễ bạnh. Câu mới nối với ví dụ hai ("doucs and gibbons live here") nay không còn được đọc, nên bé gặp con vượn ngay ở Học trước kệ Chơi và câu q4. Câu không nói vượn sống trên cao, để câu q4 ("cần cây cao để sống") vẫn bắt bé nghĩ. Gần ý câu ví dụ của từ `gibbon` ("A gibbon calls loudly in the morning."): từ vựng đến sau, nhắc lại ý cho bé nhớ, không làm mất bất ngờ.
+> `fact` đổi 25/11 theo tester (LC chưa kiểm): bản trước "Some roots here are taller than you!" · "Ở đây có cây mọc rễ cao hơn cả em." chỉ có nguồn Britannica (máy không mở được) và Wikipedia; không có nguồn mở ưu tiên nói chiều cao rễ bạnh. Câu mới nối với ví dụ hai ("doucs and gibbons live here") nay không còn được đọc, nên bé gặp con vượn ngay ở Học trước kệ Chơi và câu q4. Câu không nói vượn sống trên cao, để câu q4 ("cần cây cao để sống") vẫn bắt bé nghĩ. Câu ví dụ của từ `gibbon` đổi 25/11 (lô 1) sang "A gibbon has very long arms." để không lặp ý hát buổi sáng.
+> Luật 7 (ảnh không thấy): ảnh ô này là bên trong rừng Cát Tiên, không có con vượn, và không nghe được tiếng hát. Câu không trái ảnh vì chỉ nói vượn sống "here" và hát buổi sáng; bé thấy ảnh vượn ở kệ Chơi (`tray_gibbon`).
 > Câu chính đổi 25/11 (SK-070 B4): bản trước "Vietnam has rainforests with very tall trees." · "Việt Nam có rừng mưa nhiệt đới với nhiều cây rất cao." Ý "nóng, mưa nhiều" chỉ có ở ví dụ một, nay `examples` không còn được đọc, mà câu q2, q5 và bài 7 câu q4 cần ý này. "Cây cao" vẫn thấy rõ trong ảnh (gợi ý câu q3 trỏ vào đó). Câu q3 ("Vietnam has rainforests, too.") vẫn khớp câu đầu.
 image.brief: [ảnh] Bên trong rừng mưa nhiệt đới ở vườn quốc gia Cát Tiên (trang gốc ghi đúng nơi), ảnh ngang thấy rõ nhiều tầng cây: gốc cây cổ thụ rất to có rễ bạnh, thân cây cao, dây leo, cây nhỏ và cây bụi lá xanh phía dưới; không có con vật nổi bật trên mặt đất (ảnh là hình câu q6, không được đẩy bé về phía "con vật sống trên mặt đất"); không người, đường mòn có biển, cầu gỗ, chữ; chụp từ trong rừng, không chụp từ trên cao (khác ảnh `tray_forest` bé đã gặp). Từ khoá tìm ảnh (EN): Cat Tien forest; tropical rainforest Vietnam
 image.alt.en: Tall trees in a thick forest
@@ -365,7 +366,7 @@ explanation_correct.en: Yes! A hornbill flies between tall trees.
 explanation_correct.vi: Đúng rồi! Chim hồng hoàng bay giữa những cây cao.
 explanation_wrong.en: The answer is the hornbill. It lives in treetops.
 explanation_wrong.vi: Đáp án là chim hồng hoàng. Chim hồng hoàng sống trên ngọn cây.
-> Hai lựa chọn sai là con vật nơi lạnh bé đã học ở bài 1, bài 2; đáp án là ảnh bé vừa gặp ở kệ Chơi (và nghe tên ở ví dụ ô Việt Nam), không phải ảnh mới duy nhất.
+> Hai lựa chọn sai là con vật nơi lạnh bé đã học ở bài 1, bài 2; đáp án là ảnh bé vừa gặp ở kệ Chơi (và nghe tên ở `fact` ô Việt Nam, từ SK-070 25/11; trước là ví dụ của ô đó), không phải ảnh mới duy nhất.
 
 #### option q1_walrus
 correct: false
@@ -618,12 +619,13 @@ id: 43956dd0-a40a-4710-8f81-dac63431d927
 tier: extra
 term.en: gibbon
 term.vi: con vượn
-example.en: A gibbon calls loudly in the morning.
-example.vi: Con vượn cất tiếng gọi vang vào buổi sáng.
+example.en: A gibbon has very long arms.
+example.vi: Con vượn có đôi tay rất dài.
 image.brief: Dùng lại hình `tray_gibbon`. Từ khoá tìm ảnh (EN): Nomascus gabriellae
 image.alt.en: A gibbon with long arms
 image.alt.vi: Con vượn có đôi tay dài
-> [CẦN KIỂM] Vượn đen má vàng cất tiếng gọi vang (hót đôi) vào buổi sáng sớm.
+> [CẦN KIỂM] Vượn có đôi tay rất dài, đu cành trong rừng. Nguồn (đã mở 25/11): Wisconsin National Primate Research Center, Primate Info Net, "White-cheeked gibbon", https://primate.wisc.edu/primate-info-net/pin-factsheets/pin-factsheet-white-cheeked-gibbon/ ("proportionately long arms and hands with fingers that act like hooks as they swing through the forest.").
+> Câu ví dụ đổi 25/11 (SK-070 lô 1, tester vòng 2 Nên sửa 2): bản trước "A gibbon calls loudly in the morning." · "Con vượn cất tiếng gọi vang vào buổi sáng." gần trùng `fact` ô Rainforest in Vietnam ("Gibbons here sing loudly in the morning."). Câu mới nói điều thấy trong ảnh `tray_gibbon`, không nói vượn sống trên cây cao, nên câu q4 ("cần cây cao để sống") vẫn phải suy.
 
 ## Thưởng
 

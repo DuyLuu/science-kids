@@ -19,7 +19,7 @@ vi: Nơi sống của con vật
 en: I can match animals to where they live.
 vi: Em ghép được con vật với nơi sống của nó.
 > Trạng thái: **nháp do AI soạn (content-editor), chưa duyệt.** Ngày 14/11/2026. Mọi dòng `id:` để trống; chạy `ids` sau bài ba.
-> "Habitat" dịch là "nơi sống", không dịch "nhà" (sườn: dịch "nhà" dễ rơi vào quan niệm sai "nơi sống chỉ là cái nhà"). Sửa `habitat_is_a_home` ở ý chính hai, ví dụ của bốn ô Học (nước để bơi, cây để leo, chỗ để trốn, thức ăn) và câu q6 (gắn key).
+> "Habitat" dịch là "nơi sống", không dịch "nhà" (sườn: dịch "nhà" dễ rơi vào quan niệm sai "nơi sống chỉ là cái nhà"). Sửa `habitat_is_a_home` ở ý chính hai, `fact` hai ô Học "Pond" (chỗ trốn) và "Forest" (cây để leo, thức ăn) (từ SK-070 25/11; trước là ví dụ của bốn ô, nay app không đọc `examples`) và câu q6 (gắn key).
 > Bốn nơi sống Việt Nam: ao, rừng, biển, rừng ngập mặn; khác nhau theo ướt, khô, mặn, ngọt chứ không chỉ "nóng, lạnh". Không dùng các cặp con vật, nơi sống trong quiz của nguồn tham khảo (gấu Bắc Cực, lạc đà, cá hề, sóc, hà mã, hải cẩu, nòng nọc với ao).
 > Chỉ nói nơi sống **có** thức ăn; không nói con nào ăn con nào (để dành chủ đề *Chuỗi thức ăn*).
 
@@ -135,8 +135,9 @@ image.alt.vi: Con nhện trên mạng tơ
 
 ## Học
 
-> Bốn ô, mỗi ô một nơi sống Việt Nam và những thứ nơi đó cho con vật (ví dụ là nhu cầu, không phải danh sách con vật), để bé hiểu nơi sống không chỉ là "cái nhà".
+> Bốn ô, mỗi ô một nơi sống Việt Nam và những thứ nơi đó cho con vật (ví dụ là nhu cầu, không phải danh sách con vật), để bé hiểu nơi sống không chỉ là "cái nhà". Từ SK-070 lô 1 app không đọc ví dụ; nhu cầu bé nghe ở `fact` hai ô "Pond", "Forest" (dòng SK-070 ngay dưới).
 > Từ gần tới xa: ao làng, rừng, biển, rừng ngập mặn.
+> SK-070 lô 1 (25/11, nháp AI): mỗi ô có thêm `fact` ("Bé có biết?"); ô có `fact` thì app không đọc `examples` nữa. Bài này trước dạy ý chính hai (nơi sống cho thức ăn, nước, chỗ trú; sửa `habitat_is_a_home`) hoàn toàn bằng `examples`. Nay: chỗ trú ở `fact` ô "Pond", thức ăn và cây để leo ở `fact` ô "Forest"; nước bé thấy ở ảnh ao, biển và câu q4 tự suy. Câu q6 (ếch tìm thức ăn ở ao) vẫn là DOK 2: bé áp ý "nơi sống cho con vật thứ nó cần" từ ô "Forest" sang ao. Bảng hệ quả ở SK-070 mục "Content-editor lô 1".
 
 ### explore
 id: 65053ae4-ac13-4d71-9311-f6153c53dc5b
@@ -152,6 +153,11 @@ label.vi: Ao
 color: cham
 sentence.en: Frogs and fish live in the pond.
 sentence.vi: Ếch và cá sống ở ao.
+fact.en: Pond plants give tadpoles a place to hide.
+fact.vi: Cây cỏ dưới ao cho nòng nọc chỗ để trốn.
+> [CẦN KIỂM] Cây thuỷ sinh trong ao cho nòng nọc và con non chỗ trú ẩn. Nguồn (đã mở 25/11): Royal Horticultural Society, "Wildlife ponds", https://www.rhs.org.uk/ponds/wildlife-ponds ("[oxygenating plants] give tadpoles and other larvae plenty of underwater cover from predators."); phụ: National Park Service, Kenilworth Park and Aquatic Gardens, "Pond ecosystem", https://www.nps.gov/keaq/learn/nature/pond-ecosystem.htm (cây ao cho cá, thú nhỏ chỗ trú).
+> `fact` đổi 25/11 (chốt nguồn): "frogs" → "tadpoles", sát trang RHS. Nòng nọc bé đã học ở *Gọi tên và nhóm động vật* bài bốn ("A tadpole is a baby frog.").
+> `fact` mang ý của ví dụ hai ("water plants to hide in"), vì ý chính hai và câu q6 (`habitat_is_a_home`) cần bé nghe nơi sống cho con vật nhiều thứ, không chỉ chỗ ở (ngoại lệ luật 4). Câu không nói thức ăn của ếch, để câu q6 vẫn phải suy. Luật 7: ảnh ao làng có bèo, không thấy nòng nọc.
 image.brief: Dùng lại hình `q1` ở bài `goi-ten-va-nhom-dong-vat/ca-va-luong-cu`. Từ khoá tìm ảnh (EN): village pond duckweed bank
 image.alt.en: A pond in a village
 image.alt.vi: Cái ao ở làng quê
@@ -168,6 +174,10 @@ label.vi: Rừng
 color: gi_dong
 sentence.en: Doucs and birds live in the forest.
 sentence.vi: Voọc và chim sống trong rừng.
+fact.en: Doucs climb tall trees to eat leaves.
+fact.vi: Voọc leo lên cây cao để ăn lá.
+> [CẦN KIỂM] Voọc chà vá sống trên cây, ăn chủ yếu lá. Nguồn (đã mở 25/11): Animal Diversity Web (University of Michigan), "Pygathrix nemaeus", https://animaldiversity.org/accounts/Pygathrix_nemaeus/ ("This species is arboreal and diurnal." · "Douc langurs eat mainly leaves, which comprise about 82% of their diet.").
+> `fact` gộp ví dụ một ("tall trees to climb") và ví dụ hai ("leaves and fruit to eat"): ý chính hai (nơi sống có thức ăn), câu w1 bài năm ("Which animal lives in the forest?", gợi ý "climbs trees") và câu w2 bài 3 *Những nơi sống trên Trái Đất* ("Forests have tall trees to climb.") cần (ngoại lệ luật 4). Luật 7: ảnh tán rừng từ trên cao, không thấy voọc.
 image.brief: Dùng lại hình `tray_forest` ở bài `be-mat-trai-dat/dat-va-nuoc-tren-trai-dat`. Từ khoá tìm ảnh (EN): forest green canopy aerial
 image.alt.en: A green forest
 image.alt.vi: Khu rừng xanh
@@ -184,6 +194,10 @@ label.vi: Biển
 color: vang_hoe
 sentence.en: Starfish and sea turtles live in the sea.
 sentence.vi: Sao biển và rùa biển sống ở biển.
+fact.en: Sea turtles swim up to breathe air.
+fact.vi: Rùa biển bơi lên mặt nước để hít thở không khí.
+> [CẦN KIỂM] Rùa biển thở bằng phổi, phải lên mặt nước để thở. Nguồn (đã mở 25/11): NOAA Fisheries, "Green turtle", https://www.fisheries.noaa.gov/species/green-turtle ("Green turtles, like all sea turtles, are reptiles and must surface to breathe.").
+> VI không dùng chữ "ngoi" (máy đọc thành "ngồi", lô 0). Luật 7: ảnh rạn san hô, không thấy rùa. Chữ in mười lăm từ (câu chính tám, `fact` bảy). Ý "nước mặn" (ví dụ một) không câu nào cần: câu q3 dựa vào câu chính ("Starfish … live in the sea").
 image.brief: Dùng lại hình `q4` ở bài `ho-hap/vi-sao-ta-phai-tho`. Từ khoá tìm ảnh (EN): coral reef underwater fish NOAA
 image.alt.en: A coral reef under the sea
 image.alt.vi: Rạn san hô dưới biển
@@ -200,6 +214,10 @@ label.vi: Rừng ngập mặn
 color: nau_dat
 sentence.en: Mudskippers hop on the mangrove mud.
 sentence.vi: Cá thòi lòi nhảy trên bùn rừng ngập mặn.
+fact.en: Mudskippers can climb up mangrove roots.
+fact.vi: Cá thòi lòi leo được lên rễ cây đước.
+> [CẦN KIỂM] Cá thòi lòi dùng vây ngực bám, leo lên rễ đước. Nguồn (đã mở 25/11): Two Oceans Aquarium (Cape Town), "Mudskipper", https://www.aquarium.co.za/animals/mudskipper ("Some species climb up into the tangled roots of mangroves to hunt." · "…using their sturdy pectoral fins as legs."). Trang nói "một số loài"; câu dùng "can" nên khớp.
+> Không trùng `fact` thẻ cá thòi lòi ("This fish uses its fins to hop."): thẻ nói nhảy, ô này nói leo. Luật 7: ảnh rừng đước, thấy rõ rễ, không thấy cá.
 image.brief: [ảnh] Rừng đước lúc nước ròng: nhiều rễ đước cong cắm xuống bùn, nước nông lấp loáng, ảnh ngang chụp rộng; ưu tiên Cần Giờ hoặc Cà Mau; không có người, không có thuyền, không có biển chữ, không có chữ. Từ khoá tìm ảnh (EN): mangrove forest roots mud Vietnam
 image.alt.en: Mangrove trees in the mud
 image.alt.vi: Rừng cây đước trên bùn
@@ -521,8 +539,8 @@ image.brief: [ảnh] Một con ếch ngồi trên lá súng hoặc lá sen nổi
 image.alt.en: A frog on a leaf in a pond
 image.alt.vi: Con ếch ngồi trên lá giữa ao
 answer: true
-hint.en: Remember what the pond gives a frog.
-hint.vi: Em nhớ lại cái ao cho ếch những gì nhé.
+hint.en: Remember what the pond gives tadpoles.
+hint.vi: Em nhớ lại cái ao cho nòng nọc những gì nhé.
 explanation_correct.en: Yes! A habitat gives food and hiding places.
 explanation_correct.vi: Đúng rồi! Nơi sống cho con vật thức ăn và chỗ trốn.
 explanation_wrong.en: This is true. A pond has food for frogs.
@@ -531,6 +549,7 @@ feedback_false.en: A pond gives a frog food and water.
 feedback_false.vi: Ao cho ếch thức ăn và nước.
 > Câu misconception (`habitat_is_a_home`): bé nghĩ "nơi sống chỉ là chỗ ngủ" sẽ chạm lắc đầu. DOK 2: áp ý "nơi sống cho thức ăn, nước, chỗ trốn" vào ếch và ao. Ảnh không thấy ếch đang bắt mồi (không làm bằng chứng).
 > Chỉ nói "ao có thức ăn cho ếch", không nói ếch ăn con gì (rà chữ tester 14/11 n2: *Chuỗi thức ăn* bài hai dạy "Ếch ăn châu chấu"). Hình gốc, dùng lại ở từ `pond`.
+> Gợi ý đổi 25/11 theo tester lô 1 (góp ý): bản trước "Remember what the pond gives a frog." · "Em nhớ lại cái ao cho ếch những gì nhé." Từ chốt nguồn 25/11 `fact` ô Pond nói nòng nọc (ếch con), nên gợi ý trỏ đúng câu bé vừa nghe; bé nối từ nòng nọc sang ếch. Cần sinh lại hai clip `hint`.
 
 ## Từ vựng
 

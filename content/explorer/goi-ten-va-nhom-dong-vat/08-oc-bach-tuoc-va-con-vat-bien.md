@@ -124,6 +124,7 @@ feedback_true.vi: Trâu gặm cỏ ngoài đồng.
 
 > Bốn ô: thân mềm, da có gai, thân đầy lỗ nhỏ, sứa. Sứa để một ô riêng, không xếp vào thân mềm (Duy lưu ý 13/11).
 > Ô "Jellyfish" bản VI không dùng chữ "thân mềm" để tả sứa (nghe trùng tên nhóm thân mềm); dùng "trong như thạch".
+> SK-070 lô 1 (25/11, nháp AI): mỗi ô có thêm `fact` ("Bé có biết?"); ô có `fact` thì app không đọc `examples` nữa. Nhím biển (câu q4, đáp án) trước chỉ có ở ví dụ hai ô "Spiny skin"; nay `fact` ô đó đặt nhím biển cạnh sao biển, không nói "không có xương sống", để câu q4 vẫn là DOK 2. Lời dặn an toàn về sứa dạt bờ (ví dụ ba ô "Jellyfish") nay ở `fact` ô đó. Bảng hệ quả ở SK-070 mục "Content-editor lô 1".
 
 ### explore
 id: 327080cf-37aa-4ca9-934b-75d8a8a01169
@@ -139,6 +140,10 @@ label.vi: Thân mềm
 color: vang_hoe
 sentence.en: Snails and octopuses have soft bodies.
 sentence.vi: Ốc và bạch tuộc có thân mềm.
+fact.en: An octopus has three hearts.
+fact.vi: Bạch tuộc có ba quả tim.
+> [CẦN KIỂM] Bạch tuộc có ba quả tim. Nguồn (đã mở 25/11): Monterey Bay Aquarium, "Day octopus", https://www.montereybayaquarium.org/animals-the-ocean/animals-a-to-z/day-octopus ("It has three hearts—one pumps blood through the body and the other two pump blood through the gills."); NOAA Ocean Service, https://oceanservice.noaa.gov/news/feb26/undersea-creatures-valentines-day.html ("They boast an unusual three hearts…").
+> Ảnh bạch tuộc dưới biển: câu nói về con trong ảnh (tim không thấy). Một con số (ba). Không trùng `fact` thẻ bạch tuộc ("An octopus can change colour to hide.") và giải thích câu q1 (chui qua khe hẹp).
 image.brief: [ảnh] Một con bạch tuộc đang bò trên đáy biển hoặc trên rạn đá dưới nước, ảnh ngang, thấy rõ thân mềm và các xúc tu; không có thợ lặn, không có tay người, không có chữ; không phải bạch tuộc ở chợ hay trên đĩa. Ưu tiên ảnh NOAA trên Commons, không kèm logo. Từ khoá tìm ảnh (EN): octopus on sea floor underwater
 image.alt.en: An octopus under the sea
 image.alt.vi: Con bạch tuộc dưới biển
@@ -159,6 +164,10 @@ label.vi: Da có gai
 color: nau_dat
 sentence.en: A starfish has spiny skin and arms.
 sentence.vi: Sao biển có da gai và có nhiều cánh.
+fact.en: Like starfish, sea urchins walk on tiny feet.
+fact.vi: Giống sao biển, nhím biển đi bằng những bàn chân nhỏ xíu.
+> [CẦN KIỂM] Sao biển và nhím biển cùng nhóm da gai; cả hai di chuyển bằng rất nhiều chân ống nhỏ. Nguồn (đã mở 25/11): Arizona State University, Ask A Biologist, "Sea urchins do research", https://askabiologist.asu.edu/explore/sea-urchins-do-research ("By attaching their tube feet to rocks, urchins can pull themselves along the rocky bottom…" · "One thing you can see with both the urchin and the starfish are their tube feet"); phụ: Two Oceans Aquarium, "Microscopic marvel: a very close look at sea urchins", https://aquarium.co.za/news/microscopic-marvel-a-very-close-look-at-sea-urchins ("Starfish, sea urchins and sea cucumbers all have tube feet…"). Trang Monterey Bay Aquarium dùng lúc đầu chặn máy (405), bỏ.
+> `fact` mang ý của ví dụ hai ("a sea urchin"), đặt nhím biển cùng nhóm với sao biển bằng một điều bất ngờ (chân nhỏ xíu): câu q4 ("Which animal has no backbone?", nhím biển) cần, nhưng câu không nói "không có xương sống", để bé vẫn phải nối (ngoại lệ luật 4). Luật 7: ảnh sao biển trên đá, không thấy nhím biển, chân ống khó thấy. Chữ in mười lăm từ.
 image.brief: [ảnh] Một con sao biển còn sống bám trên tảng đá dưới nước nông, ảnh ngang, nhìn từ trên xuống, thấy rõ năm cánh và lớp da sần có gai nhỏ; không phải sao biển phơi khô làm đồ lưu niệm, không có tay người, không có chữ. Từ khoá tìm ảnh (EN): starfish on rock tide pool
 image.alt.en: A starfish on a rock
 image.alt.vi: Con sao biển trên tảng đá
@@ -179,6 +188,11 @@ label.vi: Thân đầy lỗ
 color: cham
 sentence.en: A sponge is an animal full of holes.
 sentence.vi: Bọt biển là một con vật, thân đầy lỗ nhỏ.
+fact.en: Sponges have no mouth and no brain.
+fact.vi: Bọt biển không có miệng, cũng không có não.
+> [CẦN KIỂM] Bọt biển là động vật không có miệng, không có não. Nguồn (đã mở 25/11): NOAA Ocean Exploration, "What is a carnivorous sponge?", https://oceanexplorer.noaa.gov/ocean-fact/what-is-a-carnivorous-sponge/ ("Because sponges have no mouths or stomachs…" · "They have no nerves, blood, or internal organs of any kind."); National Geographic, "Simple sponges provide clues to origin of nervous system", https://www.nationalgeographic.com/science/article/simple-sponges-provide-clues-to-origin-of-nervous-system ("They have no brains or, for that matter, any neurons…").
+> `fact` đổi 25/11 (chốt nguồn): bản trước "Sponges have no mouth, eyes or brain." · "Bọt biển không có miệng, không có mắt, cũng không có não." có vế "mắt" không trang nào nói thẳng. Câu mới bỏ "mắt", sát hai trang trên. Chữ in mười lăm từ.
+> Thay ví dụ một, hai, ba (ở yên một chỗ, nước chảy qua lỗ, ăn mẩu nhỏ) bằng một điều bất ngờ hơn. Câu q3 (con nào đầy lỗ nhỏ) nhìn được trong ảnh; giải thích câu q3 dạy "nước chảy qua lỗ". Ví dụ bốn (miếng mút rửa bát không phải vật sống) không câu nào cần. Ảnh bọt biển trên rạn san hô: câu không trái ảnh. Chữ in mười lăm từ.
 image.brief: [ảnh] Một con bọt biển màu cam hoặc vàng mọc trên rạn san hô dưới biển, ảnh ngang, chụp cận vừa, thấy rõ các lỗ trên thân; không có thợ lặn, không có chữ. Ưu tiên ảnh NOAA trên Commons. Từ khoá tìm ảnh (EN): sea sponge on reef holes
 image.alt.en: A sea sponge on a reef
 image.alt.vi: Bọt biển trên rạn san hô
@@ -199,6 +213,10 @@ label.vi: Sứa
 color: gi_dong
 sentence.en: A jellyfish is like jelly. It can sting.
 sentence.vi: Sứa trong như thạch. Sứa có thể châm làm rát da.
+fact.en: Keep away from jellyfish on the sand.
+fact.vi: Tránh xa những con sứa nằm trên cát nhé.
+> [CẦN KIỂM] Sứa dạt lên bãi biển vẫn có thể châm. Nguồn (đã mở 25/11): National Park Service, Gulf Islands, "Jellyfish and siphonophores", https://www.nps.gov/guis/learn/nature/jellyfish-and-siphonophores.htm ("Stay away from jellyfish washed up on the shore because some can still sting days after washed up."); NOAA Ocean Service, "Beach dangers", https://oceanservice.noaa.gov/hazards/beach-dangers/ ("Be careful around jellies washed up on the sand as some still sting…"). Phần "chỉ nhìn, đừng chạm" là lời dặn an toàn.
+> `fact` mang lời dặn an toàn của ví dụ ba ("on the beach, do not touch it"), viết sát câu của NPS ("Stay away from jellyfish washed up on the shore"). Đổi 25/11 theo tester lô 1 (Nên sửa 4): bản trước "On the beach, look but never touch." · "Thấy sứa trên bãi biển, em chỉ nhìn, đừng bao giờ chạm vào." lặp khuôn "look, but never touch" của ô nhện bài bảy và ô ếch độc *Những nơi sống trên Trái Đất* bài 3; lô 1 chỉ giữ khuôn đó ở ô nhện. Luật 7: ảnh sứa trôi dưới nước, không phải trên bãi. Chữ in mười lăm từ.
 image.brief: [ảnh] Một con sứa trong suốt đang trôi trong nước biển xanh, ảnh ngang, thấy cả thân và các tua; không phải sứa dạt trên bãi cát, không có người, không có chữ. Từ khoá tìm ảnh (EN): jellyfish swimming blue water
 image.alt.en: A jellyfish in the sea
 image.alt.vi: Con sứa dưới biển

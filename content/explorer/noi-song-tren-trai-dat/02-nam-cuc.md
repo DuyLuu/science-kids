@@ -21,7 +21,7 @@ vi: Em kể được tên con vật sống ở Nam Cực.
 > Trạng thái: **nháp do AI soạn (content-editor), chưa duyệt.** Ngày 16/11/2026. Ticket SK-048. Mọi dòng `id:` để trống; chạy `ids` sau `_topic.md` và bài 1 (câu w1 trỏ tới bài 1).
 > Sườn một phần: Oak Địa lý Year 2, unit 3 *Cold places*, lesson 6 `antarctic-wildlife` (`docs/oak/geography-y2-cold-and-hot-places.md`). Dùng ý: con vật Nam Cực kiếm ăn ở biển; chim cánh cụt hoàng đế đứng sát nhau cho ấm; misconception của lesson. Viết lại, không chép câu quiz.
 > Bỏ: chim cánh cụt tới và đi theo mùa, "chỉ chim cánh cụt hoàng đế ở lại qua mùa đông" (mùa, để dành cho chủ đề Explorer số năm *Thời tiết và các mùa*; chủ đề đó chỉ dạy mùa ở Việt Nam, nên ý này vẫn chưa dạy ở đâu); chim bố ấp trứng (vòng đời, *Lớn lên*, Explorer số 8 trong danh mục); từ "breeding", "species", "survive"; ý "chim cánh cụt chỉ sống ở nửa phía nam" không thành ý chính (chim cánh cụt Galápagos).
-> Bài `core` thứ nhất, nối bài 1 từ phía ngược lại. Sửa `polar_bears_in_antarctic` ở ví dụ ba ô Học "Icy land", món bẫy gấu trắng ở Chơi và câu q6 (gắn key).
+> Bài `core` thứ nhất, nối bài 1 từ phía ngược lại. Sửa `polar_bears_in_antarctic` ở `fact` ô Học "Icy land" (từ SK-070, 25/11; trước là ví dụ ba, nay app không đọc `examples`), món bẫy gấu trắng ở Chơi và câu q6 (gắn key).
 
 ## Ý chính
 1.en: The Antarctic is icy land, far south.
@@ -97,14 +97,14 @@ explanation_wrong.en: This is true. Penguins swim with their wings.
 explanation_wrong.vi: Câu này đúng. Chim cánh cụt bơi bằng đôi cánh.
 feedback_false.en: A penguin flaps its wings under the water.
 feedback_false.vi: Chim cánh cụt vỗ cánh khi ở dưới nước.
-> Ôn ví dụ "its wings help it swim" ở ô "Some birds cannot fly" bài đó; câu mới, không chép câu cũ. Ảnh chim cánh cụt đứng trên đá, không đang bơi, nên ảnh không làm bằng chứng.
+> Ôn ô "Some birds cannot fly" bài đó (trước là ví dụ "its wings help it swim"; từ SK-070 lô 1, 25/11, là `fact` "Its wings work like paddles in water."); câu mới, không chép câu cũ. Ảnh chim cánh cụt đứng trên đá, không đang bơi, nên ảnh không làm bằng chứng.
 > Ảnh `tray_penguin` chưa rõ loài (designer kiểm, `_topic.md` mục Đề xuất). Câu nói chung về chim cánh cụt nên loài nào cũng đúng; ảnh này chỉ dùng ở câu w2, không dùng chỗ nào khác của bài.
 > [CẦN KIỂM] Chim cánh cụt dùng cánh để bơi (như ở *Gọi tên và nhóm động vật* bài ba).
 
 ## Học
 
-> Bốn ô: nơi sống (đất phủ băng), cách giữ ấm của chim cánh cụt hoàng đế (đứng sát nhau), nơi con vật kiếm ăn (biển), rồi một con vật giữ ấm bằng lớp mỡ (hải cẩu). Cá voi chỉ nhắc ở ví dụ và gặp ở kệ Chơi.
-> Ô "Icy land" mang ý sửa misconception (ví dụ ba "no polar bears live here"). Ví dụ hai so với Bắc Cực của bài 1.
+> Bốn ô: nơi sống (đất phủ băng), cách giữ ấm của chim cánh cụt hoàng đế (đứng sát nhau), nơi con vật kiếm ăn (biển), rồi một con vật giữ ấm bằng lớp mỡ (hải cẩu). Cá voi trước chỉ nhắc ở ví dụ ô "Food in the sea"; từ SK-070 (app không đọc `examples`) bé gặp cá voi ở kệ Chơi.
+> Ô "Icy land" mang ý sửa misconception (`fact` "Penguins live here, but polar bears do not.", từ SK-070; trước là ví dụ ba "no polar bears live here"). Ví dụ hai so với Bắc Cực của bài 1 (không còn được đọc; bài 8 ô "Cold" nhắc lại).
 > Không dạy mùa, không vòng đời, không con người, không băng tan. Không nói Nam Cực là biển.
 > SK-070 (25/11, nháp AI): mỗi ô có thêm `fact` ("Bé có biết?"); ô có `fact` thì app không đọc `examples` nữa. Ý quiz cần đã chuyển sang `fact`: "no polar bears live here" (câu q6) vào `fact` ô "Icy land"; "seals swim under the ice" (câu q4, trước ở ô "Food in the sea") vào `fact` ô "Seal". Bảng hệ quả ở SK-070.
 
@@ -185,7 +185,7 @@ examples.2.vi: hải cẩu bơi dưới lớp băng
 examples.3.en: whales come to eat
 examples.3.vi: cá voi tới đây kiếm ăn
 > Hình gốc (kệ Chơi món `tray_adelie`, câu q5 bài này; bài 8 câu w2 dùng lại).
-> Ví dụ hai là chữ cần dạy trước câu q4 ("Which one swims under the ice to eat?"); từ SK-070 app không đọc `examples` nữa, ý này bé nghe ở `fact` ô "Seal". Ví dụ ba nói cá voi bằng lời (ảnh cá voi gặp ở kệ Chơi); không nói mùa.
+> Ví dụ hai trước là chữ cần dạy trước câu q4 (bản cũ "Which one swims under the ice to eat?"); từ SK-070 app không đọc `examples` nữa, ý này bé nghe ở `fact` ô "Seal". Câu q4 đổi 25/11 (lô 1) sang so thân hình, không còn cần ý này. Ví dụ ba nói cá voi bằng lời (ảnh cá voi gặp ở kệ Chơi); không nói mùa.
 > "Bắt cá" là chữ trung tính như "bắt" của bài 1; ảnh không có con mồi.
 > [CẦN KIỂM] Chim cánh cụt lặn bắt cá, mực, nhuyễn thể nhỏ; hải cẩu Weddell bơi và kiếm ăn dưới lớp băng; cá voi lưng gù tới biển Nam Cực kiếm ăn (theo mùa, bài không nói mùa).
 
@@ -198,7 +198,7 @@ sentence.vi: Lớp mỡ dày giữ ấm cho hải cẩu.
 fact.en: Seals swim under ice, then breathe at holes.
 fact.vi: Hải cẩu bơi dưới lớp băng, rồi tìm lỗ trên băng để thở.
 > [CẦN KIỂM] Hải cẩu Weddell bơi, kiếm ăn dưới lớp băng và ngoi lên thở ở những lỗ thở trên băng. Nguồn: Australian Antarctic Division, "Weddell seal", https://www.antarctica.gov.au/about-antarctica/animals/seals/weddell-seal/ (tester mở được 25/11, không báo lỗi) và Britannica, "Weddell seal", https://www.britannica.com/animal/Weddell-seal (máy không mở được, người duyệt mở bằng trình duyệt).
-> `fact` gộp ví dụ ba ô này ("breathes at holes in the ice") với ví dụ hai ô "Food in the sea" ("seals swim under the ice"), vì câu q4 ("Which one swims under the ice to eat?") cần ý hải cẩu bơi dưới băng (SK-070 B4). Không nói hải cẩu dùng răng giữ lỗ thở.
+> `fact` gộp ví dụ ba ô này ("breathes at holes in the ice") với ví dụ hai ô "Food in the sea" ("seals swim under the ice"), vì câu q4 bản cũ ("Which one swims under the ice to eat?") cần ý hải cẩu bơi dưới băng (SK-070 B4). Từ 25/11 (lô 1) câu q4 hỏi thân hình hợp để bơi; `fact` giữ vì ý chính hai ("Its animals find food in the sea") cần một con vật xuống biển dưới băng, và để bé nghĩ tới chuyện hải cẩu bơi. Không nói hải cẩu dùng răng giữ lỗ thở.
 > Sửa 25/11 theo tester (Nên sửa 1): bản trước EN "Under the ice, seals breathe at small holes." thiếu ý "bơi dưới lớp băng" mà câu q4 cần, VI lại có. Nay EN và VI cùng hai ý: bơi dưới băng, thở ở lỗ trên băng. VI bỏ chữ "ngoi" (máy nghe nhầm thành "ngồi").
 image.brief: [ảnh] Một con hải cẩu Weddell nằm nghỉ một mình trên mặt băng phẳng, nhìn ngang, thấy cả thân dài tròn, bộ lông xám có đốm và khuôn mặt tròn; ảnh ngang có khoảng trống quanh con vật (dùng ở khung vuông kệ Chơi và thẻ ba lựa chọn: câu q4 bài này, câu w1 và q4 bài 3); không thẻ gắn, vết sơn đánh dấu, vòng đeo nghiên cứu, máu, người hay chữ; không phải hải cẩu báo đang há miệng; không có ngà, để khác hẳn hải mã. Từ khoá tìm ảnh (EN): Weddell seal Antarctica; Leptonychotes weddellii
 image.alt.en: A seal resting on the ice
@@ -459,22 +459,23 @@ id: 728287cf-1415-4732-932f-1db1463b367e
 format: single_choice
 version: 1
 dok: 2
-prompt.en: Which one swims under the ice to eat?
-prompt.vi: Con nào bơi dưới lớp băng để kiếm ăn?
+prompt.en: Which body is best for swimming?
+prompt.vi: Con nào có thân hình hợp nhất để bơi?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
 image.alt.en: A bamboo fence in a garden
 image.alt.vi: Hàng rào tre trước khu vườn
 hint.en: Look at each animal's body and feet.
 hint.vi: Em nhìn kỹ thân hình và đôi chân của từng con nhé.
-explanation_correct.en: Yes! A seal can stay underwater a long time.
-explanation_correct.vi: Đúng rồi! Hải cẩu ở dưới nước được rất lâu.
-explanation_wrong.en: The answer is the seal. It swims and dives.
-explanation_wrong.vi: Đáp án là con hải cẩu. Hải cẩu bơi và lặn rất giỏi.
-> DOK 2: ô "Seal" nói lớp mỡ (câu chính) và hải cẩu thở ở lỗ trên băng (`fact`, SK-070; trước là ví dụ ba ô này và ví dụ hai ô "Food in the sea"). Bé so ba thân hình (chân chèo, bốn chân có móng, cánh) để chọn con bơi được. Ba con đều nằm, đứng trên băng tuyết, nên nền ảnh không chỉ ra đáp án.
+explanation_correct.en: Yes! A seal swims with its flippers.
+explanation_correct.vi: Đúng rồi! Hải cẩu bơi bằng đôi chân chèo.
+explanation_wrong.en: The answer is the seal. It has flippers.
+explanation_wrong.vi: Đáp án là con hải cẩu. Hải cẩu có chân chèo.
+> Câu hỏi đổi 25/11 (SK-070 lô 1, tester vòng 2 Nên sửa 3): bản trước "Which one swims under the ice to eat?" · "Con nào bơi dưới lớp băng để kiếm ăn?" gần như nhắc lại `fact` ô "Seal" ("Seals swim under ice, then breathe at holes."), nên câu DOK 2 thành nhớ lại. Giữ ba lựa chọn có hình và gợi ý cũ.
+> DOK 2: bé so ba thân hình nhìn thấy trong ảnh (thân thuôn có chân chèo, bốn chân dài có móng, đôi cánh) để chọn con hợp để bơi. Không câu Học nào nói "flippers" (ví dụ hai ô "Seal" không còn được đọc từ SK-070), nên bé phải suy từ hình; giải thích dạy chữ "flippers" · "chân chèo" sau khi bé chọn. Ba con đều nằm, đứng trên băng tuyết, nên nền ảnh không chỉ ra đáp án. `fact` ô "Seal" (bơi dưới băng) và câu chính ô "Food in the sea" cho bé biết hải cẩu xuống biển, đủ để nghĩ tới chuyện bơi.
 > Tuần lộc và cú tuyết bé đã gặp ở bài 1 (kệ Chơi, câu q4); hải cẩu bé vừa gặp ở Học và Chơi.
-> `alt` của đáp án ("A seal resting on the ice") có chữ "ice" như câu hỏi. Giữ theo bảng `alt` chung vì chữ đó chỉ tả nền (hai lựa chọn kia nền tuyết), không nói con nào bơi; phiên chính quyết nếu cần đổi.
+> `alt` của đáp án ("A seal resting on the ice") giữ theo bảng `alt` chung: không có chữ "swim", "body" của câu hỏi (từ 25/11), chỉ tả nền (hai lựa chọn kia nền tuyết).
 > Ảnh `tray_reindeer` designer đã chọn là đàn tuần lộc trên sườn đồi tuyết; `alt.en` đổi 16/11 thành "Reindeer in the snow" (bỏ "A", vì ảnh có nhiều con), `alt.vi` giữ. Ở câu này cả ba lựa chọn đều trên nền băng tuyết, nên nền tuyết không chỉ ra đáp án; khác bài 1 q4 (đã đổi sang ảnh riêng không tuyết).
-> [CẦN KIỂM] Hải cẩu Weddell lặn được rất lâu (có khi hơn một giờ).
+> [CẦN KIỂM] Hải cẩu (hải cẩu thật, như hải cẩu Weddell) bơi bằng chân chèo. Nguồn (đã mở 25/11): NOAA Fisheries, "Seals and sea lions", https://www.fisheries.noaa.gov/seals-sea-lions ("At sea, these seals move their rear flippers back and forth like a fish's tail to propel themselves through the water."). Trang AAD về hải cẩu Weddell mở được nhưng không nhắc chân chèo.
 
 #### option q4_seal
 correct: true
@@ -486,8 +487,8 @@ image.alt.vi: Hải cẩu nằm nghỉ trên băng
 
 #### option q4_reindeer
 correct: false
-feedback.en: A reindeer walks on cold, snowy land.
-feedback.vi: Tuần lộc đi lại trên vùng đất lạnh phủ tuyết.
+feedback.en: Long legs help a reindeer walk on snow.
+feedback.vi: Đôi chân dài giúp tuần lộc đi trên tuyết.
 label.en: reindeer
 label.vi: tuần lộc
 image.brief: Dùng lại hình `tray_reindeer` ở bài `noi-song-tren-trai-dat/bac-cuc`. Từ khoá tìm ảnh (EN): Rangifer tarandus
@@ -496,8 +497,8 @@ image.alt.vi: Tuần lộc trên tuyết
 
 #### option q4_owl
 correct: false
-feedback.en: A snowy owl flies over the snow.
-feedback.vi: Cú tuyết bay lượn trên nền tuyết.
+feedback.en: A snowy owl uses its wings to fly.
+feedback.vi: Cú tuyết dùng đôi cánh để bay.
 label.en: snowy owl
 label.vi: cú tuyết
 image.brief: Dùng lại hình `tray_owl` ở bài `noi-song-tren-trai-dat/bac-cuc`. Từ khoá tìm ảnh (EN): Bubo scandiacus

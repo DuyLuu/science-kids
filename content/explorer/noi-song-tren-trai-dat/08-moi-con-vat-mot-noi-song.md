@@ -21,7 +21,7 @@ vi: Em ghép được con vật với nơi sống trên Trái Đất.
 > Trạng thái: **nháp do AI soạn (content-editor), chưa duyệt.** Ngày 16/11/2026. Ticket SK-048. Mọi dòng `id:` để trống; chạy `ids` sau bài 7 (Khởi động trỏ bài 7 và bài 2 của chủ đề này).
 > Sườn: không có lesson Oak riêng; dùng ý chung của Oak Địa lý Year 2 unit 3 *Cold places* và unit 4 *Hot places* (so sánh nơi nóng, nơi lạnh). Không bản đồ, không quả địa cầu, không ảnh Trái Đất từ vũ trụ. Không dùng "adaptation", "adapt", "thích nghi"; nói "giúp", "giữ ấm", không nói con vật "thay đổi để".
 > Bài tổng kết (`review`): gom bảy nơi sống của bài 1 tới 7 thành bốn kiểu nơi (lạnh; nóng và khô; nóng và ướt; dưới nước). Không có con vật hay nơi sống mới; mọi hình là hình dùng lại, cộng một hình ghép cho từ `earth`.
-> Sửa `animals_live_anywhere` ở ý chính hai và ba, ví dụ ba của ô "Hot and dry" ("too hot for thick, warm fur"), phần Chơi (ba nơi khác nhau, bẫy vật nuôi) và câu q6 (gắn key). Khởi động w3 ôn ý đúng của `plants_grow_anywhere` (cặp đôi, phía cây).
+> Sửa `animals_live_anywhere` ở ý chính hai và ba, `fact` ô "Hot and dry" ("Here, thick fur feels like a winter coat.", từ SK-070 25/11; trước là ví dụ ba "too hot for thick, warm fur", nay app không đọc `examples`), phần Chơi (ba nơi khác nhau, bẫy vật nuôi) và câu q6 (gắn key). Khởi động w3 ôn ý đúng của `plants_grow_anywhere` (cặp đôi, phía cây).
 > Hai chỗ lệch `_topic.md`, ghi ở đúng chỗ: (1) `alt` của lựa chọn `w1_camel` rút thành "A camel" · "Con lạc đà"; (2) kệ Chơi nhóm "Hot and dry" dùng thằn lằn (`tray_lizard`) thay lạc đà.
 
 ## Ý chính

@@ -20,7 +20,7 @@ en: I can say how animals live in deserts.
 vi: Em biết con vật sống ở sa mạc ra sao.
 > Trạng thái: **nháp do AI soạn (content-editor), chưa duyệt.** Ngày 16/11/2026. Ticket SK-048. Mọi dòng `id:` để trống; chạy `ids` sau `_topic.md` và bài 1 đến 6 (câu w1 trỏ bài 6, câu w3 trỏ bài 1).
 > Sườn một phần: Oak Địa lý Year 2, unit 4 *Hot places*, lesson 3 `hot-deserts-climate-and-location` (`docs/oak/geography-y2-cold-and-hot-places.md`). Dùng ý, viết lại: Xa-ha-ra là sa mạc nóng rất rộng ở châu Phi; ban ngày rất nóng, rất ít mưa; ít sự sống (nói "ít", không nói "không có"). Không chép câu quiz. Bỏ con người, người Tuareg, ý "Xa-ha-ra đang rộng ra" (biến đổi khí hậu), câu "cây ở sa mạc là xương rồng", con số người sống ở đó. Lesson đó không nêu tên con vật nào; loài theo `_topic.md`.
-> Bài `apply`: so sánh với bài 1 (cáo Bắc Cực: câu w3, câu q5, món bẫy), bài 3 và bài 6 (câu q4 từ khô tới ướt), bài 5 (rùa biển, câu q1). Sửa `camel_hump_water` ở ví dụ một ô Học "Camel" và câu q6 (gắn key).
+> Bài `apply`: so sánh với bài 1 (cáo Bắc Cực: câu w3, câu q5, món bẫy), bài 3 và bài 6 (câu q4 từ khô tới ướt), bài 5 (rùa biển, câu q1). Sửa `camel_hump_water` ở `fact` ô Học "Camel" ("Its hump stores fat, like a lunchbox.", từ SK-070 25/11; trước là ví dụ một, nay app không đọc `examples`) và câu q6 (gắn key).
 
 ## Ý chính
 1.en: A desert is very dry. Rain is rare.
@@ -561,7 +561,7 @@ explanation_wrong.vi: Câu này sai. Bướu lạc đà chứa mỡ.
 feedback_true.en: A camel drinks lots of water at once.
 feedback_true.vi: Lạc đà uống rất nhiều nước trong một lần.
 > Câu misconception (`camel_hump_water`), bằng hình, DOK 2: bé đã nghe "lạc đà trữ nước trong bướu" sẽ chạm gật đầu. Bé áp điều đã học (`fact` ô "Camel": "Its hump stores fat, like a lunchbox.", từ SK-070; trước là ví dụ một) để bác câu nói. Câu chỉ kiểm một việc: trong bướu có gì.
-> Hình là lạc đà đứng trên cát, thấy bướu; ảnh không làm bằng chứng cho phía nào. Gợi ý là cách nghĩ (mỡ là thức ăn để dành cho chuyến đi xa), không trỏ tới ô "Camel" (ví dụ một của ô là phán quyết). Phản hồi nói chỗ nước thật sự đi vào (lạc đà uống rất nhiều một lần), không lặp ý gợi ý.
+> Hình là lạc đà đứng trên cát, thấy bướu; ảnh không làm bằng chứng cho phía nào. Gợi ý là cách nghĩ (mỡ là thức ăn để dành cho chuyến đi xa), không trỏ tới ô "Camel" (`fact` của ô là phán quyết, từ SK-070; trước là ví dụ một). Phản hồi nói chỗ nước thật sự đi vào (lạc đà uống rất nhiều một lần), không lặp ý gợi ý.
 > `explanation_correct` đứng một mình được, đúng chữ `correction.en` ở `_topic.md`: "A camel keeps water in its hump." → "A camel's hump is full of fat.".
 > [CẦN KIỂM] Bướu lạc đà chứa mỡ, là thức ăn để dành khi đi xa; lạc đà uống được rất nhiều nước trong một lần.
 

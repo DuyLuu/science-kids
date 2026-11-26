@@ -121,6 +121,7 @@ feedback_false.vi: Nghé con bú sữa của trâu mẹ.
 ## Học
 
 > Bốn ô, từ cụ thể tới trừu tượng: cá (vây, đuôi, vảy), mang, lưỡng cư (ếch, cóc), ếch con. Ô "Baby frogs" xử lý `[CẦN KIỂM]` của sườn: nòng nọc là ếch con, không xếp như một loài lưỡng cư riêng.
+> SK-070 lô 1 (25/11, nháp AI): mỗi ô có thêm `fact` ("Bé có biết?"); ô có `fact` thì app không đọc `examples` nữa. Ý "ếch đẻ trứng dưới nước" (ví dụ bốn ô "Amphibians"; câu q4, câu w3 bài bảy, câu w1 bài bốn *Lớn lên*) nay ở `fact` ô đó. Cóc (ví dụ hai) không đưa vào `fact`, để câu q5 (cóc là lưỡng cư) vẫn là DOK 2. Bảng hệ quả ở SK-070 mục "Content-editor lô 1".
 
 ### explore
 id: 86119266-f77e-4535-afa7-ae9bb59277bc
@@ -136,6 +137,10 @@ label.vi: Cá
 color: cham
 sentence.en: Fish live in water and have fins.
 sentence.vi: Cá sống dưới nước và có vây.
+fact.en: Most fish have no eyelids to close.
+fact.vi: Phần lớn loài cá không có mí mắt để nhắm lại.
+> [CẦN KIỂM] Phần lớn loài cá không có mí mắt (trừ cá mập). Nguồn (đã mở 25/11): NOAA Fisheries, "Fun facts about fascinating fish", https://www.fisheries.noaa.gov/national/outreach-and-education/fun-facts-about-fascinating-fish ("Most fish don't have eyelids (except for sharks).").
+> `fact` đổi 25/11 (chốt nguồn): bản trước "Most fish sleep with their eyes open." · "Phần lớn loài cá ngủ mà mắt vẫn mở." chỉ đỡ một phần (NOAA nói cá "nghỉ", không ngủ như thú; vế "mắt mở" phải suy). Câu mới sát nguyên văn NOAA. Ảnh cá chép đang bơi, mắt tròn không mí: khớp. Chữ in mười bốn từ.
 image.brief: [ảnh] Một con cá chép bơi trong nước trong, nhìn ngang, thấy cả con, rõ vây, đuôi và vảy; nền nước xanh, không phải cá nằm trên nền trắng; không có người, không có chữ. Từ khoá tìm ảnh (EN): common carp swimming underwater side view
 image.alt.en: A carp swimming
 image.alt.vi: Con cá chép đang bơi
@@ -156,6 +161,10 @@ label.vi: Mang
 color: gi_dong
 sentence.en: Fish breathe in water with gills.
 sentence.vi: Cá thở dưới nước bằng mang.
+fact.en: Water goes in its mouth, out its gills.
+fact.vi: Nước đi vào miệng cá, rồi ra qua mang.
+> [CẦN KIỂM] Nước vào miệng cá, chảy qua mang rồi ra ngoài; mang lấy khí từ nước. Nguồn (đã mở 25/11): National Park Service, "Blue in the face: breathing underwater", https://www.nps.gov/articles/blue-in-the-face-breathing-underwater.htm ("Water flows in through a fish's mouth and out over its gills.").
+> Ảnh cận mang cá: câu khớp ảnh. Câu q2 (gợi ý "behind the fish's eye") nhìn được trong ảnh, không cần ví dụ một. Chữ in mười bốn từ.
 image.brief: Dùng lại hình `q2_gills` ở bài `ho-hap/vi-sao-ta-phai-tho`. Từ khoá tìm ảnh (EN): fish gill cover close up
 image.alt.en: A close-up of fish gills
 image.alt.vi: Cận cảnh mang cá
@@ -173,6 +182,10 @@ label.vi: Lưỡng cư
 color: vang_hoe
 sentence.en: Amphibians live in water and on land.
 sentence.vi: Lưỡng cư sống được cả dưới nước và trên cạn.
+fact.en: Frogs lay soft, jelly-like eggs in water.
+fact.vi: Ếch đẻ những quả trứng mềm, trông như thạch, ở dưới nước.
+> [CẦN KIỂM] Ếch đẻ trứng dưới nước; trứng có lớp vỏ mềm như thạch. Nguồn (đã mở 25/11): National Park Service, "American bullfrogs: fast facts", https://www.nps.gov/articles/000/american-bullfrogs-fast-facts.htm (trứng đẻ thành "a jelly-like mass floating on the surface of the water"). Trang nói một loài ếch; câu nói chung cho ếch.
+> `fact` mang ý của ví dụ bốn ("they lay eggs in water"), cụ thể hơn (trứng như thạch, giống thẻ "frog eggs" của câu q4): câu q4 (trứng, nòng nọc, ếch), câu w3 bài bảy ("Frogs lay eggs in water.") và câu w1 bài bốn *Lớn lên* cần (ngoại lệ luật 4). "jelly-like" đếm một từ. Luật 7: ảnh con ếch nhìn thẳng, không thấy trứng.
 image.brief: Dùng lại hình `q4_frog` ở bài `khung-long/khung-long-la-gi`. Từ khoá tìm ảnh (EN): rice field frog Hoplobatrachus front view
 image.alt.en: A frog seen from the front
 image.alt.vi: Con ếch nhìn từ phía trước
@@ -192,6 +205,10 @@ label.vi: Ếch con
 color: do_son
 sentence.en: A tadpole is a baby frog.
 sentence.vi: Nòng nọc là ếch con.
+fact.en: Tadpoles grow legs, then lose their tails.
+fact.vi: Nòng nọc mọc chân, rồi mất cái đuôi.
+> [CẦN KIỂM] Nòng nọc lớn lên mọc chân sau, chân trước, rồi đuôi tiêu dần. Nguồn (đã mở 25/11): Houston Zoo, "Metamorphosis: what is it?", https://www.houstonzoo.org/blog/metamorphosis-what-is-it/ ("Usually the back legs emerge first…" · "The tail is then absorbed"). Đuôi tiêu vào cơ thể chứ không rụng; "lose" · "mất" vẫn đúng.
+> Gộp ví dụ hai, ba ("they have a tail", "they grow legs") thành một điều bất ngờ (đuôi mất đi). Không cần cho câu nào: câu q3 dựa vào câu chính, câu q4 dựa vào câu chính và `fact` ô "Amphibians". Không dạy vòng đời đầy đủ (để dành *Lớn lên*). Luật 7: ảnh nòng nọc có đuôi, chưa có chân.
 image.brief: [ảnh] Một đàn nòng nọc đen bơi trong nước nông trong, chụp từ trên xuống hoặc chéo, thấy rõ đầu tròn và đuôi; không có người, không có tay, không có chữ. Từ khoá tìm ảnh (EN): tadpoles swimming shallow water
 image.alt.en: Tadpoles in water
 image.alt.vi: Nòng nọc dưới nước
@@ -453,7 +470,7 @@ explanation_correct.en: Yes! Eggs, then tadpole, then frog.
 explanation_correct.vi: Đúng rồi! Trứng ếch, rồi nòng nọc, rồi con ếch.
 explanation_wrong.en: The order is eggs, tadpole, frog.
 explanation_wrong.vi: Thứ tự là trứng ếch, nòng nọc, con ếch.
-> DOK 2: sắp thứ tự bằng cách ghép hai điều đã học (ví dụ bốn của ô "Amphibians": đẻ trứng dưới nước; ô "Baby frogs": nòng nọc lớn lên thành ếch). Gợi ý so với câu q4 bài ba (trứng, gà con, gà mái), không nói thứ tự. Thẻ trong file không theo thứ tự đúng.
+> DOK 2: sắp thứ tự bằng cách ghép hai điều đã học (`fact` ô "Amphibians" từ SK-070 lô 1, trước là ví dụ bốn: đẻ trứng dưới nước; ô "Baby frogs": nòng nọc lớn lên thành ếch). Gợi ý so với câu q4 bài ba (trứng, gà con, gà mái), không nói thứ tự. Thẻ trong file không theo thứ tự đúng.
 
 #### item q4_frog
 label.en: frog

@@ -108,6 +108,7 @@ feedback_false.vi: Mèo con bú sữa của mèo mẹ.
 
 > Bốn ô, mỗi ô một bộ phận và việc nó giúp con vật làm: chân, cánh, vây và đuôi, bộ phận đặc biệt (vòi, mai, mỏ, sừng). Từ cụ thể (chân, ai cũng có) tới ít gặp hơn.
 > Ô "Legs" có ví dụ "a snake has no legs", "a hen has two legs" để sửa `all_animals_four_legs`.
+> SK-070 lô 1 (25/11, nháp AI): mỗi ô có thêm `fact` ("Bé có biết?"); ô có `fact` thì app không đọc `examples` nữa. Ý "rắn không có chân" (sửa `all_animals_four_legs`, câu w1 bài sáu) nay ở `fact` ô "Legs"; "gà có hai chân" bé thấy trong ảnh ô đó. Ý "voi dùng vòi lấy thức ăn" (câu w2 bài một *Cơ thể của em*) nay ở `fact` ô "Special parts". Mai rùa (câu q3) bé nhìn thấy trong ảnh lựa chọn. Bảng hệ quả ở SK-070 mục "Content-editor lô 1".
 
 ### explore
 id: fdc34ff5-6ca2-461d-b306-b116d44beced
@@ -123,6 +124,10 @@ label.vi: Chân
 color: gi_dong
 sentence.en: Legs help animals walk, run and jump.
 sentence.vi: Chân giúp con vật đi, chạy và nhảy.
+fact.en: Snakes slide along with no legs at all.
+fact.vi: Rắn trườn đi mà không có cái chân nào.
+> [CẦN KIỂM] Rắn không có chân, di chuyển bằng cách co duỗi cơ dọc thân. Nguồn (đã mở 25/11): San Diego Zoo Wildlife Alliance, "Snake", https://animals.sandiegozoo.org/animals/snake ("…lack of legs, eyelids, or ear flaps distinguish snakes…" · "By squeezing and relaxing the muscles down each side of its body, a snake is able to move forward.").
+> `fact` mang ý của ví dụ ba ("a snake has no legs"), thêm cách rắn di chuyển: sửa `all_animals_four_legs` (câu q4, q6 là DOK 2 đếm chân trên ảnh) và câu w1 bài sáu ("A snake has four legs.", Sai) cần (ngoại lệ luật 4). Ảnh con gà mái thấy hai chân, nên ý "hai chân" bé thấy được. Chữ in mười lăm từ.
 image.brief: Dùng lại hình `w3_hen` ở bài `khung-long/khung-long-la-gi`. Từ khoá tìm ảnh (EN): brown hen standing farmyard side view
 image.alt.en: A hen in a yard
 image.alt.vi: Con gà mái trong sân
@@ -141,6 +146,10 @@ label.vi: Cánh
 color: vang_hoe
 sentence.en: Wings help birds and bats fly.
 sentence.vi: Cánh giúp chim và dơi bay.
+fact.en: A bat flies with its hands!
+fact.vi: Dơi bay bằng đôi bàn tay của nó!
+> [CẦN KIỂM] Cánh dơi là lớp da căng giữa các ngón tay rất dài; tên nhóm dơi (Chiroptera) nghĩa là "cánh tay". Nguồn (đã mở 25/11): National Park Service, "How bats fly", https://www.nps.gov/subjects/bats/how-bats-fly.htm ("a bat's wing resembles a modified human hand." · "flexible skin membrane that extends between each long finger bone"; Chiroptera means "hand wing").
+> Thay ví dụ hai ("a bat has wings of skin") bằng một điều bất ngờ hơn, không chép. Không trùng `fact` thẻ dơi ở bài hai ("Bats are the only mammals that really fly."). Luật 7: ảnh con cò đang bay, không thấy dơi.
 image.brief: Dùng lại hình `tray_egret` ở bài `ho-hap/vi-sao-ta-phai-tho`. Từ khoá tìm ảnh (EN): white egret flying over grass
 image.alt.en: An egret flying over the grass
 image.alt.vi: Con cò bay trên bãi cỏ
@@ -158,6 +167,10 @@ label.vi: Vây và đuôi
 color: cham
 sentence.en: Fins and a tail help fish swim.
 sentence.vi: Vây và đuôi giúp cá bơi.
+fact.en: Dolphins have fins, too, but they are mammals.
+fact.vi: Cá heo cũng có vây, nhưng cá heo là động vật có vú.
+> [CẦN KIỂM] Cá heo có vây nhưng là động vật có vú. Nguồn (đã mở 25/11): NOAA Ocean Service, "Is a dolphin a fish?", https://oceanservice.noaa.gov/facts/dolphin.html ("…dolphins are mammals, not fish."); NOAA Fisheries, "Common bottlenose dolphin", https://www.fisheries.noaa.gov/species/common-bottlenose-dolphin ("triangular dorsal fin").
+> `fact` mang ý của ví dụ ba ("a dolphin has fins, too") và nói rõ ý ghi chú cũ để ngỏ (cùng bộ phận không có nghĩa là cùng nhóm; ý chính ba). Bé đã học cá heo là động vật có vú ở bài hai, bốn, nên không thêm khái niệm mới. Luật 7: ảnh cá chép, không thấy cá heo. Chữ in mười lăm từ.
 image.brief: Dùng lại hình `explore_fish` ở bài `goi-ten-va-nhom-dong-vat/ca-va-luong-cu`. Từ khoá tìm ảnh (EN): common carp swimming underwater side view
 image.alt.en: A carp swimming
 image.alt.vi: Con cá chép đang bơi
@@ -175,6 +188,10 @@ label.vi: Bộ phận đặc biệt
 color: do_son
 sentence.en: Each part helps the animal do a job.
 sentence.vi: Mỗi bộ phận giúp con vật làm một việc.
+fact.en: An elephant's trunk smells and grabs food.
+fact.vi: Vòi voi vừa để ngửi, vừa để lấy thức ăn.
+> [CẦN KIỂM] Voi dùng vòi để ngửi và để nhặt thức ăn. Nguồn (đã mở 25/11): National Geographic Kids, "African elephant", https://kids.nationalgeographic.com/animals/mammals/facts/african-elephant ("Like most noses, trunks are for smelling." · voi dùng vòi "picking a berry from the ground or plucking a single leaf off a tree"; sửa câu trích 25/11 theo tester lô 1); phụ: Animal Diversity Web, "Elephas maximus", https://animaldiversity.org/accounts/Elephas_maximus/ ("use their trunk to reach out and smell things"). Trang NatGeo nói voi châu Phi, ADW nói voi châu Á (ảnh ô này).
+> `fact` mang ý của ví dụ một ("an elephant's trunk picks up food"), thêm điều bất ngờ (vòi để ngửi): câu w2 bài một *Cơ thể của em* ("Which animal uses its trunk to eat?") cần (ngoại lệ luật 4). Ảnh con voi dưới nước, thấy vòi: khớp. Chữ in mười lăm từ.
 image.brief: Dùng lại hình `explore_big_small` ở bài `goi-ten-va-nhom-dong-vat/dong-vat-co-vu`. Từ khoá tìm ảnh (EN): Asian elephant standing in water
 image.alt.en: An elephant in the water
 image.alt.vi: Con voi dưới nước

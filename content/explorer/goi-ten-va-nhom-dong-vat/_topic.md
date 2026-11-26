@@ -37,7 +37,7 @@ statement.en: Only animals with four legs can be pets.
 statement.vi: Chỉ con vật bốn chân mới làm thú cưng được.
 correction.en: Pets can have fins or feathers. A goldfish is a pet.
 correction.vi: Thú cưng có thể có vây hoặc lông vũ. Cá vàng cũng là thú cưng.
-note: Theo sườn bài 1. Dạy ở bài 1: ô Học "Pets" (ví dụ cá vàng, vẹt), phần Chơi (thú cưng biết đi, biết bay, biết bơi), câu q6 gắn key này (chọn thú cưng giữa cá vàng, cá sấu, voọc). Nháp AI 12/11/2026.
+note: Theo sườn bài 1. Dạy ở bài 1: ô Học "Pets" (ví dụ cá vàng, vẹt; từ SK-070 lô 1, 25/11, là `fact` "We feed pet fish and birds, too."), phần Chơi (thú cưng biết đi, biết bay, biết bơi), câu q6 gắn key này (chọn thú cưng giữa cá vàng, cá sấu, voọc). Nháp AI 12/11/2026.
 
 ### people_not_animals
 id: e4231060-4fd7-4ac7-8443-9f4863cda470
@@ -63,7 +63,7 @@ statement.vi: Con vật nào sống dưới nước cũng là cá.
 correction.en: Frogs and dolphins swim. They are not fish.
 correction.vi: Ếch và cá heo bơi dưới nước, nhưng không phải là cá.
 > [CẦN KIỂM] Cá heo là động vật có vú, thở bằng phổi, con non bú sữa mẹ.
-note: Theo sườn bài 4 (Oak còn ghi "cá không thở được dưới nước", sửa ở ý chính 2 và ô Học "Gills"). Bài 2 đặt nền (ví dụ "a dolphin in the sea" ở ô Học "Big and small", món cá heo ở phần Chơi). Dạy ở bài 4: phần Chơi (cá heo là món bẫy), câu q6 gắn key này ("A dolphin is a fish.", Sai). Tên "cá heo", "cá voi" có chữ "cá" nên tiếng Việt càng dễ nhầm. Nháp AI 12/11/2026.
+note: Theo sườn bài 4 (Oak còn ghi "cá không thở được dưới nước", sửa ở ý chính 2 và ô Học "Gills"). Bài 2 đặt nền (ví dụ "a dolphin in the sea" ở ô Học "Big and small", từ SK-070 lô 1 là `fact` "Baby dolphins drink milk under the water."; món cá heo ở phần Chơi). Dạy ở bài 4: phần Chơi (cá heo là món bẫy), câu q6 gắn key này ("A dolphin is a fish.", Sai). Tên "cá heo", "cá voi" có chữ "cá" nên tiếng Việt càng dễ nhầm. Nháp AI 12/11/2026.
 
 ### all_animals_four_legs
 id: a624aae3-7f4c-4767-a572-6c29191bba2c

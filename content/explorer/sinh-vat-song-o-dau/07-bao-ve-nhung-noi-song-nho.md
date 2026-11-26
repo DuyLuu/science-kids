@@ -122,6 +122,7 @@ feedback_true.vi: Nhện có tám chân, không phải sáu.
 ## Học
 
 > Bốn ô: một mối đe doạ (rác), ba việc bé làm được (nhìn nhẹ nhàng rồi đặt lại, để một góc vườn tự nhiên, trồng hoa và đặt nước). Ô "Look gently" (chỗ tối, ẩm) và ô "Flowers and water" (chỗ nắng) cho thấy con vật nhỏ cần những chỗ khác nhau.
+> SK-070 lô 1 (25/11, nháp AI): mỗi ô có thêm `fact` ("Bé có biết?"); ô có `fact` thì app không đọc `examples` nữa. Ý "giun cần chỗ ẩm" (ví dụ ba ô "Look gently", ý chính ba, câu q5) nay ở `fact` ô đó, nói bằng lý do (giun thở qua da ẩm), không chép chữ câu q5. Ví dụ hai ô "Rubbish" ("pick it up with a grown-up") là lời mời nhặt rác kèm lời dặn an toàn; ví dụ không còn được đọc thì lời mời cũng không còn, và không `fact` nào rủ bé nhặt rác, nên không cần chuyển lời dặn. Bảng hệ quả ở SK-070 mục "Content-editor lô 1".
 
 ### explore
 id: e87b0859-95fa-4ffa-8c46-dcb78bd5c989
@@ -137,6 +138,10 @@ label.vi: Rác
 color: nau_dat
 sentence.en: Rubbish can trap and hurt tiny animals.
 sentence.vi: Rác có thể làm con vật nhỏ mắc kẹt và bị thương.
+fact.en: Plastic can last a very, very long time.
+fact.vi: Đồ nhựa có thể tồn tại rất, rất lâu.
+> [CẦN KIỂM] Nhựa vứt ra ngoài rất lâu mới mất đi. Nguồn (đã mở 25/11): NOAA Marine Debris Program, blog, https://blog.marinedebris.noaa.gov/node/372 (nhựa là "a persistent and long lasting material"); NOAA Ocean Service, "Marine debris" (tutorial), https://oceanservice.noaa.gov/education/tutorial-coastal/marine-debris/md03.html ("…some plastics can break into tinier and tinier pieces, and may never fully go away.").
+> `fact` đổi 25/11 (chốt nguồn): bản trước "A plastic bag lasts many, many years." · "Một chiếc túi ni lông tồn tại được rất, rất nhiều năm." chỉ được đỡ một phần (NOAA không nói riêng túi ni lông, không nêu số năm). Câu mới nói chung về nhựa, sát hai trang NOAA. Không nói biển, không gây lo; nối với việc bé làm được (bỏ rác vào thùng, câu q1). Luật 7: ảnh có chai nhựa, túi ni lông trên cỏ, không thấy thời gian trôi. Chữ in mười lăm từ.
 image.brief: [ảnh] Vài chai nhựa trơn và túi ni lông bị vứt trên bãi cỏ dưới gốc cây, ảnh ngang; chai không có nhãn, không thấy chữ hay nhãn hiệu; không có người, không có con vật. Từ khoá tìm ảnh (EN): plastic litter on grass
 image.alt.en: Plastic rubbish on the grass
 image.alt.vi: Rác nhựa vứt trên cỏ
@@ -154,6 +159,10 @@ label.vi: Nhìn nhẹ nhàng
 color: cham
 sentence.en: Look with a grown-up, then put it back.
 sentence.vi: Em nhìn cùng người lớn, rồi đặt hòn đá lại chỗ cũ.
+fact.en: Worms breathe through their skin.
+fact.vi: Giun thở qua lớp da của mình.
+> [CẦN KIỂM] Giun đất thở qua da (da phải ẩm thì giun mới thở được; ý "ẩm" để ở giải thích câu q5). Nguồn (đã mở 25/11): University of Illinois Extension, "Adventures with Earthworms: Anatomy", https://web.extension.illinois.edu/worms/anatomy/anatomy10.html ("Worms do not have lungs but I breathe through my skin." · "My skin must stay wet in order for the oxygen to pass through it…"); Woodland Trust, https://www.woodlandtrust.org.uk/blog/2019/04/do-worms-have-eyes/ ("Through their skin – but only if it's kept moist.").
+> `fact` gợi ý của ví dụ ba ("worms need it dark and damp", ý chính ba) bằng một điều bất ngờ (giun thở bằng da), không nói "ẩm". Đổi 25/11 theo tester lô 1 (Nên sửa 8): bản trước "Worms breathe through their damp skin." · "Giun thở qua lớp da ẩm của mình." ghép sẵn "giun" với "ẩm", nên câu q5 ("Which one needs a dark, damp place?", DOK 2) thành nhớ lại. Nay bé suy từ ảnh (da mềm, ướt; gợi ý "Look for soft, wet skin."); giải thích câu q5 dạy lại vì sao giun cần chỗ ẩm. Luật 7: ảnh đất ẩm dưới hòn đá, có thể có giun; câu không tả ảnh. Chữ in mười ba từ.
 image.brief: Dùng lại hình `explore_stone` ở bài `sinh-vat-song-o-dau/nhung-noi-song-nho-xiu`. Từ khoá tìm ảnh (EN): under a rock soil insects worms
 image.alt.en: Damp soil under a stone
 image.alt.vi: Đất ẩm dưới hòn đá
@@ -171,6 +180,10 @@ label.vi: Góc vườn tự nhiên
 color: gi_dong
 sentence.en: Leave some leaves and sticks for bugs.
 sentence.vi: Để lại ít lá khô và cành cây cho côn trùng.
+fact.en: Some little bees make nests in bamboo tubes.
+fact.vi: Có loài ong nhỏ làm tổ trong ống tre.
+> [CẦN KIỂM] Một số loài ong sống đơn độc làm tổ trong ống tre, ống sậy rỗng. Nguồn (đã mở 25/11): Nebraska Extension, "Creating a Solitary Bee Hotel" (G2256), https://extensionpubs.unl.edu/publication/g2256/html/view ("…bamboo or pithy reed grasses … may be used as nesting structures."); NC State Extension, "What is a bee hotel?", https://content.ces.ncsu.edu/what-is-a-bee-hotel ("These species would ordinarily nest in hollow plant stems…").
+> `fact` mang ý của ví dụ ba ("bamboo tubes for little bees"): món "bó ống tre" ở kệ Chơi là một cách giúp con vật nhỏ, và không chỗ nào khác ở Học nói vì sao (ngoại lệ luật 4; món đúng của khay, không phải món bẫy). Luật 7: ảnh đống cành khô, không thấy ống tre. Chữ in mười lăm từ.
 image.brief: [ảnh] Một góc vườn có cỏ mọc tự nhiên và một đống cành khô, lá khô xếp gọn dưới gốc cây, ảnh ngang; không có người, không có rác, không có lửa, không có chữ. Từ khoá tìm ảnh (EN): log pile wildlife garden corner
 image.alt.en: A pile of sticks in a garden
 image.alt.vi: Đống cành khô trong góc vườn
@@ -188,6 +201,10 @@ label.vi: Hoa và nước
 color: vang_hoe
 sentence.en: Flowers help butterflies. Water helps birds.
 sentence.vi: Hoa giúp bướm. Nước giúp chim.
+fact.en: Butterflies taste with their feet!
+fact.vi: Bướm nếm vị bằng chân đấy!
+> [CẦN KIỂM] Bướm có cơ quan nếm ở chân. Nguồn (đã mở 25/11): Carleton University, Biology, "Do butterflies really taste through their feet?", https://carleton.ca/biology/cu-faq/do-butterflies-really-taste-through-their-feet/ ("Butterflies have chemoreceptors on their feet that act like human taste buds.").
+> Ảnh bướm đậu trên hoa: câu khớp ảnh. Không trùng `fact` thẻ đom đóm. Ví dụ ba ("no bug spray in the garden") không câu nào cần: phun thuốc sâu chỉ là món bẫy ở Chơi.
 image.brief: Dùng lại hình `tray_butterfly` ở bài `goi-ten-va-nhom-dong-vat/con-trung-va-con-vat-nhieu-chan`. Từ khoá tìm ảnh (EN): butterfly on flower wings open
 image.alt.en: A butterfly on a flower
 image.alt.vi: Con bướm đậu trên hoa
@@ -197,7 +214,7 @@ examples.2.en: a dish of water for birds
 examples.2.vi: một đĩa nước cho chim
 examples.3.en: no bug spray in the garden
 examples.3.vi: không phun thuốc sâu trong vườn
-> Ví dụ một (hoa cần nắng, bướm thích nắng) đối lại ví dụ ba ô "Look gently" (giun cần chỗ tối, ẩm): ý chính ba.
+> Ví dụ một (hoa cần nắng, bướm thích nắng) đối lại ví dụ ba ô "Look gently" (giun cần chỗ tối, ẩm): ý chính ba. Từ SK-070 (25/11) app không đọc hai ví dụ này: ý chính ba bé nghe qua `fact` ô "Look gently" (da ẩm của giun) đặt cạnh ảnh bướm trên hoa ở ô này; câu q5, q6 là DOK 2.
 
 ### new_words
 id: 43d2998a-beaf-4d58-9949-a3c8a96e91ee
@@ -517,7 +534,7 @@ explanation_correct.vi: Đúng rồi! Thằn lằn phơi nắng cho ấm ngườ
 explanation_wrong.en: The answer is the lizard. It likes sun.
 explanation_wrong.vi: Đáp án là thằn lằn. Thằn lằn thích nắng.
 > Câu misconception (`tiny_animals_same_place`), bằng hình: hai lựa chọn sai là con vật nhỏ thích chỗ tối, ẩm (giun, cuốn chiếu); bé nghĩ "con vật nhỏ nào cũng thích chỗ tối, ẩm" sẽ lúng túng, không chọn được con thích nắng. Không dùng con bướm làm đáp án vì ảnh bướm đậu trên hoa gần như nói thẳng chữ "hoa, nắng".
-> DOK 2: so nhu cầu của ba con vật nhỏ. Ba con bé đều đã gặp (thằn lằn và cuốn chiếu ở chủ đề trước, giun ở bài sáu); ô "On a tree trunk" bài sáu có ví dụ "a lizard in the sun".
+> DOK 2: so nhu cầu của ba con vật nhỏ. Ba con bé đều đã gặp (thằn lằn và cuốn chiếu ở chủ đề trước, giun ở bài sáu); ô "On a tree trunk" bài sáu có ví dụ "a lizard in the sun" (từ SK-070 app không đọc ví dụ này; bé suy từ da khô có vảy theo gợi ý, giải thích dạy lại ý thằn lằn phơi nắng).
 > [CẦN KIỂM] Thằn lằn bóng phơi nắng để cơ thể ấm lên (bò sát).
 
 #### option q6_lizard

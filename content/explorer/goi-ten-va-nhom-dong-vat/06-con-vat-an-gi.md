@@ -122,6 +122,7 @@ feedback_false.vi: Con người tự đi lại và ăn uống, như các con v�
 
 > Bốn ô: thức ăn khác nhau, ăn thực vật, ăn thịt, ăn tạp. Ô "Eat both" dùng mâm cơm gia đình: bé thấy chính mình ăn cả rau lẫn cá (nối `people_not_animals`).
 > Tên ô dùng chữ dễ ("Plant-eaters", "Meat-eaters", "Eat both"); câu của ô dùng tên khoa học (herbivore, carnivore, omnivore) để bé nghe từ mới ngay cạnh nghĩa.
+> SK-070 lô 1 (25/11, nháp AI): mỗi ô có thêm `fact` ("Bé có biết?"); ô có `fact` thì app không đọc `examples` nữa. Ý quiz cần đã chuyển: thỏ ăn thực vật (câu q2, câu w1 bài một *Chuỗi thức ăn*) vào `fact` ô "Plant-eaters"; cá sấu ăn cá (câu w2 bài 6 *Những nơi sống trên Trái Đất*) vào `fact` ô "Meat-eaters". Ví dụ bốn ô "Meat-eaters" ("fish is meat, too") không chuyển: câu q5 thành DOK 2 thật (bé suy "cá là con vật, nên là thịt" theo gợi ý). Gà ăn cả thóc lẫn giun (câu q4, DOK 2) là hiểu biết đời thường của bé (gà mổ giun ngoài sân), không đưa vào `fact` để câu q4 không thành nhớ lại. Bảng hệ quả ở SK-070 mục "Content-editor lô 1".
 
 ### explore
 id: 40158f49-2bc9-4bbf-a367-ef278fac972f
@@ -137,6 +138,10 @@ label.vi: Thức ăn khác nhau
 color: nau_dat
 sentence.en: Animals eat different foods.
 sentence.vi: Các con vật ăn những thức ăn khác nhau.
+fact.en: Hens even swallow tiny stones to grind food.
+fact.vi: Gà còn nuốt cả sỏi nhỏ để nghiền thức ăn.
+> [CẦN KIỂM] Gà nuốt sạn, sỏi nhỏ; mề có cơ khoẻ nghiền thức ăn cùng sạn. Nguồn (đã mở 25/11): University of Kentucky Cooperative Extension, ASC-203 (PDF), https://publications.mgcafe.uky.edu/sites/publications.ca.uky.edu/files/ASC203.pdf ("When allowed to free-range, chickens will typically eat small stones." · gizzard "made up of two sets of strong muscles which act as the bird's teeth.").
+> Ảnh gà mẹ, gà con bới đất tìm ăn: câu nói về con trong ảnh. Câu không nói "mề" (khái niệm mới); "để nghiền thức ăn" đủ cho bé. Chữ in mười hai từ.
 image.brief: Dùng lại hình `explore_animals` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): hen with chicks pecking yard
 image.alt.en: A hen and chicks looking for food
 image.alt.vi: Gà mẹ và gà con tìm thức ăn
@@ -155,6 +160,10 @@ label.vi: Ăn thực vật
 color: gi_dong
 sentence.en: Herbivores eat only plants.
 sentence.vi: Con vật ăn thực vật chỉ ăn cây, lá, cỏ, quả.
+fact.en: Rabbits and elephants eat only plants, too.
+fact.vi: Thỏ và voi cũng chỉ ăn thực vật.
+> [CẦN KIỂM] Thỏ và voi là động vật ăn thực vật. Nguồn (đã mở 25/11): Smithsonian's National Zoo, "Asian elephant", https://nationalzoo.si.edu/animals/asian-elephant ("Asian elephants are herbivores."); Animal Diversity Web, "Oryctolagus cuniculus", https://animaldiversity.org/accounts/Oryctolagus_cuniculus/ ("…a generalized herbivore, eating a diverse diet of grasses, leaves…").
+> `fact` mang ý của ví dụ hai, ba (thỏ, voi), thêm điều bất ngờ nhỏ (con rất nhỏ và con rất to cùng chỉ ăn cây): câu q2 ("A rabbit eats meat.", Sai), câu w1 bài một *Chuỗi thức ăn* ("Which one eats only plants?", thỏ) và phản hồi con voi ở câu q3 cần (ngoại lệ luật 4). Luật 7: ảnh trâu gặm cỏ, không thấy thỏ, voi.
 image.brief: [ảnh] Một con trâu đang cúi gặm cỏ trên cánh đồng xanh, nhìn ngang, thấy cả con; không có người, không có dây buộc mũi nổi bật, không có chữ. Từ khoá tìm ảnh (EN): water buffalo grazing grass field
 image.alt.en: A buffalo eating grass
 image.alt.vi: Con trâu gặm cỏ
@@ -175,6 +184,10 @@ label.vi: Ăn thịt
 color: vang_hoe
 sentence.en: Carnivores eat other animals.
 sentence.vi: Con vật ăn thịt ăn những con vật khác.
+fact.en: Crocodiles and egrets like to eat fish.
+fact.vi: Cá sấu và cò thích ăn cá.
+> [CẦN KIỂM] Cá sấu Xiêm và cò ăn nhiều cá. Nguồn (đã mở 25/11): Virginia Zoo, "Siamese crocodile", https://virginiazoo.org/animal/siamese-crocodile/ ("Diet consists of fish, small mammals, and invertebrates."); Audubon, "Great Egret", https://www.audubon.org/field-guide/bird/great-egret (cò đứng trong nước nông "waiting for fish to come near").
+> `fact` mang ý của ví dụ một, hai (cò ăn cá, cá sấu ăn cá): câu w2 bài 6 *Những nơi sống trên Trái Đất* ("A crocodile eats grass and leaves.", Sai) cần (ngoại lệ luật 4). Câu q5 ("An egret eats fish, so it eats meat.") vẫn là DOK 2: `fact` chỉ cho vế đầu, bé phải tự nối "cá là con vật, nên là thịt". Không cảnh săn mồi. Ảnh cò ngậm cá nhỏ: khớp vế cò. Bỏ chữ "both" · "đều" 25/11 theo tester lô 1 (Nên sửa 3): ô kế tiếp tên "Eat both" dùng "both" để dạy ăn tạp, hai câu liền nhau cùng khuôn "both … fish" dễ rối. Chữ in mười một từ.
 image.brief: [ảnh] Một con cò trắng đứng dưới ruộng nước, mỏ đang ngậm một con cá nhỏ, nhìn ngang, thấy cả con; không có máu, không có người, không có chữ. Từ khoá tìm ảnh (EN): egret catching fish rice paddy
 image.alt.en: An egret catching a fish
 image.alt.vi: Con cò bắt cá
@@ -195,6 +208,10 @@ label.vi: Ăn tạp
 color: cham
 sentence.en: Omnivores eat plants and meat.
 sentence.vi: Con vật ăn tạp ăn cả thực vật lẫn thịt.
+fact.en: Bears eat both berries and fish.
+fact.vi: Gấu ăn cả quả mọng lẫn cá.
+> [CẦN KIỂM] Gấu nâu ăn tạp: ăn cây cỏ, quả mọng, cá và thú nhỏ. Nguồn (đã mở 25/11): National Park Service, "Brown bears", https://www.nps.gov/subjects/bears/brown-bears.htm ("Brown bears are omnivorous, eating a mixed diet of plants, berries, fish, and small mammals.").
+> Con vật mới, ví dụ chung của thế giới (G2), không lộ đáp án câu q4 (gà). Không trùng câu ví dụ của từ `omnivore` ("People are omnivores."). Luật 7: ảnh đĩa cơm, rau, cá, không thấy gấu. "Quả mọng" nghe thử giọng VI.
 image.brief: [ảnh] Một đĩa cơm có đậu xanh (đậu que) và một miếng cá, chụp từ trên xuống; không có người, không có tay, không có nhãn hiệu, không có chữ. Designer 12/11: không có ảnh hợp lệ mâm cơm gia đình Việt Nam không người, nên dùng một đĩa cơm có rau và cá. Từ khoá tìm ảnh (EN): Vietnamese family meal rice fish morning glory
 image.alt.en: A meal of rice, greens and fish
 image.alt.vi: Mâm cơm có cơm, rau và cá
@@ -512,7 +529,7 @@ explanation_wrong.en: This is true. Fish is meat, too.
 explanation_wrong.vi: Câu này đúng. Cá cũng là thịt.
 feedback_false.en: Fish is meat, because fish are animals.
 feedback_false.vi: Cá cũng là thịt, vì cá là con vật.
-> DOK 2: suy ra một điều từ một điều đã biết. Bé hay nghĩ "thịt" chỉ là thịt lợn, thịt gà, nên có thể chạm lắc đầu. Ví dụ bốn của ô "Meat-eaters" đã nói ý này.
+> DOK 2: suy ra một điều từ một điều đã biết. Bé hay nghĩ "thịt" chỉ là thịt lợn, thịt gà, nên có thể chạm lắc đầu. Ví dụ bốn của ô "Meat-eaters" đã nói ý này (từ SK-070 lô 1 app không đọc ví dụ: câu thành suy luận thật, gợi ý "Is a fish an animal?" dẫn bé; giải thích dạy lại "fish is meat, too").
 > Hình là cò đang bay, không phải ảnh cò ngậm cá của ô Học (bằng chứng).
 
 ### q6

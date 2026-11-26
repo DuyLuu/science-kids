@@ -99,6 +99,7 @@ feedback_false.vi: Cành này từng mọc trên cây.
 ## Học
 
 > Bốn ô, mỗi ô một nơi sống của cây và điều nơi đó có (nhiều nước, ít nước, nước mặn, ít nắng). Từ gần nhà (ao) tới xa hơn.
+> SK-070 lô 1 (25/11, nháp AI): mỗi ô có thêm `fact` ("Bé có biết?"); ô có `fact` thì app không đọc `examples` nữa. Ý "nước biển lên rồi rút" (ví dụ một ô "In salty mud") mà câu w2 bài 4 *Những nơi sống trên Trái Đất* cần, nay ở `fact` ô đó. Ý "xương rồng giữ nước bên trong" (câu q2, giải thích) ở `fact` ô "On sand hills". Bảng hệ quả ở SK-070 mục "Content-editor lô 1".
 
 ### explore
 id: ece46bfd-8565-4607-8f4d-dbbf32e4be38
@@ -114,6 +115,10 @@ label.vi: Ở ao
 color: cham
 sentence.en: A lotus grows in a muddy pond.
 sentence.vi: Hoa sen mọc trong ao bùn.
+fact.en: A lotus flower opens in the morning sun.
+fact.vi: Hoa sen nở ra trong nắng buổi sáng.
+> [CẦN KIỂM] Hoa sen (Nelumbo nucifera) khép lại ban đêm, nở lại vào buổi sáng, trong khoảng ba ngày hoa còn tươi. Nguồn (đã mở 25/11): National Parks Board Singapore, Flora and Fauna Web, "Nelumbo nucifera", https://www.nparks.gov.sg/florafaunaweb/flora/8/4/8471 (hoa "last for about 3 days, closing at night and re-opening the following morning").
+> Không trùng `fact` thẻ hoa sen ("Water rolls off a lotus leaf in drops."). Ảnh bông sen nở trên mặt ao: khớp. Câu q1 (gợi ý "leaves that float") nhìn được trong ảnh, không cần ví dụ hai.
 image.brief: Dùng lại hình `w1_lotus` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): pink lotus flower pond
 image.alt.en: A lotus flower on a pond
 image.alt.vi: Bông hoa sen trên mặt ao
@@ -130,6 +135,10 @@ label.vi: Trên đồi cát
 color: vang_hoe
 sentence.en: A cactus grows in dry, sunny sand.
 sentence.vi: Xương rồng mọc trên cát khô, nhiều nắng.
+fact.en: A cactus keeps water inside, like a bottle.
+fact.vi: Xương rồng giữ nước bên trong, như một cái chai.
+> [CẦN KIỂM] Xương rồng trữ nước trong thân. Nguồn (đã mở 25/11): National Park Service, Organ Pipe Cactus, "Saguaro cactus", https://www.nps.gov/orpi/learn/nature/saguaro-cactus.htm ("The interior of the cactus is filled with a sponge-like tissue which is used to hold the water."); phụ: National Park Service, Saguaro, https://www.nps.gov/sagu/learn/nature/saguaro.htm ("the saguaro uses its stored water…"). Nguồn nói loài xương rồng ở Mỹ; câu nói chung cho xương rồng (người duyệt chuyên môn xem có cần "some" không).
+> `fact` mang ý của ví dụ một ("it keeps water inside"), thêm cách so với vật quen (cái chai): câu q2 ("A cactus needs lots of water.", giải thích "keeps water inside") và câu w1 bài sáu cần (ngoại lệ luật 4). Chữ in mười lăm từ.
 image.brief: [ảnh] Một bụi xương rồng có gai mọc trên cát vàng dưới nắng, ảnh ngang thấy cả bụi cây và nền cát; ưu tiên đồi cát Ninh Thuận hoặc Bình Thuận; không có người, không có chữ. Từ khoá tìm ảnh (EN): cactus on sand dunes Vietnam
 image.alt.en: A cactus on the sand
 image.alt.vi: Cây xương rồng trên cát
@@ -147,6 +156,10 @@ label.vi: Trong bùn nước mặn
 color: nau_dat
 sentence.en: Mangrove trees grow in salty mud.
 sentence.vi: Cây đước mọc trong bùn nước mặn.
+fact.en: The sea flows in and out every day.
+fact.vi: Mỗi ngày, nước biển tràn vào rồi lại rút ra.
+> [CẦN KIỂM] Rừng ngập mặn ngập theo thuỷ triều; triều lên xuống mỗi ngày. Nguồn (đã mở 25/11): NOAA Ocean Service, "What is a mangrove forest?", https://oceanservice.noaa.gov/facts/mangroves.html ("…the daily rise and fall of tides, which means that most mangroves get flooded at least twice per day."); NOAA Ocean Service, "What are tides?", https://oceanservice.noaa.gov/facts/tides.html ("…the ocean waters will regularly rise and fall along our shores.").
+> `fact` mang ý của ví dụ một ("the sea comes in and goes out"): câu w2 bài 4 *Những nơi sống trên Trái Đất* ("The sea comes into the mangrove forest.") và `fact` ô Fiddler crab bài đó ("At high tide, …") cần (ngoại lệ luật 4). Không nói "hai lần mỗi ngày": có nơi ở Việt Nam triều lên xuống một lần mỗi ngày. Luật 7: ảnh rừng đước lúc nước ròng, không thấy nước tràn vào.
 image.brief: Dùng lại hình `explore_mangrove` ở bài `sinh-vat-song-o-dau/noi-song-cua-con-vat`. Từ khoá tìm ảnh (EN): mangrove forest roots mud Vietnam
 image.alt.en: Mangrove trees in the mud
 image.alt.vi: Rừng cây đước trên bùn
@@ -164,6 +177,10 @@ label.vi: Chỗ râm mát
 color: gi_dong
 sentence.en: Ferns like shady, damp places.
 sentence.vi: Dương xỉ thích chỗ râm và ẩm.
+fact.en: Ferns are older than the dinosaurs.
+fact.vi: Dương xỉ còn có từ trước cả khủng long.
+> [CẦN KIỂM] Dương xỉ xuất hiện khoảng ba trăm năm mươi triệu năm trước, trước khủng long (khoảng hai trăm ba mươi triệu năm trước). Nguồn (đã mở 25/11): Geoscience Australia, "Ferns" (PDF), https://www.ga.gov.au/__data/assets/pdf_file/0006/189663/Algae-to-Zooxanthellae-Life-in-the-rock-record-Ferns_26.pdf ("Ferns first appeared in the fossil record during the early Carboniferous about 350 million years ago…"); University of Melbourne, "Tree ferns are older than dinosaurs", https://findanexpert.unimelb.edu.au/news/12942-tree-ferns-are-older-than-dinosaurs.-and-that's-not-even-the-most-interesting-thing-about-them ("…pre-dating dinosaurs."). Mốc năm chỉ ở dòng ghi chú này, không ở chữ bé nghe.
+> Ảnh rừng dương xỉ là ảnh của chủ đề *Khủng long* (`q2_ferns`), nên câu hợp ảnh. Câu không có con số.
 image.brief: Dùng lại hình `q2_ferns` ở bài `khung-long/trai-dat-rat-lau-ve-truoc`. Từ khoá tìm ảnh (EN): tree fern forest wide view Vietnam national park
 image.alt.en: A forest full of ferns
 image.alt.vi: Khu rừng nhiều dương xỉ

@@ -20,7 +20,7 @@ en: I can say what a savanna is like.
 vi: Em nói được đồng cỏ xavan như thế nào.
 > Trạng thái: **nháp do AI soạn (content-editor), chưa duyệt.** Ngày 16/11/2026. Ticket SK-048. Mọi dòng `id:` để trống; chạy `ids` sau `_topic.md` và bài 1 đến 5 (câu w1 trỏ bài 5).
 > Không có lesson Oak KS1 nào cho xavan (`_topic.md` mục Nguồn). Ý chính, loài, ảnh theo `docs/explorer-habitats-proposal.md` mục 4 bài 6 và mục 7: bỏ cặp ảnh mùa mưa, mùa khô và ảnh vũng nước; không câu hỏi nào dựa vào ảnh mùa.
-> Bài core: nơi nóng, khô theo mùa, đứng giữa rừng mưa (bài 3) và sa mạc (bài 7). Sửa `lions_live_in_jungle` ở ví dụ ba ô Học "Savanna", nhóm "Eats meat" ở phần Chơi, giải thích đúng câu q5 và câu q6 (gắn key).
+> Bài core: nơi nóng, khô theo mùa, đứng giữa rừng mưa (bài 3) và sa mạc (bài 7). Sửa `lions_live_in_jungle` ở `fact` ô Học "Savanna" (từ SK-070, 25/11; trước là ví dụ ba, nay app không đọc `examples`), nhóm "Eats meat" ở phần Chơi, giải thích đúng câu q5 và câu q6 (gắn key).
 
 ## Ý chính
 1.en: A savanna is hot, with tall grass.
@@ -82,14 +82,14 @@ explanation_wrong.en: This is false. A crocodile eats meat.
 explanation_wrong.vi: Câu này sai. Cá sấu ăn thịt.
 feedback_true.en: A crocodile catches fish in the river.
 feedback_true.vi: Cá sấu bắt cá dưới sông.
-> Câu mới, không chép câu cũ của bài đó. Ôn ba nhóm "ăn thực vật, ăn thịt" của *Gọi tên và nhóm động vật* bài sáu (ví dụ "a crocodile eats fish"), để bé vào phần Chơi hôm nay với ý "con vật ăn gì". Gợi ý trỏ tới cái hàm dài, khoẻ nhìn thấy trong ảnh (dấu hiệu con vật bắt mồi), không nói thẳng "ăn thịt".
+> Câu mới, không chép câu cũ của bài đó. Ôn ba nhóm "ăn thực vật, ăn thịt" của *Gọi tên và nhóm động vật* bài sáu (trước là ví dụ "a crocodile eats fish"; từ SK-070 lô 1, 25/11, là `fact` ô "Meat-eaters" "Crocodiles and egrets both like to eat fish."), để bé vào phần Chơi hôm nay với ý "con vật ăn gì". Gợi ý trỏ tới cái hàm dài, khoẻ nhìn thấy trong ảnh (dấu hiệu con vật bắt mồi), không nói thẳng "ăn thịt".
 > "Bắt", không "giết" (mục An toàn).
 > Sửa 16/11 theo ảnh mới (designer đổi ảnh cá sấu cả chủ đề sang `tray_croc` bài 1, cá sấu Xiêm non miệng khép, không thấy răng): `hint` cũ "Look at the crocodile's sharp teeth." · "Em nhìn hàm răng nhọn của cá sấu nhé." bảo bé nhìn thứ không có trong ảnh. Câu mới trỏ tới cái hàm dài vẫn thấy rõ; không lặp ý `feedback_true` (bắt cá dưới sông).
 
 ## Học
 
 > Bốn ô, từ cảnh tới con vật: nơi sống (cỏ cao, ít cây, nóng), mùa khô (một ô nói cả hai mùa bằng lời, chỉ có ảnh mùa khô), đàn thú đi xa tìm nước, hươu cao cổ (con vật ăn lá cây cao, chuẩn bị câu q4).
-> Ô "Savanna" mang ý sửa misconception: ví dụ ba "lions rest in the tall grass". Ảnh ô này không có sư tử (cảnh trống, là đáp án câu q5).
+> Ô "Savanna" mang ý sửa misconception: `fact` "Lions here sleep most of the day." (từ SK-070; trước là ví dụ ba "lions rest in the tall grass", nay app không đọc). Ảnh ô này không có sư tử (cảnh trống, là đáp án câu q5).
 > SK-070 (25/11, nháp AI): mỗi ô có thêm `fact` ("Bé có biết?"); ô có `fact` thì app không đọc `examples` nữa. Ý quiz cần đã chuyển sang `fact`: sư tử sống ở đồng cỏ (câu q6, giải thích câu q5) ở ô "Savanna"; mùa mưa (ý chính hai; bài 7 câu q4) ở ô "Herd"; hươu cao cổ cao hơn voi (câu q4) ở ô "Giraffe". Bảng hệ quả ở SK-070.
 > Không nói Việt Nam có xavan, không so mùa ở xavan với mùa ở miền Nam nước mình (`_topic.md` mục Đúng khoa học còn `[CẦN KIỂM]`; mùa ở Việt Nam dạy ở chủ đề Explorer số năm *Thời tiết và các mùa*, bài 4 của chủ đề đó có câu Khởi động ôn ô này bằng ý "mùa khô", không nói miền Nam giống xavan).
 
@@ -147,7 +147,7 @@ examples.2.vi: các vũng nước cạn dần
 examples.3.en: in the rainy season, grass turns green
 examples.3.vi: vào mùa mưa, cỏ lại xanh tươi
 > Hình gốc (câu q2, từ `dry_season`). Ảnh cũng phải thấy cỏ cao và ít cây, vì câu q2 ("A savanna has tall grass and few trees.") dùng ảnh này và gợi ý câu đó bảo bé nhìn cỏ và cây.
-> Mùa mưa chỉ nói bằng lời ở ví dụ ba, không có ảnh (luật `_topic.md`: không câu hỏi nào dựa vào ảnh mùa). Ví dụ hai nối sang ô "Herd" (vì sao đàn thú phải đi xa tìm nước). Không nói cháy cỏ (mục An toàn: không cháy rừng).
+> Mùa mưa chỉ nói bằng lời, không có ảnh (luật `_topic.md`: không câu hỏi nào dựa vào ảnh mùa). Trước SK-070 ý này ở ví dụ ba ô này; từ 25/11 app không đọc `examples`, mùa mưa bé nghe ở `fact` ô "Herd" ("They follow the rain to find green grass."). Câu chính ô "Herd" (đi xa tìm nước) thay cho ví dụ hai. Không nói cháy cỏ (mục An toàn: không cháy rừng).
 > [CẦN KIỂM] Mùa khô ở xavan: cỏ khô vàng, các vũng nước cạn dần; mùa mưa cỏ mọc xanh lại.
 
 #### group explore_herd
@@ -506,7 +506,7 @@ explanation_correct.vi: Đúng rồi! Sư tử nằm nghỉ trong đám cỏ cao
 explanation_wrong.en: The answer is the savanna. Tall grass grows there.
 explanation_wrong.vi: Đáp án là đồng cỏ xavan. Ở đó cỏ mọc cao.
 > DOK 2: áp ý chính một vào ba nơi, xét cùng lúc hai điều (nóng và cỏ cao). Rừng mưa cũng nóng nhưng đầy cây cao; băng biển không nóng, không cỏ. Ba cảnh khác nhau rõ bằng mắt; hai lựa chọn sai là ô Học của bài 1 và bài 3.
-> `alt` của đáp án không có chữ "grass", "hot". Giải thích đúng nhắc lại ví dụ ba ô "Savanna" ngay trước câu q6.
+> `alt` của đáp án không có chữ "grass", "hot". Giải thích đúng nhắc lại ý sư tử ở đồng cỏ ngay trước câu q6; ở Học ý này nằm ở `fact` ô "Savanna" ("Lions here sleep most of the day.", từ SK-070; trước là ví dụ ba, nay app không đọc).
 > `hint` giữ (tester n2, 16/11): ngựa vằn không có trên màn, bé vẫn phải nhớ nơi sống của ngựa vằn rồi so với ba cảnh; câu thay "Think about where tall grass grows best." lại nhắc chữ "grass" của câu hỏi.
 
 #### option q5_savanna

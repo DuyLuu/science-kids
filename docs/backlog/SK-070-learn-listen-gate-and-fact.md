@@ -1,6 +1,6 @@
 # SK-070 · Màn Học: nghe hết mới sang trang; thêm câu "Bé có biết?" cho Explorer
 
-Trạng thái: in_progress · **lô 0 done 25/11 (chờ Duy commit / Duy xem)**; lô 1–4 chưa làm, xem "Nghiệm thu PM lô 0" cuối ticket · Ngày: 2026-11-25 · Phụ trách: ios-dev (chặn nút →, hiện và đọc `fact`), dev (schema, `content-cli`), designer (mẫu màn), content-editor (viết `fact`); phiên chính đóng gói, chạy thử · Tester: tester
+Trạng thái: in_progress · **lô 0 done 25/11** (đã commit trong `935e278`; chờ Duy xem trên máy) · **lô 1 done 25/11 (chờ Duy commit / nghe clip VI)**; lô 2–4 chưa làm, kế tiếp lô 2, xem "Nghiệm thu PM lô 1" cuối ticket · Ngày: 2026-11-25 · Phụ trách: ios-dev (chặn nút →, hiện và đọc `fact`), dev (schema, `content-cli`), designer (mẫu màn), content-editor (viết `fact`); phiên chính đóng gói, chạy thử · Tester: tester
 Nguồn: Duy 25/11 (ảnh màn Học Explorer trên iPhone thật: *Bắc Cực* `content/explorer/noi-song-tren-trai-dat/01-bac-cuc.md`, trang 4/5 "Hải mã"); code `apps/ios/Packages/SKKit/Sources/LessonPlayer/Views/ExplorerLearnStep.swift`, `LessonSpeech.swift` (`explorerGroupUtterance`, `autoplayUtterance`), `AudioKit/SpeechPlayer.swift`; SK-043 (Học sách tranh), SK-042 (chế độ "Cả hai" 13/11), SK-016 (không tự đọc khi bật VoiceOver); technical-plan.md B4.1, B4.2; `content/rules.json` (`explorer.authoring.max_words_en` = 8); `content/TEMPLATE.md` (block `explore_groups`); canvas `design/play-ui/options/lesson-less-text/Explorer-A.html`, `Discoverer-A2.html`
 
 Duy nói nguyên văn (25/11): "phần learning này không cho next, phải cho nghe hết ở mỗi slide mới được bấm next. content phần này thêm hook hay là fact gì đó phù hợp lứa tuổi."
@@ -125,10 +125,10 @@ Bé ở màn Học nghe trọn lời của mỗi trang rồi mới sang trang sa
 - [x] Chế độ "Cả hai": nút mở sau khi phần EN phát xong, không chờ VI. Chế độ "Tiếng Việt": mở sau khi phần VI phát xong. *(Cả hai trên iPhone 16; Tiếng Việt bằng unit `vietnameseWaitsForVietnamese`)*
 - [ ] Bật VoiceOver (máy thật, hoặc launch argument ép VoiceOver ở bản Debug): mở trang, nút → bấm được ngay. *(unit `voiceOverOpensAtOnce` đúng; chưa thử trên máy, chưa có launch argument ép VoiceOver: Duy kiểm máy thật)*
 - [x] Gói có clip của trang bị xoá hoặc hỏng (fixture test): nút mở khi lượt phát kết thúc, không kẹt. Mốc an toàn có unit test: lượt phát treo thì nút mở sau đúng mốc đã ghi, không quá 25 s.
-- [ ] Đang đọc thì đưa app xuống nền rồi mở lại: nút → bấm được. *(code và unit `stoppedFromOutsideOpens` đúng; chưa thử trên máy, chuyển lượt chạy thử lô 1)*
+- [x] Đang đọc thì đưa app xuống nền rồi mở lại: nút → bấm được. *(code và unit `stoppedFromOutsideOpens` đúng; lượt chạy thử lô 1 trên iPhone 16 đạt, ảnh `03-after-background.png`; PM 25/11)*
 - [x] Discoverer (ví dụ #10 bài 6): trang nhóm bị chặn theo cùng luật. Trang "Từ mới" không chặn. Nút sang Chơi ở trang "Từ mới" theo luật cũ. *(UI test Discoverer `testLearnWaitsForTheVoice`; unit `wordsPageIsNotHeld`)*
 - [x] Bài không có `word_list` (fixture): nút sang Chơi ở trang nhóm cuối bị chặn tới khi nghe xong. *(unit `lastGroupPageWithoutWordsIsHeld`)*
-- [ ] Giảm chuyển động bật: chạm nút đang khoá không lắc, không có chuyển động. *(code `HeldShake(reduced:)` đúng; chưa thử trên máy, chuyển lượt chạy thử lô 1)*
+- [ ] Giảm chuyển động bật: chạm nút đang khoá không lắc, không có chuyển động. *(code `HeldShake(reduced:)` đúng; lượt chạy thử lô 1 chưa kiểm vì ảnh tĩnh không thấy lắc. PM 25/11: chuyển Duy kiểm trên máy thật, cùng lượt bật Giảm chuyển động của SK-072)*
 - [x] Unit test máy trạng thái chặn phủ mọi trường hợp ở A2, A3, A4, A7, xanh.
 - [x] UI test có `-SKLearnGateOff YES` ở mọi test chạy qua Học không kiểm chặn. Một UI test mới chạy không có cờ, kiểm khoá rồi mở. Cả hai xanh trên iPhone 16, chạy một lần có hẹn giờ.
 
@@ -139,7 +139,7 @@ Bé ở màn Học nghe trọn lời của mỗi trang rồi mới sang trang sa
 - [x] Gói cũ (không `fact`) và bài không `fact` vẫn `validate`, `build`, chạy trên app mới như trước (unit test decode fixture không có `fact`).
 
 **App đọc `fact` (ios-dev)**
-- [ ] Trang *Hải mã* (*Bắc Cực* trang 4) hiện câu "Bé có biết?" đúng mẫu designer, vừa màn iPhone 16 ở chế độ "Cả hai" và "Tiếng Việt" mà ảnh không dưới `pagePictureMin`. iPad đúng bố cục. *(iPhone 16 Cả hai với gói thật đạt; Tiếng Việt và xxxLarge mới thấy với fixture; iPad chưa chạy)*
+- [ ] Trang *Hải mã* (*Bắc Cực* trang 4) hiện câu "Bé có biết?" đúng mẫu designer, vừa màn iPhone 16 ở chế độ "Cả hai" và "Tiếng Việt" mà ảnh không dưới `pagePictureMin`. iPad đúng bố cục. *(iPhone 16 Cả hai với gói thật đạt; Tiếng Việt với gói thật đạt ở #1 bài 1 trang Con vật, cùng view, tranh lớn, lượt chạy thử lô 1; trang Hải mã ở Tiếng Việt và xxxLarge mới thấy với fixture; iPad chưa chạy: Duy)*
 - [x] Nhóm có `fact`: giọng đọc tên, câu chính, `fact`; không đọc `examples`. Nhóm không có `fact` (ví dụ Explorer #1) đọc như cũ. Kiểm bằng unit test trên `explorerGroupUtterance`.
 
 **Nội dung lô 0 (content-editor)**
@@ -155,11 +155,11 @@ Bé ở màn Học nghe trọn lời của mỗi trang rồi mới sang trang sa
 
 **Chạy thử (phiên chính)**
 - [x] Unit xanh trên iPhone 16, chạy một lần có hẹn giờ. UI test liên quan chạy riêng một lần có hẹn giờ. Ghi số test.
-- [ ] Chạy thử một lần trên iPhone 16: *Bắc Cực* từ Học tới Chơi ở chế độ "Cả hai", rồi đổi sang "Tiếng Việt" trong Cài đặt và mở lại trang 4. Kiểm từng tiêu chí chặn ở trên. Nghe `fact` trang *Hải mã*. Mở một bài Discoverer kiểm chặn. Ảnh chụp ghi vào ticket. *(phần Cả hai, chặn, mẩu `fact` đạt; thiếu Tiếng Việt, Discoverer, ảnh chụp: chuyển lượt chạy thử lô 1. Nghe tiếng: Duy)*
-- [ ] Bản Release lô 0 đã cài lên iPhone của Duy. *(chờ `final070c` và máy của Duy)*
+- [x] Chạy thử một lần trên iPhone 16: *Bắc Cực* từ Học tới Chơi ở chế độ "Cả hai", rồi đổi sang "Tiếng Việt" trong Cài đặt và mở lại trang 4. Kiểm từng tiêu chí chặn ở trên. Nghe `fact` trang *Hải mã*. Mở một bài Discoverer kiểm chặn. Ảnh chụp ghi vào ticket. *(lô 0: Cả hai, chặn, mẩu `fact`. Lô 1: Tiếng Việt ở #1 bài 1 thay trang Hải mã (cùng view, gói thật), Discoverer `khung-long/02`, xuống nền, 4 ảnh ở scratchpad `sk070-l1-shots/`. Nghe tiếng thật: Duy. PM 25/11)*
+- [ ] Bản Release lô 0 đã cài lên iPhone của Duy. *(bản Release có lô 0 + lô 1 đã build OK sau lượt sửa tester lô 1; chờ máy của Duy)*
 
 **Các lô 1–4**
-- [ ] Mỗi lô: mọi nhóm có `fact` và `[CẦN KIỂM]`; `validate` 0 lỗi; bảng hệ quả; tester 0 lỗi chặn; gói `check-pack` OK; mở một bài của lô trên iPhone 16. Ghi từng lô vào ticket.
+- [ ] Mỗi lô: mọi nhóm có `fact` và `[CẦN KIỂM]`; `validate` 0 lỗi; bảng hệ quả; tester 0 lỗi chặn; gói `check-pack` OK; mở một bài của lô trên iPhone 16. Ghi từng lô vào ticket. *(lô 1 đạt, PM 25/11, "Nghiệm thu PM lô 1"; lô 2–4 chưa làm)*
 
 **PM**
 - [x] Cập nhật `technical-plan.md` B4.2 (bảng block dòng `explore_groups`, hình dạng `data` thêm `"fact"`) và B4.1 (luật tự đọc ở Học: nghe xong mới sang trang, các lối thoát). Ghi ngày. *(PM 25/11)*
@@ -202,6 +202,13 @@ Bé ở màn Học nghe trọn lời của mỗi trang rồi mới sang trang sa
 19. **"Nên sửa" còn lại của tester vòng 2 (mục 2–6): làm ở lượt sửa đầu lô 1, không đóng gói lại lô 0 vì chúng.** Lý do: không mục nào sai khoa học, chặn bé hay đổi chữ ở màn Học lô 0. Hai mục đổi chữ đọc (mục 2, 3) sinh clip khi phiên chính đóng gói lô 1 (gói #4 đóng lại cùng lượt). Cách làm từng mục ở "Nghiệm thu PM lô 0".
 20. **Lô 1 làm #2 trước, #1 sau**, vì SK-071 bước 1 sửa khay Chơi của 8 bài #1. Hai phiên không sửa cùng file một lúc. Bảng hệ quả lô 1 không dựa vào món bẫy của khay Chơi (SK-071 bỏ bẫy ở mọi bài Explorer).
 
+*Thêm khi nghiệm thu lô 1 (PM 25/11, chế độ auto; chi tiết ở "Nghiệm thu PM lô 1"):*
+
+21. **Giữ hai `fact` "nhạt" của lô 1** (#1 bài 6 ô Plant-eaters "Rabbits and elephants eat only plants, too.", #1 bài 3 ô Reptiles "Crocodiles are reptiles with big, tough scales."). Lý do: cả hai mang ý quiz và Khởi động cần (bảng hệ quả), đúng khoa học, đã có nguồn mở được; đổi thì tốn nguồn mới, TTS và một vòng tester mà bé không được thêm gì chắc chắn. Xem lại khi Duy góp ý lô 0–1. Từ lô 2: `fact` phải mang ý cần thì thêm một chi tiết bất ngờ, không nhắc lại câu chính.
+22. **Khuôn "look, but never touch" dừng ở hai lần**: ô ếch độc (#4 bài 3) và ô nhện (#1 bài 7), hai chủ đề cách xa nhau. Giữ cả hai, vì lời dặn an toàn lặp lại là có ích. Lô 2–4 không dùng khuôn này nữa; lời dặn an toàn mới nói bằng lý do, như ô sứa và ô rết.
+23. **Chữ khung app (nhãn "Did you know?", câu dẫn) theo ngôn ngữ máy, không theo chế độ học: không mở ticket, ghi câu hỏi cho Duy** (câu hỏi 7). Đây là quy ước của cả app từ SK-005, không phải lỗi của SK-070. Đổi nó là quyết định về mô hình ngôn ngữ của sản phẩm.
+24. **Dọn sót nhỏ của lô 0–1 làm ở lượt sửa đầu lô 2**, không đóng gói lại riêng: dòng `>` cũ ở `noi-song-tren-trai-dat/02-nam-cuc.md:109` (vẫn ghi q4 cần ý hải cẩu bơi dưới băng); hình câu hỏi q4 bài Nam Cực có `alt` "A bamboo fence in a garden" (tester lô 1, góp ý). Hình đó app Explorer ẩn nhưng VoiceOver vẫn đọc `alt`, nên phải sửa trong SK-070, không cần ticket riêng.
+
 **Câu hỏi còn mở cho Duy** (không chặn; PM đã chốt tạm như trên)
 1. Discoverer có thêm "Bé có biết?" không? PM đề xuất: chưa, xem phản hồi lô 0 Explorer trước.
 2. Có cần công tắc trong Góc phụ huynh để tắt chặn (ví dụ khi bé học lại bài cũ) không? PM đề xuất: chưa. Chặn chỉ áp trong một lượt chơi bài, đã có mốc an toàn.
@@ -209,6 +216,8 @@ Bé ở màn Học nghe trọn lời của mỗi trang rồi mới sang trang sa
 4. Chốt thiết kế khung "Bé có biết?" và nút khoá trên canvas. PM chọn tạm theo designer (P2, Quyết định 15); publish canvas khi Duy chốt.
 5. Clip VI của `fact` vào danh sách "Nghe clip VI" (`docs/tasks.md` mục 5). `[CẦN KIỂM]` của `fact` chờ người chuyên môn như các dòng khác.
 6. *(25/11, nghiệm thu lô 0)* Xem lô 0 trên iPhone của Duy (bản Release). Bạn đồng hành lên header (designer đề xuất). Nghe 15 clip VI. Commit. Chi tiết và đề xuất của PM ở "Nghiệm thu PM lô 0" mục 5.
+7. *(25/11, nghiệm thu lô 1)* Ở chế độ chỉ Tiếng Việt, chữ khung app ("Did you know?", "True? Tap the nod…") vẫn hiện theo ngôn ngữ máy. Lựa chọn và đề xuất PM ở "Nghiệm thu PM lô 1" mục 4.
+8. *(25/11, nghiệm thu lô 1)* Nghe clip VI lô 1 (chữ "voọc" có ở 14 clip). Commit lô 1. Chi tiết ở "Nghiệm thu PM lô 1" mục 6.
 
 **Ghi chú PM 25/11:** `technical-plan.md` B4.1 đoạn "Giọng đọc là lựa chọn của hồ sơ" còn ghi `both` = "EN đọc trước, VI đọc nối theo", lệch với SK-042 (Duy 13/11: "Cả hai" chỉ tự đọc EN, VI ở nút nhỏ). PM đã sửa câu đó cùng ngày, ghi nguồn SK-042.
 
@@ -1142,3 +1151,590 @@ Không chọn "làm ngay, đóng gói lại lô 0": không mục nào sai khoa h
 3. **Bạn đồng hành lên header** (designer đề xuất: mascot 56 bên phải header, bong bóng rộng hơn, đổi bố cục mọi trang Học Explorer). **PM đề xuất: chưa làm.** Trang đã vừa màn mà không cần đổi. Anh xem lô 0 trên máy rồi quyết; nếu làm thì mở ticket riêng.
 4. **Discoverer có thêm "Bé có biết?" không.** **PM đề xuất: chưa.** Xem phản hồi lô 0 Explorer trước. Discoverer đang khoá nút → mà không làm trang dài thêm; thêm `fact` thì phải soạn và kiểm nguồn cho mọi nhóm Học của 67 bài.
 5. **Commit.** **PM đề xuất:** khi `final070c` báo `check-pack` OK, commit SK-070 lô 0 thành một commit: code `apps/ios`, `packages/content-schema`, `tools/content-cli`, nội dung `content/explorer/noi-song-tren-trai-dat/`, `content/TEMPLATE.md`, canvas, tài liệu. Tách riêng commit SK-068 (cũng đang chờ). Canvas chưa publish tới khi anh chốt P2.
+
+## Content-editor lô 1 (25/11)
+
+Trạng thái: **nháp do AI soạn (content-editor), chưa duyệt.** Chế độ auto, làm theo "Brief cho content-editor (lô 1)" và "Bài học từ lô 0" ở mục 4, cộng bảng 2 (5 mục sửa ở #4). Chưa chạy `validate` (phiên này không chạy lệnh; số từ đếm tay theo cách đếm của `sentence`). **Chưa mở link nào:** mọi dòng `[CẦN KIỂM]` của `fact` lô 1 ghi "Nguồn đề xuất (chưa mở)"; danh sách link ở `docs/backlog/SK-070-lo1-nguon.md` cho agent có web. Không sửa khối `### tray` hay `#### group/item` của khay Chơi (SK-072). Không commit.
+
+**Thứ tự đã làm:** lượt sửa đầu ở #4 → #2 (7 bài) → #1 (8 bài; không có phiên SK-071 nào đang chạy, đã ghi một dòng vào SK-071 mục Phụ thuộc).
+
+**File đã sửa** (chỉ `content/`, cộng hai file `docs/backlog/` phiên chính giao):
+- `content/explorer/sinh-vat-song-o-dau/01`…`07` (`fact`, dòng `>`), `_topic.md` (note `habitat_is_a_home`, mục An toàn trinh nữ).
+- `content/explorer/goi-ten-va-nhom-dong-vat/01`…`08` (`fact`, dòng `>`; bài 07 thêm gợi ý câu q2), `_topic.md` (note hai misconception).
+- `content/explorer/noi-song-tren-trai-dat/01`, `02`, `03`, `04`, `06`, `07`, `_topic.md` (5 mục bảng 2; dòng `>` của 4 câu Khởi động).
+- Dòng `>` trỏ sang ví dụ của #1, #2 ở chủ đề sau: `cay-quanh-em/01`, `cay-quanh-em/03`, `lon-len/04`.
+- `docs/backlog/SK-070-lo1-nguon.md` (mới), `docs/backlog/SK-071-…md` (một dòng ở Phụ thuộc).
+
+### 1. Lượt sửa đầu ở #4 (bảng 2, mục 2–6)
+
+| Mục | Đã làm | Clip mới |
+| --- | --- | --- |
+| 2 · vượn | `03-rung-mua-nhiet-doi.md`, từ `gibbon`: câu ví dụ "A gibbon calls loudly in the morning." → "A gibbon has very long arms." · "Con vượn có đôi tay rất dài." Câu nói điều thấy trong ảnh `tray_gibbon`, không nói vượn sống trên cây cao (câu q4 vẫn phải suy). `[CẦN KIỂM]` trỏ trang Primate Info Net (chưa mở). | EN, VI |
+| 3 · câu q4 bài 2 | `02-nam-cuc.md` q4: "Which one swims under the ice to eat?" → "Which body is best for swimming?" · "Con nào có thân hình hợp nhất để bơi?" (DOK 2, so thân hình trong ảnh; giữ ba lựa chọn có hình và gợi ý). Đổi giải thích ("A seal swims with its flippers." / "The answer is the seal. It has flippers.") và phản hồi hai lựa chọn sai ("A reindeer walks on cold, snowy land." → "Long legs help a reindeer walk on snow."; "A snowy owl flies over the snow." → "A snowy owl uses its wings to fly."). Giữ `fact` ô Seal. Sửa dòng q4 ở Khung Quiz `_topic.md`. | 10 clip (prompt, 2 giải thích, 2 phản hồi; EN, VI) |
+| 4 · nguồn Arctic fox | `01-bac-cuc.md`: dòng nguồn ghi "Ý tai nhỏ giữ ấm: khớp" (trích Columbus Zoo), "Nguồn đỡ một phần" chỉ cho ý bàn chân. | không |
+| 5 · ghi chú `>` cũ | Đủ 8 chỗ tester liệt kê (`01:23`, `02:24`, `04:24`, `06:23`, `07:23`, `06:150`, `06:516`, `07:571`), cộng thêm chỗ cùng lỗi khi grep "ví dụ": `01:104`, `02:106–107`, `03:109`, `_topic.md` (note ba misconception, dòng voọc bài 3, dòng rùa biển bài 5). Dòng `>` mô tả dữ liệu `examples` (không nói bé nghe) giữ nguyên. | không |
+| 6 · luật 7 | Thêm dòng `>` dưới ô `explore_vietnam` bài 3 (ảnh không có vượn) và `explore_crab` bài 4 (ảnh không thấy nước triều). | không |
+
+### 2. Sáu mươi câu `fact`
+
+Số từ đếm như câu chính. "Chữ in" = câu chính + `fact` (tối đa mười lăm). Cột "Từ ví dụ": `fact` mang ý của `examples` (ngoại lệ một của luật 4) hay ý chính (ngoại lệ hai), lý do ghi trong dòng `>` dưới ô. Nguồn: xem `SK-070-lo1-nguon.md`. Không câu nào có con số trừ "three hearts" (ba) và "two claws" (hai; từ 25/11 câu cua đổi thành "eight legs", tám, xem "Chốt nguồn 25/11"). Không câu nào trùng `fact` thẻ thưởng, câu ví dụ từ vựng hay câu chính (đã soát tay).
+
+*Sinh vật sống ở đâu?*
+
+| Bài · ô | `fact.en` (từ) | `fact.vi` | Chữ in | Từ ví dụ |
+| --- | --- | --- | --- | --- |
+| 1 · People | You breathe air, even when you sleep. (7) | Em hít thở không khí, cả khi em đang ngủ. | 14 | ví dụ 2, ý chính 2 |
+| 1 · Animals | Chicks walk and peck on their first day. (8) | Ngay ngày đầu tiên, gà con đã biết đi và biết mổ. | 15 | |
+| 1 · Plants | A thirsty plant droops until it gets water. (8) | Cây khát nước sẽ rũ xuống, cho tới khi được tưới. | 14 | ví dụ 1 |
+| 1 · Non-living things | A ball bounces, but it never eats. (7) | Quả bóng nảy được, nhưng không bao giờ biết ăn. | 15 | |
+| 2 · Animals move | Egrets can walk in water and fly. (7) | Cò vừa biết lội nước, vừa biết bay. | 14 | ý chính 1 |
+| 2 · Plants move slowly | Vine tips circle slowly to find sticks. (7) | Ngọn dây leo xoay vòng thật chậm, tìm thanh tre để bám. | 13 | |
+| 2 · Sensitive plant | Its stem hides tiny, sharp thorns. (6) | Thân cây trinh nữ giấu những chiếc gai nhỏ và nhọn. | 12 | ví dụ 3 (lời dặn an toàn) |
+| 2 · Not alive | Rivers move too, but are not alive. (7) | Dòng sông cũng chuyển động, nhưng sông không phải vật sống. | 15 | |
+| 3 · Alive | Leaves turn to face the light. (6) | Lá cây xoay mình về phía ánh sáng. | 15 | |
+| 3 · Dead | Worms pull dry leaves underground. (5) | Giun đất kéo lá khô xuống dưới đất. | 14 | |
+| 3 · Never alive | Stones get smooth as water rolls them. (7) | Hòn đá nhẵn dần khi nước cuốn nó lăn đi lăn lại. | 15 | |
+| 4 · Pond | Pond plants give frogs a place to hide. (8) | Cây cỏ dưới ao cho ếch chỗ để trốn. | 15 | ví dụ 2 |
+| 4 · Forest | Doucs climb tall trees to eat leaves. (7) | Voọc leo lên cây cao để ăn lá. | 14 | ví dụ 1, 2 |
+| 4 · Sea | Sea turtles swim up to breathe air. (7) | Rùa biển bơi lên mặt nước để hít thở không khí. | 15 | |
+| 4 · Mangrove | Mudskippers can climb up mangrove roots. (6) | Cá thòi lòi leo được lên rễ cây đước. | 12 | |
+| 5 · In a pond | A lotus flower opens in the morning sun. (8) | Hoa sen nở ra trong nắng buổi sáng. | 15 | |
+| 5 · On sand hills | A cactus keeps water inside, like a bottle. (8) | Xương rồng giữ nước bên trong, như một cái chai. | 15 | ví dụ 1 |
+| 5 · In salty mud | The sea flows in and out every day. (8) | Mỗi ngày, nước biển tràn vào rồi lại rút ra. | 14 | ví dụ 1 |
+| 5 · In the shade | Ferns are older than the dinosaurs. (6) | Dương xỉ còn có từ trước cả khủng long. | 11 | |
+| 6 · Under a stone | Earthworms have no eyes, but they feel light. (8) | Giun đất không có mắt, nhưng vẫn cảm nhận được ánh sáng. | 15 | |
+| 6 · In dry leaves | Millipedes curl up tight to stay safe. (7) | Cuốn chiếu cuộn tròn mình thật chặt để tự bảo vệ. | 14 | |
+| 6 · On a tree trunk | Ants follow a smell trail to find food. (8) | Kiến đi theo vệt mùi để tìm thức ăn. | 15 | |
+| 6 · On an old wall | Spiders and geckos hide in wall cracks. (7) | Nhện và thạch sùng trốn trong các khe tường. | 15 | ví dụ 2, 3 |
+| 7 · Rubbish | A plastic bag lasts many, many years. (7) | Một chiếc túi ni lông tồn tại được rất, rất nhiều năm. | 14 | |
+| 7 · Look gently | Worms breathe through their damp skin. (6) | Giun thở qua lớp da ẩm của mình. | 14 | ví dụ 3 (nói bằng lý do) |
+| 7 · Wild corner | Some little bees make nests in bamboo tubes. (8) | Có loài ong nhỏ làm tổ trong ống tre. | 15 | ví dụ 3 |
+| 7 · Flowers and water | Butterflies taste with their feet! (5) | Bướm nếm vị bằng chân đấy! | 11 | |
+
+*Gọi tên và nhóm động vật*
+
+| Bài · ô | `fact.en` (từ) | `fact.vi` | Chữ in | Từ ví dụ |
+| --- | --- | --- | --- | --- |
+| 1 · Animals | A hen clucks to call chicks to food. (8) | Gà mẹ kêu cục cục để gọi gà con tới ăn. | 13 | |
+| 1 · Pets | We feed pet fish and birds, too. (7) | Mình cũng cho cá cảnh và chim cảnh ăn nữa. | 14 | ví dụ 2, 3, 4 |
+| 1 · Farm animals | Buffaloes love to cool off in mud. (7) | Trâu rất thích đầm mình trong bùn cho mát. | 15 | |
+| 1 · Wild animals | A douc finds all its food by itself. (8) | Voọc tự tìm lấy mọi thức ăn của mình. | 15 | ví dụ 3, ý chính 2 |
+| 2 · Hair or fur | Whiskers help a rabbit feel in the dark. (8) | Bộ ria giúp thỏ dò đường trong bóng tối. | 13 | |
+| 2 · Milk | Most mammals have babies, not eggs. (6) | Phần lớn động vật có vú đẻ con, không đẻ trứng. | 13 | ví dụ 3 |
+| 2 · Big and small | Baby dolphins drink milk under the water. (7) | Cá heo con bú sữa mẹ ngay dưới nước. | 13 | ví dụ 4 |
+| 2 · People | Tiny hairs cover almost all of your body. (8) | Những sợi lông tơ nhỏ phủ gần khắp người em. | 12 | |
+| 3 · Birds | Ducks spread oil on feathers to stay dry. (8) | Vịt chải dầu lên lông để giữ mình khô ráo. | 15 | |
+| 3 · Some birds cannot fly | Its wings work like paddles in water. (7) | Đôi cánh của chim cánh cụt như mái chèo khi ở dưới nước. | 14 | ví dụ 2 |
+| 3 · Reptiles | Crocodiles are reptiles with big, tough scales. (7) | Cá sấu là bò sát, có lớp vảy to và cứng. | 13 | ví dụ 4 |
+| 3 · Eggs | Chicks peck their way out of eggs. (7) | Gà con tự mổ vỏ trứng để chui ra. | 14 | ví dụ 3 |
+| 4 · Fish | Most fish sleep with their eyes open. (7) | Phần lớn loài cá ngủ mà mắt vẫn mở. | 14 | |
+| 4 · Gills | Water goes in its mouth, out its gills. (8) | Nước đi vào miệng cá, rồi ra qua mang. | 14 | |
+| 4 · Amphibians | Frogs lay soft, jelly-like eggs in water. (7) | Ếch đẻ những quả trứng mềm, trông như thạch, ở dưới nước. | 14 | ví dụ 4 |
+| 4 · Baby frogs | Tadpoles grow legs, then lose their tails. (7) | Nòng nọc mọc chân, rồi mất cái đuôi. | 13 | |
+| 5 · Legs | Snakes slide along with no legs at all. (8) | Rắn trườn đi mà không có cái chân nào. | 15 | ví dụ 3 |
+| 5 · Wings | A bat flies with its hands! (6) | Dơi bay bằng đôi bàn tay của nó! | 12 | |
+| 5 · Fins and tail | Dolphins have fins, too, but they are mammals. (8) | Cá heo cũng có vây, nhưng cá heo là động vật có vú. | 15 | ví dụ 3 |
+| 5 · Special parts | An elephant's trunk smells and grabs food. (7) | Vòi voi vừa để ngửi, vừa để lấy thức ăn. | 15 | ví dụ 1 |
+| 6 · Different food | Hens even swallow tiny stones to grind food. (8) | Gà còn nuốt cả sỏi nhỏ để nghiền thức ăn. | 12 | |
+| 6 · Plant-eaters | Rabbits and elephants eat only plants, too. (7) | Thỏ và voi cũng chỉ ăn thực vật. | 11 | ví dụ 2, 3 |
+| 6 · Meat-eaters | Crocodiles and egrets both like to eat fish. (8) | Cá sấu và cò đều thích ăn cá. | 12 | ví dụ 1, 2 |
+| 6 · Eat both | Bears eat both berries and fish. (6) | Gấu ăn cả quả mọng lẫn cá. | 10 | |
+| 7 · Backbone | A snake's backbone has so many bones! (7) | Xương sống của rắn có rất, rất nhiều đốt xương! | 13 | |
+| 7 · Insects | Grasshoppers hear with ears on their tummies. (7) | Châu chấu nghe bằng đôi tai nằm ở bụng. | 14 | |
+| 7 · Spiders | Its silk web says: look, but never touch. (8) | Mạng tơ của nhện như muốn nói: chỉ nhìn thôi, đừng chạm vào. | 13 | ví dụ 4 (lời dặn an toàn) |
+| 7 · Crabs and shrimps | A crab's two claws are legs, too! (7) | Hai cái càng của cua cũng là chân đấy! | 14 | ví dụ 3 |
+| 7 · Lots of legs | Centipedes can bite, so never touch one. (7) | Rết có thể cắn, nên em đừng bao giờ chạm vào rết. | 14 | ví dụ 3 (lời dặn an toàn) |
+| 8 · Soft bodies | An octopus has three hearts. (5) | Bạch tuộc có ba quả tim. | 11 | |
+| 8 · Spiny skin | Like starfish, sea urchins walk on tiny feet. (8) | Giống sao biển, nhím biển đi bằng những bàn chân nhỏ xíu. | 15 | ví dụ 2 |
+| 8 · Full of holes | Sponges have no mouth, eyes or brain. (7) | Bọt biển không có miệng, không có mắt, cũng không có não. | 15 | |
+| 8 · Jellyfish | On the beach, look but never touch. (7) | Thấy sứa trên bãi biển, em chỉ nhìn, đừng bao giờ chạm vào. | 15 | ví dụ 3 (lời dặn an toàn) |
+
+**Thời lượng (ước lượng, chưa có clip; EN 0,4 s/từ, VI 0,27 s/âm tiết, cộng 0,4 s mỗi đoạn):** mọi trang dưới mười giây. Dài nhất EN khoảng 8,4 s (#1 bài 3 "Some birds cannot fly": 4 + 7 + 7 từ); VI khoảng 9,0 s (#2 bài 1 "Non-living things" và #2 bài 2 "Not alive", khoảng hai mươi chín âm tiết). Phiên chính đo số thật sau `tts`.
+
+### 3. Bảng hệ quả B4 (lô 1)
+
+Ý bé cần mà trước chỉ ở `examples`, và chỗ mới. Không dựa vào món bẫy hay lời nhắn khay Chơi (SK-071 sẽ đổi khay). Ý chỉ là giải thích, phản hồi (bé nghe sau khi chọn) không ghi.
+
+| Bài | Ô (ví dụ) | Ý | Câu cần | Cách xử lý |
+| --- | --- | --- | --- | --- |
+| #2 · 1 | People (2) | vật sống cần không khí | ý chính 2 | `fact` People |
+| #2 · 1 | Plants (1) | cây cần nước | q3, gợi ý q6; #2/2 w1; #2/3 w2; *Cây quanh em* 2 w1 | `fact` Plants |
+| #2 · 1 | Plants (3) | cây lúa lớn cao | *Cây quanh em* 1 w1 (gợi ý lúa) | Không chuyển: câu chính "They grow."; lúa ngoài đồng là cảnh bé quen. Sửa dòng `>` ở bài đó |
+| #2 · 2 | Animals move (1–4) | đi, bơi, bay, nhảy | ý chính 1 (Chơi SK-072 đã bỏ "đủ nhóm") | `fact` (cò lội nước và bay); q1 bé nhìn vây trên ảnh |
+| #2 · 2 | Slow plants (1) | dây leo leo thanh tre | q3; #2/3 w1 | `fact` (ngọn dây xoay tìm thanh tre) + ảnh tua cuốn |
+| #2 · 2 | Sensitive (3) | thân có gai (an toàn) | `_topic.md` An toàn | `fact` |
+| #2 · 2 | Not alive (1) | bóng bay bay lên mà không sống | #2/4 w2 | Không chuyển: ý chính 3 qua câu chính (ô tô) và `fact` (dòng sông); bóng bay có ở q6 bài này (lựa chọn sai, có phản hồi) |
+| #2 · 3 | Dead (2) | cành khô đã chết | q5 (DOK 2); #2/5 w2 | Không chuyển (brief: `fact` không nói cái chết). q5 suy từ câu chính ô Dead và gợi ý "grew once, but not now"; giải thích q5 dạy lại; #2/5 w2 có gợi ý "Where did the stick grow?" |
+| #2 · 3 | Never (3) | chai nhựa chưa từng sống | q3 (DOK 1); #2/7 w2 | Không chuyển: q3 loại trừ (ốc sên sống, lá khô từng sống) + câu chính hòn đá + quả bóng bài 1 |
+| #2 · 4 | Pond (1–3) | ao cho nước, chỗ trốn, thức ăn | ý chính 2; q6 `habitat_is_a_home` (DOK 2) | `fact` Pond (chỗ trốn). Không nói thức ăn ở ao, để q6 phải suy từ `fact` Forest |
+| #2 · 4 | Forest (1, 2) | cây cao để leo; lá để ăn | ý chính 2; #2/5 w1; #4/3 w2 | `fact` Forest |
+| #2 · 4 | Sea (1) | nước mặn | không câu nào cần (q3 dựa vào câu chính) | Không chuyển |
+| #2 · 5 | In a pond (2) | lá nổi | gợi ý q1 | Ảnh thấy lá sen trên mặt nước |
+| #2 · 5 | On sand hills (1) | xương rồng giữ nước | q2; #2/6 w1 | `fact` (như cái chai) |
+| #2 · 5 | In salty mud (1) | nước biển lên rồi rút | #4/4 w2; `fact` Fiddler crab #4/4 | `fact` |
+| #2 · 6 | On an old wall (2, 3) | nhện, thạch sùng ở khe tường | q2 (DOK 1) | `fact` |
+| #2 · 6 | Under a stone (1) | dưới đá tối, ẩm | #2/7 w1 | Câu ví dụ từ `earthworm` ("damp, dark soil") trên trang "Từ mới"; gợi ý w1 nói "need soil" |
+| #2 · 6 | On a tree trunk (3) | thằn lằn phơi nắng | #2/7 q6 (DOK 2) | Không chuyển: gợi ý "dry, scaly skin"; giải thích dạy lại |
+| #2 · 7 | Look gently (3) | giun cần chỗ tối, ẩm | q5 (DOK 2); ý chính 3 | `fact` (giun thở qua da ẩm), không chép chữ "dark, damp place" của q5 |
+| #2 · 7 | Wild corner (3) | ống tre cho ong | món đúng "bó ống tre" ở Chơi | `fact` |
+| #2 · 7 | Rubbish (2) | nhặt rác cùng người lớn | An toàn | Không chuyển: không còn lời mời nhặt rác ở chữ bé nghe nên không cần lời dặn |
+| #1 · 1 | Pets (2–4) | cá vàng, vẹt là thú cưng; mình cho ăn | q6 `pets_have_four_legs`; q3; #1/2 w1; *Chuỗi thức ăn* 1 w2 | `fact` ("pet fish and birds"; không nói "cá vàng" để q6 vẫn phải nối) |
+| #1 · 1 | Wild (3) | tự tìm thức ăn | ý chính 2; q5; #2/1 w2; #4/1 w2 | `fact` (voọc) |
+| #1 · 1 | Wild (2) | cò ngoài đồng | q5 (DOK 2) | Không chuyển: bé loại hai thú cưng (vẹt là "pet bird" trong `fact` Pets) |
+| #1 · 2 | Milk (3) | đẻ con, không đẻ trứng | q3; *Cơ thể của em* 1 w1 | `fact` |
+| #1 · 2 | Big and small (4) | cá heo | #1/4 q6 (nền); #4/5 w2 | `fact` (cá heo con bú sữa); không nói "không phải cá" |
+| #1 · 2 | Big and small (3) | dơi | q5 (DOK 2, nhìn lông); #1/7 w2 | Không chuyển: q5 nhìn lông; #1/5 câu chính Wings "birds and bats fly" và `fact` "A bat flies with its hands!" |
+| #1 · 2 | People (1–3) | có tóc, bú sữa | q6 (DOK 2); #1/6 w3 | `fact` People (lông tơ khắp người) + câu chính ô Milk |
+| #1 · 3 | Some birds cannot fly (2) | cánh giúp bơi | #4/2 w2; *Thời tiết và các mùa* 1 w2 | `fact` (như mái chèo) |
+| #1 · 3 | Reptiles (4) | cá sấu là bò sát | q2; #1/6 w2 | `fact` |
+| #1 · 3 | Reptiles (3) | rùa có mai | q5 (DOK 2) | Không chuyển: bé nhìn vảy, mai |
+| #1 · 3 | Eggs (3) | gà con chui ra từ trứng | q4 (DOK 2) | `fact`, không nói thứ tự |
+| #1 · 4 | Amphibians (4) | đẻ trứng dưới nước | q4; #1/7 w3; *Lớn lên* 4 w1 | `fact` (trứng như thạch). Cóc (ví dụ 2) không chuyển, để q5 vẫn là DOK 2 |
+| #1 · 5 | Legs (2, 3) | gà hai chân, rắn không chân | q4, q6 (DOK 2, đếm chân); #1/6 w1 | `fact` (rắn) + ảnh gà thấy hai chân |
+| #1 · 5 | Special parts (1) | vòi voi lấy thức ăn | *Cơ thể của em* 1 w2 | `fact` (vòi để ngửi và lấy thức ăn) |
+| #1 · 5 | Special parts (2) | mai rùa | q3 (DOK 1) | Ảnh lựa chọn rùa thấy mai; gợi ý "Look at each animal's back" |
+| #1 · 6 | Plant-eaters (2, 3) | thỏ, voi ăn thực vật | q2; *Chuỗi thức ăn* 1 w1; phản hồi voi q3 | `fact` |
+| #1 · 6 | Meat-eaters (1, 2) | cò, cá sấu ăn cá | #4/6 w2; vế đầu q5 | `fact` |
+| #1 · 6 | Meat-eaters (4) | cá cũng là thịt | q5 (DOK 2) | Không chuyển: q5 thành suy luận thật, gợi ý "Is a fish an animal?" |
+| #1 · 6 | Eat both (2) | gà ăn thóc và giun | q4 (DOK 2) | Không chuyển: hiểu biết đời thường (gà mổ giun ngoài sân); không đưa vào `fact` để q4 không thành nhớ lại |
+| #1 · 7 | Backbone (1) | cá có xương sống | q2 (DOK 1) | **Đổi gợi ý q2**: "Remember the Backbone picture." → "Think of the bones in fish you eat." · "Em nghĩ tới xương trong con cá em ăn nhé." (cần hai clip) |
+| #1 · 7 | Backbone (3) | em có xương sống (ý chính 1) | Tổng kết | Câu ví dụ từ `backbone` ("You have a backbone, too.") trên trang "Từ mới" |
+| #1 · 7 | Spiders (3) | nhện không phải côn trùng | q3; #2/7 w3; *Chuỗi thức ăn* 1 w3 | Câu chính tám chân so với ô Insects sáu chân |
+| #1 · 7 | Spiders (4), Lots of legs (3) | lời dặn an toàn | An toàn | `fact` hai ô |
+| #1 · 8 | Spiny skin (2) | nhím biển | q4 (DOK 2) | `fact` (cạnh sao biển; không nói "không xương sống") |
+| #1 · 8 | Jellyfish (3) | sứa dạt bờ vẫn châm | An toàn | `fact` |
+| #1 · 8 | Soft bodies (1, 4) | ốc thân mềm | q2 (DOK 1) | Câu chính "Snails and octopuses have soft bodies." |
+
+**Câu Khởi động của các chủ đề khác trỏ sang #1, #2** (grep `recall_from.lesson`, 31 câu ngoài #1, #2): chỉ 4 câu của #4 và 3 câu của chủ đề khác dưới đây dựa vào ý chỉ có ở `examples`; các câu còn lại dựa vào câu chính hoặc ảnh, không đổi.
+
+| Câu | Trỏ tới | Ý | Xử lý |
+| --- | --- | --- | --- |
+| #4 bài 2 w2 | #1/3 | cánh giúp chim cánh cụt bơi | `fact` ô Some birds cannot fly; sửa dòng `>` |
+| #4 bài 3 w2 | #2/4 | rừng có cây cao để leo | `fact` ô Forest; sửa hai dòng `>` |
+| #4 bài 4 w2 | #2/5 | nước biển tràn vào rồi rút | `fact` ô In salty mud; sửa dòng `>` |
+| #4 bài 6 w2 | #1/6 | cá sấu ăn cá | `fact` ô Meat-eaters; sửa dòng `>` |
+| *Lớn lên* 4 w1 | #1/4 | ếch đẻ trứng dưới nước | `fact` ô Amphibians; sửa dòng `>` |
+| *Cơ thể của em* 1 w2 | #1/5 | voi dùng vòi lấy thức ăn | `fact` ô Special parts |
+| *Chuỗi thức ăn* 1 w1 | #1/6 | thỏ chỉ ăn thực vật | `fact` ô Plant-eaters |
+
+Cũng sửa dòng `>` (không đổi câu): *Cây quanh em* 1 w1 (gợi ý lúa), *Cây quanh em* 3 w2 (giải thích dùng ví dụ hai). Không câu Khởi động nào cần viết lại.
+
+### 4. Clip cần sinh
+
+- 60 `fact` × EN, VI = 120 clip.
+- Ngoài `fact`: #4 bài 3 câu ví dụ `gibbon` (2); #4 bài 2 q4 (10); #1 bài 7 gợi ý q2 (2). Tổng 14 clip.
+- Gói #4 đóng lại cùng lượt lô 1 (Quyết định 19).
+
+### 5. Chữ VI nên nghe
+
+- Có thể đọc sai: "voọc" (#1/1, #2/4), "vượn" (#4/3 câu ví dụ mới), "cục cục" (#1/1), "cuốn chiếu", "thạch sùng", "trinh nữ", "thòi lòi", "đước", "rết", "nhím biển", "bọt biển", "nòng nọc", "dương xỉ", "quả mọng", "rũ xuống", "lăn đi lăn lại", "ni lông", "chân chèo" (#4/2 q4), "tuần lộc", "cú tuyết".
+- Câu có dấu hai chấm: #1/7 Spiders ("như muốn nói:").
+- EN nên nghe (Kokoro): "doucs", "droops", "whiskers", "urchins", "centipedes", "mudskippers", "jelly-like", "egrets", "tummies".
+- Đã tránh "ngoi" (lô 0: máy đọc "ngồi"), "hươu", "bướu".
+
+### 6. Còn chưa chắc
+
+1. **Nguồn:** chưa mở link nào; nhiều link là đường dẫn đoán. Câu có nguồn dễ yếu: #1/1 gà mẹ gọi con (có câu thay), #1/2 ria thỏ (có câu thay), #1/3 vịt chải dầu (dầu chỉ là một phần lý do lông không thấm nước), #2/2 dòng sông, #2/1 quả bóng, #1/1 cho cá cảnh ăn (việc chăm sóc), #2/6 nhện và thạch sùng (ghép hai trang), #2/5 hoa sen nở buổi sáng (tập tính của loài).
+2. **Chuyên môn xem:** "Most fish sleep with their eyes open"; "A bat flies with its hands!" (cách nói); "Earthworms … feel light"; "Leaves turn to face the light" (không phải cây nào cũng rõ); "Chicks walk and peck on their first day"; "Ferns are older than the dinosaurs".
+3. **#4 bài 2 q4 mới:** cần ảnh `explore_seal` thấy chân chèo đủ rõ để bé so thân hình (brief tả thân dài tròn, nằm trên băng). Designer hoặc tester xem ảnh; nếu chân chèo khó thấy, gợi ý "Look at each animal's body and feet." vẫn dẫn được, nhưng có thể phải đổi ảnh lựa chọn.
+4. **Câu DOK 2 nay suy luận thật hơn** (vì ví dụ không còn được đọc): #2/3 q5 (cành khô), #1/6 q4 (gà ăn tạp), #1/6 q5 (cá là thịt), #1/8 q4 (nhím biển). Tester xét có quá khó cho bé 5–7 không.
+5. Ảnh gà mẹ và gà con (`explore_animals`) có ba `fact` khác nhau ở ba ô (#1/1, #1/6, #2/1): không lặp chữ, nhưng bé gặp cùng một ảnh ba lần.
+6. Hai ý gần nhau ở hai chủ đề: #1/1 Wild ("A douc finds all its food by itself.") và #2/4 Forest ("Doucs climb tall trees to eat leaves."). Không trùng chữ; tester xem có nên đổi một câu.
+7. `validate`: chưa chạy. Phiên chính chạy cho #1, #2, #4.
+
+### Chốt nguồn 25/11
+
+Agent có web đã mở mọi link (kết quả ở scratchpad phiên chính: `sk070-lo1-nguon-1.md`, `sk070-lo1-nguon-2.md`). Content-editor đã chốt **62 dòng `[CẦN KIỂM]`** (60 `fact`, câu ví dụ `gibbon` #4/3, giải thích q4 #4/2):
+- Mỗi dòng ghi "Nguồn (đã mở 25/11)", tên trang, link đã mở, câu chép nguyên văn.
+- Link hỏng hay bị chặn đã thay bằng link agent mở được.
+- Không còn dòng "chưa mở".
+- `docs/backlog/SK-070-lo1-nguon.md` viết lại thành bảng chốt (kết quả, link đã mở, danh sách link hỏng).
+
+Kết quả: 55 khớp không đổi câu, 1 đỡ một phần không đổi câu (#1/1 Pets: phần chim suy từ mục thức ăn của RSPCA), 6 câu đổi. Bảng "Sáu mươi câu `fact`" ở trên giữ làm lịch sử; sáu dòng dưới đây thay sáu dòng tương ứng.
+
+**Câu đổi** (đếm từ như câu chính; VI cùng nội dung EN)
+
+| Bài · ô | Cũ (EN · VI) | Mới (EN · VI) | Chữ in | Lý do |
+| --- | --- | --- | --- | --- |
+| #1/2 · `explore_fur` | Whiskers help a rabbit feel in the dark. · Bộ ria giúp thỏ dò đường trong bóng tối. | A rabbit has thick fur under its feet. (8) · Thỏ có một lớp lông dày ngay dưới bàn chân. | 13 | Không có trang tổ chức nào nói riêng về ria thỏ. House Rabbit Society: lòng bàn chân thỏ không có đệm thịt, chỉ có lớp lông dày. |
+| #1/4 · `explore_fish` | Most fish sleep with their eyes open. · Phần lớn loài cá ngủ mà mắt vẫn mở. | Most fish have no eyelids to close. (7) · Phần lớn loài cá không có mí mắt để nhắm lại. | 14 | NOAA nói cá "nghỉ", không ngủ như thú; câu mới sát nguyên văn NOAA Fisheries ("Most fish don't have eyelids"). |
+| #1/7 · `explore_crabs` | A crab's two claws are legs, too! · Hai cái càng của cua cũng là chân đấy! | It walks on eight legs, not its claws. (8) · Cua bò bằng tám cái chân, không bò bằng càng. | 15 | Animal Diversity Web nói càng không gọi là chân. Không dùng câu đề xuất "A crab has two claws and eight legs.": có hai con số (luật 2 cho một), và nghe trái câu chính "Crabs have ten legs" (bé nghe mười rồi tám). Câu mới một con số, không trái câu chính (mười chân thì tám chân bò, hai càng không dùng để bò). Câu chính không đổi vì khay Chơi xếp cua vào nhóm "More than eight legs". Vẫn ghi **đỡ một phần**: đúng với cua bò như cua đồng trong ảnh; cua bơi dùng đôi chân sau để bơi. |
+| #1/8 · `explore_sponge` | Sponges have no mouth, eyes or brain. · Bọt biển không có miệng, không có mắt, cũng không có não. | Sponges have no mouth and no brain. (7) · Bọt biển không có miệng, cũng không có não. | 15 | Vế "mắt" không trang nào nói thẳng; NOAA (không miệng) và National Geographic (không não) đỡ câu mới. |
+| #2/4 · `explore_pond` | Pond plants give frogs a place to hide. · Cây cỏ dưới ao cho ếch chỗ để trốn. | Pond plants give tadpoles a place to hide. (8) · Cây cỏ dưới ao cho nòng nọc chỗ để trốn. | 15 | Sát nguồn mạnh nhất (RHS: cây ao cho nòng nọc chỗ trú). Nòng nọc bé đã học ở #1 bài bốn. Câu q6 (ếch tìm thức ăn ở ao) vẫn là DOK 2. |
+| #2/7 · `explore_rubbish` | A plastic bag lasts many, many years. · Một chiếc túi ni lông tồn tại được rất, rất nhiều năm. | Plastic can last a very, very long time. (8) · Đồ nhựa có thể tồn tại rất, rất lâu. | 15 | NOAA không nói riêng túi ni lông, không nêu số năm; câu mới sát hai trang NOAA ("persistent and long lasting", "may never fully go away"). |
+
+**Chỉnh nhẹ, không đổi chữ bé nghe**
+- #2/5 ô Dương xỉ: mốc năm trong dòng `[CẦN KIỂM]` đổi từ khoảng ba trăm sáu mươi thành khoảng ba trăm năm mươi triệu năm (Geoscience Australia). Chữ bé nghe không có số.
+- #2/1 ô Quả bóng: giữ câu. Thêm dòng `>`: thẻ nguồn nói vật không sống "không tự di chuyển"; câu chỉ nói bóng nảy (khi bị ném, đập). Đã soát q1, q2, q5: không câu nào nói bóng tự chạy hay tự nảy.
+- Các dòng "đỡ một phần" hay lưu ý chuyên môn còn lại (ghi trong bài, không đổi câu):
+  - #1/3 vịt chải dầu: cấu tạo lông mới là lý do chính lông không thấm nước;
+  - #1/2 cá heo con bú dưới nước: vế "dưới nước" chỉ ở trang SeaWorld;
+  - #2/5 xương rồng, #1/4 trứng ếch: nguồn là một loài ở Mỹ.
+
+**Clip:** sáu câu đổi, mỗi câu sinh một clip EN và một clip VI. Câu cũ chưa sinh clip, nên tổng clip `fact` lô 1 vẫn là 120. Chữ VI nên nghe thêm: "mí mắt", "nhắm lại", "nòng nọc" (ô Ao #2/4), "đồ nhựa".
+
+## Phiên chính: đóng gói và chạy thử lô 1 (25/11)
+
+- `validate content`: 0 lỗi, 152 cảnh báo cũ, không có mã `fact_*`.
+- TTS lại `sinh-vat-song-o-dau`, `goi-ten-va-nhom-dong-vat`, `noi-song-tren-trai-dat` (q4 bài 2, câu ví dụ vượn): exit 0. Build gói exit 0, `check-pack` OK. Gói có **92 `fact`** (32 lô 0 + 60 lô 1), cả 92 có audio en và vi. Bản Release build OK (chưa cài máy thật).
+- Chạy thử một lần trên iPhone 16 (bản Debug, gói mới; ảnh ở `/private/tmp/claude-501/-Users-buiduyluu-Documents-personal-science-kids/2e25a331-48c3-4725-8af8-ae524833a084/scratchpad/sk070-l1-shots/`):
+  - #2 bài 4 *Nơi sống của con vật*, Cả hai: trang Ao hiện mẩu "Did you know?" với câu mới "Pond plants give tadpoles a place to hide.", nút → khoá, thanh đoạn chạy (`01-pond-fact-locked.png`). Các trang Rừng, Biển, Rừng ngập mặn hiện `fact` đúng chữ.
+  - #1 bài 1, chế độ chỉ Tiếng Việt: trang Con vật hiện `fact` "Gà mẹ kêu cục cục để gọi gà con tới ăn."; **vuốt trái bắt đầu từ bong bóng ngay khi trang vừa mở: app đứng yên ở trang 1/5, nút vẫn khoá** (`02-vi-held-after-swipe.png`). Đạt tiêu chí "vuốt từ bong bóng khi khoá" (mang từ lô 0). Vuốt từ loa 72 và chip VI: chưa thử riêng.
+  - Đang đọc thì đưa app xuống nền (HOME) rồi mở lại: nút → đã mở (`03-after-background.png`). Đạt tiêu chí 7 lô 0.
+  - Discoverer `khung-long/02`, trang 1/4: chạm nút → khi đang đọc, app đứng yên (`04-discoverer-held.png`). Đạt phần "mở một bài Discoverer kiểm chặn".
+  - Chưa kiểm: Giảm chuyển động (lắc nút khoá không thấy được qua ảnh chụp tĩnh), VoiceOver, iPad. Trang Bắc Cực ô Hải mã ở Tiếng Việt: không mở lại (đã thấy `fact` VI hiện đúng ở #1 bài 1).
+  - Ghi nhận ngoài phạm vi: ở chế độ chỉ Tiếng Việt, chữ khung của app ("Did you know?", "True? Tap the nod…") vẫn là tiếng Anh vì simulator đặt ngôn ngữ máy là tiếng Anh; chữ khung theo ngôn ngữ máy, không theo chế độ học. Đề xuất PM xem có cần theo chế độ học không.
+
+## Tester lô 1 (25/11)
+
+Phạm vi: F1, F2 cho 60 `fact` của #2 *Sinh vật sống ở đâu?* (27) và #1 *Gọi tên và nhóm động vật* (33), cộng 5 mục sửa ở #4 (bảng 2 của Nghiệm thu PM lô 0), bảng hệ quả lô 1 và gói đã build. **Không chạy simulator, không `xcodebuild`** (phiên chính đang chạy; luật một máy). Không sửa `content/`, không commit. Mọi số dưới đây là tôi chạy lại, không chép.
+
+Lệnh đã chạy:
+- `node tools/content-cli/src/cli.ts validate content` → 163 file (21 topic, 142 bài), **0 lỗi**, 152 cảnh báo, không có mã `fact_*` (cảnh báo đều `md_needs_check`).
+- Đọc gói `content/.build/pack` bằng script riêng: đếm `fact`, đối chiếu chữ gói với markdown, kiểm hash audio có file thật.
+- `afinfo` trên 360 clip (60 trang × tên ô, câu chính, `fact`; EN và VI) để đo giọng đầu.
+- `curl -sL -A Mozilla/5.0` **88 link** trong 60 dòng `[CẦN KIỂM]` của `fact`, rồi **đọc nội dung từng trang mở được** và tìm đúng câu được trích (HTML lọc thẻ, PDF qua `pdftotext`).
+- Soát gần trùng bằng máy (Jaccard trên từ) giữa 92 `fact` của gói, và giữa mỗi `fact` với câu chính, `examples`, `fact` thẻ thưởng, câu ví dụ từ vựng của chính bài; rồi soát lại bằng mắt.
+- Grep 31 câu Khởi động của chủ đề khác trỏ sang #1, #2 (`recall_from.lesson`) và đọc từng câu.
+- Đọc log `pipeline/tts-l1.log` (Whisper tự kiểm) và cắt clip VI cần nghe.
+
+### Đạt
+
+**Chữ (60 `fact`)**
+- 60/60 `#### group` của 15 bài có `fact.en` / `fact.vi` và **đúng một dòng `> [CẦN KIỂM]` ngay dưới `fact.vi`** (không bài nào lệch dòng).
+- Số từ EN: 60/60 ≤ 8 (đếm như `countWords` của `age-rules.ts`); dài nhất đúng 8. Chữ in mỗi trang (câu chính + `fact`) 10–15 từ, **không trang nào vượt 15** (luật 8).
+- Con số: chỉ 2 câu có số (`explore_soft` "three hearts", `explore_crabs` "eight legs"), mỗi câu một số, đều ≤ 10 (luật 2). "first day", "touch one" không phải con số.
+- EN và VI cùng nội dung ở 60/60 (luật 1). Chỗ VI nói rõ tên con vật mà EN dùng "Its" (#1/3 `explore_no_fly`, #2/2 `explore_sensitive`, #1/8 `explore_jelly`) là cố ý và không thêm ý.
+- Không câu nào có bạo lực, máu, cảnh săn mồi, cái chết, thảm hoạ; bài *Đang sống, đã chết, chưa từng sống* không có `fact` nào nói về cái chết (đúng brief). Lời dặn an toàn bắt buộc có ở `fact` 4 ô (trinh nữ, nhện, rết, sứa).
+- `validate`: 0 lỗi, không có `fact_words_en`, `fact_same_as_sentence`, `fact_same_as_reward`, `fact_not_explorer`.
+
+**Nguồn**
+- 88 link: **84 trả 200**. Tôi đọc nội dung từng trang và tìm được câu trích của hầu hết các dòng; chỗ máy báo lệch chỉ là tên trang trong ngoặc kép hay dấu nháy khác kiểu. Các câu khoa học đáng ngờ nhất đều có câu đỡ đúng chữ: Cornell (gà con đi, mổ "within hours of hatching"), nparks (héo vì mất nước), Hamburg (tua cuốn "circumnutation"), NYBG (lá xoay về phía sáng), Illinois Extension (giun "cells … sensitive to light", "breathe through my skin"), Carleton (bướm nếm bằng chân), NC State (châu chấu có màng nhĩ ở bụng), Florida Museum (python 338 đốt), NPS (nước vào miệng ra mang; dơi "hand wing"; gấu nâu ăn tạp), Geoscience Australia (dương xỉ ~350 triệu năm), UK Extension (gà nuốt sỏi, mề), MDC (vịt phết dầu; cuốn chiếu cuộn tròn), ADW (trâu đầm bùn; voọc ăn lá; cua bò bằng bốn đôi chân sau).
+- 6 câu đổi 25/11 theo kết quả mở link (thỏ, cá, cua, nhựa, bọt biển, ao) đã vào bài đúng như bảng "Chốt nguồn 25/11", và đều sát hơn nguồn.
+
+**Gói đã build (`content/.build/pack`)**
+- **92/92 `fact`** (32 lô 0 + 27 #2 + 33 #1) có đủ `fact.en`, `fact.vi`, `audio.en`, `audio.vi`; **184/184 file clip có thật trong `assets/`**, 0 thiếu.
+- Chữ `fact` trong gói **khớp 60/60** với markdown (gói đúng bản chữ mới nhất).
+- Thời lượng giọng đầu (tên ô + câu chính + `fact`, đo bằng `afinfo`): **60/60 trang ≤ 12 s**. Dài nhất EN 7,9 s (#1/8 `explore_spiny`), VI **11,2 s** (#1/3 `explore_no_fly`: 2,0 + 4,6 + 4,5). Ước lượng của content-editor (max VI 9,0 s) thấp hơn thật 2,2 s.
+
+**Năm mục sửa ở #4 (bảng 2)**
+- Mục 2 (vượn): `03-rung-mua-nhiet-doi.md:622–623` câu ví dụ từ `gibbon` nay "A gibbon has very long arms." · "Con vượn có đôi tay rất dài."; dòng nguồn PIN mở được (200), trang có câu "proportionately long arms and hands with fingers that act like hooks". Không còn gần trùng `fact` ô Việt Nam.
+- Mục 3 (q4 bài 2): `02-nam-cuc.md:462–…` prompt, giải thích, hai phản hồi đã đổi, giữ `dok: 2`, ba lựa chọn có hình, gợi ý cũ. Nguồn NOAA "Seals and sea lions" mở được, có câu về chân chèo. Câu mới không còn nhắc lại `fact` ô Seal.
+- Mục 4 (cáo Bắc Cực): `01-bac-cuc.md:169` nay ghi "Ý tai nhỏ giữ ấm: **khớp**" kèm trích Columbus Zoo, "đỡ một phần" chỉ còn cho ý bàn chân. Đúng đề nghị.
+- Mục 5 (ghi chú `>` cũ): 8 chỗ tester vòng 2 liệt kê đều đã sửa, cộng các chỗ grep thêm. Còn sót 3 chỗ, xem "Nên sửa 6".
+- Mục 6 (luật 7): đã thêm dòng `>` cho `explore_vietnam` bài 3 (`03-rung-mua-nhiet-doi.md:132`) và `explore_crab` bài 4.
+
+**Bảng hệ quả lô 1**
+- 31 câu Khởi động của chủ đề khác trỏ sang #1, #2 (`recall_from.lesson`): tôi đọc cả 31. **30 câu vẫn đúng** khi app thôi đọc `examples` — hoặc ý nằm ở câu chính (hen/beak, lizard/scales, sparrow/eggs, lotus/pond, leaf/alive, mouse/fur, owl/feathers…), hoặc đã chuyển vào `fact` đúng như bảng (chim cánh cụt bơi, rừng có cây cao, nước biển lên xuống, cá sấu ăn cá, ếch đẻ trứng dưới nước, vòi voi, thỏ ăn thực vật, cá vàng là thú cưng, chó đẻ con). Câu thứ 31 xem "Nên sửa 7".
+- Kiểm chéo bốn câu Khởi động của #4 (bài 2 w2, 3 w2, 4 w2, 6 w2): dòng `>` đã sửa và `fact` được trỏ tới có đúng ý.
+
+### Lỗi chặn
+
+**LC1 · `fact` ô "Crabs and shrimps" đẩy bé xếp sai ngay ở Chơi cùng bài.**
+`content/explorer/goi-ten-va-nhom-dong-vat/07-con-trung-va-con-vat-nhieu-chan.md:217–218`
+`fact.en: It walks on eight legs, not its claws.` · `fact.vi: Cua bò bằng tám cái chân, không bò bằng càng.`
+- Bước tái hiện: mở #1 bài 7, Học ô "Crabs and shrimps" → nghe "Crabs have ten legs and hard shells." rồi `fact` "…eight legs…" (câu cuối, cũng là câu in trong mẩu "Bé có biết?") → sang Chơi, kéo món `tray_crab`.
+- Mong đợi: bé xếp con cua vào nhóm **"More than eight legs"** (`tray_crab` → `group: tray_lots`, dòng `:338`; nhóm `tray_lots` ở `:301`).
+- Thực tế dễ xảy ra: điều cuối bé nghe và điều duy nhất bé **đọc thấy** là "tám chân", mà khay có sẵn nhóm **"Eight legs"** (`tray_eight`, `:295`, dành cho con nhện); cùng bài còn có câu chính ô "Spiders" "A spider has eight legs." và ví dụ "a scorpion has eight legs, too". Theo SK-072 món sai bị từ chối, nên bé thử sai rồi loay hoay ở chính bài này.
+- Đề nghị: đổi `fact` sang ý khác của cua (ví dụ đi ngang, mắt trên cuống, vỏ lột) và giữ ý "càng không phải chân để bò" cho ví dụ hay giải thích; hoặc nếu giữ ý này thì bỏ con số ("Its claws are not for walking." 6 từ).
+
+**LC2 · Hai dòng `[CẦN KIỂM]` không có nguồn nào máy mở được** (TEMPLATE luật 3 đòi "link phải mở được"; trang chặn máy chỉ được làm nguồn phụ và phải có thêm một nguồn mở được). Người duyệt chuyên môn hiện không mở được gì để kiểm:
+
+| Bài · ô | Dòng | Link duy nhất | Kết quả hôm nay |
+| --- | --- | --- | --- |
+| #1 bài 2 · `explore_fur` | `02-dong-vat-co-vu.md:133` | `https://rabbit.org/treating-sore-hocks/` | 301 → `https://rabbit.org/health/treating-sore-hocks/`, rồi hết giờ / 504 (thử hai lần, có `--http1.1`, 90 s) |
+| #1 bài 8 · `explore_spiny` | `08-oc-bach-tuoc-va-con-vat-bien.md:169` | `https://www.montereybayaquarium.org/animals/animals-a-to-z/purple-sea-urchin` | **405** (trang chặn máy, như Britannica ở lô 0) |
+
+- Hai câu này đều là câu content-editor **đổi hoặc chọn theo chính nguồn đó**, nên không đối chiếu được là rủi ro thật, không chỉ hình thức.
+- Đề nghị: `explore_fur` ghi link đã chuyển hướng (`…/health/treating-sore-hocks/`) và thêm một nguồn mở được; `explore_spiny` thêm một trang NOAA/NPS/Smithsonian nói chân ống của nhím biển (ô `explore_soft` cùng bài đã có NOAA làm mẫu).
+- Ghi thêm, không chặn: `explore_rubbish` (`sinh-vat-song-o-dau/07:143`) có một link NOAA hết giờ (`blog.marinedebris.noaa.gov/node/372`, 504), nhưng link NOAA thứ hai mở được và **có** câu "may never fully go away" → câu vẫn có nguồn.
+
+### Nên sửa
+
+1. **Dòng nguồn trích câu không có trên trang** — `goi-ten-va-nhom-dong-vat/05-co-the-cac-con-vat.md:193`, ô `explore_special`. Dòng ghi NatGeo Kids nói `"pick up and squash food"`; tôi đọc hết trang `kids.nationalgeographic.com/animals/mammals/facts/african-elephant` (200): **không có chuỗi "squash"**. Trang có "Like most noses, trunks are for smelling." và "picking a berry from the ground or plucking a single leaf off a tree". Câu `fact` vẫn đúng; chỉ cần sửa câu trích. (Trích sai này có sẵn trong kết quả của agent web, `sk070-lo1-nguon-1.md` dòng 30.)
+2. **`fact` chép nguyên văn `examples`** — `goi-ten-va-nhom-dong-vat/02-dong-vat-co-vu.md:153`, ô `explore_milk`: `fact.en` "Most mammals have babies, not eggs." trùng **từng chữ** `examples.3.en` "most mammals have babies, not eggs". Ngoại lệ một của luật 4 cho phép mang *ý* của ví dụ, nhưng các ô khác đều viết lại ("tall trees to climb" → "Doucs climb tall trees to eat leaves."). Câu hiện cũng không "bất ngờ" (luật 2): nó chỉ nhắc lại điều ô Milk vừa dạy. Đề nghị viết lại, vẫn giữ ý q3 cần (ví dụ "A baby buffalo drinks milk, it never hatches." — cần đếm lại từ).
+3. **Hai ô cạnh nhau của #1 bài 6 dùng cùng khuôn "both … fish"** — `06-con-vat-an-gi.md:187` ô Meat-eaters "Crocodiles and egrets **both** like to eat fish." và `:211` ô Eat both "Bears eat **both** berries and fish." Bé nghe hai câu này liền nhau ở trang 3 và trang 4, mà chữ "both" ở ô "Eat both" chính là chữ dạy khái niệm ăn tạp. EN dễ rối (VI không rối vì dùng "đều" / "cả … lẫn"). Đề nghị bỏ "both" ở câu ô Meat-eaters ("Crocodiles and egrets like to eat fish." 7 từ).
+4. **Công thức "look, but never touch" dùng ba lần** (máy đo Jaccard 0,43–0,50): `07-con-trung-va-con-vat-nhieu-chan.md:193` "Its silk web says: look, but never touch." · `08-oc-bach-tuoc-va-con-vat-bien.md:216` "On the beach, look but never touch." (hai bài liền nhau) · lô 0 `noi-song-tren-trai-dat/03-rung-mua-nhiet-doi.md:201` "Its bright skin says: look, but never touch.". Câu nhện và câu ếch độc chỉ khác hai từ. Lặp lời dặn an toàn là tốt, nhưng ba lần cùng một khuôn thì mất cái "bất ngờ" của mẩu "Bé có biết?". Đề nghị đổi khuôn một trong hai câu của #1 (ví dụ ô Jellyfish nói lý do: "A jellyfish on sand can still sting.").
+5. **Gần trùng câu ví dụ từ vựng cùng bài** (đúng loại lỗi lô 0 với từ `gibbon`) — `sinh-vat-song-o-dau/02-vat-song-nao-cung-cu-dong.md:152` `fact` "Vine tips circle slowly to find sticks." với câu ví dụ của từ `vine` "A vine climbs up a stick." trong chính bài. Bé nghe hai câu cùng ý (dây leo + thanh) ở Học trang 2 và trang "Từ mới". Ưu tiên thấp.
+6. **Ghi chú `>` cũ còn sót** (không phải chữ bé nghe, nhưng sẽ dẫn nhầm lô sau — cùng loại với mục 5 bảng 2):
+   - `noi-song-tren-trai-dat/08-moi-con-vat-mot-noi-song.md:24`: "Sửa `animals_live_anywhere` ở ý chính hai và ba, **ví dụ ba của ô "Hot and dry"**…" — ý này nay ở `fact` ô Hot and dry (lô 0). Đây là bài #4 duy nhất chưa sửa dòng mở bài.
+   - `noi-song-tren-trai-dat/03-rung-mua-nhiet-doi.md:369`: "đáp án là ảnh bé vừa gặp ở kệ Chơi (và **nghe tên ở ví dụ ô Việt Nam**)" — tên con vượn nay ở `fact`, không ở ví dụ.
+   - `noi-song-tren-trai-dat/_topic.md:577`: dòng SK-070 vẫn ghi "bài 2 q4 → `fact` ô `explore_seal`", trong khi q4 đã đổi 25/11 và không còn cần ý đó.
+7. **Bảng hệ quả lô 1 thiếu một ý** — `goi-ten-va-nhom-dong-vat/06-con-vat-an-gi.md`, ô `explore_plants`, `examples.1` "a buffalo eats grass" · "trâu ăn cỏ". Hai câu dựa vào ý này: **q1 cùng bài** ("What does a buffalo eat?", DOK 1) và **câu Khởi động w3 của *Thời tiết và các mùa* bài 6** ("A buffalo eats small fish.", Sai; giải thích "A buffalo eats grass."). `fact` của ô nói thỏ và voi, không nói trâu. Thực tế **ảnh của ô là "A buffalo eating grass"** và dòng `>` trong bài ghi rõ ảnh là bằng chứng của q1, nên bé vẫn trả lời được — nhưng theo luật 6 thì phải ghi dòng này vào bảng ("ý đã có ở ảnh"), để lô sau không bỏ sót.
+8. **Câu DOK 2 thành gần như nhớ lại** — `sinh-vat-song-o-dau/07-bao-ve-nhung-noi-song-nho.md:472` q5 "Which one needs a dark, damp place?" (đáp án con giun) với `fact` ô "Look gently" (`:162`) "Worms breathe through their **damp** skin." · "Giun thở qua lớp **da ẩm** của mình." Bài đã cố ý sửa `alt` ảnh để VoiceOver không đọc chữ "damp", nay chính lời Học ghép "giun" với "ẩm". Cùng loại với "Nên sửa 3" của tester vòng 2 (q4 bài 2 lô 0) mà PM đã cho sửa. Đề nghị: đổi gợi ý/câu hỏi q5, hoặc bỏ chữ "damp" khỏi `fact` (ý "da ẩm" còn ở giải thích).
+
+### Góp ý
+
+- `07-con-trung-va-con-vat-nhieu-chan.md:239` ô "Lots of legs": EN "Centipedes can bite, so never touch **one**." đọc cùng lúc bé nhìn **ảnh con cuốn chiếu** (vô hại, cố ý không có ảnh rết). VI gọi tên "rết" hai lần nên rõ; EN thì "one" dễ bị hiểu là con trong ảnh. Cân nhắc "A centipede can bite, so never touch it." hoặc để tên con ở đầu câu.
+- `sinh-vat-song-o-dau/04-noi-song-cua-con-vat.md` q6 (`habitat_is_a_home`) có gợi ý "Remember what the pond gives **a frog**.", nhưng `fact` ô Pond nay nói **nòng nọc** (đổi 25/11). Gợi ý nên đổi theo ("…gives a frog and its tadpoles").
+- VI thêm chi tiết EN không có (nhỏ, không ảnh hưởng câu hỏi): `#2/1 explore_plants` "cho tới khi **được tưới**" (EN "until it gets water" — mưa cũng được); `#2/2 explore_slow_plants` "tìm **thanh tre** để bám" (EN "sticks").
+- Hai `fact` lặp lại gần hết câu chính nên ít bất ngờ: `#1/6 explore_plants` "Rabbits and elephants **eat only plants**, too." (câu chính "Herbivores eat only plants.") và `#1/3 explore_reptiles` "**Crocodiles are reptiles** with big, tough **scales**." (câu chính "Reptiles have dry skin with scales."). Cả hai đều có lý do ở bảng hệ quả, nhưng là hai ô "nhạt" nhất của lô.
+- Trang VI dài nhất là **11,2 s** (#1 bài 3 ô "Some birds cannot fly": câu chính 4,6 s + `fact` 4,5 s). Dưới trần 12 s nhưng bé phải chờ 11 s mới bấm được →, dài hơn mọi trang lô 0 (max 9,9 s). Nếu muốn an toàn thì rút `fact.vi` ("Đôi cánh của chim cánh cụt như mái chèo khi ở dưới nước." → "Cánh chim cánh cụt như mái chèo dưới nước.").
+- `sinh-vat-song-o-dau/01-vat-song-hay-khong-song.md:181` ô Non-living things là ô duy nhất của lô không có dòng `>` cho luật 7: ảnh là quả bóng nằm yên, câu nói "bounces". Không trái ảnh, chỉ thiếu dòng ghi.
+- Ngoài phạm vi SK-070 (có từ trước, không do lô 1): `noi-song-tren-trai-dat/02-nam-cuc.md:462–464` — hình câu hỏi của q4 bài Nam Cực là `w1` của #1 bài 1, `alt` "A bamboo fence in a garden" · "Hàng rào tre trước khu vườn". Hàng rào tre vườn Việt Nam cho câu hỏi về Nam Cực trông như chép nhầm; app Explorer ẩn hình câu hỏi khi mọi lựa chọn có hình, nên bé không thấy, nhưng `alt` vẫn vào VoiceOver. PM xem có mở ticket riêng không.
+- `#1 bài 4` thẻ thưởng "Frogs call loudly after the rain." gần ý `fact` ô Swamp của lô 0 ("At night, frogs here sing very loudly.") — khác chủ đề, khác mốc thời gian, chấp nhận được; ghi để lô sau không thêm câu "ếch kêu to" thứ ba.
+
+### Chưa kiểm
+
+- **Nghe clip VI**: phiên này không có loa. Máy tự kiểm (Whisper, `pipeline/tts-l1.log`) đánh dấu **6 clip `fact` VI mới** và **1 clip mới của #4** (phản hồi tuần lộc ở q4 bài 2). Tôi cắt 7 clip đó cộng 12 clip content-editor và tôi muốn nghe (chữ khó, câu đổi 25/11) vào `/private/tmp/claude-501/-Users-buiduyluu-Documents-personal-science-kids/2e25a331-48c3-4725-8af8-ae524833a084/scratchpad/sk070-l1-nghe-vi/` (19 file + `README.txt` ghi câu chữ và lý do).
+
+  | Clip bị máy đánh dấu | Câu | Máy nghe ra |
+  | --- | --- | --- |
+  | `01` #2/1 `explore_animals` | Ngay ngày đầu tiên, gà con đã biết đi và biết mổ. | "**già** con" |
+  | `02` #2/3 `explore_dead` | Giun đất kéo lá khô xuống dưới đất. | "**dùng** đất" |
+  | `03` #2/4 `explore_forest` | Voọc leo lên cây cao để ăn lá. | "**vọt**" |
+  | `04` #1/1 `explore_wild` | Voọc tự tìm lấy mọi thức ăn của mình. | "**vọc**" |
+  | `05` #1/3 `explore_reptiles` | Cá sấu là bò sát, có lớp vảy to và cứng. | "lớp **vẫy**" |
+  | `06` #1/8 `explore_spiny` | Giống sao biển, nhím biển đi bằng những bàn chân nhỏ xíu. | "**nhiếm** biển" |
+  | `07` #4/2 `q4_reindeer` | Đôi chân dài giúp tuần lộc đi trên tuyết. | "tuần **lọc**" |
+
+  "voọc" bị đánh dấu ở **12 clip khác** của lô 1 (câu chính, giải thích, phản hồi, từ vựng), không riêng `fact` — nếu nghe thấy sai thật thì phải đổi cách viết ở cả chủ đề, không chỉ ở `fact`.
+- **Hai trang chặn máy** (LC2): người duyệt mở bằng trình duyệt để xác nhận, hoặc content-editor đổi nguồn.
+- **Cân âm lượng** (LUFS) clip `fact` so với clip câu chính: chưa đo.
+- **Mọi ca cần máy**: bố cục mẩu "Bé có biết?" với 15 bài mới, Dynamic Type, iPad, VoiceOver, Giảm chuyển động. Phiên này không bật simulator theo yêu cầu; phiên chính đã chạy một lượt (mục trên).
+- **Ảnh thật của 15 bài**: tôi chỉ đọc `image.brief` và `alt` để kiểm luật 7, chưa mở file ảnh.
+
+### Sửa theo tester lô 1 (content-editor, 25/11)
+
+Nháp AI, chế độ auto, làm theo khuyến nghị của tester. Chỉ sửa `content/` và `docs/backlog/SK-070-lo1-nguon.md`. Chưa chạy `validate`; số từ đếm tay theo `countWords`. Không commit.
+
+**Câu đổi (cần TTS; EN và VI cùng nội dung)**
+
+| # | Bài · chỗ | Cũ | Mới (EN · VI) | Chữ in | Lý do |
+| --- | --- | --- | --- | --- | --- |
+| 1 | #1/7 `explore_crabs` `fact` | It walks on eight legs, not its claws. · Cua bò bằng tám cái chân, không bò bằng càng. | A crab's claws are not for walking. (7) · Cua không dùng càng để bò. | 14 | LC1: "tám chân" đẩy bé xếp cua vào nhóm "Eight legs" ở Chơi. Câu mới không có con số, không trái câu chính "ten legs". Nguồn ADW cua tuyết (đã mở) |
+| 2 | #1/2 `explore_milk` `fact` | Most mammals have babies, not eggs. · Phần lớn động vật có vú đẻ con, không đẻ trứng. | Only a few mammals lay eggs. (6) · Chỉ có rất ít động vật có vú đẻ trứng. | 13 | Nên sửa 2: bản cũ chép từng chữ ví dụ ba. Nguồn San Diego Zoo (đã mở) |
+| 3 | #1/6 `explore_meat` `fact` | Crocodiles and egrets both like to eat fish. · Cá sấu và cò đều thích ăn cá. | Crocodiles and egrets like to eat fish. (7) · Cá sấu và cò thích ăn cá. | 11 | Nên sửa 3: bỏ "both", vì ô kế bên tên "Eat both" |
+| 4 | #1/8 `explore_jelly` `fact` | On the beach, look but never touch. · Thấy sứa trên bãi biển, em chỉ nhìn, đừng bao giờ chạm vào. | Keep away from jellyfish on the sand. (7) · Tránh xa những con sứa nằm trên cát nhé. | 15 | Nên sửa 4: lô 1 chỉ giữ khuôn "look, but never touch" ở ô nhện #1/7. Câu mới sát NPS ("Stay away from jellyfish washed up on the shore") |
+| 5 | #2/2 `explore_slow_plants` `fact` | Vine tips circle slowly to find sticks. · Ngọn dây leo xoay vòng thật chậm, tìm thanh tre để bám. | Vine tips circle slowly to grab something. (7) · Ngọn dây leo xoay vòng thật chậm, tìm thứ gì đó để bám. | 13 | Nên sửa 5: gần trùng câu ví dụ từ `vine`; VI thừa "thanh tre" |
+| 6 | #2/7 `explore_look` `fact` | Worms breathe through their damp skin. · Giun thở qua lớp da ẩm của mình. | Worms breathe through their skin. (5) · Giun thở qua lớp da của mình. | 13 | Nên sửa 8: chữ "damp" làm câu q5 ("dark, damp place") thành nhớ lại. Ý "ẩm" còn ở giải thích q5 |
+| 7 | #1/7 `explore_millipedes` `fact.en` | Centipedes can bite, so never touch one. | A centipede can bite, so never touch it. (8) · VI giữ | 15 | Góp ý: chữ "one" dễ hiểu là con cuốn chiếu trong ảnh |
+| 8 | #1/3 `explore_no_fly` `fact.vi` | Đôi cánh của chim cánh cụt như mái chèo khi ở dưới nước. | Cánh chim cánh cụt như mái chèo dưới nước. · EN giữ | 14 | Góp ý: trang VI dài nhất lô (11,2 s) |
+| 9 | #2/1 `explore_plants` `fact.vi` | Cây khát nước sẽ rũ xuống, cho tới khi được tưới. | Cây khát nước sẽ rũ xuống, cho tới khi có nước. · EN giữ | 14 | Góp ý: VI thêm "được tưới" mà EN không có |
+| 10 | #2/1 `explore_animals` `fact.vi` | Ngay ngày đầu tiên, gà con đã biết đi và biết mổ. | Những chú gà con mới nở một ngày đã biết đi và biết mổ. · EN giữ | 15 | Whisper nghe "già con"; thêm ngữ cảnh trước "gà con". Vẫn nên nghe |
+| 11 | #2/3 `explore_dead` `fact.vi` | Giun đất kéo lá khô xuống dưới đất. | Giun đất kéo lá khô xuống hang của mình. · EN giữ | 14 | Whisper nghe "dùng đất"; câu mới sát nguồn MDC ("into its burrows") |
+| 12 | #2/4 q6 `hint` | Remember what the pond gives a frog. · Em nhớ lại cái ao cho ếch những gì nhé. | Remember what the pond gives tadpoles. (6) · Em nhớ lại cái ao cho nòng nọc những gì nhé. | — | Góp ý: `fact` ô Pond nay nói nòng nọc |
+
+Clip cần sinh lại: 6 `fact` đủ EN và VI (dòng 1–6), 1 `fact.en` (dòng 7), 4 `fact.vi` (dòng 8–11), 2 `hint` (dòng 12). Tổng 19 clip.
+
+**Không đổi chữ, chỉ sửa nguồn hay ghi chú**
+- LC2:
+  - #1/2 `explore_fur`: nguồn chính đổi thành chương "Rabbits" trên PubMed Central (https://pmc.ncbi.nlm.nih.gov/articles/PMC7152457, "their feet are covered with thick coarse fur…"); rabbit.org là nguồn phụ.
+  - #1/8 `explore_spiny`: nguồn chính ASU Ask A Biologist (https://askabiologist.asu.edu/explore/sea-urchins-do-research), phụ Two Oceans Aquarium; bỏ Monterey Bay Aquarium (405).
+  - Hai câu giữ nguyên (theo `sk070-l1-nguon-3.md` của phiên chính).
+- Nên sửa 1: #1/5 `explore_special` sửa câu trích NatGeo Kids. Trang không có "squash"; câu trích mới là "picking a berry from the ground or plucking a single leaf off a tree".
+- Nên sửa 6, ba dòng `>` cũ:
+  - `noi-song-tren-trai-dat/08:24` nay trỏ `fact` ô Hot and dry;
+  - `03:369` nay trỏ `fact` ô Việt Nam;
+  - `_topic.md:577` ghi q4 bài 2 đã đổi.
+- Góp ý: thêm dòng `>` luật 7 cho #2/1 `explore_things`.
+- `explore_rubbish`: link NOAA tutorial (mở được) đặt lên trước link blog (có lúc 504).
+
+**Bảng hệ quả lô 1, thêm một dòng** (Nên sửa 7)
+
+| Bài | Ô (ví dụ) | Ý | Câu cần | Cách xử lý |
+| --- | --- | --- | --- | --- |
+| #1 · 6 | Plant-eaters (1) | trâu ăn cỏ | q1 (DOK 1); *Thời tiết và các mùa* 6 w3 | Không chuyển: ảnh của ô là "A buffalo eating grass" (ý đã có ở ảnh), câu chính "Herbivores eat only plants." |
+
+**Chữ VI nên nghe** (Whisper đánh dấu; không có từ thay tự nhiên nên giữ):
+- "voọc": #2/4 Forest, #1/1 Wild và 12 clip khác. Duy nghe; nếu sai thật thì đổi cách viết cả chủ đề.
+- "vảy": #1/3 Reptiles, "lớp vảy" bị nghe thành "lớp vẫy".
+- "nhím biển": #1/8 Spiny; "cầu gai" là tên khác nhưng nhãn Chơi và câu q4 dùng "nhím biển".
+- "tuần lộc": #4/2 q4.
+- Câu VI mới cũng nên nghe:
+  - "gà con" (dòng 10), "hang" (dòng 11);
+  - "Cua không dùng càng để bò.";
+  - "Tránh xa những con sứa nằm trên cát nhé.";
+  - "Chỉ có rất ít động vật có vú đẻ trứng.".
+
+**Không làm:** góp ý "hai `fact` nhạt" (#1/6 Plant-eaters, #1/3 Reptiles). Cả hai có lý do ở bảng hệ quả (q2, q3; q2, w2); đổi thì phải tìm nguồn mới. Ghi lại để PM quyết.
+
+## Phiên chính sau sửa theo tester lô 1 (25/11)
+
+- `validate content`: 0 lỗi, 152 cảnh báo cũ. TTS lại 3 chủ đề (19 clip đổi): exit 0. Build gói exit 0, `check-pack` OK. Gói vẫn 92 `fact`, đủ audio en/vi; câu cua mới "Cua không dùng càng để bò." có trong gói. Bản Release build OK (chưa cài máy thật).
+- Không chạy lại simulator: lượt này chỉ đổi chữ và nguồn, không đổi code (giống quyết định PM ở SK-072).
+
+## Nghiệm thu PM lô 1 (25/11)
+
+Chế độ auto (Duy 17/11, 22/11). PM chốt theo khuyến nghị và ghi vào "Quyết định đã ghi" (21–24). Việc thuộc Duy ghi ở "Câu hỏi còn mở" (7, 8), không chặn lô 2.
+
+**Kết luận: lô 1 done (chờ Duy commit / nghe clip VI).** Ticket vẫn `in_progress` cho lô 2–4. Lô 0 đã vào commit `935e278`.
+
+Lô 1 đạt đủ điều kiện ở dòng "Các lô 1–4":
+- 60/60 nhóm có `fact` và một dòng `[CẦN KIỂM]` đã mở nguồn;
+- `validate` 0 lỗi (phiên chính, sau lượt sửa tester);
+- có bảng hệ quả, thêm một dòng theo "Nên sửa 7";
+- tester 0 lỗi chặn còn mở (LC1, LC2 đã sửa, bảng 1);
+- gói `check-pack` OK: 92 `fact`, đủ audio en/vi;
+- đã mở #2 bài 4 và #1 bài 1 trên iPhone 16.
+
+### 1. Lỗi chặn và "Nên sửa" của tester lô 1
+
+PM đối chiếu từng mục với bài bằng grep ngày 25/11. Không mục nào còn mở.
+
+| Mục | Kết | Bằng chứng (PM grep) |
+| --- | --- | --- |
+| LC1 · `fact` cua "eight legs" đẩy bé xếp vào nhóm "Eight legs" | đã sửa | `goi-ten-va-nhom-dong-vat/07…:217–218` "A crab's claws are not for walking." · "Cua không dùng càng để bò.": không con số, không trái câu chính "ten legs" và nhóm `tray_lots` |
+| LC2 · hai nguồn không mở được (thỏ, nhím biển) | đã sửa | `02-dong-vat-co-vu.md:133` nguồn chính PubMed Central PMC7152457; `08-oc-bach-tuoc…:169` nguồn chính ASU Ask A Biologist, đã bỏ Monterey Bay (405). Link do phiên chính mở (`sk070-l1-nguon-3.md`). Tester lô 2 mở lại hai link này (mục 7) |
+| NS1 · trích "squash" không có trên trang | đã sửa | grep "squash" trong `goi-ten-va-nhom-dong-vat/`: 0 chỗ; câu trích mới đúng chữ tester tìm thấy |
+| NS2 · `fact` ô Milk chép nguyên ví dụ ba | đã sửa | `02…:153–154` "Only a few mammals lay eggs." · "Chỉ có rất ít động vật có vú đẻ trứng." Vẫn giữ ý q3 cần |
+| NS3 · "both" ở ô Meat-eaters cạnh ô "Eat both" | đã sửa | `06-con-vat-an-gi.md:187` "Crocodiles and egrets like to eat fish." |
+| NS4 · khuôn "look, but never touch" ba lần | đã sửa | Ô sứa `08…:216` "Keep away from jellyfish on the sand.". Còn hai lần (ếch độc #4/3, nhện #1/7): giữ, Quyết định 22 |
+| NS5 · `fact` dây leo gần trùng câu ví dụ từ `vine` | đã sửa | `sinh-vat-song-o-dau/02…:152–153` "…to grab something." · "…tìm thứ gì đó để bám." |
+| NS6 · ba dòng `>` cũ ở #4 | đã sửa | `08-moi-con-vat…:24` trỏ `fact` ô Hot and dry; `03-rung-mua…:369` trỏ `fact` ô Việt Nam; `_topic.md:577` ghi q4 đã đổi. PM thấy thêm một chỗ sót cùng loại ở `02-nam-cuc.md:109`, đưa vào lượt sửa đầu lô 2 (Quyết định 24) |
+| NS7 · bảng hệ quả thiếu ý "trâu ăn cỏ" | đã sửa | Dòng thêm ở "Sửa theo tester lô 1": ý đã có ở ảnh ô Plant-eaters |
+| NS8 · chữ "damp" làm q5 thành câu nhớ lại | đã sửa | `sinh-vat-song-o-dau/07…:162–163` "Worms breathe through their skin." · "Giun thở qua lớp da của mình." |
+
+Các góp ý của tester đã làm: câu rết đổi thành "A centipede can bite, so never touch it."; rút `fact.vi` ô chim cánh cụt; VI ô Plants bỏ "được tưới"; dòng `>` luật 7 cho ô Non-living things; gợi ý q6 #2/4 đổi theo nòng nọc. Góp ý "ếch kêu to" chỉ ghi để lô sau không thêm câu thứ ba (đưa vào bài học, mục 7). Góp ý hình câu hỏi q4 bài Nam Cực: Quyết định 24.
+
+Tester **chưa rà lại** lượt sửa (12 câu đổi, nguồn LC2). PM đã đối chiếu chữ bằng grep; phiên chính đã chạy `validate`, build và `check-pack`. Tester rà lại lượt sửa ở đầu vòng lô 2 (mục 7, brief tester), không chặn việc đóng lô 1.
+
+### 2. Hai góp ý content-editor để PM quyết
+
+- **Hai `fact` "nhạt"** (#1 bài 6 Plant-eaters, #1 bài 3 Reptiles): **giữ**, Quyết định 21. Từ lô 2, `fact` phải mang ý cần thì thêm một chi tiết bất ngờ.
+- **Khuôn "look, but never touch" ở ô nhện:** **giữ**, Quyết định 22. Lô 2–4 không dùng khuôn này nữa.
+
+### 3. Tiêu chí mang từ lô 0
+
+Lượt chạy thử lô 1 (một lần, iPhone 16, gói mới) làm thêm được **2 tiêu chí lô 0**. Lô 0 nay đạt **25/29**. Bốn tiêu chí còn lại đều cần máy thật của Duy.
+
+| Việc (kế hoạch lô 0 mục 4, bước 6) | Kết | Bằng chứng / ghi chú |
+| --- | --- | --- |
+| Đang đọc thì xuống nền rồi mở lại | **đạt**, tick tiêu chí | `03-after-background.png`: nút → đã mở |
+| Mở một bài Discoverer kiểm chặn | **đạt** (tiêu chí đã tick ở lô 0) | `khung-long/02` trang 1/4: chạm → khi đang đọc, trang đứng yên |
+| Chế độ Tiếng Việt | **đạt**, tick tiêu chí chạy thử | #1 bài 1 trang Con vật: câu chính và `fact` chỉ VI, tranh lớn, vừa màn (`02-vi-held-after-swipe.png`). Không mở lại trang Hải mã, nhưng dùng cùng view và gói thật |
+| Vuốt trái bắt đầu từ bong bóng khi khoá | **đạt** | Trang đứng yên ở 1/5 |
+| Ảnh chụp | **đạt, có lưu ý** | 4 ảnh ở `sk070-l1-shots/`. Cả 4 ảnh chụp lúc nút đã mở (đỏ son, không loa, không dải "đang nghe"), kể cả hai ảnh tên "locked", "held". Bằng chứng trạng thái khoá là quan sát của phiên chính (trang không đổi) cộng UI test `testLearnWaitsForTheVoice` của lô 0. Lượt chạy thử lô 2 chụp ngay sau khi chạm, lúc nút còn khoá |
+| Giảm chuyển động: chạm nút khoá không lắc | **chưa kiểm** | Ảnh tĩnh không thấy lắc. Chuyển Duy kiểm trên máy thật, cùng lượt bật Giảm chuyển động của SK-072 |
+| VoiceOver: nút mở ngay | **chưa kiểm** | Duy kiểm trên máy thật (như lô 0) |
+| iPad: trang Hải mã | **chưa kiểm** | Luật một máy; Duy |
+| Bản Release trên iPhone Duy | **chưa** | Release (lô 0 + 1) build OK; chờ Duy cắm máy |
+| Vuốt bắt đầu từ loa 72 và chip VI (khi khoá, khi mở); vuốt từ bong bóng **khi đã mở** | **chưa kiểm** | Không phải tiêu chí chặn. Kiểm việc vuốt không bị nút nuốt mất. Chuyển lượt chạy thử lô 2 |
+| Trang #4 bài 3 ô Rainforest in Vietnam | **chưa kiểm** | Chuyển lượt chạy thử lô 2 |
+
+### 4. Ngoài phạm vi: chữ khung app ở chế độ chỉ Tiếng Việt
+
+Phiên chính thấy: hồ sơ chọn chỉ Tiếng Việt, simulator đặt tiếng Anh, thì nhãn "Did you know?" và câu dẫn "True? Tap the nod…" vẫn là tiếng Anh. Chữ bài học (câu chính, `fact`, tên ô) đúng VI.
+
+Đây không phải lỗi của SK-070. Mọi chuỗi giao diện theo ngôn ngữ máy, quy ước có từ SK-005 (`Localizable.xcstrings`). Ngoại lệ duy nhất là gợi ý kệ Chơi SK-059, đọc bản VI từ `vi.lproj` bất kể ngôn ngữ máy. **PM không mở ticket.** Đổi quy ước này là quyết định về mô hình ngôn ngữ của sản phẩm, nên ghi câu hỏi 7 cho Duy:
+
+- **A. Giữ như hiện nay** (chữ khung theo ngôn ngữ máy). Không tốn gì. Máy phụ huynh ở Việt Nam thường đặt tiếng Việt, nên lệch chỉ xảy ra trên máy tiếng Anh.
+- **B. Chữ khung trong màn bài học theo chế độ học của hồ sơ** (đề xuất). Phạm vi: Học, Chơi, Quiz, Tổng kết, gồm các nhãn như "Bé có biết?", câu dẫn Đúng/Sai, chữ nút. "Tiếng Việt" thì VI; "English" và "Cả hai" thì EN, như câu chính. Trang chủ, Cài đặt, Góc phụ huynh vẫn theo máy. Cách làm theo tiền lệ SK-059. Một ticket nhỏ cho ios-dev, thêm một UI test ở chế độ Tiếng Việt trên máy tiếng Anh.
+- **C. Cả app theo chế độ học.** Lớn hơn: đụng Góc phụ huynh, nơi người đọc là người lớn. Không đề xuất.
+
+PM đề xuất **B**, mở ticket khi Duy đồng ý. Không chặn lô 2. Đã ghi vào `docs/tasks.md` mục 4.
+
+### 5. Clip VI cần nghe (lưu ý thư mục đã cũ một phần)
+
+Thư mục nghe `/private/tmp/claude-501/-Users-buiduyluu-Documents-personal-science-kids/2e25a331-48c3-4725-8af8-ae524833a084/scratchpad/sk070-l1-nghe-vi/` (19 file + `README.txt`) do tester cắt **trước** lượt sửa theo tester. Lượt sửa đổi chữ VI và đã sinh lại clip, nên thư mục **đã cũ với 5 câu VI đổi** mà content-editor ghi "nên nghe":
+- **2 clip trong thư mục là bản cũ:**
+  - `01-sv1-explore_animals-fact.m4a` (nay "Những chú gà con mới nở một ngày đã biết đi và biết mổ.");
+  - `02-sv3-explore_dead-fact.m4a` (nay "Giun đất kéo lá khô xuống hang của mình.").
+- **3 câu mới chưa có trong thư mục:**
+  - #1/7 ô cua "Cua không dùng càng để bò.";
+  - #1/8 ô sứa "Tránh xa những con sứa nằm trên cát nhé.";
+  - #1/2 ô Milk "Chỉ có rất ít động vật có vú đẻ trứng.".
+
+**[agent] phiên chính:** cắt lại 5 clip này từ gói hiện tại vào cùng thư mục (thay `01`, `02`, thêm `20`–`22`) và sửa `README.txt` trước khi Duy nghe. Thư mục nằm trong scratchpad nên có thể mất khi máy dọn; nếu mất thì dựng lại từ gói. Clip VI đáng nghe nhất:
+- "voọc" (Whisper đánh dấu ở 14 clip: nếu sai thật thì đổi cách viết ở cả chủ đề);
+- "lớp vảy";
+- "nhím biển";
+- "tuần lộc";
+- "gà con" ở đầu câu.
+
+### 6. Câu cho Duy (không chặn lô 2)
+
+1. **Nghe clip VI lô 1** khi phiên chính đã cắt lại (mục 5). Clip nào sai thì content-editor đổi chữ ở lượt sửa đầu lô 2.
+2. **Commit lô 1.** PM đề xuất một commit SK-070 lô 1, gồm:
+   - nội dung `content/explorer/goi-ten-va-nhom-dong-vat/`, `sinh-vat-song-o-dau/`;
+   - lượt sửa ở `noi-song-tren-trai-dat/`;
+   - dòng `>` ở `cay-quanh-em/01`, `cay-quanh-em/03`, `lon-len/04`;
+   - `tools/content-cli/tts-vi/variants.json`;
+   - `docs/backlog/SK-070-lo1-nguon.md` và tài liệu.
+
+   Tách khỏi các thay đổi của SK-071 nếu có.
+3. **Chữ khung ở chế độ Tiếng Việt:** A, B hay C (mục 4; PM đề xuất B).
+4. Các câu lô 0 vẫn còn: xem trên máy (giờ có thêm lô 1), VoiceOver, Giảm chuyển động, iPad; bạn đồng hành lên header; `fact` cho Discoverer.
+
+### 7. Kế hoạch lô 2 (#3 *Chuỗi thức ăn* 4 bài, #5 *Thời tiết và các mùa* 6 bài, #6 *Cơ thể của em* 6 bài)
+
+16 bài, **66 nhóm** `explore_groups` (PM đếm `#### group explore_` ngày 25/11). Thư mục: `content/explorer/chuoi-thuc-an/`, `thoi-tiet-va-cac-mua/`, `co-the-cua-em/`.
+
+**Thứ tự** (như lô 1):
+1. **Content-editor, lượt sửa đầu:** hai mục ở Quyết định 24, cộng các clip VI Duy báo sai (nếu đã có).
+2. **Content-editor soạn `fact`:** theo thứ tự #3, #5, #6. Mỗi câu có 2 link đề xuất, ghi vào `docs/backlog/SK-070-lo2-nguon.md`.
+3. **Phiên chính giao agent có web mở link** (song song với 2). Content-editor chốt `[CẦN KIỂM]` từ kết quả mở link. Không giữ link chưa mở được.
+4. **Phiên chính:** `validate`, rồi `tts` EN, VI, rồi `build --require-lang en,vi`, rồi `check-pack`. Đo thời lượng giọng đầu.
+5. **Tester:** F1–F2 cho lô 2, cộng **rà lại lượt sửa lô 1** (12 câu đổi; mở hai nguồn LC2; đo lại trang VI #1/3 ô chim cánh cụt). Cắt clip VI cần nghe **sau** khi lượt sửa theo tester đã TTS, hoặc cắt lại những câu đã đổi.
+6. **Phiên chính, một lượt chạy thử trên iPhone 16** (luật G):
+   - mở một bài lô 2 (đề xuất #6 bài 3, trang 5 nhóm);
+   - vuốt bắt đầu từ loa 72 và chip VI, khi khoá và khi đã mở;
+   - vuốt từ bong bóng khi đã mở;
+   - mở #4 bài 3 ô Rainforest in Vietnam;
+   - chụp ít nhất một ảnh **lúc nút còn khoá** (thấy loa và dải "đang nghe").
+7. **PM nghiệm thu lô 2.**
+
+**Phụ thuộc:**
+- SK-071 bước 1 chỉ sửa #1, nên không đụng lô 2.
+- SK-071 bước 2 (56 bài, có #3, #5, #6) chưa mở, chờ Duy thử mẫu #1. Nếu bước 2 mở trong lúc lô 2 đang chạy thì hai phiên không sửa cùng file một lúc.
+- Bảng hệ quả lô 2 không dựa vào khay Chơi.
+
+**Bài học từ lô 1** (cộng với 8 bài học lô 0 ở "Nghiệm thu PM lô 0" mục 4)
+1. **Hai link mỗi câu, từ hai tổ chức khác nhau, ít nhất một trang mở cho máy đọc.** Lô 1 nháp đầu có nhiều link đoán bị hỏng, và hai câu chỉ có một nguồn chặn máy (LC2). Câu không tìm được hai nguồn thì đổi câu.
+2. **Số và chữ trong `fact` phải khớp khay Chơi và câu chính của cùng bài.** Lô 1 có câu cua "eight legs" (LC1) trong khi khay có nhóm "Eight legs" cho con nhện. Đọc khối `### tray` (tên nhóm, món đúng) trước khi viết. Không dùng con số hay chữ trùng tên một nhóm Chơi mà con vật đó không thuộc.
+3. **Tránh khuôn lặp.**
+   - Không dùng "look, but never touch" (Quyết định 22).
+   - Không lặp một khuôn câu ở hai ô liền nhau.
+   - Không dùng chữ là tên ô kế bên (lô 1: "both" cạnh ô "Eat both").
+   - Câu đã có ý gần (lô 1: ếch kêu to) thì không thêm câu thứ ba cùng ý.
+4. Không chép nguyên văn `examples` (lô 1: ô Milk). Ý cần thì viết lại kèm một chi tiết bất ngờ (Quyết định 21).
+5. **Soát từng `fact` với câu ví dụ từ vựng của chính bài.** Lỗi này lặp lại ở cả hai lô (lô 0: vượn, lô 1: dây leo). Ghi bảng soát vào phần bàn giao.
+6. **Không đưa chữ khoá của câu DOK 2 vào `fact`.** Lỗi này cũng lặp ở cả hai lô (lô 0: q4 Nam Cực, lô 1: "damp").
+7. **Ước lượng thời lượng VI lô 1 thấp hơn thật 2,2 s** (ước 9,0 s, thật 11,2 s). Tính 0,35 s mỗi âm tiết. Trang ước lượng VI quá 10 s thì rút câu trước khi giao.
+8. **Chữ VieNeu hay đọc sai:** "voọc", "vảy", "nhím biển", "tuần lộc". Tiếng ở đầu câu dễ bị nghe nhầm (lô 1: "gà con" thành "già con"). Đặt từ khó sau một chút ngữ cảnh; ghi vào danh sách nghe.
+9. VI không thêm chi tiết EN không có (lô 1: "được tưới", "thanh tre").
+
+**Brief cho content-editor (lô 2)**
+
+> **SK-070 lô 2, Explorer #3 rồi #5 rồi #6, 16 bài, 66 nhóm.**
+>
+> **Đọc trước:**
+> - `content/TEMPLATE.md` đoạn `fact` (luật 1–8, hai ngoại lệ luật 4);
+> - 15 bài lô 1 làm mẫu (`goi-ten-va-nhom-dong-vat/`, `sinh-vat-song-o-dau/`);
+> - `content/rules.json`; memory G1–G5;
+> - ticket SK-070 mục B, "Bài học" ở "Nghiệm thu PM lô 0" mục 4 và "Nghiệm thu PM lô 1" mục 7, Quyết định 21–24.
+>
+> 1. **Lượt sửa đầu:**
+>    - `noi-song-tren-trai-dat/02-nam-cuc.md:109`: sửa dòng `>` cũ (q4 đã đổi, không còn cần ý hải cẩu bơi dưới băng).
+>    - Hình câu hỏi q4 cùng bài có `alt` "A bamboo fence in a garden". Đổi sang một hình trung tính đã có của bài, không lộ đáp án (ví dụ ảnh ô `explore_land`), và sửa `alt` khớp ảnh. Nếu schema cho bỏ hình câu hỏi khi mọi lựa chọn có hình thì bỏ.
+>    - Clip VI Duy báo sai (nếu có).
+> 2. **Soạn `fact`** cho mọi `#### group` của block `explore_groups` ở `chuoi-thuc-an/` (4 bài), `thoi-tiet-va-cac-mua/` (6), `co-the-cua-em/` (6). Mỗi câu kèm **2 link** từ hai tổ chức, ghi vào `docs/backlog/SK-070-lo2-nguon.md`. Chỉ chốt `[CẦN KIỂM]` sau khi có kết quả mở link.
+>    - *Chuỗi thức ăn:* không cảnh săn mồi, không "ăn thịt" kiểu gây sợ. Nói con vật ăn gì, cây lấy nắng.
+>    - *Thời tiết và các mùa:* không thiên tai, không biến đổi khí hậu. Ví dụ chung của thế giới (G5), không xoay quanh mùa ở Việt Nam.
+>    - *Cơ thể của em:* không chữ "máu", không số lớn (không "206 bones"). Không so sánh cơ thể làm bé tự ti, không bộ phận riêng tư. Lời dặn an toàn ở *Nếm và sờ* nói bằng lý do.
+> 3. **Đọc khối `### tray` của bài trước khi viết** (bài học 2). Không sửa khối `### tray`.
+> 4. **Bảng hệ quả B4 cho 16 bài,** gồm mọi câu Khởi động (`recall_from.lesson`) của #4, #6–#10 trỏ sang `examples` của #3, #5, #6. Không dựa vào khay Chơi.
+> 5. **Bàn giao** ở mục "Content-editor lô 2" của ticket:
+>    - bảng `fact` (bài · ô · EN số từ · VI · chữ in · "từ ví dụ");
+>    - bảng soát với câu ví dụ từ vựng, ý chính và `fact` thẻ thưởng;
+>    - bảng hệ quả;
+>    - ước lượng thời lượng (VI 0,35 s/âm tiết);
+>    - danh sách chữ VI và EN nên nghe.
+>
+>    Không chạy lệnh (phiên chính chạy `validate`). Không commit.
+
+**Brief cho tester (lô 2)**
+
+> F1–F2 của SK-070 cho 16 bài lô 2, như tester lô 1:
+> - mở mọi link và đọc nội dung trang;
+> - soát gần trùng bằng máy rồi bằng mắt;
+> - đối chiếu `fact` với khay Chơi cùng bài (bài học 2);
+> - đo giọng đầu bằng `afinfo`;
+> - đọc log Whisper.
+>
+> Thêm phần rà lại lượt sửa lô 1:
+> - 12 câu ở "Sửa theo tester lô 1";
+> - mở hai nguồn LC2 (PMC7152457, ASU Ask A Biologist);
+> - đo lại trang VI #1/3 `explore_no_fly`.
+>
+> Cắt clip VI cần nghe từ gói **sau** lượt TTS cuối. Không chạy simulator. Ghi vào mục "Tester lô 2".

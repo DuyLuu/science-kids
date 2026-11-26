@@ -1265,6 +1265,25 @@
           ],
           "chosen_at": "2026-11-22T10:40:36.326Z"
         },
+        "Bướm nếm vị bằng chân đấy!": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "bướm nếm vị bằng chân đấy",
+            "bướm nếm vị bằng chân đấy"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-11-25T15:15:00.955Z"
+        },
         "Bướm thích hoa đầy nắng.": {
           "variant": 0,
           "flags_before": [
@@ -1403,6 +1422,25 @@
             4
           ],
           "chosen_at": "2026-11-23T11:27:41.174Z"
+        },
+        "Bạch tuộc có ba quả tim.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "bạch tuột có ba quả tim",
+            "bạch tuột có ba quả tim"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-11-25T15:23:24.359Z"
         },
         "Bạch tuộc mềm, màu nhạt": {
           "variant": 1,
@@ -5009,6 +5047,25 @@
           ],
           "chosen_at": "2026-11-14T06:36:14.626Z"
         },
+        "Cuốn chiếu cuộn tròn mình thật chặt để tự bảo vệ.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "cuốn chiếu cuộn tròn mình thật chặt để tự bảo vệ",
+            "cuốn chiếu cuộn tròn mình thật chặt để tự bảo vệ"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-11-25T15:15:00.953Z"
+        },
         "Cuốn chiếu và ốc sên trốn trong lá khô.": {
           "variant": 1,
           "flags_before": [
@@ -5283,6 +5340,27 @@
           ],
           "chosen_at": "2026-11-16T11:17:44.942Z"
         },
+        "Cá sấu là bò sát, có lớp vảy to và cứng.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "cá sấu là bò sát có lớp vẫy to và cứng",
+            "cá sấu là bò sát có lớp vẫy to và cứng"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-11-25T15:23:24.356Z"
+        },
         "Cá thòi lòi": {
           "variant": 0,
           "flags_before": [
@@ -5320,6 +5398,25 @@
             4
           ],
           "chosen_at": "2026-11-14T05:58:42.016Z"
+        },
+        "Cá thòi lòi leo được lên rễ cây đước.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "cá thòi lòi leo được lên rễ cây đước",
+            "cá thòi lòi leo được lên rễ cây đước"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-11-25T15:15:00.953Z"
         },
         "Cá thòi lòi nhảy trên bùn.": {
           "variant": 0,
@@ -6383,6 +6480,25 @@
             4
           ],
           "chosen_at": "2026-11-12T06:30:07.115Z"
+        },
+        "Cánh chim cánh cụt như mái chèo dưới nước.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "cánh chim cánh cục như mái trèo dưới nước",
+            "cánh chim cánh cục như mái trèo dưới nước"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-11-25T16:22:38.873Z"
         },
         "Cánh diều": {
           "variant": 2,
@@ -7745,6 +7861,25 @@
           ],
           "chosen_at": "2026-11-23T11:15:07.384Z"
         },
+        "Cây cỏ dưới ao cho nòng nọc chỗ để trốn.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "cây cỏ dưới ao cho nòng nọc chỗ để trốn",
+            "cây cỏ dưới ao cho nòng nọc chỗ để trốn"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-11-25T15:15:00.951Z"
+        },
         "Cây cối đã ra sao trước tiên?": {
           "variant": 1,
           "flags_before": [
@@ -8073,6 +8208,25 @@
             4
           ],
           "chosen_at": "2026-11-12T09:13:38.855Z"
+        },
+        "Cò vừa biết lội nước, vừa biết bay.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "cò vừa biết lội nước vừa biết bay",
+            "cò vừa biết lội nước vừa biết bay"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-11-25T15:15:00.951Z"
         },
         "Cò ăn cá và ếch nhái.": {
           "variant": 0,
@@ -10137,6 +10291,25 @@
             4
           ],
           "chosen_at": "2026-11-17T18:08:12.575Z"
+        },
+        "Dơi bay bằng đôi bàn tay của nó!": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "dơi bay bằng đôi bàn tay của nó",
+            "dơi bay bằng đôi bàn tay của nó"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-11-25T15:23:24.359Z"
         },
         "Dơi có lông, không có lông vũ.": {
           "variant": 4,
@@ -13732,6 +13905,25 @@
           ],
           "chosen_at": "2026-11-23T11:15:07.460Z"
         },
+        "Em nhớ lại cái ao cho nòng nọc những gì nhé.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "em nhớ lại cái ao cho nòng nọc những gì nhé",
+            "em nhớ lại cái ao cho nòng nọc những gì nhé"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-11-25T16:19:28.474Z"
+        },
         "Em nhớ lại câu chuyện về Me ri An ninh nhé.": {
           "variant": 0,
           "flags_before": [
@@ -15431,6 +15623,25 @@
           ],
           "chosen_at": "2026-11-13T15:14:12.647Z"
         },
+        "Giun thở qua lớp da của mình.": {
+          "variant": 3,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "dung thở qua lớp da của mình",
+            "dung thở qua lớp da của mình"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-11-25T16:19:28.475Z"
+        },
         "Giun và kiến trốn dưới hòn đá.": {
           "variant": 3,
           "flags_before": [
@@ -15510,6 +15721,46 @@
             4
           ],
           "chosen_at": "2026-11-14T05:58:42.039Z"
+        },
+        "Giun đất kéo lá khô xuống dưới đất.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "dùng đất kéo lá khô xuống dưới đất",
+            "dùng đất kéo lá khô xuống dưới đất"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-11-25T15:15:00.951Z"
+        },
+        "Giun đất kéo lá khô xuống hang của mình.": {
+          "variant": 3,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "dung đất kéo lá khô xuống hang của mình",
+            "dung đất kéo lá khô xuống hang của mình"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-11-25T16:19:28.474Z"
         },
         "Giun đất thở qua da.": {
           "variant": 1,
@@ -16081,6 +16332,27 @@
           ],
           "chosen_at": "2026-11-22T13:31:27.228Z"
         },
+        "Giống sao biển, nhím biển đi bằng những bàn chân nhỏ xíu.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "giống sao biển nhiếm biển đi bằng những bàn chân nhỏ xíu",
+            "giống sao biển nhiếm biển đi bằng những bàn chân nhỏ xíu"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-11-25T15:23:24.359Z"
+        },
         "Gà bới đất tìm giun.": {
           "variant": 3,
           "flags_before": [
@@ -16118,6 +16390,25 @@
             4
           ],
           "chosen_at": "2026-11-18T20:03:42.039Z"
+        },
+        "Gà con tự mổ vỏ trứng để chui ra.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "gà con tự mổ vỏ trứng để chui ra",
+            "gà con tự mổ vỏ trứng để chui ra"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-11-25T15:23:24.357Z"
         },
         "Gà dùng mắt để tìm hạt thóc.": {
           "variant": 4,
@@ -25274,6 +25565,27 @@
           ],
           "chosen_at": "2026-11-02T07:27:17.369Z"
         },
+        "Ngay ngày đầu tiên, gà con đã biết đi và biết mổ.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "ngay ngày đầu tiên già con đã biết đi và biết mổ",
+            "ngay ngày đầu tiên già con đã biết đi và biết mổ"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-11-25T15:15:00.946Z"
+        },
         "Nghiên cứu đá Mặt Trăng": {
           "variant": 2,
           "flags_before": [
@@ -26866,6 +27178,25 @@
             4
           ],
           "chosen_at": "2026-11-18T20:03:42.080Z"
+        },
+        "Nòng nọc mọc chân, rồi mất cái đuôi.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "nòng nọc mọc chân rồi mất cái đuôi",
+            "nòng nọc mọc chân rồi mất cái đuôi"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-11-25T15:23:24.359Z"
         },
         "Nòng nọc nở ra từ trứng dưới nước.": {
           "variant": 3,
@@ -34988,6 +35319,25 @@
           ],
           "chosen_at": "2026-11-14T06:36:14.626Z"
         },
+        "Trâu rất thích đầm mình trong bùn cho mát.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "châu rất thích đầm mình trong bùn cho mát",
+            "châu rất thích đầm mình trong bùn cho mát"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-11-25T15:23:24.356Z"
+        },
         "Trèo lên vách đá": {
           "variant": 1,
           "flags_before": [
@@ -36785,6 +37135,27 @@
           ],
           "chosen_at": "2026-11-16T11:17:44.952Z"
         },
+        "Voọc leo lên cây cao để ăn lá.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "vọt leo lên cây cao để ăn lá",
+            "vọt leo lên cây cao để ăn lá"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-11-25T15:15:00.951Z"
+        },
         "Voọc leo trèo và kiếm ăn trên cây rừng.": {
           "variant": 0,
           "flags_before": [
@@ -36952,6 +37323,27 @@
             4
           ],
           "chosen_at": "2026-11-14T05:58:41.978Z"
+        },
+        "Voọc tự tìm lấy mọi thức ăn của mình.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "vọc tự tìm lấy mọi thức ăn của mình",
+            "vọc tự tìm lấy mọi thức ăn của mình"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-11-25T15:23:24.356Z"
         },
         "Voọc và chim sống trong rừng.": {
           "variant": 0,
@@ -53604,6 +53996,27 @@
             4
           ],
           "chosen_at": "2026-11-24T09:21:38.663Z"
+        },
+        "Đôi chân dài giúp tuần lộc đi trên tuyết.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "đôi chân dài giúp tuần lọc đi trên tuyết",
+            "đôi chân dài giúp tuần lọc đi trên tuyết"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-11-25T15:26:57.906Z"
         },
         "Đôi cánh lớn để bay, không phải để bơi.": {
           "variant": 0,

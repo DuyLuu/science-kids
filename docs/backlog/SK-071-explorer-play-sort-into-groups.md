@@ -202,6 +202,7 @@ Bước 2:
 - Không phụ thuộc SK-069, SK-070. Có thể làm song song, nhưng không sửa chung file `ExplorerLearnStep`.
 - *(PM 25/11, nghiệm thu SK-070 lô 0)* SK-070 lô 1 cũng sửa 8 file bài của #1 (mục Học, `fact`). Hai phiên không sửa cùng một file một lúc: SK-070 lô 1 làm #2 trước, #1 sau khi bước 1 ở đây soạn xong #1 (hoặc ngược lại, ai vào trước ghi vào ticket mình). Bảng hệ quả SK-070 lô 0 có dòng dựa vào khay Chơi cũ của #4 (món bẫy chim cánh cụt bài 1, gấu trắng bài 2; lời nhắn cá voi bài 2; nhóm vượn, hồng hoàng bài 3; món cò bài 4; cá hề bài 5): khi bước 2 đổi Chơi của #4, content-editor rà lại các dòng đó.
 
+- *(content-editor 25/11)* SK-070 lô 1 đã sửa mục Học (thêm `fact`, dòng `>`; không đụng khối `### tray`) của 8 bài `goi-ten-va-nhom-dong-vat/01`–`08` ngày 25/11 (thêm gợi ý câu q2 bài 07).
 - *(PM 25/11)* [SK-072](SK-072-play-tray-refuse-wrong-fade-zoom.md) đã làm khay Explorer hiện tại chỉ cần chọn đủ món đúng (`success_when: fill_no_limit`, không đòi mỗi nhóm một món, bỏ chip nhóm); món sai (`limit`) không vào khay ở mọi nhóm tuổi. Khi Duy thử mẫu #1 của SK-071, so với khay SK-072. SK-071 vẫn giữ, không huỷ. Phần sửa khay #1 của SK-072 sẽ bị bước 1 ở đây thay.
 - *(PM 25/11, nghiệm thu SK-072)* Bỏ luật "đủ nhóm" làm Chơi mất ý chính ở **19 bài Explorer**; danh sách đầy đủ ở SK-072 mục "Nghiệm thu PM (25/11)". Dạng giỏ phải lấy lại ý đó: mỗi nhóm `required` thành một giỏ.
   - Bước 1 lấy lại `goi-ten-va-nhom-dong-vat/03` (`all_birds_fly`), `/06`.

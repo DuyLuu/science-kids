@@ -100,6 +100,7 @@ feedback_false.vi: Cây non thiếu nước sẽ héo khô.
 
 > Ba ô: đang sống, đã chết, chưa từng sống. Ô "Alive" và ô "Dead" cùng nói về chiếc lá, để bé thấy "đã chết" là "đã từng sống".
 > Ô "Never alive" sửa `non_living_means_dead`: vật chưa từng sống thì không chết được.
+> SK-070 lô 1 (25/11, nháp AI): mỗi ô có thêm `fact` ("Bé có biết?"); ô có `fact` thì app không đọc `examples` nữa. Theo brief PM, ba `fact` không nói về cái chết: ô "Dead" nói giun kéo lá khô xuống đất (lá khô có ích cho vật đang sống), không nói vì sao lá chết. Câu q5 (cành khô đã chết) trước dựa vào ví dụ hai ô "Dead" ("a dry stick"); nay là câu suy luận DOK 2 từ câu chính ô "Dead" (từng sống, nay không) và gợi ý "grew once, but not now"; giải thích của câu q5 dạy lại ý này. Bảng hệ quả ở SK-070 mục "Content-editor lô 1".
 
 ### explore
 id: 808e93a3-9a65-4568-be1a-453707a05b55
@@ -115,6 +116,10 @@ label.vi: Đang sống
 color: gi_dong
 sentence.en: This green leaf is living now. It can grow.
 sentence.vi: Chiếc lá xanh này đang sống. Lá còn lớn lên được.
+fact.en: Leaves turn to face the light.
+fact.vi: Lá cây xoay mình về phía ánh sáng.
+> [CẦN KIỂM] Lá và ngọn cây quay dần về phía có ánh sáng. Nguồn (đã mở 25/11): New York Botanical Garden, LibAnswers, "Phototropism", https://libanswers.nybg.org/faq/222884 (trang lấy ví dụ "…leaves that orient their flat surfaces towards the light.").
+> Câu chính chín từ, nên `fact` sáu từ (chữ in mười lăm). Nối bài hai (cây cũng cử động). Luật 7: ảnh tĩnh, không thấy lá xoay.
 image.brief: [ảnh] Một cành cây bàng có những chiếc lá xanh to còn trên cây, ảnh ngang, chụp gần; nền trời hoặc tán lá mờ; không có người, không có chữ. Từ khoá tìm ảnh (EN): Terminalia catappa green leaves branch
 image.alt.en: Green leaves on a branch
 image.alt.vi: Lá xanh trên cành cây
@@ -132,6 +137,11 @@ label.vi: Đã chết
 color: nau_dat
 sentence.en: This leaf was alive once. Now it is not.
 sentence.vi: Chiếc lá này đã từng sống. Bây giờ không còn sống nữa.
+fact.en: Worms pull dry leaves underground.
+fact.vi: Giun đất kéo lá khô xuống hang của mình.
+> [CẦN KIỂM] Giun đất kéo lá rụng xuống hang trong đất. Nguồn (đã mở 25/11): Missouri Department of Conservation, "Earthworms", https://mdc.mo.gov/discover-nature/field-guide/earthworms ("…eats dead leaves at the soil surface, sometimes dragging the leaves down into its burrows."); Washington State University, Ask Dr. Universe, "Worms", https://askdruniverse.wsu.edu/2021/05/14/worms-2/ ("Worms sometimes bring leaves and grasses down into their burrows…").
+> Câu chính chín từ, nên `fact` năm từ (chữ in mười bốn). Không nói về cái chết (brief PM lô 1); nối với giun ở bài sáu, bảy. Luật 7: ảnh chỉ có chiếc lá khô, không có giun.
+> VI đổi 25/11 theo tester lô 1 (Whisper nghe "xuống dưới đất" thành "dùng đất"): "Giun đất kéo lá khô xuống dưới đất." → "Giun đất kéo lá khô xuống hang của mình." Sát nguồn MDC ("dragging the leaves down into its burrows"); EN "underground" cùng ý.
 image.brief: Dùng lại hình `tray_dry_leaf` ở bài `da-va-dat/hoa-thach-hinh-thanh-the-nao`. Từ khoá tìm ảnh (EN): dry fallen leaf on ground top view
 image.alt.en: A dry fallen leaf
 image.alt.vi: Chiếc lá khô vừa rụng
@@ -149,6 +159,10 @@ label.vi: Chưa từng sống
 color: cham
 sentence.en: This stone was never alive. It cannot die.
 sentence.vi: Hòn đá này chưa bao giờ sống, nên không thể chết.
+fact.en: Stones get smooth as water rolls them.
+fact.vi: Hòn đá nhẵn dần khi nước cuốn nó lăn đi lăn lại.
+> [CẦN KIỂM] Đá ở sông, suối bị nước cuốn lăn, cọ vào nhau nên tròn, nhẵn dần. Nguồn (đã mở 25/11): National Park Service (Zion), video, https://www.nps.gov/media/video/view.htm?id=27C873CB-155D-451F-6707380D4C1BBE6B ("The river's tumbling action smoothes jagged rocks to rounded stones."); National Park Service, Great Smoky Mountains, "Geology", https://www.nps.gov/grsm/learn/nature/geology.htm ("The boulders are carried downstream, rounded…").
+> Ảnh hòn đá cuội nhẵn: câu khớp ảnh. Không nói về cái chết. Chữ in mười lăm từ (câu chính tám, `fact` bảy). Câu q3 (chai nhựa chưa từng sống) dựa vào câu chính ô này và quả bóng ở bài một, không cần ví dụ chai nhựa.
 image.brief: Dùng lại hình `w1_stone` ở bài `ho-hap/vi-sao-ta-phai-tho`. Từ khoá tìm ảnh (EN): smooth pebble stone sand
 image.alt.en: A smooth stone
 image.alt.vi: Hòn đá cuội

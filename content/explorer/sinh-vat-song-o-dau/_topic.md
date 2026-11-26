@@ -61,7 +61,7 @@ statement.en: A habitat is just where an animal sleeps.
 statement.vi: Nơi sống chỉ là chỗ con vật ngủ.
 correction.en: A habitat gives food, water and hiding places.
 correction.vi: Nơi sống cho con vật thức ăn, nước và chỗ trốn.
-note: Theo sườn bài 4 (Oak: nơi sống chỉ là "cái nhà" của con vật; nơi sống chỉ chia nóng, lạnh). Dạy ở bài 4: ý chính 2, ví dụ của bốn ô Học (nước để bơi, cây để leo, chỗ để trốn, thức ăn), câu q6 gắn key này ("A frog finds food in its pond.", Đúng). Vế "chỉ có nóng, lạnh" sửa bằng cách chọn bốn nơi sống khác nhau theo ướt, khô, mặn, ngọt (bài 4, bài 5), không có câu riêng. "Habitat" dịch "nơi sống", không dịch "nhà". Nháp AI 14/11/2026.
+note: Theo sườn bài 4 (Oak: nơi sống chỉ là "cái nhà" của con vật; nơi sống chỉ chia nóng, lạnh). Dạy ở bài 4: ý chính 2, ví dụ của bốn ô Học (nước để bơi, cây để leo, chỗ để trốn, thức ăn; từ SK-070 lô 1, 25/11, là `fact` hai ô "Pond" và "Forest"), câu q6 gắn key này ("A frog finds food in its pond.", Đúng). Vế "chỉ có nóng, lạnh" sửa bằng cách chọn bốn nơi sống khác nhau theo ướt, khô, mặn, ngọt (bài 4, bài 5), không có câu riêng. "Habitat" dịch "nơi sống", không dịch "nhà". Nháp AI 14/11/2026.
 
 ### plants_grow_anywhere
 id: 1cc283cb-1b65-416e-b30d-493090e5906b
@@ -341,7 +341,7 @@ Cần ios-dev thêm khoá `collectible.set.living_things` (đề xuất "Living 
 
 - **Cái chết (bài 3):** chỉ lá, cành, vỏ sò (vỏ sò chỉ là chữ). Không con vật chết, không thú cưng, không xương; không nói vì sao vật chết; giọng đọc bình thường. Không gắn cờ `sensitive` (cờ đó ẩn bài); đề xuất PM ghi một dòng cho phụ huynh ở màn chủ đề nếu cần.
 - **Con vật nhỏ, lật đá (bài 6, 7):** không câu nào bảo bé tự lật đá, bắt con vật; mọi lời rủ quan sát kèm "đi cùng người lớn", "chỉ nhìn, không bắt", "đặt lại chỗ cũ". Ảnh không có rết, bọ cạp, rắn, nhện lông to. Không nói "rết, bọ cạp" trong chữ bé nghe để khỏi doạ.
-- **Cây trinh nữ (bài 2):** không rủ bé chạm; ví dụ nhắc "thân cây có gai nhỏ".
+- **Cây trinh nữ (bài 2):** không rủ bé chạm; ví dụ nhắc "thân cây có gai nhỏ". Từ SK-070 lô 1 (25/11) app không đọc `examples` ở ô có `fact`, nên lời nhắc này ở `fact` ô "Sensitive plant" ("Its stem hides tiny, sharp thorns.").
 - **Lửa, thuốc sâu, rác (bài 7):** chỉ là món bẫy bằng ảnh vật, không có người làm việc đó, không cảnh cháy lớn. Nhặt rác luôn "cùng người lớn".
 - **Thiên tai:** không có lũ lụt, bão (trẻ miền Trung có thể vừa trải qua). Mối đe doạ chỉ là việc con người tránh được.
 

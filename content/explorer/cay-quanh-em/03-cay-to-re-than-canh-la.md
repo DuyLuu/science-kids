@@ -80,7 +80,7 @@ explanation_wrong.en: This is true. Ants walk up and down trunks.
 explanation_wrong.vi: Câu này đúng. Kiến bò lên bò xuống thân cây.
 feedback_false.en: A tree trunk is a home for ants.
 feedback_false.vi: Thân cây là nơi sống của kiến.
-> Câu viết lại câu chính ô `explore_trunk` của bài nguồn ("Ants walk up and down tree trunks."), không chép. `explanation_correct` dùng lại ý ví dụ hai ô đó.
+> Câu viết lại câu chính ô `explore_trunk` của bài nguồn ("Ants walk up and down tree trunks."), không chép. `explanation_correct` dùng lại ý ví dụ hai ô đó (từ SK-070 lô 1 app không đọc ví dụ này; giải thích bé nghe sau khi chọn nên vẫn dạy được ý mới).
 
 ## Học
 

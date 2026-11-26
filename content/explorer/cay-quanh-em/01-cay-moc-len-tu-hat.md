@@ -58,7 +58,7 @@ explanation_wrong.en: This is false. Young plants grow bigger.
 explanation_wrong.vi: Câu này sai. Cây non sẽ lớn dần.
 feedback_true.en: A rice plant grows tall, day by day.
 feedback_true.vi: Cây lúa lớn cao lên từng ngày.
-> Câu khẳng định, đáp án Sai ("forever" không phải chữ phủ định). Câu mới, không chép câu q5, q6 hay từ `grow` của bài nguồn. Gợi ý nhắc ví dụ "a rice plant grows tall" của ô Plants bài nguồn.
+> Câu khẳng định, đáp án Sai ("forever" không phải chữ phủ định). Câu mới, không chép câu q5, q6 hay từ `grow` của bài nguồn. Gợi ý nhắc ví dụ "a rice plant grows tall" của ô Plants bài nguồn (từ SK-070 lô 1, 25/11, app không đọc ví dụ đó; gợi ý vẫn đúng vì cây lúa ngoài đồng là cảnh bé quen, và câu chính ô Plants "They grow." đủ cho câu này).
 
 ### w2
 id: 3167f110-42d1-4617-b912-3f0e61edcb48

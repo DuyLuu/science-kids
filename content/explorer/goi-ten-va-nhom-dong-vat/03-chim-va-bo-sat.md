@@ -100,6 +100,7 @@ feedback_true.vi: Voọc sống tự do, xa nhà của người.
 ## Học
 
 > Bốn ô, từ cụ thể tới trừu tượng: chim (lông vũ, cánh, mỏ), chim không biết bay (`all_birds_fly`), bò sát (da khô, vảy), trứng.
+> SK-070 lô 1 (25/11, nháp AI): mỗi ô có thêm `fact` ("Bé có biết?"); ô có `fact` thì app không đọc `examples` nữa. Ý quiz cần đã chuyển: "cánh giúp chim cánh cụt bơi" (câu w2 bài 2 *Những nơi sống trên Trái Đất*, câu w2 bài một *Thời tiết và các mùa*) vào `fact` ô "Some birds cannot fly"; "cá sấu là bò sát" (câu q2, câu w2 bài sáu) vào `fact` ô "Reptiles"; "gà con chui ra từ trứng" (câu q4) vào `fact` ô "Eggs". Câu q5 (rùa là bò sát) vẫn là DOK 2: bé nhìn da có vảy. Bảng hệ quả ở SK-070 mục "Content-editor lô 1".
 
 ### explore
 id: f8d87a9a-f3df-48d4-aa44-e073e47296a7
@@ -115,6 +116,10 @@ label.vi: Chim
 color: vang_hoe
 sentence.en: Birds have feathers, wings and a beak.
 sentence.vi: Chim có lông vũ, có cánh và có mỏ.
+fact.en: Ducks spread oil on feathers to stay dry.
+fact.vi: Vịt chải dầu lên lông để giữ mình khô ráo.
+> [CẦN KIỂM] Vịt rỉa lông, phết dầu từ tuyến dầu lên lông; nước trôi khỏi lưng. Nguồn (đã mở 25/11): Missouri Department of Conservation, "Water off a duck's back", https://mdc.mo.gov/blogs/discover-nature-notes/water-ducks-back ("Ducks dip their bills into it and spread it over their feathers from head to tail." · "…keeping them dry, warm, and afloat."). Lưu ý chuyên môn (agent web): có nghiên cứu cho rằng cấu tạo sợi lông mới là lý do chính lông không thấm nước, dầu giúp giữ lông tốt; câu cho bé năm đến bảy tuổi vẫn chấp nhận được, người duyệt xem.
+> Ảnh con vịt đứng trên cỏ: câu nói về chính con trong ảnh. Chữ in mười lăm từ.
 image.brief: Dùng lại hình `w1_duck` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): duck standing pond bank
 image.alt.en: A duck standing on the grass
 image.alt.vi: Con vịt đứng trên bãi cỏ
@@ -133,6 +138,10 @@ label.vi: Có chim không biết bay
 color: cham
 sentence.en: A penguin is a bird. It swims.
 sentence.vi: Chim cánh cụt là chim. Chim cánh cụt bơi rất giỏi.
+fact.en: Its wings work like paddles in water.
+fact.vi: Cánh chim cánh cụt như mái chèo dưới nước.
+> [CẦN KIỂM] Chim cánh cụt dùng đôi cánh cứng, dẹt như mái chèo để bơi. Nguồn (đã mở 25/11): SeaWorld Parks, "Penguin: Physical characteristics", https://seaworld.org/animals/all-about/penguin/physical-characteristics/ ("Wings are modified into paddle-like flippers."); NOAA Ocean Service, "Can penguins fly?", https://oceanservice.noaa.gov/facts/penguinsfly.html ("…the wing structures of penguins are evolved for swimming…"); phụ: Australian Antarctic Division, "Penguins", https://www.antarctica.gov.au/about-antarctica/animals/penguins/ ("propel themselves with their flippers").
+> `fact` mang ý của ví dụ hai ("its wings help it swim"), thêm cách so với vật quen (mái chèo): câu w2 bài 2 *Những nơi sống trên Trái Đất* ("A penguin uses its wings to swim.") và câu w2 bài một *Thời tiết và các mùa* (giải thích "uses its wings to swim") cần (ngoại lệ luật 4). Ảnh chim cánh cụt bơi, cánh dang như mái chèo: khớp. VI nói rõ "chim cánh cụt" thay chữ "Its". VI rút 25/11 theo tester lô 1 (góp ý): bản trước "Đôi cánh của chim cánh cụt như mái chèo khi ở dưới nước." làm trang VI dài 11,2 s, dài nhất lô.
 image.brief: [ảnh] Một con chim cánh cụt đang bơi dưới nước trong xanh, nhìn ngang, thấy cả con và đôi cánh dang ra như mái chèo; không có người, không có kính bể có chữ, không có chữ. Từ khoá tìm ảnh (EN): penguin swimming underwater
 image.alt.en: A penguin swimming
 image.alt.vi: Chim cánh cụt đang bơi
@@ -153,6 +162,10 @@ label.vi: Bò sát
 color: nau_dat
 sentence.en: Reptiles have dry skin with scales.
 sentence.vi: Bò sát có da khô phủ vảy.
+fact.en: Crocodiles are reptiles with big, tough scales.
+fact.vi: Cá sấu là bò sát, có lớp vảy to và cứng.
+> [CẦN KIỂM] Cá sấu là bò sát; da có vảy to, dày, cứng. Nguồn (đã mở 25/11): Animal Diversity Web, "Crocodylia", https://animaldiversity.org/accounts/Crocodylia/ ("heavy scales which function as armor"); Animal Diversity Web, "Crocodylus siamensis", https://animaldiversity.org/accounts/Crocodylus_siamensis/ (cá sấu Xiêm thuộc lớp Reptilia).
+> `fact` mang ý của ví dụ bốn ("a crocodile by the river"): câu q2 ("A crocodile lays eggs.", gợi ý "Is a crocodile a reptile?") và câu w2 bài sáu ("Which one is a reptile?", cá sấu) cần (ngoại lệ luật 4). Câu nói cụ thể một con, không chép chữ ý chính hai. Luật 7: ảnh con thằn lằn, không thấy cá sấu. Không trùng `fact` thẻ thạch sùng.
 image.brief: Dùng lại hình `w3_lizard` ở bài `khung-long/khung-long-la-gi`. Từ khoá tìm ảnh (EN): common sun skink Eutropis multifasciata on rock
 image.alt.en: A lizard on a rock
 image.alt.vi: Con thằn lằn trên hòn đá
@@ -172,6 +185,10 @@ label.vi: Trứng
 color: do_son
 sentence.en: Birds lay eggs. Most reptiles do, too.
 sentence.vi: Chim đẻ trứng. Phần lớn bò sát cũng đẻ trứng.
+fact.en: Chicks peck their way out of eggs.
+fact.vi: Gà con tự mổ vỏ trứng để chui ra.
+> [CẦN KIỂM] Gà con dùng mỏ (có "răng trứng" nhỏ ở đầu mỏ) mổ vỡ vỏ để ra ngoài. Nguồn (đã mở 25/11): Extension Foundation (Poultry), "Avian embryology", https://poultry.extension.org/articles/poultry-anatomy/avian-embryology ("breaks through the shell (called pipping) using its 'egg tooth'" · "cuts around the surface of the shell").
+> `fact` mang ý của ví dụ ba ("a chick comes out of an egg"), cụ thể hơn: câu q4 (trứng, gà con, gà mái) cần (ngoại lệ luật 4). Câu không nói thứ tự lớn lên, để câu q4 vẫn là DOK 2. Luật 7: ảnh trứng trong ổ rơm, không thấy gà con.
 image.brief: [ảnh] Một ổ rơm có ba bốn quả trứng gà màu nâu nhạt, chụp chéo từ trên xuống; không có gà, không có tay người, không có chữ hay số viết trên trứng. Từ khoá tìm ảnh (EN): hen eggs straw nest
 image.alt.en: Eggs in a nest of straw
 image.alt.vi: Trứng trong ổ rơm
@@ -438,7 +455,7 @@ explanation_correct.en: Yes! Egg, then chick, then hen.
 explanation_correct.vi: Đúng rồi! Quả trứng, rồi gà con, rồi gà mái.
 explanation_wrong.en: The order is egg, chick, hen.
 explanation_wrong.vi: Thứ tự là quả trứng, gà con, gà mái.
-> DOK 2: sắp xếp theo ý "chim đẻ trứng" (ý chính ba, ví dụ ba của ô "Eggs"). Không dạy vòng đời đầy đủ (để dành *Lớn lên*, Explorer số 8 trong danh mục). Thẻ trong file không theo thứ tự đúng.
+> DOK 2: sắp xếp theo ý "chim đẻ trứng" (ý chính ba; `fact` ô "Eggs" "Chicks peck their way out of eggs." từ SK-070 lô 1, trước là ví dụ ba). Không dạy vòng đời đầy đủ (để dành *Lớn lên*, Explorer số 8 trong danh mục). Thẻ trong file không theo thứ tự đúng.
 > Hình câu hỏi là sân nhà trống, không dùng ảnh gà mẹ và gà con của bài một (có sẵn hai trong ba thẻ).
 
 #### item q4_chick
