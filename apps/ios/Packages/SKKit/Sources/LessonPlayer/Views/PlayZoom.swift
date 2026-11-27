@@ -12,24 +12,45 @@ import SwiftUI
 /// carries the đỏ son check seal on the sheet's corner. VoiceOver: a modal; focus on the
 /// picture (its label is the name), then the speaker, then close; the escape gesture closes.
 /// SK-072: the caller fades the whole view (veil and sheet together) in and out; nothing scales.
+/// SK-073 C: an item not picked yet (a `limit` one too: the shelf stays neutral) has a big Pick
+/// button under the name row (`TwoLayerButton` primary, the check icon); a picked one has the seal
+/// and no button. The button takes one press. VoiceOver order: picture, speaker, Pick, close.
+/// SK-071 (designer 27/11, direction 1): the baskets pass `choices` (a row of small baskets) in
+/// place of the Pick button, with their height (`choicesHeight`) and the picture's cap.
 struct PlayZoomSheet: View {
-    let item: TrayItem
+    let item: any PlayPictureItem
     let picked: Bool
     let isExplorer: Bool
     let mode: LanguageMode
     let showsSecond: Bool
+    /// SK-073 C6: the Pick button bobs once after the sheet faded in (the caller passes `false`
+    /// under Reduce Motion).
+    var nudgePick = false
     let onListen: () -> Void
+    let onPick: () -> Void
     let onClose: () -> Void
+    /// SK-071: what replaces the Pick button (the small baskets), `nil` for the tray.
+    var choices: AnyView?
+    /// The height `choices` takes under the name row (the Pick button: one touch target).
+    var choicesHeight: CGFloat?
+    /// SK-071: the photo's largest side on this sheet (iPhone 300), under the usual caps.
+    var pictureCap: CGFloat?
     @Environment(\.layoutMetrics) private var metrics
     @Environment(\.ageGroup) private var ageGroup
     @AccessibilityFocusState private var pictureFocused: Bool
+    @State private var pressed = false
+    @State private var nudge = 0
 
     var body: some View {
         GeometryReader { proxy in
             let maxWidth = min(metrics.isRegular ? PlayZoomMetrics.pictureMaxWidthRegular : PlayZoomMetrics.pictureMaxWidth,
                                proxy.size.width - 2 * PlayZoomMetrics.sideInset)
+            // SK-073: room for the Pick button too (always kept, so an item's picture is as big
+            // picked or not), so the sheet stays in the safe area without scrolling.
+            let actionHeight = choicesHeight ?? ageGroup.touchTarget
             let maxHeight = min(metrics.isRegular ? PlayZoomMetrics.pictureMaxHeightRegular : PlayZoomMetrics.pictureMaxHeight,
-                                proxy.size.height - 2 * ageGroup.touchTarget - PlayZoomMetrics.textAndGaps)
+                                proxy.size.height - 2 * ageGroup.touchTarget - actionHeight - PlayZoomMetrics.textAndGaps,
+                                pictureCap ?? .infinity)
             ZStack {
                 Tokens.Palette.thanTre.opacity(PlayZoomMetrics.veilOpacity)
                     .ignoresSafeArea()
@@ -42,6 +63,7 @@ struct PlayZoomSheet: View {
                 // Close: the screen's top right corner, level with the step's back button.
                 PaperIconButton(.close, accessibilityLabel: Text("lesson.play.a11y.zoom_close"), action: onClose)
                     .accessibilityIdentifier("lesson.play.zoom.close")
+                    .accessibilitySortPriority(PlayZoomMetrics.focusClose)
                     .padding(.top, metrics.contentInsets.top)
                     .padding(.trailing, metrics.contentInsets.trailing + metrics.frameMinX)
                     .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .topTrailing)
@@ -52,6 +74,11 @@ struct PlayZoomSheet: View {
         .accessibilityAction(.escape, onClose)
         .accessibilityIdentifier("lesson.play.zoom")
         .onAppear { pictureFocused = true }
+        .task {
+            guard nudgePick, !picked || choices != nil else { return }
+            try? await Task.sleep(for: .seconds(PlayDragMetrics.zoomOpen))
+            nudge += 1
+        }
     }
 
     private var radius: CGFloat { isExplorer ? Tokens.Radius.explorer : Tokens.Radius.discoverer }
@@ -67,10 +94,14 @@ struct PlayZoomSheet: View {
                 .accessibilityValue(picked ? Text("lesson.play.a11y.picked") : Text(verbatim: ""))
                 .accessibilityAddTraits(.isImage)
                 .accessibilityFocused($pictureFocused)
+                .accessibilitySortPriority(PlayZoomMetrics.focusPicture)
             HStack(alignment: .center, spacing: Tokens.Space.s10) {
                 VStack(alignment: .leading, spacing: Tokens.Space.s2) {
                     Text(verbatim: mode.sentence(item.label))
                         .typography(isExplorer || metrics.isRegular ? Tokens.Typography.titleXl : Tokens.Typography.titleL)
+                        // Duy 27/11: without a colour the name took the system `.primary` (white in
+                        // dark mode) on the paper sheet, which stays light.
+                        .foregroundStyle(Tokens.Role.textPrimary)
                         .fixedSize(horizontal: false, vertical: true)
                     if showsSecond, mode.secondSentence(item.label) != mode.sentence(item.label) {
                         Text(verbatim: mode.secondSentence(item.label))
@@ -93,8 +124,17 @@ struct PlayZoomSheet: View {
                 .accessibilityLabel(Text("lesson.play.a11y.zoom_speaker"))
                 .accessibilityAddTraits(.startsMediaSession)
                 .accessibilityIdentifier("lesson.play.zoom.listen")
+                .accessibilitySortPriority(PlayZoomMetrics.focusSpeaker)
             }
             .padding(.horizontal, Tokens.Space.s4)
+            if let choices {
+                choices
+                    .phaseAnimator([1.0, PlayDragMetrics.nudgeScale, 1.0], trigger: nudge) { view, scale in
+                        view.scaleEffect(scale)
+                    } animation: { _ in .easeInOut(duration: PlayDragMetrics.nudgeStep) }
+            } else if !picked {
+                pickButton
+            }
         }
         .padding(PlayZoomMetrics.sheetPadding)
         .frame(width: maxWidth + 2 * PlayZoomMetrics.sheetPadding)
@@ -121,6 +161,38 @@ struct PlayZoomSheet: View {
     }
 }
 
+extension PlayZoomSheet {
+    /// SK-073 C2–C3: "Pick it" / "Chọn" / "Pick it · Chọn" in the profile's language mode (from
+    /// each `.lproj`, like the hint); the VoiceOver label in the device's language.
+    fileprivate var pickButton: some View {
+        let en = PlayHintText.text(PlayPickTitle.key, language: "en")
+        let vi = PlayHintText.text(PlayPickTitle.key, language: "vi")
+        return TwoLayerButton(role: .primary) {
+            guard !pressed else { return }  // one press per sheet: a double tap adds one item
+            pressed = true
+            onPick()
+        } label: {
+            PaperButtonLabel(Text(verbatim: PlayPickTitle.title(en: en, vi: vi, mode: mode, isExplorer: isExplorer)),
+                             icon: .check, leadingIcon: true)
+        }
+        .phaseAnimator([1.0, PlayDragMetrics.nudgeScale, 1.0], trigger: nudge) { view, scale in
+            view.scaleEffect(scale)
+        } animation: { _ in .easeInOut(duration: PlayDragMetrics.nudgeStep) }
+        .accessibilityLabel(Text("lesson.play.a11y.pick"))
+        .accessibilityIdentifier("lesson.play.zoom.pick")
+        .accessibilitySortPriority(PlayZoomMetrics.focusPick)
+    }
+}
+
+/// What the big view shows of a shelf picture: its name and its picture (a tray item, a card).
+protocol PlayPictureItem {
+    var label: Spoken { get }
+    var image: ContentImage? { get }
+}
+
+extension TrayItem: PlayPictureItem {}
+extension SortItem: PlayPictureItem {}
+
 /// Canvas numbers of the big view (designer 19/11).
 enum PlayZoomMetrics {
     static let pictureMaxWidth: CGFloat = 330
@@ -128,8 +200,14 @@ enum PlayZoomMetrics {
     static let pictureMaxWidthRegular: CGFloat = 520
     static let pictureMaxHeightRegular: CGFloat = 640
     static let pictureMinHeight: CGFloat = 160
-    /// Room for the name row, the gaps and the sheet's padding under the picture.
-    static let textAndGaps: CGFloat = 120
+    /// Room for the name row, the gaps and the sheet's padding under the picture, and (SK-073)
+    /// the Pick button's gap and its lower layer; the button's own height is one more touch target.
+    static let textAndGaps: CGFloat = 140
+    /// SK-073 C5: VoiceOver order in the sheet (higher first): picture, speaker, Pick, close.
+    static let focusPicture: Double = 4
+    static let focusSpeaker: Double = 3
+    static let focusPick: Double = 2
+    static let focusClose: Double = 1
     static let sideInset: CGFloat = 20
     static let sheetPadding: CGFloat = 10
     static let veilOpacity: Double = 0.66
@@ -173,9 +251,12 @@ enum PlayHintText {
 /// in): it taps the first shelf picture, then holds it and drags it to the tray, twice, then
 /// fades (designer timings); the only repeating motion of the screen. Reduce Motion: still, on
 /// the picture, with its tap ring.
+/// SK-073 D2 (after T5): `drags == false` (the first hint, whose words only say "tap, then the
+/// tick"): the hand only taps, a round as long as before, and no step numbers.
 struct PlayHintHand: View {
     let from: CGPoint
     let to: CGPoint
+    var drags = true
     let reduced: Bool
     let onDone: () -> Void
     @Environment(\.layoutMetrics) private var metrics
@@ -204,14 +285,16 @@ struct PlayHintHand: View {
                     x: point.x - PlayHintMetrics.fingertip.x * scale + size.width / 2,
                     y: point.y - PlayHintMetrics.fingertip.y * scale + size.height / 2
                 )
-            // The step's number on a than tre seal, beside the fingertip.
-            Text(verbatim: "\(step)")
-                .typography(Tokens.Typography.label, fixedBox: true)
-                .foregroundStyle(Tokens.Role.textOnAccent)
-                .frame(width: PlayHintMetrics.numberSeal, height: PlayHintMetrics.numberSeal)
-                .background(RoundedRectangle(cornerRadius: Tokens.Radius.tag, style: .continuous).fill(Tokens.Palette.thanTre))
-                .rotationEffect(.degrees(PlayHintMetrics.numberTilt))
-                .position(x: point.x + PlayHintMetrics.numberOffset.width * scale, y: point.y + PlayHintMetrics.numberOffset.height * scale)
+            // The step's number on a than tre seal, beside the fingertip (two steps only).
+            if drags {
+                Text(verbatim: "\(step)")
+                    .typography(Tokens.Typography.label, fixedBox: true)
+                    .foregroundStyle(Tokens.Role.textOnAccent)
+                    .frame(width: PlayHintMetrics.numberSeal, height: PlayHintMetrics.numberSeal)
+                    .background(RoundedRectangle(cornerRadius: Tokens.Radius.tag, style: .continuous).fill(Tokens.Palette.thanTre))
+                    .rotationEffect(.degrees(PlayHintMetrics.numberTilt))
+                    .position(x: point.x + PlayHintMetrics.numberOffset.width * scale, y: point.y + PlayHintMetrics.numberOffset.height * scale)
+            }
         }
         .opacity(visible ? 1 : 0)
         .task { await run() }
@@ -231,6 +314,12 @@ struct PlayHintHand: View {
             withAnimation(.easeOut(duration: 0.15)) { pressed = true }
             try? await Task.sleep(for: .milliseconds(450))
             withAnimation(.easeIn(duration: 0.15)) { pressed = false }
+            guard drags else {
+                // Tap only: rest as long as the drag would have taken (the round stays ~3 s).
+                try? await Task.sleep(for: .milliseconds(PlayHintMetrics.tapOnlyRest))
+                if Task.isCancelled { return }
+                continue
+            }
             try? await Task.sleep(for: .milliseconds(350))
             step = 2
             withAnimation(.easeOut(duration: 0.3)) { pressed = true }
@@ -254,6 +343,8 @@ enum PlayHintMetrics {
     static let ring: CGFloat = 56
     static let ringOpacity: Double = 0.55
     static let rounds = 2
+    /// The tap-only hand's rest after its tap (the drag's 350 + 300 + 1000 + 500 ms, rounded).
+    static let tapOnlyRest = 2150
     static let stillSeconds: Double = 6
     /// Than tre seal with the step's number (`30`), above right of the fingertip.
     static let numberSeal: CGFloat = 30

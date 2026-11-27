@@ -112,7 +112,14 @@ public enum PlayDrop: Equatable, Sendable {
 /// The mascot's hint on Chơi (SK-059 §4): the first time a child profile opens Chơi on this
 /// device, and once again in an attempt when three big views closed without any pick.
 public struct PlayHintState: Equatable, Sendable {
-    public enum Line: Equatable, Sendable { case first, again }
+    public enum Line: Equatable, Sendable {
+        case first, again
+
+        /// SK-073 D2 (T5, 27/11): the hand shows what the words say. `first` no longer speaks of
+        /// dragging (tap a picture, then the tick): the hand only taps, no step numbers. `again`
+        /// still says "or drag one into a circle": the hand taps, then drags (steps 1, 2).
+        public var handDrags: Bool { self == .again }
+    }
 
     /// Big views (closed) before the reminder.
     public static let zoomsBeforeReminder = 3
@@ -147,14 +154,23 @@ public struct PlayHintState: Equatable, Sendable {
     }
 }
 
-/// Which child profiles saw the Chơi hint on this device: a small file next to the attempts
-/// (`play_hint_seen.json`), never sent to the server (B10: child data stays minimal).
+/// Which child profiles saw the Chơi hint on this device: a small file next to the attempts,
+/// never sent to the server (B10: child data stays minimal).
+///
+/// SK-073 D3: the way to pick changed (the big view's Pick button), so the hint has new lines and
+/// every child sees it once more: the flag file has a new name (`play_hint_seen_v2.json`). The
+/// SK-059 file (`play_hint_seen.json`) is no longer read and is removed when the new flag is saved.
 public struct PlayHintStore: Sendable {
+    public static let fileName = "play_hint_seen_v2.json"
+    /// SK-071: the baskets' hint (`sort_into_groups`), its own flag: another game, other words.
+    public static let sortFileName = "play_sort_hint_seen.json"
+    /// Earlier versions of the tray's flag, deleted on the next save of the tray's flag.
+    public static let retiredFileNames = ["play_hint_seen.json"]
     public let url: URL
     private static let log = Logger(subsystem: "vn.sciencekids.app", category: "lesson")
 
-    public init(directory: URL) {
-        url = directory.appendingPathComponent("play_hint_seen.json")
+    public init(directory: URL, fileName: String = PlayHintStore.fileName) {
+        url = directory.appendingPathComponent(fileName)
     }
 
     public func seen(childId: UUID) -> Bool {
@@ -167,6 +183,10 @@ public struct PlayHintStore: Sendable {
         do {
             try FileManager.default.createDirectory(at: url.deletingLastPathComponent(), withIntermediateDirectories: true)
             try JSONEncoder().encode(ids.sorted()).write(to: url, options: .atomic)
+            let directory = url.deletingLastPathComponent()
+            for name in Self.retiredFileNames where url.lastPathComponent == Self.fileName {
+                try? FileManager.default.removeItem(at: directory.appendingPathComponent(name))
+            }
         } catch {
             Self.log.error("play hint flag not saved: \(error.localizedDescription, privacy: .public)")
         }

@@ -3637,6 +3637,42 @@
         }
       }
     },
+    "lesson.play.a11y.basket_empty %@" : {
+      "comment" : "Chơi · baskets (SK-071): VoiceOver label of an empty basket; the group name comes from the content.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@, no pictures yet"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@, chưa có hình nào"
+          }
+        }
+      }
+    },
+    "lesson.play.a11y.basket_with %@ %@" : {
+      "comment" : "Chơi · baskets (SK-071): VoiceOver label of a basket that has pictures: the group name, then the names of the pictures in it.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@, has %2$@"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@, có %2$@"
+          }
+        }
+      }
+    },
     "lesson.play.a11y.pick" : {
       "comment" : "Chơi (SK-059): VoiceOver custom action, item not picked.",
       "extractionState" : "manual",
@@ -3687,6 +3723,24 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Chạm hai lần để xem to."
+          }
+        }
+      }
+    },
+    "lesson.play.a11y.sort_into %@" : {
+      "comment" : "Chơi · baskets (SK-071): VoiceOver action on a shelf picture and label of a small basket in the big view; the group name comes from the content.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Put in %@"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Xếp vào %@"
           }
         }
       }
@@ -3806,13 +3860,13 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ready to choose? Hold a picture and drag it to a circle."
+            "value" : "Ready to pick? Tap a picture, then tap the tick button. Or drag a picture to a circle."
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Em chọn được chưa? Em giữ một hình rồi kéo vào ô tròn nhé."
+            "value" : "Em chọn được chưa? Em chạm một hình, rồi bấm nút có dấu tích. Hoặc em kéo hình vào ô tròn nhé."
           }
         }
       }
@@ -3824,49 +3878,85 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Let's pick now! Hold one and drag it into a circle."
+            "value" : "Let's pick now! Tap a picture, then tap the tick. Or drag one into a circle."
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Chọn thôi nào! Em giữ một hình rồi kéo vào ô tròn nhé."
+            "value" : "Chọn thôi nào! Em chạm một hình, rồi bấm dấu tích. Hoặc em kéo hình vào ô tròn nhé."
+          }
+        }
+      }
+    },
+    "lesson.play.hint.again.sort" : {
+      "comment" : "Chơi · baskets (SK-071): the reminder after three big views with no picture sorted, printed and read (ui-voice clip by the same key); the hand only taps. Words: content/ui-voice/strings.json (content-editor 27/11); copy them character for character.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Let's fill the baskets! Tap a picture, then tap its basket."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Xếp hình vào giỏ thôi nào! Em chạm một hình, rồi chạm vào giỏ của nó nhé."
           }
         }
       }
     },
     "lesson.play.hint.first.discoverer" : {
-      "comment" : "Chơi (SK-059): the mascot's first-time hint, Discoverer.",
+      "comment" : "Chơi (SK-059): the mascot's first-time hint, Discoverer (SK-073 T5 27/11: tap, then the tick button; no drag).",
       "extractionState" : "manual",
       "localizations" : {
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tap a picture to see it up close. To pick it, hold and drag it to a circle."
+            "value" : "Tap a picture to see it up close. Then tap the tick button to pick it."
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Em chạm vào hình để xem to hơn. Muốn chọn, em giữ hình rồi kéo vào ô tròn."
+            "value" : "Em chạm hình để xem rõ. Rồi bấm nút có dấu tích để chọn."
           }
         }
       }
     },
     "lesson.play.hint.first.explorer" : {
-      "comment" : "Chơi (SK-059): the mascot's first-time hint, Explorer (content-editor 19/11).",
+      "comment" : "Chơi (SK-059): the mascot's first-time hint, Explorer (content-editor 19/11; SK-073 T5 27/11: tap, then the tick; no drag).",
       "extractionState" : "manual",
       "localizations" : {
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tap a picture to see it bigger. Hold and drag it into a circle."
+            "value" : "Tap a picture to see it bigger. Then tap the tick to pick it."
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Em chạm vào hình để xem to. Em giữ hình rồi kéo vào ô tròn."
+            "value" : "Em chạm hình để xem to. Rồi bấm dấu tích để chọn."
+          }
+        }
+      }
+    },
+    "lesson.play.hint.first.sort" : {
+      "comment" : "Chơi · baskets (SK-071): the mascot's first-time hint, printed and read (ui-voice clip by the same key); the hand only taps (SK-073 D2). Words: content/ui-voice/strings.json (content-editor 27/11); copy them character for character.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tap a picture, then tap its basket."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Em chạm một hình, rồi chạm vào giỏ của nó nhé."
           }
         }
       }
@@ -3961,6 +4051,24 @@
         }
       }
     },
+    "lesson.play.sort.pick_first" : {
+      "comment" : "Chơi · baskets (SK-071, PM decision 6): a basket tapped with no picture chosen. App line, printed in the bubble and read (ui-voice clip by the same key). Words: content/ui-voice/strings.json (content-editor 27/11); copy them character for character.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tap a picture first."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Em chạm một hình trước nhé."
+          }
+        }
+      }
+    },
     "lesson.play.tray_a11y %lld %lld" : {
       "comment" : "VoiceOver label of the places for the picks: filled / capacity.",
       "extractionState" : "manual",
@@ -3993,6 +4101,24 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Em đã chọn · chạm vào để bỏ ra"
+          }
+        }
+      }
+    },
+    "lesson.play.zoom.pick" : {
+      "comment" : "Chơi (SK-073): the big view's Pick button. Printed in the profile's language mode (read from each .lproj); same words as lesson.play.a11y.pick.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pick it"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chọn"
           }
         }
       }

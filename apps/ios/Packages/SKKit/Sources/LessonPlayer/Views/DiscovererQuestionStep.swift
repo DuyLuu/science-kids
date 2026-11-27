@@ -262,19 +262,14 @@ struct DiscovererQuestionStep: View {
     }
 
     /// The question's picture only where the answers have none (true / false; text-only choices).
+    /// SK-054: the rule is `QuestionPicture.discoverer` (unit-tested).
     private var questionPictureHeight: CGFloat? {
-        switch item.answer {
-        case .trueFalse: return DiscovererMetrics.questionPhotoHeight
-        case .singleChoice(let choice) where choice.options.contains { $0.image == nil }:
-            return DiscovererMetrics.questionPictureWithCards
-        case .multiChoice(let choice) where choice.options.contains { $0.image == nil }:
-            return DiscovererMetrics.questionPictureWithCards
-        case .orderSequence(let order) where order.items.contains { $0.image == nil }:
-            return DiscovererMetrics.questionPictureWithCards
-        case .pictureBarChart:
-            // A2 `chart-ask`: a small picture of what is asked ("sand") above the chart.
-            return DiscovererMetrics.questionPictureChart
-        default: return nil
+        switch QuestionPicture.discoverer(item.answer) {
+        case .photo?: DiscovererMetrics.questionPhotoHeight
+        case .withCards?: DiscovererMetrics.questionPictureWithCards
+        // A2 `chart-ask`: a small picture of what is asked ("sand") above the chart.
+        case .chart?: DiscovererMetrics.questionPictureChart
+        case nil: nil
         }
     }
 

@@ -37,6 +37,10 @@ public struct AttemptProgress: Codable, Hashable, Sendable {
     public var exploreSelected: String?
     /// Item keys on the meal tray, in the order they were put on.
     public var tray: [String]
+    /// SK-071: cards already in their basket (`sort_into_groups`), in the order they went in.
+    /// Optional so a progress file of an earlier build still opens; wrong counts are not kept
+    /// (PM decision 12).
+    public var sortPlaced: [SortPlacement]?
     /// The mini-game reached its goal (`xp_game_complete`).
     public var playCompleted: Bool
     /// The child left with the close button. A paused attempt waits for the child to come back;
@@ -59,6 +63,7 @@ public struct AttemptProgress: Codable, Hashable, Sendable {
         exploreSeen = []
         exploreSelected = nil
         tray = []
+        sortPlaced = nil
         playCompleted = false
         isPaused = false
     }
@@ -80,6 +85,7 @@ public struct AttemptProgress: Codable, Hashable, Sendable {
         case exploreSeen = "explore_seen"
         case exploreSelected = "explore_selected"
         case tray
+        case sortPlaced = "sort_placed"
         case playCompleted = "play_completed"
         case isPaused = "is_paused"
     }

@@ -105,6 +105,11 @@ public struct LessonPlayerView: View {
                     // SK-043 Explorer-A: back and the step squares.
                     ExplorerStepHeader(session: session, backLabel: Text("lesson.play.back"), onBack: session.backToLearn)
                 }
+            } else if let sort = session.sort {
+                // SK-071: Explorer's sort-into-baskets game.
+                SortStep(session: session, sort: sort) {
+                    ExplorerStepHeader(session: session, backLabel: Text("lesson.play.back"), onBack: session.backToLearn)
+                }
             }
         }
     }
@@ -124,6 +129,10 @@ public struct LessonPlayerView: View {
         case .play:
             if let tray = session.tray {
                 PlayStep(session: session, tray: tray) {
+                    ExplorerStepHeader(session: session, backLabel: Text("lesson.play.back"), onBack: session.backToLearn)
+                }
+            } else if let sort = session.sort {
+                SortStep(session: session, sort: sort) {
                     ExplorerStepHeader(session: session, backLabel: Text("lesson.play.back"), onBack: session.backToLearn)
                 }
             }

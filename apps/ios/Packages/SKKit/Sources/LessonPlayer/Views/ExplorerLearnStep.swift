@@ -113,7 +113,7 @@ struct ExplorerLearnStep: View {
                         .modifier(HeldShake(trigger: heldTaps, reduced: reduced))
                     } else if session.learnComplete {
                         // A lesson without "Từ mới" ends on a group page: that arrow waits too.
-                        ExplorerNextButton(label: session.tray == nil ? "lesson.explorer.play.next" : "lesson.explorer.learn.next", held: held, listening: listening) {
+                        ExplorerNextButton(label: !session.hasPlay ? "lesson.explorer.play.next" : "lesson.explorer.learn.next", held: held, listening: listening) {
                             forwardOrHold(session.advance)
                         }
                         .modifier(HeldShake(trigger: heldTaps, reduced: reduced))
@@ -224,7 +224,8 @@ struct ExplorerLearnStep: View {
     }
 
     /// The page's picture on a piece of the group's colour, the group's name on a cut tag.
-    private func pagePicture(_ group: ExploreGroup, name: String) -> some View {
+    /// `fixedHeight`: the least picture of a page that scrolls (SK-076), else it takes the room.
+    private func pagePicture(_ group: ExploreGroup, name: String, fixedHeight: CGFloat? = nil) -> some View {
         GeometryReader { proxy in
             let height = min(max(proxy.size.height, PictureBookMetrics.pagePictureMin), metrics.illustration(pictureMax))
             ContentPicture(image: group.image, color: nil, size: height - 2 * Tokens.Space.s8, box: .fillWidth)
@@ -243,7 +244,7 @@ struct ExplorerLearnStep: View {
                         .accessibilityAddTraits(.isHeader)
                 }
         }
-        .frame(minHeight: PictureBookMetrics.pagePictureMin, maxHeight: metrics.illustration(pictureMax))
+        .frame(minHeight: fixedHeight ?? PictureBookMetrics.pagePictureMin, maxHeight: fixedHeight ?? metrics.illustration(pictureMax))
     }
 
     private var radius: CGFloat { session.isExplorer ? Tokens.Radius.explorer : Tokens.Radius.discoverer }
@@ -252,9 +253,32 @@ struct ExplorerLearnStep: View {
     /// Discoverer A2 (`learn-2`): the picture first, its sentence under it on its own paper with
     /// the speaker; the examples are read after the sentence, not printed (schema v1 has no
     /// picture for an example). "Cả hai" prints English only.
-    private func discovererGroupPage(_ group: ExploreGroup) -> some View {
+    ///
+    /// SK-076 (designer 27/11, hướng A `d76-a`): a group with a `fact` has the "Bé có biết?" note
+    /// under the sentence (gap 16), Explorer's `LearnFactNote` with the Discoverer radius, in the
+    /// sentence's language only (Quyết định 3). When even the least picture does not fit, the
+    /// page scrolls (SK-070 spec 3). A group without a fact is laid out as before.
+    @ViewBuilder private func discovererGroupPage(_ group: ExploreGroup) -> some View {
+        if session.showsLearnFact, group.fact != nil {
+            ViewThatFits(in: .vertical) {
+                discovererGroupPageContent(group, pictureHeight: nil)
+                ScrollView(.vertical) {
+                    discovererGroupPageContent(group, pictureHeight: PictureBookMetrics.pagePictureMin)
+                }
+                .scrollIndicators(.hidden)
+            }
+            .accessibilityElement(children: .contain)
+            .accessibilityIdentifier("lesson.learn.group.\(group.key)")
+        } else {
+            discovererGroupPageContent(group, pictureHeight: nil)
+                .accessibilityElement(children: .contain)
+                .accessibilityIdentifier("lesson.learn.group.\(group.key)")
+        }
+    }
+
+    private func discovererGroupPageContent(_ group: ExploreGroup, pictureHeight: CGFloat?) -> some View {
         VStack(alignment: .leading, spacing: Tokens.Space.s14) {
-            pagePicture(group, name: mode.sentence(group.label))
+            pagePicture(group, name: mode.sentence(group.label), fixedHeight: pictureHeight)
             HStack(alignment: .center, spacing: Tokens.Space.s10) {
                 Text(verbatim: mode.sentence(group.sentence))
                     .typography(Tokens.Typography.itemTitle)
@@ -266,9 +290,13 @@ struct ExplorerLearnStep: View {
             .padding(EdgeInsets(top: Tokens.Space.s12, leading: Tokens.Space.s14, bottom: Tokens.Space.s12, trailing: Tokens.Space.s10))
             .paperSurface(Tokens.Role.surfacePaper, shadow: Tokens.Shadow.paper2, cornerRadius: Tokens.Radius.discoverer)
             .padding(.trailing, metrics.gridTrailingInset)
+            if session.showsLearnFact, let fact = group.fact {
+                LearnFactNote(fact: fact, mode: mode, showsSecond: false, cornerRadius: Tokens.Radius.discoverer)
+                    .padding(.top, Tokens.Space.s16 - Tokens.Space.s14)
+                    .padding(.trailing, metrics.gridTrailingInset)
+                    .reveal(order: 2)
+            }
         }
-        .accessibilityElement(children: .contain)
-        .accessibilityIdentifier("lesson.learn.group.\(group.key)")
     }
 
     /// Discoverer A2 (`learn-words`): "Từ mới", then one row per word: its picture, the English
@@ -434,6 +462,8 @@ struct LearnFactNote: View {
     let fact: Spoken
     let mode: LanguageMode
     let showsSecond: Bool
+    /// SK-076: Discoverer passes `radius.discoverer` (10), to match the sentence's paper above.
+    var cornerRadius: CGFloat = Tokens.Radius.bubble
 
     /// The tag's place from the note's top-left corner (half over the top edge).
     static let tagOffset = CGSize(width: 14, height: -13)
@@ -454,7 +484,7 @@ struct LearnFactNote: View {
         .multilineTextAlignment(.leading)
         .padding(EdgeInsets(top: Tokens.Space.s16, leading: Tokens.Space.s14, bottom: Tokens.Space.s12, trailing: Tokens.Space.s14))
         .frame(maxWidth: .infinity, alignment: .leading)
-        .paperSurface(Tokens.Role.surfacePaper, shadow: Tokens.Shadow.paper2, cornerRadius: Tokens.Radius.bubble)
+        .paperSurface(Tokens.Role.surfacePaper, shadow: Tokens.Shadow.paper2, cornerRadius: cornerRadius)
         .overlay(alignment: .topLeading) {
             PaperTag(Text("lesson.learn.fact_tag"), style: .cut(fill: Tokens.Palette.thanTre, text: Tokens.Role.textOnAccent, eyebrow: true))
                 .rotationEffect(Tokens.Shape.tiltTag)

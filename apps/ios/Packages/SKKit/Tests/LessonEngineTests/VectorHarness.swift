@@ -133,6 +133,14 @@ enum Harness {
             let tray = try strings(try field("tray", in: input))
             let taps = try strings(try field("taps", in: input))
             return json(buildTray(block: block, tray: tray, taps: taps))
+        case "sort-into-groups":
+            let block = try sortRules(try field("block", in: input))
+            let placed = try placements(try field("placed", in: input))
+            let heldValue = try field("held", in: input)
+            let held: String? = heldValue == .null ? nil : heldValue.string
+            if heldValue != .null, held == nil { throw HarnessError("held is neither a key nor null") }
+            let actions = try (field("actions", in: input).array ?? []).map(sortAction)
+            return json(sortIntoGroups(block: block, placed: placed, held: held, actions: actions, rules: try rules.decode(Rules.self)))
         case "streak":
             let dates = try strings(try field("studied_dates", in: input)).map(localDate)
             let today = try localDate(try field("today", in: input).string ?? "")
@@ -224,6 +232,48 @@ enum Harness {
         )
     }
 
+    /// `input.block` of `sort-into-groups`: `groups[].key`, `items[].key/group` (SK-071).
+    static func sortRules(_ value: JSONValue) throws -> SortRules {
+        guard let block = value.object, let groups = block["groups"]?.array, let items = block["items"]?.array else {
+            throw HarnessError("block misses groups or items")
+        }
+        return SortRules(
+            groups: try groups.map { group in
+                guard let key = group["key"]?.string else { throw HarnessError("group without key") }
+                return key
+            },
+            items: try items.map { item in
+                guard let key = item["key"]?.string, let group = item["group"]?.string else {
+                    throw HarnessError("item without key or group")
+                }
+                return SortRules.Item(key: key, group: group)
+            }
+        )
+    }
+
+    static func placements(_ value: JSONValue) throws -> [SortPlacement] {
+        guard let array = value.array else { throw HarnessError("placed is not an array") }
+        return try array.map { element in
+            guard let item = element["item"]?.string, let group = element["group"]?.string else {
+                throw HarnessError("placement without item or group: \(element)")
+            }
+            return SortPlacement(item: item, group: group)
+        }
+    }
+
+    /// `{"pick": k}`, `{"basket": g}` or `{"drag": k, "to": g | null}`; anything else (a "remove"
+    /// move, say) is refused: the vector never has one.
+    static func sortAction(_ value: JSONValue) throws -> SortAction {
+        guard let object = value.object, object.count <= 2 else { throw HarnessError("bad action \(value)") }
+        if object.count == 1, let item = object["pick"]?.string { return .pick(item) }
+        if object.count == 1, let group = object["basket"]?.string { return .basket(group) }
+        if let item = object["drag"]?.string, let to = object["to"] {
+            if to == .null { return .drag(item, to: nil) }
+            if let group = to.string { return .drag(item, to: group) }
+        }
+        throw HarnessError("bad action \(value)")
+    }
+
     static func attempt(_ value: JSONValue) throws -> LessonAttempt {
         guard let object = value.object,
               let id = object["attempt_id"]?.string,
@@ -301,6 +351,21 @@ enum Harness {
                 "missing": .array(state.missing.map(JSONValue.string)),
                 "has_limited": .bool(state.hasLimited),
                 "success": .bool(state.success),
+                "message": .string(state.message.code),
+            ])
+        case .failure(let error): .object(["error": .string(error.code)])
+        }
+    }
+
+    static func json(_ result: Result<SortState, SortError>) -> JSONValue {
+        switch result {
+        case .success(let state):
+            .object([
+                "placed": .array(state.placed.map { .object(["item": .string($0.item), "group": .string($0.group)]) }),
+                "held": state.held.map(JSONValue.string) ?? .null,
+                "wrong_counts": .object(Dictionary(uniqueKeysWithValues: state.wrongCounts.map { ($0.item, JSONValue.number(Double($0.count))) })),
+                "hinted": .array(state.hinted.map(JSONValue.string)),
+                "done": .bool(state.done),
                 "message": .string(state.message.code),
             ])
         case .failure(let error): .object(["error": .string(error.code)])

@@ -107,6 +107,8 @@ extension LessonSession {
         case .play:
             // SK-040 lượt 2, A2: the game's instruction too, then the message.
             if let tray { return utterance("play.message", tray.prompt, trayMessage) }
+            // SK-071: the baskets' prompt, then the bubble (`messages.start`).
+            if let sort { return utterance("play.message", sort.prompt, sortBubble) }
             return nil
         case .recap:
             // Explorer and Discoverer read the key points one after the other; Scientist will
@@ -140,6 +142,10 @@ extension LessonSession {
             }
             return spoken
         case .play:
+            if let sort {
+                return [sort.prompt] + sort.groups.map(\.label) + sort.items.map(\.label)
+                    + sort.items.compactMap(\.feedback) + [sort.messages.start, sort.messages.done, SortAppLine.pickFirst()]
+            }
             guard let tray else { return [] }
             let messages = tray.messages
             return [tray.prompt] + tray.groups.map(\.label) + tray.items.map(\.label)
@@ -301,15 +307,19 @@ extension LessonSession {
 
     /// Học: a page says the group's name, its sentence, then its examples (SK-043, A-final
     /// "Explorer · Học": the examples are not printed, the voice reads them after the sentence).
-    /// SK-070 (Quyết định 11): an Explorer group with a `fact` says the name, the sentence, then the
-    /// fact, and no longer the examples (kept in the data). Discoverer does not change.
+    /// SK-070 (Quyết định 11): a group with a `fact` says the name, the sentence, then the fact,
+    /// and no longer the examples (kept in the data), in the age groups where `LearnFact` is on:
+    /// Explorer, and Discoverer since SK-076 (Quyết định 2). Scientist does not change.
     public func explorerGroupUtterance(_ group: ExploreGroup) -> Utterance {
-        utterance("learn.explore.\(group.key)", list: Self.groupSpoken(group, explorer: isExplorer))
+        utterance("learn.explore.\(group.key)", list: Self.groupSpoken(group, readsFact: showsLearnFact))
     }
 
+    /// Whether Học shows and reads the groups' `fact` ("Bé có biết?") for this lesson's age group.
+    public var showsLearnFact: Bool { LearnFact.isOn(forAgeGroup: context.ageGroup) }
+
     /// What a Học page reads, in order (`explorerGroupUtterance`).
-    public static func groupSpoken(_ group: ExploreGroup, explorer: Bool) -> [Spoken] {
-        if explorer, let fact = group.fact { return [group.label, group.sentence, fact] }
+    public static func groupSpoken(_ group: ExploreGroup, readsFact: Bool) -> [Spoken] {
+        if readsFact, let fact = group.fact { return [group.label, group.sentence, fact] }
         return [group.label, group.sentence] + group.examples
     }
 

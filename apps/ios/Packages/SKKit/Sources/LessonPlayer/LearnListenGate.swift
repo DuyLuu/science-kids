@@ -272,3 +272,14 @@ extension EnvironmentValues {
         set { self[LearnListenGateOffKey.self] = newValue }
     }
 }
+
+/// "Bé có biết?" on Học (SK-070, SK-076 mục C2): which age groups show and read a group's `fact`.
+/// One place, like the gate's switch: Explorer and Discoverer on (SK-076 Quyết định 1), Scientist
+/// off. Off: the page has no note and reads the examples, as before the fact.
+public enum LearnFact {
+    public static let onByAgeGroup: [String: Bool] = ["explorer": true, "discoverer": true, "scientist": false]
+
+    public static func isOn(forAgeGroup ageGroup: String) -> Bool {
+        onByAgeGroup[ageGroup] ?? false
+    }
+}

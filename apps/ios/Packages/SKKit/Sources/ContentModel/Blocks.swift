@@ -63,12 +63,15 @@ public enum LearnBlock: Codable, Hashable, Sendable {
 /// The block of `lesson.play` (`PlayBlock` in the schema).
 public enum PlayBlock: Codable, Hashable, Sendable {
     case buildTray(BuildTray)
+    /// SK-071: Explorer's sort-into-baskets game.
+    case sortIntoGroups(SortIntoGroups)
     /// A mini-game this app version cannot run; LessonPlayer skips the Play step.
     case unknown(type: String, id: UUID?)
 
     public var type: String {
         switch self {
         case .buildTray: "build_tray"
+        case .sortIntoGroups: "sort_into_groups"
         case .unknown(let type, _): type
         }
     }
@@ -76,6 +79,7 @@ public enum PlayBlock: Codable, Hashable, Sendable {
     public var id: UUID? {
         switch self {
         case .buildTray(let block): block.id
+        case .sortIntoGroups(let block): block.id
         case .unknown(_, let id): id
         }
     }
@@ -89,6 +93,7 @@ public enum PlayBlock: Codable, Hashable, Sendable {
         let type = try c.decode(String.self, forKey: .type)
         switch type {
         case "build_tray": self = .buildTray(try BuildTray(from: decoder))
+        case "sort_into_groups": self = .sortIntoGroups(try SortIntoGroups(from: decoder))
         default: self = .unknown(type: type, id: try? c.decodeIfPresent(UUID.self, forKey: .id))
         }
     }
@@ -98,6 +103,7 @@ public enum PlayBlock: Codable, Hashable, Sendable {
         try c.encode(type, forKey: .type)
         switch self {
         case .buildTray(let block): try block.encode(to: encoder)
+        case .sortIntoGroups(let block): try block.encode(to: encoder)
         case .unknown(_, let id): try c.encodeIfPresent(id, forKey: .id)
         }
     }
@@ -272,5 +278,99 @@ public struct TrayMessages: Codable, Hashable, Sendable {
         case start, full, balanced
         case hasLimited = "has_limited"
         case missing
+    }
+}
+
+// MARK: - sort_into_groups (SK-071)
+
+/// Play, Explorer (SK-071, Duy 25/11): sort each card into its basket. A wrong card never goes in,
+/// a card in a basket never comes out, baskets have no limit, there are no trap cards.
+///
+/// Shape from the ticket's proposal ("Hình dạng đề xuất"), written before `block.schema.json` has
+/// the block (dev, SK-074 round 2): to be checked again against the schema. The app reads loosely:
+/// `image` and `feedback` are optional here even though `validate` requires them in Explorer.
+public struct SortIntoGroups: ContentBlock, Codable, Hashable {
+    public let id: UUID
+    public let key: Key
+    public let version: Int
+    public let minAppVersion: String?
+    /// One short line (≤ 8 words EN), for example "Put each animal in its home."
+    public let prompt: Spoken
+    /// 2–3 baskets, in screen order.
+    public let groups: [SortGroup]
+    /// 4–6 cards.
+    public let items: [SortItem]
+    public let messages: SortMessages
+
+    enum CodingKeys: String, CodingKey {
+        case id, key, version
+        case minAppVersion = "min_app_version"
+        case prompt, groups, items, messages
+    }
+
+    public init(id: UUID, key: Key, version: Int, minAppVersion: String? = nil, prompt: Spoken,
+                groups: [SortGroup], items: [SortItem], messages: SortMessages) {
+        self.id = id
+        self.key = key
+        self.version = version
+        self.minAppVersion = minAppVersion
+        self.prompt = prompt
+        self.groups = groups
+        self.items = items
+        self.messages = messages
+    }
+
+    public func group(_ key: Key) -> SortGroup? {
+        groups.first { $0.key == key }
+    }
+
+    public func item(_ key: Key) -> SortItem? {
+        items.first { $0.key == key }
+    }
+}
+
+/// A basket: its name, colour and a sample picture (from the Học page, never one of the cards).
+public struct SortGroup: Codable, Hashable, Sendable {
+    public let key: Key
+    public let label: Spoken
+    public let color: ColorToken
+    public let image: ContentImage?
+
+    public init(key: Key, label: Spoken, color: ColorToken, image: ContentImage?) {
+        self.key = key
+        self.label = label
+        self.color = color
+        self.image = image
+    }
+}
+
+/// A card: its name, its basket, its picture and the mascot's hint when it goes to a wrong
+/// basket (≤ 8 words EN, never the answer).
+public struct SortItem: Codable, Hashable, Sendable {
+    public let key: Key
+    public let label: Spoken
+    /// Key of a basket in `SortIntoGroups.groups`.
+    public let group: Key
+    public let image: ContentImage?
+    public let feedback: Spoken?
+
+    public init(key: Key, label: Spoken, group: Key, image: ContentImage?, feedback: Spoken?) {
+        self.key = key
+        self.label = label
+        self.group = group
+        self.image = image
+        self.feedback = feedback
+    }
+}
+
+public struct SortMessages: Codable, Hashable, Sendable {
+    /// The opening line: how to play (the baskets say their own names).
+    public let start: Spoken
+    /// Praise when every card is in.
+    public let done: Spoken
+
+    public init(start: Spoken, done: Spoken) {
+        self.start = start
+        self.done = done
     }
 }

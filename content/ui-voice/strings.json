@@ -1,26 +1,44 @@
 {
   "format": "science-kids/ui-voice-strings@1",
-  "note": "Chữ giao diện có giọng đọc (lời mascot ngoài gói bài). Key trùng key trong apps/ios/ScienceKids/Resources/Localizable.xcstrings. Sinh clip: npm --prefix tools/content-cli run ui-voice -- build (SK-059).",
+  "note": "Chữ giao diện có giọng đọc (lời mascot ngoài gói bài). Key trùng key trong apps/ios/ScienceKids/Resources/Localizable.xcstrings. Sinh clip: npm --prefix tools/content-cli run ui-voice -- build (SK-059). SK-073: bốn câu gợi ý nói tới nút dấu tích trong màn xem to. Hai câu first không nói kéo để clip ngắn (T5); hai câu again còn nhắc kéo. SK-071: ba câu màn giỏ Explorer (pick_first, hint.first.sort, hint.again.sort) chỉ nói chạm, khớp bàn tay gợi ý chỉ chạm.",
   "strings": {
     "lesson.play.hint.first.explorer": {
-      "ticket": "SK-059",
-      "en": "Tap a picture to see it bigger. Hold and drag it into a circle.",
-      "vi": "Em chạm vào hình để xem to. Em giữ hình rồi kéo vào ô tròn."
+      "ticket": "SK-059, SK-073",
+      "en": "Tap a picture to see it bigger. Then tap the tick to pick it.",
+      "vi": "Em chạm hình để xem to. Rồi bấm dấu tích để chọn."
     },
     "lesson.play.hint.first.discoverer": {
-      "ticket": "SK-059",
-      "en": "Tap a picture to see it up close. To pick it, hold and drag it to a circle.",
-      "vi": "Em chạm vào hình để xem to hơn. Muốn chọn, em giữ hình rồi kéo vào ô tròn."
+      "ticket": "SK-059, SK-073",
+      "en": "Tap a picture to see it up close. Then tap the tick button to pick it.",
+      "vi": "Em chạm hình để xem rõ. Rồi bấm nút có dấu tích để chọn."
     },
     "lesson.play.hint.again.explorer": {
-      "ticket": "SK-059",
-      "en": "Let's pick now! Hold one and drag it into a circle.",
-      "vi": "Chọn thôi nào! Em giữ một hình rồi kéo vào ô tròn nhé."
+      "ticket": "SK-059, SK-073",
+      "en": "Let's pick now! Tap a picture, then tap the tick. Or drag one into a circle.",
+      "vi": "Chọn thôi nào! Em chạm một hình, rồi bấm dấu tích. Hoặc em kéo hình vào ô tròn nhé."
     },
     "lesson.play.hint.again.discoverer": {
-      "ticket": "SK-059",
-      "en": "Ready to choose? Hold a picture and drag it to a circle.",
-      "vi": "Em chọn được chưa? Em giữ một hình rồi kéo vào ô tròn nhé."
+      "ticket": "SK-059, SK-073",
+      "en": "Ready to pick? Tap a picture, then tap the tick button. Or drag a picture to a circle.",
+      "vi": "Em chọn được chưa? Em chạm một hình, rồi bấm nút có dấu tích. Hoặc em kéo hình vào ô tròn nhé."
+    },
+    "lesson.play.sort.pick_first": {
+      "ticket": "SK-071",
+      "note": "Nháp AI (content-editor 27/11), chờ duyệt. Màn giỏ Explorer: bé chạm một giỏ rỗng khi chưa chọn hình nào; app đọc tên giỏ rồi đọc câu này. Giữ câu designer đề xuất.",
+      "en": "Tap a picture first.",
+      "vi": "Em chạm một hình trước nhé."
+    },
+    "lesson.play.hint.first.sort": {
+      "ticket": "SK-071",
+      "note": "Nháp AI (content-editor 27/11), chờ duyệt. Gợi ý lần đầu của màn giỏ, hướng 1: chạm hình để xem to, rồi chạm một giỏ nhỏ trong màn xem to. Một câu, 7 từ EN. Không nói kéo vì bàn tay gợi ý chỉ chạm (SK-073 D2).",
+      "en": "Tap a picture, then tap its basket.",
+      "vi": "Em chạm một hình, rồi chạm vào giỏ của nó nhé."
+    },
+    "lesson.play.hint.again.sort": {
+      "ticket": "SK-071",
+      "note": "Nháp AI (content-editor 27/11), chờ duyệt. Nhắc lại sau ba lần xem to mà chưa xếp hình nào. Hai câu, 4 và 7 từ EN. Không nói kéo vì bàn tay gợi ý của màn giỏ chỉ chạm ở cả first lẫn again.",
+      "en": "Let's fill the baskets! Tap a picture, then tap its basket.",
+      "vi": "Xếp hình vào giỏ thôi nào! Em chạm một hình, rồi chạm vào giỏ của nó nhé."
     }
   }
 }

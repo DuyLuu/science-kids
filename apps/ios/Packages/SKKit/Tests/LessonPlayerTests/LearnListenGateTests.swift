@@ -546,16 +546,17 @@ import Testing
         let explorer = try harness(lesson: lesson)
         let group = explorer.groups[0]
         let fact = try #require(group.fact)
-        #expect(LessonSession.groupSpoken(group, explorer: true) == [group.label, group.sentence, fact])
+        #expect(LessonSession.groupSpoken(group, readsFact: true) == [group.label, group.sentence, fact])
         #expect(explorer.session.explorerGroupUtterance(group) == explorer.session.utterance("learn.explore.\(group.key)", list: [group.label, group.sentence, fact]))
         #expect(!explorer.session.explorerGroupUtterance(group).clips.contains { clip in group.examples.contains { $0.en == clip.text } })
         // Read ahead with Học.
         #expect(explorer.session.spokenShown(on: .learn).contains(fact))
         explorer.driver.detach()
 
-        // Discoverer does not change, fact or not.
+        // SK-076 C2: Discoverer reads the fact too (it used to keep the examples).
         let discoverer = try harness(lesson: lesson, presentation: .discoverer)
-        #expect(discoverer.session.explorerGroupUtterance(group) == discoverer.session.utterance("learn.explore.\(group.key)", list: [group.label, group.sentence] + group.examples))
+        #expect(discoverer.session.showsLearnFact)
+        #expect(discoverer.session.explorerGroupUtterance(group) == discoverer.session.utterance("learn.explore.\(group.key)", list: [group.label, group.sentence, fact]))
         discoverer.driver.detach()
 
         // An Explorer group without a fact reads as before.

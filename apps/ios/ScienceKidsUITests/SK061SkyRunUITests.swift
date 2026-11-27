@@ -212,7 +212,10 @@ final class SK061SkyRunUITests: XCTestCase {
         }
         let bottom = app.windows.firstMatch.frame.maxY - 100
         var swipes = 0
-        while swipes < 4, !target.isHittable || target.frame.maxY > bottom {
+        // SK-073: a Chơi page that fits does not scroll, and a swipe on it drags a picture (then
+        // locks touches 0.3 s): a shelf picture is tapped as soon as it is hittable.
+        let onShelf = identifier.hasPrefix("lesson.shelf.")
+        while swipes < 4, !target.isHittable || (!onShelf && target.frame.maxY > bottom) {
             app.swipeUp(velocity: .slow)
             swipes += 1
         }

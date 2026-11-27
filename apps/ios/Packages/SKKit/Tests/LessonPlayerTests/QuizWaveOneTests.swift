@@ -739,14 +739,9 @@ func packSession(_ lesson: Lesson, presentation: LessonPresentation, directory: 
         #expect(KeyPointPictures.words("The Oceans are BIG, and it's wet.") == ["ocean", "big", "wet"])
     }
 
-    @Test func groupsAreTakenByWordsThenByPlace() {
-        let groups = [("Dust", "Dust can hurt your lungs."), ("Smoke", "Smoke from burning straw is bad."),
-                      ("Mask", "A mask keeps dust out."), ("Tiny dust", "Tiny dust gets deep into lungs.")]
-        let points = ["Smoke from burning straw hurts lungs.", "A mask keeps dust out of your nose.", "Tiny dust gets deep inside."]
-        #expect(KeyPointPictures.match(keyPoints: points, groups: groups) == [1, 2, 3])
-        #expect(KeyPointPictures.match(keyPoints: ["zzz", "yyy", "xxx"], groups: groups) == [0, 1, 2], "no shared word: by place")
-        #expect(KeyPointPictures.match(keyPoints: ["a", "b", "c"], groups: []) == [nil, nil, nil])
-    }
+    // `groupsAreTakenByWordsThenByPlace` (three hand cases) left for the shared vector
+    // `key-point-pictures.json` (`KeyPointPicturesVectorTests`, SK-069 tester đợt 2): cases 001–003
+    // match by words, 005 and 011 fall back on place, 004 has no group.
 
     /// Every lesson of the embedded pack against the designer's table.
     @Test(.enabled(if: EmbeddedPack.isBuilt)) func designerTableOnThePack() async throws {

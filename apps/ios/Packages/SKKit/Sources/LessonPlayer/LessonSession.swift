@@ -1,3 +1,4 @@
+import AudioKit
 import ContentModel
 import Foundation
 import LessonEngine
@@ -106,6 +107,10 @@ public final class LessonSession {
     /// (`ShelfOrder`, SK-031), so the content's order does not give the groups away; empty
     /// without a tray.
     public let shelfItems: [TrayItem]
+    /// SK-071: the `sort_into_groups` block (Explorer Chơi), `nil` with a tray or no game.
+    public let sort: SortIntoGroups?
+    /// The cards in the order the shelf shows them: shuffled once per attempt like the tray's.
+    public let sortShelfItems: [SortItem]
     /// Every step of this lesson, in order.
     public let steps: [Step]
 
@@ -115,12 +120,23 @@ public final class LessonSession {
 
     public private(set) var progress: AttemptProgress
     public private(set) var trayState: TrayState?
+    /// SK-071: the baskets now (`sortIntoGroups` over the moves since the screen opened).
+    public private(set) var sortState: SortState?
     public private(set) var summary: LessonSummary?
     /// Tiếng Anh trước: the Vietnamese lines show only after the child asks for them.
     public var showsSecondLanguage: Bool
     /// Học (SK-070): the page shown, whether its arrow waits for the voice, and the pages heard in
     /// this attempt (not saved: leaving the lesson and opening it again waits again).
     public internal(set) var learnGate = LearnListenGate()
+    /// SK-073 C6: the big view's Pick button already nudged in this attempt (kept here, not on
+    /// the Chơi screen, so going back to Học and into Chơi again does not nudge it once more).
+    /// Not saved: an attempt opened again later may nudge once more.
+    @ObservationIgnored public var playPickNudged = false
+
+    /// SK-071: the baskets when Chơi opened, and the moves since; the engine replays them, so the
+    /// wrong counts start from 0 each time Chơi opens (PM decision 12).
+    @ObservationIgnored private var sortStart: [SortPlacement] = []
+    @ObservationIgnored private var sortMoves: [SortAction] = []
 
     @ObservationIgnored private let store: AttemptStore?
     @ObservationIgnored private let now: @Sendable () -> Date
@@ -153,10 +169,11 @@ public final class LessonSession {
             return nil
         }.first
         if case .buildTray(let block) = lesson.play { tray = block } else { tray = nil }
+        if case .sortIntoGroups(let block) = lesson.play, block.isPlayable { sort = block } else { sort = nil }
 
         var steps: [Step] = warmupItems.indices.map { .warmup(index: $0) }
         if exploreBlock != nil || wordList != nil { steps.append(.learn) }
-        if tray != nil { steps.append(.play) }
+        if tray != nil || sort != nil { steps.append(.play) }
         steps += quizItems.indices.map { .quiz(index: $0) }
         // SK-047: Tổng kết between the last quiz question and the reward.
         steps.append(.recap)
@@ -185,9 +202,26 @@ public final class LessonSession {
         } else {
             shelfItems = []
         }
+        if case .sortIntoGroups(let block) = lesson.play {
+            sortShelfItems = SeededOrder.shuffled(block.items, attemptId: attempt.attemptId, key: ShelfOrder.key)
+        } else {
+            sortShelfItems = []
+        }
         showsSecondLanguage = !context.languageMode.hidesSentenceSecondLanguage
         if let tray {
             trayState = try? buildTray(block: tray.trayRules, tray: progress.tray, taps: []).get()
+        }
+        if case .sortIntoGroups(let block) = lesson.play, !block.isPlayable {
+            log.error("sort_into_groups \(block.key, privacy: .public): a card has no basket, Chơi is skipped")
+        }
+        if let sort {
+            // PM decision 13: a saved state the engine refuses (a card gone, in another basket)
+            // is dropped; the game starts again.
+            if case .failure(let error) = sortIntoGroups(block: sort.sortRules, placed: progress.sortPlaced ?? [], held: nil, actions: [], rules: sortScoringRules) {
+                log.notice("saved baskets dropped (\(error.code, privacy: .public)): the game starts again")
+                progress.sortPlaced = nil
+            }
+            openSort()
         }
         for item in (lesson.warmup + lesson.quiz) where !item.answer.hasRenderer(for: context.presentation) {
             log.notice("question \(item.key, privacy: .public) (\(item.format, privacy: .public)) has no \(context.presentation.rawValue, privacy: .public) screen: left out")
@@ -276,7 +310,7 @@ public final class LessonSession {
     /// finishes the attempt on the way in: a child who closes the app there keeps the lesson.
     public func advance() {
         guard let index = steps.firstIndex(of: step), index + 1 < steps.count else { return }
-        if step == .play, trayState?.success == true { progress.playCompleted = true }
+        if step == .play, trayState?.success == true || sortState?.done == true { progress.playCompleted = true }
         progress.step = steps[index + 1]
         prepareStep()
         if progress.step.finishesTheAttempt {
@@ -301,6 +335,7 @@ public final class LessonSession {
     }
 
     private func prepareStep() {
+        if step == .play, sort != nil { openSort() }
         if step == .learn, progress.exploreSelected == nil, let first = exploreBlock?.groups.first {
             progress.exploreSelected = first.key
             if !progress.exploreSeen.contains(first.key) { progress.exploreSeen.append(first.key) }
@@ -491,6 +526,117 @@ public final class LessonSession {
         tapTrayItem(key)
     }
 
+    // MARK: Chơi · sort into baskets (SK-071)
+
+    /// Whether the lesson has a Chơi step this build can play (a tray or baskets).
+    public var hasPlay: Bool { tray != nil || sort != nil }
+
+    /// PM decision 9: the baskets light after `max_tries_by_format.sort_into_groups`, else
+    /// `max_tries`, wrong drops of a card.
+    var sortScoringRules: Rules { rules.scoring(forFormat: SortIntoGroups.format) }
+
+    /// Chơi opens: the moves start again from the saved baskets (no card held, no wrong count).
+    private func openSort() {
+        guard let sort else { return }
+        sortStart = progress.sortPlaced ?? []
+        sortMoves = []
+        sortState = try? sortIntoGroups(block: sort.sortRules, placed: sortStart, held: nil, actions: [], rules: sortScoringRules).get()
+    }
+
+    /// What one more move would give, without making it (the screen flies a right card into its
+    /// basket before the move is made).
+    public func sortPreview(_ move: SortAction) -> SortState? {
+        guard let sort else { return nil }
+        return try? sortIntoGroups(block: sort.sortRules, placed: sortStart, held: nil, actions: sortMoves + [move], rules: sortScoringRules).get()
+    }
+
+    /// One move of the child. The engine decides; the baskets are saved when they change, and
+    /// each wrong drop is written to the device's playtest log (`SortMistakeLog`, never sent).
+    /// PM decision 13: a key the block does not have is a bug of the screen: assert in debug,
+    /// ignore the move in release.
+    @discardableResult
+    public func sortMove(_ move: SortAction) -> SortState? {
+        guard let sort else { return nil }
+        switch sortIntoGroups(block: sort.sortRules, placed: sortStart, held: nil, actions: sortMoves + [move], rules: sortScoringRules) {
+        case .success(let state):
+            sortMoves.append(move)
+            let changed = state.placed != (progress.sortPlaced ?? [])
+            sortState = state
+            if case .wrong(let item) = state.message, case .drag(_, let to?) = move {
+                store.map { SortMistakeLog(directory: $0.directory) }?.append(
+                    lessonId: lesson.id, attemptId: progress.attemptId, item: item, group: to, at: now()
+                )
+            }
+            if changed {
+                progress.sortPlaced = state.placed
+                save()
+            }
+            return state
+        case .failure(let error):
+            log.fault("sort move refused: \(error.code, privacy: .public)")
+            assertionFailure("sort move refused: \(error.code)")
+            return nil
+        }
+    }
+
+    /// The bubble of the baskets (designer 27/11): `messages.start`; a wrong drop: the card's
+    /// `feedback`; a basket tapped with no card: the app line "Tap a picture first."; done:
+    /// `messages.done`. A right drop goes back to `start` (the voice says the basket's name).
+    public var sortBubble: Spoken? {
+        guard let sort, let state = sortState else { return nil }
+        switch state.message {
+        case .wrong(let item): return sort.item(item)?.feedback ?? sort.messages.start
+        case .pickFirst: return SortAppLine.pickFirst()
+        case .done: return sort.messages.done
+        case .start, .pick, .locked, .right, .shelf: return sort.messages.start
+        }
+    }
+
+    /// What the voice says after a move (PM decision 6): a right drop the basket's name (and
+    /// `messages.done` after the last card); a wrong drop the card's `feedback`; a drop outside
+    /// every basket nothing; a card name for `pick` / `locked`.
+    public func sortMoveUtterance(_ state: SortState, move: SortAction) -> Utterance? {
+        guard let sort else { return nil }
+        let count = state.placed.count
+        switch state.message {
+        case .right(let group):
+            return utterance("play.sort.right.\(group).\(count)", sort.group(group)?.label)
+        case .done:
+            let group = state.placed.last.flatMap { sort.group($0.group) }
+            return utterance("play.sort.done", group?.label, sort.messages.done)
+        case .wrong(let item):
+            return utterance("play.sort.wrong.\(item).\(state.wrongCount(of: item))", sort.item(item)?.feedback)
+        case .pick(let item), .locked(let item):
+            return utterance("play.sort.name.\(item)", sort.item(item)?.label)
+        case .pickFirst:
+            return utterance("play.sort.pick_first", SortAppLine.pickFirst())
+        case .shelf, .start:
+            return nil
+        }
+    }
+
+    /// A basket tapped (no card held, designer 27/11): its name, then the names of its cards; an
+    /// empty basket: its name, then "Tap a picture first." (the engine's `pick_first`, which the
+    /// bubble prints). A basket with cards does not go through the engine: the engine would
+    /// answer `pick_first`, which the screen does not say for it.
+    @discardableResult
+    public func tapSortBasket(_ key: String) -> Utterance? {
+        guard let sort, let group = sort.group(key) else { return nil }
+        let inside = (sortState?.placed ?? []).filter { $0.group == key }.compactMap { sort.item($0.item)?.label }
+        if inside.isEmpty {
+            sortMove(.basket(key))
+            return utterance("play.sort.basket.\(key)", list: [group.label, SortAppLine.pickFirst()])
+        }
+        return utterance("play.sort.basket.\(key).\(inside.count)", list: [group.label] + inside)
+    }
+
+    /// PM decision 10: the one basket lit now, or `nil`. `focus`: the card dragged or open big;
+    /// `lastTouched`: the card last dragged, opened or dropped (used when nothing is in focus).
+    public func sortLitGroup(focus: String?, lastTouched: String?) -> String? {
+        guard let sort, let state = sortState else { return nil }
+        return SortHighlight.group(hinted: state.hinted, focus: focus, lastTouched: lastTouched, groupOf: { sort.item($0)?.group })
+    }
+
     /// SK-059 §4: the Chơi hint shows the first time this child opens Chơi on this device.
     public var playHintFirstTime: Bool {
         #if DEBUG
@@ -499,14 +645,17 @@ public final class LessonSession {
            ProcessInfo.processInfo.arguments.dropFirst(index + 1).first?.lowercased() == "yes" { return false }
         #endif
         guard let store else { return false }
-        return !PlayHintStore(directory: store.directory).seen(childId: context.childId)
+        return !PlayHintStore(directory: store.directory, fileName: playHintFileName).seen(childId: context.childId)
     }
 
     /// The hint was shown: not again for this child on this device.
     public func markPlayHintSeen() {
         guard let store else { return }
-        PlayHintStore(directory: store.directory).markSeen(childId: context.childId)
+        PlayHintStore(directory: store.directory, fileName: playHintFileName).markSeen(childId: context.childId)
     }
+
+    /// SK-071: the baskets have their own hint (another game), seen once per child as well.
+    private var playHintFileName: String { sort != nil ? PlayHintStore.sortFileName : PlayHintStore.fileName }
 
     /// The message text of the tray now.
     public var trayMessage: Spoken? {

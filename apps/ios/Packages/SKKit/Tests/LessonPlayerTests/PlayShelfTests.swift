@@ -1,5 +1,6 @@
 import CoreGraphics
 import Foundation
+import Profiles
 import Testing
 @testable import LessonPlayer
 
@@ -109,6 +110,30 @@ import Testing
         #expect(ids == [an.uuidString.lowercased()], "once, ids only")
     }
 
+    /// SK-073 D3: new hint lines, so a new flag file; a child who saw the SK-059 hint sees the new
+    /// one once, and the old file goes when the new flag is saved.
+    /// D2 after T5: the first hint's words only say "tap, then the tick": its hand only taps.
+    /// The reminder still says "or drag": its hand taps, then drags.
+    @Test func handFollowsTheWords() {
+        #expect(!PlayHintState.Line.first.handDrags)
+        #expect(PlayHintState.Line.again.handDrags)
+    }
+
+    @Test func storeIsVersioned() throws {
+        let directory = FileManager.default.temporaryDirectory.appendingPathComponent("PlayHint-\(UUID().uuidString)")
+        defer { try? FileManager.default.removeItem(at: directory) }
+        let an = UUID()
+        try FileManager.default.createDirectory(at: directory, withIntermediateDirectories: true)
+        let old = directory.appendingPathComponent("play_hint_seen.json")
+        try JSONEncoder().encode([an.uuidString.lowercased()]).write(to: old)
+        let store = PlayHintStore(directory: directory)
+        #expect(store.url.lastPathComponent == "play_hint_seen_v2.json")
+        #expect(!store.seen(childId: an), "saw the old hint: sees the new one once")
+        store.markSeen(childId: an)
+        #expect(store.seen(childId: an))
+        #expect(!FileManager.default.fileExists(atPath: old.path), "the old flag is removed")
+    }
+
     /// The hint lines come from the app's string catalog, both languages.
     @Test func hintKeys() {
         #expect(PlayHintText.key(.first, explorer: true) == "lesson.play.hint.first.explorer")
@@ -191,5 +216,212 @@ import Testing
         session.markPlayHintSeen()
         #expect(!session.playHintFirstTime)
         #expect(!harness.session().playHintFirstTime, "the next lesson or a new launch: not again")
+    }
+}
+
+/// SK-073 A: the touch lock around a drag and the clean-tap rule (`PlayTouchGate`). XCUITest
+/// cannot put two fingers on two cells, so the rule is tested here with times from outside.
+@Suite struct PlayTouchGateTests {
+    private let targets = PlayTouchGate.Target.allCases
+
+    @Test func openWhenNothingMoves() {
+        let gate = PlayTouchGate()
+        for target in targets {
+            #expect(gate.accepts(target, at: 10))
+            #expect(gate.acceptsTap(target, at: 10))
+        }
+    }
+
+    /// While a picture is lifted (and while it flies, slides or bounces home), every other button
+    /// is ignored: shelf cells, picks on the tray, chips, the speaker, the arrow, the header.
+    @Test func lockedWhileDragging() {
+        var gate = PlayTouchGate()
+        gate.lifted()
+        for target in targets {
+            #expect(!gate.accepts(target, at: 10), "\(target) during the drag")
+            #expect(!gate.acceptsTap(target, at: 100), "\(target): still moving, however late")
+        }
+        gate.dropped(at: 11, reduceMotion: false)
+        #expect(!gate.accepts(.shelfCell, at: 11.5), "dropped, still sliding home")
+        #expect(gate.opensAt == nil)
+    }
+
+    /// 0.29 s after the picture is still: still ignored; 0.31 s: taken.
+    @Test func lockLasts0_3sAfterSettling() {
+        var gate = PlayTouchGate()
+        gate.lifted()
+        gate.dropped(at: 20, reduceMotion: false)
+        gate.settled(at: 20.28)
+        for target in targets {
+            #expect(!gate.accepts(target, at: 20.28 + 0.29), "\(target) at 0.29 s")
+            #expect(gate.accepts(target, at: 20.28 + 0.31), "\(target) at 0.31 s")
+        }
+        #expect(gate.opensAt == 20.28 + 0.3)
+    }
+
+    /// Reduce Motion: nothing slides, the lock counts from the drop.
+    @Test func reduceMotionCountsFromTheDrop() {
+        var gate = PlayTouchGate()
+        gate.lifted()
+        gate.dropped(at: 5, reduceMotion: true)
+        #expect(!gate.accepts(.trayItem, at: 5.29))
+        #expect(gate.accepts(.trayItem, at: 5.31))
+    }
+
+    /// A new lift during the lock locks again until that picture settles.
+    @Test func newLiftLocksAgain() {
+        var gate = PlayTouchGate()
+        gate.lifted()
+        gate.settled(at: 1)
+        gate.lifted()
+        #expect(!gate.accepts(.shelfCell, at: 3))
+    }
+
+    /// Clean tap: the finger moved less than 12 pt, any direction.
+    @Test func cleanTapSlop() {
+        #expect(PlayTouchGate.isCleanTap(translation: .zero))
+        #expect(PlayTouchGate.isCleanTap(translation: CGSize(width: 11.9, height: 0)))
+        #expect(!PlayTouchGate.isCleanTap(translation: CGSize(width: 12, height: 0)))
+        #expect(!PlayTouchGate.isCleanTap(translation: CGSize(width: 0, height: -12)))
+        #expect(!PlayTouchGate.isCleanTap(translation: CGSize(width: 9, height: 9)), "12.7 pt diagonally")
+        #expect(PlayTouchGate.isCleanTap(translation: CGSize(width: 8, height: 8)), "11.3 pt diagonally")
+    }
+
+    /// A touch that moved 12 pt is not a tap, whether the button's action comes before or just
+    /// after the finger-up; a later clean tap counts again.
+    @Test func movedTouchIsNotATap() {
+        var gate = PlayTouchGate()
+        gate.fingerMoved(at: 0.9)
+        #expect(!gate.acceptsTap(.shelfCell, at: 1), "action before the gesture's end")
+        #expect(gate.accepts(.shelfCell, at: 1), "the lock itself is open (no picture lifted)")
+        gate.fingerUp(at: 2)
+        #expect(!gate.acceptsTap(.shelfCell, at: 2.05), "action just after the gesture's end")
+        #expect(gate.acceptsTap(.shelfCell, at: 2.2), "the next, clean tap")
+        gate.fingerUp(at: 5)
+        #expect(gate.acceptsTap(.shelfCell, at: 5), "a finger-up with no move changes nothing")
+    }
+
+    /// T6: the "finger moved" mark can never stay on. Its finger-up reported twice (the gesture's
+    /// state reset and its end) is one finger-up; never reported, the mark expires 1.5 s after the
+    /// finger last moved; a finger still moving keeps it (refreshed at most every 0.5 s).
+    @Test func movedTouchNeverSticks() {
+        #expect(PlayTouchGate.movedTouchExpiry == 1.5)
+        #expect(PlayTouchGate.movedTouchRefresh == 0.5)
+
+        // Both roads report the finger-up: the second changes nothing.
+        var gate = PlayTouchGate()
+        gate.fingerMoved(at: 0)
+        gate.fingerUp(at: 1)
+        gate.fingerUp(at: 1.1)
+        #expect(gate.movedTouchEnded == 1)
+        #expect(gate.acceptsTap(.shelfCell, at: 1.2))
+
+        // The finger-up never came: refused while it may still be moving, accepted after 1.5 s.
+        var stuck = PlayTouchGate()
+        stuck.fingerMoved(at: 10)
+        #expect(stuck.fingerMoving)
+        #expect(!stuck.acceptsTap(.shelfCell, at: 11.49))
+        #expect(stuck.acceptsTap(.shelfCell, at: 11.5), "the mark expired: the screen is not dead")
+        #expect(stuck.acceptsTap(.trayItem, at: 60))
+
+        // A finger that keeps moving keeps its mark.
+        var moving = PlayTouchGate()
+        moving.fingerMoved(at: 20)
+        #expect(!moving.needsMoveRefresh(at: 20.4))
+        #expect(moving.needsMoveRefresh(at: 20.5))
+        moving.fingerMoved(at: 21.5)
+        #expect(!moving.acceptsTap(.shelfCell, at: 22.75), "moved 1.25 s ago")
+        #expect(moving.acceptsTap(.shelfCell, at: 23))
+        moving.fingerUp(at: 23.5)
+        #expect(!moving.needsMoveRefresh(at: 30), "no mark, nothing to refresh")
+        #expect(!moving.acceptsTap(.shelfCell, at: 23.625), "the finger-up window still holds")
+        #expect(moving.acceptsTap(.shelfCell, at: 23.75))
+
+        // The expiry never opens the lock of a lifted picture.
+        var lifted = PlayTouchGate()
+        lifted.fingerMoved(at: 0)
+        lifted.lifted()
+        #expect(!lifted.acceptsTap(.shelfCell, at: 5))
+    }
+}
+
+/// SK-073 B: the drag's numbers and the choice of the drag mode.
+@Suite struct PlayDragModeTests {
+    @Test func metrics() {
+        #expect(PlayDragMetrics.holdDuration == 0.2)
+        #expect(PlayDragMetrics.holdSlop == 20)
+        #expect(PlayDragMetrics.dragStart == 12)
+        #expect(PlayDragMetrics.touchLock == 0.3)
+        #expect(PlayTouchGate.cleanTapSlop == PlayDragMetrics.dragStart, "one number for the drag start and the clean tap")
+        #expect(PlayTouchGate.lockAfterSettle == 0.3)
+    }
+
+    @Test func modeNumbers() {
+        #expect(PlayDragMode.immediate.liftsOnMove)
+        #expect(PlayDragMode.immediate.disablesScroll)
+        #expect(PlayDragMode.immediate.holdSlop == 12)
+        #expect(PlayDragMode.immediate.holdDuration == 0.2)
+        #expect(!PlayDragMode.hold.liftsOnMove)
+        #expect(!PlayDragMode.hold.disablesScroll)
+        #expect(PlayDragMode.hold.holdSlop == 20)
+        #expect(PlayDragMode.hold.holdDuration == 0.2)
+    }
+
+    /// The grid's height: rows of `cell`, 10 pt between them.
+    @Test func shelfHeight() {
+        #expect(PlayShelfLayout.Shelf(columns: 2, cell: 120).height(itemCount: 6) == 380)
+        #expect(PlayShelfLayout.Shelf(columns: 3, cell: 96).height(itemCount: 10) == 414)
+        #expect(PlayShelfLayout.Shelf(columns: 3, cell: 96).height(itemCount: 9) == 308)
+        #expect(PlayShelfLayout.Shelf(columns: 4, cell: 124).height(itemCount: 8) == 258)
+    }
+
+    /// The shelf fits the room left on the first screen: immediate; it does not: hold; not
+    /// measured yet: hold (never steals a scroll).
+    @Test func modeFromTheRoom() {
+        // `nui-song-va-bien/03` on iPhone 16: 6 items, about 400 pt: two columns that fill it.
+        let room: CGFloat = 400
+        let fits = PlayShelfLayout.shelf(itemCount: 6, isRegular: false, room: room)
+        #expect(PlayDragMode.of(shelf: fits, itemCount: 6, room: room) == .immediate)
+        // Two columns at their tallest (132) leave room: still immediate.
+        let tall = PlayShelfLayout.shelf(itemCount: 4, isRegular: false, room: 600)
+        #expect(PlayDragMode.of(shelf: tall, itemCount: 4, room: 600) == .immediate)
+        // Little room (large text): three columns of 96 do not fit two rows in 150.
+        let dense = PlayShelfLayout.shelf(itemCount: 6, isRegular: false, room: 150)
+        #expect(dense.columns == 3)
+        #expect(PlayDragMode.of(shelf: dense, itemCount: 6, room: 150) == .hold)
+        // 10 items, iPhone: four rows of 96 (414) in 380: hold.
+        let ten = PlayShelfLayout.shelf(itemCount: 10, isRegular: false, room: 380)
+        #expect(PlayDragMode.of(shelf: ten, itemCount: 10, room: 380) == .hold)
+        #expect(PlayDragMode.of(shelf: ten, itemCount: 10, room: 414) == .immediate)
+        // iPad portrait, 6 items of 150 in two rows (310) under a 250 pt room: hold.
+        let pad = PlayShelfLayout.shelf(itemCount: 6, isRegular: true, room: 250)
+        #expect(PlayDragMode.of(shelf: pad, itemCount: 6, room: 250) == .hold)
+        #expect(PlayDragMode.of(shelf: fits, itemCount: 6, room: nil) == .hold)
+    }
+
+    /// T4: while the hint makes the bubble taller, a page that no longer fits drags by holding
+    /// (a swipe scrolls); one that still fits stays immediate; not measured: hold.
+    @Test func modeWhileTheHintShows() {
+        let ten = PlayShelfLayout.Shelf(columns: 3, cell: 96)  // 414 pt
+        #expect(PlayDragMode.of(shelf: ten, itemCount: 10, room: 420, hintExtra: 0) == .immediate, "no hint")
+        #expect(PlayDragMode.of(shelf: ten, itemCount: 10, room: 420, hintExtra: 6) == .immediate, "still fits, 1 pt rounding")
+        #expect(PlayDragMode.of(shelf: ten, itemCount: 10, room: 420, hintExtra: 30) == .hold, "the hint pushes it out")
+        #expect(PlayDragMode.of(shelf: ten, itemCount: 10, room: 420, hintExtra: -40) == .immediate, "a shorter hint gives nothing")
+        #expect(PlayDragMode.of(shelf: ten, itemCount: 10, room: 420, hintExtra: nil) == .hold, "hint not measured")
+        #expect(PlayDragMode.of(shelf: ten, itemCount: 10, room: nil, hintExtra: 0) == .hold)
+        #expect(PlayDragMode.immediate.name == "immediate")
+        #expect(PlayDragMode.hold.name == "hold")
+    }
+}
+
+/// SK-073 C3: the Pick button's printed words follow the profile's language mode.
+@Suite struct PlayPickTitleTests {
+    @Test func titles() {
+        #expect(PlayPickTitle.key == "lesson.play.zoom.pick")
+        #expect(PlayPickTitle.title(en: "Pick it", vi: "Chọn", mode: .enFirst, isExplorer: true) == "Pick it")
+        #expect(PlayPickTitle.title(en: "Pick it", vi: "Chọn", mode: .viFirst, isExplorer: true) == "Chọn")
+        #expect(PlayPickTitle.title(en: "Pick it", vi: "Chọn", mode: .bilingual, isExplorer: true) == "Pick it · Chọn")
+        #expect(PlayPickTitle.title(en: "Pick it", vi: "Chọn", mode: .bilingual, isExplorer: false) == "Pick it", "Discoverer A2")
+        #expect(PlayPickTitle.title(en: "Pick it", vi: "Chọn", mode: .viFirst, isExplorer: false) == "Chọn")
     }
 }

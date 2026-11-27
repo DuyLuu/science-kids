@@ -114,7 +114,9 @@ extension LessonSession {
 ///    taken in that order, each key point once, each group once.
 /// 4. A key point left over gets group i if nobody took it, else the first group nobody took.
 ///
-/// Test vector: the designer's table of 34 lessons (`KeyPointPicturesTests`).
+/// Test vector: `packages/content-schema/test-vectors/key-point-pictures.json`, shared with
+/// `content-cli` (`KeyPointPicturesVectorTests`); the pack against the designer's table
+/// (`KeyPointPicturesTests`).
 enum KeyPointPictures {
     static let stopWords: Set<String> = Set("""
         the a an and or but of to in on at by for with from is are was were be been it its this \
@@ -125,26 +127,10 @@ enum KeyPointPictures {
 
     /// For each key point, the index of its group (`nil` when there is no group left).
     static func match(keyPoints: [String], groups: [(label: String, sentence: String)]) -> [Int?] {
-        let pointWords = keyPoints.map(words)
-        let groupWords = groups.map { words($0.label + " " + $0.sentence) }
-        let scores = pointWords.map { point in groupWords.map { point.intersection($0).count } }
-        func own(_ i: Int) -> Int { i < groups.count ? scores[i][i] : 0 }
-
-        var pairs: [(score: Int, i: Int, j: Int)] = []
-        for i in keyPoints.indices {
-            for j in groups.indices where scores[i][j] >= 2 && (j == i || scores[i][j] > own(i)) {
-                pairs.append((scores[i][j], i, j))
-            }
-        }
-        pairs.sort { a, b in
-            if a.score != b.score { return a.score > b.score }
-            if abs(a.i - a.j) != abs(b.i - b.j) { return abs(a.i - a.j) < abs(b.i - b.j) }
-            if a.i != b.i { return a.i < b.i }
-            return a.j > b.j
-        }
+        let scores = scores(keyPoints: keyPoints, groups: groups)
         var result = [Int?](repeating: nil, count: keyPoints.count)
         var used = Set<Int>()
-        for pair in pairs where result[pair.i] == nil && !used.contains(pair.j) {
+        for pair in rankedPairs(scores: scores, groupCount: groups.count) where result[pair.i] == nil && !used.contains(pair.j) {
             result[pair.i] = pair.j
             used.insert(pair.j)
         }
@@ -154,6 +140,31 @@ enum KeyPointPictures {
             if let j { used.insert(j) }
         }
         return result
+    }
+
+    /// Step 2: rows are key points, columns are groups (`derived.key_point_scores` of the
+    /// `key-point-pictures` test vector, what `content-cli validate --key-points` prints).
+    static func scores(keyPoints: [String], groups: [(label: String, sentence: String)]) -> [[Int]] {
+        let groupWords = groups.map { words($0.label + " " + $0.sentence) }
+        return keyPoints.map(words).map { point in groupWords.map { point.intersection($0).count } }
+    }
+
+    /// Step 3: the pairs that may be taken, in the order they are taken.
+    static func rankedPairs(scores: [[Int]], groupCount: Int) -> [(score: Int, i: Int, j: Int)] {
+        func own(_ i: Int) -> Int { i < groupCount ? scores[i][i] : 0 }
+        var pairs: [(score: Int, i: Int, j: Int)] = []
+        for i in scores.indices {
+            for j in 0..<groupCount where scores[i][j] >= 2 && (j == i || scores[i][j] > own(i)) {
+                pairs.append((scores[i][j], i, j))
+            }
+        }
+        pairs.sort { a, b in
+            if a.score != b.score { return a.score > b.score }
+            if abs(a.i - a.j) != abs(b.i - b.j) { return abs(a.i - a.j) < abs(b.i - b.j) }
+            if a.i != b.i { return a.i < b.i }
+            return a.j > b.j
+        }
+        return pairs
     }
 
     /// Step 1.

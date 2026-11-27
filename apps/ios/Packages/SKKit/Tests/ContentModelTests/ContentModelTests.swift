@@ -355,6 +355,8 @@ final class RecordingLog: ContentLog, @unchecked Sendable {
             "uuid-bad-format.json": "/misconceptions/0/id",
             // SK-070: `fact` is a `Spoken`, both languages required (dev 25/11).
             "explore-fact-missing-vi.json": "/learn/0/groups/0/fact/vi",
+            // SK-071: `messages.done` of `sort_into_groups` is required (dev 27/11).
+            "sort-missing-done.json": "/play/messages/done",
         ]
         let files = Fixtures.jsonFiles(in: Fixtures.invalid)
         #expect(files.count >= 19)

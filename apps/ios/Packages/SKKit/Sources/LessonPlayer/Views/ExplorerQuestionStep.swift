@@ -41,13 +41,7 @@ struct ExplorerQuestionStep: View {
         return count <= 2 ? ExplorerMetrics.choiceHeightTwo : ExplorerMetrics.choiceHeight
     }
 
-    private var showsQuestionPicture: Bool {
-        switch item.answer {
-        case .singleChoice(let choice): choice.options.contains { $0.image == nil }
-        case .orderSequence(let order): order.items.contains { $0.image == nil }
-        default: true
-        }
-    }
+    private var showsQuestionPicture: Bool { QuestionPicture.explorerShows(item.answer) }
 
     private var isTrueFalse: Bool {
         if case .trueFalse = item.answer { return true }
@@ -170,7 +164,11 @@ struct ExplorerQuestionStep: View {
                 }
                 .buttonStyle(.paperPress)
                 .disabled(!canTap(option.key))
-                .accessibilityLabel(Text(verbatim: mode.sentence(option.label)))
+                // SK-054: the picture's `alt` until this card is answered, then its label.
+                .accessibilityLabel(Text(verbatim: ChoiceAccessibility.label(
+                    label: option.label, alt: option.image?.alt,
+                    answered: status.isDone || tried.contains(option.key), mode: mode
+                )))
                 .accessibilityValue(look.accessibilityValue ?? Text(verbatim: ""))
                 .accessibilityAddTraits(look == .naming ? .isSelected : [])
                 .accessibilityIdentifier("lesson.choice.\(option.key)")

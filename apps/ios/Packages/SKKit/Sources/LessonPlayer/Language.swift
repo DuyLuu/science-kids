@@ -61,6 +61,16 @@ extension LanguageMode {
         spoken.text(in: nameLanguage)
     }
 
+    /// A content name put into a VoiceOver label (SK-012: choices read their EN label; SK-071
+    /// tester đợt 2): the English name, then the name shown on screen when it is another language
+    /// ("Rice, Cơm"). One rule for every label that carries a name: the frame around it ("Put in
+    /// %@", "%@, has %@") is an interface string in the device language like every other one, and
+    /// the English name is always there, so the sentence is never half Vietnamese with no English.
+    public func spokenName(_ spoken: Spoken) -> String {
+        let shown = name(spoken)
+        return shown == spoken.en ? spoken.en : "\(spoken.en), \(shown)"
+    }
+
     /// The other language of a name, for a caption; `nil` in Tiếng Anh trước.
     public func secondName(_ spoken: Spoken) -> String? {
         nameSecondLanguage.map { spoken.text(in: $0) }
