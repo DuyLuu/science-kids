@@ -117,6 +117,7 @@ image.alt.vi: Những chú chó con nhỏ xíu, mắt nhắm
 
 > Bốn ô: lợn mẹ và đàn lợn con (mẹ đẻ ra), nghé bú sữa (ô nhắc lại ý của *Gọi tên và nhóm động vật* bài 2), mèo con lớn thành mèo (có con khác màu mẹ, ý Oak L1), người lớn lên qua bốn chặng.
 > Ô People là hình tự vẽ (SK-053 quyết định 8), cùng nét với ba thẻ câu q4.
+> SK-070 lô 3 (26/11, nháp AI): mỗi ô có thêm `fact`; ô có `fact` thì app không đọc `examples`. Lời dặn rửa tay sau khi chạm con vật (SK-053 tiêu chí An toàn bắt buộc, ví dụ ba ô Kittens) chuyển vào `fact` ô Kittens, nói kèm lý do (Quyết định 29; câu an toàn duy nhất của bài). Ý câu q2 và câu w2 bài 3 ("nghé lớn lên thành con trâu", ví dụ ba ô Milk) dựa vào ảnh ô Milk (nghé bú trâu mẹ, cả hai trong khung), câu chính ô đó ("Babies drink milk and grow up.") và chủ đề số một (bé đã gặp nghé, trâu); không đưa vào `fact` để câu q5 (DOK 2, cùng ý) không thành nhớ lại. Ý câu q4 (em bé → trẻ em → người lớn, ví dụ hai, ba ô People) dựa vào hình vẽ bốn người ô People và gợi ý. `fact` ô People không nói ý sửa câu q6 (`grown_ups_never_babies`, Quyết định 26). Bảng hệ quả ở SK-070 mục "Content-editor lô 3".
 
 ### explore
 id: c937bca7-ced9-4ccc-9901-c6e11cf8587c
@@ -132,6 +133,10 @@ label.vi: Mẹ đẻ ra
 color: nau_dat
 sentence.en: A pig mum gives birth to piglets.
 sentence.vi: Lợn mẹ đẻ ra đàn lợn con.
+fact.en: Each piglet drinks from its own favourite spot.
+fact.vi: Mỗi chú lợn con có một chỗ bú quen của riêng mình.
+> [CẦN KIỂM] Lợn con chọn một vú quen và thường bú đúng vú đó trong suốt thời gian bú ("teat order"). Nguồn (đã mở 26/11): Skok và Škorjanc (2014), *Archives Animal Breeding* (University of Maribor), https://aab.copernicus.org/articles/57/11/2014/ ("each piglet chooses a preferred teat or teat pair where they tend to suckle permanently."); Arnold và cộng sự (2019), *Ethology* (University of Veterinary Medicine Vienna; PDF tại Liverpool John Moores University), https://researchonline.ljmu.ac.uk/id/eprint/12571/1/Rapid%20establishment%20of%20teat%20order%20and%20allonursing%20in%20wild%20boar%20%28Sus%20scrofa%29.pdf ("Once established, the teat order remains relatively stable, meaning that piglets mostly suckle at the same one or two teats"). Hai nguồn là bài nghiên cứu.
+> Hợp ảnh (đàn lợn con đang bú). Không trùng `fact` thẻ lợn ("A pig mum can have ten piglets."): khác ý. Không cảnh sinh nở. Không chữ của câu q1, q3 ("born", "hatches").
 image.brief: [ảnh] Một con lợn mẹ nằm nghiêng trên rơm, một đàn lợn con hồng hay đen nằm sát bụng mẹ đang bú, chụp ngang trong chuồng sạch; không cảnh đang sinh, không máu, không người, không thẻ tai có chữ, không chữ. Ảnh ngang có khoảng trống (khung vuông ô Học và món Chơi, thẻ ba lựa chọn 5:2, thẻ hai lựa chọn 17:10, khung 4:3 câu q3, thẻ từ 2:1, thẻ thưởng vuông). Hình gốc của cả chủ đề. Từ khoá tìm ảnh (EN): piglets nursing sow; sow with piglets straw; piglets suckling
 image.alt.en: Piglets drinking milk
 image.alt.vi: Đàn lợn con đang bú
@@ -150,6 +155,10 @@ label.vi: Bú sữa
 color: vang_hoe
 sentence.en: Babies drink milk and grow up.
 sentence.vi: Con non bú sữa mẹ rồi lớn lên.
+fact.en: A calf's first milk helps keep it healthy.
+fact.vi: Những ngụm sữa đầu tiên giúp nghé con khoẻ mạnh.
+> [CẦN KIỂM] Sữa đầu (sữa non) giúp con non mới sinh khoẻ, chống bệnh. Nguồn (đã mở 26/11): Penn State Extension, "Colostrum: Your Calf's Health Depends on It", https://extension.psu.edu/colostrum-your-calfs-health-depends-on-it ("It is really the key factor in preventing ANY infection in calves."); Utah State University Extension, "Colostrum Management for Dairy Calves", https://extension.usu.edu/dairy/research/colostrum-management-for-dairy-calves-key-practices-for-calf-health-and-performance ("The IgG is an antibody that helps protect calves from common diseases during their first weeks of life"). Hai trang nói "colostrum" (sữa đầu) của bê; câu nói nghé, cùng là con non nhai lại.
+> Không chữ của câu q2 và câu q5 ("grows into a buffalo"): hai câu vẫn dựa vào ảnh nghé bên trâu mẹ (dòng `>` đầu mục Học). Không chữ "colostrum" · "sữa non" (khái niệm mới); nói "sữa đầu tiên". Không trùng `fact` lô 1 #1 bài 2 ("Baby dolphins drink milk under the water.").
 image.brief: [ảnh] Một con nghé đang bú trâu mẹ ngoài đồng hay bãi cỏ, chụp ngang thấy rõ nghé và trâu mẹ; không người, không dây thừng nổi bật, không chữ. Ảnh ngang có khoảng trống (khung vuông ô Học và món Chơi, khung 4:3 câu q2; bài 4 ô Like mum dùng lại). Hình gốc của cả chủ đề. Từ khoá tìm ảnh (EN): water buffalo calf suckling; water buffalo calf with mother; buffalo calf nursing
 image.alt.en: A buffalo calf drinking milk
 image.alt.vi: Nghé đang bú sữa
@@ -159,7 +168,7 @@ examples.2.en: then it eats grass, too
 examples.2.vi: lớn hơn, nghé ăn thêm cỏ
 examples.3.en: it grows into a big buffalo
 examples.3.vi: nghé lớn lên thành con trâu
-> Ô nhắc lại ý "con non bú sữa mẹ" của *Gọi tên và nhóm động vật* bài 2 (một câu Học, SK-053); phần mới là ví dụ hai, ba (lớn dần).
+> Ô nhắc lại ý "con non bú sữa mẹ" của *Gọi tên và nhóm động vật* bài 2 (một câu Học, SK-053); phần mới là ví dụ hai, ba (lớn dần). Từ SK-070 lô 3 ví dụ không còn được đọc; ý "lớn dần" ở câu chính, ý "nghé lớn thành trâu" ở ảnh (dòng `>` đầu mục Học).
 > Ảnh nên là trâu nước (*Bubalus bubalis*), không phải bò.
 
 #### group explore_kittens
@@ -168,6 +177,10 @@ label.vi: Mèo con
 color: gi_dong
 sentence.en: A kitten grows into a cat.
 sentence.vi: Mèo con lớn lên thành mèo.
+fact.en: Washing hands after touching kittens keeps germs away.
+fact.vi: Rửa tay sau khi chạm vào mèo con giúp tránh vi trùng.
+> [CẦN KIỂM] Mèo có thể mang vi trùng; rửa tay sau khi chạm, vuốt ve mèo. Nguồn (đã mở 26/11): Centers for Disease Control and Prevention, "Cats", https://www.cdc.gov/healthy-pets/about/cats.html ("Wash your hands after handling, cleaning up after, or feeding cats." · "Cats can sometimes carry harmful germs that can make people sick."); KidsHealth (Nemours), "Infections That Pets Carry", https://kidshealth.org/en/parents/pet-infections.html ("Teach your children to wash their hands after touching pets").
+> Lời dặn an toàn bắt buộc của chủ đề (SK-053 tiêu chí "có lời rửa tay sau khi chạm con vật, một lần trong chủ đề"), trước ở ví dụ ba; nói kèm lý do (Quyết định 22, 29). Câu an toàn duy nhất của bài. Khác khuôn `fact` *Cây quanh em* bài 3 ô Roots ("Soil can have germs, so wash your hands."). Không làm bé sợ mèo: câu nói việc em làm, không nói bệnh.
 image.brief: [ảnh] Một mèo mẹ nằm hay ngồi cạnh ba, bốn mèo con đã mở mắt, mèo con khác màu lông nhau (vằn, trắng, đen, vàng), có con khác màu mẹ; chụp ngang trên chăn hay sàn nhà; không người, không vòng cổ có chữ, không chữ. Khác ảnh `explore_milk` của *Gọi tên và nhóm động vật* bài 2 (không cần cảnh đang bú). Ảnh ngang có khoảng trống (khung vuông ô Học và món Chơi, thẻ từ 2:1). Từ khoá tìm ảnh (EN): cat with kittens different colors; mother cat litter of kittens; kittens various colours
 image.alt.en: A cat with her kittens on the grass
 image.alt.vi: Mèo mẹ và đàn mèo con trên cỏ
@@ -178,7 +191,7 @@ examples.2.vi: có con khác màu lông mèo mẹ
 examples.3.en: wash your hands after petting them
 examples.3.vi: vuốt ve mèo xong, em rửa tay nhé
 > Ví dụ hai là ý Oak L1 "có con không giống hệt mẹ" ở mức màu lông; bài 4 dạy ý "con non trông khác hẳn bố mẹ".
-> Ví dụ ba là lời dặn rửa tay sau khi chạm con vật, một lần trong chủ đề (SK-053).
+> Ví dụ ba là lời dặn rửa tay sau khi chạm con vật, một lần trong chủ đề (SK-053; từ SK-070 lô 3 ở `fact` ô này).
 > [CẦN KIỂM] Một lứa mèo con có thể khác màu lông nhau và khác màu mèo mẹ.
 > Ảnh thật (designer 19/11, SK-053 mục 2): mèo mẹ vằn xám nằm trên cỏ, ba mèo con lông đen đang bú; các con cùng màu nhau, khác màu mẹ. `alt` đổi từ "A cat with kittens of many colours" · "Mèo mẹ và đàn mèo con nhiều màu lông" (ở ô này, món `tray_litter`, từ `kitten`). Không câu bé nghe nào nói "nhiều màu".
 > (Lịch sử, không còn hiệu lực) 19/11 lượt 2 (tester c6): ví dụ hai từng đổi thành "some kittens have mum's colour, some do not" · "có mèo con giống màu mẹ, có con thì khác". **Lượt 3 quay lại câu cũ** (dòng dưới); câu đang dùng là "some have a different colour from mum" · "có con khác màu lông mèo mẹ".
@@ -190,6 +203,10 @@ label.vi: Con người
 color: cham
 sentence.en: People grow up, too.
 sentence.vi: Con người cũng lớn lên như vậy.
+fact.en: Babies have more bones than grown-ups!
+fact.vi: Em bé có nhiều xương hơn người lớn đấy!
+> [CẦN KIỂM] Em bé sinh ra có khoảng ba trăm xương; lớn lên, nhiều xương liền lại, người lớn còn hai trăm lẻ sáu. Nguồn (đã mở 26/11): Cleveland Clinic, "How Many Bones Does a Baby Have?", https://health.clevelandclinic.org/how-many-bones-does-a-baby-have ("A newborn has 275 to 300 bones, while most adults have 206." · "As a baby grows, their smaller bones join together to create larger bones"); Case Western Reserve University, tin "Anatomy's Darin Croft explains why adults have nearly 100 fewer bones than when they are born", https://case.edu/news/anatomys-darin-croft-explains-why-adults-have-nearly-100-fewer-bones-when-they-are-born ("People are surprised that babies have more bones and adults have fewer.").
+> Không con số trong chữ bé nghe (luật brief lô 2–3: không số lớn). Không so cơ thể bé với bạn; so em bé với người lớn. Không nói mệnh đề sửa câu q6 ("Every grown-up was a baby once."; Quyết định 26). Không trùng câu ví dụ từ `baby`, `adult`. Luật 7: hình vẽ bốn người, không thấy xương.
 image.brief: [hình vẽ] Bốn người đứng hay ngồi thành một hàng từ nhỏ tới lớn, vẽ nghiêng hay từ phía sau, không vẽ nét mặt: một em bé mặc bộ quần áo liền thân đang bò, một bạn nhỏ mặc áo phông quần soóc, một người lớn, một người già tóc bạc lưng hơi còng; quần áo trơn, không chữ, không hình in; nền kem trơn; không mũi tên, không chữ, không nét viền; vẽ gần thực tế. Cùng nét, cùng nền với `q4_baby`, `q4_child`, `q4_adult`. Khung vuông ô Học.
 image.alt.en: A baby, a child, a grown-up and a grandparent
 image.alt.vi: Em bé, bạn nhỏ, người lớn và người già
@@ -385,7 +402,7 @@ explanation_wrong.en: This is true. A calf becomes a buffalo.
 explanation_wrong.vi: Câu này đúng. Nghé lớn lên thành trâu.
 feedback_false.en: A calf looks like a small buffalo.
 feedback_false.vi: Nghé trông như một con trâu nhỏ.
-> DOK 1: nhớ lại ví dụ ba ô Milk.
+> DOK 1: nhớ lại ô Milk: ảnh nghé bên trâu mẹ và câu chính "Babies drink milk and grow up." (từ SK-070 lô 3 ví dụ ba "it grows into a big buffalo" không còn được đọc). Hình câu này là chính ảnh đó.
 
 ### q3
 id: f014f51d-029f-484b-9041-0fd5ecb2d552

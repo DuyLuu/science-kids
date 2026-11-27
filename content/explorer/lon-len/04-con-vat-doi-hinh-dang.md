@@ -104,7 +104,8 @@ image.alt.vi: Nòng nọc dưới nước
 ## Học
 
 > Bốn ô: nghé giống mẹ (con non giống bố mẹ), vòng đời ếch, con sâu bướm cải trắng, vòng đời bướm. Ô 2 và ô 4 là hình ghép dạng vòng tròn từ ảnh chụp và mũi tên (SK-053 quyết định 8), không chữ.
-> Lời dặn an toàn ở ô Caterpillar: chỉ nhìn, không sờ sâu (sâu róm gây ngứa). Không câu nào rủ bé bắt ếch, nòng nọc, sâu.
+> Lời dặn an toàn ở ô Caterpillar: chỉ nhìn, không sờ sâu (sâu róm gây ngứa; ví dụ ba, từ SK-070 lô 3 không còn được đọc, Quyết định 37). Không câu nào rủ bé bắt ếch, nòng nọc, sâu.
+> SK-070 lô 3 (26/11, nháp AI): mỗi ô có thêm `fact`; ô có `fact` thì app không đọc `examples`. Lời dặn "chỉ nhìn, không sờ sâu" (ví dụ ba ô Caterpillar, SK-053 mục An toàn) không còn được đọc và không vào `fact` (PM chốt bỏ 26/11, Quyết định 37: SK-053 chỉ buộc "không câu nào rủ bé sờ sâu"); `fact` ô Caterpillar là sự thật tự nhiên (sâu lột da khi lớn). Ý câu q3 ("bướm này đẻ trứng trên lá cải", ví dụ ba ô Butterfly) nay ở `fact` ô Butterfly. Ý câu w2 bài 5 ("con bướm chui ra từ nhộng", ví dụ hai ô Butterfly) dựa vào câu chính ô Butterfly, hình vòng bướm (sâu, nhộng, bướm) và câu q4 (xếp sâu, nhộng, bướm). Ý câu q5 ("mèo con trông như mèo nhỏ", ví dụ hai ô Like mum) dựa vào câu chính ô Like mum và câu chính ô Kittens bài 2 ("A kitten grows into a cat."); câu q5 vẫn là DOK 2. Gợi ý câu q1 ("Think of who eats the cabbage leaves.") dựa vào ảnh ô Caterpillar (sâu trên lá cải). Không `fact` nào nói ý sửa câu q6 (`young_look_like_parents`, Quyết định 26). Bảng hệ quả ở SK-070 mục "Content-editor lô 3".
 
 ### explore
 id: 7452b3ea-0b0a-4651-9074-e10a0deafdd6
@@ -120,9 +121,14 @@ label.vi: Giống mẹ
 color: vang_hoe
 sentence.en: Some babies look like their parents.
 sentence.vi: Có con non trông giống bố mẹ.
-image.brief: Dùng lại hình `explore_calf` ở bài `lon-len/con-vat-de-con`. Từ khoá tìm ảnh (EN): water buffalo calf suckling
-image.alt.en: A buffalo calf drinking milk
-image.alt.vi: Nghé đang bú sữa
+fact.en: Buffalo mums have horns, too.
+fact.vi: Trâu mẹ cũng có sừng đấy.
+> [CẦN KIỂM] Ở trâu nước, cả con đực lẫn con cái đều có sừng (sừng con cái nhỏ hơn). Nguồn (đã mở 26/11): Animal Diversity Web (University of Michigan Museum of Zoology), "Bubalus bubalis", https://animaldiversity.org/accounts/Bubalus_bubalis/ ("Both sexes bear horns, although those of the female are smaller than those of the male."); National Geographic, "Water buffalo", https://www.nationalgeographic.com/animals/mammals/facts/water-buffalo ("Females are smaller in size and weight, but they also have horns, although they are proportionately smaller."). Ý "nghé lớn lên mọc sừng" không có nguồn tổ chức nào, nên câu không nói.
+> Đổi 26/11 (tester lô 3, Nên sửa 2, 3; chốt sau khi mở link): bản "A buffalo calf drinks mum's milk for months." trùng ảnh và trùng ý với `fact` ô Milk bài 2, lại không nói ý ô "Like mum"; bản nháp "Buffalo calves grow horns, just like mum." không có nguồn cho vế nghé mọc sừng. Câu chốt nói một chi tiết bất ngờ về trâu mẹ, hợp ô "Like mum" (bé nhìn mẹ để biết nghé lớn lên trông thế nào). Không nói mệnh đề sửa câu q6 ("A tadpole does not look like a frog."; Quyết định 26). Câu chính sáu từ, `fact` năm từ (chữ in mười một). Quyết định 30: "horns" có thể ngoài Starters/Movers (một từ). Không trùng câu ví dụ từ vựng. Nguồn ADW "Females nurse their calves from 6 to 9 months." (đã mở) không dùng nữa vì bỏ ý bú sữa.
+> Ảnh (sửa 27/11, SK-070 lô 4, Quyết định 39, "Designer lô 4"): ô nay có khung riêng, cắt từ cùng ảnh gốc của ô Milk bài 2, thấy cả trâu mẹ (đầu cúi gặm cỏ, hai sừng cong) và nghé đứng bú phía sau. Câu nói điều nhìn thấy được trong khung mới. Khung cũ (`same_as` ô Milk) không thấy sừng; tester kiểm sừng thấy rõ ở cỡ ô Học với asset mới.
+image.brief: [ảnh] Trâu mẹ có hai sừng cong cúi gặm cỏ, nghé đứng phía sau bú sữa, thấy cả hai con; đồng cỏ, trời sáng; không người, không chữ. Khung vuông ô Học, cắt riêng từ cùng ảnh gốc của ô `explore_calf` bài `lon-len/con-vat-de-con`. Từ khoá tìm ảnh (EN): water buffalo mother horns calf; water buffalo cow and calf grazing
+image.alt.en: A buffalo mum and her calf
+image.alt.vi: Trâu mẹ và nghé
 examples.1.en: a calf looks like a small buffalo
 examples.1.vi: nghé trông như con trâu nhỏ
 examples.2.en: a kitten looks like a small cat
@@ -137,6 +143,10 @@ label.vi: Nòng nọc thành ếch
 color: cham
 sentence.en: A tadpole grows into a frog.
 sentence.vi: Nòng nọc lớn lên thành con ếch.
+fact.en: Most tadpoles eat plants, but frogs eat insects.
+fact.vi: Phần lớn nòng nọc ăn cây cỏ, còn ếch ăn côn trùng.
+> [CẦN KIỂM] Phần lớn nòng nọc ăn tảo, cây nhỏ dưới nước; ếch trưởng thành ăn côn trùng, sâu bọ. Nguồn (đã mở 26/11): Woodland Trust, "What do frogs eat?", https://www.woodlandtrust.org.uk/blog/2019/03/what-do-frogs-eat/ ("Tadpoles eat algae in the ponds they grow in." · "Small frogs eat insects such as flies and moths, as well as snails, slugs and worms."); University of St Andrews, Tadpoles, "Food chains", https://tadpoles.wp.st-andrews.ac.uk/kids/food-chains/ ("Young tadpoles feed by grazing the surface of pond weeds and also eating tiny floating plants called algae."). St Andrews ghi nòng nọc lớn có ăn con vật nhỏ, nên giữ chữ "Most".
+> Không nói nòng nọc là cá, không nói mang (câu q2 "A tadpole grows into a fish.", Sai). Không nói ý sửa câu q6. Khác `fact` lô 1 #1 bài 4 ("Tadpoles grow legs, then lose their tails.") và #2 bài 4 ("Pond plants give tadpoles a place to hide."): khác ý (thức ăn đổi khi lớn). Không cảnh săn mồi chi tiết ("eat insects" là thức ăn, không tả bắt). Luật 7: hình vòng ếch, không thấy thức ăn.
 image.brief: [sơ đồ ghép ảnh] Khung vuông, năm ảnh tròn cùng cỡ xếp thành một vòng theo chiều kim đồng hồ: trứng ếch (`q4_eggs` ở bài `goi-ten-va-nhom-dong-vat/ca-va-luong-cu`), nòng nọc (`explore_tadpoles` ở bài `goi-ten-va-nhom-dong-vat/ca-va-luong-cu`), nòng nọc mọc chân (`tray_tadpole_legs`), ếch con còn đuôi (`tray_froglet`), ếch (`q4_frog` ở bài `khung-long/khung-long-la-gi`); giữa hai ảnh liền nhau là một mũi tên cong chỉ theo chiều kim đồng hồ, mũi tên cuối từ ếch về trứng ếch; nền giấy trơn; không chữ, không số, không nét viền.
 image.alt.en: Frog eggs, tadpoles and frogs in a circle
 image.alt.vi: Trứng ếch, nòng nọc và ếch xếp thành vòng
@@ -158,6 +168,10 @@ label.vi: Con sâu
 color: gi_dong
 sentence.en: This caterpillar hatched from a tiny egg.
 sentence.vi: Con sâu này nở ra từ một quả trứng nhỏ xíu.
+fact.en: This caterpillar sheds its skin as it grows.
+fact.vi: Con sâu này lột da khi lớn dần.
+> [CẦN KIỂM] Sâu bướm cải trắng (*Pieris rapae*) lột da bốn lần trong lúc lớn. Nguồn (đã mở 26/11): Animal Diversity Web (University of Michigan Museum of Zoology), "Pieris rapae", https://animaldiversity.org/accounts/Pieris_rapae/ ("During this period of development, the larvae undergo five instars and four molts."); Florida Museum of Natural History, "Butterfly Life Cycle" (PDF), https://www.floridamuseum.ufl.edu/wp-content/uploads/sites/16/2022/08/Butterfly-Life-Cycle.pdf ("their skin … becomes tight and eventually splits and sheds, revealing new skin beneath. This is called molting and occurs several times as the larva grows.").
+> Đổi 26/11 (PM, Quyết định 37): bản đầu "Some caterpillars have hairs that make skin itch." là lời dặn an toàn không bắt buộc (SK-053 chỉ buộc "không câu nào rủ bé sờ sâu"), lại nói loài sâu không có trong ảnh. Câu mới là sự thật tự nhiên hợp chủ đề *Lớn lên*, nói "this caterpillar" theo quy ước chủ đề, khớp ảnh sâu xanh trên lá cải. Không nói ý sửa câu q6 ("A baby animal always looks like its parents."): lột da không phải đổi hình dạng. Câu chính bảy từ, `fact` tám từ (chữ in mười lăm). Quyết định 30: "sheds" là từ ngoài Starters/Movers duy nhất. Khác `fact` lô 2 #3/2 ("Many caterpillars eat their own eggshell first.") và thẻ bướm ("Butterflies taste food with their feet."). Không câu nào rủ bé bắt, sờ sâu.
 image.brief: Dùng lại hình `explore_plant_food` ở bài `chuoi-thuc-an/chuoi-thuc-an-la-gi`. Từ khoá tìm ảnh (EN): cabbage white caterpillar eating leaf
 image.alt.en: A caterpillar on a cabbage leaf
 image.alt.vi: Con sâu trên lá cải
@@ -168,7 +182,7 @@ examples.2.vi: sâu lớn dần, lớn dần
 examples.3.en: look, but do not touch it
 examples.3.vi: em chỉ nhìn, không sờ vào sâu nhé
 > Ảnh gốc đã ghi loài *Pieris rapae* (file chọn ảnh `chuoi-thuc-an-la-gi.json`).
-> Ví dụ ba là lời dặn an toàn (SK-053: sâu róm gây ngứa).
+> Ví dụ ba là lời dặn an toàn (SK-053: sâu róm gây ngứa). Từ SK-070 lô 3 không còn được đọc; PM chốt bỏ 26/11, Quyết định 37 (cùng mức lời dặn hạt, Quyết định 34). Bài vẫn giữ: không câu nào rủ bé bắt, sờ sâu.
 > [CẦN KIỂM] Sâu bướm cải trắng nở từ trứng đẻ trên lá cây họ cải, ăn lá cải.
 
 #### group explore_butterfly
@@ -177,6 +191,11 @@ label.vi: Con bướm
 color: nau_dat
 sentence.en: This caterpillar becomes a butterfly.
 sentence.vi: Con sâu này lớn lên thành con bướm.
+fact.en: Cabbage white butterflies lay eggs one by one.
+fact.vi: Bướm cải trắng đẻ trứng từng quả một.
+> [CẦN KIỂM] Bướm cải trắng (*Pieris rapae*) đẻ trứng từng quả một (không đẻ thành chùm) trên lá cây họ cải. Nguồn (đã mở 26/11): University of California Statewide IPM Program, "Imported cabbageworm", https://ipm.ucanr.edu/agriculture/cole-crops/imported-cabbageworm/ ("Adult females lay whitish, elongated eggs singly on the undersides of leaves."); University of Maine Cooperative Extension, "Imported cabbageworm" (fact sheet 5006), https://extension.umaine.edu/ipm/ipddl/publications/5006e/ ("The yellowish, elongated eggs, are laid singly on the underside of leaves."). Hai trang đều có chữ "singly".
+> Đổi 26/11 (tester lô 3, Nên sửa 1): bản trước "Cabbage white butterflies hide eggs under leaves." trái ảnh (phần trứng của hình vòng thấy ba quả trứng vàng nhạt nằm rõ trên mặt lá). Câu mới nói chi tiết ảnh thấy được (trứng đứng rời từng quả).
+> Mang ý ví dụ ba ("it lays eggs on cabbage"; câu q3 "This butterfly lays eggs on cabbage.", DOK 1) kèm chi tiết bất ngờ (đẻ từng quả một); chữ "cabbage" nằm trong tên bướm. Chung hai chữ với ví dụ ba ("lays/lay", "eggs"), dưới nửa. Tên "cabbage white" · "bướm cải trắng" là tên thẻ thưởng bài này và loài của cả bốn hình; tên có chữ "cải" để bé nối với lá cải. Không chép câu ví dụ từ `caterpillar` ("This caterpillar eats cabbage leaves."): chung hai chữ. Không trùng `fact` thẻ bướm ("Butterflies taste food with their feet."). Hình vòng bướm có trứng trên lá cải.
 image.brief: [sơ đồ ghép ảnh] Khung vuông, bốn ảnh tròn cùng cỡ xếp thành một vòng theo chiều kim đồng hồ: trứng bướm cải trắng trên mặt lá cải (phần cần tìm mới), sâu (`explore_plant_food` ở bài `chuoi-thuc-an/chuoi-thuc-an-la-gi`), nhộng (`tray_chrysalis`), bướm (`q4_butterfly`); giữa hai ảnh liền nhau là một mũi tên cong chỉ theo chiều kim đồng hồ, mũi tên cuối từ bướm về trứng; nền giấy trơn; không chữ, không số, không nét viền. Cả bốn phần là bướm cải trắng (*Pieris rapae*). Nếu không có ảnh trứng hợp lệ thì designer vẽ riêng phần trứng (SK-053 quyết định 8). Từ khoá cho trứng bướm: Pieris rapae eggs; cabbage white butterfly eggs leaf
 image.alt.en: Eggs, caterpillar, chrysalis and butterfly in a circle
 image.alt.vi: Trứng, sâu, nhộng và bướm xếp thành vòng
@@ -397,7 +416,7 @@ explanation_wrong.en: This is true. Its eggs go on cabbage.
 explanation_wrong.vi: Câu này đúng. Con bướm này đẻ trứng trên lá cải.
 feedback_false.en: Its caterpillars hatch on cabbage leaves.
 feedback_false.vi: Sâu non nở ra ngay trên lá cải.
-> DOK 1: nhớ lại ví dụ ba ô Butterfly. Câu nói về con bướm cải trắng trong hình: "This butterfly" · "Con bướm này", theo quy ước "con sâu này" của chủ đề (tester N2, 19/11); không nói bướm nào cũng đẻ trứng trên lá cải.
+> DOK 1: nhớ lại `fact` ô Butterfly ("Cabbage white butterflies lay eggs one by one."; từ SK-070 lô 3 ví dụ ba không còn được đọc) và hình vòng bướm (trứng trên lá cải). Câu nói về con bướm cải trắng trong hình: "This butterfly" · "Con bướm này", theo quy ước "con sâu này" của chủ đề (tester N2, 19/11); không nói bướm nào cũng đẻ trứng trên lá cải.
 > [CẦN KIỂM] Bướm cải trắng đẻ trứng trên lá cây họ cải (cải bắp, cải xanh).
 
 ### q4

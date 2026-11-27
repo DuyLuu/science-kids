@@ -101,6 +101,7 @@ image.alt.vi: Đàn lợn con đang bú
 ## Học
 
 > Bốn ô: ổ trứng (ô nhắc lại "nhiều con vật đẻ trứng"), gà con nở ra, gà con lớn lên rồi gà mái lại đẻ trứng, vịt con và rùa con cũng nở từ trứng. Ô Hatch sửa trước `egg_hatches_adult` (ví dụ "the chick is tiny").
+> SK-070 lô 3 (26/11, nháp AI): mỗi ô có thêm `fact`; ô có `fact` thì app không đọc `examples`. Ví dụ "the chick is tiny, not a hen" (ô Hatch; câu q6 `egg_hatches_adult`) **không chuyển vào `fact`** (Quyết định 26): bằng chứng là câu chính ô Hatch và ảnh gà con nhỏ trong vỏ trứng. Ý câu q2 ("gà con mổ vỏ chui ra", ví dụ một ô Hatch) nay ở `fact` ô Hatch (răng mổ vỏ trên mỏ) và ảnh. Ý "rùa biển con bò ra biển" (ví dụ hai ô Ducklings; câu w2 *Núi, sông và biển* bài 5) chuyển vào `fact` ô Ducklings. Gợi ý câu q5 ("Remember the eggs in the sand.") trước dựa vào ví dụ hai ô Lay eggs; nay dựa vào câu chính ô Lay eggs (rùa đẻ trứng), ảnh rùa con trên cát ở kệ Chơi và *Gọi tên và nhóm động vật* bài 3. Bảng hệ quả ở SK-070 mục "Content-editor lô 3".
 
 ### explore
 id: c0c6c0f5-bd55-4e85-b11c-7db087bf51c7
@@ -116,6 +117,10 @@ label.vi: Đẻ trứng
 color: nau_dat
 sentence.en: Hens, ducks, turtles and many fish lay eggs.
 sentence.vi: Gà, vịt, rùa và nhiều loài cá đẻ trứng.
+fact.en: Most ducks lay eggs in the morning.
+fact.vi: Phần lớn vịt đẻ trứng vào buổi sáng.
+> [CẦN KIỂM] Vịt nhà thường đẻ trứng vào sáng sớm. Nguồn (đã mở 26/11): University of Kentucky (J. Jacob), Poultry Extension trên extension.org, "Feeding Ducks", https://poultry.extension.org/articles/poultry-management/nutrition/feeding-ducks/ ("Ducks lay more than 95-98% of their eggs in the morning by 9 AM."); University of Georgia Cooperative Extension, "Managing ducks for eggs" (PDF), https://poultry.caes.uga.edu/content/dam/caes-subsite/poultry/documents/archived-poultry-tips/managing-ducks-for-eggs-mar-06.pdf ("Most duck eggs are laid before 7 a.m.").
+> Câu chính tám từ nên `fact` bảy từ (chữ in mười lăm). Khác ý `fact` lô 2 #5 bài 3 ("Hens lay fewer eggs on short days."): con vịt, giờ đẻ. Không trứng ăn ở nhà (`_topic.md` An toàn). Luật 7: ảnh trứng trong ổ rơm, không thấy vịt.
 image.brief: Dùng lại hình `explore_eggs` ở bài `goi-ten-va-nhom-dong-vat/chim-va-bo-sat`. Từ khoá tìm ảnh (EN): hen eggs straw nest
 image.alt.en: Eggs in a nest of straw
 image.alt.vi: Trứng trong ổ rơm
@@ -134,6 +139,10 @@ label.vi: Nở
 color: vang_hoe
 sentence.en: A chick hatches from an egg.
 sentence.vi: Gà con nở ra từ quả trứng.
+fact.en: Chicks use a tiny beak tooth to hatch.
+fact.vi: Gà con có một chiếc răng nhỏ trên mỏ để phá vỏ trứng.
+> [CẦN KIỂM] Gà con có "răng mổ vỏ" (egg tooth) ở đầu mỏ để phá vỏ khi nở, vài ngày sau thì rụng. Nguồn (đã mở 26/11): Virginia Tech, Virtual Farm, "Poultry development", https://sites.ext.vt.edu/virtualfarm/poultry/poultry_development.html ("The egg tooth makes the initial break in the shell." · "the egg tooth will dry and fall off."); Mississippi State University Extension, "Stages of Chick Embryo Development", https://extension.msstate.edu/agriculture/livestock/poultry/stages-chick-embryo-development ("The sharp horny structure on the upper beak (egg tooth) and the muscle on the back of the neck help cut the shell.").
+> Mang ý ví dụ một ("the chick pecks the shell"; câu q2, DOK 1) kèm chi tiết bất ngờ (răng mổ vỏ). Gần ý `fact` lô 1 #1 bài 3 ("Chicks peck their way out of eggs."): khác chủ đề, thêm chi tiết mới. Không nói ý sửa câu q6 ("A small chick hatches from an egg."; Quyết định 26): "tiny" nói cái răng, không nói gà con. Không máu, không phôi. Luật 7: ảnh gà con đang chui ra, không thấy rõ răng.
 image.brief: [ảnh] Một chú gà con đang chui ra từ quả trứng đã nứt, thấy đầu và một phần thân, lông còn ướt, vỏ trứng vỡ quanh; chụp gần trên rơm hay nền trơn; không máu, không tay người, không máy ấp có chữ, không chữ. Ảnh ngang có khoảng trống (khung vuông ô Học, khung 4:3 câu q2, thẻ từ 2:1). Từ khoá tìm ảnh (EN): chick hatching from egg; chicken egg hatching; chick breaking shell
 image.alt.en: A chick coming out of its shell
 image.alt.vi: Gà con đang chui ra khỏi vỏ trứng
@@ -143,7 +152,7 @@ examples.2.en: its feathers are wet at first
 examples.2.vi: lúc đầu lông còn ướt
 examples.3.en: the chick is tiny, not a hen
 examples.3.vi: gà con bé xíu, chưa phải gà mái
-> Ví dụ ba sửa trước `egg_hatches_adult` (câu q6).
+> Ví dụ ba sửa trước `egg_hatches_adult` (câu q6). Từ SK-070 lô 3 không còn được đọc và cố ý không vào `fact` (Quyết định 26; dòng `>` đầu mục Học).
 > [CẦN KIỂM] Gà con tự mổ vỏ chui ra; lúc mới nở lông ướt, vài giờ sau khô và xốp.
 > Ảnh thật (designer 19/11, SK-053 mục 10): gà con ướt đang chui ra khỏi vỏ giữa nhiều trứng và gà con vừa nở, trong lò ấp; không máu, không lộ phôi. Đã rà: chữ bé nghe không nói "gà mẹ ấp", "ổ rơm" hay nơi nở, chỉ nói gà con tự mổ vỏ; giữ chữ, giữ `alt`. Ảnh lệch dòng "không ấp máy" ở đầu bài (designer đã kiểm: không chữ, không logo); PM xem có chấp nhận không.
 > Lượt 2 (19/11): phiên chính nhận cảnh lò ấp (tester B4); designer cắt khung ô Học vào một gà con ướt đang chui khỏi vỏ nứt (thấy mỏ, lông ướt), câu q2 có khung 4:3 riêng cùng cảnh, nên `alt` số ít "A chick coming out of its shell" và gợi ý q2 "Look at the shell and the beak." khớp. Thẻ từ `hatch` (2:1) còn lộ đầu một gà con khác ở mép phải; `alt` số ít vẫn đúng với con chính giữa. Không sửa chữ.
@@ -154,6 +163,10 @@ label.vi: Lớn lên
 color: gi_dong
 sentence.en: Some chicks grow into hens and lay eggs.
 sentence.vi: Có gà con lớn lên thành gà mái, rồi lại đẻ trứng.
+fact.en: Chicks warm up under their mum.
+fact.vi: Gà con chui vào dưới gà mẹ cho ấm.
+> [CẦN KIỂM] Gà con nằm dưới gà mẹ để được ủ ấm. Nguồn (đã mở 26/11): Edgar và cộng sự (2016), *Animals* (University of Bristol), PubMed Central, https://pmc.ncbi.nlm.nih.gov/articles/PMC4730119/ ("One study found that day-old brooded chicks spent 60% of their time resting under the hen." · "Mother hens provide an important source of warmth and darkness for their chicks"); USDA, Farmers' Bulletin 1376 (tài liệu lưu trữ, Internet Archive), https://archive.org/download/CAT87203522/farmbul1376.pdf ("the weaklings can always find shelter and heat under her"). Đổi 26/11 (chốt nguồn): bỏ "wings" · "cánh" (hai nguồn nói "under the hen").
+> Câu chính tám từ, `fact` sáu từ (chữ in mười bốn). Hợp ảnh (gà mẹ và gà con). Khác `fact` lô 1 #1 bài 1 ("A hen clucks to call chicks to food."): khác ý. Không chữ "fluffy", "feathers" của ví dụ một, hai.
 image.brief: Dùng lại hình `explore_animals` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): hen with chicks pecking yard
 image.alt.en: A hen and chicks looking for food
 image.alt.vi: Gà mẹ và gà con tìm thức ăn
@@ -171,6 +184,11 @@ label.vi: Vịt con
 color: cham
 sentence.en: Ducklings and baby turtles hatch, too.
 sentence.vi: Vịt con, rùa con cũng nở ra từ trứng.
+fact.en: Little turtles find the ocean on their own.
+fact.vi: Rùa con tự mình tìm đường ra biển.
+> [CẦN KIỂM] Rùa biển con nở trong cát rồi tự bò ra biển, không có rùa mẹ dẫn. Nguồn (đã mở 26/11): NOAA National Ocean Service, "How do baby sea turtles find the ocean?", https://oceanservice.noaa.gov/facts/turtle-hatch.html ("the mother turtle slowly drags herself back to the ocean" · "the turtles find their way to the ocean via the downward slope of the beach"); National Park Service, Cape Hatteras National Seashore, "Sea Turtles", https://www.nps.gov/caha/learn/nature/seaturtles.htm ("this majestic reptile slowly makes her way back to the ocean" · "The hatchlings use a combination of cues to find the ocean"). Ý "tự mình" suy từ hai trang: rùa mẹ về biển từ trước, rùa con tự tìm ra biển (cả đàn cùng đi), không có mẹ dẫn.
+> Đổi 26/11 (tester lô 3, Nên sửa 4): bản trước "Baby sea turtles find the sea by themselves." chung năm trên tám từ với ví dụ hai. Câu mới chung hai chữ ("turtles", "the"); "ocean" là chữ của hai nguồn ("find their way to the ocean", "find the ocean"); "Little turtles" bám "baby turtles" của câu chính. Quyết định 30: "ocean" có thể ngoài Starters/Movers (một từ). EN tám từ, chữ in mười bốn. Nguồn giữ nguyên.
+> Mang ý ví dụ hai ("baby sea turtles crawl to the sea"), mà câu w2 *Núi, sông và biển* bài 5 ("Baby sea turtles crawl to the sea.", DOK 1) cần, kèm chi tiết bất ngờ (không có mẹ dẫn). Nói tích cực ("tự mình"), không nói bị săn, không nói số trứng. Khác `fact` lô 0 #4 bài 5 ("Sea turtles swim very far across the sea.", "Sea turtles sleep underwater on the reef.") và lô 1 #2 bài 4 ("Sea turtles swim up to breathe air."). Luật 7: ảnh đàn vịt con, không có rùa (rùa ở kệ Chơi, câu q5).
 image.brief: [ảnh] Một đàn vịt con lông tơ vàng (vịt nhà) đứng hay bơi gần nhau, chụp ngang tầm thấp thấy rõ cả đàn; không có vịt mẹ trong khung (hoặc chỉ thấy mép), không người, không hộp hay lồng có chữ, không chữ. Khác rõ ảnh gà con `w1_chick` (đàn nhiều con, mỏ dẹt). Ảnh ngang có khoảng trống (khung vuông ô Học, món Chơi, thẻ `order_sequence`; thẻ ba lựa chọn 5:2; thẻ hai lựa chọn 17:10 câu w2 bài 4; khung 4:3 câu q3; thẻ từ 2:1). Hình gốc của cả chủ đề. Từ khoá tìm ảnh (EN): ducklings; domestic ducklings group; yellow ducklings water
 image.alt.en: A group of fluffy ducklings
 image.alt.vi: Đàn vịt con lông tơ
@@ -359,7 +377,7 @@ explanation_wrong.en: This is true. The chick breaks the shell.
 explanation_wrong.vi: Câu này đúng. Gà con tự mổ vỡ vỏ.
 feedback_false.en: The chick cracks the shell by itself.
 feedback_false.vi: Gà con tự mổ vỡ vỏ trứng.
-> DOK 1: nhớ lại ví dụ một ô Hatch.
+> DOK 1: nhớ lại `fact` ô Hatch ("Chicks use a tiny beak tooth to hatch."; từ SK-070 lô 3 ví dụ một không còn được đọc) và ảnh gà con chui khỏi vỏ.
 
 ### q3
 id: 62777e02-a57c-479a-8e12-8b337d323b3a

@@ -99,7 +99,8 @@ image.alt.vi: Chiếc áo cộc tay
 ## Học
 
 > Bốn ô: núi, đồi (so hình dáng), một ngọn núi Việt Nam (Phan Xi Păng), rồi điều cảm thấy khi lên cao (mát). Lượt sửa 19/11 (tester n2): "mát lạnh" đổi thành "mát" ở sáu chỗ, khớp "cool" và câu `correction` "mát hơn".
-> Chữ cần dạy trước khi hỏi: "peak" (q1, từ `peak`) ở ô Mountain; "low", "round" (q1, q2) ở ô Hill; "tallest mountain in Vietnam" (q3) ở ô Fansipan; "even in summer, it feels cool" (q5) ở ô Cool up high.
+> SK-070 lô 4 (27/11, nháp AI): mỗi ô có thêm `fact`; ô có `fact` thì app không đọc `examples`. Câu q5 (DOK 2, "Where is it cool even in summer?") trước dựa vào ví dụ ba ô Cool up high ("even in summer, it feels cool"); nay dựa vào câu chính ô đó ("High on a mountain, the air is cool.") và ảnh biển mây, nên bé phải áp câu chính sang mùa hè (đúng DOK 2). Câu q3 dựa vào câu chính ô Fansipan; ý "gần Sa Pa" chỉ nghe ở `explanation_correct`. Câu q4 dựa vào câu chính ô Mountain, Hill. Từ `peak`, `steep` (word_list chỉ có mountain, hill): "peak" thôi được đọc ở Học, vẫn có ở thẻ từ. Lời khen q5 ("The wind up there feels chilly.") không cần ví dụ "bring a warm coat". Không `fact` nào nói "trên núi mát hơn" hay "không gần Mặt Trời" (q6 `mountain_top_warmer`, Quyết định 26). Bảng hệ quả ở SK-070 mục "Content-editor lô 4".
+> Chữ cần dạy trước khi hỏi (trước SK-070): "peak" (q1, từ `peak`) ở ô Mountain; "low", "round" (q1, q2) ở ô Hill; "tallest mountain in Vietnam" (q3) ở ô Fansipan; "even in summer, it feels cool" (q5) ở ô Cool up high.
 > **Tên nơi** (SK-058 khuyến nghị 6): ô Fansipan cần ảnh đúng đỉnh Phan Xi Păng, giấy phép hợp lệ. Thiếu ảnh thì dùng câu dự phòng ở dòng `>` dưới ô (cùng ảnh núi cao chung), đồng thời đổi câu q3, món `tray_fansipan`, từ `peak`, thẻ thưởng như ghi ở từng chỗ.
 
 ### explore
@@ -116,6 +117,10 @@ label.vi: Núi
 color: nau_dat
 sentence.en: Mountains are very high, with steep sides.
 sentence.vi: Núi rất cao, sườn núi dốc đứng.
+fact.en: Mountain goats can stand on very steep rocks.
+fact.vi: Dê núi đứng vững được trên vách đá rất dốc.
+> [CẦN KIỂM] Dê núi (*Oreamnos americanus*) leo, đứng được trên vách đá rất dốc nhờ móng có đệm bám. Nguồn (đã mở 27/11): National Park Service, "Mountain Goats", https://www.nps.gov/articles/mountain-goats.htm ("Exceptional climbers, mountain goats are often seen on steep, rocky cliffs." · "…allows the goats to grip the rocky ledges and cliffs they inhabit."); Animal Diversity Web (University of Michigan Museum of Zoology), "Oreamnos americanus", https://animaldiversity.org/accounts/Oreamnos_americanus/ ("Mountain goats prefer steep, rocky areas with cliffs or bluffs in alpine or sub-alpine regions."). Link NPS Glacier cũ trả 404. Khớp, không đổi câu.
+> Luật 7: ảnh ô là đỉnh núi đá trong mây, không có dê (một ô duy nhất của bài nói con vật ngoài ảnh, Quyết định 40). Câu nói ý tên ô (núi dốc) bằng một việc con vật làm được; dùng lại từ `steep` của bài. Không chép ví dụ hai ("steep sides are hard to climb": chung một chữ "steep"). Không chữ "highest", "cool", "hot", "summer" của câu q4, q5, q6 (DOK 2). Không nói người leo vách (luật An toàn của chủ đề). Câu chính bảy từ, `fact` tám từ (chữ in mười lăm). Từ ngoài: "goats" (?).
 image.brief: Dùng lại hình `tray_mountain` ở bài `nui-song-va-bien/dat-lien-va-bien`. Từ khoá tìm ảnh (EN): steep mountain peak clouds
 image.alt.en: A tall, steep peak
 image.alt.vi: Đỉnh cao, sườn dốc đứng
@@ -134,6 +139,10 @@ label.vi: Đồi
 color: gi_dong
 sentence.en: Hills are lower and rounder than mountains.
 sentence.vi: Đồi thấp hơn và tròn hơn núi.
+fact.en: Tea plants can grow into tall trees.
+fact.vi: Cây chè có thể mọc thành cây cao to.
+> [CẦN KIỂM] Cây chè trồng trên đồi được cắt tỉa thấp cho dễ hái; để mọc tự nhiên thì cây chè thành cây gỗ cao nhiều mét. Nguồn (đã mở 27/11): Washington State University, Vegetable Research and Extension, "Tea plant care and maintenance", https://vegetables.wsu.edu/tea-plant-care-and-maintenance/ ("Tea plants naturally grow as a tree with a main leader stem, and if not pruned, the plants can grow 20 to 40 feet tall."); FAO EcoCrop, "Camellia sinensis", https://ecocrop.apps.fao.org/ecocrop/srv/en/cropView?id=599 ("Tea is a woody shrub … under natural conditions reaching a height of 5-15 m." · "In cultivation it is usually trimmed to 1-2 m tall."). Thêm: Penn State University, PlantVillage, "Tea", https://plantvillage.psu.edu/topics/tea/infos ("Tea tree can reach up to 15 m (49 ft) in height…"). WSU mở bằng trình duyệt (máy bị chặn), Britannica 403. Khớp điều kiện nguồn nhánh chính của Quyết định 50 (nguồn nói cây chè để tự nhiên cao nhiều mét), nên không dùng câu thay "Tea plants are cut short for picking." (cũng đỡ đủ: WSU "plucking table", FAO "trimmed to 1-2 m").
+> Đổi 27/11 (PM, Quyết định 50): bản trước "Tea bushes can grow into tall trees." · VI không đổi. "Tea bushes" thành "Tea plants" để bớt từ ngoài "bushes". Luật 7: ảnh ô là đồi chè Long Cốc, thấy hàng chè thấp; câu nói điều ảnh không thấy (chè để mọc thành cây), không trái ảnh. Ý chè trên đồi (ví dụ một "tea grows on green hills") nay nằm ở `fact` ô High land bài 1; câu này khác ý (chè thành cây), PM giữ cả hai (Quyết định 50). Không so đồi với núi (câu q2 "Hills are taller than mountains.", câu q4 xếp cao thấp); chữ "tall" nói về cây. Câu chính bảy từ, `fact` bảy từ (chữ in mười bốn). Từ ngoài: "tea" (?); "plants", "tall", "trees" trong Starters/Movers.
 image.brief: Dùng lại hình `tray_hill` ở bài `nui-song-va-bien/dat-lien-va-bien`. Từ khoá tìm ảnh (EN): round green hill
 image.alt.en: A low, round, green slope
 image.alt.vi: Sườn đất thấp, tròn, xanh mướt
@@ -151,6 +160,10 @@ label.vi: Phan Xi Păng
 color: vang_hoe
 sentence.en: Fansipan is the tallest mountain in Vietnam.
 sentence.vi: Phan Xi Păng là ngọn núi cao nhất Việt Nam.
+fact.en: Fansipan stands in a long row of mountains.
+fact.vi: Phan Xi Păng nằm giữa một dãy núi dài.
+> [CẦN KIỂM] Phan Xi Păng là đỉnh cao nhất của dãy Hoàng Liên Sơn, một dãy núi dài. Nguồn (đã mở 27/11): Key Biodiversity Areas Partnership, site factsheet "Fan Si Pan", https://www.keybiodiversityareas.org/site/factsheet/12060 ("The Nature Reserve is located in the Hoang Lien mountains, which are an extension of the Ailao Shan mountains in China," · "includes Vietnam's highest peak, Mount Fan Si Pan (3,143 m)."); Cục Bảo tồn thiên nhiên và Đa dạng sinh học (NBCA), "Vườn quốc gia Hoàng Liên, Lào Cai", https://en.nbca.gov.vn/vuon-quoc-gia-hoang-lien-lao-cai/ ("many peaks are over 2,000m high" · "the highest is Fansipan peak at 3,143 m high."). Thêm (báo): Tuổi Trẻ News, https://news.tuoitre.vn/what-is-vietnams-highest-mountain-10369761.htm ("Fansipan is the focal point of the 280km Hoang Lien Son mountain range."). Độ dài dãy khác nhau giữa các nguồn (khoảng một trăm tám mươi tới hai trăm tám mươi cây số); câu không nêu số. Britannica 403, ASEAN Centre for Biodiversity 404. Khớp, không đổi câu.
+> Khớp ảnh ("Der Fansipan": dãy núi nhiều lớp mờ sương). Không thêm tên nơi mới (G5: không nói tên dãy). Không chép ví dụ ("near Sa Pa", "clouds often cover the top", "it is cold up there"). Không nói tuyết (`fact` thẻ `fansipan_card`), không nói lạnh, mát (q5, q6). Câu dự phòng khi bỏ tên nơi: "Tall mountains often stand in long rows." (bảy từ) · "Núi cao thường đứng thành dãy dài." Câu chính bảy từ, `fact` tám từ (chữ in mười lăm). Từ ngoài: "row" (?).
 image.brief: [ảnh] **Cần ảnh đúng đỉnh Phan Xi Păng (Fansipan), giấy phép hợp lệ (CC0, PD, PDM, CC BY); thiếu thì bỏ tên** (dùng ảnh dãy núi cao chung và câu dự phòng). Ảnh đã chọn (designer 19/11): "Der Fansipan", chụp từ Sa Pa, CC0 — dãy núi cao nhiều lớp mờ sương dưới trời xanh, không mây trắng quanh đỉnh, vài công trình rất nhỏ, mờ trên đỉnh (không đọc ra); trang gốc ghi rõ là Fansipan; không cột mốc tam giác có chữ trên đỉnh, không cáp treo, không chùa, tượng, công trình; không người nhìn rõ mặt; không chữ, không tuyết dày kiểu núi ôn đới. Ảnh ngang có khoảng trống (khung vuông ở Học, kệ Chơi, thẻ thưởng; khung 4:3 câu q3). Từ khoá tìm ảnh (EN): Fansipan peak; Fansipan mountain clouds; Hoang Lien Son range
 image.alt.en: Fansipan, tall and misty
 image.alt.vi: Phan Xi Păng cao vút, mờ sương
@@ -170,6 +183,10 @@ label.vi: Trên cao trời mát
 color: cham
 sentence.en: High on a mountain, the air is cool.
 sentence.vi: Lên cao trên núi, không khí mát.
+fact.en: Some mountain tops are above the clouds.
+fact.vi: Có những đỉnh núi cao hơn cả mây.
+> [CẦN KIỂM] Có lúc mây thấp nằm dưới, đỉnh núi nhô lên trên lớp mây (nghịch nhiệt, cloud inversion). Nguồn (đã mở 27/11): NASA Earth Observatory, "Cloudy cloak over the Northwest", https://science.nasa.gov/earth/earth-observatory/cloudy-cloak-over-the-northwest/ ("taller portions of the Olympic Mountains in Washington and the Oregon Coast Range appeared island-like, protruding above the cloud layer"; sửa 27/11 theo tester lô 4 Nên sửa 3: chuỗi trích cũ "Parts of the Olympic Mountains and Oregon Coast Range are visible above the clouds." không có trên trang); Mountain Weather Information Service (Anh), "Wonder of inversions", https://mwis.org.uk/blog/post/wonder-of-inversions ("placing the mountain tops above banks of low level cloud or fog"; bài blog ký tên Garry Nicholson, 15/8/2020). Met Office "cloud inversion" trả 404 ở cả hai địa chỉ; Mount Washington Observatory chặn máy (Cloudflare), không vượt. Câu mô tả, khớp.
+> Đổi 27/11 (PM, Quyết định 51): bản trước "People call this a sea of clouds." · "Người ta gọi cảnh này là biển mây." là tên gọi một cảnh, không phải sự thật; chữ "sea" là từ `core` bài 1 (nước mặn), bé dễ hiểu thành "biển trên trời". Câu mới nói điều thấy trong ảnh (một đỉnh tối nhô giữa biển mây). Mang ý ví dụ hai ("clouds float below you"), được phép theo Quyết định 51; chung một chữ "clouds", không chung ba chữ liền. Không "sea", "lie", "cool", "cold", "warm", "hot", "summer", "Sun" (q5; q6 `mountain_top_warmer`, Quyết định 26); không nói vì sao trên cao mát. Câu dự phòng ô Fansipan ("Some mountains reach above the clouds.") chưa bật (ảnh đúng nơi đã có, designer 19/11); nếu SK-058 bật câu đó thì viết lại câu ô này (Quyết định 51). Câu chính tám từ, `fact` bảy từ (chữ in mười lăm). Từ ngoài: không ("tops", "above" trong Starters/Movers, ước lượng).
 image.brief: [ảnh] Biển mây trắng nằm dưới các đỉnh núi, chụp từ một đỉnh núi hay sườn núi cao lúc sáng sớm, thấy vài đỉnh núi nhô lên khỏi mây; trời xanh nhạt; không người, không lều, không cột mốc, không chữ; không tuyết. Ưu tiên cảnh núi Việt Nam (Tà Xùa, Sa Pa) nhưng `alt` không nêu tên nơi. Ảnh ngang có khoảng trống (khung vuông ở Học, thẻ hai lựa chọn 17:10 câu q5, khung 4:3 bài 6 w2). Từ khoá tìm ảnh (EN): sea of clouds mountains; clouds below mountain peaks; cloud sea sunrise mountain
 image.alt.en: Clouds below the mountain tops
 image.alt.vi: Mây trắng dưới các đỉnh núi
@@ -278,7 +295,7 @@ image.alt.vi: Những quả đồi cỏ thoai thoải
 label.en: Rice fields
 label.vi: Ruộng lúa
 group: tray_flat
-image.brief: Dùng lại hình `q2_rice` ở bài `khung-long/trai-dat-rat-lau-ve-truoc`. Từ khoá tìm ảnh (EN): green rice paddy field Vietnam wide view
+image.brief: Dùng lại hình `q2_rice` ở bài `discoverer/khung-long/trai-dat-rat-lau-ve-truoc`. Từ khoá tìm ảnh (EN): green rice paddy field Vietnam wide view
 image.alt.en: A green rice field
 image.alt.vi: Ruộng lúa xanh
 
@@ -346,7 +363,7 @@ feedback.en: Rice fields lie on flat land.
 feedback.vi: Ruộng lúa nằm trên đất bằng.
 label.en: rice fields
 label.vi: ruộng lúa
-image.brief: Dùng lại hình `q2_rice` ở bài `khung-long/trai-dat-rat-lau-ve-truoc`. Từ khoá tìm ảnh (EN): green rice paddy field Vietnam wide view
+image.brief: Dùng lại hình `q2_rice` ở bài `discoverer/khung-long/trai-dat-rat-lau-ve-truoc`. Từ khoá tìm ảnh (EN): green rice paddy field Vietnam wide view
 image.alt.en: A green rice field
 image.alt.vi: Ruộng lúa xanh
 
@@ -424,7 +441,7 @@ image.alt.vi: Sườn đất thấp, tròn, xanh mướt
 #### item q4_fields
 label.en: flat land
 label.vi: đất bằng
-image.brief: Dùng lại hình `q2_rice` ở bài `khung-long/trai-dat-rat-lau-ve-truoc`. Từ khoá tìm ảnh (EN): green rice paddy field Vietnam wide view
+image.brief: Dùng lại hình `q2_rice` ở bài `discoverer/khung-long/trai-dat-rat-lau-ve-truoc`. Từ khoá tìm ảnh (EN): green rice paddy field Vietnam wide view
 image.alt.en: A green rice field
 image.alt.vi: Ruộng lúa xanh
 
@@ -451,7 +468,7 @@ explanation_correct.en: Yes! The wind up there feels chilly.
 explanation_correct.vi: Đúng rồi! Trên đó gió thổi lạnh.
 explanation_wrong.en: The answer is the mountain top. It is high.
 explanation_wrong.vi: Đáp án là đỉnh núi. Ở đó rất cao.
-> DOK 2: áp ý chính ba vào mốc quen (mùa hè, ví dụ ba ô Cool up high "even in summer, it feels cool"). Hai ảnh bé đã gặp hôm nay (ô Cool up high, kệ Chơi). `alt` đáp án ("Clouds below the mountain tops" · "Mây trắng dưới các đỉnh núi") không có chữ của câu hỏi. Gợi ý chỉ điều nhìn thấy (mây ở gần), không nói "mát", "cao".
+> DOK 2: áp ý chính ba vào mốc quen (mùa hè; trước SK-070 có ví dụ ba ô Cool up high "even in summer, it feels cool", từ lô 4 ví dụ thôi được đọc nên bé áp câu chính ô đó sang mùa hè). Hai ảnh bé đã gặp hôm nay (ô Cool up high, kệ Chơi). `alt` đáp án ("Clouds below the mountain tops" · "Mây trắng dưới các đỉnh núi") không có chữ của câu hỏi. Gợi ý chỉ điều nhìn thấy (mây ở gần), không nói "mát", "cao".
 > Lượt sửa 19/11 (tester n8): câu cũ "Where would you need a warm coat?" · "Ở đâu em cần mặc áo ấm?" nước đôi (mùa đông miền Bắc ở ruộng cũng cần áo ấm); chốt mốc mùa hè. Lời khen nói gió lạnh trên cao (tester n13, phương án b), không thêm lần thứ tư chữ "áo ấm".
 
 #### option q5_cool
@@ -468,7 +485,7 @@ feedback.en: These rice fields lie low and flat.
 feedback.vi: Ruộng lúa này nằm thấp và bằng phẳng.
 label.en: rice fields
 label.vi: ruộng lúa
-image.brief: Dùng lại hình `q2_rice` ở bài `khung-long/trai-dat-rat-lau-ve-truoc`. Từ khoá tìm ảnh (EN): green rice paddy field Vietnam wide view
+image.brief: Dùng lại hình `q2_rice` ở bài `discoverer/khung-long/trai-dat-rat-lau-ve-truoc`. Từ khoá tìm ảnh (EN): green rice paddy field Vietnam wide view
 image.alt.en: A green rice field
 image.alt.vi: Ruộng lúa xanh
 

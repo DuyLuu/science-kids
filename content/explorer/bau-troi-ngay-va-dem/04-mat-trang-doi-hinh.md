@@ -85,7 +85,8 @@ feedback_true.vi: Những luống rau này lớn nhanh dưới nắng.
 ## Học
 
 > Bốn ô: ba ảnh chụp trăng thật trên nền trời (SK-061 khuyến nghị designer 4) và ô Mid-Autumn là hình vẽ giấy cắt (designer vẽ 20/11). Hai ô đầu là hai hình dạng; ô ba là trăng ban ngày (sửa `moon_only_at_night`); ô bốn là dịp quen (Trung thu).
-> Chữ cần dạy trước khi hỏi: "a full Moon is big and round" (q1) ở ô Full Moon; "like a banana" (q2, kệ) ở ô Thin Moon; "some nights, half a Moon" (q4) ở ô Thin Moon; "the Moon looks big and bright" (q3) ở ô Mid-Autumn; trăng trên trời xanh (q6) ở ô Moon by day.
+> SK-070 lô 4 (27/11, nháp AI): mỗi ô có thêm `fact`; ô có `fact` thì app không đọc `examples`. Câu q2 ("like a banana") dựa vào ảnh ô Thin Moon và câu chính ("curved, like a smile"); món "Banana" của kệ Chơi là món bẫy bé thấy bằng ảnh. Câu q4 (DOK 2, xếp trăng mảnh, nửa vầng, tròn) trước có ví dụ hai ô Thin Moon ("some nights, we see half a Moon"); nay bé xếp bằng hình (mảnh tới tròn), câu chính hai ô Full Moon, Thin Moon và gợi ý ("The full Moon comes last."); ý "nửa vầng trăng" nghe ở `explanation_correct`. Câu q3 đúng chữ câu chính ô Mid-Autumn. Câu q6 (`moon_only_at_night`) dựa vào câu chính và ảnh ô Moon by day; không `fact` nào nói câu sửa (Quyết định 26). Câu q5 (DOK 2, cái gì ở trên trời đêm) dựa vào ảnh và hiểu biết đời thường. Bảng hệ quả ở SK-070 mục "Content-editor lô 4".
+> Chữ cần dạy trước khi hỏi (trước SK-070): "a full Moon is big and round" (q1) ở ô Full Moon; "like a banana" (q2, kệ) ở ô Thin Moon; "some nights, half a Moon" (q4) ở ô Thin Moon; "the Moon looks big and bright" (q3) ở ô Mid-Autumn; trăng trên trời xanh (q6) ở ô Moon by day.
 
 ### explore
 id: 5fd3e9b5-1f9b-4b88-9c60-0c60e9cf0dad
@@ -101,6 +102,10 @@ label.vi: Trăng tròn
 color: vang_hoe
 sentence.en: A full Moon is big and round.
 sentence.vi: Trăng tròn to và tròn vành vạnh.
+fact.en: The Moon always shows us the same face.
+fact.vi: Mình luôn thấy cùng một mặt của Mặt Trăng.
+> [CẦN KIỂM] Từ mặt đất, người ta luôn thấy cùng một mặt của Mặt Trăng (các vệt sẫm luôn ở chỗ cũ). Nguồn (đã mở 27/11): NASA Science, "Tidal Locking", https://science.nasa.gov/moon/tidal-locking/ ("As a result, the Moon never turns its back to us…" · "…the Moon's near side (left) is always in view from Earth because of tidal locking"); University of Illinois Physics, "Ask the Van", https://van.physics.illinois.edu/ask/listing/17415 ("Actually the Moon does spin, just fast enough to keep the same face always toward the Earth."). Không tìm thấy trang Royal Museums Greenwich về ý này. Khớp, không đổi câu. Câu không giải thích vì sao (không "quay", "spin", chữ cấm của chủ đề).
+> Khớp ảnh (trăng tròn thấy rõ vệt sẫm); câu không nói vệt sẫm là gì (`_topic.md`, SK-061 khuyến nghị 2), không chú Cuội. VI không dùng "quay" (chữ cấm). Không chép ví dụ ("it lights up the night", "it looks like a white plate", "we see dark patches on it"). Không chữ "thin", "half", "order" của câu q4, "night sky" của câu q5, "only at night" của câu q6 (DOK 2). Câu chính bảy từ, `fact` tám từ (chữ in mười lăm). Từ ngoài: "face" (nghĩa mặt của vật, ?).
 image.brief: [ảnh] Trăng tròn trắng xám trên nền trời đêm tối, trăng nằm giữa khung, rõ nét, thấy các vệt sẫm trên mặt trăng; không cây, không người, không chữ, không đèn lồng (khác ảnh Trung thu). Ảnh ngang có khoảng trống (khung vuông ở Học và kệ Chơi, thẻ ba lựa chọn 5:2 câu q1, khung 4:3 câu q6 bài 6, thẻ từ 2:1). Từ khoá tìm ảnh (EN): full moon night sky; bright full moon dark sky; full moon close
 image.alt.en: A bright white disc in a dark sky
 image.alt.vi: Đĩa trắng sáng trên trời tối
@@ -120,6 +125,10 @@ label.vi: Trăng lưỡi liềm
 color: cham
 sentence.en: A thin Moon looks curved, like a smile.
 sentence.vi: Trăng lưỡi liềm cong cong như nụ cười.
+fact.en: We often see thin Moons near sunset.
+fact.vi: Trăng mảnh hay hiện ra lúc chạng vạng.
+> [CẦN KIỂM] Trăng lưỡi liềm (trăng non đầu tháng) thường thấy trên trời lúc chạng vạng, ngay sau khi Mặt Trời lặn (trăng lưỡi liềm cuối tháng thì thấy trước khi Mặt Trời mọc). Nguồn (đã mở 27/11): NASA Science, "Moon Phases", https://science.nasa.gov/moon/moon-phases/ ("The waxing crescent Moon rises in the morning after the Sun is up, and sets at night after the Sun is down."); University of Arizona, Lunar and Planetary Laboratory, Catalina Sky Survey, "Moon phases 2023-09-17", https://catalina.lpl.arizona.edu/moon-phases/2023-09-17 ("…is always seen in the west after sunset." · "When the sun sets, and the sky darkens, the moon pops into view in the western sky."). **Nới:** chữ "thin" không có nguyên văn ở NASA (có ở EarthSky "very thin crescent in the west after sunset", không phải cơ quan); "thin Moon" là cách gọi trăng lưỡi liềm cho trẻ, như câu chính ô này. Trang LPL có câu giống EarthSky (có thể dùng chung bài). Khớp, không đổi câu. Câu nói "often" và "near sunset", không nói phía nào trên trời ("west" là chữ cấm), không nói tên pha.
+> Khớp ảnh (trăng lưỡi liềm trên trời chạng vạng, ngọn cây in đen). Không nói trăng đổi hình vì sao (Discoverer #7). Không chép ví dụ ("it looks like a banana", "some nights, we see half a Moon", "night by night, its shape changes"). Không chữ "thinnest", "order" của câu q4 (DOK 2). Câu chính tám từ, `fact` bảy từ (chữ in mười lăm). Từ ngoài: "sunset" là từ của chủ đề (bài 3).
 image.brief: [ảnh] Trăng lưỡi liềm mảnh sáng trên nền trời chạng vạng xanh thẫm hay tím, phía dưới có ngọn cây hay mái nhà in đen; trăng rõ nét, nằm gần giữa khung; không người, không chữ, không sao băng. Ảnh ngang có khoảng trống (khung vuông ở Học và kệ Chơi, thẻ ba lựa chọn 5:2 câu q1, q5, khung 4:3 câu q2, thẻ `order_sequence` vuông, thẻ hai lựa chọn 17:10 câu w1 bài 5, thẻ từ 2:1). Từ khoá tìm ảnh (EN): crescent moon twilight; thin crescent moon dusk sky; crescent moon silhouette trees
 image.alt.en: A bright curve of light
 image.alt.vi: Vệt sáng cong cong trên trời
@@ -139,6 +148,10 @@ label.vi: Trăng ban ngày
 color: gi_dong
 sentence.en: Sometimes we see the Moon by day.
 sentence.vi: Có hôm, ban ngày mình thấy trăng.
+fact.en: Grey rock and dust cover the Moon.
+fact.vi: Mặt Trăng phủ đầy đá và bụi màu xám.
+> [CẦN KIỂM] Bề mặt Mặt Trăng là đá và lớp bụi đá màu xám. Nguồn (đã mở 27/11): NASA Science, "Moon Facts", https://science.nasa.gov/moon/facts/ ("Nearly the entire Moon is covered by a rubble pile of charcoal-gray, powdery dust, and rocky debris"); European Space Agency, "Bricks from Moon dust", https://www.esa.int/Science_Exploration/Human_and_Robotic_Exploration/Exploration/Bricks_from_Moon_dust ("The surface of the Moon is covered in grey, fine, rough dust."). Khớp, không đổi câu. Câu không nhắc phi hành gia (chữ cấm).
+> Ảnh ô là vầng trăng trắng nhạt trên trời xanh; câu không trái ảnh. **Không nói câu sửa q6** (`moon_only_at_night`: "Sometimes we see the Moon by day, too.", Quyết định 26); câu chính đã mang ý đó, ảnh là bằng chứng. Không chép ví dụ ("it looks pale and white", "look up on a clear morning", "it is hard to spot"). Câu chính bảy từ, `fact` bảy từ (chữ in mười bốn). Từ ngoài: "dust" (?).
 image.brief: [ảnh] Trăng (nửa vầng hoặc gần tròn) màu trắng nhạt trên nền trời xanh ban ngày, có mây trắng nhẹ hoặc ngọn cây, mái nhà ở mép dưới; thấy rõ là ban ngày (trời xanh sáng); không Mặt Trời trong khung, không người, không chữ. Ảnh ngang có khoảng trống (khung vuông ở Học, khung 4:3 câu q6). Từ khoá tìm ảnh (EN): moon in daytime blue sky; daytime moon trees; half moon blue sky day
 image.alt.en: A pale white shape in a blue sky
 image.alt.vi: Vầng trắng mờ trên trời xanh
@@ -157,6 +170,10 @@ label.vi: Trung thu
 color: do_son
 sentence.en: At Mid-Autumn, we watch the round Moon.
 sentence.vi: Đêm Trung thu, mình ngắm trăng tròn.
+fact.en: Many places in Asia have a Moon festival.
+fact.vi: Nhiều nơi ở châu Á cũng có tết ngắm trăng.
+> [CẦN KIỂM] Tết Trung thu (ngắm trăng tròn mùa thu) có ở nhiều nước châu Á: Trung Quốc, Việt Nam, Hàn Quốc (Chuseok), Nhật Bản (Tsukimi). Nguồn (đã mở 27/11): San José State University, International Student and Scholar Services, https://blogs.sjsu.edu/isss/?p=162 ("The Mid-Autumn Festival–or "Moon Festival" as it is often called–is celebrated by many cultures across Asia."); City of Ryde Council (New South Wales, Úc), "Moon Festival", https://www.ryde.nsw.gov.au/Community/Multicultural/Multicultural-Events/Moon-Festival ("celebrated in China, Vietnam, Japan, Korea and other East and Southeast Asia."). Thêm: University of California Los Angeles (ASUCLA), https://www.asucla.ucla.edu/ucla/mid-autumn-festival ("is a cherished holiday celebrated by millions across East Asia."). Nguồn ở mức trường đại học, hội đồng thành phố, không phải bảo tàng hay cơ quan khoa học; ý là văn hoá phổ thông, chấp nhận. Smithsonian Asian Art chặn bằng trang kiểm tra máy, Asia Society 402, Britannica không dùng. Nếu người duyệt cần nguồn chặt hơn: mở tay trang Smithsonian. Khớp, không đổi câu.
+> G5: câu mở ra ví dụ chung (nhiều nơi), không xoay quanh Việt Nam; không lịch âm, không "rằm" (`_topic.md`). Khớp hình (đèn lồng và trăng tròn). Không trùng `fact` thẻ `mid_autumn_moon_card` ("Families eat mooncakes under this Moon.") và không chép ví dụ ("children carry star lanterns", "families share mooncakes", "the Moon looks big and bright"). Câu chính bảy từ, `fact` tám từ (chữ in mười lăm). Từ ngoài: "festival", "Asia" (tên nơi; ước lượng một từ ngoài là "festival").
 image.brief: [hình vẽ] Giấy cắt style E (designer vẽ 20/11 vì không có ảnh hợp lệ): vài chiếc đèn lồng giấy đỏ, vàng treo trên cành cây hay dây trước hiên, phía sau là trăng tròn trên trời đêm; không người, không mặt người, không chữ trên đèn (không chữ Hán, không chữ Việt), không logo. Ảnh ngang có khoảng trống (khung vuông ở Học, khung 4:3 câu q3). Từ khoá tìm ảnh (EN): lanterns full moon night; mid autumn lanterns moon; paper lanterns moon tree
 image.alt.en: Paper lanterns and a glowing night
 image.alt.vi: Đèn lồng giấy trong đêm sáng

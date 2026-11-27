@@ -84,7 +84,8 @@ feedback_false.vi: Cây này có lá xanh, khoẻ mạnh.
 ## Học
 
 > Bốn ô: ba ảnh chụp và một hình vẽ giấy cắt (ô Keep eyes safe, designer vẽ 20/11 vì không có ảnh hợp lệ). Ô Keep eyes safe mang ý chính ba (an toàn mắt); hình không có người nhìn lên trời.
-> Chữ cần dạy trước khi hỏi: "lights up the day" (q1) ở ô Light; "dries clothes" (q2), "farmers dry rice" (kệ, q4) ở ô Warm sunshine; "plants grow well in the sunshine" (q3, q5) ở ô Plants need sun; "it can hurt your eyes" (q6) ở ô Keep eyes safe.
+> SK-070 lô 4 (27/11, nháp AI): mỗi ô có thêm `fact`; ô có `fact` thì app không đọc `examples`. Câu q6 (`safe_to_look_at_sun`) dựa vào câu chính ô Keep eyes safe ("Never look right at the Sun."); vế "It hurts your eyes" (ví dụ một) nay chỉ nghe ở `explanation_correct` sau khi chọn, `fact` không nói (Quyết định 26, brief lô 4). Câu q1, q2, q3, q5 dựa vào câu chính các ô Light, Warm sunshine, Plants need sun. Câu q4 (DOK 2, dép ướt) dựa vào câu chính ô Warm sunshine ("dries clothes") và gợi ý. Món "thóc phơi", "mèo sưởi nắng" của kệ Chơi (ví dụ một, hai ô Warm sunshine) bé thấy bằng ảnh món, nhãn món đọc khi chạm. Bảng hệ quả ở SK-070 mục "Content-editor lô 4".
+> Chữ cần dạy trước khi hỏi (trước SK-070): "lights up the day" (q1) ở ô Light; "dries clothes" (q2), "farmers dry rice" (kệ, q4) ở ô Warm sunshine; "plants grow well in the sunshine" (q3, q5) ở ô Plants need sun; "it can hurt your eyes" (q6) ở ô Keep eyes safe.
 
 ### explore
 id: 5106ec9a-3e87-41af-9f8d-7f2ff409ef80
@@ -100,6 +101,10 @@ label.vi: Ánh sáng
 color: vang_hoe
 sentence.en: The Sun lights up the day.
 sentence.vi: Mặt Trời làm ban ngày sáng bừng.
+fact.en: Morning sunlight helps your body wake up.
+fact.vi: Nắng buổi sáng giúp cơ thể em tỉnh táo.
+> [CẦN KIỂM] Ánh sáng ban ngày, nhất là buổi sáng, chỉnh "đồng hồ sinh học" của cơ thể, giúp người tỉnh táo ban ngày, ngủ ngon ban đêm. Nguồn (đã mở 27/11): Johns Hopkins Medicine, "Sleep/Wake Cycles", https://www.hopkinsmedicine.org/health/conditions-and-diseases/sleepwake-cycles (mở bằng trình duyệt: "The optic nerve in your eyes senses the morning light. Then the SCN triggers the release of cortisol and other hormones to help you wake up."); Cleveland Clinic, "Circadian Rhythm", https://my.clevelandclinic.org/health/articles/circadian-rhythm ("Go outside when it's light out to boost your sense of wakefulness."). Thêm (mở bằng máy): Sleep Foundation, https://www.sleepfoundation.org/bedroom-environment/light-and-sleep ("getting morning sunlight and reducing evening light exposure"); NIGMS (NIH), https://www.nigms.nih.gov/education/fact-sheets/Pages/circadian-rhythms ("Light and dark have the biggest influence on circadian rhythms"). Khớp, không đổi câu. Câu không nói "đồng hồ sinh học" (khái niệm mới).
+> Khớp ảnh (nắng sáng xuyên tán lá). Không chép ví dụ ("we see well in daylight", "sunlight comes in through windows", "the sky turns bright and blue"). Không nói nhìn Mặt Trời (q6), không nói khô, nhanh (q4), không nói tối (q5). Không trùng `fact` thẻ `sun_card` ("The Sun is huge, but very far away."). Câu chính sáu từ, `fact` bảy từ (chữ in mười ba). Từ ngoài: "sunlight" (?).
 image.brief: [ảnh] Buổi sáng, nắng chiếu xiên qua tán cây xanh thành từng vệt sáng rơi xuống một khoảng sân hay con đường làng; đĩa Mặt Trời bị lá che hoặc chỉ là một đốm sáng nhỏ sau lá, ảnh không chói cả khung; không người nhìn lên trời, không người rõ mặt, không chữ. Ảnh ngang có khoảng trống (khung vuông ở Học, thẻ hai lựa chọn 17:10 câu q1, thẻ ba lựa chọn không dùng, khung 4:3 câu q6, thẻ từ 2:1). Từ khoá tìm ảnh (EN): sunlight through trees morning; sun rays through leaves; sunbeams forest path
 image.alt.en: Bright rays through green leaves
 image.alt.vi: Tia sáng xuyên qua tán lá xanh
@@ -118,6 +123,10 @@ label.vi: Nắng ấm
 color: nau_dat
 sentence.en: Sunshine warms us and dries clothes.
 sentence.vi: Nắng sưởi ấm mình và phơi khô quần áo.
+fact.en: Lizards warm up by sitting in the sun.
+fact.vi: Thằn lằn nằm phơi nắng cho ấm người.
+> [CẦN KIỂM] Bò sát (thằn lằn, rắn, rùa) không tự giữ ấm cơ thể như người, nên nằm phơi nắng cho ấm. Nguồn (đã mở 27/11): San Diego Zoo Wildlife Alliance, "Reptiles", https://animals.sandiegozoo.org/animals/reptiles ("Ectothermic - depend on warmth from sunlight to become warm and active." · "…must bask in the sun or find a warm spot to get warm and become active."); National Park Service, Zion National Park, "Reptiles", https://home.nps.gov/zion/learn/nature/reptiles.htm ("…ectotherms that soak up the sun to warm up internally and get moving." · "Larger lizards will begin to bask later in the morning…"). Khớp, không đổi câu. Câu không nói "máu lạnh" (khái niệm mới).
+> Luật 7: ảnh ô là quần áo phơi trên dây, không có thằn lằn (ô ngoài ảnh duy nhất của bài, Quyết định 40). Khớp nhóm "Keeps warm" của kệ Chơi (món mèo sưởi nắng); không lặp ví dụ một ("a cat naps in the warm sun"). Tránh khuôn câu w1 bài 2 ("Cats lie in the sun to keep warm."): bản nháp "Lizards lie in the sun to warm up." chung năm chữ liền, đã đổi. Không nói khô, nhanh (câu q4 "Where do wet sandals dry fastest?", DOK 2). Không chép ví dụ hai, ba. Câu chính sáu từ, `fact` tám từ (chữ in mười bốn). Từ ngoài: "lizards".
 image.brief: [ảnh] Quần áo nhiều màu phơi trên dây ngoài sân, nắng chiếu rõ, trời xanh; thấy cả dây phơi; quần áo trơn, không chữ, không hình in, không nhãn hiệu; không người. Ưu tiên sân nhà Việt Nam (tường vôi, cây cau, chum nước). Ảnh ngang có khoảng trống (khung vuông ở Học và kệ Chơi, khung 4:3 câu q2). Từ khoá tìm ảnh (EN): clothes drying line sunny yard; laundry hanging sunshine; washing line sun
 image.alt.en: Clothes hanging on a line
 image.alt.vi: Quần áo phơi trên dây
@@ -136,6 +145,10 @@ label.vi: Giữ an toàn cho mắt
 color: do_son
 sentence.en: Never look right at the Sun.
 sentence.vi: Không bao giờ nhìn thẳng vào Mặt Trời.
+fact.en: A wide hat keeps sun off your face.
+fact.vi: Nón rộng vành che nắng cho mặt em.
+> [CẦN KIỂM] Mũ, nón rộng vành che nắng cho mặt, mắt, tai, cổ. Nguồn (đã mở 27/11): World Health Organization, "Radiation: Protecting against skin cancer", https://www.who.int/news-room/questions-and-answers/item/radiation-protecting-against-skin-cancer ("A hat with a wide brim offers UV protection for the eyes, ears, face, and the back of the neck."); Cancer Council Australia, "Be SunSmart", https://www.cancer.org.au/cancer-information/causes-and-prevention/sun-safety/be-sunsmart ("Choose, a broad-brimmed, legionnaire or bucket style hat which shades your face, nose, neck and ears"). Khớp, không đổi câu. Hai nguồn nói chuyện ung thư da; câu bé nghe không nhắc.
+> Khớp hình (bạn nhỏ đội nón đi trên đường nắng). Brief lô 4: câu chính đã mang lời dặn "Never look right at the Sun.", nên `fact` **không** nhắc lại lời dặn và không nói mệnh đề sửa câu q6 (`safe_to_look_at_sun`: "It hurts your eyes.", Quyết định 26, 29). Câu mang ý ví dụ ba ("wear a hat outside") bằng một sự thật (nón che nắng cho mặt), không phải lời dặn mới. Ví dụ một ("it can hurt your eyes") và ví dụ hai ("even with sunglasses on") thôi được đọc: xem bảng "ví dụ bắt buộc" ở ticket. PM xác nhận 27/11 (Quyết định 47): ví dụ kính râm bỏ, câu chính "Never look right at the Sun." đã là lời dặn tuyệt đối, không cần ngoại lệ; giữ `fact` nón. Câu chính sáu từ, `fact` tám từ (chữ in mười bốn). Từ ngoài: "wide" (?).
 image.brief: [hình vẽ] Giấy cắt style E (designer vẽ 20/11 vì không có ảnh hợp lệ): một bạn nhỏ đội nón lá đi trên đường ruộng đầy nắng, chụp từ phía sau hoặc nghiêng xa, đầu hơi cúi nhìn đường; không thấy mặt, không thấy Mặt Trời trong khung; không người nhìn lên trời; không chữ, không logo trên nón hay áo. Ảnh ngang có khoảng trống (khung vuông ở Học, khung 4:3 câu w3 bài 5). Từ khoá tìm ảnh (EN): child sun hat walking from behind; kid wearing hat sunny path; child back view hat sunshine
 image.alt.en: A child in a sun hat, from behind
 image.alt.vi: Bạn nhỏ đội nón, nhìn từ phía sau
@@ -148,6 +161,7 @@ examples.3.vi: ra nắng thì đội nón
 > Ý chính ba (an toàn mắt, SK-061 khuyến nghị 3). Câu chính có "Never" (phủ định) được, vì ô Học không phải câu Đúng/Sai. Màu `do_son` cho ô quy tắc an toàn.
 > Ví dụ một là chữ cần dạy trước câu q6 ("It hurts your eyes").
 > [CẦN KIỂM] "kể cả khi đeo kính râm": kính râm thường không đủ để nhìn thẳng vào Mặt Trời. Không nói gì về ống nhòm, kính lúp (SK-061 khuyến nghị 3).
+> Ví dụ hai (kính râm) từ SK-070 lô 4 không còn được đọc và không vào `fact`: bỏ, Quyết định 47 (PM 27/11). Chữ bé nghe không đổi.
 
 #### group explore_plants
 label.en: Plants need sun
@@ -155,6 +169,10 @@ label.vi: Cây cần nắng
 color: gi_dong
 sentence.en: Plants grow well in the sunshine.
 sentence.vi: Cây lớn tốt khi có nắng.
+fact.en: Most vegetables need six sunny hours a day.
+fact.vi: Phần lớn rau cần sáu tiếng có nắng mỗi ngày.
+> [CẦN KIỂM] Phần lớn rau trồng trong vườn cần ít nhất sáu tới tám giờ nắng trực tiếp mỗi ngày. Nguồn (đã mở 27/11): Iowa State University Extension, "Which vegetables will grow in partial shade?", https://yardandgarden.extension.iastate.edu/faq/which-vegetables-will-grow-partial-shade ("Most vegetables require at least 6 hours of direct sun each day to produce a good crop."); University of Illinois Extension, "Get started" (gardening), https://extension.illinois.edu/gardening/get-started ("Most fruiting vegetables need at least 6 to 8 hours of sunlight for best growth."). Illinois nói rau ăn quả, Iowa State nói "most vegetables". RHS không có trang nêu con số. Khớp, không đổi câu. Một con số (sáu), không quá mười (luật 2).
+> Khớp ảnh (luống rau xanh trong nắng). Không chữ "dark", "cupboard" của câu q5 (DOK 2 "Plants grow well in a dark cupboard.", Sai); câu chính đã mang ý cây cần nắng, `fact` thêm chi tiết (bao lâu). Không quang hợp (`_topic.md`). Không chép ví dụ ("rice grows in sunny fields", "vegetables grow in sunny gardens", "trees love the sunshine"). Câu chính năm từ, `fact` tám từ (chữ in mười ba). Từ ngoài: "vegetables" (từ của bài, nhãn kệ).
 image.brief: [ảnh] Một vườn rau xanh tốt (rau muống, rau cải) trong nắng sáng, chụp ngang tầm thấp thấy rõ từng luống; không người, không biển, không chữ, không nhà kính. Ảnh ngang có khoảng trống (khung vuông ở Học và kệ Chơi, thẻ ba lựa chọn 5:2 câu q3, khung 4:3 câu w2 bài 4). Từ khoá tìm ảnh (EN): vegetable garden sunshine Vietnam; green vegetable rows sunny; water spinach garden
 image.alt.en: Rows of green vegetables
 image.alt.vi: Luống rau xanh mướt

@@ -137,8 +137,20 @@
       "lesson": "goi-ten-va-nhom-dong-vat/ca-va-luong-cu"
     },
     "learn.explore.explore_like": {
-      "same_as": "learn.explore.explore_calf",
-      "lesson": "lon-len/con-vat-de-con"
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Water_buffalo_suckling_calf,_Bario,_Sarawak_1.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Water_buffalo_suckling_calf%2C_Bario%2C_Sarawak_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Water buffalo suckling calf, Bario, Sarawak 1",
+      "author": "watchsmart",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.06,
+        "top": 0.01,
+        "width": 0.735,
+        "height": 0.98
+      },
+      "note": "Designer (agent) 27/11, SK-070 lô 4 (Quyết định 39): bỏ same_as ô Milk bài con-vat-de-con, cắt khung vuông riêng từ cùng ảnh gốc. Thấy cả trâu mẹ (đầu cúi gặm cỏ, hai sừng cong màu ngà rõ ở góc trái dưới) và nghé đứng bú phía sau; mẹ và con cùng dáng, cùng màu, hợp ô \"Like mum\" và fact \"Buffalo mums have horns, too.\". Sợi dây thép mảnh chạy ngang giữa khung, như khung ô Milk. Giấy phép CC BY 2.0 đã kiểm lại trên Commons 27/11 (tác giả watchsmart, Flickr)."
     },
     "learn.explore.explore_caterpillar": {
       "same_as": "learn.explore.explore_plant_food",

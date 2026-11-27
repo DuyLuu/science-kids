@@ -115,7 +115,7 @@ image.alt.vi: Đèn vàng dưới trời tím
 correct: true
 label.en: rooster crowing
 label.vi: gà trống gáy
-image.brief: Dùng lại hình `tray_rooster` ở bài `co-the-cua-em/nam-giac-quan-cua-em`. Từ khoá tìm ảnh (EN): rooster crowing farm yard
+image.brief: Dùng lại hình `w1` ở bài `discoverer/nao-bo-va-giac-quan/nao-dieu-khien-co-the`. Từ khoá tìm ảnh (EN): rooster crowing farm yard
 image.alt.en: A rooster crowing
 image.alt.vi: Con gà trống đang gáy
 
@@ -123,7 +123,8 @@ image.alt.vi: Con gà trống đang gáy
 
 > Bốn ô, toàn ảnh chụp. Hai ô đầu ôn hai bầu trời; hai ô sau là ý mới: gần và xa.
 > Ô Day sky nhắc lại "never look right at the Sun" (SK-061 khuyến nghị 3, tiêu chí content-editor). Ô Night sky có câu "go stargazing with a grown-up" (chỉ là ví dụ, không thành câu quiz).
-> Chữ cần dạy trước khi hỏi: "clouds" (q3) ở ô Day sky; "the Moon", "stars" (q1) ở ô Night sky; "kites fly near" (q2, q4) ở ô Near us; "we can never reach them", "we see the Moon from everywhere" (q5, q6) ở ô Far away.
+> SK-070 lô 4 (27/11, nháp AI; làm sau cùng vì SK-061 chờ Duy): mỗi ô có thêm `fact`; ô có `fact` thì app không đọc `examples`. Hai lời dặn (ô Day sky "never look right at the Sun", ô Night sky "go stargazing with a grown-up"): một lời dặn mỗi bài (Quyết định 29), giữ lời "cùng người lớn" ở `fact` ô Night sky, kèm lý do "trời tối"; lời dặn mắt thôi được đọc ở bài này (đã là câu chính bài 1). PM chốt 27/11, Quyết định 47. Câu q1, q3 dựa vào câu chính ô Day sky, Night sky. Câu q2 dựa vào câu chính ô Near us. Câu q4 (DOK 2, xếp diều, máy bay, trăng) trước có ví dụ ba ô Near us ("a plane looks small up high"); nay bé dựa vào ba hình, câu chính ô Near us, Far away, gợi ý ("The Moon is the farthest.") và hiểu biết đời thường (máy bay bay cao hơn diều). Câu q5 (DOK 2) dựa vào câu chính ô Far away ("stars are very far"). Câu q6 (`moon_follows_me`) dựa vào câu chính ô Far away và gợi ý; `fact` ô Far away (Mặt Trời to hơn Mặt Trăng, Quyết định 49) không đụng q4, q5, q6; vế "we see it everywhere" (ví dụ ba) nay chỉ nghe ở `explanation_correct`; không `fact` nào nói câu sửa (Quyết định 26). Ví dụ bốn ô Night sky (trăng ban ngày, nối thẻ `day_moon_card`) thôi được đọc: thẻ tự nói ý đó. Bảng hệ quả ở SK-070 mục "Content-editor lô 4".
+> Chữ cần dạy trước khi hỏi (trước SK-070): "clouds" (q3) ở ô Day sky; "the Moon", "stars" (q1) ở ô Night sky; "kites fly near" (q2, q4) ở ô Near us; "we can never reach them", "we see the Moon from everywhere" (q5, q6) ở ô Far away.
 
 ### explore
 id: 3b812a17-d767-4081-b1ba-82de21053289
@@ -139,6 +140,10 @@ label.vi: Trời ban ngày
 color: vang_hoe
 sentence.en: By day, we see the Sun and clouds.
 sentence.vi: Ban ngày, mình thấy Mặt Trời và mây.
+fact.en: Wind blows the clouds across the sky.
+fact.vi: Gió thổi mây trôi ngang bầu trời.
+> [CẦN KIỂM] Mây trôi trên trời vì gió đẩy đi. Nguồn (đã mở 27/11): NOAA, JetStream, "Clouds", https://www.noaa.gov/jetstream/clouds ("Clouds can be carried along by winds of up to 150 mph (240 km/h)…"); NIWA (New Zealand), "Clouds", https://niwa.co.nz/climate-and-weather/clouds ("Clouds move because the wind is carrying the parcel of cloudy air along."). Thêm: National Weather Service, https://www.weather.gov/source/zhu/ZHU_Training_Page/clouds/cloud_development/clouds.htm ("…move from place to place by the wind."). Met Office "Clouds" không nói ý này. Khớp, không đổi câu. Câu không dùng "because", "vì".
+> Khớp ảnh (nắng xuyên qua mây, dùng lại ảnh *Thời tiết và các mùa* bài 1). Không trùng `fact` ô Cloudy bài đó ("Clouds are made of tiny water drops.") và `fact` lô 2 cầu vồng; không nói mây che Mặt Trời (câu q3, DOK 1), không chữ "plane" của câu q4. Lời dặn ví dụ một ("never look right at the Sun") **không vào `fact`** (Quyết định 29: một lời dặn mỗi bài; bài 6 giữ lời dặn "cùng người lớn" ở ô Night sky; lời dặn mắt đã là câu chính, ý chính ba, câu q6 bài 1 và câu w3 bài 5). **Bỏ lời dặn mắt ở bài 6, Quyết định 47** (PM 27/11). `examples` vẫn giữ trong dữ liệu nhưng app không đọc (PM đã ghi chú ở SK-061 tiêu chí "không nhìn thẳng … ô Học bài 6"). Câu chính tám từ, `fact` bảy từ (chữ in mười lăm). Từ ngoài: không. **SK-061 chờ Duy (bài 6 có thể đổi): nếu đổi bài thì soạn lại.**
 image.brief: Dùng lại hình `explore_cloudy` ở bài `thoi-tiet-va-cac-mua/thoi-tiet-hom-nay`. Từ khoá tìm ảnh (EN): sun behind clouds
 image.alt.en: Sunbeams through the clouds
 image.alt.vi: Tia nắng xuyên qua mây
@@ -156,6 +161,10 @@ label.vi: Trời ban đêm
 color: cham
 sentence.en: At night, we see the Moon and stars.
 sentence.vi: Ban đêm, mình thấy trăng và sao.
+fact.en: It is dark, so stay with grown-ups.
+fact.vi: Trời tối, em nhớ ở cạnh người lớn nhé.
+> [CẦN KIỂM] Lời dặn an toàn (không phải số liệu): trẻ ra ngoài ban đêm luôn có người lớn đi cùng. PM chốt 27/11 (Quyết định 47): câu an toàn, không cần nguồn khoa học; agent web bỏ qua dòng này. Nguồn đỡ ý "đi ngắm sao cùng người khác" (đã mở 27/11, của câu cũ): National Park Service, "Stargaze", https://www.nps.gov/subjects/nightskies/stargaze.htm ("When you head out at night to stargaze, take your family or friends with you.").
+> Đổi 27/11 (PM, Quyết định 47): bản trước "Watch the night sky with a grown-up." · "Em ngắm trời đêm cùng người lớn nhé." không kèm lý do (lệch Quyết định 22). Câu mới thêm lý do "trời tối", cùng cách với `fact` ô Cave #9 bài 6 ("In dark caves, stay with a grown-up."). Câu chính đã nói "At night…", nên `fact` không nhắc lại trăng, sao. **Lời dặn an toàn bắt buộc** (`_topic.md` An toàn khuyến nghị 3: "Ngắm sao cùng người lớn" ở ví dụ ô Học bài 5, bài 6), trước là ví dụ ba ô này; từ SK-070 lô 4 ví dụ thôi được đọc, nên đưa vào `fact` (một lần trong chủ đề; bài 5 không đưa, PM xác nhận). Không nói "nguy hiểm", không gây sợ ban đêm. Không chữ "follows", "everywhere", "farthest" của câu q5, q6 (DOK 2). Ví dụ một, hai thôi được đọc: xem bảng hệ quả; ví dụ bốn (trăng ban ngày) bỏ, PM xác nhận (Quyết định 47). Câu chính tám từ, `fact` bảy từ (chữ in mười lăm). Từ ngoài: không. **SK-061 chờ Duy.**
 image.brief: Dùng lại hình `night_sky_card` ở bài `bau-troi-ngay-va-dem/ngay-va-dem`. Từ khoá tìm ảnh (EN): moon over village night
 image.alt.en: A quiet town under the Moon
 image.alt.vi: Thị trấn yên tĩnh dưới trăng
@@ -176,6 +185,10 @@ label.vi: Ở gần mình
 color: gi_dong
 sentence.en: Birds and kites fly near us.
 sentence.vi: Chim và diều bay gần mình.
+fact.en: Kites need wind to stay up high.
+fact.vi: Diều cần có gió mới bay lên cao được.
+> [CẦN KIỂM] Diều bay được nhờ gió thổi vào mặt diều; không có gió thì diều rơi xuống. Nguồn (đã mở 27/11): NASA Glenn Research Center, "Beginner's Guide to Kites: Kite flying", https://www.grc.nasa.gov/www/k-12/airplane/kitefly.html ("On windy days, this velocity plus a small tug on the line is usually enough velocity to lift the kite into the air."); Science Learning Hub (New Zealand), "Gliders and kites", https://www.sciencelearn.org.nz/resources/306-gliders-and-kites ("To fly, a kite must have wind (moving air particles)."). Thêm: Smithsonian National Air and Space Museum, https://airandspace.si.edu/stories/editorial/how-kites-fly ("Wind is obviously a big part of kite flying."). Trang `kite1.html` không nói gió. Khớp, không đổi câu. Câu không nói "lực nâng".
+> Khớp ảnh (diều giấy bay trên trời xanh, dây diều kéo xuống). Không chép ví dụ ("we hold the kite string", "birds land on the trees", "a plane looks small up high"); không chữ "plane", "nearest" của câu q4 (DOK 2). Câu chính sáu từ, `fact` bảy từ (chữ in mười ba). Từ ngoài: không. **SK-061 chờ Duy.**
 image.brief: [ảnh] Một con diều giấy (ưu tiên diều sáo, diều cánh cong Việt Nam) bay trên cánh đồng hay bãi cỏ, trời xanh có mây; thấy rõ dây diều kéo xuống mép khung; có thể có vài con chim nhỏ bay xa; không người rõ mặt (nếu có người thì chỉ thấy tay cầm dây hay dáng xa), không chữ, không logo trên diều. Ảnh ngang có khoảng trống (khung vuông ở Học, khung 4:3 câu q2, thẻ `order_sequence` vuông, thẻ ba lựa chọn 5:2 câu q5, thẻ từ 2:1). Từ khoá tìm ảnh (EN): kite flying field sky; paper kite blue sky string; Vietnamese kite flying
 image.alt.en: A paper kite in a blue sky
 image.alt.vi: Con diều giấy trên trời xanh
@@ -194,6 +207,10 @@ label.vi: Rất xa
 color: nau_dat
 sentence.en: The Sun, Moon and stars are very far.
 sentence.vi: Mặt Trời, trăng và sao đều ở rất xa.
+fact.en: The Sun is bigger than the Moon.
+fact.vi: Mặt Trời to hơn Mặt Trăng đấy.
+> [CẦN KIỂM] Nhìn từ Trái Đất, Mặt Trời và Mặt Trăng trông to gần bằng nhau, nhưng thật ra Mặt Trời to hơn Mặt Trăng khoảng bốn trăm lần (Mặt Trời cũng xa hơn khoảng bốn trăm lần); câu không nêu số. Nguồn (đã mở 27/11): NASA Space Place, "Total solar eclipse", https://spaceplace.nasa.gov/total-solar-eclipse/en/ ("Even though the Moon is 400 times smaller than the Sun, it's also about 400 times closer to Earth than the Sun is."); Royal Museums Greenwich, "Interesting facts about the Moon", https://www.rmg.co.uk/stories/topics/interesting-facts-about-moon ("From Earth, both the Sun and the Moon look about same size." · "In fact the Moon is 400 times smaller than the Sun, but also 400 times closer to Earth."). Khớp.
+> Đổi 27/11 (PM, Quyết định 49): bản trước "Starlight travels a long time to us." · "Ánh sao phải đi rất lâu mới tới chỗ mình." nói ý ánh sáng đi trong thời gian dài (cùng họ với số khoảng cách, tuổi sao mà brief lô 4 đã loại; bé năm tuổi chưa có khái niệm ánh sáng "đi"), lại có hai từ ngoài ("starlight", "travels"; lệch Quyết định 30). Câu mới theo hướng (b) của Quyết định 49; hướng (a) (lên núi thì sao không gần hơn) không có nguồn tổ chức và dễ hiểu sai (lên cao thì sao rõ hơn), bỏ. Bản agent web đề xuất "The Sun is much bigger than the Moon." có tám từ, quá trần bảy từ (chữ in mười sáu), nên bỏ "much"; VI thêm "đấy" cho câu nghe tự nhiên, không thêm ý. Soát điều kiện Quyết định 49: bảy từ, không từ ngoài, không số; không "ánh sáng đi", không "Mặt Trời là một ngôi sao"; không nói trăng ở xa nên đi đâu cũng thấy (câu sửa q6 `moon_follows_me`), không nói sao ở xa nhất (đáp án q5), không nói Mặt Trăng ở gần nhất (ngược gợi ý q4 "The Moon is the farthest."); khác ý `fact` ô Very far bài 5 (chờ một lúc thấy thêm sao). **Gần ý thẻ `sun_card` bài 1** ("The Sun is huge, but very far away."): cùng nói Mặt Trời to; khác ở chỗ `fact` so với Mặt Trăng, không nói xa (câu chính ô này đã nói xa); chung ba chữ mở đầu "The Sun is" (khuôn câu, không mang ý), ngoài ra không chung chữ nào. Thẻ ở bài 1, `fact` ở bài 6. Ghi để PM xem. Luật 7: hình ô (người lớn và em nhỏ ngước nhìn sao, dùng chung với ô Very far bài 5) không có Mặt Trời, Mặt Trăng; đây là ô ngoài ảnh duy nhất của bài (Quyết định 40). Không chép ví dụ ("we can never reach them", "they look small from here", "we see the Moon from everywhere"). Câu chính tám từ, `fact` bảy từ (chữ in mười lăm). Từ ngoài: không. **SK-061 chờ Duy.**
 image.brief: Dùng lại hình `explore_far` ở bài `bau-troi-ngay-va-dem/cac-vi-sao`. Từ khoá tìm ảnh (EN): parent child stargazing silhouette
 image.alt.en: A grown-up and child gazing upward
 image.alt.vi: Người lớn và em nhỏ ngước nhìn lên trời
@@ -343,7 +360,7 @@ feedback.en: Rainbows come out after rain, by day.
 feedback.vi: Cầu vồng hiện ra sau mưa, vào ban ngày.
 label.en: rainbow
 label.vi: cầu vồng
-image.brief: Dùng lại hình `tray_rainbow` ở bài `co-the-cua-em/nam-giac-quan-cua-em`. Từ khoá tìm ảnh (EN): rainbow over green rice field
+image.brief: Dùng lại hình `tray_rainbow` ở bài `discoverer/nao-bo-va-giac-quan/giac-quan-gui-tin-ve-nao`. Từ khoá tìm ảnh (EN): rainbow over green rice field
 image.alt.en: A rainbow over green fields
 image.alt.vi: Cầu vồng trên cánh đồng xanh
 

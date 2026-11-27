@@ -101,6 +101,7 @@ image.alt.vi: Con bướm trắng trên bông hoa
 ## Học
 
 > Bốn ô theo vòng đời một cây đậu: hạt thành cây con (ảnh cây đậu con của *Cây quanh em* bài 1), ra hoa, quả đậu có hạt, cây già khô rồi hạt mọc lại. Ô Fruit and seeds sửa trước `seeds_not_from_plants`.
+> SK-070 lô 3 (26/11, nháp AI): mỗi ô có thêm `fact`; ô có `fact` thì app không đọc `examples`. Ý câu q2 ("hoa đậu thành quả đậu", ví dụ hai ô Flowers) nay ở `fact` ô Flowers. Ý câu q3 và câu w1 bài 6 ("cây đậu già khô, ngả nâu", ví dụ một ô Grow old) dựa vào ảnh ô Grow old (cũng là hình hai câu đó) và câu chính ô đó. Gợi ý câu q6 ("Think of a tomato cut in half.") trước dựa vào ví dụ hai ô Fruit and seeds; nay dựa vào câu chính *Cây quanh em* bài 5 ô Fruits and seeds ("A tomato is a fruit with seeds inside.") và món cà chua bổ đôi ở kệ Chơi. `fact` ô Fruit and seeds không nói hạt ở trong quả (ý sửa câu q6, Quyết định 26; bằng chứng là câu chính ô đó). Bảng hệ quả ở SK-070 mục "Content-editor lô 3".
 > Ba ảnh mới (hoa đậu, quả đậu, cây đậu khô) nên cùng một loài đậu, tốt nhất đậu xanh (*Vigna radiata*) như ảnh hạt `explore_seeds` và cây con `tray_seedling` của *Cây quanh em* bài 1.
 > Ảnh đã chọn 19/11: hoa (`explore_flowers`), quả (`explore_pods`) là đậu xanh; cây khô (`explore_dry`) là đậu tương (*Glycine max*) cuối vụ, vì ảnh ruộng đậu xanh cuối vụ hợp giấy phép còn quá xanh. Đã rà: mọi chữ gắn với ảnh cây khô (ô Grow old, q3, bài 6 w1) nói "bean plants" · "cây đậu" chung, không có "đậu xanh"; "đậu xanh" chỉ ở món, thẻ, lựa chọn dùng ảnh hạt `explore_seeds` (đúng đậu xanh) và tên thẻ `bean_card` (ảnh quả đậu xanh). Chuỗi vẫn mạch lạc vì ô Học nói vòng đời của cây đậu nói chung.
 
@@ -118,6 +119,10 @@ label.vi: Hạt thành cây con
 color: nau_dat
 sentence.en: A seed grows into a young plant.
 sentence.vi: Hạt mọc thành cây con.
+fact.en: Bean sprouts grow in just a few days.
+fact.vi: Giá đỗ mọc lên chỉ trong vài ngày.
+> [CẦN KIỂM] Ủ hạt đậu xanh làm giá đỗ mất khoảng ba tới bảy ngày. Nguồn (đã mở 26/11): University of Arkansas Division of Agriculture, FSA-6090 (PDF), https://www.uaex.uada.edu/publications/PDF/FSA-6090.pdf ("Produces sprouts in 3 to 5 days" · đậu xanh "Sprouts in 5 days"); NC State Extension, "Bean Sprouts and Other Vegetable Seed Sprouts", https://content.ces.ncsu.edu/bean-sprouts-and-other-vegetable-seed-sprouts (mầm đủ lớn sau "3 to 7 days" tuỳ nhiệt độ). Đổi 26/11 (chốt nguồn): bản đầu "Bean seeds can sprout in just two days." không có nguồn nói hai ngày.
+> Không con số. Câu chính bảy từ, `fact` tám từ (chữ in mười lăm). Nối *Cây quanh em* bài 1 (giá đỗ là hạt đậu nảy mầm, kệ Chơi) và bài 2 (ô No light). Khác ý `fact` *Cây quanh em* bài 2 ô No light ("Bean sprouts turn green in sunlight.": màu) và thẻ giá đỗ ("Bean sprouts grow from mung bean seeds."): câu này nói tốc độ. Khác câu ví dụ từ `bean` ("A bean seed grows into a bean plant."). Luật 7: ảnh cây đậu con đã có lá, không phải giá đỗ.
 image.brief: Dùng lại hình `tray_seedling` ở bài `cay-quanh-em/cay-moc-len-tu-hat`. Từ khoá tìm ảnh (EN): bean seedling soil
 image.alt.en: A young bean plant in the soil
 image.alt.vi: Cây đậu con trên đất
@@ -135,6 +140,10 @@ label.vi: Ra hoa
 color: vang_hoe
 sentence.en: The bean plant grows flowers.
 sentence.vi: Cây đậu ra hoa.
+fact.en: Bean pods grow where the flowers were.
+fact.vi: Quả đậu mọc ra đúng chỗ bông hoa lúc trước.
+> [CẦN KIỂM] Quả đậu phát triển từ hoa, ở đúng chỗ hoa đã nở. Nguồn (đã mở 26/11): University of Nebraska–Lincoln, PASSEL, bài về hoa và quả đậu, https://passel2.unl.edu/view/lesson/a4de8d747720/5 ("Within a couple of days, the seed pod (arrow) appears under the senesced (dead) flower."); USA National Phenology Network, mục "Pods", https://usanpn.org/taxonomy/term/570 ("A dry, several-seeded fruit that has developed from one flower … (such as peas, beans); often a long pod.").
+> Mang ý ví dụ hai ("the flowers turn into pods"; câu q2 "Bean flowers turn into pods.", DOK 1) kèm chi tiết nhìn thấy (đúng chỗ hoa). Chung hai chữ với ví dụ hai (pods, flowers). Không thụ phấn, không ong (SK-053). Gần ý `fact` *Cây quanh em* bài 4 ô Bud, flower, fruit (ớt bắt đầu từ hoa trắng): khác cây, khác chủ đề, cùng một ý của mạch. Không trùng `fact` thẻ cây đậu ("One bean plant can make many pods."). Luật 7: ảnh hoa vàng trên cây đậu, chưa thấy quả.
 image.brief: [ảnh] Một cây đậu xanh (*Vigna radiata*) đang có vài bông hoa nhỏ màu vàng nhạt trên thân, lá xanh xung quanh, chụp gần ngoài vườn; nếu không có ảnh đậu xanh hợp lệ thì lấy một loài đậu khác (đậu đũa, đậu cô ve) và ghi loài để `explore_pods`, `explore_dry` cùng loài; không tay, không cọc có chữ, không chữ. Ảnh ngang có khoảng trống (khung vuông ô Học, thẻ `order_sequence`, khung 4:3 câu q2). Từ khoá tìm ảnh (EN): mung bean flowers; Vigna radiata flower; bean plant flowers
 image.alt.en: Small yellow flowers on a bean plant
 image.alt.vi: Hoa vàng nhỏ trên cây đậu
@@ -153,6 +162,10 @@ label.vi: Quả và hạt
 color: gi_dong
 sentence.en: A bean pod has seeds inside.
 sentence.vi: Trong quả đậu có hạt.
+fact.en: Some bean pods grow longer than your arm.
+fact.vi: Có loại quả đậu dài hơn cả cánh tay em.
+> [CẦN KIỂM] Quả đậu đũa (*Vigna unguiculata* subsp. *sesquipedalis*) dài khoảng ba mươi lăm tới bảy mươi lăm xăng-ti-mét, dài hơn cánh tay một em năm tới bảy tuổi. Nguồn (đã mở 26/11): University of Florida IFAS Extension, Charlotte County, "Yard-long beans", https://blogs.ifas.ufl.edu/charlotteco/2020/06/04/yard-long-beans-plus-or-minus-thirty-six-inches/ ("all types have pods that are at least eighteen-inches long – some grow up to four-feet long!"); National Research Council (National Academies), *Lost Crops of Africa* Vol. II, chương "Long Bean", https://www.nationalacademies.org/read/11763/chapter/14 ("it is pencil-thin and as much as a meter long."). Một mét và bốn feet đều dài hơn cánh tay trẻ năm tới bảy tuổi; có nguồn ghi ngắn hơn, nên giữ "Some".
+> So với vật bé quen (cánh tay em), không con số. Không nói hạt ở trong quả (ý sửa câu q6 `seeds_not_from_plants`; Quyết định 26). Không trùng `fact` thẻ cây đậu ("One bean plant can make many pods."). Không so cơ thể bé với bạn. Luật 7: ảnh quả đậu xanh ngắn; câu nói "some" (loài khác).
 image.brief: [ảnh] Vài quả đậu cùng loài với `explore_flowers`, một quả đã tách đôi thấy hàng hạt nằm bên trong, đặt trên nền gỗ hay nền trơn (hoặc còn trên cây); không tay, không túi, không tem, không chữ. Ảnh ngang có khoảng trống (khung vuông ô Học và món Chơi, thẻ ba lựa chọn 5:2 câu q1, thẻ từ 2:1, thẻ thưởng vuông). Hình gốc của cả chủ đề. Từ khoá tìm ảnh (EN): mung bean pods seeds; bean pod open seeds; Vigna radiata pods
 image.alt.en: Bean pods with seeds inside
 image.alt.vi: Quả đậu có hạt bên trong
@@ -171,6 +184,10 @@ label.vi: Già đi
 color: cham
 sentence.en: Old plants die. Seeds grow new plants.
 sentence.vi: Cây già rồi chết. Hạt lại mọc thành cây mới.
+fact.en: Seeds from dry pods can be planted again.
+fact.vi: Những hạt trong quả khô có thể đem gieo lại.
+> [CẦN KIỂM] Để quả đậu khô trên cây, lấy hạt giữ lại để mùa sau gieo. Nguồn (đã mở 26/11): Royal Horticultural Society, "Saving beans for free plants next year", https://www.rhs.org.uk/advice/grow-your-own/features/sowing-holey-beans ("I leave the last few pods on the plants after harvesting and wait for them to dry out in late summer."); Seed Savers Exchange, "How to Grow Beans", https://seedsavers.org/grow-bean ("the pods of most varieties of common beans can be left on the plant to dry fully without fear of losing seeds to shattering."). Ý "gieo lại" ở tựa bài RHS.
+> Nối vòng (ý chính ba) bằng việc bé thấy được, không nói thêm về cái chết (chữ "chết" chỉ ở câu chính ô này, SK-053). Lưu ý Quyết định 26: câu q6 ("Seeds just come from the soil.") có ý sửa "Seeds grow inside the fruit of a plant."; `fact` nói hạt lấy từ quả khô, là một bằng chứng thêm cạnh câu chính ô Fruit and seeds, không nói câu sửa. Tester xem có làm câu q6 dễ quá không; nếu có, đổi sang "Old bean stems turn brown and dry." (bảy từ; đỡ câu w1 bài 6). Không trùng câu ví dụ từ `pod` ("A pod holds the bean seeds."). Luật 7: ảnh ruộng đậu khô, không thấy hạt.
 image.brief: [ảnh] Một luống cây đậu cuối vụ đã khô, thân và quả khô ngả nâu, gần như không còn lá (ảnh đã chọn: đậu tương, sửa brief 19/11 theo ảnh), chụp ngoài ruộng hay vườn, cùng loài với `explore_flowers` nếu được; không người, không lửa đốt rơm, không máy, không chữ. Ảnh ngang có khoảng trống (khung vuông ô Học, khung 4:3 câu q3; bài 6 câu w1 dùng lại). Hình gốc của cả chủ đề. Từ khoá tìm ảnh (EN): dry bean plants end of season; dried bean plants field; mature dry bean crop
 image.alt.en: Dry, brown bean plants
 image.alt.vi: Cây đậu khô, ngả nâu
@@ -373,7 +390,7 @@ explanation_wrong.en: This is true. Flowers turn into pods.
 explanation_wrong.vi: Câu này đúng. Hoa dần thành quả đậu.
 feedback_false.en: A pod grows where a flower was.
 feedback_false.vi: Quả đậu mọc ra ở chỗ bông hoa.
-> DOK 1: nhớ lại ví dụ hai ô Flowers.
+> DOK 1: nhớ lại `fact` ô Flowers ("Bean pods grow where the flowers were."; từ SK-070 lô 3 ví dụ hai không còn được đọc).
 
 ### q3
 id: 494c7c2e-3cfb-46be-b17d-57d2d43e29ab
@@ -394,7 +411,7 @@ explanation_wrong.en: This is false. Old plants dry up.
 explanation_wrong.vi: Câu này sai. Cây già khô dần.
 feedback_true.en: These old plants are dry and brown.
 feedback_true.vi: Mấy cây đậu già này đã khô, ngả nâu.
-> DOK 1: nhớ lại ô Grow old, nhìn ảnh. "Forever" giữ câu khẳng định. `explanation_correct` không có chữ "die", đứng một mình được.
+> DOK 1: nhớ lại ô Grow old, nhìn ảnh (thân, quả khô ngả nâu; từ SK-070 lô 3 ví dụ một không còn được đọc, ảnh câu này là ảnh ô đó). "Forever" giữ câu khẳng định. `explanation_correct` không có chữ "die", đứng một mình được.
 
 ### q4
 id: b66480ca-5bcb-40a3-b3f9-b3485182a416

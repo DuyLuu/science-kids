@@ -98,7 +98,7 @@ explanation_wrong.vi: Đáp án là con mắt. Mắt để nhìn.
 correct: true
 label.en: eye
 label.vi: con mắt
-image.brief: Dùng lại hình `explore_see` ở bài `co-the-cua-em/nam-giac-quan-cua-em`.
+image.brief: Dùng lại hình `w1_eye` ở bài `discoverer/nao-bo-va-giac-quan/nao-dieu-khien-co-the`.
 image.alt.en: An eye
 image.alt.vi: Một con mắt
 
@@ -108,7 +108,7 @@ feedback.en: Ears help you hear sounds.
 feedback.vi: Tai giúp em nghe âm thanh.
 label.en: ear
 label.vi: cái tai
-image.brief: Dùng lại hình `explore_hear` ở bài `co-the-cua-em/nam-giac-quan-cua-em`.
+image.brief: Dùng lại hình `w1_ear` ở bài `discoverer/nao-bo-va-giac-quan/nao-dieu-khien-co-the`.
 image.alt.en: An ear
 image.alt.vi: Một cái tai
 
@@ -116,7 +116,8 @@ image.alt.vi: Một cái tai
 
 > Bốn ô: ba ảnh chụp, ô Noon là hình vẽ giấy cắt (lượt 4, designer 20/11: không có ảnh trưa nắng hợp lệ). Ba ô đầu theo thứ tự trong ngày (mọc, trưa, lặn); ô bốn là điều bé thấy sau khi Mặt Trời lặn (đèn bật, trời tối dần).
 > **Ảnh bình minh (`explore_sunrise`) và ảnh hoàng hôn (`explore_sunset`) trông gần giống nhau**: ở Học hai ảnh đứng hai ô riêng có câu nói rõ; không bao giờ đặt hai ảnh này trong cùng một câu hay cùng một kệ (`_topic.md` Quy ước hình số bảy).
-> Chữ cần dạy trước khi hỏi: "roosters crow" (q2, kệ) ở ô Sunrise; "the sunshine feels very hot" (q2) ở ô Noon; "the sky turns orange", "birds fly home" (q3, q5) ở ô Sunset; "lights come on" (q5) ở ô Lights on.
+> SK-070 lô 4 (27/11, nháp AI; làm sau cùng vì SK-061 chờ Duy giữ hay đổi bài 3): mỗi ô có thêm `fact`; ô có `fact` thì app không đọc `examples`. Câu q5 (DOK 2, "Birds fly home. What comes next?") cần ý "chim bay về lúc chiều tối" (ví dụ hai ô Sunset): nay ở `fact` ô Sunset (ngoại lệ một luật 4); bé vẫn phải nối sang câu chính ô Lights on. Câu q2 (DOK 1, lúc nào Mặt Trời cao nhất) dựa vào câu chính ô Noon ("the Sun is high up"); lựa chọn gà trống bé thấy ở kệ Chơi (món "Rooster crowing", nhóm Morning), ví dụ "roosters crow" thôi được đọc. Câu q1, q3 dựa vào câu chính và ảnh ô Sunrise, Sunset ("can turn orange": ảnh trời cam). Câu q4, q6 (`sun_stays_still`) dựa vào ba câu chính Sunrise, Noon, Sunset; không `fact` nào nói Mặt Trời "đi", "lên cao rồi lặn" (Quyết định 26). Bảng hệ quả ở SK-070 mục "Content-editor lô 4".
+> Chữ cần dạy trước khi hỏi (trước SK-070): "roosters crow" (q2, kệ) ở ô Sunrise; "the sunshine feels very hot" (q2) ở ô Noon; "the sky turns orange", "birds fly home" (q3, q5) ở ô Sunset; "lights come on" (q5) ở ô Lights on.
 
 ### explore
 id: b306563e-b54b-4bb1-b0da-0a964c189788
@@ -132,6 +133,10 @@ label.vi: Mặt Trời mọc
 color: vang_hoe
 sentence.en: In the morning, the Sun rises slowly.
 sentence.vi: Buổi sáng, Mặt Trời từ từ mọc lên.
+fact.en: At sunrise, grass is often wet with dew.
+fact.vi: Lúc bình minh, cỏ thường ướt đẫm sương.
+> [CẦN KIỂM] Đêm trời mát, hơi nước đọng thành giọt sương trên cỏ lá; sáng sớm cỏ thường ướt sương. Nguồn (đã mở 27/11): Met Office, "Dew", https://weather.metoffice.gov.uk/learn-about/weather/types-of-weather/temperature/dew ("small droplets of water that appear on objects such as leaves or grass in the morning or evening."); University of Wisconsin–Madison, Space Science and Engineering Center, The Weather Guys, https://wxguys.ssec.wisc.edu/2017/04/24/morning-wet-grass/ (tiêu đề "Why is the grass wet in the morning, when it didn't rain?" · "Dew occurs when objects cool."). Thêm: National Weather Service, Glossary "dew", https://forecast.weather.gov/glossary.php?word=dew ("Moisture that has condensed on objects near the ground…"); National Geographic Education "Dew" ("Dew is most likely to form at night, as temperatures drop and objects cool."). Khớp, không đổi câu. Câu không giải thích sương hình thành thế nào (Discoverer).
+> Khớp ảnh (bình minh trên cánh đồng sương, ruộng còn ướt). Không nói gà trống (`fact` thẻ `sunrise_card` "Roosters often crow before sunrise."; ví dụ một). Không nói Mặt Trời di chuyển (câu sửa q6 `sun_stays_still`, Quyết định 26; chữ cấm "move"). Không chép ví dụ hai, ba ("the sky turns pink and gold", "we wake up for school"). Câu chính bảy từ, `fact` tám từ (chữ in mười lăm). Từ ngoài: "dew". **SK-061 chờ Duy (bài 3 có thể đổi): nếu đổi bài thì soạn lại.**
 image.brief: [ảnh] Bình minh trên cánh đồng lúa hay cánh đồng cỏ có sương mù mỏng là là mặt ruộng: Mặt Trời vừa nhô lên sát rặng cây hay chân trời, một phần còn khuất sau sương, trời hồng nhạt và vàng; dấu hiệu buổi sáng rõ (sương sớm, giọt sương, ruộng còn ướt); không người, không chữ; ảnh không chói, không chụp qua kính lọc. Ưu tiên cảnh Việt Nam. Ảnh ngang có khoảng trống (khung vuông ở Học và kệ Chơi, khung 4:3 câu q1 và q6, thẻ từ 2:1). Từ khoá tìm ảnh (EN): misty sunrise rice field; sunrise fog farmland; dawn mist countryside
 image.alt.en: A pink sky over misty fields
 image.alt.vi: Trời hồng trên cánh đồng sương
@@ -149,6 +154,10 @@ label.vi: Buổi trưa
 color: do_son
 sentence.en: At noon, the Sun is high up.
 sentence.vi: Buổi trưa, Mặt Trời lên cao.
+fact.en: Many animals rest in the shade at noon.
+fact.vi: Nhiều con vật nghỉ ở chỗ râm mát lúc trưa.
+> [CẦN KIỂM] Nhiều con vật tránh nắng gắt giữa trưa, nghỉ ở chỗ râm, trong hang, dưới tán cây (nhất là ở nơi nóng). Nguồn (đã mở 27/11): National Geographic Education, "Desert", https://education.nationalgeographic.org/resource/desert/ ("Some xerocoles avoid the sun by resting in scarce shade." · "They sleep through the hot days and do their hunting and foraging at night."); National Park Service, Joshua Tree National Park, "Animal adaptations", https://www.nps.gov/jotr/learn/nature/animal-adaptations.htm ("These underground burrows are places where reptiles and small mammals take refuge from the blazing summer sun" · "Being active at night is a great way to beat the heat. So is seeking shelter."). Thêm: San Diego Zoo Wildlife Alliance, "Reptiles" ("must find shade or a cool spot to cool off."). **Nới:** nguồn nói "lúc nắng gắt, lúc nóng", không có nguyên chữ "noon"; câu nói "at noon" theo tên ô (giữa trưa là lúc nắng gắt), chấp nhận. Trang NPS "Animals" đề xuất cũ không nói ý này. Khớp, không đổi câu.
+> VI dùng "chỗ râm mát", không dùng chữ "bóng" (chữ cấm của chủ đề; EN "shade" không phải "shadow"). Luật 7: hình ô (giấy cắt đường làng trưa nắng) không có con vật (ô ngoài ảnh duy nhất của bài không có câu hỏi cần, Quyết định 40). Không chép ví dụ ("the sunshine feels very hot", "we eat lunch and rest", "the sky is bright blue"); món kệ "Resting at noon" là người nghỉ trưa, câu này nói con vật. Không chữ "highest", không nói Mặt Trời đi (q6). Câu chính bảy từ, `fact` tám từ (chữ in mười lăm). Từ ngoài: "shade". **SK-061 chờ Duy.**
 image.brief: [hình vẽ] Giấy cắt style E (designer vẽ 20/11, lượt 3, vì không có ảnh trưa nắng hợp lệ): đường làng giữa trưa nắng gắt, trời xanh trong, đường đất, ruộng, hàng cây sáng rực; Mặt Trời ở ngoài khung hoặc là vùng sáng ở mép trên; không bóng đổ; không người, không chữ. Khung vuông ở Học.
 image.alt.en: A sunny path between fields
 image.alt.vi: Lối đất giữa ruộng nắng gắt
@@ -167,6 +176,10 @@ label.vi: Mặt Trời lặn
 color: cham
 sentence.en: In the evening, the Sun sets.
 sentence.vi: Chiều tối, Mặt Trời lặn.
+fact.en: Many birds fly home to sleep at sunset.
+fact.vi: Lúc Mặt Trời lặn, nhiều loài chim bay về ngủ.
+> [CẦN KIỂM] Nhiều loài chim bay về chỗ ngủ (tổ, cây, bãi đậu chung) lúc chạng vạng. Nguồn (đã mở 27/11): Cornell Lab of Ornithology, All About Birds, "Yesterday evening around dusk I watched hundreds and hundreds of birds flying over my house. What were they?", https://www.allaboutbirds.org/news/yesterday-evening-around-dusk-i-watched-hundreds-and-hundreds-of-birds-flying-over-my-house-what-were-they/ (mở bằng trình duyệt: "In the evening, hundreds of them may travel toward roosts and spend the night together."); Woodland Trust, "Starling murmurations", https://woodlandtrust.org.uk/blog/2024/12/starling-murmurations ("Flocks of starlings can often be seen coming into roost over towns across the UK in autumn" · "Always arrive well before dusk…"). Thêm: National Audubon Society, https://audubon.org/magazine/march-april-2009/how-flock-birds-can-fly-and-move-together ("…each afternoon, just before dusk, they fly in from the rural olive groves where they feed"). "Fly home to sleep" là cách nói cho trẻ của "bay về chỗ ngủ" (roost). RSPB murmuration trả 404. Khớp, không đổi câu.
+> **Mang ý ví dụ hai** ("birds fly home") cho câu q5 (DOK 2, "Birds fly home. What comes next?": bé cần nối "chim bay về" với buổi chiều tối), thêm chi tiết "về ngủ" (ngoại lệ một luật 4, Quyết định 21). Luật 7: brief ảnh ghi "một con đò nhỏ hoặc đàn chim bay in đen"; content-editor chưa mở ảnh trong gói, tester xem có chim không; không có chim thì câu nói điều ảnh không thấy, vẫn được vì câu q5 cần (Quyết định 40). Không chép ví dụ một, ba. Không nói Mặt Trời đi (q6). Câu chính sáu từ, `fact` tám từ (chữ in mười bốn). Từ ngoài: không. **SK-061 chờ Duy.**
 image.brief: [ảnh] Hoàng hôn trên một dòng sông hay đầm nước lặng: Mặt Trời đỏ cam sát rặng tre hay chân trời, trời cam, đỏ, tím; một con đò nhỏ hoặc đàn chim bay in đen trên trời; không người rõ mặt, không chữ; ảnh không chói. Ưu tiên cảnh Việt Nam. Ảnh ngang có khoảng trống (khung vuông ở Học, khung 4:3 câu q3, thẻ từ 2:1). Từ khoá tìm ảnh (EN): sunset river boat; orange sunset river birds; sunset lake silhouette
 image.alt.en: An orange sky over a quiet river
 image.alt.vi: Trời cam trên dòng sông lặng
@@ -185,6 +198,10 @@ label.vi: Lên đèn
 color: gi_dong
 sentence.en: After sunset, the streetlights come on.
 sentence.vi: Mặt Trời lặn rồi, đèn đường bật sáng.
+fact.en: The sky stays light a while after sunset.
+fact.vi: Trời vẫn còn sáng một lúc sau khi Mặt Trời lặn.
+> [CẦN KIỂM] Sau khi Mặt Trời lặn (lúc chạng vạng), bầu trời còn sáng mờ một lúc rồi mới tối hẳn. Nguồn (đã mở 27/11): National Weather Service (Sioux Falls), "Twilight", https://www.weather.gov/fsd/twilight ("Evening civil twilight begins at sunset" · "…the atmosphere is partially illuminated by the sun, being neither totally dark or completely lit."); Hong Kong Observatory, "What is twilight?", https://www.hko.gov.hk/en/education/astronomy-and-time/astronomy/00408-what-is-twilight.html (chạng vạng dân sự: "there will be still ample light to make possible large scale operations, requiring outline only."). Khớp.
+> Đổi 27/11 (chốt nguồn): bản trước "Soon after sunset, the sky turns deep blue." · "Mặt Trời vừa lặn, bầu trời chuyển xanh thẫm." chỉ đỡ một phần: không trang cơ quan nào mở được nói "deep blue" hay "blue hour" (chỉ có trang nhiếp ảnh, EarthSky, timeanddate; WMO Cloud Atlas chỉ tả bóng Trái Đất "dark blue−grey"). Câu mới là câu thay đã ghi sẵn, đỡ đủ bởi hai trích trên. Đảo vế so với câu thay ("After sunset, the sky stays light a while.") để không lặp ba chữ đầu "After sunset, the" của câu chính; VI cũng không mở đầu "Mặt Trời lặn rồi" như câu chính VI. Khớp ảnh (phố chạng vạng, trời còn xanh tím, đèn vàng): câu nói vì sao trời trong ảnh chưa tối. Không chép ví dụ ("families eat dinner together", "the first stars come out", "it is time to go home"); không nói đèn bật (đáp án câu q5, câu chính đã nói). Không chữ "night falls", "lights" của câu q5; "light" ở đây là tính từ (trời còn sáng). Không nói trời tối (q5). Câu chính sáu từ, `fact` tám từ (chữ in mười bốn). Từ ngoài: "while" (?). **SK-061 chờ Duy.**
 image.brief: [ảnh] Một con phố nhỏ hay đường làng lúc chạng vạng, trời còn xanh tím, đèn đường vừa bật ánh vàng, vài cửa sổ nhà sáng đèn; không biển hiệu có chữ, không biển số xe, không người rõ mặt. Ảnh ngang có khoảng trống (khung vuông ở Học và kệ Chơi, thẻ ba lựa chọn 5:2 câu q2, q5; bài 5 kệ và câu q4; bài 6 w3). Từ khoá tìm ảnh (EN): streetlights dusk street; street lamps twilight village; dusk street lights blue hour
 image.alt.en: Yellow lamps under a purple sky
 image.alt.vi: Đèn vàng dưới trời tím
@@ -530,7 +547,7 @@ term.en: morning
 term.vi: buổi sáng
 example.en: I eat breakfast in the morning.
 example.vi: Em ăn sáng vào buổi sáng.
-image.brief: Dùng lại hình `tray_rooster` ở bài `co-the-cua-em/nam-giac-quan-cua-em`. Từ khoá tìm ảnh (EN): rooster crowing farm yard
+image.brief: Dùng lại hình `w1` ở bài `discoverer/nao-bo-va-giac-quan/nao-dieu-khien-co-the`. Từ khoá tìm ảnh (EN): rooster crowing farm yard
 image.alt.en: A rooster crowing
 image.alt.vi: Con gà trống đang gáy
 

@@ -86,6 +86,7 @@ feedback_false.vi: Thân cây là nơi sống của kiến.
 
 > Bốn ô: cây to là thực vật (cây bàng cả cây), rễ, thân cây, cành và lá. Đi từ cả cây tới từng bộ phận, từ dưới lên.
 > Ví dụ ba ô Roots là lời dặn rửa tay sau khi sờ đất (một lần trong chủ đề, SK-051). Ví dụ một ô Branches and leaves là câu duy nhất trong chủ đề về "lá làm thức ăn" (SK-051 cho phép một câu, không giải thích).
+> SK-070 lô 3 (26/11, nháp AI): mỗi ô có thêm `fact`; ô có `fact` thì app không đọc `examples`. Lời dặn rửa tay (SK-051 tiêu chí An toàn bắt buộc) chuyển vào `fact` ô Roots, nói kèm lý do (Quyết định 29; câu an toàn duy nhất của bài). Câu "lá làm thức ăn" chuyển vào `fact` ô Branches and leaves (vẫn là câu duy nhất của chủ đề, không giải thích). Ý câu q2 ("vỏ cây bọc thân", ví dụ một ô Trunk) nay ở `fact` ô Trunk; ý câu q3 ("cành mọc ra từ thân", ví dụ ba ô Trunk) dựa vào câu chính ô Trunk và ảnh thân cây có cành toả ra. Bảng hệ quả ở SK-070 mục "Content-editor lô 3".
 
 ### explore
 id: b8a12afa-d090-40e3-8fe4-a13ccec939f1
@@ -101,6 +102,10 @@ label.vi: Cây to là thực vật
 color: gi_dong
 sentence.en: A tree is a plant, too.
 sentence.vi: Cây to cũng là thực vật.
+fact.en: Indian almond branches grow out like steps.
+fact.vi: Cành bàng mọc toả ra như những bậc thang.
+> [CẦN KIỂM] Cây bàng (*Terminalia catappa*) có cành mọc ngang thành từng tầng (tán hình tháp, như bậc thang). Nguồn (đã mở 26/11): National Parks Board Singapore, Flora & Fauna Web, "Terminalia catappa", https://www.nparks.gov.sg/florafaunaweb/flora/3/1/3181 ("Plant Shape Tiered" · "It is a pagoda-shaped tree"); University of Florida IFAS, Center for Aquatic and Invasive Plants, "Terminalia catappa", https://plant-directory.ifas.ufl.edu/plant-directory/terminalia-catappa/ ("Branches conspicuously whorled and horizontally tiered, spreading to 10 m.").
+> Luật 7 (sửa 27/11, SK-070 lô 4, "Designer lô 4"): khung ảnh (cây bàng đứng riêng trên bãi biển Anse de Nogent) thấy cành toả ngang thành một tán rộng, không thấy tầng; câu không trái ảnh. Giữ câu (PM, "Nghiệm thu PM lô 3" mục 3). Nếu PM muốn câu khớp hẳn ảnh: câu thay "Indian almond trees often grow near the sea." (cần nguồn mới). `fact` không nói mệnh đề sửa của câu q6 (`trees_not_plants`, Quyết định 26). Không trùng `fact` thẻ cây gạo (cành trơ lá).
 image.brief: [ảnh] Cả một cây bàng to đứng riêng ở sân trường, công viên hay ven đường, thấy gốc, thân, các cành toả ngang thành tầng và tán lá to; chụp từ xa vừa, trời sáng; không trẻ em nhìn rõ mặt, không biển, không chữ. Không dùng cây đa. Ảnh ngang (khung vuông ô Học, thẻ ba lựa chọn 5:2 câu q5, khung 4:3 câu q6, thẻ từ 2:1). Hình gốc của cả chủ đề (bài 6 câu w2 dùng lại). Từ khoá tìm ảnh (EN): Terminalia catappa tree; Indian almond tree whole; tropical almond tree
 image.alt.en: An Indian almond tree
 image.alt.vi: Cây bàng
@@ -119,6 +124,10 @@ label.vi: Rễ
 color: nau_dat
 sentence.en: Roots hide under the ground.
 sentence.vi: Rễ cây nằm dưới đất.
+fact.en: Soil can have germs, so wash your hands.
+fact.vi: Trong đất có thể có vi trùng, nên em nhớ rửa tay.
+> [CẦN KIỂM] Đất có thể có vi trùng; rửa tay sau khi làm vườn, sờ đất. Nguồn (đã mở 26/11): Centers for Disease Control and Prevention, "Preventing Giardia", https://www.cdc.gov/giardia/prevention/index.html ("Giardia germs can be in soil, so wash your hands after activities like gardening, landscaping, or field work."); Penn State Extension, "Home Garden Food Safety: Protecting Produce from Contamination", https://extension.psu.edu/home-garden-food-safety-protecting-produce-from-contamination ("Hands should be washed … after working with compost, manure, or soil.").
+> Lời dặn an toàn bắt buộc của chủ đề (SK-051 tiêu chí "có lời rửa tay sau khi sờ đất, một lần trong chủ đề"), trước ở ví dụ ba; nói kèm lý do (Quyết định 22, 29). Câu an toàn duy nhất của bài. Không rủ bé đào đất. Không trùng câu chính, câu ví dụ từ vựng.
 image.brief: [ảnh] Gốc một cây to có vài rễ to trồi lên mặt đất rồi chui xuống đất, toả ra quanh gốc; chụp thấp, thấy gốc thân và mặt đất; không phải cây đa có rễ phụ thòng từ cành, không người, không chữ. Ảnh ngang (khung vuông ô Học, món Chơi, thẻ `order_sequence`, thẻ ba lựa chọn 5:2). Hình gốc của cả chủ đề (bài 4 câu q5, bài 7 câu w2 dùng lại). Từ khoá tìm ảnh (EN): tree roots exposed; surface roots tree base; tree roots ground
 image.alt.en: Big roots at the bottom of a tree
 image.alt.vi: Rễ to ở gốc cây
@@ -137,6 +146,10 @@ label.vi: Thân cây
 color: vang_hoe
 sentence.en: The trunk holds up the branches and leaves.
 sentence.vi: Thân cây đỡ cành và lá.
+fact.en: Bark is like a tree's skin.
+fact.vi: Lớp vỏ cây giống như làn da của cây.
+> [CẦN KIỂM] Vỏ cây là lớp ngoài bọc và bảo vệ thân cây (thường được so với da). Nguồn (đã mở 26/11): Washington State University, Ask Dr. Universe, "Why do trees have bark?", https://askdruniverse.wsu.edu/2024/10/17/why-do-trees-have-bark/ ("Bark is like our skin," Adams said.); Arbor Day Foundation, "Anatomy of a Tree", https://www.arborday.org/tree-guide/anatomy-tree ("The outer bark is the tree's protection from the outside world.").
+> Mang ý ví dụ một ("bark covers the trunk"; câu q2, DOK 1), thêm hình ảnh bất ngờ (như làn da). Câu chính tám từ nên `fact` sáu từ (chữ in mười bốn). Gần ý câu ví dụ từ `tree_trunk` ("Bark covers the tree trunk."), khác chữ; app không đọc câu ví dụ từ vựng. Hợp ảnh thân cây vỏ sần.
 image.brief: [ảnh] Một thân cây to, thẳng, vỏ sần sùi màu nâu xám, chụp từ gốc nhìn lên thấy các cành to toả ra ở phía trên; không người, không vật treo trên thân, không chữ khắc, không chữ. Ảnh vuông hoặc ngang (khung vuông ô Học, món Chơi, thẻ `order_sequence`, thẻ ba lựa chọn 5:2, thẻ từ 2:1). Hình gốc của cả chủ đề (bài 4 câu w1 dùng lại). Từ khoá tìm ảnh (EN): tree trunk bark; thick tree trunk looking up; tree trunk branches
 image.alt.en: A thick tree trunk
 image.alt.vi: Thân cây to
@@ -146,7 +159,7 @@ examples.2.en: a trunk is thick and strong
 examples.2.vi: thân cây to và chắc
 examples.3.en: branches grow out from the trunk
 examples.3.vi: cành mọc ra từ thân cây
-> Ví dụ một dạy trước câu q2, ví dụ ba dạy trước câu q3. "Trunk" ở bài này là thân cây (key từ vựng `tree_trunk`); vòi voi đã là từ `trunk` ở *Gọi tên và nhóm động vật* bài 5.
+> Ví dụ một dạy trước câu q2, ví dụ ba dạy trước câu q3 (từ SK-070 lô 3: q2 dựa vào `fact` ô này, q3 vào câu chính và ảnh). "Trunk" ở bài này là thân cây (key từ vựng `tree_trunk`); vòi voi đã là từ `trunk` ở *Gọi tên và nhóm động vật* bài 5.
 
 #### group explore_branches
 label.en: Branches and leaves
@@ -154,6 +167,10 @@ label.vi: Cành và lá
 color: cham
 sentence.en: Branches hold leaves, flowers and fruit.
 sentence.vi: Cành cây mang lá, hoa và quả.
+fact.en: Leaves are like kitchens that make food.
+fact.vi: Lá cây giống như căn bếp làm ra thức ăn.
+> [CẦN KIỂM] Lá làm ra thức ăn cho cây (cách nói cho trẻ, không nói quang hợp). Nguồn (đã mở 26/11): University of Illinois Extension, The Great Plant Escape, https://web.extension.illinois.edu/gpe/case1/c1facts2c.html ("Leaves are the food making factories of green plants."); Arizona State University, Ask A Biologist, "Snacking on Sunlight", https://askabiologist.asu.edu/explore/snacking-sunlight ("Instead of going to the kitchen, … they get food using a process called photosynthesis."). Phụ: Oak National Academy, "The function of leaves", https://www.thenational.academy/teachers/programmes/science-primary-ks2/units/what-plants-do-and-what-they-need/lessons/the-function-of-leaves ("Plants make food in their leaves"). "Như căn bếp" là phép so sánh, ASU cũng so với nhà bếp.
+> Mang ví dụ một ("leaves help the tree make food"), câu duy nhất của chủ đề về ý này (SK-051 cho phép một câu, không giải thích; không chữ "quang hợp", "diệp lục"). Hình so sánh "như căn bếp" là ẩn dụ dễ, không thêm khái niệm. Chung ba chữ với ví dụ một (leaves, make, food), đúng nửa, không quá nửa. Không câu hỏi nào cần ý này. Hợp ảnh cành xoài có lá.
 image.brief: Dùng lại hình `mango_card` ở bài `thoi-tiet-va-cac-mua/mua-mua-va-mua-kho`. Từ khoá tìm ảnh (EN): mango tree fruit
 image.alt.en: Mangoes on a tree
 image.alt.vi: Những quả xoài trên cây
@@ -347,7 +364,7 @@ explanation_wrong.en: This is true. Bark is the trunk's outside.
 explanation_wrong.vi: Câu này đúng. Vỏ cây là lớp ngoài của thân.
 feedback_false.en: This rough bark wraps the trunk.
 feedback_false.vi: Lớp vỏ sần sùi này bọc quanh thân cây.
-> DOK 1: nhớ lại ví dụ một ô Trunk. Hình là vỏ cây (vật được nói tới).
+> DOK 1: nhớ lại `fact` ô Trunk ("Bark is like a tree's skin."; từ SK-070 lô 3 ví dụ một không còn được đọc). Hình là vỏ cây (vật được nói tới).
 > [CẦN KIỂM] Vỏ cây bảo vệ thân cây (từ khoá `trunk` của sườn).
 
 ### q3
@@ -369,7 +386,7 @@ explanation_wrong.en: This is false. Branches grow from the trunk.
 explanation_wrong.vi: Câu này sai. Cành mọc ra từ thân.
 feedback_true.en: Roots stay under the ground.
 feedback_true.vi: Rễ nằm dưới mặt đất.
-> DOK 1: nhớ lại ví dụ ba ô Trunk. Hình là cành mang quả (vật được nói tới), không thấy gốc nên không tự làm bằng chứng.
+> DOK 1: nhớ lại câu chính ô Trunk ("The trunk holds up the branches and leaves.") và ảnh ô đó (cành toả ra từ thân); từ SK-070 lô 3 ví dụ ba không còn được đọc. Hình là cành mang quả (vật được nói tới), không thấy gốc nên không tự làm bằng chứng.
 
 ### q4
 id: d6e1b9a1-e430-4a6c-b4d4-76231bcc5ae0

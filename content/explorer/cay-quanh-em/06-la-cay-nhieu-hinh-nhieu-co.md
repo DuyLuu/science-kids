@@ -101,6 +101,7 @@ feedback_false.vi: Cây bàng có rễ và lá như các cây khác.
 
 > Bốn ô, bốn kiểu lá khác hẳn nhau: lá chuối (rất dài, to), lá bàng (to, tròn bầu), lá dừa (xẻ thành nhiều lá nhỏ dài), lá phượng (gồm rất nhiều lá li ti). Mỗi ô là một ví dụ sửa `all_leaves_look_same`.
 > Nhãn ô Long leaves, Round leaves, Tiny leaves trùng nhãn nhóm phần Chơi (một ý một nhãn).
+> SK-070 lô 3 (26/11, nháp AI): mỗi ô có thêm `fact`; ô có `fact` thì app không đọc `examples`. Ý câu q4 (lá bàng đỏ vẫn là lá bàng, ví dụ một ô Round leaves) dựa vào câu chính *Thời tiết và các mùa* bài 3 ("Indian almond leaves turn red in winter.") và gợi ý "Look at the leaf's shape, not colour."; câu q4 vẫn là DOK 2 (nhận lá theo hình). Không `fact` nào nói "lá có nhiều hình" (mệnh đề sửa câu q6, Quyết định 26). Bảng hệ quả ở SK-070 mục "Content-editor lô 3".
 
 ### explore
 id: 9ec4919a-699e-4b87-8a24-de87f49f776a
@@ -116,6 +117,10 @@ label.vi: Lá dài
 color: cham
 sentence.en: A banana leaf is very long and wide.
 sentence.vi: Lá chuối rất dài và to.
+fact.en: Banana stems are made of rolled leaves.
+fact.vi: Thân cây chuối là do nhiều lớp lá cuộn lại.
+> [CẦN KIỂM] "Thân" cây chuối là thân giả, gồm các bẹ lá cuộn chặt vào nhau. Nguồn (đã mở 26/11): University of Florida IFAS (EDIS), "Banana Growing in the Florida Home Landscape", https://ask.ifas.ufl.edu/publication/MG040 ("pseudostems (upright, trunk-like structures) formed by tightly packed concentric layers of leaf sheaths"); Purdue University NewCROP, J. Morton, "Banana", https://hort.purdue.edu/newcrop/morton/banana.html ("stem (properly "pseudostem") which is a cylinder of leaf-petiole sheaths."). Phụ: ProMusa, "Morphology of banana plant", https://www.promusa.org/Morphology+of+banana+plant ("a compact assemblage of overlapping and spirally arranged leaf sheaths"). "Rolled leaves" là cách nói giản lược cho bẹ lá xếp lớp.
+> Câu chính tám từ nên `fact` bảy từ (chữ in mười lăm). Bất ngờ và nối bài 4 (thân). Giữ luật chủ đề: không gọi cây chuối là "tree". Không trùng câu ví dụ từ `long` ("A banana leaf is very long."). Luật 7: ảnh tàu lá chuối, không thấy thân.
 image.brief: [ảnh] Một tàu lá chuối xanh tươi, dài và to, còn trên cây chuối, chụp ngang thấy gần hết chiếc lá; lá có thể rách vài đường theo gân; không người, không chữ. Ảnh ngang (khung vuông ô Học, món Chơi, khung 4:3 câu q3, thẻ ba lựa chọn 5:2 câu q5, thẻ từ 2:1, thẻ hai lựa chọn bài 7 câu w1). Hình gốc của cả chủ đề. Từ khoá tìm ảnh (EN): banana leaf; banana plant leaf green; Musa leaf
 image.alt.en: A big, long banana leaf
 image.alt.vi: Tàu lá chuối to và dài
@@ -134,6 +139,10 @@ label.vi: Lá tròn
 color: vang_hoe
 sentence.en: Indian almond leaves are wide and round.
 sentence.vi: Lá bàng to, tròn bầu.
+fact.en: Indian almond fruits can float on the sea.
+fact.vi: Quả bàng có thể nổi trên mặt biển.
+> [CẦN KIỂM] Quả bàng nhẹ, nổi được, trôi theo nước biển tới bờ khác (cách cây bàng lan dọc bờ biển). Nguồn (đã mở 26/11): National Parks Board Singapore, BiodiversitySG, "Ketapang", https://biodiversitysg.nparks.gov.sg/our-biodiversity/flowering-plants/trees/ketapang-/ ("The tree's fibrous fruits are highly buoyant, allowing their seeds to fall into the ocean and float on sea currents"); University of Florida IFAS, Center for Aquatic and Invasive Plants, "Terminalia catappa", https://plant-directory.ifas.ufl.edu/plant-directory/terminalia-catappa/ ("fruits may remain viable for a long time, even after floating in salt water").
+> Không rủ bé ăn quả bàng. Không nói lá đỏ rồi rụng (ví dụ một; đã là `explanation_correct` câu q1 và `fact` lô 1 #2 bài 3 "Its big leaves turn red, then fall."). Luật 7: ảnh lá bàng xanh, không có quả. Khác `fact` ô A tree is a plant bài 3 (cành bàng).
 image.brief: Dùng lại hình `explore_alive` ở bài `sinh-vat-song-o-dau/dang-song-da-chet-chua-tung-song`. Từ khoá tìm ảnh (EN): Terminalia catappa green leaves branch
 image.alt.en: Green leaves on a branch
 image.alt.vi: Lá xanh trên cành cây
@@ -143,7 +152,7 @@ examples.2.en: thick and shiny
 examples.2.vi: lá dày và bóng
 examples.3.en: wide like a hand fan
 examples.3.vi: to như cái quạt nan
-> Ví dụ một dạy trước câu q4 (lá bàng đỏ vẫn là lá bàng). `alt` gốc không có chữ "wide", "round" (ảnh là đáp án câu q1).
+> Ví dụ một dạy trước câu q4 (lá bàng đỏ vẫn là lá bàng; từ SK-070 lô 3 không còn được đọc, xem dòng `>` đầu mục Học). `alt` gốc không có chữ "wide", "round" (ảnh là đáp án câu q1).
 > [CẦN KIỂM] Lá bàng to, tròn bầu (rộng ở đầu lá), dày, bóng; lá chuyển đỏ trước khi rụng.
 
 #### group explore_coconut_leaf
@@ -152,6 +161,10 @@ label.vi: Lá xẻ nhỏ
 color: nau_dat
 sentence.en: A coconut leaf splits into many strips.
 sentence.vi: Lá dừa xẻ ra thành nhiều lá nhỏ.
+fact.en: Coconut palms grow leaves only at the top.
+fact.vi: Cây dừa chỉ mọc lá ở trên ngọn.
+> [CẦN KIỂM] Cây dừa có thân không phân cành, lá mọc thành chùm ở ngọn. Nguồn (đã mở 26/11): FAO EcoCrop, "Cocos nucifera", https://ecocrop.apps.fao.org/ecocrop/srv/en/cropView?id=744 ("It has no bark, branches, cambium or secondary growth." · "topped with a terminal crown of leaves."); National Tropical Botanical Garden, "Cocos nucifera", https://ntbg.org/database/plants/detail/cocos-nucifera ("It has a single trunk" · "The heart is located just below the crown of leaves").
+> Không trùng `fact` thẻ dừa ("Its leaves can be longer than a bed."): khác ý (chỗ mọc, không phải độ dài). Không gọi cây dừa là "tree". Luật 7: ảnh một tàu lá dừa trên nền trời, không thấy cả cây.
 image.brief: [ảnh] Một tàu lá dừa xanh, thấy rõ cuống dài và rất nhiều lá nhỏ dài, mảnh xếp hai bên, chụp ngang trên nền trời; không người, không quả dừa chiếm khung, không chữ. Ảnh ngang (khung vuông ô Học, thẻ ba lựa chọn 5:2 câu q1, thẻ từ 2:1, thẻ thưởng vuông). Hình gốc của cả chủ đề. Từ khoá tìm ảnh (EN): coconut palm frond; coconut leaf sky; Cocos nucifera leaves
 image.alt.en: A coconut leaf with many strips
 image.alt.vi: Tàu lá dừa xẻ nhiều lá nhỏ
@@ -170,6 +183,10 @@ label.vi: Lá li ti
 color: gi_dong
 sentence.en: Flame tree leaves are made of tiny leaves.
 sentence.vi: Lá phượng gồm rất nhiều lá nhỏ li ti.
+fact.en: Flame trees come from a faraway island.
+fact.vi: Cây phượng vốn đến từ một hòn đảo xa.
+> [CẦN KIỂM] Cây phượng (*Delonix regia*) gốc ở đảo Madagascar, nay trồng khắp vùng nhiệt đới. Nguồn (đã mở 26/11): National Parks Board Singapore, Flora & Fauna Web, "Delonix regia", https://www.nparks.gov.sg/florafaunaweb/flora/2/8/2838 ("Native Distribution Madagascar"); University of Florida IFAS, Gardening Solutions, "Royal poinciana", https://gardeningsolutions.ifas.ufl.edu/plants/trees-and-shrubs/trees/royal-poinciana/ ("Native to Madagascar, royal poinciana trees are known for their showy flowers.").
+> Câu chính tám từ nên `fact` bảy từ (chữ in mười lăm). Ví dụ thế giới (G5). Không tên riêng khó đọc ("Madagascar") trong chữ bé nghe. Không trùng `fact` lô 2 thẻ phượng ("Students call it the school flower."). Luật 7: ảnh lá phượng, không thấy đảo.
 image.brief: [ảnh] Lá phượng chụp gần: một cành lá kép như chiếc lông chim, thấy rõ rất nhiều lá nhỏ li ti xếp hai hàng; nền trời hay tán lá mờ; không hoa đỏ chiếm khung, không người, không chữ. Đúng loài *Delonix regia*. Ảnh vuông hoặc ngang (khung vuông ô Học, món Chơi, thẻ ba lựa chọn 5:2 câu q1, khung 4:3 câu q2, thẻ hai lựa chọn bài 7 câu w1). Hình gốc của cả chủ đề. Từ khoá tìm ảnh (EN): Delonix regia leaves; flame tree leaves close up; royal poinciana foliage
 image.alt.en: A leaf made of tiny leaves
 image.alt.vi: Chiếc lá gồm nhiều lá li ti

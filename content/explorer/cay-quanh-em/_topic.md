@@ -48,6 +48,7 @@ correction.en: Too much water makes plants weak, too.
 correction.vi: Tưới quá nhiều nước, cây cũng yếu.
 note: Key ở bảng "Phạm vi" SK-051. Nguồn: misconception Oak Y2 L5 plants-without-water (quá nhiều hay quá ít nước đều làm cây yếu). Dạy ở bài 2: ví dụ bắt buộc ô No water ("too much water is bad, too"), câu q6 gắn key ("The more water, the better for plants.", Sai, hình bình tưới). Không giải thích úng rễ. Câu correction đổi chữ "bad" của ticket thành "weak" để EN và VI cùng ý ("cây cũng yếu"). Không dùng hotter_is_better, dark_makes_plants_short (một bài một key; hai ý này thành ví dụ ô Warmth, ô No light). Nháp AI 18/11/2026.
 > [CẦN KIỂM] Tưới quá nhiều nước làm nhiều loại cây yếu đi (trừ cây sống dưới nước như sen, lúa nước); câu cho bé không nêu loài, không nói úng rễ.
+> SK-070 lô 3 (26/11, nháp AI): ví dụ bắt buộc ô No water không còn được đọc (ô có `fact`). PM chốt 26/11, Quyết định 33: `fact` ô No water mang **bằng chứng**, không mang câu sửa: "Pots have holes to let extra water out." · "Chậu cây có lỗ để nước thừa chảy ra." (Illinois Extension, RHS). Câu q6 vẫn phải suy.
 
 ### trees_not_plants
 id: a47dfe05-01f4-46f6-b96d-f12d7966b8b4
@@ -418,9 +419,10 @@ Key ảnh gốc là bắt buộc: bài phụ trách đặt đúng key, `alt` và
 ### An toàn và nhạy cảm
 
 - **Ăn, nếm:** không câu nào rủ bé nếm, ăn lá, hoa, quả, hạt lạ; rau quả ở bài 5 luôn là món người lớn nấu, người lớn đưa ("a grown-up cooks them" · "người lớn nấu chín cho em"). Câu "A lime tastes sweet." (bài 5 w2) chỉ là câu nói về vị đã học ở #6.
-- **Hạt:** bài 1 ô Seeds có ví dụ "keep seeds out of nose and ears" · "đừng nhét hạt vào mũi, vào tai". Không ảnh trẻ cầm hạt gần miệng.
-- **Đất:** bài 3 ô Roots có ví dụ "wash your hands after touching soil" · "sờ đất xong, em rửa tay nhé" (một lần trong chủ đề).
-- **Hái hoa:** bài 7 ý chính ba, ô Colours và câu q3 dạy ngắm hoa, không hái. Ô Colours nói "cành hoa giấy có gai nhọn".
+- **Hạt:** bài 1 ô Seeds có ví dụ "keep seeds out of nose and ears" · "đừng nhét hạt vào mũi, vào tai". Không ảnh trẻ cầm hạt gần miệng. *(SK-070 lô 3, 26/11: ô có `fact` nên ví dụ không còn được đọc; không chuyển vào `fact` vì SK-051 chỉ buộc "không rủ"; PM chốt bỏ 26/11, Quyết định 34.)*
+- **Đất:** bài 3 ô Roots có ví dụ "wash your hands after touching soil" · "sờ đất xong, em rửa tay nhé" (một lần trong chủ đề). *(SK-070 lô 3: chuyển vào `fact` ô Roots, nói kèm lý do: "Soil can have germs, so wash your hands.")*
+- **Hái hoa:** bài 7 ý chính ba, ô Colours và câu q3 dạy ngắm hoa, không hái. Ô Colours nói "cành hoa giấy có gai nhọn". *(SK-070 lô 3: lý do không hái ở `fact` ô Colours, "Picked flowers lose water and soon wilt."; lời dặn gai không còn được đọc, PM chốt bỏ 26/11, Quyết định 35; không câu nào rủ bé chạm hoa giấy.)*
+- **Ăn hoa (bài 5):** *(SK-070 lô 3)* ví dụ "người lớn nấu, em chỉ ăn món người lớn đưa" ô Flowers chuyển thành `fact` có lý do: "Not all flowers are safe to eat." (Quyết định 37: giữ).
 - **Cây độc, gai:** không nhắc cây độc cụ thể; trinh nữ (thân có gai nhỏ) và hoa giấy chỉ để nhìn.
 - **Không gửi ảnh ra ngoài:** không app nhận diện cây; việc gọi tên làm bằng chọn hình.
 - **Thời tiết:** trời rét chỉ ở ví dụ "che nilon cho cây non"; không cây chết rét, không thiên tai.

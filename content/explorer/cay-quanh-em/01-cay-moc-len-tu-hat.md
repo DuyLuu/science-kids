@@ -87,6 +87,7 @@ feedback_true.vi: Vỏ mít phủ đầy gai nhỏ.
 
 > Bốn ô: hạt (hạt đậu xanh), hạt nhiều hình nhiều cỡ (hạt mít), hạt nảy mầm (rễ xuống, mầm lên), cây to cũng từ hạt (cây xoài). Ô cuối sửa `trees_not_from_seeds`.
 > Ví dụ một ô Seeds đưa ý "cây quanh em" (cây to, cây hoa, rau quanh nhà); ví dụ ba là lời dặn an toàn về hạt (SK-051 mục An toàn).
+> SK-070 lô 3 (26/11, nháp AI): mỗi ô có thêm `fact`; ô có `fact` thì app không đọc `examples`. Ý câu q5 ("hạt nào ra cây nấy", ví dụ hai ô Seeds) nay dựa vào câu chính ô "Big trees, too" ("A big mango tree grows from a seed.") và gợi ý q5. Ý câu q2 (hạt đậu nhỏ, hạt mít to; ví dụ một, hai ô "Shapes and sizes") dựa vào câu chính ô đó và ảnh hai ô đầu (đậu xanh, hạt mít). Lời dặn "đừng nhét hạt vào mũi, vào tai" (ví dụ ba ô Seeds) **không chuyển vào `fact`**: SK-051 chỉ buộc "không câu nào rủ bé cho hạt vào miệng, mũi, tai", không buộc có lời dặn; luật Quyết định 29 (lời dặn an toàn trong `fact` chỉ khi `_topic.md` buộc). PM chốt bỏ 26/11, Quyết định 34. Bảng hệ quả ở SK-070 mục "Content-editor lô 3".
 
 ### explore
 id: 82334c66-65c2-42ef-a1fa-1f9566d7bb55
@@ -102,6 +103,10 @@ label.vi: Hạt
 color: nau_dat
 sentence.en: Many plants grow from seeds.
 sentence.vi: Nhiều cây mọc lên từ hạt.
+fact.en: Each seed has a tiny baby plant inside.
+fact.vi: Trong mỗi hạt có một cây con tí hon.
+> [CẦN KIỂM] Trong hạt có phôi (một cây con rất nhỏ, có rễ mầm, thân mầm, lá mầm). Nguồn (đã mở 26/11): Royal Botanic Gardens, Kew, "What is a seed?", https://www.kew.org/read-and-watch/what-is-a-seed ("The embryo is essentially a very small version of the young plant."); New York Botanical Garden, "What Is a Seed?", https://www.nybg.org/planttalk/what-is-a-seed/ ("The embryo is a tiny plant that has a root, a stem, and one or more leaves."). Hạt lan có phôi chưa phát triển, vẫn là phôi.
+> Luật 7: ảnh hạt đậu xanh khô nguyên vỏ, không thấy phôi. "Each seed" nói về hạt, không nói "mọi cây mọc từ hạt" (luật chủ đề số mười lăm). Không trùng câu ví dụ từ `seed` ("A seed can grow into a plant."). Không lời dặn an toàn (dòng `>` đầu mục Học).
 image.brief: [ảnh] Một nắm hạt đậu xanh khô đựng trong bát gốm nhỏ hoặc rải trên nền trơn, chụp gần từ trên xuống, thấy rõ từng hạt nhỏ, tròn, xanh; không tay người, không bao bì, không chữ. Ảnh vuông hoặc ngang có khoảng trống (khung vuông ô Học, món Chơi; thẻ ba lựa chọn 5:2; thẻ từ 2:1; câu q4 dùng hình vẽ `q4_seed`, không dùng ảnh này). Hình gốc của cả chủ đề. Từ khoá tìm ảnh (EN): mung bean seeds; Vigna radiata seeds; green gram bowl
 image.alt.en: Small green beans
 image.alt.vi: Đậu xanh nhỏ
@@ -112,7 +117,7 @@ examples.2.vi: hạt của cây nào mọc ra cây ấy
 examples.3.en: keep seeds out of noses and ears
 examples.3.vi: đừng nhét hạt vào mũi, vào tai
 > `alt` cố ý không có chữ "seed" · "hạt" (ảnh là đáp án câu q1 "Which one is a seed?"; Quy ước hình số sáu).
-> Ví dụ hai dạy trước câu q5 (hạt xoài mọc ra cây xoài). Ví dụ ba là lời dặn an toàn duy nhất về hạt trong chủ đề.
+> Ví dụ hai dạy trước câu q5 (hạt xoài mọc ra cây xoài). Ví dụ ba là lời dặn an toàn duy nhất về hạt trong chủ đề. Từ SK-070 lô 3 hai ví dụ này không còn được đọc (dòng `>` đầu mục Học).
 > [CẦN KIỂM] Một số hạt có độc (đậu sống, hạt táo); bài không nêu tên, chỉ dặn không nhét hạt vào mũi, tai.
 
 #### group explore_jackfruit_seeds
@@ -121,6 +126,10 @@ label.vi: Nhiều hình, nhiều cỡ
 color: vang_hoe
 sentence.en: Seeds have many shapes and sizes.
 sentence.vi: Hạt có nhiều hình, nhiều cỡ.
+fact.en: Some palm seeds are bigger than your head.
+fact.vi: Có loại hạt cọ còn to hơn cả đầu em.
+> [CẦN KIỂM] Hạt dừa biển (*Lodoicea maldivica*, coco de mer) là hạt to nhất thế giới thực vật, dài khoảng ba mươi tới năm mươi xăng-ti-mét, to hơn đầu một em bé năm tới bảy tuổi. Nguồn (đã mở 26/11): Guinness World Records, "Largest seed", https://www.guinnessworldrecords.com/world-records/66399-largest-seed ("The largest seeds of any plant belongs to the coco-de-mer, Lodoicea maldivica." · "each measuring up to 50 cm (19.6 in) long"); Science News Explores (Society for Science), "Picture this: World's biggest seed", https://www.snexplores.org/article/picture-world%E2%80%99s-biggest-seed ("Coco-de-mer palms (Lodoicea maldivica) produce these monster nuts, which are a type of seed."). Phụ: University of Coimbra, "Coco de mer", https://www.uc.pt/en/our-uc/knowledge-centre/coco-de-mer/ ("The coco de mer is the world's largest seed, weighing between 15 and 20 kg."). Ý "to hơn đầu em" suy từ chiều dài tới năm mươi xăng-ti-mét.
+> Luật 7: ảnh hạt mít, không có hạt cọ. So với vật bé quen (đầu em), không con số, không đơn vị. Không trùng câu ví dụ từ vựng; không trùng `fact` thẻ mít.
 image.brief: [ảnh] Một đống hạt mít to, nhẵn, màu nâu nhạt hoặc trắng ngà đặt trên đĩa hay nền trơn, chụp gần; không có múi mít, không dao, không tay người, không chữ. Ảnh ngang có khoảng trống (khung vuông ô Học và món Chơi; khung 4:3 câu q2). Từ khoá tìm ảnh (EN): jackfruit seeds; Artocarpus heterophyllus seeds
 image.alt.en: Big jackfruit seeds
 image.alt.vi: Những hạt mít to
@@ -130,7 +139,7 @@ examples.2.en: big, smooth jackfruit seeds
 examples.2.vi: hạt mít to, nhẵn
 examples.3.en: a big, flat mango seed
 examples.3.vi: hạt xoài to, dẹt
-> Ví dụ một và hai dạy trước câu q2 và gợi ý của nó. Hạt xoài chỉ nói, không ảnh.
+> Ví dụ một và hai dạy trước câu q2 và gợi ý của nó. Hạt xoài chỉ nói, không ảnh. Từ SK-070 lô 3 ví dụ không còn được đọc: câu q2 dựa vào câu chính ô này ("many shapes and sizes") và ảnh hai ô đầu (đậu xanh nhỏ, hạt mít to).
 > [CẦN KIỂM] Hạt mít to, vỏ nhẵn; hạt xoài to, dẹt (nói phần hạt có vỏ cứng bọc ngoài).
 
 #### group explore_sprout
@@ -139,6 +148,10 @@ label.vi: Rễ và mầm
 color: cham
 sentence.en: The root grows down. The shoot grows up.
 sentence.vi: Rễ mọc xuống, mầm vươn lên.
+fact.en: Seeds soak up water, then sprout.
+fact.vi: Những hạt giống hút nước, rồi mới nảy mầm.
+> [CẦN KIỂM] Hạt hút nước, trương lên, rồi mới nảy mầm (bước đầu của nảy mầm). Nguồn (đã mở 26/11): Royal Horticultural Society (RHS School Gardening), "Seed sowing glossary", https://www.rhs.org.uk/education-learning/school-gardening/resources/getting-started/seed-sowing-glossary ("It starts with the seed coat absorbing water, expanding and splitting"); University of Florida IFAS, Plant Propagation, "Seed germination: imbibition", https://propg.ifas.ufl.edu/04-seeds/03-germination/08-seedsgermination-imbibition.html ("for germination to begin the seed must become hydrated.").
+> Câu chính đã tám từ nên `fact` sáu từ (chữ in mười bốn). Không nói rễ hút nước (ranh giới SK-051), chỉ nói hạt hút nước. Gần ý câu ví dụ từ `soil` ("Seeds sprout in wet soil."), khác chữ, khác ý (hạt hút nước trước); app không đọc câu ví dụ từ vựng. Không chữ khoá câu q4 ("The root comes out before the leaves" là gợi ý, không vào `fact`).
 image.brief: [hình vẽ] Một hạt đậu xanh đang nảy mầm nằm ở mặt đất, nhìn ngang như mặt cắt: phía dưới là đất nâu, một rễ trắng dài có vài rễ con đâm xuống; phía trên là nền kem, một mầm xanh có hai lá non vươn lên; vẽ gần thực tế, không tay người, không chữ, không mũi tên, không nét viền. Khung vuông ô Học, thẻ `order_sequence`; khung 4:3 câu q3; thẻ từ 2:1. Cùng nét, cùng nền với `q4_seed`, `q4_seedling` (ba thẻ câu q4). Hình gốc của cả chủ đề (SK-051 quyết định 10, đã vẽ).
 image.alt.en: A bean seed with a root and shoot
 image.alt.vi: Hạt đậu có rễ và mầm
@@ -157,6 +170,10 @@ label.vi: Cả cây to
 color: gi_dong
 sentence.en: A big mango tree grows from a seed.
 sentence.vi: Cây xoài to cũng mọc lên từ một hạt.
+fact.en: Some mango trees grow taller than houses.
+fact.vi: Có cây xoài còn cao hơn cả ngôi nhà.
+> [CẦN KIỂM] Cây xoài trưởng thành có thể cao mười tới ba mươi mét, cao hơn nhà một, hai tầng. Nguồn (đã mở 26/11): University of Florida IFAS (EDIS), "Mango Growing in the Florida Home Landscape", https://ask.ifas.ufl.edu/publication/MG216 ("Left unpruned many mango varieties become medium to large (30 to 100 ft; 9.1 to 30.5 m) trees."); Purdue University NewCROP, J. Morton, "Mango", https://hort.purdue.edu/newcrop/morton/mango_ars.html ("The mango tree is erect, 30 to 100 ft (roughly 10-30 m) high"). "Cao hơn ngôi nhà" suy từ chín tới ba mươi mét.
+> Câu chính tám từ nên `fact` bảy từ (chữ in mười lăm). `fact` không nói mệnh đề sửa của câu q6 (`trees_not_from_seeds`; Quyết định 26): bằng chứng là câu chính ô này. Hợp ảnh cây xoài to. Cùng khuôn so sánh với ô "Shapes and sizes" (hai ô không liền nhau).
 image.brief: [ảnh] Cả một cây xoài to ngoài vườn hay ven đường, thấy gốc, thân, tán lá rộng, có thể thấy vài chùm quả; chụp từ xa vừa, trời sáng; không người nhìn rõ mặt, không nhà che mất cây, không biển, không chữ. Ảnh ngang (khung vuông ô Học, thẻ ba lựa chọn 5:2 câu q5, khung 4:3 câu q6). Hình gốc của cả chủ đề. Từ khoá tìm ảnh (EN): mango tree; Mangifera indica tree; mango tree orchard
 image.alt.en: A big mango tree
 image.alt.vi: Cây xoài to
@@ -354,7 +371,7 @@ explanation_wrong.en: This is true. Seeds can be tiny or big.
 explanation_wrong.vi: Câu này đúng. Hạt có thể bé xíu hay rất to.
 feedback_false.en: A jackfruit seed is bigger than a bean.
 feedback_false.vi: Hạt mít to hơn hạt đậu.
-> DOK 1: nhớ lại ý chính hai và ví dụ ô Shapes and sizes. Hình là hạt mít (vật được nói tới).
+> DOK 1: nhớ lại câu chính ô Shapes and sizes (cũng là ý chính hai) và ảnh hai ô đầu (từ SK-070 lô 3 ví dụ ô này không còn được đọc). Hình là hạt mít (vật được nói tới).
 
 ### q3
 id: 5af6e64c-8576-4361-bd4c-83d4a328569e
@@ -435,7 +452,7 @@ explanation_correct.en: Yes! It grows into a big mango tree.
 explanation_correct.vi: Đúng rồi! Hạt xoài mọc thành cây xoài to.
 explanation_wrong.en: The answer is the mango tree. It makes mangoes.
 explanation_wrong.vi: Đáp án là cây xoài. Cây xoài ra quả xoài.
-> DOK 2: áp ví dụ "each seed makes its own plant" (ô Seeds) vào hạt xoài. Hai lựa chọn sai cũng là cây mọc từ hạt (lúa, sen), nên bé phải nghĩ "hạt nào ra cây nấy", không chỉ "cái gì mọc từ hạt". Gợi ý là cách nghĩ, không gọi tên cây xoài.
+> DOK 2: áp ý "hạt nào ra cây nấy" vào hạt xoài. Từ SK-070 lô 3 ví dụ "each seed makes its own plant" (ô Seeds) không còn được đọc; bé dựa vào câu chính ô "Big trees, too" ("A big mango tree grows from a seed.") và gợi ý. Hai lựa chọn sai cũng là cây mọc từ hạt (lúa, sen), nên bé phải nghĩ "hạt nào ra cây nấy", không chỉ "cái gì mọc từ hạt". Gợi ý là cách nghĩ, không gọi tên cây xoài.
 > Lựa chọn đúng dùng `alt` riêng (không có chữ "mango" của câu hỏi).
 
 #### option q5_rice

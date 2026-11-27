@@ -102,6 +102,7 @@ feedback_true.vi: Đường và xoài chín mới có vị ngọt.
 
 > Bốn ô theo ba ý chính: rễ (cà rốt), thân và lá (rau muống), hoa (súp lơ), quả và hạt (cà chua). Mỗi ô một ảnh, các món khác ở ví dụ.
 > Ô Roots sửa `food_not_from_plants` (dạy trước câu q6). Ô Flowers có hai ví dụ an toàn: người lớn nấu, em chỉ ăn món người lớn đưa.
+> SK-070 lô 3 (26/11, nháp AI): mỗi ô có thêm `fact`; ô có `fact` thì app không đọc `examples`. Ý câu q2 ("mía là thân", ví dụ hai ô Stems and leaves) nay ở `fact` ô đó. Lời dặn an toàn ô Flowers (`_topic.md` mục An toàn: rau quả là món người lớn nấu, người lớn đưa) chuyển vào `fact` ô Flowers, nói bằng lý do (Quyết định 29; câu an toàn duy nhất của bài): bài dạy "ta ăn hoa" nên phải có câu nói nhiều hoa không ăn được. Câu q3 (hạt lạc là hạt) dựa vào loại trừ (cà rốt là rễ ở câu chính ô Roots; rau cải là lá nhìn thấy ở ảnh) và tên VI "hạt lạc". Câu q4 (củ cải trắng lớn dưới đất, DOK 2) thành suy luận thật: bé so dáng củ cải với cà rốt (câu chính ô Roots, gợi ý "Think of where carrots grow."). Câu q5 (xoài mọc từ hoa) dựa vào bài 4 (câu chính ô Bud, flower, fruit và câu q5 bài 4 về chính quả xoài). Câu w1 bài 6 (rau cải là lá) dựa vào loại trừ và ảnh. Bảng hệ quả ở SK-070 mục "Content-editor lô 3".
 
 ### explore
 id: 62ae93f6-1c7e-4419-b51a-f35b36f0c2ec
@@ -117,6 +118,10 @@ label.vi: Rễ
 color: vang_hoe
 sentence.en: A carrot is the root of a plant.
 sentence.vi: Cà rốt là rễ của cây.
+fact.en: Long ago, carrots were purple or yellow.
+fact.vi: Ngày xưa, cà rốt có màu tím hoặc vàng.
+> [CẦN KIỂM] Cà rốt trồng thời xưa (vùng Trung Á) có màu tím hoặc vàng; cà rốt màu cam có sau này. Nguồn (đã mở 26/11): USDA Agricultural Research Service, Vegetable Crops Research (Philipp Simon), "Carrot facts", https://www.ars.usda.gov/midwest-area/madison-wi/vegetable-crops-research/docs/simon-carrot-facts/ ("900 - 1000 AD: Purple and yellow carrots had been spread from Afghanistan to the eastern Mediterranean."); Mississippi State University Extension, "What are rainbow carrots?", https://extension.msstate.edu/blogs/extension-for-real-life/what-are-rainbow-carrots ("carrots originated in Asia around AD 900 and were actually yellow and purple in color!").
+> Câu chính tám từ nên `fact` bảy từ (chữ in mười lăm). Không nói mệnh đề sửa của câu q6 (`food_not_from_plants`, Quyết định 26): bằng chứng là câu chính. Khác câu ví dụ từ `carrot` ("A carrot is orange and crunchy."): bổ sung, không trùng. Luật 7: ảnh cà rốt cam.
 image.brief: [ảnh] Hai, ba củ cà rốt còn nguyên chùm lá xanh, đặt trên nền gỗ hay nền trơn, chụp ngang thấy cả củ và lá; không tem, không túi, không chữ, không người. Ảnh ngang (khung vuông ô Học, món Chơi, thẻ ba lựa chọn 5:2, thẻ từ 2:1). Hình gốc của cả chủ đề (bài 6 câu w1 dùng lại). Từ khoá tìm ảnh (EN): carrot with leaves; carrots with green tops; fresh carrots tops
 image.alt.en: Carrots with green leaves
 image.alt.vi: Cà rốt còn lá xanh
@@ -135,6 +140,10 @@ label.vi: Thân và lá
 color: gi_dong
 sentence.en: We eat some stems and leaves.
 sentence.vi: Mình ăn thân và lá của một số cây.
+fact.en: Sugarcane stems come from a giant grass.
+fact.vi: Thân mía là thân của một loài cỏ khổng lồ.
+> [CẦN KIỂM] Mía (*Saccharum officinarum*) thuộc họ Lúa (họ cỏ), cây cao, phần ta ăn là thân. Nguồn (đã mở 26/11): USDA Economic Research Service, "Sugar and Sweeteners: Background", https://www.ers.usda.gov/topics/crops/sugar-and-sweeteners/background ("Sugarcane, a tall perennial grass, is grown in tropical and semitropical climates."); University of Florida IFAS, Gardening Solutions, "Sugarcane", https://gardeningsolutions.ifas.ufl.edu/plants/edibles/vegetables/sugarcane/ ("This perennial grass from the genus Saccharum" · "Sugarcane is only grown from stalk cuttings"). "Giant" ≈ "tall" của nguồn.
+> Mang ý ví dụ hai ("sugarcane is a sweet stem"; câu q2 "Sugarcane is a stem.", DOK 1) kèm chi tiết bất ngờ (mía là cỏ khổng lồ). Không nói "ngọt", "đường" để khỏi lộ `fact` thẻ mía ("Sugar is made from sugarcane stems."). Luật 7: ảnh bó rau muống, không có mía (mía ở hình câu q2 và thẻ). Hai ô liền nhau không nói vật của ảnh ô kia (mía không phải ảnh ô nào).
 image.brief: [ảnh] Một bó rau muống tươi, thân xanh dài và lá nhọn, đặt trên nền tre hay nền trơn, chụp ngang; không dây buộc có chữ, không tem, không chữ, không người. Ảnh ngang (khung vuông ô Học, thẻ từ 2:1). Từ khoá tìm ảnh (EN): water spinach; Ipomoea aquatica bunch; morning glory vegetable
 image.alt.en: A bunch of water spinach
 image.alt.vi: Bó rau muống
@@ -144,7 +153,7 @@ examples.2.en: sugarcane is a sweet stem
 examples.2.vi: cây mía là thân cây ngọt
 examples.3.en: lettuce and mustard greens are leaves
 examples.3.vi: xà lách và rau cải là lá
-> Rau muống ở ô này vì mình ăn cả thân lẫn lá non (SK-051 "Câu hỏi còn mở": không gắn rau muống với một bộ phận). Ví dụ hai dạy trước câu q2; ví dụ ba dạy trước lựa chọn rau cải câu q3, q5.
+> Rau muống ở ô này vì mình ăn cả thân lẫn lá non (SK-051 "Câu hỏi còn mở": không gắn rau muống với một bộ phận). Ví dụ hai dạy trước câu q2; ví dụ ba dạy trước lựa chọn rau cải câu q3, q5 (từ SK-070 lô 3: q2 dựa vào `fact` ô này; rau cải là lá bé nhìn thấy ở ảnh lựa chọn).
 > [CẦN KIỂM] Rau muống: ta ăn thân và lá non; mía là thân; xà lách, rau cải là lá.
 
 #### group explore_eat_flowers
@@ -153,6 +162,10 @@ label.vi: Hoa
 color: cham
 sentence.en: Cauliflower is a bunch of flower buds.
 sentence.vi: Súp lơ là một chùm nụ hoa.
+fact.en: Not all flowers are safe to eat.
+fact.vi: Không phải hoa nào cũng ăn được.
+> [CẦN KIỂM] Không phải hoa nào cũng ăn được; có hoa độc. Nguồn (đã mở 26/11): Colorado State University Extension, "Edible Flowers", https://extension.colostate.edu/resource/edible-flowers/ ("Many flowers are edible, but not all." · "some flowers are poisonous and should not be eaten"); University of Minnesota Extension, "Edible flowers", https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/edible-flowers ("However, not all flowers are edible!"). Đổi 26/11 (chốt nguồn): "Many flowers" → "Not all flowers" (nguồn nói "not all", "some").
+> Lời dặn an toàn của chủ đề (`_topic.md` An toàn: rau quả là món người lớn nấu, người lớn đưa; trước ở ví dụ hai, ba), nói bằng lý do (Quyết định 22, 29). Câu an toàn duy nhất của bài. Không khuôn "look, but never touch". Khác `fact` lô 2 #6/6 "Some things look tasty but are not food." (khác bài, khác vật). Luật 7: ảnh súp lơ (hoa ta ăn được), câu nói hoa nói chung.
 image.brief: [ảnh] Một cây súp lơ trắng còn lá xanh bao quanh, đặt trên nền trơn, chụp gần từ trên chếch xuống thấy rõ chùm nụ trắng; không tem, không bọc ni lông, không chữ. Ảnh ngang (khung vuông ô Học, món Chơi, thẻ ba lựa chọn 5:2, thẻ từ 2:1). Từ khoá tìm ảnh (EN): cauliflower; whole cauliflower leaves
 image.alt.en: A white cauliflower
 image.alt.vi: Cây súp lơ trắng
@@ -171,6 +184,10 @@ label.vi: Quả và hạt
 color: nau_dat
 sentence.en: A tomato is a fruit with seeds inside.
 sentence.vi: Cà chua là quả, bên trong có hạt.
+fact.en: Tomatoes are green first, then turn red.
+fact.vi: Quả cà chua lúc đầu màu xanh, rồi chuyển đỏ.
+> [CẦN KIỂM] Quả cà chua non màu xanh, chín dần chuyển đỏ (giống phổ biến). Nguồn (đã mở 26/11): Purdue Extension, Indiana Yard and Garden, "Tomatoes not ripening", https://www.purdue.edu/hla/sites/yardandgarden/tomatoes-not-ripening/ ("During early stages, the fruit continues to grow in size and remains green" · "the green to fade to light green then to the appropriate pigments for that particular cultivar, be it red, pink, yellow or orange."); Penn State Extension, "Is this tomato ready to harvest?", https://extension.psu.edu/is-this-tomato-ready-to-harvest ("Green Mature Stage" · "between 10% and 30% of the tomato's skin is pink, pinkish or red."). Có giống chín vàng, cam; câu hợp giống đỏ trong ảnh.
+> Hợp ảnh (cây cà chua có chùm quả đỏ và quả xanh). Câu chính tám từ nên `fact` bảy từ (chữ in mười lăm). Không chữ "seeds" để không lặp khuôn câu chính. Không trùng câu ví dụ từ `fruit` ("Most fruits have seeds inside.").
 image.brief: [ảnh] Một cây cà chua trong vườn có chùm quả đỏ và quả xanh trên cành, lá xanh xung quanh, chụp gần; không tay, không cọc có chữ, không chữ. Ảnh ngang (khung vuông ô Học, thẻ từ 2:1). Từ khoá tìm ảnh (EN): tomato plant fruit; tomatoes on vine; tomato plant red green
 image.alt.en: Tomatoes on the plant
 image.alt.vi: Quả cà chua trên cây
@@ -180,7 +197,7 @@ examples.2.en: peanuts and beans are seeds
 examples.2.vi: hạt lạc, hạt đậu là hạt
 examples.3.en: lotus seeds in sweet soup
 examples.3.vi: hạt sen nấu chè
-> Cà chua là "quả" dù hay gọi là rau (SK-051). Nói "hạt lạc", không "củ lạc". Ví dụ một dạy trước câu q5 (xoài là quả); ví dụ hai dạy trước câu q3.
+> Cà chua là "quả" dù hay gọi là rau (SK-051). Nói "hạt lạc", không "củ lạc". Ví dụ một dạy trước câu q5 (xoài là quả); ví dụ hai dạy trước câu q3 (từ SK-070 lô 3 không còn được đọc: q5 dựa vào bài 4, q3 vào loại trừ; dòng `>` đầu mục Học).
 > [CẦN KIỂM] Cà chua, chuối, cam, xoài là quả; hạt lạc, hạt đậu, hạt sen là hạt (người Việt quen gọi "củ lạc"; quả lạc mọc dưới đất).
 
 ### new_words
@@ -373,7 +390,7 @@ explanation_wrong.en: This is true. We eat the sugarcane stem.
 explanation_wrong.vi: Câu này đúng. Mình ăn thân cây mía.
 feedback_false.en: This tall stalk is the stem.
 feedback_false.vi: Cây mía dài này chính là thân.
-> DOK 1: nhớ lại ví dụ hai ô Stems and leaves. Hình là bó mía (vật được nói tới).
+> DOK 1: nhớ lại `fact` ô Stems and leaves ("Sugarcane stems come from a giant grass."; từ SK-070 lô 3 ví dụ hai không còn được đọc). Hình là bó mía (vật được nói tới).
 > [CẦN KIỂM] Mía là thân cây.
 
 ### q3
@@ -392,7 +409,7 @@ explanation_correct.en: Yes! A peanut can grow into a plant.
 explanation_correct.vi: Đúng rồi! Hạt lạc có thể mọc thành cây.
 explanation_wrong.en: The answer is the peanuts. They are seeds.
 explanation_wrong.vi: Đáp án là hạt lạc. Lạc là hạt.
-> DOK 1: nhớ lại ví dụ hai ô Fruits and seeds. Gợi ý nối bài 1 (hạt nảy mầm), không tả đáp án.
+> DOK 1: từ SK-070 lô 3 ví dụ hai ô Fruits and seeds ("peanuts and beans are seeds") không còn được đọc. Bé chọn bằng loại trừ: cà rốt là rễ (câu chính ô Roots), rau cải là lá (ảnh lá to); tên VI "hạt lạc" có chữ "hạt"; ý chính ba (Tổng kết) nói "ta ăn hạt". Gợi ý nối bài 1 (hạt nảy mầm), không tả đáp án.
 
 #### option q3_mustard
 correct: false
@@ -438,7 +455,7 @@ explanation_correct.en: Yes! A white radish is a root.
 explanation_correct.vi: Đúng rồi! Củ cải trắng là rễ.
 explanation_wrong.en: The answer is the white radish. It is a root.
 explanation_wrong.vi: Đáp án là củ cải trắng. Củ cải là rễ.
-> DOK 2: áp ý "rễ ở dưới đất" (bài 3) và ô Roots (cà rốt) vào một món khác (củ cải trắng, chỉ nghe ở ví dụ một). Lựa chọn sai mọc trên mặt đất. Không có hạt lạc trong câu (quả lạc cũng ở dưới đất, sẽ nước đôi).
+> DOK 2: áp ý "rễ ở dưới đất" (bài 3) và ô Roots (cà rốt) vào một món khác (củ cải trắng; từ SK-070 lô 3 ví dụ một ô Roots không còn được đọc, nên bé so dáng củ cải còn lá với cà rốt ở ảnh ô Roots, theo gợi ý). Lựa chọn sai mọc trên mặt đất. Không có hạt lạc trong câu (quả lạc cũng ở dưới đất, sẽ nước đôi).
 
 #### option q4_banana
 correct: false
@@ -484,7 +501,7 @@ explanation_correct.en: Yes! Every fruit grows from a flower.
 explanation_correct.vi: Đúng rồi! Quả nào cũng mọc ra từ hoa.
 explanation_wrong.en: The answer is the mango. It is a fruit.
 explanation_wrong.vi: Đáp án là quả xoài. Xoài là quả.
-> DOK 2: nối hai bài: "hoa thành quả" (bài 4) và "xoài là quả" (ví dụ ô Fruits and seeds), áp vào một quả cụ thể. Không có súp lơ trong câu (súp lơ là hoa, sẽ nước đôi với "mọc ra từ hoa").
+> DOK 2: nối hai bài: "hoa thành quả" (bài 4) và "xoài là quả" (ví dụ ô Fruits and seeds; từ SK-070 lô 3 không còn được đọc: bé dựa vào câu q5 bài 4 "A mango grows from which part?", tên VI "quả xoài" và nhóm Quả ở kệ Chơi bài 4), áp vào một quả cụ thể. Không có súp lơ trong câu (súp lơ là hoa, sẽ nước đôi với "mọc ra từ hoa").
 > [CẦN KIỂM] Mọi quả đều phát triển từ hoa (câu `explanation_correct`).
 
 #### option q5_carrot

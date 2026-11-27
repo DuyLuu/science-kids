@@ -99,7 +99,8 @@ image.alt.vi: Con thỏ trắng trên cỏ
 ## Học
 
 > Bốn ô. Hai ô đầu là **hình vẽ giấy cắt** cùng một ngôi nhà, cùng khung cảnh, ban ngày và ban đêm (SK-061 khuyến nghị designer 2: ảnh chụp khó cùng khung qua nhiều giờ). Hai ô sau là ảnh chụp.
-> Chữ cần dạy trước khi hỏi: "the Sun is up" (q2), "we see the Moon and stars" (q5) ở ô Day, ô Night; "owls hunt in the dark", "fireflies glow" (q3, kệ, q6) ở ô Night animals; "we go to sleep" (q4) ở ô Bedtime.
+> SK-070 lô 4 (27/11, nháp AI): mỗi ô có thêm `fact`; ô có `fact` thì app không đọc `examples`. Câu q2 ("In the day, we see the Sun.") dựa vào hình ô Day (Mặt Trời tròn trên trời xanh) và câu chính. Câu q5 (DOK 2, "We can see the Sun at night.") dựa vào câu chính ô Night ("the sky is dark") và hình đêm (trăng, sao, không Mặt Trời); ví dụ "we see the Moon and stars" nay chỉ nghe ở `explanation_correct`. Câu q3, q6 dựa vào câu chính ô Night animals ("Owls and bats wake up at night.") và ảnh cú; ba ví dụ ô này là ba món của kệ Chơi, bé thấy bằng ảnh món và nhãn nhóm (mắt to, ngủ treo ngược, phát sáng). Câu q4 dựa vào câu chính ô Bedtime. Không `fact` nào nói câu sửa q6 (`everyone_sleeps_at_night`, Quyết định 26). Bảng hệ quả ở SK-070 mục "Content-editor lô 4".
+> Chữ cần dạy trước khi hỏi (trước SK-070): "the Sun is up" (q2), "we see the Moon and stars" (q5) ở ô Day, ô Night; "owls hunt in the dark", "fireflies glow" (q3, kệ, q6) ở ô Night animals; "we go to sleep" (q4) ở ô Bedtime.
 
 ### explore
 id: 635163fb-e2f9-4d39-aad8-07e17cae5410
@@ -115,6 +116,10 @@ label.vi: Ban ngày
 color: vang_hoe
 sentence.en: By day, the sky is bright and blue.
 sentence.vi: Ban ngày, bầu trời sáng và xanh.
+fact.en: Bees visit flowers in the daytime.
+fact.vi: Ong bay đi tìm hoa vào ban ngày.
+> [CẦN KIỂM] Ong mật và phần lớn loài ong đi kiếm mật, phấn hoa lúc trời sáng, tối thì về tổ. Nguồn (đã mở 27/11): WWF-UK, "Be more bee", https://www.wwf.org.uk/node/52041 ("Most bees are diurnal and will be back in the nest by sundown, the day's work complete."); *Frontiers in Ecology and Evolution* (2020; nhóm IISER Thiruvananthapuram, Lund University), https://www.frontiersin.org/articles/10.3389/fevo.2020.566964/full ("Bees are typically day-active"). Có loài ong kiếm ăn cả đêm trăng sáng (hiếm, ví dụ ong khổng lồ *Apis dorsata*); câu dạng chung vẫn đúng. U.S. Forest Service 403. Khớp, không đổi câu.
+> Luật 7: hình ô (giấy cắt ngôi nhà ban ngày, gà mái trong sân) không có ong (ô ngoài ảnh duy nhất của bài, Quyết định 40). Câu cho bé một con vật bận rộn ban ngày, đối lại ô Night animals; không nói "con vật nào cũng ngủ đêm" hay câu sửa q6 (`everyone_sleeps_at_night`, Quyết định 26). Không chép ví dụ ("the Sun is up in the sky", "we go to school", "we play outside"); không nói thấy Mặt Trời (câu q5, DOK 2). Câu chính tám từ, `fact` sáu từ (chữ in mười bốn). Từ ngoài: "bees", "daytime" (daytime có ở chủ đề; bees ở Starters? ước lượng).
 image.brief: [hình vẽ] Giấy cắt style E, không nét viền, màu từ design tokens: một ngôi nhà nhỏ mái ngói đỏ, hiên trước có chum nước, bên cạnh cây cau và bụi chuối, sân đất, phía sau là cánh đồng lúa xanh và rặng tre; bầu trời xanh sáng, Mặt Trời là một hình tròn giấy vàng ở góc trên (không mặt người, không tia nhọn chói), hai đám mây trắng; một con gà mái trong sân; cửa sổ không bật đèn. Không người, không chữ, không bóng đổ dưới vật. Cùng bố cục, cùng góc nhìn, cùng cỡ với `explore_night` (chỉ đổi trời, ánh sáng, chi tiết ngày và đêm). Khung vuông ở Học; khung 17:10 thẻ hai lựa chọn câu q1 và câu w1 bài 3; khung 4:3 câu q2; thẻ từ 2:1.
 image.alt.en: A house under a blue, sunny sky
 image.alt.vi: Ngôi nhà dưới trời xanh đầy nắng
@@ -133,6 +138,10 @@ label.vi: Ban đêm
 color: cham
 sentence.en: At night, the sky is dark.
 sentence.vi: Ban đêm, bầu trời tối.
+fact.en: In the dark, colours look grey to us.
+fact.vi: Lúc trời tối, mọi màu trông như xám cả.
+> [CẦN KIỂM] Trong ánh sáng rất yếu, mắt người chủ yếu dùng tế bào que (không phân biệt màu), nên mọi thứ trông xám. Nguồn (đã mở 27/11): Arizona State University, Ask A Biologist, "Rods and cones", https://askabiologist.asu.edu/rods-and-cones ("Rods don't help with color vision, which is why at night, we see everything in a gray scale."); American Academy of Ophthalmology, "Night vision", https://www.aao.org/eye-health/symptoms/night-vision (mở bằng trình duyệt: "Night vision is mostly or completely in black and white. Color vision is poor in very low light conditions."). National Eye Institute "How the Eyes Work" và Science Learning Hub "Colour vision" không nói ý này. Khớp, không đổi câu. Câu không nói "tế bào que" (khái niệm mới).
+> VI tránh chữ "bóng" ("bóng tối" là chữ cấm của chủ đề, `_topic.md` Ranh giới). Hình ô (giấy cắt ban đêm) có màu đậm, cửa sổ vàng: câu nói điều mắt em thấy ngoài đời lúc tối, không tả hình (luật 7). Không chép ví dụ ("we see the Moon and stars", "we turn on the lights", "we go to sleep"); không chữ "Sun", "sleep" của câu q4, q5 (DOK 2). Câu chính sáu từ, `fact` tám từ (chữ in mười bốn). Từ ngoài: "grey" (?).
 image.brief: [hình vẽ] Giấy cắt style E, đúng bố cục `explore_day` (cùng ngôi nhà, cây cau, bụi chuối, cánh đồng, rặng tre) nhưng ban đêm: trời xanh than đậm, một vầng trăng lưỡi liềm vàng nhạt, vài ngôi sao là chấm sáng nhỏ hoặc hình sao bốn cánh nhỏ (không sao năm cánh kiểu đèn ông sao, không nối nét); cửa sổ sáng đèn vàng ấm; con gà không còn ở sân; một con cú nhỏ đậu trên cành tre. Không người, không chữ, không bóng đổ. Khung như `explore_day`.
 image.alt.en: The same house under a dark sky
 image.alt.vi: Ngôi nhà ấy dưới trời tối
@@ -150,6 +159,10 @@ label.vi: Con vật thức đêm
 color: nau_dat
 sentence.en: Owls and bats wake up at night.
 sentence.vi: Cú và dơi thức dậy vào ban đêm.
+fact.en: An owl flies with almost no sound.
+fact.vi: Cú bay gần như không phát ra tiếng động.
+> [CẦN KIỂM] Lông cánh cú có mép tơ mềm nên cú bay gần như không có tiếng. Nguồn (đã mở 27/11): National Audubon Society, "The silent flight of owls, explained", https://www.audubon.org/magazine/silent-flight-of-owls-explained ("Even large owls, like Barred and Barn Owls, manage to fly nearly silently through the trees."); Barn Owl Trust, "Barn owl adaptations", https://barnowltrust.org.uk/barn-owl-facts/barn-owl-adaptations ("The owls' feathers are very soft – another adaptation for quiet flight;" · "Silent flight enables the birds to hear the tiny sounds…"). Không phải loài cú nào cũng bay êm như nhau; "an owl" vẫn ổn. All About Birds 403, không cần. Khớp, không đổi câu. Câu không nói vì sao (mép lông), không nói săn mồi (luật 5; `_topic.md`: cú chỉ là con vật thức đêm).
+> Khớp ảnh (cú sừng đậu trên cành). Không trùng `fact` lô 2 về cú ("An owl turns its head to look back.", "An owl sees well in the dark.") và `fact` thẻ `night_sky_card` ("Night is when owls and bats get busy."). Không nói "ngủ ngày, thức đêm" (câu sửa q6, Quyết định 26; câu chính đã nói cú, dơi thức đêm). Không chép ví dụ (ba món kệ Chơi: cú bắt chuột, dơi bay lúc chập tối, đom đóm lập loè). Câu chính bảy từ, `fact` bảy từ (chữ in mười bốn). Từ ngoài: "sound" (?).
 image.brief: [ảnh] Một con cú sừng đậu trên cành lúc trời chiều, mở to đôi mắt vàng nhìn thẳng, thấy cả con; nền trời chiều hay lá mờ; không con mồi, không người, không chữ. Ảnh ngang có khoảng trống (khung vuông ở Học và kệ Chơi, khung 4:3 câu q6, thẻ hai lựa chọn 17:10 câu w2, thẻ ba lựa chọn 5:2 câu q3 và bài 6 q5, thẻ từ 2:1; bài 6 w2). Từ khoá tìm ảnh (EN): great horned owl perched; owl big yellow eyes branch
 > Lượt 4 (designer lượt 3, 20/11): hình gốc mới của chủ đề, thay ảnh `explore_hunt` của *Chuỗi thức ăn* (mắt cú không to nổi bật). Ảnh đang dùng: "Great horned owl along lower Columbia River" (USFWS, PD). Mọi chỗ cú của bài 2 và bài 6 trỏ về đây. `alt` giữ.
 image.alt.en: An owl on a branch
@@ -169,6 +182,10 @@ label.vi: Giờ đi ngủ
 color: gi_dong
 sentence.en: At night, we sleep in bed.
 sentence.vi: Ban đêm, mình ngủ trên giường.
+fact.en: Children need more sleep than grown-ups.
+fact.vi: Trẻ em cần ngủ nhiều hơn người lớn.
+> [CẦN KIỂM] Trẻ năm tới mười hai tuổi cần ngủ khoảng chín tới mười hai giờ mỗi đêm, nhiều hơn người lớn (khoảng bảy giờ). Nguồn (đã mở 27/11): National Heart, Lung, and Blood Institute (NIH), "How Much Sleep Is Enough?", https://www.nhlbi.nih.gov/health/sleep/how-much-sleep ("Experts recommend that adults sleep between 7 and 9 hours a night." · "Children 6 to 12 years old should sleep 9 to 12 hours per day."); CDC, "About sleep", https://www.cdc.gov/sleep/about/index.html (bảng giờ ngủ: tuổi đi học sáu tới mười hai "9–12 hours"; người lớn mười tám tới sáu mươi "7 or more hours"). Link NHS đề xuất chuyển sang một trang thương mại, không dùng. Khớp, không đổi câu. Câu không nêu số giờ.
+> Khớp ảnh (giường buông màn). Câu chính đã nói "ngủ ban đêm" (đáp án câu q4, DOK 2); `fact` thêm chi tiết khác, không nói giờ nào ngủ. Không chép ví dụ một ("sleep helps us grow"). Không giả định gia đình. Câu chính sáu từ, `fact` sáu từ (chữ in mười hai). Từ ngoài: không.
 image.brief: [ảnh] Một chiếc giường gọn gàng có màn (mùng) buông, gối và chăn, phòng sáng đèn ngủ vàng dịu; không người, không chữ, không hình in trên chăn gối. Ưu tiên phòng ngủ kiểu Việt Nam. Ảnh ngang có khoảng trống (khung vuông ở Học, thẻ ba lựa chọn 5:2 câu q4). Từ khoá tìm ảnh (EN): bed mosquito net; bedroom night lamp bed; canopy mosquito net bed
 image.alt.en: A bed with a mosquito net
 image.alt.vi: Chiếc giường buông màn
@@ -267,7 +284,7 @@ image.alt.vi: Những đốm sáng nhỏ trên bãi cỏ
 label.en: Rooster
 label.vi: Gà trống
 group: tray_day
-image.brief: Dùng lại hình `tray_rooster` ở bài `co-the-cua-em/nam-giac-quan-cua-em`. Từ khoá tìm ảnh (EN): rooster crowing farm yard
+image.brief: Dùng lại hình `w1` ở bài `discoverer/nao-bo-va-giac-quan/nao-dieu-khien-co-the`. Từ khoá tìm ảnh (EN): rooster crowing farm yard
 image.alt.en: A rooster crowing
 image.alt.vi: Con gà trống đang gáy
 
@@ -376,7 +393,7 @@ feedback.en: A rooster crows to start the day.
 feedback.vi: Gà trống gáy báo trời sáng.
 label.en: rooster
 label.vi: gà trống
-image.brief: Dùng lại hình `tray_rooster` ở bài `co-the-cua-em/nam-giac-quan-cua-em`. Từ khoá tìm ảnh (EN): rooster crowing farm yard
+image.brief: Dùng lại hình `w1` ở bài `discoverer/nao-bo-va-giac-quan/nao-dieu-khien-co-the`. Từ khoá tìm ảnh (EN): rooster crowing farm yard
 image.alt.en: A rooster crowing
 image.alt.vi: Con gà trống đang gáy
 

@@ -100,6 +100,7 @@ feedback_true.vi: Lá cụp lại rất nhanh, một lúc sau mới xoè.
 ## Học
 
 > Bốn ô: bốn bộ phận (cây còn nguyên rễ), thân, nhìn kỹ (hoa mười giờ), nụ, hoa, quả (cây ớt). Ô Four parts nhắc quả và hạt để nối bài 5.
+> SK-070 lô 3 (26/11, nháp AI): mỗi ô có thêm `fact`; ô có `fact` thì app không đọc `examples`. Ý câu q3 ("nụ là hoa còn khép", ví dụ một ô Bud, flower, fruit) dựa vào câu chính ô đó (nụ đứng trước hoa) và cách loại trừ (hoa mười giờ đã nở, xoài là quả). Ý câu q5 ("hoa thành quả", ví dụ hai) dựa vào câu chính ô đó và `fact` ô đó (quả ớt bắt đầu từ bông hoa trắng); câu q5 vẫn là áp sang cây xoài. Câu w1 bài 5 ("What comes after the flower?") dựa vào câu chính ô đó. Câu w1 *Lớn lên* bài 5 ("A bud opens into a flower.") dựa vào câu chính ô đó (nụ rồi hoa) và ảnh nụ bí. Bảng hệ quả ở SK-070 mục "Content-editor lô 3".
 
 ### explore
 id: 0eab084a-6b57-4904-b132-34d771129920
@@ -115,6 +116,10 @@ label.vi: Bốn bộ phận
 color: gi_dong
 sentence.en: Flowering plants have roots, stems, leaves and flowers.
 sentence.vi: Cây có hoa có rễ, thân, lá và hoa.
+fact.en: Rice plants have tiny flowers, too.
+fact.vi: Cây lúa cũng có những bông hoa nhỏ xíu.
+> [CẦN KIỂM] Cây lúa là cây có hoa; hoa lúa nhỏ, nở trên bông lúa. Nguồn (đã mở 26/11): LSU AgCenter, bài về hoa lúa, https://www.lsuagcenter.com/articles/page1734550800235 ("Rice plants have perfect flowers on the panicle" · "Rice flowers, or florets, typically open for pollination during the early morning hours"); University of California, Davis, Plant Biology (Rost lab), "Rice flower", https://labs.plb.ucdavis.edu/rost/Rice/reproduction/flower/flower.html ("The rice "flower" is called a SPIKELET."). Chữ "tiny" là cách nói (hoa lúa là hoa con trong bông lúa); hai trang không có chữ này.
+> Câu chính tám từ nên `fact` sáu từ (chữ in mười bốn). Đúng với `_topic.md` (cỏ, lúa, xoài có hoa nhỏ, khó thấy; không dùng làm ví dụ "không có hoa"). Không đẩy bé về phía misconception bài 7 (`all_plants_have_flowers`): câu nói một loài cụ thể có hoa, không nói "cây nào cũng có hoa". Luật 7: hình vẽ cây hoa hồng cánh sen, không phải lúa.
 image.brief: [hình vẽ] Một cây hoa nhỏ đã nhổ lên, đứng thẳng giữa nền kem, thấy đủ từ dưới lên: chùm rễ nâu nhạt toả xuống, còn vài hạt đất nâu ở gốc; một thân xanh thẳng tách hai cành; năm, sáu cặp lá xanh hình bầu dục; ba bông hoa năm cánh màu hồng cánh sen, nhuỵ vàng ở trên cùng; bóng mờ dưới chân; vẽ gần thực tế, không tay người, không chữ, không nét viền. Khung vuông ô Học, khung 4:3 câu q6, thẻ từ 2:1 (bản cắt riêng). Hình gốc của cả chủ đề (đã vẽ, mục `own` `flowering-plant-roots.jpg`, SK-051).
 image.alt.en: A flowering plant with its roots
 image.alt.vi: Cây có hoa còn nguyên rễ
@@ -134,6 +139,10 @@ label.vi: Thân
 color: vang_hoe
 sentence.en: A stem holds up leaves and flowers.
 sentence.vi: Thân đỡ lá và hoa.
+fact.en: Tree trunks are stems made of wood.
+fact.vi: Thân cây to là một loại thân làm bằng gỗ.
+> [CẦN KIỂM] Thân cây to là thân chính, hoá gỗ. Nguồn (đã mở 26/11): NC State Extension, "Extension Gardener Handbook, 3. Botany", https://content.ces.ncsu.edu/extension-gardener-handbook/3-botany ("A trunk is the main stem of a woody plant."); Science Learning Hub (University of Waikato), "What is a tree?", https://www.sciencelearn.org.nz/resources/2636-what-is-a-tree ("Trees typically have a permanently woody stem or trunk."). Đổi 26/11 (chốt nguồn): bản đầu "Every tree trunk was once a soft stem." chỉ đỡ một phần (không trang nào nói rõ ý "từng mềm"). Không dùng câu thay agent đề xuất "A tree trunk is a big, hard stem." vì gần nguyên văn ví dụ hai ("a tree trunk is a big stem"; bài học lô 2 mục 6).
+> Mang ý ví dụ hai (thân cây to là một loại thân, nối bài 3) kèm chi tiết mới (làm bằng gỗ). Chung ba chữ với ví dụ hai (tree, trunk, stem), đúng nửa, không quá nửa. Câu chính bảy từ, `fact` bảy từ (chữ in mười bốn). Khác câu ví dụ từ `stem` ("The stem is green and thin."). Quyết định 30: "wood" có thể ngoài Starters/Movers (một từ). Không câu hỏi nào cần ví dụ hai, ba của ô này.
 image.brief: [ảnh] Một cây hoa (cúc ngũ sắc hay cúc vạn thọ) mọc thẳng trong vườn, thấy rõ thân xanh dài, lá mọc hai bên thân và một bông hoa ở ngọn; chụp ngang tầm, nền mờ; không tay, không chữ. Ảnh vuông hoặc ngang (khung vuông ô Học, khung 4:3 câu q2, thẻ từ 2:1). Từ khoá tìm ảnh (EN): zinnia plant stem; flower stem leaves; marigold plant stem
 image.alt.en: A green stem with a flower
 image.alt.vi: Thân xanh mang bông hoa
@@ -152,6 +161,10 @@ label.vi: Nhìn kỹ
 color: cham
 sentence.en: Look closely to see each part.
 sentence.vi: Nhìn kỹ để thấy từng bộ phận.
+fact.en: Ten o'clock flowers keep water in thick leaves.
+fact.vi: Hoa mười giờ trữ nước trong những chiếc lá mọng.
+> [CẦN KIỂM] Hoa mười giờ (*Portulaca grandiflora*) có lá mọng nước, chịu hạn. Nguồn (đã mở 26/11): University of Wisconsin–Madison Extension, "Moss rose, Portulaca grandiflora", https://hort.extension.wisc.edu/articles/moss-rose-portulaca-grandiflora/ ("Moss rose is a semi-succulent plant that stores water in its fleshy leaves and stems."); NC State Extension, Plant Toolbox, "Portulaca grandiflora", https://plants.ces.ncsu.edu/plants/portulaca-grandiflora/ ("The plant has succulent leaves that are fleshy and narrow"). Lá mảnh, mọng; "thick" chấp nhận được.
+> Hợp ảnh (`alt` "Bright flowers with thick leaves"; designer ghi lá mọng hình kim) và ý chính hai (nhìn kỹ thì thấy lá mọng). Gọi tên hoa vì câu chính ô này không nhắc hoa nào (bài học lô 2 mục 5). Không trùng `fact` thẻ hoa mười giờ ("It opens wide when the Sun is bright.") và `explanation_correct` câu q1. Gần khuôn `fact` cây xương rồng lô 1 (#2 bài 5, "A cactus keeps water inside, like a bottle."): khác cây, khác chủ đề; câu thứ hai cùng ý trong cả bộ, không thêm câu thứ ba.
 image.brief: [ảnh] Cây hoa mười giờ đang nở, chụp gần: thấy cánh hoa màu tươi (ảnh đã chọn: hoa kép màu hồng), lá nhỏ mọng, thân đỏ nhạt bò trên mặt chậu; không tay, không chậu có chữ, không chữ. Đúng loài *Portulaca grandiflora*. Ảnh vuông hoặc ngang (khung vuông ô Học, món Chơi, thẻ ba lựa chọn 5:2, thẻ từ 2:1, thẻ thưởng). Hình gốc của cả chủ đề. Từ khoá tìm ảnh (EN): Portulaca grandiflora; moss rose flowers; portulaca flowers pot
 image.alt.en: Bright flowers with thick leaves
 image.alt.vi: Hoa tươi màu có lá mọng
@@ -161,7 +174,7 @@ examples.2.en: a hand lens makes things big
 examples.2.vi: kính lúp làm mọi thứ to ra
 examples.3.en: ten o'clock flowers open in the sun
 examples.3.vi: hoa mười giờ nở khi có nắng
-> Ví dụ ba dạy trước `explanation_correct` câu q1 và thẻ thưởng. Kính lúp chỉ là ví dụ, không hỏi.
+> Ví dụ ba dạy trước `explanation_correct` câu q1 và thẻ thưởng (từ SK-070 lô 3 không còn được đọc; câu q1 không cần, thẻ thưởng tự nói ý này). Kính lúp chỉ là ví dụ, không hỏi.
 > [CẦN KIỂM] Hoa mười giờ nở khi nắng lên; tên EN "ten o'clock flower" (tên phổ biến "moss rose" dễ lẫn rêu "moss" của bài 7, nên không dùng trong chữ bé nghe).
 
 #### group explore_changes
@@ -170,6 +183,10 @@ label.vi: Nụ, hoa, quả
 color: nau_dat
 sentence.en: A plant changes: bud, flower, then fruit.
 sentence.vi: Cây đổi dần: nụ, rồi hoa, rồi quả.
+fact.en: Most chillies start as small white flowers.
+fact.vi: Phần lớn quả ớt bắt đầu từ những bông hoa trắng nhỏ.
+> [CẦN KIỂM] Hoa ớt (*Capsicum annuum*) phần lớn màu trắng, nhỏ; quả ớt phát triển từ hoa. Nguồn (đã mở 26/11): National Parks Board Singapore, Flora & Fauna Web, "Capsicum annuum", https://www.nparks.gov.sg/florafaunaweb/flora/6/6/6629 ("White, 1 cm-wide flowers have purple anthers"); NC State Extension, Plant Toolbox, "Capsicum annuum", https://plants.ces.ncsu.edu/plants/capsicum-annuum/ ("Flowers are usually small white to purple in clusters during the summer.").
+> Mang ý ví dụ hai ("a flower turns into a fruit"; câu q5 DOK 2 cần ý hoa thành quả) bằng chi tiết nhìn thấy (hoa trắng nhỏ, đúng ảnh: designer ghi cây ớt có quả xanh và hoa trắng nhỏ). Không chép chữ câu q5 ("grows from which part"); câu q5 vẫn phải áp sang cây xoài. Không nói mệnh đề sửa của câu q6 (`plant_same_all_year`, "A plant has buds, then flowers, then fruit"; Quyết định 26): bằng chứng là câu chính. "Most" vì có giống ớt hoa tím.
 image.brief: [ảnh] Một cây ớt trong vườn hay trong chậu, cùng lúc có nụ, hoa trắng nhỏ và quả ớt xanh, đỏ trên cành, chụp gần; không tay, không chữ. Ảnh vuông hoặc ngang (khung vuông ô Học). Từ khoá tìm ảnh (EN): chili plant flower fruit; chilli pepper plant flowers and fruit; Capsicum plant flowering fruiting
 image.alt.en: A chilli plant with flowers and fruit
 image.alt.vi: Cây ớt có hoa và quả
@@ -384,7 +401,7 @@ explanation_correct.en: Yes! Soon it will open into a flower.
 explanation_correct.vi: Đúng rồi! Nụ sắp nở thành hoa.
 explanation_wrong.en: The answer is the closed bud. It opens later.
 explanation_wrong.vi: Đáp án là nụ hoa còn khép. Nụ sẽ nở sau.
-> DOK 1: nhớ lại ví dụ một ô Bud, flower, fruit. Ba lựa chọn khác nhau rõ: búp vàng còn khép, hoa đã nở nhiều màu, quả xoài xanh. Không dùng hoa bí đã nở làm lựa chọn sai (để câu q4 xếp ba ảnh bí là tình huống mới).
+> DOK 1: nhớ lại câu chính ô Bud, flower, fruit (nụ đứng trước hoa) và loại trừ (hoa đã nở, quả xoài); từ SK-070 lô 3 ví dụ một ("a bud opens into a flower") không còn được đọc. Ba lựa chọn khác nhau rõ: búp vàng còn khép, hoa đã nở nhiều màu, quả xoài xanh. Không dùng hoa bí đã nở làm lựa chọn sai (để câu q4 xếp ba ảnh bí là tình huống mới).
 
 #### option q3_flower
 correct: false

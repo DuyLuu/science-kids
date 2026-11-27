@@ -83,7 +83,7 @@ recall_from.kind: lesson
 recall_from.lesson: thoi-tiet-va-cac-mua/mua-mua-va-mua-kho
 prompt.en: Rain makes the rice fields dry.
 prompt.vi: Mưa làm ruộng lúa khô cạn.
-image.brief: Dùng lại hình `q2_rice` ở bài `khung-long/trai-dat-rat-lau-ve-truoc`. Từ khoá tìm ảnh (EN): green rice paddy field Vietnam wide view
+image.brief: Dùng lại hình `q2_rice` ở bài `discoverer/khung-long/trai-dat-rat-lau-ve-truoc`. Từ khoá tìm ảnh (EN): green rice paddy field Vietnam wide view
 image.alt.en: A green rice field
 image.alt.vi: Ruộng lúa xanh
 answer: false
@@ -100,7 +100,8 @@ feedback_true.vi: Lúa ở đây xanh tốt, đẫm nước.
 ## Học
 
 > Bốn ô, từ hình dáng đồng bằng (ảnh nhìn từ trên cao) tới những gì có trên đồng bằng.
-> Chữ cần dạy trước khi hỏi: "easy to walk across" (q4) ở ô Plain; "big rivers" (q2) ở ô Near rivers; "rice needs flat, wet fields" (q3) ở ô Rice fields; "villages", "towns" (q6) ở ô Villages and towns.
+> SK-070 lô 4 (27/11, nháp AI): mỗi ô có thêm `fact`; ô có `fact` thì app không đọc `examples`. Quyết định 44: bốn `fact` nói về đồng bằng nói chung, không nhắc lúa, ruộng, Việt Nam (SK-075 sẽ đổi tên bài và ý chính ba). Câu q4 (DOK 2, "Which land is easier to walk across?") trước dựa vào ví dụ ba ô Plain ("easy to walk across"); nay bé suy từ câu chính ô Plain ("wide, flat land") và ảnh đồi dốc của lựa chọn kia, đúng DOK 2; gợi ý q4 (đi lên dốc và đi trên đất bằng) đỡ thêm. Câu q2, q3, q6 đúng chữ câu chính các ô Near rivers, Rice fields, Villages and towns. Không `fact` nào nói câu sửa q6 (`plain_is_one_field`, Quyết định 26). Bảng hệ quả ở SK-070 mục "Content-editor lô 4".
+> Chữ cần dạy trước khi hỏi (trước SK-070): "easy to walk across" (q4) ở ô Plain; "big rivers" (q2) ở ô Near rivers; "rice needs flat, wet fields" (q3) ở ô Rice fields; "villages", "towns" (q6) ở ô Villages and towns.
 
 ### explore
 id: b28a189d-2632-492b-91d4-5ba61b25fcb4
@@ -116,6 +117,10 @@ label.vi: Đồng bằng
 color: vang_hoe
 sentence.en: A plain is wide, flat land.
 sentence.vi: Đồng bằng là vùng đất rộng và bằng phẳng.
+fact.en: Some zebras are called plains zebras.
+fact.vi: Có loài ngựa vằn tên là ngựa vằn đồng bằng.
+> [CẦN KIỂM] Ngựa vằn đồng bằng (*Equus quagga*, plains zebra) là loài ngựa vằn phổ biến nhất, sống ở đồng cỏ, xavan châu Phi. Nguồn (đã mở 27/11): San Diego Zoo Wildlife Alliance, "Zebra", https://animals.sandiegozoo.org/animals/zebra ("Plains zebras are the most abundant and the smallest of the three zebra species."); National Geographic, "Plains zebra", https://www.nationalgeographic.com/animals/mammals/p/plains-zebra ("Plains zebras are the most common species."). Animal Diversity Web chỉ ghi tên "Burchell's zebra", không dùng. Khớp, không đổi câu.
+> Luật 7: ảnh ô là đồng bằng trồng cây nhìn từ flycam, không có ngựa vằn (một ô duy nhất của bài nói con vật ngoài ảnh, Quyết định 40). Quyết định 44: nói đồng bằng nói chung, không lúa, ruộng, Việt Nam. Không chữ "walk", "easy", "steep", "field" của câu q4, q5, q6 (DOK 2). Không chép ví dụ. Câu chính sáu từ, `fact` sáu từ (chữ in mười hai). Từ ngoài: "zebras" (?).
 image.brief: [ảnh] Đồng bằng chụp từ flycam hay máy bay, nhìn chếch xuống: rất nhiều thửa ruộng xanh phẳng chia ô, vài con kênh hay một dòng sông nhỏ, vài cụm làng có mái nhà và cây xanh nằm giữa ruộng, đất phẳng trải tới chân trời; không núi gần, không đồi; không ruộng bậc thang; không ảnh vệ tinh, không thấy bờ biển; không người nhìn rõ, không chữ, không biển quảng cáo. Ưu tiên đồng bằng sông Cửu Long hay đồng bằng sông Hồng (`alt` không nêu tên nơi). Ảnh ngang có khoảng trống (khung vuông Học, kệ Chơi; thẻ ba lựa chọn 5:2 q1; thẻ hai lựa chọn 17:10 q4; khung 4:3 q5, q6; thẻ `order_sequence` vuông bài 6). Từ khoá tìm ảnh (EN): Mekong Delta fields aerial; Red River Delta aerial; flat farmland aerial Vietnam
 image.alt.en: Fields stretching far away
 image.alt.vi: Ruộng đồng trải dài tít tắp
@@ -134,6 +139,10 @@ label.vi: Gần sông
 color: cham
 sentence.en: Plains are often near big rivers.
 sentence.vi: Đồng bằng thường ở gần những con sông lớn.
+fact.en: On flat land, rivers bend like a snake.
+fact.vi: Ở chỗ đất bằng, sông uốn lượn như con rắn.
+> [CẦN KIỂM] Trên vùng đất bằng (đồng bằng), sông thường chảy uốn khúc thành nhiều khúc quanh (meander). Nguồn (đã mở 27/11): National Park Service, "Meandering stream", https://www.nps.gov/articles/meandering-stream.htm ("A meandering stream has a single channel that winds snakelike through its valley"); University of California Davis, GEL 109 (LibreTexts), "Meandering Rivers", https://geo.libretexts.org/Courses/University_of_California_Davis/GEL_109%3A_Sediments_and_Strata_(Sumner)/Textbook_Construction/Meandering_Rivers ("Meandering Rivers are located on flat terrain that reduces the flow speed of water, allowing the river to curve or "meander"."). NPS cũng có chữ "snakelike". National Geographic Education "Meander" trả 404. Khớp, không đổi câu.
+> Khớp ảnh (sông uốn lượn qua đồng ruộng nhìn từ trên cao). Không nói phù sa, không nói sông làm ra đồng bằng (`_topic.md` ranh giới). Không chép ví dụ ("big rivers bring water to fields", "boats carry rice and fruit", "villages sit along the river"). Quyết định 44: không lúa, ruộng. Câu chính sáu từ, `fact` tám từ (chữ in mười bốn). Từ ngoài: "bend" (?), "snake" (Starters).
 image.brief: Dùng lại hình `explore_water` ở bài `nui-song-va-bien/dat-lien-va-bien`. Từ khoá tìm ảnh (EN): winding river aerial fields
 image.alt.en: Water winding through rice fields
 image.alt.vi: Dải nước uốn lượn qua ruộng lúa
@@ -151,6 +160,10 @@ label.vi: Làng và phố
 color: nau_dat
 sentence.en: Many villages and towns are on plains.
 sentence.vi: Nhiều làng xóm và phố xá nằm trên đồng bằng.
+fact.en: Seen from up high, towns glow at night.
+fact.vi: Ban đêm, nhìn từ trên cao, phố sáng đèn.
+> [CẦN KIỂM] Ban đêm, nhìn từ máy bay hay từ vũ trụ, thành phố, thị trấn là những đốm sáng đèn. Nguồn (đã mở 27/11): NASA, "Black Marble", https://www.nasa.gov/black-marble ("The night side of our planet twinkles with light, and the first thing to stand out is the cities."); European Space Agency, "Night lights", https://www.esa.int/ESA_Multimedia/Images/2013/10/Night_lights ("Photograph taken from onboard the International Space Station showing a nighttime Paris and London." · "London and Paris brighten up a European night"). Nguồn nói thành phố lớn; câu nói "towns" (nới nhẹ, chấp nhận). Link Earth Observatory cũ chuyển về trang chủ, NOAA NCEI 404. Khớp, không đổi câu. Câu không nói "từ vũ trụ" (ranh giới Discoverer #7).
+> Luật 7: ảnh ô là làng ban ngày; câu nói lúc ban đêm, ảnh không thấy, không trái ảnh. Nối ý "từ trên cao" của bài 1. Không nói "đồng bằng chỉ là một cánh đồng" hay "có làng, có phố" (câu sửa q6 `plain_is_one_field`, Quyết định 26; câu chính đã mang ý có làng, phố). Không nêu tên nơi (G5), không chép ví dụ ("Hanoi lies on a plain", "roads link the villages", "many people live on plains"). Câu chính bảy từ, `fact` tám từ (chữ in mười lăm). Từ ngoài: "glow" (?).
 image.brief: [ảnh] Một làng quê trên đồng bằng chụp từ xa hay từ flycam: mái nhà giữa luỹ tre, cây xanh, xung quanh là ruộng phẳng, có thể thấy một con đường làng; đất phẳng, không núi đồi gần; không người nhìn rõ, không biển hiệu, không chữ. Ảnh ngang có khoảng trống. Từ khoá tìm ảnh (EN): Vietnamese village rice fields; village bamboo rice paddies aerial; rural village Vietnam
 image.alt.en: Houses among trees and fields
 image.alt.vi: Nhà cửa giữa cây xanh và ruộng
@@ -172,7 +185,11 @@ label.vi: Ruộng lúa
 color: gi_dong
 sentence.en: Many rice fields grow on the plains.
 sentence.vi: Trên đồng bằng có nhiều ruộng lúa.
-image.brief: Dùng lại hình `q2_rice` ở bài `khung-long/trai-dat-rat-lau-ve-truoc`. Từ khoá tìm ảnh (EN): green rice paddy field Vietnam wide view
+fact.en: Many farms grow food on plains.
+fact.vi: Nhiều nông trại trồng lương thực trên đồng bằng.
+> [CẦN KIỂM] Đồng bằng là đất trồng trọt tốt; nhiều nông trại nằm trên đồng bằng. Nguồn (đã mở 27/11): National Geographic Education, "Plain", https://education.nationalgeographic.org/resource/plain/ ("Flood plains are often rich in nutrients and create fertile farmland." · "most tallgrass prairies have been plowed under and are now farmland or pasture."); USDA Economic Research Service, "Wheat sector at a glance", https://www.ers.usda.gov/topics/crops/wheat/wheat-sector-at-a-glance (lúa mì đông "is grown primarily in the Great Plains (northern Texas through Montana)" · "accounts for about 40 percent of total U.S. wheat production"). Britannica 403, không dùng.
+> Đổi 27/11 (chốt nguồn): bản trước "Lots of our food grows on plains." · "Nhiều thức ăn của mình được trồng trên đồng bằng." chỉ đỡ một phần (hai nguồn nói đồng bằng là đất trồng trọt, không nguồn nào nói "phần lớn thức ăn của ta"). Câu mới theo câu thay của agent web, đỡ đủ bởi hai trích trên. Quyết định 44: câu nói đồng bằng nói chung, không có "rice", "lúa", "ruộng", "Vietnam", "Việt Nam" (tên ô và câu chính vẫn có "ruộng lúa"; SK-075 sẽ sửa); VI dùng "nông trại", "lương thực", không "ruộng". Ảnh ô là ruộng lúa xanh; câu không trái ảnh. Gần khuôn câu chính ("Many rice fields grow on the plains."): chung "Many", "grow", "on", "plains", không chung ba chữ liền; `fact` nói rộng hơn (nông trại, thức ăn nói chung), giữ được khi SK-075 đổi câu chính. Không nói "one big field" hay "fields, villages and towns" (câu q6, Quyết định 26). Không chép ví dụ ("rice needs flat, wet fields", "egrets look for fish here", "green, then golden"). Câu chính bảy từ, `fact` sáu từ (chữ in mười ba). Từ ngoài: không ("farms", "food" trong Starters/Movers).
+image.brief: Dùng lại hình `q2_rice` ở bài `discoverer/khung-long/trai-dat-rat-lau-ve-truoc`. Từ khoá tìm ảnh (EN): green rice paddy field Vietnam wide view
 image.alt.en: A green rice field
 image.alt.vi: Ruộng lúa xanh
 examples.1.en: rice needs flat, wet fields
@@ -246,7 +263,7 @@ role: limit
 label.en: Rice field
 label.vi: Ruộng lúa
 group: tray_ricefields
-image.brief: Dùng lại hình `q2_rice` ở bài `khung-long/trai-dat-rat-lau-ve-truoc`. Từ khoá tìm ảnh (EN): green rice paddy field Vietnam wide view
+image.brief: Dùng lại hình `q2_rice` ở bài `discoverer/khung-long/trai-dat-rat-lau-ve-truoc`. Từ khoá tìm ảnh (EN): green rice paddy field Vietnam wide view
 image.alt.en: A green rice field
 image.alt.vi: Ruộng lúa xanh
 
@@ -371,7 +388,7 @@ version: 1
 dok: 1
 prompt.en: Many rice fields grow on the plains.
 prompt.vi: Trên đồng bằng có nhiều ruộng lúa.
-image.brief: Dùng lại hình `q2_rice` ở bài `khung-long/trai-dat-rat-lau-ve-truoc`. Từ khoá tìm ảnh (EN): green rice paddy field Vietnam wide view
+image.brief: Dùng lại hình `q2_rice` ở bài `discoverer/khung-long/trai-dat-rat-lau-ve-truoc`. Từ khoá tìm ảnh (EN): green rice paddy field Vietnam wide view
 image.alt.en: A green rice field
 image.alt.vi: Ruộng lúa xanh
 answer: true
@@ -488,7 +505,7 @@ term.en: rice field
 term.vi: ruộng lúa
 example.en: Egrets walk in the rice field.
 example.vi: Cò trắng lội trong ruộng lúa.
-image.brief: Dùng lại hình `q2_rice` ở bài `khung-long/trai-dat-rat-lau-ve-truoc`. Từ khoá tìm ảnh (EN): green rice paddy field Vietnam wide view
+image.brief: Dùng lại hình `q2_rice` ở bài `discoverer/khung-long/trai-dat-rat-lau-ve-truoc`. Từ khoá tìm ảnh (EN): green rice paddy field Vietnam wide view
 image.alt.en: A green rice field
 image.alt.vi: Ruộng lúa xanh
 > Khác từ `field` (`extra` ở *Chuỗi thức ăn* bài 3). [CẦN KIỂM] "rice field" hay "paddy".

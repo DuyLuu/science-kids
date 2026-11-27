@@ -111,6 +111,7 @@ feedback_true.vi: Dạ dày chứa và nhào trộn thức ăn.
 
 > Bốn ô: thức ăn (món khác nhau), nước, không khí, người cũng vậy. Ô Food nhắc lại *Chuỗi thức ăn* bài 1 bằng một câu, nhấn ý "món khác nhau, cùng cần ăn".
 > Ảnh mới chủ yếu là chó (uống nước, thở hổn hển) để bé thấy cùng một con vật cần cả nước và không khí; chó cũng là con vật của bài 1.
+> SK-070 lô 3 (26/11, nháp AI): mỗi ô có thêm `fact`; ô có `fact` thì app không đọc `examples`. Ý câu q4 (trâu và mèo ăn món khác nhau nhưng đều cần nước) dựa vào câu chính ô Food ("Animals eat different food to grow."), ô Water ("Animals need water to drink.") và ảnh trâu gặm cỏ; mèo bắt chuột là hiểu biết đời thường. Ý câu q5 (người cũng cần thức ăn, nước, không khí; ví dụ một tới ba ô People, too) dựa vào câu chính ô đó ("People need the same things, too."), cộng ba câu chính trước. Không `fact` nào nói ý sửa câu q6 ("All animals need food, water and air."; Quyết định 26). `fact` ô Air không nói mục đích thở hổn hển (`_topic.md`: chỉ tả "thở nhanh"). Bảng hệ quả ở SK-070 mục "Content-editor lô 3".
 
 ### explore
 id: 224b07d0-7782-463e-8a8e-d061fd76151d
@@ -126,6 +127,10 @@ label.vi: Thức ăn
 color: vang_hoe
 sentence.en: Animals eat different food to grow.
 sentence.vi: Mỗi con vật ăn món khác nhau để lớn.
+fact.en: Cats can hardly taste sweet food.
+fact.vi: Loài mèo hầu như không nếm được vị ngọt.
+> [CẦN KIỂM] Mèo thiếu thụ thể vị ngọt nên gần như không nếm được vị ngọt. Nguồn (đã mở 26/11): Li và cộng sự (2005), *PLoS Genetics*, "Pseudogenization of a Sweet-Receptor Gene Accounts for Cats' Indifference toward Sugar", https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.0010003 ("the cat lacks the receptor likely necessary for detection of sweet stimuli" · tóm tắt: "may be unable to detect the sweetness of sugars"; trang mở được bằng máy); Monell Chemical Senses Center, thông cáo trên EurekAlert, https://www.eurekalert.org/news-releases/547458 ("The T1R2 protein is not made and thus is unavailable to join with T1R3 to form a working sweet taste receptor."; trang chặn máy, mở bằng trình duyệt). Đổi 26/11: bỏ "at all" (chốt nguồn), rồi "cannot" → "can hardly" · "hầu như không" (sau tester lô 3, cho sát chữ "may be unable" của bài gốc). Quyết định 30: "hardly" có thể ngoài Starters/Movers (một từ). EN sáu từ, chữ in mười hai.
+> Bất ngờ, gắn ý chính hai (mỗi con ăn món khác nhau). Không nói con vật cần thứ khác nhau (gần misconception câu q6): câu nói vị giác, không nói nhu cầu. Khác `fact` lô 1 về trâu (#1 bài 6 "A buffalo chews its food again and again.", #1 bài 1 "Buffaloes love to cool off in mud."). Luật 7: ảnh trâu gặm cỏ, không có mèo (mèo ở câu q4, q6).
 image.brief: Dùng lại hình `explore_plants` ở bài `goi-ten-va-nhom-dong-vat/con-vat-an-gi`. Từ khoá tìm ảnh (EN): water buffalo grazing grass field
 image.alt.en: A buffalo eating grass
 image.alt.vi: Con trâu gặm cỏ
@@ -143,6 +148,10 @@ label.vi: Nước
 color: cham
 sentence.en: Animals need water to drink.
 sentence.vi: Con vật cần nước để uống.
+fact.en: Dogs curl their tongue back to drink.
+fact.vi: Chú chó cong lưỡi về phía sau để uống nước.
+> [CẦN KIỂM] Chó uống nước bằng cách cong lưỡi về phía sau (về phía hàm dưới), kéo một cột nước lên miệng. Nguồn (đã mở 26/11): Scientific American, blog Dog Spies, "Drinking: An acrobatic tongue act", https://www.scientificamerican.com/blog/dog-spies/drinking-an-acrobatic-tongue-act/ ("the tongue curls backward to create a spoon shape"); Virginia Tech News (2015), https://news.vt.edu/articles/2015/12/121515-engineering-dogresearch.html (chó "curl the underside of their tongues to bring a tiny ladle of water upward"). Đổi 26/11 (chốt nguồn): bản đầu "A dog's tongue scoops water like a spoon." **không đỡ**: nghiên cứu cho thấy phần lớn nước trong "thìa" rơi ra, chó uống nhờ kéo cột nước lên; "múc như thìa" dễ thành hiểu sai.
+> Hợp ảnh (chó đang uống nước). Khác `fact` thẻ voi ("An elephant sucks water into its trunk."): cùng chủ đề uống nước nhưng con vật khác, cách khác. Gần chữ câu ví dụ từ `drink` ("The dog drinks water from a bowl."), khác ý.
 image.brief: [ảnh] Một chú chó đang cúi uống nước từ bát hay vũng nước sạch, nhìn ngang thấy cả con; không vòng cổ có chữ, không bát có chữ hay nhãn hiệu, không người, không chữ. Ảnh ngang có khoảng trống (khung vuông ô Học, khung 4:3 câu q3, thẻ từ 2:1). Từ khoá tìm ảnh (EN): dog drinking water; dog drinking from bowl; dog drinking puddle
 image.alt.en: A dog drinking water
 image.alt.vi: Chú chó đang uống nước
@@ -159,6 +168,10 @@ label.vi: Không khí
 color: gi_dong
 sentence.en: Animals breathe air all the time.
 sentence.vi: Con vật lúc nào cũng hít thở không khí.
+fact.en: A cow breathes much slower than a mouse.
+fact.vi: Con bò thở chậm hơn chú chuột rất nhiều.
+> [CẦN KIỂM] Lúc nghỉ, chuột thở khoảng chín mươi tới một trăm tám mươi lần mỗi phút, bò khoảng hai mươi sáu tới năm mươi lần. Nguồn (đã mở 26/11): University Medical Center Groningen, "Murine physiology", https://www.rug.nl/research/pediatrics/liverdigestivemetabolicdiseases/mousephysiology (chuột "90 - 180 breaths/min"); MSD Veterinary Manual, bảng "Resting respiratory rates", https://www.msdvetmanual.com/multimedia/table/resting-respiratory-rates ("Dairy cow | 26–50"). Phụ: Jackson Laboratory, Green Book, https://informatics.jax.org/greenbook/tables/table16-6.shtml (chuột "163 (84-230)/minute"). Đổi 26/11 (chốt nguồn): bản đầu "Small animals breathe faster than big ones." chỉ đỡ một phần (một nguồn cũ nói quy luật chung; bảng MSD có chỗ ngược quy luật).
+> Đảo vế so với đề xuất agent ("A mouse breathes much faster than a cow.") để khỏi lặp khuôn "a mouse … much faster than" của `fact` lô 2 #6 bài 3 ("A mouse's heart beats much faster than yours."). Câu chính sáu từ, `fact` tám từ (chữ in mười bốn). Không nói mục đích thở hổn hển (`_topic.md`). Không nói cá, mang (SK-053). Gần chữ câu ví dụ từ `breathe` ("A dog breathes fast after running."), khác ý. Luật 7: ảnh một chú chó, không có bò, chuột. Câu nói nhịp thở khác nhau, **không** nói con vật cần thứ khác nhau (gần misconception câu q6 "Each animal needs different things to live."): cả bò lẫn chuột đều thở, chỉ nhanh chậm khác nhau (tester lô 3, Góp ý 2).
 image.brief: [ảnh] Một chú chó thè lưỡi thở hổn hển sau khi chạy, đứng hay nằm trên cỏ, nhìn nghiêng hay chéo thấy cả con; chó trông khoẻ; không vòng cổ có chữ, không người, không chữ. Ảnh ngang có khoảng trống (khung vuông ô Học, khung 4:3 câu q2, thẻ từ 2:1). Từ khoá tìm ảnh (EN): dog panting; dog panting tongue out; dog panting grass
 image.alt.en: A dog panting with its tongue out
 image.alt.vi: Chú chó thè lưỡi thở hổn hển
@@ -177,6 +190,10 @@ label.vi: Người cũng vậy
 color: nau_dat
 sentence.en: People need the same things, too.
 sentence.vi: Người cũng cần những thứ như con vật.
+fact.en: Your breath has water in it.
+fact.vi: Trong hơi thở của em có nước đấy.
+> [CẦN KIỂM] Hơi thở ra có hơi nước; trời lạnh hơi nước gặp lạnh thành giọt nhỏ, nên thấy "khói" khi thở. Nguồn (đã mở 26/11): University of Illinois Physics, Ask the Van, https://van.physics.illinois.edu/ask/listing/1475 ("Your breath is saturated with water vapor"); Washington State University, Ask Dr. Universe, "Why do mirrors fog when you breathe on them?", https://askdruniverse.wsu.edu/2021/02/26/mirrors-fog-breathe/ ("you also breathe out teeny tiny droplets of water.").
+> Nối ảnh bong bóng (hơi thở thổi bong bóng, ví dụ bốn) với hai nhu cầu nước và không khí. Không nói mệnh đề sửa câu q6 (Quyết định 26). Khác `fact` lô 1 #2 bài 1 ("You breathe air, even when you sleep."). Luật 7: ảnh bong bóng xà phòng, không thấy hơi nước.
 image.brief: [ảnh] Một bạn nhỏ thổi bong bóng xà phòng ngoài trời, chụp từ phía sau hay nghiêng sao cho không nhận ra mặt (hoặc chỉ thấy bàn tay cầm que thổi và những quả bong bóng bay), nền cây xanh mờ; không chữ, không nhãn hiệu trên lọ xà phòng. Ảnh ngang có khoảng trống (khung vuông ô Học, khung 4:3 câu q5). Từ khoá tìm ảnh (EN): child blowing bubbles from behind; soap bubbles child outdoors; blowing bubbles hands
 image.alt.en: Soap bubbles floating in the air
 image.alt.vi: Bong bóng xà phòng bay trong không khí
@@ -190,7 +207,7 @@ examples.4.en: your breath can blow bubbles
 examples.4.vi: hơi thở của em thổi được bong bóng
 > Ý chính ba. Nối *Cơ thể của em* bài 1 (người cũng là động vật) ở câu q5; không dùng lại key `humans_not_animals`, `people_not_animals`.
 > Ảnh thật (designer 19/11, SK-053 mục 7): bong bóng xà phòng to bay trên phố, không có bạn nhỏ. Đã rà: câu chính "People need food, water and air, too." và câu q5 tự đủ nghĩa, không trỏ tới người trong ảnh; `alt` "Soap bubbles floating in the air" khớp, giữ. Thêm ví dụ bốn (19/11) để nối ảnh bong bóng với hơi thở của em; cần chạy `tts` cho câu mới.
-> Lượt 3 (19/11, tester B6): câu chính đổi từ "People need food, water and air, too." · "Người cũng cần thức ăn, nước và không khí." thành "People need the same things, too." · "Người cũng cần những thứ như con vật.". Câu cũ lặp bốn chữ của ý chính một nên trang một Tổng kết (`KeyPointPictures.match`) ghép ý chính một (con vật) với ảnh bong bóng, ý chính ba (người) với ảnh chó. Câu mới trùng chữ với ý chính ba (people, need, same, things); tính theo luật ghép: ý chính một → ô Water (ảnh chó uống nước), ý chính hai → ô Food, ý chính ba → ô này. Ba thứ cụ thể vẫn ở ba ví dụ đầu (cơm và rau, nước, hít thở); câu VI nói "như con vật" để nghe một mình vẫn đủ nghĩa. Cần chạy `tts`.
+> Lượt 3 (19/11, tester B6): câu chính đổi từ "People need food, water and air, too." · "Người cũng cần thức ăn, nước và không khí." thành "People need the same things, too." · "Người cũng cần những thứ như con vật.". Câu cũ lặp bốn chữ của ý chính một nên trang một Tổng kết (`KeyPointPictures.match`) ghép ý chính một (con vật) với ảnh bong bóng, ý chính ba (người) với ảnh chó. Câu mới trùng chữ với ý chính ba (people, need, same, things); tính theo luật ghép: ý chính một → ô Water (ảnh chó uống nước), ý chính hai → ô Food, ý chính ba → ô này. Ba thứ cụ thể vẫn ở ba ví dụ đầu (cơm và rau, nước, hít thở); câu VI nói "như con vật" để nghe một mình vẫn đủ nghĩa. Từ SK-070 lô 3 ví dụ không còn được đọc; "những thứ đó" bám vào ba câu chính trước (thức ăn, nước, không khí). Cần chạy `tts`.
 
 ### new_words
 id: c941aef5-b29d-4bb2-a625-55da6d44718a
