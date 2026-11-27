@@ -209,6 +209,7 @@ Bé Explorer 5–7 tuổi ngước lên trời mà gọi tên được Mặt Tr�
   - **Đạt.** Tester lượt 1: 0 kết quả. PM grep lại 20/11 sau lượt 4: các chữ cấm chính chỉ còn trong `brief` và ghi chú hoạ sĩ ("không bóng đổ", "không quả địa cầu"), không có trong chữ bé nghe.
 - [x] Câu "không nhìn thẳng vào Mặt Trời" có ở ý chính bài 1, câu q6 bài 1, ô Học bài 6. Câu "cùng người lớn" chỉ nằm ở ví dụ ô Học, không thành câu quiz.
   - **Đạt.** Tester lượt 1: năm chỗ "không nhìn thẳng", hai chỗ "cùng người lớn", đều ở ví dụ ô Học.
+  - *Ghi chú PM 27/11 (SK-070 Quyết định 11, 47):* ô có `fact` thì app không đọc `examples`. Ví dụ "never look right at the Sun" (bài 6 ô Day sky) và "go stargazing with a grown-up" (bài 5 ô Very far, bài 6 ô Night sky) vẫn trong dữ liệu nhưng bé không nghe. Bé nghe lời dặn mắt ở câu chính ô Keep eyes safe, ý chính ba, q6 bài 1 và w3 bài 5; nghe "cùng người lớn" một lần ở `fact` bài 6 ô Night sky (kèm lý do trời tối).
 - [x] Mọi sự thật chưa chắc có dòng `> [CẦN KIỂM]` (khuyến nghị 8).
   - **Đạt** về phần ghi: 50 dòng `[CẦN KIỂM]`. Phần đọc chuyên môn còn mở cho Duy.
 - [x] Ghi chú `nui-song-va-bien` ở A4 đã sửa. Grep `#10`, `#11` trong `content/explorer/nui-song-va-bien/` chỉ còn chỗ trỏ đúng.

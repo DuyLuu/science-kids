@@ -97,6 +97,11 @@ Chạy trên một simulator iPhone 16 (và một iPad cho mục iPad), gói hi�
 - 19/11 · Duy: chạm một lần → ảnh phóng to; nhấn giữ rồi kéo vào ô của giỏ → chọn.
 - 19/11 · PM đề xuất (chờ Duy xác nhận, xem câu hỏi mở 3): áp cho cả Explorer và Discoverer vì dùng chung `PlayStep`.
 - 19/11 · Không đổi engine, schema, test vector: thả vào giỏ gọi đúng `tapTrayItem` như chạm cũ.
+- 27/11 · Duy góp ý sau khi thử máy thật, làm ở [SK-073](SK-073-play-tray-pick-button-and-drag.md):
+  - câu hỏi mở 5 nay là **có**: màn xem to có nút "Chọn" cho món chưa chọn;
+  - mục 2 "giữ 0,3 s, lệch 10 pt" thay bằng: kéo ngay khi trang vừa một màn; trang phải cuộn thì giữ 0,2 s, lệch 20 pt;
+  - thêm khoá chạm lúc kéo, chỉ chạm lệch dưới 12 pt mới mở xem to;
+  - câu gợi ý mục 4 viết lại.
 
 ## Câu hỏi còn mở (cho Duy)
 1. **Kệ 2 cột × 3 hàng trên iPhone** (phiên chính đề xuất 19/11, Duy chưa trả lời): ảnh to hơn khoảng 1,5 lần, lấp chỗ trống cuối màn. Lưu ý: nhiều bài Explorer có 7–8 món, 2 cột thành 4 hàng và màn phải cuộn, giỏ có thể khuất khi kéo món ở hàng cuối.
