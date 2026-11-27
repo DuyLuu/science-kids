@@ -236,7 +236,7 @@ describe("build (cache giả, không cần model)", () => {
     assert.match(missing.stdout + missing.stderr, new RegExp(`/quiz/${q}/options/${j}/feedback thiếu audio\\.en`));
   });
 
-  test("fact của group explore_groups (SK-070): là Spoken, vào gói ở lessons[].learn[].groups[].fact kèm audio; check-pack.sh OK; thiếu audio thì exit 1 ở pointer fact", () => {
+  test("fact của group explore_groups (SK-070; Discoverer từ SK-076): là Spoken, vào gói ở lessons[].learn[].groups[].fact kèm audio; check-pack.sh OK; thiếu audio thì exit 1 ở pointer fact", () => {
     const dir = path.join(root, "fact", "an-uong-lanh-manh");
     mkdirSync(dir, { recursive: true });
     const lesson = readJsonFile(ws.files[1]!);
@@ -250,8 +250,8 @@ describe("build (cache giả, không cần model)", () => {
     const out = path.join(root, "pack-fact");
     const run = runCli(path.join(dir, "topic.json"), path.join(dir, "lesson.json"), "--out", out, "--cache", ws.cacheDir);
     assert.equal(run.status, 0, run.stdout + run.stderr);
-    // Discoverer topic: a fact is only a warning there (fact_not_explorer), build goes on.
-    assert.match(run.stdout + run.stderr, /fact_not_explorer/);
+    // SK-076: Discoverer shows fact, so no fact_* line at all.
+    assert.doesNotMatch(run.stdout + run.stderr, /fact_/);
     const [topic] = readJsonFile(path.join(out, "catalog/v1/manifest.json")).topics;
     const pack = readJsonFile(path.join(out, topic.path));
     const group = pack.lessons[0].learn[b].groups[0];
@@ -466,6 +466,11 @@ describe("build với ảnh (SK-033: file chọn ảnh + cache ảnh giả)", ()
     assert.match(run.stdout, new RegExp(`Hình: 2 file ảnh cho 5 Image · ${total - 5} Image chưa có ảnh`));
     assert.match(run.stdout, /asset: 112 \(audio en 110, image 2\)/);
     assert.match(run.stdout, /cảnh báo hình \(image_missing, image_brief_keywords\); xem từng dòng bằng validate/);
+    // SK-069: PICK_A at four places (tray, q1 and q5 through same_as, learn): image_reused, both reasons.
+    const all = run.stdout + run.stderr;
+    assert.match(all, /ảnh nhỏ, ảnh dùng lại \(SK-069\): 2 dòng · an-uong-lanh-manh image_reused 2/);
+    assert.match(all, /\[image_reused\] cảnh báo: places_in_lesson: bài 01-thuc-an-cho-ta-nhung-gi · một ảnh ở 4 chỗ .*: learn\.explore\.explore_carb, tray\.tray_rice, q1\.q1_rice, q5\.q5_rice/);
+    assert.match(all, /\[image_reused\] cảnh báo: twice_in_run: bài 01-thuc-an-cho-ta-nhung-gi · một ảnh hiện 2 lần trong một lượt Khởi động \+ Quiz \(tối đa 1\): q1\.q1_rice, q5\.q5_rice/);
 
     const manifest = readJsonFile(path.join(out, "catalog/v1/manifest.json"));
     const images = manifest.assets.filter((asset: { kind: string }) => asset.kind === "image");
@@ -565,6 +570,60 @@ describe("build với ảnh (SK-033: file chọn ảnh + cache ảnh giả)", ()
     const bad = build(path.join(root, "pack-cross-bad"));
     assert.equal(bad.status, 1);
     assert.match(bad.stderr, /hình q5\.q5_tofu: .* không có khoá "q9_none"/);
+  });
+
+  test("sort_into_groups (SK-071): vào gói với ảnh giỏ, ảnh và feedback của thẻ; check-pack.sh OK; ảnh giỏ cùng asset với ảnh thẻ thì exit 1 [sort_image_reused]", () => {
+    // The fixture is Discoverer: a rules copy lets Discoverer use sort_into_groups for this build only.
+    const rulesFile = path.join(root, "rules-sort.json");
+    const rules = readJsonFile(path.join(CLI_ROOT, "..", "..", "content", "rules.json"));
+    rules.discoverer.authoring.play_types = ["build_tray", "sort_into_groups"];
+    writeFileSync(rulesFile, JSON.stringify(rules));
+    const dir = path.join(root, "sort", "an-uong-lanh-manh");
+    mkdirSync(dir, { recursive: true });
+    const lesson = readJsonFile(ws.files[1]!);
+    const tray = lesson.play;
+    const learn = lesson.learn.find((block: { type: string }) => block.type === "explore_groups");
+    const pictureOf: Record<string, string> = { tray_carb: "explore_carb", tray_protein: "explore_protein", tray_veg: "explore_vit" };
+    const required = tray.groups.filter((group: { role: string }) => group.role === "required");
+    // Spoken texts already in the fake clip cache (they carry audio.en).
+    lesson.play = {
+      id: tray.id, key: tray.key, type: "sort_into_groups", version: 1, prompt: tray.prompt,
+      groups: required.map((group: any) => {
+        const image = structuredClone(learn.groups.find((entry: any) => entry.key === pictureOf[group.key]).image);
+        // The sample's learn pictures share alt.en with tray items (explore_carb = "A bowl of rice"): validate would say sort_image_reused.
+        image.alt = { en: `Basket picture of ${group.key}`, vi: `Ảnh giỏ ${group.key}` };
+        return { key: group.key, label: group.label, color: group.color, image };
+      }),
+      items: tray.items.filter((item: any) => required.some((group: any) => group.key === item.group)).map((item: any) => ({ ...item, feedback: structuredClone(lesson.quiz[0].hint) })),
+      messages: { start: tray.messages.start, done: tray.messages.balanced },
+    };
+    cpSync(ws.files[0]!, path.join(dir, "topic.json"));
+    writeFileSync(path.join(dir, "lesson.json"), JSON.stringify(lesson));
+    const buildSort = (out: string) => runCli(path.join(dir, "topic.json"), path.join(dir, "lesson.json"), "--out", out, "--cache", ws.cacheDir, "--images", selectionDir, "--image-cache", imageCacheDir, "--rules", rulesFile);
+
+    writeSelection({ "tray.tray_carb": PICK_B, "tray.tray_rice": PICK_A });
+    const out = path.join(root, "pack-sort");
+    const run = buildSort(out);
+    assert.equal(run.status, 0, run.stdout + run.stderr);
+    assert.doesNotMatch(run.stdout + run.stderr, /sort_|play_type/);
+    const manifest = readJsonFile(path.join(out, "catalog/v1/manifest.json"));
+    const play = JSON.parse(readFileSync(path.join(out, manifest.topics[0].path), "utf8")).lessons[0].play;
+    assert.equal(play.type, "sort_into_groups");
+    assert.deepEqual(Object.keys(play), ["id", "key", "type", "version", "prompt", "groups", "items", "messages"]);
+    const carb = play.groups.findIndex((group: any) => group.key === "tray_carb");
+    const rice = play.items.findIndex((item: any) => item.key === "tray_rice");
+    assert.equal(play.groups[carb].image.asset, sha256Of.get(PICK_B.file_url));
+    assert.equal(play.groups[carb].image.brief, undefined, "brief is dropped like every Image");
+    assert.equal(play.items[rice].image.asset, sha256Of.get(PICK_A.file_url));
+    assert.ok(play.items.every((item: any) => typeof item.feedback.audio.en === "string"));
+    assert.ok(existsSync(path.join(out, "assets", `${play.items[0].feedback.audio.en}.m4a`)));
+    const check = spawnSync("sh", [path.join(CLI_ROOT, "scripts", "check-pack.sh"), out], { encoding: "utf8" });
+    assert.equal(check.status, 0, check.stdout + check.stderr);
+
+    writeSelection({ "tray.tray_carb": PICK_A, "tray.tray_rice": PICK_A });
+    const same = buildSort(path.join(root, "pack-sort-same"));
+    assert.equal(same.status, 1, same.stdout);
+    assert.match(same.stdout + same.stderr, /\/play\/groups\/2\/image \[sort_image_reused\] ảnh giỏ tray_carb là cùng ảnh với thẻ tray_rice/);
   });
 
   test("khoá lạ trong file chọn ảnh: cảnh báo, vẫn build; file chọn ảnh sai schema: lỗi có pointer", () => {

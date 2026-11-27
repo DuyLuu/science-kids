@@ -17,7 +17,7 @@ import type { Block, Child, Field, ParsedMd, Section } from "./syntax.ts";
 
 export const QUIZ_FORMATS_MD = ["single_choice", "multi_choice", "true_false", "fill_blank_bank", "order_sequence", "picture_bar_chart"] as const;
 export const LEARN_TYPES = ["explore_groups", "sentence_card", "word_list"] as const;
-export const PLAY_TYPES = ["build_tray"] as const;
+export const PLAY_TYPES = ["build_tray", "sort_into_groups"] as const;
 export const DIFFICULTY_KEYS = ["abstraction", "prior_knowledge", "misconception", "vocabulary", "science_skill"] as const;
 const UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/;
 /** Fields only a ### (question, block, word, card) has: seeing one inside another block means a deleted heading. */
@@ -473,6 +473,63 @@ const trayItem: ChildBuilder = (_ctx, child, reader) => {
 };
 const GROUP_LINE = Symbol("group line");
 
+/** SK-071: a basket of sort_into_groups. */
+const sortGroup: ChildBuilder = (_ctx, child, reader) => {
+  const p = child.pointer;
+  const label = reader.pair("label", `${p}/label`);
+  const color = reader.str("color", `${p}/color`);
+  const image = reader.image("image", `${p}/image`);
+  return assemble([
+    ["key", child.key],
+    ["label", label],
+    ["color", color],
+    ["image", image],
+  ]);
+};
+
+/** SK-071: a card of sort_into_groups; `group:` is checked against the baskets like a tray item. */
+const sortItem: ChildBuilder = (_ctx, child, reader) => {
+  const p = child.pointer;
+  const label = reader.pair("label", `${p}/label`);
+  const groupField = reader.field("group", `${p}/group`);
+  const group = groupField?.value || undefined;
+  const image = reader.image("image", `${p}/image`);
+  const feedback = reader.pair("feedback", `${p}/feedback`);
+  const item = assemble([
+    ["key", child.key],
+    ["label", label],
+    ["group", group],
+    ["image", image],
+    ["feedback", feedback],
+  ]);
+  if (groupField && group) (item as Json & { [GROUP_LINE]?: number })[GROUP_LINE] = groupField.line;
+  return item;
+};
+
+/** `group:` of each item names a #### group of the block (tray items, sort cards); drops the line marker. */
+function checkItemGroups(ctx: Ctx, block: Block, p: string, groups: Json[], items: Json[]): string[] {
+  const groupKeys = groups.map((group) => String(group.key));
+  items.forEach((item, i) => {
+    const key = item.group as string | undefined;
+    const line = (item as Json & { [GROUP_LINE]?: number })[GROUP_LINE];
+    delete (item as Json & { [GROUP_LINE]?: number })[GROUP_LINE];
+    if (key !== undefined && line !== undefined && !groupKeys.includes(key)) {
+      report(ctx, line, `${p}/items/${i}/group`, "md_ref_unknown", `group: không có #### group "${key}" trong ${block.heading}.${didYouMean(key, groupKeys)} Đang có: ${groupKeys.join(", ") || "(chưa có)"}`);
+    }
+  });
+  return groupKeys;
+}
+
+/** messages object from its entries; marks /messages at its first line. undefined when none is written. */
+function messagesOf(ctx: Ctx, p: string, entries: [string, unknown][]): Json | undefined {
+  const object = entries.some(([, value]) => value !== undefined) ? assemble(entries) : undefined;
+  if (object) {
+    const lines = entries.flatMap(([name, value]) => (value !== undefined ? [ctx.loc.line(`${p}/messages/${name}`)] : []));
+    ctx.loc.mark(`${p}/messages`, Math.min(...lines), "messages");
+  }
+  return object;
+}
+
 function checkKeys(ctx: Ctx, used: { keys: string[]; field: Field } | undefined, pointer: string, targets: string[], what: string) {
   if (!used) return;
   used.keys.forEach((key, i) => {
@@ -699,15 +756,7 @@ function lessonBlock(ctx: Ctx, block: Block, allowedTypes: readonly string[], se
     const children = readChildren(ctx, block, owner, { group: trayGroup, item: trayItem }, reader.suspectMerged);
     const groups = children.get("group")!;
     const items = children.get("item")!;
-    const groupKeys = groups.map((group) => String(group.key));
-    items.forEach((item, i) => {
-      const key = item.group as string | undefined;
-      const line = (item as Json & { [GROUP_LINE]?: number })[GROUP_LINE];
-      delete (item as Json & { [GROUP_LINE]?: number })[GROUP_LINE];
-      if (key !== undefined && line !== undefined && !groupKeys.includes(key)) {
-        report(ctx, line, `${p}/items/${i}/group`, "md_ref_unknown", `group: không có #### group "${key}" trong ${block.heading}.${didYouMean(key, groupKeys)} Đang có: ${groupKeys.join(", ") || "(chưa có)"}`);
-      }
-    });
+    const groupKeys = checkItemGroups(ctx, block, p, groups, items);
     if (missing) {
       for (const [key, line] of missing.lines) {
         if (!groupKeys.includes(key)) {
@@ -715,12 +764,7 @@ function lessonBlock(ctx: Ctx, block: Block, allowedTypes: readonly string[], se
         }
       }
     }
-    const messageEntries = [...messages, ["missing", missing?.value]] as [string, unknown][];
-    const messageObject = messageEntries.some(([, value]) => value !== undefined) ? assemble(messageEntries) : undefined;
-    if (messageObject) {
-      const lines = messageEntries.flatMap(([name, value]) => (value !== undefined ? [ctx.loc.line(`${p}/messages/${name}`)] : []));
-      ctx.loc.mark(`${p}/messages`, Math.min(...lines), "messages");
-    }
+    const messageObject = messagesOf(ctx, p, [...messages, ["missing", missing?.value]] as [string, unknown][]);
     extra = [
       ["prompt", prompt],
       ["capacity", capacity],
@@ -728,6 +772,20 @@ function lessonBlock(ctx: Ctx, block: Block, allowedTypes: readonly string[], se
       ["items", items],
       ["messages", messageObject],
       ["success_when", successWhen],
+    ];
+  } else if (type === "sort_into_groups") {
+    // SK-071: baskets (#### group) and cards (#### item); no capacity, role or success_when.
+    const prompt = reader.pair("prompt", `${p}/prompt`);
+    const messages: [string, unknown][] = ["start", "done"].map((name) => [name, reader.pair(`messages.${name}`, `${p}/messages/${name}`)]);
+    const children = readChildren(ctx, block, owner, { group: sortGroup, item: sortItem }, reader.suspectMerged);
+    const groups = children.get("group")!;
+    const items = children.get("item")!;
+    checkItemGroups(ctx, block, p, groups, items);
+    extra = [
+      ["prompt", prompt],
+      ["groups", groups],
+      ["items", items],
+      ["messages", messagesOf(ctx, p, messages)],
     ];
   }
   reader.finish();

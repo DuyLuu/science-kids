@@ -24,7 +24,12 @@ export function withoutLaterWarnings<T extends Record<string, any>>(rules: T): T
     delete group?.authoring?.image_expected;
     delete group?.authoring?.image_search_keywords;
     delete group?.authoring?.vocab_item_uses_lesson_word;
+    // SK-069 warnings that are on unless rules.json turns them off.
+    if (group?.authoring) Object.assign(group.authoring, { key_point_picture: false, alt_max_words_en: 1000 });
   }
+  // SK-071: explorer_play_legacy (warning) on every Explorer build_tray came after these tests; let
+  // Explorer keep build_tray so they still count only their own lines.
+  if (copy.explorer?.authoring) copy.explorer.authoring.play_types = ["sort_into_groups", "build_tray"];
   return copy;
 }
 

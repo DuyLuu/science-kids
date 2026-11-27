@@ -41,7 +41,9 @@ import {
 } from "../images/selection.ts";
 import { duplicateKeys, imageRefs } from "../images/slots.ts";
 import { aspectWarnings, aspectWarningText, loadSlotTable, type AspectSource, type SizedRef, type SlotTable } from "../images/aspect.ts";
-import { AGE_GROUPS, loadRules, type Rules } from "./rules.ts";
+import { usageCountsText, usedImage } from "../images/aspect-report.ts";
+import { imageMaxPerRun, imageUsageWarnings, usageWarningText, type UsedImage } from "../images/usage.ts";
+import { AGE_GROUPS, authoringOf, loadRules, type Rules } from "./rules.ts";
 
 export const CATALOG_PATH = "catalog/v1/manifest.json";
 /** Hex characters kept of a sha256 for `version` and `content_version`. */
@@ -296,6 +298,9 @@ export async function runBuild(options: BuildOptions): Promise<number> {
   const slotTable = options.slotTable ?? loadSlotTable();
   const shapeWarnings: string[] = [];
   const shapeByTopic = new Map<string, number>();
+  // SK-069: image_small, image_reused (warnings), counted per topic.
+  const usageLines: string[] = [];
+  const usageByTopic = new Map<string, Map<string, number>>();
   for (const input of inputs) {
     const refs = imageRefs(input.data.kind, input.data);
     const chosen = new Map<string, string>();
@@ -312,6 +317,7 @@ export async function runBuild(options: BuildOptions): Promise<number> {
       if (selection) selectionsUsed.add(selectionDisplay);
     }
     const sized: SizedRef[] = [];
+    const used: UsedImage[] = [];
     const sourceOf = new Map<string, AspectSource>();
     for (const key of duplicateKeys(refs)) problems.push({ file: input.display, pointer: "", message: `hai hình cùng khoá ${key}: lỗi của content-cli, báo dev` });
     for (const ref of refs) {
@@ -388,6 +394,7 @@ export async function runBuild(options: BuildOptions): Promise<number> {
       }
       chosen.set(ref.pointer, entry.sha256);
       sized.push({ key: ref.key, pointer: ref.pointer, size: { width: entry.width, height: entry.height } });
+      used.push(usedImage(ref.key, ref.pointer, entry));
       imagesWithAsset++;
       if (!assets.has(entry.sha256)) {
         const credit: ImageCredit | ComposedImageCredit | OwnImageCredit = isComposedEntry(entry)
@@ -407,11 +414,33 @@ export async function runBuild(options: BuildOptions): Promise<number> {
       }
     }
     if (input.data.kind === "lesson") {
+      // SK-071: a basket picture must not be a card picture (same asset after same_as, composed…).
+      const play = input.data.play as { type?: string; groups?: { key: string }[]; items?: { key: string }[] } | undefined;
+      if (play?.type === "sort_into_groups") {
+        play.groups?.forEach((group, g) => {
+          const basket = chosen.get(`/play/groups/${g}/image`);
+          play.items?.forEach((item, j) => {
+            if (basket !== undefined && chosen.get(`/play/items/${j}/image`) === basket) {
+              problems.push({ file: input.display, pointer: `/play/groups/${g}/image`, message: `[sort_image_reused] ảnh giỏ ${group.key} là cùng ảnh với thẻ ${item.key} (asset ${basket.slice(0, 12)}…): lấy ảnh khác ở ô Học (SK-071)` });
+            }
+          });
+        });
+      }
       const lessonName = path.basename(input.path, ".json");
       for (const warning of aspectWarnings(input.data, String(topic.data.age_group), sized, slotTable)) {
         shapeWarnings.push(`${input.display} ${aspectWarningText(lessonName, warning, sourceOf.get(warning.key))}`);
         const topicSlug = String(topic.data.slug);
         shapeByTopic.set(topicSlug, (shapeByTopic.get(topicSlug) ?? 0) + 1);
+      }
+      const archived = topic.data.archived === true || input.data.archived === true; // SK-062: never shown
+      const ageGroup = String(topic.data.age_group);
+      const maxPerRun = imageMaxPerRun(ageGroup, rules ? authoringOf(rules, ageGroup) : undefined);
+      for (const warning of archived ? [] : imageUsageWarnings(input.data, ageGroup, used, slotTable, maxPerRun)) {
+        usageLines.push(`${input.display} ${warning.pointer} ${usageWarningText(lessonName, warning)}`);
+        const topicSlug = String(topic.data.slug);
+        const counts = usageByTopic.get(topicSlug) ?? new Map<string, number>();
+        counts.set(warning.code, (counts.get(warning.code) ?? 0) + 1);
+        usageByTopic.set(topicSlug, counts);
       }
     }
     if (selection) {
@@ -424,6 +453,10 @@ export async function runBuild(options: BuildOptions): Promise<number> {
   if (shapeWarnings.length > 0) {
     warnings.push(`ảnh lệch khung (tỉ lệ ảnh khác chỗ dùng, tools/content-cli/image-slots.json): ${shapeWarnings.length} hình · ${[...shapeByTopic].map(([slug, n]) => `${slug} ${n}`).join(", ")}`);
     warnings.push(...shapeWarnings);
+  }
+  if (usageLines.length > 0) {
+    warnings.push(`ảnh nhỏ, ảnh dùng lại (SK-069): ${usageLines.length} dòng · ${usageCountsText(usageByTopic)}`);
+    warnings.push(...usageLines);
   }
   for (const file of notComposedYet) warnings.push(`hình ghép chưa có file: ${file}; app vẽ hình giữ chỗ (designer ghép rồi chạy images fetch)`);
 

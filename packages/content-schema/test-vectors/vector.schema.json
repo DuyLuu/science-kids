@@ -8,14 +8,14 @@
   "additionalProperties": false,
   "properties": {
     "$schema": { "type": "string" },
-    "suite": { "enum": ["item-scoring", "lesson-score", "stars", "streak", "local-date", "warmup-selection", "build-tray"] },
+    "suite": { "enum": ["item-scoring", "lesson-score", "stars", "streak", "local-date", "warmup-selection", "build-tray", "sort-into-groups", "key-point-pictures"] },
     "version": { "const": 1 },
     "source": { "type": "string", "minLength": 1 },
     "function": { "type": "string", "minLength": 1 },
     "platforms": {
-      "description": "Nơi bộ này phải chạy: app (Swift + Kotlin), server (pgTAP), app_offline (app chỉ chạy nếu app tự chọn khi offline).",
+      "description": "Nơi bộ này phải chạy: app (Swift + Kotlin), server (pgTAP), app_offline (app chỉ chạy nếu app tự chọn khi offline), tools (TypeScript của tools/content-cli, SK-069 mục 7).",
       "type": "array", "minItems": 1, "uniqueItems": true,
-      "items": { "enum": ["app", "server", "app_offline"] }
+      "items": { "enum": ["app", "server", "app_offline", "tools"] }
     },
     "context": {
       "description": "Thông tin để kiểm chính vector (ví dụ múi giờ dùng để tính sẵn local_date). Harness không truyền vào hàm.",
@@ -61,7 +61,17 @@
       "then": { "properties": { "cases": { "items": { "properties": {
         "id": { "pattern": "^build-tray-[0-9]{3}$" },
         "input": { "$ref": "#/$defs/BuildTrayInput" },
-        "expected": { "oneOf": [ { "$ref": "#/$defs/BuildTrayResult" }, { "$ref": "#/$defs/BuildTrayError" } ] } } } } } } }
+        "expected": { "oneOf": [ { "$ref": "#/$defs/BuildTrayResult" }, { "$ref": "#/$defs/BuildTrayError" } ] } } } } } } },
+    { "if": { "properties": { "suite": { "const": "sort-into-groups" } } },
+      "then": { "properties": { "cases": { "items": { "properties": {
+        "id": { "pattern": "^sort-into-groups-[0-9]{3}$" },
+        "input": { "$ref": "#/$defs/SortInput" },
+        "expected": { "oneOf": [ { "$ref": "#/$defs/SortResult" }, { "$ref": "#/$defs/SortError" } ] } } } } } } },
+    { "if": { "properties": { "suite": { "const": "key-point-pictures" } } },
+      "then": { "properties": { "cases": { "items": { "properties": {
+        "id": { "pattern": "^key-point-pictures-[0-9]{3}$" },
+        "input": { "$ref": "#/$defs/KeyPointInput" },
+        "expected": { "$ref": "#/$defs/KeyPointResult" } } } } } } }
   ],
   "$defs": {
     "Date": { "type": "string", "pattern": "^[0-9]{4}-(0[1-9]|1[0-2])-(0[1-9]|[12][0-9]|3[01])$" },
@@ -152,7 +162,33 @@
               "propertyNames": { "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$" },
               "additionalProperties": { "type": "string", "pattern": "^(Mon|Tue|Wed|Thu|Fri|Sat|Sun) [0-9]{4}-W[0-9]{2}$" }
             },
-            "ages": { "type": "object", "additionalProperties": { "type": "integer", "minimum": 0 } }
+            "ages": { "type": "object", "additionalProperties": { "type": "integer", "minimum": 0 } },
+            "key_point_scores": {
+              "description": "Ma trận điểm bước 2 của key_point_pictures (hàng = ý chính, cột = ô Học). Harness bỏ qua; run-reference.mjs tính lại.",
+              "type": "array",
+              "items": { "type": "array", "items": { "type": "integer", "minimum": 0 } }
+            },
+            "key_point_warnings": {
+              "description": "Cảnh báo key_point_picture của content-cli validate (SK-069 mục 7, Quyết định 5 và 8), tính trên key_point_scores chứ không suy từ kết quả ghép. Harness bỏ qua; check-vectors.mjs và run-reference.mjs tính lại. Chỉ số ý chính và chỉ số ô đều tính từ 0.",
+              "type": "object", "required": ["no_shared_words", "same_best_group"], "additionalProperties": false,
+              "properties": {
+                "no_shared_words": {
+                  "description": "Chỉ số ý chính i mà max_j S[i][j] < 2, tăng dần.",
+                  "type": "array", "uniqueItems": true, "items": { "type": "integer", "minimum": 0 }
+                },
+                "same_best_group": {
+                  "description": "Các ô có từ hai ý chính trở lên cùng nhắm tới; ô tốt nhất của một ý là ô của cặp đứng đầu bước 3.",
+                  "type": "array",
+                  "items": {
+                    "type": "object", "required": ["group", "key_points"], "additionalProperties": false,
+                    "properties": {
+                      "group": { "type": "integer", "minimum": 0 },
+                      "key_points": { "type": "array", "minItems": 2, "uniqueItems": true, "items": { "type": "integer", "minimum": 0 } }
+                    }
+                  }
+                }
+              }
+            }
           }
         }
       },
@@ -281,6 +317,88 @@
     "BuildTrayError": {
       "type": "object", "required": ["error"], "additionalProperties": false,
       "properties": { "error": { "enum": ["unknown_item", "invalid_tray"] } }
+    },
+
+    "SortBlock": {
+      "description": "Phần luật của block sort_into_groups (SK-071): chỉ khoá giỏ và khoá thẻ kèm giỏ của nó. Không có capacity, không có role, không có nhóm limit.",
+      "type": "object", "required": ["groups", "items"], "additionalProperties": false,
+      "properties": {
+        "groups": { "type": "array", "minItems": 2, "maxItems": 3, "items": {
+          "type": "object", "required": ["key"], "additionalProperties": false,
+          "properties": { "key": { "$ref": "#/$defs/Key" } } } },
+        "items": { "type": "array", "minItems": 4, "maxItems": 6, "items": {
+          "type": "object", "required": ["key", "group"], "additionalProperties": false,
+          "properties": { "key": { "$ref": "#/$defs/Key" }, "group": { "$ref": "#/$defs/Key" } } } }
+      }
+    },
+    "SortPlacement": {
+      "type": "object", "required": ["item", "group"], "additionalProperties": false,
+      "properties": { "item": { "$ref": "#/$defs/Key" }, "group": { "$ref": "#/$defs/Key" } }
+    },
+    "SortAction": {
+      "description": "Một thao tác của bé: chạm thẻ, chạm giỏ, hoặc kéo thẻ thả vào giỏ (to = null nghĩa là thả ra ngoài mọi giỏ). Không có thao tác bỏ thẻ ra khỏi giỏ (SK-071 luật cốt lõi 2).",
+      "type": "object",
+      "oneOf": [
+        { "required": ["pick"], "additionalProperties": false,
+          "properties": { "pick": { "type": "string", "minLength": 1, "maxLength": 64 } } },
+        { "required": ["basket"], "additionalProperties": false,
+          "properties": { "basket": { "type": "string", "minLength": 1, "maxLength": 64 } } },
+        { "required": ["drag", "to"], "additionalProperties": false,
+          "properties": {
+            "drag": { "type": "string", "minLength": 1, "maxLength": 64 },
+            "to": { "type": ["string", "null"], "minLength": 1, "maxLength": 64 } } }
+      ]
+    },
+    "SortInput": {
+      "type": "object", "required": ["block", "placed", "held", "actions"], "additionalProperties": false,
+      "properties": {
+        "block": { "$ref": "#/$defs/SortBlock" },
+        "placed": { "type": "array", "items": { "$ref": "#/$defs/SortPlacement" } },
+        "held": { "type": ["string", "null"], "minLength": 1, "maxLength": 64 },
+        "actions": { "type": "array", "items": { "$ref": "#/$defs/SortAction" } }
+      }
+    },
+    "SortResult": {
+      "type": "object", "required": ["placed", "held", "wrong_counts", "hinted", "done", "message"], "additionalProperties": false,
+      "properties": {
+        "placed": { "type": "array", "items": { "$ref": "#/$defs/SortPlacement" } },
+        "held": { "anyOf": [ { "$ref": "#/$defs/Key" }, { "type": "null" } ] },
+        "wrong_counts": {
+          "description": "Số lần xếp sai của từng thẻ, chỉ ghi thẻ đã sai ít nhất một lần.",
+          "type": "object", "propertyNames": { "pattern": "^[a-z][a-z0-9_]{0,39}$" },
+          "additionalProperties": { "type": "integer", "minimum": 1 }
+        },
+        "hinted": {
+          "description": "Thẻ chưa xếp đã sai từ rules.max_tries lần trở lên: giỏ đúng của thẻ sáng lên. Theo thứ tự thẻ trong block.",
+          "type": "array", "uniqueItems": true, "items": { "$ref": "#/$defs/Key" }
+        },
+        "done": { "type": "boolean" },
+        "message": { "type": "string", "pattern": "^(start|pick_first|done|(pick|locked|wrong|shelf|right)\\.[a-z][a-z0-9_]{0,39})$" }
+      }
+    },
+    "SortError": {
+      "type": "object", "required": ["error"], "additionalProperties": false,
+      "properties": { "error": { "enum": ["unknown_item", "unknown_group", "invalid_placed"] } }
+    },
+
+    "KeyPointInput": {
+      "type": "object", "required": ["key_points", "groups"], "additionalProperties": false,
+      "properties": {
+        "key_points": {
+          "description": "lesson.key_points[].en theo thứ tự trong bài.",
+          "type": "array", "items": { "type": "string", "minLength": 1 }
+        },
+        "groups": {
+          "description": "Ô Học (explore_groups) theo thứ tự, chỉ phần chữ EN dùng để ghép.",
+          "type": "array", "items": {
+            "type": "object", "required": ["label", "sentence"], "additionalProperties": false,
+            "properties": { "label": { "type": "string" }, "sentence": { "type": "string" } } }
+        }
+      }
+    },
+    "KeyPointResult": {
+      "description": "Chỉ số ô Học của từng ý chính, null khi không còn ô nào. Dài bằng key_points.",
+      "type": "array", "items": { "type": ["integer", "null"], "minimum": 0 }
     },
 
     "QuizResult": {

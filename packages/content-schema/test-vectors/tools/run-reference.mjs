@@ -1,17 +1,18 @@
 #!/usr/bin/env node
-// Chạy mọi case của 7 bộ vector qua bản cài tham chiếu (reference-engine.mjs) và so với expected.
+// Chạy mọi case của 9 bộ vector qua bản cài tham chiếu (reference-engine.mjs) và so với expected.
 // Dùng: node tools/run-reference.mjs [--verbose]
 // Exit 0 khi mọi case khớp, 1 khi có case lệch.
 
 import { readFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { SUITES } from './reference-engine.mjs';
+import { SUITES, keyPointScores, keyPointWarnings } from './reference-engine.mjs';
 import { deepEqual } from './mini-json-schema.mjs';
 
 const dir = join(dirname(fileURLToPath(import.meta.url)), '..');
 const verbose = process.argv.includes('--verbose');
-const SUITE_ORDER = ['item-scoring', 'lesson-score', 'stars', 'streak', 'local-date', 'warmup-selection', 'build-tray'];
+const SUITE_ORDER = ['item-scoring', 'lesson-score', 'stars', 'streak', 'local-date', 'warmup-selection', 'build-tray',
+  'sort-into-groups', 'key-point-pictures'];
 
 let failed = 0;
 let total = 0;
@@ -39,6 +40,44 @@ for (const suite of SUITE_ORDER) {
   console.log(`${suite.padEnd(18)} ${pass}/${file.cases.length} khớp`);
 }
 console.log(failed === 0 ? `\nOK: ${total}/${total} case khớp bản cài tham chiếu` : `\nLỖI: ${failed}/${total} case lệch`);
+
+// derived.key_point_scores là ma trận điểm bước 2 (số từ chung), tính lại bằng bản cài tham chiếu.
+// Đây là số mà cờ --key-points của content-cli phải in và là cơ sở của cảnh báo key_point_picture (SK-069 mục 7).
+{
+  const file = JSON.parse(readFileSync(join(dir, 'key-point-pictures.json'), 'utf8'));
+  let bad = 0;
+  for (const c of file.cases) {
+    const want = keyPointScores(c.input.key_points, c.input.groups);
+    if (!deepEqual(c.derived?.key_point_scores, want)) {
+      bad++;
+      failed++;
+      console.log(`  ĐIỂM ${c.id}: derived.key_point_scores ghi ${JSON.stringify(c.derived?.key_point_scores)}, tính lại ra ${JSON.stringify(want)}`);
+    }
+  }
+  console.log(bad === 0
+    ? `key-point-pictures   ${file.cases.length}/${file.cases.length} ma trận điểm khớp`
+    : `LỖI: ${bad} case có ma trận điểm lệch`);
+
+  // Cảnh báo key_point_picture (SK-069 mục 7, Quyết định 5 và 8). Case nào ghi derived.key_point_warnings
+  // thì phải khớp; các case khác chỉ in ra, để dev viết unit test TypeScript theo cùng một oracle.
+  let badWarn = 0;
+  const fires = [];
+  for (const c of file.cases) {
+    const want = keyPointWarnings(c.input.key_points, c.input.groups);
+    const n = c.id.slice(-3);
+    if (want.no_shared_words.length) fires.push(`${n} no_shared_words ý ${want.no_shared_words.join(',')}`);
+    for (const s of want.same_best_group) fires.push(`${n} same_best_group ô ${s.group} ← ý ${s.key_points.join(',')}`);
+    if (c.derived?.key_point_warnings && !deepEqual(c.derived.key_point_warnings, want)) {
+      badWarn++;
+      failed++;
+      console.log(`  CẢNH BÁO ${c.id}: derived.key_point_warnings ghi ${JSON.stringify(c.derived.key_point_warnings)}, tính lại ra ${JSON.stringify(want)}`);
+    }
+  }
+  const pinned = file.cases.filter((c) => c.derived?.key_point_warnings).length;
+  console.log(badWarn === 0
+    ? `key-point-pictures   ${pinned} case ghim cảnh báo, khớp; chỉ số ý tính từ 0 — nổ ở: ${fires.join(' · ')}`
+    : `LỖI: ${badWarn} case có cảnh báo lệch`);
+}
 
 // Độ nhạy ngưỡng: case nào ra kết quả khác nhau giữa 4/6 (PRD) và 5/6 (đề xuất) thì phải ghim
 // rules.pass_threshold, để khi Duy đổi default_rules thì case đó không âm thầm đổi nghĩa.

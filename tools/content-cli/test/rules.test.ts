@@ -149,6 +149,27 @@ describe("content/rules.json", () => {
     }
   });
 
+  test("SK-071: max_tries_by_format nhận khoá sort_into_groups (Quyết định 9); authoring.play_types chỉ nhận build_tray, sort_into_groups", () => {
+    const dir = mkdtempSync(path.join(tmpdir(), "rules-sort-"));
+    try {
+      const file = path.join(dir, "rules.json");
+      const withExplorer = (explorer: Record<string, unknown>) => JSON.stringify({ ...rules, explorer: { ...rules!.explorer, ...explorer } });
+      writeFileSync(file, withExplorer({ max_tries_by_format: { true_false: 1, sort_into_groups: 2 } }));
+      assert.deepEqual(loadRules(file).errors, []);
+      writeFileSync(file, withExplorer({ max_tries_by_format: { sort_into_groups: 0 } }));
+      assert.ok(loadRules(file).errors.some((error) => error.pointer === "/explorer/max_tries_by_format/sort_into_groups"));
+      const authoring = rules!.explorer!.authoring as Record<string, unknown>;
+      writeFileSync(file, withExplorer({ authoring: { ...authoring, play_types: ["sort_into_groups", "build_tray"] } }));
+      assert.deepEqual(loadRules(file).errors, []);
+      for (const value of [["hotspot_image"], [], ["build_tray", "build_tray"]]) {
+        writeFileSync(file, withExplorer({ authoring: { ...authoring, play_types: value } }));
+        assert.ok(loadRules(file).errors.some((error) => error.pointer.startsWith("/explorer/authoring/play_types")), JSON.stringify(value));
+      }
+    } finally {
+      rmSync(dir, { recursive: true, force: true });
+    }
+  });
+
   for (const group of AGE_GROUPS) {
     test(`${group}.authoring trùng bảng Đặc tả của SK-026`, () => {
       assert.deepEqual(rules![group]!.authoring, AUTHORING[group]);

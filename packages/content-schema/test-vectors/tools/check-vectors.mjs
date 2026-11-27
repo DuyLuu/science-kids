@@ -25,6 +25,7 @@ const PKG = join(DIR, '..');
 const REPO = join(PKG, '..', '..');
 const TICKET = join(REPO, 'docs', 'backlog', 'SK-003-scoring-test-vectors-v1.md');
 const TICKET_SK012 = join(REPO, 'docs', 'backlog', 'SK-012-ios-lesson-player.md');
+const TICKET_SK071 = join(REPO, 'docs', 'backlog', 'SK-071-explorer-play-sort-into-groups.md');
 const FIXTURE_L1 = join(PKG, 'fixtures', 'valid', 'discoverer', 'an-uong-lanh-manh', '01-thuc-an-cho-ta-nhung-gi.json');
 
 const args = process.argv.slice(2);
@@ -49,12 +50,17 @@ const SUITES = {
   'warmup-selection': { fn: 'select_warmup', min: 10, platforms: ['server', 'app_offline'] },
   // SK-012; luật ở SK-012 T1–T4 và quyết định 3 (Duy chốt 29/10). SK-003 đòi ≥ 20 case; SK-072 nâng lên 39 cũ + 12 mới.
   'build-tray': { fn: 'build_tray', min: 51, platforms: ['app'] },
+  // SK-071 phạm vi tester: ít nhất 12 case cho Chơi Explorer "xếp vào giỏ".
+  'sort-into-groups': { fn: 'sort_into_groups', min: 12, platforms: ['app'] },
+  // SK-069 mục 7: ít nhất 8 case; chạy ở app (Swift KeyPointPictures.match) và ở tools (TypeScript của content-cli).
+  'key-point-pictures': { fn: 'key_point_pictures', min: 8, platforms: ['app', 'tools'] },
 };
 const REQUIRED_FILES = [...Object.keys(SUITES).map((s) => `${s}.json`), 'vector.schema.json', 'README.md'];
 // D1–D6 của PM (ticket), T1–T6 của tester (ghi trong ticket, mục "Quyết định đã ghi").
 const KNOWN_DECISIONS = [
   ...['D1', 'D2', 'D3', 'D4', 'D5', 'D6', 'T1', 'T2', 'T3', 'T4', 'T5', 'T6'].map((d) => `SK-003/${d}`),
   ...['T1', 'T2', 'T3', 'T4'].map((d) => `SK-012/${d}`), // tester, mục "Vector mâm cơm" của SK-012
+  ...['T1', 'T2', 'T3', 'T4'].map((d) => `SK-071/${d}`), // tester, mục "Vector xếp vào giỏ" của SK-071
 ];
 // Khoá rules được phép ghi lại đúng bằng default_rules: case nào phụ thuộc ngưỡng 4/6 hay 5/6 thì ghim
 // pass_threshold, để khi Duy đổi default_rules thì case đó không âm thầm đổi nghĩa.
@@ -62,7 +68,7 @@ const PINNABLE_RULES = new Set(['pass_threshold']);
 const SLOT_ORDER = ['recent', 'week', 'month', 'fill', 'recent_second', 'prior_knowledge']; // T6
 const SK001_FORMATS = ['single_choice', 'multi_choice', 'true_false', 'fill_blank_bank', 'order_sequence', 'picture_bar_chart'];
 const VI_CHARS = /[àáạảãâầấậẩẫăằắặẳẵèéẹẻẽêềếệểễìíịỉĩòóọỏõôồốộổỗơờớợởỡùúụủũưừứựửữỳýỵỷỹđ]/i;
-const CASE_REF = /\b(item-scoring|lesson-score|stars|streak|local-date|warmup-selection|build-tray)-\d{3}\b/g;
+const CASE_REF = /\b(item-scoring|lesson-score|stars|streak|local-date|warmup-selection|build-tray|sort-into-groups|key-point-pictures)-\d{3}\b/g;
 
 // ------------------------------------------------------------------ báo lỗi
 const errors = [];
@@ -151,6 +157,7 @@ step('default_rules giống nhau ở mọi file', defaultRef ? 'có' : 'không �
 const ticketTexts = {
   'SK-003': existsSync(TICKET) ? readFileSync(TICKET, 'utf8') : null,
   'SK-012': existsSync(TICKET_SK012) ? readFileSync(TICKET_SK012, 'utf8') : null,
+  'SK-071': existsSync(TICKET_SK071) ? readFileSync(TICKET_SK071, 'utf8') : null,
 };
 for (const [k, v] of Object.entries(ticketTexts)) if (!v) warn(`Không thấy ticket ${k}: bỏ bước đối chiếu decision của ${k} với ticket.`);
 const allIds = new Set();
@@ -437,6 +444,27 @@ step('item-scoring dùng tên trường SK-001', `${contractChecked} trường; 
 // ------------------------------------------------------------------ 7. expected tự nhất quán (bất biến, không phải luật)
 const effective = (data, c) => ({ ...data.default_rules, ...(c.rules ?? {}) });
 let invariantCases = 0;
+// Cảnh báo key_point_picture (SK-069 mục 7, Quyết định 5 và 8) tính thẳng từ ma trận điểm S.
+// Viết lại ở đây, không gọi reference-engine.mjs, để hai công cụ là hai đường tính độc lập.
+function warningsFromScores(scores) {
+  const noShared = [];
+  const best = [];
+  scores.forEach((row, i) => {
+    if (!row.some((s) => s >= 2)) noShared.push(i); // max_j S[i][j] < 2; hàng rỗng (không có ô) cũng tính
+    const own = i < row.length ? row[i] : 0;
+    const pairs = [];
+    row.forEach((s, j) => { if (s >= 2 && (j === i || s > own)) pairs.push({ s, j }); }); // lọc như bước 3
+    pairs.sort((a, b) => (b.s - a.s) || (Math.abs(i - a.j) - Math.abs(i - b.j)) || (b.j - a.j));
+    best.push(pairs.length ? pairs[0].j : null); // ý không có cặp nào thì không xét
+  });
+  const byGroup = new Map();
+  best.forEach((j, i) => { if (j !== null) byGroup.set(j, [...(byGroup.get(j) ?? []), i]); });
+  return {
+    no_shared_words: noShared,
+    same_best_group: [...byGroup.entries()].filter(([, ids]) => ids.length >= 2)
+      .sort((a, b) => a[0] - b[0]).map(([group, ids]) => ({ group, key_points: ids })),
+  };
+}
 const INVARIANTS = {
   'item-scoring'(c, r, fail) {
     const e = c.expected;
@@ -509,6 +537,71 @@ const INVARIANTS = {
     else if (e.tray.length === 0) want = 'start';
     else want = fill ? 'start' : `missing.${missing[0]}`;
     if (e.message !== want) fail('/expected/message', `theo thứ tự lời nhắn SK-072 A phải là ${want}, vector ghi ${e.message}`);
+  },
+  // SK-071: luật cốt lõi của Duy 25/11 viết thành bất biến, không phải chạy lại engine.
+  'sort-into-groups'(c, r, fail) {
+    const b = c.input.block;
+    const groupOf = new Map(b.items.map((i) => [i.key, i.group]));
+    const gKeys = b.groups.map((g) => g.key);
+    if (new Set(gKeys).size !== gKeys.length) fail('/input/block/groups', 'key giỏ bị trùng');
+    if (new Set(groupOf.keys()).size !== b.items.length) fail('/input/block/items', 'key thẻ bị trùng');
+    for (const i of b.items) if (!gKeys.includes(i.group)) fail('/input/block/items', `thẻ ${i.key} trỏ tới giỏ không có (${i.group})`);
+    for (const g of gKeys) if (!b.items.some((i) => i.group === g)) fail('/input/block/groups', `giỏ ${g} không có thẻ nào (luật authoring Explorer của SK-071)`);
+    const actionKeys = c.input.actions.flatMap((a) => ('pick' in a ? [a.pick] : 'drag' in a ? [a.drag] : []));
+    if (c.input.actions.some((a) => 'remove' in a || 'unplace' in a)) {
+      fail('/input/actions', 'không được có hành động bỏ thẻ ra khỏi giỏ (SK-071 luật cốt lõi 2)');
+    }
+    const e = c.expected;
+    if ('error' in e) return;
+    // Luật cốt lõi 1: thẻ chỉ nằm trong giỏ của chính nó, không bao giờ trong giỏ sai.
+    for (const p of e.placed) {
+      if (groupOf.get(p.item) !== p.group) fail('/expected/placed', `${p.item} nằm trong giỏ ${p.group} nhưng giỏ của nó là ${groupOf.get(p.item)}: thẻ sai không bao giờ vào giỏ`);
+    }
+    const placedItems = e.placed.map((p) => p.item);
+    if (new Set(placedItems).size !== placedItems.length) fail('/expected/placed', 'một thẻ nằm trong giỏ hai lần');
+    // Luật cốt lõi 2: thẻ đã vào giỏ không bao giờ ra lại; placed khởi đầu phải là tiền tố của placed cuối.
+    c.input.placed.forEach((p, j) => {
+      if (!deepEqual(e.placed[j], p)) fail('/expected/placed', `thẻ ${p.item} đã trong giỏ lúc bắt đầu nhưng kết quả không giữ nguyên vị trí ${j}: không có cách bỏ thẻ ra`);
+    });
+    if (e.held !== null && placedItems.includes(e.held)) fail('/expected/held', 'thẻ đang nhấc không được là thẻ đã trong giỏ');
+    if (e.held !== null && !groupOf.has(e.held)) fail('/expected/held', 'thẻ đang nhấc không thuộc block');
+    if (e.done !== (e.placed.length === b.items.length)) fail('/expected/done', 'done đúng bằng "mọi thẻ đã vào giỏ"');
+    if (e.done && e.message !== 'done') fail('/expected/message', 'xong thì lời nhắn là done (thắng mọi khoá khác)');
+    if (!e.done && e.message === 'done') fail('/expected/message', 'chưa xếp hết mà lời nhắn là done');
+    for (const [k, n] of Object.entries(e.wrong_counts)) {
+      if (!groupOf.has(k)) fail('/expected/wrong_counts', `${k} không phải thẻ của block`);
+      if (!Number.isInteger(n) || n < 1) fail('/expected/wrong_counts', `${k} có số lần sai không hợp lệ`);
+    }
+    // Luật cốt lõi 4: số lần sai không chặn việc xong, và mọi thẻ đều có đúng một giỏ nên bé không kẹt.
+    const want = b.items.map((i) => i.key).filter((k) => !placedItems.includes(k) && (e.wrong_counts[k] ?? 0) >= r.max_tries);
+    if (!deepEqual(e.hinted, want)) fail('/expected/hinted', `phải là thẻ chưa xếp đã sai ≥ max_tries (${r.max_tries}) lần, theo thứ tự thẻ trong block: ${JSON.stringify(want)}`);
+    const touched = new Set([...actionKeys, ...c.input.placed.map((p) => p.item), ...(c.input.held ? [c.input.held] : [])]);
+    for (const k of Object.keys(e.wrong_counts)) if (!touched.has(k)) fail('/expected/wrong_counts', `${k} chưa bao giờ được chạm trong case này`);
+  },
+  // SK-069 mục 7: kết quả là chỉ số ô, mỗi ô nhiều nhất một ý; derived.key_point_scores là ma trận điểm.
+  'key-point-pictures'(c, _r, fail) {
+    const nPoints = c.input.key_points.length;
+    const nGroups = c.input.groups.length;
+    const e = c.expected;
+    if (!Array.isArray(e) || e.length !== nPoints) { fail('/expected', `phải là mảng dài bằng key_points (${nPoints})`); return; }
+    const used = e.filter((x) => x !== null);
+    if (new Set(used).size !== used.length) fail('/expected', 'hai ý chính cùng lấy một ô: bước 3 và 4 chỉ phát mỗi ô một lần');
+    for (const j of used) if (j < 0 || j >= nGroups) fail('/expected', `chỉ số ô ${j} nằm ngoài số ô (${nGroups})`);
+    // Chỉ hết ô mới được null: số ý được ghép phải bằng min(số ý, số ô).
+    if (used.length !== Math.min(nPoints, nGroups)) fail('/expected', `phải ghép đúng ${Math.min(nPoints, nGroups)} ý; bước 4 chỉ trả null khi hết ô`);
+    const scores = c.derived?.key_point_scores;
+    if (!scores) { fail('/derived/key_point_scores', 'case phải ghi ma trận điểm để người đọc kiểm'); return; }
+    if (scores.length !== nPoints || scores.some((row) => row.length !== nGroups)) {
+      fail('/derived/key_point_scores', `ma trận phải là ${nPoints} hàng × ${nGroups} cột`);
+      return;
+    }
+    // SK-069 Quyết định 5 và 8: hai cảnh báo của validate tính trên ma trận điểm, không suy từ kết quả ghép.
+    // Case nào ghi derived.key_point_warnings thì phải khớp số tính lại ở đây (đường tính thứ hai nằm ở
+    // run-reference.mjs, chạy từ chữ EN qua bản cài tham chiếu).
+    const w = c.derived?.key_point_warnings;
+    if (w && !deepEqual(w, warningsFromScores(scores))) {
+      fail('/derived/key_point_warnings', `tính lại từ ma trận điểm ra ${JSON.stringify(warningsFromScores(scores))}`);
+    }
   },
   'lesson-score'(c, r, fail) {
     const e = c.expected;
@@ -737,6 +830,59 @@ const COVERAGE = [
       return i.block.success_when === 'fill_no_limit' && i.tray.length === i.block.capacity && e.success === false; }],
   ['build-tray', 'cả hai giá trị success_when đều có case', ['build-tray-003', 'build-tray-040'],
     (id) => ['all_required_and_no_limit', 'fill_no_limit'].includes(byId.get(id)?.c.input.block.success_when)],
+  // SK-071 phạm vi tester: danh sách ca bắt buộc của dạng Chơi "xếp vào giỏ".
+  ['sort-into-groups', 'xếp đúng: thẻ vào giỏ, app đọc tên giỏ', ['sort-into-groups-003', 'sort-into-groups-012'],
+    (id) => { const e = byId.get(id).c.expected; return e.placed.length === 1 && e.message.startsWith('right.'); }],
+  ['sort-into-groups', 'xếp sai: placed không đổi, thẻ vẫn chưa xếp, đọc feedback', ['sort-into-groups-004', 'sort-into-groups-013'],
+    (id) => { const { input: i, expected: e } = byId.get(id).c;
+      return deepEqual(e.placed, i.placed) && e.held === null && e.message.startsWith('wrong.') && Object.values(e.wrong_counts).reduce((a, b) => a + b, 0) === 1; }],
+  ['sort-into-groups', 'sai hai lần thì giỏ đúng sáng lên', ['sort-into-groups-005'],
+    (id) => byId.get(id).c.expected.hinted.length === 1],
+  ['sort-into-groups', 'chạm giỏ khi chưa nhấc thẻ', ['sort-into-groups-007'],
+    (id) => byId.get(id).c.expected.message === 'pick_first'],
+  ['sort-into-groups', 'nhấc thẻ khác thay thẻ đang nhấc', ['sort-into-groups-008']],
+  ['sort-into-groups', 'xong: mọi thẻ vào giỏ → done', ['sort-into-groups-009', 'sort-into-groups-010', 'sort-into-groups-016'],
+    (id) => byId.get(id).c.expected.done === true],
+  ['sort-into-groups', 'thứ tự xếp được giữ trong placed (hai ca cùng tập thẻ, khác thứ tự)', ['sort-into-groups-009', 'sort-into-groups-010'],
+    (id) => { const a = byId.get('sort-into-groups-009').c.expected.placed; const b = byId.get('sort-into-groups-010').c.expected.placed;
+      return !deepEqual(a, b) && deepEqual([...a].map((p) => p.item).sort(), [...b].map((p) => p.item).sort()) && byId.has(id); }],
+  ['sort-into-groups', 'thẻ đã vào giỏ bị khoá: chạm và kéo đều không bỏ ra được', ['sort-into-groups-011', 'sort-into-groups-015'],
+    (id) => { const { input: i, expected: e } = byId.get(id).c; return deepEqual(e.placed, i.placed) && e.message.startsWith('locked.'); }],
+  ['sort-into-groups', 'kéo thả ra ngoài giỏ: về kệ, không tính lần sai', ['sort-into-groups-014'],
+    (id) => deepEqual(byId.get(id).c.expected.wrong_counts, {}) && byId.get(id).c.expected.message.startsWith('shelf.')],
+  ['sort-into-groups', 'mười lần sai rồi vẫn tới done (không bao giờ kẹt)', ['sort-into-groups-016'],
+    (id) => { const e = byId.get(id).c.expected; return e.done === true && Object.values(e.wrong_counts).reduce((a, b) => a + b, 0) >= 10; }],
+  ['sort-into-groups', 'giỏ không giới hạn số thẻ: ba thẻ cùng một giỏ', ['sort-into-groups-018'],
+    (id) => { const e = byId.get(id).c.expected; const n = {}; for (const p of e.placed) n[p.group] = (n[p.group] ?? 0) + 1; return Math.max(...Object.values(n)) >= 3; }],
+  ['sort-into-groups', 'chơi tiếp từ trạng thái đã lưu (placed và held khởi đầu)', ['sort-into-groups-019'],
+    (id) => byId.get(id).c.input.placed.length > 0 && byId.get(id).c.input.held !== null],
+  ['sort-into-groups', 'ngưỡng sáng giỏ lấy từ rules.max_tries (3 thì sai 2 lần chưa sáng)', ['sort-into-groups-020', 'sort-into-groups-021'],
+    (id) => R(id).max_tries === 3],
+  ['sort-into-groups', 'khoá lạ → unknown_item, unknown_group', ['sort-into-groups-023', 'sort-into-groups-024'],
+    (id) => ['unknown_item', 'unknown_group'].includes(byId.get(id).c.expected.error)],
+  ['sort-into-groups', 'trạng thái khởi đầu hỏng → invalid_placed', ['sort-into-groups-025', 'sort-into-groups-026', 'sort-into-groups-027'],
+    (id) => byId.get(id).c.expected.error === 'invalid_placed'],
+  ['sort-into-groups', 'không có hành động "bỏ thẻ ra" ở bất kỳ case nào', ['sort-into-groups-001'],
+    () => (byId.get('sort-into-groups-001') ? (files['sort-into-groups']?.cases ?? []).every((x) => x.input.actions.every((a) => 'pick' in a || 'basket' in a || 'drag' in a)) : false)],
+  // SK-069 mục 7.
+  ['key-point-pictures', 'bài thật, ô nhắc lại đứng đầu không cướp ý nào', ['key-point-pictures-001', 'key-point-pictures-002', 'key-point-pictures-003'],
+    (id) => deepEqual(byId.get(id).c.expected, [1, 2, 3])],
+  ['key-point-pictures', 'hoà điểm: |i − j| nhỏ thắng, rồi j lớn thắng', ['key-point-pictures-006', 'key-point-pictures-007']],
+  ['key-point-pictures', 'ô cùng thứ tự chỉ mất khi ô khác HƠN điểm, hoà thì giữ', ['key-point-pictures-008', 'key-point-pictures-009']],
+  ['key-point-pictures', 'hai ý tranh cùng một ô', ['key-point-pictures-010']],
+  // SK-069 Quyết định 5 và 8: ba case ghim sẵn kết quả hai cảnh báo để TS và Swift dùng chung một oracle.
+  ['key-point-pictures', 'cảnh báo no_shared_words và same_best_group ghim ở vector',
+    ['key-point-pictures-005', 'key-point-pictures-010', 'key-point-pictures-011'],
+    (id) => {
+      const w = byId.get(id).c.derived?.key_point_warnings;
+      return !!w && (w.no_shared_words.length > 0 || w.same_best_group.length > 0);
+    }],
+  ['key-point-pictures', 'dưới ngưỡng hai từ chung → bước 4 phát ô cùng thứ tự', ['key-point-pictures-005', 'key-point-pictures-011'],
+    (id) => byId.get(id).c.derived.key_point_scores.every((row) => row.every((x) => x < 2))],
+  ['key-point-pictures', 'không có ô nào, hoặc ít ô hơn ý → null', ['key-point-pictures-004', 'key-point-pictures-005'],
+    (id) => byId.get(id).c.expected.includes(null)],
+  ['key-point-pictures', 'cắt đuôi (rivers/river, flowing/flowed) và ca "flies" không gộp với "fly"', ['key-point-pictures-012', 'key-point-pictures-013']],
+  ['key-point-pictures', 'gạch nối tách hai từ, từ dừng bị bỏ', ['key-point-pictures-002', 'key-point-pictures-014']],
 ];
 let covered = 0;
 for (const [suite, need, ids, pred] of COVERAGE) {

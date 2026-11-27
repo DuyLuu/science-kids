@@ -1,0 +1,375 @@
+{
+  "$schema": "./vector.schema.json",
+  "suite": "sort-into-groups",
+  "version": 1,
+  "source": "docs/backlog/SK-071-explorer-play-sort-into-groups.md (mục \"Luật cốt lõi\" bốn luật Duy chốt 25/11, mục \"Luật chơi và chấm\", phạm vi tester, tiêu chí nghiệm thu bước 1); SK-026 mục sort_into_groups; canvas design/play-ui/project/Explorer-Play.dc.html; luật kéo của SK-073 mục A, B",
+  "function": "sort_into_groups(block, placed, held, actions, rules) -> {placed[], held, wrong_counts, hinted[], done, message} | {error}",
+  "platforms": [
+    "app"
+  ],
+  "notes": [
+    "block chỉ gồm phần luật: groups[].key theo thứ tự hiện trên màn, items[].key và items[].group. Chữ hiển thị (label, image, feedback, messages) bỏ đi. Luật authoring Explorer của SK-071: 2–3 giỏ, 4–6 thẻ, mỗi giỏ ít nhất một thẻ, không có vai trò (role) và không có nhóm limit, không có capacity.",
+    "placed là các thẻ đã nằm trong giỏ lúc bắt đầu, theo thứ tự đã xếp; held là thẻ đang được nhấc (null khi không có). Hai trường này rỗng khi bé vào màn lần đầu; khác rỗng khi app khôi phục trạng thái.",
+    "actions là chuỗi thao tác của bé, chạy lần lượt rồi tính trạng thái cuối. Mỗi thao tác là một trong ba dạng: {\"pick\": \"<thẻ>\"} chạm một thẻ; {\"basket\": \"<giỏ>\"} chạm một giỏ; {\"drag\": \"<thẻ>\", \"to\": \"<giỏ>\"} kéo thẻ thả vào giỏ, với to = null nghĩa là thả ra ngoài mọi giỏ. Không có thao tác \"bỏ thẻ ra khỏi giỏ\": luật cốt lõi của Duy 25/11 nói không có cách nào bỏ ra.",
+    "Luật một thao tác. pick thẻ đã trong giỏ: chỉ đọc lại tên (locked), không nhấc lên. pick thẻ trên kệ: thẻ thành held. basket khi chưa nhấc thẻ: pick_first. basket đúng giỏ của thẻ đang nhấc: thẻ vào giỏ, khoá ở đó, held về null. basket sai giỏ: thẻ KHÔNG vào giỏ, placed không đổi, held về null (thẻ trượt về kệ, bé chạm lại để thử tiếp), wrong_counts của thẻ tăng 1. drag thẻ đã trong giỏ: không đổi gì (locked). drag thẻ trên kệ: như pick rồi basket; to = null thì về kệ, không tính lần sai.",
+    "wrong_counts chỉ liệt kê thẻ đã sai ít nhất một lần, theo thứ tự thẻ trong block; app lưu cục bộ cho PM xem sau playtest, không gửi lên server. hinted là các thẻ chưa xếp đã sai từ rules.max_tries lần trở lên: giỏ đúng của thẻ đó sáng lên khi bé cầm thẻ, bé vẫn phải tự xếp. Thẻ vào giỏ rồi thì rời khỏi hinted.",
+    "message là khoá lời nhắn, không phải chữ: start (chưa có thao tác nào), pick.<thẻ>, locked.<thẻ>, pick_first, right.<giỏ>, wrong.<thẻ> (linh vật đọc feedback của thẻ), shelf.<thẻ>, done. done thắng mọi khoá khác: khi mọi thẻ đã vào giỏ thì message là done và màn hiện mũi tên sang Quiz.",
+    "Chơi không tính sao; xong thì cộng XP xp_game_complete như khay cũ (ngoài phạm vi hàm này). Không có món bẫy, không có \"hết chỗ\", không có luật \"đủ mỗi nhóm một món\": đó là khay build_tray của Discoverer, giữ ở bộ build-tray.",
+    "Lỗi: unknown_item (khoá thẻ không có trong block, ở placed, held hay actions), unknown_group (khoá giỏ không có trong block), invalid_placed (trạng thái khởi đầu hỏng: thẻ trùng trong giỏ, thẻ nằm sai giỏ của nó, hoặc held là thẻ đã trong giỏ). Mỗi case lỗi chỉ có đúng một lỗi."
+  ],
+  "default_rules": {
+    "max_tries": 2,
+    "partial_order_min": null,
+    "pass_threshold": {
+      "num": 5,
+      "den": 6
+    },
+    "mastery_gap_days": 1,
+    "rest_days_per_week": 1,
+    "warmup": {
+      "min": 2,
+      "max": 3,
+      "week": {
+        "target": 7,
+        "min": 5,
+        "max": 10
+      },
+      "month": {
+        "target": 30,
+        "min": 21,
+        "max": 45
+      },
+      "exclude_dok": [
+        3
+      ]
+    }
+  },
+  "cases": [
+    {
+      "id": "sort-into-groups-001",
+      "description": "Vào màn Chơi, chưa chạm gì: chưa thẻ nào trong giỏ, không thẻ nào đang nhấc, lời nhắn là câu mở đầu `start`. Không có khái niệm \"hết chỗ\" nên không có cờ nào khác.",
+      "status": "confirmed",
+      "input": {
+        "block": {"groups":[{"key":"sort_walk"},{"key":"sort_fly"},{"key":"sort_swim"}],"items":[{"key":"sort_dog","group":"sort_walk"},{"key":"sort_cat","group":"sort_walk"},{"key":"sort_parakeet","group":"sort_fly"},{"key":"sort_goldfish","group":"sort_swim"}]},
+        "placed": [],
+        "held": null,
+        "actions": []
+      },
+      "expected": {"placed":[],"held":null,"wrong_counts":{},"hinted":[],"done":false,"message":"start"}
+    },
+    {
+      "id": "sort-into-groups-002",
+      "description": "Chạm một thẻ trên kệ: thẻ được nhấc lên (held) và app đọc tên thẻ (`pick.<thẻ>`). Chưa xếp gì nên placed vẫn rỗng.",
+      "status": "confirmed",
+      "input": {
+        "block": {"groups":[{"key":"sort_walk"},{"key":"sort_fly"},{"key":"sort_swim"}],"items":[{"key":"sort_dog","group":"sort_walk"},{"key":"sort_cat","group":"sort_walk"},{"key":"sort_parakeet","group":"sort_fly"},{"key":"sort_goldfish","group":"sort_swim"}]},
+        "placed": [],
+        "held": null,
+        "actions": [{"pick":"sort_cat"}]
+      },
+      "expected": {"placed":[],"held":"sort_cat","wrong_counts":{},"hinted":[],"done":false,"message":"pick.sort_cat"}
+    },
+    {
+      "id": "sort-into-groups-003",
+      "description": "Chạm thẻ rồi chạm đúng giỏ của nó: thẻ vào giỏ và khoá ở đó, không còn thẻ nào đang nhấc, app đọc tên giỏ (`right.<giỏ>`).",
+      "status": "confirmed",
+      "input": {
+        "block": {"groups":[{"key":"sort_walk"},{"key":"sort_fly"},{"key":"sort_swim"}],"items":[{"key":"sort_dog","group":"sort_walk"},{"key":"sort_cat","group":"sort_walk"},{"key":"sort_parakeet","group":"sort_fly"},{"key":"sort_goldfish","group":"sort_swim"}]},
+        "placed": [],
+        "held": null,
+        "actions": [{"pick":"sort_cat"},{"basket":"sort_walk"}]
+      },
+      "expected": {"placed":[{"item":"sort_cat","group":"sort_walk"}],"held":null,"wrong_counts":{},"hinted":[],"done":false,"message":"right.sort_walk"}
+    },
+    {
+      "id": "sort-into-groups-004",
+      "description": "Luật cốt lõi (Duy 25/11): chạm thẻ rồi chạm giỏ sai thì thẻ KHÔNG vào giỏ. placed không đổi, thẻ trở lại kệ ở trạng thái chưa xếp (held về null), số lần sai của thẻ tăng lên 1 và linh vật đọc `feedback` của thẻ đó (`wrong.<thẻ>`).",
+      "status": "confirmed",
+      "input": {
+        "block": {"groups":[{"key":"sort_walk"},{"key":"sort_fly"},{"key":"sort_swim"}],"items":[{"key":"sort_dog","group":"sort_walk"},{"key":"sort_cat","group":"sort_walk"},{"key":"sort_parakeet","group":"sort_fly"},{"key":"sort_goldfish","group":"sort_swim"}]},
+        "placed": [],
+        "held": null,
+        "actions": [{"pick":"sort_cat"},{"basket":"sort_fly"}]
+      },
+      "expected": {"placed":[],"held":null,"wrong_counts":{"sort_cat":1},"hinted":[],"done":false,"message":"wrong.sort_cat"}
+    },
+    {
+      "id": "sort-into-groups-005",
+      "description": "Cùng một thẻ xếp sai lần thứ hai (max_tries mặc định là 2): giỏ đúng của thẻ sáng lên, tức thẻ có trong `hinted`. Bé vẫn phải tự xếp, thẻ vẫn chưa vào giỏ nào.",
+      "status": "confirmed",
+      "input": {
+        "block": {"groups":[{"key":"sort_walk"},{"key":"sort_fly"},{"key":"sort_swim"}],"items":[{"key":"sort_dog","group":"sort_walk"},{"key":"sort_cat","group":"sort_walk"},{"key":"sort_parakeet","group":"sort_fly"},{"key":"sort_goldfish","group":"sort_swim"}]},
+        "placed": [],
+        "held": null,
+        "actions": [{"pick":"sort_cat"},{"basket":"sort_fly"},{"pick":"sort_cat"},{"basket":"sort_swim"}]
+      },
+      "expected": {"placed":[],"held":null,"wrong_counts":{"sort_cat":2},"hinted":["sort_cat"],"done":false,"message":"wrong.sort_cat"}
+    },
+    {
+      "id": "sort-into-groups-006",
+      "description": "Sau hai lần sai, bé xếp đúng: thẻ vào giỏ, `hinted` rỗng trở lại (giỏ hết sáng vì thẻ đã xong), nhưng số lần sai vẫn giữ 2 để PM xem lại sau playtest.",
+      "status": "confirmed",
+      "input": {
+        "block": {"groups":[{"key":"sort_walk"},{"key":"sort_fly"},{"key":"sort_swim"}],"items":[{"key":"sort_dog","group":"sort_walk"},{"key":"sort_cat","group":"sort_walk"},{"key":"sort_parakeet","group":"sort_fly"},{"key":"sort_goldfish","group":"sort_swim"}]},
+        "placed": [],
+        "held": null,
+        "actions": [{"pick":"sort_cat"},{"basket":"sort_fly"},{"pick":"sort_cat"},{"basket":"sort_swim"},{"pick":"sort_cat"},{"basket":"sort_walk"}]
+      },
+      "expected": {"placed":[{"item":"sort_cat","group":"sort_walk"}],"held":null,"wrong_counts":{"sort_cat":2},"hinted":[],"done":false,"message":"right.sort_walk"}
+    },
+    {
+      "id": "sort-into-groups-007",
+      "description": "Chạm giỏ khi chưa nhấc thẻ nào: không có gì đổi, app nhắc \"Em chạm một hình trước nhé\" (`pick_first`). Không tính là một lần sai.",
+      "status": "confirmed",
+      "input": {
+        "block": {"groups":[{"key":"sort_walk"},{"key":"sort_fly"},{"key":"sort_swim"}],"items":[{"key":"sort_dog","group":"sort_walk"},{"key":"sort_cat","group":"sort_walk"},{"key":"sort_parakeet","group":"sort_fly"},{"key":"sort_goldfish","group":"sort_swim"}]},
+        "placed": [],
+        "held": null,
+        "actions": [{"basket":"sort_fly"}]
+      },
+      "expected": {"placed":[],"held":null,"wrong_counts":{},"hinted":[],"done":false,"message":"pick_first"}
+    },
+    {
+      "id": "sort-into-groups-008",
+      "description": "Nhấc thẻ khác thay thẻ đang nhấc: chạm chó rồi chạm mèo thì chỉ còn mèo được nhấc; chạm giỏ \"biết đi\" sau đó xếp mèo, chó vẫn nằm trên kệ. Không lần sai nào được ghi.",
+      "status": "confirmed",
+      "input": {
+        "block": {"groups":[{"key":"sort_walk"},{"key":"sort_fly"},{"key":"sort_swim"}],"items":[{"key":"sort_dog","group":"sort_walk"},{"key":"sort_cat","group":"sort_walk"},{"key":"sort_parakeet","group":"sort_fly"},{"key":"sort_goldfish","group":"sort_swim"}]},
+        "placed": [],
+        "held": null,
+        "actions": [{"pick":"sort_dog"},{"pick":"sort_cat"},{"basket":"sort_walk"}]
+      },
+      "expected": {"placed":[{"item":"sort_cat","group":"sort_walk"}],"held":null,"wrong_counts":{},"hinted":[],"done":false,"message":"right.sort_walk"}
+    },
+    {
+      "id": "sort-into-groups-009",
+      "description": "Xếp đúng cả bốn thẻ: `done` bật, lời nhắn đổi sang câu khen `done` (thắng cả `right.<giỏ>` của lần xếp cuối). Lúc này màn Chơi mới hiện mũi tên sang Quiz.",
+      "status": "confirmed",
+      "input": {
+        "block": {"groups":[{"key":"sort_walk"},{"key":"sort_fly"},{"key":"sort_swim"}],"items":[{"key":"sort_dog","group":"sort_walk"},{"key":"sort_cat","group":"sort_walk"},{"key":"sort_parakeet","group":"sort_fly"},{"key":"sort_goldfish","group":"sort_swim"}]},
+        "placed": [],
+        "held": null,
+        "actions": [{"pick":"sort_dog"},{"basket":"sort_walk"},{"pick":"sort_cat"},{"basket":"sort_walk"},{"pick":"sort_parakeet"},{"basket":"sort_fly"},{"pick":"sort_goldfish"},{"basket":"sort_swim"}]
+      },
+      "expected": {"placed":[{"item":"sort_dog","group":"sort_walk"},{"item":"sort_cat","group":"sort_walk"},{"item":"sort_parakeet","group":"sort_fly"},{"item":"sort_goldfish","group":"sort_swim"}],"held":null,"wrong_counts":{},"hinted":[],"done":true,"message":"done"}
+    },
+    {
+      "id": "sort-into-groups-010",
+      "description": "Thứ tự: cùng bốn thẻ như ca sort-into-groups-009 nhưng bé xếp ngược từ cá vàng trở đi. `placed` ghi theo đúng thứ tự bé xếp, không theo thứ tự thẻ trong block, nên hai ca có cùng tập thẻ mà khác mảng kết quả.",
+      "status": "confirmed",
+      "input": {
+        "block": {"groups":[{"key":"sort_walk"},{"key":"sort_fly"},{"key":"sort_swim"}],"items":[{"key":"sort_dog","group":"sort_walk"},{"key":"sort_cat","group":"sort_walk"},{"key":"sort_parakeet","group":"sort_fly"},{"key":"sort_goldfish","group":"sort_swim"}]},
+        "placed": [],
+        "held": null,
+        "actions": [{"pick":"sort_goldfish"},{"basket":"sort_swim"},{"pick":"sort_parakeet"},{"basket":"sort_fly"},{"pick":"sort_cat"},{"basket":"sort_walk"},{"pick":"sort_dog"},{"basket":"sort_walk"}]
+      },
+      "expected": {"placed":[{"item":"sort_goldfish","group":"sort_swim"},{"item":"sort_parakeet","group":"sort_fly"},{"item":"sort_cat","group":"sort_walk"},{"item":"sort_dog","group":"sort_walk"}],"held":null,"wrong_counts":{},"hinted":[],"done":true,"message":"done"}
+    },
+    {
+      "id": "sort-into-groups-011",
+      "description": "Luật cốt lõi: thẻ đã vào giỏ là xong và bị khoá. Chạm lại thẻ trong giỏ chỉ đọc lại tên (`locked.<thẻ>`): thẻ không được nhấc lên, không rời giỏ, placed không đổi. Không có hành động \"bỏ ra\" trong vector này.",
+      "status": "confirmed",
+      "input": {
+        "block": {"groups":[{"key":"sort_walk"},{"key":"sort_fly"},{"key":"sort_swim"}],"items":[{"key":"sort_dog","group":"sort_walk"},{"key":"sort_cat","group":"sort_walk"},{"key":"sort_parakeet","group":"sort_fly"},{"key":"sort_goldfish","group":"sort_swim"}]},
+        "placed": [{"item":"sort_cat","group":"sort_walk"}],
+        "held": null,
+        "actions": [{"pick":"sort_cat"}]
+      },
+      "expected": {"placed":[{"item":"sort_cat","group":"sort_walk"}],"held":null,"wrong_counts":{},"hinted":[],"done":false,"message":"locked.sort_cat"}
+    },
+    {
+      "id": "sort-into-groups-012",
+      "description": "Kéo một thẻ thả vào đúng giỏ: kết quả giống hệt chạm thẻ rồi chạm giỏ (ca sort-into-groups-003). Hai cách chơi phải cho cùng trạng thái.",
+      "status": "confirmed",
+      "input": {
+        "block": {"groups":[{"key":"sort_walk"},{"key":"sort_fly"},{"key":"sort_swim"}],"items":[{"key":"sort_dog","group":"sort_walk"},{"key":"sort_cat","group":"sort_walk"},{"key":"sort_parakeet","group":"sort_fly"},{"key":"sort_goldfish","group":"sort_swim"}]},
+        "placed": [],
+        "held": null,
+        "actions": [{"drag":"sort_parakeet","to":"sort_fly"}]
+      },
+      "expected": {"placed":[{"item":"sort_parakeet","group":"sort_fly"}],"held":null,"wrong_counts":{},"hinted":[],"done":false,"message":"right.sort_fly"}
+    },
+    {
+      "id": "sort-into-groups-013",
+      "description": "Kéo một thẻ thả vào giỏ sai: thẻ trượt về chỗ cũ trên kệ, không vào giỏ dù chỉ một khoảnh khắc; số lần sai tăng 1 và linh vật đọc `feedback`. Giống hệt đường chạm–chạm (ca sort-into-groups-004).",
+      "status": "confirmed",
+      "input": {
+        "block": {"groups":[{"key":"sort_walk"},{"key":"sort_fly"},{"key":"sort_swim"}],"items":[{"key":"sort_dog","group":"sort_walk"},{"key":"sort_cat","group":"sort_walk"},{"key":"sort_parakeet","group":"sort_fly"},{"key":"sort_goldfish","group":"sort_swim"}]},
+        "placed": [],
+        "held": null,
+        "actions": [{"drag":"sort_cat","to":"sort_fly"}]
+      },
+      "expected": {"placed":[],"held":null,"wrong_counts":{"sort_cat":1},"hinted":[],"done":false,"message":"wrong.sort_cat"}
+    },
+    {
+      "id": "sort-into-groups-014",
+      "description": "Kéo rồi thả ra ngoài mọi giỏ (to = null): thẻ về kệ, KHÔNG tính là một lần xếp sai (wrong_counts rỗng), chỉ báo `shelf.<thẻ>`. Đây là ca chống việc đếm nhầm thao tác hụt tay thành lần sai.",
+      "status": "confirmed",
+      "input": {
+        "block": {"groups":[{"key":"sort_walk"},{"key":"sort_fly"},{"key":"sort_swim"}],"items":[{"key":"sort_dog","group":"sort_walk"},{"key":"sort_cat","group":"sort_walk"},{"key":"sort_parakeet","group":"sort_fly"},{"key":"sort_goldfish","group":"sort_swim"}]},
+        "placed": [],
+        "held": null,
+        "actions": [{"drag":"sort_cat","to":null}]
+      },
+      "expected": {"placed":[],"held":null,"wrong_counts":{},"hinted":[],"done":false,"message":"shelf.sort_cat"}
+    },
+    {
+      "id": "sort-into-groups-015",
+      "description": "Giữ và kéo một thẻ đang nằm trong giỏ sang giỏ khác: không nhấc ra được, không đổi gì, chỉ đọc lại tên (`locked.<thẻ>`). Tiêu chí nghiệm thu SK-071 \"xếp đúng con mèo vào Biết đi, rồi kéo con mèo trong giỏ\".",
+      "status": "confirmed",
+      "input": {
+        "block": {"groups":[{"key":"sort_walk"},{"key":"sort_fly"},{"key":"sort_swim"}],"items":[{"key":"sort_dog","group":"sort_walk"},{"key":"sort_cat","group":"sort_walk"},{"key":"sort_parakeet","group":"sort_fly"},{"key":"sort_goldfish","group":"sort_swim"}]},
+        "placed": [{"item":"sort_cat","group":"sort_walk"}],
+        "held": null,
+        "actions": [{"drag":"sort_cat","to":"sort_swim"}]
+      },
+      "expected": {"placed":[{"item":"sort_cat","group":"sort_walk"}],"held":null,"wrong_counts":{},"hinted":[],"done":false,"message":"locked.sort_cat"}
+    },
+    {
+      "id": "sort-into-groups-016",
+      "description": "Luật cốt lõi \"bé không bao giờ kẹt\": mười lần xếp sai liên tiếp trên hai thẻ rồi mới xếp đúng cả bốn thẻ, vẫn tới `done`. Số lần sai được giữ nguyên (mèo 6, chó 4) nhưng không chặn việc hoàn thành, và `hinted` rỗng vì mọi thẻ đã vào giỏ.",
+      "status": "confirmed",
+      "input": {
+        "block": {"groups":[{"key":"sort_walk"},{"key":"sort_fly"},{"key":"sort_swim"}],"items":[{"key":"sort_dog","group":"sort_walk"},{"key":"sort_cat","group":"sort_walk"},{"key":"sort_parakeet","group":"sort_fly"},{"key":"sort_goldfish","group":"sort_swim"}]},
+        "placed": [],
+        "held": null,
+        "actions": [{"pick":"sort_cat"},{"basket":"sort_fly"},{"pick":"sort_cat"},{"basket":"sort_swim"},{"pick":"sort_cat"},{"basket":"sort_fly"},{"pick":"sort_cat"},{"basket":"sort_swim"},{"pick":"sort_cat"},{"basket":"sort_fly"},{"pick":"sort_cat"},{"basket":"sort_swim"},{"pick":"sort_dog"},{"basket":"sort_fly"},{"pick":"sort_dog"},{"basket":"sort_swim"},{"pick":"sort_dog"},{"basket":"sort_fly"},{"pick":"sort_dog"},{"basket":"sort_swim"},{"pick":"sort_cat"},{"basket":"sort_walk"},{"pick":"sort_dog"},{"basket":"sort_walk"},{"pick":"sort_parakeet"},{"basket":"sort_fly"},{"pick":"sort_goldfish"},{"basket":"sort_swim"}]
+      },
+      "expected": {"placed":[{"item":"sort_cat","group":"sort_walk"},{"item":"sort_dog","group":"sort_walk"},{"item":"sort_parakeet","group":"sort_fly"},{"item":"sort_goldfish","group":"sort_swim"}],"held":null,"wrong_counts":{"sort_dog":4,"sort_cat":6},"hinted":[],"done":true,"message":"done"}
+    },
+    {
+      "id": "sort-into-groups-017",
+      "description": "Hai thẻ cùng sáng giỏ: mèo sai hai lần và chó sai hai lần, chưa thẻ nào được xếp. `hinted` liệt kê theo thứ tự thẻ trong block (chó trước mèo), không theo thứ tự bé làm sai.",
+      "status": "confirmed",
+      "input": {
+        "block": {"groups":[{"key":"sort_walk"},{"key":"sort_fly"},{"key":"sort_swim"}],"items":[{"key":"sort_dog","group":"sort_walk"},{"key":"sort_cat","group":"sort_walk"},{"key":"sort_parakeet","group":"sort_fly"},{"key":"sort_goldfish","group":"sort_swim"}]},
+        "placed": [],
+        "held": null,
+        "actions": [{"pick":"sort_cat"},{"basket":"sort_fly"},{"pick":"sort_cat"},{"basket":"sort_swim"},{"pick":"sort_dog"},{"basket":"sort_fly"},{"pick":"sort_dog"},{"basket":"sort_swim"}]
+      },
+      "expected": {"placed":[],"held":null,"wrong_counts":{"sort_dog":2,"sort_cat":2},"hinted":["sort_dog","sort_cat"],"done":false,"message":"wrong.sort_dog"}
+    },
+    {
+      "id": "sort-into-groups-018",
+      "description": "Giỏ không giới hạn số thẻ (SK-071 luật 3): ba thẻ cùng vào giỏ \"trên cạn\" của block hai giỏ, không có thông báo \"hết chỗ\" và vẫn xếp tiếp được. Xếp nốt hai thẻ dưới nước thì `done`.",
+      "status": "confirmed",
+      "input": {
+        "block": {"groups":[{"key":"sort_land"},{"key":"sort_water"}],"items":[{"key":"sort_buffalo","group":"sort_land"},{"key":"sort_hen","group":"sort_land"},{"key":"sort_snail","group":"sort_land"},{"key":"sort_fish","group":"sort_water"},{"key":"sort_frog","group":"sort_water"}]},
+        "placed": [],
+        "held": null,
+        "actions": [{"pick":"sort_buffalo"},{"basket":"sort_land"},{"pick":"sort_hen"},{"basket":"sort_land"},{"pick":"sort_snail"},{"basket":"sort_land"},{"pick":"sort_fish"},{"basket":"sort_water"},{"pick":"sort_frog"},{"basket":"sort_water"}]
+      },
+      "expected": {"placed":[{"item":"sort_buffalo","group":"sort_land"},{"item":"sort_hen","group":"sort_land"},{"item":"sort_snail","group":"sort_land"},{"item":"sort_fish","group":"sort_water"},{"item":"sort_frog","group":"sort_water"}],"held":null,"wrong_counts":{},"hinted":[],"done":true,"message":"done"}
+    },
+    {
+      "id": "sort-into-groups-019",
+      "description": "Chơi tiếp từ trạng thái đã lưu: hai thẻ đã trong giỏ, một thẻ đang được nhấc khi vào lại màn. Chạm giỏ đúng xếp nốt thẻ đang nhấc, rồi xếp hai thẻ còn lại là `done`. Ca này kiểm engine nhận cả `placed` lẫn `held` khởi đầu (app khôi phục khi quay lại màn hay chạy offline).",
+      "status": "confirmed",
+      "input": {
+        "block": {"groups":[{"key":"sort_land"},{"key":"sort_water"}],"items":[{"key":"sort_buffalo","group":"sort_land"},{"key":"sort_hen","group":"sort_land"},{"key":"sort_snail","group":"sort_land"},{"key":"sort_fish","group":"sort_water"},{"key":"sort_frog","group":"sort_water"}]},
+        "placed": [{"item":"sort_buffalo","group":"sort_land"},{"item":"sort_fish","group":"sort_water"}],
+        "held": "sort_hen",
+        "actions": [{"basket":"sort_land"},{"pick":"sort_frog"},{"basket":"sort_water"},{"pick":"sort_snail"},{"basket":"sort_land"}]
+      },
+      "expected": {"placed":[{"item":"sort_buffalo","group":"sort_land"},{"item":"sort_fish","group":"sort_water"},{"item":"sort_hen","group":"sort_land"},{"item":"sort_frog","group":"sort_water"},{"item":"sort_snail","group":"sort_land"}],"held":null,"wrong_counts":{},"hinted":[],"done":true,"message":"done"}
+    },
+    {
+      "id": "sort-into-groups-020",
+      "description": "Ngưỡng sáng giỏ lấy từ `rules.max_tries`, không khoá cứng số 2: với max_tries = 3 thì sai hai lần chưa sáng giỏ nào (`hinted` rỗng), phải tới lần sai thứ ba mới sáng. Ca này đi cặp với sort-into-groups-005 (cùng chuỗi hai lần sai, mặc định 2 thì đã sáng).",
+      "status": "confirmed",
+      "rules": {"max_tries":3},
+      "input": {
+        "block": {"groups":[{"key":"sort_root"},{"key":"sort_leaf"},{"key":"sort_flower"}],"items":[{"key":"sort_carrot","group":"sort_root"},{"key":"sort_beet","group":"sort_root"},{"key":"sort_cabbage","group":"sort_leaf"},{"key":"sort_lettuce","group":"sort_leaf"},{"key":"sort_broccoli","group":"sort_flower"},{"key":"sort_rose","group":"sort_flower"}]},
+        "placed": [],
+        "held": null,
+        "actions": [{"pick":"sort_cabbage"},{"basket":"sort_root"},{"pick":"sort_cabbage"},{"basket":"sort_flower"}]
+      },
+      "expected": {"placed":[],"held":null,"wrong_counts":{"sort_cabbage":2},"hinted":[],"done":false,"message":"wrong.sort_cabbage"}
+    },
+    {
+      "id": "sort-into-groups-021",
+      "description": "Cùng rules.max_tries = 3 như ca trước, thêm lần sai thứ ba: lúc này giỏ đúng của thẻ mới sáng lên.",
+      "status": "confirmed",
+      "rules": {"max_tries":3},
+      "input": {
+        "block": {"groups":[{"key":"sort_root"},{"key":"sort_leaf"},{"key":"sort_flower"}],"items":[{"key":"sort_carrot","group":"sort_root"},{"key":"sort_beet","group":"sort_root"},{"key":"sort_cabbage","group":"sort_leaf"},{"key":"sort_lettuce","group":"sort_leaf"},{"key":"sort_broccoli","group":"sort_flower"},{"key":"sort_rose","group":"sort_flower"}]},
+        "placed": [],
+        "held": null,
+        "actions": [{"pick":"sort_cabbage"},{"basket":"sort_root"},{"pick":"sort_cabbage"},{"basket":"sort_flower"},{"pick":"sort_cabbage"},{"basket":"sort_root"}]
+      },
+      "expected": {"placed":[],"held":null,"wrong_counts":{"sort_cabbage":3},"hinted":["sort_cabbage"],"done":false,"message":"wrong.sort_cabbage"}
+    },
+    {
+      "id": "sort-into-groups-022",
+      "description": "Block sáu thẻ, ba giỏ (mức tối đa của luật authoring Explorer): xếp đúng cả sáu thẻ thì `done`, mỗi giỏ hai thẻ. Ca này giữ cho engine không giả định số thẻ bằng số giỏ.",
+      "status": "confirmed",
+      "input": {
+        "block": {"groups":[{"key":"sort_root"},{"key":"sort_leaf"},{"key":"sort_flower"}],"items":[{"key":"sort_carrot","group":"sort_root"},{"key":"sort_beet","group":"sort_root"},{"key":"sort_cabbage","group":"sort_leaf"},{"key":"sort_lettuce","group":"sort_leaf"},{"key":"sort_broccoli","group":"sort_flower"},{"key":"sort_rose","group":"sort_flower"}]},
+        "placed": [],
+        "held": null,
+        "actions": [{"pick":"sort_carrot"},{"basket":"sort_root"},{"pick":"sort_beet"},{"basket":"sort_root"},{"pick":"sort_cabbage"},{"basket":"sort_leaf"},{"pick":"sort_lettuce"},{"basket":"sort_leaf"},{"pick":"sort_broccoli"},{"basket":"sort_flower"},{"pick":"sort_rose"},{"basket":"sort_flower"}]
+      },
+      "expected": {"placed":[{"item":"sort_carrot","group":"sort_root"},{"item":"sort_beet","group":"sort_root"},{"item":"sort_cabbage","group":"sort_leaf"},{"item":"sort_lettuce","group":"sort_leaf"},{"item":"sort_broccoli","group":"sort_flower"},{"item":"sort_rose","group":"sort_flower"}],"held":null,"wrong_counts":{},"hinted":[],"done":true,"message":"done"}
+    },
+    {
+      "id": "sort-into-groups-023",
+      "description": "Dữ liệu hỏng: hành động chạm một khoá thẻ không có trong block. Trả `unknown_item`, không đoán và không xếp gì (SK-071 phạm vi tester).",
+      "status": "confirmed",
+      "input": {
+        "block": {"groups":[{"key":"sort_walk"},{"key":"sort_fly"},{"key":"sort_swim"}],"items":[{"key":"sort_dog","group":"sort_walk"},{"key":"sort_cat","group":"sort_walk"},{"key":"sort_parakeet","group":"sort_fly"},{"key":"sort_goldfish","group":"sort_swim"}]},
+        "placed": [],
+        "held": null,
+        "actions": [{"pick":"sort_zebra"},{"basket":"sort_walk"}]
+      },
+      "expected": {"error":"unknown_item"}
+    },
+    {
+      "id": "sort-into-groups-024",
+      "description": "Dữ liệu hỏng: chạm một khoá giỏ không có trong block. Trả `unknown_group`. Khoá thẻ trong case này đều hợp lệ nên chỉ có đúng một lỗi.",
+      "status": "confirmed",
+      "input": {
+        "block": {"groups":[{"key":"sort_walk"},{"key":"sort_fly"},{"key":"sort_swim"}],"items":[{"key":"sort_dog","group":"sort_walk"},{"key":"sort_cat","group":"sort_walk"},{"key":"sort_parakeet","group":"sort_fly"},{"key":"sort_goldfish","group":"sort_swim"}]},
+        "placed": [],
+        "held": null,
+        "actions": [{"pick":"sort_cat"},{"basket":"sort_dig"}]
+      },
+      "expected": {"error":"unknown_group"}
+    },
+    {
+      "id": "sort-into-groups-025",
+      "description": "Dữ liệu hỏng: trạng thái khởi đầu có cùng một thẻ hai lần trong giỏ. Trả `invalid_placed`.",
+      "status": "confirmed",
+      "input": {
+        "block": {"groups":[{"key":"sort_walk"},{"key":"sort_fly"},{"key":"sort_swim"}],"items":[{"key":"sort_dog","group":"sort_walk"},{"key":"sort_cat","group":"sort_walk"},{"key":"sort_parakeet","group":"sort_fly"},{"key":"sort_goldfish","group":"sort_swim"}]},
+        "placed": [{"item":"sort_cat","group":"sort_walk"},{"item":"sort_cat","group":"sort_walk"}],
+        "held": null,
+        "actions": []
+      },
+      "expected": {"error":"invalid_placed"}
+    },
+    {
+      "id": "sort-into-groups-026",
+      "description": "Dữ liệu hỏng: trạng thái khởi đầu để một thẻ nằm trong giỏ không phải giỏ của nó (mèo trong giỏ \"biết bay\"). Engine không được nhận trạng thái này vì luật cốt lõi nói thẻ sai không bao giờ vào giỏ; trả `invalid_placed`.",
+      "status": "confirmed",
+      "input": {
+        "block": {"groups":[{"key":"sort_walk"},{"key":"sort_fly"},{"key":"sort_swim"}],"items":[{"key":"sort_dog","group":"sort_walk"},{"key":"sort_cat","group":"sort_walk"},{"key":"sort_parakeet","group":"sort_fly"},{"key":"sort_goldfish","group":"sort_swim"}]},
+        "placed": [{"item":"sort_cat","group":"sort_fly"}],
+        "held": null,
+        "actions": []
+      },
+      "expected": {"error":"invalid_placed"}
+    },
+    {
+      "id": "sort-into-groups-027",
+      "description": "Dữ liệu hỏng: thẻ đang nhấc (held) lại là thẻ đã nằm trong giỏ. Trạng thái này mâu thuẫn với luật khoá thẻ nên trả `invalid_placed`.",
+      "status": "confirmed",
+      "input": {
+        "block": {"groups":[{"key":"sort_walk"},{"key":"sort_fly"},{"key":"sort_swim"}],"items":[{"key":"sort_dog","group":"sort_walk"},{"key":"sort_cat","group":"sort_walk"},{"key":"sort_parakeet","group":"sort_fly"},{"key":"sort_goldfish","group":"sort_swim"}]},
+        "placed": [{"item":"sort_cat","group":"sort_walk"}],
+        "held": "sort_cat",
+        "actions": []
+      },
+      "expected": {"error":"invalid_placed"}
+    }
+  ]
+}

@@ -17,7 +17,8 @@
             "explore_groups",
             "sentence_card",
             "word_list",
-            "build_tray"
+            "build_tray",
+            "sort_into_groups"
           ]
         }
       },
@@ -80,6 +81,21 @@
           },
           "then": {
             "$ref": "#/$defs/BuildTray"
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "type": {
+                "const": "sort_into_groups"
+              }
+            },
+            "required": [
+              "type"
+            ]
+          },
+          "then": {
+            "$ref": "#/$defs/SortIntoGroups"
           }
         }
       ]
@@ -158,7 +174,8 @@
         "type": {
           "type": "string",
           "enum": [
-            "build_tray"
+            "build_tray",
+            "sort_into_groups"
           ]
         }
       },
@@ -176,6 +193,21 @@
           },
           "then": {
             "$ref": "#/$defs/BuildTray"
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "type": {
+                "const": "sort_into_groups"
+              }
+            },
+            "required": [
+              "type"
+            ]
+          },
+          "then": {
+            "$ref": "#/$defs/SortIntoGroups"
           }
         }
       ]
@@ -489,6 +521,115 @@
         "start",
         "balanced",
         "has_limited"
+      ],
+      "additionalProperties": false
+    },
+    "SortIntoGroups": {
+      "description": "Chơi Explorer (SK-071): xếp từng thẻ vào giỏ có hình. Thẻ sai không vào giỏ, thẻ đã vào giỏ không bỏ ra được; không có món bẫy, không có capacity. Luật chơi ở test vector sort-into-groups.json; content-cli validate kiểm thêm theo nhóm tuổi (ảnh, feedback)",
+      "$ref": "#/$defs/BlockBase",
+      "type": "object",
+      "properties": {
+        "type": {
+          "const": "sort_into_groups"
+        },
+        "prompt": {
+          "$ref": "common.schema.json#/$defs/Spoken"
+        },
+        "groups": {
+          "description": "Giỏ, theo thứ tự hiện trên màn (2–3, vừa một hàng)",
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/SortGroup"
+          },
+          "minItems": 2,
+          "maxItems": 3
+        },
+        "items": {
+          "description": "Thẻ trên kệ (4–6); mỗi thẻ thuộc đúng một giỏ, mỗi giỏ có ít nhất một thẻ (kiểm chéo)",
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/SortItem"
+          },
+          "minItems": 4,
+          "maxItems": 6
+        },
+        "messages": {
+          "$ref": "#/$defs/SortMessages"
+        }
+      },
+      "required": [
+        "prompt",
+        "groups",
+        "items",
+        "messages"
+      ],
+      "unevaluatedProperties": false
+    },
+    "SortGroup": {
+      "type": "object",
+      "properties": {
+        "key": {
+          "$ref": "common.schema.json#/$defs/Key"
+        },
+        "label": {
+          "$ref": "common.schema.json#/$defs/Spoken"
+        },
+        "color": {
+          "$ref": "common.schema.json#/$defs/ColorToken"
+        },
+        "image": {
+          "$ref": "common.schema.json#/$defs/Image",
+          "description": "Ảnh mẫu dán trên giỏ, không trùng ảnh thẻ nào (content-cli validate bắt buộc)"
+        }
+      },
+      "required": [
+        "key",
+        "label",
+        "color"
+      ],
+      "additionalProperties": false
+    },
+    "SortItem": {
+      "type": "object",
+      "properties": {
+        "key": {
+          "$ref": "common.schema.json#/$defs/Key"
+        },
+        "label": {
+          "$ref": "common.schema.json#/$defs/Spoken"
+        },
+        "group": {
+          "$ref": "common.schema.json#/$defs/Key",
+          "description": "key của giỏ đúng trong groups"
+        },
+        "image": {
+          "$ref": "common.schema.json#/$defs/Image"
+        },
+        "feedback": {
+          "$ref": "common.schema.json#/$defs/Spoken",
+          "description": "Gợi ý khi xếp sai thẻ này, không nói đáp án (content-cli validate bắt buộc)"
+        }
+      },
+      "required": [
+        "key",
+        "label",
+        "group"
+      ],
+      "additionalProperties": false
+    },
+    "SortMessages": {
+      "type": "object",
+      "properties": {
+        "start": {
+          "$ref": "common.schema.json#/$defs/Spoken"
+        },
+        "done": {
+          "$ref": "common.schema.json#/$defs/Spoken"
+        }
+      },
+      "required": [
+        "start",
+        "done"
       ],
       "additionalProperties": false
     }

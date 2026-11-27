@@ -14,7 +14,8 @@
 //   /quiz|warmup/<i>/items/<j>/image       order_item
 //   /quiz|warmup/<i>/bank/<j>/image        bank_item
 //   /learn/<i>/groups/<j>/image            learn_group
-//   /play/items/<j>/image                  tray_item
+//   /play/items/<j>/image                  tray_item  (build_tray món, sort_into_groups thẻ)
+//   /play/groups/<j>/image                 tray_item  (sort_into_groups giỏ, SK-071: ảnh mẫu ~93×74 trên giỏ, gần vuông)
 //   /vocab/<i>/image                       vocab
 //   /reward/collectible/image              reward
 // Anything else (topic pictures, blocks without a known slot) is not checked.
@@ -88,6 +89,18 @@ const isIndex = (token: string | undefined) => token !== undefined && /^\d+$/.te
 const allHavePictures = (list: unknown) => Array.isArray(list) && list.length > 0 && list.every((entry) => (entry as { image?: unknown })?.image !== undefined);
 
 /**
+ * SK-068 decision 21: the question picture of a warm-up or quiz item that the app hides because
+ * every option, sequence card or bank word has a picture (hide_question_image_with_picture_choices).
+ */
+export function isHiddenQuestionImage(doc: unknown, pointer: string, ageGroup: string, table: SlotTable): boolean {
+  const tokens = parsePointer(pointer);
+  if (tokens.length !== 3 || tokens[2] !== "image" || !QUESTION_SECTIONS.has(tokens[0]!) || !isIndex(tokens[1])) return false;
+  if (!table.age_groups?.[ageGroup]?.hide_question_image_with_picture_choices) return false;
+  const item = getAt(doc, `/${tokens[0]}/${tokens[1]}`) as { options?: unknown[]; items?: unknown[]; bank?: unknown[] } | undefined;
+  return allHavePictures(item?.options) || allHavePictures(item?.items) || allHavePictures(item?.bank);
+}
+
+/**
  * Slot of the Image at `pointer` in a lesson (see the header), or undefined when the app does not
  * show it in a known slot. `table` decides whether Explorer hides the question picture.
  */
@@ -114,6 +127,7 @@ export function slotOf(doc: unknown, pointer: string, ageGroup: string, table: S
   }
   if (section === "learn" && tokens.length === 5 && isIndex(a) && b === "groups" && isIndex(c)) return { kind: "learn_group", label: "trang Học (nhóm)" };
   if (section === "play" && tokens.length === 4 && a === "items" && isIndex(b)) return { kind: "tray_item", label: "món ở màn Chơi" };
+  if (section === "play" && tokens.length === 4 && a === "groups" && isIndex(b)) return { kind: "tray_item", label: "ảnh giỏ ở màn Chơi" };
   if (section === "vocab" && tokens.length === 3 && isIndex(a)) return { kind: "vocab", label: "thẻ từ vựng" };
   if (section === "reward" && tokens.length === 3 && a === "collectible") return { kind: "reward", label: "sticker thưởng" };
   return undefined;

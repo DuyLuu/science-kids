@@ -8,10 +8,11 @@
 // finishing warnings (ARCHIVED_SKIPS) are not reported on it. Per-lesson rules still run on it.
 import { compareAppVersions, maxAppVersion } from "../app-version.ts";
 import { authoringOf, type Authoring, type ImageSlot, type Range, type Rules } from "../build/rules.ts";
-import { briefKeywords, composedPartSearches, composedReuses, crossReuse, imageRefs, isComposedBrief, isOwnBrief, isReuseBrief, KEYWORDS_LABEL, reuseTarget, type Here } from "../images/slots.ts";
+import { briefKeywords, composedPartSearches, composedReuses, crossReuse, imageRefs, isComposedBrief, isOwnBrief, isReuseBrief, KEYWORDS_LABEL, reuseTarget, type Here, type ImageNode } from "../images/slots.ts";
 import { displayPointer, getAt } from "../json-pointer.ts";
 import { collectSpoken, locateCommon, type ContentKind } from "../spoken.ts";
 import { firstAppVersion } from "./format-renderers.ts";
+import { keyPointPictures, keyPointScores, keyPointWarnings, type KeyPointGroup } from "./key-points.ts";
 
 export type Severity = "error" | "warning";
 export type IssueCode =
@@ -33,11 +34,19 @@ export type IssueCode =
   | "fact_words_en"
   | "fact_same_as_sentence"
   | "fact_same_as_reward"
-  | "fact_not_explorer"
+  | "fact_age_group"
+  | "fact_numbers"
   | "explorer_tray_rule"
   | "tray_rule_age"
   | "tray_message_unused"
-  | "tray_unreachable";
+  | "tray_unreachable"
+  | "play_type_not_allowed"
+  | "explorer_play_legacy"
+  | "sort_image_required"
+  | "sort_feedback_required"
+  | "sort_image_reused"
+  | "alt_words_en"
+  | "key_point_picture";
 
 /** Level of each code. format_not_rendered: error in build, warning in validate. */
 export const ISSUE_LEVELS: Readonly<Record<IssueCode, Severity | "build: error, validate: warning">> = {
@@ -63,12 +72,24 @@ export const ISSUE_LEVELS: Readonly<Record<IssueCode, Severity | "build: error, 
   fact_words_en: "error",
   fact_same_as_sentence: "error",
   fact_same_as_reward: "warning",
-  fact_not_explorer: "warning",
+  // SK-076: renamed from fact_not_explorer when Discoverer started showing `fact` (only Scientist left).
+  fact_age_group: "warning",
+  // SK-076: numbers and units of a fact (an approximation of the authoring rule, so a warning).
+  fact_numbers: "warning",
   // SK-072: success_when of build_tray per age group, and a tray the child can always finish.
   explorer_tray_rule: "error",
   tray_rule_age: "error",
   tray_message_unused: "warning",
   tray_unreachable: "error",
+  // SK-071: type of ## Chơi per age group; sort_into_groups (Explorer) needs pictures and feedback.
+  play_type_not_allowed: "error",
+  explorer_play_legacy: "warning",
+  sort_image_required: "error",
+  sort_feedback_required: "error",
+  sort_image_reused: "error",
+  // SK-069: VoiceOver text of a picture, and the picture of each key point on Tổng kết.
+  alt_words_en: "warning",
+  key_point_picture: "warning",
 };
 
 /** SK-033 codes: build folds them into one count line per file instead of one line each. */
@@ -78,10 +99,15 @@ export const IMAGE_WARNING_CODES: ReadonlySet<IssueCode> = new Set(["image_missi
  * SK-062: finishing warnings (pictures still to find) that mean nothing for archived content, which
  * is never published. The markdown check skips md_needs_check on it the same way.
  */
-export const ARCHIVED_SKIPS: ReadonlySet<IssueCode> = new Set(["image_missing", "image_brief_keywords"]);
+export const ARCHIVED_SKIPS: ReadonlySet<IssueCode> = new Set(["image_missing", "image_brief_keywords", "explorer_play_legacy", "alt_words_en", "key_point_picture"]);
 
 export type Issue = { file: string; pointer: string; code: IssueCode; severity: Severity; message: string };
-export type AgeDoc = { display: string; data: Record<string, unknown> & { kind: ContentKind } };
+export type AgeDoc = {
+  display: string;
+  data: Record<string, unknown> & { kind: ContentKind };
+  /** Markdown only: the `>` note lines (text after ">"), for what authors write there (SK-069 "Ghép ý chính"). */
+  notes?: { line: number; text: string }[];
+};
 export type AgeRulesOptions = {
   /** Lowest app version of every topic (--min-app-version); block min_app_version can raise it. */
   minAppVersion: string;
@@ -187,6 +213,8 @@ export function checkAgeRules(docs: AgeDoc[], rules: Rules, options: AgeRulesOpt
       if (authoring) checkQuiz(lesson, (lesson.data.quiz ?? []) as QuizItem[], authoring, group, push);
       if (authoring) checkTray(lesson, lesson.data.play as Tray | undefined, authoring, group, push);
       checkTrayRule(lesson, lesson.data.play as Tray | undefined, group, push);
+      checkPlayType(lesson, lesson.data.play as { type?: string } | undefined, authoring, group, push);
+      checkSort(lesson, lesson.data.play as Sort | undefined, { topic: String(topic.data.slug), slug: String(lesson.data.slug), order: Number(lesson.data.order) }, push);
       if (authoring?.vocab_item_uses_lesson_word === true) checkVocabItems(lesson, push);
     }
     if (authoring?.multi_choice_correct_spread !== undefined) checkCorrectSpread(topic, live, authoring.multi_choice_correct_spread, group, push);
@@ -197,8 +225,19 @@ export function checkAgeRules(docs: AgeDoc[], rules: Rules, options: AgeRulesOpt
       for (const doc of [topic, ...own]) checkWords(doc, authoring.max_words_en, group, push);
     }
     for (const lesson of own) checkFacts(lesson, authoring?.max_words_en, group, push);
+    // SK-069: on by default (rules.json can turn them off); not checked without authoring, like the other age rules.
+    if (authoring) for (const doc of [topic, ...own]) checkAltWords(doc, authoring.alt_max_words_en ?? ALT_MAX_WORDS_EN, push);
+    if (authoring && authoring.key_point_picture !== false) for (const lesson of own) checkKeyPoints(lesson, push);
   }
   return issues;
+}
+
+/** imageRefs walks the schema (slow): once per document for checkBriefs, checkSort and checkAltWords. */
+const REFS = new WeakMap<object, ReturnType<typeof imageRefs>>();
+function refsOf(doc: AgeDoc): ReturnType<typeof imageRefs> {
+  let refs = REFS.get(doc.data);
+  if (!refs) REFS.set(doc.data, (refs = imageRefs(doc.data.kind, doc.data)));
+  return refs;
 }
 
 type Push = (doc: AgeDoc, pointer: string, code: IssueCode, message: string) => void;
@@ -321,6 +360,85 @@ function checkTrayRule(doc: AgeDoc, play: Tray | undefined, group: string, push:
   }
 }
 
+/** SK-071: types of ## Chơi per age group when rules.<group>.authoring.play_types is absent. */
+export const PLAY_TYPES_BY_AGE: Readonly<Record<string, readonly string[]>> = {
+  explorer: ["sort_into_groups"],
+  discoverer: ["build_tray"],
+  scientist: ["build_tray"],
+};
+export const playTypesFor = (group: string, authoring: Authoring | undefined): readonly string[] => authoring?.play_types ?? PLAY_TYPES_BY_AGE[group] ?? ["build_tray"];
+
+/**
+ * SK-071:
+ * - explorer_play_legacy (warning): build_tray at Explorer while the 64 lessons move to
+ *   sort_into_groups one topic at a time (SK-071 step 2); the build still runs.
+ * - play_type_not_allowed (error): any other type the age group does not use (sort_into_groups at
+ *   Discoverer or Scientist).
+ */
+function checkPlayType(doc: AgeDoc, play: { type?: string } | undefined, authoring: Authoring | undefined, group: string, push: Push) {
+  const type = play?.type;
+  if (type === undefined) return;
+  const allowed = playTypesFor(group, authoring);
+  if (allowed.includes(type)) return;
+  if (group === "explorer" && type === "build_tray") {
+    push(doc, "/play/type", "explorer_play_legacy", `Chơi Explorer còn là build_tray; đổi sang sort_into_groups (xếp vào giỏ, SK-071 bước 2). App vẫn chơi được khay cũ`);
+    return;
+  }
+  push(doc, "/play/type", "play_type_not_allowed", `type ${type} không dùng ở ## Chơi của nhóm ${group} (được dùng: ${allowed.join(", ")}, SK-071)`);
+}
+
+type SortGroup = { key: string; image?: ImageNode };
+type SortItem = { key: string; group?: string; image?: ImageNode; feedback?: unknown };
+type Sort = { type?: string; groups?: SortGroup[]; items?: SortItem[] };
+
+/**
+ * SK-071, sort_into_groups of ## Chơi (any age group; only Explorer may use it, checkPlayType):
+ * - sort_image_required (error): a basket or a card without image (one line each).
+ * - sort_feedback_required (error): a card without feedback (the hint the mascot says on a wrong basket).
+ * - sort_image_reused (error): a basket shows the same picture as a card (the child would only
+ *   match two equal pictures). Same picture = a "Dùng lại hình" brief that leads to the other one,
+ *   both briefs reusing the same picture, or the same alt.en. build also compares the assets.
+ * Counts (2–3 baskets, 4–6 cards), unique keys, item.group and a card per basket: content-schema.
+ */
+function checkSort(doc: AgeDoc, play: Sort | undefined, here: Here, push: Push) {
+  if (play?.type !== "sort_into_groups") return;
+  const groups = play.groups ?? [];
+  const items = play.items ?? [];
+  groups.forEach((entry, g) => {
+    if (entry.image === undefined) push(doc, `/play/groups/${g}`, "sort_image_required", `giỏ ${entry.key} thiếu image (ảnh mẫu dán trên giỏ, lấy từ ô Học, SK-071)`);
+  });
+  items.forEach((item, j) => {
+    if (item.image === undefined) push(doc, `/play/items/${j}`, "sort_image_required", `thẻ ${item.key} thiếu image (mọi thẻ xếp vào giỏ có hình, SK-071)`);
+    if (item.feedback === undefined) push(doc, `/play/items/${j}`, "sort_feedback_required", `thẻ ${item.key} thiếu feedback.en/feedback.vi (gợi ý khi xếp sai, ≤ 8 từ EN, không nói đáp án, SK-071)`);
+  });
+  const refs = refsOf(doc);
+  const pictureOf = (pointer: string): { id: string; alt: string } | undefined => {
+    const ref = refs.find((entry) => entry.pointer === pointer);
+    if (!ref) return undefined;
+    let current = ref;
+    const seen = new Set<string>([current.key]);
+    for (;;) {
+      const cross = crossReuse(current.image.brief, here);
+      if (cross) return { id: `${cross.lesson.topic ?? here.topic}/${cross.lesson.slug ?? cross.lesson.order}/${cross.tokens[0] ?? ""}`, alt: factKey(ref.image.alt.en) };
+      const target = reuseTarget(current.image.brief, refs, current.key, here);
+      const next = target === undefined ? undefined : refs.find((entry) => entry.key === target);
+      if (!next || seen.has(next.key)) return { id: current.key, alt: factKey(ref.image.alt.en) };
+      seen.add(next.key);
+      current = next;
+    }
+  };
+  const cards = items.map((item, j) => ({ item, picture: pictureOf(`/play/items/${j}/image`) }));
+  groups.forEach((entry, g) => {
+    const basket = pictureOf(`/play/groups/${g}/image`);
+    if (!basket) return;
+    for (const { item, picture } of cards) {
+      if (!picture) continue;
+      const how = picture.id === basket.id ? `cùng một hình (${basket.id})` : picture.alt !== "" && picture.alt === basket.alt ? `cùng alt.en "${entry.image!.alt.en}"` : undefined;
+      if (how) push(doc, `/play/groups/${g}/image`, "sort_image_reused", `ảnh giỏ ${entry.key} trùng ảnh thẻ ${item.key} (${how}): bé chỉ cần ghép hai hình giống nhau; lấy ảnh khác ở ô Học, con vật khác loài với mọi thẻ (SK-071)`);
+    }
+  });
+}
+
 /**
  * Every Image brief carries "Từ khoá tìm ảnh (EN): …", or reuses another picture ("Dùng lại hình
  * `<key>`…", no keywords needed). A reuse of this document must name one of its keys; a reuse of
@@ -330,7 +448,7 @@ function checkTrayRule(doc: AgeDoc, play: Tray | undefined, group: string, push:
  * for a picture Science Kids draws ("[hình vẽ]", dev 10/11) needs no keywords: nothing is searched.
  */
 function checkBriefs(doc: AgeDoc, here: Here, push: Push) {
-  const refs = imageRefs(doc.data.kind, doc.data);
+  const refs = refsOf(doc);
   for (const ref of refs) {
     const brief = ref.image.brief;
     if (brief === undefined) {
@@ -388,8 +506,134 @@ function checkWords(doc: AgeDoc, max: number, group: string, push: Push) {
 /** JSON pointer of the fact of an explore_groups group: /learn/<b>/groups/<g>/fact. */
 const GROUP_FACT = /^\/learn\/\d+\/groups\/\d+\/fact$/;
 
-/** SK-070: age group that shows `fact` on the Learn page ("Bé có biết?"). Others: fact_not_explorer. */
-export const FACT_AGE_GROUPS: ReadonlySet<string> = new Set(["explorer"]);
+/** SK-070, SK-076: age groups that show `fact` on the Learn page ("Bé có biết?"). Others: fact_age_group. */
+export const FACT_AGE_GROUPS: ReadonlySet<string> = new Set(["explorer", "discoverer"]);
+
+/**
+ * SK-070 rule 12 (Explorer), SK-076 decision 4 (Discoverer): at most `count` numbers in fact.en,
+ * each at most `max` (Discoverer: unless the lesson itself already says that number, `taught`), no
+ * unit of `units` in fact.en nor of `unitsVi` in fact.vi.
+ * A group without an entry is not checked. Not in content/rules.json: that file goes into the
+ * manifest and only gains keys the app reads (as TRAY_RULE_BY_AGE of SK-072).
+ */
+export type FactNumberRule = {
+  count: number;
+  max: number;
+  /** A number above max is fine when another EN text of the lesson says it (SK-076 decision 4); Explorer never (decision 9). */
+  taught: boolean;
+  /** Units the group does not use, in fact.en (whole words, plural -s) ... */
+  units: readonly string[];
+  /** ... and in fact.vi (whole words). */
+  unitsVi: readonly string[];
+  /** "degree(s)": never, or only with zero / one hundred written in words (SK-067, SK-076). */
+  degrees: "never" | "zero_or_hundred_in_words";
+};
+export const FACT_NUMBER_RULES: Readonly<Record<string, FactNumberRule>> = {
+  // "Không đơn vị lạ (tấn, km)" (SK-070 brief).
+  // "Số không quá mười", no exception (SK-070 rule 12, SK-076 decision 9).
+  explorer: { count: 1, max: 10, taught: false, units: ["ton", "tonne", "km", "kilometre", "kilometer", "km/h", "kph", "mph", "mile", "°"], unitsVi: ["km", "ki-lô-mét", "dặm"], degrees: "never" },
+  // "Không dùng tấn, km/h"; distances by comparison, no km or mile (SK-076 decision 9); temperature
+  // only zero and one hundred degrees C, in words (SK-076).
+  discoverer: { count: 1, max: 100, taught: true, units: ["ton", "tonne", "km", "kilometre", "kilometer", "km/h", "kph", "mph", "mile", "°"], unitsVi: ["km", "ki-lô-mét", "dặm"], degrees: "zero_or_hundred_in_words" },
+};
+
+const SMALL_NUMBERS = ["zero", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten", "eleven", "twelve", "thirteen", "fourteen", "fifteen", "sixteen", "seventeen", "eighteen", "nineteen", "twenty"];
+const TENS: Readonly<Record<string, number>> = { thirty: 30, forty: 40, fifty: 50, sixty: 60, seventy: 70, eighty: 80, ninety: 90 };
+const SCALES: Readonly<Record<string, number>> = { hundred: 100, thousand: 1_000, million: 1_000_000, billion: 1_000_000_000 };
+/** "one" after these words is a pronoun ("this one", "each one"), and before "of"/"another" too. */
+const ONE_PRONOUN_BEFORE = new Set(["this", "that", "each", "every", "no", "any", "the", "which", "big", "small", "little", "only", "other"]);
+
+/** Value of one number token, or undefined. Plural scales ("millions") count as that scale; "dozen" is 12. */
+function numberToken(token: string): number | undefined {
+  if (/^\d+([.,]\d+)*$/.test(token)) return Number(token.replace(/,(?=\d{3}\b)/g, "").replace(",", "."));
+  const small = SMALL_NUMBERS.indexOf(token);
+  if (small !== -1) return small;
+  if (TENS[token] !== undefined) return TENS[token];
+  const scale = token.endsWith("s") ? token.slice(0, -1) : token;
+  if (SCALES[scale] !== undefined) return SCALES[scale];
+  if (token === "dozen" || token === "dozens") return 12;
+  return undefined;
+}
+
+export type FactNumber = { text: string; value: number };
+
+/**
+ * Numbers of an EN text: runs of number tokens ("twenty-five", "one hundred and two", "3,000")
+ * are one number. Ordinals ("first"), "once", "half" are not numbers; neither are "one" as a pronoun
+ * ("this one", "one of") and "one by one".
+ */
+export function factNumbers(text: string): FactNumber[] {
+  const tokens = splitDigitsFromUnits(text.toLowerCase().normalize("NFKC")).split(/[^\p{L}\p{N}.,]+/u).map((token) => token.replace(/^[.,]+|[.,]+$/g, "")).filter(Boolean);
+  const numbers: FactNumber[] = [];
+  let run: string[] = [];
+  let total = 0;
+  let current = 0;
+  const close = () => {
+    if (run.length > 0) numbers.push({ text: run.join(" "), value: total + current });
+    run = [];
+    total = 0;
+    current = 0;
+  };
+  // "one by one", "two by two": a way of doing, not a number.
+  const idiom = new Set<number>();
+  tokens.forEach((token, i) => {
+    if (tokens[i + 1] === "by" && tokens[i + 2] === token && numberToken(token) !== undefined) [i, i + 1, i + 2].forEach((at) => idiom.add(at));
+  });
+  tokens.forEach((token, i) => {
+    const value = idiom.has(i) ? undefined : numberToken(token);
+    const pronoun = token === "one" && run.length === 0 && (ONE_PRONOUN_BEFORE.has(tokens[i - 1] ?? "") || ["of", "another"].includes(tokens[i + 1] ?? ""));
+    if (value === undefined || pronoun) {
+      // "one hundred and two": "and" between two number tokens stays in the run.
+      if (token === "and" && run.length > 0 && numberToken(tokens[i + 1] ?? "") !== undefined) return;
+      close();
+      return;
+    }
+    const scale = SCALES[token.endsWith("s") ? token.slice(0, -1) : token];
+    if (scale !== undefined && scale >= 1_000) {
+      total += (current || 1) * scale;
+      current = 0;
+    } else if (scale !== undefined) {
+      current = (current || 1) * scale;
+    } else {
+      current += value;
+    }
+    run.push(token);
+  });
+  close();
+  return numbers;
+}
+
+/**
+ * "300km" → "300 km", "100km/h" → "100 km/h", "5kg" → "5 kg": a unit written against its number
+ * (SK-076 tester dev round 2). Digit ordinals ("3rd", "21st") stay one token, as before.
+ */
+function splitDigitsFromUnits(text: string): string {
+  return text.replace(/(\p{N})(?!(?:st|nd|rd|th)(?!\p{L}))(?=\p{L})/gu, "$1 ");
+}
+
+/**
+ * Units of `units` that the EN text uses: a word unit with no letter right before or after it
+ * (plural -s), so "300km" and "300 km" both count, "smile" does not; "°" and "km/h" anywhere.
+ */
+const EN_UNIT = new Map<string, RegExp>();
+export function factUnits(text: string, units: readonly string[]): string[] {
+  const lower = text.toLowerCase();
+  const pattern = (unit: string) => EN_UNIT.get(unit) ?? EN_UNIT.set(unit, new RegExp(`(?<!\\p{L})${unit}s?(?!\\p{L})`, "u")).get(unit)!;
+  const found = units.filter((unit) => (/^[a-z]+$/.test(unit) ? pattern(unit).test(lower) : lower.includes(unit)));
+  // "km/h" is one unit, not also "km".
+  return found.includes("km/h") ? found.filter((unit) => unit !== "km") : found;
+}
+
+/**
+ * VI units of `units` that the text uses: no letter right before or after (case-insensitive), so
+ * "300km", "300 km", "100km/giờ" and "km/giờ" count as km, like factUnits for EN.
+ */
+const VI_UNIT = new Map<string, RegExp>();
+export function factUnitsVi(text: string, units: readonly string[]): string[] {
+  const lower = text.toLowerCase().normalize("NFC");
+  const pattern = (unit: string) => VI_UNIT.get(unit) ?? VI_UNIT.set(unit, new RegExp(`(?<!\\p{L})${unit}(?!\\p{L})`, "u")).get(unit)!;
+  return units.filter((unit) => pattern(unit).test(lower));
+}
 
 /** Text compared for "same as": lower case, letters and digits only, single spaces. */
 export function factKey(text: string): string {
@@ -405,7 +649,10 @@ type Group = { key: string; sentence?: SpokenText; fact?: SpokenText };
  *   above max_words_en of the age group. A fact is one sentence, so its words are not split by sentence.
  * - fact_same_as_sentence (error): EN or VI equal (factKey) to the sentence of a group of the lesson.
  * - fact_same_as_reward (warning): EN or VI equal to reward.collectible.fact.
- * - fact_not_explorer (warning): a fact in a lesson whose age group does not show it (FACT_AGE_GROUPS).
+ * - fact_age_group (warning): a fact in a lesson whose age group does not show it (FACT_AGE_GROUPS).
+ * - fact_numbers (warning, SK-076): more than FACT_NUMBER_RULES count numbers in fact.en (zero and
+ *   one hundred in words together count once for Discoverer); a number above max (Discoverer: that
+ *   no other EN text of the lesson says); a unit the age group does not use (fact.en or fact.vi).
  * A fact missing en or vi is a content-schema error (Spoken needs both).
  */
 function checkFacts(lesson: AgeDoc, max: number | undefined, group: string, push: Push) {
@@ -429,8 +676,12 @@ function checkFacts(lesson: AgeDoc, max: number | undefined, group: string, push
   };
   for (const { pointer, key, fact } of facts) {
     if (!FACT_AGE_GROUPS.has(group)) {
-      push(lesson, pointer, "fact_not_explorer", `nhóm ${group} chưa hiện "Bé có biết?" (fact), app bỏ qua; fact chỉ dành cho ${[...FACT_AGE_GROUPS].join(", ")} (SK-070)`);
+      push(lesson, pointer, "fact_age_group", `nhóm ${group} chưa hiện "Bé có biết?" (fact), app bỏ qua; fact chỉ dành cho ${[...FACT_AGE_GROUPS].join(", ")} (SK-070, SK-076)`);
     }
+    const numberRule = FACT_NUMBER_RULES[group];
+    if (numberRule && fact.en !== undefined) checkFactNumbers(lesson, `${pointer}/en`, fact.en, numberRule, group, push);
+    const unitsVi = numberRule && fact.vi !== undefined ? factUnitsVi(fact.vi, numberRule.unitsVi) : [];
+    if (unitsVi.length > 0) push(lesson, `${pointer}/vi`, "fact_numbers", `fact VI dùng đơn vị ${unitsVi.join(", ")}, nhóm ${group} không dùng (so với vật quen): "${fact.vi}"`);
     if (max !== undefined && fact.en !== undefined) {
       const n = countWords(fact.en);
       if (n > max) push(lesson, `${pointer}/en`, "fact_words_en", `fact EN ${n} từ, nhóm ${group} tối đa ${max}: "${fact.en}"`);
@@ -442,6 +693,112 @@ function checkFacts(lesson: AgeDoc, max: number | undefined, group: string, push
     if (reward) {
       const lang = same(fact, reward);
       if (lang) push(lesson, `${pointer}/${lang}`, "fact_same_as_reward", `fact.${lang} trùng fact.${lang} của thẻ thưởng: bé sẽ mất điều bất ngờ của thẻ`);
+    }
+  }
+}
+
+/** EN text of the lesson outside its facts, for "the lesson already says this number" (SK-076). */
+function lessonTextWithoutFacts(lesson: AgeDoc): string {
+  return collectSpoken(lesson.data.kind, lesson.data)
+    .filter(({ pointer }) => !GROUP_FACT.test(pointer))
+    .map(({ node }) => node.en)
+    .join(" ");
+}
+
+/** SK-076 decision 4, SK-070 rule 12: one line per problem, all on fact.en. */
+function checkFactNumbers(lesson: AgeDoc, pointer: string, en: string, rule: FactNumberRule, group: string, push: Push) {
+  const numbers = factNumbers(en);
+  // SK-076 decision 4: "zero" and "one hundred" in words are the two temperature marks; together
+  // ("freezes at zero and boils at one hundred") they count as one number.
+  const marks = rule.degrees === "zero_or_hundred_in_words" && [0, 100].every((value) => numbers.some((n) => n.value === value && !/\d/.test(n.text)));
+  if (numbers.length - (marks ? 1 : 0) > rule.count) {
+    push(lesson, pointer, "fact_numbers", `fact EN có ${numbers.length} con số (${numbers.map((n) => `"${n.text}"`).join(", ")}), nhóm ${group} tối đa ${rule.count}: "${en}"`);
+  }
+  const big = numbers.filter((n) => n.value > rule.max);
+  if (big.length > 0) {
+    const said = rule.taught ? new Set(factNumbers(lessonTextWithoutFacts(lesson)).map((n) => n.value)) : new Set<number>();
+    for (const n of big.filter((n) => !said.has(n.value))) {
+      const why = rule.taught ? "mà bài chưa dạy số này" : `(nhóm ${group} không dùng số lớn hơn ${rule.max}, kể cả số bài đã dạy)`;
+      push(lesson, pointer, "fact_numbers", `fact EN có số "${n.text}" (> ${rule.max}) ${why}; nhóm ${group} so với vật quen thay cho số lớn: "${en}"`);
+    }
+  }
+  const units = factUnits(en, rule.units);
+  if (units.length > 0) push(lesson, pointer, "fact_numbers", `fact EN dùng đơn vị ${units.join(", ")}, nhóm ${group} không dùng (so với vật quen): "${en}"`);
+  if (factUnits(en, ["degree"]).length > 0) {
+    const inWords = numbers.length > 0 && numbers.every((n) => (n.value === 0 || n.value === 100) && !/\d/.test(n.text));
+    if (rule.degrees === "never") push(lesson, pointer, "fact_numbers", `fact EN nói nhiệt độ bằng độ, nhóm ${group} không dùng: "${en}"`);
+    else if (!inWords) push(lesson, pointer, "fact_numbers", `fact EN nói độ khác "zero degrees" / "one hundred degrees" viết bằng chữ; nhóm ${group} chỉ dùng hai mốc đó (SK-067): "${en}"`);
+  }
+}
+
+/** SK-069 mục 3: words of alt.en, a hyphenated word counting as two (as content-editor counts, SK-068). */
+export const ALT_MAX_WORDS_EN = 10;
+export function altWords(text: string): number {
+  return text.split(/[\s\-‐–—]+/).filter((token) => /[\p{L}\p{N}]/u.test(token)).length;
+}
+
+/** alt_words_en (warning): every Image of the document whose alt.en has more than `max` words. */
+function checkAltWords(doc: AgeDoc, max: number, push: Push) {
+  for (const ref of refsOf(doc)) {
+    const n = altWords(ref.image.alt.en);
+    if (n > max) push(doc, `${ref.pointer}/alt/en`, "alt_words_en", `alt.en của hình ${ref.key} ${n} từ (từ có gạch nối tính hai), tối đa ${max}: "${ref.image.alt.en}" (SK-069)`);
+  }
+}
+
+/** Groups of the first explore_groups (what the app's recap uses), as the matcher reads them. */
+export function recapGroups(lesson: AgeDoc["data"]): { key: string; label: string; vi: string; group: KeyPointGroup }[] {
+  const block = ((lesson.learn ?? []) as { type?: string; groups?: { key: string; label: SpokenText; sentence: SpokenText }[] }[]).find((entry) => entry.type === "explore_groups");
+  return (block?.groups ?? []).map((entry) => ({ key: entry.key, label: entry.label.en ?? "", vi: entry.label.vi ?? "", group: { label: entry.label.en ?? "", sentence: entry.sentence.en ?? "" } }));
+}
+
+const ORDINAL_VI: Readonly<Record<string, number>> = { một: 1, hai: 2, ba: 3, bốn: 4, tư: 4, năm: 5, sáu: 6 };
+/**
+ * The `>` line "Ghép ý chính …" of a lesson: "ý một ghép ô <label> (…), ý hai ghép ô <label> …".
+ * Returns key point index (from 0) -> group index, for the labels it can read (label.en, label.vi or
+ * key, longest first, case-insensitive); undefined when the lesson has no such line.
+ */
+export function declaredKeyPoints(notes: AgeDoc["notes"], groups: ReturnType<typeof recapGroups>): { line: number; map: Map<number, number> } | undefined {
+  const note = notes?.find((entry) => /ghép ý chính/iu.test(entry.text));
+  if (!note) return undefined;
+  const map = new Map<number, number>();
+  const names = groups.flatMap((group, j) => [group.label, group.vi, group.key].filter(Boolean).map((name) => ({ name: name.toLowerCase(), j }))).sort((a, b) => b.name.length - a.name.length);
+  for (const match of note.text.matchAll(/ý\s+(một|hai|ba|bốn|tư|năm|sáu|\d)\s+ghép\s+(?:vào\s+)?ô\s+/giu)) {
+    const n = /\d/.test(match[1]!) ? Number(match[1]) : ORDINAL_VI[match[1]!.toLowerCase()]!;
+    const after = note.text.slice(match.index! + match[0].length).replace(/^[`"“]/, "").toLowerCase();
+    const hit = names.find((entry) => after.startsWith(entry.name));
+    if (hit) map.set(n - 1, hit.j);
+  }
+  return { line: note.line, map };
+}
+
+/**
+ * SK-069 mục 7 (decisions 5, 8): key_point_picture (warning), one line per problem, with the reason
+ * first in the message (mục 8 counts by reason):
+ * - no_shared_words: a key point shares fewer than two words with every Học group (score matrix);
+ * - same_best_group: two key points have the same best group (step 3 order), one line per group;
+ * - declared_mismatch: the app's group for key point i differs from the "Ghép ý chính" `>` line.
+ */
+function checkKeyPoints(lesson: AgeDoc, push: Push) {
+  const points = ((lesson.data.key_points ?? []) as SpokenText[]).map((point) => point.en ?? "");
+  const groups = recapGroups(lesson.data);
+  if (points.length === 0 || groups.length === 0) return;
+  const scores = keyPointScores(points, groups.map((entry) => entry.group));
+  const warnings = keyPointWarnings(scores, groups.length);
+  const matched = keyPointPictures(points, groups.map((entry) => entry.group));
+  const name = (j: number | null | undefined) => (j === null || j === undefined ? "không ô nào" : `ô ${j + 1} "${groups[j]!.label}"`);
+  for (const i of warnings.no_shared_words) {
+    const best = Math.max(...scores[i]!);
+    push(lesson, `/key_points/${i}/en`, "key_point_picture", `no_shared_words: ý chính ${i + 1} không chung đủ hai từ EN với ô Học nào (nhiều nhất ${best}); app vẫn lấy ảnh ${name(matched[i])} cho thẻ Tổng kết. Sửa ý chính hay câu chính ô (TEMPLATE "Khung ảnh" luật 4)`);
+  }
+  for (const { group, key_points } of warnings.same_best_group) {
+    push(lesson, `/key_points/${key_points[0]}/en`, "key_point_picture", `same_best_group: ý chính ${key_points.map((i) => i + 1).join(" và ")} cùng nhắm ${name(group)} (điểm ${key_points.map((i) => scores[i]![group]).join(", ")}); app chỉ cho một ý ô đó: ${key_points.map((i) => `ý ${i + 1} → ${name(matched[i])}`).join(", ")}. Hai ý hay hai ô viết quá giống nhau`);
+  }
+  const declared = declaredKeyPoints(lesson.notes, groups);
+  if (declared) {
+    for (const [i, j] of declared.map) {
+      if (i < matched.length && matched[i] !== j) {
+        push(lesson, `/key_points/${i}/en`, "key_point_picture", `declared_mismatch: dòng > "Ghép ý chính" (dòng ${declared.line}) ghi ý ${i + 1} ghép ${name(j)}, app ghép ${name(matched[i])} (điểm ${scores[i]![j] ?? 0} và ${matched[i] === null ? 0 : scores[i]![matched[i]!]}); in bảng bằng validate --key-points`);
+      }
     }
   }
 }

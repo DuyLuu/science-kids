@@ -3,6 +3,7 @@
 //   Commons:   https://commons.wikimedia.org/w/api.php (action=query, no key)
 //   Openverse: https://api.openverse.org/v1/images/ (no key: 20 requests a minute, 200 a day)
 import { classifyCommons, classifyOpenverse, commonsTitle, creditAuthor, flattenExtmetadata, plainText, providerName, type Verdict } from "./license.ts";
+import type { Crop } from "./selection.ts";
 
 export const COMMONS_API = "https://commons.wikimedia.org/w/api.php";
 export const OPENVERSE_API = "https://api.openverse.org/v1";
@@ -156,6 +157,48 @@ export function commonsDownloadUrl(file: Pick<CommonsFile, "url" | "thumb_url" |
 export function commonsSmallThumbWidthFor(file: Pick<CommonsFile, "url" | "thumb_url" | "width" | "mime">): number | undefined {
   if (commonsDownloadUrl(file) !== file.url) return undefined;
   return file.width > COMMONS_SMALL_THUMB_WIDTH ? COMMONS_SMALL_THUMB_WIDTH : undefined;
+}
+
+/**
+ * SK-069 mục 5: larger standard Commons widths (served from Wikimedia's thumbnail cache, like 960
+ * and 1280), for a picture whose `crop` would leave a long edge under CROP_MIN_LONG_EDGE.
+ */
+export const COMMONS_LARGE_WIDTHS = [1920, 3840] as const;
+export const CROP_MIN_LONG_EDGE = 1000;
+type Sized = Pick<CommonsFile, "url" | "thumb_url" | "width" | "height" | "mime">;
+
+/** Width of the copy `images fetch` downloads without a crop rule (1280, 960 or the original). */
+export function commonsDefaultWidth(file: Sized): number {
+  const small = commonsSmallThumbWidthFor(file);
+  if (small !== undefined) return small;
+  return commonsDownloadUrl(file) === file.url ? file.width : Math.min(file.width, COMMONS_THUMB_WIDTH);
+}
+
+/** Long edge of `crop` (fractions) cut from a copy `width` px wide of the file. */
+export function croppedLongEdge(file: Pick<CommonsFile, "width" | "height">, width: number, crop: Crop): number {
+  const height = file.width > 0 ? (width * file.height) / file.width : 0;
+  return Math.max(crop.width * width, crop.height * height);
+}
+
+/**
+ * SK-069 mục 5: the width to ask Commons for so that `crop` keeps a long edge of at least
+ * CROP_MIN_LONG_EDGE: the smallest of COMMONS_LARGE_WIDTHS that is enough and still below the
+ * original, else the original's width. Undefined when there is no crop, the default copy is
+ * already enough, or the original is no bigger than the default copy.
+ */
+export function commonsWidthForCrop(file: Sized, crop: Crop | undefined): number | undefined {
+  if (!crop || file.width <= 0 || file.height <= 0) return undefined;
+  const current = commonsDefaultWidth(file);
+  if (croppedLongEdge(file, current, crop) >= CROP_MIN_LONG_EDGE || file.width <= current) return undefined;
+  const needed = Math.ceil(CROP_MIN_LONG_EDGE / Math.max(crop.width, (crop.height * file.height) / file.width));
+  return COMMONS_LARGE_WIDTHS.find((width) => width >= needed && width < file.width) ?? file.width;
+}
+
+/** Width in a Commons thumbnail URL (".../thumb/a/ab/X.jpg/1280px-X.jpg[?…]"), undefined for an original. */
+export function commonsThumbWidth(url: string | undefined): number | undefined {
+  // upload.wikimedia.org redirects to thumb.wikimedia.org; the final URL carries ?utm_… (real cache, 27/11).
+  const match = url ? /^https:\/\/(?:upload|thumb)\.wikimedia\.org\/.*\/thumb\/.*\/(\d+)px-[^/?#]+(?:[?#].*)?$/.exec(url) : null;
+  return match ? Number(match[1]) : undefined;
 }
 
 /** The one file of a commonsFileInfoUrl answer; undefined when the page is missing. */

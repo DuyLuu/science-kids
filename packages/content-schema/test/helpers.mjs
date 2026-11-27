@@ -27,3 +27,24 @@ export function check(docs, options = {}) {
 
 export const pointers = (errors) => errors.map((error) => error.pointer).sort();
 export const hash = (char) => char.repeat(64);
+
+const s = (en, vi = en) => ({ en, vi });
+const uuid = (n) => `00000000-0000-4000-8000-${String(n).padStart(12, "0")}`;
+const img = (alt) => ({ alt: s(alt), brief: `Ảnh ${alt}` });
+/** SK-071: a valid sort_into_groups block (3 baskets, 4 cards), for lesson.play. */
+export const sortBlock = () => ({
+  id: uuid(300), key: "sort", type: "sort_into_groups", version: 1,
+  prompt: s("Put each animal in its home."),
+  groups: [
+    { key: "sort_walk", label: s("Walks"), color: "gi_dong", image: img("a horse") },
+    { key: "sort_fly", label: s("Flies"), color: "vang_hoe", image: img("a pigeon") },
+    { key: "sort_swim", label: s("Swims"), color: "cham", image: img("a carp") },
+  ],
+  items: [
+    { key: "sort_dog", label: s("Dog"), group: "sort_walk", image: img("a dog"), feedback: s("Look! Does it have wings?") },
+    { key: "sort_cat", label: s("Cat"), group: "sort_walk", image: img("a cat"), feedback: s("Look at its legs.") },
+    { key: "sort_parakeet", label: s("Parakeet"), group: "sort_fly", image: img("a parakeet"), feedback: s("Look! Does it have feathers?") },
+    { key: "sort_goldfish", label: s("Goldfish"), group: "sort_swim", image: img("a goldfish"), feedback: s("Where does it live?") },
+  ],
+  messages: { start: s("Tap a picture, then its basket."), done: s("Well done!") },
+});

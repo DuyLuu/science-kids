@@ -39,7 +39,7 @@ import {
   type Sleep,
 } from "./net.ts";
 import { processImage } from "./process.ts";
-import { selectionShapeWarnings } from "./aspect-report.ts";
+import { selectionShapeWarnings, usageCountsText } from "./aspect-report.ts";
 import {
   composedCacheKey,
   composedCredit,
@@ -58,18 +58,25 @@ import {
   selectionFilesOf,
   type ComposedCredit,
   type Credit,
+  type Crop,
   type Own,
   type OwnCredit,
   type Picked,
   type ResolvedComposed,
   type ResolvedPart,
 } from "./selection.ts";
-import { commonsCredit, commonsDownloadUrl, commonsFileInfoUrl, commonsSmallThumbWidthFor, COMMONS_THUMB_WIDTH, openverseCandidate, openverseDetailUrl, parseCommonsFile, type CommonsFile } from "./sources.ts";
+import { commonsCredit, commonsDownloadUrl, commonsFileInfoUrl, commonsSmallThumbWidthFor, commonsThumbWidth, commonsWidthForCrop, COMMONS_LARGE_WIDTHS, COMMONS_THUMB_WIDTH, CROP_MIN_LONG_EDGE, openverseCandidate, openverseDetailUrl, parseCommonsFile, type CommonsFile } from "./sources.ts";
 
 export type FetchOptions = {
   inputs: string[];
   cacheDir: string;
   force: boolean;
+  /**
+   * SK-069 mục 5: also download again the cached pictures made before the crop rule whose crop
+   * leaves a long edge under 1000 px (wantsLargerCopy). Off by default, so a fetch of a whole
+   * folder does not re-download hundreds of pictures at once (HTTP 429, SK-056); run it per topic.
+   */
+  larger?: boolean;
   http: Http;
   sleep?: Sleep;
   quotaFile: string;
@@ -98,6 +105,16 @@ function checkTitle(picked: Picked, license: string, sourceTitle: string) {
   if (license.startsWith("CC BY") && !sameText(picked.title, sourceTitle)) {
     throw new Refused(`${license}: title phải giữ như nguồn ghi ("${sourceTitle}"), file chọn ghi "${picked.title}"; chỉ ảnh CC0, public domain, PDM mới được đặt tên khác`);
   }
+}
+
+/**
+ * SK-069 mục 5: a cached picture made before the crop rule, worth downloading again: it has a crop,
+ * its long edge is under CROP_MIN_LONG_EDGE, and it came from a Commons thumbnail smaller than the
+ * largest standard width (so a larger copy exists). Originals and 3840 px copies are never retried.
+ */
+export function wantsLargerCopy(entry: { width: number; height: number; downloaded_url?: string }, crop: Crop | undefined): boolean {
+  const thumb = commonsThumbWidth(entry.downloaded_url);
+  return crop !== undefined && Math.max(entry.width, entry.height) < CROP_MIN_LONG_EDGE && thumb !== undefined && thumb < Math.max(...COMMONS_LARGE_WIDTHS);
 }
 
 export async function runImagesFetch(options: FetchOptions): Promise<number> {
@@ -213,6 +230,8 @@ export async function runImagesFetch(options: FetchOptions): Promise<number> {
   });
   let fresh = 0;
   let kept = 0;
+  /** SK-069: cached crops under 1000 px with a larger Commons copy, left as they are without --larger. */
+  let largerLater = 0;
   /** Cache keys of the picked images usable after this run (fetched now or already there): parts of composed pictures need them. */
   const usable = new Set<string>();
   const reminders: string[] = [];
@@ -229,7 +248,13 @@ export async function runImagesFetch(options: FetchOptions): Promise<number> {
    * `polite`, after the licence check). An original no wider than 960 px is still downloaded as
    * the original (commonsSmallThumbWidthFor). Used by both the Commons and the Openverse path.
    */
-  async function commonsCachedUrl(title: string, file: CommonsFile): Promise<string> {
+  async function commonsCachedUrl(title: string, file: CommonsFile, crop?: Crop): Promise<string> {
+    // SK-069 mục 5: a crop that would leave a long edge under 1000 px asks for a larger copy first.
+    const large = commonsWidthForCrop(file, crop);
+    if (large !== undefined) {
+      const big = parseCommonsFile(await getJson(polite, commonsFileInfoUrl(title, large)));
+      if (big) return commonsDownloadUrl(big, large);
+    }
     const width = commonsSmallThumbWidthFor(file);
     if (width === undefined) return commonsDownloadUrl(file);
     const small = parseCommonsFile(await getJson(polite, commonsFileInfoUrl(title, width)));
@@ -256,7 +281,7 @@ export async function runImagesFetch(options: FetchOptions): Promise<number> {
       if (commonsTitle(file.page_url) !== title) throw new Refused(`Commons chuyển ${title} sang ${commonsTitle(file.page_url)}; chạy lại images search`);
       if (normalizeUrl(file.url) !== normalizeUrl(picked.file_url)) throw new Refused(`file_url khác URL file trên Commons (${file.url}); chạy lại images search`);
       const checked = checkCommons(file, picked);
-      return { downloadUrl: await commonsCachedUrl(title, file), via: ["Wikimedia Commons API (extmetadata)"], license: checked.license, authorAtSource: checked.author, notes: checked.notes };
+      return { downloadUrl: await commonsCachedUrl(title, file, picked.crop), via: ["Wikimedia Commons API (extmetadata)"], license: checked.license, authorAtSource: checked.author, notes: checked.notes };
     }
     // Openverse/<provider>
     if (!quota.take()) throw new Refused(`hết ${quota.limit} lượt Openverse hôm nay; chạy lại ngày mai`);
@@ -280,7 +305,7 @@ export async function runImagesFetch(options: FetchOptions): Promise<number> {
       notes.push(...checked.notes);
       via.push("Wikimedia Commons API (extmetadata)");
       // Same file at Commons: take Commons' 1280 or 960 px copy instead of the original Openverse points to.
-      if (normalizeUrl(file.url) === normalizeUrl(found.file_url)) downloadUrl = await commonsCachedUrl(title, file);
+      if (normalizeUrl(file.url) === normalizeUrl(found.file_url)) downloadUrl = await commonsCachedUrl(title, file, picked.crop);
     } else {
       reminders.push(`${picked.source_url} (${found.source}): giấy phép mới kiểm qua Openverse; mở trang gốc xác nhận ${picked.license} trước khi phát hành`);
     }
@@ -291,7 +316,11 @@ export async function runImagesFetch(options: FetchOptions): Promise<number> {
     const label = job.uses.map((use) => `${use.file} ${use.key}`).join(", ");
     const credit = creditOf(job.picked);
     const existing = cache.usable(job.cacheKey);
-    if (existing && isSourceEntry(existing) && !options.force && sameCredit(existing.credit, credit)) {
+    const upgradable = existing !== undefined && isSourceEntry(existing) && wantsLargerCopy(existing, job.picked.crop);
+    if (upgradable && !options.larger) largerLater++;
+    const larger = upgradable && options.larger === true;
+    if (larger) console.log(`${label}: ảnh trong cache ${existing.width}×${existing.height} (crop, bản Commons ${commonsThumbWidth(existing.downloaded_url)} px); tải lại bản lớn hơn (SK-069)`);
+    if (existing && isSourceEntry(existing) && !options.force && sameCredit(existing.credit, credit) && !larger) {
       console.log(`${label}: đã có ${existing.sha256.slice(0, 12)}… ${existing.width}×${existing.height} (bỏ qua; --force để tải và kiểm lại)`);
       kept++;
       usable.add(job.cacheKey);
@@ -458,11 +487,16 @@ export async function runImagesFetch(options: FetchOptions): Promise<number> {
   }
 
   for (const reminder of reminders) console.log(`Kiểm tay: ${reminder}`);
+  if (largerLater > 0) console.log(`\n${largerLater} ảnh trong cache có crop làm cạnh dài dưới 1000 px mà Commons có bản lớn hơn (SK-069 mục 5): chạy lại với --larger (từng chủ đề một) để tải bản lớn rồi cắt lại.`);
   // Picture shape vs slot (Duy 13/11, SK-043): same warning as build, on the lesson markdown.
   const shape = selectionShapeWarnings(files, cache, options.display);
   if (shape.lines.length > 0) {
     console.log(`\nẢnh lệch khung (tỉ lệ ảnh khác chỗ dùng, tools/content-cli/image-slots.json): ${shape.lines.length} hình · ${[...shape.byTopic].map(([slug, n]) => `${slug} ${n}`).join(", ")}`);
     for (const line of shape.lines) console.log(`  ${line}`);
+  }
+  if (shape.usage.lines.length > 0) {
+    console.log(`\nẢnh nhỏ, ảnh dùng lại (SK-069): ${shape.usage.lines.length} dòng · ${usageCountsText(shape.usage.byTopic)}`);
+    for (const line of shape.usage.lines) console.log(`  ${line}`);
   }
   if (shape.skipped.length > 0) console.log(`Chưa kiểm tỉ lệ ảnh (markdown bài chưa hợp lệ hoặc không tìm thấy): ${shape.skipped.join(", ")}`);
   console.log(

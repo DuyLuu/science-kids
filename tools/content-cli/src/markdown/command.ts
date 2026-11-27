@@ -4,6 +4,8 @@
 import { existsSync, mkdirSync, readdirSync, readFileSync, realpathSync, renameSync, rmSync, statSync, writeFileSync } from "node:fs";
 import path from "node:path";
 import { CLI_ROOT, REPO_ROOT } from "../paths.ts";
+import { recapGroups, type AgeDoc } from "../validate/age-rules.ts";
+import { keyPointPictures, keyPointScores, keyPointWords } from "../validate/key-points.ts";
 import { checkMarkdown, type MdReport, type TopicResult } from "./check.ts";
 import { contentRootFor, discover, readParsed, scanRoot } from "./files.ts";
 import { fillIds } from "./ids.ts";
@@ -20,6 +22,8 @@ export type MdOptions = {
   /** The user's cwd: printed paths and commands are relative to it. */
   cwd: string;
   display: (file: string) => string;
+  /** validate --key-points (SK-069): print the key point → Học group table of every lesson. */
+  keyPoints?: boolean;
 };
 
 /** "npm run x --" in tools/content-cli, else "npm --prefix <rel> run x --". */
@@ -96,7 +100,41 @@ export function runMarkdownValidate(options: MdOptions): number {
     return report.exit;
   }
   const syllabi = syllabusFilesOf(options.inputs).map((file) => checkSyllabus(file, options.display));
-  return printReport("validate", report, options, syllabi) > 0 ? 1 : 0;
+  const errors = printReport("validate", report, options, syllabi);
+  if (options.keyPoints) for (const line of keyPointTable(report)) console.log(line);
+  return errors > 0 ? 1 : 0;
+}
+
+/**
+ * validate --key-points (SK-069 mục 7): per lesson that passed content-schema, the group the app
+ * gives each key point on Tổng kết (KeyPointPictures.match), the shared words and the score row.
+ * Replaces the hand-made "Ghép ý chính với ô Học" tables (SK-069 decision 8).
+ */
+export function keyPointTable(report: Extract<MdReport, { ok: true }>): string[] {
+  const lines: string[] = ["", "Ghép ý chính với ô Học (KeyPointPictures.match, validate --key-points):"];
+  for (const topic of report.topics) {
+    if (topic.stepReached < 3) continue;
+    for (const lesson of topic.lessons) {
+      const data = lesson.data as AgeDoc["data"];
+      const points = ((data.key_points ?? []) as { en?: string }[]).map((point) => point.en ?? "");
+      const groups = recapGroups(data);
+      lines.push(`${lesson.doc.display}`);
+      if (groups.length === 0) {
+        lines.push("  (bài không có explore_groups: thẻ Tổng kết dùng hình giữ chỗ)");
+        continue;
+      }
+      lines.push(`  ô: ${groups.map((group, j) => `${j + 1} "${group.label}"`).join(" · ")}`);
+      const matched = keyPointPictures(points, groups.map((entry) => entry.group));
+      const scores = keyPointScores(points, groups.map((entry) => entry.group));
+      points.forEach((point, i) => {
+        const j = matched[i];
+        const shared = j === null || j === undefined ? [] : [...keyPointWords(point)].filter((word) => keyPointWords(`${groups[j]!.group.label} ${groups[j]!.group.sentence}`).has(word));
+        const target = j === null || j === undefined ? "không ô nào" : `ô ${j + 1} "${groups[j]!.label}" · ${scores[i]![j]} từ chung${shared.length > 0 ? ` (${shared.join(", ")})` : ""}`;
+        lines.push(`  ý ${i + 1} → ${target} · điểm theo ô [${scores[i]!.join(", ")}]`);
+      });
+    }
+  }
+  return lines;
 }
 
 /** Files a topic output folder may hold (anything else: refuse to replace it). */

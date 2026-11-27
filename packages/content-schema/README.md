@@ -47,7 +47,7 @@ import { validateSyllabus } from "@science-kids/content-schema/syllabus";   // c
    - Mọi `id` (UUID) duy nhất trên mọi file được đưa vào.
    - `key` duy nhất trong cả bài, kể cả key con (`options`, `groups`, `items`, `bank`, `bars`), theo quy ước `q5_egg`, `tray_egg` của `content/TEMPLATE.md`. Trong topic: key của `misconceptions`.
    - `lesson.topic_id` trỏ tới một topic trong các file được đưa vào. `misconception_id` có trong `misconceptions` của topic đó.
-   - `word_list.term_keys` có trong `vocab`. `fill_blank_bank.answers` có trong `bank`. `order_sequence.answer` là hoán vị của `items`. `picture_bar_chart`: `options[i]` đi với `chart.bars[i]` (cùng số, cùng `label`, lựa chọn không có hình, có cột > 0). `build_tray.items[].group` có trong `groups`.
+   - `word_list.term_keys` có trong `vocab`. `fill_blank_bank.answers` có trong `bank`. `order_sequence.answer` là hoán vị của `items`. `picture_bar_chart`: `options[i]` đi với `chart.bars[i]` (cùng số, cùng `label`, lựa chọn không có hình, có cột > 0). `build_tray.items[].group` có trong `groups`. `sort_into_groups` (SK-071): `items[].group` có trong `groups`, mỗi giỏ có ít nhất một thẻ.
    - `feedback` (SK-044) chỉ ở lựa chọn sai: không ở option `correct: true`, không ở thẻ `bank` có trong `answers`; `true_false` chỉ có `feedback_true` khi `answer: false` và `feedback_false` khi `answer: true`.
    - `fill_blank_bank`: ô trống trong `sentence.en` đánh số `{1}…{n}`, mỗi số một lần, và `answers` có đúng `n` phần tử. Ô trống trong `vi` là tuỳ chọn, nhưng không được vượt quá `n`.
    - `build_tray`: có ít nhất 1 nhóm `required`. `messages.missing` (nếu có) chỉ chứa nhóm `required`. Với `success_when: all_required_and_no_limit`: mỗi nhóm `required` có một lời nhắc trong `messages.missing`, và `capacity` không nhỏ hơn số nhóm `required`. Với `fill_no_limit` (SK-072) hai luật sau không áp.
@@ -122,6 +122,7 @@ Luật theo nhóm tuổi (format được dùng, số lựa chọn, hình bắt 
 | `sentence_card` | learn | `text`, `image?` |
 | `word_list` | learn | `title?`, `term_keys: Key[1..]` (không trùng) |
 | `build_tray` | play | `prompt`, `capacity` (≥ 1), `groups[1..]: { key, label, color, role: required · limit · neutral }`, `items[1..]: { key, label, group: Key, image? }`, `messages: { start, full?, balanced, has_limited, missing?: { <key nhóm>: Spoken } }`, `success_when: "all_required_and_no_limit" | "fill_no_limit"` (SK-072). `full` và `missing` bắt buộc khi `all_required_and_no_limit` (`allOf`/`if`/`then` trong JSON Schema, `superRefine` trong zod), không bắt buộc khi `fill_no_limit`. Món nhóm `limit` bị từ chối, không lên mâm (luật ở `test-vectors/build-tray.json`) |
+| `sort_into_groups` | play | SK-071, Chơi Explorer: `prompt`, `groups[2..3]: { key, label, color, image? }` (giỏ), `items[4..6]: { key, label, group: Key, image?, feedback? }` (thẻ), `messages: { start, done }`. Không có `capacity`, `role`, `success_when`. Thẻ sai không vào giỏ, thẻ đã vào giỏ không bỏ ra (luật ở `test-vectors/sort-into-groups.json`). `image` của giỏ và thẻ, `feedback` của thẻ tuỳ chọn ở schema; `content-cli validate` bắt buộc (`sort_image_required`, `sort_feedback_required`) |
 
 **QuizItem** (`quiz-item.schema.json`). Trường chung: `id`, `key`, `format`, `version` (≥ 1), `dok` (1–3), `prompt`, `instruction?`, `image?`, `hint`, `explanation_correct`, `explanation_wrong`, `misconception_id?`, `p_correct?` (0–1), `recall_from?`. Trong đó `recall_from` là `{ kind: "prior_knowledge", note: Text }` hoặc `{ kind: "lesson", lesson_id: Uuid }`.
 
@@ -175,7 +176,7 @@ scripts/lib/            ajv.mjs · zod.mjs · refs.mjs · core.mjs · pointer.mj
 scripts/make-invalid-fixtures.mjs   sinh fixtures/invalid/ + test/invalid-fixtures.json, fixtures/variants/ + test/variant-fixtures.json
 fixtures/valid/         bài mẫu Discoverer "Ăn uống lành mạnh", bài 1: chép tay 1:1 từ content/discoverer/an-uong-lanh-manh/ (_topic.md, 01-….md)
 fixtures/invalid/       mỗi file sai đúng một lỗi (sinh bằng script, đừng sửa tay)
-fixtures/variants/      bài mẫu thêm đúng một trường tuỳ chọn, vẫn hợp lệ (sinh bằng script; SK-070: explore-group-fact.json có groups[0].fact kèm audio). Không nằm trong fixtures/valid vì app iOS đóng gói nguyên thư mục đó
+fixtures/variants/      bài mẫu thêm đúng một trường tuỳ chọn, vẫn hợp lệ (sinh bằng script; SK-070: explore-group-fact.json có groups[0].fact kèm audio). Không nằm trong fixtures/valid vì app iOS đóng gói nguyên thư mục đó. SK-071: play-sort-into-groups.json là bài Explorer (topic_id trỏ fixtures/variants/explorer/an-uong-lanh-manh/topic.json, bản chép chủ đề mẫu với age_group explorer), qua `content-cli validate` 0 lỗi
 test/                   node:test: fixture, parity, hợp đồng trường, require-assets, kiểm chéo, CLI
 test-vectors/           SK-003, thuộc tester (luật chấm điểm), không thuộc schema
 ```

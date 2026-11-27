@@ -230,5 +230,59 @@
     "context": [
       "fixtures/valid/discoverer/an-uong-lanh-manh/topic.json"
     ]
+  },
+  {
+    "file": "fixtures/invalid/sort-item-unknown-group.json",
+    "description": "thẻ sort_into_groups trỏ tới giỏ không có (SK-071 Quyết định 14)",
+    "stage": "refs",
+    "pointer": "/play/items/0/group",
+    "context": [
+      "fixtures/valid/discoverer/an-uong-lanh-manh/topic.json"
+    ]
+  },
+  {
+    "file": "fixtures/invalid/sort-empty-basket.json",
+    "description": "sort_into_groups có giỏ không có thẻ nào (SK-071: mỗi giỏ ít nhất một thẻ)",
+    "stage": "refs",
+    "pointer": "/play/groups/2",
+    "context": [
+      "fixtures/valid/discoverer/an-uong-lanh-manh/topic.json"
+    ]
+  },
+  {
+    "file": "fixtures/invalid/sort-four-baskets.json",
+    "description": "sort_into_groups có 4 giỏ (SK-071: 2–3 giỏ)",
+    "stage": "schema",
+    "pointer": "/play/groups",
+    "context": [
+      "fixtures/valid/discoverer/an-uong-lanh-manh/topic.json"
+    ]
+  },
+  {
+    "file": "fixtures/invalid/sort-seven-cards.json",
+    "description": "sort_into_groups có 7 thẻ (SK-071: 4–6 thẻ)",
+    "stage": "schema",
+    "pointer": "/play/items",
+    "context": [
+      "fixtures/valid/discoverer/an-uong-lanh-manh/topic.json"
+    ]
+  },
+  {
+    "file": "fixtures/invalid/sort-group-role.json",
+    "description": "giỏ sort_into_groups có role (SK-071: không có nhóm limit, không có role)",
+    "stage": "schema",
+    "pointer": "/play/groups/0/role",
+    "context": [
+      "fixtures/valid/discoverer/an-uong-lanh-manh/topic.json"
+    ]
+  },
+  {
+    "file": "fixtures/invalid/sort-missing-done.json",
+    "description": "sort_into_groups thiếu messages.done",
+    "stage": "schema",
+    "pointer": "/play/messages/done",
+    "context": [
+      "fixtures/valid/discoverer/an-uong-lanh-manh/topic.json"
+    ]
   }
 ]

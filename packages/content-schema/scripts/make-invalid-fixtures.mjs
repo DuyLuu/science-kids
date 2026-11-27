@@ -21,6 +21,109 @@ const indexOf = (list, predicate, what) => {
 const quizIndex = (lesson, format) => indexOf(lesson.quiz, (item) => item.format === format, `quiz item ${format}`);
 const learnIndex = (lesson, type) => indexOf(lesson.learn, (block) => block.type === type, `learn block ${type}`);
 
+// SK-071 tester round 2: a basket picture differs from every card (sort_image_reused). The learn
+// picture of explore_carb is "A bowl of rice", the same as the card tray_rice, so that basket gets its own.
+const BASKET_IMAGE = {
+  tray_carb: {
+    alt: { en: "A bundle of ripe rice plants", vi: "Bó lúa chín" },
+    brief: "Bó lúa chín vàng buộc lạt, bông trĩu hạt, nền trơn; không có bát cơm. Từ khoá tìm ảnh (EN): rice sheaf, ripe rice plants",
+  },
+};
+
+// SK-071: the sample tray as sort_into_groups: required groups become baskets (image from a learn
+// group), their items become cards with feedback; limit items are dropped (no traps). 3 baskets, 6 cards.
+const toSort = (lesson) => {
+  const tray = lesson.play;
+  const required = tray.groups.filter((group) => group.role === "required");
+  const learn = lesson.learn[learnIndex(lesson, "explore_groups")];
+  const pictureOf = { tray_protein: "explore_protein", tray_veg: "explore_vit", tray_carb: "explore_carb" };
+  lesson.play = {
+    id: tray.id,
+    key: tray.key,
+    type: "sort_into_groups",
+    version: tray.version,
+    prompt: { en: "Put each food in its basket.", vi: "Xếp mỗi món vào đúng giỏ." },
+    groups: required.map((group) => {
+      const learnGroup = learn.groups.find((entry) => entry.key === pictureOf[group.key]);
+      if (!learnGroup?.image) throw new Error(`valid sample has no learn picture for ${group.key}; adjust toSort`);
+      return { key: group.key, label: group.label, color: group.color, image: structuredClone(BASKET_IMAGE[group.key] ?? learnGroup.image) };
+    }),
+    items: tray.items
+      .filter((item) => required.some((group) => group.key === item.group))
+      .map((item) => ({ ...item, feedback: { en: "Look again. What is it made of?", vi: "Em nhìn lại nhé. Món này làm từ gì?" } })),
+    messages: { start: { en: "Tap a food, then its basket.", vi: "Em chạm một món, rồi chạm giỏ của nó." }, done: { en: "Well done! Every food is in its basket.", vi: "Giỏi quá! Món nào cũng vào đúng giỏ rồi." } },
+  };
+  return lesson.play;
+};
+
+// SK-071 tester round 2: sort_into_groups is an Explorer play (play_type_not_allowed elsewhere), so its
+// variant sits in an Explorer copy of the sample topic (folder named after the slug, as validate wants)
+// and the lesson keeps only what Explorer authoring allows: single_choice / true_false, every option and
+// true_false with a picture, DOK 3·3·0. Errors of content-cli validate: none (warnings stay, e.g. EN words).
+const EXPLORER_TOPIC = "fixtures/variants/explorer/an-uong-lanh-manh/topic.json";
+const EXPLORER_TOPIC_ID = "00000000-0000-4000-8000-000000000071";
+const picture = (en, vi, brief, keywords) => ({ alt: { en, vi }, brief: `${brief}. Từ khoá tìm ảnh (EN): ${keywords}` });
+const toExplorerTopic = (topic) => ({ ...topic, id: EXPLORER_TOPIC_ID, age_group: "explorer" });
+const toExplorer = (lesson) => {
+  lesson.topic_id = EXPLORER_TOPIC_ID;
+  const keep = (item, fields) => Object.fromEntries(Object.entries(item).filter(([field]) => fields.includes(field)));
+  const base = ["id", "key", "version", "hint", "explanation_correct", "explanation_wrong", "recall_from"];
+  const w1 = lesson.warmup[0];
+  lesson.warmup[0] = {
+    ...keep(w1, base.slice(0, 3)),
+    format: "true_false",
+    dok: 1,
+    prompt: { en: "People need air to live.", vi: "Con người cần không khí để sống." },
+    image: picture("A child breathing fresh air", "Bạn nhỏ hít thở không khí", "Bạn nhỏ đứng ngoài vườn, nhắm mắt hít một hơi thật sâu", "child breathing fresh air"),
+    hint: { en: "What do we breathe in?", vi: "Mình hít vào thứ gì?" },
+    explanation_correct: w1.explanation_correct,
+    explanation_wrong: { en: "This is true. We need air.", vi: "Câu này đúng. Ta cần không khí." },
+    recall_from: w1.recall_from,
+    answer: true,
+  };
+  const q2 = lesson.quiz[1];
+  lesson.quiz[1] = {
+    ...keep(q2, base.slice(0, 3)),
+    format: "true_false",
+    dok: 1,
+    prompt: { en: "Food gives us nutrients.", vi: "Thức ăn cho ta chất dinh dưỡng." },
+    image: structuredClone(q2.bank[0].image),
+    hint: { en: "What helps your body grow?", vi: "Thứ gì giúp cơ thể lớn lên?" },
+    explanation_correct: { en: "Yes. Food gives us nutrients.", vi: "Đúng. Thức ăn cho ta chất dinh dưỡng." },
+    explanation_wrong: { en: "This is true. Food gives us nutrients.", vi: "Câu này đúng. Thức ăn cho ta chất dinh dưỡng." },
+    answer: true,
+  };
+  const q4Pictures = {
+    q4_protein: picture("Fish, eggs and tofu", "Cá, trứng và đậu phụ", "Đĩa có cá, trứng luộc và đậu phụ", "fish eggs tofu plate"),
+    q4_fats: picture("A bottle of cooking oil", "Chai dầu ăn", "Chai dầu ăn màu vàng trong", "cooking oil bottle"),
+    q4_carbs: picture("Bread and sweet potatoes", "Bánh mì và khoai lang", "Ổ bánh mì cạnh hai củ khoai lang", "bread sweet potato"),
+  };
+  for (const option of lesson.quiz[3].options) option.image = q4Pictures[option.key];
+  const q5 = lesson.quiz[4];
+  lesson.quiz[4] = {
+    ...keep(q5, base.slice(0, 3)),
+    format: "single_choice",
+    dok: 1,
+    prompt: { en: "Which food has lots of protein?", vi: "Món nào có nhiều chất đạm?" },
+    hint: { en: "Protein helps us grow.", vi: "Chất đạm giúp ta lớn lên." },
+    explanation_correct: { en: "Fish has lots of protein.", vi: "Cá có nhiều chất đạm." },
+    explanation_wrong: { en: "The answer is fish.", vi: "Đáp án là con cá." },
+    options: ["q5_fish", "q5_rice", "q5_banana"].map((key) => q5.options.find((option) => option.key === key)),
+  };
+  // DOK 1·1·1·2·2·2 in quiz order (age_dok_order), EN at most 8 words, every question with a picture.
+  lesson.quiz[0].image = picture("A basket of fruit and vegetables", "Rổ rau và quả", "Rổ tre đựng cà rốt, cà chua và một quả táo", "basket fruit vegetables");
+  lesson.quiz[2].dok = 1;
+  lesson.quiz[2].prompt = { en: "Which food is in the noodles' group?", vi: "Món nào cùng nhóm chất với bún?" };
+  lesson.quiz[4].dok = 2;
+  lesson.quiz[4].image = picture("A family meal on a tray", "Mâm cơm gia đình", "Mâm cơm có cá kho, rau và bát cơm", "family meal tray");
+  lesson.key_points[2].en = "Each nutrient does a different job.";
+  const q6 = lesson.quiz[5];
+  q6.dok = 2;
+  q6.explanation_correct = { en: "A little fat gives us energy.", vi: "Một ít chất béo cho ta năng lượng." };
+  q6.image = picture("Na holding a bottle of oil", "Na cầm chai dầu ăn", "Bạn Na cầm chai dầu ăn, vẻ mặt thắc mắc", "girl holding cooking oil");
+  return lesson;
+};
+
 // stage "schema": Ajv and zod both reject at `pointer`.
 // stage "refs": both accept the shape; the cross check rejects at `pointer`.
 const MUTATIONS = [
@@ -264,6 +367,55 @@ const MUTATIONS = [
     stage: "schema",
     mutate: (lesson) => (delete lesson.play.messages.full, "/play/messages/full"),
   },
+  {
+    name: "sort-item-unknown-group",
+    description: "thẻ sort_into_groups trỏ tới giỏ không có (SK-071 Quyết định 14)",
+    stage: "refs",
+    mutate: (lesson) => ((toSort(lesson).items[0].group = "tray_sweet"), "/play/items/0/group"),
+  },
+  {
+    name: "sort-empty-basket",
+    description: "sort_into_groups có giỏ không có thẻ nào (SK-071: mỗi giỏ ít nhất một thẻ)",
+    stage: "refs",
+    mutate: (lesson) => {
+      const sort = toSort(lesson);
+      const g = sort.groups.length - 1;
+      for (const item of sort.items) if (item.group === sort.groups[g].key) item.group = sort.groups[0].key;
+      return `/play/groups/${g}`;
+    },
+  },
+  {
+    name: "sort-four-baskets",
+    description: "sort_into_groups có 4 giỏ (SK-071: 2–3 giỏ)",
+    stage: "schema",
+    mutate: (lesson) => {
+      const sort = toSort(lesson);
+      sort.groups.push({ ...structuredClone(sort.groups[0]), key: "tray_dairy" });
+      return "/play/groups";
+    },
+  },
+  {
+    name: "sort-seven-cards",
+    description: "sort_into_groups có 7 thẻ (SK-071: 4–6 thẻ)",
+    stage: "schema",
+    mutate: (lesson) => {
+      const sort = toSort(lesson);
+      sort.items.push({ ...structuredClone(sort.items[0]), key: "tray_noodles" });
+      return "/play/items";
+    },
+  },
+  {
+    name: "sort-group-role",
+    description: "giỏ sort_into_groups có role (SK-071: không có nhóm limit, không có role)",
+    stage: "schema",
+    mutate: (lesson) => ((toSort(lesson).groups[0].role = "required"), "/play/groups/0/role"),
+  },
+  {
+    name: "sort-missing-done",
+    description: "sort_into_groups thiếu messages.done",
+    stage: "schema",
+    mutate: (lesson) => (delete toSort(lesson).messages.done, "/play/messages/done"),
+  },
 ];
 
 // Valid variants (SK-070, SK-072): the valid lesson with ONE optional field added (or one rule switched). Not in fixtures/valid,
@@ -292,6 +444,12 @@ const VARIANTS = [
       return "/play";
     },
   },
+  {
+    name: "play-sort-into-groups",
+    description: "Chơi là sort_into_groups (SK-071, Explorer): 3 giỏ có ảnh khác mọi thẻ, 6 thẻ có ảnh và feedback, không món bẫy; bài theo luật Explorer, ở chủ đề Explorer (bản chép của chủ đề mẫu)",
+    mutate: (lesson) => (toSort(toExplorer(lesson)), "/play"),
+    context: [EXPLORER_TOPIC],
+  },
 ];
 
 const OUT = new URL("fixtures/invalid/", root);
@@ -311,12 +469,14 @@ console.log(`${table.length} file trong fixtures/invalid/ (${readdirSync(OUT).le
 const VARIANT_OUT = new URL("fixtures/variants/", root);
 rmSync(VARIANT_OUT, { recursive: true, force: true });
 mkdirSync(VARIANT_OUT, { recursive: true });
-const variants = VARIANTS.map(({ name, description, mutate }) => {
+mkdirSync(new URL(EXPLORER_TOPIC.replace(/[^/]+$/, ""), root), { recursive: true });
+writeFileSync(new URL(EXPLORER_TOPIC, root), `${JSON.stringify(toExplorerTopic(read(TOPIC)), null, 2)}\n`);
+const variants = VARIANTS.map(({ name, description, mutate, context = [TOPIC] }) => {
   const doc = read(LESSON);
   const pointer = mutate(doc);
   const file = `fixtures/variants/${name}.json`;
   writeFileSync(new URL(file, root), `${JSON.stringify(doc, null, 2)}\n`);
-  return { file, description, pointer, context: [TOPIC] };
+  return { file, description, pointer, context };
 });
 writeFileSync(new URL("test/variant-fixtures.json", root), `${JSON.stringify(variants, null, 2)}\n`);
 console.log(`${variants.length} file trong fixtures/variants/ (hợp lệ), bảng ở test/variant-fixtures.json`);

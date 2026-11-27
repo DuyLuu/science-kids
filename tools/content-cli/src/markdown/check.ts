@@ -109,7 +109,7 @@ export function checkMarkdown(options: MdCheckOptions): MdReport {
       }
       rules = loaded.rules;
     }
-    const ageDocs: AgeDoc[] = docs.map((conv) => ({ display: conv.doc.display, data: conv.data as AgeDoc["data"] }));
+    const ageDocs: AgeDoc[] = docs.map((conv) => ({ display: conv.doc.display, data: conv.data as AgeDoc["data"], notes: noteLines(conv.doc) }));
     for (const issue of checkAgeRules(ageDocs, rules, { minAppVersion: options.minAppVersion, mode: "validate", rulesDisplay })) {
       const conv = docs.find((doc) => doc.doc.display === issue.file)!;
       issues.push({ file: issue.file, line: conv.loc.line(issue.pointer), pointer: issue.pointer, code: issue.code, severity: issue.severity, message: mdWords(issue.message) });
@@ -126,6 +126,11 @@ export function checkMarkdown(options: MdCheckOptions): MdReport {
   }
   issues.sort((a, b) => Number(isError(b)) - Number(isError(a)) || (order.get(a.file) ?? 0) - (order.get(b.file) ?? 0) || a.line - b.line);
   return { ok: true, root, topics, issues, files: callFiles.length + parsed.reduce((n, entry) => n + entry.input.misnamed.length, 0), rulesDisplay };
+}
+
+/** `>` lines of a file (text after ">"), with their line number: age rules read a few of them (SK-069). */
+function noteLines(doc: ParsedMd): { line: number; text: string }[] {
+  return doc.source.lines.flatMap((line, i) => (/^\s*>/.test(line) ? [{ line: i + 1, text: line.replace(/^\s*>\s?/, "").normalize("NFC") }] : []));
 }
 
 /** Codes that stay visible inside the range a missing ## heading shadows. */
@@ -257,7 +262,7 @@ export function mdPath(tokens: string[]): string {
   return out.join(".");
 }
 
-const PAIRS = new Set(["title", "question", "objective", "prompt", "instruction", "hint", "explanation_correct", "explanation_wrong", "sentence", "statement", "correction", "label", "text", "term", "example", "name", "tag", "fact", "alt", "true", "false", "start", "full", "balanced", "has_limited", "unit", "feedback", "feedback_true", "feedback_false"]);
+const PAIRS = new Set(["title", "question", "objective", "prompt", "instruction", "hint", "explanation_correct", "explanation_wrong", "sentence", "statement", "correction", "label", "text", "term", "example", "name", "tag", "fact", "alt", "true", "false", "start", "full", "balanced", "has_limited", "done", "unit", "feedback", "feedback_true", "feedback_false"]);
 
 /** "label" -> "label.en và label.vi", "image" -> "image.alt.en và image.alt.vi". */
 function missingWhat(name: string, inNote: boolean): string {

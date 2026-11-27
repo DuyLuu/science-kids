@@ -1,0 +1,233 @@
+{
+  "$schema": "./vector.schema.json",
+  "suite": "key-point-pictures",
+  "version": 1,
+  "source": "apps/ios/Packages/SKKit/Sources/LessonPlayer/LessonRecap.swift (enum KeyPointPictures, dòng 101–188 ở commit 8363323: bốn bước của match, words, stem); content/TEMPLATE.md \"Khung ảnh, ghép ý chính, nguồn ảnh\" luật 4; docs/backlog/SK-069-content-cli-image-warnings.md mục 7; bảng \"Ghép ý chính với ô Học\" ở content/discoverer/song-ho-va-vong-tuan-hoan-nuoc/_topic.md",
+  "function": "key_point_pictures(key_points, groups) -> [group_index | null]",
+  "platforms": [
+    "app",
+    "tools"
+  ],
+  "notes": [
+    "Hàm thuần: ứng với KeyPointPictures.match(keyPoints:groups:) của Swift và bản TypeScript trong content-cli (SK-069 mục 7). Input chỉ có chữ EN: key_points là lesson.key_points[].en theo thứ tự; groups là ô Học (explore_groups) theo thứ tự, mỗi ô có label (label.en) và sentence (sentence.en). Không truyền rules.",
+    "Kết quả là một mảng dài bằng key_points: phần tử i là chỉ số ô Học của ý chính thứ i, hoặc null khi không còn ô nào. Thẻ Tổng kết của ý i lấy ảnh của ô đó (LessonRecap.recap).",
+    "Bốn bước (chép từ chú thích Swift): 1. tách từ EN: chữ thường, chỉ chuỗi a–z, bỏ từ ≤ 2 chữ cái và từ dừng (xét trước khi cắt đuôi), rồi cắt đuôi đầu tiên trong ies (→ y), es, s, ed, ing mà còn lại ít nhất 3 chữ, rồi cắt e cuối khi còn hơn 3 chữ. 2. điểm (ý i, ô j) = số từ chung giữa ý và label + \" \" + sentence của ô. 3. cặp có điểm ≥ 2 và (j = i, hoặc điểm lớn hơn điểm của ô i với ý i), sắp theo điểm giảm dần, rồi |i − j| tăng dần, rồi i tăng dần, rồi j GIẢM dần; lấy lần lượt, mỗi ý một lần, mỗi ô một lần. 4. ý còn lại lấy ô i nếu chưa ai lấy, nếu không thì ô trống đầu tiên; hết ô thì null.",
+    "derived.key_point_scores là ma trận điểm của bước 2 (hàng = ý chính, cột = ô Học). Harness bỏ qua; đây là số mà cờ --key-points của validate phải in ra và là cơ sở của cảnh báo \"không ô nào chung đủ hai từ\" (SK-069 mục 7). run-reference.mjs tính lại ma trận này.",
+    "derived.key_point_warnings là kết quả mong đợi của hai cảnh báo key_point_picture (SK-069 mục 7, Quyết định 5 và 8), tính trên ma trận điểm chứ không suy từ kết quả ghép: no_shared_words là các ý chính i có max_j S[i][j] < 2; same_best_group là các ô mà từ hai ý trở lên cùng nhắm tới, ô tốt nhất của ý i là ô của cặp (i, j) đứng đầu danh sách cặp đã lọc và sắp ở bước 3 (ý không có cặp nào thì không xét). Chỉ số ý chính và chỉ số ô đều tính từ 0. Theo SK-069 Quyết định 8, trường này chỉ ghi ở ba case 005, 010, 011; cảnh báo của 11 case còn lại không ghi trong file mà do run-reference.mjs in ra (case 004 ý 0,1,2 · 007 ý 0 · 013 ý 1 nổ no_shared_words; chỉ 010 nổ same_best_group). check-vectors.mjs tính lại từ ma trận điểm, run-reference.mjs tính lại từ chữ EN: hai đường độc lập.",
+    "Mọi expected trong file được chạy lại bằng chính mã Swift: trích nguyên văn enum KeyPointPictures từ LessonRecap.swift, biên dịch bằng swiftc và chạy qua tất cả case (tester, 27/11). Vector không mô tả cảnh báo của validate; cảnh báo là việc của content-cli dựa trên mảng này và ma trận điểm."
+  ],
+  "default_rules": {
+    "max_tries": 2,
+    "partial_order_min": null,
+    "pass_threshold": {
+      "num": 5,
+      "den": 6
+    },
+    "mastery_gap_days": 1,
+    "rest_days_per_week": 1,
+    "warmup": {
+      "min": 2,
+      "max": 3,
+      "week": {
+        "target": 7,
+        "min": 5,
+        "max": 10
+      },
+      "month": {
+        "target": 30,
+        "min": 21,
+        "max": 45
+      },
+      "exclude_dok": [
+        3
+      ]
+    }
+  },
+  "cases": [
+    {
+      "id": "key-point-pictures-001",
+      "description": "Bài thật `discoverer/song-ho-va-vong-tuan-hoan-nuoc/01` (bảng \"Ghép ý chính\" ở `_topic.md`): bốn ô Học, ô đầu là ô nhắc lại không ứng với ý chính nào. Ba ý chính lần lượt ghép ô 1, 2, 3 vì câu chính của mỗi ô dùng đúng nguyên câu ý chính (bảy, bảy, tám từ chung), trong khi ô 0 chỉ chung một tới ba từ.",
+      "status": "confirmed",
+      "input": {
+        "key_points": ["Rivers begin high up, from springs, melting snow and rain.","Many small streams join together to make a big river.","River water always flows downhill. It ends in the sea or a lake."],
+        "groups": [{"label":"Rivers flow","sentence":"A river is long, and its water flows."},{"label":"Where rivers begin","sentence":"Rivers begin high up, from springs, melting snow and rain."},{"label":"Streams join","sentence":"Many small streams join together to make a big river."},{"label":"Downhill to the sea","sentence":"River water always flows downhill. It ends in the sea or a lake."}]
+      },
+      "expected": [1,2,3],
+      "derived": {
+        "key_point_scores": [[1,7,1,1],[1,1,7,1],[3,1,1,8]]
+      }
+    },
+    {
+      "id": "key-point-pictures-002",
+      "description": "Bài thật `song-ho-va-vong-tuan-hoan-nuoc/02`: năm ô Học, ô 0 là ô nhắc lại và ô 4 là ô \"With grown-ups\" (lời dặn an toàn). Ba ý chính ghép ô 1, 2, 3; hai ô còn lại không ô nào bị ghép. Ca này kiểm cả gạch nối trong \"grown-ups\" (tách thành hai từ) không làm ô 4 cướp ý nào.",
+      "status": "confirmed",
+      "input": {
+        "key_points": ["A waterfall is where a river drops over a cliff.","Water wears away soft rock faster than hard rock. That makes a step for a waterfall.","Very, very slowly, a river cuts a deep canyon."],
+        "groups": [{"label":"Water moves rock","sentence":"Rivers carry sand and broken rock away. This is erosion."},{"label":"Waterfalls","sentence":"A waterfall is where a river drops over a cliff."},{"label":"Soft and hard rock","sentence":"Water wears away soft rock faster than hard rock. That makes a step for a waterfall."},{"label":"Canyons","sentence":"Very, very slowly, a river cuts a deep canyon."},{"label":"With grown-ups","sentence":"Stay back from waterfall edges. Wet rocks are slippery."}]
+      },
+      "expected": [1,2,3],
+      "derived": {
+        "key_point_scores": [[1,5,1,1,1],[3,1,10,0,2],[1,1,0,5,0]]
+      }
+    },
+    {
+      "id": "key-point-pictures-003",
+      "description": "Bài thật `song-ho-va-vong-tuan-hoan-nuoc/04`: năm ô, ý 1 chung chín từ với ô 1 nhưng cũng chung hai từ (lak, land) với ô 0 là ô của chính nó. Vì điểm ô 1 hơn điểm ô 0 nên ý 1 vẫn rời ô cùng thứ tự để sang ô 1. Kết quả 1, 2, 3 trùng bảng viết tay ở `_topic.md`.",
+      "status": "confirmed",
+      "input": {
+        "key_points": ["A lake fills a low hollow in the land. Glaciers, volcanoes or rivers make the hollow.","A wetland soaks up water like a sponge. Then it lets the water out slowly.","Migrating birds stop at wetlands to rest and feed."],
+        "groups": [{"label":"Lakes and swamps","sentence":"A lake has land all around it."},{"label":"How lakes form","sentence":"A lake fills a low hollow in the land. Glaciers, volcanoes or rivers make the hollow."},{"label":"Like a sponge","sentence":"A wetland soaks up water like a sponge. Then it lets the water out slowly."},{"label":"Resting birds","sentence":"Migrating birds stop at wetlands to rest and feed."},{"label":"With grown-ups","sentence":"Go near lakes only with a grown-up."}]
+      },
+      "expected": [1,2,3],
+      "derived": {
+        "key_point_scores": [[2,9,0,0,1],[0,0,6,1,0],[0,0,1,6,0]]
+      }
+    },
+    {
+      "id": "key-point-pictures-004",
+      "description": "Bài không có ô Học nào (mảng groups rỗng): mọi ý chính trả null, app vẽ hình giữ chỗ của thẻ (ghi ở LessonRecap.KeyPoint.image). Bước 4 không có ô nào để phát, nên không ý nào được ghép.",
+      "status": "confirmed",
+      "input": {
+        "key_points": ["Rivers begin high up, from springs, melting snow and rain.","Many small streams join together to make a big river.","River water always flows downhill."],
+        "groups": []
+      },
+      "expected": [null,null,null],
+      "derived": {
+        "key_point_scores": [[],[],[]]
+      }
+    },
+    {
+      "id": "key-point-pictures-005",
+      "description": "Ba ý chính nhưng chỉ hai ô, và không ý nào chung đủ hai từ với ô nào (điểm cao nhất là 1: carry của ý 2 với ô 1). Bước 3 không lấy cặp nào; bước 4 phát ô cùng thứ tự cho ý 0 và ý 1, tới ý 2 thì hết ô nên trả null. Ca này cũng là ca `validate` phải cảnh báo `key_point_picture` cho cả ba ý (SK-069 mục 7).",
+      "status": "confirmed",
+      "input": {
+        "key_points": ["A seed grows into a plant.","Roots hold the plant in the soil.","Bees carry pollen between flowers."],
+        "groups": [{"label":"Leaves","sentence":"Leaves catch the sunlight."},{"label":"Stems","sentence":"A stem carries water up."}]
+      },
+      "expected": [0,1,null],
+      "derived": {
+        "key_point_scores": [[0,0],[0,0],[0,1]],
+        "key_point_warnings": {"no_shared_words":[0,1,2],"same_best_group":[]}
+      }
+    },
+    {
+      "id": "key-point-pictures-006",
+      "description": "Hoà điểm: ý 0 chung đúng hai từ với ô 1 và hai từ với ô 2, không chung từ nào với ô 0. Hai cặp cùng điểm nên xét |i − j|: |0 − 1| = 1 nhỏ hơn |0 − 2| = 2, ô 1 thắng.",
+      "status": "confirmed",
+      "input": {
+        "key_points": ["Warm air melts the ice."],
+        "groups": [{"label":"Deep sand","sentence":"Sand lies under the pond."},{"label":"Warm air","sentence":"A warm wind blows here."},{"label":"Melting ice","sentence":"The ice turns to a puddle."}]
+      },
+      "expected": [1],
+      "derived": {
+        "key_point_scores": [[0,2,2]]
+      }
+    },
+    {
+      "id": "key-point-pictures-007",
+      "description": "Hoà điểm và |i − j| cũng bằng nhau: ý 1 chung hai từ với ô 0 và hai từ với ô 2, |1 − 0| = |1 − 2| = 1. Khoá cuối là \"j lớn trước\" nên ý 1 lấy ô 2, không lấy ô 0. Ý 0 không chung đủ hai từ với ô nào nên bước 4 cho nó ô cùng thứ tự (ô 0, vẫn còn trống).",
+      "status": "confirmed",
+      "input": {
+        "key_points": ["A seed grows into a plant.","Warm air melts the ice."],
+        "groups": [{"label":"Warm air","sentence":"A warm wind blows here."},{"label":"Deep sand","sentence":"Sand lies under the pond."},{"label":"Melting ice","sentence":"The ice turns to a puddle."}]
+      },
+      "expected": [0,2],
+      "derived": {
+        "key_point_scores": [[0,0,0],[2,0,2]]
+      }
+    },
+    {
+      "id": "key-point-pictures-008",
+      "description": "Ô cùng thứ tự chỉ bị mất khi ô khác hơn điểm, hoà điểm thì giữ. Ý 0 chung bốn từ với ô 0 (ô của chính nó) và cũng bốn từ với ô 2; ý 1 chung ba từ với ô 1 và ba từ với ô 2. Điều kiện của bước 3 là điểm phải lớn hơn điểm ô cùng thứ tự, nên cả hai ý đều giữ ô của mình và ô 2 không được ghép.",
+      "status": "confirmed",
+      "input": {
+        "key_points": ["Ice melts into water when it gets warm.","Water freezes into ice when it is very cold."],
+        "groups": [{"label":"Melting ice","sentence":"Warm air melts ice into water."},{"label":"Freezing","sentence":"Water freezes into ice."},{"label":"Cold and warm","sentence":"Ice melts and water flows."}]
+      },
+      "expected": [0,1],
+      "derived": {
+        "key_point_scores": [[4,2,4],[2,3,3]]
+      }
+    },
+    {
+      "id": "key-point-pictures-009",
+      "description": "Cùng dữ liệu như ca trước nhưng ô 2 thêm một từ chung (gets) nên hơn điểm ô cùng thứ tự: ý 0 chung năm từ với ô 2 và bốn từ với ô 0, nên ý 0 rời ô 0 sang ô 2. Ý 1 vẫn hoà ba — ba với ô 2 nhưng ô 2 đã bị lấy, và dù sao hoà thì không được đổi, nên giữ ô 1.",
+      "status": "confirmed",
+      "input": {
+        "key_points": ["Ice melts into water when it gets warm.","Water freezes into ice when it is very cold."],
+        "groups": [{"label":"Melting ice","sentence":"Warm air melts ice into water."},{"label":"Freezing","sentence":"Water freezes into ice."},{"label":"Cold and warm","sentence":"Ice melts and water gets warm."}]
+      },
+      "expected": [2,1],
+      "derived": {
+        "key_point_scores": [[4,2,5],[2,3,3]]
+      }
+    },
+    {
+      "id": "key-point-pictures-010",
+      "description": "Hai ý tranh cùng một ô: ý 0 và ý 1 đều chung bốn từ với ô 2. Hoà điểm thì xét |i − j|: |1 − 2| = 1 nhỏ hơn |0 − 2| = 2 nên ý 1 lấy ô 2 trước. Ý 0 hết ô tốt, bước 4 cho nó ô cùng thứ tự (ô 0) dù chung 0 từ. Đây đúng là ca `validate` nên báo \"ý chính ghép vào ô khác với bảng của bài\".",
+      "status": "confirmed",
+      "input": {
+        "key_points": ["Ice melts into water when it gets warm.","Warm air melts the ice and the snow."],
+        "groups": [{"label":"Snow","sentence":"Snow falls in winter."},{"label":"Cold water","sentence":"Cold water comes from snow."},{"label":"Melting ice","sentence":"Warm air melts ice into water."}]
+      },
+      "expected": [0,2],
+      "derived": {
+        "key_point_scores": [[0,1,4],[1,1,4]],
+        "key_point_warnings": {"no_shared_words":[],"same_best_group":[{"group":2,"key_points":[0,1]}]}
+      }
+    },
+    {
+      "id": "key-point-pictures-011",
+      "description": "Ngưỡng hai từ: ý 0 và ý 1 chỉ chung đúng một từ (plant, soil) với ô 0 và ô 1 nên không cặp nào vào bước 3. Bước 4 phát ô cùng thứ tự. Hàm vẫn trả ô cho mọi ý, nên cảnh báo \"không ô nào chung đủ hai từ\" của SK-069 phải tính trên ma trận điểm, không suy từ kết quả ghép.",
+      "status": "confirmed",
+      "input": {
+        "key_points": ["A seed grows into a plant.","Roots hold the plant in the soil."],
+        "groups": [{"label":"Leaves","sentence":"Leaves catch the sunlight for the plant."},{"label":"Stems","sentence":"A stem carries water up from the soil."}]
+      },
+      "expected": [0,1],
+      "derived": {
+        "key_point_scores": [[1,0],[1,1]],
+        "key_point_warnings": {"no_shared_words":[0,1],"same_best_group":[]}
+      }
+    },
+    {
+      "id": "key-point-pictures-012",
+      "description": "Cắt đuôi: ý và ô không có từ nào trùng nguyên dạng, chỉ trùng sau khi cắt đuôi (rivers/river, flowed/flows/flowing, melted/melts, downhill giữ nguyên). Năm từ chung là đủ để ghép ô 0; ô 1 không có từ nào chung.",
+      "status": "confirmed",
+      "input": {
+        "key_points": ["Rivers flowed downhill after the snow melted."],
+        "groups": [{"label":"River flowing","sentence":"A river flows downhill when snow melts."},{"label":"In the kitchen","sentence":"A cup sits on a desk."}]
+      },
+      "expected": [0],
+      "derived": {
+        "key_point_scores": [[5,0]]
+      }
+    },
+    {
+      "id": "key-point-pictures-013",
+      "description": "Cắt đuôi không gộp \"flies\" với \"fly\": \"flies\" cắt đuôi es thành \"fli\" (đuôi ies cần còn ít nhất ba chữ nên không áp dụng), còn \"fly\" giữ nguyên. Vì vậy ý 0 chung 0 từ với ô 0 dù hai bên đều nói chuyện bay, và chung ba từ với ô 1 nên lấy ô 1. Ý 1 chỉ chung một từ với ô 0 nên không đủ ngưỡng; bước 4 thấy ô cùng thứ tự (ô 1) đã bị lấy nên cho nó ô trống đầu tiên là ô 0.",
+      "status": "confirmed",
+      "input": {
+        "key_points": ["Some birds cannot fly.","An insect has six legs."],
+        "groups": [{"label":"Flies and wings","sentence":"An insect flies with wings."},{"label":"Birds that cannot fly","sentence":"Ostriches are birds that cannot fly."}]
+      },
+      "expected": [1,0],
+      "derived": {
+        "key_point_scores": [[0,3],[1,0]]
+      }
+    },
+    {
+      "id": "key-point-pictures-014",
+      "description": "Gạch nối và từ dừng: \"Grown-ups\" tách thành hai từ (grown, ups), còn \"like\" nằm trong danh sách từ dừng nên bị bỏ trước khi cắt đuôi. Ý 0 chung đúng hai từ với ô 1 (đủ ngưỡng, và hơn điểm một từ của ô 0) nên ghép ô 1.",
+      "status": "confirmed",
+      "input": {
+        "key_points": ["Grown-ups like safe places."],
+        "groups": [{"label":"Deep water","sentence":"Deep water is not safe."},{"label":"Grown-ups","sentence":"Ask a grown-up before you go."}]
+      },
+      "expected": [1],
+      "derived": {
+        "key_point_scores": [[1,2]]
+      }
+    }
+  ]
+}

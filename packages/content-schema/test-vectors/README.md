@@ -15,6 +15,8 @@ Thư mục này thuộc tester. Dev đọc, không sửa: thấy case sai thì g
 | `local-date.json` | `local_date(completed_at, timezone)` | `localDate` | 13 | app, server |
 | `warmup-selection.json` | `select_warmup(history, current_lesson, today, rules)` | `selectWarmup` | 27 | server, app khi offline |
 | `build-tray.json` | `build_tray(block, tray, taps)` (SK-012, SK-072; không nhận `rules`) | `buildTray` | 55 | app |
+| `sort-into-groups.json` | `sort_into_groups(block, placed, held, actions, rules)` (SK-071) | `sortIntoGroups` | 27 | app |
+| `key-point-pictures.json` | `key_point_pictures(key_points, groups)` (SK-069 mục 7; không nhận `rules`) | `KeyPointPictures.match` | 14 | app, tools |
 | `vector.schema.json` | JSON Schema 2020-12 cho định dạng file | | | |
 | `tools/` | Công cụ của tester, không phải code sản phẩm (xem dưới) | | | |
 
@@ -23,6 +25,8 @@ Thư mục này thuộc tester. Dev đọc, không sửa: thấy case sai thì g
 - `lesson-score`, `stars`, `streak`, `local-date` chạy cả hai nơi. App tính tạm để hiện thưởng ngay, server chốt trong `submit_attempts`.
 - `build-tray` chỉ chạy trên app (mini-game, không có luật ở server). Luật gốc ở `docs/backlog/SK-012-ios-lesson-player.md` mục "Vector mâm cơm" (T1–T4, T1–T3 đã chốt 29/10), sửa ở `docs/backlog/SK-072-play-tray-refuse-wrong-fade-zoom.md` (món `limit` bị từ chối, cờ `refused`, `success_when` hai giá trị); khác các bộ kia, bộ này không dùng `rules` (`default_rules` vẫn phải có cho đủ hình dạng file).
 - `warmup-selection` chạy ở server (`get_warmup_items`). App chỉ chạy bộ này nếu app tự chọn câu khởi động khi offline (`app_offline`).
+- `sort-into-groups` chỉ chạy trên app: Chơi Explorer "xếp vào giỏ" (SK-071), không có luật ở server, không tính sao.
+- `key-point-pictures` chạy ở app (Swift `KeyPointPictures.match` trong `LessonPlayer/LessonRecap.swift`) **và** ở `tools` — bản TypeScript trong `tools/content-cli` dùng để `validate` cảnh báo `key_point_picture` (SK-069 mục 7). `tools` là giá trị `platforms` thêm ngày 27/11 cho trường hợp luật nằm ở pipeline nội dung chứ không ở server.
 
 ## Chạy kiểm
 
@@ -34,7 +38,7 @@ node test-vectors/tools/run-reference.mjs   # chạy mọi case qua bản cài t
 ```
 
 `check-vectors.mjs` (exit 0 sạch, 1 có lỗi, 2 sai cách gọi; `--coverage` in bảng tình huống → case):
-- đủ 9 file của bảng Phạm vi (7 bộ vector, `vector.schema.json`, README);
+- đủ 11 file của bảng Phạm vi (9 bộ vector, `vector.schema.json`, README);
 - mỗi file đúng `vector.schema.json`, kiểm bằng `mini-json-schema.mjs` và Ajv 2020, hai bên phải cùng kết luận;
 - `suite` trùng tên file; `function` đúng tên hàm; `platforms` đúng bảng trên; số case không dưới mức tối thiểu; `default_rules` giống hệt nhau ở mọi file;
 - `id` duy nhất, đúng tiền tố, tăng dần; mô tả tiếng Việt có dấu, đủ dài; `decision` có trong ticket; `rules` của case chỉ ghi phần khác mặc định;
@@ -88,6 +92,12 @@ Luật từ chối (SK-072 A, mọi nhóm tuổi): một món **mới** thuộc 
 Thứ tự ưu tiên lời nhắn (SK-072 A, lấy cái đầu tiên đúng; thay một phần T2–T3 Duy chốt 29/10): 1. `balanced` khi `success`, kể cả khi `refused` hay `full` đang bật; 2. `has_limited` khi `refused`; 3. `full` khi `full`; 4. `has_limited` khi trên mâm có món `limit`; 5. `start` khi mâm rỗng; 6. `missing.<nhóm đầu theo thứ tự groups của block>`. Với `fill_no_limit`, mọi trường hợp chưa đạt còn lại đều là `start`, kể cả khi mâm đã có 1–2 món.
 
 Thứ tự xét `missing` lấy từ `groups`, không khoá theo canvas: các case có block tự đặt (key không tiền tố `tray_`) bắt lỗi khoá cứng. T1–T3 đã chốt nên case của chúng là `confirmed`; chỉ T4 (dữ liệu hỏng) còn là quyết định tạm `SK-012/T4`, ghi ở mục "Vector mâm cơm" của SK-012. Case thêm hoặc sửa theo SK-072 có `"source": "SK-072"`: 16 case mới `build-tray-040`…`055` (Explorer `fill_no_limit`, đường từ chối) và 4 case cũ đổi expected (`018`, `021`, `026`, `028`). `check-vectors` kiểm thêm: `success` tính theo `success_when`; `refused` và `full` không cùng `true`; `refused` mà chưa `success` thì `message` là `has_limited`; `fill_no_limit` thì `missing: []` và số món không thuộc `limit` không nhỏ hơn `capacity`.
+
+**`sort-into-groups` (SK-071, Chơi Explorer).** Harness gọi `sort_into_groups(input.block, input.placed, input.held, input.actions, rules)`. `block` chỉ có `groups[].key` và `items[].key/group`: dạng này **không có** `capacity`, `role` hay nhóm `limit`. `placed` là các thẻ đã trong giỏ lúc bắt đầu theo thứ tự đã xếp, `held` là thẻ đang nhấc (`null` khi không có). `actions` là chuỗi thao tác: `{"pick": "<thẻ>"}` chạm thẻ · `{"basket": "<giỏ>"}` chạm giỏ · `{"drag": "<thẻ>", "to": "<giỏ>|null"}` kéo thả (`to: null` là thả ra ngoài mọi giỏ). Không có thao tác bỏ thẻ ra khỏi giỏ.
+
+Luật cốt lõi (Duy 25/11, SK-071): thẻ sai **không bao giờ** vào giỏ (`placed` không đổi, `held` về `null`, `wrong_counts` của thẻ tăng 1); thẻ đã vào giỏ bị khoá (chạm hay kéo chỉ đọc lại tên, `locked.<thẻ>`); giỏ không giới hạn số thẻ; mọi thẻ đều có đúng một giỏ nên bé không bao giờ kẹt. `hinted` là các thẻ **chưa xếp** đã sai ≥ `rules.max_tries` lần, theo thứ tự thẻ trong block (giỏ đúng sáng lên). `message` là khoá lời nhắn: `start`, `pick.<thẻ>`, `locked.<thẻ>`, `pick_first`, `right.<giỏ>`, `wrong.<thẻ>`, `shelf.<thẻ>`, `done`; `done` thắng mọi khoá khác. Lỗi: `unknown_item`, `unknown_group`, `invalid_placed`. Luật và các quyết định T1–T4 ghi ở SK-071 mục "Vector xếp vào giỏ"; PM chốt cả bốn ngày 27/11 (SK-071 Quyết định 5–15) nên cả 27 case là `confirmed`, không còn `decision`.
+
+**`key-point-pictures` (SK-069 mục 7).** Harness gọi `key_point_pictures(input.key_points, input.groups)`, không truyền `rules`. `key_points` là `lesson.key_points[].en` theo thứ tự; `groups` là ô Học theo thứ tự, mỗi ô `{label, sentence}` lấy `label.en` và `sentence.en`. Kết quả là mảng dài bằng `key_points`: chỉ số ô của từng ý chính, `null` khi hết ô. Expected của mọi case lấy từ chính mã Swift đang chạy (`KeyPointPictures.match` trong `apps/ios/Packages/SKKit/Sources/LessonPlayer/LessonRecap.swift`), chạy lại bằng `swiftc` trên bản trích nguyên văn — sửa cách ghép ở Swift thì file này phải sửa theo, không phải ngược lại. `derived.key_point_scores` là ma trận điểm bước 2 (số từ chung giữa ý chính và `label + " " + sentence`), `run-reference.mjs` tính lại; đây là số mà cờ `--key-points` của `content-cli` phải in ra. `derived.key_point_warnings` (ghi ở case 005, 010, 011 theo SK-069 Quyết định 8) là kết quả mong đợi của hai cảnh báo `key_point_picture`: `no_shared_words` (ý chính không có ô nào chung đủ hai từ) và `same_best_group` (hai ý cùng nhắm một ô, ô tốt nhất lấy theo thứ tự bước 3). Cả hai tính trên ma trận điểm, không suy từ kết quả ghép; `check-vectors.mjs` tính lại từ ma trận, `run-reference.mjs` tính lại từ chữ EN và in cảnh báo của cả 14 case.
 
 **Quy ước:**
 - Ngày là `YYYY-MM-DD` theo `local_date`. Thời điểm là ISO 8601 có `Z`, có thể có phần lẻ giây (`local-date-012`). Múi giờ là tên IANA.
@@ -176,7 +186,7 @@ Test đọc bằng `javaClass.classLoader.getResource("stars.json")`. Gradle the
 **Khi Duy chốt một quyết định** (tìm case theo mã: `grep -n '"SK-003/D5"' test-vectors/*.json`):
 - Duy đồng ý với đề xuất: đổi các case đó sang `confirmed` và xoá `decision`.
 - Duy chọn khác: sửa `expected` và `description`, giữ nguyên `id`, sửa `reference-engine.mjs` theo luật mới, rồi chạy lại hai lệnh.
-- Đổi mặc định (ví dụ chốt 4/6): sửa `default_rules` ở cả 7 file (`check-vectors` bắt file nào lệch). Các case đã ghim `pass_threshold` giữ nguyên nghĩa.
+- Đổi mặc định (ví dụ chốt 4/6): sửa `default_rules` ở cả 9 file (`check-vectors` bắt file nào lệch). Các case đã ghim `pass_threshold` giữ nguyên nghĩa.
 
 ## Công cụ (`tools/`)
 

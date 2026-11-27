@@ -89,14 +89,46 @@ export const BuildTray = BlockBase.extend({
   }
 });
 
+/** SK-071: a basket of sort_into_groups. image: required by content-cli validate, not by the schema. */
+export const SortGroup = z.strictObject({
+  key: Key,
+  label: Spoken,
+  color: ColorToken,
+  image: Image.optional(),
+});
+
+/** SK-071: a card; group = key of its basket (refs). feedback: required by content-cli validate. */
+export const SortItem = z.strictObject({
+  key: Key,
+  label: Spoken,
+  group: Key,
+  image: Image.optional(),
+  feedback: Spoken.optional(),
+});
+
+export const SortMessages = z.strictObject({
+  start: Spoken,
+  done: Spoken,
+});
+
+/** SK-071: Explorer Play, sort each card into its basket. No capacity, no role, no limit group. */
+export const SortIntoGroups = BlockBase.extend({
+  type: z.literal("sort_into_groups"),
+  prompt: Spoken,
+  groups: z.array(SortGroup).min(2).max(3),
+  items: z.array(SortItem).min(4).max(6),
+  messages: SortMessages,
+});
+
 export const LearnBlock = z.discriminatedUnion("type", [ExploreGroups, SentenceCard, WordList]);
-export const PlayBlock = z.discriminatedUnion("type", [BuildTray]);
-export const Block = z.discriminatedUnion("type", [ExploreGroups, SentenceCard, WordList, BuildTray]);
+export const PlayBlock = z.discriminatedUnion("type", [BuildTray, SortIntoGroups]);
+export const Block = z.discriminatedUnion("type", [ExploreGroups, SentenceCard, WordList, BuildTray, SortIntoGroups]);
 
 export type ExploreGroups = z.infer<typeof ExploreGroups>;
 export type SentenceCard = z.infer<typeof SentenceCard>;
 export type WordList = z.infer<typeof WordList>;
 export type BuildTray = z.infer<typeof BuildTray>;
+export type SortIntoGroups = z.infer<typeof SortIntoGroups>;
 export type LearnBlock = z.infer<typeof LearnBlock>;
 export type PlayBlock = z.infer<typeof PlayBlock>;
 export type Block = z.infer<typeof Block>;

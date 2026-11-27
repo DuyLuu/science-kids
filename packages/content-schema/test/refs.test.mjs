@@ -2,7 +2,7 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 import { validateDocuments } from "../scripts/lib/core.mjs";
-import { TOPIC_FILE, check, validLesson, validTopic } from "./helpers.mjs";
+import { TOPIC_FILE, check, sortBlock, validLesson, validTopic } from "./helpers.mjs";
 
 const refErrors = (report) => report.errors.map(({ file, pointer, stage }) => `${stage} ${file} ${pointer}`);
 const only = (report, ...expected) => assert.deepEqual(report.errors.map((e) => e.pointer), expected, JSON.stringify(report.errors, null, 2));
@@ -176,3 +176,19 @@ test("build_tray fill_no_limit (SK-072): no missing per required group, capacity
   assert.deepEqual(stray.errors.map(({ pointer, stage }) => ({ pointer, stage })), [{ pointer: `/play/messages/missing/${limit}`, stage: "refs" }]);
 });
 
+
+// SK-071 decision 14: card group names a basket of the block; every basket gets a card; keys unique lesson-wide.
+test("sort_into_groups: unknown basket, empty basket, duplicate key are refs errors", () => {
+  const lessonWith = (mutate) => {
+    const lesson = validLesson();
+    lesson.play = sortBlock();
+    mutate(lesson.play);
+    return lesson;
+  };
+  const refs = (lesson) => check([lesson]).errors.map(({ pointer, stage }) => ({ pointer, stage }));
+  assert.deepEqual(refs(lessonWith(() => {})), []);
+  assert.deepEqual(refs(lessonWith((b) => (b.items[0].group = "sort_crawl"))), [{ pointer: "/play/items/0/group", stage: "refs" }]);
+  assert.deepEqual(refs(lessonWith((b) => (b.items[3].group = "sort_fly"))), [{ pointer: "/play/groups/2", stage: "refs" }]);
+  assert.deepEqual(refs(lessonWith((b) => (b.items[1].key = "sort_dog"))), [{ pointer: "/play/items/1/key", stage: "refs" }]);
+  assert.deepEqual(refs(lessonWith((b) => (b.items[0].key = "sort_walk"))), [{ pointer: "/play/items/0/key", stage: "refs" }]);
+});

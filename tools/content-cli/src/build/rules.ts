@@ -39,6 +39,14 @@ export type Authoring = {
   multi_choice_correct_spread?: number;
   /** SK-047 (wave 1): every fill_blank_bank of the quiz puts a word of the lesson's vocab in a blank (warning). */
   vocab_item_uses_lesson_word?: boolean;
+  /** SK-071: block types of ## Chơi; absent = PLAY_TYPES_BY_AGE of src/validate/age-rules.ts. */
+  play_types?: string[];
+  /** SK-069: alt.en word limit (alt_words_en); absent = ALT_MAX_WORDS_EN (10). */
+  alt_max_words_en?: number;
+  /** SK-069: false turns key_point_picture off; absent = on. */
+  key_point_picture?: boolean;
+  /** SK-069 mục 9: times one picture may be shown in one run of Khởi động + Quiz; absent = IMAGE_MAX_PER_RUN_BY_AGE of src/images/usage.ts. */
+  image_max_per_run?: number;
 };
 
 export function authoringOf(rules: Rules, group: string): Authoring | undefined {

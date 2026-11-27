@@ -2,11 +2,12 @@
 // threshold, suggested crop, warning text (src/images/aspect.ts), and the check `images fetch`
 // runs on the lesson markdown (src/images/aspect-report.ts). build's warning is in build.test.ts.
 import assert from "node:assert/strict";
-import { cpSync, mkdirSync, mkdtempSync, rmSync, writeFileSync } from "node:fs";
+import { cpSync, mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import path from "node:path";
 import { after, before, describe, test } from "node:test";
 import { selectionShapeWarnings } from "../src/images/aspect-report.ts";
+import { runImagesCheck } from "../src/images/check.ts";
 import {
   aspectFactor,
   aspectWarnings,
@@ -257,6 +258,27 @@ describe("images fetch: kiểm tỉ lệ trên bài markdown (aspect-report.ts)"
     assert.deepEqual([...report.byTopic], [["an-uong-lanh-manh", 1]]);
     assert.match(report.lines[0]!, /^content\/discoverer\/an-uong-lanh-manh\/01-thuc-an-cho-ta-nhung-gi\.md bài 01-thuc-an-cho-ta-nhung-gi · hình q1\.q1_rice /);
     assert.match(report.lines[0]!, /ảnh 683×1024 dọc 2:3, khung 3:1 ngang/);
+    // SK-069: the same picture as a choice of q1 and of q5 (Discoverer, at most once a run); the line
+    // carries file:line of the picture's markdown entry (tester round 2), as validate prints.
+    assert.equal(report.usage.lines.length, 1, report.usage.lines.join("\n"));
+    const usage = /^content\/discoverer\/an-uong-lanh-manh\/01-thuc-an-cho-ta-nhung-gi\.md:(\d+) (\/quiz\/0\/options\/\d+\/image) \[image_reused\] cảnh báo: twice_in_run: /.exec(report.usage.lines[0]!);
+    assert.ok(usage, report.usage.lines[0]);
+    const markdown = readFileSync(path.join(root, "content", "discoverer", "an-uong-lanh-manh", "01-thuc-an-cho-ta-nhung-gi.md"), "utf8").split("\n");
+    const optionHeading = markdown.findIndex((line) => /^#### .*q1_rice/.test(line)) + 1;
+    const line = Number(usage[1]);
+    assert.ok(optionHeading > 0 && line >= optionHeading && line <= optionHeading + 8 && /image|alt|brief|q1_rice/.test(markdown[line - 1]!), `dòng ${line}: ${markdown[line - 1]}`);
+    // images check: the summary splits image_reused by reason (tester dev round 2).
+    assert.deepEqual([...report.usage.byReason], [["places_in_lesson", 0], ["option_and_card", 0], ["twice_in_run", 1]]);
+    cache.save(); // runImagesCheck opens the cache from disk.
+    const printed: string[] = [];
+    const log = console.log;
+    console.log = (...args: unknown[]) => void printed.push(args.join(" "));
+    try {
+      assert.equal(runImagesCheck({ inputs: [selection], cacheDir: path.join(root, "image-cache"), display: (file) => path.relative(root, file) }), 0);
+    } finally {
+      console.log = log;
+    }
+    assert.match(printed.join("\n"), /image_small 0 · image_reused 1 \(places_in_lesson 0, option_and_card 0, twice_in_run 1\) · cache /);
     // Tighter table: the reuse in q5 warns too and points at the entry that holds the picture.
     const strict = selectionShapeWarnings([selection], cache, (file) => path.relative(root, file), { ...TABLE, max_factor: 1.4, age_groups: {} });
     assert.equal(strict.lines.length, 2, strict.lines.join("\n"));
@@ -270,7 +292,8 @@ describe("images fetch: kiểm tỉ lệ trên bài markdown (aspect-report.ts)"
       mkdirSync(path.dirname(selection), { recursive: true });
       writeFileSync(selection, JSON.stringify({ images: { "q1.q1_rice": PICK } }));
       const report = selectionShapeWarnings([selection], new ImageCache(path.join(other, "cache")), (file) => file, TABLE);
-      assert.deepEqual(report, { lines: [], byTopic: new Map(), skipped: [] });
+      const byReason = new Map([["places_in_lesson", 0], ["option_and_card", 0], ["twice_in_run", 0]]);
+      assert.deepEqual(report, { lines: [], byTopic: new Map(), skipped: [], usage: { lines: [], byTopic: new Map(), byReason } });
     } finally {
       rmSync(other, { recursive: true, force: true });
     }

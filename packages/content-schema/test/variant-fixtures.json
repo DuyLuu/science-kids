@@ -14,5 +14,13 @@
     "context": [
       "fixtures/valid/discoverer/an-uong-lanh-manh/topic.json"
     ]
+  },
+  {
+    "file": "fixtures/variants/play-sort-into-groups.json",
+    "description": "Chơi là sort_into_groups (SK-071, Explorer): 3 giỏ có ảnh khác mọi thẻ, 6 thẻ có ảnh và feedback, không món bẫy; bài theo luật Explorer, ở chủ đề Explorer (bản chép của chủ đề mẫu)",
+    "pointer": "/play",
+    "context": [
+      "fixtures/variants/explorer/an-uong-lanh-manh/topic.json"
+    ]
   }
 ]

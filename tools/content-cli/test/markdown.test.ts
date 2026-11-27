@@ -588,6 +588,7 @@ describe("SK-070 fact của #### group explore_groups", () => {
     replace: [`examples.3.vi: ${examples3vi}\n`, `examples.3.vi: ${examples3vi}\nfact.en: ${en}\n${vi === undefined ? "" : `fact.vi: ${vi}\n`}`],
   });
   const explorer: Edit = { file: TOPIC, replace: ["age_group: discoverer\n", "age_group: explorer\n"] };
+  const scientist: Edit = { file: TOPIC, replace: ["age_group: discoverer\n", "age_group: scientist\n"] };
   const ok = factAfter("khoai lang", "Rice and bread give us energy to play.", "Cơm và bánh mì cho ta sức để chơi.");
   /** Line of `fact.en:` of the group whose examples.3.vi is `examples3vi`, in the materialized lesson. */
   const factLine = (root: string, examples3vi: string) => {
@@ -608,12 +609,125 @@ describe("SK-070 fact của #### group explore_groups", () => {
     for (const group of groups.slice(1)) assert.equal(group.fact, undefined);
   });
 
-  test("bài không phải Explorer có fact: chỉ cảnh báo fact_not_explorer ở dòng fact.en", () => {
-    const root = materialize("fact-discoverer", [ok]);
+  test("Scientist có fact: chỉ cảnh báo fact_age_group ở dòng fact.en (SK-076)", () => {
+    const root = materialize("fact-scientist", [scientist, ok]);
+    const report = check(root);
+    assert.deepEqual(factIssues(report).map(brief), [{ file: LESSON, line: factLine(root, "khoai lang"), pointer: "/learn/0/groups/0/fact", code: "fact_age_group" }]);
+    assert.equal(factIssues(report)[0]!.severity, "warning");
+  });
+
+  test("Discoverer: fact EN 10 từ không có dòng fact_* nào (SK-076)", () => {
+    const ten = factAfter("khoai lang", "Rice and bread give us lots of energy to play.", "Cơm và bánh mì cho ta nhiều sức để chơi.");
+    const root = materialize("fact-discoverer-10", [ten]);
     const report = check(root);
     assert.deepEqual(errorsOf(report).map(brief), []);
-    assert.deepEqual(factIssues(report).map(brief), [{ file: LESSON, line: factLine(root, "khoai lang"), pointer: "/learn/0/groups/0/fact", code: "fact_not_explorer" }]);
-    assert.equal(factIssues(report)[0]!.severity, "warning");
+    assert.deepEqual(factIssues(report).map(brief), []);
+    assert.equal(quiet(() => runMarkdownValidate(mdOptions(root, [TOPIC_REL]))).status, 0);
+  });
+
+  test("Discoverer: fact EN 11 từ là lỗi fact_words_en đúng dòng fact.en, nhóm discoverer tối đa 10 (SK-076)", () => {
+    const eleven = factAfter("khoai lang", "Rice and bread give us lots of energy to run, play.", "Cơm và bánh mì cho ta nhiều sức để chạy và chơi.");
+    const root = materialize("fact-discoverer-11", [eleven]);
+    const issues = factIssues(check(root));
+    assert.deepEqual(issues.map(brief), [{ file: LESSON, line: factLine(root, "khoai lang"), pointer: "/learn/0/groups/0/fact/en", code: "fact_words_en" }]);
+    assert.equal(issues[0]!.severity, "error");
+    assert.match(issues[0]!.message, /11 từ, nhóm discoverer tối đa 10/);
+  });
+
+  test("Discoverer: hai con số, số lớn bài chưa dạy, đơn vị tấn, độ bằng chữ số: cảnh báo fact_numbers ở dòng fact.en; một số ≤ 100, 'one by one', 'zero degrees' thì không (SK-076)", () => {
+    const cases: [string, string, RegExp | undefined][] = [
+      ["khoai lang", "A sweet potato has two ends and ten roots.", /2 con số \("two", "ten"\), nhóm discoverer tối đa 1/],
+      ["đậu phụ", "Tofu was first made over two thousand years ago.", /số "two thousand" \(> 100\) mà bài chưa dạy số này/],
+      ["quả bơ", "One avocado tree can carry a ton of fruit.", /đơn vị ton/],
+      ["sữa", "Milk freezes at 0 degrees.", /chỉ dùng hai mốc đó/],
+    ];
+    const fine: [string, string][] = [
+      ["khoai lang", "Some sweet potatoes weigh more than eighty grams."],
+      ["đậu phụ", "Farmers pick soybeans one by one in some places."],
+      ["sữa", "Milk freezes when it is zero degrees outside."],
+    ];
+    const root = materialize("fact-discoverer-numbers", cases.map(([at, en]) => factAfter(at, en, "Câu tiếng Việt.")));
+    const issues = factIssues(check(root)).filter((issue) => issue.code === "fact_numbers");
+    assert.deepEqual(issues.map(brief), cases.map(([at], g) => ({ file: LESSON, line: factLine(root, at), pointer: `/learn/0/groups/${g}/fact/en`, code: "fact_numbers" })));
+    cases.forEach(([, , pattern], i) => assert.match(issues[i]!.message, pattern!));
+    assert.ok(issues.every((issue) => issue.severity === "warning"));
+    const rootFine = materialize("fact-discoverer-numbers-ok", fine.map(([at, en]) => factAfter(at, en, "Câu tiếng Việt.")));
+    assert.deepEqual(factIssues(check(rootFine)).map(brief), []);
+  });
+
+  test("Explorer: số > 10 là cảnh báo fact_numbers, kể cả khi bài đã dạy số đó (câu chính có 'twelve'): không có ngoại lệ (SK-070 luật 12, SK-076 Quyết định 9)", () => {
+    const big = factAfter("khoai lang", "Rice plants can grow twelve leaves.", "Cây lúa có thể có mười hai lá.");
+    const root = materialize("fact-explorer-big", [explorer, big]);
+    const issues = factIssues(check(root)).filter((issue) => issue.code === "fact_numbers");
+    assert.deepEqual(issues.map(brief), [{ file: LESSON, line: factLine(root, "khoai lang"), pointer: "/learn/0/groups/0/fact/en", code: "fact_numbers" }]);
+    assert.match(issues[0]!.message, /"twelve" \(> 10\)/);
+    const taught: Edit = { file: LESSON, replace: ["sentence.en: Protein helps our body grow and repair.\n", "sentence.en: Protein helps twelve parts of us grow.\n"] };
+    const rootTaught = materialize("fact-explorer-big-taught", [explorer, big, taught]);
+    const taughtIssues = factIssues(check(rootTaught)).filter((issue) => issue.code === "fact_numbers");
+    assert.deepEqual(taughtIssues.map(brief), [{ file: LESSON, line: factLine(rootTaught, "khoai lang"), pointer: "/learn/0/groups/0/fact/en", code: "fact_numbers" }]);
+    assert.match(taughtIssues[0]!.message, /"twelve" \(> 10\) \(nhóm explorer không dùng số lớn hơn 10, kể cả số bài đã dạy\)/);
+  });
+
+  test("Discoverer: số 300 mà câu chính của bài đã có '300' thì không báo; chưa có thì báo (SK-076 Quyết định 4)", () => {
+    const big = factAfter("khoai lang", "Some rice fields are 300 years old.", "Có ruộng lúa đã 300 năm tuổi.");
+    assert.equal(factIssues(check(materialize("fact-discoverer-300", [big]))).filter((issue) => issue.code === "fact_numbers").length, 1);
+    const taught: Edit = { file: LESSON, replace: ["sentence.en: Protein helps our body grow and repair.\n", "sentence.en: Protein helps 300 parts of us grow.\n"] };
+    assert.deepEqual(factIssues(check(materialize("fact-discoverer-300-taught", [big, taught]))).filter((issue) => issue.code === "fact_numbers").map(brief), []);
+  });
+
+  test("Discoverer: km, kilometres, kilometer, miles ở fact.en và ki-lô-mét, dặm, km ở fact.vi là cảnh báo fact_numbers; km/h chỉ một dòng (SK-076 Quyết định 9)", () => {
+    const cases: [string, string, string, string, RegExp][] = [
+      ["khoai lang", "Sweet potato roots can spread for one km.", "Câu tiếng Việt.", "en", /đơn vị km,/],
+      ["đậu phụ", "Soybeans travel many kilometres by ship.", "Câu tiếng Việt.", "en", /đơn vị kilometre,/],
+      ["quả bơ", "Avocados can ride a kilometer on a truck.", "Câu tiếng Việt.", "en", /đơn vị kilometer,/],
+      ["sữa", "Milk trucks drive many miles each day.", "Câu tiếng Việt.", "en", /đơn vị mile,/],
+    ];
+    const vi: [string, string, string, string, RegExp][] = [
+      ["khoai lang", "Sweet potato roots spread far.", "Rễ khoai lang lan xa cả ki-lô-mét.", "vi", /fact VI dùng đơn vị ki-lô-mét/],
+      ["đậu phụ", "Soybeans travel far by ship.", "Đậu nành đi hàng nghìn dặm bằng tàu.", "vi", /fact VI dùng đơn vị dặm/],
+      ["quả bơ", "Avocados ride far on a truck.", "Quả bơ đi xe tải vài km.", "vi", /fact VI dùng đơn vị km/],
+      ["sữa", "Milk trucks drive fast.", "Xe sữa chạy 60 km/giờ.", "vi", /fact VI dùng đơn vị km/],
+    ];
+    for (const [name, list] of [["en", cases], ["vi", vi]] as const) {
+      const root = materialize(`fact-discoverer-units-${name}`, list.map(([at, en, text]) => factAfter(at, en, text)));
+      const issues = factIssues(check(root)).filter((issue) => issue.code === "fact_numbers");
+      // fact.vi is the line after fact.en.
+      assert.deepEqual(issues.map(brief), list.map(([at, , , lang], g) => ({ file: LESSON, line: factLine(root, at) + (lang === "vi" ? 1 : 0), pointer: `/learn/0/groups/${g}/fact/${lang}`, code: "fact_numbers" })));
+      list.forEach(([, , , , pattern], i) => assert.match(issues[i]!.message, pattern));
+    }
+    // Unit against its number (tester dev round 2): "300km" warns like "300 km" (big number and unit), VI too.
+    const glued = factAfter("khoai lang", "The river runs 300km to the sea.", "Sông dài 300km ra biển.");
+    const gluedRoot = materialize("fact-discoverer-glued", [glued]);
+    const gluedIssues = factIssues(check(gluedRoot)).filter((issue) => issue.code === "fact_numbers");
+    assert.deepEqual(gluedIssues.map((issue) => [issue.pointer, issue.message.match(/số "([^"]+)"|đơn vị ([^,]+),/)?.slice(1).find(Boolean)]), [
+      ["/learn/0/groups/0/fact/en", "300"],
+      ["/learn/0/groups/0/fact/en", "km"],
+      ["/learn/0/groups/0/fact/vi", "km"],
+    ]);
+    const gluedKmh = factAfter("khoai lang", "Storm winds can reach 100km/h.", "Gió bão có thể thổi 100km/giờ.");
+    const gluedKmhIssues = factIssues(check(materialize("fact-discoverer-glued-kmh", [gluedKmh]))).filter((issue) => issue.code === "fact_numbers");
+    assert.deepEqual(gluedKmhIssues.map((issue) => [issue.pointer, issue.message.match(/đơn vị ([^,]+),/)?.[1]]), [
+      ["/learn/0/groups/0/fact/en", "km/h"],
+      ["/learn/0/groups/0/fact/vi", "km"],
+    ]);
+    const kmh = factAfter("khoai lang", "Farm trucks drive at sixty km/h.", "Câu tiếng Việt.");
+    const kmhIssues = factIssues(check(materialize("fact-discoverer-kmh", [kmh]))).filter((issue) => issue.code === "fact_numbers");
+    assert.deepEqual(kmhIssues.map((issue) => issue.message.match(/đơn vị ([^,]+),/)?.[1]), ["km/h"]);
+  });
+
+  test("Discoverer: 'Water freezes at zero and boils at one hundred.' không báo (hai mốc 0 và 100 viết bằng chữ tính là một số); '0 and 100' bằng chữ số vẫn báo (SK-076 Quyết định 4)", () => {
+    const marks = factAfter("khoai lang", "Water freezes at zero and boils at one hundred.", "Nước đóng băng ở không độ và sôi ở một trăm độ.");
+    assert.deepEqual(factIssues(check(materialize("fact-discoverer-marks", [marks]))).map(brief), []);
+    const degrees = factAfter("khoai lang", "Water freezes at zero degrees and boils at one hundred degrees.", "Câu tiếng Việt.");
+    assert.deepEqual(factIssues(check(materialize("fact-discoverer-marks-degrees", [degrees]))).filter((issue) => issue.code === "fact_numbers").map(brief), []);
+    const digits = factAfter("khoai lang", "Water freezes at 0 and boils at 100.", "Câu tiếng Việt.");
+    const issues = factIssues(check(materialize("fact-discoverer-marks-digits", [digits]))).filter((issue) => issue.code === "fact_numbers");
+    assert.equal(issues.length, 1);
+    assert.match(issues[0]!.message, /2 con số/);
+    const three = factAfter("khoai lang", "Water freezes at zero and boils at one hundred in two pots.", "Câu tiếng Việt.");
+    const threeIssues = factIssues(check(materialize("fact-discoverer-marks-three", [three]))).filter((issue) => issue.code === "fact_numbers");
+    assert.equal(threeIssues.length, 1);
+    assert.match(threeIssues[0]!.message, /3 con số/);
   });
 
   test("Explorer: fact đủ 8 từ không có dòng fact_*; không cảnh báo fact_not_explorer", () => {
@@ -730,5 +844,196 @@ describe("SK-072 ### tray: success_when theo nhóm tuổi, full/missing tuỳ lu
       { pointer: "/play/messages/missing", code: "tray_message_unused", severity: "warning" },
     ]);
     assert.equal(issues[0]!.line, lineOf(root, "messages.full.en:"));
+  });
+});
+
+// SK-071: ### tray with type: sort_into_groups (Explorer Play): baskets (#### group) and cards
+// (#### item), no capacity, role or success_when. The fixture is Discoverer; most cases switch it
+// to Explorer. Rules: the real content/rules.json (Explorer play_types default: sort_into_groups).
+describe("SK-071 ### tray type sort_into_groups", () => {
+  const LESSON = LESSON_REL;
+  const TOPIC = `${TOPIC_REL}/_topic.md`;
+  const explorer: Edit = { file: TOPIC, replace: ["age_group: discoverer\n", "age_group: explorer\n"] };
+  const picture = (alt: string, brief = `[ảnh] ${alt}. Từ khoá tìm ảnh (EN): ${alt}`) => `image.brief: ${brief}\nimage.alt.en: ${alt}\nimage.alt.vi: ${alt} (vi)\n`;
+  const basket = (key: string, en: string, color: string, alt: string, brief?: string) => `#### group ${key}\nlabel.en: ${en}\nlabel.vi: ${en} (vi)\ncolor: ${color}\n${picture(alt, brief)}\n`;
+  const card = (key: string, en: string, group: string, alt: string, feedback = "Look at it again.") =>
+    `#### item ${key}\nlabel.en: ${en}\nlabel.vi: ${en} (vi)\ngroup: ${group}\n${picture(alt)}${feedback ? `feedback.en: ${feedback}\nfeedback.vi: Em nhìn lại nhé.\n` : ""}\n`;
+  const sortMd = (parts: { baskets?: string; cards?: string } = {}) =>
+    "### tray\nid: bd0706ad-2c42-4e59-a6ee-66c1feac9ff7\ntype: sort_into_groups\nversion: 1\n" +
+    "prompt.en: Put each food in its basket.\nprompt.vi: Xếp mỗi món vào đúng giỏ.\n" +
+    "messages.start.en: Tap a food, then its basket.\nmessages.start.vi: Em chạm một món, rồi chạm giỏ của nó.\n" +
+    "messages.done.en: Well done!\nmessages.done.vi: Giỏi quá!\n\n" +
+    (parts.baskets ?? basket("tray_carb", "Carbs", "vang_hoe", "A loaf of bread") + basket("tray_protein", "Protein", "do_son", "A boiled egg") + basket("tray_veg", "Vegetables", "cham", "A bunch of spinach")) +
+    (parts.cards ??
+      card("tray_rice", "Rice", "tray_carb", "A bowl of rice") +
+        card("tray_noodles", "Noodles", "tray_carb", "A bowl of noodles") +
+        card("tray_fish", "Fish", "tray_protein", "A cooked fish") +
+        card("tray_greens", "Greens", "tray_veg", "Green vegetables"));
+  /** Replaces the fixture's ### tray (build_tray) with `md`. */
+  const playIs = (md: string): Edit[] => [
+    { file: LESSON, cut: ["### tray\n", "\n## Quiz\n"] },
+    { file: LESSON, replace: ["\n## Quiz\n", `${md}\n## Quiz\n`] },
+  ];
+  const checkReal = (root: string) => {
+    const report = checkMarkdown({ inputs: [path.join(root, TOPIC_REL)], contentRoot: root, rulesFile: DEFAULT_RULES_FILE, minAppVersion: "0.1.0", display: relativeTo(root), idsCommand: (file) => `ids ${file}` });
+    assert.ok(report.ok, JSON.stringify(report));
+    return report;
+  };
+  const playIssues = (report: { issues: MdIssue[] }) => report.issues.filter((issue) => issue.pointer.startsWith("/play"));
+  const lineOf = (root: string, start: string) => readFileSync(path.join(root, LESSON), "utf8").split("\n").findIndex((line) => line.startsWith(start)) + 1;
+
+  test("import: JSON đúng schema (giỏ có ảnh, thẻ có ảnh và feedback, messages start/done), không dòng nào ở /play", () => {
+    const root = materialize("sort-ok", [explorer, ...playIs(sortMd())]);
+    const report = checkReal(root);
+    assert.deepEqual(playIssues(report).map(brief), []);
+    assert.deepEqual(errorsOf(report).filter((issue) => issue.code === "schema" || issue.code.startsWith("md_")).map(brief), []);
+    const play = (report.topics[0]!.lessons[0]!.data as any).play;
+    assert.deepEqual(Object.keys(play), ["id", "key", "type", "version", "prompt", "groups", "items", "messages"]);
+    assert.equal(play.type, "sort_into_groups");
+    assert.deepEqual(play.groups.map((group: any) => Object.keys(group)), Array(3).fill(["key", "label", "color", "image"]));
+    assert.deepEqual(Object.keys(play.items[0]), ["key", "label", "group", "image", "feedback"]);
+    assert.deepEqual(play.items[0].feedback, { en: "Look at it again.", vi: "Em nhìn lại nhé." });
+    assert.deepEqual(play.messages, { start: { en: "Tap a food, then its basket.", vi: "Em chạm một món, rồi chạm giỏ của nó." }, done: { en: "Well done!", vi: "Giỏi quá!" } });
+  });
+
+  test("Explorer còn build_tray: chỉ cảnh báo explorer_play_legacy ở dòng type, validate exit 0", () => {
+    const root = materialize("sort-legacy", [explorer, { file: LESSON, replace: ["success_when: all_required_and_no_limit\n", "success_when: fill_no_limit\n"] }, { file: LESSON, cut: ["messages.full.en:", "messages.balanced.en:"] }, { file: LESSON, cut: ["messages.missing.tray_protein.en:", "\n#### group tray_protein"] }]);
+    const report = checkReal(root);
+    const legacy = report.issues.filter((issue) => issue.code === "explorer_play_legacy");
+    assert.deepEqual(legacy.map(brief), [{ file: LESSON, line: lineOf(root, "type: build_tray"), pointer: "/play/type", code: "explorer_play_legacy" }]);
+    assert.equal(legacy[0]!.severity, "warning");
+    assert.deepEqual(errorsOf(report).filter((issue) => issue.pointer.startsWith("/play")).map(brief), []);
+  });
+
+  test("Discoverer dùng sort_into_groups: lỗi play_type_not_allowed ở dòng type", () => {
+    const root = materialize("sort-discoverer", playIs(sortMd()));
+    const issues = playIssues(checkReal(root));
+    assert.deepEqual(issues.map(brief), [{ file: LESSON, line: lineOf(root, "type: sort_into_groups"), pointer: "/play/type", code: "play_type_not_allowed" }]);
+    assert.equal(issues[0]!.severity, "error");
+    assert.match(issues[0]!.message, /được dùng: build_tray/);
+  });
+
+  test("thẻ thiếu feedback: lỗi sort_feedback_required; thẻ và giỏ thiếu ảnh: sort_image_required, mỗi chỗ một dòng", () => {
+    const noFeedback = card("tray_fish", "Fish", "tray_protein", "A cooked fish", "");
+    const cards = card("tray_rice", "Rice", "tray_carb", "A bowl of rice") + card("tray_noodles", "Noodles", "tray_carb", "A bowl of noodles") + noFeedback + "#### item tray_greens\nlabel.en: Greens\nlabel.vi: Rau\ngroup: tray_veg\nfeedback.en: Is it green?\nfeedback.vi: Có màu xanh không?\n\n";
+    const baskets = "#### group tray_carb\nlabel.en: Carbs\nlabel.vi: Bột đường\ncolor: vang_hoe\n\n" + basket("tray_protein", "Protein", "do_son", "A boiled egg") + basket("tray_veg", "Vegetables", "cham", "A bunch of spinach");
+    const root = materialize("sort-missing", [explorer, ...playIs(sortMd({ baskets, cards }))]);
+    const issues = playIssues(checkReal(root)).filter((issue) => issue.code.startsWith("sort_"));
+    assert.deepEqual(issues.map(({ pointer, code }) => ({ pointer, code })), [
+      { pointer: "/play/groups/0", code: "sort_image_required" },
+      { pointer: "/play/items/2", code: "sort_feedback_required" },
+      { pointer: "/play/items/3", code: "sort_image_required" },
+    ]);
+    assert.ok(issues.every((issue) => issue.severity === "error"));
+    assert.equal(issues[1]!.line, lineOf(root, "#### item tray_fish"));
+  });
+
+  test("ảnh giỏ trùng ảnh thẻ (Dùng lại hình của thẻ, cùng dùng lại một hình, cùng alt.en): lỗi sort_image_reused ở ảnh giỏ", () => {
+    const baskets =
+      basket("tray_carb", "Carbs", "vang_hoe", "Rice again", "Dùng lại hình `tray_rice`.") +
+      basket("tray_protein", "Protein", "do_son", "A fish", "Dùng lại hình `explore_protein`.") +
+      basket("tray_veg", "Vegetables", "cham", "Green vegetables");
+    const cards =
+      card("tray_rice", "Rice", "tray_carb", "A bowl of rice") +
+      card("tray_noodles", "Noodles", "tray_carb", "A bowl of noodles") +
+      "#### item tray_fish\nlabel.en: Fish\nlabel.vi: Cá\ngroup: tray_protein\nimage.brief: Dùng lại hình `explore_protein`.\nimage.alt.en: A cooked fish\nimage.alt.vi: Cá kho\nfeedback.en: Where does it swim?\nfeedback.vi: Nó bơi ở đâu?\n\n" +
+      card("tray_greens", "Greens", "tray_veg", "Green vegetables");
+    const root = materialize("sort-reused", [explorer, ...playIs(sortMd({ baskets, cards }))]);
+    const issues = playIssues(checkReal(root)).filter((issue) => issue.code === "sort_image_reused");
+    assert.deepEqual(issues.map(({ pointer }) => pointer), ["/play/groups/0/image", "/play/groups/1/image", "/play/groups/2/image"]);
+    assert.match(issues[0]!.message, /trùng ảnh thẻ tray_rice/);
+    assert.match(issues[1]!.message, /trùng ảnh thẻ tray_fish/);
+    assert.match(issues[2]!.message, /cùng alt\.en/);
+  });
+
+  test("group: trỏ giỏ không có: md_ref_unknown ở dòng group; 4 giỏ hoặc 7 thẻ: lỗi schema", () => {
+    const wrong = card("tray_rice", "Rice", "tray_bread", "A bowl of rice") + card("tray_noodles", "Noodles", "tray_carb", "A bowl of noodles") + card("tray_fish", "Fish", "tray_protein", "A cooked fish") + card("tray_greens", "Greens", "tray_veg", "Green vegetables");
+    const root = materialize("sort-unknown-group", [explorer, ...playIs(sortMd({ cards: wrong }))]);
+    assert.deepEqual(errorsOf(checkReal(root)).filter((issue) => issue.pointer.startsWith("/play")).map(brief), [{ file: LESSON, line: lineOf(root, "group: tray_bread"), pointer: "/play/items/0/group", code: "md_ref_unknown" }]);
+
+    const four = sortMd().replace("#### item tray_rice", `${basket("tray_fat", "Fats", "nau_dat", "A bottle of oil")}#### item tray_rice`);
+    const fourRoot = materialize("sort-four", [explorer, ...playIs(four.replace("#### item tray_greens", "#### item tray_oil\nlabel.en: Oil\nlabel.vi: Dầu\ngroup: tray_fat\nimage.brief: Dầu. Từ khoá tìm ảnh (EN): oil\nimage.alt.en: Oil\nimage.alt.vi: Dầu\nfeedback.en: Is it oily?\nfeedback.vi: Có béo không?\n\n#### item tray_greens"))]);
+    assert.ok(errorsOf(checkReal(fourRoot)).some((issue) => issue.code === "schema" && issue.pointer === "/play/groups"));
+    const seven = sortMd() + ["a", "b", "c"].map((x) => card(`tray_${x}`, x.toUpperCase(), "tray_veg", `Picture ${x}`)).join("");
+    const sevenRoot = materialize("sort-seven", [explorer, ...playIs(seven)]);
+    assert.ok(errorsOf(checkReal(sevenRoot)).some((issue) => issue.code === "schema" && issue.pointer === "/play/items"));
+  });
+});
+
+// SK-069 mục 3 và 7: alt_words_en, key_point_picture (reasons no_shared_words, same_best_group,
+// declared_mismatch) with the real rules (both on by default), and validate --key-points.
+describe("SK-069 alt_words_en, key_point_picture, --key-points", () => {
+  const LESSON = LESSON_REL;
+  const checkReal = (root: string) => {
+    const report = checkMarkdown({ inputs: [path.join(root, TOPIC_REL)], contentRoot: root, rulesFile: DEFAULT_RULES_FILE, minAppVersion: "0.1.0", display: relativeTo(root), idsCommand: (file) => `ids ${file}` });
+    assert.ok(report.ok, JSON.stringify(report));
+    return report;
+  };
+  const codeIs = (code: string) => (report: { issues: MdIssue[] }) => report.issues.filter((issue) => issue.code === code);
+  const keyPointIssues = codeIs("key_point_picture");
+  const lineOf = (root: string, start: string) => readFileSync(path.join(root, LESSON), "utf8").split("\n").findIndex((line) => line.startsWith(start)) + 1;
+  const keyPoints = (one: string, two: string): Edit => ({
+    file: LESSON,
+    replace: [
+      "1.en: Food has nutrients that our body needs.\n1.vi: Thức ăn có chất dinh dưỡng mà cơ thể cần.\n2.en: Different foods give us different nutrients.\n",
+      `1.en: ${one}\n1.vi: Thức ăn có chất dinh dưỡng mà cơ thể cần.\n2.en: ${two}\n`,
+    ],
+  });
+  const three = (text: string): Edit => ({ file: LESSON, replace: ["3.en: Each nutrient does a different job in our body.\n", `3.en: ${text}\n`] });
+  const good = [keyPoints("Carbohydrates give us energy to play.", "Protein helps our body grow."), three("Fats keep us warm.")];
+
+  test("bài mẫu: ba ý chính không chung đủ hai từ với ô nào: no_shared_words ở đúng dòng từng ý", () => {
+    const root = materialize("kp-sample");
+    const issues = keyPointIssues(checkReal(root));
+    assert.deepEqual(issues.map(brief), [1, 2, 3].map((n, i) => ({ file: LESSON, line: lineOf(root, `${n}.en:`), pointer: `/key_points/${i}/en`, code: "key_point_picture" })));
+    assert.ok(issues.every((issue) => issue.severity === "warning" && issue.message.startsWith("no_shared_words:")));
+  });
+
+  test("ý chính chung đủ từ: không cảnh báo; sửa ý một cho không còn chung từ nào thì báo no_shared_words ở ý một", () => {
+    assert.deepEqual(keyPointIssues(checkReal(materialize("kp-good", good))).map(brief), []);
+    const broken = [keyPoints("Plants need sunlight.", "Protein helps our body grow."), three("Fats keep us warm.")];
+    const root = materialize("kp-broken", broken);
+    const issues = keyPointIssues(checkReal(root));
+    assert.deepEqual(issues.map((issue) => [issue.pointer, issue.message.split(":")[0]]), [["/key_points/0/en", "no_shared_words"]]);
+    assert.match(issues[0]!.message, /app vẫn lấy ảnh ô 1 "Carbohydrates"/);
+  });
+
+  test("hai ý cùng nhắm một ô: same_best_group một dòng, ở ý đầu", () => {
+    const root = materialize("kp-same", [keyPoints("Carbohydrates give us energy to play.", "Fats keep us warm in winter."), three("Fats keep us warm.")]);
+    const issues = keyPointIssues(checkReal(root));
+    assert.deepEqual(issues.map((issue) => [issue.pointer, issue.message.split(":")[0]]), [["/key_points/1/en", "same_best_group"]]);
+    assert.match(issues[0]!.message, /ý chính 2 và 3 cùng nhắm ô 3 "Fats"/);
+  });
+
+  test("dòng > \"Ghép ý chính\" ghi khác app: declared_mismatch; ghi đúng thì không", () => {
+    const note = (text: string): Edit => ({ file: LESSON, replace: ["### explore\n", `> ${text}\n\n### explore\n`] });
+    const wrong = materialize("kp-declared-wrong", [...good, note("Ghép ý chính với ô (tính tay): ý một ghép ô Protein (hai từ), ý hai ghép ô Protein (ba từ), ý ba ghép ô Fats (ba từ).")]);
+    const issues = keyPointIssues(checkReal(wrong));
+    assert.deepEqual(issues.map((issue) => [issue.pointer, issue.message.split(":")[0]]), [["/key_points/0/en", "declared_mismatch"]]);
+    assert.match(issues[0]!.message, /ghi ý 1 ghép ô 2 "Protein", app ghép ô 1 "Carbohydrates"/);
+    const right = materialize("kp-declared-right", [...good, note("Ghép ý chính với ô: ý một ghép ô Carbohydrates (bốn từ), ý hai ghép ô Protein, ý ba ghép ô Fats.")]);
+    assert.deepEqual(keyPointIssues(checkReal(right)), []);
+  });
+
+  test("alt_words_en: alt.en 11 từ (từ gạch nối tính hai) thì cảnh báo ở dòng image.alt.en; 10 từ thì không", () => {
+    const eleven: Edit = { file: LESSON, replace: ["image.alt.en: A young plant in the sunlight\n", "image.alt.en: A young plant in a pot by the sun-lit window\n"] };
+    const root = materialize("alt-11", [eleven]);
+    const issues = codeIs("alt_words_en")(checkReal(root));
+    assert.deepEqual(issues.map(brief), [{ file: LESSON, line: lineOf(root, "image.alt.en: A young plant in a pot"), pointer: "/warmup/1/image/alt/en", code: "alt_words_en" }]);
+    assert.match(issues[0]!.message, /11 từ/);
+    const ten: Edit = { file: LESSON, replace: ["image.alt.en: A young plant in the sunlight\n", "image.alt.en: A young plant in a pot by a sunlit window\n"] };
+    assert.deepEqual(codeIs("alt_words_en")(checkReal(materialize("alt-10", [ten]))), []);
+  });
+
+  test("validate --key-points in bảng ghép của mỗi bài: ô, từ chung, điểm theo ô", () => {
+    const root = materialize("kp-table", good);
+    const { status, out } = quiet(() => runMarkdownValidate({ ...mdOptions(root, [TOPIC_REL]), rulesFile: DEFAULT_RULES_FILE, keyPoints: true }));
+    assert.equal(status, 0, out);
+    assert.match(out, /Ghép ý chính với ô Học \(KeyPointPictures\.match, validate --key-points\):/);
+    assert.match(out, /  ô: 1 "Carbohydrates" · 2 "Protein" · 3 "Fats" · 4 "Vitamins, minerals"/);
+    assert.match(out, /  ý 1 → ô 1 "Carbohydrates" · 3 từ chung \(carbohydrat, giv, energy\) · điểm theo ô \[3, 0, 2, 0\]/);
+    assert.match(out, /  ý 3 → ô 3 "Fats" · 3 từ chung \(fat, keep, warm\)/);
+    const plain = quiet(() => runMarkdownValidate({ ...mdOptions(root, [TOPIC_REL]), rulesFile: DEFAULT_RULES_FILE }));
+    assert.doesNotMatch(plain.out, /Ghép ý chính với ô Học/);
   });
 });

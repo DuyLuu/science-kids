@@ -27,12 +27,15 @@ function tempDir(): string {
 }
 
 describe("ui-voice source (SK-059)", () => {
-  test("content/ui-voice/strings.json is valid: the 4 hint keys of SK-059 table A, EN and VI", () => {
+  test("content/ui-voice/strings.json is valid: the 4 hint keys of SK-059 table A, then the 3 sort keys of SK-071, EN and VI", () => {
     const { strings, problems } = parseUiVoiceSource(readFileSync(SOURCE, "utf8"));
     assert.deepEqual(problems, []);
     assert.deepEqual(
       strings.map((s) => s.key),
-      ["lesson.play.hint.first.explorer", "lesson.play.hint.first.discoverer", "lesson.play.hint.again.explorer", "lesson.play.hint.again.discoverer"],
+      [
+        "lesson.play.hint.first.explorer", "lesson.play.hint.first.discoverer", "lesson.play.hint.again.explorer", "lesson.play.hint.again.discoverer",
+        "lesson.play.sort.pick_first", "lesson.play.hint.first.sort", "lesson.play.hint.again.sort",
+      ],
     );
     for (const s of strings) {
       assert.ok(s.en.length > 0 && s.vi.length > 0, s.key);
@@ -129,16 +132,17 @@ describe("ui-voice build command (SK-059)", () => {
 
   // Needs the clips of an earlier real run in content/.audio (gitignored); with them, no model loads.
   const manifestOfRealRun = path.join(REPO_ROOT, "content", ".build", "ui-voice", "manifest.json");
-  test("from the cache: 8 clips whose bytes match the manifest", { skip: !existsSync(manifestOfRealRun) && "chưa chạy ui-voice build thật trên máy này" }, () => {
+  test("from the cache: every clip (keys × en, vi) whose bytes match the manifest", { skip: !existsSync(manifestOfRealRun) && "chưa chạy ui-voice build thật trên máy này" }, () => {
     const out = path.join(tempDir(), "ui-voice");
     mkdirSync(out);
+    const keys = parseUiVoiceSource(readFileSync(SOURCE, "utf8")).strings.length;
     const result = cli(["ui-voice", "build", "--out", out, "--no-review", "--no-self-check"]);
     assert.equal(result.status, 0, result.stderr);
-    assert.match(result.stdout, /sinh mới 0 · dùng lại 4/);
+    assert.match(result.stdout, new RegExp(`sinh mới 0 · dùng lại ${keys}\\b`));
     const manifest = JSON.parse(readFileSync(path.join(out, "manifest.json"), "utf8"));
     assert.equal(manifest.source, "content/ui-voice/strings.json");
     const files = Object.values(manifest.clips).flatMap((byLang) => Object.values(byLang as Record<string, { file: string; sha256: string }>));
-    assert.equal(files.length, 8);
+    assert.equal(files.length, 2 * keys);
     for (const clip of files) assert.equal(sha256OfFile(path.join(out, clip.file)), clip.sha256);
     assert.equal(readFileSync(path.join(out, "manifest.json"), "utf8"), readFileSync(manifestOfRealRun, "utf8"));
   });

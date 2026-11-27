@@ -12,7 +12,7 @@ import sharp from "sharp";
 import { sha256Bytes } from "../src/audio.ts";
 import { loadRules } from "../src/build/rules.ts";
 import { ImageCache, type ComposedEntry, type OwnEntry, type SourceEntry } from "../src/images/cache.ts";
-import { runImagesFetch } from "../src/images/fetch.ts";
+import { runImagesFetch, wantsLargerCopy } from "../src/images/fetch.ts";
 import { CC0_URL, classifyCommons, classifyOpenverse, commonsTitle, creditAuthor, licenseRank, normalizeUrl, plainText, PDM_URL, strictestLicense, UNKNOWN_AUTHOR } from "../src/images/license.ts";
 import { DailyQuota, JsonCache, MAX_RETRY_WAIT_MS, politeHttp, retryAfterMs, retryWaitMs, Throttle, type Http, type HttpResponse } from "../src/images/net.ts";
 import { cropRect, processImage } from "../src/images/process.ts";
@@ -40,7 +40,7 @@ import {
   type ResolvedOwn,
 } from "../src/images/selection.ts";
 import { briefKeywords, composedPartSearches, composedReuses, crossReuse, imageKeyOf, imageRefs, isComposedBrief, isOwnBrief, isReuseBrief, parseReuse, reuseTarget } from "../src/images/slots.ts";
-import { COMMONS_SMALL_THUMB_WIDTH, commonsDownloadUrl, commonsFileInfoUrl, commonsSearchUrl, commonsSmallThumbWidthFor, openverseCategory, openverseDetailUrl, openverseSearchUrl, parseCommonsSearch, parseOpenverseSearch, type Candidate } from "../src/images/sources.ts";
+import { COMMONS_SMALL_THUMB_WIDTH, commonsDownloadUrl, commonsFileInfoUrl, commonsWidthForCrop, commonsSearchUrl, commonsSmallThumbWidthFor, openverseCategory, openverseDetailUrl, openverseSearchUrl, parseCommonsSearch, parseOpenverseSearch, type Candidate } from "../src/images/sources.ts";
 import { DEFAULT_RULES_FILE } from "../src/paths.ts";
 import { checkAgeRules, type AgeDoc, type Issue } from "../src/validate/age-rules.ts";
 import { CLI_ROOT, LESSON_FILE, readJson, TOPIC_FILE } from "./helpers.ts";
@@ -1500,7 +1500,8 @@ describe("images fetch (API giả, ảnh sinh bằng sharp)", () => {
     const thumbJpeg = await sourceJpeg(1280, 960); // what Commons serves at 1280px- for the 4000 × 3000 original
     const LAKE_THUMB = "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Calm_lake_with_trees.jpg/1280px-Calm_lake_with_trees.jpg";
     const bigLake = commonsPage("File:Calm lake with trees.jpg", LAKE_PICK.file_url, 5000, 3750, { Artist: "Example Author B", LicenseShortName: "CC BY 4.0", License: "cc-by-4.0", LicenseUrl: "https://creativecommons.org/licenses/by/4.0/" }, LAKE_THUMB);
-    const crop = { left: 0.5, top: 0, width: 0.5, height: 1 };
+    // SK-069: a crop that keeps a long edge ≥ 1000 px on the 1280 copy (1024 × 960): no larger copy asked.
+    const crop = { left: 0.2, top: 0, width: 0.8, height: 1 };
     const file = writeSelection("thumb", { "tray.tray_half": { ...COMMONS_PICK, crop }, "tray.tray_sea": COMMONS_PICK, "tray.tray_lake": LAKE_PICK });
     const base = handlerFor({ lake: bigLake });
     const { http, calls } = fakeHttp((url) => (url === SEA_THUMB ? imageResponse(url, thumbJpeg) : url === LAKE_THUMB ? imageResponse(url, lakePng, "image/png") : base(url)));
@@ -1518,16 +1519,85 @@ describe("images fetch (API giả, ảnh sinh bằng sharp)", () => {
     const half = cache.usable(imageCacheKey({ ...COMMONS_PICK, crop })) as SourceEntry;
     const whole = cache.usable(imageCacheKey(COMMONS_PICK)) as SourceEntry;
     const lake = cache.usable(imageCacheKey(LAKE_PICK)) as SourceEntry;
-    // Crop is a fraction: the right half of the 1280 × 960 copy, same part of the picture as on the original.
-    assert.deepEqual([half.width, half.height, half.changes, half.downloaded_url], [640, 960, ["cropped"], SEA_THUMB]);
+    // Crop is a fraction: the right 80 % of the 1280 × 960 copy, same part of the picture as on the original.
+    assert.deepEqual([half.width, half.height, half.changes, half.downloaded_url], [1024, 960, ["cropped"], SEA_THUMB]);
     assert.deepEqual(half.original, { width: 1280, height: 960, format: "jpeg", bytes: thumbJpeg.length });
-    const [r, , b] = [...(await sharp(cache.filePath(half)).extract({ left: 5, top: 5, width: 1, height: 1 }).raw().toBuffer())];
-    assert.ok(b! > 200 && r! < 50, "nửa phải màu xanh");
+    const [r, , b] = [...(await sharp(cache.filePath(half)).extract({ left: 1018, top: 5, width: 1, height: 1 }).raw().toBuffer())];
+    assert.ok(b! > 200 && r! < 50, "mép phải màu xanh");
     assert.deepEqual([whole.width, whole.height, whole.changes], [1024, 768, ["resized"]]);
     assert.equal(lake.downloaded_url, LAKE_THUMB);
     assert.deepEqual(lake.verified.via, ["Openverse API (detail)", "Wikimedia Commons API (extmetadata)"]);
     // Three downloads from upload.wikimedia.org: the 2nd and 3rd wait for the 3 s gap (minus the few ms of processing).
     assert.equal(sleeps.filter((ms) => ms > 2000 && ms <= 3000).length, 2, sleeps.join(", "));
+  });
+
+  test("SK-069 mục 5: crop để lại cạnh dài < 1000 px trên bản 1280 thì hỏi bản 1920 (hoặc 3840) và cắt trên đó; ảnh đã có trong cache từ bản 1280 chỉ tải lại khi có --larger; bản 1920 thì không tải lại nữa", async () => {
+    const SEA_1920 = SEA_THUMB.replace("/1280px-", "/1920px-");
+    const SEA_3840 = SEA_THUMB.replace("/1280px-", "/3840px-");
+    const at1920 = commonsFileInfoUrl("File:Blue sea horizon.jpg", 1920);
+    const at3840 = commonsFileInfoUrl("File:Blue sea horizon.jpg", 3840);
+    const meta = { ObjectName: "Blue sea horizon", Artist: "Example Author A", LicenseShortName: "CC0", License: "cc0" };
+    const big = (thumb: string) => commonsPage("File:Blue sea horizon.jpg", COMMONS_PICK.file_url, 4000, 3000, meta, thumb);
+    const [jpeg1280, jpeg1920, jpeg3840] = await Promise.all([sourceJpeg(1280, 960), sourceJpeg(1920, 1440), sourceJpeg(3840, 2880)]);
+    const base = handlerFor();
+    const handler = (url: string) =>
+      url === at1920 ? jsonResponse(url, big(SEA_1920)) : url === at3840 ? jsonResponse(url, big(SEA_3840)) : url === SEA_1920 ? imageResponse(url, jpeg1920) : url === SEA_3840 ? imageResponse(url, jpeg3840) : url === SEA_THUMB ? imageResponse(url, jpeg1280) : base(url);
+    const half = { left: 0.5, top: 0, width: 0.5, height: 1 }; // 640 × 960 on the 1280 copy; needs 1334 px wide -> 1920
+    const sliver = { left: 0.6, top: 0.6, width: 0.2, height: 0.2 }; // 256 × 192 on the 1280 copy; needs 5000 px -> above 3840 -> the original (4000)
+    const quarter = { left: 0, top: 0, width: 0.3, height: 0.3 }; // 384 × 288; needs 3334 -> 3840
+    const file = writeSelection("larger", { "tray.tray_half": { ...COMMONS_PICK, crop: half }, "tray.tray_quarter": { ...COMMONS_PICK, crop: quarter } });
+    const { http, calls } = fakeHttp(handler);
+    const { result, out } = await fetchRun("larger", [file], http);
+    assert.equal(result, 0, out);
+    assert.ok(calls.includes(at1920) && calls.includes(SEA_1920) && calls.includes(at3840) && calls.includes(SEA_3840), calls.join("\n"));
+    assert.ok(!calls.includes(SEA_THUMB) && !calls.includes(COMMONS_PICK.file_url), "không tải bản 1280 hay file gốc");
+    const cache = new ImageCache(path.join(root, "larger", "cache"));
+    const halfEntry = cache.usable(imageCacheKey({ ...COMMONS_PICK, crop: half })) as SourceEntry;
+    assert.deepEqual([halfEntry.width, halfEntry.height, halfEntry.downloaded_url], [683, 1024, SEA_1920]);
+    const quarterEntry = cache.usable(imageCacheKey({ ...COMMONS_PICK, crop: quarter })) as SourceEntry;
+    assert.deepEqual([quarterEntry.width, quarterEntry.height, quarterEntry.downloaded_url], [1024, 768, SEA_3840]);
+
+    // Width rule alone (no network): above 3840 needed -> the original's width; no crop, or enough already -> nothing.
+    const sea = { url: COMMONS_PICK.file_url, thumb_url: SEA_THUMB, width: 4000, height: 3000, mime: "image/jpeg" };
+    assert.equal(commonsWidthForCrop(sea, sliver), 4000);
+    assert.equal(commonsWidthForCrop(sea, half), 1920);
+    assert.equal(commonsWidthForCrop(sea, undefined), undefined);
+    assert.equal(commonsWidthForCrop(sea, { left: 0, top: 0, width: 0.8, height: 1 }), undefined);
+    // SK-066 downloads a 961–1280 px original as the 960 copy: a small crop asks for the original instead.
+    assert.equal(commonsWidthForCrop({ ...sea, width: 1280, height: 960, thumb_url: COMMONS_PICK.file_url }, half), 1280);
+    assert.equal(commonsWidthForCrop({ ...sea, width: 960, height: 720, thumb_url: COMMONS_PICK.file_url }, half), undefined, "bản gốc 960 đã là bản lớn nhất");
+
+    // A cache entry made from the 1280 copy before this rule: downloaded again (once).
+    const oldDir = path.join(root, "larger-old");
+    const oldFile = writeSelection("larger-old", { "tray.tray_half": { ...COMMONS_PICK, crop: half } });
+    // The entry the code before SK-069 wrote: the half crop of the 1280 copy (640 × 960).
+    const oldCache = new ImageCache(path.join(oldDir, "cache"));
+    const processed = await processImage(jpeg1280, half);
+    oldCache.put(imageCacheKey({ ...COMMONS_PICK, crop: half }), { file: `${sha256Bytes(processed.jpeg)}.jpg`, sha256: sha256Bytes(processed.jpeg), bytes: processed.jpeg.length, width: processed.width, height: processed.height, credit: creditOf(COMMONS_PICK), changes: processed.changes, file_url: COMMONS_PICK.file_url, crop: half, downloaded_url: SEA_THUMB, original: { ...processed.original, bytes: jpeg1280.length }, verified: { via: ["test"], license: "CC0 1.0", author_at_source: "Example Author A", at: "2026-11-09T00:00:00.000Z", notes: [] }, fetched_at: "2026-11-09T00:00:00.000Z" }, processed.jpeg);
+    oldCache.save();
+    assert.equal(wantsLargerCopy({ width: 640, height: 960, downloaded_url: SEA_THUMB }, half), true);
+    assert.equal(wantsLargerCopy({ width: 683, height: 1024, downloaded_url: SEA_1920 }, half), false, "đã ≥ 1000");
+    assert.equal(wantsLargerCopy({ width: 640, height: 960, downloaded_url: COMMONS_PICK.file_url }, half), false, "bản gốc: không có bản lớn hơn");
+    assert.equal(wantsLargerCopy({ width: 640, height: 960, downloaded_url: SEA_3840 }, half), false);
+    assert.equal(wantsLargerCopy({ width: 640, height: 960, downloaded_url: SEA_THUMB }, undefined), false);
+    // What the real cache holds: upload.wikimedia.org redirects to thumb.wikimedia.org with ?utm_… .
+    assert.equal(wantsLargerCopy({ width: 640, height: 960, downloaded_url: "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Cat_petted.jpg/1280px-Cat_petted.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" }, half), true);
+    // Without --larger: kept as is, one line says how many could get a larger copy.
+    const plain = fakeHttp(handler);
+    const keptPlain = await fetchRun("larger-old", [oldFile], plain.http);
+    assert.deepEqual(plain.calls, []);
+    assert.match(keptPlain.out, /1 ảnh trong cache có crop làm cạnh dài dưới 1000 px .* chạy lại với --larger/);
+    const again = fakeHttp(handler);
+    const rerun = await fetchRun("larger-old", [oldFile], again.http, { larger: true });
+    assert.equal(rerun.result, 0, rerun.out);
+    assert.match(rerun.out, /tray\.tray_half: ảnh trong cache 640×960 \(crop, bản Commons 1280 px\); tải lại bản lớn hơn \(SK-069\)/);
+    assert.ok(again.calls.includes(SEA_1920));
+    const upgraded = new ImageCache(path.join(oldDir, "cache")).usable(imageCacheKey({ ...COMMONS_PICK, crop: half })) as SourceEntry;
+    assert.deepEqual([upgraded.width, upgraded.height, upgraded.downloaded_url], [683, 1024, SEA_1920]);
+    const third = fakeHttp(handler);
+    const kept = await fetchRun("larger-old", [oldFile], third.http, { larger: true });
+    assert.match(kept.out, /đã có .* 683×1024/);
+    assert.deepEqual(third.calls, [], "lần sau không gọi mạng");
   });
 
   test("SK-066: ảnh gốc rộng 961–1280 px tải bản 960 px (hai lượt imageinfo), cả đường Commons lẫn Openverse; 960, 1281, TIFF, thiếu thumburl giữ như cũ", async () => {

@@ -27,7 +27,7 @@ async function ttsDefaults() {
 const DEFAULT_MIN_APP_VERSION = "0.1.0";
 
 const MD_USAGE = `Cách dùng (markdown, SK-027):
-  node src/cli.ts validate <thư mục hoặc file .md>... [--content-root <thư mục>] [--rules <file>] [--min-app-version <x.y.z>]
+  node src/cli.ts validate <thư mục hoặc file .md>... [--content-root <thư mục>] [--rules <file>] [--min-app-version <x.y.z>] [--key-points]
   node src/cli.ts import <thư mục hoặc file .md>... [--out <thư mục>] [--content-root <thư mục>] [--rules <file>] [--min-app-version <x.y.z>]
   node src/cli.ts ids <thư mục hoặc file .md>... [--content-root <thư mục>]
   Từ gốc repo: npm --prefix tools/content-cli run validate -- content/discoverer/an-uong-lanh-manh
@@ -39,6 +39,7 @@ validate: đọc bài markdown (thư mục: mọi thư mục chủ đề có _to
      Không ghi gì. Không trộn .md với .json trong một lần gọi (exit 2); file .json thì kiểm như cũ.
 import: như validate; không có lỗi thì ghi JSON schema v1 vào --out (mặc định content/.build/json),
      <age_group>/<topic_slug>/topic.json và <nn>-<slug>.json; thư mục của mỗi chủ đề bị thay cả. Có lỗi thì không ghi gì.
+  --key-points          (SK-069) in thêm bảng ghép ý chính → ô Học của mỗi bài, như app ghép ảnh thẻ Tổng kết
 ids: điền UUID vào các dòng "id:" còn trống (frontmatter và ngay dưới ###); không đụng id đã có.
   --content-root <dir>  gốc nội dung để kiểm id trùng và tìm prerequisites, recall_from.lesson; mặc định content/
                         (bản chép ngoài content/: thư mục trên <age_group>/ của chủ đề)`;
@@ -46,7 +47,8 @@ ids: điền UUID vào các dòng "id:" còn trống (frontmatter và ngay dư�
 const IMAGES_USAGE = `Cách dùng (ảnh, SK-033):
   node src/cli.ts images search <file bài .md hoặc thư mục chủ đề>... [--key <khoá hình>]... [--per-image <n>] [--refresh]
                                 [--sources commons,openverse] [--out <thư mục>] [--images <thư mục>] [--content-root <thư mục>]
-  node src/cli.ts images fetch <file chọn ảnh .json hoặc thư mục>... [--force] [--cache <thư mục>]
+  node src/cli.ts images fetch <file chọn ảnh .json hoặc thư mục>... [--force] [--larger] [--cache <thư mục>]
+  node src/cli.ts images check <file chọn ảnh .json hoặc thư mục>... [--cache <thư mục>]
   Từ gốc repo: npm --prefix tools/content-cli run images -- search content/discoverer/be-mat-trai-dat/01-dat-va-nuoc-tren-trai-dat.md
 
 search: với mỗi Image của bài, tìm ảnh trên Wikimedia Commons và Openverse theo "Từ khoá tìm ảnh (EN): …" trong brief
@@ -67,8 +69,14 @@ fetch: tải mọi ảnh trong file chọn ảnh (content/images/<age_group>/<to
      các ảnh thành phần để designer ghép (không lỗi); có file thì xử lý như ảnh tải về, credit ghi từng phần.
      Hình tự vẽ ("own", content/images/own/…): không gọi mạng; file phải có (thiếu là lỗi), xử lý như ảnh tải về,
      credit "Science Kids".
-     Cuối lượt: cảnh báo ảnh lệch tỉ lệ khung của chỗ dùng (image-slots.json, SK-043), đọc bài markdown bên cạnh.
+     Cuối lượt: cảnh báo ảnh lệch tỉ lệ khung của chỗ dùng (image-slots.json, SK-043), đọc bài markdown bên cạnh;
+     ảnh cạnh dài dưới 600 px (image_small) và ảnh dùng lại (image_reused: quá 3 chỗ một bài, hoặc hiện hai lần
+     trong một lượt Khởi động + Quiz), SK-069. Crop làm cạnh dài dưới 1000 px mà ảnh Commons gốc lớn hơn bản đang
+     tải thì tải bản Commons lớn hơn (1920, 3840 px hoặc bản gốc) rồi mới cắt (SK-069 mục 5).
+check: như phần cảnh báo cuối lượt của fetch, trên ảnh đã có trong cache; không gọi mạng, không ghi gì (SK-069).
   --force              tải và kiểm lại cả ảnh đã có trong cache
+  --larger             (SK-069) tải lại bản Commons lớn hơn cho ảnh đã có trong cache mà crop làm cạnh dài dưới 1000 px
+                       (ảnh tải mới thì luôn theo luật này); chạy từng chủ đề để tránh HTTP 429
   --cache <thư mục>    cache ảnh, mặc định content/.images`;
 
 const UI_VOICE_USAGE = `Cách dùng (chữ giao diện có giọng, SK-059):
@@ -322,8 +330,8 @@ async function main(): Promise<number> {
       console.log(IMAGES_USAGE);
       return sub ? 0 : 2;
     }
-    if (sub !== "search" && sub !== "fetch") {
-      console.error(`images ${sub}: lệnh lạ (search hoặc fetch).\n\n${IMAGES_USAGE}`);
+    if (sub !== "search" && sub !== "fetch" && sub !== "check") {
+      console.error(`images ${sub}: lệnh lạ (search, fetch hoặc check).\n\n${IMAGES_USAGE}`);
       return 2;
     }
     let parsed;
@@ -347,6 +355,7 @@ async function main(): Promise<number> {
               }
             : {
                 force: { type: "boolean", default: false },
+                larger: { type: "boolean", default: false },
                 cache: { type: "string" },
                 help: { type: "boolean", short: "h", default: false },
               },
@@ -366,6 +375,11 @@ async function main(): Promise<number> {
     }
     const { nodeHttp, DEFAULT_SEARCH_DIR, searchCacheDir } = await import("./images/net.ts");
     const quotaFile = path.join(searchCacheDir(DEFAULT_SEARCH_DIR), "openverse-usage.json");
+    if (sub === "check") {
+      const { runImagesCheck } = await import("./images/check.ts");
+      const { DEFAULT_IMAGE_CACHE_DIR } = await import("./images/cache.ts");
+      return runImagesCheck({ inputs: positionals.map(fromUser), cacheDir: typeof values.cache === "string" ? fromUser(values.cache) : DEFAULT_IMAGE_CACHE_DIR, display: shown });
+    }
     if (sub === "fetch") {
       const { runImagesFetch } = await import("./images/fetch.ts");
       const { DEFAULT_IMAGE_CACHE_DIR } = await import("./images/cache.ts");
@@ -373,6 +387,7 @@ async function main(): Promise<number> {
         inputs: positionals.map(fromUser),
         cacheDir: typeof values.cache === "string" ? fromUser(values.cache) : DEFAULT_IMAGE_CACHE_DIR,
         force: values.force === true,
+        larger: values.larger === true,
         http: nodeHttp,
         quotaFile,
         display: shown,
@@ -427,6 +442,7 @@ async function main(): Promise<number> {
           "min-app-version": { type: "string", default: DEFAULT_MIN_APP_VERSION },
           "content-root": { type: "string" },
           ...(command === "import" ? { out: { type: "string" as const } } : {}),
+          ...(command === "validate" ? { "key-points": { type: "boolean" as const, default: false } } : {}),
           help: { type: "boolean", short: "h", default: false },
         },
       });
@@ -490,7 +506,7 @@ async function main(): Promise<number> {
       cwd: userCwd,
       display: shown,
     };
-    if (command === "validate") return markdownCommand.runMarkdownValidate(options);
+    if (command === "validate") return markdownCommand.runMarkdownValidate({ ...options, keyPoints: (values as { "key-points"?: boolean })["key-points"] === true });
     if (command === "ids") return markdownCommand.runIds(options);
     const out = (values as { out?: string }).out;
     return markdownCommand.runImport({ ...options, out: out ? fromUser(out) : markdownCommand.DEFAULT_JSON_DIR });

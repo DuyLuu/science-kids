@@ -2,7 +2,7 @@
 // happens to use: one minimal valid case each, plus the typical shape mistakes.
 import assert from "node:assert/strict";
 import test from "node:test";
-import { check, validLesson, validTopic } from "./helpers.mjs";
+import { check, sortBlock, validLesson, validTopic } from "./helpers.mjs";
 
 const s = (en, vi = en) => ({ en, vi });
 const uuid = (n) => `00000000-0000-4000-8000-${String(n).padStart(12, "0")}`;
@@ -142,4 +142,51 @@ test("topic fields: level, difficulty, strand, flags", () => {
   const minimal = validTopic();
   for (const key of ["question", "sensitive", "archived", "ai_draft"]) delete minimal[key];
   assert.equal(check([{ file: "t.json", data: minimal }], { alone: true }).ok, true, "optional topic fields may be left out");
+});
+
+// SK-071: sort_into_groups in lesson.play (Explorer). 2–3 baskets, 4–6 cards, no capacity, no role.
+const withSort = (mutate = () => {}) => {
+  const lesson = validLesson();
+  lesson.play = sortBlock();
+  mutate(lesson.play);
+  return lesson;
+};
+
+test("sort_into_groups (SK-071): minimal block is valid in play, also without image and feedback (validate asks for them per age group)", () => {
+  assert.deepEqual(check([withSort()]).errors, []);
+  const bare = withSort((b) => {
+    for (const group of b.groups) delete group.image;
+    for (const item of b.items) (delete item.image, delete item.feedback);
+  });
+  assert.deepEqual(check([bare]).errors, []);
+  const six = withSort((b) => b.items.push({ key: "sort_horse", label: s("Horse"), group: "sort_walk" }, { key: "sort_duck", label: s("Duck"), group: "sort_swim" }));
+  assert.deepEqual(check([six]).errors, []);
+  const two = withSort((b) => {
+    b.groups.splice(2, 1);
+    b.items[3].group = "sort_fly";
+  });
+  assert.deepEqual(check([two]).errors, []);
+});
+
+test("sort_into_groups (SK-071): 1 or 4 baskets, 3 or 7 cards, tray-only fields, missing done are rejected by both engines", () => {
+  const cases = [
+    [(b) => b.groups.splice(1), "/play/groups"],
+    [(b) => b.groups.push({ key: "sort_crawl", label: s("Crawls"), color: "nau_dat" }), "/play/groups"],
+    [(b) => b.items.splice(3), "/play/items"],
+    [(b) => b.items.push(...[1, 2, 3].map((n) => ({ key: `sort_x${n}`, label: s("x"), group: "sort_walk" }))), "/play/items"],
+    [(b) => (b.capacity = 3), "/play/capacity"],
+    [(b) => (b.success_when = "fill_no_limit"), "/play/success_when"],
+    [(b) => (b.groups[0].role = "required"), "/play/groups/0/role"],
+    [(b) => (b.groups[0].color = "#8A5E3B"), "/play/groups/0/color"],
+    [(b) => delete b.groups[1].label, "/play/groups/1/label"],
+    [(b) => delete b.items[0].group, "/play/items/0/group"],
+    [(b) => (b.items[0].feedback = { en: "Look again." }), "/play/items/0/feedback/vi"],
+    [(b) => delete b.messages.done, "/play/messages/done"],
+    [(b) => (b.messages.full = s("Full")), "/play/messages/full"],
+  ];
+  for (const [mutate, pointer] of cases) expectRejected(withSort(mutate), pointer);
+  // sort_into_groups is a Play block only.
+  const inLearn = validLesson();
+  inLearn.learn.push(sortBlock());
+  expectRejected(inLearn, "/learn/2/type");
 });

@@ -10,7 +10,7 @@ import { after, before, describe, test } from "node:test";
 import { validateDocuments } from "@science-kids/content-schema/validate";
 import { loadRules } from "../src/build/rules.ts";
 import { DEFAULT_RULES_FILE } from "../src/paths.ts";
-import { checkAgeRules, correctSpreadLimit, countWords, formatIssue, ISSUE_LEVELS, sameWord, sentencesOf, type AgeDoc, type Issue } from "../src/validate/age-rules.ts";
+import { checkAgeRules, correctSpreadLimit, countWords, FACT_NUMBER_RULES, factNumbers, factUnits, factUnitsVi, formatIssue, ISSUE_LEVELS, sameWord, sentencesOf, type AgeDoc, type Issue } from "../src/validate/age-rules.ts";
 import { firstAppVersion, FORMAT_FIRST_APP_VERSION, FORMAT_FIRST_APP_VERSION_BY_GROUP, QUIZ_FORMATS } from "../src/validate/format-renderers.ts";
 import { CLI_ROOT, LESSON_FILE, rulesFileWithoutLaterWarnings, TOPIC_FILE, withOrderSequence, withoutLaterWarnings } from "./helpers.ts";
 
@@ -38,7 +38,7 @@ const run = (...args: string[]) => {
 const LESSON1 = [path.relative(CLI_ROOT, TOPIC_FILE), path.relative(CLI_ROOT, LESSON_FILE)];
 
 describe("bảng mã và bảng format → bản app", () => {
-  test("11 mã của SK-026, 2 mã cảnh báo hình của SK-033, 2 mã của SK-047, 4 mã fact của SK-070 và 4 mã khay của SK-072, đúng mức", () => {
+  test("11 mã của SK-026, 2 mã cảnh báo hình của SK-033, 2 mã của SK-047, 5 mã fact của SK-070/SK-076, 4 mã khay của SK-072 5 mã Chơi của SK-071 và 2 mã của SK-069, đúng mức", () => {
     assert.deepEqual(ISSUE_LEVELS, {
       age_rules_missing: "error",
       age_format_not_allowed: "error",
@@ -60,12 +60,23 @@ describe("bảng mã và bảng format → bản app", () => {
       fact_words_en: "error",
       fact_same_as_sentence: "error",
       fact_same_as_reward: "warning",
-      fact_not_explorer: "warning",
+      // SK-076: fact_not_explorer renamed (Discoverer shows fact), numbers and units of a fact.
+      fact_age_group: "warning",
+      fact_numbers: "warning",
       // SK-072: build_tray success_when per age group, unreachable tray.
       explorer_tray_rule: "error",
       tray_rule_age: "error",
       tray_message_unused: "warning",
       tray_unreachable: "error",
+      // SK-071: type of ## Chơi per age group, sort_into_groups pictures and feedback.
+      play_type_not_allowed: "error",
+      explorer_play_legacy: "warning",
+      sort_image_required: "error",
+      sort_feedback_required: "error",
+      sort_image_reused: "error",
+      // SK-069: alt.en length, key point pictures of Tổng kết.
+      alt_words_en: "warning",
+      key_point_picture: "warning",
     });
   });
 
@@ -577,5 +588,50 @@ describe("SK-072: luật khay theo nhóm tuổi", () => {
     // Same capacity, a second correct item: reachable.
     const twoRight = (play: any) => ((play.capacity = 2), play.items.push({ key: "tray_cow", label: { en: "cow", vi: "con bò" }, group: "tray_animal", image: { alt: { en: "A cow", vi: "Con bò" } } }));
     assert.deepEqual(trayIssues(explorerFiles, twoRight), []);
+  });
+});
+
+describe("fact_numbers: đơn vị viết liền chữ số (SK-076 tester dev lượt 2)", () => {
+  const rule = FACT_NUMBER_RULES.discoverer!;
+  const numbers = (text: string) => factNumbers(text).map((n) => [n.text, n.value]);
+
+  test("bảng ca của tester: EN và VI, viết liền hay cách, đều ra số và đơn vị", () => {
+    const en: [string, (string | number)[][], string[]][] = [
+      ["Ice can sit many km above the sea.", [], ["km"]],
+      ["The river runs 300km to the sea.", [["300", 300]], ["km"]],
+      ["The river runs 300 km to the sea.", [["300", 300]], ["km"]],
+      ["It can reach 100km/h.", [["100", 100]], ["km/h"]],
+      ["It can reach 100 km/h.", [["100", 100]], ["km/h"]],
+      ["Trucks drive 60mph on the road.", [["60", 60]], ["mph"]],
+      ["Some trains run 3,000km in a week.", [["3,000", 3000]], ["km"]],
+      ["The ship sails 2miles.", [["2", 2]], ["mile"]],
+    ];
+    for (const [text, wantNumbers, wantUnits] of en) {
+      assert.deepEqual(numbers(text), wantNumbers, text);
+      assert.deepEqual(factUnits(text, rule.units), wantUnits, text);
+    }
+    const vi: [string, (string | number)[][], string[]][] = [
+      ["Băng có thể nằm cao nhiều km.", [], ["km"]],
+      ["Sông dài 300 km ra biển.", [["300", 300]], ["km"]],
+      ["Sông dài 300km ra biển.", [["300", 300]], ["km"]],
+      ["Gió thổi 100km/giờ.", [["100", 100]], ["km"]],
+      ["Gió thổi 100 km/giờ.", [["100", 100]], ["km"]],
+      ["Tàu đi 5dặm.", [["5", 5]], ["dặm"]],
+    ];
+    for (const [text, wantNumbers, wantUnits] of vi) {
+      // factNumbers only reads EN in validate (SK-076 decision 9), but digits are the same in VI.
+      assert.deepEqual(numbers(text), wantNumbers, text);
+      assert.deepEqual(factUnitsVi(text, rule.unitsVi), wantUnits, text);
+    }
+  });
+
+  test("không báo nhầm: chữ chứa đơn vị ('smile', 'skim', 'milestone', 'tons' trong 'buttons'), số thứ tự bằng chữ số", () => {
+    assert.deepEqual(factUnits("A smile can skim past a milestone and two buttons.", rule.units), []);
+    assert.deepEqual(factUnitsVi("Đi bộ thì mỏi chân.", rule.unitsVi), []);
+    // "3rd", "21st" stay one token (not a number), as before; "5th" too.
+    assert.deepEqual(numbers("The 3rd planet and the 21st day, the 5th moon."), []);
+    // Plural s right after a digit unit, a unit and a digit both: one number, one unit.
+    assert.deepEqual(numbers("Whales swim 5kms."), [["5", 5]]);
+    assert.deepEqual(factUnits("Whales swim 5kms.", rule.units), ["km"]);
   });
 });

@@ -27,10 +27,10 @@
       "properties": {
         "max_tries": { "description": "Số lần thử tối đa một câu (B4.4)", "type": "integer", "minimum": 1 },
         "max_tries_by_format": {
-          "description": "Số lần thử tối đa theo format, ghi đè max_tries cho format có ở đây; format không có thì theo max_tries. Áp cả Khởi động lẫn Quiz. Duy 14/11 (SK-043): true_false (gồm câu Na) một lượt (Explorer, Discoverer; Scientist theo cùng lý do). Tuỳ chọn: thiếu khoá thì mọi format theo max_tries (app cũ bỏ qua khoá này).",
+          "description": "Số lần thử tối đa theo format, ghi đè max_tries cho format có ở đây; format không có thì theo max_tries. Áp cả Khởi động lẫn Quiz. Duy 14/11 (SK-043): true_false (gồm câu Na) một lượt (Explorer, Discoverer; Scientist theo cùng lý do). Tuỳ chọn: thiếu khoá thì mọi format theo max_tries (app cũ bỏ qua khoá này). SK-071 Quyết định 9: khoá sort_into_groups (block Chơi, không phải format quiz) là số lần xếp sai một thẻ trước khi giỏ đúng sáng lên; thiếu thì dùng max_tries (Explorer hiện là 2). App tính con số này rồi truyền vào engine sortIntoGroups như rules.max_tries (test vector sort-into-groups.json).",
           "type": "object",
           "minProperties": 1,
-          "propertyNames": { "$ref": "#/$defs/QuizFormat" },
+          "propertyNames": { "anyOf": [{ "$ref": "#/$defs/QuizFormat" }, { "const": "sort_into_groups" }] },
           "additionalProperties": { "type": "integer", "minimum": 1 }
         },
         "partial_order_min": { "description": "Sắp thứ tự: số vị trí đúng tối thiểu để có điểm; null = tắt", "oneOf": [{ "type": "null" }, { "type": "integer", "minimum": 1 }] },
@@ -133,6 +133,27 @@
           "type": "number",
           "exclusiveMinimum": 0,
           "maximum": 1
+        },
+        "play_types": {
+          "description": "SK-071: type được dùng ở ## Chơi (lesson.play). Thiếu khoá thì theo mặc định trong content-cli (PLAY_TYPES_BY_AGE: Explorer sort_into_groups, Discoverer và Scientist build_tray). Type không có ở đây là lỗi play_type_not_allowed, trừ build_tray ở Explorer trong lúc chuyển dần (cảnh báo explorer_play_legacy)",
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": { "enum": ["build_tray", "sort_into_groups"] }
+        },
+        "alt_max_words_en": {
+          "description": "SK-069 mục 3: số từ tối đa của alt.en mọi hình (từ có gạch nối tính hai); vượt thì cảnh báo alt_words_en. Thiếu khoá = 10 (content-cli ALT_MAX_WORDS_EN)",
+          "type": "integer",
+          "minimum": 1
+        },
+        "key_point_picture": {
+          "description": "SK-069 mục 7: false tắt cảnh báo key_point_picture (ghép ảnh ý chính ở màn Tổng kết như app). Thiếu khoá = true (bật)",
+          "type": "boolean"
+        },
+        "image_max_per_run": {
+          "description": "SK-069 mục 9 (TEMPLATE luật 11): số lần tối đa một ảnh hiện trong một lượt Khởi động + Quiz (hình câu app ẩn không tính); vượt thì cảnh báo image_reused lý do twice_in_run. Thiếu khoá = mặc định của content-cli (IMAGE_MAX_PER_RUN_BY_AGE: Explorer 2, Discoverer và Scientist 1). Ảnh vừa là lựa chọn vừa là thẻ của câu khác (option_and_card) báo ở mọi ngưỡng",
+          "type": "integer",
+          "minimum": 1
         },
         "vocab_item_uses_lesson_word": {
           "description": "SK-047 (đề xuất quiz 4.6, 4.7): true = câu Từ mới phải dùng một từ trong vocab của bài, thiếu thì cảnh báo vocab_item_uses_lesson_word. Đợt 1: câu Từ mới là mọi fill_blank_bank ở Quiz, đạt khi ít nhất một từ trong answers có label.en trùng term.en của một từ vựng tier core, từ mới của bài (không phân biệt hoa thường, nhận biến thể -s, -es, -ed, -ing). Đợt 2 thêm câu có skill vocab. Thiếu khoá = false",

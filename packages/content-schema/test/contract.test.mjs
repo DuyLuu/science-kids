@@ -31,6 +31,10 @@ const CONTRACT = {
   TrayGroup: "key label color role",
   TrayItem: "key label group image?",
   TrayMessages: "start full? balanced has_limited missing?",
+  SortIntoGroups: `${BLOCK_BASE} prompt groups items messages`,
+  SortGroup: "key label color image?",
+  SortItem: "key label group image? feedback?",
+  SortMessages: "start done",
   QuizBase: QUIZ_BASE,
   ChoiceOption: "key label image? correct feedback?",
   SingleChoice: `${QUIZ_BASE} options`,
@@ -54,8 +58,8 @@ const UNIONS = {
   QuizItem: ["format", ["single_choice", "multi_choice", "true_false", "fill_blank_bank", "order_sequence", "picture_bar_chart"]],
   RecallFrom: ["kind", ["prior_knowledge", "lesson"]],
   LearnBlock: ["type", ["explore_groups", "sentence_card", "word_list"]],
-  PlayBlock: ["type", ["build_tray"]],
-  Block: ["type", ["explore_groups", "sentence_card", "word_list", "build_tray"]],
+  PlayBlock: ["type", ["build_tray", "sort_into_groups"]],
+  Block: ["type", ["explore_groups", "sentence_card", "word_list", "build_tray", "sort_into_groups"]],
 };
 
 const ENUMS = {

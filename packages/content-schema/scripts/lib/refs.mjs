@@ -106,6 +106,7 @@ function checkLesson({ file, data }, topics, report) {
   });
 
   if (data.play.type === "build_tray") checkBuildTray(data.play, "/play", file, report);
+  if (data.play.type === "sort_into_groups") checkSortIntoGroups(data.play, "/play", file, report);
 }
 
 function blanks(text) {
@@ -224,6 +225,18 @@ function checkBuildTray(block, pointer, file, report) {
       report(file, `${pointer}/messages/missing`, `thiếu lời nhắc cho nhóm required "${group.key}"`);
     }
   }
+}
+
+// SK-071 (decision 14): keys are unique (the lesson-wide key check), every card names a basket of
+// the block, and every basket gets at least one card (else the child sees a basket nothing fits).
+function checkSortIntoGroups(block, pointer, file, report) {
+  const baskets = new Set(block.groups.map((group) => group.key));
+  block.items.forEach((item, index) => {
+    if (!baskets.has(item.group)) report(file, `${pointer}/items/${index}/group`, `không có giỏ nào có key "${item.group}"`);
+  });
+  block.groups.forEach((group, index) => {
+    if (!block.items.some((item) => item.group === group.key)) report(file, `${pointer}/groups/${index}`, `giỏ "${group.key}" không có thẻ nào`);
+  });
 }
 
 function isObject(value) {
