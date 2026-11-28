@@ -7,6 +7,7 @@ import path from "node:path";
 import { describe, test } from "node:test";
 import { AGE_GROUPS, loadRules, RULES_SCHEMA_FILE } from "../src/build/rules.ts";
 import { DEFAULT_RULES_FILE } from "../src/paths.ts";
+import { PLAY_TYPES_BY_AGE } from "../src/validate/age-rules.ts";
 import { QUIZ_FORMATS } from "../src/validate/format-renderers.ts";
 import { CLI_ROOT } from "./helpers.ts";
 
@@ -40,6 +41,7 @@ const IMAGE_EXPECTED = ["question", "choice_option", "sequence_item", "bank_word
 const AUTHORING = {
   explorer: {
     quiz_formats: ["single_choice", "true_false", "order_sequence"],
+    play_types: ["sort_into_groups"],
     warmup_formats: ["single_choice", "true_false"],
     option_count: { single_choice: [2, 3], order_sequence: [3, 3] },
     image_required: ["choice_option", "sequence_item", "true_false"],
@@ -53,6 +55,7 @@ const AUTHORING = {
   },
   discoverer: {
     quiz_formats: V1_FORMATS,
+    play_types: ["build_tray"],
     warmup_formats: WARMUP_FORMATS,
     option_count: { single_choice: [3, 4], multi_choice: [2, 6], order_sequence: [3, 5], picture_bar_chart: [3, 4] },
     image_required: [],
@@ -67,6 +70,7 @@ const AUTHORING = {
   },
   scientist: {
     quiz_formats: V1_FORMATS,
+    play_types: ["build_tray"],
     warmup_formats: WARMUP_FORMATS,
     option_count: { single_choice: [4, 4], multi_choice: [2, 6], order_sequence: [3, 6], picture_bar_chart: [4, 4] },
     image_required: [],
@@ -175,6 +179,14 @@ describe("content/rules.json", () => {
       assert.deepEqual(rules![group]!.authoring, AUTHORING[group]);
     });
   }
+
+  test("PLAY_TYPES_BY_AGE trùng play_types của rules.json (SK-071, SK-074 đợt 4)", () => {
+    for (const group of AGE_GROUPS) {
+      const authoring = rules![group]!.authoring as { play_types?: string[] };
+      assert.deepEqual(authoring.play_types, [...PLAY_TYPES_BY_AGE[group]!], group);
+    }
+    assert.deepEqual(Object.keys(PLAY_TYPES_BY_AGE).sort(), [...AGE_GROUPS].sort());
+  });
 
   test("format trong rules.schema.json trùng enum format của content-schema (quiz-item.schema.json)", () => {
     const schema = JSON.parse(readFileSync(RULES_SCHEMA_FILE, "utf8"));

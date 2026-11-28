@@ -39,7 +39,7 @@ import {
   type Sleep,
 } from "./net.ts";
 import { processImage } from "./process.ts";
-import { selectionShapeWarnings, usageCountsText } from "./aspect-report.ts";
+import { rulesFileProblems, selectionShapeWarnings, usageCountsText } from "./aspect-report.ts";
 import {
   composedCacheKey,
   composedCredit,
@@ -82,6 +82,8 @@ export type FetchOptions = {
   quotaFile: string;
   display: (file: string) => string;
   now?: () => Date;
+  /** `--rules` (SK-069 mục 10) for the end-of-run check; content/rules.json when absent. */
+  rulesFile?: string;
 };
 
 type Use = { file: string; key: string };
@@ -123,6 +125,9 @@ export async function runImagesFetch(options: FetchOptions): Promise<number> {
   const { files, missing } = selectionFilesOf(options.inputs);
   for (const input of missing) console.log(`${options.display(input)} / không tìm thấy file`);
   if (missing.length > 0) return 1;
+  const problems = options.rulesFile ? rulesFileProblems(options.rulesFile, options.display) : [];
+  for (const line of problems) console.log(line);
+  if (problems.length > 0) return 1;
   if (files.length === 0) {
     console.log("Không có file chọn ảnh (.json) nào trong đầu vào.");
     return 1;
@@ -489,7 +494,7 @@ export async function runImagesFetch(options: FetchOptions): Promise<number> {
   for (const reminder of reminders) console.log(`Kiểm tay: ${reminder}`);
   if (largerLater > 0) console.log(`\n${largerLater} ảnh trong cache có crop làm cạnh dài dưới 1000 px mà Commons có bản lớn hơn (SK-069 mục 5): chạy lại với --larger (từng chủ đề một) để tải bản lớn rồi cắt lại.`);
   // Picture shape vs slot (Duy 13/11, SK-043): same warning as build, on the lesson markdown.
-  const shape = selectionShapeWarnings(files, cache, options.display);
+  const shape = selectionShapeWarnings(files, cache, options.display, undefined, options.rulesFile);
   if (shape.lines.length > 0) {
     console.log(`\nẢnh lệch khung (tỉ lệ ảnh khác chỗ dùng, tools/content-cli/image-slots.json): ${shape.lines.length} hình · ${[...shape.byTopic].map(([slug, n]) => `${slug} ${n}`).join(", ")}`);
     for (const line of shape.lines) console.log(`  ${line}`);

@@ -423,14 +423,15 @@ describe("gọi lệnh (D2) và không nạp tts (D1)", () => {
     for (const code of Object.keys(MD_CODES)) assert.ok(readme.includes(`\`${code}\``), `README thiếu ${code}`);
   });
 
-  test("validate cả thư mục content/: chạy hết, dưới 2 giây (D5)", () => {
+  // Ceiling 3 s, not 2 s (SK-069: PM decided ahead, red twice on 27/11 at 2,08 s and 2,38 s with ~130 lessons).
+  test("validate cả thư mục content/: chạy hết, dưới 3 giây (D5)", () => {
     const started = performance.now();
     const result = run(["validate", path.join(REPO, "content")]);
     const took = performance.now() - started;
     // A lesson being written may still have errors (exit 1); this test only times the run.
     assert.ok(result.status === 0 || result.status === 1, result.out + result.err);
     assert.match(result.out, /^validate: \d+ file markdown/m);
-    assert.ok(took < 2000, `${took} ms`);
+    assert.ok(took < 3000, `${took} ms`);
   });
 });
 
@@ -708,7 +709,8 @@ describe("SK-070 fact của #### group explore_groups", () => {
     const gluedKmhIssues = factIssues(check(materialize("fact-discoverer-glued-kmh", [gluedKmh]))).filter((issue) => issue.code === "fact_numbers");
     assert.deepEqual(gluedKmhIssues.map((issue) => [issue.pointer, issue.message.match(/đơn vị ([^,]+),/)?.[1]]), [
       ["/learn/0/groups/0/fact/en", "km/h"],
-      ["/learn/0/groups/0/fact/vi", "km"],
+      // tester dev round 3: km/giờ is one unit, as km/h (not "km, km/giờ").
+      ["/learn/0/groups/0/fact/vi", "km/giờ"],
     ]);
     const kmh = factAfter("khoai lang", "Farm trucks drive at sixty km/h.", "Câu tiếng Việt.");
     const kmhIssues = factIssues(check(materialize("fact-discoverer-kmh", [kmh]))).filter((issue) => issue.code === "fact_numbers");
@@ -728,6 +730,33 @@ describe("SK-070 fact của #### group explore_groups", () => {
     const threeIssues = factIssues(check(materialize("fact-discoverer-marks-three", [three]))).filter((issue) => issue.code === "fact_numbers");
     assert.equal(threeIssues.length, 1);
     assert.match(threeIssues[0]!.message, /3 con số/);
+  });
+
+  test("fact.vi: tấn, độ sau một con số, cây số, dặm/giờ là cảnh báo fact_numbers ở dòng fact.vi; 'tấn công', 'nhiệt độ' thì không (SK-076 tester dev lượt 3)", () => {
+    const viCases = (group: string, list: [string, string, RegExp][]) => {
+      const root = materialize(`fact-vi-units-${group}`, [...(group === "explorer" ? [explorer] : []), ...list.map(([at, vi]) => factAfter(at, "Some animals are very big.", vi))]);
+      const issues = factIssues(check(root)).filter((issue) => issue.code === "fact_numbers");
+      assert.deepEqual(issues.map(brief), list.map(([at], g) => ({ file: LESSON, line: factLine(root, at) + 1, pointer: `/learn/0/groups/${g}/fact/vi`, code: "fact_numbers" })));
+      list.forEach(([, , pattern], i) => assert.match(issues[i]!.message, pattern));
+    };
+    viCases("explorer", [
+      ["khoai lang", "Con voi nặng 5 tấn.", /fact VI dùng đơn vị tấn, nhóm explorer/],
+      ["đậu phụ", "Nước sôi ở một trăm độ.", /fact VI nói nhiệt độ bằng độ \("một trăm độ"\), nhóm explorer không dùng/],
+      ["quả bơ", "Nhà bà cách đây ba cây số.", /đơn vị cây số,/],
+      ["sữa", "Tàu chạy 30 dặm/giờ.", /đơn vị dặm\/giờ,/],
+    ]);
+    viCases("discoverer", [
+      ["khoai lang", "Nước sôi ở 100 độ.", /fact VI nói độ khác "không độ" \/ "một trăm độ" viết bằng chữ; nhóm discoverer/],
+      ["đậu phụ", "Cá voi nặng hàng trăm tấn.", /đơn vị tấn,/],
+    ]);
+    // Everyday words with "tấn" / "độ", and the two marks in words for Discoverer: nothing.
+    const fine = [
+      factAfter("khoai lang", "Some animals are very big.", "Sư tử tấn công con mồi rất nhanh."),
+      factAfter("đậu phụ", "Some animals are very big.", "Nhiệt độ và tốc độ gió thay đổi mỗi ngày."),
+      factAfter("quả bơ", "Some animals are very big.", "Mỗi năm độ ẩm lại tăng."),
+      factAfter("sữa", "Some animals are very big.", "Nước đóng băng ở không độ và sôi ở một trăm độ."),
+    ];
+    assert.deepEqual(factIssues(check(materialize("fact-vi-units-fine", fine))).map(brief), []);
   });
 
   test("Explorer: fact đủ 8 từ không có dòng fact_*; không cảnh báo fact_not_explorer", () => {

@@ -10,7 +10,7 @@ import { after, before, describe, test } from "node:test";
 import { validateDocuments } from "@science-kids/content-schema/validate";
 import { loadRules } from "../src/build/rules.ts";
 import { DEFAULT_RULES_FILE } from "../src/paths.ts";
-import { checkAgeRules, correctSpreadLimit, countWords, FACT_NUMBER_RULES, factNumbers, factUnits, factUnitsVi, formatIssue, ISSUE_LEVELS, sameWord, sentencesOf, type AgeDoc, type Issue } from "../src/validate/age-rules.ts";
+import { checkAgeRules, correctSpreadLimit, countWords, FACT_NUMBER_RULES, FACT_UNITS_VI, factDegreesVi, factNumbers, factUnits, factUnitsVi, formatIssue, ISSUE_LEVELS, sameWord, sentencesOf, type AgeDoc, type Issue } from "../src/validate/age-rules.ts";
 import { firstAppVersion, FORMAT_FIRST_APP_VERSION, FORMAT_FIRST_APP_VERSION_BY_GROUP, QUIZ_FORMATS } from "../src/validate/format-renderers.ts";
 import { CLI_ROOT, LESSON_FILE, rulesFileWithoutLaterWarnings, TOPIC_FILE, withOrderSequence, withoutLaterWarnings } from "./helpers.ts";
 
@@ -614,8 +614,9 @@ describe("fact_numbers: đơn vị viết liền chữ số (SK-076 tester dev l
       ["Băng có thể nằm cao nhiều km.", [], ["km"]],
       ["Sông dài 300 km ra biển.", [["300", 300]], ["km"]],
       ["Sông dài 300km ra biển.", [["300", 300]], ["km"]],
-      ["Gió thổi 100km/giờ.", [["100", 100]], ["km"]],
-      ["Gió thổi 100 km/giờ.", [["100", 100]], ["km"]],
+      // tester dev round 3: km/giờ is one unit, as km/h for EN.
+      ["Gió thổi 100km/giờ.", [["100", 100]], ["km/giờ"]],
+      ["Gió thổi 100 km/giờ.", [["100", 100]], ["km/giờ"]],
       ["Tàu đi 5dặm.", [["5", 5]], ["dặm"]],
     ];
     for (const [text, wantNumbers, wantUnits] of vi) {
@@ -633,5 +634,55 @@ describe("fact_numbers: đơn vị viết liền chữ số (SK-076 tester dev l
     // Plural s right after a digit unit, a unit and a digit both: one number, one unit.
     assert.deepEqual(numbers("Whales swim 5kms."), [["5", 5]]);
     assert.deepEqual(factUnits("Whales swim 5kms.", rule.units), ["km"]);
+  });
+});
+
+describe("fact_numbers: đơn vị VI bằng EN (SK-076 tester dev lượt 3)", () => {
+  test("mỗi đơn vị EN có bản VI; Explorer và Discoverer dùng chung một danh sách VI", () => {
+    const enToVi: [string, string][] = [["ton", "tấn"], ["tonne", "tấn"], ["km", "km"], ["kilometre", "ki-lô-mét"], ["km/h", "km/giờ"], ["kph", "km/h"], ["mph", "dặm/giờ"], ["mile", "dặm"], ["°", "°"]];
+    for (const group of ["explorer", "discoverer"]) {
+      const rule = FACT_NUMBER_RULES[group]!;
+      for (const [en, vi] of enToVi) {
+        assert.ok(rule.units.includes(en), `${group} EN ${en}`);
+        assert.ok(rule.unitsVi.includes(vi), `${group} VI ${vi}`);
+      }
+      assert.equal(rule.unitsVi, FACT_UNITS_VI);
+    }
+  });
+
+  test("factUnitsVi: tấn, cây số, °; đơn vị có '/' là một đơn vị (không kèm km, dặm); 'tấn công' không phải tấn", () => {
+    const cases: [string, string[]][] = [
+      ["Con voi nặng 5 tấn.", ["tấn"]],
+      ["Cá voi nặng hàng tấn.", ["tấn"]],
+      ["Con voi nặng 5tấn.", ["tấn"]],
+      ["Sư tử tấn công con mồi.", []],
+      ["Gió thổi 100km/giờ.", ["km/giờ"]],
+      ["Xe chạy 60 km/h.", ["km/h"]],
+      ["Xe chạy 20 ki-lô-mét/giờ.", ["ki-lô-mét/giờ"]],
+      ["Tàu chạy 30 dặm/giờ.", ["dặm/giờ"]],
+      // Both kinds in one sentence: both are said.
+      ["Đi 5 km rồi chạy 60 km/giờ.", ["km", "km/giờ"]],
+      ["Nhà bà cách ba cây số.", ["cây số"]],
+      ["Nước sôi ở 100°C.", ["°"]],
+      ["Đi bộ thì mỏi chân, tấm thảm êm.", []],
+    ];
+    for (const [text, want] of cases) assert.deepEqual(factUnitsVi(text, FACT_UNITS_VI), want, text);
+    // The same text twice: the cached patterns keep no state between calls.
+    assert.deepEqual(factUnitsVi("Gió thổi 100 km/giờ.", FACT_UNITS_VI), ["km/giờ"]);
+    assert.deepEqual(factUnitsVi("Gió thổi 100 km/giờ.", FACT_UNITS_VI), ["km/giờ"]);
+  });
+
+  test("factDegreesVi: 'độ' sau một con số (chữ số hoặc chữ); 'nhiệt độ', 'tốc độ', 'độ ẩm' thì không", () => {
+    const cases: [string, string[]][] = [
+      ["Nước sôi ở 100 độ.", ["100"]],
+      ["Nước sôi ở 100độ.", ["100"]],
+      ["Nước đóng băng ở không độ và sôi ở một trăm độ.", ["không", "một trăm"]],
+      ["Trời lạnh thêm vài độ.", ["vài"]],
+      ["Hôm nay ba mươi hai độ C.", ["ba mươi hai"]],
+      ["Nhiệt độ và tốc độ gió thay đổi.", []],
+      ["Mỗi năm độ ẩm lại tăng.", []],
+      ["Núi có độ cao lớn.", []],
+    ];
+    for (const [text, want] of cases) assert.deepEqual(factDegreesVi(text), want, text);
   });
 });

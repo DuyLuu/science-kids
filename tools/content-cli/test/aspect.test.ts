@@ -6,7 +6,7 @@ import { cpSync, mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } f
 import { tmpdir } from "node:os";
 import path from "node:path";
 import { after, before, describe, test } from "node:test";
-import { selectionShapeWarnings } from "../src/images/aspect-report.ts";
+import { countUsageWarning, selectionShapeWarnings, usageCountsText } from "../src/images/aspect-report.ts";
 import { runImagesCheck } from "../src/images/check.ts";
 import {
   aspectFactor,
@@ -25,6 +25,7 @@ import {
 } from "../src/images/aspect.ts";
 import { ImageCache, type SourceEntry } from "../src/images/cache.ts";
 import { creditOf, imageCacheKey, selectionFileFor, type Picked } from "../src/images/selection.ts";
+import { DEFAULT_RULES_FILE } from "../src/paths.ts";
 import { CLI_ROOT } from "./helpers.ts";
 
 const TABLE: SlotTable = {
@@ -279,6 +280,30 @@ describe("images fetch: kiểm tỉ lệ trên bài markdown (aspect-report.ts)"
       console.log = log;
     }
     assert.match(printed.join("\n"), /image_small 0 · image_reused 1 \(places_in_lesson 0, option_and_card 0, twice_in_run 1\) · cache /);
+    // Topic line split by reason too (tester dev round 3).
+    assert.match(printed.join("\n"), /^Ảnh nhỏ, ảnh dùng lại \(SK-069\): 1 dòng · an-uong-lanh-manh image_reused 1 \(places_in_lesson 0, option_and_card 0, twice_in_run 1\)$/m);
+    // SK-069 mục 10: --rules reaches authoring.image_max_per_run (Discoverer 2 instead of 1: no twice_in_run).
+    const rulesCopy = JSON.parse(readFileSync(DEFAULT_RULES_FILE, "utf8"));
+    rulesCopy.discoverer.authoring.image_max_per_run = 2;
+    const rulesFile = path.join(root, "rules-max2.json");
+    writeFileSync(rulesFile, JSON.stringify(rulesCopy));
+    printed.length = 0;
+    console.log = (...args: unknown[]) => void printed.push(args.join(" "));
+    try {
+      assert.equal(runImagesCheck({ inputs: [selection], cacheDir: path.join(root, "image-cache"), display: (file) => path.relative(root, file), rulesFile }), 0);
+    } finally {
+      console.log = log;
+    }
+    assert.match(printed.join("\n"), /image_small 0 · image_reused 0 \(places_in_lesson 0, option_and_card 0, twice_in_run 0\) · cache /);
+    // A --rules file that does not load is an error, not a silent "every lesson not checked".
+    printed.length = 0;
+    console.log = (...args: unknown[]) => void printed.push(args.join(" "));
+    try {
+      assert.equal(runImagesCheck({ inputs: [selection], cacheDir: path.join(root, "image-cache"), display: (file) => path.relative(root, file), rulesFile: path.join(root, "no-rules.json") }), 1);
+    } finally {
+      console.log = log;
+    }
+    assert.deepEqual(printed, ["no-rules.json / không tìm thấy file"]);
     // Tighter table: the reuse in q5 warns too and points at the entry that holds the picture.
     const strict = selectionShapeWarnings([selection], cache, (file) => path.relative(root, file), { ...TABLE, max_factor: 1.4, age_groups: {} });
     assert.equal(strict.lines.length, 2, strict.lines.join("\n"));
@@ -297,5 +322,25 @@ describe("images fetch: kiểm tỉ lệ trên bài markdown (aspect-report.ts)"
     } finally {
       rmSync(other, { recursive: true, force: true });
     }
+  });
+});
+
+describe("dòng theo chủ đề của image_small / image_reused (SK-069 tester dev lượt 3)", () => {
+  test("usageCountsText tách image_reused theo lý do như dòng tổng, lý do 0 dòng vẫn in 0; image_small giữ một số", () => {
+    const byTopic = new Map<string, Map<string, number>>();
+    const add = (slug: string, warning: Parameters<typeof countUsageWarning>[1]) => byTopic.set(slug, countUsageWarning(byTopic.get(slug), warning));
+    const reused = (reason: "places_in_lesson" | "option_and_card" | "twice_in_run") => ({ code: "image_reused" as const, reason, key: "k", pointer: "/p", places: [] });
+    add("a", { code: "image_small", key: "k", pointer: "/p", width: 100, height: 100 });
+    add("a", reused("twice_in_run"));
+    add("a", reused("places_in_lesson"));
+    add("a", reused("twice_in_run"));
+    add("b", { code: "image_small", key: "k", pointer: "/p", width: 100, height: 100 });
+    add("c", reused("option_and_card"));
+    assert.equal(
+      usageCountsText(byTopic),
+      "a image_small 1, image_reused 3 (places_in_lesson 1, option_and_card 0, twice_in_run 2) · b image_small 1 · c image_reused 1 (places_in_lesson 0, option_and_card 1, twice_in_run 0)",
+    );
+    // The plain code count stays as before (images check sums it for the summary line).
+    assert.equal(byTopic.get("a")!.get("image_reused"), 3);
   });
 });

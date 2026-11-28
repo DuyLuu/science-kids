@@ -528,13 +528,20 @@ export type FactNumberRule = {
   /** "degree(s)": never, or only with zero / one hundred written in words (SK-067, SK-076). */
   degrees: "never" | "zero_or_hundred_in_words";
 };
+/**
+ * VI of the EN units (SK-076 tester dev round 3): ton/tonne → tấn; km/kilometre → km, ki-lô-mét,
+ * cây số; km/h, kph → km/h, km/giờ, ki-lô-mét/giờ; mile, mph → dặm, dặm/giờ; ° → °.
+ * "degree(s)" → "độ" after a number, checked apart as EN does (factDegreesVi), since "độ" alone is
+ * an everyday word ("nhiệt độ", "tốc độ").
+ */
+export const FACT_UNITS_VI: readonly string[] = ["tấn", "km", "ki-lô-mét", "cây số", "km/h", "km/giờ", "ki-lô-mét/giờ", "dặm", "dặm/giờ", "°"];
 export const FACT_NUMBER_RULES: Readonly<Record<string, FactNumberRule>> = {
   // "Không đơn vị lạ (tấn, km)" (SK-070 brief).
   // "Số không quá mười", no exception (SK-070 rule 12, SK-076 decision 9).
-  explorer: { count: 1, max: 10, taught: false, units: ["ton", "tonne", "km", "kilometre", "kilometer", "km/h", "kph", "mph", "mile", "°"], unitsVi: ["km", "ki-lô-mét", "dặm"], degrees: "never" },
+  explorer: { count: 1, max: 10, taught: false, units: ["ton", "tonne", "km", "kilometre", "kilometer", "km/h", "kph", "mph", "mile", "°"], unitsVi: FACT_UNITS_VI, degrees: "never" },
   // "Không dùng tấn, km/h"; distances by comparison, no km or mile (SK-076 decision 9); temperature
   // only zero and one hundred degrees C, in words (SK-076).
-  discoverer: { count: 1, max: 100, taught: true, units: ["ton", "tonne", "km", "kilometre", "kilometer", "km/h", "kph", "mph", "mile", "°"], unitsVi: ["km", "ki-lô-mét", "dặm"], degrees: "zero_or_hundred_in_words" },
+  discoverer: { count: 1, max: 100, taught: true, units: ["ton", "tonne", "km", "kilometre", "kilometer", "km/h", "kph", "mph", "mile", "°"], unitsVi: FACT_UNITS_VI, degrees: "zero_or_hundred_in_words" },
 };
 
 const SMALL_NUMBERS = ["zero", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten", "eleven", "twelve", "thirteen", "fourteen", "fifteen", "sixteen", "seventeen", "eighteen", "nineteen", "twenty"];
@@ -626,13 +633,44 @@ export function factUnits(text: string, units: readonly string[]): string[] {
 
 /**
  * VI units of `units` that the text uses: no letter right before or after (case-insensitive), so
- * "300km", "300 km", "100km/giờ" and "km/giờ" count as km, like factUnits for EN.
+ * "300km" and "300 km" count as km; "°" anywhere ("100°C"). A unit with "/" ("km/giờ") is one unit,
+ * as "km/h" for EN: its places are taken out before the shorter units are looked for, so
+ * "100 km/giờ" is km/giờ only, and "đi 5 km, chạy 60 km/giờ" both. "tấn công" (attack) is not tấn.
  */
 const VI_UNIT = new Map<string, RegExp>();
+const VI_UNIT_NOT_BEFORE: Readonly<Record<string, string>> = { tấn: "(?!\\s+công(?!\\p{L}))" };
 export function factUnitsVi(text: string, units: readonly string[]): string[] {
-  const lower = text.toLowerCase().normalize("NFC");
-  const pattern = (unit: string) => VI_UNIT.get(unit) ?? VI_UNIT.set(unit, new RegExp(`(?<!\\p{L})${unit}(?!\\p{L})`, "u")).get(unit)!;
-  return units.filter((unit) => pattern(unit).test(lower));
+  let lower = text.toLowerCase().normalize("NFC");
+  const pattern = (unit: string) =>
+    VI_UNIT.get(unit) ??
+    VI_UNIT.set(unit, new RegExp(`(?<!\\p{L})${unit.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}(?!\\p{L})${VI_UNIT_NOT_BEFORE[unit] ?? ""}`, "gu")).get(unit)!;
+  const found = new Set<string>();
+  // Longest first: "ki-lô-mét/giờ" before "km/giờ" before "km".
+  for (const unit of [...units].sort((a, b) => b.length - a.length)) {
+    if (/\p{L}/u.test(unit) ? pattern(unit).test(lower) : lower.includes(unit)) {
+      found.add(unit);
+      if (unit.includes("/")) lower = lower.replace(pattern(unit), " ");
+    }
+    pattern(unit).lastIndex = 0;
+  }
+  return units.filter((unit) => found.has(unit));
+}
+
+/** VI number words, for "hai độ", "một trăm độ" (factDegreesVi). */
+const VI_NUMBER_WORDS = ["vài", "mấy", "không", "một", "mốt", "hai", "ba", "bốn", "tư", "năm", "lăm", "sáu", "bảy", "tám", "chín", "mười", "mươi", "trăm", "nghìn", "ngàn", "triệu", "linh", "lẻ"];
+/** "độ" of these compounds is not a degree: "năm độ ẩm", "ba độ cao". */
+const VI_DEGREE_NOT_BEFORE = ["ẩm", "cao", "sâu", "dài", "rộng", "mặn", "sáng", "cứng", "dày", "nghiêng", "chua"];
+const VI_DEGREE = new RegExp(
+  `(?<!\\p{L})(\\d+(?:[.,]\\d+)*|(?:${VI_NUMBER_WORDS.join("|")})(?:\\s+(?:${VI_NUMBER_WORDS.join("|")}))*)\\s*độ(?!\\p{L})(?!\\s+(?:${VI_DEGREE_NOT_BEFORE.join("|")})(?!\\p{L}))`,
+  "gu",
+);
+/**
+ * "độ" right after a number in a VI text (digits or words): the number of each, as written
+ * ("100", "một trăm"). "nhiệt độ", "tốc độ", "độ ẩm" are not degrees. The VI side of the EN
+ * "degree(s)" check (SK-076 tester dev round 3).
+ */
+export function factDegreesVi(text: string): string[] {
+  return [...text.toLowerCase().normalize("NFC").matchAll(VI_DEGREE)].map((match) => match[1]!);
 }
 
 /** Text compared for "same as": lower case, letters and digits only, single spaces. */
@@ -680,8 +718,7 @@ function checkFacts(lesson: AgeDoc, max: number | undefined, group: string, push
     }
     const numberRule = FACT_NUMBER_RULES[group];
     if (numberRule && fact.en !== undefined) checkFactNumbers(lesson, `${pointer}/en`, fact.en, numberRule, group, push);
-    const unitsVi = numberRule && fact.vi !== undefined ? factUnitsVi(fact.vi, numberRule.unitsVi) : [];
-    if (unitsVi.length > 0) push(lesson, `${pointer}/vi`, "fact_numbers", `fact VI dùng đơn vị ${unitsVi.join(", ")}, nhóm ${group} không dùng (so với vật quen): "${fact.vi}"`);
+    if (numberRule && fact.vi !== undefined) checkFactUnitsVi(lesson, `${pointer}/vi`, fact.vi, numberRule, group, push);
     if (max !== undefined && fact.en !== undefined) {
       const n = countWords(fact.en);
       if (n > max) push(lesson, `${pointer}/en`, "fact_words_en", `fact EN ${n} từ, nhóm ${group} tối đa ${max}: "${fact.en}"`);
@@ -728,6 +765,21 @@ function checkFactNumbers(lesson: AgeDoc, pointer: string, en: string, rule: Fac
     const inWords = numbers.length > 0 && numbers.every((n) => (n.value === 0 || n.value === 100) && !/\d/.test(n.text));
     if (rule.degrees === "never") push(lesson, pointer, "fact_numbers", `fact EN nói nhiệt độ bằng độ, nhóm ${group} không dùng: "${en}"`);
     else if (!inWords) push(lesson, pointer, "fact_numbers", `fact EN nói độ khác "zero degrees" / "one hundred degrees" viết bằng chữ; nhóm ${group} chỉ dùng hai mốc đó (SK-067): "${en}"`);
+  }
+}
+
+/**
+ * fact.vi: units of the rule, and "độ" after a number as EN "degree(s)": never (Explorer), or only
+ * "không độ" / "một trăm độ" in words (Discoverer).
+ */
+function checkFactUnitsVi(lesson: AgeDoc, pointer: string, vi: string, rule: FactNumberRule, group: string, push: Push) {
+  const units = factUnitsVi(vi, rule.unitsVi);
+  if (units.length > 0) push(lesson, pointer, "fact_numbers", `fact VI dùng đơn vị ${units.join(", ")}, nhóm ${group} không dùng (so với vật quen): "${vi}"`);
+  const degrees = factDegreesVi(vi);
+  if (degrees.length === 0) return;
+  if (rule.degrees === "never") push(lesson, pointer, "fact_numbers", `fact VI nói nhiệt độ bằng độ (${degrees.map((n) => `"${n} độ"`).join(", ")}), nhóm ${group} không dùng: "${vi}"`);
+  else if (!degrees.every((n) => n === "không" || n === "một trăm")) {
+    push(lesson, pointer, "fact_numbers", `fact VI nói độ khác "không độ" / "một trăm độ" viết bằng chữ; nhóm ${group} chỉ dùng hai mốc đó (SK-067): "${vi}"`);
   }
 }
 

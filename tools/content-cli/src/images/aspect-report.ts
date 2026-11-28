@@ -14,7 +14,7 @@ import { isSourceEntry, type ImageCache, type ImageEntry } from "./cache.ts";
 import { composedCacheKey, imageCacheKey, ownCacheKey, SelectionSet, TOPIC_SELECTION, type Resolved } from "./selection.ts";
 import { imageRefs } from "./slots.ts";
 import { authoringOf, loadRules } from "../build/rules.ts";
-import { imageMaxPerRun, imageUsageWarnings, usageWarningText, USAGE_REASONS, type UsageReason, type UsedImage } from "./usage.ts";
+import { imageMaxPerRun, imageUsageWarnings, usageWarningText, USAGE_REASONS, type UsageReason, type UsageWarning, type UsedImage } from "./usage.ts";
 
 export type ShapeReport = {
   lines: string[];
@@ -44,12 +44,30 @@ function cachedEntry(set: SelectionSet, resolved: Resolved, cache: ImageCache): 
   return entry ? { entry, source: { kind: "composed", entryKey: resolved.via ?? resolved.key, file: resolved.composed.composed.file } } : undefined;
 }
 
-/** Shape warnings for the lessons of these selection files (see the header). */
-export function selectionShapeWarnings(files: string[], cache: ImageCache, display: (file: string) => string, table: SlotTable = loadSlotTable()): ShapeReport {
+/**
+ * SK-069 mục 10: lines for a `--rules` file that does not load (missing, bad JSON, not rules.schema.json),
+ * empty when it loads. Without this check every lesson would be "not checked" and the counts 0.
+ */
+export function rulesFileProblems(rulesFile: string, display: (file: string) => string): string[] {
+  return loadRules(rulesFile).errors.map((error) => `${display(path.resolve(rulesFile))}${error.pointer ? ` ${error.pointer}` : ""} / ${error.message}`);
+}
+
+/**
+ * Shape warnings for the lessons of these selection files (see the header). `rulesFile` (SK-069
+ * mục 10, `--rules` of images check/fetch): the rules the markdown is checked with and that give
+ * authoring.image_max_per_run; content/rules.json by default.
+ */
+export function selectionShapeWarnings(
+  files: string[],
+  cache: ImageCache,
+  display: (file: string) => string,
+  table: SlotTable = loadSlotTable(),
+  rulesFile: string = DEFAULT_RULES_FILE,
+): ShapeReport {
   const report: ShapeReport = { lines: [], byTopic: new Map(), skipped: [], usage: { lines: [], byTopic: new Map(), byReason: new Map(USAGE_REASONS.map((reason) => [reason, 0])) } };
   const sets = new Map<string, SelectionSet>();
   const topics = new Map<string, ReturnType<typeof checkMarkdown> | undefined>();
-  // SK-069 mục 9: rules.<age_group>.authoring.image_max_per_run of content/rules.json, if any.
+  // SK-069 mục 9: rules.<age_group>.authoring.image_max_per_run of rulesFile, if any.
   let rules: ReturnType<typeof loadRules>["rules"] | null = null;
   for (const file of files) {
     const absolute = path.resolve(file);
@@ -63,7 +81,7 @@ export function selectionShapeWarnings(files: string[], cache: ImageCache, displ
     let markdown = topics.get(topicDir);
     if (!topics.has(topicDir)) {
       try {
-        markdown = checkMarkdown({ inputs: [topicDir], rulesFile: DEFAULT_RULES_FILE, minAppVersion: "0.1.0", display, idsCommand: (target) => `ids ${target}` });
+        markdown = checkMarkdown({ inputs: [topicDir], rulesFile, minAppVersion: "0.1.0", display, idsCommand: (target) => `ids ${target}` });
       } catch {
         markdown = undefined;
       }
@@ -97,14 +115,12 @@ export function selectionShapeWarnings(files: string[], cache: ImageCache, displ
     }
     // SK-062: archived lessons are never shown; their pictures are not counted (like image_missing).
     const archived = (topic!.topic.data as { archived?: boolean }).archived === true || (lesson.data as { archived?: boolean }).archived === true;
-    if (rules === null) rules = loadRules(DEFAULT_RULES_FILE).rules;
+    if (rules === null) rules = loadRules(rulesFile).rules;
     const maxPerRun = imageMaxPerRun(ageGroup, rules ? authoringOf(rules, ageGroup) : undefined);
     for (const warning of archived ? [] : imageUsageWarnings(lesson.data, ageGroup, used, table, maxPerRun)) {
       // SK-069 tester round 2: file:line of the picture's markdown entry, as validate prints.
       report.usage.lines.push(`${display(lesson.doc.path)}:${lesson.loc.line(warning.pointer)} ${warning.pointer} ${usageWarningText(lessonName, warning)}`);
-      const counts = report.usage.byTopic.get(topicSlug) ?? new Map<string, number>();
-      counts.set(warning.code, (counts.get(warning.code) ?? 0) + 1);
-      report.usage.byTopic.set(topicSlug, counts);
+      report.usage.byTopic.set(topicSlug, countUsageWarning(report.usage.byTopic.get(topicSlug), warning));
       if (warning.code === "image_reused") report.usage.byReason.set(warning.reason, (report.usage.byReason.get(warning.reason) ?? 0) + 1);
     }
   }
@@ -116,7 +132,26 @@ export function usedImage(key: string, pointer: string, entry: ImageEntry): Used
   return { key, pointer, sha256: entry.sha256, width: entry.width, height: entry.height, ...(isSourceEntry(entry) ? { sourceUrl: entry.credit.source_url } : {}) };
 }
 
-/** "image_small 3, image_reused 1" per topic. */
+/**
+ * Counts of one topic: +1 for the warning's code, and for image_reused also +1 under
+ * "image_reused.<reason>" (SK-069 tester dev round 3), read back by usageCountsText.
+ */
+export function countUsageWarning(counts: Map<string, number> | undefined, warning: UsageWarning): Map<string, number> {
+  const out = counts ?? new Map<string, number>();
+  const add = (key: string) => out.set(key, (out.get(key) ?? 0) + 1);
+  add(warning.code);
+  if (warning.code === "image_reused") add(`image_reused.${warning.reason}`);
+  return out;
+}
+
+/**
+ * "slug image_small 3, image_reused 4 (places_in_lesson 1, option_and_card 0, twice_in_run 3)" per
+ * topic: image_reused split by reason as the summary line of images check, a reason with 0 lines too.
+ */
 export function usageCountsText(byTopic: Map<string, Map<string, number>>): string {
-  return [...byTopic].map(([slug, counts]) => `${slug} ${[...counts].map(([code, n]) => `${code} ${n}`).join(", ")}`).join(" · ");
+  const codeText = (counts: Map<string, number>, code: string, n: number) =>
+    code === "image_reused" ? `${code} ${n} (${USAGE_REASONS.map((reason) => `${reason} ${counts.get(`image_reused.${reason}`) ?? 0}`).join(", ")})` : `${code} ${n}`;
+  return [...byTopic]
+    .map(([slug, counts]) => `${slug} ${[...counts].filter(([key]) => !key.includes(".")).map(([code, n]) => codeText(counts, code, n)).join(", ")}`)
+    .join(" · ");
 }

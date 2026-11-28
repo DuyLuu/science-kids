@@ -3550,6 +3550,25 @@
           ],
           "chosen_at": "2026-11-12T09:13:38.821Z"
         },
+        "Con cóc có bốn chân, không có cánh.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "con cóc có bốn chân không có cánh",
+            "con cóc có bốn chân không có cánh"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-11-27T13:51:07.838Z"
+        },
         "Con cú": {
           "variant": 1,
           "flags_before": [
@@ -13808,6 +13827,25 @@
           ],
           "chosen_at": "2026-11-10T02:15:02.124Z"
         },
+        "Em nhìn lớp da sần và đôi chân của nó nhé.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "em nhìn lớp da sần và đôi chân của nó nhé",
+            "em nhìn lớp da sần và đôi chân của nó nhé"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-11-27T13:51:07.838Z"
+        },
         "Em nhìn mép sáng của đám mây nhé.": {
           "variant": 0,
           "flags_before": [
@@ -13921,6 +13959,27 @@
             4
           ],
           "chosen_at": "2026-11-09T09:10:02.286Z"
+        },
+        "Em nhìn vây và vảy của nó nhé.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "em nhìn vây và vẫy của nó nhé",
+            "em nhìn vây và vẫy của nó nhé"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-11-27T13:51:07.838Z"
         },
         "Em nhìn xem con voọc sống ở đâu nhé.": {
           "variant": 0,
@@ -15703,6 +15762,25 @@
           ],
           "chosen_at": "2026-11-24T18:06:46.556Z"
         },
+        "Em xếp mỗi thú cưng vào đúng giỏ nhé.": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "em xếp mỗi thú cưng vào đúng giỏ nhé",
+            "em xếp mỗi thú cưng vào đúng giỏ nhé"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-11-27T13:51:07.837Z"
+        },
         "Em xếp nhóm được các con vật theo thức ăn của chúng.": {
           "variant": 1,
           "flags_before": [
@@ -15951,6 +16029,27 @@
             4
           ],
           "chosen_at": "2026-11-13T15:14:12.647Z"
+        },
+        "Giun thích chỗ ẩm. Bướm thích hoa đầy nắng.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "dùng thích chỗ ẩm bướm thích hoa đầy nắng",
+            "dùng thích chỗ ẩm bướm thích hoa đầy nắng"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-11-27T13:06:37.328Z"
         },
         "Giun thở qua lớp da của mình.": {
           "variant": 3,
@@ -18475,6 +18574,25 @@
             4
           ],
           "chosen_at": "2026-11-16T11:17:44.965Z"
+        },
+        "Hải sâm": {
+          "variant": 1,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "hải xâm",
+            "hải xâm"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-11-27T13:51:07.840Z"
         },
         "Hẻm núi hẹp": {
           "variant": 0,
@@ -31491,6 +31609,25 @@
           ],
           "chosen_at": "2026-11-25T02:25:45.256Z"
         },
+        "Rừng mưa nhiệt đới có ở nhiều nơi. Rừng A-ma-dôn rất rộng.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "rừng mưa nhiệt đới có ở nhiều nơi rừng a ma dôn rất rộng",
+            "rừng mưa nhiệt đới có ở nhiều nơi rừng a ma dôn rất rộng"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-11-27T13:09:31.947Z"
+        },
         "Rừng ngập mặn và đầm lầy": {
           "variant": 0,
           "flags_before": [
@@ -36195,6 +36332,25 @@
             4
           ],
           "chosen_at": "2026-11-14T05:58:42.016Z"
+        },
+        "Trên đồng bằng có ruộng đồng, làng xóm và phố xá.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [],
+          "heard": [
+            "trên đồng bằng có ruộng đồng làng xóm và phố xá",
+            "trên đồng bằng có ruộng đồng làng xóm và phố xá"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-11-27T13:16:28.046Z"
         },
         "Trú dưới gốc cây to": {
           "variant": 3,
@@ -54036,6 +54192,27 @@
           ],
           "chosen_at": "2026-11-12T09:13:38.801Z"
         },
+        "Đáp án là thằn lằn. Thằn lằn có vảy.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "đáp án là thằng lằn thằng lằn có vẫy",
+            "đáp án là thằng lằn thằng lằn có vẫy"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-11-27T13:51:07.838Z"
+        },
         "Đáp án là thằn lằn. Thằn lằn thích nắng.": {
           "variant": 0,
           "flags_before": [
@@ -57390,6 +57567,27 @@
             4
           ],
           "chosen_at": "2026-11-10T02:15:02.164Z"
+        },
+        "Đúng rồi! Thằn lằn có da khô phủ vảy.": {
+          "variant": 0,
+          "flags_before": [
+            "asr"
+          ],
+          "flags_after": [
+            "asr"
+          ],
+          "heard": [
+            "đúng rồi thằng lằn có da khô phủ vẫy",
+            "đúng rồi thằng lằn có da khô phủ vẫy"
+          ],
+          "tried": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "chosen_at": "2026-11-27T13:51:07.838Z"
         },
         "Đúng rồi! Thằn lằn là bò sát. Da thằn lằn có vảy.": {
           "variant": 0,

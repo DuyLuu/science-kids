@@ -47,8 +47,8 @@ ids: điền UUID vào các dòng "id:" còn trống (frontmatter và ngay dư�
 const IMAGES_USAGE = `Cách dùng (ảnh, SK-033):
   node src/cli.ts images search <file bài .md hoặc thư mục chủ đề>... [--key <khoá hình>]... [--per-image <n>] [--refresh]
                                 [--sources commons,openverse] [--out <thư mục>] [--images <thư mục>] [--content-root <thư mục>]
-  node src/cli.ts images fetch <file chọn ảnh .json hoặc thư mục>... [--force] [--larger] [--cache <thư mục>]
-  node src/cli.ts images check <file chọn ảnh .json hoặc thư mục>... [--cache <thư mục>]
+  node src/cli.ts images fetch <file chọn ảnh .json hoặc thư mục>... [--force] [--larger] [--cache <thư mục>] [--rules <file>]
+  node src/cli.ts images check <file chọn ảnh .json hoặc thư mục>... [--cache <thư mục>] [--rules <file>]
   Từ gốc repo: npm --prefix tools/content-cli run images -- search content/discoverer/be-mat-trai-dat/01-dat-va-nuoc-tren-trai-dat.md
 
 search: với mỗi Image của bài, tìm ảnh trên Wikimedia Commons và Openverse theo "Từ khoá tìm ảnh (EN): …" trong brief
@@ -77,7 +77,8 @@ check: như phần cảnh báo cuối lượt của fetch, trên ảnh đã có 
   --force              tải và kiểm lại cả ảnh đã có trong cache
   --larger             (SK-069) tải lại bản Commons lớn hơn cho ảnh đã có trong cache mà crop làm cạnh dài dưới 1000 px
                        (ảnh tải mới thì luôn theo luật này); chạy từng chủ đề để tránh HTTP 429
-  --cache <thư mục>    cache ảnh, mặc định content/.images`;
+  --cache <thư mục>    cache ảnh, mặc định content/.images
+  --rules <file>       (fetch, check) luật đọc markdown và authoring.image_max_per_run, mặc định content/rules.json`;
 
 const UI_VOICE_USAGE = `Cách dùng (chữ giao diện có giọng, SK-059):
   node src/cli.ts ui-voice build [--source <file>] [--out <thư mục>] [--lang en,vi] [--force] [--no-review]
@@ -357,6 +358,7 @@ async function main(): Promise<number> {
                 force: { type: "boolean", default: false },
                 larger: { type: "boolean", default: false },
                 cache: { type: "string" },
+                rules: { type: "string" },
                 help: { type: "boolean", short: "h", default: false },
               },
       });
@@ -378,7 +380,12 @@ async function main(): Promise<number> {
     if (sub === "check") {
       const { runImagesCheck } = await import("./images/check.ts");
       const { DEFAULT_IMAGE_CACHE_DIR } = await import("./images/cache.ts");
-      return runImagesCheck({ inputs: positionals.map(fromUser), cacheDir: typeof values.cache === "string" ? fromUser(values.cache) : DEFAULT_IMAGE_CACHE_DIR, display: shown });
+      return runImagesCheck({
+        inputs: positionals.map(fromUser),
+        cacheDir: typeof values.cache === "string" ? fromUser(values.cache) : DEFAULT_IMAGE_CACHE_DIR,
+        display: shown,
+        rulesFile: typeof values.rules === "string" ? fromUser(values.rules) : DEFAULT_RULES_FILE,
+      });
     }
     if (sub === "fetch") {
       const { runImagesFetch } = await import("./images/fetch.ts");
@@ -391,6 +398,7 @@ async function main(): Promise<number> {
         http: nodeHttp,
         quotaFile,
         display: shown,
+        rulesFile: typeof values.rules === "string" ? fromUser(values.rules) : DEFAULT_RULES_FILE,
       });
     }
     const perImage = Number(values["per-image"]);

@@ -13,7 +13,7 @@
     "Kết quả là một mảng dài bằng key_points: phần tử i là chỉ số ô Học của ý chính thứ i, hoặc null khi không còn ô nào. Thẻ Tổng kết của ý i lấy ảnh của ô đó (LessonRecap.recap).",
     "Bốn bước (chép từ chú thích Swift): 1. tách từ EN: chữ thường, chỉ chuỗi a–z, bỏ từ ≤ 2 chữ cái và từ dừng (xét trước khi cắt đuôi), rồi cắt đuôi đầu tiên trong ies (→ y), es, s, ed, ing mà còn lại ít nhất 3 chữ, rồi cắt e cuối khi còn hơn 3 chữ. 2. điểm (ý i, ô j) = số từ chung giữa ý và label + \" \" + sentence của ô. 3. cặp có điểm ≥ 2 và (j = i, hoặc điểm lớn hơn điểm của ô i với ý i), sắp theo điểm giảm dần, rồi |i − j| tăng dần, rồi i tăng dần, rồi j GIẢM dần; lấy lần lượt, mỗi ý một lần, mỗi ô một lần. 4. ý còn lại lấy ô i nếu chưa ai lấy, nếu không thì ô trống đầu tiên; hết ô thì null.",
     "derived.key_point_scores là ma trận điểm của bước 2 (hàng = ý chính, cột = ô Học). Harness bỏ qua; đây là số mà cờ --key-points của validate phải in ra và là cơ sở của cảnh báo \"không ô nào chung đủ hai từ\" (SK-069 mục 7). run-reference.mjs tính lại ma trận này.",
-    "derived.key_point_warnings là kết quả mong đợi của hai cảnh báo key_point_picture (SK-069 mục 7, Quyết định 5 và 8), tính trên ma trận điểm chứ không suy từ kết quả ghép: no_shared_words là các ý chính i có max_j S[i][j] < 2; same_best_group là các ô mà từ hai ý trở lên cùng nhắm tới, ô tốt nhất của ý i là ô của cặp (i, j) đứng đầu danh sách cặp đã lọc và sắp ở bước 3 (ý không có cặp nào thì không xét). Chỉ số ý chính và chỉ số ô đều tính từ 0. Theo SK-069 Quyết định 8, trường này chỉ ghi ở ba case 005, 010, 011; cảnh báo của 11 case còn lại không ghi trong file mà do run-reference.mjs in ra (case 004 ý 0,1,2 · 007 ý 0 · 013 ý 1 nổ no_shared_words; chỉ 010 nổ same_best_group). check-vectors.mjs tính lại từ ma trận điểm, run-reference.mjs tính lại từ chữ EN: hai đường độc lập.",
+    "derived.key_point_warnings là kết quả mong đợi của hai cảnh báo key_point_picture (SK-069 mục 7, Quyết định 5 và 8), tính trên ma trận điểm chứ không suy từ kết quả ghép: no_shared_words là các ý chính i có max_j S[i][j] < 2; same_best_group là các ô mà từ hai ý trở lên cùng nhắm tới, ô tốt nhất của ý i là ô của cặp (i, j) đứng đầu danh sách cặp đã lọc và sắp ở bước 3 (ý không có cặp nào thì không xét). Chỉ số ý chính và chỉ số ô đều tính từ 0. Theo SK-069 Quyết định 8, trường này trước ghi ở ba case 005, 010, 011; *(27/11, tester đợt 3, SK-069 Quyết định 12)* ghim thêm ba case nổ cảnh báo còn lại: 004 (no_shared_words ý 0,1,2), 007 (ý 0), 013 (ý 1). Sáu case có trường này là đủ mọi case nổ cảnh báo; tám case còn lại không nổ cảnh báo nào, run-reference.mjs vẫn tính lại cả 14. check-vectors.mjs tính lại từ ma trận điểm, run-reference.mjs tính lại từ chữ EN: hai đường độc lập.",
     "Mọi expected trong file được chạy lại bằng chính mã Swift: trích nguyên văn enum KeyPointPictures từ LessonRecap.swift, biên dịch bằng swiftc và chạy qua tất cả case (tester, 27/11). Vector không mô tả cảnh báo của validate; cảnh báo là việc của content-cli dựa trên mảng này và ma trận điểm."
   ],
   "default_rules": {
@@ -93,7 +93,8 @@
       },
       "expected": [null,null,null],
       "derived": {
-        "key_point_scores": [[],[],[]]
+        "key_point_scores": [[],[],[]],
+        "key_point_warnings": {"no_shared_words":[0,1,2],"same_best_group":[]}
       }
     },
     {
@@ -133,7 +134,8 @@
       },
       "expected": [0,2],
       "derived": {
-        "key_point_scores": [[0,0,0],[2,0,2]]
+        "key_point_scores": [[0,0,0],[2,0,2]],
+        "key_point_warnings": {"no_shared_words":[0],"same_best_group":[]}
       }
     },
     {
@@ -213,7 +215,8 @@
       },
       "expected": [1,0],
       "derived": {
-        "key_point_scores": [[0,3],[1,0]]
+        "key_point_scores": [[0,3],[1,0]],
+        "key_point_warnings": {"no_shared_words":[1],"same_best_group":[]}
       }
     },
     {

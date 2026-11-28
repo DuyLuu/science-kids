@@ -41,7 +41,7 @@ import {
 } from "../images/selection.ts";
 import { duplicateKeys, imageRefs } from "../images/slots.ts";
 import { aspectWarnings, aspectWarningText, loadSlotTable, type AspectSource, type SizedRef, type SlotTable } from "../images/aspect.ts";
-import { usageCountsText, usedImage } from "../images/aspect-report.ts";
+import { countUsageWarning, usageCountsText, usedImage } from "../images/aspect-report.ts";
 import { imageMaxPerRun, imageUsageWarnings, usageWarningText, type UsedImage } from "../images/usage.ts";
 import { AGE_GROUPS, authoringOf, loadRules, type Rules } from "./rules.ts";
 
@@ -438,9 +438,7 @@ export async function runBuild(options: BuildOptions): Promise<number> {
       for (const warning of archived ? [] : imageUsageWarnings(input.data, ageGroup, used, slotTable, maxPerRun)) {
         usageLines.push(`${input.display} ${warning.pointer} ${usageWarningText(lessonName, warning)}`);
         const topicSlug = String(topic.data.slug);
-        const counts = usageByTopic.get(topicSlug) ?? new Map<string, number>();
-        counts.set(warning.code, (counts.get(warning.code) ?? 0) + 1);
-        usageByTopic.set(topicSlug, counts);
+        usageByTopic.set(topicSlug, countUsageWarning(usageByTopic.get(topicSlug), warning));
       }
     }
     if (selection) {
