@@ -136,8 +136,20 @@
       "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha"
     },
     "q1.q1_starfish": {
-      "same_as": "q3.q3_starfish",
-      "lesson": "goi-ten-va-nhom-dong-vat/oc-bach-tuoc-va-con-vat-bien"
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Orange_sea_star_on_a_rock_beside_a_driftwood_log,_Agate_Beach,_Sue-meg_State_Park,_California.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/11/Orange_sea_star_on_a_rock_beside_a_driftwood_log%2C_Agate_Beach%2C_Sue-meg_State_Park%2C_California.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Orange sea star on a rock beside a driftwood log, Agate Beach, Sue-meg State Park, California",
+      "author": "Z3lvs",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0.1269,
+        "top": 0.273,
+        "width": 0.6562,
+        "height": 0.3939
+      },
+      "note": "SK-043 (designer 13/11): crop cho khung thẻ 3 lựa chọn 5:2, con vật nằm trọn trong khung."
     },
     "q1.q1_frog": {
       "same_as": "q1.q1_frog",

@@ -20,17 +20,20 @@ en: I can tell how a year's weather changes.
 vi: Em kể được thời tiết đổi ra sao trong một năm.
 > Trạng thái: **nháp do AI soạn (content-editor), chưa duyệt.** Ngày 17/11/2026. Ticket SK-050. Mọi dòng `id:` để trống; chạy `ids` sau bài 5 (Khởi động trỏ bài 5 và bài 2 của chủ đề này).
 > Chủ đề mới, không bám sườn lesson nào (`_topic.md` mục Nguồn). Mục tiêu tám từ EN (lệch đề xuất PM, đã ghi ở `_topic.md` mục Lệch).
-> Bài tổng kết (`review`): gom bài 1 tới 5. Đặt hai cách chia mùa cạnh nhau (miền Bắc bốn mùa, miền Nam mùa mưa và mùa khô), nói mùa quay lại mỗi năm, và mặc theo mùa. Không dạy vì sao có mùa; không nói "mùa đông ngày càng ấm" (để dành Scientist số mười sáu).
+> Bài tổng kết (`review`): gom bài 1 tới 5. Đặt hai cách chia mùa cạnh nhau (có nơi bốn mùa, có nơi mùa mưa và mùa khô; trước SK-075 nói theo miền Bắc, miền Nam), nói mùa quay lại mỗi năm, và mặc theo mùa. Không dạy vì sao có mùa; không nói "mùa đông ngày càng ấm" (để dành Scientist số mười sáu).
 > Sửa `same_weather_all_year` ở ý chính một, bốn ô Học, kệ Chơi (ba mùa, ba kiểu đồ) và câu q6 (gắn key).
+> SK-075 (27/11, nháp AI, G5; file mở vì là hệ quả của bài 2, 4): hai ô "North", "South" thành "Four seasons", "Rainy and dry": hai cách chia mùa nói như ý chung của thế giới (có nơi bốn mùa, có nơi ấm áp có mùa mưa và mùa khô), không chia theo miền Việt Nam. Hai nhóm kệ Chơi bỏ chữ miền. Gộp cùng lượt (luật 2 SK-074): ba ý chính đều bị máy báo `no_shared_words` (27/11); sửa câu chính ô "Again and again" và ý chính ba để ghép đúng ô.
 
 ## Ý chính
 1.en: The weather changes with the seasons.
 1.vi: Thời tiết thay đổi theo mùa.
 2.en: The seasons come back every year.
 2.vi: Năm nào các mùa cũng quay lại.
-3.en: We dress to suit each season.
-3.vi: Mỗi mùa mình mặc cho hợp.
-> Chữ chốt ở `_topic.md`. Từ cụ thể tới trừu tượng: thời tiết đổi theo mùa ở hai miền (bé thấy được), rồi mùa quay vòng, rồi việc bé làm theo mùa (mặc đồ). Ý chính ba quay về điều cụ thể để bài kết thúc bằng việc bé tự làm được.
+3.en: We dress for hot days and cold days.
+3.vi: Ngày nóng, ngày lạnh, mình mặc khác nhau.
+> Chữ chốt ở `_topic.md`. Từ cụ thể tới trừu tượng: thời tiết đổi theo mùa ở hai kiểu nơi (bé thấy được), rồi mùa quay vòng, rồi việc bé làm theo mùa (mặc đồ). Ý chính ba quay về điều cụ thể để bài kết thúc bằng việc bé tự làm được.
+> SK-075 (27/11): ý chính ba cũ "We dress to suit each season." · "Mỗi mùa mình mặc cho hợp." không chung từ nào với ô "Clothes"; câu mới chung `hot`, `day`, `cold`. Tám từ EN. Lời nhắn `balanced` của khay giữ "We dress to suit each season." (đúng với mọi bộ ba đạt).
+> Ghép ý chính (theo `validate --key-points` 28/11): ý một ghép ô "Four seasons" (chung `weather`, `season`), ý hai ghép ô "Again and again" (chung `com`, `back`, `year`), ý ba ghép ô "Clothes" (chung `hot`, `day`, `cold`). Ô "Rainy and dry" không có ý chính.
 
 ## Khởi động
 
@@ -124,7 +127,7 @@ feedback_true.vi: Con mèo thích ăn cá.
 
 ## Học
 
-> Bốn ô, theo `_topic.md` mục Bài 6: hai miền (bốn mùa; mùa mưa và mùa khô), quần áo theo mùa, mùa quay lại. Hai ô đầu đặt hai cách chia cạnh nhau; không nói "Việt Nam có bốn mùa" hay "Việt Nam có hai mùa".
+> Bốn ô, theo `_topic.md` mục Bài 6: hai kiểu nơi (bốn mùa; mùa mưa và mùa khô), quần áo theo mùa, mùa quay lại. Hai ô đầu đặt hai cách chia cạnh nhau; không nói "Việt Nam có bốn mùa" hay "Việt Nam có hai mùa". SK-075 (27/11): hai ô đầu thôi gọi theo miền.
 > Chữ dạy trước cho Quiz: câu chính và ví dụ hai ô Clothes (q1, q4); câu chính ô Again and again (q2, q5); ví dụ hai ô North (q3: thu mát; lá vàng đã dạy ở bài 3); ví dụ ô North và ô South (q6). Từ SK-070 lô 2 ví dụ không còn được đọc; xem dòng `>` dưới (mỗi câu vẫn có câu chính hay hình để dựa).
 > Không bản đồ, không chữ, không người nhìn rõ mặt.
 > SK-070 lô 2 (26/11, nháp AI): mỗi ô có thêm `fact`; ô có `fact` thì app không đọc `examples`. Không câu nào chỉ dựa vào ví dụ: q1, q4 dựa vào câu chính và hình ô "Clothes"; q2, q5 vào câu chính ô "Again and again"; q3 vào ô "Autumn" bài 3 (câu chính "cool, with blue skies", `fact` lá vàng); q6 vào câu chính hai ô "North", "South" và hình bốn mùa. Ví dụ "thu mát, đông lạnh" (ô "North") và "ấm quanh năm" (ô "South") không còn được đọc; `feedback_true` câu q6 bài 4 vẫn nói "warm all year" sau khi bé chọn. Câu w2 ("Summer days are short.", ôn bài 2) không còn ví dụ "it gets dark late" để dựa: bé dựa vào ý chính ba bài 2 (Tổng kết) và câu chính ô "Short days" bài 3 (app không đọc câu ví dụ từ vựng). Bảng hệ quả ở SK-070 mục "Content-editor lô 2".
@@ -138,15 +141,16 @@ prompt.vi: Chạm từng hình
 complete_when: all_seen
 
 #### group explore_north
-label.en: North
-label.vi: Miền Bắc
+label.en: Four seasons
+label.vi: Bốn mùa
 color: nau_dat
-sentence.en: The north has four seasons.
-sentence.vi: Miền Bắc có bốn mùa.
+sentence.en: In some places, the weather has four seasons.
+sentence.vi: Có nơi, thời tiết một năm có bốn mùa.
 fact.en: Some winters are colder than a freezer!
 fact.vi: Có nơi mùa đông còn lạnh hơn cả ngăn đá tủ lạnh!
 > [CẦN KIỂM] Ngăn đá tủ lạnh để khoảng âm mười tám độ C; ở những nơi rất lạnh (ví dụ vùng Alaska, Siberia) mùa đông thường lạnh hơn mức đó. Nguồn (đã mở 26/11): US Food and Drug Administration, "Are You Storing Food Safely?", https://www.fda.gov/consumers/consumer-updates/are-you-storing-food-safely ("The freezer temperature should be 0° F (-18° C)."); National Weather Service Fairbanks, "January temperature rankings" (PDF), https://www.weather.gov/media/afg/climate/Fairbanks_Rankings_Temp_Jan.pdf ("Normal Temperature: -7.9", độ F, tức khoảng âm hai mươi hai độ C). Ghép hai trang, cả hai đỡ đủ phần của mình.
 > So với vật bé quen (ngăn đá, như gợi ý câu w1 bài 1). Ví dụ chung của thế giới (G5), không nói miền Bắc có tuyết. Luật 7: hình bốn mùa, không thấy nơi rất lạnh.
+> SK-075 (27/11, G5): nhãn cũ "North" · "Miền Bắc", câu chính cũ "The north has four seasons." · "Miền Bắc có bốn mùa.". Key ô giữ `explore_north` (key không đổi). Câu mới tám từ EN, có "weather" để ý chính một ghép đúng ô này; chữ in với `fact` mười bốn từ. `fact` "Some winters…" vẫn khớp (nơi có bốn mùa có mùa đông). Ví dụ ba (không đọc) thêm Luân Đôn.
 image.brief: Dùng lại hình `explore_seasons` ở bài `thoi-tiet-va-cac-mua/mua-xuan-va-mua-he`.
 image.alt.en: Four pictures from one year
 image.alt.vi: Bốn hình trong một năm
@@ -154,17 +158,17 @@ examples.1.en: warm spring, hot summer
 examples.1.vi: xuân ấm, hè nóng
 examples.2.en: cool autumn, cold winter
 examples.2.vi: thu mát, đông lạnh
-examples.3.en: like Hanoi
-examples.3.vi: như Hà Nội
+examples.3.en: like Hanoi or London
+examples.3.vi: như Hà Nội hay Luân Đôn
 > Hình gốc là hình ghép bốn ô ở bài 2 (bảng `_topic.md` ghi "ghép, không tìm"), nên brief dùng lại không có dòng từ khoá (nếu có, máy coi là phần cần tìm mới).
-> Màu `nau_dat` trùng nhóm "Winter in the north" ở kệ Chơi.
+> Màu `nau_dat` trùng nhóm "Cold winter" (trước SK-075 "Winter in the north") ở kệ Chơi.
 
 #### group explore_south
-label.en: South
-label.vi: Miền Nam
+label.en: Rainy and dry
+label.vi: Mùa mưa, mùa khô
 color: cham
-sentence.en: The south has rainy and dry seasons.
-sentence.vi: Miền Nam có mùa mưa và mùa khô.
+sentence.en: Some warm places have rainy and dry seasons.
+sentence.vi: Có nơi ấm áp một năm có mùa mưa và mùa khô.
 fact.en: Snails like damp, wet places.
 fact.vi: Những chú ốc sên thích nơi ẩm ướt.
 > [CẦN KIỂM] Ốc sên trên cạn ưa chỗ ẩm, mát, bò dễ hơn trên mặt ướt. Nguồn (đã mở 26/11): Missouri Department of Conservation, "Land Snails and Slugs", https://mdc.mo.gov/discover-nature/field-guide/land-snails-slugs ("land snails are sensitive to dry conditions, so they are usually found in moist, shady, cool locations"); BBC Science Focus, "Why do so many snails appear on pavements?", https://www.sciencefocus.com/nature/why-do-so-many-snails-appear-on-pavements/ ("Snails find it much easier to move on wet surfaces than dry ones.").
@@ -176,10 +180,11 @@ examples.1.en: warm all year
 examples.1.vi: ấm quanh năm
 examples.2.en: rain in the afternoon
 examples.2.vi: mưa vào buổi chiều
-examples.3.en: like Ho Chi Minh City
-examples.3.vi: như Thành phố Hồ Chí Minh
+examples.3.en: like Ho Chi Minh City or northern Australia
+examples.3.vi: như Thành phố Hồ Chí Minh hay miền bắc nước Úc
+> SK-075 (27/11, G5): nhãn cũ "South" · "Miền Nam", câu chính cũ "The south has rainy and dry seasons." · "Miền Nam có mùa mưa và mùa khô.". Key ô giữ `explore_south`. Câu mới là ý chính một bài 4 (bài ôn nhắc lại), tám từ EN; chữ in với `fact` mười ba từ. Ví dụ ba (không đọc) thêm miền bắc nước Úc.
 > Hình ghép mới của bài này (một trong ba hình ghép của chủ đề, `_topic.md` Quy ước hình số một). Brief không có dòng `Từ khoá tìm ảnh (EN)` vì cả hai phần là hình dùng lại; chỉ hai key của hai phần nằm trong backtick.
-> [CẦN KIỂM] Miền Nam ấm quanh năm; mưa mùa mưa thường tới buổi chiều (như bài 4).
+> [CẦN KIỂM] Nơi có mùa mưa, mùa khô (miền Nam Việt Nam, miền bắc nước Úc) ấm quanh năm; mưa mùa mưa thường tới buổi chiều (như bài 4).
 
 #### group explore_clothes
 label.en: Clothes
@@ -207,8 +212,8 @@ examples.3.vi: nón cho ngày nắng
 label.en: Again and again
 label.vi: Lại về
 color: gi_dong
-sentence.en: Peach trees bloom again every spring.
-sentence.vi: Mùa xuân nào hoa đào cũng lại nở.
+sentence.en: Spring comes back every year.
+sentence.vi: Năm nào mùa xuân cũng quay lại.
 fact.en: Many swallows come back to old nests.
 fact.vi: Nhiều chú chim én bay về tổ cũ.
 > [CẦN KIỂM] Nhiều chim én quay về chỗ làm tổ cũ năm này qua năm khác, có khi dùng lại tổ cũ. Nguồn (đã mở 26/11): Rutgers Cooperative Extension, FS1378, https://extension.rutgers.edu/FS1378/ ("individuals often return to the same nesting sites year after year."); US Fish & Wildlife Service, "Nuisance swallows", https://fws.gov/story/nuisance-swallows ("they may use old nests" · "old nests can be reused … before the birds arrive from winter migration"). Nguồn nói én ở Bắc Mỹ. **Đỡ một phần** (tester lô 2 góp ý 8): trang mở được cho máy (Rutgers) nói "nesting sites", chữ "old nests" chỉ ở trang FWS chặn máy; người duyệt mở FWS bằng trình duyệt.
@@ -223,7 +228,8 @@ examples.2.en: after winter, spring again
 examples.2.vi: hết đông lại đến xuân
 examples.3.en: rain every rainy season
 examples.3.vi: mùa mưa nào cũng có mưa chiều
-> Ảnh hoa đào thay "vòng mùa" (không có ảnh thật cho vòng mùa; `_topic.md` mục Lệch). Ví dụ một nhắc miền Bắc, ví dụ ba nhắc miền Nam bằng ý mùa mưa.
+> Ảnh hoa đào thay "vòng mùa" (không có ảnh thật cho vòng mùa; `_topic.md` mục Lệch). Ví dụ một nhắc nơi có bốn mùa, ví dụ ba nhắc nơi có mùa mưa.
+> SK-075 (27/11): câu chính cũ "Peach trees bloom again every spring." · "Mùa xuân nào hoa đào cũng lại nở." không chung từ nào với ý chính hai (`no_shared_words`). Câu mới năm từ EN, chung `com`, `back`, `year`; chữ in với `fact` mười hai từ. Ảnh cành hoa đào vẫn là dấu hiệu mùa xuân bé học ở bài 2 (luật 7: câu không tả ảnh). `fact` chim én giữ (ví dụ nơi khác, G5). Câu q5 ("Peach trees bloom again. Which season is back?", DOK 2) nay là suy luận thật: hoa đào nở mùa xuân (bài 2) cộng ý mùa quay lại; trước đây câu chính ô này gần như là đáp án. Câu q2 (DOK 1) nhớ lại câu chính này.
 
 ### new_words
 id: 56255473-356e-403e-8e54-5d4144559a1a
@@ -235,7 +241,7 @@ term_keys: change, warm
 
 ## Chơi
 
-> Bé chọn ba món hợp với các mùa; kệ có đồ mùa đông miền Bắc (áo khoác, khăn len), mùa hè (nón lá, áo cộc tay), mùa mưa miền Nam (áo mưa, ủng cao su). Đạt khi khay có đủ ba món đúng (SK-072, `fill_no_limit`: không cần mỗi mùa một món; áo khoác, khăn len, nón lá vẫn đạt). Đồ không liên quan thời tiết không vào khay: nó trượt về kệ và app đọc `has_limited`.
+> Bé chọn ba món hợp với các mùa; kệ có đồ mùa đông lạnh (áo khoác, khăn len), mùa hè (nón lá, áo cộc tay), mùa mưa (áo mưa, ủng cao su). Đạt khi khay có đủ ba món đúng (SK-072, `fill_no_limit`: không cần mỗi mùa một món; áo khoác, khăn len, nón lá vẫn đạt). Đồ không liên quan thời tiết không vào khay: nó trượt về kệ và app đọc `has_limited`.
 > SK-072 (25/11): bỏ "đủ nhóm" làm Chơi **mất một phần ý của bài ôn** (chọn đồ cho cả ba mùa; ý chính một "thời tiết thay đổi theo mùa"). Ý chính ba ("We dress to suit each season") vẫn còn: món nào trên khay cũng là đồ của một mùa, khác hai bẫy. `prompt` cũ "Pick clothes for three seasons" · "Chọn đồ cho ba mùa" và `balanced` cũ "Great! You are ready for every season." · "Tuyệt! Mùa nào em cũng sẵn sàng." sai khi khay thiếu một mùa; đổi cả hai. Đã báo trong ticket SK-072.
 > Món bẫy là cái gối (mềm như khăn len) và quả bóng (đồ chơi ngoài trời), như bài 1. Kệ tám món, toàn ảnh dùng lại.
 > Lời nhắn `has_limited` đúng với cả hai món bẫy (`_topic.md` mục Phần Chơi).
@@ -257,8 +263,8 @@ messages.has_limited.vi: Món này không giúp gì khi nắng, mưa hay lạnh.
 > SK-072 (25/11): `success_when` đổi sang `fill_no_limit`; bỏ `messages.full` và ba `messages.missing.*`. Đổi `prompt`, `start` (cũ "Find one thing for each season." · "Em tìm cho mỗi mùa một món nhé.") và `balanced` (ghi chú ở mục Chơi). `balanced` mới đúng chữ ý chính ba, đúng với mọi bộ ba đạt. Sinh lại sáu clip (`prompt`, `start`, `balanced`, EN và VI).
 
 #### group tray_north_winter
-label.en: Winter in the north
-label.vi: Mùa đông miền Bắc
+label.en: Cold winter
+label.vi: Mùa đông lạnh
 color: nau_dat
 role: required
 
@@ -269,8 +275,8 @@ color: vang_hoe
 role: required
 
 #### group tray_south_rain
-label.en: Rainy season in the south
-label.vi: Mùa mưa miền Nam
+label.en: Rainy season
+label.vi: Mùa mưa
 color: cham
 role: required
 
@@ -280,7 +286,7 @@ label.vi: Không dùng khi nắng, mưa hay lạnh
 color: do_son
 role: limit
 > Nhãn `limit` dạng "Not for …" như bài 1 (đồ không liên quan thời tiết, không có cách nói khẳng định ngắn; `_topic.md` mục Phần Chơi).
-> Nhãn hai nhóm mùa có tên miền, khớp hai ô North, South. Nhóm "Summer" không ghi miền (hoa phượng, nắng nóng mùa hè có ở cả hai miền).
+> SK-075 (27/11, G5): nhãn hai nhóm mùa thôi ghi miền. Cũ: "Winter in the north" · "Mùa đông miền Bắc", "Rainy season in the south" · "Mùa mưa miền Nam". Mới: "Cold winter" · "Mùa đông lạnh", "Rainy season" · "Mùa mưa". Key nhóm giữ (`tray_north_winter`, `tray_south_rain`). Chỉ sửa chữ, không đổi cấu trúc khay (SK-071 bước 2 sẽ thay khay).
 
 #### item tray_coat
 label.en: Coat
@@ -583,7 +589,7 @@ feedback_true.vi: Mỗi hình là một mùa khác nhau.
 > Câu misconception (`same_weather_all_year`), bằng hình, DOK 2: bé còn nghĩ "cả năm như nhau" sẽ chạm Đúng. Bé áp ý chính một vào bốn dấu hiệu đã học. Câu chỉ kiểm một việc.
 > Hình ghép bốn mùa (đúng vật được nói tới: một năm). Gợi ý trỏ tới bằng chứng nhìn thấy; phản hồi tả hình, không lặp gợi ý.
 > `explanation_correct` là đúng câu `correction` ở `_topic.md`, đứng một mình cho thẻ "Ý sai → Ý đúng".
-> Câu hỏi nói "the weather" chung, hình là bốn mùa miền Bắc; miền Nam (mùa mưa, mùa khô) cũng làm câu này sai, đã dạy ở ô South.
+> Câu hỏi nói "the weather" chung, hình là bốn mùa; nơi có mùa mưa, mùa khô cũng làm câu này sai, đã dạy ở ô "Rainy and dry" (trước SK-075 là ô "South").
 
 ## Từ vựng
 
@@ -668,7 +674,7 @@ image.alt.vi: Chiếc đèn ông sao bằng giấy đỏ
   - bài 4 `mua-mua-va-mua-kho`: `explore_rainy_season`, `explore_dry_season` (hình ghép ô South).
 - **Ảnh dùng lại từ chủ đề khác:** *Gọi tên và nhóm động vật* bài một `w1` (hàng rào tre: hình câu w1, q1, q3, q4, q5), `w1_hat` (nón lá, kệ Chơi; designer kiểm có trông như đồ chơi không, `_topic.md` Đề xuất designer ý 2), bài tám `q3` (bãi biển, w1); *Khủng long* `trai-dat-rat-lau-ve-truoc` `w1_buffalo` (w3). Quả bóng kệ Chơi từ 18/11 dùng `tray_ball` bài 1, không dùng `q1_ball` của *Sinh vật sống ở đâu?* nữa (ảnh có chữ nhãn hiệu). Lá vàng q3 dùng ảnh mới của chủ đề, gốc ở bài 3 `q4_yellow` (18/11).
 - **Khung cần kiểm:** q4 ba áo cắt vuông cùng cỡ, cùng kiểu nền, thấy rõ độ dày khác nhau (áo khoác phồng, áo tay dài mỏng vừa, áo cộc tay); q5 ba ảnh cảnh (lộc non chụp gần, hàng cây trời thu, phố mùa đông trong sương mù) phải khác hẳn bằng mắt; q3 ba ảnh khác màu rõ.
-- **Màu:** Học: North `nau_dat`, South `cham`, Clothes `vang_hoe`, Again and again `gi_dong`. Chơi: Mùa đông miền Bắc `nau_dat`, Mùa hè `vang_hoe`, Mùa mưa miền Nam `cham`, Không dùng khi nắng, mưa hay lạnh `do_son`.
+- **Màu:** Học: Four seasons (key `explore_north`) `nau_dat`, Rainy and dry (key `explore_south`) `cham`, Clothes `vang_hoe`, Again and again `gi_dong`. Chơi: Mùa đông lạnh `nau_dat`, Mùa hè `vang_hoe`, Mùa mưa `cham`, Không dùng khi nắng, mưa hay lạnh `do_son`.
 
 ## Ghi chú cho dev
 

@@ -11,14 +11,16 @@ ai_draft: true
 ---
 
 ## Tiêu đề
-en: Plains and rice fields
-vi: Đồng bằng và ruộng lúa
+en: Plains
+vi: Đồng bằng
 > Giữ đúng tên ở `content/syllabus.json` (key `new-mountains-rivers-and-seas`, bài số ba). `id` là `lesson_id` của danh mục.
+> SK-075 (27/11, nháp AI, G2, G5; PM chốt theo đề xuất, Quyết định 3): tên cũ "Plains and rice fields" · "Đồng bằng và ruộng lúa". Tên mới gọi đúng địa hình bài dạy, theo khuôn tên một từ như bài 6 "Caves" · "Hang động". Slug `dong-bang-va-ruong-lua`, `id`, số bài giữ (slug là khoá nội bộ). Phiên chính sửa `content/syllabus.json`; PM sửa `syllabus.md`.
 
 ## Mục tiêu
 en: I can tell what a plain looks like.
 vi: Em nhận ra được đồng bằng.
 > Trạng thái: **nháp do AI soạn (content-editor), chưa duyệt.** Ngày 19/11/2026. Ticket SK-058. Mọi dòng `id:` khác để trống.
+> SK-075 (27/11): Mục tiêu giữ (đã nói đồng bằng chung). Hệ quả: `content/syllabus.json` (tên bài), `_topic.md` (bảng bài, ghép ý chính), `04-song-va-ho.md` w1 và `06-hang-dong.md` w3 (trỏ bài này; không đổi chữ, căn cứ vẫn còn: ý chính một, câu chính ô Plain).
 > SK-058 khuyến nghị 8 (nguyên tắc N1, N5): trọng tâm là **đồng bằng**, một địa hình tự nhiên; ruộng lúa chỉ là hình quen để bé nhận ra đồng bằng. Không dạy trồng, cấy, gặt lúa (Discoverer #11 bài 4, lúa làm ví dụ; lộ trình 22/11). Không ruộng bậc thang ở bất kỳ chỗ nào (ruộng bậc thang nằm trên núi). Không phù sa, không vì sao có đồng bằng (Discoverer #10).
 
 ## Ý chính
@@ -26,9 +28,11 @@ vi: Em nhận ra được đồng bằng.
 1.vi: Đồng bằng là vùng đất rộng và bằng phẳng.
 2.en: Plains are often near big rivers.
 2.vi: Đồng bằng thường ở gần những con sông lớn.
-3.en: Rice fields, villages and towns are on plains.
-3.vi: Trên đồng bằng có ruộng lúa, làng xóm và phố xá.
+3.en: Farms, villages and towns are on plains.
+3.vi: Trên đồng bằng có ruộng đồng, làng xóm và phố xá.
 > Từ cụ thể tới trừu tượng: hình dáng đồng bằng, rồi đồng bằng nằm cạnh gì (sông), rồi trên đồng bằng có gì (ruộng, làng, phố). Ý chính ba mang ý sửa `plain_is_one_field`.
+> SK-075 (27/11, G2, G5): ý chính ba cũ "Rice fields, villages and towns are on plains." · "Trên đồng bằng có ruộng lúa, làng xóm và phố xá.". "Farms" · "ruộng đồng" là ý chung của thế giới (lúa ở châu Á, lúa mì ở đồng bằng Bắc Mỹ: `fact` ô "Rice fields"). Ruộng lúa giữ bên trong ô Học "Rice fields", câu w2, q3, kệ Chơi, từ `rice_field`, đứng cạnh `fact` "Many farms grow food on plains." (nguồn Mỹ) và ảnh đồng bằng Bali. Bảy từ EN.
+> Ghép ý chính sau SK-075 (theo `validate --key-points` 28/11): ý một → Plain (`plain`, `wide`, `flat`, `land`), ý hai → Near rivers (năm từ), ý ba → Villages and towns (`villag`, `town`, `plain`; ô Rice fields nay chỉ chung `plain`). Kết quả như cũ, ý ba nay thắng rõ hơn.
 > Ghép với ô Học (`KeyPointPictures.match`): ý 1 → Plain (bốn từ chung), ý 2 → Near rivers (năm), ý 3 → Villages and towns (ba: villag, town, plain; ô Rice fields cũng ba nhưng không hơn, máy chọn ô cùng thứ tự). Ô Rice fields không ghép. Lượt sửa 19/11 (tester n1): đổi chỗ hai ô cuối, Villages and towns lên thứ ba, để thẻ ôn ý chính ba có hình làng chứ không phải "một cánh đồng".
 > [CẦN KIỂM] "Đồng bằng thường ở gần sông lớn": đúng với hai đồng bằng lớn của Việt Nam (sông Hồng, sông Mê Kông); có đồng bằng ven biển nhỏ ở miền Trung. Bài nói "often" · "thường", không nói vì sao.
 
@@ -199,6 +203,7 @@ examples.2.vi: cò trắng tìm cá trên ruộng
 examples.3.en: green, then golden
 examples.3.vi: lúa xanh rồi chín vàng
 > Ruộng lúa là hình quen (SK-058 khuyến nghị 8). Ví dụ ba chỉ là màu nhìn thấy, không dạy gặt.
+> SK-075 (27/11, G5): ô giữ. Ruộng lúa là ví dụ bên trong ô Học (không còn ở tên bài, ý chính); `fact` "Many farms grow food on plains." là ví dụ nơi khác (đồng bằng Bắc Mỹ trồng lúa mì, nguồn USDA) đứng cạnh. `fact` không đổi (Quyết định 44 SK-070 đã chuẩn bị cho lượt này).
 > Lượt sửa 19/11 (tester C1): câu chính cũ "Green rice fields cover the plains." · "Ruộng lúa xanh phủ khắp đồng bằng." nói ruộng phủ kín đồng bằng, đá với câu q6 (`plain_is_one_field`). Ô chuyển xuống thứ tư (tester n1).
 > [CẦN KIỂM] Lúa nước cần ruộng phẳng, giữ được nước; cò trắng kiếm cá trên ruộng.
 

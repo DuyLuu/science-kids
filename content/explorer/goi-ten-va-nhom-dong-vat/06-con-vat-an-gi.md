@@ -24,11 +24,12 @@ vi: Em xếp nhóm được các con vật theo thức ăn của chúng.
 ## Ý chính
 1.en: Animals eat different foods.
 1.vi: Các con vật ăn những thức ăn khác nhau.
-2.en: Some eat only plants. Some eat meat.
-2.vi: Có con chỉ ăn thực vật. Có con ăn thịt.
+2.en: Herbivores eat only plants. Carnivores eat meat.
+2.vi: Con vật ăn thực vật chỉ ăn cây cỏ. Con vật ăn thịt ăn các con vật khác.
 3.en: Some animals eat both plants and meat.
 3.vi: Có con ăn cả thực vật lẫn thịt.
 > Từ cụ thể tới trừu tượng: thức ăn bé nhìn thấy, hai nhóm rõ ràng, rồi nhóm "cả hai" (khó hơn vì phải nghĩ hai điều cùng lúc). Tên nhóm VI "ăn thực vật", không "ăn cỏ" (bảng Tên gọi ở `_topic.md`).
+> Ghép ý chính (SK-071 đợt 4, sửa `same_best_group`; TEMPLATE luật 4): trước 27/11 ý hai ("Some eat only plants. Some eat meat.") và ý ba cùng nhắm ô "Eat both", vì ô đó có cả "plants" lẫn "meat". Ý hai gọi hai nhóm bằng hai từ mới của bài (herbivore, carnivore), ghép ô "Plant-eaters" (trâu gặm cỏ); ý không đổi. Ý một ghép ô "Different food", ý ba ghép ô "Eat both". Tính tay theo `key-points.ts`; phiên chính in `validate --key-points` để chốt.
 
 ## Khởi động
 
@@ -71,19 +72,20 @@ image.alt.en: A bamboo fence in a garden
 image.alt.vi: Hàng rào tre trước khu vườn
 hint.en: Look for dry skin with scales.
 hint.vi: Em tìm con có da khô phủ vảy nhé.
-explanation_correct.en: Yes! A crocodile has dry, scaly skin.
-explanation_correct.vi: Đúng rồi! Cá sấu có da khô phủ vảy.
-explanation_wrong.en: The answer is the crocodile. It has scales.
-explanation_wrong.vi: Đáp án là cá sấu. Cá sấu có vảy.
-> Ếch và cá sấu cùng sống ở bờ nước, cùng bốn chân; bé phải nhìn da (ý "lưỡng cư và bò sát là một" của sườn, gặp lại lần ba).
+explanation_correct.en: Yes! A lizard has dry, scaly skin.
+explanation_correct.vi: Đúng rồi! Thằn lằn có da khô phủ vảy.
+explanation_wrong.en: The answer is the lizard. It has scales.
+explanation_wrong.vi: Đáp án là thằn lằn. Thằn lằn có vảy.
+> Ếch và thằn lằn cùng nhỏ, cùng bốn chân; bé phải nhìn da (ý "lưỡng cư và bò sát là một" của sườn, gặp lại lần ba).
+> SK-077 phần C (đợt 4): đáp án đổi từ cá sấu sang thằn lằn (ảnh ô "Reptiles" bài ba). Ảnh cá sấu dùng bốn chỗ trong bài và hiện ba lần trong lượt (câu này, q3, q4). Cá sấu vẫn là thẻ Chơi, đáp án q3, lựa chọn q4.
 
-#### option w2_croc
+#### option w2_lizard
 correct: true
-label.en: crocodile
-label.vi: cá sấu
-image.brief: Dùng lại hình `q1_reptiles` ở bài `khung-long/khung-long-la-gi`. Từ khoá tìm ảnh (EN): Siamese crocodile basking riverbank side view
-image.alt.en: A crocodile on a riverbank
-image.alt.vi: Con cá sấu trên bờ sông
+label.en: lizard
+label.vi: thằn lằn
+image.brief: Dùng lại hình `w3_lizard` ở bài `khung-long/khung-long-la-gi`. Từ khoá tìm ảnh (EN): common sun skink Eutropis multifasciata on rock
+image.alt.en: A lizard on a rock
+image.alt.vi: Con thằn lằn trên hòn đá
 
 #### option w2_frog
 correct: false
@@ -176,7 +178,7 @@ examples.3.vi: voi ăn mía
 examples.4.en: a goat eats leaves
 examples.4.vi: dê ăn lá cây
 > [CẦN KIỂM] Voi ăn cỏ, lá, vỏ cây, mía, chuối (biên tập nhớ). Ví dụ ba cho thấy vì sao không gọi nhóm này là "ăn cỏ".
-> Hình gốc, dùng lại ở từ `herbivore` và thẻ thưởng. Không dùng ở câu hỏi nào (là bằng chứng của q1).
+> Hình gốc, dùng lại ở giỏ "Plant-eater" và từ `herbivore` (thẻ thưởng đổi sang ảnh trâu bên suối, SK-071 đợt 4), bài một (giỏ "Walks"), bài hai (thẻ Chơi, thẻ q4), bài năm (thẻ q4). Không dùng ở câu hỏi nào của bài này (là bằng chứng của q1).
 
 #### group explore_meat
 label.en: Meat-eaters
@@ -222,7 +224,7 @@ examples.2.vi: gà ăn thóc và giun
 examples.3.en: a duck eats rice and snails
 examples.3.vi: vịt ăn thóc và ốc
 > [CẦN KIỂM] Gà, vịt nhà ăn thóc, giun, ốc, côn trùng (ăn tạp; biên tập nhớ). Con người ăn tạp.
-> Hình gốc, dùng lại ở câu q4 (hình câu hỏi) và từ `omnivore`. Ảnh mâm cơm khó tìm không có người và chữ; nếu không có, designer báo để hỏi PM có cho phép `[hình vẽ]` riêng ô này không (ô Học được trộn loại hình, khác lựa chọn trong câu).
+> Hình gốc, dùng lại ở câu q4 (hình câu hỏi) và giỏ "Eats both" (SK-071 đợt 4; từ `omnivore` đổi sang ảnh bàn tay em bé). Ảnh mâm cơm khó tìm không có người và chữ; nếu không có, designer báo để hỏi PM có cho phép `[hình vẽ]` riêng ô này không (ô Học được trộn loại hình, khác lựa chọn trong câu).
 
 ### new_words
 id: 8613b660-7610-49a6-9366-cc21dd90b2d1
@@ -235,84 +237,50 @@ term_keys: herbivore, carnivore, omnivore
 
 ## Chơi
 
-> Bé chọn ba con vật thật; kệ có con ăn thực vật, con ăn thịt, con ăn tạp. Đạt khi khay có đủ ba con vật, không cần mỗi kiểu ăn một con (`fill_no_limit`, SK-072); vật không sống bị từ chối, không lên khay.
-> Dùng ngay ba ô Học. Món bẫy giống một nhóm: tượng sư tử đá trông như con thú ăn thịt; cánh diều hình chim trông như con cò. Bé phải nghĩ "thứ này có sống, có ăn không" trước khi xếp.
-> Gà, vịt ăn tạp; cò, cá sấu ăn thịt; trâu, thỏ ăn thực vật. Kệ tám món, toàn ảnh chụp.
+> Xếp vào giỏ (`sort_into_groups`, SK-071 bước 1, 27/11, nháp AI): bé xếp bốn con vào ba giỏ theo thức ăn: ăn thực vật (thỏ, voi), ăn thịt (cá sấu), ăn tạp (vịt). Thẻ sai không vào giỏ; xếp hết bốn thẻ là xong.
+> **Lấy lại ý chính của cả bài** (SK-072 làm mất): khay chỉ còn ý "con vật thật thì ăn"; giỏ lại là trò xếp ba kiểu ăn, đúng Mục tiêu "I can sort animals by what they eat" và `all_animals_eat_same`.
+> Ba ảnh giỏ là ba ảnh ô Học: trâu gặm cỏ (ô "Plant-eaters"), cò ngậm cá (ô "Meat-eaters"), đĩa cơm có rau và cá (ô "Eat both"). Ảnh nào cũng cho thấy thức ăn, nên bé so được con vật với thức ăn trên giỏ. Vì vậy thẻ đổi so với kệ cũ, để thẻ khác loài với ảnh giỏ:
+> - bỏ thẻ trâu (cùng loài ảnh giỏ "Plant-eater"), thêm thẻ voi: `fact` ô "Plant-eaters" nói "Rabbits and elephants eat only plants, too.";
+> - bỏ thẻ cò (cùng loài ảnh giỏ "Meat-eater"); cá sấu còn lại, `fact` ô "Meat-eaters" nói tới cá sấu;
+> - bỏ thẻ gà mái: câu q4 hỏi "con nào ăn cả thực vật lẫn thịt giống mình", đáp án gà mái. Bé xếp vịt vào giỏ "Ăn tạp", rồi ở câu q4 tự nghĩ sang con gà (vẫn là DOK 2, không nhớ lại đúng thẻ vừa xếp).
+> Bốn thẻ chia hai, một, một. Thêm thẻ ăn thịt thì đụng câu khác (mèo: câu q6 hỏi mèo ăn gì; cò: câu q5), nên để một.
+> **Bỏ hai món bẫy** (tượng sư tử đá, cánh diều; nhóm "Not alive"), theo Duy chốt 25/11. Ý phân biệt của bẫy cũ là "vật không sống thì không ăn". **Quiz bài này chưa có câu nào hỏi ý đó**: đề xuất ở SK-071 mục "Content-editor bước 1 (đợt 4)", không thêm câu.
 
 ### tray
 id: adf6dfd5-df6b-4484-92da-c144f03e183b
-type: build_tray
+type: sort_into_groups
 version: 1
-prompt.en: Pick three real animals
-prompt.vi: Chọn ba con vật thật
-capacity: 3
-success_when: fill_no_limit
-messages.start.en: Pick three. What does each one eat?
-messages.start.vi: Em chọn ba con nhé. Mỗi con ăn gì nhỉ?
-messages.balanced.en: Great! Animals eat different foods.
-messages.balanced.vi: Tuyệt! Các con vật ăn những thức ăn khác nhau.
-messages.has_limited.en: That one is not alive. It does not eat.
-messages.has_limited.vi: Thứ này không phải vật sống. Nó không ăn.
-> Lời nhắn `has_limited` đúng với cả hai món bẫy (sư tử đá, cánh diều).
-> SK-072: bỏ `messages.full`, `messages.missing.*`. `prompt` cũ "Pick three animals that eat differently" · "Chọn ba con vật ăn khác nhau" và `start` cũ "Plants, meat, or both? Pick one each." đòi mỗi kiểu ăn một con, đã đổi. Kệ có hai con mỗi kiểu ăn, nên ba con đúng nào cũng có ít nhất hai kiểu: `balanced` vẫn đúng.
-> **SK-072, Chơi mất ý chính:** khay không còn là trò xếp ba kiểu ăn (ăn thực vật, ăn thịt, ăn tạp), là ý của cả bài. Bé chọn trâu, thỏ, gà mái vẫn đạt. Khay chỉ còn ý "con vật thật thì ăn; tượng, diều thì không"; câu `start` mới hỏi "mỗi con ăn gì" để bé vẫn nghĩ tới thức ăn. Chờ SK-071 (xếp vào giỏ).
+prompt.en: Put each animal in its basket.
+prompt.vi: Em xếp mỗi con vật vào đúng giỏ nhé.
+messages.start.en: What does each animal eat?
+messages.start.vi: Mỗi con vật ăn gì nhỉ?
+messages.done.en: Great! Animals eat different foods.
+messages.done.vi: Tuyệt! Các con vật ăn những thức ăn khác nhau.
+> `done` giữ chữ `balanced` cũ (cũng là ý chính một). `prompt` sáu từ, `start` năm từ, `done` năm từ.
 
 #### group tray_plants
 label.en: Plant-eater
 label.vi: Ăn thực vật
 color: gi_dong
-role: required
+image.brief: Dùng lại hình `explore_plants`. Từ khoá tìm ảnh (EN): water buffalo grazing grass field
+image.alt.en: A buffalo eating grass
+image.alt.vi: Con trâu gặm cỏ
 
 #### group tray_meat
 label.en: Meat-eater
 label.vi: Ăn thịt
 color: vang_hoe
-role: required
+image.brief: Dùng lại hình `explore_meat`. Từ khoá tìm ảnh (EN): egret catching fish rice paddy
+image.alt.en: An egret catching a fish
+image.alt.vi: Con cò bắt cá
 
 #### group tray_both
 label.en: Eats both
 label.vi: Ăn tạp
 color: cham
-role: required
-
-#### group tray_not
-label.en: Not alive
-label.vi: Không phải vật sống
-color: do_son
-role: limit
-
-#### item tray_buffalo
-label.en: Buffalo
-label.vi: Con trâu
-group: tray_plants
-image.brief: Dùng lại hình `w1_buffalo` ở bài `khung-long/trai-dat-rat-lau-ve-truoc`. Từ khoá tìm ảnh (EN): water buffalo drinking stream horns
-image.alt.en: A water buffalo
-image.alt.vi: Con trâu
-
-#### item tray_stone_lion
-label.en: Stone lion
-label.vi: Sư tử đá
-group: tray_not
-image.brief: [ảnh] Một bức tượng sư tử đá đỏ kiểu Trung Hoa ngồi trên bệ, nhìn nghiêng, thấy cả tượng; không có chữ khắc, không có câu đối, không có biển, không có người. Từ khoá tìm ảnh (EN): stone lion statue Vietnam
-image.alt.en: A stone lion statue
-image.alt.vi: Tượng sư tử đá
-> Tượng đá ở cổng đình, chùa, công viên là vật quen; chọn ảnh không thấy bàn thờ, hương khói (trung tính với tín ngưỡng).
-
-#### item tray_croc
-label.en: Crocodile
-label.vi: Cá sấu
-group: tray_meat
-image.brief: Dùng lại hình `q1_reptiles` ở bài `khung-long/khung-long-la-gi`. Từ khoá tìm ảnh (EN): Siamese crocodile basking riverbank side view
-image.alt.en: A crocodile on a riverbank
-image.alt.vi: Con cá sấu trên bờ sông
-
-#### item tray_hen
-label.en: Hen
-label.vi: Con gà mái
-group: tray_both
-image.brief: Dùng lại hình `w3_hen` ở bài `khung-long/khung-long-la-gi`. Từ khoá tìm ảnh (EN): brown hen standing farmyard side view
-image.alt.en: A hen in a yard
-image.alt.vi: Con gà mái trong sân
+image.brief: Dùng lại hình `explore_both`. Từ khoá tìm ảnh (EN): Vietnamese family meal rice fish morning glory
+image.alt.en: A meal of rice, greens and fish
+image.alt.vi: Mâm cơm có cơm, rau và cá
 
 #### item tray_rabbit
 label.en: Rabbit
@@ -321,22 +289,28 @@ group: tray_plants
 image.brief: Dùng lại hình `explore_fur` ở bài `goi-ten-va-nhom-dong-vat/dong-vat-co-vu`. Từ khoá tìm ảnh (EN): white rabbit sitting grass
 image.alt.en: A white rabbit on the grass
 image.alt.vi: Con thỏ trắng trên cỏ
+feedback.en: What does it like to nibble?
+feedback.vi: Nó thích gặm gì nhỉ?
 
-#### item tray_kite
-label.en: Kite
-label.vi: Cánh diều
-group: tray_not
-image.brief: Dùng lại hình `tray_kite` ở bài `ho-hap/vi-sao-ta-phai-tho`. Từ khoá tìm ảnh (EN): child flying kite field back view
-image.alt.en: A bird-shaped kite in the sky
-image.alt.vi: Cánh diều hình con chim trên trời
+#### item tray_elephant
+label.en: Elephant
+label.vi: Con voi
+group: tray_plants
+image.brief: Dùng lại hình `explore_big_small` ở bài `goi-ten-va-nhom-dong-vat/dong-vat-co-vu`. Từ khoá tìm ảnh (EN): Asian elephant standing in water
+image.alt.en: An elephant in the water
+image.alt.vi: Con voi dưới nước
+feedback.en: What does it pick up with its trunk?
+feedback.vi: Nó dùng vòi lấy gì để ăn nhỉ?
 
-#### item tray_egret
-label.en: Egret
-label.vi: Con cò
+#### item tray_croc
+label.en: Crocodile
+label.vi: Cá sấu
 group: tray_meat
-image.brief: Dùng lại hình `tray_egret` ở bài `ho-hap/vi-sao-ta-phai-tho`. Từ khoá tìm ảnh (EN): white egret flying over grass
-image.alt.en: An egret flying over the grass
-image.alt.vi: Con cò bay trên bãi cỏ
+image.brief: Dùng lại hình `q1_reptiles` ở bài `khung-long/khung-long-la-gi`. Từ khoá tìm ảnh (EN): Siamese crocodile basking riverbank side view
+image.alt.en: A crocodile on a riverbank
+image.alt.vi: Con cá sấu trên bờ sông
+feedback.en: Look at its big, sharp teeth.
+feedback.vi: Em nhìn hàm răng to và sắc của nó nhé.
 
 #### item tray_duck
 label.en: Duck
@@ -345,6 +319,9 @@ group: tray_both
 image.brief: Dùng lại hình `w1_duck` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): duck standing pond bank
 image.alt.en: A duck standing on the grass
 image.alt.vi: Con vịt đứng trên bãi cỏ
+feedback.en: Think: what does it find to eat?
+feedback.vi: Em nghĩ xem nó kiếm được gì để ăn nhé.
+> `feedback` bốn thẻ năm đến tám từ EN. Thức ăn không nhìn thấy trên ảnh thẻ, nên `feedback` gợi bé nhớ con vật ăn gì (luật `hint` Explorer: chỉ vào điều nhìn thấy, hoặc điều bé đã học), không nói kiểu ăn, không gọi tên giỏ. Riêng cá sấu chỉ vào hàm răng (thấy được), như gợi ý câu q3.
 
 ## Quiz
 
@@ -358,8 +335,8 @@ dok: 1
 prompt.en: What does a buffalo eat?
 prompt.vi: Con trâu ăn gì?
 image.brief: Dùng lại hình `w1_buffalo` ở bài `khung-long/trai-dat-rat-lau-ve-truoc`. Từ khoá tìm ảnh (EN): water buffalo drinking stream horns
-image.alt.en: A water buffalo
-image.alt.vi: Con trâu
+image.alt.en: A buffalo drinking at a stream
+image.alt.vi: Con trâu uống nước bên suối
 hint.en: Think of a buffalo in the field.
 hint.vi: Em nhớ lại con trâu ngoài đồng nhé.
 explanation_correct.en: Yes! A buffalo eats only plants.
@@ -442,8 +419,9 @@ feedback.vi: Trâu ăn cỏ.
 label.en: buffalo
 label.vi: con trâu
 image.brief: Dùng lại hình `w1_buffalo` ở bài `khung-long/trai-dat-rat-lau-ve-truoc`. Từ khoá tìm ảnh (EN): water buffalo drinking stream horns
-image.alt.en: A water buffalo
-image.alt.vi: Con trâu
+image.alt.en: A buffalo drinking at a stream
+image.alt.vi: Con trâu uống nước bên suối
+> SK-054 (đợt 4): `alt.vi` cũ "Con trâu" trùng nhãn lựa chọn. `alt` mới tả hình, như mọi chỗ dùng ảnh này trong chủ đề.
 
 #### option q3_elephant
 correct: false
@@ -479,7 +457,7 @@ explanation_correct.en: Yes! A hen eats seeds and worms.
 explanation_correct.vi: Đúng rồi! Gà ăn cả thóc lẫn giun.
 explanation_wrong.en: The answer is the hen. It eats both.
 explanation_wrong.vi: Đáp án là con gà mái. Gà ăn tạp.
-> DOK 2: so sánh cách ăn của mình (mâm cơm) với con vật. Ba lựa chọn là ba nhóm của bài: thỏ ăn thực vật, gà ăn tạp, cá sấu ăn thịt. Cả ba ảnh bé đã gặp ở phần Chơi.
+> DOK 2: so sánh cách ăn của mình (mâm cơm) với con vật. Ba lựa chọn là ba nhóm của bài: thỏ ăn thực vật, gà ăn tạp, cá sấu ăn thịt. Thỏ và cá sấu là thẻ Chơi; gà mái bé đã gặp ở các bài trước (từ SK-071 đợt 4 gà mái không còn là thẻ, để bé tự suy từ con vịt vừa xếp vào giỏ "Ăn tạp").
 > Hình câu hỏi là mâm cơm: đó là "mình" của câu hỏi, không phải đáp án. Hai câu EN năm và ba từ.
 
 #### option q4_rabbit
@@ -530,7 +508,7 @@ explanation_wrong.vi: Câu này đúng. Cá cũng là thịt.
 feedback_false.en: Fish is meat, because fish are animals.
 feedback_false.vi: Cá cũng là thịt, vì cá là con vật.
 > DOK 2: suy ra một điều từ một điều đã biết. Bé hay nghĩ "thịt" chỉ là thịt lợn, thịt gà, nên có thể chạm lắc đầu. Ví dụ bốn của ô "Meat-eaters" đã nói ý này (từ SK-070 lô 1 app không đọc ví dụ: câu thành suy luận thật, gợi ý "Is a fish an animal?" dẫn bé; giải thích dạy lại "fish is meat, too").
-> Hình là cò đang bay, không phải ảnh cò ngậm cá của ô Học (bằng chứng).
+> Hình là cò đang bay, không phải ảnh cò ngậm cá của ô Học (bằng chứng). Từ SK-071 đợt 4 ảnh cò ngậm cá còn là ảnh giỏ "Ăn thịt"; bé đã thấy ảnh đó cạnh nhãn "Meat-eaters" ở màn Học, nên giỏ không cho thêm điều gì. Câu vẫn cần bé tự nối "cá là con vật, nên là thịt".
 
 ### q6
 id: a3f5ae1f-9f0d-4198-9a4b-5384be600e8e
@@ -560,8 +538,9 @@ feedback.vi: Cỏ là thức ăn của con trâu.
 label.en: grass
 label.vi: bó cỏ
 image.brief: Dùng lại hình `q4_grass` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): bundle fresh green grass
-image.alt.en: Fresh green grass
-image.alt.vi: Cỏ tươi
+image.alt.en: Thin green leaves in a glass box
+image.alt.vi: Lá xanh mảnh trong hộp kính
+> SK-054 (đợt 4): `alt` cũ "Fresh green grass" · "Cỏ tươi" có chữ "grass" · "cỏ" của câu hỏi ("A buffalo eats grass…" · "Trâu ăn cỏ…"), chỉ lựa chọn này có. VoiceOver đọc ra là bé biết thẻ này nhắc lại vế đã cho, loại được ngay mà không cần nghĩ (câu misconception). `alt` mới tả hình (khay cỏ trong hộp kính, designer 12/11) mà không gọi tên. Câu q1 dùng cùng ảnh giữ `alt` cũ (đề câu q1 không có chữ "cỏ").
 
 #### option q6_banana
 correct: false
@@ -613,9 +592,10 @@ term.en: omnivore
 term.vi: con vật ăn tạp
 example.en: People are omnivores.
 example.vi: Con người ăn tạp.
-image.brief: Dùng lại hình `explore_both`. Từ khoá tìm ảnh (EN): Vietnamese family meal rice fish morning glory
-image.alt.en: A meal of rice, greens and fish
-image.alt.vi: Mâm cơm có cơm, rau và cá
+image.brief: Dùng lại hình `explore_people` ở bài `goi-ten-va-nhom-dong-vat/dong-vat-co-vu`. Từ khoá tìm ảnh (EN): baby hand holding adult finger
+image.alt.en: A baby's hand holding a finger
+image.alt.vi: Bàn tay em bé nắm ngón tay người lớn
+> SK-077 phần C (đợt 4): ảnh đĩa cơm (ô "Eat both") từ đợt 4 dùng ở ô Học, giỏ "Eats both", hình câu q4: đủ ba chỗ. Từ `omnivore` đổi sang ảnh bàn tay em bé (đã có ở câu w3), khớp câu ví dụ "People are omnivores".
 
 ### plant
 id: f3d6285b-5d0d-49cc-9b34-caccac61fba8
@@ -652,9 +632,10 @@ tag.en: A plant-eater
 tag.vi: Ăn thực vật
 fact.en: A buffalo chews its food again and again.
 fact.vi: Trâu nhai lại thức ăn nhiều lần.
-image.brief: Dùng lại hình `explore_plants`. Từ khoá tìm ảnh (EN): water buffalo grazing grass field
-image.alt.en: A buffalo eating grass
-image.alt.vi: Con trâu gặm cỏ
+image.brief: Dùng lại hình `w1_buffalo` ở bài `khung-long/trai-dat-rat-lau-ve-truoc`. Từ khoá tìm ảnh (EN): water buffalo drinking stream horns
+image.alt.en: A buffalo drinking at a stream
+image.alt.vi: Con trâu uống nước bên suối
+> SK-077 phần C (đợt 4): thẻ đổi từ ảnh trâu gặm cỏ (ô "Plant-eaters"; từ đợt 4 ảnh đó là ô Học, giỏ "Plant-eater", từ `herbivore`, đủ ba chỗ) sang ảnh trâu bên suối (hình câu q1, lựa chọn q3_buffalo).
 > [CẦN KIỂM] Trâu là loài nhai lại: nuốt cỏ vào dạ cỏ, rồi ợ lên nhai lại (biên tập nhớ). Câu EN tám từ. Thẻ cuối chủ đề là con trâu, con vật gần gũi nhất với bé Việt Nam.
 
 ## Ghi chú cho hoạ sĩ
@@ -667,17 +648,37 @@ image.alt.vi: Con trâu gặm cỏ
 - **Ảnh khó:** mâm cơm không có người, không có chữ, không nhãn hiệu (Commons có ảnh mâm cơm Việt Nam; chọn ảnh chụp từ trên xuống); phương án thay ghi ở ô `explore_both`. Cò ngậm cá: không có máu.
 - **q1 và q6:** bó cỏ, giun, cá nhỏ, nải chuối đều chụp từ trên xuống hoặc chéo, cùng kiểu nền tự nhiên, cùng cỡ vật trong khung.
 - **q3:** trâu, voi, cá sấu là ba con to; cắt cho cùng cỡ trong khung. Kiểm răng cá sấu thấy được (gợi ý nhắc tới răng).
-- **Kệ Chơi:** tám món đều là ảnh chụp; hai món bẫy (tượng đá, diều) là ảnh vật thật.
-- **Màu:** Học: thức ăn khác nhau `nau_dat`, ăn thực vật `gi_dong`, ăn thịt `vang_hoe`, ăn tạp `cham`. Chơi: ăn thực vật `gi_dong`, ăn thịt `vang_hoe`, ăn tạp `cham`, không phải vật sống `do_son`.
+- **Màn giỏ (SK-071, đợt 4):** ba ảnh giỏ là ba ảnh ô Học, mỗi ảnh có thức ăn trong hình: trâu gặm cỏ (giỏ "Plant-eater"; thẻ thỏ, voi), cò ngậm cá (giỏ "Meat-eater"; thẻ cá sấu), đĩa cơm có rau và cá (giỏ "Eats both"; thẻ vịt). Ảnh giỏ khác loài với mọi thẻ và không giống thẻ nào. Cắt vuông vẫn thấy cỏ trong miệng trâu, con cá trong mỏ cò. Ảnh đĩa cơm không có con vật: trên kệ vẫn cùng là ảnh chụp, không lệch kiểu hình. Tượng sư tử đá và cánh diều bỏ khỏi kệ; ảnh tượng đá (hình gốc ở bài này) không chỗ nào khác dùng.
+- **Màu:** Học: thức ăn khác nhau `nau_dat`, ăn thực vật `gi_dong`, ăn thịt `vang_hoe`, ăn tạp `cham`. Giỏ: ăn thực vật `gi_dong`, ăn thịt `vang_hoe`, ăn tạp `cham`.
+- **Số chỗ dùng mỗi ảnh trong bài** (dự kiến theo brief, đợt 4; chốt sau `images check`):
+
+  | Ảnh (gốc) | Chỗ dùng trong bài | Số chỗ | Hiện trong lượt |
+  | --- | --- | --- | --- |
+  | `explore_plants` trâu gặm cỏ | ô Học, giỏ "Plant-eater", từ `herbivore` | 3 | 0 |
+  | `explore_meat` cò ngậm cá | ô Học, giỏ "Meat-eater", từ `carnivore` | 3 | 0 |
+  | `explore_both` đĩa cơm | ô Học, giỏ "Eats both", q4 (bị ẩn) | 3 | 0 |
+  | `w1_buffalo` trâu bên suối | q1 (bị ẩn), q3_buffalo, thẻ thưởng | 3 | 1 |
+  | `q1_reptiles` cá sấu | thẻ `tray_croc`, q3_croc, q4_croc | 3 | 2 (q3 đáp án "ăn thịt"; q4 lựa chọn sai của "ăn cả hai") |
+  | `explore_fur` thỏ | thẻ `tray_rabbit`, q2, q4_rabbit | 3 | 2 (q2 "thỏ ăn thịt", Sai; q4 lựa chọn sai của "ăn cả hai") |
+  | `q4_grass` khay cỏ | q1_grass, q6_grass, từ `plant` | 3 | 2 (q1 đáp án "trâu ăn gì"; q6 lựa chọn bẫy của "mèo ăn gì") |
+  | `explore_big_small` voi | thẻ `tray_elephant`, q3_elephant | 2 | 1 |
+  | `q4_fish` cá nhỏ | q1_fish, q6_fish | 2 | 2 (q1 lựa chọn sai; q6 đáp án) |
+  | `explore_people` bàn tay em bé | w3, từ `omnivore` | 2 | 1 |
+  | `w3_cat` mèo | q6 (bị ẩn), từ `meat` | 2 | 0 |
+  | `explore_animals` gà mẹ, gà con | ô Học "Different food" | 1 | 0 |
+  | `w1_duck` vịt | thẻ `tray_duck` | 1 | 0 |
+  | các ảnh còn lại (rắn, ếch, thằn lằn, gà mái, cò bay, giun, nải chuối, góc vườn, ao làng) | một chỗ mỗi ảnh | 1 | ≤ 1 |
+
+  Ba ảnh hiện hai lần ở hai câu đã xem bằng mắt: cá sấu, thỏ (lần sau là lựa chọn sai, đáp án câu sau là gà mái, không suy ra từ câu trước); khay cỏ, cá nhỏ (câu q6 cố ý dùng lại "cỏ là thức ăn của trâu" làm lựa chọn bẫy cho `all_animals_eat_same`, đáp án câu q6 là cá, không phải điều câu q1 vừa hỏi).
 
 ## Ghi chú cho dev
 
 - **Block và format:**
   - Học: `explore_groups` (bốn nhóm), `word_list` (herbivore, carnivore, omnivore).
-  - Chơi: `build_tray`: ba chỗ, ba nhóm `required`, một nhóm `limit`, tám món.
+  - Chơi: `sort_into_groups` (SK-071 đợt 4): ba giỏ (`tray_plants`, `tray_meat`, `tray_both`), bốn thẻ, không món bẫy.
   - Khởi động: `true_false` (w1 Sai, ôn bài năm), `single_choice` (w2, hai lựa chọn, ôn bài ba), `true_false` (w3 Đúng, ôn bài hai và câu "Em nghĩ sao?" của bài một).
   - Quiz: `single_choice` (q1, q3, q4, q6), `true_false` (q2 Sai, q5 Đúng). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`all_animals_eat_same`).
 - **Vị trí đáp án đúng:** hết hiệu lực 15/11 (SK-047, app xáo lựa chọn và thẻ xếp thứ tự).
-- **Màn Chơi, ví dụ để kiểm (`fill_no_limit`, SK-072):** Con trâu, Cá sấu, Con gà mái → `balanced`; Con trâu, Con thỏ, Con vịt → `balanced` (không cần đủ ba kiểu ăn); Con thỏ, Con cò → `start`; kéo Sư tử đá hay Cánh diều vào khay → bị từ chối, đọc `has_limited`, khay không đổi.
+- **Màn Chơi, ví dụ để kiểm (`sort_into_groups`, SK-071):** mở màn → `start`; Con vịt vào giỏ "Ăn thực vật" → trượt về kệ, đọc `feedback` của vịt; Con voi vào "Ăn thực vật" → nằm trong giỏ; xếp xong bốn thẻ → `done`.
 - **"Em nghĩ sao?" quay lại:** w3 là câu hỏi lại của bài một. Nếu sau này app lưu câu trả lời "Em nghĩ sao?" (đề xuất schema v1.1 `think_first`), màn này có thể nhắc "Lúc đầu em nghĩ…" (đề xuất, chưa có trong schema; không thêm vào chữ cho bé trước khi có `think_first`).
 - **Từ EN có thể ngoài Starters/Movers:** herbivore, carnivore, omnivore, plant-eater, meat-eater, sugar cane, egret, worm, nibble (gợi ý q2).

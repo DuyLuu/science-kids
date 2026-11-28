@@ -19,7 +19,7 @@ vi: Chim và bò sát
 en: I can name birds and reptiles.
 vi: Em gọi tên được các loài chim và bò sát.
 > Trạng thái: **nháp do AI soạn (content-editor), chưa duyệt.** Ticket SK-041, ngày 12/11/2026. Mọi dòng `id:` để trống; chạy `ids` sau bài một và bài hai.
-> Sửa `all_birds_fly` ở ô Học "Some birds cannot fly", phần Chơi (nhóm chim biết bơi) và câu q6 (gắn key). Ý "lưỡng cư và bò sát là một" của sườn: con ếch là món bẫy ở phần Chơi và lựa chọn sai ở câu q5.
+> Sửa `all_birds_fly` ở ô Học "Some birds cannot fly", phần Chơi (chim cánh cụt vào giỏ "Bird", SK-071 đợt 4) và câu q6 (gắn key). Ý "lưỡng cư và bò sát là một" của sườn: con ếch là lựa chọn sai ở câu q5 (trước còn là món bẫy ở khay; giỏ bỏ bẫy).
 
 ## Ý chính
 1.en: Birds have feathers, wings and a beak.
@@ -100,7 +100,7 @@ feedback_true.vi: Voọc sống tự do, xa nhà của người.
 ## Học
 
 > Bốn ô, từ cụ thể tới trừu tượng: chim (lông vũ, cánh, mỏ), chim không biết bay (`all_birds_fly`), bò sát (da khô, vảy), trứng.
-> SK-070 lô 1 (25/11, nháp AI): mỗi ô có thêm `fact` ("Bé có biết?"); ô có `fact` thì app không đọc `examples` nữa. Ý quiz cần đã chuyển: "cánh giúp chim cánh cụt bơi" (câu w2 bài 2 *Những nơi sống trên Trái Đất*, câu w2 bài một *Thời tiết và các mùa*) vào `fact` ô "Some birds cannot fly"; "cá sấu là bò sát" (câu q2, câu w2 bài sáu) vào `fact` ô "Reptiles"; "gà con chui ra từ trứng" (câu q4) vào `fact` ô "Eggs". Câu q5 (rùa là bò sát) vẫn là DOK 2: bé nhìn da có vảy. Bảng hệ quả ở SK-070 mục "Content-editor lô 1".
+> SK-070 lô 1 (25/11, nháp AI): mỗi ô có thêm `fact` ("Bé có biết?"); ô có `fact` thì app không đọc `examples` nữa. Ý quiz cần đã chuyển: "cánh giúp chim cánh cụt bơi" (câu w2 bài 2 *Những nơi sống trên Trái Đất*, câu w2 bài một *Thời tiết và các mùa*) vào `fact` ô "Some birds cannot fly"; "cá sấu là bò sát" (câu q2; câu w2 bài sáu đến 27/11, nay w2 bài sáu hỏi thằn lằn) vào `fact` ô "Reptiles"; "gà con chui ra từ trứng" (câu q4) vào `fact` ô "Eggs". Câu q5 (rùa là bò sát) vẫn là DOK 2: bé nhìn da có vảy. Bảng hệ quả ở SK-070 mục "Content-editor lô 1".
 
 ### explore
 id: f8d87a9a-f3df-48d4-aa44-e073e47296a7
@@ -211,72 +211,54 @@ term_keys: bird, reptile, feathers
 
 ## Chơi
 
-> Bé chọn ba con chim hoặc bò sát; kệ có chim biết bay (chim sẻ, cò), chim biết bơi (chim cánh cụt), bò sát (thạch sùng, rùa). Đạt khi khay có đủ ba con chim hoặc bò sát, không cần mỗi nhóm một con (`fill_no_limit`, SK-072); con không phải chim hay bò sát bị từ chối, không lên khay.
-> Dùng ngay ô "Some birds cannot fly" và ô "Reptiles":
-> - nhóm "Chim biết bơi" chỉ có chim cánh cụt: chim không chỉ là con biết bay (`all_birds_fly`). Trước SK-072 nhóm này bắt buộc; nay không (xem ghi chú khối `tray`);
-> - dơi là bẫy cho nhóm biết bay (bé đã học ở bài hai: dơi là động vật có vú);
-> - ếch là bẫy cho nhóm bò sát: bốn chân, nhỏ, trông như thằn lằn, nhưng da trơn, không vảy (ý "lưỡng cư và bò sát là một" của sườn; bài bốn dạy ếch).
-> Kệ bảy món, toàn ảnh chụp.
+> Xếp vào giỏ (`sort_into_groups`, SK-071 bước 1, 27/11, nháp AI): bé xếp năm con vào hai giỏ: chim (chim sẻ, cò, chim cánh cụt), bò sát (thạch sùng, rùa). Thẻ sai không vào giỏ; xếp hết năm thẻ là xong.
+> **Lấy lại `all_birds_fly`** (SK-072 làm mất): chim cánh cụt không biết bay mà vẫn phải vào giỏ "Bird", cùng chim sẻ, cò đang bay. Bé còn nghĩ "chim là con biết bay" sẽ ngập ngừng ở thẻ này; `feedback` chỉ vào lông vũ và mỏ.
+> **Hai giỏ, không ba** (lệch luật "mỗi nhóm `required` thành một giỏ", có lý do): khay cũ có ba nhóm "Bird that flies", "Bird that swims", "Reptile".
+> - Giỏ "Bird that swims" chỉ có một thẻ là chim cánh cụt, nên bé xếp được mà không cần biết chim cánh cụt là chim (giỏ duy nhất "biết bơi"). Ý `all_birds_fly` lại mất.
+> - Không có ảnh giỏ hợp lệ cho "Bird that swims" (ảnh ô Học là chim cánh cụt, trùng loài với thẻ) và cho "Bird that flies" (chim sẻ, cò đều là thẻ).
+> - Giỏ "Bird" ôm cả chim bay lẫn chim không bay, đúng ý chính một ("Birds have feathers, wings and a beak").
+> **Bỏ hai món bẫy** (dơi, ếch; nhóm "Not a bird or reptile"), theo Duy chốt 25/11. Ý của bẫy cũ đã có ở Quiz: dơi không phải chim (câu q6, lựa chọn sai), ếch không phải bò sát (câu q5, lựa chọn sai; câu q1). Không cần đề xuất câu mới.
+> Ảnh giỏ: "Bird" là con vịt của ô Học "Birds" (khác loài với chim sẻ, cò, chim cánh cụt). "Reptile" là cá sấu, con vật mà `fact` ô "Reptiles" nói tới ("Crocodiles are reptiles with big, tough scales"), ảnh có ở câu q2. Ảnh ô "Reptiles" là thằn lằn, trông gần giống thẻ thạch sùng, nên không dùng.
 
 ### tray
 id: 5517b6e5-f3e3-46c7-b910-64cc8c3fd412
-type: build_tray
+type: sort_into_groups
 version: 1
-prompt.en: Pick birds and reptiles
-prompt.vi: Chọn chim và bò sát
-capacity: 3
-success_when: fill_no_limit
-messages.start.en: Pick three birds or reptiles.
-messages.start.vi: Em chọn ba con chim hoặc bò sát nhé.
-messages.balanced.en: Great! Each one has feathers or scales.
-messages.balanced.vi: Tuyệt! Con nào cũng có lông vũ hoặc vảy.
-messages.has_limited.en: That one has no feathers or scales.
-messages.has_limited.vi: Con này không có lông vũ, cũng không có vảy.
-> Lời nhắn `has_limited` đúng với cả hai món bẫy (dơi có lông mao, ếch da trơn).
-> SK-072: bỏ `messages.full`, `messages.missing.*`. `prompt` cũ "Pick two birds and a reptile" · "Chọn hai con chim và một con bò sát" sai khi bé chọn hai bò sát và một chim; `start` cũ "One bird flies, one swims. Add a reptile." nêu ba nhóm. Cả hai đã đổi.
-> Sửa theo tester SK-072 (25/11, góp ý 5): `balanced` cũ "Great! Birds have feathers. Reptiles have scales." · "Tuyệt! Chim có lông vũ. Bò sát có vảy." đúng chung nhưng phát cả khi khay chỉ có ba con chim (hay chỉ có bò sát), nên không tả bộ bé chọn. Câu mới đúng với mọi bộ đạt (chim có lông vũ; thạch sùng, rùa có vảy) và là cặp đối với `has_limited` ("không có lông vũ, cũng không có vảy"). Sinh lại hai clip `balanced`.
-> **SK-072, Chơi mất ý chính:** khay không còn buộc chọn chim cánh cụt (nhóm "Chim biết bơi", sửa `all_birds_fly`). Bé chọn chim sẻ, con cò, thạch sùng vẫn đạt. Ý "có chim không biết bay" vẫn có ở ô Học và câu q6. Chờ SK-071 (xếp vào giỏ).
-> Rà chữ tester 12/11 (N6), chọn phương án (a): bỏ món vịt. Vịt vừa bay vừa bơi; bé chọn vịt làm "con biết bay" rồi thêm chim cánh cụt sẽ bị nhắc thiếu chim biết bay, khó hiểu. Không chọn (b) đổi tên nhóm thành "Chim trên trời · Chim dưới nước": tên nhóm sẽ nói chỗ ở, mất ý chính của kệ là "có chim không biết bay" (`all_birds_fly`). Nhóm "Chim biết bơi" nay chỉ có chim cánh cụt, giống bài hai (nhóm "Trên trời" chỉ có dơi).
+prompt.en: Put each animal in its basket.
+prompt.vi: Em xếp mỗi con vật vào đúng giỏ nhé.
+messages.start.en: Is it a bird or a reptile?
+messages.start.vi: Con này là chim hay bò sát nhỉ?
+messages.done.en: Great! Birds have feathers. Reptiles have scales.
+messages.done.vi: Tuyệt! Chim có lông vũ. Bò sát có vảy.
+> `done` dùng lại câu `balanced` trước 25/11. Tester SK-072 bỏ câu này vì khay đạt cả khi chỉ có chim; ở giỏ, bé xếp xong là đã có cả chim lẫn bò sát, nên câu đúng với bộ bé vừa xếp. `prompt` sáu từ, `start` sáu từ, `done` hai câu bốn từ.
+> Rà chữ tester 12/11 (N6) đã bỏ món vịt ở kệ (vịt vừa bay vừa bơi). Ở giỏ, vịt là ảnh giỏ "Bird", không phải thẻ.
 
-#### group tray_fly
-label.en: Bird that flies
-label.vi: Chim biết bay
+#### group tray_bird
+label.en: Bird
+label.vi: Chim
 color: vang_hoe
-role: required
-
-#### group tray_swim
-label.en: Bird that swims
-label.vi: Chim biết bơi
-color: cham
-role: required
+image.brief: Dùng lại hình `w1_duck` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): duck standing pond bank
+image.alt.en: A duck standing on the grass
+image.alt.vi: Con vịt đứng trên bãi cỏ
+> 28/11 (tester đợt 4 SK-071): bản cũ "Dùng lại hình `explore_birds`", mà `explore_birds` tự nó dùng lại `w1_duck` bài một (trỏ hai chặng, SK-070 Quyết định 52). Nay trỏ thẳng hình gốc; ảnh không đổi.
 
 #### group tray_reptile
 label.en: Reptile
 label.vi: Bò sát
 color: nau_dat
-role: required
-
-#### group tray_not
-label.en: Not a bird or reptile
-label.vi: Không phải chim hay bò sát
-color: do_son
-role: limit
+image.brief: Dùng lại hình `q1_reptiles` ở bài `khung-long/khung-long-la-gi`. Từ khoá tìm ảnh (EN): Siamese crocodile basking riverbank side view
+image.alt.en: A crocodile on a riverbank
+image.alt.vi: Con cá sấu trên bờ sông
 
 #### item tray_sparrow
 label.en: Sparrow
 label.vi: Chim sẻ
-group: tray_fly
+group: tray_bird
 image.brief: Dùng lại hình `tray_sparrow` ở bài `ho-hap/vi-sao-ta-phai-tho`. Từ khoá tìm ảnh (EN): Eurasian tree sparrow perched branch
 image.alt.en: A sparrow on a branch
 image.alt.vi: Chim sẻ đậu trên cành
-
-#### item tray_bat
-label.en: Bat
-label.vi: Con dơi
-group: tray_not
-image.brief: Dùng lại hình `tray_bat` ở bài `goi-ten-va-nhom-dong-vat/dong-vat-co-vu`. Từ khoá tìm ảnh (EN): fruit bat hanging tree branch
-image.alt.en: A bat hanging from a branch
-image.alt.vi: Con dơi treo trên cành
+feedback.en: Look for feathers and a beak.
+feedback.vi: Em tìm lông vũ và cái mỏ nhé.
 
 #### item tray_gecko
 label.en: Gecko
@@ -285,32 +267,31 @@ group: tray_reptile
 image.brief: [ảnh] Một con thạch sùng bám trên bức tường quét vôi màu nhạt, nhìn từ trên xuống, thấy cả con và các ngón chân xoè; không có người, không có chữ, không có ổ điện hay đồ vật có chữ. Từ khoá tìm ảnh (EN): house gecko on wall Hemidactylus
 image.alt.en: A gecko on a wall
 image.alt.vi: Con thạch sùng trên tường
+feedback.en: Look at its skin. Any feathers?
+feedback.vi: Em nhìn da của nó. Có lông vũ không?
 > Hình gốc, dùng lại ở câu q3 (đáp án) và thẻ thưởng.
 
 #### item tray_egret
 label.en: Egret
 label.vi: Con cò
-group: tray_fly
+group: tray_bird
 image.brief: Dùng lại hình `tray_egret` ở bài `ho-hap/vi-sao-ta-phai-tho`. Từ khoá tìm ảnh (EN): white egret flying over grass
 image.alt.en: An egret flying over the grass
 image.alt.vi: Con cò bay trên bãi cỏ
-
-#### item tray_frog
-label.en: Frog
-label.vi: Con ếch
-group: tray_not
-image.brief: Dùng lại hình `q4_frog` ở bài `khung-long/khung-long-la-gi`. Từ khoá tìm ảnh (EN): rice field frog Hoplobatrachus front view
-image.alt.en: A frog seen from the front
-image.alt.vi: Con ếch nhìn từ phía trước
+feedback.en: Look at its wings and long beak.
+feedback.vi: Em nhìn đôi cánh và cái mỏ dài của nó nhé.
 
 #### item tray_penguin
 label.en: Penguin
 label.vi: Chim cánh cụt
-group: tray_swim
+group: tray_bird
 image.brief: [ảnh] Một con chim cánh cụt đứng trên tảng đá bên bờ biển, nhìn ngang, thấy cả con và hai chân; không có người, không có hàng rào sở thú, không có chữ. Từ khoá tìm ảnh (EN): penguin standing rocks side view
 image.alt.en: A penguin on a rock
 image.alt.vi: Chim cánh cụt đứng trên tảng đá
-> Hình gốc, dùng lại ở câu q6 bài này và câu q4 bài năm.
+feedback.en: Look! Does it have feathers and a beak?
+feedback.vi: Em nhìn xem, nó có lông vũ và có mỏ không?
+> Hình gốc, dùng lại ở câu q6 bài này, câu q4 bài năm và các chủ đề khác.
+> `feedback` tám từ EN: chỉ vào lông vũ và mỏ (dấu hiệu của chim), không nói chuyện bay hay bơi, không gọi tên giỏ.
 
 #### item tray_turtle
 label.en: Turtle
@@ -319,6 +300,8 @@ group: tray_reptile
 image.brief: Dùng lại hình `q3_turtle` ở bài `khung-long/vi-sao-khung-long-bien-mat`. Từ khoá tìm ảnh (EN): freshwater turtle walking side view scaly legs
 image.alt.en: A turtle walking
 image.alt.vi: Con rùa đang bò
+feedback.en: Look at its legs. Any feathers?
+feedback.vi: Em nhìn chân của nó. Có lông vũ không?
 
 ## Quiz
 
@@ -517,7 +500,8 @@ label.en: turtle
 label.vi: con rùa
 image.brief: Dùng lại hình `q3_turtle` ở bài `khung-long/vi-sao-khung-long-bien-mat`. Từ khoá tìm ảnh (EN): freshwater turtle walking side view scaly legs
 image.alt.en: A turtle walking
-image.alt.vi: Con rùa đang bò
+image.alt.vi: Con rùa đang đi
+> SK-054 (đợt 4): `alt.vi` cũ "Con rùa đang bò" có chữ "bò" của câu hỏi ("bò sát"), chỉ lựa chọn này có. VoiceOver đọc `alt` trước khi bé chọn, nên đổi "bò" thành "đi" (khớp "walking"). Thẻ `tray_turtle` ở kệ giữ "đang bò": app đọc tên thẻ, không đọc `alt`.
 
 #### option q5_cat
 correct: false
@@ -576,7 +560,8 @@ label.en: penguin
 label.vi: chim cánh cụt
 image.brief: Dùng lại hình `tray_penguin`. Từ khoá tìm ảnh (EN): penguin standing rocks side view
 image.alt.en: A penguin on a rock
-image.alt.vi: Chim cánh cụt đứng trên tảng đá
+image.alt.vi: Con vật đen trắng đứng trên tảng đá
+> SK-054 (đợt 4): `alt.vi` cũ "Chim cánh cụt đứng trên tảng đá" có chữ "chim" của câu hỏi ("Con nào là chim?"), chỉ lựa chọn này có. Tên tiếng Việt của con vật có sẵn chữ "chim", nên `alt.vi` tả màu và chỗ đứng. `alt.en` không vướng ("penguin" không có "bird"), giữ.
 
 ## Từ vựng
 
@@ -664,15 +649,33 @@ image.alt.vi: Con thạch sùng trên tường
 - **Ảnh khó:** chim cánh cụt không có ở Việt Nam, ảnh thường chụp ở sở thú có hàng rào, biển: chọn ảnh hoang dã (Nam Cực, Nam Phi) trên Commons. Rắn: chọn ảnh hiền, ghi tên loài.
 - **q4 (`order_sequence`):** ba ảnh (trứng, gà con, gà mái) cắt cho vật chiếm cùng phần khung; trứng cắt cận một quả nếu được.
 - **q6:** dơi treo, chuồn chuồn đậu, chim cánh cụt đứng: cả ba con đang đứng yên, không con nào đang bay, để tư thế không báo đáp án.
-- **Màu:** Học: chim `vang_hoe`, chim không biết bay `cham`, bò sát `nau_dat`, trứng `do_son`. Chơi: chim biết bay `vang_hoe`, chim biết bơi `cham`, bò sát `nau_dat`, không phải chim hay bò sát `do_son`.
+- **Màn giỏ (SK-071, đợt 4):** hai ảnh giỏ khác loài với mọi thẻ và không giống thẻ nào: giỏ "Bird" là con vịt (thẻ: chim sẻ, cò, chim cánh cụt), giỏ "Reptile" là cá sấu (thẻ: thạch sùng, rùa). Ảnh cá sấu cắt vuông vẫn thấy rõ lớp vảy và cả con.
+- **Màu:** Học: chim `vang_hoe`, chim không biết bay `cham`, bò sát `nau_dat`, trứng `do_son`. Giỏ: chim `vang_hoe`, bò sát `nau_dat`.
+- **Số chỗ dùng mỗi ảnh trong bài** (dự kiến theo brief, đợt 4; chốt sau `images check`):
+
+  | Ảnh (gốc) | Chỗ dùng trong bài | Số chỗ | Hiện trong lượt |
+  | --- | --- | --- | --- |
+  | `w1_duck` vịt | ô Học "Birds", giỏ "Bird", từ `bird` | 3 | 0 |
+  | `tray_sparrow` chim sẻ | thẻ, q1_sparrow, từ `feathers` | 3 | 1 |
+  | `tray_gecko` thạch sùng | thẻ, q3_gecko, thẻ thưởng | 3 | 1 |
+  | `explore_eggs` ổ trứng | ô Học, q4_egg, từ `egg` | 3 | 1 |
+  | `tray_penguin` chim cánh cụt đứng | thẻ, q6_penguin | 2 | 1 |
+  | `q3_turtle` rùa | thẻ, q5_turtle | 2 | 1 |
+  | `q1_reptiles` cá sấu | q2, giỏ "Reptile" | 2 | 1 |
+  | `w3_lizard` thằn lằn | ô Học "Reptiles", từ `reptile` | 2 | 0 |
+  | `q5` rắn | q5 (bị ẩn), từ `scales` | 2 | 0 |
+  | `q4_frog` ếch | q1_frog, q5_frog | 2 | 2 (q1 "có lông vũ"; q5 "là bò sát") |
+  | `w3_cat` mèo | q1_cat, q5_cat | 2 | 2 (q1 "có lông vũ"; q5 "là bò sát") |
+  | `tray_egret` cò bay | thẻ | 1 | 0 |
+  | các ảnh còn lại (mèo con, gà con, voọc, chim cánh cụt bơi, gà mái, thỏ, dơi, chuồn chuồn, cảnh câu hỏi) | một chỗ mỗi ảnh (gà mái ở q3, q4 là hai ảnh khác nhau) | 1 | ≤ 1 |
 
 ## Ghi chú cho dev
 
 - **Block và format:**
   - Học: `explore_groups` (bốn nhóm), `word_list` (bird, reptile, feathers).
-  - Chơi: `build_tray`: ba chỗ, ba nhóm `required`, một nhóm `limit`, bảy món (bỏ vịt, rà chữ tester 12/11 N6).
+  - Chơi: `sort_into_groups` (SK-071 đợt 4): hai giỏ (`tray_bird`, `tray_reptile`), năm thẻ, không món bẫy.
   - Khởi động: `single_choice` (w1, hai lựa chọn, ôn bài hai), `true_false` (w2, Sai, ôn bài một).
   - Quiz: `single_choice` (q1, q3, q5, q6), `true_false` (q2, Đúng), `order_sequence` (q4). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`all_birds_fly`).
 - **Vị trí đáp án đúng:** hết hiệu lực 15/11 (SK-047, app xáo lựa chọn và thẻ xếp thứ tự). q4 thứ tự đúng: trứng, gà con, gà mái.
-- **Màn Chơi, ví dụ để kiểm (`fill_no_limit`, SK-072):** Chim sẻ, Chim cánh cụt, Thạch sùng → `balanced`; Chim sẻ, Con cò, Con rùa → `balanced` (không cần chim cánh cụt); Con cò, Chim cánh cụt → `start`; kéo Con dơi hay Con ếch vào khay → bị từ chối, đọc `has_limited`, khay không đổi.
+- **Màn Chơi, ví dụ để kiểm (`sort_into_groups`, SK-071):** mở màn → `start`; Chim cánh cụt vào giỏ "Bò sát" → trượt về kệ, đọc `feedback` của chim cánh cụt; sai lần hai → giỏ "Chim" sáng; xếp xong năm thẻ → `done`.
 - **Từ EN có thể ngoài Starters/Movers:** reptile, feathers, scales, beak, penguin, gecko, ostrich, dragonfly, egret.

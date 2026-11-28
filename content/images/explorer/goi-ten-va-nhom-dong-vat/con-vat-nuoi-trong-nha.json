@@ -187,12 +187,12 @@
       "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
       "openverse_id": "b4d6e777-c0fb-47ec-9db8-4832beb89861",
       "crop": {
-        "left": 0.2587,
-        "top": 0.0785,
-        "width": 0.4827,
-        "height": 0.7229
+        "left": 0.27,
+        "top": 0.1,
+        "width": 0.5875,
+        "height": 0.881
       },
-      "note": "Cắt bỏ góc trên trái có đồ vật trong nhà. · SK-043 (designer 13/11): crop cho khung ô kệ Chơi 1:1, con vật nằm trọn trong khung."
+      "note": "Cắt bỏ góc trên trái có đồ vật trong nhà. · SK-043 (designer 13/11): crop cho khung ô kệ Chơi 1:1, con vật nằm trọn trong khung. · SK-077 C (designer 27/11): nới crop vuông cho cạnh ≥ 600 px (bản Flickr lớn nhất qua Openverse là 1024 px, không tải bản lớn hơn được)."
     },
     "tray.tray_croc": {
       "source": "Wikimedia Commons",
@@ -241,22 +241,6 @@
         "height": 0.9634
       },
       "note": "SK-043 (designer 13/11): crop cho khung ô kệ Chơi 1:1, con vật nằm trọn trong khung."
-    },
-    "tray.tray_egret": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Little_egret_(Egretta_garzetta)_in_flight.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/45/Little_egret_%28Egretta_garzetta%29_in_flight.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "A little egret in flight",
-      "author": "Hobbyfotowiki",
-      "license": "CC0 1.0",
-      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-      "note": "Chép mục gốc `tray_egret` ở discoverer/ho-hap/vi-sao-ta-phai-tho (same_as không trỏ được sang nhóm tuổi khác); cùng ảnh, cùng giấy phép. · SK-043 (designer 13/11): crop cho khung ô kệ Chơi 1:1, con vật nằm trọn trong khung.",
-      "crop": {
-        "left": 0.1176,
-        "top": 0.0,
-        "width": 0.6648,
-        "height": 1.0
-      }
     },
     "q1": {
       "source": "Wikimedia Commons",
@@ -333,7 +317,7 @@
       "note": "SK-043 (designer 13/11): crop cho khung thẻ 3 lựa chọn 5:2, con vật nằm trọn trong khung. Tách khỏi same_as learn.explore.explore_wild vì khung khác tỉ lệ."
     },
     "q3": {
-      "same_as": "learn.explore.explore_pets"
+      "same_as": "q4"
     },
     "q4": {
       "source": "Wikimedia Commons",
@@ -532,36 +516,10 @@
       "note": "SK-043 (designer 13/11): crop cho khung thẻ Từ mới 2:1, con vật nằm trọn trong khung. Tách khỏi same_as learn.explore.explore_animals vì khung khác tỉ lệ."
     },
     "vocab.pet": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Jack_Russell_Terrier_lying_on_the_floor_(2008).jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/84/Jack_Russell_Terrier_lying_on_the_floor_%282008%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Jack Russell Terrier lying on the floor (2008)",
-      "author": "JazTan",
-      "license": "CC BY 3.0",
-      "license_url": "https://creativecommons.org/licenses/by/3.0",
-      "crop": {
-        "left": 0.0,
-        "top": 0.1717,
-        "width": 1.0,
-        "height": 0.6667
-      },
-      "note": "SK-043 (designer 13/11): crop cho khung thẻ Từ mới 2:1, con vật nằm trọn trong khung. Tách khỏi same_as learn.explore.explore_pets vì khung khác tỉ lệ."
+      "same_as": "q5.q5_parakeet"
     },
     "vocab.wild_animal": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Pygathrix_nemaeus_339167163.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Pygathrix_nemaeus_339167163.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Pygathrix nemaeus 339167163",
-      "author": "Abby Darrah",
-      "license": "CC BY 4.0",
-      "license_url": "https://creativecommons.org/licenses/by/4.0",
-      "crop": {
-        "left": 0.0,
-        "top": 0.2454,
-        "width": 1.0,
-        "height": 0.5792
-      },
-      "note": "SK-043 (designer 13/11): crop cho khung thẻ Từ mới 2:1, con vật nằm trọn trong khung. Tách khỏi same_as learn.explore.explore_wild vì khung khác tỉ lệ."
+      "same_as": "q6.q6_croc"
     },
     "vocab.farm_animal": {
       "source": "Wikimedia Commons",
@@ -581,19 +539,43 @@
     },
     "reward.douc_card": {
       "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Pygathrix_nemaeus_339167163.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Pygathrix_nemaeus_339167163.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Pygathrix nemaeus 339167163",
-      "author": "Abby Darrah",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Pygathrix_nemaeus_99593716.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Pygathrix_nemaeus_99593716.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Pygathrix nemaeus 99593716",
+      "author": "Long Vu",
       "license": "CC BY 4.0",
       "license_url": "https://creativecommons.org/licenses/by/4.0",
       "crop": {
-        "left": 0.2098,
-        "top": 0.1815,
-        "width": 0.6104,
-        "height": 0.707
+        "left": 0.1,
+        "top": 0.0,
+        "width": 0.6667,
+        "height": 1.0
       },
-      "note": "SK-043 (designer 13/11): crop cho khung sticker Thưởng 1:1, con vật nằm trọn trong khung. Tách khỏi same_as learn.explore.explore_wild vì khung khác tỉ lệ."
+      "note": "SK-071 đợt 4 (designer 27/11): voọc chà vá chân nâu ngồi giữa tán lá (hoang dã, Việt Nam), khác ảnh ô Học; thấy mặt xám, lông tay trắng, đùi và cẳng chân nâu đỏ. Crop 1:1 cho sticker Thưởng."
+    },
+    "tray.tray_walk": {
+      "same_as": "learn.explore.explore_plants",
+      "lesson": "goi-ten-va-nhom-dong-vat/con-vat-an-gi"
+    },
+    "tray.tray_fly": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Little_egret_(Egretta_garzetta)_in_flight.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/45/Little_egret_%28Egretta_garzetta%29_in_flight.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "A little egret in flight",
+      "author": "Hobbyfotowiki",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "note": "Chép mục gốc `tray_egret` ở discoverer/ho-hap/vi-sao-ta-phai-tho (same_as không trỏ được sang nhóm tuổi khác); cùng ảnh, cùng giấy phép. · SK-043 (designer 13/11): crop cho khung ô kệ Chơi 1:1, con vật nằm trọn trong khung.",
+      "crop": {
+        "left": 0.1176,
+        "top": 0.0,
+        "width": 0.6648,
+        "height": 1.0
+      }
+    },
+    "tray.tray_swim": {
+      "same_as": "tray.tray_dolphin",
+      "lesson": "goi-ten-va-nhom-dong-vat/dong-vat-co-vu"
     }
   }
 }

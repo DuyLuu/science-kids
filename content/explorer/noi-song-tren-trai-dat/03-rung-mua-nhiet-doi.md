@@ -26,13 +26,15 @@ vi: Em nói được rừng mưa nhiệt đới như thế nào.
 ## Ý chính
 1.en: A rainforest is hot and very rainy.
 1.vi: Rừng mưa nhiệt đới nóng và mưa rất nhiều.
-2.en: Vietnam has rainforests. The Amazon is huge.
-2.vi: Việt Nam có rừng mưa nhiệt đới. Rừng A-ma-dôn rất rộng.
+2.en: Rainforests grow in many places. The Amazon is huge.
+2.vi: Rừng mưa nhiệt đới có ở nhiều nơi. Rừng A-ma-dôn rất rộng.
 3.en: Many animals live high in the trees.
 3.vi: Nhiều con vật sống trên cây cao.
-> Từ cụ thể tới trừu tượng: nơi sống trông và cảm thấy ra sao (nóng, mưa nhiều), rừng mưa gần nhà và rất xa, rồi ý con vật sống ở nhiều tầng (sửa misconception). Chữ chốt ở `_topic.md`.
+> Từ cụ thể tới trừu tượng: nơi sống trông và cảm thấy ra sao (nóng, mưa nhiều), rừng mưa có ở nhiều nơi, gần nhà và rất xa, rồi ý con vật sống ở nhiều tầng (sửa misconception). Chữ chốt ở `_topic.md`.
+> SK-075 (27/11, nháp AI, G2): ý chính hai cũ "Vietnam has rainforests. The Amazon is huge." · "Việt Nam có rừng mưa nhiệt đới. Rừng A-ma-dôn rất rộng." Câu mới nói ý chung (rừng mưa có ở nhiều nơi), giữ A-ma-dôn; năm từ và ba từ EN. Việt Nam giữ bên trong ô Học "Rainforest in Vietnam" và câu q3, đứng cạnh ô "The Amazon" (G5). Tên bài, Mục tiêu không đổi.
+> Ghép ý chính sau SK-075 (dự kiến; bảng thật lấy từ `validate --key-points`): ý một → Rainforest in Vietnam (`rainforest`, `hot`, `rainy`), ý hai → The Amazon (`rainforest`, `amazon`; ô Việt Nam nay chỉ chung `rainforest`), ý ba → Up in the trees (ba từ). Kết quả như cũ.
 > Bài này khác "rừng" (forest) của *Sinh vật sống ở đâu?* bài bốn: nói rõ nóng, mưa nhiều, nhiều tầng cây.
-> [CẦN KIỂM] Cúc Phương, Cát Tiên được xếp là rừng mưa nhiệt đới; A-ma-dôn là rừng mưa nhiệt đới lớn nhất.
+> [CẦN KIỂM] Cúc Phương, Cát Tiên được xếp là rừng mưa nhiệt đới; A-ma-dôn là rừng mưa nhiệt đới lớn nhất; rừng mưa nhiệt đới có ở Nam Mỹ, châu Phi, Đông Nam Á và miền bắc nước Úc ("many places").
 
 ## Khởi động
 

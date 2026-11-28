@@ -137,10 +137,6 @@
       },
       "note": "SK-043 (designer 13/11): crop cho khung ô kệ Chơi 1:1, con vật nằm trọn trong khung. Tách khỏi same_as learn.explore.explore_fish vì khung khác tỉ lệ."
     },
-    "tray.tray_dolphin": {
-      "same_as": "tray_dolphin",
-      "lesson": "goi-ten-va-nhom-dong-vat/dong-vat-co-vu"
-    },
     "tray.tray_frog": {
       "source": "Wikimedia Commons",
       "source_url": "https://commons.wikimedia.org/wiki/File:Chinese_Bullfrog_(Hoplobatrachus_rugulosus)_%E8%99%8E%E7%B4%8B%E8%9B%99(%E7%94%B0%E9%9B%9E)7.jpg",
@@ -172,22 +168,6 @@
         "height": 1.0
       },
       "note": "SK-043 (designer 13/11): crop cho khung ô kệ Chơi 1:1, con vật nằm trọn trong khung."
-    },
-    "tray.tray_lizard": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Eutropis_multifasciata_at_Zhigao_Canal_Walking_Trail,_Taichung_2022-05-31.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Eutropis_multifasciata_at_Zhigao_Canal_Walking_Trail%2C_Taichung_2022-05-31.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Eutropis multifasciata at Zhigao Canal Walking Trail, Taichung 2022-05-31",
-      "author": "LiCheng Shih",
-      "license": "CC BY 2.0",
-      "license_url": "https://creativecommons.org/licenses/by/2.0",
-      "crop": {
-        "left": 0.4843,
-        "top": 0.1338,
-        "width": 0.5014,
-        "height": 0.7524
-      },
-      "note": "Chép mục gốc `w3_lizard` ở discoverer/khung-long/khung-long-la-gi (same_as không trỏ được sang nhóm tuổi khác); cùng ảnh, cùng giấy phép. · SK-043 (designer 13/11): crop cho khung ô kệ Chơi 1:1, con vật nằm trọn trong khung."
     },
     "tray.tray_toad": {
       "source": "Wikimedia Commons",
@@ -339,19 +319,19 @@
     },
     "q4.q4_frog": {
       "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Chinese_Bullfrog_(Hoplobatrachus_rugulosus)_%E8%99%8E%E7%B4%8B%E8%9B%99(%E7%94%B0%E9%9B%9E)7.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Chinese_Bullfrog_%28Hoplobatrachus_rugulosus%29_%E8%99%8E%E7%B4%8B%E8%9B%99%28%E7%94%B0%E9%9B%9E%297.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Chinese Bullfrog (Hoplobatrachus rugulosus) 虎紋蛙(田雞)7",
-      "author": "Thomas Brown",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Dendropsophus_microcephalus_-_calling_male_(Cope,_1886)_2.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Dendropsophus_microcephalus_-_calling_male_%28Cope%2C_1886%29_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Dendropsophus microcephalus - calling male (Cope, 1886) 2",
+      "author": "Brian Gratwicke",
       "license": "CC BY 2.0",
       "license_url": "https://creativecommons.org/licenses/by/2.0",
-      "note": "Chép mục gốc `q4_frog` ở discoverer/khung-long/khung-long-la-gi (same_as không trỏ được sang nhóm tuổi khác); cùng ảnh, cùng giấy phép. · SK-043 (designer 13/11): crop cho khung thẻ thứ tự 1:1, con vật nằm trọn trong khung.",
       "crop": {
-        "left": 0.166,
+        "left": 0.29,
         "top": 0.0,
-        "width": 0.668,
+        "width": 0.6613,
         "height": 1.0
-      }
+      },
+      "note": "SK-071 đợt 4 (designer 27/11): ếch cây đực đang kêu, phồng túi kêu dưới cằm, nhìn ngang, thấy cả con và bốn chân (khác loài, khác góc với ếch nhìn thẳng của ô Học). Không có ảnh ếch đang kêu ở mép nước hợp lệ; con này ngồi trên lá khô. Crop 1:1 cho thẻ thứ tự."
     },
     "q4.q4_eggs": {
       "source": "Wikimedia Commons",
@@ -371,19 +351,19 @@
     },
     "q4.q4_tadpole": {
       "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Tadpoles-338633.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Tadpoles-338633.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Tadpoles-338633",
-      "author": "Huskyherz",
-      "license": "CC0 1.0",
-      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Tadpole_-_Flickr_-_GregTheBusker.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/21/Tadpole_-_Flickr_-_GregTheBusker.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Tadpole - Flickr - GregTheBusker",
+      "author": "Greg Schechter from San Francisco, USA",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
       "crop": {
-        "left": 0.2868,
-        "top": 0.218,
-        "width": 0.4664,
-        "height": 0.704
+        "left": 0.2,
+        "top": 0.03,
+        "width": 0.64,
+        "height": 0.8533
       },
-      "note": "Cùng ảnh ô Học, cắt cận hai con nòng nọc (dòng > của bài). · SK-043 (designer 13/11): crop cho khung thẻ thứ tự 1:1, con vật nằm trọn trong khung."
+      "note": "SK-071 đợt 4 (designer 27/11): một nòng nọc đã mọc hai chân sau, đuôi còn dài, bơi trong nước trong, nhìn từ trên xuống (khác ảnh đàn nòng nọc của ô Học). Crop 1:1 cho thẻ thứ tự."
     },
     "q5": {
       "own": {
@@ -475,19 +455,19 @@
     },
     "vocab.amphibian": {
       "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Chinese_Bullfrog_(Hoplobatrachus_rugulosus)_%E8%99%8E%E7%B4%8B%E8%9B%99(%E7%94%B0%E9%9B%9E)7.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Chinese_Bullfrog_%28Hoplobatrachus_rugulosus%29_%E8%99%8E%E7%B4%8B%E8%9B%99%28%E7%94%B0%E9%9B%9E%297.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Chinese Bullfrog (Hoplobatrachus rugulosus) 虎紋蛙(田雞)7",
-      "author": "Thomas Brown",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Dendropsophus_microcephalus_-_calling_male_(Cope,_1886)_2.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Dendropsophus_microcephalus_-_calling_male_%28Cope%2C_1886%29_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Dendropsophus microcephalus - calling male (Cope, 1886) 2",
+      "author": "Brian Gratwicke",
       "license": "CC BY 2.0",
       "license_url": "https://creativecommons.org/licenses/by/2.0",
-      "note": "Chép mục gốc `q4_frog` ở discoverer/khung-long/khung-long-la-gi (same_as không trỏ được sang nhóm tuổi khác); cùng ảnh, cùng giấy phép. · SK-043 (designer 13/11): crop cho khung thẻ Từ mới 2:1, con vật nằm trọn trong khung.",
       "crop": {
-        "left": 0.0103,
-        "top": 0.0,
-        "width": 0.9794,
-        "height": 0.7331
-      }
+        "left": 0.0,
+        "top": 0.18,
+        "width": 1.0,
+        "height": 0.756
+      },
+      "note": "SK-071 đợt 4 (designer 27/11): cùng ảnh q4_frog, crop 2:1 cho thẻ Từ mới."
     },
     "vocab.gills": {
       "source": "Wikimedia Commons",
@@ -507,35 +487,32 @@
     },
     "vocab.tadpole": {
       "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Tadpoles-338633.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Tadpoles-338633.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Tadpoles-338633",
-      "author": "Huskyherz",
-      "license": "CC0 1.0",
-      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-      "crop": {
-        "left": 0.0,
-        "top": 0.1076,
-        "width": 1.0,
-        "height": 0.7547
-      },
-      "note": "SK-043 (designer 13/11): crop cho khung thẻ Từ mới 2:1, con vật nằm trọn trong khung. Tách khỏi same_as learn.explore.explore_tadpoles vì khung khác tỉ lệ."
-    },
-    "reward.frog_card": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Chinese_Bullfrog_(Hoplobatrachus_rugulosus)_%E8%99%8E%E7%B4%8B%E8%9B%99(%E7%94%B0%E9%9B%9E)7.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Chinese_Bullfrog_%28Hoplobatrachus_rugulosus%29_%E8%99%8E%E7%B4%8B%E8%9B%99%28%E7%94%B0%E9%9B%9E%297.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Chinese Bullfrog (Hoplobatrachus rugulosus) 虎紋蛙(田雞)7",
-      "author": "Thomas Brown",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Tadpole_-_Flickr_-_GregTheBusker.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/21/Tadpole_-_Flickr_-_GregTheBusker.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Tadpole - Flickr - GregTheBusker",
+      "author": "Greg Schechter from San Francisco, USA",
       "license": "CC BY 2.0",
       "license_url": "https://creativecommons.org/licenses/by/2.0",
-      "note": "Chép mục gốc `q4_frog` ở discoverer/khung-long/khung-long-la-gi (same_as không trỏ được sang nhóm tuổi khác); cùng ảnh, cùng giấy phép. · SK-043 (designer 13/11): crop cho khung sticker Thưởng 1:1, con vật nằm trọn trong khung.",
       "crop": {
-        "left": 0.166,
-        "top": 0.0,
-        "width": 0.668,
-        "height": 1.0
-      }
+        "left": 0.0,
+        "top": 0.08,
+        "width": 1.0,
+        "height": 0.667
+      },
+      "note": "SK-071 đợt 4 (designer 27/11): cùng ảnh q4_tadpole, crop 2:1 cho thẻ Từ mới."
+    },
+    "reward.frog_card": {
+      "same_as": "q4.q4_frog"
+    },
+    "tray.tray_fish": {
+      "same_as": "learn.explore.explore_fish"
+    },
+    "tray.tray_amph": {
+      "same_as": "learn.explore.explore_tadpoles"
+    },
+    "tray.tray_goldfish": {
+      "same_as": "tray.tray_goldfish",
+      "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha"
     }
   }
 }

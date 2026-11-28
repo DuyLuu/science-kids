@@ -1,18 +1,18 @@
 # Khung một bài (TEMPLATE)
 
-Khung chuẩn cho mỗi bài `content/<age_group>/<topic_slug>/<nn>-<lesson_slug>.md` và mỗi chủ đề `content/<age_group>/<topic_slug>/_topic.md`. Bài mẫu: `content/discoverer/an-uong-lanh-manh/01-thuc-an-cho-ta-nhung-gi.md` (chưa theo luật hình SK-033; mẫu phần hình là bài thử `content/discoverer/be-mat-trai-dat/01-dat-va-nuoc-tren-trai-dat.md`, chờ Duy duyệt). Tên trường theo SK-001 "Hợp đồng trường v1".
+Khung chuẩn cho mỗi bài `content/<age_group>/<topic_slug>/<nn>-<lesson_slug>.md` và mỗi chủ đề `content/<age_group>/<topic_slug>/_topic.md`. Bài mẫu chuẩn chất lượng: `content/discoverer/be-mat-trai-dat/01-dat-va-nuoc-tren-trai-dat.md` *Đất và nước trên Trái Đất* (Duy chốt 22/11, SK-062 Quyết định 15). Chủ đề *Ăn uống lành mạnh* đã lưu kho, không dùng làm mẫu. Tên trường theo SK-001 "Hợp đồng trường v1".
 
 ## A. Hướng dẫn cho biên tập
 
 **Tạo bài mới**
-1. Chép khung ở mục B vào file mới, ví dụ `content/discoverer/an-uong-lanh-manh/02-mam-com-can-bang.md`. `nn` là thứ tự bài, hai chữ số; phần sau `nn-` trùng `slug`.
+1. Chép khung ở mục B vào file mới, ví dụ `content/discoverer/be-mat-trai-dat/02-cac-chau-luc-va-dai-duong.md`. `nn` là thứ tự bài, hai chữ số; phần sau `nn-` trùng `slug`.
 2. Điền từ trên xuống. Không đổi, không thêm, không bỏ tên mục `##`. Mục không dùng (ví dụ Thưởng) thì giữ tiêu đề, để trống. Mọi dòng `id:` để trống (xem đoạn "id và key").
    - Máy bắt buộc mọi mục của khung, trừ các mục Ghi chú: `## Ghi chú cho hoạ sĩ`, `## Ghi chú cho dev` (bài) và `## Ghi chú` (chủ đề). Biên tập vẫn viết đủ các mục Ghi chú.
    - `## Câu hỏi lớn` của chủ đề phải có tiêu đề, phần dưới được để trống.
 3. Kiểm bài bằng máy (`content-cli`, SK-027). Hai lệnh, chạy từ gốc repo:
    ```sh
-   npm --prefix tools/content-cli run validate -- content/discoverer/an-uong-lanh-manh   # kiểm cả chủ đề, không ghi gì
-   npm --prefix tools/content-cli run ids -- content/discoverer/an-uong-lanh-manh/02-mam-com-can-bang.md   # bài mới: điền id, chạy một lần
+   npm --prefix tools/content-cli run validate -- content/discoverer/be-mat-trai-dat   # kiểm cả chủ đề, không ghi gì
+   npm --prefix tools/content-cli run ids -- content/discoverer/be-mat-trai-dat/02-cac-chau-luc-va-dai-duong.md   # bài mới: điền id, chạy một lần
    ```
    - `validate` đọc thẳng file markdown. Máy kiểm cú pháp, rồi schema, rồi luật theo nhóm tuổi.
    - Mỗi lỗi in một dòng `<file>:<dòng> <JSON pointer> [<mã>] <thông báo>`. Số dòng là dòng thật trong file `.md`; thông báo gọi theo tên trong markdown và nói cách sửa.
@@ -44,13 +44,28 @@ Khung chuẩn cho mỗi bài `content/<age_group>/<topic_slug>/<nn>-<lesson_slug
 - Đặt key: câu quiz `q1`…`q6`; khởi động `w1`…`w3`; từ vựng là chính từ tiếng Anh (`carbohydrate`); key con = key cha + `_` + tên ngắn (`q1_orange`, `tray_rice`).
 - Bài đã phát hành thì không đổi key.
 
+**Bài nói về tự nhiên chung (G1–G5)** *(nháp AI, 27/11, SK-075)*
+
+Áp cho mọi nhóm tuổi (Explorer, Discoverer, Scientist). Định nghĩa chép từ `docs/discoverer-review-2026-11-20.md` mục 1 (Duy chốt 20/11, G5 chốt 22/11); Duy 27/11 đồng ý áp ngược cho Explorer (SK-075). Một bài **đạt** khi qua cả năm điều:
+- **G1. Chủ đề là một phần của tự nhiên:** một hiện tượng, một nhóm sinh vật, một phần của Trái Đất hay vũ trụ. Kiến thức đúng ở mọi nơi trên Trái Đất.
+- **G2. Tên bài, Mục tiêu và ý chính không xoay quanh:** một người, một nghề, một dụng cụ, một thang đo, hay một địa danh hoặc một nước. Ví dụ Việt Nam (sông Hồng, Hạ Long, bão miền Trung) vẫn dùng *bên trong* ô Học và quiz để trẻ thấy gần (nguyên tắc N5 của bản rà 18/11), nhưng không làm tên bài.
+- **G3. Không phải bài về an toàn, sức khoẻ, lối sống hay công dụng của đồ vật.** Đây là nguyên tắc N1 áp từ cấp chủ đề xuống cấp bài. Câu an toàn cần cho trẻ giữ thành một ô "Cùng người lớn" trong bài tự nhiên liên quan, như Explorer #9 bài 4–6.
+- **G4. Mỗi ý dạy một lần trong nhóm** (N4). Bài trùng ý thì gộp.
+- **G5. Ví dụ ưu tiên ví dụ chung của thế giới.** Ví dụ Việt Nam chỉ là một trong nhiều ví dụ, đứng cạnh ví dụ ở nơi khác, không là ví dụ duy nhất của một ý. Bài Discoverer cũng không giả định bé đã học Explorer: ô đầu nhắc lại ngắn, phần còn lại đào sâu.
+
+Cách áp khi soạn (rút từ SK-063 và SK-075):
+- Tên bài, Mục tiêu, ba ý chính không có "Vietnam", "Việt Nam", tên miền, tên tỉnh, Tết hay tên một món, một cây chỉ có ở Việt Nam.
+- Mùa và thời tiết dạy như một ý chung: có nơi bốn mùa, có nơi mùa mưa và mùa khô. Không chia theo miền Việt Nam ở câu chính hay ý chính.
+- Ô Học có ví dụ Việt Nam thì chính ô đó, hoặc một ô cùng ý, có thêm ít nhất một ví dụ ở nơi khác.
+- Slug là khoá nội bộ: đổi tên bài thì giữ `slug`, `id`, số bài (ví dụ `da-va-dat/09-cac-loai-dat-o-viet-nam`).
+
 **Chữ cho trẻ (syllabus-progression mục 8)**
 - Số từ mỗi câu EN: Explorer ≤ 6–8, Discoverer ≤ 10, Scientist ≤ 12–15. Tính cả gợi ý, giải thích, lời nhắn.
 - Số từ EN trên một màn: Explorer ≤ 15, Discoverer ≤ 30, Scientist ≤ 40–50.
 - Mỗi câu một ý. Ngoài từ mới của bài, chỉ dùng từ trong danh sách Cambridge Starters/Movers hoặc từ đã học.
 - Từ mới (`tier: core`) mỗi bài: Explorer 2–3, Discoverer 3–4, Scientist 4–5. Từ đọc thêm để `tier: extra`. Tổng 4–8 từ.
 - Tiếng Việt là phụ đề và cũng được máy đọc thành tiếng: xưng "em", câu ngắn, số viết bằng chữ, không viết tắt, không ký hiệu (&, /, %, ·). Dấu "—" hạn chế; nếu giữ thì thêm dòng `>` nhắc nghe thử.
-- Dùng ví dụ quen với trẻ Việt Nam: mâm cơm, rau muống, mùa mưa, ếch đồng.
+- Ví dụ ưu tiên ví dụ chung của thế giới (G5, đoạn ngay trên): con vật, cây, cảnh có ở nhiều nơi. Ví dụ quen với trẻ Việt Nam (rau muống, ếch đồng, mùa mưa) được dùng bên trong ô Học và quiz để bé thấy gần, nhưng đứng cạnh ví dụ ở nơi khác, không là ví dụ duy nhất của một ý, và không lên tên bài, Mục tiêu, ý chính.
 - Không chép câu chữ, hình hay ví dụ của Oak; không nhắc tên Oak trong chữ cho trẻ (`oak_unit_ref` là trường nội bộ).
 
 **Hình (SK-033)** *(nháp AI)*
@@ -71,7 +86,7 @@ Duy chốt 9/11: trẻ học chủ yếu bằng hình. Hình là ảnh chụp th
 Duy chốt 10/11: đồ vật, cảnh không có ảnh miễn phí hợp lệ thì designer vẽ minh hoạ gần thực tế (hình tự vẽ, credit "Science Kids", `changes: ["drawn"]`); cảnh khó thì designer ghép từ ảnh đã có (hình ghép). Hình không có chữ ở mọi nhóm tuổi, kể cả nhãn chữ song ngữ ở phần Học: tên gọi nằm ở câu, món ví dụ và từ vựng.
 - **Chỗ phải có `image`** (mọi nhóm tuổi):
   - mọi câu Khởi động và Quiz, ở cấp câu (ba dòng `image.*` ngay sau `prompt.*`), kể cả câu đã có hình ở lựa chọn;
-  - mọi `#### option` của `single_choice`, `multi_choice`; mọi `#### bank` của `fill_blank_bank`; mọi `#### item` của `build_tray`;
+  - mọi `#### option` của `single_choice`, `multi_choice`; mọi `#### bank` của `fill_blank_bank`; mọi `#### item` của `build_tray`; mọi `#### group` (giỏ) và `#### item` (thẻ) của `sort_into_groups` (SK-071; thiếu là lỗi `sort_image_required`);
   - ô Học, từ vựng, thẻ thưởng vẫn có hình như trước; `#### item` của `order_sequence` và `#### bar` của `picture_bar_chart` cũng viết hình.
   - Máy: `validate` cảnh báo chỗ thiếu; Duy duyệt xong bài thử thì thành lỗi.
 - **`brief`**: một dòng tiếng Việt tả ảnh cần tìm, đủ để người chọn ảnh loại ứng viên sai.
@@ -86,7 +101,7 @@ Duy chốt 10/11: đồ vật, cảnh không có ảnh miễn phí hợp lệ th
   - Một ô chỉ có một nhãn. Brief "Dùng lại hình `<key>`" (đoạn **Dùng lại hình** bên dưới) không cần nhãn, dù hình gốc là hình tự vẽ hay hình ghép.
   - Rồi tới vật chính, cảnh, góc chụp (từ xa, từ trên cao, cận cảnh), nền; điều phải thấy và điều không được có, nhất là chỗ dễ lẫn sang lựa chọn khác ("không thấy sông hay hồ").
   - Không có người nhận ra mặt, nhất là trẻ em; nhân vật trong câu (Mai) chỉ thấy tay hoặc dáng ở xa. Không logo, nhãn hiệu, bao bì có thương hiệu, biển số, tên tàu.
-  - Bối cảnh Việt Nam khi bài cần (ao làng, đồi chè, cánh đồng muối).
+  - Bối cảnh Việt Nam khi ô hay câu nói về một ví dụ Việt Nam (ao làng, đồi chè, cánh đồng muối); ô nói ý chung thì chọn cảnh tự nhiên chung, không buộc là Việt Nam (G5).
   - Kết thúc bằng `Từ khoá tìm ảnh (EN): …` trên cùng dòng (trừ brief `[hình vẽ]`, và brief `[sơ đồ ghép ảnh]` có mọi phần là hình dùng lại): ba đến sáu từ tiếng Anh viết như một câu tìm kiếm, cách nhau bằng dấu cách, từ chung nhất trước. Cụm gọi tên một vật (polar bear, Ha Long Bay) tính là một từ.
   - Ví dụ: `image.brief: [ảnh] Một cái ao nhỏ ở làng quê, mặt nước có lá sen, thấy bờ ao bao quanh; không có người, không có chữ. Từ khoá tìm ảnh (EN): pond village lotus leaves`
 - **Hình không lộ đáp án:**
@@ -101,16 +116,24 @@ Duy chốt 10/11: đồ vật, cảnh không có ảnh miễn phí hợp lệ th
 1. **Hình ghép ở ô Học vừa khung dọc 0,8 tới 0,89 trên 1** (trang Học trên iPhone 16). Ghép hai ảnh thì xếp trên dưới, không xếp cạnh nhau. Hình ghép (hay hình vẽ) ngang hoặc vuông thì mọi chủ thể nằm trong vùng an toàn giữa, khoảng tám mươi phần trăm bề ngang (khung 1024 điểm ảnh: x từ 157 tới 867). Designer xem thử ở khung 0,8 và 0,89 trước khi giao. Chủ thể không chạm mép ở mọi khung mà ảnh được dùng (ô Học, câu hỏi 4:3, thẻ lựa chọn 5:2, thẻ từ 4:3, món Chơi, thẻ thưởng vuông); ảnh dùng ở hai khung quá khác nhau thì brief ghi "cắt riêng bản …".
 2. **Thẻ `order_sequence` không trỏ `same_as` tới hình ghép ngang.** Thẻ xếp thứ tự là thẻ dọc khoảng 0,72 trên 1. Cần cùng ảnh thì tách mục riêng, cắt dọc quanh chủ thể; brief của thẻ ghi "thẻ dọc khoảng 0,72:1". Hình ghép, sơ đồ khung dọc của ô Học cũng không dùng thẳng cho thẻ từ 4:3: dùng ảnh khác hoặc ghi "cắt riêng bản 4:3".
 3. **`alt` của hình câu hỏi không lộ đáp án.** Ở Discoverer, app ẩn hình câu hỏi khi mọi lựa chọn có hình, nhưng `alt` vẫn có trong gói và VoiceOver vẫn đọc. Dùng lại một hình mà `alt` gốc gọi tên đáp án thì sửa `alt` (đoạn **Dùng lại hình**); designer báo khi ảnh buộc `alt` phải nói tên đáp án. Hình câu hỏi cũng không trùng ảnh một lựa chọn, một thẻ của chính câu đó.
-4. **Ý chính chung ít nhất hai từ EN với ô Học tương ứng** (màn Tổng kết ghép ảnh cho ý chính theo từ, `KeyPointPictures.match` trong `apps/ios/Packages/SKKit/Sources/LessonPlayer/LessonRecap.swift`). Cách tính: lấy nhãn cộng câu chính của ô; chữ thường; bỏ từ hai chữ cái trở xuống và từ dừng (the, and, of, is, are, very, many, some, one, two, over, under, into, out, there, this…); cắt đuôi `ies` (thành `y`), `es`, `s`, `ed`, `ing` khi còn ít nhất ba chữ; cắt `e` cuối khi còn hơn ba chữ. Ô của ý chính thứ i phải chung ít nhất hai từ, và nhiều từ hơn ô đứng thứ i trong danh sách (ô đầu thường là ô nhắc lại, nên ý chính một phải chung với ô của mình nhiều từ hơn với ô nhắc lại). Biên tập ghi bảng "Ghép ý chính với ô Học" ở `_topic.md` và một dòng `>` ở mục Học mỗi bài; sửa câu ý chính, nhãn hay câu chính ô thì tính lại.
+4. **Ý chính chung ít nhất hai từ EN với ô Học tương ứng** (màn Tổng kết ghép ảnh cho ý chính theo từ, `KeyPointPictures.match` trong `apps/ios/Packages/SKKit/Sources/LessonPlayer/LessonRecap.swift`). Cách tính: lấy nhãn cộng câu chính của ô; chữ thường; bỏ từ hai chữ cái trở xuống và từ dừng (the, and, of, is, are, very, many, some, one, two, over, under, into, out, there, this…); cắt đuôi `ies` (thành `y`), `es`, `s`, `ed`, `ing` khi còn ít nhất ba chữ; cắt `e` cuối khi còn hơn ba chữ. Ô của ý chính thứ i phải chung ít nhất hai từ, và nhiều từ hơn ô đứng thứ i trong danh sách (ô đầu thường là ô nhắc lại, nên ý chính một phải chung với ô của mình nhiều từ hơn với ô nhắc lại). Biên tập ghi bảng "Ghép ý chính với ô Học" ở `_topic.md` và một dòng `>` ở mục Học mỗi bài; sửa câu ý chính, nhãn hay câu chính ô thì tính lại. Bảng "Ghép ý chính" lấy từ `validate --key-points`, không đếm tay. (SK-069 Quyết định 8; máy báo `key_point_picture` khi một ý không chung đủ hai từ với ô nào, `no_shared_words`, hay hai ý cùng nhắm một ô, `same_best_group`.) Biên tập không chạy lệnh thì nhờ phiên chính in bảng và dán đè bảng cũ.
 5. **Không dùng nguồn rawpixel** (chặn máy đọc, không xác minh được trang gốc và giấy phép). Với mọi nguồn khác, mở trang gốc từng ảnh; ảnh cơ quan nhà nước Mỹ (NOAA, NASA, USGS, NPS) đọc dòng credit, loại ảnh credit người hay tổ chức bên ngoài trừ khi trang ghi phạm vi công cộng hay CC BY.
 6. **Ảnh đủ lớn** (SK-067 mục E luật 1–2; lỗi ảnh sứa 227 điểm ảnh của SK-066). Ảnh nguồn và ảnh sau khi cắt đều có cạnh dài từ sáu trăm điểm ảnh trở lên (ngưỡng `MIN_EDGE` của `tools/content-cli/src/images/sources.ts`); không dùng ảnh nhỏ hơn. Ảnh Commons rộng từ chín trăm sáu mươi mốt tới một nghìn hai trăm tám mươi điểm ảnh nay được tải bản rộng chín trăm sáu mươi; vì vậy ảnh dùng ở ô Học, hay dùng từ ba chỗ trở lên trong một bài, chọn ảnh nguồn rộng hơn một nghìn hai trăm tám mươi điểm ảnh, hoặc chấp nhận bản chín trăm sáu mươi. Không dùng một ảnh nhỏ cho nhiều chỗ.
 7. **Một ảnh, một vai trong câu hỏi; hai đáp án đúng không giống nhau** (SK-067 mục E luật 3–4; lỗi câu q3 bài 5 của SK-066). Một ảnh dùng tối đa ba chỗ trong một bài (ô Học, món Chơi, hình câu hỏi, lựa chọn, thẻ, từ vựng đều tính là một chỗ). Một ảnh không vừa là lựa chọn của câu này vừa là thẻ (thẻ từ, thẻ xếp thứ tự) của câu khác trong cùng một bài. Hai đáp án đúng của một câu không được trông giống nhau (màu, nền, bố cục), để bé phải hiểu mới chọn được; `alt` của các lựa chọn đúng không chung một chữ gọi tên đáp án. Biên tập ghi bảng "số chỗ dùng mỗi ảnh" ở Ghi chú cho hoạ sĩ của bài.
 8. **Cặp ảnh so sánh cùng cảnh** (SK-067 mục E luật 5; lỗi cặp ảnh triều Hopewell Rocks của SK-066). Cặp hay chuỗi ảnh so sánh trước và sau (băng trước và sau khi tan, đĩa nước nắng và râm, mặt hồ mùa hè và mùa đông, triều lên và triều xuống) phải cùng cảnh, cùng góc, cùng mùa, cùng ánh sáng, chỉ khác đúng điều được so. Không có ảnh thật như vậy với giấy phép nhận được thì dùng chuỗi khung giấy cắt style E (hai tới bốn khung cùng cảnh), không ghép hai ảnh khác nơi.
 9. **Không bàn tay, không người làm chủ thể; không vật có nhãn, chữ** (SK-068 mục E luật 7–8; lỗi ảnh diều có bạn nhỏ, bàn tay cầm đất, chai có nhãn "SALU…" của SK-067). Không ảnh nào có bàn tay hay người làm chủ thể, kể cả chụp từ sau lưng, kể cả bàn tay cầm vật. Ảnh "nắm đất", "nắm cát", "cốc nước trên tay" thay bằng cảnh tự nhiên hay hình giấy cắt. Không vật có nhãn, chữ dù nhỏ hay ở mép ảnh: chai, cốc, biển báo, tên thuyền, cột mốc, bảng tên thác, chữ khắc trên đá. Không cắt bỏ được thì đổi ảnh hoặc vẽ giấy cắt. Brief ghi rõ "không người làm chủ thể, không tay, không chữ, không nhãn". **Ngoại lệ duy nhất:** hình giấy cắt của ô "Cùng người lớn" (ô an toàn, G3) được vẽ một người lớn và một bạn nhỏ làm chủ thể, đúng brief: vẽ từ phía sau, không nét mặt, đứng trên lối đi xa mép nước; không lội, bơi, trèo, đứng mép thác, mép hồ (SK-068 tester vòng 2 góp ý 6). Ảnh chụp ở bài có ô này vẫn theo luật trên, không có người tí hon giữa cảnh.
+    - **Ngoại lệ chủ đề cơ thể người** (PM chốt 27/11, bản rà template câu 2; SK-075 mục B5). Áp cho Explorer #6 *Cơ thể của em*, Discoverer #3 *Hô hấp*, Discoverer #4 *Não bộ và giác quan*:
+      - bộ phận cơ thể (tay, chân, mũi, tai, mắt, lưỡi, da) được làm chủ thể khi đó là điều bài dạy;
+      - không thấy mặt người nhận ra được, nhất là trẻ em;
+      - không chữ, nhãn; không vết thương, bệnh;
+      - luật 10 (đúng khoa học) vẫn áp.
 10. **Ảnh đúng khoa học, không chỉ đúng hình** (SK-068 mục E luật 9; lỗi bọt khí, thác "đóng băng" mà nước vẫn chảy, suối nóng chín mươi ba độ C dùng cho "nước sôi" của SK-067). Ảnh phải đúng điều câu chữ nói, không chỉ trông giống. Ví dụ: "mạch nước" là nước tự trồi lên, không ống, vòi, máng; "châu thổ" là châu thổ thật nhiều nhánh, không phải cửa sông thường; "hồ miệng núi lửa" đúng là miệng núi lửa; "nguồn sông" là suối đầu nguồn, không phải khúc sông giữa đồng; "mưa" thấy rõ hạt hay màn mưa; con vật đúng loài, đúng giai đoạn (ấu trùng chuồn chuồn không nhầm phù du, cà cuống). Brief ghi điều ảnh phải đúng; ảnh nào designer không chắc thì ghi "chưa chắc đúng khoa học" vào ticket để tester đối chiếu.
-11. **Ảnh mượn xem lại như ảnh mới; một ảnh không hiện hai lần trong một lượt quiz** (SK-068 mục E luật 10–11; lỗi chim cánh cụt có ba du khách, mưa có nhà gỗ làm chủ thể, `q3_sand`/`q6` bài 1, `q2_condense`/`q6` bài 6 của SK-067).
+11. **Ảnh mượn xem lại như ảnh mới; một ảnh không hiện quá số lần cho phép trong một lượt** (SK-068 mục E luật 10–11; lỗi chim cánh cụt có ba du khách, mưa có nhà gỗ làm chủ thể, `q3_sand`/`q6` bài 1, `q2_condense`/`q6` bài 6 của SK-067; ngưỡng theo nhóm tuổi: SK-069 Quyết định 9, 27/11).
     - Ảnh mượn từ chủ đề khác ("Dùng lại hình … ở bài …"): designer mở lại trang gốc và file, phóng to, xét đủ luật như ảnh mới. Lỗi ở ảnh mượn: làm mục riêng trong chủ đề đang soạn, không sửa file chủ đề khác, ghi vào ticket cho PM.
-    - Trong một lượt Quiz (sáu câu), một ảnh chỉ hiện một lần, tính cả hình câu `true_false` (app hiện hình này), lựa chọn, thẻ từ, thẻ xếp thứ tự. Hình câu hỏi app ẩn (mọi lựa chọn có hình) không tính.
+    - **Lượt** là Khởi động cộng Quiz của một bài (tối đa chín câu). Tính mọi chỗ app hiện: hình câu `true_false` (app hiện hình này), lựa chọn, thẻ từ, thẻ xếp thứ tự. Hình câu hỏi app ẩn (mọi lựa chọn có hình) không tính.
+    - **Discoverer, Scientist:** một ảnh hiện một lần trong lượt.
+    - **Explorer:** một ảnh hiện tối đa hai lần trong lượt, ở hai câu hỏi hai điều khác nhau. Lần sau không được để bé trả lời bằng cách nhớ đáp án câu trước (ví dụ: lần đầu là đáp án "con nào biết bay", lần sau lại là đáp án "con nào có cánh" thì không đạt). Máy chỉ báo khi hiện từ ba lần (`twice_in_run`); điều "hai điều khác nhau" biên tập kiểm bằng mắt.
+    - **Mọi nhóm tuổi:** một ảnh không vừa là lựa chọn của câu này vừa là thẻ (thẻ từ, thẻ xếp thứ tự) của câu khác (luật 7), kể cả ở Explorer khi chỉ hiện hai lần. Máy báo `option_and_card`.
     - Hai ô Học của hai bài không chung một ảnh và một `alt`. Một ảnh không làm hình cho hai từ vựng khác nghĩa.
     - Biên tập ghi bảng "số chỗ dùng mỗi ảnh" ở Ghi chú cho hoạ sĩ (luật 7) và kiểm luôn luật này.
 12. **`alt` khớp ảnh thật sau khi chọn** (SK-068 mục E luật 12; lỗi "green hills" cho cánh đồng phẳng, "icy land" cho bãi sỏi của SK-067). Ghi chú designer ở ticket có cột "câu tả ảnh thật" (EN · VI) cho **mọi** ảnh lệch brief, kể cả lệch nhỏ. Biên tập sửa `alt` và brief theo cột này (ở chỗ gốc và mọi chỗ "Dùng lại hình") trước tester vòng 2.
@@ -124,7 +147,8 @@ Duy chốt 10/11: đồ vật, cảnh không có ảnh miễn phí hợp lệ th
 - Câu bắt misconception ghi `misconception: <key>`; key lấy từ `_topic.md`. Số câu như vậy theo nhóm tuổi ở bảng dưới. *(nháp AI)*
 - Format được dùng, số lựa chọn, chỗ bắt buộc có hình, phân bổ DOK, số format khác nhau và số từ mỗi câu: theo "Bảng luật theo nhóm tuổi" dưới đây. Nhóm tuổi lấy theo `age_group` trong `_topic.md` của chủ đề. *(nháp AI)*
 - Câu nào cũng đủ `prompt`, `hint`, `explanation_correct`, `explanation_wrong`, cả EN và VI. Gợi ý dẫn đường, không nói thẳng đáp án.
-- Câu 6 có lời Na (`speaker: na`): `instruction` là "Challenge: check Na's idea" · "Thử thách: kiểm tra ý của Na"; `labels` là "Yes" · "Na đúng" và "No" · "Na chưa đúng". Nhãn trung tính vì Na có lúc nói đúng; không dùng "spot the mistake", vì nhãn đó báo trước Na sai.
+- **Discoverer, Scientist:** câu 6 có lời Na (`speaker: na`): `instruction` là "Challenge: check Na's idea" · "Thử thách: kiểm tra ý của Na"; `labels` là "Yes" · "Na đúng" và "No" · "Na chưa đúng". Nhãn trung tính vì Na có lúc nói đúng; không dùng "spot the mistake", vì nhãn đó báo trước Na sai.
+- **Explorer không có lời Na** (0/64 bài, đúng thiết kế): câu 6 là câu misconception bằng hình (bảng luật theo nhóm tuổi), không `speaker`, không `statement`, không `instruction` "Challenge: check Na's idea".
 - Khởi động 2–3 câu; câu nào cũng có `recall_from`.
 
 **Phản hồi sau mỗi lần chọn (SK-044)** *(nháp AI, 13/11)*
@@ -356,7 +380,7 @@ version: 1
 
 ### tray
 id:
-type: build_tray
+type: build_tray            (Discoverer, Scientist; Explorer dùng sort_into_groups, mẫu ở mục C)
 version: 1
 …
 
@@ -503,7 +527,7 @@ image.alt.vi: …
 ### qx
 format: true_false
 answer: false
-instruction.en: Challenge: check Na's idea   (câu 6 có lời Na, mọi chủ đề)
+instruction.en: Challenge: check Na's idea   (câu 6 có lời Na, mọi chủ đề Discoverer và Scientist; Explorer không có lời Na)
 instruction.vi: Thử thách: kiểm tra ý của Na
 statement.en: …                  (không bắt buộc: lời nhân vật)
 statement.vi: …
@@ -610,6 +634,31 @@ group: tray_carb
 image.brief: [ảnh] … Từ khoá tìm ảnh (EN): …   (bắt buộc)
 image.alt.en: …
 image.alt.vi: …
+
+### tray                         (Explorer: xếp vào giỏ, SK-071)
+type: sort_into_groups
+prompt.en: Put each animal in its basket.   (một câu ≤ 8 từ EN)
+prompt.vi: Em xếp mỗi con vật vào đúng giỏ nhé.
+messages.start.en: Is it a bird or a reptile?   (cách nghĩ để xếp; không cần nêu tên từng giỏ)
+messages.start.vi: Con này là chim hay bò sát nhỉ?
+messages.done.en: Great! Birds have feathers. Reptiles have scales.   (câu khen khi xếp xong, đúng với cả bộ thẻ)
+messages.done.vi: Tuyệt! Chim có lông vũ. Bò sát có vảy.
+#### group tray_bird                (2–3 giỏ, theo thứ tự hiện trên màn)
+label.en: Bird                   (tên giỏ ≤ khoảng 20 ký tự mỗi thứ tiếng)
+label.vi: Chim
+color: vang_hoe
+image.brief: Dùng lại hình `explore_birds`. Từ khoá tìm ảnh (EN): …   (bắt buộc; ảnh ô Học, khác loài với mọi thẻ)
+image.alt.en: …
+image.alt.vi: …
+#### item tray_penguin             (4–6 thẻ, chia đều cho các giỏ; mỗi giỏ ít nhất một thẻ)
+label.en: Penguin
+label.vi: Chim cánh cụt
+group: tray_bird
+image.brief: [ảnh] … Từ khoá tìm ảnh (EN): …   (bắt buộc)
+image.alt.en: …
+image.alt.vi: …
+feedback.en: Look! Does it have feathers and a beak?   (bắt buộc; ≤ 8 từ EN; gợi ý khi xếp sai)
+feedback.vi: Em nhìn xem, nó có lông vũ và có mỏ không?
 ````
 
 (Ghi chú trong ngoặc ở mục C chỉ để giải thích, không chép vào bài. Mỗi `messages.*` viết thành hai dòng `.en` và `.vi` riêng.)
@@ -623,7 +672,21 @@ image.alt.vi: …
   - `prompt` và `messages.balanced` phải đúng khi bé chọn đủ món đúng mà cùng một nhóm (ba con lông dày vẫn đạt). Không viết "ba con khác nhau", "một con đi, một con bơi, một con bay";
   - nhóm `required` vẫn giữ để chia kệ và cho SK-071; số món không thuộc nhóm `limit` phải từ `capacity` trở lên (`validate` báo `tray_unreachable` nếu thiếu).
 - **Discoverer, Scientist: `success_when: all_required_and_no_limit`** như cũ (đủ mỗi nhóm `required`, không món `limit`); vẫn cần `messages.full` và `messages.missing.<key nhóm required>`.
-- Dòng "Màn Chơi, ví dụ để kiểm" trong Ghi chú của bài Explorer chỉ dùng `start`, `has_limited`, `balanced`.
+- Dòng "Màn Chơi, ví dụ để kiểm" trong Ghi chú của bài Explorer còn `build_tray` chỉ dùng `start`, `has_limited`, `balanced`.
+- Khay `build_tray` ở Explorer là cách cũ: `validate` cảnh báo `explorer_play_legacy`. Bài Explorer mới và bài Explorer mở lại dùng giỏ (đoạn ngay dưới).
+
+**Chơi Explorer: xếp vào giỏ `sort_into_groups` (SK-071, 27/11)** *(nháp AI)*
+
+Duy chốt 25/11: bé 5–7 tuổi xếp từng hình vào giỏ có hình, mỗi lần chạm một quyết định. Khung ở mục C (`### tray` với `type: sort_into_groups`); cú pháp ở `tools/content-cli/README.md` mục "Đọc markdown".
+- **Luật chơi (app lo, biên tập không viết):** thẻ sai không bao giờ vào giỏ, trượt về kệ và app đọc `feedback` của thẻ; thẻ đã vào giỏ là khoá, bé không phải bỏ ra; sai lần hai thì giỏ đúng sáng lên; xếp hết thẻ là xong, không tính sao. Không có "Hết chỗ rồi", không giới hạn số thẻ mỗi giỏ. Câu nhắc chung của màn ("Tap a picture first.", gợi ý bàn tay) là chuỗi của app, không viết trong bài.
+- **Giỏ:** 2–3 giỏ, mỗi nhóm ý của bài là một giỏ. Tên giỏ ngắn (khoảng 20 ký tự trở xuống mỗi thứ tiếng, vừa hai dòng trong giỏ hẹp), gọi tên loại ("Six legs", "Eats both"); app chỉ in một thứ tiếng. `color` là một trong năm màu nhóm, các giỏ khác màu nhau.
+- **Thẻ:** 4–6 thẻ, chia đều cho các giỏ (2 giỏ: 2–3 thẻ mỗi giỏ; 3 giỏ: 1–2 thẻ mỗi giỏ). Mỗi thẻ đúng một giỏ. **Không có món bẫy** (không `role`, không nhóm `limit`). Ý phân biệt mà khay cũ dùng bẫy để dạy ("không phải vật sống", "có xương sống") để Quiz lo: Quiz chưa có câu nào hỏi thì ghi đề xuất vào ticket, không tự thêm câu.
+- **Ảnh giỏ:** lấy một ảnh ô Học của bài ("Dùng lại hình `explore_…`."). Con vật hay vật trong ảnh giỏ **khác loài với mọi thẻ và trông không giống thẻ nào**: giỏ "Tám chân" là ảnh nhện mà thẻ cũng là nhện thì bé chỉ ghép hai hình giống nhau. Máy chỉ bắt ảnh giỏ trùng hẳn ảnh thẻ (`sort_image_reused`); giống chủ thể thì biên tập kiểm bằng mắt và ghi vào ticket. Ô Học không có ảnh hợp lệ thì dùng lại ảnh có sẵn khác của chủ đề, hoặc ảnh cảnh khi giỏ nói nơi sống (đất, trời, nước), và ghi lý do bằng dòng `>`. Ảnh giỏ là thêm một chỗ dùng (luật 7: tối đa ba chỗ mỗi ảnh trong bài).
+- **Không có ảnh giỏ hợp lệ cho một nhóm** (nhóm chỉ có một con, con đó phải là thẻ): gộp nhóm hay bớt nhóm, giữ ý chính của bài ở ranh giới giữa các giỏ, ghi lý do bằng dòng `>` (ví dụ *Gọi tên và nhóm động vật* bài 3, 7, 8).
+- **`feedback`** (bắt buộc mỗi thẻ): một câu ≤ 8 từ EN, chỉ chỗ cần nhìn hay việc cần làm ("Look! Does it have wings?", "Count its legs, one by one."), không nói đáp án, không gọi tên giỏ. Lần sai thứ hai app đọc lại câu này. Điều cần biết không nhìn thấy (thức ăn) thì gợi bé nhớ ("What does it like to nibble?").
+- **`prompt`** một câu ≤ 8 từ EN. **`messages.start`** nói cách nghĩ để xếp, không cần nêu tên từng giỏ (giỏ có hình và tự đọc tên). **`messages.done`** là câu khen khi xếp xong, đúng với cả bộ thẻ.
+- **Ghi chú cho hoạ sĩ:** ghi ảnh giỏ của từng giỏ, thẻ nào cùng giỏ, và điều ảnh giỏ phải thấy được (ví dụ "thấy đủ bốn chân" cho giỏ "Four legs"). Bảng "số chỗ dùng mỗi ảnh" tính cả ảnh giỏ.
+- **Ghi chú cho dev, "Màn Chơi, ví dụ để kiểm":** một thao tác sai (thẻ nào, giỏ nào, câu `feedback` nào), một thao tác đúng, và lúc xong (`done`).
 
 ## D. Bảng ánh xạ markdown → trường SK-001
 

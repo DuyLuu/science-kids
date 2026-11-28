@@ -121,6 +121,7 @@ note: Theo sườn bài 7 (Oak: con vật nhỏ nào cũng cần cùng điều k
 | 7 · `07-bao-ve-nhung-noi-song-nho.md` | 7 `protecting-microhabitats` | `review` | `tiny_animals_same_place` · `single_choice` | `firefly_card` Đom đóm |
 
 - Bảy bài khớp 1:1 bảy lesson Oak, đúng thứ tự và tên ở `content/syllabus.json`. Không đề xuất đổi.
+- **SK-075 (27/11, G1, G3; PM chốt theo đề xuất content-editor):** bài 7 đổi tên "Protecting microhabitats" · "Bảo vệ những nơi sống nhỏ" thành "What tiny animals need" · "Con vật nhỏ cần gì"; Mục tiêu "I can say what tiny animals need." · "Em nói được con vật nhỏ cần gì."; ý chính hai, ba và câu chính hai ô ("Wild corner", "Flowers and water") đổi từ việc bé làm sang ý tự nhiên; ô "Look gently" là ô "Cùng người lớn" duy nhất. Slug, `id`, số bài, khay (chỉ đổi chữ lời nhắn) giữ. **Lệch sườn có ghi:** vẫn đứng ở chỗ lesson `protecting-microhabitats`, giữ ý điều làm hại và điều con vật cần, bỏ góc "bé bảo vệ". `correction` của `tiny_animals_same_place` không đổi.
 - **`stage`:** bài 1 `opener`; bài 2, 3, 4, 6 `core`; bài 5 `apply` (dùng ý "nơi sống" của bài 4 cho cây); bài 7 `review` (Khởi động ôn trộn bài 6, bài 3 và chủ đề trước; câu q5, q6 dùng lại con vật bài 6). Bài 7 cũng có ý mới (bảo vệ), giống trường hợp bài 8 chủ đề trước (rà chữ tester 13/11 n5); PM chốt `review` hay `apply`.
 - **`est_minutes: 6`** cả bảy bài.
 - **Không có câu lời Na** (main session chốt 12/11 cho Explorer). Câu misconception là câu sáu bằng hình, DOK 2.

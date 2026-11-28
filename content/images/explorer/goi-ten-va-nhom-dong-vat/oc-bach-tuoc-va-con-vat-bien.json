@@ -107,19 +107,19 @@
     },
     "q1.q1_octopus": {
       "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Octopus_cyanea_251606691.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Octopus_cyanea_251606691.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Octopus cyanea 251606691",
-      "author": "Pauline Walsh Jacobson",
-      "license": "CC BY 4.0",
-      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Octopus_pacific.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Octopus_pacific.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "An octopus crawling over a rocky reef",
+      "author": "NOAA's National Ocean Service",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Octopus_pacific.jpg",
       "crop": {
         "left": 0.0,
-        "top": 0.2333,
+        "top": 0.25,
         "width": 1.0,
-        "height": 0.5333
+        "height": 0.681
       },
-      "note": "SK-043 (designer 13/11): crop cho khung thẻ 3 lựa chọn 5:2, con vật nằm trọn trong khung."
+      "note": "SK-071 đợt 4 (designer 27/11): bạch tuộc đang bò len giữa rạn đá dưới biển, thấy thân mềm và các xúc tu; NOAA, đảo Agrihan (khác ảnh, khác nền với ô Học). Crop 5:2 cho thẻ 3 lựa chọn."
     },
     "q2": {
       "source": "Wikimedia Commons",
@@ -165,19 +165,19 @@
     },
     "q3.q3_starfish": {
       "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Orange_sea_star_on_a_rock_beside_a_driftwood_log,_Agate_Beach,_Sue-meg_State_Park,_California.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/11/Orange_sea_star_on_a_rock_beside_a_driftwood_log%2C_Agate_Beach%2C_Sue-meg_State_Park%2C_California.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Orange sea star on a rock beside a driftwood log, Agate Beach, Sue-meg State Park, California",
-      "author": "Z3lvs",
-      "license": "CC0 1.0",
-      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Protoreaster_Nodosus.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/37/Protoreaster_Nodosus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "A pink sea star with dark spines on the sand",
+      "author": "Jacintomacaraig at English Wikipedia",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Protoreaster_Nodosus.jpg",
       "crop": {
-        "left": 0.1269,
-        "top": 0.273,
-        "width": 0.6562,
-        "height": 0.3939
+        "left": 0.0,
+        "top": 0.18,
+        "width": 1.0,
+        "height": 0.533
       },
-      "note": "SK-043 (designer 13/11): crop cho khung thẻ 3 lựa chọn 5:2, con vật nằm trọn trong khung."
+      "note": "SK-071 đợt 4 (designer 27/11): sao biển hồng có gai đen (Protoreaster nodosus) còn sống trên cát, nhìn từ trên xuống (khác màu, khác loài với sao biển cam của ô Học). Crop 5:2 cho thẻ 3 lựa chọn: hai cánh trên dưới bị cắt bớt đầu cánh."
     },
     "q3.q3_crab": {
       "same_as": "q1.q1_crab"
@@ -204,7 +204,22 @@
     "q4.q4_urchin": {
       "same_as": "q1.q1_urchin"
     },
-    "q4.q4_seahorse": {
+    "q4.q4_goldfish": {
+      "same_as": "q6.q6_goldfish",
+      "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha",
+      "note": "SK-071 sau tester đợt 4 (designer 28/11): lựa chọn cá vàng q4. Brief trỏ tray_goldfish bài con-vat-nuoi-trong-nha (cùng ảnh); trỏ q6.q6_goldfish là bản crop 5:2 của chính ảnh đó, đúng khung thẻ 3 lựa chọn như q4_dolphin, q4_urchin (tray_goldfish crop 1:1 sẽ lệch khung ×2,5)."
+    },
+    "q5": {
+      "same_as": "q5",
+      "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha"
+    },
+    "q5.q5_octopus": {
+      "same_as": "q1.q1_octopus"
+    },
+    "q5.q5_starfish": {
+      "same_as": "q3.q3_starfish"
+    },
+    "q5.q5_seahorse": {
       "source": "Wikimedia Commons",
       "source_url": "https://commons.wikimedia.org/wiki/File:Seahorse_-_Hippocampus_guttulatus.jpg",
       "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Seahorse_-_Hippocampus_guttulatus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -218,20 +233,7 @@
         "width": 1.0,
         "height": 0.6002
       },
-      "note": "SK-043 (designer 13/11): crop cho khung thẻ 3 lựa chọn 5:2, con vật nằm trọn trong khung."
-    },
-    "q5": {
-      "same_as": "q5",
-      "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha"
-    },
-    "q5.q5_octopus": {
-      "same_as": "q1.q1_octopus"
-    },
-    "q5.q5_starfish": {
-      "same_as": "q3.q3_starfish"
-    },
-    "q5.q5_seahorse": {
-      "same_as": "q4.q4_seahorse"
+      "note": "SK-071 sau tester đợt 4 (designer 28/11): đổi khoá q4.q4_seahorse thành q5.q5_seahorse (lựa chọn cá ngựa ở q4 đổi sang cá vàng; cá ngựa nay chỉ ở q5, là hình gốc của bài). Cùng ảnh, cùng crop 5:2. SK-071 đợt 4 (designer 27/11): hình gốc cá ngựa của bài (thẻ tray_seahorse đã bỏ, brief gốc chuyển về q4_seahorse). Bỏ mục tray.tray_seahorse (crop 1:1), giữ mục này (crop 5:2 đúng khung thẻ 3 lựa chọn). SK-043 (designer 13/11): crop cho khung thẻ 3 lựa chọn 5:2, con vật nằm trọn trong khung."
     },
     "q6": {
       "source": "Wikimedia Commons",
@@ -300,38 +302,6 @@
       },
       "note": "SK-043 (designer 13/11): crop cho khung trang Học 4:3, con vật nằm trọn trong khung."
     },
-    "tray.tray_octopus": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Octopus_cyanea_251606691.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Octopus_cyanea_251606691.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Octopus cyanea 251606691",
-      "author": "Pauline Walsh Jacobson",
-      "license": "CC BY 4.0",
-      "license_url": "https://creativecommons.org/licenses/by/4.0",
-      "crop": {
-        "left": 0.22,
-        "top": 0.0,
-        "width": 0.69,
-        "height": 0.92
-      },
-      "note": "SK-043 (designer 13/11): crop cho khung ô kệ Chơi 1:1, con vật nằm trọn trong khung."
-    },
-    "tray.tray_seahorse": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Seahorse_-_Hippocampus_guttulatus.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Seahorse_-_Hippocampus_guttulatus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Seahorse - Hippocampus guttulatus",
-      "author": "prilfish",
-      "license": "CC BY 2.0",
-      "license_url": "https://creativecommons.org/licenses/by/2.0",
-      "crop": {
-        "left": 0.1518,
-        "top": 0.0,
-        "width": 0.6664,
-        "height": 1.0
-      },
-      "note": "SK-043 (designer 13/11): crop cho khung ô kệ Chơi 1:1, con vật nằm trọn trong khung."
-    },
     "tray.tray_starfish": {
       "source": "Wikimedia Commons",
       "source_url": "https://commons.wikimedia.org/wiki/File:Orange_sea_star_on_a_rock_beside_a_driftwood_log,_Agate_Beach,_Sue-meg_State_Park,_California.jpg",
@@ -364,38 +334,6 @@
       },
       "note": "SK-043 (designer 13/11): crop cho khung ô kệ Chơi 1:1, con vật nằm trọn trong khung."
     },
-    "tray.tray_dolphin": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Anim1069_-_Flickr_-_NOAA_Photo_Library.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/28/Anim1069_-_Flickr_-_NOAA_Photo_Library.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "A dolphin jumping out of the sea",
-      "author": "NOAA Photo Library",
-      "license": "Public domain",
-      "license_url": "https://commons.wikimedia.org/wiki/File:Anim1069_-_Flickr_-_NOAA_Photo_Library.jpg",
-      "crop": {
-        "left": 0.0,
-        "top": 0.0,
-        "width": 0.6413,
-        "height": 0.9578
-      },
-      "note": "SK-043 (designer 13/11): crop cho khung ô kệ Chơi 1:1, con vật nằm trọn trong khung."
-    },
-    "tray.tray_sponge": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Aplysina_archeri_351482131.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/98/Aplysina_archeri_351482131.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Aplysina archeri 351482131",
-      "author": "Jay Brasher",
-      "license": "CC BY 4.0",
-      "license_url": "https://creativecommons.org/licenses/by/4.0",
-      "crop": {
-        "left": 0.1863,
-        "top": 0.0,
-        "width": 0.6975,
-        "height": 0.93
-      },
-      "note": "SK-043 (designer 13/11): crop cho khung ô kệ Chơi 1:1, con vật nằm trọn trong khung."
-    },
     "tray.tray_urchin": {
       "source": "Wikimedia Commons",
       "source_url": "https://commons.wikimedia.org/wiki/File:Diadema_antillarum_Flower_Garden_Banks.jpg",
@@ -414,35 +352,35 @@
     },
     "vocab.octopus": {
       "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Octopus_cyanea_251606691.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Octopus_cyanea_251606691.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Octopus cyanea 251606691",
-      "author": "Pauline Walsh Jacobson",
-      "license": "CC BY 4.0",
-      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Octopus_pacific.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Octopus_pacific.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "An octopus crawling over a rocky reef",
+      "author": "NOAA's National Ocean Service",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Octopus_pacific.jpg",
       "crop": {
         "left": 0.0,
-        "top": 0.1766,
+        "top": 0.149,
         "width": 1.0,
-        "height": 0.6666
+        "height": 0.851
       },
-      "note": "SK-043 (designer 13/11): crop cho khung thẻ Từ mới 2:1, con vật nằm trọn trong khung."
+      "note": "SK-071 đợt 4 (designer 27/11): cùng ảnh q1_octopus, crop 2:1 cho thẻ Từ mới."
     },
     "vocab.starfish": {
       "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Orange_sea_star_on_a_rock_beside_a_driftwood_log,_Agate_Beach,_Sue-meg_State_Park,_California.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/11/Orange_sea_star_on_a_rock_beside_a_driftwood_log%2C_Agate_Beach%2C_Sue-meg_State_Park%2C_California.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Orange sea star on a rock beside a driftwood log, Agate Beach, Sue-meg State Park, California",
-      "author": "Z3lvs",
-      "license": "CC0 1.0",
-      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Protoreaster_Nodosus.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/37/Protoreaster_Nodosus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "A pink sea star with dark spines on the sand",
+      "author": "Jacintomacaraig at English Wikipedia",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Protoreaster_Nodosus.jpg",
       "crop": {
-        "left": 0.2206,
-        "top": 0.2942,
-        "width": 0.4688,
-        "height": 0.3517
+        "left": 0.0,
+        "top": 0.12,
+        "width": 1.0,
+        "height": 0.667
       },
-      "note": "SK-043 (designer 13/11): crop cho khung thẻ Từ mới 2:1, con vật nằm trọn trong khung."
+      "note": "SK-071 đợt 4 (designer 27/11): cùng ảnh q3_starfish, crop 2:1 cho thẻ Từ mới."
     },
     "vocab.sponge": {
       "source": "Wikimedia Commons",
@@ -493,7 +431,58 @@
       "note": "SK-043 (designer 13/11): crop cho khung thẻ Từ mới 2:1, con vật nằm trọn trong khung."
     },
     "reward.octopus_card": {
-      "same_as": "tray.tray_octopus"
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Octopus_cyanea_251606691.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Octopus_cyanea_251606691.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Octopus cyanea 251606691",
+      "author": "Pauline Walsh Jacobson",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "crop": {
+        "left": 0.22,
+        "top": 0.0,
+        "width": 0.69,
+        "height": 0.92
+      },
+      "note": "SK-071 đợt 4 (designer 27/11): chuyển từ khoá tray.tray_octopus (thẻ đã bỏ). SK-043 (designer 13/11): crop cho khung ô kệ Chơi 1:1, con vật nằm trọn trong khung."
+    },
+    "tray.tray_soft": {
+      "same_as": "learn.explore.explore_soft"
+    },
+    "tray.tray_spiny": {
+      "same_as": "q6"
+    },
+    "tray.tray_squid": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Bigfin_Reef_Squid_2.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Bigfin_Reef_Squid_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Bigfin Reef Squid 2",
+      "author": "Silke Baron from Vienna, Austria",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.12,
+        "top": 0.0,
+        "width": 0.748,
+        "height": 1.0
+      },
+      "note": "SK-071 đợt 4 (designer 27/11): con mực ống còn sống bơi trên rạn san hô, nhìn nghiêng, thấy thân dài, vây và xúc tu; không thợ lặn, không chữ. Crop 1:1 cho thẻ xếp vào giỏ."
+    },
+    "tray.tray_sea_cucumber": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Reef1104_-_Flickr_-_NOAA_Photo_Library.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/43/Reef1104_-_Flickr_-_NOAA_Photo_Library.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "A prickly sea cucumber on the sand",
+      "author": "David Burdick.",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Reef1104_-_Flickr_-_NOAA_Photo_Library.jpg",
+      "crop": {
+        "left": 0.2,
+        "top": 0.0,
+        "width": 0.75,
+        "height": 1.0
+      },
+      "note": "SK-071 đợt 4 (designer 27/11): hải sâm dứa (Thelenota ananas) còn sống nằm trên cát dưới biển, thấy rõ nhiều gai nhọn khắp lưng; NOAA, Guam. Crop 1:1 cho thẻ xếp vào giỏ, cắt bớt phần đuôi bên trái."
     }
   }
 }

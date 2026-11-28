@@ -20,6 +20,7 @@
     "default_voice_mode": { "bilingual": "both", "en_first": "both", "vi_first": "both" },
     "authoring": {
       "quiz_formats": ["single_choice", "true_false", "order_sequence"],
+      "play_types": ["sort_into_groups"],
       "warmup_formats": ["single_choice", "true_false"],
       "option_count": { "single_choice": [2, 3], "order_sequence": [3, 3] },
       "image_required": ["choice_option", "sequence_item", "true_false"],
@@ -53,6 +54,7 @@
     "default_voice_mode": { "bilingual": "both", "en_first": "en", "vi_first": "both" },
     "authoring": {
       "quiz_formats": ["single_choice", "multi_choice", "true_false", "fill_blank_bank", "order_sequence", "picture_bar_chart"],
+      "play_types": ["build_tray"],
       "warmup_formats": ["single_choice", "multi_choice", "true_false", "fill_blank_bank"],
       "option_count": { "single_choice": [3, 4], "multi_choice": [2, 6], "order_sequence": [3, 5], "picture_bar_chart": [3, 4] },
       "image_required": [],
@@ -88,6 +90,7 @@
     "default_voice_mode": { "bilingual": "both", "en_first": "en", "vi_first": "both" },
     "authoring": {
       "quiz_formats": ["single_choice", "multi_choice", "true_false", "fill_blank_bank", "order_sequence", "picture_bar_chart"],
+      "play_types": ["build_tray"],
       "warmup_formats": ["single_choice", "multi_choice", "true_false", "fill_blank_bank"],
       "option_count": { "single_choice": [4, 4], "multi_choice": [2, 6], "order_sequence": [3, 6], "picture_bar_chart": [4, 4] },
       "image_required": [],

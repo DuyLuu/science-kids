@@ -19,16 +19,17 @@ vi: Cơ thể các con vật
 en: I can compare the body parts of animals.
 vi: Em so sánh được bộ phận cơ thể của các con vật.
 > Trạng thái: **nháp do AI soạn (content-editor), chưa duyệt.** Ticket SK-041, ngày 12/11/2026. Mọi dòng `id:` để trống; chạy `ids` sau bài một đến bốn.
-> Bài vận dụng (`apply`): dùng những con vật và nhóm của bài hai đến bốn để so sánh bộ phận cơ thể. Sửa `all_animals_four_legs` ở ô Học "Legs", phần Chơi, câu q4 và câu q6 (gắn key).
+> Bài vận dụng (`apply`): dùng những con vật và nhóm của bài hai đến bốn để so sánh bộ phận cơ thể. Sửa `all_animals_four_legs` ở ô Học "Legs", phần Chơi (giỏ không chân, hai chân, bốn chân), câu q4 và câu q6 (gắn key).
 
 ## Ý chính
 1.en: Animals have different body parts.
 1.vi: Các con vật có những bộ phận cơ thể khác nhau.
-2.en: Each body part helps the animal.
-2.vi: Mỗi bộ phận giúp con vật làm một việc.
-3.en: We can group animals by their body parts.
-3.vi: Mình xếp nhóm được các con vật theo bộ phận cơ thể.
+2.en: Each body part has a job. Fins help fish swim.
+2.vi: Mỗi bộ phận cơ thể làm một việc. Vây giúp cá bơi.
+3.en: We can group animals by counting legs.
+3.vi: Mình đếm chân để xếp nhóm các con vật.
 > Từ cụ thể tới trừu tượng: bộ phận nhìn thấy, việc bộ phận đó làm, rồi dùng bộ phận để xếp nhóm.
+> Ghép ý chính (SK-071 đợt 4, sửa `same_best_group`; TEMPLATE luật 4): trước 27/11 cả ba ý cùng nhắm ô "Special parts" (chung "animal", "part", "help"). Ý một giữ chữ, ghép ô "Special parts" (con voi). Ý hai thêm ví dụ vây cá, ghép ô "Fins and tail" (con cá chép). Ý ba nói cụ thể cách xếp nhóm của phần Chơi (đếm chân), ghép ô "Legs" (con gà mái). Ý của ba ý chính không đổi. Tính tay theo `key-points.ts`; phiên chính in `validate --key-points` để chốt.
 
 ## Khởi động
 
@@ -90,9 +91,10 @@ recall_from.kind: lesson
 recall_from.lesson: goi-ten-va-nhom-dong-vat/dong-vat-co-vu
 prompt.en: A cat feeds its kittens milk.
 prompt.vi: Mèo mẹ cho mèo con bú sữa.
-image.brief: Dùng lại hình `w3_cat` ở bài `khung-long/khung-long-la-gi`. Từ khoá tìm ảnh (EN): tabby cat on step side view
-image.alt.en: A cat on a step
-image.alt.vi: Con mèo trên bậc thềm
+image.brief: Dùng lại hình `q4` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): kitten sitting floor looking up
+image.alt.en: A kitten looking up
+image.alt.vi: Mèo con ngẩng đầu nhìn lên
+> SK-077 phần C (đợt 4): hình đổi từ ảnh mèo (dùng bốn chỗ trong bài, hiện ba lần trong lượt: w1, câu này, q6) sang ảnh mèo con một mình. Mèo con không bú trong ảnh, nên không đưa bằng chứng.
 answer: true
 hint.en: Is a cat a mammal?
 hint.vi: Em nghĩ xem mèo có phải động vật có vú không?
@@ -102,7 +104,7 @@ explanation_wrong.en: This is true. Kittens drink milk.
 explanation_wrong.vi: Câu này đúng. Mèo con bú sữa mẹ.
 feedback_false.en: Kittens drink milk from their mother cat.
 feedback_false.vi: Mèo con bú sữa của mèo mẹ.
-> Hình là mèo một mình, không phải ảnh mèo mẹ cho con bú của bài hai (bằng chứng của đáp án).
+> Hình là mèo con một mình, không phải ảnh mèo mẹ cho con bú của bài hai (bằng chứng của đáp án).
 
 ## Học
 
@@ -215,53 +217,54 @@ term_keys: body_part, wing, fin
 
 ## Chơi
 
-> Bé chọn ba con vật rồi đếm chân; kệ có con không có chân (rắn, cá chép), hai chân (gà mái, cò), bốn chân (mèo, ếch). Đạt khi khay có đủ ba con vật, không cần mỗi kiểu chân một con (`fill_no_limit`, SK-072); đồ vật bị từ chối, không lên khay.
-> Dùng ngay ô "Legs" (`all_animals_four_legs`): bé phải đếm chân, và thấy có con không chân (rắn, cá), có con hai chân (gà, cò).
-> Món bẫy là đồ vật giống con vật: ghế đẩu cũng có bốn chân; vịt cao su trông như con vịt. Bé phải nghĩ "đây có phải con vật không" trước khi đếm chân.
-> Kệ tám món, toàn ảnh chụp.
+> Xếp vào giỏ (`sort_into_groups`, SK-071 bước 1, 27/11, nháp AI): bé đếm chân rồi xếp sáu con vào ba giỏ: không có chân (rắn, cá chép), hai chân (gà mái, cò), bốn chân (mèo, ếch). Thẻ sai không vào giỏ; xếp hết sáu thẻ là xong.
+> Dùng ngay ô "Legs" (`all_animals_four_legs`): bé phải đếm chân từng con, và tự đặt rắn, cá vào giỏ "No legs", gà, cò vào giỏ "Two legs". Giỏ lấy lại ý "đủ ba kiểu chân" mà SK-072 làm yếu đi. Đúng ý chính ba mới ("We can group animals by counting legs.").
+> **Bỏ hai món bẫy** (ghế đẩu, vịt cao su; nhóm "Not an animal"), theo Duy chốt 25/11. Ý phân biệt của bẫy cũ là "đồ vật có chân, đồ vật giống con vật thì không phải con vật". **Quiz bài này chưa có câu nào hỏi ý đó**: đề xuất ở SK-071 mục "Content-editor bước 1 (đợt 4)", không thêm câu.
+> **Khoá `tray_stool`, `tray_rubber_duck` hết trong bài**, mà bốn bài ở chủ đề khác "Dùng lại hình" hai khoá này (`chuoi-thuc-an/01`, `co-the-cua-em/01`, `/02`, `lon-len/01`). Hai brief gốc chép ở đây để các bài đó trỏ lại ở đợt 10; designer giữ nguyên hai mục `tray.tray_stool`, `tray.tray_rubber_duck` trong file chọn ảnh của bài này tới khi đợt 10 xong (ghi ở SK-071):
+> - `tray_stool`: [ảnh] Một chiếc ghế đẩu gỗ chân cao trên nền tối, chụp chéo thấy rõ ba chân (chân thứ tư khuất phía sau); không có người, không có nhãn hiệu, không có chữ. Từ khoá tìm ảnh (EN): wooden stool four legs floor. `alt`: "A wooden stool" · "Chiếc ghế đẩu gỗ".
+> - `tray_rubber_duck`: [ảnh] Một con vịt cao su màu vàng đặt trên thành chậu nước hoặc nền trơn, nhìn nghiêng; không có nhãn hiệu, không có chữ in trên vịt, không có tay người. Từ khoá tìm ảnh (EN): yellow rubber duck side view. `alt`: "A yellow rubber duck" · "Con vịt cao su màu vàng".
+> Ảnh giỏ không lấy được từ ô Học: ảnh ô "Legs" (gà mái), "Wings" (cò), "Fins and tail" (cá chép) đều là thẻ. Ba giỏ dùng lại ảnh có sẵn của chủ đề, khác loài với mọi thẻ: cá heo (không có chân, có vây; `fact` ô "Fins and tail" nói tới cá heo), vịt (hai chân) và chó nằm (bốn chân). Không dùng chim sẻ (đáp án câu q6 "con nào có hai chân") và chim cánh cụt (thẻ câu q4). Đổi 28/11 sau tester đợt 4: giỏ "Two legs" vẹt → vịt, giỏ "Four legs" voi (ảnh ô "Special parts") → chó; lý do dưới từng giỏ.
 
 ### tray
 id: f475a460-e4d7-48b7-91f9-560dcd9eda56
-type: build_tray
+type: sort_into_groups
 version: 1
-prompt.en: Pick three animals
-prompt.vi: Chọn ba con vật
-capacity: 3
-success_when: fill_no_limit
-messages.start.en: Pick three animals, then count their legs.
-messages.start.vi: Em chọn ba con vật, rồi đếm chân nhé.
-messages.balanced.en: Great! Not every animal has four legs.
-messages.balanced.vi: Tuyệt! Đâu phải con nào cũng có bốn chân.
-messages.has_limited.en: That one is not alive. It is a thing.
-messages.has_limited.vi: Thứ này không phải vật sống. Nó là đồ vật.
-> Lời nhắn `has_limited` đúng với cả hai món bẫy (ghế đẩu, vịt cao su).
-> SK-072: bỏ `messages.full`, `messages.missing.*`. `prompt` cũ "Pick three animals with different legs" · "Chọn ba con vật có số chân khác nhau" và `start` cũ "Find no legs, two legs and four legs." đòi đủ ba kiểu chân; `balanced` VI cũ "Mỗi con vật có số chân khác nhau." sai khi khay có hai con bốn chân. Cả ba đã đổi. Kệ chỉ có hai con bốn chân (mèo, ếch), nên khay đạt luôn có ít nhất một con không chân hay hai chân: `balanced` mới luôn đúng và nhắc lại `all_animals_four_legs`.
-> **SK-072, Chơi mất một phần ý chính:** khay không còn đòi đủ ba kiểu chân (không chân, hai chân, bốn chân); bé chọn rắn, cá chép, gà mái vẫn đạt. Ý "không phải con nào cũng bốn chân" còn.
+prompt.en: Put each animal in its basket.
+prompt.vi: Em xếp mỗi con vật vào đúng giỏ nhé.
+messages.start.en: Count the legs on each animal.
+messages.start.vi: Em đếm chân của từng con vật nhé.
+messages.done.en: Great! Not every animal has four legs.
+messages.done.vi: Tuyệt! Đâu phải con nào cũng có bốn chân.
+> `done` giữ chữ `balanced` cũ: bé xếp xong là đã thấy đủ ba kiểu chân, câu luôn đúng và nhắc lại `all_animals_four_legs`. `prompt` sáu từ, `start` sáu từ, `done` bảy từ.
 
 #### group tray_none
 label.en: No legs
 label.vi: Không có chân
 color: cham
-role: required
+image.brief: Dùng lại hình `tray_dolphin` ở bài `goi-ten-va-nhom-dong-vat/dong-vat-co-vu`. Từ khoá tìm ảnh (EN): dolphin jumping out of sea NOAA
+image.alt.en: A dolphin jumping out of the sea
+image.alt.vi: Cá heo nhảy lên khỏi mặt biển
+> Nhãn "No legs" · "Không có chân" là tên loại, không phải câu phủ định về đáp án.
 
 #### group tray_two
 label.en: Two legs
 label.vi: Hai chân
 color: vang_hoe
-role: required
+image.brief: Dùng lại hình `w1_duck` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Cắt vuông lấy cả con vịt, thấy rõ hai bàn chân cam đứng trên cỏ; không cắt mất chân. Từ khoá tìm ảnh (EN): duck standing pond bank
+image.alt.en: A duck standing on the grass
+image.alt.vi: Con vịt đứng trên bãi cỏ
+> SK-071 sau tester đợt 4 (28/11, PM chốt): ảnh vẹt yến phụng chỉ thấy một bàn chân (chân kia khuất sau thân), bé không đếm được hai chân. Đổi sang ảnh vịt `w1_duck` (thấy hai chân cam). Không dùng chim cánh cụt: là thẻ giữa của q4 ("Tap from no legs to four legs"), giỏ mang ảnh đó là dạy thẳng đáp án q4. Vịt khác loài với hai thẻ cùng giỏ (gà mái, cò); ở cỡ giỏ vẫn phân biệt được với gà mái (cổ dài, mỏ bẹt; gà mái mào đỏ). `alt` giống mọi chỗ dùng lại ảnh này trong chủ đề.
+> Vịt cũng là lựa chọn q1 (đáp án, "Which animal has wings?") và q5 (lựa chọn sai, "Which one swims with fins?"). Giỏ dạy "vịt có hai chân", hai câu hỏi điều khác (có cánh; bơi bằng gì), nên không lộ đáp án. Giỏ không tính vào lượt (lượt = Khởi động + Quiz): ảnh vịt vẫn hai lần trong lượt.
 
 #### group tray_four
 label.en: Four legs
 label.vi: Bốn chân
 color: gi_dong
-role: required
-
-#### group tray_not
-label.en: Not an animal
-label.vi: Không phải con vật
-color: do_son
-role: limit
-> Nhãn nhóm bắt buộc "No legs" · "Không có chân" là tên loại, không phải câu phủ định về đáp án. Nhãn `limit` theo dạng "Not …" · "Không …".
+image.brief: Dùng lại hình `explore_pets` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Cắt vuông lấy cả con chó, thấy đủ bốn chân; không cắt mất chân nào. Từ khoá tìm ảnh (EN): yellow dog lying porch Vietnam
+image.alt.en: A dog lying on the floor
+image.alt.vi: Chú chó nằm trên sàn nhà
+> SK-071 sau tester đợt 4 (28/11, PM chốt): ảnh voi cũ (`explore_big_small` qua `explore_special`, hai chặng) là hai con voi đứng dưới nước, nước ngập quá nửa chân: không đếm được bốn chân, lại có hai con. Đổi sang ảnh chó nằm của bài một, trỏ thẳng hình gốc. Chó không là thẻ của bài (thẻ: rắn, cá chép, gà mái, cò, mèo, ếch). Chó là lựa chọn sai q1 ("Which animal has wings?", `feedback` "A dog has four legs, no wings."): giỏ dạy đúng điều `feedback` đó nói, không lộ đáp án q1.
+> Designer kiểm ảnh (cắt gần 4:3, 28/11) thấy đủ bốn chân. Không thấy thì báo content-editor; phương án dự phòng là ảnh rùa đang bò (`q3_turtle` ở bài `khung-long/vi-sao-khung-long-bien-mat`, thấy chân), không dùng trâu (thẻ q4) hay cóc (giống thẻ ếch).
 
 #### item tray_snake
 label.en: Snake
@@ -270,14 +273,8 @@ group: tray_none
 image.brief: Dùng lại hình `q5` ở bài `goi-ten-va-nhom-dong-vat/chim-va-bo-sat`. Từ khoá tìm ảnh (EN): green snake resting on branch
 image.alt.en: A snake on the leaves
 image.alt.vi: Con rắn nằm trên lá
-
-#### item tray_stool
-label.en: Stool
-label.vi: Ghế đẩu
-group: tray_not
-image.brief: [ảnh] Một chiếc ghế đẩu gỗ chân cao trên nền tối, chụp chéo thấy rõ ba chân (chân thứ tư khuất phía sau); không có người, không có nhãn hiệu, không có chữ. Từ khoá tìm ảnh (EN): wooden stool four legs floor
-image.alt.en: A wooden stool
-image.alt.vi: Chiếc ghế đẩu gỗ
+feedback.en: Look along its body. Any legs?
+feedback.vi: Em nhìn dọc thân nó. Có chân không?
 
 #### item tray_hen
 label.en: Hen
@@ -286,6 +283,8 @@ group: tray_two
 image.brief: Dùng lại hình `w3_hen` ở bài `khung-long/khung-long-la-gi`. Từ khoá tìm ảnh (EN): brown hen standing farmyard side view
 image.alt.en: A hen in a yard
 image.alt.vi: Con gà mái trong sân
+feedback.en: Count the legs it stands on.
+feedback.vi: Em đếm số chân nó đứng nhé.
 
 #### item tray_carp
 label.en: Carp
@@ -294,6 +293,8 @@ group: tray_none
 image.brief: Dùng lại hình `explore_fish` ở bài `goi-ten-va-nhom-dong-vat/ca-va-luong-cu`. Từ khoá tìm ảnh (EN): common carp swimming underwater side view
 image.alt.en: A carp swimming
 image.alt.vi: Con cá chép đang bơi
+feedback.en: Look under its body. Any legs?
+feedback.vi: Em nhìn phía dưới thân nó. Có chân không?
 
 #### item tray_cat
 label.en: Cat
@@ -302,14 +303,8 @@ group: tray_four
 image.brief: Dùng lại hình `w3_cat` ở bài `khung-long/khung-long-la-gi`. Từ khoá tìm ảnh (EN): tabby cat on step side view
 image.alt.en: A cat on a step
 image.alt.vi: Con mèo trên bậc thềm
-
-#### item tray_rubber_duck
-label.en: Rubber duck
-label.vi: Vịt cao su
-group: tray_not
-image.brief: [ảnh] Một con vịt cao su màu vàng đặt trên thành chậu nước hoặc nền trơn, nhìn nghiêng; không có nhãn hiệu, không có chữ in trên vịt, không có tay người. Từ khoá tìm ảnh (EN): yellow rubber duck side view
-image.alt.en: A yellow rubber duck
-image.alt.vi: Con vịt cao su màu vàng
+feedback.en: Count its legs, one by one.
+feedback.vi: Em đếm từng cái chân của nó nhé.
 
 #### item tray_egret
 label.en: Egret
@@ -318,6 +313,8 @@ group: tray_two
 image.brief: Dùng lại hình `tray_egret` ở bài `ho-hap/vi-sao-ta-phai-tho`. Từ khoá tìm ảnh (EN): white egret flying over grass
 image.alt.en: An egret flying over the grass
 image.alt.vi: Con cò bay trên bãi cỏ
+feedback.en: Look below its body. Count the legs.
+feedback.vi: Em nhìn phía dưới thân nó, đếm chân nhé.
 > Ảnh cò đang bay: hai chân duỗi về phía sau vẫn thấy được. Người chọn ảnh kiểm lại; không thấy rõ chân thì thay món này bằng chim sẻ (`tray_sparrow` của *Hô hấp*, chân bám cành).
 
 #### item tray_frog
@@ -327,6 +324,9 @@ group: tray_four
 image.brief: Dùng lại hình `q4_frog` ở bài `khung-long/khung-long-la-gi`. Từ khoá tìm ảnh (EN): rice field frog Hoplobatrachus front view
 image.alt.en: A frog seen from the front
 image.alt.vi: Con ếch nhìn từ phía trước
+feedback.en: Count its front and back legs.
+feedback.vi: Em đếm chân trước và chân sau của nó nhé.
+> `feedback` sáu thẻ năm đến bảy từ EN, chỉ chỗ cần nhìn hoặc việc cần làm (đếm chân), không nói số chân, không gọi tên giỏ.
 
 ## Quiz
 
@@ -358,15 +358,16 @@ image.brief: Dùng lại hình `w1_duck` ở bài `goi-ten-va-nhom-dong-vat/con-
 image.alt.en: A duck standing on the grass
 image.alt.vi: Con vịt đứng trên bãi cỏ
 
-#### option q1_lizard
+#### option q1_toad
 correct: false
-feedback.en: A lizard has four legs, no wings.
-feedback.vi: Thằn lằn có bốn chân, không có cánh.
-label.en: lizard
-label.vi: thằn lằn
-image.brief: Dùng lại hình `w3_lizard` ở bài `khung-long/khung-long-la-gi`. Từ khoá tìm ảnh (EN): common sun skink Eutropis multifasciata on rock
-image.alt.en: A lizard on a rock
-image.alt.vi: Con thằn lằn trên hòn đá
+feedback.en: A toad has four legs, no wings.
+feedback.vi: Con cóc có bốn chân, không có cánh.
+label.en: toad
+label.vi: con cóc
+image.brief: Dùng lại hình `tray_toad` ở bài `goi-ten-va-nhom-dong-vat/ca-va-luong-cu`. Từ khoá tìm ảnh (EN): Asian common toad Duttaphrynus melanostictus ground
+image.alt.en: A toad on the ground
+image.alt.vi: Con cóc trên mặt đất
+> SK-077 phần C (đợt 4): lựa chọn thằn lằn đổi sang con cóc (bài bốn). Ảnh thằn lằn hiện ba lần trong lượt (q1, q3, q6; tối đa hai). Cóc cũng bốn chân, không cánh, nên câu vẫn hỏi đúng một điều.
 
 #### option q1_dog
 correct: false
@@ -454,13 +455,14 @@ prompt.vi: Em chạm từ con không có chân tới con có bốn chân.
 image.brief: Dùng lại hình `w1` ở bài `ho-hap/vi-sao-ta-phai-tho`. Từ khoá tìm ảnh (EN): rice field wind waves Vietnam
 image.alt.en: Wind blowing over a rice field
 image.alt.vi: Gió thổi trên cánh đồng lúa
-answer: q4_goldfish, q4_penguin, q4_buffalo
+answer: q4_perch, q4_penguin, q4_buffalo
 hint.en: Count the legs on each one.
 hint.vi: Em đếm số chân của từng con nhé.
 explanation_correct.en: Yes! No legs, two legs, four legs.
 explanation_correct.vi: Đúng rồi! Không chân, hai chân, bốn chân.
-explanation_wrong.en: The order is goldfish, penguin, buffalo.
-explanation_wrong.vi: Thứ tự là cá vàng, chim cánh cụt, con trâu.
+explanation_wrong.en: The order is perch, penguin, buffalo.
+explanation_wrong.vi: Thứ tự là cá rô đồng, chim cánh cụt, con trâu.
+> SK-077 phần C (đợt 4): thẻ cá vàng đổi sang cá rô đồng (bài bốn). Ảnh cá vàng vừa là lựa chọn câu w1 vừa là thẻ câu này (`option_and_card`).
 > DOK 2: so sánh và sắp thứ tự theo một đặc điểm đếm được. Ba con không có ở kệ Chơi bài này (kệ dùng rắn, cá chép, gà, cò, mèo, ếch), nên câu không lặp đúng việc vừa làm. Thẻ trong file không theo thứ tự đúng.
 
 #### item q4_buffalo
@@ -471,12 +473,12 @@ image.alt.en: A buffalo eating grass
 image.alt.vi: Con trâu gặm cỏ
 > Designer 12/11: ảnh trâu bên suối khuất hai chân sau; ảnh trâu gặm cỏ của bài sáu thấy đủ bốn chân.
 
-#### item q4_goldfish
-label.en: goldfish
-label.vi: cá vàng
-image.brief: Dùng lại hình `tray_goldfish` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): goldfish aquarium plants side view
-image.alt.en: A goldfish in a tank
-image.alt.vi: Cá vàng trong bể
+#### item q4_perch
+label.en: climbing perch
+label.vi: cá rô đồng
+image.brief: Dùng lại hình `tray_perch` ở bài `goi-ten-va-nhom-dong-vat/ca-va-luong-cu`. Từ khoá tìm ảnh (EN): climbing perch Anabas testudineus live
+image.alt.en: A climbing perch in water
+image.alt.vi: Cá rô đồng dưới nước
 
 #### item q4_penguin
 label.en: penguin
@@ -529,7 +531,8 @@ label.en: carp
 label.vi: cá chép
 image.brief: Dùng lại hình `explore_fish` ở bài `goi-ten-va-nhom-dong-vat/ca-va-luong-cu`. Từ khoá tìm ảnh (EN): common carp swimming underwater side view
 image.alt.en: A carp swimming
-image.alt.vi: Con cá chép đang bơi
+image.alt.vi: Con chép dưới nước
+> SK-054 (đợt 4): `alt.vi` cũ "Con cá chép đang bơi" có chữ "bơi" của câu hỏi ("Con nào bơi bằng vây?") và chữ "cá", chỉ lựa chọn này có. `alt.vi` mới bỏ cả hai. `alt.en` "A carp swimming" có "swimming" nhưng câu hỏi EN là "swims"; máy quét không báo, giữ.
 > Đáp án là ảnh ô Học "Fins and tail" hôm nay; ếch và vịt bé đã gặp nhiều lần, nên không phải "hình duy nhất bé đã thấy". Cá chép cũng là món Chơi.
 
 ### q6
@@ -662,18 +665,39 @@ image.alt.vi: Chim bói cá đậu trên cành
 - **Loại hình:** toàn ảnh chụp thật.
 - **Ảnh cần tìm (bốn):** ghế đẩu gỗ bốn chân; vịt cao su vàng; hai bàn chân trần của bạn nhỏ trên sàn gạch (q6); chim bói cá (thẻ).
 - **Cần kiểm trên ảnh dùng lại:** cò đang bay thấy hai chân (món Chơi); trâu bên suối thấy đủ bốn chân (q4); chim sẻ thấy hai chân (q6). Chỗ nào không thấy rõ thì đã ghi phương án thay ngay dưới món hay thẻ đó.
-- **Kệ Chơi:** tám món đều là ảnh chụp; hai món bẫy (ghế đẩu, vịt cao su) là ảnh đồ vật thật, cùng kiểu nền như ảnh con vật.
-- **q4 (`order_sequence`):** cá vàng, chim cánh cụt, trâu cùng cỡ trong khung.
+- **Màn giỏ (SK-071, đợt 4):** sáu thẻ và ba ảnh giỏ đều là ảnh chụp con vật. Ảnh giỏ khác loài với mọi thẻ và không giống thẻ nào: giỏ "No legs" là cá heo (thẻ: rắn, cá chép), giỏ "Two legs" là vịt (thẻ: gà mái, cò), giỏ "Four legs" là chó nằm (thẻ: mèo, ếch). Ba ảnh giỏ phải thấy được điều tên giỏ nói: cá heo không có chân; vịt thấy hai chân; chó thấy bốn chân (phương án thay ghi dưới từng giỏ). Đổi 28/11 sau tester đợt 4: vẹt (chỉ thấy một chân) → vịt; voi (ngập nước, hai con) → chó. Hai món bẫy ghế đẩu, vịt cao su đã bỏ khỏi kệ; giữ hai mục ảnh trong file chọn ảnh (chủ đề khác còn trỏ tới).
+- **q4 (`order_sequence`):** cá rô đồng (đổi 27/11), chim cánh cụt, trâu cùng cỡ trong khung.
 - **Người trong hình:** chỉ hai bàn chân (q6).
-- **Màu:** Học: chân `gi_dong`, cánh `vang_hoe`, vây và đuôi `cham`, bộ phận đặc biệt `do_son`. Chơi: không có chân `cham`, hai chân `vang_hoe`, bốn chân `gi_dong`, không phải con vật `do_son`.
+- **Màu:** Học: chân `gi_dong`, cánh `vang_hoe`, vây và đuôi `cham`, bộ phận đặc biệt `do_son`. Giỏ: không có chân `cham`, hai chân `vang_hoe`, bốn chân `gi_dong`.
+- **Số chỗ dùng mỗi ảnh trong bài** (dự kiến theo file chọn ảnh hiện tại và brief, đợt 4; chốt sau `images check`). Ảnh gà mái ở ô "Legs", thẻ, từ `body_part` là một ảnh; gà mái ở q3 là ảnh khác.
+
+  | Ảnh (gốc) | Chỗ dùng trong bài | Số chỗ | Hiện trong lượt |
+  | --- | --- | --- | --- |
+  | `w3_cat` mèo | w1_cat, thẻ `tray_cat`, q6_cat | 3 | 2 (w1 "thở bằng mang"; q6 "có hai chân") |
+  | gà mái (ảnh ô "Legs") | ô Học, thẻ `tray_hen`, từ `body_part` | 3 | 0 |
+  | `tray_egret` cò bay | ô Học "Wings", thẻ, từ `wing` | 3 | 0 |
+  | `explore_fish` cá chép | ô Học "Fins and tail", thẻ `tray_carp`, q5_carp | 3 | 1 |
+  | `explore_big_small` voi | ô Học "Special parts", từ `trunk` | 2 | 0 |
+  | `tray_goldfish` cá vàng | w1_goldfish, q2 | 2 | 2 (w1 "thở bằng mang"; q2 "cá bơi bằng chân") |
+  | `w3_lizard` thằn lằn | q3_lizard, q6_lizard | 2 | 2 (q3 "mai cứng"; q6 "hai chân") |
+  | `w1_duck` vịt | q1_duck, q5_duck, giỏ "Two legs" | 3 | 2 (q1 "có cánh"; q5 "bơi bằng vây") |
+  | `explore_pets` chó (bài một) | q1_dog, giỏ "Four legs" | 2 | 1 |
+  | `q4_frog` ếch | thẻ `tray_frog`, q5_frog | 2 | 1 |
+  | `q3_turtle` rùa | q3_turtle, từ `shell` | 2 | 1 |
+  | `q5` rắn (bài ba) | thẻ `tray_snake` | 1 | 0 |
+  | `tray_dolphin` cá heo (bài hai) | giỏ "No legs" | 1 | 0 |
+  | `con-vat-nuoi-trong-nha/q4` mèo con | w2 | 1 | 1 |
+  | `tray_toad` cóc (bài bốn) | q1_toad | 1 | 1 |
+  | `tray_perch` cá rô đồng (bài bốn) | q4_perch | 1 | 1 |
+  | các ảnh còn lại (chim sẻ hai ảnh, gà mái q3, chim cánh cụt, trâu gặm cỏ, vây cá, bàn chân, chim bói cá, cảnh câu hỏi) | một chỗ mỗi ảnh | 1 | ≤ 1 |
 
 ## Ghi chú cho dev
 
 - **Block và format:**
   - Học: `explore_groups` (bốn nhóm), `word_list` (body part, wing, fin).
-  - Chơi: `build_tray`: ba chỗ, ba nhóm `required`, một nhóm `limit`, tám món.
+  - Chơi: `sort_into_groups` (SK-071 đợt 4): ba giỏ (`tray_none`, `tray_two`, `tray_four`), sáu thẻ, không món bẫy.
   - Khởi động: `single_choice` (w1, ba lựa chọn, ôn bài bốn), `true_false` (w2 Đúng, ôn bài hai).
   - Quiz: `single_choice` (q1, q3, q5, q6), `true_false` (q2 Sai), `order_sequence` (q4). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`all_animals_four_legs`).
-- **Vị trí đáp án đúng:** hết hiệu lực 15/11 (SK-047, app xáo lựa chọn và thẻ xếp thứ tự). q4 thứ tự đúng: cá vàng, chim cánh cụt, trâu.
-- **Màn Chơi, ví dụ để kiểm (`fill_no_limit`, SK-072):** Con rắn, Con gà mái, Con mèo → `balanced`; Con rắn, Cá chép, Con ếch → `balanced` (không cần đủ ba kiểu chân); Cá chép, Con cò → `start`; kéo Ghế đẩu hay Vịt cao su vào khay → bị từ chối, đọc `has_limited`, khay không đổi.
+- **Vị trí đáp án đúng:** hết hiệu lực 15/11 (SK-047, app xáo lựa chọn và thẻ xếp thứ tự). q4 thứ tự đúng: cá rô đồng, chim cánh cụt, trâu.
+- **Màn Chơi, ví dụ để kiểm (`sort_into_groups`, SK-071):** mở màn → `start`; Con ếch vào giỏ "Hai chân" → trượt về kệ, đọc `feedback` của ếch; Con rắn vào "Không có chân" → nằm trong giỏ; xếp xong sáu thẻ → `done`. Đây là bài có ba giỏ, sáu thẻ: dùng để kiểm tiêu chí iPad "3 giỏ và 6 thẻ vừa một màn".
 - **Từ EN có thể ngoài Starters/Movers:** body part, wing, fin, shell, trunk, horns, beak, stool, rubber duck, kingfisher.

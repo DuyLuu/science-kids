@@ -12,8 +12,9 @@ ai_draft: true
 
 ## Tiêu đề
 en: Naming and grouping familiar animals
-vi: Con vật nuôi trong nhà
+vi: Những con vật quen thuộc
 > Giữ đúng tên ở `content/syllabus.json` (`naming-and-grouping-animals`, bài số một).
+> SK-071 đợt 4 (27/11, nháp AI): tên VI cũ "Con vật nuôi trong nhà" không cùng nghĩa với tên EN (tester). Đổi VI thành "Những con vật quen thuộc" cho khớp "familiar animals"; giữ tên EN theo lesson Oak. Bỏ vế "gọi tên và xếp nhóm" như các bài hai đến bốn (VI là tên nhóm con vật). Bài có thú cưng, vật nuôi trong chuồng và động vật hoang dã, nên không gọi là "con vật nuôi trong nhà". `slug` giữ nguyên. Phiên chính sửa `content/syllabus.json` cùng chữ.
 
 ## Mục tiêu
 en: I can sort pets and wild animals.
@@ -74,7 +75,7 @@ label.vi: con vịt
 image.brief: [ảnh] Một con vịt nhà đứng trên bờ đá có cỏ, nhìn ngang, thấy cả con và hai chân; không thấy ao; không có người, không có chữ. Cùng cỡ trong khung như hai hình kia. Từ khoá tìm ảnh (EN): duck standing pond bank
 image.alt.en: A duck standing on the grass
 image.alt.vi: Con vịt đứng trên bãi cỏ
-> Hình gốc, dùng lại ở bài ba (ô Học "Birds", món Chơi), bài bốn, năm, sáu.
+> Hình gốc, dùng lại ở bài ba (ô Học "Birds", giỏ "Bird" từ SK-071 đợt 4), bài bốn, năm (q1, q5, giỏ "Two legs" từ 28/11), sáu.
 
 #### option w1_hat
 correct: false
@@ -83,8 +84,9 @@ feedback.vi: Chiếc nón không tự đi, không tự ăn được.
 label.en: conical hat
 label.vi: chiếc nón lá
 image.brief: [ảnh] Một chiếc nón lá nhìn từ trên xuống, nền sáng; không có người, không có chữ, không có hình vẽ trên nón. Từ khoá tìm ảnh (EN): Vietnamese conical hat non la
-image.alt.en: A conical hat
-image.alt.vi: Chiếc nón lá
+image.alt.en: A hat with a pointed top
+image.alt.vi: Chiếc nón lá có chóp nhọn
+> SK-054 (đợt 4): `alt` cũ "A conical hat" · "Chiếc nón lá" trùng hoặc gần trùng `label`, nên VoiceOver không nói thêm gì về hình. `alt` mới tả hình (chóp nhọn). Các chỗ "Dùng lại hình `w1_hat`" ở chủ đề khác chưa đổi (ghi ở SK-054).
 
 ### w2
 id: 1d08585d-1021-4467-a983-568d90a51ab7
@@ -97,8 +99,8 @@ recall_from.note.vi: Kiến thức nền: bé biết con vật nào biết bay.
 prompt.en: A buffalo can fly.
 prompt.vi: Con trâu biết bay.
 image.brief: Dùng lại hình `w1_buffalo` ở bài `khung-long/trai-dat-rat-lau-ve-truoc`. Từ khoá tìm ảnh (EN): water buffalo drinking stream horns
-image.alt.en: A water buffalo
-image.alt.vi: Con trâu
+image.alt.en: A buffalo drinking at a stream
+image.alt.vi: Con trâu uống nước bên suối
 answer: false
 hint.en: Look at its legs and back.
 hint.vi: Em nhìn chân và lưng con trâu nhé.
@@ -108,7 +110,7 @@ explanation_wrong.en: This is false. A buffalo cannot fly.
 explanation_wrong.vi: Câu này sai. Trâu không biết bay.
 feedback_true.en: A buffalo has no wings to fly.
 feedback_true.vi: Con trâu không có cánh để bay.
-> Câu dễ có chủ ý, để bé làm quen hai biểu tượng gật đầu, lắc đầu ngay ở bài đầu. Đáp án Sai, nên giải thích khi đúng không mở đầu bằng "Yes!". `alt` dùng bản "A water buffalo" · "Con trâu" như các chỗ dùng lại khác của hình này.
+> Câu dễ có chủ ý, để bé làm quen hai biểu tượng gật đầu, lắc đầu ngay ở bài đầu. Đáp án Sai, nên giải thích khi đúng không mở đầu bằng "Yes!". `alt` dùng bản "A buffalo drinking at a stream" · "Con trâu uống nước bên suối" như mọi chỗ dùng lại hình này trong chủ đề (SK-054 đợt 4: bản cũ "A water buffalo" · "Con trâu" có `alt.vi` trùng nhãn "con trâu" ở bài hai w2, bài sáu q3; đổi cả chủ đề cho đồng bộ).
 > Không có `labels`: Explorer hiện hai biểu tượng, không có chữ (luật Explorer số 5).
 
 ## Học
@@ -170,7 +172,7 @@ examples.3.vi: con vẹt yến phụng
 examples.4.en: we feed them and keep them clean
 examples.4.vi: mình cho chúng ăn và giữ chúng sạch sẽ
 > Ví dụ hai và ba là thú cưng không có bốn chân (`pets_have_four_legs`). Ví dụ bốn là cách chăm sóc, nối câu q3. Từ SK-070 lô 1 app không đọc ví dụ; ba ý này ở `fact` của ô.
-> Hình gốc, dùng lại ở món Chơi `tray_dog`, câu q3, lựa chọn q5_dog, từ `pet`, và bài năm.
+> Hình gốc, dùng lại ở thẻ Chơi `tray_dog`, lựa chọn q5_dog, và bài năm (q1_dog, giỏ "Four legs" từ 28/11). Từ 27/11 (SK-077 phần C) câu q3 dùng ảnh mèo con, từ `pet` dùng ảnh vẹt: ảnh này còn ba chỗ trong bài.
 
 #### group explore_farm
 label.en: Farm animals
@@ -183,8 +185,8 @@ fact.vi: Trâu rất thích đầm mình trong bùn cho mát.
 > [CẦN KIỂM] Trâu nước hay đầm mình trong bùn cho mát. Nguồn (đã mở 25/11): Animal Diversity Web, "Bubalus bubalis", https://animaldiversity.org/accounts/Bubalus_bubalis/ ("Thus, water buffalo are known for wallowing in mud." · "Wallowing in mud helps to cool the animal…").
 > Chữ in mười lăm từ (câu chính tám, `fact` bảy). Không trùng `fact` thẻ trâu ở bài sáu ("A buffalo chews its food again and again."). Luật 7: ảnh trâu uống nước bên suối, không thấy bùn.
 image.brief: Dùng lại hình `w1_buffalo` ở bài `khung-long/trai-dat-rat-lau-ve-truoc`. Từ khoá tìm ảnh (EN): water buffalo drinking stream horns
-image.alt.en: A water buffalo
-image.alt.vi: Con trâu
+image.alt.en: A buffalo drinking at a stream
+image.alt.vi: Con trâu uống nước bên suối
 examples.1.en: buffaloes help on the rice field
 examples.1.vi: trâu giúp cày ruộng
 examples.2.en: hens give us eggs
@@ -229,54 +231,47 @@ term_keys: animal, pet, wild_animal
 
 ## Chơi
 
-> Bé chọn ba thú cưng; kệ có con biết đi (chó, mèo), biết bay (vẹt), biết bơi (cá vàng). Đạt khi khay có đủ ba thú cưng, không cần mỗi cách di chuyển một con (`fill_no_limit`, SK-072); con vật hoang dã bị từ chối, không lên khay.
-> Dùng ngay ô "Pets" và ô "Wild animals":
-> - kệ chỉ có hai thú cưng biết đi, nên khay đạt luôn có vẹt hoặc cá vàng: thú cưng không chỉ là con bốn chân (`pets_have_four_legs`). Trước SK-072, nhóm biết bay và biết bơi buộc bé chọn cả hai;
-> - mỗi món bẫy giống một nhóm: voọc đi, trèo như chó mèo; cò bay như vẹt; cá sấu bơi như cá vàng. Bé phải nghĩ "con này có sống cùng nhà với người không", không chọn theo cách di chuyển.
-> Vì sao là `build_tray`: schema v1 chỉ có block này ở phần Chơi. Kệ bảy món, toàn ảnh chụp.
+> Xếp vào giỏ (`sort_into_groups`, SK-071 bước 1, 27/11, nháp AI): bé xếp bốn thú cưng vào ba giỏ theo cách di chuyển: biết đi (chó, mèo), biết bay (vẹt yến phụng), biết bơi (cá vàng). Thẻ sai không vào giỏ; xếp hết bốn thẻ là xong.
+> Dùng ngay ô "Pets": bé tự đặt vẹt vào giỏ "Biết bay" và cá vàng vào giỏ "Biết bơi", nên thấy thú cưng không chỉ là con bốn chân (`pets_have_four_legs`). Ý này SK-072 làm yếu đi (khay chỉ cần đủ ba thú cưng); giỏ lấy lại trọn.
+> **Bỏ ba món bẫy** (voọc, cò, cá sấu; nhóm "Not a pet"), theo Duy chốt 25/11 (SK-071 Quyết định 2). Ý "thú cưng hay động vật hoang dã" của bẫy cũ đã có ở Quiz: câu q2 (con nào là động vật hoang dã, đáp án voọc), q5 (con nào tự tìm thức ăn, đáp án cò), q6 (con nào làm thú cưng được, cá sấu và voọc là lựa chọn sai). Không cần đề xuất câu mới.
+> Ảnh giỏ không lấy được từ ô Học: ô Học không có con biết bay, biết bơi; ảnh trâu của ô "Farm animals" khuất hai chân sau (designer 12/11, ghi ở bài năm), không hợp giỏ "Biết đi"; ảnh chó là thẻ. Ba ảnh giỏ dùng lại ảnh có sẵn của chủ đề, khác loài với cả bốn thẻ: trâu gặm cỏ (bài sáu, thấy đủ bốn chân), cò đang bay (đã có ở câu q5), cá heo nhảy khỏi mặt biển (bài hai). Cá heo bơi mà không phải cá, không giống cá vàng.
 
 ### tray
 id: e5503496-dbcf-4470-8455-2d504a5d11ca
-type: build_tray
+type: sort_into_groups
 version: 1
-prompt.en: Pick three pets
-prompt.vi: Chọn ba con thú cưng
-capacity: 3
-success_when: fill_no_limit
-messages.start.en: Which ones live in our homes?
-messages.start.vi: Con nào sống cùng nhà với mình nhỉ?
-messages.balanced.en: Great! Pets can walk, fly or swim.
-messages.balanced.vi: Tuyệt! Thú cưng có con biết đi, có con biết bay, có con biết bơi.
-messages.has_limited.en: That one is wild. It lives free.
-messages.has_limited.vi: Con này là động vật hoang dã. Nó sống tự do.
-> Lời nhắn `has_limited` đúng với cả ba món bẫy (voọc, cò, cá sấu đều hoang dã).
-> SK-072: bỏ `messages.full`, `messages.missing.*`. `start` cũ "Pick one that walks, flies and swims." nêu ba nhóm, đã đổi; câu mới hỏi đúng điều bé phải nghĩ (sống cùng nhà hay không). Kệ chỉ có hai thú cưng biết đi (chó, mèo), nên ba thú cưng nào cũng có vẹt hoặc cá vàng; `balanced` nói chung về thú cưng nên giữ.
-> **SK-072, Chơi mất một phần ý chính:** khay không còn buộc chọn cả vẹt lẫn cá vàng; ý sửa `pets_have_four_legs` yếu hơn nhưng còn (khay đạt luôn có ít nhất một thú cưng không bốn chân).
-> Khối này tạm thời: SK-071 bước 1 sẽ thay khay bài này bằng `sort_into_groups`.
+prompt.en: Put each pet in its basket.
+prompt.vi: Em xếp mỗi thú cưng vào đúng giỏ nhé.
+messages.start.en: How does each pet move?
+messages.start.vi: Mỗi con thú cưng di chuyển thế nào nhỉ?
+messages.done.en: Great! Pets can walk, fly or swim.
+messages.done.vi: Tuyệt! Thú cưng có con biết đi, có con biết bay, có con biết bơi.
+> `prompt` sáu từ, `start` năm từ, `done` bảy từ. `done` giữ chữ `balanced` cũ (clip có sẵn, chỉ đổi khoá). `start` không nêu tên giỏ: giỏ có hình và tự đọc tên.
+> Giỏ, thẻ và ý của bài: bảng ở SK-071 mục "Content-editor bước 1 (đợt 4)". Đây là bài thử chính của ios-dev (tiêu chí "Chơi trên iPhone 16", "Sai không vào giỏ", "Kéo"): khoá giỏ `tray_walk`, `tray_fly`, `tray_swim` và bốn thẻ chó, mèo, vẹt yến phụng, cá vàng đúng như tiêu chí.
 
 #### group tray_walk
 label.en: Walks
 label.vi: Biết đi
 color: gi_dong
-role: required
+image.brief: Dùng lại hình `explore_plants` ở bài `goi-ten-va-nhom-dong-vat/con-vat-an-gi`. Từ khoá tìm ảnh (EN): water buffalo grazing grass field
+image.alt.en: A buffalo eating grass
+image.alt.vi: Con trâu gặm cỏ
 
 #### group tray_fly
 label.en: Flies
 label.vi: Biết bay
 color: vang_hoe
-role: required
+image.brief: Dùng lại hình `tray_egret` ở bài `ho-hap/vi-sao-ta-phai-tho`. Từ khoá tìm ảnh (EN): white egret flying over grass
+image.alt.en: An egret flying over the grass
+image.alt.vi: Con cò bay trên bãi cỏ
 
 #### group tray_swim
 label.en: Swims
 label.vi: Biết bơi
 color: cham
-role: required
-
-#### group tray_not
-label.en: Not a pet
-label.vi: Không phải thú cưng
-color: do_son
-role: limit
+image.brief: Dùng lại hình `tray_dolphin` ở bài `goi-ten-va-nhom-dong-vat/dong-vat-co-vu`. Từ khoá tìm ảnh (EN): dolphin jumping out of sea NOAA
+image.alt.en: A dolphin jumping out of the sea
+image.alt.vi: Cá heo nhảy lên khỏi mặt biển
 
 #### item tray_dog
 label.en: Dog
@@ -285,32 +280,8 @@ group: tray_walk
 image.brief: Dùng lại hình `explore_pets`. Từ khoá tìm ảnh (EN): yellow dog lying porch Vietnam
 image.alt.en: A dog lying on the floor
 image.alt.vi: Chú chó nằm trên sàn nhà
-
-#### item tray_douc
-label.en: Douc
-label.vi: Con voọc
-group: tray_not
-image.brief: Dùng lại hình `explore_wild`. Từ khoá tìm ảnh (EN): red-shanked douc langur tree
-image.alt.en: A douc in a tree
-image.alt.vi: Con voọc trên cây
-
-#### item tray_parakeet
-label.en: Parakeet
-label.vi: Vẹt yến phụng
-group: tray_fly
-image.brief: [ảnh] Một con vẹt yến phụng lông xanh lá đậu trên thanh gỗ, nhìn ngang, thấy cả con; nền mờ trong nhà, có thể thấy vài nan lồng mờ phía sau; không có người, không có chữ, không có nhãn hiệu. Từ khoá tìm ảnh (EN): budgerigar perch cage green
-image.alt.en: A parakeet on a perch
-image.alt.vi: Con vẹt yến phụng đậu trên thanh gỗ
-> Chọn vẹt nuôi (yến phụng), không chọn chim chào mào, chim sáo nhốt lồng: chim hoang dã bị bắt về nuôi là chuyện không nên khuyến khích.
-
-#### item tray_croc
-label.en: Crocodile
-label.vi: Cá sấu
-group: tray_not
-image.brief: Dùng lại hình `q1_reptiles` ở bài `khung-long/khung-long-la-gi`. Từ khoá tìm ảnh (EN): Siamese crocodile basking riverbank side view
-image.alt.en: A crocodile on a riverbank
-image.alt.vi: Con cá sấu trên bờ sông
-> Theo hình designer chọn (SK-041, designer 12/11): dùng lại ảnh cá sấu Xiêm hoang dã của *Khủng long*, như brief cũ cho phép. Ảnh có miệng há phơi nắng, không có con mồi. Mọi chỗ cá sấu của chủ đề (câu q6 bài này, câu q2 bài ba, bài sáu) trỏ thẳng về ảnh gốc này.
+feedback.en: Look at its legs and paws.
+feedback.vi: Em nhìn chân và bàn chân của nó nhé.
 
 #### item tray_cat
 label.en: Cat
@@ -319,6 +290,20 @@ group: tray_walk
 image.brief: Dùng lại hình `w3_cat` ở bài `khung-long/khung-long-la-gi`. Từ khoá tìm ảnh (EN): tabby cat on step side view
 image.alt.en: A cat on a step
 image.alt.vi: Con mèo trên bậc thềm
+feedback.en: Look at its four soft paws.
+feedback.vi: Em nhìn bốn bàn chân mềm của nó nhé.
+
+#### item tray_parakeet
+label.en: Parakeet
+label.vi: Vẹt yến phụng
+group: tray_fly
+image.brief: [ảnh] Một con vẹt yến phụng lông xanh lá đậu trên thanh gỗ, nhìn ngang, thấy cả con; nền mờ trong nhà, có thể thấy vài nan lồng mờ phía sau; không có người, không có chữ, không có nhãn hiệu. Từ khoá tìm ảnh (EN): budgerigar perch cage green
+image.alt.en: A parakeet on a perch
+image.alt.vi: Con vẹt yến phụng đậu trên thanh gỗ
+feedback.en: Look! Does it have wings?
+feedback.vi: Em nhìn xem, nó có cánh không?
+> Chọn vẹt nuôi (yến phụng), không chọn chim chào mào, chim sáo nhốt lồng: chim hoang dã bị bắt về nuôi là chuyện không nên khuyến khích.
+> Hình gốc, dùng lại ở câu q5, từ `pet` bài này, bài hai (câu w2). Giỏ "Two legs" bài năm thôi dùng ảnh này từ 28/11 (chỉ thấy một bàn chân; đổi sang vịt `w1_duck`).
 
 #### item tray_goldfish
 label.en: Goldfish
@@ -327,15 +312,10 @@ group: tray_swim
 image.brief: [ảnh] Một con cá vàng đuôi dài bơi trong bể kính có cây thuỷ sinh xanh, nhìn ngang, thấy cả con; không có người, không có nhãn hiệu, không có chữ. Từ khoá tìm ảnh (EN): goldfish aquarium plants side view
 image.alt.en: A goldfish in a tank
 image.alt.vi: Cá vàng trong bể
-> Hình gốc, dùng lại ở câu q6 bài này và các bài hai, bốn, năm.
-
-#### item tray_egret
-label.en: Egret
-label.vi: Con cò
-group: tray_not
-image.brief: Dùng lại hình `tray_egret` ở bài `ho-hap/vi-sao-ta-phai-tho`. Từ khoá tìm ảnh (EN): white egret flying over grass
-image.alt.en: An egret flying over the grass
-image.alt.vi: Con cò bay trên bãi cỏ
+feedback.en: Look at its fins and tail.
+feedback.vi: Em nhìn vây và đuôi của nó nhé.
+> Hình gốc, dùng lại ở câu q6 bài này và các bài hai, bốn, năm, tám.
+> `feedback` mỗi thẻ năm hay sáu từ EN, chỉ chỗ cần nhìn (chân, cánh, vây), không gọi tên giỏ. VI dùng "nó" thay tên con vật, vì app vừa đọc tên thẻ.
 
 ## Quiz
 
@@ -417,9 +397,10 @@ version: 1
 dok: 1
 prompt.en: Pets find their own food.
 prompt.vi: Thú cưng tự đi tìm thức ăn.
-image.brief: Dùng lại hình `explore_pets`. Từ khoá tìm ảnh (EN): yellow dog lying porch Vietnam
-image.alt.en: A dog lying on the floor
-image.alt.vi: Chú chó nằm trên sàn nhà
+image.brief: Dùng lại hình `q4`. Từ khoá tìm ảnh (EN): kitten sitting floor looking up
+image.alt.en: A kitten looking up
+image.alt.vi: Mèo con ngẩng đầu nhìn lên
+> SK-077 phần C (đợt 4): hình đổi từ ảnh chó của ô "Pets" (ảnh đó dùng năm chỗ trong bài, tối đa ba) sang ảnh mèo con của câu q4. Mèo con cũng là thú cưng, không có bát ăn trong hình, nên không lộ đáp án. Ảnh mèo con hiện một lần trong lượt (hình câu q4 bị ẩn vì mọi lựa chọn có hình).
 answer: false
 hint.en: Who fills the bowl for a pet?
 hint.vi: Em nghĩ xem ai đổ thức ăn vào bát cho thú cưng?
@@ -429,7 +410,7 @@ explanation_wrong.en: This is false. People feed their pets.
 explanation_wrong.vi: Câu này sai. Người cho thú cưng ăn.
 feedback_true.en: People put food in a pet's bowl.
 feedback_true.vi: Người đổ thức ăn vào bát cho thú cưng.
-> Câu khẳng định, đáp án Sai (không viết câu phủ định, luật Explorer số 5). Nối ví dụ bốn của ô "Pets" và ý chính hai (động vật hoang dã thì tự tìm thức ăn). Từ SK-070 lô 1 app không đọc ví dụ: hai ý này bé nghe ở `fact` ô "Pets" và ô "Wild animals".
+> Câu khẳng định, đáp án Sai (không viết câu phủ định, luật Explorer số 5). Hình là ảnh mèo con (đổi 27/11, ghi ở trên). Nối ví dụ bốn của ô "Pets" và ý chính hai (động vật hoang dã thì tự tìm thức ăn). Từ SK-070 lô 1 app không đọc ví dụ: hai ý này bé nghe ở `fact` ô "Pets" và ô "Wild animals".
 
 ### q4
 id: ed329b1e-7036-4cd1-9836-1d4d727e4c0b
@@ -450,7 +431,7 @@ explanation_wrong.vi: Đáp án là cá nhỏ. Mèo thích ăn cá.
 > DOK 2: áp dụng "mình chăm sóc thú cưng" vào việc chọn thức ăn. Hai câu EN bốn từ và bốn từ; cả màn dưới mười lăm từ.
 > Bó cỏ và nải chuối là đồ ăn của con vật khác và của người, chuẩn bị cho bài sáu (con vật ăn khác nhau).
 > Rà chữ tester 12/11 (N3, n4, n11): đáp án đổi từ "cơm trộn cá" sang "cá nhỏ". Mèo là loài ăn thịt; cơm trộn cá là thói quen nuôi, không phải lời khuyên nên dạy; gợi ý "mèo thích bắt con gì" nay khớp đáp án; ba nhãn cùng dạng. Bỏ dòng `[CẦN KIỂM]` về cơm trộn cá.
-> Hình câu hỏi là hình gốc, dùng lại ở bài hai q2, bài ba w1, bài bốn q3.
+> Hình câu hỏi là hình gốc, dùng lại ở câu q3 bài này, bài hai q2 và q4, bài ba w1, bài bốn q3, bài năm w2 (SK-077 phần C, đợt 4).
 
 #### option q4_fish
 correct: true
@@ -598,22 +579,24 @@ id: 9960d14b-88c2-4ecb-b9b1-6d6c3b9cb59b
 tier: core
 term.en: pet
 term.vi: thú cưng
-example.en: A dog can be a pet.
-example.vi: Con chó có thể là thú cưng.
-image.brief: Dùng lại hình `explore_pets`. Từ khoá tìm ảnh (EN): yellow dog lying porch Vietnam
-image.alt.en: A dog lying on the floor
-image.alt.vi: Chú chó nằm trên sàn nhà
+example.en: A parakeet can be a pet.
+example.vi: Vẹt yến phụng có thể là thú cưng.
+image.brief: Dùng lại hình `tray_parakeet`. Từ khoá tìm ảnh (EN): budgerigar perch cage green
+image.alt.en: A parakeet on a perch
+image.alt.vi: Con vẹt yến phụng đậu trên thanh gỗ
+> SK-077 phần C (đợt 4): ảnh chó (ô "Pets") dùng năm chỗ trong bài, tối đa ba. Từ `pet` đổi sang ảnh vẹt, câu ví dụ đổi theo ảnh. Thú cưng có lông vũ cũng nhắc `pets_have_four_legs`. Không dùng cá vàng: câu q6 hỏi "con nào làm thú cưng được", đáp án cá vàng, mà trang Từ mới hiện trước Quiz.
 
 ### wild_animal
 id: def95c70-dd28-4a28-8abf-3992d72ceac7
 tier: core
 term.en: wild animal
 term.vi: động vật hoang dã
-example.en: A douc is a wild animal.
-example.vi: Con voọc là động vật hoang dã.
-image.brief: Dùng lại hình `explore_wild`. Từ khoá tìm ảnh (EN): red-shanked douc langur tree
-image.alt.en: A douc in a tree
-image.alt.vi: Con voọc trên cây
+example.en: A crocodile is a wild animal.
+example.vi: Cá sấu là động vật hoang dã.
+image.brief: Dùng lại hình `q1_reptiles` ở bài `khung-long/khung-long-la-gi`. Từ khoá tìm ảnh (EN): Siamese crocodile basking riverbank side view
+image.alt.en: A crocodile on a riverbank
+image.alt.vi: Con cá sấu trên bờ sông
+> SK-077 phần C (đợt 4): ảnh voọc (ô "Wild animals") dùng sáu chỗ trong bài. Từ `wild_animal` đổi sang ảnh cá sấu (trước là món bẫy ở khay, nay khay bỏ bẫy), câu ví dụ đổi theo ảnh. Không dùng ảnh cò: câu q5 có đáp án là cò.
 
 ### farm_animal
 id: 8a0a6443-c03a-410d-892a-664b61c18de1
@@ -623,8 +606,8 @@ term.vi: vật nuôi trong chuồng
 example.en: A buffalo is a farm animal.
 example.vi: Con trâu là vật nuôi trong chuồng.
 image.brief: Dùng lại hình `w1_buffalo` ở bài `khung-long/trai-dat-rat-lau-ve-truoc`. Từ khoá tìm ảnh (EN): water buffalo drinking stream horns
-image.alt.en: A water buffalo
-image.alt.vi: Con trâu
+image.alt.en: A buffalo drinking at a stream
+image.alt.vi: Con trâu uống nước bên suối
 
 ## Thưởng
 
@@ -638,9 +621,10 @@ tag.en: Lives in Vietnam
 tag.vi: Sống ở Việt Nam
 fact.en: This monkey lives in forests in Vietnam. Its legs look like red socks.
 fact.vi: Voọc chà vá chân nâu sống trong rừng ở Việt Nam. Chân voọc màu nâu đỏ, trông như đi tất.
-image.brief: Dùng lại hình `explore_wild`. Từ khoá tìm ảnh (EN): red-shanked douc langur tree
-image.alt.en: A douc in a tree
-image.alt.vi: Con voọc trên cây
+image.brief: [ảnh] Một con voọc chà vá chân nâu ngồi trên cành cây, khác ảnh ô "Wild animals"; thấy rõ cả hai chân màu nâu đỏ (như đi tất), mặt xám và lông tay trắng; hoang dã, không thấy chuồng, không có người, không có chữ. Ưu tiên ảnh chụp ở Sơn Trà, Đà Nẵng. Từ khoá tìm ảnh (EN): red-shanked douc langur legs sitting branch
+image.alt.en: A douc with red-brown legs
+image.alt.vi: Con voọc có đôi chân nâu đỏ
+> SK-077 phần C (đợt 4): ảnh mới, brief mới cho designer. Ảnh ô "Wild animals" dùng sáu chỗ trong bài (tối đa ba); thẻ thưởng lấy ảnh riêng. Ảnh mới cho thấy đúng điều thẻ nói (chân như đi tất).
 > [CẦN KIỂM] Voọc chà vá chân nâu sống ở rừng miền Trung Việt Nam (bán đảo Sơn Trà, Đà Nẵng nổi tiếng nhất), cả ở Lào và Cam-pu-chia; phần chân dưới màu nâu đỏ. Câu thứ nhất bảy từ, câu thứ hai sáu từ.
 > `rarity: rare` vì là loài quý của Việt Nam. Bộ thẻ mới `set: animals` (ios-dev thêm khoá `collectible.set.animals`).
 
@@ -656,21 +640,40 @@ image.alt.vi: Con voọc trên cây
 - **Dùng lại từ chủ đề khác:** `khung-long-la-gi/w3_cat`, `w3_hen`; `trai-dat-rat-lau-ve-truoc/w1_buffalo`; `ho-hap/vi-sao-ta-phai-tho` các hình `w1` (ruộng lúa), `q3` (sân nhà, hình vẽ), `tray_egret`.
 - **Ảnh khó:** voọc chà vá chân nâu không thấy người, không thấy chuồng, không có chữ (Commons có nhiều ảnh ở Sơn Trà; chọn ảnh hoang dã). Cá nhỏ phải còn sống, trong nước, không trong rổ hay trên thớt.
 - **Cùng khung trong một câu:** w1 ba vật đơn lẻ ngoài trời, cùng cỡ; q2, q5, q6 ba con vật cả con, nền thật; q4 ba món ăn chụp chéo từ trên xuống, cùng kiểu nền.
-- **Kệ Chơi:** bảy món đều là ảnh chụp con vật cả con, nền thật; ba món bẫy cũng là ảnh chụp, để kiểu hình không báo đúng sai.
+- **Màn giỏ (SK-071, đợt 4):** bốn thẻ và ba ảnh giỏ đều là ảnh chụp con vật cả con, nền thật. Ảnh giỏ khác loài với mọi thẻ và không giống thẻ nào (đã xem bằng mắt theo brief): giỏ "Walks" là trâu gặm cỏ (thẻ: chó, mèo), giỏ "Flies" là cò đang bay (thẻ: vẹt yến phụng), giỏ "Swims" là cá heo nhảy khỏi mặt biển (thẻ: cá vàng). Ảnh giỏ khung `tray_item` (1:1). Ảnh trâu gặm cỏ phải thấy rõ bốn chân trong khung vuông.
+- **Ảnh mới (đợt 4):** một ảnh, cho thẻ thưởng `douc_card` (brief ở thẻ): voọc chà vá chân nâu thấy rõ đôi chân nâu đỏ, khác ảnh ô "Wild animals".
 - **An toàn:** không người lộ mặt; cá sấu miệng khép; không con vật bị xích, nhốt chật.
-- **Màu:** Học: con vật `gi_dong`, thú cưng `vang_hoe`, vật nuôi trong chuồng `nau_dat`, động vật hoang dã `cham`. Chơi: biết đi `gi_dong`, biết bay `vang_hoe`, biết bơi `cham`, không phải thú cưng `do_son`.
+- **Màu:** Học: con vật `gi_dong`, thú cưng `vang_hoe`, vật nuôi trong chuồng `nau_dat`, động vật hoang dã `cham`. Giỏ: biết đi `gi_dong`, biết bay `vang_hoe`, biết bơi `cham`.
+- **Số chỗ dùng mỗi ảnh trong bài** (luật 7 tối đa ba chỗ; luật 11 Explorer tối đa hai lần trong lượt Khởi động + Quiz). Bảng dự kiến theo brief, đợt 4; chốt sau khi phiên chính chạy lại `images check`:
+
+  | Ảnh (gốc) | Chỗ dùng trong bài | Số chỗ | Hiện trong lượt |
+  | --- | --- | --- | --- |
+  | `explore_pets` chó | ô Học, thẻ `tray_dog`, q5_dog | 3 | 1 |
+  | `explore_wild` voọc | ô Học, q2_douc, q6_douc | 3 | 2 (q2 đáp án "hoang dã"; q6 lựa chọn sai của "làm thú cưng được") |
+  | `w3_cat` mèo | thẻ `tray_cat`, q1, q2_cat | 3 | 2 (q1 "mèo là thú cưng"; q2 lựa chọn sai của "hoang dã") |
+  | `w1_buffalo` trâu bên suối | ô Học "Farm animals", w2, từ `farm_animal` | 3 | 1 |
+  | `tray_parakeet` vẹt | thẻ, q5_parakeet, từ `pet` | 3 | 1 |
+  | `tray_goldfish` cá vàng | thẻ, q6_goldfish | 2 | 1 |
+  | `tray_egret` cò bay | giỏ "Flies", q5_egret | 2 | 1 |
+  | `q4` mèo con | q4 (hình câu bị ẩn), q3 | 2 | 1 |
+  | `explore_animals` gà mẹ, gà con | ô Học, từ `animal` | 2 | 0 |
+  | `q1_reptiles` cá sấu | q6_croc, từ `wild_animal` | 2 | 1 |
+  | `explore_plants` trâu gặm cỏ (bài sáu) | giỏ "Walks" | 1 | 0 |
+  | `tray_dolphin` cá heo (bài hai) | giỏ "Swims" | 1 | 0 |
+  | ảnh mới voọc thẻ thưởng | thẻ `douc_card` | 1 | 0 |
+  | các ảnh còn lại (hoa sen, vịt, nón lá, gà mái, cá nhỏ, bó cỏ, nải chuối, cảnh câu hỏi) | một chỗ mỗi ảnh | 1 | ≤ 1 |
 
 ## Ghi chú cho dev
 
 - **Block và format:**
   - Học: `explore_groups` (`explore`, bốn nhóm), `word_list` (`new_words`, ba từ core: animal, pet, wild animal).
-  - Chơi: `build_tray` (`tray`): ba chỗ, ba nhóm `required`, một nhóm `limit`, bảy món.
+  - Chơi: `sort_into_groups` (`tray`, SK-071 đợt 4): ba giỏ (`tray_walk`, `tray_fly`, `tray_swim`), bốn thẻ, không món bẫy.
   - Khởi động: `single_choice` (w1, ba lựa chọn), `true_false` (w2, Sai). Cả hai `prior_knowledge`, DOK một.
   - Quiz: `true_false` (q1 Đúng, q3 Sai), `single_choice` (q2, q4, q5, q6, mỗi câu ba lựa chọn). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`pets_have_four_legs`).
   - `true_false` không có `labels` (Explorer hiện biểu tượng gật đầu, lắc đầu).
 - **Vị trí đáp án đúng:** hết hiệu lực 15/11 (SK-047, app xáo lựa chọn).
-- **Màn Chơi, ví dụ để kiểm (`fill_no_limit`, SK-072):** mở màn → `start`; Con chó, Vẹt yến phụng, Cá vàng → `balanced`; Con mèo, Con chó, Cá vàng → `balanced` (không cần đủ ba nhóm); Con chó, Con mèo → `start`; kéo Con voọc, Con cò hay Cá sấu vào khay (kể cả khi khay đã đạt) → bị từ chối, đọc `has_limited`, khay không đổi.
-- **Số từ EN trên một màn (Explorer tối đa mười lăm):** Khởi động và Quiz đều dưới mười lăm nếu chỉ tính câu hỏi (hình không chữ, lựa chọn không chữ). Màn nhiều chữ nhất là q4 (tám từ câu hỏi). Gợi ý và giải thích hiện sau khi chạm, nên tính riêng. Màn Học: mỗi ô một câu tối đa tám từ. Màn Chơi: lệnh ba từ, lời nhắn tối đa tám từ, nhưng nhãn bảy món và bốn chip nhóm cộng lại vượt mười lăm; xem câu hỏi cho ios-dev ở ticket.
+- **Màn Chơi, ví dụ để kiểm (`sort_into_groups`, SK-071):** mở màn → `start`; Vẹt yến phụng vào giỏ "Biết bơi" → thẻ trượt về kệ, đọc `feedback` của vẹt ("Look! Does it have wings?"); sai lần hai → giỏ "Biết bay" sáng; Con mèo vào "Biết đi" → thẻ nằm trong giỏ, đọc tên giỏ; xếp xong cả bốn thẻ → `done` và mũi tên sang Quiz. Không có câu "Hết chỗ rồi", không bỏ thẻ ra được.
+- **Số từ EN trên một màn (Explorer tối đa mười lăm):** Khởi động và Quiz đều dưới mười lăm nếu chỉ tính câu hỏi (hình không chữ, lựa chọn không chữ). Màn nhiều chữ nhất là q4 (tám từ câu hỏi). Gợi ý và giải thích hiện sau khi chạm, nên tính riêng. Màn Học: mỗi ô một câu tối đa tám từ. Màn Chơi: tên giỏ một thứ tiếng (một từ mỗi giỏ), bong bóng một câu tối đa bảy từ; tên thẻ chỉ đọc khi chạm.
 - **Câu "Em nghĩ sao?"** (đề xuất schema v1.1 `think_first`, như các chủ đề Discoverer), đặt trước phần Học:
   - Câu: "Are people animals? What do you think?" · "Con người có phải là động vật không? Em nghĩ sao?"
   - Lựa chọn, không chấm điểm: biểu tượng gật đầu, lắc đầu, và "I am not sure" · "Em chưa chắc" (Explorer cần một biểu tượng cho lựa chọn này).

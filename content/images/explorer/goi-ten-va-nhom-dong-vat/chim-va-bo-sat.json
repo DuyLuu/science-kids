@@ -139,10 +139,6 @@
         "height": 0.9973
       }
     },
-    "tray.tray_bat": {
-      "same_as": "tray_bat",
-      "lesson": "goi-ten-va-nhom-dong-vat/dong-vat-co-vu"
-    },
     "tray.tray_gecko": {
       "source": "Wikimedia Commons",
       "source_url": "https://commons.wikimedia.org/wiki/File:Hemidactylus_frenatus_170883357.jpg",
@@ -172,22 +168,6 @@
         "left": 0.1176,
         "top": 0.0,
         "width": 0.6648,
-        "height": 1.0
-      }
-    },
-    "tray.tray_frog": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Chinese_Bullfrog_(Hoplobatrachus_rugulosus)_%E8%99%8E%E7%B4%8B%E8%9B%99(%E7%94%B0%E9%9B%9E)7.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Chinese_Bullfrog_%28Hoplobatrachus_rugulosus%29_%E8%99%8E%E7%B4%8B%E8%9B%99%28%E7%94%B0%E9%9B%9E%297.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Chinese Bullfrog (Hoplobatrachus rugulosus) 虎紋蛙(田雞)7",
-      "author": "Thomas Brown",
-      "license": "CC BY 2.0",
-      "license_url": "https://creativecommons.org/licenses/by/2.0",
-      "note": "Chép mục gốc `q4_frog` ở discoverer/khung-long/khung-long-la-gi (same_as không trỏ được sang nhóm tuổi khác); cùng ảnh, cùng giấy phép. · SK-043 (designer 13/11): crop cho khung ô kệ Chơi 1:1, con vật nằm trọn trong khung.",
-      "crop": {
-        "left": 0.166,
-        "top": 0.0,
-        "width": 0.668,
         "height": 1.0
       }
     },
@@ -596,6 +576,25 @@
     },
     "reward.gecko_card": {
       "same_as": "tray.tray_gecko"
+    },
+    "tray.tray_bird": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Tierpark_Walldorf_Laufente_1.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Tierpark_Walldorf_Laufente_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Tierpark Walldorf Laufente 1",
+      "author": "R. J. Mathar",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0.1214,
+        "top": 0.0,
+        "width": 0.6672,
+        "height": 1.0
+      },
+      "note": "SK-071 sau tester đợt 4 (designer 28/11): ảnh giỏ 'Bird'. Trỏ thẳng ảnh gốc w1.w1_duck bài goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha (chép nguồn); giữ crop 1:1 hiện tại (bằng crop learn.explore.explore_birds), nên ảnh bé thấy không đổi. Không dùng same_as tới w1_duck vì mục đó crop 5:2, vào giỏ sẽ lệch khung."
+    },
+    "tray.tray_reptile": {
+      "same_as": "q2"
     }
   }
 }

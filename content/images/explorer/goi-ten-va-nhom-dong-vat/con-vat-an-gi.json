@@ -127,42 +127,9 @@
       },
       "note": "Chép mục gốc `w1_buffalo` ở discoverer/khung-long/trai-dat-rat-lau-ve-truoc (same_as không trỏ được sang nhóm tuổi khác); cùng ảnh, cùng giấy phép. · SK-043 (designer 13/11): crop cho khung ô kệ Chơi 1:1, con vật nằm trọn trong khung."
     },
-    "tray.tray_stone_lion": {
-      "source": "Openverse/Flickr",
-      "source_url": "https://www.flickr.com/photos/183146176@N07/52491507927",
-      "file_url": "https://live.staticflickr.com/65535/52491507927_8a39411151_b.jpg",
-      "title": "Stone lion",
-      "author": "russian_bergentroll",
-      "license": "CC0 1.0",
-      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-      "openverse_id": "674bae62-57ec-467c-8903-7cff07dbe08f",
-      "crop": {
-        "left": 0.1311,
-        "top": 0.0439,
-        "width": 0.6377,
-        "height": 0.9561
-      },
-      "note": "Tượng sư tử đá kiểu Trung Hoa; cắt bỏ cửa sổ toà nhà. · SK-043 (designer 13/11): crop cho khung ô kệ Chơi 1:1, con vật nằm trọn trong khung."
-    },
     "tray.tray_croc": {
       "same_as": "tray_croc",
       "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha"
-    },
-    "tray.tray_hen": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Chicken_Posing_(209225885).jpeg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Chicken_Posing_%28209225885%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Chicken Posing",
-      "author": "Aleksei Belta",
-      "license": "CC BY 3.0",
-      "license_url": "https://creativecommons.org/licenses/by/3.0",
-      "note": "Chép mục gốc `w3_hen` ở discoverer/khung-long/khung-long-la-gi (same_as không trỏ được sang nhóm tuổi khác); cùng ảnh, cùng giấy phép. · SK-043 (designer 13/11): crop cho khung ô kệ Chơi 1:1, con vật nằm trọn trong khung.",
-      "crop": {
-        "left": 0.1158,
-        "top": 0.0555,
-        "width": 0.7083,
-        "height": 0.9445
-      }
     },
     "tray.tray_rabbit": {
       "source": "Wikimedia Commons",
@@ -195,22 +162,6 @@
         "height": 1.0
       },
       "note": "Chép mục gốc `tray_kite` ở discoverer/ho-hap/vi-sao-ta-phai-tho (same_as không trỏ được sang nhóm tuổi khác); cùng ảnh, cùng giấy phép. · SK-043 (designer 13/11): crop cho khung ô kệ Chơi 1:1, con vật nằm trọn trong khung."
-    },
-    "tray.tray_egret": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Little_egret_(Egretta_garzetta)_in_flight.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/45/Little_egret_%28Egretta_garzetta%29_in_flight.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "A little egret in flight",
-      "author": "Hobbyfotowiki",
-      "license": "CC0 1.0",
-      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-      "note": "Chép mục gốc `tray_egret` ở discoverer/ho-hap/vi-sao-ta-phai-tho (same_as không trỏ được sang nhóm tuổi khác); cùng ảnh, cùng giấy phép. · SK-043 (designer 13/11): crop cho khung ô kệ Chơi 1:1, con vật nằm trọn trong khung.",
-      "crop": {
-        "left": 0.1176,
-        "top": 0.0,
-        "width": 0.6648,
-        "height": 1.0
-      }
     },
     "tray.tray_duck": {
       "source": "Wikimedia Commons",
@@ -459,21 +410,20 @@
       "note": "SK-043 (designer 13/11): crop cho khung thẻ Từ mới 2:1, con vật nằm trọn trong khung. Tách khỏi same_as learn.explore.explore_meat vì khung khác tỉ lệ."
     },
     "vocab.omnivore": {
-      "source": "Openverse/Flickr",
-      "source_url": "https://www.flickr.com/photos/7891030@N08/16352504634",
-      "file_url": "https://live.staticflickr.com/8688/16352504634_232660aa5c_b.jpg",
-      "title": "Fish - Rice - Peas",
-      "author": "}{enry",
-      "license": "CC BY 2.0",
-      "license_url": "https://creativecommons.org/licenses/by/2.0/",
-      "openverse_id": "131dafa3-a823-4894-97b0-e1bcad9f5ee3",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Adult-baby-bed-225744.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/99/Adult-baby-bed-225744.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "A baby's hand holding a finger",
+      "author": "Wayne Evans",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
       "crop": {
-        "left": 0.0,
-        "top": 0.0846,
-        "width": 1.0,
-        "height": 0.7507
+        "left": 0.2,
+        "top": 0.42,
+        "width": 0.56,
+        "height": 0.42
       },
-      "note": "SK-043 (designer 13/11): crop cho khung thẻ Từ mới 2:1, con vật nằm trọn trong khung. Tách khỏi same_as learn.explore.explore_both vì khung khác tỉ lệ."
+      "note": "SK-071 đợt 4 (designer 27/11): chép mục learn.explore.explore_people của goi-ten-va-nhom-dong-vat/dong-vat-co-vu, crop 2:1 dưới cằm em bé: chỉ còn bàn tay em bé nắm ngón tay người lớn, không thấy mặt."
     },
     "vocab.plant": {
       "source": "Wikimedia Commons",
@@ -508,20 +458,36 @@
       }
     },
     "reward.buffalo_card": {
+      "same_as": "tray.tray_buffalo"
+    },
+    "w2.w2_lizard": {
       "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:BUFFALO159.JPG",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/15/BUFFALO159.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "BUFFALO159",
-      "author": "Da",
-      "license": "CC BY 2.5",
-      "license_url": "https://creativecommons.org/licenses/by/2.5",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Eutropis_multifasciata_at_Zhigao_Canal_Walking_Trail,_Taichung_2022-05-31.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Eutropis_multifasciata_at_Zhigao_Canal_Walking_Trail%2C_Taichung_2022-05-31.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Eutropis multifasciata at Zhigao Canal Walking Trail, Taichung 2022-05-31",
+      "author": "LiCheng Shih",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
       "crop": {
-        "left": 0.1268,
-        "top": 0.0,
-        "width": 0.6664,
-        "height": 1.0
+        "left": 0.0,
+        "top": 0.06,
+        "width": 1.0,
+        "height": 0.8824
       },
-      "note": "SK-043 (designer 13/11): crop cho khung sticker Thưởng 1:1, con vật nằm trọn trong khung. Tách khỏi same_as learn.explore.explore_plants vì khung khác tỉ lệ."
+      "note": "SK-071 đợt 4 (designer 27/11): chép mục q1.q1_lizard của goi-ten-va-nhom-dong-vat/dong-vat-co-vu (gốc `w3_lizard` ở discoverer/khung-long/khung-long-la-gi), crop 17:10 cho thẻ 2 lựa chọn."
+    },
+    "tray.tray_plants": {
+      "same_as": "learn.explore.explore_plants"
+    },
+    "tray.tray_meat": {
+      "same_as": "learn.explore.explore_meat"
+    },
+    "tray.tray_both": {
+      "same_as": "learn.explore.explore_both"
+    },
+    "tray.tray_elephant": {
+      "same_as": "q4.q4_elephant",
+      "lesson": "goi-ten-va-nhom-dong-vat/dong-vat-co-vu"
     }
   }
 }

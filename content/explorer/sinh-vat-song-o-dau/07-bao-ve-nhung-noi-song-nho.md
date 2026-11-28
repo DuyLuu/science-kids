@@ -11,13 +11,14 @@ ai_draft: true
 ---
 
 ## Tiêu đề
-en: Protecting microhabitats
-vi: Bảo vệ những nơi sống nhỏ
+en: What tiny animals need
+vi: Con vật nhỏ cần gì
 > Giữ đúng tên ở `content/syllabus.json` (bài số bảy).
+> SK-075 (27/11, nháp AI, G1, G3; PM chốt theo đề xuất, không chờ Duy): tên cũ "Protecting microhabitats" · "Bảo vệ những nơi sống nhỏ", Mục tiêu cũ "I can help keep tiny habitats safe." · "Em biết cách giữ an toàn cho những nơi sống nhỏ xíu." Bài cũ dạy hành vi (ba trong bốn ô là việc bé làm), trái G3. Chọn cách **đổi góc sang ý tự nhiên** (con vật nhỏ cần chỗ trốn, chỗ ẩm hay chỗ nắng; rác và lửa làm hại nơi sống nhỏ), **giữ một ô "Cùng người lớn"** là ô "Look gently" (lời dặn nhìn cùng người lớn rồi đặt đá lại). Slug `bao-ve-nhung-noi-song-nho`, `id`, số bài giữ. **Lệch sườn:** lesson nguồn là `protecting-microhabitats`; bài giữ mục tiêu sườn ở mức ý (điều làm hại, điều con vật cần), không giữ góc "bé bảo vệ". Phiên chính sửa `content/syllabus.json`; PM sửa `syllabus.md`.
 
 ## Mục tiêu
-en: I can help keep tiny habitats safe.
-vi: Em biết cách giữ an toàn cho những nơi sống nhỏ xíu.
+en: I can say what tiny animals need.
+vi: Em nói được con vật nhỏ cần gì.
 > Trạng thái: **nháp do AI soạn (content-editor), chưa duyệt.** Ngày 14/11/2026. Mọi dòng `id:` để trống; chạy `ids` sau bài sáu.
 > Bài cuối (`review`): Khởi động ôn trộn bài sáu, bài ba và chủ đề *Gọi tên và nhóm động vật* (mốc giãn cách dài); câu q5, q6 dùng lại con vật của bài sáu. Bài cũng có ý mới (mối đe doạ, việc bé làm được); nếu PM muốn tính là `apply` thì đổi, không cần đổi chữ.
 > Sửa `tiny_animals_same_place` ở ý chính ba, hai ô Học "Look gently" (đất ẩm, tối) và "Flowers and water" (nắng), câu q5 và câu q6 (gắn key).
@@ -27,10 +28,12 @@ vi: Em biết cách giữ an toàn cho những nơi sống nhỏ xíu.
 ## Ý chính
 1.en: Rubbish and fire can harm tiny habitats.
 1.vi: Rác và lửa có thể làm hại nơi sống nhỏ.
-2.en: We can keep tiny habitats safe.
-2.vi: Mình có thể giữ an toàn cho nơi sống nhỏ.
-3.en: Tiny animals need different kinds of places.
-3.vi: Mỗi con vật nhỏ cần một kiểu chỗ ở khác nhau.
+2.en: Piles of sticks and leaves are hiding places.
+2.vi: Đống cành và lá khô là chỗ trốn.
+3.en: Worms like damp places. Butterflies like sunny flowers.
+3.vi: Giun thích chỗ ẩm. Bướm thích hoa đầy nắng.
+> SK-075 (27/11): ý chính hai cũ "We can keep tiny habitats safe." · "Mình có thể giữ an toàn cho nơi sống nhỏ." (hành vi, G3); ý chính ba cũ "Tiny animals need different kinds of places." · "Mỗi con vật nhỏ cần một kiểu chỗ ở khác nhau." Máy báo 27/11: ý một và ý ba cùng nhắm ô "Rubbish" (`same_best_group`), ý hai không chung đủ hai từ với ô nào (`no_shared_words`). Ý ba mới nói cụ thể điều sửa `tiny_animals_same_place` bằng hai con bé gặp ở Học (giun ở ô "Look gently", bướm ở ô "Flowers and water"). Mỗi câu tối đa tám từ EN.
+> Ghép ý chính (dự kiến, tính theo `KeyPointPictures`; bảng thật lấy từ `validate --key-points`): ý một → Rubbish (`rubbish`, `tiny`), ý hai → Wild corner (`stick`, `leav`, `hid`), ý ba → Flowers and water (`butterfly`, `sunny`, `flower`). Ô "Look gently" (ô "Cùng người lớn") không có ý chính.
 
 ## Khởi động
 
@@ -121,7 +124,8 @@ feedback_true.vi: Nhện có tám chân, không phải sáu.
 
 ## Học
 
-> Bốn ô: một mối đe doạ (rác), ba việc bé làm được (nhìn nhẹ nhàng rồi đặt lại, để một góc vườn tự nhiên, trồng hoa và đặt nước). Ô "Look gently" (chỗ tối, ẩm) và ô "Flowers and water" (chỗ nắng) cho thấy con vật nhỏ cần những chỗ khác nhau.
+> SK-075 (27/11, G3): bốn ô nay là một điều làm hại (rác), một ô "Cùng người lớn" (nhìn nhẹ nhàng rồi đặt đá lại), hai điều con vật nhỏ cần (chỗ trốn trong cành lá; hoa nắng và nước). Câu chính ô "Wild corner" và "Flowers and water" đổi từ lời rủ làm sang câu tả tự nhiên; ô "Rubbish", "Look gently" giữ chữ. Dòng dưới giữ làm lịch sử.
+> Bốn ô (trước SK-075): một mối đe doạ (rác), ba việc bé làm được (nhìn nhẹ nhàng rồi đặt lại, để một góc vườn tự nhiên, trồng hoa và đặt nước). Ô "Look gently" (chỗ tối, ẩm) và ô "Flowers and water" (chỗ nắng) cho thấy con vật nhỏ cần những chỗ khác nhau.
 > SK-070 lô 1 (25/11, nháp AI): mỗi ô có thêm `fact` ("Bé có biết?"); ô có `fact` thì app không đọc `examples` nữa. Ý "giun cần chỗ ẩm" (ví dụ ba ô "Look gently", ý chính ba, câu q5) nay ở `fact` ô đó, nói bằng lý do (giun thở qua da ẩm), không chép chữ câu q5. Ví dụ hai ô "Rubbish" ("pick it up with a grown-up") là lời mời nhặt rác kèm lời dặn an toàn; ví dụ không còn được đọc thì lời mời cũng không còn, và không `fact` nào rủ bé nhặt rác, nên không cần chuyển lời dặn. Bảng hệ quả ở SK-070 mục "Content-editor lô 1".
 
 ### explore
@@ -172,14 +176,15 @@ examples.2.en: look, but do not catch
 examples.2.vi: chỉ nhìn, không bắt
 examples.3.en: worms need it dark and damp
 examples.3.vi: giun cần chỗ tối và ẩm
+> SK-075 (27/11, G3): ô này là ô "Cùng người lớn" của bài (lời dặn an toàn trong một bài tự nhiên, như Explorer #9 bài 4–6). Giữ nhãn "Look gently", câu chính, `fact`, ảnh.
 > Rà chữ tester 14/11 (N2): câu chính (câu app đọc trước, câu bé nhớ) có "cùng người lớn". Ví dụ một để người lớn nhấc đá, không phải bé (dưới đá có thể có rết, bọ cạp; không nói ra để khỏi doạ bé, ghi ở Ghi chú cho dev).
 
 #### group explore_wild_corner
 label.en: Wild corner
 label.vi: Góc vườn tự nhiên
 color: gi_dong
-sentence.en: Leave some leaves and sticks for bugs.
-sentence.vi: Để lại ít lá khô và cành cây cho côn trùng.
+sentence.en: Bugs hide in leaves and sticks.
+sentence.vi: Côn trùng trốn trong lá khô và cành cây.
 fact.en: Some little bees make nests in bamboo tubes.
 fact.vi: Có loài ong nhỏ làm tổ trong ống tre.
 > [CẦN KIỂM] Một số loài ong sống đơn độc làm tổ trong ống tre, ống sậy rỗng. Nguồn (đã mở 25/11): Nebraska Extension, "Creating a Solitary Bee Hotel" (G2256), https://extensionpubs.unl.edu/publication/g2256/html/view ("…bamboo or pithy reed grasses … may be used as nesting structures."); NC State Extension, "What is a bee hotel?", https://content.ces.ncsu.edu/what-is-a-bee-hotel ("These species would ordinarily nest in hollow plant stems…").
@@ -194,17 +199,19 @@ examples.2.vi: lá khô dưới gốc cây
 examples.3.en: bamboo tubes for little bees
 examples.3.vi: ống tre cho ong nhỏ làm tổ
 > [CẦN KIỂM] Một số loài ong sống đơn độc làm tổ trong ống tre, ống sậy rỗng. Hình gốc, dùng lại ở món Chơi, câu q3, từ `protect`.
+> SK-075 (27/11, G3): câu chính cũ "Leave some leaves and sticks for bugs." · "Để lại ít lá khô và cành cây cho côn trùng." (lời rủ làm). Câu mới tả điều tự nhiên, sáu từ EN; chữ in với `fact` mười bốn từ. Khớp ảnh đống cành, lá khô. Là căn cứ cho câu q4 ("Burning dry leaves helps tiny animals.", Sai) và câu q3 lựa chọn đống cành (`feedback` "hides millipedes and snails"). `fact` ống tre giữ.
 
 #### group explore_flowers
 label.en: Flowers and water
 label.vi: Hoa và nước
 color: vang_hoe
-sentence.en: Flowers help butterflies. Water helps birds.
-sentence.vi: Hoa giúp bướm. Nước giúp chim.
+sentence.en: Butterflies visit sunny flowers. Birds drink water.
+sentence.vi: Bướm bay tới hoa đầy nắng. Chim uống nước.
 fact.en: Butterflies taste with their feet!
 fact.vi: Bướm nếm vị bằng chân đấy!
 > [CẦN KIỂM] Bướm có cơ quan nếm ở chân. Nguồn (đã mở 25/11): Carleton University, Biology, "Do butterflies really taste through their feet?", https://carleton.ca/biology/cu-faq/do-butterflies-really-taste-through-their-feet/ ("Butterflies have chemoreceptors on their feet that act like human taste buds.").
 > Ảnh bướm đậu trên hoa: câu khớp ảnh. Không trùng `fact` thẻ đom đóm. Ví dụ ba ("no bug spray in the garden") không câu nào cần: phun thuốc sâu chỉ là món bẫy ở Chơi.
+> SK-075 (27/11): câu chính cũ "Flowers help butterflies. Water helps birds." · "Hoa giúp bướm. Nước giúp chim." Câu mới thêm "sunny" (ý "bướm thích nắng" trước chỉ ở ví dụ một, không còn được đọc) để ý chính ba ghép đúng ô này; bảy từ EN, chữ in với `fact` mười hai từ. Câu q3 ("What helps butterflies?", DOK 1) vẫn có căn cứ (bướm bay tới hoa). Chim uống nước: không trái ảnh (ảnh chỉ có bướm, luật 7; ý nước có ở món đĩa nước kệ Chơi).
 image.brief: Dùng lại hình `tray_butterfly` ở bài `goi-ten-va-nhom-dong-vat/con-trung-va-con-vat-nhieu-chan`. Từ khoá tìm ảnh (EN): butterfly on flower wings open
 image.alt.en: A butterfly on a flower
 image.alt.vi: Con bướm đậu trên hoa
@@ -226,7 +233,7 @@ term_keys: protect, rubbish
 
 ## Chơi
 
-> Bé chọn ba cách giúp con vật nhỏ; kệ có chỗ trốn (đống cành khô, bó ống tre), chỗ có nước (đĩa nước), luống hoa. Đạt khi khay có đủ ba cách giúp (SK-072, `fill_no_limit`: không cần mỗi nhóm một món; đống cành khô, bó ống tre, luống hoa vẫn đạt). Việc gây hại không vào khay: nó trượt về kệ và app đọc `has_limited`. Bỏ "đủ nhóm" chỉ bớt một phần ý chính ba (mỗi con vật nhỏ cần một kiểu chỗ ở khác nhau): kệ có bốn món đúng nên bộ ba nào cũng có ít nhất hai kiểu chỗ. Ý chính một, hai (rác và lửa làm hại; mình giữ an toàn được) còn nguyên.
+> Bé chọn ba thứ con vật nhỏ cần (SK-075; trước: "ba cách giúp con vật nhỏ"); kệ có chỗ trốn (đống cành khô, bó ống tre), chỗ có nước (đĩa nước), luống hoa. Đạt khi khay có đủ ba cách giúp (SK-072, `fill_no_limit`: không cần mỗi nhóm một món; đống cành khô, bó ống tre, luống hoa vẫn đạt). Việc gây hại không vào khay: nó trượt về kệ và app đọc `has_limited`. Bỏ "đủ nhóm" chỉ bớt một phần ý chính ba (mỗi con vật nhỏ cần một kiểu chỗ ở khác nhau): kệ có bốn món đúng nên bộ ba nào cũng có ít nhất hai kiểu chỗ. Ý chính một, hai (rác và lửa làm hại; mình giữ an toàn được) còn nguyên.
 > Món bẫy là việc gây hại do con người làm: vứt rác, đốt lá, phun thuốc sâu. Không có món "lũ lụt" (lũ không phải lỗi của bé hay của người).
 > Kệ bảy món, toàn ảnh chụp; mỗi món là một vật (không có người làm việc đó trong ảnh).
 
@@ -234,17 +241,18 @@ term_keys: protect, rubbish
 id: 43476028-eb94-4273-9f56-cda7224826f5
 type: build_tray
 version: 1
-prompt.en: Pick three ways to help tiny animals
-prompt.vi: Chọn ba cách giúp con vật nhỏ
+prompt.en: Pick three things tiny animals need
+prompt.vi: Chọn ba thứ con vật nhỏ cần
 capacity: 3
 success_when: fill_no_limit
-messages.start.en: Pick three ways to help tiny animals.
-messages.start.vi: Em chọn ba cách giúp con vật nhỏ nhé.
-messages.balanced.en: Great! Now tiny animals have safe places.
-messages.balanced.vi: Tuyệt! Giờ con vật nhỏ có chỗ ở an toàn.
+messages.start.en: Pick three things tiny animals need.
+messages.start.vi: Em chọn ba thứ con vật nhỏ cần nhé.
+messages.balanced.en: Great! Tiny animals need all of these.
+messages.balanced.vi: Tuyệt! Con vật nhỏ cần những thứ này.
 messages.has_limited.en: That one harms tiny animals.
 messages.has_limited.vi: Thứ này làm hại con vật nhỏ.
 > Lời nhắn `has_limited` đúng với cả ba món bẫy (rác nhựa, đốt lá khô, thuốc sâu). Lời nhắn `balanced` đúng với mọi bộ ba đạt.
+> SK-075 (27/11, G3): chỉ sửa chữ, không đổi cấu trúc khay (SK-071 bước 2 sẽ thay khay). Cũ: `prompt` "Pick three ways to help tiny animals" · "Chọn ba cách giúp con vật nhỏ"; `start` "Pick three ways to help tiny animals." · "Em chọn ba cách giúp con vật nhỏ nhé."; `balanced` "Great! Now tiny animals have safe places." · "Tuyệt! Giờ con vật nhỏ có chỗ ở an toàn.". Ý "cách bé giúp" thôi là ý của bài; lời mới nói "thứ con vật nhỏ cần" (chỗ trốn, nước, hoa), đúng với bảy món: bốn món đúng là thứ con vật cần, ba món bẫy làm hại. Sáu clip mới.
 > SK-072 (25/11): `success_when` đổi sang `fill_no_limit`; bỏ `messages.full` và ba `messages.missing.*`. `start` cũ "Find a hiding place, water and flowers." · "Em tìm một chỗ trốn, một chỗ có nước và một luống hoa nhé." nêu tên ba nhóm, đổi thành lời mời chọn ba cách giúp. Sinh lại hai clip `start`.
 
 #### group tray_hide

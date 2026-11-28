@@ -54,7 +54,7 @@ statement.vi: Chim nào cũng biết bay.
 correction.en: Penguins are birds, but they cannot fly. They swim.
 correction.vi: Chim cánh cụt là chim nhưng không biết bay. Chim cánh cụt bơi.
 > [CẦN KIỂM] Chim cánh cụt có lông vũ (ngắn, dày, xếp sát), có cánh dùng để bơi, đẻ trứng. Sườn có ghi `[CẦN KIỂM]` ở chỗ này; biên tập chắc chắn chim cánh cụt có lông vũ, chỉ nhờ chuyên môn xác nhận cách nói "cánh giúp chim cánh cụt bơi".
-note: Theo sườn bài 3 (Oak còn ghi "con vật nào cũng có lông và bốn chân", "lưỡng cư và bò sát là một"; vế đầu gắn ở bài 5, vế sau sửa ở bài 3 q5 và phần Chơi bài 3 có con ếch là món bẫy). Dạy ở bài 3: ô Học "Some birds cannot fly", câu q6 gắn key này (chọn con chim giữa dơi, chuồn chuồn, chim cánh cụt). Bài 4 ôn ở Khởi động w2 ("Every bird can fly.", Sai). Nháp AI 12/11/2026.
+note: Theo sườn bài 3 (Oak còn ghi "con vật nào cũng có lông và bốn chân", "lưỡng cư và bò sát là một"; vế đầu gắn ở bài 5, vế sau sửa ở bài 3 q5). Dạy ở bài 3: ô Học "Some birds cannot fly", phần Chơi (chim cánh cụt vào giỏ "Bird" cùng chim sẻ, cò; SK-071 đợt 4), câu q6 gắn key này (chọn con chim giữa dơi, chuồn chuồn, chim cánh cụt). Bài 4 ôn ở Khởi động w2 ("Every bird can fly.", Sai). Nháp AI 12/11/2026.
 
 ### water_animals_are_fish
 id: cb1142f0-887d-48d6-9f6a-864bb6e363ea
@@ -63,7 +63,7 @@ statement.vi: Con vật nào sống dưới nước cũng là cá.
 correction.en: Frogs and dolphins swim. They are not fish.
 correction.vi: Ếch và cá heo bơi dưới nước, nhưng không phải là cá.
 > [CẦN KIỂM] Cá heo là động vật có vú, thở bằng phổi, con non bú sữa mẹ.
-note: Theo sườn bài 4 (Oak còn ghi "cá không thở được dưới nước", sửa ở ý chính 2 và ô Học "Gills"). Bài 2 đặt nền (ví dụ "a dolphin in the sea" ở ô Học "Big and small", từ SK-070 lô 1 là `fact` "Baby dolphins drink milk under the water."; món cá heo ở phần Chơi). Dạy ở bài 4: phần Chơi (cá heo là món bẫy), câu q6 gắn key này ("A dolphin is a fish.", Sai). Tên "cá heo", "cá voi" có chữ "cá" nên tiếng Việt càng dễ nhầm. Nháp AI 12/11/2026.
+note: Theo sườn bài 4 (Oak còn ghi "cá không thở được dưới nước", sửa ở ý chính 2 và ô Học "Gills"). Bài 2 đặt nền (ví dụ "a dolphin in the sea" ở ô Học "Big and small", từ SK-070 lô 1 là `fact` "Baby dolphins drink milk under the water."; thẻ cá heo ở giỏ "In water" phần Chơi). Dạy ở bài 4: câu q6 gắn key này ("A dolphin is a fish.", Sai); trước SK-071 đợt 4 còn có cá heo là món bẫy ở phần Chơi bài 4 (giỏ bỏ bẫy). Tên "cá heo", "cá voi" có chữ "cá" nên tiếng Việt càng dễ nhầm. Nháp AI 12/11/2026.
 
 ### all_animals_four_legs
 id: a624aae3-7f4c-4767-a572-6c29191bba2c
@@ -146,7 +146,7 @@ note: Bài mở rộng 8. Tên tiếng Anh "starfish", "jellyfish" có chữ "fi
 
 - **Khởi động:** hai hoặc ba câu, DOK 1, chỉ `single_choice` (hai đến ba lựa chọn) và `true_false`. Mọi câu có hình ở câu hỏi; mọi lựa chọn có hình.
 - **Học:** một `explore_groups` bốn ô (bài 7 năm ô: xương sống và bốn nhóm chân khớp; `prompt` "Tap each picture" · "Chạm từng hình") và một `word_list` (ba từ `core`). Không `sentence_card`.
-- **Chơi:** một `build_tray`, `success_when: fill_no_limit` (SK-072), mỗi món một ảnh con vật (hay đồ vật bẫy), kệ bảy đến tám món (bài 7 tám, bài 8 bảy). Bài 4 chỉ hai chỗ (hai nhóm bắt buộc), các bài khác ba chỗ. Nhóm `limit` luôn màu `do_son`.
+- **Chơi:** một `sort_into_groups` (SK-071 đợt 4, thay `build_tray`): hai hoặc ba giỏ có ảnh mẫu, bốn đến sáu thẻ ảnh con vật, không món bẫy. Thẻ sai không vào giỏ; xếp hết thẻ là xong. Bảng giỏ và thẻ ở mục "Phần Chơi tám bài".
 - **Quiz:** sáu câu, DOK 1·1·1·2·2·2 (Explorer 3·3·0). Bài 1, 6, 8 dùng hai format (`single_choice`, `true_false`); bài 2 đến 5 và bài 7 dùng ba format (thêm `order_sequence` ba thẻ ở q4).
 - **Từ vựng:** bốn hoặc năm từ, hai đến ba từ `core` (vào `word_list`), còn lại `extra`.
 - **Thưởng:** một thẻ, bộ mới `set: animals`.
@@ -209,66 +209,75 @@ Hình gốc ở chủ đề khác (đã có ảnh) ghi "Dùng lại hình `key` 
 
 | Hình gốc | Bài phụ trách | Dùng lại ở |
 | --- | --- | --- |
-| `khung-long-la-gi/w3_cat`: mèo mướp trên bậc thềm | — | 1 (tray_cat, q1, q2_cat); 2 (q1_cat, tray_cat, q4_cat, từ `fur`); 3 (q1_cat, q5_cat); 4 (w1_cat); 5 (w1_cat, w2, q6_cat, tray_cat); 6 (q6, từ `meat`). Bài 7, 8 không dùng (rà chữ tester 13/11 N5, n14) |
-| `khung-long-la-gi/w3_hen`: gà mái trong sân | — | 1 (q2_hen); 3 (q3_hen, q4_hen); 4 (w1_hen); 5 (`explore_legs`, tray_hen, q3_hen, từ `body_part`); 6 (tray_hen, q4_hen) |
-| `khung-long-la-gi/w3_lizard`: thằn lằn bóng trên đá | — | 2 (q1_lizard, tray_lizard); 3 (`explore_reptiles`, từ `reptile`); 4 (tray_lizard, q5_lizard); 5 (q1_lizard, q3_lizard, q6_lizard); 7 (tray_lizard) |
-| `khung-long-la-gi/q4_frog`: ếch đồng nhìn thẳng | — | 2 (q1_frog); 3 (q1_frog, q5_frog, tray_frog); 4 (`explore_amphibians`, tray_frog, q1_frog, q4_frog, từ `amphibian`, thẻ); 5 (tray_frog, q5_frog); 6 (w2_frog); 7 (w3, q5_frog) |
-| `trai-dat-rat-lau-ve-truoc/w1_buffalo`: trâu bên suối | — | 1 (`explore_farm`, w2, từ `farm_animal`); 2 (w2_buffalo, tray_buffalo, q4_buffalo); 6 (tray_buffalo, q1, q3_buffalo); 8 (w3). `alt` ở chủ đề này: "A water buffalo" · "Con trâu" (gốc "An animal with two curved horns" tránh lộ đáp án ở câu *Khủng long*; ở đây gọi tên con trâu) |
-| `dong-vat-co-vu/explore_big_small`: voi châu Á đứng dưới nước (ảnh riêng, designer 12/11; thay `w1_elephant` của *Khủng long* vì thấy chuồng) | 2 | 2 (q4_elephant); 5 (`explore_special`, từ `trunk`); 6 (q3_elephant) |
-| `khung-long-la-gi/q1_reptiles`: cá sấu Xiêm trên bờ sông (designer 12/11, thay `tray_croc` tự tìm) | — | 1 (tray_croc, q6_croc); 3 (q2); 6 (w2_croc, tray_croc, q3_croc, q4_croc) |
+| `khung-long-la-gi/w3_cat`: mèo mướp trên bậc thềm | — | 1 (tray_cat, q1, q2_cat); 2 (q1_cat, tray_cat, từ `fur`); 3 (q1_cat, q5_cat); 4 (w1_cat); 5 (w1_cat, tray_cat, q6_cat); 6 (q6, từ `meat`). Bài 7, 8 không dùng (rà chữ tester 13/11 N5, n14) |
+| `khung-long-la-gi/w3_hen`: gà mái trong sân (designer dùng hai ảnh gà mái; xem file chọn ảnh) | — | 1 (q2_hen); 3 (q3_hen, q4_hen); 4 (w1_hen); 5 (`explore_legs`, tray_hen, q3_hen, từ `body_part`); 6 (q4_hen) |
+| `khung-long-la-gi/w3_lizard`: thằn lằn bóng trên đá | — | 2 (q1_lizard); 3 (`explore_reptiles`, từ `reptile`); 4 (q5_lizard); 5 (q3_lizard, q6_lizard); 6 (w2_lizard) |
+| `khung-long-la-gi/q4_frog`: ếch đồng nhìn thẳng | — | 2 (q1_frog); 3 (q1_frog, q5_frog); 4 (`explore_amphibians`, tray_frog, q1_frog); 5 (tray_frog, q5_frog); 6 (w2_frog); 7 (w3, q5_frog). Bài 4 thẻ q4, từ `amphibian`, thẻ thưởng dùng ảnh ếch đang kêu (`ca-va-luong-cu/q4_frog`, đợt 4) |
+| `trai-dat-rat-lau-ve-truoc/w1_buffalo`: trâu bên suối | — | 1 (`explore_farm`, w2, từ `farm_animal`); 2 (w2_buffalo); 6 (q1, q3_buffalo, thẻ); 8 (w3). `alt` ở chủ đề này (SK-054 đợt 4): "A buffalo drinking at a stream" · "Con trâu uống nước bên suối" (gốc "An animal with two curved horns" tránh lộ đáp án ở câu *Khủng long*; bản "A water buffalo" · "Con trâu" trước 27/11 có `alt.vi` trùng nhãn "con trâu") |
+| `dong-vat-co-vu/explore_big_small`: voi châu Á đứng dưới nước (ảnh riêng, designer 12/11; thay `w1_elephant` của *Khủng long* vì thấy chuồng) | 2 | 2 (q4_elephant); 5 (`explore_special`, từ `trunk`); 6 (tray_elephant, q3_elephant) |
+| `khung-long-la-gi/q1_reptiles`: cá sấu Xiêm trên bờ sông (designer 12/11, thay `tray_croc` tự tìm) | — | 1 (q6_croc, từ `wild_animal`); 3 (q2, giỏ "Reptile"); 6 (tray_croc, q3_croc, q4_croc) |
 | `khung-long/vi-sao-khung-long-bien-mat` `q3_turtle`: rùa bò trên đá | — | 3 (tray_turtle, q5_turtle); 5 (q3_turtle, từ `shell`) |
 | `khung-long/trai-dat-rat-lau-ve-truoc` `t_rex`: bộ xương khủng long bạo chúa trong bảo tàng (thay ảnh bộ xương mèo, rà chữ tester 13/11 N2; designer chép mục gốc) | — | 7 (`explore_backbone`, từ `backbone`) |
-| `ho-hap/vi-sao-ta-phai-tho` `tray_sparrow`: chim sẻ trên cành | — | 2 (tray_sparrow, q5_sparrow); 3 (q1_sparrow, tray_sparrow, từ `feathers`); 4 (w2); 5 (w1_sparrow); 7 (tray_sparrow, q1_sparrow, q5_sparrow). Bài 5 q6_sparrow có ảnh riêng (chim sẻ đứng trên gờ, thấy hai chân; designer 12/11) |
-| `ho-hap/vi-sao-ta-phai-tho` `tray_egret`: cò bay trên bãi cỏ | — | 1 (tray_egret, q5_egret); 2 (q5_egret); 3 (tray_egret); 5 (`explore_wings`, tray_egret, từ `wing`); 6 (tray_egret, q5); 7 (w1_egret) |
-| `ho-hap/vi-sao-ta-phai-tho` `tray_shrimp`: tôm sống dưới nước | — | 7 (tray_shrimp); chỉ một chỗ ở chủ đề này nhưng là hình của chủ đề khác, nên giữ dòng |
-| `ho-hap/vi-sao-ta-phai-tho` `tray_kite`: diều hình chim | — | 6 (tray_kite); chỉ một chỗ ở chủ đề này nhưng là hình của chủ đề khác, nên giữ dòng |
+| `ho-hap/vi-sao-ta-phai-tho` `tray_sparrow`: chim sẻ trên cành | — | 2 (q5_sparrow); 3 (q1_sparrow, tray_sparrow, từ `feathers`); 4 (w2); 5 (w1_sparrow); 7 (q1_sparrow, q5_sparrow). Bài 5 q6_sparrow có ảnh riêng (chim sẻ đứng trên gờ, thấy hai chân; designer 12/11) |
+| `ho-hap/vi-sao-ta-phai-tho` `tray_egret`: cò bay trên bãi cỏ | — | 1 (giỏ "Flies", q5_egret); 2 (q5_egret); 3 (tray_egret); 5 (`explore_wings`, tray_egret, từ `wing`); 6 (q5); 7 (w1_egret) |
+| `noi-song-tren-trai-dat/dong-co-xavan` `explore_dry`: đồng cỏ khô vàng (28/11) | — | 2 (giỏ "On land") |
+| `ho-hap/vi-sao-ta-phai-tho` `tray_shrimp`: tôm sống dưới nước | — | 7 (tray_shrimp, q1_shrimp, từ `arthropod`) |
 | `ho-hap/vi-sao-ta-phai-tho` `q2_gills`, `q2_fins`: cận mang cá, vây cá | — | 4 (`explore_gills`, từ `gills`); 5 (từ `fin`) |
 | `ho-hap/vi-sao-ta-phai-tho` `w1`: lúa nghiêng theo gió | — | 1 (q2); 2 (q4); 3 (w1); 5 (q4) |
 | `ho-hap/vi-sao-ta-phai-tho` `q3`: sân nhà làng quê (hình vẽ) | — | 1 (q5); 2 (q5); 3 (q4); 4 (q5); 7 (q5); 8 (q5). Chỉ làm hình câu hỏi, không làm lựa chọn |
 | `con-vat-nuoi-trong-nha/w1`: hàng rào tre trước khu vườn | 1 | 2 (q1, q6); 3 (q1); 4 (w1, q3); 5 (q1, q3); 6 (w2); 7 (w1, q1); 8 (w1). Bài 2 q6 dùng hình này từ 12/11 vì không có ảnh mái tóc bạn nhỏ hợp lệ |
-| `con-vat-nuoi-trong-nha/w1_duck`: vịt cỏ trên bờ ao | 1 | 3 (`explore_birds`, từ `bird`); 4 (tray_duck, q1_duck); 5 (q1_duck, q5_duck); 6 (tray_duck) |
+| `con-vat-nuoi-trong-nha/w1_duck`: vịt cỏ trên bờ ao | 1 | 3 (`explore_birds`, giỏ "Bird", từ `bird`); 4 (q1_duck); 5 (q1_duck, q5_duck, giỏ "Two legs"); 6 (tray_duck) |
 | `con-vat-nuoi-trong-nha/explore_animals`: gà mẹ và gà con bới đất | 1 | 1 (từ `animal`); 6 (`explore_food`) |
-| `con-vat-nuoi-trong-nha/explore_pets`: chó vàng nằm trên hiên | 1 | 1 (tray_dog, q3, q5_dog, từ `pet`); 5 (q1_dog) |
-| `con-vat-nuoi-trong-nha/explore_wild`: voọc chà vá chân nâu | 1 | 1 (tray_douc, q2_douc, q6_douc, từ `wild_animal`, thẻ); 2 (w2_douc); 3 (w2) |
-| `con-vat-nuoi-trong-nha/tray_parakeet`: vẹt yến phụng | 1 | 1 (q5_parakeet); 2 (w2_parakeet) |
-| `con-vat-nuoi-trong-nha/tray_goldfish`: cá vàng trong bể | 1 | 1 (q6_goldfish); 2 (w1, tray_goldfish); 4 (q2, q5_goldfish); 5 (w1_goldfish, q2, q4_goldfish); 8 (w2) |
-| `con-vat-nuoi-trong-nha/q4`: mèo con ngồi nhìn lên | 1 | 2 (q2); 3 (w1_kitten); 4 (q3_kitten) |
+| `con-vat-nuoi-trong-nha/explore_pets`: chó vàng nằm trên hiên | 1 | 1 (tray_dog, q5_dog); 5 (q1_dog, giỏ "Four legs") |
+| `con-vat-nuoi-trong-nha/explore_wild`: voọc chà vá chân nâu | 1 | 1 (q2_douc, q6_douc); 2 (w2_douc); 3 (w2). Thẻ thưởng `douc_card` có ảnh voọc riêng (đợt 4) |
+| `con-vat-nuoi-trong-nha/tray_parakeet`: vẹt yến phụng | 1 | 1 (q5_parakeet, từ `pet`); 2 (w2_parakeet) |
+| `con-vat-nuoi-trong-nha/tray_goldfish`: cá vàng trong bể | 1 | 1 (q6_goldfish); 2 (w1); 4 (tray_goldfish, q2, q5_goldfish); 5 (w1_goldfish, q2); 8 (w2, q4_goldfish) |
+| `con-vat-nuoi-trong-nha/q4`: mèo con ngồi nhìn lên | 1 | 1 (q3); 2 (q2, q4_kitten); 3 (w1_kitten); 4 (q3_kitten); 5 (w2) |
 | `con-vat-nuoi-trong-nha/q4_fish`, `q4_grass`, `q4_banana`: đàn cá nhỏ bơi, bó cỏ, nải chuối | 1 | 6 (q1_fish, q1_grass, q6_fish, q6_grass, q6_banana, từ `plant`). `q4_fish` thay `q4_rice_fish` và nhận vai hình gốc của `con-vat-an-gi/q1_fish` (rà chữ tester 12/11 N3) |
 | `dong-vat-co-vu/explore_fur`: thỏ trắng trên cỏ | 2 | 2 (từ `mammal`); 3 (q3_rabbit); 6 (tray_rabbit, q2, q4_rabbit); 7 (w1_rabbit) |
 | `dong-vat-co-vu/explore_milk`: mèo mẹ cho con bú | 2 | 2 (từ `milk`) |
-| `dong-vat-co-vu/explore_people`: tay em bé nắm ngón tay người lớn | 2 | 6 (w3) |
-| `dong-vat-co-vu/tray_bat`: dơi quả treo trên cành | 2 | 2 (q5_bat, từ `bat`, thẻ); 3 (tray_bat, q6_bat); 7 (w2) |
-| `dong-vat-co-vu/tray_dolphin`: cá heo nhảy khỏi mặt biển | 2 | 4 (tray_dolphin, q6); 8 (tray_dolphin, q4_dolphin) |
+| `dong-vat-co-vu/explore_people`: tay em bé nắm ngón tay người lớn | 2 | 6 (w3, từ `omnivore`) |
+| `dong-vat-co-vu/tray_bat`: dơi quả treo trên cành | 2 | 2 (q5_bat, từ `bat`, thẻ); 3 (q6_bat); 7 (w2) |
+| `dong-vat-co-vu/tray_dolphin`: cá heo nhảy khỏi mặt biển | 2 | 1 (giỏ "Swims"); 4 (q6); 5 (giỏ "No legs"); 8 (q4_dolphin) |
 | `dong-vat-co-vu/q3`: nghé con đứng một mình | 2 | 4 (w3) |
-| `dong-vat-co-vu/w2`: trời chiều trên rặng tre (gốc chuyển từ `q5` lên `w2`, rà chữ tester 12/11 N1) | 2 | 3 (q3) |
+| `dong-vat-co-vu/w2`: trời chiều trên rặng tre (gốc chuyển từ `q5` lên `w2`, rà chữ tester 12/11 N1) | 2 | 2 (giỏ "In the air"); 3 (q3) |
 | `chim-va-bo-sat/explore_eggs`: ổ trứng gà trong rơm | 3 | 3 (q4_egg, từ `egg`) |
 | `chim-va-bo-sat/w1_chick`: gà con | 3 | 3 (q4_chick); 4 (q3_chick) |
 | `chim-va-bo-sat/tray_penguin`: chim cánh cụt đứng trên đá | 3 | 3 (q6_penguin); 5 (q4_penguin) |
 | `chim-va-bo-sat/tray_gecko`: thạch sùng trên tường | 3 | 3 (q3_gecko, thẻ) |
 | `chim-va-bo-sat/q5`: rắn trên cành (gốc chuyển từ lựa chọn `q3_snake` sang hình câu q5, rà chữ tester 12/11 N4) | 3 | 3 (từ `scales`); 5 (tray_snake); 6 (w1) |
-| `ca-va-luong-cu/explore_fish`: cá chép bơi | 4 | 4 (tray_carp, từ `fish`); 5 (`explore_fins`, tray_carp, q5_carp); 7 (q2) |
-| `ca-va-luong-cu/explore_tadpoles`: nòng nọc | 4 | 4 (q3_tadpole, q4_tadpole, từ `tadpole`) |
-| `ca-va-luong-cu/tray_perch`: cá rô đồng | 4 | 4 (q1_perch) |
-| `ca-va-luong-cu/tray_toad`: con cóc | 4 | 4 (q5_toad) |
+| `ca-va-luong-cu/explore_fish`: cá chép bơi | 4 | 4 (giỏ "Fish", từ `fish`); 5 (`explore_fins`, tray_carp, q5_carp); 7 (q2) |
+| `ca-va-luong-cu/explore_tadpoles`: đàn nòng nọc | 4 | 4 (q3_tadpole, giỏ "Amphibian") |
+| `ca-va-luong-cu/q4_tadpole`: nòng nọc có hai chân sau (ảnh mới, đợt 4) | 4 | 4 (từ `tadpole`) |
+| `ca-va-luong-cu/q4_frog`: ếch đang kêu (ảnh mới, đợt 4) | 4 | 4 (từ `amphibian`, thẻ thưởng) |
+| `ca-va-luong-cu/tray_perch`: cá rô đồng | 4 | 4 (q1_perch); 5 (q4_perch) |
+| `ca-va-luong-cu/tray_toad`: con cóc | 4 | 4 (q5_toad); 5 (q1_toad) |
 | `ca-va-luong-cu/q1`: ao làng có bèo | 4 | 4 (q4); 5 (w1, q5); 6 (q3); 7 (q4); 8 (q1) |
-| `con-vat-an-gi/explore_plants`: trâu gặm cỏ | 6 | 5 (q4_buffalo, thấy đủ bốn chân; designer 12/11); 6 (từ `herbivore`, thẻ) |
-| `con-vat-an-gi/explore_meat`: cò ngậm cá nhỏ | 6 | 6 (từ `carnivore`) |
-| `con-vat-an-gi/explore_both`: đĩa cơm có rau và cá | 6 | 6 (q4, từ `omnivore`) |
-| `con-trung-va-con-vat-nhieu-chan/explore_spiders`: nhện trên mạng tơ | 7 | 7 (tray_spider, q1_spider, q3, q4_spider, từ `spider`); 8 (w1_spider) |
-| `con-trung-va-con-vat-nhieu-chan/tray_ant`: kiến trên lá | 7 | 7 (q1_ant, q4_ant, q6); 8 (w1_ant) |
-| `con-trung-va-con-vat-nhieu-chan/explore_crabs`: cua đồng trên bùn | 7 | 7 (tray_crab, q5_crab, từ `crab`); 8 (q1_crab, q3_crab) |
-| `con-trung-va-con-vat-nhieu-chan/explore_millipedes`: cuốn chiếu | 7 | 7 (tray_millipede, q4_millipede) |
-| `con-trung-va-con-vat-nhieu-chan/explore_insects`: châu chấu | 7 | 7 (từ `insect`, `arthropod`) |
-| `oc-bach-tuoc-va-con-vat-bien/explore_soft`: bạch tuộc | 8 | 8 (tray_octopus, q1_octopus, q5_octopus, từ `octopus`, thẻ) |
-| `oc-bach-tuoc-va-con-vat-bien/explore_spiny`: sao biển | 8 | 8 (tray_starfish, q3_starfish, q5_starfish, q6, từ `starfish`) |
-| `oc-bach-tuoc-va-con-vat-bien/explore_sponge`: bọt biển | 8 | 8 (tray_sponge, q3_sponge, từ `sponge`) |
+| `con-vat-an-gi/explore_plants`: trâu gặm cỏ | 6 | 1 (giỏ "Walks"); 2 (tray_buffalo, q4_buffalo); 5 (q4_buffalo, thấy đủ bốn chân; designer 12/11); 6 (giỏ "Plant-eater", từ `herbivore`) |
+| `con-vat-an-gi/explore_meat`: cò ngậm cá nhỏ | 6 | 6 (giỏ "Meat-eater", từ `carnivore`) |
+| `con-vat-an-gi/explore_both`: đĩa cơm có rau và cá | 6 | 6 (q4, giỏ "Eats both") |
+| `con-trung-va-con-vat-nhieu-chan/explore_spiders`: nhện trên mạng tơ | 7 | 7 (tray_spider, q3); 8 (w1_spider) |
+| `con-trung-va-con-vat-nhieu-chan/q4_spider`: nhện nhỏ trên lá (ảnh mới, đợt 4) | 7 | 7 (từ `spider`) |
+| `con-trung-va-con-vat-nhieu-chan/tray_ant`: kiến trên lá | 7 | 7 (q1_ant, q6); 8 (w1_ant) |
+| `con-trung-va-con-vat-nhieu-chan/tray_butterfly`: bướm đậu trên hoa | 7 | 7 (q4_butterfly) |
+| `con-trung-va-con-vat-nhieu-chan/explore_crabs`: cua đồng trên bùn | 7 | 7 (q5_crab, từ `crab`); 8 (q1_crab, q3_crab) |
+| `con-trung-va-con-vat-nhieu-chan/explore_millipedes`: cuốn chiếu | 7 | 7 (giỏ "More than six legs", q4_millipede) |
+| `con-trung-va-con-vat-nhieu-chan/explore_insects`: châu chấu | 7 | 7 (giỏ "Six legs", từ `insect`) |
+| `oc-bach-tuoc-va-con-vat-bien/explore_soft`: bạch tuộc | 8 | 8 (giỏ "Soft body", thẻ thưởng) |
+| `oc-bach-tuoc-va-con-vat-bien/q1_octopus`: bạch tuộc len khe đá (ảnh mới, đợt 4) | 8 | 8 (q5_octopus, từ `octopus`) |
+| `oc-bach-tuoc-va-con-vat-bien/explore_spiny`: sao biển | 8 | 8 (giỏ "Spiny skin", q6) |
+| `oc-bach-tuoc-va-con-vat-bien/q3_starfish`: sao biển khác màu (ảnh mới, đợt 4) | 8 | 8 (q5_starfish, từ `starfish`) |
+| `oc-bach-tuoc-va-con-vat-bien/explore_sponge`: bọt biển | 8 | 8 (q3_sponge, từ `sponge`) |
 | `oc-bach-tuoc-va-con-vat-bien/explore_jelly`: sứa | 8 | 8 (từ `jellyfish`) |
 | `oc-bach-tuoc-va-con-vat-bien/tray_snail`: ốc sên trên lá | 8 | 8 (q2, từ `mollusc`) |
 | `oc-bach-tuoc-va-con-vat-bien/tray_urchin`: nhím biển | 8 | 8 (q1_urchin, q4_urchin) |
-| `oc-bach-tuoc-va-con-vat-bien/tray_seahorse`: cá ngựa | 8 | 8 (q4_seahorse, q5_seahorse) |
-| `oc-bach-tuoc-va-con-vat-bien/q3`: bãi biển vắng | 8 | 8 (q4). Khoá câu hỏi `q3` của bài 8, khác `ho-hap` `q3` (sân nhà) ở câu q5 cùng bài |
+| `oc-bach-tuoc-va-con-vat-bien/q3`: bãi biển vắng | 8 | 2 (giỏ "In water", cắt lấy mặt biển; 28/11); 8 (q4). Khoá câu hỏi `q3` của bài 8, khác `ho-hap` `q3` (sân nhà) ở câu q5 cùng bài |
 
 Rà chữ tester 13/11 (n1): đoạn ghi chú bài 7, 8 trước đây chen giữa bảng; nay mọi chỗ dùng ở bài 7, 8 đã nhập vào cột "Dùng lại ở" của từng dòng.
+
+SK-071 đợt 4 (27/11, nháp AI): bảng cập nhật theo giỏ (`sort_into_groups`) và lượt sửa ảnh SK-077 phần C. Bảng "số chỗ dùng mỗi ảnh" từng bài ở Ghi chú cho hoạ sĩ của bài. Hai hình gốc ở bài 5 không còn chỗ dùng trong chủ đề vì khay bỏ bẫy: `co-the-cac-con-vat/tray_stool` (ghế đẩu), `tray_rubber_duck` (vịt cao su). Chủ đề khác vẫn "Dùng lại hình" hai khoá này (`chuoi-thuc-an/01`, `co-the-cua-em/01`, `/02`, `lon-len/01`); brief gốc chép ở mục Chơi bài 5, mục ảnh giữ trong file chọn ảnh tới đợt 10 (SK-071). `con-vat-an-gi/tray_stone_lion` (tượng sư tử đá) cũng hết chỗ dùng; không chủ đề nào khác trỏ tới.
+
+Sau tester đợt 4 SK-071 (28/11, nháp AI): bài 2 giỏ "On land" hàng rào tre → đồng cỏ khô (`noi-song-tren-trai-dat/dong-co-xavan` `explore_dry`), giỏ "In water" ao làng → mặt biển (bài 8 `q3`); bài 5 giỏ "Two legs" vẹt → vịt (`w1_duck`), giỏ "Four legs" voi → chó nằm (`explore_pets`); bài 8 lựa chọn q4 cá ngựa → cá vàng (`tray_goldfish`), hình gốc cá ngựa chuyển xuống `q5_seahorse` (khoá mục ảnh `q4.q4_seahorse` → `q5.q5_seahorse`, cùng ảnh; nay một chỗ nên ra khỏi bảng). Bài 4 `alt` ảnh ếch đang kêu sửa theo ảnh thật ("A frog calling on dry leaves" · "Con ếch kêu trên lá khô"). Bài 3 giỏ "Bird" trỏ thẳng `w1_duck` (bỏ hai chặng qua `explore_birds`).
 
 ### Đáp án Đúng/Sai
 
@@ -330,7 +339,7 @@ Thứ tự đúng của các câu `order_sequence` (để tra, không liên quan
 | 3 | bài 2, `single_choice`: con non nào bú sữa (mèo con, gà con) | bài 1, `true_false`: "A douc in the forest is a pet." (Sai) | — |
 | 4 | bài 3, `single_choice`: con nào đẻ trứng (mèo, gà mái) | bài 3, `true_false`: "Every bird can fly." (Sai) | bài 2, `true_false`: "A baby buffalo drinks milk." (Đúng) |
 | 5 | bài 4, `single_choice`: con nào thở bằng mang (mèo, chim sẻ, cá vàng) | bài 2, `true_false`: "A cat feeds its kittens milk." (Đúng) | — |
-| 6 | bài 5, `true_false`: "A snake has four legs." (Sai) | bài 3, `single_choice`: con nào là bò sát (cá sấu, ếch) | bài 2, `true_false`: "People are animals, too." (Đúng; câu "Em nghĩ sao?" của bài 1) |
+| 6 | bài 5, `true_false`: "A snake has four legs." (Sai) | bài 3, `single_choice`: con nào là bò sát (thằn lằn, ếch; trước 27/11 là cá sấu) | bài 2, `true_false`: "People are animals, too." (Đúng; câu "Em nghĩ sao?" của bài 1) |
 | 7 | bài 6, `single_choice`: con nào ăn thịt (thỏ, cò) | bài 2, `true_false`: "A bat is a bird." (Sai) | bài 4, `true_false`: "Frogs lay eggs in water." (Đúng) |
 | 8 | bài 7, `single_choice`: con nào có tám chân (nhện, kiến) | bài 5, `true_false`: "A fish uses legs to swim." (Sai) | bài 6, `true_false`: "A buffalo eats meat." (Sai) |
 
@@ -338,24 +347,27 @@ Chủ đề Explorer đầu tiên nên không có câu ôn chủ đề trước.
 
 > Rà chữ tester 12/11 (n15), cập nhật 13/11 (n9): với bài 7, 8, Khởi động có mốc gần một tuần (bài 7 w2 ôn bài 2, cách năm bài; bài 8 w2 ôn bài 5), nhưng vẫn chưa có mốc một tháng. Chủ đề Explorer số 5 (*Thời tiết và các mùa*, thay hai chủ đề mùa cũ từ 17/11) làm việc này: bài 1 w2 ôn bài 3 (chim cánh cụt, ý của `all_birds_fly`), bài 6 w3 ôn bài 6 (trâu ăn cỏ), để nhóm Explorer có mốc giãn cách dài.
 
-### Phần Chơi tám bài (`build_tray`)
+### Phần Chơi tám bài (`sort_into_groups`, SK-071 đợt 4, 27/11, nháp AI)
 
-| Bài | Lệnh | Nhóm bắt buộc (món) | Nhóm `limit` (món bẫy) |
+Mọi bài: `prompt` "Put each … in its basket." · "Em xếp mỗi … vào đúng giỏ nhé."; thẻ sai không vào giỏ, xếp hết thẻ là xong; không món bẫy (Duy chốt 25/11). Ảnh giỏ khác loài với mọi thẻ và không giống thẻ nào.
+
+| Bài | Giỏ (ảnh giỏ) | Thẻ | `messages.start` |
 | --- | --- | --- | --- |
-| 1 | "Pick three pets" · "Chọn ba con thú cưng" | Biết đi (chó, mèo); Biết bay (vẹt); Biết bơi (cá vàng) | Không phải thú cưng: voọc (giống nhóm đi), cò (giống nhóm bay), cá sấu (giống nhóm bơi) |
-| 2 | "Pick three mammals" · "Chọn ba con vật có vú" | Trên cạn (trâu, mèo); Trên trời (dơi); Dưới nước (cá heo) | Không phải động vật có vú: thằn lằn, chim sẻ, cá vàng |
-| 3 | "Pick birds and reptiles" · "Chọn chim và bò sát" (SK-072; cũ "Pick two birds and a reptile") | Chim biết bay (chim sẻ, cò); Chim biết bơi (chim cánh cụt; vịt đã bỏ, rà chữ tester 12/11 N6); Bò sát (thạch sùng, rùa) | Không phải chim hay bò sát: dơi, ếch |
-| 4 | "Pick fish or amphibians" · "Chọn cá hoặc lưỡng cư" (SK-072; cũ "Pick a fish and an amphibian") | Cá (cá chép, cá rô đồng); Lưỡng cư (ếch, cóc) | Không phải cá hay lưỡng cư: cá heo, thằn lằn, vịt |
-| 5 | "Pick three animals" · "Chọn ba con vật" (SK-072; cũ "Pick three animals with different legs") | Không có chân (rắn, cá chép); Hai chân (gà mái, cò); Bốn chân (mèo, ếch) | Không phải con vật: ghế đẩu, vịt cao su |
-| 6 | "Pick three real animals" · "Chọn ba con vật thật" (SK-072; cũ "Pick three animals that eat differently") | Ăn thực vật (trâu, thỏ); Ăn thịt (cá sấu, cò); Ăn tạp (gà mái, vịt) | Không phải vật sống: tượng sư tử đá, cánh diều |
-| 7 | "Pick three animals with no backbone" · "Chọn ba con vật không có xương sống" | Sáu chân (kiến, bướm); Tám chân (nhện); Nhiều hơn tám chân (cua, tôm, cuốn chiếu; đổi tên theo rà chữ tester 13/11 N3) | Có xương sống: chim sẻ, thằn lằn |
-| 8 | "Pick three animals with no backbone" · "Chọn ba con vật không có xương sống" | Thân mềm (bạch tuộc, ốc sên); Da có gai (sao biển, nhím biển); Thân đầy lỗ (bọt biển) | Có xương sống: cá ngựa, cá heo |
+| 1 | Biết đi (trâu gặm cỏ); Biết bay (cò bay); Biết bơi (cá heo) | chó, mèo; vẹt yến phụng; cá vàng | "How does each pet move?" |
+| 2 | Trên cạn (góc vườn); Trên trời (trời chiều); Dưới nước (ao làng) | trâu, mèo; dơi; cá heo | "Where does each mammal live?" |
+| 3 | Chim (vịt); Bò sát (cá sấu) | chim sẻ, cò, chim cánh cụt; thạch sùng, rùa | "Is it a bird or a reptile?" |
+| 4 | Cá (cá chép); Lưỡng cư (đàn nòng nọc) | cá rô đồng, cá vàng; ếch, cóc | "Is it a fish or an amphibian?" |
+| 5 | Không có chân (cá heo); Hai chân (vẹt yến phụng); Bốn chân (voi) | rắn, cá chép; gà mái, cò; mèo, ếch | "Count the legs on each animal." |
+| 6 | Ăn thực vật (trâu gặm cỏ); Ăn thịt (cò ngậm cá); Ăn tạp (đĩa cơm) | thỏ, voi; cá sấu; vịt | "What does each animal eat?" |
+| 7 | Sáu chân (châu chấu); Nhiều hơn sáu chân (cuốn chiếu) | kiến, bướm; nhện, tôm | "Count the legs on each one." |
+| 8 | Thân mềm (bạch tuộc); Da có gai (sao biển) | ốc sên, con mực; nhím biển, hải sâm | "Is its body soft or spiny?" |
 
-- Bài 7, 8: nhãn `limit` là "Has a backbone" · "Có xương sống", không theo dạng "Not …" (dạng đó thành phủ định hai lần: "Not without a backbone"); tester 13/11 đồng ý giữ. Màu nhóm `limit` của cả tám bài là `do_son` (rà chữ tester 13/11 N1).
+- Lý do từng bài (bỏ bẫy, ảnh giỏ, ba bài chỉ hai giỏ) ở dòng `>` mục Chơi của bài và ở SK-071 mục "Content-editor bước 1 (đợt 4)".
+- Ba bài hai giỏ thay ba nhóm `required` cũ: bài 3 (gộp hai nhóm chim, để chim cánh cụt phải vào giỏ "Chim"), bài 7 (gộp "tám chân" với "nhiều hơn tám chân": không có ảnh giỏ tám chân khác nhện), bài 8 (bỏ nhóm "thân đầy lỗ": bọt biển là con duy nhất, không có ảnh giỏ khác bọt biển).
+- Ý phân biệt của món bẫy cũ: bài 1, 2, 3, 4, 7, 8 đã có câu Quiz hỏi; bài 5 ("đồ vật không phải con vật") và bài 6 ("vật không sống thì không ăn") chưa có, đề xuất ở SK-071.
 
-- Mỗi món bẫy giống một nhóm bắt buộc (cùng chỗ sống, cùng dáng), để bé phải nghĩ theo ý của bài, không chọn theo chỗ ở.
-- Nhãn `limit` dạng "Not …" · "Không …", gọi tên loại. Nhãn nhóm không có dấu phẩy.
-- **SK-072 (25/11):** cả tám khay `success_when: fill_no_limit`: đạt khi khay có đủ món đúng (bài 4 hai món, các bài khác ba món), không cần mỗi nhóm một món; món bẫy bị từ chối, không lên khay; bỏ `messages.full` chung (trước là "No more room! Tap one to take it off." · "Hết chỗ rồi! Em chạm vào để bỏ ra nhé.") và mọi `messages.missing.*`; `has_limited` không mời bỏ ra. Cả tám `messages.start` đổi thành lời mời chọn đủ món, không nêu nhóm con. Bảng trên vẫn ghi nhóm để hoạ sĩ, dev biết món nào đúng. Bỏ đủ nhóm làm Chơi mất ý chính ở bài 3 (chim cánh cụt không còn bắt buộc, `all_birds_fly`) và bài 6 (ba kiểu ăn); mất một phần ở bài 1, 2, 4, 5, 7, 8. Chờ SK-071 (bước 1 thay khay bài 1).
+Lịch sử khay `build_tray` (trước 27/11):
+- **SK-072 (25/11):** cả tám khay `success_when: fill_no_limit`: đạt khi khay có đủ món đúng (bài 4 hai món, các bài khác ba món), không cần mỗi nhóm một món; món bẫy bị từ chối, không lên khay; bỏ `messages.full` chung (trước là "No more room! Tap one to take it off." · "Hết chỗ rồi! Em chạm vào để bỏ ra nhé.") và mọi `messages.missing.*`; `has_limited` không mời bỏ ra. Cả tám `messages.start` đổi thành lời mời chọn đủ món, không nêu nhóm con. Bảng trên vẫn ghi nhóm để hoạ sĩ, dev biết món nào đúng. Bỏ đủ nhóm làm Chơi mất ý chính ở bài 3 (chim cánh cụt không còn bắt buộc, `all_birds_fly`) và bài 6 (ba kiểu ăn); mất một phần ở bài 1, 2, 4, 5, 7, 8. SK-071 đợt 4 thay cả tám khay bằng giỏ và lấy lại các ý này.
 - Lệnh và lời nhắn đều ngắn, vì app tự đọc cho bé (Ghi chú cho dev từng bài; câu hỏi cho ios-dev ở ticket).
 
 ### Thẻ thưởng (bộ mới `set: animals`)
@@ -398,7 +410,7 @@ Cần ios-dev thêm khoá `collectible.set.animals` (đề xuất "Animal cards"
 - **Bài 4:** nòng nọc không xếp như một loài lưỡng cư riêng; nói "A tadpole is a baby frog." (ô Học "Baby frogs", q3, q4). Theo `[CẦN KIỂM]` của sườn.
 - **Bài 5:** không làm câu "con nào bị xếp sai nhóm lông vũ" (sườn có `[CẦN KIỂM]` về chim cánh cụt). Bộ phận cơ thể dạy qua việc nó giúp con vật làm (bay, bơi, nhảy, ăn), không dùng chữ "structure".
 - **Bài 6:** tên nhóm VI "ăn thực vật", không "ăn cỏ".
-- **Hoạt động Oak** (xếp hình vào vòng, đi sở thú, quan sát chim ngoài trời, cắt dán) thành phần Chơi `build_tray`. Oak dùng phân nhóm kéo thả; app Explorer chưa có `sort_into_groups` (GĐ 2), nên phần Chơi là "chọn đủ nhóm, tránh món bẫy". Từ SK-072 (25/11) Explorer chỉ cần chọn đủ món đúng, không cần đủ nhóm; món bẫy bị từ chối.
+- **Hoạt động Oak** (xếp hình vào vòng, đi sở thú, quan sát chim ngoài trời, cắt dán) thành phần Chơi. Từ SK-071 đợt 4 (27/11) phần Chơi là xếp hình vào giỏ (`sort_into_groups`), không có món bẫy. Trước đó là khay `build_tray` ("chọn đủ nhóm, tránh món bẫy"; SK-072 25/11 nới thành "chọn đủ món đúng").
 
 ### Đề xuất cho người khác (biên tập không sửa vùng này)
 
@@ -411,4 +423,4 @@ Cần ios-dev thêm khoá `collectible.set.animals` (đề xuất "Animal cards"
 1. **Explorer có câu lời Na không?** Chủ đề này không dùng. Lý do: câu Na ở Discoverer là DOK 3, Explorer không có DOK 3; bé 5 đến 7 tuổi phải nghe hai giọng (Na và linh vật) rồi chạm biểu tượng gật hay lắc đầu cho "Na đúng / Na chưa đúng", dễ lẫn với "câu này đúng / sai". Nếu PM muốn giữ lời Na cho đồng bộ ba nhóm tuổi, bài 2 q6 và bài 4 q6 đổi sang lời Na được mà không đổi ý.
 2. **`labels` của `true_false` Explorer để trống** theo luật Explorer số 5 (đề xuất, chờ PM chốt).
 3. **`is_free: true`** (mục Frontmatter).
-4. **Phần Chơi Explorer dùng `build_tray`** vì schema v1 chỉ có block này; canvas `Explorer-Play` vẽ kiểu phân nhóm. Xem ticket SK-041 mục "content-editor 12/11".
+4. ~~**Phần Chơi Explorer dùng `build_tray`** vì schema v1 chỉ có block này.~~ Đã đóng: SK-071 thêm `sort_into_groups`; chủ đề này là mẫu bước 1 (đợt 4, 27/11). Chờ Duy thử mẫu.

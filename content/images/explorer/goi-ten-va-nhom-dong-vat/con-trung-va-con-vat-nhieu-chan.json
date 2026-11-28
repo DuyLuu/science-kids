@@ -73,22 +73,6 @@
       "same_as": "w1",
       "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha"
     },
-    "q1.q1_spider": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Red_orb_weaver_-_late_summer_in_Georgia.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Red_orb_weaver_-_late_summer_in_Georgia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Red orb weaver - late summer in Georgia",
-      "author": "Mayaluk",
-      "license": "CC BY 4.0",
-      "license_url": "https://creativecommons.org/licenses/by/4.0",
-      "crop": {
-        "left": 0.1819,
-        "top": 0.395,
-        "width": 0.6562,
-        "height": 0.35
-      },
-      "note": "SK-043 (designer 13/11): crop cho khung thẻ 3 lựa chọn 5:2, con vật nằm trọn trong khung."
-    },
     "q1.q1_ant": {
       "source": "Wikimedia Commons",
       "source_url": "https://commons.wikimedia.org/wiki/File:Weaver_ant_(Oecophylla_smaragdina)%E0%B4%AA%E0%B5%81%E0%B4%B3%E0%B4%BF%E0%B4%AF%E0%B5%81%E0%B4%B1%E0%B5%81%E0%B4%AE%E0%B5%8D%E0%B4%AA%E0%B5%8D_(15280824806).jpg",
@@ -191,19 +175,19 @@
     },
     "q4.q4_spider": {
       "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Red_orb_weaver_-_late_summer_in_Georgia.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Red_orb_weaver_-_late_summer_in_Georgia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Red orb weaver - late summer in Georgia",
-      "author": "Mayaluk",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Oxyopes_shweta_08065.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Oxyopes_shweta_08065.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Oxyopes shweta 08065",
+      "author": "Vengolis",
       "license": "CC BY 4.0",
       "license_url": "https://creativecommons.org/licenses/by/4.0",
       "crop": {
-        "left": 0.3788,
-        "top": 0.3951,
-        "width": 0.2623,
-        "height": 0.3498
+        "left": 0.14,
+        "top": 0.06,
+        "width": 0.567,
+        "height": 0.85
       },
-      "note": "SK-043 (designer 13/11): crop cho khung thẻ thứ tự 1:1, con vật nằm trọn trong khung."
+      "note": "SK-071 đợt 4 (designer 27/11): nhện linh miêu nhỏ đứng trên lá xanh, nhìn từ trên xuống, thấy rõ tám chân, không thấy nanh (khác loài, khác nền với nhện vườn giữa mạng tơ của ô Học). Crop 1:1 cho thẻ thứ tự."
     },
     "q5": {
       "same_as": "q5",
@@ -343,40 +327,21 @@
     "tray.tray_ant": {
       "same_as": "q4.q4_ant"
     },
-    "tray.tray_sparrow": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Sparrow_(136201105).jpeg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Sparrow_%28136201105%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Sparrow",
-      "author": "Vitalii Shmorgun",
-      "license": "CC BY 3.0",
-      "license_url": "https://creativecommons.org/licenses/by/3.0",
-      "crop": {
-        "left": 0.2327,
-        "top": 0.0,
-        "width": 0.6646,
-        "height": 0.9973
-      },
-      "note": "SK-043 (designer 13/11): crop cho khung ô kệ Chơi 1:1, con vật nằm trọn trong khung."
-    },
     "tray.tray_spider": {
-      "same_as": "q4.q4_spider"
-    },
-    "tray.tray_crab": {
       "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Freshwater_crab_-_Potamonautidae.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Freshwater_crab_-_Potamonautidae.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Freshwater crab - Potamonautidae",
-      "author": "Brian Gratwicke",
-      "license": "CC BY 2.0",
-      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Red_orb_weaver_-_late_summer_in_Georgia.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Red_orb_weaver_-_late_summer_in_Georgia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Red orb weaver - late summer in Georgia",
+      "author": "Mayaluk",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
       "crop": {
-        "left": 0.1668,
-        "top": 0.0,
-        "width": 0.6664,
-        "height": 1.0
+        "left": 0.3788,
+        "top": 0.3951,
+        "width": 0.2623,
+        "height": 0.3498
       },
-      "note": "SK-043 (designer 13/11): crop cho khung ô kệ Chơi 1:1, con vật nằm trọn trong khung."
+      "note": "SK-071 đợt 4 (designer 27/11): chuyển từ khoá q4.q4_spider (nay là ảnh nhện thứ hai). SK-043 (designer 13/11): crop cho khung thẻ thứ tự 1:1, con vật nằm trọn trong khung."
     },
     "tray.tray_butterfly": {
       "source": "Wikimedia Commons",
@@ -393,25 +358,6 @@
         "height": 0.8389
       },
       "note": "SK-043 (designer 13/11): crop cho khung ô kệ Chơi 1:1, con vật nằm trọn trong khung."
-    },
-    "tray.tray_lizard": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Eutropis_multifasciata_at_Zhigao_Canal_Walking_Trail,_Taichung_2022-05-31.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Eutropis_multifasciata_at_Zhigao_Canal_Walking_Trail%2C_Taichung_2022-05-31.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Eutropis multifasciata at Zhigao Canal Walking Trail, Taichung 2022-05-31",
-      "author": "LiCheng Shih",
-      "license": "CC BY 2.0",
-      "license_url": "https://creativecommons.org/licenses/by/2.0",
-      "crop": {
-        "left": 0.4843,
-        "top": 0.1338,
-        "width": 0.5014,
-        "height": 0.7524
-      },
-      "note": "SK-043 (designer 13/11): crop cho khung ô kệ Chơi 1:1, con vật nằm trọn trong khung."
-    },
-    "tray.tray_millipede": {
-      "same_as": "q4.q4_millipede"
     },
     "tray.tray_shrimp": {
       "source": "Wikimedia Commons",
@@ -463,19 +409,19 @@
     },
     "vocab.spider": {
       "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Red_orb_weaver_-_late_summer_in_Georgia.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Red_orb_weaver_-_late_summer_in_Georgia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Red orb weaver - late summer in Georgia",
-      "author": "Mayaluk",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Oxyopes_shweta_08065.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Oxyopes_shweta_08065.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Oxyopes shweta 08065",
+      "author": "Vengolis",
       "license": "CC BY 4.0",
       "license_url": "https://creativecommons.org/licenses/by/4.0",
       "crop": {
-        "left": 0.2476,
-        "top": 0.3951,
-        "width": 0.5247,
-        "height": 0.3498
+        "left": 0.0,
+        "top": 0.11,
+        "width": 1.0,
+        "height": 0.75
       },
-      "note": "SK-043 (designer 13/11): crop cho khung thẻ Từ mới 2:1, con vật nằm trọn trong khung."
+      "note": "SK-071 đợt 4 (designer 27/11): cùng ảnh q4_spider, crop 2:1 cho thẻ Từ mới."
     },
     "vocab.crab": {
       "source": "Wikimedia Commons",
@@ -494,7 +440,7 @@
       "note": "SK-043 (designer 13/11): crop cho khung thẻ Từ mới 2:1, con vật nằm trọn trong khung."
     },
     "vocab.arthropod": {
-      "same_as": "vocab.insect"
+      "same_as": "q1.q1_shrimp"
     },
     "reward.weaver_ant_card": {
       "source": "Wikimedia Commons",
@@ -511,6 +457,31 @@
         "height": 1.0
       },
       "note": "SK-043 (designer 13/11): crop cho khung sticker Thưởng 1:1, con vật nằm trọn trong khung."
+    },
+    "tray.tray_six": {
+      "same_as": "learn.explore.explore_insects"
+    },
+    "tray.tray_more": {
+      "same_as": "learn.explore.explore_millipedes"
+    },
+    "q1.q1_shrimp": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Macrobrachium_Lanchesteri_(19306434602).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/17/Macrobrachium_Lanchesteri_%2819306434602%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Macrobrachium Lanchesteri (19306434602)",
+      "author": "Weimar Meneses",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.0,
+        "top": 0.12,
+        "width": 1.0,
+        "height": 0.6
+      },
+      "note": "SK-071 đợt 4 (designer 27/11): cùng ảnh tray_shrimp, crop 5:2 cho thẻ 3 lựa chọn."
+    },
+    "q4.q4_butterfly": {
+      "same_as": "tray.tray_butterfly"
     }
   }
 }

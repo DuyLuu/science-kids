@@ -19,7 +19,7 @@ vi: Cá và lưỡng cư
 en: I can name fish and amphibians.
 vi: Em gọi tên được các loài cá và lưỡng cư.
 > Trạng thái: **nháp do AI soạn (content-editor), chưa duyệt.** Ticket SK-041, ngày 12/11/2026. Mọi dòng `id:` để trống; chạy `ids` sau bài một, hai, ba.
-> Sửa `water_animals_are_fish` ở phần Chơi (cá heo là món bẫy) và câu q6 (gắn key). Ý "cá không thở được dưới nước" của sườn sửa ở ý chính hai và ô Học "Gills".
+> Sửa `water_animals_are_fish` ở câu q6 (gắn key). Trước SK-071 đợt 4 còn ở phần Chơi (cá heo là món bẫy); giỏ bỏ bẫy, xem mục Chơi. Ý "cá không thở được dưới nước" của sườn sửa ở ý chính hai và ô Học "Gills".
 
 ## Ý chính
 1.en: Fish live in water and have fins.
@@ -153,7 +153,7 @@ examples.3.vi: phần lớn cá có vảy
 examples.4.en: fins and a tail help them swim
 examples.4.vi: vây và đuôi giúp cá bơi
 > Ảnh cá chép mới, trong nước. Ảnh `q1_fish` của *Khủng long* (cá chép trên nền trắng) không dùng ở chủ đề này: lựa chọn của Explorer cần cùng kiểu nền thật (Quy ước hình mục hai).
-> Hình gốc, dùng lại ở món Chơi, từ `fish`, bài năm.
+> Hình gốc, dùng lại ở giỏ "Fish" (SK-071 đợt 4; trước là món Chơi cá chép), từ `fish`, bài năm, bài bảy.
 
 #### group explore_gills
 label.en: Gills
@@ -221,7 +221,7 @@ examples.3.vi: nòng nọc mọc chân
 examples.4.en: then they hop on land
 examples.4.vi: rồi nhảy lên bờ
 > [CẦN KIỂM] Nòng nọc sống hoàn toàn dưới nước, thở bằng mang; lớn lên mọc chân, mất đuôi, rồi lên cạn (sườn bài bốn). Bài không nói "nòng nọc thở bằng mang" để khỏi lẫn với ô "Gills" của cá.
-> Hình gốc, dùng lại ở câu q3, câu q4, từ `tadpole`.
+> Hình gốc, dùng lại ở câu q3 và giỏ "Amphibian" (SK-071 đợt 4). Thẻ q4 và từ `tadpole` dùng ảnh nòng nọc có chân (ảnh mới, đợt 4).
 
 ### new_words
 id: dedf9925-4c79-4202-b393-41ea28c0aae0
@@ -233,64 +233,38 @@ term_keys: fish, amphibian, gills
 
 ## Chơi
 
-> Bé chọn hai con cá hoặc lưỡng cư; kệ có cá (cá chép, cá rô đồng), lưỡng cư (ếch, cóc). Đạt khi khay có đủ hai con đúng, không cần mỗi nhóm một con (`fill_no_limit`, SK-072); con khác bị từ chối, không lên khay. Kệ chỉ hai chỗ: bài này có hai nhóm, không ghép thêm nhóm thứ ba cho đủ ba chỗ.
-> Dùng ngay ô "Fish" và ô "Amphibians". Món bẫy:
-> - cá heo bơi như cá, tên tiếng Việt có chữ "cá", nhưng là động vật có vú (`water_animals_are_fish`, bài hai);
-> - thằn lằn bốn chân, nhỏ, trông như ếch, nhưng là bò sát (bài ba);
-> - vịt bơi dưới ao như cá, nhưng là chim.
-> Kệ bảy món, toàn ảnh chụp.
+> Xếp vào giỏ (`sort_into_groups`, SK-071 bước 1, 27/11, nháp AI): bé xếp bốn con vào hai giỏ: cá (cá rô đồng, cá vàng), lưỡng cư (ếch, cóc). Thẻ sai không vào giỏ; xếp hết bốn thẻ là xong.
+> Dùng ngay ô "Fish", "Amphibians" và "Baby frogs": giỏ "Fish" có ảnh cá chép của ô "Fish", giỏ "Amphibian" có ảnh nòng nọc của ô "Baby frogs". Bé đặt con ếch, con cóc vào giỏ nòng nọc: ếch con lớn lên thành ếch, cùng nhóm lưỡng cư. Giỏ lấy lại ý "hai nhóm của bài" mà SK-072 làm mất (khay đạt với hai con cá).
+> **Bỏ ba món bẫy** (cá heo, thằn lằn, vịt; nhóm "Not a fish or amphibian"), theo Duy chốt 25/11. Ý của bẫy cũ đã có ở Quiz: cá heo không phải cá (câu q6, `water_animals_are_fish`), thằn lằn không phải lưỡng cư (câu q5), vịt không phải cá (câu q1). Không cần đề xuất câu mới.
+> Ảnh giỏ lấy từ ô Học, khác loài với mọi thẻ. Thẻ cá chép cũ bỏ, thay bằng cá vàng, vì ảnh cá chép là ảnh giỏ. Ảnh ô "Amphibians" là con ếch, trùng thẻ ếch; ảnh ô "Gills" cũng là cá chép. Nòng nọc trông không giống ếch hay cóc trưởng thành. Cá vàng (đuôi xoè, màu cam) trông khác cá chép.
 
 ### tray
 id: 190f454f-3215-4269-b70f-7f99748a5ff8
-type: build_tray
+type: sort_into_groups
 version: 1
-prompt.en: Pick fish or amphibians
-prompt.vi: Chọn cá hoặc lưỡng cư
-capacity: 2
-success_when: fill_no_limit
-messages.start.en: Pick two fish or amphibians.
-messages.start.vi: Em chọn hai con cá hoặc lưỡng cư nhé.
-messages.balanced.en: Great! Both can live in water.
-messages.balanced.vi: Tuyệt! Cả hai con đều sống được dưới nước.
-messages.has_limited.en: That one is not a fish or amphibian.
-messages.has_limited.vi: Con này không phải cá, cũng không phải lưỡng cư.
-> Lời nhắn `has_limited` gọi lại tên hai nhóm của bài, đúng cho cả ba món bẫy (cá heo, thằn lằn, vịt). Câu EN bảy từ.
-> SK-072: bỏ `messages.full`, `messages.missing.*`. `prompt` cũ "Pick a fish and an amphibian" · "Chọn một con cá và một con lưỡng cư" và `start` cũ "Pick one fish and one amphibian." đòi mỗi nhóm một con, sai khi bé chọn hai con cá; đã đổi. `balanced` đúng cả khi khay có hai con cá hay hai con lưỡng cư nên giữ.
-> **SK-072, Chơi mất một phần ý chính:** khay không còn đòi một con cá và một con lưỡng cư (hai nhóm của bài); bé chọn cá chép, cá rô đồng vẫn đạt. Bẫy cá heo (`water_animals_are_fish`) còn nguyên. Chờ SK-071 (xếp vào giỏ).
+prompt.en: Put each animal in its basket.
+prompt.vi: Em xếp mỗi con vật vào đúng giỏ nhé.
+messages.start.en: Is it a fish or an amphibian?
+messages.start.vi: Con này là cá hay lưỡng cư nhỉ?
+messages.done.en: Great! You sorted fish and amphibians.
+messages.done.vi: Tuyệt! Em đã xếp xong cá và lưỡng cư.
+> `prompt` sáu từ, `start` bảy từ, `done` sáu từ.
 
 #### group tray_fish
 label.en: Fish
 label.vi: Cá
 color: cham
-role: required
+image.brief: Dùng lại hình `explore_fish`. Từ khoá tìm ảnh (EN): common carp swimming underwater side view
+image.alt.en: A carp swimming
+image.alt.vi: Con cá chép đang bơi
 
 #### group tray_amph
 label.en: Amphibian
 label.vi: Lưỡng cư
 color: vang_hoe
-role: required
-
-#### group tray_not
-label.en: Not a fish or amphibian
-label.vi: Không phải cá hay lưỡng cư
-color: do_son
-role: limit
-
-#### item tray_carp
-label.en: Carp
-label.vi: Cá chép
-group: tray_fish
-image.brief: Dùng lại hình `explore_fish`. Từ khoá tìm ảnh (EN): common carp swimming underwater side view
-image.alt.en: A carp swimming
-image.alt.vi: Con cá chép đang bơi
-
-#### item tray_dolphin
-label.en: Dolphin
-label.vi: Cá heo
-group: tray_not
-image.brief: Dùng lại hình `tray_dolphin` ở bài `goi-ten-va-nhom-dong-vat/dong-vat-co-vu`. Từ khoá tìm ảnh (EN): dolphin jumping out of sea NOAA
-image.alt.en: A dolphin jumping out of the sea
-image.alt.vi: Cá heo nhảy lên khỏi mặt biển
+image.brief: Dùng lại hình `explore_tadpoles`. Từ khoá tìm ảnh (EN): tadpoles swimming shallow water
+image.alt.en: Tadpoles in water
+image.alt.vi: Nòng nọc dưới nước
 
 #### item tray_frog
 label.en: Frog
@@ -299,6 +273,18 @@ group: tray_amph
 image.brief: Dùng lại hình `q4_frog` ở bài `khung-long/khung-long-la-gi`. Từ khoá tìm ảnh (EN): rice field frog Hoplobatrachus front view
 image.alt.en: A frog seen from the front
 image.alt.vi: Con ếch nhìn từ phía trước
+feedback.en: Look at its legs. Any fins?
+feedback.vi: Em nhìn chân của nó. Có vây không?
+
+#### item tray_goldfish
+label.en: Goldfish
+label.vi: Cá vàng
+group: tray_fish
+image.brief: Dùng lại hình `tray_goldfish` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): goldfish aquarium plants side view
+image.alt.en: A goldfish in a tank
+image.alt.vi: Cá vàng trong bể
+feedback.en: Look at its fins and scales.
+feedback.vi: Em nhìn vây và vảy của nó nhé.
 
 #### item tray_perch
 label.en: Climbing perch
@@ -307,15 +293,9 @@ group: tray_fish
 image.brief: [ảnh] Một con cá rô đồng còn sống bơi trong nước hoặc trong chậu nước trong, nhìn ngang, thấy cả con, rõ vây lưng gai và vảy; không phải cá đã chết, không nằm trên thớt; không có người, không có chữ. Từ khoá tìm ảnh (EN): climbing perch Anabas testudineus live
 image.alt.en: A climbing perch in water
 image.alt.vi: Cá rô đồng dưới nước
-> Hình gốc, dùng lại ở câu q1. Ảnh khó: ảnh cá rô đồng trên Commons phần lớn là cá đã bắt lên, nằm trên mẹt. Không có ảnh cá sống hợp lệ thì đổi sang cá rô phi còn sống trong nước, nhãn "Tilapia" · "Cá rô phi" (biên tập sửa chữ theo).
-
-#### item tray_lizard
-label.en: Lizard
-label.vi: Thằn lằn
-group: tray_not
-image.brief: Dùng lại hình `w3_lizard` ở bài `khung-long/khung-long-la-gi`. Từ khoá tìm ảnh (EN): common sun skink Eutropis multifasciata on rock
-image.alt.en: A lizard on a rock
-image.alt.vi: Con thằn lằn trên hòn đá
+feedback.en: Look for fins and a tail.
+feedback.vi: Em tìm vây và đuôi của nó nhé.
+> Hình gốc, dùng lại ở câu q1 và các chủ đề khác. Ảnh khó: ảnh cá rô đồng trên Commons phần lớn là cá đã bắt lên, nằm trên mẹt. Không có ảnh cá sống hợp lệ thì đổi sang cá rô phi còn sống trong nước, nhãn "Tilapia" · "Cá rô phi" (biên tập sửa chữ theo).
 
 #### item tray_toad
 label.en: Toad
@@ -324,15 +304,10 @@ group: tray_amph
 image.brief: [ảnh] Một con cóc nhà da sần màu nâu ngồi trên nền đất ẩm, nhìn ngang, thấy cả con; không có tay người, không có chữ. Từ khoá tìm ảnh (EN): Asian common toad Duttaphrynus melanostictus ground
 image.alt.en: A toad on the ground
 image.alt.vi: Con cóc trên mặt đất
+feedback.en: Look at its bumpy skin and legs.
+feedback.vi: Em nhìn lớp da sần và đôi chân của nó nhé.
 > Hình gốc, dùng lại ở câu q5.
-
-#### item tray_duck
-label.en: Duck
-label.vi: Con vịt
-group: tray_not
-image.brief: Dùng lại hình `w1_duck` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): duck standing pond bank
-image.alt.en: A duck standing on the grass
-image.alt.vi: Con vịt đứng trên bãi cỏ
+> `feedback` bốn thẻ năm đến bảy từ EN, chỉ chỗ cần nhìn (vây, vảy, chân, da), không gọi tên giỏ.
 
 ## Quiz
 
@@ -363,7 +338,8 @@ label.en: climbing perch
 label.vi: cá rô đồng
 image.brief: Dùng lại hình `tray_perch`. Từ khoá tìm ảnh (EN): climbing perch Anabas testudineus live
 image.alt.en: A climbing perch in water
-image.alt.vi: Cá rô đồng dưới nước
+image.alt.vi: Con rô đồng dưới nước
+> SK-054 (đợt 4): `alt.vi` cũ "Cá rô đồng dưới nước" có chữ "cá" của câu hỏi ("Con nào là cá?"), chỉ lựa chọn này có. Bỏ chữ "cá", gọi "con rô đồng" như cách nói quen. `alt.en` không vướng, giữ.
 
 #### option q1_duck
 correct: false
@@ -475,9 +451,11 @@ explanation_wrong.vi: Thứ tự là trứng ếch, nòng nọc, con ếch.
 #### item q4_frog
 label.en: frog
 label.vi: con ếch
-image.brief: Dùng lại hình `q4_frog` ở bài `khung-long/khung-long-la-gi`. Từ khoá tìm ảnh (EN): rice field frog Hoplobatrachus front view
-image.alt.en: A frog seen from the front
-image.alt.vi: Con ếch nhìn từ phía trước
+image.brief: [ảnh] Một con ếch trưởng thành đang kêu, phồng túi kêu dưới cằm, ngồi ở mép nước ao hay ruộng, nhìn ngang, thấy cả con và bốn chân; khác ảnh ếch nhìn thẳng của ô "Amphibians" (khác góc, khác nền, nên khác loài thì tốt); không có tay người, không có chữ. Không có ảnh ếch đang kêu hợp lệ thì lấy một con ếch ngồi trên lá sen hay bờ ao, nhìn ngang. Thẻ dọc khoảng 0,72:1 ở câu này. Từ khoá tìm ảnh (EN): frog calling vocal sac pond edge
+image.alt.en: A frog calling on dry leaves
+image.alt.vi: Con ếch kêu trên lá khô
+> Sau tester đợt 4 SK-071 (28/11, luật 12): ảnh designer chọn là ếch cây vàng phồng túi kêu, ngồi trên lá khô, nền tối, không thấy nước. `alt` cũ "A frog calling by the water" · "Con ếch kêu bên mép nước" tả sai ảnh; `alt` mới tả ảnh thật, sửa cả ba chỗ dùng ảnh này (câu này, từ `amphibian`, thẻ thưởng). `alt` không có chữ nào của thứ tự đáp án (trứng, nòng nọc). Brief ở trên ("mép nước ao hay ruộng") giữ làm lịch sử lượt tìm ảnh; ảnh đã chọn, không tìm lại.
+> SK-077 phần C (đợt 4): ảnh mới, brief mới cho designer. Ảnh ếch nhìn thẳng (`q4_frog` của *Khủng long*) dùng sáu chỗ trong bài (ô Học, thẻ Chơi, q1_frog, câu này, từ `amphibian`, thẻ thưởng) và vừa là lựa chọn câu q1 vừa là thẻ câu này (`option_and_card`). Ảnh mới dùng ở câu này, từ `amphibian`, thẻ thưởng. Ảnh ếch đang kêu hợp thẻ thưởng ("Frogs call loudly after the rain"). Designer chọn ảnh khác brief thì ghi câu tả ảnh thật (luật 12) để biên tập sửa `alt`.
 
 #### item q4_eggs
 label.en: frog eggs
@@ -490,10 +468,10 @@ image.alt.vi: Trứng ếch dưới nước
 #### item q4_tadpole
 label.en: tadpole
 label.vi: nòng nọc
-image.brief: Dùng lại hình `explore_tadpoles`. Từ khoá tìm ảnh (EN): tadpoles swimming shallow water
-image.alt.en: Tadpoles in water
-image.alt.vi: Nòng nọc dưới nước
-> Designer cắt cận một hai con nòng nọc (ghi `crop`), thấy rõ đầu tròn và đuôi, để khác hẳn thẻ trứng ếch.
+image.brief: [ảnh] Cận cảnh một con nòng nọc đã mọc hai chân sau, đuôi còn dài, bơi trong nước trong, nhìn ngang hoặc từ trên xuống, thấy rõ đầu tròn, hai chân sau và đuôi; khác ảnh đàn nòng nọc của ô "Baby frogs"; không có tay người, không có chữ. Thẻ dọc khoảng 0,72:1 ở câu này. Từ khoá tìm ảnh (EN): tadpole with hind legs underwater
+image.alt.en: A tadpole with two back legs
+image.alt.vi: Nòng nọc đã mọc hai chân sau
+> SK-077 phần C (đợt 4): ảnh mới, brief mới cho designer. Ảnh đàn nòng nọc của ô "Baby frogs" dùng bốn chỗ (ô Học, q3_tadpole, câu này, từ `tadpole`) và vừa là lựa chọn câu q3 vừa là thẻ câu này (`option_and_card`); từ đợt 4 ảnh đó còn là ảnh giỏ "Amphibian". Ảnh mới dùng ở câu này và từ `tadpole`. Nòng nọc có chân là bước giữa trứng và ếch, nên thẻ khác hẳn thẻ trứng ếch (rà chữ tester 12/11 n6) và khớp `fact` ô "Baby frogs" ("Tadpoles grow legs, then lose their tails").
 
 ### q5
 id: 0b73d990-95f8-4cc1-be48-b983512275bc
@@ -562,7 +540,7 @@ explanation_wrong.vi: Câu này sai. Cá heo là động vật có vú.
 feedback_true.en: A dolphin breathes air and drinks milk.
 feedback_true.vi: Cá heo thở bằng không khí và bú sữa mẹ.
 > Câu misconception (`water_animals_are_fish`), bằng hình: cá heo sống dưới biển, có vây, tên tiếng Việt có chữ "cá". Bé còn nghĩ "sống dưới nước là cá" sẽ chạm gật đầu.
-> DOK 2: áp đặc điểm của nhóm (bài hai) vào một con vật trông giống cá. Bé đã đặt cá heo vào nhóm "Dưới nước" ở phần Chơi bài hai và gặp nó là món bẫy ở phần Chơi bài này. Câu w3 vừa nhắc "con non bú sữa".
+> DOK 2: áp đặc điểm của nhóm (bài hai) vào một con vật trông giống cá. Bé đã đặt cá heo vào giỏ "Dưới nước" ở phần Chơi bài hai (từ SK-071 đợt 4, Chơi bài này không còn món bẫy cá heo). Câu w3 vừa nhắc "con non bú sữa".
 > Đáp án Sai: giải thích khi đúng không mở đầu bằng "Yes!".
 
 ## Từ vựng
@@ -585,9 +563,11 @@ term.en: amphibian
 term.vi: lưỡng cư
 example.en: A frog is an amphibian.
 example.vi: Con ếch là lưỡng cư.
-image.brief: Dùng lại hình `q4_frog` ở bài `khung-long/khung-long-la-gi`. Từ khoá tìm ảnh (EN): rice field frog Hoplobatrachus front view
-image.alt.en: A frog seen from the front
-image.alt.vi: Con ếch nhìn từ phía trước
+image.brief: Dùng lại hình `q4_frog`. Từ khoá tìm ảnh (EN): frog calling vocal sac pond edge
+image.alt.en: A frog calling on dry leaves
+image.alt.vi: Con ếch kêu trên lá khô
+> 28/11: `alt` sửa theo ảnh thật (ếch trên lá khô, không thấy nước), cùng chữ với thẻ q4_frog.
+> SK-077 phần C (đợt 4): dùng ảnh ếch mới của thẻ q4 (ảnh ếch nhìn thẳng đã dùng quá ba chỗ).
 
 ### gills
 id: 94422e99-dd4b-44d9-8764-3ebcc611180a
@@ -607,9 +587,10 @@ term.en: tadpole
 term.vi: nòng nọc
 example.en: A tadpole grows into a frog.
 example.vi: Nòng nọc lớn lên thành ếch.
-image.brief: Dùng lại hình `explore_tadpoles`. Từ khoá tìm ảnh (EN): tadpoles swimming shallow water
-image.alt.en: Tadpoles in water
-image.alt.vi: Nòng nọc dưới nước
+image.brief: Dùng lại hình `q4_tadpole`. Từ khoá tìm ảnh (EN): tadpole with hind legs underwater
+image.alt.en: A tadpole with two back legs
+image.alt.vi: Nòng nọc đã mọc hai chân sau
+> SK-077 phần C (đợt 4): dùng ảnh nòng nọc có chân của thẻ q4; câu ví dụ "lớn lên thành ếch" khớp ảnh hơn.
 
 > Rà chữ tester 12/11 (n7): bỏ từ `fins` (`extra`, id `d4bb8a48-8fba-425a-86a9-b5fa542bcbef`). Bé Explorer nghe, không đọc, nên thẻ "fins · vây" ở đây và thẻ "fin · vây" (`core`) ở bài năm nghe y hệt. Bài còn bốn từ (đúng luật bốn đến tám).
 
@@ -625,10 +606,12 @@ tag.en: Sings after rain
 tag.vi: Kêu sau mưa
 fact.en: Frogs call loudly after the rain.
 fact.vi: Sau những cơn mưa, ếch đồng kêu ồm ộp rất to.
-image.brief: Dùng lại hình `q4_frog` ở bài `khung-long/khung-long-la-gi`. Từ khoá tìm ảnh (EN): rice field frog Hoplobatrachus front view
-image.alt.en: A frog seen from the front
-image.alt.vi: Con ếch nhìn từ phía trước
-> [CẦN KIỂM] Ếch đực kêu để gọi bạn vào mùa mưa, nhất là sau những trận mưa (biên tập nhớ). Câu cho bé không nói lý do. Nếu tìm được ảnh ếch đồng phồng túi kêu (không có chữ, không có tay) thì dùng ảnh đó cho thẻ.
+image.brief: Dùng lại hình `q4_frog`. Từ khoá tìm ảnh (EN): frog calling vocal sac pond edge
+image.alt.en: A frog calling on dry leaves
+image.alt.vi: Con ếch kêu trên lá khô
+> 28/11: `alt` sửa theo ảnh thật (ếch trên lá khô, không thấy nước), cùng chữ với thẻ q4_frog.
+> [CẦN KIỂM] Ếch đực kêu để gọi bạn vào mùa mưa, nhất là sau những trận mưa (biên tập nhớ). Câu cho bé không nói lý do.
+> SK-077 phần C (đợt 4): thẻ dùng ảnh ếch mới của thẻ q4 (ếch đang kêu, đúng gợi ý cũ "ảnh ếch phồng túi kêu"). Ảnh ếch nhìn thẳng đã dùng quá ba chỗ.
 
 ## Ghi chú cho hoạ sĩ
 
@@ -641,16 +624,33 @@ image.alt.vi: Con ếch nhìn từ phía trước
 - **q3:** ba con non cùng cỡ trong khung; nòng nọc cắt cận.
 - **q4 (`order_sequence`):** trứng ếch, nòng nọc, con ếch cùng cỡ trong khung. Trứng ếch cắt cận thấy chấm đen trong hạt thạch; nòng nọc cắt cận thấy đầu tròn và đuôi, để hai thẻ không thành hai mảng đen giống nhau (rà chữ tester 12/11 n6).
 - **Hình câu w2:** đổi sang chim sẻ đậu (`tray_sparrow` của *Hô hấp*), không còn dùng cò đang bay (rà chữ tester 12/11 N5).
+- **Ảnh mới (đợt 4), hai ảnh:** ếch trưởng thành đang kêu (thẻ q4, từ `amphibian`, thẻ thưởng; brief ở thẻ `q4_frog`); nòng nọc đã mọc hai chân sau (thẻ q4, từ `tadpole`; brief ở thẻ `q4_tadpole`). Từ đó câu q4 có ba ảnh không trùng ảnh nào ở câu khác.
+- **Màn giỏ (SK-071, đợt 4):** giỏ "Fish" là cá chép của ô "Fish" (thẻ: cá rô đồng, cá vàng), giỏ "Amphibian" là đàn nòng nọc của ô "Baby frogs" (thẻ: ếch, cóc). Ảnh giỏ khác loài với mọi thẻ và không giống thẻ nào. Ảnh nòng nọc cắt vuông vẫn thấy rõ đầu tròn và đuôi.
 - **An toàn:** cá còn sống, không cá chết, không cá trên thớt; không bàn tay bắt ếch, cầm cóc.
-- **Màu:** Học: cá `cham`, mang `gi_dong`, lưỡng cư `vang_hoe`, ếch con `do_son`. Chơi: cá `cham`, lưỡng cư `vang_hoe`, nhóm bẫy `do_son`.
+- **Màu:** Học: cá `cham`, mang `gi_dong`, lưỡng cư `vang_hoe`, ếch con `do_son`. Giỏ: cá `cham`, lưỡng cư `vang_hoe`.
+- **Số chỗ dùng mỗi ảnh trong bài** (dự kiến theo brief, đợt 4; chốt sau `images check`):
+
+  | Ảnh (gốc) | Chỗ dùng trong bài | Số chỗ | Hiện trong lượt |
+  | --- | --- | --- | --- |
+  | `khung-long/q4_frog` ếch nhìn thẳng | ô Học "Amphibians", thẻ `tray_frog`, q1_frog | 3 | 1 |
+  | `explore_fish` cá chép | ô Học, giỏ "Fish", từ `fish` | 3 | 0 |
+  | `explore_tadpoles` đàn nòng nọc | ô Học, giỏ "Amphibian", q3_tadpole | 3 | 1 |
+  | `tray_goldfish` cá vàng | thẻ, q2, q5_goldfish | 3 | 2 (q2 "cá thở bằng mang"; q5 lựa chọn sai của "lưỡng cư") |
+  | ảnh mới `q4_frog` ếch đang kêu | thẻ q4, từ `amphibian`, thẻ thưởng | 3 | 1 |
+  | ảnh mới `q4_tadpole` nòng nọc có chân | thẻ q4, từ `tadpole` | 2 | 1 |
+  | `tray_perch` cá rô đồng | thẻ, q1_perch | 2 | 1 |
+  | `tray_toad` cóc | thẻ, q5_toad | 2 | 1 |
+  | `q2_gills` mang cá | ô Học, từ `gills` | 2 | 0 |
+  | `q1` ao làng | q1 (bị ẩn), q4 (bị ẩn) | 2 | 0 |
+  | các ảnh còn lại (mèo, gà mái, chim sẻ, nghé, vịt, gà con, mèo con, trứng ếch, thằn lằn, cá heo, sân nhà, góc vườn) | một chỗ mỗi ảnh | 1 | ≤ 1 |
 
 ## Ghi chú cho dev
 
 - **Block và format:**
   - Học: `explore_groups` (bốn nhóm), `word_list` (fish, amphibian, gills).
-  - Chơi: `build_tray`: **hai chỗ**, hai nhóm `required`, một nhóm `limit`, bảy món. Lời nhắn `start` nói "một con cá và một con lưỡng cư".
+  - Chơi: `sort_into_groups` (SK-071 đợt 4): hai giỏ (`tray_fish`, `tray_amph`), bốn thẻ, không món bẫy.
   - Khởi động: `single_choice` (w1, hai lựa chọn, ôn bài ba), `true_false` (w2 Sai, ôn bài ba; w3 Đúng, ôn bài hai).
   - Quiz: `single_choice` (q1, q3, q5), `true_false` (q2 Đúng, q6 Sai), `order_sequence` (q4). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`water_animals_are_fish`).
 - **Vị trí đáp án đúng:** hết hiệu lực 15/11 (SK-047, app xáo lựa chọn và thẻ xếp thứ tự). q4 thứ tự đúng: trứng ếch, nòng nọc, ếch.
-- **Màn Chơi, ví dụ để kiểm (`fill_no_limit`, SK-072, khay hai chỗ):** Cá chép, Con cóc → `balanced`; Cá rô đồng, Cá chép → `balanced` (không cần đủ hai nhóm); Con ếch → `start`; kéo Cá heo, Thằn lằn hay Con vịt vào khay → bị từ chối, đọc `has_limited`, khay không đổi; khay đã đạt hai con mà chạm thêm Con ếch → cờ `full`, lời nhắn vẫn `balanced` (khay đã đạt).
+- **Màn Chơi, ví dụ để kiểm (`sort_into_groups`, SK-071):** mở màn → `start`; Con ếch vào giỏ "Cá" → trượt về kệ, đọc `feedback` của ếch; Cá vàng vào "Cá" → nằm trong giỏ; xếp xong bốn thẻ → `done`.
 - **Từ EN có thể ngoài Starters/Movers:** amphibian, gills, fins, tadpole, toad, perch, carp, dolphin.

@@ -31,7 +31,7 @@
               "number": 1,
               "title": {
                 "en": "Naming and grouping familiar animals",
-                "vi": "Con vật nuôi trong nhà"
+                "vi": "Những con vật quen thuộc"
               },
               "oak_lessons": [
                 "naming-and-grouping-familiar-animals"
@@ -215,8 +215,8 @@
             {
               "number": 7,
               "title": {
-                "en": "Protecting microhabitats",
-                "vi": "Bảo vệ những nơi sống nhỏ"
+                "en": "What tiny animals need",
+                "vi": "Con vật nhỏ cần gì"
               },
               "oak_lessons": [
                 "protecting-microhabitats"
@@ -788,8 +788,8 @@
             {
               "number": 3,
               "title": {
-                "en": "Plains and rice fields",
-                "vi": "Đồng bằng và ruộng lúa"
+                "en": "Plains",
+                "vi": "Đồng bằng"
               },
               "oak_lessons": [],
               "statutory": false,

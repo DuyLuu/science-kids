@@ -142,36 +142,8 @@
       "note": "Cắt bỏ mặt em bé, chỉ còn hai bàn tay. · SK-043 (designer 13/11): crop cho khung trang Học 4:3, con vật nằm trọn trong khung."
     },
     "tray.tray_buffalo": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Water_buffalo._(9391143988).jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/10/Water_buffalo._%289391143988%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Water buffalo drinking at a stream",
-      "author": "Bernard Spragg. NZ from Christchurch, New Zealand",
-      "license": "CC0 1.0",
-      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-      "crop": {
-        "left": 0.2268,
-        "top": 0.0654,
-        "width": 0.4664,
-        "height": 0.6693
-      },
-      "note": "Chép mục gốc `w1_buffalo` ở discoverer/khung-long/trai-dat-rat-lau-ve-truoc (same_as không trỏ được sang nhóm tuổi khác); cùng ảnh, cùng giấy phép. · SK-043 (designer 13/11): crop cho khung ô kệ Chơi 1:1, con vật nằm trọn trong khung."
-    },
-    "tray.tray_sparrow": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Sparrow_(136201105).jpeg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Sparrow_%28136201105%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Sparrow",
-      "author": "Vitalii Shmorgun",
-      "license": "CC BY 3.0",
-      "license_url": "https://creativecommons.org/licenses/by/3.0",
-      "note": "Chép mục gốc `tray_sparrow` ở discoverer/ho-hap/vi-sao-ta-phai-tho (same_as không trỏ được sang nhóm tuổi khác); cùng ảnh, cùng giấy phép. · SK-043 (designer 13/11): crop cho khung ô kệ Chơi 1:1, con vật nằm trọn trong khung.",
-      "crop": {
-        "left": 0.2327,
-        "top": 0.0,
-        "width": 0.6646,
-        "height": 0.9973
-      }
+      "same_as": "q4.q4_buffalo",
+      "lesson": "goi-ten-va-nhom-dong-vat/co-the-cac-con-vat"
     },
     "tray.tray_bat": {
       "source": "Openverse/Flickr",
@@ -189,22 +161,6 @@
         "height": 0.6709
       },
       "note": "SK-043 (designer 13/11): crop cho khung ô kệ Chơi 1:1, con vật nằm trọn trong khung."
-    },
-    "tray.tray_lizard": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Eutropis_multifasciata_at_Zhigao_Canal_Walking_Trail,_Taichung_2022-05-31.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Eutropis_multifasciata_at_Zhigao_Canal_Walking_Trail%2C_Taichung_2022-05-31.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Eutropis multifasciata at Zhigao Canal Walking Trail, Taichung 2022-05-31",
-      "author": "LiCheng Shih",
-      "license": "CC BY 2.0",
-      "license_url": "https://creativecommons.org/licenses/by/2.0",
-      "crop": {
-        "left": 0.4843,
-        "top": 0.1338,
-        "width": 0.5014,
-        "height": 0.7524
-      },
-      "note": "Chép mục gốc `w3_lizard` ở discoverer/khung-long/khung-long-la-gi (same_as không trỏ được sang nhóm tuổi khác); cùng ảnh, cùng giấy phép. · SK-043 (designer 13/11): crop cho khung ô kệ Chơi 1:1, con vật nằm trọn trong khung."
     },
     "tray.tray_dolphin": {
       "source": "Wikimedia Commons",
@@ -237,10 +193,6 @@
         "width": 0.6664,
         "height": 1.0
       }
-    },
-    "tray.tray_goldfish": {
-      "same_as": "tray_goldfish",
-      "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha"
     },
     "q1": {
       "same_as": "w1",
@@ -352,37 +304,9 @@
       },
       "note": "SK-043 (designer 13/11): crop cho khung thẻ thứ tự 1:1, con vật nằm trọn trong khung. Tách khỏi same_as learn.explore.explore_big_small vì khung khác tỉ lệ."
     },
-    "q4.q4_cat": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Tabby_cat_sitting_at_hallow_block_at_Japan_(edited).jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/47/Tabby_cat_sitting_at_hallow_block_at_Japan_%28edited%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Tabby cat sitting at hallow block at Japan (edited)",
-      "author": "Toshihiro Gamo from Yokohama, Kanagawa, Japan",
-      "license": "CC BY 2.0",
-      "license_url": "https://creativecommons.org/licenses/by/2.0",
-      "note": "Chép mục gốc `w3_cat` ở discoverer/khung-long/khung-long-la-gi (same_as không trỏ được sang nhóm tuổi khác); cùng ảnh, cùng giấy phép. · SK-043 (designer 13/11): crop cho khung thẻ thứ tự 1:1, con vật nằm trọn trong khung.",
-      "crop": {
-        "left": 0.1318,
-        "top": 0.0,
-        "width": 0.6664,
-        "height": 1.0
-      }
-    },
     "q4.q4_buffalo": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Water_buffalo._(9391143988).jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/10/Water_buffalo._%289391143988%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Water buffalo drinking at a stream",
-      "author": "Bernard Spragg. NZ from Christchurch, New Zealand",
-      "license": "CC0 1.0",
-      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-      "crop": {
-        "left": 0.2268,
-        "top": 0.0654,
-        "width": 0.4664,
-        "height": 0.6693
-      },
-      "note": "Chép mục gốc `w1_buffalo` ở discoverer/khung-long/trai-dat-rat-lau-ve-truoc (same_as không trỏ được sang nhóm tuổi khác); cùng ảnh, cùng giấy phép. · SK-043 (designer 13/11): crop cho khung thẻ thứ tự 1:1, con vật nằm trọn trong khung."
+      "same_as": "q4.q4_buffalo",
+      "lesson": "goi-ten-va-nhom-dong-vat/co-the-cac-con-vat"
     },
     "q5": {
       "own": {
@@ -536,6 +460,45 @@
         "height": 1.0
       },
       "note": "SK-043 (designer 13/11): crop cho khung ảnh câu Đúng/Sai 4:3, con vật nằm trọn trong khung. Tách khỏi same_as w1 (bài goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha) vì khung khác tỉ lệ."
+    },
+    "tray.tray_land": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Savanna_Grasslands_(199168845).jpeg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/94/Savanna_Grasslands_%28199168845%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Savanna Grasslands",
+      "author": "Javier Puig Ochoa",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "crop": {
+        "left": 0.02,
+        "top": 0.48,
+        "width": 0.36,
+        "height": 0.52
+      },
+      "note": "SK-071 sau tester đợt 4 (designer 28/11): ảnh giỏ 'On land'. Chép mục learn.explore.explore_dry của noi-song-tren-trai-dat/dong-co-xavan (same_as không mang crop riêng). Cắt góc trái dưới của ảnh, khung ~5:4 như giỏ ~93×74: bụi cây thấp, đồng cỏ khô vàng, mặt đất, dải trời mỏng; đã xem cả ảnh gốc 2048×1152: không con vật, không người. Thay hàng rào tre (w1 bài con-vat-nuoi-trong-nha)."
+    },
+    "tray.tray_air": {
+      "same_as": "w2"
+    },
+    "tray.tray_water": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Atlantic_Ocean_Waves_(54369360806).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Atlantic_Ocean_Waves_%2854369360806%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Atlantic Ocean Waves (54369360806)",
+      "author": "Michael Gaylard from Horsham, UK",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.28,
+        "top": 0.0,
+        "width": 0.4384,
+        "height": 0.62
+      },
+      "note": "SK-071 sau tester đợt 4 (designer 28/11): ảnh giỏ 'In water'. Lệch brief: brief trỏ q3 bãi biển vắng (oc-bach-tuoc-va-con-vat-bien), nhưng mặt biển thật trong ảnh đó chỉ là dải hẹp ở chân trời, phần lớn khung là cát ướt; thu về 93×74 thành mảng xám, không rõ là nước. Dùng ảnh sóng biển (chép mục q2 của noi-song-tren-trai-dat/bien-va-dai-duong, gốc Discoverer tray.tray_atlantic), cắt khung ~5:4: mặt biển xanh xám trên, một con sóng bạc đầu dưới; không con vật, không người, không tàu. Content-editor cần sửa brief và alt (ảnh không có bãi cát). Thay ao phủ bèo (q1 bài ca-va-luong-cu)."
+    },
+    "q4.q4_kitten": {
+      "same_as": "q4",
+      "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha"
     }
   }
 }

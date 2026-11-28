@@ -54,20 +54,8 @@
       "note": "SK-043 (designer 13/11): crop cho khung thẻ 3 lựa chọn 5:2, con vật nằm trọn trong khung. Tách khỏi same_as tray_goldfish (bài goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha) vì khung khác tỉ lệ."
     },
     "w2": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Tabby_cat_sitting_at_hallow_block_at_Japan_(edited).jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/47/Tabby_cat_sitting_at_hallow_block_at_Japan_%28edited%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Tabby cat sitting at hallow block at Japan (edited)",
-      "author": "Toshihiro Gamo from Yokohama, Kanagawa, Japan",
-      "license": "CC BY 2.0",
-      "license_url": "https://creativecommons.org/licenses/by/2.0",
-      "note": "Chép mục gốc `w3_cat` ở discoverer/khung-long/khung-long-la-gi (same_as không trỏ được sang nhóm tuổi khác); cùng ảnh, cùng giấy phép. · SK-043 (designer 13/11): crop cho khung ảnh câu Đúng/Sai 4:3, con vật nằm trọn trong khung.",
-      "crop": {
-        "left": 0.0207,
-        "top": 0.0,
-        "width": 0.8885,
-        "height": 1.0
-      }
+      "same_as": "q2",
+      "lesson": "goi-ten-va-nhom-dong-vat/dong-vat-co-vu"
     },
     "learn.explore.explore_legs": {
       "source": "Wikimedia Commons",
@@ -135,12 +123,12 @@
       "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
       "openverse_id": "c12d77e7-2161-4e59-907f-1478f392fa18",
       "crop": {
-        "left": 0.395,
+        "left": 0.4,
         "top": 0.0,
-        "width": 0.56,
-        "height": 0.8395
+        "width": 0.5875,
+        "height": 0.881
       },
-      "note": "Ghế đẩu gỗ chân cao nhìn ngang (thấy ba chân); không có ảnh hợp lệ ghế đẩu gỗ thấp trên sàn gạch. · SK-043 (designer 13/11): crop cho khung ô kệ Chơi 1:1, con vật nằm trọn trong khung."
+      "note": "Ghế đẩu gỗ chân cao nhìn ngang (thấy ba chân); không có ảnh hợp lệ ghế đẩu gỗ thấp trên sàn gạch. · SK-043 (designer 13/11): crop cho khung ô kệ Chơi 1:1, con vật nằm trọn trong khung. · SK-077 C (designer 27/11): nới crop vuông cho cạnh ≥ 600 px (bản Flickr lớn nhất qua Openverse là 1024 px, không tải bản lớn hơn được)."
     },
     "tray.tray_hen": {
       "source": "Wikimedia Commons",
@@ -245,22 +233,6 @@
     "q1.q1_duck": {
       "same_as": "w1_duck",
       "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha"
-    },
-    "q1.q1_lizard": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Eutropis_multifasciata_at_Zhigao_Canal_Walking_Trail,_Taichung_2022-05-31.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Eutropis_multifasciata_at_Zhigao_Canal_Walking_Trail%2C_Taichung_2022-05-31.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Eutropis multifasciata at Zhigao Canal Walking Trail, Taichung 2022-05-31",
-      "author": "LiCheng Shih",
-      "license": "CC BY 2.0",
-      "license_url": "https://creativecommons.org/licenses/by/2.0",
-      "crop": {
-        "left": 0.0,
-        "top": 0.2099,
-        "width": 1.0,
-        "height": 0.6002
-      },
-      "note": "Chép mục gốc `w3_lizard` ở discoverer/khung-long/khung-long-la-gi (same_as không trỏ được sang nhóm tuổi khác); cùng ảnh, cùng giấy phép. · SK-043 (designer 13/11): crop cho khung thẻ 3 lựa chọn 5:2, con vật nằm trọn trong khung."
     },
     "q1.q1_dog": {
       "source": "Wikimedia Commons",
@@ -371,10 +343,6 @@
         "height": 1.0
       },
       "note": "SK-043 (designer 13/11): crop cho khung thẻ thứ tự 1:1, con vật nằm trọn trong khung. Tách khỏi same_as learn.explore.explore_plants (bài goi-ten-va-nhom-dong-vat/con-vat-an-gi) vì khung khác tỉ lệ."
-    },
-    "q4.q4_goldfish": {
-      "same_as": "tray_goldfish",
-      "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha"
     },
     "q4.q4_penguin": {
       "same_as": "tray_penguin",
@@ -573,6 +541,50 @@
         "height": 1.0
       },
       "note": "SK-043 (designer 13/11): crop cho khung sticker Thưởng 1:1, con vật nằm trọn trong khung."
+    },
+    "tray.tray_none": {
+      "same_as": "tray.tray_dolphin",
+      "lesson": "goi-ten-va-nhom-dong-vat/dong-vat-co-vu"
+    },
+    "tray.tray_two": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Tierpark_Walldorf_Laufente_1.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Tierpark_Walldorf_Laufente_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Tierpark Walldorf Laufente 1",
+      "author": "R. J. Mathar",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0.09,
+        "top": 0.05,
+        "width": 0.709,
+        "height": 0.85
+      },
+      "note": "SK-071 sau tester đợt 4 (designer 28/11): ảnh giỏ 'Two legs'. Cùng ảnh w1.w1_duck bài goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha, cắt riêng (crop 5:2 của w1_duck mất chân): khung ~5:4 như giỏ ~93×74, cả con vịt, thấy rõ hai chân và hai bàn chân cam trên cỏ. Thay vẹt yến phụng (chỉ thấy một chân)."
+    },
+    "tray.tray_four": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Jack_Russell_Terrier_lying_on_the_floor_(2008).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/84/Jack_Russell_Terrier_lying_on_the_floor_%282008%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Jack Russell Terrier lying on the floor (2008)",
+      "author": "JazTan",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "crop": {
+        "left": 0.03,
+        "top": 0.0,
+        "width": 0.97,
+        "height": 1.0
+      },
+      "note": "SK-071 sau tester đợt 4 (designer 28/11): ảnh giỏ 'Four legs'. Cùng ảnh learn.explore.explore_pets bài goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha (trỏ thẳng ảnh gốc, không qua explore_special). Không cắt vuông được: chó nằm duỗi ngang, cắt vuông mất chân trước hoặc chân sau; giữ gần trọn ảnh 4:3 (~1,29:1, gần khung giỏ ~93×74), thấy đủ bốn chân (chân trước trái duỗi, chân trước phải gập, hai chân sau). Thay hai con voi dưới nước."
+    },
+    "q1.q1_toad": {
+      "same_as": "q5.q5_toad",
+      "lesson": "goi-ten-va-nhom-dong-vat/ca-va-luong-cu"
+    },
+    "q4.q4_perch": {
+      "same_as": "tray.tray_perch",
+      "lesson": "goi-ten-va-nhom-dong-vat/ca-va-luong-cu"
     }
   }
 }

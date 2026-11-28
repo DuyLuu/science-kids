@@ -26,11 +26,13 @@ vi: Em biết một năm có mười hai tháng.
 ## Ý chính
 1.en: A year has twelve months.
 1.vi: Một năm có mười hai tháng.
-2.en: After December, January comes again.
-2.vi: Hết tháng Mười Hai lại đến tháng Một.
-3.en: Every year has Tet and a summer holiday.
-3.vi: Năm nào cũng có Tết, có nghỉ hè.
+2.en: After December, the year starts again.
+2.vi: Hết tháng Mười Hai, một năm lại bắt đầu.
+3.en: Special times, like summer holidays, come every year.
+3.vi: Năm nào cũng có những dịp đặc biệt, như nghỉ hè.
 > Chữ chốt ở `_topic.md`. Từ cụ thể tới trừu tượng: con số mười hai (nhìn thấy mười hai hạt), rồi ý quay vòng, rồi các mốc lặp lại mỗi năm.
+> SK-075 (27/11, nháp AI, G2, G5): ý chính ba cũ "Every year has Tet and a summer holiday." · "Năm nào cũng có Tết, có nghỉ hè." (Tết ở ý chính). Ý mới nói chung "dịp đặc biệt", lấy nghỉ hè (có ở nhiều nước) làm ví dụ; Tết còn ở ô Học "Tet", câu q1, q3, q4, q5 và kệ Chơi, đứng cạnh nghỉ hè, khai giảng. Tám từ EN. Ý chính hai cũ "After December, January comes again." · "Hết tháng Mười Hai lại đến tháng Một." chỉ chung một từ với ô Học nào (`no_shared_words`, máy báo 27/11, app lấy ảnh ô "Tet"); câu mới giữ ý quay vòng, chung `year`, `start` với ô "Tet". Câu `correction` của `months_stop_after_december` (giải thích khi đúng câu q6) giữ "After December, January comes again.".
+> Ghép ý chính (theo `validate --key-points` 28/11): ý một ghép ô "Twelve months" (chung `twelve`, `month`, `year`), ý hai ghép ô "Tet" (chung `year`, `start`; ô "Back to school" sau SK-075 chỉ chung `start`, `again`, không hơn), ý ba ghép ô "Summer holiday" (chung `summer`, `holiday`). Ô "Back to school" không có ý chính (bốn ô, ba ý).
 > Ý chính hai, câu q6 và giải thích khi đúng của q6 (câu `correction` chốt) có tên tháng, đúng như `_topic.md` mục Bài 5 cho phép: đó là câu nói, không phải câu hỏi tên tháng. Ngoài các chỗ này, tên tháng chỉ có ở ví dụ ô Học (ba câu vè ô Twelve months, ví dụ bắt buộc "in September" ở ô Back to school) và, từ SK-070 lô 2, ở `fact` ô Twelve months ("The shortest month is February."; câu nói, không hỏi).
 
 ## Khởi động
@@ -193,12 +195,13 @@ examples.3.vi: những ngày nắng nóng
 label.en: Back to school
 label.vi: Khai giảng
 color: nau_dat
-sentence.en: After summer, a new school year starts.
-sentence.vi: Hết hè, năm học mới bắt đầu.
+sentence.en: School starts again when summer ends.
+sentence.vi: Hết hè, em lại đi học.
 fact.en: Many birds fly somewhere warm after summer.
 fact.vi: Hè qua, nhiều loài chim bay tới nơi ấm áp.
 > [CẦN KIỂM] Cuối hè, sang thu, nhiều loài chim di cư bay về nơi ấm hơn để tránh rét và kiếm ăn. Nguồn (đã mở 26/11): US Fish & Wildlife Service, "Migration: it's a risky journey", https://www.fws.gov/story/migration-its-risky-journey ("many birds are motivated to migrate to warmer regions where these foods are still abundant", bối cảnh "as summer turns to fall"); Stanford University, Stanford Birds (Ehrlich, Dobkin, Wheye), "Migration", https://web.stanford.edu/group/stanfordbirds/text/essays/Migration.html ("fly south to the more hospitable climate…").
 > Ví dụ chung của thế giới (G5). Không nói "south" để khỏi lẫn với "the south" (miền Nam) của bài 4, bài 6. Luật 7: ảnh cặp sách, không thấy chim. Nối với `fact` ô "Again and again" bài 6 (nhiều chim én quay về tổ cũ).
+> SK-075 (27/11): câu chính cũ "After summer, a new school year starts." · "Hết hè, năm học mới bắt đầu." chung bốn từ (`after`, `new`, `year`, `start`) với ý chính hai mới, nên ý hai sẽ nhắm ô này thay vì ô "Tet". Câu mới giữ thứ tự nghỉ hè rồi đi học (căn cứ câu q4), sáu từ EN; chữ in với `fact` mười ba từ. `fact` "after summer" vẫn khớp.
 image.brief: [ảnh] Một chiếc cặp sách đeo lưng màu đen, trơn màu, treo bên bàn trong lớp học, cạnh một chiếc cặp đỏ; cắt bỏ đồng hồ và bảng chữ; không người, không nhãn hiệu, không chữ, không hình in nhân vật hoạt hình. Từ khoá tìm ảnh (EN): school backpack
 image.alt.en: A school bag
 image.alt.vi: Chiếc cặp sách
@@ -222,6 +225,7 @@ term_keys: month, year
 ## Chơi
 
 > Bé chọn ba món cho những dịp đặc biệt trong năm; kệ có đồ Tết (bánh chưng, hoa mai), nghỉ hè (xô và xẻng, phao bơi), khai giảng (cặp sách). Đạt khi khay có đủ ba món đúng (SK-072, `fill_no_limit`: không cần mỗi dịp một món; bánh chưng, hoa mai, cặp sách vẫn đạt). Đồ dùng hằng ngày không vào khay: nó trượt về kệ và app đọc `has_limited`.
+> SK-075 (27/11): ý chính ba nay là "Special times, like summer holidays, come every year."; khay không đổi chữ (lời nhắn đã nói "special times").
 > SK-072 (25/11): bỏ "đủ nhóm" làm Chơi **mất một phần ý chính ba** (năm nào cũng có Tết, có nghỉ hè): bé có thể chọn hai món Tết và cặp sách, không có món nghỉ hè. Ý "món của một dịp khác món của mọi ngày" vẫn còn nhờ hai bẫy. `prompt` cũ "Pick things for three times of year" · "Chọn đồ cho ba dịp trong năm" và `balanced` cũ "Great! One thing for each time of year." · "Tuyệt! Mỗi dịp trong năm có một món." sai khi hai món cùng dịp; đổi cả hai. Đã báo trong ticket SK-072.
 > Món bẫy là đồ ngày nào cũng dùng (bàn chải đánh răng, bát cơm). Bát cơm là món ăn như bánh chưng, nên bé phải nghĩ "món của một dịp" hay "món của mọi ngày".
 > Lời nhắn `has_limited` đúng với cả hai món bẫy. Cặp sách cũng dùng nhiều ngày trong năm học; nhóm của nó là "Back to school" (cặp sách mới, ví dụ hai ô Back to school), không trùng nhãn bẫy "Every day".

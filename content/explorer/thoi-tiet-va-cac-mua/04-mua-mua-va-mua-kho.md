@@ -20,17 +20,20 @@ en: I can tell rainy and dry seasons apart.
 vi: Em phân biệt được mùa mưa và mùa khô.
 > Trạng thái: **nháp do AI soạn (content-editor), chưa duyệt.** Ngày 17/11/2026. Ticket SK-050. Mọi dòng `id:` để trống; chạy `ids` sau `_topic.md` và bài 1 đến 3 (câu w1 trỏ bài 3; nhiều hình dùng lại của bài 1, 2, 3).
 > Chủ đề mới, không bám Oak; không có lesson Oak nào cho mùa mưa, mùa khô (`_topic.md` mục Nguồn). Mục tiêu "I can…" tự viết.
-> Bài core, chỉ nói miền Nam ("in the south" · "ở miền Nam", "Ho Chi Minh City" · "Thành phố Hồ Chí Minh"). Sửa `four_seasons_everywhere` ở ý chính một và câu q6 (gắn key). Không miền Trung.
+> Bài core. Sửa `four_seasons_everywhere` ở ý chính một và câu q6 (gắn key).
+> SK-075 (27/11, nháp AI, G1–G5): bài thôi nói theo miền. Ý chung: có nơi ấm áp một năm có mùa mưa và mùa khô (khác những nơi có bốn mùa ở bài 2, 3). Câu chính ô "Rainy season" đổi "In the south" thành "In warm places"; câu q6 thôi nói "miền Nam". Thành phố Hồ Chí Minh chỉ còn ở ví dụ ô "Rainy season" (không đọc), đứng cạnh miền bắc nước Úc. Ruộng lúa giữ trong ô Học (không ở tên bài, Mục tiêu, ý chính).
 
 ## Ý chính
-1.en: In the south, a year has two seasons.
-1.vi: Ở miền Nam, một năm có hai mùa.
-2.en: The rainy season often has afternoon rain.
-2.vi: Mùa mưa hay có mưa vào buổi chiều.
+1.en: Some warm places have rainy and dry seasons.
+1.vi: Có nơi ấm áp một năm có mùa mưa và mùa khô.
+2.en: Dark clouds often bring rain in the afternoon.
+2.vi: Chiều chiều, mây đen thường mang mưa tới.
 3.en: The dry season is sunny, with little rain.
 3.vi: Mùa khô nắng nhiều, ít mưa.
-> Từ cụ thể tới trừu tượng: cách chia năm ở miền Nam (hai mùa, khác bốn mùa bé vừa học ở bài 2, 3), rồi điều nhìn thấy của từng mùa (mưa chiều; nắng, ít mưa).
-> [CẦN KIỂM] Miền Nam có mùa mưa (khoảng tháng Năm tới tháng Mười Một) và mùa khô (khoảng tháng Mười Hai tới tháng Tư); mưa mùa mưa thường tới buổi chiều, mưa rào rồi tạnh.
+> Từ cụ thể tới trừu tượng: cách chia năm ở nơi ấm áp (hai mùa, khác bốn mùa bé vừa học ở bài 2, 3), rồi điều nhìn thấy của từng mùa (mây đen, mưa chiều; nắng, ít mưa).
+> SK-075 (27/11): ý chính một cũ "In the south, a year has two seasons." · "Ở miền Nam, một năm có hai mùa." (G2, G5). Ý chính hai cũ "The rainy season often has afternoon rain." · "Mùa mưa hay có mưa vào buổi chiều.": đổi để ghép đúng ô "Dark clouds" (luật ảnh 4). Ý cũ chung ba từ với ô "Rainy season", nên ý một và ý hai cùng nhắm ô đó (`same_best_group`) và ý một rơi vào ô "Dark clouds". Ý mới giữ ý mưa chiều.
+> Ghép ý chính (theo `validate --key-points` 28/11): ý một ghép ô "Rainy season" (chung `warm`, `plac`, `rainy`, `season`), ý hai ghép ô "Dark clouds" (chung `dark`, `cloud`, `often`, `afternoon`), ý ba ghép ô "Dry season" (chung năm từ).
+> [CẦN KIỂM] Nhiều nơi nhiệt đới ấm quanh năm, một năm chia mùa mưa và mùa khô (ví dụ miền Nam Việt Nam: mùa mưa khoảng tháng Năm tới tháng Mười Một; miền bắc nước Úc: mùa mưa khoảng tháng Mười Một tới tháng Tư); mùa mưa mây đen hay kéo tới và mưa vào buổi chiều, mưa rào rồi tạnh.
 
 ## Khởi động
 
@@ -100,7 +103,8 @@ feedback_false.vi: Cỏ trong hình này đã khô rồi.
 
 ## Học
 
-> Bốn ô: mùa mưa (mưa to rồi tạnh, ở miền Nam), mây đen (mây kéo tới buổi chiều, báo sắp mưa), mùa khô (nắng nhiều, ít mưa), ruộng lúa (mưa làm ruộng xanh). Đúng bốn ô của `_topic.md`.
+> SK-075 (27/11): ô "Rainy season" nay nói "ở những nơi ấm áp" thay "ở miền Nam"; các dòng `>` lô 2 ngay dưới giữ làm lịch sử. Câu q6 suy từ câu chính này, hai ô mùa và ý "có nơi bốn mùa" của bài 2.
+> Bốn ô: mùa mưa (mưa to rồi tạnh, ở nơi ấm áp), mây đen (mây kéo tới buổi chiều, báo sắp mưa), mùa khô (nắng nhiều, ít mưa), ruộng lúa (mưa làm ruộng xanh). Đúng bốn ô của `_topic.md`.
 > Ý "hai mùa" (sửa `four_seasons_everywhere`) ở ý chính một và ví dụ bắt buộc ô Rainy season ("in the south, like Ho Chi Minh City"; từ SK-070 lô 2: "In the south" ở câu chính ô đó; "two seasons" chỉ ở ý chính một, để câu q6 giữ DOK 2). Không ô nào nói "miền Bắc" hay "bốn mùa".
 > Mưa ở bài này luôn là mưa rồi tạnh. Không nói ruộng khô hay ruộng gặt vào mùa khô (`_topic.md` mục Lệch). Mùa khô không phải thiên tai: đường khô, cây xanh, mình tưới cây.
 > SK-070 lô 2 (26/11, nháp AI): mỗi ô có thêm `fact`; ô có `fact` thì app không đọc `examples`. Ví dụ bắt buộc "in the south, like Ho Chi Minh City" là chỗ duy nhất ở Học nói nơi của bài; vì `fact` phải là ví dụ chung của thế giới (G5), ý "miền Nam" chuyển vào **câu chính** ô "Rainy season" ("Heavy rain falls, then it stops." → "In the south, heavy rain falls, then stops."), còn `fact` ô đó (từ 26/11, tester lô 2 Nên sửa 6) nói một điều bất ngờ về giọt mưa, không nói "hai mùa", để câu q6 giữ DOK 2. Gợi ý câu q6 EN đổi "Think of Ho Chi Minh City." → "Think of the south." (trỏ vào câu chính mới; gợi ý VI đã nói "miền Nam", giữ). Ba ý khác không chuyển: "bring a raincoat" (câu q1: tên "raincoat" có chữ "rain"), "puddles on the road" (câu q4, DOK 2: suy luận trước, sau từ câu chính "heavy rain falls, then stops"), "we water the plants" (câu q3 gợi ý, câu q5 DOK 2: hiểu biết đời thường, món bình tưới cây ở kệ Chơi). App không đọc câu ví dụ từ vựng (tester lô 2 Nên sửa 1). Ghép ý chính với ô Học tính lại (`KeyPointPictures.match`): kết quả không đổi (ý chính hai ghép ô "Rainy season", ý chính ba ghép ô "Dry season", ý chính một lấy ô "Dark clouds"); ý chính một nay chung hai từ (south, season) với ô "Rainy season" nhưng ô đó đã thuộc ý chính hai có điểm cao hơn. Bảng hệ quả ở SK-070 mục "Content-editor lô 2".
@@ -117,18 +121,19 @@ complete_when: all_seen
 label.en: Rainy season
 label.vi: Mùa mưa
 color: cham
-sentence.en: In the south, heavy rain falls, then stops.
-sentence.vi: Ở miền Nam, mưa to trút xuống rồi tạnh.
+sentence.en: In warm places, heavy rain falls, then stops.
+sentence.vi: Ở những nơi ấm áp, mưa to trút xuống rồi tạnh.
 fact.en: Small raindrops are round, like tiny balls.
 fact.vi: Những giọt mưa nhỏ tròn như quả bóng tí hon.
 > [CẦN KIỂM] Giọt mưa nhỏ (dưới khoảng một mi-li-mét) gần như tròn; giọt to dẹt như cái bánh; không giọt nào có hình giọt nước mắt. Nguồn: NASA Global Precipitation Measurement, "Anatomy of a Raindrop", https://gpm.nasa.gov/science/anatomy-of-a-raindrop (đã mở 26/11: "Small raindrops, less than 1 millimeter in size … retain a roughly rounded shape"); Met Office, "Raindrops and radar", https://www.metoffice.gov.uk/research/weather/observations-research/raindrops-and-radar (đã mở 26/11: "tiny raindrops – those smaller than a millimetre across – are almost perfect spheres."). USGS trả lỗi 405; trang GPM "shape-of-a-raindrop" chỉ có video: không dùng.
 > Đổi 26/11 (tester lô 2 Nên sửa 6): bản trước "Many warm places have just two seasons." · "Nhiều nơi ấm áp chỉ có hai mùa." bác thẳng mệnh đề câu q6 ("Every place has four seasons.", DOK 2), ngược cách làm cố ý ở #5/3 (`winter_means_snow`) và #6/4 (`touch_only_hands`). Nay ý "hai mùa" chỉ ở ý chính một (Tổng kết); ở Học bé nghe "In the south" (câu chính) và gặp hai ô "Rainy season", "Dry season", rồi tự suy ra miền Nam không có bốn mùa ở q6. Câu mới là một điều bất ngờ về mưa, ví dụ chung của thế giới (G5). EN bảy từ, chữ in mười lăm. Luật 7: ảnh mưa to thấy vệt mưa, không thấy từng giọt tròn (giọt rơi nhanh trông thành vệt).
 > Câu chính đổi 26/11 (SK-070 lô 2): bản cũ "Heavy rain falls, then it stops." · "Mưa to trút xuống, rồi tạnh." không nói nơi; ý "miền Nam" trước chỉ ở ví dụ bắt buộc một. EN tám từ, chữ in câu chính cộng `fact` mười lăm từ. Ảnh mưa to trên phố chụp ở nước ngoài, câu không gọi tên thành phố nào, nên không trái ảnh. Cần hai clip mới cho câu chính.
+> SK-075 (27/11, G5): câu chính lô 2 "In the south, heavy rain falls, then stops." · "Ở miền Nam, mưa to trút xuống rồi tạnh." đổi "In the south" thành "In warm places" · "Ở những nơi ấm áp". Vẫn tám từ EN, chữ in mười lăm từ. Câu không nói "hai mùa" (câu q6 giữ DOK 2). Ví dụ một (không đọc) thêm miền bắc nước Úc cạnh Thành phố Hồ Chí Minh. Hai clip mới.
 image.brief: [ảnh] Mưa to trên một con phố, thấy rõ vệt mưa rơi và mặt đường ướt; không thấy người, có thể có một chiếc xe đỗ bên lề; nước chỉ ướt mặt đường, không ngập, không cây đổ, không có tia chớp; cắt bỏ biển hiệu và biển số xe, không chữ. Ảnh ngang có khoảng trống để làm khung vuông (Học) và thẻ hai lựa chọn (câu q3). Hình gốc của cả chủ đề (bài 6 ghép lại). Từ khoá tìm ảnh (EN): heavy rain street; rain Ho Chi Minh City street; tropical rain street motorbikes
 image.alt.en: Heavy rain on a street
 image.alt.vi: Mưa to trên phố
-examples.1.en: in the south, like Ho Chi Minh City
-examples.1.vi: ở miền Nam, như Thành phố Hồ Chí Minh
+examples.1.en: like Ho Chi Minh City or northern Australia
+examples.1.vi: như Thành phố Hồ Chí Minh hay miền bắc nước Úc
 examples.2.en: bring a raincoat
 examples.2.vi: mang theo áo mưa
 examples.3.en: puddles on the road
@@ -204,6 +209,7 @@ examples.2.vi: bà con cấy lúa
 examples.3.en: green as far as you see
 examples.3.vi: xanh tới tận chân trời
 > Chép mục Discoverer `khung-long/trai-dat-rat-lau-ve-truoc` `q2_rice` (`same_as` không sang nhóm tuổi khác; `_topic.md` bảng Hình của chủ đề khác). Ảnh gốc có núi ở xa, không chắc là miền Nam: ô này không nói nơi, chỉ nói mưa làm ruộng xanh.
+> SK-075 (27/11, G5): ô giữ. Ruộng lúa có ở nhiều nước châu Á, câu không gọi tên Việt Nam; `fact` nói lúa nói chung (nguồn Mỹ). Ý cùng loại ở nơi khác: câu w2 (cỏ xavan châu Phi có mưa lại xanh). Ruộng lúa không ở tên bài, Mục tiêu, ý chính.
 > [CẦN KIỂM] Cách nói "mưa làm ruộng lúa xanh tốt" chấp nhận được (đồng bằng sông Cửu Long cấy lúa quanh năm nhờ thuỷ lợi; `_topic.md` Còn mở số bốn).
 
 ### new_words
@@ -217,7 +223,7 @@ term_keys: rainy_season, dry_season
 ## Chơi
 
 > Bé chuẩn bị đồ cho cả hai mùa; kệ có đồ che mưa (áo mưa, ủng cao su), che nắng (nón lá), tưới cây (bình tưới cây). Đạt khi khay có đủ ba món đúng (SK-072, `fill_no_limit`: không cần mỗi nhóm một món; áo mưa, ủng cao su, nón lá vẫn đạt). Đồ mùa đông lạnh không vào khay: nó trượt về kệ và app đọc `has_limited`. Bỏ "đủ nhóm" không làm mất ý chính: kệ có hai món mùa mưa và hai món mùa khô, nên bộ ba nào cũng có đồ cho cả hai mùa.
-> Món bẫy là đồ mùa đông bé vừa gặp ở bài 3 (áo khoác, khăn len, chăn bông): cũng là đồ mặc, đồ dùng như nhóm khác, nhưng miền Nam ấm quanh năm, không cần. Kệ bảy món, toàn ảnh chụp.
+> Món bẫy là đồ mùa đông bé vừa gặp ở bài 3 (áo khoác, khăn len, chăn bông): cũng là đồ mặc, đồ dùng như nhóm khác, nhưng nơi có mùa mưa, mùa khô ấm quanh năm, không cần (SK-075: thôi nói "miền Nam"; chữ khay không đổi). Kệ bảy món, toàn ảnh chụp.
 
 ### tray
 id: 87467166-d305-4a23-b955-209fc4c8965b
@@ -500,20 +506,20 @@ image.brief: Dùng lại hình `explore_seasons` ở bài `thoi-tiet-va-cac-mua/
 image.alt.en: Four pictures from one year
 image.alt.vi: Bốn hình trong một năm
 answer: false
-hint.en: Think of the south.
-hint.vi: Em nghĩ tới miền Nam, như Thành phố Hồ Chí Minh nhé.
-explanation_correct.en: The south has rainy and dry seasons.
-explanation_correct.vi: Miền Nam có mùa mưa và mùa khô.
-explanation_wrong.en: This is false. The south has two seasons.
-explanation_wrong.vi: Câu này sai. Miền Nam có hai mùa.
-feedback_true.en: In the south, it is warm all year.
-feedback_true.vi: Ở miền Nam, trời ấm quanh năm.
+hint.en: Think of warm places with heavy rain.
+hint.vi: Em nghĩ tới những nơi ấm áp có mưa to nhé.
+explanation_correct.en: Some places have rainy and dry seasons.
+explanation_correct.vi: Có nơi có mùa mưa và mùa khô.
+explanation_wrong.en: This is false. Some places have two seasons.
+explanation_wrong.vi: Câu này sai. Có nơi chỉ có hai mùa.
+feedback_true.en: Some places are warm all year.
+feedback_true.vi: Có nơi trời ấm quanh năm.
 > Câu misconception (`four_seasons_everywhere`), DOK 2: bé vừa học bốn mùa ở bài 2, 3 dễ nghĩ "nơi nào cũng thế" và chạm Đúng. Bé áp ý chính một hôm nay để bác câu nói. Câu chỉ kiểm một việc: mọi nơi có cùng bốn mùa không.
-> Hình là hình ghép bốn mùa của bài 2 (đúng `_topic.md`): đúng vật được nói tới, không tự làm bằng chứng cho phía nào. Gợi ý trỏ tới nơi bé vừa học, không nói thẳng "hai mùa". Gợi ý EN đổi 26/11 (SK-070 lô 2): "Think of Ho Chi Minh City." → "Think of the south." (bốn từ; "the south, like Ho Chi Minh City" là chín từ, quá tám). Gợi ý VI giữ ("Em nghĩ tới miền Nam, như Thành phố Hồ Chí Minh nhé."): cùng ý miền Nam, thêm thành phố bé Việt Nam quen. Ví dụ "like Ho Chi Minh City" không còn được đọc; bé nghe "In the south" ở câu chính ô "Rainy season" và gặp hai ô "Rainy season", "Dry season" (cùng lời mời Chơi "Pick three things for the two seasons."), rồi tự bác câu "Every place…". Từ 26/11 (tester lô 2 Nên sửa 6) `fact` ô Rainy season không còn nói "two seasons", như cách làm ở #5/3, #6/4. Cần một clip EN mới (gợi ý).
-> `explanation_correct` là đúng câu `correction` ở `_topic.md`, đứng một mình được: "Every place has four seasons." → "The south has rainy and dry seasons.".
-> `feedback_true` không nhắc miền Bắc (bài 4 chỉ nói miền Nam); dùng ý "ấm quanh năm" của bài 6 ô South.
+> Hình là hình ghép bốn mùa của bài 2 (đúng `_topic.md`): đúng vật được nói tới, không tự làm bằng chứng cho phía nào. Gợi ý trỏ tới nơi bé vừa học, không nói thẳng "hai mùa". Bé gặp hai ô "Rainy season", "Dry season" (cùng lời mời Chơi "Pick three things for the two seasons."), rồi tự bác câu "Every place…". Từ 26/11 (tester lô 2 Nên sửa 6) `fact` ô Rainy season không nói "two seasons", như cách làm ở #5/3, #6/4. Lịch sử gợi ý: SK-070 lô 2 (26/11) đổi "Think of Ho Chi Minh City." thành "Think of the south."; SK-075 (27/11) đổi tiếp, chữ hiện hành và chỗ bé nghe ở dòng `>` SK-075 ngay dưới. (Viết lại 28/11 sau tester đợt 3: bản cũ dòng này nói bé nghe "In the south" ở câu chính, không còn đúng.)
+> `explanation_correct` là đúng câu `correction` ở `_topic.md`, đứng một mình được: "Every place has four seasons." → "Some places have rainy and dry seasons.".
+> SK-075 (27/11, G5): bốn câu thôi nói "miền Nam". Cũ: `hint` "Think of the south." · "Em nghĩ tới miền Nam, như Thành phố Hồ Chí Minh nhé."; `explanation_correct` "The south has rainy and dry seasons." · "Miền Nam có mùa mưa và mùa khô."; `explanation_wrong` "This is false. The south has two seasons." · "Câu này sai. Miền Nam có hai mùa."; `feedback_true` "In the south, it is warm all year." · "Ở miền Nam, trời ấm quanh năm.". Gợi ý mới trỏ tới câu chính ô "Rainy season" ("In warm places, heavy rain falls, then stops.") là bằng chứng, không nói "hai mùa". Bé nghe "Some places have spring, summer, autumn and winter." ở bài 2, rồi hôm nay gặp nơi ấm áp với hai ô mùa mưa, mùa khô, nên tự bác "Every place…" (DOK 2 giữ). `feedback_true` dùng ý "ấm quanh năm" của bài 6.
 > Brief dùng lại hình ghép không có dòng từ khoá (hình gốc là `[sơ đồ ghép ảnh]` toàn phần dùng lại); `validate` có thể cảnh báo `image_brief_keywords`, giữ lại có chủ ý.
-> [CẦN KIỂM] Miền Nam ấm quanh năm, chia mùa mưa và mùa khô.
+> [CẦN KIỂM] Nhiều nơi nhiệt đới (miền Nam Việt Nam, miền bắc nước Úc) ấm quanh năm, chia mùa mưa và mùa khô.
 
 ## Từ vựng
 

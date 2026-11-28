@@ -118,7 +118,7 @@
       "note": "Chép mục gốc `vocab.earthworm` ở discoverer/da-va-dat/the-nao-la-dat-tot (same_as không trỏ được sang nhóm tuổi khác); cùng ảnh, cùng giấy phép."
     },
     "tray.tray_spider": {
-      "same_as": "q4.q4_spider",
+      "same_as": "tray.tray_spider",
       "lesson": "goi-ten-va-nhom-dong-vat/con-trung-va-con-vat-nhieu-chan"
     },
     "tray.tray_cricket": {

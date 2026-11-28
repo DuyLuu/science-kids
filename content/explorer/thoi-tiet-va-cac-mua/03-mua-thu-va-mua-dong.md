@@ -20,7 +20,8 @@ en: I can name signs of autumn and winter.
 vi: Em kể được dấu hiệu của mùa thu và mùa đông.
 > Trạng thái: **nháp do AI soạn (content-editor), chưa duyệt.** Ngày 17/11/2026. Ticket SK-050. Mọi dòng `id:` để trống; chạy `ids` sau `_topic.md`, bài 1 và bài 2 (câu w1 trỏ bài 2).
 > Chủ đề mới, không bám Oak (`_topic.md` mục Nguồn). Ý lấy từ `signs-of-autumn`, `signs-of-winter`, `weather-in-autumn`, `weather-in-winter`, `day-length-in-winter`; viết lại bằng dấu hiệu miền Bắc Việt Nam; không chép câu, hình, câu quiz.
-> Bài core, chỉ nói miền Bắc ("Hanoi" · "Hà Nội"). Sửa `winter_means_snow` ở ví dụ một ô Học "Winter" và câu q6 (gắn key).
+> Bài core. Sửa `winter_means_snow` ở ô Học "Winter" (ảnh phố mùa đông không tuyết) và câu q6 (gắn key).
+> SK-075 (27/11, nháp AI, G1–G5): tên bài, Mục tiêu, ba ý chính vốn không nói miền hay Việt Nam, giữ nguyên. Bài thôi gắn với miền Bắc: mùa thu, mùa đông là của "những nơi có bốn mùa" (ý chính một bài 2). Chỗ duy nhất bé nghe "Hà Nội" là giải thích câu q6; nay nói ý chung "nhiều nơi mùa đông không có tuyết" (sửa luôn `correction` của `winter_means_snow` ở `_topic.md`). Ví dụ Việt Nam còn lại (lá bàng đỏ, ảnh phố Hà Nội, ví dụ không đọc: Trung thu, hoa sữa) đều đứng cạnh ví dụ nơi khác trong cùng ô (`fact` ô "Autumn", "Red leaves" dẫn nguồn cây vùng ôn đới; `fact` ô "Winter" nói sương mù chung).
 
 ## Ý chính
 1.en: Autumn is cool. Some leaves turn yellow.
@@ -30,7 +31,8 @@ vi: Em kể được dấu hiệu của mùa thu và mùa đông.
 3.en: Winter days are short. It gets dark early.
 3.vi: Mùa đông ngày ngắn. Trời tối sớm.
 > Từ cụ thể tới trừu tượng: điều nhìn thấy, cảm thấy ở mùa thu (trời mát, lá vàng), điều mình làm khi mùa đông lạnh (mặc áo ấm), rồi ý độ dài ngày (ngày ngắn, tối sớm). Không dạy vì sao ngày ngắn (Scientist #6).
-> [CẦN KIỂM] Miền Bắc mùa thu mát, trời trong; mùa đông lạnh; ở Hà Nội mùa đông trời tối sớm hơn rõ so với mùa hè.
+> [CẦN KIỂM] Ở những nơi có bốn mùa, mùa thu mát, mùa đông lạnh, ngày mùa đông ngắn hơn ngày mùa hè (ví dụ Hà Nội: trời tối sớm hơn rõ).
+> Ghép ý chính (theo `validate --key-points` 28/11): ý một ghép ô "Autumn" (chung `autumn`, `cool`), ý hai ghép ô "Winter" (chung `winter`, `cold`), ý ba ghép ô "Short days" (chung sáu từ). SK-075 không đổi chữ nào ở ba ý và bốn câu chính.
 
 ## Khởi động
 
@@ -518,17 +520,18 @@ image.alt.vi: Phố mùa đông trong sương mù
 answer: false
 hint.en: Look at the ground on this winter street.
 hint.vi: Em nhìn mặt đường trên phố mùa đông này nhé.
-explanation_correct.en: Hanoi winters are cold, without snow.
-explanation_correct.vi: Mùa đông Hà Nội lạnh nhưng không có tuyết.
-explanation_wrong.en: This is false. Hanoi is cold, but has no snow.
-explanation_wrong.vi: Câu này sai. Hà Nội lạnh nhưng không có tuyết.
+explanation_correct.en: Many places have cold winters with no snow.
+explanation_correct.vi: Nhiều nơi mùa đông lạnh mà không có tuyết.
+explanation_wrong.en: This is false. This winter street has no snow.
+explanation_wrong.vi: Câu này sai. Phố mùa đông này không có tuyết.
 feedback_true.en: Snow falls in far, very cold places.
 feedback_true.vi: Tuyết rơi ở những nơi rất lạnh và rất xa.
 > Câu misconception (`winter_means_snow`), bằng hình, DOK 2: bé còn nghĩ "mùa đông là có tuyết" (tranh, phim, thiệp) sẽ chạm Đúng. Bé áp điều đã học và nhìn ảnh phố mùa đông không tuyết. Từ SK-070 lô 2 ví dụ một ô "Winter" ("Hanoi is cold, but has no snow") không còn được đọc và cố ý không đưa vào `fact`: ở Học bé nghe mùa đông lạnh, có sương mù (không nói tuyết) và thấy phố không tuyết; câu này là suy luận từ ảnh, gợi ý trỏ mặt đường, giải thích dạy lại. Câu chỉ kiểm một việc: mùa đông có nhất thiết có tuyết không.
 > Hình là phố Hà Nội một sáng mùa đông trong sương mù, mặt đường ướt, không tuyết (ảnh đổi 18/11, không còn người): là bằng chứng nhìn thấy, không đẩy bé về phía misconception. Gợi ý trỏ tới mặt đường trong ảnh.
-> `explanation_correct` là đúng câu `correction` ở `_topic.md`, đứng một mình được: "Winter always brings snow." → "Hanoi winters are cold, without snow.".
+> `explanation_correct` là đúng câu `correction` ở `_topic.md`, đứng một mình được: "Winter always brings snow." → "Many places have cold winters with no snow.".
+> SK-075 (27/11, G5): `explanation_correct` cũ "Hanoi winters are cold, without snow." · "Mùa đông Hà Nội lạnh nhưng không có tuyết."; `explanation_wrong` cũ "This is false. Hanoi is cold, but has no snow." · "Câu này sai. Hà Nội lạnh nhưng không có tuyết." Hà Nội là ví dụ duy nhất của ý sửa; nay ý sửa nói chung, `explanation_wrong` trỏ ảnh (bằng chứng bé đang nhìn). Tám từ EN mỗi câu.
 > `feedback_true` nối với Bắc Cực của *Những nơi sống trên Trái Đất* bài một (nơi rất lạnh, rất xa), không nói Sa Pa để khỏi rối bé.
-> [CẦN KIỂM] Hà Nội không có tuyết; tuyết chỉ thỉnh thoảng ở núi cao phía Bắc.
+> [CẦN KIỂM] Hà Nội không có tuyết; tuyết chỉ thỉnh thoảng ở núi cao phía Bắc. Nhiều nơi có mùa đông lạnh mà không có tuyết (vùng cận nhiệt đới, ven biển ôn hoà, ví dụ Hà Nội, Hồng Kông).
 
 ## Từ vựng
 

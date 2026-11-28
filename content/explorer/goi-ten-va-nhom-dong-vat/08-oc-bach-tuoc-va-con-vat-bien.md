@@ -107,8 +107,8 @@ recall_from.lesson: goi-ten-va-nhom-dong-vat/con-vat-an-gi
 prompt.en: A buffalo eats meat.
 prompt.vi: Con trâu ăn thịt.
 image.brief: Dùng lại hình `w1_buffalo` ở bài `khung-long/trai-dat-rat-lau-ve-truoc`. Từ khoá tìm ảnh (EN): water buffalo drinking stream horns
-image.alt.en: A water buffalo
-image.alt.vi: Con trâu
+image.alt.en: A buffalo drinking at a stream
+image.alt.vi: Con trâu uống nước bên suối
 answer: false
 hint.en: Remember the Plant-eaters picture.
 hint.vi: Em nhớ lại ô Ăn thực vật nhé.
@@ -156,7 +156,7 @@ examples.3.vi: con mực bơi rất nhanh
 examples.4.en: a garden snail, too
 examples.4.vi: cả con ốc sên trong vườn
 > [CẦN KIỂM] Ốc, bạch tuộc, mực thuộc ngành thân mềm. Người Việt hay gọi "cá mực", nhưng mực không phải cá; chữ cho bé dùng "con mực".
-> Hình gốc, dùng lại ở câu q1, câu q5, từ `octopus`, thẻ thưởng.
+> Hình gốc, dùng lại ở giỏ "Soft body" và thẻ thưởng. Từ SK-071 đợt 4, câu q1, câu q5, từ `octopus` dùng ảnh bạch tuộc thứ hai (ảnh này dùng sáu chỗ, tối đa ba).
 
 #### group explore_spiny
 label.en: Spiny skin
@@ -180,7 +180,7 @@ examples.3.vi: hải sâm
 examples.4.en: most starfish have five arms
 examples.4.vi: phần lớn sao biển có năm cánh
 > [CẦN KIỂM] Sao biển, nhím biển, hải sâm thuộc ngành da gai; phần lớn sao biển có năm cánh, có loài nhiều hơn. Ô này không nói "sao biển không phải là cá", để câu q6 vẫn là suy luận.
-> Hình gốc, dùng lại ở câu q3, câu q5, câu q6, từ `starfish`.
+> Hình gốc, dùng lại ở giỏ "Spiny skin" và câu q6. Từ SK-071 đợt 4, câu q3, câu q5, từ `starfish` dùng ảnh sao biển thứ hai (ảnh này dùng sáu chỗ và hiện ba lần trong lượt).
 
 #### group explore_sponge
 label.en: Full of holes
@@ -205,7 +205,7 @@ examples.3.vi: bọt biển ăn những mẩu rất nhỏ trong nước
 examples.4.en: a kitchen sponge is not alive
 examples.4.vi: miếng mút rửa bát không phải vật sống
 > [CẦN KIỂM] như ý chính ba. Ví dụ bốn tách bọt biển thật khỏi miếng mút rửa bát (tiếng Anh cùng chữ "sponge").
-> Hình gốc, dùng lại ở món Chơi, câu q3, từ `sponge`.
+> Hình gốc, dùng lại ở câu q3, từ `sponge` (thẻ bọt biển bỏ khỏi kệ Chơi ở SK-071 đợt 4).
 
 #### group explore_jelly
 label.en: Jellyfish
@@ -239,77 +239,50 @@ term_keys: octopus, starfish, sponge
 
 ## Chơi
 
-> Bé chọn ba con không có xương sống; kệ có con thân mềm (bạch tuộc, ốc sên), da có gai (sao biển, nhím biển), thân đầy lỗ (bọt biển). Đạt khi khay có đủ ba con không xương sống, không cần mỗi nhóm một con (`fill_no_limit`, SK-072); con có xương sống bị từ chối, không lên khay.
-> Món bẫy: cá ngựa trông không giống cá nhưng là cá, có xương sống; cá heo sống dưới biển nhưng là động vật có vú (bài hai, bốn).
-> Sứa không có ở kệ (không thuộc ba nhóm của kệ). Nhãn `limit` "Has a backbone" · "Có xương sống" như bài bảy (lý do ghi ở bài bảy), màu `do_son` như mọi nhóm bẫy.
-> Kệ bảy món, toàn ảnh chụp.
+> Xếp vào giỏ (`sort_into_groups`, SK-071 bước 1, 27/11, nháp AI): bé xếp bốn con vào hai giỏ: thân mềm (ốc sên, con mực), da có gai (nhím biển, hải sâm). Thẻ sai không vào giỏ; xếp hết bốn thẻ là xong.
+> Dùng ngay ô "Soft bodies" và ô "Spiny skin": giỏ "Soft body" có ảnh bạch tuộc, giỏ "Spiny skin" có ảnh sao biển, đều là ảnh ô Học. Bé nhìn thân, nhìn da để xếp con vật khác cùng nhóm. Giỏ lấy lại việc xếp theo nhóm mà SK-072 làm yếu đi.
+> **Hai giỏ, không ba** (lệch luật "mỗi nhóm `required` thành một giỏ", có lý do): khay cũ có thêm nhóm "Full of holes" chỉ có một món là bọt biển. Bọt biển phải là thẻ của giỏ đó, mà không có ảnh giỏ nào khác bọt biển để làm ảnh mẫu (ảnh giỏ không được giống thẻ). Ý "bọt biển thân đầy lỗ" vẫn ở ô Học "Full of holes" và câu q3.
+> Thẻ đổi so với kệ cũ, để ảnh giỏ khác loài với mọi thẻ: bạch tuộc, sao biển thành ảnh giỏ (ảnh ô Học); thêm hai thẻ mới là con mực (thân mềm, `examples` ô "Soft bodies" có "a squid swims fast") và hải sâm có gai (da gai, `examples` ô "Spiny skin" có "a sea cucumber"). Hai ảnh mới, brief ở thẻ. App không đọc `examples` từ SK-070, nên đây là lần đầu bé nghe tên hai con này: bé xếp bằng điều nhìn thấy (thân mềm, da có gai), đúng ý chính một, hai.
+> **Bỏ hai món bẫy** (cá ngựa, cá heo; nhóm "Has a backbone"), theo Duy chốt 25/11. Ý "con biển có xương sống" của bẫy cũ đã có ở Quiz: câu q4 (con nào không có xương sống: cá heo là lựa chọn sai), q5 (con nào có xương sống: cá ngựa). Không cần đề xuất câu mới.
 
 ### tray
 id: 17510c64-5e7c-431f-b26b-d02c97fc44d6
-type: build_tray
+type: sort_into_groups
 version: 1
-prompt.en: Pick three animals with no backbone
-prompt.vi: Chọn ba con vật không có xương sống
-capacity: 3
-success_when: fill_no_limit
-messages.start.en: Pick three animals without a backbone.
-messages.start.vi: Em chọn ba con vật không có xương sống nhé.
-messages.balanced.en: Great! None of them has a backbone.
-messages.balanced.vi: Tuyệt! Không con nào có xương sống.
-messages.has_limited.en: That one has a backbone.
-messages.has_limited.vi: Con này có xương sống.
-> Lời nhắn `has_limited` đúng với cả hai món bẫy (cá ngựa, cá heo).
-> SK-072: bỏ `messages.full`, `messages.missing.*`. `start` cũ "Find a soft body, spiny skin and holes." nêu ba nhóm, đã đổi (cùng câu với bài bảy, dùng chung clip). `prompt`, `balanced` đúng với mọi khay ba con không xương sống nên giữ.
-> **SK-072, Chơi mất một phần ý chính:** khay không còn đòi đủ thân mềm, da có gai, thân đầy lỗ; bé chọn bạch tuộc, ốc sên, sao biển vẫn đạt. Ý "không có xương sống" (và bẫy cá ngựa, cá heo) còn nguyên. Chờ SK-071 (xếp vào giỏ).
+prompt.en: Put each animal in its basket.
+prompt.vi: Em xếp mỗi con vật vào đúng giỏ nhé.
+messages.start.en: Is its body soft or spiny?
+messages.start.vi: Thân nó mềm hay có gai nhỉ?
+messages.done.en: Great! None of them has a backbone.
+messages.done.vi: Tuyệt! Không con nào có xương sống.
+> `done` giữ chữ `balanced` cũ: cả bốn thẻ đều không có xương sống, nối ý xuyên suốt bài bảy, tám. `prompt` sáu từ, `start` sáu từ, `done` bảy từ.
 
 #### group tray_soft
 label.en: Soft body
 label.vi: Thân mềm
 color: vang_hoe
-role: required
+image.brief: Dùng lại hình `explore_soft`. Từ khoá tìm ảnh (EN): octopus on sea floor underwater
+image.alt.en: An octopus under the sea
+image.alt.vi: Con bạch tuộc dưới biển
 
 #### group tray_spiny
 label.en: Spiny skin
 label.vi: Da có gai
 color: nau_dat
-role: required
-
-#### group tray_holes
-label.en: Full of holes
-label.vi: Thân đầy lỗ
-color: cham
-role: required
-
-#### group tray_backbone
-label.en: Has a backbone
-label.vi: Có xương sống
-color: do_son
-role: limit
-
-#### item tray_octopus
-label.en: Octopus
-label.vi: Bạch tuộc
-group: tray_soft
-image.brief: Dùng lại hình `explore_soft`. Từ khoá tìm ảnh (EN): octopus on sea floor underwater
-image.alt.en: An octopus under the sea
-image.alt.vi: Con bạch tuộc dưới biển
-
-#### item tray_seahorse
-label.en: Seahorse
-label.vi: Cá ngựa
-group: tray_backbone
-image.brief: [ảnh] Một con cá ngựa bám đuôi vào cọng rong dưới nước, ảnh ngang, nhìn nghiêng, thấy cả con; không phải cá ngựa phơi khô, không có tay người, không có chữ. Từ khoá tìm ảnh (EN): seahorse underwater seagrass side view
-image.alt.en: A seahorse under the sea
-image.alt.vi: Con cá ngựa dưới biển
-> [CẦN KIỂM] Cá ngựa là cá, có xương sống, có vây. Hình gốc, dùng lại ở câu q4, câu q5.
-
-#### item tray_starfish
-label.en: Starfish
-label.vi: Sao biển
-group: tray_spiny
 image.brief: Dùng lại hình `explore_spiny`. Từ khoá tìm ảnh (EN): starfish on rock tide pool
 image.alt.en: A starfish on a rock
 image.alt.vi: Con sao biển trên tảng đá
+
+#### item tray_squid
+label.en: Squid
+label.vi: Con mực
+group: tray_soft
+image.brief: [ảnh] Một con mực ống còn sống bơi dưới nước biển xanh, ảnh ngang, nhìn nghiêng, thấy rõ thân mềm dài và các xúc tu; không phải mực ở chợ, trên đĩa hay phơi khô; không có thợ lặn, không có tay người, không có chữ. Ưu tiên ảnh NOAA trên Commons, không kèm logo. Từ khoá tìm ảnh (EN): squid swimming underwater side view
+image.alt.en: A squid in the sea
+image.alt.vi: Con mực dưới biển
+feedback.en: Look at its body. Any spines?
+feedback.vi: Em nhìn thân nó. Có gai không?
+> Ảnh mới (đợt 4). Chữ cho bé gọi "con mực", không gọi "cá mực" (bảng Tên gọi ở `_topic.md`). [CẦN KIỂM] Mực thuộc ngành thân mềm.
 
 #### item tray_snail
 label.en: Snail
@@ -318,23 +291,10 @@ group: tray_soft
 image.brief: [ảnh] Một con ốc sên bò trên lá xanh, ảnh ngang, nhìn nghiêng, thấy rõ vỏ xoắn và phần thân mềm thò ra cùng hai râu; không có tay người, không có chữ. Từ khoá tìm ảnh (EN): garden snail on leaf side view
 image.alt.en: A snail on a leaf
 image.alt.vi: Con ốc sên trên lá
-> Hình gốc, dùng lại ở câu q2, từ `mollusc`.
-
-#### item tray_dolphin
-label.en: Dolphin
-label.vi: Cá heo
-group: tray_backbone
-image.brief: Dùng lại hình `tray_dolphin` ở bài `goi-ten-va-nhom-dong-vat/dong-vat-co-vu`. Từ khoá tìm ảnh (EN): dolphin jumping out of sea NOAA
-image.alt.en: A dolphin jumping out of the sea
-image.alt.vi: Cá heo nhảy lên khỏi mặt biển
-
-#### item tray_sponge
-label.en: Sea sponge
-label.vi: Bọt biển
-group: tray_holes
-image.brief: Dùng lại hình `explore_sponge`. Từ khoá tìm ảnh (EN): sea sponge on reef holes
-image.alt.en: A sea sponge on a reef
-image.alt.vi: Bọt biển trên rạn san hô
+feedback.en: Look at the part out of its shell.
+feedback.vi: Em nhìn phần thò ra khỏi vỏ nhé.
+> Hình gốc, dùng lại ở câu q2, từ `mollusc` và các chủ đề khác.
+> `feedback` ốc sên chỉ vào phần thân thò ra (thấy được trong ảnh), không nói "mềm": vỏ ốc cứng, bé dễ xếp ốc vào giỏ "có gai".
 
 #### item tray_urchin
 label.en: Sea urchin
@@ -343,7 +303,21 @@ group: tray_spiny
 image.brief: [ảnh] Một con nhím biển đen gai dài nằm trên đá dưới nước nông, ảnh ngang, thấy cả con và các gai; không có tay người, không có chữ; không phải nhím biển đã tách vỏ để ăn. Từ khoá tìm ảnh (EN): sea urchin on rock underwater
 image.alt.en: A sea urchin on a rock
 image.alt.vi: Con nhím biển trên đá
+feedback.en: Look at the long points all over it.
+feedback.vi: Em nhìn những mũi nhọn dài khắp mình nó nhé.
 > [CẦN KIỂM] Nhím biển thuộc ngành da gai. Hình gốc, dùng lại ở câu q1, câu q4.
+
+#### item tray_sea_cucumber
+label.en: Sea cucumber
+label.vi: Hải sâm
+group: tray_spiny
+image.brief: [ảnh] Một con hải sâm còn sống nằm trên cát hay rạn đá dưới biển, ảnh ngang, nhìn từ trên xuống hoặc nghiêng, thấy rõ cả con và lớp da có nhiều gai nhọn hay u nhọn nổi lên (ví dụ hải sâm dứa *Thelenota ananas*); không phải hải sâm khô ở chợ hay trên đĩa; không có thợ lặn, không có tay người, không có chữ. Từ khoá tìm ảnh (EN): prickly sea cucumber Thelenota ananas reef
+image.alt.en: A sea cucumber with bumpy spines
+image.alt.vi: Con hải sâm có nhiều gai nhỏ
+feedback.en: Look closely at its bumpy skin.
+feedback.vi: Em nhìn kỹ lớp da sần của nó nhé.
+> Ảnh mới (đợt 4). [CẦN KIỂM] Hải sâm thuộc ngành da gai (như sao biển, nhím biển); nhiều loài có u, gai mềm trên da. Designer chọn loài thấy rõ gai bằng mắt. Không có ảnh hải sâm thấy rõ gai thì báo PM, đừng chọn ảnh hải sâm da trơn (bé không thấy "da có gai").
+> `feedback` bốn thẻ năm đến tám từ EN, chỉ chỗ cần nhìn (thân, gai, da), không gọi tên giỏ.
 
 ## Quiz
 
@@ -391,9 +365,10 @@ image.alt.vi: Con nhím biển trên đá
 correct: true
 label.en: octopus
 label.vi: bạch tuộc
-image.brief: Dùng lại hình `explore_soft`. Từ khoá tìm ảnh (EN): octopus on sea floor underwater
-image.alt.en: An octopus under the sea
-image.alt.vi: Con bạch tuộc dưới biển
+image.brief: [ảnh] Một con bạch tuộc khác ảnh ô "Soft bodies": bạch tuộc đang bơi hay đang len vào khe đá dưới nước, ảnh ngang, thấy rõ thân mềm và các xúc tu; khác góc, khác nền với ảnh ô Học (khác loài thì tốt); không có thợ lặn, không có tay người, không có chữ; không phải bạch tuộc ở chợ hay trên đĩa. Ưu tiên ảnh NOAA trên Commons, không kèm logo. Từ khoá tìm ảnh (EN): octopus swimming reef crevice underwater
+image.alt.en: An octopus by the rocks
+image.alt.vi: Con bạch tuộc bên khe đá
+> SK-077 phần C (đợt 4): ảnh mới, brief mới cho designer. Ảnh bạch tuộc của ô "Soft bodies" dùng sáu chỗ trong bài (tối đa ba); từ đợt 4 ảnh đó là ô Học, giỏ "Soft body", thẻ thưởng. Ảnh mới dùng ở câu này, câu q5 và từ `octopus`. Ảnh len vào khe đá khớp giải thích khi đúng ("can squeeze into small gaps").
 
 ### q2
 id: 85d58197-2210-4992-96c4-fb692fcf7887
@@ -447,9 +422,10 @@ feedback.en: A starfish has spiny skin, not holes.
 feedback.vi: Sao biển có da gai, không đầy lỗ.
 label.en: starfish
 label.vi: sao biển
-image.brief: Dùng lại hình `explore_spiny`. Từ khoá tìm ảnh (EN): starfish on rock tide pool
-image.alt.en: A starfish on a rock
-image.alt.vi: Con sao biển trên tảng đá
+image.brief: [ảnh] Một con sao biển còn sống khác ảnh ô "Spiny skin": sao biển màu khác (đỏ, cam hay xanh), nằm trên cát hay rạn đá dưới nước, ảnh ngang, nhìn từ trên xuống, thấy rõ các cánh và lớp da sần có gai nhỏ (khác loài thì tốt); không phải sao biển phơi khô làm đồ lưu niệm, không có tay người, không có chữ. Từ khoá tìm ảnh (EN): cushion sea star sand underwater
+image.alt.en: A starfish on the sand
+image.alt.vi: Con sao biển trên cát
+> SK-077 phần C (đợt 4): ảnh mới, brief mới cho designer. Ảnh sao biển ô "Spiny skin" dùng sáu chỗ trong bài và hiện ba lần trong lượt (câu này, q5, q6). Từ đợt 4 ảnh đó là ô Học, giỏ "Spiny skin", câu q6; ảnh mới dùng ở câu này, câu q5, từ `starfish`. Designer chọn ảnh khác brief thì ghi câu tả ảnh thật (luật 12).
 
 #### option q3_crab
 correct: false
@@ -477,7 +453,7 @@ explanation_correct.en: Yes! A sea urchin has spines, not bones.
 explanation_correct.vi: Đúng rồi! Nhím biển có gai, không có xương sống.
 explanation_wrong.en: The answer is the sea urchin. It has no backbone.
 explanation_wrong.vi: Đáp án là nhím biển. Nhím biển không có xương sống.
-> DOK 2: phân loại. Cá heo, cá ngựa sống dưới biển như nhím biển nhưng có xương sống. Bé phải nghĩ về xương bên trong, không chọn theo chỗ sống. Rà chữ tester 13/11 (N5): thay ếch (con quen) bằng cá ngựa (mới hôm nay, có xương sống thật), dọn đường cho câu q5. Ba con đều sống ở biển.
+> DOK 2: phân loại. Cá heo sống dưới biển như nhím biển nhưng có xương sống; cá vàng là cá, có xương sống. Bé phải nghĩ về xương bên trong, không chọn theo chỗ sống. Rà chữ tester 13/11 (N5): thay ếch (con quen) bằng cá ngựa, dọn đường cho câu q5. 28/11 (tester đợt 4 SK-071, luật ảnh 11): cá ngựa đổi sang cá vàng, lý do ở dòng `>` dưới lựa chọn `q4_goldfish`. Nay hai con biển (cá heo, nhím biển), một con nuôi trong bể (cá vàng).
 > Rà chữ tester 13/11 (n13): q4 "không có xương sống" và q5 "có xương sống" chỉ khác chữ "không"; không viết được dạng khẳng định giữ ý. Giữ q4 trước q5; đề xuất ios-dev ở Ghi chú cho dev.
 
 #### option q4_dolphin
@@ -498,15 +474,18 @@ image.brief: Dùng lại hình `tray_urchin`. Từ khoá tìm ảnh (EN): sea ur
 image.alt.en: A sea urchin on a rock
 image.alt.vi: Con nhím biển trên đá
 
-#### option q4_seahorse
+#### option q4_goldfish
 correct: false
-feedback.en: A seahorse has fins, like a fish.
-feedback.vi: Cá ngựa có vây, giống các loài cá.
-label.en: seahorse
-label.vi: cá ngựa
-image.brief: Dùng lại hình `tray_seahorse`. Từ khoá tìm ảnh (EN): seahorse underwater seagrass side view
-image.alt.en: A seahorse under the sea
-image.alt.vi: Con cá ngựa dưới biển
+feedback.en: A goldfish has a backbone, like all fish.
+feedback.vi: Cá vàng có xương sống, như mọi loài cá.
+label.en: goldfish
+label.vi: cá vàng
+image.brief: Dùng lại hình `tray_goldfish` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): goldfish aquarium plants side view
+image.alt.en: A goldfish in a tank
+image.alt.vi: Cá vàng trong bể
+> [CẦN KIỂM] Cá vàng là cá, có xương sống.
+> SK-071 sau tester đợt 4 (28/11, PM chốt, luật ảnh 11): lựa chọn cá ngựa đổi sang cá vàng. Bản cũ dùng một ảnh cá ngựa ở câu này (lựa chọn sai của "không có xương sống") và câu q5 (đáp án của "có xương sống"): cùng ảnh, cùng một điều, hỏi ngược nhau, nên bé trả lời q5 bằng cách nhớ q4. Câu vẫn đúng ý: cá vàng có xương sống, nên là lựa chọn sai; đáp án vẫn là nhím biển. Ảnh cá vàng đã có ở câu w2 ("A fish uses legs to swim.", hỏi cách bơi): hai lần trong lượt, hai điều khác nhau (cách bơi; xương sống), đạt luật 11. `feedback` tám từ EN, nói luôn mắt xích "cá thì có xương sống" mà câu q5 cần.
+> Cũ (lịch sử): `#### option q4_seahorse`, `feedback` "A seahorse has fins, like a fish." · "Cá ngựa có vây, giống các loài cá."; brief gốc ảnh cá ngựa nay chuyển xuống lựa chọn q5_seahorse.
 
 ### q5
 id: b4bcbbdd-53e2-4526-9293-d023badfcc93
@@ -524,7 +503,7 @@ explanation_correct.en: Yes! A seahorse has fins. It is a fish.
 explanation_correct.vi: Đúng rồi! Cá ngựa có vây nên là một loài cá.
 explanation_wrong.en: The answer is the seahorse. It is a fish.
 explanation_wrong.vi: Đáp án là cá ngựa. Cá ngựa là một loài cá.
-> DOK 2, ôn cả chủ đề: cá ngựa không giống cá chép, nhưng là cá (bài bốn), nên có xương sống (bài bảy). Gợi ý cho bé một mắt xích, bé phải tự nhận ra cá ngựa là cá. Cá ngựa là món bẫy ở phần Chơi.
+> DOK 2, ôn cả chủ đề: cá ngựa không giống cá chép, nhưng là cá (bài bốn), nên có xương sống (bài bảy). Gợi ý cho bé một mắt xích, bé phải tự nhận ra cá ngựa là cá. Từ SK-071 đợt 4 cá ngựa không còn ở kệ Chơi (bỏ bẫy); từ 28/11 cũng không còn ở câu q4 (đổi sang cá vàng, luật ảnh 11), nên câu này là lần đầu bé gặp cá ngựa. Câu vẫn giữ DOK 2: bé nhìn vây trên ảnh, nhận ra cá ngựa là cá, rồi nối với "cá có xương sống" (gợi ý, và `feedback` cá vàng ở q4 nếu bé chọn nhầm). Hai lựa chọn sai (bạch tuộc, sao biển) là hai con bé đã học hôm nay không có xương sống.
 
 #### option q5_octopus
 correct: false
@@ -532,9 +511,10 @@ feedback.en: An octopus has a soft body, no bones.
 feedback.vi: Bạch tuộc thân mềm, không có xương.
 label.en: octopus
 label.vi: bạch tuộc
-image.brief: Dùng lại hình `explore_soft`. Từ khoá tìm ảnh (EN): octopus on sea floor underwater
-image.alt.en: An octopus under the sea
-image.alt.vi: Con bạch tuộc dưới biển
+image.brief: Dùng lại hình `q1_octopus`. Từ khoá tìm ảnh (EN): octopus swimming reef crevice underwater
+image.alt.en: An octopus by the rocks
+image.alt.vi: Con bạch tuộc bên khe đá
+> SK-077 phần C (đợt 4): dùng ảnh bạch tuộc thứ hai (gốc ở câu q1).
 
 #### option q5_starfish
 correct: false
@@ -542,17 +522,20 @@ feedback.en: A starfish has spiny skin, no backbone.
 feedback.vi: Sao biển có da gai, không có xương sống.
 label.en: starfish
 label.vi: sao biển
-image.brief: Dùng lại hình `explore_spiny`. Từ khoá tìm ảnh (EN): starfish on rock tide pool
-image.alt.en: A starfish on a rock
-image.alt.vi: Con sao biển trên tảng đá
+image.brief: Dùng lại hình `q3_starfish`. Từ khoá tìm ảnh (EN): cushion sea star sand underwater
+image.alt.en: A starfish on the sand
+image.alt.vi: Con sao biển trên cát
+> SK-077 phần C (đợt 4): dùng ảnh sao biển thứ hai (gốc ở câu q3).
 
 #### option q5_seahorse
 correct: true
 label.en: seahorse
 label.vi: cá ngựa
-image.brief: Dùng lại hình `tray_seahorse`. Từ khoá tìm ảnh (EN): seahorse underwater seagrass side view
+image.brief: [ảnh] Một con cá ngựa bám đuôi vào cọng rong dưới nước, ảnh ngang, nhìn nghiêng, thấy cả con; không phải cá ngựa phơi khô, không có tay người, không có chữ. Từ khoá tìm ảnh (EN): seahorse underwater seagrass side view
 image.alt.en: A seahorse under the sea
 image.alt.vi: Con cá ngựa dưới biển
+> [CẦN KIỂM] Cá ngựa là cá, có xương sống, có vây.
+> Hình gốc (28/11): chuyển từ lựa chọn `q4_seahorse` (đã đổi sang cá vàng). Ảnh không đổi: designer đổi khoá mục ảnh `q4.q4_seahorse` thành `q5.q5_seahorse`, cùng ảnh (trước đó SK-071 đợt 4 đã đổi `tray.tray_seahorse` thành `q4.q4_seahorse`). Ảnh cá ngựa nay một chỗ trong bài.
 
 ### q6
 id: 451a8f93-876c-4769-8068-c8a9e2873490
@@ -586,9 +569,10 @@ term.en: octopus
 term.vi: bạch tuộc
 example.en: An octopus has eight arms.
 example.vi: Bạch tuộc có tám xúc tu.
-image.brief: Dùng lại hình `explore_soft`. Từ khoá tìm ảnh (EN): octopus on sea floor underwater
-image.alt.en: An octopus under the sea
-image.alt.vi: Con bạch tuộc dưới biển
+image.brief: Dùng lại hình `q1_octopus`. Từ khoá tìm ảnh (EN): octopus swimming reef crevice underwater
+image.alt.en: An octopus by the rocks
+image.alt.vi: Con bạch tuộc bên khe đá
+> SK-077 phần C (đợt 4): dùng ảnh bạch tuộc thứ hai (gốc ở câu q1).
 
 ### starfish
 id: 9045d4f1-2f26-4b78-a8ee-e3dcdc7c5dd6
@@ -597,9 +581,10 @@ term.en: starfish
 term.vi: sao biển
 example.en: A starfish lives in the sea.
 example.vi: Sao biển sống ở biển.
-image.brief: Dùng lại hình `explore_spiny`. Từ khoá tìm ảnh (EN): starfish on rock tide pool
-image.alt.en: A starfish on a rock
-image.alt.vi: Con sao biển trên tảng đá
+image.brief: Dùng lại hình `q3_starfish`. Từ khoá tìm ảnh (EN): cushion sea star sand underwater
+image.alt.en: A starfish on the sand
+image.alt.vi: Con sao biển trên cát
+> SK-077 phần C (đợt 4): dùng ảnh sao biển thứ hai (gốc ở câu q3).
 
 ### sponge
 id: 10006fcc-c492-41ee-8ddc-2b82dc45836f
@@ -658,14 +643,38 @@ image.alt.vi: Con bạch tuộc dưới biển
 - **Ảnh cần tìm (tám):** bạch tuộc dưới biển; sao biển trên đá; bọt biển trên rạn san hô; sứa trôi trong nước; ốc sên trên lá; nhím biển trên đá; cá ngựa bám rong; bãi biển vắng (câu q3).
 - **Ảnh khó:** bọt biển trông rõ là bọt biển (nhiều ảnh rạn san hô lẫn san hô, hải quỳ; chọn ảnh thấy rõ lỗ); bạch tuộc dưới nước không có thợ lặn; cá ngựa hoang dã (nhiều ảnh chụp ở bể thuỷ cung có kính phản chiếu).
 - **Dùng lại:** bài 7 (`explore_spiders`, `tray_ant`, `explore_crabs`), bài 4 (`q1`), bài 2 (`tray_dolphin`), bài 1 (`w1`, `tray_goldfish`), *Khủng long* (`w1_buffalo`), *Hô hấp* (`q3`).
-- **Màu** (rà chữ tester 13/11 N1: nhóm bẫy `do_son` như sáu bài trước): Học: thân mềm `vang_hoe`, da có gai `nau_dat`, thân đầy lỗ `cham`, sứa `gi_dong`. Chơi: thân mềm `vang_hoe`, da có gai `nau_dat`, thân đầy lỗ `cham`, có xương sống `do_son`.
+- **Ảnh mới (đợt 4), bốn ảnh** (brief ở chỗ gốc):
+  - con mực còn sống dưới biển (thẻ `tray_squid`);
+  - hải sâm có gai thấy rõ (thẻ `tray_sea_cucumber`);
+  - bạch tuộc thứ hai, len khe đá (lựa chọn `q1_octopus`, dùng lại ở q5, từ `octopus`);
+  - sao biển thứ hai, khác màu, trên cát (lựa chọn `q3_starfish`, dùng lại ở q5, từ `starfish`).
+- **Màn giỏ (SK-071, đợt 4):** giỏ "Soft body" là bạch tuộc của ô Học (thẻ: ốc sên, con mực), giỏ "Spiny skin" là sao biển của ô Học (thẻ: nhím biển, hải sâm). Ảnh giỏ khác loài với mọi thẻ và không giống thẻ nào; bạch tuộc và mực cùng thân mềm, có xúc tu, nhưng dáng khác hẳn (mực thân dài, có vây). Ảnh mực chọn con thấy rõ thân dài, không chụp từ phía xúc tu. Ba món bẫy và thẻ bọt biển bỏ khỏi kệ; khoá ảnh `tray.tray_seahorse` đổi thành `q4.q4_seahorse` (cùng ảnh). **28/11 (sau tester đợt 4):** lựa chọn q4 cá ngựa đổi sang cá vàng; khoá ảnh cá ngựa đổi tiếp `q4.q4_seahorse` → `q5.q5_seahorse` (cùng ảnh); thêm `q4.q4_goldfish` trỏ `tray_goldfish` bài một.
+- **Màu** (rà chữ tester 13/11 N1): Học: thân mềm `vang_hoe`, da có gai `nau_dat`, thân đầy lỗ `cham`, sứa `gi_dong`. Giỏ: thân mềm `vang_hoe`, da có gai `nau_dat`.
+- **Số chỗ dùng mỗi ảnh trong bài** (dự kiến theo brief, đợt 4; chốt sau `images check`):
+
+  | Ảnh (gốc) | Chỗ dùng trong bài | Số chỗ | Hiện trong lượt |
+  | --- | --- | --- | --- |
+  | `explore_soft` bạch tuộc | ô Học, giỏ "Soft body", thẻ thưởng | 3 | 0 |
+  | ảnh mới `q1_octopus` bạch tuộc len khe đá | q1_octopus, q5_octopus, từ `octopus` | 3 | 2 (q1 đáp án "thân mềm"; q5 lựa chọn sai của "có xương sống") |
+  | `explore_spiny` sao biển | ô Học, giỏ "Spiny skin", q6 | 3 | 1 |
+  | ảnh mới `q3_starfish` sao biển khác màu | q3_starfish, q5_starfish, từ `starfish` | 3 | 2 (q3 "thân đầy lỗ"; q5 "có xương sống") |
+  | `explore_sponge` bọt biển | ô Học, q3_sponge, từ `sponge` | 3 | 1 |
+  | `tray_snail` ốc sên | thẻ, q2, từ `mollusc` | 3 | 1 |
+  | `tray_urchin` nhím biển | thẻ, q1_urchin, q4_urchin | 3 | 2 (q1 lựa chọn sai của "thân mềm"; q4 đáp án "không có xương sống") |
+  | `q5_seahorse` cá ngựa (khoá gốc đổi từ `q4_seahorse` 28/11) | q5_seahorse | 1 | 1 |
+  | `tray_goldfish` cá vàng (bài một) | w2, q4_goldfish | 2 | 2 (w2 "cá bơi bằng chân"; q4 lựa chọn sai của "không có xương sống") |
+  | `explore_crabs` cua (bài bảy) | q1_crab, q3_crab | 2 | 2 (q1 "thân mềm"; q3 "thân đầy lỗ") |
+  | `explore_jelly` sứa | ô Học, từ `jellyfish` | 2 | 0 |
+  | `q3` bãi biển | q3 (bị ẩn), q4 (bị ẩn) | 2 | 0 |
+  | ảnh mới mực, hải sâm | thẻ | 1 mỗi ảnh | 0 |
+  | các ảnh còn lại (nhện, kiến, trâu, cá heo, ao làng, sân nhà, góc vườn) | một chỗ mỗi ảnh | 1 | ≤ 1 |
 
 ## Ghi chú cho dev
 
-- **Block và format:** Học `explore_groups` bốn nhóm + `word_list` (octopus, starfish, sponge). Chơi `build_tray` ba chỗ, ba nhóm `required`, một nhóm `limit`, bảy món. Khởi động `single_choice` (w1, hai lựa chọn), `true_false` (w2 Sai, w3 Sai). Quiz `single_choice` (q1, q3, q4, q5), `true_false` (q2 Đúng, q6 Sai). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`starfish_is_fish`).
+- **Block và format:** Học `explore_groups` bốn nhóm + `word_list` (octopus, starfish, sponge). Chơi `sort_into_groups` (SK-071 đợt 4): hai giỏ (`tray_soft`, `tray_spiny`), bốn thẻ, không món bẫy. Khởi động `single_choice` (w1, hai lựa chọn), `true_false` (w2 Sai, w3 Sai). Quiz `single_choice` (q1, q3, q4, q5), `true_false` (q2 Đúng, q6 Sai). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`starfish_is_fish`).
 - **q4 và q5 chỉ khác chữ "không"** ("Which animal has no backbone?" rồi "Which one has a backbone?"; rà chữ tester 13/11 n13): đề xuất ios-dev cho giọng đọc chậm hơn ở hai câu này hoặc nhấn chữ "no" · "không" (ví dụ chèn khoảng lặng ngắn trước chữ đó khi sinh giọng). Giữ thứ tự q4 trước q5.
 - **Khoá `q3`** (n16, không đổi): hình gốc bãi biển mang khoá của câu hỏi `q3` bài này (khoá câu theo luật `q1`…`q6`, không đổi tên được). Câu q4 trỏ `q3` không có `ở bài`; câu q5 trỏ `q3` ở bài `ho-hap/vi-sao-ta-phai-tho` (sân nhà). Designer lưu ý khi dựng `same_as`.
 - **Vị trí đáp án đúng:** hết hiệu lực 15/11 (SK-047, app xáo lựa chọn).
-- **Màn Chơi, ví dụ để kiểm (`fill_no_limit`, SK-072):** Bạch tuộc, Sao biển, Bọt biển → `balanced`; Bạch tuộc, Con ốc sên, Sao biển → `balanced` (không cần đủ ba nhóm); Con ốc sên, Nhím biển → `start`; kéo Cá ngựa hay Cá heo vào khay → bị từ chối, đọc `has_limited`, khay không đổi.
+- **Màn Chơi, ví dụ để kiểm (`sort_into_groups`, SK-071):** mở màn → `start`; Con ốc sên vào giỏ "Da có gai" → trượt về kệ, đọc `feedback` của ốc sên; Hải sâm vào "Da có gai" → nằm trong giỏ; xếp xong bốn thẻ → `done`.
 - **Syllabus:** bài mới, chưa có trong `content/syllabus.json`.
 - **Từ EN có thể ngoài Starters/Movers:** octopus, starfish, sponge, jellyfish, sea urchin, seahorse, squid, mollusc, spiny, sting.
