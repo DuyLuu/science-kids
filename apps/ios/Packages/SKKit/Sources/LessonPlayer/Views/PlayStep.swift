@@ -954,11 +954,17 @@ extension PlayStep {
 /// (the hand is hidden from VoiceOver; the mode is a gesture's numbers). Debug builds only.
 ///
 /// - `lesson.play.dragmode.<immediate|hold|unmeasured>`, its value the numbers behind it;
-/// - `lesson.play.hint.hand` while the hand shows, its value `tap` (first hint) or `tap,drag`.
+/// - `lesson.play.hint.hand` while the hand shows, its value `tap` (first hint) or `tap,drag`;
+/// - SK-071 (baskets): `lesson.play.sort.lit` while a basket is lit, its value the basket key
+///   (PM decision 10); `lesson.play.sort.refused` once a shelf cell has shown the folded corner
+///   of a wrong drop (SK-044), its value how many times so far (the 0.9 s flash itself is too
+///   short to poll). Both are pictures only, not in the accessibility tree.
 struct PlayProbe: View {
     let dragMode: PlayDragMode?
     let detail: String
     let hand: String?
+    var sortLit: String? = nil
+    var sortRefused: String? = nil
 
     static let isOn: Bool = {
         let arguments = ProcessInfo.processInfo.arguments
@@ -971,6 +977,12 @@ struct PlayProbe: View {
             marker("lesson.play.dragmode.\(dragMode?.name ?? "unmeasured")", value: detail)
             if let hand {
                 marker("lesson.play.hint.hand", value: hand)
+            }
+            if let sortLit {
+                marker("lesson.play.sort.lit", value: sortLit)
+            }
+            if let sortRefused {
+                marker("lesson.play.sort.refused", value: sortRefused)
             }
         }
         .allowsHitTesting(false)

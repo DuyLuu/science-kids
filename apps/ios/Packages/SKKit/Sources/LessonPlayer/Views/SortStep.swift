@@ -163,7 +163,8 @@ struct SortStep<Header: View>: View {
         .onAppear(perform: startHint)
         #if DEBUG
         .overlay(alignment: .topLeading) {
-            if PlayProbe.isOn { PlayProbe(dragMode: dragMode, detail: dragModeDetail, hand: hint.showing.flatMap { _ in handPoint == nil ? nil : "tap" }) }
+            if PlayProbe.isOn { PlayProbe(dragMode: dragMode, detail: dragModeDetail, hand: hint.showing.flatMap { _ in handPoint == nil ? nil : "tap" },
+                                         sortLit: litGroup, sortRefused: refusedCount > 0 ? "\(refusedCount)" : nil) }
         }
         #endif
     }

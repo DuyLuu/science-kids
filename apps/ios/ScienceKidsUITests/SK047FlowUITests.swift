@@ -865,6 +865,23 @@ final class SK047FlowUITests: XCTestCase {
             app.buttons["lesson.explorer.next"].firstMatch.tap()
             turns += 1
         }
+        // SK-071 (SK-074 đợt 4): Explorer #1 plays baskets: every card through its small basket.
+        if !lesson.sortCards.isEmpty {
+            XCTAssertTrue(element(app, playAnchor).waitForExistence(timeout: 10), "Chơi did not open (\(lesson.slug)); \(screenNow(app))")
+            if stopAtPlay { return }
+            for card in lesson.sortCards {
+                tapElement(app, "lesson.shelf.\(card.key)")
+                let mini = app.buttons["lesson.play.zoom.sort.\(card.group)"].firstMatch
+                XCTAssertTrue(mini.waitForExistence(timeout: 3), "small basket \(card.group) (\(lesson.slug))")
+                mini.tap()
+                XCTAssertTrue(app.buttons["lesson.shelf.\(card.key)"].firstMatch.waitForNonExistence(timeout: 3), "\(card.key) in its basket (\(lesson.slug))")
+                usleep(PlayDrag.settle)
+            }
+            let sorted = app.buttons["lesson.play.done"].firstMatch
+            XCTAssertTrue(sorted.waitForExistence(timeout: 5), "the baskets are not done (\(lesson.slug))")
+            sorted.tap()
+            return
+        }
         if lesson.trayRequired.isEmpty { return }
         XCTAssertTrue(element(app, playAnchor).waitForExistence(timeout: 10), "Chơi did not open (\(lesson.slug)); \(screenNow(app))")
         if stopAtPlay { return }
@@ -996,6 +1013,11 @@ struct Pack {
             return list["term_keys"] as? [String] ?? []
         }
         private var play: [String: Any]? { raw["play"] as? [String: Any] }
+        /// SK-071: the cards of a `sort_into_groups` Chơi and their baskets (empty for a tray).
+        var sortCards: [(key: String, group: String)] {
+            guard play?["type"] as? String == "sort_into_groups" else { return [] }
+            return (play?["items"] as? [[String: Any]] ?? []).map { ($0["key"] as? String ?? "", $0["group"] as? String ?? "") }
+        }
         var trayRequired: [String] {
             (play?["groups"] as? [[String: Any]] ?? []).filter { $0["role"] as? String == "required" }.compactMap { $0["key"] as? String }
         }

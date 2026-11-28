@@ -23,6 +23,13 @@ import Testing
         let directory = FileManager.default.temporaryDirectory.appendingPathComponent("PlayTrayPackTests-\(UUID().uuidString)")
         defer { try? FileManager.default.removeItem(at: directory) }
         let session = try packSession(lesson, presentation: .explorer, directory: directory)
+        // SK-071 bước 1 (SK-074 đợt 4, pack of 27/11): Explorer #1 plays baskets now, no tray.
+        // The tray checks below stay for a pack built before that.
+        if session.tray == nil {
+            let sort = try #require(session.sort, "\(lesson.slug): neither a tray nor baskets")
+            #expect(sort.groups.count == 2 && sort.items.count == 4, "baskets Six legs · More than six legs, 4 cards")
+            return
+        }
         let tray = try #require(session.tray)
         #expect(tray.capacity == 3)
         #expect(tray.groups.filter { $0.role.rawValue == "required" }.map(\.key) == ["tray_six", "tray_eight", "tray_lots"])
@@ -103,11 +110,12 @@ import Testing
                 }
             }
         }
-        #expect(trays == 131, "pack of 25/11 (SK-068): Discoverer #1–#10, 67 lessons")
+        // SK-074 đợt 4 (27/11): the 8 lessons of Explorer #1 play baskets (`sort_into_groups`), no tray.
+        #expect(trays == 123, "pack of 27/11 (SK-071 bước 1): 131 of SK-068 minus the 8 of Explorer #1")
         #expect(solarSystem == 8, "pack of 23/11 (SK-065): Discoverer #7 Hệ Mặt Trời, 8 lessons")
         #expect(ocean == 8, "pack of 23/11 (SK-066): Discoverer #8 Đại dương, 8 lessons")
         #expect(water == 7, "pack of 24/11 (SK-067): Discoverer #9 Nước đổi dạng, 7 lessons")
         #expect(rivers == 7, "pack of 25/11 (SK-068): Discoverer #10 Sông, hồ và vòng tuần hoàn nước, 7 lessons")
-        #expect(explorer == 64, "pack of 20/11 (SK-061): 10 Explorer topics written")
+        #expect(explorer == 56, "pack of 27/11: 64 Explorer lessons, the 8 of #1 on baskets")
     }
 }

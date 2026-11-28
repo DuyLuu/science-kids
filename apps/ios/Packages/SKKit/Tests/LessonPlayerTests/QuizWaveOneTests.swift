@@ -631,7 +631,9 @@ func packSession(_ lesson: Lesson, presentation: LessonPresentation, directory: 
         "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha": [2, 4, 3],
         "goi-ten-va-nhom-dong-vat/dong-vat-co-vu": [1, 2, 4],
         "goi-ten-va-nhom-dong-vat/chim-va-bo-sat": [1, 3, 4],
-        "goi-ten-va-nhom-dong-vat/co-the-cac-con-vat": [1, 4, 3],
+        // SK-074 đợt 4 (27/11, content-editor #1): `validate --key-points` gives the same rows.
+        "goi-ten-va-nhom-dong-vat/co-the-cac-con-vat": [4, 3, 1],
+        "goi-ten-va-nhom-dong-vat/con-trung-va-con-vat-nhieu-chan": [1, 2, 5],
         "goi-ten-va-nhom-dong-vat/con-vat-an-gi": [1, 2, 4],
         "sinh-vat-song-o-dau/vat-song-hay-khong-song": [1, 2, 4],
         "sinh-vat-song-o-dau/vat-song-nao-cung-cu-dong": [1, 2, 4],
@@ -642,7 +644,11 @@ func packSession(_ lesson: Lesson, presentation: LessonPresentation, directory: 
         "noi-song-tren-trai-dat/bac-cuc": [1, 3, 2],
         "noi-song-tren-trai-dat/nam-cuc": [1, 3, 2],
         "thoi-tiet-va-cac-mua/thoi-tiet-hom-nay": [2, 1, 3],
-        "thoi-tiet-va-cac-mua/mua-mua-va-mua-kho": [2, 1, 3],
+        // SK-075 (SK-074 đợt 3, 27/11): `mua-mua-va-mua-kho` now keeps 1, 2, 3 and left the
+        // table; three reworked lessons move (same rows as `validate --key-points`).
+        "thoi-tiet-va-cac-mua/mua-xuan-va-mua-he": [1, 2, 4],
+        "thoi-tiet-va-cac-mua/mua-lai-ve": [1, 4, 3],
+        "sinh-vat-song-o-dau/bao-ve-nhung-noi-song-nho": [1, 3, 4],
         "thoi-tiet-va-cac-mua/mua-thu-va-mua-dong": [1, 2, 4],
         "co-the-cua-em/bo-phan-ben-ngoai-co-the": [1, 2, 4],
         "co-the-cua-em/nam-giac-quan-cua-em": [1, 2, 5],
