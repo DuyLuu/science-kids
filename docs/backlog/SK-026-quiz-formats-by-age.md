@@ -121,6 +121,14 @@ Theo format:
   - chạm thẻ rồi chạm nhóm, như canvas `Explorer-Play`;
   - thẻ đặt sai nảy về chỗ cũ và linh vật đọc gợi ý;
   - đề xuất chấm: mỗi lần đặt sai là một lần thử, câu có điểm khi không đặt sai thẻ nào (đ). Chốt bằng test vector.
+  - *(28/11, PM, kết luận của [SK-071](SK-071-explorer-play-sort-into-groups.md) bước 1)* **Ở phần Chơi, `sort_into_groups` đã làm ở GĐ 0** (Duy chốt 25/11, hướng B). Nó thay khay `build_tray` ở Chơi Explorer. Mẫu 8 bài Explorer #1 xong 28/11, chờ Duy thử. 56 bài còn lại đổi ở đợt 10 của SK-074. Luật đã chốt cho Chơi:
+    - thẻ sai không bao giờ vào giỏ; thẻ đã vào giỏ thì khoá, không bỏ ra được;
+    - không món bẫy; 2–3 giỏ, 4–6 thẻ;
+    - sai hai lần (`max_tries`) thì giỏ đúng sáng;
+    - không tính sao, chỉ XP `xp_game_complete`;
+    - vector `sort-into-groups.json` 27 case.
+
+    Cách chấm "mỗi lần đặt sai là một lần thử" ở trên **chưa dùng**, vì Chơi không chấm. Dùng `sort_into_groups` trong **Quiz** Explorer vẫn để GĐ 2, chờ playtest mẫu #1. Khi làm thì dùng chung block và màn `SortStep`.
 
 Luật soạn câu Explorer (content-editor đưa vào TEMPLATE):
 - Trả lời được chỉ bằng cách nghe câu hỏi và nhìn hình: bé nhận ra đáp án bằng hình, không cần nghe tên các lựa chọn.

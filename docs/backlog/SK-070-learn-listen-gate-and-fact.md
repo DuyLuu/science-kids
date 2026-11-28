@@ -4087,3 +4087,55 @@ PM mở bài đối chiếu ngày 27/11.
    - Rồi `05`–`50`. Ba clip mới (Bay, Twinkle) phiên chính sẽ cắt thêm.
 2. **Commit lô 3 và lô 4.** Lô 4 gồm: `content/explorer/nui-song-va-bien/`, `bau-troi-ngay-va-dem/` (12 bài, hai `_topic.md`); `lon-len/04` và ảnh `explore_like` mới ở `content/images/explorer/lon-len/`; dòng `>` `cay-quanh-em/03`; `docs/backlog/SK-070-lo4-nguon.md`; ticket này, `docs/backlog/README.md`, `docs/tasks.md`. Anh xem `git status` vì cùng nhánh còn thay đổi của SK-073, SK-074 đợt 2.
 3. **#10 bài 3, bài 6** vẫn chờ anh trả lời SK-061. Nếu anh đổi bài thì content-editor soạn lại `fact` của bài đó.
+
+## Tester rà lại lô 4 (27/11, đợt 3)
+
+Việc theo SK-074 đợt 3 › tester, mục 2: rà hai câu `fact` đổi **sau** vòng tester lô 4 (#9/5 Bay EN + VI, #10/5 Twinkle EN). Chạy 27/11 khoảng 19:55–20:10, trên gói `content/.build/pack` build lúc 16:28 cùng ngày. **0 lỗi chặn, 0 lỗi; 1 góp ý** (`alt` ô Bay).
+
+### 1. Câu trong gói
+
+| Chỗ | Trong gói | Số từ EN | Trang (câu chính + `fact`, trần 15) |
+| --- | --- | --- | --- |
+| #9/5 `explore_bay` `fact` | "Over many years, waves can make bays." · "Qua rất nhiều năm, sóng biển có thể tạo nên vịnh." | 7 (≤ 8 ✓) | 8 + 7 = 15 ✓ |
+| #10/5 `explore_twinkle` `fact` | "Stars can look red or blue." · "Có ngôi sao trông hơi đỏ hay hơi xanh." (VI giữ) | 6 (≤ 8 ✓) | 6 + 6 = 12 ✓ |
+
+Khớp bảng mục 3. Hai chuỗi cũ **không còn** trong gói (`grep` "round, like a bowl" và "a little red or blue" trên cả `content/.build/pack`: 0 file).
+
+### 2. Ảnh ô Bay (mở ảnh thật trong gói)
+
+Asset `content/.build/pack/assets/36c81b87aa8c…f2f7a.jpg`, 1024×769, 127 KB (ngưỡng Explorer: không nhỏ).
+
+Thấy trong ảnh: nhìn từ trên cao; biển xanh thẫm chiếm nửa trái; **một mỏm đá dài, dốc, đỉnh phủ cỏ nhô ra biển**; bên phải là **vách đá vôi trắng**; giữa hai bên là **bờ cát cong ôm lấy một vùng nước nông màu ngọc**; vài chục người rất nhỏ trên bãi (không nhận ra mặt ai), một xuồng đỏ nhỏ. **Không có vịnh tròn như cái bát.** Xác nhận nhận dạng của tester lô 4 (bãi cạnh Durdle Door, không phải Lulworth Cove).
+
+- **Câu mới không trái ảnh (đạt).** Ảnh đúng kiểu bờ đá cứng còn lại thành mũi đất, đá mềm bị khoét thành vịnh — chính điều câu nói. Câu không chỉ trỏ ("this bay"), không gọi tên nơi, nên ảnh đổi sau cũng không phải viết lại. Lý do bỏ câu cũ (Nên sửa 1) được ảnh xác nhận lần nữa.
+- Câu vẫn **không lộ đáp án q3** ("Which one is a bay?"): `fact` nói vịnh hình thành thế nào, không nói nhìn thế nào.
+- **Góp ý 1 (nhẹ, giao designer ở SK-077 phần C đợt 10, nối tiếp việc đã ghi về chữ "hills"):** `alt` "Sea held by curving hills" · "**Biển nằm trong vòng đồi**" tả không đúng vật trong ảnh. Phần nhô ra là **mỏm đá dốc** (cỏ chỉ ở đỉnh) và **vách đá trắng**, không phải đồi; biển cũng không bị bao quanh, nó mở rộng ra phía trái. Bé dùng VoiceOver nghe `alt` này sẽ hình dung sai. Đề nghị đổi cả hai thứ tiếng, ví dụ "Sea curving in beside a rocky headland" · "Biển lượn vào cạnh mỏm đá".
+
+### 3. Clip mới (`afinfo` trên clip trong gói)
+
+| Clip | Thời lượng | Ghi chú |
+| --- | --- | --- |
+| #9/5 Bay `fact` EN | **3,02 s** | sinh mới trong lượt 16:25 |
+| #9/5 Bay `fact` VI | **4,06 s** | 11 âm tiết → **0,369 s mỗi âm tiết**, trong khoảng 0,20–0,45: clip không cụt |
+| #10/5 Twinkle `fact` EN | **2,23 s** | sinh mới; VI giữ clip cũ (3,05 s), đúng quyết định |
+
+Giọng đầu cả trang (tên ô + câu chính + `fact`), đo bằng clip:
+
+| Trang | EN | VI | Ước ở mục 7 |
+| --- | --- | --- | --- |
+| #9/5 Bay | 1,30 + 2,45 + 3,02 = **6,78 s** | 0,83 + 2,75 + 4,06 = **7,64 s** | 8,55 s (ước cao hơn thật 0,91 s) |
+| #10/5 Twinkle | 1,40 + 2,67 + 2,23 = **6,30 s** | 1,17 + 2,74 + 3,05 = **6,96 s** | 7,5 s (cao hơn thật 0,54 s) |
+
+Cả bốn đều xa trần 12 s và dưới mốc "48/48 trang ≤ 8,65 s" của lô 4, nên kết luận thời lượng của lô 4 **không đổi**. Lệch ước/thật cùng chiều và cùng cỡ với Góp ý 10 của lô 3 (phần cộng 0,4 s mỗi đoạn hơi rộng).
+
+### 4. Log Whisper
+
+Log lượt TTS sau lượt sửa: `…/scratchpad/pipeline/tts-l4b.log` (`nui-song-va-bien` 16:25:14–16:26:59, `bau-troi-ngay-va-dem` 16:26:59–16:28:25).
+
+- `nui-song-va-bien`: **sinh mới đúng 1 clip EN** ("Over many years, waves can make bays.", 3,0 s) và **1 clip VI** (4,1 s); dòng "Tự kiểm 1 clip VI (Whisper large-v3-turbo, 2 lượt nghe)… 1 clip × 2 lượt ASR, 2 cửa sổ". **Clip Bay VI mới không bị đánh dấu.** 18 dòng ⚑ của chủ đề đều là clip cũ dùng lại (Phan Xi Păng, Sa Pa, Mê Kông, Sơn Đoòng, diều, sóng…), không dòng nào là câu `fact` mới.
+- `bau-troi-ngay-va-dem`: sinh mới **1 clip EN** Twinkle (2,2 s), **không clip VI mới** — đúng "VI giữ". 52 dòng ⚑ là clip cũ.
+- **Góp ý 2 (cho lúc Duy nghe):** cũng trong log chủ đề #9, Whisper nghe **"sóng" thành "sống"** ở bốn clip khác (`"sóng"`, `"Sóng lớn vỗ vào đá."`, `"Sóng vỗ vào bãi biển."`, `"sóng luồn giữa các tảng đá"`). Câu Bay VI mới mở bằng cụm **"sóng biển"**; máy không đánh dấu (có ngữ cảnh), nhưng vì cả chủ đề có tiền lệ, clip này **nên nằm trong thư mục nghe** của Duy cùng hai clip kia — khớp với việc phiên chính đã nhận (mục 5 câu 1: "Ba clip mới (Bay, Twinkle) phiên chính sẽ cắt thêm").
+
+### 5. Kết
+
+Hai câu đổi sau tester lô 4 **đạt**: đúng gói, đúng số từ, không trái ảnh, clip mới đủ dài và qua tự kiểm. Còn lại: góp ý 1 (`alt` ô Bay, designer, đợt 10) và góp ý 2 (cắt clip Bay VI vào thư mục nghe, phiên chính).

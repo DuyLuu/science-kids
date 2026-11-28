@@ -189,7 +189,7 @@ Tên bài app lấy từ `content/syllabus.json` (group `explorer`, key `living-
 | 4 | Nơi sống của con vật | 4. Animal habitats | có |
 | 5 | Nơi sống của cây | 5. Plant habitats | có |
 | 6 | Những nơi sống nhỏ xíu | 6. Plants and animals in microhabitats | có |
-| 7 | Bảo vệ những nơi sống nhỏ | 7. Protecting microhabitats | có |
+| 7 | Con vật nhỏ cần gì (28/11, SK-075; tên cũ *Bảo vệ những nơi sống nhỏ*) | 7. Protecting microhabitats | có |
 
 Chỗ lệch với catalog:
 

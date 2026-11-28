@@ -81,6 +81,12 @@ Sườn là khung Year 1–6 của Oak, gom thành **3 nhóm tuổi**. Mỗi uni
   - `validate` 0 lỗi. **131 bài có `lesson_id`.**
   - Discoverer có **67 bài đã soạn** (#1–#10) và 30 bài chưa soạn (#11–#14). Trên bản đồ, "Sắp có" bắt đầu từ #11.
   - Pilot vẫn là 37 bài của #1–#6.
+- *28/11, đổi tên ba bài Explorer (PM chốt theo chế độ auto; [SK-075](docs/backlog/SK-075-explorer-g1-g5-and-template.md) G1–G5, [SK-071](docs/backlog/SK-071-explorer-play-sort-into-groups.md) bước 1). `content/syllabus.json` đã đổi. Slug, `id` và số bài giữ nguyên:*
+  - #9 bài 3: *Plains and rice fields* · *Đồng bằng và ruộng lúa* → **Plains · Đồng bằng** (G2, G5).
+  - #2 bài 7: *Protecting microhabitats* · *Bảo vệ những nơi sống nhỏ* → **What tiny animals need · Con vật nhỏ cần gì** (G3: bài nói con vật nhỏ cần gì, bỏ góc "bé bảo vệ"). Lệch tên lesson Oak `protecting-microhabitats`, đã ghi ở bài và `_topic.md`.
+  - #1 bài 1, chỉ tên VI: *Con vật nuôi trong nhà* → **Những con vật quen thuộc**, cho khớp tên EN Oak *Naming and grouping familiar animals*.
+
+  Số đếm không đổi. Bảng tên bài ở [syllabus-lessons.md](syllabus-lessons.md) đã sửa theo.
 
 ## 1. Ba nhóm tuổi & format bài học
 

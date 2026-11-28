@@ -1,6 +1,6 @@
 # SK-071 · Dạng Chơi dễ hơn cho Explorer: xếp vào giỏ (`sort_into_groups`) thay khay "mỗi nhóm một món"
 
-Trạng thái: in_progress (**27/11 lượt 3: PM nghiệm thu phần đợt 2, xem "Nghiệm thu PM đợt 2" cuối ticket; bước 1 còn nội dung #1 ở đợt 4 của SK-074 rồi Duy thử mẫu**) · Lịch sử: (Duy chốt 25/11: hướng B, bỏ món bẫy, làm mẫu Explorer #1 trước; xem "Quyết định đã ghi". 27/11: bước 1 phần máy và màn ở đợt 2, nội dung #1 ở đợt 4 của [SK-074](SK-074-update-old-lessons-to-template.md); bước 2 là đợt 10, chạy sau SK-075 G1–G5. 27/11: dev, tester, designer, ios-dev xong phần đợt 2, chưa chạy simulator; PM chốt `play_types` vào `rules.json` ở đợt 4, Quyết định 16–18) · Ngày: 2026-11-25 · Phụ trách: designer → dev, ios-dev → content-editor · Tester: tester
+Trạng thái: review (**28/11: PM nghiệm thu bước 1 trừ phần của Duy, xem "Nghiệm thu PM bước 1 (28/11)" cuối ticket. Chờ Duy thử mẫu #1 trên iPhone thật. Bước 2 (đợt 10 của SK-074) mở lại `in_progress` khi Duy thử xong**) · Lịch sử: (27/11 lượt 3: PM nghiệm thu phần đợt 2; Duy chốt 25/11: hướng B, bỏ món bẫy, làm mẫu Explorer #1 trước; xem "Quyết định đã ghi". 27/11: bước 1 phần máy và màn ở đợt 2, nội dung #1 ở đợt 4 của [SK-074](SK-074-update-old-lessons-to-template.md); bước 2 là đợt 10, chạy sau SK-075 G1–G5. 27/11: dev, tester, designer, ios-dev xong phần đợt 2, chưa chạy simulator; PM chốt `play_types` vào `rules.json` ở đợt 4, Quyết định 16–18) · Ngày: 2026-11-25 · Phụ trách: designer → dev, ios-dev → content-editor · Tester: tester
 Nguồn: Duy nhận xét 25/11 ("bắt chọn 3 đáp án, một con biết bay, một con biết đi, một con biết bơi, hơi khó cho 5–7 tuổi"); [SK-026](SK-026-quiz-formats-by-age.md) mục `sort_into_groups`; [SK-040](SK-040-ios-explorer-mode.md) dòng 34; [SK-043](SK-043-lesson-screens-picture-book.md) dòng 8; [SK-047](SK-047-quiz-system-wave-1.md) câu hỏi mở 4; [SK-059](SK-059-play-shelf-zoom-drag.md); `technical-plan.md` bảng block (dòng "Chơi · `sort_into_groups` · Explorer Chơi"); canvas `design/play-ui/project/Explorer-Play.dc.html`; [docs/quiz-system-proposal.md](../quiz-system-proposal.md) câu 5.
 
 ## Mục tiêu
@@ -171,25 +171,25 @@ Bước 1:
 - [x] **Vector:** `sort-into-groups.json` có ít nhất 12 ca và đủ các ca ở mục Phạm vi › tester. Swift `sortIntoGroups` qua 100% số ca. Chạy unit test SKKit trên iPhone 16 (chỉ máy đó). *(27 case; Swift 27/27; LessonEngine 24 test xanh trên iPhone 16, phiên chính 27/11. PM 27/11)*
 - [x] **Schema:** fixture `sort_into_groups` hợp lệ thì qua; fixture 4 giỏ, 1 giỏ hay 7 thẻ thì `validate` báo lỗi. Khay `build_tray` cũ ở Explorer chỉ cho cảnh báo `explorer_play_legacy`, `build` vẫn ra gói. *(content-schema 196/196; fixture mẫu sau lượt 2 qua `validate` 0 lỗi ở chủ đề Explorer; 64 cảnh báo `explorer_play_legacy`. PM 27/11)*
 - [x] **Luật Explorer:** bỏ `feedback` ở một thẻ, hoặc dùng ảnh giỏ trùng ảnh thẻ, thì `validate` báo lỗi đúng mã. *(tester đợt 2 dựng trên bản chép `goi-ten-va-nhom-dong-vat/01`: `sort_feedback_required`, `sort_image_required`, `sort_image_reused` hai kiểu, đúng dòng. PM 27/11)*
-- [ ] **Nội dung #1:** 8 bài của *Gọi tên và nhóm động vật* dùng `sort_into_groups`.
+- [x] **Nội dung #1:** 8 bài của *Gọi tên và nhóm động vật* dùng `sort_into_groups`. *(tester đợt 4: 8/8 bài, 35/35 thẻ có `feedback` ≤ 8 từ; phiên chính 28/11 sau lượt sửa: `validate` 0 lỗi, `explorer_play_legacy` 56, `check-pack` OK. PM 28/11)*
   - Mỗi bài có 2–3 giỏ và 4–6 thẻ; mọi thẻ có `feedback` ≤ 8 từ EN và không chứa tên đáp án.
   - `validate` 0 lỗi; `check-pack` OK.
-- [ ] **Chơi trên iPhone 16, bài `goi-ten-va-nhom-dong-vat/01`:**
+- [x] **Chơi trên iPhone 16, bài `goi-ten-va-nhom-dong-vat/01`:** *(`SK071RealLessonUITests.testPlayOnRealLesson` pass 28/11; dấu gấp góc đo bằng đầu dò `refused`. Duy vẫn thử trên máy thật. PM 28/11)*
   - Chạm con chim rồi chạm giỏ "Biết bơi": thẻ nảy về, linh vật đọc gợi ý của con chim; dấu phản hồi sai theo cách Explorer của SK-044.
   - Chạm lại con chim rồi chạm giỏ "Biết bơi" lần nữa: giỏ "Biết bay" sáng lên. Nhấc một thẻ khác chưa sai lần nào thì giỏ tắt sáng; nhấc lại con chim thì giỏ sáng lại (Quyết định 10, 27/11).
   - Xếp đúng hết các thẻ: hiện câu khen và mũi tên sang Quiz.
   - Chạm giỏ khi chưa nhấc thẻ: nghe câu nhắc.
-- [ ] **Sai không vào giỏ (luật cốt lõi):** trên bài `goi-ten-va-nhom-dong-vat/01` sau khi đổi (giỏ đi, bay, bơi; bỏ bẫy thì còn 4 thẻ: chó, mèo, vẹt yến phụng, cá vàng). Bài `sinh-vat-song-o-dau/02` kiểm lại ở bước 2.
+- [x] **Sai không vào giỏ (luật cốt lõi):** trên bài `goi-ten-va-nhom-dong-vat/01` sau khi đổi (giỏ đi, bay, bơi; bỏ bẫy thì còn 4 thẻ: chó, mèo, vẹt yến phụng, cá vàng). Bài `sinh-vat-song-o-dau/02` kiểm lại ở bước 2. *(`testWrongNeverGoesIn` pass 28/11. PM 28/11)*
   - chạm con mèo rồi chạm giỏ "Biết bay": con mèo không xuất hiện trong giỏ lúc nào, trượt về đúng chỗ cũ trên kệ;
   - kéo con mèo thả vào giỏ "Biết bay": kết quả như trên;
   - xếp đúng con mèo vào "Biết đi", rồi chạm con mèo trong giỏ: chỉ nghe tên, con mèo vẫn ở trong giỏ; giữ và kéo con mèo trong giỏ: không nhấc ra được;
   - không màn nào có câu "Hết chỗ rồi", "Em chạm vào để bỏ ra" hay nút bỏ ra.
-- [ ] **Kéo:** kéo một thẻ vào giỏ đúng thì thẻ được xếp; thả ra ngoài giỏ thì thẻ trượt về kệ, không đọc gợi ý, không có dấu sai, không tính lần sai (Quyết định 11, 27/11). Luật kéo và khoá chạm theo [SK-073](SK-073-play-tray-pick-button-and-drag.md) mục A, B, không theo "giữ 0,3 giây" cũ (sửa 27/11).
-- [ ] **Giảm chuyển động:** bật Reduce Motion thì thẻ về chỗ không nảy, giỏ sáng không nhấp nháy.
-- [ ] **VoiceOver:** mỗi thẻ đọc tên và có action "Xếp vào …" cho từng giỏ. Nhãn thẻ không lộ tên giỏ (đối chiếu SK-054). Thẻ đã vào giỏ không có action nào.
-- [ ] **iPad:** 3 giỏ và 6 thẻ vừa một màn, không phải cuộn.
-- [ ] **Không hỏng bài cũ:** một bài Explorer chưa đổi (ví dụ `cay-quanh-em/01`) vẫn chơi khay cũ tới Quiz. Một bài Discoverer vẫn dùng `build_tray` như trước.
-- [ ] **Tài liệu:** `technical-plan.md`, `content/TEMPLATE.md`, SK-026, SK-047 câu 4 đã ghi kết luận.
+- [x] **Kéo:** kéo một thẻ vào giỏ đúng thì thẻ được xếp; thả ra ngoài giỏ thì thẻ trượt về kệ, không đọc gợi ý, không có dấu sai, không tính lần sai (Quyết định 11, 27/11). Luật kéo và khoá chạm theo [SK-073](SK-073-play-tray-pick-button-and-drag.md) mục A, B, không theo "giữ 0,3 giây" cũ (sửa 27/11). *(`testDrag` pass 28/11. PM 28/11)*
+- [ ] **Giảm chuyển động:** bật Reduce Motion thì thẻ về chỗ không nảy, giỏ sáng không nhấp nháy. *(28/11: phần máy đo được đạt, `testReduceMotionIsImmediate` (thẻ về và vào ≤ 0,5 s). "Không nảy, không nhấp nháy" chỉ thấy bằng mắt: **Duy** kiểm khi thử mẫu)*
+- [ ] **VoiceOver:** mỗi thẻ đọc tên và có action "Xếp vào …" cho từng giỏ. Nhãn thẻ không lộ tên giỏ (đối chiếu SK-054). Thẻ đã vào giỏ không có action nào. *(28/11: nhãn giỏ và nút giỏ mini "Put in …" có assert trong XCUITest (`SK071SortUITests`, pass); thẻ đã xếp không có action: tester đọc code ở đợt 2; máy quét `alt` SK-054 trên #1: 0 dòng. Nghe bằng VoiceOver thật: **Duy**)*
+- [ ] **iPad:** 3 giỏ và 6 thẻ vừa một màn, không phải cuộn. *(**Duy** kiểm máy thật; bài 5 là bài 3 giỏ 6 thẻ. iPhone 16 đã vừa một màn, ảnh `sk071r-20-lesson5-baskets`)*
+- [x] **Không hỏng bài cũ:** một bài Explorer chưa đổi (ví dụ `cay-quanh-em/01`) vẫn chơi khay cũ tới Quiz. Một bài Discoverer vẫn dùng `build_tray` như trước. *(`testOldTrayLessonToQuiz` pass; khay Discoverer qua `SK047FlowUITests` và SK073. PM 28/11)*
+- [x] **Tài liệu:** `technical-plan.md`, `content/TEMPLATE.md`, SK-026, SK-047 câu 4 đã ghi kết luận. *(`technical-plan.md` B4.2 PM 27/11; `TEMPLATE.md` khung `sort_into_groups` content-editor đợt 4; SK-026, SK-040, SK-043, SK-047 câu 4 PM 28/11)*
 
 Bước 2:
 - [ ] Cả 64 bài Explorer dùng `sort_into_groups`, `validate` không còn cảnh báo `explorer_play_legacy`, `check-pack` OK.
@@ -357,6 +357,7 @@ OK: 225/225 case khớp bản cài tham chiếu                                 
   20. Nhãn VoiceOver có chèn tên nội dung: nhận cách của ios-dev (khung câu theo ngôn ngữ máy; tên đọc EN trước, rồi tên đang hiện nếu khác), dùng chung hàm `LanguageMode.spokenName`.
   21. Ba câu app của màn giỏ: nhận chữ chốt của content-editor; clip `ui-voice` đã sinh.
   22. Số máy báo của #1 sau SK-069 mục 9 thay bảng Quyết định 18 cho đợt 4.
+- **28/11 (PM, chế độ auto, nghiệm thu bước 1):** Quyết định 23–28 nằm ở "Nghiệm thu PM bước 1 (28/11)" mục 2: ba bài hai giỏ; ảnh giỏ không lấy từ ô Học (luật cho đợt 10); giỏ vịt và chó ở bài 5; giỏ sóng biển ở bài 2; tên VI #1/01; không thêm câu Quiz cho ý bẫy cũ.
 
 ## Câu hỏi còn mở
 
@@ -693,6 +694,37 @@ Chạy một lần. Log app (ios-dev chạy, iPhone 16): `/private/tmp/claude-50
 
 **Việc tester cần kiểm:** chạy lại lệnh `validate` trên (0 lỗi); ios-dev chạy `SortIntoGroupsModelTests` một lần.
 
+### Tester kiểm dev lượt 2 (27/11, đợt 3)
+
+Chạy một lần, 27/11 khoảng 20:10. Lúc chạy, `content/rules.json` **đã có** `play_types` (phiên chính thêm ở đợt 4).
+
+```
+npm --prefix tools/content-cli run validate -- \
+  packages/content-schema/fixtures/variants/explorer/an-uong-lanh-manh/topic.json \
+  packages/content-schema/fixtures/variants/play-sort-into-groups.json
+→ validate: 2 file (1 topic, 1 lesson) · nhóm explorer · 0 lỗi · 28 cảnh báo · luật content/rules.json · app 0.1.0   (exit 0)
+```
+
+28 cảnh báo = **25 `image_brief_keywords`** (brief cũ của bài mẫu thiếu "Từ khoá tìm ảnh (EN)"; brief ảnh giỏ mới `tray_carb` **có** từ khoá) + **3 `key_point_picture` `no_shared_words`** (ý 1, 2, 3, như bài mẫu gốc). **Không còn** `sort_image_reused`, `play_type_not_allowed`: khớp báo cáo của dev. `packages/content-schema` `npm test`: **196/196 pass** (chạy sau khi ghim ba case `key_point_warnings`, xem dưới).
+
+**Lỗi 1 (không chặn đợt 4, nhưng sửa trước khi content-editor chép mẫu): cả ba giỏ của fixture vẫn dùng ảnh cùng chủ thể với một thẻ của chính giỏ đó.**
+
+| Giỏ | `alt.en` ảnh giỏ | Thẻ cùng giỏ | `alt.en` thẻ |
+| --- | --- | --- | --- |
+| `tray_carb` | A bundle of ripe rice plants (bó lúa chín) | `tray_rice` | A bowl of rice (bát cơm) |
+| `tray_protein` | A fried egg (trứng ốp la) | `tray_egg` | Boiled eggs (trứng luộc) |
+| `tray_veg` | An orange and some vegetables (brief: "Quả cam sành bổ đôi đặt cạnh **bó rau muống** buộc lạt") | `tray_greens` | A plate of boiled water spinach (đĩa **rau muống** luộc) |
+
+- Bước tái hiện: `python3 -c` đọc `packages/content-schema/fixtures/variants/play-sort-into-groups.json`, in `play.groups[].image.alt.en`, `play.groups[].image.brief` và `play.items[].image.alt.en` theo `items[].group`.
+- Mong đợi: luật của designer và brief đợt 4 — "ảnh giỏ lấy từ ô Học, **khác loài với mọi thẻ** và không giống thẻ nào", để bé phải xếp theo *nhóm thức ăn* chứ không ghép hai hình giống nhau.
+- Thực tế: lúa ↔ cơm là cùng một cây; trứng ốp la ↔ trứng luộc là cùng một món; rau muống có mặt ở **cả hai** ảnh của giỏ rau. Lượt sửa 1 của dev mới gỡ được chỗ trùng *y hệt* (cùng `alt.en`), chưa gỡ chỗ *nhìn là giống*.
+- Vì sao máy không bắt: `sort_image_reused` chỉ so **cùng asset** hoặc **`alt.en` giống hệt nhau** (`tools/content-cli/src/validate/age-rules.ts:436`). Giống về chủ thể thì chỉ người thấy.
+- Đề nghị (dev chọn, không tự sửa): (a) đổi ảnh giỏ sang một món **không phải thẻ nào** — ví dụ giỏ Chất bột đường dùng củ khoai (chú ý `q3` đang có khoai lang), giỏ Chất đạm dùng miếng thịt hoặc hạt đậu, giỏ Rau quả dùng quả táo hay bó cà rốt; (b) nếu giữ, ghi lý do vào fixture và **viết thẳng vào brief đợt 4** rằng mẫu này không phải mẫu để chép phần ảnh giỏ. Cân nhắc thêm một cảnh báo máy (so danh từ chính của `alt.en` hoặc từ khoá brief của giỏ với từng thẻ) ở lượt dev sau; chưa có thì tiêu chí "ảnh giỏ khác mọi thẻ" của đợt 4 phải kiểm bằng mắt và ghi vào ticket.
+
+**Góp ý:** 25 cảnh báo `image_brief_keywords` là của bài mẫu cũ, không phải việc của SK-071; nhưng fixture này là mẫu cú pháp cho content-editor đợt 4, nên để nguyên thì người soạn dễ chép lại brief thiếu từ khoá. Thêm "Từ khoá tìm ảnh (EN): …" cho các brief trong fixture là việc nhỏ, làm cùng lượt sửa ảnh giỏ thì fixture sạch cảnh báo ảnh.
+
+**Ngoài ra (SK-069 Quyết định 12, làm cùng lượt):** đã ghim `derived.key_point_warnings` cho ba case còn lại của `packages/content-schema/test-vectors/key-point-pictures.json` — 004 (`no_shared_words` ý 0,1,2), 007 (ý 0), 013 (ý 1) — và sửa dòng `notes` tương ứng. `node test-vectors/tools/run-reference.mjs`: 225/225 case khớp, "**6 case ghim cảnh báo, khớp**"; `node test-vectors/tools/check-vectors.mjs`: OK, 9 file, 225 case, 0 lỗi; `npm test` của `content-schema`: 196/196.
+
 ## Content-editor màn giỏ (27/11) · ba câu app của `SortStep` *(nháp AI, chờ PM/Duy duyệt)*
 
 Trả lời mục "Nên sửa" 4 và 5 của tester đợt 2. Đã thêm ba khoá vào `content/ui-voice/strings.json` (đúng định dạng `science-kids/ui-voice-strings@1`, mỗi khoá có `ticket`, `note`, `en`, `vi`).
@@ -772,8 +804,669 @@ Chạy lại sau SK-069 mục 9 (`SK-069-canh-bao.tsv`, 27/11 lượt 2), chủ 
 
 `places_in_lesson` chạy lại sau khi đổi giỏ, vì ảnh giỏ lấy từ ô Học là thêm một chỗ dùng.
 
+## Dev (27/11, đợt 4 bước 1) · `play_types` trong `rules.json`, test
+
+Phiên chính đã thêm `play_types` vào `content/rules.json` (Explorer `["sort_into_groups"]`, Discoverer và Scientist `["build_tray"]`). Dev không sửa `content/`.
+
+**Đã làm** (`tools/content-cli`):
+- `test/rules.test.ts`: bảng `AUTHORING` thêm `play_types` cho ba nhóm, khớp `rules.json` mới; test mới "`PLAY_TYPES_BY_AGE` trùng `play_types` của `rules.json`" (bảng mặc định trong `src/validate/age-rules.ts` phải bằng khoá của `rules.json` ở cả ba nhóm, và có đúng ba nhóm). Nếu sau này đổi một bên mà quên bên kia, test đỏ.
+- Gộp cùng lượt: `images check` và `images fetch` nhận `--rules` (SK-069 mục 10, xem ticket đó). Hai sửa nhỏ còn lại của SK-069 mục 10 (pointer `option_and_card`, tóm tắt theo `reason`, TSV) và SK-076 B5 (đơn vị viết liền số) đã làm ở lượt dev 27/11 lượt 3, có trong commit `624d55f`.
+
+**Kết quả:**
+- `npm test` (`tools/content-cli`): **498/498 pass** (trước 497); `npm run typecheck` sạch.
+- `node tools/content-cli/src/cli.ts validate content` (từ gốc repo): 163 file markdown (21 chủ đề, 142 bài) · **0 lỗi · 290 cảnh báo** ở lần chạy đầu sau khi sửa. Lần chạy cuối: **0 lỗi · 289 cảnh báo**; chênh 1 do content-editor đợt 3 đang sửa `content/explorer/thoi-tiet-va-cac-mua/02-mua-xuan-va-mua-he.md` (dọn "Dùng lại hình"), không do lượt dev này (code validate không đổi). Explorer còn `build_tray` vẫn chỉ là cảnh báo `explorer_play_legacy` (không thành `play_type_not_allowed`).
+- `images check content/images/explorer/goi-ten-va-nhom-dong-vat` có và không có `--rules content/rules.json` ra cùng một dòng: 8 file · lệch khung 0 · `image_small` 9 · `image_reused` 24 (`places_in_lesson` 13, `option_and_card` 7, `twice_in_run` 4). `image_small` 9 thay vì 10 ở bảng mục 4 (có thể designer đã `--larger` một ảnh; dev không kiểm).
+- Không chạy `build`, `tts`, `check-pack` (phiên chính chạy).
+
+**File đã sửa:** `tools/content-cli/test/rules.test.ts`; (SK-069) `src/images/aspect-report.ts`, `src/images/check.ts`, `src/images/fetch.ts`, `src/cli.ts`, `README.md`, `test/aspect.test.ts`.
+
+## Content-editor bước 1 (đợt 4, 27/11) · giỏ cho 8 bài #1, máy báo của #1 *(nháp AI, chờ tester và PM)*
+
+Gộp ba việc trong một lượt mở bài (SK-074 đợt 4 bước 4): SK-071 bước 1 (giỏ), SK-077 phần C cho #1 (ảnh máy báo), SK-054 (`alt` máy quét). Chưa chạy lệnh nào (content-editor không chạy được); mọi số ở đây tính tay, phiên chính chạy `validate --key-points`, `images check` để chốt.
+
+**File đã sửa:** `content/explorer/goi-ten-va-nhom-dong-vat/01-con-vat-nuoi-trong-nha.md` … `08-oc-bach-tuoc-va-con-vat-bien.md` (8 bài), `_topic.md`; `content/TEMPLATE.md` (khung `sort_into_groups` ở mục C, đoạn "Chơi Explorer: xếp vào giỏ" sau "Luật khay", một chú thích ở khung mục B, một dòng ở mục A "Chỗ phải có `image`"; làm sau mốc "Mục B TEMPLATE xong 27/11" của SK-075). Không sửa `content/images/` (brief ảnh mới nằm trong bài, liệt kê ở mục 8). Không đổi id, không đổi `w1_lotus` của bài 1.
+
+### 1. Giỏ và thẻ từng bài
+
+`prompt` cả tám bài: "Put each … in its basket." · "Em xếp mỗi … vào đúng giỏ nhé." (bài 1 "pet", bài 2 "mammal", còn lại "animal"). Khoá block `tray` và id giữ nguyên, chỉ đổi `type`.
+
+| Bài | Giỏ · màu · ảnh giỏ | Thẻ (giỏ) | Bỏ (bẫy và thẻ cũ) | `start` · `done` |
+| --- | --- | --- | --- | --- |
+| 1 | Walks · Biết đi · `gi_dong` · trâu gặm cỏ (`explore_plants` bài 6); Flies · Biết bay · `vang_hoe` · cò bay (`tray_egret` *Hô hấp*); Swims · Biết bơi · `cham` · cá heo (`tray_dolphin` bài 2) | chó, mèo (đi); vẹt yến phụng (bay); cá vàng (bơi) | voọc, cò, cá sấu (bẫy) | How does each pet move? · Great! Pets can walk, fly or swim. |
+| 2 | On land · Trên cạn · góc vườn (`w1` bài 1); In the air · Trên trời · trời chiều (`w2`); In water · Dưới nước · ao làng (`q1` bài 4) | trâu (ảnh gặm cỏ), mèo; dơi; cá heo | chim sẻ, thằn lằn, cá vàng (bẫy) | Where does each mammal live? · Great! Mammals live in many places. |
+| 3 | Bird · Chim · `vang_hoe` · vịt (`explore_birds`); Reptile · Bò sát · `nau_dat` · cá sấu (`q1_reptiles` *Khủng long*) | chim sẻ, cò, chim cánh cụt; thạch sùng, rùa | dơi, ếch (bẫy) | Is it a bird or a reptile? · Great! Birds have feathers. Reptiles have scales. |
+| 4 | Fish · Cá · `cham` · cá chép (`explore_fish`); Amphibian · Lưỡng cư · `vang_hoe` · đàn nòng nọc (`explore_tadpoles`) | cá rô đồng, cá vàng; ếch, cóc | cá heo, thằn lằn, vịt (bẫy); cá chép (thành ảnh giỏ) | Is it a fish or an amphibian? · Great! You sorted fish and amphibians. |
+| 5 | No legs · Không có chân · `cham` · cá heo (`tray_dolphin` bài 2); Two legs · Hai chân · `vang_hoe` · vẹt yến phụng (`tray_parakeet` bài 1); Four legs · Bốn chân · `gi_dong` · voi (`explore_special`) | rắn, cá chép; gà mái, cò; mèo, ếch | ghế đẩu, vịt cao su (bẫy) | Count the legs on each animal. · Great! Not every animal has four legs. |
+| 6 | Plant-eater · Ăn thực vật · trâu gặm cỏ (`explore_plants`); Meat-eater · Ăn thịt · cò ngậm cá (`explore_meat`); Eats both · Ăn tạp · đĩa cơm (`explore_both`) | thỏ, voi (mới); cá sấu; vịt | tượng sư tử đá, cánh diều (bẫy); trâu, cò (thành ảnh giỏ); gà mái (để câu q4) | What does each animal eat? · Great! Animals eat different foods. |
+| 7 | Six legs · Sáu chân · `vang_hoe` · châu chấu (`explore_insects`); More than six legs · Nhiều hơn sáu chân · `gi_dong` · cuốn chiếu (`explore_millipedes`) | kiến, bướm; nhện, tôm | chim sẻ, thằn lằn (bẫy); cua (ảnh quá ba chỗ), cuốn chiếu (thành ảnh giỏ) | Count the legs on each one. · Great! Insects have six legs. Spiders have eight. |
+| 8 | Soft body · Thân mềm · `vang_hoe` · bạch tuộc (`explore_soft`); Spiny skin · Da có gai · `nau_dat` · sao biển (`explore_spiny`) | ốc sên, con mực (mới); nhím biển, hải sâm (mới) | cá ngựa, cá heo (bẫy); bạch tuộc, sao biển (thành ảnh giỏ); bọt biển (bỏ giỏ "Full of holes") | Is its body soft or spiny? · Great! None of them has a backbone. |
+
+Số giỏ · thẻ: bài 1 3·4, bài 2 3·4, bài 3 2·5, bài 4 2·4, bài 5 3·6, bài 6 3·4, bài 7 2·4, bài 8 2·4. Bài 5 là bài 3 giỏ 6 thẻ, dùng kiểm tiêu chí iPad. Bài 1 giữ đúng giỏ đi, bay, bơi và bốn thẻ chó, mèo, vẹt yến phụng, cá vàng của tiêu chí "Sai không vào giỏ".
+
+**`feedback`** (mỗi thẻ, 4–8 từ EN, chỉ chỗ cần nhìn hay việc cần làm, không nói đáp án, không gọi tên giỏ; VI dùng "nó" thay tên vì app vừa đọc tên thẻ). Câu dài nhất tám từ: bài 3 chim cánh cụt "Look! Does it have feathers and a beak?", bài 6 voi "What does it pick up with its trunk?", bài 8 ốc sên "Look at the part out of its shell.", nhím biển "Look at the long points all over it.". Đủ câu ở khối `### tray` từng bài.
+
+**Lệch luật "mỗi nhóm `required` thành một giỏ" (ba bài hai giỏ), lý do:**
+- Bài 3: khay cũ có "Bird that flies", "Bird that swims", "Reptile". Giỏ "Bird that swims" chỉ có chim cánh cụt, nên bé xếp được mà không cần biết chim cánh cụt là chim: ý `all_birds_fly` lại mất. Không có ảnh giỏ hợp lệ cho hai giỏ chim (ảnh ô Học là chim cánh cụt và vịt; chim sẻ, cò là thẻ). Gộp thành "Bird": chim cánh cụt phải vào cùng giỏ với chim sẻ, cò đang bay.
+- Bài 7: con tám chân duy nhất là nhện, mà nhện phải là thẻ; ảnh giỏ nhện với thẻ nhện là đúng ví dụ designer cấm (`x71-ipad`). Gộp "Eight legs" với "More than eight legs" thành "More than six legs": bé vẫn đếm chân, ranh giới hai giỏ vẫn là "côn trùng sáu chân, nhện không phải côn trùng" (câu q3).
+- Bài 8: nhóm "Full of holes" chỉ có bọt biển, cùng lý do. Ý "bọt biển thân đầy lỗ" còn ở ô Học và câu q3.
+
+**Ảnh giỏ không lấy từ ô Học (lý do ghi dòng `>` mục Chơi từng bài):** bài 1 (ô Học không có con bay, con bơi; ảnh trâu ô Học khuất chân sau), bài 2 (giỏ là nơi sống, dùng ảnh cảnh; ảnh voi dưới nước sẽ làm bé hiểu voi sống dưới nước), bài 3 giỏ "Reptile" (ảnh ô Học là thằn lằn, gần giống thẻ thạch sùng; cá sấu là con mà `fact` ô đó nói tới), bài 5 giỏ "No legs", "Two legs" (ảnh ô Học là thẻ). Sáu bài còn lại và giỏ "Four legs" bài 5 lấy ảnh ô Học. Đã xem bằng mắt theo brief: ảnh giỏ khác loài với mọi thẻ cùng bài và không giống thẻ nào (không chép kiểu chọn ảnh của fixture `play-sort-into-groups.json`). Cặp gần nhau nhất, nhờ tester xem trên ảnh thật: bài 4 giỏ cá chép với thẻ cá vàng, cá rô đồng (đều là cá, khác loài, khác dáng màu); bài 8 giỏ bạch tuộc với thẻ con mực (cùng thân mềm, có xúc tu; dáng khác).
+
+### 2. Ý chính SK-072 làm mất, và ý của bẫy cũ
+
+- **`all_birds_fly` (bài 3):** lấy lại: chim cánh cụt vào giỏ "Bird" (xem trên). `_topic.md` cập nhật `note` của misconception.
+- **Bài 6 (ba kiểu ăn, ý của cả bài):** lấy lại: ba giỏ ăn thực vật, ăn thịt, ăn tạp, ảnh giỏ là ảnh có thức ăn. Bỏ thẻ gà mái để câu q4 (gà ăn tạp) vẫn là DOK 2: bé xếp vịt, rồi tự suy sang gà.
+- Bài 1, 2, 4, 5, 7, 8 (mất một phần ở SK-072): giỏ lấy lại việc xếp theo nhóm (bảng trên).
+- **Ý phân biệt của bẫy cũ chưa có câu Quiz hỏi (đề xuất, không thêm câu):**
+  - Bài 5 "đồ vật có chân, đồ vật giống con vật thì không phải con vật" (ghế đẩu, vịt cao su). Đề xuất: không thêm câu ở #1; ý "vật sống, không sống" là bài 1 của *Sinh vật sống ở đâu?* (Explorer #2). Nếu PM muốn giữ ở bài 5 thì đổi lựa chọn sai của một câu `single_choice` sang ghế đẩu (ví dụ q6 "con nào có hai chân" thêm ghế đẩu bốn chân), làm ở đợt 10.
+  - Bài 6 "vật không sống thì không ăn" (tượng sư tử đá, cánh diều). Như trên, để *Sinh vật sống ở đâu?* bài 1 lo.
+  - Bài 1, 2, 3, 4, 7, 8: ý của bẫy đã có câu Quiz (ghi ở dòng `>` từng bài).
+
+### 3. Bảng hệ quả
+
+| Đổi | Ảnh hưởng | Đã xử lý |
+| --- | --- | --- |
+| Bỏ thẻ `tray_stool`, `tray_rubber_duck` (bài 5) | Hai khoá là hình gốc; `chuoi-thuc-an/01`, `co-the-cua-em/01`, `/02`, `lon-len/01` "Dùng lại hình" hai khoá này ở bài `co-the-cac-con-vat` | Brief gốc chép vào dòng `>` mục Chơi bài 5. **Designer giữ nguyên hai mục `tray.tray_stool`, `tray.tray_rubber_duck` trong `content/images/explorer/goi-ten-va-nhom-dong-vat/co-the-cac-con-vat.json`.** Đợt 10 (khi mở bốn bài kia) chuyển hình gốc sang một bài đang dùng. Nếu `validate` hay `images check` báo vì khoá không còn trong bài 5, phiên chính báo lại; content-editor không mở bài chủ đề khác |
+| Bỏ thẻ `tray_seahorse` (bài 8) | Hình gốc của q4_seahorse, q5_seahorse (chỉ trong bài 8) | Brief gốc chuyển sang `q4_seahorse`; designer đổi khoá mục ảnh `tray.tray_seahorse` → `q4.q4_seahorse` |
+| Bỏ thẻ `tray_stone_lion` (bài 6) | Hình gốc, không chỗ nào khác dùng | Designer bỏ mục ảnh được |
+| Thẻ giữ làm hình gốc cho chủ đề khác | `tray_goldfish` (bài 1), `tray_bat`, `tray_dolphin` (bài 2), `tray_sparrow`, `tray_penguin` (bài 3), `tray_perch` (bài 4), `tray_ant`, `tray_butterfly` (bài 7), `tray_snail` (bài 8) | Giữ nguyên khoá, brief, `alt` |
+| Câu chính ô "Backbone" bài 7 đổi | Khởi động ở `chuoi-thuc-an/01`, `sinh-vat-song-o-dau/04`, `/06`, `/07` trỏ vào bài 7 | Ý không đổi (chỉ thêm "along the back"); không cần sửa bài kia |
+| Ý chính bài 5, 6, 7 đổi chữ | Thẻ Tổng kết | Ý không đổi; xem mục 4 |
+| Bài 6 w2 đáp án cá sấu → thằn lằn | `_topic.md` bảng Khởi động | Đã sửa |
+| Bài 2 q4 mèo → mèo con; bài 5 q4 cá vàng → cá rô đồng; bài 7 q4 kiến → bướm | `answer:` và giải thích sai của ba câu | Đã sửa `answer`, khoá thẻ (`q4_kitten`, `q4_perch`, `q4_butterfly`), giải thích |
+| Bài 1, 4, 5, 6, 7, 8 đổi ảnh từ vựng, thẻ thưởng, hình câu hỏi | Câu ví dụ từ vựng | Đổi câu ví dụ khi ảnh đổi con vật: bài 1 `pet` (vẹt), `wild_animal` (cá sấu), bài 7 `arthropod` (tôm). Các chỗ khác cùng con vật, chỉ đổi ảnh |
+| `alt` ảnh trâu bên suối trong cả #1 | `_topic.md` dòng "Hình dùng chung" ghi `alt` của chủ đề | Đã sửa (mục 4) |
+| Tên VI bài 1 | `content/syllabus.json` | Phiên chính sửa (mục 7) |
+| `_topic.md` | Khuôn chung "Chơi", bảng "Phần Chơi tám bài", bảng "Hình dùng chung", `note` hai misconception, "Lệch so với sườn", "Còn mở" 4 | Đã sửa |
+| `fact` ô có câu chính đổi | Chỉ ô "Backbone" bài 7 | Kiểm theo luật SK-070: bảy từ, không trùng câu chính, không số, hợp ảnh. Không đổi `fact` |
+
+### 4. Máy báo của #1: đã sửa hay để lại
+
+**Ghép ý chính** (tính tay theo `tools/content-cli/src/validate/key-points.ts`; phiên chính in `validate --key-points` để chốt):
+
+| Bài | Máy báo | Sửa | Ghép sau sửa (tính tay) |
+| --- | --- | --- | --- |
+| 5 | `same_best_group`: ý 1, 2, 3 cùng ô "Special parts" | Ý 2 "Each body part has a job. Fins help fish swim." · "Mỗi bộ phận cơ thể làm một việc. Vây giúp cá bơi."; ý 3 "We can group animals by counting legs." · "Mình đếm chân để xếp nhóm các con vật." Ý 1 giữ | ý 1 → "Special parts" (2 từ); ý 2 → "Fins and tail" (4); ý 3 → "Legs" (2) |
+| 6 | `same_best_group`: ý 2, 3 cùng ô "Eat both" | Ý 2 "Herbivores eat only plants. Carnivores eat meat." · "Con vật ăn thực vật chỉ ăn cây cỏ. Con vật ăn thịt ăn các con vật khác." | ý 1 → "Different food" (4); ý 2 → "Plant-eaters" (3); ý 3 → "Eat both" (4) |
+| 7 | `no_shared_words`: ý 1, ý 3 | Không đổi ý (điều kiện 2 của SK-074). Câu chính ô "Backbone": "Many animals have a backbone along the back." · "Nhiều con vật có xương sống chạy dọc lưng." Ý 3 "many" → "lots of" (VI giữ) | ý 1 → "Backbone" (2: backbone, back); ý 2 → "Insects" (2); ý 3 → "Lots of legs" (2: lots, legs) |
+
+**`alt` (SK-054), cả tám dòng đã sửa:**
+
+| Bài · câu | Cũ | Mới |
+| --- | --- | --- |
+| 01 `w1_hat` | A conical hat · Chiếc nón lá | A hat with a pointed top · Chiếc nón lá có chóp nhọn |
+| 02 `w2_buffalo` (P1) | A water buffalo · Con trâu | A buffalo drinking at a stream · Con trâu uống nước bên suối |
+| 03 `q5_turtle` (P1) | `alt.vi` Con rùa đang bò | Con rùa đang đi |
+| 03 `q6_penguin` (P1) | `alt.vi` Chim cánh cụt đứng trên tảng đá | Con vật đen trắng đứng trên tảng đá |
+| 04 `q1_perch` (P1) | `alt.vi` Cá rô đồng dưới nước | Con rô đồng dưới nước |
+| 05 `q5_carp` (P1) | `alt.vi` Con cá chép đang bơi | Con chép dưới nước |
+| 06 `q3_buffalo` | A water buffalo · Con trâu | A buffalo drinking at a stream · Con trâu uống nước bên suối |
+| 06 `q6_grass` | Fresh green grass · Cỏ tươi | Thin green leaves in a glass box · Lá xanh mảnh trong hộp kính |
+
+Bốn dòng P1 chỉ sửa `alt.vi` như brief, trừ `w2_buffalo` (`alt_is_label` cả hai thứ tiếng đều nghèo nên đổi cả EN). Ảnh trâu bên suối: đổi `alt` ở mọi chỗ dùng trong #1 cho đồng bộ (bài 1 `explore_farm`, w2, từ `farm_animal`; bài 2 w2; bài 6 q1, q3, thẻ thưởng; bài 8 w3). Chỗ khác ngoài #1 ghi ở SK-054. Dòng `order`, `play` của máy quét không sửa (ngoài SK-054); các thẻ khay cũ bị báo (`tray_buffalo`, `tray_turtle`) nay đã đổi hoặc là thẻ giỏ, app đọc tên thẻ.
+
+**Ảnh (SK-077 phần C), 24 dòng `image_reused` của #1:**
+
+| Dòng máy báo | Sửa |
+| --- | --- |
+| 01 `explore_pets` 5 chỗ | q3 → ảnh mèo con (`q4`); từ `pet` → ảnh vẹt. Còn 3 |
+| 01 `explore_wild` 6 chỗ | bỏ thẻ voọc (bẫy); từ `wild_animal` → ảnh cá sấu; thẻ thưởng → ảnh voọc mới (brief). Còn 3 |
+| 02 `option_and_card` w2_buffalo/q4_buffalo | q4_buffalo → ảnh trâu gặm cỏ (`explore_plants` bài 6) |
+| 02 `tray_cat` 4 chỗ; `option_and_card` q1_cat/q4_cat | q4 thẻ mèo → mèo con (`q4_kitten`). Còn 3 |
+| 04 `explore_amphibians` 6 chỗ; `option_and_card` q1_frog/q4_frog | q4_frog, từ `amphibian`, thẻ thưởng → ảnh ếch đang kêu (brief). Còn 3 |
+| 04 `explore_tadpoles` 4 chỗ; `option_and_card` q3_tadpole/q4_tadpole | q4_tadpole, từ `tadpole` → ảnh nòng nọc có chân (brief). Còn 3, kể cả ảnh giỏ |
+| 05 `w1_cat` 4 chỗ, `twice_in_run` (w1, w2, q6) | w2 → ảnh mèo con. Còn 3 chỗ, 2 lần |
+| 05 `option_and_card` w1_goldfish/q4_goldfish | q4 thẻ cá vàng → cá rô đồng (`q4_perch`) |
+| 05 `twice_in_run` thằn lằn (q1, q3, q6) | q1 lựa chọn thằn lằn → con cóc (`q1_toad`). Còn 2 |
+| 06 `w2_croc` 4 chỗ, `twice_in_run` (w2, q3, q4) | w2 đáp án cá sấu → thằn lằn. Còn 3 chỗ, 2 lần |
+| 07 `explore_spiders` 6 chỗ; `option_and_card` q1_spider/q4_spider | q1 lựa chọn nhện → tôm; q4 thẻ nhện, từ `spider` → ảnh nhện thứ hai (brief). Còn 3 |
+| 07 `explore_crabs` 4 chỗ | bỏ thẻ cua. Còn 3 |
+| 07 `tray_ant` 4 chỗ; `option_and_card` q1_ant/q4_ant | q4 thẻ kiến → bướm. Còn 3 |
+| 08 `explore_soft` 6 chỗ | bỏ thẻ; q1, q5, từ `octopus` → ảnh bạch tuộc thứ hai (brief). Còn 3, kể cả ảnh giỏ |
+| 08 `explore_spiny` 6 chỗ, `twice_in_run` (q3, q5, q6) | bỏ thẻ; q3, q5, từ `starfish` → ảnh sao biển thứ hai (brief). Còn 3 chỗ, 1 lần |
+| 08 `explore_sponge` 4 chỗ | bỏ thẻ bọt biển. Còn 3 |
+
+Ảnh giỏ thêm chỗ dùng ở các ảnh khác; đã cân để không ảnh nào vượt ba chỗ (thêm các đổi: bài 4 từ `fish` giữ, bài 6 thẻ thưởng → ảnh trâu bên suối, từ `omnivore` → ảnh bàn tay em bé, bài 7 từ `arthropod` → ảnh tôm). Bảng "số chỗ dùng mỗi ảnh" ở Ghi chú cho hoạ sĩ từng bài (dự kiến; chốt sau `images check`).
+
+**Để lại, có lý do (kiểm bằng mắt "hai lần, hai điều khác nhau"):** mọi ảnh hiện hai lần trong lượt được ghi ở cột "Hiện trong lượt" của bảng từng bài. Một cặp gần một điều: bài 8 cá ngựa (q4 lựa chọn sai của "không có xương sống", q5 đáp án "có xương sống"). Giữ vì rà chữ tester 13/11 N5 cố ý đặt cá ngựa ở q4 để dọn đường cho q5, và đáp án q4 là nhím biển. Tester đợt 4 xem; thấy không đạt thì đổi lựa chọn q4 sang cá vàng (ghi ở câu q4).
+
+### 5. Chuỗi đổi (cho TTS)
+
+EN và VI, trừ khi ghi khác. `alt` không có clip (VoiceOver đọc), không liệt kê.
+- **Bài 1:** `title.vi`; `tray.prompt`, `messages.start`, `messages.done` (chữ `done` giống `balanced` cũ); `feedback` 4 thẻ; ví dụ từ `pet`, `wild_animal`.
+- **Bài 2:** `tray.prompt`, `start`, `done` (chữ `balanced` cũ); `feedback` 4 thẻ; q4 thẻ `q4_kitten` (label "kitten" · "mèo con"), `explanation_correct`, `explanation_wrong`.
+- **Bài 3:** `tray.prompt`, `start`, `done`; nhãn giỏ "Bird" · "Chim" (mới), "Reptile" · "Bò sát" (có sẵn); `feedback` 5 thẻ.
+- **Bài 4:** `tray.prompt`, `start`, `done`; `feedback` 4 thẻ; nhãn thẻ "Goldfish" · "Cá vàng" (có ở bài 1).
+- **Bài 5:** ý chính 2, 3; `tray.prompt`, `start`, `done` (chữ `balanced` cũ); `feedback` 6 thẻ; q1 lựa chọn `q1_toad` (label, `feedback`); q4 thẻ `q4_perch` (label "climbing perch" · "cá rô đồng"), `explanation_wrong`.
+- **Bài 6:** ý chính 2; w2 lựa chọn `w2_lizard` (label), `explanation_correct`, `explanation_wrong`; `tray.prompt`, `start`, `done` (chữ `balanced` cũ); thẻ "Elephant" · "Con voi"; `feedback` 4 thẻ.
+- **Bài 7:** ý chính 3 (chỉ EN); câu chính ô "Backbone"; `tray.prompt`, `start`, `done`; nhãn giỏ "More than six legs" · "Nhiều hơn sáu chân"; `feedback` 4 thẻ; q1 lựa chọn `q1_shrimp` (label, `feedback`); q4 thẻ `q4_butterfly` (label), `explanation_wrong`; ví dụ từ `arthropod`.
+- **Bài 8:** `tray.prompt`, `start`, `done` (chữ `balanced` cũ); thẻ "Squid" · "Con mực", "Sea cucumber" · "Hải sâm"; `feedback` 4 thẻ.
+
+### 6. Chữ VI nên nghe
+
+- Bài 1 tên "Những con vật quen thuộc".
+- Bài 5 ý chính 3 "Mình đếm chân để xếp nhóm các con vật."; ý chính 2 "Mỗi bộ phận cơ thể làm một việc. Vây giúp cá bơi."
+- Bài 6 ý chính 2 "Con vật ăn thực vật chỉ ăn cây cỏ. Con vật ăn thịt ăn các con vật khác." (hai chữ "ăn" liền nhau ở vế sau; nghe thử).
+- Bài 7 câu chính "Nhiều con vật có xương sống chạy dọc lưng."; nhãn giỏ "Nhiều hơn sáu chân".
+- Bài 8 "Hải sâm"; `feedback` nhím biển "Em nhìn những mũi nhọn dài khắp mình nó nhé."
+- Bài 6 `feedback` voi "Nó dùng vòi lấy gì để ăn nhỉ?", thỏ "Nó thích gặm gì nhỉ?" (câu ngắn, giọng hỏi).
+- Bài 2 `feedback` trâu "Em nhìn chân và móng của nó nhé." ("móng" nghe có rõ là móng chân không).
+
+### 7. Tên bài #1/01 (đề xuất, PM chốt theo chế độ auto)
+
+Tester: EN "Naming and grouping familiar animals" và VI "Con vật nuôi trong nhà" không cùng nghĩa. **Đề xuất: giữ EN, VI thành "Những con vật quen thuộc".**
+- EN là tên lesson Oak (memory "follow Oak": giữ đúng tên); `oak_lessons` của syllabus trỏ vào nó.
+- VI cũ chỉ nói thú cưng, mà bài có thú cưng, vật nuôi trong chuồng, động vật hoang dã. "Những con vật quen thuộc" khớp "familiar animals".
+- Bỏ vế "gọi tên và xếp nhóm" như bài 2–4 (EN "Naming mammals" · VI "Động vật có vú"); tên chủ đề đã có "Gọi tên và nhóm động vật".
+- Phương án khác (không chọn): đổi cả hai thành "Pets and wild animals" · "Thú cưng và động vật hoang dã" (khớp Mục tiêu, nhưng lệch tên Oak).
+- Đã sửa `## Tiêu đề` vi của bài (slug giữ). **Phiên chính sửa `content/syllabus.json`** (`naming-and-grouping-animals`, bài 1, `title.vi`). PM sửa `syllabus.md` nếu có tên VI ở đó.
+
+### 8. Brief ảnh mới cho designer (8 ảnh, brief đầy đủ ở chỗ gốc trong bài)
+
+| # | Bài · chỗ gốc | Ảnh | Dùng ở |
+| --- | --- | --- | --- |
+| 1 | 01 thẻ thưởng `douc_card` | voọc chà vá chân nâu thấy rõ đôi chân nâu đỏ, khác ảnh ô Học | thẻ thưởng |
+| 2 | 04 thẻ `q4_frog` | ếch trưởng thành đang kêu, phồng túi kêu, ở mép nước (thay thế: ếch ngồi trên lá sen) | q4, từ `amphibian`, thẻ thưởng |
+| 3 | 04 thẻ `q4_tadpole` | một nòng nọc đã mọc hai chân sau, đuôi còn dài | q4, từ `tadpole` |
+| 4 | 07 thẻ `q4_spider` | nhện nhỏ trên lá xanh, thấy rõ tám chân, không gây sợ | q4, từ `spider` |
+| 5 | 08 lựa chọn `q1_octopus` | bạch tuộc khác ảnh ô Học, len khe đá hay đang bơi | q1, q5, từ `octopus` |
+| 6 | 08 lựa chọn `q3_starfish` | sao biển khác màu, trên cát | q3, q5, từ `starfish` |
+| 7 | 08 thẻ `tray_squid` | con mực còn sống bơi dưới biển, thấy thân dài | thẻ giỏ |
+| 8 | 08 thẻ `tray_sea_cucumber` | hải sâm thấy rõ gai (ví dụ hải sâm dứa); không có thì báo PM, đừng chọn hải sâm da trơn | thẻ giỏ |
+
+Việc file chọn ảnh (designer, `content/images/explorer/goi-ten-va-nhom-dong-vat/*.json`):
+- thêm mục ảnh giỏ `tray.<khoá giỏ>` cho 20 giỏ (đều "Dùng lại hình", không ảnh mới), khung `tray_item` 1:1;
+- trỏ lại các chỗ đổi ảnh (bảng mục 4 và dòng `>` "SK-077 phần C" trong bài);
+- đổi khoá `tray.tray_seahorse` → `q4.q4_seahorse`;
+- giữ `tray.tray_stool`, `tray.tray_rubber_duck` (mục 3);
+- mục ảnh của các thẻ đã bỏ thì bỏ được, trừ khi máy báo cần;
+- kiểm các điều ảnh giỏ phải thấy: trâu gặm cỏ thấy bốn chân (bài 1 giỏ, bài 2 thẻ); vẹt thấy hai chân, voi thấy bốn chân (bài 5; phương án thay ghi dưới giỏ); ảnh ao bài 2 cắt lấy mặt nước; ảnh cò ngậm cá, trâu gặm cỏ cắt vuông còn thấy thức ăn (bài 6).
+
+### 9. Còn chưa chắc
+
+- Chưa chạy `validate`: cú pháp khối mới theo README "Đọc markdown" và fixture; khoá `messages.done` mới, nhãn giỏ, `feedback` có thể còn lỗi gõ. Số ghép ý chính và số chỗ dùng ảnh là tính tay; máy dùng ảnh thật (vd gà mái bài 5 có hai ảnh), có thể lệch bảng.
+- `validate` hay `images check` có báo gì khi khoá `tray_stool`, `tray_rubber_duck` không còn trong bài 5 mà chủ đề khác còn trỏ tới hay không: chưa biết.
+- Ba bài hai giỏ và ảnh giỏ không từ ô Học ở bài 1, 2, 3, 5: lệch brief có lý do; PM xem.
+- Hải sâm "da có gai": [CẦN KIỂM], phụ thuộc ảnh designer tìm được.
+- Bài 8 cặp cá ngựa q4/q5 (mục 4).
+- Bài 1 giỏ "Flies" dùng ảnh cò bay, cũng là đáp án câu q5 (con nào tự tìm thức ăn); ảnh giỏ không nói gì về thức ăn, nên tính là không lộ. Tester xem.
+
+## Designer bước 5 (đợt 4, 27/11) · ảnh giỏ, 8 ảnh mới, máy báo ảnh của #1
+
+**File đã sửa:** 8 file `content/images/explorer/goi-ten-va-nhom-dong-vat/*.json`; cache `content/.images/` (17 ảnh mới xử lý). Không sửa `.md`, không chạy build, tts.
+
+**Lệnh:** `images fetch content/images/explorer/goi-ten-va-nhom-dong-vat` (191 ảnh, 17 tải mới, 0 lỗi); `images check content/images`: #1 **0 cảnh báo** (`image_small` 0, `image_reused` 0, lệch khung 0; trước lượt này 13). Số toàn bộ ở SK-077 phần C.
+
+### 1. 8 ảnh mới (đều Wikimedia Commons, không ảnh Flickr cần kiểm tay)
+
+| # | Khoá | Ảnh | Tác giả | Giấy phép |
+| --- | --- | --- | --- | --- |
+| 1 | 01 `reward.douc_card` | [Pygathrix nemaeus 99593716](https://commons.wikimedia.org/wiki/File:Pygathrix_nemaeus_99593716.jpg): voọc hoang dã giữa tán lá | Long Vu | CC BY 4.0 |
+| 2 | 04 `q4.q4_frog` (+ `vocab.amphibian`, `reward.frog_card`) | [Dendropsophus microcephalus - calling male (Cope, 1886) 2](https://commons.wikimedia.org/wiki/File:Dendropsophus_microcephalus_-_calling_male_(Cope,_1886)_2.jpg): ếch cây đực phồng túi kêu, nhìn ngang, đủ bốn chân | Brian Gratwicke | CC BY 2.0 |
+| 3 | 04 `q4.q4_tadpole` (+ `vocab.tadpole`) | [Tadpole - Flickr - GregTheBusker](https://commons.wikimedia.org/wiki/File:Tadpole_-_Flickr_-_GregTheBusker.jpg): một nòng nọc có hai chân sau, đuôi dài, nhìn từ trên xuống | Greg Schechter | CC BY 2.0 |
+| 4 | 07 `q4.q4_spider` (+ `vocab.spider`) | [Oxyopes shweta 08065](https://commons.wikimedia.org/wiki/File:Oxyopes_shweta_08065.jpg): nhện linh miêu nhỏ trên lá xanh, rõ tám chân, không thấy nanh | Vengolis | CC BY 4.0 |
+| 5 | 08 `q1.q1_octopus` (+ q5, `vocab.octopus`) | [Octopus pacific](https://commons.wikimedia.org/wiki/File:Octopus_pacific.jpg): bạch tuộc bò len giữa rạn đá | NOAA's National Ocean Service | Public domain |
+| 6 | 08 `q3.q3_starfish` (+ q5, `vocab.starfish`) | [Protoreaster Nodosus](https://commons.wikimedia.org/wiki/File:Protoreaster_Nodosus.jpg): sao biển hồng gai đen trên cát | Jacintomacaraig (en.wikipedia) | Public domain |
+| 7 | 08 `tray.tray_squid` | [Bigfin Reef Squid 2](https://commons.wikimedia.org/wiki/File:Bigfin_Reef_Squid_2.jpg): mực ống bơi trên rạn san hô, thấy thân dài | Silke Baron | CC BY 2.0 |
+| 8 | 08 `tray.tray_sea_cucumber` | [Reef1104 - NOAA Photo Library](https://commons.wikimedia.org/wiki/File:Reef1104_-_Flickr_-_NOAA_Photo_Library.jpg): hải sâm dứa *Thelenota ananas*, **gai nhọn rõ khắp lưng** | David Burdick (NOAA) | Public domain |
+
+Xem bằng mắt cả 8 ảnh sau xử lý, đúng khung bé thấy: không người, tay, chữ, logo; đúng loài. Hải sâm thấy rõ gai nên không cần báo PM. Lệch brief nhỏ, không cần sửa chữ: ếch đang kêu ngồi trên lá khô (không có ảnh ếch đang kêu ở mép nước hợp lệ), `alt` "A frog calling by the water" nên thành "A frog calling" (content-editor xem). Sao biển ở thẻ 5:2 bị cắt đầu hai cánh trên dưới (ảnh nào cũng vậy ở khung này). Voọc: thấy rõ đùi và gối nâu đỏ, cẳng chân dưới khuất lá; ảnh voọc thấy trọn chân chỉ có ở sở thú.
+
+### 2. 20 ảnh giỏ (đều dùng lại ảnh có sẵn)
+
+Giỏ trên máy là khung ~93×74 (gần 4:3), nên phần lớn giỏ trỏ thẳng ảnh 4:3 của ô Học. Ảnh 4:3 thấy trọn con vật hơn bản cắt vuông: trâu gặm cỏ thấy đủ bốn chân, voi thấy chân. Chỉ một mục mới là bản cắt lại: ao bài 2.
+
+| Bài | Giỏ → ảnh |
+| --- | --- |
+| 01 | walk → trâu gặm cỏ (`con-vat-an-gi` explore_plants) · fly → cò bay (đổi tên mục `tray.tray_egret`, thẻ đã bỏ) · swim → cá heo (`dong-vat-co-vu` tray_dolphin) |
+| 02 | land → hàng rào (`con-vat-nuoi-trong-nha` w1) · air → trời chiều (w2) · water → **mục mới**, chép `ca-va-luong-cu` q1, cắt lấy mặt ao |
+| 03 | bird → vịt (explore_birds) · reptile → cá sấu (q2) |
+| 04 | fish → cá chép (explore_fish) · amph → đàn nòng nọc (explore_tadpoles) |
+| 05 | none → cá heo · two → vẹt (`con-vat-nuoi-trong-nha` tray_parakeet) · four → voi (`dong-vat-co-vu` explore_big_small) |
+| 06 | plants → trâu gặm cỏ · meat → cò ngậm cá · both → đĩa cơm (ô Học, 4:3, thấy thức ăn) |
+| 07 | six → châu chấu · more → cuốn chiếu (ô Học) |
+| 08 | soft → bạch tuộc (explore_soft) · spiny → sao biển cam (q6) |
+
+**Xem bằng mắt giỏ với thẻ cùng bài:** mọi ảnh giỏ khác loài với mọi thẻ, không giống thẻ nào. Hai cặp content-editor nhờ xem:
+- Bài 4, cá chép (giỏ) với cá vàng (thẻ): cá chép xám bạc vảy to, nền tối; cá vàng đầu đỏ, thân trắng, đuôi voan. Không lẫn. Cá chép với cá rô đồng (thẻ) cũng khác màu, khác dáng.
+- Bài 8, bạch tuộc (giỏ) với mực (thẻ): bạch tuộc cam nâu trên nền cát xanh ngọc, đầu tròn, tám tay xoè; mực đỏ thân thon dài có vây, nền rạn san hô. Không lẫn.
+
+**Một cặp cần content-editor quyết (chỉ sửa được ở `.md`): bài 5 giỏ "Two legs".** Ảnh vẹt cắt vuông **không** thấy rõ hai chân: chỉ thấy lờ mờ một bàn chân bám dây thừng (ghi chú dưới giỏ yêu cầu báo). Đề xuất, theo thứ tự:
+1. Chim cánh cụt đứng trên đá (`tray_penguin` ở `chim-va-bo-sat`): thấy rõ hai chân, không giống gà mái hay cò (hai thẻ của giỏ). Ảnh này đã là thẻ q4 của bài 5, thành 2 chỗ, không thành cảnh báo. Nếu lo ảnh giỏ gợi ý câu q4 thì dùng phương án 2.
+2. Vịt `w1_duck`, phương án content-editor đã ghi (thấy rõ hai chân, nhưng gần gà mái).
+
+Đổi thì content-editor sửa `image.brief`, `alt` của `#### group tray_two`; designer đổi một dòng `same_as`. Hiện file ảnh vẫn trỏ vẹt, đúng brief đang có.
+
+### 3. Trỏ lại ảnh, đổi khoá, giữ, bỏ
+
+- Trỏ lại theo brief mới: 01 q3 (mèo con), `vocab.pet` (vẹt), `vocab.wild_animal` (cá sấu); 02 `tray_buffalo`, `q4_buffalo` (trâu gặm cỏ vuông, `co-the-cac-con-vat` q4_buffalo), `q4_kitten`; 05 w2 (mèo con), `q1_toad`, `q4_perch`; 06 `w2_lizard` (mục mới, khung 17:10), `tray_elephant`, `vocab.omnivore` (mục mới: chỉ hai bàn tay, không thấy mặt em bé), `reward.buffalo_card` (trâu bên suối); 07 `q1_shrimp` (mục mới 5:2), `q4_butterfly`, `vocab.arthropod` (tôm).
+- **`tray.tray_seahorse` → `q4.q4_seahorse`:** khoá `q4.q4_seahorse` đã có sẵn với cùng ảnh, crop 5:2 đúng khung thẻ lựa chọn. Nếu đổi tên thật thì mục vuông 1:1 vào khung 5:2 sẽ lệch ×2,5 (cảnh báo lệch khung). Nên bỏ mục `tray.tray_seahorse` và ghi vào `note` của `q4.q4_seahorse` rằng đây là hình gốc. Kết quả như đổi khoá, chỉ khác crop.
+- **Giữ nguyên** `tray.tray_stool`, `tray.tray_rubber_duck` (bài 5). Cũng giữ các khoá không còn trong bài nhưng chủ đề khác trỏ tới: 01 `tray_douc`, `tray_croc`; 04 `tray_carp`, `tray_duck`; 06 `w2_croc`, `tray_buffalo`, `tray_kite`; 07 `q4_ant`; 08 `tray_starfish`.
+- Bỏ các mục của thẻ đã bỏ mà không chỗ nào trỏ tới: 02 `tray_sparrow`, `tray_lizard`, `tray_goldfish`, `q4_cat`; 03 `tray_bat`, `tray_frog`; 04 `tray_dolphin`, `tray_lizard`; 05 `q1_lizard`, `q4_goldfish`; 06 `tray_stone_lion`, `tray_hen`, `tray_egret`; 07 `q1_spider`, `tray_sparrow`, `tray_crab`, `tray_lizard`, `tray_millipede`; 08 `tray_dolphin`, `tray_sponge`. Hai mục được chuyển khoá: 07 orb weaver vuông `q4.q4_spider` → `tray.tray_spider`; 08 `tray.tray_octopus` → `reward.octopus_card`.
+
+### 4. Việc phải làm ngoài thư mục #1, **trước build** (designer không được sửa ở lượt này)
+
+Có bốn mục ở chủ đề #2 `sinh-vat-song-o-dau` dùng `same_as` trỏ đúng tên khoá của #1. Các khoá đó nay mang ảnh mới, nên bốn hình này đổi theo mà `alt` của chúng vẫn tả ảnh cũ. Trường hợp nặng nhất: voọc thành cá sấu. Cách sửa không làm đổi ảnh bé thấy: chép nguyên mục cũ (cùng `file_url`, cùng `crop`, nên ra cùng sha256). Lấy mục cũ bằng `git show HEAD:content/images/explorer/goi-ten-va-nhom-dong-vat/<bài>.json`.
+
+| File `content/images/explorer/sinh-vat-song-o-dau/…` | Mục | Đang trỏ | Ảnh đang ra (sai) | Sửa |
+| --- | --- | --- | --- | --- |
+| `noi-song-cua-cay.json` | `w1.w1_douc` | `con-vat-nuoi-trong-nha` `vocab.wild_animal` | cá sấu | chép mục `vocab.wild_animal` cũ (voọc, crop 2:1) của bản HEAD |
+| `vat-song-hay-khong-song.json` | `vocab.living_thing` | `ca-va-luong-cu` `vocab.amphibian` | ếch đang kêu | chép mục `vocab.amphibian` cũ (ếch nhìn thẳng, 2:1) của bản HEAD |
+| `nhung-noi-song-nho-xiu.json` | `tray.tray_spider` | `con-trung-va-con-vat-nhieu-chan` `q4.q4_spider` | nhện trên lá | đổi `same_as` thành `"tray.tray_spider"` (cùng bài; mục đó nay là đúng orb weaver vuông cũ) |
+| `noi-song-cua-con-vat.json` | `q1.q1_starfish` | `oc-bach-tuoc-va-con-vat-bien` `q3.q3_starfish` | sao biển hồng | chép mục `q3.q3_starfish` cũ (sao biển cam, 5:2) của bản HEAD |
+
+Sửa xong thì chạy lại `images fetch content/images/explorer/sinh-vat-song-o-dau` (ảnh đã có trong cache, không tải) và `images check`. Khi đó `sinh-vat-song-o-dau` trở về `places_in_lesson` 24 như trước. Đợt 10 (mở #2) có thể chọn giữ ảnh mới nếu hợp bài, nhưng phải sửa `alt` cùng lúc.
+
+### 5. Còn chưa chắc
+
+- Ảnh giỏ dùng ảnh 4:3 của ô Học. Chưa xem trên máy ở khung giỏ thật (~93×74, iPad lớn hơn); ios-dev hoặc tester mở bài 1, 5 để kiểm.
+- Bài 2 giỏ "In water": mặt ao phủ bèo tấm, nhìn nhỏ có thể giống bãi cỏ. Bản cắt đã giữ phần nước tối và khúc gỗ; tester xem trên máy. Không đạt thì dùng biển (`oc-bach-tuoc-va-con-vat-bien` q3, bãi biển vắng), cần content-editor đổi brief.
+
 ## Nguồn tham khảo ngoài
 
 - Vatavu, Cramariuc & Schipor (2015), *Touch interaction for children aged 3 to 6 years*, IJHCS 74: [dblp](https://dblp.org/rec/journals/ijmms/VatavuCS15.html), [bộ dữ liệu](https://raduvatavu.usv.ro/projects/ChildrenTouchInput).
 - Smith & Kemler (1977), về việc trẻ nhỏ xếp loại theo nét giống tổng thể: [PDF](https://cogdev.sitehost.iu.edu/labwork/smith_kemler1977.pdf).
 - Chiến lược xếp loại hai chiều theo tuổi (4–6, 6–8.5): [PMC3307002](https://pmc.ncbi.nlm.nih.gov/articles/PMC3307002).
+
+## ios-dev đợt 4 (28/11) · UI test bài thật #1/01, một lượt trên iPhone 16 (SK-074 đợt 4 bước 7, gộp chạy thử đợt 3)
+
+**Lượt 2 (28/11, sau khi âm thanh Mac chạy lại): ba tiêu chí bài thật đạt, xem mục 6.** Mục 1–5 dưới đây là lượt 1. Kết luận lượt 1: chưa đạt, lượt UI bị chặn bởi máy Mac. Unit chạy xong (3 test đỏ do dữ liệu test cũ, không do app). Lượt UI treo ngay test đầu vì âm thanh của máy Mac không chạy, nên **không tiêu chí UI nào có kết quả**. Không chạy lại (luật một lần); cần Duy sửa âm thanh máy rồi cho một lượt UI.
+
+### 1. Đã làm
+- **UI test mới** `apps/ios/ScienceKidsUITests/SK071RealLessonUITests.swift`, chạy trên bài thật `con-vat-nuoi-trong-nha` của gói nhúng (đọc khoá, tên, `feedback`, giỏ đúng từ `content/.build/pack`, không chép):
+  - `testPlayOnRealLesson` (Chơi trên iPhone 16): vẹt yến phụng vào "Biết bơi" thì nảy về, bong bóng in `feedback`, giọng đọc `feedback` (`debug.audio`), dấu gấp góc; sai lần 2 thì "Biết bay" sáng; mở và đóng mèo thì tắt sáng, mở lại vẹt thì sáng lại; chạm giỏ rỗng thì in và nghe câu `pick_first`; xếp đủ 4 thẻ thì có câu khen, mũi tên, vào Quiz.
+  - `testWrongNeverGoesIn` (Sai không vào giỏ): mèo qua giỏ mini "Biết bay", rồi kéo thả vào "Biết bay". Nhãn giỏ được đọc liên tục 1,5 s, không lúc nào có mèo, mèo về đúng khung cũ. Sau khi xếp mèo vào "Biết đi": chạm đĩa mèo trong miệng giỏ chỉ đọc tên (utterance `play.sort.basket.tray_walk.*`), giữ và kéo đĩa ra kệ thì không ra. Không có "Hết chỗ", "bỏ ra", "take it off", "Remove".
+  - `testDrag` (Kéo, bật chuyển động): thả ra ngoài giỏ 2 lần thì thẻ về chỗ, bong bóng không đổi, không dấu, không đọc `feedback`. Sau đó thả sai 1 lần thì chưa giỏ nào sáng, tức 2 lần thả ra ngoài không tính lần sai. Thả vào giỏ đúng thì thẻ vào giỏ.
+  - `testReduceMotionIsImmediate`: bật giảm chuyển động thì thẻ sai về ngay, thẻ đúng vào ngay (≤ 0,5 s).
+  - `testShotsLesson2And5`: chụp màn giỏ và tờ xem to của bài 2 ("In water") và bài 5 ("Two legs").
+  - `testOldTrayLessonToQuiz`: `cay-quanh-em/01` (`cay-moc-len-tu-hat`) chơi khay cũ tới Quiz.
+  - `testRound3TitlesAndWeather02`: chủ đề #9 dòng bài 3 là "Đồng bằng"/"Plains", không còn tên cũ; mở `thoi-tiet-va-cac-mua/02` tới Chơi.
+- **Đầu dò debug** (chỉ bản Debug, khi có `-SKPlayProbe YES`) trong `PlayProbe` (`PlayStep.swift`), `SortStep` truyền vào. Có hai đầu dò:
+  - `lesson.play.sort.lit`: giá trị là khoá giỏ đang sáng.
+  - `lesson.play.sort.refused`: số lần đã hiện dấu gấp góc. Dùng bộ đếm vì chớp 0,9 s quá ngắn để test bắt kịp.
+
+  Cả hai là phần tử vô hình, nằm ngoài nhãn VoiceOver của giỏ và thẻ. Bản Release không có. Cách này đóng được "Nên sửa 6" của tester đợt 2 bằng assert thay vì ảnh, khi lượt UI chạy được.
+
+### 2. `content-cli validate` trên bài thử iOS
+`node tools/content-cli/src/cli.ts validate apps/ios/TestContent/explorer/fixture-explorer-sort/topic.json apps/ios/TestContent/explorer/fixture-explorer-sort/01-fixture-explorer-sort-lesson.json` (đưa thư mục thì CLI báo "không có thư mục chủ đề nào", vì đây là JSON):
+- Kết quả: **0 lỗi · 31 cảnh báo**, gồm `image_brief_keywords` 24, `image_missing` 4, `key_point_picture` 3 (`no_shared_words`).
+- Đây là bài thử với ảnh giả, nên các cảnh báo này đúng như mong đợi và không chặn.
+
+### 3. Lượt chạy một lần trên iPhone 16 (`3E0435D8-…`)
+Build: `xcodebuild build-for-testing` exit 0. Log và kết quả: `/private/tmp/claude-501/-Users-buiduyluu-Documents-personal-science-kids/2e25a331-48c3-4725-8af8-ae524833a084/scratchpad/sk074-r4/` (`unit.log`, `unit.xcresult`, `ui.log`, `ui.xcresult`).
+
+**Unit** (exit 65):
+
+| Bộ | Kết quả |
+| --- | --- |
+| ScienceKidsTests | 98/98 pass |
+| ContentModelTests | 33/33 pass |
+| LessonEngineTests | 24/24 pass (`sort-into-groups` 27/27, vector tổng 184/184) |
+| ContentKitTests | 55/55 pass |
+| LessonPlayerTests | **193/196 pass, 3 fail** (10 issue). Pass gồm `KeyPointPicturesVectorTests` **14/14 case** (có 004, 007, 013 tester vừa ghim), `SortSessionTests`, `SortIntoGroupsModelTests`, `SpokenNameTests`, `UIVoiceStringsTests` |
+
+Không test unit nào bị skip. Ba test đỏ đều do số liệu chụp từ gói cũ, không do app:
+1. `PlayTrayPackTests.insectTrayBalancesWithOneOfEachRequiredGroup`: `session.tray` = nil, vì #1/07 nay là giỏ.
+2. `PlayTrayPackTests.everyPackTrayBalancesWithOneOfEachRequiredGroup`: số khay 123 ≠ 131 và Explorer 56 ≠ 64. Chênh đúng 8 bài #1 đã sang giỏ.
+3. `KeyPointPicturesTests.designerTableOnThePack`: 6 bài lệch bảng, số bài lệch 86 ≠ 83. Đó là `co-the-cac-con-vat` [4,3,1], `con-trung-va-con-vat-nhieu-chan` [1,2,5], `bao-ve-nhung-noi-song-nho` [1,3,4], `mua-xuan-va-mua-he` [1,2,4], `mua-mua-va-mua-kho` [1,2,3], `mua-lai-ve` [1,4,3]. Đối chiếu `validate --key-points` của content-cli cho 6 bài này thì ra **đúng từng ô như app**, tức bảng trong test đã cũ, còn bộ ghép không sai.
+
+**Đã sửa số liệu test sau lượt chạy, CHƯA chạy lại:**
+- `PlayTrayPackTests`: bài không có khay thì kiểm có giỏ 2·4; đổi số thành 123 và 56.
+- `QuizWaveOneTests.table`: cập nhật theo `--key-points`, bảng 86 dòng.
+- Chỉ qua `build-for-testing` (exit 0). Lượt sau phải chạy lại `LessonPlayerTests`.
+
+**UI** (SK071 cũ, SK071 bài thật, SK054, SK047), có watchdog 70 phút:
+- **Bị chặn, 0 kết quả dùng được.** Test đầu tiên (`SK047FlowUITests.testChartQuestionShowsItsBars`) treo 1019 s rồi fail với "Failed to get matching snapshots: Timed out while evaluating UI query". Test thứ hai cũng treo y như vậy. Phiên chính dừng lượt chạy (BUILD INTERRUPTED) và tắt simulator.
+- Nguyên nhân: attach `lldb` vào app thì thấy luồng chính kẹt trong `-[AVAudioPlayer play]` → `AudioQueueStart` → `AQMEIO_Base::AwaitIOCycle`, chờ chu kỳ IO của thiết bị âm thanh mà không bao giờ tới. Trên máy Mac, `afplay /System/Library/Sounds/Tink.aiff` cũng treo quá 15 s (rc 142). Như vậy **coreaudio của máy Mac đang kẹt**, không phải lỗi của app hay test. Loa mặc định là MacBook Pro Speakers, máy không gập.
+- Chưa test nào trong `SK071SortUITests`, `SK071RealLessonUITests`, `SK054ChoiceVoiceOverUITests` được chạy. Các tiêu chí "Chơi trên iPhone 16", "Sai không vào giỏ", "Kéo", "Giảm chuyển động", "Không hỏng bài cũ", cùng hai mục đợt 3 (tên bài #9/3, mở #5/02) đều **chưa kiểm**.
+- Ảnh chụp: **chưa có** (`…/sk074-r4/shots/` trống). Chưa xem được ảnh giỏ "In water" bài 2 hay "Two legs" bài 5.
+
+### 4. Ghi nhận phụ (không chặn)
+`AVClipBackend.play` gọi `AVAudioPlayer.play()` trên luồng chính. Khi CoreAudio kẹt thì cả app đứng, kể cả màn hình. Trên máy thật hiếm gặp; đề xuất PM cân nhắc ticket nhỏ cho ios-dev: chuyển `prepareToPlay`/`play` sang hàng đợi nền, hoặc có hẹn giờ. Lượt này không sửa.
+
+### 5. Việc cần làm
+- **Duy:** khởi động lại âm thanh máy Mac (`sudo killall coreaudiod`, hoặc khởi động lại máy), thử `afplay /System/Library/Sounds/Tink.aiff` phải kêu ngay. Rồi cho phép **một** lượt UI: SK071 (cả hai lớp), SK054, SK047, cộng `LessonPlayerTests` đã sửa số liệu. Lệnh có sẵn ở `…/sk074-r4/run.sh`; gỡ app trước khi chạy đã nằm trong script.
+- **tester:** rà diff các file dưới đây; sau lượt UI thì xem ảnh `sk071r-*` (bài 2 "In water", bài 5 "Two legs"). Kiểm bảng `QuizWaveOneTests.table` mới khớp `validate --key-points`.
+
+**File đã đổi (apps/ios):**
+- `ScienceKidsUITests/SK071RealLessonUITests.swift` (mới);
+- `Packages/SKKit/Sources/LessonPlayer/Views/PlayStep.swift` (`PlayProbe` thêm `sortLit`, `sortRefused`);
+- `Packages/SKKit/Sources/LessonPlayer/Views/SortStep.swift` (truyền hai đầu dò);
+- `Packages/SKKit/Tests/LessonPlayerTests/PlayTrayPackTests.swift`;
+- `Packages/SKKit/Tests/LessonPlayerTests/QuizWaveOneTests.swift`.
+
+## Tester đợt 4 (28/11) · nội dung #1, ảnh giỏ, máy báo
+
+Chạy trên gói `content/.build/pack` (build 27/11 21:27); không file nội dung nào mới hơn gói. **Không mở simulator** (ios-dev đang giữ iPhone 16) → mọi tiêu chí "Chơi trên iPhone 16", "Sai không vào giỏ", "Kéo", "Giảm chuyển động", "VoiceOver", "iPad" ở ticket này **chưa kiểm** trong lượt của tôi. Mỗi lệnh chạy một lần.
+
+**Kết luận: 0 lỗi chặn. 7 lỗi không chặn. 7 góp ý.** Hai việc designer để ngỏ: cả hai **không đạt**, xem mục 4.
+
+### 1. Máy đã chạy
+
+| Lệnh | Kết quả |
+| --- | --- |
+| `validate content` | 163 file · **0 lỗi** · 270 cảnh báo · `explorer_play_legacy` **56** (đúng 64 − 8) |
+| `validate content/explorer/goi-ten-va-nhom-dong-vat --key-points` | 9 file · **0 lỗi · 9 cảnh báo**, cả 9 đều là `md_needs_check`. **0 cảnh báo ghép ý chính** ở cả 8 bài (bài 5, 6 hết `same_best_group`; bài 7 hết `no_shared_words`); bảng máy trùng bảng tay mục 4 của content-editor từng ô |
+| `images check content/images` | #1 **0 dòng** (0 cảnh báo), đúng số designer báo. Toàn bộ: 140 file · lệch khung 30 · `image_small` 128 · `image_reused` 425 |
+| `SK-054-alt-scan.py` (chạy lại trên markdown hiện tại) | 64 bài · 244 câu `single_choice` · 1200 ảnh. **#1: 0 dòng thẻ lựa chọn → 0 dòng P1** (trước: 10 dòng, 5 P1) và **0 dòng khay/giỏ Chơi** (trước 3). Còn 3 dòng `order` `reveal_prompt` ở #1 (app đọc `label`, không đọc `alt` — ngoài SK-054) |
+| `reuse.py` trên `content/explorer` | 1949 tham chiếu · **5 hỏng** · 15 hai chặng, trong đó **2 chỗ hai chặng mới của #1** (lỗi 5, 6 dưới) |
+| `npm test` (`tools/content-cli`) | **503/503 pass**, 0 fail (dev ghi 498 lúc chạy sớm hơn) |
+
+Log: `…/scratchpad/sk074-r34/` (`validate.txt`, `kp-r4.txt`, `imgcheck.txt`, `alt-scan.tsv`, `reuse-explorer.txt`, `cli-test.log`).
+
+### 2. Tiêu chí "Nội dung #1"
+
+| Điều | Kết quả |
+| --- | --- |
+| 8/8 bài dùng `sort_into_groups` | **Đạt** (đọc JSON `import` của cả 8 bài) |
+| Mỗi bài 2–3 giỏ, 4–6 thẻ, mỗi giỏ ≥ 1 thẻ | **Đạt**: 3·4, 3·4, 2·5, 2·4, 3·6, 3·4, 2·4, 2·4 |
+| Mọi thẻ có `feedback` ≤ 8 từ EN | **Đạt**: 35/35 thẻ có `feedback`, dài nhất 8 từ (bài 3 chim cánh cụt, bài 6 voi, bài 8 ốc sên và nhím biển) |
+| `feedback` không chứa tên đáp án | **Đạt.** Bốn thẻ bài 5 và bài 7 có chữ "legs", bài 8 `tray_squid` có "body", `tray_sea_cucumber` có "skin" — nhưng các chữ đó có ở **mọi** giỏ của bài ("No/Two/Four legs"; "Six legs / More than six legs"; "Soft body / Spiny skin") nên không khoanh được giỏ nào. Xem góp ý 6 cho `tray_sea_cucumber` |
+| `prompt`, `messages.start`, `messages.done` có đủ en/vi | **Đạt**, `prompt` 6 từ EN ở cả 8 bài |
+| Ảnh giỏ không trùng ảnh thẻ cùng bài | **Đạt** (so sha256 trong gói: không giỏ nào trùng thẻ nào trong cùng bài) |
+| Ảnh giỏ khác loài với mọi thẻ cùng bài | **Đạt 7/8**, xem góp ý 1 (bài 4 giỏ "Amphibian" là đàn nòng nọc) |
+| Lấy lại ý chính SK-072 làm mất | **Đạt.** Bài 3: chim cánh cụt nay phải vào giỏ "Bird" cùng chim sẻ và cò → `all_birds_fly` quay lại, khớp `correction` ở `_topic.md:54`. Bài 6: ba giỏ ăn thực vật, ăn thịt, ăn tạp; bỏ thẻ gà mái nên q4 vẫn là suy luận |
+| `validate` 0 lỗi; `check-pack` OK | **Đạt** |
+| Ba bài hai giỏ (3, 7, 8) — lý do | **Nhận cả ba**, xem mục 3 |
+| Ảnh giỏ không lấy từ ô Học (bài 1, 2, 3, 5) — lý do | **Nhận 3/4**, xem mục 3 |
+
+### 3. Đánh giá các lý do content-editor ghi
+
+**Ba bài hai giỏ — nhận cả ba.**
+- Bài 3 (gộp hai giỏ chim thành "Bird"): **lý do đúng và là lý do mạnh nhất trong ba**. Giữ "Bird that swims" riêng thì chim cánh cụt vào giỏ của chính nó, bé xếp đúng mà vẫn giữ nguyên ý "chim nào cũng bay" — đúng cái SK-072 đã làm mất. Gộp lại thì chim cánh cụt buộc phải đứng cùng chim sẻ và cò. Lý do phụ (không còn ảnh giỏ hợp lệ) cũng đúng: ô Học chỉ có vịt và chim cánh cụt, mà chim cánh cụt là thẻ.
+- Bài 7 (gộp "Eight legs" + "More than eight legs"): **nhận**. Con tám chân duy nhất của bài là nhện, mà nhện phải là thẻ; ảnh giỏ nhện cạnh thẻ nhện đúng là ví dụ designer cấm. Ranh giới hai giỏ vẫn là điều bài dạy ("sáu chân là côn trùng"), và `messages.done` nói rõ "Insects have six legs. Spiders have eight." nên ý tám chân không mất.
+- Bài 8 (bỏ giỏ "Full of holes"): **nhận**, cùng lý do một thẻ một giỏ. Ý bọt biển còn ở ô Học và q3; `messages.done` "None of them has a backbone." gom cả hai giỏ về ý của bài.
+
+**Ảnh giỏ không lấy từ ô Học.**
+- Bài 1 (ô Học không có con bay, con bơi): **nhận**. Ba giỏ là ba cách di chuyển, ô Học chỉ có thú cưng và động vật hoang dã.
+- Bài 3 giỏ "Reptile" dùng cá sấu thay thằn lằn ô Học: **nhận**. Thằn lằn ô Học gần giống thẻ thạch sùng thật; cá sấu là con `fact` ô đó nói tới nên vẫn "ở trong bài".
+- Bài 5 giỏ "No legs" (cá heo) và "Two legs" (vẹt) vì ảnh ô Học là thẻ: **nhận lý do, nhưng ảnh vẹt không đạt** (lỗi 2).
+- Bài 2 (giỏ là nơi sống nên dùng ảnh cảnh): **nhận lý do, nhưng hai trong ba ảnh cảnh không đạt** (lỗi 7).
+
+### 4. Hai việc designer để ngỏ
+
+1. **Giỏ "Two legs" bài 5 (ảnh vẹt): đồng ý với designer, phải đổi.** Mở ảnh thật (601×602, bản vuông): chỉ thấy **một** bàn chân bám dây thừng, chân kia khuất sau thân; bé không đếm được hai chân, mà đếm chân chính là việc của bài. → lỗi 2 dưới.
+   - **Phương án 1 (chim cánh cụt) — không nên.** Ảnh rất rõ hai chân và khác hẳn gà mái, cò; **nhưng** chim cánh cụt là một trong ba lựa chọn của chính câu q4 bài 5 ("Tap from no legs to four legs", thẻ giữa là chim cánh cụt). Chơi đứng trước Quiz, nên giỏ "Two legs" mang ảnh chim cánh cụt là dạy thẳng đáp án giữa của q4; q4 tụt từ đếm chân xuống nhớ lại.
+   - **Phương án 2 (vịt `w1_duck`) — tạm được.** Ảnh thấy hai chân cam, vịt không có trong Quiz bài 5. Nhược điểm designer nêu là thật: vịt và gà mái (thẻ cùng giỏ) đều là chim nâu xám, nhưng ở cỡ giỏ vẫn phân biệt được (vịt cổ dài, mỏ bẹt; gà mái mào đỏ).
+   - **Đề xuất của tester: phương án 2**, hoặc phương án 3 — đổi lựa chọn chim cánh cụt ở q4 sang một con hai chân khác rồi mới dùng chim cánh cụt làm ảnh giỏ. PM chọn; cả hai chỉ sửa `image.brief` + `alt` của `#### group tray_two` và một dòng `same_as`.
+2. **`alt` con ếch bài 4: đồng ý với designer, phải sửa, và sửa ở ba chỗ chứ không phải một.** Mở ảnh thật trong gói: ếch cây vàng phồng túi kêu, ngồi trên **lá khô**, nền tối, **không thấy nước**. `alt` hiện là "A frog calling by the water" · "Con ếch kêu bên mép nước" ở cả `q4.q4_frog` (dòng 455–456), `vocab.amphibian` (566–567) và thẻ thưởng (608–609). → lỗi 3.
+
+### 5. Lỗi không chặn
+
+| # | Chỗ | Việc | Người sửa |
+| --- | --- | --- | --- |
+| 1 | `05-co-the-cac-con-vat.md:262` giỏ `tray_four` "Four legs" | Ảnh giỏ là **hai con voi đứng dưới nước**, nước ngập quá nửa chân: không đếm được bốn chân, lại có hai con (cộng một con non lấp ló) nên càng rối ở một giỏ tên "Bốn chân". Chính dòng `>` của content-editor đặt điều kiện "Designer kiểm ảnh voi cắt vuông thấy đủ bốn chân… Không thấy rõ thì báo" — điều kiện **không đạt**. Dùng phương án thay đã ghi sẵn (ảnh chó nằm `explore_pets` bài 1, thấy bốn chân) hay tìm ảnh voi đứng trên cạn. Kèm theo: `alt` "An elephant in the water" · "Con voi dưới nước" tả **một** con, ảnh có hai | designer + content-editor |
+| 2 | `05-co-the-cac-con-vat.md` giỏ `tray_two` "Two legs" | Ảnh vẹt chỉ thấy một bàn chân (mục 4.1) | designer + content-editor |
+| 3 | `04-ca-va-luong-cu.md:455, 566, 608` | `alt` ếch nói "by the water" · "bên mép nước"; ảnh là ếch trên lá khô, không có nước (mục 4.2). VoiceOver đọc `alt` của lựa chọn q4 **trước khi bé trả lời** (SK-054), nên đây là chữ bé nghe | content-editor |
+| 4 | `08-oc-bach-tuoc-va-con-vat-bien.md` cặp cá ngựa q4/q5 | **Không đạt** luật ảnh 11 "hai lần, hai điều khác nhau". q4 hỏi "Which animal has no backbone?" (cá ngựa là lựa chọn sai), q5 hỏi "Which one has a backbone?" (cá ngựa là đáp án) — cùng một ảnh, cùng một điều, hỏi ngược nhau; bé trả lời q5 bằng cách nhớ q4 đúng như câu luật cấm. Máy không báo vì chỉ hai lần. Dùng phương án dự phòng content-editor đã ghi: đổi lựa chọn cá ngựa ở q4 sang cá vàng (cũng có xương sống), q5 giữ nguyên | content-editor |
+| 5 | `03-chim-va-bo-sat.md:240` giỏ `tray_bird` | "Dùng lại hình `explore_birds`", mà `explore_birds` tự nó là "Dùng lại hình `w1_duck` ở bài `con-vat-nuoi-trong-nha`" → **trỏ hai chặng mới**, đúng loại SK-070 Quyết định 52 đang dọn. Sửa: trỏ thẳng `w1_duck` ở `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha` | content-editor |
+| 6 | `05-co-the-cac-con-vat.md:262` giỏ `tray_four` | "Dùng lại hình `explore_special`", mà `explore_special` là "Dùng lại hình `explore_big_small` ở bài `dong-vat-co-vu`" → **trỏ hai chặng mới**. Sửa cùng lúc với lỗi 1 (đổi ảnh thì dòng này viết lại) | content-editor |
+| 7 | `02-dong-vat-co-vu.md` giỏ `tray_land` và `tray_water` | Hai ảnh giỏ không đọc ra được ở cỡ giỏ. **"In water"**: mặt ao phủ kín bèo tấm; thu về 186×148 thì là một mảng xanh, giống bãi cỏ — đúng điều designer tự ngờ ở mục "Còn chưa chắc" 2, tôi xác nhận **không đạt**. **"On land"**: dùng đúng ảnh hàng rào tre vốn là hình giữ chỗ trung tính của hình câu hỏi bị ẩn ở rất nhiều bài (SK-070 Quyết định 42 dặn không đụng tới nó); ở đây nó mang nghĩa "trên cạn", trong khi bé gặp lại chính ảnh đó như hình nền câu hỏi ở bài khác. Hai giỏ đều ngả xanh lá nên cặp "trên cạn / dưới nước" càng khó tách. Đề xuất: "In water" dùng ảnh biển (`oc-bach-tuoc-va-con-vat-bien` q3, bãi biển vắng) hay ảnh ao thấy mặt nước tối; "On land" dùng một ảnh cảnh đồng cỏ hay sân vườn khác ảnh giữ chỗ. Cần content-editor đổi `image.brief`, `alt` rồi designer lấy ảnh | content-editor + designer |
+
+### 6. Góp ý
+
+1. **Bài 4 giỏ "Amphibian" = đàn nòng nọc.** "Khác loài với mọi thẻ" không đúng theo nghĩa chặt: nòng nọc là giai đoạn non của chính con ếch và con cóc (hai thẻ của giỏ đó). Nhìn thì không lẫn được (đàn nòng nọc đen nhỏ dưới nước), và ô "Baby frogs" của bài dạy đúng điều đó, nên **giữ được**; ghi ra để đợt 10 đừng chép cách này sang bài khác một cách máy móc.
+2. **Hai cặp content-editor nhờ xem — kết quả.** Bài 8 bạch tuộc (giỏ) với mực (thẻ): **khác rõ** (bạch tuộc cam nâu, đầu tròn, tám tay xoè, nền cát xanh ngọc; mực đỏ thân thon có vây, nền rạn). Bài 4 cá chép (giỏ) với cá vàng (thẻ): **khác rõ**. Bài 4 cá chép với cá rô đồng (thẻ): **gần giống nhau** — hai con cá xám ô liu nhìn ngang, chỉ khác nền (cá chép nền tối, cá rô nền rong xanh); tôi đã xem ở cỡ 186×148. Không gây xếp sai (cá rô vào giỏ cá là đúng) nên **giữ được**, nhưng nếu đổi được một ảnh cá chép có màu khác thì tốt hơn.
+3. **Bài 1 giỏ "Flies" = ảnh cò bay, cũng là đáp án q5 (câu hỏi 9.6 của content-editor): không lộ đáp án, giữ.** Giỏ dạy "cò biết bay", q5 hỏi "con nào tự đi tìm thức ăn" — hai điều khác nhau. Có một gợi ý phụ: trong ba lựa chọn q5 (vẹt, cò, chó) thì cò là con duy nhất **không** phải thẻ thú cưng ở Chơi; nhưng đó đúng là kiến thức bài đang kiểm (thú cưng được cho ăn, con hoang dã tự kiếm), nên chấp nhận được.
+4. **Bài 6 giỏ "Eats both" = đĩa cơm người.** Ba giỏ còn lại là con vật đang ăn, giỏ này là một đĩa cơm có rau và cá. Đúng ảnh ô Học, hợp luật, và `alt` tả đúng; chỉ hơi lệch nhịp so với hai giỏ kia. Không đề nghị sửa ở bước 1.
+5. **Quét A′ của đợt 3 báo ý chính 2 mới của bài 5** (`goi-ten-va-nhom-dong-vat/05:27` "Each body part has a job.") vào nhóm "nghề–dụng cụ". Là **báo nhầm**, cùng loại với `co-the-cua-em/02`, `/03` đã kết luận ở SK-075: "job" ở đây là việc của một bộ phận cơ thể. Không đề nghị sửa.
+6. **`feedback` thẻ hải sâm bài 8** ("Look closely at its bumpy skin." · "Em nhìn kỹ lớp da sần của nó nhé.") gần nghĩa tên giỏ "Spiny skin" · "Da có gai". Không gọi đúng tên giỏ nên không phạm luật, nhưng là câu gợi ý "gần đáp án" nhất trong 35 thẻ. Để nguyên được; nếu đổi thì nói chỗ nhìn mà không nói da (ví dụ "Look at its back." ).
+7. **Dòng `[CẦN KIỂM]` "hải sâm da có gai" vẫn mở** nhưng ảnh designer chọn (hải sâm dứa) **thấy rõ các mấu gai nhọn khắp lưng**, hợp tên giỏ; chuyên môn chỉ cần xác nhận cách gọi, không phải đổi ảnh.
+
+### 7. Bốn mục ảnh trả về bản cũ ở `sinh-vat-song-o-dau` — kiểm trong gói: **đúng cả bốn**
+
+Mở ảnh thật trong `content/.build/pack/assets`:
+
+| Mục | Ảnh trong gói | Đạt |
+| --- | --- | --- |
+| `noi-song-cua-cay` `w1.w1_douc` | voọc chà vá giữa tán lá (không phải cá sấu) | ✓ |
+| `vat-song-hay-khong-song` `vocab.living_thing` | ếch nhìn thẳng (không phải ếch đang kêu) | ✓ |
+| `nhung-noi-song-nho-xiu` `tray.tray_spider` | nhện orb weaver trên mạng (không phải nhện linh miêu trên lá); cùng sha với `tray_spider` của `con-trung-va-con-vat-nhieu-chan` | ✓ |
+| `noi-song-cua-con-vat` `q1.q1_starfish` | sao biển cam trên khúc gỗ (không phải sao biển hồng) | ✓ |
+
+`alt` của bốn mục này vẫn khớp ảnh. `images check` không báo dòng nào cho `sinh-vat-song-o-dau` trong lượt này.
+
+### 8. Diff `tools/content-cli/test/rules.test.ts` — đạt
+
+- Bảng `AUTHORING` thêm `play_types` cho đúng ba nhóm, **trùng từng chữ** với `content/rules.json` (Explorer `["sort_into_groups"]`, Discoverer và Scientist `["build_tray"]`).
+- Test mới so `PLAY_TYPES_BY_AGE` với `rules.json` ở **cả ba nhóm** và so cả tập khoá (`Object.keys(...).sort()` = `AGE_GROUPS`), nên sửa một bên mà quên bên kia thì đỏ — đúng điều Quyết định 16 muốn.
+- `play_types` **có khai trong** `tools/content-cli/schema/rules.schema.json:137` (`enum` hai giá trị, `minItems` 1, `uniqueItems`), và `authoring` là `additionalProperties: false`, nên khoá gõ sai sẽ bị chặn. Mô tả `max_tries_by_format` đã ghi cách tính ngưỡng giỏ sáng theo Quyết định 9, đúng yêu cầu.
+- Không thấy chỗ nào trong diff sửa code sản phẩm để test qua.
+
+### 9. Trả lời câu "còn chưa chắc" 9.2 của content-editor: bỏ `tray_stool`, `tray_rubber_duck` khỏi bài 5 có làm máy báo gì không
+
+**`validate` và `images check` không báo gì** (cả hai 0 lỗi; #1 0 cảnh báo ảnh). Lý do: designer đã giữ nguyên hai mục `tray.tray_stool`, `tray.tray_rubber_duck` trong `content/images/.../co-the-cac-con-vat.json` (dòng 116, 181), và bốn bài chủ đề khác trỏ tới chúng bằng `same_as` hoặc bằng mục chép, không qua markdown.
+
+**Nhưng máy `reuse.py` báo 5 dòng hỏng**, vì brief trong markdown của bốn bài kia vẫn viết "Dùng lại hình `<khoá>` ở bài `goi-ten-va-nhom-dong-vat/co-the-cac-con-vat`" mà khối đó không còn trong bài 5:
+
+| File : dòng | Khoá |
+| --- | --- |
+| `content/explorer/chuoi-thuc-an/01-con-vat-kiem-an-the-nao.md:323` | `tray_rubber_duck` |
+| `content/explorer/co-the-cua-em/01-con-nguoi-cung-la-dong-vat.md:344` | `tray_rubber_duck` |
+| `content/explorer/co-the-cua-em/01-con-nguoi-cung-la-dong-vat.md:362` | `tray_stool` |
+| `content/explorer/co-the-cua-em/02-bo-phan-ben-ngoai-co-the.md:65` | `tray_stool` |
+| `content/explorer/lon-len/01-vat-song-nao-cung-co-vong-doi.md:314` | `tray_rubber_duck` |
+
+Ảnh bé thấy **không đổi**; đây là chỗ truy nguồn cho người chọn ảnh sau này. Đúng như bảng hệ quả mục 3 đã hẹn: sửa ở **đợt 10** khi mở bốn bài đó (chuyển brief gốc sang một bài đang dùng, hay trỏ thẳng vào mục ảnh). Không phải mở thêm lượt nào ở bước 1. Tester đợt 10 chạy lại `reuse.py` để kiểm 5 dòng này về 0.
+
+**`check-pack` (tester chạy lại một lượt, 28/11):** `sh tools/content-cli/scripts/check-pack.sh content/.build/pack` → **OK**, exit 0. 30921 file thật khớp manifest (21 `pack.json`, 30900 asset), không thừa không thiếu; tên asset = sha256 nội dung; 0 chỗ `"brief"` lọt vào gói; audio thiếu file 0 ở cả 21 chủ đề; 2520 ảnh kiểm JPEG, metadata, kích thước, credit, giấy phép — **0 lỗi**.
+
+## Content-editor sửa sau tester (28/11) *(nháp AI, chờ designer, tester, PM)*
+
+Sửa bảy lỗi không chặn của "Tester đợt 4" mục 5, theo PM chốt (chế độ auto). Chỉ sửa trong `content/explorer/goi-ten-va-nhom-dong-vat/`. Không sửa file json ảnh. Không đổi id nào (kể cả `w1_lotus` bài 1). Agent không chạy lệnh: `validate`, `images check`, `reuse.py` chưa chạy lại.
+
+**Danh sách sửa**
+
+| # (tester) | Bài · khối | Việc |
+| --- | --- | --- |
+| 2 | 05 `#### group tray_two` "Two legs" | Ảnh vẹt (chỉ thấy một chân) → vịt: brief trỏ thẳng `w1_duck` ở `con-vat-nuoi-trong-nha`, thêm yêu cầu cắt; `alt` đổi; dòng `>` mới ghi lý do, lý do không dùng chim cánh cụt (thẻ q4) |
+| 1, 6 | 05 `#### group tray_four` "Four legs" | Ảnh voi (ngập nước, hai con; trỏ hai chặng qua `explore_special`) → chó nằm: brief trỏ thẳng `explore_pets` ở `con-vat-nuoi-trong-nha`; `alt` đổi (không còn "An elephant"); dòng `>` mới. Chó không là thẻ của bài (thẻ: rắn, cá chép, gà mái, cò, mèo, ếch). Dự phòng ghi sẵn: rùa đang bò `q3_turtle` (*Khủng long*), không dùng trâu (thẻ q4), cóc (giống thẻ ếch) |
+| 3 | 04 `q4.q4_frog`, `vocab.amphibian`, thẻ thưởng | `alt` ba chỗ bỏ "by the water" · "bên mép nước", tả ảnh thật (ếch trên lá khô); dòng `>` dưới mỗi chỗ |
+| 4 | 08 q4 lựa chọn cá ngựa | Đổi sang cá vàng: khối `#### option q4_seahorse` → `#### option q4_goldfish` (nhãn, `feedback`, brief trỏ `tray_goldfish` bài 1, `alt`). Brief gốc ảnh cá ngựa chuyển xuống `q5_seahorse` (ảnh không đổi). Dòng `>` q4, q5, Ghi chú cho hoạ sĩ, bảng số chỗ dùng ảnh cập nhật. Câu q4 vẫn đúng ý: cá vàng có xương sống → lựa chọn sai; đáp án vẫn nhím biển. Cá vàng: w2 (cách bơi) và q4 (xương sống) là hai điều khác nhau → đạt luật 11 |
+| 5 | 03 `#### group tray_bird` | Brief trỏ thẳng `w1_duck` ở `con-vat-nuoi-trong-nha` (bỏ hai chặng qua `explore_birds`); ảnh, `alt` không đổi |
+| 7 | 02 `#### group tray_land` "On land" | Hàng rào tre (hình giữ chỗ của hình câu hỏi ẩn) → đồng cỏ khô vàng `explore_dry` ở `noi-song-tren-trai-dat/dong-co-xavan`; `alt` đổi; dự phòng ghi sẵn: con đường đất đỏ khô `explore_dry_season` ở `thoi-tiet-va-cac-mua/mua-mua-va-mua-kho` |
+| 7 | 02 `#### group tray_water` "In water" | Ao phủ bèo → mặt biển xanh `q3` ở `oc-bach-tuoc-va-con-vat-bien` (bãi biển vắng), cắt lấy mặt nước; `alt` đổi. Ba giỏ nay khác màu: vàng (cỏ khô), cam chiều (trời), xanh biển |
+| — | 05, 02, 08 Ghi chú cho hoạ sĩ; 01 dòng `>` dưới `w1_duck`, `explore_pets`, `tray_parakeet`; `_topic.md` bảng "Hình dùng chung" | Cập nhật số chỗ dùng ảnh và đoạn "Màn giỏ"; `_topic.md` thêm một đoạn tóm tắt lượt 28/11 dưới bảng, bỏ dòng cá ngựa (nay một chỗ), thêm dòng đồng cỏ khô |
+
+**Chuỗi đổi (để chạy TTS).** Chỉ hai chuỗi mới app đọc thành tiếng (bài 08, lựa chọn q4):
+
+| Khoá | EN | VI |
+| --- | --- | --- |
+| `q4.q4_goldfish.label` | goldfish | cá vàng |
+| `q4.q4_goldfish.feedback` | A goldfish has a backbone, like all fish. | Cá vàng có xương sống, như mọi loài cá. |
+
+Hai chuỗi bỏ (không cần clip nữa): `q4.q4_seahorse.label` "seahorse" · "cá ngựa", `q4.q4_seahorse.feedback` "A seahorse has fins, like a fish." · "Cá ngựa có vây, giống các loài cá." (`q5_seahorse` giữ nguyên chữ). Nhãn "goldfish" · "cá vàng" đã có clip ở bài khác trong chủ đề; pipeline tự dùng lại nếu khớp chữ.
+
+`alt` đổi (VoiceOver đọc, không phải clip TTS; ghi để tester quét SK-054):
+
+| Bài · khoá | EN | VI |
+| --- | --- | --- |
+| 02 `tray.tray_land` | A field of dry yellow grass | Cánh đồng cỏ khô vàng |
+| 02 `tray.tray_water` | The blue sea by a beach | Mặt biển xanh bên bãi cát |
+| 04 `q4.q4_frog`, `vocab.amphibian`, thẻ thưởng (ba chỗ) | A frog calling on dry leaves | Con ếch kêu trên lá khô |
+| 05 `tray.tray_two` | A duck standing on the grass | Con vịt đứng trên bãi cỏ |
+| 05 `tray.tray_four` | A dog lying on the floor | Chú chó nằm trên sàn nhà |
+| 08 `q4.q4_goldfish` | A goldfish in a tank | Cá vàng trong bể |
+
+**Ảnh designer cần làm** (sửa json trong `content/images/explorer/goi-ten-va-nhom-dong-vat/`; tên khoá mục ảnh ở cột hai theo kiểu `<khối>.<khoá>` đang dùng, designer giữ đúng cách ghi của file):
+
+| File json | Mục | Trỏ tới ảnh nguồn | Cắt |
+| --- | --- | --- | --- |
+| `dong-vat-co-vu.json` | `tray.tray_land` | `noi-song-tren-trai-dat/dong-co-xavan` mục ô Học `explore_dry` (đồng cỏ khô vàng) | Vuông 1:1, lấy đồng cỏ và mặt đất, ít trời. **Không con vật trong khung**; có mà không cắt được thì dùng dự phòng `thoi-tiet-va-cac-mua/mua-mua-va-mua-kho` `explore_dry_season` (con đường đất đỏ) và báo content-editor sửa `alt` thành "A dry dirt road" · "Con đường đất khô" |
+| `dong-vat-co-vu.json` | `tray.tray_water` | `goi-ten-va-nhom-dong-vat/oc-bach-tuoc-va-con-vat-bien` hình câu hỏi `q3` (bãi biển vắng) | Vuông 1:1, mặt biển xanh chiếm khoảng hai phần ba khung trở lên, chỉ giữ dải cát mỏng ở mép dưới hoặc bỏ cát |
+| `co-the-cac-con-vat.json` | `tray.tray_two` | `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha` `w1.w1_duck` | Vuông 1:1, cả con vịt, thấy rõ hai bàn chân cam; không cắt mất chân |
+| `co-the-cac-con-vat.json` | `tray.tray_four` | `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha` `explore.explore_pets` (chó nằm), trỏ thẳng, không qua `explore_special` | Vuông 1:1, cả con chó, **thấy đủ bốn chân**. Không thấy đủ thì dùng dự phòng `khung-long/vi-sao-khung-long-bien-mat` `q3.q3_turtle` (rùa đang bò) và báo content-editor sửa `alt` |
+| `chim-va-bo-sat.json` | `tray.tray_bird` | `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha` `w1.w1_duck`, trỏ thẳng (nếu `same_as` đang trỏ `explore.explore_birds`) | Giữ crop hiện tại |
+| `oc-bach-tuoc-va-con-vat-bien.json` | đổi khoá `q4.q4_seahorse` → `q5.q5_seahorse` | Cùng ảnh cá ngựa, giữ credit, giấy phép; mục `q5.q5_seahorse` cũ (nếu là `same_as` trỏ `q4_seahorse`) bỏ đi | Giữ crop hiện tại |
+| `oc-bach-tuoc-va-con-vat-bien.json` | thêm `q4.q4_goldfish` | `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha` `tray.tray_goldfish` | Cùng khung thẻ lựa chọn như `q4_dolphin`, `q4_urchin` |
+| `ca-va-luong-cu.json` | — | Không đổi ảnh; chỉ `alt` trong markdown đổi | — |
+
+Mục `tray.tray_parakeet` (bài 1) và `explore.explore_big_small` (bài 2) không phải sửa: chỉ bớt một chỗ dùng.
+
+**Còn chưa chắc**
+1. **Vịt có trong Quiz bài 5.** Tester mục 4.1 viết "vịt không có trong Quiz bài 5", nhưng `w1_duck` là lựa chọn q1 (đáp án "Which animal has wings?") và q5 (lựa chọn sai "Which one swims with fins?"). Tôi vẫn làm theo PM vì giỏ dạy "vịt có hai chân", còn q1, q5 hỏi điều khác (có cánh; bơi bằng gì), nên không lộ đáp án; giỏ không tính vào lượt nên ảnh vịt vẫn hai lần trong lượt. Nhưng ảnh vịt nay ba chỗ trong bài 5 (q1, q5, giỏ) và bé thấy vịt ngay trước q1. PM xem lại; phương án khác là phương án 3 của tester (đổi chim cánh cụt q4 sang con hai chân khác rồi dùng chim cánh cụt làm giỏ).
+2. **Chó cũng là lựa chọn q1 bài 5** (lựa chọn sai, `feedback` "A dog has four legs, no wings."). Giỏ "Four legs" dạy đúng điều `feedback` đó nói, không lộ đáp án. Hai ảnh giỏ mới (vịt, chó) đều là lựa chọn q1; tester xem có thành "nhớ ảnh" ở q1 không.
+3. **Ảnh xavan `explore_dry` chưa xem được** (ngoài vùng tôi mở lượt này): không biết trong ảnh có con vật hay không. Designer kiểm theo điều kiện ở bảng trên.
+4. **Bài 8 q5: cá ngựa nay là ảnh mới lần đầu bé gặp.** Câu vẫn DOK 2 (bé nhìn vây, nhận ra cá, nối "cá có xương sống"); hai lựa chọn sai là ảnh đã gặp, nên đáp án là ảnh lạ duy nhất. Nếu luật "đáp án không là ảnh mới duy nhất" áp cho câu này thì cần PM quyết (giữ, vì đó chính là điểm DOK 2 của câu; hoặc đổi một lựa chọn sai sang ảnh lạ). Tôi chưa đổi.
+5. **Clip "goldfish" · "cá vàng":** tôi giả định nhãn này đã có clip ở bài 1, 4, 5; dev xác nhận khi chạy TTS.
+
+## Designer sau tester (28/11) · bảy việc ảnh của "Content-editor sửa sau tester"
+
+**File đã sửa:** 4 file `content/images/explorer/goi-ten-va-nhom-dong-vat/`: `dong-vat-co-vu.json`, `co-the-cac-con-vat.json`, `chim-va-bo-sat.json`, `oc-bach-tuoc-va-con-vat-bien.json`. Cache `content/.images/` có thêm 4 ảnh. Không sửa `.md`, không build, không tts.
+
+**Lệnh (từ gốc repo, mỗi lệnh một lần):** `images fetch content/images/explorer/goi-ten-va-nhom-dong-vat`: 194 ảnh, 4 tải mới, 0 lỗi. `images check content/images`: #1 **0 dòng**. Tổng: 140 file · lệch khung 30 · `image_small` 128 · `image_reused` 425. Bốn số này **trùng từng số** với lượt Tester đợt 4, nên không mục nào ngoài #1 thêm hay bớt cảnh báo.
+
+### 1. Từng mục
+
+| Bài · khoá | Ảnh | Cắt | Xem bằng mắt (ảnh đã xử lý, thu về 93×74 và 186×148) |
+| --- | --- | --- | --- |
+| 02 `tray.tray_land` | Chép mục `learn.explore.explore_dry` của `noi-song-tren-trai-dat/dong-co-xavan` (Savanna Grasslands, Javier Puig Ochoa, CC BY 3.0) | Góc trái dưới, 737×599 (~5:4) | Đã mở **cả ảnh gốc** 2048×1152: **không có con vật**, không người. Trong khung có bụi cây thấp, cỏ khô vàng, đất và một dải trời mỏng. Ở cỡ giỏ đọc ra mặt đất vàng. Không cần dùng ảnh dự phòng (con đường đất đỏ) |
+| 02 `tray.tray_water` | **Lệch brief.** Chép mục `q2` của `noi-song-tren-trai-dat/bien-va-dai-duong` (Atlantic Ocean Waves, Michael Gaylard, CC BY 2.0) | 1024×820 (~5:4): mặt biển xanh xám ở trên, một con sóng bạc đầu ở dưới | Ảnh brief chỉ định (`q3` bãi biển vắng của bài 8) **không đạt**. Mặt biển thật chỉ là một dải hẹp ở chân trời; phần lớn khung là cát ướt bóng. Cắt kiểu nào thì ở cỡ 93×74 cũng ra một mảng xám, trông như bãi bùn, và không thể có "mặt biển ≥ 2/3 khung". Ảnh sóng biển thì ở 93×74 vẫn rõ là nước: nước sẫm và bọt sóng trắng. Không con vật, người, tàu. Khác loài với mọi thẻ (cá heo là thẻ, nhưng ảnh sóng không có con vật) |
+| 05 `tray.tray_two` | Ảnh gốc của `w1.w1_duck` (`con-vat-nuoi-trong-nha`, CC0), viết đủ mục với crop riêng | 1024×820 (~5:4) | Thấy cả con vịt, **hai chân và hai bàn chân cam rõ** trên cỏ, kể cả ở 93×74. Không trỏ `same_as` tới `w1_duck` vì mục đó crop 5:2, cắt mất chân |
+| 05 `tray.tray_four` | Ảnh gốc của `learn.explore.explore_pets` (`con-vat-nuoi-trong-nha`, JazTan, CC BY 3.0), trỏ thẳng, không qua `explore_special` | 1024×791 (~1,29:1), gần trọn ảnh 4:3 | **Thấy đủ bốn chân**: chân trước trái duỗi, chân trước phải gập dưới ngực, hai chân sau duỗi. **Lệch brief "cắt vuông":** chó nằm duỗi ngang, cắt vuông thì mất chân trước hoặc chân sau. Khung giữ tỉ lệ gần khung giỏ 93×74 (1,26:1), nên app gần như không cắt thêm. Góc trên phải có chân ghế đen, đã có ở ảnh ô Học, không phải người. Không cần ảnh dự phòng (rùa) |
+| 03 `tray.tray_bird` | Trỏ thẳng ảnh gốc `w1.w1_duck` (chép nguồn, giấy phép), giữ crop 1:1 hiện tại | Không đổi | Ảnh bé thấy **không đổi**: cùng file và cùng crop với `learn.explore.explore_birds`, nên không có ảnh mới trong cache. Bản JSON cũ không trỏ hai chặng (`explore_birds` là mục có ảnh, không phải `same_as`). Hai chặng chỉ nằm ở brief markdown, nay content-editor đã sửa. Không dùng `same_as` tới `w1_duck` vì mục đó crop 5:2, vào giỏ sẽ lệch khung ×2,5 |
+| 08 `q4.q4_seahorse` → `q5.q5_seahorse` | Cùng ảnh, cùng credit, cùng crop 5:2 | Không đổi | Mục `q5.q5_seahorse` cũ (`same_as` trỏ `q4.q4_seahorse`) bị thay bằng mục đầy đủ; khoá `q4.q4_seahorse` không còn |
+| 08 `q4.q4_goldfish` (mới) | `same_as` `q6.q6_goldfish` ở `con-vat-nuoi-trong-nha` | 5:2 (có sẵn) | Cùng ảnh cá vàng với `tray_goldfish` mà brief nêu. Trỏ bản crop 5:2 của chính ảnh đó để đúng khung thẻ 3 lựa chọn như `q4_dolphin`, `q4_urchin`. `tray_goldfish` crop 1:1 nên sẽ lệch ×2,5. Bài 8 `w2` cũng là cá vàng nhưng crop 4:3, khác sha, máy không báo |
+
+Ảnh giỏ khác loài với mọi thẻ cùng bài. Bài 5: thẻ là rắn, gà mái, cá chép, mèo, cò, ếch; vịt và chó không là thẻ. Bài 2: hai giỏ cảnh không có con vật. Ba giỏ bài 2 nay khác màu nhau: vàng (cỏ khô), cam chiều (trời), xanh xám (biển).
+
+### 2. Kiểm `same_as` từ thư mục khác trỏ vào #1
+
+Đã quét đệ quy mọi file trong `content/images` ngoài thư mục #1 (kể cả phần của hình ghép). Có **440 tham chiếu** `lesson: goi-ten-va-nhom-dong-vat/…`, trong đó **0 tham chiếu** trỏ vào các khoá đã đổi hoặc xoá: `tray_land`, `tray_water`, `tray_two`, `tray_four`, `tray_bird`, `q4_seahorse`, `q5_seahorse`, `seahorse`. Khoá mới `q4.q4_goldfish` không làm tham chiếu nào bị mơ hồ (không ai trỏ đuôi `q4_goldfish` vào bài 8). Bốn tham chiếu `q3` vào bài 8 (`nui-song-va-bien/dat-lien-va-bien` `w1`; `thoi-tiet-va-cac-mua` `mua-lai-ve` `w1.w1_holiday`, `muoi-hai-thang` `q5.q5_holiday`, `vocab.holiday`) vẫn ra ảnh bãi biển cũ, vì mục `q3` không đổi. Bằng chứng thêm: tổng `images check` không đổi (mục trên). **Không có hình nào ngoài #1 đổi ảnh hay mất khoá.**
+
+### 3. Việc cho content-editor (chỉ sửa được ở `.md`)
+
+1. **02 `#### group tray_water`:** brief và `alt` đang tả ảnh bãi biển `q3`. Đổi brief thành "Dùng lại hình `q2` ở bài `noi-song-tren-trai-dat/bien-va-dai-duong`, cắt lấy mặt biển và một con sóng". `alt` đề xuất: "Waves on the sea" · "Sóng trên mặt biển", vì ảnh không có bãi cát. Dòng `>` bỏ ý "bãi biển vắng".
+2. **05 `#### group tray_four`:** brief ghi "Cắt vuông"; ảnh thật cắt gần 4:3 (lý do ở bảng trên). Nên sửa chữ "Cắt vuông" thành "cắt gần trọn ảnh". `alt` "A dog lying on the floor" đúng ảnh.
+3. **05 `#### group tray_two`:** brief ghi "Cắt vuông"; ảnh cắt ~5:4 cho vừa giỏ. Đây chỉ là chữ, không bắt buộc sửa.
+
+### 4. Còn chưa chắc
+
+- Chưa xem trên máy ở khung giỏ thật. Bốn ảnh giỏ mới cắt ~5:4 (1,23–1,29:1) để gần khung 93×74. iPad chưa đo khung giỏ.
+- Ảnh sóng biển đang là hình câu đúng/sai `q2` của `bien-va-dai-duong` (chủ đề `noi-song-tren-trai-dat`). Bé sẽ gặp lại ảnh này ở chủ đề đó, nhưng khác bài nên không thành cảnh báo dùng lại.
+
+### 6. Lượt 2 (28/11): gói build lại, một lượt trên iPhone 16
+
+Gói mới có các thay đổi sau tester: #1/2 đổi ảnh giỏ (sóng biển, đồng cỏ khô); #1/5 đổi ảnh giỏ (vịt, chó nằm); #1/8 đổi lựa chọn q4/q5; #1/4 đổi `alt` ếch.
+- Bài 1 không đổi khoá hay tên, nên test bài thật không phải sửa.
+- Bài 2 và bài 5 chỉ đọc số giỏ và thẻ đầu tiên từ gói.
+- Đã `build-for-testing` lại (exit 0) và chạy `run.sh` đúng một lần: unit trước, rồi gỡ app, rồi UI.
+- `afplay` kêu ngay. Không test nào treo vì âm thanh.
+- Simulator đã tắt sau lượt chạy.
+
+Log, kết quả, ảnh: `/private/tmp/claude-501/-Users-buiduyluu-Documents-personal-science-kids/2e25a331-48c3-4725-8af8-ae524833a084/scratchpad/sk074-r4/` (`unit.log`, `ui.log`, `*.xcresult`, `shots/`). Lượt 1 đã chuyển sang `run1/`.
+
+**Unit: 406/406 pass, 0 skip.**
+
+| Bộ | Kết quả |
+| --- | --- |
+| ScienceKidsTests | 98/98 |
+| ContentModel | 33/33 |
+| LessonEngine | 24/24 |
+| ContentKit | 55/55 |
+| LessonPlayer | 196/196, gồm `KeyPointPicturesVectorTests` 14/14 case và ba test đã sửa số liệu sau lượt 1 |
+
+**UI: 29/30 pass, 1 fail, 0 skip.**
+
+| Lớp | Kết quả |
+| --- | --- |
+| `SK071RealLessonUITests` | **7/7 pass** |
+| `SK071SortUITests` (bài thử) | 2/2 pass |
+| `SK054ChoiceVoiceOverUITests` | 2/2 pass |
+| `SK047FlowUITests` | 18/19 pass |
+
+`SK071RealLessonUITests`, từng test:
+- `testPlayOnRealLesson`: Chơi trên iPhone 16.
+- `testWrongNeverGoesIn`: Sai không vào giỏ.
+- `testDrag`: Kéo.
+- `testReduceMotionIsImmediate`: giảm chuyển động.
+- `testOldTrayLessonToQuiz`: `cay-quanh-em/01` chơi khay cũ tới Quiz.
+- `testRound3TitlesAndWeather02`: chủ đề #9 dòng 3 là "Đồng bằng"; mở #5/02 tới Chơi.
+- `testShotsLesson2And5`: chụp bài 2 và bài 5.
+
+`SK047FlowUITests` có 18 pass, gồm `SK062RunThrough`, `SK072`, các `SK073`, `ShelfTapZooms`, `LearnWaits`, `HoldMode`. Test fail:
+- **`testExplorerRecapWithAndWithoutMythCard`**: "no button lesson.choice.q1_octopus". Màn vẫn đứng ở Chơi của #1/8, có nút `lesson.sort.basket.tray_soft`.
+- Nguyên nhân: hàm `playWarmupLearnPlay` của SK047 chỉ chơi khay. #1/8 và #1/6 nay là giỏ, nên hàm bỏ qua bước Chơi rồi chờ Quiz. Đây là lỗi của test, không phải của app.
+- **Đã sửa sau lượt chạy, CHƯA chạy lại:** `playWarmupLearnPlay` gặp bài giỏ thì mở từng thẻ, chạm giỏ mini đúng, rồi chạm mũi tên. Thêm `Pack.Lesson.sortCards`. Lượt sau chỉ cần chạy lại test này.
+
+**Tiêu chí bước 1, đề nghị tick theo bằng chứng UI test (Duy vẫn thử mẫu trên máy thật):**
+- **Chơi trên iPhone 16**: đạt.
+  - Sai thì thẻ nảy về; bong bóng in `feedback` của vẹt.
+  - Giọng đọc `feedback` (`debug.audio` ghi nhận clip đã phát).
+  - Dấu gấp góc: đầu dò `refused` đếm 1, rồi 2.
+  - Sai lần 2 thì "Biết bay" sáng. Mở mèo thì tắt sáng, mở lại vẹt thì sáng lại.
+  - Chạm giỏ rỗng thì in và nghe câu nhắc.
+  - Xếp đủ thì có câu khen, mũi tên, vào Quiz.
+- **Sai không vào giỏ**: đạt.
+  - Đọc nhãn giỏ liên tục 1,5 s, không lúc nào có mèo; mèo về đúng khung cũ, cả khi chạm lẫn khi kéo.
+  - Chạm mèo trong giỏ chỉ đọc tên; kéo ra không được.
+  - Không có chữ "Hết chỗ", "bỏ ra" hay nút bỏ ra.
+- **Kéo**: đạt.
+  - Thả ra ngoài giỏ 2 lần: thẻ về chỗ, không dấu, không đọc gợi ý, không tính lần sai.
+  - Thả vào giỏ đúng thì thẻ vào giỏ.
+- **Giảm chuyển động**: đạt phần UI test thấy được (thẻ về ngay, vào ngay). Việc "không nảy, không nhấp nháy" chỉ thấy bằng mắt.
+- **Không hỏng bài cũ**: đạt phần `cay-quanh-em/01`. Bài Discoverer dùng `build_tray` đã có các test SK047/SK073 pass.
+
+**Ảnh chụp** (`shots/sk071r-*.png`, 19 ảnh). Nhận xét khi tự xem:
+- `sk071r-01-lesson1-start`: 3 giỏ một hàng, kệ 2 cột 4 thẻ, vừa một màn, khớp spec.
+- `sk071r-04-lesson1-hint2-lit`: "Biết bay" có lớp vàng hoè lệch; hai giỏ kia mờ; bạn đồng hành mặt nghĩ.
+- `sk071r-08-lesson1-cat-locked`: đĩa mèo nằm trong miệng "Biết đi"; ô kệ thành lỗ lõm.
+- **`sk071r-20-lesson2-baskets` (bài 2)**:
+  - "Dưới nước" nay là sóng biển trắng trên nước xanh, nhìn ra nước rõ, kể cả ở giỏ mini của tờ xem to (`sk071r-21-lesson2-zoom`). Lo ngại "bèo giống bãi cỏ" đã hết.
+  - "Trên cạn" là đồng cỏ khô vàng, đọc được là đất.
+  - "Trên trời" là trời chiều cam với bóng cây đen; nhỏ nhưng đọc được.
+- **`sk071r-20-lesson5-baskets` (bài 5)**:
+  - "Hai chân" là con vịt đứng, thấy rõ hai chân.
+  - "Bốn chân" là chó nằm. Bốn chân hơi khuất do nằm duỗi, nhưng vẫn thấy chân trước.
+  - 3 giỏ và 6 thẻ (kệ 3 cột) vừa một màn trên iPhone 16.
+  - Thẻ cò bay khó đếm chân (chân duỗi sau thân). Ếch chụp cận, chỉ thấy rõ chân trước. Ghi cho designer, không chặn.
+- **Chung, cho designer**: miệng giỏ bầu dục che mép trên của ảnh mẫu khoảng 8–10 pt, ví dụ cánh cò bài 1, mép trời bài 2. Có thể đúng ý "ảnh dán trên thân giỏ dưới miệng", nhưng nên so lại với `x71-start`.
+- Chưa kiểm: iPad (Duy kiểm máy thật), VoiceOver thật.
+
+**File đổi thêm ở lượt 2:** `apps/ios/ScienceKidsUITests/SK047FlowUITests.swift` (`playWarmupLearnPlay` chơi giỏ, `Pack.Lesson.sortCards`).
+
+## Nghiệm thu PM bước 1 (28/11, chế độ auto; SK-074 đợt 4)
+
+**Kết luận: bước 1 đạt, trừ phần của Duy.** Ticket sang `review`. Còn ba tiêu chí cần Duy: Giảm chuyển động (phần nhìn bằng mắt), VoiceOver thật, iPad. Duy thử mẫu #1 xong thì mới mở bước 2 (đợt 10).
+
+### 1. Đối chiếu "Xong là" của đợt 4 (SK-074)
+
+| Điều | Kết quả |
+| --- | --- |
+| 8/8 bài #1 dùng giỏ | Đạt (tester đợt 4) |
+| `validate` 0 lỗi; `explorer_play_legacy` còn 56; `check-pack` OK | Đạt. Phiên chính chạy 28/11, sau lượt sửa: 0 lỗi, 270 cảnh báo; `check-pack` 2523 ảnh, 0 lỗi |
+| #1 có 0 cảnh báo ảnh theo ngưỡng Explorer | Đạt. `images check`: #1 0 dòng (designer sau tester, phiên chính 28/11) |
+| Tiêu chí bước 1 đã tick, trừ phần cần Duy | Đạt: 8/11 tick, 3 dòng chờ Duy (Giảm chuyển động phần mắt, VoiceOver thật, iPad) |
+| Bản Release cài trên iPhone Duy | Đạt (phiên chính 28/11) |
+
+Lượt chạy một lần trên iPhone 16 (28/11, lượt 2): unit 406/406; UI 29/30. Test đỏ `SK047FlowUITests.testExplorerRecapWithAndWithoutMythCard` là lỗi của test: hàm chơi khay chưa biết giỏ. ios-dev đã sửa test, phiên chính chạy lại riêng test đó và đạt, nên **UI 30/30**. Pipeline: TTS EN, VI cho `goi-ten-va-nhom-dong-vat` (có `q4_goldfish` mới); `build --require-lang en,vi`.
+
+Lượt sửa sau tester (content-editor, designer 28/11) **không** qua tester lượt hai. Phần máy đã kiểm lại: `validate`, `images check`, `check-pack`, UI test trên gói mới, ảnh chụp giỏ bài 2, bài 5. Hai chỗ "hai chặng" (lỗi 5, 6 của tester) đã sửa trong brief. Tester chạy lại `reuse.py` trên #1 ở đầu đợt 10.
+
+### 2. Quyết định PM đã ghi (chế độ auto; Duy đổi được khi thử mẫu)
+
+23. **Ba bài hai giỏ** (bài 3 "Bird"/"Reptile", bài 7 "Six legs"/"More than six legs", bài 8 bỏ giỏ "Full of holes"): nhận. Đây là lệch luật "mỗi nhóm `required` một giỏ", có lý do: một giỏ chỉ có một thẻ thì ảnh giỏ trùng thẻ, hoặc mất ý chính (`all_birds_fly`). Tester nhận cả ba lý do.
+24. **Ảnh giỏ không lấy từ ô Học** ở bài 1 (ba giỏ), bài 2 (ba giỏ cảnh), bài 3 giỏ "Reptile", bài 5 (ba giỏ): nhận. Luật mới cho đợt 10: ảnh giỏ **ưu tiên** ô Học; được lấy ảnh khác của chủ đề, hoặc ảnh cảnh của chủ đề khác, khi ô Học không có ảnh hợp lệ (trùng thẻ, giống thẻ, không thấy điều giỏ hỏi). Lý do ghi bằng dòng `>`. Đợt 10 đừng chép kiểu giỏ "Amphibian" = đàn nòng nọc sang bài khác một cách máy móc (tester góp ý 1).
+25. **Bài 5 giỏ "Two legs" = vịt, "Four legs" = chó nằm:** giữ. Vịt và chó cũng là lựa chọn q1 (con nào có cánh). Giỏ hỏi số chân, q1 hỏi có cánh, nên giỏ không lộ đáp án. Ảnh vịt nay có ba chỗ trong bài (q1, q5, giỏ), đúng luật 7. Duy thấy giỏ gợi ý q1 thì dùng phương án 3 của tester: đổi chim cánh cụt q4, rồi lấy chim cánh cụt làm ảnh giỏ.
+26. **Bài 2 giỏ "In water" = sóng biển** (ảnh `q2` của `noi-song-tren-trai-dat/bien-va-dai-duong`, lệch brief của content-editor): nhận. Ảnh bãi biển `q3` thu nhỏ chỉ còn một mảng xám. Content-editor đã sửa brief và `alt` theo ảnh thật.
+27. **Tên VI #1/01 "Những con vật quen thuộc"**, giữ tên EN theo Oak (mục 7): nhận. `content/syllabus.json` đã đổi. PM sửa `syllabus-lessons.md`, `docs/oak/naming-and-grouping-animals.md`.
+28. **Ý bẫy cũ chưa có câu Quiz** (bài 5 ghế đẩu, vịt cao su; bài 6 tượng sư tử đá, cánh diều): không thêm câu. Ý "vật sống, không sống" đã do *Sinh vật sống ở đâu?* bài 1 dạy.
+
+### 3. Dời sang đợt 10 (ghi ở SK-074)
+
+- **Bài 8 q5 cá ngựa:** cá ngựa nay là ảnh lạ duy nhất, mà lại là đáp án. Câu có thể vướng luật "đáp án không là ảnh mới duy nhất" (content-editor, mục "Còn chưa chắc" 4). Đợt 10 chọn một trong hai cách: giữ và ghi lý do DOK 2, hoặc đổi một lựa chọn sai sang ảnh lạ. Không chặn mẫu.
+- **Miệng giỏ che mép trên của ảnh 8–10 pt** (cánh cò bài 1, mép trời bài 2): designer so với `x71-start`. Nếu lệch canvas thì ghi spec cho ios-dev.
+- 5 dòng "Dùng lại hình" hỏng ở `chuoi-thuc-an/01`, `co-the-cua-em/01`, `/02`, `lon-len/01` (`tray_stool`, `tray_rubber_duck`): sửa khi mở bốn bài đó.
+- Góp ý nhỏ của tester: `feedback` hải sâm gần tên giỏ; cá chép giỏ gần màu cá rô; thẻ cò bay khó đếm chân, ếch chụp cận (bài 5).
+
+### 4. Đề xuất ticket mới (ios-dev, không chặn)
+
+`AVClipBackend.play` gọi `AVAudioPlayer.prepareToPlay`/`play` trên luồng chính. Khi CoreAudio kẹt (đã gặp trên Mac 28/11), cả app đứng, kể cả màn hình. PM đề xuất mở một ticket nhỏ cho ios-dev: chuyển `prepareToPlay`/`play` sang hàng đợi nền, hoặc thêm hẹn giờ bỏ qua clip. Tiêu chí: giả lập backend treo thì màn vẫn chạm được và bài đi tiếp không tiếng. PM mở ticket khi phiên chính đồng ý; ghi ở `docs/tasks.md` mục 4.
+
+### 5. Việc của Duy
+
+- Thử mẫu giỏ #1 trên iPhone thật (bản Release đã cài) và so với khay SK-072, SK-073. Xem thêm: dấu gấp góc khi xếp sai, hướng chạm 1 (giỏ mini trong tờ xem to), ảnh giỏ bài 2 và bài 5.
+- Giảm chuyển động (nhìn bằng mắt), VoiceOver thật ("Put in …", thẻ đã xếp không có action), iPad (bài 5: 3 giỏ, 6 thẻ).
+- Nghe clip: danh sách ở `docs/tasks.md` mục 5.
+- Quyết định 23–28 ở trên chốt tạm theo PM.
+- Commit.

@@ -163,7 +163,7 @@ Tên bài app lấy từ `content/syllabus.json`. Khớp 1:1 theo thứ tự.
 
 | Bài app | Tên bài app (VI) | Lesson Oak | Bắt buộc (Oak) |
 | --- | --- | --- | --- |
-| 1 | Con vật nuôi trong nhà | 1. Naming and grouping familiar animals | có |
+| 1 | Những con vật quen thuộc (28/11, SK-071; tên cũ *Con vật nuôi trong nhà*) | 1. Naming and grouping familiar animals | có |
 | 2 | Động vật có vú | 2. Naming mammals | có |
 | 3 | Chim và bò sát | 3. Naming birds and reptiles | có |
 | 4 | Cá và lưỡng cư | 4. Naming fish and amphibians | có |

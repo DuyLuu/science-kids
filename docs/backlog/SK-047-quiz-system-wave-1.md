@@ -232,7 +232,7 @@ Bài dùng để kiểm: Discoverer `ho-hap/01-vi-sao-ta-phai-tho` (q6 Na sai; t
 1. `claim_check` thay câu 6 ở mọi bài Discoverer hay chỉ bài cuối chủ đề? (khuyến nghị: mọi bài)
 2. `claim_check` thay luôn `evidence_choice` của Scientist?
 3. Câu 4, phần chữ trên thẻ lý do `claim_check`: có là ngoại lệ của luật ít chữ A2 không?
-4. Câu 5: `sort_into_groups` giữ sau beta hay kéo lên Đợt 2?
+4. Câu 5: `sort_into_groups` giữ sau beta hay kéo lên Đợt 2? *(28/11, PM: **đã trả lời cho phần Chơi.** Duy chốt 25/11 hướng B của [SK-071](SK-071-explorer-play-sort-into-groups.md). Chơi Explorer dùng `sort_into_groups` từ GĐ 0, mẫu 8 bài #1 xong 28/11, chờ Duy thử. **Phần Quiz vẫn mở:** để GĐ 2, quyết sau playtest mẫu #1, có cần thì mở ticket riêng.)*
 5. Câu 6: Explorer, linh vật đọc thêm giải thích cho ý bé làm sai mà không hiện dấu, có hợp D1 không?
 6. Câu 8: sổ tay "Bài đã học" trong Bộ sưu tập (Đợt 3) có làm không?
 
@@ -2508,7 +2508,7 @@ Gom từ ticket. Chưa tạo file ticket: số ticket và phạm vi Đợt 2 ch�
    - `claim_check` ở mọi bài hay chỉ bài cuối;
    - `claim_check` có thay `evidence_choice` không;
    - chữ trên thẻ lý do;
-   - `sort_into_groups` giữ sau beta hay kéo lên Đợt 2;
+   - `sort_into_groups` giữ sau beta hay kéo lên Đợt 2 *(28/11: phần Chơi đã trả lời, xem câu 4 ở "Câu hỏi còn mở")*;
    - Explorer cho linh vật đọc thêm có hợp D1 không;
    - sổ tay "Bài đã học" (Đợt 3).
 7. **Phần ngoài phạm vi Đợt 1 đã ghi**:

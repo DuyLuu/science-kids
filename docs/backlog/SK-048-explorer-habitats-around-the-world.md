@@ -10,6 +10,8 @@ Nguồn: Duy 16/11 (yêu cầu; chốt câu 1–7, rồi câu 8, 9); [docs/explo
 > - 8 bài: tester rà 1 chặn, 3 nên sửa (đã sửa hết); ảnh 299/299 chỗ, 137 ảnh, 0 BY-SA/NC/ND; TTS EN + VI (74 clip VI chờ Duy nghe); gói 11 chủ đề `check-pack` OK; chạy trọn bài 1 trên iPhone 16; icon chủ đề mới.
 > - Kiểm nghiệm thu (tester, mục cuối): 25 đạt, 0 không đạt; còn chờ người chuyên môn đọc 142 dòng `[CẦN KIỂM]` (PM1) và Duy nghe 74 clip VI.
 > - Chưa commit.
+>
+> **28/11, [SK-075](SK-075-explorer-g1-g5-and-template.md) (G1–G5, PM nghiệm thu 28/11):** bài 3 *Rừng mưa nhiệt đới*, ý chính 2 "Vietnam has rainforests. The Amazon is huge." → "Rainforests grow in many places. The Amazon is huge." · "Rừng mưa nhiệt đới có ở nhiều nơi. Rừng A-ma-dôn rất rộng.". Ô Học "Rainforest in Vietnam" và câu q3 giữ: ví dụ Việt Nam bên trong Học, đứng cạnh ô The Amazon. Tên bài, Mục tiêu, `fact` không đổi. `_topic.md` đã sửa dòng ý chính.
 
 ## Mục tiêu
 

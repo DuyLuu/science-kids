@@ -4,6 +4,10 @@ Trạng thái: review · Ngày: 2026-11-14 · Phụ trách: content-editor · Te
 Nguồn: `docs/oak/living-things-and-where-they-live.md`, `content/syllabus.json` (Explorer số hai, key `living-things-and-where-they-live`), `content/TEMPLATE.md` (bảy luật Explorer, mục "Phản hồi sau mỗi lần chọn (SK-044)"), `content/rules.json` (`explorer.authoring`), `docs/backlog/SK-041-explorer-1-animals.md` (khuôn rà chữ), `docs/backlog/SK-044-answer-feedback.md`
 
 > Ticket do tester tạo 14/11 để có chỗ ghi rà chữ; PM viết lại các mục Mục tiêu, Phạm vi, Tiêu chí nghiệm thu theo khuôn SK-041 và chép các dòng `[CẦN KIỂM]` của `_topic.md` vào đây.
+> **28/11, [SK-075](SK-075-explorer-g1-g5-and-template.md) (G3, PM nghiệm thu 28/11):** bài 7 *Bảo vệ những nơi sống nhỏ* đổi góc thành **"What tiny animals need" · "Con vật nhỏ cần gì"**. Bài thôi dạy "bé bảo vệ" và nói con vật nhỏ cần chỗ trốn, chỗ ẩm, chỗ nắng.
+> - Đổi: tên bài, Mục tiêu, ý chính 2, 3, câu chính hai ô (Wild corner, Flowers and water), ba lời khay.
+> - Giữ: ô "Cùng người lớn" (Look gently), Quiz, slug, `id`.
+> - Lệch tên lesson Oak `protecting-microhabitats`, đã ghi ở bài và `_topic.md`.
 
 ## Mục tiêu
 

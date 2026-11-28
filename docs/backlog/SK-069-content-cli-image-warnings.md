@@ -300,6 +300,99 @@ Chạy một lần, không simulator, không sửa mã sản phẩm. Log: `/priv
 
 **Việc tester cần kiểm:** mở vài dòng `option_and_card` trong 22 dòng đổi (vd `be-mat-trai-dat/04` dòng 524, `dai-duong/02` dòng 381) xem đúng mục lựa chọn; dòng tổng `images check` có ba số cộng bằng `image_reused`.
 
+## Dev (27/11, đợt 4 của SK-074) · mục 10: `--rules` cho `images check`
+
+**Đã làm** (`tools/content-cli`, không đụng `content/`):
+- `images check` và `images fetch` nhận `--rules <file>` (mặc định `content/rules.json`). `selectionShapeWarnings` (`src/images/aspect-report.ts`) có tham số `rulesFile`, dùng cho cả `checkMarkdown` (đọc bài) lẫn `authoring.image_max_per_run`; trước đây cả hai cố định `DEFAULT_RULES_FILE`. Quyết định dev: thêm cho cả `fetch` vì hai lệnh dùng chung bộ cờ và chung phần kiểm cuối lượt.
+- File `--rules` không nạp được (không có, JSON hỏng, sai `rules.schema.json`): in `<file> [pointer] / <lý do>` và exit 1, như đường dẫn thiếu. Trước khi chặn, lần thử đầu cho thấy file rules thiếu làm mọi bài thành "Chưa kiểm" và số về 0 mà vẫn exit 0 (`rulesFileProblems` trong `aspect-report.ts`, gọi ở đầu `runImagesCheck` và `runImagesFetch`).
+- Usage của `images` và README (mục "Ảnh nhỏ, ảnh dùng lại") ghi cờ mới.
+- Hai sửa còn lại của mục 10 (pointer `option_and_card`, tóm tắt theo `reason`) và TSV đã xong ở "Dev (27/11 lượt 3)". Lượt này không đổi số cảnh báo nên **không sinh lại TSV**.
+
+**Test:** `test/aspect.test.ts` (sửa test có sẵn, không thêm test mới), ca fixture Discoverer (`q1_rice` ở q1 và q5, mặc định `twice_in_run` 1): chép `content/rules.json`, đặt `discoverer.authoring.image_max_per_run = 2`, gọi `runImagesCheck` với `rulesFile` đó → dòng tổng `image_reused 0 (places_in_lesson 0, option_and_card 0, twice_in_run 0)`. Đây là đường dây thật rules → `authoringOf` → `imageUsageWarnings` mà tester dev lượt 2 ghi "Chưa kiểm". Cùng test: `rulesFile` trỏ file không có → exit 1, một dòng `no-rules.json / không tìm thấy file`.
+
+**Kết quả:** `tools/content-cli` `npm test` **498/498 pass**, typecheck sạch. `validate content`: 0 lỗi, 290 cảnh báo (lần chạy cuối 289, chênh do content-editor đợt 3 đang sửa `thoi-tiet-va-cac-mua/02`, xem SK-071 dev đợt 4). `images check content/images/explorer/goi-ten-va-nhom-dong-vat` có và không có `--rules content/rules.json`: cùng kết quả (`image_reused` 24 = 13 + 7 + 4).
+
+**Việc tester cần kiểm:** chạy `images check <thư mục> --rules <bản chép rules.json có image_max_per_run khác>` trên một chủ đề thật, số `twice_in_run` đổi theo; `--rules` trỏ file không có hay JSON hỏng thì exit 1, có dòng lý do.
+
+## Tester dev lượt 3 (27/11, đợt 4 của SK-074) · rà mục 10
+
+Chạy một lượt lúc **19:55–19:57 ngày 27/11** từ gốc repo, trên bản làm việc hiện tại (dev đã commit phần
+máy ở `624d55f`; `tools/content-cli` không có thay đổi chưa commit trừ `test/rules.test.ts` của SK-071).
+
+**Kết luận: 0 lỗi chặn. Ba việc của mục 10 đều đạt.**
+
+### (b) Pointer `option_and_card` trỏ vào ô lựa chọn — đạt
+
+`node tools/content-cli/src/cli.ts images check content/images` → **93/93 dòng `option_and_card`
+có pointer dạng `/…/options/<n>/image`**, không còn dòng nào trỏ vào hình câu, thẻ `bank` hay thẻ `items`
+(đếm: `grep option_and_card | grep -c '/options/[0-9]*/image'` = 93, bằng tổng).
+
+Mở ba dòng bằng mắt, dòng markdown rơi đúng vào ô lựa chọn:
+
+| Dòng máy báo | Kiểm |
+| --- | --- |
+| `explorer/bau-troi-ngay-va-dem/06-tren-bau-troi-co-gi.md:484` `/quiz/4/options/0/image` (ví dụ của dev) | `#### option q5_kite` ở dòng 478, dòng 484 là `image.brief:` của chính ô đó ✔ |
+| `discoverer/be-mat-trai-dat/03-ben-trong-trai-dat.md:355` `/quiz/0/options/0/image` | `#### option q1_crust` ở dòng 351, 355 là `image.brief:` ✔ ; `places` liệt kê `q1.q1_crust, q2.q2_crust`, chỗ đầu khớp pointer |
+| `discoverer/be-mat-trai-dat/05-dong-dat-va-song-than.md:94` `/warmup/0/options/2/image` | `#### option w1_lava` ở dòng 90, 94 là `image.brief:` ✔ |
+
+### (c) Dòng tóm tắt `images check` tách theo `reason` — đạt
+
+```
+images check: 140 file chọn ảnh · lệch khung 30 · image_small 130 · image_reused 449
+  (places_in_lesson 257, option_and_card 93, twice_in_run 99) · cache content/.images (không tải, không ghi)
+```
+
+Đếm lại từng dòng trong thân log: `places_in_lesson` 257, `option_and_card` 93, `twice_in_run` 99,
+cộng đúng **449** = số trong dòng tổng. Dòng theo chủ đề (`Ảnh nhỏ, ảnh dùng lại (SK-069)`) cộng lại cũng
+ra 449 và 130. Lý do 0 dòng vẫn in số 0: `images check content/images/discoverer/nuoc-doi-dang` →
+`image_reused 4 (places_in_lesson 0, option_and_card 0, twice_in_run 4)` ✔
+
+### `--rules` cho `images check` (phần còn lại của mục 10) — đạt
+
+Chạy trên chủ đề thật `content/images/explorer/goi-ten-va-nhom-dong-vat`:
+
+| Lệnh | Kết quả |
+| --- | --- |
+| không `--rules` | `image_reused 24 (places_in_lesson 13, option_and_card 7, twice_in_run 4)` |
+| `--rules <bản chép rules.json, explorer.authoring.image_max_per_run = 1>` | `image_reused 40 (… twice_in_run **20**)` — đường dây rules → `authoringOf` → `imageUsageWarnings` chạy thật ✔ |
+| `--rules <file không có>` | `… / không tìm thấy file`, **exit 1** ✔ |
+| `--rules <JSON hỏng>` | `… / JSON không hợp lệ: Unexpected end of JSON input`, **exit 1** ✔ |
+
+### Số của lượt này (lưu ý khác số cũ)
+
+- `validate content`: **0 lỗi · 284 cảnh báo** = 151 `md_needs_check` + 64 `explorer_play_legacy`
+  + 48 `key_point_picture` + 20 `alt_words_en` + 1 `age_words_en`. Trước là 290; chênh 6 là
+  `key_point_picture` 54 → 48, do content-editor đợt 3 (SK-075) đang sửa `thoi-tiet-va-cac-mua/02`–`05`
+  lúc 19:49–19:53. **Không phải lỗi của dev**; PM đếm lại sau khi đợt 3 xong.
+- `images check content/images`: `image_small` **130** (trước 145), `image_reused` 449 (không đổi),
+  lệch khung 30. Chênh 15 của `image_small` theo chủ đề: `goi-ten-va-nhom-dong-vat` 10 → **2**
+  (designer chạy `images fetch --larger` cho #1 theo đợt 4 bước 3), và `co-the-cua-em` 8 → 6,
+  `noi-song-tren-trai-dat` 13 → 11, `sinh-vat-song-o-dau` 8 → 6, `chuoi-thuc-an` 6 → 5. Bốn chủ đề sau
+  không ai fetch; nhiều ảnh của #1 được dùng lại ở các chủ đề đó nên tải bản lớn một lần là đỡ cả bốn.
+  Designer xác nhận lại trong SK-077 phần C; **`SK-069-canh-bao.tsv` giờ lệch 15 dòng `image_small`
+  so với thực tế**, nên sinh lại trước khi dùng cho đợt 10.
+- `npm test` trong `tools/content-cli`: **498/498 pass, 0 fail** (gồm `usage.test.ts`, `aspect.test.ts`,
+  `rules.test.ts` của SK-071). Test "validate cả thư mục content/: chạy hết, dưới 2 giây" chạy mất
+  **1,81 s**, vẫn sát trần như PM đã ghi.
+
+### Góp ý (không chặn)
+
+1. Dòng theo chủ đề `Ảnh nhỏ, ảnh dùng lại (SK-069)` vẫn gộp `image_reused` một số, trong khi dòng tổng
+   đã tách ba `reason`. Tách luôn cho đồng bộ thì designer đỡ phải mở log chi tiết. (Nhỏ, tuỳ dev.)
+2. `SK-069-canh-bao.tsv` không có cột `reason` cho `image_small` (trống) nhưng số `image_small` đã cũ;
+   nếu PM dùng TSV làm nguồn cho đợt 10 thì nên sinh lại sau mỗi lượt `fetch --larger`.
+
+## Dev (27/11 lượt 4) · góp ý 1 của "Tester dev lượt 3"
+
+- **Dòng theo chủ đề tách `image_reused` theo lý do**, như dòng tổng, kể cả lý do 0 dòng. Hàm mới `countUsageWarning` trong `src/images/aspect-report.ts` đếm thêm khoá `image_reused.<reason>`; `usageCountsText` in `image_reused N (places_in_lesson a, option_and_card b, twice_in_run c)`. Một hàm chung nên dòng này đổi ở cả `images check`, `images fetch` và cảnh báo của `build` (`src/build/command.ts` dùng cùng hàm). Ví dụ thật: `be-mat-trai-dat image_small 6, image_reused 32 (places_in_lesson 10, option_and_card 10, twice_in_run 12)`.
+- **Test đo giờ:** "validate cả `content/` dưới 2 giây" đỏ hai lần trong lượt này (2,38 s trong `npm test`, 2,08 s chạy riêng; lượt thứ ba 1,96 s). Theo dòng "Còn lại" (PM chốt trước) đã nới trần lên **3 s** trong `test/markdown.test.ts`.
+- **Không** sinh lại `SK-069-canh-bao.tsv` (phiên chính chưa bảo); góp ý 2 của tester vẫn để đó.
+
+Kết quả chạy (27/11, khoảng 20:00–20:10):
+- `npm test` trong `tools/content-cli`: **503/503 pass, 0 fail** (thêm 1 test `usageCountsText` và một assert dòng theo chủ đề của `runImagesCheck` trong `test/aspect.test.ts`; 4 test còn lại là của SK-076 B5).
+- `npm run typecheck`: sạch.
+- `node tools/content-cli/src/cli.ts images check content/images`: dòng tổng `image_small 128 · image_reused 449 (places_in_lesson 257, option_and_card 93, twice_in_run 99)`. Cộng các dòng theo chủ đề ra đúng 128 / 449 / 257 / 93 / 99. `image_small` 130 → 128 là do designer đang fetch ảnh lớn, không do sửa này.
+
 ## Phụ thuộc · Quyết định đã ghi · Câu hỏi còn mở
 
 **Phụ thuộc:**
@@ -366,9 +459,9 @@ PM đọc "Dev (27/11 lượt 2)", "Tester dev lượt 2" và kết quả của 
 | 429 cả `content/images/discoverer` | 911 ảnh, 0 lỗi |
 
 **Còn lại (không chặn đợt 3, 4):**
-- Dev: mục 10 (Quyết định 14), cùng lượt đợt 4; tester chạy lại `images check` sau khi sửa.
+- ~~Dev: mục 10 (Quyết định 14), cùng lượt đợt 4; tester chạy lại `images check` sau khi sửa.~~ **xong 27/11: dev ở "Dev (27/11, đợt 4 của SK-074)", tester ở "Tester dev lượt 3" — 3/3 đạt. Còn việc: sinh lại `SK-069-canh-bao.tsv` vì `image_small` đã 128 (trước 145), chờ phiên chính bảo. Góp ý 1 (tách lý do ở dòng theo chủ đề) dev sửa ở "Dev (27/11 lượt 4)".**
 - Khung Lower Twin trên ảnh lớn: designer xem ở SK-077 phần B (đợt 11).
-- Test đo giờ "validate dưới 2 giây" sát trần (1,92 s). Nếu đỏ chập chờn hai lần, dev nới trần lên 3 s (PM chốt trước, không cần hỏi lại).
+- ~~Test đo giờ "validate dưới 2 giây" sát trần (1,92 s). Nếu đỏ chập chờn hai lần, dev nới trần lên 3 s (PM chốt trước, không cần hỏi lại).~~ **Đỏ hai lần ngày 27/11 (2,08 s, 2,38 s); dev đã nới trần lên 3 s.**
 - Duy: commit.
 
 **Câu hỏi còn mở:**

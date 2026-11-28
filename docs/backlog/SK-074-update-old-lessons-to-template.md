@@ -1,6 +1,6 @@
 # SK-074 · Đưa bài cũ lên template mới (kế hoạch và điều phối)
 
-Trạng thái: in_progress (**27/11 lượt 3: đợt 1, 2, 2b xong, PM đã nghiệm thu; kế tiếp đợt 3 và đợt 4 chạy song song có điều kiện, brief ở "Đợt 3 và đợt 4 · brief"**) · Lịch sử: (mở 27/11; đợt 1 bắt đầu; 27/11 lượt 2: đợt 2 xong phần chính, thêm đợt 2b, phân cảnh báo SK-069 vào đợt) · Ngày: 2026-11-27 · Phụ trách: pm (điều phối); các ticket con ghi người làm · Tester: tester
+Trạng thái: in_progress (**28/11: đợt 1, 2, 2b, 3, 4 xong, PM đã nghiệm thu (mục "Nghiệm thu PM đợt 3 và đợt 4 (28/11)"). Đợt 10 chờ Duy thử mẫu giỏ #1. Kế tiếp làm được ngay: đợt 5 (designer ảnh #1 *Bề mặt Trái Đất*, rồi SK-076 D0) và đợt 6**) · Lịch sử: (27/11 lượt 3: đợt 1, 2, 2b xong; mở 27/11; đợt 1 bắt đầu; 27/11 lượt 2: đợt 2 xong phần chính, thêm đợt 2b, phân cảnh báo SK-069 vào đợt) · Ngày: 2026-11-27 · Phụ trách: pm (điều phối); các ticket con ghi người làm · Tester: tester
 Nguồn: `docs/audit-template-2026-11-27.md` (bản rà, mục 8 là quyết định 27/11). Duy 27/11 trả lời "có" cho G1–G5 Explorer và cho `fact` Discoverer. Duy kết luận, nguyên văn: "tóm lại lại cập nhật lại những bài cũ theo những ý đã chốt mới, những changes mới." Ba câu còn lại Duy không trả lời; chế độ auto (Duy 17/11, 22/11) nên PM chốt theo đề xuất.
 
 ## Mục tiêu
@@ -31,8 +31,8 @@ Ba luật xếp thứ tự:
 | **1** ✓ | SK-070 lô 4 | `fact` 48 nhóm Explorer #9, #10; dọn "Dùng lại hình" (24 dòng, không phải 28: SK-070 Quyết định 52); sửa dòng `>` `lon-len/04`; designer xem 3 ảnh #7, #8. **Xong 27/11, PM nghiệm thu** ("Nghiệm thu PM lô 4"); SK-070 sang `review` | 12 (+1 dòng #8) | content-editor, designer, tester; phiên chính (agent web mở link, TTS, build, chạy thử) | — |
 | 2 ✓ | SK-076 mục B → SK-071 bước 1 (dev, vector) → SK-069 | Máy và mẫu, không đụng `content/`: pipeline `fact` Discoverer; schema và vector giỏ; cảnh báo ảnh và ghép ý chính. Designer: màn giỏ, rồi mẫu `fact` Discoverer. ios-dev: engine và màn giỏ, rồi SK-054. **Xong 27/11, PM nghiệm thu** (mục "Nghiệm thu PM đợt 2" ở SK-071, SK-076, SK-069, SK-054) | 0 | dev, tester, designer, ios-dev | — |
 | **2b** ✓ | SK-069 mục 9 + SK-076 B4; SK-069 việc phiên chính | Dev: luật 11 theo tuổi (Explorer 2 lần), lý do `option_and_card`, chỉnh `fact_numbers`; chạy lại mục 8. Tester: rà diff, ghim 3 case `key_point_warnings`. Phiên chính: `images fetch --larger` Lower Twin, một lượt fetch `content/images/discoverer` (429); chạy simulator một lần cho màn giỏ (SK-071). **Xong 27/11** (dev 493/493; fetch 0 lỗi; iPhone 16 một lượt). Mẩu `fact` Discoverer trên máy gộp vào D0 (đợt 5). Tester dev lượt 2: 0 lỗi chặn; bốn góp ý nhỏ giao dev ở đợt 4 (SK-069 mục 10, SK-076 B5) | 0 | dev, tester; phiên chính | — |
-| 3 | SK-075 | G1–G5 cho 7 bài Explorer; sửa `TEMPLATE.md`, gồm luật ảnh 11 nới cho Explorer (B7) và câu `--key-points` ở luật 4 (B8); dọn 3 chỗ "Dùng lại hình" ở `thoi-tiet-va-cac-mua/02`; tester rà lại hai câu đổi sau tester lô 4 | 7 | content-editor, tester; designer (nếu cần ảnh ví dụ thế giới); phiên chính | **Ngay** (đợt 1 xong). Song song đợt 4, xem "Đợt 3 và đợt 4 · brief" |
-| 4 | SK-071 bước 1 (+ SK-077 phần C cho #1, SK-054 máy quét `alt`) | Phiên chính thêm `play_types` vào `content/rules.json` (SK-071 Quyết định 16). Đổi khay 8 bài #1 sang giỏ; gộp sửa máy báo của #1; chạy thử; **Duy thử mẫu** | 8 | designer (ảnh #1), content-editor; ios-dev; dev (test `rules`); tester; phiên chính | **Ngay** (đợt 2b xong). Song song đợt 3, trừ đoạn TEMPLATE: chờ SK-075 mục B xong |
+| **3** ✓ | SK-075 | **Xong 28/11, PM nghiệm thu; SK-075 sang `review`.** G1–G5 cho 7 bài Explorer; sửa `TEMPLATE.md`, gồm luật ảnh 11 nới cho Explorer (B7) và câu `--key-points` ở luật 4 (B8); dọn 3 chỗ "Dùng lại hình" ở `thoi-tiet-va-cac-mua/02`; tester rà lại hai câu đổi sau tester lô 4 | 7 | content-editor, tester; designer (nếu cần ảnh ví dụ thế giới); phiên chính | **Ngay** (đợt 1 xong). Song song đợt 4, xem "Đợt 3 và đợt 4 · brief" |
+| **4** ✓ | SK-071 bước 1 (+ SK-077 phần C cho #1, SK-054 máy quét `alt`) | **Xong 28/11, PM nghiệm thu trừ phần của Duy; SK-071 sang `review`, bản Release đã cài iPhone Duy.** Phiên chính thêm `play_types` vào `content/rules.json` (SK-071 Quyết định 16). Đổi khay 8 bài #1 sang giỏ; gộp sửa máy báo của #1; chạy thử; **Duy thử mẫu** | 8 | designer (ảnh #1), content-editor; ios-dev; dev (test `rules`); tester; phiên chính | **Ngay** (đợt 2b xong). Song song đợt 3, trừ đoạn TEMPLATE: chờ SK-075 mục B xong |
 | 5 | SK-077 phần A #1 → SK-076 D0 | Designer: ảnh #1 *Bề mặt Trái Đất* trước. Rồi app Discoverer hiện, đọc `fact`; luật `fact` Discoverer vào TEMPLATE; `fact` #1, gộp sửa máy báo | 5 | designer → ios-dev; content-editor; tester; phiên chính | Sau SK-070 lô 4 nghiệm thu, mẫu designer, đợt 2b |
 | 6 | SK-077 phần A (designer, theo chủ đề) | Phần ảnh của pilot #2–#6: `--larger`, `images check`, rà mắt, 6 ảnh mượn lỗi, bảng "câu tả ảnh thật". Chỉ sửa `content/images/`; chữ trong bài sửa ở lô `fact` (SK-076 Quyết định 10). Mỗi chủ đề xong trước lô của nó | 0 (chữ gộp vào đợt 7–9) | designer, tester | Rà mắt: ngay khi designer rảnh. Chạy song song đợt 5–9, luôn đi trước lô kế |
 | 7 | SK-076 D1 | `fact` #2, #3, #4 + sửa máy báo (ý chính, `alt`, brief) | 13 | content-editor, designer (ảnh brief mới), tester; phiên chính | Sau D0 và phần A của #2–#4 |
@@ -210,6 +210,79 @@ Thứ tự (SK-071 Quyết định 16, 18; SK-054):
 - tiêu chí bước 1 tick, trừ phần cần Duy;
 - bản Release đã cài trên iPhone Duy.
 
+## Nghiệm thu PM đợt 3 và đợt 4 (28/11, chế độ auto)
+
+**Kết luận: cả hai đợt đạt.** SK-075 sang `review` (11/11 tiêu chí). SK-071 sang `review` cho bước 1: 8/11 tiêu chí, ba dòng còn lại cần Duy (Giảm chuyển động phần nhìn bằng mắt, VoiceOver thật, iPad). Chi tiết ở "Nghiệm thu PM (28/11)" của SK-075 và "Nghiệm thu PM bước 1 (28/11)" của SK-071.
+
+### 1. Đối chiếu "Xong là"
+
+| Đợt | Điều | Kết quả |
+| --- | --- | --- |
+| 3 | Tiêu chí SK-075 tick hết | Đạt, 11/11 |
+| 3 | `validate` 0 lỗi; `check-pack` OK; tester 0 lỗi chặn | Đạt |
+| 4 | 8/8 bài #1 dùng giỏ; `validate` 0 lỗi, `explorer_play_legacy` còn 56; `check-pack` OK | Đạt |
+| 4 | #1 có 0 cảnh báo ảnh theo ngưỡng Explorer | Đạt: `images check` #1 0 dòng |
+| 4 | Tiêu chí bước 1 tick, trừ phần cần Duy | Đạt: 8 tick, 3 chờ Duy |
+| 4 | Bản Release cài trên iPhone Duy | Đạt |
+
+Lượt chạy của phiên chính 28/11 (một lượt cho cả hai đợt):
+- `content/rules.json` có `play_types`.
+- `content/syllabus.json` có ba tên mới.
+- `validate content`: 0 lỗi, 270 cảnh báo (trước hai đợt 290); `explorer_play_legacy` 56.
+- `images check`: #1 0 cảnh báo.
+- TTS EN, VI; `build --require-lang en,vi`; `check-pack` OK (2523 ảnh, 0 lỗi).
+- iPhone 16: unit 406/406, UI 30/30. Test SK047 sửa sau lượt chạy, phiên chính chạy lại riêng test đó, đạt.
+- Clip nghe cho Duy: 40 clip ở `/private/tmp/claude-501/-Users-buiduyluu-Documents-personal-science-kids/2e25a331-48c3-4725-8af8-ae524833a084/scratchpad/sk074-r34-nghe-vi/` (có `README`), đã ghi vào `docs/tasks.md` mục 5.
+
+Dev đợt 4: `rules.test.ts` có test `PLAY_TYPES_BY_AGE` trùng `rules.json`; `content-cli` 503/503 (tester chạy). SK-069 mục 10 và SK-076 B5 đã làm (ghi ở hai ticket đó).
+
+### 2. Tên bài đổi (PM chốt theo chế độ auto)
+
+- #9/3 **Plains · Đồng bằng**.
+- #2/7 **What tiny animals need · Con vật nhỏ cần gì**.
+- #1/1, chỉ tên VI: **Những con vật quen thuộc**.
+
+PM đã sửa `syllabus.md` (nhật ký 28/11), `syllabus-lessons.md`, `docs/oak/` (hai file), và ghi vào SK-041, SK-046, SK-048, SK-050, SK-058. Đã ghi kết luận về giỏ vào SK-026, SK-040, SK-043, SK-047 câu 4.
+
+### 3. Dời sang đợt 10, 11
+
+**Đợt 10** (Explorer #2–#10, giỏ và máy báo; lượt mở bài có sẵn, không thêm lượt):
+1. **`alt` P1 của các chủ đề khác.** Máy quét SK-054 đã chạy trên 64 bài; #1 nay 0 dòng. Sửa `alt` lựa chọn lộ đáp án ở chủ đề nào thì làm trong lượt giỏ của chủ đề đó (SK-071 Quyết định 27/11 điểm 2). Danh sách theo chủ đề ở SK-054.
+2. **#1 bài 8 q5 cá ngựa:** cá ngựa nay là ảnh mới duy nhất, mà lại là đáp án, nên có thể vướng luật "đáp án không là ảnh mới duy nhất". Content-editor chọn: giữ và ghi lý do DOK 2, hoặc đổi một lựa chọn sai sang ảnh lạ. #1 không mở lại riêng cho việc này: sửa khi có lượt mở #1, hoặc ghi vào SK-071 nếu Duy thử mẫu xong mà phải sửa #1.
+3. **Miệng giỏ che mép trên của ảnh mẫu 8–10 pt** (cánh cò bài 1, mép trời bài 2). Designer so với canvas `x71-start`. Nếu lệch spec thì ghi việc cho ios-dev; nếu đúng ý thì ghi lại để content-editor, designer chọn khung ảnh giỏ chừa mép trên. Làm trước khi chọn ảnh giỏ cho #2.
+4. Đầu đợt, tester chạy `reuse.py` trên #1 (lượt sửa sau tester không có tester lượt hai). Sửa 5 dòng "Dùng lại hình" hỏng (`tray_stool`, `tray_rubber_duck`) ở `chuoi-thuc-an/01`, `co-the-cua-em/01`, `/02`, `lon-len/01`.
+5. Từ SK-075:
+   - `thoi-tiet-va-cac-mua/01`: `no_shared_words` ý 1, ý 3; ghi chú theo miền.
+   - #5/5: ghép ý chính hoà 2–2, chạy `--key-points` ngay sau khi sửa.
+   - Ô Spring #5/2: thêm ví dụ nơi khác ngay trong ô (tuỳ chọn).
+   - `nui-song-va-bien/03`: chữ "dự kiến" ở dòng `>` ghép ý chính.
+   - #2/7: hai chữ hành vi trong quiz, nếu Duy muốn sạch hơn.
+   - Ô "Tet" #5/5 thành "New Year" chung, nếu Duy muốn.
+6. Ảnh giỏ: luật SK-071 Quyết định 24 (ưu tiên ô Học, được lấy ảnh khác khi có lý do).
+
+**Đợt 11:** tên bài cũ #9/3 trong ghi chú biên tập ba bài Discoverer: `song-ho-va-vong-tuan-hoan-nuoc/_topic.md`, `/03`, `dai-duong/01` (SK-075 góp ý 5). PM grep thêm một chỗ cùng loại: `song-ho-va-vong-tuan-hoan-nuoc/07` dòng 708 còn tên VI cũ #1/01 "Con vật nuôi trong nhà". Sửa cùng lượt đó.
+
+### 4. Đề xuất ticket nhỏ cho ios-dev (ngoài đợt)
+
+`AVAudioPlayer.play` (và `prepareToPlay`) chạy trên luồng chính trong `AVClipBackend.play`. Khi CoreAudio kẹt (gặp trên Mac 28/11), cả app đứng. PM đề xuất mở ticket nhỏ cho ios-dev:
+- chuyển phát clip sang hàng đợi nền, hoặc có hẹn giờ bỏ qua clip;
+- tiêu chí: backend giả treo thì màn vẫn chạm được và bài đi tiếp không tiếng.
+
+Không chặn đợt nào; làm khi ios-dev rảnh. Phiên chính đồng ý thì PM viết ticket (số kế tiếp).
+
+### 5. Việc của Duy (không ai làm thay được)
+
+- **Có chặn đợt 10:** thử mẫu giỏ #1 trên iPhone thật (bản Release đã cài), so với khay SK-072, SK-073.
+- Nghe 40 clip ở `sk074-r34-nghe-vi`.
+- Kiểm trên máy thật: iPad (bài #1/5, 3 giỏ 6 thẻ), VoiceOver ("Put in …"), Giảm chuyển động.
+- Các quyết định PM chốt tạm, Duy đổi được:
+  - ba bài hai giỏ;
+  - ảnh giỏ không lấy từ ô Học ở bài 1, 2, 3, 5;
+  - ba tên mới;
+  - #5/5 giữ tên "Twelve months";
+  - giữ ô "Tet".
+- Commit.
+
 ## Ngoài phạm vi
 
 - Rà ảnh bằng mắt toàn bộ 131 bài (phương án (c) của bản rà).
@@ -219,7 +292,7 @@ Thứ tự (SK-071 Quyết định 16, 18; SK-054):
 
 ## Tiêu chí nghiệm thu (đóng SK-074)
 
-- [ ] SK-070 lô 4, SK-069, SK-075, SK-071 (bước 1 và 2), SK-076 (D0–D5), SK-077 (A, B, C) đều ở `review` hoặc `done`, PM đã nghiệm thu. *(27/11 lượt 3: SK-070 lô 4 và SK-069 xong, `review`)*
+- [ ] SK-070 lô 4, SK-069, SK-075, SK-071 (bước 1 và 2), SK-076 (D0–D5), SK-077 (A, B, C) đều ở `review` hoặc `done`, PM đã nghiệm thu. *(27/11 lượt 3: SK-070 lô 4 và SK-069 xong, `review`. 28/11: SK-075 `review`; SK-071 bước 1 `review`, chờ Duy thử mẫu; SK-077 phần C cho #1 xong)*
 - [ ] PM chạy lại bản rà template (cùng cách mục 1 của bản rà 27/11). Kết quả:
   - 20 chủ đề đạt T1–T15;
   - T10: Discoverer #1–#6 giữ nét cũ, có chủ ý;
@@ -231,7 +304,7 @@ Thứ tự (SK-071 Quyết định 16, 18; SK-054):
 ## Phụ thuộc · Câu hỏi còn mở
 
 **Chờ Duy, có chặn:**
-- Duy thử mẫu giỏ #1 (sau đợt 4) thì mới làm đợt 10.
+- Duy thử mẫu giỏ #1 thì mới làm đợt 10. *(28/11: đợt 4 xong, bản Release đã cài iPhone Duy.)*
 
 **Chờ Duy, không chặn:**
 - commit lô 3 SK-070 và các đợt sau;
@@ -241,3 +314,4 @@ Thứ tự (SK-071 Quyết định 16, 18; SK-054):
 - publish canvas (màn giỏ, mẫu `fact` Discoverer). *(27/11 lượt 3)* Hướng 1 (giỏ) và hướng A (`fact` Discoverer) đang chốt tạm theo designer;
 - *(27/11 lượt 3)* nhãn "Bé có biết?" dùng chung cho Discoverer (SK-076 Quyết định 12; nên trả lời trước khi D0 đóng ở đợt 5);
 - *(27/11 lượt 3)* #10/6 Far away gần ý thẻ `sun_card` (SK-070 Quyết định 55, để mở, giữ câu).
+- *(28/11)* nghe 40 clip đợt 3–4; iPad, VoiceOver, Giảm chuyển động của màn giỏ; các quyết định chốt tạm ở mục "Nghiệm thu PM đợt 3 và đợt 4" mục 5.

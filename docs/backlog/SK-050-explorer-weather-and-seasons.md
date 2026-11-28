@@ -6,6 +6,15 @@ Nguồn: Duy 17/11 (yêu cầu; chốt bằng "bật mode auto, không cần h�
 > **Số ticket:** brief ban đầu ghi SK-049, nhưng SK-049 đã được phiên khác dùng cho Explorer #6 *Cơ thể của em* (17/11), nên lấy SK-050.
 > **Chốt 17/11.** Duy (lời Duy do phiên chính chuyển lại): "bật mode auto, không cần hỏi thêm". Sáu câu ở "Câu hỏi 1–6" theo đề xuất PM. Câu còn mở chỉ là chỗ cần người chuyên môn kiểm.
 > **Tài liệu đã sửa 17/11 (pm):** đề xuất, ticket này, dòng `docs/backlog/README.md`, ghi chú câu D4 ở `docs/syllabus-review-2026-11-13.md`, ghi chú ở `docs/explorer-habitats-proposal.md` mục 5.
+> **28/11, [SK-075](SK-075-explorer-g1-g5-and-template.md) (G1–G5, PM nghiệm thu 28/11):** chủ đề này thôi chia mùa theo miền Việt Nam. Mùa dạy như một ý chung: có nơi bốn mùa; có nơi ấm áp, một năm có mùa mưa và mùa khô. Tên bài, `slug`, `id` không đổi. Những gì đổi (bảng đầy đủ ở SK-075 "Content-editor (đợt 3)" mục 2, 4):
+> - Bài 2: ý chính 1, 2 (bỏ "In the north", hoa đào Tết); ô Four seasons, Summer; dọn 3 chỗ "Dùng lại hình".
+> - Bài 3: giải thích q6 thôi lấy Hà Nội làm ví dụ duy nhất.
+> - Bài 4: ý chính 1, 2; ô Rainy season "In warm places…"; q6 thôi nói "the south".
+> - Bài 5: ý chính 2, 3 (bỏ Tết khỏi ý chính); ô Back to school. Tên "Twelve months" và ô "Tet" giữ (PM chốt, Duy đổi được).
+> - Bài 6: ý chính 3; ô North, South thành "Four seasons", "Rainy and dry"; ô Again; hai nhãn nhóm khay.
+> - `_topic.md`: hai `correction`, đoạn "Nơi, không chia theo miền", bảng ghép ý chính theo `validate --key-points`.
+>
+> SK-070 Quyết định 27, dòng "Rainy season: 'In the south'", hết hiệu lực. Các mục dưới đây nói "miền Bắc", "miền Nam" là lịch sử.
 > **Lượt 2, 17/11:** danh mục `content/syllabus.json` đã đổi (Explorer 12 / 79, cả app 45 / 390; phiên chính kiểm: `validate content` 0 lỗi, dòng tổng "3 nhóm, 45 chủ đề, 390 bài"; `npm test` content-cli 399/399). pm đã sửa `syllabus.md` (dòng trạng thái, mục 0, 1, 2, 3, 7, 8 ý 2, 9), `syllabus-lessons.md` (bỏ #5, #8 cũ, thêm #5 mới, đánh lại #8–#12), `syllabus-progression.md` (dòng trạng thái, mục 4, ghi chú 5.1, mục 11 dòng "Mùa", mục 12 câu gộp hai chủ đề mùa), `prd.md` (dòng cập nhật, mục 1, bảng GĐ, rủi ro, "Đã chốt", "Còn mở"), `technical-plan.md` (dòng trạng thái, A1, A5, A7, A8), ghi chú ở SK-049. Chưa soạn bài.
 
 ## Mục tiêu

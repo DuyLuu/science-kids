@@ -3,6 +3,14 @@
 Trạng thái: review · Ngày: 2026-11-12 · Phụ trách: content-editor (soạn), designer (hình), main session chạy lệnh · Tester: tester
 Nguồn: Duy 12/11; content/syllabus.json (`naming-and-grouping-animals`); Oak unit [Naming and grouping animals](https://www.thenational.academy/teachers/programmes/science-primary-ks1/units/naming-and-grouping-animals/lessons); sườn ở `docs/oak/naming-and-grouping-animals.md`; SK-026 (luật quiz Explorer); content/rules.json (explorer: câu EN ≤ 8 từ, 2–3 lựa chọn, `single_choice`/`true_false`/`order_sequence`, mọi lựa chọn có hình)
 
+> **28/11, [SK-071](SK-071-explorer-play-sort-into-groups.md) bước 1 (PM nghiệm thu, chờ Duy thử):**
+> - Chơi của cả 8 bài đổi từ khay `build_tray` sang xếp vào giỏ `sort_into_groups`.
+> - Tên VI bài 1 "Con vật nuôi trong nhà" → **"Những con vật quen thuộc"**; tên EN giữ theo Oak.
+> - Ý chính bài 5, 6, 7 sửa chữ để ghép đúng ô Học; ý không đổi.
+> - Nhiều ảnh, `alt` đổi theo máy báo (SK-077 phần C, SK-054).
+>
+> Bảng và tên bài cũ ở dưới là lịch sử.
+
 ## Mục tiêu
 Chủ đề Explorer đầu tiên có 6 bài theo đúng thứ tự Oak, bé 5–7 tuổi chơi được bằng nghe và nhìn.
 

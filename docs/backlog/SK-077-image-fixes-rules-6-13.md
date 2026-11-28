@@ -60,6 +60,30 @@ Mọi ảnh trong 20 chủ đề đang chơi được qua các luật ảnh máy
 
 Số theo từng lô ở [SK-074](SK-074-update-old-lessons-to-template.md) "Phân cảnh báo máy vào đợt".
 
+**Phần C · #1 đợt 4, designer 27/11** (`images fetch --larger` trên `content/images/explorer/goi-ten-va-nhom-dong-vat/`, rồi `images check content/images`; ngưỡng Explorer của SK-069 mục 9)
+
+| #1 | `image_small` | `places_in_lesson` | `option_and_card` | `twice_in_run` | lệch khung |
+| --- | --- | --- | --- | --- | --- |
+| Trước | 10 | 13 | 7 | 4 | 0 |
+| Sau | 0 | 13 | 7 | 4 | 0 |
+
+- `fetch --larger`: 192 ảnh khác nhau, 82 tải lại bản Commons lớn hơn (1920/3840 px), 110 đã có, 0 lỗi; 7 lần HTTP 429, đều qua khi thử lại. Cả 82 ảnh: tỉ lệ bản gốc trùng bản cũ, credit và giấy phép không đổi (CC0, PD, CC BY 2.0–4.0). Designer xem cặp cũ/mới của cả 82 ảnh: crop đúng chủ thể như cũ, chỉ nét hơn.
+- Hai ảnh Openverse/Flickr không tải bản lớn hơn được (Openverse chỉ cho bản `_b` 1024 px): nới crop vuông lên 602 px, ảnh vẫn trọn con vật hoặc ghế. Đó là `co-the-cac-con-vat` `tray.tray_stool` (573 → 602) và `con-vat-nuoi-trong-nha` `tray.tray_parakeet` (494 → 601). Hình ghép ghế đẩu ở #6 (`stool-5x2`, `stool-17x10`) chép phần riêng nên không đổi. Phải mở hai trang Flickr để kiểm tay CC0 trước khi phát hành.
+- Ảnh dùng chung nên chủ đề khác cũng bớt cảnh báo: `image_small` toàn bộ giảm từ 145 xuống 128. Có 7 dòng ngoài #1: `tray_buffalo` ở `chuoi-thuc-an/01`, `co-the-cua-em/01` (thêm `explore_needs`), `noi-song-tren-trai-dat/06`, `/08`; `tray_starfish` ở `sinh-vat-song-o-dau/04`; `tray_spider` ở `sinh-vat-song-o-dau/06`.
+- Còn 24 dòng `image_reused` của #1. Muốn sửa phải đổi chỗ dùng hình trong file bài (thẻ, lựa chọn, `same_as`) hoặc thêm ảnh khác, nên để content-editor xử lý trong lượt 8 bài (Quyết định 5). Ảnh mới thì designer tìm theo brief.
+
+**Phần C · #1 đợt 4 bước 5, designer 27/11 lượt 2** (sau lượt 8 bài của content-editor, SK-071 mục "Content-editor bước 1 (đợt 4)"; chi tiết ở SK-071 mục "Designer bước 5 (đợt 4)")
+
+| #1 | `image_small` | `places_in_lesson` | `option_and_card` | `twice_in_run` | lệch khung |
+| --- | --- | --- | --- | --- | --- |
+| Trước lượt này (bài đã đổi, file ảnh chưa đổi) | 0 | 8 | 3 | 2 | 0 |
+| Sau | **0** | **0** | **0** | **0** | **0** |
+
+- `images fetch content/images/explorer/goi-ten-va-nhom-dong-vat`: 191 ảnh khác nhau, 17 tải mới, 0 lỗi. `images check content/images`: toàn bộ `image_reused` 438 → 424 (places 252 → 243, option_and_card 89 → 86, twice 97 → 95), `image_small` 128, lệch khung 30 (không đổi). #1 không còn dòng nào.
+- 8 ảnh mới, đều Commons, không ảnh Flickr cần kiểm tay: 5 CC BY (2.0, 4.0), 3 Public domain (2 của NOAA). Danh sách ở SK-071.
+- Một dòng giảm ngoài #1 (`sinh-vat-song-o-dau` places 24 → 23) là **tác dụng phụ chưa muốn**: bốn mục ở chủ đề #2 dùng lại khoá của #1 mà khoá đó nay đổi ảnh. Phải sửa bốn mục đó trước build (SK-071, mục "Việc phải làm ngoài thư mục #1").
+- Lỗi cũ thấy khi rà (không thuộc máy báo, ghi để PM xếp lô): ảnh `dong-vat-co-vu` `learn.explore.explore_people` còn thấy mặt em bé ngủ (mờ, nửa trên khung), dù `note` ghi "cắt bỏ mặt em bé". Trái luật 9. Đề xuất cắt lại như `vocab.omnivore` của `con-vat-an-gi` (chỉ còn hai bàn tay); ô Học đổi ảnh thì content-editor kiểm lại `fact` (Quyết định 4). Ảnh này còn dùng ở `con-vat-an-gi` w3 và `sinh-vat-song-o-dau/vat-song-hay-khong-song`.
+
 ## Ngoài phạm vi
 
 - Rà bằng mắt toàn bộ Explorer và Discoverer #7–#10 (chỉ khi Duy muốn: phương án (c) của bản rà).
@@ -87,3 +111,5 @@ Số theo từng lô ở [SK-074](SK-074-update-old-lessons-to-template.md) "Ph�
 
 **Câu hỏi còn mở**
 - Không có câu cho Duy. Ảnh nào designer không tìm được bản thay đạt luật thì ghi "giữ kèm lý do" và PM quyết.
+
+**Phiên chính (27/11): kiểm tay giấy phép hai ảnh Flickr của phần C.** Agent web mở cả hai trang (HTTP 200). `127283891@N07/55457069064` ("Untitled", The Man-Machine) và `197474085@N03/52653656559` ("Curious Budgerigar", Yang Han) đều ghi "Public domain", link tới CC0 1.0. Đạt luật ảnh. Chủ thể ảnh (ghế đẩu, vẹt) do designer đã xem bằng mắt.

@@ -108,5 +108,170 @@ Nhận thêm (SK-071 Quyết định 20): nhãn VoiceOver có chèn tên nội d
 Tester chưa rà diff phần app của ticket này; tester rà cùng lượt máy quét ở đợt 4.
 
 **Còn lại:**
-- *Agent, đợt 4 của SK-074:* tester viết máy quét `alt` lựa chọn, chạy toàn Explorer, ghi số theo chủ đề vào ticket **trước** khi content-editor mở #1; content-editor sửa chỗ máy báo ở #1 trong lượt SK-071 bước 1. Chủ đề #2–#10 sửa ở đợt 10. Lượt unit đầy đủ (thêm ContentKitTests, ScienceKidsTests).
+- *Agent, đợt 4 của SK-074:* ~~tester viết máy quét `alt` lựa chọn~~ **xong 27/11, xem "Máy quét `alt` lựa chọn (tester, đợt 4)" bên dưới**; content-editor sửa chỗ máy báo ở #1 trong lượt SK-071 bước 1. Chủ đề #2–#10 sửa ở đợt 10. Lượt unit đầy đủ (thêm ContentKitTests, ScienceKidsTests).
 - *Duy, máy thật:* VoiceOver ở *Lớn lên* bài 1 q5, bài 2 w2, bài 3 q5 (hai tiêu chí còn mở). Câu hỏi trẻ khiếm thị: vẫn mở, không chặn.
+
+## Máy quét `alt` lựa chọn (tester, 27/11, đợt 4 của SK-074)
+
+### Máy quét
+
+Script: **`docs/backlog/SK-054-alt-scan.py`** (chép từ scratchpad phiên này để đợt 10 chạy lại được;
+PM dời chỗ nếu muốn — không đặt vào `tools/content-cli/src` vì đó là vùng của dev). Không sửa code sản phẩm.
+
+Cách chạy (một lượt, 27/11):
+
+```
+node tools/content-cli/src/cli.ts import content/explorer --content-root content --out <scratch>/json
+python3 docs/backlog/SK-054-alt-scan.py <scratch>/json content <scratch>/alt-scan.tsv
+```
+
+Đọc JSON schema v1 do `content-cli import` sinh từ markdown hiện tại (không dùng `content/.build/json` cũ
+ngày 25/11), rồi tra lại số dòng markdown theo `#### option <id>`.
+
+Kết quả từng dòng: **`docs/backlog/SK-054-alt-scan.tsv`** (624 dòng + tiêu đề; cột
+`tier, scope, topic, file, line, question, option, code, lang, correct, detail`).
+
+**Phạm vi ba mức `scope`** (đọc code app 27/11):
+- `choice` — thẻ `single_choice` của Explorer. **Đây là chỗ VoiceOver thật sự đọc `alt`**
+  (`ExplorerQuestionStep.swift:168` → `ChoiceAccessibility.label`). Chỉ các dòng này là việc của SK-054.
+- `order` — thẻ `order_sequence`. App đọc **label**, không đọc `alt`
+  (`ExplorerOrderSequence.swift:258`, `:179`). Báo để tham khảo.
+- `play` — món khay/giỏ Chơi. App đọc label (ios-dev 27/11). Báo để tham khảo.
+
+**Luật máy quét**
+
+| Mã | Báo khi | Vì sao |
+| --- | --- | --- |
+| `alt_missing` | lựa chọn có ảnh nhưng thiếu/rỗng `alt.en` hoặc `alt.vi` | VoiceOver không có gì để đọc |
+| `alt_duplicate` | hai lựa chọn cùng câu có `alt` giống hệt (en hoặc vi) | bé không phân biệt được hai thẻ |
+| `alt_is_label` | `alt` trùng nguyên văn `label` của chính lựa chọn đó | nghe `alt` = nghe `label`, đúng cái SK-054 muốn tránh; `alt` cũng không nói gì thêm về hình |
+| `alt_like_label` | `alt` chỉ khác `label` một mạo từ/loại từ ("A conical hat" vs "conical hat") | như trên, mức nhẹ hơn |
+| `reveal_prompt` | `alt` chứa một từ nội dung của `prompt` mà **không** `alt` nào của lựa chọn khác có | nghe xong là khoanh được thẻ, chưa cần biết đáp án |
+| `reveal_marker` | `alt` chứa chữ chỉ đúng/sai ("the answer is", "đáp án"…) | lộ thẳng |
+| `alt_long` | `alt.en` > 10 từ (ngưỡng Explorer `ALT_MAX_WORDS_EN`, `validate/age-rules.ts:735`) | nghe quá dài trước khi trả lời |
+| `label_discrim` (tầng 2) | `alt` của lựa chọn **đúng** chứa từ phân biệt của `label` đáp án (từ có trong label đúng mà không label sai nào có) | luật nguyên văn của ticket; rất nhiễu, xem ghi chú |
+| `reveal_explanation` (tầng 2) | `alt` của lựa chọn đúng chứa từ riêng của `explanation_correct` (trừ từ của prompt và của chính label) | "chữ của ý đúng–sai" |
+
+Bỏ qua từ chức năng EN/VI (gồm loại từ "con", "cái", "chiếc"); EN có cắt đuôi đơn giản (`-s`, `-ing`, `-ies`);
+VI so cả cụm hai âm tiết ("con gà", "sa mạc") lẫn âm tiết đơn.
+
+**Mốc nội dung:** ảnh chụp markdown lúc **19:46 ngày 27/11**. Chủ đề #1 `goi-ten-va-nhom-dong-vat`
+không ai sửa từ 25/11 nên bảng #1 dưới đây đúng với bản hiện tại. Riêng **7 bài của đợt 3 (SK-075)**
+(`thoi-tiet-va-cac-mua/02`–`05`, `nui-song-va-bien/03`, `noi-song-tren-trai-dat/03`,
+`sinh-vat-song-o-dau/07`) đang được content-editor sửa ngay lúc quét (19:49–19:57), nên **số dòng
+markdown của các bài đó đã trôi** (vd `nui-song-va-bien/03` `q1_plain` 345 → 350). Nội dung các dòng báo
+chưa đổi, nhưng phải chạy lại máy quét khi đợt 3 xong (~1 phút, lệnh ở trên) trước khi dùng số của #8, #9, #10.
+
+**Đã quét:** 64/64 bài Explorer · 244 câu `single_choice` có lựa chọn (58 Khởi động + 186 Quiz) ·
+37 câu `order_sequence` · 64 khay Chơi · **1224 ảnh lựa chọn/thẻ**.
+
+**Không có dòng nào** `alt_missing`, `alt_duplicate`, `reveal_marker`, `alt_long`:
+mọi lựa chọn có ảnh đều đủ `alt` EN và VI, không `alt` nào trùng nhau trong cùng một câu, không `alt` nào
+quá 10 từ EN, không `alt` nào nói thẳng "đáp án".
+
+### Số theo chủ đề (dòng `tier1`)
+
+Cột "P1 lộ đáp án" = dòng trên **lựa chọn đúng**, mã `reveal_prompt`, hoặc `alt_is_label`/`alt_like_label`
+mà `label` của lựa chọn đúng lại chính là từ phân biệt (`label_discrim` cũng báo) — nghĩa là nghe `alt`
+trước khi trả lời là nghe được chữ phân biệt đáp án. Đây là danh sách content-editor nên sửa trước.
+
+| Chủ đề | Dòng báo (thẻ lựa chọn) | trong đó P1 lộ đáp án | `reveal_prompt` | `alt_is_label` | `alt_like_label` | `order_sequence`* | khay Chơi* |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| #1 `goi-ten-va-nhom-dong-vat` | 10 | 5 | 6 | 3 | 1 | 4 | 3 |
+| #2 `co-the-cua-em` | 60 | 24 | 3 | 18 | 39 | 15 | 28 |
+| #3 `cay-quanh-em` | 26 | 12 | 15 | 6 | 5 | 3 | 15 |
+| #4 `sinh-vat-song-o-dau` | 26 | 19 | 17 | 2 | 7 | 0 | 5 |
+| #5 `lon-len` | 12 | 7 | 5 | 6 | 1 | 8 | 8 |
+| #6 `chuoi-thuc-an` | 9 | 3 | 6 | 3 | 0 | 0 | 3 |
+| #7 `bau-troi-ngay-va-dem` | 13 | 4 | 9 | 0 | 4 | 4 | 5 |
+| #8 `thoi-tiet-va-cac-mua` | 27 | 12 | 12 | 2 | 13 | 3 | 25 |
+| #9 `nui-song-va-bien` | 9 | 2 | 7 | 0 | 2 | 3 | 6 |
+| #10 `noi-song-tren-trai-dat` | 17 | 9 | 13 | 3 | 1 | 1 | 6 |
+| **Tổng** | **209** | **97** | **93** | **43** | **73** | **41** | **104** |
+
+\* Hai cột cuối là `scope` `order` và `play`: app **không** đọc `alt` ở đó, nên không phải việc của SK-054.
+Để lại cho PM quyết (xem "Câu hỏi cho PM").
+
+Tầng 2 trên thẻ lựa chọn: `label_discrim` 193 dòng, `reveal_explanation` 77 dòng. **Không dùng làm việc
+phải sửa**: `alt` buộc phải gọi đúng con vật/đồ vật trong hình, mà `label` cũng là tên con vật đó, nên luật
+nguyên văn "alt chứa từ phân biệt của label đáp án" báo gần như mọi câu (vd `w1_duck` của #1: `alt` "A duck
+standing on the grass", `label` "duck"). Đã để trong TSV (`tier2`) để PM và content-editor đọc khi cần.
+
+**Đối chiếu với tester SK-053:** máy quét cho *Lớn lên* 0 dòng P1 ở đúng ba câu của SK-053
+(bài 1 q5, bài 2 w2, bài 3 q5) — khớp với kết luận rà tay lượt 2.
+
+**Báo nhầm đã biết (khoảng 6/44 dòng `reveal_prompt` trên lựa chọn đúng):** từ chung trùng ngẫu nhiên —
+`co-the-cua-em/03:359` và `/04:70` ("bộ" trong "Bộ não" vs "Bộ phận nào…"), `noi-song-tren-trai-dat/06:441`
+và `/07:69` ("rất"), `noi-song-tren-trai-dat/05:361` ("lớn"), `lon-len/04:491` ("look" trong "looking up" vs
+"looks like"). Content-editor bỏ qua được, ghi lý do vào lượt của mình.
+
+### Danh sách đầy đủ chủ đề #1 `goi-ten-va-nhom-dong-vat` (cho SK-071 bước 1)
+
+Thẻ lựa chọn `single_choice` — chỗ VoiceOver đọc `alt`. 10 dòng, trong đó 5 dòng P1 (số 3, 4, 5, 6, 7).
+
+| # | File : dòng | Câu · id lựa chọn | Đáp án? | Mã | `alt.en` | `alt.vi` | Lý do |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | `01-con-vat-nuoi-trong-nha.md` : 79 | `w1` · `w1_hat` | sai | `alt_like_label` (en) | A conical hat | Chiếc nón lá | `alt.en` chỉ khác mạo từ so với `label.en` "conical hat" |
+| 2 | `01-con-vat-nuoi-trong-nha.md` : 79 | `w1` · `w1_hat` | sai | `alt_is_label` (vi) | A conical hat | Chiếc nón lá | `alt.vi` trùng `label.vi` "chiếc nón lá"; nghe `alt` = nghe `label` |
+| 3 | `02-dong-vat-co-vu.md` : 93 | `w2` · `w2_buffalo` | **ĐÚNG** | `alt_is_label` (vi) | A water buffalo | Con trâu | `alt.vi` trùng `label.vi` "con trâu" → bé nghe đúng tên đáp án trước khi chọn (bản EN có thêm "water", đỡ hơn) |
+| 4 | `03-chim-va-bo-sat.md` : 514 | `q5` · `q5_turtle` | **ĐÚNG** | `reveal_prompt` (vi) | A turtle walking | Con rùa đang bò | "bò" có trong `prompt.vi` "Con nào là **bò** sát, giống con rắn?" mà hai `alt` kia không có |
+| 5 | `03-chim-va-bo-sat.md` : 573 | `q6` · `q6_penguin` | **ĐÚNG** | `reveal_prompt` (vi) | A penguin on a rock | Chim cánh cụt đứng trên tảng đá | "chim" có trong `prompt.vi` "Con nào là **chim**?" mà hai `alt` kia không có |
+| 6 | `04-ca-va-luong-cu.md` : 360 | `q1` · `q1_perch` | **ĐÚNG** | `reveal_prompt` (vi) | A climbing perch in water | Cá rô đồng dưới nước | "cá" có trong `prompt.vi` "Con nào là **cá**?" mà hai `alt` kia không có |
+| 7 | `05-co-the-cac-con-vat.md` : 526 | `q5` · `q5_carp` | **ĐÚNG** | `reveal_prompt` (vi) | A carp swimming | Con cá chép đang bơi | "bơi" có trong `prompt.vi` "Con nào **bơi** bằng vây?" mà hai `alt` kia không có |
+| 8 | `06-con-vat-an-gi.md` : 438 | `q3` · `q3_buffalo` | sai | `alt_is_label` (vi) | A water buffalo | Con trâu | `alt.vi` trùng `label.vi` "con trâu" |
+| 9 | `06-con-vat-an-gi.md` : 556 | `q6` · `q6_grass` | sai | `reveal_prompt` (en) | Fresh green grass | Cỏ tươi | "grass" có trong `prompt.en` "A buffalo eats **grass**. What does a cat eat?" → nghe là biết thẻ này nhắc lại vế đã cho, dễ loại trừ |
+| 10 | `06-con-vat-an-gi.md` : 556 | `q6` · `q6_grass` | sai | `reveal_prompt` (vi) | Fresh green grass | Cỏ tươi | như trên, `prompt.vi` "Trâu ăn **cỏ**. Còn mèo ăn gì?" |
+
+Bốn dòng 4–7 đều là tiếng Việt và cùng một kiểu: câu hỏi hỏi "con nào là X", `alt.vi` của đáp án mở đầu
+bằng đúng chữ X. Bản EN của cùng bốn câu **không** bị (vd "A penguin on a rock" cho "Which one is a bird?"),
+nên sửa chỉ cần đổi `alt.vi`, không phải đổi hình hay `label`. Gợi ý hướng sửa (content-editor quyết):
+- 4 `q5_turtle`: "Con rùa đang bò" → tả cái nhìn thấy, tránh chữ "bò" (mai cứng, bốn chân ngắn).
+- 5 `q6_penguin`: "Chim cánh cụt đứng trên tảng đá" → tránh chữ "chim" (vd "Con vật đen trắng đứng trên tảng đá").
+- 6 `q1_perch`: "Cá rô đồng dưới nước" → tránh chữ "cá".
+- 7 `q5_carp`: "Con cá chép đang bơi" → tránh cả "cá" và "bơi".
+- 3 `w2_buffalo`: `alt.vi` nên tả thêm như bản EN (vd "Con vật to, có sừng cong"); hình này dùng lại nhiều
+  chỗ (#1 bài 2 `q4`, khay bài 2 và bài 6, `chuoi-thuc-an`, `lon-len`) nên đổi thì đổi đồng loạt — xem
+  ghi chú `alt` dùng lại ở bài 1 w2.
+- 1, 2 `w1_hat` và 8 `q3_buffalo`: lựa chọn sai, mức nhẹ, sửa nếu tiện.
+
+Dòng ngoài phạm vi đọc `alt` của #1 (app đọc `label`, **không** cần sửa cho SK-054):
+
+- `order` `02-dong-vat-co-vu.md`:458 `q4`·`q4_buffalo` — `alt.vi` trùng `label.vi` "Con trâu"
+- `order` `03-chim-va-bo-sat.md`:468 `q4`·`q4_hen` — "hen" / "con gà" có trong prompt "How does a hen grow?"
+- `order` `04-ca-va-luong-cu.md`:475 `q4`·`q4_frog` — "con ếch" có trong prompt "Con ếch lớn lên thế nào?"
+- `play` `02-dong-vat-co-vu.md`:272 `tray`·`tray_buffalo` — `alt.vi` trùng `label.vi` "Con trâu"
+- `play` `03-chim-va-bo-sat.md`:315 `tray`·`tray_turtle` — "bò" có trong prompt "Chọn chim và bò sát"
+- `play` `06-con-vat-an-gi.md`:284 `tray`·`tray_buffalo` — `alt.vi` trùng `label.vi` "Con trâu"
+
+### Content-editor đợt 4 (27/11) · đã sửa 10 dòng của #1 *(nháp AI)*
+
+Sửa trong lượt SK-071 bước 1; bảng cũ/mới ở SK-071 mục "Content-editor bước 1 (đợt 4)", mục 4.
+- 5 dòng P1 (số 3–7): `w2_buffalo` (bài 2), `q5_turtle`, `q6_penguin` (bài 3), `q1_perch` (bài 4), `q5_carp` (bài 5). Bốn dòng `reveal_prompt` chỉ sửa `alt.vi`; `w2_buffalo` sửa cả hai thứ tiếng.
+- 5 dòng còn lại: `w1_hat` (bài 1, hai dòng), `q3_buffalo` (bài 6), `q6_grass` (bài 6, hai dòng).
+- Dòng `order`, `play` không sửa (ngoài phạm vi). Khay cũ đã thành giỏ; thẻ giỏ app đọc tên, không đọc `alt`.
+- Chạy lại máy quét trên #1 sau khi phiên chính build: mong đợi 0 dòng `tier1` `choice` ở #1.
+
+**Chỗ cần sửa ngoài #1 (đợt 10 hay lượt của chủ đề đó; content-editor đợt 4 không mở):**
+- **Ảnh trâu bên suối** (`w1_buffalo` của *Khủng long*): trong #1 `alt` mới là "A buffalo drinking at a stream" · "Con trâu uống nước bên suối", đổi ở mọi chỗ dùng. Các bài sau còn `alt.vi` "Con trâu" (grep `alt.vi: Con trâu$`, 27/11). Không phải mọi dòng là cùng ảnh; người mở bài đối chiếu brief:
+  - Explorer: `chuoi-thuc-an/01` (2 chỗ), `/02`, `/03`, `/04`; `co-the-cua-em/01` (3 chỗ); `lon-len/02`; `noi-song-tren-trai-dat/01`, `/02`, `/06`, `/08`; `thoi-tiet-va-cac-mua/06`.
+  - Discoverer: `ho-hap/01`, `/03`; `khung-long/01` (2 chỗ), `/03`.
+  - Chỗ nào là lựa chọn đúng của câu hỏi "con nào là…" thì là P1 như `w2_buffalo`.
+- **Ảnh nón lá** (`w1_hat` bài 1): `alt` gốc đổi thành "A hat with a pointed top" · "Chiếc nón lá có chóp nhọn". Các chỗ "Dùng lại hình `w1_hat`" (`thoi-tiet-va-cac-mua/01`–`/04`, `/06`, `_topic.md`; `chuoi-thuc-an/02`) còn `alt` cũ nếu đã chép. Theo luật "`alt` chép của chỗ gốc", chép lại khi mở bài.
+
+### Câu hỏi cho PM
+
+1. `order_sequence` (41 dòng) và khay/giỏ Chơi (104 dòng): app đang đọc `label`, nên không lộ. Có muốn
+   áp cùng luật `alt` cho hai chỗ này không (ios-dev 27/11 đã kết luận "không cần đổi")? Nếu không thì
+   bỏ hẳn hai `scope` đó khỏi các lượt sau, chỉ còn 209 dòng.
+2. `alt_like_label` (73 dòng, riêng #2 `co-the-cua-em` đã 39) phần lớn là ô bộ phận cơ thể, `label` "hand"
+   và `alt` "A hand". Không lộ đáp án, chỉ là `alt` không thêm thông tin gì cho bé khiếm thị. Sửa ở đợt 10
+   hay bỏ qua?
+3. Tầng 2 `label_discrim` 193 dòng là luật nguyên văn trong Phạm vi của ticket. Đề nghị **bỏ luật đó**,
+   thay bằng P1 như trên; PM xác nhận để sửa dòng 44 của ticket.
+
+### Đề nghị cho dev (mục "dev (tuỳ chọn)" của Phạm vi)
+
+Nếu PM muốn đưa máy quét vào `validate`: ba mã `alt_missing`, `alt_duplicate`, `reveal_prompt` chạy sạch,
+không báo nhầm nhiều, hợp làm cảnh báo. `alt_like_label` và tầng 2 thì không. Ngưỡng và danh sách từ chức
+năng VI nên đặt trong `content/rules.json` để content-editor sửa được. Script mẫu ở `docs/backlog/SK-054-alt-scan.py`,
+dev chép lại được; luật đủ ở bảng trên.

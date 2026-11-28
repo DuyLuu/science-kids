@@ -363,6 +363,86 @@ Chạy một lần, không simulator, không sửa mã sản phẩm, không đ�
 
 **Việc tester cần kiểm:** chạy lại bảng ca ở trên (gọi thẳng hàm hoặc fixture `validate`); thử thêm vài cách viết liền hay gặp khi soạn (`5kg`, `10km`, `1.5km`) và một câu có chữ chứa "km"/"mile" mà không phải đơn vị.
 
+## Tester dev lượt 3 (27/11, đợt 4 của SK-074) · rà B5 `fact_numbers` đơn vị viết liền chữ số
+
+Chạy một lượt lúc 19:55–19:57 ngày 27/11. **Kết luận: B5 đạt, 0 lỗi chặn.**
+
+### Bảng ca của "Tester dev lượt 2", chạy lại trên hàm thật
+
+Gọi `factUnits(text, FACT_NUMBER_RULES.discoverer.units)`, `factUnitsVi(text, …unitsVi)`, `factNumbers(text)`:
+
+| Chữ | Đơn vị máy bắt | `factNumbers` | Mong đợi | Kết |
+| --- | --- | --- | --- | --- |
+| EN `Ice can sit many km above the sea.` | `["km"]` | `[]` | km | ✔ |
+| EN `The river runs 300km to the sea.` | `["km"]` | `["300"]` | km + 300 (trước lỗi: cả hai rỗng) | ✔ |
+| EN `The river runs 300 km to the sea.` | `["km"]` | `["300"]` | như trên | ✔ |
+| EN `It can reach 100km/h.` | `["km/h"]` | `["100"]` | km/h (không kèm `km`) + 100 | ✔ |
+| EN `It can reach 100 km/h.` | `["km/h"]` | `["100"]` | như trên | ✔ |
+| VI `Sông dài 300 km ra biển.` | `["km"]` | — | km | ✔ |
+| VI `Sông dài 300km ra biển.` | `["km"]` | — | km (trước lỗi: rỗng) | ✔ |
+| VI `Gió thổi 100km/giờ.` | `["km"]` | — | km (trước lỗi: rỗng) | ✔ |
+| VI `Gió thổi 100 km/giờ.` | `["km"]` | — | km | ✔ |
+
+### Không báo nhầm (chữ chứa tên đơn vị)
+
+`A smile can skim past a milestone.` → `[]` · `We saw tons of buttons.` → `["ton"]` (đúng, "tons" là đơn vị
+thật; "buttons" không làm nó nhân đôi) · `A milestone and a kilometrage.` → `[]` ·
+`The 3rd whale and the 21st fish.` → `[]` số, `[]` đơn vị · VI `Mẹ mỏi chân.` → `[]` ·
+VI `Con cá nhỏ xíu.` → `[]`. **Không có báo nhầm nào.**
+
+### Các cách viết liền khác (dev nhờ kiểm thêm)
+
+| Chữ | Đơn vị | Số |
+| --- | --- | --- |
+| `A rock of 5kg sits here.` | `["kg"]`* | `["5"]` |
+| `It runs 10km each day.` | `["km"]` | `["10"]` |
+| `It runs 1.5km each day.` | `["km"]` | `["1.5"]` |
+| `It runs 1,500km each day.` | `["km"]` | `["1,500"]` |
+| `It flies 60mph.` | `["mph"]` | `["60"]` |
+| `Two miles is 2miles.` | `["mile"]` | `["two","2"]` |
+| `5kms of ice.` | `["km"]` | `["5"]` |
+| `A kilometre-long river.` | `["kilometre"]` | `[]` |
+| VI `Dài 1,5km.` | `["km"]` | — |
+| VI `Đi 10km mỗi ngày.` | `["km"]` | — |
+
+\* `kg` chỉ ra khi truyền tay vào danh sách; `FACT_NUMBER_RULES` thật không có `kg`, xem góp ý 1.
+
+### Chạy thật
+
+- `node tools/content-cli/src/cli.ts validate content`: **0 lỗi · 284 cảnh báo · 0 dòng `fact_numbers`**
+  (không có `fact` nào trong `content/` viết số liền đơn vị). 284 thay vì 290 là do content-editor đợt 3
+  đang sửa `thoi-tiet-va-cac-mua/02`–`05`, `key_point_picture` 54 → 48; không liên quan B5.
+- `npm test` trong `tools/content-cli`: **498/498 pass, 0 fail** (`fact_numbers: đơn vị viết liền chữ số
+  (SK-076 tester dev lượt 2)` 2/2 pass). `test/rules.test.ts` của dev SK-071 cũng xanh, không đỏ.
+
+### Góp ý (không chặn, dev/PM quyết)
+
+1. **Danh sách đơn vị VI hẹp hơn EN.** `unitsVi` chỉ có `km`, `ki-lô-mét`, `dặm`; `units` EN có thêm
+   `ton`, `tonne`, `kph`, `mph`, `mile`, `°`. Nên `fact.vi` "nặng 5 tấn" hay "100 độ" không bị bắt, trong khi
+   bản EN "5 tons" / "100 degrees" thì bị. SK-070 brief nói "không đơn vị lạ (**tấn**, km)". Vì `fact.en` và
+   `fact.vi` là hai bản của một câu nên lần EN thường bắt được, song nếu biên tập đổi số chỉ ở bản VI thì lọt.
+   Đề nghị thêm `tấn`, `độ`, `dặm` (đã có), `ki-lô-mét/giờ` vào `unitsVi`.
+2. **VI chưa gộp `km/giờ` như EN gộp `km/h`.** `factUnits` bỏ `km` khi đã có `km/h` (một đơn vị, không phải
+   hai); `factUnitsVi` không có bước đó. Hiện không ảnh hưởng vì `unitsVi` chưa có `km/giờ`, nhưng nếu thêm
+   theo góp ý 1 thì một câu sẽ báo `km, km/giờ`. Thêm cùng lượt.
+
+## Dev (27/11 lượt 4) · B5, hai góp ý của "Tester dev lượt 3"
+
+Chỉ sửa `tools/content-cli`. **Không đổi định dạng gói, RPC hay app**: `fact_numbers` vẫn là cảnh báo của `validate`; ios-dev không phải làm gì.
+
+1. **Đơn vị VI bằng EN.** Hằng mới `FACT_UNITS_VI` trong `src/validate/age-rules.ts`, dùng chung cho Explorer và Discoverer: `tấn`, `km`, `ki-lô-mét`, `cây số`, `km/h`, `km/giờ`, `ki-lô-mét/giờ`, `dặm`, `dặm/giờ`, `°`. Ánh xạ: ton/tonne → tấn; km/kilometre → km, ki-lô-mét, cây số; km/h, kph → km/h, km/giờ, ki-lô-mét/giờ; mile, mph → dặm, dặm/giờ; ° → °. "tấn công" không tính là tấn.
+   - **Quyết định dev:** "độ" không vào danh sách đơn vị vì đứng một mình nó là từ thường ("nhiệt độ", "tốc độ", "độ ẩm"). Hàm mới `factDegreesVi` chỉ bắt "độ" ngay sau một con số (chữ số hoặc chữ: "100 độ", "100độ", "ba mươi hai độ", "vài độ"); bỏ qua "độ ẩm/cao/sâu/dài/rộng/mặn/sáng/cứng/dày/nghiêng/chua". Luật đi theo `degrees` như EN: Explorer báo mọi "<số> độ"; Discoverer chỉ cho "không độ" / "một trăm độ" viết bằng chữ. Câu mẫu "Nước đóng băng ở không độ và sôi ở một trăm độ." không báo.
+2. **Đơn vị có "/" là một đơn vị.** `factUnitsVi` tìm đơn vị dài trước và xoá chỗ của đơn vị có "/" trước khi tìm đơn vị ngắn: "100 km/giờ" → `km/giờ` (không còn `km, km/giờ`); "Đi 5 km rồi chạy 60 km/giờ." → `km, km/giờ` (hai chỗ thật). Bản EN giữ như cũ (bỏ `km` khi có `km/h`).
+
+Test: `test/age-rules.test.ts` thêm describe "đơn vị VI bằng EN" (3 test: bảng ánh xạ EN → VI, 12 ca `factUnitsVi`, 8 ca `factDegreesVi`); hai ca "100km/giờ" của bảng tester lượt 2 đổi mong đợi từ `km` sang `km/giờ`. `test/markdown.test.ts` thêm một test chạy qua `validate` (Explorer: "5 tấn", "một trăm độ", "ba cây số", "30 dặm/giờ"; Discoverer: "100 độ", "hàng trăm tấn"; bốn câu không báo: "tấn công", "nhiệt độ và tốc độ", "năm độ ẩm", hai mốc bằng chữ); ca `gluedKmh` mong `km/giờ`. README bảng mã `fact_numbers` cập nhật.
+
+Kết quả chạy (27/11, khoảng 20:00–20:10):
+- `npm test` trong `tools/content-cli`: **503/503 pass, 0 fail** (trước 498; thêm 5 test: 4 của B5, 1 của SK-069). Lượt đầu đỏ 1 test đo giờ "validate cả content/ dưới 2 giây" (2,38 s; chạy riêng 2,08 s rồi 1,96 s), không do sửa này; đỏ chập chờn hai lần nên đã nới trần lên 3 s theo SK-069 (PM chốt trước).
+- `npm run typecheck`: sạch.
+- `node tools/content-cli/src/cli.ts validate content`: **0 lỗi · 282 cảnh báo · 0 dòng `fact_numbers`** = 151 `md_needs_check` + 64 `explorer_play_legacy` + 46 `key_point_picture` + 20 `alt_words_en` + 1 `age_words_en`. 282 thay vì 284/290 là `key_point_picture` 48 → 46 do content-editor đang sửa bài, không liên quan. Rà tay mọi dòng `fact.vi:` có "tấn/độ/cây số/dặm/km/°": 10 dòng chỉ có "động" (động vật, chuyển động, động đất, hang động), máy không báo, đúng.
+
+**Còn lại cho tester:** chạy lại bảng ca VI ở trên trên hàm thật; thử thêm câu VI có "độ" mà dev chưa nghĩ tới (ví dụ "độ" sau số chỉ năm: "Mỗi năm độ..." đã loại, nhưng các cụm khác có thể báo nhầm; nếu có thì ghi lại để thêm vào danh sách loại trừ).
+
 ## Nghiệm thu PM đợt 2 (27/11, lượt 3, chế độ auto)
 
 Phạm vi: mục A (designer), B1–B4 (dev), C (ios-dev); SK-074 đợt 2 và 2b. Nội dung D0–D5 chưa bắt đầu.
@@ -380,7 +460,7 @@ Phạm vi: mục A (designer), B1–B4 (dev), C (ios-dev); SK-074 đợt 2 và 2
 
 **Còn lại**
 - *Agent, lô D0 (đợt 5):* mở `be-mat-trai-dat/01` trên iPhone 16 ở "Cả hai" và "Tiếng Việt", chụp trang có `fact` lúc nút khoá; nghe đọc tên → câu → `fact`; đo giọng đầu ≤ 14 s. Lượt 2b định chạy mẩu này bằng `-SKContentFolder` nhưng chưa chạy; không cần chạy riêng nữa, gộp vào D0.
-- *Agent:* dev làm B5 (Quyết định 15) ở đợt 4, tester chạy lại các ca của bảng "Tester dev lượt 2".
+- *Agent:* ~~dev làm B5 (Quyết định 15) ở đợt 4, tester chạy lại các ca của bảng "Tester dev lượt 2"~~ **xong 27/11: dev ở "Dev (27/11 lượt 3)", tester ở "Tester dev lượt 3" — đạt, 2 góp ý nhỏ; dev đã sửa cả hai ở "Dev (27/11 lượt 4)", chờ tester chạy lại.**
 - *Duy, không chặn:* nhãn dùng chung (Quyết định 12); publish canvas (Quyết định 11); giữ luật không đọc `examples` (câu 1 dưới). iPad: máy thật hoặc simulator iPad nếu Duy cho chạy.
 
 ## Phụ thuộc · Câu hỏi còn mở

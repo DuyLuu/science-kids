@@ -10,7 +10,12 @@
 >
 > **19/11/2026 (lượt 2):** Duy chốt lộ trình Explorer theo cách (a) ([SK-057](docs/backlog/SK-057-explorer-catalog-earth-sky.md)). Mục 8 *Vật liệu quanh em*, mục 9 *Vật liệu dùng làm gì?*, mục 12 *Em khoẻ mạnh* **hết hiệu lực** (bỏ khỏi danh mục). Ba chủ đề mới #9 *Núi, sông và biển*, #10 *Nước quanh em*, #11 *Bầu trời ngày và đêm* chưa có mục ở file này; danh sách bài dự kiến xem [docs/syllabus-review-2026-11-18.md](docs/syllabus-review-2026-11-18.md) mục 4.1 và SK-057. Khi danh mục đổi: Explorer 11 chủ đề, 70 bài; cả app 44 chủ đề, 381 bài. PM viết lại phần Explorer của file này ở lượt sau.
 >
-> **19/11/2026 (lượt 3):** #9 *Núi, sông và biển* đã soạn 6 bài, chờ Duy review ([SK-058](docs/backlog/SK-058-explorer-9-mountains-rivers-seas.md)). Tên 6 bài theo `content/syllabus.json` và bảng trong SK-058: Land and sea, Mountains and hills, Plains and rice fields, Rivers and lakes, Beaches islands and bays, Caves. File này vẫn chưa có mục riêng cho #9–#11.
+> **19/11/2026 (lượt 3):** #9 *Núi, sông và biển* đã soạn 6 bài, chờ Duy review ([SK-058](docs/backlog/SK-058-explorer-9-mountains-rivers-seas.md)). Tên 6 bài theo `content/syllabus.json` và bảng trong SK-058: Land and sea, Mountains and hills, Plains and rice fields, Rivers and lakes, Beaches islands and bays, Caves. File này vẫn chưa có mục riêng cho #9–#11. *(28/11: bài 3 đổi tên thành "Plains", xem dòng 28/11 dưới.)*
+>
+> **28/11/2026:** ba bài Explorer đổi tên (PM chốt theo chế độ auto; [SK-075](docs/backlog/SK-075-explorer-g1-g5-and-template.md), [SK-071](docs/backlog/SK-071-explorer-play-sort-into-groups.md)). `content/syllabus.json` đã đổi; slug, `id`, số bài giữ.
+> - #9/3: Plains · Đồng bằng.
+> - #2/7: What tiny animals need · Con vật nhỏ cần gì.
+> - #1/1, chỉ tên VI: Những con vật quen thuộc.
 >
 > **19/11/2026 (lượt 4):** Duy bỏ *Nước quanh em* khỏi Explorer, ý nước để Discoverer #9 đào sâu. *Bầu trời ngày và đêm* thành #10, `level: 1`, 6 bài PM chốt ([SK-061](docs/backlog/SK-061-explorer-10-sky-day-and-night.md)). Khi danh mục đổi: Explorer 10 chủ đề, 64 bài; cả app 43 chủ đề, 375 bài (31 unit Oak, 12 chủ đề mới). Mục "Chủ đề mới Trái Đất và bầu trời" ở cuối phần Explorer ghi danh sách bài của #9, #10.
 
@@ -31,7 +36,7 @@ Cột "Bắt buộc": ✓ là lesson Oak không gắn nhãn non-statutory.
 
 | Lesson Oak | Bắt buộc | Bài app | Đề xuất |
 | --- | --- | --- | --- |
-| 1. Naming and grouping familiar animals | ✓ | 1 | Giữ |
+| 1. Naming and grouping familiar animals | ✓ | 1 | Giữ. Tên VI: *Những con vật quen thuộc* (28/11, thay *Con vật nuôi trong nhà*) |
 | 2. Naming mammals | ✓ | 2 | Giữ |
 | 3. Naming birds and reptiles | ✓ | 3 | Giữ |
 | 4. Naming fish and amphibians | ✓ | 4 | Giữ |
@@ -52,7 +57,7 @@ Lên #2 (Duy chốt 14/11; [docs/syllabus-review-2026-11-13.md](docs/syllabus-re
 | 4. Animal habitats | ✓ | 4 | Giữ |
 | 5. Plant habitats | ✓ | 5 | Giữ |
 | 6. Plants and animals in microhabitats | ✓ | 6 | Giữ |
-| 7. Protecting microhabitats | ✓ | 7 | Giữ |
+| 7. Protecting microhabitats | ✓ | 7 | Giữ bài, đổi góc (28/11, SK-075, G3): *What tiny animals need* · *Con vật nhỏ cần gì* |
 
 ### 3. Chuỗi thức ăn · Oak Y2 #4 [Introduction to food chains](https://www.thenational.academy/teachers/programmes/science-primary-ks1/units/introduction-to-food-chains/lessons)
 
@@ -210,7 +215,7 @@ Không có lesson Oak (`oak_lessons: []`, `source.kind: new`). Thứ tự theo `
 | --- | --- | --- |
 | 1 | Land and sea | Đất liền và biển |
 | 2 | Mountains and hills | Núi và đồi |
-| 3 | Plains and rice fields | Đồng bằng và ruộng lúa |
+| 3 | Plains | Đồng bằng |
 | 4 | Rivers and lakes | Sông và hồ |
 | 5 | Beaches, islands and bays | Bãi biển, đảo và vịnh |
 | 6 | Caves | Hang động |

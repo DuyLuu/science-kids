@@ -6,6 +6,7 @@ Nguồn: Duy 13/11 ("màn hình game play hiện tại đang nhiều chữ và h
 ## Quyết định
 - Duy 13/11: chọn hướng A · Sách tranh (một màn một ý, ảnh lớn, chữ chỉ là phụ đề có loa).
 - Mặc định main session (Duy đổi được): lời giải thích một câu, không mở đầu "Đúng rồi!"; hai trò mới (`sort_into_groups`, `hotspot_image`) để sau beta; chưa có trang "So sánh bốn nhóm"; iPad ngang giữ khung 600 cho tới khi Duy đồng ý đổi.
+  - *(28/11, PM)* `sort_into_groups` ở **Chơi Explorer** đã kéo lên GĐ 0 (Duy chốt 25/11, [SK-071](SK-071-explorer-play-sort-into-groups.md)). App đã có màn `SortStep`, 8 bài #1 dùng giỏ, chờ Duy thử. `sort_into_groups` trong Quiz và `hotspot_image` vẫn để sau beta.
 
 ## Việc tiếp
 - designer: hoàn thiện A cho mọi màn (iPhone + iPad, các trạng thái đúng/sai/hết lượt, Explorer đồng bộ), đưa Duy duyệt lần cuối.
