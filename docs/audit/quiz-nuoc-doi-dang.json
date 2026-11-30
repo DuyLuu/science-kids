@@ -1,0 +1,5064 @@
+{
+  "format": "quiz-audit/1",
+  "generated_at": "2026-11-29 02:07",
+  "command": "quiz audit --all",
+  "topic": {
+    "slug": "nuoc-doi-dang",
+    "dir": "content/discoverer/nuoc-doi-dang",
+    "file": "content/discoverer/nuoc-doi-dang/_topic.md",
+    "title_en": "Water changes: solid, liquid, gas",
+    "age_group": "discoverer",
+    "archived": false
+  },
+  "lessons": [
+    {
+      "n": 1,
+      "file": "01-the-ran-long-va-khi.md",
+      "slug": "the-ran-long-va-khi",
+      "title_en": "Solids, liquids and gases",
+      "key_points": [
+        "A solid keeps its own shape. Rock, wood and ice are solids.",
+        "A liquid flows and takes the shape of its container. Water and honey are liquids.",
+        "A gas spreads out to fill any space. Air is a gas we cannot see."
+      ],
+      "vocab": [
+        {
+          "key": "solid",
+          "tier": "core",
+          "term_en": "solid"
+        },
+        {
+          "key": "liquid",
+          "tier": "core",
+          "term_en": "liquid"
+        },
+        {
+          "key": "gas",
+          "tier": "core",
+          "term_en": "gas"
+        },
+        {
+          "key": "shape",
+          "tier": "extra",
+          "term_en": "shape"
+        },
+        {
+          "key": "pour",
+          "tier": "extra",
+          "term_en": "pour"
+        }
+      ],
+      "cells": [
+        "w1",
+        "w2",
+        "w3",
+        "play",
+        "q1",
+        "q2",
+        "q3",
+        "q4",
+        "q5",
+        "q6"
+      ]
+    },
+    {
+      "n": 2,
+      "file": "02-khong-khi-o-quanh-ta.md",
+      "slug": "khong-khi-o-quanh-ta",
+      "title_en": "Air is all around us",
+      "key_points": [
+        "Air is a gas. It is invisible, but it is everywhere.",
+        "Air takes up space. Things that look empty are full of air.",
+        "We can see signs of air, like bubbles and wind."
+      ],
+      "vocab": [
+        {
+          "key": "air",
+          "tier": "core",
+          "term_en": "air"
+        },
+        {
+          "key": "bubble",
+          "tier": "core",
+          "term_en": "bubble"
+        },
+        {
+          "key": "invisible",
+          "tier": "core",
+          "term_en": "invisible"
+        },
+        {
+          "key": "breeze",
+          "tier": "extra",
+          "term_en": "breeze"
+        }
+      ],
+      "cells": [
+        "w1",
+        "w2",
+        "w3",
+        "play",
+        "q1",
+        "q2",
+        "q3",
+        "q4",
+        "q5",
+        "q6"
+      ]
+    },
+    {
+      "n": 3,
+      "file": "03-bang-tan-nuoc-dong-bang.md",
+      "slug": "bang-tan-nuoc-dong-bang",
+      "title_en": "Melting and freezing",
+      "key_points": [
+        "When ice gets warm, it melts into water. This is melting.",
+        "When water gets very cold, it freezes into ice. This is freezing.",
+        "Ice and water are the same stuff in different forms."
+      ],
+      "vocab": [
+        {
+          "key": "melt",
+          "tier": "core",
+          "term_en": "melt"
+        },
+        {
+          "key": "freeze",
+          "tier": "core",
+          "term_en": "freeze"
+        },
+        {
+          "key": "ice",
+          "tier": "core",
+          "term_en": "ice"
+        },
+        {
+          "key": "icicle",
+          "tier": "extra",
+          "term_en": "icicle"
+        },
+        {
+          "key": "snow",
+          "tier": "extra",
+          "term_en": "snow"
+        }
+      ],
+      "cells": [
+        "w1",
+        "w2",
+        "w3",
+        "play",
+        "q1",
+        "q2",
+        "q3",
+        "q4",
+        "q5",
+        "q6"
+      ]
+    },
+    {
+      "n": 4,
+      "file": "04-nong-len-lanh-di.md",
+      "slug": "nong-len-lanh-di",
+      "title_en": "Heating and cooling water",
+      "key_points": [
+        "Water freezes and ice melts at zero degrees Celsius.",
+        "Water that gets very hot boils and bubbles. This happens at a hundred degrees Celsius.",
+        "Different things melt at different temperatures. Ice melts easily, but rock needs huge heat."
+      ],
+      "vocab": [
+        {
+          "key": "temperature",
+          "tier": "core",
+          "term_en": "temperature"
+        },
+        {
+          "key": "thermometer",
+          "tier": "core",
+          "term_en": "thermometer"
+        },
+        {
+          "key": "boil",
+          "tier": "core",
+          "term_en": "boil"
+        },
+        {
+          "key": "degree",
+          "tier": "extra",
+          "term_en": "degree"
+        },
+        {
+          "key": "heat",
+          "tier": "extra",
+          "term_en": "heat"
+        }
+      ],
+      "cells": [
+        "w1",
+        "w2",
+        "w3",
+        "play",
+        "q1",
+        "q2",
+        "q3",
+        "q4",
+        "q5",
+        "q6"
+      ]
+    },
+    {
+      "n": 5,
+      "file": "05-nuoc-bay-hoi.md",
+      "slug": "nuoc-bay-hoi",
+      "title_en": "Water evaporates",
+      "key_points": [
+        "Water can evaporate. It turns into water vapour in the air.",
+        "Sun, warmth and wind make water evaporate faster.",
+        "We cannot see water vapour. The water is still there."
+      ],
+      "vocab": [
+        {
+          "key": "evaporate",
+          "tier": "core",
+          "term_en": "evaporate"
+        },
+        {
+          "key": "water_vapour",
+          "tier": "core",
+          "term_en": "water vapour"
+        },
+        {
+          "key": "dry",
+          "tier": "core",
+          "term_en": "dry"
+        },
+        {
+          "key": "puddle",
+          "tier": "extra",
+          "term_en": "puddle"
+        },
+        {
+          "key": "salt_flat",
+          "tier": "extra",
+          "term_en": "salt flat"
+        }
+      ],
+      "cells": [
+        "w1",
+        "w2",
+        "w3",
+        "play",
+        "q1",
+        "q2",
+        "q3",
+        "q4",
+        "q5",
+        "q6"
+      ]
+    },
+    {
+      "n": 6,
+      "file": "06-suong-may-va-giot-nuoc.md",
+      "slug": "suong-may-va-giot-nuoc",
+      "title_en": "Dew, clouds and droplets",
+      "key_points": [
+        "Water vapour meets something cold and turns into drops. We say it condenses.",
+        "In the early morning, dew forms on leaves and webs.",
+        "Clouds and fog are tiny droplets made from water vapour."
+      ],
+      "vocab": [
+        {
+          "key": "condense",
+          "tier": "core",
+          "term_en": "condense"
+        },
+        {
+          "key": "dew",
+          "tier": "core",
+          "term_en": "dew"
+        },
+        {
+          "key": "droplet",
+          "tier": "core",
+          "term_en": "droplet"
+        },
+        {
+          "key": "fog",
+          "tier": "extra",
+          "term_en": "fog"
+        },
+        {
+          "key": "mist",
+          "tier": "extra",
+          "term_en": "mist"
+        }
+      ],
+      "cells": [
+        "w1",
+        "w2",
+        "w3",
+        "play",
+        "q1",
+        "q2",
+        "q3",
+        "q4",
+        "q5",
+        "q6"
+      ]
+    },
+    {
+      "n": 7,
+      "file": "07-bang-o-hai-cuc-va-tren-nui-cao.md",
+      "slug": "bang-o-hai-cuc-va-tren-nui-cao",
+      "title_en": "Ice at the poles and on mountains",
+      "key_points": [
+        "At the poles and high mountains, ice stays all year.",
+        "A glacier is thick ice that slides slowly downhill.",
+        "Ice floats on water. Most of an iceberg hides underwater."
+      ],
+      "vocab": [
+        {
+          "key": "glacier",
+          "tier": "core",
+          "term_en": "glacier"
+        },
+        {
+          "key": "iceberg",
+          "tier": "core",
+          "term_en": "iceberg"
+        },
+        {
+          "key": "float",
+          "tier": "core",
+          "term_en": "float"
+        },
+        {
+          "key": "pole",
+          "tier": "extra",
+          "term_en": "pole"
+        },
+        {
+          "key": "snow",
+          "tier": "extra",
+          "term_en": "snow"
+        }
+      ],
+      "cells": [
+        "w1",
+        "w2",
+        "w3",
+        "play",
+        "q1",
+        "q2",
+        "q3",
+        "q4",
+        "q5",
+        "q6"
+      ]
+    }
+  ],
+  "skipped_lessons": [],
+  "cells": [
+    {
+      "lesson": 1,
+      "cell": "w1",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "he-mat-troi/sao-choi-thien-thach-va-sao-bang",
+        "same_topic": false,
+        "lesson_n": null
+      },
+      "misconception": null,
+      "question_en": "A comet is a ball of ice and dust.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Yes! A comet's ice is a solid, like ice on Earth.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "1·w1",
+      "match": {
+        "key_point": null,
+        "score": 0,
+        "status": "outside",
+        "reason": "ôn chủ đề khác: he-mat-troi/sao-choi-thien-thach-va-sao-bang",
+        "shared": [],
+        "candidates": []
+      }
+    },
+    {
+      "lesson": 1,
+      "cell": "w2",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "thoi-tiet-va-thien-tai/nang-mua-gio-may",
+        "same_topic": false,
+        "lesson_n": null
+      },
+      "misconception": null,
+      "question_en": "Clouds are made of smoke.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Clouds are made of tiny drops of water.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "1·w2",
+      "match": {
+        "key_point": null,
+        "score": 0,
+        "status": "outside",
+        "reason": "ôn chủ đề khác: thoi-tiet-va-thien-tai/nang-mua-gio-may",
+        "shared": [],
+        "candidates": []
+      }
+    },
+    {
+      "lesson": 1,
+      "cell": "w3",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "da-va-dat/xuong-toi-loi-trai-dat",
+        "same_topic": false,
+        "lesson_n": null
+      },
+      "misconception": null,
+      "question_en": "Earth's outer core is solid rock.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "The outer core is hot liquid metal that slowly flows.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "1·w3",
+      "match": {
+        "key_point": null,
+        "score": 0,
+        "status": "outside",
+        "reason": "ôn chủ đề khác: da-va-dat/xuong-toi-loi-trai-dat",
+        "shared": [],
+        "candidates": []
+      }
+    },
+    {
+      "lesson": 1,
+      "cell": "play",
+      "kind": "play",
+      "format": "build_tray",
+      "dok": null,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Find a solid, a liquid and a gas",
+      "answer_en": [
+        "Solid",
+        "Liquid",
+        "Gas",
+        "Just light"
+      ],
+      "labels_en": [
+        "Solid",
+        "Liquid",
+        "Gas",
+        "Just light",
+        "Pebbles",
+        "Honey",
+        "Rainbow",
+        "Bubbles under water",
+        "Sand",
+        "Stream water",
+        "Sunbeams",
+        "Wind"
+      ],
+      "explanation_en": "",
+      "choice_count": 8,
+      "group_count": 4,
+      "cell_id": "1·play",
+      "match": {
+        "key_point": "1.2",
+        "score": 4,
+        "shared": [
+          "liquid",
+          "water",
+          "honey"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.2",
+            "score": 4
+          },
+          {
+            "key_point": "1.1",
+            "score": 2
+          },
+          {
+            "key_point": "1.3",
+            "score": 2
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 1,
+      "cell": "q1",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which one is a liquid?",
+      "answer_en": [
+        "honey"
+      ],
+      "labels_en": [
+        "driftwood log",
+        "honey",
+        "ice cubes"
+      ],
+      "explanation_en": "Yes! Honey flows slowly, but it is a liquid.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "1·q1",
+      "match": {
+        "key_point": "1.2",
+        "score": 3,
+        "shared": [
+          "liquid",
+          "honey"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.2",
+            "score": 3
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 1,
+      "cell": "q2",
+      "kind": "quiz",
+      "format": "fill_blank_bank",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Pick the missing word A {1} keeps its own shape.",
+      "question_match_en": "A {1} keeps its own shape.",
+      "answer_en": [
+        "solid"
+      ],
+      "labels_en": [
+        "liquid",
+        "solid",
+        "gas"
+      ],
+      "explanation_en": "Rock, wood and ice keep their own shape.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "1·q2",
+      "match": {
+        "key_point": "1.1",
+        "score": 5,
+        "shared": [
+          "solid",
+          "keep",
+          "own",
+          "shap"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.1",
+            "score": 5
+          },
+          {
+            "key_point": "1.2",
+            "score": 2
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 1,
+      "cell": "q3",
+      "kind": "quiz",
+      "format": "multi_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which ones are solids?",
+      "answer_en": [
+        "sand",
+        "pebbles",
+        "chunk of ice"
+      ],
+      "labels_en": [
+        "sand",
+        "waterfall",
+        "pebbles",
+        "sea waves",
+        "chunk of ice"
+      ],
+      "explanation_en": "Sand, pebbles and ice all keep their own shape.",
+      "choice_count": 5,
+      "group_count": null,
+      "cell_id": "1·q3",
+      "match": {
+        "key_point": "1.1",
+        "score": 3,
+        "shared": [
+          "solid",
+          "ice"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.1",
+            "score": 3
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 1,
+      "cell": "q4",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Rain fills a hole in a rock. The water takes the hole's shape.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Yes! In a round hole, the water is round too.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "1·q4",
+      "match": {
+        "key_point": "1.2",
+        "score": 4,
+        "shared": [
+          "tak",
+          "shap",
+          "water"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.2",
+            "score": 4
+          },
+          {
+            "key_point": "1.1",
+            "score": 3
+          },
+          {
+            "key_point": "1.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 1.2, 1.1",
+        "hint": {
+          "key_point": "1.2",
+          "score": 4,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 1,
+      "cell": "q5",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Red-hot lava flows down a volcano. Lava is a liquid.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Yes! Lava is melted rock. It cools into a solid.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "1·q5",
+      "match": {
+        "key_point": "1.2",
+        "score": 3,
+        "shared": [
+          "liquid",
+          "flow"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.2",
+            "score": 3
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 1,
+      "cell": "q6",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 3,
+      "recall_from": null,
+      "misconception": "pours_so_liquid",
+      "question_en": "Is Na right? Sand pours, just like water. So sand is a liquid.",
+      "question_match_en": "Sand pours, just like water. So sand is a liquid.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Sand pours, but each grain is a tiny solid.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "1·q6",
+      "match": {
+        "key_point": "1.2",
+        "score": 3,
+        "shared": [
+          "liquid",
+          "water"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.2",
+            "score": 3
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 2,
+      "cell": "w1",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "nuoc-doi-dang/the-ran-long-va-khi",
+        "same_topic": true,
+        "lesson_n": 1
+      },
+      "misconception": null,
+      "question_en": "A gas keeps its own shape, like a rock.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "A gas spreads out to fill any space.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "2·w1",
+      "match": {
+        "key_point": "1.1",
+        "score": 5,
+        "shared": [
+          "keep",
+          "own",
+          "shap",
+          "rock"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.1",
+            "score": 5
+          },
+          {
+            "key_point": "1.2",
+            "score": 2
+          },
+          {
+            "key_point": "1.3",
+            "score": 2
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 2,
+      "cell": "w2",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "dai-duong/song-va-thuy-trieu",
+        "same_topic": false,
+        "lesson_n": null
+      },
+      "misconception": null,
+      "question_en": "Wind blowing over the sea makes waves.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Yes! Wind is moving air. It pushes the water.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "2·w2",
+      "match": {
+        "key_point": null,
+        "score": 0,
+        "status": "outside",
+        "reason": "ôn chủ đề khác: dai-duong/song-va-thuy-trieu",
+        "shared": [],
+        "candidates": []
+      }
+    },
+    {
+      "lesson": 2,
+      "cell": "w3",
+      "kind": "warmup",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "ho-hap/vi-sao-ta-phai-tho",
+        "same_topic": false,
+        "lesson_n": null
+      },
+      "misconception": null,
+      "question_en": "Which one breathes air?",
+      "answer_en": [
+        "sparrow"
+      ],
+      "labels_en": [
+        "balloon",
+        "sparrow",
+        "empty seashell"
+      ],
+      "explanation_en": "Yes! Birds breathe air into their lungs.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "2·w3",
+      "match": {
+        "key_point": null,
+        "score": 0,
+        "status": "outside",
+        "reason": "ôn chủ đề khác: ho-hap/vi-sao-ta-phai-tho",
+        "shared": [],
+        "candidates": []
+      }
+    },
+    {
+      "lesson": 2,
+      "cell": "play",
+      "kind": "play",
+      "format": "build_tray",
+      "dok": null,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Find signs of air",
+      "answer_en": [
+        "Bubbles",
+        "Wind",
+        "Just water"
+      ],
+      "labels_en": [
+        "Bubbles",
+        "Wind",
+        "Just water",
+        "Bubbles in a pond",
+        "Still lake",
+        "Kite",
+        "Foamy stream",
+        "Raindrops on a leaf",
+        "Waving rice",
+        "Flying seeds"
+      ],
+      "explanation_en": "",
+      "choice_count": 7,
+      "group_count": 3,
+      "cell_id": "2·play",
+      "match": {
+        "key_point": "2.3",
+        "score": 5,
+        "shared": [
+          "sign",
+          "air",
+          "bubbl",
+          "wind"
+        ],
+        "candidates": [
+          {
+            "key_point": "2.3",
+            "score": 5
+          },
+          {
+            "key_point": "2.1",
+            "score": 2
+          },
+          {
+            "key_point": "2.2",
+            "score": 2
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 2,
+      "cell": "q1",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "What is inside a bubble under water?",
+      "answer_en": [
+        "air"
+      ],
+      "labels_en": [
+        "water",
+        "air",
+        "sand"
+      ],
+      "explanation_en": "Yes! A bubble is a little pocket of air.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "2·q1",
+      "match": {
+        "key_point": "2.3",
+        "score": 3,
+        "shared": [
+          "air",
+          "bubbl"
+        ],
+        "candidates": [
+          {
+            "key_point": "2.3",
+            "score": 3
+          },
+          {
+            "key_point": "2.1",
+            "score": 2
+          },
+          {
+            "key_point": "2.2",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 2.3, 2.1",
+        "hint": {
+          "key_point": "2.3",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 2,
+      "cell": "q2",
+      "kind": "quiz",
+      "format": "fill_blank_bank",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Pick the missing word You can feel wind, but air itself is {1}.",
+      "question_match_en": "You can feel wind, but air itself is {1}.",
+      "answer_en": [
+        "invisible"
+      ],
+      "labels_en": [
+        "blue",
+        "invisible",
+        "hard"
+      ],
+      "explanation_en": "Air is all around, yet we cannot see it.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "2·q2",
+      "match": {
+        "key_point": "2.1",
+        "score": 3,
+        "shared": [
+          "air",
+          "invisibl"
+        ],
+        "candidates": [
+          {
+            "key_point": "2.1",
+            "score": 3
+          },
+          {
+            "key_point": "2.3",
+            "score": 3
+          },
+          {
+            "key_point": "2.2",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "hoà điểm: 2.1, 2.3",
+        "hint": {
+          "key_point": "2.3",
+          "score": 4,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 2,
+      "cell": "q3",
+      "kind": "quiz",
+      "format": "multi_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which ones are pushed by moving air?",
+      "answer_en": [
+        "kite",
+        "dandelion seeds"
+      ],
+      "labels_en": [
+        "kite",
+        "pebble",
+        "dandelion seeds",
+        "sea turtle"
+      ],
+      "explanation_en": "Moving air lifts kites and carries seeds far away.",
+      "choice_count": 4,
+      "group_count": null,
+      "cell_id": "2·q3",
+      "match": {
+        "key_point": "2.1",
+        "score": 2,
+        "shared": [
+          "air"
+        ],
+        "candidates": [
+          {
+            "key_point": "2.1",
+            "score": 2
+          },
+          {
+            "key_point": "2.2",
+            "score": 2
+          },
+          {
+            "key_point": "2.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "2.1",
+          "score": 2,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 2,
+      "cell": "q4",
+      "kind": "quiz",
+      "format": "order_sequence",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Put them in order: the sea covers a shell.",
+      "answer_en": [
+        "bubbles come out",
+        "full of water",
+        "dry on the sand"
+      ],
+      "labels_en": [
+        "bubbles come out",
+        "full of water",
+        "dry on the sand"
+      ],
+      "explanation_en": "Yes! Water got in only after the air bubbled out.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "2·q4",
+      "match": {
+        "key_point": "2.2",
+        "score": 2,
+        "shared": [
+          "full"
+        ],
+        "candidates": [
+          {
+            "key_point": "2.2",
+            "score": 2
+          },
+          {
+            "key_point": "2.3",
+            "score": 2
+          },
+          {
+            "key_point": "1.2",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "2.2",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 2,
+      "cell": "q5",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Pour water on dry soil. Bubbles come up from it.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Yes! Water pushes out the air hiding in the soil.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "2·q5",
+      "match": {
+        "key_point": "2.3",
+        "score": 2,
+        "shared": [
+          "bubbl"
+        ],
+        "candidates": [
+          {
+            "key_point": "2.3",
+            "score": 2
+          },
+          {
+            "key_point": "1.2",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "2.3",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 2,
+      "cell": "q6",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 3,
+      "recall_from": null,
+      "misconception": "empty_bottle_has_nothing",
+      "question_en": "Is Na right? The bottle looks empty. But it is full of air.",
+      "question_match_en": "The bottle looks empty. But it is full of air.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "A bottle that looks empty is full of air.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "2·q6",
+      "match": {
+        "key_point": "2.2",
+        "score": 5,
+        "shared": [
+          "air",
+          "look",
+          "empty",
+          "full"
+        ],
+        "candidates": [
+          {
+            "key_point": "2.2",
+            "score": 5
+          },
+          {
+            "key_point": "2.1",
+            "score": 2
+          },
+          {
+            "key_point": "2.3",
+            "score": 2
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 3,
+      "cell": "w1",
+      "kind": "warmup",
+      "format": "fill_blank_bank",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "nuoc-doi-dang/khong-khi-o-quanh-ta",
+        "same_topic": true,
+        "lesson_n": 2
+      },
+      "misconception": null,
+      "question_en": "Pick the missing word A bottle that looks empty is full of {1}.",
+      "question_match_en": "A bottle that looks empty is full of {1}.",
+      "answer_en": [
+        "air"
+      ],
+      "labels_en": [
+        "water",
+        "air",
+        "sand"
+      ],
+      "explanation_en": "Air is invisible, but it takes up space.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "3·w1",
+      "match": {
+        "key_point": "2.2",
+        "score": 5,
+        "shared": [
+          "air",
+          "look",
+          "empty",
+          "full"
+        ],
+        "candidates": [
+          {
+            "key_point": "2.2",
+            "score": 5
+          },
+          {
+            "key_point": "2.1",
+            "score": 2
+          },
+          {
+            "key_point": "2.3",
+            "score": 2
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 3,
+      "cell": "w2",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "thoi-tiet-va-thien-tai/giong-sam-va-set",
+        "same_topic": false,
+        "lesson_n": null
+      },
+      "misconception": null,
+      "question_en": "Hail is ice that falls from storm clouds.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Yes! On warm ground, hail soon melts into water.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "3·w2",
+      "match": {
+        "key_point": null,
+        "score": 0,
+        "status": "outside",
+        "reason": "ôn chủ đề khác: thoi-tiet-va-thien-tai/giong-sam-va-set",
+        "shared": [],
+        "candidates": []
+      }
+    },
+    {
+      "lesson": 3,
+      "cell": "w3",
+      "kind": "warmup",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "nuoc-doi-dang/the-ran-long-va-khi",
+        "same_topic": true,
+        "lesson_n": 1
+      },
+      "misconception": null,
+      "question_en": "Which one is a solid?",
+      "answer_en": [
+        "chunk of ice"
+      ],
+      "labels_en": [
+        "honey",
+        "chunk of ice",
+        "bubbles"
+      ],
+      "explanation_en": "Yes! Ice keeps its shape, until it melts.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "3·w3",
+      "match": {
+        "key_point": "1.1",
+        "score": 3,
+        "shared": [
+          "solid",
+          "ice"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.1",
+            "score": 3
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 3,
+      "cell": "play",
+      "kind": "play",
+      "format": "build_tray",
+      "dok": null,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Find melting and freezing",
+      "answer_en": [
+        "Melting",
+        "Freezing",
+        "Not water"
+      ],
+      "labels_en": [
+        "Melting",
+        "Freezing",
+        "Not water",
+        "Frozen lake",
+        "Dripping icicles",
+        "Pebbles",
+        "Frozen puddle",
+        "Melting snow",
+        "Sand"
+      ],
+      "explanation_en": "",
+      "choice_count": 6,
+      "group_count": 3,
+      "cell_id": "3·play",
+      "match": {
+        "key_point": "3.1",
+        "score": 3,
+        "shared": [
+          "melt",
+          "water"
+        ],
+        "candidates": [
+          {
+            "key_point": "3.1",
+            "score": 3
+          },
+          {
+            "key_point": "3.2",
+            "score": 3
+          },
+          {
+            "key_point": "3.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "hoà điểm: 3.1, 3.2"
+      }
+    },
+    {
+      "lesson": 3,
+      "cell": "q1",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which one shows melting?",
+      "answer_en": [
+        "melting snow"
+      ],
+      "labels_en": [
+        "frozen lake",
+        "melting snow",
+        "pebbles"
+      ],
+      "explanation_en": "Yes! The warm spring sun melts the snow.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "3·q1",
+      "match": {
+        "key_point": "3.1",
+        "score": 2,
+        "shared": [
+          "melt"
+        ],
+        "candidates": [
+          {
+            "key_point": "3.1",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "3.1",
+          "score": 3,
+          "sure": true
+        }
+      }
+    },
+    {
+      "lesson": 3,
+      "cell": "q2",
+      "kind": "quiz",
+      "format": "fill_blank_bank",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Pick the missing word When a pond gets very cold, its water {1}.",
+      "question_match_en": "When a pond gets very cold, its water {1}.",
+      "answer_en": [
+        "freezes"
+      ],
+      "labels_en": [
+        "melts",
+        "freezes",
+        "flows"
+      ],
+      "explanation_en": "Yes! Cold water turns into a sheet of ice.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "3·q2",
+      "match": {
+        "key_point": "3.2",
+        "score": 5,
+        "shared": [
+          "water",
+          "get",
+          "cold",
+          "freez"
+        ],
+        "candidates": [
+          {
+            "key_point": "3.2",
+            "score": 5
+          },
+          {
+            "key_point": "3.1",
+            "score": 3
+          },
+          {
+            "key_point": "3.3",
+            "score": 2
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 3,
+      "cell": "q3",
+      "kind": "quiz",
+      "format": "multi_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which ones are frozen water?",
+      "answer_en": [
+        "iceberg",
+        "snow"
+      ],
+      "labels_en": [
+        "iceberg",
+        "marble",
+        "snow",
+        "seashell"
+      ],
+      "explanation_en": "Icebergs and snow both melt back into water.",
+      "choice_count": 4,
+      "group_count": null,
+      "cell_id": "3·q3",
+      "match": {
+        "key_point": "3.1",
+        "score": 2,
+        "shared": [
+          "water"
+        ],
+        "candidates": [
+          {
+            "key_point": "3.1",
+            "score": 2
+          },
+          {
+            "key_point": "3.2",
+            "score": 2
+          },
+          {
+            "key_point": "3.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "3.1",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 3,
+      "cell": "q4",
+      "kind": "quiz",
+      "format": "order_sequence",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Put them in order: ice on a warm rock.",
+      "answer_en": [
+        "just water",
+        "big block of ice",
+        "smaller ice, some water"
+      ],
+      "labels_en": [
+        "just water",
+        "big block of ice",
+        "smaller ice, some water"
+      ],
+      "explanation_en": "Yes! The ice melted into a puddle of water.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "3·q4",
+      "match": {
+        "key_point": "3.1",
+        "score": 4,
+        "shared": [
+          "ice",
+          "warm",
+          "water"
+        ],
+        "candidates": [
+          {
+            "key_point": "3.1",
+            "score": 4
+          },
+          {
+            "key_point": "3.2",
+            "score": 3
+          },
+          {
+            "key_point": "3.3",
+            "score": 3
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 3.1, 3.2",
+        "hint": {
+          "key_point": "3.1",
+          "score": 5,
+          "sure": true
+        }
+      }
+    },
+    {
+      "lesson": 3,
+      "cell": "q5",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Lava cools and hardens. A liquid has turned into a solid.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Yes! Like water, hot lava turns solid when it cools.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "3·q5",
+      "match": {
+        "key_point": "1.1",
+        "score": 1,
+        "shared": [
+          "solid"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.1",
+            "score": 1
+          },
+          {
+            "key_point": "1.2",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "3.1",
+          "score": 2,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 3,
+      "cell": "q6",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 3,
+      "recall_from": null,
+      "misconception": "ice_is_not_water",
+      "question_en": "Is Na right? Ice is hard, and water flows. So ice is not water.",
+      "question_match_en": "Ice is hard, and water flows. So ice is not water.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Ice is frozen water. Melt it and you get water.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "3·q6",
+      "match": {
+        "key_point": "3.1",
+        "score": 3,
+        "shared": [
+          "ice",
+          "water"
+        ],
+        "candidates": [
+          {
+            "key_point": "3.1",
+            "score": 3
+          },
+          {
+            "key_point": "3.2",
+            "score": 3
+          },
+          {
+            "key_point": "3.3",
+            "score": 3
+          }
+        ],
+        "status": "unsure",
+        "reason": "hoà điểm: 3.1, 3.2, 3.3",
+        "hint": {
+          "key_point": "3.1",
+          "score": 5,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 4,
+      "cell": "w1",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "nuoc-doi-dang/bang-tan-nuoc-dong-bang",
+        "same_topic": true,
+        "lesson_n": 3
+      },
+      "misconception": null,
+      "question_en": "Ice and water are the same stuff in two forms.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Yes! Melt ice and you get water back.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "4·w1",
+      "match": {
+        "key_point": "3.3",
+        "score": 6,
+        "shared": [
+          "ice",
+          "water",
+          "sam",
+          "stuff",
+          "form"
+        ],
+        "candidates": [
+          {
+            "key_point": "3.3",
+            "score": 6
+          },
+          {
+            "key_point": "3.1",
+            "score": 3
+          },
+          {
+            "key_point": "3.2",
+            "score": 3
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 4,
+      "cell": "w2",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "he-mat-troi/mat-troi-la-ngoi-sao-gan-ta-nhat",
+        "same_topic": false,
+        "lesson_n": null
+      },
+      "misconception": null,
+      "question_en": "The Sun is a huge ball of burning rock.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "The Sun is a star, a ball of hot gas.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "4·w2",
+      "match": {
+        "key_point": null,
+        "score": 0,
+        "status": "outside",
+        "reason": "ôn chủ đề khác: he-mat-troi/mat-troi-la-ngoi-sao-gan-ta-nhat",
+        "shared": [],
+        "candidates": []
+      }
+    },
+    {
+      "lesson": 4,
+      "cell": "w3",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "thoi-tiet-va-thien-tai/nang-mua-gio-may",
+        "same_topic": false,
+        "lesson_n": null
+      },
+      "misconception": null,
+      "question_en": "On sunny days, the Sun warms the ground and air.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Yes! Warm ground and air can melt ice and snow.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "4·w3",
+      "match": {
+        "key_point": null,
+        "score": 0,
+        "status": "outside",
+        "reason": "ôn chủ đề khác: thoi-tiet-va-thien-tai/nang-mua-gio-may",
+        "shared": [],
+        "candidates": []
+      }
+    },
+    {
+      "lesson": 4,
+      "cell": "play",
+      "kind": "play",
+      "format": "build_tray",
+      "dok": null,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Below zero or above zero?",
+      "answer_en": [
+        "Below zero",
+        "Above zero",
+        "Very hot"
+      ],
+      "labels_en": [
+        "Below zero",
+        "Above zero",
+        "Very hot",
+        "Dripping icicles",
+        "Frozen lake",
+        "Lava",
+        "Green rice field",
+        "Frozen puddle",
+        "Bubbling hot spring"
+      ],
+      "explanation_en": "",
+      "choice_count": 6,
+      "group_count": 3,
+      "cell_id": "4·play",
+      "match": {
+        "key_point": "4.2",
+        "score": 3,
+        "shared": [
+          "hot",
+          "bubbl"
+        ],
+        "candidates": [
+          {
+            "key_point": "4.2",
+            "score": 3
+          },
+          {
+            "key_point": "4.1",
+            "score": 2
+          },
+          {
+            "key_point": "2.3",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 4.2, 4.1"
+      }
+    },
+    {
+      "lesson": 4,
+      "cell": "q1",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Where is it colder than zero degrees Celsius?",
+      "answer_en": [
+        "frozen lake"
+      ],
+      "labels_en": [
+        "flowing stream",
+        "frozen lake",
+        "sunny shallow sea"
+      ],
+      "explanation_en": "Yes! Below zero, the lake water froze solid.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "4·q1",
+      "match": {
+        "key_point": "4.1",
+        "score": 4,
+        "shared": [
+          "zero",
+          "degr",
+          "celsiu"
+        ],
+        "candidates": [
+          {
+            "key_point": "4.1",
+            "score": 4
+          },
+          {
+            "key_point": "4.2",
+            "score": 3
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 4.1, 4.2",
+        "hint": {
+          "key_point": "4.1",
+          "score": 5,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 4,
+      "cell": "q2",
+      "kind": "quiz",
+      "format": "fill_blank_bank",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Pick the missing word Ice melts when the {1} rises above zero.",
+      "question_match_en": "Ice melts when the {1} rises above zero.",
+      "answer_en": [
+        "temperature"
+      ],
+      "labels_en": [
+        "wind",
+        "temperature",
+        "rain"
+      ],
+      "explanation_en": "Yes! Above zero degrees, ice starts to melt.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "4·q2",
+      "match": {
+        "key_point": "4.1",
+        "score": 4,
+        "shared": [
+          "ice",
+          "melt",
+          "zero"
+        ],
+        "candidates": [
+          {
+            "key_point": "4.1",
+            "score": 4
+          },
+          {
+            "key_point": "4.3",
+            "score": 4
+          },
+          {
+            "key_point": "3.1",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "hoà điểm: 4.1, 4.3",
+        "hint": {
+          "key_point": "4.1",
+          "score": 5,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 4,
+      "cell": "q3",
+      "kind": "quiz",
+      "format": "multi_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which ones need huge heat to melt?",
+      "answer_en": [
+        "rock"
+      ],
+      "labels_en": [
+        "ice cubes",
+        "rock",
+        "chocolate",
+        "snow"
+      ],
+      "explanation_en": "Yes! Rock melts only when it is red-hot.",
+      "choice_count": 4,
+      "group_count": null,
+      "cell_id": "4·q3",
+      "match": {
+        "key_point": "4.3",
+        "score": 6,
+        "shared": [
+          "melt",
+          "rock",
+          "need",
+          "hug",
+          "heat"
+        ],
+        "candidates": [
+          {
+            "key_point": "4.3",
+            "score": 6
+          },
+          {
+            "key_point": "4.1",
+            "score": 2
+          },
+          {
+            "key_point": "1.1",
+            "score": 1
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 4,
+      "cell": "q4",
+      "kind": "quiz",
+      "format": "order_sequence",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Put them in order, from coldest to hottest.",
+      "answer_en": [
+        "sunny field",
+        "red-hot lava",
+        "icy lake"
+      ],
+      "labels_en": [
+        "sunny field",
+        "red-hot lava",
+        "icy lake"
+      ],
+      "explanation_en": "Yes! Lava is far hotter than any sunny day.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "4·q4",
+      "match": {
+        "key_point": "4.2",
+        "score": 2,
+        "shared": [
+          "hot"
+        ],
+        "candidates": [
+          {
+            "key_point": "4.2",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "4.2",
+          "score": 2,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 4,
+      "cell": "q5",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Mai tests ice in sun and shade. Both cubes must be the same size.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Yes! Then only the place changes, so the test is fair.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "4·q5",
+      "match": {
+        "key_point": "4.1",
+        "score": 2,
+        "shared": [
+          "ice"
+        ],
+        "candidates": [
+          {
+            "key_point": "4.1",
+            "score": 2
+          },
+          {
+            "key_point": "4.3",
+            "score": 2
+          },
+          {
+            "key_point": "3.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "4.1",
+          "score": 2,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 4,
+      "cell": "q6",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 3,
+      "recall_from": null,
+      "misconception": "big_ice_melts_hotter",
+      "question_en": "Is Na right? The small ice in the sun melted first. So big ice needs a hotter place to melt.",
+      "question_match_en": "The small ice in the sun melted first. So big ice needs a hotter place to melt.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Big or small, ice melts at zero. Big ice just takes longer.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "4·q6",
+      "match": {
+        "key_point": "4.3",
+        "score": 4,
+        "shared": [
+          "melt",
+          "ice",
+          "need"
+        ],
+        "candidates": [
+          {
+            "key_point": "4.3",
+            "score": 4
+          },
+          {
+            "key_point": "4.1",
+            "score": 3
+          },
+          {
+            "key_point": "3.1",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 4.3, 4.1",
+        "hint": {
+          "key_point": "4.1",
+          "score": 4,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 5,
+      "cell": "w1",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "nuoc-doi-dang/nong-len-lanh-di",
+        "same_topic": true,
+        "lesson_n": 4
+      },
+      "misconception": null,
+      "question_en": "Ice melts and water freezes at zero degrees Celsius.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Yes! Zero degrees is the line between ice and water.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "5·w1",
+      "match": {
+        "key_point": "4.1",
+        "score": 8,
+        "shared": [
+          "water",
+          "freez",
+          "ice",
+          "melt",
+          "zero",
+          "degr",
+          "celsiu"
+        ],
+        "candidates": [
+          {
+            "key_point": "4.1",
+            "score": 8
+          },
+          {
+            "key_point": "4.2",
+            "score": 4
+          },
+          {
+            "key_point": "4.3",
+            "score": 3
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 5,
+      "cell": "w2",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "dai-duong/bo-bien-va-vung-trieu",
+        "same_topic": false,
+        "lesson_n": null
+      },
+      "misconception": null,
+      "question_en": "At low tide, the sun dries the rocks.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Yes! Snails shut tight to keep their water in.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "5·w2",
+      "match": {
+        "key_point": null,
+        "score": 0,
+        "status": "outside",
+        "reason": "ôn chủ đề khác: dai-duong/bo-bien-va-vung-trieu",
+        "shared": [],
+        "candidates": []
+      }
+    },
+    {
+      "lesson": 5,
+      "cell": "w3",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "thoi-tiet-va-thien-tai/lu-lut-va-han-han",
+        "same_topic": false,
+        "lesson_n": null
+      },
+      "misconception": null,
+      "question_en": "In a long drought, ponds and rivers stay full.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "In a drought, ponds and rivers get low.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "5·w3",
+      "match": {
+        "key_point": null,
+        "score": 0,
+        "status": "outside",
+        "reason": "ôn chủ đề khác: thoi-tiet-va-thien-tai/lu-lut-va-han-han",
+        "shared": [],
+        "candidates": []
+      }
+    },
+    {
+      "lesson": 5,
+      "cell": "play",
+      "kind": "play",
+      "format": "build_tray",
+      "dok": null,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Help the puddle dry fast",
+      "answer_en": [
+        "Sunshine",
+        "Wind",
+        "Slow drying"
+      ],
+      "labels_en": [
+        "Sunshine",
+        "Wind",
+        "Slow drying",
+        "Bright sun",
+        "Heavy rain",
+        "Wind over a field",
+        "Hot desert sun",
+        "Cloudy sky",
+        "Windy sea"
+      ],
+      "explanation_en": "",
+      "choice_count": 6,
+      "group_count": 3,
+      "cell_id": "5·play",
+      "match": {
+        "key_point": "5.2",
+        "score": 3,
+        "shared": [
+          "sun",
+          "wind"
+        ],
+        "candidates": [
+          {
+            "key_point": "5.2",
+            "score": 3
+          },
+          {
+            "key_point": "2.3",
+            "score": 1
+          },
+          {
+            "key_point": "4.2",
+            "score": 1
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 5,
+      "cell": "q1",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "We can see water vapour, like a white cloud.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Water vapour is a gas we cannot see.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "5·q1",
+      "match": {
+        "key_point": "5.3",
+        "score": 4,
+        "shared": [
+          "see",
+          "water",
+          "vapour"
+        ],
+        "candidates": [
+          {
+            "key_point": "5.3",
+            "score": 4
+          },
+          {
+            "key_point": "5.1",
+            "score": 3
+          },
+          {
+            "key_point": "5.2",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 5.3, 5.1",
+        "hint": {
+          "key_point": "5.3",
+          "score": 5,
+          "sure": true
+        }
+      }
+    },
+    {
+      "lesson": 5,
+      "cell": "q2",
+      "kind": "quiz",
+      "format": "fill_blank_bank",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Pick the missing word In the warm sun, puddle water will slowly {1}.",
+      "question_match_en": "In the warm sun, puddle water will slowly {1}.",
+      "answer_en": [
+        "evaporate"
+      ],
+      "labels_en": [
+        "freeze",
+        "evaporate",
+        "melt"
+      ],
+      "explanation_en": "The water turns into water vapour in the air.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "5·q2",
+      "match": {
+        "key_point": "5.2",
+        "score": 4,
+        "shared": [
+          "sun",
+          "water",
+          "evaporat"
+        ],
+        "candidates": [
+          {
+            "key_point": "5.2",
+            "score": 4
+          },
+          {
+            "key_point": "5.1",
+            "score": 3
+          },
+          {
+            "key_point": "5.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 5.2, 5.1",
+        "hint": {
+          "key_point": "5.1",
+          "score": 6,
+          "sure": true
+        }
+      }
+    },
+    {
+      "lesson": 5,
+      "cell": "q3",
+      "kind": "quiz",
+      "format": "multi_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which ones show water evaporating?",
+      "answer_en": [
+        "a waterhole",
+        "salt flat",
+        "rocks at low tide"
+      ],
+      "labels_en": [
+        "a waterhole",
+        "rain",
+        "salt flat",
+        "waterfall",
+        "rocks at low tide"
+      ],
+      "explanation_en": "Water leaves ponds, salt lakes and wet rocks as vapour.",
+      "choice_count": 5,
+      "group_count": null,
+      "cell_id": "5·q3",
+      "match": {
+        "key_point": "5.1",
+        "score": 3,
+        "shared": [
+          "water",
+          "evaporat"
+        ],
+        "candidates": [
+          {
+            "key_point": "5.1",
+            "score": 3
+          },
+          {
+            "key_point": "5.2",
+            "score": 3
+          },
+          {
+            "key_point": "5.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "hoà điểm: 5.1, 5.2",
+        "hint": {
+          "key_point": "5.1",
+          "score": 4,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 5,
+      "cell": "q4",
+      "kind": "quiz",
+      "format": "order_sequence",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Put the salty lake in order.",
+      "answer_en": [
+        "white salt flat",
+        "a full salty lake",
+        "a smaller lake"
+      ],
+      "labels_en": [
+        "white salt flat",
+        "a full salty lake",
+        "a smaller lake"
+      ],
+      "explanation_en": "Yes! Only the water evaporates, so the salt stays.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "5·q4",
+      "match": {
+        "key_point": "2.2",
+        "score": 1,
+        "shared": [
+          "full"
+        ],
+        "candidates": [
+          {
+            "key_point": "2.2",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "5.1",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 5,
+      "cell": "q5",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Mai tests sun and shade. Which pair is fair?",
+      "answer_en": [
+        "two same dishes, same water"
+      ],
+      "labels_en": [
+        "a wide dish and a deep cup",
+        "two same dishes, same water",
+        "one full dish, one half full"
+      ],
+      "explanation_en": "Yes! Same dishes, same water. Only the place changes.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "5·q5",
+      "match": {
+        "key_point": "5.2",
+        "score": 3,
+        "shared": [
+          "sun",
+          "water"
+        ],
+        "candidates": [
+          {
+            "key_point": "5.2",
+            "score": 3
+          },
+          {
+            "key_point": "5.1",
+            "score": 2
+          },
+          {
+            "key_point": "5.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 5.2, 5.1",
+        "hint": {
+          "key_point": "5.2",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 5,
+      "cell": "q6",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 3,
+      "recall_from": null,
+      "misconception": "evaporated_water_is_gone",
+      "question_en": "Is Na right? I cannot see the water. So it is gone forever.",
+      "question_match_en": "I cannot see the water. So it is gone forever.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "The water became invisible water vapour in the air.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "5·q6",
+      "match": {
+        "key_point": "5.3",
+        "score": 4,
+        "shared": [
+          "cannot",
+          "see",
+          "water"
+        ],
+        "candidates": [
+          {
+            "key_point": "5.3",
+            "score": 4
+          },
+          {
+            "key_point": "5.1",
+            "score": 2
+          },
+          {
+            "key_point": "5.2",
+            "score": 2
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 6,
+      "cell": "w1",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "nuoc-doi-dang/nuoc-bay-hoi",
+        "same_topic": true,
+        "lesson_n": 5
+      },
+      "misconception": null,
+      "question_en": "When ponds dry up, their water is gone forever.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Pond water evaporates into water vapour we cannot see.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "6·w1",
+      "match": {
+        "key_point": "5.1",
+        "score": 2,
+        "shared": [
+          "water"
+        ],
+        "candidates": [
+          {
+            "key_point": "5.1",
+            "score": 2
+          },
+          {
+            "key_point": "5.2",
+            "score": 2
+          },
+          {
+            "key_point": "5.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "5.3",
+          "score": 5,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 6,
+      "cell": "w2",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "nuoc-doi-dang/the-ran-long-va-khi",
+        "same_topic": true,
+        "lesson_n": 1
+      },
+      "misconception": null,
+      "question_en": "Water vapour is a liquid.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Water vapour is a gas, like air.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "6·w2",
+      "match": {
+        "key_point": "1.2",
+        "score": 3,
+        "shared": [
+          "liquid",
+          "water"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.2",
+            "score": 3
+          },
+          {
+            "key_point": "5.1",
+            "score": 2
+          },
+          {
+            "key_point": "5.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 1.2, 5.1",
+        "hint": {
+          "key_point": "1.2",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 6,
+      "cell": "w3",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "thoi-tiet-va-thien-tai/nang-mua-gio-may",
+        "same_topic": false,
+        "lesson_n": null
+      },
+      "misconception": null,
+      "question_en": "Clouds are made of tiny drops of water.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Yes! Today we find out where those drops come from.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "6·w3",
+      "match": {
+        "key_point": null,
+        "score": 0,
+        "status": "outside",
+        "reason": "ôn chủ đề khác: thoi-tiet-va-thien-tai/nang-mua-gio-may",
+        "shared": [],
+        "candidates": []
+      }
+    },
+    {
+      "lesson": 6,
+      "cell": "play",
+      "kind": "play",
+      "format": "build_tray",
+      "dok": null,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Find drops made from water vapour",
+      "answer_en": [
+        "Dew",
+        "Fog",
+        "Clouds",
+        "Water on land"
+      ],
+      "labels_en": [
+        "Dew",
+        "Fog",
+        "Clouds",
+        "Water on land",
+        "Dew on a web",
+        "Stream",
+        "Fog in a valley",
+        "White cloud",
+        "Dew on grass",
+        "Waterfall",
+        "Fog over the sea",
+        "Cloud on a mountain"
+      ],
+      "explanation_en": "",
+      "choice_count": 8,
+      "group_count": 4,
+      "cell_id": "6·play",
+      "match": {
+        "key_point": "6.3",
+        "score": 6,
+        "shared": [
+          "cloud",
+          "fog",
+          "mad",
+          "water",
+          "vapour"
+        ],
+        "candidates": [
+          {
+            "key_point": "6.3",
+            "score": 6
+          },
+          {
+            "key_point": "6.1",
+            "score": 4
+          },
+          {
+            "key_point": "6.2",
+            "score": 3
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 6,
+      "cell": "q1",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "What forms on cool leaves early in the morning?",
+      "answer_en": [
+        "dew"
+      ],
+      "labels_en": [
+        "sand",
+        "dew",
+        "salt"
+      ],
+      "explanation_en": "Yes! Dew forms when water vapour meets cool leaves.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "6·q1",
+      "match": {
+        "key_point": "6.2",
+        "score": 6,
+        "shared": [
+          "early",
+          "morn",
+          "dew",
+          "form",
+          "leav"
+        ],
+        "candidates": [
+          {
+            "key_point": "6.2",
+            "score": 6
+          },
+          {
+            "key_point": "3.3",
+            "score": 1
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 6,
+      "cell": "q2",
+      "kind": "quiz",
+      "format": "fill_blank_bank",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Pick the missing word On a cold glass, water vapour can {1} into drops.",
+      "question_match_en": "On a cold glass, water vapour can {1} into drops.",
+      "answer_en": [
+        "condense"
+      ],
+      "labels_en": [
+        "evaporate",
+        "condense",
+        "melt"
+      ],
+      "explanation_en": "Cold glass turns water vapour from the air into drops.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "6·q2",
+      "match": {
+        "key_point": "6.1",
+        "score": 6,
+        "shared": [
+          "water",
+          "vapour",
+          "cold",
+          "drop",
+          "condens"
+        ],
+        "candidates": [
+          {
+            "key_point": "6.1",
+            "score": 6
+          },
+          {
+            "key_point": "6.3",
+            "score": 3
+          },
+          {
+            "key_point": "3.2",
+            "score": 2
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 6,
+      "cell": "q3",
+      "kind": "quiz",
+      "format": "multi_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which ones are tiny water drops floating in air?",
+      "answer_en": [
+        "clouds",
+        "white breath"
+      ],
+      "labels_en": [
+        "clouds",
+        "snow",
+        "white breath",
+        "river"
+      ],
+      "explanation_en": "Clouds and white breath are both tiny water drops.",
+      "choice_count": 4,
+      "group_count": null,
+      "cell_id": "6·q3",
+      "match": {
+        "key_point": "6.3",
+        "score": 4,
+        "shared": [
+          "cloud",
+          "tiny",
+          "water"
+        ],
+        "candidates": [
+          {
+            "key_point": "6.3",
+            "score": 4
+          },
+          {
+            "key_point": "6.1",
+            "score": 3
+          },
+          {
+            "key_point": "5.1",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 6.3, 6.1",
+        "hint": {
+          "key_point": "6.3",
+          "score": 4,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 6,
+      "cell": "q4",
+      "kind": "quiz",
+      "format": "order_sequence",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Put the dewy web's morning in order.",
+      "answer_en": [
+        "noon",
+        "dawn",
+        "later in the morning"
+      ],
+      "labels_en": [
+        "noon",
+        "dawn",
+        "later in the morning"
+      ],
+      "explanation_en": "Yes! As the sun warms the web, dew evaporates.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "6·q4",
+      "match": {
+        "key_point": "6.2",
+        "score": 3,
+        "shared": [
+          "morn",
+          "web"
+        ],
+        "candidates": [
+          {
+            "key_point": "6.2",
+            "score": 3
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 6,
+      "cell": "q5",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Fog and clouds are made of the same thing.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Yes! Both are tiny water drops. Fog is just low.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "6·q5",
+      "match": {
+        "key_point": "6.3",
+        "score": 4,
+        "shared": [
+          "cloud",
+          "fog",
+          "mad"
+        ],
+        "candidates": [
+          {
+            "key_point": "6.3",
+            "score": 4
+          },
+          {
+            "key_point": "2.2",
+            "score": 1
+          },
+          {
+            "key_point": "3.3",
+            "score": 1
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 6,
+      "cell": "q6",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 3,
+      "recall_from": null,
+      "misconception": "cold_glass_leaks",
+      "question_en": "Is Na right? These drops came from the air, not through the glass.",
+      "question_match_en": "These drops came from the air, not through the glass.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Invisible water vapour forms drops on the cold glass.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "6·q6",
+      "match": {
+        "key_point": "6.1",
+        "score": 2,
+        "shared": [
+          "drop"
+        ],
+        "candidates": [
+          {
+            "key_point": "6.1",
+            "score": 2
+          },
+          {
+            "key_point": "1.3",
+            "score": 1
+          },
+          {
+            "key_point": "2.1",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "6.1",
+          "score": 5,
+          "sure": true
+        }
+      }
+    },
+    {
+      "lesson": 7,
+      "cell": "w1",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "nuoc-doi-dang/suong-may-va-giot-nuoc",
+        "same_topic": true,
+        "lesson_n": 6
+      },
+      "misconception": null,
+      "question_en": "Dew comes out from inside the leaves.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Dew forms from water vapour, which we cannot see.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "7·w1",
+      "match": {
+        "key_point": "6.2",
+        "score": 3,
+        "shared": [
+          "dew",
+          "leav"
+        ],
+        "candidates": [
+          {
+            "key_point": "6.2",
+            "score": 3
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 7,
+      "cell": "w2",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "nuoc-doi-dang/the-ran-long-va-khi",
+        "same_topic": true,
+        "lesson_n": 1
+      },
+      "misconception": null,
+      "question_en": "Sand pours, but each grain of sand is solid.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Yes! Each tiny grain keeps its own shape.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "7·w2",
+      "match": {
+        "key_point": "1.1",
+        "score": 2,
+        "shared": [
+          "solid"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.1",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "1.1",
+          "score": 5,
+          "sure": true
+        }
+      }
+    },
+    {
+      "lesson": 7,
+      "cell": "w3",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "nuoc-doi-dang/bang-tan-nuoc-dong-bang",
+        "same_topic": true,
+        "lesson_n": 3
+      },
+      "misconception": null,
+      "question_en": "Ice and water are two different things.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Ice is frozen water. Melt it and you get water.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "7·w3",
+      "match": {
+        "key_point": "3.3",
+        "score": 4,
+        "shared": [
+          "ice",
+          "water",
+          "different"
+        ],
+        "candidates": [
+          {
+            "key_point": "3.3",
+            "score": 4
+          },
+          {
+            "key_point": "3.1",
+            "score": 3
+          },
+          {
+            "key_point": "3.2",
+            "score": 3
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 3.3, 3.1",
+        "hint": {
+          "key_point": "3.1",
+          "score": 5,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 7,
+      "cell": "play",
+      "kind": "play",
+      "format": "build_tray",
+      "dok": null,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Find places where ice stays all year",
+      "answer_en": [
+        "The poles",
+        "High mountains",
+        "Warm places"
+      ],
+      "labels_en": [
+        "The poles",
+        "High mountains",
+        "Warm places",
+        "Icy Antarctica",
+        "Rice field",
+        "Snowy Himalayas",
+        "Frozen polar sea",
+        "Hot desert",
+        "Icy peaks in summer"
+      ],
+      "explanation_en": "",
+      "choice_count": 6,
+      "group_count": 3,
+      "cell_id": "7·play",
+      "match": {
+        "key_point": "7.1",
+        "score": 7,
+        "shared": [
+          "pol",
+          "high",
+          "mountain",
+          "ice",
+          "stay",
+          "year"
+        ],
+        "candidates": [
+          {
+            "key_point": "7.1",
+            "score": 7
+          },
+          {
+            "key_point": "7.2",
+            "score": 2
+          },
+          {
+            "key_point": "7.3",
+            "score": 2
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 7,
+      "cell": "q1",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Where does ice stay all year?",
+      "answer_en": [
+        "high, snowy mountains"
+      ],
+      "labels_en": [
+        "sandy beach",
+        "high, snowy mountains",
+        "rice field"
+      ],
+      "explanation_en": "Yes! High mountains stay cold enough to keep ice.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "7·q1",
+      "match": {
+        "key_point": "7.1",
+        "score": 6,
+        "shared": [
+          "high",
+          "mountain",
+          "ice",
+          "stay",
+          "year"
+        ],
+        "candidates": [
+          {
+            "key_point": "7.1",
+            "score": 6
+          },
+          {
+            "key_point": "7.2",
+            "score": 2
+          },
+          {
+            "key_point": "7.3",
+            "score": 2
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 7,
+      "cell": "q2",
+      "kind": "quiz",
+      "format": "fill_blank_bank",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Pick the missing word A {1} is thick ice that slides slowly downhill.",
+      "question_match_en": "A {1} is thick ice that slides slowly downhill.",
+      "answer_en": [
+        "glacier"
+      ],
+      "labels_en": [
+        "iceberg",
+        "glacier",
+        "waterfall"
+      ],
+      "explanation_en": "A glacier moves too slowly for us to see.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "7·q2",
+      "match": {
+        "key_point": "7.2",
+        "score": 7,
+        "shared": [
+          "glacier",
+          "thick",
+          "ice",
+          "slid",
+          "slowly",
+          "downhill"
+        ],
+        "candidates": [
+          {
+            "key_point": "7.2",
+            "score": 7
+          },
+          {
+            "key_point": "7.1",
+            "score": 2
+          },
+          {
+            "key_point": "7.3",
+            "score": 2
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 7,
+      "cell": "q3",
+      "kind": "quiz",
+      "format": "multi_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which ones are solids?",
+      "answer_en": [
+        "iceberg"
+      ],
+      "labels_en": [
+        "sea water",
+        "iceberg",
+        "fog",
+        "rain"
+      ],
+      "explanation_en": "Only the iceberg keeps its shape. It is solid ice.",
+      "choice_count": 4,
+      "group_count": null,
+      "cell_id": "7·q3",
+      "match": {
+        "key_point": "7.3",
+        "score": 2,
+        "shared": [
+          "iceberg"
+        ],
+        "candidates": [
+          {
+            "key_point": "7.3",
+            "score": 2
+          },
+          {
+            "key_point": "1.1",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "1.1",
+          "score": 4,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 7,
+      "cell": "q4",
+      "kind": "quiz",
+      "format": "order_sequence",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Put the iceberg's journey in order.",
+      "answer_en": [
+        "iceberg at sea",
+        "snow on a peak",
+        "glacier"
+      ],
+      "labels_en": [
+        "iceberg at sea",
+        "snow on a peak",
+        "glacier"
+      ],
+      "explanation_en": "Yes! Snow becomes glacier ice, then icebergs break off.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "7·q4",
+      "match": {
+        "key_point": "7.2",
+        "score": 2,
+        "shared": [
+          "glacier"
+        ],
+        "candidates": [
+          {
+            "key_point": "7.2",
+            "score": 2
+          },
+          {
+            "key_point": "7.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "7.2",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 7,
+      "cell": "q5",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "An iceberg in a warm sea stays frozen forever.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "In warm water, an iceberg slowly melts.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "7·q5",
+      "match": {
+        "key_point": "7.1",
+        "score": 2,
+        "shared": [
+          "stay"
+        ],
+        "candidates": [
+          {
+            "key_point": "7.1",
+            "score": 2
+          },
+          {
+            "key_point": "7.3",
+            "score": 2
+          },
+          {
+            "key_point": "3.1",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "7.3",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 7,
+      "cell": "q6",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 3,
+      "recall_from": null,
+      "misconception": "ice_sinks_in_water",
+      "question_en": "Is Na right? Ice is a solid. So it must sink in water.",
+      "question_match_en": "Ice is a solid. So it must sink in water.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Ice floats on water. Most of an iceberg is underwater.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "7·q6",
+      "match": {
+        "key_point": "7.3",
+        "score": 3,
+        "shared": [
+          "ice",
+          "water"
+        ],
+        "candidates": [
+          {
+            "key_point": "7.3",
+            "score": 3
+          },
+          {
+            "key_point": "7.1",
+            "score": 2
+          },
+          {
+            "key_point": "7.2",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 7.3, 7.1",
+        "hint": {
+          "key_point": "7.3",
+          "score": 6,
+          "sure": true
+        }
+      }
+    }
+  ],
+  "key_points": [
+    {
+      "id": "1.1",
+      "lesson": 1,
+      "index": 1,
+      "en": "A solid keeps its own shape. Rock, wood and ice are solids.",
+      "asked": [
+        "1·q2",
+        "1·q3",
+        "2·w1",
+        "3·w3"
+      ],
+      "asked_count": 4,
+      "max_dok": 2,
+      "play": [],
+      "maybe": [
+        "1·q4",
+        "3·q5",
+        "7·w2",
+        "7·q3"
+      ]
+    },
+    {
+      "id": "1.2",
+      "lesson": 1,
+      "index": 2,
+      "en": "A liquid flows and takes the shape of its container. Water and honey are liquids.",
+      "asked": [
+        "1·q1",
+        "1·q5",
+        "1·q6"
+      ],
+      "asked_count": 3,
+      "max_dok": 3,
+      "play": [
+        "1·play"
+      ],
+      "maybe": [
+        "1·q4",
+        "2·q4",
+        "2·q5",
+        "3·q5",
+        "6·w2"
+      ]
+    },
+    {
+      "id": "1.3",
+      "lesson": 1,
+      "index": 3,
+      "en": "A gas spreads out to fill any space. Air is a gas we cannot see.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [],
+      "maybe": [
+        "1·q4",
+        "6·q6"
+      ]
+    },
+    {
+      "id": "2.1",
+      "lesson": 2,
+      "index": 1,
+      "en": "Air is a gas. It is invisible, but it is everywhere.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [],
+      "maybe": [
+        "2·q1",
+        "2·q2",
+        "2·q3",
+        "6·q6"
+      ]
+    },
+    {
+      "id": "2.2",
+      "lesson": 2,
+      "index": 2,
+      "en": "Air takes up space. Things that look empty are full of air.",
+      "asked": [
+        "2·q6",
+        "3·w1"
+      ],
+      "asked_count": 2,
+      "max_dok": 3,
+      "play": [],
+      "maybe": [
+        "2·q1",
+        "2·q2",
+        "2·q3",
+        "2·q4",
+        "5·q4"
+      ]
+    },
+    {
+      "id": "2.3",
+      "lesson": 2,
+      "index": 3,
+      "en": "We can see signs of air, like bubbles and wind.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [
+        "2·play"
+      ],
+      "maybe": [
+        "2·q1",
+        "2·q2",
+        "2·q3",
+        "2·q4",
+        "2·q5",
+        "4·play"
+      ]
+    },
+    {
+      "id": "3.1",
+      "lesson": 3,
+      "index": 1,
+      "en": "When ice gets warm, it melts into water. This is melting.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [],
+      "maybe": [
+        "3·play",
+        "3·q1",
+        "3·q3",
+        "3·q4",
+        "3·q5",
+        "3·q6",
+        "4·q2",
+        "4·q6",
+        "7·w3",
+        "7·q5"
+      ]
+    },
+    {
+      "id": "3.2",
+      "lesson": 3,
+      "index": 2,
+      "en": "When water gets very cold, it freezes into ice. This is freezing.",
+      "asked": [
+        "3·q2"
+      ],
+      "asked_count": 1,
+      "max_dok": 1,
+      "play": [],
+      "maybe": [
+        "3·play",
+        "3·q3",
+        "3·q4",
+        "3·q6",
+        "7·w3"
+      ]
+    },
+    {
+      "id": "3.3",
+      "lesson": 3,
+      "index": 3,
+      "en": "Ice and water are the same stuff in different forms.",
+      "asked": [
+        "4·w1"
+      ],
+      "asked_count": 1,
+      "max_dok": 1,
+      "play": [],
+      "maybe": [
+        "3·play",
+        "3·q3",
+        "3·q4",
+        "3·q6",
+        "4·q5",
+        "7·w3"
+      ]
+    },
+    {
+      "id": "4.1",
+      "lesson": 4,
+      "index": 1,
+      "en": "Water freezes and ice melts at zero degrees Celsius.",
+      "asked": [
+        "5·w1"
+      ],
+      "asked_count": 1,
+      "max_dok": 1,
+      "play": [],
+      "maybe": [
+        "4·play",
+        "4·q1",
+        "4·q2",
+        "4·q5",
+        "4·q6"
+      ]
+    },
+    {
+      "id": "4.2",
+      "lesson": 4,
+      "index": 2,
+      "en": "Water that gets very hot boils and bubbles. This happens at a hundred degrees Celsius.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [],
+      "maybe": [
+        "4·play",
+        "4·q1",
+        "4·q4"
+      ]
+    },
+    {
+      "id": "4.3",
+      "lesson": 4,
+      "index": 3,
+      "en": "Different things melt at different temperatures. Ice melts easily, but rock needs huge heat.",
+      "asked": [
+        "4·q3"
+      ],
+      "asked_count": 1,
+      "max_dok": 2,
+      "play": [],
+      "maybe": [
+        "4·q2",
+        "4·q5",
+        "4·q6"
+      ]
+    },
+    {
+      "id": "5.1",
+      "lesson": 5,
+      "index": 1,
+      "en": "Water can evaporate. It turns into water vapour in the air.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [],
+      "maybe": [
+        "5·q1",
+        "5·q2",
+        "5·q3",
+        "5·q4",
+        "5·q5",
+        "6·w1",
+        "6·w2",
+        "6·q3"
+      ]
+    },
+    {
+      "id": "5.2",
+      "lesson": 5,
+      "index": 2,
+      "en": "Sun, warmth and wind make water evaporate faster.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [
+        "5·play"
+      ],
+      "maybe": [
+        "5·q1",
+        "5·q2",
+        "5·q3",
+        "5·q5",
+        "6·w1"
+      ]
+    },
+    {
+      "id": "5.3",
+      "lesson": 5,
+      "index": 3,
+      "en": "We cannot see water vapour. The water is still there.",
+      "asked": [
+        "5·q6"
+      ],
+      "asked_count": 1,
+      "max_dok": 3,
+      "play": [],
+      "maybe": [
+        "5·q1",
+        "5·q2",
+        "5·q3",
+        "5·q5",
+        "6·w1",
+        "6·w2"
+      ]
+    },
+    {
+      "id": "6.1",
+      "lesson": 6,
+      "index": 1,
+      "en": "Water vapour meets something cold and turns into drops. We say it condenses.",
+      "asked": [
+        "6·q2"
+      ],
+      "asked_count": 1,
+      "max_dok": 1,
+      "play": [],
+      "maybe": [
+        "6·q3",
+        "6·q6"
+      ]
+    },
+    {
+      "id": "6.2",
+      "lesson": 6,
+      "index": 2,
+      "en": "In the early morning, dew forms on leaves and webs.",
+      "asked": [
+        "6·q1",
+        "6·q4",
+        "7·w1"
+      ],
+      "asked_count": 3,
+      "max_dok": 2,
+      "play": [],
+      "maybe": []
+    },
+    {
+      "id": "6.3",
+      "lesson": 6,
+      "index": 3,
+      "en": "Clouds and fog are tiny droplets made from water vapour.",
+      "asked": [
+        "6·q5"
+      ],
+      "asked_count": 1,
+      "max_dok": 2,
+      "play": [
+        "6·play"
+      ],
+      "maybe": [
+        "6·q3"
+      ]
+    },
+    {
+      "id": "7.1",
+      "lesson": 7,
+      "index": 1,
+      "en": "At the poles and high mountains, ice stays all year.",
+      "asked": [
+        "7·q1"
+      ],
+      "asked_count": 1,
+      "max_dok": 1,
+      "play": [
+        "7·play"
+      ],
+      "maybe": [
+        "7·q5",
+        "7·q6"
+      ]
+    },
+    {
+      "id": "7.2",
+      "lesson": 7,
+      "index": 2,
+      "en": "A glacier is thick ice that slides slowly downhill.",
+      "asked": [
+        "7·q2"
+      ],
+      "asked_count": 1,
+      "max_dok": 1,
+      "play": [],
+      "maybe": [
+        "7·q4",
+        "7·q6"
+      ]
+    },
+    {
+      "id": "7.3",
+      "lesson": 7,
+      "index": 3,
+      "en": "Ice floats on water. Most of an iceberg hides underwater.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [],
+      "maybe": [
+        "7·q3",
+        "7·q4",
+        "7·q5",
+        "7·q6"
+      ]
+    }
+  ],
+  "core_words": [
+    {
+      "lesson": 1,
+      "key": "solid",
+      "term": "solid",
+      "tested_in": [
+        "q2"
+      ],
+      "in_question": [
+        "q3"
+      ],
+      "reviewed_in": [
+        {
+          "lesson": 3,
+          "cell": "w3"
+        },
+        {
+          "lesson": 3,
+          "cell": "q5"
+        },
+        {
+          "lesson": 7,
+          "cell": "w2"
+        },
+        {
+          "lesson": 7,
+          "cell": "q3"
+        },
+        {
+          "lesson": 7,
+          "cell": "q6"
+        }
+      ],
+      "last_lesson": false
+    },
+    {
+      "lesson": 1,
+      "key": "liquid",
+      "term": "liquid",
+      "tested_in": [],
+      "in_question": [
+        "q1",
+        "q5",
+        "q6"
+      ],
+      "reviewed_in": [
+        {
+          "lesson": 3,
+          "cell": "q5"
+        },
+        {
+          "lesson": 6,
+          "cell": "w2"
+        }
+      ],
+      "last_lesson": false
+    },
+    {
+      "lesson": 1,
+      "key": "gas",
+      "term": "gas",
+      "tested_in": [],
+      "in_question": [],
+      "reviewed_in": [
+        {
+          "lesson": 2,
+          "cell": "w1"
+        }
+      ],
+      "last_lesson": false
+    },
+    {
+      "lesson": 2,
+      "key": "air",
+      "term": "air",
+      "tested_in": [
+        "q1",
+        "q2 (câu hỏi)"
+      ],
+      "in_question": [
+        "q3",
+        "q6"
+      ],
+      "reviewed_in": [
+        {
+          "lesson": 3,
+          "cell": "w1"
+        },
+        {
+          "lesson": 4,
+          "cell": "w3"
+        },
+        {
+          "lesson": 6,
+          "cell": "q3"
+        },
+        {
+          "lesson": 6,
+          "cell": "q6"
+        }
+      ],
+      "last_lesson": false
+    },
+    {
+      "lesson": 2,
+      "key": "bubble",
+      "term": "bubble",
+      "tested_in": [
+        "q4"
+      ],
+      "in_question": [
+        "q1",
+        "q5"
+      ],
+      "reviewed_in": [
+        {
+          "lesson": 3,
+          "cell": "w3"
+        }
+      ],
+      "last_lesson": false
+    },
+    {
+      "lesson": 2,
+      "key": "invisible",
+      "term": "invisible",
+      "tested_in": [
+        "q2"
+      ],
+      "in_question": [],
+      "reviewed_in": [],
+      "last_lesson": false
+    },
+    {
+      "lesson": 3,
+      "key": "melt",
+      "term": "melt",
+      "tested_in": [
+        "q1"
+      ],
+      "in_question": [],
+      "reviewed_in": [
+        {
+          "lesson": 4,
+          "cell": "q2"
+        },
+        {
+          "lesson": 4,
+          "cell": "q3"
+        },
+        {
+          "lesson": 4,
+          "cell": "q6"
+        },
+        {
+          "lesson": 5,
+          "cell": "w1"
+        },
+        {
+          "lesson": 5,
+          "cell": "q2"
+        },
+        {
+          "lesson": 6,
+          "cell": "q2"
+        }
+      ],
+      "last_lesson": false
+    },
+    {
+      "lesson": 3,
+      "key": "freeze",
+      "term": "freeze",
+      "tested_in": [
+        "q2"
+      ],
+      "in_question": [],
+      "reviewed_in": [
+        {
+          "lesson": 5,
+          "cell": "w1"
+        },
+        {
+          "lesson": 5,
+          "cell": "q2"
+        }
+      ],
+      "last_lesson": false
+    },
+    {
+      "lesson": 3,
+      "key": "ice",
+      "term": "ice",
+      "tested_in": [
+        "q4"
+      ],
+      "in_question": [
+        "q6"
+      ],
+      "reviewed_in": [
+        {
+          "lesson": 4,
+          "cell": "w1"
+        },
+        {
+          "lesson": 4,
+          "cell": "q2"
+        },
+        {
+          "lesson": 4,
+          "cell": "q3"
+        },
+        {
+          "lesson": 4,
+          "cell": "q5"
+        },
+        {
+          "lesson": 4,
+          "cell": "q6"
+        },
+        {
+          "lesson": 5,
+          "cell": "w1"
+        },
+        {
+          "lesson": 7,
+          "cell": "w3"
+        },
+        {
+          "lesson": 7,
+          "cell": "q1"
+        },
+        {
+          "lesson": 7,
+          "cell": "q2"
+        },
+        {
+          "lesson": 7,
+          "cell": "q6"
+        }
+      ],
+      "last_lesson": false
+    },
+    {
+      "lesson": 4,
+      "key": "temperature",
+      "term": "temperature",
+      "tested_in": [
+        "q2"
+      ],
+      "in_question": [],
+      "reviewed_in": [],
+      "last_lesson": false
+    },
+    {
+      "lesson": 4,
+      "key": "thermometer",
+      "term": "thermometer",
+      "tested_in": [],
+      "in_question": [],
+      "reviewed_in": [],
+      "last_lesson": false
+    },
+    {
+      "lesson": 4,
+      "key": "boil",
+      "term": "boil",
+      "tested_in": [],
+      "in_question": [],
+      "reviewed_in": [],
+      "last_lesson": false
+    },
+    {
+      "lesson": 5,
+      "key": "evaporate",
+      "term": "evaporate",
+      "tested_in": [
+        "q2"
+      ],
+      "in_question": [
+        "q3"
+      ],
+      "reviewed_in": [
+        {
+          "lesson": 6,
+          "cell": "q2"
+        }
+      ],
+      "last_lesson": false
+    },
+    {
+      "lesson": 5,
+      "key": "water_vapour",
+      "term": "water vapour",
+      "tested_in": [],
+      "in_question": [
+        "q1"
+      ],
+      "reviewed_in": [
+        {
+          "lesson": 6,
+          "cell": "w2"
+        },
+        {
+          "lesson": 6,
+          "cell": "q2"
+        }
+      ],
+      "last_lesson": false
+    },
+    {
+      "lesson": 5,
+      "key": "dry",
+      "term": "dry",
+      "tested_in": [],
+      "in_question": [],
+      "reviewed_in": [
+        {
+          "lesson": 6,
+          "cell": "w1"
+        }
+      ],
+      "last_lesson": false
+    },
+    {
+      "lesson": 6,
+      "key": "condense",
+      "term": "condense",
+      "tested_in": [
+        "q2"
+      ],
+      "in_question": [],
+      "reviewed_in": [],
+      "last_lesson": false
+    },
+    {
+      "lesson": 6,
+      "key": "dew",
+      "term": "dew",
+      "tested_in": [
+        "q1"
+      ],
+      "in_question": [],
+      "reviewed_in": [
+        {
+          "lesson": 7,
+          "cell": "w1"
+        }
+      ],
+      "last_lesson": false
+    },
+    {
+      "lesson": 6,
+      "key": "droplet",
+      "term": "droplet",
+      "tested_in": [],
+      "in_question": [],
+      "reviewed_in": [],
+      "last_lesson": false
+    },
+    {
+      "lesson": 7,
+      "key": "glacier",
+      "term": "glacier",
+      "tested_in": [
+        "q2",
+        "q4"
+      ],
+      "in_question": [],
+      "reviewed_in": [],
+      "last_lesson": true
+    },
+    {
+      "lesson": 7,
+      "key": "iceberg",
+      "term": "iceberg",
+      "tested_in": [
+        "q3",
+        "q4"
+      ],
+      "in_question": [
+        "q5"
+      ],
+      "reviewed_in": [],
+      "last_lesson": true
+    },
+    {
+      "lesson": 7,
+      "key": "float",
+      "term": "float",
+      "tested_in": [],
+      "in_question": [],
+      "reviewed_in": [],
+      "last_lesson": true
+    }
+  ],
+  "extra_words": [
+    {
+      "lesson": 1,
+      "key": "shape",
+      "term": "shape"
+    },
+    {
+      "lesson": 1,
+      "key": "pour",
+      "term": "pour"
+    },
+    {
+      "lesson": 2,
+      "key": "breeze",
+      "term": "breeze"
+    },
+    {
+      "lesson": 3,
+      "key": "icicle",
+      "term": "icicle"
+    },
+    {
+      "lesson": 3,
+      "key": "snow",
+      "term": "snow"
+    },
+    {
+      "lesson": 4,
+      "key": "degree",
+      "term": "degree"
+    },
+    {
+      "lesson": 4,
+      "key": "heat",
+      "term": "heat"
+    },
+    {
+      "lesson": 5,
+      "key": "puddle",
+      "term": "puddle"
+    },
+    {
+      "lesson": 5,
+      "key": "salt_flat",
+      "term": "salt flat"
+    },
+    {
+      "lesson": 6,
+      "key": "fog",
+      "term": "fog"
+    },
+    {
+      "lesson": 6,
+      "key": "mist",
+      "term": "mist"
+    },
+    {
+      "lesson": 7,
+      "key": "pole",
+      "term": "pole"
+    },
+    {
+      "lesson": 7,
+      "key": "snow",
+      "term": "snow"
+    }
+  ],
+  "template": {
+    "lessons": [
+      {
+        "lesson": 1,
+        "quiz_formats": [
+          "single_choice",
+          "fill_blank_bank",
+          "multi_choice",
+          "true_false",
+          "true_false",
+          "true_false"
+        ],
+        "warmup_formats": [
+          "true_false",
+          "true_false",
+          "true_false"
+        ],
+        "warmup_distinct": 1,
+        "play": "build_tray",
+        "play_groups": 4,
+        "play_items": 8,
+        "q5_format": "true_false",
+        "q5_choices": 2,
+        "tier": 1,
+        "tier_source": "estimated",
+        "tier_play": null,
+        "tier_q5": 1
+      },
+      {
+        "lesson": 2,
+        "quiz_formats": [
+          "single_choice",
+          "fill_blank_bank",
+          "multi_choice",
+          "order_sequence",
+          "true_false",
+          "true_false"
+        ],
+        "warmup_formats": [
+          "true_false",
+          "true_false",
+          "single_choice"
+        ],
+        "warmup_distinct": 2,
+        "play": "build_tray",
+        "play_groups": 3,
+        "play_items": 7,
+        "q5_format": "true_false",
+        "q5_choices": 2,
+        "tier": 1,
+        "tier_source": "estimated",
+        "tier_play": null,
+        "tier_q5": 1
+      },
+      {
+        "lesson": 3,
+        "quiz_formats": [
+          "single_choice",
+          "fill_blank_bank",
+          "multi_choice",
+          "order_sequence",
+          "true_false",
+          "true_false"
+        ],
+        "warmup_formats": [
+          "fill_blank_bank",
+          "true_false",
+          "single_choice"
+        ],
+        "warmup_distinct": 3,
+        "play": "build_tray",
+        "play_groups": 3,
+        "play_items": 6,
+        "q5_format": "true_false",
+        "q5_choices": 2,
+        "tier": 1,
+        "tier_source": "estimated",
+        "tier_play": null,
+        "tier_q5": 1
+      },
+      {
+        "lesson": 4,
+        "quiz_formats": [
+          "single_choice",
+          "fill_blank_bank",
+          "multi_choice",
+          "order_sequence",
+          "true_false",
+          "true_false"
+        ],
+        "warmup_formats": [
+          "true_false",
+          "true_false",
+          "true_false"
+        ],
+        "warmup_distinct": 1,
+        "play": "build_tray",
+        "play_groups": 3,
+        "play_items": 6,
+        "q5_format": "true_false",
+        "q5_choices": 2,
+        "tier": 1,
+        "tier_source": "estimated",
+        "tier_play": null,
+        "tier_q5": 1
+      },
+      {
+        "lesson": 5,
+        "quiz_formats": [
+          "true_false",
+          "fill_blank_bank",
+          "multi_choice",
+          "order_sequence",
+          "single_choice",
+          "true_false"
+        ],
+        "warmup_formats": [
+          "true_false",
+          "true_false",
+          "true_false"
+        ],
+        "warmup_distinct": 1,
+        "play": "build_tray",
+        "play_groups": 3,
+        "play_items": 6,
+        "q5_format": "single_choice",
+        "q5_choices": 3,
+        "tier": 1,
+        "tier_source": "estimated",
+        "tier_play": null,
+        "tier_q5": 1
+      },
+      {
+        "lesson": 6,
+        "quiz_formats": [
+          "single_choice",
+          "fill_blank_bank",
+          "multi_choice",
+          "order_sequence",
+          "true_false",
+          "true_false"
+        ],
+        "warmup_formats": [
+          "true_false",
+          "true_false",
+          "true_false"
+        ],
+        "warmup_distinct": 1,
+        "play": "build_tray",
+        "play_groups": 4,
+        "play_items": 8,
+        "q5_format": "true_false",
+        "q5_choices": 2,
+        "tier": 1,
+        "tier_source": "estimated",
+        "tier_play": null,
+        "tier_q5": 1
+      },
+      {
+        "lesson": 7,
+        "quiz_formats": [
+          "single_choice",
+          "fill_blank_bank",
+          "multi_choice",
+          "order_sequence",
+          "true_false",
+          "true_false"
+        ],
+        "warmup_formats": [
+          "true_false",
+          "true_false",
+          "true_false"
+        ],
+        "warmup_distinct": 1,
+        "play": "build_tray",
+        "play_groups": 3,
+        "play_items": 6,
+        "q5_format": "true_false",
+        "q5_choices": 2,
+        "tier": 1,
+        "tier_source": "estimated",
+        "tier_play": null,
+        "tier_q5": 1
+      }
+    ],
+    "allowed_formats": [
+      "single_choice",
+      "multi_choice",
+      "true_false",
+      "fill_blank_bank",
+      "order_sequence",
+      "picture_bar_chart"
+    ],
+    "unused_formats": [
+      "picture_bar_chart"
+    ],
+    "same_sequence_pairs": [
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        6,
+        7
+      ]
+    ],
+    "play_types": [
+      "build_tray"
+    ],
+    "same_play_pairs": [
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        6,
+        7
+      ]
+    ],
+    "warmup_single_format_lessons": [
+      1,
+      4,
+      5,
+      6,
+      7
+    ],
+    "tier_source": "estimated",
+    "tier_drops": [],
+    "tier_trend": "phẳng"
+  },
+  "warnings": [
+    {
+      "code": "lp_unasked",
+      "key_point": "1.3",
+      "lesson": 1,
+      "message": "ý 1.3 không được câu nào hỏi (có thể: 1·q4, 6·q6 [?]): \"A gas spreads out to fill any space. Air is a gas we cannot see.\""
+    },
+    {
+      "code": "lp_unasked",
+      "key_point": "2.1",
+      "lesson": 2,
+      "message": "ý 2.1 không được câu nào hỏi (có thể: 2·q1, 2·q2, 2·q3, 6·q6 [?]): \"Air is a gas. It is invisible, but it is everywhere.\""
+    },
+    {
+      "code": "lp_unasked",
+      "key_point": "2.3",
+      "lesson": 2,
+      "message": "ý 2.3 không được câu nào hỏi (có thể: 2·q1, 2·q2, 2·q3, 2·q4, 2·q5, 4·play [?]): \"We can see signs of air, like bubbles and wind.\""
+    },
+    {
+      "code": "lp_unasked",
+      "key_point": "3.1",
+      "lesson": 3,
+      "message": "ý 3.1 không được câu nào hỏi (có thể: 3·play, 3·q1, 3·q3, 3·q4, 3·q5, 3·q6, 4·q2, 4·q6, 7·w3, 7·q5 [?]): \"When ice gets warm, it melts into water. This is melting.\""
+    },
+    {
+      "code": "lp_dok1_only",
+      "key_point": "3.2",
+      "lesson": 3,
+      "message": "ý 3.2 chỉ được hỏi ở DOK 1 (3·q2) (có thể thêm: 3·play, 3·q3, 3·q4, 3·q6, 7·w3 [?])"
+    },
+    {
+      "code": "lp_dok1_only",
+      "key_point": "3.3",
+      "lesson": 3,
+      "message": "ý 3.3 chỉ được hỏi ở DOK 1 (4·w1) (có thể thêm: 3·play, 3·q3, 3·q4, 3·q6, 4·q5, 7·w3 [?])"
+    },
+    {
+      "code": "lp_dok1_only",
+      "key_point": "4.1",
+      "lesson": 4,
+      "message": "ý 4.1 chỉ được hỏi ở DOK 1 (5·w1) (có thể thêm: 4·play, 4·q1, 4·q2, 4·q5, 4·q6 [?])"
+    },
+    {
+      "code": "lp_unasked",
+      "key_point": "4.2",
+      "lesson": 4,
+      "message": "ý 4.2 không được câu nào hỏi (có thể: 4·play, 4·q1, 4·q4 [?]): \"Water that gets very hot boils and bubbles. This happens at a hundred degrees Celsius.\""
+    },
+    {
+      "code": "lp_unasked",
+      "key_point": "5.1",
+      "lesson": 5,
+      "message": "ý 5.1 không được câu nào hỏi (có thể: 5·q1, 5·q2, 5·q3, 5·q4, 5·q5, 6·w1, 6·w2, 6·q3 [?]): \"Water can evaporate. It turns into water vapour in the air.\""
+    },
+    {
+      "code": "lp_unasked",
+      "key_point": "5.2",
+      "lesson": 5,
+      "message": "ý 5.2 không được câu nào hỏi (có thể: 5·q1, 5·q2, 5·q3, 5·q5, 6·w1 [?]): \"Sun, warmth and wind make water evaporate faster.\""
+    },
+    {
+      "code": "lp_dok1_only",
+      "key_point": "6.1",
+      "lesson": 6,
+      "message": "ý 6.1 chỉ được hỏi ở DOK 1 (6·q2) (có thể thêm: 6·q3, 6·q6 [?])"
+    },
+    {
+      "code": "lp_dok1_only",
+      "key_point": "7.1",
+      "lesson": 7,
+      "message": "ý 7.1 chỉ được hỏi ở DOK 1 (7·q1) (có thể thêm: 7·q5, 7·q6 [?])"
+    },
+    {
+      "code": "lp_dok1_only",
+      "key_point": "7.2",
+      "lesson": 7,
+      "message": "ý 7.2 chỉ được hỏi ở DOK 1 (7·q2) (có thể thêm: 7·q4, 7·q6 [?])"
+    },
+    {
+      "code": "lp_unasked",
+      "key_point": "7.3",
+      "lesson": 7,
+      "message": "ý 7.3 không được câu nào hỏi (có thể: 7·q3, 7·q4, 7·q5, 7·q6 [?]): \"Ice floats on water. Most of an iceberg hides underwater.\""
+    },
+    {
+      "code": "word_untested",
+      "lesson": 1,
+      "word": "liquid",
+      "message": "từ core \"liquid\" (bài 1) không được kiểm ở bài 1 (chỉ có trong câu hỏi q1, q5, q6)"
+    },
+    {
+      "code": "word_untested",
+      "lesson": 1,
+      "word": "gas",
+      "message": "từ core \"gas\" (bài 1) không được kiểm ở bài 1"
+    },
+    {
+      "code": "word_not_reviewed",
+      "lesson": 2,
+      "word": "invisible",
+      "message": "từ core \"invisible\" (bài 2) không được ôn ở bài sau"
+    },
+    {
+      "code": "word_not_reviewed",
+      "lesson": 4,
+      "word": "temperature",
+      "message": "từ core \"temperature\" (bài 4) không được ôn ở bài sau"
+    },
+    {
+      "code": "word_untested",
+      "lesson": 4,
+      "word": "thermometer",
+      "message": "từ core \"thermometer\" (bài 4) không được kiểm ở bài 4"
+    },
+    {
+      "code": "word_not_reviewed",
+      "lesson": 4,
+      "word": "thermometer",
+      "message": "từ core \"thermometer\" (bài 4) không được ôn ở bài sau"
+    },
+    {
+      "code": "word_untested",
+      "lesson": 4,
+      "word": "boil",
+      "message": "từ core \"boil\" (bài 4) không được kiểm ở bài 4"
+    },
+    {
+      "code": "word_not_reviewed",
+      "lesson": 4,
+      "word": "boil",
+      "message": "từ core \"boil\" (bài 4) không được ôn ở bài sau"
+    },
+    {
+      "code": "word_untested",
+      "lesson": 5,
+      "word": "water vapour",
+      "message": "từ core \"water vapour\" (bài 5) không được kiểm ở bài 5 (chỉ có trong câu hỏi q1)"
+    },
+    {
+      "code": "word_untested",
+      "lesson": 5,
+      "word": "dry",
+      "message": "từ core \"dry\" (bài 5) không được kiểm ở bài 5"
+    },
+    {
+      "code": "word_not_reviewed",
+      "lesson": 6,
+      "word": "condense",
+      "message": "từ core \"condense\" (bài 6) không được ôn ở bài sau"
+    },
+    {
+      "code": "word_untested",
+      "lesson": 6,
+      "word": "droplet",
+      "message": "từ core \"droplet\" (bài 6) không được kiểm ở bài 6"
+    },
+    {
+      "code": "word_not_reviewed",
+      "lesson": 6,
+      "word": "droplet",
+      "message": "từ core \"droplet\" (bài 6) không được ôn ở bài sau"
+    },
+    {
+      "code": "word_untested",
+      "lesson": 7,
+      "word": "float",
+      "message": "từ core \"float\" (bài 7) không được kiểm ở bài 7"
+    },
+    {
+      "code": "topic_quiz_same_sequence",
+      "lesson": 3,
+      "message": "bài 2 và bài 3 cùng dãy format SC · FB · MC · OS · TF · TF (R3)"
+    },
+    {
+      "code": "topic_quiz_same_sequence",
+      "lesson": 4,
+      "message": "bài 3 và bài 4 cùng dãy format SC · FB · MC · OS · TF · TF (R3)"
+    },
+    {
+      "code": "topic_quiz_same_sequence",
+      "lesson": 7,
+      "message": "bài 6 và bài 7 cùng dãy format SC · FB · MC · OS · TF · TF (R3)"
+    },
+    {
+      "code": "topic_format_unused",
+      "message": "format cho phép chưa dùng ở Quiz cả chủ đề: picture_bar_chart (R3)"
+    },
+    {
+      "code": "topic_play_repeat",
+      "lesson": 2,
+      "message": "bài 1 và bài 2 cùng dạng Chơi build_tray (R2)"
+    },
+    {
+      "code": "topic_play_repeat",
+      "lesson": 3,
+      "message": "bài 2 và bài 3 cùng dạng Chơi build_tray (R2)"
+    },
+    {
+      "code": "topic_play_repeat",
+      "lesson": 4,
+      "message": "bài 3 và bài 4 cùng dạng Chơi build_tray (R2)"
+    },
+    {
+      "code": "topic_play_repeat",
+      "lesson": 5,
+      "message": "bài 4 và bài 5 cùng dạng Chơi build_tray (R2)"
+    },
+    {
+      "code": "topic_play_repeat",
+      "lesson": 6,
+      "message": "bài 5 và bài 6 cùng dạng Chơi build_tray (R2)"
+    },
+    {
+      "code": "topic_play_repeat",
+      "lesson": 7,
+      "message": "bài 6 và bài 7 cùng dạng Chơi build_tray (R2)"
+    },
+    {
+      "code": "play_legacy_tray",
+      "message": "7 bài Chơi còn là khay cũ (build_tray, chờ SK-079): bài 1, 2, 3, 4, 5, 6, 7"
+    },
+    {
+      "code": "warmup_same_format",
+      "lesson": 1,
+      "message": "bài 1: Khởi động chỉ một dạng (TF) (R5)"
+    },
+    {
+      "code": "warmup_same_format",
+      "lesson": 4,
+      "message": "bài 4: Khởi động chỉ một dạng (TF) (R5)"
+    },
+    {
+      "code": "warmup_same_format",
+      "lesson": 5,
+      "message": "bài 5: Khởi động chỉ một dạng (TF) (R5)"
+    },
+    {
+      "code": "warmup_same_format",
+      "lesson": 6,
+      "message": "bài 6: Khởi động chỉ một dạng (TF) (R5)"
+    },
+    {
+      "code": "warmup_same_format",
+      "lesson": 7,
+      "message": "bài 7: Khởi động chỉ một dạng (TF) (R5)"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 1,
+      "cell": "q4",
+      "message": "1·q4: không chắc ý chính nào (cách ý kế dưới 2 điểm: 1.2, 1.1) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 2,
+      "cell": "q1",
+      "message": "2·q1: không chắc ý chính nào (cách ý kế dưới 2 điểm: 2.3, 2.1) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 2,
+      "cell": "q2",
+      "message": "2·q2: không chắc ý chính nào (hoà điểm: 2.1, 2.3) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 2,
+      "cell": "q3",
+      "message": "2·q3: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 2,
+      "cell": "q4",
+      "message": "2·q4: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 2,
+      "cell": "q5",
+      "message": "2·q5: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 3,
+      "cell": "play",
+      "message": "3·play: không chắc ý chính nào (hoà điểm: 3.1, 3.2) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 3,
+      "cell": "q1",
+      "message": "3·q1: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 3,
+      "cell": "q3",
+      "message": "3·q3: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 3,
+      "cell": "q4",
+      "message": "3·q4: không chắc ý chính nào (cách ý kế dưới 2 điểm: 3.1, 3.2) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 3,
+      "cell": "q5",
+      "message": "3·q5: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 3,
+      "cell": "q6",
+      "message": "3·q6: không chắc ý chính nào (hoà điểm: 3.1, 3.2, 3.3) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 4,
+      "cell": "play",
+      "message": "4·play: không chắc ý chính nào (cách ý kế dưới 2 điểm: 4.2, 4.1) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 4,
+      "cell": "q1",
+      "message": "4·q1: không chắc ý chính nào (cách ý kế dưới 2 điểm: 4.1, 4.2) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 4,
+      "cell": "q2",
+      "message": "4·q2: không chắc ý chính nào (hoà điểm: 4.1, 4.3) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 4,
+      "cell": "q4",
+      "message": "4·q4: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 4,
+      "cell": "q5",
+      "message": "4·q5: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 4,
+      "cell": "q6",
+      "message": "4·q6: không chắc ý chính nào (cách ý kế dưới 2 điểm: 4.3, 4.1) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 5,
+      "cell": "q1",
+      "message": "5·q1: không chắc ý chính nào (cách ý kế dưới 2 điểm: 5.3, 5.1) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 5,
+      "cell": "q2",
+      "message": "5·q2: không chắc ý chính nào (cách ý kế dưới 2 điểm: 5.2, 5.1) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 5,
+      "cell": "q3",
+      "message": "5·q3: không chắc ý chính nào (hoà điểm: 5.1, 5.2) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 5,
+      "cell": "q4",
+      "message": "5·q4: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 5,
+      "cell": "q5",
+      "message": "5·q5: không chắc ý chính nào (cách ý kế dưới 2 điểm: 5.2, 5.1) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 6,
+      "cell": "w1",
+      "message": "6·w1: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 6,
+      "cell": "w2",
+      "message": "6·w2: không chắc ý chính nào (cách ý kế dưới 2 điểm: 1.2, 5.1) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 6,
+      "cell": "q3",
+      "message": "6·q3: không chắc ý chính nào (cách ý kế dưới 2 điểm: 6.3, 6.1) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 6,
+      "cell": "q6",
+      "message": "6·q6: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 7,
+      "cell": "w2",
+      "message": "7·w2: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 7,
+      "cell": "w3",
+      "message": "7·w3: không chắc ý chính nào (cách ý kế dưới 2 điểm: 3.3, 3.1) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 7,
+      "cell": "q3",
+      "message": "7·q3: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 7,
+      "cell": "q4",
+      "message": "7·q4: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 7,
+      "cell": "q5",
+      "message": "7·q5: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 7,
+      "cell": "q6",
+      "message": "7·q6: không chắc ý chính nào (cách ý kế dưới 2 điểm: 7.3, 7.1) [?]"
+    }
+  ],
+  "counts": {
+    "lessons": 7,
+    "key_points": 21,
+    "key_points_unasked": 8,
+    "key_points_dok1_only": 6,
+    "key_points_over_asked": 0,
+    "core_words": 21,
+    "core_untested": 8,
+    "core_untested_in_question": 2,
+    "core_not_reviewed": 6,
+    "same_sequence_pairs": 3,
+    "play_types": 1,
+    "same_play_pairs": 6,
+    "legacy_tray_lessons": 7,
+    "warmup_single_format_lessons": 5,
+    "tier_trend": "phẳng",
+    "unsure_cells": 33,
+    "cells": 70
+  }
+}

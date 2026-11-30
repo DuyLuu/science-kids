@@ -1,0 +1,5709 @@
+{
+  "format": "quiz-audit/1",
+  "generated_at": "2026-11-29 02:07",
+  "command": "quiz audit --all",
+  "topic": {
+    "slug": "goi-ten-va-nhom-dong-vat",
+    "dir": "content/explorer/goi-ten-va-nhom-dong-vat",
+    "file": "content/explorer/goi-ten-va-nhom-dong-vat/_topic.md",
+    "title_en": "Naming and grouping animals",
+    "age_group": "explorer",
+    "archived": false
+  },
+  "lessons": [
+    {
+      "n": 1,
+      "file": "01-con-vat-nuoi-trong-nha.md",
+      "slug": "con-vat-nuoi-trong-nha",
+      "title_en": "Naming and grouping familiar animals",
+      "key_points": [
+        "A pet lives with us at home.",
+        "Wild animals live free and find food.",
+        "All animals move and eat to live."
+      ],
+      "vocab": [
+        {
+          "key": "animal",
+          "tier": "core",
+          "term_en": "animal"
+        },
+        {
+          "key": "pet",
+          "tier": "core",
+          "term_en": "pet"
+        },
+        {
+          "key": "wild_animal",
+          "tier": "core",
+          "term_en": "wild animal"
+        },
+        {
+          "key": "farm_animal",
+          "tier": "extra",
+          "term_en": "farm animal"
+        }
+      ],
+      "cells": [
+        "w1",
+        "w2",
+        "play",
+        "q1",
+        "q2",
+        "q3",
+        "q4",
+        "q5",
+        "q6"
+      ]
+    },
+    {
+      "n": 2,
+      "file": "02-dong-vat-co-vu.md",
+      "slug": "dong-vat-co-vu",
+      "title_en": "Naming mammals",
+      "key_points": [
+        "Mammals have hair or fur.",
+        "Baby mammals drink milk from their mother.",
+        "People are mammals, too."
+      ],
+      "vocab": [
+        {
+          "key": "mammal",
+          "tier": "core",
+          "term_en": "mammal"
+        },
+        {
+          "key": "milk",
+          "tier": "core",
+          "term_en": "milk"
+        },
+        {
+          "key": "fur",
+          "tier": "core",
+          "term_en": "fur"
+        },
+        {
+          "key": "bat",
+          "tier": "extra",
+          "term_en": "bat"
+        }
+      ],
+      "cells": [
+        "w1",
+        "w2",
+        "play",
+        "q1",
+        "q2",
+        "q3",
+        "q4",
+        "q5",
+        "q6"
+      ]
+    },
+    {
+      "n": 3,
+      "file": "03-chim-va-bo-sat.md",
+      "slug": "chim-va-bo-sat",
+      "title_en": "Naming birds and reptiles",
+      "key_points": [
+        "Birds have feathers, wings and a beak.",
+        "Reptiles have dry skin with scales.",
+        "Birds lay eggs. Most reptiles do, too."
+      ],
+      "vocab": [
+        {
+          "key": "bird",
+          "tier": "core",
+          "term_en": "bird"
+        },
+        {
+          "key": "reptile",
+          "tier": "core",
+          "term_en": "reptile"
+        },
+        {
+          "key": "feathers",
+          "tier": "core",
+          "term_en": "feathers"
+        },
+        {
+          "key": "scales",
+          "tier": "extra",
+          "term_en": "scales"
+        },
+        {
+          "key": "egg",
+          "tier": "extra",
+          "term_en": "egg"
+        }
+      ],
+      "cells": [
+        "w1",
+        "w2",
+        "play",
+        "q1",
+        "q2",
+        "q3",
+        "q4",
+        "q5",
+        "q6"
+      ]
+    },
+    {
+      "n": 4,
+      "file": "04-ca-va-luong-cu.md",
+      "slug": "ca-va-luong-cu",
+      "title_en": "Naming fish and amphibians",
+      "key_points": [
+        "Fish live in water and have fins.",
+        "Fish breathe in water with gills.",
+        "Amphibians live in water and on land."
+      ],
+      "vocab": [
+        {
+          "key": "fish",
+          "tier": "core",
+          "term_en": "fish"
+        },
+        {
+          "key": "amphibian",
+          "tier": "core",
+          "term_en": "amphibian"
+        },
+        {
+          "key": "gills",
+          "tier": "core",
+          "term_en": "gills"
+        },
+        {
+          "key": "tadpole",
+          "tier": "extra",
+          "term_en": "tadpole"
+        }
+      ],
+      "cells": [
+        "w1",
+        "w2",
+        "w3",
+        "play",
+        "q1",
+        "q2",
+        "q3",
+        "q4",
+        "q5",
+        "q6"
+      ]
+    },
+    {
+      "n": 5,
+      "file": "05-co-the-cac-con-vat.md",
+      "slug": "co-the-cac-con-vat",
+      "title_en": "Animal structure",
+      "key_points": [
+        "Animals have different body parts.",
+        "Each body part has a job. Fins help fish swim.",
+        "We can group animals by counting legs."
+      ],
+      "vocab": [
+        {
+          "key": "body_part",
+          "tier": "core",
+          "term_en": "body part"
+        },
+        {
+          "key": "wing",
+          "tier": "core",
+          "term_en": "wing"
+        },
+        {
+          "key": "fin",
+          "tier": "core",
+          "term_en": "fin"
+        },
+        {
+          "key": "shell",
+          "tier": "extra",
+          "term_en": "shell"
+        },
+        {
+          "key": "trunk",
+          "tier": "extra",
+          "term_en": "trunk"
+        }
+      ],
+      "cells": [
+        "w1",
+        "w2",
+        "play",
+        "q1",
+        "q2",
+        "q3",
+        "q4",
+        "q5",
+        "q6"
+      ]
+    },
+    {
+      "n": 6,
+      "file": "06-con-vat-an-gi.md",
+      "slug": "con-vat-an-gi",
+      "title_en": "What animals eat",
+      "key_points": [
+        "Animals eat different foods.",
+        "Herbivores eat only plants. Carnivores eat meat.",
+        "Some animals eat both plants and meat."
+      ],
+      "vocab": [
+        {
+          "key": "herbivore",
+          "tier": "core",
+          "term_en": "herbivore"
+        },
+        {
+          "key": "carnivore",
+          "tier": "core",
+          "term_en": "carnivore"
+        },
+        {
+          "key": "omnivore",
+          "tier": "core",
+          "term_en": "omnivore"
+        },
+        {
+          "key": "plant",
+          "tier": "extra",
+          "term_en": "plant"
+        },
+        {
+          "key": "meat",
+          "tier": "extra",
+          "term_en": "meat"
+        }
+      ],
+      "cells": [
+        "w1",
+        "w2",
+        "w3",
+        "play",
+        "q1",
+        "q2",
+        "q3",
+        "q4",
+        "q5",
+        "q6"
+      ]
+    },
+    {
+      "n": 7,
+      "file": "07-con-trung-va-con-vat-nhieu-chan.md",
+      "slug": "con-trung-va-con-vat-nhieu-chan",
+      "title_en": "Insects and other many-legged animals",
+      "key_points": [
+        "You have a backbone. Feel it on your back.",
+        "Insects and spiders have no backbone.",
+        "Their legs bend at lots of little joints."
+      ],
+      "vocab": [
+        {
+          "key": "backbone",
+          "tier": "core",
+          "term_en": "backbone"
+        },
+        {
+          "key": "insect",
+          "tier": "core",
+          "term_en": "insect"
+        },
+        {
+          "key": "spider",
+          "tier": "core",
+          "term_en": "spider"
+        },
+        {
+          "key": "crab",
+          "tier": "extra",
+          "term_en": "crab"
+        },
+        {
+          "key": "arthropod",
+          "tier": "extra",
+          "term_en": "arthropod"
+        }
+      ],
+      "cells": [
+        "w1",
+        "w2",
+        "w3",
+        "play",
+        "q1",
+        "q2",
+        "q3",
+        "q4",
+        "q5",
+        "q6"
+      ]
+    },
+    {
+      "n": 8,
+      "file": "08-oc-bach-tuoc-va-con-vat-bien.md",
+      "slug": "oc-bach-tuoc-va-con-vat-bien",
+      "title_en": "Snails, octopuses and sea animals",
+      "key_points": [
+        "Snails and octopuses have soft bodies.",
+        "A starfish has spiny skin and arms.",
+        "A sponge is an animal full of holes."
+      ],
+      "vocab": [
+        {
+          "key": "octopus",
+          "tier": "core",
+          "term_en": "octopus"
+        },
+        {
+          "key": "starfish",
+          "tier": "core",
+          "term_en": "starfish"
+        },
+        {
+          "key": "sponge",
+          "tier": "core",
+          "term_en": "sea sponge"
+        },
+        {
+          "key": "jellyfish",
+          "tier": "extra",
+          "term_en": "jellyfish"
+        },
+        {
+          "key": "mollusc",
+          "tier": "extra",
+          "term_en": "mollusc"
+        }
+      ],
+      "cells": [
+        "w1",
+        "w2",
+        "w3",
+        "play",
+        "q1",
+        "q2",
+        "q3",
+        "q4",
+        "q5",
+        "q6"
+      ]
+    }
+  ],
+  "skipped_lessons": [],
+  "cells": [
+    {
+      "lesson": 1,
+      "cell": "w1",
+      "kind": "warmup",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": {
+        "kind": "prior_knowledge",
+        "same_topic": false,
+        "lesson_n": null
+      },
+      "misconception": null,
+      "question_en": "Which one is an animal?",
+      "answer_en": [
+        "duck"
+      ],
+      "labels_en": [
+        "lotus flower",
+        "duck",
+        "conical hat"
+      ],
+      "explanation_en": "Yes! A duck walks, swims and eats.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "1·w1",
+      "match": {
+        "key_point": null,
+        "score": 0,
+        "status": "outside",
+        "reason": "kiến thức nền (recall_from.kind: prior_knowledge)",
+        "shared": [],
+        "candidates": []
+      }
+    },
+    {
+      "lesson": 1,
+      "cell": "w2",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "prior_knowledge",
+        "same_topic": false,
+        "lesson_n": null
+      },
+      "misconception": null,
+      "question_en": "A buffalo can fly.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "A buffalo has no wings. It walks.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "1·w2",
+      "match": {
+        "key_point": null,
+        "score": 0,
+        "status": "outside",
+        "reason": "kiến thức nền (recall_from.kind: prior_knowledge)",
+        "shared": [],
+        "candidates": []
+      }
+    },
+    {
+      "lesson": 1,
+      "cell": "play",
+      "kind": "play",
+      "format": "sort_into_groups",
+      "dok": null,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Put each pet in its basket.",
+      "answer_en": [
+        "Walks",
+        "Flies",
+        "Swims"
+      ],
+      "labels_en": [
+        "Walks",
+        "Flies",
+        "Swims",
+        "Dog",
+        "Cat",
+        "Parakeet",
+        "Goldfish"
+      ],
+      "explanation_en": "",
+      "choice_count": 4,
+      "group_count": 3,
+      "cell_id": "1·play",
+      "match": {
+        "key_point": "1.1",
+        "score": 2,
+        "shared": [
+          "pet"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.1",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung"
+      }
+    },
+    {
+      "lesson": 1,
+      "cell": "q1",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "A cat can be a pet.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Yes! People feed and care for pet cats.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "1·q1",
+      "match": {
+        "key_point": "1.1",
+        "score": 2,
+        "shared": [
+          "pet"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.1",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "1.1",
+          "score": 2,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 1,
+      "cell": "q2",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which one is a wild animal?",
+      "answer_en": [
+        "douc"
+      ],
+      "labels_en": [
+        "cat",
+        "hen",
+        "douc"
+      ],
+      "explanation_en": "Yes! The douc lives free in the forest.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "1·q2",
+      "match": {
+        "key_point": "1.2",
+        "score": 3,
+        "shared": [
+          "wild",
+          "animal"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.2",
+            "score": 3
+          },
+          {
+            "key_point": "1.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 1.2, 1.3",
+        "hint": {
+          "key_point": "1.2",
+          "score": 5,
+          "sure": true
+        }
+      }
+    },
+    {
+      "lesson": 1,
+      "cell": "q3",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Pets find their own food.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "We feed our pets every day.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "1·q3",
+      "match": {
+        "key_point": "1.2",
+        "score": 3,
+        "shared": [
+          "find",
+          "food"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.2",
+            "score": 3
+          },
+          {
+            "key_point": "1.1",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 1.2, 1.1",
+        "hint": {
+          "key_point": "1.2",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 1,
+      "cell": "q4",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "This kitten is hungry. What can it eat?",
+      "answer_en": [
+        "small fish"
+      ],
+      "labels_en": [
+        "small fish",
+        "grass",
+        "bananas"
+      ],
+      "explanation_en": "Yes! Cats like fish. Give fresh water, too.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "1·q4",
+      "match": {
+        "key_point": "1.3",
+        "score": 2,
+        "shared": [
+          "eat"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "1.3",
+          "score": 2,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 1,
+      "cell": "q5",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which animal finds its own food?",
+      "answer_en": [
+        "egret"
+      ],
+      "labels_en": [
+        "parakeet",
+        "egret",
+        "dog"
+      ],
+      "explanation_en": "Yes! An egret is wild. It catches food.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "1·q5",
+      "match": {
+        "key_point": "1.2",
+        "score": 4,
+        "shared": [
+          "animal",
+          "find",
+          "food"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.2",
+            "score": 4
+          },
+          {
+            "key_point": "1.3",
+            "score": 2
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 1,
+      "cell": "q6",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": "pets_have_four_legs",
+      "question_en": "Which one can be a pet?",
+      "answer_en": [
+        "goldfish"
+      ],
+      "labels_en": [
+        "goldfish",
+        "crocodile",
+        "douc"
+      ],
+      "explanation_en": "Yes! A goldfish is a pet. It has no legs.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "1·q6",
+      "match": {
+        "key_point": "1.1",
+        "score": 2,
+        "shared": [
+          "pet"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.1",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "1.1",
+          "score": 2,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 2,
+      "cell": "w1",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha",
+        "same_topic": true,
+        "lesson_n": 1
+      },
+      "misconception": null,
+      "question_en": "A goldfish can be a pet.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Yes! Goldfish live in tanks at home.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "2·w1",
+      "match": {
+        "key_point": "1.1",
+        "score": 2,
+        "shared": [
+          "pet"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.1",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "1.1",
+          "score": 4,
+          "sure": true
+        }
+      }
+    },
+    {
+      "lesson": 2,
+      "cell": "w2",
+      "kind": "warmup",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha",
+        "same_topic": true,
+        "lesson_n": 1
+      },
+      "misconception": null,
+      "question_en": "Which one is a farm animal?",
+      "answer_en": [
+        "buffalo"
+      ],
+      "labels_en": [
+        "douc",
+        "buffalo",
+        "parakeet"
+      ],
+      "explanation_en": "Yes! A buffalo helps on the farm.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "2·w2",
+      "match": {
+        "key_point": "1.2",
+        "score": 2,
+        "shared": [
+          "animal"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.2",
+            "score": 2
+          },
+          {
+            "key_point": "1.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "1.2",
+          "score": 2,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 2,
+      "cell": "play",
+      "kind": "play",
+      "format": "sort_into_groups",
+      "dok": null,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Put each mammal in its basket.",
+      "answer_en": [
+        "On land",
+        "In the air",
+        "In water"
+      ],
+      "labels_en": [
+        "On land",
+        "In the air",
+        "In water",
+        "Buffalo",
+        "Cat",
+        "Bat",
+        "Dolphin"
+      ],
+      "explanation_en": "",
+      "choice_count": 4,
+      "group_count": 3,
+      "cell_id": "2·play",
+      "match": {
+        "key_point": "2.1",
+        "score": 2,
+        "shared": [
+          "mammal"
+        ],
+        "candidates": [
+          {
+            "key_point": "2.1",
+            "score": 2
+          },
+          {
+            "key_point": "2.2",
+            "score": 2
+          },
+          {
+            "key_point": "2.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung"
+      }
+    },
+    {
+      "lesson": 2,
+      "cell": "q1",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which animal has fur?",
+      "answer_en": [
+        "cat"
+      ],
+      "labels_en": [
+        "frog",
+        "lizard",
+        "cat"
+      ],
+      "explanation_en": "Yes! A cat has fur. It is a mammal.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "2·q1",
+      "match": {
+        "key_point": "2.1",
+        "score": 2,
+        "shared": [
+          "fur"
+        ],
+        "candidates": [
+          {
+            "key_point": "2.1",
+            "score": 2
+          },
+          {
+            "key_point": "1.2",
+            "score": 1
+          },
+          {
+            "key_point": "1.3",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "2.1",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 2,
+      "cell": "q2",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "A kitten drinks milk from its mum.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Yes! Kittens drink their mother's milk.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "2·q2",
+      "match": {
+        "key_point": "2.2",
+        "score": 3,
+        "shared": [
+          "drink",
+          "milk"
+        ],
+        "candidates": [
+          {
+            "key_point": "2.2",
+            "score": 3
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 2,
+      "cell": "q3",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "A baby buffalo comes from an egg.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "A mother buffalo has a baby. No egg!",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "2·q3",
+      "match": {
+        "key_point": "2.2",
+        "score": 2,
+        "shared": [
+          "baby"
+        ],
+        "candidates": [
+          {
+            "key_point": "2.2",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "2.2",
+          "score": 3,
+          "sure": true
+        }
+      }
+    },
+    {
+      "lesson": 2,
+      "cell": "q4",
+      "kind": "quiz",
+      "format": "order_sequence",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Tap from smallest to biggest.",
+      "answer_en": [
+        "elephant",
+        "kitten",
+        "buffalo"
+      ],
+      "labels_en": [
+        "elephant",
+        "kitten",
+        "buffalo"
+      ],
+      "explanation_en": "Yes! Kitten, buffalo, then elephant.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "2·q4",
+      "match": {
+        "key_point": null,
+        "score": 0,
+        "status": "unsure",
+        "reason": "không chung từ nào với ý chính",
+        "shared": [],
+        "candidates": [],
+        "hint": {
+          "key_point": null,
+          "score": 0,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 2,
+      "cell": "q5",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which one is a mammal?",
+      "answer_en": [
+        "bat"
+      ],
+      "labels_en": [
+        "bat",
+        "sparrow",
+        "egret"
+      ],
+      "explanation_en": "Yes! A bat has fur. Baby bats drink milk.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "2·q5",
+      "match": {
+        "key_point": "2.1",
+        "score": 2,
+        "shared": [
+          "mammal"
+        ],
+        "candidates": [
+          {
+            "key_point": "2.1",
+            "score": 2
+          },
+          {
+            "key_point": "2.2",
+            "score": 2
+          },
+          {
+            "key_point": "2.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "2.2",
+          "score": 5,
+          "sure": true
+        }
+      }
+    },
+    {
+      "lesson": 2,
+      "cell": "q6",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": "people_not_animals",
+      "question_en": "You have hair, so you are a mammal.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Yes! You are a mammal, like a cat.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "2·q6",
+      "match": {
+        "key_point": "2.1",
+        "score": 3,
+        "shared": [
+          "mammal",
+          "hair"
+        ],
+        "candidates": [
+          {
+            "key_point": "2.1",
+            "score": 3
+          },
+          {
+            "key_point": "2.2",
+            "score": 2
+          },
+          {
+            "key_point": "2.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 2.1, 2.2",
+        "hint": {
+          "key_point": "2.1",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 3,
+      "cell": "w1",
+      "kind": "warmup",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "goi-ten-va-nhom-dong-vat/dong-vat-co-vu",
+        "same_topic": true,
+        "lesson_n": 2
+      },
+      "misconception": null,
+      "question_en": "Which baby drinks milk?",
+      "answer_en": [
+        "kitten"
+      ],
+      "labels_en": [
+        "kitten",
+        "chick"
+      ],
+      "explanation_en": "Yes! Kittens drink milk. Chicks eat seeds.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "3·w1",
+      "match": {
+        "key_point": "2.2",
+        "score": 4,
+        "shared": [
+          "baby",
+          "drink",
+          "milk"
+        ],
+        "candidates": [
+          {
+            "key_point": "2.2",
+            "score": 4
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 3,
+      "cell": "w2",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha",
+        "same_topic": true,
+        "lesson_n": 1
+      },
+      "misconception": null,
+      "question_en": "A douc in the forest is a pet.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "A douc is wild. It lives free.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "3·w2",
+      "match": {
+        "key_point": "1.1",
+        "score": 2,
+        "shared": [
+          "pet"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.1",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "1.2",
+          "score": 4,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 3,
+      "cell": "play",
+      "kind": "play",
+      "format": "sort_into_groups",
+      "dok": null,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Put each animal in its basket.",
+      "answer_en": [
+        "Bird",
+        "Reptile"
+      ],
+      "labels_en": [
+        "Bird",
+        "Reptile",
+        "Sparrow",
+        "Gecko",
+        "Egret",
+        "Penguin",
+        "Turtle"
+      ],
+      "explanation_en": "",
+      "choice_count": 5,
+      "group_count": 2,
+      "cell_id": "3·play",
+      "match": {
+        "key_point": "3.3",
+        "score": 3,
+        "shared": [
+          "bird",
+          "reptil"
+        ],
+        "candidates": [
+          {
+            "key_point": "3.3",
+            "score": 3
+          },
+          {
+            "key_point": "3.1",
+            "score": 2
+          },
+          {
+            "key_point": "3.2",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 3.3, 3.1"
+      }
+    },
+    {
+      "lesson": 3,
+      "cell": "q1",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which one has feathers?",
+      "answer_en": [
+        "sparrow"
+      ],
+      "labels_en": [
+        "cat",
+        "sparrow",
+        "frog"
+      ],
+      "explanation_en": "Yes! A sparrow has feathers and a beak.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "3·q1",
+      "match": {
+        "key_point": "3.1",
+        "score": 2,
+        "shared": [
+          "feather"
+        ],
+        "candidates": [
+          {
+            "key_point": "3.1",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "3.1",
+          "score": 3,
+          "sure": true
+        }
+      }
+    },
+    {
+      "lesson": 3,
+      "cell": "q2",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "A crocodile lays eggs.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Yes! Crocodiles lay eggs, like birds.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "3·q2",
+      "match": {
+        "key_point": "3.3",
+        "score": 3,
+        "shared": [
+          "lay",
+          "egg"
+        ],
+        "candidates": [
+          {
+            "key_point": "3.3",
+            "score": 3
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 3,
+      "cell": "q3",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which one is a reptile?",
+      "answer_en": [
+        "gecko"
+      ],
+      "labels_en": [
+        "gecko",
+        "hen",
+        "rabbit"
+      ],
+      "explanation_en": "Yes! A gecko has dry, scaly skin.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "3·q3",
+      "match": {
+        "key_point": "3.2",
+        "score": 2,
+        "shared": [
+          "reptil"
+        ],
+        "candidates": [
+          {
+            "key_point": "3.2",
+            "score": 2
+          },
+          {
+            "key_point": "3.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "3.2",
+          "score": 4,
+          "sure": true
+        }
+      }
+    },
+    {
+      "lesson": 3,
+      "cell": "q4",
+      "kind": "quiz",
+      "format": "order_sequence",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "How does a hen grow? Tap in order.",
+      "answer_en": [
+        "chick",
+        "hen",
+        "egg"
+      ],
+      "labels_en": [
+        "chick",
+        "hen",
+        "egg"
+      ],
+      "explanation_en": "Yes! Egg, then chick, then hen.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "3·q4",
+      "match": {
+        "key_point": "3.3",
+        "score": 2,
+        "shared": [
+          "egg"
+        ],
+        "candidates": [
+          {
+            "key_point": "3.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "3.3",
+          "score": 2,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 3,
+      "cell": "q5",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which one is a reptile, like a snake?",
+      "answer_en": [
+        "turtle"
+      ],
+      "labels_en": [
+        "frog",
+        "turtle",
+        "cat"
+      ],
+      "explanation_en": "Yes! Turtles and snakes are both reptiles.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "3·q5",
+      "match": {
+        "key_point": "3.2",
+        "score": 2,
+        "shared": [
+          "reptil"
+        ],
+        "candidates": [
+          {
+            "key_point": "3.2",
+            "score": 2
+          },
+          {
+            "key_point": "3.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "3.2",
+          "score": 2,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 3,
+      "cell": "q6",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": "all_birds_fly",
+      "question_en": "Which one is a bird?",
+      "answer_en": [
+        "penguin"
+      ],
+      "labels_en": [
+        "bat",
+        "dragonfly",
+        "penguin"
+      ],
+      "explanation_en": "Yes! A penguin is a bird. It swims.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "3·q6",
+      "match": {
+        "key_point": "3.1",
+        "score": 2,
+        "shared": [
+          "bird"
+        ],
+        "candidates": [
+          {
+            "key_point": "3.1",
+            "score": 2
+          },
+          {
+            "key_point": "3.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "3.1",
+          "score": 2,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 4,
+      "cell": "w1",
+      "kind": "warmup",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "goi-ten-va-nhom-dong-vat/chim-va-bo-sat",
+        "same_topic": true,
+        "lesson_n": 3
+      },
+      "misconception": null,
+      "question_en": "Which one lays eggs?",
+      "answer_en": [
+        "hen"
+      ],
+      "labels_en": [
+        "cat",
+        "hen"
+      ],
+      "explanation_en": "Yes! Hens and other birds lay eggs.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "4·w1",
+      "match": {
+        "key_point": "3.3",
+        "score": 3,
+        "shared": [
+          "lay",
+          "egg"
+        ],
+        "candidates": [
+          {
+            "key_point": "3.3",
+            "score": 3
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 4,
+      "cell": "w2",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "goi-ten-va-nhom-dong-vat/chim-va-bo-sat",
+        "same_topic": true,
+        "lesson_n": 3
+      },
+      "misconception": null,
+      "question_en": "Every bird can fly.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Penguins are birds, but they swim.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "4·w2",
+      "match": {
+        "key_point": "3.1",
+        "score": 2,
+        "shared": [
+          "bird"
+        ],
+        "candidates": [
+          {
+            "key_point": "3.1",
+            "score": 2
+          },
+          {
+            "key_point": "3.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "3.1",
+          "score": 2,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 4,
+      "cell": "w3",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "goi-ten-va-nhom-dong-vat/dong-vat-co-vu",
+        "same_topic": true,
+        "lesson_n": 2
+      },
+      "misconception": null,
+      "question_en": "A baby buffalo drinks milk.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Yes! Buffaloes are mammals.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "4·w3",
+      "match": {
+        "key_point": "2.2",
+        "score": 4,
+        "shared": [
+          "baby",
+          "drink",
+          "milk"
+        ],
+        "candidates": [
+          {
+            "key_point": "2.2",
+            "score": 4
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 4,
+      "cell": "play",
+      "kind": "play",
+      "format": "sort_into_groups",
+      "dok": null,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Put each animal in its basket.",
+      "answer_en": [
+        "Fish",
+        "Amphibian"
+      ],
+      "labels_en": [
+        "Fish",
+        "Amphibian",
+        "Frog",
+        "Goldfish",
+        "Climbing perch",
+        "Toad"
+      ],
+      "explanation_en": "",
+      "choice_count": 4,
+      "group_count": 2,
+      "cell_id": "4·play",
+      "match": {
+        "key_point": "4.1",
+        "score": 2,
+        "shared": [
+          "fish"
+        ],
+        "candidates": [
+          {
+            "key_point": "4.1",
+            "score": 2
+          },
+          {
+            "key_point": "4.2",
+            "score": 2
+          },
+          {
+            "key_point": "4.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung"
+      }
+    },
+    {
+      "lesson": 4,
+      "cell": "q1",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which one is a fish?",
+      "answer_en": [
+        "climbing perch"
+      ],
+      "labels_en": [
+        "climbing perch",
+        "duck",
+        "frog"
+      ],
+      "explanation_en": "Yes! A climbing perch is a fish.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "4·q1",
+      "match": {
+        "key_point": "4.1",
+        "score": 2,
+        "shared": [
+          "fish"
+        ],
+        "candidates": [
+          {
+            "key_point": "4.1",
+            "score": 2
+          },
+          {
+            "key_point": "4.2",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "4.1",
+          "score": 2,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 4,
+      "cell": "q2",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Fish breathe with gills.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Yes! Gills help fish breathe in water.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "4·q2",
+      "match": {
+        "key_point": "4.2",
+        "score": 4,
+        "shared": [
+          "fish",
+          "breath",
+          "gill"
+        ],
+        "candidates": [
+          {
+            "key_point": "4.2",
+            "score": 4
+          },
+          {
+            "key_point": "4.1",
+            "score": 2
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 4,
+      "cell": "q3",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which one is a baby frog?",
+      "answer_en": [
+        "tadpole"
+      ],
+      "labels_en": [
+        "chick",
+        "kitten",
+        "tadpole"
+      ],
+      "explanation_en": "Yes! A tadpole is a baby frog.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "4·q3",
+      "match": {
+        "key_point": "2.2",
+        "score": 1,
+        "shared": [
+          "baby"
+        ],
+        "candidates": [
+          {
+            "key_point": "2.2",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "2.2",
+          "score": 1,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 4,
+      "cell": "q4",
+      "kind": "quiz",
+      "format": "order_sequence",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "How does a frog grow? Tap in order.",
+      "answer_en": [
+        "frog",
+        "frog eggs",
+        "tadpole"
+      ],
+      "labels_en": [
+        "frog",
+        "frog eggs",
+        "tadpole"
+      ],
+      "explanation_en": "Yes! Eggs, then tadpole, then frog.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "4·q4",
+      "match": {
+        "key_point": "3.3",
+        "score": 1,
+        "shared": [
+          "egg"
+        ],
+        "candidates": [
+          {
+            "key_point": "3.3",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "3.3",
+          "score": 1,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 4,
+      "cell": "q5",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which one is an amphibian?",
+      "answer_en": [
+        "toad"
+      ],
+      "labels_en": [
+        "lizard",
+        "toad",
+        "goldfish"
+      ],
+      "explanation_en": "Yes! A toad is an amphibian, like a frog.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "4·q5",
+      "match": {
+        "key_point": "4.3",
+        "score": 2,
+        "shared": [
+          "amphibian"
+        ],
+        "candidates": [
+          {
+            "key_point": "4.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "4.3",
+          "score": 2,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 4,
+      "cell": "q6",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": "water_animals_are_fish",
+      "question_en": "A dolphin is a fish.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "A dolphin is a mammal. Its babies drink milk.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "4·q6",
+      "match": {
+        "key_point": "4.1",
+        "score": 2,
+        "shared": [
+          "fish"
+        ],
+        "candidates": [
+          {
+            "key_point": "4.1",
+            "score": 2
+          },
+          {
+            "key_point": "4.2",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "2.2",
+          "score": 4,
+          "sure": true
+        }
+      }
+    },
+    {
+      "lesson": 5,
+      "cell": "w1",
+      "kind": "warmup",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "goi-ten-va-nhom-dong-vat/ca-va-luong-cu",
+        "same_topic": true,
+        "lesson_n": 4
+      },
+      "misconception": null,
+      "question_en": "Which one breathes with gills?",
+      "answer_en": [
+        "goldfish"
+      ],
+      "labels_en": [
+        "cat",
+        "sparrow",
+        "goldfish"
+      ],
+      "explanation_en": "Yes! A goldfish breathes in water with gills.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "5·w1",
+      "match": {
+        "key_point": "4.2",
+        "score": 3,
+        "shared": [
+          "breath",
+          "gill"
+        ],
+        "candidates": [
+          {
+            "key_point": "4.2",
+            "score": 3
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 5,
+      "cell": "w2",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "goi-ten-va-nhom-dong-vat/dong-vat-co-vu",
+        "same_topic": true,
+        "lesson_n": 2
+      },
+      "misconception": null,
+      "question_en": "A cat feeds its kittens milk.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Yes! Cats are mammals.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "5·w2",
+      "match": {
+        "key_point": "2.2",
+        "score": 2,
+        "shared": [
+          "milk"
+        ],
+        "candidates": [
+          {
+            "key_point": "2.2",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "2.2",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 5,
+      "cell": "play",
+      "kind": "play",
+      "format": "sort_into_groups",
+      "dok": null,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Put each animal in its basket.",
+      "answer_en": [
+        "No legs",
+        "Two legs",
+        "Four legs"
+      ],
+      "labels_en": [
+        "No legs",
+        "Two legs",
+        "Four legs",
+        "Snake",
+        "Hen",
+        "Carp",
+        "Cat",
+        "Egret",
+        "Frog"
+      ],
+      "explanation_en": "",
+      "choice_count": 6,
+      "group_count": 3,
+      "cell_id": "5·play",
+      "match": {
+        "key_point": "5.3",
+        "score": 3,
+        "shared": [
+          "animal",
+          "leg"
+        ],
+        "candidates": [
+          {
+            "key_point": "5.3",
+            "score": 3
+          },
+          {
+            "key_point": "5.1",
+            "score": 2
+          },
+          {
+            "key_point": "1.2",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 5.3, 5.1"
+      }
+    },
+    {
+      "lesson": 5,
+      "cell": "q1",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which animal has wings?",
+      "answer_en": [
+        "duck"
+      ],
+      "labels_en": [
+        "duck",
+        "toad",
+        "dog"
+      ],
+      "explanation_en": "Yes! A duck flaps its wings to fly.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "5·q1",
+      "match": {
+        "key_point": "5.1",
+        "score": 2,
+        "shared": [
+          "animal"
+        ],
+        "candidates": [
+          {
+            "key_point": "5.1",
+            "score": 2
+          },
+          {
+            "key_point": "5.3",
+            "score": 2
+          },
+          {
+            "key_point": "1.2",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "5.1",
+          "score": 2,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 5,
+      "cell": "q2",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "A fish uses legs to swim.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "A fish has no legs. It swims with fins.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "5·q2",
+      "match": {
+        "key_point": "5.2",
+        "score": 3,
+        "shared": [
+          "fish",
+          "swim"
+        ],
+        "candidates": [
+          {
+            "key_point": "5.2",
+            "score": 3
+          },
+          {
+            "key_point": "5.3",
+            "score": 2
+          },
+          {
+            "key_point": "4.1",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 5.2, 5.3",
+        "hint": {
+          "key_point": "5.2",
+          "score": 4,
+          "sure": true
+        }
+      }
+    },
+    {
+      "lesson": 5,
+      "cell": "q3",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which animal has a hard shell?",
+      "answer_en": [
+        "turtle"
+      ],
+      "labels_en": [
+        "lizard",
+        "turtle",
+        "hen"
+      ],
+      "explanation_en": "Yes! A turtle's shell keeps it safe.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "5·q3",
+      "match": {
+        "key_point": "5.1",
+        "score": 2,
+        "shared": [
+          "animal"
+        ],
+        "candidates": [
+          {
+            "key_point": "5.1",
+            "score": 2
+          },
+          {
+            "key_point": "5.3",
+            "score": 2
+          },
+          {
+            "key_point": "1.2",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "5.1",
+          "score": 2,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 5,
+      "cell": "q4",
+      "kind": "quiz",
+      "format": "order_sequence",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Tap from no legs to four legs.",
+      "answer_en": [
+        "buffalo",
+        "climbing perch",
+        "penguin"
+      ],
+      "labels_en": [
+        "buffalo",
+        "climbing perch",
+        "penguin"
+      ],
+      "explanation_en": "Yes! No legs, two legs, four legs.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "5·q4",
+      "match": {
+        "key_point": "5.3",
+        "score": 2,
+        "shared": [
+          "leg"
+        ],
+        "candidates": [
+          {
+            "key_point": "5.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "5.3",
+          "score": 2,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 5,
+      "cell": "q5",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which one swims with fins?",
+      "answer_en": [
+        "carp"
+      ],
+      "labels_en": [
+        "frog",
+        "duck",
+        "carp"
+      ],
+      "explanation_en": "Yes! A carp swims with fins and a tail.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "5·q5",
+      "match": {
+        "key_point": "5.2",
+        "score": 3,
+        "shared": [
+          "fin",
+          "swim"
+        ],
+        "candidates": [
+          {
+            "key_point": "5.2",
+            "score": 3
+          },
+          {
+            "key_point": "4.1",
+            "score": 1
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 5,
+      "cell": "q6",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": "all_animals_four_legs",
+      "question_en": "Which animal has two legs, like you?",
+      "answer_en": [
+        "sparrow"
+      ],
+      "labels_en": [
+        "lizard",
+        "sparrow",
+        "cat"
+      ],
+      "explanation_en": "Yes! Birds have two legs, like you.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "5·q6",
+      "match": {
+        "key_point": "5.3",
+        "score": 3,
+        "shared": [
+          "animal",
+          "leg"
+        ],
+        "candidates": [
+          {
+            "key_point": "5.3",
+            "score": 3
+          },
+          {
+            "key_point": "5.1",
+            "score": 2
+          },
+          {
+            "key_point": "1.2",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 5.3, 5.1",
+        "hint": {
+          "key_point": "5.3",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 6,
+      "cell": "w1",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "goi-ten-va-nhom-dong-vat/co-the-cac-con-vat",
+        "same_topic": true,
+        "lesson_n": 5
+      },
+      "misconception": null,
+      "question_en": "A snake has four legs.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "A snake has no legs. It slides.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "6·w1",
+      "match": {
+        "key_point": "5.3",
+        "score": 2,
+        "shared": [
+          "leg"
+        ],
+        "candidates": [
+          {
+            "key_point": "5.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "5.3",
+          "score": 2,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 6,
+      "cell": "w2",
+      "kind": "warmup",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "goi-ten-va-nhom-dong-vat/chim-va-bo-sat",
+        "same_topic": true,
+        "lesson_n": 3
+      },
+      "misconception": null,
+      "question_en": "Which one is a reptile?",
+      "answer_en": [
+        "lizard"
+      ],
+      "labels_en": [
+        "lizard",
+        "frog"
+      ],
+      "explanation_en": "Yes! A lizard has dry, scaly skin.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "6·w2",
+      "match": {
+        "key_point": "3.2",
+        "score": 2,
+        "shared": [
+          "reptil"
+        ],
+        "candidates": [
+          {
+            "key_point": "3.2",
+            "score": 2
+          },
+          {
+            "key_point": "3.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "3.2",
+          "score": 4,
+          "sure": true
+        }
+      }
+    },
+    {
+      "lesson": 6,
+      "cell": "w3",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "goi-ten-va-nhom-dong-vat/dong-vat-co-vu",
+        "same_topic": true,
+        "lesson_n": 2
+      },
+      "misconception": null,
+      "question_en": "People are animals, too.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Yes! People are animals and mammals.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "6·w3",
+      "match": {
+        "key_point": "2.3",
+        "score": 2,
+        "shared": [
+          "peopl"
+        ],
+        "candidates": [
+          {
+            "key_point": "2.3",
+            "score": 2
+          },
+          {
+            "key_point": "1.2",
+            "score": 1
+          },
+          {
+            "key_point": "1.3",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "2.3",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 6,
+      "cell": "play",
+      "kind": "play",
+      "format": "sort_into_groups",
+      "dok": null,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Put each animal in its basket.",
+      "answer_en": [
+        "Plant-eater",
+        "Meat-eater",
+        "Eats both"
+      ],
+      "labels_en": [
+        "Plant-eater",
+        "Meat-eater",
+        "Eats both",
+        "Rabbit",
+        "Elephant",
+        "Crocodile",
+        "Duck"
+      ],
+      "explanation_en": "",
+      "choice_count": 4,
+      "group_count": 3,
+      "cell_id": "6·play",
+      "match": {
+        "key_point": "6.3",
+        "score": 6,
+        "shared": [
+          "animal",
+          "eat",
+          "both",
+          "plant",
+          "meat"
+        ],
+        "candidates": [
+          {
+            "key_point": "6.3",
+            "score": 6
+          },
+          {
+            "key_point": "6.2",
+            "score": 4
+          },
+          {
+            "key_point": "6.1",
+            "score": 3
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 6,
+      "cell": "q1",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "What does a buffalo eat?",
+      "answer_en": [
+        "grass"
+      ],
+      "labels_en": [
+        "grass",
+        "worm",
+        "small fish"
+      ],
+      "explanation_en": "Yes! A buffalo eats only plants.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "6·q1",
+      "match": {
+        "key_point": "6.1",
+        "score": 2,
+        "shared": [
+          "eat"
+        ],
+        "candidates": [
+          {
+            "key_point": "6.1",
+            "score": 2
+          },
+          {
+            "key_point": "6.2",
+            "score": 2
+          },
+          {
+            "key_point": "6.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "6.2",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 6,
+      "cell": "q2",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "A rabbit eats meat.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "A rabbit eats plants, like leaves.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "6·q2",
+      "match": {
+        "key_point": "6.2",
+        "score": 3,
+        "shared": [
+          "eat",
+          "meat"
+        ],
+        "candidates": [
+          {
+            "key_point": "6.2",
+            "score": 3
+          },
+          {
+            "key_point": "6.3",
+            "score": 3
+          },
+          {
+            "key_point": "6.1",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "hoà điểm: 6.2, 6.3",
+        "hint": {
+          "key_point": "6.2",
+          "score": 4,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 6,
+      "cell": "q3",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which one eats meat?",
+      "answer_en": [
+        "crocodile"
+      ],
+      "labels_en": [
+        "buffalo",
+        "elephant",
+        "crocodile"
+      ],
+      "explanation_en": "Yes! A crocodile eats fish and other animals.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "6·q3",
+      "match": {
+        "key_point": "6.2",
+        "score": 3,
+        "shared": [
+          "eat",
+          "meat"
+        ],
+        "candidates": [
+          {
+            "key_point": "6.2",
+            "score": 3
+          },
+          {
+            "key_point": "6.3",
+            "score": 3
+          },
+          {
+            "key_point": "6.1",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "hoà điểm: 6.2, 6.3",
+        "hint": {
+          "key_point": "6.3",
+          "score": 4,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 6,
+      "cell": "q4",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "We eat plants and meat. Who else does?",
+      "answer_en": [
+        "hen"
+      ],
+      "labels_en": [
+        "rabbit",
+        "hen",
+        "crocodile"
+      ],
+      "explanation_en": "Yes! A hen eats seeds and worms.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "6·q4",
+      "match": {
+        "key_point": "6.2",
+        "score": 4,
+        "shared": [
+          "eat",
+          "plant",
+          "meat"
+        ],
+        "candidates": [
+          {
+            "key_point": "6.2",
+            "score": 4
+          },
+          {
+            "key_point": "6.3",
+            "score": 4
+          },
+          {
+            "key_point": "6.1",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "hoà điểm: 6.2, 6.3",
+        "hint": {
+          "key_point": "6.2",
+          "score": 4,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 6,
+      "cell": "q5",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "An egret eats fish, so it eats meat.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Yes! An egret is a meat-eater.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "6·q5",
+      "match": {
+        "key_point": "6.2",
+        "score": 3,
+        "shared": [
+          "eat",
+          "meat"
+        ],
+        "candidates": [
+          {
+            "key_point": "6.2",
+            "score": 3
+          },
+          {
+            "key_point": "6.3",
+            "score": 3
+          },
+          {
+            "key_point": "6.1",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "hoà điểm: 6.2, 6.3",
+        "hint": {
+          "key_point": "6.2",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 6,
+      "cell": "q6",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": "all_animals_eat_same",
+      "question_en": "A buffalo eats grass. What does a cat eat?",
+      "answer_en": [
+        "small fish"
+      ],
+      "labels_en": [
+        "grass",
+        "bananas",
+        "small fish"
+      ],
+      "explanation_en": "Yes! Cats eat fish. Buffaloes eat grass.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "6·q6",
+      "match": {
+        "key_point": "6.1",
+        "score": 2,
+        "shared": [
+          "eat"
+        ],
+        "candidates": [
+          {
+            "key_point": "6.1",
+            "score": 2
+          },
+          {
+            "key_point": "6.2",
+            "score": 2
+          },
+          {
+            "key_point": "6.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "6.1",
+          "score": 2,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 7,
+      "cell": "w1",
+      "kind": "warmup",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "goi-ten-va-nhom-dong-vat/con-vat-an-gi",
+        "same_topic": true,
+        "lesson_n": 6
+      },
+      "misconception": null,
+      "question_en": "Which one is a meat-eater?",
+      "answer_en": [
+        "egret"
+      ],
+      "labels_en": [
+        "rabbit",
+        "egret"
+      ],
+      "explanation_en": "Yes! An egret catches fish and frogs.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "7·w1",
+      "match": {
+        "key_point": "6.2",
+        "score": 2,
+        "shared": [
+          "meat"
+        ],
+        "candidates": [
+          {
+            "key_point": "6.2",
+            "score": 2
+          },
+          {
+            "key_point": "6.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "6.2",
+          "score": 2,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 7,
+      "cell": "w2",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "goi-ten-va-nhom-dong-vat/dong-vat-co-vu",
+        "same_topic": true,
+        "lesson_n": 2
+      },
+      "misconception": null,
+      "question_en": "A bat is a bird.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "A bat is a mammal. It has fur.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "7·w2",
+      "match": {
+        "key_point": "3.1",
+        "score": 1,
+        "shared": [
+          "bird"
+        ],
+        "candidates": [
+          {
+            "key_point": "3.1",
+            "score": 1
+          },
+          {
+            "key_point": "3.3",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "2.1",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 7,
+      "cell": "w3",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "goi-ten-va-nhom-dong-vat/ca-va-luong-cu",
+        "same_topic": true,
+        "lesson_n": 4
+      },
+      "misconception": null,
+      "question_en": "Frogs lay eggs in water.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Yes! Then tadpoles grow in the water.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "7·w3",
+      "match": {
+        "key_point": "4.1",
+        "score": 2,
+        "shared": [
+          "water"
+        ],
+        "candidates": [
+          {
+            "key_point": "4.1",
+            "score": 2
+          },
+          {
+            "key_point": "4.2",
+            "score": 2
+          },
+          {
+            "key_point": "4.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "4.1",
+          "score": 2,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 7,
+      "cell": "play",
+      "kind": "play",
+      "format": "sort_into_groups",
+      "dok": null,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Put each animal in its basket.",
+      "answer_en": [
+        "Six legs",
+        "More than six legs"
+      ],
+      "labels_en": [
+        "Six legs",
+        "More than six legs",
+        "Ant",
+        "Spider",
+        "Butterfly",
+        "Shrimp"
+      ],
+      "explanation_en": "",
+      "choice_count": 4,
+      "group_count": 2,
+      "cell_id": "7·play",
+      "match": {
+        "key_point": "7.2",
+        "score": 2,
+        "shared": [
+          "spider"
+        ],
+        "candidates": [
+          {
+            "key_point": "7.2",
+            "score": 2
+          },
+          {
+            "key_point": "7.3",
+            "score": 2
+          },
+          {
+            "key_point": "5.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung"
+      }
+    },
+    {
+      "lesson": 7,
+      "cell": "q1",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which one is an insect?",
+      "answer_en": [
+        "ant"
+      ],
+      "labels_en": [
+        "shrimp",
+        "ant",
+        "sparrow"
+      ],
+      "explanation_en": "Yes! Ants, bees and butterflies are insects.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "7·q1",
+      "match": {
+        "key_point": "7.2",
+        "score": 2,
+        "shared": [
+          "insect"
+        ],
+        "candidates": [
+          {
+            "key_point": "7.2",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "7.2",
+          "score": 2,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 7,
+      "cell": "q2",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "A fish has a backbone.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Yes! Fish, birds and mammals have backbones.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "7·q2",
+      "match": {
+        "key_point": "7.1",
+        "score": 2,
+        "shared": [
+          "backbon"
+        ],
+        "candidates": [
+          {
+            "key_point": "7.1",
+            "score": 2
+          },
+          {
+            "key_point": "7.2",
+            "score": 2
+          },
+          {
+            "key_point": "4.1",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "7.1",
+          "score": 2,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 7,
+      "cell": "q3",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "A spider has six legs.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "A spider has eight legs. It is not an insect.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "7·q3",
+      "match": {
+        "key_point": "7.2",
+        "score": 2,
+        "shared": [
+          "spider"
+        ],
+        "candidates": [
+          {
+            "key_point": "7.2",
+            "score": 2
+          },
+          {
+            "key_point": "7.3",
+            "score": 2
+          },
+          {
+            "key_point": "5.3",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "7.2",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 7,
+      "cell": "q4",
+      "kind": "quiz",
+      "format": "order_sequence",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Tap from six legs to the most legs.",
+      "answer_en": [
+        "millipede",
+        "butterfly",
+        "spider"
+      ],
+      "labels_en": [
+        "millipede",
+        "butterfly",
+        "spider"
+      ],
+      "explanation_en": "Yes! Six legs, eight legs, then lots.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "7·q4",
+      "match": {
+        "key_point": "7.2",
+        "score": 2,
+        "shared": [
+          "spider"
+        ],
+        "candidates": [
+          {
+            "key_point": "7.2",
+            "score": 2
+          },
+          {
+            "key_point": "7.3",
+            "score": 2
+          },
+          {
+            "key_point": "5.3",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "7.3",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 7,
+      "cell": "q5",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which one has no backbone?",
+      "answer_en": [
+        "crab"
+      ],
+      "labels_en": [
+        "frog",
+        "sparrow",
+        "crab"
+      ],
+      "explanation_en": "Yes! Crabs have hard shells, not backbones.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "7·q5",
+      "match": {
+        "key_point": "7.1",
+        "score": 2,
+        "shared": [
+          "backbon"
+        ],
+        "candidates": [
+          {
+            "key_point": "7.1",
+            "score": 2
+          },
+          {
+            "key_point": "7.2",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "7.1",
+          "score": 2,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 7,
+      "cell": "q6",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": "bugs_not_animals",
+      "question_en": "An ant is an animal.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Yes! Insects and spiders are animals, too.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "7·q6",
+      "match": {
+        "key_point": "1.2",
+        "score": 1,
+        "shared": [
+          "animal"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.2",
+            "score": 1
+          },
+          {
+            "key_point": "1.3",
+            "score": 1
+          },
+          {
+            "key_point": "5.1",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "7.2",
+          "score": 3,
+          "sure": true
+        }
+      }
+    },
+    {
+      "lesson": 8,
+      "cell": "w1",
+      "kind": "warmup",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "goi-ten-va-nhom-dong-vat/con-trung-va-con-vat-nhieu-chan",
+        "same_topic": true,
+        "lesson_n": 7
+      },
+      "misconception": null,
+      "question_en": "Which one has eight legs?",
+      "answer_en": [
+        "spider"
+      ],
+      "labels_en": [
+        "spider",
+        "ant"
+      ],
+      "explanation_en": "Yes! Spiders and scorpions have eight legs.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "8·w1",
+      "match": {
+        "key_point": "7.2",
+        "score": 2,
+        "shared": [
+          "spider"
+        ],
+        "candidates": [
+          {
+            "key_point": "7.2",
+            "score": 2
+          },
+          {
+            "key_point": "7.3",
+            "score": 2
+          },
+          {
+            "key_point": "5.3",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "7.2",
+          "score": 2,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 8,
+      "cell": "w2",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "goi-ten-va-nhom-dong-vat/co-the-cac-con-vat",
+        "same_topic": true,
+        "lesson_n": 5
+      },
+      "misconception": null,
+      "question_en": "A fish uses legs to swim.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "A fish has no legs. It swims with fins.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "8·w2",
+      "match": {
+        "key_point": "5.2",
+        "score": 3,
+        "shared": [
+          "fish",
+          "swim"
+        ],
+        "candidates": [
+          {
+            "key_point": "5.2",
+            "score": 3
+          },
+          {
+            "key_point": "5.3",
+            "score": 2
+          },
+          {
+            "key_point": "4.1",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 5.2, 5.3",
+        "hint": {
+          "key_point": "5.2",
+          "score": 4,
+          "sure": true
+        }
+      }
+    },
+    {
+      "lesson": 8,
+      "cell": "w3",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "goi-ten-va-nhom-dong-vat/con-vat-an-gi",
+        "same_topic": true,
+        "lesson_n": 6
+      },
+      "misconception": null,
+      "question_en": "A buffalo eats meat.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "A buffalo eats grass, not meat.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "8·w3",
+      "match": {
+        "key_point": "6.2",
+        "score": 3,
+        "shared": [
+          "eat",
+          "meat"
+        ],
+        "candidates": [
+          {
+            "key_point": "6.2",
+            "score": 3
+          },
+          {
+            "key_point": "6.3",
+            "score": 3
+          },
+          {
+            "key_point": "6.1",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "hoà điểm: 6.2, 6.3",
+        "hint": {
+          "key_point": "6.2",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 8,
+      "cell": "play",
+      "kind": "play",
+      "format": "sort_into_groups",
+      "dok": null,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Put each animal in its basket.",
+      "answer_en": [
+        "Soft body",
+        "Spiny skin"
+      ],
+      "labels_en": [
+        "Soft body",
+        "Spiny skin",
+        "Squid",
+        "Snail",
+        "Sea urchin",
+        "Sea cucumber"
+      ],
+      "explanation_en": "",
+      "choice_count": 4,
+      "group_count": 2,
+      "cell_id": "8·play",
+      "match": {
+        "key_point": "8.1",
+        "score": 4,
+        "shared": [
+          "snail",
+          "soft",
+          "body"
+        ],
+        "candidates": [
+          {
+            "key_point": "8.1",
+            "score": 4
+          },
+          {
+            "key_point": "8.2",
+            "score": 3
+          },
+          {
+            "key_point": "8.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 8.1, 8.2"
+      }
+    },
+    {
+      "lesson": 8,
+      "cell": "q1",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which one has a soft body?",
+      "answer_en": [
+        "octopus"
+      ],
+      "labels_en": [
+        "crab",
+        "sea urchin",
+        "octopus"
+      ],
+      "explanation_en": "Yes! An octopus can squeeze into small gaps.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "8·q1",
+      "match": {
+        "key_point": "8.1",
+        "score": 3,
+        "shared": [
+          "soft",
+          "body"
+        ],
+        "candidates": [
+          {
+            "key_point": "8.1",
+            "score": 3
+          },
+          {
+            "key_point": "5.1",
+            "score": 1
+          },
+          {
+            "key_point": "5.2",
+            "score": 1
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 8,
+      "cell": "q2",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "A snail has a soft body.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Yes! The shell is hard. The body is soft.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "8·q2",
+      "match": {
+        "key_point": "8.1",
+        "score": 4,
+        "shared": [
+          "snail",
+          "soft",
+          "body"
+        ],
+        "candidates": [
+          {
+            "key_point": "8.1",
+            "score": 4
+          },
+          {
+            "key_point": "5.1",
+            "score": 1
+          },
+          {
+            "key_point": "5.2",
+            "score": 1
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 8,
+      "cell": "q3",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which one is full of tiny holes?",
+      "answer_en": [
+        "sea sponge"
+      ],
+      "labels_en": [
+        "sea sponge",
+        "starfish",
+        "crab"
+      ],
+      "explanation_en": "Yes! Water flows through a sponge's holes.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "8·q3",
+      "match": {
+        "key_point": "8.3",
+        "score": 4,
+        "shared": [
+          "spong",
+          "full",
+          "hol"
+        ],
+        "candidates": [
+          {
+            "key_point": "8.3",
+            "score": 4
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 8,
+      "cell": "q4",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which animal has no backbone?",
+      "answer_en": [
+        "sea urchin"
+      ],
+      "labels_en": [
+        "dolphin",
+        "sea urchin",
+        "goldfish"
+      ],
+      "explanation_en": "Yes! A sea urchin has spines, not bones.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "8·q4",
+      "match": {
+        "key_point": "8.3",
+        "score": 2,
+        "shared": [
+          "animal"
+        ],
+        "candidates": [
+          {
+            "key_point": "8.3",
+            "score": 2
+          },
+          {
+            "key_point": "1.2",
+            "score": 1
+          },
+          {
+            "key_point": "1.3",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "8.3",
+          "score": 2,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 8,
+      "cell": "q5",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which one has a backbone?",
+      "answer_en": [
+        "seahorse"
+      ],
+      "labels_en": [
+        "octopus",
+        "starfish",
+        "seahorse"
+      ],
+      "explanation_en": "Yes! A seahorse has fins. It is a fish.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "8·q5",
+      "match": {
+        "key_point": "7.1",
+        "score": 1,
+        "shared": [
+          "backbon"
+        ],
+        "candidates": [
+          {
+            "key_point": "7.1",
+            "score": 1
+          },
+          {
+            "key_point": "7.2",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "4.1",
+          "score": 2,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 8,
+      "cell": "q6",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": "starfish_is_fish",
+      "question_en": "A starfish is a fish.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "A starfish has no backbone. It is not a fish.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "8·q6",
+      "match": {
+        "key_point": "8.2",
+        "score": 2,
+        "shared": [
+          "starfish"
+        ],
+        "candidates": [
+          {
+            "key_point": "8.2",
+            "score": 2
+          },
+          {
+            "key_point": "4.1",
+            "score": 1
+          },
+          {
+            "key_point": "4.2",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "8.2",
+          "score": 2,
+          "sure": false
+        }
+      }
+    }
+  ],
+  "key_points": [
+    {
+      "id": "1.1",
+      "lesson": 1,
+      "index": 1,
+      "en": "A pet lives with us at home.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [],
+      "maybe": [
+        "1·play",
+        "1·q1",
+        "1·q3",
+        "1·q6",
+        "2·w1",
+        "3·w2"
+      ]
+    },
+    {
+      "id": "1.2",
+      "lesson": 1,
+      "index": 2,
+      "en": "Wild animals live free and find food.",
+      "asked": [
+        "1·q5"
+      ],
+      "asked_count": 1,
+      "max_dok": 2,
+      "play": [],
+      "maybe": [
+        "1·q2",
+        "1·q3",
+        "2·w2",
+        "2·q1",
+        "3·w2",
+        "5·play",
+        "5·q1",
+        "5·q3",
+        "5·q6",
+        "6·w3",
+        "7·q6",
+        "8·q4"
+      ]
+    },
+    {
+      "id": "1.3",
+      "lesson": 1,
+      "index": 3,
+      "en": "All animals move and eat to live.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [],
+      "maybe": [
+        "1·q2",
+        "1·q4",
+        "2·w2",
+        "2·q1",
+        "6·w3",
+        "7·q6",
+        "8·q4"
+      ]
+    },
+    {
+      "id": "2.1",
+      "lesson": 2,
+      "index": 1,
+      "en": "Mammals have hair or fur.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [],
+      "maybe": [
+        "2·play",
+        "2·q1",
+        "2·q5",
+        "2·q6",
+        "7·w2"
+      ]
+    },
+    {
+      "id": "2.2",
+      "lesson": 2,
+      "index": 2,
+      "en": "Baby mammals drink milk from their mother.",
+      "asked": [
+        "2·q2",
+        "3·w1",
+        "4·w3"
+      ],
+      "asked_count": 3,
+      "max_dok": 1,
+      "play": [],
+      "maybe": [
+        "2·play",
+        "2·q3",
+        "2·q5",
+        "2·q6",
+        "4·q3",
+        "4·q6",
+        "5·w2"
+      ]
+    },
+    {
+      "id": "2.3",
+      "lesson": 2,
+      "index": 3,
+      "en": "People are mammals, too.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [],
+      "maybe": [
+        "2·play",
+        "2·q5",
+        "2·q6",
+        "6·w3"
+      ]
+    },
+    {
+      "id": "3.1",
+      "lesson": 3,
+      "index": 1,
+      "en": "Birds have feathers, wings and a beak.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [],
+      "maybe": [
+        "3·play",
+        "3·q1",
+        "3·q6",
+        "4·w2",
+        "7·w2"
+      ]
+    },
+    {
+      "id": "3.2",
+      "lesson": 3,
+      "index": 2,
+      "en": "Reptiles have dry skin with scales.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [],
+      "maybe": [
+        "3·play",
+        "3·q3",
+        "3·q5",
+        "6·w2"
+      ]
+    },
+    {
+      "id": "3.3",
+      "lesson": 3,
+      "index": 3,
+      "en": "Birds lay eggs. Most reptiles do, too.",
+      "asked": [
+        "3·q2",
+        "4·w1"
+      ],
+      "asked_count": 2,
+      "max_dok": 1,
+      "play": [],
+      "maybe": [
+        "3·play",
+        "3·q3",
+        "3·q4",
+        "3·q5",
+        "3·q6",
+        "4·w2",
+        "4·q4",
+        "6·w2",
+        "7·w2"
+      ]
+    },
+    {
+      "id": "4.1",
+      "lesson": 4,
+      "index": 1,
+      "en": "Fish live in water and have fins.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [],
+      "maybe": [
+        "4·play",
+        "4·q1",
+        "4·q6",
+        "5·q2",
+        "7·w3",
+        "7·q2",
+        "8·w2",
+        "8·q5",
+        "8·q6"
+      ]
+    },
+    {
+      "id": "4.2",
+      "lesson": 4,
+      "index": 2,
+      "en": "Fish breathe in water with gills.",
+      "asked": [
+        "4·q2",
+        "5·w1"
+      ],
+      "asked_count": 2,
+      "max_dok": 1,
+      "play": [],
+      "maybe": [
+        "4·play",
+        "4·q1",
+        "4·q6",
+        "7·w3",
+        "8·q6"
+      ]
+    },
+    {
+      "id": "4.3",
+      "lesson": 4,
+      "index": 3,
+      "en": "Amphibians live in water and on land.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [],
+      "maybe": [
+        "4·play",
+        "4·q5",
+        "7·w3"
+      ]
+    },
+    {
+      "id": "5.1",
+      "lesson": 5,
+      "index": 1,
+      "en": "Animals have different body parts.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [],
+      "maybe": [
+        "5·play",
+        "5·q1",
+        "5·q3",
+        "5·q6",
+        "7·q6"
+      ]
+    },
+    {
+      "id": "5.2",
+      "lesson": 5,
+      "index": 2,
+      "en": "Each body part has a job. Fins help fish swim.",
+      "asked": [
+        "5·q5"
+      ],
+      "asked_count": 1,
+      "max_dok": 2,
+      "play": [],
+      "maybe": [
+        "5·q2",
+        "8·w2"
+      ]
+    },
+    {
+      "id": "5.3",
+      "lesson": 5,
+      "index": 3,
+      "en": "We can group animals by counting legs.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [],
+      "maybe": [
+        "5·play",
+        "5·q1",
+        "5·q2",
+        "5·q3",
+        "5·q4",
+        "5·q6",
+        "6·w1",
+        "7·play",
+        "7·q3",
+        "7·q4",
+        "8·w1",
+        "8·w2"
+      ]
+    },
+    {
+      "id": "6.1",
+      "lesson": 6,
+      "index": 1,
+      "en": "Animals eat different foods.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [],
+      "maybe": [
+        "6·q1",
+        "6·q2",
+        "6·q3",
+        "6·q4",
+        "6·q5",
+        "6·q6",
+        "8·w3"
+      ]
+    },
+    {
+      "id": "6.2",
+      "lesson": 6,
+      "index": 2,
+      "en": "Herbivores eat only plants. Carnivores eat meat.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [],
+      "maybe": [
+        "6·q1",
+        "6·q2",
+        "6·q3",
+        "6·q4",
+        "6·q5",
+        "6·q6",
+        "7·w1",
+        "8·w3"
+      ]
+    },
+    {
+      "id": "6.3",
+      "lesson": 6,
+      "index": 3,
+      "en": "Some animals eat both plants and meat.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [
+        "6·play"
+      ],
+      "maybe": [
+        "6·q1",
+        "6·q2",
+        "6·q3",
+        "6·q4",
+        "6·q5",
+        "6·q6",
+        "7·w1",
+        "8·w3"
+      ]
+    },
+    {
+      "id": "7.1",
+      "lesson": 7,
+      "index": 1,
+      "en": "You have a backbone. Feel it on your back.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [],
+      "maybe": [
+        "7·q2",
+        "7·q5",
+        "8·q5"
+      ]
+    },
+    {
+      "id": "7.2",
+      "lesson": 7,
+      "index": 2,
+      "en": "Insects and spiders have no backbone.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [],
+      "maybe": [
+        "7·play",
+        "7·q1",
+        "7·q2",
+        "7·q3",
+        "7·q4",
+        "7·q5",
+        "7·q6",
+        "8·w1",
+        "8·q5"
+      ]
+    },
+    {
+      "id": "7.3",
+      "lesson": 7,
+      "index": 3,
+      "en": "Their legs bend at lots of little joints.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [],
+      "maybe": [
+        "7·play",
+        "7·q3",
+        "7·q4",
+        "8·w1"
+      ]
+    },
+    {
+      "id": "8.1",
+      "lesson": 8,
+      "index": 1,
+      "en": "Snails and octopuses have soft bodies.",
+      "asked": [
+        "8·q1",
+        "8·q2"
+      ],
+      "asked_count": 2,
+      "max_dok": 1,
+      "play": [],
+      "maybe": [
+        "8·play"
+      ]
+    },
+    {
+      "id": "8.2",
+      "lesson": 8,
+      "index": 2,
+      "en": "A starfish has spiny skin and arms.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [],
+      "maybe": [
+        "8·play",
+        "8·q6"
+      ]
+    },
+    {
+      "id": "8.3",
+      "lesson": 8,
+      "index": 3,
+      "en": "A sponge is an animal full of holes.",
+      "asked": [
+        "8·q3"
+      ],
+      "asked_count": 1,
+      "max_dok": 1,
+      "play": [],
+      "maybe": [
+        "8·play",
+        "8·q4"
+      ]
+    }
+  ],
+  "core_words": [
+    {
+      "lesson": 1,
+      "key": "animal",
+      "term": "animal",
+      "tested_in": [
+        "q2 (câu hỏi)"
+      ],
+      "in_question": [
+        "q5"
+      ],
+      "reviewed_in": [
+        {
+          "lesson": 2,
+          "cell": "w2"
+        },
+        {
+          "lesson": 2,
+          "cell": "q1"
+        },
+        {
+          "lesson": 5,
+          "cell": "q1"
+        },
+        {
+          "lesson": 5,
+          "cell": "q3"
+        },
+        {
+          "lesson": 5,
+          "cell": "q6"
+        },
+        {
+          "lesson": 6,
+          "cell": "w3"
+        },
+        {
+          "lesson": 7,
+          "cell": "q6"
+        },
+        {
+          "lesson": 8,
+          "cell": "q4"
+        }
+      ],
+      "last_lesson": false
+    },
+    {
+      "lesson": 1,
+      "key": "pet",
+      "term": "pet",
+      "tested_in": [],
+      "in_question": [
+        "q1",
+        "q3",
+        "q6"
+      ],
+      "reviewed_in": [
+        {
+          "lesson": 2,
+          "cell": "w1"
+        },
+        {
+          "lesson": 3,
+          "cell": "w2"
+        }
+      ],
+      "last_lesson": false
+    },
+    {
+      "lesson": 1,
+      "key": "wild_animal",
+      "term": "wild animal",
+      "tested_in": [
+        "q2 (câu hỏi)"
+      ],
+      "in_question": [],
+      "reviewed_in": [],
+      "last_lesson": false
+    },
+    {
+      "lesson": 2,
+      "key": "mammal",
+      "term": "mammal",
+      "tested_in": [],
+      "in_question": [
+        "q5",
+        "q6"
+      ],
+      "reviewed_in": [],
+      "last_lesson": false
+    },
+    {
+      "lesson": 2,
+      "key": "milk",
+      "term": "milk",
+      "tested_in": [
+        "q2 (câu hỏi)"
+      ],
+      "in_question": [],
+      "reviewed_in": [
+        {
+          "lesson": 3,
+          "cell": "w1"
+        },
+        {
+          "lesson": 4,
+          "cell": "w3"
+        },
+        {
+          "lesson": 5,
+          "cell": "w2"
+        }
+      ],
+      "last_lesson": false
+    },
+    {
+      "lesson": 2,
+      "key": "fur",
+      "term": "fur",
+      "tested_in": [],
+      "in_question": [
+        "q1"
+      ],
+      "reviewed_in": [],
+      "last_lesson": false
+    },
+    {
+      "lesson": 3,
+      "key": "bird",
+      "term": "bird",
+      "tested_in": [],
+      "in_question": [
+        "q6"
+      ],
+      "reviewed_in": [
+        {
+          "lesson": 4,
+          "cell": "w2"
+        },
+        {
+          "lesson": 7,
+          "cell": "w2"
+        }
+      ],
+      "last_lesson": false
+    },
+    {
+      "lesson": 3,
+      "key": "reptile",
+      "term": "reptile",
+      "tested_in": [],
+      "in_question": [
+        "q3",
+        "q5"
+      ],
+      "reviewed_in": [
+        {
+          "lesson": 6,
+          "cell": "w2"
+        }
+      ],
+      "last_lesson": false
+    },
+    {
+      "lesson": 3,
+      "key": "feathers",
+      "term": "feathers",
+      "tested_in": [],
+      "in_question": [
+        "q1"
+      ],
+      "reviewed_in": [],
+      "last_lesson": false
+    },
+    {
+      "lesson": 4,
+      "key": "fish",
+      "term": "fish",
+      "tested_in": [
+        "q2 (câu hỏi)"
+      ],
+      "in_question": [
+        "q1",
+        "q6"
+      ],
+      "reviewed_in": [
+        {
+          "lesson": 5,
+          "cell": "q2"
+        },
+        {
+          "lesson": 6,
+          "cell": "q1"
+        },
+        {
+          "lesson": 6,
+          "cell": "q5"
+        },
+        {
+          "lesson": 6,
+          "cell": "q6"
+        },
+        {
+          "lesson": 7,
+          "cell": "q2"
+        },
+        {
+          "lesson": 8,
+          "cell": "w2"
+        },
+        {
+          "lesson": 8,
+          "cell": "q6"
+        }
+      ],
+      "last_lesson": false
+    },
+    {
+      "lesson": 4,
+      "key": "amphibian",
+      "term": "amphibian",
+      "tested_in": [],
+      "in_question": [
+        "q5"
+      ],
+      "reviewed_in": [],
+      "last_lesson": false
+    },
+    {
+      "lesson": 4,
+      "key": "gills",
+      "term": "gills",
+      "tested_in": [
+        "q2 (câu hỏi)"
+      ],
+      "in_question": [],
+      "reviewed_in": [
+        {
+          "lesson": 5,
+          "cell": "w1"
+        }
+      ],
+      "last_lesson": false
+    },
+    {
+      "lesson": 5,
+      "key": "body_part",
+      "term": "body part",
+      "tested_in": [],
+      "in_question": [],
+      "reviewed_in": [],
+      "last_lesson": false
+    },
+    {
+      "lesson": 5,
+      "key": "wing",
+      "term": "wing",
+      "tested_in": [],
+      "in_question": [
+        "q1"
+      ],
+      "reviewed_in": [],
+      "last_lesson": false
+    },
+    {
+      "lesson": 5,
+      "key": "fin",
+      "term": "fin",
+      "tested_in": [],
+      "in_question": [
+        "q5"
+      ],
+      "reviewed_in": [],
+      "last_lesson": false
+    },
+    {
+      "lesson": 6,
+      "key": "herbivore",
+      "term": "herbivore",
+      "tested_in": [],
+      "in_question": [],
+      "reviewed_in": [],
+      "last_lesson": false
+    },
+    {
+      "lesson": 6,
+      "key": "carnivore",
+      "term": "carnivore",
+      "tested_in": [],
+      "in_question": [],
+      "reviewed_in": [],
+      "last_lesson": false
+    },
+    {
+      "lesson": 6,
+      "key": "omnivore",
+      "term": "omnivore",
+      "tested_in": [],
+      "in_question": [],
+      "reviewed_in": [],
+      "last_lesson": false
+    },
+    {
+      "lesson": 7,
+      "key": "backbone",
+      "term": "backbone",
+      "tested_in": [
+        "q2 (câu hỏi)"
+      ],
+      "in_question": [
+        "q5"
+      ],
+      "reviewed_in": [
+        {
+          "lesson": 8,
+          "cell": "q4"
+        },
+        {
+          "lesson": 8,
+          "cell": "q5"
+        }
+      ],
+      "last_lesson": false
+    },
+    {
+      "lesson": 7,
+      "key": "insect",
+      "term": "insect",
+      "tested_in": [],
+      "in_question": [
+        "q1"
+      ],
+      "reviewed_in": [],
+      "last_lesson": false
+    },
+    {
+      "lesson": 7,
+      "key": "spider",
+      "term": "spider",
+      "tested_in": [
+        "q4"
+      ],
+      "in_question": [
+        "q3"
+      ],
+      "reviewed_in": [
+        {
+          "lesson": 8,
+          "cell": "w1"
+        }
+      ],
+      "last_lesson": false
+    },
+    {
+      "lesson": 8,
+      "key": "octopus",
+      "term": "octopus",
+      "tested_in": [
+        "q1"
+      ],
+      "in_question": [],
+      "reviewed_in": [],
+      "last_lesson": true
+    },
+    {
+      "lesson": 8,
+      "key": "starfish",
+      "term": "starfish",
+      "tested_in": [],
+      "in_question": [
+        "q6"
+      ],
+      "reviewed_in": [],
+      "last_lesson": true
+    },
+    {
+      "lesson": 8,
+      "key": "sponge",
+      "term": "sea sponge",
+      "tested_in": [
+        "q3"
+      ],
+      "in_question": [],
+      "reviewed_in": [],
+      "last_lesson": true
+    }
+  ],
+  "extra_words": [
+    {
+      "lesson": 1,
+      "key": "farm_animal",
+      "term": "farm animal"
+    },
+    {
+      "lesson": 2,
+      "key": "bat",
+      "term": "bat"
+    },
+    {
+      "lesson": 3,
+      "key": "scales",
+      "term": "scales"
+    },
+    {
+      "lesson": 3,
+      "key": "egg",
+      "term": "egg"
+    },
+    {
+      "lesson": 4,
+      "key": "tadpole",
+      "term": "tadpole"
+    },
+    {
+      "lesson": 5,
+      "key": "shell",
+      "term": "shell"
+    },
+    {
+      "lesson": 5,
+      "key": "trunk",
+      "term": "trunk"
+    },
+    {
+      "lesson": 6,
+      "key": "plant",
+      "term": "plant"
+    },
+    {
+      "lesson": 6,
+      "key": "meat",
+      "term": "meat"
+    },
+    {
+      "lesson": 7,
+      "key": "crab",
+      "term": "crab"
+    },
+    {
+      "lesson": 7,
+      "key": "arthropod",
+      "term": "arthropod"
+    },
+    {
+      "lesson": 8,
+      "key": "jellyfish",
+      "term": "jellyfish"
+    },
+    {
+      "lesson": 8,
+      "key": "mollusc",
+      "term": "mollusc"
+    }
+  ],
+  "template": {
+    "lessons": [
+      {
+        "lesson": 1,
+        "quiz_formats": [
+          "true_false",
+          "single_choice",
+          "true_false",
+          "single_choice",
+          "single_choice",
+          "single_choice"
+        ],
+        "warmup_formats": [
+          "single_choice",
+          "true_false"
+        ],
+        "warmup_distinct": 2,
+        "play": "sort_into_groups",
+        "play_groups": 3,
+        "play_items": 4,
+        "q5_format": "single_choice",
+        "q5_choices": 3,
+        "tier": 3,
+        "tier_source": "estimated",
+        "tier_play": 3,
+        "tier_q5": 2
+      },
+      {
+        "lesson": 2,
+        "quiz_formats": [
+          "single_choice",
+          "true_false",
+          "true_false",
+          "order_sequence",
+          "single_choice",
+          "true_false"
+        ],
+        "warmup_formats": [
+          "true_false",
+          "single_choice"
+        ],
+        "warmup_distinct": 2,
+        "play": "sort_into_groups",
+        "play_groups": 3,
+        "play_items": 4,
+        "q5_format": "single_choice",
+        "q5_choices": 3,
+        "tier": 3,
+        "tier_source": "estimated",
+        "tier_play": 3,
+        "tier_q5": 2
+      },
+      {
+        "lesson": 3,
+        "quiz_formats": [
+          "single_choice",
+          "true_false",
+          "single_choice",
+          "order_sequence",
+          "single_choice",
+          "single_choice"
+        ],
+        "warmup_formats": [
+          "single_choice",
+          "true_false"
+        ],
+        "warmup_distinct": 2,
+        "play": "sort_into_groups",
+        "play_groups": 2,
+        "play_items": 5,
+        "q5_format": "single_choice",
+        "q5_choices": 3,
+        "tier": 2,
+        "tier_source": "estimated",
+        "tier_play": 2,
+        "tier_q5": 2
+      },
+      {
+        "lesson": 4,
+        "quiz_formats": [
+          "single_choice",
+          "true_false",
+          "single_choice",
+          "order_sequence",
+          "single_choice",
+          "true_false"
+        ],
+        "warmup_formats": [
+          "single_choice",
+          "true_false",
+          "true_false"
+        ],
+        "warmup_distinct": 2,
+        "play": "sort_into_groups",
+        "play_groups": 2,
+        "play_items": 4,
+        "q5_format": "single_choice",
+        "q5_choices": 3,
+        "tier": 2,
+        "tier_source": "estimated",
+        "tier_play": 1,
+        "tier_q5": 2
+      },
+      {
+        "lesson": 5,
+        "quiz_formats": [
+          "single_choice",
+          "true_false",
+          "single_choice",
+          "order_sequence",
+          "single_choice",
+          "single_choice"
+        ],
+        "warmup_formats": [
+          "single_choice",
+          "true_false"
+        ],
+        "warmup_distinct": 2,
+        "play": "sort_into_groups",
+        "play_groups": 3,
+        "play_items": 6,
+        "q5_format": "single_choice",
+        "q5_choices": 3,
+        "tier": 4,
+        "tier_source": "estimated",
+        "tier_play": 4,
+        "tier_q5": 2
+      },
+      {
+        "lesson": 6,
+        "quiz_formats": [
+          "single_choice",
+          "true_false",
+          "single_choice",
+          "single_choice",
+          "true_false",
+          "single_choice"
+        ],
+        "warmup_formats": [
+          "true_false",
+          "single_choice",
+          "true_false"
+        ],
+        "warmup_distinct": 2,
+        "play": "sort_into_groups",
+        "play_groups": 3,
+        "play_items": 4,
+        "q5_format": "true_false",
+        "q5_choices": 2,
+        "tier": 3,
+        "tier_source": "estimated",
+        "tier_play": 3,
+        "tier_q5": 1
+      },
+      {
+        "lesson": 7,
+        "quiz_formats": [
+          "single_choice",
+          "true_false",
+          "true_false",
+          "order_sequence",
+          "single_choice",
+          "true_false"
+        ],
+        "warmup_formats": [
+          "single_choice",
+          "true_false",
+          "true_false"
+        ],
+        "warmup_distinct": 2,
+        "play": "sort_into_groups",
+        "play_groups": 2,
+        "play_items": 4,
+        "q5_format": "single_choice",
+        "q5_choices": 3,
+        "tier": 2,
+        "tier_source": "estimated",
+        "tier_play": 1,
+        "tier_q5": 2
+      },
+      {
+        "lesson": 8,
+        "quiz_formats": [
+          "single_choice",
+          "true_false",
+          "single_choice",
+          "single_choice",
+          "single_choice",
+          "true_false"
+        ],
+        "warmup_formats": [
+          "single_choice",
+          "true_false",
+          "true_false"
+        ],
+        "warmup_distinct": 2,
+        "play": "sort_into_groups",
+        "play_groups": 2,
+        "play_items": 4,
+        "q5_format": "single_choice",
+        "q5_choices": 3,
+        "tier": 2,
+        "tier_source": "estimated",
+        "tier_play": 1,
+        "tier_q5": 2
+      }
+    ],
+    "allowed_formats": [
+      "single_choice",
+      "true_false",
+      "order_sequence"
+    ],
+    "unused_formats": [],
+    "same_sequence_pairs": [],
+    "play_types": [
+      "sort_into_groups"
+    ],
+    "same_play_pairs": [
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        7,
+        8
+      ]
+    ],
+    "warmup_single_format_lessons": [],
+    "tier_source": "estimated",
+    "tier_drops": [
+      [
+        2,
+        3
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        6,
+        7
+      ]
+    ],
+    "tier_trend": "giảm"
+  },
+  "warnings": [
+    {
+      "code": "lp_unasked",
+      "key_point": "1.1",
+      "lesson": 1,
+      "message": "ý 1.1 không được câu nào hỏi (có thể: 1·play, 1·q1, 1·q3, 1·q6, 2·w1, 3·w2 [?]): \"A pet lives with us at home.\""
+    },
+    {
+      "code": "lp_unasked",
+      "key_point": "1.3",
+      "lesson": 1,
+      "message": "ý 1.3 không được câu nào hỏi (có thể: 1·q2, 1·q4, 2·w2, 2·q1, 6·w3, 7·q6, 8·q4 [?]): \"All animals move and eat to live.\""
+    },
+    {
+      "code": "lp_unasked",
+      "key_point": "2.1",
+      "lesson": 2,
+      "message": "ý 2.1 không được câu nào hỏi (có thể: 2·play, 2·q1, 2·q5, 2·q6, 7·w2 [?]): \"Mammals have hair or fur.\""
+    },
+    {
+      "code": "lp_dok1_only",
+      "key_point": "2.2",
+      "lesson": 2,
+      "message": "ý 2.2 chỉ được hỏi ở DOK 1 (2·q2, 3·w1, 4·w3) (có thể thêm: 2·play, 2·q3, 2·q5, 2·q6, 4·q3, 4·q6, 5·w2 [?])"
+    },
+    {
+      "code": "lp_unasked",
+      "key_point": "2.3",
+      "lesson": 2,
+      "message": "ý 2.3 không được câu nào hỏi (có thể: 2·play, 2·q5, 2·q6, 6·w3 [?]): \"People are mammals, too.\""
+    },
+    {
+      "code": "lp_unasked",
+      "key_point": "3.1",
+      "lesson": 3,
+      "message": "ý 3.1 không được câu nào hỏi (có thể: 3·play, 3·q1, 3·q6, 4·w2, 7·w2 [?]): \"Birds have feathers, wings and a beak.\""
+    },
+    {
+      "code": "lp_unasked",
+      "key_point": "3.2",
+      "lesson": 3,
+      "message": "ý 3.2 không được câu nào hỏi (có thể: 3·play, 3·q3, 3·q5, 6·w2 [?]): \"Reptiles have dry skin with scales.\""
+    },
+    {
+      "code": "lp_dok1_only",
+      "key_point": "3.3",
+      "lesson": 3,
+      "message": "ý 3.3 chỉ được hỏi ở DOK 1 (3·q2, 4·w1) (có thể thêm: 3·play, 3·q3, 3·q4, 3·q5, 3·q6, 4·w2, 4·q4, 6·w2, 7·w2 [?])"
+    },
+    {
+      "code": "lp_unasked",
+      "key_point": "4.1",
+      "lesson": 4,
+      "message": "ý 4.1 không được câu nào hỏi (có thể: 4·play, 4·q1, 4·q6, 5·q2, 7·w3, 7·q2, 8·w2, 8·q5, 8·q6 [?]): \"Fish live in water and have fins.\""
+    },
+    {
+      "code": "lp_dok1_only",
+      "key_point": "4.2",
+      "lesson": 4,
+      "message": "ý 4.2 chỉ được hỏi ở DOK 1 (4·q2, 5·w1) (có thể thêm: 4·play, 4·q1, 4·q6, 7·w3, 8·q6 [?])"
+    },
+    {
+      "code": "lp_unasked",
+      "key_point": "4.3",
+      "lesson": 4,
+      "message": "ý 4.3 không được câu nào hỏi (có thể: 4·play, 4·q5, 7·w3 [?]): \"Amphibians live in water and on land.\""
+    },
+    {
+      "code": "lp_unasked",
+      "key_point": "5.1",
+      "lesson": 5,
+      "message": "ý 5.1 không được câu nào hỏi (có thể: 5·play, 5·q1, 5·q3, 5·q6, 7·q6 [?]): \"Animals have different body parts.\""
+    },
+    {
+      "code": "lp_unasked",
+      "key_point": "5.3",
+      "lesson": 5,
+      "message": "ý 5.3 không được câu nào hỏi (có thể: 5·play, 5·q1, 5·q2, 5·q3, 5·q4, 5·q6, 6·w1, 7·play, 7·q3, 7·q4, 8·w1, 8·w2 [?]): \"We can group animals by counting legs.\""
+    },
+    {
+      "code": "lp_unasked",
+      "key_point": "6.1",
+      "lesson": 6,
+      "message": "ý 6.1 không được câu nào hỏi (có thể: 6·q1, 6·q2, 6·q3, 6·q4, 6·q5, 6·q6, 8·w3 [?]): \"Animals eat different foods.\""
+    },
+    {
+      "code": "lp_unasked",
+      "key_point": "6.2",
+      "lesson": 6,
+      "message": "ý 6.2 không được câu nào hỏi (có thể: 6·q1, 6·q2, 6·q3, 6·q4, 6·q5, 6·q6, 7·w1, 8·w3 [?]): \"Herbivores eat only plants. Carnivores eat meat.\""
+    },
+    {
+      "code": "lp_unasked",
+      "key_point": "6.3",
+      "lesson": 6,
+      "message": "ý 6.3 không được câu nào hỏi (có thể: 6·q1, 6·q2, 6·q3, 6·q4, 6·q5, 6·q6, 7·w1, 8·w3 [?]): \"Some animals eat both plants and meat.\""
+    },
+    {
+      "code": "lp_unasked",
+      "key_point": "7.1",
+      "lesson": 7,
+      "message": "ý 7.1 không được câu nào hỏi (có thể: 7·q2, 7·q5, 8·q5 [?]): \"You have a backbone. Feel it on your back.\""
+    },
+    {
+      "code": "lp_unasked",
+      "key_point": "7.2",
+      "lesson": 7,
+      "message": "ý 7.2 không được câu nào hỏi (có thể: 7·play, 7·q1, 7·q2, 7·q3, 7·q4, 7·q5, 7·q6, 8·w1, 8·q5 [?]): \"Insects and spiders have no backbone.\""
+    },
+    {
+      "code": "lp_unasked",
+      "key_point": "7.3",
+      "lesson": 7,
+      "message": "ý 7.3 không được câu nào hỏi (có thể: 7·play, 7·q3, 7·q4, 8·w1 [?]): \"Their legs bend at lots of little joints.\""
+    },
+    {
+      "code": "lp_dok1_only",
+      "key_point": "8.1",
+      "lesson": 8,
+      "message": "ý 8.1 chỉ được hỏi ở DOK 1 (8·q1, 8·q2) (có thể thêm: 8·play [?])"
+    },
+    {
+      "code": "lp_unasked",
+      "key_point": "8.2",
+      "lesson": 8,
+      "message": "ý 8.2 không được câu nào hỏi (có thể: 8·play, 8·q6 [?]): \"A starfish has spiny skin and arms.\""
+    },
+    {
+      "code": "lp_dok1_only",
+      "key_point": "8.3",
+      "lesson": 8,
+      "message": "ý 8.3 chỉ được hỏi ở DOK 1 (8·q3) (có thể thêm: 8·play, 8·q4 [?])"
+    },
+    {
+      "code": "word_untested",
+      "lesson": 1,
+      "word": "pet",
+      "message": "từ core \"pet\" (bài 1) không được kiểm ở bài 1 (chỉ có trong câu hỏi q1, q3, q6)"
+    },
+    {
+      "code": "word_not_reviewed",
+      "lesson": 1,
+      "word": "wild animal",
+      "message": "từ core \"wild animal\" (bài 1) không được ôn ở bài sau"
+    },
+    {
+      "code": "word_untested",
+      "lesson": 2,
+      "word": "mammal",
+      "message": "từ core \"mammal\" (bài 2) không được kiểm ở bài 2 (chỉ có trong câu hỏi q5, q6)"
+    },
+    {
+      "code": "word_not_reviewed",
+      "lesson": 2,
+      "word": "mammal",
+      "message": "từ core \"mammal\" (bài 2) không được ôn ở bài sau"
+    },
+    {
+      "code": "word_untested",
+      "lesson": 2,
+      "word": "fur",
+      "message": "từ core \"fur\" (bài 2) không được kiểm ở bài 2 (chỉ có trong câu hỏi q1)"
+    },
+    {
+      "code": "word_not_reviewed",
+      "lesson": 2,
+      "word": "fur",
+      "message": "từ core \"fur\" (bài 2) không được ôn ở bài sau"
+    },
+    {
+      "code": "word_untested",
+      "lesson": 3,
+      "word": "bird",
+      "message": "từ core \"bird\" (bài 3) không được kiểm ở bài 3 (chỉ có trong câu hỏi q6)"
+    },
+    {
+      "code": "word_untested",
+      "lesson": 3,
+      "word": "reptile",
+      "message": "từ core \"reptile\" (bài 3) không được kiểm ở bài 3 (chỉ có trong câu hỏi q3, q5)"
+    },
+    {
+      "code": "word_untested",
+      "lesson": 3,
+      "word": "feathers",
+      "message": "từ core \"feathers\" (bài 3) không được kiểm ở bài 3 (chỉ có trong câu hỏi q1)"
+    },
+    {
+      "code": "word_not_reviewed",
+      "lesson": 3,
+      "word": "feathers",
+      "message": "từ core \"feathers\" (bài 3) không được ôn ở bài sau"
+    },
+    {
+      "code": "word_untested",
+      "lesson": 4,
+      "word": "amphibian",
+      "message": "từ core \"amphibian\" (bài 4) không được kiểm ở bài 4 (chỉ có trong câu hỏi q5)"
+    },
+    {
+      "code": "word_not_reviewed",
+      "lesson": 4,
+      "word": "amphibian",
+      "message": "từ core \"amphibian\" (bài 4) không được ôn ở bài sau"
+    },
+    {
+      "code": "word_untested",
+      "lesson": 5,
+      "word": "body part",
+      "message": "từ core \"body part\" (bài 5) không được kiểm ở bài 5"
+    },
+    {
+      "code": "word_not_reviewed",
+      "lesson": 5,
+      "word": "body part",
+      "message": "từ core \"body part\" (bài 5) không được ôn ở bài sau"
+    },
+    {
+      "code": "word_untested",
+      "lesson": 5,
+      "word": "wing",
+      "message": "từ core \"wing\" (bài 5) không được kiểm ở bài 5 (chỉ có trong câu hỏi q1)"
+    },
+    {
+      "code": "word_not_reviewed",
+      "lesson": 5,
+      "word": "wing",
+      "message": "từ core \"wing\" (bài 5) không được ôn ở bài sau"
+    },
+    {
+      "code": "word_untested",
+      "lesson": 5,
+      "word": "fin",
+      "message": "từ core \"fin\" (bài 5) không được kiểm ở bài 5 (chỉ có trong câu hỏi q5)"
+    },
+    {
+      "code": "word_not_reviewed",
+      "lesson": 5,
+      "word": "fin",
+      "message": "từ core \"fin\" (bài 5) không được ôn ở bài sau"
+    },
+    {
+      "code": "word_untested",
+      "lesson": 6,
+      "word": "herbivore",
+      "message": "từ core \"herbivore\" (bài 6) không được kiểm ở bài 6"
+    },
+    {
+      "code": "word_not_reviewed",
+      "lesson": 6,
+      "word": "herbivore",
+      "message": "từ core \"herbivore\" (bài 6) không được ôn ở bài sau"
+    },
+    {
+      "code": "word_untested",
+      "lesson": 6,
+      "word": "carnivore",
+      "message": "từ core \"carnivore\" (bài 6) không được kiểm ở bài 6"
+    },
+    {
+      "code": "word_not_reviewed",
+      "lesson": 6,
+      "word": "carnivore",
+      "message": "từ core \"carnivore\" (bài 6) không được ôn ở bài sau"
+    },
+    {
+      "code": "word_untested",
+      "lesson": 6,
+      "word": "omnivore",
+      "message": "từ core \"omnivore\" (bài 6) không được kiểm ở bài 6"
+    },
+    {
+      "code": "word_not_reviewed",
+      "lesson": 6,
+      "word": "omnivore",
+      "message": "từ core \"omnivore\" (bài 6) không được ôn ở bài sau"
+    },
+    {
+      "code": "word_untested",
+      "lesson": 7,
+      "word": "insect",
+      "message": "từ core \"insect\" (bài 7) không được kiểm ở bài 7 (chỉ có trong câu hỏi q1)"
+    },
+    {
+      "code": "word_not_reviewed",
+      "lesson": 7,
+      "word": "insect",
+      "message": "từ core \"insect\" (bài 7) không được ôn ở bài sau"
+    },
+    {
+      "code": "word_untested",
+      "lesson": 8,
+      "word": "starfish",
+      "message": "từ core \"starfish\" (bài 8) không được kiểm ở bài 8 (chỉ có trong câu hỏi q6)"
+    },
+    {
+      "code": "topic_play_repeat",
+      "lesson": 2,
+      "message": "bài 1 và bài 2 cùng dạng Chơi sort_into_groups (R2)"
+    },
+    {
+      "code": "topic_play_repeat",
+      "lesson": 3,
+      "message": "bài 2 và bài 3 cùng dạng Chơi sort_into_groups (R2)"
+    },
+    {
+      "code": "topic_play_repeat",
+      "lesson": 4,
+      "message": "bài 3 và bài 4 cùng dạng Chơi sort_into_groups (R2)"
+    },
+    {
+      "code": "topic_play_repeat",
+      "lesson": 5,
+      "message": "bài 4 và bài 5 cùng dạng Chơi sort_into_groups (R2)"
+    },
+    {
+      "code": "topic_play_repeat",
+      "lesson": 6,
+      "message": "bài 5 và bài 6 cùng dạng Chơi sort_into_groups (R2)"
+    },
+    {
+      "code": "topic_play_repeat",
+      "lesson": 7,
+      "message": "bài 6 và bài 7 cùng dạng Chơi sort_into_groups (R2)"
+    },
+    {
+      "code": "topic_play_repeat",
+      "lesson": 8,
+      "message": "bài 7 và bài 8 cùng dạng Chơi sort_into_groups (R2)"
+    },
+    {
+      "code": "topic_curve_drop",
+      "lesson": 3,
+      "message": "bậc giảm từ bài 2 (3) sang bài 3 (2) (R1)"
+    },
+    {
+      "code": "topic_curve_drop",
+      "lesson": 6,
+      "message": "bậc giảm từ bài 5 (4) sang bài 6 (3) (R1)"
+    },
+    {
+      "code": "topic_curve_drop",
+      "lesson": 7,
+      "message": "bậc giảm từ bài 6 (3) sang bài 7 (2) (R1)"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 1,
+      "cell": "play",
+      "message": "1·play: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 1,
+      "cell": "q1",
+      "message": "1·q1: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 1,
+      "cell": "q2",
+      "message": "1·q2: không chắc ý chính nào (cách ý kế dưới 2 điểm: 1.2, 1.3) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 1,
+      "cell": "q3",
+      "message": "1·q3: không chắc ý chính nào (cách ý kế dưới 2 điểm: 1.2, 1.1) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 1,
+      "cell": "q4",
+      "message": "1·q4: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 1,
+      "cell": "q6",
+      "message": "1·q6: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 2,
+      "cell": "w1",
+      "message": "2·w1: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 2,
+      "cell": "w2",
+      "message": "2·w2: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 2,
+      "cell": "play",
+      "message": "2·play: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 2,
+      "cell": "q1",
+      "message": "2·q1: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 2,
+      "cell": "q3",
+      "message": "2·q3: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 2,
+      "cell": "q4",
+      "message": "2·q4: không chắc ý chính nào (không chung từ nào với ý chính) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 2,
+      "cell": "q5",
+      "message": "2·q5: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 2,
+      "cell": "q6",
+      "message": "2·q6: không chắc ý chính nào (cách ý kế dưới 2 điểm: 2.1, 2.2) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 3,
+      "cell": "w2",
+      "message": "3·w2: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 3,
+      "cell": "play",
+      "message": "3·play: không chắc ý chính nào (cách ý kế dưới 2 điểm: 3.3, 3.1) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 3,
+      "cell": "q1",
+      "message": "3·q1: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 3,
+      "cell": "q3",
+      "message": "3·q3: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 3,
+      "cell": "q4",
+      "message": "3·q4: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 3,
+      "cell": "q5",
+      "message": "3·q5: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 3,
+      "cell": "q6",
+      "message": "3·q6: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 4,
+      "cell": "w2",
+      "message": "4·w2: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 4,
+      "cell": "play",
+      "message": "4·play: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 4,
+      "cell": "q1",
+      "message": "4·q1: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 4,
+      "cell": "q3",
+      "message": "4·q3: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 4,
+      "cell": "q4",
+      "message": "4·q4: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 4,
+      "cell": "q5",
+      "message": "4·q5: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 4,
+      "cell": "q6",
+      "message": "4·q6: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 5,
+      "cell": "w2",
+      "message": "5·w2: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 5,
+      "cell": "play",
+      "message": "5·play: không chắc ý chính nào (cách ý kế dưới 2 điểm: 5.3, 5.1) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 5,
+      "cell": "q1",
+      "message": "5·q1: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 5,
+      "cell": "q2",
+      "message": "5·q2: không chắc ý chính nào (cách ý kế dưới 2 điểm: 5.2, 5.3) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 5,
+      "cell": "q3",
+      "message": "5·q3: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 5,
+      "cell": "q4",
+      "message": "5·q4: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 5,
+      "cell": "q6",
+      "message": "5·q6: không chắc ý chính nào (cách ý kế dưới 2 điểm: 5.3, 5.1) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 6,
+      "cell": "w1",
+      "message": "6·w1: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 6,
+      "cell": "w2",
+      "message": "6·w2: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 6,
+      "cell": "w3",
+      "message": "6·w3: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 6,
+      "cell": "q1",
+      "message": "6·q1: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 6,
+      "cell": "q2",
+      "message": "6·q2: không chắc ý chính nào (hoà điểm: 6.2, 6.3) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 6,
+      "cell": "q3",
+      "message": "6·q3: không chắc ý chính nào (hoà điểm: 6.2, 6.3) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 6,
+      "cell": "q4",
+      "message": "6·q4: không chắc ý chính nào (hoà điểm: 6.2, 6.3) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 6,
+      "cell": "q5",
+      "message": "6·q5: không chắc ý chính nào (hoà điểm: 6.2, 6.3) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 6,
+      "cell": "q6",
+      "message": "6·q6: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 7,
+      "cell": "w1",
+      "message": "7·w1: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 7,
+      "cell": "w2",
+      "message": "7·w2: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 7,
+      "cell": "w3",
+      "message": "7·w3: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 7,
+      "cell": "play",
+      "message": "7·play: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 7,
+      "cell": "q1",
+      "message": "7·q1: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 7,
+      "cell": "q2",
+      "message": "7·q2: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 7,
+      "cell": "q3",
+      "message": "7·q3: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 7,
+      "cell": "q4",
+      "message": "7·q4: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 7,
+      "cell": "q5",
+      "message": "7·q5: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 7,
+      "cell": "q6",
+      "message": "7·q6: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 8,
+      "cell": "w1",
+      "message": "8·w1: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 8,
+      "cell": "w2",
+      "message": "8·w2: không chắc ý chính nào (cách ý kế dưới 2 điểm: 5.2, 5.3) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 8,
+      "cell": "w3",
+      "message": "8·w3: không chắc ý chính nào (hoà điểm: 6.2, 6.3) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 8,
+      "cell": "play",
+      "message": "8·play: không chắc ý chính nào (cách ý kế dưới 2 điểm: 8.1, 8.2) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 8,
+      "cell": "q4",
+      "message": "8·q4: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 8,
+      "cell": "q5",
+      "message": "8·q5: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 8,
+      "cell": "q6",
+      "message": "8·q6: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    }
+  ],
+  "counts": {
+    "lessons": 8,
+    "key_points": 24,
+    "key_points_unasked": 17,
+    "key_points_dok1_only": 5,
+    "key_points_over_asked": 0,
+    "core_words": 24,
+    "core_untested": 15,
+    "core_untested_in_question": 11,
+    "core_not_reviewed": 12,
+    "same_sequence_pairs": 0,
+    "play_types": 1,
+    "same_play_pairs": 7,
+    "legacy_tray_lessons": 0,
+    "warmup_single_format_lessons": 0,
+    "tier_trend": "giảm",
+    "unsure_cells": 61,
+    "cells": 76
+  }
+}

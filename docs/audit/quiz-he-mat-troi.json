@@ -1,0 +1,5960 @@
+{
+  "format": "quiz-audit/1",
+  "generated_at": "2026-11-29 02:07",
+  "command": "quiz audit --all",
+  "topic": {
+    "slug": "he-mat-troi",
+    "dir": "content/discoverer/he-mat-troi",
+    "file": "content/discoverer/he-mat-troi/_topic.md",
+    "title_en": "The Solar System",
+    "age_group": "discoverer",
+    "archived": false
+  },
+  "lessons": [
+    {
+      "n": 1,
+      "file": "01-trai-dat-tu-quay-ngay-va-dem.md",
+      "slug": "trai-dat-tu-quay-ngay-va-dem",
+      "title_en": "Earth spins: day and night",
+      "key_points": [
+        "Earth is a giant sphere in space. It is so big, the ground looks flat.",
+        "Earth spins all the time. Each spin takes a day and a night.",
+        "The half facing the Sun has day. The other half has night."
+      ],
+      "vocab": [
+        {
+          "key": "sphere",
+          "tier": "core",
+          "term_en": "sphere"
+        },
+        {
+          "key": "space",
+          "tier": "core",
+          "term_en": "space"
+        },
+        {
+          "key": "spin",
+          "tier": "core",
+          "term_en": "spin"
+        },
+        {
+          "key": "east",
+          "tier": "extra",
+          "term_en": "east"
+        },
+        {
+          "key": "west",
+          "tier": "extra",
+          "term_en": "west"
+        }
+      ],
+      "cells": [
+        "w1",
+        "w2",
+        "w3",
+        "play",
+        "q1",
+        "q2",
+        "q3",
+        "q4",
+        "q5",
+        "q6"
+      ]
+    },
+    {
+      "n": 2,
+      "file": "02-trai-dat-quay-quanh-mat-troi-mot-nam.md",
+      "slug": "trai-dat-quay-quanh-mat-troi-mot-nam",
+      "title_en": "Earth orbits the Sun: a year",
+      "key_points": [
+        "Earth travels around the Sun. Its path is called an orbit.",
+        "One orbit takes a year. That is about three hundred and sixty-five days.",
+        "Earth and other planets all go around the Sun. With the Sun, they make the Solar System."
+      ],
+      "vocab": [
+        {
+          "key": "orbit",
+          "tier": "core",
+          "term_en": "orbit"
+        },
+        {
+          "key": "year",
+          "tier": "core",
+          "term_en": "year"
+        },
+        {
+          "key": "solar_system",
+          "tier": "core",
+          "term_en": "Solar System"
+        },
+        {
+          "key": "season",
+          "tier": "extra",
+          "term_en": "season"
+        }
+      ],
+      "cells": [
+        "w1",
+        "w2",
+        "play",
+        "q1",
+        "q2",
+        "q3",
+        "q4",
+        "q5",
+        "q6"
+      ]
+    },
+    {
+      "n": 3,
+      "file": "03-mat-troi-la-ngoi-sao-gan-ta-nhat.md",
+      "slug": "mat-troi-la-ngoi-sao-gan-ta-nhat",
+      "title_en": "The Sun is our nearest star",
+      "key_points": [
+        "The Sun is a star. It is a glowing ball of hot gas.",
+        "Other stars are suns, too. They look tiny because they are so far.",
+        "The Sun is much bigger than Earth. About a hundred Earths fit across it."
+      ],
+      "vocab": [
+        {
+          "key": "star",
+          "tier": "core",
+          "term_en": "star"
+        },
+        {
+          "key": "gas",
+          "tier": "core",
+          "term_en": "gas"
+        },
+        {
+          "key": "huge",
+          "tier": "core",
+          "term_en": "huge"
+        },
+        {
+          "key": "glow",
+          "tier": "extra",
+          "term_en": "glow"
+        }
+      ],
+      "cells": [
+        "w1",
+        "w2",
+        "w3",
+        "play",
+        "q1",
+        "q2",
+        "q3",
+        "q4",
+        "q5",
+        "q6"
+      ]
+    },
+    {
+      "n": 4,
+      "file": "04-mat-trang-trang-tron-trang-khuyet.md",
+      "slug": "mat-trang-trang-tron-trang-khuyet",
+      "title_en": "The Moon: full and crescent",
+      "key_points": [
+        "The Moon makes no light. It shines with sunlight.",
+        "The Moon goes around Earth in about a month.",
+        "Half of the Moon is always lit. We see more or less of that half."
+      ],
+      "vocab": [
+        {
+          "key": "new_moon",
+          "tier": "core",
+          "term_en": "new Moon"
+        },
+        {
+          "key": "half_moon",
+          "tier": "core",
+          "term_en": "half Moon"
+        },
+        {
+          "key": "crater",
+          "tier": "core",
+          "term_en": "crater"
+        },
+        {
+          "key": "phase",
+          "tier": "extra",
+          "term_en": "phase"
+        },
+        {
+          "key": "moon_rock",
+          "tier": "extra",
+          "term_en": "Moon rock"
+        }
+      ],
+      "cells": [
+        "w1",
+        "w2",
+        "w3",
+        "play",
+        "q1",
+        "q2",
+        "q3",
+        "q4",
+        "q5",
+        "q6"
+      ]
+    },
+    {
+      "n": 5,
+      "file": "05-cac-hanh-tinh-da.md",
+      "slug": "cac-hanh-tinh-da",
+      "title_en": "The rocky planets",
+      "key_points": [
+        "Eight planets circle the Sun. None makes its own light.",
+        "The four nearest the Sun are rocky planets.",
+        "Only Earth has seas and living things."
+      ],
+      "vocab": [
+        {
+          "key": "planet",
+          "tier": "core",
+          "term_en": "planet"
+        },
+        {
+          "key": "rocky",
+          "tier": "core",
+          "term_en": "rocky"
+        },
+        {
+          "key": "rust",
+          "tier": "core",
+          "term_en": "rust"
+        },
+        {
+          "key": "mercury",
+          "tier": "extra",
+          "term_en": "Mercury"
+        },
+        {
+          "key": "venus",
+          "tier": "extra",
+          "term_en": "Venus"
+        },
+        {
+          "key": "mars",
+          "tier": "extra",
+          "term_en": "Mars"
+        }
+      ],
+      "cells": [
+        "w1",
+        "w2",
+        "w3",
+        "play",
+        "q1",
+        "q2",
+        "q3",
+        "q4",
+        "q5",
+        "q6"
+      ]
+    },
+    {
+      "n": 6,
+      "file": "06-cac-hanh-tinh-khong-lo.md",
+      "slug": "cac-hanh-tinh-khong-lo",
+      "title_en": "The giant planets",
+      "key_points": [
+        "Past Mars are four giants, much bigger than Earth.",
+        "They are mostly gas and liquid, with no ground.",
+        "Jupiter is biggest. Saturn has rings of ice and rock."
+      ],
+      "vocab": [
+        {
+          "key": "giant",
+          "tier": "core",
+          "term_en": "giant"
+        },
+        {
+          "key": "ring",
+          "tier": "core",
+          "term_en": "ring"
+        },
+        {
+          "key": "dwarf_planet",
+          "tier": "core",
+          "term_en": "dwarf planet"
+        },
+        {
+          "key": "jupiter",
+          "tier": "extra",
+          "term_en": "Jupiter"
+        },
+        {
+          "key": "saturn",
+          "tier": "extra",
+          "term_en": "Saturn"
+        },
+        {
+          "key": "uranus",
+          "tier": "extra",
+          "term_en": "Uranus"
+        },
+        {
+          "key": "neptune",
+          "tier": "extra",
+          "term_en": "Neptune"
+        }
+      ],
+      "cells": [
+        "w1",
+        "w2",
+        "w3",
+        "play",
+        "q1",
+        "q2",
+        "q3",
+        "q4",
+        "q5",
+        "q6"
+      ]
+    },
+    {
+      "n": 7,
+      "file": "07-sao-choi-thien-thach-va-sao-bang.md",
+      "slug": "sao-choi-thien-thach-va-sao-bang",
+      "title_en": "Comets, meteorites and shooting stars",
+      "key_points": [
+        "A comet of ice and dust grows a long tail.",
+        "A shooting star is a tiny space rock burning up.",
+        "A space rock that reaches the ground is a meteorite."
+      ],
+      "vocab": [
+        {
+          "key": "comet",
+          "tier": "core",
+          "term_en": "comet"
+        },
+        {
+          "key": "shooting_star",
+          "tier": "core",
+          "term_en": "shooting star"
+        },
+        {
+          "key": "meteorite",
+          "tier": "core",
+          "term_en": "meteorite"
+        },
+        {
+          "key": "tail",
+          "tier": "extra",
+          "term_en": "tail"
+        },
+        {
+          "key": "meteor_shower",
+          "tier": "extra",
+          "term_en": "meteor shower"
+        }
+      ],
+      "cells": [
+        "w1",
+        "w2",
+        "w3",
+        "play",
+        "q1",
+        "q2",
+        "q3",
+        "q4",
+        "q5",
+        "q6"
+      ]
+    },
+    {
+      "n": 8,
+      "file": "08-nhat-thuc-va-nguyet-thuc.md",
+      "slug": "nhat-thuc-va-nguyet-thuc",
+      "title_en": "Solar and lunar eclipses",
+      "key_points": [
+        "In a solar eclipse, the Moon blocks the Sun.",
+        "In a lunar eclipse, Earth's shadow covers the Moon.",
+        "The small, near Moon can hide the huge, far Sun."
+      ],
+      "vocab": [
+        {
+          "key": "solar_eclipse",
+          "tier": "core",
+          "term_en": "solar eclipse"
+        },
+        {
+          "key": "lunar_eclipse",
+          "tier": "core",
+          "term_en": "lunar eclipse"
+        },
+        {
+          "key": "block",
+          "tier": "core",
+          "term_en": "block"
+        },
+        {
+          "key": "shadow",
+          "tier": "extra",
+          "term_en": "shadow"
+        },
+        {
+          "key": "line_up",
+          "tier": "extra",
+          "term_en": "line up"
+        }
+      ],
+      "cells": [
+        "w1",
+        "w2",
+        "w3",
+        "play",
+        "q1",
+        "q2",
+        "q3",
+        "q4",
+        "q5",
+        "q6"
+      ]
+    }
+  ],
+  "skipped_lessons": [],
+  "cells": [
+    {
+      "lesson": 1,
+      "cell": "w1",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "da-va-dat/xuong-toi-loi-trai-dat",
+        "same_topic": false,
+        "lesson_n": null
+      },
+      "misconception": null,
+      "question_en": "The inner core is at the very centre of Earth.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Earth is a giant ball, with the core inside.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "1·w1",
+      "match": {
+        "key_point": null,
+        "score": 0,
+        "status": "outside",
+        "reason": "ôn chủ đề khác: da-va-dat/xuong-toi-loi-trai-dat",
+        "shared": [],
+        "candidates": []
+      }
+    },
+    {
+      "lesson": 1,
+      "cell": "w2",
+      "kind": "warmup",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "be-mat-trai-dat/dat-va-nuoc-tren-trai-dat",
+        "same_topic": false,
+        "lesson_n": null
+      },
+      "misconception": null,
+      "question_en": "Which one is a small model of Earth?",
+      "answer_en": [
+        "globe"
+      ],
+      "labels_en": [
+        "globe",
+        "model plane",
+        "box"
+      ],
+      "explanation_en": "A globe shows Earth's round shape, land and water.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "1·w2",
+      "match": {
+        "key_point": null,
+        "score": 0,
+        "status": "outside",
+        "reason": "ôn chủ đề khác: be-mat-trai-dat/dat-va-nuoc-tren-trai-dat",
+        "shared": [],
+        "candidates": []
+      }
+    },
+    {
+      "lesson": 1,
+      "cell": "w3",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "prior_knowledge",
+        "same_topic": false,
+        "lesson_n": null
+      },
+      "misconception": null,
+      "question_en": "The Sun sets in the morning.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "The Sun rises each morning and sets each evening.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "1·w3",
+      "match": {
+        "key_point": null,
+        "score": 0,
+        "status": "outside",
+        "reason": "kiến thức nền (recall_from.kind: prior_knowledge)",
+        "shared": [],
+        "candidates": []
+      }
+    },
+    {
+      "lesson": 1,
+      "cell": "play",
+      "kind": "play",
+      "format": "build_tray",
+      "dok": null,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Find things to build a day-and-night model",
+      "answer_en": [
+        "Shines like the Sun",
+        "A sphere, like Earth",
+        "Marks your home",
+        "Not for this model"
+      ],
+      "labels_en": [
+        "Shines like the Sun",
+        "A sphere, like Earth",
+        "Marks your home",
+        "Not for this model",
+        "Desk lamp, switched on",
+        "Dish",
+        "Ball",
+        "Toy house",
+        "Electric fan",
+        "Pomelo",
+        "Torch, switched on",
+        "Cardboard box",
+        "Push pin"
+      ],
+      "explanation_en": "",
+      "choice_count": 9,
+      "group_count": 4,
+      "cell_id": "1·play",
+      "match": {
+        "key_point": "1.2",
+        "score": 4,
+        "shared": [
+          "earth",
+          "day",
+          "night"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.2",
+            "score": 4
+          },
+          {
+            "key_point": "1.3",
+            "score": 4
+          },
+          {
+            "key_point": "1.1",
+            "score": 3
+          }
+        ],
+        "status": "unsure",
+        "reason": "hoà điểm: 1.2, 1.3"
+      }
+    },
+    {
+      "lesson": 1,
+      "cell": "q1",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which picture shows day and night the right way?",
+      "answer_en": [
+        "lit on the Sun's side"
+      ],
+      "labels_en": [
+        "lit on the far side",
+        "lit on the Sun's side",
+        "lit all over"
+      ],
+      "explanation_en": "The lit half has day; the dark half has night.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "1·q1",
+      "match": {
+        "key_point": "1.3",
+        "score": 4,
+        "shared": [
+          "sun",
+          "day",
+          "night"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.3",
+            "score": 4
+          },
+          {
+            "key_point": "1.2",
+            "score": 3
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 1.3, 1.2",
+        "hint": {
+          "key_point": "1.3",
+          "score": 5,
+          "sure": true
+        }
+      }
+    },
+    {
+      "lesson": 1,
+      "cell": "q2",
+      "kind": "quiz",
+      "format": "fill_blank_bank",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Pick the missing word Earth is a giant {1}, round on every side.",
+      "question_match_en": "Earth is a giant {1}, round on every side.",
+      "answer_en": [
+        "sphere"
+      ],
+      "labels_en": [
+        "box",
+        "sphere",
+        "button"
+      ],
+      "explanation_en": "A sphere stays round, whichever way you turn it.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "1·q2",
+      "match": {
+        "key_point": "1.1",
+        "score": 4,
+        "shared": [
+          "earth",
+          "giant",
+          "spher"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.1",
+            "score": 4
+          },
+          {
+            "key_point": "1.2",
+            "score": 2
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 1,
+      "cell": "q3",
+      "kind": "quiz",
+      "format": "multi_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which ones happen because Earth spins?",
+      "answer_en": [
+        "a sunrise",
+        "night falling"
+      ],
+      "labels_en": [
+        "a sunrise",
+        "a rain shower",
+        "night falling",
+        "leaves turning gold"
+      ],
+      "explanation_en": "Each spin brings a sunrise and a night.",
+      "choice_count": 4,
+      "group_count": null,
+      "cell_id": "1·q3",
+      "match": {
+        "key_point": "1.2",
+        "score": 4,
+        "shared": [
+          "earth",
+          "spin",
+          "night"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.2",
+            "score": 4
+          },
+          {
+            "key_point": "1.1",
+            "score": 2
+          },
+          {
+            "key_point": "1.3",
+            "score": 2
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 1,
+      "cell": "q4",
+      "kind": "quiz",
+      "format": "order_sequence",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Put one spin in order, starting at sunrise.",
+      "answer_en": [
+        "facing away from the Sun",
+        "facing the Sun",
+        "turning into the light",
+        "turning into the dark"
+      ],
+      "labels_en": [
+        "facing away from the Sun",
+        "facing the Sun",
+        "turning into the light",
+        "turning into the dark"
+      ],
+      "explanation_en": "Sunrise, midday, sunset, then night, as Earth spins.",
+      "choice_count": 4,
+      "group_count": null,
+      "cell_id": "1·q4",
+      "match": {
+        "key_point": "1.3",
+        "score": 3,
+        "shared": [
+          "fac",
+          "sun"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.3",
+            "score": 3
+          },
+          {
+            "key_point": "1.2",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 1.3, 1.2",
+        "hint": {
+          "key_point": "1.2",
+          "score": 4,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 1,
+      "cell": "q5",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "When it is day in Vietnam, it is day everywhere.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Only half of Earth has day at any time.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "1·q5",
+      "match": {
+        "key_point": "1.2",
+        "score": 2,
+        "shared": [
+          "day"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.2",
+            "score": 2
+          },
+          {
+            "key_point": "1.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "1.2",
+          "score": 4,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 1,
+      "cell": "q6",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 3,
+      "recall_from": null,
+      "misconception": "sun_moves_around_earth",
+      "question_en": "Is Na right? The Sun crosses our sky, so it goes around Earth.",
+      "question_match_en": "The Sun crosses our sky, so it goes around Earth.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Earth spins, so the Sun only seems to move.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "1·q6",
+      "match": {
+        "key_point": "1.1",
+        "score": 2,
+        "shared": [
+          "earth"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.1",
+            "score": 2
+          },
+          {
+            "key_point": "1.2",
+            "score": 2
+          },
+          {
+            "key_point": "1.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "1.2",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 2,
+      "cell": "w1",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "he-mat-troi/trai-dat-tu-quay-ngay-va-dem",
+        "same_topic": true,
+        "lesson_n": 1
+      },
+      "misconception": null,
+      "question_en": "One spin of Earth takes a whole year.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "One spin of Earth takes a day and a night.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "2·w1",
+      "match": {
+        "key_point": "1.2",
+        "score": 4,
+        "shared": [
+          "earth",
+          "spin",
+          "tak"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.2",
+            "score": 4
+          },
+          {
+            "key_point": "1.1",
+            "score": 2
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 2,
+      "cell": "w2",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "prior_knowledge",
+        "same_topic": false,
+        "lesson_n": null
+      },
+      "misconception": null,
+      "question_en": "Each year, the same seasons come back.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Each year, Earth makes one trip around the Sun.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "2·w2",
+      "match": {
+        "key_point": null,
+        "score": 0,
+        "status": "outside",
+        "reason": "kiến thức nền (recall_from.kind: prior_knowledge)",
+        "shared": [],
+        "candidates": []
+      }
+    },
+    {
+      "lesson": 2,
+      "cell": "play",
+      "kind": "play",
+      "format": "build_tray",
+      "dok": null,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Find things that come back once a year",
+      "answer_en": [
+        "Plants, once a year",
+        "Animals, once a year",
+        "Weather, once a year",
+        "Every day, not every year"
+      ],
+      "labels_en": [
+        "Plants, once a year",
+        "Animals, once a year",
+        "Weather, once a year",
+        "Every day, not every year",
+        "Flame trees in bloom",
+        "Sunrise",
+        "Birds flying away for winter",
+        "Winter snow",
+        "Owl hunting at night",
+        "Leaves turning gold",
+        "Rivers rising in the rainy season",
+        "Salmon swimming upriver",
+        "Morning glory opening"
+      ],
+      "explanation_en": "",
+      "choice_count": 9,
+      "group_count": 4,
+      "cell_id": "2·play",
+      "match": {
+        "key_point": "2.2",
+        "score": 3,
+        "shared": [
+          "year",
+          "day"
+        ],
+        "candidates": [
+          {
+            "key_point": "2.2",
+            "score": 3
+          },
+          {
+            "key_point": "1.2",
+            "score": 2
+          },
+          {
+            "key_point": "1.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 2.2, 1.2"
+      }
+    },
+    {
+      "lesson": 2,
+      "cell": "q1",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "What is at the centre of the Solar System?",
+      "answer_en": [
+        "the Sun"
+      ],
+      "labels_en": [
+        "Earth",
+        "the Sun",
+        "the Moon"
+      ],
+      "explanation_en": "The Sun sits in the middle; planets travel around it.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "2·q1",
+      "match": {
+        "key_point": "2.3",
+        "score": 4,
+        "shared": [
+          "sun",
+          "solar",
+          "system"
+        ],
+        "candidates": [
+          {
+            "key_point": "2.3",
+            "score": 4
+          },
+          {
+            "key_point": "2.1",
+            "score": 2
+          },
+          {
+            "key_point": "1.3",
+            "score": 1
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 2,
+      "cell": "q2",
+      "kind": "quiz",
+      "format": "fill_blank_bank",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Pick the missing word One trip around the Sun takes one {1}.",
+      "question_match_en": "One trip around the Sun takes one {1}.",
+      "answer_en": [
+        "year"
+      ],
+      "labels_en": [
+        "day",
+        "year",
+        "month"
+      ],
+      "explanation_en": "A year is about three hundred and sixty-five days.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "2·q2",
+      "match": {
+        "key_point": "2.1",
+        "score": 3,
+        "shared": [
+          "around",
+          "sun"
+        ],
+        "candidates": [
+          {
+            "key_point": "2.1",
+            "score": 3
+          },
+          {
+            "key_point": "2.2",
+            "score": 3
+          },
+          {
+            "key_point": "2.3",
+            "score": 3
+          }
+        ],
+        "status": "unsure",
+        "reason": "hoà điểm: 2.1, 2.2, 2.3",
+        "hint": {
+          "key_point": "2.2",
+          "score": 7,
+          "sure": true
+        }
+      }
+    },
+    {
+      "lesson": 2,
+      "cell": "q3",
+      "kind": "quiz",
+      "format": "multi_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which ones come back only once a year?",
+      "answer_en": [
+        "cherry blossom"
+      ],
+      "labels_en": [
+        "cherry blossom",
+        "a sunrise",
+        "a full Moon",
+        "an owl hunting"
+      ],
+      "explanation_en": "Cherry trees bloom once each year, in spring.",
+      "choice_count": 4,
+      "group_count": null,
+      "cell_id": "2·q3",
+      "match": {
+        "key_point": "2.2",
+        "score": 2,
+        "shared": [
+          "year"
+        ],
+        "candidates": [
+          {
+            "key_point": "2.2",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "2.2",
+          "score": 2,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 2,
+      "cell": "q4",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "It is January. What season is it in Australia?",
+      "answer_en": [
+        "summer"
+      ],
+      "labels_en": [
+        "winter",
+        "autumn",
+        "summer"
+      ],
+      "explanation_en": "In January, the south has summer, the north winter.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "2·q4",
+      "match": {
+        "key_point": null,
+        "score": 0,
+        "status": "unsure",
+        "reason": "không chung từ nào với ý chính",
+        "shared": [],
+        "candidates": [],
+        "hint": {
+          "key_point": null,
+          "score": 0,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 2,
+      "cell": "q5",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Earth spins about three hundred and sixty-five times a year.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Earth spins once a day, all year long.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "2·q5",
+      "match": {
+        "key_point": "2.2",
+        "score": 5,
+        "shared": [
+          "year",
+          "about",
+          "hundr",
+          "sixty"
+        ],
+        "candidates": [
+          {
+            "key_point": "2.2",
+            "score": 5
+          },
+          {
+            "key_point": "1.2",
+            "score": 3
+          },
+          {
+            "key_point": "2.1",
+            "score": 2
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 2,
+      "cell": "q6",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 3,
+      "recall_from": null,
+      "misconception": "seasons_from_distance",
+      "question_en": "Is Na right? Summer is hot because Earth is closer to the Sun.",
+      "question_match_en": "Summer is hot because Earth is closer to the Sun.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Distance does not make summer. North and south have opposite seasons at once.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "2·q6",
+      "match": {
+        "key_point": "2.1",
+        "score": 3,
+        "shared": [
+          "earth",
+          "sun"
+        ],
+        "candidates": [
+          {
+            "key_point": "2.1",
+            "score": 3
+          },
+          {
+            "key_point": "2.3",
+            "score": 3
+          },
+          {
+            "key_point": "1.1",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "hoà điểm: 2.1, 2.3",
+        "hint": {
+          "key_point": "2.3",
+          "score": 4,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 3,
+      "cell": "w1",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "he-mat-troi/trai-dat-quay-quanh-mat-troi-mot-nam",
+        "same_topic": true,
+        "lesson_n": 2
+      },
+      "misconception": null,
+      "question_en": "Earth goes around the Sun once a day.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Earth goes around the Sun once a year.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "3·w1",
+      "match": {
+        "key_point": "2.1",
+        "score": 4,
+        "shared": [
+          "earth",
+          "around",
+          "sun"
+        ],
+        "candidates": [
+          {
+            "key_point": "2.1",
+            "score": 4
+          },
+          {
+            "key_point": "2.3",
+            "score": 4
+          },
+          {
+            "key_point": "2.2",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "hoà điểm: 2.1, 2.3",
+        "hint": {
+          "key_point": "2.1",
+          "score": 4,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 3,
+      "cell": "w2",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "thoi-tiet-va-thien-tai/nang-mua-gio-may",
+        "same_topic": false,
+        "lesson_n": null
+      },
+      "misconception": null,
+      "question_en": "Sunshine warms the ground and the air.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "All that warmth comes from a star, our Sun.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "3·w2",
+      "match": {
+        "key_point": null,
+        "score": 0,
+        "status": "outside",
+        "reason": "ôn chủ đề khác: thoi-tiet-va-thien-tai/nang-mua-gio-may",
+        "shared": [],
+        "candidates": []
+      }
+    },
+    {
+      "lesson": 3,
+      "cell": "w3",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "prior_knowledge",
+        "same_topic": false,
+        "lesson_n": null
+      },
+      "misconception": null,
+      "question_en": "Stars look tiny because they are very small.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Stars look tiny because they are so far away.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "3·w3",
+      "match": {
+        "key_point": null,
+        "score": 0,
+        "status": "outside",
+        "reason": "kiến thức nền (recall_from.kind: prior_knowledge)",
+        "shared": [],
+        "candidates": []
+      }
+    },
+    {
+      "lesson": 3,
+      "cell": "play",
+      "kind": "play",
+      "format": "build_tray",
+      "dok": null,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Find our star and far-away stars",
+      "answer_en": [
+        "Our star",
+        "Far-away stars",
+        "Not a star"
+      ],
+      "labels_en": [
+        "Our star",
+        "Far-away stars",
+        "Not a star",
+        "The Sun from space",
+        "Street lamps at night",
+        "Stars over the hills",
+        "The Sun rising",
+        "Full Moon",
+        "Stars over the desert",
+        "Glowing paper lantern",
+        "The Sun in a blue sky"
+      ],
+      "explanation_en": "",
+      "choice_count": 8,
+      "group_count": 3,
+      "cell_id": "3·play",
+      "match": {
+        "key_point": "3.1",
+        "score": 4,
+        "shared": [
+          "sun",
+          "star",
+          "glow"
+        ],
+        "candidates": [
+          {
+            "key_point": "3.1",
+            "score": 4
+          },
+          {
+            "key_point": "3.2",
+            "score": 4
+          },
+          {
+            "key_point": "3.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "hoà điểm: 3.1, 3.2"
+      }
+    },
+    {
+      "lesson": 3,
+      "cell": "q1",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "What is the Sun?",
+      "answer_en": [
+        "a star"
+      ],
+      "labels_en": [
+        "a planet",
+        "a star",
+        "a moon"
+      ],
+      "explanation_en": "The Sun is the star nearest to us.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "3·q1",
+      "match": {
+        "key_point": "3.1",
+        "score": 3,
+        "shared": [
+          "sun",
+          "star"
+        ],
+        "candidates": [
+          {
+            "key_point": "3.1",
+            "score": 3
+          },
+          {
+            "key_point": "3.2",
+            "score": 3
+          },
+          {
+            "key_point": "3.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "hoà điểm: 3.1, 3.2",
+        "hint": {
+          "key_point": "3.1",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 3,
+      "cell": "q2",
+      "kind": "quiz",
+      "format": "fill_blank_bank",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Pick the missing word The Sun is a huge ball of hot {1}.",
+      "question_match_en": "The Sun is a huge ball of hot {1}.",
+      "answer_en": [
+        "gas"
+      ],
+      "labels_en": [
+        "rock",
+        "water",
+        "gas"
+      ],
+      "explanation_en": "Glowing hot gas makes the Sun shine.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "3·q2",
+      "match": {
+        "key_point": "3.1",
+        "score": 5,
+        "shared": [
+          "sun",
+          "ball",
+          "hot",
+          "gas"
+        ],
+        "candidates": [
+          {
+            "key_point": "3.1",
+            "score": 5
+          },
+          {
+            "key_point": "3.2",
+            "score": 2
+          },
+          {
+            "key_point": "3.3",
+            "score": 2
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 3,
+      "cell": "q3",
+      "kind": "quiz",
+      "format": "multi_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which ones are stars?",
+      "answer_en": [
+        "the Sun from space",
+        "the setting Sun",
+        "stars over the desert"
+      ],
+      "labels_en": [
+        "the Sun from space",
+        "the full Moon",
+        "the setting Sun",
+        "street lamps",
+        "stars over the desert"
+      ],
+      "explanation_en": "Our Sun and the far-off stars are all stars.",
+      "choice_count": 5,
+      "group_count": null,
+      "cell_id": "3·q3",
+      "match": {
+        "key_point": "3.1",
+        "score": 3,
+        "shared": [
+          "sun",
+          "star"
+        ],
+        "candidates": [
+          {
+            "key_point": "3.1",
+            "score": 3
+          },
+          {
+            "key_point": "3.2",
+            "score": 3
+          },
+          {
+            "key_point": "3.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "hoà điểm: 3.1, 3.2",
+        "hint": {
+          "key_point": "3.2",
+          "score": 4,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 3,
+      "cell": "q4",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which picture shows the Sun and Earth's sizes best?",
+      "answer_en": [
+        "Sun huge, Earth tiny"
+      ],
+      "labels_en": [
+        "both the same size",
+        "Sun huge, Earth tiny",
+        "Earth bigger than the Sun"
+      ],
+      "explanation_en": "The Sun is huge. Earth is a tiny dot beside it.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "3·q4",
+      "match": {
+        "key_point": "3.2",
+        "score": 3,
+        "shared": [
+          "sun",
+          "tiny"
+        ],
+        "candidates": [
+          {
+            "key_point": "3.2",
+            "score": 3
+          },
+          {
+            "key_point": "3.3",
+            "score": 3
+          },
+          {
+            "key_point": "3.1",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "hoà điểm: 3.2, 3.3",
+        "hint": {
+          "key_point": "3.2",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 3,
+      "cell": "q5",
+      "kind": "quiz",
+      "format": "order_sequence",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Put them in order, from smallest to biggest.",
+      "answer_en": [
+        "Earth",
+        "the Sun",
+        "a mountain",
+        "the Moon"
+      ],
+      "labels_en": [
+        "Earth",
+        "the Sun",
+        "a mountain",
+        "the Moon"
+      ],
+      "explanation_en": "Each one is far smaller than the next.",
+      "choice_count": 4,
+      "group_count": null,
+      "cell_id": "3·q5",
+      "match": {
+        "key_point": "3.3",
+        "score": 3,
+        "shared": [
+          "sun",
+          "earth"
+        ],
+        "candidates": [
+          {
+            "key_point": "3.3",
+            "score": 3
+          },
+          {
+            "key_point": "3.1",
+            "score": 2
+          },
+          {
+            "key_point": "3.2",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 3.3, 3.1",
+        "hint": {
+          "key_point": "3.2",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 3,
+      "cell": "q6",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 3,
+      "recall_from": null,
+      "misconception": "sun_not_a_star",
+      "question_en": "Is Na right? Stars are tiny dots. The Sun is too big to be one.",
+      "question_match_en": "Stars are tiny dots. The Sun is too big to be one.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "The Sun is a star. Other stars only look tiny from far away.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "3·q6",
+      "match": {
+        "key_point": "3.2",
+        "score": 4,
+        "shared": [
+          "star",
+          "sun",
+          "tiny"
+        ],
+        "candidates": [
+          {
+            "key_point": "3.2",
+            "score": 4
+          },
+          {
+            "key_point": "3.1",
+            "score": 3
+          },
+          {
+            "key_point": "3.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 3.2, 3.1",
+        "hint": {
+          "key_point": "3.2",
+          "score": 6,
+          "sure": true
+        }
+      }
+    },
+    {
+      "lesson": 4,
+      "cell": "w1",
+      "kind": "warmup",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "he-mat-troi/mat-troi-la-ngoi-sao-gan-ta-nhat",
+        "same_topic": true,
+        "lesson_n": 3
+      },
+      "misconception": null,
+      "question_en": "Which star is nearest to Earth?",
+      "answer_en": [
+        "the Sun"
+      ],
+      "labels_en": [
+        "the Moon",
+        "the Sun",
+        "a star at night"
+      ],
+      "explanation_en": "Our nearest star, the Sun, also lights the Moon.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "4·w1",
+      "match": {
+        "key_point": "3.1",
+        "score": 3,
+        "shared": [
+          "sun",
+          "star"
+        ],
+        "candidates": [
+          {
+            "key_point": "3.1",
+            "score": 3
+          },
+          {
+            "key_point": "3.2",
+            "score": 3
+          },
+          {
+            "key_point": "3.3",
+            "score": 3
+          }
+        ],
+        "status": "unsure",
+        "reason": "hoà điểm: 3.1, 3.2, 3.3",
+        "hint": {
+          "key_point": "3.1",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 4,
+      "cell": "w2",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "da-va-dat/vo-trai-dat",
+        "same_topic": false,
+        "lesson_n": null
+      },
+      "misconception": null,
+      "question_en": "Crust under the deep ocean is dark lava rock.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "The Moon's dark patches are old lava rock, too.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "4·w2",
+      "match": {
+        "key_point": null,
+        "score": 0,
+        "status": "outside",
+        "reason": "ôn chủ đề khác: da-va-dat/vo-trai-dat",
+        "shared": [],
+        "candidates": []
+      }
+    },
+    {
+      "lesson": 4,
+      "cell": "w3",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "prior_knowledge",
+        "same_topic": false,
+        "lesson_n": null
+      },
+      "misconception": null,
+      "question_en": "Some nights the Moon looks round, some nights thin.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Today you will find out why it changes.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "4·w3",
+      "match": {
+        "key_point": null,
+        "score": 0,
+        "status": "outside",
+        "reason": "kiến thức nền (recall_from.kind: prior_knowledge)",
+        "shared": [],
+        "candidates": []
+      }
+    },
+    {
+      "lesson": 4,
+      "cell": "play",
+      "kind": "play",
+      "format": "build_tray",
+      "dok": null,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Sort the Moon's shapes",
+      "answer_en": [
+        "Crescent",
+        "Half Moon",
+        "Full Moon",
+        "Makes its own light"
+      ],
+      "labels_en": [
+        "Crescent",
+        "Half Moon",
+        "Full Moon",
+        "Makes its own light",
+        "Round Moon over the sea",
+        "Thin Moon at dusk",
+        "Glowing paper lantern",
+        "Half Moon in a blue sky",
+        "Round Moon at night",
+        "Round lamp",
+        "Thin Moon before sunrise",
+        "Half Moon at night"
+      ],
+      "explanation_en": "",
+      "choice_count": 8,
+      "group_count": 4,
+      "cell_id": "4·play",
+      "match": {
+        "key_point": "4.1",
+        "score": 4,
+        "shared": [
+          "moon",
+          "mak",
+          "light"
+        ],
+        "candidates": [
+          {
+            "key_point": "4.1",
+            "score": 4
+          },
+          {
+            "key_point": "4.3",
+            "score": 3
+          },
+          {
+            "key_point": "4.2",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 4.1, 4.3"
+      }
+    },
+    {
+      "lesson": 4,
+      "cell": "q1",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Where does the Moon's light come from?",
+      "answer_en": [
+        "the Sun"
+      ],
+      "labels_en": [
+        "Earth",
+        "the Sun",
+        "the stars"
+      ],
+      "explanation_en": "Sunlight falls on the Moon and makes it bright.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "4·q1",
+      "match": {
+        "key_point": "4.1",
+        "score": 3,
+        "shared": [
+          "moon",
+          "light"
+        ],
+        "candidates": [
+          {
+            "key_point": "4.1",
+            "score": 3
+          },
+          {
+            "key_point": "4.2",
+            "score": 2
+          },
+          {
+            "key_point": "4.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 4.1, 4.2",
+        "hint": {
+          "key_point": "4.1",
+          "score": 5,
+          "sure": true
+        }
+      }
+    },
+    {
+      "lesson": 4,
+      "cell": "q2",
+      "kind": "quiz",
+      "format": "fill_blank_bank",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Pick the missing word Space rocks made many round {1} on the Moon.",
+      "question_match_en": "Space rocks made many round {1} on the Moon.",
+      "answer_en": [
+        "craters"
+      ],
+      "labels_en": [
+        "lakes",
+        "clouds",
+        "craters"
+      ],
+      "explanation_en": "Some craters are wider than a whole city.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "4·q2",
+      "match": {
+        "key_point": "4.1",
+        "score": 2,
+        "shared": [
+          "moon"
+        ],
+        "candidates": [
+          {
+            "key_point": "4.1",
+            "score": 2
+          },
+          {
+            "key_point": "4.2",
+            "score": 2
+          },
+          {
+            "key_point": "4.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "4.1",
+          "score": 2,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 4,
+      "cell": "q3",
+      "kind": "quiz",
+      "format": "multi_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which ones are lit by the Sun, not by themselves?",
+      "answer_en": [
+        "the Moon",
+        "Earth"
+      ],
+      "labels_en": [
+        "the Sun",
+        "the Moon",
+        "the stars",
+        "Earth"
+      ],
+      "explanation_en": "The Moon and Earth both shine only in sunlight.",
+      "choice_count": 4,
+      "group_count": null,
+      "cell_id": "4·q3",
+      "match": {
+        "key_point": "4.2",
+        "score": 3,
+        "shared": [
+          "moon",
+          "earth"
+        ],
+        "candidates": [
+          {
+            "key_point": "4.2",
+            "score": 3
+          },
+          {
+            "key_point": "4.3",
+            "score": 3
+          },
+          {
+            "key_point": "4.1",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "hoà điểm: 4.2, 4.3",
+        "hint": {
+          "key_point": "4.1",
+          "score": 4,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 4,
+      "cell": "q4",
+      "kind": "quiz",
+      "format": "order_sequence",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Put the Moon's shapes in order as it grows.",
+      "answer_en": [
+        "full Moon",
+        "nearly full Moon",
+        "thin crescent",
+        "half Moon"
+      ],
+      "labels_en": [
+        "full Moon",
+        "nearly full Moon",
+        "thin crescent",
+        "half Moon"
+      ],
+      "explanation_en": "Each night, we see more of the lit half.",
+      "choice_count": 4,
+      "group_count": null,
+      "cell_id": "4·q4",
+      "match": {
+        "key_point": "4.3",
+        "score": 3,
+        "shared": [
+          "half",
+          "moon"
+        ],
+        "candidates": [
+          {
+            "key_point": "4.3",
+            "score": 3
+          },
+          {
+            "key_point": "4.1",
+            "score": 2
+          },
+          {
+            "key_point": "4.2",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 4.3, 4.1",
+        "hint": {
+          "key_point": "4.3",
+          "score": 5,
+          "sure": true
+        }
+      }
+    },
+    {
+      "lesson": 4,
+      "cell": "q5",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Where is the Moon when we see a full Moon?",
+      "answer_en": [
+        "on the far side of Earth"
+      ],
+      "labels_en": [
+        "between Earth and the Sun",
+        "on the far side of Earth",
+        "off to one side of Earth"
+      ],
+      "explanation_en": "From Earth, we then face the Moon's whole lit half.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "4·q5",
+      "match": {
+        "key_point": "4.2",
+        "score": 3,
+        "shared": [
+          "moon",
+          "earth"
+        ],
+        "candidates": [
+          {
+            "key_point": "4.2",
+            "score": 3
+          },
+          {
+            "key_point": "4.3",
+            "score": 3
+          },
+          {
+            "key_point": "4.1",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "hoà điểm: 4.2, 4.3",
+        "hint": {
+          "key_point": "4.3",
+          "score": 5,
+          "sure": true
+        }
+      }
+    },
+    {
+      "lesson": 4,
+      "cell": "q6",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 3,
+      "recall_from": null,
+      "misconception": "moon_phases_earth_shadow",
+      "question_en": "Is Na right? The Moon looks thin because Earth's shadow covers it.",
+      "question_match_en": "The Moon looks thin because Earth's shadow covers it.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "A thin Moon shows little of its lit half.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "4·q6",
+      "match": {
+        "key_point": "4.2",
+        "score": 3,
+        "shared": [
+          "moon",
+          "earth"
+        ],
+        "candidates": [
+          {
+            "key_point": "4.2",
+            "score": 3
+          },
+          {
+            "key_point": "4.1",
+            "score": 2
+          },
+          {
+            "key_point": "4.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 4.2, 4.1",
+        "hint": {
+          "key_point": "4.3",
+          "score": 4,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 5,
+      "cell": "w1",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "he-mat-troi/mat-trang-trang-tron-trang-khuyet",
+        "same_topic": true,
+        "lesson_n": 4
+      },
+      "misconception": null,
+      "question_en": "The Moon shines by light from the Sun.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Sunlight falls on the Moon, and it lights up.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "5·w1",
+      "match": {
+        "key_point": "4.1",
+        "score": 4,
+        "shared": [
+          "moon",
+          "light",
+          "shin"
+        ],
+        "candidates": [
+          {
+            "key_point": "4.1",
+            "score": 4
+          },
+          {
+            "key_point": "4.2",
+            "score": 2
+          },
+          {
+            "key_point": "4.3",
+            "score": 2
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 5,
+      "cell": "w2",
+      "kind": "warmup",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "da-va-dat/vo-trai-dat",
+        "same_topic": false,
+        "lesson_n": null
+      },
+      "misconception": null,
+      "question_en": "Under soil and sea, what is Earth's crust?",
+      "answer_en": [
+        "rock"
+      ],
+      "labels_en": [
+        "rock",
+        "ice",
+        "water"
+      ],
+      "explanation_en": "Earth's crust is rock, so Earth is a rocky planet.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "5·w2",
+      "match": {
+        "key_point": null,
+        "score": 0,
+        "status": "outside",
+        "reason": "ôn chủ đề khác: da-va-dat/vo-trai-dat",
+        "shared": [],
+        "candidates": []
+      }
+    },
+    {
+      "lesson": 5,
+      "cell": "w3",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "be-mat-trai-dat/dat-va-nuoc-tren-trai-dat",
+        "same_topic": false,
+        "lesson_n": null
+      },
+      "misconception": null,
+      "question_en": "Land covers most of Earth's surface.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Water covers most of Earth's surface.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "5·w3",
+      "match": {
+        "key_point": null,
+        "score": 0,
+        "status": "outside",
+        "reason": "ôn chủ đề khác: be-mat-trai-dat/dat-va-nuoc-tren-trai-dat",
+        "shared": [],
+        "candidates": []
+      }
+    },
+    {
+      "lesson": 5,
+      "cell": "play",
+      "kind": "play",
+      "format": "build_tray",
+      "dok": null,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Find the four rocky planets",
+      "answer_en": [
+        "Nearest the Sun",
+        "Hottest",
+        "Seas and life",
+        "Red with rust",
+        "Not a rocky planet"
+      ],
+      "labels_en": [
+        "Nearest the Sun",
+        "Hottest",
+        "Seas and life",
+        "Red with rust",
+        "Not a rocky planet",
+        "Mercury",
+        "The Moon",
+        "Venus",
+        "Jupiter",
+        "Earth",
+        "Twinkling stars",
+        "Mars"
+      ],
+      "explanation_en": "",
+      "choice_count": 7,
+      "group_count": 5,
+      "cell_id": "5·play",
+      "match": {
+        "key_point": "5.2",
+        "score": 5,
+        "shared": [
+          "nearest",
+          "sun",
+          "rocky",
+          "planet"
+        ],
+        "candidates": [
+          {
+            "key_point": "5.2",
+            "score": 5
+          },
+          {
+            "key_point": "5.1",
+            "score": 3
+          },
+          {
+            "key_point": "5.3",
+            "score": 3
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 5,
+      "cell": "q1",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which planet is the hottest?",
+      "answer_en": [
+        "Venus"
+      ],
+      "labels_en": [
+        "Mercury",
+        "Venus",
+        "Mars"
+      ],
+      "explanation_en": "The thick air on Venus keeps the heat in.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "5·q1",
+      "match": {
+        "key_point": "5.1",
+        "score": 2,
+        "shared": [
+          "planet"
+        ],
+        "candidates": [
+          {
+            "key_point": "5.1",
+            "score": 2
+          },
+          {
+            "key_point": "5.2",
+            "score": 2
+          },
+          {
+            "key_point": "2.3",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "5.1",
+          "score": 2,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 5,
+      "cell": "q2",
+      "kind": "quiz",
+      "format": "fill_blank_bank",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Pick the missing word Mars looks red because its rocks have {1}.",
+      "question_match_en": "Mars looks red because its rocks have {1}.",
+      "answer_en": [
+        "rust"
+      ],
+      "labels_en": [
+        "ice",
+        "rust",
+        "salt"
+      ],
+      "explanation_en": "Rust in the dust and rocks makes Mars red.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "5·q2",
+      "match": {
+        "key_point": "3.2",
+        "score": 2,
+        "shared": [
+          "look",
+          "becaus"
+        ],
+        "candidates": [
+          {
+            "key_point": "3.2",
+            "score": 2
+          },
+          {
+            "key_point": "1.1",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 3.2, 1.1",
+        "hint": {
+          "key_point": "5.1",
+          "score": 2,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 5,
+      "cell": "q3",
+      "kind": "quiz",
+      "format": "multi_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which ones are rocky planets?",
+      "answer_en": [
+        "Mercury",
+        "Venus",
+        "Mars"
+      ],
+      "labels_en": [
+        "Mercury",
+        "Jupiter",
+        "Venus",
+        "the Moon",
+        "Mars"
+      ],
+      "explanation_en": "Mercury, Venus and Mars are rocky, like Earth.",
+      "choice_count": 5,
+      "group_count": null,
+      "cell_id": "5·q3",
+      "match": {
+        "key_point": "5.2",
+        "score": 3,
+        "shared": [
+          "rocky",
+          "planet"
+        ],
+        "candidates": [
+          {
+            "key_point": "5.2",
+            "score": 3
+          },
+          {
+            "key_point": "5.1",
+            "score": 2
+          },
+          {
+            "key_point": "2.3",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 5.2, 5.1",
+        "hint": {
+          "key_point": "5.2",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 5,
+      "cell": "q4",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which planet is most like our Moon?",
+      "answer_en": [
+        "Mercury"
+      ],
+      "labels_en": [
+        "Venus",
+        "Mercury",
+        "Earth"
+      ],
+      "explanation_en": "Like the Moon, Mercury has craters and almost no air.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "5·q4",
+      "match": {
+        "key_point": "5.1",
+        "score": 2,
+        "shared": [
+          "planet"
+        ],
+        "candidates": [
+          {
+            "key_point": "5.1",
+            "score": 2
+          },
+          {
+            "key_point": "5.2",
+            "score": 2
+          },
+          {
+            "key_point": "2.3",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "5.1",
+          "score": 2,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 5,
+      "cell": "q5",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which planet could have a pond like this?",
+      "answer_en": [
+        "Earth"
+      ],
+      "labels_en": [
+        "Mars",
+        "Earth",
+        "Venus"
+      ],
+      "explanation_en": "Only Earth has ponds, seas and living things.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "5·q5",
+      "match": {
+        "key_point": "5.1",
+        "score": 2,
+        "shared": [
+          "planet"
+        ],
+        "candidates": [
+          {
+            "key_point": "5.1",
+            "score": 2
+          },
+          {
+            "key_point": "5.2",
+            "score": 2
+          },
+          {
+            "key_point": "5.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "5.3",
+          "score": 5,
+          "sure": true
+        }
+      }
+    },
+    {
+      "lesson": 5,
+      "cell": "q6",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 3,
+      "recall_from": null,
+      "misconception": "venus_is_a_star",
+      "question_en": "Is Na right? That bright light at dawn must be a star.",
+      "question_match_en": "That bright light at dawn must be a star.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "The Morning Star is Venus, a planet lit by sunlight.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "5·q6",
+      "match": {
+        "key_point": "5.1",
+        "score": 2,
+        "shared": [
+          "light"
+        ],
+        "candidates": [
+          {
+            "key_point": "5.1",
+            "score": 2
+          },
+          {
+            "key_point": "3.1",
+            "score": 1
+          },
+          {
+            "key_point": "3.2",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "5.1",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 6,
+      "cell": "w1",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "he-mat-troi/cac-hanh-tinh-da",
+        "same_topic": true,
+        "lesson_n": 5
+      },
+      "misconception": null,
+      "question_en": "Venus is the hottest planet.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Thick air keeps Venus even hotter than Mercury.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "6·w1",
+      "match": {
+        "key_point": "5.1",
+        "score": 2,
+        "shared": [
+          "planet"
+        ],
+        "candidates": [
+          {
+            "key_point": "5.1",
+            "score": 2
+          },
+          {
+            "key_point": "5.2",
+            "score": 2
+          },
+          {
+            "key_point": "2.3",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "5.1",
+          "score": 2,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 6,
+      "cell": "w2",
+      "kind": "warmup",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "da-va-dat/xuong-toi-loi-trai-dat",
+        "same_topic": false,
+        "lesson_n": null
+      },
+      "misconception": null,
+      "question_en": "What is Earth's outer core most like?",
+      "answer_en": [
+        "melted iron pouring"
+      ],
+      "labels_en": [
+        "solid iron ball",
+        "melted iron pouring",
+        "granite"
+      ],
+      "explanation_en": "The outer core is hot, liquid metal that flows.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "6·w2",
+      "match": {
+        "key_point": null,
+        "score": 0,
+        "status": "outside",
+        "reason": "ôn chủ đề khác: da-va-dat/xuong-toi-loi-trai-dat",
+        "shared": [],
+        "candidates": []
+      }
+    },
+    {
+      "lesson": 6,
+      "cell": "w3",
+      "kind": "warmup",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "thoi-tiet-va-thien-tai/mua-mua-bao",
+        "same_topic": false,
+        "lesson_n": null
+      },
+      "misconception": null,
+      "question_en": "Which one has winds spinning around a calm eye?",
+      "answer_en": [
+        "a typhoon from space"
+      ],
+      "labels_en": [
+        "tall clouds over the sea",
+        "a typhoon from space",
+        "a rain cloud"
+      ],
+      "explanation_en": "A typhoon's winds spin around its calm eye.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "6·w3",
+      "match": {
+        "key_point": null,
+        "score": 0,
+        "status": "outside",
+        "reason": "ôn chủ đề khác: thoi-tiet-va-thien-tai/mua-mua-bao",
+        "shared": [],
+        "candidates": []
+      }
+    },
+    {
+      "lesson": 6,
+      "cell": "play",
+      "kind": "play",
+      "format": "build_tray",
+      "dok": null,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Find the four giant planets",
+      "answer_en": [
+        "Jupiter",
+        "Saturn",
+        "Uranus",
+        "Neptune",
+        "Not a giant planet"
+      ],
+      "labels_en": [
+        "Jupiter",
+        "Saturn",
+        "Uranus",
+        "Neptune",
+        "Not a giant planet",
+        "Jupiter",
+        "Pluto",
+        "Uranus",
+        "Mars",
+        "Saturn",
+        "Earth",
+        "Neptune"
+      ],
+      "explanation_en": "",
+      "choice_count": 7,
+      "group_count": 5,
+      "cell_id": "6·play",
+      "match": {
+        "key_point": "6.1",
+        "score": 4,
+        "shared": [
+          "mar",
+          "giant",
+          "earth"
+        ],
+        "candidates": [
+          {
+            "key_point": "6.1",
+            "score": 4
+          },
+          {
+            "key_point": "6.3",
+            "score": 3
+          },
+          {
+            "key_point": "1.1",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 6.1, 6.3"
+      }
+    },
+    {
+      "lesson": 6,
+      "cell": "q1",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which planet is the biggest?",
+      "answer_en": [
+        "Jupiter"
+      ],
+      "labels_en": [
+        "Saturn",
+        "Jupiter",
+        "Earth"
+      ],
+      "explanation_en": "About eleven Earths in a row fit across Jupiter.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "6·q1",
+      "match": {
+        "key_point": "6.3",
+        "score": 3,
+        "shared": [
+          "jupiter",
+          "biggest"
+        ],
+        "candidates": [
+          {
+            "key_point": "6.3",
+            "score": 3
+          },
+          {
+            "key_point": "2.3",
+            "score": 1
+          },
+          {
+            "key_point": "5.1",
+            "score": 1
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 6,
+      "cell": "q2",
+      "kind": "quiz",
+      "format": "fill_blank_bank",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Pick the missing word All four giant planets have {1} around them.",
+      "question_match_en": "All four giant planets have {1} around them.",
+      "answer_en": [
+        "rings"
+      ],
+      "labels_en": [
+        "craters",
+        "rings",
+        "seas"
+      ],
+      "explanation_en": "Saturn's rings are easy to see. The others are faint.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "6·q2",
+      "match": {
+        "key_point": "6.1",
+        "score": 2,
+        "shared": [
+          "giant"
+        ],
+        "candidates": [
+          {
+            "key_point": "6.1",
+            "score": 2
+          },
+          {
+            "key_point": "6.3",
+            "score": 2
+          },
+          {
+            "key_point": "2.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "6.3",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 6,
+      "cell": "q3",
+      "kind": "quiz",
+      "format": "multi_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which ones have solid ground?",
+      "answer_en": [
+        "Mars",
+        "the Moon"
+      ],
+      "labels_en": [
+        "Jupiter",
+        "Mars",
+        "Saturn",
+        "the Moon",
+        "Neptune"
+      ],
+      "explanation_en": "Mars and the Moon are rock. Giants have no ground.",
+      "choice_count": 5,
+      "group_count": null,
+      "cell_id": "6·q3",
+      "match": {
+        "key_point": "6.1",
+        "score": 2,
+        "shared": [
+          "mar"
+        ],
+        "candidates": [
+          {
+            "key_point": "6.1",
+            "score": 2
+          },
+          {
+            "key_point": "6.2",
+            "score": 2
+          },
+          {
+            "key_point": "1.1",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "6.1",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 6,
+      "cell": "q4",
+      "kind": "quiz",
+      "format": "order_sequence",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Put them in order, from warmest to coldest.",
+      "answer_en": [
+        "Saturn",
+        "Neptune",
+        "Mars",
+        "Jupiter"
+      ],
+      "labels_en": [
+        "Saturn",
+        "Neptune",
+        "Mars",
+        "Jupiter"
+      ],
+      "explanation_en": "Neptune is farthest, so it is the coldest here.",
+      "choice_count": 4,
+      "group_count": null,
+      "cell_id": "6·q4",
+      "match": {
+        "key_point": "6.3",
+        "score": 3,
+        "shared": [
+          "jupiter",
+          "saturn"
+        ],
+        "candidates": [
+          {
+            "key_point": "6.3",
+            "score": 3
+          },
+          {
+            "key_point": "6.1",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 6.3, 6.1",
+        "hint": {
+          "key_point": "6.3",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 6,
+      "cell": "q5",
+      "kind": "quiz",
+      "format": "picture_bar_chart",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which giant planet is the smallest here?",
+      "answer_en": [
+        "Neptune"
+      ],
+      "labels_en": [
+        "Earth",
+        "Jupiter",
+        "Saturn",
+        "Neptune",
+        "Earth",
+        "Jupiter",
+        "Saturn",
+        "Neptune"
+      ],
+      "explanation_en": "Neptune is about four Earths across, the smallest giant.",
+      "choice_count": 4,
+      "group_count": null,
+      "cell_id": "6·q5",
+      "match": {
+        "key_point": "6.1",
+        "score": 2,
+        "shared": [
+          "giant"
+        ],
+        "candidates": [
+          {
+            "key_point": "6.1",
+            "score": 2
+          },
+          {
+            "key_point": "1.1",
+            "score": 1
+          },
+          {
+            "key_point": "2.3",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "6.1",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 6,
+      "cell": "q6",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 3,
+      "recall_from": null,
+      "misconception": "pluto_is_a_planet",
+      "question_en": "Is Na right? Pluto circles the Sun, so it is a planet.",
+      "question_match_en": "Pluto circles the Sun, so it is a planet.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Pluto circles the Sun, but it is a dwarf planet.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "6·q6",
+      "match": {
+        "key_point": "5.1",
+        "score": 3,
+        "shared": [
+          "planet",
+          "circl",
+          "sun"
+        ],
+        "candidates": [
+          {
+            "key_point": "5.1",
+            "score": 3
+          },
+          {
+            "key_point": "2.3",
+            "score": 2
+          },
+          {
+            "key_point": "5.2",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 5.1, 2.3",
+        "hint": {
+          "key_point": "5.1",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 7,
+      "cell": "w1",
+      "kind": "warmup",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "he-mat-troi/cac-hanh-tinh-khong-lo",
+        "same_topic": true,
+        "lesson_n": 6
+      },
+      "misconception": null,
+      "question_en": "Which planet has the widest rings?",
+      "answer_en": [
+        "Saturn"
+      ],
+      "labels_en": [
+        "Jupiter",
+        "Saturn",
+        "Mars"
+      ],
+      "explanation_en": "Saturn's rings are pieces of ice and rock.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "7·w1",
+      "match": {
+        "key_point": "6.3",
+        "score": 3,
+        "shared": [
+          "saturn",
+          "ring"
+        ],
+        "candidates": [
+          {
+            "key_point": "6.3",
+            "score": 3
+          },
+          {
+            "key_point": "2.3",
+            "score": 1
+          },
+          {
+            "key_point": "5.1",
+            "score": 1
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 7,
+      "cell": "w2",
+      "kind": "warmup",
+      "format": "fill_blank_bank",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "he-mat-troi/trai-dat-quay-quanh-mat-troi-mot-nam",
+        "same_topic": true,
+        "lesson_n": 2
+      },
+      "misconception": null,
+      "question_en": "Pick the missing word Earth's path around the Sun is its {1}.",
+      "question_match_en": "Earth's path around the Sun is its {1}.",
+      "answer_en": [
+        "orbit"
+      ],
+      "labels_en": [
+        "spin",
+        "orbit",
+        "Solar System"
+      ],
+      "explanation_en": "Comets have orbits around the Sun, too.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "7·w2",
+      "match": {
+        "key_point": "2.1",
+        "score": 6,
+        "shared": [
+          "earth",
+          "around",
+          "sun",
+          "path",
+          "orbit"
+        ],
+        "candidates": [
+          {
+            "key_point": "2.1",
+            "score": 6
+          },
+          {
+            "key_point": "2.3",
+            "score": 4
+          },
+          {
+            "key_point": "2.2",
+            "score": 2
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 7,
+      "cell": "w3",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "khung-long/vi-sao-khung-long-bien-mat",
+        "same_topic": false,
+        "lesson_n": null
+      },
+      "misconception": null,
+      "question_en": "Long ago, a giant rock from space hit Earth.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Scientists found the giant hole it made.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "7·w3",
+      "match": {
+        "key_point": null,
+        "score": 0,
+        "status": "outside",
+        "reason": "ôn chủ đề khác: khung-long/vi-sao-khung-long-bien-mat",
+        "shared": [],
+        "candidates": []
+      }
+    },
+    {
+      "lesson": 7,
+      "cell": "play",
+      "kind": "play",
+      "format": "build_tray",
+      "dok": null,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Find a comet, a shooting star and a meteorite",
+      "answer_en": [
+        "Comet",
+        "Shooting star",
+        "Meteorite",
+        "Not from space"
+      ],
+      "labels_en": [
+        "Comet",
+        "Shooting star",
+        "Meteorite",
+        "Not from space",
+        "Comet with a long tail",
+        "Lightning",
+        "Very bright shooting star",
+        "Meteorite on ice",
+        "Fireworks",
+        "Comet with two tails",
+        "Pebble from a stream",
+        "Iron meteorite",
+        "Shooting star"
+      ],
+      "explanation_en": "",
+      "choice_count": 9,
+      "group_count": 4,
+      "cell_id": "7·play",
+      "match": {
+        "key_point": "7.1",
+        "score": 5,
+        "shared": [
+          "comet",
+          "ice",
+          "long",
+          "tail"
+        ],
+        "candidates": [
+          {
+            "key_point": "7.1",
+            "score": 5
+          },
+          {
+            "key_point": "7.2",
+            "score": 4
+          },
+          {
+            "key_point": "7.3",
+            "score": 3
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 7.1, 7.2"
+      }
+    },
+    {
+      "lesson": 7,
+      "cell": "q1",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which one is a comet?",
+      "answer_en": [
+        "comet"
+      ],
+      "labels_en": [
+        "shooting star",
+        "comet",
+        "thin crescent Moon"
+      ],
+      "explanation_en": "Near the Sun, a comet's ice makes a glowing tail.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "7·q1",
+      "match": {
+        "key_point": "7.1",
+        "score": 2,
+        "shared": [
+          "comet"
+        ],
+        "candidates": [
+          {
+            "key_point": "7.1",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "7.1",
+          "score": 4,
+          "sure": true
+        }
+      }
+    },
+    {
+      "lesson": 7,
+      "cell": "q2",
+      "kind": "quiz",
+      "format": "fill_blank_bank",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Pick the missing word A space rock that lands on Earth is a {1}.",
+      "question_match_en": "A space rock that lands on Earth is a {1}.",
+      "answer_en": [
+        "meteorite"
+      ],
+      "labels_en": [
+        "comet",
+        "planet",
+        "meteorite"
+      ],
+      "explanation_en": "Meteorites are space rocks we can touch and study.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "7·q2",
+      "match": {
+        "key_point": "7.3",
+        "score": 4,
+        "shared": [
+          "spac",
+          "rock",
+          "meteorit"
+        ],
+        "candidates": [
+          {
+            "key_point": "7.3",
+            "score": 4
+          },
+          {
+            "key_point": "7.2",
+            "score": 3
+          },
+          {
+            "key_point": "1.1",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 7.3, 7.2",
+        "hint": {
+          "key_point": "7.3",
+          "score": 4,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 7,
+      "cell": "q3",
+      "kind": "quiz",
+      "format": "multi_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which one could you hold in your hand?",
+      "answer_en": [
+        "meteorite"
+      ],
+      "labels_en": [
+        "comet",
+        "meteorite",
+        "crater",
+        "shooting star"
+      ],
+      "explanation_en": "Small meteorites fit in a hand. Museums keep many.",
+      "choice_count": 4,
+      "group_count": null,
+      "cell_id": "7·q3",
+      "match": {
+        "key_point": "7.3",
+        "score": 2,
+        "shared": [
+          "meteorit"
+        ],
+        "candidates": [
+          {
+            "key_point": "7.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "7.3",
+          "score": 2,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 7,
+      "cell": "q4",
+      "kind": "quiz",
+      "format": "order_sequence",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Put a meteorite's trip in order.",
+      "answer_en": [
+        "rock on the ground",
+        "rock in space",
+        "bright streak in the sky"
+      ],
+      "labels_en": [
+        "rock on the ground",
+        "rock in space",
+        "bright streak in the sky"
+      ],
+      "explanation_en": "It flies in space, glows in our air, then lands.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "7·q4",
+      "match": {
+        "key_point": "7.3",
+        "score": 5,
+        "shared": [
+          "spac",
+          "rock",
+          "ground",
+          "meteorit"
+        ],
+        "candidates": [
+          {
+            "key_point": "7.3",
+            "score": 5
+          },
+          {
+            "key_point": "7.2",
+            "score": 3
+          },
+          {
+            "key_point": "1.1",
+            "score": 2
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 7,
+      "cell": "q5",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which one is gone in about a second?",
+      "answer_en": [
+        "shooting star"
+      ],
+      "labels_en": [
+        "comet",
+        "Morning Star",
+        "shooting star"
+      ],
+      "explanation_en": "A shooting star burns up in a flash.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "7·q5",
+      "match": {
+        "key_point": "7.2",
+        "score": 3,
+        "shared": [
+          "shoot",
+          "star"
+        ],
+        "candidates": [
+          {
+            "key_point": "7.2",
+            "score": 3
+          },
+          {
+            "key_point": "2.2",
+            "score": 1
+          },
+          {
+            "key_point": "3.1",
+            "score": 1
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 7,
+      "cell": "q6",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 3,
+      "recall_from": null,
+      "misconception": "shooting_star_is_a_star",
+      "question_en": "Is Na right? Shooting stars cannot be stars. Real stars are huge suns.",
+      "question_match_en": "Shooting stars cannot be stars. Real stars are huge suns.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "A shooting star is a tiny rock, not a star.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "7·q6",
+      "match": {
+        "key_point": "7.2",
+        "score": 3,
+        "shared": [
+          "shoot",
+          "star"
+        ],
+        "candidates": [
+          {
+            "key_point": "7.2",
+            "score": 3
+          },
+          {
+            "key_point": "3.1",
+            "score": 2
+          },
+          {
+            "key_point": "3.2",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 7.2, 3.1",
+        "hint": {
+          "key_point": "7.2",
+          "score": 5,
+          "sure": true
+        }
+      }
+    },
+    {
+      "lesson": 8,
+      "cell": "w1",
+      "kind": "warmup",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "he-mat-troi/sao-choi-thien-thach-va-sao-bang",
+        "same_topic": true,
+        "lesson_n": 7
+      },
+      "misconception": null,
+      "question_en": "Which one has a long, glowing tail?",
+      "answer_en": [
+        "comet"
+      ],
+      "labels_en": [
+        "shooting star",
+        "meteorite",
+        "comet"
+      ],
+      "explanation_en": "A comet's tail grows as it nears the Sun.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "8·w1",
+      "match": {
+        "key_point": "7.1",
+        "score": 4,
+        "shared": [
+          "comet",
+          "long",
+          "tail"
+        ],
+        "candidates": [
+          {
+            "key_point": "7.1",
+            "score": 4
+          },
+          {
+            "key_point": "3.1",
+            "score": 1
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 8,
+      "cell": "w2",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "he-mat-troi/trai-dat-tu-quay-ngay-va-dem",
+        "same_topic": true,
+        "lesson_n": 1
+      },
+      "misconception": null,
+      "question_en": "When it is day here, it is night somewhere else.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Day here means night on the other side of Earth.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "8·w2",
+      "match": {
+        "key_point": "1.2",
+        "score": 3,
+        "shared": [
+          "day",
+          "night"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.2",
+            "score": 3
+          },
+          {
+            "key_point": "1.3",
+            "score": 3
+          },
+          {
+            "key_point": "2.2",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "hoà điểm: 1.2, 1.3",
+        "hint": {
+          "key_point": "1.2",
+          "score": 4,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 8,
+      "cell": "w3",
+      "kind": "warmup",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "he-mat-troi/mat-troi-la-ngoi-sao-gan-ta-nhat",
+        "same_topic": true,
+        "lesson_n": 3
+      },
+      "misconception": null,
+      "question_en": "Which one is the biggest?",
+      "answer_en": [
+        "the Sun"
+      ],
+      "labels_en": [
+        "Earth",
+        "the Sun",
+        "the Moon"
+      ],
+      "explanation_en": "About a hundred Earths in a row span the Sun.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "8·w3",
+      "match": {
+        "key_point": "3.1",
+        "score": 2,
+        "shared": [
+          "sun"
+        ],
+        "candidates": [
+          {
+            "key_point": "3.1",
+            "score": 2
+          },
+          {
+            "key_point": "3.2",
+            "score": 2
+          },
+          {
+            "key_point": "3.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "3.3",
+          "score": 5,
+          "sure": true
+        }
+      }
+    },
+    {
+      "lesson": 8,
+      "cell": "play",
+      "kind": "play",
+      "format": "build_tray",
+      "dok": null,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Find a solar eclipse and a lunar eclipse",
+      "answer_en": [
+        "Solar eclipse",
+        "Lunar eclipse",
+        "Not an eclipse"
+      ],
+      "labels_en": [
+        "Solar eclipse",
+        "Lunar eclipse",
+        "Not an eclipse",
+        "Thin crescent Moon",
+        "Black disc with a white glow",
+        "Dark red Moon",
+        "Cloud in front of the Sun",
+        "Moon with a curved dark edge",
+        "Orange sunset",
+        "Sun with a round bite missing"
+      ],
+      "explanation_en": "",
+      "choice_count": 7,
+      "group_count": 3,
+      "cell_id": "8·play",
+      "match": {
+        "key_point": "8.1",
+        "score": 5,
+        "shared": [
+          "solar",
+          "eclips",
+          "moon",
+          "sun"
+        ],
+        "candidates": [
+          {
+            "key_point": "8.1",
+            "score": 5
+          },
+          {
+            "key_point": "8.2",
+            "score": 4
+          },
+          {
+            "key_point": "8.3",
+            "score": 3
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 8.1, 8.2"
+      }
+    },
+    {
+      "lesson": 8,
+      "cell": "q1",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "In a solar eclipse, what blocks the Sun?",
+      "answer_en": [
+        "the Moon"
+      ],
+      "labels_en": [
+        "a cloud",
+        "the Moon",
+        "Earth"
+      ],
+      "explanation_en": "The Moon passes right in front of the Sun.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "8·q1",
+      "match": {
+        "key_point": "8.1",
+        "score": 6,
+        "shared": [
+          "solar",
+          "eclips",
+          "moon",
+          "block",
+          "sun"
+        ],
+        "candidates": [
+          {
+            "key_point": "8.1",
+            "score": 6
+          },
+          {
+            "key_point": "8.2",
+            "score": 3
+          },
+          {
+            "key_point": "8.3",
+            "score": 3
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 8,
+      "cell": "q2",
+      "kind": "quiz",
+      "format": "fill_blank_bank",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Pick the missing word When Earth's shadow covers the Moon, it is a {1}.",
+      "question_match_en": "When Earth's shadow covers the Moon, it is a {1}.",
+      "answer_en": [
+        "lunar eclipse"
+      ],
+      "labels_en": [
+        "solar eclipse",
+        "lunar eclipse",
+        "full Moon"
+      ],
+      "explanation_en": "A lunar eclipse can turn the Moon dark red.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "8·q2",
+      "match": {
+        "key_point": "8.2",
+        "score": 7,
+        "shared": [
+          "lunar",
+          "eclips",
+          "earth",
+          "shadow",
+          "cover",
+          "moon"
+        ],
+        "candidates": [
+          {
+            "key_point": "8.2",
+            "score": 7
+          },
+          {
+            "key_point": "8.1",
+            "score": 3
+          },
+          {
+            "key_point": "8.3",
+            "score": 2
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 8,
+      "cell": "q3",
+      "kind": "quiz",
+      "format": "multi_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which pictures show an eclipse?",
+      "answer_en": [
+        "Sun with a round bite missing",
+        "Moon with a curved dark edge"
+      ],
+      "labels_en": [
+        "Sun with a round bite missing",
+        "thin crescent Moon",
+        "Moon with a curved dark edge",
+        "orange sunset"
+      ],
+      "explanation_en": "In both, the Sun, Moon and Earth line up.",
+      "choice_count": 4,
+      "group_count": null,
+      "cell_id": "8·q3",
+      "match": {
+        "key_point": "8.1",
+        "score": 4,
+        "shared": [
+          "eclips",
+          "moon",
+          "sun"
+        ],
+        "candidates": [
+          {
+            "key_point": "8.1",
+            "score": 4
+          },
+          {
+            "key_point": "8.2",
+            "score": 3
+          },
+          {
+            "key_point": "8.3",
+            "score": 3
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 8.1, 8.2",
+        "hint": {
+          "key_point": "8.1",
+          "score": 4,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 8,
+      "cell": "q4",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which drawing shows a lunar eclipse?",
+      "answer_en": [
+        "Earth in the middle"
+      ],
+      "labels_en": [
+        "Moon in the middle",
+        "Earth in the middle",
+        "Moon off to the side"
+      ],
+      "explanation_en": "Earth is in the middle. Its shadow covers the Moon.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "8·q4",
+      "match": {
+        "key_point": "8.2",
+        "score": 4,
+        "shared": [
+          "lunar",
+          "eclips",
+          "earth"
+        ],
+        "candidates": [
+          {
+            "key_point": "8.2",
+            "score": 4
+          },
+          {
+            "key_point": "8.1",
+            "score": 2
+          },
+          {
+            "key_point": "1.1",
+            "score": 1
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 8,
+      "cell": "q5",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "At which Moon shape can a lunar eclipse happen?",
+      "answer_en": [
+        "full Moon"
+      ],
+      "labels_en": [
+        "half Moon",
+        "full Moon",
+        "thin crescent Moon"
+      ],
+      "explanation_en": "At full Moon, the Moon is on Earth's far side.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "8·q5",
+      "match": {
+        "key_point": "8.2",
+        "score": 4,
+        "shared": [
+          "lunar",
+          "eclips",
+          "moon"
+        ],
+        "candidates": [
+          {
+            "key_point": "8.2",
+            "score": 4
+          },
+          {
+            "key_point": "8.1",
+            "score": 3
+          },
+          {
+            "key_point": "8.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 8.2, 8.1",
+        "hint": {
+          "key_point": "8.2",
+          "score": 5,
+          "sure": true
+        }
+      }
+    },
+    {
+      "lesson": 8,
+      "cell": "q6",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 3,
+      "recall_from": null,
+      "misconception": "moon_too_small_to_block_sun",
+      "question_en": "Is Na right? The small Moon cannot cover the huge Sun.",
+      "question_match_en": "The small Moon cannot cover the huge Sun.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "The Moon is much closer. So it can cover the Sun.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "8·q6",
+      "match": {
+        "key_point": "8.3",
+        "score": 5,
+        "shared": [
+          "small",
+          "moon",
+          "hug",
+          "sun"
+        ],
+        "candidates": [
+          {
+            "key_point": "8.3",
+            "score": 5
+          },
+          {
+            "key_point": "8.1",
+            "score": 3
+          },
+          {
+            "key_point": "8.2",
+            "score": 3
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    }
+  ],
+  "key_points": [
+    {
+      "id": "1.1",
+      "lesson": 1,
+      "index": 1,
+      "en": "Earth is a giant sphere in space. It is so big, the ground looks flat.",
+      "asked": [
+        "1·q2"
+      ],
+      "asked_count": 1,
+      "max_dok": 1,
+      "play": [],
+      "maybe": [
+        "1·play",
+        "1·q6",
+        "2·q6",
+        "5·q2",
+        "6·play",
+        "6·q3",
+        "6·q5",
+        "7·q2"
+      ]
+    },
+    {
+      "id": "1.2",
+      "lesson": 1,
+      "index": 2,
+      "en": "Earth spins all the time. Each spin takes a day and a night.",
+      "asked": [
+        "1·q3",
+        "2·w1"
+      ],
+      "asked_count": 2,
+      "max_dok": 2,
+      "play": [],
+      "maybe": [
+        "1·play",
+        "1·q1",
+        "1·q4",
+        "1·q5",
+        "1·q6",
+        "2·play",
+        "8·w2"
+      ]
+    },
+    {
+      "id": "1.3",
+      "lesson": 1,
+      "index": 3,
+      "en": "The half facing the Sun has day. The other half has night.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [],
+      "maybe": [
+        "1·play",
+        "1·q1",
+        "1·q4",
+        "1·q5",
+        "1·q6",
+        "2·play",
+        "8·w2"
+      ]
+    },
+    {
+      "id": "2.1",
+      "lesson": 2,
+      "index": 1,
+      "en": "Earth travels around the Sun. Its path is called an orbit.",
+      "asked": [
+        "7·w2"
+      ],
+      "asked_count": 1,
+      "max_dok": 1,
+      "play": [],
+      "maybe": [
+        "2·q2",
+        "2·q6",
+        "3·w1"
+      ]
+    },
+    {
+      "id": "2.2",
+      "lesson": 2,
+      "index": 2,
+      "en": "One orbit takes a year. That is about three hundred and sixty-five days.",
+      "asked": [
+        "2·q5"
+      ],
+      "asked_count": 1,
+      "max_dok": 2,
+      "play": [],
+      "maybe": [
+        "2·play",
+        "2·q2",
+        "2·q3",
+        "3·w1",
+        "8·w2"
+      ]
+    },
+    {
+      "id": "2.3",
+      "lesson": 2,
+      "index": 3,
+      "en": "Earth and other planets all go around the Sun. With the Sun, they make the Solar System.",
+      "asked": [
+        "2·q1"
+      ],
+      "asked_count": 1,
+      "max_dok": 1,
+      "play": [],
+      "maybe": [
+        "2·q2",
+        "2·q6",
+        "3·w1",
+        "5·q1",
+        "5·q3",
+        "5·q4",
+        "6·w1",
+        "6·q2",
+        "6·q5",
+        "6·q6"
+      ]
+    },
+    {
+      "id": "3.1",
+      "lesson": 3,
+      "index": 1,
+      "en": "The Sun is a star. It is a glowing ball of hot gas.",
+      "asked": [
+        "3·q2"
+      ],
+      "asked_count": 1,
+      "max_dok": 1,
+      "play": [],
+      "maybe": [
+        "3·play",
+        "3·q1",
+        "3·q3",
+        "3·q4",
+        "3·q5",
+        "3·q6",
+        "4·w1",
+        "5·q6",
+        "7·q6",
+        "8·w3"
+      ]
+    },
+    {
+      "id": "3.2",
+      "lesson": 3,
+      "index": 2,
+      "en": "Other stars are suns, too. They look tiny because they are so far.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [],
+      "maybe": [
+        "3·play",
+        "3·q1",
+        "3·q3",
+        "3·q4",
+        "3·q5",
+        "3·q6",
+        "4·w1",
+        "5·q2",
+        "5·q6",
+        "7·q6",
+        "8·w3"
+      ]
+    },
+    {
+      "id": "3.3",
+      "lesson": 3,
+      "index": 3,
+      "en": "The Sun is much bigger than Earth. About a hundred Earths fit across it.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [],
+      "maybe": [
+        "3·play",
+        "3·q1",
+        "3·q3",
+        "3·q4",
+        "3·q5",
+        "3·q6",
+        "4·w1",
+        "8·w3"
+      ]
+    },
+    {
+      "id": "4.1",
+      "lesson": 4,
+      "index": 1,
+      "en": "The Moon makes no light. It shines with sunlight.",
+      "asked": [
+        "5·w1"
+      ],
+      "asked_count": 1,
+      "max_dok": 1,
+      "play": [],
+      "maybe": [
+        "4·play",
+        "4·q1",
+        "4·q2",
+        "4·q3",
+        "4·q4",
+        "4·q5",
+        "4·q6"
+      ]
+    },
+    {
+      "id": "4.2",
+      "lesson": 4,
+      "index": 2,
+      "en": "The Moon goes around Earth in about a month.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [],
+      "maybe": [
+        "4·play",
+        "4·q1",
+        "4·q2",
+        "4·q3",
+        "4·q4",
+        "4·q5",
+        "4·q6"
+      ]
+    },
+    {
+      "id": "4.3",
+      "lesson": 4,
+      "index": 3,
+      "en": "Half of the Moon is always lit. We see more or less of that half.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [],
+      "maybe": [
+        "4·play",
+        "4·q1",
+        "4·q2",
+        "4·q3",
+        "4·q4",
+        "4·q5",
+        "4·q6"
+      ]
+    },
+    {
+      "id": "5.1",
+      "lesson": 5,
+      "index": 1,
+      "en": "Eight planets circle the Sun. None makes its own light.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [],
+      "maybe": [
+        "5·q1",
+        "5·q2",
+        "5·q3",
+        "5·q4",
+        "5·q5",
+        "5·q6",
+        "6·w1",
+        "6·q6"
+      ]
+    },
+    {
+      "id": "5.2",
+      "lesson": 5,
+      "index": 2,
+      "en": "The four nearest the Sun are rocky planets.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [
+        "5·play"
+      ],
+      "maybe": [
+        "5·q1",
+        "5·q3",
+        "5·q4",
+        "5·q5",
+        "6·w1",
+        "6·q6"
+      ]
+    },
+    {
+      "id": "5.3",
+      "lesson": 5,
+      "index": 3,
+      "en": "Only Earth has seas and living things.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [],
+      "maybe": [
+        "5·q5"
+      ]
+    },
+    {
+      "id": "6.1",
+      "lesson": 6,
+      "index": 1,
+      "en": "Past Mars are four giants, much bigger than Earth.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [],
+      "maybe": [
+        "6·play",
+        "6·q2",
+        "6·q3",
+        "6·q4",
+        "6·q5"
+      ]
+    },
+    {
+      "id": "6.2",
+      "lesson": 6,
+      "index": 2,
+      "en": "They are mostly gas and liquid, with no ground.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [],
+      "maybe": [
+        "6·q3"
+      ]
+    },
+    {
+      "id": "6.3",
+      "lesson": 6,
+      "index": 3,
+      "en": "Jupiter is biggest. Saturn has rings of ice and rock.",
+      "asked": [
+        "6·q1",
+        "7·w1"
+      ],
+      "asked_count": 2,
+      "max_dok": 1,
+      "play": [],
+      "maybe": [
+        "6·play",
+        "6·q2",
+        "6·q4"
+      ]
+    },
+    {
+      "id": "7.1",
+      "lesson": 7,
+      "index": 1,
+      "en": "A comet of ice and dust grows a long tail.",
+      "asked": [
+        "8·w1"
+      ],
+      "asked_count": 1,
+      "max_dok": 1,
+      "play": [],
+      "maybe": [
+        "7·play",
+        "7·q1"
+      ]
+    },
+    {
+      "id": "7.2",
+      "lesson": 7,
+      "index": 2,
+      "en": "A shooting star is a tiny space rock burning up.",
+      "asked": [
+        "7·q5"
+      ],
+      "asked_count": 1,
+      "max_dok": 2,
+      "play": [],
+      "maybe": [
+        "7·play",
+        "7·q2",
+        "7·q6"
+      ]
+    },
+    {
+      "id": "7.3",
+      "lesson": 7,
+      "index": 3,
+      "en": "A space rock that reaches the ground is a meteorite.",
+      "asked": [
+        "7·q4"
+      ],
+      "asked_count": 1,
+      "max_dok": 2,
+      "play": [],
+      "maybe": [
+        "7·play",
+        "7·q2",
+        "7·q3"
+      ]
+    },
+    {
+      "id": "8.1",
+      "lesson": 8,
+      "index": 1,
+      "en": "In a solar eclipse, the Moon blocks the Sun.",
+      "asked": [
+        "8·q1"
+      ],
+      "asked_count": 1,
+      "max_dok": 1,
+      "play": [],
+      "maybe": [
+        "8·play",
+        "8·q3",
+        "8·q5"
+      ]
+    },
+    {
+      "id": "8.2",
+      "lesson": 8,
+      "index": 2,
+      "en": "In a lunar eclipse, Earth's shadow covers the Moon.",
+      "asked": [
+        "8·q2",
+        "8·q4"
+      ],
+      "asked_count": 2,
+      "max_dok": 2,
+      "play": [],
+      "maybe": [
+        "8·play",
+        "8·q3",
+        "8·q5"
+      ]
+    },
+    {
+      "id": "8.3",
+      "lesson": 8,
+      "index": 3,
+      "en": "The small, near Moon can hide the huge, far Sun.",
+      "asked": [
+        "8·q6"
+      ],
+      "asked_count": 1,
+      "max_dok": 3,
+      "play": [],
+      "maybe": [
+        "8·play",
+        "8·q3",
+        "8·q5"
+      ]
+    }
+  ],
+  "core_words": [
+    {
+      "lesson": 1,
+      "key": "sphere",
+      "term": "sphere",
+      "tested_in": [
+        "q2"
+      ],
+      "in_question": [],
+      "reviewed_in": [],
+      "last_lesson": false
+    },
+    {
+      "lesson": 1,
+      "key": "space",
+      "term": "space",
+      "tested_in": [],
+      "in_question": [],
+      "reviewed_in": [
+        {
+          "lesson": 3,
+          "cell": "q3"
+        },
+        {
+          "lesson": 4,
+          "cell": "q2"
+        },
+        {
+          "lesson": 6,
+          "cell": "w3"
+        },
+        {
+          "lesson": 7,
+          "cell": "w3"
+        },
+        {
+          "lesson": 7,
+          "cell": "q2"
+        },
+        {
+          "lesson": 7,
+          "cell": "q4"
+        }
+      ],
+      "last_lesson": false
+    },
+    {
+      "lesson": 1,
+      "key": "spin",
+      "term": "spin",
+      "tested_in": [],
+      "in_question": [
+        "q3",
+        "q4"
+      ],
+      "reviewed_in": [
+        {
+          "lesson": 2,
+          "cell": "w1"
+        },
+        {
+          "lesson": 2,
+          "cell": "q5"
+        },
+        {
+          "lesson": 7,
+          "cell": "w2"
+        }
+      ],
+      "last_lesson": false
+    },
+    {
+      "lesson": 2,
+      "key": "orbit",
+      "term": "orbit",
+      "tested_in": [],
+      "in_question": [],
+      "reviewed_in": [
+        {
+          "lesson": 7,
+          "cell": "w2"
+        }
+      ],
+      "last_lesson": false
+    },
+    {
+      "lesson": 2,
+      "key": "year",
+      "term": "year",
+      "tested_in": [
+        "q2"
+      ],
+      "in_question": [
+        "q3",
+        "q5"
+      ],
+      "reviewed_in": [],
+      "last_lesson": false
+    },
+    {
+      "lesson": 2,
+      "key": "solar_system",
+      "term": "Solar System",
+      "tested_in": [],
+      "in_question": [
+        "q1"
+      ],
+      "reviewed_in": [
+        {
+          "lesson": 7,
+          "cell": "w2"
+        }
+      ],
+      "last_lesson": false
+    },
+    {
+      "lesson": 3,
+      "key": "star",
+      "term": "star",
+      "tested_in": [
+        "q1",
+        "q3"
+      ],
+      "in_question": [
+        "q6"
+      ],
+      "reviewed_in": [
+        {
+          "lesson": 4,
+          "cell": "w1"
+        },
+        {
+          "lesson": 4,
+          "cell": "q1"
+        },
+        {
+          "lesson": 4,
+          "cell": "q3"
+        },
+        {
+          "lesson": 5,
+          "cell": "q6"
+        },
+        {
+          "lesson": 7,
+          "cell": "q1"
+        },
+        {
+          "lesson": 7,
+          "cell": "q3"
+        },
+        {
+          "lesson": 7,
+          "cell": "q5"
+        },
+        {
+          "lesson": 7,
+          "cell": "q6"
+        },
+        {
+          "lesson": 8,
+          "cell": "w1"
+        }
+      ],
+      "last_lesson": false
+    },
+    {
+      "lesson": 3,
+      "key": "gas",
+      "term": "gas",
+      "tested_in": [
+        "q2"
+      ],
+      "in_question": [],
+      "reviewed_in": [],
+      "last_lesson": false
+    },
+    {
+      "lesson": 3,
+      "key": "huge",
+      "term": "huge",
+      "tested_in": [
+        "q2 (câu hỏi)",
+        "q4"
+      ],
+      "in_question": [],
+      "reviewed_in": [
+        {
+          "lesson": 7,
+          "cell": "q6"
+        },
+        {
+          "lesson": 8,
+          "cell": "q6"
+        }
+      ],
+      "last_lesson": false
+    },
+    {
+      "lesson": 4,
+      "key": "new_moon",
+      "term": "new Moon",
+      "tested_in": [],
+      "in_question": [],
+      "reviewed_in": [],
+      "last_lesson": false
+    },
+    {
+      "lesson": 4,
+      "key": "half_moon",
+      "term": "half Moon",
+      "tested_in": [
+        "q4"
+      ],
+      "in_question": [],
+      "reviewed_in": [
+        {
+          "lesson": 8,
+          "cell": "q5"
+        }
+      ],
+      "last_lesson": false
+    },
+    {
+      "lesson": 4,
+      "key": "crater",
+      "term": "crater",
+      "tested_in": [
+        "q2"
+      ],
+      "in_question": [],
+      "reviewed_in": [
+        {
+          "lesson": 6,
+          "cell": "q2"
+        },
+        {
+          "lesson": 7,
+          "cell": "q3"
+        }
+      ],
+      "last_lesson": false
+    },
+    {
+      "lesson": 5,
+      "key": "planet",
+      "term": "planet",
+      "tested_in": [],
+      "in_question": [
+        "q1",
+        "q3",
+        "q4",
+        "q5"
+      ],
+      "reviewed_in": [
+        {
+          "lesson": 6,
+          "cell": "w1"
+        },
+        {
+          "lesson": 6,
+          "cell": "q1"
+        },
+        {
+          "lesson": 6,
+          "cell": "q2"
+        },
+        {
+          "lesson": 6,
+          "cell": "q5"
+        },
+        {
+          "lesson": 6,
+          "cell": "q6"
+        },
+        {
+          "lesson": 7,
+          "cell": "w1"
+        },
+        {
+          "lesson": 7,
+          "cell": "q2"
+        }
+      ],
+      "last_lesson": false
+    },
+    {
+      "lesson": 5,
+      "key": "rocky",
+      "term": "rocky",
+      "tested_in": [],
+      "in_question": [
+        "q3"
+      ],
+      "reviewed_in": [],
+      "last_lesson": false
+    },
+    {
+      "lesson": 5,
+      "key": "rust",
+      "term": "rust",
+      "tested_in": [
+        "q2"
+      ],
+      "in_question": [],
+      "reviewed_in": [],
+      "last_lesson": false
+    },
+    {
+      "lesson": 6,
+      "key": "giant",
+      "term": "giant",
+      "tested_in": [
+        "q2 (câu hỏi)"
+      ],
+      "in_question": [
+        "q5"
+      ],
+      "reviewed_in": [
+        {
+          "lesson": 7,
+          "cell": "w3"
+        }
+      ],
+      "last_lesson": false
+    },
+    {
+      "lesson": 6,
+      "key": "ring",
+      "term": "ring",
+      "tested_in": [
+        "q2"
+      ],
+      "in_question": [],
+      "reviewed_in": [
+        {
+          "lesson": 7,
+          "cell": "w1"
+        }
+      ],
+      "last_lesson": false
+    },
+    {
+      "lesson": 6,
+      "key": "dwarf_planet",
+      "term": "dwarf planet",
+      "tested_in": [],
+      "in_question": [],
+      "reviewed_in": [],
+      "last_lesson": false
+    },
+    {
+      "lesson": 7,
+      "key": "comet",
+      "term": "comet",
+      "tested_in": [
+        "q1"
+      ],
+      "in_question": [],
+      "reviewed_in": [
+        {
+          "lesson": 8,
+          "cell": "w1"
+        }
+      ],
+      "last_lesson": false
+    },
+    {
+      "lesson": 7,
+      "key": "shooting_star",
+      "term": "shooting star",
+      "tested_in": [
+        "q5"
+      ],
+      "in_question": [
+        "q6"
+      ],
+      "reviewed_in": [
+        {
+          "lesson": 8,
+          "cell": "w1"
+        }
+      ],
+      "last_lesson": false
+    },
+    {
+      "lesson": 7,
+      "key": "meteorite",
+      "term": "meteorite",
+      "tested_in": [
+        "q2",
+        "q3"
+      ],
+      "in_question": [
+        "q4"
+      ],
+      "reviewed_in": [
+        {
+          "lesson": 8,
+          "cell": "w1"
+        }
+      ],
+      "last_lesson": false
+    },
+    {
+      "lesson": 8,
+      "key": "solar_eclipse",
+      "term": "solar eclipse",
+      "tested_in": [],
+      "in_question": [
+        "q1"
+      ],
+      "reviewed_in": [],
+      "last_lesson": true
+    },
+    {
+      "lesson": 8,
+      "key": "lunar_eclipse",
+      "term": "lunar eclipse",
+      "tested_in": [
+        "q2"
+      ],
+      "in_question": [
+        "q4",
+        "q5"
+      ],
+      "reviewed_in": [],
+      "last_lesson": true
+    },
+    {
+      "lesson": 8,
+      "key": "block",
+      "term": "block",
+      "tested_in": [],
+      "in_question": [
+        "q1"
+      ],
+      "reviewed_in": [],
+      "last_lesson": true
+    }
+  ],
+  "extra_words": [
+    {
+      "lesson": 1,
+      "key": "east",
+      "term": "east"
+    },
+    {
+      "lesson": 1,
+      "key": "west",
+      "term": "west"
+    },
+    {
+      "lesson": 2,
+      "key": "season",
+      "term": "season"
+    },
+    {
+      "lesson": 3,
+      "key": "glow",
+      "term": "glow"
+    },
+    {
+      "lesson": 4,
+      "key": "phase",
+      "term": "phase"
+    },
+    {
+      "lesson": 4,
+      "key": "moon_rock",
+      "term": "Moon rock"
+    },
+    {
+      "lesson": 5,
+      "key": "mercury",
+      "term": "Mercury"
+    },
+    {
+      "lesson": 5,
+      "key": "venus",
+      "term": "Venus"
+    },
+    {
+      "lesson": 5,
+      "key": "mars",
+      "term": "Mars"
+    },
+    {
+      "lesson": 6,
+      "key": "jupiter",
+      "term": "Jupiter"
+    },
+    {
+      "lesson": 6,
+      "key": "saturn",
+      "term": "Saturn"
+    },
+    {
+      "lesson": 6,
+      "key": "uranus",
+      "term": "Uranus"
+    },
+    {
+      "lesson": 6,
+      "key": "neptune",
+      "term": "Neptune"
+    },
+    {
+      "lesson": 7,
+      "key": "tail",
+      "term": "tail"
+    },
+    {
+      "lesson": 7,
+      "key": "meteor_shower",
+      "term": "meteor shower"
+    },
+    {
+      "lesson": 8,
+      "key": "shadow",
+      "term": "shadow"
+    },
+    {
+      "lesson": 8,
+      "key": "line_up",
+      "term": "line up"
+    }
+  ],
+  "template": {
+    "lessons": [
+      {
+        "lesson": 1,
+        "quiz_formats": [
+          "single_choice",
+          "fill_blank_bank",
+          "multi_choice",
+          "order_sequence",
+          "true_false",
+          "true_false"
+        ],
+        "warmup_formats": [
+          "true_false",
+          "single_choice",
+          "true_false"
+        ],
+        "warmup_distinct": 2,
+        "play": "build_tray",
+        "play_groups": 4,
+        "play_items": 9,
+        "q5_format": "true_false",
+        "q5_choices": 2,
+        "tier": 1,
+        "tier_source": "estimated",
+        "tier_play": null,
+        "tier_q5": 1
+      },
+      {
+        "lesson": 2,
+        "quiz_formats": [
+          "single_choice",
+          "fill_blank_bank",
+          "multi_choice",
+          "single_choice",
+          "true_false",
+          "true_false"
+        ],
+        "warmup_formats": [
+          "true_false",
+          "true_false"
+        ],
+        "warmup_distinct": 1,
+        "play": "build_tray",
+        "play_groups": 4,
+        "play_items": 9,
+        "q5_format": "true_false",
+        "q5_choices": 2,
+        "tier": 1,
+        "tier_source": "estimated",
+        "tier_play": null,
+        "tier_q5": 1
+      },
+      {
+        "lesson": 3,
+        "quiz_formats": [
+          "single_choice",
+          "fill_blank_bank",
+          "multi_choice",
+          "single_choice",
+          "order_sequence",
+          "true_false"
+        ],
+        "warmup_formats": [
+          "true_false",
+          "true_false",
+          "true_false"
+        ],
+        "warmup_distinct": 1,
+        "play": "build_tray",
+        "play_groups": 3,
+        "play_items": 8,
+        "q5_format": "order_sequence",
+        "q5_choices": 4,
+        "tier": 2,
+        "tier_source": "estimated",
+        "tier_play": null,
+        "tier_q5": 2
+      },
+      {
+        "lesson": 4,
+        "quiz_formats": [
+          "single_choice",
+          "fill_blank_bank",
+          "multi_choice",
+          "order_sequence",
+          "single_choice",
+          "true_false"
+        ],
+        "warmup_formats": [
+          "single_choice",
+          "true_false",
+          "true_false"
+        ],
+        "warmup_distinct": 2,
+        "play": "build_tray",
+        "play_groups": 4,
+        "play_items": 8,
+        "q5_format": "single_choice",
+        "q5_choices": 3,
+        "tier": 1,
+        "tier_source": "estimated",
+        "tier_play": null,
+        "tier_q5": 1
+      },
+      {
+        "lesson": 5,
+        "quiz_formats": [
+          "single_choice",
+          "fill_blank_bank",
+          "multi_choice",
+          "single_choice",
+          "single_choice",
+          "true_false"
+        ],
+        "warmup_formats": [
+          "true_false",
+          "single_choice",
+          "true_false"
+        ],
+        "warmup_distinct": 2,
+        "play": "build_tray",
+        "play_groups": 5,
+        "play_items": 7,
+        "q5_format": "single_choice",
+        "q5_choices": 3,
+        "tier": 1,
+        "tier_source": "estimated",
+        "tier_play": null,
+        "tier_q5": 1
+      },
+      {
+        "lesson": 6,
+        "quiz_formats": [
+          "single_choice",
+          "fill_blank_bank",
+          "multi_choice",
+          "order_sequence",
+          "picture_bar_chart",
+          "true_false"
+        ],
+        "warmup_formats": [
+          "true_false",
+          "single_choice",
+          "single_choice"
+        ],
+        "warmup_distinct": 2,
+        "play": "build_tray",
+        "play_groups": 5,
+        "play_items": 7,
+        "q5_format": "picture_bar_chart",
+        "q5_choices": 4,
+        "tier": 2,
+        "tier_source": "estimated",
+        "tier_play": null,
+        "tier_q5": 2
+      },
+      {
+        "lesson": 7,
+        "quiz_formats": [
+          "single_choice",
+          "fill_blank_bank",
+          "multi_choice",
+          "order_sequence",
+          "single_choice",
+          "true_false"
+        ],
+        "warmup_formats": [
+          "single_choice",
+          "fill_blank_bank",
+          "true_false"
+        ],
+        "warmup_distinct": 3,
+        "play": "build_tray",
+        "play_groups": 4,
+        "play_items": 9,
+        "q5_format": "single_choice",
+        "q5_choices": 3,
+        "tier": 1,
+        "tier_source": "estimated",
+        "tier_play": null,
+        "tier_q5": 1
+      },
+      {
+        "lesson": 8,
+        "quiz_formats": [
+          "single_choice",
+          "fill_blank_bank",
+          "multi_choice",
+          "single_choice",
+          "single_choice",
+          "true_false"
+        ],
+        "warmup_formats": [
+          "single_choice",
+          "true_false",
+          "single_choice"
+        ],
+        "warmup_distinct": 2,
+        "play": "build_tray",
+        "play_groups": 3,
+        "play_items": 7,
+        "q5_format": "single_choice",
+        "q5_choices": 3,
+        "tier": 1,
+        "tier_source": "estimated",
+        "tier_play": null,
+        "tier_q5": 1
+      }
+    ],
+    "allowed_formats": [
+      "single_choice",
+      "multi_choice",
+      "true_false",
+      "fill_blank_bank",
+      "order_sequence",
+      "picture_bar_chart"
+    ],
+    "unused_formats": [],
+    "same_sequence_pairs": [],
+    "play_types": [
+      "build_tray"
+    ],
+    "same_play_pairs": [
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        7,
+        8
+      ]
+    ],
+    "warmup_single_format_lessons": [
+      2,
+      3
+    ],
+    "tier_source": "estimated",
+    "tier_drops": [
+      [
+        3,
+        4
+      ],
+      [
+        6,
+        7
+      ]
+    ],
+    "tier_trend": "giảm"
+  },
+  "warnings": [
+    {
+      "code": "lp_dok1_only",
+      "key_point": "1.1",
+      "lesson": 1,
+      "message": "ý 1.1 chỉ được hỏi ở DOK 1 (1·q2) (có thể thêm: 1·play, 1·q6, 2·q6, 5·q2, 6·play, 6·q3, 6·q5, 7·q2 [?])"
+    },
+    {
+      "code": "lp_unasked",
+      "key_point": "1.3",
+      "lesson": 1,
+      "message": "ý 1.3 không được câu nào hỏi (có thể: 1·play, 1·q1, 1·q4, 1·q5, 1·q6, 2·play, 8·w2 [?]): \"The half facing the Sun has day. The other half has night.\""
+    },
+    {
+      "code": "lp_dok1_only",
+      "key_point": "2.1",
+      "lesson": 2,
+      "message": "ý 2.1 chỉ được hỏi ở DOK 1 (7·w2) (có thể thêm: 2·q2, 2·q6, 3·w1 [?])"
+    },
+    {
+      "code": "lp_dok1_only",
+      "key_point": "2.3",
+      "lesson": 2,
+      "message": "ý 2.3 chỉ được hỏi ở DOK 1 (2·q1) (có thể thêm: 2·q2, 2·q6, 3·w1, 5·q1, 5·q3, 5·q4, 6·w1, 6·q2, 6·q5, 6·q6 [?])"
+    },
+    {
+      "code": "lp_dok1_only",
+      "key_point": "3.1",
+      "lesson": 3,
+      "message": "ý 3.1 chỉ được hỏi ở DOK 1 (3·q2) (có thể thêm: 3·play, 3·q1, 3·q3, 3·q4, 3·q5, 3·q6, 4·w1, 5·q6, 7·q6, 8·w3 [?])"
+    },
+    {
+      "code": "lp_unasked",
+      "key_point": "3.2",
+      "lesson": 3,
+      "message": "ý 3.2 không được câu nào hỏi (có thể: 3·play, 3·q1, 3·q3, 3·q4, 3·q5, 3·q6, 4·w1, 5·q2, 5·q6, 7·q6, 8·w3 [?]): \"Other stars are suns, too. They look tiny because they are so far.\""
+    },
+    {
+      "code": "lp_unasked",
+      "key_point": "3.3",
+      "lesson": 3,
+      "message": "ý 3.3 không được câu nào hỏi (có thể: 3·play, 3·q1, 3·q3, 3·q4, 3·q5, 3·q6, 4·w1, 8·w3 [?]): \"The Sun is much bigger than Earth. About a hundred Earths fit across it.\""
+    },
+    {
+      "code": "lp_dok1_only",
+      "key_point": "4.1",
+      "lesson": 4,
+      "message": "ý 4.1 chỉ được hỏi ở DOK 1 (5·w1) (có thể thêm: 4·play, 4·q1, 4·q2, 4·q3, 4·q4, 4·q5, 4·q6 [?])"
+    },
+    {
+      "code": "lp_unasked",
+      "key_point": "4.2",
+      "lesson": 4,
+      "message": "ý 4.2 không được câu nào hỏi (có thể: 4·play, 4·q1, 4·q2, 4·q3, 4·q4, 4·q5, 4·q6 [?]): \"The Moon goes around Earth in about a month.\""
+    },
+    {
+      "code": "lp_unasked",
+      "key_point": "4.3",
+      "lesson": 4,
+      "message": "ý 4.3 không được câu nào hỏi (có thể: 4·play, 4·q1, 4·q2, 4·q3, 4·q4, 4·q5, 4·q6 [?]): \"Half of the Moon is always lit. We see more or less of that half.\""
+    },
+    {
+      "code": "lp_unasked",
+      "key_point": "5.1",
+      "lesson": 5,
+      "message": "ý 5.1 không được câu nào hỏi (có thể: 5·q1, 5·q2, 5·q3, 5·q4, 5·q5, 5·q6, 6·w1, 6·q6 [?]): \"Eight planets circle the Sun. None makes its own light.\""
+    },
+    {
+      "code": "lp_unasked",
+      "key_point": "5.2",
+      "lesson": 5,
+      "message": "ý 5.2 không được câu nào hỏi (có thể: 5·q1, 5·q3, 5·q4, 5·q5, 6·w1, 6·q6 [?]): \"The four nearest the Sun are rocky planets.\""
+    },
+    {
+      "code": "lp_unasked",
+      "key_point": "5.3",
+      "lesson": 5,
+      "message": "ý 5.3 không được câu nào hỏi (có thể: 5·q5 [?]): \"Only Earth has seas and living things.\""
+    },
+    {
+      "code": "lp_unasked",
+      "key_point": "6.1",
+      "lesson": 6,
+      "message": "ý 6.1 không được câu nào hỏi (có thể: 6·play, 6·q2, 6·q3, 6·q4, 6·q5 [?]): \"Past Mars are four giants, much bigger than Earth.\""
+    },
+    {
+      "code": "lp_unasked",
+      "key_point": "6.2",
+      "lesson": 6,
+      "message": "ý 6.2 không được câu nào hỏi (có thể: 6·q3 [?]): \"They are mostly gas and liquid, with no ground.\""
+    },
+    {
+      "code": "lp_dok1_only",
+      "key_point": "6.3",
+      "lesson": 6,
+      "message": "ý 6.3 chỉ được hỏi ở DOK 1 (6·q1, 7·w1) (có thể thêm: 6·play, 6·q2, 6·q4 [?])"
+    },
+    {
+      "code": "lp_dok1_only",
+      "key_point": "7.1",
+      "lesson": 7,
+      "message": "ý 7.1 chỉ được hỏi ở DOK 1 (8·w1) (có thể thêm: 7·play, 7·q1 [?])"
+    },
+    {
+      "code": "lp_dok1_only",
+      "key_point": "8.1",
+      "lesson": 8,
+      "message": "ý 8.1 chỉ được hỏi ở DOK 1 (8·q1) (có thể thêm: 8·play, 8·q3, 8·q5 [?])"
+    },
+    {
+      "code": "word_not_reviewed",
+      "lesson": 1,
+      "word": "sphere",
+      "message": "từ core \"sphere\" (bài 1) không được ôn ở bài sau"
+    },
+    {
+      "code": "word_untested",
+      "lesson": 1,
+      "word": "space",
+      "message": "từ core \"space\" (bài 1) không được kiểm ở bài 1"
+    },
+    {
+      "code": "word_untested",
+      "lesson": 1,
+      "word": "spin",
+      "message": "từ core \"spin\" (bài 1) không được kiểm ở bài 1 (chỉ có trong câu hỏi q3, q4)"
+    },
+    {
+      "code": "word_untested",
+      "lesson": 2,
+      "word": "orbit",
+      "message": "từ core \"orbit\" (bài 2) không được kiểm ở bài 2"
+    },
+    {
+      "code": "word_not_reviewed",
+      "lesson": 2,
+      "word": "year",
+      "message": "từ core \"year\" (bài 2) không được ôn ở bài sau"
+    },
+    {
+      "code": "word_untested",
+      "lesson": 2,
+      "word": "Solar System",
+      "message": "từ core \"Solar System\" (bài 2) không được kiểm ở bài 2 (chỉ có trong câu hỏi q1)"
+    },
+    {
+      "code": "word_not_reviewed",
+      "lesson": 3,
+      "word": "gas",
+      "message": "từ core \"gas\" (bài 3) không được ôn ở bài sau"
+    },
+    {
+      "code": "word_untested",
+      "lesson": 4,
+      "word": "new Moon",
+      "message": "từ core \"new Moon\" (bài 4) không được kiểm ở bài 4"
+    },
+    {
+      "code": "word_not_reviewed",
+      "lesson": 4,
+      "word": "new Moon",
+      "message": "từ core \"new Moon\" (bài 4) không được ôn ở bài sau"
+    },
+    {
+      "code": "word_untested",
+      "lesson": 5,
+      "word": "planet",
+      "message": "từ core \"planet\" (bài 5) không được kiểm ở bài 5 (chỉ có trong câu hỏi q1, q3, q4, q5)"
+    },
+    {
+      "code": "word_untested",
+      "lesson": 5,
+      "word": "rocky",
+      "message": "từ core \"rocky\" (bài 5) không được kiểm ở bài 5 (chỉ có trong câu hỏi q3)"
+    },
+    {
+      "code": "word_not_reviewed",
+      "lesson": 5,
+      "word": "rocky",
+      "message": "từ core \"rocky\" (bài 5) không được ôn ở bài sau"
+    },
+    {
+      "code": "word_not_reviewed",
+      "lesson": 5,
+      "word": "rust",
+      "message": "từ core \"rust\" (bài 5) không được ôn ở bài sau"
+    },
+    {
+      "code": "word_untested",
+      "lesson": 6,
+      "word": "dwarf planet",
+      "message": "từ core \"dwarf planet\" (bài 6) không được kiểm ở bài 6"
+    },
+    {
+      "code": "word_not_reviewed",
+      "lesson": 6,
+      "word": "dwarf planet",
+      "message": "từ core \"dwarf planet\" (bài 6) không được ôn ở bài sau"
+    },
+    {
+      "code": "word_untested",
+      "lesson": 8,
+      "word": "solar eclipse",
+      "message": "từ core \"solar eclipse\" (bài 8) không được kiểm ở bài 8 (chỉ có trong câu hỏi q1)"
+    },
+    {
+      "code": "word_untested",
+      "lesson": 8,
+      "word": "block",
+      "message": "từ core \"block\" (bài 8) không được kiểm ở bài 8 (chỉ có trong câu hỏi q1)"
+    },
+    {
+      "code": "topic_play_repeat",
+      "lesson": 2,
+      "message": "bài 1 và bài 2 cùng dạng Chơi build_tray (R2)"
+    },
+    {
+      "code": "topic_play_repeat",
+      "lesson": 3,
+      "message": "bài 2 và bài 3 cùng dạng Chơi build_tray (R2)"
+    },
+    {
+      "code": "topic_play_repeat",
+      "lesson": 4,
+      "message": "bài 3 và bài 4 cùng dạng Chơi build_tray (R2)"
+    },
+    {
+      "code": "topic_play_repeat",
+      "lesson": 5,
+      "message": "bài 4 và bài 5 cùng dạng Chơi build_tray (R2)"
+    },
+    {
+      "code": "topic_play_repeat",
+      "lesson": 6,
+      "message": "bài 5 và bài 6 cùng dạng Chơi build_tray (R2)"
+    },
+    {
+      "code": "topic_play_repeat",
+      "lesson": 7,
+      "message": "bài 6 và bài 7 cùng dạng Chơi build_tray (R2)"
+    },
+    {
+      "code": "topic_play_repeat",
+      "lesson": 8,
+      "message": "bài 7 và bài 8 cùng dạng Chơi build_tray (R2)"
+    },
+    {
+      "code": "play_legacy_tray",
+      "message": "8 bài Chơi còn là khay cũ (build_tray, chờ SK-079): bài 1, 2, 3, 4, 5, 6, 7, 8"
+    },
+    {
+      "code": "warmup_same_format",
+      "lesson": 2,
+      "message": "bài 2: Khởi động chỉ một dạng (TF) (R5)"
+    },
+    {
+      "code": "warmup_same_format",
+      "lesson": 3,
+      "message": "bài 3: Khởi động chỉ một dạng (TF) (R5)"
+    },
+    {
+      "code": "topic_curve_drop",
+      "lesson": 4,
+      "message": "bậc giảm từ bài 3 (2) sang bài 4 (1) (R1)"
+    },
+    {
+      "code": "topic_curve_drop",
+      "lesson": 7,
+      "message": "bậc giảm từ bài 6 (2) sang bài 7 (1) (R1)"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 1,
+      "cell": "play",
+      "message": "1·play: không chắc ý chính nào (hoà điểm: 1.2, 1.3) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 1,
+      "cell": "q1",
+      "message": "1·q1: không chắc ý chính nào (cách ý kế dưới 2 điểm: 1.3, 1.2) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 1,
+      "cell": "q4",
+      "message": "1·q4: không chắc ý chính nào (cách ý kế dưới 2 điểm: 1.3, 1.2) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 1,
+      "cell": "q5",
+      "message": "1·q5: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 1,
+      "cell": "q6",
+      "message": "1·q6: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 2,
+      "cell": "play",
+      "message": "2·play: không chắc ý chính nào (cách ý kế dưới 2 điểm: 2.2, 1.2) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 2,
+      "cell": "q2",
+      "message": "2·q2: không chắc ý chính nào (hoà điểm: 2.1, 2.2, 2.3) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 2,
+      "cell": "q3",
+      "message": "2·q3: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 2,
+      "cell": "q4",
+      "message": "2·q4: không chắc ý chính nào (không chung từ nào với ý chính) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 2,
+      "cell": "q6",
+      "message": "2·q6: không chắc ý chính nào (hoà điểm: 2.1, 2.3) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 3,
+      "cell": "w1",
+      "message": "3·w1: không chắc ý chính nào (hoà điểm: 2.1, 2.3) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 3,
+      "cell": "play",
+      "message": "3·play: không chắc ý chính nào (hoà điểm: 3.1, 3.2) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 3,
+      "cell": "q1",
+      "message": "3·q1: không chắc ý chính nào (hoà điểm: 3.1, 3.2) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 3,
+      "cell": "q3",
+      "message": "3·q3: không chắc ý chính nào (hoà điểm: 3.1, 3.2) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 3,
+      "cell": "q4",
+      "message": "3·q4: không chắc ý chính nào (hoà điểm: 3.2, 3.3) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 3,
+      "cell": "q5",
+      "message": "3·q5: không chắc ý chính nào (cách ý kế dưới 2 điểm: 3.3, 3.1) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 3,
+      "cell": "q6",
+      "message": "3·q6: không chắc ý chính nào (cách ý kế dưới 2 điểm: 3.2, 3.1) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 4,
+      "cell": "w1",
+      "message": "4·w1: không chắc ý chính nào (hoà điểm: 3.1, 3.2, 3.3) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 4,
+      "cell": "play",
+      "message": "4·play: không chắc ý chính nào (cách ý kế dưới 2 điểm: 4.1, 4.3) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 4,
+      "cell": "q1",
+      "message": "4·q1: không chắc ý chính nào (cách ý kế dưới 2 điểm: 4.1, 4.2) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 4,
+      "cell": "q2",
+      "message": "4·q2: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 4,
+      "cell": "q3",
+      "message": "4·q3: không chắc ý chính nào (hoà điểm: 4.2, 4.3) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 4,
+      "cell": "q4",
+      "message": "4·q4: không chắc ý chính nào (cách ý kế dưới 2 điểm: 4.3, 4.1) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 4,
+      "cell": "q5",
+      "message": "4·q5: không chắc ý chính nào (hoà điểm: 4.2, 4.3) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 4,
+      "cell": "q6",
+      "message": "4·q6: không chắc ý chính nào (cách ý kế dưới 2 điểm: 4.2, 4.1) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 5,
+      "cell": "q1",
+      "message": "5·q1: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 5,
+      "cell": "q2",
+      "message": "5·q2: không chắc ý chính nào (cách ý kế dưới 2 điểm: 3.2, 1.1) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 5,
+      "cell": "q3",
+      "message": "5·q3: không chắc ý chính nào (cách ý kế dưới 2 điểm: 5.2, 5.1) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 5,
+      "cell": "q4",
+      "message": "5·q4: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 5,
+      "cell": "q5",
+      "message": "5·q5: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 5,
+      "cell": "q6",
+      "message": "5·q6: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 6,
+      "cell": "w1",
+      "message": "6·w1: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 6,
+      "cell": "play",
+      "message": "6·play: không chắc ý chính nào (cách ý kế dưới 2 điểm: 6.1, 6.3) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 6,
+      "cell": "q2",
+      "message": "6·q2: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 6,
+      "cell": "q3",
+      "message": "6·q3: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 6,
+      "cell": "q4",
+      "message": "6·q4: không chắc ý chính nào (cách ý kế dưới 2 điểm: 6.3, 6.1) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 6,
+      "cell": "q5",
+      "message": "6·q5: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 6,
+      "cell": "q6",
+      "message": "6·q6: không chắc ý chính nào (cách ý kế dưới 2 điểm: 5.1, 2.3) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 7,
+      "cell": "play",
+      "message": "7·play: không chắc ý chính nào (cách ý kế dưới 2 điểm: 7.1, 7.2) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 7,
+      "cell": "q1",
+      "message": "7·q1: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 7,
+      "cell": "q2",
+      "message": "7·q2: không chắc ý chính nào (cách ý kế dưới 2 điểm: 7.3, 7.2) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 7,
+      "cell": "q3",
+      "message": "7·q3: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 7,
+      "cell": "q6",
+      "message": "7·q6: không chắc ý chính nào (cách ý kế dưới 2 điểm: 7.2, 3.1) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 8,
+      "cell": "w2",
+      "message": "8·w2: không chắc ý chính nào (hoà điểm: 1.2, 1.3) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 8,
+      "cell": "w3",
+      "message": "8·w3: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 8,
+      "cell": "play",
+      "message": "8·play: không chắc ý chính nào (cách ý kế dưới 2 điểm: 8.1, 8.2) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 8,
+      "cell": "q3",
+      "message": "8·q3: không chắc ý chính nào (cách ý kế dưới 2 điểm: 8.1, 8.2) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 8,
+      "cell": "q5",
+      "message": "8·q5: không chắc ý chính nào (cách ý kế dưới 2 điểm: 8.2, 8.1) [?]"
+    }
+  ],
+  "counts": {
+    "lessons": 8,
+    "key_points": 24,
+    "key_points_unasked": 10,
+    "key_points_dok1_only": 8,
+    "key_points_over_asked": 0,
+    "core_words": 24,
+    "core_untested": 10,
+    "core_untested_in_question": 6,
+    "core_not_reviewed": 7,
+    "same_sequence_pairs": 0,
+    "play_types": 1,
+    "same_play_pairs": 7,
+    "legacy_tray_lessons": 8,
+    "warmup_single_format_lessons": 2,
+    "tier_trend": "giảm",
+    "unsure_cells": 48,
+    "cells": 79
+  }
+}

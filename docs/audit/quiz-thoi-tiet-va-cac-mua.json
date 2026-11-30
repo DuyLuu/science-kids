@@ -1,0 +1,4045 @@
+{
+  "format": "quiz-audit/1",
+  "generated_at": "2026-11-29 02:07",
+  "command": "quiz audit --all",
+  "topic": {
+    "slug": "thoi-tiet-va-cac-mua",
+    "dir": "content/explorer/thoi-tiet-va-cac-mua",
+    "file": "content/explorer/thoi-tiet-va-cac-mua/_topic.md",
+    "title_en": "Weather and seasons",
+    "age_group": "explorer",
+    "archived": false
+  },
+  "lessons": [
+    {
+      "n": 1,
+      "file": "01-thoi-tiet-hom-nay.md",
+      "slug": "thoi-tiet-hom-nay",
+      "title_en": "Weather today",
+      "key_points": [
+        "The weather can be sunny, cloudy or rainy.",
+        "Some days are hot. Some days are cold.",
+        "We dress for the weather."
+      ],
+      "vocab": [
+        {
+          "key": "weather",
+          "tier": "core",
+          "term_en": "weather"
+        },
+        {
+          "key": "sunny",
+          "tier": "core",
+          "term_en": "sunny"
+        },
+        {
+          "key": "rainy",
+          "tier": "core",
+          "term_en": "rainy"
+        },
+        {
+          "key": "cloudy",
+          "tier": "extra",
+          "term_en": "cloudy"
+        },
+        {
+          "key": "raincoat",
+          "tier": "extra",
+          "term_en": "raincoat"
+        }
+      ],
+      "cells": [
+        "w1",
+        "w2",
+        "play",
+        "q1",
+        "q2",
+        "q3",
+        "q4",
+        "q5",
+        "q6"
+      ]
+    },
+    {
+      "n": 2,
+      "file": "02-mua-xuan-va-mua-he.md",
+      "slug": "mua-xuan-va-mua-he",
+      "title_en": "Spring and summer",
+      "key_points": [
+        "Some places have four seasons a year.",
+        "Spring gets warmer. Many trees bloom.",
+        "Summer is hot. Summer days are long."
+      ],
+      "vocab": [
+        {
+          "key": "season",
+          "tier": "core",
+          "term_en": "season"
+        },
+        {
+          "key": "spring",
+          "tier": "core",
+          "term_en": "spring"
+        },
+        {
+          "key": "summer",
+          "tier": "core",
+          "term_en": "summer"
+        },
+        {
+          "key": "flower",
+          "tier": "extra",
+          "term_en": "flower"
+        },
+        {
+          "key": "cicada",
+          "tier": "extra",
+          "term_en": "cicada"
+        }
+      ],
+      "cells": [
+        "w1",
+        "w2",
+        "play",
+        "q1",
+        "q2",
+        "q3",
+        "q4",
+        "q5",
+        "q6"
+      ]
+    },
+    {
+      "n": 3,
+      "file": "03-mua-thu-va-mua-dong.md",
+      "slug": "mua-thu-va-mua-dong",
+      "title_en": "Autumn and winter",
+      "key_points": [
+        "Autumn is cool. Some leaves turn yellow.",
+        "Winter is cold. We wear warm clothes.",
+        "Winter days are short. It gets dark early."
+      ],
+      "vocab": [
+        {
+          "key": "autumn",
+          "tier": "core",
+          "term_en": "autumn"
+        },
+        {
+          "key": "winter",
+          "tier": "core",
+          "term_en": "winter"
+        },
+        {
+          "key": "cool",
+          "tier": "extra",
+          "term_en": "cool"
+        },
+        {
+          "key": "coat",
+          "tier": "extra",
+          "term_en": "coat"
+        },
+        {
+          "key": "scarf",
+          "tier": "extra",
+          "term_en": "scarf"
+        }
+      ],
+      "cells": [
+        "w1",
+        "w2",
+        "play",
+        "q1",
+        "q2",
+        "q3",
+        "q4",
+        "q5",
+        "q6"
+      ]
+    },
+    {
+      "n": 4,
+      "file": "04-mua-mua-va-mua-kho.md",
+      "slug": "mua-mua-va-mua-kho",
+      "title_en": "Rainy and dry seasons",
+      "key_points": [
+        "Some warm places have rainy and dry seasons.",
+        "Dark clouds often bring rain in the afternoon.",
+        "The dry season is sunny, with little rain."
+      ],
+      "vocab": [
+        {
+          "key": "rainy_season",
+          "tier": "core",
+          "term_en": "rainy season"
+        },
+        {
+          "key": "dry_season",
+          "tier": "core",
+          "term_en": "dry season"
+        },
+        {
+          "key": "puddle",
+          "tier": "extra",
+          "term_en": "puddle"
+        },
+        {
+          "key": "dark_cloud",
+          "tier": "extra",
+          "term_en": "dark cloud"
+        }
+      ],
+      "cells": [
+        "w1",
+        "w2",
+        "play",
+        "q1",
+        "q2",
+        "q3",
+        "q4",
+        "q5",
+        "q6"
+      ]
+    },
+    {
+      "n": 5,
+      "file": "05-muoi-hai-thang.md",
+      "slug": "muoi-hai-thang",
+      "title_en": "Twelve months",
+      "key_points": [
+        "A year has twelve months.",
+        "After December, the year starts again.",
+        "Special times, like summer holidays, come every year."
+      ],
+      "vocab": [
+        {
+          "key": "month",
+          "tier": "core",
+          "term_en": "month"
+        },
+        {
+          "key": "year",
+          "tier": "core",
+          "term_en": "year"
+        },
+        {
+          "key": "holiday",
+          "tier": "extra",
+          "term_en": "holiday"
+        },
+        {
+          "key": "festival",
+          "tier": "extra",
+          "term_en": "festival"
+        }
+      ],
+      "cells": [
+        "w1",
+        "w2",
+        "play",
+        "q1",
+        "q2",
+        "q3",
+        "q4",
+        "q5",
+        "q6"
+      ]
+    },
+    {
+      "n": 6,
+      "file": "06-mua-lai-ve.md",
+      "slug": "mua-lai-ve",
+      "title_en": "Seasons come back",
+      "key_points": [
+        "The weather changes with the seasons.",
+        "The seasons come back every year.",
+        "We dress for hot days and cold days."
+      ],
+      "vocab": [
+        {
+          "key": "change",
+          "tier": "core",
+          "term_en": "change"
+        },
+        {
+          "key": "warm",
+          "tier": "core",
+          "term_en": "warm"
+        },
+        {
+          "key": "clothes",
+          "tier": "extra",
+          "term_en": "clothes"
+        },
+        {
+          "key": "t_shirt",
+          "tier": "extra",
+          "term_en": "T-shirt"
+        }
+      ],
+      "cells": [
+        "w1",
+        "w2",
+        "w3",
+        "play",
+        "q1",
+        "q2",
+        "q3",
+        "q4",
+        "q5",
+        "q6"
+      ]
+    }
+  ],
+  "skipped_lessons": [],
+  "cells": [
+    {
+      "lesson": 1,
+      "cell": "w1",
+      "kind": "warmup",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "noi-song-tren-trai-dat/bac-cuc",
+        "same_topic": false,
+        "lesson_n": null
+      },
+      "misconception": null,
+      "question_en": "Which place is very cold?",
+      "answer_en": [
+        "sea ice"
+      ],
+      "labels_en": [
+        "sea ice",
+        "Sahara"
+      ],
+      "explanation_en": "Yes! The Arctic is icy and very cold.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "1·w1",
+      "match": {
+        "key_point": null,
+        "score": 0,
+        "status": "outside",
+        "reason": "ôn chủ đề khác: noi-song-tren-trai-dat/bac-cuc",
+        "shared": [],
+        "candidates": []
+      }
+    },
+    {
+      "lesson": 1,
+      "cell": "w2",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "goi-ten-va-nhom-dong-vat/chim-va-bo-sat",
+        "same_topic": false,
+        "lesson_n": null
+      },
+      "misconception": null,
+      "question_en": "A penguin flies high in the sky.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "A penguin uses its wings to swim.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "1·w2",
+      "match": {
+        "key_point": null,
+        "score": 0,
+        "status": "outside",
+        "reason": "ôn chủ đề khác: goi-ten-va-nhom-dong-vat/chim-va-bo-sat",
+        "shared": [],
+        "candidates": []
+      }
+    },
+    {
+      "lesson": 1,
+      "cell": "play",
+      "kind": "play",
+      "format": "sort_into_groups",
+      "dok": null,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Put each thing in its basket.",
+      "answer_en": [
+        "Sunny",
+        "Rainy",
+        "Cold"
+      ],
+      "labels_en": [
+        "Sunny",
+        "Rainy",
+        "Cold",
+        "Conical hat",
+        "Raincoat",
+        "T-shirt",
+        "Rubber boots",
+        "Scarf"
+      ],
+      "explanation_en": "",
+      "choice_count": 5,
+      "group_count": 3,
+      "cell_id": "1·play",
+      "match": {
+        "key_point": "1.1",
+        "score": 3,
+        "shared": [
+          "sunny",
+          "rainy"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.1",
+            "score": 3
+          },
+          {
+            "key_point": "1.2",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 1.1, 1.2"
+      }
+    },
+    {
+      "lesson": 1,
+      "cell": "q1",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "What do we wear on rainy days?",
+      "answer_en": [
+        "raincoat"
+      ],
+      "labels_en": [
+        "warm coat",
+        "raincoat",
+        "T-shirt"
+      ],
+      "explanation_en": "Yes! A raincoat keeps the rain off.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "1·q1",
+      "match": {
+        "key_point": "1.1",
+        "score": 2,
+        "shared": [
+          "rainy"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.1",
+            "score": 2
+          },
+          {
+            "key_point": "1.2",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "1.1",
+          "score": 2,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 1,
+      "cell": "q2",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Sunny days are often hot.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Yes! So we wear a hat outside.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "1·q2",
+      "match": {
+        "key_point": "1.2",
+        "score": 3,
+        "shared": [
+          "day",
+          "hot"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.2",
+            "score": 3
+          },
+          {
+            "key_point": "1.1",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 1.2, 1.1",
+        "hint": {
+          "key_point": "1.2",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 1,
+      "cell": "q3",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which picture shows a rainy day?",
+      "answer_en": [
+        "heavy rain"
+      ],
+      "labels_en": [
+        "sunny sky",
+        "cloudy sky",
+        "heavy rain"
+      ],
+      "explanation_en": "Yes! Heavy rain is falling there.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "1·q3",
+      "match": {
+        "key_point": "1.1",
+        "score": 2,
+        "shared": [
+          "rainy"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.1",
+            "score": 2
+          },
+          {
+            "key_point": "1.2",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "1.1",
+          "score": 2,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 1,
+      "cell": "q4",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which day is best for drying clothes?",
+      "answer_en": [
+        "sunny day"
+      ],
+      "labels_en": [
+        "rainy day",
+        "sunny day"
+      ],
+      "explanation_en": "Yes! Warm sunshine dries clothes fast.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "1·q4",
+      "match": {
+        "key_point": "1.1",
+        "score": 2,
+        "shared": [
+          "sunny"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.1",
+            "score": 2
+          },
+          {
+            "key_point": "1.2",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "1.1",
+          "score": 2,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 1,
+      "cell": "q5",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "A scarf is good for a hot day.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "A scarf keeps us warm on cold days.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "1·q5",
+      "match": {
+        "key_point": "1.2",
+        "score": 3,
+        "shared": [
+          "day",
+          "hot"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.2",
+            "score": 3
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 1,
+      "cell": "q6",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": "sun_gone_when_cloudy",
+      "question_en": "On cloudy days, the Sun goes away.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "The Sun is still there, behind the clouds.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "1·q6",
+      "match": {
+        "key_point": "1.1",
+        "score": 2,
+        "shared": [
+          "cloudy"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.1",
+            "score": 2
+          },
+          {
+            "key_point": "1.2",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "1.1",
+          "score": 2,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 2,
+      "cell": "w1",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "thoi-tiet-va-cac-mua/thoi-tiet-hom-nay",
+        "same_topic": true,
+        "lesson_n": 1
+      },
+      "misconception": null,
+      "question_en": "Clouds can hide the Sun.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Yes! The Sun is still behind them.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "2·w1",
+      "match": {
+        "key_point": null,
+        "score": 0,
+        "status": "unsure",
+        "reason": "không chung từ nào với ý chính",
+        "shared": [],
+        "candidates": [],
+        "hint": {
+          "key_point": null,
+          "score": 0,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 2,
+      "cell": "w2",
+      "kind": "warmup",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "sinh-vat-song-o-dau/noi-song-cua-cay",
+        "same_topic": false,
+        "lesson_n": null
+      },
+      "misconception": null,
+      "question_en": "Where does a lotus grow?",
+      "answer_en": [
+        "pond"
+      ],
+      "labels_en": [
+        "sand hills",
+        "pond"
+      ],
+      "explanation_en": "Yes! Its roots grow in the mud.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "2·w2",
+      "match": {
+        "key_point": null,
+        "score": 0,
+        "status": "outside",
+        "reason": "ôn chủ đề khác: sinh-vat-song-o-dau/noi-song-cua-cay",
+        "shared": [],
+        "candidates": []
+      }
+    },
+    {
+      "lesson": 2,
+      "cell": "play",
+      "kind": "play",
+      "format": "sort_into_groups",
+      "dok": null,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Put each picture in its basket.",
+      "answer_en": [
+        "Spring",
+        "Summer"
+      ],
+      "labels_en": [
+        "Spring",
+        "Summer",
+        "Banh chung",
+        "Flame tree flowers",
+        "Lotus",
+        "Cicada"
+      ],
+      "explanation_en": "",
+      "choice_count": 4,
+      "group_count": 2,
+      "cell_id": "2·play",
+      "match": {
+        "key_point": "2.2",
+        "score": 3,
+        "shared": [
+          "spr",
+          "tre"
+        ],
+        "candidates": [
+          {
+            "key_point": "2.2",
+            "score": 3
+          },
+          {
+            "key_point": "2.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 2.2, 2.3"
+      }
+    },
+    {
+      "lesson": 2,
+      "cell": "q1",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which flower blooms at Tet?",
+      "answer_en": [
+        "peach blossom"
+      ],
+      "labels_en": [
+        "flame tree flowers",
+        "peach blossom",
+        "lotus"
+      ],
+      "explanation_en": "Yes! Peach blossoms tell us spring is here.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "2·q1",
+      "match": {
+        "key_point": "2.2",
+        "score": 2,
+        "shared": [
+          "bloom"
+        ],
+        "candidates": [
+          {
+            "key_point": "2.2",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "2.2",
+          "score": 3,
+          "sure": true
+        }
+      }
+    },
+    {
+      "lesson": 2,
+      "cell": "q2",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "In summer, lotus flowers open in ponds.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Yes! Lotus and flame trees bloom in summer.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "2·q2",
+      "match": {
+        "key_point": "2.3",
+        "score": 2,
+        "shared": [
+          "summer"
+        ],
+        "candidates": [
+          {
+            "key_point": "2.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "2.2",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 2,
+      "cell": "q3",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which picture shows new leaves?",
+      "answer_en": [
+        "new leaves"
+      ],
+      "labels_en": [
+        "yellow leaf",
+        "dry leaf",
+        "new leaves"
+      ],
+      "explanation_en": "Yes! New leaves are small and light green.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "2·q3",
+      "match": {
+        "key_point": null,
+        "score": 0,
+        "status": "unsure",
+        "reason": "không chung từ nào với ý chính",
+        "shared": [],
+        "candidates": [],
+        "hint": {
+          "key_point": null,
+          "score": 0,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 2,
+      "cell": "q4",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "What do you need on summer days?",
+      "answer_en": [
+        "conical hat"
+      ],
+      "labels_en": [
+        "scarf",
+        "warm coat",
+        "conical hat"
+      ],
+      "explanation_en": "Yes! A hat gives you shade.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "2·q4",
+      "match": {
+        "key_point": "2.3",
+        "score": 3,
+        "shared": [
+          "summer",
+          "day"
+        ],
+        "candidates": [
+          {
+            "key_point": "2.3",
+            "score": 3
+          },
+          {
+            "key_point": "1.2",
+            "score": 1
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 2,
+      "cell": "q5",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "It is Tet. Which season is it?",
+      "answer_en": [
+        "spring"
+      ],
+      "labels_en": [
+        "summer",
+        "spring",
+        "winter"
+      ],
+      "explanation_en": "Yes! Tet comes in spring, with new leaves.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "2·q5",
+      "match": {
+        "key_point": "2.1",
+        "score": 2,
+        "shared": [
+          "season"
+        ],
+        "candidates": [
+          {
+            "key_point": "2.1",
+            "score": 2
+          },
+          {
+            "key_point": "2.2",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "2.1",
+          "score": 2,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 2,
+      "cell": "q6",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": "flowers_only_in_spring",
+      "question_en": "Flowers bloom only in spring.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Flame tree flowers bloom in summer.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "2·q6",
+      "match": {
+        "key_point": "2.2",
+        "score": 3,
+        "shared": [
+          "spr",
+          "bloom"
+        ],
+        "candidates": [
+          {
+            "key_point": "2.2",
+            "score": 3
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 3,
+      "cell": "w1",
+      "kind": "warmup",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "thoi-tiet-va-cac-mua/mua-xuan-va-mua-he",
+        "same_topic": true,
+        "lesson_n": 2
+      },
+      "misconception": null,
+      "question_en": "Which flower blooms in summer?",
+      "answer_en": [
+        "flame tree"
+      ],
+      "labels_en": [
+        "flame tree",
+        "peach blossom"
+      ],
+      "explanation_en": "Yes! Students call it the school flower.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "3·w1",
+      "match": {
+        "key_point": "2.2",
+        "score": 3,
+        "shared": [
+          "tre",
+          "bloom"
+        ],
+        "candidates": [
+          {
+            "key_point": "2.2",
+            "score": 3
+          },
+          {
+            "key_point": "2.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 2.2, 2.3",
+        "hint": {
+          "key_point": "2.2",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 3,
+      "cell": "w2",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "sinh-vat-song-o-dau/dang-song-da-chet-chua-tung-song",
+        "same_topic": false,
+        "lesson_n": null
+      },
+      "misconception": null,
+      "question_en": "A yellow leaf was once green.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Yes! Old leaves turn yellow, then fall.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "3·w2",
+      "match": {
+        "key_point": null,
+        "score": 0,
+        "status": "outside",
+        "reason": "ôn chủ đề khác: sinh-vat-song-o-dau/dang-song-da-chet-chua-tung-song",
+        "shared": [],
+        "candidates": []
+      }
+    },
+    {
+      "lesson": 3,
+      "cell": "play",
+      "kind": "play",
+      "format": "sort_into_groups",
+      "dok": null,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Put each thing in its basket.",
+      "answer_en": [
+        "Cold days",
+        "Hot days"
+      ],
+      "labels_en": [
+        "Cold days",
+        "Hot days",
+        "Wool hat",
+        "Conical hat",
+        "Scarf",
+        "Hand fan",
+        "Quilt",
+        "T-shirt"
+      ],
+      "explanation_en": "",
+      "choice_count": 6,
+      "group_count": 2,
+      "cell_id": "3·play",
+      "match": {
+        "key_point": "1.2",
+        "score": 3,
+        "shared": [
+          "day",
+          "hot",
+          "cold"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.2",
+            "score": 3
+          },
+          {
+            "key_point": "3.2",
+            "score": 2
+          },
+          {
+            "key_point": "3.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 1.2, 3.2"
+      }
+    },
+    {
+      "lesson": 3,
+      "cell": "q1",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which one is a sign of winter?",
+      "answer_en": [
+        "red leaves"
+      ],
+      "labels_en": [
+        "flame tree",
+        "red leaves",
+        "cicada"
+      ],
+      "explanation_en": "Yes! Then the red leaves fall.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "3·q1",
+      "match": {
+        "key_point": "3.1",
+        "score": 2,
+        "shared": [
+          "leav"
+        ],
+        "candidates": [
+          {
+            "key_point": "3.1",
+            "score": 2
+          },
+          {
+            "key_point": "3.2",
+            "score": 2
+          },
+          {
+            "key_point": "3.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "3.1",
+          "score": 2,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 3,
+      "cell": "q2",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Some leaves turn yellow in autumn.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Yes! Autumn skies are clear and blue, too.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "3·q2",
+      "match": {
+        "key_point": "3.1",
+        "score": 5,
+        "shared": [
+          "autumn",
+          "leav",
+          "turn",
+          "yellow"
+        ],
+        "candidates": [
+          {
+            "key_point": "3.1",
+            "score": 5
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 3,
+      "cell": "q3",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Winter days are long.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Winter days are short. It gets dark early.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "3·q3",
+      "match": {
+        "key_point": "3.3",
+        "score": 3,
+        "shared": [
+          "winter",
+          "day"
+        ],
+        "candidates": [
+          {
+            "key_point": "3.3",
+            "score": 3
+          },
+          {
+            "key_point": "3.2",
+            "score": 2
+          },
+          {
+            "key_point": "2.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 3.3, 3.2",
+        "hint": {
+          "key_point": "3.3",
+          "score": 7,
+          "sure": true
+        }
+      }
+    },
+    {
+      "lesson": 3,
+      "cell": "q4",
+      "kind": "quiz",
+      "format": "order_sequence",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Spring comes first. Put them in order.",
+      "answer_en": [
+        "yellow leaf",
+        "peach blossom",
+        "flame tree"
+      ],
+      "labels_en": [
+        "yellow leaf",
+        "peach blossom",
+        "flame tree"
+      ],
+      "explanation_en": "Yes! After autumn, winter comes.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "3·q4",
+      "match": {
+        "key_point": "3.1",
+        "score": 2,
+        "shared": [
+          "yellow"
+        ],
+        "candidates": [
+          {
+            "key_point": "3.1",
+            "score": 2
+          },
+          {
+            "key_point": "2.2",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "3.1",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 3,
+      "cell": "q5",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Red leaves, foggy mornings. Which season is it?",
+      "answer_en": [
+        "winter"
+      ],
+      "labels_en": [
+        "summer",
+        "spring",
+        "winter"
+      ],
+      "explanation_en": "Yes! We wear warm coats in winter.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "3·q5",
+      "match": {
+        "key_point": "3.1",
+        "score": 2,
+        "shared": [
+          "leav"
+        ],
+        "candidates": [
+          {
+            "key_point": "3.1",
+            "score": 2
+          },
+          {
+            "key_point": "3.2",
+            "score": 2
+          },
+          {
+            "key_point": "3.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "3.2",
+          "score": 4,
+          "sure": true
+        }
+      }
+    },
+    {
+      "lesson": 3,
+      "cell": "q6",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": "winter_means_snow",
+      "question_en": "Winter always brings snow.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Many places have cold winters with no snow.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "3·q6",
+      "match": {
+        "key_point": "3.2",
+        "score": 2,
+        "shared": [
+          "winter"
+        ],
+        "candidates": [
+          {
+            "key_point": "3.2",
+            "score": 2
+          },
+          {
+            "key_point": "3.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "3.2",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 4,
+      "cell": "w1",
+      "kind": "warmup",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "thoi-tiet-va-cac-mua/mua-thu-va-mua-dong",
+        "same_topic": true,
+        "lesson_n": 3
+      },
+      "misconception": null,
+      "question_en": "Which one keeps you warm in winter?",
+      "answer_en": [
+        "scarf"
+      ],
+      "labels_en": [
+        "conical hat",
+        "scarf"
+      ],
+      "explanation_en": "Yes! You wrap it around your neck.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "4·w1",
+      "match": {
+        "key_point": "3.2",
+        "score": 3,
+        "shared": [
+          "winter",
+          "warm"
+        ],
+        "candidates": [
+          {
+            "key_point": "3.2",
+            "score": 3
+          },
+          {
+            "key_point": "3.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 3.2, 3.3",
+        "hint": {
+          "key_point": "3.2",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 4,
+      "cell": "w2",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "noi-song-tren-trai-dat/dong-co-xavan",
+        "same_topic": false,
+        "lesson_n": null
+      },
+      "misconception": null,
+      "question_en": "Savanna grass turns yellow in the dry season.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Yes! With rain, it turns green again.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "4·w2",
+      "match": {
+        "key_point": null,
+        "score": 0,
+        "status": "outside",
+        "reason": "ôn chủ đề khác: noi-song-tren-trai-dat/dong-co-xavan",
+        "shared": [],
+        "candidates": []
+      }
+    },
+    {
+      "lesson": 4,
+      "cell": "play",
+      "kind": "play",
+      "format": "sort_into_groups",
+      "dok": null,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Put each thing in its basket.",
+      "answer_en": [
+        "Dry season",
+        "Rainy season"
+      ],
+      "labels_en": [
+        "Dry season",
+        "Rainy season",
+        "Conical hat",
+        "Raincoat",
+        "Watering can",
+        "Rubber boots"
+      ],
+      "explanation_en": "",
+      "choice_count": 4,
+      "group_count": 2,
+      "cell_id": "4·play",
+      "match": {
+        "key_point": "4.1",
+        "score": 4,
+        "shared": [
+          "rainy",
+          "dry",
+          "season"
+        ],
+        "candidates": [
+          {
+            "key_point": "4.1",
+            "score": 4
+          },
+          {
+            "key_point": "4.3",
+            "score": 3
+          },
+          {
+            "key_point": "1.1",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 4.1, 4.3"
+      }
+    },
+    {
+      "lesson": 4,
+      "cell": "q1",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "What do you bring in the rainy season?",
+      "answer_en": [
+        "raincoat"
+      ],
+      "labels_en": [
+        "scarf",
+        "raincoat",
+        "watering can"
+      ],
+      "explanation_en": "Yes! A raincoat keeps you dry.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "4·q1",
+      "match": {
+        "key_point": "4.1",
+        "score": 3,
+        "shared": [
+          "rainy",
+          "season"
+        ],
+        "candidates": [
+          {
+            "key_point": "4.1",
+            "score": 3
+          },
+          {
+            "key_point": "4.2",
+            "score": 2
+          },
+          {
+            "key_point": "4.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 4.1, 4.2",
+        "hint": {
+          "key_point": "4.1",
+          "score": 4,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 4,
+      "cell": "q2",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "The dry season has lots of rain.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "The dry season is sunny, with little rain.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "4·q2",
+      "match": {
+        "key_point": "4.3",
+        "score": 4,
+        "shared": [
+          "dry",
+          "season",
+          "rain"
+        ],
+        "candidates": [
+          {
+            "key_point": "4.3",
+            "score": 4
+          },
+          {
+            "key_point": "4.1",
+            "score": 3
+          },
+          {
+            "key_point": "4.2",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 4.3, 4.1",
+        "hint": {
+          "key_point": "4.3",
+          "score": 6,
+          "sure": true
+        }
+      }
+    },
+    {
+      "lesson": 4,
+      "cell": "q3",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which picture shows the dry season?",
+      "answer_en": [
+        "sunny road"
+      ],
+      "labels_en": [
+        "heavy rain",
+        "sunny road"
+      ],
+      "explanation_en": "Yes! The road is dry in the sun.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "4·q3",
+      "match": {
+        "key_point": "4.3",
+        "score": 4,
+        "shared": [
+          "dry",
+          "season",
+          "sunny"
+        ],
+        "candidates": [
+          {
+            "key_point": "4.3",
+            "score": 4
+          },
+          {
+            "key_point": "4.1",
+            "score": 3
+          },
+          {
+            "key_point": "1.1",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 4.3, 4.1",
+        "hint": {
+          "key_point": "4.3",
+          "score": 4,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 4,
+      "cell": "q4",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "What comes after heavy rain?",
+      "answer_en": [
+        "puddle"
+      ],
+      "labels_en": [
+        "dark clouds",
+        "puddle"
+      ],
+      "explanation_en": "Yes! Rainwater stays on the road.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "4·q4",
+      "match": {
+        "key_point": "4.2",
+        "score": 2,
+        "shared": [
+          "rain"
+        ],
+        "candidates": [
+          {
+            "key_point": "4.2",
+            "score": 2
+          },
+          {
+            "key_point": "4.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "4.2",
+          "score": 2,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 4,
+      "cell": "q5",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Plants need watering in the dry season.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Yes! Water helps plants stay green.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "4·q5",
+      "match": {
+        "key_point": "4.1",
+        "score": 3,
+        "shared": [
+          "dry",
+          "season"
+        ],
+        "candidates": [
+          {
+            "key_point": "4.1",
+            "score": 3
+          },
+          {
+            "key_point": "4.3",
+            "score": 3
+          },
+          {
+            "key_point": "2.1",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "hoà điểm: 4.1, 4.3",
+        "hint": {
+          "key_point": "4.1",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 4,
+      "cell": "q6",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": "four_seasons_everywhere",
+      "question_en": "Every place has four seasons.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Some places have rainy and dry seasons.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "4·q6",
+      "match": {
+        "key_point": "4.1",
+        "score": 3,
+        "shared": [
+          "plac",
+          "season"
+        ],
+        "candidates": [
+          {
+            "key_point": "4.1",
+            "score": 3
+          },
+          {
+            "key_point": "4.3",
+            "score": 2
+          },
+          {
+            "key_point": "2.1",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 4.1, 4.3",
+        "hint": {
+          "key_point": "4.1",
+          "score": 5,
+          "sure": true
+        }
+      }
+    },
+    {
+      "lesson": 5,
+      "cell": "w1",
+      "kind": "warmup",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "thoi-tiet-va-cac-mua/mua-mua-va-mua-kho",
+        "same_topic": true,
+        "lesson_n": 4
+      },
+      "misconception": null,
+      "question_en": "What helps plants in the dry season?",
+      "answer_en": [
+        "watering can"
+      ],
+      "labels_en": [
+        "watering can",
+        "raincoat"
+      ],
+      "explanation_en": "Yes! Water keeps the plants green.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "5·w1",
+      "match": {
+        "key_point": "4.1",
+        "score": 3,
+        "shared": [
+          "dry",
+          "season"
+        ],
+        "candidates": [
+          {
+            "key_point": "4.1",
+            "score": 3
+          },
+          {
+            "key_point": "4.3",
+            "score": 3
+          },
+          {
+            "key_point": "2.1",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "hoà điểm: 4.1, 4.3",
+        "hint": {
+          "key_point": "4.1",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 5,
+      "cell": "w2",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "thoi-tiet-va-cac-mua/mua-xuan-va-mua-he",
+        "same_topic": true,
+        "lesson_n": 2
+      },
+      "misconception": null,
+      "question_en": "Peach trees bloom in summer.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Peach trees bloom in spring, at Tet.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "5·w2",
+      "match": {
+        "key_point": "2.2",
+        "score": 3,
+        "shared": [
+          "tre",
+          "bloom"
+        ],
+        "candidates": [
+          {
+            "key_point": "2.2",
+            "score": 3
+          },
+          {
+            "key_point": "2.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 2.2, 2.3",
+        "hint": {
+          "key_point": "2.2",
+          "score": 4,
+          "sure": true
+        }
+      }
+    },
+    {
+      "lesson": 5,
+      "cell": "play",
+      "kind": "play",
+      "format": "build_tray",
+      "dok": null,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Pick three things for special times",
+      "answer_en": [
+        "Tet",
+        "Summer holiday",
+        "Back to school",
+        "Every day"
+      ],
+      "labels_en": [
+        "Tet",
+        "Summer holiday",
+        "Back to school",
+        "Every day",
+        "Banh chung",
+        "Toothbrush",
+        "Bucket and spade",
+        "School bag",
+        "Yellow apricot blossom",
+        "Bowl of rice",
+        "Swim ring"
+      ],
+      "explanation_en": "",
+      "choice_count": 7,
+      "group_count": 4,
+      "cell_id": "5·play",
+      "match": {
+        "key_point": "5.3",
+        "score": 5,
+        "shared": [
+          "special",
+          "tim",
+          "summer",
+          "holiday"
+        ],
+        "candidates": [
+          {
+            "key_point": "5.3",
+            "score": 5
+          },
+          {
+            "key_point": "2.3",
+            "score": 2
+          },
+          {
+            "key_point": "1.2",
+            "score": 1
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 5,
+      "cell": "q1",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which one is for the summer holiday?",
+      "answer_en": [
+        "bucket and spade"
+      ],
+      "labels_en": [
+        "coat",
+        "bucket and spade",
+        "banh chung"
+      ],
+      "explanation_en": "Yes! We dig in the sand at the beach.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "5·q1",
+      "match": {
+        "key_point": "5.3",
+        "score": 3,
+        "shared": [
+          "summer",
+          "holiday"
+        ],
+        "candidates": [
+          {
+            "key_point": "5.3",
+            "score": 3
+          },
+          {
+            "key_point": "2.3",
+            "score": 1
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 5,
+      "cell": "q2",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "A year has twelve months.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Yes! Each bead in the ring is a month.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "5·q2",
+      "match": {
+        "key_point": "5.1",
+        "score": 4,
+        "shared": [
+          "year",
+          "twelv",
+          "month"
+        ],
+        "candidates": [
+          {
+            "key_point": "5.1",
+            "score": 4
+          },
+          {
+            "key_point": "5.2",
+            "score": 2
+          },
+          {
+            "key_point": "5.3",
+            "score": 2
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 5,
+      "cell": "q3",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which flower do we see at Tet?",
+      "answer_en": [
+        "yellow apricot blossom"
+      ],
+      "labels_en": [
+        "lotus",
+        "yellow apricot blossom",
+        "flame tree"
+      ],
+      "explanation_en": "Yes! Many families buy them for Tet.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "5·q3",
+      "match": {
+        "key_point": "3.1",
+        "score": 1,
+        "shared": [
+          "yellow"
+        ],
+        "candidates": [
+          {
+            "key_point": "3.1",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "3.1",
+          "score": 1,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 5,
+      "cell": "q4",
+      "kind": "quiz",
+      "format": "order_sequence",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Start at Tet. Put them in order.",
+      "answer_en": [
+        "back to school",
+        "Tet",
+        "summer holiday"
+      ],
+      "labels_en": [
+        "back to school",
+        "Tet",
+        "summer holiday"
+      ],
+      "explanation_en": "Yes! Next year, they all come again.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "5·q4",
+      "match": {
+        "key_point": "5.3",
+        "score": 3,
+        "shared": [
+          "summer",
+          "holiday"
+        ],
+        "candidates": [
+          {
+            "key_point": "5.3",
+            "score": 3
+          },
+          {
+            "key_point": "5.2",
+            "score": 2
+          },
+          {
+            "key_point": "2.3",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 5.3, 5.2",
+        "hint": {
+          "key_point": "5.3",
+          "score": 5,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 5,
+      "cell": "q5",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Flame trees bloom. What time of year?",
+      "answer_en": [
+        "summer holiday"
+      ],
+      "labels_en": [
+        "Tet",
+        "summer holiday",
+        "back to school"
+      ],
+      "explanation_en": "Yes! Flame trees bloom in the summer holiday.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "5·q5",
+      "match": {
+        "key_point": "5.3",
+        "score": 5,
+        "shared": [
+          "tim",
+          "summer",
+          "holiday",
+          "year"
+        ],
+        "candidates": [
+          {
+            "key_point": "5.3",
+            "score": 5
+          },
+          {
+            "key_point": "5.1",
+            "score": 2
+          },
+          {
+            "key_point": "5.2",
+            "score": 2
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 5,
+      "cell": "q6",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": "months_stop_after_december",
+      "question_en": "After December, the months stop.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "After December, January comes again.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "5·q6",
+      "match": {
+        "key_point": "5.2",
+        "score": 3,
+        "shared": [
+          "after",
+          "december"
+        ],
+        "candidates": [
+          {
+            "key_point": "5.2",
+            "score": 3
+          },
+          {
+            "key_point": "5.1",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 5.2, 5.1",
+        "hint": {
+          "key_point": "5.2",
+          "score": 4,
+          "sure": true
+        }
+      }
+    },
+    {
+      "lesson": 6,
+      "cell": "w1",
+      "kind": "warmup",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "thoi-tiet-va-cac-mua/muoi-hai-thang",
+        "same_topic": true,
+        "lesson_n": 5
+      },
+      "misconception": null,
+      "question_en": "Which comes near the start of the year?",
+      "answer_en": [
+        "Tet"
+      ],
+      "labels_en": [
+        "Tet",
+        "summer holiday"
+      ],
+      "explanation_en": "Yes! Families wrap banh chung for Tet.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "6·w1",
+      "match": {
+        "key_point": "5.2",
+        "score": 3,
+        "shared": [
+          "year",
+          "start"
+        ],
+        "candidates": [
+          {
+            "key_point": "5.2",
+            "score": 3
+          },
+          {
+            "key_point": "5.3",
+            "score": 3
+          },
+          {
+            "key_point": "5.1",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "hoà điểm: 5.2, 5.3",
+        "hint": {
+          "key_point": "5.2",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 6,
+      "cell": "w2",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "thoi-tiet-va-cac-mua/mua-xuan-va-mua-he",
+        "same_topic": true,
+        "lesson_n": 2
+      },
+      "misconception": null,
+      "question_en": "Summer days are short.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Summer days are long. It gets dark late.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "6·w2",
+      "match": {
+        "key_point": "2.3",
+        "score": 3,
+        "shared": [
+          "summer",
+          "day"
+        ],
+        "candidates": [
+          {
+            "key_point": "2.3",
+            "score": 3
+          },
+          {
+            "key_point": "3.3",
+            "score": 2
+          },
+          {
+            "key_point": "1.2",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 2.3, 3.3",
+        "hint": {
+          "key_point": "2.3",
+          "score": 4,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 6,
+      "cell": "w3",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "goi-ten-va-nhom-dong-vat/con-vat-an-gi",
+        "same_topic": false,
+        "lesson_n": null
+      },
+      "misconception": null,
+      "question_en": "A buffalo eats small fish.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "A buffalo eats grass.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "6·w3",
+      "match": {
+        "key_point": null,
+        "score": 0,
+        "status": "outside",
+        "reason": "ôn chủ đề khác: goi-ten-va-nhom-dong-vat/con-vat-an-gi",
+        "shared": [],
+        "candidates": []
+      }
+    },
+    {
+      "lesson": 6,
+      "cell": "play",
+      "kind": "play",
+      "format": "build_tray",
+      "dok": null,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Pick three things for the seasons",
+      "answer_en": [
+        "Cold winter",
+        "Summer",
+        "Rainy season",
+        "Not for sun, rain or cold"
+      ],
+      "labels_en": [
+        "Cold winter",
+        "Summer",
+        "Rainy season",
+        "Not for sun, rain or cold",
+        "Coat",
+        "Ball",
+        "Raincoat",
+        "Conical hat",
+        "Scarf",
+        "Pillow",
+        "T-shirt",
+        "Rubber boots"
+      ],
+      "explanation_en": "",
+      "choice_count": 8,
+      "group_count": 4,
+      "cell_id": "6·play",
+      "match": {
+        "key_point": "6.1",
+        "score": 2,
+        "shared": [
+          "season"
+        ],
+        "candidates": [
+          {
+            "key_point": "6.1",
+            "score": 2
+          },
+          {
+            "key_point": "6.2",
+            "score": 2
+          },
+          {
+            "key_point": "6.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung"
+      }
+    },
+    {
+      "lesson": 6,
+      "cell": "q1",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which one do you wear on hot days?",
+      "answer_en": [
+        "T-shirt"
+      ],
+      "labels_en": [
+        "coat",
+        "scarf",
+        "T-shirt"
+      ],
+      "explanation_en": "Yes! A T-shirt is thin and cool.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "6·q1",
+      "match": {
+        "key_point": "6.3",
+        "score": 3,
+        "shared": [
+          "hot",
+          "day"
+        ],
+        "candidates": [
+          {
+            "key_point": "6.3",
+            "score": 3
+          },
+          {
+            "key_point": "1.2",
+            "score": 2
+          },
+          {
+            "key_point": "2.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 6.3, 1.2",
+        "hint": {
+          "key_point": "6.3",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 6,
+      "cell": "q2",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "The seasons come back every year.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Yes! After winter, spring comes again.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "6·q2",
+      "match": {
+        "key_point": "6.2",
+        "score": 5,
+        "shared": [
+          "season",
+          "com",
+          "back",
+          "year"
+        ],
+        "candidates": [
+          {
+            "key_point": "6.2",
+            "score": 5
+          },
+          {
+            "key_point": "6.1",
+            "score": 2
+          },
+          {
+            "key_point": "2.1",
+            "score": 2
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 6,
+      "cell": "q3",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which picture shows autumn?",
+      "answer_en": [
+        "yellow leaf"
+      ],
+      "labels_en": [
+        "peach blossom",
+        "yellow leaf",
+        "flame tree"
+      ],
+      "explanation_en": "Yes! Yellow leaves are a sign of autumn.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "6·q3",
+      "match": {
+        "key_point": "3.1",
+        "score": 2,
+        "shared": [
+          "autumn",
+          "yellow"
+        ],
+        "candidates": [
+          {
+            "key_point": "3.1",
+            "score": 2
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 6,
+      "cell": "q4",
+      "kind": "quiz",
+      "format": "order_sequence",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Order from cold days to hot days.",
+      "answer_en": [
+        "T-shirt",
+        "coat",
+        "long-sleeved shirt"
+      ],
+      "labels_en": [
+        "T-shirt",
+        "coat",
+        "long-sleeved shirt"
+      ],
+      "explanation_en": "Yes! Thick for cold, thin for hot.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "6·q4",
+      "match": {
+        "key_point": "6.3",
+        "score": 4,
+        "shared": [
+          "hot",
+          "day",
+          "cold"
+        ],
+        "candidates": [
+          {
+            "key_point": "6.3",
+            "score": 4
+          },
+          {
+            "key_point": "1.2",
+            "score": 3
+          },
+          {
+            "key_point": "2.3",
+            "score": 3
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 6.3, 1.2",
+        "hint": {
+          "key_point": "6.3",
+          "score": 4,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 6,
+      "cell": "q5",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Peach trees bloom again. Which season is back?",
+      "answer_en": [
+        "spring"
+      ],
+      "labels_en": [
+        "spring",
+        "autumn",
+        "winter"
+      ],
+      "explanation_en": "Yes! Spring brings new leaves and flowers.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "6·q5",
+      "match": {
+        "key_point": "6.2",
+        "score": 3,
+        "shared": [
+          "season",
+          "back"
+        ],
+        "candidates": [
+          {
+            "key_point": "6.2",
+            "score": 3
+          },
+          {
+            "key_point": "2.2",
+            "score": 3
+          },
+          {
+            "key_point": "6.1",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "hoà điểm: 6.2, 2.2",
+        "hint": {
+          "key_point": "6.2",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 6,
+      "cell": "q6",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": "same_weather_all_year",
+      "question_en": "The weather is the same all year.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "The weather changes with the seasons.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "6·q6",
+      "match": {
+        "key_point": "6.1",
+        "score": 2,
+        "shared": [
+          "weather"
+        ],
+        "candidates": [
+          {
+            "key_point": "6.1",
+            "score": 2
+          },
+          {
+            "key_point": "6.2",
+            "score": 2
+          },
+          {
+            "key_point": "1.1",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "6.1",
+          "score": 4,
+          "sure": false
+        }
+      }
+    }
+  ],
+  "key_points": [
+    {
+      "id": "1.1",
+      "lesson": 1,
+      "index": 1,
+      "en": "The weather can be sunny, cloudy or rainy.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [],
+      "maybe": [
+        "1·play",
+        "1·q1",
+        "1·q2",
+        "1·q3",
+        "1·q4",
+        "1·q6",
+        "4·play",
+        "4·q3",
+        "6·q6"
+      ]
+    },
+    {
+      "id": "1.2",
+      "lesson": 1,
+      "index": 2,
+      "en": "Some days are hot. Some days are cold.",
+      "asked": [
+        "1·q5"
+      ],
+      "asked_count": 1,
+      "max_dok": 2,
+      "play": [],
+      "maybe": [
+        "1·play",
+        "1·q1",
+        "1·q2",
+        "1·q3",
+        "1·q4",
+        "1·q6",
+        "3·play",
+        "6·w2",
+        "6·q1",
+        "6·q4"
+      ]
+    },
+    {
+      "id": "1.3",
+      "lesson": 1,
+      "index": 3,
+      "en": "We dress for the weather.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [],
+      "maybe": []
+    },
+    {
+      "id": "2.1",
+      "lesson": 2,
+      "index": 1,
+      "en": "Some places have four seasons a year.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [],
+      "maybe": [
+        "2·q5",
+        "4·q5",
+        "4·q6",
+        "5·w1"
+      ]
+    },
+    {
+      "id": "2.2",
+      "lesson": 2,
+      "index": 2,
+      "en": "Spring gets warmer. Many trees bloom.",
+      "asked": [
+        "2·q6"
+      ],
+      "asked_count": 1,
+      "max_dok": 2,
+      "play": [],
+      "maybe": [
+        "2·play",
+        "2·q1",
+        "2·q2",
+        "2·q5",
+        "3·w1",
+        "3·q4",
+        "5·w2",
+        "6·q5"
+      ]
+    },
+    {
+      "id": "2.3",
+      "lesson": 2,
+      "index": 3,
+      "en": "Summer is hot. Summer days are long.",
+      "asked": [
+        "2·q4"
+      ],
+      "asked_count": 1,
+      "max_dok": 2,
+      "play": [],
+      "maybe": [
+        "2·play",
+        "2·q2",
+        "3·w1",
+        "3·q3",
+        "5·w2",
+        "5·q4",
+        "6·w2",
+        "6·q1",
+        "6·q4"
+      ]
+    },
+    {
+      "id": "3.1",
+      "lesson": 3,
+      "index": 1,
+      "en": "Autumn is cool. Some leaves turn yellow.",
+      "asked": [
+        "3·q2",
+        "6·q3"
+      ],
+      "asked_count": 2,
+      "max_dok": 1,
+      "play": [],
+      "maybe": [
+        "3·q1",
+        "3·q4",
+        "3·q5",
+        "5·q3"
+      ]
+    },
+    {
+      "id": "3.2",
+      "lesson": 3,
+      "index": 2,
+      "en": "Winter is cold. We wear warm clothes.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [],
+      "maybe": [
+        "3·play",
+        "3·q1",
+        "3·q3",
+        "3·q5",
+        "3·q6",
+        "4·w1"
+      ]
+    },
+    {
+      "id": "3.3",
+      "lesson": 3,
+      "index": 3,
+      "en": "Winter days are short. It gets dark early.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [],
+      "maybe": [
+        "3·play",
+        "3·q1",
+        "3·q3",
+        "3·q5",
+        "3·q6",
+        "4·w1",
+        "6·w2"
+      ]
+    },
+    {
+      "id": "4.1",
+      "lesson": 4,
+      "index": 1,
+      "en": "Some warm places have rainy and dry seasons.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [],
+      "maybe": [
+        "4·play",
+        "4·q1",
+        "4·q2",
+        "4·q3",
+        "4·q5",
+        "4·q6",
+        "5·w1"
+      ]
+    },
+    {
+      "id": "4.2",
+      "lesson": 4,
+      "index": 2,
+      "en": "Dark clouds often bring rain in the afternoon.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [],
+      "maybe": [
+        "4·q1",
+        "4·q2",
+        "4·q4"
+      ]
+    },
+    {
+      "id": "4.3",
+      "lesson": 4,
+      "index": 3,
+      "en": "The dry season is sunny, with little rain.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [],
+      "maybe": [
+        "4·play",
+        "4·q1",
+        "4·q2",
+        "4·q3",
+        "4·q4",
+        "4·q5",
+        "4·q6",
+        "5·w1"
+      ]
+    },
+    {
+      "id": "5.1",
+      "lesson": 5,
+      "index": 1,
+      "en": "A year has twelve months.",
+      "asked": [
+        "5·q2"
+      ],
+      "asked_count": 1,
+      "max_dok": 1,
+      "play": [],
+      "maybe": [
+        "5·q6",
+        "6·w1"
+      ]
+    },
+    {
+      "id": "5.2",
+      "lesson": 5,
+      "index": 2,
+      "en": "After December, the year starts again.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [],
+      "maybe": [
+        "5·q4",
+        "5·q6",
+        "6·w1"
+      ]
+    },
+    {
+      "id": "5.3",
+      "lesson": 5,
+      "index": 3,
+      "en": "Special times, like summer holidays, come every year.",
+      "asked": [
+        "5·q1",
+        "5·q5"
+      ],
+      "asked_count": 2,
+      "max_dok": 2,
+      "play": [
+        "5·play"
+      ],
+      "maybe": [
+        "5·q4",
+        "6·w1"
+      ]
+    },
+    {
+      "id": "6.1",
+      "lesson": 6,
+      "index": 1,
+      "en": "The weather changes with the seasons.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [],
+      "maybe": [
+        "6·play",
+        "6·q5",
+        "6·q6"
+      ]
+    },
+    {
+      "id": "6.2",
+      "lesson": 6,
+      "index": 2,
+      "en": "The seasons come back every year.",
+      "asked": [
+        "6·q2"
+      ],
+      "asked_count": 1,
+      "max_dok": 1,
+      "play": [],
+      "maybe": [
+        "6·play",
+        "6·q5",
+        "6·q6"
+      ]
+    },
+    {
+      "id": "6.3",
+      "lesson": 6,
+      "index": 3,
+      "en": "We dress for hot days and cold days.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [],
+      "maybe": [
+        "6·play",
+        "6·q1",
+        "6·q4"
+      ]
+    }
+  ],
+  "core_words": [
+    {
+      "lesson": 1,
+      "key": "weather",
+      "term": "weather",
+      "tested_in": [],
+      "in_question": [],
+      "reviewed_in": [
+        {
+          "lesson": 6,
+          "cell": "q6"
+        }
+      ],
+      "last_lesson": false
+    },
+    {
+      "lesson": 1,
+      "key": "sunny",
+      "term": "sunny",
+      "tested_in": [
+        "q2 (câu hỏi)",
+        "q4"
+      ],
+      "in_question": [],
+      "reviewed_in": [
+        {
+          "lesson": 4,
+          "cell": "q3"
+        }
+      ],
+      "last_lesson": false
+    },
+    {
+      "lesson": 1,
+      "key": "rainy",
+      "term": "rainy",
+      "tested_in": [],
+      "in_question": [
+        "q1",
+        "q3"
+      ],
+      "reviewed_in": [
+        {
+          "lesson": 4,
+          "cell": "q1"
+        }
+      ],
+      "last_lesson": false
+    },
+    {
+      "lesson": 2,
+      "key": "season",
+      "term": "season",
+      "tested_in": [],
+      "in_question": [
+        "q5"
+      ],
+      "reviewed_in": [
+        {
+          "lesson": 3,
+          "cell": "q5"
+        },
+        {
+          "lesson": 4,
+          "cell": "w2"
+        },
+        {
+          "lesson": 4,
+          "cell": "q1"
+        },
+        {
+          "lesson": 4,
+          "cell": "q2"
+        },
+        {
+          "lesson": 4,
+          "cell": "q3"
+        },
+        {
+          "lesson": 4,
+          "cell": "q5"
+        },
+        {
+          "lesson": 4,
+          "cell": "q6"
+        },
+        {
+          "lesson": 5,
+          "cell": "w1"
+        },
+        {
+          "lesson": 6,
+          "cell": "q2"
+        },
+        {
+          "lesson": 6,
+          "cell": "q5"
+        }
+      ],
+      "last_lesson": false
+    },
+    {
+      "lesson": 2,
+      "key": "spring",
+      "term": "spring",
+      "tested_in": [
+        "q5"
+      ],
+      "in_question": [
+        "q6"
+      ],
+      "reviewed_in": [
+        {
+          "lesson": 3,
+          "cell": "q4"
+        },
+        {
+          "lesson": 3,
+          "cell": "q5"
+        },
+        {
+          "lesson": 6,
+          "cell": "q5"
+        }
+      ],
+      "last_lesson": false
+    },
+    {
+      "lesson": 2,
+      "key": "summer",
+      "term": "summer",
+      "tested_in": [
+        "q2 (câu hỏi)"
+      ],
+      "in_question": [
+        "q4"
+      ],
+      "reviewed_in": [
+        {
+          "lesson": 3,
+          "cell": "w1"
+        },
+        {
+          "lesson": 3,
+          "cell": "q5"
+        },
+        {
+          "lesson": 5,
+          "cell": "w2"
+        },
+        {
+          "lesson": 5,
+          "cell": "q1"
+        },
+        {
+          "lesson": 5,
+          "cell": "q4"
+        },
+        {
+          "lesson": 5,
+          "cell": "q5"
+        },
+        {
+          "lesson": 6,
+          "cell": "w1"
+        },
+        {
+          "lesson": 6,
+          "cell": "w2"
+        }
+      ],
+      "last_lesson": false
+    },
+    {
+      "lesson": 3,
+      "key": "autumn",
+      "term": "autumn",
+      "tested_in": [
+        "q2 (câu hỏi)"
+      ],
+      "in_question": [],
+      "reviewed_in": [
+        {
+          "lesson": 6,
+          "cell": "q3"
+        },
+        {
+          "lesson": 6,
+          "cell": "q5"
+        }
+      ],
+      "last_lesson": false
+    },
+    {
+      "lesson": 3,
+      "key": "winter",
+      "term": "winter",
+      "tested_in": [
+        "q5"
+      ],
+      "in_question": [
+        "q1",
+        "q3",
+        "q6"
+      ],
+      "reviewed_in": [
+        {
+          "lesson": 4,
+          "cell": "w1"
+        },
+        {
+          "lesson": 6,
+          "cell": "q5"
+        }
+      ],
+      "last_lesson": false
+    },
+    {
+      "lesson": 4,
+      "key": "rainy_season",
+      "term": "rainy season",
+      "tested_in": [],
+      "in_question": [
+        "q1"
+      ],
+      "reviewed_in": [],
+      "last_lesson": false
+    },
+    {
+      "lesson": 4,
+      "key": "dry_season",
+      "term": "dry season",
+      "tested_in": [
+        "q2 (câu hỏi)"
+      ],
+      "in_question": [
+        "q3",
+        "q5"
+      ],
+      "reviewed_in": [
+        {
+          "lesson": 5,
+          "cell": "w1"
+        }
+      ],
+      "last_lesson": false
+    },
+    {
+      "lesson": 5,
+      "key": "month",
+      "term": "month",
+      "tested_in": [
+        "q2 (câu hỏi)"
+      ],
+      "in_question": [
+        "q6"
+      ],
+      "reviewed_in": [],
+      "last_lesson": false
+    },
+    {
+      "lesson": 5,
+      "key": "year",
+      "term": "year",
+      "tested_in": [
+        "q2 (câu hỏi)"
+      ],
+      "in_question": [
+        "q5"
+      ],
+      "reviewed_in": [
+        {
+          "lesson": 6,
+          "cell": "w1"
+        },
+        {
+          "lesson": 6,
+          "cell": "q2"
+        },
+        {
+          "lesson": 6,
+          "cell": "q6"
+        }
+      ],
+      "last_lesson": false
+    },
+    {
+      "lesson": 6,
+      "key": "change",
+      "term": "change",
+      "tested_in": [],
+      "in_question": [],
+      "reviewed_in": [],
+      "last_lesson": true
+    },
+    {
+      "lesson": 6,
+      "key": "warm",
+      "term": "warm",
+      "tested_in": [],
+      "in_question": [],
+      "reviewed_in": [],
+      "last_lesson": true
+    }
+  ],
+  "extra_words": [
+    {
+      "lesson": 1,
+      "key": "cloudy",
+      "term": "cloudy"
+    },
+    {
+      "lesson": 1,
+      "key": "raincoat",
+      "term": "raincoat"
+    },
+    {
+      "lesson": 2,
+      "key": "flower",
+      "term": "flower"
+    },
+    {
+      "lesson": 2,
+      "key": "cicada",
+      "term": "cicada"
+    },
+    {
+      "lesson": 3,
+      "key": "cool",
+      "term": "cool"
+    },
+    {
+      "lesson": 3,
+      "key": "coat",
+      "term": "coat"
+    },
+    {
+      "lesson": 3,
+      "key": "scarf",
+      "term": "scarf"
+    },
+    {
+      "lesson": 4,
+      "key": "puddle",
+      "term": "puddle"
+    },
+    {
+      "lesson": 4,
+      "key": "dark_cloud",
+      "term": "dark cloud"
+    },
+    {
+      "lesson": 5,
+      "key": "holiday",
+      "term": "holiday"
+    },
+    {
+      "lesson": 5,
+      "key": "festival",
+      "term": "festival"
+    },
+    {
+      "lesson": 6,
+      "key": "clothes",
+      "term": "clothes"
+    },
+    {
+      "lesson": 6,
+      "key": "t_shirt",
+      "term": "T-shirt"
+    }
+  ],
+  "template": {
+    "lessons": [
+      {
+        "lesson": 1,
+        "quiz_formats": [
+          "single_choice",
+          "true_false",
+          "single_choice",
+          "single_choice",
+          "true_false",
+          "true_false"
+        ],
+        "warmup_formats": [
+          "single_choice",
+          "true_false"
+        ],
+        "warmup_distinct": 2,
+        "play": "sort_into_groups",
+        "play_groups": 3,
+        "play_items": 5,
+        "q5_format": "true_false",
+        "q5_choices": 2,
+        "tier": 3,
+        "tier_source": "estimated",
+        "tier_play": 3,
+        "tier_q5": 1
+      },
+      {
+        "lesson": 2,
+        "quiz_formats": [
+          "single_choice",
+          "true_false",
+          "single_choice",
+          "single_choice",
+          "single_choice",
+          "true_false"
+        ],
+        "warmup_formats": [
+          "true_false",
+          "single_choice"
+        ],
+        "warmup_distinct": 2,
+        "play": "sort_into_groups",
+        "play_groups": 2,
+        "play_items": 4,
+        "q5_format": "single_choice",
+        "q5_choices": 3,
+        "tier": 2,
+        "tier_source": "estimated",
+        "tier_play": 1,
+        "tier_q5": 2
+      },
+      {
+        "lesson": 3,
+        "quiz_formats": [
+          "single_choice",
+          "true_false",
+          "true_false",
+          "order_sequence",
+          "single_choice",
+          "true_false"
+        ],
+        "warmup_formats": [
+          "single_choice",
+          "true_false"
+        ],
+        "warmup_distinct": 2,
+        "play": "sort_into_groups",
+        "play_groups": 2,
+        "play_items": 6,
+        "q5_format": "single_choice",
+        "q5_choices": 3,
+        "tier": 2,
+        "tier_source": "estimated",
+        "tier_play": 2,
+        "tier_q5": 2
+      },
+      {
+        "lesson": 4,
+        "quiz_formats": [
+          "single_choice",
+          "true_false",
+          "single_choice",
+          "single_choice",
+          "true_false",
+          "true_false"
+        ],
+        "warmup_formats": [
+          "single_choice",
+          "true_false"
+        ],
+        "warmup_distinct": 2,
+        "play": "sort_into_groups",
+        "play_groups": 2,
+        "play_items": 4,
+        "q5_format": "true_false",
+        "q5_choices": 2,
+        "tier": 1,
+        "tier_source": "estimated",
+        "tier_play": 1,
+        "tier_q5": 1
+      },
+      {
+        "lesson": 5,
+        "quiz_formats": [
+          "single_choice",
+          "true_false",
+          "single_choice",
+          "order_sequence",
+          "single_choice",
+          "true_false"
+        ],
+        "warmup_formats": [
+          "single_choice",
+          "true_false"
+        ],
+        "warmup_distinct": 2,
+        "play": "build_tray",
+        "play_groups": 4,
+        "play_items": 7,
+        "q5_format": "single_choice",
+        "q5_choices": 3,
+        "tier": 2,
+        "tier_source": "estimated",
+        "tier_play": null,
+        "tier_q5": 2
+      },
+      {
+        "lesson": 6,
+        "quiz_formats": [
+          "single_choice",
+          "true_false",
+          "single_choice",
+          "order_sequence",
+          "single_choice",
+          "true_false"
+        ],
+        "warmup_formats": [
+          "single_choice",
+          "true_false",
+          "true_false"
+        ],
+        "warmup_distinct": 2,
+        "play": "build_tray",
+        "play_groups": 4,
+        "play_items": 8,
+        "q5_format": "single_choice",
+        "q5_choices": 3,
+        "tier": 2,
+        "tier_source": "estimated",
+        "tier_play": null,
+        "tier_q5": 2
+      }
+    ],
+    "allowed_formats": [
+      "single_choice",
+      "true_false",
+      "order_sequence"
+    ],
+    "unused_formats": [],
+    "same_sequence_pairs": [
+      [
+        5,
+        6
+      ]
+    ],
+    "play_types": [
+      "sort_into_groups",
+      "build_tray"
+    ],
+    "same_play_pairs": [
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        5,
+        6
+      ]
+    ],
+    "warmup_single_format_lessons": [],
+    "tier_source": "estimated",
+    "tier_drops": [
+      [
+        1,
+        2
+      ],
+      [
+        3,
+        4
+      ]
+    ],
+    "tier_trend": "giảm"
+  },
+  "warnings": [
+    {
+      "code": "lp_unasked",
+      "key_point": "1.1",
+      "lesson": 1,
+      "message": "ý 1.1 không được câu nào hỏi (có thể: 1·play, 1·q1, 1·q2, 1·q3, 1·q4, 1·q6, 4·play, 4·q3, 6·q6 [?]): \"The weather can be sunny, cloudy or rainy.\""
+    },
+    {
+      "code": "lp_unasked",
+      "key_point": "1.3",
+      "lesson": 1,
+      "message": "ý 1.3 không được câu nào hỏi: \"We dress for the weather.\""
+    },
+    {
+      "code": "lp_unasked",
+      "key_point": "2.1",
+      "lesson": 2,
+      "message": "ý 2.1 không được câu nào hỏi (có thể: 2·q5, 4·q5, 4·q6, 5·w1 [?]): \"Some places have four seasons a year.\""
+    },
+    {
+      "code": "lp_dok1_only",
+      "key_point": "3.1",
+      "lesson": 3,
+      "message": "ý 3.1 chỉ được hỏi ở DOK 1 (3·q2, 6·q3) (có thể thêm: 3·q1, 3·q4, 3·q5, 5·q3 [?])"
+    },
+    {
+      "code": "lp_unasked",
+      "key_point": "3.2",
+      "lesson": 3,
+      "message": "ý 3.2 không được câu nào hỏi (có thể: 3·play, 3·q1, 3·q3, 3·q5, 3·q6, 4·w1 [?]): \"Winter is cold. We wear warm clothes.\""
+    },
+    {
+      "code": "lp_unasked",
+      "key_point": "3.3",
+      "lesson": 3,
+      "message": "ý 3.3 không được câu nào hỏi (có thể: 3·play, 3·q1, 3·q3, 3·q5, 3·q6, 4·w1, 6·w2 [?]): \"Winter days are short. It gets dark early.\""
+    },
+    {
+      "code": "lp_unasked",
+      "key_point": "4.1",
+      "lesson": 4,
+      "message": "ý 4.1 không được câu nào hỏi (có thể: 4·play, 4·q1, 4·q2, 4·q3, 4·q5, 4·q6, 5·w1 [?]): \"Some warm places have rainy and dry seasons.\""
+    },
+    {
+      "code": "lp_unasked",
+      "key_point": "4.2",
+      "lesson": 4,
+      "message": "ý 4.2 không được câu nào hỏi (có thể: 4·q1, 4·q2, 4·q4 [?]): \"Dark clouds often bring rain in the afternoon.\""
+    },
+    {
+      "code": "lp_unasked",
+      "key_point": "4.3",
+      "lesson": 4,
+      "message": "ý 4.3 không được câu nào hỏi (có thể: 4·play, 4·q1, 4·q2, 4·q3, 4·q4, 4·q5, 4·q6, 5·w1 [?]): \"The dry season is sunny, with little rain.\""
+    },
+    {
+      "code": "lp_dok1_only",
+      "key_point": "5.1",
+      "lesson": 5,
+      "message": "ý 5.1 chỉ được hỏi ở DOK 1 (5·q2) (có thể thêm: 5·q6, 6·w1 [?])"
+    },
+    {
+      "code": "lp_unasked",
+      "key_point": "5.2",
+      "lesson": 5,
+      "message": "ý 5.2 không được câu nào hỏi (có thể: 5·q4, 5·q6, 6·w1 [?]): \"After December, the year starts again.\""
+    },
+    {
+      "code": "lp_unasked",
+      "key_point": "6.1",
+      "lesson": 6,
+      "message": "ý 6.1 không được câu nào hỏi (có thể: 6·play, 6·q5, 6·q6 [?]): \"The weather changes with the seasons.\""
+    },
+    {
+      "code": "lp_dok1_only",
+      "key_point": "6.2",
+      "lesson": 6,
+      "message": "ý 6.2 chỉ được hỏi ở DOK 1 (6·q2) (có thể thêm: 6·play, 6·q5, 6·q6 [?])"
+    },
+    {
+      "code": "lp_unasked",
+      "key_point": "6.3",
+      "lesson": 6,
+      "message": "ý 6.3 không được câu nào hỏi (có thể: 6·play, 6·q1, 6·q4 [?]): \"We dress for hot days and cold days.\""
+    },
+    {
+      "code": "word_untested",
+      "lesson": 1,
+      "word": "weather",
+      "message": "từ core \"weather\" (bài 1) không được kiểm ở bài 1"
+    },
+    {
+      "code": "word_untested",
+      "lesson": 1,
+      "word": "rainy",
+      "message": "từ core \"rainy\" (bài 1) không được kiểm ở bài 1 (chỉ có trong câu hỏi q1, q3)"
+    },
+    {
+      "code": "word_untested",
+      "lesson": 2,
+      "word": "season",
+      "message": "từ core \"season\" (bài 2) không được kiểm ở bài 2 (chỉ có trong câu hỏi q5)"
+    },
+    {
+      "code": "word_untested",
+      "lesson": 4,
+      "word": "rainy season",
+      "message": "từ core \"rainy season\" (bài 4) không được kiểm ở bài 4 (chỉ có trong câu hỏi q1)"
+    },
+    {
+      "code": "word_not_reviewed",
+      "lesson": 4,
+      "word": "rainy season",
+      "message": "từ core \"rainy season\" (bài 4) không được ôn ở bài sau"
+    },
+    {
+      "code": "word_not_reviewed",
+      "lesson": 5,
+      "word": "month",
+      "message": "từ core \"month\" (bài 5) không được ôn ở bài sau"
+    },
+    {
+      "code": "word_untested",
+      "lesson": 6,
+      "word": "change",
+      "message": "từ core \"change\" (bài 6) không được kiểm ở bài 6"
+    },
+    {
+      "code": "word_untested",
+      "lesson": 6,
+      "word": "warm",
+      "message": "từ core \"warm\" (bài 6) không được kiểm ở bài 6"
+    },
+    {
+      "code": "topic_quiz_same_sequence",
+      "lesson": 6,
+      "message": "bài 5 và bài 6 cùng dãy format SC · TF · SC · OS · SC · TF (R3)"
+    },
+    {
+      "code": "topic_play_repeat",
+      "lesson": 2,
+      "message": "bài 1 và bài 2 cùng dạng Chơi sort_into_groups (R2)"
+    },
+    {
+      "code": "topic_play_repeat",
+      "lesson": 3,
+      "message": "bài 2 và bài 3 cùng dạng Chơi sort_into_groups (R2)"
+    },
+    {
+      "code": "topic_play_repeat",
+      "lesson": 4,
+      "message": "bài 3 và bài 4 cùng dạng Chơi sort_into_groups (R2)"
+    },
+    {
+      "code": "topic_play_repeat",
+      "lesson": 6,
+      "message": "bài 5 và bài 6 cùng dạng Chơi build_tray (R2)"
+    },
+    {
+      "code": "play_legacy_tray",
+      "message": "2 bài Chơi còn là khay cũ (build_tray, chờ SK-079): bài 5, 6"
+    },
+    {
+      "code": "topic_curve_drop",
+      "lesson": 2,
+      "message": "bậc giảm từ bài 1 (3) sang bài 2 (2) (R1)"
+    },
+    {
+      "code": "topic_curve_drop",
+      "lesson": 4,
+      "message": "bậc giảm từ bài 3 (2) sang bài 4 (1) (R1)"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 1,
+      "cell": "play",
+      "message": "1·play: không chắc ý chính nào (cách ý kế dưới 2 điểm: 1.1, 1.2) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 1,
+      "cell": "q1",
+      "message": "1·q1: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 1,
+      "cell": "q2",
+      "message": "1·q2: không chắc ý chính nào (cách ý kế dưới 2 điểm: 1.2, 1.1) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 1,
+      "cell": "q3",
+      "message": "1·q3: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 1,
+      "cell": "q4",
+      "message": "1·q4: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 1,
+      "cell": "q6",
+      "message": "1·q6: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 2,
+      "cell": "w1",
+      "message": "2·w1: không chắc ý chính nào (không chung từ nào với ý chính) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 2,
+      "cell": "play",
+      "message": "2·play: không chắc ý chính nào (cách ý kế dưới 2 điểm: 2.2, 2.3) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 2,
+      "cell": "q1",
+      "message": "2·q1: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 2,
+      "cell": "q2",
+      "message": "2·q2: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 2,
+      "cell": "q3",
+      "message": "2·q3: không chắc ý chính nào (không chung từ nào với ý chính) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 2,
+      "cell": "q5",
+      "message": "2·q5: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 3,
+      "cell": "w1",
+      "message": "3·w1: không chắc ý chính nào (cách ý kế dưới 2 điểm: 2.2, 2.3) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 3,
+      "cell": "play",
+      "message": "3·play: không chắc ý chính nào (cách ý kế dưới 2 điểm: 1.2, 3.2) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 3,
+      "cell": "q1",
+      "message": "3·q1: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 3,
+      "cell": "q3",
+      "message": "3·q3: không chắc ý chính nào (cách ý kế dưới 2 điểm: 3.3, 3.2) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 3,
+      "cell": "q4",
+      "message": "3·q4: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 3,
+      "cell": "q5",
+      "message": "3·q5: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 3,
+      "cell": "q6",
+      "message": "3·q6: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 4,
+      "cell": "w1",
+      "message": "4·w1: không chắc ý chính nào (cách ý kế dưới 2 điểm: 3.2, 3.3) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 4,
+      "cell": "play",
+      "message": "4·play: không chắc ý chính nào (cách ý kế dưới 2 điểm: 4.1, 4.3) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 4,
+      "cell": "q1",
+      "message": "4·q1: không chắc ý chính nào (cách ý kế dưới 2 điểm: 4.1, 4.2) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 4,
+      "cell": "q2",
+      "message": "4·q2: không chắc ý chính nào (cách ý kế dưới 2 điểm: 4.3, 4.1) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 4,
+      "cell": "q3",
+      "message": "4·q3: không chắc ý chính nào (cách ý kế dưới 2 điểm: 4.3, 4.1) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 4,
+      "cell": "q4",
+      "message": "4·q4: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 4,
+      "cell": "q5",
+      "message": "4·q5: không chắc ý chính nào (hoà điểm: 4.1, 4.3) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 4,
+      "cell": "q6",
+      "message": "4·q6: không chắc ý chính nào (cách ý kế dưới 2 điểm: 4.1, 4.3) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 5,
+      "cell": "w1",
+      "message": "5·w1: không chắc ý chính nào (hoà điểm: 4.1, 4.3) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 5,
+      "cell": "w2",
+      "message": "5·w2: không chắc ý chính nào (cách ý kế dưới 2 điểm: 2.2, 2.3) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 5,
+      "cell": "q3",
+      "message": "5·q3: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 5,
+      "cell": "q4",
+      "message": "5·q4: không chắc ý chính nào (cách ý kế dưới 2 điểm: 5.3, 5.2) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 5,
+      "cell": "q6",
+      "message": "5·q6: không chắc ý chính nào (cách ý kế dưới 2 điểm: 5.2, 5.1) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 6,
+      "cell": "w1",
+      "message": "6·w1: không chắc ý chính nào (hoà điểm: 5.2, 5.3) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 6,
+      "cell": "w2",
+      "message": "6·w2: không chắc ý chính nào (cách ý kế dưới 2 điểm: 2.3, 3.3) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 6,
+      "cell": "play",
+      "message": "6·play: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 6,
+      "cell": "q1",
+      "message": "6·q1: không chắc ý chính nào (cách ý kế dưới 2 điểm: 6.3, 1.2) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 6,
+      "cell": "q4",
+      "message": "6·q4: không chắc ý chính nào (cách ý kế dưới 2 điểm: 6.3, 1.2) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 6,
+      "cell": "q5",
+      "message": "6·q5: không chắc ý chính nào (hoà điểm: 6.2, 2.2) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 6,
+      "cell": "q6",
+      "message": "6·q6: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    }
+  ],
+  "counts": {
+    "lessons": 6,
+    "key_points": 18,
+    "key_points_unasked": 11,
+    "key_points_dok1_only": 3,
+    "key_points_over_asked": 0,
+    "core_words": 14,
+    "core_untested": 6,
+    "core_untested_in_question": 3,
+    "core_not_reviewed": 2,
+    "same_sequence_pairs": 1,
+    "play_types": 2,
+    "same_play_pairs": 4,
+    "legacy_tray_lessons": 2,
+    "warmup_single_format_lessons": 0,
+    "tier_trend": "giảm",
+    "unsure_cells": 39,
+    "cells": 55
+  }
+}

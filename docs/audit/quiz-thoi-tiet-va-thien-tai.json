@@ -1,0 +1,3558 @@
+{
+  "format": "quiz-audit/1",
+  "generated_at": "2026-11-29 02:07",
+  "command": "quiz audit --all",
+  "topic": {
+    "slug": "thoi-tiet-va-thien-tai",
+    "dir": "content/discoverer/thoi-tiet-va-thien-tai",
+    "file": "content/discoverer/thoi-tiet-va-thien-tai/_topic.md",
+    "title_en": "Weather and natural hazards",
+    "age_group": "discoverer",
+    "archived": false
+  },
+  "lessons": [
+    {
+      "n": 1,
+      "file": "01-nang-mua-gio-may.md",
+      "slug": "nang-mua-gio-may",
+      "title_en": "Kinds of weather",
+      "key_points": [
+        "Outside, the weather can be sunny, rainy, windy or cloudy.",
+        "Wind is air that is moving.",
+        "Clouds are made of tiny drops of water."
+      ],
+      "vocab": [
+        {
+          "key": "weather",
+          "tier": "core",
+          "term_en": "weather"
+        },
+        {
+          "key": "wind",
+          "tier": "core",
+          "term_en": "wind"
+        },
+        {
+          "key": "cloud",
+          "tier": "core",
+          "term_en": "cloud"
+        },
+        {
+          "key": "puddle",
+          "tier": "extra",
+          "term_en": "puddle"
+        },
+        {
+          "key": "shadow",
+          "tier": "extra",
+          "term_en": "shadow"
+        }
+      ],
+      "cells": [
+        "w1",
+        "w2",
+        "play",
+        "q1",
+        "q2",
+        "q3",
+        "q4",
+        "q5",
+        "q6"
+      ]
+    },
+    {
+      "n": 2,
+      "file": "02-giong-sam-va-set.md",
+      "slug": "giong-sam-va-set",
+      "title_en": "Thunderstorms and lightning",
+      "key_points": [
+        "Thunderstorm clouds are very tall and dark.",
+        "Lightning is a giant spark of electricity.",
+        "Lightning often strikes the tallest thing around."
+      ],
+      "vocab": [
+        {
+          "key": "thunderstorm",
+          "tier": "core",
+          "term_en": "thunderstorm"
+        },
+        {
+          "key": "lightning",
+          "tier": "core",
+          "term_en": "lightning"
+        },
+        {
+          "key": "spark",
+          "tier": "core",
+          "term_en": "spark"
+        },
+        {
+          "key": "hail",
+          "tier": "extra",
+          "term_en": "hail"
+        }
+      ],
+      "cells": [
+        "w1",
+        "w2",
+        "w3",
+        "play",
+        "q1",
+        "q2",
+        "q3",
+        "q4",
+        "q5",
+        "q6"
+      ]
+    },
+    {
+      "n": 3,
+      "file": "03-mua-mua-bao.md",
+      "slug": "mua-mua-bao",
+      "title_en": "How typhoons form",
+      "key_points": [
+        "Typhoons start over warm seas.",
+        "Strong winds spin around a calm eye.",
+        "Over land, a typhoon slowly gets weaker."
+      ],
+      "vocab": [
+        {
+          "key": "typhoon",
+          "tier": "core",
+          "term_en": "typhoon"
+        },
+        {
+          "key": "eye",
+          "tier": "core",
+          "term_en": "eye"
+        },
+        {
+          "key": "spin",
+          "tier": "core",
+          "term_en": "spin"
+        },
+        {
+          "key": "hurricane",
+          "tier": "extra",
+          "term_en": "hurricane"
+        },
+        {
+          "key": "calm",
+          "tier": "extra",
+          "term_en": "calm"
+        }
+      ],
+      "cells": [
+        "w1",
+        "w2",
+        "w3",
+        "play",
+        "q1",
+        "q2",
+        "q3",
+        "q4",
+        "q5",
+        "q6"
+      ]
+    },
+    {
+      "n": 4,
+      "file": "04-lu-lut-va-han-han.md",
+      "slug": "lu-lut-va-han-han",
+      "title_en": "Floods and droughts",
+      "key_points": [
+        "In a flood, water covers land that is usually dry.",
+        "A drought is a long time with too little rain.",
+        "Rain far away can make a river flood here."
+      ],
+      "vocab": [
+        {
+          "key": "flood",
+          "tier": "core",
+          "term_en": "flood"
+        },
+        {
+          "key": "drought",
+          "tier": "core",
+          "term_en": "drought"
+        },
+        {
+          "key": "rise",
+          "tier": "core",
+          "term_en": "rise"
+        },
+        {
+          "key": "crop",
+          "tier": "extra",
+          "term_en": "crop"
+        },
+        {
+          "key": "store",
+          "tier": "extra",
+          "term_en": "store"
+        }
+      ],
+      "cells": [
+        "w1",
+        "w2",
+        "w3",
+        "play",
+        "q1",
+        "q2",
+        "q3",
+        "q4",
+        "q5",
+        "q6"
+      ]
+    },
+    {
+      "n": 5,
+      "file": "05-sat-lo-dat-va-lu-quet.md",
+      "slug": "sat-lo-dat-va-lu-quet",
+      "title_en": "Landslides and flash floods",
+      "key_points": [
+        "Heavy rain can make a steep hillside slide down.",
+        "A flash flood is rain water rushing down very fast.",
+        "Tree roots hold the soil together."
+      ],
+      "vocab": [
+        {
+          "key": "landslide",
+          "tier": "core",
+          "term_en": "landslide"
+        },
+        {
+          "key": "flash_flood",
+          "tier": "core",
+          "term_en": "flash flood"
+        },
+        {
+          "key": "root",
+          "tier": "core",
+          "term_en": "root"
+        },
+        {
+          "key": "slope",
+          "tier": "extra",
+          "term_en": "slope"
+        },
+        {
+          "key": "mud",
+          "tier": "extra",
+          "term_en": "mud"
+        }
+      ],
+      "cells": [
+        "w1",
+        "w2",
+        "w3",
+        "play",
+        "q1",
+        "q2",
+        "q3",
+        "q4",
+        "q5",
+        "q6"
+      ]
+    }
+  ],
+  "skipped_lessons": [
+    {
+      "file": "02-do-thoi-tiet.md",
+      "slug": "do-thoi-tiet",
+      "reason": "archived: true"
+    },
+    {
+      "file": "05-an-toan-khi-co-bao-lu.md",
+      "slug": "an-toan-khi-co-bao-lu",
+      "reason": "archived: true"
+    }
+  ],
+  "cells": [
+    {
+      "lesson": 1,
+      "cell": "w1",
+      "kind": "warmup",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": {
+        "kind": "prior_knowledge",
+        "same_topic": false,
+        "lesson_n": null
+      },
+      "misconception": null,
+      "question_en": "What do you put on when it rains?",
+      "answer_en": [
+        "raincoat"
+      ],
+      "labels_en": [
+        "sun hat",
+        "raincoat",
+        "wool scarf"
+      ],
+      "explanation_en": "Rain slides off the smooth raincoat, so you stay dry.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "1·w1",
+      "match": {
+        "key_point": null,
+        "score": 0,
+        "status": "outside",
+        "reason": "kiến thức nền (recall_from.kind: prior_knowledge)",
+        "shared": [],
+        "candidates": []
+      }
+    },
+    {
+      "lesson": 1,
+      "cell": "w2",
+      "kind": "warmup",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "ho-hap/vi-sao-ta-phai-tho",
+        "same_topic": false,
+        "lesson_n": null
+      },
+      "misconception": null,
+      "question_en": "What happens when Mai breathes on cold glass?",
+      "answer_en": [
+        "foggy glass"
+      ],
+      "labels_en": [
+        "dusty glass",
+        "clear glass",
+        "foggy glass"
+      ],
+      "explanation_en": "Those tiny drops are like a little cloud on glass.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "1·w2",
+      "match": {
+        "key_point": null,
+        "score": 0,
+        "status": "outside",
+        "reason": "ôn chủ đề khác: ho-hap/vi-sao-ta-phai-tho",
+        "shared": [],
+        "candidates": []
+      }
+    },
+    {
+      "lesson": 1,
+      "cell": "play",
+      "kind": "play",
+      "format": "sort_into_groups",
+      "dok": null,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Sort the signs of the weather.",
+      "answer_en": [
+        "Sunny",
+        "Rainy",
+        "Windy"
+      ],
+      "labels_en": [
+        "Sunny",
+        "Rainy",
+        "Windy",
+        "A puddle",
+        "A tree's shadow",
+        "A kite up high",
+        "A wet leaf",
+        "Rice drying in the yard",
+        "A bending tree"
+      ],
+      "explanation_en": "",
+      "choice_count": 6,
+      "group_count": 3,
+      "cell_id": "1·play",
+      "match": {
+        "key_point": "1.1",
+        "score": 5,
+        "shared": [
+          "weather",
+          "sunny",
+          "rainy",
+          "windy"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.1",
+            "score": 5
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 1,
+      "cell": "q1",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which one tells you it is windy?",
+      "answer_en": [
+        "flapping shirt"
+      ],
+      "labels_en": [
+        "flapping shirt",
+        "wet road",
+        "still pond"
+      ],
+      "explanation_en": "Moving air pushes the shirt, so it flaps.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "1·q1",
+      "match": {
+        "key_point": "1.1",
+        "score": 2,
+        "shared": [
+          "windy"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.1",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "1.2",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 1,
+      "cell": "q2",
+      "kind": "quiz",
+      "format": "fill_blank_bank",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Pick the missing word Dark {1} can bring rain.",
+      "question_match_en": "Dark {1} can bring rain.",
+      "answer_en": [
+        "clouds"
+      ],
+      "labels_en": [
+        "smoke",
+        "cotton",
+        "clouds"
+      ],
+      "explanation_en": "Clouds are tiny water drops; big drops fall as rain.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "1·q2",
+      "match": {
+        "key_point": "1.3",
+        "score": 2,
+        "shared": [
+          "cloud"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "1.3",
+          "score": 5,
+          "sure": true
+        }
+      }
+    },
+    {
+      "lesson": 1,
+      "cell": "q3",
+      "kind": "quiz",
+      "format": "multi_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "What should Mai bring in before the rain?",
+      "answer_en": [
+        "rice in the yard",
+        "chillies on a tray"
+      ],
+      "labels_en": [
+        "rice in the yard",
+        "jar for rainwater",
+        "chillies on a tray",
+        "plants in pots"
+      ],
+      "explanation_en": "Dry rice and chillies keep well, but wet ones spoil.",
+      "choice_count": 4,
+      "group_count": null,
+      "cell_id": "1·q3",
+      "match": {
+        "key_point": null,
+        "score": 0,
+        "status": "unsure",
+        "reason": "không chung từ nào với ý chính",
+        "shared": [],
+        "candidates": [],
+        "hint": {
+          "key_point": null,
+          "score": 0,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 1,
+      "cell": "q4",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which day dries Mai's wet shirt fastest?",
+      "answer_en": [
+        "a sunny day"
+      ],
+      "labels_en": [
+        "a sunny day",
+        "a rainy day",
+        "a cloudy day"
+      ],
+      "explanation_en": "Warm sun helps the water leave the shirt fast.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "1·q4",
+      "match": {
+        "key_point": "1.1",
+        "score": 2,
+        "shared": [
+          "sunny"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.1",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "1.1",
+          "score": 2,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 1,
+      "cell": "q5",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "A kite needs wind to fly high.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Moving air pushes the kite up.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "1·q5",
+      "match": {
+        "key_point": "1.2",
+        "score": 2,
+        "shared": [
+          "wind"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.2",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "1.2",
+          "score": 4,
+          "sure": true
+        }
+      }
+    },
+    {
+      "lesson": 1,
+      "cell": "q6",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 3,
+      "recall_from": null,
+      "misconception": "trees_make_wind",
+      "question_en": "Is Na right? The trees are waving, so they make the wind.",
+      "question_match_en": "The trees are waving, so they make the wind.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Wind blows at sea too, where there are no trees.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "1·q6",
+      "match": {
+        "key_point": "1.2",
+        "score": 2,
+        "shared": [
+          "wind"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.2",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "1.2",
+          "score": 2,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 2,
+      "cell": "w1",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "thoi-tiet-va-thien-tai/nang-mua-gio-may",
+        "same_topic": true,
+        "lesson_n": 1
+      },
+      "misconception": null,
+      "question_en": "Clouds are made of smoke.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Clouds are made of tiny drops of water.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "2·w1",
+      "match": {
+        "key_point": "1.3",
+        "score": 3,
+        "shared": [
+          "cloud",
+          "mad"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.3",
+            "score": 3
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 2,
+      "cell": "w2",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "nao-bo-va-giac-quan/day-than-kinh-truyen-tin",
+        "same_topic": false,
+        "lesson_n": null
+      },
+      "misconception": null,
+      "question_en": "Nerves carry a message from your skin to your brain.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Before a thunderstorm, your skin can feel a cool gust.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "2·w2",
+      "match": {
+        "key_point": null,
+        "score": 0,
+        "status": "outside",
+        "reason": "ôn chủ đề khác: nao-bo-va-giac-quan/day-than-kinh-truyen-tin",
+        "shared": [],
+        "candidates": []
+      }
+    },
+    {
+      "lesson": 2,
+      "cell": "w3",
+      "kind": "warmup",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "be-mat-trai-dat/nui-lua",
+        "same_topic": false,
+        "lesson_n": null
+      },
+      "misconception": null,
+      "question_en": "What comes out when a volcano erupts?",
+      "answer_en": [
+        "hot melted rock"
+      ],
+      "labels_en": [
+        "hot melted rock",
+        "ice",
+        "burning wood"
+      ],
+      "explanation_en": "Ash clouds from volcanoes can even make lightning.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "2·w3",
+      "match": {
+        "key_point": null,
+        "score": 0,
+        "status": "outside",
+        "reason": "ôn chủ đề khác: be-mat-trai-dat/nui-lua",
+        "shared": [],
+        "candidates": []
+      }
+    },
+    {
+      "lesson": 2,
+      "cell": "play",
+      "kind": "play",
+      "format": "sort_into_groups",
+      "dok": null,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Sort the parts of a thunderstorm.",
+      "answer_en": [
+        "Storm cloud",
+        "Lightning",
+        "Rain or hail"
+      ],
+      "labels_en": [
+        "Storm cloud",
+        "Lightning",
+        "Rain or hail",
+        "A tall, dark cloud",
+        "A bright zigzag",
+        "Water pouring down",
+        "Dark clouds rolling in",
+        "A cloud lit up",
+        "Little balls of ice"
+      ],
+      "explanation_en": "",
+      "choice_count": 6,
+      "group_count": 3,
+      "cell_id": "2·play",
+      "match": {
+        "key_point": "2.1",
+        "score": 5,
+        "shared": [
+          "thunderstorm",
+          "cloud",
+          "tall",
+          "dark"
+        ],
+        "candidates": [
+          {
+            "key_point": "2.1",
+            "score": 5
+          },
+          {
+            "key_point": "2.2",
+            "score": 2
+          },
+          {
+            "key_point": "2.3",
+            "score": 2
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 2,
+      "cell": "q1",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which cloud can bring a thunderstorm?",
+      "answer_en": [
+        "a tall, dark cloud"
+      ],
+      "labels_en": [
+        "a tall, dark cloud",
+        "a small white cloud",
+        "a thin, high cloud"
+      ],
+      "explanation_en": "Tall storm clouds hold lots of water and ice.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "2·q1",
+      "match": {
+        "key_point": "2.1",
+        "score": 5,
+        "shared": [
+          "thunderstorm",
+          "cloud",
+          "tall",
+          "dark"
+        ],
+        "candidates": [
+          {
+            "key_point": "2.1",
+            "score": 5
+          },
+          {
+            "key_point": "1.3",
+            "score": 1
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 2,
+      "cell": "q2",
+      "kind": "quiz",
+      "format": "fill_blank_bank",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Pick the missing word In a storm, {1} is a giant spark of electricity.",
+      "question_match_en": "In a storm, {1} is a giant spark of electricity.",
+      "answer_en": [
+        "lightning"
+      ],
+      "labels_en": [
+        "lightning",
+        "hail",
+        "rain"
+      ],
+      "explanation_en": "Lightning lights up the whole sky for a moment.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "2·q2",
+      "match": {
+        "key_point": "2.2",
+        "score": 5,
+        "shared": [
+          "lightn",
+          "giant",
+          "spark",
+          "electricity"
+        ],
+        "candidates": [
+          {
+            "key_point": "2.2",
+            "score": 5
+          },
+          {
+            "key_point": "2.3",
+            "score": 2
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 2,
+      "cell": "q3",
+      "kind": "quiz",
+      "format": "multi_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Where does lightning often strike?",
+      "answer_en": [
+        "a lone tree in a field",
+        "a tall tower on a hill",
+        "a mountain top"
+      ],
+      "labels_en": [
+        "a lone tree in a field",
+        "a tall tower on a hill",
+        "a mountain top",
+        "a bush under tall trees",
+        "a garden between tall houses"
+      ],
+      "explanation_en": "Each one is the tallest thing in its place.",
+      "choice_count": 5,
+      "group_count": null,
+      "cell_id": "2·q3",
+      "match": {
+        "key_point": "2.3",
+        "score": 4,
+        "shared": [
+          "lightn",
+          "often",
+          "strik"
+        ],
+        "candidates": [
+          {
+            "key_point": "2.3",
+            "score": 4
+          },
+          {
+            "key_point": "2.1",
+            "score": 2
+          },
+          {
+            "key_point": "2.2",
+            "score": 2
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 2,
+      "cell": "q4",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "When do thunderstorms often grow?",
+      "answer_en": [
+        "a hot, wet afternoon"
+      ],
+      "labels_en": [
+        "a hot, wet afternoon",
+        "a cold, dry morning",
+        "a cool, clear night"
+      ],
+      "explanation_en": "Warm, wet air rises fast and builds tall clouds.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "2·q4",
+      "match": {
+        "key_point": "2.1",
+        "score": 2,
+        "shared": [
+          "thunderstorm"
+        ],
+        "candidates": [
+          {
+            "key_point": "2.1",
+            "score": 2
+          },
+          {
+            "key_point": "2.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "2.1",
+          "score": 4,
+          "sure": true
+        }
+      }
+    },
+    {
+      "lesson": 2,
+      "cell": "q5",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Lightning is fire falling from the sky.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Lightning is a giant spark of electricity, not fire.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "2·q5",
+      "match": {
+        "key_point": "2.2",
+        "score": 2,
+        "shared": [
+          "lightn"
+        ],
+        "candidates": [
+          {
+            "key_point": "2.2",
+            "score": 2
+          },
+          {
+            "key_point": "2.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "2.2",
+          "score": 5,
+          "sure": true
+        }
+      }
+    },
+    {
+      "lesson": 2,
+      "cell": "q6",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 3,
+      "recall_from": null,
+      "misconception": "lightning_never_strikes_twice",
+      "question_en": "Is Na right? Lightning can hit this tall tree again, like before.",
+      "question_match_en": "Lightning can hit this tall tree again, like before.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Lightning can strike the same tall tree many times.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "2·q6",
+      "match": {
+        "key_point": "2.1",
+        "score": 2,
+        "shared": [
+          "tall"
+        ],
+        "candidates": [
+          {
+            "key_point": "2.1",
+            "score": 2
+          },
+          {
+            "key_point": "2.2",
+            "score": 2
+          },
+          {
+            "key_point": "2.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "2.3",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 3,
+      "cell": "w1",
+      "kind": "warmup",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "thoi-tiet-va-thien-tai/giong-sam-va-set",
+        "same_topic": true,
+        "lesson_n": 2
+      },
+      "misconception": null,
+      "question_en": "Where does lightning often strike?",
+      "answer_en": [
+        "a lone tree in a field"
+      ],
+      "labels_en": [
+        "a lone tree in a field",
+        "a bush under tall trees",
+        "a garden between tall houses"
+      ],
+      "explanation_en": "Tall things stand closest to the storm cloud.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "3·w1",
+      "match": {
+        "key_point": "2.3",
+        "score": 4,
+        "shared": [
+          "lightn",
+          "often",
+          "strik"
+        ],
+        "candidates": [
+          {
+            "key_point": "2.3",
+            "score": 4
+          },
+          {
+            "key_point": "2.2",
+            "score": 2
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 3,
+      "cell": "w2",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "be-mat-trai-dat/dong-dat-va-song-than",
+        "same_topic": false,
+        "lesson_n": null
+      },
+      "misconception": null,
+      "question_en": "An earthquake under the sea can make a tsunami.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Storms bring big waves too, but not tsunamis.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "3·w2",
+      "match": {
+        "key_point": null,
+        "score": 0,
+        "status": "outside",
+        "reason": "ôn chủ đề khác: be-mat-trai-dat/dong-dat-va-song-than",
+        "shared": [],
+        "candidates": []
+      }
+    },
+    {
+      "lesson": 3,
+      "cell": "w3",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "thoi-tiet-va-thien-tai/nang-mua-gio-may",
+        "same_topic": true,
+        "lesson_n": 1
+      },
+      "misconception": null,
+      "question_en": "Trees make the wind by waving their branches.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Wind is moving air that pushes the trees.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "3·w3",
+      "match": {
+        "key_point": "1.2",
+        "score": 2,
+        "shared": [
+          "wind"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.2",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "1.2",
+          "score": 4,
+          "sure": true
+        }
+      }
+    },
+    {
+      "lesson": 3,
+      "cell": "play",
+      "kind": "play",
+      "format": "build_tray",
+      "dok": null,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "What helps a typhoon grow?",
+      "answer_en": [
+        "Warm sea",
+        "Rain clouds",
+        "Spinning wind",
+        "Not helping it grow"
+      ],
+      "labels_en": [
+        "Warm sea",
+        "Rain clouds",
+        "Spinning wind",
+        "Not helping it grow",
+        "Warm blue sea",
+        "High mountains",
+        "Clouds piling up",
+        "Sun warming the sea",
+        "Icy cold sea",
+        "Rain clouds at sea",
+        "Dry desert",
+        "Swirling clouds"
+      ],
+      "explanation_en": "",
+      "choice_count": 8,
+      "group_count": 4,
+      "cell_id": "3·play",
+      "match": {
+        "key_point": "3.1",
+        "score": 4,
+        "shared": [
+          "typhoon",
+          "warm",
+          "sea"
+        ],
+        "candidates": [
+          {
+            "key_point": "3.1",
+            "score": 4
+          },
+          {
+            "key_point": "3.2",
+            "score": 2
+          },
+          {
+            "key_point": "3.3",
+            "score": 2
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 3,
+      "cell": "q1",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Where does a typhoon start?",
+      "answer_en": [
+        "over the sea"
+      ],
+      "labels_en": [
+        "over the sea",
+        "over a mountain",
+        "over a forest"
+      ],
+      "explanation_en": "Warm sea water helps a typhoon grow strong.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "3·q1",
+      "match": {
+        "key_point": "3.1",
+        "score": 4,
+        "shared": [
+          "typhoon",
+          "start",
+          "sea"
+        ],
+        "candidates": [
+          {
+            "key_point": "3.1",
+            "score": 4
+          },
+          {
+            "key_point": "3.3",
+            "score": 2
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 3,
+      "cell": "q2",
+      "kind": "quiz",
+      "format": "fill_blank_bank",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Pick the missing word A {1} is a giant spinning storm.",
+      "question_match_en": "A {1} is a giant spinning storm.",
+      "answer_en": [
+        "typhoon"
+      ],
+      "labels_en": [
+        "typhoon",
+        "thunderstorm",
+        "breeze"
+      ],
+      "explanation_en": "A typhoon spins far wider than a thunderstorm.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "3·q2",
+      "match": {
+        "key_point": "3.1",
+        "score": 2,
+        "shared": [
+          "typhoon"
+        ],
+        "candidates": [
+          {
+            "key_point": "3.1",
+            "score": 2
+          },
+          {
+            "key_point": "3.3",
+            "score": 2
+          },
+          {
+            "key_point": "2.2",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "3.1",
+          "score": 2,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 3,
+      "cell": "q3",
+      "kind": "quiz",
+      "format": "multi_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "What can a typhoon bring?",
+      "answer_en": [
+        "strong wind",
+        "heavy rain",
+        "big waves"
+      ],
+      "labels_en": [
+        "strong wind",
+        "heavy rain",
+        "lava",
+        "big waves",
+        "volcano ash"
+      ],
+      "explanation_en": "Strong wind over the sea also whips up big waves.",
+      "choice_count": 5,
+      "group_count": null,
+      "cell_id": "3·q3",
+      "match": {
+        "key_point": "3.2",
+        "score": 3,
+        "shared": [
+          "strong",
+          "wind"
+        ],
+        "candidates": [
+          {
+            "key_point": "3.2",
+            "score": 3
+          },
+          {
+            "key_point": "3.1",
+            "score": 2
+          },
+          {
+            "key_point": "3.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 3.2, 3.1",
+        "hint": {
+          "key_point": "3.1",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 3,
+      "cell": "q4",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Where will this typhoon be weakest?",
+      "answer_en": [
+        "over the mountains"
+      ],
+      "labels_en": [
+        "over the warm sea",
+        "at the coast",
+        "over the mountains"
+      ],
+      "explanation_en": "Far from the sea, mountains slow its winds.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "3·q4",
+      "match": {
+        "key_point": "3.1",
+        "score": 2,
+        "shared": [
+          "typhoon"
+        ],
+        "candidates": [
+          {
+            "key_point": "3.1",
+            "score": 2
+          },
+          {
+            "key_point": "3.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "3.1",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 3,
+      "cell": "q5",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Hurricanes and typhoons are the same kind of storm.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Both are giant spinning storms from warm seas.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "3·q5",
+      "match": {
+        "key_point": "3.1",
+        "score": 2,
+        "shared": [
+          "typhoon"
+        ],
+        "candidates": [
+          {
+            "key_point": "3.1",
+            "score": 2
+          },
+          {
+            "key_point": "3.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "3.1",
+          "score": 4,
+          "sure": true
+        }
+      }
+    },
+    {
+      "lesson": 3,
+      "cell": "q6",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 3,
+      "recall_from": null,
+      "misconception": "calm_means_storm_over",
+      "question_en": "Is Na right? The wind has stopped, so the typhoon is over.",
+      "question_match_en": "The wind has stopped, so the typhoon is over.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "When the calm eye passes, strong wind comes back.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "3·q6",
+      "match": {
+        "key_point": "3.1",
+        "score": 2,
+        "shared": [
+          "typhoon"
+        ],
+        "candidates": [
+          {
+            "key_point": "3.1",
+            "score": 2
+          },
+          {
+            "key_point": "3.2",
+            "score": 2
+          },
+          {
+            "key_point": "3.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "3.2",
+          "score": 5,
+          "sure": true
+        }
+      }
+    },
+    {
+      "lesson": 4,
+      "cell": "w1",
+      "kind": "warmup",
+      "format": "fill_blank_bank",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "thoi-tiet-va-thien-tai/mua-mua-bao",
+        "same_topic": true,
+        "lesson_n": 3
+      },
+      "misconception": null,
+      "question_en": "Pick the missing word Typhoons start over the warm {1}.",
+      "question_match_en": "Typhoons start over the warm {1}.",
+      "answer_en": [
+        "sea"
+      ],
+      "labels_en": [
+        "sea",
+        "mountain",
+        "forest"
+      ],
+      "explanation_en": "Warm sea water helps a typhoon grow strong.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "4·w1",
+      "match": {
+        "key_point": "3.1",
+        "score": 5,
+        "shared": [
+          "typhoon",
+          "start",
+          "warm",
+          "sea"
+        ],
+        "candidates": [
+          {
+            "key_point": "3.1",
+            "score": 5
+          },
+          {
+            "key_point": "3.3",
+            "score": 2
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 4,
+      "cell": "w2",
+      "kind": "warmup",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "be-mat-trai-dat/dat-va-nuoc-tren-trai-dat",
+        "same_topic": false,
+        "lesson_n": null
+      },
+      "misconception": null,
+      "question_en": "Which one is a river?",
+      "answer_en": [
+        "river"
+      ],
+      "labels_en": [
+        "lake",
+        "pond",
+        "river"
+      ],
+      "explanation_en": "A river flows a long way across the land.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "4·w2",
+      "match": {
+        "key_point": null,
+        "score": 0,
+        "status": "outside",
+        "reason": "ôn chủ đề khác: be-mat-trai-dat/dat-va-nuoc-tren-trai-dat",
+        "shared": [],
+        "candidates": []
+      }
+    },
+    {
+      "lesson": 4,
+      "cell": "w3",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "thoi-tiet-va-thien-tai/nang-mua-gio-may",
+        "same_topic": true,
+        "lesson_n": 1
+      },
+      "misconception": null,
+      "question_en": "Rain is water that falls from clouds.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Lots of rain fills up the rivers.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "4·w3",
+      "match": {
+        "key_point": "1.3",
+        "score": 3,
+        "shared": [
+          "cloud",
+          "water"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.3",
+            "score": 3
+          },
+          {
+            "key_point": "2.1",
+            "score": 1
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 4,
+      "cell": "play",
+      "kind": "play",
+      "format": "build_tray",
+      "dok": null,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Too much or too little water?",
+      "answer_en": [
+        "Flood",
+        "Drought",
+        "Saving water",
+        "Not saving water"
+      ],
+      "labels_en": [
+        "Flood",
+        "Drought",
+        "Saving water",
+        "Not saving water",
+        "Fields under water",
+        "A tap left running",
+        "A cracked field",
+        "A jar to catch rain",
+        "A river over its banks",
+        "A leaking pipe",
+        "A dried-up pond",
+        "Hosing the road",
+        "A water tank"
+      ],
+      "explanation_en": "",
+      "choice_count": 9,
+      "group_count": 4,
+      "cell_id": "4·play",
+      "match": {
+        "key_point": "4.2",
+        "score": 4,
+        "shared": [
+          "drought",
+          "littl",
+          "rain"
+        ],
+        "candidates": [
+          {
+            "key_point": "4.2",
+            "score": 4
+          },
+          {
+            "key_point": "4.3",
+            "score": 4
+          },
+          {
+            "key_point": "4.1",
+            "score": 3
+          }
+        ],
+        "status": "unsure",
+        "reason": "hoà điểm: 4.2, 4.3"
+      }
+    },
+    {
+      "lesson": 4,
+      "cell": "q1",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which picture shows a flood?",
+      "answer_en": [
+        "a flooded field"
+      ],
+      "labels_en": [
+        "a cracked field",
+        "a flooded field",
+        "a green field"
+      ],
+      "explanation_en": "Brown floodwater covers the field and even the road.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "4·q1",
+      "match": {
+        "key_point": "4.1",
+        "score": 2,
+        "shared": [
+          "flood"
+        ],
+        "candidates": [
+          {
+            "key_point": "4.1",
+            "score": 2
+          },
+          {
+            "key_point": "4.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "4.1",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 4,
+      "cell": "q2",
+      "kind": "quiz",
+      "format": "fill_blank_bank",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Pick the missing word A long time with too little rain is a {1}.",
+      "question_match_en": "A long time with too little rain is a {1}.",
+      "answer_en": [
+        "drought"
+      ],
+      "labels_en": [
+        "drought",
+        "flood",
+        "storm"
+      ],
+      "explanation_en": "A drought can last for weeks or even months.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "4·q2",
+      "match": {
+        "key_point": "4.2",
+        "score": 6,
+        "shared": [
+          "drought",
+          "long",
+          "tim",
+          "littl",
+          "rain"
+        ],
+        "candidates": [
+          {
+            "key_point": "4.2",
+            "score": 6
+          },
+          {
+            "key_point": "4.3",
+            "score": 2
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 4,
+      "cell": "q3",
+      "kind": "quiz",
+      "format": "multi_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "What can happen in a drought?",
+      "answer_en": [
+        "wells run dry",
+        "fields turn brown"
+      ],
+      "labels_en": [
+        "streets fill with water",
+        "ponds overflow",
+        "wells run dry",
+        "fields turn brown"
+      ],
+      "explanation_en": "With little rain, water in the ground runs low.",
+      "choice_count": 4,
+      "group_count": null,
+      "cell_id": "4·q3",
+      "match": {
+        "key_point": "4.1",
+        "score": 2,
+        "shared": [
+          "dry"
+        ],
+        "candidates": [
+          {
+            "key_point": "4.1",
+            "score": 2
+          },
+          {
+            "key_point": "4.2",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "4.2",
+          "score": 4,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 4,
+      "cell": "q4",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "After heavy rain in the hills, what floods first?",
+      "answer_en": [
+        "the low field"
+      ],
+      "labels_en": [
+        "the low field",
+        "the high road",
+        "the hilltop"
+      ],
+      "explanation_en": "Water runs down and fills low places first.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "4·q4",
+      "match": {
+        "key_point": "4.3",
+        "score": 3,
+        "shared": [
+          "rain",
+          "flood"
+        ],
+        "candidates": [
+          {
+            "key_point": "4.3",
+            "score": 3
+          },
+          {
+            "key_point": "4.1",
+            "score": 2
+          },
+          {
+            "key_point": "4.2",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 4.3, 4.1",
+        "hint": {
+          "key_point": "4.1",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 4,
+      "cell": "q5",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "A lake full of water is a flood.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "A flood is water where land is usually dry.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "4·q5",
+      "match": {
+        "key_point": "4.1",
+        "score": 3,
+        "shared": [
+          "flood",
+          "water"
+        ],
+        "candidates": [
+          {
+            "key_point": "4.1",
+            "score": 3
+          },
+          {
+            "key_point": "4.3",
+            "score": 2
+          },
+          {
+            "key_point": "1.3",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 4.1, 4.3",
+        "hint": {
+          "key_point": "4.1",
+          "score": 6,
+          "sure": true
+        }
+      }
+    },
+    {
+      "lesson": 4,
+      "cell": "q6",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 3,
+      "recall_from": null,
+      "misconception": "flood_only_where_it_rains",
+      "question_en": "Is Na right? It is sunny here, but the river can still flood.",
+      "question_match_en": "It is sunny here, but the river can still flood.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Rain in the mountains can flow down here.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "4·q6",
+      "match": {
+        "key_point": "4.3",
+        "score": 3,
+        "shared": [
+          "river",
+          "flood"
+        ],
+        "candidates": [
+          {
+            "key_point": "4.3",
+            "score": 3
+          },
+          {
+            "key_point": "4.1",
+            "score": 2
+          },
+          {
+            "key_point": "1.1",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 4.3, 4.1",
+        "hint": {
+          "key_point": "4.3",
+          "score": 4,
+          "sure": true
+        }
+      }
+    },
+    {
+      "lesson": 5,
+      "cell": "w1",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "thoi-tiet-va-thien-tai/lu-lut-va-han-han",
+        "same_topic": true,
+        "lesson_n": 4
+      },
+      "misconception": null,
+      "question_en": "A river can only flood when it rains right here.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Rain far away can still make a river flood.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "5·w1",
+      "match": {
+        "key_point": "4.3",
+        "score": 4,
+        "shared": [
+          "rain",
+          "river",
+          "flood"
+        ],
+        "candidates": [
+          {
+            "key_point": "4.3",
+            "score": 4
+          },
+          {
+            "key_point": "4.1",
+            "score": 2
+          },
+          {
+            "key_point": "4.2",
+            "score": 2
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 5,
+      "cell": "w2",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "thoi-tiet-va-thien-tai/mua-mua-bao",
+        "same_topic": true,
+        "lesson_n": 3
+      },
+      "misconception": null,
+      "question_en": "Over land, a typhoon slowly gets weaker.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "But its heavy rain can still soak the hills.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "5·w2",
+      "match": {
+        "key_point": "3.3",
+        "score": 6,
+        "shared": [
+          "land",
+          "typhoon",
+          "slowly",
+          "get",
+          "weaker"
+        ],
+        "candidates": [
+          {
+            "key_point": "3.3",
+            "score": 6
+          },
+          {
+            "key_point": "3.1",
+            "score": 2
+          },
+          {
+            "key_point": "4.1",
+            "score": 1
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 5,
+      "cell": "w3",
+      "kind": "warmup",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "be-mat-trai-dat/dat-va-nuoc-tren-trai-dat",
+        "same_topic": false,
+        "lesson_n": null
+      },
+      "misconception": null,
+      "question_en": "Which one is a mountain?",
+      "answer_en": [
+        "mountain"
+      ],
+      "labels_en": [
+        "island",
+        "mountain",
+        "forest"
+      ],
+      "explanation_en": "Mountains have steep sides that can slide in heavy rain.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "5·w3",
+      "match": {
+        "key_point": null,
+        "score": 0,
+        "status": "outside",
+        "reason": "ôn chủ đề khác: be-mat-trai-dat/dat-va-nuoc-tren-trai-dat",
+        "shared": [],
+        "candidates": []
+      }
+    },
+    {
+      "lesson": 5,
+      "cell": "play",
+      "kind": "play",
+      "format": "sort_into_groups",
+      "dok": null,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "What makes a slide likely? What holds the soil?",
+      "answer_en": [
+        "Makes slides likely",
+        "Holds the soil"
+      ],
+      "labels_en": [
+        "Makes slides likely",
+        "Holds the soil",
+        "Heavy rain on hills",
+        "Tree roots",
+        "A steep, rocky slope",
+        "A bare hillside",
+        "A typhoon arriving",
+        "A forest on a hill",
+        "Loose, wet soil",
+        "Hills covered in thick grass"
+      ],
+      "explanation_en": "",
+      "choice_count": 8,
+      "group_count": 2,
+      "cell_id": "5·play",
+      "match": {
+        "key_point": "5.1",
+        "score": 7,
+        "shared": [
+          "heavy",
+          "rain",
+          "mak",
+          "steep",
+          "hillsid",
+          "slid"
+        ],
+        "candidates": [
+          {
+            "key_point": "5.1",
+            "score": 7
+          },
+          {
+            "key_point": "5.3",
+            "score": 5
+          },
+          {
+            "key_point": "5.2",
+            "score": 2
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 5,
+      "cell": "q1",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "What can make a steep hillside slide down?",
+      "answer_en": [
+        "heavy rain"
+      ],
+      "labels_en": [
+        "heavy rain",
+        "bright sunshine",
+        "gentle wind"
+      ],
+      "explanation_en": "Soaked soil grows heavy and slips down the slope.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "5·q1",
+      "match": {
+        "key_point": "5.1",
+        "score": 8,
+        "shared": [
+          "heavy",
+          "rain",
+          "mak",
+          "steep",
+          "hillsid",
+          "slid",
+          "down"
+        ],
+        "candidates": [
+          {
+            "key_point": "5.1",
+            "score": 8
+          },
+          {
+            "key_point": "5.2",
+            "score": 3
+          },
+          {
+            "key_point": "4.3",
+            "score": 2
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 5,
+      "cell": "q2",
+      "kind": "quiz",
+      "format": "fill_blank_bank",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Pick the missing word A {1} is rain water rushing down very fast.",
+      "question_match_en": "A {1} is rain water rushing down very fast.",
+      "answer_en": [
+        "flash flood"
+      ],
+      "labels_en": [
+        "landslide",
+        "flash flood",
+        "drought"
+      ],
+      "explanation_en": "A flash flood can come a few hours after rain.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "5·q2",
+      "match": {
+        "key_point": "5.2",
+        "score": 8,
+        "shared": [
+          "flash",
+          "flood",
+          "rain",
+          "water",
+          "rush",
+          "down",
+          "fast"
+        ],
+        "candidates": [
+          {
+            "key_point": "5.2",
+            "score": 8
+          },
+          {
+            "key_point": "5.1",
+            "score": 3
+          },
+          {
+            "key_point": "4.1",
+            "score": 2
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 5,
+      "cell": "q3",
+      "kind": "quiz",
+      "format": "multi_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Where do landslides happen most often?",
+      "answer_en": [
+        "steep mountainsides"
+      ],
+      "labels_en": [
+        "flat rice fields",
+        "steep mountainsides",
+        "calm lakes",
+        "flat sandy beaches"
+      ],
+      "explanation_en": "Steep land around the world can slide in heavy rain.",
+      "choice_count": 4,
+      "group_count": null,
+      "cell_id": "5·q3",
+      "match": {
+        "key_point": "5.1",
+        "score": 2,
+        "shared": [
+          "steep"
+        ],
+        "candidates": [
+          {
+            "key_point": "5.1",
+            "score": 2
+          },
+          {
+            "key_point": "2.3",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "5.1",
+          "score": 5,
+          "sure": true
+        }
+      }
+    },
+    {
+      "lesson": 5,
+      "cell": "q4",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "After heavy mountain rain, which floods fastest?",
+      "answer_en": [
+        "a small mountain stream"
+      ],
+      "labels_en": [
+        "a wide river on the plain",
+        "a small mountain stream",
+        "a village pond"
+      ],
+      "explanation_en": "Steep streams close to the rain rise very fast.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "5·q4",
+      "match": {
+        "key_point": "5.1",
+        "score": 3,
+        "shared": [
+          "heavy",
+          "rain"
+        ],
+        "candidates": [
+          {
+            "key_point": "5.1",
+            "score": 3
+          },
+          {
+            "key_point": "5.2",
+            "score": 3
+          },
+          {
+            "key_point": "4.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "hoà điểm: 5.1, 5.2",
+        "hint": {
+          "key_point": "5.1",
+          "score": 4,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 5,
+      "cell": "q5",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "A flash flood can rush down on a sunny day.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Rain far up the mountain can rush down here.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "5·q5",
+      "match": {
+        "key_point": "5.2",
+        "score": 5,
+        "shared": [
+          "flash",
+          "flood",
+          "rush",
+          "down"
+        ],
+        "candidates": [
+          {
+            "key_point": "5.2",
+            "score": 5
+          },
+          {
+            "key_point": "5.1",
+            "score": 2
+          },
+          {
+            "key_point": "1.1",
+            "score": 1
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 5,
+      "cell": "q6",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 3,
+      "recall_from": null,
+      "misconception": "trees_make_hills_slide",
+      "question_en": "Is Na right? Without heavy trees, this hill will slide less.",
+      "question_match_en": "Without heavy trees, this hill will slide less.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Tree roots hold soil, so bare hills slide more easily.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "5·q6",
+      "match": {
+        "key_point": "5.1",
+        "score": 3,
+        "shared": [
+          "heavy",
+          "slid"
+        ],
+        "candidates": [
+          {
+            "key_point": "5.1",
+            "score": 3
+          },
+          {
+            "key_point": "5.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 5.1, 5.3",
+        "hint": {
+          "key_point": "5.3",
+          "score": 5,
+          "sure": true
+        }
+      }
+    }
+  ],
+  "key_points": [
+    {
+      "id": "1.1",
+      "lesson": 1,
+      "index": 1,
+      "en": "Outside, the weather can be sunny, rainy, windy or cloudy.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [
+        "1·play"
+      ],
+      "maybe": [
+        "1·q1",
+        "1·q4",
+        "4·q6"
+      ]
+    },
+    {
+      "id": "1.2",
+      "lesson": 1,
+      "index": 2,
+      "en": "Wind is air that is moving.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [],
+      "maybe": [
+        "1·q1",
+        "1·q5",
+        "1·q6",
+        "3·w3"
+      ]
+    },
+    {
+      "id": "1.3",
+      "lesson": 1,
+      "index": 3,
+      "en": "Clouds are made of tiny drops of water.",
+      "asked": [
+        "2·w1",
+        "4·w3"
+      ],
+      "asked_count": 2,
+      "max_dok": 1,
+      "play": [],
+      "maybe": [
+        "1·q2",
+        "4·q5"
+      ]
+    },
+    {
+      "id": "2.1",
+      "lesson": 2,
+      "index": 1,
+      "en": "Thunderstorm clouds are very tall and dark.",
+      "asked": [
+        "2·q1"
+      ],
+      "asked_count": 1,
+      "max_dok": 1,
+      "play": [
+        "2·play"
+      ],
+      "maybe": [
+        "2·q4",
+        "2·q6"
+      ]
+    },
+    {
+      "id": "2.2",
+      "lesson": 2,
+      "index": 2,
+      "en": "Lightning is a giant spark of electricity.",
+      "asked": [
+        "2·q2"
+      ],
+      "asked_count": 1,
+      "max_dok": 1,
+      "play": [],
+      "maybe": [
+        "2·q5",
+        "2·q6",
+        "3·q2"
+      ]
+    },
+    {
+      "id": "2.3",
+      "lesson": 2,
+      "index": 3,
+      "en": "Lightning often strikes the tallest thing around.",
+      "asked": [
+        "2·q3",
+        "3·w1"
+      ],
+      "asked_count": 2,
+      "max_dok": 2,
+      "play": [],
+      "maybe": [
+        "2·q4",
+        "2·q5",
+        "2·q6",
+        "5·q3"
+      ]
+    },
+    {
+      "id": "3.1",
+      "lesson": 3,
+      "index": 1,
+      "en": "Typhoons start over warm seas.",
+      "asked": [
+        "3·q1",
+        "4·w1"
+      ],
+      "asked_count": 2,
+      "max_dok": 1,
+      "play": [
+        "3·play"
+      ],
+      "maybe": [
+        "3·q2",
+        "3·q3",
+        "3·q4",
+        "3·q5",
+        "3·q6"
+      ]
+    },
+    {
+      "id": "3.2",
+      "lesson": 3,
+      "index": 2,
+      "en": "Strong winds spin around a calm eye.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [],
+      "maybe": [
+        "3·q3",
+        "3·q6"
+      ]
+    },
+    {
+      "id": "3.3",
+      "lesson": 3,
+      "index": 3,
+      "en": "Over land, a typhoon slowly gets weaker.",
+      "asked": [
+        "5·w2"
+      ],
+      "asked_count": 1,
+      "max_dok": 1,
+      "play": [],
+      "maybe": [
+        "3·q2",
+        "3·q3",
+        "3·q4",
+        "3·q5",
+        "3·q6"
+      ]
+    },
+    {
+      "id": "4.1",
+      "lesson": 4,
+      "index": 1,
+      "en": "In a flood, water covers land that is usually dry.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [],
+      "maybe": [
+        "4·play",
+        "4·q1",
+        "4·q3",
+        "4·q4",
+        "4·q5",
+        "4·q6"
+      ]
+    },
+    {
+      "id": "4.2",
+      "lesson": 4,
+      "index": 2,
+      "en": "A drought is a long time with too little rain.",
+      "asked": [
+        "4·q2"
+      ],
+      "asked_count": 1,
+      "max_dok": 1,
+      "play": [],
+      "maybe": [
+        "4·play",
+        "4·q3",
+        "4·q4"
+      ]
+    },
+    {
+      "id": "4.3",
+      "lesson": 4,
+      "index": 3,
+      "en": "Rain far away can make a river flood here.",
+      "asked": [
+        "5·w1"
+      ],
+      "asked_count": 1,
+      "max_dok": 1,
+      "play": [],
+      "maybe": [
+        "4·play",
+        "4·q1",
+        "4·q4",
+        "4·q5",
+        "4·q6",
+        "5·q4"
+      ]
+    },
+    {
+      "id": "5.1",
+      "lesson": 5,
+      "index": 1,
+      "en": "Heavy rain can make a steep hillside slide down.",
+      "asked": [
+        "5·q1"
+      ],
+      "asked_count": 1,
+      "max_dok": 1,
+      "play": [
+        "5·play"
+      ],
+      "maybe": [
+        "5·q3",
+        "5·q4",
+        "5·q6"
+      ]
+    },
+    {
+      "id": "5.2",
+      "lesson": 5,
+      "index": 2,
+      "en": "A flash flood is rain water rushing down very fast.",
+      "asked": [
+        "5·q2",
+        "5·q5"
+      ],
+      "asked_count": 2,
+      "max_dok": 2,
+      "play": [],
+      "maybe": [
+        "5·q4"
+      ]
+    },
+    {
+      "id": "5.3",
+      "lesson": 5,
+      "index": 3,
+      "en": "Tree roots hold the soil together.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [],
+      "maybe": [
+        "5·q6"
+      ]
+    }
+  ],
+  "core_words": [
+    {
+      "lesson": 1,
+      "key": "weather",
+      "term": "weather",
+      "tested_in": [],
+      "in_question": [],
+      "reviewed_in": [],
+      "last_lesson": false
+    },
+    {
+      "lesson": 1,
+      "key": "wind",
+      "term": "wind",
+      "tested_in": [],
+      "in_question": [
+        "q5",
+        "q6"
+      ],
+      "reviewed_in": [
+        {
+          "lesson": 3,
+          "cell": "w3"
+        },
+        {
+          "lesson": 3,
+          "cell": "q3"
+        },
+        {
+          "lesson": 3,
+          "cell": "q6"
+        },
+        {
+          "lesson": 5,
+          "cell": "q1"
+        }
+      ],
+      "last_lesson": false
+    },
+    {
+      "lesson": 1,
+      "key": "cloud",
+      "term": "cloud",
+      "tested_in": [
+        "q2"
+      ],
+      "in_question": [],
+      "reviewed_in": [
+        {
+          "lesson": 2,
+          "cell": "w1"
+        },
+        {
+          "lesson": 2,
+          "cell": "q1"
+        },
+        {
+          "lesson": 4,
+          "cell": "w3"
+        }
+      ],
+      "last_lesson": false
+    },
+    {
+      "lesson": 2,
+      "key": "thunderstorm",
+      "term": "thunderstorm",
+      "tested_in": [],
+      "in_question": [
+        "q1",
+        "q4"
+      ],
+      "reviewed_in": [
+        {
+          "lesson": 3,
+          "cell": "q2"
+        }
+      ],
+      "last_lesson": false
+    },
+    {
+      "lesson": 2,
+      "key": "lightning",
+      "term": "lightning",
+      "tested_in": [
+        "q2"
+      ],
+      "in_question": [
+        "q3",
+        "q5",
+        "q6"
+      ],
+      "reviewed_in": [
+        {
+          "lesson": 3,
+          "cell": "w1"
+        }
+      ],
+      "last_lesson": false
+    },
+    {
+      "lesson": 2,
+      "key": "spark",
+      "term": "spark",
+      "tested_in": [
+        "q2 (câu hỏi)"
+      ],
+      "in_question": [],
+      "reviewed_in": [],
+      "last_lesson": false
+    },
+    {
+      "lesson": 3,
+      "key": "typhoon",
+      "term": "typhoon",
+      "tested_in": [
+        "q2"
+      ],
+      "in_question": [
+        "q1",
+        "q3",
+        "q4",
+        "q5",
+        "q6"
+      ],
+      "reviewed_in": [
+        {
+          "lesson": 4,
+          "cell": "w1"
+        },
+        {
+          "lesson": 5,
+          "cell": "w2"
+        }
+      ],
+      "last_lesson": false
+    },
+    {
+      "lesson": 3,
+      "key": "eye",
+      "term": "eye",
+      "tested_in": [],
+      "in_question": [],
+      "reviewed_in": [],
+      "last_lesson": false
+    },
+    {
+      "lesson": 3,
+      "key": "spin",
+      "term": "spin",
+      "tested_in": [],
+      "in_question": [],
+      "reviewed_in": [],
+      "last_lesson": false
+    },
+    {
+      "lesson": 4,
+      "key": "flood",
+      "term": "flood",
+      "tested_in": [
+        "q1"
+      ],
+      "in_question": [
+        "q4",
+        "q5",
+        "q6"
+      ],
+      "reviewed_in": [
+        {
+          "lesson": 5,
+          "cell": "w1"
+        },
+        {
+          "lesson": 5,
+          "cell": "q2"
+        },
+        {
+          "lesson": 5,
+          "cell": "q4"
+        },
+        {
+          "lesson": 5,
+          "cell": "q5"
+        }
+      ],
+      "last_lesson": false
+    },
+    {
+      "lesson": 4,
+      "key": "drought",
+      "term": "drought",
+      "tested_in": [
+        "q2"
+      ],
+      "in_question": [
+        "q3"
+      ],
+      "reviewed_in": [
+        {
+          "lesson": 5,
+          "cell": "q2"
+        }
+      ],
+      "last_lesson": false
+    },
+    {
+      "lesson": 4,
+      "key": "rise",
+      "term": "rise",
+      "tested_in": [],
+      "in_question": [],
+      "reviewed_in": [],
+      "last_lesson": false
+    },
+    {
+      "lesson": 5,
+      "key": "landslide",
+      "term": "landslide",
+      "tested_in": [],
+      "in_question": [
+        "q3"
+      ],
+      "reviewed_in": [],
+      "last_lesson": true
+    },
+    {
+      "lesson": 5,
+      "key": "flash_flood",
+      "term": "flash flood",
+      "tested_in": [
+        "q2"
+      ],
+      "in_question": [
+        "q5"
+      ],
+      "reviewed_in": [],
+      "last_lesson": true
+    },
+    {
+      "lesson": 5,
+      "key": "root",
+      "term": "root",
+      "tested_in": [],
+      "in_question": [],
+      "reviewed_in": [],
+      "last_lesson": true
+    }
+  ],
+  "extra_words": [
+    {
+      "lesson": 1,
+      "key": "puddle",
+      "term": "puddle"
+    },
+    {
+      "lesson": 1,
+      "key": "shadow",
+      "term": "shadow"
+    },
+    {
+      "lesson": 2,
+      "key": "hail",
+      "term": "hail"
+    },
+    {
+      "lesson": 3,
+      "key": "hurricane",
+      "term": "hurricane"
+    },
+    {
+      "lesson": 3,
+      "key": "calm",
+      "term": "calm"
+    },
+    {
+      "lesson": 4,
+      "key": "crop",
+      "term": "crop"
+    },
+    {
+      "lesson": 4,
+      "key": "store",
+      "term": "store"
+    },
+    {
+      "lesson": 5,
+      "key": "slope",
+      "term": "slope"
+    },
+    {
+      "lesson": 5,
+      "key": "mud",
+      "term": "mud"
+    }
+  ],
+  "template": {
+    "lessons": [
+      {
+        "lesson": 1,
+        "quiz_formats": [
+          "single_choice",
+          "fill_blank_bank",
+          "multi_choice",
+          "single_choice",
+          "true_false",
+          "true_false"
+        ],
+        "warmup_formats": [
+          "single_choice",
+          "single_choice"
+        ],
+        "warmup_distinct": 1,
+        "play": "sort_into_groups",
+        "play_groups": 3,
+        "play_items": 6,
+        "q5_format": "true_false",
+        "q5_choices": 2,
+        "tier": 1,
+        "tier_source": "estimated",
+        "tier_play": 1,
+        "tier_q5": 1
+      },
+      {
+        "lesson": 2,
+        "quiz_formats": [
+          "single_choice",
+          "fill_blank_bank",
+          "multi_choice",
+          "single_choice",
+          "true_false",
+          "true_false"
+        ],
+        "warmup_formats": [
+          "true_false",
+          "true_false",
+          "single_choice"
+        ],
+        "warmup_distinct": 2,
+        "play": "sort_into_groups",
+        "play_groups": 3,
+        "play_items": 6,
+        "q5_format": "true_false",
+        "q5_choices": 2,
+        "tier": 1,
+        "tier_source": "estimated",
+        "tier_play": 1,
+        "tier_q5": 1
+      },
+      {
+        "lesson": 3,
+        "quiz_formats": [
+          "single_choice",
+          "fill_blank_bank",
+          "multi_choice",
+          "single_choice",
+          "true_false",
+          "true_false"
+        ],
+        "warmup_formats": [
+          "single_choice",
+          "true_false",
+          "true_false"
+        ],
+        "warmup_distinct": 2,
+        "play": "build_tray",
+        "play_groups": 4,
+        "play_items": 8,
+        "q5_format": "true_false",
+        "q5_choices": 2,
+        "tier": 1,
+        "tier_source": "estimated",
+        "tier_play": null,
+        "tier_q5": 1
+      },
+      {
+        "lesson": 4,
+        "quiz_formats": [
+          "single_choice",
+          "fill_blank_bank",
+          "multi_choice",
+          "single_choice",
+          "true_false",
+          "true_false"
+        ],
+        "warmup_formats": [
+          "fill_blank_bank",
+          "single_choice",
+          "true_false"
+        ],
+        "warmup_distinct": 3,
+        "play": "build_tray",
+        "play_groups": 4,
+        "play_items": 9,
+        "q5_format": "true_false",
+        "q5_choices": 2,
+        "tier": 1,
+        "tier_source": "estimated",
+        "tier_play": null,
+        "tier_q5": 1
+      },
+      {
+        "lesson": 5,
+        "quiz_formats": [
+          "single_choice",
+          "fill_blank_bank",
+          "multi_choice",
+          "single_choice",
+          "true_false",
+          "true_false"
+        ],
+        "warmup_formats": [
+          "true_false",
+          "true_false",
+          "single_choice"
+        ],
+        "warmup_distinct": 2,
+        "play": "sort_into_groups",
+        "play_groups": 2,
+        "play_items": 8,
+        "q5_format": "true_false",
+        "q5_choices": 2,
+        "tier": 1,
+        "tier_source": "estimated",
+        "tier_play": 1,
+        "tier_q5": 1
+      }
+    ],
+    "allowed_formats": [
+      "single_choice",
+      "multi_choice",
+      "true_false",
+      "fill_blank_bank",
+      "order_sequence",
+      "picture_bar_chart"
+    ],
+    "unused_formats": [
+      "order_sequence",
+      "picture_bar_chart"
+    ],
+    "same_sequence_pairs": [
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        4,
+        5
+      ]
+    ],
+    "play_types": [
+      "sort_into_groups",
+      "build_tray"
+    ],
+    "same_play_pairs": [
+      [
+        1,
+        2
+      ],
+      [
+        3,
+        4
+      ]
+    ],
+    "warmup_single_format_lessons": [
+      1
+    ],
+    "tier_source": "estimated",
+    "tier_drops": [],
+    "tier_trend": "phẳng"
+  },
+  "warnings": [
+    {
+      "code": "lp_unasked",
+      "key_point": "1.1",
+      "lesson": 1,
+      "message": "ý 1.1 không được câu nào hỏi (có thể: 1·q1, 1·q4, 4·q6 [?]): \"Outside, the weather can be sunny, rainy, windy or cloudy.\""
+    },
+    {
+      "code": "lp_unasked",
+      "key_point": "1.2",
+      "lesson": 1,
+      "message": "ý 1.2 không được câu nào hỏi (có thể: 1·q1, 1·q5, 1·q6, 3·w3 [?]): \"Wind is air that is moving.\""
+    },
+    {
+      "code": "lp_dok1_only",
+      "key_point": "1.3",
+      "lesson": 1,
+      "message": "ý 1.3 chỉ được hỏi ở DOK 1 (2·w1, 4·w3) (có thể thêm: 1·q2, 4·q5 [?])"
+    },
+    {
+      "code": "lp_dok1_only",
+      "key_point": "2.1",
+      "lesson": 2,
+      "message": "ý 2.1 chỉ được hỏi ở DOK 1 (2·q1) (có thể thêm: 2·q4, 2·q6 [?])"
+    },
+    {
+      "code": "lp_dok1_only",
+      "key_point": "2.2",
+      "lesson": 2,
+      "message": "ý 2.2 chỉ được hỏi ở DOK 1 (2·q2) (có thể thêm: 2·q5, 2·q6, 3·q2 [?])"
+    },
+    {
+      "code": "lp_dok1_only",
+      "key_point": "3.1",
+      "lesson": 3,
+      "message": "ý 3.1 chỉ được hỏi ở DOK 1 (3·q1, 4·w1) (có thể thêm: 3·q2, 3·q3, 3·q4, 3·q5, 3·q6 [?])"
+    },
+    {
+      "code": "lp_unasked",
+      "key_point": "3.2",
+      "lesson": 3,
+      "message": "ý 3.2 không được câu nào hỏi (có thể: 3·q3, 3·q6 [?]): \"Strong winds spin around a calm eye.\""
+    },
+    {
+      "code": "lp_dok1_only",
+      "key_point": "3.3",
+      "lesson": 3,
+      "message": "ý 3.3 chỉ được hỏi ở DOK 1 (5·w2) (có thể thêm: 3·q2, 3·q3, 3·q4, 3·q5, 3·q6 [?])"
+    },
+    {
+      "code": "lp_unasked",
+      "key_point": "4.1",
+      "lesson": 4,
+      "message": "ý 4.1 không được câu nào hỏi (có thể: 4·play, 4·q1, 4·q3, 4·q4, 4·q5, 4·q6 [?]): \"In a flood, water covers land that is usually dry.\""
+    },
+    {
+      "code": "lp_dok1_only",
+      "key_point": "4.2",
+      "lesson": 4,
+      "message": "ý 4.2 chỉ được hỏi ở DOK 1 (4·q2) (có thể thêm: 4·play, 4·q3, 4·q4 [?])"
+    },
+    {
+      "code": "lp_dok1_only",
+      "key_point": "4.3",
+      "lesson": 4,
+      "message": "ý 4.3 chỉ được hỏi ở DOK 1 (5·w1) (có thể thêm: 4·play, 4·q1, 4·q4, 4·q5, 4·q6, 5·q4 [?])"
+    },
+    {
+      "code": "lp_dok1_only",
+      "key_point": "5.1",
+      "lesson": 5,
+      "message": "ý 5.1 chỉ được hỏi ở DOK 1 (5·q1) (có thể thêm: 5·q3, 5·q4, 5·q6 [?])"
+    },
+    {
+      "code": "lp_unasked",
+      "key_point": "5.3",
+      "lesson": 5,
+      "message": "ý 5.3 không được câu nào hỏi (có thể: 5·q6 [?]): \"Tree roots hold the soil together.\""
+    },
+    {
+      "code": "word_untested",
+      "lesson": 1,
+      "word": "weather",
+      "message": "từ core \"weather\" (bài 1) không được kiểm ở bài 1"
+    },
+    {
+      "code": "word_not_reviewed",
+      "lesson": 1,
+      "word": "weather",
+      "message": "từ core \"weather\" (bài 1) không được ôn ở bài sau"
+    },
+    {
+      "code": "word_untested",
+      "lesson": 1,
+      "word": "wind",
+      "message": "từ core \"wind\" (bài 1) không được kiểm ở bài 1 (chỉ có trong câu hỏi q5, q6)"
+    },
+    {
+      "code": "word_untested",
+      "lesson": 2,
+      "word": "thunderstorm",
+      "message": "từ core \"thunderstorm\" (bài 2) không được kiểm ở bài 2 (chỉ có trong câu hỏi q1, q4)"
+    },
+    {
+      "code": "word_not_reviewed",
+      "lesson": 2,
+      "word": "spark",
+      "message": "từ core \"spark\" (bài 2) không được ôn ở bài sau"
+    },
+    {
+      "code": "word_untested",
+      "lesson": 3,
+      "word": "eye",
+      "message": "từ core \"eye\" (bài 3) không được kiểm ở bài 3"
+    },
+    {
+      "code": "word_not_reviewed",
+      "lesson": 3,
+      "word": "eye",
+      "message": "từ core \"eye\" (bài 3) không được ôn ở bài sau"
+    },
+    {
+      "code": "word_untested",
+      "lesson": 3,
+      "word": "spin",
+      "message": "từ core \"spin\" (bài 3) không được kiểm ở bài 3"
+    },
+    {
+      "code": "word_not_reviewed",
+      "lesson": 3,
+      "word": "spin",
+      "message": "từ core \"spin\" (bài 3) không được ôn ở bài sau"
+    },
+    {
+      "code": "word_untested",
+      "lesson": 4,
+      "word": "rise",
+      "message": "từ core \"rise\" (bài 4) không được kiểm ở bài 4"
+    },
+    {
+      "code": "word_not_reviewed",
+      "lesson": 4,
+      "word": "rise",
+      "message": "từ core \"rise\" (bài 4) không được ôn ở bài sau"
+    },
+    {
+      "code": "word_untested",
+      "lesson": 5,
+      "word": "landslide",
+      "message": "từ core \"landslide\" (bài 5) không được kiểm ở bài 5 (chỉ có trong câu hỏi q3)"
+    },
+    {
+      "code": "word_untested",
+      "lesson": 5,
+      "word": "root",
+      "message": "từ core \"root\" (bài 5) không được kiểm ở bài 5"
+    },
+    {
+      "code": "topic_quiz_same_sequence",
+      "lesson": 2,
+      "message": "bài 1 và bài 2 cùng dãy format SC · FB · MC · SC · TF · TF (R3)"
+    },
+    {
+      "code": "topic_quiz_same_sequence",
+      "lesson": 3,
+      "message": "bài 2 và bài 3 cùng dãy format SC · FB · MC · SC · TF · TF (R3)"
+    },
+    {
+      "code": "topic_quiz_same_sequence",
+      "lesson": 4,
+      "message": "bài 3 và bài 4 cùng dãy format SC · FB · MC · SC · TF · TF (R3)"
+    },
+    {
+      "code": "topic_quiz_same_sequence",
+      "lesson": 5,
+      "message": "bài 4 và bài 5 cùng dãy format SC · FB · MC · SC · TF · TF (R3)"
+    },
+    {
+      "code": "topic_format_unused",
+      "message": "format cho phép chưa dùng ở Quiz cả chủ đề: order_sequence, picture_bar_chart (R3)"
+    },
+    {
+      "code": "topic_play_repeat",
+      "lesson": 2,
+      "message": "bài 1 và bài 2 cùng dạng Chơi sort_into_groups (R2)"
+    },
+    {
+      "code": "topic_play_repeat",
+      "lesson": 4,
+      "message": "bài 3 và bài 4 cùng dạng Chơi build_tray (R2)"
+    },
+    {
+      "code": "play_legacy_tray",
+      "message": "2 bài Chơi còn là khay cũ (build_tray, chờ SK-079): bài 3, 4"
+    },
+    {
+      "code": "warmup_same_format",
+      "lesson": 1,
+      "message": "bài 1: Khởi động chỉ một dạng (SC) (R5)"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 1,
+      "cell": "q1",
+      "message": "1·q1: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 1,
+      "cell": "q2",
+      "message": "1·q2: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 1,
+      "cell": "q3",
+      "message": "1·q3: không chắc ý chính nào (không chung từ nào với ý chính) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 1,
+      "cell": "q4",
+      "message": "1·q4: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 1,
+      "cell": "q5",
+      "message": "1·q5: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 1,
+      "cell": "q6",
+      "message": "1·q6: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 2,
+      "cell": "q4",
+      "message": "2·q4: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 2,
+      "cell": "q5",
+      "message": "2·q5: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 2,
+      "cell": "q6",
+      "message": "2·q6: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 3,
+      "cell": "w3",
+      "message": "3·w3: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 3,
+      "cell": "q2",
+      "message": "3·q2: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 3,
+      "cell": "q3",
+      "message": "3·q3: không chắc ý chính nào (cách ý kế dưới 2 điểm: 3.2, 3.1) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 3,
+      "cell": "q4",
+      "message": "3·q4: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 3,
+      "cell": "q5",
+      "message": "3·q5: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 3,
+      "cell": "q6",
+      "message": "3·q6: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 4,
+      "cell": "play",
+      "message": "4·play: không chắc ý chính nào (hoà điểm: 4.2, 4.3) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 4,
+      "cell": "q1",
+      "message": "4·q1: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 4,
+      "cell": "q3",
+      "message": "4·q3: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 4,
+      "cell": "q4",
+      "message": "4·q4: không chắc ý chính nào (cách ý kế dưới 2 điểm: 4.3, 4.1) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 4,
+      "cell": "q5",
+      "message": "4·q5: không chắc ý chính nào (cách ý kế dưới 2 điểm: 4.1, 4.3) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 4,
+      "cell": "q6",
+      "message": "4·q6: không chắc ý chính nào (cách ý kế dưới 2 điểm: 4.3, 4.1) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 5,
+      "cell": "q3",
+      "message": "5·q3: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 5,
+      "cell": "q4",
+      "message": "5·q4: không chắc ý chính nào (hoà điểm: 5.1, 5.2) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 5,
+      "cell": "q6",
+      "message": "5·q6: không chắc ý chính nào (cách ý kế dưới 2 điểm: 5.1, 5.3) [?]"
+    }
+  ],
+  "counts": {
+    "lessons": 5,
+    "key_points": 15,
+    "key_points_unasked": 5,
+    "key_points_dok1_only": 8,
+    "key_points_over_asked": 0,
+    "core_words": 15,
+    "core_untested": 8,
+    "core_untested_in_question": 3,
+    "core_not_reviewed": 5,
+    "same_sequence_pairs": 4,
+    "play_types": 2,
+    "same_play_pairs": 2,
+    "legacy_tray_lessons": 2,
+    "warmup_single_format_lessons": 1,
+    "tier_trend": "phẳng",
+    "unsure_cells": 24,
+    "cells": 49
+  }
+}

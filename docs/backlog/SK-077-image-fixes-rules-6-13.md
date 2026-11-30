@@ -23,6 +23,7 @@ Mọi ảnh trong 20 chủ đề đang chơi được qua các luật ảnh máy
    - content-editor sửa `alt`, brief **trong** lô `fact`, không mở bài riêng cho ticket này;
    - designer lấy ảnh cho brief mới trong lô.
    Thứ tự: #1 trước D0; #2–#4 trước D1; #5 và #6 file 01–07 trước D2; #6 file 08–14 trước D3; #7–#10 (phần B) trước D4, D5.
+9. **Duy 29/11 sáng: theo đề xuất PM** (Chờ Duy 12, `docs/overnight-2026-11-29.md`): sáu chỗ ảnh bẫy khay cũ thành ảnh mới ở câu hỏi (trái Quy ước hình 3) — `explorer/nui-song-va-bien/04` q3, `/06` q5, `explorer/bau-troi-ngay-va-dem/01` q1, q3, `/04` q5, `explorer/cay-quanh-em/02` w2 — **chấp nhận tạm, sửa trong lượt ảnh của ticket này** cho chủ đề đó. Thêm vào danh sách phần C khi mở lượt.
 8. *(27/11 lượt 2)* **Bước đầu mỗi chủ đề là `images fetch --larger <thư mục chủ đề>`** (SK-069 Quyết định dev 6), rồi `images check`. Chỉ sửa tay những dòng còn lại. Ảnh StockSnap không tải bản lớn được (SK-069 Quyết định dev 7): crop còn dưới 1000 px thì đổi ảnh.
 
 ## Phạm vi

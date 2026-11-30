@@ -1,0 +1,4742 @@
+{
+  "format": "quiz-audit/1",
+  "generated_at": "2026-11-29 02:07",
+  "command": "quiz audit --all",
+  "topic": {
+    "slug": "cay-quanh-em",
+    "dir": "content/explorer/cay-quanh-em",
+    "file": "content/explorer/cay-quanh-em/_topic.md",
+    "title_en": "Plants around us",
+    "age_group": "explorer",
+    "archived": false
+  },
+  "lessons": [
+    {
+      "n": 1,
+      "file": "01-cay-moc-len-tu-hat.md",
+      "slug": "cay-moc-len-tu-hat",
+      "title_en": "Plants from seeds",
+      "key_points": [
+        "Many plants grow from seeds.",
+        "Seeds have many shapes and sizes.",
+        "The root grows down. The shoot grows up."
+      ],
+      "vocab": [
+        {
+          "key": "seed",
+          "tier": "core",
+          "term_en": "seed"
+        },
+        {
+          "key": "shoot",
+          "tier": "core",
+          "term_en": "shoot"
+        },
+        {
+          "key": "root",
+          "tier": "extra",
+          "term_en": "root"
+        },
+        {
+          "key": "soil",
+          "tier": "extra",
+          "term_en": "soil"
+        }
+      ],
+      "cells": [
+        "w1",
+        "w2",
+        "play",
+        "q1",
+        "q2",
+        "q3",
+        "q4",
+        "q5",
+        "q6"
+      ]
+    },
+    {
+      "n": 2,
+      "file": "02-cay-can-gi-de-lon.md",
+      "slug": "cay-can-gi-de-lon",
+      "title_en": "What plants need to grow",
+      "key_points": [
+        "Plants need water, light and warmth.",
+        "With no water, a plant wilts.",
+        "With no light, leaves turn pale."
+      ],
+      "vocab": [
+        {
+          "key": "water",
+          "tier": "core",
+          "term_en": "water"
+        },
+        {
+          "key": "light",
+          "tier": "core",
+          "term_en": "light"
+        },
+        {
+          "key": "warm",
+          "tier": "extra",
+          "term_en": "warm"
+        },
+        {
+          "key": "wilt",
+          "tier": "extra",
+          "term_en": "wilt"
+        }
+      ],
+      "cells": [
+        "w1",
+        "w2",
+        "play",
+        "q1",
+        "q2",
+        "q3",
+        "q4",
+        "q5",
+        "q6"
+      ]
+    },
+    {
+      "n": 3,
+      "file": "03-cay-to-re-than-canh-la.md",
+      "slug": "cay-to-re-than-canh-la",
+      "title_en": "Parts of a tree",
+      "key_points": [
+        "A tree is a plant, too.",
+        "Roots hide under the ground.",
+        "The trunk holds up the branches and leaves."
+      ],
+      "vocab": [
+        {
+          "key": "tree",
+          "tier": "core",
+          "term_en": "tree"
+        },
+        {
+          "key": "tree_trunk",
+          "tier": "core",
+          "term_en": "trunk"
+        },
+        {
+          "key": "branch",
+          "tier": "core",
+          "term_en": "branch"
+        },
+        {
+          "key": "bark",
+          "tier": "extra",
+          "term_en": "bark"
+        }
+      ],
+      "cells": [
+        "w1",
+        "w2",
+        "play",
+        "q1",
+        "q2",
+        "q3",
+        "q4",
+        "q5",
+        "q6"
+      ]
+    },
+    {
+      "n": 4,
+      "file": "04-cay-co-hoa-re-than-la-hoa.md",
+      "slug": "cay-co-hoa-re-than-la-hoa",
+      "title_en": "Parts of a flowering plant",
+      "key_points": [
+        "Flowering plants have roots, stems, leaves and flowers.",
+        "Look closely to see each part.",
+        "A plant changes: bud, flower, then fruit."
+      ],
+      "vocab": [
+        {
+          "key": "stem",
+          "tier": "core",
+          "term_en": "stem"
+        },
+        {
+          "key": "flower",
+          "tier": "core",
+          "term_en": "flower"
+        },
+        {
+          "key": "bud",
+          "tier": "extra",
+          "term_en": "bud"
+        },
+        {
+          "key": "flowering_plant",
+          "tier": "extra",
+          "term_en": "flowering plant"
+        }
+      ],
+      "cells": [
+        "w1",
+        "w2",
+        "play",
+        "q1",
+        "q2",
+        "q3",
+        "q4",
+        "q5",
+        "q6"
+      ]
+    },
+    {
+      "n": 5,
+      "file": "05-rau-qua-ta-an-la-phan-nao-cua-cay.md",
+      "slug": "rau-qua-ta-an-la-phan-nao-cua-cay",
+      "title_en": "Plant parts we eat",
+      "key_points": [
+        "Vegetables and fruit come from plants.",
+        "We eat roots, stems and leaves.",
+        "We eat flowers, fruits and seeds, too."
+      ],
+      "vocab": [
+        {
+          "key": "vegetable",
+          "tier": "core",
+          "term_en": "vegetable"
+        },
+        {
+          "key": "fruit",
+          "tier": "core",
+          "term_en": "fruit"
+        },
+        {
+          "key": "plant_part",
+          "tier": "extra",
+          "term_en": "plant part"
+        },
+        {
+          "key": "carrot",
+          "tier": "extra",
+          "term_en": "carrot"
+        }
+      ],
+      "cells": [
+        "w1",
+        "w2",
+        "play",
+        "q1",
+        "q2",
+        "q3",
+        "q4",
+        "q5",
+        "q6"
+      ]
+    },
+    {
+      "n": 6,
+      "file": "06-la-cay-nhieu-hinh-nhieu-co.md",
+      "slug": "la-cay-nhieu-hinh-nhieu-co",
+      "title_en": "Leaves of many shapes",
+      "key_points": [
+        "Leaves come in many shapes and sizes.",
+        "Look closely to compare leaves.",
+        "A leaf can help us name a plant."
+      ],
+      "vocab": [
+        {
+          "key": "leaf",
+          "tier": "core",
+          "term_en": "leaf"
+        },
+        {
+          "key": "shape",
+          "tier": "core",
+          "term_en": "shape"
+        },
+        {
+          "key": "long",
+          "tier": "extra",
+          "term_en": "long"
+        },
+        {
+          "key": "round",
+          "tier": "extra",
+          "term_en": "round"
+        }
+      ],
+      "cells": [
+        "w1",
+        "w2",
+        "play",
+        "q1",
+        "q2",
+        "q3",
+        "q4",
+        "q5",
+        "q6"
+      ]
+    },
+    {
+      "n": 7,
+      "file": "07-hoa-nhieu-mau-nhieu-hinh.md",
+      "slug": "hoa-nhieu-mau-nhieu-hinh",
+      "title_en": "Flowers of many colours",
+      "key_points": [
+        "Some plants have flowers. Some do not.",
+        "Flowers come in many colours and shapes.",
+        "Look at flowers, but do not pick them."
+      ],
+      "vocab": [
+        {
+          "key": "petal",
+          "tier": "core",
+          "term_en": "petal"
+        },
+        {
+          "key": "colour",
+          "tier": "core",
+          "term_en": "colour"
+        },
+        {
+          "key": "fern",
+          "tier": "extra",
+          "term_en": "fern"
+        },
+        {
+          "key": "bloom",
+          "tier": "extra",
+          "term_en": "bloom"
+        }
+      ],
+      "cells": [
+        "w1",
+        "w2",
+        "w3",
+        "play",
+        "q1",
+        "q2",
+        "q3",
+        "q4",
+        "q5",
+        "q6"
+      ]
+    }
+  ],
+  "skipped_lessons": [],
+  "cells": [
+    {
+      "lesson": 1,
+      "cell": "w1",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "sinh-vat-song-o-dau/vat-song-hay-khong-song",
+        "same_topic": false,
+        "lesson_n": null
+      },
+      "misconception": null,
+      "question_en": "A young plant stays small forever.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Plants grow, because they are alive.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "1·w1",
+      "match": {
+        "key_point": null,
+        "score": 0,
+        "status": "outside",
+        "reason": "ôn chủ đề khác: sinh-vat-song-o-dau/vat-song-hay-khong-song",
+        "shared": [],
+        "candidates": []
+      }
+    },
+    {
+      "lesson": 1,
+      "cell": "w2",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "co-the-cua-em/nem-va-so",
+        "same_topic": false,
+        "lesson_n": null
+      },
+      "misconception": null,
+      "question_en": "A jackfruit has a smooth skin.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "A jackfruit skin is prickly.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "1·w2",
+      "match": {
+        "key_point": null,
+        "score": 0,
+        "status": "outside",
+        "reason": "ôn chủ đề khác: co-the-cua-em/nem-va-so",
+        "shared": [],
+        "candidates": []
+      }
+    },
+    {
+      "lesson": 1,
+      "cell": "play",
+      "kind": "play",
+      "format": "build_tray",
+      "dok": null,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "From seed to young plant",
+      "answer_en": [
+        "Seed",
+        "Sprout",
+        "Young plant",
+        "Cannot grow"
+      ],
+      "labels_en": [
+        "Seed",
+        "Sprout",
+        "Young plant",
+        "Cannot grow",
+        "Green beans",
+        "Glass marbles",
+        "Bean sprouts",
+        "Young plants",
+        "Jackfruit seeds",
+        "Rubber balls",
+        "Young bean plant"
+      ],
+      "explanation_en": "",
+      "choice_count": 7,
+      "group_count": 4,
+      "cell_id": "1·play",
+      "match": {
+        "key_point": "1.1",
+        "score": 4,
+        "shared": [
+          "plant",
+          "grow",
+          "seed"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.1",
+            "score": 4
+          },
+          {
+            "key_point": "1.2",
+            "score": 2
+          },
+          {
+            "key_point": "1.3",
+            "score": 2
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 1,
+      "cell": "q1",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which one is a seed?",
+      "answer_en": [
+        "green beans"
+      ],
+      "labels_en": [
+        "leaf",
+        "green beans",
+        "lotus"
+      ],
+      "explanation_en": "Yes! A bean seed can grow into a plant.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "1·q1",
+      "match": {
+        "key_point": "1.1",
+        "score": 2,
+        "shared": [
+          "seed"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.1",
+            "score": 2
+          },
+          {
+            "key_point": "1.2",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "1.1",
+          "score": 4,
+          "sure": true
+        }
+      }
+    },
+    {
+      "lesson": 1,
+      "cell": "q2",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Seeds come in many sizes.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Yes! Some are tiny, some are big.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "1·q2",
+      "match": {
+        "key_point": "1.2",
+        "score": 3,
+        "shared": [
+          "seed",
+          "siz"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.2",
+            "score": 3
+          },
+          {
+            "key_point": "1.1",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 1.2, 1.1",
+        "hint": {
+          "key_point": "1.2",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 1,
+      "cell": "q3",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "The shoot grows down into the soil.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "The root grows down. The shoot grows up.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "1·q3",
+      "match": {
+        "key_point": "1.3",
+        "score": 4,
+        "shared": [
+          "grow",
+          "down",
+          "shoot"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.3",
+            "score": 4
+          },
+          {
+            "key_point": "1.1",
+            "score": 2
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 1,
+      "cell": "q4",
+      "kind": "quiz",
+      "format": "order_sequence",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Start with the seed. Put them in order.",
+      "answer_en": [
+        "sprouting bean",
+        "young bean plant",
+        "green beans"
+      ],
+      "labels_en": [
+        "sprouting bean",
+        "young bean plant",
+        "green beans"
+      ],
+      "explanation_en": "Yes! The young plant will keep growing.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "1·q4",
+      "match": {
+        "key_point": "1.1",
+        "score": 3,
+        "shared": [
+          "plant",
+          "seed"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.1",
+            "score": 3
+          },
+          {
+            "key_point": "1.2",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 1.1, 1.2",
+        "hint": {
+          "key_point": "1.1",
+          "score": 4,
+          "sure": true
+        }
+      }
+    },
+    {
+      "lesson": 1,
+      "cell": "q5",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "A mango seed grows into what?",
+      "answer_en": [
+        "mango tree"
+      ],
+      "labels_en": [
+        "rice plants",
+        "mango tree",
+        "lotus"
+      ],
+      "explanation_en": "Yes! It grows into a big mango tree.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "1·q5",
+      "match": {
+        "key_point": "1.1",
+        "score": 3,
+        "shared": [
+          "grow",
+          "seed"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.1",
+            "score": 3
+          },
+          {
+            "key_point": "1.2",
+            "score": 2
+          },
+          {
+            "key_point": "1.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 1.1, 1.2",
+        "hint": {
+          "key_point": "1.1",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 1,
+      "cell": "q6",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": "trees_not_from_seeds",
+      "question_en": "Only small plants grow from seeds.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "A big mango tree grows from a seed.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "1·q6",
+      "match": {
+        "key_point": "1.1",
+        "score": 4,
+        "shared": [
+          "plant",
+          "grow",
+          "seed"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.1",
+            "score": 4
+          },
+          {
+            "key_point": "1.2",
+            "score": 2
+          },
+          {
+            "key_point": "1.3",
+            "score": 2
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 2,
+      "cell": "w1",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "sinh-vat-song-o-dau/noi-song-cua-cay",
+        "same_topic": false,
+        "lesson_n": null
+      },
+      "misconception": null,
+      "question_en": "Plants need water to stay alive.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Yes! Plants also need light and air.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "2·w1",
+      "match": {
+        "key_point": null,
+        "score": 0,
+        "status": "outside",
+        "reason": "ôn chủ đề khác: sinh-vat-song-o-dau/noi-song-cua-cay",
+        "shared": [],
+        "candidates": []
+      }
+    },
+    {
+      "lesson": 2,
+      "cell": "w2",
+      "kind": "warmup",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "cay-quanh-em/cay-moc-len-tu-hat",
+        "same_topic": true,
+        "lesson_n": 1
+      },
+      "misconception": null,
+      "question_en": "Which one can grow into a plant?",
+      "answer_en": [
+        "green beans"
+      ],
+      "labels_en": [
+        "glass marbles",
+        "green beans"
+      ],
+      "explanation_en": "Yes! A bean seed sprouts, then grows.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "2·w2",
+      "match": {
+        "key_point": "1.1",
+        "score": 3,
+        "shared": [
+          "plant",
+          "grow"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.1",
+            "score": 3
+          },
+          {
+            "key_point": "1.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 1.1, 1.3",
+        "hint": {
+          "key_point": "1.1",
+          "score": 4,
+          "sure": true
+        }
+      }
+    },
+    {
+      "lesson": 2,
+      "cell": "play",
+      "kind": "play",
+      "format": "build_tray",
+      "dok": null,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Find the living plants",
+      "answer_en": [
+        "Healthy",
+        "No water",
+        "No light",
+        "Not alive"
+      ],
+      "labels_en": [
+        "Healthy",
+        "No water",
+        "No light",
+        "Not alive",
+        "Thirsty grass",
+        "Dry stick",
+        "Green plant",
+        "Bean sprouts",
+        "Toy car",
+        "Young plants"
+      ],
+      "explanation_en": "",
+      "choice_count": 6,
+      "group_count": 4,
+      "cell_id": "2·play",
+      "match": {
+        "key_point": "2.1",
+        "score": 4,
+        "shared": [
+          "plant",
+          "water",
+          "light"
+        ],
+        "candidates": [
+          {
+            "key_point": "2.1",
+            "score": 4
+          },
+          {
+            "key_point": "2.2",
+            "score": 3
+          },
+          {
+            "key_point": "2.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 2.1, 2.2"
+      }
+    },
+    {
+      "lesson": 2,
+      "cell": "q1",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which one helps a dry plant?",
+      "answer_en": [
+        "watering can"
+      ],
+      "labels_en": [
+        "scarf",
+        "watering can",
+        "rubber balls"
+      ],
+      "explanation_en": "Yes! Water helps it stand up again.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "2·q1",
+      "match": {
+        "key_point": "2.1",
+        "score": 3,
+        "shared": [
+          "plant",
+          "water"
+        ],
+        "candidates": [
+          {
+            "key_point": "2.1",
+            "score": 3
+          },
+          {
+            "key_point": "2.2",
+            "score": 3
+          },
+          {
+            "key_point": "1.1",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "hoà điểm: 2.1, 2.2",
+        "hint": {
+          "key_point": "2.1",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 2,
+      "cell": "q2",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Plants grow best in the dark.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Plants need light to grow strong.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "2·q2",
+      "match": {
+        "key_point": "2.1",
+        "score": 2,
+        "shared": [
+          "plant"
+        ],
+        "candidates": [
+          {
+            "key_point": "2.1",
+            "score": 2
+          },
+          {
+            "key_point": "2.2",
+            "score": 2
+          },
+          {
+            "key_point": "1.1",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "2.1",
+          "score": 4,
+          "sure": true
+        }
+      }
+    },
+    {
+      "lesson": 2,
+      "cell": "q3",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which plant needs water?",
+      "answer_en": [
+        "drooping plant"
+      ],
+      "labels_en": [
+        "green plant",
+        "drooping plant"
+      ],
+      "explanation_en": "Yes! Its leaves droop and look dry.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "2·q3",
+      "match": {
+        "key_point": "2.1",
+        "score": 4,
+        "shared": [
+          "plant",
+          "need",
+          "water"
+        ],
+        "candidates": [
+          {
+            "key_point": "2.1",
+            "score": 4
+          },
+          {
+            "key_point": "2.2",
+            "score": 3
+          },
+          {
+            "key_point": "1.1",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 2.1, 2.2",
+        "hint": {
+          "key_point": "2.1",
+          "score": 4,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 2,
+      "cell": "q4",
+      "kind": "quiz",
+      "format": "order_sequence",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Nobody waters it. Start with the fresh plant.",
+      "answer_en": [
+        "drooping plant",
+        "dry plant",
+        "fresh plant"
+      ],
+      "labels_en": [
+        "drooping plant",
+        "dry plant",
+        "fresh plant"
+      ],
+      "explanation_en": "Yes! Water it early, before it dries.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "2·q4",
+      "match": {
+        "key_point": "2.1",
+        "score": 3,
+        "shared": [
+          "plant",
+          "water"
+        ],
+        "candidates": [
+          {
+            "key_point": "2.1",
+            "score": 3
+          },
+          {
+            "key_point": "2.2",
+            "score": 3
+          },
+          {
+            "key_point": "1.1",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "hoà điểm: 2.1, 2.2",
+        "hint": {
+          "key_point": "2.1",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 2,
+      "cell": "q5",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Look closely. Which plant grew in the dark?",
+      "answer_en": [
+        "bean sprouts"
+      ],
+      "labels_en": [
+        "young plants",
+        "bean sprouts",
+        "rice plants"
+      ],
+      "explanation_en": "Yes! Bean sprouts grow pale in the dark.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "2·q5",
+      "match": {
+        "key_point": "2.1",
+        "score": 2,
+        "shared": [
+          "plant"
+        ],
+        "candidates": [
+          {
+            "key_point": "2.1",
+            "score": 2
+          },
+          {
+            "key_point": "2.2",
+            "score": 2
+          },
+          {
+            "key_point": "1.1",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "2.1",
+          "score": 2,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 2,
+      "cell": "q6",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": "more_water_is_better",
+      "question_en": "The more water, the better for plants.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Too much water makes plants weak, too.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "2·q6",
+      "match": {
+        "key_point": "2.1",
+        "score": 3,
+        "shared": [
+          "plant",
+          "water"
+        ],
+        "candidates": [
+          {
+            "key_point": "2.1",
+            "score": 3
+          },
+          {
+            "key_point": "2.2",
+            "score": 3
+          },
+          {
+            "key_point": "1.1",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "hoà điểm: 2.1, 2.2",
+        "hint": {
+          "key_point": "2.1",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 3,
+      "cell": "w1",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "cay-quanh-em/cay-can-gi-de-lon",
+        "same_topic": true,
+        "lesson_n": 2
+      },
+      "misconception": null,
+      "question_en": "Bean sprouts grow green in the dark.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "With no light, bean sprouts stay pale.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "3·w1",
+      "match": {
+        "key_point": "1.1",
+        "score": 1,
+        "shared": [
+          "grow"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.1",
+            "score": 1
+          },
+          {
+            "key_point": "1.3",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "2.3",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 3,
+      "cell": "w2",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "sinh-vat-song-o-dau/nhung-noi-song-nho-xiu",
+        "same_topic": false,
+        "lesson_n": null
+      },
+      "misconception": null,
+      "question_en": "Ants can live on a tree trunk.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Yes! Beetles hide under the bark, too.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "3·w2",
+      "match": {
+        "key_point": null,
+        "score": 0,
+        "status": "outside",
+        "reason": "ôn chủ đề khác: sinh-vat-song-o-dau/nhung-noi-song-nho-xiu",
+        "shared": [],
+        "candidates": []
+      }
+    },
+    {
+      "lesson": 3,
+      "cell": "play",
+      "kind": "play",
+      "format": "build_tray",
+      "dok": null,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Find the parts of a tree",
+      "answer_en": [
+        "Roots",
+        "Trunk",
+        "Leaves",
+        "Animals on trees"
+      ],
+      "labels_en": [
+        "Roots",
+        "Trunk",
+        "Leaves",
+        "Animals on trees",
+        "Bark",
+        "Sparrow",
+        "Big roots",
+        "Red leaves",
+        "Thick trunk",
+        "Cicada",
+        "Green leaves"
+      ],
+      "explanation_en": "",
+      "choice_count": 7,
+      "group_count": 4,
+      "cell_id": "3·play",
+      "match": {
+        "key_point": "3.3",
+        "score": 3,
+        "shared": [
+          "trunk",
+          "leav"
+        ],
+        "candidates": [
+          {
+            "key_point": "3.3",
+            "score": 3
+          },
+          {
+            "key_point": "3.1",
+            "score": 2
+          },
+          {
+            "key_point": "3.2",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 3.3, 3.1"
+      }
+    },
+    {
+      "lesson": 3,
+      "cell": "q1",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which part is under the ground?",
+      "answer_en": [
+        "roots"
+      ],
+      "labels_en": [
+        "leaves",
+        "roots",
+        "trunk"
+      ],
+      "explanation_en": "Yes! Roots spread out under the soil.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "3·q1",
+      "match": {
+        "key_point": "3.2",
+        "score": 3,
+        "shared": [
+          "root",
+          "ground"
+        ],
+        "candidates": [
+          {
+            "key_point": "3.2",
+            "score": 3
+          },
+          {
+            "key_point": "1.3",
+            "score": 1
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 3,
+      "cell": "q2",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Bark covers a tree trunk.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Yes! Bark keeps the trunk safe.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "3·q2",
+      "match": {
+        "key_point": "3.1",
+        "score": 2,
+        "shared": [
+          "tre"
+        ],
+        "candidates": [
+          {
+            "key_point": "3.1",
+            "score": 2
+          },
+          {
+            "key_point": "3.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "3.1",
+          "score": 2,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 3,
+      "cell": "q3",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Branches grow out of the roots.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Branches grow out from the trunk.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "3·q3",
+      "match": {
+        "key_point": "3.2",
+        "score": 2,
+        "shared": [
+          "root"
+        ],
+        "candidates": [
+          {
+            "key_point": "3.2",
+            "score": 2
+          },
+          {
+            "key_point": "3.3",
+            "score": 2
+          },
+          {
+            "key_point": "1.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "3.3",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 3,
+      "cell": "q4",
+      "kind": "quiz",
+      "format": "order_sequence",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Start at the ground. Go up the tree.",
+      "answer_en": [
+        "trunk",
+        "leaves",
+        "roots"
+      ],
+      "labels_en": [
+        "trunk",
+        "leaves",
+        "roots"
+      ],
+      "explanation_en": "Yes! The trunk joins the roots and leaves.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "3·q4",
+      "match": {
+        "key_point": "3.2",
+        "score": 3,
+        "shared": [
+          "root",
+          "ground"
+        ],
+        "candidates": [
+          {
+            "key_point": "3.2",
+            "score": 3
+          },
+          {
+            "key_point": "3.3",
+            "score": 3
+          },
+          {
+            "key_point": "3.1",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "hoà điểm: 3.2, 3.3",
+        "hint": {
+          "key_point": "3.2",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 3,
+      "cell": "q5",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which plant has a big, strong trunk?",
+      "answer_en": [
+        "Indian almond tree"
+      ],
+      "labels_en": [
+        "young plants",
+        "Indian almond tree",
+        "lotus"
+      ],
+      "explanation_en": "Yes! An Indian almond tree is a big tree.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "3·q5",
+      "match": {
+        "key_point": "3.1",
+        "score": 3,
+        "shared": [
+          "tre",
+          "plant"
+        ],
+        "candidates": [
+          {
+            "key_point": "3.1",
+            "score": 3
+          },
+          {
+            "key_point": "3.3",
+            "score": 2
+          },
+          {
+            "key_point": "1.1",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 3.1, 3.3",
+        "hint": {
+          "key_point": "3.1",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 3,
+      "cell": "q6",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": "trees_not_plants",
+      "question_en": "Trees and plants are two different things.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "A tree is a plant, too.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "3·q6",
+      "match": {
+        "key_point": "3.1",
+        "score": 3,
+        "shared": [
+          "tre",
+          "plant"
+        ],
+        "candidates": [
+          {
+            "key_point": "3.1",
+            "score": 3
+          },
+          {
+            "key_point": "1.1",
+            "score": 1
+          },
+          {
+            "key_point": "2.1",
+            "score": 1
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 4,
+      "cell": "w1",
+      "kind": "warmup",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "cay-quanh-em/cay-to-re-than-canh-la",
+        "same_topic": true,
+        "lesson_n": 3
+      },
+      "misconception": null,
+      "question_en": "Which part holds up the branches?",
+      "answer_en": [
+        "trunk"
+      ],
+      "labels_en": [
+        "leaves",
+        "trunk"
+      ],
+      "explanation_en": "Yes! The trunk is thick and strong.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "4·w1",
+      "match": {
+        "key_point": "3.3",
+        "score": 4,
+        "shared": [
+          "trunk",
+          "hold",
+          "branch"
+        ],
+        "candidates": [
+          {
+            "key_point": "3.3",
+            "score": 4
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 4,
+      "cell": "w2",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "sinh-vat-song-o-dau/vat-song-nao-cung-cu-dong",
+        "same_topic": false,
+        "lesson_n": null
+      },
+      "misconception": null,
+      "question_en": "Sensitive plant leaves stay open when touched.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Sensitive plant leaves fold up when touched.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "4·w2",
+      "match": {
+        "key_point": null,
+        "score": 0,
+        "status": "outside",
+        "reason": "ôn chủ đề khác: sinh-vat-song-o-dau/vat-song-nao-cung-cu-dong",
+        "shared": [],
+        "candidates": []
+      }
+    },
+    {
+      "lesson": 4,
+      "cell": "play",
+      "kind": "play",
+      "format": "build_tray",
+      "dok": null,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Find what grows on a plant",
+      "answer_en": [
+        "Bud",
+        "Flower",
+        "Fruit",
+        "Not from a plant"
+      ],
+      "labels_en": [
+        "Bud",
+        "Flower",
+        "Fruit",
+        "Not from a plant",
+        "Eggs",
+        "Pumpkin flower",
+        "Pumpkin bud",
+        "Green mango",
+        "Glass marbles",
+        "Ten o'clock flowers",
+        "Young pumpkin"
+      ],
+      "explanation_en": "",
+      "choice_count": 7,
+      "group_count": 4,
+      "cell_id": "4·play",
+      "match": {
+        "key_point": "4.3",
+        "score": 5,
+        "shared": [
+          "plant",
+          "bud",
+          "flower",
+          "fruit"
+        ],
+        "candidates": [
+          {
+            "key_point": "4.3",
+            "score": 5
+          },
+          {
+            "key_point": "4.1",
+            "score": 3
+          },
+          {
+            "key_point": "1.1",
+            "score": 2
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 4,
+      "cell": "q1",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which one is a flower?",
+      "answer_en": [
+        "ten o'clock flowers"
+      ],
+      "labels_en": [
+        "roots",
+        "ten o'clock flowers",
+        "leaves"
+      ],
+      "explanation_en": "Yes! Ten o'clock flowers open in the sun.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "4·q1",
+      "match": {
+        "key_point": "4.1",
+        "score": 2,
+        "shared": [
+          "flower"
+        ],
+        "candidates": [
+          {
+            "key_point": "4.1",
+            "score": 2
+          },
+          {
+            "key_point": "4.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "4.1",
+          "score": 2,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 4,
+      "cell": "q2",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "A stem holds up the flowers.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Yes! It holds up the leaves, too.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "4·q2",
+      "match": {
+        "key_point": "4.1",
+        "score": 3,
+        "shared": [
+          "flower",
+          "stem"
+        ],
+        "candidates": [
+          {
+            "key_point": "4.1",
+            "score": 3
+          },
+          {
+            "key_point": "4.3",
+            "score": 2
+          },
+          {
+            "key_point": "3.3",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 4.1, 4.3",
+        "hint": {
+          "key_point": "4.1",
+          "score": 4,
+          "sure": true
+        }
+      }
+    },
+    {
+      "lesson": 4,
+      "cell": "q3",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which one is a bud?",
+      "answer_en": [
+        "pumpkin bud"
+      ],
+      "labels_en": [
+        "ten o'clock flowers",
+        "green mango",
+        "pumpkin bud"
+      ],
+      "explanation_en": "Yes! Soon it will open into a flower.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "4·q3",
+      "match": {
+        "key_point": "4.3",
+        "score": 2,
+        "shared": [
+          "bud"
+        ],
+        "candidates": [
+          {
+            "key_point": "4.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "4.3",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 4,
+      "cell": "q4",
+      "kind": "quiz",
+      "format": "order_sequence",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Start with the bud. Put them in order.",
+      "answer_en": [
+        "pumpkin flower",
+        "young pumpkin",
+        "pumpkin bud"
+      ],
+      "labels_en": [
+        "pumpkin flower",
+        "young pumpkin",
+        "pumpkin bud"
+      ],
+      "explanation_en": "Yes! Seeds will grow inside the pumpkin.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "4·q4",
+      "match": {
+        "key_point": "4.3",
+        "score": 3,
+        "shared": [
+          "bud",
+          "flower"
+        ],
+        "candidates": [
+          {
+            "key_point": "4.3",
+            "score": 3
+          },
+          {
+            "key_point": "4.1",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 4.3, 4.1",
+        "hint": {
+          "key_point": "4.3",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 4,
+      "cell": "q5",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "A mango grows from which part?",
+      "answer_en": [
+        "flower"
+      ],
+      "labels_en": [
+        "leaf",
+        "flower",
+        "roots"
+      ],
+      "explanation_en": "Yes! Mango flowers turn into mangoes.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "4·q5",
+      "match": {
+        "key_point": "4.1",
+        "score": 2,
+        "shared": [
+          "flower"
+        ],
+        "candidates": [
+          {
+            "key_point": "4.1",
+            "score": 2
+          },
+          {
+            "key_point": "4.2",
+            "score": 2
+          },
+          {
+            "key_point": "4.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "4.1",
+          "score": 2,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 4,
+      "cell": "q6",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": "plant_same_all_year",
+      "question_en": "A plant looks the same all year.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "A plant has buds, then flowers, then fruit.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "4·q6",
+      "match": {
+        "key_point": "4.1",
+        "score": 2,
+        "shared": [
+          "plant"
+        ],
+        "candidates": [
+          {
+            "key_point": "4.1",
+            "score": 2
+          },
+          {
+            "key_point": "4.2",
+            "score": 2
+          },
+          {
+            "key_point": "4.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "4.3",
+          "score": 5,
+          "sure": true
+        }
+      }
+    },
+    {
+      "lesson": 5,
+      "cell": "w1",
+      "kind": "warmup",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "cay-quanh-em/cay-co-hoa-re-than-la-hoa",
+        "same_topic": true,
+        "lesson_n": 4
+      },
+      "misconception": null,
+      "question_en": "What comes after the flower?",
+      "answer_en": [
+        "young pumpkin"
+      ],
+      "labels_en": [
+        "pumpkin bud",
+        "young pumpkin"
+      ],
+      "explanation_en": "Yes! A flower turns into a fruit.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "5·w1",
+      "match": {
+        "key_point": "4.1",
+        "score": 2,
+        "shared": [
+          "flower"
+        ],
+        "candidates": [
+          {
+            "key_point": "4.1",
+            "score": 2
+          },
+          {
+            "key_point": "4.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "4.3",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 5,
+      "cell": "w2",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "co-the-cua-em/nem-va-so",
+        "same_topic": false,
+        "lesson_n": null
+      },
+      "misconception": null,
+      "question_en": "A lime tastes sweet.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "A lime tastes sour.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "5·w2",
+      "match": {
+        "key_point": null,
+        "score": 0,
+        "status": "outside",
+        "reason": "ôn chủ đề khác: co-the-cua-em/nem-va-so",
+        "shared": [],
+        "candidates": []
+      }
+    },
+    {
+      "lesson": 5,
+      "cell": "play",
+      "kind": "play",
+      "format": "build_tray",
+      "dok": null,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Make a meal from plants",
+      "answer_en": [
+        "Root",
+        "Flower",
+        "Seed",
+        "From animals"
+      ],
+      "labels_en": [
+        "Root",
+        "Flower",
+        "Seed",
+        "From animals",
+        "Peanuts",
+        "Carrots",
+        "Eggs",
+        "Cauliflower",
+        "Lotus seeds",
+        "White radish",
+        "Fish",
+        "Pumpkin flower"
+      ],
+      "explanation_en": "",
+      "choice_count": 8,
+      "group_count": 4,
+      "cell_id": "5·play",
+      "match": {
+        "key_point": "5.3",
+        "score": 3,
+        "shared": [
+          "flower",
+          "seed"
+        ],
+        "candidates": [
+          {
+            "key_point": "5.3",
+            "score": 3
+          },
+          {
+            "key_point": "4.1",
+            "score": 3
+          },
+          {
+            "key_point": "5.1",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "hoà điểm: 5.3, 4.1"
+      }
+    },
+    {
+      "lesson": 5,
+      "cell": "q1",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which one is a root we eat?",
+      "answer_en": [
+        "carrots"
+      ],
+      "labels_en": [
+        "cauliflower",
+        "carrots",
+        "tomatoes"
+      ],
+      "explanation_en": "Yes! A carrot grows under the soil.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "5·q1",
+      "match": {
+        "key_point": "5.2",
+        "score": 3,
+        "shared": [
+          "eat",
+          "root"
+        ],
+        "candidates": [
+          {
+            "key_point": "5.2",
+            "score": 3
+          },
+          {
+            "key_point": "5.3",
+            "score": 2
+          },
+          {
+            "key_point": "1.3",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 5.2, 5.3",
+        "hint": {
+          "key_point": "5.2",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 5,
+      "cell": "q2",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Sugarcane is a stem.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Yes! Sugarcane is a sweet, juicy stem.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "5·q2",
+      "match": {
+        "key_point": "5.2",
+        "score": 2,
+        "shared": [
+          "stem"
+        ],
+        "candidates": [
+          {
+            "key_point": "5.2",
+            "score": 2
+          },
+          {
+            "key_point": "4.1",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "5.2",
+          "score": 2,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 5,
+      "cell": "q3",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which one is a seed we eat?",
+      "answer_en": [
+        "peanuts"
+      ],
+      "labels_en": [
+        "mustard greens",
+        "peanuts",
+        "carrots"
+      ],
+      "explanation_en": "Yes! A peanut can grow into a plant.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "5·q3",
+      "match": {
+        "key_point": "5.3",
+        "score": 3,
+        "shared": [
+          "eat",
+          "seed"
+        ],
+        "candidates": [
+          {
+            "key_point": "5.3",
+            "score": 3
+          },
+          {
+            "key_point": "5.2",
+            "score": 2
+          },
+          {
+            "key_point": "1.1",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 5.3, 5.2",
+        "hint": {
+          "key_point": "5.3",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 5,
+      "cell": "q4",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which one grew under the ground?",
+      "answer_en": [
+        "white radish"
+      ],
+      "labels_en": [
+        "bananas",
+        "white radish",
+        "cauliflower"
+      ],
+      "explanation_en": "Yes! A white radish is a root.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "5·q4",
+      "match": {
+        "key_point": "3.2",
+        "score": 1,
+        "shared": [
+          "ground"
+        ],
+        "candidates": [
+          {
+            "key_point": "3.2",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "5.2",
+          "score": 2,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 5,
+      "cell": "q5",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which one grew from a flower?",
+      "answer_en": [
+        "green mango"
+      ],
+      "labels_en": [
+        "carrots",
+        "green mango",
+        "mustard greens"
+      ],
+      "explanation_en": "Yes! Every fruit grows from a flower.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "5·q5",
+      "match": {
+        "key_point": "5.3",
+        "score": 2,
+        "shared": [
+          "flower"
+        ],
+        "candidates": [
+          {
+            "key_point": "5.3",
+            "score": 2
+          },
+          {
+            "key_point": "4.1",
+            "score": 1
+          },
+          {
+            "key_point": "4.3",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "5.3",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 5,
+      "cell": "q6",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": "food_not_from_plants",
+      "question_en": "Carrots are made in a factory.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "A carrot is the root of a plant.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "5·q6",
+      "match": {
+        "key_point": null,
+        "score": 0,
+        "status": "unsure",
+        "reason": "không chung từ nào với ý chính",
+        "shared": [],
+        "candidates": [],
+        "hint": {
+          "key_point": "5.1",
+          "score": 2,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 6,
+      "cell": "w1",
+      "kind": "warmup",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "cay-quanh-em/rau-qua-ta-an-la-phan-nao-cua-cay",
+        "same_topic": true,
+        "lesson_n": 5
+      },
+      "misconception": null,
+      "question_en": "Which one do we eat the leaves of?",
+      "answer_en": [
+        "mustard greens"
+      ],
+      "labels_en": [
+        "carrots",
+        "mustard greens"
+      ],
+      "explanation_en": "Yes! We cook mustard greens in soup.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "6·w1",
+      "match": {
+        "key_point": "5.2",
+        "score": 3,
+        "shared": [
+          "eat",
+          "leav"
+        ],
+        "candidates": [
+          {
+            "key_point": "5.2",
+            "score": 3
+          },
+          {
+            "key_point": "5.3",
+            "score": 2
+          },
+          {
+            "key_point": "2.3",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 5.2, 5.3",
+        "hint": {
+          "key_point": "5.2",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 6,
+      "cell": "w2",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "cay-quanh-em/cay-to-re-than-canh-la",
+        "same_topic": true,
+        "lesson_n": 3
+      },
+      "misconception": null,
+      "question_en": "An Indian almond tree is a plant.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Yes! Big trees are plants, too.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "6·w2",
+      "match": {
+        "key_point": "3.1",
+        "score": 3,
+        "shared": [
+          "tre",
+          "plant"
+        ],
+        "candidates": [
+          {
+            "key_point": "3.1",
+            "score": 3
+          },
+          {
+            "key_point": "1.1",
+            "score": 1
+          },
+          {
+            "key_point": "2.1",
+            "score": 1
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 6,
+      "cell": "play",
+      "kind": "play",
+      "format": "build_tray",
+      "dok": null,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Choose three leaves",
+      "answer_en": [
+        "Long leaves",
+        "Round leaves",
+        "Tiny leaves",
+        "Not a leaf"
+      ],
+      "labels_en": [
+        "Long leaves",
+        "Round leaves",
+        "Tiny leaves",
+        "Not a leaf",
+        "Red almond leaves",
+        "Flame tree leaves",
+        "Lotus flower",
+        "Banana leaf",
+        "Green mango",
+        "Indian almond leaves",
+        "Sensitive plant leaves"
+      ],
+      "explanation_en": "",
+      "choice_count": 7,
+      "group_count": 4,
+      "cell_id": "6·play",
+      "match": {
+        "key_point": "6.3",
+        "score": 3,
+        "shared": [
+          "leaf",
+          "plant"
+        ],
+        "candidates": [
+          {
+            "key_point": "6.3",
+            "score": 3
+          },
+          {
+            "key_point": "4.1",
+            "score": 3
+          },
+          {
+            "key_point": "6.1",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "hoà điểm: 6.3, 4.1"
+      }
+    },
+    {
+      "lesson": 6,
+      "cell": "q1",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which leaf is wide and round?",
+      "answer_en": [
+        "Indian almond leaves"
+      ],
+      "labels_en": [
+        "coconut leaf",
+        "Indian almond leaves",
+        "flame tree leaf"
+      ],
+      "explanation_en": "Yes! They turn red before they fall.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "6·q1",
+      "match": {
+        "key_point": "6.1",
+        "score": 2,
+        "shared": [
+          "leav"
+        ],
+        "candidates": [
+          {
+            "key_point": "6.1",
+            "score": 2
+          },
+          {
+            "key_point": "6.2",
+            "score": 2
+          },
+          {
+            "key_point": "6.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "6.1",
+          "score": 2,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 6,
+      "cell": "q2",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Flame tree leaves are made of tiny leaves.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Yes! It looks like a green feather.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "6·q2",
+      "match": {
+        "key_point": "6.1",
+        "score": 2,
+        "shared": [
+          "leav"
+        ],
+        "candidates": [
+          {
+            "key_point": "6.1",
+            "score": 2
+          },
+          {
+            "key_point": "6.2",
+            "score": 2
+          },
+          {
+            "key_point": "2.3",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "6.2",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 6,
+      "cell": "q3",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "A banana leaf is small and round.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "A banana leaf is very long and wide.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "6·q3",
+      "match": {
+        "key_point": "6.3",
+        "score": 2,
+        "shared": [
+          "leaf"
+        ],
+        "candidates": [
+          {
+            "key_point": "6.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "6.3",
+          "score": 2,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 6,
+      "cell": "q4",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "This leaf is from a coconut palm.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "These are red Indian almond leaves.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "6·q4",
+      "match": {
+        "key_point": "6.3",
+        "score": 2,
+        "shared": [
+          "leaf"
+        ],
+        "candidates": [
+          {
+            "key_point": "6.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "6.1",
+          "score": 2,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 6,
+      "cell": "q5",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which leaves look like flame tree leaves?",
+      "answer_en": [
+        "sensitive plant leaves"
+      ],
+      "labels_en": [
+        "banana leaf",
+        "sensitive plant leaves",
+        "Indian almond leaves"
+      ],
+      "explanation_en": "Yes! Sensitive plant leaves are tiny, too.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "6·q5",
+      "match": {
+        "key_point": "6.2",
+        "score": 3,
+        "shared": [
+          "look",
+          "leav"
+        ],
+        "candidates": [
+          {
+            "key_point": "6.2",
+            "score": 3
+          },
+          {
+            "key_point": "6.1",
+            "score": 2
+          },
+          {
+            "key_point": "6.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 6.2, 6.1",
+        "hint": {
+          "key_point": "6.2",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 6,
+      "cell": "q6",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": "all_leaves_look_same",
+      "question_en": "Every leaf has the same shape.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Leaves have many shapes and sizes.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "6·q6",
+      "match": {
+        "key_point": "6.1",
+        "score": 2,
+        "shared": [
+          "shap"
+        ],
+        "candidates": [
+          {
+            "key_point": "6.1",
+            "score": 2
+          },
+          {
+            "key_point": "6.3",
+            "score": 2
+          },
+          {
+            "key_point": "1.2",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "6.1",
+          "score": 4,
+          "sure": true
+        }
+      }
+    },
+    {
+      "lesson": 7,
+      "cell": "w1",
+      "kind": "warmup",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "cay-quanh-em/la-cay-nhieu-hinh-nhieu-co",
+        "same_topic": true,
+        "lesson_n": 6
+      },
+      "misconception": null,
+      "question_en": "Which leaf has lots of tiny leaves?",
+      "answer_en": [
+        "flame tree leaf"
+      ],
+      "labels_en": [
+        "banana leaf",
+        "flame tree leaf"
+      ],
+      "explanation_en": "Yes! Flame tree leaves look like feathers.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "7·w1",
+      "match": {
+        "key_point": "6.1",
+        "score": 2,
+        "shared": [
+          "leav"
+        ],
+        "candidates": [
+          {
+            "key_point": "6.1",
+            "score": 2
+          },
+          {
+            "key_point": "6.2",
+            "score": 2
+          },
+          {
+            "key_point": "6.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "6.2",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 7,
+      "cell": "w2",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "cay-quanh-em/cay-to-re-than-canh-la",
+        "same_topic": true,
+        "lesson_n": 3
+      },
+      "misconception": null,
+      "question_en": "Roots grow at the top of a tree.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Roots grow under the ground.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "7·w2",
+      "match": {
+        "key_point": "3.1",
+        "score": 2,
+        "shared": [
+          "tre"
+        ],
+        "candidates": [
+          {
+            "key_point": "3.1",
+            "score": 2
+          },
+          {
+            "key_point": "3.2",
+            "score": 2
+          },
+          {
+            "key_point": "1.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "3.2",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 7,
+      "cell": "w3",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "thoi-tiet-va-cac-mua/mua-xuan-va-mua-he",
+        "same_topic": false,
+        "lesson_n": null
+      },
+      "misconception": null,
+      "question_en": "Lotus flowers bloom in summer.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Yes! Flame trees bloom in summer, too.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "7·w3",
+      "match": {
+        "key_point": null,
+        "score": 0,
+        "status": "outside",
+        "reason": "ôn chủ đề khác: thoi-tiet-va-cac-mua/mua-xuan-va-mua-he",
+        "shared": [],
+        "candidates": []
+      }
+    },
+    {
+      "lesson": 7,
+      "cell": "play",
+      "kind": "play",
+      "format": "build_tray",
+      "dok": null,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Choose three flowers",
+      "answer_en": [
+        "Pink",
+        "Yellow",
+        "Red",
+        "No flowers"
+      ],
+      "labels_en": [
+        "Pink",
+        "Yellow",
+        "Red",
+        "No flowers",
+        "Sunflower",
+        "Moss",
+        "Flame tree flowers",
+        "Lotus",
+        "Fern",
+        "Yellow apricot blossoms",
+        "Bougainvillea"
+      ],
+      "explanation_en": "",
+      "choice_count": 7,
+      "group_count": 4,
+      "cell_id": "7·play",
+      "match": {
+        "key_point": "7.1",
+        "score": 2,
+        "shared": [
+          "flower"
+        ],
+        "candidates": [
+          {
+            "key_point": "7.1",
+            "score": 2
+          },
+          {
+            "key_point": "7.2",
+            "score": 2
+          },
+          {
+            "key_point": "7.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung"
+      }
+    },
+    {
+      "lesson": 7,
+      "cell": "q1",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which flower is yellow?",
+      "answer_en": [
+        "sunflower"
+      ],
+      "labels_en": [
+        "lotus",
+        "sunflower",
+        "bougainvillea"
+      ],
+      "explanation_en": "Yes! It has many yellow petals.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "7·q1",
+      "match": {
+        "key_point": "7.1",
+        "score": 2,
+        "shared": [
+          "flower"
+        ],
+        "candidates": [
+          {
+            "key_point": "7.1",
+            "score": 2
+          },
+          {
+            "key_point": "7.2",
+            "score": 2
+          },
+          {
+            "key_point": "7.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "7.1",
+          "score": 2,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 7,
+      "cell": "q2",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "A sunflower is round, like the Sun.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Yes! Yellow petals grow all around it.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "7·q2",
+      "match": {
+        "key_point": null,
+        "score": 0,
+        "status": "unsure",
+        "reason": "không chung từ nào với ý chính",
+        "shared": [],
+        "candidates": [],
+        "hint": {
+          "key_point": "1.1",
+          "score": 1,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 7,
+      "cell": "q3",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "We pick the flowers we see in parks.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "We look at flowers and leave them growing.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "7·q3",
+      "match": {
+        "key_point": "7.3",
+        "score": 3,
+        "shared": [
+          "flower",
+          "pick"
+        ],
+        "candidates": [
+          {
+            "key_point": "7.3",
+            "score": 3
+          },
+          {
+            "key_point": "7.1",
+            "score": 2
+          },
+          {
+            "key_point": "7.2",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 7.3, 7.1",
+        "hint": {
+          "key_point": "7.3",
+          "score": 4,
+          "sure": true
+        }
+      }
+    },
+    {
+      "lesson": 7,
+      "cell": "q4",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which flower is pink, like peach blossoms?",
+      "answer_en": [
+        "lotus"
+      ],
+      "labels_en": [
+        "flame tree flowers",
+        "lotus",
+        "sunflower"
+      ],
+      "explanation_en": "Yes! Pink lotus flowers bloom in summer.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "7·q4",
+      "match": {
+        "key_point": "7.1",
+        "score": 2,
+        "shared": [
+          "flower"
+        ],
+        "candidates": [
+          {
+            "key_point": "7.1",
+            "score": 2
+          },
+          {
+            "key_point": "7.2",
+            "score": 2
+          },
+          {
+            "key_point": "7.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "7.1",
+          "score": 2,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 7,
+      "cell": "q5",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Where do sunflower seeds grow?",
+      "answer_en": [
+        "in the flower"
+      ],
+      "labels_en": [
+        "in the roots",
+        "in the leaves",
+        "in the flower"
+      ],
+      "explanation_en": "Yes! They grow in the middle of the flower.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "7·q5",
+      "match": {
+        "key_point": "7.1",
+        "score": 2,
+        "shared": [
+          "flower"
+        ],
+        "candidates": [
+          {
+            "key_point": "7.1",
+            "score": 2
+          },
+          {
+            "key_point": "7.2",
+            "score": 2
+          },
+          {
+            "key_point": "7.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "7.1",
+          "score": 2,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 7,
+      "cell": "q6",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": "all_plants_have_flowers",
+      "question_en": "Every plant has flowers.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Some plants, like ferns, have no flowers.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "7·q6",
+      "match": {
+        "key_point": "7.1",
+        "score": 3,
+        "shared": [
+          "plant",
+          "flower"
+        ],
+        "candidates": [
+          {
+            "key_point": "7.1",
+            "score": 3
+          },
+          {
+            "key_point": "7.2",
+            "score": 2
+          },
+          {
+            "key_point": "7.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 7.1, 7.2",
+        "hint": {
+          "key_point": "7.1",
+          "score": 3,
+          "sure": false
+        }
+      }
+    }
+  ],
+  "key_points": [
+    {
+      "id": "1.1",
+      "lesson": 1,
+      "index": 1,
+      "en": "Many plants grow from seeds.",
+      "asked": [
+        "1·q6"
+      ],
+      "asked_count": 1,
+      "max_dok": 2,
+      "play": [
+        "1·play"
+      ],
+      "maybe": [
+        "1·q1",
+        "1·q2",
+        "1·q4",
+        "1·q5",
+        "2·w2",
+        "2·q1",
+        "2·q2",
+        "2·q3",
+        "2·q4",
+        "2·q5",
+        "2·q6",
+        "3·w1",
+        "3·q5",
+        "5·q3",
+        "7·q2"
+      ]
+    },
+    {
+      "id": "1.2",
+      "lesson": 1,
+      "index": 2,
+      "en": "Seeds have many shapes and sizes.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [],
+      "maybe": [
+        "1·q1",
+        "1·q2",
+        "1·q4",
+        "1·q5",
+        "6·q6"
+      ]
+    },
+    {
+      "id": "1.3",
+      "lesson": 1,
+      "index": 3,
+      "en": "The root grows down. The shoot grows up.",
+      "asked": [
+        "1·q3"
+      ],
+      "asked_count": 1,
+      "max_dok": 1,
+      "play": [],
+      "maybe": [
+        "1·q5",
+        "2·w2",
+        "3·w1",
+        "3·q3",
+        "5·q1",
+        "7·w2"
+      ]
+    },
+    {
+      "id": "2.1",
+      "lesson": 2,
+      "index": 1,
+      "en": "Plants need water, light and warmth.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [],
+      "maybe": [
+        "2·play",
+        "2·q1",
+        "2·q2",
+        "2·q3",
+        "2·q4",
+        "2·q5",
+        "2·q6"
+      ]
+    },
+    {
+      "id": "2.2",
+      "lesson": 2,
+      "index": 2,
+      "en": "With no water, a plant wilts.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [],
+      "maybe": [
+        "2·play",
+        "2·q1",
+        "2·q2",
+        "2·q3",
+        "2·q4",
+        "2·q5",
+        "2·q6"
+      ]
+    },
+    {
+      "id": "2.3",
+      "lesson": 2,
+      "index": 3,
+      "en": "With no light, leaves turn pale.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [],
+      "maybe": [
+        "2·play",
+        "3·w1",
+        "6·w1",
+        "6·q2"
+      ]
+    },
+    {
+      "id": "3.1",
+      "lesson": 3,
+      "index": 1,
+      "en": "A tree is a plant, too.",
+      "asked": [
+        "3·q6",
+        "6·w2"
+      ],
+      "asked_count": 2,
+      "max_dok": 2,
+      "play": [],
+      "maybe": [
+        "3·play",
+        "3·q2",
+        "3·q4",
+        "3·q5",
+        "7·w2"
+      ]
+    },
+    {
+      "id": "3.2",
+      "lesson": 3,
+      "index": 2,
+      "en": "Roots hide under the ground.",
+      "asked": [
+        "3·q1"
+      ],
+      "asked_count": 1,
+      "max_dok": 1,
+      "play": [],
+      "maybe": [
+        "3·play",
+        "3·q3",
+        "3·q4",
+        "5·q4",
+        "7·w2"
+      ]
+    },
+    {
+      "id": "3.3",
+      "lesson": 3,
+      "index": 3,
+      "en": "The trunk holds up the branches and leaves.",
+      "asked": [
+        "4·w1"
+      ],
+      "asked_count": 1,
+      "max_dok": 1,
+      "play": [],
+      "maybe": [
+        "3·play",
+        "3·q2",
+        "3·q3",
+        "3·q4",
+        "3·q5",
+        "4·q2"
+      ]
+    },
+    {
+      "id": "4.1",
+      "lesson": 4,
+      "index": 1,
+      "en": "Flowering plants have roots, stems, leaves and flowers.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [],
+      "maybe": [
+        "4·q1",
+        "4·q2",
+        "4·q4",
+        "4·q5",
+        "4·q6",
+        "5·w1",
+        "5·play",
+        "5·q2",
+        "5·q5",
+        "6·play"
+      ]
+    },
+    {
+      "id": "4.2",
+      "lesson": 4,
+      "index": 2,
+      "en": "Look closely to see each part.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [],
+      "maybe": [
+        "4·q5",
+        "4·q6"
+      ]
+    },
+    {
+      "id": "4.3",
+      "lesson": 4,
+      "index": 3,
+      "en": "A plant changes: bud, flower, then fruit.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [
+        "4·play"
+      ],
+      "maybe": [
+        "4·q1",
+        "4·q2",
+        "4·q3",
+        "4·q4",
+        "4·q5",
+        "4·q6",
+        "5·w1",
+        "5·q5"
+      ]
+    },
+    {
+      "id": "5.1",
+      "lesson": 5,
+      "index": 1,
+      "en": "Vegetables and fruit come from plants.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [],
+      "maybe": [
+        "5·play",
+        "5·q6"
+      ]
+    },
+    {
+      "id": "5.2",
+      "lesson": 5,
+      "index": 2,
+      "en": "We eat roots, stems and leaves.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [],
+      "maybe": [
+        "5·q1",
+        "5·q2",
+        "5·q3",
+        "5·q4",
+        "6·w1"
+      ]
+    },
+    {
+      "id": "5.3",
+      "lesson": 5,
+      "index": 3,
+      "en": "We eat flowers, fruits and seeds, too.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [],
+      "maybe": [
+        "5·play",
+        "5·q1",
+        "5·q3",
+        "5·q5",
+        "6·w1"
+      ]
+    },
+    {
+      "id": "6.1",
+      "lesson": 6,
+      "index": 1,
+      "en": "Leaves come in many shapes and sizes.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [],
+      "maybe": [
+        "6·play",
+        "6·q1",
+        "6·q2",
+        "6·q4",
+        "6·q5",
+        "6·q6",
+        "7·w1"
+      ]
+    },
+    {
+      "id": "6.2",
+      "lesson": 6,
+      "index": 2,
+      "en": "Look closely to compare leaves.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [],
+      "maybe": [
+        "6·q1",
+        "6·q2",
+        "6·q5",
+        "7·w1"
+      ]
+    },
+    {
+      "id": "6.3",
+      "lesson": 6,
+      "index": 3,
+      "en": "A leaf can help us name a plant.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [],
+      "maybe": [
+        "6·play",
+        "6·q1",
+        "6·q3",
+        "6·q4",
+        "6·q5",
+        "6·q6",
+        "7·w1"
+      ]
+    },
+    {
+      "id": "7.1",
+      "lesson": 7,
+      "index": 1,
+      "en": "Some plants have flowers. Some do not.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [],
+      "maybe": [
+        "7·play",
+        "7·q1",
+        "7·q3",
+        "7·q4",
+        "7·q5",
+        "7·q6"
+      ]
+    },
+    {
+      "id": "7.2",
+      "lesson": 7,
+      "index": 2,
+      "en": "Flowers come in many colours and shapes.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [],
+      "maybe": [
+        "7·play",
+        "7·q1",
+        "7·q3",
+        "7·q4",
+        "7·q5",
+        "7·q6"
+      ]
+    },
+    {
+      "id": "7.3",
+      "lesson": 7,
+      "index": 3,
+      "en": "Look at flowers, but do not pick them.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [],
+      "maybe": [
+        "7·play",
+        "7·q1",
+        "7·q3",
+        "7·q4",
+        "7·q5",
+        "7·q6"
+      ]
+    }
+  ],
+  "core_words": [
+    {
+      "lesson": 1,
+      "key": "seed",
+      "term": "seed",
+      "tested_in": [
+        "q2 (câu hỏi)"
+      ],
+      "in_question": [
+        "q1",
+        "q4",
+        "q5",
+        "q6"
+      ],
+      "reviewed_in": [
+        {
+          "lesson": 5,
+          "cell": "q3"
+        },
+        {
+          "lesson": 7,
+          "cell": "q5"
+        }
+      ],
+      "last_lesson": false
+    },
+    {
+      "lesson": 1,
+      "key": "shoot",
+      "term": "shoot",
+      "tested_in": [],
+      "in_question": [
+        "q3"
+      ],
+      "reviewed_in": [],
+      "last_lesson": false
+    },
+    {
+      "lesson": 2,
+      "key": "water",
+      "term": "water",
+      "tested_in": [
+        "q1"
+      ],
+      "in_question": [
+        "q3",
+        "q4",
+        "q6"
+      ],
+      "reviewed_in": [],
+      "last_lesson": false
+    },
+    {
+      "lesson": 2,
+      "key": "light",
+      "term": "light",
+      "tested_in": [],
+      "in_question": [],
+      "reviewed_in": [],
+      "last_lesson": false
+    },
+    {
+      "lesson": 3,
+      "key": "tree",
+      "term": "tree",
+      "tested_in": [
+        "q2 (câu hỏi)",
+        "q5"
+      ],
+      "in_question": [
+        "q4",
+        "q6"
+      ],
+      "reviewed_in": [
+        {
+          "lesson": 6,
+          "cell": "w2"
+        },
+        {
+          "lesson": 6,
+          "cell": "q1"
+        },
+        {
+          "lesson": 6,
+          "cell": "q2"
+        },
+        {
+          "lesson": 6,
+          "cell": "q5"
+        },
+        {
+          "lesson": 7,
+          "cell": "w1"
+        },
+        {
+          "lesson": 7,
+          "cell": "w2"
+        },
+        {
+          "lesson": 7,
+          "cell": "q4"
+        }
+      ],
+      "last_lesson": false
+    },
+    {
+      "lesson": 3,
+      "key": "tree_trunk",
+      "term": "trunk",
+      "tested_in": [
+        "q2 (câu hỏi)",
+        "q4"
+      ],
+      "in_question": [
+        "q5"
+      ],
+      "reviewed_in": [
+        {
+          "lesson": 4,
+          "cell": "w1"
+        }
+      ],
+      "last_lesson": false
+    },
+    {
+      "lesson": 3,
+      "key": "branch",
+      "term": "branch",
+      "tested_in": [],
+      "in_question": [
+        "q3"
+      ],
+      "reviewed_in": [
+        {
+          "lesson": 4,
+          "cell": "w1"
+        }
+      ],
+      "last_lesson": false
+    },
+    {
+      "lesson": 4,
+      "key": "stem",
+      "term": "stem",
+      "tested_in": [
+        "q2 (câu hỏi)"
+      ],
+      "in_question": [],
+      "reviewed_in": [
+        {
+          "lesson": 5,
+          "cell": "q2"
+        }
+      ],
+      "last_lesson": false
+    },
+    {
+      "lesson": 4,
+      "key": "flower",
+      "term": "flower",
+      "tested_in": [
+        "q1",
+        "q2 (câu hỏi)",
+        "q4",
+        "q5"
+      ],
+      "in_question": [],
+      "reviewed_in": [
+        {
+          "lesson": 5,
+          "cell": "w1"
+        },
+        {
+          "lesson": 5,
+          "cell": "q5"
+        },
+        {
+          "lesson": 7,
+          "cell": "w3"
+        },
+        {
+          "lesson": 7,
+          "cell": "q1"
+        },
+        {
+          "lesson": 7,
+          "cell": "q3"
+        },
+        {
+          "lesson": 7,
+          "cell": "q4"
+        },
+        {
+          "lesson": 7,
+          "cell": "q5"
+        },
+        {
+          "lesson": 7,
+          "cell": "q6"
+        }
+      ],
+      "last_lesson": false
+    },
+    {
+      "lesson": 5,
+      "key": "vegetable",
+      "term": "vegetable",
+      "tested_in": [],
+      "in_question": [],
+      "reviewed_in": [],
+      "last_lesson": false
+    },
+    {
+      "lesson": 5,
+      "key": "fruit",
+      "term": "fruit",
+      "tested_in": [],
+      "in_question": [],
+      "reviewed_in": [],
+      "last_lesson": false
+    },
+    {
+      "lesson": 6,
+      "key": "leaf",
+      "term": "leaf",
+      "tested_in": [],
+      "in_question": [
+        "q1",
+        "q3",
+        "q4",
+        "q6"
+      ],
+      "reviewed_in": [
+        {
+          "lesson": 7,
+          "cell": "w1"
+        }
+      ],
+      "last_lesson": false
+    },
+    {
+      "lesson": 6,
+      "key": "shape",
+      "term": "shape",
+      "tested_in": [],
+      "in_question": [
+        "q6"
+      ],
+      "reviewed_in": [],
+      "last_lesson": false
+    },
+    {
+      "lesson": 7,
+      "key": "petal",
+      "term": "petal",
+      "tested_in": [],
+      "in_question": [],
+      "reviewed_in": [],
+      "last_lesson": true
+    },
+    {
+      "lesson": 7,
+      "key": "colour",
+      "term": "colour",
+      "tested_in": [],
+      "in_question": [],
+      "reviewed_in": [],
+      "last_lesson": true
+    }
+  ],
+  "extra_words": [
+    {
+      "lesson": 1,
+      "key": "root",
+      "term": "root"
+    },
+    {
+      "lesson": 1,
+      "key": "soil",
+      "term": "soil"
+    },
+    {
+      "lesson": 2,
+      "key": "warm",
+      "term": "warm"
+    },
+    {
+      "lesson": 2,
+      "key": "wilt",
+      "term": "wilt"
+    },
+    {
+      "lesson": 3,
+      "key": "bark",
+      "term": "bark"
+    },
+    {
+      "lesson": 4,
+      "key": "bud",
+      "term": "bud"
+    },
+    {
+      "lesson": 4,
+      "key": "flowering_plant",
+      "term": "flowering plant"
+    },
+    {
+      "lesson": 5,
+      "key": "plant_part",
+      "term": "plant part"
+    },
+    {
+      "lesson": 5,
+      "key": "carrot",
+      "term": "carrot"
+    },
+    {
+      "lesson": 6,
+      "key": "long",
+      "term": "long"
+    },
+    {
+      "lesson": 6,
+      "key": "round",
+      "term": "round"
+    },
+    {
+      "lesson": 7,
+      "key": "fern",
+      "term": "fern"
+    },
+    {
+      "lesson": 7,
+      "key": "bloom",
+      "term": "bloom"
+    }
+  ],
+  "template": {
+    "lessons": [
+      {
+        "lesson": 1,
+        "quiz_formats": [
+          "single_choice",
+          "true_false",
+          "true_false",
+          "order_sequence",
+          "single_choice",
+          "true_false"
+        ],
+        "warmup_formats": [
+          "true_false",
+          "true_false"
+        ],
+        "warmup_distinct": 1,
+        "play": "build_tray",
+        "play_groups": 4,
+        "play_items": 7,
+        "q5_format": "single_choice",
+        "q5_choices": 3,
+        "tier": 2,
+        "tier_source": "estimated",
+        "tier_play": null,
+        "tier_q5": 2
+      },
+      {
+        "lesson": 2,
+        "quiz_formats": [
+          "single_choice",
+          "true_false",
+          "single_choice",
+          "order_sequence",
+          "single_choice",
+          "true_false"
+        ],
+        "warmup_formats": [
+          "true_false",
+          "single_choice"
+        ],
+        "warmup_distinct": 2,
+        "play": "build_tray",
+        "play_groups": 4,
+        "play_items": 6,
+        "q5_format": "single_choice",
+        "q5_choices": 3,
+        "tier": 2,
+        "tier_source": "estimated",
+        "tier_play": null,
+        "tier_q5": 2
+      },
+      {
+        "lesson": 3,
+        "quiz_formats": [
+          "single_choice",
+          "true_false",
+          "true_false",
+          "order_sequence",
+          "single_choice",
+          "true_false"
+        ],
+        "warmup_formats": [
+          "true_false",
+          "true_false"
+        ],
+        "warmup_distinct": 1,
+        "play": "build_tray",
+        "play_groups": 4,
+        "play_items": 7,
+        "q5_format": "single_choice",
+        "q5_choices": 3,
+        "tier": 2,
+        "tier_source": "estimated",
+        "tier_play": null,
+        "tier_q5": 2
+      },
+      {
+        "lesson": 4,
+        "quiz_formats": [
+          "single_choice",
+          "true_false",
+          "single_choice",
+          "order_sequence",
+          "single_choice",
+          "true_false"
+        ],
+        "warmup_formats": [
+          "single_choice",
+          "true_false"
+        ],
+        "warmup_distinct": 2,
+        "play": "build_tray",
+        "play_groups": 4,
+        "play_items": 7,
+        "q5_format": "single_choice",
+        "q5_choices": 3,
+        "tier": 2,
+        "tier_source": "estimated",
+        "tier_play": null,
+        "tier_q5": 2
+      },
+      {
+        "lesson": 5,
+        "quiz_formats": [
+          "single_choice",
+          "true_false",
+          "single_choice",
+          "single_choice",
+          "single_choice",
+          "true_false"
+        ],
+        "warmup_formats": [
+          "single_choice",
+          "true_false"
+        ],
+        "warmup_distinct": 2,
+        "play": "build_tray",
+        "play_groups": 4,
+        "play_items": 8,
+        "q5_format": "single_choice",
+        "q5_choices": 3,
+        "tier": 2,
+        "tier_source": "estimated",
+        "tier_play": null,
+        "tier_q5": 2
+      },
+      {
+        "lesson": 6,
+        "quiz_formats": [
+          "single_choice",
+          "true_false",
+          "true_false",
+          "true_false",
+          "single_choice",
+          "true_false"
+        ],
+        "warmup_formats": [
+          "single_choice",
+          "true_false"
+        ],
+        "warmup_distinct": 2,
+        "play": "build_tray",
+        "play_groups": 4,
+        "play_items": 7,
+        "q5_format": "single_choice",
+        "q5_choices": 3,
+        "tier": 2,
+        "tier_source": "estimated",
+        "tier_play": null,
+        "tier_q5": 2
+      },
+      {
+        "lesson": 7,
+        "quiz_formats": [
+          "single_choice",
+          "true_false",
+          "true_false",
+          "single_choice",
+          "single_choice",
+          "true_false"
+        ],
+        "warmup_formats": [
+          "single_choice",
+          "true_false",
+          "true_false"
+        ],
+        "warmup_distinct": 2,
+        "play": "build_tray",
+        "play_groups": 4,
+        "play_items": 7,
+        "q5_format": "single_choice",
+        "q5_choices": 3,
+        "tier": 2,
+        "tier_source": "estimated",
+        "tier_play": null,
+        "tier_q5": 2
+      }
+    ],
+    "allowed_formats": [
+      "single_choice",
+      "true_false",
+      "order_sequence"
+    ],
+    "unused_formats": [],
+    "same_sequence_pairs": [],
+    "play_types": [
+      "build_tray"
+    ],
+    "same_play_pairs": [
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        6,
+        7
+      ]
+    ],
+    "warmup_single_format_lessons": [
+      1,
+      3
+    ],
+    "tier_source": "estimated",
+    "tier_drops": [],
+    "tier_trend": "phẳng"
+  },
+  "warnings": [
+    {
+      "code": "lp_unasked",
+      "key_point": "1.2",
+      "lesson": 1,
+      "message": "ý 1.2 không được câu nào hỏi (có thể: 1·q1, 1·q2, 1·q4, 1·q5, 6·q6 [?]): \"Seeds have many shapes and sizes.\""
+    },
+    {
+      "code": "lp_dok1_only",
+      "key_point": "1.3",
+      "lesson": 1,
+      "message": "ý 1.3 chỉ được hỏi ở DOK 1 (1·q3) (có thể thêm: 1·q5, 2·w2, 3·w1, 3·q3, 5·q1, 7·w2 [?])"
+    },
+    {
+      "code": "lp_unasked",
+      "key_point": "2.1",
+      "lesson": 2,
+      "message": "ý 2.1 không được câu nào hỏi (có thể: 2·play, 2·q1, 2·q2, 2·q3, 2·q4, 2·q5, 2·q6 [?]): \"Plants need water, light and warmth.\""
+    },
+    {
+      "code": "lp_unasked",
+      "key_point": "2.2",
+      "lesson": 2,
+      "message": "ý 2.2 không được câu nào hỏi (có thể: 2·play, 2·q1, 2·q2, 2·q3, 2·q4, 2·q5, 2·q6 [?]): \"With no water, a plant wilts.\""
+    },
+    {
+      "code": "lp_unasked",
+      "key_point": "2.3",
+      "lesson": 2,
+      "message": "ý 2.3 không được câu nào hỏi (có thể: 2·play, 3·w1, 6·w1, 6·q2 [?]): \"With no light, leaves turn pale.\""
+    },
+    {
+      "code": "lp_dok1_only",
+      "key_point": "3.2",
+      "lesson": 3,
+      "message": "ý 3.2 chỉ được hỏi ở DOK 1 (3·q1) (có thể thêm: 3·play, 3·q3, 3·q4, 5·q4, 7·w2 [?])"
+    },
+    {
+      "code": "lp_dok1_only",
+      "key_point": "3.3",
+      "lesson": 3,
+      "message": "ý 3.3 chỉ được hỏi ở DOK 1 (4·w1) (có thể thêm: 3·play, 3·q2, 3·q3, 3·q4, 3·q5, 4·q2 [?])"
+    },
+    {
+      "code": "lp_unasked",
+      "key_point": "4.1",
+      "lesson": 4,
+      "message": "ý 4.1 không được câu nào hỏi (có thể: 4·q1, 4·q2, 4·q4, 4·q5, 4·q6, 5·w1, 5·play, 5·q2, 5·q5, 6·play [?]): \"Flowering plants have roots, stems, leaves and flowers.\""
+    },
+    {
+      "code": "lp_unasked",
+      "key_point": "4.2",
+      "lesson": 4,
+      "message": "ý 4.2 không được câu nào hỏi (có thể: 4·q5, 4·q6 [?]): \"Look closely to see each part.\""
+    },
+    {
+      "code": "lp_unasked",
+      "key_point": "4.3",
+      "lesson": 4,
+      "message": "ý 4.3 không được câu nào hỏi (có thể: 4·q1, 4·q2, 4·q3, 4·q4, 4·q5, 4·q6, 5·w1, 5·q5 [?]): \"A plant changes: bud, flower, then fruit.\""
+    },
+    {
+      "code": "lp_unasked",
+      "key_point": "5.1",
+      "lesson": 5,
+      "message": "ý 5.1 không được câu nào hỏi (có thể: 5·play, 5·q6 [?]): \"Vegetables and fruit come from plants.\""
+    },
+    {
+      "code": "lp_unasked",
+      "key_point": "5.2",
+      "lesson": 5,
+      "message": "ý 5.2 không được câu nào hỏi (có thể: 5·q1, 5·q2, 5·q3, 5·q4, 6·w1 [?]): \"We eat roots, stems and leaves.\""
+    },
+    {
+      "code": "lp_unasked",
+      "key_point": "5.3",
+      "lesson": 5,
+      "message": "ý 5.3 không được câu nào hỏi (có thể: 5·play, 5·q1, 5·q3, 5·q5, 6·w1 [?]): \"We eat flowers, fruits and seeds, too.\""
+    },
+    {
+      "code": "lp_unasked",
+      "key_point": "6.1",
+      "lesson": 6,
+      "message": "ý 6.1 không được câu nào hỏi (có thể: 6·play, 6·q1, 6·q2, 6·q4, 6·q5, 6·q6, 7·w1 [?]): \"Leaves come in many shapes and sizes.\""
+    },
+    {
+      "code": "lp_unasked",
+      "key_point": "6.2",
+      "lesson": 6,
+      "message": "ý 6.2 không được câu nào hỏi (có thể: 6·q1, 6·q2, 6·q5, 7·w1 [?]): \"Look closely to compare leaves.\""
+    },
+    {
+      "code": "lp_unasked",
+      "key_point": "6.3",
+      "lesson": 6,
+      "message": "ý 6.3 không được câu nào hỏi (có thể: 6·play, 6·q1, 6·q3, 6·q4, 6·q5, 6·q6, 7·w1 [?]): \"A leaf can help us name a plant.\""
+    },
+    {
+      "code": "lp_unasked",
+      "key_point": "7.1",
+      "lesson": 7,
+      "message": "ý 7.1 không được câu nào hỏi (có thể: 7·play, 7·q1, 7·q3, 7·q4, 7·q5, 7·q6 [?]): \"Some plants have flowers. Some do not.\""
+    },
+    {
+      "code": "lp_unasked",
+      "key_point": "7.2",
+      "lesson": 7,
+      "message": "ý 7.2 không được câu nào hỏi (có thể: 7·play, 7·q1, 7·q3, 7·q4, 7·q5, 7·q6 [?]): \"Flowers come in many colours and shapes.\""
+    },
+    {
+      "code": "lp_unasked",
+      "key_point": "7.3",
+      "lesson": 7,
+      "message": "ý 7.3 không được câu nào hỏi (có thể: 7·play, 7·q1, 7·q3, 7·q4, 7·q5, 7·q6 [?]): \"Look at flowers, but do not pick them.\""
+    },
+    {
+      "code": "word_untested",
+      "lesson": 1,
+      "word": "shoot",
+      "message": "từ core \"shoot\" (bài 1) không được kiểm ở bài 1 (chỉ có trong câu hỏi q3)"
+    },
+    {
+      "code": "word_not_reviewed",
+      "lesson": 1,
+      "word": "shoot",
+      "message": "từ core \"shoot\" (bài 1) không được ôn ở bài sau"
+    },
+    {
+      "code": "word_not_reviewed",
+      "lesson": 2,
+      "word": "water",
+      "message": "từ core \"water\" (bài 2) không được ôn ở bài sau"
+    },
+    {
+      "code": "word_untested",
+      "lesson": 2,
+      "word": "light",
+      "message": "từ core \"light\" (bài 2) không được kiểm ở bài 2"
+    },
+    {
+      "code": "word_not_reviewed",
+      "lesson": 2,
+      "word": "light",
+      "message": "từ core \"light\" (bài 2) không được ôn ở bài sau"
+    },
+    {
+      "code": "word_untested",
+      "lesson": 3,
+      "word": "branch",
+      "message": "từ core \"branch\" (bài 3) không được kiểm ở bài 3 (chỉ có trong câu hỏi q3)"
+    },
+    {
+      "code": "word_untested",
+      "lesson": 5,
+      "word": "vegetable",
+      "message": "từ core \"vegetable\" (bài 5) không được kiểm ở bài 5"
+    },
+    {
+      "code": "word_not_reviewed",
+      "lesson": 5,
+      "word": "vegetable",
+      "message": "từ core \"vegetable\" (bài 5) không được ôn ở bài sau"
+    },
+    {
+      "code": "word_untested",
+      "lesson": 5,
+      "word": "fruit",
+      "message": "từ core \"fruit\" (bài 5) không được kiểm ở bài 5"
+    },
+    {
+      "code": "word_not_reviewed",
+      "lesson": 5,
+      "word": "fruit",
+      "message": "từ core \"fruit\" (bài 5) không được ôn ở bài sau"
+    },
+    {
+      "code": "word_untested",
+      "lesson": 6,
+      "word": "leaf",
+      "message": "từ core \"leaf\" (bài 6) không được kiểm ở bài 6 (chỉ có trong câu hỏi q1, q3, q4, q6)"
+    },
+    {
+      "code": "word_untested",
+      "lesson": 6,
+      "word": "shape",
+      "message": "từ core \"shape\" (bài 6) không được kiểm ở bài 6 (chỉ có trong câu hỏi q6)"
+    },
+    {
+      "code": "word_not_reviewed",
+      "lesson": 6,
+      "word": "shape",
+      "message": "từ core \"shape\" (bài 6) không được ôn ở bài sau"
+    },
+    {
+      "code": "word_untested",
+      "lesson": 7,
+      "word": "petal",
+      "message": "từ core \"petal\" (bài 7) không được kiểm ở bài 7"
+    },
+    {
+      "code": "word_untested",
+      "lesson": 7,
+      "word": "colour",
+      "message": "từ core \"colour\" (bài 7) không được kiểm ở bài 7"
+    },
+    {
+      "code": "topic_play_repeat",
+      "lesson": 2,
+      "message": "bài 1 và bài 2 cùng dạng Chơi build_tray (R2)"
+    },
+    {
+      "code": "topic_play_repeat",
+      "lesson": 3,
+      "message": "bài 2 và bài 3 cùng dạng Chơi build_tray (R2)"
+    },
+    {
+      "code": "topic_play_repeat",
+      "lesson": 4,
+      "message": "bài 3 và bài 4 cùng dạng Chơi build_tray (R2)"
+    },
+    {
+      "code": "topic_play_repeat",
+      "lesson": 5,
+      "message": "bài 4 và bài 5 cùng dạng Chơi build_tray (R2)"
+    },
+    {
+      "code": "topic_play_repeat",
+      "lesson": 6,
+      "message": "bài 5 và bài 6 cùng dạng Chơi build_tray (R2)"
+    },
+    {
+      "code": "topic_play_repeat",
+      "lesson": 7,
+      "message": "bài 6 và bài 7 cùng dạng Chơi build_tray (R2)"
+    },
+    {
+      "code": "play_legacy_tray",
+      "message": "7 bài Chơi còn là khay cũ (build_tray, chờ SK-079): bài 1, 2, 3, 4, 5, 6, 7"
+    },
+    {
+      "code": "warmup_same_format",
+      "lesson": 1,
+      "message": "bài 1: Khởi động chỉ một dạng (TF) (R5)"
+    },
+    {
+      "code": "warmup_same_format",
+      "lesson": 3,
+      "message": "bài 3: Khởi động chỉ một dạng (TF) (R5)"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 1,
+      "cell": "q1",
+      "message": "1·q1: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 1,
+      "cell": "q2",
+      "message": "1·q2: không chắc ý chính nào (cách ý kế dưới 2 điểm: 1.2, 1.1) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 1,
+      "cell": "q4",
+      "message": "1·q4: không chắc ý chính nào (cách ý kế dưới 2 điểm: 1.1, 1.2) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 1,
+      "cell": "q5",
+      "message": "1·q5: không chắc ý chính nào (cách ý kế dưới 2 điểm: 1.1, 1.2) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 2,
+      "cell": "w2",
+      "message": "2·w2: không chắc ý chính nào (cách ý kế dưới 2 điểm: 1.1, 1.3) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 2,
+      "cell": "play",
+      "message": "2·play: không chắc ý chính nào (cách ý kế dưới 2 điểm: 2.1, 2.2) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 2,
+      "cell": "q1",
+      "message": "2·q1: không chắc ý chính nào (hoà điểm: 2.1, 2.2) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 2,
+      "cell": "q2",
+      "message": "2·q2: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 2,
+      "cell": "q3",
+      "message": "2·q3: không chắc ý chính nào (cách ý kế dưới 2 điểm: 2.1, 2.2) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 2,
+      "cell": "q4",
+      "message": "2·q4: không chắc ý chính nào (hoà điểm: 2.1, 2.2) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 2,
+      "cell": "q5",
+      "message": "2·q5: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 2,
+      "cell": "q6",
+      "message": "2·q6: không chắc ý chính nào (hoà điểm: 2.1, 2.2) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 3,
+      "cell": "w1",
+      "message": "3·w1: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 3,
+      "cell": "play",
+      "message": "3·play: không chắc ý chính nào (cách ý kế dưới 2 điểm: 3.3, 3.1) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 3,
+      "cell": "q2",
+      "message": "3·q2: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 3,
+      "cell": "q3",
+      "message": "3·q3: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 3,
+      "cell": "q4",
+      "message": "3·q4: không chắc ý chính nào (hoà điểm: 3.2, 3.3) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 3,
+      "cell": "q5",
+      "message": "3·q5: không chắc ý chính nào (cách ý kế dưới 2 điểm: 3.1, 3.3) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 4,
+      "cell": "q1",
+      "message": "4·q1: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 4,
+      "cell": "q2",
+      "message": "4·q2: không chắc ý chính nào (cách ý kế dưới 2 điểm: 4.1, 4.3) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 4,
+      "cell": "q3",
+      "message": "4·q3: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 4,
+      "cell": "q4",
+      "message": "4·q4: không chắc ý chính nào (cách ý kế dưới 2 điểm: 4.3, 4.1) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 4,
+      "cell": "q5",
+      "message": "4·q5: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 4,
+      "cell": "q6",
+      "message": "4·q6: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 5,
+      "cell": "w1",
+      "message": "5·w1: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 5,
+      "cell": "play",
+      "message": "5·play: không chắc ý chính nào (hoà điểm: 5.3, 4.1) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 5,
+      "cell": "q1",
+      "message": "5·q1: không chắc ý chính nào (cách ý kế dưới 2 điểm: 5.2, 5.3) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 5,
+      "cell": "q2",
+      "message": "5·q2: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 5,
+      "cell": "q3",
+      "message": "5·q3: không chắc ý chính nào (cách ý kế dưới 2 điểm: 5.3, 5.2) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 5,
+      "cell": "q4",
+      "message": "5·q4: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 5,
+      "cell": "q5",
+      "message": "5·q5: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 5,
+      "cell": "q6",
+      "message": "5·q6: không chắc ý chính nào (không chung từ nào với ý chính) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 6,
+      "cell": "w1",
+      "message": "6·w1: không chắc ý chính nào (cách ý kế dưới 2 điểm: 5.2, 5.3) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 6,
+      "cell": "play",
+      "message": "6·play: không chắc ý chính nào (hoà điểm: 6.3, 4.1) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 6,
+      "cell": "q1",
+      "message": "6·q1: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 6,
+      "cell": "q2",
+      "message": "6·q2: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 6,
+      "cell": "q3",
+      "message": "6·q3: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 6,
+      "cell": "q4",
+      "message": "6·q4: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 6,
+      "cell": "q5",
+      "message": "6·q5: không chắc ý chính nào (cách ý kế dưới 2 điểm: 6.2, 6.1) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 6,
+      "cell": "q6",
+      "message": "6·q6: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 7,
+      "cell": "w1",
+      "message": "7·w1: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 7,
+      "cell": "w2",
+      "message": "7·w2: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 7,
+      "cell": "play",
+      "message": "7·play: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 7,
+      "cell": "q1",
+      "message": "7·q1: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 7,
+      "cell": "q2",
+      "message": "7·q2: không chắc ý chính nào (không chung từ nào với ý chính) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 7,
+      "cell": "q3",
+      "message": "7·q3: không chắc ý chính nào (cách ý kế dưới 2 điểm: 7.3, 7.1) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 7,
+      "cell": "q4",
+      "message": "7·q4: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 7,
+      "cell": "q5",
+      "message": "7·q5: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 7,
+      "cell": "q6",
+      "message": "7·q6: không chắc ý chính nào (cách ý kế dưới 2 điểm: 7.1, 7.2) [?]"
+    }
+  ],
+  "counts": {
+    "lessons": 7,
+    "key_points": 21,
+    "key_points_unasked": 16,
+    "key_points_dok1_only": 3,
+    "key_points_over_asked": 0,
+    "core_words": 15,
+    "core_untested": 9,
+    "core_untested_in_question": 4,
+    "core_not_reviewed": 6,
+    "same_sequence_pairs": 0,
+    "play_types": 1,
+    "same_play_pairs": 6,
+    "legacy_tray_lessons": 7,
+    "warmup_single_format_lessons": 2,
+    "tier_trend": "phẳng",
+    "unsure_cells": 49,
+    "cells": 64
+  }
+}

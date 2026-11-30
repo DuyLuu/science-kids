@@ -1,0 +1,4150 @@
+{
+  "format": "quiz-audit/1",
+  "generated_at": "2026-11-29 02:07",
+  "command": "quiz audit --all",
+  "topic": {
+    "slug": "bau-troi-ngay-va-dem",
+    "dir": "content/explorer/bau-troi-ngay-va-dem",
+    "file": "content/explorer/bau-troi-ngay-va-dem/_topic.md",
+    "title_en": "The sky by day and night",
+    "age_group": "explorer",
+    "archived": false
+  },
+  "lessons": [
+    {
+      "n": 1,
+      "file": "01-mat-troi-cho-anh-sang-va-hoi-am.md",
+      "slug": "mat-troi-cho-anh-sang-va-hoi-am",
+      "title_en": "The Sun gives light and warmth",
+      "key_points": [
+        "The Sun gives us light by day.",
+        "Sunshine keeps us warm and dries things.",
+        "Never look right at the Sun."
+      ],
+      "vocab": [
+        {
+          "key": "sun",
+          "tier": "core",
+          "term_en": "Sun"
+        },
+        {
+          "key": "sunshine",
+          "tier": "core",
+          "term_en": "sunshine"
+        },
+        {
+          "key": "bright",
+          "tier": "extra",
+          "term_en": "bright"
+        },
+        {
+          "key": "warmth",
+          "tier": "extra",
+          "term_en": "warmth"
+        }
+      ],
+      "cells": [
+        "w1",
+        "w2",
+        "play",
+        "q1",
+        "q2",
+        "q3",
+        "q4",
+        "q5",
+        "q6"
+      ]
+    },
+    {
+      "n": 2,
+      "file": "02-ngay-va-dem.md",
+      "slug": "ngay-va-dem",
+      "title_en": "Day and night",
+      "key_points": [
+        "By day, the sky is bright.",
+        "At night, the sky is dark.",
+        "Some animals wake up at night."
+      ],
+      "vocab": [
+        {
+          "key": "day",
+          "tier": "core",
+          "term_en": "day"
+        },
+        {
+          "key": "night",
+          "tier": "core",
+          "term_en": "night"
+        },
+        {
+          "key": "owl",
+          "tier": "extra",
+          "term_en": "owl"
+        },
+        {
+          "key": "awake",
+          "tier": "extra",
+          "term_en": "awake"
+        }
+      ],
+      "cells": [
+        "w1",
+        "w2",
+        "play",
+        "q1",
+        "q2",
+        "q3",
+        "q4",
+        "q5",
+        "q6"
+      ]
+    },
+    {
+      "n": 3,
+      "file": "03-mat-troi-moc-mat-troi-lan.md",
+      "slug": "mat-troi-moc-mat-troi-lan",
+      "title_en": "Sunrise and sunset",
+      "key_points": [
+        "In the morning, the Sun rises.",
+        "At noon, the Sun is high. Sunshine is strong.",
+        "In the evening, the Sun sets."
+      ],
+      "vocab": [
+        {
+          "key": "sunrise",
+          "tier": "core",
+          "term_en": "sunrise"
+        },
+        {
+          "key": "sunset",
+          "tier": "core",
+          "term_en": "sunset"
+        },
+        {
+          "key": "morning",
+          "tier": "extra",
+          "term_en": "morning"
+        },
+        {
+          "key": "evening",
+          "tier": "extra",
+          "term_en": "evening"
+        }
+      ],
+      "cells": [
+        "w1",
+        "w2",
+        "play",
+        "q1",
+        "q2",
+        "q3",
+        "q4",
+        "q5",
+        "q6"
+      ]
+    },
+    {
+      "n": 4,
+      "file": "04-mat-trang-doi-hinh.md",
+      "slug": "mat-trang-doi-hinh",
+      "title_en": "The Moon changes shape",
+      "key_points": [
+        "Some nights, the Moon is round.",
+        "Some nights, the Moon is thin.",
+        "We can see the Moon by day, too."
+      ],
+      "vocab": [
+        {
+          "key": "moon",
+          "tier": "core",
+          "term_en": "Moon"
+        },
+        {
+          "key": "full_moon",
+          "tier": "core",
+          "term_en": "full Moon"
+        },
+        {
+          "key": "crescent",
+          "tier": "extra",
+          "term_en": "crescent"
+        },
+        {
+          "key": "lantern",
+          "tier": "extra",
+          "term_en": "lantern"
+        }
+      ],
+      "cells": [
+        "w1",
+        "w2",
+        "play",
+        "q1",
+        "q2",
+        "q3",
+        "q4",
+        "q5",
+        "q6"
+      ]
+    },
+    {
+      "n": 5,
+      "file": "05-cac-vi-sao.md",
+      "slug": "cac-vi-sao",
+      "title_en": "The stars",
+      "key_points": [
+        "On clear nights, we see many stars.",
+        "Stars twinkle and look very small.",
+        "Stars are big, but very far away."
+      ],
+      "vocab": [
+        {
+          "key": "star",
+          "tier": "core",
+          "term_en": "star"
+        },
+        {
+          "key": "twinkle",
+          "tier": "core",
+          "term_en": "twinkle"
+        },
+        {
+          "key": "far",
+          "tier": "extra",
+          "term_en": "far"
+        },
+        {
+          "key": "countryside",
+          "tier": "extra",
+          "term_en": "countryside"
+        }
+      ],
+      "cells": [
+        "w1",
+        "w2",
+        "w3",
+        "play",
+        "q1",
+        "q2",
+        "q3",
+        "q4",
+        "q5",
+        "q6"
+      ]
+    },
+    {
+      "n": 6,
+      "file": "06-tren-bau-troi-co-gi.md",
+      "slug": "tren-bau-troi-co-gi",
+      "title_en": "What is in the sky?",
+      "key_points": [
+        "By day, we see the Sun and clouds.",
+        "At night, we see the Moon and stars.",
+        "Kites fly near. The Moon is far."
+      ],
+      "vocab": [
+        {
+          "key": "sky",
+          "tier": "core",
+          "term_en": "sky"
+        },
+        {
+          "key": "near",
+          "tier": "core",
+          "term_en": "near"
+        },
+        {
+          "key": "cloud",
+          "tier": "extra",
+          "term_en": "cloud"
+        },
+        {
+          "key": "kite",
+          "tier": "extra",
+          "term_en": "kite"
+        }
+      ],
+      "cells": [
+        "w1",
+        "w2",
+        "w3",
+        "play",
+        "q1",
+        "q2",
+        "q3",
+        "q4",
+        "q5",
+        "q6"
+      ]
+    }
+  ],
+  "skipped_lessons": [],
+  "cells": [
+    {
+      "lesson": 1,
+      "cell": "w1",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "thoi-tiet-va-cac-mua/thoi-tiet-hom-nay",
+        "same_topic": false,
+        "lesson_n": null
+      },
+      "misconception": null,
+      "question_en": "The Sun is behind the clouds.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Yes! Clouds hide the Sun for a while.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "1·w1",
+      "match": {
+        "key_point": null,
+        "score": 0,
+        "status": "outside",
+        "reason": "ôn chủ đề khác: thoi-tiet-va-cac-mua/thoi-tiet-hom-nay",
+        "shared": [],
+        "candidates": []
+      }
+    },
+    {
+      "lesson": 1,
+      "cell": "w2",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "cay-quanh-em/cay-can-gi-de-lon",
+        "same_topic": false,
+        "lesson_n": null
+      },
+      "misconception": null,
+      "question_en": "A plant by a sunny window grows well.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Yes! Plants need light and warmth.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "1·w2",
+      "match": {
+        "key_point": null,
+        "score": 0,
+        "status": "outside",
+        "reason": "ôn chủ đề khác: cay-quanh-em/cay-can-gi-de-lon",
+        "shared": [],
+        "candidates": []
+      }
+    },
+    {
+      "lesson": 1,
+      "cell": "play",
+      "kind": "play",
+      "format": "build_tray",
+      "dok": null,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Find what sunshine helps with",
+      "answer_en": [
+        "Dried by the sun",
+        "Helps plants",
+        "Keeps warm",
+        "Uses electricity"
+      ],
+      "labels_en": [
+        "Dried by the sun",
+        "Helps plants",
+        "Keeps warm",
+        "Uses electricity",
+        "Drying clothes",
+        "Drying rice",
+        "Vegetable garden",
+        "Cat in the sun",
+        "Desk lamp",
+        "Hair dryer"
+      ],
+      "explanation_en": "",
+      "choice_count": 6,
+      "group_count": 4,
+      "cell_id": "1·play",
+      "match": {
+        "key_point": "1.2",
+        "score": 5,
+        "shared": [
+          "sunshin",
+          "keep",
+          "warm",
+          "dri"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.2",
+            "score": 5
+          },
+          {
+            "key_point": "1.1",
+            "score": 2
+          },
+          {
+            "key_point": "1.3",
+            "score": 2
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 1,
+      "cell": "q1",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "What lights up the sky by day?",
+      "answer_en": [
+        "the Sun"
+      ],
+      "labels_en": [
+        "the Sun",
+        "desk lamp"
+      ],
+      "explanation_en": "Yes! Sunlight reaches every field and street.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "1·q1",
+      "match": {
+        "key_point": "1.1",
+        "score": 4,
+        "shared": [
+          "sun",
+          "light",
+          "day"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.1",
+            "score": 4
+          },
+          {
+            "key_point": "1.3",
+            "score": 2
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 1,
+      "cell": "q2",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Sunshine dries wet clothes.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Yes! Sunshine also keeps us warm.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "1·q2",
+      "match": {
+        "key_point": "1.2",
+        "score": 3,
+        "shared": [
+          "sunshin",
+          "dri"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.2",
+            "score": 3
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 1,
+      "cell": "q3",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which one needs sunshine to grow?",
+      "answer_en": [
+        "vegetables"
+      ],
+      "labels_en": [
+        "desk lamp",
+        "vegetables",
+        "hair dryer"
+      ],
+      "explanation_en": "Yes! Vegetables grow tall in sunny gardens.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "1·q3",
+      "match": {
+        "key_point": "1.2",
+        "score": 2,
+        "shared": [
+          "sunshin"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.2",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "1.2",
+          "score": 2,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 1,
+      "cell": "q4",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Where do wet sandals dry fastest?",
+      "answer_en": [
+        "sunny step"
+      ],
+      "labels_en": [
+        "inside a cupboard",
+        "sunny step",
+        "dim bathroom"
+      ],
+      "explanation_en": "Yes! Sunshine warms and dries the sandals.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "1·q4",
+      "match": {
+        "key_point": null,
+        "score": 0,
+        "status": "unsure",
+        "reason": "không chung từ nào với ý chính",
+        "shared": [],
+        "candidates": [],
+        "hint": {
+          "key_point": "1.2",
+          "score": 4,
+          "sure": true
+        }
+      }
+    },
+    {
+      "lesson": 1,
+      "cell": "q5",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Plants grow well in a dark cupboard.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Plants need sunshine to grow well.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "1·q5",
+      "match": {
+        "key_point": null,
+        "score": 0,
+        "status": "unsure",
+        "reason": "không chung từ nào với ý chính",
+        "shared": [],
+        "candidates": [],
+        "hint": {
+          "key_point": "1.2",
+          "score": 2,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 1,
+      "cell": "q6",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": "safe_to_look_at_sun",
+      "question_en": "It is safe to look at the Sun.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Never look right at the Sun. It hurts your eyes.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "1·q6",
+      "match": {
+        "key_point": "1.3",
+        "score": 3,
+        "shared": [
+          "look",
+          "sun"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.3",
+            "score": 3
+          },
+          {
+            "key_point": "1.1",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 1.3, 1.1",
+        "hint": {
+          "key_point": "1.3",
+          "score": 5,
+          "sure": true
+        }
+      }
+    },
+    {
+      "lesson": 2,
+      "cell": "w1",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "bau-troi-ngay-va-dem/mat-troi-cho-anh-sang-va-hoi-am",
+        "same_topic": true,
+        "lesson_n": 1
+      },
+      "misconception": null,
+      "question_en": "Cats lie in the sun to keep warm.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Yes! Sunshine warms the cat's fur.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "2·w1",
+      "match": {
+        "key_point": "1.2",
+        "score": 3,
+        "shared": [
+          "keep",
+          "warm"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.2",
+            "score": 3
+          },
+          {
+            "key_point": "1.1",
+            "score": 2
+          },
+          {
+            "key_point": "1.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 1.2, 1.1",
+        "hint": {
+          "key_point": "1.2",
+          "score": 4,
+          "sure": true
+        }
+      }
+    },
+    {
+      "lesson": 2,
+      "cell": "w2",
+      "kind": "warmup",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "chuoi-thuc-an/con-vat-kiem-an-the-nao",
+        "same_topic": false,
+        "lesson_n": null
+      },
+      "misconception": null,
+      "question_en": "Which animal hunts mice?",
+      "answer_en": [
+        "owl"
+      ],
+      "labels_en": [
+        "owl",
+        "rabbit"
+      ],
+      "explanation_en": "Yes! An owl hunts mice at night.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "2·w2",
+      "match": {
+        "key_point": null,
+        "score": 0,
+        "status": "outside",
+        "reason": "ôn chủ đề khác: chuoi-thuc-an/con-vat-kiem-an-the-nao",
+        "shared": [],
+        "candidates": []
+      }
+    },
+    {
+      "lesson": 2,
+      "cell": "play",
+      "kind": "play",
+      "format": "build_tray",
+      "dok": null,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Find who is awake at night",
+      "answer_en": [
+        "Big night eyes",
+        "Sleeps upside down",
+        "Glows in the dark",
+        "Awake by day"
+      ],
+      "labels_en": [
+        "Big night eyes",
+        "Sleeps upside down",
+        "Glows in the dark",
+        "Awake by day",
+        "Owl",
+        "Bat",
+        "Fireflies",
+        "Rooster",
+        "Butterfly",
+        "Walking by day"
+      ],
+      "explanation_en": "",
+      "choice_count": 6,
+      "group_count": 4,
+      "cell_id": "2·play",
+      "match": {
+        "key_point": "2.2",
+        "score": 3,
+        "shared": [
+          "night",
+          "dark"
+        ],
+        "candidates": [
+          {
+            "key_point": "2.2",
+            "score": 3
+          },
+          {
+            "key_point": "2.1",
+            "score": 2
+          },
+          {
+            "key_point": "2.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 2.2, 2.1"
+      }
+    },
+    {
+      "lesson": 2,
+      "cell": "q1",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which picture shows night?",
+      "answer_en": [
+        "night"
+      ],
+      "labels_en": [
+        "day",
+        "night"
+      ],
+      "explanation_en": "Yes! At night, lights glow in windows.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "2·q1",
+      "match": {
+        "key_point": "2.2",
+        "score": 2,
+        "shared": [
+          "night"
+        ],
+        "candidates": [
+          {
+            "key_point": "2.2",
+            "score": 2
+          },
+          {
+            "key_point": "2.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "2.2",
+          "score": 2,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 2,
+      "cell": "q2",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "In the day, we see the Sun.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Yes! We play outside in the daylight.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "2·q2",
+      "match": {
+        "key_point": "2.1",
+        "score": 2,
+        "shared": [
+          "day"
+        ],
+        "candidates": [
+          {
+            "key_point": "2.1",
+            "score": 2
+          },
+          {
+            "key_point": "1.1",
+            "score": 2
+          },
+          {
+            "key_point": "1.3",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "2.1",
+          "score": 2,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 2,
+      "cell": "q3",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which animal wakes up at night?",
+      "answer_en": [
+        "owl"
+      ],
+      "labels_en": [
+        "rooster",
+        "owl",
+        "butterfly"
+      ],
+      "explanation_en": "Yes! An owl sees well at night.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "2·q3",
+      "match": {
+        "key_point": "2.3",
+        "score": 4,
+        "shared": [
+          "animal",
+          "wak",
+          "night"
+        ],
+        "candidates": [
+          {
+            "key_point": "2.3",
+            "score": 4
+          },
+          {
+            "key_point": "2.2",
+            "score": 2
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 2,
+      "cell": "q4",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "What do we do at night?",
+      "answer_en": [
+        "sleeping in bed"
+      ],
+      "labels_en": [
+        "walking outside",
+        "drying rice",
+        "sleeping in bed"
+      ],
+      "explanation_en": "Yes! Sleep helps your body rest.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "2·q4",
+      "match": {
+        "key_point": "2.2",
+        "score": 2,
+        "shared": [
+          "night"
+        ],
+        "candidates": [
+          {
+            "key_point": "2.2",
+            "score": 2
+          },
+          {
+            "key_point": "2.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "2.2",
+          "score": 2,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 2,
+      "cell": "q5",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "We can see the Sun at night.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "At night, we see the Moon and stars.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "2·q5",
+      "match": {
+        "key_point": "2.2",
+        "score": 2,
+        "shared": [
+          "night"
+        ],
+        "candidates": [
+          {
+            "key_point": "2.2",
+            "score": 2
+          },
+          {
+            "key_point": "2.3",
+            "score": 2
+          },
+          {
+            "key_point": "1.1",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "2.2",
+          "score": 2,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 2,
+      "cell": "q6",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": "everyone_sleeps_at_night",
+      "question_en": "All animals sleep at night.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Some animals sleep by day, wake at night.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "2·q6",
+      "match": {
+        "key_point": "2.3",
+        "score": 3,
+        "shared": [
+          "animal",
+          "night"
+        ],
+        "candidates": [
+          {
+            "key_point": "2.3",
+            "score": 3
+          },
+          {
+            "key_point": "2.2",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 2.3, 2.2",
+        "hint": {
+          "key_point": "2.3",
+          "score": 4,
+          "sure": true
+        }
+      }
+    },
+    {
+      "lesson": 3,
+      "cell": "w1",
+      "kind": "warmup",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "bau-troi-ngay-va-dem/ngay-va-dem",
+        "same_topic": true,
+        "lesson_n": 2
+      },
+      "misconception": null,
+      "question_en": "Which picture shows day?",
+      "answer_en": [
+        "day"
+      ],
+      "labels_en": [
+        "night",
+        "day"
+      ],
+      "explanation_en": "Yes! By day, we go out and play.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "3·w1",
+      "match": {
+        "key_point": "2.1",
+        "score": 2,
+        "shared": [
+          "day"
+        ],
+        "candidates": [
+          {
+            "key_point": "2.1",
+            "score": 2
+          },
+          {
+            "key_point": "1.1",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "2.1",
+          "score": 2,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 3,
+      "cell": "w2",
+      "kind": "warmup",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "co-the-cua-em/nam-giac-quan-cua-em",
+        "same_topic": false,
+        "lesson_n": null
+      },
+      "misconception": null,
+      "question_en": "Which part helps you see the sky?",
+      "answer_en": [
+        "eye"
+      ],
+      "labels_en": [
+        "eye",
+        "ear"
+      ],
+      "explanation_en": "Yes! Eyes see colours, like a pink sky.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "3·w2",
+      "match": {
+        "key_point": null,
+        "score": 0,
+        "status": "outside",
+        "reason": "ôn chủ đề khác: co-the-cua-em/nam-giac-quan-cua-em",
+        "shared": [],
+        "candidates": []
+      }
+    },
+    {
+      "lesson": 3,
+      "cell": "play",
+      "kind": "play",
+      "format": "build_tray",
+      "dok": null,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Find morning and evening",
+      "answer_en": [
+        "Morning",
+        "Evening",
+        "Midday"
+      ],
+      "labels_en": [
+        "Morning",
+        "Evening",
+        "Midday",
+        "Rooster crowing",
+        "Misty sunrise",
+        "Streetlights on",
+        "Lit windows",
+        "Midday sun",
+        "Resting at noon"
+      ],
+      "explanation_en": "",
+      "choice_count": 6,
+      "group_count": 3,
+      "cell_id": "3·play",
+      "match": {
+        "key_point": "3.1",
+        "score": 3,
+        "shared": [
+          "morn",
+          "sun"
+        ],
+        "candidates": [
+          {
+            "key_point": "3.1",
+            "score": 3
+          },
+          {
+            "key_point": "3.2",
+            "score": 3
+          },
+          {
+            "key_point": "3.3",
+            "score": 3
+          }
+        ],
+        "status": "unsure",
+        "reason": "hoà điểm: 3.1, 3.2, 3.3"
+      }
+    },
+    {
+      "lesson": 3,
+      "cell": "q1",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "In the morning, the Sun rises.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Yes! The sky turns pink and gold.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "3·q1",
+      "match": {
+        "key_point": "3.1",
+        "score": 4,
+        "shared": [
+          "morn",
+          "sun",
+          "ris"
+        ],
+        "candidates": [
+          {
+            "key_point": "3.1",
+            "score": 4
+          },
+          {
+            "key_point": "3.2",
+            "score": 2
+          },
+          {
+            "key_point": "3.3",
+            "score": 2
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 3,
+      "cell": "q2",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "When is the Sun highest in the sky?",
+      "answer_en": [
+        "midday"
+      ],
+      "labels_en": [
+        "early morning",
+        "midday",
+        "evening"
+      ],
+      "explanation_en": "Yes! At noon, the sunshine is strong.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "3·q2",
+      "match": {
+        "key_point": "3.1",
+        "score": 2,
+        "shared": [
+          "sun"
+        ],
+        "candidates": [
+          {
+            "key_point": "3.1",
+            "score": 2
+          },
+          {
+            "key_point": "3.2",
+            "score": 2
+          },
+          {
+            "key_point": "3.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "3.2",
+          "score": 5,
+          "sure": true
+        }
+      }
+    },
+    {
+      "lesson": 3,
+      "cell": "q3",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "The sky can turn orange at sunset.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Yes! Then the sky slowly gets dark.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "3·q3",
+      "match": {
+        "key_point": "2.1",
+        "score": 1,
+        "shared": [
+          "sky"
+        ],
+        "candidates": [
+          {
+            "key_point": "2.1",
+            "score": 1
+          },
+          {
+            "key_point": "2.2",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "2.2",
+          "score": 2,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 3,
+      "cell": "q4",
+      "kind": "quiz",
+      "format": "order_sequence",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Start with the morning. Put them in order.",
+      "answer_en": [
+        "evening",
+        "morning",
+        "noon"
+      ],
+      "labels_en": [
+        "evening",
+        "morning",
+        "noon"
+      ],
+      "explanation_en": "Yes! Then night comes, and we sleep.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "3·q4",
+      "match": {
+        "key_point": "3.1",
+        "score": 2,
+        "shared": [
+          "morn"
+        ],
+        "candidates": [
+          {
+            "key_point": "3.1",
+            "score": 2
+          },
+          {
+            "key_point": "3.2",
+            "score": 2
+          },
+          {
+            "key_point": "3.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "3.1",
+          "score": 2,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 3,
+      "cell": "q5",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Birds fly home. What comes next?",
+      "answer_en": [
+        "lights coming on"
+      ],
+      "labels_en": [
+        "rooster crowing",
+        "midday sun",
+        "lights coming on"
+      ],
+      "explanation_en": "Yes! The lights come on as night falls.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "3·q5",
+      "match": {
+        "key_point": "1.1",
+        "score": 1,
+        "shared": [
+          "light"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.1",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "1.1",
+          "score": 1,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 3,
+      "cell": "q6",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": "sun_stays_still",
+      "question_en": "The Sun stays in one place all day.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "The Sun rises, climbs high, then sets.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "3·q6",
+      "match": {
+        "key_point": "3.1",
+        "score": 2,
+        "shared": [
+          "sun"
+        ],
+        "candidates": [
+          {
+            "key_point": "3.1",
+            "score": 2
+          },
+          {
+            "key_point": "3.2",
+            "score": 2
+          },
+          {
+            "key_point": "3.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "3.1",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 4,
+      "cell": "w1",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "bau-troi-ngay-va-dem/mat-troi-moc-mat-troi-lan",
+        "same_topic": true,
+        "lesson_n": 3
+      },
+      "misconception": null,
+      "question_en": "The Sun sets in the evening.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Yes! Soon, the Moon and stars appear.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "4·w1",
+      "match": {
+        "key_point": "3.3",
+        "score": 4,
+        "shared": [
+          "even",
+          "sun",
+          "set"
+        ],
+        "candidates": [
+          {
+            "key_point": "3.3",
+            "score": 4
+          },
+          {
+            "key_point": "3.1",
+            "score": 2
+          },
+          {
+            "key_point": "3.2",
+            "score": 2
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 4,
+      "cell": "w2",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "bau-troi-ngay-va-dem/mat-troi-cho-anh-sang-va-hoi-am",
+        "same_topic": true,
+        "lesson_n": 1
+      },
+      "misconception": null,
+      "question_en": "Plants grow best in the dark.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Plants grow well in the sunshine.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "4·w2",
+      "match": {
+        "key_point": "2.2",
+        "score": 1,
+        "shared": [
+          "dark"
+        ],
+        "candidates": [
+          {
+            "key_point": "2.2",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "1.2",
+          "score": 2,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 4,
+      "cell": "play",
+      "kind": "play",
+      "format": "build_tray",
+      "dok": null,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Find round and thin Moons",
+      "answer_en": [
+        "Round Moon",
+        "Thin Moon",
+        "Near us"
+      ],
+      "labels_en": [
+        "Round Moon",
+        "Thin Moon",
+        "Near us",
+        "Full Moon",
+        "Moon over roofs",
+        "Thin Moon",
+        "Moon over the trees",
+        "Round lantern",
+        "Banana"
+      ],
+      "explanation_en": "",
+      "choice_count": 6,
+      "group_count": 3,
+      "cell_id": "4·play",
+      "match": {
+        "key_point": "4.1",
+        "score": 3,
+        "shared": [
+          "moon",
+          "round"
+        ],
+        "candidates": [
+          {
+            "key_point": "4.1",
+            "score": 3
+          },
+          {
+            "key_point": "4.2",
+            "score": 3
+          },
+          {
+            "key_point": "4.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "hoà điểm: 4.1, 4.2"
+      }
+    },
+    {
+      "lesson": 4,
+      "cell": "q1",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which one is a full Moon?",
+      "answer_en": [
+        "full Moon"
+      ],
+      "labels_en": [
+        "thin Moon",
+        "round lantern",
+        "full Moon"
+      ],
+      "explanation_en": "Yes! A full Moon lights up the night.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "4·q1",
+      "match": {
+        "key_point": "4.1",
+        "score": 2,
+        "shared": [
+          "moon"
+        ],
+        "candidates": [
+          {
+            "key_point": "4.1",
+            "score": 2
+          },
+          {
+            "key_point": "4.2",
+            "score": 2
+          },
+          {
+            "key_point": "4.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "4.1",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 4,
+      "cell": "q2",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "A thin Moon looks curved, like a banana.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Yes! People call it a crescent Moon.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "4·q2",
+      "match": {
+        "key_point": "4.2",
+        "score": 3,
+        "shared": [
+          "moon",
+          "thin"
+        ],
+        "candidates": [
+          {
+            "key_point": "4.2",
+            "score": 3
+          },
+          {
+            "key_point": "4.1",
+            "score": 2
+          },
+          {
+            "key_point": "4.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 4.2, 4.1",
+        "hint": {
+          "key_point": "4.2",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 4,
+      "cell": "q3",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "At Mid-Autumn, the Moon looks round.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Yes! Families watch the bright Moon together.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "4·q3",
+      "match": {
+        "key_point": "4.1",
+        "score": 3,
+        "shared": [
+          "moon",
+          "round"
+        ],
+        "candidates": [
+          {
+            "key_point": "4.1",
+            "score": 3
+          },
+          {
+            "key_point": "4.2",
+            "score": 2
+          },
+          {
+            "key_point": "4.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 4.1, 4.2",
+        "hint": {
+          "key_point": "4.1",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 4,
+      "cell": "q4",
+      "kind": "quiz",
+      "format": "order_sequence",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Start with the thinnest Moon. Put them in order.",
+      "answer_en": [
+        "full Moon",
+        "thin Moon",
+        "half Moon"
+      ],
+      "labels_en": [
+        "full Moon",
+        "thin Moon",
+        "half Moon"
+      ],
+      "explanation_en": "Yes! Thin, then half, then a round Moon.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "4·q4",
+      "match": {
+        "key_point": "4.2",
+        "score": 3,
+        "shared": [
+          "moon",
+          "thin"
+        ],
+        "candidates": [
+          {
+            "key_point": "4.2",
+            "score": 3
+          },
+          {
+            "key_point": "4.1",
+            "score": 2
+          },
+          {
+            "key_point": "4.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 4.2, 4.1",
+        "hint": {
+          "key_point": "4.1",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 4,
+      "cell": "q5",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which one is up in the night sky?",
+      "answer_en": [
+        "thin Moon"
+      ],
+      "labels_en": [
+        "round lantern",
+        "thin Moon",
+        "banana"
+      ],
+      "explanation_en": "Yes! The Moon is very far away.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "4·q5",
+      "match": {
+        "key_point": "4.2",
+        "score": 4,
+        "shared": [
+          "night",
+          "moon",
+          "thin"
+        ],
+        "candidates": [
+          {
+            "key_point": "4.2",
+            "score": 4
+          },
+          {
+            "key_point": "4.1",
+            "score": 3
+          },
+          {
+            "key_point": "4.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 4.2, 4.1",
+        "hint": {
+          "key_point": "4.2",
+          "score": 4,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 4,
+      "cell": "q6",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": "moon_only_at_night",
+      "question_en": "We can only see the Moon at night.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Sometimes we see the Moon by day, too.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "4·q6",
+      "match": {
+        "key_point": "4.1",
+        "score": 3,
+        "shared": [
+          "night",
+          "moon"
+        ],
+        "candidates": [
+          {
+            "key_point": "4.1",
+            "score": 3
+          },
+          {
+            "key_point": "4.2",
+            "score": 3
+          },
+          {
+            "key_point": "4.3",
+            "score": 3
+          }
+        ],
+        "status": "unsure",
+        "reason": "hoà điểm: 4.1, 4.2, 4.3",
+        "hint": {
+          "key_point": "4.3",
+          "score": 4,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 5,
+      "cell": "w1",
+      "kind": "warmup",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "bau-troi-ngay-va-dem/mat-trang-doi-hinh",
+        "same_topic": true,
+        "lesson_n": 4
+      },
+      "misconception": null,
+      "question_en": "Which one is a thin Moon?",
+      "answer_en": [
+        "thin Moon"
+      ],
+      "labels_en": [
+        "full Moon",
+        "thin Moon"
+      ],
+      "explanation_en": "Yes! Some nights, the Moon is thin.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "5·w1",
+      "match": {
+        "key_point": "4.2",
+        "score": 3,
+        "shared": [
+          "moon",
+          "thin"
+        ],
+        "candidates": [
+          {
+            "key_point": "4.2",
+            "score": 3
+          },
+          {
+            "key_point": "4.1",
+            "score": 2
+          },
+          {
+            "key_point": "4.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 4.2, 4.1",
+        "hint": {
+          "key_point": "4.2",
+          "score": 4,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 5,
+      "cell": "w2",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "bau-troi-ngay-va-dem/mat-troi-moc-mat-troi-lan",
+        "same_topic": true,
+        "lesson_n": 3
+      },
+      "misconception": null,
+      "question_en": "Streetlights come on at sunrise.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Streetlights come on after sunset.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "5·w2",
+      "match": {
+        "key_point": null,
+        "score": 0,
+        "status": "unsure",
+        "reason": "không chung từ nào với ý chính",
+        "shared": [],
+        "candidates": [],
+        "hint": {
+          "key_point": null,
+          "score": 0,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 5,
+      "cell": "w3",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "bau-troi-ngay-va-dem/mat-troi-cho-anh-sang-va-hoi-am",
+        "same_topic": true,
+        "lesson_n": 1
+      },
+      "misconception": null,
+      "question_en": "Bright sunshine can hurt our eyes.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Yes! Never look right at the Sun.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "5·w3",
+      "match": {
+        "key_point": "1.2",
+        "score": 2,
+        "shared": [
+          "sunshin"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.2",
+            "score": 2
+          },
+          {
+            "key_point": "2.1",
+            "score": 1
+          },
+          {
+            "key_point": "3.2",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "1.3",
+          "score": 5,
+          "sure": true
+        }
+      }
+    },
+    {
+      "lesson": 5,
+      "cell": "play",
+      "kind": "play",
+      "format": "build_tray",
+      "dok": null,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Find what shines far up in the sky",
+      "answer_en": [
+        "Stars",
+        "Moon",
+        "Near us"
+      ],
+      "labels_en": [
+        "Stars",
+        "Moon",
+        "Near us",
+        "Starry sky",
+        "Bright stars",
+        "Full Moon",
+        "Fireflies",
+        "Streetlights",
+        "Fireworks"
+      ],
+      "explanation_en": "",
+      "choice_count": 6,
+      "group_count": 3,
+      "cell_id": "5·play",
+      "match": {
+        "key_point": "5.3",
+        "score": 3,
+        "shared": [
+          "star",
+          "far"
+        ],
+        "candidates": [
+          {
+            "key_point": "5.3",
+            "score": 3
+          },
+          {
+            "key_point": "5.1",
+            "score": 2
+          },
+          {
+            "key_point": "5.2",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 5.3, 5.1"
+      }
+    },
+    {
+      "lesson": 5,
+      "cell": "q1",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which picture shows a starry sky?",
+      "answer_en": [
+        "starry sky"
+      ],
+      "labels_en": [
+        "fireflies",
+        "starry sky",
+        "fireworks"
+      ],
+      "explanation_en": "Yes! Clear nights show many stars.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "5·q1",
+      "match": {
+        "key_point": "2.1",
+        "score": 1,
+        "shared": [
+          "sky"
+        ],
+        "candidates": [
+          {
+            "key_point": "2.1",
+            "score": 1
+          },
+          {
+            "key_point": "2.2",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "5.1",
+          "score": 4,
+          "sure": true
+        }
+      }
+    },
+    {
+      "lesson": 5,
+      "cell": "q2",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Stars twinkle in the night sky.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Yes! Their light seems to flicker.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "5·q2",
+      "match": {
+        "key_point": "5.1",
+        "score": 3,
+        "shared": [
+          "night",
+          "star"
+        ],
+        "candidates": [
+          {
+            "key_point": "5.1",
+            "score": 3
+          },
+          {
+            "key_point": "5.2",
+            "score": 3
+          },
+          {
+            "key_point": "5.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "hoà điểm: 5.1, 5.2",
+        "hint": {
+          "key_point": "5.1",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 5,
+      "cell": "q3",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Where do we see more stars?",
+      "answer_en": [
+        "countryside sky"
+      ],
+      "labels_en": [
+        "town at night",
+        "countryside sky"
+      ],
+      "explanation_en": "Yes! The countryside has fewer bright lights.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "5·q3",
+      "match": {
+        "key_point": "5.1",
+        "score": 3,
+        "shared": [
+          "see",
+          "star"
+        ],
+        "candidates": [
+          {
+            "key_point": "5.1",
+            "score": 3
+          },
+          {
+            "key_point": "5.2",
+            "score": 2
+          },
+          {
+            "key_point": "5.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 5.1, 5.2",
+        "hint": {
+          "key_point": "5.1",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 5,
+      "cell": "q4",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which light is far up in the sky?",
+      "answer_en": [
+        "stars"
+      ],
+      "labels_en": [
+        "fireflies",
+        "streetlights",
+        "stars"
+      ],
+      "explanation_en": "Yes! Stars shine far beyond the clouds.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "5·q4",
+      "match": {
+        "key_point": "5.3",
+        "score": 3,
+        "shared": [
+          "star",
+          "far"
+        ],
+        "candidates": [
+          {
+            "key_point": "5.3",
+            "score": 3
+          },
+          {
+            "key_point": "5.1",
+            "score": 2
+          },
+          {
+            "key_point": "5.2",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 5.3, 5.1",
+        "hint": {
+          "key_point": "5.3",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 5,
+      "cell": "q5",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "We see stars best on cloudy nights.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Clear nights are best for seeing stars.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "5·q5",
+      "match": {
+        "key_point": "5.1",
+        "score": 4,
+        "shared": [
+          "night",
+          "see",
+          "star"
+        ],
+        "candidates": [
+          {
+            "key_point": "5.1",
+            "score": 4
+          },
+          {
+            "key_point": "5.2",
+            "score": 2
+          },
+          {
+            "key_point": "5.3",
+            "score": 2
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 5,
+      "cell": "q6",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": "stars_are_tiny",
+      "question_en": "Stars are tiny, like little sparkles.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Stars are big, but very far away.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "5·q6",
+      "match": {
+        "key_point": "5.1",
+        "score": 2,
+        "shared": [
+          "star"
+        ],
+        "candidates": [
+          {
+            "key_point": "5.1",
+            "score": 2
+          },
+          {
+            "key_point": "5.2",
+            "score": 2
+          },
+          {
+            "key_point": "5.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "5.3",
+          "score": 5,
+          "sure": true
+        }
+      }
+    },
+    {
+      "lesson": 6,
+      "cell": "w1",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "bau-troi-ngay-va-dem/cac-vi-sao",
+        "same_topic": true,
+        "lesson_n": 5
+      },
+      "misconception": null,
+      "question_en": "City lights hide many stars.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Yes! Far from lights, we see more stars.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "6·w1",
+      "match": {
+        "key_point": "5.1",
+        "score": 2,
+        "shared": [
+          "star"
+        ],
+        "candidates": [
+          {
+            "key_point": "5.1",
+            "score": 2
+          },
+          {
+            "key_point": "5.2",
+            "score": 2
+          },
+          {
+            "key_point": "5.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "5.1",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 6,
+      "cell": "w2",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "bau-troi-ngay-va-dem/ngay-va-dem",
+        "same_topic": true,
+        "lesson_n": 2
+      },
+      "misconception": null,
+      "question_en": "Owls sleep all night long.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Owls hunt at night and rest by day.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "6·w2",
+      "match": {
+        "key_point": "2.2",
+        "score": 2,
+        "shared": [
+          "night"
+        ],
+        "candidates": [
+          {
+            "key_point": "2.2",
+            "score": 2
+          },
+          {
+            "key_point": "2.3",
+            "score": 2
+          },
+          {
+            "key_point": "4.1",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "2.1",
+          "score": 2,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 6,
+      "cell": "w3",
+      "kind": "warmup",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "bau-troi-ngay-va-dem/mat-troi-moc-mat-troi-lan",
+        "same_topic": true,
+        "lesson_n": 3
+      },
+      "misconception": null,
+      "question_en": "What happens early in the morning?",
+      "answer_en": [
+        "rooster crowing"
+      ],
+      "labels_en": [
+        "streetlights",
+        "rooster crowing"
+      ],
+      "explanation_en": "Yes! Roosters crow as the Sun rises.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "6·w3",
+      "match": {
+        "key_point": "3.1",
+        "score": 2,
+        "shared": [
+          "morn"
+        ],
+        "candidates": [
+          {
+            "key_point": "3.1",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "3.1",
+          "score": 4,
+          "sure": true
+        }
+      }
+    },
+    {
+      "lesson": 6,
+      "cell": "play",
+      "kind": "play",
+      "format": "build_tray",
+      "dok": null,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Find things in the day and night sky",
+      "answer_en": [
+        "Day sky",
+        "Night sky",
+        "Made by people"
+      ],
+      "labels_en": [
+        "Day sky",
+        "Night sky",
+        "Made by people",
+        "Sun",
+        "Rainbow",
+        "Moon",
+        "Stars",
+        "Star lantern",
+        "Round lantern"
+      ],
+      "explanation_en": "",
+      "choice_count": 6,
+      "group_count": 3,
+      "cell_id": "6·play",
+      "match": {
+        "key_point": "6.2",
+        "score": 4,
+        "shared": [
+          "night",
+          "moon",
+          "star"
+        ],
+        "candidates": [
+          {
+            "key_point": "6.2",
+            "score": 4
+          },
+          {
+            "key_point": "6.1",
+            "score": 3
+          },
+          {
+            "key_point": "4.1",
+            "score": 3
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 6.2, 6.1"
+      }
+    },
+    {
+      "lesson": 6,
+      "cell": "q1",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which one do we see at night?",
+      "answer_en": [
+        "Moon"
+      ],
+      "labels_en": [
+        "Sun behind clouds",
+        "rainbow",
+        "Moon"
+      ],
+      "explanation_en": "Yes! The Moon shines at night.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "6·q1",
+      "match": {
+        "key_point": "6.2",
+        "score": 4,
+        "shared": [
+          "night",
+          "see",
+          "moon"
+        ],
+        "candidates": [
+          {
+            "key_point": "6.2",
+            "score": 4
+          },
+          {
+            "key_point": "6.1",
+            "score": 2
+          },
+          {
+            "key_point": "6.3",
+            "score": 2
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 6,
+      "cell": "q2",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "A kite flies near us.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Yes! We can pull a kite down.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "6·q2",
+      "match": {
+        "key_point": "6.3",
+        "score": 3,
+        "shared": [
+          "kit",
+          "near"
+        ],
+        "candidates": [
+          {
+            "key_point": "6.3",
+            "score": 3
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 6,
+      "cell": "q3",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Clouds can hide the Sun by day.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Yes! The Sun is still there, behind them.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "6·q3",
+      "match": {
+        "key_point": "6.1",
+        "score": 4,
+        "shared": [
+          "day",
+          "sun",
+          "cloud"
+        ],
+        "candidates": [
+          {
+            "key_point": "6.1",
+            "score": 4
+          },
+          {
+            "key_point": "1.1",
+            "score": 2
+          },
+          {
+            "key_point": "1.3",
+            "score": 1
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 6,
+      "cell": "q4",
+      "kind": "quiz",
+      "format": "order_sequence",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Start with the nearest. Put them in order.",
+      "answer_en": [
+        "Moon",
+        "kite",
+        "plane"
+      ],
+      "labels_en": [
+        "Moon",
+        "kite",
+        "plane"
+      ],
+      "explanation_en": "Yes! A plane flies higher than a kite.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "6·q4",
+      "match": {
+        "key_point": "6.3",
+        "score": 3,
+        "shared": [
+          "kit",
+          "moon"
+        ],
+        "candidates": [
+          {
+            "key_point": "6.3",
+            "score": 3
+          },
+          {
+            "key_point": "6.2",
+            "score": 2
+          },
+          {
+            "key_point": "4.1",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 6.3, 6.2",
+        "hint": {
+          "key_point": "6.3",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 6,
+      "cell": "q5",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which one is the farthest away?",
+      "answer_en": [
+        "stars"
+      ],
+      "labels_en": [
+        "kite",
+        "stars",
+        "owl"
+      ],
+      "explanation_en": "Yes! Stars are farther than the Moon.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "6·q5",
+      "match": {
+        "key_point": "6.2",
+        "score": 2,
+        "shared": [
+          "star"
+        ],
+        "candidates": [
+          {
+            "key_point": "6.2",
+            "score": 2
+          },
+          {
+            "key_point": "5.3",
+            "score": 2
+          },
+          {
+            "key_point": "5.1",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "6.2",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 6,
+      "cell": "q6",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": "moon_follows_me",
+      "question_en": "The Moon follows me when I walk.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "The Moon is far; we see it everywhere.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "6·q6",
+      "match": {
+        "key_point": "6.2",
+        "score": 2,
+        "shared": [
+          "moon"
+        ],
+        "candidates": [
+          {
+            "key_point": "6.2",
+            "score": 2
+          },
+          {
+            "key_point": "6.3",
+            "score": 2
+          },
+          {
+            "key_point": "4.1",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "6.2",
+          "score": 3,
+          "sure": false
+        }
+      }
+    }
+  ],
+  "key_points": [
+    {
+      "id": "1.1",
+      "lesson": 1,
+      "index": 1,
+      "en": "The Sun gives us light by day.",
+      "asked": [
+        "1·q1"
+      ],
+      "asked_count": 1,
+      "max_dok": 1,
+      "play": [],
+      "maybe": [
+        "1·q6",
+        "2·w1",
+        "2·q2",
+        "2·q5",
+        "3·w1",
+        "3·q5"
+      ]
+    },
+    {
+      "id": "1.2",
+      "lesson": 1,
+      "index": 2,
+      "en": "Sunshine keeps us warm and dries things.",
+      "asked": [
+        "1·q2"
+      ],
+      "asked_count": 1,
+      "max_dok": 1,
+      "play": [
+        "1·play"
+      ],
+      "maybe": [
+        "1·q3",
+        "1·q4",
+        "1·q5",
+        "2·w1",
+        "4·w2",
+        "5·w3"
+      ]
+    },
+    {
+      "id": "1.3",
+      "lesson": 1,
+      "index": 3,
+      "en": "Never look right at the Sun.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [],
+      "maybe": [
+        "1·q6",
+        "2·w1",
+        "2·q2",
+        "5·w3"
+      ]
+    },
+    {
+      "id": "2.1",
+      "lesson": 2,
+      "index": 1,
+      "en": "By day, the sky is bright.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [],
+      "maybe": [
+        "2·play",
+        "2·q2",
+        "3·w1",
+        "3·q3",
+        "5·w3",
+        "5·q1",
+        "6·w2"
+      ]
+    },
+    {
+      "id": "2.2",
+      "lesson": 2,
+      "index": 2,
+      "en": "At night, the sky is dark.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [],
+      "maybe": [
+        "2·play",
+        "2·q1",
+        "2·q4",
+        "2·q5",
+        "2·q6",
+        "3·q3",
+        "4·w2",
+        "5·q1",
+        "6·w2"
+      ]
+    },
+    {
+      "id": "2.3",
+      "lesson": 2,
+      "index": 3,
+      "en": "Some animals wake up at night.",
+      "asked": [
+        "2·q3"
+      ],
+      "asked_count": 1,
+      "max_dok": 1,
+      "play": [],
+      "maybe": [
+        "2·play",
+        "2·q1",
+        "2·q4",
+        "2·q5",
+        "2·q6",
+        "6·w2"
+      ]
+    },
+    {
+      "id": "3.1",
+      "lesson": 3,
+      "index": 1,
+      "en": "In the morning, the Sun rises.",
+      "asked": [
+        "3·q1"
+      ],
+      "asked_count": 1,
+      "max_dok": 1,
+      "play": [],
+      "maybe": [
+        "3·play",
+        "3·q2",
+        "3·q4",
+        "3·q6",
+        "6·w3"
+      ]
+    },
+    {
+      "id": "3.2",
+      "lesson": 3,
+      "index": 2,
+      "en": "At noon, the Sun is high. Sunshine is strong.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [],
+      "maybe": [
+        "3·play",
+        "3·q2",
+        "3·q4",
+        "3·q6",
+        "5·w3"
+      ]
+    },
+    {
+      "id": "3.3",
+      "lesson": 3,
+      "index": 3,
+      "en": "In the evening, the Sun sets.",
+      "asked": [
+        "4·w1"
+      ],
+      "asked_count": 1,
+      "max_dok": 1,
+      "play": [],
+      "maybe": [
+        "3·play",
+        "3·q2",
+        "3·q4",
+        "3·q6"
+      ]
+    },
+    {
+      "id": "4.1",
+      "lesson": 4,
+      "index": 1,
+      "en": "Some nights, the Moon is round.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [],
+      "maybe": [
+        "4·play",
+        "4·q1",
+        "4·q2",
+        "4·q3",
+        "4·q4",
+        "4·q5",
+        "4·q6",
+        "5·w1",
+        "6·w2",
+        "6·play",
+        "6·q4",
+        "6·q6"
+      ]
+    },
+    {
+      "id": "4.2",
+      "lesson": 4,
+      "index": 2,
+      "en": "Some nights, the Moon is thin.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [],
+      "maybe": [
+        "4·play",
+        "4·q1",
+        "4·q2",
+        "4·q3",
+        "4·q4",
+        "4·q5",
+        "4·q6",
+        "5·w1"
+      ]
+    },
+    {
+      "id": "4.3",
+      "lesson": 4,
+      "index": 3,
+      "en": "We can see the Moon by day, too.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [],
+      "maybe": [
+        "4·play",
+        "4·q1",
+        "4·q2",
+        "4·q3",
+        "4·q4",
+        "4·q5",
+        "4·q6",
+        "5·w1"
+      ]
+    },
+    {
+      "id": "5.1",
+      "lesson": 5,
+      "index": 1,
+      "en": "On clear nights, we see many stars.",
+      "asked": [
+        "5·q5"
+      ],
+      "asked_count": 1,
+      "max_dok": 2,
+      "play": [],
+      "maybe": [
+        "5·play",
+        "5·q1",
+        "5·q2",
+        "5·q3",
+        "5·q4",
+        "5·q6",
+        "6·w1",
+        "6·q5"
+      ]
+    },
+    {
+      "id": "5.2",
+      "lesson": 5,
+      "index": 2,
+      "en": "Stars twinkle and look very small.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [],
+      "maybe": [
+        "5·play",
+        "5·q2",
+        "5·q3",
+        "5·q4",
+        "5·q6",
+        "6·w1"
+      ]
+    },
+    {
+      "id": "5.3",
+      "lesson": 5,
+      "index": 3,
+      "en": "Stars are big, but very far away.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [],
+      "maybe": [
+        "5·play",
+        "5·q2",
+        "5·q3",
+        "5·q4",
+        "5·q6",
+        "6·w1",
+        "6·q5"
+      ]
+    },
+    {
+      "id": "6.1",
+      "lesson": 6,
+      "index": 1,
+      "en": "By day, we see the Sun and clouds.",
+      "asked": [
+        "6·q3"
+      ],
+      "asked_count": 1,
+      "max_dok": 1,
+      "play": [],
+      "maybe": [
+        "6·play"
+      ]
+    },
+    {
+      "id": "6.2",
+      "lesson": 6,
+      "index": 2,
+      "en": "At night, we see the Moon and stars.",
+      "asked": [
+        "6·q1"
+      ],
+      "asked_count": 1,
+      "max_dok": 1,
+      "play": [],
+      "maybe": [
+        "6·play",
+        "6·q4",
+        "6·q5",
+        "6·q6"
+      ]
+    },
+    {
+      "id": "6.3",
+      "lesson": 6,
+      "index": 3,
+      "en": "Kites fly near. The Moon is far.",
+      "asked": [
+        "6·q2"
+      ],
+      "asked_count": 1,
+      "max_dok": 1,
+      "play": [],
+      "maybe": [
+        "6·q4",
+        "6·q6"
+      ]
+    }
+  ],
+  "core_words": [
+    {
+      "lesson": 1,
+      "key": "sun",
+      "term": "Sun",
+      "tested_in": [
+        "q1"
+      ],
+      "in_question": [
+        "q6"
+      ],
+      "reviewed_in": [
+        {
+          "lesson": 2,
+          "cell": "w1"
+        },
+        {
+          "lesson": 2,
+          "cell": "q2"
+        },
+        {
+          "lesson": 2,
+          "cell": "q5"
+        },
+        {
+          "lesson": 3,
+          "cell": "q1"
+        },
+        {
+          "lesson": 3,
+          "cell": "q2"
+        },
+        {
+          "lesson": 3,
+          "cell": "q5"
+        },
+        {
+          "lesson": 3,
+          "cell": "q6"
+        },
+        {
+          "lesson": 4,
+          "cell": "w1"
+        },
+        {
+          "lesson": 6,
+          "cell": "q1"
+        },
+        {
+          "lesson": 6,
+          "cell": "q3"
+        }
+      ],
+      "last_lesson": false
+    },
+    {
+      "lesson": 1,
+      "key": "sunshine",
+      "term": "sunshine",
+      "tested_in": [
+        "q2 (câu hỏi)"
+      ],
+      "in_question": [
+        "q3"
+      ],
+      "reviewed_in": [
+        {
+          "lesson": 5,
+          "cell": "w3"
+        }
+      ],
+      "last_lesson": false
+    },
+    {
+      "lesson": 2,
+      "key": "day",
+      "term": "day",
+      "tested_in": [
+        "q2 (câu hỏi)"
+      ],
+      "in_question": [],
+      "reviewed_in": [
+        {
+          "lesson": 3,
+          "cell": "w1"
+        },
+        {
+          "lesson": 3,
+          "cell": "q6"
+        },
+        {
+          "lesson": 6,
+          "cell": "q3"
+        }
+      ],
+      "last_lesson": false
+    },
+    {
+      "lesson": 2,
+      "key": "night",
+      "term": "night",
+      "tested_in": [
+        "q1"
+      ],
+      "in_question": [
+        "q3",
+        "q4",
+        "q5",
+        "q6"
+      ],
+      "reviewed_in": [
+        {
+          "lesson": 3,
+          "cell": "w1"
+        },
+        {
+          "lesson": 4,
+          "cell": "q5"
+        },
+        {
+          "lesson": 4,
+          "cell": "q6"
+        },
+        {
+          "lesson": 5,
+          "cell": "q2"
+        },
+        {
+          "lesson": 5,
+          "cell": "q3"
+        },
+        {
+          "lesson": 5,
+          "cell": "q5"
+        },
+        {
+          "lesson": 6,
+          "cell": "w2"
+        },
+        {
+          "lesson": 6,
+          "cell": "q1"
+        }
+      ],
+      "last_lesson": false
+    },
+    {
+      "lesson": 3,
+      "key": "sunrise",
+      "term": "sunrise",
+      "tested_in": [],
+      "in_question": [
+        "q1"
+      ],
+      "reviewed_in": [
+        {
+          "lesson": 5,
+          "cell": "w2"
+        }
+      ],
+      "last_lesson": false
+    },
+    {
+      "lesson": 3,
+      "key": "sunset",
+      "term": "sunset",
+      "tested_in": [],
+      "in_question": [
+        "q3"
+      ],
+      "reviewed_in": [
+        {
+          "lesson": 4,
+          "cell": "w1"
+        }
+      ],
+      "last_lesson": false
+    },
+    {
+      "lesson": 4,
+      "key": "moon",
+      "term": "Moon",
+      "tested_in": [
+        "q1",
+        "q2 (câu hỏi)",
+        "q4",
+        "q5"
+      ],
+      "in_question": [
+        "q3",
+        "q6"
+      ],
+      "reviewed_in": [
+        {
+          "lesson": 5,
+          "cell": "w1"
+        },
+        {
+          "lesson": 6,
+          "cell": "q1"
+        },
+        {
+          "lesson": 6,
+          "cell": "q4"
+        },
+        {
+          "lesson": 6,
+          "cell": "q6"
+        }
+      ],
+      "last_lesson": false
+    },
+    {
+      "lesson": 4,
+      "key": "full_moon",
+      "term": "full Moon",
+      "tested_in": [
+        "q1",
+        "q4"
+      ],
+      "in_question": [],
+      "reviewed_in": [
+        {
+          "lesson": 5,
+          "cell": "w1"
+        }
+      ],
+      "last_lesson": false
+    },
+    {
+      "lesson": 5,
+      "key": "star",
+      "term": "star",
+      "tested_in": [
+        "q2 (câu hỏi)",
+        "q4"
+      ],
+      "in_question": [
+        "q3",
+        "q5",
+        "q6"
+      ],
+      "reviewed_in": [
+        {
+          "lesson": 6,
+          "cell": "w1"
+        },
+        {
+          "lesson": 6,
+          "cell": "q5"
+        }
+      ],
+      "last_lesson": false
+    },
+    {
+      "lesson": 5,
+      "key": "twinkle",
+      "term": "twinkle",
+      "tested_in": [
+        "q2 (câu hỏi)"
+      ],
+      "in_question": [],
+      "reviewed_in": [],
+      "last_lesson": false
+    },
+    {
+      "lesson": 6,
+      "key": "sky",
+      "term": "sky",
+      "tested_in": [],
+      "in_question": [],
+      "reviewed_in": [],
+      "last_lesson": true
+    },
+    {
+      "lesson": 6,
+      "key": "near",
+      "term": "near",
+      "tested_in": [
+        "q2 (câu hỏi)"
+      ],
+      "in_question": [],
+      "reviewed_in": [],
+      "last_lesson": true
+    }
+  ],
+  "extra_words": [
+    {
+      "lesson": 1,
+      "key": "bright",
+      "term": "bright"
+    },
+    {
+      "lesson": 1,
+      "key": "warmth",
+      "term": "warmth"
+    },
+    {
+      "lesson": 2,
+      "key": "owl",
+      "term": "owl"
+    },
+    {
+      "lesson": 2,
+      "key": "awake",
+      "term": "awake"
+    },
+    {
+      "lesson": 3,
+      "key": "morning",
+      "term": "morning"
+    },
+    {
+      "lesson": 3,
+      "key": "evening",
+      "term": "evening"
+    },
+    {
+      "lesson": 4,
+      "key": "crescent",
+      "term": "crescent"
+    },
+    {
+      "lesson": 4,
+      "key": "lantern",
+      "term": "lantern"
+    },
+    {
+      "lesson": 5,
+      "key": "far",
+      "term": "far"
+    },
+    {
+      "lesson": 5,
+      "key": "countryside",
+      "term": "countryside"
+    },
+    {
+      "lesson": 6,
+      "key": "cloud",
+      "term": "cloud"
+    },
+    {
+      "lesson": 6,
+      "key": "kite",
+      "term": "kite"
+    }
+  ],
+  "template": {
+    "lessons": [
+      {
+        "lesson": 1,
+        "quiz_formats": [
+          "single_choice",
+          "true_false",
+          "single_choice",
+          "single_choice",
+          "true_false",
+          "true_false"
+        ],
+        "warmup_formats": [
+          "true_false",
+          "true_false"
+        ],
+        "warmup_distinct": 1,
+        "play": "build_tray",
+        "play_groups": 4,
+        "play_items": 6,
+        "q5_format": "true_false",
+        "q5_choices": 2,
+        "tier": 1,
+        "tier_source": "estimated",
+        "tier_play": null,
+        "tier_q5": 1
+      },
+      {
+        "lesson": 2,
+        "quiz_formats": [
+          "single_choice",
+          "true_false",
+          "single_choice",
+          "single_choice",
+          "true_false",
+          "true_false"
+        ],
+        "warmup_formats": [
+          "true_false",
+          "single_choice"
+        ],
+        "warmup_distinct": 2,
+        "play": "build_tray",
+        "play_groups": 4,
+        "play_items": 6,
+        "q5_format": "true_false",
+        "q5_choices": 2,
+        "tier": 1,
+        "tier_source": "estimated",
+        "tier_play": null,
+        "tier_q5": 1
+      },
+      {
+        "lesson": 3,
+        "quiz_formats": [
+          "true_false",
+          "single_choice",
+          "true_false",
+          "order_sequence",
+          "single_choice",
+          "true_false"
+        ],
+        "warmup_formats": [
+          "single_choice",
+          "single_choice"
+        ],
+        "warmup_distinct": 1,
+        "play": "build_tray",
+        "play_groups": 3,
+        "play_items": 6,
+        "q5_format": "single_choice",
+        "q5_choices": 3,
+        "tier": 2,
+        "tier_source": "estimated",
+        "tier_play": null,
+        "tier_q5": 2
+      },
+      {
+        "lesson": 4,
+        "quiz_formats": [
+          "single_choice",
+          "true_false",
+          "true_false",
+          "order_sequence",
+          "single_choice",
+          "true_false"
+        ],
+        "warmup_formats": [
+          "true_false",
+          "true_false"
+        ],
+        "warmup_distinct": 1,
+        "play": "build_tray",
+        "play_groups": 3,
+        "play_items": 6,
+        "q5_format": "single_choice",
+        "q5_choices": 3,
+        "tier": 2,
+        "tier_source": "estimated",
+        "tier_play": null,
+        "tier_q5": 2
+      },
+      {
+        "lesson": 5,
+        "quiz_formats": [
+          "single_choice",
+          "true_false",
+          "single_choice",
+          "single_choice",
+          "true_false",
+          "true_false"
+        ],
+        "warmup_formats": [
+          "single_choice",
+          "true_false",
+          "true_false"
+        ],
+        "warmup_distinct": 2,
+        "play": "build_tray",
+        "play_groups": 3,
+        "play_items": 6,
+        "q5_format": "true_false",
+        "q5_choices": 2,
+        "tier": 1,
+        "tier_source": "estimated",
+        "tier_play": null,
+        "tier_q5": 1
+      },
+      {
+        "lesson": 6,
+        "quiz_formats": [
+          "single_choice",
+          "true_false",
+          "true_false",
+          "order_sequence",
+          "single_choice",
+          "true_false"
+        ],
+        "warmup_formats": [
+          "true_false",
+          "true_false",
+          "single_choice"
+        ],
+        "warmup_distinct": 2,
+        "play": "build_tray",
+        "play_groups": 3,
+        "play_items": 6,
+        "q5_format": "single_choice",
+        "q5_choices": 3,
+        "tier": 2,
+        "tier_source": "estimated",
+        "tier_play": null,
+        "tier_q5": 2
+      }
+    ],
+    "allowed_formats": [
+      "single_choice",
+      "true_false",
+      "order_sequence"
+    ],
+    "unused_formats": [],
+    "same_sequence_pairs": [
+      [
+        1,
+        2
+      ]
+    ],
+    "play_types": [
+      "build_tray"
+    ],
+    "same_play_pairs": [
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        5,
+        6
+      ]
+    ],
+    "warmup_single_format_lessons": [
+      1,
+      3,
+      4
+    ],
+    "tier_source": "estimated",
+    "tier_drops": [
+      [
+        4,
+        5
+      ]
+    ],
+    "tier_trend": "giảm"
+  },
+  "warnings": [
+    {
+      "code": "lp_dok1_only",
+      "key_point": "1.1",
+      "lesson": 1,
+      "message": "ý 1.1 chỉ được hỏi ở DOK 1 (1·q1) (có thể thêm: 1·q6, 2·w1, 2·q2, 2·q5, 3·w1, 3·q5 [?])"
+    },
+    {
+      "code": "lp_dok1_only",
+      "key_point": "1.2",
+      "lesson": 1,
+      "message": "ý 1.2 chỉ được hỏi ở DOK 1 (1·q2) (có thể thêm: 1·q3, 1·q4, 1·q5, 2·w1, 4·w2, 5·w3 [?])"
+    },
+    {
+      "code": "lp_unasked",
+      "key_point": "1.3",
+      "lesson": 1,
+      "message": "ý 1.3 không được câu nào hỏi (có thể: 1·q6, 2·w1, 2·q2, 5·w3 [?]): \"Never look right at the Sun.\""
+    },
+    {
+      "code": "lp_unasked",
+      "key_point": "2.1",
+      "lesson": 2,
+      "message": "ý 2.1 không được câu nào hỏi (có thể: 2·play, 2·q2, 3·w1, 3·q3, 5·w3, 5·q1, 6·w2 [?]): \"By day, the sky is bright.\""
+    },
+    {
+      "code": "lp_unasked",
+      "key_point": "2.2",
+      "lesson": 2,
+      "message": "ý 2.2 không được câu nào hỏi (có thể: 2·play, 2·q1, 2·q4, 2·q5, 2·q6, 3·q3, 4·w2, 5·q1, 6·w2 [?]): \"At night, the sky is dark.\""
+    },
+    {
+      "code": "lp_dok1_only",
+      "key_point": "2.3",
+      "lesson": 2,
+      "message": "ý 2.3 chỉ được hỏi ở DOK 1 (2·q3) (có thể thêm: 2·play, 2·q1, 2·q4, 2·q5, 2·q6, 6·w2 [?])"
+    },
+    {
+      "code": "lp_dok1_only",
+      "key_point": "3.1",
+      "lesson": 3,
+      "message": "ý 3.1 chỉ được hỏi ở DOK 1 (3·q1) (có thể thêm: 3·play, 3·q2, 3·q4, 3·q6, 6·w3 [?])"
+    },
+    {
+      "code": "lp_unasked",
+      "key_point": "3.2",
+      "lesson": 3,
+      "message": "ý 3.2 không được câu nào hỏi (có thể: 3·play, 3·q2, 3·q4, 3·q6, 5·w3 [?]): \"At noon, the Sun is high. Sunshine is strong.\""
+    },
+    {
+      "code": "lp_dok1_only",
+      "key_point": "3.3",
+      "lesson": 3,
+      "message": "ý 3.3 chỉ được hỏi ở DOK 1 (4·w1) (có thể thêm: 3·play, 3·q2, 3·q4, 3·q6 [?])"
+    },
+    {
+      "code": "lp_unasked",
+      "key_point": "4.1",
+      "lesson": 4,
+      "message": "ý 4.1 không được câu nào hỏi (có thể: 4·play, 4·q1, 4·q2, 4·q3, 4·q4, 4·q5, 4·q6, 5·w1, 6·w2, 6·play, 6·q4, 6·q6 [?]): \"Some nights, the Moon is round.\""
+    },
+    {
+      "code": "lp_unasked",
+      "key_point": "4.2",
+      "lesson": 4,
+      "message": "ý 4.2 không được câu nào hỏi (có thể: 4·play, 4·q1, 4·q2, 4·q3, 4·q4, 4·q5, 4·q6, 5·w1 [?]): \"Some nights, the Moon is thin.\""
+    },
+    {
+      "code": "lp_unasked",
+      "key_point": "4.3",
+      "lesson": 4,
+      "message": "ý 4.3 không được câu nào hỏi (có thể: 4·play, 4·q1, 4·q2, 4·q3, 4·q4, 4·q5, 4·q6, 5·w1 [?]): \"We can see the Moon by day, too.\""
+    },
+    {
+      "code": "lp_unasked",
+      "key_point": "5.2",
+      "lesson": 5,
+      "message": "ý 5.2 không được câu nào hỏi (có thể: 5·play, 5·q2, 5·q3, 5·q4, 5·q6, 6·w1 [?]): \"Stars twinkle and look very small.\""
+    },
+    {
+      "code": "lp_unasked",
+      "key_point": "5.3",
+      "lesson": 5,
+      "message": "ý 5.3 không được câu nào hỏi (có thể: 5·play, 5·q2, 5·q3, 5·q4, 5·q6, 6·w1, 6·q5 [?]): \"Stars are big, but very far away.\""
+    },
+    {
+      "code": "lp_dok1_only",
+      "key_point": "6.1",
+      "lesson": 6,
+      "message": "ý 6.1 chỉ được hỏi ở DOK 1 (6·q3) (có thể thêm: 6·play [?])"
+    },
+    {
+      "code": "lp_dok1_only",
+      "key_point": "6.2",
+      "lesson": 6,
+      "message": "ý 6.2 chỉ được hỏi ở DOK 1 (6·q1) (có thể thêm: 6·play, 6·q4, 6·q5, 6·q6 [?])"
+    },
+    {
+      "code": "lp_dok1_only",
+      "key_point": "6.3",
+      "lesson": 6,
+      "message": "ý 6.3 chỉ được hỏi ở DOK 1 (6·q2) (có thể thêm: 6·q4, 6·q6 [?])"
+    },
+    {
+      "code": "word_untested",
+      "lesson": 3,
+      "word": "sunrise",
+      "message": "từ core \"sunrise\" (bài 3) không được kiểm ở bài 3 (chỉ có trong câu hỏi q1)"
+    },
+    {
+      "code": "word_untested",
+      "lesson": 3,
+      "word": "sunset",
+      "message": "từ core \"sunset\" (bài 3) không được kiểm ở bài 3 (chỉ có trong câu hỏi q3)"
+    },
+    {
+      "code": "word_not_reviewed",
+      "lesson": 5,
+      "word": "twinkle",
+      "message": "từ core \"twinkle\" (bài 5) không được ôn ở bài sau"
+    },
+    {
+      "code": "word_untested",
+      "lesson": 6,
+      "word": "sky",
+      "message": "từ core \"sky\" (bài 6) không được kiểm ở bài 6"
+    },
+    {
+      "code": "topic_quiz_same_sequence",
+      "lesson": 2,
+      "message": "bài 1 và bài 2 cùng dãy format SC · TF · SC · SC · TF · TF (R3)"
+    },
+    {
+      "code": "topic_play_repeat",
+      "lesson": 2,
+      "message": "bài 1 và bài 2 cùng dạng Chơi build_tray (R2)"
+    },
+    {
+      "code": "topic_play_repeat",
+      "lesson": 3,
+      "message": "bài 2 và bài 3 cùng dạng Chơi build_tray (R2)"
+    },
+    {
+      "code": "topic_play_repeat",
+      "lesson": 4,
+      "message": "bài 3 và bài 4 cùng dạng Chơi build_tray (R2)"
+    },
+    {
+      "code": "topic_play_repeat",
+      "lesson": 5,
+      "message": "bài 4 và bài 5 cùng dạng Chơi build_tray (R2)"
+    },
+    {
+      "code": "topic_play_repeat",
+      "lesson": 6,
+      "message": "bài 5 và bài 6 cùng dạng Chơi build_tray (R2)"
+    },
+    {
+      "code": "play_legacy_tray",
+      "message": "6 bài Chơi còn là khay cũ (build_tray, chờ SK-079): bài 1, 2, 3, 4, 5, 6"
+    },
+    {
+      "code": "warmup_same_format",
+      "lesson": 1,
+      "message": "bài 1: Khởi động chỉ một dạng (TF) (R5)"
+    },
+    {
+      "code": "warmup_same_format",
+      "lesson": 3,
+      "message": "bài 3: Khởi động chỉ một dạng (SC) (R5)"
+    },
+    {
+      "code": "warmup_same_format",
+      "lesson": 4,
+      "message": "bài 4: Khởi động chỉ một dạng (TF) (R5)"
+    },
+    {
+      "code": "topic_curve_drop",
+      "lesson": 5,
+      "message": "bậc giảm từ bài 4 (2) sang bài 5 (1) (R1)"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 1,
+      "cell": "q3",
+      "message": "1·q3: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 1,
+      "cell": "q4",
+      "message": "1·q4: không chắc ý chính nào (không chung từ nào với ý chính) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 1,
+      "cell": "q5",
+      "message": "1·q5: không chắc ý chính nào (không chung từ nào với ý chính) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 1,
+      "cell": "q6",
+      "message": "1·q6: không chắc ý chính nào (cách ý kế dưới 2 điểm: 1.3, 1.1) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 2,
+      "cell": "w1",
+      "message": "2·w1: không chắc ý chính nào (cách ý kế dưới 2 điểm: 1.2, 1.1) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 2,
+      "cell": "play",
+      "message": "2·play: không chắc ý chính nào (cách ý kế dưới 2 điểm: 2.2, 2.1) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 2,
+      "cell": "q1",
+      "message": "2·q1: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 2,
+      "cell": "q2",
+      "message": "2·q2: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 2,
+      "cell": "q4",
+      "message": "2·q4: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 2,
+      "cell": "q5",
+      "message": "2·q5: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 2,
+      "cell": "q6",
+      "message": "2·q6: không chắc ý chính nào (cách ý kế dưới 2 điểm: 2.3, 2.2) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 3,
+      "cell": "w1",
+      "message": "3·w1: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 3,
+      "cell": "play",
+      "message": "3·play: không chắc ý chính nào (hoà điểm: 3.1, 3.2, 3.3) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 3,
+      "cell": "q2",
+      "message": "3·q2: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 3,
+      "cell": "q3",
+      "message": "3·q3: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 3,
+      "cell": "q4",
+      "message": "3·q4: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 3,
+      "cell": "q5",
+      "message": "3·q5: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 3,
+      "cell": "q6",
+      "message": "3·q6: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 4,
+      "cell": "w2",
+      "message": "4·w2: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 4,
+      "cell": "play",
+      "message": "4·play: không chắc ý chính nào (hoà điểm: 4.1, 4.2) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 4,
+      "cell": "q1",
+      "message": "4·q1: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 4,
+      "cell": "q2",
+      "message": "4·q2: không chắc ý chính nào (cách ý kế dưới 2 điểm: 4.2, 4.1) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 4,
+      "cell": "q3",
+      "message": "4·q3: không chắc ý chính nào (cách ý kế dưới 2 điểm: 4.1, 4.2) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 4,
+      "cell": "q4",
+      "message": "4·q4: không chắc ý chính nào (cách ý kế dưới 2 điểm: 4.2, 4.1) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 4,
+      "cell": "q5",
+      "message": "4·q5: không chắc ý chính nào (cách ý kế dưới 2 điểm: 4.2, 4.1) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 4,
+      "cell": "q6",
+      "message": "4·q6: không chắc ý chính nào (hoà điểm: 4.1, 4.2, 4.3) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 5,
+      "cell": "w1",
+      "message": "5·w1: không chắc ý chính nào (cách ý kế dưới 2 điểm: 4.2, 4.1) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 5,
+      "cell": "w2",
+      "message": "5·w2: không chắc ý chính nào (không chung từ nào với ý chính) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 5,
+      "cell": "w3",
+      "message": "5·w3: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 5,
+      "cell": "play",
+      "message": "5·play: không chắc ý chính nào (cách ý kế dưới 2 điểm: 5.3, 5.1) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 5,
+      "cell": "q1",
+      "message": "5·q1: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 5,
+      "cell": "q2",
+      "message": "5·q2: không chắc ý chính nào (hoà điểm: 5.1, 5.2) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 5,
+      "cell": "q3",
+      "message": "5·q3: không chắc ý chính nào (cách ý kế dưới 2 điểm: 5.1, 5.2) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 5,
+      "cell": "q4",
+      "message": "5·q4: không chắc ý chính nào (cách ý kế dưới 2 điểm: 5.3, 5.1) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 5,
+      "cell": "q6",
+      "message": "5·q6: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 6,
+      "cell": "w1",
+      "message": "6·w1: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 6,
+      "cell": "w2",
+      "message": "6·w2: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 6,
+      "cell": "w3",
+      "message": "6·w3: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 6,
+      "cell": "play",
+      "message": "6·play: không chắc ý chính nào (cách ý kế dưới 2 điểm: 6.2, 6.1) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 6,
+      "cell": "q4",
+      "message": "6·q4: không chắc ý chính nào (cách ý kế dưới 2 điểm: 6.3, 6.2) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 6,
+      "cell": "q5",
+      "message": "6·q5: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 6,
+      "cell": "q6",
+      "message": "6·q6: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    }
+  ],
+  "counts": {
+    "lessons": 6,
+    "key_points": 18,
+    "key_points_unasked": 9,
+    "key_points_dok1_only": 8,
+    "key_points_over_asked": 0,
+    "core_words": 12,
+    "core_untested": 3,
+    "core_untested_in_question": 2,
+    "core_not_reviewed": 1,
+    "same_sequence_pairs": 1,
+    "play_types": 1,
+    "same_play_pairs": 5,
+    "legacy_tray_lessons": 6,
+    "warmup_single_format_lessons": 3,
+    "tier_trend": "giảm",
+    "unsure_cells": 42,
+    "cells": 56
+  }
+}

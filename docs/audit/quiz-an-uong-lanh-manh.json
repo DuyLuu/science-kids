@@ -1,0 +1,1405 @@
+{
+  "format": "quiz-audit/1",
+  "generated_at": "2026-11-29 02:07",
+  "command": "quiz audit --all",
+  "topic": {
+    "slug": "an-uong-lanh-manh",
+    "dir": "content/discoverer/an-uong-lanh-manh",
+    "file": "content/discoverer/an-uong-lanh-manh/_topic.md",
+    "title_en": "Healthy eating",
+    "age_group": "discoverer",
+    "archived": true
+  },
+  "lessons": [
+    {
+      "n": 1,
+      "file": "01-thuc-an-cho-ta-nhung-gi.md",
+      "slug": "thuc-an-cho-ta-nhung-gi",
+      "title_en": "What does food give us?",
+      "key_points": [
+        "Food has nutrients that our body needs.",
+        "Different foods give us different nutrients.",
+        "Each nutrient does a different job in our body."
+      ],
+      "vocab": [
+        {
+          "key": "nutrient",
+          "tier": "core",
+          "term_en": "nutrient"
+        },
+        {
+          "key": "carbohydrate",
+          "tier": "core",
+          "term_en": "carbohydrate"
+        },
+        {
+          "key": "protein",
+          "tier": "core",
+          "term_en": "protein"
+        },
+        {
+          "key": "fat",
+          "tier": "core",
+          "term_en": "fat"
+        },
+        {
+          "key": "vitamin",
+          "tier": "extra",
+          "term_en": "vitamin"
+        },
+        {
+          "key": "fibre",
+          "tier": "extra",
+          "term_en": "fibre"
+        },
+        {
+          "key": "energy",
+          "tier": "extra",
+          "term_en": "energy"
+        },
+        {
+          "key": "healthy",
+          "tier": "extra",
+          "term_en": "healthy"
+        }
+      ],
+      "cells": [
+        "w1",
+        "w2",
+        "play",
+        "q1",
+        "q2",
+        "q3",
+        "q4",
+        "q5",
+        "q6"
+      ]
+    },
+    {
+      "n": 2,
+      "file": "02-mam-com-can-bang.md",
+      "slug": "mam-com-can-bang",
+      "title_en": "A balanced meal",
+      "key_points": [
+        "A balanced meal has foods from different groups.",
+        "Rice, vegetables and fruit are the biggest part.",
+        "No single food gives us every nutrient."
+      ],
+      "vocab": [
+        {
+          "key": "balanced",
+          "tier": "core",
+          "term_en": "balanced"
+        },
+        {
+          "key": "meal",
+          "tier": "core",
+          "term_en": "meal"
+        },
+        {
+          "key": "mix",
+          "tier": "core",
+          "term_en": "mix"
+        },
+        {
+          "key": "part",
+          "tier": "extra",
+          "term_en": "part"
+        },
+        {
+          "key": "dessert",
+          "tier": "extra",
+          "term_en": "dessert"
+        }
+      ],
+      "cells": [
+        "w1",
+        "w2",
+        "play",
+        "q1",
+        "q2",
+        "q3",
+        "q4",
+        "q5",
+        "q6"
+      ]
+    }
+  ],
+  "skipped_lessons": [],
+  "cells": [
+    {
+      "lesson": 1,
+      "cell": "w1",
+      "kind": "warmup",
+      "format": "fill_blank_bank",
+      "dok": 1,
+      "recall_from": {
+        "kind": "prior_knowledge",
+        "same_topic": false,
+        "lesson_n": null
+      },
+      "misconception": null,
+      "question_en": "Pick the missing word Animals, including humans, need food, water and {1} to live.",
+      "question_match_en": "Animals, including humans, need food, water and {1} to live.",
+      "answer_en": [
+        "air"
+      ],
+      "labels_en": [
+        "air",
+        "toys",
+        "sweets"
+      ],
+      "explanation_en": "We need air to breathe.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "1·w1",
+      "match": {
+        "key_point": null,
+        "score": 0,
+        "status": "outside",
+        "reason": "kiến thức nền (recall_from.kind: prior_knowledge)",
+        "shared": [],
+        "candidates": []
+      }
+    },
+    {
+      "lesson": 1,
+      "cell": "w2",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "prior_knowledge",
+        "same_topic": false,
+        "lesson_n": null
+      },
+      "misconception": null,
+      "question_en": "Humans can make their own food, like plants.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Plants make food from sunlight. We need to eat food.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "1·w2",
+      "match": {
+        "key_point": null,
+        "score": 0,
+        "status": "outside",
+        "reason": "kiến thức nền (recall_from.kind: prior_knowledge)",
+        "shared": [],
+        "candidates": []
+      }
+    },
+    {
+      "lesson": 1,
+      "cell": "play",
+      "kind": "play",
+      "format": "build_tray",
+      "dok": null,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Build a balanced meal",
+      "answer_en": [
+        "Protein",
+        "Vegetables and fruit",
+        "Carbohydrates",
+        "Sweets: just a little"
+      ],
+      "labels_en": [
+        "Protein",
+        "Vegetables and fruit",
+        "Carbohydrates",
+        "Sweets: just a little",
+        "Rice",
+        "Bread",
+        "Braised fish",
+        "Egg",
+        "Water spinach",
+        "Banana",
+        "Sweets",
+        "Fizzy drink"
+      ],
+      "explanation_en": "",
+      "choice_count": 8,
+      "group_count": 4,
+      "cell_id": "1·play",
+      "match": {
+        "key_point": null,
+        "score": 0,
+        "status": "unsure",
+        "reason": "không chung từ nào với ý chính",
+        "shared": [],
+        "candidates": []
+      }
+    },
+    {
+      "lesson": 1,
+      "cell": "q1",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which food has lots of vitamins?",
+      "answer_en": [
+        "orange"
+      ],
+      "labels_en": [
+        "orange",
+        "rice",
+        "sweets"
+      ],
+      "explanation_en": "Oranges have lots of vitamins.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "1·q1",
+      "match": {
+        "key_point": "1.1",
+        "score": 2,
+        "shared": [
+          "food"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.1",
+            "score": 2
+          },
+          {
+            "key_point": "1.2",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "1.1",
+          "score": 2,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 1,
+      "cell": "q2",
+      "kind": "quiz",
+      "format": "fill_blank_bank",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Pick the missing word Food gives us {1}, like protein and fat.",
+      "question_match_en": "Food gives us {1}, like protein and fat.",
+      "answer_en": [
+        "nutrients"
+      ],
+      "labels_en": [
+        "nutrients",
+        "air",
+        "sunlight"
+      ],
+      "explanation_en": "Nutrients help your body grow, move and stay well.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "1·q2",
+      "match": {
+        "key_point": "1.2",
+        "score": 4,
+        "shared": [
+          "food",
+          "giv",
+          "nutrient"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.2",
+            "score": 4
+          },
+          {
+            "key_point": "1.1",
+            "score": 3
+          },
+          {
+            "key_point": "1.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 1.2, 1.1",
+        "hint": {
+          "key_point": "1.1",
+          "score": 4,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 1,
+      "cell": "q3",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which food is in the same group as these noodles?",
+      "answer_en": [
+        "sweet potato"
+      ],
+      "labels_en": [
+        "sweet potato",
+        "egg",
+        "water spinach"
+      ],
+      "explanation_en": "Noodles and sweet potatoes are both carbohydrates.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "1·q3",
+      "match": {
+        "key_point": "1.1",
+        "score": 2,
+        "shared": [
+          "food"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.1",
+            "score": 2
+          },
+          {
+            "key_point": "1.2",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "1.1",
+          "score": 2,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 1,
+      "cell": "q4",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Nam hurt his knee. Which nutrient helps his body repair?",
+      "answer_en": [
+        "Protein"
+      ],
+      "labels_en": [
+        "Protein",
+        "Fats",
+        "Carbohydrates"
+      ],
+      "explanation_en": "Protein helps our body grow and repair.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "1·q4",
+      "match": {
+        "key_point": "1.1",
+        "score": 3,
+        "shared": [
+          "nutrient",
+          "body"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.1",
+            "score": 3
+          },
+          {
+            "key_point": "1.3",
+            "score": 3
+          },
+          {
+            "key_point": "1.2",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "hoà điểm: 1.1, 1.3",
+        "hint": {
+          "key_point": "1.1",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 1,
+      "cell": "q5",
+      "kind": "quiz",
+      "format": "multi_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Tap all the foods with lots of protein.",
+      "answer_en": [
+        "fish",
+        "egg",
+        "tofu"
+      ],
+      "labels_en": [
+        "fish",
+        "rice",
+        "egg",
+        "banana",
+        "tofu",
+        "bread"
+      ],
+      "explanation_en": "Fish, eggs and tofu are all rich in protein.",
+      "choice_count": 6,
+      "group_count": null,
+      "cell_id": "1·q5",
+      "match": {
+        "key_point": "1.1",
+        "score": 2,
+        "shared": [
+          "food"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.1",
+            "score": 2
+          },
+          {
+            "key_point": "1.2",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "1.1",
+          "score": 2,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 1,
+      "cell": "q6",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 3,
+      "recall_from": null,
+      "misconception": "all_fat_bad",
+      "question_en": "Is Na right? All fat is bad for you.",
+      "question_match_en": "All fat is bad for you.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "A little fat gives us energy and keeps us warm.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "1·q6",
+      "match": {
+        "key_point": null,
+        "score": 0,
+        "status": "unsure",
+        "reason": "không chung từ nào với ý chính",
+        "shared": [],
+        "candidates": [],
+        "hint": {
+          "key_point": "1.2",
+          "score": 2,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 2,
+      "cell": "w1",
+      "kind": "warmup",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "an-uong-lanh-manh/thuc-an-cho-ta-nhung-gi",
+        "same_topic": true,
+        "lesson_n": 1
+      },
+      "misconception": null,
+      "question_en": "Which group are rice, bread and sweet potato in?",
+      "answer_en": [
+        "Carbohydrates"
+      ],
+      "labels_en": [
+        "Protein",
+        "Carbohydrates",
+        "Fats"
+      ],
+      "explanation_en": "Rice, bread and sweet potato are carbohydrates.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "2·w1",
+      "match": {
+        "key_point": null,
+        "score": 0,
+        "status": "unsure",
+        "reason": "không chung từ nào với ý chính",
+        "shared": [],
+        "candidates": [],
+        "hint": {
+          "key_point": null,
+          "score": 0,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 2,
+      "cell": "w2",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "an-uong-lanh-manh/thuc-an-cho-ta-nhung-gi",
+        "same_topic": true,
+        "lesson_n": 1
+      },
+      "misconception": null,
+      "question_en": "Our body needs a little fat.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "A little fat gives us energy and keeps us warm.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "2·w2",
+      "match": {
+        "key_point": "1.1",
+        "score": 3,
+        "shared": [
+          "body",
+          "need"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.1",
+            "score": 3
+          },
+          {
+            "key_point": "1.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 1.1, 1.3",
+        "hint": {
+          "key_point": "1.1",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 2,
+      "cell": "play",
+      "kind": "play",
+      "format": "build_tray",
+      "dok": null,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Build a balanced family meal",
+      "answer_en": [
+        "Protein",
+        "Vegetables",
+        "Fruit",
+        "Carbohydrates",
+        "Sweets: just a little"
+      ],
+      "labels_en": [
+        "Protein",
+        "Vegetables",
+        "Fruit",
+        "Carbohydrates",
+        "Sweets: just a little",
+        "Rice",
+        "Chicken",
+        "Water spinach",
+        "Cake",
+        "Dragon fruit",
+        "Sweet potato",
+        "Tofu",
+        "Banana"
+      ],
+      "explanation_en": "",
+      "choice_count": 8,
+      "group_count": 5,
+      "cell_id": "2·play",
+      "match": {
+        "key_point": "2.2",
+        "score": 4,
+        "shared": [
+          "ric",
+          "vegetabl",
+          "fruit"
+        ],
+        "candidates": [
+          {
+            "key_point": "2.2",
+            "score": 4
+          },
+          {
+            "key_point": "2.1",
+            "score": 3
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 2.2, 2.1"
+      }
+    },
+    {
+      "lesson": 2,
+      "cell": "q1",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "What does a balanced meal have?",
+      "answer_en": [
+        "Foods from different groups"
+      ],
+      "labels_en": [
+        "Only one kind of food",
+        "Foods from different groups",
+        "Lots of sweets"
+      ],
+      "explanation_en": "A balanced meal mixes foods from different groups.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "2·q1",
+      "match": {
+        "key_point": "2.1",
+        "score": 6,
+        "shared": [
+          "balanc",
+          "meal",
+          "food",
+          "different",
+          "group"
+        ],
+        "candidates": [
+          {
+            "key_point": "2.1",
+            "score": 6
+          },
+          {
+            "key_point": "2.3",
+            "score": 2
+          },
+          {
+            "key_point": "1.2",
+            "score": 2
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 2,
+      "cell": "q2",
+      "kind": "quiz",
+      "format": "fill_blank_bank",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Pick the missing word Breakfast, lunch and dinner are each a {1}.",
+      "question_match_en": "Breakfast, lunch and dinner are each a {1}.",
+      "answer_en": [
+        "meal"
+      ],
+      "labels_en": [
+        "meal",
+        "dessert",
+        "sweet"
+      ],
+      "explanation_en": "Each meal should mix foods from different groups.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "2·q2",
+      "match": {
+        "key_point": "2.1",
+        "score": 2,
+        "shared": [
+          "meal"
+        ],
+        "candidates": [
+          {
+            "key_point": "2.1",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "2.1",
+          "score": 5,
+          "sure": true
+        }
+      }
+    },
+    {
+      "lesson": 2,
+      "cell": "q3",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which tray is balanced?",
+      "answer_en": [
+        "Rice, tofu, carrot, banana"
+      ],
+      "labels_en": [
+        "Rice, fish, egg, banana",
+        "Rice, bread, carrot, banana",
+        "Rice, tofu, carrot, banana"
+      ],
+      "explanation_en": "Rice, tofu, carrot and banana make a balanced tray.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "2·q3",
+      "match": {
+        "key_point": "2.1",
+        "score": 2,
+        "shared": [
+          "balanc"
+        ],
+        "candidates": [
+          {
+            "key_point": "2.1",
+            "score": 2
+          },
+          {
+            "key_point": "2.2",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "2.1",
+          "score": 2,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 2,
+      "cell": "q4",
+      "kind": "quiz",
+      "format": "multi_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Lan eats sticky rice. What adds a new group?",
+      "answer_en": [
+        "egg",
+        "banana"
+      ],
+      "labels_en": [
+        "bread",
+        "egg",
+        "noodles",
+        "banana"
+      ],
+      "explanation_en": "Egg adds protein. Banana adds fruit.",
+      "choice_count": 4,
+      "group_count": null,
+      "cell_id": "2·q4",
+      "match": {
+        "key_point": "2.1",
+        "score": 2,
+        "shared": [
+          "group"
+        ],
+        "candidates": [
+          {
+            "key_point": "2.1",
+            "score": 2
+          },
+          {
+            "key_point": "2.2",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "2.2",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 2,
+      "cell": "q5",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Nam wants a more balanced bowl. Which part should be bigger?",
+      "answer_en": [
+        "rice and vegetables"
+      ],
+      "labels_en": [
+        "rice and vegetables",
+        "meat",
+        "oil and salt"
+      ],
+      "explanation_en": "Rice and vegetables should be the biggest part.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "2·q5",
+      "match": {
+        "key_point": "2.2",
+        "score": 4,
+        "shared": [
+          "ric",
+          "vegetabl",
+          "part"
+        ],
+        "candidates": [
+          {
+            "key_point": "2.2",
+            "score": 4
+          },
+          {
+            "key_point": "2.1",
+            "score": 2
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 2,
+      "cell": "q6",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 3,
+      "recall_from": null,
+      "misconception": "one_food_enough",
+      "question_en": "Is Na right? Water spinach is healthy. Eating only water spinach is enough.",
+      "question_match_en": "Water spinach is healthy. Eating only water spinach is enough.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "One food alone cannot give every nutrient we need.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "2·q6",
+      "match": {
+        "key_point": null,
+        "score": 0,
+        "status": "unsure",
+        "reason": "không chung từ nào với ý chính",
+        "shared": [],
+        "candidates": [],
+        "hint": {
+          "key_point": "2.3",
+          "score": 4,
+          "sure": false
+        }
+      }
+    }
+  ],
+  "key_points": [
+    {
+      "id": "1.1",
+      "lesson": 1,
+      "index": 1,
+      "en": "Food has nutrients that our body needs.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [],
+      "maybe": [
+        "1·q1",
+        "1·q2",
+        "1·q3",
+        "1·q4",
+        "1·q5",
+        "2·w2"
+      ]
+    },
+    {
+      "id": "1.2",
+      "lesson": 1,
+      "index": 2,
+      "en": "Different foods give us different nutrients.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [],
+      "maybe": [
+        "1·q1",
+        "1·q2",
+        "1·q3",
+        "1·q4",
+        "1·q5",
+        "1·q6"
+      ]
+    },
+    {
+      "id": "1.3",
+      "lesson": 1,
+      "index": 3,
+      "en": "Each nutrient does a different job in our body.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [],
+      "maybe": [
+        "1·q2",
+        "1·q4",
+        "2·w2"
+      ]
+    },
+    {
+      "id": "2.1",
+      "lesson": 2,
+      "index": 1,
+      "en": "A balanced meal has foods from different groups.",
+      "asked": [
+        "2·q1"
+      ],
+      "asked_count": 1,
+      "max_dok": 1,
+      "play": [],
+      "maybe": [
+        "2·play",
+        "2·q2",
+        "2·q3",
+        "2·q4"
+      ]
+    },
+    {
+      "id": "2.2",
+      "lesson": 2,
+      "index": 2,
+      "en": "Rice, vegetables and fruit are the biggest part.",
+      "asked": [
+        "2·q5"
+      ],
+      "asked_count": 1,
+      "max_dok": 2,
+      "play": [],
+      "maybe": [
+        "2·play",
+        "2·q3",
+        "2·q4"
+      ]
+    },
+    {
+      "id": "2.3",
+      "lesson": 2,
+      "index": 3,
+      "en": "No single food gives us every nutrient.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [],
+      "maybe": [
+        "2·q6"
+      ]
+    }
+  ],
+  "core_words": [
+    {
+      "lesson": 1,
+      "key": "nutrient",
+      "term": "nutrient",
+      "tested_in": [
+        "q2"
+      ],
+      "in_question": [
+        "q4"
+      ],
+      "reviewed_in": [],
+      "last_lesson": false
+    },
+    {
+      "lesson": 1,
+      "key": "carbohydrate",
+      "term": "carbohydrate",
+      "tested_in": [],
+      "in_question": [],
+      "reviewed_in": [
+        {
+          "lesson": 2,
+          "cell": "w1"
+        }
+      ],
+      "last_lesson": false
+    },
+    {
+      "lesson": 1,
+      "key": "protein",
+      "term": "protein",
+      "tested_in": [
+        "q2 (câu hỏi)",
+        "q4"
+      ],
+      "in_question": [
+        "q5"
+      ],
+      "reviewed_in": [
+        {
+          "lesson": 2,
+          "cell": "w1"
+        }
+      ],
+      "last_lesson": false
+    },
+    {
+      "lesson": 1,
+      "key": "fat",
+      "term": "fat",
+      "tested_in": [
+        "q2 (câu hỏi)"
+      ],
+      "in_question": [
+        "q6"
+      ],
+      "reviewed_in": [
+        {
+          "lesson": 2,
+          "cell": "w1"
+        },
+        {
+          "lesson": 2,
+          "cell": "w2"
+        }
+      ],
+      "last_lesson": false
+    },
+    {
+      "lesson": 2,
+      "key": "balanced",
+      "term": "balanced",
+      "tested_in": [],
+      "in_question": [
+        "q1",
+        "q3",
+        "q5"
+      ],
+      "reviewed_in": [],
+      "last_lesson": true
+    },
+    {
+      "lesson": 2,
+      "key": "meal",
+      "term": "meal",
+      "tested_in": [
+        "q2"
+      ],
+      "in_question": [
+        "q1"
+      ],
+      "reviewed_in": [],
+      "last_lesson": true
+    },
+    {
+      "lesson": 2,
+      "key": "mix",
+      "term": "mix",
+      "tested_in": [],
+      "in_question": [],
+      "reviewed_in": [],
+      "last_lesson": true
+    }
+  ],
+  "extra_words": [
+    {
+      "lesson": 1,
+      "key": "vitamin",
+      "term": "vitamin"
+    },
+    {
+      "lesson": 1,
+      "key": "fibre",
+      "term": "fibre"
+    },
+    {
+      "lesson": 1,
+      "key": "energy",
+      "term": "energy"
+    },
+    {
+      "lesson": 1,
+      "key": "healthy",
+      "term": "healthy"
+    },
+    {
+      "lesson": 2,
+      "key": "part",
+      "term": "part"
+    },
+    {
+      "lesson": 2,
+      "key": "dessert",
+      "term": "dessert"
+    }
+  ],
+  "template": {
+    "lessons": [
+      {
+        "lesson": 1,
+        "quiz_formats": [
+          "single_choice",
+          "fill_blank_bank",
+          "single_choice",
+          "single_choice",
+          "multi_choice",
+          "true_false"
+        ],
+        "warmup_formats": [
+          "fill_blank_bank",
+          "true_false"
+        ],
+        "warmup_distinct": 2,
+        "play": "build_tray",
+        "play_groups": 4,
+        "play_items": 8,
+        "q5_format": "multi_choice",
+        "q5_choices": 6,
+        "tier": 1,
+        "tier_source": "estimated",
+        "tier_play": null,
+        "tier_q5": 1
+      },
+      {
+        "lesson": 2,
+        "quiz_formats": [
+          "single_choice",
+          "fill_blank_bank",
+          "single_choice",
+          "multi_choice",
+          "single_choice",
+          "true_false"
+        ],
+        "warmup_formats": [
+          "single_choice",
+          "true_false"
+        ],
+        "warmup_distinct": 2,
+        "play": "build_tray",
+        "play_groups": 5,
+        "play_items": 8,
+        "q5_format": "single_choice",
+        "q5_choices": 3,
+        "tier": 1,
+        "tier_source": "estimated",
+        "tier_play": null,
+        "tier_q5": 1
+      }
+    ],
+    "allowed_formats": [
+      "single_choice",
+      "multi_choice",
+      "true_false",
+      "fill_blank_bank",
+      "order_sequence",
+      "picture_bar_chart"
+    ],
+    "unused_formats": [
+      "order_sequence",
+      "picture_bar_chart"
+    ],
+    "same_sequence_pairs": [],
+    "play_types": [
+      "build_tray"
+    ],
+    "same_play_pairs": [
+      [
+        1,
+        2
+      ]
+    ],
+    "warmup_single_format_lessons": [],
+    "tier_source": "estimated",
+    "tier_drops": [],
+    "tier_trend": "phẳng"
+  },
+  "warnings": [
+    {
+      "code": "lp_unasked",
+      "key_point": "1.1",
+      "lesson": 1,
+      "message": "ý 1.1 không được câu nào hỏi (có thể: 1·q1, 1·q2, 1·q3, 1·q4, 1·q5, 2·w2 [?]): \"Food has nutrients that our body needs.\""
+    },
+    {
+      "code": "lp_unasked",
+      "key_point": "1.2",
+      "lesson": 1,
+      "message": "ý 1.2 không được câu nào hỏi (có thể: 1·q1, 1·q2, 1·q3, 1·q4, 1·q5, 1·q6 [?]): \"Different foods give us different nutrients.\""
+    },
+    {
+      "code": "lp_unasked",
+      "key_point": "1.3",
+      "lesson": 1,
+      "message": "ý 1.3 không được câu nào hỏi (có thể: 1·q2, 1·q4, 2·w2 [?]): \"Each nutrient does a different job in our body.\""
+    },
+    {
+      "code": "lp_dok1_only",
+      "key_point": "2.1",
+      "lesson": 2,
+      "message": "ý 2.1 chỉ được hỏi ở DOK 1 (2·q1) (có thể thêm: 2·play, 2·q2, 2·q3, 2·q4 [?])"
+    },
+    {
+      "code": "lp_unasked",
+      "key_point": "2.3",
+      "lesson": 2,
+      "message": "ý 2.3 không được câu nào hỏi (có thể: 2·q6 [?]): \"No single food gives us every nutrient.\""
+    },
+    {
+      "code": "word_not_reviewed",
+      "lesson": 1,
+      "word": "nutrient",
+      "message": "từ core \"nutrient\" (bài 1) không được ôn ở bài sau"
+    },
+    {
+      "code": "word_untested",
+      "lesson": 1,
+      "word": "carbohydrate",
+      "message": "từ core \"carbohydrate\" (bài 1) không được kiểm ở bài 1"
+    },
+    {
+      "code": "word_untested",
+      "lesson": 2,
+      "word": "balanced",
+      "message": "từ core \"balanced\" (bài 2) không được kiểm ở bài 2 (chỉ có trong câu hỏi q1, q3, q5)"
+    },
+    {
+      "code": "word_untested",
+      "lesson": 2,
+      "word": "mix",
+      "message": "từ core \"mix\" (bài 2) không được kiểm ở bài 2"
+    },
+    {
+      "code": "topic_format_unused",
+      "message": "format cho phép chưa dùng ở Quiz cả chủ đề: order_sequence, picture_bar_chart (R3)"
+    },
+    {
+      "code": "topic_play_repeat",
+      "lesson": 2,
+      "message": "bài 1 và bài 2 cùng dạng Chơi build_tray (R2)"
+    },
+    {
+      "code": "play_legacy_tray",
+      "message": "2 bài Chơi còn là khay cũ (build_tray, chờ SK-079): bài 1, 2"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 1,
+      "cell": "play",
+      "message": "1·play: không chắc ý chính nào (không chung từ nào với ý chính) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 1,
+      "cell": "q1",
+      "message": "1·q1: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 1,
+      "cell": "q2",
+      "message": "1·q2: không chắc ý chính nào (cách ý kế dưới 2 điểm: 1.2, 1.1) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 1,
+      "cell": "q3",
+      "message": "1·q3: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 1,
+      "cell": "q4",
+      "message": "1·q4: không chắc ý chính nào (hoà điểm: 1.1, 1.3) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 1,
+      "cell": "q5",
+      "message": "1·q5: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 1,
+      "cell": "q6",
+      "message": "1·q6: không chắc ý chính nào (không chung từ nào với ý chính) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 2,
+      "cell": "w1",
+      "message": "2·w1: không chắc ý chính nào (không chung từ nào với ý chính) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 2,
+      "cell": "w2",
+      "message": "2·w2: không chắc ý chính nào (cách ý kế dưới 2 điểm: 1.1, 1.3) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 2,
+      "cell": "play",
+      "message": "2·play: không chắc ý chính nào (cách ý kế dưới 2 điểm: 2.2, 2.1) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 2,
+      "cell": "q2",
+      "message": "2·q2: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 2,
+      "cell": "q3",
+      "message": "2·q3: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 2,
+      "cell": "q4",
+      "message": "2·q4: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 2,
+      "cell": "q6",
+      "message": "2·q6: không chắc ý chính nào (không chung từ nào với ý chính) [?]"
+    }
+  ],
+  "counts": {
+    "lessons": 2,
+    "key_points": 6,
+    "key_points_unasked": 4,
+    "key_points_dok1_only": 1,
+    "key_points_over_asked": 0,
+    "core_words": 7,
+    "core_untested": 3,
+    "core_untested_in_question": 1,
+    "core_not_reviewed": 1,
+    "same_sequence_pairs": 0,
+    "play_types": 1,
+    "same_play_pairs": 1,
+    "legacy_tray_lessons": 2,
+    "warmup_single_format_lessons": 0,
+    "tier_trend": "phẳng",
+    "unsure_cells": 14,
+    "cells": 18
+  }
+}

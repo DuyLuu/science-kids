@@ -1,0 +1,5030 @@
+{
+  "format": "quiz-audit/1",
+  "generated_at": "2026-11-29 02:07",
+  "command": "quiz audit --all",
+  "topic": {
+    "slug": "song-ho-va-vong-tuan-hoan-nuoc",
+    "dir": "content/discoverer/song-ho-va-vong-tuan-hoan-nuoc",
+    "file": "content/discoverer/song-ho-va-vong-tuan-hoan-nuoc/_topic.md",
+    "title_en": "Rivers, lakes and the water cycle",
+    "age_group": "discoverer",
+    "archived": false
+  },
+  "lessons": [
+    {
+      "n": 1,
+      "file": "01-song-bat-dau-tu-dau.md",
+      "slug": "song-bat-dau-tu-dau",
+      "title_en": "Where do rivers begin?",
+      "key_points": [
+        "Rivers begin high up, from springs, melting snow and rain.",
+        "Many small streams join together to make a big river.",
+        "River water always flows downhill. It ends in the sea or a lake."
+      ],
+      "vocab": [
+        {
+          "key": "source",
+          "tier": "core",
+          "term_en": "source"
+        },
+        {
+          "key": "stream",
+          "tier": "core",
+          "term_en": "stream"
+        },
+        {
+          "key": "downhill",
+          "tier": "core",
+          "term_en": "downhill"
+        },
+        {
+          "key": "river_mouth",
+          "tier": "extra",
+          "term_en": "river mouth"
+        },
+        {
+          "key": "spring",
+          "tier": "extra",
+          "term_en": "spring"
+        }
+      ],
+      "cells": [
+        "w1",
+        "w2",
+        "w3",
+        "play",
+        "q1",
+        "q2",
+        "q3",
+        "q4",
+        "q5",
+        "q6"
+      ]
+    },
+    {
+      "n": 2,
+      "file": "02-thac-nuoc-va-hem-nui.md",
+      "slug": "thac-nuoc-va-hem-nui",
+      "title_en": "Waterfalls and canyons",
+      "key_points": [
+        "A waterfall is where a river drops over a cliff.",
+        "Water wears away soft rock faster than hard rock. That makes a step for a waterfall.",
+        "Very, very slowly, a river cuts a deep canyon."
+      ],
+      "vocab": [
+        {
+          "key": "waterfall",
+          "tier": "core",
+          "term_en": "waterfall"
+        },
+        {
+          "key": "canyon",
+          "tier": "core",
+          "term_en": "canyon"
+        },
+        {
+          "key": "cliff",
+          "tier": "core",
+          "term_en": "cliff"
+        },
+        {
+          "key": "wear_away",
+          "tier": "extra",
+          "term_en": "wear away"
+        }
+      ],
+      "cells": [
+        "w1",
+        "w2",
+        "w3",
+        "play",
+        "q1",
+        "q2",
+        "q3",
+        "q4",
+        "q5",
+        "q6"
+      ]
+    },
+    {
+      "n": 3,
+      "file": "03-song-boi-dat.md",
+      "slug": "song-boi-dat",
+      "title_en": "Rivers build land: deltas",
+      "key_points": [
+        "When a river slows, its sand and mud settle.",
+        "In the rainy season, a river spills over its banks. It leaves new silt on the plain.",
+        "At the river mouth, silt builds a delta. The river splits into many branches."
+      ],
+      "vocab": [
+        {
+          "key": "delta",
+          "tier": "core",
+          "term_en": "delta"
+        },
+        {
+          "key": "silt",
+          "tier": "core",
+          "term_en": "silt"
+        },
+        {
+          "key": "settle",
+          "tier": "core",
+          "term_en": "settle"
+        },
+        {
+          "key": "plain",
+          "tier": "extra",
+          "term_en": "plain"
+        }
+      ],
+      "cells": [
+        "w1",
+        "w2",
+        "w3",
+        "play",
+        "q1",
+        "q2",
+        "q3",
+        "q4",
+        "q5",
+        "q6"
+      ]
+    },
+    {
+      "n": 4,
+      "file": "04-ho-dam-va-vung-ngap-nuoc.md",
+      "slug": "ho-dam-va-vung-ngap-nuoc",
+      "title_en": "Lakes, ponds and wetlands",
+      "key_points": [
+        "A lake fills a low hollow in the land. Glaciers, volcanoes or rivers make the hollow.",
+        "A wetland soaks up water like a sponge. Then it lets the water out slowly.",
+        "Migrating birds stop at wetlands to rest and feed."
+      ],
+      "vocab": [
+        {
+          "key": "wetland",
+          "tier": "core",
+          "term_en": "wetland"
+        },
+        {
+          "key": "pond",
+          "tier": "core",
+          "term_en": "pond"
+        },
+        {
+          "key": "migrate",
+          "tier": "core",
+          "term_en": "migrate"
+        },
+        {
+          "key": "marsh",
+          "tier": "extra",
+          "term_en": "marsh"
+        }
+      ],
+      "cells": [
+        "w1",
+        "w2",
+        "w3",
+        "play",
+        "q1",
+        "q2",
+        "q3",
+        "q4",
+        "q5",
+        "q6"
+      ]
+    },
+    {
+      "n": 5,
+      "file": "05-nuoc-ngam.md",
+      "slug": "nuoc-ngam",
+      "title_en": "Water under the ground",
+      "key_points": [
+        "Rain soaks into the ground, down through tiny gaps.",
+        "Deep down, groundwater fills layers of sand and rock. It flows very slowly.",
+        "Groundwater comes back up as springs, streams and oases."
+      ],
+      "vocab": [
+        {
+          "key": "groundwater",
+          "tier": "core",
+          "term_en": "groundwater"
+        },
+        {
+          "key": "soak",
+          "tier": "core",
+          "term_en": "soak"
+        },
+        {
+          "key": "spring",
+          "tier": "core",
+          "term_en": "spring"
+        },
+        {
+          "key": "oasis",
+          "tier": "extra",
+          "term_en": "oasis"
+        },
+        {
+          "key": "well",
+          "tier": "extra",
+          "term_en": "well"
+        }
+      ],
+      "cells": [
+        "w1",
+        "w2",
+        "w3",
+        "play",
+        "q1",
+        "q2",
+        "q3",
+        "q4",
+        "q5",
+        "q6"
+      ]
+    },
+    {
+      "n": 6,
+      "file": "06-vong-tuan-hoan-cua-nuoc.md",
+      "slug": "vong-tuan-hoan-cua-nuoc",
+      "title_en": "The water cycle",
+      "key_points": [
+        "The sun evaporates water from seas, rivers, lakes and land.",
+        "In the cold air up high, vapour condenses into clouds. Rain and snow fall.",
+        "Water flows back to the sea, then evaporates again. It goes round forever."
+      ],
+      "vocab": [
+        {
+          "key": "water_cycle",
+          "tier": "core",
+          "term_en": "water cycle"
+        },
+        {
+          "key": "evaporate",
+          "tier": "core",
+          "term_en": "evaporate"
+        },
+        {
+          "key": "condense",
+          "tier": "core",
+          "term_en": "condense"
+        },
+        {
+          "key": "hail",
+          "tier": "extra",
+          "term_en": "hail"
+        },
+        {
+          "key": "snow",
+          "tier": "extra",
+          "term_en": "snow"
+        }
+      ],
+      "cells": [
+        "w1",
+        "w2",
+        "w3",
+        "play",
+        "q1",
+        "q2",
+        "q3",
+        "q4",
+        "q5",
+        "q6"
+      ]
+    },
+    {
+      "n": 7,
+      "file": "07-sinh-vat-o-song-va-ho.md",
+      "slug": "sinh-vat-o-song-va-ho",
+      "title_en": "Life in rivers and lakes",
+      "key_points": [
+        "Rivers and lakes are fresh water. Fish, shrimps, snails and plants live there.",
+        "Young frogs and dragonflies live underwater. Later, frogs hop out and dragonflies fly.",
+        "Fast streams and still ponds have different living things."
+      ],
+      "vocab": [
+        {
+          "key": "freshwater",
+          "tier": "core",
+          "term_en": "freshwater"
+        },
+        {
+          "key": "dragonfly",
+          "tier": "core",
+          "term_en": "dragonfly"
+        },
+        {
+          "key": "current",
+          "tier": "core",
+          "term_en": "current"
+        },
+        {
+          "key": "tadpole",
+          "tier": "extra",
+          "term_en": "tadpole"
+        },
+        {
+          "key": "otter",
+          "tier": "extra",
+          "term_en": "otter"
+        }
+      ],
+      "cells": [
+        "w1",
+        "w2",
+        "w3",
+        "play",
+        "q1",
+        "q2",
+        "q3",
+        "q4",
+        "q5",
+        "q6"
+      ]
+    }
+  ],
+  "skipped_lessons": [],
+  "cells": [
+    {
+      "lesson": 1,
+      "cell": "w1",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "nuoc-doi-dang/bang-o-hai-cuc-va-tren-nui-cao",
+        "same_topic": false,
+        "lesson_n": null
+      },
+      "misconception": null,
+      "question_en": "Melting glacier ice can run into streams.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Yes! Many rivers begin with melting ice and snow.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "1·w1",
+      "match": {
+        "key_point": null,
+        "score": 0,
+        "status": "outside",
+        "reason": "ôn chủ đề khác: nuoc-doi-dang/bang-o-hai-cuc-va-tren-nui-cao",
+        "shared": [],
+        "candidates": []
+      }
+    },
+    {
+      "lesson": 1,
+      "cell": "w2",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "nuoc-doi-dang/bang-tan-nuoc-dong-bang",
+        "same_topic": false,
+        "lesson_n": null
+      },
+      "misconception": null,
+      "question_en": "Ice stays hard, even when it gets warm.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "When ice gets warm, it melts into water.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "1·w2",
+      "match": {
+        "key_point": null,
+        "score": 0,
+        "status": "outside",
+        "reason": "ôn chủ đề khác: nuoc-doi-dang/bang-tan-nuoc-dong-bang",
+        "shared": [],
+        "candidates": []
+      }
+    },
+    {
+      "lesson": 1,
+      "cell": "w3",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "thoi-tiet-va-thien-tai/nang-mua-gio-may",
+        "same_topic": false,
+        "lesson_n": null
+      },
+      "misconception": null,
+      "question_en": "Rain is water that falls from clouds.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Yes! Rain on hills runs into streams, too.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "1·w3",
+      "match": {
+        "key_point": null,
+        "score": 0,
+        "status": "outside",
+        "reason": "ôn chủ đề khác: thoi-tiet-va-thien-tai/nang-mua-gio-may",
+        "shared": [],
+        "candidates": []
+      }
+    },
+    {
+      "lesson": 1,
+      "cell": "play",
+      "kind": "play",
+      "format": "build_tray",
+      "dok": null,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Where does a river begin and end?",
+      "answer_en": [
+        "Where it begins",
+        "Where it ends",
+        "The middle part"
+      ],
+      "labels_en": [
+        "Where it begins",
+        "Where it ends",
+        "The middle part",
+        "Melting snow",
+        "Winding river",
+        "River meeting the sea",
+        "Hillside spring",
+        "River between banks",
+        "River entering a lake"
+      ],
+      "explanation_en": "",
+      "choice_count": 6,
+      "group_count": 3,
+      "cell_id": "1·play",
+      "match": {
+        "key_point": "1.1",
+        "score": 5,
+        "shared": [
+          "river",
+          "begin",
+          "melt",
+          "snow"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.1",
+            "score": 5
+          },
+          {
+            "key_point": "1.3",
+            "score": 5
+          },
+          {
+            "key_point": "1.2",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "hoà điểm: 1.1, 1.3"
+      }
+    },
+    {
+      "lesson": 1,
+      "cell": "q1",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Where do most rivers begin?",
+      "answer_en": [
+        "high in the mountains"
+      ],
+      "labels_en": [
+        "flat, grassy field",
+        "high in the mountains",
+        "under the sea"
+      ],
+      "explanation_en": "Yes! Rivers start high up, then flow down.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "1·q1",
+      "match": {
+        "key_point": "1.1",
+        "score": 4,
+        "shared": [
+          "river",
+          "begin",
+          "high"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.1",
+            "score": 4
+          },
+          {
+            "key_point": "1.2",
+            "score": 2
+          },
+          {
+            "key_point": "1.3",
+            "score": 2
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 1,
+      "cell": "q2",
+      "kind": "quiz",
+      "format": "fill_blank_bank",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Pick the missing word The place where a river begins is its {1}.",
+      "question_match_en": "The place where a river begins is its {1}.",
+      "answer_en": [
+        "source"
+      ],
+      "labels_en": [
+        "mouth",
+        "source",
+        "cloud"
+      ],
+      "explanation_en": "Yes! A river's source is often a cold mountain stream.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "1·q2",
+      "match": {
+        "key_point": "1.1",
+        "score": 3,
+        "shared": [
+          "river",
+          "begin"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.1",
+            "score": 3
+          },
+          {
+            "key_point": "1.2",
+            "score": 2
+          },
+          {
+            "key_point": "1.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 1.1, 1.2",
+        "hint": {
+          "key_point": "1.1",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 1,
+      "cell": "q3",
+      "kind": "quiz",
+      "format": "multi_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which ones send water into rivers?",
+      "answer_en": [
+        "melting snow",
+        "falling rain",
+        "spring on a hillside"
+      ],
+      "labels_en": [
+        "melting snow",
+        "sea waves",
+        "falling rain",
+        "dry sand dunes",
+        "spring on a hillside"
+      ],
+      "explanation_en": "Yes! Snow, rain and springs all feed rivers.",
+      "choice_count": 5,
+      "group_count": null,
+      "cell_id": "1·q3",
+      "match": {
+        "key_point": "1.1",
+        "score": 5,
+        "shared": [
+          "river",
+          "melt",
+          "snow",
+          "rain"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.1",
+            "score": 5
+          },
+          {
+            "key_point": "1.3",
+            "score": 3
+          },
+          {
+            "key_point": "1.2",
+            "score": 2
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 1,
+      "cell": "q4",
+      "kind": "quiz",
+      "format": "order_sequence",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Put the river in order, from mountain to sea.",
+      "answer_en": [
+        "wide river on flat land",
+        "source on a snowy mountain",
+        "river mouth at the sea",
+        "streams joining"
+      ],
+      "labels_en": [
+        "wide river on flat land",
+        "source on a snowy mountain",
+        "river mouth at the sea",
+        "streams joining"
+      ],
+      "explanation_en": "Yes! A river grows bigger on its way down.",
+      "choice_count": 4,
+      "group_count": null,
+      "cell_id": "1·q4",
+      "match": {
+        "key_point": "1.2",
+        "score": 4,
+        "shared": [
+          "stream",
+          "join",
+          "river"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.2",
+            "score": 4
+          },
+          {
+            "key_point": "1.3",
+            "score": 3
+          },
+          {
+            "key_point": "1.1",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 1.2, 1.3",
+        "hint": {
+          "key_point": "1.2",
+          "score": 4,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 1,
+      "cell": "q5",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Two streams meet. Now the river has more water.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Yes! That is how a small stream grows into a river.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "1·q5",
+      "match": {
+        "key_point": "1.2",
+        "score": 3,
+        "shared": [
+          "stream",
+          "river"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.2",
+            "score": 3
+          },
+          {
+            "key_point": "1.3",
+            "score": 3
+          },
+          {
+            "key_point": "1.1",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "hoà điểm: 1.2, 1.3",
+        "hint": {
+          "key_point": "1.2",
+          "score": 4,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 1,
+      "cell": "q6",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 3,
+      "recall_from": null,
+      "misconception": "rivers_come_from_sea",
+      "question_en": "Is Na right? Rivers flow into the sea. So river water comes from the sea.",
+      "question_match_en": "Rivers flow into the sea. So river water comes from the sea.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "River water comes from rain, snow and springs up high.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "1·q6",
+      "match": {
+        "key_point": "1.3",
+        "score": 5,
+        "shared": [
+          "river",
+          "water",
+          "flow",
+          "sea"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.3",
+            "score": 5
+          },
+          {
+            "key_point": "1.1",
+            "score": 2
+          },
+          {
+            "key_point": "1.2",
+            "score": 2
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 2,
+      "cell": "w1",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "song-ho-va-vong-tuan-hoan-nuoc/song-bat-dau-tu-dau",
+        "same_topic": true,
+        "lesson_n": 1
+      },
+      "misconception": null,
+      "question_en": "Many small streams join to make a big river.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Yes! Streams join, and the river grows bigger.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "2·w1",
+      "match": {
+        "key_point": "1.2",
+        "score": 7,
+        "shared": [
+          "small",
+          "stream",
+          "join",
+          "mak",
+          "big",
+          "river"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.2",
+            "score": 7
+          },
+          {
+            "key_point": "1.1",
+            "score": 2
+          },
+          {
+            "key_point": "1.3",
+            "score": 2
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 2,
+      "cell": "w2",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "da-va-dat/da-bi-bao-mon-theo-thoi-gian",
+        "same_topic": false,
+        "lesson_n": null
+      },
+      "misconception": null,
+      "question_en": "Rocks stay exactly the same forever.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Rain, wind, heat and roots change rocks very slowly.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "2·w2",
+      "match": {
+        "key_point": null,
+        "score": 0,
+        "status": "outside",
+        "reason": "ôn chủ đề khác: da-va-dat/da-bi-bao-mon-theo-thoi-gian",
+        "shared": [],
+        "candidates": []
+      }
+    },
+    {
+      "lesson": 2,
+      "cell": "w3",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "da-va-dat/da-nao-cung-hon",
+        "same_topic": false,
+        "lesson_n": null
+      },
+      "misconception": null,
+      "question_en": "Chalk is a soft rock.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Yes! Even a fingernail can scratch soft chalk.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "2·w3",
+      "match": {
+        "key_point": null,
+        "score": 0,
+        "status": "outside",
+        "reason": "ôn chủ đề khác: da-va-dat/da-nao-cung-hon",
+        "shared": [],
+        "candidates": []
+      }
+    },
+    {
+      "lesson": 2,
+      "cell": "play",
+      "kind": "play",
+      "format": "build_tray",
+      "dok": null,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Waterfall or canyon?",
+      "answer_en": [
+        "Waterfalls",
+        "Canyons",
+        "Not made by a river"
+      ],
+      "labels_en": [
+        "Waterfalls",
+        "Canyons",
+        "Not made by a river",
+        "Narrow gorge",
+        "Volcano",
+        "Iguazu Falls",
+        "Sand dunes",
+        "Grand Canyon",
+        "Forest waterfall"
+      ],
+      "explanation_en": "",
+      "choice_count": 6,
+      "group_count": 3,
+      "cell_id": "2·play",
+      "match": {
+        "key_point": "2.1",
+        "score": 3,
+        "shared": [
+          "waterfall",
+          "river"
+        ],
+        "candidates": [
+          {
+            "key_point": "2.1",
+            "score": 3
+          },
+          {
+            "key_point": "2.3",
+            "score": 3
+          },
+          {
+            "key_point": "2.2",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "hoà điểm: 2.1, 2.3"
+      }
+    },
+    {
+      "lesson": 2,
+      "cell": "q1",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which one is a waterfall?",
+      "answer_en": [
+        "falls in a forest"
+      ],
+      "labels_en": [
+        "rushing stream",
+        "still lake",
+        "falls in a forest"
+      ],
+      "explanation_en": "Yes! Here the river drops over cliffs.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "2·q1",
+      "match": {
+        "key_point": "2.1",
+        "score": 2,
+        "shared": [
+          "waterfall"
+        ],
+        "candidates": [
+          {
+            "key_point": "2.1",
+            "score": 2
+          },
+          {
+            "key_point": "2.2",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "2.1",
+          "score": 5,
+          "sure": true
+        }
+      }
+    },
+    {
+      "lesson": 2,
+      "cell": "q2",
+      "kind": "quiz",
+      "format": "fill_blank_bank",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Pick the missing word A river cut this deep valley. It is a {1}.",
+      "question_match_en": "A river cut this deep valley. It is a {1}.",
+      "answer_en": [
+        "canyon"
+      ],
+      "labels_en": [
+        "cliff",
+        "canyon",
+        "volcano"
+      ],
+      "explanation_en": "Yes! A canyon has steep rock walls on both sides.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "2·q2",
+      "match": {
+        "key_point": "2.3",
+        "score": 5,
+        "shared": [
+          "river",
+          "cut",
+          "deep",
+          "canyon"
+        ],
+        "candidates": [
+          {
+            "key_point": "2.3",
+            "score": 5
+          },
+          {
+            "key_point": "2.1",
+            "score": 2
+          },
+          {
+            "key_point": "1.1",
+            "score": 1
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 2,
+      "cell": "q3",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "A river flows over these rocks. Which wears away fastest?",
+      "answer_en": [
+        "chalk"
+      ],
+      "labels_en": [
+        "granite",
+        "chalk",
+        "basalt"
+      ],
+      "explanation_en": "Yes! Soft chalk wears away much faster than hard rock.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "2·q3",
+      "match": {
+        "key_point": "2.2",
+        "score": 4,
+        "shared": [
+          "wear",
+          "away",
+          "rock"
+        ],
+        "candidates": [
+          {
+            "key_point": "2.2",
+            "score": 4
+          },
+          {
+            "key_point": "2.1",
+            "score": 2
+          },
+          {
+            "key_point": "2.3",
+            "score": 2
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 2,
+      "cell": "q4",
+      "kind": "quiz",
+      "format": "order_sequence",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Put them in order, from long ago to today.",
+      "answer_en": [
+        "deep canyon",
+        "river on high, flat land",
+        "deeper valley"
+      ],
+      "labels_en": [
+        "deep canyon",
+        "river on high, flat land",
+        "deeper valley"
+      ],
+      "explanation_en": "Yes! The canyon grew deeper over a very long time.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "2·q4",
+      "match": {
+        "key_point": "2.3",
+        "score": 4,
+        "shared": [
+          "river",
+          "deep",
+          "canyon"
+        ],
+        "candidates": [
+          {
+            "key_point": "2.3",
+            "score": 4
+          },
+          {
+            "key_point": "2.1",
+            "score": 2
+          },
+          {
+            "key_point": "1.1",
+            "score": 2
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 2,
+      "cell": "q5",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "A river can cut a deep canyon in one year.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "A deep canyon takes a very, very long time.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "2·q5",
+      "match": {
+        "key_point": "2.3",
+        "score": 5,
+        "shared": [
+          "river",
+          "cut",
+          "deep",
+          "canyon"
+        ],
+        "candidates": [
+          {
+            "key_point": "2.3",
+            "score": 5
+          },
+          {
+            "key_point": "2.1",
+            "score": 2
+          },
+          {
+            "key_point": "1.1",
+            "score": 1
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 2,
+      "cell": "q6",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 3,
+      "recall_from": null,
+      "misconception": "water_too_soft_to_cut_rock",
+      "question_en": "Is Na right? Water looks soft. But over a long time, it cuts rock.",
+      "question_match_en": "Water looks soft. But over a long time, it cuts rock.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Flowing water carries sand that slowly wears rock away.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "2·q6",
+      "match": {
+        "key_point": "2.2",
+        "score": 4,
+        "shared": [
+          "water",
+          "soft",
+          "rock"
+        ],
+        "candidates": [
+          {
+            "key_point": "2.2",
+            "score": 4
+          },
+          {
+            "key_point": "2.3",
+            "score": 2
+          },
+          {
+            "key_point": "1.3",
+            "score": 1
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 3,
+      "cell": "w1",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "song-ho-va-vong-tuan-hoan-nuoc/thac-nuoc-va-hem-nui",
+        "same_topic": true,
+        "lesson_n": 2
+      },
+      "misconception": null,
+      "question_en": "Water wears away soft rock faster than hard rock.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Yes! That is how a step forms for a waterfall.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "3·w1",
+      "match": {
+        "key_point": "2.2",
+        "score": 8,
+        "shared": [
+          "water",
+          "wear",
+          "away",
+          "soft",
+          "rock",
+          "faster",
+          "hard"
+        ],
+        "candidates": [
+          {
+            "key_point": "2.2",
+            "score": 8
+          },
+          {
+            "key_point": "1.3",
+            "score": 1
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 3,
+      "cell": "w2",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "da-va-dat/cac-loai-dat-o-viet-nam",
+        "same_topic": false,
+        "lesson_n": null
+      },
+      "misconception": null,
+      "question_en": "Red soil is made by rivers.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Rivers make alluvial soil. Old lava rock makes red soil.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "3·w2",
+      "match": {
+        "key_point": null,
+        "score": 0,
+        "status": "outside",
+        "reason": "ôn chủ đề khác: da-va-dat/cac-loai-dat-o-viet-nam",
+        "shared": [],
+        "candidates": []
+      }
+    },
+    {
+      "lesson": 3,
+      "cell": "w3",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "song-ho-va-vong-tuan-hoan-nuoc/song-bat-dau-tu-dau",
+        "same_topic": true,
+        "lesson_n": 1
+      },
+      "misconception": null,
+      "question_en": "River water always flows downhill.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Yes! So rivers carry their mud down to low land.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "3·w3",
+      "match": {
+        "key_point": "1.3",
+        "score": 6,
+        "shared": [
+          "river",
+          "water",
+          "alway",
+          "flow",
+          "downhill"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.3",
+            "score": 6
+          },
+          {
+            "key_point": "1.1",
+            "score": 2
+          },
+          {
+            "key_point": "1.2",
+            "score": 2
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 3,
+      "cell": "play",
+      "kind": "play",
+      "format": "build_tray",
+      "dok": null,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Where is mud carried, and where does it settle?",
+      "answer_en": [
+        "Mud carried away",
+        "Mud settles",
+        "No river water"
+      ],
+      "labels_en": [
+        "Mud carried away",
+        "Mud settles",
+        "No river water",
+        "Sandbank in a bend",
+        "Rushing stream",
+        "Sand dunes",
+        "Growing delta",
+        "Fast mountain stream",
+        "Volcano"
+      ],
+      "explanation_en": "",
+      "choice_count": 6,
+      "group_count": 3,
+      "cell_id": "3·play",
+      "match": {
+        "key_point": "3.1",
+        "score": 5,
+        "shared": [
+          "river",
+          "sand",
+          "mud",
+          "settl"
+        ],
+        "candidates": [
+          {
+            "key_point": "3.1",
+            "score": 5
+          },
+          {
+            "key_point": "3.3",
+            "score": 3
+          },
+          {
+            "key_point": "3.2",
+            "score": 2
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 3,
+      "cell": "q1",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "What builds a delta?",
+      "answer_en": [
+        "silt from the river"
+      ],
+      "labels_en": [
+        "lava from a volcano",
+        "silt from the river",
+        "sand blown by wind"
+      ],
+      "explanation_en": "Yes! Silt from the river piles up at its mouth.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "3·q1",
+      "match": {
+        "key_point": "3.3",
+        "score": 5,
+        "shared": [
+          "river",
+          "silt",
+          "build",
+          "delta"
+        ],
+        "candidates": [
+          {
+            "key_point": "3.3",
+            "score": 5
+          },
+          {
+            "key_point": "3.2",
+            "score": 3
+          },
+          {
+            "key_point": "3.1",
+            "score": 2
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 3,
+      "cell": "q2",
+      "kind": "quiz",
+      "format": "fill_blank_bank",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Pick the missing word In slow water, sand and mud {1} to the bottom.",
+      "question_match_en": "In slow water, sand and mud {1} to the bottom.",
+      "answer_en": [
+        "settle"
+      ],
+      "labels_en": [
+        "float",
+        "freeze",
+        "settle"
+      ],
+      "explanation_en": "Yes! Settled mud slowly builds new land.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "3·q2",
+      "match": {
+        "key_point": "3.1",
+        "score": 5,
+        "shared": [
+          "slow",
+          "sand",
+          "mud",
+          "settl"
+        ],
+        "candidates": [
+          {
+            "key_point": "3.1",
+            "score": 5
+          },
+          {
+            "key_point": "1.3",
+            "score": 1
+          },
+          {
+            "key_point": "2.2",
+            "score": 1
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 3,
+      "cell": "q3",
+      "kind": "quiz",
+      "format": "multi_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which ones did a river build?",
+      "answer_en": [
+        "delta",
+        "land along a river"
+      ],
+      "labels_en": [
+        "delta",
+        "canyon",
+        "land along a river",
+        "glacier"
+      ],
+      "explanation_en": "Yes! River silt built the delta and the riverside land.",
+      "choice_count": 4,
+      "group_count": null,
+      "cell_id": "3·q3",
+      "match": {
+        "key_point": "3.3",
+        "score": 4,
+        "shared": [
+          "river",
+          "build",
+          "delta"
+        ],
+        "candidates": [
+          {
+            "key_point": "3.3",
+            "score": 4
+          },
+          {
+            "key_point": "3.1",
+            "score": 2
+          },
+          {
+            "key_point": "3.2",
+            "score": 2
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 3,
+      "cell": "q4",
+      "kind": "quiz",
+      "format": "order_sequence",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Muddy water sits still. Put it in order.",
+      "answer_en": [
+        "clear, mud at the bottom",
+        "cloudy brown water",
+        "clearing at the top"
+      ],
+      "labels_en": [
+        "clear, mud at the bottom",
+        "cloudy brown water",
+        "clearing at the top"
+      ],
+      "explanation_en": "Yes! Mud settles the same way in a slow river.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "3·q4",
+      "match": {
+        "key_point": "3.1",
+        "score": 2,
+        "shared": [
+          "mud"
+        ],
+        "candidates": [
+          {
+            "key_point": "3.1",
+            "score": 2
+          },
+          {
+            "key_point": "1.3",
+            "score": 1
+          },
+          {
+            "key_point": "2.2",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "3.1",
+          "score": 5,
+          "sure": true
+        }
+      }
+    },
+    {
+      "lesson": 3,
+      "cell": "q5",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Fast mountain streams drop most of their mud.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Fast water carries mud along. Slow water drops it.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "3·q5",
+      "match": {
+        "key_point": "3.1",
+        "score": 2,
+        "shared": [
+          "mud"
+        ],
+        "candidates": [
+          {
+            "key_point": "3.1",
+            "score": 2
+          },
+          {
+            "key_point": "1.2",
+            "score": 1
+          },
+          {
+            "key_point": "2.1",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "3.1",
+          "score": 3,
+          "sure": true
+        }
+      }
+    },
+    {
+      "lesson": 3,
+      "cell": "q6",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 3,
+      "recall_from": null,
+      "misconception": "rivers_only_take_land",
+      "question_en": "Is Na right? Rivers wash land away. So they never build new land.",
+      "question_match_en": "Rivers wash land away. So they never build new land.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Rivers also build land. Their silt makes plains and deltas.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "3·q6",
+      "match": {
+        "key_point": "3.2",
+        "score": 3,
+        "shared": [
+          "river",
+          "new"
+        ],
+        "candidates": [
+          {
+            "key_point": "3.2",
+            "score": 3
+          },
+          {
+            "key_point": "3.3",
+            "score": 3
+          },
+          {
+            "key_point": "3.1",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "hoà điểm: 3.2, 3.3",
+        "hint": {
+          "key_point": "3.2",
+          "score": 5,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 4,
+      "cell": "w1",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "song-ho-va-vong-tuan-hoan-nuoc/song-boi-dat",
+        "same_topic": true,
+        "lesson_n": 3
+      },
+      "misconception": null,
+      "question_en": "When a river slows, its sand and mud settle.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Yes! That is how sandbanks and deltas grow.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "4·w1",
+      "match": {
+        "key_point": "3.1",
+        "score": 6,
+        "shared": [
+          "river",
+          "slow",
+          "sand",
+          "mud",
+          "settl"
+        ],
+        "candidates": [
+          {
+            "key_point": "3.1",
+            "score": 6
+          },
+          {
+            "key_point": "3.2",
+            "score": 2
+          },
+          {
+            "key_point": "3.3",
+            "score": 2
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 4,
+      "cell": "w2",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "dai-duong/ca-voi-va-rua-bien-di-xa",
+        "same_topic": false,
+        "lesson_n": null
+      },
+      "misconception": null,
+      "question_en": "Sea turtles spend their whole lives on the beach.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Sea turtles live at sea. Mother turtles come to the beach to lay eggs.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "4·w2",
+      "match": {
+        "key_point": null,
+        "score": 0,
+        "status": "outside",
+        "reason": "ôn chủ đề khác: dai-duong/ca-voi-va-rua-bien-di-xa",
+        "shared": [],
+        "candidates": []
+      }
+    },
+    {
+      "lesson": 4,
+      "cell": "w3",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "nuoc-doi-dang/bang-o-hai-cuc-va-tren-nui-cao",
+        "same_topic": false,
+        "lesson_n": null
+      },
+      "misconception": null,
+      "question_en": "A glacier is thick ice that slides slowly downhill.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Yes! As glaciers slide, they can dig deep hollows.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "4·w3",
+      "match": {
+        "key_point": null,
+        "score": 0,
+        "status": "outside",
+        "reason": "ôn chủ đề khác: nuoc-doi-dang/bang-o-hai-cuc-va-tren-nui-cao",
+        "shared": [],
+        "candidates": []
+      }
+    },
+    {
+      "lesson": 4,
+      "cell": "play",
+      "kind": "play",
+      "format": "build_tray",
+      "dok": null,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "How was each lake made?",
+      "answer_en": [
+        "Volcano lake",
+        "Glacier lake",
+        "River lake",
+        "Flowing water"
+      ],
+      "labels_en": [
+        "Volcano lake",
+        "Glacier lake",
+        "River lake",
+        "Flowing water",
+        "Horseshoe lake",
+        "Rushing stream",
+        "Crater Lake",
+        "Lake below a glacier",
+        "Waterfall",
+        "Small muddy lake"
+      ],
+      "explanation_en": "",
+      "choice_count": 6,
+      "group_count": 4,
+      "cell_id": "4·play",
+      "match": {
+        "key_point": "4.1",
+        "score": 5,
+        "shared": [
+          "lak",
+          "glacier",
+          "volcano",
+          "river"
+        ],
+        "candidates": [
+          {
+            "key_point": "4.1",
+            "score": 5
+          },
+          {
+            "key_point": "1.3",
+            "score": 4
+          },
+          {
+            "key_point": "1.2",
+            "score": 3
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 4.1, 1.3"
+      }
+    },
+    {
+      "lesson": 4,
+      "cell": "q1",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Where do migrating birds stop to rest and feed?",
+      "answer_en": [
+        "wetland"
+      ],
+      "labels_en": [
+        "icy mountain peaks",
+        "wetland",
+        "dry sand dunes"
+      ],
+      "explanation_en": "Yes! Wetlands are full of food for tired birds.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "4·q1",
+      "match": {
+        "key_point": "4.3",
+        "score": 7,
+        "shared": [
+          "migrat",
+          "bird",
+          "stop",
+          "wetland",
+          "rest",
+          "feed"
+        ],
+        "candidates": [
+          {
+            "key_point": "4.3",
+            "score": 7
+          },
+          {
+            "key_point": "4.2",
+            "score": 2
+          },
+          {
+            "key_point": "2.1",
+            "score": 1
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 4,
+      "cell": "q2",
+      "kind": "quiz",
+      "format": "fill_blank_bank",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Pick the missing word A {1} soaks up rain like a sponge.",
+      "question_match_en": "A {1} soaks up rain like a sponge.",
+      "answer_en": [
+        "wetland"
+      ],
+      "labels_en": [
+        "waterfall",
+        "wetland",
+        "volcano"
+      ],
+      "explanation_en": "Yes! Then it lets water out slowly in the dry season.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "4·q2",
+      "match": {
+        "key_point": "4.2",
+        "score": 4,
+        "shared": [
+          "wetland",
+          "soak",
+          "spong"
+        ],
+        "candidates": [
+          {
+            "key_point": "4.2",
+            "score": 4
+          },
+          {
+            "key_point": "4.3",
+            "score": 2
+          },
+          {
+            "key_point": "1.1",
+            "score": 1
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 4,
+      "cell": "q3",
+      "kind": "quiz",
+      "format": "multi_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which lakes fill a hollow made by a volcano?",
+      "answer_en": [
+        "Crater Lake",
+        "small muddy lake"
+      ],
+      "labels_en": [
+        "Crater Lake",
+        "horseshoe lake",
+        "small muddy lake",
+        "Lake Baikal"
+      ],
+      "explanation_en": "Yes! Volcanoes made the hollows of both lakes.",
+      "choice_count": 4,
+      "group_count": null,
+      "cell_id": "4·q3",
+      "match": {
+        "key_point": "4.1",
+        "score": 5,
+        "shared": [
+          "lak",
+          "fill",
+          "hollow",
+          "volcano"
+        ],
+        "candidates": [
+          {
+            "key_point": "4.1",
+            "score": 5
+          },
+          {
+            "key_point": "1.2",
+            "score": 1
+          },
+          {
+            "key_point": "1.3",
+            "score": 1
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 4,
+      "cell": "q4",
+      "kind": "quiz",
+      "format": "order_sequence",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Put the wetland in order, from rainy to dry season.",
+      "answer_en": [
+        "small pools, stream still flowing",
+        "full after the rains",
+        "water slowly going down"
+      ],
+      "labels_en": [
+        "small pools, stream still flowing",
+        "full after the rains",
+        "water slowly going down"
+      ],
+      "explanation_en": "Yes! The stream keeps flowing, even in the dry season.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "4·q4",
+      "match": {
+        "key_point": "4.2",
+        "score": 4,
+        "shared": [
+          "wetland",
+          "water",
+          "slowly"
+        ],
+        "candidates": [
+          {
+            "key_point": "4.2",
+            "score": 4
+          },
+          {
+            "key_point": "4.3",
+            "score": 2
+          },
+          {
+            "key_point": "1.2",
+            "score": 2
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 4,
+      "cell": "q5",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Ice dug the hollow for this lake.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Yes! A glacier dug the hollow, then meltwater filled it.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "4·q5",
+      "match": {
+        "key_point": "4.1",
+        "score": 3,
+        "shared": [
+          "lak",
+          "hollow"
+        ],
+        "candidates": [
+          {
+            "key_point": "4.1",
+            "score": 3
+          },
+          {
+            "key_point": "1.3",
+            "score": 1
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 4,
+      "cell": "q6",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 3,
+      "recall_from": null,
+      "misconception": "all_lakes_dug_by_people",
+      "question_en": "Is Na right? Lakes are big holes full of water. So people dug every lake.",
+      "question_match_en": "Lakes are big holes full of water. So people dug every lake.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Most lakes are natural. Glaciers, volcanoes and rivers made their hollows.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "4·q6",
+      "match": {
+        "key_point": "4.1",
+        "score": 2,
+        "shared": [
+          "lak"
+        ],
+        "candidates": [
+          {
+            "key_point": "4.1",
+            "score": 2
+          },
+          {
+            "key_point": "4.2",
+            "score": 2
+          },
+          {
+            "key_point": "1.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "4.1",
+          "score": 6,
+          "sure": true
+        }
+      }
+    },
+    {
+      "lesson": 5,
+      "cell": "w1",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "song-ho-va-vong-tuan-hoan-nuoc/ho-dam-va-vung-ngap-nuoc",
+        "same_topic": true,
+        "lesson_n": 4
+      },
+      "misconception": null,
+      "question_en": "After rain, a wetland lets all its water rush away.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Wetlands hold water like a sponge. They let it out slowly.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "5·w1",
+      "match": {
+        "key_point": "4.2",
+        "score": 4,
+        "shared": [
+          "wetland",
+          "water",
+          "let"
+        ],
+        "candidates": [
+          {
+            "key_point": "4.2",
+            "score": 4
+          },
+          {
+            "key_point": "4.3",
+            "score": 2
+          },
+          {
+            "key_point": "2.2",
+            "score": 2
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 5,
+      "cell": "w2",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "nuoc-doi-dang/khong-khi-o-quanh-ta",
+        "same_topic": false,
+        "lesson_n": null
+      },
+      "misconception": null,
+      "question_en": "Dry soil has tiny gaps full of air.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Yes! Today, see what fills those gaps after rain.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "5·w2",
+      "match": {
+        "key_point": null,
+        "score": 0,
+        "status": "outside",
+        "reason": "ôn chủ đề khác: nuoc-doi-dang/khong-khi-o-quanh-ta",
+        "shared": [],
+        "candidates": []
+      }
+    },
+    {
+      "lesson": 5,
+      "cell": "w3",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "da-va-dat/da-nao-tham-nuoc",
+        "same_topic": false,
+        "lesson_n": null
+      },
+      "misconception": null,
+      "question_en": "Water can never soak into any kind of rock.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Some rocks, like sandstone and chalk, let water soak in.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "5·w3",
+      "match": {
+        "key_point": null,
+        "score": 0,
+        "status": "outside",
+        "reason": "ôn chủ đề khác: da-va-dat/da-nao-tham-nuoc",
+        "shared": [],
+        "candidates": []
+      }
+    },
+    {
+      "lesson": 5,
+      "cell": "play",
+      "kind": "play",
+      "format": "build_tray",
+      "dok": null,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Find water that comes up from underground",
+      "answer_en": [
+        "Springs",
+        "Oases",
+        "Rain on top"
+      ],
+      "labels_en": [
+        "Springs",
+        "Oases",
+        "Rain on top",
+        "Water from a rock",
+        "Puddle after rain",
+        "Desert oasis",
+        "Spring pool",
+        "Fresh rain",
+        "Palm oasis"
+      ],
+      "explanation_en": "",
+      "choice_count": 6,
+      "group_count": 3,
+      "cell_id": "5·play",
+      "match": {
+        "key_point": "5.3",
+        "score": 4,
+        "shared": [
+          "com",
+          "spring",
+          "oas"
+        ],
+        "candidates": [
+          {
+            "key_point": "5.3",
+            "score": 4
+          },
+          {
+            "key_point": "5.1",
+            "score": 2
+          },
+          {
+            "key_point": "5.2",
+            "score": 2
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 5,
+      "cell": "q1",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which one is water coming up from underground?",
+      "answer_en": [
+        "spring"
+      ],
+      "labels_en": [
+        "waterfall",
+        "spring",
+        "puddle"
+      ],
+      "explanation_en": "Yes! A spring is groundwater flowing out of the ground.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "5·q1",
+      "match": {
+        "key_point": "5.3",
+        "score": 2,
+        "shared": [
+          "com"
+        ],
+        "candidates": [
+          {
+            "key_point": "5.3",
+            "score": 2
+          },
+          {
+            "key_point": "1.3",
+            "score": 1
+          },
+          {
+            "key_point": "2.2",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "5.2",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 5,
+      "cell": "q2",
+      "kind": "quiz",
+      "format": "fill_blank_bank",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Pick the missing word Water held deep in sand and rock is {1}.",
+      "question_match_en": "Water held deep in sand and rock is {1}.",
+      "answer_en": [
+        "groundwater"
+      ],
+      "labels_en": [
+        "sea water",
+        "groundwater",
+        "river water"
+      ],
+      "explanation_en": "Groundwater sits in gaps deep under the soil.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "5·q2",
+      "match": {
+        "key_point": "5.2",
+        "score": 5,
+        "shared": [
+          "deep",
+          "groundwater",
+          "sand",
+          "rock"
+        ],
+        "candidates": [
+          {
+            "key_point": "5.2",
+            "score": 5
+          },
+          {
+            "key_point": "5.3",
+            "score": 2
+          },
+          {
+            "key_point": "2.2",
+            "score": 2
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 5,
+      "cell": "q3",
+      "kind": "quiz",
+      "format": "multi_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which ones let rain soak in quickly?",
+      "answer_en": [
+        "sandy ground",
+        "pebbles"
+      ],
+      "labels_en": [
+        "sandy ground",
+        "clay ground",
+        "pebbles",
+        "solid rock"
+      ],
+      "explanation_en": "Water slips fast between big grains of sand and pebbles.",
+      "choice_count": 4,
+      "group_count": null,
+      "cell_id": "5·q3",
+      "match": {
+        "key_point": "5.1",
+        "score": 4,
+        "shared": [
+          "rain",
+          "soak",
+          "ground"
+        ],
+        "candidates": [
+          {
+            "key_point": "5.1",
+            "score": 4
+          },
+          {
+            "key_point": "4.2",
+            "score": 2
+          },
+          {
+            "key_point": "1.1",
+            "score": 1
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 5,
+      "cell": "q4",
+      "kind": "quiz",
+      "format": "order_sequence",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Follow a raindrop to the spring. Put it in order.",
+      "answer_en": [
+        "out at a spring",
+        "soaking into the soil",
+        "rain on the hill",
+        "deep in the sand"
+      ],
+      "labels_en": [
+        "out at a spring",
+        "soaking into the soil",
+        "rain on the hill",
+        "deep in the sand"
+      ],
+      "explanation_en": "Yes! It soaks down, creeps slowly, then flows out.",
+      "choice_count": 4,
+      "group_count": null,
+      "cell_id": "5·q4",
+      "match": {
+        "key_point": "5.1",
+        "score": 3,
+        "shared": [
+          "rain",
+          "soak"
+        ],
+        "candidates": [
+          {
+            "key_point": "5.1",
+            "score": 3
+          },
+          {
+            "key_point": "5.2",
+            "score": 3
+          },
+          {
+            "key_point": "1.1",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "hoà điểm: 5.1, 5.2",
+        "hint": {
+          "key_point": "5.2",
+          "score": 6,
+          "sure": true
+        }
+      }
+    },
+    {
+      "lesson": 5,
+      "cell": "q5",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "After weeks without rain, a spring can still flow.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Yes! Slow groundwater keeps feeding it for a long time.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "5·q5",
+      "match": {
+        "key_point": "5.1",
+        "score": 2,
+        "shared": [
+          "rain"
+        ],
+        "candidates": [
+          {
+            "key_point": "5.1",
+            "score": 2
+          },
+          {
+            "key_point": "5.2",
+            "score": 2
+          },
+          {
+            "key_point": "1.1",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "5.2",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 5,
+      "cell": "q6",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 3,
+      "recall_from": null,
+      "misconception": "groundwater_is_underground_lake",
+      "question_en": "Is Na right? This water comes from wet sand, not a hidden lake.",
+      "question_match_en": "This water comes from wet sand, not a hidden lake.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Most groundwater fills tiny gaps in sand and rock.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "5·q6",
+      "match": {
+        "key_point": "5.2",
+        "score": 2,
+        "shared": [
+          "sand"
+        ],
+        "candidates": [
+          {
+            "key_point": "5.2",
+            "score": 2
+          },
+          {
+            "key_point": "5.3",
+            "score": 2
+          },
+          {
+            "key_point": "1.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "5.2",
+          "score": 5,
+          "sure": true
+        }
+      }
+    },
+    {
+      "lesson": 6,
+      "cell": "w1",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "song-ho-va-vong-tuan-hoan-nuoc/nuoc-ngam",
+        "same_topic": true,
+        "lesson_n": 5
+      },
+      "misconception": null,
+      "question_en": "Rain that soaks into the ground is gone for good.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Rain that soaks in becomes groundwater. It comes back up at springs.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "6·w1",
+      "match": {
+        "key_point": "5.1",
+        "score": 4,
+        "shared": [
+          "rain",
+          "soak",
+          "ground"
+        ],
+        "candidates": [
+          {
+            "key_point": "5.1",
+            "score": 4
+          },
+          {
+            "key_point": "1.1",
+            "score": 1
+          },
+          {
+            "key_point": "4.2",
+            "score": 1
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 6,
+      "cell": "w2",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "nuoc-doi-dang/suong-may-va-giot-nuoc",
+        "same_topic": false,
+        "lesson_n": null
+      },
+      "misconception": null,
+      "question_en": "Clouds are tiny drops made from invisible water vapour.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Yes! Up high, water vapour condenses into tiny drops.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "6·w2",
+      "match": {
+        "key_point": null,
+        "score": 0,
+        "status": "outside",
+        "reason": "ôn chủ đề khác: nuoc-doi-dang/suong-may-va-giot-nuoc",
+        "shared": [],
+        "candidates": []
+      }
+    },
+    {
+      "lesson": 6,
+      "cell": "w3",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "thoi-tiet-va-thien-tai/lu-lut-va-han-han",
+        "same_topic": false,
+        "lesson_n": null
+      },
+      "misconception": null,
+      "question_en": "Rain in the mountains runs down rivers to other places.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Yes! Rivers carry mountain rain far away, to the sea.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "6·w3",
+      "match": {
+        "key_point": null,
+        "score": 0,
+        "status": "outside",
+        "reason": "ôn chủ đề khác: thoi-tiet-va-thien-tai/lu-lut-va-han-han",
+        "shared": [],
+        "candidates": []
+      }
+    },
+    {
+      "lesson": 6,
+      "cell": "play",
+      "kind": "play",
+      "format": "build_tray",
+      "dok": null,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Build a water cycle, one picture for each step",
+      "answer_en": [
+        "Sea or lake",
+        "Clouds",
+        "Rain, snow or hail",
+        "Rivers",
+        "No water"
+      ],
+      "labels_en": [
+        "Sea or lake",
+        "Clouds",
+        "Rain, snow or hail",
+        "Rivers",
+        "No water",
+        "Hail",
+        "Open sea",
+        "Stream",
+        "Cloud on a mountain",
+        "Dry sand dunes",
+        "Raindrops",
+        "Lake",
+        "Clouds over fields",
+        "River to the sea",
+        "Snow on pines"
+      ],
+      "explanation_en": "",
+      "choice_count": 10,
+      "group_count": 5,
+      "cell_id": "6·play",
+      "match": {
+        "key_point": "6.1",
+        "score": 5,
+        "shared": [
+          "water",
+          "sea",
+          "river",
+          "lak"
+        ],
+        "candidates": [
+          {
+            "key_point": "6.1",
+            "score": 5
+          },
+          {
+            "key_point": "6.2",
+            "score": 4
+          },
+          {
+            "key_point": "1.3",
+            "score": 4
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 6.1, 6.2"
+      }
+    },
+    {
+      "lesson": 6,
+      "cell": "q1",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Rain, snow and hail all fall from where?",
+      "answer_en": [
+        "clouds"
+      ],
+      "labels_en": [
+        "mountain tops",
+        "clouds",
+        "the sea"
+      ],
+      "explanation_en": "Yes! All three are water falling from clouds.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "6·q1",
+      "match": {
+        "key_point": "6.2",
+        "score": 5,
+        "shared": [
+          "cloud",
+          "rain",
+          "snow",
+          "fall"
+        ],
+        "candidates": [
+          {
+            "key_point": "6.2",
+            "score": 5
+          },
+          {
+            "key_point": "1.1",
+            "score": 2
+          },
+          {
+            "key_point": "2.1",
+            "score": 1
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 6,
+      "cell": "q2",
+      "kind": "quiz",
+      "format": "fill_blank_bank",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Pick the missing word Sea to sky and back again is the {1}.",
+      "question_match_en": "Sea to sky and back again is the {1}.",
+      "answer_en": [
+        "water cycle"
+      ],
+      "labels_en": [
+        "rainbow",
+        "water cycle",
+        "river mouth"
+      ],
+      "explanation_en": "The water cycle carries water round and round.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "6·q2",
+      "match": {
+        "key_point": "6.3",
+        "score": 5,
+        "shared": [
+          "water",
+          "back",
+          "sea",
+          "again"
+        ],
+        "candidates": [
+          {
+            "key_point": "6.3",
+            "score": 5
+          },
+          {
+            "key_point": "6.1",
+            "score": 3
+          },
+          {
+            "key_point": "1.3",
+            "score": 2
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 6,
+      "cell": "q3",
+      "kind": "quiz",
+      "format": "multi_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which ones are water as solid ice?",
+      "answer_en": [
+        "hail",
+        "snow",
+        "glacier"
+      ],
+      "labels_en": [
+        "hail",
+        "rain",
+        "snow",
+        "stream",
+        "glacier"
+      ],
+      "explanation_en": "Hail, snow and glaciers are all frozen water.",
+      "choice_count": 5,
+      "group_count": null,
+      "cell_id": "6·q3",
+      "match": {
+        "key_point": "6.1",
+        "score": 2,
+        "shared": [
+          "water"
+        ],
+        "candidates": [
+          {
+            "key_point": "6.1",
+            "score": 2
+          },
+          {
+            "key_point": "6.2",
+            "score": 2
+          },
+          {
+            "key_point": "6.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "6.1",
+          "score": 2,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 6,
+      "cell": "q4",
+      "kind": "quiz",
+      "format": "order_sequence",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Start at the sea. What comes next? Put them in order.",
+      "answer_en": [
+        "a river to the sea",
+        "clouds form",
+        "the sunny sea",
+        "rain and snow"
+      ],
+      "labels_en": [
+        "a river to the sea",
+        "clouds form",
+        "the sunny sea",
+        "rain and snow"
+      ],
+      "explanation_en": "Yes! Up as vapour, down as rain, back by river.",
+      "choice_count": 4,
+      "group_count": null,
+      "cell_id": "6·q4",
+      "match": {
+        "key_point": "6.2",
+        "score": 4,
+        "shared": [
+          "cloud",
+          "rain",
+          "snow"
+        ],
+        "candidates": [
+          {
+            "key_point": "6.2",
+            "score": 4
+          },
+          {
+            "key_point": "6.1",
+            "score": 3
+          },
+          {
+            "key_point": "1.1",
+            "score": 3
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 6.2, 6.1",
+        "hint": {
+          "key_point": "6.2",
+          "score": 5,
+          "sure": true
+        }
+      }
+    },
+    {
+      "lesson": 6,
+      "cell": "q5",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "On a freezing winter day, the water cycle stops.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Water still evaporates on cold days, just more slowly.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "6·q5",
+      "match": {
+        "key_point": "6.1",
+        "score": 2,
+        "shared": [
+          "water"
+        ],
+        "candidates": [
+          {
+            "key_point": "6.1",
+            "score": 2
+          },
+          {
+            "key_point": "6.3",
+            "score": 2
+          },
+          {
+            "key_point": "1.3",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "6.1",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 6,
+      "cell": "q6",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 3,
+      "recall_from": null,
+      "misconception": "rain_is_new_water",
+      "question_en": "Is Na right? This rain is new water. The clouds made it from nothing.",
+      "question_match_en": "This rain is new water. The clouds made it from nothing.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Rain is old water that evaporated and came back down.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "6·q6",
+      "match": {
+        "key_point": "6.2",
+        "score": 3,
+        "shared": [
+          "cloud",
+          "rain"
+        ],
+        "candidates": [
+          {
+            "key_point": "6.2",
+            "score": 3
+          },
+          {
+            "key_point": "6.1",
+            "score": 2
+          },
+          {
+            "key_point": "6.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 6.2, 6.1",
+        "hint": {
+          "key_point": "6.3",
+          "score": 4,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 7,
+      "cell": "w1",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "song-ho-va-vong-tuan-hoan-nuoc/vong-tuan-hoan-cua-nuoc",
+        "same_topic": true,
+        "lesson_n": 6
+      },
+      "misconception": null,
+      "question_en": "When the weather turns cold, puddles stop evaporating.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Puddles still evaporate on cold days, just more slowly.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "7·w1",
+      "match": {
+        "key_point": "6.1",
+        "score": 2,
+        "shared": [
+          "evaporat"
+        ],
+        "candidates": [
+          {
+            "key_point": "6.1",
+            "score": 2
+          },
+          {
+            "key_point": "6.2",
+            "score": 2
+          },
+          {
+            "key_point": "6.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "6.1",
+          "score": 2,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 7,
+      "cell": "w2",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "song-ho-va-vong-tuan-hoan-nuoc/song-bat-dau-tu-dau",
+        "same_topic": true,
+        "lesson_n": 1
+      },
+      "misconception": null,
+      "question_en": "River water comes from rain, melting snow and springs.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Yes! Rivers begin high up, then flow down to the sea.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "7·w2",
+      "match": {
+        "key_point": "1.1",
+        "score": 6,
+        "shared": [
+          "river",
+          "spring",
+          "melt",
+          "snow",
+          "rain"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.1",
+            "score": 6
+          },
+          {
+            "key_point": "1.3",
+            "score": 3
+          },
+          {
+            "key_point": "1.2",
+            "score": 2
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 7,
+      "cell": "w3",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "song-ho-va-vong-tuan-hoan-nuoc/nuoc-ngam",
+        "same_topic": true,
+        "lesson_n": 5
+      },
+      "misconception": null,
+      "question_en": "Most groundwater is a big lake inside a cave.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Most groundwater fills tiny gaps in sand and rock.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "7·w3",
+      "match": {
+        "key_point": "5.2",
+        "score": 2,
+        "shared": [
+          "groundwater"
+        ],
+        "candidates": [
+          {
+            "key_point": "5.2",
+            "score": 2
+          },
+          {
+            "key_point": "5.3",
+            "score": 2
+          },
+          {
+            "key_point": "1.2",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "5.2",
+          "score": 5,
+          "sure": true
+        }
+      }
+    },
+    {
+      "lesson": 7,
+      "cell": "play",
+      "kind": "play",
+      "format": "build_tray",
+      "dok": null,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Find living things for a pond",
+      "answer_en": [
+        "Water plants",
+        "Fish",
+        "Young in water",
+        "Sea life"
+      ],
+      "labels_en": [
+        "Water plants",
+        "Fish",
+        "Young in water",
+        "Sea life",
+        "Starfish",
+        "Lotus",
+        "Young dragonfly",
+        "Carp",
+        "Reef fish",
+        "Water lily",
+        "Tadpoles",
+        "Pond fish"
+      ],
+      "explanation_en": "",
+      "choice_count": 8,
+      "group_count": 4,
+      "cell_id": "7·play",
+      "match": {
+        "key_point": "7.1",
+        "score": 5,
+        "shared": [
+          "water",
+          "fish",
+          "plant",
+          "liv"
+        ],
+        "candidates": [
+          {
+            "key_point": "7.1",
+            "score": 5
+          },
+          {
+            "key_point": "7.2",
+            "score": 4
+          },
+          {
+            "key_point": "7.3",
+            "score": 4
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 7.1, 7.2"
+      }
+    },
+    {
+      "lesson": 7,
+      "cell": "q1",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which one lives in rivers and lakes?",
+      "answer_en": [
+        "carp"
+      ],
+      "labels_en": [
+        "sea turtle",
+        "carp",
+        "whale"
+      ],
+      "explanation_en": "Yes! Carp swim in rivers, lakes and ponds.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "7·q1",
+      "match": {
+        "key_point": "7.1",
+        "score": 4,
+        "shared": [
+          "river",
+          "lak",
+          "liv"
+        ],
+        "candidates": [
+          {
+            "key_point": "7.1",
+            "score": 4
+          },
+          {
+            "key_point": "7.2",
+            "score": 2
+          },
+          {
+            "key_point": "7.3",
+            "score": 2
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 7,
+      "cell": "q2",
+      "kind": "quiz",
+      "format": "fill_blank_bank",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Pick the missing word Fish in fast streams swim against the strong {1}.",
+      "question_match_en": "Fish in fast streams swim against the strong {1}.",
+      "answer_en": [
+        "current"
+      ],
+      "labels_en": [
+        "tide",
+        "current",
+        "wave"
+      ],
+      "explanation_en": "A current is water moving one way, like a push.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "7·q2",
+      "match": {
+        "key_point": "7.3",
+        "score": 3,
+        "shared": [
+          "fast",
+          "stream"
+        ],
+        "candidates": [
+          {
+            "key_point": "7.3",
+            "score": 3
+          },
+          {
+            "key_point": "7.1",
+            "score": 2
+          },
+          {
+            "key_point": "1.2",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 7.3, 7.1",
+        "hint": {
+          "key_point": "7.1",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 7,
+      "cell": "q3",
+      "kind": "quiz",
+      "format": "multi_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which places have fresh water?",
+      "answer_en": [
+        "pond"
+      ],
+      "labels_en": [
+        "tide pool",
+        "pond",
+        "open sea"
+      ],
+      "explanation_en": "Ponds hold fresh water. Tide pools and seas are salty.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "7·q3",
+      "match": {
+        "key_point": "7.1",
+        "score": 3,
+        "shared": [
+          "fresh",
+          "water"
+        ],
+        "candidates": [
+          {
+            "key_point": "7.1",
+            "score": 3
+          },
+          {
+            "key_point": "7.3",
+            "score": 2
+          },
+          {
+            "key_point": "1.3",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 7.1, 7.3",
+        "hint": {
+          "key_point": "7.1",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 7,
+      "cell": "q4",
+      "kind": "quiz",
+      "format": "picture_bar_chart",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Mai counted snails in three places. Where were most?",
+      "answer_en": [
+        "still pond"
+      ],
+      "labels_en": [
+        "fast stream",
+        "slow river",
+        "still pond",
+        "fast stream",
+        "slow river",
+        "still pond"
+      ],
+      "explanation_en": "Yes! Calm water suits many slow snails.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "7·q4",
+      "match": {
+        "key_point": "7.3",
+        "score": 3,
+        "shared": [
+          "still",
+          "pond"
+        ],
+        "candidates": [
+          {
+            "key_point": "7.3",
+            "score": 3
+          },
+          {
+            "key_point": "7.1",
+            "score": 2
+          },
+          {
+            "key_point": "2.1",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 7.3, 7.1",
+        "hint": {
+          "key_point": "7.1",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 7,
+      "cell": "q5",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Fish that cling to rocks often live in fast streams.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Yes! Clinging stops the current from washing them away.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "7·q5",
+      "match": {
+        "key_point": "7.3",
+        "score": 4,
+        "shared": [
+          "fast",
+          "stream",
+          "liv"
+        ],
+        "candidates": [
+          {
+            "key_point": "7.3",
+            "score": 4
+          },
+          {
+            "key_point": "7.1",
+            "score": 3
+          },
+          {
+            "key_point": "7.2",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 7.3, 7.1",
+        "hint": {
+          "key_point": "7.3",
+          "score": 4,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 7,
+      "cell": "q6",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 3,
+      "recall_from": null,
+      "misconception": "dragonflies_start_in_air",
+      "question_en": "Is Na right? I only ever see dragonflies flying. So they never live in water.",
+      "question_match_en": "I only ever see dragonflies flying. So they never live in water.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Young dragonflies live underwater before they can fly.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "7·q6",
+      "match": {
+        "key_point": "7.2",
+        "score": 4,
+        "shared": [
+          "dragonfly",
+          "liv",
+          "fly"
+        ],
+        "candidates": [
+          {
+            "key_point": "7.2",
+            "score": 4
+          },
+          {
+            "key_point": "7.1",
+            "score": 3
+          },
+          {
+            "key_point": "7.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 7.2, 7.1",
+        "hint": {
+          "key_point": "7.2",
+          "score": 6,
+          "sure": true
+        }
+      }
+    }
+  ],
+  "key_points": [
+    {
+      "id": "1.1",
+      "lesson": 1,
+      "index": 1,
+      "en": "Rivers begin high up, from springs, melting snow and rain.",
+      "asked": [
+        "1·q1",
+        "1·q3",
+        "7·w2"
+      ],
+      "asked_count": 3,
+      "max_dok": 2,
+      "play": [],
+      "maybe": [
+        "1·play",
+        "1·q2",
+        "1·q4",
+        "1·q5",
+        "5·q4",
+        "5·q5",
+        "6·q4"
+      ]
+    },
+    {
+      "id": "1.2",
+      "lesson": 1,
+      "index": 2,
+      "en": "Many small streams join together to make a big river.",
+      "asked": [
+        "2·w1"
+      ],
+      "asked_count": 1,
+      "max_dok": 1,
+      "play": [],
+      "maybe": [
+        "1·play",
+        "1·q2",
+        "1·q4",
+        "1·q5",
+        "3·q5",
+        "4·play",
+        "7·w3",
+        "7·q2"
+      ]
+    },
+    {
+      "id": "1.3",
+      "lesson": 1,
+      "index": 3,
+      "en": "River water always flows downhill. It ends in the sea or a lake.",
+      "asked": [
+        "1·q6",
+        "3·w3"
+      ],
+      "asked_count": 2,
+      "max_dok": 3,
+      "play": [],
+      "maybe": [
+        "1·play",
+        "1·q2",
+        "1·q4",
+        "1·q5",
+        "3·q4",
+        "4·play",
+        "4·q6",
+        "5·q1",
+        "5·q6",
+        "6·play",
+        "6·q5",
+        "7·q3"
+      ]
+    },
+    {
+      "id": "2.1",
+      "lesson": 2,
+      "index": 1,
+      "en": "A waterfall is where a river drops over a cliff.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [],
+      "maybe": [
+        "2·play",
+        "2·q1",
+        "3·q5",
+        "7·q4"
+      ]
+    },
+    {
+      "id": "2.2",
+      "lesson": 2,
+      "index": 2,
+      "en": "Water wears away soft rock faster than hard rock. That makes a step for a waterfall.",
+      "asked": [
+        "2·q3",
+        "2·q6",
+        "3·w1"
+      ],
+      "asked_count": 3,
+      "max_dok": 3,
+      "play": [],
+      "maybe": [
+        "2·play",
+        "2·q1",
+        "3·q4",
+        "5·q1"
+      ]
+    },
+    {
+      "id": "2.3",
+      "lesson": 2,
+      "index": 3,
+      "en": "Very, very slowly, a river cuts a deep canyon.",
+      "asked": [
+        "2·q2",
+        "2·q4",
+        "2·q5"
+      ],
+      "asked_count": 3,
+      "max_dok": 2,
+      "play": [],
+      "maybe": [
+        "2·play"
+      ]
+    },
+    {
+      "id": "3.1",
+      "lesson": 3,
+      "index": 1,
+      "en": "When a river slows, its sand and mud settle.",
+      "asked": [
+        "3·q2",
+        "4·w1"
+      ],
+      "asked_count": 2,
+      "max_dok": 1,
+      "play": [
+        "3·play"
+      ],
+      "maybe": [
+        "3·q4",
+        "3·q5",
+        "3·q6"
+      ]
+    },
+    {
+      "id": "3.2",
+      "lesson": 3,
+      "index": 2,
+      "en": "In the rainy season, a river spills over its banks. It leaves new silt on the plain.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [],
+      "maybe": [
+        "3·q6"
+      ]
+    },
+    {
+      "id": "3.3",
+      "lesson": 3,
+      "index": 3,
+      "en": "At the river mouth, silt builds a delta. The river splits into many branches.",
+      "asked": [
+        "3·q1",
+        "3·q3"
+      ],
+      "asked_count": 2,
+      "max_dok": 2,
+      "play": [],
+      "maybe": [
+        "3·q6"
+      ]
+    },
+    {
+      "id": "4.1",
+      "lesson": 4,
+      "index": 1,
+      "en": "A lake fills a low hollow in the land. Glaciers, volcanoes or rivers make the hollow.",
+      "asked": [
+        "4·q3",
+        "4·q5"
+      ],
+      "asked_count": 2,
+      "max_dok": 2,
+      "play": [],
+      "maybe": [
+        "4·play",
+        "4·q6"
+      ]
+    },
+    {
+      "id": "4.2",
+      "lesson": 4,
+      "index": 2,
+      "en": "A wetland soaks up water like a sponge. Then it lets the water out slowly.",
+      "asked": [
+        "4·q2",
+        "4·q4",
+        "5·w1"
+      ],
+      "asked_count": 3,
+      "max_dok": 2,
+      "play": [],
+      "maybe": [
+        "4·q6"
+      ]
+    },
+    {
+      "id": "4.3",
+      "lesson": 4,
+      "index": 3,
+      "en": "Migrating birds stop at wetlands to rest and feed.",
+      "asked": [
+        "4·q1"
+      ],
+      "asked_count": 1,
+      "max_dok": 1,
+      "play": [],
+      "maybe": []
+    },
+    {
+      "id": "5.1",
+      "lesson": 5,
+      "index": 1,
+      "en": "Rain soaks into the ground, down through tiny gaps.",
+      "asked": [
+        "5·q3",
+        "6·w1"
+      ],
+      "asked_count": 2,
+      "max_dok": 2,
+      "play": [],
+      "maybe": [
+        "5·q4",
+        "5·q5"
+      ]
+    },
+    {
+      "id": "5.2",
+      "lesson": 5,
+      "index": 2,
+      "en": "Deep down, groundwater fills layers of sand and rock. It flows very slowly.",
+      "asked": [
+        "5·q2"
+      ],
+      "asked_count": 1,
+      "max_dok": 1,
+      "play": [],
+      "maybe": [
+        "5·q1",
+        "5·q4",
+        "5·q5",
+        "5·q6",
+        "7·w3"
+      ]
+    },
+    {
+      "id": "5.3",
+      "lesson": 5,
+      "index": 3,
+      "en": "Groundwater comes back up as springs, streams and oases.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [
+        "5·play"
+      ],
+      "maybe": [
+        "5·q1",
+        "5·q6",
+        "7·w3"
+      ]
+    },
+    {
+      "id": "6.1",
+      "lesson": 6,
+      "index": 1,
+      "en": "The sun evaporates water from seas, rivers, lakes and land.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [],
+      "maybe": [
+        "6·play",
+        "6·q3",
+        "6·q4",
+        "6·q5",
+        "6·q6",
+        "7·w1"
+      ]
+    },
+    {
+      "id": "6.2",
+      "lesson": 6,
+      "index": 2,
+      "en": "In the cold air up high, vapour condenses into clouds. Rain and snow fall.",
+      "asked": [
+        "6·q1"
+      ],
+      "asked_count": 1,
+      "max_dok": 1,
+      "play": [],
+      "maybe": [
+        "6·play",
+        "6·q3",
+        "6·q4",
+        "6·q6",
+        "7·w1"
+      ]
+    },
+    {
+      "id": "6.3",
+      "lesson": 6,
+      "index": 3,
+      "en": "Water flows back to the sea, then evaporates again. It goes round forever.",
+      "asked": [
+        "6·q2"
+      ],
+      "asked_count": 1,
+      "max_dok": 1,
+      "play": [],
+      "maybe": [
+        "6·q3",
+        "6·q5",
+        "6·q6",
+        "7·w1"
+      ]
+    },
+    {
+      "id": "7.1",
+      "lesson": 7,
+      "index": 1,
+      "en": "Rivers and lakes are fresh water. Fish, shrimps, snails and plants live there.",
+      "asked": [
+        "7·q1"
+      ],
+      "asked_count": 1,
+      "max_dok": 1,
+      "play": [],
+      "maybe": [
+        "7·play",
+        "7·q2",
+        "7·q3",
+        "7·q4",
+        "7·q5",
+        "7·q6"
+      ]
+    },
+    {
+      "id": "7.2",
+      "lesson": 7,
+      "index": 2,
+      "en": "Young frogs and dragonflies live underwater. Later, frogs hop out and dragonflies fly.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [],
+      "maybe": [
+        "7·play",
+        "7·q5",
+        "7·q6"
+      ]
+    },
+    {
+      "id": "7.3",
+      "lesson": 7,
+      "index": 3,
+      "en": "Fast streams and still ponds have different living things.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [],
+      "maybe": [
+        "7·play",
+        "7·q2",
+        "7·q3",
+        "7·q4",
+        "7·q5",
+        "7·q6"
+      ]
+    }
+  ],
+  "core_words": [
+    {
+      "lesson": 1,
+      "key": "source",
+      "term": "source",
+      "tested_in": [
+        "q2",
+        "q4"
+      ],
+      "in_question": [],
+      "reviewed_in": [],
+      "last_lesson": false
+    },
+    {
+      "lesson": 1,
+      "key": "stream",
+      "term": "stream",
+      "tested_in": [
+        "q4"
+      ],
+      "in_question": [
+        "q5"
+      ],
+      "reviewed_in": [
+        {
+          "lesson": 2,
+          "cell": "w1"
+        },
+        {
+          "lesson": 2,
+          "cell": "q1"
+        },
+        {
+          "lesson": 3,
+          "cell": "q5"
+        },
+        {
+          "lesson": 4,
+          "cell": "q4"
+        },
+        {
+          "lesson": 6,
+          "cell": "q3"
+        },
+        {
+          "lesson": 7,
+          "cell": "q2"
+        },
+        {
+          "lesson": 7,
+          "cell": "q4"
+        },
+        {
+          "lesson": 7,
+          "cell": "q5"
+        }
+      ],
+      "last_lesson": false
+    },
+    {
+      "lesson": 1,
+      "key": "downhill",
+      "term": "downhill",
+      "tested_in": [],
+      "in_question": [],
+      "reviewed_in": [
+        {
+          "lesson": 3,
+          "cell": "w3"
+        },
+        {
+          "lesson": 4,
+          "cell": "w3"
+        }
+      ],
+      "last_lesson": false
+    },
+    {
+      "lesson": 2,
+      "key": "waterfall",
+      "term": "waterfall",
+      "tested_in": [],
+      "in_question": [
+        "q1"
+      ],
+      "reviewed_in": [
+        {
+          "lesson": 4,
+          "cell": "q2"
+        },
+        {
+          "lesson": 5,
+          "cell": "q1"
+        }
+      ],
+      "last_lesson": false
+    },
+    {
+      "lesson": 2,
+      "key": "canyon",
+      "term": "canyon",
+      "tested_in": [
+        "q2",
+        "q4"
+      ],
+      "in_question": [
+        "q5"
+      ],
+      "reviewed_in": [
+        {
+          "lesson": 3,
+          "cell": "q3"
+        }
+      ],
+      "last_lesson": false
+    },
+    {
+      "lesson": 2,
+      "key": "cliff",
+      "term": "cliff",
+      "tested_in": [],
+      "in_question": [],
+      "reviewed_in": [],
+      "last_lesson": false
+    },
+    {
+      "lesson": 3,
+      "key": "delta",
+      "term": "delta",
+      "tested_in": [
+        "q3"
+      ],
+      "in_question": [
+        "q1"
+      ],
+      "reviewed_in": [],
+      "last_lesson": false
+    },
+    {
+      "lesson": 3,
+      "key": "silt",
+      "term": "silt",
+      "tested_in": [
+        "q1"
+      ],
+      "in_question": [],
+      "reviewed_in": [],
+      "last_lesson": false
+    },
+    {
+      "lesson": 3,
+      "key": "settle",
+      "term": "settle",
+      "tested_in": [
+        "q2"
+      ],
+      "in_question": [],
+      "reviewed_in": [
+        {
+          "lesson": 4,
+          "cell": "w1"
+        }
+      ],
+      "last_lesson": false
+    },
+    {
+      "lesson": 4,
+      "key": "wetland",
+      "term": "wetland",
+      "tested_in": [
+        "q1",
+        "q2"
+      ],
+      "in_question": [
+        "q4"
+      ],
+      "reviewed_in": [
+        {
+          "lesson": 5,
+          "cell": "w1"
+        }
+      ],
+      "last_lesson": false
+    },
+    {
+      "lesson": 4,
+      "key": "pond",
+      "term": "pond",
+      "tested_in": [],
+      "in_question": [],
+      "reviewed_in": [
+        {
+          "lesson": 7,
+          "cell": "q3"
+        },
+        {
+          "lesson": 7,
+          "cell": "q4"
+        }
+      ],
+      "last_lesson": false
+    },
+    {
+      "lesson": 4,
+      "key": "migrate",
+      "term": "migrate",
+      "tested_in": [],
+      "in_question": [
+        "q1"
+      ],
+      "reviewed_in": [],
+      "last_lesson": false
+    },
+    {
+      "lesson": 5,
+      "key": "groundwater",
+      "term": "groundwater",
+      "tested_in": [
+        "q2"
+      ],
+      "in_question": [],
+      "reviewed_in": [
+        {
+          "lesson": 7,
+          "cell": "w3"
+        }
+      ],
+      "last_lesson": false
+    },
+    {
+      "lesson": 5,
+      "key": "soak",
+      "term": "soak",
+      "tested_in": [
+        "q4"
+      ],
+      "in_question": [
+        "q3"
+      ],
+      "reviewed_in": [
+        {
+          "lesson": 6,
+          "cell": "w1"
+        }
+      ],
+      "last_lesson": false
+    },
+    {
+      "lesson": 5,
+      "key": "spring",
+      "term": "spring",
+      "tested_in": [
+        "q1",
+        "q4"
+      ],
+      "in_question": [
+        "q5"
+      ],
+      "reviewed_in": [],
+      "last_lesson": false
+    },
+    {
+      "lesson": 6,
+      "key": "water_cycle",
+      "term": "water cycle",
+      "tested_in": [
+        "q2"
+      ],
+      "in_question": [
+        "q5"
+      ],
+      "reviewed_in": [],
+      "last_lesson": false
+    },
+    {
+      "lesson": 6,
+      "key": "evaporate",
+      "term": "evaporate",
+      "tested_in": [],
+      "in_question": [],
+      "reviewed_in": [
+        {
+          "lesson": 7,
+          "cell": "w1"
+        }
+      ],
+      "last_lesson": false
+    },
+    {
+      "lesson": 6,
+      "key": "condense",
+      "term": "condense",
+      "tested_in": [],
+      "in_question": [],
+      "reviewed_in": [],
+      "last_lesson": false
+    },
+    {
+      "lesson": 7,
+      "key": "freshwater",
+      "term": "freshwater",
+      "tested_in": [],
+      "in_question": [
+        "q3"
+      ],
+      "reviewed_in": [],
+      "last_lesson": true
+    },
+    {
+      "lesson": 7,
+      "key": "dragonfly",
+      "term": "dragonfly",
+      "tested_in": [],
+      "in_question": [
+        "q6"
+      ],
+      "reviewed_in": [],
+      "last_lesson": true
+    },
+    {
+      "lesson": 7,
+      "key": "current",
+      "term": "current",
+      "tested_in": [
+        "q2"
+      ],
+      "in_question": [],
+      "reviewed_in": [],
+      "last_lesson": true
+    }
+  ],
+  "extra_words": [
+    {
+      "lesson": 1,
+      "key": "river_mouth",
+      "term": "river mouth"
+    },
+    {
+      "lesson": 1,
+      "key": "spring",
+      "term": "spring"
+    },
+    {
+      "lesson": 2,
+      "key": "wear_away",
+      "term": "wear away"
+    },
+    {
+      "lesson": 3,
+      "key": "plain",
+      "term": "plain"
+    },
+    {
+      "lesson": 4,
+      "key": "marsh",
+      "term": "marsh"
+    },
+    {
+      "lesson": 5,
+      "key": "oasis",
+      "term": "oasis"
+    },
+    {
+      "lesson": 5,
+      "key": "well",
+      "term": "well"
+    },
+    {
+      "lesson": 6,
+      "key": "hail",
+      "term": "hail"
+    },
+    {
+      "lesson": 6,
+      "key": "snow",
+      "term": "snow"
+    },
+    {
+      "lesson": 7,
+      "key": "tadpole",
+      "term": "tadpole"
+    },
+    {
+      "lesson": 7,
+      "key": "otter",
+      "term": "otter"
+    }
+  ],
+  "template": {
+    "lessons": [
+      {
+        "lesson": 1,
+        "quiz_formats": [
+          "single_choice",
+          "fill_blank_bank",
+          "multi_choice",
+          "order_sequence",
+          "true_false",
+          "true_false"
+        ],
+        "warmup_formats": [
+          "true_false",
+          "true_false",
+          "true_false"
+        ],
+        "warmup_distinct": 1,
+        "play": "build_tray",
+        "play_groups": 3,
+        "play_items": 6,
+        "q5_format": "true_false",
+        "q5_choices": 2,
+        "tier": 1,
+        "tier_source": "estimated",
+        "tier_play": null,
+        "tier_q5": 1
+      },
+      {
+        "lesson": 2,
+        "quiz_formats": [
+          "single_choice",
+          "fill_blank_bank",
+          "single_choice",
+          "order_sequence",
+          "true_false",
+          "true_false"
+        ],
+        "warmup_formats": [
+          "true_false",
+          "true_false",
+          "true_false"
+        ],
+        "warmup_distinct": 1,
+        "play": "build_tray",
+        "play_groups": 3,
+        "play_items": 6,
+        "q5_format": "true_false",
+        "q5_choices": 2,
+        "tier": 1,
+        "tier_source": "estimated",
+        "tier_play": null,
+        "tier_q5": 1
+      },
+      {
+        "lesson": 3,
+        "quiz_formats": [
+          "single_choice",
+          "fill_blank_bank",
+          "multi_choice",
+          "order_sequence",
+          "true_false",
+          "true_false"
+        ],
+        "warmup_formats": [
+          "true_false",
+          "true_false",
+          "true_false"
+        ],
+        "warmup_distinct": 1,
+        "play": "build_tray",
+        "play_groups": 3,
+        "play_items": 6,
+        "q5_format": "true_false",
+        "q5_choices": 2,
+        "tier": 1,
+        "tier_source": "estimated",
+        "tier_play": null,
+        "tier_q5": 1
+      },
+      {
+        "lesson": 4,
+        "quiz_formats": [
+          "single_choice",
+          "fill_blank_bank",
+          "multi_choice",
+          "order_sequence",
+          "true_false",
+          "true_false"
+        ],
+        "warmup_formats": [
+          "true_false",
+          "true_false",
+          "true_false"
+        ],
+        "warmup_distinct": 1,
+        "play": "build_tray",
+        "play_groups": 4,
+        "play_items": 6,
+        "q5_format": "true_false",
+        "q5_choices": 2,
+        "tier": 1,
+        "tier_source": "estimated",
+        "tier_play": null,
+        "tier_q5": 1
+      },
+      {
+        "lesson": 5,
+        "quiz_formats": [
+          "single_choice",
+          "fill_blank_bank",
+          "multi_choice",
+          "order_sequence",
+          "true_false",
+          "true_false"
+        ],
+        "warmup_formats": [
+          "true_false",
+          "true_false",
+          "true_false"
+        ],
+        "warmup_distinct": 1,
+        "play": "build_tray",
+        "play_groups": 3,
+        "play_items": 6,
+        "q5_format": "true_false",
+        "q5_choices": 2,
+        "tier": 1,
+        "tier_source": "estimated",
+        "tier_play": null,
+        "tier_q5": 1
+      },
+      {
+        "lesson": 6,
+        "quiz_formats": [
+          "single_choice",
+          "fill_blank_bank",
+          "multi_choice",
+          "order_sequence",
+          "true_false",
+          "true_false"
+        ],
+        "warmup_formats": [
+          "true_false",
+          "true_false",
+          "true_false"
+        ],
+        "warmup_distinct": 1,
+        "play": "build_tray",
+        "play_groups": 5,
+        "play_items": 10,
+        "q5_format": "true_false",
+        "q5_choices": 2,
+        "tier": 1,
+        "tier_source": "estimated",
+        "tier_play": null,
+        "tier_q5": 1
+      },
+      {
+        "lesson": 7,
+        "quiz_formats": [
+          "single_choice",
+          "fill_blank_bank",
+          "multi_choice",
+          "picture_bar_chart",
+          "true_false",
+          "true_false"
+        ],
+        "warmup_formats": [
+          "true_false",
+          "true_false",
+          "true_false"
+        ],
+        "warmup_distinct": 1,
+        "play": "build_tray",
+        "play_groups": 4,
+        "play_items": 8,
+        "q5_format": "true_false",
+        "q5_choices": 2,
+        "tier": 1,
+        "tier_source": "estimated",
+        "tier_play": null,
+        "tier_q5": 1
+      }
+    ],
+    "allowed_formats": [
+      "single_choice",
+      "multi_choice",
+      "true_false",
+      "fill_blank_bank",
+      "order_sequence",
+      "picture_bar_chart"
+    ],
+    "unused_formats": [],
+    "same_sequence_pairs": [
+      [
+        3,
+        4
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        5,
+        6
+      ]
+    ],
+    "play_types": [
+      "build_tray"
+    ],
+    "same_play_pairs": [
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        6,
+        7
+      ]
+    ],
+    "warmup_single_format_lessons": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "tier_source": "estimated",
+    "tier_drops": [],
+    "tier_trend": "phẳng"
+  },
+  "warnings": [
+    {
+      "code": "lp_dok1_only",
+      "key_point": "1.2",
+      "lesson": 1,
+      "message": "ý 1.2 chỉ được hỏi ở DOK 1 (2·w1) (có thể thêm: 1·play, 1·q2, 1·q4, 1·q5, 3·q5, 4·play, 7·w3, 7·q2 [?])"
+    },
+    {
+      "code": "lp_unasked",
+      "key_point": "2.1",
+      "lesson": 2,
+      "message": "ý 2.1 không được câu nào hỏi (có thể: 2·play, 2·q1, 3·q5, 7·q4 [?]): \"A waterfall is where a river drops over a cliff.\""
+    },
+    {
+      "code": "lp_dok1_only",
+      "key_point": "3.1",
+      "lesson": 3,
+      "message": "ý 3.1 chỉ được hỏi ở DOK 1 (3·q2, 4·w1) (có thể thêm: 3·q4, 3·q5, 3·q6 [?])"
+    },
+    {
+      "code": "lp_unasked",
+      "key_point": "3.2",
+      "lesson": 3,
+      "message": "ý 3.2 không được câu nào hỏi (có thể: 3·q6 [?]): \"In the rainy season, a river spills over its banks. It leaves new silt on the plain.\""
+    },
+    {
+      "code": "lp_dok1_only",
+      "key_point": "4.3",
+      "lesson": 4,
+      "message": "ý 4.3 chỉ được hỏi ở DOK 1 (4·q1)"
+    },
+    {
+      "code": "lp_dok1_only",
+      "key_point": "5.2",
+      "lesson": 5,
+      "message": "ý 5.2 chỉ được hỏi ở DOK 1 (5·q2) (có thể thêm: 5·q1, 5·q4, 5·q5, 5·q6, 7·w3 [?])"
+    },
+    {
+      "code": "lp_unasked",
+      "key_point": "5.3",
+      "lesson": 5,
+      "message": "ý 5.3 không được câu nào hỏi (có thể: 5·q1, 5·q6, 7·w3 [?]): \"Groundwater comes back up as springs, streams and oases.\""
+    },
+    {
+      "code": "lp_unasked",
+      "key_point": "6.1",
+      "lesson": 6,
+      "message": "ý 6.1 không được câu nào hỏi (có thể: 6·play, 6·q3, 6·q4, 6·q5, 6·q6, 7·w1 [?]): \"The sun evaporates water from seas, rivers, lakes and land.\""
+    },
+    {
+      "code": "lp_dok1_only",
+      "key_point": "6.2",
+      "lesson": 6,
+      "message": "ý 6.2 chỉ được hỏi ở DOK 1 (6·q1) (có thể thêm: 6·play, 6·q3, 6·q4, 6·q6, 7·w1 [?])"
+    },
+    {
+      "code": "lp_dok1_only",
+      "key_point": "6.3",
+      "lesson": 6,
+      "message": "ý 6.3 chỉ được hỏi ở DOK 1 (6·q2) (có thể thêm: 6·q3, 6·q5, 6·q6, 7·w1 [?])"
+    },
+    {
+      "code": "lp_dok1_only",
+      "key_point": "7.1",
+      "lesson": 7,
+      "message": "ý 7.1 chỉ được hỏi ở DOK 1 (7·q1) (có thể thêm: 7·play, 7·q2, 7·q3, 7·q4, 7·q5, 7·q6 [?])"
+    },
+    {
+      "code": "lp_unasked",
+      "key_point": "7.2",
+      "lesson": 7,
+      "message": "ý 7.2 không được câu nào hỏi (có thể: 7·play, 7·q5, 7·q6 [?]): \"Young frogs and dragonflies live underwater. Later, frogs hop out and dragonflies fly.\""
+    },
+    {
+      "code": "lp_unasked",
+      "key_point": "7.3",
+      "lesson": 7,
+      "message": "ý 7.3 không được câu nào hỏi (có thể: 7·play, 7·q2, 7·q3, 7·q4, 7·q5, 7·q6 [?]): \"Fast streams and still ponds have different living things.\""
+    },
+    {
+      "code": "word_not_reviewed",
+      "lesson": 1,
+      "word": "source",
+      "message": "từ core \"source\" (bài 1) không được ôn ở bài sau"
+    },
+    {
+      "code": "word_untested",
+      "lesson": 1,
+      "word": "downhill",
+      "message": "từ core \"downhill\" (bài 1) không được kiểm ở bài 1"
+    },
+    {
+      "code": "word_untested",
+      "lesson": 2,
+      "word": "waterfall",
+      "message": "từ core \"waterfall\" (bài 2) không được kiểm ở bài 2 (chỉ có trong câu hỏi q1)"
+    },
+    {
+      "code": "word_untested",
+      "lesson": 2,
+      "word": "cliff",
+      "message": "từ core \"cliff\" (bài 2) không được kiểm ở bài 2"
+    },
+    {
+      "code": "word_not_reviewed",
+      "lesson": 2,
+      "word": "cliff",
+      "message": "từ core \"cliff\" (bài 2) không được ôn ở bài sau"
+    },
+    {
+      "code": "word_not_reviewed",
+      "lesson": 3,
+      "word": "delta",
+      "message": "từ core \"delta\" (bài 3) không được ôn ở bài sau"
+    },
+    {
+      "code": "word_not_reviewed",
+      "lesson": 3,
+      "word": "silt",
+      "message": "từ core \"silt\" (bài 3) không được ôn ở bài sau"
+    },
+    {
+      "code": "word_untested",
+      "lesson": 4,
+      "word": "pond",
+      "message": "từ core \"pond\" (bài 4) không được kiểm ở bài 4"
+    },
+    {
+      "code": "word_untested",
+      "lesson": 4,
+      "word": "migrate",
+      "message": "từ core \"migrate\" (bài 4) không được kiểm ở bài 4 (chỉ có trong câu hỏi q1)"
+    },
+    {
+      "code": "word_not_reviewed",
+      "lesson": 4,
+      "word": "migrate",
+      "message": "từ core \"migrate\" (bài 4) không được ôn ở bài sau"
+    },
+    {
+      "code": "word_not_reviewed",
+      "lesson": 5,
+      "word": "spring",
+      "message": "từ core \"spring\" (bài 5) không được ôn ở bài sau"
+    },
+    {
+      "code": "word_not_reviewed",
+      "lesson": 6,
+      "word": "water cycle",
+      "message": "từ core \"water cycle\" (bài 6) không được ôn ở bài sau"
+    },
+    {
+      "code": "word_untested",
+      "lesson": 6,
+      "word": "evaporate",
+      "message": "từ core \"evaporate\" (bài 6) không được kiểm ở bài 6"
+    },
+    {
+      "code": "word_untested",
+      "lesson": 6,
+      "word": "condense",
+      "message": "từ core \"condense\" (bài 6) không được kiểm ở bài 6"
+    },
+    {
+      "code": "word_not_reviewed",
+      "lesson": 6,
+      "word": "condense",
+      "message": "từ core \"condense\" (bài 6) không được ôn ở bài sau"
+    },
+    {
+      "code": "word_untested",
+      "lesson": 7,
+      "word": "freshwater",
+      "message": "từ core \"freshwater\" (bài 7) không được kiểm ở bài 7 (chỉ có trong câu hỏi q3)"
+    },
+    {
+      "code": "word_untested",
+      "lesson": 7,
+      "word": "dragonfly",
+      "message": "từ core \"dragonfly\" (bài 7) không được kiểm ở bài 7 (chỉ có trong câu hỏi q6)"
+    },
+    {
+      "code": "topic_quiz_same_sequence",
+      "lesson": 4,
+      "message": "bài 3 và bài 4 cùng dãy format SC · FB · MC · OS · TF · TF (R3)"
+    },
+    {
+      "code": "topic_quiz_same_sequence",
+      "lesson": 5,
+      "message": "bài 4 và bài 5 cùng dãy format SC · FB · MC · OS · TF · TF (R3)"
+    },
+    {
+      "code": "topic_quiz_same_sequence",
+      "lesson": 6,
+      "message": "bài 5 và bài 6 cùng dãy format SC · FB · MC · OS · TF · TF (R3)"
+    },
+    {
+      "code": "topic_play_repeat",
+      "lesson": 2,
+      "message": "bài 1 và bài 2 cùng dạng Chơi build_tray (R2)"
+    },
+    {
+      "code": "topic_play_repeat",
+      "lesson": 3,
+      "message": "bài 2 và bài 3 cùng dạng Chơi build_tray (R2)"
+    },
+    {
+      "code": "topic_play_repeat",
+      "lesson": 4,
+      "message": "bài 3 và bài 4 cùng dạng Chơi build_tray (R2)"
+    },
+    {
+      "code": "topic_play_repeat",
+      "lesson": 5,
+      "message": "bài 4 và bài 5 cùng dạng Chơi build_tray (R2)"
+    },
+    {
+      "code": "topic_play_repeat",
+      "lesson": 6,
+      "message": "bài 5 và bài 6 cùng dạng Chơi build_tray (R2)"
+    },
+    {
+      "code": "topic_play_repeat",
+      "lesson": 7,
+      "message": "bài 6 và bài 7 cùng dạng Chơi build_tray (R2)"
+    },
+    {
+      "code": "play_legacy_tray",
+      "message": "7 bài Chơi còn là khay cũ (build_tray, chờ SK-079): bài 1, 2, 3, 4, 5, 6, 7"
+    },
+    {
+      "code": "warmup_same_format",
+      "lesson": 1,
+      "message": "bài 1: Khởi động chỉ một dạng (TF) (R5)"
+    },
+    {
+      "code": "warmup_same_format",
+      "lesson": 2,
+      "message": "bài 2: Khởi động chỉ một dạng (TF) (R5)"
+    },
+    {
+      "code": "warmup_same_format",
+      "lesson": 3,
+      "message": "bài 3: Khởi động chỉ một dạng (TF) (R5)"
+    },
+    {
+      "code": "warmup_same_format",
+      "lesson": 4,
+      "message": "bài 4: Khởi động chỉ một dạng (TF) (R5)"
+    },
+    {
+      "code": "warmup_same_format",
+      "lesson": 5,
+      "message": "bài 5: Khởi động chỉ một dạng (TF) (R5)"
+    },
+    {
+      "code": "warmup_same_format",
+      "lesson": 6,
+      "message": "bài 6: Khởi động chỉ một dạng (TF) (R5)"
+    },
+    {
+      "code": "warmup_same_format",
+      "lesson": 7,
+      "message": "bài 7: Khởi động chỉ một dạng (TF) (R5)"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 1,
+      "cell": "play",
+      "message": "1·play: không chắc ý chính nào (hoà điểm: 1.1, 1.3) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 1,
+      "cell": "q2",
+      "message": "1·q2: không chắc ý chính nào (cách ý kế dưới 2 điểm: 1.1, 1.2) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 1,
+      "cell": "q4",
+      "message": "1·q4: không chắc ý chính nào (cách ý kế dưới 2 điểm: 1.2, 1.3) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 1,
+      "cell": "q5",
+      "message": "1·q5: không chắc ý chính nào (hoà điểm: 1.2, 1.3) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 2,
+      "cell": "play",
+      "message": "2·play: không chắc ý chính nào (hoà điểm: 2.1, 2.3) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 2,
+      "cell": "q1",
+      "message": "2·q1: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 3,
+      "cell": "q4",
+      "message": "3·q4: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 3,
+      "cell": "q5",
+      "message": "3·q5: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 3,
+      "cell": "q6",
+      "message": "3·q6: không chắc ý chính nào (hoà điểm: 3.2, 3.3) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 4,
+      "cell": "play",
+      "message": "4·play: không chắc ý chính nào (cách ý kế dưới 2 điểm: 4.1, 1.3) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 4,
+      "cell": "q6",
+      "message": "4·q6: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 5,
+      "cell": "q1",
+      "message": "5·q1: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 5,
+      "cell": "q4",
+      "message": "5·q4: không chắc ý chính nào (hoà điểm: 5.1, 5.2) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 5,
+      "cell": "q5",
+      "message": "5·q5: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 5,
+      "cell": "q6",
+      "message": "5·q6: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 6,
+      "cell": "play",
+      "message": "6·play: không chắc ý chính nào (cách ý kế dưới 2 điểm: 6.1, 6.2) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 6,
+      "cell": "q3",
+      "message": "6·q3: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 6,
+      "cell": "q4",
+      "message": "6·q4: không chắc ý chính nào (cách ý kế dưới 2 điểm: 6.2, 6.1) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 6,
+      "cell": "q5",
+      "message": "6·q5: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 6,
+      "cell": "q6",
+      "message": "6·q6: không chắc ý chính nào (cách ý kế dưới 2 điểm: 6.2, 6.1) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 7,
+      "cell": "w1",
+      "message": "7·w1: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 7,
+      "cell": "w3",
+      "message": "7·w3: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 7,
+      "cell": "play",
+      "message": "7·play: không chắc ý chính nào (cách ý kế dưới 2 điểm: 7.1, 7.2) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 7,
+      "cell": "q2",
+      "message": "7·q2: không chắc ý chính nào (cách ý kế dưới 2 điểm: 7.3, 7.1) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 7,
+      "cell": "q3",
+      "message": "7·q3: không chắc ý chính nào (cách ý kế dưới 2 điểm: 7.1, 7.3) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 7,
+      "cell": "q4",
+      "message": "7·q4: không chắc ý chính nào (cách ý kế dưới 2 điểm: 7.3, 7.1) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 7,
+      "cell": "q5",
+      "message": "7·q5: không chắc ý chính nào (cách ý kế dưới 2 điểm: 7.3, 7.1) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 7,
+      "cell": "q6",
+      "message": "7·q6: không chắc ý chính nào (cách ý kế dưới 2 điểm: 7.2, 7.1) [?]"
+    }
+  ],
+  "counts": {
+    "lessons": 7,
+    "key_points": 21,
+    "key_points_unasked": 6,
+    "key_points_dok1_only": 7,
+    "key_points_over_asked": 0,
+    "core_words": 21,
+    "core_untested": 9,
+    "core_untested_in_question": 4,
+    "core_not_reviewed": 8,
+    "same_sequence_pairs": 3,
+    "play_types": 1,
+    "same_play_pairs": 6,
+    "legacy_tray_lessons": 7,
+    "warmup_single_format_lessons": 7,
+    "tier_trend": "phẳng",
+    "unsure_cells": 28,
+    "cells": 70
+  }
+}

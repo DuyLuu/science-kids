@@ -1,0 +1,3945 @@
+{
+  "format": "quiz-audit/1",
+  "generated_at": "2026-11-29 02:07",
+  "command": "quiz audit --all",
+  "topic": {
+    "slug": "khung-long",
+    "dir": "content/discoverer/khung-long",
+    "file": "content/discoverer/khung-long/_topic.md",
+    "title_en": "Dinosaurs and Earth long ago",
+    "age_group": "discoverer",
+    "archived": false
+  },
+  "lessons": [
+    {
+      "n": 1,
+      "file": "01-trai-dat-rat-lau-ve-truoc.md",
+      "slug": "trai-dat-rat-lau-ve-truoc",
+      "title_en": "Earth long, long ago",
+      "key_points": [
+        "Long ago, Earth looked very different.",
+        "Dinosaurs lived on Earth for millions of years.",
+        "People came much later, long after the dinosaurs."
+      ],
+      "vocab": [
+        {
+          "key": "dinosaur",
+          "tier": "core",
+          "term_en": "dinosaur"
+        },
+        {
+          "key": "million",
+          "tier": "core",
+          "term_en": "million"
+        },
+        {
+          "key": "timeline",
+          "tier": "core",
+          "term_en": "timeline"
+        },
+        {
+          "key": "fern",
+          "tier": "extra",
+          "term_en": "fern"
+        },
+        {
+          "key": "long_ago",
+          "tier": "extra",
+          "term_en": "long ago"
+        }
+      ],
+      "cells": [
+        "w1",
+        "w2",
+        "play",
+        "q1",
+        "q2",
+        "q3",
+        "q4",
+        "q5",
+        "q6"
+      ]
+    },
+    {
+      "n": 2,
+      "file": "02-khung-long-la-gi.md",
+      "slug": "khung-long-la-gi",
+      "title_en": "What were dinosaurs?",
+      "key_points": [
+        "There were many kinds of dinosaurs, big and small.",
+        "Dinosaurs were land reptiles with legs straight under their body.",
+        "Flying reptiles and sea reptiles were not dinosaurs."
+      ],
+      "vocab": [
+        {
+          "key": "reptile",
+          "tier": "core",
+          "term_en": "reptile"
+        },
+        {
+          "key": "scales",
+          "tier": "core",
+          "term_en": "scales"
+        },
+        {
+          "key": "pterosaur",
+          "tier": "core",
+          "term_en": "pterosaur"
+        },
+        {
+          "key": "sea_reptile",
+          "tier": "extra",
+          "term_en": "sea reptile"
+        },
+        {
+          "key": "mammoth",
+          "tier": "extra",
+          "term_en": "mammoth"
+        }
+      ],
+      "cells": [
+        "w1",
+        "w2",
+        "w3",
+        "play",
+        "q1",
+        "q2",
+        "q3",
+        "q4",
+        "q5",
+        "q6"
+      ]
+    },
+    {
+      "n": 3,
+      "file": "03-hoa-thach-ke-chuyen-khung-long.md",
+      "slug": "hoa-thach-ke-chuyen-khung-long",
+      "title_en": "What fossils tell us about dinosaurs",
+      "key_points": [
+        "Fossils are bones, teeth, eggs and footprints from long ago.",
+        "Over millions of years, buried bones slowly turn to rock.",
+        "Scientists study fossils to learn about dinosaurs."
+      ],
+      "vocab": [
+        {
+          "key": "fossil",
+          "tier": "core",
+          "term_en": "fossil"
+        },
+        {
+          "key": "skeleton",
+          "tier": "core",
+          "term_en": "skeleton"
+        },
+        {
+          "key": "footprint",
+          "tier": "core",
+          "term_en": "footprint"
+        },
+        {
+          "key": "palaeontologist",
+          "tier": "extra",
+          "term_en": "palaeontologist"
+        },
+        {
+          "key": "museum",
+          "tier": "extra",
+          "term_en": "museum"
+        }
+      ],
+      "cells": [
+        "w1",
+        "w2",
+        "w3",
+        "play",
+        "q1",
+        "q2",
+        "q3",
+        "q4",
+        "q5",
+        "q6"
+      ]
+    },
+    {
+      "n": 4,
+      "file": "04-khung-long-an-gi-song-ra-sao.md",
+      "slug": "khung-long-an-gi-song-ra-sao",
+      "title_en": "How dinosaurs lived",
+      "key_points": [
+        "Baby dinosaurs hatched from eggs in nests.",
+        "Many dinosaurs ate plants, and some ate meat.",
+        "Teeth and footprints are clues to how they lived."
+      ],
+      "vocab": [
+        {
+          "key": "herbivore",
+          "tier": "core",
+          "term_en": "herbivore"
+        },
+        {
+          "key": "carnivore",
+          "tier": "core",
+          "term_en": "carnivore"
+        },
+        {
+          "key": "nest",
+          "tier": "core",
+          "term_en": "nest"
+        },
+        {
+          "key": "hatch",
+          "tier": "core",
+          "term_en": "hatch"
+        },
+        {
+          "key": "herd",
+          "tier": "extra",
+          "term_en": "herd"
+        },
+        {
+          "key": "clue",
+          "tier": "extra",
+          "term_en": "clue"
+        }
+      ],
+      "cells": [
+        "w1",
+        "w2",
+        "w3",
+        "play",
+        "q1",
+        "q2",
+        "q3",
+        "q4",
+        "q5",
+        "q6"
+      ]
+    },
+    {
+      "n": 5,
+      "file": "05-vi-sao-khung-long-bien-mat.md",
+      "slug": "vi-sao-khung-long-bien-mat",
+      "title_en": "Why dinosaurs died out",
+      "key_points": [
+        "A giant rock from space hit Earth.",
+        "Dust blocked the sunlight, so many plants died.",
+        "With little food, the dinosaurs died out."
+      ],
+      "vocab": [
+        {
+          "key": "extinct",
+          "tier": "core",
+          "term_en": "extinct"
+        },
+        {
+          "key": "asteroid",
+          "tier": "core",
+          "term_en": "asteroid"
+        },
+        {
+          "key": "dust",
+          "tier": "core",
+          "term_en": "dust"
+        },
+        {
+          "key": "sunlight",
+          "tier": "extra",
+          "term_en": "sunlight"
+        },
+        {
+          "key": "survive",
+          "tier": "extra",
+          "term_en": "survive"
+        }
+      ],
+      "cells": [
+        "w1",
+        "w2",
+        "w3",
+        "play",
+        "q1",
+        "q2",
+        "q3",
+        "q4",
+        "q5",
+        "q6"
+      ]
+    }
+  ],
+  "skipped_lessons": [],
+  "cells": [
+    {
+      "lesson": 1,
+      "cell": "w1",
+      "kind": "warmup",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": {
+        "kind": "prior_knowledge",
+        "same_topic": false,
+        "lesson_n": null
+      },
+      "misconception": null,
+      "question_en": "Which one is a dinosaur?",
+      "answer_en": [
+        "three horns"
+      ],
+      "labels_en": [
+        "a long trunk",
+        "three horns",
+        "two curved horns"
+      ],
+      "explanation_en": "Triceratops walked on four legs and ate plants.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "1·w1",
+      "match": {
+        "key_point": null,
+        "score": 0,
+        "status": "outside",
+        "reason": "kiến thức nền (recall_from.kind: prior_knowledge)",
+        "shared": [],
+        "candidates": []
+      }
+    },
+    {
+      "lesson": 1,
+      "cell": "w2",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "be-mat-trai-dat/dong-dat-va-song-than",
+        "same_topic": false,
+        "lesson_n": null
+      },
+      "misconception": null,
+      "question_en": "Earth's crust is broken into giant pieces called plates.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Plates move very slowly, and the land moves with them.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "1·w2",
+      "match": {
+        "key_point": null,
+        "score": 0,
+        "status": "outside",
+        "reason": "ôn chủ đề khác: be-mat-trai-dat/dong-dat-va-song-than",
+        "shared": [],
+        "candidates": []
+      }
+    },
+    {
+      "lesson": 1,
+      "cell": "play",
+      "kind": "play",
+      "format": "build_tray",
+      "dok": null,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Build a scene from dinosaur times",
+      "answer_en": [
+        "Plants of that time",
+        "Dinosaurs",
+        "Small animals of that time",
+        "Not from dinosaur times"
+      ],
+      "labels_en": [
+        "Plants of that time",
+        "Dinosaurs",
+        "Small animals of that time",
+        "Not from dinosaur times",
+        "Fern",
+        "Mammoth",
+        "Frog",
+        "Long-necked dinosaur",
+        "Child flying a kite",
+        "Cycad",
+        "Dragonfly",
+        "Water buffalo",
+        "Triceratops"
+      ],
+      "explanation_en": "",
+      "choice_count": 9,
+      "group_count": 4,
+      "cell_id": "1·play",
+      "match": {
+        "key_point": "1.3",
+        "score": 3,
+        "shared": [
+          "long",
+          "dinosaur"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.3",
+            "score": 3
+          },
+          {
+            "key_point": "1.1",
+            "score": 2
+          },
+          {
+            "key_point": "1.2",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 1.3, 1.1"
+      }
+    },
+    {
+      "lesson": 1,
+      "cell": "q1",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which one lived on Earth first?",
+      "answer_en": [
+        "dinosaur"
+      ],
+      "labels_en": [
+        "people",
+        "dinosaur",
+        "water buffalo"
+      ],
+      "explanation_en": "Dinosaurs lived millions of years before people.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "1·q1",
+      "match": {
+        "key_point": "1.2",
+        "score": 4,
+        "shared": [
+          "dinosaur",
+          "liv",
+          "earth"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.2",
+            "score": 4
+          },
+          {
+            "key_point": "1.1",
+            "score": 2
+          },
+          {
+            "key_point": "1.3",
+            "score": 2
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 1,
+      "cell": "q2",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which one was there in dinosaur times?",
+      "answer_en": [
+        "fern forest"
+      ],
+      "labels_en": [
+        "fern forest",
+        "rice field",
+        "playground"
+      ],
+      "explanation_en": "Ferns are very old plants, and they still grow today.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "1·q2",
+      "match": {
+        "key_point": "1.2",
+        "score": 2,
+        "shared": [
+          "dinosaur"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.2",
+            "score": 2
+          },
+          {
+            "key_point": "1.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "1.2",
+          "score": 2,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 1,
+      "cell": "q3",
+      "kind": "quiz",
+      "format": "multi_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which ones lived in dinosaur times?",
+      "answer_en": [
+        "dragonfly",
+        "frog",
+        "cycad"
+      ],
+      "labels_en": [
+        "mammoth",
+        "dragonfly",
+        "frog",
+        "cycad"
+      ],
+      "explanation_en": "Dragonflies, frogs and cycads still live today, too.",
+      "choice_count": 4,
+      "group_count": null,
+      "cell_id": "1·q3",
+      "match": {
+        "key_point": "1.2",
+        "score": 3,
+        "shared": [
+          "dinosaur",
+          "liv"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.2",
+            "score": 3
+          },
+          {
+            "key_point": "1.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 1.2, 1.3",
+        "hint": {
+          "key_point": "1.2",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 1,
+      "cell": "q4",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Where do people go on this timeline?",
+      "answer_en": [
+        "Long after the dinosaurs"
+      ],
+      "labels_en": [
+        "Before the dinosaurs",
+        "With the dinosaurs",
+        "Long after the dinosaurs"
+      ],
+      "explanation_en": "People are at the far end, near today.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "1·q4",
+      "match": {
+        "key_point": "1.3",
+        "score": 5,
+        "shared": [
+          "peopl",
+          "long",
+          "after",
+          "dinosaur"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.3",
+            "score": 5
+          },
+          {
+            "key_point": "1.1",
+            "score": 2
+          },
+          {
+            "key_point": "1.2",
+            "score": 2
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 1,
+      "cell": "q5",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which one lived closest to our time?",
+      "answer_en": [
+        "mammoth"
+      ],
+      "labels_en": [
+        "mammoth",
+        "long-necked dinosaur",
+        "Triceratops"
+      ],
+      "explanation_en": "Mammoths had thick fur and lived after dinosaurs.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "1·q5",
+      "match": {
+        "key_point": "1.2",
+        "score": 2,
+        "shared": [
+          "liv"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.2",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "1.2",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 1,
+      "cell": "q6",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 3,
+      "recall_from": null,
+      "misconception": "people_with_dinosaurs",
+      "question_en": "Is Na right? In cartoons people ride dinosaurs, so they lived together.",
+      "question_match_en": "In cartoons people ride dinosaurs, so they lived together.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Dinosaurs died out millions of years before people came.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "1·q6",
+      "match": {
+        "key_point": "1.2",
+        "score": 3,
+        "shared": [
+          "dinosaur",
+          "liv"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.2",
+            "score": 3
+          },
+          {
+            "key_point": "1.3",
+            "score": 3
+          }
+        ],
+        "status": "unsure",
+        "reason": "hoà điểm: 1.2, 1.3",
+        "hint": {
+          "key_point": "1.2",
+          "score": 5,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 2,
+      "cell": "w1",
+      "kind": "warmup",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "khung-long/trai-dat-rat-lau-ve-truoc",
+        "same_topic": true,
+        "lesson_n": 1
+      },
+      "misconception": null,
+      "question_en": "Which one lived on Earth first?",
+      "answer_en": [
+        "dinosaurs"
+      ],
+      "labels_en": [
+        "dinosaurs",
+        "mammoths",
+        "people"
+      ],
+      "explanation_en": "Dinosaurs came first, long before mammoths and people.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "2·w1",
+      "match": {
+        "key_point": "1.2",
+        "score": 4,
+        "shared": [
+          "dinosaur",
+          "liv",
+          "earth"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.2",
+            "score": 4
+          },
+          {
+            "key_point": "1.1",
+            "score": 2
+          },
+          {
+            "key_point": "1.3",
+            "score": 2
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 2,
+      "cell": "w2",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "khung-long/trai-dat-rat-lau-ve-truoc",
+        "same_topic": true,
+        "lesson_n": 1
+      },
+      "misconception": null,
+      "question_en": "In dinosaur times, Earth looked just like today.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Earth looked very different, with big fern forests.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "2·w2",
+      "match": {
+        "key_point": "1.1",
+        "score": 3,
+        "shared": [
+          "earth",
+          "look"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.1",
+            "score": 3
+          },
+          {
+            "key_point": "1.2",
+            "score": 3
+          },
+          {
+            "key_point": "1.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "hoà điểm: 1.1, 1.2",
+        "hint": {
+          "key_point": "1.1",
+          "score": 4,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 2,
+      "cell": "w3",
+      "kind": "warmup",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": {
+        "kind": "prior_knowledge",
+        "same_topic": false,
+        "lesson_n": null
+      },
+      "misconception": null,
+      "question_en": "Which animal is a reptile?",
+      "answer_en": [
+        "lizard"
+      ],
+      "labels_en": [
+        "hen",
+        "cat",
+        "lizard"
+      ],
+      "explanation_en": "Lizards, snakes and crocodiles are all reptiles.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "2·w3",
+      "match": {
+        "key_point": null,
+        "score": 0,
+        "status": "outside",
+        "reason": "kiến thức nền (recall_from.kind: prior_knowledge)",
+        "shared": [],
+        "candidates": []
+      }
+    },
+    {
+      "lesson": 2,
+      "cell": "play",
+      "kind": "play",
+      "format": "sort_into_groups",
+      "dok": null,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Sort these animals from long ago.",
+      "answer_en": [
+        "Big dinosaurs",
+        "Small dinosaurs",
+        "Not dinosaurs"
+      ],
+      "labels_en": [
+        "Big dinosaurs",
+        "Small dinosaurs",
+        "Not dinosaurs",
+        "Long-necked dinosaur",
+        "Flying reptile",
+        "Chicken-sized dinosaur",
+        "Triceratops",
+        "Mammoth",
+        "T. rex",
+        "Sea reptile",
+        "Feathered dinosaur"
+      ],
+      "explanation_en": "",
+      "choice_count": 8,
+      "group_count": 3,
+      "cell_id": "2·play",
+      "match": {
+        "key_point": "2.3",
+        "score": 5,
+        "shared": [
+          "fly",
+          "reptil",
+          "sea",
+          "dinosaur"
+        ],
+        "candidates": [
+          {
+            "key_point": "2.3",
+            "score": 5
+          },
+          {
+            "key_point": "2.1",
+            "score": 4
+          },
+          {
+            "key_point": "2.2",
+            "score": 3
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 2.3, 2.1"
+      }
+    },
+    {
+      "lesson": 2,
+      "cell": "q1",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "What kind of animal were dinosaurs?",
+      "answer_en": [
+        "reptiles"
+      ],
+      "labels_en": [
+        "fish",
+        "insects",
+        "reptiles"
+      ],
+      "explanation_en": "Dinosaurs were reptiles that walked on land.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "2·q1",
+      "match": {
+        "key_point": "2.1",
+        "score": 3,
+        "shared": [
+          "kind",
+          "dinosaur"
+        ],
+        "candidates": [
+          {
+            "key_point": "2.1",
+            "score": 3
+          },
+          {
+            "key_point": "2.2",
+            "score": 3
+          },
+          {
+            "key_point": "2.3",
+            "score": 3
+          }
+        ],
+        "status": "unsure",
+        "reason": "hoà điểm: 2.1, 2.2, 2.3",
+        "hint": {
+          "key_point": "2.2",
+          "score": 4,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 2,
+      "cell": "q2",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Where did dinosaurs live?",
+      "answer_en": [
+        "on land"
+      ],
+      "labels_en": [
+        "in the sea",
+        "on land",
+        "in the sky"
+      ],
+      "explanation_en": "Dinosaurs walked on land with strong legs.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "2·q2",
+      "match": {
+        "key_point": "2.2",
+        "score": 3,
+        "shared": [
+          "dinosaur",
+          "land"
+        ],
+        "candidates": [
+          {
+            "key_point": "2.2",
+            "score": 3
+          },
+          {
+            "key_point": "2.1",
+            "score": 2
+          },
+          {
+            "key_point": "2.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 2.2, 2.1",
+        "hint": {
+          "key_point": "2.2",
+          "score": 4,
+          "sure": true
+        }
+      }
+    },
+    {
+      "lesson": 2,
+      "cell": "q3",
+      "kind": "quiz",
+      "format": "multi_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which ones were dinosaurs?",
+      "answer_en": [
+        "small, with feathers",
+        "plates on its back"
+      ],
+      "labels_en": [
+        "small, with feathers",
+        "swam with flippers",
+        "plates on its back",
+        "long hair and tusks"
+      ],
+      "explanation_en": "Some dinosaurs had feathers, and some had plates.",
+      "choice_count": 4,
+      "group_count": null,
+      "cell_id": "2·q3",
+      "match": {
+        "key_point": "2.1",
+        "score": 3,
+        "shared": [
+          "dinosaur",
+          "small"
+        ],
+        "candidates": [
+          {
+            "key_point": "2.1",
+            "score": 3
+          },
+          {
+            "key_point": "2.2",
+            "score": 2
+          },
+          {
+            "key_point": "2.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 2.1, 2.2",
+        "hint": {
+          "key_point": "2.1",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 2,
+      "cell": "q4",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which animal has legs like a dinosaur's?",
+      "answer_en": [
+        "buffalo"
+      ],
+      "labels_en": [
+        "buffalo",
+        "lizard",
+        "frog"
+      ],
+      "explanation_en": "Legs straight underneath hold up a heavy body.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "2·q4",
+      "match": {
+        "key_point": "2.2",
+        "score": 3,
+        "shared": [
+          "dinosaur",
+          "leg"
+        ],
+        "candidates": [
+          {
+            "key_point": "2.2",
+            "score": 3
+          },
+          {
+            "key_point": "2.1",
+            "score": 2
+          },
+          {
+            "key_point": "2.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 2.2, 2.1",
+        "hint": {
+          "key_point": "2.2",
+          "score": 5,
+          "sure": true
+        }
+      }
+    },
+    {
+      "lesson": 2,
+      "cell": "q5",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which one was a dinosaur?",
+      "answer_en": [
+        "a long crest on its head"
+      ],
+      "labels_en": [
+        "swam like a dolphin",
+        "a long crest on its head",
+        "thick fur and a big horn"
+      ],
+      "explanation_en": "The crested one was a reptile that lived on land.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "2·q5",
+      "match": {
+        "key_point": "2.1",
+        "score": 2,
+        "shared": [
+          "dinosaur"
+        ],
+        "candidates": [
+          {
+            "key_point": "2.1",
+            "score": 2
+          },
+          {
+            "key_point": "2.2",
+            "score": 2
+          },
+          {
+            "key_point": "2.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "2.2",
+          "score": 4,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 2,
+      "cell": "q6",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 3,
+      "recall_from": null,
+      "misconception": "big_old_animal_is_dinosaur",
+      "question_en": "Is Na right? This flying reptile lived with dinosaurs but was not one.",
+      "question_match_en": "This flying reptile lived with dinosaurs but was not one.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Flying reptiles flew, but dinosaurs lived on land.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "2·q6",
+      "match": {
+        "key_point": "2.3",
+        "score": 4,
+        "shared": [
+          "fly",
+          "reptil",
+          "dinosaur"
+        ],
+        "candidates": [
+          {
+            "key_point": "2.3",
+            "score": 4
+          },
+          {
+            "key_point": "2.2",
+            "score": 3
+          },
+          {
+            "key_point": "2.1",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 2.3, 2.2",
+        "hint": {
+          "key_point": "2.2",
+          "score": 4,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 3,
+      "cell": "w1",
+      "kind": "warmup",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "khung-long/khung-long-la-gi",
+        "same_topic": true,
+        "lesson_n": 2
+      },
+      "misconception": null,
+      "question_en": "Which one was a dinosaur?",
+      "answer_en": [
+        "walked on strong legs"
+      ],
+      "labels_en": [
+        "flew with big wings",
+        "walked on strong legs",
+        "swam with flippers"
+      ],
+      "explanation_en": "Triceratops walked on strong legs straight under its body.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "3·w1",
+      "match": {
+        "key_point": "2.2",
+        "score": 3,
+        "shared": [
+          "dinosaur",
+          "leg"
+        ],
+        "candidates": [
+          {
+            "key_point": "2.2",
+            "score": 3
+          },
+          {
+            "key_point": "2.1",
+            "score": 2
+          },
+          {
+            "key_point": "2.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 2.2, 2.1",
+        "hint": {
+          "key_point": "2.2",
+          "score": 5,
+          "sure": true
+        }
+      }
+    },
+    {
+      "lesson": 3,
+      "cell": "w2",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "khung-long/khung-long-la-gi",
+        "same_topic": true,
+        "lesson_n": 2
+      },
+      "misconception": null,
+      "question_en": "Some dinosaurs were as small as a chicken.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Some small dinosaurs even had feathers.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "3·w2",
+      "match": {
+        "key_point": "2.1",
+        "score": 3,
+        "shared": [
+          "dinosaur",
+          "small"
+        ],
+        "candidates": [
+          {
+            "key_point": "2.1",
+            "score": 3
+          },
+          {
+            "key_point": "2.2",
+            "score": 2
+          },
+          {
+            "key_point": "2.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 2.1, 2.2",
+        "hint": {
+          "key_point": "2.1",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 3,
+      "cell": "w3",
+      "kind": "warmup",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "khung-long/trai-dat-rat-lau-ve-truoc",
+        "same_topic": true,
+        "lesson_n": 1
+      },
+      "misconception": null,
+      "question_en": "Which animal lived in dinosaur times?",
+      "answer_en": [
+        "frog"
+      ],
+      "labels_en": [
+        "frog",
+        "mammoth",
+        "buffalo"
+      ],
+      "explanation_en": "Frogs lived then, and frogs still live today.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "3·w3",
+      "match": {
+        "key_point": "1.2",
+        "score": 3,
+        "shared": [
+          "dinosaur",
+          "liv"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.2",
+            "score": 3
+          },
+          {
+            "key_point": "1.3",
+            "score": 2
+          },
+          {
+            "key_point": "2.1",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 1.2, 1.3",
+        "hint": {
+          "key_point": "1.2",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 3,
+      "cell": "play",
+      "kind": "play",
+      "format": "sort_into_groups",
+      "dok": null,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which ones are fossils? Sort them.",
+      "answer_en": [
+        "Fossils",
+        "Not fossils"
+      ],
+      "labels_en": [
+        "Fossils",
+        "Not fossils",
+        "Chicken bone",
+        "Footprint in rock",
+        "Egg turned to rock",
+        "Footprints in wet sand",
+        "Bone turned to rock",
+        "Plastic dinosaur",
+        "Line of footprints in rock",
+        "Eggs in rock"
+      ],
+      "explanation_en": "",
+      "choice_count": 8,
+      "group_count": 2,
+      "cell_id": "3·play",
+      "match": {
+        "key_point": "3.1",
+        "score": 5,
+        "shared": [
+          "fossil",
+          "bon",
+          "egg",
+          "footprint"
+        ],
+        "candidates": [
+          {
+            "key_point": "3.1",
+            "score": 5
+          },
+          {
+            "key_point": "3.2",
+            "score": 4
+          },
+          {
+            "key_point": "3.3",
+            "score": 3
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 3.1, 3.2"
+      }
+    },
+    {
+      "lesson": 3,
+      "cell": "q1",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "What do buried bones slowly turn into?",
+      "answer_en": [
+        "rock"
+      ],
+      "labels_en": [
+        "rock",
+        "sand",
+        "mud"
+      ],
+      "explanation_en": "That is why fossil bones feel hard and heavy.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "3·q1",
+      "match": {
+        "key_point": "3.2",
+        "score": 6,
+        "shared": [
+          "buri",
+          "bon",
+          "slowly",
+          "turn",
+          "rock"
+        ],
+        "candidates": [
+          {
+            "key_point": "3.2",
+            "score": 6
+          },
+          {
+            "key_point": "3.1",
+            "score": 2
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 3,
+      "cell": "q2",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Where can you see a dinosaur skeleton today?",
+      "answer_en": [
+        "museum"
+      ],
+      "labels_en": [
+        "zoo",
+        "rice field",
+        "museum"
+      ],
+      "explanation_en": "Museums keep fossils safe and show them to everyone.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "3·q2",
+      "match": {
+        "key_point": "3.3",
+        "score": 2,
+        "shared": [
+          "dinosaur"
+        ],
+        "candidates": [
+          {
+            "key_point": "3.3",
+            "score": 2
+          },
+          {
+            "key_point": "1.2",
+            "score": 1
+          },
+          {
+            "key_point": "1.3",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "3.3",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 3,
+      "cell": "q3",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "What happened next to these bones in the mud?",
+      "answer_en": [
+        "covered by mud and sand"
+      ],
+      "labels_en": [
+        "dug out of rock",
+        "covered by mud and sand",
+        "in a museum"
+      ],
+      "explanation_en": "Mud and sand covered the bones and kept them safe.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "3·q3",
+      "match": {
+        "key_point": "3.1",
+        "score": 2,
+        "shared": [
+          "bon"
+        ],
+        "candidates": [
+          {
+            "key_point": "3.1",
+            "score": 2
+          },
+          {
+            "key_point": "3.2",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "3.1",
+          "score": 2,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 3,
+      "cell": "q4",
+      "kind": "quiz",
+      "format": "multi_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which ones are dinosaur fossils?",
+      "answer_en": [
+        "skull in rock",
+        "eggs in rock"
+      ],
+      "labels_en": [
+        "skull in rock",
+        "model in a park",
+        "hen's eggs",
+        "eggs in rock"
+      ],
+      "explanation_en": "Fossils are very old things that turned to rock.",
+      "choice_count": 4,
+      "group_count": null,
+      "cell_id": "3·q4",
+      "match": {
+        "key_point": "3.1",
+        "score": 3,
+        "shared": [
+          "fossil",
+          "egg"
+        ],
+        "candidates": [
+          {
+            "key_point": "3.1",
+            "score": 3
+          },
+          {
+            "key_point": "3.3",
+            "score": 3
+          },
+          {
+            "key_point": "3.2",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "hoà điểm: 3.1, 3.3",
+        "hint": {
+          "key_point": "3.1",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 3,
+      "cell": "q5",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which bone is most likely to become a fossil?",
+      "answer_en": [
+        "in river mud"
+      ],
+      "labels_en": [
+        "on dry grass",
+        "in a dog's mouth",
+        "in river mud"
+      ],
+      "explanation_en": "Mud covers this bone quickly and keeps it safe.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "3·q5",
+      "match": {
+        "key_point": "3.1",
+        "score": 3,
+        "shared": [
+          "fossil",
+          "bon"
+        ],
+        "candidates": [
+          {
+            "key_point": "3.1",
+            "score": 3
+          },
+          {
+            "key_point": "3.2",
+            "score": 2
+          },
+          {
+            "key_point": "3.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 3.1, 3.2",
+        "hint": {
+          "key_point": "3.1",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 3,
+      "cell": "q6",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 3,
+      "recall_from": null,
+      "misconception": "fossil_is_old_bone",
+      "question_en": "Is Na right? A fossil bone is just an old bone, not rock.",
+      "question_match_en": "A fossil bone is just an old bone, not rock.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Over millions of years, the bone slowly turned to rock.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "3·q6",
+      "match": {
+        "key_point": "3.1",
+        "score": 3,
+        "shared": [
+          "fossil",
+          "bon"
+        ],
+        "candidates": [
+          {
+            "key_point": "3.1",
+            "score": 3
+          },
+          {
+            "key_point": "3.2",
+            "score": 3
+          },
+          {
+            "key_point": "3.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "hoà điểm: 3.1, 3.2",
+        "hint": {
+          "key_point": "3.2",
+          "score": 7,
+          "sure": true
+        }
+      }
+    },
+    {
+      "lesson": 4,
+      "cell": "w1",
+      "kind": "warmup",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "khung-long/hoa-thach-ke-chuyen-khung-long",
+        "same_topic": true,
+        "lesson_n": 3
+      },
+      "misconception": null,
+      "question_en": "Which one is a fossil?",
+      "answer_en": [
+        "footprint in rock"
+      ],
+      "labels_en": [
+        "toy dinosaur",
+        "footprint in rock",
+        "footprint in wet sand"
+      ],
+      "explanation_en": "This footprint is millions of years old.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "4·w1",
+      "match": {
+        "key_point": "3.1",
+        "score": 3,
+        "shared": [
+          "fossil",
+          "footprint"
+        ],
+        "candidates": [
+          {
+            "key_point": "3.1",
+            "score": 3
+          },
+          {
+            "key_point": "3.2",
+            "score": 2
+          },
+          {
+            "key_point": "3.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 3.1, 3.2",
+        "hint": {
+          "key_point": "3.2",
+          "score": 4,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 4,
+      "cell": "w2",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "khung-long/hoa-thach-ke-chuyen-khung-long",
+        "same_topic": true,
+        "lesson_n": 3
+      },
+      "misconception": null,
+      "question_en": "Only bones can become fossils.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Teeth, footprints and eggs can be fossils, too.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "4·w2",
+      "match": {
+        "key_point": "3.1",
+        "score": 3,
+        "shared": [
+          "fossil",
+          "bon"
+        ],
+        "candidates": [
+          {
+            "key_point": "3.1",
+            "score": 3
+          },
+          {
+            "key_point": "3.2",
+            "score": 2
+          },
+          {
+            "key_point": "3.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 3.1, 3.2",
+        "hint": {
+          "key_point": "3.1",
+          "score": 6,
+          "sure": true
+        }
+      }
+    },
+    {
+      "lesson": 4,
+      "cell": "w3",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "khung-long/khung-long-la-gi",
+        "same_topic": true,
+        "lesson_n": 2
+      },
+      "misconception": null,
+      "question_en": "Flying reptiles lived at the same time as dinosaurs.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "They lived then, but they were not dinosaurs.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "4·w3",
+      "match": {
+        "key_point": "2.3",
+        "score": 4,
+        "shared": [
+          "fly",
+          "reptil",
+          "dinosaur"
+        ],
+        "candidates": [
+          {
+            "key_point": "2.3",
+            "score": 4
+          },
+          {
+            "key_point": "2.2",
+            "score": 3
+          },
+          {
+            "key_point": "2.1",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 2.3, 2.2",
+        "hint": {
+          "key_point": "2.3",
+          "score": 4,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 4,
+      "cell": "play",
+      "kind": "play",
+      "format": "sort_into_groups",
+      "dok": null,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Sort the clues: plant-eater or meat-eater?",
+      "answer_en": [
+        "Plant-eaters",
+        "Meat-eaters"
+      ],
+      "labels_en": [
+        "Plant-eaters",
+        "Meat-eaters",
+        "Flat teeth",
+        "Fern",
+        "Sharp, curved tooth",
+        "Fish",
+        "Pencil-like teeth",
+        "Tail club",
+        "Small lizard",
+        "Cycad"
+      ],
+      "explanation_en": "",
+      "choice_count": 8,
+      "group_count": 2,
+      "cell_id": "4·play",
+      "match": {
+        "key_point": "4.2",
+        "score": 3,
+        "shared": [
+          "plant",
+          "meat"
+        ],
+        "candidates": [
+          {
+            "key_point": "4.2",
+            "score": 3
+          },
+          {
+            "key_point": "4.3",
+            "score": 3
+          },
+          {
+            "key_point": "2.1",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "hoà điểm: 4.2, 4.3"
+      }
+    },
+    {
+      "lesson": 4,
+      "cell": "q1",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Where did dinosaurs lay their eggs?",
+      "answer_en": [
+        "in a nest"
+      ],
+      "labels_en": [
+        "in a pond",
+        "on a leaf",
+        "in a nest"
+      ],
+      "explanation_en": "Fossil nests show dinosaurs laid eggs on land.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "4·q1",
+      "match": {
+        "key_point": "4.1",
+        "score": 4,
+        "shared": [
+          "dinosaur",
+          "egg",
+          "nest"
+        ],
+        "candidates": [
+          {
+            "key_point": "4.1",
+            "score": 4
+          },
+          {
+            "key_point": "4.2",
+            "score": 2
+          },
+          {
+            "key_point": "1.2",
+            "score": 1
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 4,
+      "cell": "q2",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which teeth belonged to a meat-eater?",
+      "answer_en": [
+        "sharp, curved teeth"
+      ],
+      "labels_en": [
+        "sharp, curved teeth",
+        "flat teeth",
+        "pencil-like teeth"
+      ],
+      "explanation_en": "Sharp, curved teeth helped meat-eaters grip and tear.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "4·q2",
+      "match": {
+        "key_point": "4.2",
+        "score": 2,
+        "shared": [
+          "meat"
+        ],
+        "candidates": [
+          {
+            "key_point": "4.2",
+            "score": 2
+          },
+          {
+            "key_point": "4.3",
+            "score": 2
+          },
+          {
+            "key_point": "3.1",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "4.2",
+          "score": 2,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 4,
+      "cell": "q3",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Look at its teeth: what did it eat?",
+      "answer_en": [
+        "fern"
+      ],
+      "labels_en": [
+        "fern",
+        "fish",
+        "small lizard"
+      ],
+      "explanation_en": "Flat teeth grind plants, like a buffalo's teeth do.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "4·q3",
+      "match": {
+        "key_point": "4.3",
+        "score": 2,
+        "shared": [
+          "teeth"
+        ],
+        "candidates": [
+          {
+            "key_point": "4.3",
+            "score": 2
+          },
+          {
+            "key_point": "1.1",
+            "score": 1
+          },
+          {
+            "key_point": "3.1",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "4.2",
+          "score": 2,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 4,
+      "cell": "q4",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "What do these dinosaur footprints show?",
+      "answer_en": [
+        "a herd walking together"
+      ],
+      "labels_en": [
+        "one dinosaur alone",
+        "a herd walking together",
+        "a dinosaur at its nest"
+      ],
+      "explanation_en": "Walking in a herd helped keep them safe.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "4·q4",
+      "match": {
+        "key_point": "4.1",
+        "score": 2,
+        "shared": [
+          "dinosaur"
+        ],
+        "candidates": [
+          {
+            "key_point": "4.1",
+            "score": 2
+          },
+          {
+            "key_point": "4.2",
+            "score": 2
+          },
+          {
+            "key_point": "4.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "4.1",
+          "score": 2,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 4,
+      "cell": "q5",
+      "kind": "quiz",
+      "format": "multi_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which dinosaurs ate plants?",
+      "answer_en": [
+        "Triceratops",
+        "long-necked dinosaur",
+        "armoured dinosaur"
+      ],
+      "labels_en": [
+        "Triceratops",
+        "T. rex",
+        "long-necked dinosaur",
+        "armoured dinosaur"
+      ],
+      "explanation_en": "Horns and armour helped plant-eaters stay safe.",
+      "choice_count": 4,
+      "group_count": null,
+      "cell_id": "4·q5",
+      "match": {
+        "key_point": "4.2",
+        "score": 4,
+        "shared": [
+          "dinosaur",
+          "ate",
+          "plant"
+        ],
+        "candidates": [
+          {
+            "key_point": "4.2",
+            "score": 4
+          },
+          {
+            "key_point": "4.1",
+            "score": 2
+          },
+          {
+            "key_point": "1.3",
+            "score": 2
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 4,
+      "cell": "q6",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 3,
+      "recall_from": null,
+      "misconception": "all_dinosaurs_ate_meat",
+      "question_en": "Is Na right? T. rex ate meat, so all dinosaurs ate meat.",
+      "question_match_en": "T. rex ate meat, so all dinosaurs ate meat.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "T. rex ate meat, but many dinosaurs ate plants.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "4·q6",
+      "match": {
+        "key_point": "4.2",
+        "score": 4,
+        "shared": [
+          "dinosaur",
+          "ate",
+          "meat"
+        ],
+        "candidates": [
+          {
+            "key_point": "4.2",
+            "score": 4
+          },
+          {
+            "key_point": "4.1",
+            "score": 2
+          },
+          {
+            "key_point": "1.2",
+            "score": 1
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 5,
+      "cell": "w1",
+      "kind": "warmup",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "khung-long/khung-long-an-gi-song-ra-sao",
+        "same_topic": true,
+        "lesson_n": 4
+      },
+      "misconception": null,
+      "question_en": "What did long-necked dinosaurs eat?",
+      "answer_en": [
+        "ferns"
+      ],
+      "labels_en": [
+        "a fish",
+        "a small lizard",
+        "ferns"
+      ],
+      "explanation_en": "Long necks reached leaves high up in the trees.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "5·w1",
+      "match": {
+        "key_point": "4.1",
+        "score": 2,
+        "shared": [
+          "dinosaur"
+        ],
+        "candidates": [
+          {
+            "key_point": "4.1",
+            "score": 2
+          },
+          {
+            "key_point": "4.2",
+            "score": 2
+          },
+          {
+            "key_point": "1.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "4.1",
+          "score": 2,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 5,
+      "cell": "w2",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "khung-long/trai-dat-rat-lau-ve-truoc",
+        "same_topic": true,
+        "lesson_n": 1
+      },
+      "misconception": null,
+      "question_en": "People and dinosaurs lived at the same time.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Dinosaurs died out millions of years before people came.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "5·w2",
+      "match": {
+        "key_point": "1.2",
+        "score": 3,
+        "shared": [
+          "dinosaur",
+          "liv"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.2",
+            "score": 3
+          },
+          {
+            "key_point": "1.3",
+            "score": 3
+          },
+          {
+            "key_point": "2.1",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "hoà điểm: 1.2, 1.3",
+        "hint": {
+          "key_point": "1.2",
+          "score": 5,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 5,
+      "cell": "w3",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "khung-long/hoa-thach-ke-chuyen-khung-long",
+        "same_topic": true,
+        "lesson_n": 3
+      },
+      "misconception": null,
+      "question_en": "A footprint can become a fossil.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Some fossil footprints show herds walking together.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "5·w3",
+      "match": {
+        "key_point": "3.1",
+        "score": 3,
+        "shared": [
+          "fossil",
+          "footprint"
+        ],
+        "candidates": [
+          {
+            "key_point": "3.1",
+            "score": 3
+          },
+          {
+            "key_point": "3.3",
+            "score": 2
+          },
+          {
+            "key_point": "4.3",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 3.1, 3.3",
+        "hint": {
+          "key_point": "3.1",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 5,
+      "cell": "play",
+      "kind": "play",
+      "format": "build_tray",
+      "dok": null,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "What happened next?",
+      "answer_en": [
+        "Sky",
+        "Plants",
+        "Dinosaurs",
+        "Did not happen then"
+      ],
+      "labels_en": [
+        "Sky",
+        "Plants",
+        "Dinosaurs",
+        "Did not happen then",
+        "Dust hides the Sun",
+        "Dark in the daytime",
+        "Ferns dry up",
+        "Trees lose their leaves",
+        "Plant-eaters go hungry",
+        "Meat-eaters find little food",
+        "Bright, sunny sky",
+        "Plants grow well",
+        "Dinosaurs have lots of food"
+      ],
+      "explanation_en": "",
+      "choice_count": 9,
+      "group_count": 4,
+      "cell_id": "5·play",
+      "match": {
+        "key_point": "5.3",
+        "score": 4,
+        "shared": [
+          "littl",
+          "food",
+          "dinosaur"
+        ],
+        "candidates": [
+          {
+            "key_point": "5.3",
+            "score": 4
+          },
+          {
+            "key_point": "5.2",
+            "score": 3
+          },
+          {
+            "key_point": "4.2",
+            "score": 3
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 5.3, 5.2"
+      }
+    },
+    {
+      "lesson": 5,
+      "cell": "q1",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "What hit Earth at the end of dinosaur times?",
+      "answer_en": [
+        "a giant rock from space"
+      ],
+      "labels_en": [
+        "a giant rock from space",
+        "a big storm",
+        "hailstones"
+      ],
+      "explanation_en": "The rock was bigger than the tallest mountain.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "5·q1",
+      "match": {
+        "key_point": "5.1",
+        "score": 6,
+        "shared": [
+          "giant",
+          "rock",
+          "spac",
+          "hit",
+          "earth"
+        ],
+        "candidates": [
+          {
+            "key_point": "5.1",
+            "score": 6
+          },
+          {
+            "key_point": "5.3",
+            "score": 2
+          },
+          {
+            "key_point": "1.2",
+            "score": 2
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 5,
+      "cell": "q2",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Why did the dinosaurs die out?",
+      "answer_en": [
+        "too little food"
+      ],
+      "labels_en": [
+        "too much sunshine",
+        "too little food",
+        "too much rain"
+      ],
+      "explanation_en": "Without sunlight, plants died, and dinosaurs went hungry.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "5·q2",
+      "match": {
+        "key_point": "5.3",
+        "score": 4,
+        "shared": [
+          "littl",
+          "food",
+          "dinosaur"
+        ],
+        "candidates": [
+          {
+            "key_point": "5.3",
+            "score": 4
+          },
+          {
+            "key_point": "1.2",
+            "score": 1
+          },
+          {
+            "key_point": "1.3",
+            "score": 1
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 5,
+      "cell": "q3",
+      "kind": "quiz",
+      "format": "multi_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which reptiles still live today?",
+      "answer_en": [
+        "turtle"
+      ],
+      "labels_en": [
+        "frog",
+        "turtle",
+        "flying reptile",
+        "Triceratops"
+      ],
+      "explanation_en": "Turtles lived on after the dinosaurs died out.",
+      "choice_count": 4,
+      "group_count": null,
+      "cell_id": "5·q3",
+      "match": {
+        "key_point": "1.2",
+        "score": 1,
+        "shared": [
+          "liv"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.2",
+            "score": 1
+          },
+          {
+            "key_point": "2.2",
+            "score": 1
+          },
+          {
+            "key_point": "2.3",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "5.3",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 5,
+      "cell": "q4",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "After two weeks in the dark, how is the plant?",
+      "answer_en": [
+        "yellow and weak"
+      ],
+      "labels_en": [
+        "yellow and weak",
+        "green and strong",
+        "full of flowers"
+      ],
+      "explanation_en": "Dust did the same to plants in dinosaur times.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "5·q4",
+      "match": {
+        "key_point": "5.2",
+        "score": 2,
+        "shared": [
+          "plant"
+        ],
+        "candidates": [
+          {
+            "key_point": "5.2",
+            "score": 2
+          },
+          {
+            "key_point": "1.3",
+            "score": 1
+          },
+          {
+            "key_point": "4.2",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "5.2",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 5,
+      "cell": "q5",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "How do scientists know the space rock hit?",
+      "answer_en": [
+        "clues in rocks"
+      ],
+      "labels_en": [
+        "old photos",
+        "old books",
+        "clues in rocks"
+      ],
+      "explanation_en": "They found the dust layer and the giant hole.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "5·q5",
+      "match": {
+        "key_point": "5.1",
+        "score": 4,
+        "shared": [
+          "rock",
+          "spac",
+          "hit"
+        ],
+        "candidates": [
+          {
+            "key_point": "5.1",
+            "score": 4
+          },
+          {
+            "key_point": "3.2",
+            "score": 1
+          },
+          {
+            "key_point": "3.3",
+            "score": 1
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 5,
+      "cell": "q6",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 3,
+      "recall_from": null,
+      "misconception": "space_rock_hit_every_dinosaur",
+      "question_en": "Is Na right? The rock hit one place, but the whole Earth changed.",
+      "question_match_en": "The rock hit one place, but the whole Earth changed.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Dust spread around Earth and blocked the sunlight.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "5·q6",
+      "match": {
+        "key_point": "5.1",
+        "score": 4,
+        "shared": [
+          "rock",
+          "hit",
+          "earth"
+        ],
+        "candidates": [
+          {
+            "key_point": "5.1",
+            "score": 4
+          },
+          {
+            "key_point": "1.1",
+            "score": 1
+          },
+          {
+            "key_point": "1.2",
+            "score": 1
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    }
+  ],
+  "key_points": [
+    {
+      "id": "1.1",
+      "lesson": 1,
+      "index": 1,
+      "en": "Long ago, Earth looked very different.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [],
+      "maybe": [
+        "1·play",
+        "2·w2",
+        "4·q3"
+      ]
+    },
+    {
+      "id": "1.2",
+      "lesson": 1,
+      "index": 2,
+      "en": "Dinosaurs lived on Earth for millions of years.",
+      "asked": [
+        "1·q1",
+        "2·w1"
+      ],
+      "asked_count": 2,
+      "max_dok": 1,
+      "play": [],
+      "maybe": [
+        "1·play",
+        "1·q2",
+        "1·q3",
+        "1·q5",
+        "1·q6",
+        "2·w2",
+        "3·w3",
+        "3·q2",
+        "5·w2",
+        "5·q3"
+      ]
+    },
+    {
+      "id": "1.3",
+      "lesson": 1,
+      "index": 3,
+      "en": "People came much later, long after the dinosaurs.",
+      "asked": [
+        "1·q4"
+      ],
+      "asked_count": 1,
+      "max_dok": 2,
+      "play": [],
+      "maybe": [
+        "1·play",
+        "1·q2",
+        "1·q3",
+        "1·q6",
+        "2·w2",
+        "3·w3",
+        "3·q2",
+        "5·w1",
+        "5·w2",
+        "5·q4"
+      ]
+    },
+    {
+      "id": "2.1",
+      "lesson": 2,
+      "index": 1,
+      "en": "There were many kinds of dinosaurs, big and small.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [],
+      "maybe": [
+        "2·play",
+        "2·q1",
+        "2·q2",
+        "2·q3",
+        "2·q4",
+        "2·q5",
+        "2·q6",
+        "3·w1",
+        "3·w2",
+        "3·w3",
+        "4·w3",
+        "4·play",
+        "5·w2"
+      ]
+    },
+    {
+      "id": "2.2",
+      "lesson": 2,
+      "index": 2,
+      "en": "Dinosaurs were land reptiles with legs straight under their body.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [],
+      "maybe": [
+        "2·play",
+        "2·q1",
+        "2·q2",
+        "2·q3",
+        "2·q4",
+        "2·q5",
+        "2·q6",
+        "3·w1",
+        "3·w2",
+        "4·w3",
+        "5·q3"
+      ]
+    },
+    {
+      "id": "2.3",
+      "lesson": 2,
+      "index": 3,
+      "en": "Flying reptiles and sea reptiles were not dinosaurs.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [],
+      "maybe": [
+        "2·play",
+        "2·q1",
+        "2·q2",
+        "2·q3",
+        "2·q4",
+        "2·q5",
+        "2·q6",
+        "3·w1",
+        "3·w2",
+        "4·w3",
+        "5·q3"
+      ]
+    },
+    {
+      "id": "3.1",
+      "lesson": 3,
+      "index": 1,
+      "en": "Fossils are bones, teeth, eggs and footprints from long ago.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [],
+      "maybe": [
+        "3·play",
+        "3·q3",
+        "3·q4",
+        "3·q5",
+        "3·q6",
+        "4·w1",
+        "4·w2",
+        "4·q2",
+        "4·q3",
+        "5·w3"
+      ]
+    },
+    {
+      "id": "3.2",
+      "lesson": 3,
+      "index": 2,
+      "en": "Over millions of years, buried bones slowly turn to rock.",
+      "asked": [
+        "3·q1"
+      ],
+      "asked_count": 1,
+      "max_dok": 1,
+      "play": [],
+      "maybe": [
+        "3·play",
+        "3·q3",
+        "3·q4",
+        "3·q5",
+        "3·q6",
+        "4·w1",
+        "4·w2"
+      ]
+    },
+    {
+      "id": "3.3",
+      "lesson": 3,
+      "index": 3,
+      "en": "Scientists study fossils to learn about dinosaurs.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [],
+      "maybe": [
+        "3·play",
+        "3·q2",
+        "3·q4",
+        "3·q5",
+        "3·q6",
+        "4·w1",
+        "4·w2",
+        "5·w3"
+      ]
+    },
+    {
+      "id": "4.1",
+      "lesson": 4,
+      "index": 1,
+      "en": "Baby dinosaurs hatched from eggs in nests.",
+      "asked": [
+        "4·q1"
+      ],
+      "asked_count": 1,
+      "max_dok": 1,
+      "play": [],
+      "maybe": [
+        "4·q4",
+        "5·w1"
+      ]
+    },
+    {
+      "id": "4.2",
+      "lesson": 4,
+      "index": 2,
+      "en": "Many dinosaurs ate plants, and some ate meat.",
+      "asked": [
+        "4·q5",
+        "4·q6"
+      ],
+      "asked_count": 2,
+      "max_dok": 3,
+      "play": [],
+      "maybe": [
+        "4·play",
+        "4·q2",
+        "4·q3",
+        "4·q4",
+        "5·w1",
+        "5·play",
+        "5·q4"
+      ]
+    },
+    {
+      "id": "4.3",
+      "lesson": 4,
+      "index": 3,
+      "en": "Teeth and footprints are clues to how they lived.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [],
+      "maybe": [
+        "4·play",
+        "4·q2",
+        "4·q3",
+        "4·q4",
+        "5·w3"
+      ]
+    },
+    {
+      "id": "5.1",
+      "lesson": 5,
+      "index": 1,
+      "en": "A giant rock from space hit Earth.",
+      "asked": [
+        "5·q1",
+        "5·q5",
+        "5·q6"
+      ],
+      "asked_count": 3,
+      "max_dok": 3,
+      "play": [],
+      "maybe": []
+    },
+    {
+      "id": "5.2",
+      "lesson": 5,
+      "index": 2,
+      "en": "Dust blocked the sunlight, so many plants died.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [],
+      "maybe": [
+        "5·play",
+        "5·q4"
+      ]
+    },
+    {
+      "id": "5.3",
+      "lesson": 5,
+      "index": 3,
+      "en": "With little food, the dinosaurs died out.",
+      "asked": [
+        "5·q2"
+      ],
+      "asked_count": 1,
+      "max_dok": 1,
+      "play": [],
+      "maybe": [
+        "5·play",
+        "5·q3"
+      ]
+    }
+  ],
+  "core_words": [
+    {
+      "lesson": 1,
+      "key": "dinosaur",
+      "term": "dinosaur",
+      "tested_in": [
+        "q1",
+        "q2 (câu hỏi)",
+        "q4"
+      ],
+      "in_question": [
+        "q3",
+        "q6"
+      ],
+      "reviewed_in": [
+        {
+          "lesson": 2,
+          "cell": "w1"
+        },
+        {
+          "lesson": 2,
+          "cell": "w2"
+        },
+        {
+          "lesson": 2,
+          "cell": "q1"
+        },
+        {
+          "lesson": 2,
+          "cell": "q2"
+        },
+        {
+          "lesson": 2,
+          "cell": "q3"
+        },
+        {
+          "lesson": 2,
+          "cell": "q4"
+        },
+        {
+          "lesson": 2,
+          "cell": "q5"
+        },
+        {
+          "lesson": 2,
+          "cell": "q6"
+        },
+        {
+          "lesson": 3,
+          "cell": "w1"
+        },
+        {
+          "lesson": 3,
+          "cell": "w2"
+        },
+        {
+          "lesson": 3,
+          "cell": "w3"
+        },
+        {
+          "lesson": 3,
+          "cell": "q2"
+        },
+        {
+          "lesson": 3,
+          "cell": "q4"
+        },
+        {
+          "lesson": 4,
+          "cell": "w1"
+        },
+        {
+          "lesson": 4,
+          "cell": "w3"
+        },
+        {
+          "lesson": 4,
+          "cell": "q1"
+        },
+        {
+          "lesson": 4,
+          "cell": "q4"
+        },
+        {
+          "lesson": 4,
+          "cell": "q5"
+        },
+        {
+          "lesson": 4,
+          "cell": "q6"
+        },
+        {
+          "lesson": 5,
+          "cell": "w1"
+        },
+        {
+          "lesson": 5,
+          "cell": "w2"
+        },
+        {
+          "lesson": 5,
+          "cell": "q1"
+        },
+        {
+          "lesson": 5,
+          "cell": "q2"
+        }
+      ],
+      "last_lesson": false
+    },
+    {
+      "lesson": 1,
+      "key": "million",
+      "term": "million",
+      "tested_in": [],
+      "in_question": [],
+      "reviewed_in": [],
+      "last_lesson": false
+    },
+    {
+      "lesson": 1,
+      "key": "timeline",
+      "term": "timeline",
+      "tested_in": [],
+      "in_question": [
+        "q4"
+      ],
+      "reviewed_in": [],
+      "last_lesson": false
+    },
+    {
+      "lesson": 2,
+      "key": "reptile",
+      "term": "reptile",
+      "tested_in": [
+        "q1"
+      ],
+      "in_question": [
+        "q6"
+      ],
+      "reviewed_in": [
+        {
+          "lesson": 4,
+          "cell": "w3"
+        },
+        {
+          "lesson": 5,
+          "cell": "q3"
+        }
+      ],
+      "last_lesson": false
+    },
+    {
+      "lesson": 2,
+      "key": "scales",
+      "term": "scales",
+      "tested_in": [],
+      "in_question": [],
+      "reviewed_in": [],
+      "last_lesson": false
+    },
+    {
+      "lesson": 2,
+      "key": "pterosaur",
+      "term": "pterosaur",
+      "tested_in": [],
+      "in_question": [],
+      "reviewed_in": [],
+      "last_lesson": false
+    },
+    {
+      "lesson": 3,
+      "key": "fossil",
+      "term": "fossil",
+      "tested_in": [],
+      "in_question": [
+        "q4",
+        "q5",
+        "q6"
+      ],
+      "reviewed_in": [
+        {
+          "lesson": 4,
+          "cell": "w1"
+        },
+        {
+          "lesson": 4,
+          "cell": "w2"
+        },
+        {
+          "lesson": 5,
+          "cell": "w3"
+        }
+      ],
+      "last_lesson": false
+    },
+    {
+      "lesson": 3,
+      "key": "skeleton",
+      "term": "skeleton",
+      "tested_in": [
+        "q2 (câu hỏi)"
+      ],
+      "in_question": [],
+      "reviewed_in": [],
+      "last_lesson": false
+    },
+    {
+      "lesson": 3,
+      "key": "footprint",
+      "term": "footprint",
+      "tested_in": [],
+      "in_question": [],
+      "reviewed_in": [
+        {
+          "lesson": 4,
+          "cell": "w1"
+        },
+        {
+          "lesson": 4,
+          "cell": "q4"
+        },
+        {
+          "lesson": 5,
+          "cell": "w3"
+        }
+      ],
+      "last_lesson": false
+    },
+    {
+      "lesson": 4,
+      "key": "herbivore",
+      "term": "herbivore",
+      "tested_in": [],
+      "in_question": [],
+      "reviewed_in": [],
+      "last_lesson": false
+    },
+    {
+      "lesson": 4,
+      "key": "carnivore",
+      "term": "carnivore",
+      "tested_in": [],
+      "in_question": [],
+      "reviewed_in": [],
+      "last_lesson": false
+    },
+    {
+      "lesson": 4,
+      "key": "nest",
+      "term": "nest",
+      "tested_in": [
+        "q1"
+      ],
+      "in_question": [],
+      "reviewed_in": [],
+      "last_lesson": false
+    },
+    {
+      "lesson": 4,
+      "key": "hatch",
+      "term": "hatch",
+      "tested_in": [],
+      "in_question": [],
+      "reviewed_in": [],
+      "last_lesson": false
+    },
+    {
+      "lesson": 5,
+      "key": "extinct",
+      "term": "extinct",
+      "tested_in": [],
+      "in_question": [],
+      "reviewed_in": [],
+      "last_lesson": true
+    },
+    {
+      "lesson": 5,
+      "key": "asteroid",
+      "term": "asteroid",
+      "tested_in": [],
+      "in_question": [],
+      "reviewed_in": [],
+      "last_lesson": true
+    },
+    {
+      "lesson": 5,
+      "key": "dust",
+      "term": "dust",
+      "tested_in": [],
+      "in_question": [],
+      "reviewed_in": [],
+      "last_lesson": true
+    }
+  ],
+  "extra_words": [
+    {
+      "lesson": 1,
+      "key": "fern",
+      "term": "fern"
+    },
+    {
+      "lesson": 1,
+      "key": "long_ago",
+      "term": "long ago"
+    },
+    {
+      "lesson": 2,
+      "key": "sea_reptile",
+      "term": "sea reptile"
+    },
+    {
+      "lesson": 2,
+      "key": "mammoth",
+      "term": "mammoth"
+    },
+    {
+      "lesson": 3,
+      "key": "palaeontologist",
+      "term": "palaeontologist"
+    },
+    {
+      "lesson": 3,
+      "key": "museum",
+      "term": "museum"
+    },
+    {
+      "lesson": 4,
+      "key": "herd",
+      "term": "herd"
+    },
+    {
+      "lesson": 4,
+      "key": "clue",
+      "term": "clue"
+    },
+    {
+      "lesson": 5,
+      "key": "sunlight",
+      "term": "sunlight"
+    },
+    {
+      "lesson": 5,
+      "key": "survive",
+      "term": "survive"
+    }
+  ],
+  "template": {
+    "lessons": [
+      {
+        "lesson": 1,
+        "quiz_formats": [
+          "single_choice",
+          "single_choice",
+          "multi_choice",
+          "single_choice",
+          "single_choice",
+          "true_false"
+        ],
+        "warmup_formats": [
+          "single_choice",
+          "true_false"
+        ],
+        "warmup_distinct": 2,
+        "play": "build_tray",
+        "play_groups": 4,
+        "play_items": 9,
+        "q5_format": "single_choice",
+        "q5_choices": 3,
+        "tier": 1,
+        "tier_source": "estimated",
+        "tier_play": null,
+        "tier_q5": 1
+      },
+      {
+        "lesson": 2,
+        "quiz_formats": [
+          "single_choice",
+          "single_choice",
+          "multi_choice",
+          "single_choice",
+          "single_choice",
+          "true_false"
+        ],
+        "warmup_formats": [
+          "single_choice",
+          "true_false",
+          "single_choice"
+        ],
+        "warmup_distinct": 2,
+        "play": "sort_into_groups",
+        "play_groups": 3,
+        "play_items": 8,
+        "q5_format": "single_choice",
+        "q5_choices": 3,
+        "tier": 1,
+        "tier_source": "estimated",
+        "tier_play": 1,
+        "tier_q5": 1
+      },
+      {
+        "lesson": 3,
+        "quiz_formats": [
+          "single_choice",
+          "single_choice",
+          "single_choice",
+          "multi_choice",
+          "single_choice",
+          "true_false"
+        ],
+        "warmup_formats": [
+          "single_choice",
+          "true_false",
+          "single_choice"
+        ],
+        "warmup_distinct": 2,
+        "play": "sort_into_groups",
+        "play_groups": 2,
+        "play_items": 8,
+        "q5_format": "single_choice",
+        "q5_choices": 3,
+        "tier": 1,
+        "tier_source": "estimated",
+        "tier_play": 1,
+        "tier_q5": 1
+      },
+      {
+        "lesson": 4,
+        "quiz_formats": [
+          "single_choice",
+          "single_choice",
+          "single_choice",
+          "single_choice",
+          "multi_choice",
+          "true_false"
+        ],
+        "warmup_formats": [
+          "single_choice",
+          "true_false",
+          "true_false"
+        ],
+        "warmup_distinct": 2,
+        "play": "sort_into_groups",
+        "play_groups": 2,
+        "play_items": 8,
+        "q5_format": "multi_choice",
+        "q5_choices": 4,
+        "tier": 1,
+        "tier_source": "estimated",
+        "tier_play": 1,
+        "tier_q5": 1
+      },
+      {
+        "lesson": 5,
+        "quiz_formats": [
+          "single_choice",
+          "single_choice",
+          "multi_choice",
+          "single_choice",
+          "single_choice",
+          "true_false"
+        ],
+        "warmup_formats": [
+          "single_choice",
+          "true_false",
+          "true_false"
+        ],
+        "warmup_distinct": 2,
+        "play": "build_tray",
+        "play_groups": 4,
+        "play_items": 9,
+        "q5_format": "single_choice",
+        "q5_choices": 3,
+        "tier": 1,
+        "tier_source": "estimated",
+        "tier_play": null,
+        "tier_q5": 1
+      }
+    ],
+    "allowed_formats": [
+      "single_choice",
+      "multi_choice",
+      "true_false",
+      "fill_blank_bank",
+      "order_sequence",
+      "picture_bar_chart"
+    ],
+    "unused_formats": [
+      "fill_blank_bank",
+      "order_sequence",
+      "picture_bar_chart"
+    ],
+    "same_sequence_pairs": [
+      [
+        1,
+        2
+      ]
+    ],
+    "play_types": [
+      "build_tray",
+      "sort_into_groups"
+    ],
+    "same_play_pairs": [
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        4
+      ]
+    ],
+    "warmup_single_format_lessons": [],
+    "tier_source": "estimated",
+    "tier_drops": [],
+    "tier_trend": "phẳng"
+  },
+  "warnings": [
+    {
+      "code": "lp_unasked",
+      "key_point": "1.1",
+      "lesson": 1,
+      "message": "ý 1.1 không được câu nào hỏi (có thể: 1·play, 2·w2, 4·q3 [?]): \"Long ago, Earth looked very different.\""
+    },
+    {
+      "code": "lp_dok1_only",
+      "key_point": "1.2",
+      "lesson": 1,
+      "message": "ý 1.2 chỉ được hỏi ở DOK 1 (1·q1, 2·w1) (có thể thêm: 1·play, 1·q2, 1·q3, 1·q5, 1·q6, 2·w2, 3·w3, 3·q2, 5·w2, 5·q3 [?])"
+    },
+    {
+      "code": "lp_unasked",
+      "key_point": "2.1",
+      "lesson": 2,
+      "message": "ý 2.1 không được câu nào hỏi (có thể: 2·play, 2·q1, 2·q2, 2·q3, 2·q4, 2·q5, 2·q6, 3·w1, 3·w2, 3·w3, 4·w3, 4·play, 5·w2 [?]): \"There were many kinds of dinosaurs, big and small.\""
+    },
+    {
+      "code": "lp_unasked",
+      "key_point": "2.2",
+      "lesson": 2,
+      "message": "ý 2.2 không được câu nào hỏi (có thể: 2·play, 2·q1, 2·q2, 2·q3, 2·q4, 2·q5, 2·q6, 3·w1, 3·w2, 4·w3, 5·q3 [?]): \"Dinosaurs were land reptiles with legs straight under their body.\""
+    },
+    {
+      "code": "lp_unasked",
+      "key_point": "2.3",
+      "lesson": 2,
+      "message": "ý 2.3 không được câu nào hỏi (có thể: 2·play, 2·q1, 2·q2, 2·q3, 2·q4, 2·q5, 2·q6, 3·w1, 3·w2, 4·w3, 5·q3 [?]): \"Flying reptiles and sea reptiles were not dinosaurs.\""
+    },
+    {
+      "code": "lp_unasked",
+      "key_point": "3.1",
+      "lesson": 3,
+      "message": "ý 3.1 không được câu nào hỏi (có thể: 3·play, 3·q3, 3·q4, 3·q5, 3·q6, 4·w1, 4·w2, 4·q2, 4·q3, 5·w3 [?]): \"Fossils are bones, teeth, eggs and footprints from long ago.\""
+    },
+    {
+      "code": "lp_dok1_only",
+      "key_point": "3.2",
+      "lesson": 3,
+      "message": "ý 3.2 chỉ được hỏi ở DOK 1 (3·q1) (có thể thêm: 3·play, 3·q3, 3·q4, 3·q5, 3·q6, 4·w1, 4·w2 [?])"
+    },
+    {
+      "code": "lp_unasked",
+      "key_point": "3.3",
+      "lesson": 3,
+      "message": "ý 3.3 không được câu nào hỏi (có thể: 3·play, 3·q2, 3·q4, 3·q5, 3·q6, 4·w1, 4·w2, 5·w3 [?]): \"Scientists study fossils to learn about dinosaurs.\""
+    },
+    {
+      "code": "lp_dok1_only",
+      "key_point": "4.1",
+      "lesson": 4,
+      "message": "ý 4.1 chỉ được hỏi ở DOK 1 (4·q1) (có thể thêm: 4·q4, 5·w1 [?])"
+    },
+    {
+      "code": "lp_unasked",
+      "key_point": "4.3",
+      "lesson": 4,
+      "message": "ý 4.3 không được câu nào hỏi (có thể: 4·play, 4·q2, 4·q3, 4·q4, 5·w3 [?]): \"Teeth and footprints are clues to how they lived.\""
+    },
+    {
+      "code": "lp_unasked",
+      "key_point": "5.2",
+      "lesson": 5,
+      "message": "ý 5.2 không được câu nào hỏi (có thể: 5·play, 5·q4 [?]): \"Dust blocked the sunlight, so many plants died.\""
+    },
+    {
+      "code": "lp_dok1_only",
+      "key_point": "5.3",
+      "lesson": 5,
+      "message": "ý 5.3 chỉ được hỏi ở DOK 1 (5·q2) (có thể thêm: 5·play, 5·q3 [?])"
+    },
+    {
+      "code": "word_untested",
+      "lesson": 1,
+      "word": "million",
+      "message": "từ core \"million\" (bài 1) không được kiểm ở bài 1"
+    },
+    {
+      "code": "word_not_reviewed",
+      "lesson": 1,
+      "word": "million",
+      "message": "từ core \"million\" (bài 1) không được ôn ở bài sau"
+    },
+    {
+      "code": "word_untested",
+      "lesson": 1,
+      "word": "timeline",
+      "message": "từ core \"timeline\" (bài 1) không được kiểm ở bài 1 (chỉ có trong câu hỏi q4)"
+    },
+    {
+      "code": "word_not_reviewed",
+      "lesson": 1,
+      "word": "timeline",
+      "message": "từ core \"timeline\" (bài 1) không được ôn ở bài sau"
+    },
+    {
+      "code": "word_untested",
+      "lesson": 2,
+      "word": "scales",
+      "message": "từ core \"scales\" (bài 2) không được kiểm ở bài 2"
+    },
+    {
+      "code": "word_not_reviewed",
+      "lesson": 2,
+      "word": "scales",
+      "message": "từ core \"scales\" (bài 2) không được ôn ở bài sau"
+    },
+    {
+      "code": "word_untested",
+      "lesson": 2,
+      "word": "pterosaur",
+      "message": "từ core \"pterosaur\" (bài 2) không được kiểm ở bài 2"
+    },
+    {
+      "code": "word_not_reviewed",
+      "lesson": 2,
+      "word": "pterosaur",
+      "message": "từ core \"pterosaur\" (bài 2) không được ôn ở bài sau"
+    },
+    {
+      "code": "word_untested",
+      "lesson": 3,
+      "word": "fossil",
+      "message": "từ core \"fossil\" (bài 3) không được kiểm ở bài 3 (chỉ có trong câu hỏi q4, q5, q6)"
+    },
+    {
+      "code": "word_not_reviewed",
+      "lesson": 3,
+      "word": "skeleton",
+      "message": "từ core \"skeleton\" (bài 3) không được ôn ở bài sau"
+    },
+    {
+      "code": "word_untested",
+      "lesson": 3,
+      "word": "footprint",
+      "message": "từ core \"footprint\" (bài 3) không được kiểm ở bài 3"
+    },
+    {
+      "code": "word_untested",
+      "lesson": 4,
+      "word": "herbivore",
+      "message": "từ core \"herbivore\" (bài 4) không được kiểm ở bài 4"
+    },
+    {
+      "code": "word_not_reviewed",
+      "lesson": 4,
+      "word": "herbivore",
+      "message": "từ core \"herbivore\" (bài 4) không được ôn ở bài sau"
+    },
+    {
+      "code": "word_untested",
+      "lesson": 4,
+      "word": "carnivore",
+      "message": "từ core \"carnivore\" (bài 4) không được kiểm ở bài 4"
+    },
+    {
+      "code": "word_not_reviewed",
+      "lesson": 4,
+      "word": "carnivore",
+      "message": "từ core \"carnivore\" (bài 4) không được ôn ở bài sau"
+    },
+    {
+      "code": "word_not_reviewed",
+      "lesson": 4,
+      "word": "nest",
+      "message": "từ core \"nest\" (bài 4) không được ôn ở bài sau"
+    },
+    {
+      "code": "word_untested",
+      "lesson": 4,
+      "word": "hatch",
+      "message": "từ core \"hatch\" (bài 4) không được kiểm ở bài 4"
+    },
+    {
+      "code": "word_not_reviewed",
+      "lesson": 4,
+      "word": "hatch",
+      "message": "từ core \"hatch\" (bài 4) không được ôn ở bài sau"
+    },
+    {
+      "code": "word_untested",
+      "lesson": 5,
+      "word": "extinct",
+      "message": "từ core \"extinct\" (bài 5) không được kiểm ở bài 5"
+    },
+    {
+      "code": "word_untested",
+      "lesson": 5,
+      "word": "asteroid",
+      "message": "từ core \"asteroid\" (bài 5) không được kiểm ở bài 5"
+    },
+    {
+      "code": "word_untested",
+      "lesson": 5,
+      "word": "dust",
+      "message": "từ core \"dust\" (bài 5) không được kiểm ở bài 5"
+    },
+    {
+      "code": "topic_quiz_same_sequence",
+      "lesson": 2,
+      "message": "bài 1 và bài 2 cùng dãy format SC · SC · MC · SC · SC · TF (R3)"
+    },
+    {
+      "code": "topic_format_unused",
+      "message": "format cho phép chưa dùng ở Quiz cả chủ đề: fill_blank_bank, order_sequence, picture_bar_chart (R3)"
+    },
+    {
+      "code": "topic_play_repeat",
+      "lesson": 3,
+      "message": "bài 2 và bài 3 cùng dạng Chơi sort_into_groups (R2)"
+    },
+    {
+      "code": "topic_play_repeat",
+      "lesson": 4,
+      "message": "bài 3 và bài 4 cùng dạng Chơi sort_into_groups (R2)"
+    },
+    {
+      "code": "play_legacy_tray",
+      "message": "2 bài Chơi còn là khay cũ (build_tray, chờ SK-079): bài 1, 5"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 1,
+      "cell": "play",
+      "message": "1·play: không chắc ý chính nào (cách ý kế dưới 2 điểm: 1.3, 1.1) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 1,
+      "cell": "q2",
+      "message": "1·q2: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 1,
+      "cell": "q3",
+      "message": "1·q3: không chắc ý chính nào (cách ý kế dưới 2 điểm: 1.2, 1.3) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 1,
+      "cell": "q5",
+      "message": "1·q5: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 1,
+      "cell": "q6",
+      "message": "1·q6: không chắc ý chính nào (hoà điểm: 1.2, 1.3) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 2,
+      "cell": "w2",
+      "message": "2·w2: không chắc ý chính nào (hoà điểm: 1.1, 1.2) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 2,
+      "cell": "play",
+      "message": "2·play: không chắc ý chính nào (cách ý kế dưới 2 điểm: 2.3, 2.1) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 2,
+      "cell": "q1",
+      "message": "2·q1: không chắc ý chính nào (hoà điểm: 2.1, 2.2, 2.3) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 2,
+      "cell": "q2",
+      "message": "2·q2: không chắc ý chính nào (cách ý kế dưới 2 điểm: 2.2, 2.1) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 2,
+      "cell": "q3",
+      "message": "2·q3: không chắc ý chính nào (cách ý kế dưới 2 điểm: 2.1, 2.2) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 2,
+      "cell": "q4",
+      "message": "2·q4: không chắc ý chính nào (cách ý kế dưới 2 điểm: 2.2, 2.1) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 2,
+      "cell": "q5",
+      "message": "2·q5: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 2,
+      "cell": "q6",
+      "message": "2·q6: không chắc ý chính nào (cách ý kế dưới 2 điểm: 2.3, 2.2) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 3,
+      "cell": "w1",
+      "message": "3·w1: không chắc ý chính nào (cách ý kế dưới 2 điểm: 2.2, 2.1) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 3,
+      "cell": "w2",
+      "message": "3·w2: không chắc ý chính nào (cách ý kế dưới 2 điểm: 2.1, 2.2) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 3,
+      "cell": "w3",
+      "message": "3·w3: không chắc ý chính nào (cách ý kế dưới 2 điểm: 1.2, 1.3) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 3,
+      "cell": "play",
+      "message": "3·play: không chắc ý chính nào (cách ý kế dưới 2 điểm: 3.1, 3.2) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 3,
+      "cell": "q2",
+      "message": "3·q2: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 3,
+      "cell": "q3",
+      "message": "3·q3: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 3,
+      "cell": "q4",
+      "message": "3·q4: không chắc ý chính nào (hoà điểm: 3.1, 3.3) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 3,
+      "cell": "q5",
+      "message": "3·q5: không chắc ý chính nào (cách ý kế dưới 2 điểm: 3.1, 3.2) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 3,
+      "cell": "q6",
+      "message": "3·q6: không chắc ý chính nào (hoà điểm: 3.1, 3.2) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 4,
+      "cell": "w1",
+      "message": "4·w1: không chắc ý chính nào (cách ý kế dưới 2 điểm: 3.1, 3.2) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 4,
+      "cell": "w2",
+      "message": "4·w2: không chắc ý chính nào (cách ý kế dưới 2 điểm: 3.1, 3.2) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 4,
+      "cell": "w3",
+      "message": "4·w3: không chắc ý chính nào (cách ý kế dưới 2 điểm: 2.3, 2.2) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 4,
+      "cell": "play",
+      "message": "4·play: không chắc ý chính nào (hoà điểm: 4.2, 4.3) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 4,
+      "cell": "q2",
+      "message": "4·q2: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 4,
+      "cell": "q3",
+      "message": "4·q3: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 4,
+      "cell": "q4",
+      "message": "4·q4: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 5,
+      "cell": "w1",
+      "message": "5·w1: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 5,
+      "cell": "w2",
+      "message": "5·w2: không chắc ý chính nào (hoà điểm: 1.2, 1.3) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 5,
+      "cell": "w3",
+      "message": "5·w3: không chắc ý chính nào (cách ý kế dưới 2 điểm: 3.1, 3.3) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 5,
+      "cell": "play",
+      "message": "5·play: không chắc ý chính nào (cách ý kế dưới 2 điểm: 5.3, 5.2) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 5,
+      "cell": "q3",
+      "message": "5·q3: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 5,
+      "cell": "q4",
+      "message": "5·q4: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    }
+  ],
+  "counts": {
+    "lessons": 5,
+    "key_points": 15,
+    "key_points_unasked": 8,
+    "key_points_dok1_only": 4,
+    "key_points_over_asked": 0,
+    "core_words": 16,
+    "core_untested": 12,
+    "core_untested_in_question": 2,
+    "core_not_reviewed": 9,
+    "same_sequence_pairs": 1,
+    "play_types": 2,
+    "same_play_pairs": 2,
+    "legacy_tray_lessons": 2,
+    "warmup_single_format_lessons": 0,
+    "tier_trend": "phẳng",
+    "unsure_cells": 35,
+    "cells": 49
+  }
+}

@@ -1,0 +1,4787 @@
+{
+  "format": "quiz-audit/1",
+  "generated_at": "2026-11-29 02:07",
+  "command": "quiz audit --all",
+  "topic": {
+    "slug": "sinh-vat-song-o-dau",
+    "dir": "content/explorer/sinh-vat-song-o-dau",
+    "file": "content/explorer/sinh-vat-song-o-dau/_topic.md",
+    "title_en": "Living things and where they live",
+    "age_group": "explorer",
+    "archived": false
+  },
+  "lessons": [
+    {
+      "n": 1,
+      "file": "01-vat-song-hay-khong-song.md",
+      "slug": "vat-song-hay-khong-song",
+      "title_en": "Living or non-living",
+      "key_points": [
+        "People, animals and plants are alive.",
+        "Living things grow and need water and air.",
+        "Non-living things do not grow."
+      ],
+      "vocab": [
+        {
+          "key": "living_thing",
+          "tier": "core",
+          "term_en": "living thing"
+        },
+        {
+          "key": "non_living",
+          "tier": "core",
+          "term_en": "non-living"
+        },
+        {
+          "key": "air",
+          "tier": "extra",
+          "term_en": "air"
+        },
+        {
+          "key": "grow",
+          "tier": "extra",
+          "term_en": "grow"
+        }
+      ],
+      "cells": [
+        "w1",
+        "w2",
+        "play",
+        "q1",
+        "q2",
+        "q3",
+        "q4",
+        "q5",
+        "q6"
+      ]
+    },
+    {
+      "n": 2,
+      "file": "02-vat-song-nao-cung-cu-dong.md",
+      "slug": "vat-song-nao-cung-cu-dong",
+      "title_en": "Living things and movement",
+      "key_points": [
+        "Animals walk, swim, fly and hop.",
+        "Plants move too, but very slowly.",
+        "Some things move but are not alive."
+      ],
+      "vocab": [
+        {
+          "key": "move",
+          "tier": "core",
+          "term_en": "move"
+        },
+        {
+          "key": "alive",
+          "tier": "core",
+          "term_en": "alive"
+        },
+        {
+          "key": "sensitive_plant",
+          "tier": "extra",
+          "term_en": "sensitive plant"
+        },
+        {
+          "key": "vine",
+          "tier": "extra",
+          "term_en": "vine"
+        }
+      ],
+      "cells": [
+        "w1",
+        "w2",
+        "play",
+        "q1",
+        "q2",
+        "q3",
+        "q4",
+        "q5",
+        "q6"
+      ]
+    },
+    {
+      "n": 3,
+      "file": "03-dang-song-da-chet-chua-tung-song.md",
+      "slug": "dang-song-da-chet-chua-tung-song",
+      "title_en": "Alive, dead and never alive",
+      "key_points": [
+        "A green leaf on a tree is alive.",
+        "A dry leaf was alive once. Now it is dead.",
+        "A stone was never alive."
+      ],
+      "vocab": [
+        {
+          "key": "dead",
+          "tier": "core",
+          "term_en": "dead"
+        },
+        {
+          "key": "never_alive",
+          "tier": "core",
+          "term_en": "never alive"
+        },
+        {
+          "key": "leaf",
+          "tier": "extra",
+          "term_en": "leaf"
+        },
+        {
+          "key": "plastic",
+          "tier": "extra",
+          "term_en": "plastic"
+        }
+      ],
+      "cells": [
+        "w1",
+        "w2",
+        "play",
+        "q1",
+        "q2",
+        "q3",
+        "q4",
+        "q5",
+        "q6"
+      ]
+    },
+    {
+      "n": 4,
+      "file": "04-noi-song-cua-con-vat.md",
+      "slug": "noi-song-cua-con-vat",
+      "title_en": "Animal habitats",
+      "key_points": [
+        "Frogs live in ponds. Doucs live in forests.",
+        "A habitat has food, water and hiding places.",
+        "Animals live where they find what they need."
+      ],
+      "vocab": [
+        {
+          "key": "habitat",
+          "tier": "core",
+          "term_en": "habitat"
+        },
+        {
+          "key": "pond",
+          "tier": "core",
+          "term_en": "pond"
+        },
+        {
+          "key": "forest",
+          "tier": "core",
+          "term_en": "forest"
+        },
+        {
+          "key": "mangrove",
+          "tier": "extra",
+          "term_en": "mangrove"
+        },
+        {
+          "key": "mudskipper",
+          "tier": "extra",
+          "term_en": "mudskipper"
+        }
+      ],
+      "cells": [
+        "w1",
+        "w2",
+        "w3",
+        "play",
+        "q1",
+        "q2",
+        "q3",
+        "q4",
+        "q5",
+        "q6"
+      ]
+    },
+    {
+      "n": 5,
+      "file": "05-noi-song-cua-cay.md",
+      "slug": "noi-song-cua-cay",
+      "title_en": "Plant habitats",
+      "key_points": [
+        "A lotus grows in a pond. A cactus grows in sand.",
+        "Plants need water, light and air.",
+        "Different plants need different habitats."
+      ],
+      "vocab": [
+        {
+          "key": "dry",
+          "tier": "core",
+          "term_en": "dry"
+        },
+        {
+          "key": "wet",
+          "tier": "core",
+          "term_en": "wet"
+        },
+        {
+          "key": "shade",
+          "tier": "extra",
+          "term_en": "shade"
+        },
+        {
+          "key": "cactus",
+          "tier": "extra",
+          "term_en": "cactus"
+        }
+      ],
+      "cells": [
+        "w1",
+        "w2",
+        "play",
+        "q1",
+        "q2",
+        "q3",
+        "q4",
+        "q5",
+        "q6"
+      ]
+    },
+    {
+      "n": 6,
+      "file": "06-nhung-noi-song-nho-xiu.md",
+      "slug": "nhung-noi-song-nho-xiu",
+      "title_en": "Plants and animals in microhabitats",
+      "key_points": [
+        "Worms and ants hide under stones.",
+        "Moss grows on old, damp walls.",
+        "These small places are tiny habitats."
+      ],
+      "vocab": [
+        {
+          "key": "microhabitat",
+          "tier": "core",
+          "term_en": "microhabitat"
+        },
+        {
+          "key": "earthworm",
+          "tier": "core",
+          "term_en": "earthworm"
+        },
+        {
+          "key": "moss",
+          "tier": "extra",
+          "term_en": "moss"
+        },
+        {
+          "key": "cricket",
+          "tier": "extra",
+          "term_en": "cricket"
+        }
+      ],
+      "cells": [
+        "w1",
+        "w2",
+        "w3",
+        "play",
+        "q1",
+        "q2",
+        "q3",
+        "q4",
+        "q5",
+        "q6"
+      ]
+    },
+    {
+      "n": 7,
+      "file": "07-bao-ve-nhung-noi-song-nho.md",
+      "slug": "bao-ve-nhung-noi-song-nho",
+      "title_en": "What tiny animals need",
+      "key_points": [
+        "Rubbish and fire can harm tiny habitats.",
+        "Piles of sticks and leaves are hiding places.",
+        "Worms like damp places. Butterflies like sunny flowers."
+      ],
+      "vocab": [
+        {
+          "key": "protect",
+          "tier": "core",
+          "term_en": "protect"
+        },
+        {
+          "key": "rubbish",
+          "tier": "core",
+          "term_en": "rubbish"
+        },
+        {
+          "key": "garden",
+          "tier": "extra",
+          "term_en": "garden"
+        },
+        {
+          "key": "harm",
+          "tier": "extra",
+          "term_en": "harm"
+        }
+      ],
+      "cells": [
+        "w1",
+        "w2",
+        "w3",
+        "play",
+        "q1",
+        "q2",
+        "q3",
+        "q4",
+        "q5",
+        "q6"
+      ]
+    }
+  ],
+  "skipped_lessons": [],
+  "cells": [
+    {
+      "lesson": 1,
+      "cell": "w1",
+      "kind": "warmup",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "goi-ten-va-nhom-dong-vat/ca-va-luong-cu",
+        "same_topic": false,
+        "lesson_n": null
+      },
+      "misconception": null,
+      "question_en": "Which one lives in water and on land?",
+      "answer_en": [
+        "frog"
+      ],
+      "labels_en": [
+        "goldfish",
+        "frog"
+      ],
+      "explanation_en": "Yes! A frog swims and hops on land.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "1·w1",
+      "match": {
+        "key_point": null,
+        "score": 0,
+        "status": "outside",
+        "reason": "ôn chủ đề khác: goi-ten-va-nhom-dong-vat/ca-va-luong-cu",
+        "shared": [],
+        "candidates": []
+      }
+    },
+    {
+      "lesson": 1,
+      "cell": "w2",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha",
+        "same_topic": false,
+        "lesson_n": null
+      },
+      "misconception": null,
+      "question_en": "Wild animals find their own food.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Yes! Nobody feeds a douc in the forest.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "1·w2",
+      "match": {
+        "key_point": null,
+        "score": 0,
+        "status": "outside",
+        "reason": "ôn chủ đề khác: goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha",
+        "shared": [],
+        "candidates": []
+      }
+    },
+    {
+      "lesson": 1,
+      "cell": "play",
+      "kind": "play",
+      "format": "sort_into_groups",
+      "dok": null,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Put each one in its basket.",
+      "answer_en": [
+        "Alive",
+        "Not alive"
+      ],
+      "labels_en": [
+        "Alive",
+        "Not alive",
+        "Hen",
+        "Toy dinosaur",
+        "Young plants",
+        "Toy car",
+        "Watering can",
+        "Lotus"
+      ],
+      "explanation_en": "",
+      "choice_count": 6,
+      "group_count": 2,
+      "cell_id": "1·play",
+      "match": {
+        "key_point": "1.1",
+        "score": 3,
+        "shared": [
+          "plant",
+          "aliv"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.1",
+            "score": 3
+          },
+          {
+            "key_point": "1.2",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 1.1, 1.2"
+      }
+    },
+    {
+      "lesson": 1,
+      "cell": "q1",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which one is alive?",
+      "answer_en": [
+        "cat"
+      ],
+      "labels_en": [
+        "ball",
+        "cat",
+        "sandals"
+      ],
+      "explanation_en": "Yes! A cat eats, drinks and grows.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "1·q1",
+      "match": {
+        "key_point": "1.1",
+        "score": 2,
+        "shared": [
+          "aliv"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.1",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "1.1",
+          "score": 2,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 1,
+      "cell": "q2",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "A ball needs food and water.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "A ball is non-living. It needs no food.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "1·q2",
+      "match": {
+        "key_point": "1.2",
+        "score": 3,
+        "shared": [
+          "need",
+          "water"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.2",
+            "score": 3
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 1,
+      "cell": "q3",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "What does a living thing need?",
+      "answer_en": [
+        "glass of water"
+      ],
+      "labels_en": [
+        "ball",
+        "sandals",
+        "glass of water"
+      ],
+      "explanation_en": "Yes! Every living thing needs water.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "1·q3",
+      "match": {
+        "key_point": "1.2",
+        "score": 5,
+        "shared": [
+          "liv",
+          "thing",
+          "need",
+          "water"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.2",
+            "score": 5
+          },
+          {
+            "key_point": "1.3",
+            "score": 3
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 1,
+      "cell": "q4",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which one is non-living?",
+      "answer_en": [
+        "toy dinosaur"
+      ],
+      "labels_en": [
+        "toy dinosaur",
+        "frog",
+        "lotus"
+      ],
+      "explanation_en": "Yes! A toy dinosaur never eats or grows.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "1·q4",
+      "match": {
+        "key_point": "1.3",
+        "score": 3,
+        "shared": [
+          "non",
+          "liv"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.3",
+            "score": 3
+          },
+          {
+            "key_point": "1.2",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 1.3, 1.2",
+        "hint": {
+          "key_point": "1.3",
+          "score": 4,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 1,
+      "cell": "q5",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which one will grow bigger?",
+      "answer_en": [
+        "young plants"
+      ],
+      "labels_en": [
+        "toy car",
+        "young plants",
+        "ball"
+      ],
+      "explanation_en": "Yes! Young plants grow big and tall.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "1·q5",
+      "match": {
+        "key_point": "1.1",
+        "score": 2,
+        "shared": [
+          "plant"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.1",
+            "score": 2
+          },
+          {
+            "key_point": "1.2",
+            "score": 2
+          },
+          {
+            "key_point": "1.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "1.1",
+          "score": 2,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 1,
+      "cell": "q6",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": "plants_not_alive",
+      "question_en": "Which one is alive, like you?",
+      "answer_en": [
+        "lotus"
+      ],
+      "labels_en": [
+        "balloon",
+        "toy car",
+        "lotus"
+      ],
+      "explanation_en": "Yes! A lotus grows, so it is alive.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "1·q6",
+      "match": {
+        "key_point": "1.1",
+        "score": 2,
+        "shared": [
+          "aliv"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.1",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "1.1",
+          "score": 2,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 2,
+      "cell": "w1",
+      "kind": "warmup",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "sinh-vat-song-o-dau/vat-song-hay-khong-song",
+        "same_topic": true,
+        "lesson_n": 1
+      },
+      "misconception": null,
+      "question_en": "Which one needs water?",
+      "answer_en": [
+        "young plants"
+      ],
+      "labels_en": [
+        "young plants",
+        "ball"
+      ],
+      "explanation_en": "Yes! Young plants need water to grow.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "2·w1",
+      "match": {
+        "key_point": "1.2",
+        "score": 3,
+        "shared": [
+          "need",
+          "water"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.2",
+            "score": 3
+          },
+          {
+            "key_point": "1.1",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 1.2, 1.1",
+        "hint": {
+          "key_point": "1.2",
+          "score": 4,
+          "sure": true
+        }
+      }
+    },
+    {
+      "lesson": 2,
+      "cell": "w2",
+      "kind": "warmup",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "goi-ten-va-nhom-dong-vat/co-the-cac-con-vat",
+        "same_topic": false,
+        "lesson_n": null
+      },
+      "misconception": null,
+      "question_en": "Which one uses legs to jump?",
+      "answer_en": [
+        "frog"
+      ],
+      "labels_en": [
+        "carp",
+        "frog"
+      ],
+      "explanation_en": "Yes! Long back legs help a frog jump.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "2·w2",
+      "match": {
+        "key_point": null,
+        "score": 0,
+        "status": "outside",
+        "reason": "ôn chủ đề khác: goi-ten-va-nhom-dong-vat/co-the-cac-con-vat",
+        "shared": [],
+        "candidates": []
+      }
+    },
+    {
+      "lesson": 2,
+      "cell": "play",
+      "kind": "play",
+      "format": "sort_into_groups",
+      "dok": null,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Put each animal in its basket.",
+      "answer_en": [
+        "Swims",
+        "Flies",
+        "Walks"
+      ],
+      "labels_en": [
+        "Swims",
+        "Flies",
+        "Walks",
+        "Cat",
+        "Carp",
+        "Dog",
+        "Sparrow"
+      ],
+      "explanation_en": "",
+      "choice_count": 4,
+      "group_count": 3,
+      "cell_id": "2·play",
+      "match": {
+        "key_point": "2.1",
+        "score": 4,
+        "shared": [
+          "animal",
+          "walk",
+          "swim"
+        ],
+        "candidates": [
+          {
+            "key_point": "2.1",
+            "score": 4
+          },
+          {
+            "key_point": "1.1",
+            "score": 1
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 2,
+      "cell": "q1",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which animal can swim?",
+      "answer_en": [
+        "carp"
+      ],
+      "labels_en": [
+        "cat",
+        "sparrow",
+        "carp"
+      ],
+      "explanation_en": "Yes! A carp swims by moving its tail.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "2·q1",
+      "match": {
+        "key_point": "2.1",
+        "score": 3,
+        "shared": [
+          "animal",
+          "swim"
+        ],
+        "candidates": [
+          {
+            "key_point": "2.1",
+            "score": 3
+          },
+          {
+            "key_point": "1.1",
+            "score": 1
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 2,
+      "cell": "q2",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "A sensitive plant folds up when touched.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Yes! Later, its leaves open up again.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "2·q2",
+      "match": {
+        "key_point": "2.2",
+        "score": 2,
+        "shared": [
+          "plant"
+        ],
+        "candidates": [
+          {
+            "key_point": "2.2",
+            "score": 2
+          },
+          {
+            "key_point": "1.1",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "2.2",
+          "score": 2,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 2,
+      "cell": "q3",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which plant climbs up a stick?",
+      "answer_en": [
+        "vine"
+      ],
+      "labels_en": [
+        "lotus",
+        "vine",
+        "young plants"
+      ],
+      "explanation_en": "Yes! A vine curls round a stick slowly.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "2·q3",
+      "match": {
+        "key_point": "2.2",
+        "score": 2,
+        "shared": [
+          "plant"
+        ],
+        "candidates": [
+          {
+            "key_point": "2.2",
+            "score": 2
+          },
+          {
+            "key_point": "1.1",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "2.2",
+          "score": 3,
+          "sure": true
+        }
+      }
+    },
+    {
+      "lesson": 2,
+      "cell": "q4",
+      "kind": "quiz",
+      "format": "order_sequence",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Tap from slowest to fastest.",
+      "answer_en": [
+        "snail",
+        "egret",
+        "vine"
+      ],
+      "labels_en": [
+        "snail",
+        "egret",
+        "vine"
+      ],
+      "explanation_en": "Yes! The egret is the fastest one here.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "2·q4",
+      "match": {
+        "key_point": null,
+        "score": 0,
+        "status": "unsure",
+        "reason": "không chung từ nào với ý chính",
+        "shared": [],
+        "candidates": [],
+        "hint": {
+          "key_point": null,
+          "score": 0,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 2,
+      "cell": "q5",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "A plant moves faster than a snail.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Plants move even slower than a snail.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "2·q5",
+      "match": {
+        "key_point": "2.2",
+        "score": 3,
+        "shared": [
+          "plant",
+          "mov"
+        ],
+        "candidates": [
+          {
+            "key_point": "2.2",
+            "score": 3
+          },
+          {
+            "key_point": "2.3",
+            "score": 2
+          },
+          {
+            "key_point": "1.1",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 2.2, 2.3",
+        "hint": {
+          "key_point": "2.2",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 2,
+      "cell": "q6",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": "moving_means_alive",
+      "question_en": "Which one is alive?",
+      "answer_en": [
+        "sensitive plant"
+      ],
+      "labels_en": [
+        "sensitive plant",
+        "balloon",
+        "toy car"
+      ],
+      "explanation_en": "Yes! A sensitive plant grows, so it is alive.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "2·q6",
+      "match": {
+        "key_point": "2.2",
+        "score": 2,
+        "shared": [
+          "plant"
+        ],
+        "candidates": [
+          {
+            "key_point": "2.2",
+            "score": 2
+          },
+          {
+            "key_point": "2.3",
+            "score": 2
+          },
+          {
+            "key_point": "1.1",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "2.2",
+          "score": 2,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 3,
+      "cell": "w1",
+      "kind": "warmup",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "sinh-vat-song-o-dau/vat-song-nao-cung-cu-dong",
+        "same_topic": true,
+        "lesson_n": 2
+      },
+      "misconception": null,
+      "question_en": "Which one is alive?",
+      "answer_en": [
+        "vine"
+      ],
+      "labels_en": [
+        "toy car",
+        "vine"
+      ],
+      "explanation_en": "Yes! A vine grows and climbs slowly.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "3·w1",
+      "match": {
+        "key_point": "2.3",
+        "score": 2,
+        "shared": [
+          "aliv"
+        ],
+        "candidates": [
+          {
+            "key_point": "2.3",
+            "score": 2
+          },
+          {
+            "key_point": "1.1",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "2.2",
+          "score": 2,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 3,
+      "cell": "w2",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "sinh-vat-song-o-dau/vat-song-hay-khong-song",
+        "same_topic": true,
+        "lesson_n": 1
+      },
+      "misconception": null,
+      "question_en": "Living things need water.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Yes! Plants and animals all need water.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "3·w2",
+      "match": {
+        "key_point": "1.2",
+        "score": 5,
+        "shared": [
+          "liv",
+          "thing",
+          "need",
+          "water"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.2",
+            "score": 5
+          },
+          {
+            "key_point": "1.3",
+            "score": 3
+          },
+          {
+            "key_point": "2.3",
+            "score": 1
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 3,
+      "cell": "play",
+      "kind": "play",
+      "format": "sort_into_groups",
+      "dok": null,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Put each one in its basket.",
+      "answer_en": [
+        "Alive",
+        "Dead",
+        "Never alive"
+      ],
+      "labels_en": [
+        "Alive",
+        "Dead",
+        "Never alive",
+        "Snail",
+        "Plastic bottle",
+        "Young plants",
+        "Dry stick",
+        "Glass marbles"
+      ],
+      "explanation_en": "",
+      "choice_count": 5,
+      "group_count": 3,
+      "cell_id": "3·play",
+      "match": {
+        "key_point": "3.2",
+        "score": 4,
+        "shared": [
+          "dry",
+          "aliv",
+          "dead"
+        ],
+        "candidates": [
+          {
+            "key_point": "3.2",
+            "score": 4
+          },
+          {
+            "key_point": "3.3",
+            "score": 3
+          },
+          {
+            "key_point": "3.1",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 3.2, 3.3"
+      }
+    },
+    {
+      "lesson": 3,
+      "cell": "q1",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which leaf is alive?",
+      "answer_en": [
+        "green leaves"
+      ],
+      "labels_en": [
+        "green leaves",
+        "dry leaf"
+      ],
+      "explanation_en": "Yes! A green leaf on a tree is alive.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "3·q1",
+      "match": {
+        "key_point": "3.1",
+        "score": 4,
+        "shared": [
+          "green",
+          "leaf",
+          "aliv"
+        ],
+        "candidates": [
+          {
+            "key_point": "3.1",
+            "score": 4
+          },
+          {
+            "key_point": "3.2",
+            "score": 3
+          },
+          {
+            "key_point": "3.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 3.1, 3.2",
+        "hint": {
+          "key_point": "3.1",
+          "score": 5,
+          "sure": true
+        }
+      }
+    },
+    {
+      "lesson": 3,
+      "cell": "q2",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "A dry leaf was once alive.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Yes! It grew on a tree, then fell.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "3·q2",
+      "match": {
+        "key_point": "3.2",
+        "score": 5,
+        "shared": [
+          "dry",
+          "leaf",
+          "aliv",
+          "onc"
+        ],
+        "candidates": [
+          {
+            "key_point": "3.2",
+            "score": 5
+          },
+          {
+            "key_point": "3.1",
+            "score": 3
+          },
+          {
+            "key_point": "3.3",
+            "score": 2
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 3,
+      "cell": "q3",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which one was never alive?",
+      "answer_en": [
+        "plastic bottle"
+      ],
+      "labels_en": [
+        "plastic bottle",
+        "snail",
+        "dry leaf"
+      ],
+      "explanation_en": "Yes! People made this bottle in a factory.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "3·q3",
+      "match": {
+        "key_point": "3.3",
+        "score": 3,
+        "shared": [
+          "never",
+          "aliv"
+        ],
+        "candidates": [
+          {
+            "key_point": "3.3",
+            "score": 3
+          },
+          {
+            "key_point": "3.1",
+            "score": 2
+          },
+          {
+            "key_point": "3.2",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 3.3, 3.1",
+        "hint": {
+          "key_point": "3.3",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 3,
+      "cell": "q4",
+      "kind": "quiz",
+      "format": "order_sequence",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Tap to show how a leaf changes.",
+      "answer_en": [
+        "yellow leaf",
+        "dry leaf",
+        "green leaves"
+      ],
+      "labels_en": [
+        "yellow leaf",
+        "dry leaf",
+        "green leaves"
+      ],
+      "explanation_en": "Yes! Old leaves turn yellow, then fall.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "3·q4",
+      "match": {
+        "key_point": "3.1",
+        "score": 3,
+        "shared": [
+          "green",
+          "leaf"
+        ],
+        "candidates": [
+          {
+            "key_point": "3.1",
+            "score": 3
+          },
+          {
+            "key_point": "3.2",
+            "score": 3
+          }
+        ],
+        "status": "unsure",
+        "reason": "hoà điểm: 3.1, 3.2",
+        "hint": {
+          "key_point": "3.1",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 3,
+      "cell": "q5",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which one is dead now?",
+      "answer_en": [
+        "dry stick"
+      ],
+      "labels_en": [
+        "snail",
+        "dry stick",
+        "marbles"
+      ],
+      "explanation_en": "Yes! The stick grew on a tree once.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "3·q5",
+      "match": {
+        "key_point": "3.2",
+        "score": 4,
+        "shared": [
+          "dry",
+          "now",
+          "dead"
+        ],
+        "candidates": [
+          {
+            "key_point": "3.2",
+            "score": 4
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 3,
+      "cell": "q6",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": "non_living_means_dead",
+      "question_en": "A stone is dead.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "A stone was never alive. It cannot die.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "3·q6",
+      "match": {
+        "key_point": "3.2",
+        "score": 2,
+        "shared": [
+          "dead"
+        ],
+        "candidates": [
+          {
+            "key_point": "3.2",
+            "score": 2
+          },
+          {
+            "key_point": "3.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "3.3",
+          "score": 4,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 4,
+      "cell": "w1",
+      "kind": "warmup",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "sinh-vat-song-o-dau/dang-song-da-chet-chua-tung-song",
+        "same_topic": true,
+        "lesson_n": 3
+      },
+      "misconception": null,
+      "question_en": "Which leaf is dead?",
+      "answer_en": [
+        "dry leaf"
+      ],
+      "labels_en": [
+        "green leaves",
+        "dry leaf"
+      ],
+      "explanation_en": "Yes! A dry, brown leaf is dead.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "4·w1",
+      "match": {
+        "key_point": "3.2",
+        "score": 4,
+        "shared": [
+          "dry",
+          "leaf",
+          "dead"
+        ],
+        "candidates": [
+          {
+            "key_point": "3.2",
+            "score": 4
+          },
+          {
+            "key_point": "3.1",
+            "score": 2
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 4,
+      "cell": "w2",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "sinh-vat-song-o-dau/vat-song-nao-cung-cu-dong",
+        "same_topic": true,
+        "lesson_n": 2
+      },
+      "misconception": null,
+      "question_en": "A balloon floats up, so it is alive.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "A balloon moves, but it is not alive.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "4·w2",
+      "match": {
+        "key_point": "2.3",
+        "score": 2,
+        "shared": [
+          "aliv"
+        ],
+        "candidates": [
+          {
+            "key_point": "2.3",
+            "score": 2
+          },
+          {
+            "key_point": "1.1",
+            "score": 1
+          },
+          {
+            "key_point": "3.1",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "2.3",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 4,
+      "cell": "w3",
+      "kind": "warmup",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "goi-ten-va-nhom-dong-vat/con-trung-va-con-vat-nhieu-chan",
+        "same_topic": false,
+        "lesson_n": null
+      },
+      "misconception": null,
+      "question_en": "Which one is an insect?",
+      "answer_en": [
+        "dragonfly"
+      ],
+      "labels_en": [
+        "dragonfly",
+        "spider"
+      ],
+      "explanation_en": "Yes! A dragonfly has six legs.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "4·w3",
+      "match": {
+        "key_point": null,
+        "score": 0,
+        "status": "outside",
+        "reason": "ôn chủ đề khác: goi-ten-va-nhom-dong-vat/con-trung-va-con-vat-nhieu-chan",
+        "shared": [],
+        "candidates": []
+      }
+    },
+    {
+      "lesson": 4,
+      "cell": "play",
+      "kind": "play",
+      "format": "sort_into_groups",
+      "dok": null,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Put each animal in its basket.",
+      "answer_en": [
+        "Forest",
+        "Pond",
+        "Sea"
+      ],
+      "labels_en": [
+        "Forest",
+        "Pond",
+        "Sea",
+        "Starfish",
+        "Frog",
+        "Douc",
+        "Carp",
+        "Dolphin"
+      ],
+      "explanation_en": "",
+      "choice_count": 5,
+      "group_count": 3,
+      "cell_id": "4·play",
+      "match": {
+        "key_point": "4.1",
+        "score": 5,
+        "shared": [
+          "frog",
+          "pond",
+          "douc",
+          "forest"
+        ],
+        "candidates": [
+          {
+            "key_point": "4.1",
+            "score": 5
+          },
+          {
+            "key_point": "4.3",
+            "score": 2
+          },
+          {
+            "key_point": "1.1",
+            "score": 1
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 4,
+      "cell": "q1",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which animal lives in a pond?",
+      "answer_en": [
+        "frog"
+      ],
+      "labels_en": [
+        "douc",
+        "starfish",
+        "frog"
+      ],
+      "explanation_en": "Yes! A frog swims and hides in ponds.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "4·q1",
+      "match": {
+        "key_point": "4.1",
+        "score": 4,
+        "shared": [
+          "frog",
+          "liv",
+          "pond"
+        ],
+        "candidates": [
+          {
+            "key_point": "4.1",
+            "score": 4
+          },
+          {
+            "key_point": "4.3",
+            "score": 3
+          },
+          {
+            "key_point": "1.1",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 4.1, 4.3",
+        "hint": {
+          "key_point": "4.1",
+          "score": 4,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 4,
+      "cell": "q2",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "A douc lives in the forest.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Yes! Tall forest trees keep a douc safe.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "4·q2",
+      "match": {
+        "key_point": "4.1",
+        "score": 4,
+        "shared": [
+          "liv",
+          "douc",
+          "forest"
+        ],
+        "candidates": [
+          {
+            "key_point": "4.1",
+            "score": 4
+          },
+          {
+            "key_point": "4.3",
+            "score": 2
+          },
+          {
+            "key_point": "1.2",
+            "score": 1
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 4,
+      "cell": "q3",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Where does a starfish live?",
+      "answer_en": [
+        "sea"
+      ],
+      "labels_en": [
+        "pond",
+        "sea",
+        "forest"
+      ],
+      "explanation_en": "Yes! A starfish lives on rocks in the sea.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "4·q3",
+      "match": {
+        "key_point": "4.3",
+        "score": 3,
+        "shared": [
+          "liv",
+          "wher"
+        ],
+        "candidates": [
+          {
+            "key_point": "4.3",
+            "score": 3
+          },
+          {
+            "key_point": "4.1",
+            "score": 2
+          },
+          {
+            "key_point": "1.2",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 4.3, 4.1",
+        "hint": {
+          "key_point": "4.3",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 4,
+      "cell": "q4",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "A fish needs water. Where can it live?",
+      "answer_en": [
+        "pond"
+      ],
+      "labels_en": [
+        "pond",
+        "forest",
+        "sand hills"
+      ],
+      "explanation_en": "Yes! A pond has water for fish.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "4·q4",
+      "match": {
+        "key_point": "4.3",
+        "score": 4,
+        "shared": [
+          "liv",
+          "wher",
+          "need"
+        ],
+        "candidates": [
+          {
+            "key_point": "4.3",
+            "score": 4
+          },
+          {
+            "key_point": "4.1",
+            "score": 3
+          },
+          {
+            "key_point": "1.2",
+            "score": 3
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 4.3, 4.1",
+        "hint": {
+          "key_point": "4.3",
+          "score": 4,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 4,
+      "cell": "q5",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "A dolphin can live in a pond.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "A dolphin needs lots of room to swim.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "4·q5",
+      "match": {
+        "key_point": "4.1",
+        "score": 3,
+        "shared": [
+          "liv",
+          "pond"
+        ],
+        "candidates": [
+          {
+            "key_point": "4.1",
+            "score": 3
+          },
+          {
+            "key_point": "4.3",
+            "score": 2
+          },
+          {
+            "key_point": "1.2",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 4.1, 4.3",
+        "hint": {
+          "key_point": "4.1",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 4,
+      "cell": "q6",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": "habitat_is_a_home",
+      "question_en": "A frog finds food in its pond.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Yes! A habitat gives food and hiding places.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "4·q6",
+      "match": {
+        "key_point": "4.1",
+        "score": 3,
+        "shared": [
+          "frog",
+          "pond"
+        ],
+        "candidates": [
+          {
+            "key_point": "4.1",
+            "score": 3
+          },
+          {
+            "key_point": "4.2",
+            "score": 2
+          },
+          {
+            "key_point": "4.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 4.1, 4.2",
+        "hint": {
+          "key_point": "4.2",
+          "score": 5,
+          "sure": true
+        }
+      }
+    },
+    {
+      "lesson": 5,
+      "cell": "w1",
+      "kind": "warmup",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "sinh-vat-song-o-dau/noi-song-cua-con-vat",
+        "same_topic": true,
+        "lesson_n": 4
+      },
+      "misconception": null,
+      "question_en": "Which animal lives in the forest?",
+      "answer_en": [
+        "douc"
+      ],
+      "labels_en": [
+        "douc",
+        "climbing perch"
+      ],
+      "explanation_en": "Yes! A douc climbs tall forest trees.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "5·w1",
+      "match": {
+        "key_point": "4.1",
+        "score": 4,
+        "shared": [
+          "liv",
+          "douc",
+          "forest"
+        ],
+        "candidates": [
+          {
+            "key_point": "4.1",
+            "score": 4
+          },
+          {
+            "key_point": "4.3",
+            "score": 3
+          },
+          {
+            "key_point": "1.1",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 4.1, 4.3",
+        "hint": {
+          "key_point": "4.1",
+          "score": 4,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 5,
+      "cell": "w2",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "sinh-vat-song-o-dau/dang-song-da-chet-chua-tung-song",
+        "same_topic": true,
+        "lesson_n": 3
+      },
+      "misconception": null,
+      "question_en": "A dry stick was once alive.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Yes! It grew on a tree, then dried.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "5·w2",
+      "match": {
+        "key_point": "3.2",
+        "score": 4,
+        "shared": [
+          "dry",
+          "aliv",
+          "onc"
+        ],
+        "candidates": [
+          {
+            "key_point": "3.2",
+            "score": 4
+          },
+          {
+            "key_point": "3.1",
+            "score": 2
+          },
+          {
+            "key_point": "3.3",
+            "score": 2
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 5,
+      "cell": "play",
+      "kind": "play",
+      "format": "sort_into_groups",
+      "dok": null,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Put each plant in its basket.",
+      "answer_en": [
+        "In water",
+        "On land"
+      ],
+      "labels_en": [
+        "In water",
+        "On land",
+        "Cactus",
+        "Rice plants",
+        "Fern",
+        "Water hyacinth"
+      ],
+      "explanation_en": "",
+      "choice_count": 4,
+      "group_count": 2,
+      "cell_id": "5·play",
+      "match": {
+        "key_point": "5.2",
+        "score": 3,
+        "shared": [
+          "plant",
+          "water"
+        ],
+        "candidates": [
+          {
+            "key_point": "5.2",
+            "score": 3
+          },
+          {
+            "key_point": "5.1",
+            "score": 2
+          },
+          {
+            "key_point": "5.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 5.2, 5.1"
+      }
+    },
+    {
+      "lesson": 5,
+      "cell": "q1",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which plant grows in a pond?",
+      "answer_en": [
+        "lotus"
+      ],
+      "labels_en": [
+        "cactus",
+        "lotus",
+        "fern"
+      ],
+      "explanation_en": "Yes! Lotus roots grow in the pond mud.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "5·q1",
+      "match": {
+        "key_point": "5.1",
+        "score": 4,
+        "shared": [
+          "lotu",
+          "grow",
+          "pond"
+        ],
+        "candidates": [
+          {
+            "key_point": "5.1",
+            "score": 4
+          },
+          {
+            "key_point": "5.2",
+            "score": 2
+          },
+          {
+            "key_point": "5.3",
+            "score": 2
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 5,
+      "cell": "q2",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "A cactus needs lots of water.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "A cactus keeps water inside. It needs little.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "5·q2",
+      "match": {
+        "key_point": "5.2",
+        "score": 3,
+        "shared": [
+          "need",
+          "water"
+        ],
+        "candidates": [
+          {
+            "key_point": "5.2",
+            "score": 3
+          },
+          {
+            "key_point": "5.1",
+            "score": 2
+          },
+          {
+            "key_point": "5.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 5.2, 5.1",
+        "hint": {
+          "key_point": "5.2",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 5,
+      "cell": "q3",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which plant grows in salty mud?",
+      "answer_en": [
+        "mangrove tree"
+      ],
+      "labels_en": [
+        "mangrove tree",
+        "bamboo",
+        "lotus"
+      ],
+      "explanation_en": "Yes! Mangrove roots hold the mud tight.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "5·q3",
+      "match": {
+        "key_point": "5.1",
+        "score": 2,
+        "shared": [
+          "grow"
+        ],
+        "candidates": [
+          {
+            "key_point": "5.1",
+            "score": 2
+          },
+          {
+            "key_point": "5.2",
+            "score": 2
+          },
+          {
+            "key_point": "5.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "5.1",
+          "score": 2,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 5,
+      "cell": "q4",
+      "kind": "quiz",
+      "format": "order_sequence",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Tap from dry to wet.",
+      "answer_en": [
+        "pond",
+        "sand hills",
+        "shady forest"
+      ],
+      "labels_en": [
+        "pond",
+        "sand hills",
+        "shady forest"
+      ],
+      "explanation_en": "Yes! Plants grow in dry and wet places.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "5·q4",
+      "match": {
+        "key_point": "5.1",
+        "score": 3,
+        "shared": [
+          "pond",
+          "sand"
+        ],
+        "candidates": [
+          {
+            "key_point": "5.1",
+            "score": 3
+          },
+          {
+            "key_point": "4.1",
+            "score": 2
+          },
+          {
+            "key_point": "3.2",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 5.1, 4.1",
+        "hint": {
+          "key_point": "5.1",
+          "score": 4,
+          "sure": true
+        }
+      }
+    },
+    {
+      "lesson": 5,
+      "cell": "q5",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which plant likes shade?",
+      "answer_en": [
+        "fern"
+      ],
+      "labels_en": [
+        "rice plants",
+        "cactus",
+        "fern"
+      ],
+      "explanation_en": "Yes! Ferns grow well in cool, damp shade.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "5·q5",
+      "match": {
+        "key_point": "5.2",
+        "score": 2,
+        "shared": [
+          "plant"
+        ],
+        "candidates": [
+          {
+            "key_point": "5.2",
+            "score": 2
+          },
+          {
+            "key_point": "5.3",
+            "score": 2
+          },
+          {
+            "key_point": "1.1",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "5.1",
+          "score": 2,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 5,
+      "cell": "q6",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": "plants_grow_anywhere",
+      "question_en": "A lotus can grow in dry sand.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "A lotus needs a pond. Sand is too dry.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "5·q6",
+      "match": {
+        "key_point": "5.1",
+        "score": 4,
+        "shared": [
+          "lotu",
+          "grow",
+          "sand"
+        ],
+        "candidates": [
+          {
+            "key_point": "5.1",
+            "score": 4
+          },
+          {
+            "key_point": "1.2",
+            "score": 1
+          },
+          {
+            "key_point": "1.3",
+            "score": 1
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 6,
+      "cell": "w1",
+      "kind": "warmup",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "sinh-vat-song-o-dau/noi-song-cua-cay",
+        "same_topic": true,
+        "lesson_n": 5
+      },
+      "misconception": null,
+      "question_en": "Which plant likes dry, sunny sand?",
+      "answer_en": [
+        "cactus"
+      ],
+      "labels_en": [
+        "lotus",
+        "cactus"
+      ],
+      "explanation_en": "Yes! A cactus keeps water in its stem.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "6·w1",
+      "match": {
+        "key_point": "5.1",
+        "score": 3,
+        "shared": [
+          "cactu",
+          "sand"
+        ],
+        "candidates": [
+          {
+            "key_point": "5.1",
+            "score": 3
+          },
+          {
+            "key_point": "5.2",
+            "score": 2
+          },
+          {
+            "key_point": "5.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 5.1, 5.2",
+        "hint": {
+          "key_point": "5.1",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 6,
+      "cell": "w2",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "sinh-vat-song-o-dau/noi-song-cua-con-vat",
+        "same_topic": true,
+        "lesson_n": 4
+      },
+      "misconception": null,
+      "question_en": "A starfish lives in a pond.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "A starfish needs the salty sea.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "6·w2",
+      "match": {
+        "key_point": "4.1",
+        "score": 3,
+        "shared": [
+          "liv",
+          "pond"
+        ],
+        "candidates": [
+          {
+            "key_point": "4.1",
+            "score": 3
+          },
+          {
+            "key_point": "4.3",
+            "score": 2
+          },
+          {
+            "key_point": "1.2",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 4.1, 4.3",
+        "hint": {
+          "key_point": "4.1",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 6,
+      "cell": "w3",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "goi-ten-va-nhom-dong-vat/con-trung-va-con-vat-nhieu-chan",
+        "same_topic": false,
+        "lesson_n": null
+      },
+      "misconception": null,
+      "question_en": "An ant has six legs.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Yes! An ant is an insect.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "6·w3",
+      "match": {
+        "key_point": null,
+        "score": 0,
+        "status": "outside",
+        "reason": "ôn chủ đề khác: goi-ten-va-nhom-dong-vat/con-trung-va-con-vat-nhieu-chan",
+        "shared": [],
+        "candidates": []
+      }
+    },
+    {
+      "lesson": 6,
+      "cell": "play",
+      "kind": "play",
+      "format": "sort_into_groups",
+      "dok": null,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Put each tiny animal in its basket.",
+      "answer_en": [
+        "Insect",
+        "Not an insect"
+      ],
+      "labels_en": [
+        "Insect",
+        "Not an insect",
+        "Ant",
+        "Earthworm",
+        "Spider",
+        "Cricket"
+      ],
+      "explanation_en": "",
+      "choice_count": 4,
+      "group_count": 2,
+      "cell_id": "6·play",
+      "match": {
+        "key_point": "6.1",
+        "score": 2,
+        "shared": [
+          "ant"
+        ],
+        "candidates": [
+          {
+            "key_point": "6.1",
+            "score": 2
+          },
+          {
+            "key_point": "6.3",
+            "score": 2
+          },
+          {
+            "key_point": "1.1",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung"
+      }
+    },
+    {
+      "lesson": 6,
+      "cell": "q1",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which one is a tiny habitat?",
+      "answer_en": [
+        "under a stone"
+      ],
+      "labels_en": [
+        "sea",
+        "forest",
+        "under a stone"
+      ],
+      "explanation_en": "Yes! Many tiny animals live under stones.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "6·q1",
+      "match": {
+        "key_point": "6.3",
+        "score": 3,
+        "shared": [
+          "tiny",
+          "habitat"
+        ],
+        "candidates": [
+          {
+            "key_point": "6.3",
+            "score": 3
+          },
+          {
+            "key_point": "6.1",
+            "score": 2
+          },
+          {
+            "key_point": "3.3",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 6.3, 6.1",
+        "hint": {
+          "key_point": "6.3",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 6,
+      "cell": "q2",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "A spider can live on an old wall.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Yes! Spiders hide in cracks in old walls.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "6·q2",
+      "match": {
+        "key_point": "6.2",
+        "score": 3,
+        "shared": [
+          "old",
+          "wall"
+        ],
+        "candidates": [
+          {
+            "key_point": "6.2",
+            "score": 3
+          },
+          {
+            "key_point": "1.2",
+            "score": 1
+          },
+          {
+            "key_point": "1.3",
+            "score": 1
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 6,
+      "cell": "q3",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which animal lives under a stone?",
+      "answer_en": [
+        "earthworm"
+      ],
+      "labels_en": [
+        "buffalo",
+        "earthworm",
+        "carp"
+      ],
+      "explanation_en": "Yes! Earthworms like dark, damp soil.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "6·q3",
+      "match": {
+        "key_point": "6.1",
+        "score": 2,
+        "shared": [
+          "ston"
+        ],
+        "candidates": [
+          {
+            "key_point": "6.1",
+            "score": 2
+          },
+          {
+            "key_point": "4.3",
+            "score": 2
+          },
+          {
+            "key_point": "1.1",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "6.1",
+          "score": 2,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 6,
+      "cell": "q4",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which one could live in dry leaves?",
+      "answer_en": [
+        "cricket"
+      ],
+      "labels_en": [
+        "cricket",
+        "climbing perch",
+        "egret"
+      ],
+      "explanation_en": "Yes! Crickets hide in leaves and grass.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "6·q4",
+      "match": {
+        "key_point": "1.2",
+        "score": 1,
+        "shared": [
+          "liv"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.2",
+            "score": 1
+          },
+          {
+            "key_point": "1.3",
+            "score": 1
+          },
+          {
+            "key_point": "3.2",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "6.1",
+          "score": 2,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 6,
+      "cell": "q5",
+      "kind": "quiz",
+      "format": "order_sequence",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Tap from the smallest place to the biggest.",
+      "answer_en": [
+        "sea",
+        "under a stone",
+        "pond"
+      ],
+      "labels_en": [
+        "sea",
+        "under a stone",
+        "pond"
+      ],
+      "explanation_en": "Yes! The sea is the biggest habitat here.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "6·q5",
+      "match": {
+        "key_point": "6.1",
+        "score": 2,
+        "shared": [
+          "ston"
+        ],
+        "candidates": [
+          {
+            "key_point": "6.1",
+            "score": 2
+          },
+          {
+            "key_point": "6.3",
+            "score": 2
+          },
+          {
+            "key_point": "3.3",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "6.3",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 6,
+      "cell": "q6",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": "small_animals_are_insects",
+      "question_en": "An earthworm is an insect.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Insects have six legs. An earthworm has none.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "6·q6",
+      "match": {
+        "key_point": null,
+        "score": 0,
+        "status": "unsure",
+        "reason": "không chung từ nào với ý chính",
+        "shared": [],
+        "candidates": [],
+        "hint": {
+          "key_point": "1.3",
+          "score": 1,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 7,
+      "cell": "w1",
+      "kind": "warmup",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "sinh-vat-song-o-dau/nhung-noi-song-nho-xiu",
+        "same_topic": true,
+        "lesson_n": 6
+      },
+      "misconception": null,
+      "question_en": "Where do earthworms hide?",
+      "answer_en": [
+        "under a stone"
+      ],
+      "labels_en": [
+        "under a stone",
+        "sea"
+      ],
+      "explanation_en": "Yes! It is dark and damp under a stone.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "7·w1",
+      "match": {
+        "key_point": "6.1",
+        "score": 3,
+        "shared": [
+          "hid",
+          "ston"
+        ],
+        "candidates": [
+          {
+            "key_point": "6.1",
+            "score": 3
+          },
+          {
+            "key_point": "3.3",
+            "score": 1
+          },
+          {
+            "key_point": "4.2",
+            "score": 1
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 7,
+      "cell": "w2",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "sinh-vat-song-o-dau/dang-song-da-chet-chua-tung-song",
+        "same_topic": true,
+        "lesson_n": 3
+      },
+      "misconception": null,
+      "question_en": "A plastic bottle was made in a factory.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Yes! A plastic bottle was never alive.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "7·w2",
+      "match": {
+        "key_point": null,
+        "score": 0,
+        "status": "unsure",
+        "reason": "không chung từ nào với ý chính",
+        "shared": [],
+        "candidates": [],
+        "hint": {
+          "key_point": "3.3",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 7,
+      "cell": "w3",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "goi-ten-va-nhom-dong-vat/con-trung-va-con-vat-nhieu-chan",
+        "same_topic": false,
+        "lesson_n": null
+      },
+      "misconception": null,
+      "question_en": "A spider is an insect.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "A spider has eight legs. It is not an insect.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "7·w3",
+      "match": {
+        "key_point": null,
+        "score": 0,
+        "status": "outside",
+        "reason": "ôn chủ đề khác: goi-ten-va-nhom-dong-vat/con-trung-va-con-vat-nhieu-chan",
+        "shared": [],
+        "candidates": []
+      }
+    },
+    {
+      "lesson": 7,
+      "cell": "play",
+      "kind": "play",
+      "format": "sort_into_groups",
+      "dok": null,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Put each picture in its basket.",
+      "answer_en": [
+        "Helps tiny animals",
+        "Harms tiny animals"
+      ],
+      "labels_en": [
+        "Helps tiny animals",
+        "Harms tiny animals",
+        "Dish of water",
+        "Burning leaves",
+        "Flower bed",
+        "Bug spray",
+        "Bamboo tubes"
+      ],
+      "explanation_en": "",
+      "choice_count": 5,
+      "group_count": 2,
+      "cell_id": "7·play",
+      "match": {
+        "key_point": "7.1",
+        "score": 3,
+        "shared": [
+          "harm",
+          "tiny"
+        ],
+        "candidates": [
+          {
+            "key_point": "7.1",
+            "score": 3
+          },
+          {
+            "key_point": "7.2",
+            "score": 2
+          },
+          {
+            "key_point": "7.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 7.1, 7.2"
+      }
+    },
+    {
+      "lesson": 7,
+      "cell": "q1",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which one harms tiny animals?",
+      "answer_en": [
+        "rubbish"
+      ],
+      "labels_en": [
+        "flower bed",
+        "rubbish",
+        "dish of water"
+      ],
+      "explanation_en": "Yes! Put rubbish in the bin.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "7·q1",
+      "match": {
+        "key_point": "7.1",
+        "score": 4,
+        "shared": [
+          "rubbish",
+          "harm",
+          "tiny"
+        ],
+        "candidates": [
+          {
+            "key_point": "7.1",
+            "score": 4
+          },
+          {
+            "key_point": "1.1",
+            "score": 1
+          },
+          {
+            "key_point": "2.1",
+            "score": 1
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 7,
+      "cell": "q2",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "We put the stone back after looking.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Yes! Tiny animals need their stone back.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "7·q2",
+      "match": {
+        "key_point": "3.3",
+        "score": 1,
+        "shared": [
+          "ston"
+        ],
+        "candidates": [
+          {
+            "key_point": "3.3",
+            "score": 1
+          },
+          {
+            "key_point": "6.1",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "7.1",
+          "score": 2,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 7,
+      "cell": "q3",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "What helps butterflies?",
+      "answer_en": [
+        "flower bed"
+      ],
+      "labels_en": [
+        "bamboo tubes",
+        "pile of sticks",
+        "flower bed"
+      ],
+      "explanation_en": "Yes! Butterflies drink sweet juice from flowers.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "7·q3",
+      "match": {
+        "key_point": "7.3",
+        "score": 3,
+        "shared": [
+          "butterfly",
+          "flower"
+        ],
+        "candidates": [
+          {
+            "key_point": "7.3",
+            "score": 3
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 7,
+      "cell": "q4",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Burning dry leaves helps tiny animals.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Fire burns the places where tiny animals hide.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "7·q4",
+      "match": {
+        "key_point": "7.1",
+        "score": 2,
+        "shared": [
+          "tiny"
+        ],
+        "candidates": [
+          {
+            "key_point": "7.1",
+            "score": 2
+          },
+          {
+            "key_point": "7.2",
+            "score": 2
+          },
+          {
+            "key_point": "1.1",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "7.2",
+          "score": 4,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 7,
+      "cell": "q5",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which one needs a dark, damp place?",
+      "answer_en": [
+        "earthworm"
+      ],
+      "labels_en": [
+        "butterfly",
+        "earthworm",
+        "sparrow"
+      ],
+      "explanation_en": "Yes! Sun and wind dry out its skin.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "7·q5",
+      "match": {
+        "key_point": "7.3",
+        "score": 3,
+        "shared": [
+          "damp",
+          "plac"
+        ],
+        "candidates": [
+          {
+            "key_point": "7.3",
+            "score": 3
+          },
+          {
+            "key_point": "7.2",
+            "score": 2
+          },
+          {
+            "key_point": "1.2",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 7.3, 7.2",
+        "hint": {
+          "key_point": "7.3",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 7,
+      "cell": "q6",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": "tiny_animals_same_place",
+      "question_en": "Which one likes to sit in the sun?",
+      "answer_en": [
+        "lizard"
+      ],
+      "labels_en": [
+        "lizard",
+        "earthworm",
+        "millipede"
+      ],
+      "explanation_en": "Yes! A lizard warms up in the sun.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "7·q6",
+      "match": {
+        "key_point": null,
+        "score": 0,
+        "status": "unsure",
+        "reason": "không chung từ nào với ý chính",
+        "shared": [],
+        "candidates": [],
+        "hint": {
+          "key_point": null,
+          "score": 0,
+          "sure": false
+        }
+      }
+    }
+  ],
+  "key_points": [
+    {
+      "id": "1.1",
+      "lesson": 1,
+      "index": 1,
+      "en": "People, animals and plants are alive.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [],
+      "maybe": [
+        "1·play",
+        "1·q1",
+        "1·q5",
+        "1·q6",
+        "2·w1",
+        "2·q2",
+        "2·q3",
+        "2·q5",
+        "2·q6",
+        "3·w1",
+        "4·w2",
+        "4·q1",
+        "5·w1",
+        "5·q5",
+        "6·play",
+        "6·q3",
+        "7·q4"
+      ]
+    },
+    {
+      "id": "1.2",
+      "lesson": 1,
+      "index": 2,
+      "en": "Living things grow and need water and air.",
+      "asked": [
+        "1·q2",
+        "1·q3",
+        "3·w2"
+      ],
+      "asked_count": 3,
+      "max_dok": 1,
+      "play": [],
+      "maybe": [
+        "1·play",
+        "1·q4",
+        "1·q5",
+        "2·w1",
+        "4·q3",
+        "4·q4",
+        "4·q5",
+        "6·w2",
+        "6·q4",
+        "7·q5"
+      ]
+    },
+    {
+      "id": "1.3",
+      "lesson": 1,
+      "index": 3,
+      "en": "Non-living things do not grow.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [],
+      "maybe": [
+        "1·q4",
+        "1·q5",
+        "6·q4",
+        "6·q6"
+      ]
+    },
+    {
+      "id": "2.1",
+      "lesson": 2,
+      "index": 1,
+      "en": "Animals walk, swim, fly and hop.",
+      "asked": [
+        "2·q1"
+      ],
+      "asked_count": 1,
+      "max_dok": 1,
+      "play": [
+        "2·play"
+      ],
+      "maybe": []
+    },
+    {
+      "id": "2.2",
+      "lesson": 2,
+      "index": 2,
+      "en": "Plants move too, but very slowly.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [],
+      "maybe": [
+        "2·q2",
+        "2·q3",
+        "2·q5",
+        "2·q6",
+        "3·w1"
+      ]
+    },
+    {
+      "id": "2.3",
+      "lesson": 2,
+      "index": 3,
+      "en": "Some things move but are not alive.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [],
+      "maybe": [
+        "2·q5",
+        "2·q6",
+        "3·w1",
+        "4·w2"
+      ]
+    },
+    {
+      "id": "3.1",
+      "lesson": 3,
+      "index": 1,
+      "en": "A green leaf on a tree is alive.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [],
+      "maybe": [
+        "3·play",
+        "3·q1",
+        "3·q3",
+        "3·q4",
+        "4·w2"
+      ]
+    },
+    {
+      "id": "3.2",
+      "lesson": 3,
+      "index": 2,
+      "en": "A dry leaf was alive once. Now it is dead.",
+      "asked": [
+        "3·q2",
+        "3·q5",
+        "4·w1",
+        "5·w2"
+      ],
+      "asked_count": 4,
+      "max_dok": 2,
+      "play": [],
+      "maybe": [
+        "3·play",
+        "3·q1",
+        "3·q3",
+        "3·q4",
+        "3·q6",
+        "5·q4",
+        "6·q4"
+      ]
+    },
+    {
+      "id": "3.3",
+      "lesson": 3,
+      "index": 3,
+      "en": "A stone was never alive.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [],
+      "maybe": [
+        "3·play",
+        "3·q1",
+        "3·q3",
+        "3·q6",
+        "6·q1",
+        "6·q5",
+        "7·w2",
+        "7·q2"
+      ]
+    },
+    {
+      "id": "4.1",
+      "lesson": 4,
+      "index": 1,
+      "en": "Frogs live in ponds. Doucs live in forests.",
+      "asked": [
+        "4·q2"
+      ],
+      "asked_count": 1,
+      "max_dok": 1,
+      "play": [
+        "4·play"
+      ],
+      "maybe": [
+        "4·q1",
+        "4·q3",
+        "4·q4",
+        "4·q5",
+        "4·q6",
+        "5·w1",
+        "5·q4",
+        "6·w2"
+      ]
+    },
+    {
+      "id": "4.2",
+      "lesson": 4,
+      "index": 2,
+      "en": "A habitat has food, water and hiding places.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [],
+      "maybe": [
+        "4·q6"
+      ]
+    },
+    {
+      "id": "4.3",
+      "lesson": 4,
+      "index": 3,
+      "en": "Animals live where they find what they need.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [],
+      "maybe": [
+        "4·q1",
+        "4·q3",
+        "4·q4",
+        "4·q5",
+        "4·q6",
+        "5·w1",
+        "6·w2",
+        "6·q3"
+      ]
+    },
+    {
+      "id": "5.1",
+      "lesson": 5,
+      "index": 1,
+      "en": "A lotus grows in a pond. A cactus grows in sand.",
+      "asked": [
+        "5·q1",
+        "5·q6"
+      ],
+      "asked_count": 2,
+      "max_dok": 2,
+      "play": [],
+      "maybe": [
+        "5·play",
+        "5·q2",
+        "5·q3",
+        "5·q4",
+        "5·q5",
+        "6·w1"
+      ]
+    },
+    {
+      "id": "5.2",
+      "lesson": 5,
+      "index": 2,
+      "en": "Plants need water, light and air.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [],
+      "maybe": [
+        "5·play",
+        "5·q2",
+        "5·q3",
+        "5·q5",
+        "6·w1"
+      ]
+    },
+    {
+      "id": "5.3",
+      "lesson": 5,
+      "index": 3,
+      "en": "Different plants need different habitats.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [],
+      "maybe": [
+        "5·play",
+        "5·q2",
+        "5·q3",
+        "5·q5",
+        "6·w1"
+      ]
+    },
+    {
+      "id": "6.1",
+      "lesson": 6,
+      "index": 1,
+      "en": "Worms and ants hide under stones.",
+      "asked": [
+        "7·w1"
+      ],
+      "asked_count": 1,
+      "max_dok": 1,
+      "play": [],
+      "maybe": [
+        "6·play",
+        "6·q1",
+        "6·q3",
+        "6·q4",
+        "6·q5",
+        "7·q2"
+      ]
+    },
+    {
+      "id": "6.2",
+      "lesson": 6,
+      "index": 2,
+      "en": "Moss grows on old, damp walls.",
+      "asked": [
+        "6·q2"
+      ],
+      "asked_count": 1,
+      "max_dok": 1,
+      "play": [],
+      "maybe": []
+    },
+    {
+      "id": "6.3",
+      "lesson": 6,
+      "index": 3,
+      "en": "These small places are tiny habitats.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [],
+      "maybe": [
+        "6·play",
+        "6·q1",
+        "6·q5"
+      ]
+    },
+    {
+      "id": "7.1",
+      "lesson": 7,
+      "index": 1,
+      "en": "Rubbish and fire can harm tiny habitats.",
+      "asked": [
+        "7·q1"
+      ],
+      "asked_count": 1,
+      "max_dok": 1,
+      "play": [],
+      "maybe": [
+        "7·play",
+        "7·q2",
+        "7·q4"
+      ]
+    },
+    {
+      "id": "7.2",
+      "lesson": 7,
+      "index": 2,
+      "en": "Piles of sticks and leaves are hiding places.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [],
+      "maybe": [
+        "7·play",
+        "7·q4",
+        "7·q5"
+      ]
+    },
+    {
+      "id": "7.3",
+      "lesson": 7,
+      "index": 3,
+      "en": "Worms like damp places. Butterflies like sunny flowers.",
+      "asked": [
+        "7·q3"
+      ],
+      "asked_count": 1,
+      "max_dok": 1,
+      "play": [],
+      "maybe": [
+        "7·play",
+        "7·q5"
+      ]
+    }
+  ],
+  "core_words": [
+    {
+      "lesson": 1,
+      "key": "living_thing",
+      "term": "living thing",
+      "tested_in": [],
+      "in_question": [
+        "q3"
+      ],
+      "reviewed_in": [
+        {
+          "lesson": 3,
+          "cell": "w2"
+        }
+      ],
+      "last_lesson": false
+    },
+    {
+      "lesson": 1,
+      "key": "non_living",
+      "term": "non-living",
+      "tested_in": [],
+      "in_question": [
+        "q4"
+      ],
+      "reviewed_in": [],
+      "last_lesson": false
+    },
+    {
+      "lesson": 2,
+      "key": "move",
+      "term": "move",
+      "tested_in": [],
+      "in_question": [
+        "q5"
+      ],
+      "reviewed_in": [],
+      "last_lesson": false
+    },
+    {
+      "lesson": 2,
+      "key": "alive",
+      "term": "alive",
+      "tested_in": [],
+      "in_question": [
+        "q6"
+      ],
+      "reviewed_in": [
+        {
+          "lesson": 3,
+          "cell": "w1"
+        },
+        {
+          "lesson": 3,
+          "cell": "q1"
+        },
+        {
+          "lesson": 3,
+          "cell": "q2"
+        },
+        {
+          "lesson": 3,
+          "cell": "q3"
+        },
+        {
+          "lesson": 4,
+          "cell": "w2"
+        },
+        {
+          "lesson": 5,
+          "cell": "w2"
+        }
+      ],
+      "last_lesson": false
+    },
+    {
+      "lesson": 3,
+      "key": "dead",
+      "term": "dead",
+      "tested_in": [],
+      "in_question": [
+        "q5",
+        "q6"
+      ],
+      "reviewed_in": [
+        {
+          "lesson": 4,
+          "cell": "w1"
+        }
+      ],
+      "last_lesson": false
+    },
+    {
+      "lesson": 3,
+      "key": "never_alive",
+      "term": "never alive",
+      "tested_in": [],
+      "in_question": [
+        "q3"
+      ],
+      "reviewed_in": [],
+      "last_lesson": false
+    },
+    {
+      "lesson": 4,
+      "key": "habitat",
+      "term": "habitat",
+      "tested_in": [],
+      "in_question": [],
+      "reviewed_in": [
+        {
+          "lesson": 6,
+          "cell": "q1"
+        }
+      ],
+      "last_lesson": false
+    },
+    {
+      "lesson": 4,
+      "key": "pond",
+      "term": "pond",
+      "tested_in": [
+        "q4"
+      ],
+      "in_question": [
+        "q1",
+        "q5",
+        "q6"
+      ],
+      "reviewed_in": [
+        {
+          "lesson": 5,
+          "cell": "q1"
+        },
+        {
+          "lesson": 5,
+          "cell": "q4"
+        },
+        {
+          "lesson": 6,
+          "cell": "w2"
+        },
+        {
+          "lesson": 6,
+          "cell": "q5"
+        }
+      ],
+      "last_lesson": false
+    },
+    {
+      "lesson": 4,
+      "key": "forest",
+      "term": "forest",
+      "tested_in": [
+        "q2 (câu hỏi)"
+      ],
+      "in_question": [],
+      "reviewed_in": [
+        {
+          "lesson": 5,
+          "cell": "w1"
+        },
+        {
+          "lesson": 5,
+          "cell": "q4"
+        },
+        {
+          "lesson": 6,
+          "cell": "q1"
+        }
+      ],
+      "last_lesson": false
+    },
+    {
+      "lesson": 5,
+      "key": "dry",
+      "term": "dry",
+      "tested_in": [],
+      "in_question": [
+        "q4",
+        "q6"
+      ],
+      "reviewed_in": [
+        {
+          "lesson": 6,
+          "cell": "w1"
+        },
+        {
+          "lesson": 6,
+          "cell": "q4"
+        },
+        {
+          "lesson": 7,
+          "cell": "q4"
+        }
+      ],
+      "last_lesson": false
+    },
+    {
+      "lesson": 5,
+      "key": "wet",
+      "term": "wet",
+      "tested_in": [],
+      "in_question": [
+        "q4"
+      ],
+      "reviewed_in": [],
+      "last_lesson": false
+    },
+    {
+      "lesson": 6,
+      "key": "microhabitat",
+      "term": "microhabitat",
+      "tested_in": [],
+      "in_question": [],
+      "reviewed_in": [],
+      "last_lesson": false
+    },
+    {
+      "lesson": 6,
+      "key": "earthworm",
+      "term": "earthworm",
+      "tested_in": [
+        "q3"
+      ],
+      "in_question": [
+        "q6"
+      ],
+      "reviewed_in": [
+        {
+          "lesson": 7,
+          "cell": "w1"
+        },
+        {
+          "lesson": 7,
+          "cell": "q5"
+        },
+        {
+          "lesson": 7,
+          "cell": "q6"
+        }
+      ],
+      "last_lesson": false
+    },
+    {
+      "lesson": 7,
+      "key": "protect",
+      "term": "protect",
+      "tested_in": [],
+      "in_question": [],
+      "reviewed_in": [],
+      "last_lesson": true
+    },
+    {
+      "lesson": 7,
+      "key": "rubbish",
+      "term": "rubbish",
+      "tested_in": [
+        "q1"
+      ],
+      "in_question": [],
+      "reviewed_in": [],
+      "last_lesson": true
+    }
+  ],
+  "extra_words": [
+    {
+      "lesson": 1,
+      "key": "air",
+      "term": "air"
+    },
+    {
+      "lesson": 1,
+      "key": "grow",
+      "term": "grow"
+    },
+    {
+      "lesson": 2,
+      "key": "sensitive_plant",
+      "term": "sensitive plant"
+    },
+    {
+      "lesson": 2,
+      "key": "vine",
+      "term": "vine"
+    },
+    {
+      "lesson": 3,
+      "key": "leaf",
+      "term": "leaf"
+    },
+    {
+      "lesson": 3,
+      "key": "plastic",
+      "term": "plastic"
+    },
+    {
+      "lesson": 4,
+      "key": "mangrove",
+      "term": "mangrove"
+    },
+    {
+      "lesson": 4,
+      "key": "mudskipper",
+      "term": "mudskipper"
+    },
+    {
+      "lesson": 5,
+      "key": "shade",
+      "term": "shade"
+    },
+    {
+      "lesson": 5,
+      "key": "cactus",
+      "term": "cactus"
+    },
+    {
+      "lesson": 6,
+      "key": "moss",
+      "term": "moss"
+    },
+    {
+      "lesson": 6,
+      "key": "cricket",
+      "term": "cricket"
+    },
+    {
+      "lesson": 7,
+      "key": "garden",
+      "term": "garden"
+    },
+    {
+      "lesson": 7,
+      "key": "harm",
+      "term": "harm"
+    }
+  ],
+  "template": {
+    "lessons": [
+      {
+        "lesson": 1,
+        "quiz_formats": [
+          "single_choice",
+          "true_false",
+          "single_choice",
+          "single_choice",
+          "single_choice",
+          "single_choice"
+        ],
+        "warmup_formats": [
+          "single_choice",
+          "true_false"
+        ],
+        "warmup_distinct": 2,
+        "play": "sort_into_groups",
+        "play_groups": 2,
+        "play_items": 6,
+        "q5_format": "single_choice",
+        "q5_choices": 3,
+        "tier": 2,
+        "tier_source": "estimated",
+        "tier_play": 2,
+        "tier_q5": 2
+      },
+      {
+        "lesson": 2,
+        "quiz_formats": [
+          "single_choice",
+          "true_false",
+          "single_choice",
+          "order_sequence",
+          "true_false",
+          "single_choice"
+        ],
+        "warmup_formats": [
+          "single_choice",
+          "single_choice"
+        ],
+        "warmup_distinct": 1,
+        "play": "sort_into_groups",
+        "play_groups": 3,
+        "play_items": 4,
+        "q5_format": "true_false",
+        "q5_choices": 2,
+        "tier": 3,
+        "tier_source": "estimated",
+        "tier_play": 3,
+        "tier_q5": 1
+      },
+      {
+        "lesson": 3,
+        "quiz_formats": [
+          "single_choice",
+          "true_false",
+          "single_choice",
+          "order_sequence",
+          "single_choice",
+          "true_false"
+        ],
+        "warmup_formats": [
+          "single_choice",
+          "true_false"
+        ],
+        "warmup_distinct": 2,
+        "play": "sort_into_groups",
+        "play_groups": 3,
+        "play_items": 5,
+        "q5_format": "single_choice",
+        "q5_choices": 3,
+        "tier": 3,
+        "tier_source": "estimated",
+        "tier_play": 3,
+        "tier_q5": 2
+      },
+      {
+        "lesson": 4,
+        "quiz_formats": [
+          "single_choice",
+          "true_false",
+          "single_choice",
+          "single_choice",
+          "true_false",
+          "true_false"
+        ],
+        "warmup_formats": [
+          "single_choice",
+          "true_false",
+          "single_choice"
+        ],
+        "warmup_distinct": 2,
+        "play": "sort_into_groups",
+        "play_groups": 3,
+        "play_items": 5,
+        "q5_format": "true_false",
+        "q5_choices": 2,
+        "tier": 3,
+        "tier_source": "estimated",
+        "tier_play": 3,
+        "tier_q5": 1
+      },
+      {
+        "lesson": 5,
+        "quiz_formats": [
+          "single_choice",
+          "true_false",
+          "single_choice",
+          "order_sequence",
+          "single_choice",
+          "true_false"
+        ],
+        "warmup_formats": [
+          "single_choice",
+          "true_false"
+        ],
+        "warmup_distinct": 2,
+        "play": "sort_into_groups",
+        "play_groups": 2,
+        "play_items": 4,
+        "q5_format": "single_choice",
+        "q5_choices": 3,
+        "tier": 2,
+        "tier_source": "estimated",
+        "tier_play": 1,
+        "tier_q5": 2
+      },
+      {
+        "lesson": 6,
+        "quiz_formats": [
+          "single_choice",
+          "true_false",
+          "single_choice",
+          "single_choice",
+          "order_sequence",
+          "true_false"
+        ],
+        "warmup_formats": [
+          "single_choice",
+          "true_false",
+          "true_false"
+        ],
+        "warmup_distinct": 2,
+        "play": "sort_into_groups",
+        "play_groups": 2,
+        "play_items": 4,
+        "q5_format": "order_sequence",
+        "q5_choices": 3,
+        "tier": 2,
+        "tier_source": "estimated",
+        "tier_play": 1,
+        "tier_q5": 2
+      },
+      {
+        "lesson": 7,
+        "quiz_formats": [
+          "single_choice",
+          "true_false",
+          "single_choice",
+          "true_false",
+          "single_choice",
+          "single_choice"
+        ],
+        "warmup_formats": [
+          "single_choice",
+          "true_false",
+          "true_false"
+        ],
+        "warmup_distinct": 2,
+        "play": "sort_into_groups",
+        "play_groups": 2,
+        "play_items": 5,
+        "q5_format": "single_choice",
+        "q5_choices": 3,
+        "tier": 2,
+        "tier_source": "estimated",
+        "tier_play": 2,
+        "tier_q5": 2
+      }
+    ],
+    "allowed_formats": [
+      "single_choice",
+      "true_false",
+      "order_sequence"
+    ],
+    "unused_formats": [],
+    "same_sequence_pairs": [],
+    "play_types": [
+      "sort_into_groups"
+    ],
+    "same_play_pairs": [
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        6,
+        7
+      ]
+    ],
+    "warmup_single_format_lessons": [
+      2
+    ],
+    "tier_source": "estimated",
+    "tier_drops": [
+      [
+        4,
+        5
+      ]
+    ],
+    "tier_trend": "giảm"
+  },
+  "warnings": [
+    {
+      "code": "lp_unasked",
+      "key_point": "1.1",
+      "lesson": 1,
+      "message": "ý 1.1 không được câu nào hỏi (có thể: 1·play, 1·q1, 1·q5, 1·q6, 2·w1, 2·q2, 2·q3, 2·q5, 2·q6, 3·w1, 4·w2, 4·q1, 5·w1, 5·q5, 6·play, 6·q3, 7·q4 [?]): \"People, animals and plants are alive.\""
+    },
+    {
+      "code": "lp_dok1_only",
+      "key_point": "1.2",
+      "lesson": 1,
+      "message": "ý 1.2 chỉ được hỏi ở DOK 1 (1·q2, 1·q3, 3·w2) (có thể thêm: 1·play, 1·q4, 1·q5, 2·w1, 4·q3, 4·q4, 4·q5, 6·w2, 6·q4, 7·q5 [?])"
+    },
+    {
+      "code": "lp_unasked",
+      "key_point": "1.3",
+      "lesson": 1,
+      "message": "ý 1.3 không được câu nào hỏi (có thể: 1·q4, 1·q5, 6·q4, 6·q6 [?]): \"Non-living things do not grow.\""
+    },
+    {
+      "code": "lp_dok1_only",
+      "key_point": "2.1",
+      "lesson": 2,
+      "message": "ý 2.1 chỉ được hỏi ở DOK 1 (2·q1)"
+    },
+    {
+      "code": "lp_unasked",
+      "key_point": "2.2",
+      "lesson": 2,
+      "message": "ý 2.2 không được câu nào hỏi (có thể: 2·q2, 2·q3, 2·q5, 2·q6, 3·w1 [?]): \"Plants move too, but very slowly.\""
+    },
+    {
+      "code": "lp_unasked",
+      "key_point": "2.3",
+      "lesson": 2,
+      "message": "ý 2.3 không được câu nào hỏi (có thể: 2·q5, 2·q6, 3·w1, 4·w2 [?]): \"Some things move but are not alive.\""
+    },
+    {
+      "code": "lp_unasked",
+      "key_point": "3.1",
+      "lesson": 3,
+      "message": "ý 3.1 không được câu nào hỏi (có thể: 3·play, 3·q1, 3·q3, 3·q4, 4·w2 [?]): \"A green leaf on a tree is alive.\""
+    },
+    {
+      "code": "lp_unasked",
+      "key_point": "3.3",
+      "lesson": 3,
+      "message": "ý 3.3 không được câu nào hỏi (có thể: 3·play, 3·q1, 3·q3, 3·q6, 6·q1, 6·q5, 7·w2, 7·q2 [?]): \"A stone was never alive.\""
+    },
+    {
+      "code": "lp_dok1_only",
+      "key_point": "4.1",
+      "lesson": 4,
+      "message": "ý 4.1 chỉ được hỏi ở DOK 1 (4·q2) (có thể thêm: 4·q1, 4·q3, 4·q4, 4·q5, 4·q6, 5·w1, 5·q4, 6·w2 [?])"
+    },
+    {
+      "code": "lp_unasked",
+      "key_point": "4.2",
+      "lesson": 4,
+      "message": "ý 4.2 không được câu nào hỏi (có thể: 4·q6 [?]): \"A habitat has food, water and hiding places.\""
+    },
+    {
+      "code": "lp_unasked",
+      "key_point": "4.3",
+      "lesson": 4,
+      "message": "ý 4.3 không được câu nào hỏi (có thể: 4·q1, 4·q3, 4·q4, 4·q5, 4·q6, 5·w1, 6·w2, 6·q3 [?]): \"Animals live where they find what they need.\""
+    },
+    {
+      "code": "lp_unasked",
+      "key_point": "5.2",
+      "lesson": 5,
+      "message": "ý 5.2 không được câu nào hỏi (có thể: 5·play, 5·q2, 5·q3, 5·q5, 6·w1 [?]): \"Plants need water, light and air.\""
+    },
+    {
+      "code": "lp_unasked",
+      "key_point": "5.3",
+      "lesson": 5,
+      "message": "ý 5.3 không được câu nào hỏi (có thể: 5·play, 5·q2, 5·q3, 5·q5, 6·w1 [?]): \"Different plants need different habitats.\""
+    },
+    {
+      "code": "lp_dok1_only",
+      "key_point": "6.1",
+      "lesson": 6,
+      "message": "ý 6.1 chỉ được hỏi ở DOK 1 (7·w1) (có thể thêm: 6·play, 6·q1, 6·q3, 6·q4, 6·q5, 7·q2 [?])"
+    },
+    {
+      "code": "lp_dok1_only",
+      "key_point": "6.2",
+      "lesson": 6,
+      "message": "ý 6.2 chỉ được hỏi ở DOK 1 (6·q2)"
+    },
+    {
+      "code": "lp_unasked",
+      "key_point": "6.3",
+      "lesson": 6,
+      "message": "ý 6.3 không được câu nào hỏi (có thể: 6·play, 6·q1, 6·q5 [?]): \"These small places are tiny habitats.\""
+    },
+    {
+      "code": "lp_dok1_only",
+      "key_point": "7.1",
+      "lesson": 7,
+      "message": "ý 7.1 chỉ được hỏi ở DOK 1 (7·q1) (có thể thêm: 7·play, 7·q2, 7·q4 [?])"
+    },
+    {
+      "code": "lp_unasked",
+      "key_point": "7.2",
+      "lesson": 7,
+      "message": "ý 7.2 không được câu nào hỏi (có thể: 7·play, 7·q4, 7·q5 [?]): \"Piles of sticks and leaves are hiding places.\""
+    },
+    {
+      "code": "lp_dok1_only",
+      "key_point": "7.3",
+      "lesson": 7,
+      "message": "ý 7.3 chỉ được hỏi ở DOK 1 (7·q3) (có thể thêm: 7·play, 7·q5 [?])"
+    },
+    {
+      "code": "word_untested",
+      "lesson": 1,
+      "word": "living thing",
+      "message": "từ core \"living thing\" (bài 1) không được kiểm ở bài 1 (chỉ có trong câu hỏi q3)"
+    },
+    {
+      "code": "word_untested",
+      "lesson": 1,
+      "word": "non-living",
+      "message": "từ core \"non-living\" (bài 1) không được kiểm ở bài 1 (chỉ có trong câu hỏi q4)"
+    },
+    {
+      "code": "word_not_reviewed",
+      "lesson": 1,
+      "word": "non-living",
+      "message": "từ core \"non-living\" (bài 1) không được ôn ở bài sau"
+    },
+    {
+      "code": "word_untested",
+      "lesson": 2,
+      "word": "move",
+      "message": "từ core \"move\" (bài 2) không được kiểm ở bài 2 (chỉ có trong câu hỏi q5)"
+    },
+    {
+      "code": "word_not_reviewed",
+      "lesson": 2,
+      "word": "move",
+      "message": "từ core \"move\" (bài 2) không được ôn ở bài sau"
+    },
+    {
+      "code": "word_untested",
+      "lesson": 2,
+      "word": "alive",
+      "message": "từ core \"alive\" (bài 2) không được kiểm ở bài 2 (chỉ có trong câu hỏi q6)"
+    },
+    {
+      "code": "word_untested",
+      "lesson": 3,
+      "word": "dead",
+      "message": "từ core \"dead\" (bài 3) không được kiểm ở bài 3 (chỉ có trong câu hỏi q5, q6)"
+    },
+    {
+      "code": "word_untested",
+      "lesson": 3,
+      "word": "never alive",
+      "message": "từ core \"never alive\" (bài 3) không được kiểm ở bài 3 (chỉ có trong câu hỏi q3)"
+    },
+    {
+      "code": "word_not_reviewed",
+      "lesson": 3,
+      "word": "never alive",
+      "message": "từ core \"never alive\" (bài 3) không được ôn ở bài sau"
+    },
+    {
+      "code": "word_untested",
+      "lesson": 4,
+      "word": "habitat",
+      "message": "từ core \"habitat\" (bài 4) không được kiểm ở bài 4"
+    },
+    {
+      "code": "word_untested",
+      "lesson": 5,
+      "word": "dry",
+      "message": "từ core \"dry\" (bài 5) không được kiểm ở bài 5 (chỉ có trong câu hỏi q4, q6)"
+    },
+    {
+      "code": "word_untested",
+      "lesson": 5,
+      "word": "wet",
+      "message": "từ core \"wet\" (bài 5) không được kiểm ở bài 5 (chỉ có trong câu hỏi q4)"
+    },
+    {
+      "code": "word_not_reviewed",
+      "lesson": 5,
+      "word": "wet",
+      "message": "từ core \"wet\" (bài 5) không được ôn ở bài sau"
+    },
+    {
+      "code": "word_untested",
+      "lesson": 6,
+      "word": "microhabitat",
+      "message": "từ core \"microhabitat\" (bài 6) không được kiểm ở bài 6"
+    },
+    {
+      "code": "word_not_reviewed",
+      "lesson": 6,
+      "word": "microhabitat",
+      "message": "từ core \"microhabitat\" (bài 6) không được ôn ở bài sau"
+    },
+    {
+      "code": "word_untested",
+      "lesson": 7,
+      "word": "protect",
+      "message": "từ core \"protect\" (bài 7) không được kiểm ở bài 7"
+    },
+    {
+      "code": "topic_play_repeat",
+      "lesson": 2,
+      "message": "bài 1 và bài 2 cùng dạng Chơi sort_into_groups (R2)"
+    },
+    {
+      "code": "topic_play_repeat",
+      "lesson": 3,
+      "message": "bài 2 và bài 3 cùng dạng Chơi sort_into_groups (R2)"
+    },
+    {
+      "code": "topic_play_repeat",
+      "lesson": 4,
+      "message": "bài 3 và bài 4 cùng dạng Chơi sort_into_groups (R2)"
+    },
+    {
+      "code": "topic_play_repeat",
+      "lesson": 5,
+      "message": "bài 4 và bài 5 cùng dạng Chơi sort_into_groups (R2)"
+    },
+    {
+      "code": "topic_play_repeat",
+      "lesson": 6,
+      "message": "bài 5 và bài 6 cùng dạng Chơi sort_into_groups (R2)"
+    },
+    {
+      "code": "topic_play_repeat",
+      "lesson": 7,
+      "message": "bài 6 và bài 7 cùng dạng Chơi sort_into_groups (R2)"
+    },
+    {
+      "code": "warmup_same_format",
+      "lesson": 2,
+      "message": "bài 2: Khởi động chỉ một dạng (SC) (R5)"
+    },
+    {
+      "code": "topic_curve_drop",
+      "lesson": 5,
+      "message": "bậc giảm từ bài 4 (3) sang bài 5 (2) (R1)"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 1,
+      "cell": "play",
+      "message": "1·play: không chắc ý chính nào (cách ý kế dưới 2 điểm: 1.1, 1.2) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 1,
+      "cell": "q1",
+      "message": "1·q1: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 1,
+      "cell": "q4",
+      "message": "1·q4: không chắc ý chính nào (cách ý kế dưới 2 điểm: 1.3, 1.2) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 1,
+      "cell": "q5",
+      "message": "1·q5: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 1,
+      "cell": "q6",
+      "message": "1·q6: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 2,
+      "cell": "w1",
+      "message": "2·w1: không chắc ý chính nào (cách ý kế dưới 2 điểm: 1.2, 1.1) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 2,
+      "cell": "q2",
+      "message": "2·q2: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 2,
+      "cell": "q3",
+      "message": "2·q3: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 2,
+      "cell": "q4",
+      "message": "2·q4: không chắc ý chính nào (không chung từ nào với ý chính) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 2,
+      "cell": "q5",
+      "message": "2·q5: không chắc ý chính nào (cách ý kế dưới 2 điểm: 2.2, 2.3) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 2,
+      "cell": "q6",
+      "message": "2·q6: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 3,
+      "cell": "w1",
+      "message": "3·w1: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 3,
+      "cell": "play",
+      "message": "3·play: không chắc ý chính nào (cách ý kế dưới 2 điểm: 3.2, 3.3) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 3,
+      "cell": "q1",
+      "message": "3·q1: không chắc ý chính nào (cách ý kế dưới 2 điểm: 3.1, 3.2) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 3,
+      "cell": "q3",
+      "message": "3·q3: không chắc ý chính nào (cách ý kế dưới 2 điểm: 3.3, 3.1) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 3,
+      "cell": "q4",
+      "message": "3·q4: không chắc ý chính nào (hoà điểm: 3.1, 3.2) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 3,
+      "cell": "q6",
+      "message": "3·q6: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 4,
+      "cell": "w2",
+      "message": "4·w2: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 4,
+      "cell": "q1",
+      "message": "4·q1: không chắc ý chính nào (cách ý kế dưới 2 điểm: 4.1, 4.3) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 4,
+      "cell": "q3",
+      "message": "4·q3: không chắc ý chính nào (cách ý kế dưới 2 điểm: 4.3, 4.1) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 4,
+      "cell": "q4",
+      "message": "4·q4: không chắc ý chính nào (cách ý kế dưới 2 điểm: 4.3, 4.1) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 4,
+      "cell": "q5",
+      "message": "4·q5: không chắc ý chính nào (cách ý kế dưới 2 điểm: 4.1, 4.3) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 4,
+      "cell": "q6",
+      "message": "4·q6: không chắc ý chính nào (cách ý kế dưới 2 điểm: 4.1, 4.2) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 5,
+      "cell": "w1",
+      "message": "5·w1: không chắc ý chính nào (cách ý kế dưới 2 điểm: 4.1, 4.3) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 5,
+      "cell": "play",
+      "message": "5·play: không chắc ý chính nào (cách ý kế dưới 2 điểm: 5.2, 5.1) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 5,
+      "cell": "q2",
+      "message": "5·q2: không chắc ý chính nào (cách ý kế dưới 2 điểm: 5.2, 5.1) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 5,
+      "cell": "q3",
+      "message": "5·q3: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 5,
+      "cell": "q4",
+      "message": "5·q4: không chắc ý chính nào (cách ý kế dưới 2 điểm: 5.1, 4.1) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 5,
+      "cell": "q5",
+      "message": "5·q5: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 6,
+      "cell": "w1",
+      "message": "6·w1: không chắc ý chính nào (cách ý kế dưới 2 điểm: 5.1, 5.2) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 6,
+      "cell": "w2",
+      "message": "6·w2: không chắc ý chính nào (cách ý kế dưới 2 điểm: 4.1, 4.3) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 6,
+      "cell": "play",
+      "message": "6·play: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 6,
+      "cell": "q1",
+      "message": "6·q1: không chắc ý chính nào (cách ý kế dưới 2 điểm: 6.3, 6.1) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 6,
+      "cell": "q3",
+      "message": "6·q3: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 6,
+      "cell": "q4",
+      "message": "6·q4: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 6,
+      "cell": "q5",
+      "message": "6·q5: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 6,
+      "cell": "q6",
+      "message": "6·q6: không chắc ý chính nào (không chung từ nào với ý chính) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 7,
+      "cell": "w2",
+      "message": "7·w2: không chắc ý chính nào (không chung từ nào với ý chính) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 7,
+      "cell": "play",
+      "message": "7·play: không chắc ý chính nào (cách ý kế dưới 2 điểm: 7.1, 7.2) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 7,
+      "cell": "q2",
+      "message": "7·q2: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 7,
+      "cell": "q4",
+      "message": "7·q4: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 7,
+      "cell": "q5",
+      "message": "7·q5: không chắc ý chính nào (cách ý kế dưới 2 điểm: 7.3, 7.2) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 7,
+      "cell": "q6",
+      "message": "7·q6: không chắc ý chính nào (không chung từ nào với ý chính) [?]"
+    }
+  ],
+  "counts": {
+    "lessons": 7,
+    "key_points": 21,
+    "key_points_unasked": 12,
+    "key_points_dok1_only": 7,
+    "key_points_over_asked": 0,
+    "core_words": 15,
+    "core_untested": 11,
+    "core_untested_in_question": 8,
+    "core_not_reviewed": 5,
+    "same_sequence_pairs": 0,
+    "play_types": 1,
+    "same_play_pairs": 6,
+    "legacy_tray_lessons": 0,
+    "warmup_single_format_lessons": 1,
+    "tier_trend": "giảm",
+    "unsure_cells": 43,
+    "cells": 66
+  }
+}

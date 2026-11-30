@@ -1,0 +1,2868 @@
+{
+  "format": "quiz-audit/1",
+  "generated_at": "2026-11-29 02:07",
+  "command": "quiz audit --all",
+  "topic": {
+    "slug": "chuoi-thuc-an",
+    "dir": "content/explorer/chuoi-thuc-an",
+    "file": "content/explorer/chuoi-thuc-an/_topic.md",
+    "title_en": "Introduction to food chains",
+    "age_group": "explorer",
+    "archived": false
+  },
+  "lessons": [
+    {
+      "n": 1,
+      "file": "01-con-vat-kiem-an-the-nao.md",
+      "slug": "con-vat-kiem-an-the-nao",
+      "title_en": "How animals get food",
+      "key_points": [
+        "Animals need food to live and grow.",
+        "Some animals graze. Some animals hunt.",
+        "People feed pets and farm animals."
+      ],
+      "vocab": [
+        {
+          "key": "food",
+          "tier": "core",
+          "term_en": "food"
+        },
+        {
+          "key": "hunt",
+          "tier": "core",
+          "term_en": "hunt"
+        },
+        {
+          "key": "graze",
+          "tier": "core",
+          "term_en": "graze"
+        },
+        {
+          "key": "feed",
+          "tier": "extra",
+          "term_en": "feed"
+        }
+      ],
+      "cells": [
+        "w1",
+        "w2",
+        "w3",
+        "play",
+        "q1",
+        "q2",
+        "q3",
+        "q4",
+        "q5",
+        "q6"
+      ]
+    },
+    {
+      "n": 2,
+      "file": "02-chuoi-thuc-an-la-gi.md",
+      "slug": "chuoi-thuc-an-la-gi",
+      "title_en": "Introduction to food chains",
+      "key_points": [
+        "Animals eat plants or other animals.",
+        "A food chain starts with a plant.",
+        "The arrow goes from food to eater."
+      ],
+      "vocab": [
+        {
+          "key": "food_chain",
+          "tier": "core",
+          "term_en": "food chain"
+        },
+        {
+          "key": "arrow",
+          "tier": "core",
+          "term_en": "arrow"
+        },
+        {
+          "key": "caterpillar",
+          "tier": "extra",
+          "term_en": "caterpillar"
+        },
+        {
+          "key": "grasshopper",
+          "tier": "extra",
+          "term_en": "grasshopper"
+        }
+      ],
+      "cells": [
+        "w1",
+        "w2",
+        "play",
+        "q1",
+        "q2",
+        "q3",
+        "q4",
+        "q5",
+        "q6"
+      ]
+    },
+    {
+      "n": 3,
+      "file": "03-moi-loai-mot-vai.md",
+      "slug": "moi-loai-mot-vai",
+      "title_en": "Roles in a food chain",
+      "key_points": [
+        "A plant is food. It starts the chain.",
+        "The middle animal eats and is food.",
+        "Each one needs the one before it."
+      ],
+      "vocab": [
+        {
+          "key": "role",
+          "tier": "core",
+          "term_en": "role"
+        },
+        {
+          "key": "mouse",
+          "tier": "core",
+          "term_en": "mouse"
+        },
+        {
+          "key": "rice",
+          "tier": "extra",
+          "term_en": "rice"
+        },
+        {
+          "key": "field",
+          "tier": "extra",
+          "term_en": "field"
+        }
+      ],
+      "cells": [
+        "w1",
+        "w2",
+        "w3",
+        "play",
+        "q1",
+        "q2",
+        "q3",
+        "q4",
+        "q5",
+        "q6"
+      ]
+    },
+    {
+      "n": 4,
+      "file": "04-so-sanh-cac-chuoi-thuc-an.md",
+      "slug": "so-sanh-cac-chuoi-thuc-an",
+      "title_en": "Comparing food chains",
+      "key_points": [
+        "Every food chain starts with a plant.",
+        "One animal can be in many chains.",
+        "Compare: find what is the same and different."
+      ],
+      "vocab": [
+        {
+          "key": "compare",
+          "tier": "core",
+          "term_en": "compare"
+        },
+        {
+          "key": "same",
+          "tier": "core",
+          "term_en": "same"
+        },
+        {
+          "key": "different",
+          "tier": "core",
+          "term_en": "different"
+        },
+        {
+          "key": "both",
+          "tier": "extra",
+          "term_en": "both"
+        }
+      ],
+      "cells": [
+        "w1",
+        "w2",
+        "w3",
+        "play",
+        "q1",
+        "q2",
+        "q3",
+        "q4",
+        "q5",
+        "q6"
+      ]
+    }
+  ],
+  "skipped_lessons": [],
+  "cells": [
+    {
+      "lesson": 1,
+      "cell": "w1",
+      "kind": "warmup",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "goi-ten-va-nhom-dong-vat/con-vat-an-gi",
+        "same_topic": false,
+        "lesson_n": null
+      },
+      "misconception": null,
+      "question_en": "Which one eats only plants?",
+      "answer_en": [
+        "rabbit"
+      ],
+      "labels_en": [
+        "crocodile",
+        "rabbit"
+      ],
+      "explanation_en": "Yes! A rabbit eats grass and leaves.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "1·w1",
+      "match": {
+        "key_point": null,
+        "score": 0,
+        "status": "outside",
+        "reason": "ôn chủ đề khác: goi-ten-va-nhom-dong-vat/con-vat-an-gi",
+        "shared": [],
+        "candidates": []
+      }
+    },
+    {
+      "lesson": 1,
+      "cell": "w2",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha",
+        "same_topic": false,
+        "lesson_n": null
+      },
+      "misconception": null,
+      "question_en": "People feed a pet goldfish.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Yes! We drop food into its tank.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "1·w2",
+      "match": {
+        "key_point": null,
+        "score": 0,
+        "status": "outside",
+        "reason": "ôn chủ đề khác: goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha",
+        "shared": [],
+        "candidates": []
+      }
+    },
+    {
+      "lesson": 1,
+      "cell": "w3",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "goi-ten-va-nhom-dong-vat/con-trung-va-con-vat-nhieu-chan",
+        "same_topic": false,
+        "lesson_n": null
+      },
+      "misconception": null,
+      "question_en": "A grasshopper has eight legs.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "A grasshopper is an insect. It has six legs.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "1·w3",
+      "match": {
+        "key_point": null,
+        "score": 0,
+        "status": "outside",
+        "reason": "ôn chủ đề khác: goi-ten-va-nhom-dong-vat/con-trung-va-con-vat-nhieu-chan",
+        "shared": [],
+        "candidates": []
+      }
+    },
+    {
+      "lesson": 1,
+      "cell": "play",
+      "kind": "play",
+      "format": "sort_into_groups",
+      "dok": null,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Put each animal in its basket.",
+      "answer_en": [
+        "Fed by people",
+        "Grazes",
+        "Hunts"
+      ],
+      "labels_en": [
+        "Fed by people",
+        "Grazes",
+        "Hunts",
+        "Zebra",
+        "Egret",
+        "Goldfish",
+        "Crocodile",
+        "Dog"
+      ],
+      "explanation_en": "",
+      "choice_count": 5,
+      "group_count": 3,
+      "cell_id": "1·play",
+      "match": {
+        "key_point": "1.2",
+        "score": 4,
+        "shared": [
+          "animal",
+          "graz",
+          "hunt"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.2",
+            "score": 4
+          },
+          {
+            "key_point": "1.3",
+            "score": 3
+          },
+          {
+            "key_point": "1.1",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 1.2, 1.3"
+      }
+    },
+    {
+      "lesson": 1,
+      "cell": "q1",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which animal grazes on grass?",
+      "answer_en": [
+        "buffalo"
+      ],
+      "labels_en": [
+        "buffalo",
+        "owl",
+        "goldfish"
+      ],
+      "explanation_en": "Yes! A buffalo chews grass with big, flat teeth.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "1·q1",
+      "match": {
+        "key_point": "1.2",
+        "score": 3,
+        "shared": [
+          "animal",
+          "graz"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.2",
+            "score": 3
+          },
+          {
+            "key_point": "1.1",
+            "score": 2
+          },
+          {
+            "key_point": "1.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 1.2, 1.1",
+        "hint": {
+          "key_point": "1.2",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 1,
+      "cell": "q2",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "An owl hunts for its food.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Yes! An owl flies quietly to catch mice.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "1·q2",
+      "match": {
+        "key_point": "1.1",
+        "score": 2,
+        "shared": [
+          "food"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.1",
+            "score": 2
+          },
+          {
+            "key_point": "1.2",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "1.1",
+          "score": 2,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 1,
+      "cell": "q3",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which one do people feed?",
+      "answer_en": [
+        "goldfish"
+      ],
+      "labels_en": [
+        "egret",
+        "owl",
+        "goldfish"
+      ],
+      "explanation_en": "Yes! Give a goldfish just a little food.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "1·q3",
+      "match": {
+        "key_point": "1.3",
+        "score": 3,
+        "shared": [
+          "peopl",
+          "feed"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.3",
+            "score": 3
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 1,
+      "cell": "q4",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which one gets food like an owl?",
+      "answer_en": [
+        "egret"
+      ],
+      "labels_en": [
+        "rabbit",
+        "egret",
+        "dog"
+      ],
+      "explanation_en": "Yes! An egret hunts fish and frogs.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "1·q4",
+      "match": {
+        "key_point": "1.1",
+        "score": 2,
+        "shared": [
+          "food"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.1",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "1.1",
+          "score": 2,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 1,
+      "cell": "q5",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "A hen finds worms. We give it rice, too.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Yes! Some animals get food two ways.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "1·q5",
+      "match": {
+        "key_point": null,
+        "score": 0,
+        "status": "unsure",
+        "reason": "không chung từ nào với ý chính",
+        "shared": [],
+        "candidates": [],
+        "hint": {
+          "key_point": "1.1",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 1,
+      "cell": "q6",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": "people_feed_all_animals",
+      "question_en": "People feed the douc in the forest.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "A wild douc finds its own leaves.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "1·q6",
+      "match": {
+        "key_point": "1.3",
+        "score": 3,
+        "shared": [
+          "peopl",
+          "feed"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.3",
+            "score": 3
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 2,
+      "cell": "w1",
+      "kind": "warmup",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "chuoi-thuc-an/con-vat-kiem-an-the-nao",
+        "same_topic": true,
+        "lesson_n": 1
+      },
+      "misconception": null,
+      "question_en": "Which one hunts for its food?",
+      "answer_en": [
+        "egret"
+      ],
+      "labels_en": [
+        "rabbit",
+        "egret"
+      ],
+      "explanation_en": "Yes! An egret hunts in the rice field.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "2·w1",
+      "match": {
+        "key_point": "1.1",
+        "score": 2,
+        "shared": [
+          "food"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.1",
+            "score": 2
+          },
+          {
+            "key_point": "1.2",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "1.1",
+          "score": 2,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 2,
+      "cell": "w2",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "goi-ten-va-nhom-dong-vat/dong-vat-co-vu",
+        "same_topic": false,
+        "lesson_n": null
+      },
+      "misconception": null,
+      "question_en": "A mouse is a mammal.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Yes! A mouse has fur. Baby mice drink milk.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "2·w2",
+      "match": {
+        "key_point": null,
+        "score": 0,
+        "status": "outside",
+        "reason": "ôn chủ đề khác: goi-ten-va-nhom-dong-vat/dong-vat-co-vu",
+        "shared": [],
+        "candidates": []
+      }
+    },
+    {
+      "lesson": 2,
+      "cell": "play",
+      "kind": "play",
+      "format": "sort_into_groups",
+      "dok": null,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Put each food in its basket.",
+      "answer_en": [
+        "Food for frogs",
+        "Food for caterpillars",
+        "Food for buffaloes"
+      ],
+      "labels_en": [
+        "Food for frogs",
+        "Food for caterpillars",
+        "Food for buffaloes",
+        "Grasshopper",
+        "Cabbage leaf",
+        "Worm",
+        "Grass",
+        "Rice straw"
+      ],
+      "explanation_en": "",
+      "choice_count": 5,
+      "group_count": 3,
+      "cell_id": "2·play",
+      "match": {
+        "key_point": "2.2",
+        "score": 2,
+        "shared": [
+          "food"
+        ],
+        "candidates": [
+          {
+            "key_point": "2.2",
+            "score": 2
+          },
+          {
+            "key_point": "2.3",
+            "score": 2
+          },
+          {
+            "key_point": "1.1",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung"
+      }
+    },
+    {
+      "lesson": 2,
+      "cell": "q1",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "What is food for a caterpillar?",
+      "answer_en": [
+        "cabbage leaf"
+      ],
+      "labels_en": [
+        "cabbage leaf",
+        "small fish",
+        "worm"
+      ],
+      "explanation_en": "Yes! A caterpillar makes holes in leaves.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "2·q1",
+      "match": {
+        "key_point": "2.2",
+        "score": 2,
+        "shared": [
+          "food"
+        ],
+        "candidates": [
+          {
+            "key_point": "2.2",
+            "score": 2
+          },
+          {
+            "key_point": "2.3",
+            "score": 2
+          },
+          {
+            "key_point": "1.1",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "2.2",
+          "score": 2,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 2,
+      "cell": "q2",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "A food chain starts with a plant.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Yes! A plant is food for the first animal.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "2·q2",
+      "match": {
+        "key_point": "2.2",
+        "score": 5,
+        "shared": [
+          "food",
+          "chain",
+          "start",
+          "plant"
+        ],
+        "candidates": [
+          {
+            "key_point": "2.2",
+            "score": 5
+          },
+          {
+            "key_point": "2.1",
+            "score": 2
+          },
+          {
+            "key_point": "2.3",
+            "score": 2
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 2,
+      "cell": "q3",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "What is food for a frog?",
+      "answer_en": [
+        "grasshopper"
+      ],
+      "labels_en": [
+        "grass",
+        "cabbage leaf",
+        "grasshopper"
+      ],
+      "explanation_en": "Yes! A frog catches it with its long tongue.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "2·q3",
+      "match": {
+        "key_point": "2.2",
+        "score": 2,
+        "shared": [
+          "food"
+        ],
+        "candidates": [
+          {
+            "key_point": "2.2",
+            "score": 2
+          },
+          {
+            "key_point": "2.3",
+            "score": 2
+          },
+          {
+            "key_point": "1.1",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "2.2",
+          "score": 2,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 2,
+      "cell": "q4",
+      "kind": "quiz",
+      "format": "order_sequence",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Tap the food chain in order.",
+      "answer_en": [
+        "sparrow",
+        "cabbage leaf",
+        "caterpillar"
+      ],
+      "labels_en": [
+        "sparrow",
+        "cabbage leaf",
+        "caterpillar"
+      ],
+      "explanation_en": "Yes! Sparrows feed caterpillars to their babies.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "2·q4",
+      "match": {
+        "key_point": "2.2",
+        "score": 3,
+        "shared": [
+          "food",
+          "chain"
+        ],
+        "candidates": [
+          {
+            "key_point": "2.2",
+            "score": 3
+          },
+          {
+            "key_point": "2.3",
+            "score": 2
+          },
+          {
+            "key_point": "1.1",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 2.2, 2.3",
+        "hint": {
+          "key_point": "2.2",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 2,
+      "cell": "q5",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Rice, then a mouse. Who comes next?",
+      "answer_en": [
+        "owl"
+      ],
+      "labels_en": [
+        "owl",
+        "buffalo",
+        "grasshopper"
+      ],
+      "explanation_en": "Yes! Owls help farmers by eating mice.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "2·q5",
+      "match": {
+        "key_point": null,
+        "score": 0,
+        "status": "unsure",
+        "reason": "không chung từ nào với ý chính",
+        "shared": [],
+        "candidates": [],
+        "hint": {
+          "key_point": "2.1",
+          "score": 2,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 2,
+      "cell": "q6",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": "arrow_means_eats",
+      "question_en": "The arrow starts at the food.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Grass is food, so the arrow starts there.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "2·q6",
+      "match": {
+        "key_point": "2.2",
+        "score": 3,
+        "shared": [
+          "food",
+          "start"
+        ],
+        "candidates": [
+          {
+            "key_point": "2.2",
+            "score": 3
+          },
+          {
+            "key_point": "2.3",
+            "score": 3
+          },
+          {
+            "key_point": "1.1",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "hoà điểm: 2.2, 2.3",
+        "hint": {
+          "key_point": "2.2",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 3,
+      "cell": "w1",
+      "kind": "warmup",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "chuoi-thuc-an/chuoi-thuc-an-la-gi",
+        "same_topic": true,
+        "lesson_n": 2
+      },
+      "misconception": null,
+      "question_en": "What is food for a grasshopper?",
+      "answer_en": [
+        "grass"
+      ],
+      "labels_en": [
+        "grass",
+        "small fish"
+      ],
+      "explanation_en": "Yes! A grasshopper nibbles grass and leaves.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "3·w1",
+      "match": {
+        "key_point": "2.2",
+        "score": 2,
+        "shared": [
+          "food"
+        ],
+        "candidates": [
+          {
+            "key_point": "2.2",
+            "score": 2
+          },
+          {
+            "key_point": "2.3",
+            "score": 2
+          },
+          {
+            "key_point": "1.1",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "2.2",
+          "score": 2,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 3,
+      "cell": "w2",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "chuoi-thuc-an/con-vat-kiem-an-the-nao",
+        "same_topic": true,
+        "lesson_n": 1
+      },
+      "misconception": null,
+      "question_en": "A buffalo grazes on grass.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Yes! A buffalo finds grass in the field.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "3·w2",
+      "match": {
+        "key_point": "1.2",
+        "score": 2,
+        "shared": [
+          "graz"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.2",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "1.2",
+          "score": 2,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 3,
+      "cell": "w3",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "goi-ten-va-nhom-dong-vat/chim-va-bo-sat",
+        "same_topic": false,
+        "lesson_n": null
+      },
+      "misconception": null,
+      "question_en": "An owl has fur, like a cat.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "An owl is a bird. It has feathers.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "3·w3",
+      "match": {
+        "key_point": null,
+        "score": 0,
+        "status": "outside",
+        "reason": "ôn chủ đề khác: goi-ten-va-nhom-dong-vat/chim-va-bo-sat",
+        "shared": [],
+        "candidates": []
+      }
+    },
+    {
+      "lesson": 3,
+      "cell": "play",
+      "kind": "play",
+      "format": "build_tray",
+      "dok": null,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Find what is in a food chain",
+      "answer_en": [
+        "Start",
+        "Middle",
+        "End",
+        "Not alive"
+      ],
+      "labels_en": [
+        "Start",
+        "Middle",
+        "End",
+        "Not alive",
+        "Mouse",
+        "Wooden owl",
+        "Owl",
+        "Rice plant",
+        "Toy mouse",
+        "Grasshopper",
+        "Grass"
+      ],
+      "explanation_en": "",
+      "choice_count": 7,
+      "group_count": 4,
+      "cell_id": "3·play",
+      "match": {
+        "key_point": "3.1",
+        "score": 5,
+        "shared": [
+          "plant",
+          "food",
+          "start",
+          "chain"
+        ],
+        "candidates": [
+          {
+            "key_point": "3.1",
+            "score": 5
+          },
+          {
+            "key_point": "2.2",
+            "score": 4
+          },
+          {
+            "key_point": "3.2",
+            "score": 3
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 3.1, 2.2"
+      }
+    },
+    {
+      "lesson": 3,
+      "cell": "q1",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which one starts a food chain?",
+      "answer_en": [
+        "rice"
+      ],
+      "labels_en": [
+        "owl",
+        "rice",
+        "mouse"
+      ],
+      "explanation_en": "Yes! Rice is food for many animals.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "3·q1",
+      "match": {
+        "key_point": "3.1",
+        "score": 4,
+        "shared": [
+          "food",
+          "start",
+          "chain"
+        ],
+        "candidates": [
+          {
+            "key_point": "3.1",
+            "score": 4
+          },
+          {
+            "key_point": "2.2",
+            "score": 3
+          },
+          {
+            "key_point": "3.2",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 3.1, 2.2",
+        "hint": {
+          "key_point": "3.1",
+          "score": 4,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 3,
+      "cell": "q2",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "The owl is food for the mouse.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "The mouse is food. Owls hunt mice at night.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "3·q2",
+      "match": {
+        "key_point": "3.1",
+        "score": 2,
+        "shared": [
+          "food"
+        ],
+        "candidates": [
+          {
+            "key_point": "3.1",
+            "score": 2
+          },
+          {
+            "key_point": "3.2",
+            "score": 2
+          },
+          {
+            "key_point": "1.1",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "3.1",
+          "score": 2,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 3,
+      "cell": "q3",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "What is food for the owl?",
+      "answer_en": [
+        "mouse"
+      ],
+      "labels_en": [
+        "mouse",
+        "rice",
+        "grass"
+      ],
+      "explanation_en": "Yes! An owl eats animals, not plants.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "3·q3",
+      "match": {
+        "key_point": "3.1",
+        "score": 2,
+        "shared": [
+          "food"
+        ],
+        "candidates": [
+          {
+            "key_point": "3.1",
+            "score": 2
+          },
+          {
+            "key_point": "3.2",
+            "score": 2
+          },
+          {
+            "key_point": "1.1",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "3.2",
+          "score": 4,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 3,
+      "cell": "q4",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Rice, mouse, owl. Which one eats and is food?",
+      "answer_en": [
+        "mouse"
+      ],
+      "labels_en": [
+        "owl",
+        "rice",
+        "mouse"
+      ],
+      "explanation_en": "Yes! The mouse eats rice. The owl eats it.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "3·q4",
+      "match": {
+        "key_point": "3.2",
+        "score": 3,
+        "shared": [
+          "eat",
+          "food"
+        ],
+        "candidates": [
+          {
+            "key_point": "3.2",
+            "score": 3
+          },
+          {
+            "key_point": "3.1",
+            "score": 2
+          },
+          {
+            "key_point": "1.1",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 3.2, 3.1",
+        "hint": {
+          "key_point": "3.2",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 3,
+      "cell": "q5",
+      "kind": "quiz",
+      "format": "order_sequence",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Tap the food chain in order.",
+      "answer_en": [
+        "frog",
+        "rice",
+        "grasshopper"
+      ],
+      "labels_en": [
+        "frog",
+        "rice",
+        "grasshopper"
+      ],
+      "explanation_en": "Yes! In rice fields, frogs eat grasshoppers.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "3·q5",
+      "match": {
+        "key_point": "3.1",
+        "score": 3,
+        "shared": [
+          "food",
+          "chain"
+        ],
+        "candidates": [
+          {
+            "key_point": "3.1",
+            "score": 3
+          },
+          {
+            "key_point": "3.2",
+            "score": 2
+          },
+          {
+            "key_point": "2.2",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 3.1, 3.2",
+        "hint": {
+          "key_point": "3.1",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 3,
+      "cell": "q6",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": "end_animal_matters_most",
+      "question_en": "The frog needs the grass, too.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Yes! Every one in the chain matters.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "3·q6",
+      "match": {
+        "key_point": "3.3",
+        "score": 2,
+        "shared": [
+          "need"
+        ],
+        "candidates": [
+          {
+            "key_point": "3.3",
+            "score": 2
+          },
+          {
+            "key_point": "1.1",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "3.1",
+          "score": 2,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 4,
+      "cell": "w1",
+      "kind": "warmup",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "chuoi-thuc-an/moi-loai-mot-vai",
+        "same_topic": true,
+        "lesson_n": 3
+      },
+      "misconception": null,
+      "question_en": "What does a mouse eat?",
+      "answer_en": [
+        "rice"
+      ],
+      "labels_en": [
+        "owl",
+        "rice"
+      ],
+      "explanation_en": "Yes! A mouse nibbles rice grains.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "4·w1",
+      "match": {
+        "key_point": "3.2",
+        "score": 2,
+        "shared": [
+          "eat"
+        ],
+        "candidates": [
+          {
+            "key_point": "3.2",
+            "score": 2
+          },
+          {
+            "key_point": "2.1",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "3.2",
+          "score": 2,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 4,
+      "cell": "w2",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "chuoi-thuc-an/chuoi-thuc-an-la-gi",
+        "same_topic": true,
+        "lesson_n": 2
+      },
+      "misconception": null,
+      "question_en": "Grass is food for a grasshopper.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Yes! The arrow goes from grass to grasshopper.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "4·w2",
+      "match": {
+        "key_point": "2.2",
+        "score": 2,
+        "shared": [
+          "food"
+        ],
+        "candidates": [
+          {
+            "key_point": "2.2",
+            "score": 2
+          },
+          {
+            "key_point": "2.3",
+            "score": 2
+          },
+          {
+            "key_point": "1.1",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "2.3",
+          "score": 4,
+          "sure": true
+        }
+      }
+    },
+    {
+      "lesson": 4,
+      "cell": "w3",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "goi-ten-va-nhom-dong-vat/con-vat-an-gi",
+        "same_topic": false,
+        "lesson_n": null
+      },
+      "misconception": null,
+      "question_en": "An owl eats grass.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "An owl is a meat-eater. It eats mice.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "4·w3",
+      "match": {
+        "key_point": null,
+        "score": 0,
+        "status": "outside",
+        "reason": "ôn chủ đề khác: goi-ten-va-nhom-dong-vat/con-vat-an-gi",
+        "shared": [],
+        "candidates": []
+      }
+    },
+    {
+      "lesson": 4,
+      "cell": "play",
+      "kind": "play",
+      "format": "sort_into_groups",
+      "dok": null,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Put each animal in its basket.",
+      "answer_en": [
+        "Eats rice",
+        "Eats only meat"
+      ],
+      "labels_en": [
+        "Eats rice",
+        "Eats only meat",
+        "Grasshopper",
+        "Owl",
+        "Mouse",
+        "Egret",
+        "Sparrow"
+      ],
+      "explanation_en": "",
+      "choice_count": 5,
+      "group_count": 2,
+      "cell_id": "4·play",
+      "match": {
+        "key_point": "4.2",
+        "score": 2,
+        "shared": [
+          "animal"
+        ],
+        "candidates": [
+          {
+            "key_point": "4.2",
+            "score": 2
+          },
+          {
+            "key_point": "2.1",
+            "score": 2
+          },
+          {
+            "key_point": "3.2",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung"
+      }
+    },
+    {
+      "lesson": 4,
+      "cell": "q1",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which one can start a food chain?",
+      "answer_en": [
+        "cabbage leaf"
+      ],
+      "labels_en": [
+        "frog",
+        "sparrow",
+        "cabbage leaf"
+      ],
+      "explanation_en": "Yes! Cabbage starts many garden food chains.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "4·q1",
+      "match": {
+        "key_point": "4.1",
+        "score": 4,
+        "shared": [
+          "food",
+          "chain",
+          "start"
+        ],
+        "candidates": [
+          {
+            "key_point": "4.1",
+            "score": 4
+          },
+          {
+            "key_point": "2.2",
+            "score": 3
+          },
+          {
+            "key_point": "3.1",
+            "score": 3
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 4.1, 2.2",
+        "hint": {
+          "key_point": "4.1",
+          "score": 4,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 4,
+      "cell": "q2",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "A frog is food for an egret.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Yes! Egrets catch frogs in the rice field.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "4·q2",
+      "match": {
+        "key_point": "4.1",
+        "score": 2,
+        "shared": [
+          "food"
+        ],
+        "candidates": [
+          {
+            "key_point": "4.1",
+            "score": 2
+          },
+          {
+            "key_point": "1.1",
+            "score": 1
+          },
+          {
+            "key_point": "2.2",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "4.1",
+          "score": 2,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 4,
+      "cell": "q3",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which one eats rice, like a mouse?",
+      "answer_en": [
+        "sparrow"
+      ],
+      "labels_en": [
+        "owl",
+        "egret",
+        "sparrow"
+      ],
+      "explanation_en": "Yes! Sparrows peck rice grains in the field.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "4·q3",
+      "match": {
+        "key_point": "2.1",
+        "score": 1,
+        "shared": [
+          "eat"
+        ],
+        "candidates": [
+          {
+            "key_point": "2.1",
+            "score": 1
+          },
+          {
+            "key_point": "3.2",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "2.1",
+          "score": 1,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 4,
+      "cell": "q4",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "A mouse is food for an owl. Who else eats mice?",
+      "answer_en": [
+        "cat"
+      ],
+      "labels_en": [
+        "cat",
+        "buffalo",
+        "grasshopper"
+      ],
+      "explanation_en": "Yes! The mouse is in both chains.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "4·q4",
+      "match": {
+        "key_point": "4.1",
+        "score": 2,
+        "shared": [
+          "food"
+        ],
+        "candidates": [
+          {
+            "key_point": "4.1",
+            "score": 2
+          },
+          {
+            "key_point": "3.2",
+            "score": 2
+          },
+          {
+            "key_point": "1.1",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "4.1",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 4,
+      "cell": "q5",
+      "kind": "quiz",
+      "format": "order_sequence",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Tap the food chain in order.",
+      "answer_en": [
+        "grasshopper",
+        "hen",
+        "rice"
+      ],
+      "labels_en": [
+        "grasshopper",
+        "hen",
+        "rice"
+      ],
+      "explanation_en": "Yes! A hen eats rice and grasshoppers.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "4·q5",
+      "match": {
+        "key_point": "4.1",
+        "score": 3,
+        "shared": [
+          "food",
+          "chain"
+        ],
+        "candidates": [
+          {
+            "key_point": "4.1",
+            "score": 3
+          },
+          {
+            "key_point": "4.2",
+            "score": 2
+          },
+          {
+            "key_point": "2.2",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 4.1, 4.2",
+        "hint": {
+          "key_point": "4.1",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 4,
+      "cell": "q6",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": "chain_shows_all_food",
+      "question_en": "A frog eats only grasshoppers.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "A chain shows one food. Frogs eat many.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "4·q6",
+      "match": {
+        "key_point": "2.1",
+        "score": 1,
+        "shared": [
+          "eat"
+        ],
+        "candidates": [
+          {
+            "key_point": "2.1",
+            "score": 1
+          },
+          {
+            "key_point": "3.2",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "4.1",
+          "score": 3,
+          "sure": false
+        }
+      }
+    }
+  ],
+  "key_points": [
+    {
+      "id": "1.1",
+      "lesson": 1,
+      "index": 1,
+      "en": "Animals need food to live and grow.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [],
+      "maybe": [
+        "1·play",
+        "1·q1",
+        "1·q2",
+        "1·q4",
+        "1·q5",
+        "2·w1",
+        "2·play",
+        "2·q1",
+        "2·q3",
+        "2·q4",
+        "2·q6",
+        "3·w1",
+        "3·q2",
+        "3·q3",
+        "3·q4",
+        "3·q6",
+        "4·w2",
+        "4·q2",
+        "4·q4"
+      ]
+    },
+    {
+      "id": "1.2",
+      "lesson": 1,
+      "index": 2,
+      "en": "Some animals graze. Some animals hunt.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [],
+      "maybe": [
+        "1·play",
+        "1·q1",
+        "1·q2",
+        "2·w1",
+        "3·w2"
+      ]
+    },
+    {
+      "id": "1.3",
+      "lesson": 1,
+      "index": 3,
+      "en": "People feed pets and farm animals.",
+      "asked": [
+        "1·q3",
+        "1·q6"
+      ],
+      "asked_count": 2,
+      "max_dok": 2,
+      "play": [],
+      "maybe": [
+        "1·play",
+        "1·q1"
+      ]
+    },
+    {
+      "id": "2.1",
+      "lesson": 2,
+      "index": 1,
+      "en": "Animals eat plants or other animals.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [],
+      "maybe": [
+        "2·q5",
+        "4·w1",
+        "4·play",
+        "4·q3",
+        "4·q6"
+      ]
+    },
+    {
+      "id": "2.2",
+      "lesson": 2,
+      "index": 2,
+      "en": "A food chain starts with a plant.",
+      "asked": [
+        "2·q2"
+      ],
+      "asked_count": 1,
+      "max_dok": 1,
+      "play": [],
+      "maybe": [
+        "2·play",
+        "2·q1",
+        "2·q3",
+        "2·q4",
+        "2·q6",
+        "3·w1",
+        "3·play",
+        "3·q1",
+        "3·q5",
+        "4·w2",
+        "4·q1",
+        "4·q2",
+        "4·q5"
+      ]
+    },
+    {
+      "id": "2.3",
+      "lesson": 2,
+      "index": 3,
+      "en": "The arrow goes from food to eater.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [],
+      "maybe": [
+        "2·play",
+        "2·q1",
+        "2·q3",
+        "2·q4",
+        "2·q6",
+        "3·w1",
+        "4·w2"
+      ]
+    },
+    {
+      "id": "3.1",
+      "lesson": 3,
+      "index": 1,
+      "en": "A plant is food. It starts the chain.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [],
+      "maybe": [
+        "3·play",
+        "3·q1",
+        "3·q2",
+        "3·q3",
+        "3·q4",
+        "3·q5",
+        "3·q6",
+        "4·q1"
+      ]
+    },
+    {
+      "id": "3.2",
+      "lesson": 3,
+      "index": 2,
+      "en": "The middle animal eats and is food.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [],
+      "maybe": [
+        "3·play",
+        "3·q1",
+        "3·q2",
+        "3·q3",
+        "3·q4",
+        "3·q5",
+        "4·w1",
+        "4·play",
+        "4·q3",
+        "4·q4",
+        "4·q6"
+      ]
+    },
+    {
+      "id": "3.3",
+      "lesson": 3,
+      "index": 3,
+      "en": "Each one needs the one before it.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [],
+      "maybe": [
+        "3·q6"
+      ]
+    },
+    {
+      "id": "4.1",
+      "lesson": 4,
+      "index": 1,
+      "en": "Every food chain starts with a plant.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [],
+      "maybe": [
+        "4·q1",
+        "4·q2",
+        "4·q4",
+        "4·q5",
+        "4·q6"
+      ]
+    },
+    {
+      "id": "4.2",
+      "lesson": 4,
+      "index": 2,
+      "en": "One animal can be in many chains.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [],
+      "maybe": [
+        "4·play",
+        "4·q5"
+      ]
+    },
+    {
+      "id": "4.3",
+      "lesson": 4,
+      "index": 3,
+      "en": "Compare: find what is the same and different.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [],
+      "maybe": []
+    }
+  ],
+  "core_words": [
+    {
+      "lesson": 1,
+      "key": "food",
+      "term": "food",
+      "tested_in": [
+        "q2 (câu hỏi)"
+      ],
+      "in_question": [
+        "q4"
+      ],
+      "reviewed_in": [
+        {
+          "lesson": 2,
+          "cell": "w1"
+        },
+        {
+          "lesson": 2,
+          "cell": "q1"
+        },
+        {
+          "lesson": 2,
+          "cell": "q2"
+        },
+        {
+          "lesson": 2,
+          "cell": "q3"
+        },
+        {
+          "lesson": 2,
+          "cell": "q4"
+        },
+        {
+          "lesson": 2,
+          "cell": "q6"
+        },
+        {
+          "lesson": 3,
+          "cell": "w1"
+        },
+        {
+          "lesson": 3,
+          "cell": "q1"
+        },
+        {
+          "lesson": 3,
+          "cell": "q2"
+        },
+        {
+          "lesson": 3,
+          "cell": "q3"
+        },
+        {
+          "lesson": 3,
+          "cell": "q4"
+        },
+        {
+          "lesson": 3,
+          "cell": "q5"
+        },
+        {
+          "lesson": 4,
+          "cell": "w2"
+        },
+        {
+          "lesson": 4,
+          "cell": "q1"
+        },
+        {
+          "lesson": 4,
+          "cell": "q2"
+        },
+        {
+          "lesson": 4,
+          "cell": "q4"
+        },
+        {
+          "lesson": 4,
+          "cell": "q5"
+        }
+      ],
+      "last_lesson": false
+    },
+    {
+      "lesson": 1,
+      "key": "hunt",
+      "term": "hunt",
+      "tested_in": [
+        "q2 (câu hỏi)"
+      ],
+      "in_question": [],
+      "reviewed_in": [
+        {
+          "lesson": 2,
+          "cell": "w1"
+        }
+      ],
+      "last_lesson": false
+    },
+    {
+      "lesson": 1,
+      "key": "graze",
+      "term": "graze",
+      "tested_in": [],
+      "in_question": [
+        "q1"
+      ],
+      "reviewed_in": [
+        {
+          "lesson": 3,
+          "cell": "w2"
+        }
+      ],
+      "last_lesson": false
+    },
+    {
+      "lesson": 2,
+      "key": "food_chain",
+      "term": "food chain",
+      "tested_in": [
+        "q2 (câu hỏi)"
+      ],
+      "in_question": [
+        "q4"
+      ],
+      "reviewed_in": [
+        {
+          "lesson": 3,
+          "cell": "q1"
+        },
+        {
+          "lesson": 3,
+          "cell": "q5"
+        },
+        {
+          "lesson": 4,
+          "cell": "q1"
+        },
+        {
+          "lesson": 4,
+          "cell": "q5"
+        }
+      ],
+      "last_lesson": false
+    },
+    {
+      "lesson": 2,
+      "key": "arrow",
+      "term": "arrow",
+      "tested_in": [],
+      "in_question": [
+        "q6"
+      ],
+      "reviewed_in": [],
+      "last_lesson": false
+    },
+    {
+      "lesson": 3,
+      "key": "role",
+      "term": "role",
+      "tested_in": [],
+      "in_question": [],
+      "reviewed_in": [],
+      "last_lesson": false
+    },
+    {
+      "lesson": 3,
+      "key": "mouse",
+      "term": "mouse",
+      "tested_in": [
+        "q2 (câu hỏi)",
+        "q3",
+        "q4"
+      ],
+      "in_question": [],
+      "reviewed_in": [
+        {
+          "lesson": 4,
+          "cell": "w1"
+        },
+        {
+          "lesson": 4,
+          "cell": "q3"
+        },
+        {
+          "lesson": 4,
+          "cell": "q4"
+        }
+      ],
+      "last_lesson": false
+    },
+    {
+      "lesson": 4,
+      "key": "compare",
+      "term": "compare",
+      "tested_in": [],
+      "in_question": [],
+      "reviewed_in": [],
+      "last_lesson": true
+    },
+    {
+      "lesson": 4,
+      "key": "same",
+      "term": "same",
+      "tested_in": [],
+      "in_question": [],
+      "reviewed_in": [],
+      "last_lesson": true
+    },
+    {
+      "lesson": 4,
+      "key": "different",
+      "term": "different",
+      "tested_in": [],
+      "in_question": [],
+      "reviewed_in": [],
+      "last_lesson": true
+    }
+  ],
+  "extra_words": [
+    {
+      "lesson": 1,
+      "key": "feed",
+      "term": "feed"
+    },
+    {
+      "lesson": 2,
+      "key": "caterpillar",
+      "term": "caterpillar"
+    },
+    {
+      "lesson": 2,
+      "key": "grasshopper",
+      "term": "grasshopper"
+    },
+    {
+      "lesson": 3,
+      "key": "rice",
+      "term": "rice"
+    },
+    {
+      "lesson": 3,
+      "key": "field",
+      "term": "field"
+    },
+    {
+      "lesson": 4,
+      "key": "both",
+      "term": "both"
+    }
+  ],
+  "template": {
+    "lessons": [
+      {
+        "lesson": 1,
+        "quiz_formats": [
+          "single_choice",
+          "true_false",
+          "single_choice",
+          "single_choice",
+          "true_false",
+          "true_false"
+        ],
+        "warmup_formats": [
+          "single_choice",
+          "true_false",
+          "true_false"
+        ],
+        "warmup_distinct": 2,
+        "play": "sort_into_groups",
+        "play_groups": 3,
+        "play_items": 5,
+        "q5_format": "true_false",
+        "q5_choices": 2,
+        "tier": 3,
+        "tier_source": "estimated",
+        "tier_play": 3,
+        "tier_q5": 1
+      },
+      {
+        "lesson": 2,
+        "quiz_formats": [
+          "single_choice",
+          "true_false",
+          "single_choice",
+          "order_sequence",
+          "single_choice",
+          "true_false"
+        ],
+        "warmup_formats": [
+          "single_choice",
+          "true_false"
+        ],
+        "warmup_distinct": 2,
+        "play": "sort_into_groups",
+        "play_groups": 3,
+        "play_items": 5,
+        "q5_format": "single_choice",
+        "q5_choices": 3,
+        "tier": 3,
+        "tier_source": "estimated",
+        "tier_play": 3,
+        "tier_q5": 2
+      },
+      {
+        "lesson": 3,
+        "quiz_formats": [
+          "single_choice",
+          "true_false",
+          "single_choice",
+          "single_choice",
+          "order_sequence",
+          "true_false"
+        ],
+        "warmup_formats": [
+          "single_choice",
+          "true_false",
+          "true_false"
+        ],
+        "warmup_distinct": 2,
+        "play": "build_tray",
+        "play_groups": 4,
+        "play_items": 7,
+        "q5_format": "order_sequence",
+        "q5_choices": 3,
+        "tier": 2,
+        "tier_source": "estimated",
+        "tier_play": null,
+        "tier_q5": 2
+      },
+      {
+        "lesson": 4,
+        "quiz_formats": [
+          "single_choice",
+          "true_false",
+          "single_choice",
+          "single_choice",
+          "order_sequence",
+          "true_false"
+        ],
+        "warmup_formats": [
+          "single_choice",
+          "true_false",
+          "true_false"
+        ],
+        "warmup_distinct": 2,
+        "play": "sort_into_groups",
+        "play_groups": 2,
+        "play_items": 5,
+        "q5_format": "order_sequence",
+        "q5_choices": 3,
+        "tier": 2,
+        "tier_source": "estimated",
+        "tier_play": 2,
+        "tier_q5": 2
+      }
+    ],
+    "allowed_formats": [
+      "single_choice",
+      "true_false",
+      "order_sequence"
+    ],
+    "unused_formats": [],
+    "same_sequence_pairs": [
+      [
+        3,
+        4
+      ]
+    ],
+    "play_types": [
+      "sort_into_groups",
+      "build_tray"
+    ],
+    "same_play_pairs": [
+      [
+        1,
+        2
+      ]
+    ],
+    "warmup_single_format_lessons": [],
+    "tier_source": "estimated",
+    "tier_drops": [
+      [
+        2,
+        3
+      ]
+    ],
+    "tier_trend": "giảm"
+  },
+  "warnings": [
+    {
+      "code": "lp_unasked",
+      "key_point": "1.1",
+      "lesson": 1,
+      "message": "ý 1.1 không được câu nào hỏi (có thể: 1·play, 1·q1, 1·q2, 1·q4, 1·q5, 2·w1, 2·play, 2·q1, 2·q3, 2·q4, 2·q6, 3·w1, 3·q2, 3·q3, 3·q4, 3·q6, 4·w2, 4·q2, 4·q4 [?]): \"Animals need food to live and grow.\""
+    },
+    {
+      "code": "lp_unasked",
+      "key_point": "1.2",
+      "lesson": 1,
+      "message": "ý 1.2 không được câu nào hỏi (có thể: 1·play, 1·q1, 1·q2, 2·w1, 3·w2 [?]): \"Some animals graze. Some animals hunt.\""
+    },
+    {
+      "code": "lp_unasked",
+      "key_point": "2.1",
+      "lesson": 2,
+      "message": "ý 2.1 không được câu nào hỏi (có thể: 2·q5, 4·w1, 4·play, 4·q3, 4·q6 [?]): \"Animals eat plants or other animals.\""
+    },
+    {
+      "code": "lp_dok1_only",
+      "key_point": "2.2",
+      "lesson": 2,
+      "message": "ý 2.2 chỉ được hỏi ở DOK 1 (2·q2) (có thể thêm: 2·play, 2·q1, 2·q3, 2·q4, 2·q6, 3·w1, 3·play, 3·q1, 3·q5, 4·w2, 4·q1, 4·q2, 4·q5 [?])"
+    },
+    {
+      "code": "lp_unasked",
+      "key_point": "2.3",
+      "lesson": 2,
+      "message": "ý 2.3 không được câu nào hỏi (có thể: 2·play, 2·q1, 2·q3, 2·q4, 2·q6, 3·w1, 4·w2 [?]): \"The arrow goes from food to eater.\""
+    },
+    {
+      "code": "lp_unasked",
+      "key_point": "3.1",
+      "lesson": 3,
+      "message": "ý 3.1 không được câu nào hỏi (có thể: 3·play, 3·q1, 3·q2, 3·q3, 3·q4, 3·q5, 3·q6, 4·q1 [?]): \"A plant is food. It starts the chain.\""
+    },
+    {
+      "code": "lp_unasked",
+      "key_point": "3.2",
+      "lesson": 3,
+      "message": "ý 3.2 không được câu nào hỏi (có thể: 3·play, 3·q1, 3·q2, 3·q3, 3·q4, 3·q5, 4·w1, 4·play, 4·q3, 4·q4, 4·q6 [?]): \"The middle animal eats and is food.\""
+    },
+    {
+      "code": "lp_unasked",
+      "key_point": "3.3",
+      "lesson": 3,
+      "message": "ý 3.3 không được câu nào hỏi (có thể: 3·q6 [?]): \"Each one needs the one before it.\""
+    },
+    {
+      "code": "lp_unasked",
+      "key_point": "4.1",
+      "lesson": 4,
+      "message": "ý 4.1 không được câu nào hỏi (có thể: 4·q1, 4·q2, 4·q4, 4·q5, 4·q6 [?]): \"Every food chain starts with a plant.\""
+    },
+    {
+      "code": "lp_unasked",
+      "key_point": "4.2",
+      "lesson": 4,
+      "message": "ý 4.2 không được câu nào hỏi (có thể: 4·play, 4·q5 [?]): \"One animal can be in many chains.\""
+    },
+    {
+      "code": "lp_unasked",
+      "key_point": "4.3",
+      "lesson": 4,
+      "message": "ý 4.3 không được câu nào hỏi: \"Compare: find what is the same and different.\""
+    },
+    {
+      "code": "word_untested",
+      "lesson": 1,
+      "word": "graze",
+      "message": "từ core \"graze\" (bài 1) không được kiểm ở bài 1 (chỉ có trong câu hỏi q1)"
+    },
+    {
+      "code": "word_untested",
+      "lesson": 2,
+      "word": "arrow",
+      "message": "từ core \"arrow\" (bài 2) không được kiểm ở bài 2 (chỉ có trong câu hỏi q6)"
+    },
+    {
+      "code": "word_not_reviewed",
+      "lesson": 2,
+      "word": "arrow",
+      "message": "từ core \"arrow\" (bài 2) không được ôn ở bài sau"
+    },
+    {
+      "code": "word_untested",
+      "lesson": 3,
+      "word": "role",
+      "message": "từ core \"role\" (bài 3) không được kiểm ở bài 3"
+    },
+    {
+      "code": "word_not_reviewed",
+      "lesson": 3,
+      "word": "role",
+      "message": "từ core \"role\" (bài 3) không được ôn ở bài sau"
+    },
+    {
+      "code": "word_untested",
+      "lesson": 4,
+      "word": "compare",
+      "message": "từ core \"compare\" (bài 4) không được kiểm ở bài 4"
+    },
+    {
+      "code": "word_untested",
+      "lesson": 4,
+      "word": "same",
+      "message": "từ core \"same\" (bài 4) không được kiểm ở bài 4"
+    },
+    {
+      "code": "word_untested",
+      "lesson": 4,
+      "word": "different",
+      "message": "từ core \"different\" (bài 4) không được kiểm ở bài 4"
+    },
+    {
+      "code": "topic_quiz_same_sequence",
+      "lesson": 4,
+      "message": "bài 3 và bài 4 cùng dãy format SC · TF · SC · SC · OS · TF (R3)"
+    },
+    {
+      "code": "topic_play_repeat",
+      "lesson": 2,
+      "message": "bài 1 và bài 2 cùng dạng Chơi sort_into_groups (R2)"
+    },
+    {
+      "code": "play_legacy_tray",
+      "message": "1 bài Chơi còn là khay cũ (build_tray, chờ SK-079): bài 3"
+    },
+    {
+      "code": "topic_curve_drop",
+      "lesson": 3,
+      "message": "bậc giảm từ bài 2 (3) sang bài 3 (2) (R1)"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 1,
+      "cell": "play",
+      "message": "1·play: không chắc ý chính nào (cách ý kế dưới 2 điểm: 1.2, 1.3) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 1,
+      "cell": "q1",
+      "message": "1·q1: không chắc ý chính nào (cách ý kế dưới 2 điểm: 1.2, 1.1) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 1,
+      "cell": "q2",
+      "message": "1·q2: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 1,
+      "cell": "q4",
+      "message": "1·q4: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 1,
+      "cell": "q5",
+      "message": "1·q5: không chắc ý chính nào (không chung từ nào với ý chính) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 2,
+      "cell": "w1",
+      "message": "2·w1: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 2,
+      "cell": "play",
+      "message": "2·play: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 2,
+      "cell": "q1",
+      "message": "2·q1: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 2,
+      "cell": "q3",
+      "message": "2·q3: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 2,
+      "cell": "q4",
+      "message": "2·q4: không chắc ý chính nào (cách ý kế dưới 2 điểm: 2.2, 2.3) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 2,
+      "cell": "q5",
+      "message": "2·q5: không chắc ý chính nào (không chung từ nào với ý chính) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 2,
+      "cell": "q6",
+      "message": "2·q6: không chắc ý chính nào (hoà điểm: 2.2, 2.3) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 3,
+      "cell": "w1",
+      "message": "3·w1: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 3,
+      "cell": "w2",
+      "message": "3·w2: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 3,
+      "cell": "play",
+      "message": "3·play: không chắc ý chính nào (cách ý kế dưới 2 điểm: 3.1, 2.2) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 3,
+      "cell": "q1",
+      "message": "3·q1: không chắc ý chính nào (cách ý kế dưới 2 điểm: 3.1, 2.2) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 3,
+      "cell": "q2",
+      "message": "3·q2: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 3,
+      "cell": "q3",
+      "message": "3·q3: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 3,
+      "cell": "q4",
+      "message": "3·q4: không chắc ý chính nào (cách ý kế dưới 2 điểm: 3.2, 3.1) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 3,
+      "cell": "q5",
+      "message": "3·q5: không chắc ý chính nào (cách ý kế dưới 2 điểm: 3.1, 3.2) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 3,
+      "cell": "q6",
+      "message": "3·q6: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 4,
+      "cell": "w1",
+      "message": "4·w1: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 4,
+      "cell": "w2",
+      "message": "4·w2: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 4,
+      "cell": "play",
+      "message": "4·play: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 4,
+      "cell": "q1",
+      "message": "4·q1: không chắc ý chính nào (cách ý kế dưới 2 điểm: 4.1, 2.2) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 4,
+      "cell": "q2",
+      "message": "4·q2: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 4,
+      "cell": "q3",
+      "message": "4·q3: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 4,
+      "cell": "q4",
+      "message": "4·q4: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 4,
+      "cell": "q5",
+      "message": "4·q5: không chắc ý chính nào (cách ý kế dưới 2 điểm: 4.1, 4.2) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 4,
+      "cell": "q6",
+      "message": "4·q6: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    }
+  ],
+  "counts": {
+    "lessons": 4,
+    "key_points": 12,
+    "key_points_unasked": 10,
+    "key_points_dok1_only": 1,
+    "key_points_over_asked": 0,
+    "core_words": 10,
+    "core_untested": 6,
+    "core_untested_in_question": 2,
+    "core_not_reviewed": 2,
+    "same_sequence_pairs": 1,
+    "play_types": 2,
+    "same_play_pairs": 1,
+    "legacy_tray_lessons": 1,
+    "warmup_single_format_lessons": 0,
+    "tier_trend": "giảm",
+    "unsure_cells": 30,
+    "cells": 39
+  }
+}

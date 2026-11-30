@@ -1,0 +1,5300 @@
+{
+  "format": "quiz-audit/1",
+  "generated_at": "2026-11-29 02:07",
+  "command": "quiz audit --all",
+  "topic": {
+    "slug": "noi-song-tren-trai-dat",
+    "dir": "content/explorer/noi-song-tren-trai-dat",
+    "file": "content/explorer/noi-song-tren-trai-dat/_topic.md",
+    "title_en": "Habitats around the world",
+    "age_group": "explorer",
+    "archived": false
+  },
+  "lessons": [
+    {
+      "n": 1,
+      "file": "01-bac-cuc.md",
+      "slug": "bac-cuc",
+      "title_en": "The Arctic",
+      "key_points": [
+        "The Arctic is icy and very cold.",
+        "Thick fur and fat keep animals warm.",
+        "Polar bears and penguins live far apart."
+      ],
+      "vocab": [
+        {
+          "key": "arctic",
+          "tier": "core",
+          "term_en": "Arctic"
+        },
+        {
+          "key": "ice",
+          "tier": "core",
+          "term_en": "ice"
+        },
+        {
+          "key": "polar_bear",
+          "tier": "extra",
+          "term_en": "polar bear"
+        },
+        {
+          "key": "walrus",
+          "tier": "extra",
+          "term_en": "walrus"
+        },
+        {
+          "key": "arctic_fox",
+          "tier": "extra",
+          "term_en": "Arctic fox"
+        }
+      ],
+      "cells": [
+        "w1",
+        "w2",
+        "play",
+        "q1",
+        "q2",
+        "q3",
+        "q4",
+        "q5",
+        "q6"
+      ]
+    },
+    {
+      "n": 2,
+      "file": "02-nam-cuc.md",
+      "slug": "nam-cuc",
+      "title_en": "The Antarctic",
+      "key_points": [
+        "The Antarctic is icy land, far south.",
+        "Its animals find food in the sea.",
+        "Emperor penguins huddle to keep warm."
+      ],
+      "vocab": [
+        {
+          "key": "antarctic",
+          "tier": "core",
+          "term_en": "Antarctic"
+        },
+        {
+          "key": "huddle",
+          "tier": "core",
+          "term_en": "huddle"
+        },
+        {
+          "key": "seal",
+          "tier": "extra",
+          "term_en": "seal"
+        },
+        {
+          "key": "emperor_penguin",
+          "tier": "extra",
+          "term_en": "emperor penguin"
+        }
+      ],
+      "cells": [
+        "w1",
+        "w2",
+        "play",
+        "q1",
+        "q2",
+        "q3",
+        "q4",
+        "q5",
+        "q6"
+      ]
+    },
+    {
+      "n": 3,
+      "file": "03-rung-mua-nhiet-doi.md",
+      "slug": "rung-mua-nhiet-doi",
+      "title_en": "Rainforests",
+      "key_points": [
+        "A rainforest is hot and very rainy.",
+        "Rainforests grow in many places. The Amazon is huge.",
+        "Many animals live high in the trees."
+      ],
+      "vocab": [
+        {
+          "key": "rainforest",
+          "tier": "core",
+          "term_en": "rainforest"
+        },
+        {
+          "key": "treetop",
+          "tier": "core",
+          "term_en": "treetop"
+        },
+        {
+          "key": "sloth",
+          "tier": "extra",
+          "term_en": "sloth"
+        },
+        {
+          "key": "hornbill",
+          "tier": "extra",
+          "term_en": "hornbill"
+        },
+        {
+          "key": "gibbon",
+          "tier": "extra",
+          "term_en": "gibbon"
+        }
+      ],
+      "cells": [
+        "w1",
+        "w2",
+        "play",
+        "q1",
+        "q2",
+        "q3",
+        "q4",
+        "q5",
+        "q6"
+      ]
+    },
+    {
+      "n": 4,
+      "file": "04-rung-ngap-man-va-dam-lay.md",
+      "slug": "rung-ngap-man-va-dam-lay",
+      "title_en": "Mangroves and swamps",
+      "key_points": [
+        "Some places are wet and muddy.",
+        "Mangrove water is salty. Swamp water is fresh.",
+        "Birds, fish and crabs live in muddy places."
+      ],
+      "vocab": [
+        {
+          "key": "swamp",
+          "tier": "core",
+          "term_en": "swamp"
+        },
+        {
+          "key": "mud",
+          "tier": "core",
+          "term_en": "mud"
+        },
+        {
+          "key": "fiddler_crab",
+          "tier": "extra",
+          "term_en": "fiddler crab"
+        },
+        {
+          "key": "crane",
+          "tier": "extra",
+          "term_en": "crane"
+        }
+      ],
+      "cells": [
+        "w1",
+        "w2",
+        "play",
+        "q1",
+        "q2",
+        "q3",
+        "q4",
+        "q5",
+        "q6"
+      ]
+    },
+    {
+      "n": 5,
+      "file": "05-bien-va-dai-duong.md",
+      "slug": "bien-va-dai-duong",
+      "title_en": "Oceans",
+      "key_points": [
+        "The ocean is huge and salty.",
+        "Coral reefs are warm and full of fish.",
+        "The deep sea is dark and cold."
+      ],
+      "vocab": [
+        {
+          "key": "ocean",
+          "tier": "core",
+          "term_en": "ocean"
+        },
+        {
+          "key": "coral_reef",
+          "tier": "core",
+          "term_en": "coral reef"
+        },
+        {
+          "key": "deep_sea",
+          "tier": "extra",
+          "term_en": "deep sea"
+        },
+        {
+          "key": "whale",
+          "tier": "extra",
+          "term_en": "whale"
+        },
+        {
+          "key": "sea_turtle",
+          "tier": "extra",
+          "term_en": "sea turtle"
+        }
+      ],
+      "cells": [
+        "w1",
+        "w2",
+        "play",
+        "q1",
+        "q2",
+        "q3",
+        "q4",
+        "q5",
+        "q6"
+      ]
+    },
+    {
+      "n": 6,
+      "file": "06-dong-co-xavan.md",
+      "slug": "dong-co-xavan",
+      "title_en": "Savannas",
+      "key_points": [
+        "A savanna is hot, with tall grass.",
+        "It has a rainy and a dry season.",
+        "Big herds walk far to find water."
+      ],
+      "vocab": [
+        {
+          "key": "savanna",
+          "tier": "core",
+          "term_en": "savanna"
+        },
+        {
+          "key": "herd",
+          "tier": "core",
+          "term_en": "herd"
+        },
+        {
+          "key": "zebra",
+          "tier": "extra",
+          "term_en": "zebra"
+        },
+        {
+          "key": "giraffe",
+          "tier": "extra",
+          "term_en": "giraffe"
+        },
+        {
+          "key": "dry_season",
+          "tier": "extra",
+          "term_en": "dry season"
+        }
+      ],
+      "cells": [
+        "w1",
+        "w2",
+        "play",
+        "q1",
+        "q2",
+        "q3",
+        "q4",
+        "q5",
+        "q6"
+      ]
+    },
+    {
+      "n": 7,
+      "file": "07-sa-mac.md",
+      "slug": "sa-mac",
+      "title_en": "Deserts",
+      "key_points": [
+        "A desert is very dry. Rain is rare.",
+        "Days are hot. Nights can be cold.",
+        "Some animals hide from the sun all day."
+      ],
+      "vocab": [
+        {
+          "key": "desert",
+          "tier": "core",
+          "term_en": "desert"
+        },
+        {
+          "key": "camel",
+          "tier": "core",
+          "term_en": "camel"
+        },
+        {
+          "key": "hump",
+          "tier": "extra",
+          "term_en": "hump"
+        },
+        {
+          "key": "oasis",
+          "tier": "extra",
+          "term_en": "oasis"
+        },
+        {
+          "key": "fennec_fox",
+          "tier": "extra",
+          "term_en": "fennec fox"
+        }
+      ],
+      "cells": [
+        "w1",
+        "w2",
+        "w3",
+        "play",
+        "q1",
+        "q2",
+        "q3",
+        "q4",
+        "q5",
+        "q6"
+      ]
+    },
+    {
+      "n": 8,
+      "file": "08-moi-con-vat-mot-noi-song.md",
+      "slug": "moi-con-vat-mot-noi-song",
+      "title_en": "Every animal has its place",
+      "key_points": [
+        "Earth has hot, cold, wet and dry places.",
+        "Animals have bodies that help them live there.",
+        "Wild animals need their own wild places."
+      ],
+      "vocab": [
+        {
+          "key": "earth",
+          "tier": "core",
+          "term_en": "Earth"
+        },
+        {
+          "key": "hot",
+          "tier": "core",
+          "term_en": "hot"
+        },
+        {
+          "key": "cold",
+          "tier": "core",
+          "term_en": "cold"
+        },
+        {
+          "key": "habitat",
+          "tier": "extra",
+          "term_en": "habitat"
+        }
+      ],
+      "cells": [
+        "w1",
+        "w2",
+        "w3",
+        "play",
+        "q1",
+        "q2",
+        "q3",
+        "q4",
+        "q5",
+        "q6"
+      ]
+    }
+  ],
+  "skipped_lessons": [],
+  "cells": [
+    {
+      "lesson": 1,
+      "cell": "w1",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "sinh-vat-song-o-dau/noi-song-cua-con-vat",
+        "same_topic": false,
+        "lesson_n": null
+      },
+      "misconception": null,
+      "question_en": "A habitat gives food, water and hiding places.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Yes! Animals find what they need there.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "1·w1",
+      "match": {
+        "key_point": null,
+        "score": 0,
+        "status": "outside",
+        "reason": "ôn chủ đề khác: sinh-vat-song-o-dau/noi-song-cua-con-vat",
+        "shared": [],
+        "candidates": []
+      }
+    },
+    {
+      "lesson": 1,
+      "cell": "w2",
+      "kind": "warmup",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha",
+        "same_topic": false,
+        "lesson_n": null
+      },
+      "misconception": null,
+      "question_en": "Which one is a wild animal?",
+      "answer_en": [
+        "douc"
+      ],
+      "labels_en": [
+        "cat",
+        "douc"
+      ],
+      "explanation_en": "Yes! A douc finds its own food.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "1·w2",
+      "match": {
+        "key_point": null,
+        "score": 0,
+        "status": "outside",
+        "reason": "ôn chủ đề khác: goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha",
+        "shared": [],
+        "candidates": []
+      }
+    },
+    {
+      "lesson": 1,
+      "cell": "play",
+      "kind": "play",
+      "format": "sort_into_groups",
+      "dok": null,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Put each animal in its basket.",
+      "answer_en": [
+        "In the Arctic",
+        "Not in the Arctic"
+      ],
+      "labels_en": [
+        "In the Arctic",
+        "Not in the Arctic",
+        "Polar bear",
+        "Penguin",
+        "Douc",
+        "Snowy owl",
+        "Crocodile",
+        "Reindeer"
+      ],
+      "explanation_en": "",
+      "choice_count": 6,
+      "group_count": 2,
+      "cell_id": "1·play",
+      "match": {
+        "key_point": "1.3",
+        "score": 4,
+        "shared": [
+          "polar",
+          "bear",
+          "penguin"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.3",
+            "score": 4
+          },
+          {
+            "key_point": "1.1",
+            "score": 2
+          },
+          {
+            "key_point": "1.2",
+            "score": 2
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 1,
+      "cell": "q1",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which animal lives in the Arctic?",
+      "answer_en": [
+        "walrus"
+      ],
+      "labels_en": [
+        "douc",
+        "mudskipper",
+        "walrus"
+      ],
+      "explanation_en": "Yes! A walrus rests on the sea ice.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "1·q1",
+      "match": {
+        "key_point": "1.1",
+        "score": 2,
+        "shared": [
+          "arctic"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.1",
+            "score": 2
+          },
+          {
+            "key_point": "1.2",
+            "score": 2
+          },
+          {
+            "key_point": "1.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "1.1",
+          "score": 2,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 1,
+      "cell": "q2",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Thick fur keeps an Arctic fox warm.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Yes! Its fluffy tail keeps it warm, too.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "1·q2",
+      "match": {
+        "key_point": "1.2",
+        "score": 5,
+        "shared": [
+          "thick",
+          "fur",
+          "keep",
+          "warm"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.2",
+            "score": 5
+          },
+          {
+            "key_point": "1.1",
+            "score": 2
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 1,
+      "cell": "q3",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which picture shows the Arctic?",
+      "answer_en": [
+        "sea ice"
+      ],
+      "labels_en": [
+        "sea ice",
+        "forest",
+        "pond"
+      ],
+      "explanation_en": "Yes! Sea ice floats on the cold sea.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "1·q3",
+      "match": {
+        "key_point": "1.1",
+        "score": 2,
+        "shared": [
+          "arctic"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.1",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "1.1",
+          "score": 3,
+          "sure": true
+        }
+      }
+    },
+    {
+      "lesson": 1,
+      "cell": "q4",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which animal stays warm in the snow?",
+      "answer_en": [
+        "reindeer"
+      ],
+      "labels_en": [
+        "crocodile",
+        "reindeer",
+        "buffalo"
+      ],
+      "explanation_en": "Yes! A reindeer has thick, warm fur.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "1·q4",
+      "match": {
+        "key_point": "1.2",
+        "score": 3,
+        "shared": [
+          "animal",
+          "warm"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.2",
+            "score": 3
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 1,
+      "cell": "q5",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "White fur helps polar bears hide on ice.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Yes! White on white is hard to see.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "1·q5",
+      "match": {
+        "key_point": "1.3",
+        "score": 3,
+        "shared": [
+          "polar",
+          "bear"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.3",
+            "score": 3
+          },
+          {
+            "key_point": "1.2",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 1.3, 1.2",
+        "hint": {
+          "key_point": "1.3",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 1,
+      "cell": "q6",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": "polar_bears_eat_penguins",
+      "question_en": "Polar bears eat penguins.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Penguins live far away from polar bears.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "1·q6",
+      "match": {
+        "key_point": "1.3",
+        "score": 4,
+        "shared": [
+          "polar",
+          "bear",
+          "penguin"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.3",
+            "score": 4
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 2,
+      "cell": "w1",
+      "kind": "warmup",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "noi-song-tren-trai-dat/bac-cuc",
+        "same_topic": true,
+        "lesson_n": 1
+      },
+      "misconception": null,
+      "question_en": "Which one keeps warm with thick fat?",
+      "answer_en": [
+        "walrus"
+      ],
+      "labels_en": [
+        "walrus",
+        "douc"
+      ],
+      "explanation_en": "Yes! Fat keeps a walrus warm in icy water.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "2·w1",
+      "match": {
+        "key_point": "1.2",
+        "score": 5,
+        "shared": [
+          "thick",
+          "fat",
+          "keep",
+          "warm"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.2",
+            "score": 5
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 2,
+      "cell": "w2",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "goi-ten-va-nhom-dong-vat/chim-va-bo-sat",
+        "same_topic": false,
+        "lesson_n": null
+      },
+      "misconception": null,
+      "question_en": "A penguin uses its wings to swim.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Yes! Penguins swim fast but cannot fly.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "2·w2",
+      "match": {
+        "key_point": null,
+        "score": 0,
+        "status": "outside",
+        "reason": "ôn chủ đề khác: goi-ten-va-nhom-dong-vat/chim-va-bo-sat",
+        "shared": [],
+        "candidates": []
+      }
+    },
+    {
+      "lesson": 2,
+      "cell": "play",
+      "kind": "play",
+      "format": "sort_into_groups",
+      "dok": null,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Put each animal in its basket.",
+      "answer_en": [
+        "In the Antarctic",
+        "In the Arctic"
+      ],
+      "labels_en": [
+        "In the Antarctic",
+        "In the Arctic",
+        "Emperor penguin",
+        "Polar bear",
+        "Seal",
+        "Snowy owl",
+        "Whale",
+        "Walrus"
+      ],
+      "explanation_en": "",
+      "choice_count": 6,
+      "group_count": 2,
+      "cell_id": "2·play",
+      "match": {
+        "key_point": "2.3",
+        "score": 3,
+        "shared": [
+          "emperor",
+          "penguin"
+        ],
+        "candidates": [
+          {
+            "key_point": "2.3",
+            "score": 3
+          },
+          {
+            "key_point": "1.3",
+            "score": 3
+          },
+          {
+            "key_point": "2.1",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "hoà điểm: 2.3, 1.3"
+      }
+    },
+    {
+      "lesson": 2,
+      "cell": "q1",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which animal lives in the Antarctic?",
+      "answer_en": [
+        "emperor penguin"
+      ],
+      "labels_en": [
+        "douc",
+        "emperor penguin",
+        "buffalo"
+      ],
+      "explanation_en": "Yes! Emperor penguins swim in icy seas.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "2·q1",
+      "match": {
+        "key_point": "2.3",
+        "score": 3,
+        "shared": [
+          "emperor",
+          "penguin"
+        ],
+        "candidates": [
+          {
+            "key_point": "2.3",
+            "score": 3
+          },
+          {
+            "key_point": "2.1",
+            "score": 2
+          },
+          {
+            "key_point": "2.2",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 2.3, 2.1",
+        "hint": {
+          "key_point": "2.1",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 2,
+      "cell": "q2",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Emperor penguins huddle to keep warm.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Yes! The middle of the huddle is warmest.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "2·q2",
+      "match": {
+        "key_point": "2.3",
+        "score": 6,
+        "shared": [
+          "emperor",
+          "penguin",
+          "huddl",
+          "keep",
+          "warm"
+        ],
+        "candidates": [
+          {
+            "key_point": "2.3",
+            "score": 6
+          },
+          {
+            "key_point": "1.2",
+            "score": 2
+          },
+          {
+            "key_point": "1.3",
+            "score": 1
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 2,
+      "cell": "q3",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Where do Antarctic animals find food?",
+      "answer_en": [
+        "sea"
+      ],
+      "labels_en": [
+        "forest",
+        "pond",
+        "sea"
+      ],
+      "explanation_en": "Yes! The icy sea is full of food.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "2·q3",
+      "match": {
+        "key_point": "2.2",
+        "score": 5,
+        "shared": [
+          "animal",
+          "find",
+          "food",
+          "sea"
+        ],
+        "candidates": [
+          {
+            "key_point": "2.2",
+            "score": 5
+          },
+          {
+            "key_point": "2.1",
+            "score": 2
+          },
+          {
+            "key_point": "1.2",
+            "score": 1
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 2,
+      "cell": "q4",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which body is best for swimming?",
+      "answer_en": [
+        "seal"
+      ],
+      "labels_en": [
+        "seal",
+        "reindeer",
+        "snowy owl"
+      ],
+      "explanation_en": "Yes! A seal swims with its flippers.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "2·q4",
+      "match": {
+        "key_point": null,
+        "score": 0,
+        "status": "unsure",
+        "reason": "không chung từ nào với ý chính",
+        "shared": [],
+        "candidates": [],
+        "hint": {
+          "key_point": null,
+          "score": 0,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 2,
+      "cell": "q5",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Thick feathers keep a penguin warm.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Yes! A layer of fat helps, too.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "2·q5",
+      "match": {
+        "key_point": "2.3",
+        "score": 4,
+        "shared": [
+          "penguin",
+          "keep",
+          "warm"
+        ],
+        "candidates": [
+          {
+            "key_point": "2.3",
+            "score": 4
+          },
+          {
+            "key_point": "1.2",
+            "score": 3
+          },
+          {
+            "key_point": "1.3",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 2.3, 1.2",
+        "hint": {
+          "key_point": "2.3",
+          "score": 4,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 2,
+      "cell": "q6",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": "polar_bears_in_antarctic",
+      "question_en": "Polar bears live in the Antarctic.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Polar bears live far north, in the Arctic.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "2·q6",
+      "match": {
+        "key_point": "1.3",
+        "score": 3,
+        "shared": [
+          "polar",
+          "bear",
+          "liv"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.3",
+            "score": 3
+          },
+          {
+            "key_point": "2.1",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 1.3, 2.1",
+        "hint": {
+          "key_point": "1.3",
+          "score": 4,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 3,
+      "cell": "w1",
+      "kind": "warmup",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "noi-song-tren-trai-dat/nam-cuc",
+        "same_topic": true,
+        "lesson_n": 2
+      },
+      "misconception": null,
+      "question_en": "Which ones huddle to keep warm?",
+      "answer_en": [
+        "emperor penguins"
+      ],
+      "labels_en": [
+        "seal",
+        "emperor penguins"
+      ],
+      "explanation_en": "Yes! Huddling keeps out the icy wind.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "3·w1",
+      "match": {
+        "key_point": "2.3",
+        "score": 6,
+        "shared": [
+          "emperor",
+          "penguin",
+          "huddl",
+          "keep",
+          "warm"
+        ],
+        "candidates": [
+          {
+            "key_point": "2.3",
+            "score": 6
+          },
+          {
+            "key_point": "1.2",
+            "score": 2
+          },
+          {
+            "key_point": "1.3",
+            "score": 1
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 3,
+      "cell": "w2",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "sinh-vat-song-o-dau/noi-song-cua-con-vat",
+        "same_topic": false,
+        "lesson_n": null
+      },
+      "misconception": null,
+      "question_en": "Forests have tall trees to climb.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Yes! Doucs climb and eat up in the trees.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "3·w2",
+      "match": {
+        "key_point": null,
+        "score": 0,
+        "status": "outside",
+        "reason": "ôn chủ đề khác: sinh-vat-song-o-dau/noi-song-cua-con-vat",
+        "shared": [],
+        "candidates": []
+      }
+    },
+    {
+      "lesson": 3,
+      "cell": "play",
+      "kind": "play",
+      "format": "sort_into_groups",
+      "dok": null,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Put each animal in its basket.",
+      "answer_en": [
+        "Up in the trees",
+        "On the ground"
+      ],
+      "labels_en": [
+        "Up in the trees",
+        "On the ground",
+        "Hornbill",
+        "Poison dart frog",
+        "Gibbon",
+        "Macaw"
+      ],
+      "explanation_en": "",
+      "choice_count": 4,
+      "group_count": 2,
+      "cell_id": "3·play",
+      "match": {
+        "key_point": "3.3",
+        "score": 3,
+        "shared": [
+          "animal",
+          "tre"
+        ],
+        "candidates": [
+          {
+            "key_point": "3.3",
+            "score": 3
+          },
+          {
+            "key_point": "1.2",
+            "score": 1
+          },
+          {
+            "key_point": "2.2",
+            "score": 1
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 3,
+      "cell": "q1",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which animal lives in the rainforest?",
+      "answer_en": [
+        "hornbill"
+      ],
+      "labels_en": [
+        "walrus",
+        "emperor penguin",
+        "hornbill"
+      ],
+      "explanation_en": "Yes! A hornbill flies between tall trees.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "3·q1",
+      "match": {
+        "key_point": "3.3",
+        "score": 3,
+        "shared": [
+          "animal",
+          "liv"
+        ],
+        "candidates": [
+          {
+            "key_point": "3.3",
+            "score": 3
+          },
+          {
+            "key_point": "3.1",
+            "score": 2
+          },
+          {
+            "key_point": "3.2",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 3.3, 3.1",
+        "hint": {
+          "key_point": "3.3",
+          "score": 4,
+          "sure": true
+        }
+      }
+    },
+    {
+      "lesson": 3,
+      "cell": "q2",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "A rainforest is very dry.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "A rainforest is wet, with lots of rain.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "3·q2",
+      "match": {
+        "key_point": "3.1",
+        "score": 2,
+        "shared": [
+          "rainforest"
+        ],
+        "candidates": [
+          {
+            "key_point": "3.1",
+            "score": 2
+          },
+          {
+            "key_point": "3.2",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "3.1",
+          "score": 2,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 3,
+      "cell": "q3",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Vietnam has rainforests, too.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Yes! Our rainforests are hot and rainy, too.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "3·q3",
+      "match": {
+        "key_point": "3.1",
+        "score": 2,
+        "shared": [
+          "rainforest"
+        ],
+        "candidates": [
+          {
+            "key_point": "3.1",
+            "score": 2
+          },
+          {
+            "key_point": "3.2",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "3.1",
+          "score": 4,
+          "sure": true
+        }
+      }
+    },
+    {
+      "lesson": 3,
+      "cell": "q4",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which animal needs tall trees to live?",
+      "answer_en": [
+        "gibbon"
+      ],
+      "labels_en": [
+        "gibbon",
+        "Arctic fox",
+        "seal"
+      ],
+      "explanation_en": "Yes! A gibbon swings from branch to branch.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "3·q4",
+      "match": {
+        "key_point": "3.3",
+        "score": 4,
+        "shared": [
+          "animal",
+          "liv",
+          "tre"
+        ],
+        "candidates": [
+          {
+            "key_point": "3.3",
+            "score": 4
+          },
+          {
+            "key_point": "1.2",
+            "score": 1
+          },
+          {
+            "key_point": "1.3",
+            "score": 1
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 3,
+      "cell": "q5",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which place is hot and rainy?",
+      "answer_en": [
+        "rainforest"
+      ],
+      "labels_en": [
+        "sea ice",
+        "rainforest",
+        "icy land"
+      ],
+      "explanation_en": "Yes! Rain helps the trees grow very tall.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "3·q5",
+      "match": {
+        "key_point": "3.1",
+        "score": 4,
+        "shared": [
+          "rainforest",
+          "hot",
+          "rainy"
+        ],
+        "candidates": [
+          {
+            "key_point": "3.1",
+            "score": 4
+          },
+          {
+            "key_point": "3.2",
+            "score": 3
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 3.1, 3.2",
+        "hint": {
+          "key_point": "3.1",
+          "score": 4,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 3,
+      "cell": "q6",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": "forest_animals_on_ground",
+      "question_en": "Every rainforest animal lives on the ground.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Many rainforest animals live high in the trees.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "3·q6",
+      "match": {
+        "key_point": "3.3",
+        "score": 3,
+        "shared": [
+          "animal",
+          "liv"
+        ],
+        "candidates": [
+          {
+            "key_point": "3.3",
+            "score": 3
+          },
+          {
+            "key_point": "3.1",
+            "score": 2
+          },
+          {
+            "key_point": "3.2",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 3.3, 3.1",
+        "hint": {
+          "key_point": "3.3",
+          "score": 5,
+          "sure": true
+        }
+      }
+    },
+    {
+      "lesson": 4,
+      "cell": "w1",
+      "kind": "warmup",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "noi-song-tren-trai-dat/rung-mua-nhiet-doi",
+        "same_topic": true,
+        "lesson_n": 3
+      },
+      "misconception": null,
+      "question_en": "Which one lives high in the trees?",
+      "answer_en": [
+        "gibbon"
+      ],
+      "labels_en": [
+        "gibbon",
+        "poison dart frog"
+      ],
+      "explanation_en": "Yes! A gibbon swings from branch to branch.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "4·w1",
+      "match": {
+        "key_point": "3.3",
+        "score": 4,
+        "shared": [
+          "liv",
+          "high",
+          "tre"
+        ],
+        "candidates": [
+          {
+            "key_point": "3.3",
+            "score": 4
+          },
+          {
+            "key_point": "1.3",
+            "score": 1
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 4,
+      "cell": "w2",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "sinh-vat-song-o-dau/noi-song-cua-cay",
+        "same_topic": false,
+        "lesson_n": null
+      },
+      "misconception": null,
+      "question_en": "The sea comes into the mangrove forest.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Yes! The sea comes in, then goes out.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "4·w2",
+      "match": {
+        "key_point": null,
+        "score": 0,
+        "status": "outside",
+        "reason": "ôn chủ đề khác: sinh-vat-song-o-dau/noi-song-cua-cay",
+        "shared": [],
+        "candidates": []
+      }
+    },
+    {
+      "lesson": 4,
+      "cell": "play",
+      "kind": "play",
+      "format": "sort_into_groups",
+      "dok": null,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Put each animal in its basket.",
+      "answer_en": [
+        "Bird",
+        "Fish",
+        "Crab"
+      ],
+      "labels_en": [
+        "Bird",
+        "Fish",
+        "Crab",
+        "Mudskipper",
+        "Fiddler crab",
+        "Crane",
+        "Climbing perch"
+      ],
+      "explanation_en": "",
+      "choice_count": 4,
+      "group_count": 3,
+      "cell_id": "4·play",
+      "match": {
+        "key_point": "4.3",
+        "score": 4,
+        "shared": [
+          "bird",
+          "fish",
+          "crab"
+        ],
+        "candidates": [
+          {
+            "key_point": "4.3",
+            "score": 4
+          },
+          {
+            "key_point": "1.2",
+            "score": 1
+          },
+          {
+            "key_point": "2.2",
+            "score": 1
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 4,
+      "cell": "q1",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which bird finds food in the swamp?",
+      "answer_en": [
+        "crane"
+      ],
+      "labels_en": [
+        "emperor penguin",
+        "crane",
+        "snowy owl"
+      ],
+      "explanation_en": "Yes! Long legs help a crane walk in water.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "4·q1",
+      "match": {
+        "key_point": "4.2",
+        "score": 2,
+        "shared": [
+          "swamp"
+        ],
+        "candidates": [
+          {
+            "key_point": "4.2",
+            "score": 2
+          },
+          {
+            "key_point": "4.3",
+            "score": 2
+          },
+          {
+            "key_point": "2.2",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "4.2",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 4,
+      "cell": "q2",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Swamp water is fresh, like a pond.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Yes! Rain and rivers bring fresh water here.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "4·q2",
+      "match": {
+        "key_point": "4.2",
+        "score": 4,
+        "shared": [
+          "water",
+          "swamp",
+          "fresh"
+        ],
+        "candidates": [
+          {
+            "key_point": "4.2",
+            "score": 4
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 4,
+      "cell": "q3",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which animal digs holes in the mud?",
+      "answer_en": [
+        "fiddler crab"
+      ],
+      "labels_en": [
+        "sloth",
+        "seal",
+        "fiddler crab"
+      ],
+      "explanation_en": "Yes! A fiddler crab hides in its hole.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "4·q3",
+      "match": {
+        "key_point": "4.3",
+        "score": 2,
+        "shared": [
+          "crab"
+        ],
+        "candidates": [
+          {
+            "key_point": "4.3",
+            "score": 2
+          },
+          {
+            "key_point": "1.2",
+            "score": 1
+          },
+          {
+            "key_point": "2.2",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "4.3",
+          "score": 2,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 4,
+      "cell": "q4",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which place has salty water?",
+      "answer_en": [
+        "mangrove"
+      ],
+      "labels_en": [
+        "mangrove",
+        "swamp",
+        "pond"
+      ],
+      "explanation_en": "Yes! Mangroves grow where rivers meet the sea.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "4·q4",
+      "match": {
+        "key_point": "4.2",
+        "score": 4,
+        "shared": [
+          "mangrov",
+          "water",
+          "salty"
+        ],
+        "candidates": [
+          {
+            "key_point": "4.2",
+            "score": 4
+          },
+          {
+            "key_point": "4.1",
+            "score": 2
+          },
+          {
+            "key_point": "4.3",
+            "score": 2
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 4,
+      "cell": "q5",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "A crocodile can live in a swamp.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Yes! A swamp has water and fish to eat.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "4·q5",
+      "match": {
+        "key_point": "4.2",
+        "score": 2,
+        "shared": [
+          "swamp"
+        ],
+        "candidates": [
+          {
+            "key_point": "4.2",
+            "score": 2
+          },
+          {
+            "key_point": "4.3",
+            "score": 2
+          },
+          {
+            "key_point": "1.3",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "4.2",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 4,
+      "cell": "q6",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": "swamps_have_no_life",
+      "question_en": "Animals stay away from muddy swamps.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Swamps are full of birds, fish and plants.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "4·q6",
+      "match": {
+        "key_point": "4.1",
+        "score": 2,
+        "shared": [
+          "muddy"
+        ],
+        "candidates": [
+          {
+            "key_point": "4.1",
+            "score": 2
+          },
+          {
+            "key_point": "4.2",
+            "score": 2
+          },
+          {
+            "key_point": "4.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "4.3",
+          "score": 4,
+          "sure": true
+        }
+      }
+    },
+    {
+      "lesson": 5,
+      "cell": "w1",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "noi-song-tren-trai-dat/rung-ngap-man-va-dam-lay",
+        "same_topic": true,
+        "lesson_n": 4
+      },
+      "misconception": null,
+      "question_en": "Swamp water is salty, like the sea.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Swamp water is fresh, like rain water.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "5·w1",
+      "match": {
+        "key_point": "4.2",
+        "score": 4,
+        "shared": [
+          "water",
+          "salty",
+          "swamp"
+        ],
+        "candidates": [
+          {
+            "key_point": "4.2",
+            "score": 4
+          },
+          {
+            "key_point": "2.2",
+            "score": 1
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 5,
+      "cell": "w2",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "goi-ten-va-nhom-dong-vat/dong-vat-co-vu",
+        "same_topic": false,
+        "lesson_n": null
+      },
+      "misconception": null,
+      "question_en": "A baby dolphin drinks milk from its mum.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Yes! A dolphin comes up to breathe air.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "5·w2",
+      "match": {
+        "key_point": null,
+        "score": 0,
+        "status": "outside",
+        "reason": "ôn chủ đề khác: goi-ten-va-nhom-dong-vat/dong-vat-co-vu",
+        "shared": [],
+        "candidates": []
+      }
+    },
+    {
+      "lesson": 5,
+      "cell": "play",
+      "kind": "play",
+      "format": "sort_into_groups",
+      "dok": null,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Put each animal in its basket.",
+      "answer_en": [
+        "Coral reef",
+        "Open sea",
+        "Deep sea"
+      ],
+      "labels_en": [
+        "Coral reef",
+        "Open sea",
+        "Deep sea",
+        "Clownfish",
+        "Jellyfish",
+        "Sea turtle",
+        "Dolphin"
+      ],
+      "explanation_en": "",
+      "choice_count": 4,
+      "group_count": 3,
+      "cell_id": "5·play",
+      "match": {
+        "key_point": "5.2",
+        "score": 3,
+        "shared": [
+          "coral",
+          "reef"
+        ],
+        "candidates": [
+          {
+            "key_point": "5.2",
+            "score": 3
+          },
+          {
+            "key_point": "5.3",
+            "score": 3
+          },
+          {
+            "key_point": "2.2",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "hoà điểm: 5.2, 5.3"
+      }
+    },
+    {
+      "lesson": 5,
+      "cell": "q1",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which one swims in the wide open sea?",
+      "answer_en": [
+        "whale"
+      ],
+      "labels_en": [
+        "carp",
+        "mudskipper",
+        "whale"
+      ],
+      "explanation_en": "Yes! Whales swim far from land.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "5·q1",
+      "match": {
+        "key_point": "5.3",
+        "score": 2,
+        "shared": [
+          "sea"
+        ],
+        "candidates": [
+          {
+            "key_point": "5.3",
+            "score": 2
+          },
+          {
+            "key_point": "2.2",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "5.3",
+          "score": 2,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 5,
+      "cell": "q2",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "The deep sea is dark and cold.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Yes! Sunlight cannot reach that far down.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "5·q2",
+      "match": {
+        "key_point": "5.3",
+        "score": 5,
+        "shared": [
+          "deep",
+          "sea",
+          "dark",
+          "cold"
+        ],
+        "candidates": [
+          {
+            "key_point": "5.3",
+            "score": 5
+          },
+          {
+            "key_point": "1.1",
+            "score": 1
+          },
+          {
+            "key_point": "2.2",
+            "score": 1
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 5,
+      "cell": "q3",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which place is warm and full of fish?",
+      "answer_en": [
+        "coral reef"
+      ],
+      "labels_en": [
+        "deep sea",
+        "coral reef",
+        "sea ice"
+      ],
+      "explanation_en": "Yes! Clownfish and sea turtles live there.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "5·q3",
+      "match": {
+        "key_point": "5.2",
+        "score": 6,
+        "shared": [
+          "coral",
+          "reef",
+          "warm",
+          "full",
+          "fish"
+        ],
+        "candidates": [
+          {
+            "key_point": "5.2",
+            "score": 6
+          },
+          {
+            "key_point": "4.3",
+            "score": 2
+          },
+          {
+            "key_point": "1.2",
+            "score": 1
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 5,
+      "cell": "q4",
+      "kind": "quiz",
+      "format": "order_sequence",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Order from shallow to deep.",
+      "answer_en": [
+        "coral reef",
+        "deep sea",
+        "shallow water"
+      ],
+      "labels_en": [
+        "coral reef",
+        "deep sea",
+        "shallow water"
+      ],
+      "explanation_en": "Yes! The water gets deeper and darker.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "5·q4",
+      "match": {
+        "key_point": "5.2",
+        "score": 3,
+        "shared": [
+          "coral",
+          "reef"
+        ],
+        "candidates": [
+          {
+            "key_point": "5.2",
+            "score": 3
+          },
+          {
+            "key_point": "5.3",
+            "score": 3
+          },
+          {
+            "key_point": "2.2",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "hoà điểm: 5.2, 5.3",
+        "hint": {
+          "key_point": "5.2",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 5,
+      "cell": "q5",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which animal lives in the dark deep sea?",
+      "answer_en": [
+        "jellyfish"
+      ],
+      "labels_en": [
+        "jellyfish",
+        "clownfish",
+        "sea turtle"
+      ],
+      "explanation_en": "Yes! Some jellyfish glow in the dark.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "5·q5",
+      "match": {
+        "key_point": "5.3",
+        "score": 4,
+        "shared": [
+          "deep",
+          "sea",
+          "dark"
+        ],
+        "candidates": [
+          {
+            "key_point": "5.3",
+            "score": 4
+          },
+          {
+            "key_point": "2.2",
+            "score": 2
+          },
+          {
+            "key_point": "3.3",
+            "score": 2
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 5,
+      "cell": "q6",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": "sea_same_everywhere",
+      "question_en": "The sea is the same everywhere.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Reefs are bright. The deep sea is dark.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "5·q6",
+      "match": {
+        "key_point": "5.3",
+        "score": 2,
+        "shared": [
+          "sea"
+        ],
+        "candidates": [
+          {
+            "key_point": "5.3",
+            "score": 2
+          },
+          {
+            "key_point": "2.2",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "5.3",
+          "score": 4,
+          "sure": true
+        }
+      }
+    },
+    {
+      "lesson": 6,
+      "cell": "w1",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "noi-song-tren-trai-dat/bien-va-dai-duong",
+        "same_topic": true,
+        "lesson_n": 5
+      },
+      "misconception": null,
+      "question_en": "Coral reefs are cold and dark.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Coral reefs are warm and full of fish.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "6·w1",
+      "match": {
+        "key_point": "5.2",
+        "score": 3,
+        "shared": [
+          "coral",
+          "reef"
+        ],
+        "candidates": [
+          {
+            "key_point": "5.2",
+            "score": 3
+          },
+          {
+            "key_point": "5.3",
+            "score": 3
+          },
+          {
+            "key_point": "1.1",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "hoà điểm: 5.2, 5.3",
+        "hint": {
+          "key_point": "5.2",
+          "score": 6,
+          "sure": true
+        }
+      }
+    },
+    {
+      "lesson": 6,
+      "cell": "w2",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "goi-ten-va-nhom-dong-vat/con-vat-an-gi",
+        "same_topic": false,
+        "lesson_n": null
+      },
+      "misconception": null,
+      "question_en": "A crocodile eats grass and leaves.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Crocodiles eat meat, like fish.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "6·w2",
+      "match": {
+        "key_point": null,
+        "score": 0,
+        "status": "outside",
+        "reason": "ôn chủ đề khác: goi-ten-va-nhom-dong-vat/con-vat-an-gi",
+        "shared": [],
+        "candidates": []
+      }
+    },
+    {
+      "lesson": 6,
+      "cell": "play",
+      "kind": "play",
+      "format": "sort_into_groups",
+      "dok": null,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Put each animal in its basket.",
+      "answer_en": [
+        "Eats leaves",
+        "Eats grass",
+        "Eats meat"
+      ],
+      "labels_en": [
+        "Eats leaves",
+        "Eats grass",
+        "Eats meat",
+        "Zebra",
+        "Giraffe",
+        "Lion",
+        "Wildebeest",
+        "Elephant"
+      ],
+      "explanation_en": "",
+      "choice_count": 5,
+      "group_count": 3,
+      "cell_id": "6·play",
+      "match": {
+        "key_point": "6.1",
+        "score": 2,
+        "shared": [
+          "gras"
+        ],
+        "candidates": [
+          {
+            "key_point": "6.1",
+            "score": 2
+          },
+          {
+            "key_point": "1.2",
+            "score": 1
+          },
+          {
+            "key_point": "2.2",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung"
+      }
+    },
+    {
+      "lesson": 6,
+      "cell": "q1",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which animal lives on the savanna?",
+      "answer_en": [
+        "zebra"
+      ],
+      "labels_en": [
+        "emperor penguin",
+        "zebra",
+        "sloth"
+      ],
+      "explanation_en": "Yes! Zebras eat the tall grass there.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "6·q1",
+      "match": {
+        "key_point": "6.1",
+        "score": 2,
+        "shared": [
+          "savanna"
+        ],
+        "candidates": [
+          {
+            "key_point": "6.1",
+            "score": 2
+          },
+          {
+            "key_point": "3.3",
+            "score": 2
+          },
+          {
+            "key_point": "1.2",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "6.1",
+          "score": 4,
+          "sure": true
+        }
+      }
+    },
+    {
+      "lesson": 6,
+      "cell": "q2",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "A savanna has tall grass and few trees.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Yes! Zebras and wildebeest eat that grass.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "6·q2",
+      "match": {
+        "key_point": "6.1",
+        "score": 4,
+        "shared": [
+          "savanna",
+          "tall",
+          "gras"
+        ],
+        "candidates": [
+          {
+            "key_point": "6.1",
+            "score": 4
+          },
+          {
+            "key_point": "3.3",
+            "score": 1
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 6,
+      "cell": "q3",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which ones walk far in big herds?",
+      "answer_en": [
+        "wildebeest herd"
+      ],
+      "labels_en": [
+        "sloth",
+        "fiddler crab",
+        "wildebeest herd"
+      ],
+      "explanation_en": "Yes! Wildebeest walk far to find water.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "6·q3",
+      "match": {
+        "key_point": "6.3",
+        "score": 5,
+        "shared": [
+          "big",
+          "herd",
+          "walk",
+          "far"
+        ],
+        "candidates": [
+          {
+            "key_point": "6.3",
+            "score": 5
+          },
+          {
+            "key_point": "1.3",
+            "score": 1
+          },
+          {
+            "key_point": "2.1",
+            "score": 1
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 6,
+      "cell": "q4",
+      "kind": "quiz",
+      "format": "order_sequence",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Order from shortest to tallest.",
+      "answer_en": [
+        "giraffe",
+        "zebra",
+        "elephant"
+      ],
+      "labels_en": [
+        "giraffe",
+        "zebra",
+        "elephant"
+      ],
+      "explanation_en": "Yes! A long neck makes the giraffe tallest.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "6·q4",
+      "match": {
+        "key_point": null,
+        "score": 0,
+        "status": "unsure",
+        "reason": "không chung từ nào với ý chính",
+        "shared": [],
+        "candidates": [],
+        "hint": {
+          "key_point": null,
+          "score": 0,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 6,
+      "cell": "q5",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which place is hot, with tall grass?",
+      "answer_en": [
+        "savanna"
+      ],
+      "labels_en": [
+        "savanna",
+        "rainforest",
+        "sea ice"
+      ],
+      "explanation_en": "Yes! Lions rest in that tall grass.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "6·q5",
+      "match": {
+        "key_point": "6.1",
+        "score": 5,
+        "shared": [
+          "savanna",
+          "hot",
+          "tall",
+          "gras"
+        ],
+        "candidates": [
+          {
+            "key_point": "6.1",
+            "score": 5
+          },
+          {
+            "key_point": "3.1",
+            "score": 1
+          },
+          {
+            "key_point": "3.2",
+            "score": 1
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 6,
+      "cell": "q6",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": "lions_live_in_jungle",
+      "question_en": "Lions live in the thick rainforest.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Lions live on the grassy savanna.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "6·q6",
+      "match": {
+        "key_point": "1.2",
+        "score": 1,
+        "shared": [
+          "thick"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.2",
+            "score": 1
+          },
+          {
+            "key_point": "1.3",
+            "score": 1
+          },
+          {
+            "key_point": "3.1",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "6.1",
+          "score": 2,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 7,
+      "cell": "w1",
+      "kind": "warmup",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "noi-song-tren-trai-dat/dong-co-xavan",
+        "same_topic": true,
+        "lesson_n": 6
+      },
+      "misconception": null,
+      "question_en": "Which ones walk far to find water?",
+      "answer_en": [
+        "wildebeest herd"
+      ],
+      "labels_en": [
+        "sloth",
+        "wildebeest herd"
+      ],
+      "explanation_en": "Yes! Wildebeest follow the rain to fresh grass.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "7·w1",
+      "match": {
+        "key_point": "6.3",
+        "score": 6,
+        "shared": [
+          "herd",
+          "walk",
+          "far",
+          "find",
+          "water"
+        ],
+        "candidates": [
+          {
+            "key_point": "6.3",
+            "score": 6
+          },
+          {
+            "key_point": "1.3",
+            "score": 1
+          },
+          {
+            "key_point": "2.1",
+            "score": 1
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 7,
+      "cell": "w2",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "goi-ten-va-nhom-dong-vat/chim-va-bo-sat",
+        "same_topic": false,
+        "lesson_n": null
+      },
+      "misconception": null,
+      "question_en": "A lizard has dry skin with scales.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Yes! Many lizards live in hot, dry places.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "7·w2",
+      "match": {
+        "key_point": null,
+        "score": 0,
+        "status": "outside",
+        "reason": "ôn chủ đề khác: goi-ten-va-nhom-dong-vat/chim-va-bo-sat",
+        "shared": [],
+        "candidates": []
+      }
+    },
+    {
+      "lesson": 7,
+      "cell": "w3",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "noi-song-tren-trai-dat/bac-cuc",
+        "same_topic": true,
+        "lesson_n": 1
+      },
+      "misconception": null,
+      "question_en": "An Arctic fox has small ears.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Yes! Small ears help it keep warm.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "7·w3",
+      "match": {
+        "key_point": "1.1",
+        "score": 2,
+        "shared": [
+          "arctic"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.1",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "1.2",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 7,
+      "cell": "play",
+      "kind": "play",
+      "format": "sort_into_groups",
+      "dok": null,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Put each animal in its basket.",
+      "answer_en": [
+        "In the desert",
+        "In the Arctic"
+      ],
+      "labels_en": [
+        "In the desert",
+        "In the Arctic",
+        "Fennec fox",
+        "Arctic fox",
+        "Lizard",
+        "Polar bear"
+      ],
+      "explanation_en": "",
+      "choice_count": 4,
+      "group_count": 2,
+      "cell_id": "7·play",
+      "match": {
+        "key_point": "7.1",
+        "score": 2,
+        "shared": [
+          "desert"
+        ],
+        "candidates": [
+          {
+            "key_point": "7.1",
+            "score": 2
+          },
+          {
+            "key_point": "7.3",
+            "score": 2
+          },
+          {
+            "key_point": "1.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung"
+      }
+    },
+    {
+      "lesson": 7,
+      "cell": "q1",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which animal lives in the desert?",
+      "answer_en": [
+        "lizard"
+      ],
+      "labels_en": [
+        "walrus",
+        "sea turtle",
+        "lizard"
+      ],
+      "explanation_en": "Yes! This lizard has a spiny tail.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "7·q1",
+      "match": {
+        "key_point": "7.1",
+        "score": 2,
+        "shared": [
+          "desert"
+        ],
+        "candidates": [
+          {
+            "key_point": "7.1",
+            "score": 2
+          },
+          {
+            "key_point": "7.3",
+            "score": 2
+          },
+          {
+            "key_point": "3.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "7.1",
+          "score": 2,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 7,
+      "cell": "q2",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Deserts get lots of rain.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Deserts are very dry, with little rain.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "7·q2",
+      "match": {
+        "key_point": "7.1",
+        "score": 3,
+        "shared": [
+          "desert",
+          "rain"
+        ],
+        "candidates": [
+          {
+            "key_point": "7.1",
+            "score": 3
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 7,
+      "cell": "q3",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Where can desert animals find water?",
+      "answer_en": [
+        "oasis"
+      ],
+      "labels_en": [
+        "oasis",
+        "Sahara dunes"
+      ],
+      "explanation_en": "Yes! Date palms grow where there is water.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "7·q3",
+      "match": {
+        "key_point": "7.1",
+        "score": 2,
+        "shared": [
+          "desert"
+        ],
+        "candidates": [
+          {
+            "key_point": "7.1",
+            "score": 2
+          },
+          {
+            "key_point": "7.3",
+            "score": 2
+          },
+          {
+            "key_point": "2.2",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "7.1",
+          "score": 2,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 7,
+      "cell": "q4",
+      "kind": "quiz",
+      "format": "order_sequence",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Order from driest to wettest.",
+      "answer_en": [
+        "rainforest",
+        "desert",
+        "savanna"
+      ],
+      "labels_en": [
+        "rainforest",
+        "desert",
+        "savanna"
+      ],
+      "explanation_en": "Yes! The savanna has rainy and dry seasons.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "7·q4",
+      "match": {
+        "key_point": "7.1",
+        "score": 2,
+        "shared": [
+          "desert"
+        ],
+        "candidates": [
+          {
+            "key_point": "7.1",
+            "score": 2
+          },
+          {
+            "key_point": "3.1",
+            "score": 1
+          },
+          {
+            "key_point": "3.2",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "7.1",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 7,
+      "cell": "q5",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which fox lives in the hot desert?",
+      "answer_en": [
+        "fennec fox"
+      ],
+      "labels_en": [
+        "Arctic fox",
+        "fennec fox"
+      ],
+      "explanation_en": "Yes! Fennec foxes sleep in cool holes all day.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "7·q5",
+      "match": {
+        "key_point": "7.1",
+        "score": 2,
+        "shared": [
+          "desert"
+        ],
+        "candidates": [
+          {
+            "key_point": "7.1",
+            "score": 2
+          },
+          {
+            "key_point": "7.2",
+            "score": 2
+          },
+          {
+            "key_point": "1.3",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "7.2",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 7,
+      "cell": "q6",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": "camel_hump_water",
+      "question_en": "A camel keeps water in its hump.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "A camel's hump is full of fat.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "7·q6",
+      "match": {
+        "key_point": "1.2",
+        "score": 1,
+        "shared": [
+          "keep"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.2",
+            "score": 1
+          },
+          {
+            "key_point": "2.3",
+            "score": 1
+          },
+          {
+            "key_point": "4.2",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "1.2",
+          "score": 2,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 8,
+      "cell": "w1",
+      "kind": "warmup",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "noi-song-tren-trai-dat/sa-mac",
+        "same_topic": true,
+        "lesson_n": 7
+      },
+      "misconception": null,
+      "question_en": "Which one can walk far on hot sand?",
+      "answer_en": [
+        "camel"
+      ],
+      "labels_en": [
+        "camel",
+        "walrus"
+      ],
+      "explanation_en": "Yes! Its hump stores fat for long trips.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "8·w1",
+      "match": {
+        "key_point": "7.2",
+        "score": 2,
+        "shared": [
+          "hot"
+        ],
+        "candidates": [
+          {
+            "key_point": "7.2",
+            "score": 2
+          },
+          {
+            "key_point": "6.3",
+            "score": 2
+          },
+          {
+            "key_point": "1.3",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "7.2",
+          "score": 2,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 8,
+      "cell": "w2",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "noi-song-tren-trai-dat/nam-cuc",
+        "same_topic": true,
+        "lesson_n": 2
+      },
+      "misconception": null,
+      "question_en": "Penguins find their food in the sea.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Yes! Penguins use their wings to swim.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "8·w2",
+      "match": {
+        "key_point": "2.2",
+        "score": 4,
+        "shared": [
+          "find",
+          "food",
+          "sea"
+        ],
+        "candidates": [
+          {
+            "key_point": "2.2",
+            "score": 4
+          },
+          {
+            "key_point": "2.3",
+            "score": 2
+          },
+          {
+            "key_point": "1.3",
+            "score": 1
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 8,
+      "cell": "w3",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "sinh-vat-song-o-dau/noi-song-cua-cay",
+        "same_topic": false,
+        "lesson_n": null
+      },
+      "misconception": null,
+      "question_en": "A lotus needs water to grow.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Yes! Each plant needs its own kind of place.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "8·w3",
+      "match": {
+        "key_point": null,
+        "score": 0,
+        "status": "outside",
+        "reason": "ôn chủ đề khác: sinh-vat-song-o-dau/noi-song-cua-cay",
+        "shared": [],
+        "candidates": []
+      }
+    },
+    {
+      "lesson": 8,
+      "cell": "play",
+      "kind": "play",
+      "format": "sort_into_groups",
+      "dok": null,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Put each animal in its basket.",
+      "answer_en": [
+        "Cold",
+        "Hot and dry",
+        "Hot and wet"
+      ],
+      "labels_en": [
+        "Cold",
+        "Hot and dry",
+        "Hot and wet",
+        "Polar bear",
+        "Fennec fox",
+        "Sloth",
+        "Emperor penguin",
+        "Lizard",
+        "Hornbill"
+      ],
+      "explanation_en": "",
+      "choice_count": 6,
+      "group_count": 3,
+      "cell_id": "8·play",
+      "match": {
+        "key_point": "8.1",
+        "score": 5,
+        "shared": [
+          "hot",
+          "cold",
+          "wet",
+          "dry"
+        ],
+        "candidates": [
+          {
+            "key_point": "8.1",
+            "score": 5
+          },
+          {
+            "key_point": "1.3",
+            "score": 3
+          },
+          {
+            "key_point": "8.2",
+            "score": 2
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 8,
+      "cell": "q1",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which animal lives in a cold place?",
+      "answer_en": [
+        "walrus"
+      ],
+      "labels_en": [
+        "camel",
+        "sloth",
+        "walrus"
+      ],
+      "explanation_en": "Yes! Thick fat keeps a walrus warm.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "8·q1",
+      "match": {
+        "key_point": "8.1",
+        "score": 3,
+        "shared": [
+          "cold",
+          "plac"
+        ],
+        "candidates": [
+          {
+            "key_point": "8.1",
+            "score": 3
+          },
+          {
+            "key_point": "8.2",
+            "score": 3
+          },
+          {
+            "key_point": "8.3",
+            "score": 3
+          }
+        ],
+        "status": "unsure",
+        "reason": "hoà điểm: 8.1, 8.2, 8.3",
+        "hint": {
+          "key_point": "1.2",
+          "score": 5,
+          "sure": true
+        }
+      }
+    },
+    {
+      "lesson": 8,
+      "cell": "q2",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "A sloth lives high in rainforest trees.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Yes! Long claws help it hold on.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "8·q2",
+      "match": {
+        "key_point": "3.3",
+        "score": 3,
+        "shared": [
+          "liv",
+          "high",
+          "tre"
+        ],
+        "candidates": [
+          {
+            "key_point": "3.3",
+            "score": 3
+          },
+          {
+            "key_point": "8.2",
+            "score": 2
+          },
+          {
+            "key_point": "1.3",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 3.3, 8.2",
+        "hint": {
+          "key_point": "8.2",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 8,
+      "cell": "q3",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Where does a sea turtle live?",
+      "answer_en": [
+        "coral reef"
+      ],
+      "labels_en": [
+        "desert",
+        "coral reef",
+        "sea ice"
+      ],
+      "explanation_en": "Yes! The reef is warm and full of fish.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "8·q3",
+      "match": {
+        "key_point": "8.2",
+        "score": 2,
+        "shared": [
+          "liv"
+        ],
+        "candidates": [
+          {
+            "key_point": "8.2",
+            "score": 2
+          },
+          {
+            "key_point": "5.2",
+            "score": 2
+          },
+          {
+            "key_point": "1.3",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "5.2",
+          "score": 5,
+          "sure": true
+        }
+      }
+    },
+    {
+      "lesson": 8,
+      "cell": "q4",
+      "kind": "quiz",
+      "format": "order_sequence",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Order from least water to most water.",
+      "answer_en": [
+        "ocean",
+        "desert",
+        "swamp"
+      ],
+      "labels_en": [
+        "ocean",
+        "desert",
+        "swamp"
+      ],
+      "explanation_en": "Yes! Dry sand, wet mud, then the ocean.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "8·q4",
+      "match": {
+        "key_point": "4.2",
+        "score": 2,
+        "shared": [
+          "water",
+          "swamp"
+        ],
+        "candidates": [
+          {
+            "key_point": "4.2",
+            "score": 2
+          },
+          {
+            "key_point": "5.1",
+            "score": 1
+          },
+          {
+            "key_point": "6.3",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 4.2, 5.1",
+        "hint": {
+          "key_point": "8.1",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 8,
+      "cell": "q5",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which one has ears that keep it cool?",
+      "answer_en": [
+        "fennec fox"
+      ],
+      "labels_en": [
+        "fennec fox",
+        "Arctic fox",
+        "seal"
+      ],
+      "explanation_en": "Yes! Fennec foxes also sleep in holes all day.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "8·q5",
+      "match": {
+        "key_point": "1.2",
+        "score": 1,
+        "shared": [
+          "keep"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.2",
+            "score": 1
+          },
+          {
+            "key_point": "2.3",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "1.2",
+          "score": 1,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 8,
+      "cell": "q6",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": "animals_live_anywhere",
+      "question_en": "A polar bear could live in a desert.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "A polar bear needs a cold, icy place.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "8·q6",
+      "match": {
+        "key_point": "1.3",
+        "score": 3,
+        "shared": [
+          "polar",
+          "bear",
+          "liv"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.3",
+            "score": 3
+          },
+          {
+            "key_point": "8.2",
+            "score": 2
+          },
+          {
+            "key_point": "3.3",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 1.3, 8.2",
+        "hint": {
+          "key_point": "8.1",
+          "score": 3,
+          "sure": false
+        }
+      }
+    }
+  ],
+  "key_points": [
+    {
+      "id": "1.1",
+      "lesson": 1,
+      "index": 1,
+      "en": "The Arctic is icy and very cold.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [],
+      "maybe": [
+        "1·q1",
+        "1·q3",
+        "6·w1",
+        "7·w3"
+      ]
+    },
+    {
+      "id": "1.2",
+      "lesson": 1,
+      "index": 2,
+      "en": "Thick fur and fat keep animals warm.",
+      "asked": [
+        "1·q2",
+        "1·q4",
+        "2·w1"
+      ],
+      "asked_count": 3,
+      "max_dok": 2,
+      "play": [],
+      "maybe": [
+        "1·q1",
+        "1·q5",
+        "2·q5",
+        "4·q3",
+        "6·play",
+        "6·q1",
+        "6·q6",
+        "7·w3",
+        "7·q6",
+        "8·q1",
+        "8·q5"
+      ]
+    },
+    {
+      "id": "1.3",
+      "lesson": 1,
+      "index": 3,
+      "en": "Polar bears and penguins live far apart.",
+      "asked": [
+        "1·q6"
+      ],
+      "asked_count": 1,
+      "max_dok": 2,
+      "play": [
+        "1·play"
+      ],
+      "maybe": [
+        "1·q1",
+        "1·q5",
+        "2·play",
+        "2·q5",
+        "2·q6",
+        "4·q5",
+        "6·q6",
+        "7·play",
+        "7·q5",
+        "8·w1",
+        "8·q2",
+        "8·q3",
+        "8·q6"
+      ]
+    },
+    {
+      "id": "2.1",
+      "lesson": 2,
+      "index": 1,
+      "en": "The Antarctic is icy land, far south.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [],
+      "maybe": [
+        "2·play",
+        "2·q1",
+        "2·q6"
+      ]
+    },
+    {
+      "id": "2.2",
+      "lesson": 2,
+      "index": 2,
+      "en": "Its animals find food in the sea.",
+      "asked": [
+        "2·q3",
+        "8·w2"
+      ],
+      "asked_count": 2,
+      "max_dok": 1,
+      "play": [],
+      "maybe": [
+        "2·q1",
+        "4·q1",
+        "4·q3",
+        "5·play",
+        "5·q1",
+        "5·q4",
+        "5·q6",
+        "6·play",
+        "7·q3"
+      ]
+    },
+    {
+      "id": "2.3",
+      "lesson": 2,
+      "index": 3,
+      "en": "Emperor penguins huddle to keep warm.",
+      "asked": [
+        "2·q2",
+        "3·w1"
+      ],
+      "asked_count": 2,
+      "max_dok": 1,
+      "play": [],
+      "maybe": [
+        "2·play",
+        "2·q1",
+        "2·q5",
+        "7·q6",
+        "8·q5"
+      ]
+    },
+    {
+      "id": "3.1",
+      "lesson": 3,
+      "index": 1,
+      "en": "A rainforest is hot and very rainy.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [],
+      "maybe": [
+        "3·q1",
+        "3·q2",
+        "3·q3",
+        "3·q5",
+        "3·q6",
+        "6·q6",
+        "7·q4"
+      ]
+    },
+    {
+      "id": "3.2",
+      "lesson": 3,
+      "index": 2,
+      "en": "Rainforests grow in many places. The Amazon is huge.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [],
+      "maybe": [
+        "3·q1",
+        "3·q2",
+        "3·q3",
+        "3·q5",
+        "3·q6",
+        "7·q4"
+      ]
+    },
+    {
+      "id": "3.3",
+      "lesson": 3,
+      "index": 3,
+      "en": "Many animals live high in the trees.",
+      "asked": [
+        "3·q4",
+        "4·w1"
+      ],
+      "asked_count": 2,
+      "max_dok": 2,
+      "play": [
+        "3·play"
+      ],
+      "maybe": [
+        "3·q1",
+        "3·q6",
+        "6·q1",
+        "7·q1",
+        "8·q2",
+        "8·q6"
+      ]
+    },
+    {
+      "id": "4.1",
+      "lesson": 4,
+      "index": 1,
+      "en": "Some places are wet and muddy.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [],
+      "maybe": [
+        "4·q6"
+      ]
+    },
+    {
+      "id": "4.2",
+      "lesson": 4,
+      "index": 2,
+      "en": "Mangrove water is salty. Swamp water is fresh.",
+      "asked": [
+        "4·q2",
+        "4·q4",
+        "5·w1"
+      ],
+      "asked_count": 3,
+      "max_dok": 2,
+      "play": [],
+      "maybe": [
+        "4·q1",
+        "4·q5",
+        "4·q6",
+        "7·q6",
+        "8·q4"
+      ]
+    },
+    {
+      "id": "4.3",
+      "lesson": 4,
+      "index": 3,
+      "en": "Birds, fish and crabs live in muddy places.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [
+        "4·play"
+      ],
+      "maybe": [
+        "4·q1",
+        "4·q3",
+        "4·q5",
+        "4·q6"
+      ]
+    },
+    {
+      "id": "5.1",
+      "lesson": 5,
+      "index": 1,
+      "en": "The ocean is huge and salty.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [],
+      "maybe": [
+        "8·q4"
+      ]
+    },
+    {
+      "id": "5.2",
+      "lesson": 5,
+      "index": 2,
+      "en": "Coral reefs are warm and full of fish.",
+      "asked": [
+        "5·q3"
+      ],
+      "asked_count": 1,
+      "max_dok": 1,
+      "play": [],
+      "maybe": [
+        "5·play",
+        "5·q4",
+        "6·w1",
+        "8·q3"
+      ]
+    },
+    {
+      "id": "5.3",
+      "lesson": 5,
+      "index": 3,
+      "en": "The deep sea is dark and cold.",
+      "asked": [
+        "5·q2",
+        "5·q5"
+      ],
+      "asked_count": 2,
+      "max_dok": 2,
+      "play": [],
+      "maybe": [
+        "5·play",
+        "5·q1",
+        "5·q4",
+        "5·q6",
+        "6·w1"
+      ]
+    },
+    {
+      "id": "6.1",
+      "lesson": 6,
+      "index": 1,
+      "en": "A savanna is hot, with tall grass.",
+      "asked": [
+        "6·q2",
+        "6·q5"
+      ],
+      "asked_count": 2,
+      "max_dok": 2,
+      "play": [],
+      "maybe": [
+        "6·play",
+        "6·q1",
+        "6·q6"
+      ]
+    },
+    {
+      "id": "6.2",
+      "lesson": 6,
+      "index": 2,
+      "en": "It has a rainy and a dry season.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [],
+      "maybe": []
+    },
+    {
+      "id": "6.3",
+      "lesson": 6,
+      "index": 3,
+      "en": "Big herds walk far to find water.",
+      "asked": [
+        "6·q3",
+        "7·w1"
+      ],
+      "asked_count": 2,
+      "max_dok": 1,
+      "play": [],
+      "maybe": [
+        "8·w1",
+        "8·q4"
+      ]
+    },
+    {
+      "id": "7.1",
+      "lesson": 7,
+      "index": 1,
+      "en": "A desert is very dry. Rain is rare.",
+      "asked": [
+        "7·q2"
+      ],
+      "asked_count": 1,
+      "max_dok": 1,
+      "play": [],
+      "maybe": [
+        "7·play",
+        "7·q1",
+        "7·q3",
+        "7·q4",
+        "7·q5"
+      ]
+    },
+    {
+      "id": "7.2",
+      "lesson": 7,
+      "index": 2,
+      "en": "Days are hot. Nights can be cold.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [],
+      "maybe": [
+        "7·q5",
+        "8·w1"
+      ]
+    },
+    {
+      "id": "7.3",
+      "lesson": 7,
+      "index": 3,
+      "en": "Some animals hide from the sun all day.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [],
+      "maybe": [
+        "7·play",
+        "7·q1",
+        "7·q3"
+      ]
+    },
+    {
+      "id": "8.1",
+      "lesson": 8,
+      "index": 1,
+      "en": "Earth has hot, cold, wet and dry places.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [
+        "8·play"
+      ],
+      "maybe": [
+        "8·q1",
+        "8·q4",
+        "8·q6"
+      ]
+    },
+    {
+      "id": "8.2",
+      "lesson": 8,
+      "index": 2,
+      "en": "Animals have bodies that help them live there.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [],
+      "maybe": [
+        "8·q1",
+        "8·q2",
+        "8·q3",
+        "8·q6"
+      ]
+    },
+    {
+      "id": "8.3",
+      "lesson": 8,
+      "index": 3,
+      "en": "Wild animals need their own wild places.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [],
+      "maybe": [
+        "8·q1"
+      ]
+    }
+  ],
+  "core_words": [
+    {
+      "lesson": 1,
+      "key": "arctic",
+      "term": "Arctic",
+      "tested_in": [
+        "q2 (câu hỏi)"
+      ],
+      "in_question": [
+        "q1",
+        "q3"
+      ],
+      "reviewed_in": [
+        {
+          "lesson": 3,
+          "cell": "q4"
+        },
+        {
+          "lesson": 7,
+          "cell": "w3"
+        },
+        {
+          "lesson": 7,
+          "cell": "q5"
+        },
+        {
+          "lesson": 8,
+          "cell": "q5"
+        }
+      ],
+      "last_lesson": false
+    },
+    {
+      "lesson": 1,
+      "key": "ice",
+      "term": "ice",
+      "tested_in": [
+        "q3"
+      ],
+      "in_question": [
+        "q5"
+      ],
+      "reviewed_in": [
+        {
+          "lesson": 3,
+          "cell": "q5"
+        },
+        {
+          "lesson": 5,
+          "cell": "q3"
+        },
+        {
+          "lesson": 6,
+          "cell": "q5"
+        },
+        {
+          "lesson": 8,
+          "cell": "q3"
+        }
+      ],
+      "last_lesson": false
+    },
+    {
+      "lesson": 2,
+      "key": "antarctic",
+      "term": "Antarctic",
+      "tested_in": [],
+      "in_question": [
+        "q1",
+        "q3",
+        "q6"
+      ],
+      "reviewed_in": [],
+      "last_lesson": false
+    },
+    {
+      "lesson": 2,
+      "key": "huddle",
+      "term": "huddle",
+      "tested_in": [
+        "q2 (câu hỏi)"
+      ],
+      "in_question": [],
+      "reviewed_in": [
+        {
+          "lesson": 3,
+          "cell": "w1"
+        }
+      ],
+      "last_lesson": false
+    },
+    {
+      "lesson": 3,
+      "key": "rainforest",
+      "term": "rainforest",
+      "tested_in": [
+        "q2 (câu hỏi)",
+        "q5"
+      ],
+      "in_question": [
+        "q1",
+        "q3",
+        "q6"
+      ],
+      "reviewed_in": [
+        {
+          "lesson": 6,
+          "cell": "q5"
+        },
+        {
+          "lesson": 6,
+          "cell": "q6"
+        },
+        {
+          "lesson": 7,
+          "cell": "q4"
+        },
+        {
+          "lesson": 8,
+          "cell": "q2"
+        }
+      ],
+      "last_lesson": false
+    },
+    {
+      "lesson": 3,
+      "key": "treetop",
+      "term": "treetop",
+      "tested_in": [],
+      "in_question": [],
+      "reviewed_in": [],
+      "last_lesson": false
+    },
+    {
+      "lesson": 4,
+      "key": "swamp",
+      "term": "swamp",
+      "tested_in": [
+        "q2 (câu hỏi)"
+      ],
+      "in_question": [
+        "q1",
+        "q5",
+        "q6"
+      ],
+      "reviewed_in": [
+        {
+          "lesson": 5,
+          "cell": "w1"
+        },
+        {
+          "lesson": 8,
+          "cell": "q4"
+        }
+      ],
+      "last_lesson": false
+    },
+    {
+      "lesson": 4,
+      "key": "mud",
+      "term": "mud",
+      "tested_in": [],
+      "in_question": [
+        "q3"
+      ],
+      "reviewed_in": [],
+      "last_lesson": false
+    },
+    {
+      "lesson": 5,
+      "key": "ocean",
+      "term": "ocean",
+      "tested_in": [],
+      "in_question": [],
+      "reviewed_in": [
+        {
+          "lesson": 8,
+          "cell": "q4"
+        }
+      ],
+      "last_lesson": false
+    },
+    {
+      "lesson": 5,
+      "key": "coral_reef",
+      "term": "coral reef",
+      "tested_in": [
+        "q3",
+        "q4"
+      ],
+      "in_question": [],
+      "reviewed_in": [
+        {
+          "lesson": 6,
+          "cell": "w1"
+        },
+        {
+          "lesson": 8,
+          "cell": "q3"
+        }
+      ],
+      "last_lesson": false
+    },
+    {
+      "lesson": 6,
+      "key": "savanna",
+      "term": "savanna",
+      "tested_in": [
+        "q2 (câu hỏi)",
+        "q5"
+      ],
+      "in_question": [
+        "q1"
+      ],
+      "reviewed_in": [
+        {
+          "lesson": 7,
+          "cell": "q4"
+        }
+      ],
+      "last_lesson": false
+    },
+    {
+      "lesson": 6,
+      "key": "herd",
+      "term": "herd",
+      "tested_in": [
+        "q3"
+      ],
+      "in_question": [],
+      "reviewed_in": [
+        {
+          "lesson": 7,
+          "cell": "w1"
+        }
+      ],
+      "last_lesson": false
+    },
+    {
+      "lesson": 7,
+      "key": "desert",
+      "term": "desert",
+      "tested_in": [
+        "q2 (câu hỏi)",
+        "q4"
+      ],
+      "in_question": [
+        "q1",
+        "q3",
+        "q5"
+      ],
+      "reviewed_in": [
+        {
+          "lesson": 8,
+          "cell": "q3"
+        },
+        {
+          "lesson": 8,
+          "cell": "q4"
+        },
+        {
+          "lesson": 8,
+          "cell": "q6"
+        }
+      ],
+      "last_lesson": false
+    },
+    {
+      "lesson": 7,
+      "key": "camel",
+      "term": "camel",
+      "tested_in": [],
+      "in_question": [
+        "q6"
+      ],
+      "reviewed_in": [
+        {
+          "lesson": 8,
+          "cell": "w1"
+        },
+        {
+          "lesson": 8,
+          "cell": "q1"
+        }
+      ],
+      "last_lesson": false
+    },
+    {
+      "lesson": 8,
+      "key": "earth",
+      "term": "Earth",
+      "tested_in": [],
+      "in_question": [],
+      "reviewed_in": [],
+      "last_lesson": true
+    },
+    {
+      "lesson": 8,
+      "key": "hot",
+      "term": "hot",
+      "tested_in": [],
+      "in_question": [],
+      "reviewed_in": [],
+      "last_lesson": true
+    },
+    {
+      "lesson": 8,
+      "key": "cold",
+      "term": "cold",
+      "tested_in": [],
+      "in_question": [
+        "q1"
+      ],
+      "reviewed_in": [],
+      "last_lesson": true
+    }
+  ],
+  "extra_words": [
+    {
+      "lesson": 1,
+      "key": "polar_bear",
+      "term": "polar bear"
+    },
+    {
+      "lesson": 1,
+      "key": "walrus",
+      "term": "walrus"
+    },
+    {
+      "lesson": 1,
+      "key": "arctic_fox",
+      "term": "Arctic fox"
+    },
+    {
+      "lesson": 2,
+      "key": "seal",
+      "term": "seal"
+    },
+    {
+      "lesson": 2,
+      "key": "emperor_penguin",
+      "term": "emperor penguin"
+    },
+    {
+      "lesson": 3,
+      "key": "sloth",
+      "term": "sloth"
+    },
+    {
+      "lesson": 3,
+      "key": "hornbill",
+      "term": "hornbill"
+    },
+    {
+      "lesson": 3,
+      "key": "gibbon",
+      "term": "gibbon"
+    },
+    {
+      "lesson": 4,
+      "key": "fiddler_crab",
+      "term": "fiddler crab"
+    },
+    {
+      "lesson": 4,
+      "key": "crane",
+      "term": "crane"
+    },
+    {
+      "lesson": 5,
+      "key": "deep_sea",
+      "term": "deep sea"
+    },
+    {
+      "lesson": 5,
+      "key": "whale",
+      "term": "whale"
+    },
+    {
+      "lesson": 5,
+      "key": "sea_turtle",
+      "term": "sea turtle"
+    },
+    {
+      "lesson": 6,
+      "key": "zebra",
+      "term": "zebra"
+    },
+    {
+      "lesson": 6,
+      "key": "giraffe",
+      "term": "giraffe"
+    },
+    {
+      "lesson": 6,
+      "key": "dry_season",
+      "term": "dry season"
+    },
+    {
+      "lesson": 7,
+      "key": "hump",
+      "term": "hump"
+    },
+    {
+      "lesson": 7,
+      "key": "oasis",
+      "term": "oasis"
+    },
+    {
+      "lesson": 7,
+      "key": "fennec_fox",
+      "term": "fennec fox"
+    },
+    {
+      "lesson": 8,
+      "key": "habitat",
+      "term": "habitat"
+    }
+  ],
+  "template": {
+    "lessons": [
+      {
+        "lesson": 1,
+        "quiz_formats": [
+          "single_choice",
+          "true_false",
+          "single_choice",
+          "single_choice",
+          "true_false",
+          "true_false"
+        ],
+        "warmup_formats": [
+          "true_false",
+          "single_choice"
+        ],
+        "warmup_distinct": 2,
+        "play": "sort_into_groups",
+        "play_groups": 2,
+        "play_items": 6,
+        "q5_format": "true_false",
+        "q5_choices": 2,
+        "tier": 2,
+        "tier_source": "estimated",
+        "tier_play": 2,
+        "tier_q5": 1
+      },
+      {
+        "lesson": 2,
+        "quiz_formats": [
+          "single_choice",
+          "true_false",
+          "single_choice",
+          "single_choice",
+          "true_false",
+          "true_false"
+        ],
+        "warmup_formats": [
+          "single_choice",
+          "true_false"
+        ],
+        "warmup_distinct": 2,
+        "play": "sort_into_groups",
+        "play_groups": 2,
+        "play_items": 6,
+        "q5_format": "true_false",
+        "q5_choices": 2,
+        "tier": 2,
+        "tier_source": "estimated",
+        "tier_play": 2,
+        "tier_q5": 1
+      },
+      {
+        "lesson": 3,
+        "quiz_formats": [
+          "single_choice",
+          "true_false",
+          "true_false",
+          "single_choice",
+          "single_choice",
+          "true_false"
+        ],
+        "warmup_formats": [
+          "single_choice",
+          "true_false"
+        ],
+        "warmup_distinct": 2,
+        "play": "sort_into_groups",
+        "play_groups": 2,
+        "play_items": 4,
+        "q5_format": "single_choice",
+        "q5_choices": 3,
+        "tier": 2,
+        "tier_source": "estimated",
+        "tier_play": 1,
+        "tier_q5": 2
+      },
+      {
+        "lesson": 4,
+        "quiz_formats": [
+          "single_choice",
+          "true_false",
+          "single_choice",
+          "single_choice",
+          "true_false",
+          "true_false"
+        ],
+        "warmup_formats": [
+          "single_choice",
+          "true_false"
+        ],
+        "warmup_distinct": 2,
+        "play": "sort_into_groups",
+        "play_groups": 3,
+        "play_items": 4,
+        "q5_format": "true_false",
+        "q5_choices": 2,
+        "tier": 3,
+        "tier_source": "estimated",
+        "tier_play": 3,
+        "tier_q5": 1
+      },
+      {
+        "lesson": 5,
+        "quiz_formats": [
+          "single_choice",
+          "true_false",
+          "single_choice",
+          "order_sequence",
+          "single_choice",
+          "true_false"
+        ],
+        "warmup_formats": [
+          "true_false",
+          "true_false"
+        ],
+        "warmup_distinct": 1,
+        "play": "sort_into_groups",
+        "play_groups": 3,
+        "play_items": 4,
+        "q5_format": "single_choice",
+        "q5_choices": 3,
+        "tier": 3,
+        "tier_source": "estimated",
+        "tier_play": 3,
+        "tier_q5": 2
+      },
+      {
+        "lesson": 6,
+        "quiz_formats": [
+          "single_choice",
+          "true_false",
+          "single_choice",
+          "order_sequence",
+          "single_choice",
+          "true_false"
+        ],
+        "warmup_formats": [
+          "true_false",
+          "true_false"
+        ],
+        "warmup_distinct": 1,
+        "play": "sort_into_groups",
+        "play_groups": 3,
+        "play_items": 5,
+        "q5_format": "single_choice",
+        "q5_choices": 3,
+        "tier": 3,
+        "tier_source": "estimated",
+        "tier_play": 3,
+        "tier_q5": 2
+      },
+      {
+        "lesson": 7,
+        "quiz_formats": [
+          "single_choice",
+          "true_false",
+          "single_choice",
+          "order_sequence",
+          "single_choice",
+          "true_false"
+        ],
+        "warmup_formats": [
+          "single_choice",
+          "true_false",
+          "true_false"
+        ],
+        "warmup_distinct": 2,
+        "play": "sort_into_groups",
+        "play_groups": 2,
+        "play_items": 4,
+        "q5_format": "single_choice",
+        "q5_choices": 2,
+        "tier": 1,
+        "tier_source": "estimated",
+        "tier_play": 1,
+        "tier_q5": 1
+      },
+      {
+        "lesson": 8,
+        "quiz_formats": [
+          "single_choice",
+          "true_false",
+          "single_choice",
+          "order_sequence",
+          "single_choice",
+          "true_false"
+        ],
+        "warmup_formats": [
+          "single_choice",
+          "true_false",
+          "true_false"
+        ],
+        "warmup_distinct": 2,
+        "play": "sort_into_groups",
+        "play_groups": 3,
+        "play_items": 6,
+        "q5_format": "single_choice",
+        "q5_choices": 3,
+        "tier": 4,
+        "tier_source": "estimated",
+        "tier_play": 4,
+        "tier_q5": 2
+      }
+    ],
+    "allowed_formats": [
+      "single_choice",
+      "true_false",
+      "order_sequence"
+    ],
+    "unused_formats": [],
+    "same_sequence_pairs": [
+      [
+        1,
+        2
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        7,
+        8
+      ]
+    ],
+    "play_types": [
+      "sort_into_groups"
+    ],
+    "same_play_pairs": [
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        7,
+        8
+      ]
+    ],
+    "warmup_single_format_lessons": [
+      5,
+      6
+    ],
+    "tier_source": "estimated",
+    "tier_drops": [
+      [
+        6,
+        7
+      ]
+    ],
+    "tier_trend": "giảm"
+  },
+  "warnings": [
+    {
+      "code": "lp_unasked",
+      "key_point": "1.1",
+      "lesson": 1,
+      "message": "ý 1.1 không được câu nào hỏi (có thể: 1·q1, 1·q3, 6·w1, 7·w3 [?]): \"The Arctic is icy and very cold.\""
+    },
+    {
+      "code": "lp_unasked",
+      "key_point": "2.1",
+      "lesson": 2,
+      "message": "ý 2.1 không được câu nào hỏi (có thể: 2·play, 2·q1, 2·q6 [?]): \"The Antarctic is icy land, far south.\""
+    },
+    {
+      "code": "lp_dok1_only",
+      "key_point": "2.2",
+      "lesson": 2,
+      "message": "ý 2.2 chỉ được hỏi ở DOK 1 (2·q3, 8·w2) (có thể thêm: 2·q1, 4·q1, 4·q3, 5·play, 5·q1, 5·q4, 5·q6, 6·play, 7·q3 [?])"
+    },
+    {
+      "code": "lp_dok1_only",
+      "key_point": "2.3",
+      "lesson": 2,
+      "message": "ý 2.3 chỉ được hỏi ở DOK 1 (2·q2, 3·w1) (có thể thêm: 2·play, 2·q1, 2·q5, 7·q6, 8·q5 [?])"
+    },
+    {
+      "code": "lp_unasked",
+      "key_point": "3.1",
+      "lesson": 3,
+      "message": "ý 3.1 không được câu nào hỏi (có thể: 3·q1, 3·q2, 3·q3, 3·q5, 3·q6, 6·q6, 7·q4 [?]): \"A rainforest is hot and very rainy.\""
+    },
+    {
+      "code": "lp_unasked",
+      "key_point": "3.2",
+      "lesson": 3,
+      "message": "ý 3.2 không được câu nào hỏi (có thể: 3·q1, 3·q2, 3·q3, 3·q5, 3·q6, 7·q4 [?]): \"Rainforests grow in many places. The Amazon is huge.\""
+    },
+    {
+      "code": "lp_unasked",
+      "key_point": "4.1",
+      "lesson": 4,
+      "message": "ý 4.1 không được câu nào hỏi (có thể: 4·q6 [?]): \"Some places are wet and muddy.\""
+    },
+    {
+      "code": "lp_unasked",
+      "key_point": "4.3",
+      "lesson": 4,
+      "message": "ý 4.3 không được câu nào hỏi (có thể: 4·q1, 4·q3, 4·q5, 4·q6 [?]): \"Birds, fish and crabs live in muddy places.\""
+    },
+    {
+      "code": "lp_unasked",
+      "key_point": "5.1",
+      "lesson": 5,
+      "message": "ý 5.1 không được câu nào hỏi (có thể: 8·q4 [?]): \"The ocean is huge and salty.\""
+    },
+    {
+      "code": "lp_dok1_only",
+      "key_point": "5.2",
+      "lesson": 5,
+      "message": "ý 5.2 chỉ được hỏi ở DOK 1 (5·q3) (có thể thêm: 5·play, 5·q4, 6·w1, 8·q3 [?])"
+    },
+    {
+      "code": "lp_unasked",
+      "key_point": "6.2",
+      "lesson": 6,
+      "message": "ý 6.2 không được câu nào hỏi: \"It has a rainy and a dry season.\""
+    },
+    {
+      "code": "lp_dok1_only",
+      "key_point": "6.3",
+      "lesson": 6,
+      "message": "ý 6.3 chỉ được hỏi ở DOK 1 (6·q3, 7·w1) (có thể thêm: 8·w1, 8·q4 [?])"
+    },
+    {
+      "code": "lp_dok1_only",
+      "key_point": "7.1",
+      "lesson": 7,
+      "message": "ý 7.1 chỉ được hỏi ở DOK 1 (7·q2) (có thể thêm: 7·play, 7·q1, 7·q3, 7·q4, 7·q5 [?])"
+    },
+    {
+      "code": "lp_unasked",
+      "key_point": "7.2",
+      "lesson": 7,
+      "message": "ý 7.2 không được câu nào hỏi (có thể: 7·q5, 8·w1 [?]): \"Days are hot. Nights can be cold.\""
+    },
+    {
+      "code": "lp_unasked",
+      "key_point": "7.3",
+      "lesson": 7,
+      "message": "ý 7.3 không được câu nào hỏi (có thể: 7·play, 7·q1, 7·q3 [?]): \"Some animals hide from the sun all day.\""
+    },
+    {
+      "code": "lp_unasked",
+      "key_point": "8.1",
+      "lesson": 8,
+      "message": "ý 8.1 không được câu nào hỏi (có thể: 8·q1, 8·q4, 8·q6 [?]): \"Earth has hot, cold, wet and dry places.\""
+    },
+    {
+      "code": "lp_unasked",
+      "key_point": "8.2",
+      "lesson": 8,
+      "message": "ý 8.2 không được câu nào hỏi (có thể: 8·q1, 8·q2, 8·q3, 8·q6 [?]): \"Animals have bodies that help them live there.\""
+    },
+    {
+      "code": "lp_unasked",
+      "key_point": "8.3",
+      "lesson": 8,
+      "message": "ý 8.3 không được câu nào hỏi (có thể: 8·q1 [?]): \"Wild animals need their own wild places.\""
+    },
+    {
+      "code": "word_untested",
+      "lesson": 2,
+      "word": "Antarctic",
+      "message": "từ core \"Antarctic\" (bài 2) không được kiểm ở bài 2 (chỉ có trong câu hỏi q1, q3, q6)"
+    },
+    {
+      "code": "word_not_reviewed",
+      "lesson": 2,
+      "word": "Antarctic",
+      "message": "từ core \"Antarctic\" (bài 2) không được ôn ở bài sau"
+    },
+    {
+      "code": "word_untested",
+      "lesson": 3,
+      "word": "treetop",
+      "message": "từ core \"treetop\" (bài 3) không được kiểm ở bài 3"
+    },
+    {
+      "code": "word_not_reviewed",
+      "lesson": 3,
+      "word": "treetop",
+      "message": "từ core \"treetop\" (bài 3) không được ôn ở bài sau"
+    },
+    {
+      "code": "word_untested",
+      "lesson": 4,
+      "word": "mud",
+      "message": "từ core \"mud\" (bài 4) không được kiểm ở bài 4 (chỉ có trong câu hỏi q3)"
+    },
+    {
+      "code": "word_not_reviewed",
+      "lesson": 4,
+      "word": "mud",
+      "message": "từ core \"mud\" (bài 4) không được ôn ở bài sau"
+    },
+    {
+      "code": "word_untested",
+      "lesson": 5,
+      "word": "ocean",
+      "message": "từ core \"ocean\" (bài 5) không được kiểm ở bài 5"
+    },
+    {
+      "code": "word_untested",
+      "lesson": 7,
+      "word": "camel",
+      "message": "từ core \"camel\" (bài 7) không được kiểm ở bài 7 (chỉ có trong câu hỏi q6)"
+    },
+    {
+      "code": "word_untested",
+      "lesson": 8,
+      "word": "Earth",
+      "message": "từ core \"Earth\" (bài 8) không được kiểm ở bài 8"
+    },
+    {
+      "code": "word_untested",
+      "lesson": 8,
+      "word": "hot",
+      "message": "từ core \"hot\" (bài 8) không được kiểm ở bài 8"
+    },
+    {
+      "code": "word_untested",
+      "lesson": 8,
+      "word": "cold",
+      "message": "từ core \"cold\" (bài 8) không được kiểm ở bài 8 (chỉ có trong câu hỏi q1)"
+    },
+    {
+      "code": "topic_quiz_same_sequence",
+      "lesson": 2,
+      "message": "bài 1 và bài 2 cùng dãy format SC · TF · SC · SC · TF · TF (R3)"
+    },
+    {
+      "code": "topic_quiz_same_sequence",
+      "lesson": 6,
+      "message": "bài 5 và bài 6 cùng dãy format SC · TF · SC · OS · SC · TF (R3)"
+    },
+    {
+      "code": "topic_quiz_same_sequence",
+      "lesson": 7,
+      "message": "bài 6 và bài 7 cùng dãy format SC · TF · SC · OS · SC · TF (R3)"
+    },
+    {
+      "code": "topic_quiz_same_sequence",
+      "lesson": 8,
+      "message": "bài 7 và bài 8 cùng dãy format SC · TF · SC · OS · SC · TF (R3)"
+    },
+    {
+      "code": "topic_play_repeat",
+      "lesson": 2,
+      "message": "bài 1 và bài 2 cùng dạng Chơi sort_into_groups (R2)"
+    },
+    {
+      "code": "topic_play_repeat",
+      "lesson": 3,
+      "message": "bài 2 và bài 3 cùng dạng Chơi sort_into_groups (R2)"
+    },
+    {
+      "code": "topic_play_repeat",
+      "lesson": 4,
+      "message": "bài 3 và bài 4 cùng dạng Chơi sort_into_groups (R2)"
+    },
+    {
+      "code": "topic_play_repeat",
+      "lesson": 5,
+      "message": "bài 4 và bài 5 cùng dạng Chơi sort_into_groups (R2)"
+    },
+    {
+      "code": "topic_play_repeat",
+      "lesson": 6,
+      "message": "bài 5 và bài 6 cùng dạng Chơi sort_into_groups (R2)"
+    },
+    {
+      "code": "topic_play_repeat",
+      "lesson": 7,
+      "message": "bài 6 và bài 7 cùng dạng Chơi sort_into_groups (R2)"
+    },
+    {
+      "code": "topic_play_repeat",
+      "lesson": 8,
+      "message": "bài 7 và bài 8 cùng dạng Chơi sort_into_groups (R2)"
+    },
+    {
+      "code": "warmup_same_format",
+      "lesson": 5,
+      "message": "bài 5: Khởi động chỉ một dạng (TF) (R5)"
+    },
+    {
+      "code": "warmup_same_format",
+      "lesson": 6,
+      "message": "bài 6: Khởi động chỉ một dạng (TF) (R5)"
+    },
+    {
+      "code": "topic_curve_drop",
+      "lesson": 7,
+      "message": "bậc giảm từ bài 6 (3) sang bài 7 (1) (R1)"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 1,
+      "cell": "q1",
+      "message": "1·q1: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 1,
+      "cell": "q3",
+      "message": "1·q3: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 1,
+      "cell": "q5",
+      "message": "1·q5: không chắc ý chính nào (cách ý kế dưới 2 điểm: 1.3, 1.2) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 2,
+      "cell": "play",
+      "message": "2·play: không chắc ý chính nào (hoà điểm: 2.3, 1.3) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 2,
+      "cell": "q1",
+      "message": "2·q1: không chắc ý chính nào (cách ý kế dưới 2 điểm: 2.3, 2.1) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 2,
+      "cell": "q4",
+      "message": "2·q4: không chắc ý chính nào (không chung từ nào với ý chính) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 2,
+      "cell": "q5",
+      "message": "2·q5: không chắc ý chính nào (cách ý kế dưới 2 điểm: 2.3, 1.2) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 2,
+      "cell": "q6",
+      "message": "2·q6: không chắc ý chính nào (cách ý kế dưới 2 điểm: 1.3, 2.1) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 3,
+      "cell": "q1",
+      "message": "3·q1: không chắc ý chính nào (cách ý kế dưới 2 điểm: 3.3, 3.1) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 3,
+      "cell": "q2",
+      "message": "3·q2: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 3,
+      "cell": "q3",
+      "message": "3·q3: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 3,
+      "cell": "q5",
+      "message": "3·q5: không chắc ý chính nào (cách ý kế dưới 2 điểm: 3.1, 3.2) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 3,
+      "cell": "q6",
+      "message": "3·q6: không chắc ý chính nào (cách ý kế dưới 2 điểm: 3.3, 3.1) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 4,
+      "cell": "q1",
+      "message": "4·q1: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 4,
+      "cell": "q3",
+      "message": "4·q3: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 4,
+      "cell": "q5",
+      "message": "4·q5: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 4,
+      "cell": "q6",
+      "message": "4·q6: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 5,
+      "cell": "play",
+      "message": "5·play: không chắc ý chính nào (hoà điểm: 5.2, 5.3) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 5,
+      "cell": "q1",
+      "message": "5·q1: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 5,
+      "cell": "q4",
+      "message": "5·q4: không chắc ý chính nào (hoà điểm: 5.2, 5.3) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 5,
+      "cell": "q6",
+      "message": "5·q6: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 6,
+      "cell": "w1",
+      "message": "6·w1: không chắc ý chính nào (hoà điểm: 5.2, 5.3) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 6,
+      "cell": "play",
+      "message": "6·play: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 6,
+      "cell": "q1",
+      "message": "6·q1: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 6,
+      "cell": "q4",
+      "message": "6·q4: không chắc ý chính nào (không chung từ nào với ý chính) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 6,
+      "cell": "q6",
+      "message": "6·q6: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 7,
+      "cell": "w3",
+      "message": "7·w3: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 7,
+      "cell": "play",
+      "message": "7·play: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 7,
+      "cell": "q1",
+      "message": "7·q1: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 7,
+      "cell": "q3",
+      "message": "7·q3: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 7,
+      "cell": "q4",
+      "message": "7·q4: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 7,
+      "cell": "q5",
+      "message": "7·q5: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 7,
+      "cell": "q6",
+      "message": "7·q6: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 8,
+      "cell": "w1",
+      "message": "8·w1: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 8,
+      "cell": "q1",
+      "message": "8·q1: không chắc ý chính nào (hoà điểm: 8.1, 8.2, 8.3) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 8,
+      "cell": "q2",
+      "message": "8·q2: không chắc ý chính nào (cách ý kế dưới 2 điểm: 3.3, 8.2) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 8,
+      "cell": "q3",
+      "message": "8·q3: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 8,
+      "cell": "q4",
+      "message": "8·q4: không chắc ý chính nào (cách ý kế dưới 2 điểm: 4.2, 5.1) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 8,
+      "cell": "q5",
+      "message": "8·q5: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 8,
+      "cell": "q6",
+      "message": "8·q6: không chắc ý chính nào (cách ý kế dưới 2 điểm: 1.3, 8.2) [?]"
+    }
+  ],
+  "counts": {
+    "lessons": 8,
+    "key_points": 24,
+    "key_points_unasked": 13,
+    "key_points_dok1_only": 5,
+    "key_points_over_asked": 0,
+    "core_words": 17,
+    "core_untested": 8,
+    "core_untested_in_question": 4,
+    "core_not_reviewed": 3,
+    "same_sequence_pairs": 4,
+    "play_types": 1,
+    "same_play_pairs": 7,
+    "legacy_tray_lessons": 0,
+    "warmup_single_format_lessons": 2,
+    "tier_trend": "giảm",
+    "unsure_cells": 40,
+    "cells": 74
+  }
+}

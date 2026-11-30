@@ -1,0 +1,2906 @@
+{
+  "format": "quiz-audit/1",
+  "generated_at": "2026-11-29 02:07",
+  "command": "quiz audit --all",
+  "topic": {
+    "slug": "nao-bo-va-giac-quan",
+    "dir": "content/discoverer/nao-bo-va-giac-quan",
+    "file": "content/discoverer/nao-bo-va-giac-quan/_topic.md",
+    "title_en": "The brain and senses",
+    "age_group": "discoverer",
+    "archived": false
+  },
+  "lessons": [
+    {
+      "n": 1,
+      "file": "01-nao-dieu-khien-co-the.md",
+      "slug": "nao-dieu-khien-co-the",
+      "title_en": "The brain is in charge",
+      "key_points": [
+        "Your brain is inside your head, under your skull.",
+        "Your brain helps you think, remember and move.",
+        "Your brain works all the time, even when you sleep."
+      ],
+      "vocab": [
+        {
+          "key": "brain",
+          "tier": "core",
+          "term_en": "brain"
+        },
+        {
+          "key": "skull",
+          "tier": "core",
+          "term_en": "skull"
+        },
+        {
+          "key": "heartbeat",
+          "tier": "core",
+          "term_en": "heartbeat"
+        },
+        {
+          "key": "remember",
+          "tier": "extra",
+          "term_en": "remember"
+        },
+        {
+          "key": "in_charge",
+          "tier": "extra",
+          "term_en": "in charge"
+        }
+      ],
+      "cells": [
+        "w1",
+        "w2",
+        "w3",
+        "play",
+        "q1",
+        "q2",
+        "q3",
+        "q4",
+        "q5",
+        "q6"
+      ]
+    },
+    {
+      "n": 2,
+      "file": "02-day-than-kinh-truyen-tin.md",
+      "slug": "day-than-kinh-truyen-tin",
+      "title_en": "Nerves carry messages",
+      "key_points": [
+        "Nerves are thin threads that go all over your body.",
+        "Nerves carry messages to and from your brain.",
+        "Nerve messages are very fast, faster than a blink."
+      ],
+      "vocab": [
+        {
+          "key": "nerve",
+          "tier": "core",
+          "term_en": "nerve"
+        },
+        {
+          "key": "message",
+          "tier": "core",
+          "term_en": "message"
+        },
+        {
+          "key": "spinal_cord",
+          "tier": "core",
+          "term_en": "spinal cord"
+        },
+        {
+          "key": "backbone",
+          "tier": "extra",
+          "term_en": "backbone"
+        }
+      ],
+      "cells": [
+        "w1",
+        "w2",
+        "play",
+        "q1",
+        "q2",
+        "q3",
+        "q4",
+        "q5",
+        "q6"
+      ]
+    },
+    {
+      "n": 3,
+      "file": "03-giac-quan-gui-tin-ve-nao.md",
+      "slug": "giac-quan-gui-tin-ve-nao",
+      "title_en": "Senses send messages to the brain",
+      "key_points": [
+        "Your eyes, ears, nose, tongue and skin sense things.",
+        "Each sense sends messages to your brain along nerves.",
+        "Your brain joins the messages and works it out."
+      ],
+      "vocab": [
+        {
+          "key": "sense",
+          "tier": "core",
+          "term_en": "sense"
+        },
+        {
+          "key": "smell",
+          "tier": "core",
+          "term_en": "smell"
+        },
+        {
+          "key": "taste",
+          "tier": "core",
+          "term_en": "taste"
+        },
+        {
+          "key": "tongue",
+          "tier": "extra",
+          "term_en": "tongue"
+        },
+        {
+          "key": "blocked_nose",
+          "tier": "extra",
+          "term_en": "blocked nose"
+        }
+      ],
+      "cells": [
+        "w1",
+        "w2",
+        "play",
+        "q1",
+        "q2",
+        "q3",
+        "q4",
+        "q5",
+        "q6"
+      ]
+    },
+    {
+      "n": 4,
+      "file": "04-giac-quan-cua-con-vat.md",
+      "slug": "giac-quan-cua-con-vat",
+      "title_en": "Animal senses",
+      "key_points": [
+        "Some animals see, smell or hear much better than us.",
+        "Some animals feel warmth or air that we cannot feel.",
+        "Their senses help them find food and stay safe."
+      ],
+      "vocab": [
+        {
+          "key": "whiskers",
+          "tier": "core",
+          "term_en": "whiskers"
+        },
+        {
+          "key": "sniff",
+          "tier": "core",
+          "term_en": "sniff"
+        },
+        {
+          "key": "warmth",
+          "tier": "core",
+          "term_en": "warmth"
+        },
+        {
+          "key": "feelers",
+          "tier": "extra",
+          "term_en": "feelers"
+        },
+        {
+          "key": "owl",
+          "tier": "extra",
+          "term_en": "owl"
+        }
+      ],
+      "cells": [
+        "w1",
+        "w2",
+        "w3",
+        "play",
+        "q1",
+        "q2",
+        "q3",
+        "q4",
+        "q5",
+        "q6"
+      ]
+    }
+  ],
+  "skipped_lessons": [
+    {
+      "file": "04-ngu-du-giac-va-doi-mu-bao-hiem.md",
+      "slug": "ngu-du-giac-va-doi-mu-bao-hiem",
+      "reason": "archived: true"
+    }
+  ],
+  "cells": [
+    {
+      "lesson": 1,
+      "cell": "w1",
+      "kind": "warmup",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": {
+        "kind": "prior_knowledge",
+        "same_topic": false,
+        "lesson_n": null
+      },
+      "misconception": null,
+      "question_en": "Which body part do you use to hear?",
+      "answer_en": [
+        "ear"
+      ],
+      "labels_en": [
+        "eye",
+        "nose",
+        "ear"
+      ],
+      "explanation_en": "Your ears pick up sounds, like a rooster's crow.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "1·w1",
+      "match": {
+        "key_point": null,
+        "score": 0,
+        "status": "outside",
+        "reason": "kiến thức nền (recall_from.kind: prior_knowledge)",
+        "shared": [],
+        "candidates": []
+      }
+    },
+    {
+      "lesson": 1,
+      "cell": "w2",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "prior_knowledge",
+        "same_topic": false,
+        "lesson_n": null
+      },
+      "misconception": null,
+      "question_en": "We have five senses.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Your skin gives you the sense of touch.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "1·w2",
+      "match": {
+        "key_point": null,
+        "score": 0,
+        "status": "outside",
+        "reason": "kiến thức nền (recall_from.kind: prior_knowledge)",
+        "shared": [],
+        "candidates": []
+      }
+    },
+    {
+      "lesson": 1,
+      "cell": "w3",
+      "kind": "warmup",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "ho-hap/moi-loai-tho-mot-kieu",
+        "same_topic": false,
+        "lesson_n": null
+      },
+      "misconception": null,
+      "question_en": "Which animal can also breathe through its wet skin?",
+      "answer_en": [
+        "frog"
+      ],
+      "labels_en": [
+        "cat",
+        "frog",
+        "sparrow"
+      ],
+      "explanation_en": "A frog breathes with lungs and through its wet skin.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "1·w3",
+      "match": {
+        "key_point": null,
+        "score": 0,
+        "status": "outside",
+        "reason": "ôn chủ đề khác: ho-hap/moi-loai-tho-mot-kieu",
+        "shared": [],
+        "candidates": []
+      }
+    },
+    {
+      "lesson": 1,
+      "cell": "play",
+      "kind": "play",
+      "format": "sort_into_groups",
+      "dok": null,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Sort the jobs of your brain.",
+      "answer_en": [
+        "Think and remember",
+        "Move",
+        "Without thinking"
+      ],
+      "labels_en": [
+        "Think and remember",
+        "Move",
+        "Without thinking",
+        "Read a book",
+        "Ride a bike",
+        "Heart beating",
+        "Do a puzzle",
+        "Sweating when hot",
+        "Jump rope"
+      ],
+      "explanation_en": "",
+      "choice_count": 6,
+      "group_count": 3,
+      "cell_id": "1·play",
+      "match": {
+        "key_point": "1.2",
+        "score": 5,
+        "shared": [
+          "brain",
+          "think",
+          "remember",
+          "mov"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.2",
+            "score": 5
+          },
+          {
+            "key_point": "1.1",
+            "score": 2
+          },
+          {
+            "key_point": "1.3",
+            "score": 2
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 1,
+      "cell": "q1",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Where is your brain?",
+      "answer_en": [
+        "in the head"
+      ],
+      "labels_en": [
+        "in the chest",
+        "in the head",
+        "in the tummy"
+      ],
+      "explanation_en": "Your brain sits close to your eyes and ears.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "1·q1",
+      "match": {
+        "key_point": "1.1",
+        "score": 3,
+        "shared": [
+          "brain",
+          "head"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.1",
+            "score": 3
+          },
+          {
+            "key_point": "1.2",
+            "score": 2
+          },
+          {
+            "key_point": "1.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 1.1, 1.2",
+        "hint": {
+          "key_point": "1.1",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 1,
+      "cell": "q2",
+      "kind": "quiz",
+      "format": "fill_blank_bank",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Pick the missing word Your skull keeps your {1} safe.",
+      "question_match_en": "Your skull keeps your {1} safe.",
+      "answer_en": [
+        "brain"
+      ],
+      "labels_en": [
+        "brain",
+        "heart",
+        "stomach"
+      ],
+      "explanation_en": "Your hard skull keeps your soft brain safe.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "1·q2",
+      "match": {
+        "key_point": "1.1",
+        "score": 3,
+        "shared": [
+          "brain",
+          "skull"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.1",
+            "score": 3
+          },
+          {
+            "key_point": "1.2",
+            "score": 2
+          },
+          {
+            "key_point": "1.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 1.1, 1.2",
+        "hint": {
+          "key_point": "1.1",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 1,
+      "cell": "q3",
+      "kind": "quiz",
+      "format": "multi_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "What does Mai's brain still do while she sleeps?",
+      "answer_en": [
+        "keep her heart beating"
+      ],
+      "labels_en": [
+        "keep her heart beating",
+        "read a book",
+        "ride a bike",
+        "do a puzzle"
+      ],
+      "explanation_en": "Her brain keeps her heart beating all night long.",
+      "choice_count": 4,
+      "group_count": null,
+      "cell_id": "1·q3",
+      "match": {
+        "key_point": "1.3",
+        "score": 3,
+        "shared": [
+          "brain",
+          "sleep"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.3",
+            "score": 3
+          },
+          {
+            "key_point": "1.1",
+            "score": 2
+          },
+          {
+            "key_point": "1.2",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 1.3, 1.1",
+        "hint": {
+          "key_point": "1.3",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 1,
+      "cell": "q4",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "What tells Nam's legs to pedal his bike?",
+      "answer_en": [
+        "his brain"
+      ],
+      "labels_en": [
+        "his brain",
+        "his heart",
+        "his stomach"
+      ],
+      "explanation_en": "His brain sends a message to his legs.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "1·q4",
+      "match": {
+        "key_point": "1.1",
+        "score": 2,
+        "shared": [
+          "brain"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.1",
+            "score": 2
+          },
+          {
+            "key_point": "1.2",
+            "score": 2
+          },
+          {
+            "key_point": "1.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "1.1",
+          "score": 2,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 1,
+      "cell": "q5",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which one is most like your skull?",
+      "answer_en": [
+        "coconut"
+      ],
+      "labels_en": [
+        "pillow",
+        "cloth hat",
+        "coconut"
+      ],
+      "explanation_en": "A coconut's hard shell guards the soft inside.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "1·q5",
+      "match": {
+        "key_point": "1.1",
+        "score": 2,
+        "shared": [
+          "skull"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.1",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "1.1",
+          "score": 3,
+          "sure": true
+        }
+      }
+    },
+    {
+      "lesson": 1,
+      "cell": "q6",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 3,
+      "recall_from": null,
+      "misconception": "brain_stops_when_resting",
+      "question_en": "Is Na right? I am resting, so my brain is not working.",
+      "question_match_en": "I am resting, so my brain is not working.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Even at rest, your brain keeps your heart beating.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "1·q6",
+      "match": {
+        "key_point": "1.3",
+        "score": 3,
+        "shared": [
+          "brain",
+          "work"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.3",
+            "score": 3
+          },
+          {
+            "key_point": "1.1",
+            "score": 2
+          },
+          {
+            "key_point": "1.2",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 1.3, 1.1",
+        "hint": {
+          "key_point": "1.3",
+          "score": 4,
+          "sure": true
+        }
+      }
+    },
+    {
+      "lesson": 2,
+      "cell": "w1",
+      "kind": "warmup",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "nao-bo-va-giac-quan/nao-dieu-khien-co-the",
+        "same_topic": true,
+        "lesson_n": 1
+      },
+      "misconception": null,
+      "question_en": "What does Mai's brain still do while she sleeps?",
+      "answer_en": [
+        "keep her heart beating"
+      ],
+      "labels_en": [
+        "keep her heart beating",
+        "ride a bike",
+        "read a book"
+      ],
+      "explanation_en": "Her heart beats all night without Mai thinking about it.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "2·w1",
+      "match": {
+        "key_point": "1.3",
+        "score": 3,
+        "shared": [
+          "brain",
+          "sleep"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.3",
+            "score": 3
+          },
+          {
+            "key_point": "1.1",
+            "score": 2
+          },
+          {
+            "key_point": "1.2",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 1.3, 1.1",
+        "hint": {
+          "key_point": "1.2",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 2,
+      "cell": "w2",
+      "kind": "warmup",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "ho-hap/tho-khi-chay-nhay",
+        "same_topic": false,
+        "lesson_n": null
+      },
+      "misconception": null,
+      "question_en": "Which one makes you breathe fastest?",
+      "answer_en": [
+        "skipping"
+      ],
+      "labels_en": [
+        "reading",
+        "skipping",
+        "sleeping"
+      ],
+      "explanation_en": "Working muscles need more oxygen, so you breathe faster.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "2·w2",
+      "match": {
+        "key_point": null,
+        "score": 0,
+        "status": "outside",
+        "reason": "ôn chủ đề khác: ho-hap/tho-khi-chay-nhay",
+        "shared": [],
+        "candidates": []
+      }
+    },
+    {
+      "lesson": 2,
+      "cell": "play",
+      "kind": "play",
+      "format": "build_tray",
+      "dok": null,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Build the path of a message",
+      "answer_en": [
+        "Feels it",
+        "Carries it",
+        "Gets it",
+        "Not part of the path"
+      ],
+      "labels_en": [
+        "Feels it",
+        "Carries it",
+        "Gets it",
+        "Not part of the path",
+        "Skin on your arm",
+        "Electric wire",
+        "Nerves",
+        "Blue lines on the wrist",
+        "Spinal cord",
+        "Fingertips",
+        "Tin-can phone",
+        "Brain"
+      ],
+      "explanation_en": "",
+      "choice_count": 8,
+      "group_count": 4,
+      "cell_id": "2·play",
+      "match": {
+        "key_point": "2.2",
+        "score": 5,
+        "shared": [
+          "nerv",
+          "carry",
+          "messag",
+          "brain"
+        ],
+        "candidates": [
+          {
+            "key_point": "2.2",
+            "score": 5
+          },
+          {
+            "key_point": "2.3",
+            "score": 3
+          },
+          {
+            "key_point": "2.1",
+            "score": 2
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 2,
+      "cell": "q1",
+      "kind": "quiz",
+      "format": "fill_blank_bank",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Pick the missing word Nerves carry {1} between your brain and your body.",
+      "question_match_en": "Nerves carry {1} between your brain and your body.",
+      "answer_en": [
+        "messages"
+      ],
+      "labels_en": [
+        "food",
+        "water",
+        "messages"
+      ],
+      "explanation_en": "These messages tell your brain what your body feels.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "2·q1",
+      "match": {
+        "key_point": "2.2",
+        "score": 5,
+        "shared": [
+          "nerv",
+          "carry",
+          "messag",
+          "brain"
+        ],
+        "candidates": [
+          {
+            "key_point": "2.2",
+            "score": 5
+          },
+          {
+            "key_point": "2.1",
+            "score": 3
+          },
+          {
+            "key_point": "2.3",
+            "score": 3
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 2,
+      "cell": "q2",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Where is the big bundle of nerves?",
+      "answer_en": [
+        "in the back"
+      ],
+      "labels_en": [
+        "in the back",
+        "in the chest",
+        "in the tummy"
+      ],
+      "explanation_en": "The spinal cord runs down your back, inside your backbone.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "2·q2",
+      "match": {
+        "key_point": "2.1",
+        "score": 2,
+        "shared": [
+          "nerv"
+        ],
+        "candidates": [
+          {
+            "key_point": "2.1",
+            "score": 2
+          },
+          {
+            "key_point": "2.2",
+            "score": 2
+          },
+          {
+            "key_point": "2.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "2.1",
+          "score": 2,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 2,
+      "cell": "q3",
+      "kind": "quiz",
+      "format": "multi_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which messages go to your brain?",
+      "answer_en": [
+        "a mosquito lands on your arm",
+        "cold rain falls on your skin"
+      ],
+      "labels_en": [
+        "a mosquito lands on your arm",
+        "your hand scratches",
+        "cold rain falls on your skin",
+        "your legs run"
+      ],
+      "explanation_en": "Your skin feels them first, then tells your brain.",
+      "choice_count": 4,
+      "group_count": null,
+      "cell_id": "2·q3",
+      "match": {
+        "key_point": "2.2",
+        "score": 3,
+        "shared": [
+          "messag",
+          "brain"
+        ],
+        "candidates": [
+          {
+            "key_point": "2.2",
+            "score": 3
+          },
+          {
+            "key_point": "2.3",
+            "score": 2
+          },
+          {
+            "key_point": "1.1",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 2.2, 2.3",
+        "hint": {
+          "key_point": "2.2",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 2,
+      "cell": "q4",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "What carries Nam's brain message to his foot?",
+      "answer_en": [
+        "nerve"
+      ],
+      "labels_en": [
+        "heart",
+        "stomach",
+        "nerve"
+      ],
+      "explanation_en": "The message races down nerves in his back and leg.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "2·q4",
+      "match": {
+        "key_point": "2.2",
+        "score": 5,
+        "shared": [
+          "nerv",
+          "carry",
+          "messag",
+          "brain"
+        ],
+        "candidates": [
+          {
+            "key_point": "2.2",
+            "score": 5
+          },
+          {
+            "key_point": "2.3",
+            "score": 3
+          },
+          {
+            "key_point": "2.1",
+            "score": 2
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 2,
+      "cell": "q5",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which message has the longest way to your brain?",
+      "answer_en": [
+        "from your toe"
+      ],
+      "labels_en": [
+        "from your ear",
+        "from your toe",
+        "from your hand"
+      ],
+      "explanation_en": "From your toes, a message travels all the way up.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "2·q5",
+      "match": {
+        "key_point": "2.2",
+        "score": 3,
+        "shared": [
+          "messag",
+          "brain"
+        ],
+        "candidates": [
+          {
+            "key_point": "2.2",
+            "score": 3
+          },
+          {
+            "key_point": "2.3",
+            "score": 2
+          },
+          {
+            "key_point": "1.1",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 2.2, 2.3",
+        "hint": {
+          "key_point": "2.2",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 2,
+      "cell": "q6",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 3,
+      "recall_from": null,
+      "misconception": "nerve_messages_slow",
+      "question_en": "Is Na right? My toe is far away, but I feel it fast.",
+      "question_match_en": "My toe is far away, but I feel it fast.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Nerve messages are very fast, even from your toes.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "2·q6",
+      "match": {
+        "key_point": "2.3",
+        "score": 2,
+        "shared": [
+          "fast"
+        ],
+        "candidates": [
+          {
+            "key_point": "2.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "2.3",
+          "score": 4,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 3,
+      "cell": "w1",
+      "kind": "warmup",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "nao-bo-va-giac-quan/nao-dieu-khien-co-the",
+        "same_topic": true,
+        "lesson_n": 1
+      },
+      "misconception": null,
+      "question_en": "What tells your legs to kick a ball?",
+      "answer_en": [
+        "brain"
+      ],
+      "labels_en": [
+        "heart",
+        "brain",
+        "stomach"
+      ],
+      "explanation_en": "Your brain sends the kick message down your nerves.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "3·w1",
+      "match": {
+        "key_point": "1.1",
+        "score": 2,
+        "shared": [
+          "brain"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.1",
+            "score": 2
+          },
+          {
+            "key_point": "1.2",
+            "score": 2
+          },
+          {
+            "key_point": "1.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "2.2",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 3,
+      "cell": "w2",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "nao-bo-va-giac-quan/day-than-kinh-truyen-tin",
+        "same_topic": true,
+        "lesson_n": 2
+      },
+      "misconception": null,
+      "question_en": "The blue lines on your wrist are nerves.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Those blue lines are veins that carry blood.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "3·w2",
+      "match": {
+        "key_point": "2.1",
+        "score": 2,
+        "shared": [
+          "nerv"
+        ],
+        "candidates": [
+          {
+            "key_point": "2.1",
+            "score": 2
+          },
+          {
+            "key_point": "2.2",
+            "score": 2
+          },
+          {
+            "key_point": "2.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "2.2",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 3,
+      "cell": "play",
+      "kind": "play",
+      "format": "sort_into_groups",
+      "dok": null,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Eyes closed! Sort the messages.",
+      "answer_en": [
+        "Ears",
+        "Nose",
+        "Skin"
+      ],
+      "labels_en": [
+        "Ears",
+        "Nose",
+        "Skin",
+        "Rooster crowing",
+        "Jasmine smell",
+        "Soft kitten fur",
+        "Rain on the roof",
+        "Grilled corn smell",
+        "Cool water on hands"
+      ],
+      "explanation_en": "",
+      "choice_count": 6,
+      "group_count": 3,
+      "cell_id": "3·play",
+      "match": {
+        "key_point": "3.1",
+        "score": 5,
+        "shared": [
+          "eye",
+          "ear",
+          "nos",
+          "skin"
+        ],
+        "candidates": [
+          {
+            "key_point": "3.1",
+            "score": 5
+          },
+          {
+            "key_point": "3.2",
+            "score": 2
+          },
+          {
+            "key_point": "3.3",
+            "score": 2
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 3,
+      "cell": "q1",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which one sends taste messages to your brain?",
+      "answer_en": [
+        "tongue"
+      ],
+      "labels_en": [
+        "tongue",
+        "ear",
+        "eye"
+      ],
+      "explanation_en": "Your tongue sends taste messages, like sour or sweet.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "3·q1",
+      "match": {
+        "key_point": "3.2",
+        "score": 4,
+        "shared": [
+          "send",
+          "messag",
+          "brain"
+        ],
+        "candidates": [
+          {
+            "key_point": "3.2",
+            "score": 4
+          },
+          {
+            "key_point": "3.3",
+            "score": 3
+          },
+          {
+            "key_point": "3.1",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 3.2, 3.3",
+        "hint": {
+          "key_point": "3.2",
+          "score": 4,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 3,
+      "cell": "q2",
+      "kind": "quiz",
+      "format": "fill_blank_bank",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Pick the missing word Seeing and hearing are two of your {1}.",
+      "question_match_en": "Seeing and hearing are two of your {1}.",
+      "answer_en": [
+        "senses"
+      ],
+      "labels_en": [
+        "veins",
+        "senses",
+        "wires"
+      ],
+      "explanation_en": "Smell, taste and touch are your other three senses.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "3·q2",
+      "match": {
+        "key_point": "3.1",
+        "score": 2,
+        "shared": [
+          "sens"
+        ],
+        "candidates": [
+          {
+            "key_point": "3.1",
+            "score": 2
+          },
+          {
+            "key_point": "3.2",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "3.1",
+          "score": 2,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 3,
+      "cell": "q3",
+      "kind": "quiz",
+      "format": "multi_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "What helps Mai's red-light message reach her brain?",
+      "answer_en": [
+        "eye",
+        "nerve"
+      ],
+      "labels_en": [
+        "tongue",
+        "eye",
+        "nerve",
+        "veins"
+      ],
+      "explanation_en": "Then her brain tells her to stop and wait.",
+      "choice_count": 4,
+      "group_count": null,
+      "cell_id": "3·q3",
+      "match": {
+        "key_point": "3.2",
+        "score": 4,
+        "shared": [
+          "messag",
+          "brain",
+          "nerv"
+        ],
+        "candidates": [
+          {
+            "key_point": "3.2",
+            "score": 4
+          },
+          {
+            "key_point": "3.3",
+            "score": 3
+          },
+          {
+            "key_point": "2.2",
+            "score": 3
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 3.2, 3.3",
+        "hint": {
+          "key_point": "3.2",
+          "score": 4,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 3,
+      "cell": "q4",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "What soft, furry thing is Lan touching?",
+      "answer_en": [
+        "kitten"
+      ],
+      "labels_en": [
+        "pillow",
+        "kitten",
+        "stone"
+      ],
+      "explanation_en": "Her skin felt soft fur, and her brain knew it.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "3·q4",
+      "match": {
+        "key_point": "3.1",
+        "score": 2,
+        "shared": [
+          "thing"
+        ],
+        "candidates": [
+          {
+            "key_point": "3.1",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "3.1",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 3,
+      "cell": "q5",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which fruit is red, a little soft and sweet-smelling?",
+      "answer_en": [
+        "ripe strawberry"
+      ],
+      "labels_en": [
+        "red apple",
+        "ripe banana",
+        "ripe strawberry"
+      ],
+      "explanation_en": "Your brain joined three messages to find the strawberry.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "3·q5",
+      "match": {
+        "key_point": null,
+        "score": 0,
+        "status": "unsure",
+        "reason": "không chung từ nào với ý chính",
+        "shared": [],
+        "candidates": [],
+        "hint": {
+          "key_point": "3.3",
+          "score": 4,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 3,
+      "cell": "q6",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 3,
+      "recall_from": null,
+      "misconception": "taste_only_tongue",
+      "question_en": "Is Na right? My nose is blocked, but my pho tastes the same.",
+      "question_match_en": "My nose is blocked, but my pho tastes the same.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Smells from food reach your nose and help you taste.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "3·q6",
+      "match": {
+        "key_point": "3.1",
+        "score": 2,
+        "shared": [
+          "nos"
+        ],
+        "candidates": [
+          {
+            "key_point": "3.1",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "3.1",
+          "score": 2,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 4,
+      "cell": "w1",
+      "kind": "warmup",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "nao-bo-va-giac-quan/giac-quan-gui-tin-ve-nao",
+        "same_topic": true,
+        "lesson_n": 3
+      },
+      "misconception": null,
+      "question_en": "Which sense tells you it is raining on the roof?",
+      "answer_en": [
+        "ear"
+      ],
+      "labels_en": [
+        "nose",
+        "tongue",
+        "ear"
+      ],
+      "explanation_en": "Your ears hear the pitter-patter, even with eyes shut.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "4·w1",
+      "match": {
+        "key_point": "3.1",
+        "score": 3,
+        "shared": [
+          "ear",
+          "sens"
+        ],
+        "candidates": [
+          {
+            "key_point": "3.1",
+            "score": 3
+          },
+          {
+            "key_point": "3.2",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 3.1, 3.2",
+        "hint": {
+          "key_point": "3.1",
+          "score": 4,
+          "sure": true
+        }
+      }
+    },
+    {
+      "lesson": 4,
+      "cell": "w2",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "ho-hap/moi-loai-tho-mot-kieu",
+        "same_topic": false,
+        "lesson_n": null
+      },
+      "misconception": null,
+      "question_en": "Insects breathe through tiny holes along their body.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Insects have no nose, so ants even smell with feelers.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "4·w2",
+      "match": {
+        "key_point": null,
+        "score": 0,
+        "status": "outside",
+        "reason": "ôn chủ đề khác: ho-hap/moi-loai-tho-mot-kieu",
+        "shared": [],
+        "candidates": []
+      }
+    },
+    {
+      "lesson": 4,
+      "cell": "w3",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "nao-bo-va-giac-quan/nao-dieu-khien-co-the",
+        "same_topic": true,
+        "lesson_n": 1
+      },
+      "misconception": null,
+      "question_en": "When you sleep, your brain switches off.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Your brain works all night, keeping your heart beating.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "4·w3",
+      "match": {
+        "key_point": "1.3",
+        "score": 3,
+        "shared": [
+          "brain",
+          "sleep"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.3",
+            "score": 3
+          },
+          {
+            "key_point": "1.1",
+            "score": 2
+          },
+          {
+            "key_point": "1.2",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 1.3, 1.1",
+        "hint": {
+          "key_point": "1.3",
+          "score": 4,
+          "sure": true
+        }
+      }
+    },
+    {
+      "lesson": 4,
+      "cell": "play",
+      "kind": "play",
+      "format": "sort_into_groups",
+      "dok": null,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Sort the animal senses.",
+      "answer_en": [
+        "Smell",
+        "In the dark",
+        "Warmth"
+      ],
+      "labels_en": [
+        "Smell",
+        "In the dark",
+        "Warmth",
+        "Dog's nose",
+        "Owl's eyes",
+        "Mosquito's feelers",
+        "Ant's feelers",
+        "Snake's heat pits",
+        "Cat's whiskers"
+      ],
+      "explanation_en": "",
+      "choice_count": 6,
+      "group_count": 3,
+      "cell_id": "4·play",
+      "match": {
+        "key_point": "4.1",
+        "score": 3,
+        "shared": [
+          "animal",
+          "smell"
+        ],
+        "candidates": [
+          {
+            "key_point": "4.1",
+            "score": 3
+          },
+          {
+            "key_point": "4.2",
+            "score": 3
+          },
+          {
+            "key_point": "3.1",
+            "score": 3
+          }
+        ],
+        "status": "unsure",
+        "reason": "hoà điểm: 4.1, 4.2, 3.1"
+      }
+    },
+    {
+      "lesson": 4,
+      "cell": "q1",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which animal sees well when it is nearly dark?",
+      "answer_en": [
+        "owl"
+      ],
+      "labels_en": [
+        "hen",
+        "owl",
+        "butterfly"
+      ],
+      "explanation_en": "Big eyes help an owl see in dim light.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "4·q1",
+      "match": {
+        "key_point": "4.1",
+        "score": 3,
+        "shared": [
+          "animal",
+          "see"
+        ],
+        "candidates": [
+          {
+            "key_point": "4.1",
+            "score": 3
+          },
+          {
+            "key_point": "4.2",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 4.1, 4.2",
+        "hint": {
+          "key_point": "4.1",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 4,
+      "cell": "q2",
+      "kind": "quiz",
+      "format": "fill_blank_bank",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Pick the missing word A cat feels the air move with its {1}.",
+      "question_match_en": "A cat feels the air move with its {1}.",
+      "answer_en": [
+        "whiskers"
+      ],
+      "labels_en": [
+        "whiskers",
+        "tail",
+        "paws"
+      ],
+      "explanation_en": "Whiskers feel tiny moves in the air.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "4·q2",
+      "match": {
+        "key_point": "4.2",
+        "score": 3,
+        "shared": [
+          "feel",
+          "air"
+        ],
+        "candidates": [
+          {
+            "key_point": "4.2",
+            "score": 3
+          },
+          {
+            "key_point": "1.2",
+            "score": 1
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 4,
+      "cell": "q3",
+      "kind": "quiz",
+      "format": "multi_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which animals find food mostly by smell?",
+      "answer_en": [
+        "dog",
+        "bear",
+        "ant"
+      ],
+      "labels_en": [
+        "dog",
+        "hen",
+        "bear",
+        "ant"
+      ],
+      "explanation_en": "Dogs, bears and ants all smell their way to food.",
+      "choice_count": 4,
+      "group_count": null,
+      "cell_id": "4·q3",
+      "match": {
+        "key_point": "4.1",
+        "score": 3,
+        "shared": [
+          "animal",
+          "smell"
+        ],
+        "candidates": [
+          {
+            "key_point": "4.1",
+            "score": 3
+          },
+          {
+            "key_point": "4.3",
+            "score": 3
+          },
+          {
+            "key_point": "4.2",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "hoà điểm: 4.1, 4.3",
+        "hint": {
+          "key_point": "4.1",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 4,
+      "cell": "q4",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "An owl finds a mouse under leaves. Which sense helps?",
+      "answer_en": [
+        "hearing"
+      ],
+      "labels_en": [
+        "seeing",
+        "hearing",
+        "tasting"
+      ],
+      "explanation_en": "Owls hear tiny sounds, even a mouse under leaves.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "4·q4",
+      "match": {
+        "key_point": "4.3",
+        "score": 4,
+        "shared": [
+          "sens",
+          "help",
+          "find"
+        ],
+        "candidates": [
+          {
+            "key_point": "4.3",
+            "score": 4
+          },
+          {
+            "key_point": "4.1",
+            "score": 2
+          },
+          {
+            "key_point": "1.2",
+            "score": 1
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 4,
+      "cell": "q5",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "A mouse hides in a dark hole. Who can feel its warmth?",
+      "answer_en": [
+        "snake"
+      ],
+      "labels_en": [
+        "cat",
+        "snake",
+        "butterfly"
+      ],
+      "explanation_en": "Some snakes feel warmth, so they hunt without light.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "4·q5",
+      "match": {
+        "key_point": "4.2",
+        "score": 3,
+        "shared": [
+          "feel",
+          "warmth"
+        ],
+        "candidates": [
+          {
+            "key_point": "4.2",
+            "score": 3
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 4,
+      "cell": "q6",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 3,
+      "recall_from": null,
+      "misconception": "animals_sense_like_us",
+      "question_en": "Is Na right? My dog can smell things that I cannot smell.",
+      "question_match_en": "My dog can smell things that I cannot smell.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "A dog's nose picks up smells too faint for us.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "4·q6",
+      "match": {
+        "key_point": "4.1",
+        "score": 2,
+        "shared": [
+          "smell"
+        ],
+        "candidates": [
+          {
+            "key_point": "4.1",
+            "score": 2
+          },
+          {
+            "key_point": "4.2",
+            "score": 2
+          },
+          {
+            "key_point": "3.1",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "4.1",
+          "score": 2,
+          "sure": false
+        }
+      }
+    }
+  ],
+  "key_points": [
+    {
+      "id": "1.1",
+      "lesson": 1,
+      "index": 1,
+      "en": "Your brain is inside your head, under your skull.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [],
+      "maybe": [
+        "1·q1",
+        "1·q2",
+        "1·q3",
+        "1·q4",
+        "1·q5",
+        "1·q6",
+        "2·w1",
+        "2·q3",
+        "2·q5",
+        "3·w1",
+        "4·w3"
+      ]
+    },
+    {
+      "id": "1.2",
+      "lesson": 1,
+      "index": 2,
+      "en": "Your brain helps you think, remember and move.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [
+        "1·play"
+      ],
+      "maybe": [
+        "1·q1",
+        "1·q2",
+        "1·q3",
+        "1·q4",
+        "1·q6",
+        "2·w1",
+        "3·w1",
+        "4·w3"
+      ]
+    },
+    {
+      "id": "1.3",
+      "lesson": 1,
+      "index": 3,
+      "en": "Your brain works all the time, even when you sleep.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [],
+      "maybe": [
+        "1·q1",
+        "1·q2",
+        "1·q3",
+        "1·q4",
+        "1·q6",
+        "2·w1",
+        "3·w1",
+        "4·w3"
+      ]
+    },
+    {
+      "id": "2.1",
+      "lesson": 2,
+      "index": 1,
+      "en": "Nerves are thin threads that go all over your body.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [],
+      "maybe": [
+        "2·q2",
+        "3·w2"
+      ]
+    },
+    {
+      "id": "2.2",
+      "lesson": 2,
+      "index": 2,
+      "en": "Nerves carry messages to and from your brain.",
+      "asked": [
+        "2·q1",
+        "2·q4"
+      ],
+      "asked_count": 2,
+      "max_dok": 2,
+      "play": [
+        "2·play"
+      ],
+      "maybe": [
+        "2·q2",
+        "2·q3",
+        "2·q5",
+        "3·w1",
+        "3·w2",
+        "3·q3"
+      ]
+    },
+    {
+      "id": "2.3",
+      "lesson": 2,
+      "index": 3,
+      "en": "Nerve messages are very fast, faster than a blink.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [],
+      "maybe": [
+        "2·q2",
+        "2·q3",
+        "2·q5",
+        "2·q6",
+        "3·w2"
+      ]
+    },
+    {
+      "id": "3.1",
+      "lesson": 3,
+      "index": 1,
+      "en": "Your eyes, ears, nose, tongue and skin sense things.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [
+        "3·play"
+      ],
+      "maybe": [
+        "3·q1",
+        "3·q2",
+        "3·q4",
+        "3·q6",
+        "4·w1",
+        "4·play",
+        "4·q6"
+      ]
+    },
+    {
+      "id": "3.2",
+      "lesson": 3,
+      "index": 2,
+      "en": "Each sense sends messages to your brain along nerves.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [],
+      "maybe": [
+        "3·q1",
+        "3·q2",
+        "3·q3",
+        "4·w1"
+      ]
+    },
+    {
+      "id": "3.3",
+      "lesson": 3,
+      "index": 3,
+      "en": "Your brain joins the messages and works it out.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [],
+      "maybe": [
+        "3·q1",
+        "3·q3",
+        "3·q5"
+      ]
+    },
+    {
+      "id": "4.1",
+      "lesson": 4,
+      "index": 1,
+      "en": "Some animals see, smell or hear much better than us.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [],
+      "maybe": [
+        "4·play",
+        "4·q1",
+        "4·q3",
+        "4·q6"
+      ]
+    },
+    {
+      "id": "4.2",
+      "lesson": 4,
+      "index": 2,
+      "en": "Some animals feel warmth or air that we cannot feel.",
+      "asked": [
+        "4·q2",
+        "4·q5"
+      ],
+      "asked_count": 2,
+      "max_dok": 2,
+      "play": [],
+      "maybe": [
+        "4·play",
+        "4·q1",
+        "4·q3",
+        "4·q6"
+      ]
+    },
+    {
+      "id": "4.3",
+      "lesson": 4,
+      "index": 3,
+      "en": "Their senses help them find food and stay safe.",
+      "asked": [
+        "4·q4"
+      ],
+      "asked_count": 1,
+      "max_dok": 2,
+      "play": [],
+      "maybe": [
+        "4·q3"
+      ]
+    }
+  ],
+  "core_words": [
+    {
+      "lesson": 1,
+      "key": "brain",
+      "term": "brain",
+      "tested_in": [
+        "q2",
+        "q4"
+      ],
+      "in_question": [
+        "q1",
+        "q3",
+        "q6"
+      ],
+      "reviewed_in": [
+        {
+          "lesson": 2,
+          "cell": "w1"
+        },
+        {
+          "lesson": 2,
+          "cell": "q1"
+        },
+        {
+          "lesson": 2,
+          "cell": "q3"
+        },
+        {
+          "lesson": 2,
+          "cell": "q4"
+        },
+        {
+          "lesson": 2,
+          "cell": "q5"
+        },
+        {
+          "lesson": 3,
+          "cell": "w1"
+        },
+        {
+          "lesson": 3,
+          "cell": "q1"
+        },
+        {
+          "lesson": 3,
+          "cell": "q3"
+        },
+        {
+          "lesson": 4,
+          "cell": "w3"
+        }
+      ],
+      "last_lesson": false
+    },
+    {
+      "lesson": 1,
+      "key": "skull",
+      "term": "skull",
+      "tested_in": [
+        "q2 (câu hỏi)"
+      ],
+      "in_question": [
+        "q5"
+      ],
+      "reviewed_in": [],
+      "last_lesson": false
+    },
+    {
+      "lesson": 1,
+      "key": "heartbeat",
+      "term": "heartbeat",
+      "tested_in": [
+        "q3"
+      ],
+      "in_question": [],
+      "reviewed_in": [
+        {
+          "lesson": 2,
+          "cell": "w1"
+        }
+      ],
+      "last_lesson": false
+    },
+    {
+      "lesson": 2,
+      "key": "nerve",
+      "term": "nerve",
+      "tested_in": [
+        "q2 (câu hỏi)",
+        "q4"
+      ],
+      "in_question": [
+        "q1"
+      ],
+      "reviewed_in": [
+        {
+          "lesson": 3,
+          "cell": "w2"
+        },
+        {
+          "lesson": 3,
+          "cell": "q3"
+        }
+      ],
+      "last_lesson": false
+    },
+    {
+      "lesson": 2,
+      "key": "message",
+      "term": "message",
+      "tested_in": [
+        "q1"
+      ],
+      "in_question": [
+        "q3",
+        "q4",
+        "q5"
+      ],
+      "reviewed_in": [
+        {
+          "lesson": 3,
+          "cell": "q1"
+        },
+        {
+          "lesson": 3,
+          "cell": "q3"
+        }
+      ],
+      "last_lesson": false
+    },
+    {
+      "lesson": 2,
+      "key": "spinal_cord",
+      "term": "spinal cord",
+      "tested_in": [],
+      "in_question": [],
+      "reviewed_in": [],
+      "last_lesson": false
+    },
+    {
+      "lesson": 3,
+      "key": "sense",
+      "term": "sense",
+      "tested_in": [
+        "q2"
+      ],
+      "in_question": [],
+      "reviewed_in": [
+        {
+          "lesson": 4,
+          "cell": "w1"
+        },
+        {
+          "lesson": 4,
+          "cell": "q4"
+        }
+      ],
+      "last_lesson": false
+    },
+    {
+      "lesson": 3,
+      "key": "smell",
+      "term": "smell",
+      "tested_in": [],
+      "in_question": [
+        "q5"
+      ],
+      "reviewed_in": [
+        {
+          "lesson": 4,
+          "cell": "q3"
+        },
+        {
+          "lesson": 4,
+          "cell": "q6"
+        }
+      ],
+      "last_lesson": false
+    },
+    {
+      "lesson": 3,
+      "key": "taste",
+      "term": "taste",
+      "tested_in": [],
+      "in_question": [
+        "q1",
+        "q6"
+      ],
+      "reviewed_in": [
+        {
+          "lesson": 4,
+          "cell": "q4"
+        }
+      ],
+      "last_lesson": false
+    },
+    {
+      "lesson": 4,
+      "key": "whiskers",
+      "term": "whiskers",
+      "tested_in": [
+        "q2"
+      ],
+      "in_question": [],
+      "reviewed_in": [],
+      "last_lesson": true
+    },
+    {
+      "lesson": 4,
+      "key": "sniff",
+      "term": "sniff",
+      "tested_in": [],
+      "in_question": [],
+      "reviewed_in": [],
+      "last_lesson": true
+    },
+    {
+      "lesson": 4,
+      "key": "warmth",
+      "term": "warmth",
+      "tested_in": [],
+      "in_question": [
+        "q5"
+      ],
+      "reviewed_in": [],
+      "last_lesson": true
+    }
+  ],
+  "extra_words": [
+    {
+      "lesson": 1,
+      "key": "remember",
+      "term": "remember"
+    },
+    {
+      "lesson": 1,
+      "key": "in_charge",
+      "term": "in charge"
+    },
+    {
+      "lesson": 2,
+      "key": "backbone",
+      "term": "backbone"
+    },
+    {
+      "lesson": 3,
+      "key": "tongue",
+      "term": "tongue"
+    },
+    {
+      "lesson": 3,
+      "key": "blocked_nose",
+      "term": "blocked nose"
+    },
+    {
+      "lesson": 4,
+      "key": "feelers",
+      "term": "feelers"
+    },
+    {
+      "lesson": 4,
+      "key": "owl",
+      "term": "owl"
+    }
+  ],
+  "template": {
+    "lessons": [
+      {
+        "lesson": 1,
+        "quiz_formats": [
+          "single_choice",
+          "fill_blank_bank",
+          "multi_choice",
+          "single_choice",
+          "single_choice",
+          "true_false"
+        ],
+        "warmup_formats": [
+          "single_choice",
+          "true_false",
+          "single_choice"
+        ],
+        "warmup_distinct": 2,
+        "play": "sort_into_groups",
+        "play_groups": 3,
+        "play_items": 6,
+        "q5_format": "single_choice",
+        "q5_choices": 3,
+        "tier": 1,
+        "tier_source": "estimated",
+        "tier_play": 1,
+        "tier_q5": 1
+      },
+      {
+        "lesson": 2,
+        "quiz_formats": [
+          "fill_blank_bank",
+          "single_choice",
+          "multi_choice",
+          "single_choice",
+          "single_choice",
+          "true_false"
+        ],
+        "warmup_formats": [
+          "single_choice",
+          "single_choice"
+        ],
+        "warmup_distinct": 1,
+        "play": "build_tray",
+        "play_groups": 4,
+        "play_items": 8,
+        "q5_format": "single_choice",
+        "q5_choices": 3,
+        "tier": 1,
+        "tier_source": "estimated",
+        "tier_play": null,
+        "tier_q5": 1
+      },
+      {
+        "lesson": 3,
+        "quiz_formats": [
+          "single_choice",
+          "fill_blank_bank",
+          "multi_choice",
+          "single_choice",
+          "single_choice",
+          "true_false"
+        ],
+        "warmup_formats": [
+          "single_choice",
+          "true_false"
+        ],
+        "warmup_distinct": 2,
+        "play": "sort_into_groups",
+        "play_groups": 3,
+        "play_items": 6,
+        "q5_format": "single_choice",
+        "q5_choices": 3,
+        "tier": 1,
+        "tier_source": "estimated",
+        "tier_play": 1,
+        "tier_q5": 1
+      },
+      {
+        "lesson": 4,
+        "quiz_formats": [
+          "single_choice",
+          "fill_blank_bank",
+          "multi_choice",
+          "single_choice",
+          "single_choice",
+          "true_false"
+        ],
+        "warmup_formats": [
+          "single_choice",
+          "true_false",
+          "true_false"
+        ],
+        "warmup_distinct": 2,
+        "play": "sort_into_groups",
+        "play_groups": 3,
+        "play_items": 6,
+        "q5_format": "single_choice",
+        "q5_choices": 3,
+        "tier": 1,
+        "tier_source": "estimated",
+        "tier_play": 1,
+        "tier_q5": 1
+      }
+    ],
+    "allowed_formats": [
+      "single_choice",
+      "multi_choice",
+      "true_false",
+      "fill_blank_bank",
+      "order_sequence",
+      "picture_bar_chart"
+    ],
+    "unused_formats": [
+      "order_sequence",
+      "picture_bar_chart"
+    ],
+    "same_sequence_pairs": [
+      [
+        3,
+        4
+      ]
+    ],
+    "play_types": [
+      "sort_into_groups",
+      "build_tray"
+    ],
+    "same_play_pairs": [
+      [
+        3,
+        4
+      ]
+    ],
+    "warmup_single_format_lessons": [
+      2
+    ],
+    "tier_source": "estimated",
+    "tier_drops": [],
+    "tier_trend": "phẳng"
+  },
+  "warnings": [
+    {
+      "code": "lp_unasked",
+      "key_point": "1.1",
+      "lesson": 1,
+      "message": "ý 1.1 không được câu nào hỏi (có thể: 1·q1, 1·q2, 1·q3, 1·q4, 1·q5, 1·q6, 2·w1, 2·q3, 2·q5, 3·w1, 4·w3 [?]): \"Your brain is inside your head, under your skull.\""
+    },
+    {
+      "code": "lp_unasked",
+      "key_point": "1.2",
+      "lesson": 1,
+      "message": "ý 1.2 không được câu nào hỏi (có thể: 1·q1, 1·q2, 1·q3, 1·q4, 1·q6, 2·w1, 3·w1, 4·w3 [?]): \"Your brain helps you think, remember and move.\""
+    },
+    {
+      "code": "lp_unasked",
+      "key_point": "1.3",
+      "lesson": 1,
+      "message": "ý 1.3 không được câu nào hỏi (có thể: 1·q1, 1·q2, 1·q3, 1·q4, 1·q6, 2·w1, 3·w1, 4·w3 [?]): \"Your brain works all the time, even when you sleep.\""
+    },
+    {
+      "code": "lp_unasked",
+      "key_point": "2.1",
+      "lesson": 2,
+      "message": "ý 2.1 không được câu nào hỏi (có thể: 2·q2, 3·w2 [?]): \"Nerves are thin threads that go all over your body.\""
+    },
+    {
+      "code": "lp_unasked",
+      "key_point": "2.3",
+      "lesson": 2,
+      "message": "ý 2.3 không được câu nào hỏi (có thể: 2·q2, 2·q3, 2·q5, 2·q6, 3·w2 [?]): \"Nerve messages are very fast, faster than a blink.\""
+    },
+    {
+      "code": "lp_unasked",
+      "key_point": "3.1",
+      "lesson": 3,
+      "message": "ý 3.1 không được câu nào hỏi (có thể: 3·q1, 3·q2, 3·q4, 3·q6, 4·w1, 4·play, 4·q6 [?]): \"Your eyes, ears, nose, tongue and skin sense things.\""
+    },
+    {
+      "code": "lp_unasked",
+      "key_point": "3.2",
+      "lesson": 3,
+      "message": "ý 3.2 không được câu nào hỏi (có thể: 3·q1, 3·q2, 3·q3, 4·w1 [?]): \"Each sense sends messages to your brain along nerves.\""
+    },
+    {
+      "code": "lp_unasked",
+      "key_point": "3.3",
+      "lesson": 3,
+      "message": "ý 3.3 không được câu nào hỏi (có thể: 3·q1, 3·q3, 3·q5 [?]): \"Your brain joins the messages and works it out.\""
+    },
+    {
+      "code": "lp_unasked",
+      "key_point": "4.1",
+      "lesson": 4,
+      "message": "ý 4.1 không được câu nào hỏi (có thể: 4·play, 4·q1, 4·q3, 4·q6 [?]): \"Some animals see, smell or hear much better than us.\""
+    },
+    {
+      "code": "word_not_reviewed",
+      "lesson": 1,
+      "word": "skull",
+      "message": "từ core \"skull\" (bài 1) không được ôn ở bài sau"
+    },
+    {
+      "code": "word_untested",
+      "lesson": 2,
+      "word": "spinal cord",
+      "message": "từ core \"spinal cord\" (bài 2) không được kiểm ở bài 2"
+    },
+    {
+      "code": "word_not_reviewed",
+      "lesson": 2,
+      "word": "spinal cord",
+      "message": "từ core \"spinal cord\" (bài 2) không được ôn ở bài sau"
+    },
+    {
+      "code": "word_untested",
+      "lesson": 3,
+      "word": "smell",
+      "message": "từ core \"smell\" (bài 3) không được kiểm ở bài 3 (chỉ có trong câu hỏi q5)"
+    },
+    {
+      "code": "word_untested",
+      "lesson": 3,
+      "word": "taste",
+      "message": "từ core \"taste\" (bài 3) không được kiểm ở bài 3 (chỉ có trong câu hỏi q1, q6)"
+    },
+    {
+      "code": "word_untested",
+      "lesson": 4,
+      "word": "sniff",
+      "message": "từ core \"sniff\" (bài 4) không được kiểm ở bài 4"
+    },
+    {
+      "code": "word_untested",
+      "lesson": 4,
+      "word": "warmth",
+      "message": "từ core \"warmth\" (bài 4) không được kiểm ở bài 4 (chỉ có trong câu hỏi q5)"
+    },
+    {
+      "code": "topic_quiz_same_sequence",
+      "lesson": 4,
+      "message": "bài 3 và bài 4 cùng dãy format SC · FB · MC · SC · SC · TF (R3)"
+    },
+    {
+      "code": "topic_format_unused",
+      "message": "format cho phép chưa dùng ở Quiz cả chủ đề: order_sequence, picture_bar_chart (R3)"
+    },
+    {
+      "code": "topic_play_repeat",
+      "lesson": 4,
+      "message": "bài 3 và bài 4 cùng dạng Chơi sort_into_groups (R2)"
+    },
+    {
+      "code": "play_legacy_tray",
+      "message": "1 bài Chơi còn là khay cũ (build_tray, chờ SK-079): bài 2"
+    },
+    {
+      "code": "warmup_same_format",
+      "lesson": 2,
+      "message": "bài 2: Khởi động chỉ một dạng (SC) (R5)"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 1,
+      "cell": "q1",
+      "message": "1·q1: không chắc ý chính nào (cách ý kế dưới 2 điểm: 1.1, 1.2) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 1,
+      "cell": "q2",
+      "message": "1·q2: không chắc ý chính nào (cách ý kế dưới 2 điểm: 1.1, 1.2) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 1,
+      "cell": "q3",
+      "message": "1·q3: không chắc ý chính nào (cách ý kế dưới 2 điểm: 1.3, 1.1) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 1,
+      "cell": "q4",
+      "message": "1·q4: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 1,
+      "cell": "q5",
+      "message": "1·q5: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 1,
+      "cell": "q6",
+      "message": "1·q6: không chắc ý chính nào (cách ý kế dưới 2 điểm: 1.3, 1.1) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 2,
+      "cell": "w1",
+      "message": "2·w1: không chắc ý chính nào (cách ý kế dưới 2 điểm: 1.3, 1.1) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 2,
+      "cell": "q2",
+      "message": "2·q2: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 2,
+      "cell": "q3",
+      "message": "2·q3: không chắc ý chính nào (cách ý kế dưới 2 điểm: 2.2, 2.3) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 2,
+      "cell": "q5",
+      "message": "2·q5: không chắc ý chính nào (cách ý kế dưới 2 điểm: 2.2, 2.3) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 2,
+      "cell": "q6",
+      "message": "2·q6: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 3,
+      "cell": "w1",
+      "message": "3·w1: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 3,
+      "cell": "w2",
+      "message": "3·w2: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 3,
+      "cell": "q1",
+      "message": "3·q1: không chắc ý chính nào (cách ý kế dưới 2 điểm: 3.2, 3.3) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 3,
+      "cell": "q2",
+      "message": "3·q2: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 3,
+      "cell": "q3",
+      "message": "3·q3: không chắc ý chính nào (cách ý kế dưới 2 điểm: 3.2, 3.3) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 3,
+      "cell": "q4",
+      "message": "3·q4: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 3,
+      "cell": "q5",
+      "message": "3·q5: không chắc ý chính nào (không chung từ nào với ý chính) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 3,
+      "cell": "q6",
+      "message": "3·q6: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 4,
+      "cell": "w1",
+      "message": "4·w1: không chắc ý chính nào (cách ý kế dưới 2 điểm: 3.1, 3.2) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 4,
+      "cell": "w3",
+      "message": "4·w3: không chắc ý chính nào (cách ý kế dưới 2 điểm: 1.3, 1.1) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 4,
+      "cell": "play",
+      "message": "4·play: không chắc ý chính nào (hoà điểm: 4.1, 4.2, 3.1) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 4,
+      "cell": "q1",
+      "message": "4·q1: không chắc ý chính nào (cách ý kế dưới 2 điểm: 4.1, 4.2) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 4,
+      "cell": "q3",
+      "message": "4·q3: không chắc ý chính nào (hoà điểm: 4.1, 4.3) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 4,
+      "cell": "q6",
+      "message": "4·q6: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    }
+  ],
+  "counts": {
+    "lessons": 4,
+    "key_points": 12,
+    "key_points_unasked": 9,
+    "key_points_dok1_only": 0,
+    "key_points_over_asked": 0,
+    "core_words": 12,
+    "core_untested": 5,
+    "core_untested_in_question": 3,
+    "core_not_reviewed": 2,
+    "same_sequence_pairs": 1,
+    "play_types": 2,
+    "same_play_pairs": 1,
+    "legacy_tray_lessons": 1,
+    "warmup_single_format_lessons": 1,
+    "tier_trend": "phẳng",
+    "unsure_cells": 25,
+    "cells": 38
+  }
+}

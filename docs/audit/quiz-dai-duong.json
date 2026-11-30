@@ -1,0 +1,6012 @@
+{
+  "format": "quiz-audit/1",
+  "generated_at": "2026-11-29 02:07",
+  "command": "quiz audit --all",
+  "topic": {
+    "slug": "dai-duong",
+    "dir": "content/discoverer/dai-duong",
+    "file": "content/discoverer/dai-duong/_topic.md",
+    "title_en": "Oceans",
+    "age_group": "discoverer",
+    "archived": false
+  },
+  "lessons": [
+    {
+      "n": 1,
+      "file": "01-day-bien-co-gi.md",
+      "slug": "day-bien-co-gi",
+      "title_en": "The ocean floor",
+      "key_points": [
+        "Near land, the ocean floor is shallow. This part is the shelf.",
+        "Far out, the floor has very deep trenches. The deepest one could hold the tallest mountain.",
+        "The ocean floor has mountains, too: seamounts. Some rise above the sea as islands."
+      ],
+      "vocab": [
+        {
+          "key": "shelf",
+          "tier": "core",
+          "term_en": "shelf"
+        },
+        {
+          "key": "trench",
+          "tier": "core",
+          "term_en": "trench"
+        },
+        {
+          "key": "seamount",
+          "tier": "core",
+          "term_en": "seamount"
+        },
+        {
+          "key": "ocean_floor",
+          "tier": "extra",
+          "term_en": "ocean floor"
+        },
+        {
+          "key": "plain",
+          "tier": "extra",
+          "term_en": "plain"
+        }
+      ],
+      "cells": [
+        "w1",
+        "w2",
+        "w3",
+        "play",
+        "q1",
+        "q2",
+        "q3",
+        "q4",
+        "q5",
+        "q6"
+      ]
+    },
+    {
+      "n": 2,
+      "file": "02-vi-sao-nuoc-bien-man.md",
+      "slug": "vi-sao-nuoc-bien-man",
+      "title_en": "Why is the sea salty?",
+      "key_points": [
+        "Sea water has salt dissolved in it. So it tastes salty.",
+        "Rain and rivers flow over rocks. They carry a little salt to the sea.",
+        "The salt stays in the sea. Over a very long time, the sea became salty."
+      ],
+      "vocab": [
+        {
+          "key": "salt",
+          "tier": "core",
+          "term_en": "salt"
+        },
+        {
+          "key": "salty",
+          "tier": "core",
+          "term_en": "salty"
+        },
+        {
+          "key": "dissolve",
+          "tier": "core",
+          "term_en": "dissolve"
+        },
+        {
+          "key": "fresh_water",
+          "tier": "extra",
+          "term_en": "fresh water"
+        },
+        {
+          "key": "crystal",
+          "tier": "extra",
+          "term_en": "crystal"
+        }
+      ],
+      "cells": [
+        "w1",
+        "w2",
+        "w3",
+        "play",
+        "q1",
+        "q2",
+        "q3",
+        "q4",
+        "q5",
+        "q6"
+      ]
+    },
+    {
+      "n": 3,
+      "file": "03-song-va-thuy-trieu.md",
+      "slug": "song-va-thuy-trieu",
+      "title_en": "Waves and tides",
+      "key_points": [
+        "Wind blowing over the sea makes waves. Stronger wind makes bigger waves.",
+        "Every day, the sea rises and falls. This is the tide.",
+        "The Moon pulls on the sea. That pull makes the tides."
+      ],
+      "vocab": [
+        {
+          "key": "wave",
+          "tier": "core",
+          "term_en": "wave"
+        },
+        {
+          "key": "tide",
+          "tier": "core",
+          "term_en": "tide"
+        },
+        {
+          "key": "high_tide",
+          "tier": "core",
+          "term_en": "high tide"
+        },
+        {
+          "key": "low_tide",
+          "tier": "core",
+          "term_en": "low tide"
+        },
+        {
+          "key": "wind",
+          "tier": "extra",
+          "term_en": "wind"
+        }
+      ],
+      "cells": [
+        "w1",
+        "w2",
+        "w3",
+        "play",
+        "q1",
+        "q2",
+        "q3",
+        "q4",
+        "q5",
+        "q6"
+      ]
+    },
+    {
+      "n": 4,
+      "file": "04-ran-san-ho.md",
+      "slug": "ran-san-ho",
+      "title_en": "Coral reefs",
+      "key_points": [
+        "Corals are tiny animals called polyps. They live together in huge groups.",
+        "Each polyp builds a stony skeleton around itself. Skeletons pile up into a reef.",
+        "A coral reef is home to many animals. Fish, turtles, shrimp and snails live there."
+      ],
+      "vocab": [
+        {
+          "key": "coral",
+          "tier": "core",
+          "term_en": "coral"
+        },
+        {
+          "key": "reef",
+          "tier": "core",
+          "term_en": "reef"
+        },
+        {
+          "key": "polyp",
+          "tier": "core",
+          "term_en": "polyp"
+        },
+        {
+          "key": "skeleton",
+          "tier": "extra",
+          "term_en": "skeleton"
+        },
+        {
+          "key": "algae",
+          "tier": "extra",
+          "term_en": "algae"
+        }
+      ],
+      "cells": [
+        "w1",
+        "w2",
+        "w3",
+        "play",
+        "q1",
+        "q2",
+        "q3",
+        "q4",
+        "q5",
+        "q6"
+      ]
+    },
+    {
+      "n": 5,
+      "file": "05-bien-sau-toi-tam.md",
+      "slug": "bien-sau-toi-tam",
+      "title_en": "The dark deep sea",
+      "key_points": [
+        "Sunlight reaches only the top of the sea. Deeper water is darker.",
+        "Deep down, the water is very cold and presses hard.",
+        "Many deep sea animals glow to find food."
+      ],
+      "vocab": [
+        {
+          "key": "deep_sea",
+          "tier": "core",
+          "term_en": "deep sea"
+        },
+        {
+          "key": "sunlight",
+          "tier": "core",
+          "term_en": "sunlight"
+        },
+        {
+          "key": "glow",
+          "tier": "core",
+          "term_en": "glow"
+        },
+        {
+          "key": "hatchetfish",
+          "tier": "extra",
+          "term_en": "hatchetfish"
+        },
+        {
+          "key": "seaweed",
+          "tier": "extra",
+          "term_en": "seaweed"
+        }
+      ],
+      "cells": [
+        "w1",
+        "w2",
+        "w3",
+        "play",
+        "q1",
+        "q2",
+        "q3",
+        "q4",
+        "q5",
+        "q6"
+      ]
+    },
+    {
+      "n": 6,
+      "file": "06-ca-voi-va-rua-bien-di-xa.md",
+      "slug": "ca-voi-va-rua-bien-di-xa",
+      "title_en": "Whales and turtles travel far",
+      "key_points": [
+        "Some sea animals swim far each year, then return. They migrate.",
+        "Humpback whales feed in cold seas. They swim to warm seas to have babies.",
+        "Sea turtles live at sea. Mother turtles come to the beach to lay eggs."
+      ],
+      "vocab": [
+        {
+          "key": "migrate",
+          "tier": "core",
+          "term_en": "migrate"
+        },
+        {
+          "key": "journey",
+          "tier": "core",
+          "term_en": "journey"
+        },
+        {
+          "key": "nest",
+          "tier": "core",
+          "term_en": "nest"
+        },
+        {
+          "key": "humpback_whale",
+          "tier": "extra",
+          "term_en": "humpback whale"
+        },
+        {
+          "key": "hatch",
+          "tier": "extra",
+          "term_en": "hatch"
+        }
+      ],
+      "cells": [
+        "w1",
+        "w2",
+        "w3",
+        "play",
+        "q1",
+        "q2",
+        "q3",
+        "q4",
+        "q5",
+        "q6"
+      ]
+    },
+    {
+      "n": 7,
+      "file": "07-bo-bien-va-vung-trieu.md",
+      "slug": "bo-bien-va-vung-trieu",
+      "title_en": "Seashores and tide pools",
+      "key_points": [
+        "Tides cover the rocky shore, then leave it dry.",
+        "Shore animals must survive big waves and drying out.",
+        "Snails shut tight, starfish cling, and crabs hide in cracks."
+      ],
+      "vocab": [
+        {
+          "key": "shore",
+          "tier": "core",
+          "term_en": "shore"
+        },
+        {
+          "key": "tide_pool",
+          "tier": "core",
+          "term_en": "tide pool"
+        },
+        {
+          "key": "shell",
+          "tier": "core",
+          "term_en": "shell"
+        },
+        {
+          "key": "cling",
+          "tier": "core",
+          "term_en": "cling"
+        },
+        {
+          "key": "hermit_crab",
+          "tier": "extra",
+          "term_en": "hermit crab"
+        },
+        {
+          "key": "barnacle",
+          "tier": "extra",
+          "term_en": "barnacle"
+        }
+      ],
+      "cells": [
+        "w1",
+        "w2",
+        "w3",
+        "play",
+        "q1",
+        "q2",
+        "q3",
+        "q4",
+        "q5",
+        "q6"
+      ]
+    },
+    {
+      "n": 8,
+      "file": "08-sinh-vat-phu-du.md",
+      "slug": "sinh-vat-phu-du",
+      "title_en": "Plankton: tiny ocean life",
+      "key_points": [
+        "Plankton are tiny living things that drift with the sea.",
+        "Some are like tiny plants, using sunlight for food. Others are tiny animals.",
+        "Many sea animals eat plankton, even the biggest whale."
+      ],
+      "vocab": [
+        {
+          "key": "plankton",
+          "tier": "core",
+          "term_en": "plankton"
+        },
+        {
+          "key": "drift",
+          "tier": "core",
+          "term_en": "drift"
+        },
+        {
+          "key": "food_chain",
+          "tier": "core",
+          "term_en": "food chain"
+        },
+        {
+          "key": "krill",
+          "tier": "extra",
+          "term_en": "krill"
+        },
+        {
+          "key": "magnify",
+          "tier": "extra",
+          "term_en": "magnify"
+        }
+      ],
+      "cells": [
+        "w1",
+        "w2",
+        "w3",
+        "play",
+        "q1",
+        "q2",
+        "q3",
+        "q4",
+        "q5",
+        "q6"
+      ]
+    }
+  ],
+  "skipped_lessons": [],
+  "cells": [
+    {
+      "lesson": 1,
+      "cell": "w1",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "da-va-dat/vo-trai-dat",
+        "same_topic": false,
+        "lesson_n": null
+      },
+      "misconception": null,
+      "question_en": "The crust under the ocean is thinner than under land.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "The ocean floor is rocky crust, just thinner.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "1·w1",
+      "match": {
+        "key_point": null,
+        "score": 0,
+        "status": "outside",
+        "reason": "ôn chủ đề khác: da-va-dat/vo-trai-dat",
+        "shared": [],
+        "candidates": []
+      }
+    },
+    {
+      "lesson": 1,
+      "cell": "w2",
+      "kind": "warmup",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "be-mat-trai-dat/cac-chau-luc-va-dai-duong",
+        "same_topic": false,
+        "lesson_n": null
+      },
+      "misconception": null,
+      "question_en": "What is an ocean?",
+      "answer_en": [
+        "a huge area of salty water"
+      ],
+      "labels_en": [
+        "a huge area of land",
+        "a huge area of salty water",
+        "a lake of fresh water"
+      ],
+      "explanation_en": "Oceans cover most of Earth's surface.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "1·w2",
+      "match": {
+        "key_point": null,
+        "score": 0,
+        "status": "outside",
+        "reason": "ôn chủ đề khác: be-mat-trai-dat/cac-chau-luc-va-dai-duong",
+        "shared": [],
+        "candidates": []
+      }
+    },
+    {
+      "lesson": 1,
+      "cell": "w3",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "prior_knowledge",
+        "same_topic": false,
+        "lesson_n": null
+      },
+      "misconception": null,
+      "question_en": "An island floats on the sea, like a boat.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "An island is land rising up from the ocean floor.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "1·w3",
+      "match": {
+        "key_point": null,
+        "score": 0,
+        "status": "outside",
+        "reason": "kiến thức nền (recall_from.kind: prior_knowledge)",
+        "shared": [],
+        "candidates": []
+      }
+    },
+    {
+      "lesson": 1,
+      "cell": "play",
+      "kind": "play",
+      "format": "build_tray",
+      "dok": null,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Find the shapes of the ocean floor",
+      "answer_en": [
+        "Shallow shelf",
+        "Deep floor",
+        "Sea mountain",
+        "On dry land"
+      ],
+      "labels_en": [
+        "Shallow shelf",
+        "Deep floor",
+        "Sea mountain",
+        "On dry land",
+        "Sunny sandy shallows",
+        "Mountain on land",
+        "Dark deep floor",
+        "Undersea mountain",
+        "Seagrass in shallow water",
+        "Sandy desert",
+        "Flat, muddy deep floor",
+        "Volcano island"
+      ],
+      "explanation_en": "",
+      "choice_count": 8,
+      "group_count": 4,
+      "cell_id": "1·play",
+      "match": {
+        "key_point": "1.1",
+        "score": 6,
+        "shared": [
+          "land",
+          "ocean",
+          "floor",
+          "shallow",
+          "shelf"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.1",
+            "score": 6
+          },
+          {
+            "key_point": "1.3",
+            "score": 6
+          },
+          {
+            "key_point": "1.2",
+            "score": 4
+          }
+        ],
+        "status": "unsure",
+        "reason": "hoà điểm: 1.1, 1.3"
+      }
+    },
+    {
+      "lesson": 1,
+      "cell": "q1",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which one is on the shallow shelf?",
+      "answer_en": [
+        "seagrass in sunny water"
+      ],
+      "labels_en": [
+        "dark, muddy deep floor",
+        "seagrass in sunny water",
+        "corals on a seamount"
+      ],
+      "explanation_en": "Yes! Seagrass grows where sunlight reaches the floor.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "1·q1",
+      "match": {
+        "key_point": "1.1",
+        "score": 3,
+        "shared": [
+          "shallow",
+          "shelf"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.1",
+            "score": 3
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 1,
+      "cell": "q2",
+      "kind": "quiz",
+      "format": "fill_blank_bank",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Pick the missing word A peak deep under the water is a {1}.",
+      "question_match_en": "A peak deep under the water is a {1}.",
+      "answer_en": [
+        "seamount"
+      ],
+      "labels_en": [
+        "shelf",
+        "seamount",
+        "island"
+      ],
+      "explanation_en": "A seamount's top stays under the water.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "1·q2",
+      "match": {
+        "key_point": "1.2",
+        "score": 2,
+        "shared": [
+          "deep"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.2",
+            "score": 2
+          },
+          {
+            "key_point": "1.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "1.2",
+          "score": 2,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 1,
+      "cell": "q3",
+      "kind": "quiz",
+      "format": "multi_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which ones are mountains?",
+      "answer_en": [
+        "undersea mountain",
+        "volcano island",
+        "mountain on land"
+      ],
+      "labels_en": [
+        "undersea mountain",
+        "sandy shallows",
+        "volcano island",
+        "muddy deep floor",
+        "mountain on land"
+      ],
+      "explanation_en": "Mountains rise on land and from the ocean floor.",
+      "choice_count": 5,
+      "group_count": null,
+      "cell_id": "1·q3",
+      "match": {
+        "key_point": "1.3",
+        "score": 3,
+        "shared": [
+          "mountain",
+          "island"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.3",
+            "score": 3
+          },
+          {
+            "key_point": "1.1",
+            "score": 2
+          },
+          {
+            "key_point": "1.2",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 1.3, 1.1",
+        "hint": {
+          "key_point": "1.3",
+          "score": 6,
+          "sure": true
+        }
+      }
+    },
+    {
+      "lesson": 1,
+      "cell": "q4",
+      "kind": "quiz",
+      "format": "order_sequence",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Put them in order, from the shore out to sea.",
+      "answer_en": [
+        "trench",
+        "shelf",
+        "deep, flat plain"
+      ],
+      "labels_en": [
+        "trench",
+        "shelf",
+        "deep, flat plain"
+      ],
+      "explanation_en": "Yes! Trenches are deeper than the wide, flat plain.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "1·q4",
+      "match": {
+        "key_point": "1.2",
+        "score": 3,
+        "shared": [
+          "deep",
+          "trench"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.2",
+            "score": 3
+          },
+          {
+            "key_point": "1.1",
+            "score": 2
+          },
+          {
+            "key_point": "1.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 1.2, 1.1",
+        "hint": {
+          "key_point": "1.2",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 1,
+      "cell": "q5",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Put the tallest mountain in the deepest trench. Its top would stick out.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "The tallest mountain would be hidden under deep water.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "1·q5",
+      "match": {
+        "key_point": "1.2",
+        "score": 5,
+        "shared": [
+          "trench",
+          "deepest",
+          "tallest",
+          "mountain"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.2",
+            "score": 5
+          },
+          {
+            "key_point": "1.3",
+            "score": 2
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 1,
+      "cell": "q6",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 3,
+      "recall_from": null,
+      "misconception": "ocean_floor_is_flat",
+      "question_en": "Is Na right? The beach is flat sand. So the whole ocean floor is flat, too.",
+      "question_match_en": "The beach is flat sand. So the whole ocean floor is flat, too.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "The ocean floor has shelves, deep trenches and tall mountains.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "1·q6",
+      "match": {
+        "key_point": "1.1",
+        "score": 3,
+        "shared": [
+          "ocean",
+          "floor"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.1",
+            "score": 3
+          },
+          {
+            "key_point": "1.3",
+            "score": 3
+          },
+          {
+            "key_point": "1.2",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "hoà điểm: 1.1, 1.3",
+        "hint": {
+          "key_point": "1.2",
+          "score": 5,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 2,
+      "cell": "w1",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "dai-duong/day-bien-co-gi",
+        "same_topic": true,
+        "lesson_n": 1
+      },
+      "misconception": null,
+      "question_en": "Some seamounts rise above the sea as islands.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Volcano islands are tops of huge undersea mountains.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "2·w1",
+      "match": {
+        "key_point": "1.3",
+        "score": 6,
+        "shared": [
+          "seamount",
+          "ris",
+          "abov",
+          "sea",
+          "island"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.3",
+            "score": 6
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 2,
+      "cell": "w2",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "be-mat-trai-dat/cac-chau-luc-va-dai-duong",
+        "same_topic": false,
+        "lesson_n": null
+      },
+      "misconception": null,
+      "question_en": "Oceans are huge areas of salty water.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Ocean water is salty. Today, we find out why.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "2·w2",
+      "match": {
+        "key_point": null,
+        "score": 0,
+        "status": "outside",
+        "reason": "ôn chủ đề khác: be-mat-trai-dat/cac-chau-luc-va-dai-duong",
+        "shared": [],
+        "candidates": []
+      }
+    },
+    {
+      "lesson": 2,
+      "cell": "w3",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "prior_knowledge",
+        "same_topic": false,
+        "lesson_n": null
+      },
+      "misconception": null,
+      "question_en": "River water is as salty as sea water.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "River water is fresh. Its tiny bit of salt is too little to taste.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "2·w3",
+      "match": {
+        "key_point": null,
+        "score": 0,
+        "status": "outside",
+        "reason": "kiến thức nền (recall_from.kind: prior_knowledge)",
+        "shared": [],
+        "candidates": []
+      }
+    },
+    {
+      "lesson": 2,
+      "cell": "play",
+      "kind": "play",
+      "format": "build_tray",
+      "dok": null,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Follow the salt from rock to sea",
+      "answer_en": [
+        "Rocks",
+        "Rivers",
+        "Sea",
+        "Sea animals"
+      ],
+      "labels_en": [
+        "Rocks",
+        "Rivers",
+        "Sea",
+        "Sea animals",
+        "Rain on rocks",
+        "Whale",
+        "Stream",
+        "Open sea",
+        "Rocky mountains",
+        "School of fish",
+        "Wide river",
+        "Clear sea water"
+      ],
+      "explanation_en": "",
+      "choice_count": 8,
+      "group_count": 4,
+      "cell_id": "2·play",
+      "match": {
+        "key_point": "2.2",
+        "score": 6,
+        "shared": [
+          "rain",
+          "river",
+          "rock",
+          "salt",
+          "sea"
+        ],
+        "candidates": [
+          {
+            "key_point": "2.2",
+            "score": 6
+          },
+          {
+            "key_point": "2.1",
+            "score": 4
+          },
+          {
+            "key_point": "2.3",
+            "score": 3
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 2,
+      "cell": "q1",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which water tastes salty?",
+      "answer_en": [
+        "sea water"
+      ],
+      "labels_en": [
+        "river water",
+        "sea water",
+        "lake water"
+      ],
+      "explanation_en": "Yes! Sea water has salt dissolved in it.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "2·q1",
+      "match": {
+        "key_point": "2.1",
+        "score": 5,
+        "shared": [
+          "sea",
+          "water",
+          "tast",
+          "salty"
+        ],
+        "candidates": [
+          {
+            "key_point": "2.1",
+            "score": 5
+          },
+          {
+            "key_point": "2.3",
+            "score": 3
+          },
+          {
+            "key_point": "2.2",
+            "score": 2
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 2,
+      "cell": "q2",
+      "kind": "quiz",
+      "format": "fill_blank_bank",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Pick the missing word Salt can {1} in water, so you cannot see it.",
+      "question_match_en": "Salt can {1} in water, so you cannot see it.",
+      "answer_en": [
+        "dissolve"
+      ],
+      "labels_en": [
+        "freeze",
+        "dissolve",
+        "burn"
+      ],
+      "explanation_en": "Dissolved salt mixes into the water, too small to see.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "2·q2",
+      "match": {
+        "key_point": "2.1",
+        "score": 4,
+        "shared": [
+          "water",
+          "salt",
+          "dissolv"
+        ],
+        "candidates": [
+          {
+            "key_point": "2.1",
+            "score": 4
+          },
+          {
+            "key_point": "2.2",
+            "score": 2
+          },
+          {
+            "key_point": "2.3",
+            "score": 2
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 2,
+      "cell": "q3",
+      "kind": "quiz",
+      "format": "multi_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which ones bring salt to the sea?",
+      "answer_en": [
+        "stream",
+        "rain"
+      ],
+      "labels_en": [
+        "stream",
+        "whale",
+        "rain",
+        "sunshine",
+        "fish"
+      ],
+      "explanation_en": "Rain and rivers wash a little salt off rocks.",
+      "choice_count": 5,
+      "group_count": null,
+      "cell_id": "2·q3",
+      "match": {
+        "key_point": "2.2",
+        "score": 4,
+        "shared": [
+          "rain",
+          "salt",
+          "sea"
+        ],
+        "candidates": [
+          {
+            "key_point": "2.2",
+            "score": 4
+          },
+          {
+            "key_point": "2.1",
+            "score": 3
+          },
+          {
+            "key_point": "2.3",
+            "score": 3
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 2.2, 2.1",
+        "hint": {
+          "key_point": "2.2",
+          "score": 7,
+          "sure": true
+        }
+      }
+    },
+    {
+      "lesson": 2,
+      "cell": "q4",
+      "kind": "quiz",
+      "format": "order_sequence",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Put the salt's trip in order.",
+      "answer_en": [
+        "river",
+        "sea",
+        "rain on rocks"
+      ],
+      "labels_en": [
+        "river",
+        "sea",
+        "rain on rocks"
+      ],
+      "explanation_en": "Yes! Then the salt stays in the sea.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "2·q4",
+      "match": {
+        "key_point": "2.2",
+        "score": 6,
+        "shared": [
+          "rain",
+          "river",
+          "rock",
+          "salt",
+          "sea"
+        ],
+        "candidates": [
+          {
+            "key_point": "2.2",
+            "score": 6
+          },
+          {
+            "key_point": "2.1",
+            "score": 3
+          },
+          {
+            "key_point": "2.3",
+            "score": 3
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 2,
+      "cell": "q5",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Let river water dry up. A tiny bit of salt stays.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Yes! River water hides a little salt, too little to taste.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "2·q5",
+      "match": {
+        "key_point": "2.1",
+        "score": 3,
+        "shared": [
+          "water",
+          "salt"
+        ],
+        "candidates": [
+          {
+            "key_point": "2.1",
+            "score": 3
+          },
+          {
+            "key_point": "2.2",
+            "score": 3
+          },
+          {
+            "key_point": "2.3",
+            "score": 3
+          }
+        ],
+        "status": "unsure",
+        "reason": "hoà điểm: 2.1, 2.2, 2.3",
+        "hint": {
+          "key_point": "2.1",
+          "score": 4,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 2,
+      "cell": "q6",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 3,
+      "recall_from": null,
+      "misconception": "sea_animals_make_salt",
+      "question_en": "Is Na right? Sea animals live in salty water. They must make the salt.",
+      "question_match_en": "Sea animals live in salty water. They must make the salt.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Sea salt comes from rocks on land, carried by rivers.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "2·q6",
+      "match": {
+        "key_point": "2.1",
+        "score": 5,
+        "shared": [
+          "sea",
+          "water",
+          "salt",
+          "salty"
+        ],
+        "candidates": [
+          {
+            "key_point": "2.1",
+            "score": 5
+          },
+          {
+            "key_point": "2.3",
+            "score": 4
+          },
+          {
+            "key_point": "2.2",
+            "score": 3
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 2.1, 2.3",
+        "hint": {
+          "key_point": "2.1",
+          "score": 5,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 3,
+      "cell": "w1",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "dai-duong/vi-sao-nuoc-bien-man",
+        "same_topic": true,
+        "lesson_n": 2
+      },
+      "misconception": null,
+      "question_en": "Sea salt comes from rocks on land.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Rivers carry it there, a little at a time.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "3·w1",
+      "match": {
+        "key_point": "2.2",
+        "score": 4,
+        "shared": [
+          "rock",
+          "salt",
+          "sea"
+        ],
+        "candidates": [
+          {
+            "key_point": "2.2",
+            "score": 4
+          },
+          {
+            "key_point": "2.1",
+            "score": 3
+          },
+          {
+            "key_point": "2.3",
+            "score": 3
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 2.2, 2.1",
+        "hint": {
+          "key_point": "2.2",
+          "score": 7,
+          "sure": true
+        }
+      }
+    },
+    {
+      "lesson": 3,
+      "cell": "w2",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "he-mat-troi/mat-trang-trang-tron-trang-khuyet",
+        "same_topic": false,
+        "lesson_n": null
+      },
+      "misconception": null,
+      "question_en": "The Moon goes around Earth.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "One trip around Earth takes about a month.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "3·w2",
+      "match": {
+        "key_point": null,
+        "score": 0,
+        "status": "outside",
+        "reason": "ôn chủ đề khác: he-mat-troi/mat-trang-trang-tron-trang-khuyet",
+        "shared": [],
+        "candidates": []
+      }
+    },
+    {
+      "lesson": 3,
+      "cell": "w3",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "thoi-tiet-va-thien-tai/mua-mua-bao",
+        "same_topic": false,
+        "lesson_n": null
+      },
+      "misconception": null,
+      "question_en": "A typhoon brings calm, flat seas.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "A typhoon's strong winds whip up big waves.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "3·w3",
+      "match": {
+        "key_point": null,
+        "score": 0,
+        "status": "outside",
+        "reason": "ôn chủ đề khác: thoi-tiet-va-thien-tai/mua-mua-bao",
+        "shared": [],
+        "candidates": []
+      }
+    },
+    {
+      "lesson": 3,
+      "cell": "play",
+      "kind": "play",
+      "format": "build_tray",
+      "dok": null,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Find waves, high tide and low tide",
+      "answer_en": [
+        "Waves",
+        "High tide",
+        "Low tide",
+        "Not the sea"
+      ],
+      "labels_en": [
+        "Waves",
+        "High tide",
+        "Low tide",
+        "Not the sea",
+        "Breaking wave",
+        "Waterfall",
+        "Water up high",
+        "Seaweedy rocks out of water",
+        "White-topped waves",
+        "Mountain stream",
+        "Wet sea floor",
+        "Sea up to the trees"
+      ],
+      "explanation_en": "",
+      "choice_count": 8,
+      "group_count": 4,
+      "cell_id": "3·play",
+      "match": {
+        "key_point": "3.1",
+        "score": 3,
+        "shared": [
+          "sea",
+          "wav"
+        ],
+        "candidates": [
+          {
+            "key_point": "3.1",
+            "score": 3
+          },
+          {
+            "key_point": "3.2",
+            "score": 3
+          },
+          {
+            "key_point": "3.3",
+            "score": 3
+          }
+        ],
+        "status": "unsure",
+        "reason": "hoà điểm: 3.1, 3.2, 3.3, 1.3"
+      }
+    },
+    {
+      "lesson": 3,
+      "cell": "q1",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "What makes most waves on the sea?",
+      "answer_en": [
+        "the wind"
+      ],
+      "labels_en": [
+        "the Moon",
+        "the wind",
+        "rain"
+      ],
+      "explanation_en": "Yes! Stronger wind makes bigger waves.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "3·q1",
+      "match": {
+        "key_point": "3.1",
+        "score": 5,
+        "shared": [
+          "wind",
+          "sea",
+          "mak",
+          "wav"
+        ],
+        "candidates": [
+          {
+            "key_point": "3.1",
+            "score": 5
+          },
+          {
+            "key_point": "3.3",
+            "score": 3
+          },
+          {
+            "key_point": "3.2",
+            "score": 2
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 3,
+      "cell": "q2",
+      "kind": "quiz",
+      "format": "fill_blank_bank",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Pick the missing word The sea rising and falling each day is the {1}.",
+      "question_match_en": "The sea rising and falling each day is the {1}.",
+      "answer_en": [
+        "tide"
+      ],
+      "labels_en": [
+        "wave",
+        "tide",
+        "wind"
+      ],
+      "explanation_en": "Tides come even on calm days, with no wind.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "3·q2",
+      "match": {
+        "key_point": "3.2",
+        "score": 6,
+        "shared": [
+          "day",
+          "sea",
+          "ris",
+          "fall",
+          "tid"
+        ],
+        "candidates": [
+          {
+            "key_point": "3.2",
+            "score": 6
+          },
+          {
+            "key_point": "3.3",
+            "score": 3
+          },
+          {
+            "key_point": "3.1",
+            "score": 2
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 3,
+      "cell": "q3",
+      "kind": "quiz",
+      "format": "multi_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which ones happen because the Moon pulls on the sea?",
+      "answer_en": [
+        "rocks out at low tide"
+      ],
+      "labels_en": [
+        "breaking wave",
+        "rocks out at low tide",
+        "white-topped waves",
+        "waterfall"
+      ],
+      "explanation_en": "Low tide comes from the Moon's pull, not the wind.",
+      "choice_count": 4,
+      "group_count": null,
+      "cell_id": "3·q3",
+      "match": {
+        "key_point": "3.3",
+        "score": 5,
+        "shared": [
+          "moon",
+          "pull",
+          "sea",
+          "tid"
+        ],
+        "candidates": [
+          {
+            "key_point": "3.3",
+            "score": 5
+          },
+          {
+            "key_point": "3.2",
+            "score": 3
+          },
+          {
+            "key_point": "3.1",
+            "score": 2
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 3,
+      "cell": "q4",
+      "kind": "quiz",
+      "format": "order_sequence",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Put them in order, from weakest wind to strongest.",
+      "answer_en": [
+        "big storm waves",
+        "calm, flat sea",
+        "small waves"
+      ],
+      "labels_en": [
+        "big storm waves",
+        "calm, flat sea",
+        "small waves"
+      ],
+      "explanation_en": "Yes! With no wind, the sea is almost flat.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "3·q4",
+      "match": {
+        "key_point": "3.1",
+        "score": 4,
+        "shared": [
+          "wind",
+          "sea",
+          "wav"
+        ],
+        "candidates": [
+          {
+            "key_point": "3.1",
+            "score": 4
+          },
+          {
+            "key_point": "3.2",
+            "score": 2
+          },
+          {
+            "key_point": "3.3",
+            "score": 2
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 3,
+      "cell": "q5",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "You reach the beach at low tide. What do you see?",
+      "answer_en": [
+        "wet sea floor"
+      ],
+      "labels_en": [
+        "water up high",
+        "wet sea floor",
+        "big storm waves"
+      ],
+      "explanation_en": "Yes! When the sea falls back, the sea floor shows.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "3·q5",
+      "match": {
+        "key_point": "3.2",
+        "score": 3,
+        "shared": [
+          "sea",
+          "tid"
+        ],
+        "candidates": [
+          {
+            "key_point": "3.2",
+            "score": 3
+          },
+          {
+            "key_point": "3.3",
+            "score": 3
+          },
+          {
+            "key_point": "3.1",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "hoà điểm: 3.2, 3.3",
+        "hint": {
+          "key_point": "3.2",
+          "score": 4,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 3,
+      "cell": "q6",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 3,
+      "recall_from": null,
+      "misconception": "tide_made_by_wind",
+      "question_en": "Is Na right? The wind pushes the sea up the beach. That makes high tide.",
+      "question_match_en": "The wind pushes the sea up the beach. That makes high tide.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "The Moon's pull makes tides, even on calm days.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "3·q6",
+      "match": {
+        "key_point": "3.1",
+        "score": 4,
+        "shared": [
+          "wind",
+          "sea",
+          "mak"
+        ],
+        "candidates": [
+          {
+            "key_point": "3.1",
+            "score": 4
+          },
+          {
+            "key_point": "3.3",
+            "score": 4
+          },
+          {
+            "key_point": "3.2",
+            "score": 3
+          }
+        ],
+        "status": "unsure",
+        "reason": "hoà điểm: 3.1, 3.3",
+        "hint": {
+          "key_point": "3.3",
+          "score": 6,
+          "sure": true
+        }
+      }
+    },
+    {
+      "lesson": 4,
+      "cell": "w1",
+      "kind": "warmup",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "dai-duong/song-va-thuy-trieu",
+        "same_topic": true,
+        "lesson_n": 3
+      },
+      "misconception": null,
+      "question_en": "What makes the tide come in each day?",
+      "answer_en": [
+        "the Moon's pull"
+      ],
+      "labels_en": [
+        "the wind",
+        "the Moon's pull",
+        "rain"
+      ],
+      "explanation_en": "The Moon pulls on the sea every day.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "4·w1",
+      "match": {
+        "key_point": "3.3",
+        "score": 5,
+        "shared": [
+          "moon",
+          "pull",
+          "mak",
+          "tid"
+        ],
+        "candidates": [
+          {
+            "key_point": "3.3",
+            "score": 5
+          },
+          {
+            "key_point": "3.2",
+            "score": 3
+          },
+          {
+            "key_point": "3.1",
+            "score": 2
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 4,
+      "cell": "w2",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "he-mat-troi/mat-troi-la-ngoi-sao-gan-ta-nhat",
+        "same_topic": false,
+        "lesson_n": null
+      },
+      "misconception": null,
+      "question_en": "The Sun gives us light and warmth.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Corals need that light and warmth, too.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "4·w2",
+      "match": {
+        "key_point": null,
+        "score": 0,
+        "status": "outside",
+        "reason": "ôn chủ đề khác: he-mat-troi/mat-troi-la-ngoi-sao-gan-ta-nhat",
+        "shared": [],
+        "candidates": []
+      }
+    },
+    {
+      "lesson": 4,
+      "cell": "w3",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "prior_knowledge",
+        "same_topic": false,
+        "lesson_n": null
+      },
+      "misconception": null,
+      "question_en": "Coral reefs are cold and have few fish.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Coral reefs are warm and full of fish.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "4·w3",
+      "match": {
+        "key_point": null,
+        "score": 0,
+        "status": "outside",
+        "reason": "kiến thức nền (recall_from.kind: prior_knowledge)",
+        "shared": [],
+        "candidates": []
+      }
+    },
+    {
+      "lesson": 4,
+      "cell": "play",
+      "kind": "play",
+      "format": "build_tray",
+      "dok": null,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Build a busy coral reef",
+      "answer_en": [
+        "Coral",
+        "Reef fish",
+        "Other reef animals",
+        "Icy places"
+      ],
+      "labels_en": [
+        "Coral",
+        "Reef fish",
+        "Other reef animals",
+        "Icy places",
+        "Branching coral",
+        "Polar bear",
+        "Colourful reef fish",
+        "Sea turtle",
+        "Hard coral",
+        "Parrotfish",
+        "Penguins",
+        "Reef shrimp"
+      ],
+      "explanation_en": "",
+      "choice_count": 8,
+      "group_count": 4,
+      "cell_id": "4·play",
+      "match": {
+        "key_point": "4.3",
+        "score": 7,
+        "shared": [
+          "coral",
+          "reef",
+          "animal",
+          "fish",
+          "turtl",
+          "shrimp"
+        ],
+        "candidates": [
+          {
+            "key_point": "4.3",
+            "score": 7
+          },
+          {
+            "key_point": "4.1",
+            "score": 3
+          },
+          {
+            "key_point": "4.2",
+            "score": 3
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 4,
+      "cell": "q1",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "What is a coral?",
+      "answer_en": [
+        "an animal"
+      ],
+      "labels_en": [
+        "a plant",
+        "an animal",
+        "a rock"
+      ],
+      "explanation_en": "Yes! Each coral is made of tiny animals.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "4·q1",
+      "match": {
+        "key_point": "4.1",
+        "score": 3,
+        "shared": [
+          "coral",
+          "animal"
+        ],
+        "candidates": [
+          {
+            "key_point": "4.1",
+            "score": 3
+          },
+          {
+            "key_point": "4.3",
+            "score": 3
+          }
+        ],
+        "status": "unsure",
+        "reason": "hoà điểm: 4.1, 4.3",
+        "hint": {
+          "key_point": "4.1",
+          "score": 4,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 4,
+      "cell": "q2",
+      "kind": "quiz",
+      "format": "fill_blank_bank",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Pick the missing word One tiny coral animal is called a {1}.",
+      "question_match_en": "One tiny coral animal is called a {1}.",
+      "answer_en": [
+        "polyp"
+      ],
+      "labels_en": [
+        "shell",
+        "polyp",
+        "pebble"
+      ],
+      "explanation_en": "Polyps are tiny, but together they build huge reefs.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "4·q2",
+      "match": {
+        "key_point": "4.1",
+        "score": 6,
+        "shared": [
+          "coral",
+          "tiny",
+          "animal",
+          "call",
+          "polyp"
+        ],
+        "candidates": [
+          {
+            "key_point": "4.1",
+            "score": 6
+          },
+          {
+            "key_point": "4.3",
+            "score": 3
+          },
+          {
+            "key_point": "4.2",
+            "score": 2
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 4,
+      "cell": "q3",
+      "kind": "quiz",
+      "format": "multi_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which ones build the reef?",
+      "answer_en": [
+        "branching coral",
+        "hard coral"
+      ],
+      "labels_en": [
+        "branching coral",
+        "reef fish",
+        "hard coral",
+        "sea turtle"
+      ],
+      "explanation_en": "Corals build the reef from their stony skeletons.",
+      "choice_count": 4,
+      "group_count": null,
+      "cell_id": "4·q3",
+      "match": {
+        "key_point": "4.2",
+        "score": 3,
+        "shared": [
+          "build",
+          "reef"
+        ],
+        "candidates": [
+          {
+            "key_point": "4.2",
+            "score": 3
+          },
+          {
+            "key_point": "4.3",
+            "score": 3
+          },
+          {
+            "key_point": "4.1",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "hoà điểm: 4.2, 4.3",
+        "hint": {
+          "key_point": "4.2",
+          "score": 5,
+          "sure": true
+        }
+      }
+    },
+    {
+      "lesson": 4,
+      "cell": "q4",
+      "kind": "quiz",
+      "format": "order_sequence",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Put them in order, from smallest to biggest.",
+      "answer_en": [
+        "a whole reef",
+        "one polyp",
+        "one coral"
+      ],
+      "labels_en": [
+        "a whole reef",
+        "one polyp",
+        "one coral"
+      ],
+      "explanation_en": "Many polyps make a coral; many corals make a reef.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "4·q4",
+      "match": {
+        "key_point": "4.1",
+        "score": 3,
+        "shared": [
+          "coral",
+          "polyp"
+        ],
+        "candidates": [
+          {
+            "key_point": "4.1",
+            "score": 3
+          },
+          {
+            "key_point": "4.2",
+            "score": 3
+          },
+          {
+            "key_point": "4.3",
+            "score": 3
+          }
+        ],
+        "status": "unsure",
+        "reason": "hoà điểm: 4.1, 4.2, 4.3",
+        "hint": {
+          "key_point": "4.1",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 4,
+      "cell": "q5",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Where would a coral reef most likely grow?",
+      "answer_en": [
+        "warm, sunny sea"
+      ],
+      "labels_en": [
+        "icy sea",
+        "warm, sunny sea",
+        "river"
+      ],
+      "explanation_en": "Reef corals grow best in warm, clear, sunny seas.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "4·q5",
+      "match": {
+        "key_point": "4.3",
+        "score": 3,
+        "shared": [
+          "coral",
+          "reef"
+        ],
+        "candidates": [
+          {
+            "key_point": "4.3",
+            "score": 3
+          },
+          {
+            "key_point": "4.1",
+            "score": 2
+          },
+          {
+            "key_point": "4.2",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 4.3, 4.1",
+        "hint": {
+          "key_point": "4.3",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 4,
+      "cell": "q6",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 3,
+      "recall_from": null,
+      "misconception": "coral_is_a_plant",
+      "question_en": "Is Na right? Coral stays in one place and has branches. So it is a plant.",
+      "question_match_en": "Coral stays in one place and has branches. So it is a plant.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Coral is made of tiny animals that catch food.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "4·q6",
+      "match": {
+        "key_point": "4.1",
+        "score": 2,
+        "shared": [
+          "coral"
+        ],
+        "candidates": [
+          {
+            "key_point": "4.1",
+            "score": 2
+          },
+          {
+            "key_point": "4.3",
+            "score": 2
+          },
+          {
+            "key_point": "2.3",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "4.1",
+          "score": 4,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 5,
+      "cell": "w1",
+      "kind": "warmup",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "dai-duong/ran-san-ho",
+        "same_topic": true,
+        "lesson_n": 4
+      },
+      "misconception": null,
+      "question_en": "Where do coral reefs grow best?",
+      "answer_en": [
+        "warm, shallow sea"
+      ],
+      "labels_en": [
+        "warm, shallow sea",
+        "icy sea",
+        "river"
+      ],
+      "explanation_en": "Reef corals need warm, shallow water with sunshine.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "5·w1",
+      "match": {
+        "key_point": "4.3",
+        "score": 3,
+        "shared": [
+          "coral",
+          "reef"
+        ],
+        "candidates": [
+          {
+            "key_point": "4.3",
+            "score": 3
+          },
+          {
+            "key_point": "4.1",
+            "score": 2
+          },
+          {
+            "key_point": "4.2",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 4.3, 4.1",
+        "hint": {
+          "key_point": "4.3",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 5,
+      "cell": "w2",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "he-mat-troi/mat-trang-trang-tron-trang-khuyet",
+        "same_topic": false,
+        "lesson_n": null
+      },
+      "misconception": null,
+      "question_en": "The Moon makes its own light.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "The Moon only shines with light from the Sun.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "5·w2",
+      "match": {
+        "key_point": null,
+        "score": 0,
+        "status": "outside",
+        "reason": "ôn chủ đề khác: he-mat-troi/mat-trang-trang-tron-trang-khuyet",
+        "shared": [],
+        "candidates": []
+      }
+    },
+    {
+      "lesson": 5,
+      "cell": "w3",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "nao-bo-va-giac-quan/giac-quan-cua-con-vat",
+        "same_topic": false,
+        "lesson_n": null
+      },
+      "misconception": null,
+      "question_en": "Owls see well when there is very little light.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Big eyes help owls see in dim light.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "5·w3",
+      "match": {
+        "key_point": null,
+        "score": 0,
+        "status": "outside",
+        "reason": "ôn chủ đề khác: nao-bo-va-giac-quan/giac-quan-cua-con-vat",
+        "shared": [],
+        "candidates": []
+      }
+    },
+    {
+      "lesson": 5,
+      "cell": "play",
+      "kind": "play",
+      "format": "build_tray",
+      "dok": null,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Find three things in the deep sea",
+      "answer_en": [
+        "Makes its own light",
+        "Soft body, cold water",
+        "Food from above",
+        "Needs sunlight"
+      ],
+      "labels_en": [
+        "Makes its own light",
+        "Soft body, cold water",
+        "Food from above",
+        "Needs sunlight",
+        "Tall seaweed",
+        "Glowing hatchetfish",
+        "Seagrass meadow",
+        "Soft, pale octopus",
+        "Tiny bits sinking like snow",
+        "Sunny coral reef",
+        "Jellyfish glowing blue",
+        "Sea cucumber on deep mud"
+      ],
+      "explanation_en": "",
+      "choice_count": 8,
+      "group_count": 4,
+      "cell_id": "5·play",
+      "match": {
+        "key_point": "5.3",
+        "score": 6,
+        "shared": [
+          "deep",
+          "sea",
+          "glow",
+          "find",
+          "food"
+        ],
+        "candidates": [
+          {
+            "key_point": "5.3",
+            "score": 6
+          },
+          {
+            "key_point": "5.1",
+            "score": 4
+          },
+          {
+            "key_point": "5.2",
+            "score": 4
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 5,
+      "cell": "q1",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "What is the water like deep down?",
+      "answer_en": [
+        "cold and dark"
+      ],
+      "labels_en": [
+        "warm and sunny",
+        "cold and dark",
+        "full of seaweed"
+      ],
+      "explanation_en": "Far from the sunlight, deep water is dark and cold.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "5·q1",
+      "match": {
+        "key_point": "5.2",
+        "score": 5,
+        "shared": [
+          "deep",
+          "down",
+          "water",
+          "cold"
+        ],
+        "candidates": [
+          {
+            "key_point": "5.2",
+            "score": 5
+          },
+          {
+            "key_point": "5.1",
+            "score": 2
+          },
+          {
+            "key_point": "5.3",
+            "score": 2
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 5,
+      "cell": "q2",
+      "kind": "quiz",
+      "format": "fill_blank_bank",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Pick the missing word The {1} is cold, dark and far below the waves.",
+      "question_match_en": "The {1} is cold, dark and far below the waves.",
+      "answer_en": [
+        "deep sea"
+      ],
+      "labels_en": [
+        "coral reef",
+        "deep sea",
+        "beach"
+      ],
+      "explanation_en": "Every ocean has a deep sea.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "5·q2",
+      "match": {
+        "key_point": "5.2",
+        "score": 3,
+        "shared": [
+          "deep",
+          "cold"
+        ],
+        "candidates": [
+          {
+            "key_point": "5.2",
+            "score": 3
+          },
+          {
+            "key_point": "5.3",
+            "score": 3
+          },
+          {
+            "key_point": "5.1",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "hoà điểm: 5.2, 5.3",
+        "hint": {
+          "key_point": "5.2",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 5,
+      "cell": "q3",
+      "kind": "quiz",
+      "format": "multi_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which ones make their own light?",
+      "answer_en": [
+        "hatchetfish",
+        "deep sea jellyfish"
+      ],
+      "labels_en": [
+        "hatchetfish",
+        "the Moon",
+        "deep sea jellyfish",
+        "shiny silver fish"
+      ],
+      "explanation_en": "Both animals make light inside their own bodies.",
+      "choice_count": 4,
+      "group_count": null,
+      "cell_id": "5·q3",
+      "match": {
+        "key_point": "5.3",
+        "score": 3,
+        "shared": [
+          "deep",
+          "sea"
+        ],
+        "candidates": [
+          {
+            "key_point": "5.3",
+            "score": 3
+          },
+          {
+            "key_point": "5.1",
+            "score": 2
+          },
+          {
+            "key_point": "5.2",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 5.3, 5.1",
+        "hint": {
+          "key_point": "5.3",
+          "score": 4,
+          "sure": true
+        }
+      }
+    },
+    {
+      "lesson": 5,
+      "cell": "q4",
+      "kind": "quiz",
+      "format": "order_sequence",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Put the water in order, from the top down.",
+      "answer_en": [
+        "dark water with a glowing animal",
+        "bright blue water with sunbeams",
+        "dim, dark blue water"
+      ],
+      "labels_en": [
+        "dark water with a glowing animal",
+        "bright blue water with sunbeams",
+        "dim, dark blue water"
+      ],
+      "explanation_en": "The deeper the water, the less sunlight gets in.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "5·q4",
+      "match": {
+        "key_point": "5.1",
+        "score": 3,
+        "shared": [
+          "top",
+          "water"
+        ],
+        "candidates": [
+          {
+            "key_point": "5.1",
+            "score": 3
+          },
+          {
+            "key_point": "5.2",
+            "score": 3
+          },
+          {
+            "key_point": "5.3",
+            "score": 3
+          }
+        ],
+        "status": "unsure",
+        "reason": "hoà điểm: 5.1, 5.2, 5.3",
+        "hint": {
+          "key_point": "5.1",
+          "score": 5,
+          "sure": true
+        }
+      }
+    },
+    {
+      "lesson": 5,
+      "cell": "q5",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which animal eats food that falls from above?",
+      "answer_en": [
+        "sea cucumber on deep mud"
+      ],
+      "labels_en": [
+        "turtle eating seagrass",
+        "sea cucumber on deep mud",
+        "clownfish"
+      ],
+      "explanation_en": "On the deep floor, sea cucumbers eat what sinks down.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "5·q5",
+      "match": {
+        "key_point": "5.3",
+        "score": 5,
+        "shared": [
+          "deep",
+          "sea",
+          "animal",
+          "food"
+        ],
+        "candidates": [
+          {
+            "key_point": "5.3",
+            "score": 5
+          },
+          {
+            "key_point": "5.1",
+            "score": 2
+          },
+          {
+            "key_point": "5.2",
+            "score": 2
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 5,
+      "cell": "q6",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 3,
+      "recall_from": null,
+      "misconception": "plants_grow_in_deep_sea",
+      "question_en": "Is Na right? Plants love water. So the deep sea must be full of plants.",
+      "question_match_en": "Plants love water. So the deep sea must be full of plants.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "With no sunlight, plants and algae cannot grow there.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "5·q6",
+      "match": {
+        "key_point": "5.1",
+        "score": 3,
+        "shared": [
+          "sea",
+          "water"
+        ],
+        "candidates": [
+          {
+            "key_point": "5.1",
+            "score": 3
+          },
+          {
+            "key_point": "5.2",
+            "score": 3
+          },
+          {
+            "key_point": "5.3",
+            "score": 3
+          }
+        ],
+        "status": "unsure",
+        "reason": "hoà điểm: 5.1, 5.2, 5.3",
+        "hint": {
+          "key_point": "5.1",
+          "score": 4,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 6,
+      "cell": "w1",
+      "kind": "warmup",
+      "format": "fill_blank_bank",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "dai-duong/bien-sau-toi-tam",
+        "same_topic": true,
+        "lesson_n": 5
+      },
+      "misconception": null,
+      "question_en": "Pick the missing word No plants grow in the deep sea. There is no {1}.",
+      "question_match_en": "No plants grow in the deep sea. There is no {1}.",
+      "answer_en": [
+        "sunlight"
+      ],
+      "labels_en": [
+        "sand",
+        "sunlight",
+        "salt"
+      ],
+      "explanation_en": "Deep sea animals eat food that sinks from above.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "6·w1",
+      "match": {
+        "key_point": "5.1",
+        "score": 3,
+        "shared": [
+          "sunlight",
+          "sea"
+        ],
+        "candidates": [
+          {
+            "key_point": "5.1",
+            "score": 3
+          },
+          {
+            "key_point": "5.3",
+            "score": 3
+          },
+          {
+            "key_point": "5.2",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "hoà điểm: 5.1, 5.3",
+        "hint": {
+          "key_point": "5.3",
+          "score": 5,
+          "sure": true
+        }
+      }
+    },
+    {
+      "lesson": 6,
+      "cell": "w2",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "ho-hap/moi-loai-tho-mot-kieu",
+        "same_topic": false,
+        "lesson_n": null
+      },
+      "misconception": null,
+      "question_en": "A whale comes up to breathe air.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Whales breathe with lungs, so they need air.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "6·w2",
+      "match": {
+        "key_point": null,
+        "score": 0,
+        "status": "outside",
+        "reason": "ôn chủ đề khác: ho-hap/moi-loai-tho-mot-kieu",
+        "shared": [],
+        "candidates": []
+      }
+    },
+    {
+      "lesson": 6,
+      "cell": "w3",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "dai-duong/day-bien-co-gi",
+        "same_topic": true,
+        "lesson_n": 1
+      },
+      "misconception": null,
+      "question_en": "The deepest sea is deeper than the tallest mountain.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "The tallest mountain would fit inside the deepest trench.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "6·w3",
+      "match": {
+        "key_point": "1.2",
+        "score": 4,
+        "shared": [
+          "deepest",
+          "tallest",
+          "mountain"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.2",
+            "score": 4
+          },
+          {
+            "key_point": "1.3",
+            "score": 3
+          },
+          {
+            "key_point": "5.1",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 1.2, 1.3",
+        "hint": {
+          "key_point": "1.2",
+          "score": 5,
+          "sure": true
+        }
+      }
+    },
+    {
+      "lesson": 6,
+      "cell": "play",
+      "kind": "play",
+      "format": "build_tray",
+      "dok": null,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Find three places on their journeys",
+      "answer_en": [
+        "Cold sea for food",
+        "Warm sea for babies",
+        "Beach for turtle eggs",
+        "Not on their journey"
+      ],
+      "labels_en": [
+        "Cold sea for food",
+        "Warm sea for babies",
+        "Beach for turtle eggs",
+        "Not on their journey",
+        "Sand dunes in a desert",
+        "Whale tail in cold water",
+        "Eggs in a sandy nest",
+        "Icy sea",
+        "Small pond",
+        "Mother and baby whale",
+        "Turtle tracks on a beach"
+      ],
+      "explanation_en": "",
+      "choice_count": 7,
+      "group_count": 4,
+      "cell_id": "6·play",
+      "match": {
+        "key_point": "6.2",
+        "score": 6,
+        "shared": [
+          "whal",
+          "cold",
+          "sea",
+          "warm",
+          "baby"
+        ],
+        "candidates": [
+          {
+            "key_point": "6.2",
+            "score": 6
+          },
+          {
+            "key_point": "6.3",
+            "score": 6
+          },
+          {
+            "key_point": "5.3",
+            "score": 3
+          }
+        ],
+        "status": "unsure",
+        "reason": "hoà điểm: 6.2, 6.3"
+      }
+    },
+    {
+      "lesson": 6,
+      "cell": "q1",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Why do humpback whales swim to warm seas?",
+      "answer_en": [
+        "to have babies"
+      ],
+      "labels_en": [
+        "to find food",
+        "to have babies",
+        "to lay eggs"
+      ],
+      "explanation_en": "Calves are born and grow strong in warm water.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "6·q1",
+      "match": {
+        "key_point": "6.2",
+        "score": 7,
+        "shared": [
+          "humpback",
+          "whal",
+          "sea",
+          "swim",
+          "warm",
+          "baby"
+        ],
+        "candidates": [
+          {
+            "key_point": "6.2",
+            "score": 7
+          },
+          {
+            "key_point": "6.1",
+            "score": 3
+          },
+          {
+            "key_point": "6.3",
+            "score": 2
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 6,
+      "cell": "q2",
+      "kind": "quiz",
+      "format": "fill_blank_bank",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Pick the missing word A mother turtle lays her eggs in a {1}.",
+      "question_match_en": "A mother turtle lays her eggs in a {1}.",
+      "answer_en": [
+        "nest"
+      ],
+      "labels_en": [
+        "wave",
+        "nest",
+        "cave"
+      ],
+      "explanation_en": "She covers the nest with sand, then returns to sea.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "6·q2",
+      "match": {
+        "key_point": "6.3",
+        "score": 5,
+        "shared": [
+          "turtl",
+          "mother",
+          "lay",
+          "egg"
+        ],
+        "candidates": [
+          {
+            "key_point": "6.3",
+            "score": 5
+          },
+          {
+            "key_point": "4.3",
+            "score": 1
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 6,
+      "cell": "q3",
+      "kind": "quiz",
+      "format": "multi_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which one comes onto the beach only to lay eggs?",
+      "answer_en": [
+        "sea turtle"
+      ],
+      "labels_en": [
+        "beach crab",
+        "sea turtle",
+        "dolphin"
+      ],
+      "explanation_en": "Only mother sea turtles come onto beaches, to nest.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "6·q3",
+      "match": {
+        "key_point": "6.3",
+        "score": 7,
+        "shared": [
+          "sea",
+          "turtl",
+          "com",
+          "beach",
+          "lay",
+          "egg"
+        ],
+        "candidates": [
+          {
+            "key_point": "6.3",
+            "score": 7
+          },
+          {
+            "key_point": "6.1",
+            "score": 2
+          },
+          {
+            "key_point": "6.2",
+            "score": 2
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 6,
+      "cell": "q4",
+      "kind": "quiz",
+      "format": "order_sequence",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Put the sea turtle's story in order.",
+      "answer_en": [
+        "babies hatching",
+        "mother comes up the beach",
+        "babies crawl to the sea",
+        "eggs in a nest"
+      ],
+      "labels_en": [
+        "babies hatching",
+        "mother comes up the beach",
+        "babies crawl to the sea",
+        "eggs in a nest"
+      ],
+      "explanation_en": "The babies swim off. Years later, mothers return.",
+      "choice_count": 4,
+      "group_count": null,
+      "cell_id": "6·q4",
+      "match": {
+        "key_point": "6.3",
+        "score": 7,
+        "shared": [
+          "sea",
+          "turtl",
+          "mother",
+          "com",
+          "beach",
+          "egg"
+        ],
+        "candidates": [
+          {
+            "key_point": "6.3",
+            "score": 7
+          },
+          {
+            "key_point": "6.2",
+            "score": 3
+          },
+          {
+            "key_point": "6.1",
+            "score": 2
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 6,
+      "cell": "q5",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "A turtle hatched on this beach. Years later, where will she nest?",
+      "answer_en": [
+        "a beach near here"
+      ],
+      "labels_en": [
+        "far out at sea",
+        "a beach near here",
+        "by a river"
+      ],
+      "explanation_en": "Mothers often nest near the beach where they hatched.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "6·q5",
+      "match": {
+        "key_point": "6.3",
+        "score": 3,
+        "shared": [
+          "turtl",
+          "beach"
+        ],
+        "candidates": [
+          {
+            "key_point": "6.3",
+            "score": 3
+          },
+          {
+            "key_point": "6.1",
+            "score": 2
+          },
+          {
+            "key_point": "1.1",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 6.3, 6.1",
+        "hint": {
+          "key_point": "6.3",
+          "score": 4,
+          "sure": true
+        }
+      }
+    },
+    {
+      "lesson": 6,
+      "cell": "q6",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 3,
+      "recall_from": null,
+      "misconception": "sea_turtles_live_on_beach",
+      "question_en": "Is Na right? I saw sea turtles on the beach. They must live there.",
+      "question_match_en": "I saw sea turtles on the beach. They must live there.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Sea turtles live at sea. Mothers come ashore to lay eggs.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "6·q6",
+      "match": {
+        "key_point": "6.3",
+        "score": 5,
+        "shared": [
+          "sea",
+          "turtl",
+          "liv",
+          "beach"
+        ],
+        "candidates": [
+          {
+            "key_point": "6.3",
+            "score": 5
+          },
+          {
+            "key_point": "6.1",
+            "score": 2
+          },
+          {
+            "key_point": "6.2",
+            "score": 2
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 7,
+      "cell": "w1",
+      "kind": "warmup",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "dai-duong/ca-voi-va-rua-bien-di-xa",
+        "same_topic": true,
+        "lesson_n": 6
+      },
+      "misconception": null,
+      "question_en": "Where do mother sea turtles lay their eggs?",
+      "answer_en": [
+        "sandy beach"
+      ],
+      "labels_en": [
+        "deep sea",
+        "sandy beach",
+        "coral reef"
+      ],
+      "explanation_en": "Mothers dig nests in the sand, then return to sea.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "7·w1",
+      "match": {
+        "key_point": "6.3",
+        "score": 7,
+        "shared": [
+          "sea",
+          "turtl",
+          "mother",
+          "beach",
+          "lay",
+          "egg"
+        ],
+        "candidates": [
+          {
+            "key_point": "6.3",
+            "score": 7
+          },
+          {
+            "key_point": "6.1",
+            "score": 2
+          },
+          {
+            "key_point": "6.2",
+            "score": 2
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 7,
+      "cell": "w2",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "dai-duong/vi-sao-nuoc-bien-man",
+        "same_topic": true,
+        "lesson_n": 2
+      },
+      "misconception": null,
+      "question_en": "When sea water dries on a rock, salt is left.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "The water dries up, but the salt stays.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "7·w2",
+      "match": {
+        "key_point": "2.1",
+        "score": 4,
+        "shared": [
+          "sea",
+          "water",
+          "salt"
+        ],
+        "candidates": [
+          {
+            "key_point": "2.1",
+            "score": 4
+          },
+          {
+            "key_point": "2.2",
+            "score": 4
+          },
+          {
+            "key_point": "2.3",
+            "score": 3
+          }
+        ],
+        "status": "unsure",
+        "reason": "hoà điểm: 2.1, 2.2",
+        "hint": {
+          "key_point": "2.1",
+          "score": 4,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 7,
+      "cell": "w3",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "da-va-dat/da-bi-bao-mon-theo-thoi-gian",
+        "same_topic": false,
+        "lesson_n": null
+      },
+      "misconception": null,
+      "question_en": "Waves slowly wear away rocks on the shore.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Over many years, waves break rock into pebbles and sand.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "7·w3",
+      "match": {
+        "key_point": null,
+        "score": 0,
+        "status": "outside",
+        "reason": "ôn chủ đề khác: da-va-dat/da-bi-bao-mon-theo-thoi-gian",
+        "shared": [],
+        "candidates": []
+      }
+    },
+    {
+      "lesson": 7,
+      "cell": "play",
+      "kind": "play",
+      "format": "build_tray",
+      "dok": null,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Find three tide pool animals, each with its own trick",
+      "answer_en": [
+        "Shuts tight",
+        "Clings on",
+        "Hides away",
+        "Lives in fresh water"
+      ],
+      "labels_en": [
+        "Shuts tight",
+        "Clings on",
+        "Hides away",
+        "Lives in fresh water",
+        "Crab in a crack",
+        "Carp",
+        "Starfish on a rock",
+        "Mussels shut tight",
+        "Hermit crab in its shell",
+        "Tadpoles",
+        "Snail with its door shut",
+        "Barnacles on a rock"
+      ],
+      "explanation_en": "",
+      "choice_count": 8,
+      "group_count": 4,
+      "cell_id": "7·play",
+      "match": {
+        "key_point": "7.3",
+        "score": 9,
+        "shared": [
+          "snail",
+          "shut",
+          "tight",
+          "starfish",
+          "cling",
+          "crab",
+          "hid",
+          "crack"
+        ],
+        "candidates": [
+          {
+            "key_point": "7.3",
+            "score": 9
+          },
+          {
+            "key_point": "4.3",
+            "score": 3
+          },
+          {
+            "key_point": "7.1",
+            "score": 2
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 7,
+      "cell": "q1",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "What does a starfish do when big waves crash?",
+      "answer_en": [
+        "clings to the rock"
+      ],
+      "labels_en": [
+        "swims away",
+        "clings to the rock",
+        "floats on the waves"
+      ],
+      "explanation_en": "Its tiny feet grip the rock like suckers.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "7·q1",
+      "match": {
+        "key_point": "7.2",
+        "score": 3,
+        "shared": [
+          "big",
+          "wav"
+        ],
+        "candidates": [
+          {
+            "key_point": "7.2",
+            "score": 3
+          },
+          {
+            "key_point": "7.3",
+            "score": 3
+          },
+          {
+            "key_point": "2.2",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "hoà điểm: 7.2, 7.3",
+        "hint": {
+          "key_point": "7.2",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 7,
+      "cell": "q2",
+      "kind": "quiz",
+      "format": "fill_blank_bank",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Pick the missing word At low tide, a snail hides inside its {1}.",
+      "question_match_en": "At low tide, a snail hides inside its {1}.",
+      "answer_en": [
+        "shell"
+      ],
+      "labels_en": [
+        "nest",
+        "shell",
+        "fin"
+      ],
+      "explanation_en": "It shuts the door of its shell to stay wet.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "7·q2",
+      "match": {
+        "key_point": "7.3",
+        "score": 3,
+        "shared": [
+          "snail",
+          "hid"
+        ],
+        "candidates": [
+          {
+            "key_point": "7.3",
+            "score": 3
+          },
+          {
+            "key_point": "7.1",
+            "score": 2
+          },
+          {
+            "key_point": "3.2",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 7.3, 7.1",
+        "hint": {
+          "key_point": "7.3",
+          "score": 4,
+          "sure": true
+        }
+      }
+    },
+    {
+      "lesson": 7,
+      "cell": "q3",
+      "kind": "quiz",
+      "format": "multi_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which ones could you find in a tide pool?",
+      "answer_en": [
+        "starfish",
+        "sea anemone",
+        "hermit crab"
+      ],
+      "labels_en": [
+        "starfish",
+        "Dumbo octopus",
+        "sea anemone",
+        "hermit crab"
+      ],
+      "explanation_en": "Starfish, anemones and hermit crabs all live in tide pools.",
+      "choice_count": 4,
+      "group_count": null,
+      "cell_id": "7·q3",
+      "match": {
+        "key_point": "7.3",
+        "score": 3,
+        "shared": [
+          "starfish",
+          "crab"
+        ],
+        "candidates": [
+          {
+            "key_point": "7.3",
+            "score": 3
+          },
+          {
+            "key_point": "7.1",
+            "score": 2
+          },
+          {
+            "key_point": "3.2",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 7.3, 7.1",
+        "hint": {
+          "key_point": "7.3",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 7,
+      "cell": "q4",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "The tide is out and the sun is hot. Where would a crab hide?",
+      "answer_en": [
+        "in a shady crack"
+      ],
+      "labels_en": [
+        "on top of a dry rock",
+        "in a shady crack",
+        "on open, dry sand"
+      ],
+      "explanation_en": "Cracks stay cool and wet, and hide it from birds.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "7·q4",
+      "match": {
+        "key_point": "7.3",
+        "score": 4,
+        "shared": [
+          "crab",
+          "hid",
+          "crack"
+        ],
+        "candidates": [
+          {
+            "key_point": "7.3",
+            "score": 4
+          },
+          {
+            "key_point": "7.1",
+            "score": 2
+          },
+          {
+            "key_point": "3.2",
+            "score": 1
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 7,
+      "cell": "q5",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which animal shuts itself inside its shell to stay wet?",
+      "answer_en": [
+        "sea snail"
+      ],
+      "labels_en": [
+        "crab",
+        "sea snail",
+        "starfish"
+      ],
+      "explanation_en": "A snail shuts its door and keeps water inside.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "7·q5",
+      "match": {
+        "key_point": "7.3",
+        "score": 3,
+        "shared": [
+          "snail",
+          "shut"
+        ],
+        "candidates": [
+          {
+            "key_point": "7.3",
+            "score": 3
+          },
+          {
+            "key_point": "7.2",
+            "score": 2
+          },
+          {
+            "key_point": "2.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 7.3, 7.2",
+        "hint": {
+          "key_point": "7.3",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 7,
+      "cell": "q6",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 3,
+      "recall_from": null,
+      "misconception": "tide_pool_animals_are_stuck",
+      "question_en": "Is Na right? These animals are not lost. The pool is their home.",
+      "question_match_en": "These animals are not lost. The pool is their home.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "A tide pool is their home. The sea comes back.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "7·q6",
+      "match": {
+        "key_point": "7.2",
+        "score": 2,
+        "shared": [
+          "animal"
+        ],
+        "candidates": [
+          {
+            "key_point": "7.2",
+            "score": 2
+          },
+          {
+            "key_point": "4.3",
+            "score": 2
+          },
+          {
+            "key_point": "4.1",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "7.1",
+          "score": 2,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 8,
+      "cell": "w1",
+      "kind": "warmup",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "dai-duong/bo-bien-va-vung-trieu",
+        "same_topic": true,
+        "lesson_n": 7
+      },
+      "misconception": null,
+      "question_en": "Which animal moves into empty shells as it grows?",
+      "answer_en": [
+        "hermit crab"
+      ],
+      "labels_en": [
+        "starfish",
+        "hermit crab",
+        "barnacles"
+      ],
+      "explanation_en": "A hermit crab needs a bigger shell as it grows.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "8·w1",
+      "match": {
+        "key_point": "7.2",
+        "score": 2,
+        "shared": [
+          "animal"
+        ],
+        "candidates": [
+          {
+            "key_point": "7.2",
+            "score": 2
+          },
+          {
+            "key_point": "7.3",
+            "score": 2
+          },
+          {
+            "key_point": "4.1",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "7.2",
+          "score": 2,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 8,
+      "cell": "w2",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "dai-duong/day-bien-co-gi",
+        "same_topic": true,
+        "lesson_n": 1
+      },
+      "misconception": null,
+      "question_en": "The ocean floor has deep trenches and tall mountains.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "It has wide plains, deep trenches and undersea mountains.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "8·w2",
+      "match": {
+        "key_point": "1.2",
+        "score": 5,
+        "shared": [
+          "floor",
+          "deep",
+          "trench",
+          "mountain"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.2",
+            "score": 5
+          },
+          {
+            "key_point": "1.3",
+            "score": 4
+          },
+          {
+            "key_point": "1.1",
+            "score": 3
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 1.2, 1.3",
+        "hint": {
+          "key_point": "1.2",
+          "score": 5,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 8,
+      "cell": "w3",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "dai-duong/ran-san-ho",
+        "same_topic": true,
+        "lesson_n": 4
+      },
+      "misconception": null,
+      "question_en": "Coral is a plant that grows on rocks.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Coral is made of tiny animals that catch food.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "8·w3",
+      "match": {
+        "key_point": "4.1",
+        "score": 2,
+        "shared": [
+          "coral"
+        ],
+        "candidates": [
+          {
+            "key_point": "4.1",
+            "score": 2
+          },
+          {
+            "key_point": "4.3",
+            "score": 2
+          },
+          {
+            "key_point": "2.2",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "4.1",
+          "score": 4,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 8,
+      "cell": "play",
+      "kind": "play",
+      "format": "build_tray",
+      "dok": null,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Find three parts of one sea food chain",
+      "answer_en": [
+        "Uses sunlight",
+        "Tiny animal drifter",
+        "Eats plankton",
+        "Lives on land"
+      ],
+      "labels_en": [
+        "Uses sunlight",
+        "Tiny animal drifter",
+        "Eats plankton",
+        "Lives on land",
+        "Humpback whales",
+        "Glassy plankton like tiny plants",
+        "Grass in a field",
+        "Krill",
+        "Tiny animal plankton",
+        "Grasshopper",
+        "Green plankton like tiny plants",
+        "Small silver fish"
+      ],
+      "explanation_en": "",
+      "choice_count": 8,
+      "group_count": 4,
+      "cell_id": "8·play",
+      "match": {
+        "key_point": "8.2",
+        "score": 6,
+        "shared": [
+          "tiny",
+          "plant",
+          "sunlight",
+          "food",
+          "animal"
+        ],
+        "candidates": [
+          {
+            "key_point": "8.2",
+            "score": 6
+          },
+          {
+            "key_point": "8.3",
+            "score": 6
+          },
+          {
+            "key_point": "8.1",
+            "score": 5
+          }
+        ],
+        "status": "unsure",
+        "reason": "hoà điểm: 8.2, 8.3"
+      }
+    },
+    {
+      "lesson": 8,
+      "cell": "q1",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "What are plankton?",
+      "answer_en": [
+        "tiny living drifters"
+      ],
+      "labels_en": [
+        "grains of sand",
+        "tiny living drifters",
+        "air bubbles"
+      ],
+      "explanation_en": "Plankton are alive. They drift wherever the water goes.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "8·q1",
+      "match": {
+        "key_point": "8.1",
+        "score": 4,
+        "shared": [
+          "plankton",
+          "tiny",
+          "liv"
+        ],
+        "candidates": [
+          {
+            "key_point": "8.1",
+            "score": 4
+          },
+          {
+            "key_point": "8.2",
+            "score": 2
+          },
+          {
+            "key_point": "8.3",
+            "score": 2
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 8,
+      "cell": "q2",
+      "kind": "quiz",
+      "format": "fill_blank_bank",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Pick the missing word Plankton cannot swim far. They {1} with the water.",
+      "question_match_en": "Plankton cannot swim far. They {1} with the water.",
+      "answer_en": [
+        "drift"
+      ],
+      "labels_en": [
+        "fly",
+        "drift",
+        "dig"
+      ],
+      "explanation_en": "Waves and currents carry plankton all over the ocean.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "8·q2",
+      "match": {
+        "key_point": "8.1",
+        "score": 3,
+        "shared": [
+          "plankton",
+          "drift"
+        ],
+        "candidates": [
+          {
+            "key_point": "8.1",
+            "score": 3
+          },
+          {
+            "key_point": "8.3",
+            "score": 2
+          },
+          {
+            "key_point": "6.1",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 8.1, 8.3",
+        "hint": {
+          "key_point": "8.1",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 8,
+      "cell": "q3",
+      "kind": "quiz",
+      "format": "multi_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which ones eat plankton?",
+      "answer_en": [
+        "humpback whales",
+        "barnacles",
+        "small silver fish"
+      ],
+      "labels_en": [
+        "humpback whales",
+        "seagrass",
+        "barnacles",
+        "small silver fish"
+      ],
+      "explanation_en": "Whales gulp plankton. Fish and barnacles catch it, too.",
+      "choice_count": 4,
+      "group_count": null,
+      "cell_id": "8·q3",
+      "match": {
+        "key_point": "8.3",
+        "score": 4,
+        "shared": [
+          "eat",
+          "plankton",
+          "whal"
+        ],
+        "candidates": [
+          {
+            "key_point": "8.3",
+            "score": 4
+          },
+          {
+            "key_point": "8.1",
+            "score": 2
+          },
+          {
+            "key_point": "6.2",
+            "score": 2
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 8,
+      "cell": "q4",
+      "kind": "quiz",
+      "format": "order_sequence",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Put this sea food chain in order.",
+      "answer_en": [
+        "small fish",
+        "big tuna",
+        "plankton like tiny plants",
+        "krill"
+      ],
+      "labels_en": [
+        "small fish",
+        "big tuna",
+        "plankton like tiny plants",
+        "krill"
+      ],
+      "explanation_en": "Every animal here needs the plankton at the start.",
+      "choice_count": 4,
+      "group_count": null,
+      "cell_id": "8·q4",
+      "match": {
+        "key_point": "8.1",
+        "score": 4,
+        "shared": [
+          "plankton",
+          "tiny",
+          "sea"
+        ],
+        "candidates": [
+          {
+            "key_point": "8.1",
+            "score": 4
+          },
+          {
+            "key_point": "8.2",
+            "score": 4
+          },
+          {
+            "key_point": "8.3",
+            "score": 3
+          }
+        ],
+        "status": "unsure",
+        "reason": "hoà điểm: 8.1, 8.2",
+        "hint": {
+          "key_point": "8.2",
+          "score": 5,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 8,
+      "cell": "q5",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Where do plankton like tiny plants grow best?",
+      "answer_en": [
+        "sunny top water"
+      ],
+      "labels_en": [
+        "dark, deep ocean floor",
+        "dry sandy beach",
+        "sunny top water"
+      ],
+      "explanation_en": "Near the top, sunlight helps them make food.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "8·q5",
+      "match": {
+        "key_point": "8.1",
+        "score": 3,
+        "shared": [
+          "plankton",
+          "tiny"
+        ],
+        "candidates": [
+          {
+            "key_point": "8.1",
+            "score": 3
+          },
+          {
+            "key_point": "8.2",
+            "score": 3
+          },
+          {
+            "key_point": "8.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "hoà điểm: 8.1, 8.2",
+        "hint": {
+          "key_point": "8.2",
+          "score": 5,
+          "sure": true
+        }
+      }
+    },
+    {
+      "lesson": 8,
+      "cell": "q6",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 3,
+      "recall_from": null,
+      "misconception": "big_animals_eat_big_food",
+      "question_en": "Is Na right? The blue whale is the biggest animal. It must eat big fish.",
+      "question_match_en": "The blue whale is the biggest animal. It must eat big fish.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "The biggest whale eats huge amounts of tiny krill.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "8·q6",
+      "match": {
+        "key_point": "8.3",
+        "score": 5,
+        "shared": [
+          "animal",
+          "eat",
+          "biggest",
+          "whal"
+        ],
+        "candidates": [
+          {
+            "key_point": "8.3",
+            "score": 5
+          },
+          {
+            "key_point": "7.2",
+            "score": 3
+          },
+          {
+            "key_point": "8.2",
+            "score": 2
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    }
+  ],
+  "key_points": [
+    {
+      "id": "1.1",
+      "lesson": 1,
+      "index": 1,
+      "en": "Near land, the ocean floor is shallow. This part is the shelf.",
+      "asked": [
+        "1·q1"
+      ],
+      "asked_count": 1,
+      "max_dok": 1,
+      "play": [],
+      "maybe": [
+        "1·play",
+        "1·q3",
+        "1·q4",
+        "1·q6",
+        "6·q5",
+        "8·w2"
+      ]
+    },
+    {
+      "id": "1.2",
+      "lesson": 1,
+      "index": 2,
+      "en": "Far out, the floor has very deep trenches. The deepest one could hold the tallest mountain.",
+      "asked": [
+        "1·q5"
+      ],
+      "asked_count": 1,
+      "max_dok": 2,
+      "play": [],
+      "maybe": [
+        "1·play",
+        "1·q2",
+        "1·q3",
+        "1·q4",
+        "1·q6",
+        "6·w3",
+        "8·w2"
+      ]
+    },
+    {
+      "id": "1.3",
+      "lesson": 1,
+      "index": 3,
+      "en": "The ocean floor has mountains, too: seamounts. Some rise above the sea as islands.",
+      "asked": [
+        "2·w1"
+      ],
+      "asked_count": 1,
+      "max_dok": 1,
+      "play": [],
+      "maybe": [
+        "1·play",
+        "1·q2",
+        "1·q3",
+        "1·q4",
+        "1·q6",
+        "6·w3",
+        "8·w2"
+      ]
+    },
+    {
+      "id": "2.1",
+      "lesson": 2,
+      "index": 1,
+      "en": "Sea water has salt dissolved in it. So it tastes salty.",
+      "asked": [
+        "2·q1",
+        "2·q2"
+      ],
+      "asked_count": 2,
+      "max_dok": 1,
+      "play": [],
+      "maybe": [
+        "2·q3",
+        "2·q5",
+        "2·q6",
+        "3·w1",
+        "7·w2"
+      ]
+    },
+    {
+      "id": "2.2",
+      "lesson": 2,
+      "index": 2,
+      "en": "Rain and rivers flow over rocks. They carry a little salt to the sea.",
+      "asked": [
+        "2·q4"
+      ],
+      "asked_count": 1,
+      "max_dok": 2,
+      "play": [
+        "2·play"
+      ],
+      "maybe": [
+        "2·q3",
+        "2·q5",
+        "2·q6",
+        "3·w1",
+        "7·w2",
+        "7·q1",
+        "8·w3"
+      ]
+    },
+    {
+      "id": "2.3",
+      "lesson": 2,
+      "index": 3,
+      "en": "The salt stays in the sea. Over a very long time, the sea became salty.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [],
+      "maybe": [
+        "2·q3",
+        "2·q5",
+        "2·q6",
+        "3·w1",
+        "4·q6",
+        "7·w2",
+        "7·q5"
+      ]
+    },
+    {
+      "id": "3.1",
+      "lesson": 3,
+      "index": 1,
+      "en": "Wind blowing over the sea makes waves. Stronger wind makes bigger waves.",
+      "asked": [
+        "3·q1",
+        "3·q4"
+      ],
+      "asked_count": 2,
+      "max_dok": 2,
+      "play": [],
+      "maybe": [
+        "3·play",
+        "3·q5",
+        "3·q6"
+      ]
+    },
+    {
+      "id": "3.2",
+      "lesson": 3,
+      "index": 2,
+      "en": "Every day, the sea rises and falls. This is the tide.",
+      "asked": [
+        "3·q2"
+      ],
+      "asked_count": 1,
+      "max_dok": 1,
+      "play": [],
+      "maybe": [
+        "3·play",
+        "3·q5",
+        "3·q6",
+        "7·q2",
+        "7·q3"
+      ]
+    },
+    {
+      "id": "3.3",
+      "lesson": 3,
+      "index": 3,
+      "en": "The Moon pulls on the sea. That pull makes the tides.",
+      "asked": [
+        "3·q3",
+        "4·w1"
+      ],
+      "asked_count": 2,
+      "max_dok": 2,
+      "play": [],
+      "maybe": [
+        "3·play",
+        "3·q5",
+        "3·q6"
+      ]
+    },
+    {
+      "id": "4.1",
+      "lesson": 4,
+      "index": 1,
+      "en": "Corals are tiny animals called polyps. They live together in huge groups.",
+      "asked": [
+        "4·q2"
+      ],
+      "asked_count": 1,
+      "max_dok": 1,
+      "play": [],
+      "maybe": [
+        "4·q1",
+        "4·q3",
+        "4·q4",
+        "4·q5",
+        "4·q6",
+        "5·w1",
+        "7·q6",
+        "8·w1",
+        "8·w3"
+      ]
+    },
+    {
+      "id": "4.2",
+      "lesson": 4,
+      "index": 2,
+      "en": "Each polyp builds a stony skeleton around itself. Skeletons pile up into a reef.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [],
+      "maybe": [
+        "4·q3",
+        "4·q4",
+        "4·q5",
+        "5·w1"
+      ]
+    },
+    {
+      "id": "4.3",
+      "lesson": 4,
+      "index": 3,
+      "en": "A coral reef is home to many animals. Fish, turtles, shrimp and snails live there.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [
+        "4·play"
+      ],
+      "maybe": [
+        "4·q1",
+        "4·q3",
+        "4·q4",
+        "4·q5",
+        "4·q6",
+        "5·w1",
+        "7·q6",
+        "8·w3"
+      ]
+    },
+    {
+      "id": "5.1",
+      "lesson": 5,
+      "index": 1,
+      "en": "Sunlight reaches only the top of the sea. Deeper water is darker.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [],
+      "maybe": [
+        "5·q2",
+        "5·q3",
+        "5·q4",
+        "5·q6",
+        "6·w1",
+        "6·w3"
+      ]
+    },
+    {
+      "id": "5.2",
+      "lesson": 5,
+      "index": 2,
+      "en": "Deep down, the water is very cold and presses hard.",
+      "asked": [
+        "5·q1"
+      ],
+      "asked_count": 1,
+      "max_dok": 1,
+      "play": [],
+      "maybe": [
+        "5·q2",
+        "5·q3",
+        "5·q4",
+        "5·q6",
+        "6·w1"
+      ]
+    },
+    {
+      "id": "5.3",
+      "lesson": 5,
+      "index": 3,
+      "en": "Many deep sea animals glow to find food.",
+      "asked": [
+        "5·q5"
+      ],
+      "asked_count": 1,
+      "max_dok": 2,
+      "play": [
+        "5·play"
+      ],
+      "maybe": [
+        "5·q2",
+        "5·q3",
+        "5·q4",
+        "5·q6",
+        "6·w1",
+        "6·play"
+      ]
+    },
+    {
+      "id": "6.1",
+      "lesson": 6,
+      "index": 1,
+      "en": "Some sea animals swim far each year, then return. They migrate.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [],
+      "maybe": [
+        "6·q5",
+        "8·q2"
+      ]
+    },
+    {
+      "id": "6.2",
+      "lesson": 6,
+      "index": 2,
+      "en": "Humpback whales feed in cold seas. They swim to warm seas to have babies.",
+      "asked": [
+        "6·q1"
+      ],
+      "asked_count": 1,
+      "max_dok": 1,
+      "play": [],
+      "maybe": [
+        "6·play"
+      ]
+    },
+    {
+      "id": "6.3",
+      "lesson": 6,
+      "index": 3,
+      "en": "Sea turtles live at sea. Mother turtles come to the beach to lay eggs.",
+      "asked": [
+        "6·q2",
+        "6·q3",
+        "6·q4",
+        "6·q6",
+        "7·w1"
+      ],
+      "asked_count": 5,
+      "max_dok": 3,
+      "play": [],
+      "maybe": [
+        "6·play",
+        "6·q5"
+      ]
+    },
+    {
+      "id": "7.1",
+      "lesson": 7,
+      "index": 1,
+      "en": "Tides cover the rocky shore, then leave it dry.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [],
+      "maybe": [
+        "7·q2",
+        "7·q3",
+        "7·q6"
+      ]
+    },
+    {
+      "id": "7.2",
+      "lesson": 7,
+      "index": 2,
+      "en": "Shore animals must survive big waves and drying out.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [],
+      "maybe": [
+        "7·q1",
+        "7·q5",
+        "7·q6",
+        "8·w1"
+      ]
+    },
+    {
+      "id": "7.3",
+      "lesson": 7,
+      "index": 3,
+      "en": "Snails shut tight, starfish cling, and crabs hide in cracks.",
+      "asked": [
+        "7·q4"
+      ],
+      "asked_count": 1,
+      "max_dok": 2,
+      "play": [
+        "7·play"
+      ],
+      "maybe": [
+        "7·q1",
+        "7·q2",
+        "7·q3",
+        "7·q5",
+        "8·w1"
+      ]
+    },
+    {
+      "id": "8.1",
+      "lesson": 8,
+      "index": 1,
+      "en": "Plankton are tiny living things that drift with the sea.",
+      "asked": [
+        "8·q1"
+      ],
+      "asked_count": 1,
+      "max_dok": 1,
+      "play": [],
+      "maybe": [
+        "8·play",
+        "8·q2",
+        "8·q4",
+        "8·q5"
+      ]
+    },
+    {
+      "id": "8.2",
+      "lesson": 8,
+      "index": 2,
+      "en": "Some are like tiny plants, using sunlight for food. Others are tiny animals.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [],
+      "maybe": [
+        "8·play",
+        "8·q4",
+        "8·q5"
+      ]
+    },
+    {
+      "id": "8.3",
+      "lesson": 8,
+      "index": 3,
+      "en": "Many sea animals eat plankton, even the biggest whale.",
+      "asked": [
+        "8·q3",
+        "8·q6"
+      ],
+      "asked_count": 2,
+      "max_dok": 3,
+      "play": [],
+      "maybe": [
+        "8·play",
+        "8·q2",
+        "8·q4",
+        "8·q5"
+      ]
+    }
+  ],
+  "core_words": [
+    {
+      "lesson": 1,
+      "key": "shelf",
+      "term": "shelf",
+      "tested_in": [
+        "q4"
+      ],
+      "in_question": [
+        "q1"
+      ],
+      "reviewed_in": [],
+      "last_lesson": false
+    },
+    {
+      "lesson": 1,
+      "key": "trench",
+      "term": "trench",
+      "tested_in": [
+        "q4"
+      ],
+      "in_question": [
+        "q5"
+      ],
+      "reviewed_in": [
+        {
+          "lesson": 8,
+          "cell": "w2"
+        }
+      ],
+      "last_lesson": false
+    },
+    {
+      "lesson": 1,
+      "key": "seamount",
+      "term": "seamount",
+      "tested_in": [
+        "q2"
+      ],
+      "in_question": [],
+      "reviewed_in": [
+        {
+          "lesson": 2,
+          "cell": "w1"
+        }
+      ],
+      "last_lesson": false
+    },
+    {
+      "lesson": 2,
+      "key": "salt",
+      "term": "salt",
+      "tested_in": [
+        "q2 (câu hỏi)"
+      ],
+      "in_question": [
+        "q3",
+        "q4",
+        "q5",
+        "q6"
+      ],
+      "reviewed_in": [
+        {
+          "lesson": 3,
+          "cell": "w1"
+        },
+        {
+          "lesson": 6,
+          "cell": "w1"
+        },
+        {
+          "lesson": 7,
+          "cell": "w2"
+        }
+      ],
+      "last_lesson": false
+    },
+    {
+      "lesson": 2,
+      "key": "salty",
+      "term": "salty",
+      "tested_in": [],
+      "in_question": [
+        "q1",
+        "q6"
+      ],
+      "reviewed_in": [],
+      "last_lesson": false
+    },
+    {
+      "lesson": 2,
+      "key": "dissolve",
+      "term": "dissolve",
+      "tested_in": [
+        "q2"
+      ],
+      "in_question": [],
+      "reviewed_in": [],
+      "last_lesson": false
+    },
+    {
+      "lesson": 3,
+      "key": "wave",
+      "term": "wave",
+      "tested_in": [
+        "q4"
+      ],
+      "in_question": [
+        "q1"
+      ],
+      "reviewed_in": [
+        {
+          "lesson": 5,
+          "cell": "q2"
+        },
+        {
+          "lesson": 6,
+          "cell": "q2"
+        },
+        {
+          "lesson": 7,
+          "cell": "w3"
+        },
+        {
+          "lesson": 7,
+          "cell": "q1"
+        }
+      ],
+      "last_lesson": false
+    },
+    {
+      "lesson": 3,
+      "key": "tide",
+      "term": "tide",
+      "tested_in": [
+        "q2",
+        "q3"
+      ],
+      "in_question": [
+        "q5",
+        "q6"
+      ],
+      "reviewed_in": [
+        {
+          "lesson": 4,
+          "cell": "w1"
+        },
+        {
+          "lesson": 7,
+          "cell": "q2"
+        },
+        {
+          "lesson": 7,
+          "cell": "q3"
+        },
+        {
+          "lesson": 7,
+          "cell": "q4"
+        }
+      ],
+      "last_lesson": false
+    },
+    {
+      "lesson": 3,
+      "key": "high_tide",
+      "term": "high tide",
+      "tested_in": [],
+      "in_question": [
+        "q6"
+      ],
+      "reviewed_in": [],
+      "last_lesson": false
+    },
+    {
+      "lesson": 3,
+      "key": "low_tide",
+      "term": "low tide",
+      "tested_in": [
+        "q3"
+      ],
+      "in_question": [
+        "q5"
+      ],
+      "reviewed_in": [
+        {
+          "lesson": 7,
+          "cell": "q2"
+        }
+      ],
+      "last_lesson": false
+    },
+    {
+      "lesson": 4,
+      "key": "coral",
+      "term": "coral",
+      "tested_in": [
+        "q2 (câu hỏi)",
+        "q3",
+        "q4"
+      ],
+      "in_question": [
+        "q1",
+        "q5",
+        "q6"
+      ],
+      "reviewed_in": [
+        {
+          "lesson": 5,
+          "cell": "w1"
+        },
+        {
+          "lesson": 5,
+          "cell": "q2"
+        },
+        {
+          "lesson": 7,
+          "cell": "w1"
+        },
+        {
+          "lesson": 8,
+          "cell": "w3"
+        }
+      ],
+      "last_lesson": false
+    },
+    {
+      "lesson": 4,
+      "key": "reef",
+      "term": "reef",
+      "tested_in": [
+        "q4"
+      ],
+      "in_question": [
+        "q3",
+        "q5"
+      ],
+      "reviewed_in": [
+        {
+          "lesson": 5,
+          "cell": "w1"
+        },
+        {
+          "lesson": 5,
+          "cell": "q2"
+        },
+        {
+          "lesson": 7,
+          "cell": "w1"
+        }
+      ],
+      "last_lesson": false
+    },
+    {
+      "lesson": 4,
+      "key": "polyp",
+      "term": "polyp",
+      "tested_in": [
+        "q2",
+        "q4"
+      ],
+      "in_question": [],
+      "reviewed_in": [],
+      "last_lesson": false
+    },
+    {
+      "lesson": 5,
+      "key": "deep_sea",
+      "term": "deep sea",
+      "tested_in": [
+        "q2",
+        "q3",
+        "q5"
+      ],
+      "in_question": [
+        "q6"
+      ],
+      "reviewed_in": [
+        {
+          "lesson": 6,
+          "cell": "w1"
+        },
+        {
+          "lesson": 7,
+          "cell": "w1"
+        }
+      ],
+      "last_lesson": false
+    },
+    {
+      "lesson": 5,
+      "key": "sunlight",
+      "term": "sunlight",
+      "tested_in": [],
+      "in_question": [],
+      "reviewed_in": [
+        {
+          "lesson": 6,
+          "cell": "w1"
+        }
+      ],
+      "last_lesson": false
+    },
+    {
+      "lesson": 5,
+      "key": "glow",
+      "term": "glow",
+      "tested_in": [
+        "q4"
+      ],
+      "in_question": [],
+      "reviewed_in": [],
+      "last_lesson": false
+    },
+    {
+      "lesson": 6,
+      "key": "migrate",
+      "term": "migrate",
+      "tested_in": [],
+      "in_question": [],
+      "reviewed_in": [],
+      "last_lesson": false
+    },
+    {
+      "lesson": 6,
+      "key": "journey",
+      "term": "journey",
+      "tested_in": [],
+      "in_question": [],
+      "reviewed_in": [],
+      "last_lesson": false
+    },
+    {
+      "lesson": 6,
+      "key": "nest",
+      "term": "nest",
+      "tested_in": [
+        "q2",
+        "q4"
+      ],
+      "in_question": [
+        "q5"
+      ],
+      "reviewed_in": [
+        {
+          "lesson": 7,
+          "cell": "q2"
+        }
+      ],
+      "last_lesson": false
+    },
+    {
+      "lesson": 7,
+      "key": "shore",
+      "term": "shore",
+      "tested_in": [],
+      "in_question": [],
+      "reviewed_in": [],
+      "last_lesson": false
+    },
+    {
+      "lesson": 7,
+      "key": "tide_pool",
+      "term": "tide pool",
+      "tested_in": [],
+      "in_question": [
+        "q3"
+      ],
+      "reviewed_in": [],
+      "last_lesson": false
+    },
+    {
+      "lesson": 7,
+      "key": "shell",
+      "term": "shell",
+      "tested_in": [
+        "q2"
+      ],
+      "in_question": [
+        "q5"
+      ],
+      "reviewed_in": [
+        {
+          "lesson": 8,
+          "cell": "w1"
+        }
+      ],
+      "last_lesson": false
+    },
+    {
+      "lesson": 7,
+      "key": "cling",
+      "term": "cling",
+      "tested_in": [
+        "q1"
+      ],
+      "in_question": [],
+      "reviewed_in": [],
+      "last_lesson": false
+    },
+    {
+      "lesson": 8,
+      "key": "plankton",
+      "term": "plankton",
+      "tested_in": [
+        "q2 (câu hỏi)",
+        "q4"
+      ],
+      "in_question": [
+        "q1",
+        "q3",
+        "q5"
+      ],
+      "reviewed_in": [],
+      "last_lesson": true
+    },
+    {
+      "lesson": 8,
+      "key": "drift",
+      "term": "drift",
+      "tested_in": [
+        "q2"
+      ],
+      "in_question": [],
+      "reviewed_in": [],
+      "last_lesson": true
+    },
+    {
+      "lesson": 8,
+      "key": "food_chain",
+      "term": "food chain",
+      "tested_in": [],
+      "in_question": [
+        "q4"
+      ],
+      "reviewed_in": [],
+      "last_lesson": true
+    }
+  ],
+  "extra_words": [
+    {
+      "lesson": 1,
+      "key": "ocean_floor",
+      "term": "ocean floor"
+    },
+    {
+      "lesson": 1,
+      "key": "plain",
+      "term": "plain"
+    },
+    {
+      "lesson": 2,
+      "key": "fresh_water",
+      "term": "fresh water"
+    },
+    {
+      "lesson": 2,
+      "key": "crystal",
+      "term": "crystal"
+    },
+    {
+      "lesson": 3,
+      "key": "wind",
+      "term": "wind"
+    },
+    {
+      "lesson": 4,
+      "key": "skeleton",
+      "term": "skeleton"
+    },
+    {
+      "lesson": 4,
+      "key": "algae",
+      "term": "algae"
+    },
+    {
+      "lesson": 5,
+      "key": "hatchetfish",
+      "term": "hatchetfish"
+    },
+    {
+      "lesson": 5,
+      "key": "seaweed",
+      "term": "seaweed"
+    },
+    {
+      "lesson": 6,
+      "key": "humpback_whale",
+      "term": "humpback whale"
+    },
+    {
+      "lesson": 6,
+      "key": "hatch",
+      "term": "hatch"
+    },
+    {
+      "lesson": 7,
+      "key": "hermit_crab",
+      "term": "hermit crab"
+    },
+    {
+      "lesson": 7,
+      "key": "barnacle",
+      "term": "barnacle"
+    },
+    {
+      "lesson": 8,
+      "key": "krill",
+      "term": "krill"
+    },
+    {
+      "lesson": 8,
+      "key": "magnify",
+      "term": "magnify"
+    }
+  ],
+  "template": {
+    "lessons": [
+      {
+        "lesson": 1,
+        "quiz_formats": [
+          "single_choice",
+          "fill_blank_bank",
+          "multi_choice",
+          "order_sequence",
+          "true_false",
+          "true_false"
+        ],
+        "warmup_formats": [
+          "true_false",
+          "single_choice",
+          "true_false"
+        ],
+        "warmup_distinct": 2,
+        "play": "build_tray",
+        "play_groups": 4,
+        "play_items": 8,
+        "q5_format": "true_false",
+        "q5_choices": 2,
+        "tier": 1,
+        "tier_source": "estimated",
+        "tier_play": null,
+        "tier_q5": 1
+      },
+      {
+        "lesson": 2,
+        "quiz_formats": [
+          "single_choice",
+          "fill_blank_bank",
+          "multi_choice",
+          "order_sequence",
+          "true_false",
+          "true_false"
+        ],
+        "warmup_formats": [
+          "true_false",
+          "true_false",
+          "true_false"
+        ],
+        "warmup_distinct": 1,
+        "play": "build_tray",
+        "play_groups": 4,
+        "play_items": 8,
+        "q5_format": "true_false",
+        "q5_choices": 2,
+        "tier": 1,
+        "tier_source": "estimated",
+        "tier_play": null,
+        "tier_q5": 1
+      },
+      {
+        "lesson": 3,
+        "quiz_formats": [
+          "single_choice",
+          "fill_blank_bank",
+          "multi_choice",
+          "order_sequence",
+          "single_choice",
+          "true_false"
+        ],
+        "warmup_formats": [
+          "true_false",
+          "true_false",
+          "true_false"
+        ],
+        "warmup_distinct": 1,
+        "play": "build_tray",
+        "play_groups": 4,
+        "play_items": 8,
+        "q5_format": "single_choice",
+        "q5_choices": 3,
+        "tier": 1,
+        "tier_source": "estimated",
+        "tier_play": null,
+        "tier_q5": 1
+      },
+      {
+        "lesson": 4,
+        "quiz_formats": [
+          "single_choice",
+          "fill_blank_bank",
+          "multi_choice",
+          "order_sequence",
+          "single_choice",
+          "true_false"
+        ],
+        "warmup_formats": [
+          "single_choice",
+          "true_false",
+          "true_false"
+        ],
+        "warmup_distinct": 2,
+        "play": "build_tray",
+        "play_groups": 4,
+        "play_items": 8,
+        "q5_format": "single_choice",
+        "q5_choices": 3,
+        "tier": 1,
+        "tier_source": "estimated",
+        "tier_play": null,
+        "tier_q5": 1
+      },
+      {
+        "lesson": 5,
+        "quiz_formats": [
+          "single_choice",
+          "fill_blank_bank",
+          "multi_choice",
+          "order_sequence",
+          "single_choice",
+          "true_false"
+        ],
+        "warmup_formats": [
+          "single_choice",
+          "true_false",
+          "true_false"
+        ],
+        "warmup_distinct": 2,
+        "play": "build_tray",
+        "play_groups": 4,
+        "play_items": 8,
+        "q5_format": "single_choice",
+        "q5_choices": 3,
+        "tier": 1,
+        "tier_source": "estimated",
+        "tier_play": null,
+        "tier_q5": 1
+      },
+      {
+        "lesson": 6,
+        "quiz_formats": [
+          "single_choice",
+          "fill_blank_bank",
+          "multi_choice",
+          "order_sequence",
+          "single_choice",
+          "true_false"
+        ],
+        "warmup_formats": [
+          "fill_blank_bank",
+          "true_false",
+          "true_false"
+        ],
+        "warmup_distinct": 2,
+        "play": "build_tray",
+        "play_groups": 4,
+        "play_items": 7,
+        "q5_format": "single_choice",
+        "q5_choices": 3,
+        "tier": 1,
+        "tier_source": "estimated",
+        "tier_play": null,
+        "tier_q5": 1
+      },
+      {
+        "lesson": 7,
+        "quiz_formats": [
+          "single_choice",
+          "fill_blank_bank",
+          "multi_choice",
+          "single_choice",
+          "single_choice",
+          "true_false"
+        ],
+        "warmup_formats": [
+          "single_choice",
+          "true_false",
+          "true_false"
+        ],
+        "warmup_distinct": 2,
+        "play": "build_tray",
+        "play_groups": 4,
+        "play_items": 8,
+        "q5_format": "single_choice",
+        "q5_choices": 3,
+        "tier": 1,
+        "tier_source": "estimated",
+        "tier_play": null,
+        "tier_q5": 1
+      },
+      {
+        "lesson": 8,
+        "quiz_formats": [
+          "single_choice",
+          "fill_blank_bank",
+          "multi_choice",
+          "order_sequence",
+          "single_choice",
+          "true_false"
+        ],
+        "warmup_formats": [
+          "single_choice",
+          "true_false",
+          "true_false"
+        ],
+        "warmup_distinct": 2,
+        "play": "build_tray",
+        "play_groups": 4,
+        "play_items": 8,
+        "q5_format": "single_choice",
+        "q5_choices": 3,
+        "tier": 1,
+        "tier_source": "estimated",
+        "tier_play": null,
+        "tier_q5": 1
+      }
+    ],
+    "allowed_formats": [
+      "single_choice",
+      "multi_choice",
+      "true_false",
+      "fill_blank_bank",
+      "order_sequence",
+      "picture_bar_chart"
+    ],
+    "unused_formats": [
+      "picture_bar_chart"
+    ],
+    "same_sequence_pairs": [
+      [
+        1,
+        2
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        5,
+        6
+      ]
+    ],
+    "play_types": [
+      "build_tray"
+    ],
+    "same_play_pairs": [
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        7,
+        8
+      ]
+    ],
+    "warmup_single_format_lessons": [
+      2,
+      3
+    ],
+    "tier_source": "estimated",
+    "tier_drops": [],
+    "tier_trend": "phẳng"
+  },
+  "warnings": [
+    {
+      "code": "lp_dok1_only",
+      "key_point": "1.1",
+      "lesson": 1,
+      "message": "ý 1.1 chỉ được hỏi ở DOK 1 (1·q1) (có thể thêm: 1·play, 1·q3, 1·q4, 1·q6, 6·q5, 8·w2 [?])"
+    },
+    {
+      "code": "lp_dok1_only",
+      "key_point": "1.3",
+      "lesson": 1,
+      "message": "ý 1.3 chỉ được hỏi ở DOK 1 (2·w1) (có thể thêm: 1·play, 1·q2, 1·q3, 1·q4, 1·q6, 6·w3, 8·w2 [?])"
+    },
+    {
+      "code": "lp_dok1_only",
+      "key_point": "2.1",
+      "lesson": 2,
+      "message": "ý 2.1 chỉ được hỏi ở DOK 1 (2·q1, 2·q2) (có thể thêm: 2·q3, 2·q5, 2·q6, 3·w1, 7·w2 [?])"
+    },
+    {
+      "code": "lp_unasked",
+      "key_point": "2.3",
+      "lesson": 2,
+      "message": "ý 2.3 không được câu nào hỏi (có thể: 2·q3, 2·q5, 2·q6, 3·w1, 4·q6, 7·w2, 7·q5 [?]): \"The salt stays in the sea. Over a very long time, the sea became salty.\""
+    },
+    {
+      "code": "lp_dok1_only",
+      "key_point": "3.2",
+      "lesson": 3,
+      "message": "ý 3.2 chỉ được hỏi ở DOK 1 (3·q2) (có thể thêm: 3·play, 3·q5, 3·q6, 7·q2, 7·q3 [?])"
+    },
+    {
+      "code": "lp_dok1_only",
+      "key_point": "4.1",
+      "lesson": 4,
+      "message": "ý 4.1 chỉ được hỏi ở DOK 1 (4·q2) (có thể thêm: 4·q1, 4·q3, 4·q4, 4·q5, 4·q6, 5·w1, 7·q6, 8·w1, 8·w3 [?])"
+    },
+    {
+      "code": "lp_unasked",
+      "key_point": "4.2",
+      "lesson": 4,
+      "message": "ý 4.2 không được câu nào hỏi (có thể: 4·q3, 4·q4, 4·q5, 5·w1 [?]): \"Each polyp builds a stony skeleton around itself. Skeletons pile up into a reef.\""
+    },
+    {
+      "code": "lp_unasked",
+      "key_point": "4.3",
+      "lesson": 4,
+      "message": "ý 4.3 không được câu nào hỏi (có thể: 4·q1, 4·q3, 4·q4, 4·q5, 4·q6, 5·w1, 7·q6, 8·w3 [?]): \"A coral reef is home to many animals. Fish, turtles, shrimp and snails live there.\""
+    },
+    {
+      "code": "lp_unasked",
+      "key_point": "5.1",
+      "lesson": 5,
+      "message": "ý 5.1 không được câu nào hỏi (có thể: 5·q2, 5·q3, 5·q4, 5·q6, 6·w1, 6·w3 [?]): \"Sunlight reaches only the top of the sea. Deeper water is darker.\""
+    },
+    {
+      "code": "lp_dok1_only",
+      "key_point": "5.2",
+      "lesson": 5,
+      "message": "ý 5.2 chỉ được hỏi ở DOK 1 (5·q1) (có thể thêm: 5·q2, 5·q3, 5·q4, 5·q6, 6·w1 [?])"
+    },
+    {
+      "code": "lp_unasked",
+      "key_point": "6.1",
+      "lesson": 6,
+      "message": "ý 6.1 không được câu nào hỏi (có thể: 6·q5, 8·q2 [?]): \"Some sea animals swim far each year, then return. They migrate.\""
+    },
+    {
+      "code": "lp_dok1_only",
+      "key_point": "6.2",
+      "lesson": 6,
+      "message": "ý 6.2 chỉ được hỏi ở DOK 1 (6·q1) (có thể thêm: 6·play [?])"
+    },
+    {
+      "code": "lp_over_asked",
+      "key_point": "6.3",
+      "lesson": 6,
+      "message": "ý 6.3 được hỏi 5 lần (quá 4): 6·q2, 6·q3, 6·q4, 6·q6, 7·w1"
+    },
+    {
+      "code": "lp_unasked",
+      "key_point": "7.1",
+      "lesson": 7,
+      "message": "ý 7.1 không được câu nào hỏi (có thể: 7·q2, 7·q3, 7·q6 [?]): \"Tides cover the rocky shore, then leave it dry.\""
+    },
+    {
+      "code": "lp_unasked",
+      "key_point": "7.2",
+      "lesson": 7,
+      "message": "ý 7.2 không được câu nào hỏi (có thể: 7·q1, 7·q5, 7·q6, 8·w1 [?]): \"Shore animals must survive big waves and drying out.\""
+    },
+    {
+      "code": "lp_dok1_only",
+      "key_point": "8.1",
+      "lesson": 8,
+      "message": "ý 8.1 chỉ được hỏi ở DOK 1 (8·q1) (có thể thêm: 8·play, 8·q2, 8·q4, 8·q5 [?])"
+    },
+    {
+      "code": "lp_unasked",
+      "key_point": "8.2",
+      "lesson": 8,
+      "message": "ý 8.2 không được câu nào hỏi (có thể: 8·play, 8·q4, 8·q5 [?]): \"Some are like tiny plants, using sunlight for food. Others are tiny animals.\""
+    },
+    {
+      "code": "word_not_reviewed",
+      "lesson": 1,
+      "word": "shelf",
+      "message": "từ core \"shelf\" (bài 1) không được ôn ở bài sau"
+    },
+    {
+      "code": "word_untested",
+      "lesson": 2,
+      "word": "salty",
+      "message": "từ core \"salty\" (bài 2) không được kiểm ở bài 2 (chỉ có trong câu hỏi q1, q6)"
+    },
+    {
+      "code": "word_not_reviewed",
+      "lesson": 2,
+      "word": "salty",
+      "message": "từ core \"salty\" (bài 2) không được ôn ở bài sau"
+    },
+    {
+      "code": "word_not_reviewed",
+      "lesson": 2,
+      "word": "dissolve",
+      "message": "từ core \"dissolve\" (bài 2) không được ôn ở bài sau"
+    },
+    {
+      "code": "word_untested",
+      "lesson": 3,
+      "word": "high tide",
+      "message": "từ core \"high tide\" (bài 3) không được kiểm ở bài 3 (chỉ có trong câu hỏi q6)"
+    },
+    {
+      "code": "word_not_reviewed",
+      "lesson": 3,
+      "word": "high tide",
+      "message": "từ core \"high tide\" (bài 3) không được ôn ở bài sau"
+    },
+    {
+      "code": "word_not_reviewed",
+      "lesson": 4,
+      "word": "polyp",
+      "message": "từ core \"polyp\" (bài 4) không được ôn ở bài sau"
+    },
+    {
+      "code": "word_untested",
+      "lesson": 5,
+      "word": "sunlight",
+      "message": "từ core \"sunlight\" (bài 5) không được kiểm ở bài 5"
+    },
+    {
+      "code": "word_not_reviewed",
+      "lesson": 5,
+      "word": "glow",
+      "message": "từ core \"glow\" (bài 5) không được ôn ở bài sau"
+    },
+    {
+      "code": "word_untested",
+      "lesson": 6,
+      "word": "migrate",
+      "message": "từ core \"migrate\" (bài 6) không được kiểm ở bài 6"
+    },
+    {
+      "code": "word_not_reviewed",
+      "lesson": 6,
+      "word": "migrate",
+      "message": "từ core \"migrate\" (bài 6) không được ôn ở bài sau"
+    },
+    {
+      "code": "word_untested",
+      "lesson": 6,
+      "word": "journey",
+      "message": "từ core \"journey\" (bài 6) không được kiểm ở bài 6"
+    },
+    {
+      "code": "word_not_reviewed",
+      "lesson": 6,
+      "word": "journey",
+      "message": "từ core \"journey\" (bài 6) không được ôn ở bài sau"
+    },
+    {
+      "code": "word_untested",
+      "lesson": 7,
+      "word": "shore",
+      "message": "từ core \"shore\" (bài 7) không được kiểm ở bài 7"
+    },
+    {
+      "code": "word_not_reviewed",
+      "lesson": 7,
+      "word": "shore",
+      "message": "từ core \"shore\" (bài 7) không được ôn ở bài sau"
+    },
+    {
+      "code": "word_untested",
+      "lesson": 7,
+      "word": "tide pool",
+      "message": "từ core \"tide pool\" (bài 7) không được kiểm ở bài 7 (chỉ có trong câu hỏi q3)"
+    },
+    {
+      "code": "word_not_reviewed",
+      "lesson": 7,
+      "word": "tide pool",
+      "message": "từ core \"tide pool\" (bài 7) không được ôn ở bài sau"
+    },
+    {
+      "code": "word_not_reviewed",
+      "lesson": 7,
+      "word": "cling",
+      "message": "từ core \"cling\" (bài 7) không được ôn ở bài sau"
+    },
+    {
+      "code": "word_untested",
+      "lesson": 8,
+      "word": "food chain",
+      "message": "từ core \"food chain\" (bài 8) không được kiểm ở bài 8 (chỉ có trong câu hỏi q4)"
+    },
+    {
+      "code": "topic_quiz_same_sequence",
+      "lesson": 2,
+      "message": "bài 1 và bài 2 cùng dãy format SC · FB · MC · OS · TF · TF (R3)"
+    },
+    {
+      "code": "topic_quiz_same_sequence",
+      "lesson": 4,
+      "message": "bài 3 và bài 4 cùng dãy format SC · FB · MC · OS · SC · TF (R3)"
+    },
+    {
+      "code": "topic_quiz_same_sequence",
+      "lesson": 5,
+      "message": "bài 4 và bài 5 cùng dãy format SC · FB · MC · OS · SC · TF (R3)"
+    },
+    {
+      "code": "topic_quiz_same_sequence",
+      "lesson": 6,
+      "message": "bài 5 và bài 6 cùng dãy format SC · FB · MC · OS · SC · TF (R3)"
+    },
+    {
+      "code": "topic_format_unused",
+      "message": "format cho phép chưa dùng ở Quiz cả chủ đề: picture_bar_chart (R3)"
+    },
+    {
+      "code": "topic_play_repeat",
+      "lesson": 2,
+      "message": "bài 1 và bài 2 cùng dạng Chơi build_tray (R2)"
+    },
+    {
+      "code": "topic_play_repeat",
+      "lesson": 3,
+      "message": "bài 2 và bài 3 cùng dạng Chơi build_tray (R2)"
+    },
+    {
+      "code": "topic_play_repeat",
+      "lesson": 4,
+      "message": "bài 3 và bài 4 cùng dạng Chơi build_tray (R2)"
+    },
+    {
+      "code": "topic_play_repeat",
+      "lesson": 5,
+      "message": "bài 4 và bài 5 cùng dạng Chơi build_tray (R2)"
+    },
+    {
+      "code": "topic_play_repeat",
+      "lesson": 6,
+      "message": "bài 5 và bài 6 cùng dạng Chơi build_tray (R2)"
+    },
+    {
+      "code": "topic_play_repeat",
+      "lesson": 7,
+      "message": "bài 6 và bài 7 cùng dạng Chơi build_tray (R2)"
+    },
+    {
+      "code": "topic_play_repeat",
+      "lesson": 8,
+      "message": "bài 7 và bài 8 cùng dạng Chơi build_tray (R2)"
+    },
+    {
+      "code": "play_legacy_tray",
+      "message": "8 bài Chơi còn là khay cũ (build_tray, chờ SK-079): bài 1, 2, 3, 4, 5, 6, 7, 8"
+    },
+    {
+      "code": "warmup_same_format",
+      "lesson": 2,
+      "message": "bài 2: Khởi động chỉ một dạng (TF) (R5)"
+    },
+    {
+      "code": "warmup_same_format",
+      "lesson": 3,
+      "message": "bài 3: Khởi động chỉ một dạng (TF) (R5)"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 1,
+      "cell": "play",
+      "message": "1·play: không chắc ý chính nào (hoà điểm: 1.1, 1.3) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 1,
+      "cell": "q2",
+      "message": "1·q2: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 1,
+      "cell": "q3",
+      "message": "1·q3: không chắc ý chính nào (cách ý kế dưới 2 điểm: 1.3, 1.1) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 1,
+      "cell": "q4",
+      "message": "1·q4: không chắc ý chính nào (cách ý kế dưới 2 điểm: 1.2, 1.1) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 1,
+      "cell": "q6",
+      "message": "1·q6: không chắc ý chính nào (hoà điểm: 1.1, 1.3) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 2,
+      "cell": "q3",
+      "message": "2·q3: không chắc ý chính nào (cách ý kế dưới 2 điểm: 2.2, 2.1) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 2,
+      "cell": "q5",
+      "message": "2·q5: không chắc ý chính nào (hoà điểm: 2.1, 2.2, 2.3) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 2,
+      "cell": "q6",
+      "message": "2·q6: không chắc ý chính nào (cách ý kế dưới 2 điểm: 2.1, 2.3) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 3,
+      "cell": "w1",
+      "message": "3·w1: không chắc ý chính nào (cách ý kế dưới 2 điểm: 2.2, 2.1) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 3,
+      "cell": "play",
+      "message": "3·play: không chắc ý chính nào (hoà điểm: 3.1, 3.2, 3.3, 1.3) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 3,
+      "cell": "q5",
+      "message": "3·q5: không chắc ý chính nào (hoà điểm: 3.2, 3.3) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 3,
+      "cell": "q6",
+      "message": "3·q6: không chắc ý chính nào (hoà điểm: 3.1, 3.3) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 4,
+      "cell": "q1",
+      "message": "4·q1: không chắc ý chính nào (hoà điểm: 4.1, 4.3) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 4,
+      "cell": "q3",
+      "message": "4·q3: không chắc ý chính nào (hoà điểm: 4.2, 4.3) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 4,
+      "cell": "q4",
+      "message": "4·q4: không chắc ý chính nào (hoà điểm: 4.1, 4.2, 4.3) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 4,
+      "cell": "q5",
+      "message": "4·q5: không chắc ý chính nào (cách ý kế dưới 2 điểm: 4.3, 4.1) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 4,
+      "cell": "q6",
+      "message": "4·q6: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 5,
+      "cell": "w1",
+      "message": "5·w1: không chắc ý chính nào (cách ý kế dưới 2 điểm: 4.3, 4.1) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 5,
+      "cell": "q2",
+      "message": "5·q2: không chắc ý chính nào (hoà điểm: 5.2, 5.3) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 5,
+      "cell": "q3",
+      "message": "5·q3: không chắc ý chính nào (cách ý kế dưới 2 điểm: 5.3, 5.1) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 5,
+      "cell": "q4",
+      "message": "5·q4: không chắc ý chính nào (hoà điểm: 5.1, 5.2, 5.3) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 5,
+      "cell": "q6",
+      "message": "5·q6: không chắc ý chính nào (hoà điểm: 5.1, 5.2, 5.3) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 6,
+      "cell": "w1",
+      "message": "6·w1: không chắc ý chính nào (hoà điểm: 5.1, 5.3) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 6,
+      "cell": "w3",
+      "message": "6·w3: không chắc ý chính nào (cách ý kế dưới 2 điểm: 1.2, 1.3) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 6,
+      "cell": "play",
+      "message": "6·play: không chắc ý chính nào (hoà điểm: 6.2, 6.3) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 6,
+      "cell": "q5",
+      "message": "6·q5: không chắc ý chính nào (cách ý kế dưới 2 điểm: 6.3, 6.1) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 7,
+      "cell": "w2",
+      "message": "7·w2: không chắc ý chính nào (hoà điểm: 2.1, 2.2) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 7,
+      "cell": "q1",
+      "message": "7·q1: không chắc ý chính nào (hoà điểm: 7.2, 7.3) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 7,
+      "cell": "q2",
+      "message": "7·q2: không chắc ý chính nào (cách ý kế dưới 2 điểm: 7.3, 7.1) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 7,
+      "cell": "q3",
+      "message": "7·q3: không chắc ý chính nào (cách ý kế dưới 2 điểm: 7.3, 7.1) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 7,
+      "cell": "q5",
+      "message": "7·q5: không chắc ý chính nào (cách ý kế dưới 2 điểm: 7.3, 7.2) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 7,
+      "cell": "q6",
+      "message": "7·q6: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 8,
+      "cell": "w1",
+      "message": "8·w1: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 8,
+      "cell": "w2",
+      "message": "8·w2: không chắc ý chính nào (cách ý kế dưới 2 điểm: 1.2, 1.3) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 8,
+      "cell": "w3",
+      "message": "8·w3: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 8,
+      "cell": "play",
+      "message": "8·play: không chắc ý chính nào (hoà điểm: 8.2, 8.3) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 8,
+      "cell": "q2",
+      "message": "8·q2: không chắc ý chính nào (cách ý kế dưới 2 điểm: 8.1, 8.3) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 8,
+      "cell": "q4",
+      "message": "8·q4: không chắc ý chính nào (hoà điểm: 8.1, 8.2) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 8,
+      "cell": "q5",
+      "message": "8·q5: không chắc ý chính nào (hoà điểm: 8.1, 8.2) [?]"
+    }
+  ],
+  "counts": {
+    "lessons": 8,
+    "key_points": 24,
+    "key_points_unasked": 8,
+    "key_points_dok1_only": 8,
+    "key_points_over_asked": 1,
+    "core_words": 26,
+    "core_untested": 8,
+    "core_untested_in_question": 4,
+    "core_not_reviewed": 11,
+    "same_sequence_pairs": 4,
+    "play_types": 1,
+    "same_play_pairs": 7,
+    "legacy_tray_lessons": 8,
+    "warmup_single_format_lessons": 2,
+    "tier_trend": "phẳng",
+    "unsure_cells": 39,
+    "cells": 80
+  }
+}

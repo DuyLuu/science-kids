@@ -1,0 +1,3986 @@
+{
+  "format": "quiz-audit/1",
+  "generated_at": "2026-11-29 02:07",
+  "command": "quiz audit --all",
+  "topic": {
+    "slug": "lon-len",
+    "dir": "content/explorer/lon-len",
+    "file": "content/explorer/lon-len/_topic.md",
+    "title_en": "Life cycles",
+    "age_group": "explorer",
+    "archived": false
+  },
+  "lessons": [
+    {
+      "n": 1,
+      "file": "01-vat-song-nao-cung-co-vong-doi.md",
+      "slug": "vat-song-nao-cung-co-vong-doi",
+      "title_en": "Living things have life cycles",
+      "key_points": [
+        "Living things are born and grow.",
+        "They have young, then grow old.",
+        "The young start a new life cycle."
+      ],
+      "vocab": [
+        {
+          "key": "life_cycle",
+          "tier": "core",
+          "term_en": "life cycle"
+        },
+        {
+          "key": "born",
+          "tier": "core",
+          "term_en": "born"
+        },
+        {
+          "key": "grow",
+          "tier": "extra",
+          "term_en": "grow"
+        },
+        {
+          "key": "old",
+          "tier": "extra",
+          "term_en": "old"
+        }
+      ],
+      "cells": [
+        "w1",
+        "w2",
+        "play",
+        "q1",
+        "q2",
+        "q3",
+        "q4",
+        "q5",
+        "q6"
+      ]
+    },
+    {
+      "n": 2,
+      "file": "02-con-vat-de-con.md",
+      "slug": "con-vat-de-con",
+      "title_en": "Animals that give birth",
+      "key_points": [
+        "Cat and pig mums give birth to babies.",
+        "Babies drink milk and grow up.",
+        "People grow up, too."
+      ],
+      "vocab": [
+        {
+          "key": "baby",
+          "tier": "core",
+          "term_en": "baby"
+        },
+        {
+          "key": "adult",
+          "tier": "core",
+          "term_en": "adult"
+        },
+        {
+          "key": "kitten",
+          "tier": "extra",
+          "term_en": "kitten"
+        },
+        {
+          "key": "piglet",
+          "tier": "extra",
+          "term_en": "piglet"
+        }
+      ],
+      "cells": [
+        "w1",
+        "w2",
+        "play",
+        "q1",
+        "q2",
+        "q3",
+        "q4",
+        "q5",
+        "q6"
+      ]
+    },
+    {
+      "n": 3,
+      "file": "03-con-vat-de-trung.md",
+      "slug": "con-vat-de-trung",
+      "title_en": "Animals that lay eggs",
+      "key_points": [
+        "Hens, ducks, turtles and many fish lay eggs.",
+        "A chick hatches from an egg.",
+        "Some chicks grow into hens and lay eggs."
+      ],
+      "vocab": [
+        {
+          "key": "egg",
+          "tier": "core",
+          "term_en": "egg"
+        },
+        {
+          "key": "hatch",
+          "tier": "core",
+          "term_en": "hatch"
+        },
+        {
+          "key": "chick",
+          "tier": "extra",
+          "term_en": "chick"
+        },
+        {
+          "key": "duckling",
+          "tier": "extra",
+          "term_en": "duckling"
+        }
+      ],
+      "cells": [
+        "w1",
+        "w2",
+        "play",
+        "q1",
+        "q2",
+        "q3",
+        "q4",
+        "q5",
+        "q6"
+      ]
+    },
+    {
+      "n": 4,
+      "file": "04-con-vat-doi-hinh-dang.md",
+      "slug": "con-vat-doi-hinh-dang",
+      "title_en": "Animals that change shape",
+      "key_points": [
+        "Some babies look like their parents.",
+        "A tadpole grows into a frog.",
+        "This caterpillar becomes a butterfly."
+      ],
+      "vocab": [
+        {
+          "key": "tadpole",
+          "tier": "core",
+          "term_en": "tadpole"
+        },
+        {
+          "key": "caterpillar",
+          "tier": "core",
+          "term_en": "caterpillar"
+        },
+        {
+          "key": "butterfly",
+          "tier": "core",
+          "term_en": "butterfly"
+        },
+        {
+          "key": "chrysalis",
+          "tier": "extra",
+          "term_en": "chrysalis"
+        }
+      ],
+      "cells": [
+        "w1",
+        "w2",
+        "play",
+        "q1",
+        "q2",
+        "q3",
+        "q4",
+        "q5",
+        "q6"
+      ]
+    },
+    {
+      "n": 5,
+      "file": "05-vong-doi-cua-cay.md",
+      "slug": "vong-doi-cua-cay",
+      "title_en": "The life cycle of a plant",
+      "key_points": [
+        "A seed grows into a young plant.",
+        "The plant flowers and makes fruit with seeds.",
+        "Old plants die, seeds grow new ones."
+      ],
+      "vocab": [
+        {
+          "key": "seedling",
+          "tier": "core",
+          "term_en": "seedling"
+        },
+        {
+          "key": "pod",
+          "tier": "core",
+          "term_en": "pod"
+        },
+        {
+          "key": "bean",
+          "tier": "extra",
+          "term_en": "bean"
+        },
+        {
+          "key": "fruit",
+          "tier": "extra",
+          "term_en": "fruit"
+        }
+      ],
+      "cells": [
+        "w1",
+        "w2",
+        "play",
+        "q1",
+        "q2",
+        "q3",
+        "q4",
+        "q5",
+        "q6"
+      ]
+    },
+    {
+      "n": 6,
+      "file": "06-muon-lon-len-con-vat-can-gi.md",
+      "slug": "muon-lon-len-con-vat-can-gi",
+      "title_en": "What animals need to grow",
+      "key_points": [
+        "Animals need food, water and air.",
+        "They eat different food.",
+        "People need the same things, too."
+      ],
+      "vocab": [
+        {
+          "key": "air",
+          "tier": "core",
+          "term_en": "air"
+        },
+        {
+          "key": "need",
+          "tier": "core",
+          "term_en": "need"
+        },
+        {
+          "key": "breathe",
+          "tier": "extra",
+          "term_en": "breathe"
+        },
+        {
+          "key": "drink",
+          "tier": "extra",
+          "term_en": "drink"
+        }
+      ],
+      "cells": [
+        "w1",
+        "w2",
+        "w3",
+        "play",
+        "q1",
+        "q2",
+        "q3",
+        "q4",
+        "q5",
+        "q6"
+      ]
+    }
+  ],
+  "skipped_lessons": [],
+  "cells": [
+    {
+      "lesson": 1,
+      "cell": "w1",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "sinh-vat-song-o-dau/vat-song-hay-khong-song",
+        "same_topic": false,
+        "lesson_n": null
+      },
+      "misconception": null,
+      "question_en": "A toy car grows bigger and bigger.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Only living things grow. A toy car never grows.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "1·w1",
+      "match": {
+        "key_point": null,
+        "score": 0,
+        "status": "outside",
+        "reason": "ôn chủ đề khác: sinh-vat-song-o-dau/vat-song-hay-khong-song",
+        "shared": [],
+        "candidates": []
+      }
+    },
+    {
+      "lesson": 1,
+      "cell": "w2",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "cay-quanh-em/cay-moc-len-tu-hat",
+        "same_topic": false,
+        "lesson_n": null
+      },
+      "misconception": null,
+      "question_en": "A big mango tree grew from a seed.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Yes! A tree starts its life as a seed.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "1·w2",
+      "match": {
+        "key_point": null,
+        "score": 0,
+        "status": "outside",
+        "reason": "ôn chủ đề khác: cay-quanh-em/cay-moc-len-tu-hat",
+        "shared": [],
+        "candidates": []
+      }
+    },
+    {
+      "lesson": 1,
+      "cell": "play",
+      "kind": "play",
+      "format": "build_tray",
+      "dok": null,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Pick three living things",
+      "answer_en": [
+        "Baby",
+        "Grown-up",
+        "Old",
+        "Not alive"
+      ],
+      "labels_en": [
+        "Baby",
+        "Grown-up",
+        "Old",
+        "Not alive",
+        "Newborn puppies",
+        "Toy dinosaur",
+        "Hen",
+        "Old tree",
+        "Chick",
+        "Rubber duck",
+        "Cat",
+        "Old dog"
+      ],
+      "explanation_en": "",
+      "choice_count": 8,
+      "group_count": 4,
+      "cell_id": "1·play",
+      "match": {
+        "key_point": "1.1",
+        "score": 3,
+        "shared": [
+          "liv",
+          "thing"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.1",
+            "score": 3
+          },
+          {
+            "key_point": "1.2",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 1.1, 1.2"
+      }
+    },
+    {
+      "lesson": 1,
+      "cell": "q1",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which one was just born?",
+      "answer_en": [
+        "newborn puppies"
+      ],
+      "labels_en": [
+        "cat",
+        "newborn puppies",
+        "old dog"
+      ],
+      "explanation_en": "Yes! Newborn puppies are tiny.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "1·q1",
+      "match": {
+        "key_point": "1.1",
+        "score": 2,
+        "shared": [
+          "born"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.1",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "1.1",
+          "score": 2,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 1,
+      "cell": "q2",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "A puppy grows into a big dog.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Yes! It eats, plays and grows.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "1·q2",
+      "match": {
+        "key_point": "1.1",
+        "score": 2,
+        "shared": [
+          "grow"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.1",
+            "score": 2
+          },
+          {
+            "key_point": "1.2",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "1.1",
+          "score": 2,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 1,
+      "cell": "q3",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Puppies are born with their eyes open.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Newborn puppies have their eyes closed.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "1·q3",
+      "match": {
+        "key_point": "1.1",
+        "score": 2,
+        "shared": [
+          "born"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.1",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "1.1",
+          "score": 2,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 1,
+      "cell": "q4",
+      "kind": "quiz",
+      "format": "order_sequence",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Start with the newborn puppies. Put them in order.",
+      "answer_en": [
+        "old dog",
+        "newborn puppies",
+        "puppy"
+      ],
+      "labels_en": [
+        "old dog",
+        "newborn puppies",
+        "puppy"
+      ],
+      "explanation_en": "Yes! Puppies grow up, then grow old.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "1·q4",
+      "match": {
+        "key_point": "1.2",
+        "score": 2,
+        "shared": [
+          "old"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.2",
+            "score": 2
+          },
+          {
+            "key_point": "1.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "1.2",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 1,
+      "cell": "q5",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which plant is old?",
+      "answer_en": [
+        "old tree"
+      ],
+      "labels_en": [
+        "young plants",
+        "old tree",
+        "young tree"
+      ],
+      "explanation_en": "Yes! Old trees have a thick, rough trunk.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "1·q5",
+      "match": {
+        "key_point": "1.2",
+        "score": 2,
+        "shared": [
+          "old"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.2",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "1.2",
+          "score": 2,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 1,
+      "cell": "q6",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": "life_cycle_two_stages",
+      "question_en": "Animals are only babies or grown-ups.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Animals are born, grow, have young, grow old.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "1·q6",
+      "match": {
+        "key_point": null,
+        "score": 0,
+        "status": "unsure",
+        "reason": "không chung từ nào với ý chính",
+        "shared": [],
+        "candidates": [],
+        "hint": {
+          "key_point": "1.2",
+          "score": 4,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 2,
+      "cell": "w1",
+      "kind": "warmup",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "goi-ten-va-nhom-dong-vat/dong-vat-co-vu",
+        "same_topic": false,
+        "lesson_n": null
+      },
+      "misconception": null,
+      "question_en": "Which mum feeds her babies milk?",
+      "answer_en": [
+        "cat"
+      ],
+      "labels_en": [
+        "cat",
+        "hen"
+      ],
+      "explanation_en": "Yes! Kittens drink their mum's milk.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "2·w1",
+      "match": {
+        "key_point": null,
+        "score": 0,
+        "status": "outside",
+        "reason": "ôn chủ đề khác: goi-ten-va-nhom-dong-vat/dong-vat-co-vu",
+        "shared": [],
+        "candidates": []
+      }
+    },
+    {
+      "lesson": 2,
+      "cell": "w2",
+      "kind": "warmup",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "lon-len/vat-song-nao-cung-co-vong-doi",
+        "same_topic": true,
+        "lesson_n": 1
+      },
+      "misconception": null,
+      "question_en": "Which dog is old?",
+      "answer_en": [
+        "old dog"
+      ],
+      "labels_en": [
+        "old dog",
+        "newborn puppies"
+      ],
+      "explanation_en": "Yes! Its face turned grey with age.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "2·w2",
+      "match": {
+        "key_point": "1.2",
+        "score": 2,
+        "shared": [
+          "old"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.2",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "1.2",
+          "score": 2,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 2,
+      "cell": "play",
+      "kind": "play",
+      "format": "sort_into_groups",
+      "dok": null,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Put each baby in its basket.",
+      "answer_en": [
+        "Drinks milk",
+        "Hatches from an egg"
+      ],
+      "labels_en": [
+        "Drinks milk",
+        "Hatches from an egg",
+        "Kittens",
+        "Ducklings",
+        "Kitten",
+        "Tadpoles",
+        "Piglets"
+      ],
+      "explanation_en": "",
+      "choice_count": 5,
+      "group_count": 2,
+      "cell_id": "2·play",
+      "match": {
+        "key_point": "2.2",
+        "score": 4,
+        "shared": [
+          "baby",
+          "drink",
+          "milk"
+        ],
+        "candidates": [
+          {
+            "key_point": "2.2",
+            "score": 4
+          },
+          {
+            "key_point": "2.1",
+            "score": 2
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 2,
+      "cell": "q1",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which baby was born, not hatched?",
+      "answer_en": [
+        "piglets"
+      ],
+      "labels_en": [
+        "chick",
+        "piglets",
+        "tadpoles"
+      ],
+      "explanation_en": "Yes! Piglets are born, then drink milk.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "2·q1",
+      "match": {
+        "key_point": "2.1",
+        "score": 2,
+        "shared": [
+          "baby"
+        ],
+        "candidates": [
+          {
+            "key_point": "2.1",
+            "score": 2
+          },
+          {
+            "key_point": "2.2",
+            "score": 2
+          },
+          {
+            "key_point": "1.1",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "2.2",
+          "score": 4,
+          "sure": true
+        }
+      }
+    },
+    {
+      "lesson": 2,
+      "cell": "q2",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "A calf grows into a buffalo.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Yes! It drinks milk and grows big.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "2·q2",
+      "match": {
+        "key_point": "2.2",
+        "score": 2,
+        "shared": [
+          "grow"
+        ],
+        "candidates": [
+          {
+            "key_point": "2.2",
+            "score": 2
+          },
+          {
+            "key_point": "2.3",
+            "score": 2
+          },
+          {
+            "key_point": "1.1",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "2.2",
+          "score": 4,
+          "sure": true
+        }
+      }
+    },
+    {
+      "lesson": 2,
+      "cell": "q3",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "A piglet hatches from an egg.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "A pig mum gives birth to piglets.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "2·q3",
+      "match": {
+        "key_point": null,
+        "score": 0,
+        "status": "unsure",
+        "reason": "không chung từ nào với ý chính",
+        "shared": [],
+        "candidates": [],
+        "hint": {
+          "key_point": "2.1",
+          "score": 5,
+          "sure": true
+        }
+      }
+    },
+    {
+      "lesson": 2,
+      "cell": "q4",
+      "kind": "quiz",
+      "format": "order_sequence",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Start with the baby. Put them in order.",
+      "answer_en": [
+        "grown-up",
+        "baby",
+        "child"
+      ],
+      "labels_en": [
+        "grown-up",
+        "baby",
+        "child"
+      ],
+      "explanation_en": "Yes! A child grows into a grown-up.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "2·q4",
+      "match": {
+        "key_point": "2.1",
+        "score": 2,
+        "shared": [
+          "baby"
+        ],
+        "candidates": [
+          {
+            "key_point": "2.1",
+            "score": 2
+          },
+          {
+            "key_point": "2.2",
+            "score": 2
+          },
+          {
+            "key_point": "1.3",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "2.2",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 2,
+      "cell": "q5",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "A calf grows up. What will it be?",
+      "answer_en": [
+        "buffalo"
+      ],
+      "labels_en": [
+        "cat",
+        "buffalo",
+        "hen"
+      ],
+      "explanation_en": "Yes! A calf grows into a big buffalo.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "2·q5",
+      "match": {
+        "key_point": "2.2",
+        "score": 2,
+        "shared": [
+          "grow"
+        ],
+        "candidates": [
+          {
+            "key_point": "2.2",
+            "score": 2
+          },
+          {
+            "key_point": "2.3",
+            "score": 2
+          },
+          {
+            "key_point": "1.1",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "2.2",
+          "score": 2,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 2,
+      "cell": "q6",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": "grown_ups_never_babies",
+      "question_en": "Grown-ups were born big, like now.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Every grown-up was a baby once.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "2·q6",
+      "match": {
+        "key_point": "1.1",
+        "score": 1,
+        "shared": [
+          "born"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.1",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "2.1",
+          "score": 2,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 3,
+      "cell": "w1",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "goi-ten-va-nhom-dong-vat/chim-va-bo-sat",
+        "same_topic": false,
+        "lesson_n": null
+      },
+      "misconception": null,
+      "question_en": "A sparrow lays eggs.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Yes! Birds lay eggs in their nests.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "3·w1",
+      "match": {
+        "key_point": null,
+        "score": 0,
+        "status": "outside",
+        "reason": "ôn chủ đề khác: goi-ten-va-nhom-dong-vat/chim-va-bo-sat",
+        "shared": [],
+        "candidates": []
+      }
+    },
+    {
+      "lesson": 3,
+      "cell": "w2",
+      "kind": "warmup",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "lon-len/con-vat-de-con",
+        "same_topic": true,
+        "lesson_n": 2
+      },
+      "misconception": null,
+      "question_en": "Which baby grows into a buffalo?",
+      "answer_en": [
+        "calf"
+      ],
+      "labels_en": [
+        "calf",
+        "piglets"
+      ],
+      "explanation_en": "Yes! A calf grows into a buffalo.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "3·w2",
+      "match": {
+        "key_point": "2.2",
+        "score": 3,
+        "shared": [
+          "baby",
+          "grow"
+        ],
+        "candidates": [
+          {
+            "key_point": "2.2",
+            "score": 3
+          },
+          {
+            "key_point": "2.1",
+            "score": 2
+          },
+          {
+            "key_point": "2.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 2.2, 2.1",
+        "hint": {
+          "key_point": "2.2",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 3,
+      "cell": "play",
+      "kind": "play",
+      "format": "sort_into_groups",
+      "dok": null,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Put each baby in its basket.",
+      "answer_en": [
+        "Hatches from an egg",
+        "Drinks milk"
+      ],
+      "labels_en": [
+        "Hatches from an egg",
+        "Drinks milk",
+        "Chick",
+        "Kitten",
+        "Baby sea turtles",
+        "Piglets",
+        "Baby fish"
+      ],
+      "explanation_en": "",
+      "choice_count": 5,
+      "group_count": 2,
+      "cell_id": "3·play",
+      "match": {
+        "key_point": "3.1",
+        "score": 4,
+        "shared": [
+          "turtl",
+          "fish",
+          "egg"
+        ],
+        "candidates": [
+          {
+            "key_point": "3.1",
+            "score": 4
+          },
+          {
+            "key_point": "3.2",
+            "score": 4
+          },
+          {
+            "key_point": "3.3",
+            "score": 3
+          }
+        ],
+        "status": "unsure",
+        "reason": "hoà điểm: 3.1, 3.2"
+      }
+    },
+    {
+      "lesson": 3,
+      "cell": "q1",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which baby hatched from an egg?",
+      "answer_en": [
+        "ducklings"
+      ],
+      "labels_en": [
+        "kitten",
+        "ducklings",
+        "calf"
+      ],
+      "explanation_en": "Yes! Ducklings hatch from duck eggs.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "3·q1",
+      "match": {
+        "key_point": "3.2",
+        "score": 3,
+        "shared": [
+          "hatch",
+          "egg"
+        ],
+        "candidates": [
+          {
+            "key_point": "3.2",
+            "score": 3
+          },
+          {
+            "key_point": "3.1",
+            "score": 2
+          },
+          {
+            "key_point": "3.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 3.2, 3.1",
+        "hint": {
+          "key_point": "3.1",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 3,
+      "cell": "q2",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "A chick pecks out of its egg.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Yes! Its tiny beak breaks the shell.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "3·q2",
+      "match": {
+        "key_point": "3.2",
+        "score": 3,
+        "shared": [
+          "chick",
+          "egg"
+        ],
+        "candidates": [
+          {
+            "key_point": "3.2",
+            "score": 3
+          },
+          {
+            "key_point": "3.3",
+            "score": 3
+          },
+          {
+            "key_point": "3.1",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "hoà điểm: 3.2, 3.3",
+        "hint": {
+          "key_point": "3.2",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 3,
+      "cell": "q3",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Ducklings drink milk from their mum.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Ducklings hatch from eggs. They peck at food.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "3·q3",
+      "match": {
+        "key_point": "2.2",
+        "score": 2,
+        "shared": [
+          "drink",
+          "milk"
+        ],
+        "candidates": [
+          {
+            "key_point": "2.2",
+            "score": 2
+          },
+          {
+            "key_point": "2.1",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 2.2, 2.1",
+        "hint": {
+          "key_point": "3.2",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 3,
+      "cell": "q4",
+      "kind": "quiz",
+      "format": "order_sequence",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Start with the duck eggs. Put them in order.",
+      "answer_en": [
+        "duck",
+        "duck eggs",
+        "ducklings"
+      ],
+      "labels_en": [
+        "duck",
+        "duck eggs",
+        "ducklings"
+      ],
+      "explanation_en": "Yes! Ducklings grow into ducks.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "3·q4",
+      "match": {
+        "key_point": "3.1",
+        "score": 3,
+        "shared": [
+          "duck",
+          "egg"
+        ],
+        "candidates": [
+          {
+            "key_point": "3.1",
+            "score": 3
+          },
+          {
+            "key_point": "3.2",
+            "score": 2
+          },
+          {
+            "key_point": "3.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 3.1, 3.2",
+        "hint": {
+          "key_point": "3.1",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 3,
+      "cell": "q5",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which baby starts in an egg, too?",
+      "answer_en": [
+        "baby sea turtles"
+      ],
+      "labels_en": [
+        "piglets",
+        "baby sea turtles",
+        "kitten"
+      ],
+      "explanation_en": "Yes! Baby turtles hatch from eggs in sand.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "3·q5",
+      "match": {
+        "key_point": "3.1",
+        "score": 3,
+        "shared": [
+          "turtl",
+          "egg"
+        ],
+        "candidates": [
+          {
+            "key_point": "3.1",
+            "score": 3
+          },
+          {
+            "key_point": "3.2",
+            "score": 2
+          },
+          {
+            "key_point": "3.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 3.1, 3.2",
+        "hint": {
+          "key_point": "3.1",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 3,
+      "cell": "q6",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": "egg_hatches_adult",
+      "question_en": "A big hen hatches out of an egg.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "A small chick hatches from an egg.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "3·q6",
+      "match": {
+        "key_point": "3.1",
+        "score": 3,
+        "shared": [
+          "hen",
+          "egg"
+        ],
+        "candidates": [
+          {
+            "key_point": "3.1",
+            "score": 3
+          },
+          {
+            "key_point": "3.2",
+            "score": 3
+          },
+          {
+            "key_point": "3.3",
+            "score": 3
+          }
+        ],
+        "status": "unsure",
+        "reason": "hoà điểm: 3.1, 3.2, 3.3",
+        "hint": {
+          "key_point": "3.2",
+          "score": 4,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 4,
+      "cell": "w1",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "goi-ten-va-nhom-dong-vat/ca-va-luong-cu",
+        "same_topic": false,
+        "lesson_n": null
+      },
+      "misconception": null,
+      "question_en": "Frogs lay their eggs in water.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Yes! Tadpoles hatch from them in the water.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "4·w1",
+      "match": {
+        "key_point": null,
+        "score": 0,
+        "status": "outside",
+        "reason": "ôn chủ đề khác: goi-ten-va-nhom-dong-vat/ca-va-luong-cu",
+        "shared": [],
+        "candidates": []
+      }
+    },
+    {
+      "lesson": 4,
+      "cell": "w2",
+      "kind": "warmup",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "lon-len/con-vat-de-trung",
+        "same_topic": true,
+        "lesson_n": 3
+      },
+      "misconception": null,
+      "question_en": "What hatches from a duck egg?",
+      "answer_en": [
+        "ducklings"
+      ],
+      "labels_en": [
+        "ducklings",
+        "tadpoles"
+      ],
+      "explanation_en": "Yes! Ducklings hatch from duck eggs.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "4·w2",
+      "match": {
+        "key_point": "3.1",
+        "score": 3,
+        "shared": [
+          "duck",
+          "egg"
+        ],
+        "candidates": [
+          {
+            "key_point": "3.1",
+            "score": 3
+          },
+          {
+            "key_point": "3.2",
+            "score": 3
+          },
+          {
+            "key_point": "3.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "hoà điểm: 3.1, 3.2",
+        "hint": {
+          "key_point": "3.1",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 4,
+      "cell": "play",
+      "kind": "play",
+      "format": "sort_into_groups",
+      "dok": null,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Put each baby in its basket.",
+      "answer_en": [
+        "Looks like mum",
+        "Becomes a frog",
+        "Becomes a butterfly"
+      ],
+      "labels_en": [
+        "Looks like mum",
+        "Becomes a frog",
+        "Becomes a butterfly",
+        "Kitten",
+        "Chrysalis",
+        "Caterpillar",
+        "Tadpole with legs",
+        "Calf",
+        "Young frog"
+      ],
+      "explanation_en": "",
+      "choice_count": 6,
+      "group_count": 3,
+      "cell_id": "4·play",
+      "match": {
+        "key_point": "4.3",
+        "score": 4,
+        "shared": [
+          "caterpillar",
+          "becom",
+          "butterfly"
+        ],
+        "candidates": [
+          {
+            "key_point": "4.3",
+            "score": 4
+          },
+          {
+            "key_point": "4.1",
+            "score": 3
+          },
+          {
+            "key_point": "4.2",
+            "score": 3
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 4.3, 4.1"
+      }
+    },
+    {
+      "lesson": 4,
+      "cell": "q1",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which one becomes a butterfly?",
+      "answer_en": [
+        "caterpillar"
+      ],
+      "labels_en": [
+        "worm",
+        "caterpillar",
+        "tadpoles"
+      ],
+      "explanation_en": "Yes! This caterpillar becomes a butterfly.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "4·q1",
+      "match": {
+        "key_point": "4.3",
+        "score": 4,
+        "shared": [
+          "caterpillar",
+          "becom",
+          "butterfly"
+        ],
+        "candidates": [
+          {
+            "key_point": "4.3",
+            "score": 4
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 4,
+      "cell": "q2",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "A tadpole grows into a fish.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "A tadpole grows into a frog.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "4·q2",
+      "match": {
+        "key_point": "4.2",
+        "score": 3,
+        "shared": [
+          "tadpol",
+          "grow"
+        ],
+        "candidates": [
+          {
+            "key_point": "4.2",
+            "score": 3
+          },
+          {
+            "key_point": "1.1",
+            "score": 1
+          },
+          {
+            "key_point": "1.2",
+            "score": 1
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 4,
+      "cell": "q3",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "This butterfly lays eggs on cabbage.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Yes! Then tiny caterpillars hatch out.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "4·q3",
+      "match": {
+        "key_point": "4.3",
+        "score": 2,
+        "shared": [
+          "butterfly"
+        ],
+        "candidates": [
+          {
+            "key_point": "4.3",
+            "score": 2
+          },
+          {
+            "key_point": "3.1",
+            "score": 2
+          },
+          {
+            "key_point": "3.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "4.3",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 4,
+      "cell": "q4",
+      "kind": "quiz",
+      "format": "order_sequence",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Start with the caterpillar. Put them in order.",
+      "answer_en": [
+        "butterfly",
+        "caterpillar",
+        "chrysalis"
+      ],
+      "labels_en": [
+        "butterfly",
+        "caterpillar",
+        "chrysalis"
+      ],
+      "explanation_en": "Yes! Then the butterfly lays new eggs.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "4·q4",
+      "match": {
+        "key_point": "4.3",
+        "score": 3,
+        "shared": [
+          "caterpillar",
+          "butterfly"
+        ],
+        "candidates": [
+          {
+            "key_point": "4.3",
+            "score": 3
+          },
+          {
+            "key_point": "1.3",
+            "score": 1
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 4,
+      "cell": "q5",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which baby looks like its parents?",
+      "answer_en": [
+        "kitten"
+      ],
+      "labels_en": [
+        "tadpoles",
+        "kitten",
+        "caterpillar"
+      ],
+      "explanation_en": "Yes! A kitten looks like a small cat.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "4·q5",
+      "match": {
+        "key_point": "4.1",
+        "score": 4,
+        "shared": [
+          "baby",
+          "look",
+          "parent"
+        ],
+        "candidates": [
+          {
+            "key_point": "4.1",
+            "score": 4
+          },
+          {
+            "key_point": "2.1",
+            "score": 1
+          },
+          {
+            "key_point": "2.2",
+            "score": 1
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 4,
+      "cell": "q6",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": "young_look_like_parents",
+      "question_en": "A baby animal always looks like its parents.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "A tadpole does not look like a frog.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "4·q6",
+      "match": {
+        "key_point": "4.1",
+        "score": 4,
+        "shared": [
+          "baby",
+          "look",
+          "parent"
+        ],
+        "candidates": [
+          {
+            "key_point": "4.1",
+            "score": 4
+          },
+          {
+            "key_point": "2.1",
+            "score": 1
+          },
+          {
+            "key_point": "2.2",
+            "score": 1
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 5,
+      "cell": "w1",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "cay-quanh-em/cay-co-hoa-re-than-la-hoa",
+        "same_topic": false,
+        "lesson_n": null
+      },
+      "misconception": null,
+      "question_en": "A bud opens into a flower.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Yes! Then the flower makes a fruit.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "5·w1",
+      "match": {
+        "key_point": null,
+        "score": 0,
+        "status": "outside",
+        "reason": "ôn chủ đề khác: cay-quanh-em/cay-co-hoa-re-than-la-hoa",
+        "shared": [],
+        "candidates": []
+      }
+    },
+    {
+      "lesson": 5,
+      "cell": "w2",
+      "kind": "warmup",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "lon-len/con-vat-doi-hinh-dang",
+        "same_topic": true,
+        "lesson_n": 4
+      },
+      "misconception": null,
+      "question_en": "What comes out of a chrysalis?",
+      "answer_en": [
+        "butterfly"
+      ],
+      "labels_en": [
+        "caterpillar",
+        "butterfly"
+      ],
+      "explanation_en": "Yes! A butterfly comes out with wings.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "5·w2",
+      "match": {
+        "key_point": "4.3",
+        "score": 2,
+        "shared": [
+          "butterfly"
+        ],
+        "candidates": [
+          {
+            "key_point": "4.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "4.3",
+          "score": 2,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 5,
+      "cell": "play",
+      "kind": "play",
+      "format": "build_tray",
+      "dok": null,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Pick three from a plant's life cycle",
+      "answer_en": [
+        "Seed",
+        "Seedling",
+        "Fruit",
+        "Not from a plant"
+      ],
+      "labels_en": [
+        "Seed",
+        "Seedling",
+        "Fruit",
+        "Not from a plant",
+        "Green beans",
+        "Glass marbles",
+        "Young bean plant",
+        "Bean pods",
+        "Jackfruit seeds",
+        "Pebble",
+        "Young plants",
+        "Tomato"
+      ],
+      "explanation_en": "",
+      "choice_count": 8,
+      "group_count": 4,
+      "cell_id": "5·play",
+      "match": {
+        "key_point": "5.1",
+        "score": 4,
+        "shared": [
+          "seed",
+          "young",
+          "plant"
+        ],
+        "candidates": [
+          {
+            "key_point": "5.1",
+            "score": 4
+          },
+          {
+            "key_point": "5.2",
+            "score": 4
+          },
+          {
+            "key_point": "5.3",
+            "score": 3
+          }
+        ],
+        "status": "unsure",
+        "reason": "hoà điểm: 5.1, 5.2"
+      }
+    },
+    {
+      "lesson": 5,
+      "cell": "q1",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which one is a seedling?",
+      "answer_en": [
+        "young bean plant"
+      ],
+      "labels_en": [
+        "green beans",
+        "young bean plant",
+        "bean pods"
+      ],
+      "explanation_en": "Yes! A seedling is a young plant.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "5·q1",
+      "match": {
+        "key_point": "5.1",
+        "score": 3,
+        "shared": [
+          "young",
+          "plant"
+        ],
+        "candidates": [
+          {
+            "key_point": "5.1",
+            "score": 3
+          },
+          {
+            "key_point": "5.2",
+            "score": 2
+          },
+          {
+            "key_point": "5.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 5.1, 5.2",
+        "hint": {
+          "key_point": "5.1",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 5,
+      "cell": "q2",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Bean flowers turn into pods.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Yes! The pods have new seeds inside.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "5·q2",
+      "match": {
+        "key_point": "5.2",
+        "score": 2,
+        "shared": [
+          "flower"
+        ],
+        "candidates": [
+          {
+            "key_point": "5.2",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "5.2",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 5,
+      "cell": "q3",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Old bean plants stay green forever.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Old bean plants dry and turn brown.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "5·q3",
+      "match": {
+        "key_point": "5.3",
+        "score": 3,
+        "shared": [
+          "old",
+          "plant"
+        ],
+        "candidates": [
+          {
+            "key_point": "5.3",
+            "score": 3
+          },
+          {
+            "key_point": "5.1",
+            "score": 2
+          },
+          {
+            "key_point": "5.2",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 5.3, 5.1",
+        "hint": {
+          "key_point": "5.3",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 5,
+      "cell": "q4",
+      "kind": "quiz",
+      "format": "order_sequence",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Start with the bean seeds. Put them in order.",
+      "answer_en": [
+        "bean flowers",
+        "green beans",
+        "young bean plant"
+      ],
+      "labels_en": [
+        "bean flowers",
+        "green beans",
+        "young bean plant"
+      ],
+      "explanation_en": "Yes! Next, the flowers make pods.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "5·q4",
+      "match": {
+        "key_point": "5.1",
+        "score": 4,
+        "shared": [
+          "seed",
+          "young",
+          "plant"
+        ],
+        "candidates": [
+          {
+            "key_point": "5.1",
+            "score": 4
+          },
+          {
+            "key_point": "5.2",
+            "score": 4
+          },
+          {
+            "key_point": "5.3",
+            "score": 3
+          }
+        ],
+        "status": "unsure",
+        "reason": "hoà điểm: 5.1, 5.2",
+        "hint": {
+          "key_point": "5.2",
+          "score": 5,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 5,
+      "cell": "q5",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which one has a seed inside?",
+      "answer_en": [
+        "green mango"
+      ],
+      "labels_en": [
+        "carrots",
+        "green mango",
+        "water spinach"
+      ],
+      "explanation_en": "Yes! A mango has one big seed.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "5·q5",
+      "match": {
+        "key_point": "5.1",
+        "score": 2,
+        "shared": [
+          "seed"
+        ],
+        "candidates": [
+          {
+            "key_point": "5.1",
+            "score": 2
+          },
+          {
+            "key_point": "5.2",
+            "score": 2
+          },
+          {
+            "key_point": "5.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "5.1",
+          "score": 2,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 5,
+      "cell": "q6",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": "seeds_not_from_plants",
+      "question_en": "Seeds just come from the soil.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Seeds grow inside the fruit of a plant.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "5·q6",
+      "match": {
+        "key_point": "5.1",
+        "score": 2,
+        "shared": [
+          "seed"
+        ],
+        "candidates": [
+          {
+            "key_point": "5.1",
+            "score": 2
+          },
+          {
+            "key_point": "5.2",
+            "score": 2
+          },
+          {
+            "key_point": "5.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "5.1",
+          "score": 4,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 6,
+      "cell": "w1",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "lon-len/vong-doi-cua-cay",
+        "same_topic": true,
+        "lesson_n": 5
+      },
+      "misconception": null,
+      "question_en": "Old bean plants dry and turn brown.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Yes! Then their seeds grow new plants.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "6·w1",
+      "match": {
+        "key_point": "5.3",
+        "score": 3,
+        "shared": [
+          "old",
+          "plant"
+        ],
+        "candidates": [
+          {
+            "key_point": "5.3",
+            "score": 3
+          },
+          {
+            "key_point": "5.1",
+            "score": 2
+          },
+          {
+            "key_point": "5.2",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 5.3, 5.1",
+        "hint": {
+          "key_point": "5.3",
+          "score": 6,
+          "sure": true
+        }
+      }
+    },
+    {
+      "lesson": 6,
+      "cell": "w2",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "lon-len/vat-song-nao-cung-co-vong-doi",
+        "same_topic": true,
+        "lesson_n": 1
+      },
+      "misconception": null,
+      "question_en": "An old dog was born old.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Every old dog was a puppy once.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "6·w2",
+      "match": {
+        "key_point": "1.1",
+        "score": 2,
+        "shared": [
+          "born"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.1",
+            "score": 2
+          },
+          {
+            "key_point": "1.2",
+            "score": 2
+          },
+          {
+            "key_point": "5.3",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "1.1",
+          "score": 2,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 6,
+      "cell": "w3",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "co-the-cua-em/bo-phan-ben-trong-co-the",
+        "same_topic": false,
+        "lesson_n": null
+      },
+      "misconception": null,
+      "question_en": "Your stomach helps you breathe.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Your lungs help you breathe.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "6·w3",
+      "match": {
+        "key_point": null,
+        "score": 0,
+        "status": "outside",
+        "reason": "ôn chủ đề khác: co-the-cua-em/bo-phan-ben-trong-co-the",
+        "shared": [],
+        "candidates": []
+      }
+    },
+    {
+      "lesson": 6,
+      "cell": "play",
+      "kind": "play",
+      "format": "build_tray",
+      "dok": null,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Pick three things animals need",
+      "answer_en": [
+        "Food",
+        "Water",
+        "Air",
+        "Toys"
+      ],
+      "labels_en": [
+        "Food",
+        "Water",
+        "Air",
+        "Toys",
+        "Grass",
+        "Toy car",
+        "Water",
+        "Air",
+        "Bananas",
+        "Rubber balls"
+      ],
+      "explanation_en": "",
+      "choice_count": 6,
+      "group_count": 4,
+      "cell_id": "6·play",
+      "match": {
+        "key_point": "6.1",
+        "score": 6,
+        "shared": [
+          "animal",
+          "need",
+          "food",
+          "water",
+          "air"
+        ],
+        "candidates": [
+          {
+            "key_point": "6.1",
+            "score": 6
+          },
+          {
+            "key_point": "6.3",
+            "score": 3
+          },
+          {
+            "key_point": "6.2",
+            "score": 2
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 6,
+      "cell": "q1",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which one can animals drink?",
+      "answer_en": [
+        "water"
+      ],
+      "labels_en": [
+        "pebble",
+        "water",
+        "toy car"
+      ],
+      "explanation_en": "Yes! Every animal needs water to drink.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "6·q1",
+      "match": {
+        "key_point": "6.1",
+        "score": 3,
+        "shared": [
+          "animal",
+          "water"
+        ],
+        "candidates": [
+          {
+            "key_point": "6.1",
+            "score": 3
+          },
+          {
+            "key_point": "2.2",
+            "score": 1
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 6,
+      "cell": "q2",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Animals need air to breathe.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Yes! They breathe all day and night.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "6·q2",
+      "match": {
+        "key_point": "6.1",
+        "score": 4,
+        "shared": [
+          "animal",
+          "need",
+          "air"
+        ],
+        "candidates": [
+          {
+            "key_point": "6.1",
+            "score": 4
+          },
+          {
+            "key_point": "6.3",
+            "score": 2
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 6,
+      "cell": "q3",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "A dog only needs food to live.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "A dog needs food, water and air.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "6·q3",
+      "match": {
+        "key_point": "6.1",
+        "score": 3,
+        "shared": [
+          "need",
+          "food"
+        ],
+        "candidates": [
+          {
+            "key_point": "6.1",
+            "score": 3
+          },
+          {
+            "key_point": "6.2",
+            "score": 2
+          },
+          {
+            "key_point": "6.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 6.1, 6.2",
+        "hint": {
+          "key_point": "6.1",
+          "score": 5,
+          "sure": true
+        }
+      }
+    },
+    {
+      "lesson": 6,
+      "cell": "q4",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "A buffalo and a cat both need what?",
+      "answer_en": [
+        "water"
+      ],
+      "labels_en": [
+        "grass",
+        "water",
+        "mouse"
+      ],
+      "explanation_en": "Yes! Different food, but both need water.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "6·q4",
+      "match": {
+        "key_point": "6.1",
+        "score": 3,
+        "shared": [
+          "need",
+          "water"
+        ],
+        "candidates": [
+          {
+            "key_point": "6.1",
+            "score": 3
+          },
+          {
+            "key_point": "6.3",
+            "score": 2
+          },
+          {
+            "key_point": "2.1",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 6.1, 6.3",
+        "hint": {
+          "key_point": "6.1",
+          "score": 4,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 6,
+      "cell": "q5",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "People need food, water and air, like animals.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Yes! People are animals, too.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "6·q5",
+      "match": {
+        "key_point": "6.1",
+        "score": 6,
+        "shared": [
+          "animal",
+          "need",
+          "food",
+          "water",
+          "air"
+        ],
+        "candidates": [
+          {
+            "key_point": "6.1",
+            "score": 6
+          },
+          {
+            "key_point": "6.3",
+            "score": 3
+          },
+          {
+            "key_point": "6.2",
+            "score": 2
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 6,
+      "cell": "q6",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": "animals_need_different_things",
+      "question_en": "Each animal needs different things to live.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "All animals need food, water and air.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "6·q6",
+      "match": {
+        "key_point": "6.1",
+        "score": 3,
+        "shared": [
+          "animal",
+          "need"
+        ],
+        "candidates": [
+          {
+            "key_point": "6.1",
+            "score": 3
+          },
+          {
+            "key_point": "6.3",
+            "score": 3
+          },
+          {
+            "key_point": "6.2",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "hoà điểm: 6.1, 6.3",
+        "hint": {
+          "key_point": "6.1",
+          "score": 6,
+          "sure": true
+        }
+      }
+    }
+  ],
+  "key_points": [
+    {
+      "id": "1.1",
+      "lesson": 1,
+      "index": 1,
+      "en": "Living things are born and grow.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [],
+      "maybe": [
+        "1·play",
+        "1·q1",
+        "1·q2",
+        "1·q3",
+        "2·q1",
+        "2·q2",
+        "2·q5",
+        "2·q6",
+        "6·w2"
+      ]
+    },
+    {
+      "id": "1.2",
+      "lesson": 1,
+      "index": 2,
+      "en": "They have young, then grow old.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [],
+      "maybe": [
+        "1·play",
+        "1·q2",
+        "1·q4",
+        "1·q5",
+        "1·q6",
+        "2·w2",
+        "6·w2"
+      ]
+    },
+    {
+      "id": "1.3",
+      "lesson": 1,
+      "index": 3,
+      "en": "The young start a new life cycle.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [],
+      "maybe": [
+        "1·q4",
+        "2·q4"
+      ]
+    },
+    {
+      "id": "2.1",
+      "lesson": 2,
+      "index": 1,
+      "en": "Cat and pig mums give birth to babies.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [],
+      "maybe": [
+        "2·q1",
+        "2·q3",
+        "2·q4",
+        "2·q6",
+        "3·w2",
+        "3·q3",
+        "6·q4"
+      ]
+    },
+    {
+      "id": "2.2",
+      "lesson": 2,
+      "index": 2,
+      "en": "Babies drink milk and grow up.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [
+        "2·play"
+      ],
+      "maybe": [
+        "2·q1",
+        "2·q2",
+        "2·q4",
+        "2·q5",
+        "3·w2",
+        "3·q3"
+      ]
+    },
+    {
+      "id": "2.3",
+      "lesson": 2,
+      "index": 3,
+      "en": "People grow up, too.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [],
+      "maybe": [
+        "2·q2",
+        "2·q5",
+        "3·w2"
+      ]
+    },
+    {
+      "id": "3.1",
+      "lesson": 3,
+      "index": 1,
+      "en": "Hens, ducks, turtles and many fish lay eggs.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [],
+      "maybe": [
+        "3·play",
+        "3·q1",
+        "3·q2",
+        "3·q4",
+        "3·q5",
+        "3·q6",
+        "4·w2",
+        "4·q3"
+      ]
+    },
+    {
+      "id": "3.2",
+      "lesson": 3,
+      "index": 2,
+      "en": "A chick hatches from an egg.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [],
+      "maybe": [
+        "3·play",
+        "3·q1",
+        "3·q2",
+        "3·q3",
+        "3·q4",
+        "3·q5",
+        "3·q6",
+        "4·w2"
+      ]
+    },
+    {
+      "id": "3.3",
+      "lesson": 3,
+      "index": 3,
+      "en": "Some chicks grow into hens and lay eggs.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [],
+      "maybe": [
+        "3·play",
+        "3·q1",
+        "3·q2",
+        "3·q4",
+        "3·q5",
+        "3·q6",
+        "4·w2",
+        "4·q3"
+      ]
+    },
+    {
+      "id": "4.1",
+      "lesson": 4,
+      "index": 1,
+      "en": "Some babies look like their parents.",
+      "asked": [
+        "4·q5",
+        "4·q6"
+      ],
+      "asked_count": 2,
+      "max_dok": 2,
+      "play": [],
+      "maybe": [
+        "4·play"
+      ]
+    },
+    {
+      "id": "4.2",
+      "lesson": 4,
+      "index": 2,
+      "en": "A tadpole grows into a frog.",
+      "asked": [
+        "4·q2"
+      ],
+      "asked_count": 1,
+      "max_dok": 1,
+      "play": [],
+      "maybe": [
+        "4·play"
+      ]
+    },
+    {
+      "id": "4.3",
+      "lesson": 4,
+      "index": 3,
+      "en": "This caterpillar becomes a butterfly.",
+      "asked": [
+        "4·q1",
+        "4·q4"
+      ],
+      "asked_count": 2,
+      "max_dok": 2,
+      "play": [],
+      "maybe": [
+        "4·play",
+        "4·q3",
+        "5·w2"
+      ]
+    },
+    {
+      "id": "5.1",
+      "lesson": 5,
+      "index": 1,
+      "en": "A seed grows into a young plant.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [],
+      "maybe": [
+        "5·play",
+        "5·q1",
+        "5·q3",
+        "5·q4",
+        "5·q5",
+        "5·q6",
+        "6·w1"
+      ]
+    },
+    {
+      "id": "5.2",
+      "lesson": 5,
+      "index": 2,
+      "en": "The plant flowers and makes fruit with seeds.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [],
+      "maybe": [
+        "5·play",
+        "5·q1",
+        "5·q2",
+        "5·q3",
+        "5·q4",
+        "5·q5",
+        "5·q6",
+        "6·w1"
+      ]
+    },
+    {
+      "id": "5.3",
+      "lesson": 5,
+      "index": 3,
+      "en": "Old plants die, seeds grow new ones.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [],
+      "maybe": [
+        "5·play",
+        "5·q1",
+        "5·q3",
+        "5·q4",
+        "5·q5",
+        "5·q6",
+        "6·w1",
+        "6·w2"
+      ]
+    },
+    {
+      "id": "6.1",
+      "lesson": 6,
+      "index": 1,
+      "en": "Animals need food, water and air.",
+      "asked": [
+        "6·q1",
+        "6·q2",
+        "6·q5"
+      ],
+      "asked_count": 3,
+      "max_dok": 2,
+      "play": [
+        "6·play"
+      ],
+      "maybe": [
+        "6·q3",
+        "6·q4",
+        "6·q6"
+      ]
+    },
+    {
+      "id": "6.2",
+      "lesson": 6,
+      "index": 2,
+      "en": "They eat different food.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [],
+      "maybe": [
+        "6·q3",
+        "6·q6"
+      ]
+    },
+    {
+      "id": "6.3",
+      "lesson": 6,
+      "index": 3,
+      "en": "People need the same things, too.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [],
+      "maybe": [
+        "6·q3",
+        "6·q4",
+        "6·q6"
+      ]
+    }
+  ],
+  "core_words": [
+    {
+      "lesson": 1,
+      "key": "life_cycle",
+      "term": "life cycle",
+      "tested_in": [],
+      "in_question": [],
+      "reviewed_in": [],
+      "last_lesson": false
+    },
+    {
+      "lesson": 1,
+      "key": "born",
+      "term": "born",
+      "tested_in": [],
+      "in_question": [
+        "q1",
+        "q3"
+      ],
+      "reviewed_in": [
+        {
+          "lesson": 2,
+          "cell": "q1"
+        },
+        {
+          "lesson": 2,
+          "cell": "q6"
+        },
+        {
+          "lesson": 6,
+          "cell": "w2"
+        }
+      ],
+      "last_lesson": false
+    },
+    {
+      "lesson": 2,
+      "key": "baby",
+      "term": "baby",
+      "tested_in": [
+        "q4"
+      ],
+      "in_question": [
+        "q1"
+      ],
+      "reviewed_in": [
+        {
+          "lesson": 3,
+          "cell": "w2"
+        },
+        {
+          "lesson": 3,
+          "cell": "q1"
+        },
+        {
+          "lesson": 3,
+          "cell": "q5"
+        },
+        {
+          "lesson": 4,
+          "cell": "q5"
+        },
+        {
+          "lesson": 4,
+          "cell": "q6"
+        }
+      ],
+      "last_lesson": false
+    },
+    {
+      "lesson": 2,
+      "key": "adult",
+      "term": "adult",
+      "tested_in": [],
+      "in_question": [],
+      "reviewed_in": [],
+      "last_lesson": false
+    },
+    {
+      "lesson": 3,
+      "key": "egg",
+      "term": "egg",
+      "tested_in": [
+        "q2 (câu hỏi)",
+        "q4"
+      ],
+      "in_question": [
+        "q1",
+        "q5",
+        "q6"
+      ],
+      "reviewed_in": [
+        {
+          "lesson": 4,
+          "cell": "w1"
+        },
+        {
+          "lesson": 4,
+          "cell": "w2"
+        },
+        {
+          "lesson": 4,
+          "cell": "q3"
+        }
+      ],
+      "last_lesson": false
+    },
+    {
+      "lesson": 3,
+      "key": "hatch",
+      "term": "hatch",
+      "tested_in": [],
+      "in_question": [
+        "q1",
+        "q6"
+      ],
+      "reviewed_in": [
+        {
+          "lesson": 4,
+          "cell": "w2"
+        }
+      ],
+      "last_lesson": false
+    },
+    {
+      "lesson": 4,
+      "key": "tadpole",
+      "term": "tadpole",
+      "tested_in": [
+        "q2 (câu hỏi)"
+      ],
+      "in_question": [],
+      "reviewed_in": [],
+      "last_lesson": false
+    },
+    {
+      "lesson": 4,
+      "key": "caterpillar",
+      "term": "caterpillar",
+      "tested_in": [
+        "q1",
+        "q4"
+      ],
+      "in_question": [],
+      "reviewed_in": [
+        {
+          "lesson": 5,
+          "cell": "w2"
+        }
+      ],
+      "last_lesson": false
+    },
+    {
+      "lesson": 4,
+      "key": "butterfly",
+      "term": "butterfly",
+      "tested_in": [
+        "q4"
+      ],
+      "in_question": [
+        "q1",
+        "q3"
+      ],
+      "reviewed_in": [
+        {
+          "lesson": 5,
+          "cell": "w2"
+        }
+      ],
+      "last_lesson": false
+    },
+    {
+      "lesson": 5,
+      "key": "seedling",
+      "term": "seedling",
+      "tested_in": [],
+      "in_question": [
+        "q1"
+      ],
+      "reviewed_in": [],
+      "last_lesson": false
+    },
+    {
+      "lesson": 5,
+      "key": "pod",
+      "term": "pod",
+      "tested_in": [
+        "q2 (câu hỏi)"
+      ],
+      "in_question": [],
+      "reviewed_in": [],
+      "last_lesson": false
+    },
+    {
+      "lesson": 6,
+      "key": "air",
+      "term": "air",
+      "tested_in": [
+        "q2 (câu hỏi)"
+      ],
+      "in_question": [
+        "q5"
+      ],
+      "reviewed_in": [],
+      "last_lesson": true
+    },
+    {
+      "lesson": 6,
+      "key": "need",
+      "term": "need",
+      "tested_in": [
+        "q2 (câu hỏi)"
+      ],
+      "in_question": [
+        "q3",
+        "q4",
+        "q5",
+        "q6"
+      ],
+      "reviewed_in": [],
+      "last_lesson": true
+    }
+  ],
+  "extra_words": [
+    {
+      "lesson": 1,
+      "key": "grow",
+      "term": "grow"
+    },
+    {
+      "lesson": 1,
+      "key": "old",
+      "term": "old"
+    },
+    {
+      "lesson": 2,
+      "key": "kitten",
+      "term": "kitten"
+    },
+    {
+      "lesson": 2,
+      "key": "piglet",
+      "term": "piglet"
+    },
+    {
+      "lesson": 3,
+      "key": "chick",
+      "term": "chick"
+    },
+    {
+      "lesson": 3,
+      "key": "duckling",
+      "term": "duckling"
+    },
+    {
+      "lesson": 4,
+      "key": "chrysalis",
+      "term": "chrysalis"
+    },
+    {
+      "lesson": 5,
+      "key": "bean",
+      "term": "bean"
+    },
+    {
+      "lesson": 5,
+      "key": "fruit",
+      "term": "fruit"
+    },
+    {
+      "lesson": 6,
+      "key": "breathe",
+      "term": "breathe"
+    },
+    {
+      "lesson": 6,
+      "key": "drink",
+      "term": "drink"
+    }
+  ],
+  "template": {
+    "lessons": [
+      {
+        "lesson": 1,
+        "quiz_formats": [
+          "single_choice",
+          "true_false",
+          "true_false",
+          "order_sequence",
+          "single_choice",
+          "true_false"
+        ],
+        "warmup_formats": [
+          "true_false",
+          "true_false"
+        ],
+        "warmup_distinct": 1,
+        "play": "build_tray",
+        "play_groups": 4,
+        "play_items": 8,
+        "q5_format": "single_choice",
+        "q5_choices": 3,
+        "tier": 2,
+        "tier_source": "estimated",
+        "tier_play": null,
+        "tier_q5": 2
+      },
+      {
+        "lesson": 2,
+        "quiz_formats": [
+          "single_choice",
+          "true_false",
+          "true_false",
+          "order_sequence",
+          "single_choice",
+          "true_false"
+        ],
+        "warmup_formats": [
+          "single_choice",
+          "single_choice"
+        ],
+        "warmup_distinct": 1,
+        "play": "sort_into_groups",
+        "play_groups": 2,
+        "play_items": 5,
+        "q5_format": "single_choice",
+        "q5_choices": 3,
+        "tier": 2,
+        "tier_source": "estimated",
+        "tier_play": 2,
+        "tier_q5": 2
+      },
+      {
+        "lesson": 3,
+        "quiz_formats": [
+          "single_choice",
+          "true_false",
+          "true_false",
+          "order_sequence",
+          "single_choice",
+          "true_false"
+        ],
+        "warmup_formats": [
+          "true_false",
+          "single_choice"
+        ],
+        "warmup_distinct": 2,
+        "play": "sort_into_groups",
+        "play_groups": 2,
+        "play_items": 5,
+        "q5_format": "single_choice",
+        "q5_choices": 3,
+        "tier": 2,
+        "tier_source": "estimated",
+        "tier_play": 2,
+        "tier_q5": 2
+      },
+      {
+        "lesson": 4,
+        "quiz_formats": [
+          "single_choice",
+          "true_false",
+          "true_false",
+          "order_sequence",
+          "single_choice",
+          "true_false"
+        ],
+        "warmup_formats": [
+          "true_false",
+          "single_choice"
+        ],
+        "warmup_distinct": 2,
+        "play": "sort_into_groups",
+        "play_groups": 3,
+        "play_items": 6,
+        "q5_format": "single_choice",
+        "q5_choices": 3,
+        "tier": 4,
+        "tier_source": "estimated",
+        "tier_play": 4,
+        "tier_q5": 2
+      },
+      {
+        "lesson": 5,
+        "quiz_formats": [
+          "single_choice",
+          "true_false",
+          "true_false",
+          "order_sequence",
+          "single_choice",
+          "true_false"
+        ],
+        "warmup_formats": [
+          "true_false",
+          "single_choice"
+        ],
+        "warmup_distinct": 2,
+        "play": "build_tray",
+        "play_groups": 4,
+        "play_items": 8,
+        "q5_format": "single_choice",
+        "q5_choices": 3,
+        "tier": 2,
+        "tier_source": "estimated",
+        "tier_play": null,
+        "tier_q5": 2
+      },
+      {
+        "lesson": 6,
+        "quiz_formats": [
+          "single_choice",
+          "true_false",
+          "true_false",
+          "single_choice",
+          "true_false",
+          "true_false"
+        ],
+        "warmup_formats": [
+          "true_false",
+          "true_false",
+          "true_false"
+        ],
+        "warmup_distinct": 1,
+        "play": "build_tray",
+        "play_groups": 4,
+        "play_items": 6,
+        "q5_format": "true_false",
+        "q5_choices": 2,
+        "tier": 1,
+        "tier_source": "estimated",
+        "tier_play": null,
+        "tier_q5": 1
+      }
+    ],
+    "allowed_formats": [
+      "single_choice",
+      "true_false",
+      "order_sequence"
+    ],
+    "unused_formats": [],
+    "same_sequence_pairs": [
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        4,
+        5
+      ]
+    ],
+    "play_types": [
+      "build_tray",
+      "sort_into_groups"
+    ],
+    "same_play_pairs": [
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        5,
+        6
+      ]
+    ],
+    "warmup_single_format_lessons": [
+      1,
+      2,
+      6
+    ],
+    "tier_source": "estimated",
+    "tier_drops": [
+      [
+        4,
+        5
+      ],
+      [
+        5,
+        6
+      ]
+    ],
+    "tier_trend": "giảm"
+  },
+  "warnings": [
+    {
+      "code": "lp_unasked",
+      "key_point": "1.1",
+      "lesson": 1,
+      "message": "ý 1.1 không được câu nào hỏi (có thể: 1·play, 1·q1, 1·q2, 1·q3, 2·q1, 2·q2, 2·q5, 2·q6, 6·w2 [?]): \"Living things are born and grow.\""
+    },
+    {
+      "code": "lp_unasked",
+      "key_point": "1.2",
+      "lesson": 1,
+      "message": "ý 1.2 không được câu nào hỏi (có thể: 1·play, 1·q2, 1·q4, 1·q5, 1·q6, 2·w2, 6·w2 [?]): \"They have young, then grow old.\""
+    },
+    {
+      "code": "lp_unasked",
+      "key_point": "1.3",
+      "lesson": 1,
+      "message": "ý 1.3 không được câu nào hỏi (có thể: 1·q4, 2·q4 [?]): \"The young start a new life cycle.\""
+    },
+    {
+      "code": "lp_unasked",
+      "key_point": "2.1",
+      "lesson": 2,
+      "message": "ý 2.1 không được câu nào hỏi (có thể: 2·q1, 2·q3, 2·q4, 2·q6, 3·w2, 3·q3, 6·q4 [?]): \"Cat and pig mums give birth to babies.\""
+    },
+    {
+      "code": "lp_unasked",
+      "key_point": "2.2",
+      "lesson": 2,
+      "message": "ý 2.2 không được câu nào hỏi (có thể: 2·q1, 2·q2, 2·q4, 2·q5, 3·w2, 3·q3 [?]): \"Babies drink milk and grow up.\""
+    },
+    {
+      "code": "lp_unasked",
+      "key_point": "2.3",
+      "lesson": 2,
+      "message": "ý 2.3 không được câu nào hỏi (có thể: 2·q2, 2·q5, 3·w2 [?]): \"People grow up, too.\""
+    },
+    {
+      "code": "lp_unasked",
+      "key_point": "3.1",
+      "lesson": 3,
+      "message": "ý 3.1 không được câu nào hỏi (có thể: 3·play, 3·q1, 3·q2, 3·q4, 3·q5, 3·q6, 4·w2, 4·q3 [?]): \"Hens, ducks, turtles and many fish lay eggs.\""
+    },
+    {
+      "code": "lp_unasked",
+      "key_point": "3.2",
+      "lesson": 3,
+      "message": "ý 3.2 không được câu nào hỏi (có thể: 3·play, 3·q1, 3·q2, 3·q3, 3·q4, 3·q5, 3·q6, 4·w2 [?]): \"A chick hatches from an egg.\""
+    },
+    {
+      "code": "lp_unasked",
+      "key_point": "3.3",
+      "lesson": 3,
+      "message": "ý 3.3 không được câu nào hỏi (có thể: 3·play, 3·q1, 3·q2, 3·q4, 3·q5, 3·q6, 4·w2, 4·q3 [?]): \"Some chicks grow into hens and lay eggs.\""
+    },
+    {
+      "code": "lp_dok1_only",
+      "key_point": "4.2",
+      "lesson": 4,
+      "message": "ý 4.2 chỉ được hỏi ở DOK 1 (4·q2) (có thể thêm: 4·play [?])"
+    },
+    {
+      "code": "lp_unasked",
+      "key_point": "5.1",
+      "lesson": 5,
+      "message": "ý 5.1 không được câu nào hỏi (có thể: 5·play, 5·q1, 5·q3, 5·q4, 5·q5, 5·q6, 6·w1 [?]): \"A seed grows into a young plant.\""
+    },
+    {
+      "code": "lp_unasked",
+      "key_point": "5.2",
+      "lesson": 5,
+      "message": "ý 5.2 không được câu nào hỏi (có thể: 5·play, 5·q1, 5·q2, 5·q3, 5·q4, 5·q5, 5·q6, 6·w1 [?]): \"The plant flowers and makes fruit with seeds.\""
+    },
+    {
+      "code": "lp_unasked",
+      "key_point": "5.3",
+      "lesson": 5,
+      "message": "ý 5.3 không được câu nào hỏi (có thể: 5·play, 5·q1, 5·q3, 5·q4, 5·q5, 5·q6, 6·w1, 6·w2 [?]): \"Old plants die, seeds grow new ones.\""
+    },
+    {
+      "code": "lp_unasked",
+      "key_point": "6.2",
+      "lesson": 6,
+      "message": "ý 6.2 không được câu nào hỏi (có thể: 6·q3, 6·q6 [?]): \"They eat different food.\""
+    },
+    {
+      "code": "lp_unasked",
+      "key_point": "6.3",
+      "lesson": 6,
+      "message": "ý 6.3 không được câu nào hỏi (có thể: 6·q3, 6·q4, 6·q6 [?]): \"People need the same things, too.\""
+    },
+    {
+      "code": "word_untested",
+      "lesson": 1,
+      "word": "life cycle",
+      "message": "từ core \"life cycle\" (bài 1) không được kiểm ở bài 1"
+    },
+    {
+      "code": "word_not_reviewed",
+      "lesson": 1,
+      "word": "life cycle",
+      "message": "từ core \"life cycle\" (bài 1) không được ôn ở bài sau"
+    },
+    {
+      "code": "word_untested",
+      "lesson": 1,
+      "word": "born",
+      "message": "từ core \"born\" (bài 1) không được kiểm ở bài 1 (chỉ có trong câu hỏi q1, q3)"
+    },
+    {
+      "code": "word_untested",
+      "lesson": 2,
+      "word": "adult",
+      "message": "từ core \"adult\" (bài 2) không được kiểm ở bài 2"
+    },
+    {
+      "code": "word_not_reviewed",
+      "lesson": 2,
+      "word": "adult",
+      "message": "từ core \"adult\" (bài 2) không được ôn ở bài sau"
+    },
+    {
+      "code": "word_untested",
+      "lesson": 3,
+      "word": "hatch",
+      "message": "từ core \"hatch\" (bài 3) không được kiểm ở bài 3 (chỉ có trong câu hỏi q1, q6)"
+    },
+    {
+      "code": "word_not_reviewed",
+      "lesson": 4,
+      "word": "tadpole",
+      "message": "từ core \"tadpole\" (bài 4) không được ôn ở bài sau"
+    },
+    {
+      "code": "word_untested",
+      "lesson": 5,
+      "word": "seedling",
+      "message": "từ core \"seedling\" (bài 5) không được kiểm ở bài 5 (chỉ có trong câu hỏi q1)"
+    },
+    {
+      "code": "word_not_reviewed",
+      "lesson": 5,
+      "word": "seedling",
+      "message": "từ core \"seedling\" (bài 5) không được ôn ở bài sau"
+    },
+    {
+      "code": "word_not_reviewed",
+      "lesson": 5,
+      "word": "pod",
+      "message": "từ core \"pod\" (bài 5) không được ôn ở bài sau"
+    },
+    {
+      "code": "topic_quiz_same_sequence",
+      "lesson": 2,
+      "message": "bài 1 và bài 2 cùng dãy format SC · TF · TF · OS · SC · TF (R3)"
+    },
+    {
+      "code": "topic_quiz_same_sequence",
+      "lesson": 3,
+      "message": "bài 2 và bài 3 cùng dãy format SC · TF · TF · OS · SC · TF (R3)"
+    },
+    {
+      "code": "topic_quiz_same_sequence",
+      "lesson": 4,
+      "message": "bài 3 và bài 4 cùng dãy format SC · TF · TF · OS · SC · TF (R3)"
+    },
+    {
+      "code": "topic_quiz_same_sequence",
+      "lesson": 5,
+      "message": "bài 4 và bài 5 cùng dãy format SC · TF · TF · OS · SC · TF (R3)"
+    },
+    {
+      "code": "topic_play_repeat",
+      "lesson": 3,
+      "message": "bài 2 và bài 3 cùng dạng Chơi sort_into_groups (R2)"
+    },
+    {
+      "code": "topic_play_repeat",
+      "lesson": 4,
+      "message": "bài 3 và bài 4 cùng dạng Chơi sort_into_groups (R2)"
+    },
+    {
+      "code": "topic_play_repeat",
+      "lesson": 6,
+      "message": "bài 5 và bài 6 cùng dạng Chơi build_tray (R2)"
+    },
+    {
+      "code": "play_legacy_tray",
+      "message": "3 bài Chơi còn là khay cũ (build_tray, chờ SK-079): bài 1, 5, 6"
+    },
+    {
+      "code": "warmup_same_format",
+      "lesson": 1,
+      "message": "bài 1: Khởi động chỉ một dạng (TF) (R5)"
+    },
+    {
+      "code": "warmup_same_format",
+      "lesson": 2,
+      "message": "bài 2: Khởi động chỉ một dạng (SC) (R5)"
+    },
+    {
+      "code": "warmup_same_format",
+      "lesson": 6,
+      "message": "bài 6: Khởi động chỉ một dạng (TF) (R5)"
+    },
+    {
+      "code": "topic_curve_drop",
+      "lesson": 5,
+      "message": "bậc giảm từ bài 4 (4) sang bài 5 (2) (R1)"
+    },
+    {
+      "code": "topic_curve_drop",
+      "lesson": 6,
+      "message": "bậc giảm từ bài 5 (2) sang bài 6 (1) (R1)"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 1,
+      "cell": "play",
+      "message": "1·play: không chắc ý chính nào (cách ý kế dưới 2 điểm: 1.1, 1.2) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 1,
+      "cell": "q1",
+      "message": "1·q1: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 1,
+      "cell": "q2",
+      "message": "1·q2: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 1,
+      "cell": "q3",
+      "message": "1·q3: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 1,
+      "cell": "q4",
+      "message": "1·q4: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 1,
+      "cell": "q5",
+      "message": "1·q5: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 1,
+      "cell": "q6",
+      "message": "1·q6: không chắc ý chính nào (không chung từ nào với ý chính) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 2,
+      "cell": "w2",
+      "message": "2·w2: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 2,
+      "cell": "q1",
+      "message": "2·q1: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 2,
+      "cell": "q2",
+      "message": "2·q2: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 2,
+      "cell": "q3",
+      "message": "2·q3: không chắc ý chính nào (không chung từ nào với ý chính) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 2,
+      "cell": "q4",
+      "message": "2·q4: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 2,
+      "cell": "q5",
+      "message": "2·q5: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 2,
+      "cell": "q6",
+      "message": "2·q6: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 3,
+      "cell": "w2",
+      "message": "3·w2: không chắc ý chính nào (cách ý kế dưới 2 điểm: 2.2, 2.1) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 3,
+      "cell": "play",
+      "message": "3·play: không chắc ý chính nào (hoà điểm: 3.1, 3.2) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 3,
+      "cell": "q1",
+      "message": "3·q1: không chắc ý chính nào (cách ý kế dưới 2 điểm: 3.2, 3.1) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 3,
+      "cell": "q2",
+      "message": "3·q2: không chắc ý chính nào (hoà điểm: 3.2, 3.3) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 3,
+      "cell": "q3",
+      "message": "3·q3: không chắc ý chính nào (cách ý kế dưới 2 điểm: 2.2, 2.1) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 3,
+      "cell": "q4",
+      "message": "3·q4: không chắc ý chính nào (cách ý kế dưới 2 điểm: 3.1, 3.2) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 3,
+      "cell": "q5",
+      "message": "3·q5: không chắc ý chính nào (cách ý kế dưới 2 điểm: 3.1, 3.2) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 3,
+      "cell": "q6",
+      "message": "3·q6: không chắc ý chính nào (hoà điểm: 3.1, 3.2, 3.3) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 4,
+      "cell": "w2",
+      "message": "4·w2: không chắc ý chính nào (hoà điểm: 3.1, 3.2) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 4,
+      "cell": "play",
+      "message": "4·play: không chắc ý chính nào (cách ý kế dưới 2 điểm: 4.3, 4.1) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 4,
+      "cell": "q3",
+      "message": "4·q3: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 5,
+      "cell": "w2",
+      "message": "5·w2: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 5,
+      "cell": "play",
+      "message": "5·play: không chắc ý chính nào (hoà điểm: 5.1, 5.2) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 5,
+      "cell": "q1",
+      "message": "5·q1: không chắc ý chính nào (cách ý kế dưới 2 điểm: 5.1, 5.2) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 5,
+      "cell": "q2",
+      "message": "5·q2: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 5,
+      "cell": "q3",
+      "message": "5·q3: không chắc ý chính nào (cách ý kế dưới 2 điểm: 5.3, 5.1) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 5,
+      "cell": "q4",
+      "message": "5·q4: không chắc ý chính nào (hoà điểm: 5.1, 5.2) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 5,
+      "cell": "q5",
+      "message": "5·q5: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 5,
+      "cell": "q6",
+      "message": "5·q6: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 6,
+      "cell": "w1",
+      "message": "6·w1: không chắc ý chính nào (cách ý kế dưới 2 điểm: 5.3, 5.1) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 6,
+      "cell": "w2",
+      "message": "6·w2: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 6,
+      "cell": "q3",
+      "message": "6·q3: không chắc ý chính nào (cách ý kế dưới 2 điểm: 6.1, 6.2) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 6,
+      "cell": "q4",
+      "message": "6·q4: không chắc ý chính nào (cách ý kế dưới 2 điểm: 6.1, 6.3) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 6,
+      "cell": "q6",
+      "message": "6·q6: không chắc ý chính nào (hoà điểm: 6.1, 6.3) [?]"
+    }
+  ],
+  "counts": {
+    "lessons": 6,
+    "key_points": 18,
+    "key_points_unasked": 14,
+    "key_points_dok1_only": 1,
+    "key_points_over_asked": 0,
+    "core_words": 13,
+    "core_untested": 5,
+    "core_untested_in_question": 3,
+    "core_not_reviewed": 5,
+    "same_sequence_pairs": 4,
+    "play_types": 2,
+    "same_play_pairs": 3,
+    "legacy_tray_lessons": 3,
+    "warmup_single_format_lessons": 3,
+    "tier_trend": "giảm",
+    "unsure_cells": 38,
+    "cells": 55
+  }
+}

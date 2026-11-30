@@ -1,0 +1,661 @@
+<title>Science Kids quiz templates</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700&family=Phudu:wght@500;700;900&display=swap&subset=vietnamese" rel="stylesheet">
+<style>
+/* Layout: một cột tài liệu review — tóm tắt, ma trận, rồi thẻ chi tiết theo công cụ × nhóm tuổi.
+   Một giao diện sáng có chủ ý: giấy điệp của style E (Giấy cắt Đông Hồ), không có bản tối. */
+:root{
+  color-scheme:light;
+  --diep:#F0E6CF; --diep-tham:#E6D9BC; --giay:#FBF6EA; --giay-lom:#E2D4B4; --giay-lom-deep:#C9B993;
+  --than:#1E1B18; --chu-phu:#4E4336;
+  --do-son:#A93A27; --do-son-deep:#6E2216; --vang:#E2A52A; --vang-light:#F0C873;
+  --gi-dong:#3B6E6A; --la-tre:#3F7A33; --cham:#2E4A6E;
+  --age-e:var(--gi-dong); --age-d:var(--do-son); --age-s:var(--cham);
+  --shadow:0 1px 0 rgba(30,27,24,.08), 0 3px 0 rgba(110,34,22,.10);
+  --sunken:inset 0 2px 0 rgba(30,27,24,.10);
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--diep);color:var(--than);font:15px/1.55 "Be Vietnam Pro",system-ui,sans-serif}
+h1,h2,h3,.disp{font-family:Phudu,"Be Vietnam Pro",sans-serif;letter-spacing:.01em}
+h1{font-size:34px;font-weight:900;margin:0 0 6px;line-height:1.1}
+h2{font-size:24px;font-weight:900;margin:0 0 4px}
+h3{font-size:18px;font-weight:700;margin:0}
+a{color:var(--do-son)}
+code{font-family:ui-monospace,Menlo,monospace;font-size:.88em;background:var(--diep-tham);padding:1px 5px;border-radius:5px}
+.wrap{max-width:1180px;margin:0 auto;padding-block:28px 80px;padding-left:max(16px, env(safe-area-inset-left, 0px));padding-right:max(16px, env(safe-area-inset-right, 0px))}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top, 0px);z-index:11;background:var(--diep)}
+.sync{font-size:13px;color:var(--chu-phu);margin-top:10px}
+.sync b{color:var(--than)}
+.lede{color:var(--chu-phu);max-width:760px;margin:0}
+.sec{margin-top:44px}
+.sec>p.sub{color:var(--chu-phu);margin:0 0 16px;max-width:780px}
+
+/* top bar */
+.bar{position:sticky;top:env(safe-area-inset-top, 0px);z-index:10;background:var(--diep);padding:10px 0 12px;margin-top:20px;box-shadow:0 6px 8px -8px rgba(30,27,24,.25)}
+.bar-in{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center}
+.grp{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.grp-l{font:700 12px/1 Phudu,sans-serif;text-transform:uppercase;letter-spacing:.06em;color:var(--chu-phu);margin-right:2px}
+.chip{border:0;cursor:pointer;font:600 13px/1 "Be Vietnam Pro",sans-serif;padding:8px 12px;border-radius:999px;background:var(--giay);color:var(--than);box-shadow:var(--shadow)}
+.chip[aria-pressed="true"]{background:var(--than);color:var(--giay)}
+.chip .dot{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:6px;vertical-align:0}
+.btn{border:0;cursor:pointer;font:700 14px/1 Phudu,sans-serif;padding:11px 16px;border-radius:10px;background:var(--do-son);color:var(--giay);box-shadow:0 3px 0 var(--do-son-deep)}
+.btn:active{transform:translateY(2px);box-shadow:0 1px 0 var(--do-son-deep)}
+.btn.ghost{background:var(--giay);color:var(--than);box-shadow:0 3px 0 var(--giay-lom-deep)}
+.count{font:700 13px Phudu,sans-serif;color:var(--chu-phu)}
+
+/* status tags */
+.st{display:inline-flex;align-items:center;gap:5px;font:700 11px/1 Phudu,sans-serif;text-transform:uppercase;letter-spacing:.05em;padding:5px 8px;border-radius:6px;white-space:nowrap}
+.st-keep{background:var(--giay-lom);color:var(--than)}
+.st-done{background:var(--la-tre);color:var(--giay)}
+.st-plan{background:var(--vang-light);color:var(--than)}
+.st-change{background:var(--vang);color:var(--than)}
+.st-new{background:var(--do-son);color:var(--giay)}
+.st-later{background:var(--cham);color:var(--giay)}
+.st-no{background:transparent;color:var(--chu-phu);box-shadow:inset 0 0 0 1.5px var(--giay-lom-deep)}
+.dk-1{background:var(--la-tre);color:var(--giay)}
+.dk-2{background:var(--vang-light);color:var(--than)}
+.dk-3{background:var(--vang);color:var(--than)}
+.dk-4{background:var(--do-son);color:var(--giay)}
+.dk-0{background:transparent;color:var(--chu-phu);box-shadow:inset 0 0 0 1.5px var(--giay-lom-deep)}
+.fact{display:inline-block;font:700 11px/1 ui-monospace,Menlo,monospace;padding:4px 6px;border-radius:5px;background:var(--diep-tham);color:var(--than);margin-right:3px}
+.fact.hot{background:var(--do-son);color:var(--giay)}
+.legend{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:13px;color:var(--chu-phu);margin:0 0 12px}
+.v2{background:var(--giay);border-radius:14px;padding:14px 16px;box-shadow:var(--shadow);margin-top:18px;max-width:760px}
+.v2 h3{margin-bottom:6px}
+.v2 ul{margin:0;padding-left:18px;font-size:14px;color:var(--chu-phu)}
+.v2 li{margin:3px 0}
+.v2 b{color:var(--than)}
+.dk-tbl table{min-width:900px}
+.dk-tbl td .rv{margin-top:6px}
+.dk-tbl td .note{margin-top:4px}
+.age{display:inline-block;font:900 11px/1 Phudu,sans-serif;text-transform:uppercase;letter-spacing:.07em;color:var(--giay);padding:5px 8px;border-radius:6px}
+.age-e{background:var(--age-e)}.age-d{background:var(--age-d)}.age-s{background:var(--age-s)}
+
+/* summary tiles */
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin-top:22px}
+.tile{background:var(--giay);border-radius:12px;padding:14px;box-shadow:var(--shadow)}
+.tile b{display:block;font:900 30px/1 Phudu,sans-serif}
+.tile span{font-size:13px;color:var(--chu-phu)}
+
+/* tables */
+.tbl-wrap{overflow-x:auto;background:var(--giay);border-radius:14px;box-shadow:var(--shadow)}
+table{border-collapse:collapse;width:100%;min-width:720px}
+th,td{text-align:left;vertical-align:top;padding:10px 12px;font-size:14px}
+thead th{font:700 13px Phudu,sans-serif;text-transform:uppercase;letter-spacing:.05em;color:var(--chu-phu);background:var(--diep-tham)}
+tbody tr+tr td,tbody tr+tr th{box-shadow:inset 0 1px 0 var(--diep-tham)}
+tbody th{font:700 15px Phudu,sans-serif;white-space:nowrap}
+.mx td{cursor:pointer}
+.mx td:hover{background:var(--diep)}
+.mx td .t{display:block;margin-top:5px;font-size:13px;color:var(--chu-phu);line-height:1.4}
+.mx td.dim{opacity:.25}
+
+/* tool cards */
+.tool{background:var(--giay);border-radius:16px;box-shadow:var(--shadow);padding:18px;margin-top:16px}
+.tool-h{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:baseline;margin-bottom:4px}
+.tool-h .vi{color:var(--chu-phu);font-weight:600}
+.tool-h .tpl{margin-left:auto;font-size:13px;color:var(--chu-phu)}
+.tool>p{margin:0 0 14px;color:var(--chu-phu);font-size:14px}
+.cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.cell{background:var(--diep);border-radius:12px;padding:12px;display:flex;flex-direction:column;gap:8px;box-shadow:var(--sunken)}
+.cell.hide{display:none}
+.cell-h{display:flex;justify-content:space-between;align-items:center;gap:6px}
+.cell svg{width:100%;height:auto;display:block;background:var(--giay);border-radius:9px}
+.cell .what{font-weight:600;font-size:14px;line-height:1.4}
+.cell .meta{font-size:13px;color:var(--chu-phu);line-height:1.45}
+.cell .meta b{color:var(--than);font-weight:600}
+.cell.no svg{opacity:.35}
+.rv{display:flex;gap:5px;flex-wrap:wrap;margin-top:auto;padding-top:4px}
+.rv button{border:0;cursor:pointer;font:700 12px/1 Phudu,sans-serif;padding:7px 9px;border-radius:7px;background:var(--giay);color:var(--chu-phu);box-shadow:0 2px 0 var(--giay-lom-deep)}
+.rv button[aria-pressed="true"][data-v="ok"]{background:var(--la-tre);color:var(--giay);box-shadow:none}
+.rv button[aria-pressed="true"][data-v="edit"]{background:var(--vang);color:var(--than);box-shadow:none}
+.rv button[aria-pressed="true"][data-v="drop"]{background:var(--do-son);color:var(--giay);box-shadow:none}
+.note{width:100%;border:0;border-radius:8px;background:var(--giay);padding:8px;font:13px/1.4 "Be Vietnam Pro",sans-serif;color:var(--than);resize:vertical;min-height:34px;box-shadow:var(--sunken)}
+.note:focus,.chip:focus-visible,.btn:focus-visible,.rv button:focus-visible{outline:2px solid var(--vang);outline-offset:2px}
+
+/* current templates */
+.cur{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:12px}
+.cur .tool{margin:0;display:flex;flex-direction:column;gap:8px}
+.cur .tool svg{width:100%;height:auto;background:var(--diep);border-radius:9px}
+.row2{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+.kv{font-size:13px;color:var(--chu-phu);line-height:1.45}
+.kv b{color:var(--than)}
+
+/* layouts */
+.lays{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:10px}
+.lay{background:var(--giay);border-radius:12px;padding:10px;box-shadow:var(--shadow);text-align:center}
+.lay svg{width:100%;height:auto}
+.lay b{font:700 14px Phudu,sans-serif}
+.lay span{display:block;font-size:12px;color:var(--chu-phu)}
+
+/* decisions */
+.dq{background:var(--giay);border-radius:14px;padding:14px 16px;box-shadow:var(--shadow);margin-top:10px}
+.dq p{margin:0 0 8px;font-weight:600}
+.dq .rec{font-weight:400;color:var(--chu-phu);font-size:13px}
+
+/* export */
+.out{width:100%;min-height:180px;border:0;border-radius:12px;background:var(--giay);padding:12px;font:12.5px/1.45 ui-monospace,Menlo,monospace;color:var(--than);box-shadow:var(--sunken);margin-top:10px}
+.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--than);color:var(--giay);padding:10px 16px;border-radius:10px;font-weight:600;opacity:0;transition:opacity .2s;pointer-events:none}
+.toast.on{opacity:1}
+@media (prefers-reduced-motion:reduce){.toast{transition:none}}
+
+@media (max-width:860px){.bar{position:static;box-shadow:none}.cols{grid-template-columns:1fr}.tool-h .tpl{margin-left:0;width:100%}h1{font-size:28px}}
+</style>
+<div class="wrap">
+  <header>
+    <h1>Hệ thống template quiz</h1>
+    <p class="lede">Bản review trước khi đụng code. Gồm 8 template đang chạy, độ khó từng dạng theo nhóm tuổi, lộ trình quiz theo chủ đề, và 12 công cụ tư duy trực quan chia theo ba nhóm tuổi. Mỗi ô ghi template đó giữ, đổi hay mới. Bấm <b>Đồng ý</b>, <b>Sửa</b> hoặc <b>Bỏ</b> và ghi chú ở từng ô. Đề xuất đầy đủ nằm trong repo: <code>docs/quiz-thinking-tools-proposal.md</code>.</p>
+    <p class="sync" id="sync" role="status">Đang tải nhận xét…</p>
+    <div class="tiles" id="tiles"></div>
+    <div class="v2">
+      <h3 style="color:var(--la-tre)">Duy chốt 28/11 chiều</h3>
+      <ul>
+        <li>Quyết định 1–11, 13–15: <b>theo khuyến nghị</b>.</li>
+        <li>Quyết định 12: <b>bỏ hẳn khay trước</b> (rút khỏi gói và app ngay, 78 bài Discoverer và 56 bài Explorer tạm không có Chơi; số 79 trước đó đếm nhầm một dòng ghi chú), rồi mở task đổi sang dạng mới.</li>
+        <li>Ticket: SK-078 bỏ <code>build_tray</code> · SK-079 Chơi mới cho Discoverer · SK-080 <code>arrange_board</code> · SK-081 lộ trình theo chủ đề. Từng giỏ một gộp vào SK-071 bước 2. Trang này giữ làm tài liệu tham chiếu; nút review vẫn dùng được cho nhận xét thêm.</li>
+      </ul>
+      <h3 style="margin-top:12px;font-size:15px">Bản 3 · 28/11 chiều · đã đổi theo hai nhận xét của Duy</h3>
+      <ul>
+        <li><b>Bày khay: bỏ ở mọi nhóm tuổi</b>, cả 78 khay Discoverer (T08). Thay bằng gì và khi nào: mục 1c, quyết định 12.</li>
+        <li><b>Mục mới 1c "Lộ trình quiz theo chủ đề":</b> hiện trạng (cả chủ đề một khuôn), 6 luật để độ khó tăng dần và dạng đổi liên tục, bảng bậc 1–4 theo nhóm tuổi, hai lộ trình mẫu (Explorer #1, Discoverer Sông hồ). Có nút review từng luật và từng mẫu.</li>
+        <li><code>multi_choice</code> cũng là "chọn nhiều rồi Xong" → quyết định 13.</li>
+        <li>Thêm 4 câu cần quyết (12–15).</li>
+      </ul>
+      <h3 style="margin-top:12px;font-size:15px">Bản 2 · 28/11 trưa</h3>
+      <ul>
+        <li><b>Bày khay ở Explorer: bỏ.</b> 56 bài còn lại đổi sang giỏ ở SK-071 bước 2 (T08).</li>
+        <li><b>Giỏ ở Explorer: từng giỏ một.</b> Mỗi lúc chỉ một giỏ mở; xếp đủ giỏ 1 mới tới giỏ 2, rồi giỏ 3. Mỗi chạm là một câu có/không (T07, công cụ <i>cluster</i>).</li>
+        <li><b>Nguyên tắc rút ra cho Explorer: "một việc một lúc".</b> Áp cho cả <code>arrange_board</code> (ô sáng lần lượt) và phân nhóm trong Quiz (dùng <code>single_choice</code> có hình giỏ, không cần format mới). Bảng "Ba nấc" có thêm một dòng.</li>
+        <li><b>Mục mới "Độ khó theo nhóm tuổi":</b> đếm số việc bé làm cùng lúc cho 15 dạng, chấm Dễ / Vừa / Khó / Quá sức cho ba nhóm. Có nút review từng dòng.</li>
+        <li><b>Thêm 4 câu cần quyết</b> (8–11) ở cuối trang.</li>
+      </ul>
+    </div>
+  </header>
+
+  <div class="bar"><div>
+    <div class="bar-in">
+      <div class="grp" id="f-age"><span class="grp-l">Nhóm tuổi</span></div>
+      <div class="grp" id="f-st"><span class="grp-l">Trạng thái</span></div>
+      <span class="count" id="rv-count"></span>
+    </div>
+  </div></div>
+
+  <section class="sec" id="s-levels">
+    <h2>Ba nấc theo nhóm tuổi</h2>
+    <p class="sub">Cùng một công cụ, mỗi nhóm làm một việc khác với nó. Suy từ luật đã chốt ở syllabus-progression mục 7–9. Số có (đ) là đề xuất, chỉnh sau playtest.</p>
+    <div class="tbl-wrap"><table>
+      <thead><tr><th></th><th><span class="age age-e">Explorer 5–7</span></th><th><span class="age age-d">Discoverer 7–9</span></th><th><span class="age age-s">Scientist 9–11</span></th></tr></thead>
+      <tbody id="levels"></tbody>
+    </table></div>
+  </section>
+
+  <section class="sec" id="s-matrix">
+    <h2>Ma trận: công cụ × nhóm tuổi</h2>
+    <p class="sub">Bấm một ô để tới thẻ chi tiết.</p>
+    <div class="tbl-wrap"><table class="mx">
+      <thead><tr><th>Công cụ</th><th><span class="age age-e">Explorer</span></th><th><span class="age age-d">Discoverer</span></th><th><span class="age age-s">Scientist</span></th><th>Template</th></tr></thead>
+      <tbody id="matrix"></tbody>
+    </table></div>
+  </section>
+
+  <section class="sec" id="s-current">
+    <h2>1 · Template đang chạy</h2>
+    <p class="sub">8 template có trong app hôm nay. Số câu đếm trong <code>content/</code> ngày 28/11, gồm cả Khởi động. Scientist chưa có bài.</p>
+    <div class="cur" id="current"></div>
+  </section>
+
+  <section class="sec" id="s-diff">
+    <h2>1b · Độ khó theo nhóm tuổi</h2>
+    <p class="sub">Đếm <b>số việc bé phải làm cùng lúc</b> trong một câu, theo cách SK-071 đã đếm 6 việc của khay. Ngưỡng (đ): Explorer 1 việc = Dễ, 2 = Vừa, 3 = Khó, từ 4 = Quá sức, có <b>Đ</b> là Quá sức vì chưa đọc được · Discoverer tới 2 Dễ, 3 Vừa, 4 Khó, từ 5 Quá sức · Scientist tới 2 Dễ, 3–4 Vừa, 5 Khó, 6 Quá sức. Ô chỉnh tay có ghi lý do.</p>
+    <div class="legend" id="legend"></div>
+    <div class="tbl-wrap dk-tbl"><table>
+      <thead><tr><th>Dạng</th><th>Việc cùng lúc</th><th><span class="age age-e">Explorer</span></th><th><span class="age age-d">Discoverer</span></th><th><span class="age age-s">Scientist</span></th><th>Nhận xét</th></tr></thead>
+      <tbody id="diff"></tbody>
+    </table></div>
+    <p class="sub" style="margin-top:14px"><b>Đọc bảng.</b> Explorer chỉ còn 4 dạng Dễ: <code>single_choice</code>, <code>true_false</code>, giỏ từng giỏ một, <code>arrange_board</code> từng ô một; 37 câu <code>order_sequence</code> và 56 khay cũ nằm ngoài. Discoverer: mỗi bài nhiều nhất một câu Khó (<code>claim_check</code> câu 6, hoặc <code>tree</code>/<code>table</code> ở bài cuối chủ đề); khay đã bỏ, <code>multi_choice</code> xem quyết định 13. Scientist: không dạng nào Quá sức; dạng Dễ phải lấy độ khó từ DOK của câu.</p>
+  </section>
+
+  <section class="sec" id="s-topic">
+    <h2>1c · Lộ trình quiz theo chủ đề: tăng dần, đổi dạng, không chán</h2>
+    <p class="sub">Duy 28/11: mỗi chủ đề phải có nhiều quiz, độ khó tăng dần, nhiều dạng khác nhau. Khung 6 vai và <code>dok_mix</code> của từng bài giữ nguyên; thêm luật <b>cấp chủ đề</b>, kiểm ở <code>_topic.md</code>.</p>
+    <h3>Hiện trạng: cả chủ đề một khuôn</h3>
+    <div class="tbl-wrap" style="margin:8px 0 18px"><table><thead><tr><th>Chủ đề</th><th>Chơi</th><th>Dãy format 6 câu Quiz</th></tr></thead><tbody id="lt-now"></tbody></table></div>
+    <h3>Sáu luật đề xuất (đ)</h3>
+    <div id="lt-rules"></div>
+    <h3 style="margin-top:22px">Bậc độ khó theo nhóm tuổi</h3>
+    <p class="sub">Nối với mục 1b. Explorer luôn 1 việc, bậc tăng bằng số lựa chọn, số giỏ, số thẻ và có hay không ô mốc.</p>
+    <div class="tbl-wrap"><table><thead><tr><th>Bậc</th><th><span class="age age-e">Explorer</span></th><th><span class="age age-d">Discoverer</span></th><th><span class="age age-s">Scientist</span></th></tr></thead><tbody id="lt-bac"></tbody></table></div>
+    <h3 style="margin-top:22px">Hai lộ trình mẫu</h3>
+    <div id="lt-ex"></div>
+  </section>
+
+  <section class="sec" id="s-layouts">
+    <h2>2 · Một dạng <code>arrange_board</code>, bảy kiểu bảng</h2>
+    <p class="sub">Bé chỉ học một cách chơi: chạm thẻ trong kho rồi chạm ô trên bảng (kéo cũng được). Bảng đổi hình theo <code>layout</code>; máy chấm giống <code>order_sequence</code>, mỗi ô có một thẻ đúng. Chi tiết ở đề xuất mục 4.</p>
+    <div class="lays" id="layouts"></div>
+  </section>
+
+  <section class="sec" id="s-tools">
+    <h2>3 · Mười hai công cụ, từng nhóm tuổi</h2>
+    <p class="sub">Mỗi thẻ là một công cụ; ba cột là ba nhóm tuổi. Hình nhỏ là phác cách bày màn, chưa phải thiết kế.</p>
+    <div id="tools"></div>
+  </section>
+
+  <section class="sec" id="s-decide">
+    <h2>4 · Cần Duy quyết · đã chốt 28/11</h2>
+    <p class="sub">Duy chốt bằng chat: 1–11, 13–15 theo khuyến nghị; 12 bỏ hẳn khay trước. Ô nhận xét giữ cho ý kiến thêm.</p>
+    <div id="decisions"></div>
+  </section>
+
+  <section class="sec" id="s-export">
+    <h2>Gửi nhận xét</h2>
+    <p class="sub">Khi nhận xét được lưu chung (dòng trạng thái đầu trang), Claude đọc thẳng được, không cần chép. Nếu không, chép bản markdown dưới đây rồi dán vào hội thoại. Chỉ gồm những ô đã chọn hoặc đã ghi chú.</p>
+    <div class="row2"><button class="btn" id="copy" type="button">Chép nhận xét</button><button class="btn ghost" id="clear" type="button">Xoá hết nhận xét</button><span class="kv" id="clear-ask" hidden>Xoá hết, không lấy lại được? <button class="btn" id="clear-yes" type="button">Xoá</button> <button class="btn ghost" id="clear-no" type="button">Thôi</button></span></div>
+    <textarea class="out" id="out" readonly aria-label="Bản nhận xét"></textarea>
+  </section>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+/* ---------- data ---------- */
+const AGES=[{k:'e',n:'Explorer',c:'var(--age-e)'},{k:'d',n:'Discoverer',c:'var(--age-d)'},{k:'s',n:'Scientist',c:'var(--age-s)'}];
+const ST={
+  keep:{n:'Giữ',c:'st-keep'}, done:{n:'Đã đổi · Đợt 1',c:'st-done'}, plan:{n:'Đã có kế hoạch',c:'st-plan'},
+  change:{n:'Sẽ đổi',c:'st-change'}, new:{n:'Mới',c:'st-new'}, later:{n:'Sau beta',c:'st-later'}, no:{n:'Không dùng',c:'st-no'}
+};
+const STDOT={keep:'#C9B993',done:'#3F7A33',plan:'#F0C873',change:'#E2A52A',new:'#A93A27',later:'#2E4A6E',no:'transparent'};
+
+const LEVELS=[
+  ['Bé làm gì với hình','<b>Nhận ra và ráp lại</b> (khám phá, chỉ mặt gọi tên)','<b>Hệ thống hoá và tìm quy luật</b> (Duy 28/11: tự dựng, rồi rút ra cái chung)','<b>Dùng hình để suy luận</b>: hỏi vì sao, nối mạch (Duy 28/11)'],
+  ['Nguyên tắc (mới, 28/11)','<b>Một việc một lúc:</b> mỗi chạm là một quyết định, phản hồi ngay, không nút Xong, không phải nhớ hay bỏ ra','Ráp rồi chấm, tối đa 2 lần thử','Ráp, rồi suy luận trên hình'],
+  ['DOK câu ráp hình','2','2','2 (ráp) + 3 (câu hỏi trên hình)'],
+  ['Bảng','Có hình nền, đặt sẵn 1 thẻ làm mốc','Trống một phần, có mũi tên và trục','Trống, có thẻ thừa gây nhiễu'],
+  ['Thẻ','3 thẻ (đ), chỉ hình, linh vật đọc tên','3–5 thẻ, hình kèm từ mới của bài','4–6 thẻ, chữ là chính'],
+  ['Sau khi ráp xong','Xong câu','Xong câu','Bước 2: một câu hỏi trên hình vừa ráp'],
+  ['Ở đâu trong bài','Chủ yếu Chơi; Quiz câu 5','Quiz câu 5; câu 6 là <code>claim_check</code>','Quiz câu 5 và 6'],
+  ['Khi sai','Ô hoặc giỏ đang sáng; thẻ sai nảy về, không dấu sai. <b>Gợi ý tự động</b> (Duy 28/11): đọc hint, lựa chọn đúng nhún nhẹ; hết lượt thì nâng lên, đọc tên (SK-084)','Thẻ đúng khoá, thẻ sai về kho; gợi ý là nút','Như Discoverer, không tự đọc gợi ý'],
+  ['Số công cụ dùng','7 (bỏ 4)','10','11']
+];
+
+const CURRENT=[
+  {id:'T01',name:'single_choice',vi:'Chọn một',mech:'1 · Chạm là trả lời',dg:'choice',
+    e:{n:244,st:'done',t:'2–3 hình, chạm là trả lời'},d:{n:256,st:'done',t:'3–4 lựa chọn'},s:{st:'keep',t:'4 lựa chọn'},
+    change:'Đợt 1 đã xáo lựa chọn. Không đổi thêm. Vẫn là dạng chính cho câu 1, 3, 4.'},
+  {id:'T02',name:'true_false',vi:'Đúng / sai',mech:'1 · Chạm là trả lời',dg:'tf',
+    e:{n:251,st:'keep',t:'Gật/lắc có hình; câu 6 misconception'},d:{n:234,st:'change',t:'Câu 6 lời Na (DOK 3) → claim_check'},s:{st:'change',t:'Chỉ DOK 1–2'},
+    change:'Discoverer: câu 6 chuyển sang claim_check (Đợt 2, đã có kế hoạch). TF chỉ còn cho DOK 1–2.'},
+  {id:'T03',name:'multi_choice',vi:'Chọn nhiều',mech:'2 · Chọn nhiều rồi Xong',dg:'multi',
+    e:{st:'no',t:'—'},d:{n:77,st:'done',t:'Số đáp án đúng 1–3, không báo số'},s:{st:'keep',t:'Như Discoverer'},
+    change:'Đợt 1: luật multi_choice_correct_spread. Cũng là "chọn nhiều rồi Xong" như khay; 77 câu, gần như mọi bài Discoverer ở câu 3. Đề xuất bài mới dùng giỏ 2 ngăn trong Quiz (mỗi thẻ có phản hồi ngay), câu cũ đổi khi mở lại bài. Quyết định 13.'},
+  {id:'T04',name:'fill_blank_bank',vi:'Điền từ từ kho',mech:'3 · Đặt thẻ vào ô',dg:'blank',
+    e:{st:'no',t:'—'},d:{n:81,st:'done',t:'Câu Từ mới, kho 3–4 từ'},s:{st:'keep',t:'Thêm fill_blank_free ở GĐ 2'},
+    change:'Đợt 1: thành câu Từ mới (câu 2). Không đổi thêm.'},
+  {id:'T05',name:'order_sequence',vi:'Sắp thứ tự',mech:'3 · Đặt thẻ vào ô',dg:'row',
+    e:{n:37,st:'change',t:'37 câu giữ; bài mới: từng ô một'},d:{n:28,st:'keep',t:'3–5 thẻ, có mũi tên'},s:{st:'change',t:'Bài mới dùng arrange_board row'},
+    change:'Giữ nguyên 65 câu cũ. Bài mới dùng arrange_board layout row. Explorer: ô sáng lần lượt, chạm thẻ là vào, sai nảy về (nguyên tắc "một việc một lúc"); 37 câu cũ xét lại sau playtest.'},
+  {id:'T06',name:'picture_bar_chart',vi:'Biểu đồ cột tranh',mech:'1 · Chạm là trả lời',dg:'bars',
+    e:{st:'no',t:'—'},d:{n:3,st:'done',t:'Tên cột luôn hiện'},s:{st:'keep',t:'Thêm đồ thị đường ở GĐ 2'},
+    change:'Đợt 1: tên cột luôn hiện. Thuộc nhóm comparison; dùng nhiều hơn ở bài thí nghiệm, đo.'},
+  {id:'T07',name:'sort_into_groups',vi:'Xếp vào giỏ (Chơi)',mech:'4 · Xếp vào nhóm',dg:'groups',
+    e:{n:8,st:'change',t:'Từng giỏ một (Duy 28/11)'},d:{st:'change',t:'Nhóm theo tiêu chí bé đọc'},s:{st:'new',t:'Vòng giao nhau (venn)'},
+    change:'Explorer (Duy 28/11): mỗi lúc chỉ một giỏ mở, to, ở giữa; xếp đủ thì giỏ đóng, giỏ kế mở; không nút Xong; giỏ cuối bé vẫn chạm. Engine giữ, thêm current_group; nội dung không đổi trường nào (thứ tự group trong file = thứ tự giỏ mở). Gộp vào SK-071 bước 2. Quiz Explorer không đem giỏ vào; dùng single_choice có hình giỏ.'},
+  {id:'T08',name:'build_tray',vi:'Bày khay (Chơi)',mech:'4 · Xếp vào nhóm',dg:'tray',
+    e:{n:56,st:'change',t:'Bỏ: 56 bài đổi sang giỏ (SK-071 bước 2)'},d:{n:78,st:'change',t:'Bỏ: 78 khay đổi một lần sang dạng cuối theo lộ trình chủ đề'},s:{st:'no',t:'Không dùng'},
+    change:'Bỏ ở mọi nhóm (Duy 28/11: không hay, khó, phải chọn nhiều đáp án). Khay rút khỏi gói và app ngay (SK-078, quyết định 12); 134 bài (56 + 78) tạm không có Chơi. Discoverer: khay là phân nhóm → giỏ 3 giỏ; khay là vòng, chuỗi, tầng bị ép vào khay → chờ arrange_board, đổi một lần (SK-079). Mục 1c.'}
+];
+
+/* Độ khó: f = việc bé làm cùng lúc (C chọn, Đ đọc, N nhớ, X tự quyết xong, S tự sửa, L suy luận); mỗi nhóm [mức 0–4, ghi chú] */
+const FACT={C:'chọn 1 trong n',Đ:'đọc chữ, biểu đồ, trục',N:'nhớ trạng thái',X:'tự quyết xong chưa',S:'tự tìm lỗi và sửa',L:'suy luận thêm trên hình'};
+const DK={0:['Không dùng','dk-0'],1:['Dễ','dk-1'],2:['Vừa','dk-2'],3:['Khó','dk-3'],4:['Quá sức','dk-4']};
+const DIFF=[
+  {id:'dk-t01',t:'T01 single_choice',f:'C',e:[1,'2–3 hình'],d:[1,''],s:[1,'độ khó phải đến từ nội dung câu hỏi']},
+  {id:'dk-t02',t:'T02 true_false',f:'C',e:[1,''],d:[1,''],s:[1,'câu 6 DOK 3 quá dễ ở dạng này → claim_check']},
+  {id:'dk-t03',t:'T03 multi_choice',f:'CNX',e:[3,'không có trong rules, đúng'],d:[2,'không báo số đáp án; 5–6 lựa chọn là Khó'],s:[2,'']},
+  {id:'dk-t04',t:'T04 fill_blank_bank',f:'CĐ',e:[4,'cần đọc'],d:[1,''],s:[1,'']},
+  {id:'dk-t05',t:'T05 order_sequence · ráp hết rồi chấm',f:'CNS',e:[3,'37 câu đang có, 3 thẻ; bài mới dùng từng ô một'],d:[2,'3–5 thẻ'],s:[2,'3–6 thẻ']},
+  {id:'dk-t06',t:'T06 picture_bar_chart',f:'CĐ',e:[4,'đọc trục, cột'],d:[2,'chỉnh tay: đọc biểu đồ là kỹ năng mới ở 7–9'],s:[1,'']},
+  {id:'dk-t07a',t:'T07 sort_into_groups · 3 giỏ cùng lúc (SK-071 bước 1)',f:'CN',e:[2,'Duy thử #1: còn khó'],d:[1,''],s:[1,'quá dễ; dùng venn, table']},
+  {id:'dk-t07b',t:'T07′ sort_into_groups · từng giỏ một (mới)',f:'C',e:[1,'mỗi chạm là có/không'],d:[1,'quá dễ; chỉ khi ≥ 4 nhóm'],s:[0,'']},
+  {id:'dk-t08',t:'T08 build_tray · all_required_and_no_limit',f:'CNXS',e:[4,'bỏ'],d:[3,'khay 3 chỗ, nhóm bắt buộc, món bẫy, tự bỏ ra → bỏ (Duy 28/11)'],s:[2,'bỏ']},
+  {id:'dk-ab',t:'arrange_board · ráp hết rồi chấm (row, axis, cycle, stack)',f:'CNS',e:[3,'không dùng kiểu này ở Explorer'],d:[2,''],s:[2,'']},
+  {id:'dk-ab1',t:'arrange_board · từng ô một (Explorer)',f:'C',e:[1,'ô sáng lần lượt, chạm thẻ là vào'],d:[1,'quá dễ'],s:[0,'']},
+  {id:'dk-ab2',t:'arrange_board · tree, table, venn',f:'CĐNS',e:[4,''],d:[3,'chỉ bài cuối chủ đề'],s:[2,'']},
+  {id:'dk-abf',t:'arrange_board + follow_up',f:'CNSL',e:[4,''],d:[3,'chỉ nếu Duy chọn cho bài cuối'],s:[2,'']},
+  {id:'dk-claim',t:'claim_check · 2 bước',f:'CĐNL',e:[4,''],d:[3,'1 câu/bài ở câu 6, chấp nhận'],s:[2,'']},
+  {id:'dk-web',t:'web_effect',f:'CĐNL+',e:[4,''],d:[4,''],s:[3,'sau beta']}
+];
+
+const LAYOUTS=[
+  {k:'row',dg:'row',t:'sequence, causal chain'},
+  {k:'axis',dg:'axis',t:'spectrum, timeline'},
+  {k:'cycle',dg:'cycle',t:'feedback loop'},
+  {k:'stack',dg:'stack',t:'layer'},
+  {k:'tree',dg:'tree',t:'hierarchy'},
+  {k:'table',dg:'table',t:'comparison'},
+  {k:'groups / venn',dg:'groups',t:'cluster'}
+];
+
+const TOOLS=[
+  {id:'sequence',en:'sequence',vi:'trình tự',why:'thấy các bước',tpl:'T05 → arrange_board · row',
+   e:{st:'keep',dg:'row3',t:'Xếp 3 hình trước – sau',m:'Quiz câu 5 hoặc Chơi',x:'lon-len/03 Con vật đẻ trứng: trứng → gà con → gà'},
+   d:{st:'keep',dg:'row',t:'Xếp 3–5 bước, có mũi tên',m:'Quiz câu 5',x:'ho-hap/02 Đường đi của không khí'},
+   s:{st:'new',dg:'rowwrong',t:'Tìm bước sai trong chuỗi rồi đổi chỗ',m:'Quiz câu 5, có thẻ nhiễu',x:'Hoá thạch hình thành (chuỗi có một bước đặt sai)'}},
+  {id:'cluster',en:'cluster',vi:'phân nhóm',why:'thấy điểm chung',tpl:'T07 (Chơi), T01 (Quiz Explorer) → arrange_board · groups / venn',
+   e:{st:'change',dg:'groupsturn',t:'Chơi: từng giỏ một, mỗi chạm là có/không. Quiz câu 5: single_choice "hình nào vào giỏ chim?", không cần format mới',m:'Chơi (đổi cách), Quiz câu 5',x:'goi-ten-va-nhom-dong-vat: giỏ chim mở trước, rồi cá, rồi thú'},
+   d:{st:'change',dg:'groups',t:'Nhóm theo tiêu chí bé đọc (nhãn giỏ là chữ)',m:'Quiz câu 5',x:'da-va-dat/05 Đá nào thấm nước'},
+   s:{st:'new',dg:'venn',t:'Hai vòng giao nhau: thẻ thuộc cả hai nhóm',m:'Quiz câu 5',x:'Vật dẫn điện và vật có từ tính'}},
+  {id:'loop',en:'feedback loop',vi:'vòng lặp',why:'tìm điểm can thiệp',tpl:'arrange_board · cycle',
+   e:{st:'new',dg:'cycle3',t:'Vòng đời 3–4 hình, một ô đặt sẵn',m:'Chơi hoặc Quiz câu 5',x:'lon-len/01 Vật sống nào cũng có vòng đời'},
+   d:{st:'new',dg:'cycle',t:'Vòng 4 bước, gắn tên từng mũi tên (bay hơi, ngưng tụ…)',m:'Quiz câu 5',x:'song-ho-va-vong-tuan-hoan-nuoc/06 Vòng tuần hoàn của nước'},
+   s:{st:'new',dg:'cyclecut',t:'Ráp vòng, rồi hỏi: chặn bước nào thì vòng dừng?',m:'Quiz câu 5 + câu hỏi trên hình',x:'Vòng carbon, vòng đời cây có hoa'}},
+  {id:'spectrum',en:'spectrum',vi:'thang mức độ',why:'bớt nghĩ cực đoan',tpl:'arrange_board · axis',
+   e:{st:'new',dg:'axis3',t:'3 mức: nhỏ – vừa – lớn, nóng – ấm – lạnh',m:'Quiz câu 5',x:'thoi-tiet-va-cac-mua/01 Thời tiết hôm nay'},
+   d:{st:'new',dg:'axis',t:'4–5 mức, có số đo hoặc tên mức',m:'Quiz câu 5',x:'da-va-dat/04-thang-do-cung-mohs'},
+   s:{st:'new',dg:'axisnew',t:'Đặt một vật mới vào thang, rồi chọn lý do',m:'Quiz câu 5–6',x:'Độ dẫn nhiệt của vật liệu'}},
+  {id:'layer',en:'layer',vi:'phân tầng',why:'nhìn sâu hơn',tpl:'arrange_board · stack',
+   e:{st:'new',dg:'stack3',t:'3 tầng trên hình nền có sẵn',m:'Chơi hoặc Quiz câu 5',x:'noi-song-tren-trai-dat/03 Rừng mưa nhiệt đới (tán – thân – nền rừng)'},
+   d:{st:'new',dg:'stack',t:'4 tầng, có nhãn chữ',m:'Quiz câu 5',x:'be-mat-trai-dat/03 Bên trong Trái Đất; dai-duong/05 Biển sâu tối tăm'},
+   s:{st:'new',dg:'stackq',t:'Ráp tầng, rồi hỏi: đi xuống thì điều gì đổi?',m:'Quiz câu 5 + câu hỏi trên hình',x:'Tầng khí quyển, nhiệt độ theo độ sâu'}},
+  {id:'comparison',en:'comparison',vi:'so sánh',why:'cân nhắc lựa chọn',tpl:'T06 + arrange_board · table',
+   e:{st:'new',dg:'same',t:'Hai hình: giống hay khác ở điểm này?',m:'Quiz câu 3',x:'co-the-cua-em/01 Con người cũng là động vật'},
+   d:{st:'change',dg:'table2',t:'Biểu đồ cột tranh (có) + bảng 2 cột đánh dấu (mới)',m:'Quiz câu 5',x:'da-va-dat/11 Nước thấm qua đất nào nhanh hơn'},
+   s:{st:'new',dg:'table',t:'Bảng nhiều tiêu chí, đọc bảng rồi kết luận',m:'Quiz câu 5',x:'So sánh các hành tinh'}},
+  {id:'timeline',en:'timeline',vi:'dòng thời gian',why:'thấy sự thay đổi',tpl:'arrange_board · axis (có mốc)',
+   e:{st:'no',dg:'timeline',t:'Không dùng: trẻ 5–7 chưa có khái niệm "rất lâu"',m:'',x:''},
+   d:{st:'new',dg:'timeline',t:'Trục có mốc: bây giờ – trước – rất lâu',m:'Quiz câu 5',x:'khung-long/01 Trái Đất rất lâu về trước'},
+   s:{st:'new',dg:'timelinescale',t:'Trục có tỉ lệ, khoảng cách đúng tỉ lệ',m:'Quiz câu 5',x:'Lịch sử sự sống trên Trái Đất'}},
+  {id:'causal',en:'causal chain',vi:'chuỗi nhân quả',why:'thấy hệ quả',tpl:'arrange_board · row (mắt trống)',
+   e:{st:'new',dg:'pair',t:'Một cặp "vì … nên …" bằng 2 hình',m:'Quiz câu 4',x:'cay-quanh-em/02 Cây cần gì để lớn (không tưới → cây héo)'},
+   d:{st:'new',dg:'chain',t:'Chuỗi 3 mắt, điền mắt còn thiếu',m:'Quiz câu 4–5',x:'thoi-tiet-va-thien-tai/04 Lũ lụt và hạn hán'},
+   s:{st:'new',dg:'branch',t:'Chuỗi rẽ nhánh, dự đoán hệ quả xa',m:'Quiz câu 5–6',x:'khung-long/05 Vì sao khủng long biến mất (bản Scientist)'}},
+  {id:'hierarchy',en:'hierarchy',vi:'phân cấp',why:'chia nhỏ vấn đề',tpl:'arrange_board · tree',
+   e:{st:'no',dg:'tree2',t:'Không dùng: cần giữ nhiều tầng trong đầu',m:'',x:''},
+   d:{st:'new',dg:'tree2',t:'Khoá phân loại có / không, 2 tầng',m:'Quiz câu 5',x:'da-va-dat/02 Nhìn kỹ các loại đá'},
+   s:{st:'new',dg:'tree',t:'Cây nhiều tầng, đặt sinh vật vào đúng nhánh',m:'Quiz câu 5',x:'Phân loại động vật có xương sống'}},
+  {id:'tension',en:'tension',vi:'sự đánh đổi',why:'thấy điều ưu tiên',tpl:'claim_check (+ balance)',
+   e:{st:'no',dg:'balance',t:'Không dùng: Explorer không có DOK 3',m:'',x:''},
+   d:{st:'plan',dg:'claim',t:'claim_check: Na nói đúng không, rồi chọn bằng chứng',m:'Quiz câu 6 (Đợt 2)',x:'ho-hap/01 Vì sao ta phải thở (q6)'},
+   s:{st:'new',dg:'balance',t:'Cân hai đĩa: xếp bằng chứng ủng hộ và bác bỏ',m:'Quiz câu 6',x:'Lan nói vũng nước biến mất vì đất uống hết'}},
+  {id:'constellation',en:'constellation',vi:'mạng lưới liên kết',why:'thấy mối liên hệ',tpl:'web_effect (mới)',
+   e:{st:'no',dg:'web',t:'Không dùng',m:'',x:''},
+   d:{st:'no',dg:'web',t:'Không dùng: Discoverer dạy chuỗi, chưa dạy lưới',m:'',x:''},
+   s:{st:'later',dg:'web',t:'Lưới thức ăn: mất một loài thì loài nào bị ảnh hưởng?',m:'Quiz câu 6',x:'Lưới thức ăn ở rạn san hô'}},
+  {id:'openfield',en:'open field',vi:'không gian mở',why:'giữ ý tưởng lạ',tpl:'không phải quiz',
+   e:{st:'keep',dg:'open',t:'Khởi động "Em nghĩ sao?", không chấm',m:'Khởi động',x:'Câu "Em nghĩ sao?" đầu chủ đề'},
+   d:{st:'keep',dg:'open',t:'Như Explorer',m:'Khởi động',x:''},
+   s:{st:'new',dg:'open',t:'Dự đoán trước thí nghiệm, không chấm; so lại sau bài',m:'Khởi động + Tổng kết',x:'Dự đoán vật nào chìm, vật nào nổi'}}
+];
+
+const DECISIONS=[
+  {id:'d1',q:'Một dạng arrange_board nhiều layout, hay mỗi công cụ một dạng riêng?',r:'Khuyến nghị: một dạng. Bé học một cách chơi, app một màn, engine một cách chấm.'},
+  {id:'d2',q:'Đồng ý bảng chia 12 công cụ × 3 nhóm tuổi? (Explorer bỏ timeline, hierarchy, tension, constellation)',r:'Khuyến nghị: đồng ý, chỉnh sau playtest.'},
+  {id:'d3',q:'Làm 3 layout đầu (cycle, axis, stack) song song Đợt 2 (claim_check), hay sau?',r:'Khuyến nghị: bước 1–2 (gắn hình tư duy, vẽ canvas) song song; code sau claim_check vì cùng gộp component "đặt thẻ vào ô".'},
+  {id:'d4',q:'Kéo label_diagram (≈ stack) và phân nhóm trong Quiz (groups) lên trước beta? (SK-043 xếp sau beta)',r:'Khuyến nghị: kéo lên bước 3–4.'},
+  {id:'d5',q:'Cho phép hình giấy cắt SVG của designer làm hình nền stack, cycle (ngoại lệ chính sách ảnh thật)?',r:'Lý do: tầng Trái Đất, vòng nước khó có ảnh thật đúng ý; đây là sơ đồ, không phải ảnh.'},
+  {id:'d6',q:'Chủ đề làm mẫu?',r:'Khuyến nghị: Explorer #8 Lớn lên (vòng đời) + Discoverer Sông hồ và vòng tuần hoàn nước, cùng layout cycle để thấy khác biệt theo tuổi.'},
+  {id:'d7',q:'Vòng (cycle) luôn có một ô đặt sẵn, hay xoay vòng kiểu nào cũng đúng?',r:'Khuyến nghị: luôn đặt sẵn một ô, dễ chấm và dễ hiểu với Explorer.'},
+  {id:'d8',q:'Từng giỏ một cho cả 64 bài Explorer, gồm 8 bài #1 đã đổi?',r:'Khuyến nghị: có. Gộp vào SK-071 bước 2 trước khi đổi 56 bài; nội dung không đổi trường nào, chỉ engine thêm current_group và designer làm biến thể màn.'},
+  {id:'d9',q:'Giỏ cuối (hình còn lại đều đúng): bé vẫn chạm từng hình, hay app tự đổ vào giỏ?',r:'Khuyến nghị: bé chạm, app đọc tên. Giữ nhịp, thêm một lần nghe từ, không thể sai.'},
+  {id:'d10',q:'Phân nhóm trong Quiz Explorer: dùng single_choice có hình giỏ ("hình nào vào giỏ chim?"), không đem sort_into_groups vào Quiz?',r:'Khuyến nghị: có. Không cần format mới, không cần luật chấm riêng.'},
+  {id:'d11',q:'arrange_board ở Explorer luôn "từng ô một" (ô sáng lần lượt, chạm thẻ là vào), không ráp-hết-rồi-chấm?',r:'Khuyến nghị: có, cùng nguyên tắc với giỏ. Discoverer và Scientist giữ ráp rồi chấm.'},
+  {id:'d12',q:'79 khay Discoverer thay bằng gì, khi nào? (a) mỗi bài đổi một lần sang dạng cuối theo lộ trình chủ đề, app vẫn đọc build_tray tới khi xong; (b) đổi máy móc sang giỏ trước, rồi đổi lần nữa khi có arrange_board?',r:'Khuyến nghị (a). Khay nào thực chất là phân nhóm thì đổi sang giỏ 3 giỏ ngay (engine đã có), khay là vòng/chuỗi/tầng thì chờ arrange_board.'},
+  {id:'d13',q:'multi_choice (77 câu Discoverer) cũng là "chọn nhiều rồi Xong". Giữ, giới hạn (1 câu/bài, 2 đáp án đúng), hay thay dần bằng giỏ 2 ngăn trong Quiz?',r:'Khuyến nghị: bài mới dùng giỏ 2 ngăn (arrange_board groups, mỗi thẻ phản hồi ngay); 77 câu cũ đổi khi mở lại bài.'},
+  {id:'d14',q:'Sáu luật lộ trình chủ đề R1–R6 (mục 1c): đồng ý thành luật máy kiểm, validate cảnh báo cấp chủ đề?',r:'Khuyến nghị: có. Bậc ghi ở _topic.md, không thêm trường vào bài; rules.json thêm topic.min_play_types và topic.curve.'},
+  {id:'d15',q:'Hai lộ trình mẫu (Explorer #1, Discoverer Sông hồ): content-editor làm hai chủ đề này trước, Duy xem rồi mới áp cho 21 chủ đề?',r:'Khuyến nghị: có. Explorer #1 đang là mẫu của SK-071, làm tiếp trên nó đỡ mở bài hai lần.'}
+];
+
+/* Lộ trình quiz theo chủ đề */
+const LT_NOW=[
+  ['Explorer #1 · Gọi tên và nhóm động vật, 8 bài','8/8 cùng một câu Chơi "Em xếp mỗi con vật vào đúng giỏ nhé"','6 câu chỉ dùng SC và TF (5 bài thêm một OS ở câu 4); bài 2–8 đều mở SC rồi TF, bài 1 là TF · SC · TF · SC · SC · SC'],
+  ['Discoverer · Sông hồ và vòng tuần hoàn nước, 7 bài','7/7 khay; khay bài 6 là "ghép một vòng tuần hoàn, mỗi chặng một hình", tức ráp vòng bị ép vào khay','5/7 cùng dãy SC · điền từ · MC · OS · TF · TF; bài 2 câu 3 là SC, bài 7 câu 4 là biểu đồ cột; 3 cặp bài liền nhau trùng y hệt']
+];
+const LT_RULES=[
+  {id:'lt-r1',n:'R1',t:'Đường độ khó tăng dần',d:'Mỗi bài có một bậc 1–4 cho Chơi và câu 5. Bài 1–2 bậc 1, giữa bậc 2–3, bài cuối bậc 4. Bậc không được giảm.',m:'topic_curve_drop'},
+  {id:'lt-r2',n:'R2',t:'Hai bài liền nhau không cùng dạng Chơi',d:'Một chủ đề dùng ít nhất 3 dạng hoặc layout Chơi khác nhau.',m:'topic_play_repeat · topic_play_variety'},
+  {id:'lt-r3',n:'R3',t:'Dãy format 6 câu không lặp y hệt',d:'Hai bài liền nhau không cùng dãy. Cả chủ đề dùng mỗi format cho phép của nhóm tuổi ít nhất một lần.',m:'topic_quiz_same_sequence · topic_format_unused'},
+  {id:'lt-r4',n:'R4',t:'Bài cuối là bài ráp hình lớn',d:'Chơi hoặc câu 5 ráp hình tư duy của cả chủ đề, thẻ lấy từ các bài trước: vừa ôn, vừa khó nhất.',m:'topic_last_not_capstone'},
+  {id:'lt-r5',n:'R5',t:'Khởi động và ôn tập trộn dạng',d:'3 câu Khởi động có ít nhất 2 dạng; ôn tập (mastery) rút câu từ mọi dạng của chủ đề.',m:'warmup_same_format'},
+  {id:'lt-r6',n:'R6',t:'Bậc ghi ở _topic.md',d:'Bảng lộ trình (bài, Chơi, câu 5, bậc) nằm trong _topic.md, không thêm trường vào bài. rules.json mỗi nhóm thêm topic.min_play_types (3) và topic.curve (rising).',m:'validate đọc bảng'}
+];
+const LT_BAC=[
+  ['1','2 lựa chọn · 2 giỏ, 4 thẻ dễ phân biệt · 3 thẻ có ô mốc','Dễ: SC, TF, điền từ, giỏ 3 giỏ','Dễ'],
+  ['2','3 lựa chọn · 2 giỏ, 4 thẻ gần nhau hơn · 3 thẻ, có hoặc không mốc','Vừa: OS, arrange_board ráp rồi chấm, biểu đồ cột','Vừa: arrange_board'],
+  ['3','3 giỏ, 5 thẻ · 3 thẻ không mốc · lựa chọn gần giống nhau','Vừa có thẻ nhiễu · axis có số đo · cycle gắn tên mũi tên','arrange_board + follow_up'],
+  ['4','Ráp hình lớn: 3 giỏ, 6 thẻ, hoặc 4 thẻ ráp, lấy từ nhiều bài','Khó: tree, table, claim_check · ráp hình lớn','Khó: balance, web_effect · ráp hình lớn']
+];
+const LT_EX=[
+  {id:'lt-ex-e',age:'e',t:'Explorer #1 · Gọi tên và nhóm động vật (8 bài; mọi Chơi là từng giỏ một hoặc từng ô một)',cols:['Bài','Chơi','Câu 5'],rows:[
+    ['1 Những con vật quen thuộc','giỏ, 2 giỏ (nuôi trong nhà / ngoài đồng), 4 thẻ','SC 2 hình',1],
+    ['2 Động vật có vú','axis nhỏ → lớn, 3 thú có vú (chuột · chó · voi), ô mốc','TF có hình',1],
+    ['3 Chim và bò sát','giỏ, 2 giỏ (chim / bò sát), 4 thẻ','row 3 thẻ: trứng → chim non → chim',2],
+    ['4 Cá và lưỡng cư','cycle 3 thẻ vòng đời ếch, ô mốc','SC 3 hình',2],
+    ['5 Cơ thể các con vật','axis số chân 0 · 2 · 4 (rắn · chim · chó)','SC có hình giỏ: "hình nào vào giỏ 4 chân?"',2],
+    ['6 Con vật ăn gì?','giỏ, 3 giỏ (ăn cỏ / ăn thịt / cả hai), 5 thẻ','TF',3],
+    ['7 Côn trùng và con vật nhiều chân','axis số chân 6 · 8 · nhiều, không mốc','SC 3 hình gần giống',3],
+    ['8 Ốc, bạch tuộc và con vật ở biển','RÁP HÌNH LỚN: giỏ 3 giỏ thú · chim · cá, 6 thẻ từ bài 1–7','row 4 thẻ',4]],
+   note:'Bốn dạng Chơi (giỏ, axis, cycle, row), không bài nào liền nhau trùng; câu 5 đổi qua 4 format.'},
+  {id:'lt-ex-d',age:'d',t:'Discoverer · Sông hồ và vòng tuần hoàn nước (7 bài; thay 7 khay)',cols:['Bài','Chơi (thay khay)','Câu 5','Câu 6'],rows:[
+    ['1 Sông bắt đầu từ đâu?','row 4 thẻ: nguồn → suối → sông → biển, có mũi tên','TF','TF',1],
+    ['2 Thác nước và hẻm núi','giỏ 3 giỏ cùng lúc (thác / hẻm núi / cả hai)','SC','TF',1],
+    ['3 Sông bồi đất','row chuỗi nhân quả, mắt giữa trống: nước chảy chậm → ? → châu thổ','điền từ','TF',2],
+    ['4 Hồ, đầm và vùng ngập nước','giỏ 3 giỏ theo cách hình thành (băng / núi lửa / người đắp)','OS','claim_check',2],
+    ['5 Nước ngầm','stack 4 tầng có nhãn: mặt đất · đất · tầng nước ngầm · đá','biểu đồ cột','TF',3],
+    ['6 Vòng tuần hoàn của nước','cycle 4 bước, gắn tên mũi tên (bay hơi, ngưng tụ, mưa, chảy)','axis','claim_check',3],
+    ['7 Sinh vật ở sông và hồ','RÁP HÌNH LỚN: table nơi sống × sinh vật, thẻ từ bài 1–6','tree khoá có/không','claim_check',4]],
+   note:'Sáu dạng Chơi; multi_choice không còn (quyết định 13); câu 6 đổi giữa TF và claim_check thay vì 7 lần TF.'}
+];
+
+/* ---------- diagrams (viewBox 200×110) ---------- */
+const C={paper:'#FBF6EA',sunk:'#E6D9BC',lom:'#E2D4B4',ink:'#1E1B18',sub:'#4E4336',red:'#A93A27',yel:'#E2A52A',green:'#3F7A33'};
+let ACC='#3B6E6A';
+const R=(x,y,w,h,f,rx=6)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${rx}" fill="${f}"/>`;
+const card=(x,y,w,h,on)=>on?R(x,y+2,w,h,shade(ACC))+R(x,y,w,h,ACC)+`<circle cx="${x+w/2}" cy="${y+h/2}" r="${Math.min(w,h)/4.2}" fill="${C.paper}" opacity=".85"/>`
+                           :R(x,y,w,h,C.sunk);
+const chip=(x,y,w=26,h=18)=>R(x,y+2,w,h,'#C9B993',5)+R(x,y,w,h,C.paper,5)+`<circle cx="${x+w/2}" cy="${y+h/2}" r="4" fill="${ACC}" opacity=".7"/>`;
+const arrow=(x1,y1,x2,y2,c=C.sub)=>{const a=Math.atan2(y2-y1,x2-x1),s=5;return `<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="${c}" stroke-width="2" stroke-linecap="round"/><path d="M${x2} ${y2} L${x2-s*Math.cos(a-.5)} ${y2-s*Math.sin(a-.5)} L${x2-s*Math.cos(a+.5)} ${y2-s*Math.sin(a+.5)}Z" fill="${c}"/>`};
+const txt=(x,y,s,sz=9,c=C.sub,anchor='middle',w=700)=>`<text x="${x}" y="${y}" font-family="Phudu,sans-serif" font-weight="${w}" font-size="${sz}" fill="${c}" text-anchor="${anchor}">${s}</text>`;
+function shade(hex){const n=parseInt(hex.slice(1),16);const f=v=>Math.max(0,Math.round(v*.7));return '#'+[f(n>>16),f((n>>8)&255),f(n&255)].map(v=>v.toString(16).padStart(2,'0')).join('')}
+const bank=(n,y=86)=>{let s='',w=26,g=8,x0=100-(n*w+(n-1)*g)/2;for(let i=0;i<n;i++)s+=chip(x0+i*(w+g),y);return s};
+const rowSlots=(n,filled,y=24,h=36)=>{const w=n>4?26:32,g=n>4?12:16,x0=100-(n*w+(n-1)*g)/2;let s='';for(let i=0;i<n;i++){s+=card(x0+i*(w+g),y,w,h,filled.includes(i));if(i<n-1)s+=arrow(x0+i*(w+g)+w+2,y+h/2,x0+(i+1)*(w+g)-3,y+h/2)}return s};
+const circlePos=(n,cx,cy,r)=>Array.from({length:n},(_,i)=>{const a=-Math.PI/2+i*2*Math.PI/n;return [cx+r*Math.cos(a),cy+r*Math.sin(a)]});
+
+const DG={
+  choice:()=>[0,1,2].map(i=>card(30+i*50,22,40,52,i===1)).join('')+txt(100,96,'chạm là trả lời',9),
+  tf:()=>R(40,16,120,34,C.sunk)+card(46,60,48,34,false)+card(106,60,48,34,true)+`<path d="M60 77 l6 6 l12 -12" stroke="${C.sub}" stroke-width="3" fill="none" stroke-linecap="round"/>`,
+  multi:()=>[0,1,2,3].map(i=>card(18+i*42,22,34,44,i===0||i===2)).join('')+R(150,76,34,22,C.red,8)+arrow(158,87,176,87,C.paper),
+  blank:()=>R(18,22,50,8,C.lom,3)+card(74,16,44,22,false)+R(124,22,58,8,C.lom,3)+R(18,44,90,8,C.lom,3)+bank(3,74),
+  row:()=>rowSlots(4,[0,1])+bank(2),
+  row3:()=>rowSlots(3,[0])+bank(2),
+  rowwrong:()=>rowSlots(4,[0,1,2,3])+`<circle cx="${100-(4*32+3*16)/2+32+16+16}" cy="22" r="7" fill="${C.yel}"/>`+txt(100-(4*32+3*16)/2+64,25,'?',10,C.ink)+txt(100,92,'bước nào đặt sai?',9),
+  bars:()=>{let s='';[[3,'A'],[5,'B'],[2,'C']].forEach(([v,l],i)=>{for(let k=0;k<v;k++)s+=R(52+i*38,80-k*11,26,9,k%2?ACC:shade(ACC),2);s+=txt(65+i*38,100,l,10,C.ink)});return s},
+  groups:()=>[0,1,2].map(i=>`<path d="M${22+i*58} 40 h46 l-6 34 a6 6 0 0 1 -6 5 h-22 a6 6 0 0 1 -6 -5z" fill="${C.sunk}"/>`+R(28+i*58,24,34,12,C.lom,4)+chip(32+i*58,50,26,16)).join('')+bank(2,88),
+  groupsturn:()=>`<path d="M62 30 h76 l-8 46 a7 7 0 0 1 -7 6 h-46 a7 7 0 0 1 -7 -6z" fill="${C.sunk}"/>`+`<circle cx="100" cy="22" r="10" fill="${ACC}" opacity=".8"/>`+chip(74,46)+chip(104,46)
+    +[0,1].map(i=>`<g opacity=".35"><path d="M${150+i*22} 12 h18 l-2 12 a2 2 0 0 1 -2 2 h-10 a2 2 0 0 1 -2 -2z" fill="${C.lom}"/></g>`).join('')+txt(170,36,'2/3 · 3/3',7)
+    +bank(3,88)+arrow(100,84,100,78,C.red),
+  groups2:()=>[0,1].map(i=>`<path d="M${44+i*64} 34 h50 l-6 38 a6 6 0 0 1 -6 5 h-26 a6 6 0 0 1 -6 -5z" fill="${C.sunk}"/>`+`<circle cx="${69+i*64}" cy="24" r="8" fill="${C.lom}"/>`+chip(56+i*64,46,26,16)).join('')+bank(2,86),
+  venn:()=>`<circle cx="80" cy="48" r="36" fill="${ACC}" opacity=".18"/><circle cx="120" cy="48" r="36" fill="${C.yel}" opacity=".28"/>`+chip(54,40)+chip(87,40)+chip(122,40)+txt(62,24,'A',10,C.ink)+txt(138,24,'B',10,C.ink)+bank(2,90),
+  tray:()=>`<ellipse cx="100" cy="58" rx="70" ry="30" fill="${C.sunk}"/>`+chip(60,44)+chip(88,52)+chip(116,42)+bank(2,92),
+  axisBase:(n,lbl,marks)=>{const x0=24,x1=176;let s=arrow(100,78,x1+8,78)+arrow(100,78,x0-8,78);const w=n>4?24:30,step=(x1-x0)/(n-1);for(let i=0;i<n;i++){const x=x0+i*step;s+=`<line x1="${x}" y1="74" x2="${x}" y2="82" stroke="${C.sub}" stroke-width="2"/>`;s+=card(x-w/2,30,w,34,i===0);if(marks)s+=txt(x,96,marks[i],8)}if(lbl){s+=txt(x0-6,96,lbl[0],8,C.ink,'start');s+=txt(x1+6,96,lbl[1],8,C.ink,'end')}return s},
+  axis3:()=>DG.axisBase(3,['ít','nhiều']),
+  axis:()=>DG.axisBase(5,['mềm','cứng']),
+  axisnew:()=>DG.axisBase(5,null)+chip(87,6)+arrow(100,26,100,29,C.red)+txt(100,98,'vật mới ở đâu? vì sao?',8),
+  timeline:()=>DG.axisBase(4,null,['rất lâu','','trước','nay']),
+  timelinescale:()=>{let s=arrow(16,78,190,78);[20,34,120,182].forEach((x,i)=>{s+=`<line x1="${x}" y1="74" x2="${x}" y2="82" stroke="${C.sub}" stroke-width="2"/>`+card(x-11,40,22,28,i===3)});s+=txt(100,98,'khoảng cách theo tỉ lệ',8);return s},
+  cycleBase:(n,filled,cut)=>{const P=circlePos(n,100,52,34);let s=`<circle cx="100" cy="52" r="34" fill="none" stroke="${C.lom}" stroke-width="2"/>`;P.forEach(([x,y],i)=>{const[nx,ny]=P[(i+1)%n];const mx=(x+nx)/2,my=(y+ny)/2;const dx=mx-100,dy=my-52,l=Math.hypot(dx,dy);const ax=100+dx/l*38,ay=52+dy/l*38;const tx=-dy/l*4,ty=dx/l*4;s+=arrow(ax-tx,ay-ty,ax+tx,ay+ty,cut===i?C.red:C.sub);if(cut===i)s+=`<path d="M${ax-6} ${ay-6} l12 12 M${ax+6} ${ay-6} l-12 12" stroke="${C.red}" stroke-width="2.5"/>`});P.forEach(([x,y],i)=>s+=card(x-13,y-12,26,24,filled.includes(i)));return s},
+  cycle3:()=>DG.cycleBase(3,[0]),
+  cycle:()=>DG.cycleBase(4,[0,1]),
+  cyclecut:()=>DG.cycleBase(4,[0,1,2,3],1),
+  stackBase:(n,label,q)=>{let s='';const h=n>3?15:20,y0=14;for(let i=0;i<n;i++){const y=y0+i*(h+4);const c=[ '#C7DDB8','#9CC08A','#B98A5A','#7E5A3C'][i%4];s+=R(30,y,104,h,c,4);s+=card(142,y,30,h,i===0);if(label)s+=R(36,y+h/2-3,40,6,C.paper,3)}if(q)s+=arrow(22,y0,22,y0+n*(h+4)-6,C.red)+txt(100,104,'đi xuống thì điều gì đổi?',8);return s},
+  stack3:()=>DG.stackBase(3,false),
+  stack:()=>DG.stackBase(4,true),
+  stackq:()=>DG.stackBase(4,true,true),
+  tree:()=>{let s='';const L=(x1,y1,x2,y2)=>`<path d="M${x1} ${y1} V${(y1+y2)/2} H${x2} V${y2}" stroke="${C.sub}" stroke-width="2" fill="none"/>`;s+=L(100,24,56,40)+L(100,24,144,40);[56,144].forEach(x=>{s+=L(x,52,x-22,66)+L(x,52,x+22,66)});s+=R(84,10,32,14,C.lom,4)+R(42,40,28,12,C.lom,4)+R(130,40,28,12,C.lom,4);[34,78,122,166].forEach((x,i)=>s+=card(x-13,66,26,26,i<2));return s},
+  tree2:()=>{const L=(x1,y1,x2,y2)=>`<path d="M${x1} ${y1} V${(y1+y2)/2} H${x2} V${y2}" stroke="${C.sub}" stroke-width="2" fill="none"/>`;return L(100,32,60,52)+L(100,32,140,52)+R(70,12,60,20,C.lom,6)+txt(100,26,'có … ?',9,C.ink)+txt(74,48,'có',8)+txt(128,48,'không',8)+card(42,54,36,32,true)+card(122,54,36,32,false)+bank(1,92)},
+  table:()=>{let s='';for(let r=0;r<4;r++)for(let c=0;c<4;c++){const x=30+c*36,y=12+r*22;if(r===0||c===0)s+=R(x,y,32,18,C.lom,4);else s+=R(x,y,32,18,C.sunk,4)+((r+c)%2?`<circle cx="${x+16}" cy="${y+9}" r="5" fill="${ACC}"/>`:'')}return s},
+  table2:()=>{let s='';for(let r=0;r<4;r++)for(let c=0;c<3;c++){const x=46+c*38,y=12+r*22;if(r===0||c===0)s+=R(x,y,34,18,C.lom,4);else s+=R(x,y,34,18,C.sunk,4)+(((r+c)%2)?`<path d="M${x+11} ${y+9} l4 4 l8 -8" stroke="${ACC}" stroke-width="2.5" fill="none" stroke-linecap="round"/>`:'')}return s},
+  same:()=>card(30,18,56,50,true)+card(114,18,56,50,true)+R(62,78,34,22,C.paper,8)+txt(79,94,'=',14,C.ink)+R(104,78,34,22,C.paper,8)+txt(121,94,'≠',14,C.ink),
+  pair:()=>card(36,24,48,48,true)+arrow(90,48,112,48)+card(116,24,48,48,false)+txt(60,90,'vì',9)+txt(140,90,'nên',9),
+  chain:()=>rowSlots(3,[0,2])+bank(3),
+  branch:()=>card(16,40,28,26,true)+arrow(46,53,64,53)+card(66,40,28,26,true)+arrow(96,48,120,28)+arrow(96,58,120,78)+card(122,14,28,24,false)+card(122,66,28,24,false)+arrow(152,26,168,26)+card(170,14,22,24,false),
+  claim:()=>`<path d="M14 14 h82 a6 6 0 0 1 6 6 v20 a6 6 0 0 1 -6 6 h-62 l-8 8 v-8 h-12 a6 6 0 0 1 -6 -6 v-20 a6 6 0 0 1 6 -6z" fill="${C.sunk}"/>`+card(18,62,36,30,false)+card(60,62,36,30,true)+txt(57,58,'bước 1',8)+[0,1,2].map(i=>R(112,14+i*28,78,22,i===0?ACC:C.sunk,5)).join('')+txt(151,104,'bước 2: lý do',8),
+  balance:()=>`<path d="M100 66 l-10 18 h20z" fill="${C.sub}"/><line x1="36" y1="60" x2="164" y2="66" stroke="${C.ink}" stroke-width="3" stroke-linecap="round"/>`+R(30,40,40,18,C.sunk,5)+R(130,46,40,18,C.sunk,5)+chip(37,26)+chip(137,32)+txt(50,100,'ủng hộ',8)+txt(150,100,'bác bỏ',8),
+  web:()=>{const N=[[40,24],[100,16],[160,28],[64,58],[130,56],[44,92],[104,90],[168,86]];const E=[[0,1],[1,2],[0,3],[1,3],[1,4],[2,4],[3,5],[3,6],[4,6],[4,7]];let s=E.map(([a,b])=>`<line x1="${N[a][0]}" y1="${N[a][1]}" x2="${N[b][0]}" y2="${N[b][1]}" stroke="${C.lom}" stroke-width="2" stroke-dasharray="4 3"/>`).join('');N.forEach(([x,y],i)=>s+=`<circle cx="${x}" cy="${y}" r="9" fill="${i===4?C.red:(i===6||i===7||i===1||i===2?ACC:C.sunk)}"/>`);s+=`<path d="M124 50 l12 12 M136 50 l-12 12" stroke="${C.paper}" stroke-width="2.5"/>`;return s},
+  open:()=>{let s='';[[40,24,'o'],[70,30,'x'],[104,20,'o'],[140,26,'x'],[168,22,'o'],[34,58,'x'],[66,62,'o'],[100,54,'x'],[136,60,'o'],[166,56,'x'],[52,90,'o'],[88,92,'x'],[124,88,'o'],[160,92,'x']].forEach(([x,y,k],i)=>{s+=k==='o'?`<circle cx="${x}" cy="${y}" r="5" fill="none" stroke="${i%3?C.sub:ACC}" stroke-width="2.2"/>`:`<path d="M${x-4} ${y-4} l8 8 M${x+4} ${y-4} l-8 8" stroke="${C.sub}" stroke-width="2.2" stroke-linecap="round"/>`});return s+`<path d="M20 44 Q60 36 100 42 T180 40" stroke="${C.lom}" stroke-width="2" fill="none" stroke-dasharray="4 4"/>`}
+};
+function svg(kind,acc,label){ACC=acc||'#3B6E6A';const f=DG[kind]||DG.choice;return `<svg viewBox="0 0 200 110" role="img" aria-label="${label||kind}">${f()}</svg>`}
+
+/* ---------- state ---------- */
+const KEY='sk-quiz-templates-review-v1';
+let REV={};
+try{REV=JSON.parse(localStorage.getItem(KEY)||'{}')||{}}catch(e){REV={}}
+/* Shared store (db capability) when available; localStorage otherwise. */
+let DB=null;const pending={},timers={},chain={};
+function setSync(html){document.getElementById('sync').innerHTML=html}
+function writeOne(id){
+  if(!DB)return;
+  const r=REV[id]||{};const body={v:r.v||null,note:(r.note||'').slice(0,2000),at:new Date().toISOString()};
+  const ref=DB.collection('reviews').doc(id);
+  chain[id]=(chain[id]||Promise.resolve()).then(()=>(body.v||body.note.trim())?ref.set(body):ref.delete())
+    .catch(e=>{setSync('<b>Chưa lưu được nhận xét lên kho chung</b> ('+esc(e&&e.code||'lỗi')+'). Nhận xét vẫn giữ trên máy này; dùng nút Chép nhận xét ở cuối trang.')});
+}
+function queue(id,delay){clearTimeout(timers[id]);timers[id]=setTimeout(()=>{timers[id]=null;writeOne(id)},delay)}
+const save=(id,delay=0)=>{try{localStorage.setItem(KEY,JSON.stringify(REV))}catch(e){}if(id)queue(id,delay);updateCount();renderOut()};
+function syncUI(){
+  document.querySelectorAll('.rv').forEach(el=>{const r=REV[el.dataset.id]||{};el.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.v===r.v))});
+  document.querySelectorAll('textarea.note').forEach(t=>{if(document.activeElement!==t)t.value=(REV[t.dataset.id]||{}).note||''});
+  updateCount();renderOut();
+}
+async function connect(){
+  let db=null;
+  try{db=window.claude&&window.claude.use?await window.claude.use('db'):null}catch(e){db=null}
+  if(!db){setSync('Nhận xét chỉ lưu trên máy này. Xong thì bấm <b>Chép nhận xét</b> ở cuối trang và dán vào hội thoại.');return}
+  DB=db;
+  const slow=setTimeout(()=>setSync('Chưa kết nối được kho nhận xét chung; nhận xét vẫn giữ trên máy này.'),10000);
+  let first=true;
+  db.collection('reviews').onSnapshot(snap=>{
+    if(!snap.metadata.fromCache){clearTimeout(slow);setSync('<b>Nhận xét được lưu chung.</b> Claude đọc thẳng được; không cần chép.')}
+    const fresh={};snap.docs.forEach(d=>{const x=d.data()||{};fresh[d.id]={v:x.v||null,note:x.note||''}});
+    if(first&&!snap.metadata.fromCache){
+      first=false;
+      /* Push local-only notes made before the store answered. */
+      Object.keys(REV).forEach(id=>{const r=REV[id];if(r&&(r.v||(r.note||'').trim())&&!fresh[id])writeOne(id)});
+    }
+    Object.keys(fresh).forEach(id=>{if(!timers[id]||!REV[id])REV[id]=fresh[id]});
+    snap.docChanges().forEach(c=>{if(c.type==='removed')delete REV[c.doc.id]});
+    try{localStorage.setItem(KEY,JSON.stringify(REV))}catch(e){}
+    syncUI();
+  },e=>{clearTimeout(slow);DB=null;setSync('Không mở được kho nhận xét chung ('+esc(e&&e.code||'lỗi')+'). Nhận xét chỉ lưu trên máy này; dùng nút Chép nhận xét.')});
+}
+let F={age:'all',st:new Set(Object.keys(ST))};
+const accOf=k=>({e:'#3B6E6A',d:'#A93A27',s:'#2E4A6E'})[k];
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'})[c]);
+const stTag=k=>`<span class="st ${ST[k].c}">${ST[k].n}</span>`;
+
+function rvBlock(id){const r=REV[id]||{};return `<div class="rv" data-id="${id}">
+  ${[['ok','Đồng ý'],['edit','Sửa'],['drop','Bỏ']].map(([v,l])=>`<button type="button" data-v="${v}" aria-pressed="${r.v===v}">${l}</button>`).join('')}
+  </div><textarea class="note" data-id="${id}" rows="1" placeholder="Ghi chú…" aria-label="Ghi chú">${esc(r.note||'')}</textarea>`}
+
+/* ---------- render ---------- */
+function renderTiles(){
+  const cells=TOOLS.flatMap(t=>AGES.map(a=>t[a.k].st));
+  const cnt=k=>cells.filter(s=>s===k).length;
+  const T=[[CURRENT.length,'template đang chạy'],[TOOLS.length,'công cụ tư duy'],[cnt('new'),'ô template mới'],[cnt('change')+cnt('plan'),'ô sẽ đổi hoặc đã có kế hoạch'],[cnt('no'),'ô không dùng'],[7,'layout của arrange_board']];
+  document.getElementById('tiles').innerHTML=T.map(([n,l])=>`<div class="tile"><b>${n}</b><span>${l}</span></div>`).join('');
+}
+function renderFilters(){
+  const fa=document.getElementById('f-age');
+  [['all','Tất cả'],...AGES.map(a=>[a.k,a.n])].forEach(([k,n])=>{const b=document.createElement('button');b.className='chip';b.type='button';b.textContent=n;b.setAttribute('aria-pressed',F.age===k);b.onclick=()=>{F.age=k;fa.querySelectorAll('.chip').forEach(c=>c.setAttribute('aria-pressed',c===b));applyFilter()};fa.appendChild(b)});
+  const fs=document.getElementById('f-st');
+  Object.entries(ST).forEach(([k,v])=>{const b=document.createElement('button');b.className='chip';b.type='button';b.innerHTML=`<span class="dot" style="background:${STDOT[k]};${k==='no'?'box-shadow:inset 0 0 0 1.5px #C9B993':''}"></span>${v.n}`;b.setAttribute('aria-pressed','true');b.onclick=()=>{F.st.has(k)?F.st.delete(k):F.st.add(k);b.setAttribute('aria-pressed',F.st.has(k));applyFilter()};fs.appendChild(b)});
+}
+function renderLevels(){document.getElementById('levels').innerHTML=LEVELS.map(r=>`<tr><th>${r[0]}</th><td data-age="e">${r[1]}</td><td data-age="d">${r[2]}</td><td data-age="s">${r[3]}</td></tr>`).join('')}
+function renderMatrix(){
+  document.getElementById('matrix').innerHTML=TOOLS.map(t=>`<tr><th>${t.en}<div style="font:400 13px 'Be Vietnam Pro';color:var(--chu-phu)">${t.vi}</div></th>${AGES.map(a=>{const c=t[a.k];return `<td data-age="${a.k}" data-st="${c.st}" data-jump="${t.id}-${a.k}">${stTag(c.st)}<span class="t">${esc(c.t)}</span></td>`}).join('')}<td style="font-size:13px;color:var(--chu-phu)">${esc(t.tpl)}</td></tr>`).join('');
+  document.querySelectorAll('[data-jump]').forEach(td=>td.onclick=()=>{const el=document.getElementById(td.dataset.jump);if(el){el.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth',block:'center'});el.querySelector('button')?.focus({preventScroll:true})}});
+}
+function renderCurrent(){
+  document.getElementById('current').innerHTML=CURRENT.map(t=>`<article class="tool" id="${t.id}">
+    <div class="row2"><span class="disp" style="font-weight:900;font-size:13px;color:var(--chu-phu)">${t.id}</span><h3><code>${t.name}</code></h3></div>
+    <div class="kv">${t.vi} · cơ chế ${t.mech}</div>
+    ${svg(t.dg,'#A93A27',t.name)}
+    ${AGES.map(a=>{const c=t[a.k];return `<div class="row2" data-age="${a.k}" data-st="${c.st}"><span class="age age-${a.k}">${a.n[0]}</span>${stTag(c.st)}<span class="kv">${c.n!=null?`<b>${c.n} câu</b> · `:''}${esc(c.t)}</span></div>`}).join('')}
+    <div class="kv"><b>Thay đổi:</b> ${esc(t.change)}</div>
+    ${rvBlock(t.id)}
+  </article>`).join('');
+}
+function renderDiff(){
+  document.getElementById('legend').innerHTML=Object.entries(FACT).map(([k,v])=>`<span><span class="fact">${k}</span>${v}</span>`).join('');
+  const cell=(a,[lv,note])=>`<td data-age="${a}"><span class="st ${DK[lv][1]}">${DK[lv][0]}</span>${note?`<span class="t" style="display:block;margin-top:5px;font-size:13px;color:var(--chu-phu);line-height:1.4">${esc(note)}</span>`:''}</td>`;
+  document.getElementById('diff').innerHTML=DIFF.map(r=>`<tr id="${r.id}"><th style="white-space:normal;min-width:180px">${esc(r.t)}</th><td>${[...r.f].map(k=>`<span class="fact ${k==='Đ'?'hot':''}">${k}</span>`).join('')}<span class="t" style="display:block;margin-top:5px;font-size:12px;color:var(--chu-phu)">${r.f.replace('+','').length} việc${r.f.includes('+')?' +':''}</span></td>${cell('e',r.e)}${cell('d',r.d)}${cell('s',r.s)}<td style="min-width:200px">${rvBlock(r.id)}</td></tr>`).join('');
+}
+function renderTopic(){
+  document.getElementById('lt-now').innerHTML=LT_NOW.map(r=>`<tr><th style="white-space:normal">${esc(r[0])}</th><td>${esc(r[1])}</td><td>${esc(r[2])}</td></tr>`).join('');
+  document.getElementById('lt-rules').innerHTML=LT_RULES.map(r=>`<div class="dq" id="${r.id}"><p><span class="disp" style="color:var(--do-son)">${r.n}</span> · ${esc(r.t)}</p><div class="rec">${esc(r.d)} <span class="fact" style="margin-left:4px">${esc(r.m)}</span></div>${rvBlock(r.id)}</div>`).join('');
+  document.getElementById('lt-bac').innerHTML=LT_BAC.map(r=>`<tr><th><span class="st ${DK[+r[0]][1]}">Bậc ${r[0]}</span></th><td data-age="e">${esc(r[1])}</td><td data-age="d">${esc(r[2])}</td><td data-age="s">${esc(r[3])}</td></tr>`).join('');
+  document.getElementById('lt-ex').innerHTML=LT_EX.map(x=>`<article class="tool" id="${x.id}" data-age="${x.age}">
+    <div class="tool-h"><span class="age age-${x.age}">${AGES.find(a=>a.k===x.age).n}</span><h3>${esc(x.t)}</h3></div>
+    <div class="tbl-wrap" style="box-shadow:var(--sunken);background:var(--diep)"><table><thead><tr>${x.cols.map(c=>`<th>${esc(c)}</th>`).join('')}<th>Bậc</th></tr></thead><tbody>${x.rows.map(r=>{const b=r[r.length-1];const cells=r.slice(0,-1);return `<tr><th style="white-space:normal">${esc(cells[0])}</th>${cells.slice(1).map(c=>`<td>${esc(c)}</td>`).join('')}<td><span class="st ${DK[b][1]}">Bậc ${b}</span></td></tr>`}).join('')}</tbody></table></div>
+    <p style="margin:12px 0 6px">${esc(x.note)}</p>
+    ${rvBlock(x.id)}
+  </article>`).join('');
+}
+function renderLayouts(){document.getElementById('layouts').innerHTML=LAYOUTS.map(l=>`<div class="lay">${svg(l.dg,'#E2A52A',l.k)}<b>${l.k}</b><span>${l.t}</span></div>`).join('')}
+function renderTools(){
+  document.getElementById('tools').innerHTML=TOOLS.map(t=>`<article class="tool" id="tool-${t.id}">
+    <div class="tool-h"><h3>${t.en}</h3><span class="vi">${t.vi} → ${t.why}</span><span class="tpl">Template: <code>${esc(t.tpl)}</code></span></div>
+    <div class="cols">${AGES.map(a=>{const c=t[a.k],id=`${t.id}-${a.k}`;return `<div class="cell ${c.st==='no'?'no':''}" id="${id}" data-age="${a.k}" data-st="${c.st}">
+      <div class="cell-h"><span class="age age-${a.k}">${a.n}</span>${stTag(c.st)}</div>
+      ${svg(c.dg,accOf(a.k),t.en+' '+a.n)}
+      <div class="what">${esc(c.t)}</div>
+      ${c.m?`<div class="meta"><b>Ở đâu:</b> ${esc(c.m)}</div>`:''}
+      ${c.x?`<div class="meta"><b>Ví dụ:</b> ${esc(c.x)}</div>`:''}
+      ${rvBlock(id)}
+    </div>`}).join('')}</div>
+  </article>`).join('');
+}
+const CHOT={d12:'Bỏ hẳn khay trước, rồi mở task đổi sang dạng mới (SK-078, SK-079)'};
+function renderDecisions(){document.getElementById('decisions').innerHTML=DECISIONS.map((d,i)=>`<div class="dq"><p>${i+1}. ${esc(d.q)}</p><div class="rec">${esc(d.r)}</div><div class="rec" style="margin-top:6px"><span class="st st-done">Duy chốt 28/11</span> ${esc(CHOT[d.id]||'Theo khuyến nghị')}</div>${rvBlock(d.id)}</div>`).join('')}
+
+function applyFilter(){
+  document.querySelectorAll('.cell').forEach(el=>{const okA=F.age==='all'||el.dataset.age===F.age;const okS=F.st.has(el.dataset.st);el.classList.toggle('hide',!(okA&&okS))});
+  document.querySelectorAll('#tools .tool').forEach(el=>{el.style.display=el.querySelector('.cell:not(.hide)')?'':'none'});
+  document.querySelectorAll('.mx td[data-age]').forEach(el=>{const okA=F.age==='all'||el.dataset.age===F.age;el.classList.toggle('dim',!(okA&&F.st.has(el.dataset.st)))});
+  document.querySelectorAll('#current .row2[data-age]').forEach(el=>{const okA=F.age==='all'||el.dataset.age===F.age;el.style.opacity=(okA&&F.st.has(el.dataset.st))?'':'.3'});
+  document.querySelectorAll('#levels td, #diff td[data-age], #lt-bac td').forEach(el=>{el.style.opacity=(F.age==='all'||el.dataset.age===F.age)?'':'.3'});
+  document.querySelectorAll('#lt-ex .tool').forEach(el=>{el.style.opacity=(F.age==='all'||el.dataset.age===F.age)?'':'.3'});
+}
+function labelOf(id){
+  const cur=CURRENT.find(t=>t.id===id);if(cur)return `${id} ${cur.name}`;
+  const dk=DIFF.find(r=>r.id===id);if(dk)return `Độ khó · ${dk.t} (E ${DK[dk.e[0]][0]} · D ${DK[dk.d[0]][0]} · S ${DK[dk.s[0]][0]})`;
+  const lr=LT_RULES.find(r=>r.id===id);if(lr)return `Lộ trình chủ đề · ${lr.n} ${lr.t}`;
+  const lx=LT_EX.find(r=>r.id===id);if(lx)return `Lộ trình mẫu · ${lx.t}`;
+  const dq=DECISIONS.findIndex(d=>d.id===id);if(dq>=0)return `Quyết định ${dq+1}: ${DECISIONS[dq].q}`;
+  const [tid,ak]=id.split('-');const t=TOOLS.find(x=>x.id===tid);const a=AGES.find(x=>x.k===ak);return t&&a?`${t.en} · ${a.n} (${ST[t[ak].st].n}): ${t[ak].t}`:id;
+}
+const VN={ok:'Đồng ý',edit:'Sửa',drop:'Bỏ'};
+function renderOut(){
+  const ids=Object.keys(REV).filter(k=>REV[k]&&(REV[k].v||(REV[k].note||'').trim()));
+  const order=[...CURRENT.map(t=>t.id),...DIFF.map(r=>r.id),...LT_RULES.map(r=>r.id),...LT_EX.map(r=>r.id),...TOOLS.flatMap(t=>AGES.map(a=>`${t.id}-${a.k}`)),...DECISIONS.map(d=>d.id)];
+  ids.sort((a,b)=>order.indexOf(a)-order.indexOf(b));
+  const lines=['# Nhận xét template quiz ('+new Date().toLocaleDateString('vi-VN')+')',''];
+  ids.forEach(id=>{const r=REV[id];lines.push(`- **${labelOf(id)}** → ${r.v?VN[r.v]:'(chưa chọn)'}${(r.note||'').trim()?` · ${r.note.trim()}`:''}`)});
+  if(!ids.length)lines.push('_(chưa có nhận xét)_');
+  document.getElementById('out').value=lines.join('\n');
+}
+function updateCount(){const total=CURRENT.length+DIFF.length+LT_RULES.length+LT_EX.length+TOOLS.length*3+DECISIONS.length;const done=Object.values(REV).filter(r=>r&&r.v).length;document.getElementById('rv-count').textContent=`Đã review ${done}/${total}`}
+function toast(m){const t=document.getElementById('toast');t.textContent=m;t.classList.add('on');setTimeout(()=>t.classList.remove('on'),1600)}
+
+function bind(){
+  document.body.addEventListener('click',e=>{const b=e.target.closest('.rv button');if(!b)return;const id=b.parentElement.dataset.id;const r=REV[id]||(REV[id]={});r.v=r.v===b.dataset.v?null:b.dataset.v;b.parentElement.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x.dataset.v===r.v));save(id,0)});
+  document.body.addEventListener('input',e=>{if(!e.target.matches('textarea.note'))return;const id=e.target.dataset.id;(REV[id]||(REV[id]={})).note=e.target.value;save(id,800)});
+  document.getElementById('copy').onclick=async()=>{renderOut();const v=document.getElementById('out').value;try{await navigator.clipboard.writeText(v);toast('Đã chép')}catch(err){const o=document.getElementById('out');o.focus();o.select();try{document.execCommand('copy');toast('Đã chép')}catch(e2){toast('Chọn chữ trong ô rồi chép tay')}}};
+  const ask=document.getElementById('clear-ask');
+  document.getElementById('clear').onclick=()=>{ask.hidden=false};
+  document.getElementById('clear-no').onclick=()=>{ask.hidden=true};
+  document.getElementById('clear-yes').onclick=()=>{ask.hidden=true;const ids=Object.keys(REV);REV={};ids.forEach(id=>{clearTimeout(timers[id]);writeOne(id)});save();syncUI();toast('Đã xoá hết nhận xét')};
+}
+
+renderTiles();renderFilters();renderLevels();renderMatrix();renderCurrent();renderDiff();renderTopic();renderLayouts();renderTools();renderDecisions();bind();updateCount();renderOut();applyFilter();connect();
+</script>

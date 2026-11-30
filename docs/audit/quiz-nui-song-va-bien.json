@@ -1,0 +1,4212 @@
+{
+  "format": "quiz-audit/1",
+  "generated_at": "2026-11-29 02:07",
+  "command": "quiz audit --all",
+  "topic": {
+    "slug": "nui-song-va-bien",
+    "dir": "content/explorer/nui-song-va-bien",
+    "file": "content/explorer/nui-song-va-bien/_topic.md",
+    "title_en": "Mountains, rivers and seas",
+    "age_group": "explorer",
+    "archived": false
+  },
+  "lessons": [
+    {
+      "n": 1,
+      "file": "01-dat-lien-va-bien.md",
+      "slug": "dat-lien-va-bien",
+      "title_en": "Land and sea",
+      "key_points": [
+        "From up high, we see land and sea.",
+        "Some land is high. Some land is flat.",
+        "Rivers and lakes are water on land."
+      ],
+      "vocab": [
+        {
+          "key": "land",
+          "tier": "core",
+          "term_en": "land"
+        },
+        {
+          "key": "sea",
+          "tier": "core",
+          "term_en": "sea"
+        },
+        {
+          "key": "flat",
+          "tier": "extra",
+          "term_en": "flat"
+        },
+        {
+          "key": "high",
+          "tier": "extra",
+          "term_en": "high"
+        }
+      ],
+      "cells": [
+        "w1",
+        "w2",
+        "play",
+        "q1",
+        "q2",
+        "q3",
+        "q4",
+        "q5",
+        "q6"
+      ]
+    },
+    {
+      "n": 2,
+      "file": "02-nui-va-doi.md",
+      "slug": "nui-va-doi",
+      "title_en": "Mountains and hills",
+      "key_points": [
+        "Mountains are very high and steep.",
+        "Hills are lower and rounder than mountains.",
+        "High on a mountain, the air is cool."
+      ],
+      "vocab": [
+        {
+          "key": "mountain",
+          "tier": "core",
+          "term_en": "mountain"
+        },
+        {
+          "key": "hill",
+          "tier": "core",
+          "term_en": "hill"
+        },
+        {
+          "key": "steep",
+          "tier": "extra",
+          "term_en": "steep"
+        },
+        {
+          "key": "peak",
+          "tier": "extra",
+          "term_en": "peak"
+        }
+      ],
+      "cells": [
+        "w1",
+        "w2",
+        "play",
+        "q1",
+        "q2",
+        "q3",
+        "q4",
+        "q5",
+        "q6"
+      ]
+    },
+    {
+      "n": 3,
+      "file": "03-dong-bang-va-ruong-lua.md",
+      "slug": "dong-bang-va-ruong-lua",
+      "title_en": "Plains",
+      "key_points": [
+        "A plain is wide, flat land.",
+        "Plains are often near big rivers.",
+        "Farms, villages and towns are on plains."
+      ],
+      "vocab": [
+        {
+          "key": "plain",
+          "tier": "core",
+          "term_en": "plain"
+        },
+        {
+          "key": "rice_field",
+          "tier": "core",
+          "term_en": "rice field"
+        },
+        {
+          "key": "village",
+          "tier": "extra",
+          "term_en": "village"
+        },
+        {
+          "key": "wide",
+          "tier": "extra",
+          "term_en": "wide"
+        }
+      ],
+      "cells": [
+        "w1",
+        "w2",
+        "play",
+        "q1",
+        "q2",
+        "q3",
+        "q4",
+        "q5",
+        "q6"
+      ]
+    },
+    {
+      "n": 4,
+      "file": "04-song-va-ho.md",
+      "slug": "song-va-ho",
+      "title_en": "Rivers and lakes",
+      "key_points": [
+        "A river is long. Its water flows.",
+        "A lake has land all around. Its water is still.",
+        "People live, travel and fish by rivers."
+      ],
+      "vocab": [
+        {
+          "key": "river",
+          "tier": "core",
+          "term_en": "river"
+        },
+        {
+          "key": "lake",
+          "tier": "core",
+          "term_en": "lake"
+        },
+        {
+          "key": "flow",
+          "tier": "extra",
+          "term_en": "flow"
+        },
+        {
+          "key": "boat",
+          "tier": "extra",
+          "term_en": "boat"
+        }
+      ],
+      "cells": [
+        "w1",
+        "w2",
+        "play",
+        "q1",
+        "q2",
+        "q3",
+        "q4",
+        "q5",
+        "q6"
+      ]
+    },
+    {
+      "n": 5,
+      "file": "05-bai-bien-dao-va-vinh.md",
+      "slug": "bai-bien-dao-va-vinh",
+      "title_en": "Beaches, islands and bays",
+      "key_points": [
+        "Beaches can be sandy or rocky.",
+        "An island has water all around it.",
+        "A bay is sea curving into the land."
+      ],
+      "vocab": [
+        {
+          "key": "beach",
+          "tier": "core",
+          "term_en": "beach"
+        },
+        {
+          "key": "island",
+          "tier": "core",
+          "term_en": "island"
+        },
+        {
+          "key": "bay",
+          "tier": "core",
+          "term_en": "bay"
+        },
+        {
+          "key": "sand",
+          "tier": "extra",
+          "term_en": "sand"
+        },
+        {
+          "key": "wave",
+          "tier": "extra",
+          "term_en": "wave"
+        }
+      ],
+      "cells": [
+        "w1",
+        "w2",
+        "w3",
+        "play",
+        "q1",
+        "q2",
+        "q3",
+        "q4",
+        "q5",
+        "q6"
+      ]
+    },
+    {
+      "n": 6,
+      "file": "06-hang-dong.md",
+      "slug": "hang-dong",
+      "title_en": "Caves",
+      "key_points": [
+        "A cave is a big space inside rock.",
+        "Caves are dark and cool inside.",
+        "Some caves are huge, like a big hall."
+      ],
+      "vocab": [
+        {
+          "key": "cave",
+          "tier": "core",
+          "term_en": "cave"
+        },
+        {
+          "key": "rock",
+          "tier": "core",
+          "term_en": "rock"
+        },
+        {
+          "key": "stalactite",
+          "tier": "extra",
+          "term_en": "stalactite"
+        },
+        {
+          "key": "dark",
+          "tier": "extra",
+          "term_en": "dark"
+        },
+        {
+          "key": "torch",
+          "tier": "extra",
+          "term_en": "torch"
+        }
+      ],
+      "cells": [
+        "w1",
+        "w2",
+        "w3",
+        "play",
+        "q1",
+        "q2",
+        "q3",
+        "q4",
+        "q5",
+        "q6"
+      ]
+    }
+  ],
+  "skipped_lessons": [],
+  "cells": [
+    {
+      "lesson": 1,
+      "cell": "w1",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "noi-song-tren-trai-dat/bien-va-dai-duong",
+        "same_topic": false,
+        "lesson_n": null
+      },
+      "misconception": null,
+      "question_en": "Sea water tastes salty.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Yes! The sea has lots of salt.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "1·w1",
+      "match": {
+        "key_point": null,
+        "score": 0,
+        "status": "outside",
+        "reason": "ôn chủ đề khác: noi-song-tren-trai-dat/bien-va-dai-duong",
+        "shared": [],
+        "candidates": []
+      }
+    },
+    {
+      "lesson": 1,
+      "cell": "w2",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "noi-song-tren-trai-dat/nam-cuc",
+        "same_topic": false,
+        "lesson_n": null
+      },
+      "misconception": null,
+      "question_en": "The Antarctic is hot, sandy land.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "The Antarctic is icy land, far south.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "1·w2",
+      "match": {
+        "key_point": null,
+        "score": 0,
+        "status": "outside",
+        "reason": "ôn chủ đề khác: noi-song-tren-trai-dat/nam-cuc",
+        "shared": [],
+        "candidates": []
+      }
+    },
+    {
+      "lesson": 1,
+      "cell": "play",
+      "kind": "play",
+      "format": "build_tray",
+      "dok": null,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Pick three pictures of land or water",
+      "answer_en": [
+        "High land",
+        "Flat land",
+        "Water",
+        "Made by people"
+      ],
+      "labels_en": [
+        "High land",
+        "Flat land",
+        "Water",
+        "Made by people",
+        "Mountain",
+        "Hill",
+        "Rice fields",
+        "Sea",
+        "River",
+        "Tall building",
+        "Swimming pool"
+      ],
+      "explanation_en": "",
+      "choice_count": 7,
+      "group_count": 4,
+      "cell_id": "1·play",
+      "match": {
+        "key_point": "1.1",
+        "score": 4,
+        "shared": [
+          "high",
+          "land",
+          "sea"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.1",
+            "score": 4
+          },
+          {
+            "key_point": "1.2",
+            "score": 4
+          },
+          {
+            "key_point": "1.3",
+            "score": 4
+          }
+        ],
+        "status": "unsure",
+        "reason": "hoà điểm: 1.1, 1.2, 1.3"
+      }
+    },
+    {
+      "lesson": 1,
+      "cell": "q1",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which picture shows the sea?",
+      "answer_en": [
+        "sea"
+      ],
+      "labels_en": [
+        "mountain",
+        "sea",
+        "rice fields"
+      ],
+      "explanation_en": "Yes! The sea stretches far away.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "1·q1",
+      "match": {
+        "key_point": "1.1",
+        "score": 2,
+        "shared": [
+          "sea"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.1",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "1.1",
+          "score": 2,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 1,
+      "cell": "q2",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Mountains and hills are high land.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Yes! From the top, you see far.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "1·q2",
+      "match": {
+        "key_point": "1.1",
+        "score": 3,
+        "shared": [
+          "high",
+          "land"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.1",
+            "score": 3
+          },
+          {
+            "key_point": "1.2",
+            "score": 3
+          },
+          {
+            "key_point": "1.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "hoà điểm: 1.1, 1.2",
+        "hint": {
+          "key_point": "1.1",
+          "score": 4,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 1,
+      "cell": "q3",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which one is flat land?",
+      "answer_en": [
+        "rice fields"
+      ],
+      "labels_en": [
+        "hill",
+        "rice fields",
+        "tall building"
+      ],
+      "explanation_en": "Yes! Flat land is good for rice.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "1·q3",
+      "match": {
+        "key_point": "1.2",
+        "score": 3,
+        "shared": [
+          "land",
+          "flat"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.2",
+            "score": 3
+          },
+          {
+            "key_point": "1.1",
+            "score": 2
+          },
+          {
+            "key_point": "1.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 1.2, 1.1",
+        "hint": {
+          "key_point": "1.2",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 1,
+      "cell": "q4",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which picture has both land and sea?",
+      "answer_en": [
+        "land and sea"
+      ],
+      "labels_en": [
+        "hills and fields",
+        "land and sea",
+        "open sea"
+      ],
+      "explanation_en": "Yes! The beach is where land meets sea.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "1·q4",
+      "match": {
+        "key_point": "1.1",
+        "score": 3,
+        "shared": [
+          "land",
+          "sea"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.1",
+            "score": 3
+          },
+          {
+            "key_point": "1.2",
+            "score": 2
+          },
+          {
+            "key_point": "1.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 1.1, 1.2",
+        "hint": {
+          "key_point": "1.1",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 1,
+      "cell": "q5",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Tall buildings are high land.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "People build tall buildings on land.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "1·q5",
+      "match": {
+        "key_point": "1.1",
+        "score": 3,
+        "shared": [
+          "high",
+          "land"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.1",
+            "score": 3
+          },
+          {
+            "key_point": "1.2",
+            "score": 3
+          },
+          {
+            "key_point": "1.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "hoà điểm: 1.1, 1.2",
+        "hint": {
+          "key_point": "1.1",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 1,
+      "cell": "q6",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": "land_all_flat",
+      "question_en": "The land is flat everywhere.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Some land is high, some is flat.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "1·q6",
+      "match": {
+        "key_point": "1.2",
+        "score": 3,
+        "shared": [
+          "land",
+          "flat"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.2",
+            "score": 3
+          },
+          {
+            "key_point": "1.1",
+            "score": 2
+          },
+          {
+            "key_point": "1.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 1.2, 1.1",
+        "hint": {
+          "key_point": "1.2",
+          "score": 4,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 2,
+      "cell": "w1",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "nui-song-va-bien/dat-lien-va-bien",
+        "same_topic": true,
+        "lesson_n": 1
+      },
+      "misconception": null,
+      "question_en": "From a plane, we see land and sea.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Yes! The sea looks wide and blue.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "2·w1",
+      "match": {
+        "key_point": "1.1",
+        "score": 4,
+        "shared": [
+          "see",
+          "land",
+          "sea"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.1",
+            "score": 4
+          },
+          {
+            "key_point": "1.2",
+            "score": 2
+          },
+          {
+            "key_point": "1.3",
+            "score": 2
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 2,
+      "cell": "w2",
+      "kind": "warmup",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "thoi-tiet-va-cac-mua/thoi-tiet-hom-nay",
+        "same_topic": false,
+        "lesson_n": null
+      },
+      "misconception": null,
+      "question_en": "What do we wear on cold days?",
+      "answer_en": [
+        "warm coat"
+      ],
+      "labels_en": [
+        "warm coat",
+        "T-shirt"
+      ],
+      "explanation_en": "Yes! A thick coat keeps you warm.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "2·w2",
+      "match": {
+        "key_point": null,
+        "score": 0,
+        "status": "outside",
+        "reason": "ôn chủ đề khác: thoi-tiet-va-cac-mua/thoi-tiet-hom-nay",
+        "shared": [],
+        "candidates": []
+      }
+    },
+    {
+      "lesson": 2,
+      "cell": "play",
+      "kind": "play",
+      "format": "build_tray",
+      "dok": null,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Pick three pictures of land",
+      "answer_en": [
+        "Mountain",
+        "Hill",
+        "Flat land",
+        "Made by people"
+      ],
+      "labels_en": [
+        "Mountain",
+        "Hill",
+        "Flat land",
+        "Made by people",
+        "Steep peak",
+        "Fansipan",
+        "Round hill",
+        "Grassy hills",
+        "Rice fields",
+        "Straw pile",
+        "Tall building"
+      ],
+      "explanation_en": "",
+      "choice_count": 7,
+      "group_count": 4,
+      "cell_id": "2·play",
+      "match": {
+        "key_point": "2.1",
+        "score": 3,
+        "shared": [
+          "mountain",
+          "steep"
+        ],
+        "candidates": [
+          {
+            "key_point": "2.1",
+            "score": 3
+          },
+          {
+            "key_point": "2.2",
+            "score": 3
+          },
+          {
+            "key_point": "2.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "hoà điểm: 2.1, 2.2"
+      }
+    },
+    {
+      "lesson": 2,
+      "cell": "q1",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which one is a mountain?",
+      "answer_en": [
+        "mountain"
+      ],
+      "labels_en": [
+        "hill",
+        "mountain",
+        "rice fields"
+      ],
+      "explanation_en": "Yes! Its steep sides go up high.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "2·q1",
+      "match": {
+        "key_point": "2.1",
+        "score": 2,
+        "shared": [
+          "mountain"
+        ],
+        "candidates": [
+          {
+            "key_point": "2.1",
+            "score": 2
+          },
+          {
+            "key_point": "2.2",
+            "score": 2
+          },
+          {
+            "key_point": "2.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "2.1",
+          "score": 4,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 2,
+      "cell": "q2",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Hills are taller than mountains.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Hills are lower and rounder than mountains.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "2·q2",
+      "match": {
+        "key_point": "2.2",
+        "score": 3,
+        "shared": [
+          "hill",
+          "mountain"
+        ],
+        "candidates": [
+          {
+            "key_point": "2.2",
+            "score": 3
+          },
+          {
+            "key_point": "2.1",
+            "score": 2
+          },
+          {
+            "key_point": "2.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 2.2, 2.1",
+        "hint": {
+          "key_point": "2.2",
+          "score": 5,
+          "sure": true
+        }
+      }
+    },
+    {
+      "lesson": 2,
+      "cell": "q3",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Fansipan is the tallest mountain in Vietnam.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Yes! It stands near Sa Pa, in the north.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "2·q3",
+      "match": {
+        "key_point": "2.1",
+        "score": 2,
+        "shared": [
+          "mountain"
+        ],
+        "candidates": [
+          {
+            "key_point": "2.1",
+            "score": 2
+          },
+          {
+            "key_point": "2.2",
+            "score": 2
+          },
+          {
+            "key_point": "2.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "2.1",
+          "score": 2,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 2,
+      "cell": "q4",
+      "kind": "quiz",
+      "format": "order_sequence",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Start with the highest. Put them in order.",
+      "answer_en": [
+        "hill",
+        "flat land",
+        "mountain"
+      ],
+      "labels_en": [
+        "hill",
+        "flat land",
+        "mountain"
+      ],
+      "explanation_en": "Yes! Mountains are the highest of all.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "2·q4",
+      "match": {
+        "key_point": "2.2",
+        "score": 3,
+        "shared": [
+          "hill",
+          "mountain"
+        ],
+        "candidates": [
+          {
+            "key_point": "2.2",
+            "score": 3
+          },
+          {
+            "key_point": "2.1",
+            "score": 2
+          },
+          {
+            "key_point": "2.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 2.2, 2.1",
+        "hint": {
+          "key_point": "2.2",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 2,
+      "cell": "q5",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Where is it cool even in summer?",
+      "answer_en": [
+        "mountain top"
+      ],
+      "labels_en": [
+        "mountain top",
+        "rice fields"
+      ],
+      "explanation_en": "Yes! The wind up there feels chilly.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "2·q5",
+      "match": {
+        "key_point": "2.3",
+        "score": 3,
+        "shared": [
+          "mountain",
+          "cool"
+        ],
+        "candidates": [
+          {
+            "key_point": "2.3",
+            "score": 3
+          },
+          {
+            "key_point": "2.1",
+            "score": 2
+          },
+          {
+            "key_point": "2.2",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 2.3, 2.1",
+        "hint": {
+          "key_point": "2.3",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 2,
+      "cell": "q6",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": "mountain_top_warmer",
+      "question_en": "It is hotter on top of a mountain.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "High on a mountain, the air is cooler.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "2·q6",
+      "match": {
+        "key_point": "2.1",
+        "score": 2,
+        "shared": [
+          "mountain"
+        ],
+        "candidates": [
+          {
+            "key_point": "2.1",
+            "score": 2
+          },
+          {
+            "key_point": "2.2",
+            "score": 2
+          },
+          {
+            "key_point": "2.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "2.3",
+          "score": 4,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 3,
+      "cell": "w1",
+      "kind": "warmup",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "nui-song-va-bien/nui-va-doi",
+        "same_topic": true,
+        "lesson_n": 2
+      },
+      "misconception": null,
+      "question_en": "Which one is a hill?",
+      "answer_en": [
+        "hill"
+      ],
+      "labels_en": [
+        "mountain",
+        "hill"
+      ],
+      "explanation_en": "Yes! A hill is easy to walk up.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "3·w1",
+      "match": {
+        "key_point": "2.2",
+        "score": 2,
+        "shared": [
+          "hill"
+        ],
+        "candidates": [
+          {
+            "key_point": "2.2",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "2.2",
+          "score": 2,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 3,
+      "cell": "w2",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "thoi-tiet-va-cac-mua/mua-mua-va-mua-kho",
+        "same_topic": false,
+        "lesson_n": null
+      },
+      "misconception": null,
+      "question_en": "Rain makes the rice fields dry.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Rain makes the rice fields green.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "3·w2",
+      "match": {
+        "key_point": null,
+        "score": 0,
+        "status": "outside",
+        "reason": "ôn chủ đề khác: thoi-tiet-va-cac-mua/mua-mua-va-mua-kho",
+        "shared": [],
+        "candidates": []
+      }
+    },
+    {
+      "lesson": 3,
+      "cell": "play",
+      "kind": "play",
+      "format": "build_tray",
+      "dok": null,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Find what is on a plain",
+      "answer_en": [
+        "Rice fields",
+        "Villages",
+        "Rivers",
+        "Not on a plain"
+      ],
+      "labels_en": [
+        "Rice fields",
+        "Villages",
+        "Rivers",
+        "Not on a plain",
+        "Rice field",
+        "Young rice",
+        "Village",
+        "River",
+        "Mountain",
+        "Hill"
+      ],
+      "explanation_en": "",
+      "choice_count": 6,
+      "group_count": 4,
+      "cell_id": "3·play",
+      "match": {
+        "key_point": "3.2",
+        "score": 3,
+        "shared": [
+          "plain",
+          "river"
+        ],
+        "candidates": [
+          {
+            "key_point": "3.2",
+            "score": 3
+          },
+          {
+            "key_point": "3.3",
+            "score": 3
+          },
+          {
+            "key_point": "3.1",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "hoà điểm: 3.2, 3.3"
+      }
+    },
+    {
+      "lesson": 3,
+      "cell": "q1",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which picture shows a plain?",
+      "answer_en": [
+        "plain"
+      ],
+      "labels_en": [
+        "mountain",
+        "plain",
+        "sea"
+      ],
+      "explanation_en": "Yes! You can see far across it.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "3·q1",
+      "match": {
+        "key_point": "3.1",
+        "score": 2,
+        "shared": [
+          "plain"
+        ],
+        "candidates": [
+          {
+            "key_point": "3.1",
+            "score": 2
+          },
+          {
+            "key_point": "3.2",
+            "score": 2
+          },
+          {
+            "key_point": "3.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "3.1",
+          "score": 2,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 3,
+      "cell": "q2",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Plains are often near big rivers.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Yes! Rivers bring water to the fields.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "3·q2",
+      "match": {
+        "key_point": "3.2",
+        "score": 6,
+        "shared": [
+          "plain",
+          "often",
+          "near",
+          "big",
+          "river"
+        ],
+        "candidates": [
+          {
+            "key_point": "3.2",
+            "score": 6
+          },
+          {
+            "key_point": "3.1",
+            "score": 2
+          },
+          {
+            "key_point": "3.3",
+            "score": 2
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 3,
+      "cell": "q3",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Many rice fields grow on the plains.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Yes! Rice grows well in flat, wet fields.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "3·q3",
+      "match": {
+        "key_point": "3.1",
+        "score": 2,
+        "shared": [
+          "plain"
+        ],
+        "candidates": [
+          {
+            "key_point": "3.1",
+            "score": 2
+          },
+          {
+            "key_point": "3.2",
+            "score": 2
+          },
+          {
+            "key_point": "3.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "3.1",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 3,
+      "cell": "q4",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which land is easier to walk across?",
+      "answer_en": [
+        "plain"
+      ],
+      "labels_en": [
+        "plain",
+        "mountain"
+      ],
+      "explanation_en": "Yes! Long, straight roads cross the plains.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "3·q4",
+      "match": {
+        "key_point": "3.1",
+        "score": 3,
+        "shared": [
+          "plain",
+          "land"
+        ],
+        "candidates": [
+          {
+            "key_point": "3.1",
+            "score": 3
+          },
+          {
+            "key_point": "3.2",
+            "score": 2
+          },
+          {
+            "key_point": "3.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 3.1, 3.2",
+        "hint": {
+          "key_point": "3.1",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 3,
+      "cell": "q5",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "A plain is steeper than a hill.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "A hill slopes up. A plain stays flat.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "3·q5",
+      "match": {
+        "key_point": "3.1",
+        "score": 2,
+        "shared": [
+          "plain"
+        ],
+        "candidates": [
+          {
+            "key_point": "3.1",
+            "score": 2
+          },
+          {
+            "key_point": "3.2",
+            "score": 2
+          },
+          {
+            "key_point": "3.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "3.1",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 3,
+      "cell": "q6",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": "plain_is_one_field",
+      "question_en": "A plain is just one big field.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "A plain has fields, villages and towns.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "3·q6",
+      "match": {
+        "key_point": "3.2",
+        "score": 3,
+        "shared": [
+          "plain",
+          "big"
+        ],
+        "candidates": [
+          {
+            "key_point": "3.2",
+            "score": 3
+          },
+          {
+            "key_point": "3.1",
+            "score": 2
+          },
+          {
+            "key_point": "3.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 3.2, 3.1",
+        "hint": {
+          "key_point": "3.3",
+          "score": 4,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 4,
+      "cell": "w1",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "nui-song-va-bien/dong-bang-va-ruong-lua",
+        "same_topic": true,
+        "lesson_n": 3
+      },
+      "misconception": null,
+      "question_en": "A plain is wide, flat land.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Yes! Many plains have rice fields.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "4·w1",
+      "match": {
+        "key_point": "3.1",
+        "score": 5,
+        "shared": [
+          "plain",
+          "wid",
+          "flat",
+          "land"
+        ],
+        "candidates": [
+          {
+            "key_point": "3.1",
+            "score": 5
+          },
+          {
+            "key_point": "3.2",
+            "score": 2
+          },
+          {
+            "key_point": "3.3",
+            "score": 2
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 4,
+      "cell": "w2",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "noi-song-tren-trai-dat/rung-ngap-man-va-dam-lay",
+        "same_topic": false,
+        "lesson_n": null
+      },
+      "misconception": null,
+      "question_en": "Lotus swamps are full of salty water.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Swamp water is fresh, like a pond.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "4·w2",
+      "match": {
+        "key_point": null,
+        "score": 0,
+        "status": "outside",
+        "reason": "ôn chủ đề khác: noi-song-tren-trai-dat/rung-ngap-man-va-dam-lay",
+        "shared": [],
+        "candidates": []
+      }
+    },
+    {
+      "lesson": 4,
+      "cell": "play",
+      "kind": "play",
+      "format": "build_tray",
+      "dok": null,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Pick three pictures of water",
+      "answer_en": [
+        "River",
+        "Lake",
+        "Sea",
+        "Made by people"
+      ],
+      "labels_en": [
+        "River",
+        "Lake",
+        "Sea",
+        "Made by people",
+        "Wide river",
+        "River from above",
+        "Calm lake",
+        "Ba Be Lake",
+        "Sea",
+        "Swimming pool",
+        "Fish tank"
+      ],
+      "explanation_en": "",
+      "choice_count": 7,
+      "group_count": 4,
+      "cell_id": "4·play",
+      "match": {
+        "key_point": "4.3",
+        "score": 4,
+        "shared": [
+          "peopl",
+          "fish",
+          "river"
+        ],
+        "candidates": [
+          {
+            "key_point": "4.3",
+            "score": 4
+          },
+          {
+            "key_point": "4.1",
+            "score": 3
+          },
+          {
+            "key_point": "4.2",
+            "score": 3
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 4.3, 4.1"
+      }
+    },
+    {
+      "lesson": 4,
+      "cell": "q1",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which one is a lake?",
+      "answer_en": [
+        "lake"
+      ],
+      "labels_en": [
+        "river",
+        "lake",
+        "sea"
+      ],
+      "explanation_en": "Yes! Its water lies calm and still.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "4·q1",
+      "match": {
+        "key_point": "4.2",
+        "score": 2,
+        "shared": [
+          "lak"
+        ],
+        "candidates": [
+          {
+            "key_point": "4.2",
+            "score": 2
+          },
+          {
+            "key_point": "1.3",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "4.2",
+          "score": 4,
+          "sure": true
+        }
+      }
+    },
+    {
+      "lesson": 4,
+      "cell": "q2",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "A lake has land all around it.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Yes! You can see the far bank.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "4·q2",
+      "match": {
+        "key_point": "4.2",
+        "score": 4,
+        "shared": [
+          "lak",
+          "land",
+          "around"
+        ],
+        "candidates": [
+          {
+            "key_point": "4.2",
+            "score": 4
+          },
+          {
+            "key_point": "1.3",
+            "score": 2
+          },
+          {
+            "key_point": "1.1",
+            "score": 1
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 4,
+      "cell": "q3",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Where can a boat carry people?",
+      "answer_en": [
+        "river"
+      ],
+      "labels_en": [
+        "river",
+        "swimming pool"
+      ],
+      "explanation_en": "Yes! Boats go up and down rivers.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "4·q3",
+      "match": {
+        "key_point": "4.3",
+        "score": 3,
+        "shared": [
+          "peopl",
+          "river"
+        ],
+        "candidates": [
+          {
+            "key_point": "4.3",
+            "score": 3
+          },
+          {
+            "key_point": "4.1",
+            "score": 2
+          },
+          {
+            "key_point": "1.3",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 4.3, 4.1",
+        "hint": {
+          "key_point": "4.3",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 4,
+      "cell": "q4",
+      "kind": "quiz",
+      "format": "order_sequence",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Start with the smallest. Put them in order.",
+      "answer_en": [
+        "lake",
+        "sea",
+        "pond"
+      ],
+      "labels_en": [
+        "lake",
+        "sea",
+        "pond"
+      ],
+      "explanation_en": "Yes! The sea is far bigger than lakes.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "4·q4",
+      "match": {
+        "key_point": "4.2",
+        "score": 2,
+        "shared": [
+          "lak"
+        ],
+        "candidates": [
+          {
+            "key_point": "4.2",
+            "score": 2
+          },
+          {
+            "key_point": "1.1",
+            "score": 1
+          },
+          {
+            "key_point": "1.3",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "4.2",
+          "score": 2,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 4,
+      "cell": "q5",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "From up high, which one is a river?",
+      "answer_en": [
+        "river"
+      ],
+      "labels_en": [
+        "river",
+        "lake"
+      ],
+      "explanation_en": "Yes! It winds on and on through fields.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "4·q5",
+      "match": {
+        "key_point": "4.1",
+        "score": 2,
+        "shared": [
+          "river"
+        ],
+        "candidates": [
+          {
+            "key_point": "4.1",
+            "score": 2
+          },
+          {
+            "key_point": "4.3",
+            "score": 2
+          },
+          {
+            "key_point": "1.1",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "4.1",
+          "score": 2,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 4,
+      "cell": "q6",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": "river_water_still",
+      "question_en": "River water just stays in one place.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "River water keeps flowing along.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "4·q6",
+      "match": {
+        "key_point": "4.1",
+        "score": 3,
+        "shared": [
+          "river",
+          "water"
+        ],
+        "candidates": [
+          {
+            "key_point": "4.1",
+            "score": 3
+          },
+          {
+            "key_point": "4.2",
+            "score": 2
+          },
+          {
+            "key_point": "4.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 4.1, 4.2",
+        "hint": {
+          "key_point": "4.1",
+          "score": 4,
+          "sure": true
+        }
+      }
+    },
+    {
+      "lesson": 5,
+      "cell": "w1",
+      "kind": "warmup",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "nui-song-va-bien/song-va-ho",
+        "same_topic": true,
+        "lesson_n": 4
+      },
+      "misconception": null,
+      "question_en": "Which one has flowing water?",
+      "answer_en": [
+        "river"
+      ],
+      "labels_en": [
+        "lake",
+        "river"
+      ],
+      "explanation_en": "Yes! A river carries leaves along.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "5·w1",
+      "match": {
+        "key_point": "4.1",
+        "score": 4,
+        "shared": [
+          "river",
+          "water",
+          "flow"
+        ],
+        "candidates": [
+          {
+            "key_point": "4.1",
+            "score": 4
+          },
+          {
+            "key_point": "4.2",
+            "score": 2
+          },
+          {
+            "key_point": "4.3",
+            "score": 2
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 5,
+      "cell": "w2",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "lon-len/con-vat-de-trung",
+        "same_topic": false,
+        "lesson_n": null
+      },
+      "misconception": null,
+      "question_en": "Baby sea turtles crawl to the sea.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Yes! They hatch on the sandy beach first.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "5·w2",
+      "match": {
+        "key_point": null,
+        "score": 0,
+        "status": "outside",
+        "reason": "ôn chủ đề khác: lon-len/con-vat-de-trung",
+        "shared": [],
+        "candidates": []
+      }
+    },
+    {
+      "lesson": 5,
+      "cell": "w3",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "nui-song-va-bien/dat-lien-va-bien",
+        "same_topic": true,
+        "lesson_n": 1
+      },
+      "misconception": null,
+      "question_en": "The beach is where land meets sea.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Yes! Waves wash up onto the sand.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "5·w3",
+      "match": {
+        "key_point": "1.1",
+        "score": 3,
+        "shared": [
+          "land",
+          "sea"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.1",
+            "score": 3
+          },
+          {
+            "key_point": "1.2",
+            "score": 2
+          },
+          {
+            "key_point": "1.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 1.1, 1.2",
+        "hint": {
+          "key_point": "1.1",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 5,
+      "cell": "play",
+      "kind": "play",
+      "format": "build_tray",
+      "dok": null,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Pick three places by the sea",
+      "answer_en": [
+        "Sandy beach",
+        "Rocky beach",
+        "Island",
+        "River or lake"
+      ],
+      "labels_en": [
+        "Sandy beach",
+        "Rocky beach",
+        "Island",
+        "River or lake",
+        "Sandy beach",
+        "Rocky beach",
+        "Green island",
+        "Rocky islands",
+        "River",
+        "Lake"
+      ],
+      "explanation_en": "",
+      "choice_count": 6,
+      "group_count": 4,
+      "cell_id": "5·play",
+      "match": {
+        "key_point": "5.1",
+        "score": 4,
+        "shared": [
+          "beach",
+          "sandy",
+          "rocky"
+        ],
+        "candidates": [
+          {
+            "key_point": "5.1",
+            "score": 4
+          },
+          {
+            "key_point": "5.2",
+            "score": 2
+          },
+          {
+            "key_point": "5.3",
+            "score": 2
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 5,
+      "cell": "q1",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which one is an island?",
+      "answer_en": [
+        "island"
+      ],
+      "labels_en": [
+        "sandy beach",
+        "island",
+        "rocky beach"
+      ],
+      "explanation_en": "Yes! You need a boat to get there.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "5·q1",
+      "match": {
+        "key_point": "5.2",
+        "score": 2,
+        "shared": [
+          "island"
+        ],
+        "candidates": [
+          {
+            "key_point": "5.2",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "5.2",
+          "score": 2,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 5,
+      "cell": "q2",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Some beaches are covered in rocks.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Yes! Rocky beaches can be slippery.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "5·q2",
+      "match": {
+        "key_point": "5.1",
+        "score": 2,
+        "shared": [
+          "beach"
+        ],
+        "candidates": [
+          {
+            "key_point": "5.1",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "5.1",
+          "score": 3,
+          "sure": true
+        }
+      }
+    },
+    {
+      "lesson": 5,
+      "cell": "q3",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which one is a bay?",
+      "answer_en": [
+        "bay"
+      ],
+      "labels_en": [
+        "bay",
+        "island"
+      ],
+      "explanation_en": "Yes! The hills hug the calm water.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "5·q3",
+      "match": {
+        "key_point": "5.3",
+        "score": 2,
+        "shared": [
+          "bay"
+        ],
+        "candidates": [
+          {
+            "key_point": "5.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "5.2",
+          "score": 2,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 5,
+      "cell": "q4",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Where can you build a sandcastle?",
+      "answer_en": [
+        "sandy beach"
+      ],
+      "labels_en": [
+        "rocky beach",
+        "sandy beach"
+      ],
+      "explanation_en": "Yes! Soft sand is easy to shape.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "5·q4",
+      "match": {
+        "key_point": "5.1",
+        "score": 3,
+        "shared": [
+          "beach",
+          "sandy"
+        ],
+        "candidates": [
+          {
+            "key_point": "5.1",
+            "score": 3
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 5,
+      "cell": "q5",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "A lake is land with water all around.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "A lake is water with land around it.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "5·q5",
+      "match": {
+        "key_point": "4.2",
+        "score": 4,
+        "shared": [
+          "lak",
+          "land",
+          "around",
+          "water"
+        ],
+        "candidates": [
+          {
+            "key_point": "4.2",
+            "score": 4
+          },
+          {
+            "key_point": "5.2",
+            "score": 3
+          },
+          {
+            "key_point": "1.3",
+            "score": 3
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 4.2, 5.2",
+        "hint": {
+          "key_point": "4.2",
+          "score": 4,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 5,
+      "cell": "q6",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": "islands_float",
+      "question_en": "An island floats on the sea.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "An island stands on the sea floor.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "5·q6",
+      "match": {
+        "key_point": "5.2",
+        "score": 2,
+        "shared": [
+          "island"
+        ],
+        "candidates": [
+          {
+            "key_point": "5.2",
+            "score": 2
+          },
+          {
+            "key_point": "5.3",
+            "score": 2
+          },
+          {
+            "key_point": "1.1",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "5.2",
+          "score": 2,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 6,
+      "cell": "w1",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "nui-song-va-bien/bai-bien-dao-va-vinh",
+        "same_topic": true,
+        "lesson_n": 5
+      },
+      "misconception": null,
+      "question_en": "An island has water all around it.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Yes! Islands can be big or small.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "6·w1",
+      "match": {
+        "key_point": "5.2",
+        "score": 4,
+        "shared": [
+          "island",
+          "water",
+          "around"
+        ],
+        "candidates": [
+          {
+            "key_point": "5.2",
+            "score": 4
+          },
+          {
+            "key_point": "4.2",
+            "score": 2
+          },
+          {
+            "key_point": "1.3",
+            "score": 1
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 6,
+      "cell": "w2",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "nui-song-va-bien/nui-va-doi",
+        "same_topic": true,
+        "lesson_n": 2
+      },
+      "misconception": null,
+      "question_en": "Mountain tops feel hotter than the plains.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "High on a mountain, the air is cooler.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "6·w2",
+      "match": {
+        "key_point": "2.1",
+        "score": 2,
+        "shared": [
+          "mountain"
+        ],
+        "candidates": [
+          {
+            "key_point": "2.1",
+            "score": 2
+          },
+          {
+            "key_point": "2.2",
+            "score": 2
+          },
+          {
+            "key_point": "2.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "2.3",
+          "score": 4,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 6,
+      "cell": "w3",
+      "kind": "warmup",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "nui-song-va-bien/dong-bang-va-ruong-lua",
+        "same_topic": true,
+        "lesson_n": 3
+      },
+      "misconception": null,
+      "question_en": "Which land is wide and flat?",
+      "answer_en": [
+        "plain"
+      ],
+      "labels_en": [
+        "hill",
+        "plain"
+      ],
+      "explanation_en": "Yes! Many villages sit on plains.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "6·w3",
+      "match": {
+        "key_point": "3.1",
+        "score": 5,
+        "shared": [
+          "plain",
+          "wid",
+          "flat",
+          "land"
+        ],
+        "candidates": [
+          {
+            "key_point": "3.1",
+            "score": 5
+          },
+          {
+            "key_point": "3.2",
+            "score": 2
+          },
+          {
+            "key_point": "3.3",
+            "score": 2
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 6,
+      "cell": "play",
+      "kind": "play",
+      "format": "build_tray",
+      "dok": null,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Pick three places nature made",
+      "answer_en": [
+        "Cave",
+        "High land",
+        "Water",
+        "Made by people"
+      ],
+      "labels_en": [
+        "Cave",
+        "High land",
+        "Water",
+        "Made by people",
+        "Cave mouth",
+        "Stalactites",
+        "Mountain",
+        "Hill",
+        "River",
+        "Sea",
+        "Road tunnel",
+        "Swimming pool"
+      ],
+      "explanation_en": "",
+      "choice_count": 8,
+      "group_count": 4,
+      "cell_id": "6·play",
+      "match": {
+        "key_point": "1.1",
+        "score": 3,
+        "shared": [
+          "high",
+          "land",
+          "sea"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.1",
+            "score": 3
+          },
+          {
+            "key_point": "1.3",
+            "score": 3
+          },
+          {
+            "key_point": "6.1",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "hoà điểm: 1.1, 1.3"
+      }
+    },
+    {
+      "lesson": 6,
+      "cell": "q1",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which one is a cave?",
+      "answer_en": [
+        "cave"
+      ],
+      "labels_en": [
+        "hill",
+        "cave",
+        "river"
+      ],
+      "explanation_en": "Yes! It leads to a space inside rock.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "6·q1",
+      "match": {
+        "key_point": "6.1",
+        "score": 2,
+        "shared": [
+          "cav"
+        ],
+        "candidates": [
+          {
+            "key_point": "6.1",
+            "score": 2
+          },
+          {
+            "key_point": "6.2",
+            "score": 2
+          },
+          {
+            "key_point": "6.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "6.1",
+          "score": 5,
+          "sure": true
+        }
+      }
+    },
+    {
+      "lesson": 6,
+      "cell": "q2",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Caves are dark and cool inside.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Yes! Bring a torch to see inside.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "6·q2",
+      "match": {
+        "key_point": "6.2",
+        "score": 5,
+        "shared": [
+          "cav",
+          "dark",
+          "cool",
+          "insid"
+        ],
+        "candidates": [
+          {
+            "key_point": "6.2",
+            "score": 5
+          },
+          {
+            "key_point": "6.1",
+            "score": 3
+          },
+          {
+            "key_point": "6.3",
+            "score": 2
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 6,
+      "cell": "q3",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "What hangs from a cave roof?",
+      "answer_en": [
+        "stalactites"
+      ],
+      "labels_en": [
+        "cave path",
+        "stalactites"
+      ],
+      "explanation_en": "Yes! They point down, like long drips.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "6·q3",
+      "match": {
+        "key_point": "6.1",
+        "score": 2,
+        "shared": [
+          "cav"
+        ],
+        "candidates": [
+          {
+            "key_point": "6.1",
+            "score": 2
+          },
+          {
+            "key_point": "6.2",
+            "score": 2
+          },
+          {
+            "key_point": "6.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "6.1",
+          "score": 2,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 6,
+      "cell": "q4",
+      "kind": "quiz",
+      "format": "order_sequence",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Start high on a mountain. Walk down to the sea.",
+      "answer_en": [
+        "plain",
+        "beach",
+        "mountain"
+      ],
+      "labels_en": [
+        "plain",
+        "beach",
+        "mountain"
+      ],
+      "explanation_en": "Yes! The land gets lower near the sea.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "6·q4",
+      "match": {
+        "key_point": "1.1",
+        "score": 2,
+        "shared": [
+          "high",
+          "sea"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.1",
+            "score": 2
+          },
+          {
+            "key_point": "2.1",
+            "score": 2
+          },
+          {
+            "key_point": "2.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "hoà điểm: 1.1, 2.1, 2.3",
+        "hint": {
+          "key_point": "1.1",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 6,
+      "cell": "q5",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which one did people make?",
+      "answer_en": [
+        "tunnel"
+      ],
+      "labels_en": [
+        "cave",
+        "tunnel"
+      ],
+      "explanation_en": "Yes! People dug it for cars to pass.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "6·q5",
+      "match": {
+        "key_point": "4.3",
+        "score": 1,
+        "shared": [
+          "peopl"
+        ],
+        "candidates": [
+          {
+            "key_point": "4.3",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "4.3",
+          "score": 1,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 6,
+      "cell": "q6",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": "caves_are_small",
+      "question_en": "Every cave is small, like a hole.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Some caves are huge, bigger than houses.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "6·q6",
+      "match": {
+        "key_point": "6.1",
+        "score": 2,
+        "shared": [
+          "cav"
+        ],
+        "candidates": [
+          {
+            "key_point": "6.1",
+            "score": 2
+          },
+          {
+            "key_point": "6.2",
+            "score": 2
+          },
+          {
+            "key_point": "6.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "6.3",
+          "score": 3,
+          "sure": false
+        }
+      }
+    }
+  ],
+  "key_points": [
+    {
+      "id": "1.1",
+      "lesson": 1,
+      "index": 1,
+      "en": "From up high, we see land and sea.",
+      "asked": [
+        "2·w1"
+      ],
+      "asked_count": 1,
+      "max_dok": 1,
+      "play": [],
+      "maybe": [
+        "1·play",
+        "1·q1",
+        "1·q2",
+        "1·q3",
+        "1·q4",
+        "1·q5",
+        "1·q6",
+        "4·q4",
+        "4·q5",
+        "5·w3",
+        "5·q6",
+        "6·play",
+        "6·q4"
+      ]
+    },
+    {
+      "id": "1.2",
+      "lesson": 1,
+      "index": 2,
+      "en": "Some land is high. Some land is flat.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [],
+      "maybe": [
+        "1·play",
+        "1·q2",
+        "1·q3",
+        "1·q4",
+        "1·q5",
+        "1·q6",
+        "5·w3"
+      ]
+    },
+    {
+      "id": "1.3",
+      "lesson": 1,
+      "index": 3,
+      "en": "Rivers and lakes are water on land.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [],
+      "maybe": [
+        "1·play",
+        "1·q2",
+        "1·q3",
+        "1·q4",
+        "1·q5",
+        "1·q6",
+        "4·q1",
+        "4·q3",
+        "4·q4",
+        "5·w3",
+        "5·q5",
+        "6·play"
+      ]
+    },
+    {
+      "id": "2.1",
+      "lesson": 2,
+      "index": 1,
+      "en": "Mountains are very high and steep.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [],
+      "maybe": [
+        "2·play",
+        "2·q1",
+        "2·q2",
+        "2·q3",
+        "2·q4",
+        "2·q5",
+        "2·q6",
+        "6·w2",
+        "6·q4"
+      ]
+    },
+    {
+      "id": "2.2",
+      "lesson": 2,
+      "index": 2,
+      "en": "Hills are lower and rounder than mountains.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [],
+      "maybe": [
+        "2·play",
+        "2·q1",
+        "2·q2",
+        "2·q3",
+        "2·q4",
+        "2·q5",
+        "2·q6",
+        "3·w1",
+        "6·w2"
+      ]
+    },
+    {
+      "id": "2.3",
+      "lesson": 2,
+      "index": 3,
+      "en": "High on a mountain, the air is cool.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [],
+      "maybe": [
+        "2·play",
+        "2·q1",
+        "2·q2",
+        "2·q3",
+        "2·q4",
+        "2·q5",
+        "2·q6",
+        "6·w2",
+        "6·q4"
+      ]
+    },
+    {
+      "id": "3.1",
+      "lesson": 3,
+      "index": 1,
+      "en": "A plain is wide, flat land.",
+      "asked": [
+        "4·w1",
+        "6·w3"
+      ],
+      "asked_count": 2,
+      "max_dok": 1,
+      "play": [],
+      "maybe": [
+        "3·play",
+        "3·q1",
+        "3·q3",
+        "3·q4",
+        "3·q5",
+        "3·q6"
+      ]
+    },
+    {
+      "id": "3.2",
+      "lesson": 3,
+      "index": 2,
+      "en": "Plains are often near big rivers.",
+      "asked": [
+        "3·q2"
+      ],
+      "asked_count": 1,
+      "max_dok": 1,
+      "play": [],
+      "maybe": [
+        "3·play",
+        "3·q1",
+        "3·q3",
+        "3·q4",
+        "3·q5",
+        "3·q6"
+      ]
+    },
+    {
+      "id": "3.3",
+      "lesson": 3,
+      "index": 3,
+      "en": "Farms, villages and towns are on plains.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [],
+      "maybe": [
+        "3·play",
+        "3·q1",
+        "3·q3",
+        "3·q4",
+        "3·q5",
+        "3·q6"
+      ]
+    },
+    {
+      "id": "4.1",
+      "lesson": 4,
+      "index": 1,
+      "en": "A river is long. Its water flows.",
+      "asked": [
+        "5·w1"
+      ],
+      "asked_count": 1,
+      "max_dok": 1,
+      "play": [],
+      "maybe": [
+        "4·play",
+        "4·q3",
+        "4·q5",
+        "4·q6"
+      ]
+    },
+    {
+      "id": "4.2",
+      "lesson": 4,
+      "index": 2,
+      "en": "A lake has land all around. Its water is still.",
+      "asked": [
+        "4·q2"
+      ],
+      "asked_count": 1,
+      "max_dok": 1,
+      "play": [],
+      "maybe": [
+        "4·play",
+        "4·q1",
+        "4·q4",
+        "4·q6",
+        "5·q5"
+      ]
+    },
+    {
+      "id": "4.3",
+      "lesson": 4,
+      "index": 3,
+      "en": "People live, travel and fish by rivers.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [],
+      "maybe": [
+        "4·play",
+        "4·q3",
+        "4·q5",
+        "4·q6",
+        "6·q5"
+      ]
+    },
+    {
+      "id": "5.1",
+      "lesson": 5,
+      "index": 1,
+      "en": "Beaches can be sandy or rocky.",
+      "asked": [
+        "5·q4"
+      ],
+      "asked_count": 1,
+      "max_dok": 2,
+      "play": [
+        "5·play"
+      ],
+      "maybe": [
+        "5·q2"
+      ]
+    },
+    {
+      "id": "5.2",
+      "lesson": 5,
+      "index": 2,
+      "en": "An island has water all around it.",
+      "asked": [
+        "6·w1"
+      ],
+      "asked_count": 1,
+      "max_dok": 1,
+      "play": [],
+      "maybe": [
+        "5·q1",
+        "5·q3",
+        "5·q5",
+        "5·q6"
+      ]
+    },
+    {
+      "id": "5.3",
+      "lesson": 5,
+      "index": 3,
+      "en": "A bay is sea curving into the land.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [],
+      "maybe": [
+        "5·q3",
+        "5·q6"
+      ]
+    },
+    {
+      "id": "6.1",
+      "lesson": 6,
+      "index": 1,
+      "en": "A cave is a big space inside rock.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [],
+      "maybe": [
+        "6·play",
+        "6·q1",
+        "6·q3",
+        "6·q6"
+      ]
+    },
+    {
+      "id": "6.2",
+      "lesson": 6,
+      "index": 2,
+      "en": "Caves are dark and cool inside.",
+      "asked": [
+        "6·q2"
+      ],
+      "asked_count": 1,
+      "max_dok": 1,
+      "play": [],
+      "maybe": [
+        "6·q1",
+        "6·q3",
+        "6·q6"
+      ]
+    },
+    {
+      "id": "6.3",
+      "lesson": 6,
+      "index": 3,
+      "en": "Some caves are huge, like a big hall.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [],
+      "maybe": [
+        "6·q1",
+        "6·q3",
+        "6·q6"
+      ]
+    }
+  ],
+  "core_words": [
+    {
+      "lesson": 1,
+      "key": "land",
+      "term": "land",
+      "tested_in": [
+        "q2 (câu hỏi)",
+        "q4"
+      ],
+      "in_question": [
+        "q3",
+        "q5",
+        "q6"
+      ],
+      "reviewed_in": [
+        {
+          "lesson": 2,
+          "cell": "w1"
+        },
+        {
+          "lesson": 2,
+          "cell": "q4"
+        },
+        {
+          "lesson": 3,
+          "cell": "q4"
+        },
+        {
+          "lesson": 4,
+          "cell": "w1"
+        },
+        {
+          "lesson": 4,
+          "cell": "q2"
+        },
+        {
+          "lesson": 5,
+          "cell": "w3"
+        },
+        {
+          "lesson": 5,
+          "cell": "q5"
+        },
+        {
+          "lesson": 6,
+          "cell": "w3"
+        }
+      ],
+      "last_lesson": false
+    },
+    {
+      "lesson": 1,
+      "key": "sea",
+      "term": "sea",
+      "tested_in": [
+        "q1",
+        "q4"
+      ],
+      "in_question": [],
+      "reviewed_in": [
+        {
+          "lesson": 2,
+          "cell": "w1"
+        },
+        {
+          "lesson": 3,
+          "cell": "q1"
+        },
+        {
+          "lesson": 4,
+          "cell": "q1"
+        },
+        {
+          "lesson": 4,
+          "cell": "q4"
+        },
+        {
+          "lesson": 5,
+          "cell": "w2"
+        },
+        {
+          "lesson": 5,
+          "cell": "w3"
+        },
+        {
+          "lesson": 5,
+          "cell": "q6"
+        },
+        {
+          "lesson": 6,
+          "cell": "q4"
+        }
+      ],
+      "last_lesson": false
+    },
+    {
+      "lesson": 2,
+      "key": "mountain",
+      "term": "mountain",
+      "tested_in": [
+        "q1",
+        "q2 (câu hỏi)",
+        "q4",
+        "q5"
+      ],
+      "in_question": [
+        "q3",
+        "q6"
+      ],
+      "reviewed_in": [
+        {
+          "lesson": 3,
+          "cell": "w1"
+        },
+        {
+          "lesson": 3,
+          "cell": "q1"
+        },
+        {
+          "lesson": 3,
+          "cell": "q4"
+        },
+        {
+          "lesson": 6,
+          "cell": "w2"
+        },
+        {
+          "lesson": 6,
+          "cell": "q4"
+        }
+      ],
+      "last_lesson": false
+    },
+    {
+      "lesson": 2,
+      "key": "hill",
+      "term": "hill",
+      "tested_in": [
+        "q2 (câu hỏi)",
+        "q4"
+      ],
+      "in_question": [],
+      "reviewed_in": [
+        {
+          "lesson": 3,
+          "cell": "w1"
+        },
+        {
+          "lesson": 3,
+          "cell": "q5"
+        },
+        {
+          "lesson": 6,
+          "cell": "w3"
+        },
+        {
+          "lesson": 6,
+          "cell": "q1"
+        }
+      ],
+      "last_lesson": false
+    },
+    {
+      "lesson": 3,
+      "key": "plain",
+      "term": "plain",
+      "tested_in": [
+        "q1",
+        "q2 (câu hỏi)",
+        "q4"
+      ],
+      "in_question": [
+        "q3",
+        "q5",
+        "q6"
+      ],
+      "reviewed_in": [
+        {
+          "lesson": 4,
+          "cell": "w1"
+        },
+        {
+          "lesson": 6,
+          "cell": "w2"
+        },
+        {
+          "lesson": 6,
+          "cell": "w3"
+        },
+        {
+          "lesson": 6,
+          "cell": "q4"
+        }
+      ],
+      "last_lesson": false
+    },
+    {
+      "lesson": 3,
+      "key": "rice_field",
+      "term": "rice field",
+      "tested_in": [],
+      "in_question": [
+        "q3"
+      ],
+      "reviewed_in": [],
+      "last_lesson": false
+    },
+    {
+      "lesson": 4,
+      "key": "river",
+      "term": "river",
+      "tested_in": [
+        "q3",
+        "q5"
+      ],
+      "in_question": [
+        "q6"
+      ],
+      "reviewed_in": [
+        {
+          "lesson": 5,
+          "cell": "w1"
+        },
+        {
+          "lesson": 6,
+          "cell": "q1"
+        }
+      ],
+      "last_lesson": false
+    },
+    {
+      "lesson": 4,
+      "key": "lake",
+      "term": "lake",
+      "tested_in": [
+        "q1",
+        "q2 (câu hỏi)",
+        "q4"
+      ],
+      "in_question": [],
+      "reviewed_in": [
+        {
+          "lesson": 5,
+          "cell": "w1"
+        },
+        {
+          "lesson": 5,
+          "cell": "q5"
+        }
+      ],
+      "last_lesson": false
+    },
+    {
+      "lesson": 5,
+      "key": "beach",
+      "term": "beach",
+      "tested_in": [
+        "q2 (câu hỏi)",
+        "q4"
+      ],
+      "in_question": [],
+      "reviewed_in": [
+        {
+          "lesson": 6,
+          "cell": "q4"
+        }
+      ],
+      "last_lesson": false
+    },
+    {
+      "lesson": 5,
+      "key": "island",
+      "term": "island",
+      "tested_in": [
+        "q1"
+      ],
+      "in_question": [
+        "q5",
+        "q6"
+      ],
+      "reviewed_in": [
+        {
+          "lesson": 6,
+          "cell": "w1"
+        }
+      ],
+      "last_lesson": false
+    },
+    {
+      "lesson": 5,
+      "key": "bay",
+      "term": "bay",
+      "tested_in": [
+        "q3"
+      ],
+      "in_question": [],
+      "reviewed_in": [],
+      "last_lesson": false
+    },
+    {
+      "lesson": 6,
+      "key": "cave",
+      "term": "cave",
+      "tested_in": [
+        "q1",
+        "q2 (câu hỏi)"
+      ],
+      "in_question": [
+        "q3",
+        "q6"
+      ],
+      "reviewed_in": [],
+      "last_lesson": true
+    },
+    {
+      "lesson": 6,
+      "key": "rock",
+      "term": "rock",
+      "tested_in": [],
+      "in_question": [],
+      "reviewed_in": [],
+      "last_lesson": true
+    }
+  ],
+  "extra_words": [
+    {
+      "lesson": 1,
+      "key": "flat",
+      "term": "flat"
+    },
+    {
+      "lesson": 1,
+      "key": "high",
+      "term": "high"
+    },
+    {
+      "lesson": 2,
+      "key": "steep",
+      "term": "steep"
+    },
+    {
+      "lesson": 2,
+      "key": "peak",
+      "term": "peak"
+    },
+    {
+      "lesson": 3,
+      "key": "village",
+      "term": "village"
+    },
+    {
+      "lesson": 3,
+      "key": "wide",
+      "term": "wide"
+    },
+    {
+      "lesson": 4,
+      "key": "flow",
+      "term": "flow"
+    },
+    {
+      "lesson": 4,
+      "key": "boat",
+      "term": "boat"
+    },
+    {
+      "lesson": 5,
+      "key": "sand",
+      "term": "sand"
+    },
+    {
+      "lesson": 5,
+      "key": "wave",
+      "term": "wave"
+    },
+    {
+      "lesson": 6,
+      "key": "stalactite",
+      "term": "stalactite"
+    },
+    {
+      "lesson": 6,
+      "key": "dark",
+      "term": "dark"
+    },
+    {
+      "lesson": 6,
+      "key": "torch",
+      "term": "torch"
+    }
+  ],
+  "template": {
+    "lessons": [
+      {
+        "lesson": 1,
+        "quiz_formats": [
+          "single_choice",
+          "true_false",
+          "single_choice",
+          "single_choice",
+          "true_false",
+          "true_false"
+        ],
+        "warmup_formats": [
+          "true_false",
+          "true_false"
+        ],
+        "warmup_distinct": 1,
+        "play": "build_tray",
+        "play_groups": 4,
+        "play_items": 7,
+        "q5_format": "true_false",
+        "q5_choices": 2,
+        "tier": 1,
+        "tier_source": "estimated",
+        "tier_play": null,
+        "tier_q5": 1
+      },
+      {
+        "lesson": 2,
+        "quiz_formats": [
+          "single_choice",
+          "true_false",
+          "true_false",
+          "order_sequence",
+          "single_choice",
+          "true_false"
+        ],
+        "warmup_formats": [
+          "true_false",
+          "single_choice"
+        ],
+        "warmup_distinct": 2,
+        "play": "build_tray",
+        "play_groups": 4,
+        "play_items": 7,
+        "q5_format": "single_choice",
+        "q5_choices": 2,
+        "tier": 1,
+        "tier_source": "estimated",
+        "tier_play": null,
+        "tier_q5": 1
+      },
+      {
+        "lesson": 3,
+        "quiz_formats": [
+          "single_choice",
+          "true_false",
+          "true_false",
+          "single_choice",
+          "true_false",
+          "true_false"
+        ],
+        "warmup_formats": [
+          "single_choice",
+          "true_false"
+        ],
+        "warmup_distinct": 2,
+        "play": "build_tray",
+        "play_groups": 4,
+        "play_items": 6,
+        "q5_format": "true_false",
+        "q5_choices": 2,
+        "tier": 1,
+        "tier_source": "estimated",
+        "tier_play": null,
+        "tier_q5": 1
+      },
+      {
+        "lesson": 4,
+        "quiz_formats": [
+          "single_choice",
+          "true_false",
+          "single_choice",
+          "order_sequence",
+          "single_choice",
+          "true_false"
+        ],
+        "warmup_formats": [
+          "true_false",
+          "true_false"
+        ],
+        "warmup_distinct": 1,
+        "play": "build_tray",
+        "play_groups": 4,
+        "play_items": 7,
+        "q5_format": "single_choice",
+        "q5_choices": 2,
+        "tier": 1,
+        "tier_source": "estimated",
+        "tier_play": null,
+        "tier_q5": 1
+      },
+      {
+        "lesson": 5,
+        "quiz_formats": [
+          "single_choice",
+          "true_false",
+          "single_choice",
+          "single_choice",
+          "true_false",
+          "true_false"
+        ],
+        "warmup_formats": [
+          "single_choice",
+          "true_false",
+          "true_false"
+        ],
+        "warmup_distinct": 2,
+        "play": "build_tray",
+        "play_groups": 4,
+        "play_items": 6,
+        "q5_format": "true_false",
+        "q5_choices": 2,
+        "tier": 1,
+        "tier_source": "estimated",
+        "tier_play": null,
+        "tier_q5": 1
+      },
+      {
+        "lesson": 6,
+        "quiz_formats": [
+          "single_choice",
+          "true_false",
+          "single_choice",
+          "order_sequence",
+          "single_choice",
+          "true_false"
+        ],
+        "warmup_formats": [
+          "true_false",
+          "true_false",
+          "single_choice"
+        ],
+        "warmup_distinct": 2,
+        "play": "build_tray",
+        "play_groups": 4,
+        "play_items": 8,
+        "q5_format": "single_choice",
+        "q5_choices": 2,
+        "tier": 1,
+        "tier_source": "estimated",
+        "tier_play": null,
+        "tier_q5": 1
+      }
+    ],
+    "allowed_formats": [
+      "single_choice",
+      "true_false",
+      "order_sequence"
+    ],
+    "unused_formats": [],
+    "same_sequence_pairs": [],
+    "play_types": [
+      "build_tray"
+    ],
+    "same_play_pairs": [
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        5,
+        6
+      ]
+    ],
+    "warmup_single_format_lessons": [
+      1,
+      4
+    ],
+    "tier_source": "estimated",
+    "tier_drops": [],
+    "tier_trend": "phẳng"
+  },
+  "warnings": [
+    {
+      "code": "lp_dok1_only",
+      "key_point": "1.1",
+      "lesson": 1,
+      "message": "ý 1.1 chỉ được hỏi ở DOK 1 (2·w1) (có thể thêm: 1·play, 1·q1, 1·q2, 1·q3, 1·q4, 1·q5, 1·q6, 4·q4, 4·q5, 5·w3, 5·q6, 6·play, 6·q4 [?])"
+    },
+    {
+      "code": "lp_unasked",
+      "key_point": "1.2",
+      "lesson": 1,
+      "message": "ý 1.2 không được câu nào hỏi (có thể: 1·play, 1·q2, 1·q3, 1·q4, 1·q5, 1·q6, 5·w3 [?]): \"Some land is high. Some land is flat.\""
+    },
+    {
+      "code": "lp_unasked",
+      "key_point": "1.3",
+      "lesson": 1,
+      "message": "ý 1.3 không được câu nào hỏi (có thể: 1·play, 1·q2, 1·q3, 1·q4, 1·q5, 1·q6, 4·q1, 4·q3, 4·q4, 5·w3, 5·q5, 6·play [?]): \"Rivers and lakes are water on land.\""
+    },
+    {
+      "code": "lp_unasked",
+      "key_point": "2.1",
+      "lesson": 2,
+      "message": "ý 2.1 không được câu nào hỏi (có thể: 2·play, 2·q1, 2·q2, 2·q3, 2·q4, 2·q5, 2·q6, 6·w2, 6·q4 [?]): \"Mountains are very high and steep.\""
+    },
+    {
+      "code": "lp_unasked",
+      "key_point": "2.2",
+      "lesson": 2,
+      "message": "ý 2.2 không được câu nào hỏi (có thể: 2·play, 2·q1, 2·q2, 2·q3, 2·q4, 2·q5, 2·q6, 3·w1, 6·w2 [?]): \"Hills are lower and rounder than mountains.\""
+    },
+    {
+      "code": "lp_unasked",
+      "key_point": "2.3",
+      "lesson": 2,
+      "message": "ý 2.3 không được câu nào hỏi (có thể: 2·play, 2·q1, 2·q2, 2·q3, 2·q4, 2·q5, 2·q6, 6·w2, 6·q4 [?]): \"High on a mountain, the air is cool.\""
+    },
+    {
+      "code": "lp_dok1_only",
+      "key_point": "3.1",
+      "lesson": 3,
+      "message": "ý 3.1 chỉ được hỏi ở DOK 1 (4·w1, 6·w3) (có thể thêm: 3·play, 3·q1, 3·q3, 3·q4, 3·q5, 3·q6 [?])"
+    },
+    {
+      "code": "lp_dok1_only",
+      "key_point": "3.2",
+      "lesson": 3,
+      "message": "ý 3.2 chỉ được hỏi ở DOK 1 (3·q2) (có thể thêm: 3·play, 3·q1, 3·q3, 3·q4, 3·q5, 3·q6 [?])"
+    },
+    {
+      "code": "lp_unasked",
+      "key_point": "3.3",
+      "lesson": 3,
+      "message": "ý 3.3 không được câu nào hỏi (có thể: 3·play, 3·q1, 3·q3, 3·q4, 3·q5, 3·q6 [?]): \"Farms, villages and towns are on plains.\""
+    },
+    {
+      "code": "lp_dok1_only",
+      "key_point": "4.1",
+      "lesson": 4,
+      "message": "ý 4.1 chỉ được hỏi ở DOK 1 (5·w1) (có thể thêm: 4·play, 4·q3, 4·q5, 4·q6 [?])"
+    },
+    {
+      "code": "lp_dok1_only",
+      "key_point": "4.2",
+      "lesson": 4,
+      "message": "ý 4.2 chỉ được hỏi ở DOK 1 (4·q2) (có thể thêm: 4·play, 4·q1, 4·q4, 4·q6, 5·q5 [?])"
+    },
+    {
+      "code": "lp_unasked",
+      "key_point": "4.3",
+      "lesson": 4,
+      "message": "ý 4.3 không được câu nào hỏi (có thể: 4·play, 4·q3, 4·q5, 4·q6, 6·q5 [?]): \"People live, travel and fish by rivers.\""
+    },
+    {
+      "code": "lp_dok1_only",
+      "key_point": "5.2",
+      "lesson": 5,
+      "message": "ý 5.2 chỉ được hỏi ở DOK 1 (6·w1) (có thể thêm: 5·q1, 5·q3, 5·q5, 5·q6 [?])"
+    },
+    {
+      "code": "lp_unasked",
+      "key_point": "5.3",
+      "lesson": 5,
+      "message": "ý 5.3 không được câu nào hỏi (có thể: 5·q3, 5·q6 [?]): \"A bay is sea curving into the land.\""
+    },
+    {
+      "code": "lp_unasked",
+      "key_point": "6.1",
+      "lesson": 6,
+      "message": "ý 6.1 không được câu nào hỏi (có thể: 6·play, 6·q1, 6·q3, 6·q6 [?]): \"A cave is a big space inside rock.\""
+    },
+    {
+      "code": "lp_dok1_only",
+      "key_point": "6.2",
+      "lesson": 6,
+      "message": "ý 6.2 chỉ được hỏi ở DOK 1 (6·q2) (có thể thêm: 6·q1, 6·q3, 6·q6 [?])"
+    },
+    {
+      "code": "lp_unasked",
+      "key_point": "6.3",
+      "lesson": 6,
+      "message": "ý 6.3 không được câu nào hỏi (có thể: 6·q1, 6·q3, 6·q6 [?]): \"Some caves are huge, like a big hall.\""
+    },
+    {
+      "code": "word_untested",
+      "lesson": 3,
+      "word": "rice field",
+      "message": "từ core \"rice field\" (bài 3) không được kiểm ở bài 3 (chỉ có trong câu hỏi q3)"
+    },
+    {
+      "code": "word_not_reviewed",
+      "lesson": 3,
+      "word": "rice field",
+      "message": "từ core \"rice field\" (bài 3) không được ôn ở bài sau"
+    },
+    {
+      "code": "word_not_reviewed",
+      "lesson": 5,
+      "word": "bay",
+      "message": "từ core \"bay\" (bài 5) không được ôn ở bài sau"
+    },
+    {
+      "code": "word_untested",
+      "lesson": 6,
+      "word": "rock",
+      "message": "từ core \"rock\" (bài 6) không được kiểm ở bài 6"
+    },
+    {
+      "code": "topic_play_repeat",
+      "lesson": 2,
+      "message": "bài 1 và bài 2 cùng dạng Chơi build_tray (R2)"
+    },
+    {
+      "code": "topic_play_repeat",
+      "lesson": 3,
+      "message": "bài 2 và bài 3 cùng dạng Chơi build_tray (R2)"
+    },
+    {
+      "code": "topic_play_repeat",
+      "lesson": 4,
+      "message": "bài 3 và bài 4 cùng dạng Chơi build_tray (R2)"
+    },
+    {
+      "code": "topic_play_repeat",
+      "lesson": 5,
+      "message": "bài 4 và bài 5 cùng dạng Chơi build_tray (R2)"
+    },
+    {
+      "code": "topic_play_repeat",
+      "lesson": 6,
+      "message": "bài 5 và bài 6 cùng dạng Chơi build_tray (R2)"
+    },
+    {
+      "code": "play_legacy_tray",
+      "message": "6 bài Chơi còn là khay cũ (build_tray, chờ SK-079): bài 1, 2, 3, 4, 5, 6"
+    },
+    {
+      "code": "warmup_same_format",
+      "lesson": 1,
+      "message": "bài 1: Khởi động chỉ một dạng (TF) (R5)"
+    },
+    {
+      "code": "warmup_same_format",
+      "lesson": 4,
+      "message": "bài 4: Khởi động chỉ một dạng (TF) (R5)"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 1,
+      "cell": "play",
+      "message": "1·play: không chắc ý chính nào (hoà điểm: 1.1, 1.2, 1.3) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 1,
+      "cell": "q1",
+      "message": "1·q1: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 1,
+      "cell": "q2",
+      "message": "1·q2: không chắc ý chính nào (hoà điểm: 1.1, 1.2) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 1,
+      "cell": "q3",
+      "message": "1·q3: không chắc ý chính nào (cách ý kế dưới 2 điểm: 1.2, 1.1) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 1,
+      "cell": "q4",
+      "message": "1·q4: không chắc ý chính nào (cách ý kế dưới 2 điểm: 1.1, 1.2) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 1,
+      "cell": "q5",
+      "message": "1·q5: không chắc ý chính nào (hoà điểm: 1.1, 1.2) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 1,
+      "cell": "q6",
+      "message": "1·q6: không chắc ý chính nào (cách ý kế dưới 2 điểm: 1.2, 1.1) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 2,
+      "cell": "play",
+      "message": "2·play: không chắc ý chính nào (hoà điểm: 2.1, 2.2) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 2,
+      "cell": "q1",
+      "message": "2·q1: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 2,
+      "cell": "q2",
+      "message": "2·q2: không chắc ý chính nào (cách ý kế dưới 2 điểm: 2.2, 2.1) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 2,
+      "cell": "q3",
+      "message": "2·q3: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 2,
+      "cell": "q4",
+      "message": "2·q4: không chắc ý chính nào (cách ý kế dưới 2 điểm: 2.2, 2.1) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 2,
+      "cell": "q5",
+      "message": "2·q5: không chắc ý chính nào (cách ý kế dưới 2 điểm: 2.3, 2.1) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 2,
+      "cell": "q6",
+      "message": "2·q6: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 3,
+      "cell": "w1",
+      "message": "3·w1: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 3,
+      "cell": "play",
+      "message": "3·play: không chắc ý chính nào (hoà điểm: 3.2, 3.3) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 3,
+      "cell": "q1",
+      "message": "3·q1: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 3,
+      "cell": "q3",
+      "message": "3·q3: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 3,
+      "cell": "q4",
+      "message": "3·q4: không chắc ý chính nào (cách ý kế dưới 2 điểm: 3.1, 3.2) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 3,
+      "cell": "q5",
+      "message": "3·q5: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 3,
+      "cell": "q6",
+      "message": "3·q6: không chắc ý chính nào (cách ý kế dưới 2 điểm: 3.2, 3.1) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 4,
+      "cell": "play",
+      "message": "4·play: không chắc ý chính nào (cách ý kế dưới 2 điểm: 4.3, 4.1) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 4,
+      "cell": "q1",
+      "message": "4·q1: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 4,
+      "cell": "q3",
+      "message": "4·q3: không chắc ý chính nào (cách ý kế dưới 2 điểm: 4.3, 4.1) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 4,
+      "cell": "q4",
+      "message": "4·q4: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 4,
+      "cell": "q5",
+      "message": "4·q5: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 4,
+      "cell": "q6",
+      "message": "4·q6: không chắc ý chính nào (cách ý kế dưới 2 điểm: 4.1, 4.2) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 5,
+      "cell": "w3",
+      "message": "5·w3: không chắc ý chính nào (cách ý kế dưới 2 điểm: 1.1, 1.2) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 5,
+      "cell": "q1",
+      "message": "5·q1: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 5,
+      "cell": "q2",
+      "message": "5·q2: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 5,
+      "cell": "q3",
+      "message": "5·q3: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 5,
+      "cell": "q5",
+      "message": "5·q5: không chắc ý chính nào (cách ý kế dưới 2 điểm: 4.2, 5.2) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 5,
+      "cell": "q6",
+      "message": "5·q6: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 6,
+      "cell": "w2",
+      "message": "6·w2: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 6,
+      "cell": "play",
+      "message": "6·play: không chắc ý chính nào (hoà điểm: 1.1, 1.3) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 6,
+      "cell": "q1",
+      "message": "6·q1: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 6,
+      "cell": "q3",
+      "message": "6·q3: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 6,
+      "cell": "q4",
+      "message": "6·q4: không chắc ý chính nào (hoà điểm: 1.1, 2.1, 2.3) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 6,
+      "cell": "q5",
+      "message": "6·q5: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 6,
+      "cell": "q6",
+      "message": "6·q6: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    }
+  ],
+  "counts": {
+    "lessons": 6,
+    "key_points": 18,
+    "key_points_unasked": 10,
+    "key_points_dok1_only": 7,
+    "key_points_over_asked": 0,
+    "core_words": 13,
+    "core_untested": 2,
+    "core_untested_in_question": 1,
+    "core_not_reviewed": 2,
+    "same_sequence_pairs": 0,
+    "play_types": 1,
+    "same_play_pairs": 5,
+    "legacy_tray_lessons": 6,
+    "warmup_single_format_lessons": 2,
+    "tier_trend": "phẳng",
+    "unsure_cells": 40,
+    "cells": 56
+  }
+}

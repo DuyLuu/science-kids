@@ -1,0 +1,3902 @@
+{
+  "format": "quiz-audit/1",
+  "generated_at": "2026-11-29 02:07",
+  "command": "quiz audit --all",
+  "topic": {
+    "slug": "co-the-cua-em",
+    "dir": "content/explorer/co-the-cua-em",
+    "file": "content/explorer/co-the-cua-em/_topic.md",
+    "title_en": "Human body parts",
+    "age_group": "explorer",
+    "archived": false
+  },
+  "lessons": [
+    {
+      "n": 1,
+      "file": "01-con-nguoi-cung-la-dong-vat.md",
+      "slug": "con-nguoi-cung-la-dong-vat",
+      "title_en": "Humans are animals",
+      "key_points": [
+        "Animals need food, water and air.",
+        "Animals with the same features form groups.",
+        "People are animals. We are mammals."
+      ],
+      "vocab": [
+        {
+          "key": "human",
+          "tier": "core",
+          "term_en": "human"
+        },
+        {
+          "key": "feature",
+          "tier": "core",
+          "term_en": "feature"
+        },
+        {
+          "key": "mammal",
+          "tier": "extra",
+          "term_en": "mammal"
+        },
+        {
+          "key": "hair",
+          "tier": "extra",
+          "term_en": "hair"
+        }
+      ],
+      "cells": [
+        "w1",
+        "w2",
+        "play",
+        "q1",
+        "q2",
+        "q3",
+        "q4",
+        "q5",
+        "q6"
+      ]
+    },
+    {
+      "n": 2,
+      "file": "02-bo-phan-ben-ngoai-co-the.md",
+      "slug": "bo-phan-ben-ngoai-co-the",
+      "title_en": "Body parts on the outside",
+      "key_points": [
+        "Your body has many parts.",
+        "Each part has its own job.",
+        "The parts work together all day."
+      ],
+      "vocab": [
+        {
+          "key": "elbow",
+          "tier": "core",
+          "term_en": "elbow"
+        },
+        {
+          "key": "knee",
+          "tier": "core",
+          "term_en": "knee"
+        },
+        {
+          "key": "toe",
+          "tier": "extra",
+          "term_en": "toe"
+        },
+        {
+          "key": "finger",
+          "tier": "extra",
+          "term_en": "finger"
+        }
+      ],
+      "cells": [
+        "w1",
+        "w2",
+        "play",
+        "q1",
+        "q2",
+        "q3",
+        "q4",
+        "q5",
+        "q6"
+      ]
+    },
+    {
+      "n": 3,
+      "file": "03-bo-phan-ben-trong-co-the.md",
+      "slug": "bo-phan-ben-trong-co-the",
+      "title_en": "Body parts on the inside",
+      "key_points": [
+        "Some body parts are inside your body.",
+        "Your heart, lungs, stomach and brain are inside.",
+        "Each inside part has its own job."
+      ],
+      "vocab": [
+        {
+          "key": "heart",
+          "tier": "core",
+          "term_en": "heart"
+        },
+        {
+          "key": "lungs",
+          "tier": "core",
+          "term_en": "lungs"
+        },
+        {
+          "key": "stomach",
+          "tier": "core",
+          "term_en": "stomach"
+        },
+        {
+          "key": "brain",
+          "tier": "extra",
+          "term_en": "brain"
+        },
+        {
+          "key": "inside",
+          "tier": "extra",
+          "term_en": "inside"
+        }
+      ],
+      "cells": [
+        "w1",
+        "w2",
+        "play",
+        "q1",
+        "q2",
+        "q3",
+        "q4",
+        "q5",
+        "q6"
+      ]
+    },
+    {
+      "n": 4,
+      "file": "04-nam-giac-quan-cua-em.md",
+      "slug": "nam-giac-quan-cua-em",
+      "title_en": "Body parts for our senses",
+      "key_points": [
+        "We have five main senses.",
+        "Each sense uses a body part.",
+        "Skin all over your body can feel."
+      ],
+      "vocab": [
+        {
+          "key": "sense",
+          "tier": "core",
+          "term_en": "sense"
+        },
+        {
+          "key": "tongue",
+          "tier": "core",
+          "term_en": "tongue"
+        },
+        {
+          "key": "skin",
+          "tier": "core",
+          "term_en": "skin"
+        },
+        {
+          "key": "feel",
+          "tier": "extra",
+          "term_en": "feel"
+        }
+      ],
+      "cells": [
+        "w1",
+        "w2",
+        "play",
+        "q1",
+        "q2",
+        "q3",
+        "q4",
+        "q5",
+        "q6"
+      ]
+    },
+    {
+      "n": 5,
+      "file": "05-nhin-ngui-va-nghe.md",
+      "slug": "nhin-ngui-va-nghe",
+      "title_en": "More about sight, smell and sound",
+      "key_points": [
+        "Eyes, noses and ears help us know things.",
+        "Senses warn us about danger.",
+        "Stay away and tell a grown-up."
+      ],
+      "vocab": [
+        {
+          "key": "smell",
+          "tier": "core",
+          "term_en": "smell"
+        },
+        {
+          "key": "sound",
+          "tier": "core",
+          "term_en": "sound"
+        },
+        {
+          "key": "danger",
+          "tier": "core",
+          "term_en": "danger"
+        },
+        {
+          "key": "siren",
+          "tier": "extra",
+          "term_en": "siren"
+        }
+      ],
+      "cells": [
+        "w1",
+        "w2",
+        "play",
+        "q1",
+        "q2",
+        "q3",
+        "q4",
+        "q5",
+        "q6"
+      ]
+    },
+    {
+      "n": 6,
+      "file": "06-nem-va-so.md",
+      "slug": "nem-va-so",
+      "title_en": "More about taste and touch",
+      "key_points": [
+        "Your tongue tastes sweet, sour, salty and bitter.",
+        "Your skin feels soft, hard, prickly or cold.",
+        "You use many senses at the same time."
+      ],
+      "vocab": [
+        {
+          "key": "taste",
+          "tier": "core",
+          "term_en": "taste"
+        },
+        {
+          "key": "touch",
+          "tier": "core",
+          "term_en": "touch"
+        },
+        {
+          "key": "sour",
+          "tier": "extra",
+          "term_en": "sour"
+        },
+        {
+          "key": "bitter",
+          "tier": "extra",
+          "term_en": "bitter"
+        },
+        {
+          "key": "prickly",
+          "tier": "extra",
+          "term_en": "prickly"
+        }
+      ],
+      "cells": [
+        "w1",
+        "w2",
+        "w3",
+        "play",
+        "q1",
+        "q2",
+        "q3",
+        "q4",
+        "q5",
+        "q6"
+      ]
+    }
+  ],
+  "skipped_lessons": [],
+  "cells": [
+    {
+      "lesson": 1,
+      "cell": "w1",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "goi-ten-va-nhom-dong-vat/dong-vat-co-vu",
+        "same_topic": false,
+        "lesson_n": null
+      },
+      "misconception": null,
+      "question_en": "A mother dog lays eggs.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "A mother dog has puppies, not eggs.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "1·w1",
+      "match": {
+        "key_point": null,
+        "score": 0,
+        "status": "outside",
+        "reason": "ôn chủ đề khác: goi-ten-va-nhom-dong-vat/dong-vat-co-vu",
+        "shared": [],
+        "candidates": []
+      }
+    },
+    {
+      "lesson": 1,
+      "cell": "w2",
+      "kind": "warmup",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "goi-ten-va-nhom-dong-vat/co-the-cac-con-vat",
+        "same_topic": false,
+        "lesson_n": null
+      },
+      "misconception": null,
+      "question_en": "Which animal uses its trunk to eat?",
+      "answer_en": [
+        "elephant"
+      ],
+      "labels_en": [
+        "elephant",
+        "buffalo"
+      ],
+      "explanation_en": "Yes! Its trunk picks up grass and fruit.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "1·w2",
+      "match": {
+        "key_point": null,
+        "score": 0,
+        "status": "outside",
+        "reason": "ôn chủ đề khác: goi-ten-va-nhom-dong-vat/co-the-cac-con-vat",
+        "shared": [],
+        "candidates": []
+      }
+    },
+    {
+      "lesson": 1,
+      "cell": "play",
+      "kind": "play",
+      "format": "build_tray",
+      "dok": null,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Pick three animals with hair or fur",
+      "answer_en": [
+        "Pet",
+        "Farm animal",
+        "People",
+        "No hair or fur"
+      ],
+      "labels_en": [
+        "Pet",
+        "Farm animal",
+        "People",
+        "No hair or fur",
+        "Cat",
+        "Carp",
+        "Buffalo",
+        "Frog",
+        "Person",
+        "Dog",
+        "Lizard"
+      ],
+      "explanation_en": "",
+      "choice_count": 7,
+      "group_count": 4,
+      "cell_id": "1·play",
+      "match": {
+        "key_point": "1.3",
+        "score": 3,
+        "shared": [
+          "peopl",
+          "animal"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.3",
+            "score": 3
+          },
+          {
+            "key_point": "1.1",
+            "score": 2
+          },
+          {
+            "key_point": "1.2",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 1.3, 1.1"
+      }
+    },
+    {
+      "lesson": 1,
+      "cell": "q1",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "What do animals need to live?",
+      "answer_en": [
+        "glass of water"
+      ],
+      "labels_en": [
+        "rubber duck",
+        "glass of water",
+        "stool"
+      ],
+      "explanation_en": "Yes! Animals also need food and air.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "1·q1",
+      "match": {
+        "key_point": "1.1",
+        "score": 4,
+        "shared": [
+          "animal",
+          "need",
+          "water"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.1",
+            "score": 4
+          },
+          {
+            "key_point": "1.2",
+            "score": 2
+          },
+          {
+            "key_point": "1.3",
+            "score": 2
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 1,
+      "cell": "q2",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "People need food, water and air, too.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Yes! We need them, just like animals.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "1·q2",
+      "match": {
+        "key_point": "1.1",
+        "score": 5,
+        "shared": [
+          "need",
+          "food",
+          "water",
+          "air"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.1",
+            "score": 5
+          },
+          {
+            "key_point": "1.3",
+            "score": 2
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 1,
+      "cell": "q3",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which animal has hair or fur, like you?",
+      "answer_en": [
+        "rabbit"
+      ],
+      "labels_en": [
+        "goldfish",
+        "frog",
+        "rabbit"
+      ],
+      "explanation_en": "Yes! A rabbit is a mammal, like you.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "1·q3",
+      "match": {
+        "key_point": "1.1",
+        "score": 2,
+        "shared": [
+          "animal"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.1",
+            "score": 2
+          },
+          {
+            "key_point": "1.2",
+            "score": 2
+          },
+          {
+            "key_point": "1.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "1.3",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 1,
+      "cell": "q4",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which animal is a mammal, like you?",
+      "answer_en": [
+        "dog"
+      ],
+      "labels_en": [
+        "dog",
+        "hen",
+        "carp"
+      ],
+      "explanation_en": "Yes! Puppies drink milk, like human babies.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "1·q4",
+      "match": {
+        "key_point": "1.3",
+        "score": 3,
+        "shared": [
+          "animal",
+          "mammal"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.3",
+            "score": 3
+          },
+          {
+            "key_point": "1.1",
+            "score": 2
+          },
+          {
+            "key_point": "1.2",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 1.3, 1.1",
+        "hint": {
+          "key_point": "1.3",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 1,
+      "cell": "q5",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Human babies and kittens both drink milk.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Yes! Drinking milk is a mammal sign.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "1·q5",
+      "match": {
+        "key_point": null,
+        "score": 0,
+        "status": "unsure",
+        "reason": "không chung từ nào với ý chính",
+        "shared": [],
+        "candidates": [],
+        "hint": {
+          "key_point": "1.3",
+          "score": 2,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 1,
+      "cell": "q6",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": "humans_not_animals",
+      "question_en": "People and animals are different groups.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "People are animals, too. We are mammals.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "1·q6",
+      "match": {
+        "key_point": "1.2",
+        "score": 3,
+        "shared": [
+          "animal",
+          "group"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.2",
+            "score": 3
+          },
+          {
+            "key_point": "1.3",
+            "score": 3
+          },
+          {
+            "key_point": "1.1",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "hoà điểm: 1.2, 1.3",
+        "hint": {
+          "key_point": "1.3",
+          "score": 4,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 2,
+      "cell": "w1",
+      "kind": "warmup",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "co-the-cua-em/con-nguoi-cung-la-dong-vat",
+        "same_topic": true,
+        "lesson_n": 1
+      },
+      "misconception": null,
+      "question_en": "Which one needs food, water and air?",
+      "answer_en": [
+        "cat"
+      ],
+      "labels_en": [
+        "stool",
+        "cat"
+      ],
+      "explanation_en": "Yes! A cat is an animal, like us.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "2·w1",
+      "match": {
+        "key_point": "1.1",
+        "score": 5,
+        "shared": [
+          "need",
+          "food",
+          "water",
+          "air"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.1",
+            "score": 5
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 2,
+      "cell": "w2",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "goi-ten-va-nhom-dong-vat/chim-va-bo-sat",
+        "same_topic": false,
+        "lesson_n": null
+      },
+      "misconception": null,
+      "question_en": "A hen has a beak and two wings.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Yes! A hen is a bird with feathers.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "2·w2",
+      "match": {
+        "key_point": null,
+        "score": 0,
+        "status": "outside",
+        "reason": "ôn chủ đề khác: goi-ten-va-nhom-dong-vat/chim-va-bo-sat",
+        "shared": [],
+        "candidates": []
+      }
+    },
+    {
+      "lesson": 2,
+      "cell": "play",
+      "kind": "play",
+      "format": "build_tray",
+      "dok": null,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Pick parts of your body",
+      "answer_en": [
+        "Hold",
+        "Bend",
+        "Walk",
+        "Not a body part"
+      ],
+      "labels_en": [
+        "Hold",
+        "Bend",
+        "Walk",
+        "Not a body part",
+        "Hand",
+        "Glove",
+        "Elbow",
+        "Foot",
+        "Finger",
+        "Sandals",
+        "Knee",
+        "Legs"
+      ],
+      "explanation_en": "",
+      "choice_count": 8,
+      "group_count": 4,
+      "cell_id": "2·play",
+      "match": {
+        "key_point": "2.1",
+        "score": 3,
+        "shared": [
+          "body",
+          "part"
+        ],
+        "candidates": [
+          {
+            "key_point": "2.1",
+            "score": 3
+          },
+          {
+            "key_point": "2.2",
+            "score": 2
+          },
+          {
+            "key_point": "2.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 2.1, 2.2"
+      }
+    },
+    {
+      "lesson": 2,
+      "cell": "q1",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which part helps you hold a spoon?",
+      "answer_en": [
+        "hand"
+      ],
+      "labels_en": [
+        "foot",
+        "ear",
+        "hand"
+      ],
+      "explanation_en": "Yes! Your fingers hold the spoon tight.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "2·q1",
+      "match": {
+        "key_point": "2.1",
+        "score": 2,
+        "shared": [
+          "part"
+        ],
+        "candidates": [
+          {
+            "key_point": "2.1",
+            "score": 2
+          },
+          {
+            "key_point": "2.2",
+            "score": 2
+          },
+          {
+            "key_point": "2.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "2.1",
+          "score": 2,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 2,
+      "cell": "q2",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Your eyes and ears are on your head.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Yes! Your nose and mouth are there, too.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "2·q2",
+      "match": {
+        "key_point": null,
+        "score": 0,
+        "status": "unsure",
+        "reason": "không chung từ nào với ý chính",
+        "shared": [],
+        "candidates": [],
+        "hint": {
+          "key_point": null,
+          "score": 0,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 2,
+      "cell": "q3",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which part do you stand on?",
+      "answer_en": [
+        "foot"
+      ],
+      "labels_en": [
+        "foot",
+        "mouth",
+        "eye"
+      ],
+      "explanation_en": "Yes! Your feet carry you all day.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "2·q3",
+      "match": {
+        "key_point": "2.1",
+        "score": 2,
+        "shared": [
+          "part"
+        ],
+        "candidates": [
+          {
+            "key_point": "2.1",
+            "score": 2
+          },
+          {
+            "key_point": "2.2",
+            "score": 2
+          },
+          {
+            "key_point": "2.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "2.3",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 2,
+      "cell": "q4",
+      "kind": "quiz",
+      "format": "order_sequence",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Order from head to toe.",
+      "answer_en": [
+        "knee",
+        "foot",
+        "ear"
+      ],
+      "labels_en": [
+        "knee",
+        "foot",
+        "ear"
+      ],
+      "explanation_en": "Yes! Your knee is halfway down your leg.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "2·q4",
+      "match": {
+        "key_point": null,
+        "score": 0,
+        "status": "unsure",
+        "reason": "không chung từ nào với ý chính",
+        "shared": [],
+        "candidates": [],
+        "hint": {
+          "key_point": null,
+          "score": 0,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 2,
+      "cell": "q5",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which part bends when you brush your teeth?",
+      "answer_en": [
+        "elbow"
+      ],
+      "labels_en": [
+        "knee",
+        "elbow",
+        "foot"
+      ],
+      "explanation_en": "Yes! Your arm bends to reach your mouth.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "2·q5",
+      "match": {
+        "key_point": "2.1",
+        "score": 2,
+        "shared": [
+          "part"
+        ],
+        "candidates": [
+          {
+            "key_point": "2.1",
+            "score": 2
+          },
+          {
+            "key_point": "2.2",
+            "score": 2
+          },
+          {
+            "key_point": "2.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "2.1",
+          "score": 2,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 2,
+      "cell": "q6",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": "body_is_one_part",
+      "question_en": "Your whole body is just one part.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Your body has many parts working together.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "2·q6",
+      "match": {
+        "key_point": "2.1",
+        "score": 3,
+        "shared": [
+          "body",
+          "part"
+        ],
+        "candidates": [
+          {
+            "key_point": "2.1",
+            "score": 3
+          },
+          {
+            "key_point": "2.2",
+            "score": 2
+          },
+          {
+            "key_point": "2.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 2.1, 2.2",
+        "hint": {
+          "key_point": "2.3",
+          "score": 4,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 3,
+      "cell": "w1",
+      "kind": "warmup",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "co-the-cua-em/bo-phan-ben-ngoai-co-the",
+        "same_topic": true,
+        "lesson_n": 2
+      },
+      "misconception": null,
+      "question_en": "Which part helps you bend your leg?",
+      "answer_en": [
+        "knee"
+      ],
+      "labels_en": [
+        "knee",
+        "hand"
+      ],
+      "explanation_en": "Yes! Your knees bend when you jump, too.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "3·w1",
+      "match": {
+        "key_point": "2.1",
+        "score": 2,
+        "shared": [
+          "part"
+        ],
+        "candidates": [
+          {
+            "key_point": "2.1",
+            "score": 2
+          },
+          {
+            "key_point": "2.2",
+            "score": 2
+          },
+          {
+            "key_point": "2.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "2.1",
+          "score": 2,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 3,
+      "cell": "w2",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "sinh-vat-song-o-dau/vat-song-hay-khong-song",
+        "same_topic": false,
+        "lesson_n": null
+      },
+      "misconception": null,
+      "question_en": "People grow, like all living things.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Yes! Babies grow into children, then grown-ups.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "3·w2",
+      "match": {
+        "key_point": null,
+        "score": 0,
+        "status": "outside",
+        "reason": "ôn chủ đề khác: sinh-vat-song-o-dau/vat-song-hay-khong-song",
+        "shared": [],
+        "candidates": []
+      }
+    },
+    {
+      "lesson": 3,
+      "cell": "play",
+      "kind": "play",
+      "format": "build_tray",
+      "dok": null,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Find three parts inside your body",
+      "answer_en": [
+        "In your head",
+        "In your chest",
+        "In your tummy",
+        "On the outside"
+      ],
+      "labels_en": [
+        "In your head",
+        "In your chest",
+        "In your tummy",
+        "On the outside",
+        "Brain",
+        "Ear",
+        "Heart",
+        "Nose",
+        "Stomach",
+        "Hand",
+        "Lungs"
+      ],
+      "explanation_en": "",
+      "choice_count": 7,
+      "group_count": 4,
+      "cell_id": "3·play",
+      "match": {
+        "key_point": "3.2",
+        "score": 6,
+        "shared": [
+          "heart",
+          "lung",
+          "stomach",
+          "brain",
+          "insid"
+        ],
+        "candidates": [
+          {
+            "key_point": "3.2",
+            "score": 6
+          },
+          {
+            "key_point": "3.1",
+            "score": 4
+          },
+          {
+            "key_point": "3.3",
+            "score": 3
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 3,
+      "cell": "q1",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which part helps you think?",
+      "answer_en": [
+        "brain"
+      ],
+      "labels_en": [
+        "brain",
+        "stomach",
+        "lungs"
+      ],
+      "explanation_en": "Yes! Your brain helps you remember, too.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "3·q1",
+      "match": {
+        "key_point": "3.1",
+        "score": 2,
+        "shared": [
+          "part"
+        ],
+        "candidates": [
+          {
+            "key_point": "3.1",
+            "score": 2
+          },
+          {
+            "key_point": "3.2",
+            "score": 2
+          },
+          {
+            "key_point": "3.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "3.1",
+          "score": 2,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 3,
+      "cell": "q2",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Your stomach is inside your tummy.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Yes! Food goes down into your stomach.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "3·q2",
+      "match": {
+        "key_point": "3.2",
+        "score": 3,
+        "shared": [
+          "stomach",
+          "insid"
+        ],
+        "candidates": [
+          {
+            "key_point": "3.2",
+            "score": 3
+          },
+          {
+            "key_point": "3.1",
+            "score": 2
+          },
+          {
+            "key_point": "3.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 3.2, 3.1",
+        "hint": {
+          "key_point": "3.2",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 3,
+      "cell": "q3",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which part do you breathe with?",
+      "answer_en": [
+        "lungs"
+      ],
+      "labels_en": [
+        "heart",
+        "lungs",
+        "brain"
+      ],
+      "explanation_en": "Yes! Your lungs are inside your chest.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "3·q3",
+      "match": {
+        "key_point": "3.1",
+        "score": 2,
+        "shared": [
+          "part"
+        ],
+        "candidates": [
+          {
+            "key_point": "3.1",
+            "score": 2
+          },
+          {
+            "key_point": "3.2",
+            "score": 2
+          },
+          {
+            "key_point": "3.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "3.1",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 3,
+      "cell": "q4",
+      "kind": "quiz",
+      "format": "order_sequence",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Order how food goes into you.",
+      "answer_en": [
+        "stomach",
+        "banana",
+        "mouth"
+      ],
+      "labels_en": [
+        "stomach",
+        "banana",
+        "mouth"
+      ],
+      "explanation_en": "Yes! Then your stomach mixes the food.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "3·q4",
+      "match": {
+        "key_point": "3.2",
+        "score": 2,
+        "shared": [
+          "stomach"
+        ],
+        "candidates": [
+          {
+            "key_point": "3.2",
+            "score": 2
+          },
+          {
+            "key_point": "1.1",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "3.2",
+          "score": 2,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 3,
+      "cell": "q5",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Where can you feel your heart beat?",
+      "answer_en": [
+        "chest"
+      ],
+      "labels_en": [
+        "head",
+        "tummy",
+        "chest"
+      ],
+      "explanation_en": "Yes! Your heart sits between your lungs.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "3·q5",
+      "match": {
+        "key_point": "3.2",
+        "score": 2,
+        "shared": [
+          "heart"
+        ],
+        "candidates": [
+          {
+            "key_point": "3.2",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "3.2",
+          "score": 3,
+          "sure": true
+        }
+      }
+    },
+    {
+      "lesson": 3,
+      "cell": "q6",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": "body_parts_only_outside",
+      "question_en": "All your body parts are on the outside.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Your heart and lungs are inside your body.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "3·q6",
+      "match": {
+        "key_point": "3.1",
+        "score": 3,
+        "shared": [
+          "body",
+          "part"
+        ],
+        "candidates": [
+          {
+            "key_point": "3.1",
+            "score": 3
+          },
+          {
+            "key_point": "3.3",
+            "score": 2
+          },
+          {
+            "key_point": "2.1",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 3.1, 3.3",
+        "hint": {
+          "key_point": "3.1",
+          "score": 4,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 4,
+      "cell": "w1",
+      "kind": "warmup",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "co-the-cua-em/bo-phan-ben-trong-co-the",
+        "same_topic": true,
+        "lesson_n": 3
+      },
+      "misconception": null,
+      "question_en": "Which part is inside your head?",
+      "answer_en": [
+        "brain"
+      ],
+      "labels_en": [
+        "lungs",
+        "brain"
+      ],
+      "explanation_en": "Yes! Your brain helps you think.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "4·w1",
+      "match": {
+        "key_point": "3.1",
+        "score": 3,
+        "shared": [
+          "part",
+          "insid"
+        ],
+        "candidates": [
+          {
+            "key_point": "3.1",
+            "score": 3
+          },
+          {
+            "key_point": "3.2",
+            "score": 3
+          },
+          {
+            "key_point": "3.3",
+            "score": 3
+          }
+        ],
+        "status": "unsure",
+        "reason": "hoà điểm: 3.1, 3.2, 3.3",
+        "hint": {
+          "key_point": "3.1",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 4,
+      "cell": "w2",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "co-the-cua-em/con-nguoi-cung-la-dong-vat",
+        "same_topic": true,
+        "lesson_n": 1
+      },
+      "misconception": null,
+      "question_en": "A dog and a person are both mammals.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Yes! People are animals, like dogs.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "4·w2",
+      "match": {
+        "key_point": "1.3",
+        "score": 2,
+        "shared": [
+          "mammal"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "1.3",
+          "score": 4,
+          "sure": true
+        }
+      }
+    },
+    {
+      "lesson": 4,
+      "cell": "play",
+      "kind": "play",
+      "format": "build_tray",
+      "dok": null,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Pick things to hear, smell or taste",
+      "answer_en": [
+        "Hear",
+        "Smell",
+        "Taste",
+        "Only see it"
+      ],
+      "labels_en": [
+        "Hear",
+        "Smell",
+        "Taste",
+        "Only see it",
+        "Rooster crowing",
+        "Sour lime",
+        "Rainbow",
+        "Jasmine smell",
+        "Sweet sugar",
+        "Rain on the roof",
+        "White clouds",
+        "Lemongrass smell"
+      ],
+      "explanation_en": "",
+      "choice_count": 8,
+      "group_count": 4,
+      "cell_id": "4·play",
+      "match": {
+        "key_point": null,
+        "score": 0,
+        "status": "unsure",
+        "reason": "không chung từ nào với ý chính",
+        "shared": [],
+        "candidates": []
+      }
+    },
+    {
+      "lesson": 4,
+      "cell": "q1",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which part do you see with?",
+      "answer_en": [
+        "eye"
+      ],
+      "labels_en": [
+        "ear",
+        "eye",
+        "nose"
+      ],
+      "explanation_en": "Yes! Your eyes see colours and shapes.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "4·q1",
+      "match": {
+        "key_point": "4.2",
+        "score": 2,
+        "shared": [
+          "part"
+        ],
+        "candidates": [
+          {
+            "key_point": "4.2",
+            "score": 2
+          },
+          {
+            "key_point": "2.1",
+            "score": 1
+          },
+          {
+            "key_point": "2.2",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "4.2",
+          "score": 2,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 4,
+      "cell": "q2",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "You smell flowers with your nose.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Yes! Your nose smells lemongrass, too.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "4·q2",
+      "match": {
+        "key_point": null,
+        "score": 0,
+        "status": "unsure",
+        "reason": "không chung từ nào với ý chính",
+        "shared": [],
+        "candidates": [],
+        "hint": {
+          "key_point": null,
+          "score": 0,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 4,
+      "cell": "q3",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which part hears the school drum?",
+      "answer_en": [
+        "ear"
+      ],
+      "labels_en": [
+        "eye",
+        "tongue",
+        "ear"
+      ],
+      "explanation_en": "Yes! Your ears hear the rain, too.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "4·q3",
+      "match": {
+        "key_point": "4.2",
+        "score": 2,
+        "shared": [
+          "part"
+        ],
+        "candidates": [
+          {
+            "key_point": "4.2",
+            "score": 2
+          },
+          {
+            "key_point": "2.1",
+            "score": 1
+          },
+          {
+            "key_point": "2.2",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "4.2",
+          "score": 2,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 4,
+      "cell": "q4",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which part tells you a mango is sweet?",
+      "answer_en": [
+        "tongue"
+      ],
+      "labels_en": [
+        "tongue",
+        "eye",
+        "hand"
+      ],
+      "explanation_en": "Yes! Your tongue tastes sweet and sour.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "4·q4",
+      "match": {
+        "key_point": "4.2",
+        "score": 2,
+        "shared": [
+          "part"
+        ],
+        "candidates": [
+          {
+            "key_point": "4.2",
+            "score": 2
+          },
+          {
+            "key_point": "2.1",
+            "score": 1
+          },
+          {
+            "key_point": "2.2",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "4.2",
+          "score": 2,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 4,
+      "cell": "q5",
+      "kind": "quiz",
+      "format": "order_sequence",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Order from top to bottom on your head.",
+      "answer_en": [
+        "tongue",
+        "eye",
+        "nose"
+      ],
+      "labels_en": [
+        "tongue",
+        "eye",
+        "nose"
+      ],
+      "explanation_en": "Yes! Your eyes sit above your nose.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "4·q5",
+      "match": {
+        "key_point": null,
+        "score": 0,
+        "status": "unsure",
+        "reason": "không chung từ nào với ý chính",
+        "shared": [],
+        "candidates": [],
+        "hint": {
+          "key_point": null,
+          "score": 0,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 4,
+      "cell": "q6",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": "touch_only_hands",
+      "question_en": "Only your hands can feel things.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Skin all over your body can feel.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "4·q6",
+      "match": {
+        "key_point": "4.3",
+        "score": 2,
+        "shared": [
+          "feel"
+        ],
+        "candidates": [
+          {
+            "key_point": "4.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "4.3",
+          "score": 4,
+          "sure": true
+        }
+      }
+    },
+    {
+      "lesson": 5,
+      "cell": "w1",
+      "kind": "warmup",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "co-the-cua-em/nam-giac-quan-cua-em",
+        "same_topic": true,
+        "lesson_n": 4
+      },
+      "misconception": null,
+      "question_en": "Which part do you smell with?",
+      "answer_en": [
+        "nose"
+      ],
+      "labels_en": [
+        "nose",
+        "ear"
+      ],
+      "explanation_en": "Yes! Your nose smells ripe mangoes, too.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "5·w1",
+      "match": {
+        "key_point": "4.2",
+        "score": 2,
+        "shared": [
+          "part"
+        ],
+        "candidates": [
+          {
+            "key_point": "4.2",
+            "score": 2
+          },
+          {
+            "key_point": "2.1",
+            "score": 1
+          },
+          {
+            "key_point": "2.2",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "4.2",
+          "score": 2,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 5,
+      "cell": "w2",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "co-the-cua-em/bo-phan-ben-ngoai-co-the",
+        "same_topic": true,
+        "lesson_n": 2
+      },
+      "misconception": null,
+      "question_en": "Your elbows help you bend your arms.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Yes! Your knees help you bend your legs.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "5·w2",
+      "match": {
+        "key_point": null,
+        "score": 0,
+        "status": "unsure",
+        "reason": "không chung từ nào với ý chính",
+        "shared": [],
+        "candidates": [],
+        "hint": {
+          "key_point": null,
+          "score": 0,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 5,
+      "cell": "play",
+      "kind": "play",
+      "format": "build_tray",
+      "dok": null,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Find three danger signs",
+      "answer_en": [
+        "See",
+        "Smell",
+        "Hear",
+        "Not a danger"
+      ],
+      "labels_en": [
+        "See",
+        "Smell",
+        "Hear",
+        "Not a danger",
+        "Fresh bread",
+        "Ambulance siren",
+        "Jasmine",
+        "Red light",
+        "Rooster crowing",
+        "Burning smell",
+        "Rainbow"
+      ],
+      "explanation_en": "",
+      "choice_count": 7,
+      "group_count": 4,
+      "cell_id": "5·play",
+      "match": {
+        "key_point": "5.2",
+        "score": 2,
+        "shared": [
+          "danger"
+        ],
+        "candidates": [
+          {
+            "key_point": "5.2",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung"
+      }
+    },
+    {
+      "lesson": 5,
+      "cell": "q1",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which one can you hear?",
+      "answer_en": [
+        "rain on the roof"
+      ],
+      "labels_en": [
+        "rainbow",
+        "mango",
+        "rain on the roof"
+      ],
+      "explanation_en": "Yes! Rain goes tap, tap on the roof.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "5·q1",
+      "match": {
+        "key_point": null,
+        "score": 0,
+        "status": "unsure",
+        "reason": "không chung từ nào với ý chính",
+        "shared": [],
+        "candidates": [],
+        "hint": {
+          "key_point": null,
+          "score": 0,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 5,
+      "cell": "q2",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "You know fresh bread by its smell.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Yes! Even with eyes closed, you know it.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "5·q2",
+      "match": {
+        "key_point": "5.1",
+        "score": 2,
+        "shared": [
+          "know"
+        ],
+        "candidates": [
+          {
+            "key_point": "5.1",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "5.1",
+          "score": 3,
+          "sure": true
+        }
+      }
+    },
+    {
+      "lesson": 5,
+      "cell": "q3",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which light tells you to stop?",
+      "answer_en": [
+        "red light"
+      ],
+      "labels_en": [
+        "green light",
+        "red light"
+      ],
+      "explanation_en": "Yes! Your eyes help you stay safe.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "5·q3",
+      "match": {
+        "key_point": "5.3",
+        "score": 2,
+        "shared": [
+          "tell"
+        ],
+        "candidates": [
+          {
+            "key_point": "5.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "5.1",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 5,
+      "cell": "q4",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which smell means you need a grown-up?",
+      "answer_en": [
+        "burnt bread"
+      ],
+      "labels_en": [
+        "burnt bread",
+        "fresh bread",
+        "jasmine"
+      ],
+      "explanation_en": "Yes! A burning smell can mean danger.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "5·q4",
+      "match": {
+        "key_point": "5.3",
+        "score": 2,
+        "shared": [
+          "grown"
+        ],
+        "candidates": [
+          {
+            "key_point": "5.3",
+            "score": 2
+          },
+          {
+            "key_point": "1.1",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "5.2",
+          "score": 2,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 5,
+      "cell": "q5",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which sound means move out of the way?",
+      "answer_en": [
+        "siren"
+      ],
+      "labels_en": [
+        "rooster",
+        "siren",
+        "rain on the roof"
+      ],
+      "explanation_en": "Yes! Ambulances need to get by fast.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "5·q5",
+      "match": {
+        "key_point": null,
+        "score": 0,
+        "status": "unsure",
+        "reason": "không chung từ nào với ý chính",
+        "shared": [],
+        "candidates": [],
+        "hint": {
+          "key_point": "1.1",
+          "score": 1,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 5,
+      "cell": "q6",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": "senses_not_for_safety",
+      "question_en": "Senses are only for nice things.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Senses also warn you about danger.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "5·q6",
+      "match": {
+        "key_point": "5.1",
+        "score": 2,
+        "shared": [
+          "thing"
+        ],
+        "candidates": [
+          {
+            "key_point": "5.1",
+            "score": 2
+          },
+          {
+            "key_point": "5.2",
+            "score": 2
+          },
+          {
+            "key_point": "4.1",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "5.2",
+          "score": 5,
+          "sure": true
+        }
+      }
+    },
+    {
+      "lesson": 6,
+      "cell": "w1",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "co-the-cua-em/nhin-ngui-va-nghe",
+        "same_topic": true,
+        "lesson_n": 5
+      },
+      "misconception": null,
+      "question_en": "A burning smell means you need a grown-up.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Yes! Your nose helps keep you safe.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "6·w1",
+      "match": {
+        "key_point": "5.3",
+        "score": 2,
+        "shared": [
+          "grown"
+        ],
+        "candidates": [
+          {
+            "key_point": "5.3",
+            "score": 2
+          },
+          {
+            "key_point": "1.1",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "5.1",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 6,
+      "cell": "w2",
+      "kind": "warmup",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "co-the-cua-em/bo-phan-ben-trong-co-the",
+        "same_topic": true,
+        "lesson_n": 3
+      },
+      "misconception": null,
+      "question_en": "Which part is inside your chest?",
+      "answer_en": [
+        "heart"
+      ],
+      "labels_en": [
+        "heart",
+        "stomach"
+      ],
+      "explanation_en": "Yes! Your heart beats all day and night.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "6·w2",
+      "match": {
+        "key_point": "3.1",
+        "score": 3,
+        "shared": [
+          "part",
+          "insid"
+        ],
+        "candidates": [
+          {
+            "key_point": "3.1",
+            "score": 3
+          },
+          {
+            "key_point": "3.2",
+            "score": 3
+          },
+          {
+            "key_point": "3.3",
+            "score": 3
+          }
+        ],
+        "status": "unsure",
+        "reason": "hoà điểm: 3.1, 3.2, 3.3",
+        "hint": {
+          "key_point": "3.1",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 6,
+      "cell": "w3",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "chuoi-thuc-an/con-vat-kiem-an-the-nao",
+        "same_topic": false,
+        "lesson_n": null
+      },
+      "misconception": null,
+      "question_en": "People and animals both need food.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Yes! Food helps people and animals grow.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "6·w3",
+      "match": {
+        "key_point": null,
+        "score": 0,
+        "status": "outside",
+        "reason": "ôn chủ đề khác: chuoi-thuc-an/con-vat-kiem-an-the-nao",
+        "shared": [],
+        "candidates": []
+      }
+    },
+    {
+      "lesson": 6,
+      "cell": "play",
+      "kind": "play",
+      "format": "build_tray",
+      "dok": null,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Pick three foods",
+      "answer_en": [
+        "Sweet",
+        "Sour",
+        "Salty",
+        "Not food"
+      ],
+      "labels_en": [
+        "Sweet",
+        "Sour",
+        "Salty",
+        "Not food",
+        "Lime",
+        "Glass marbles",
+        "Ripe mango",
+        "Salt",
+        "Green mango",
+        "Soap",
+        "Bananas"
+      ],
+      "explanation_en": "",
+      "choice_count": 7,
+      "group_count": 4,
+      "cell_id": "6·play",
+      "match": {
+        "key_point": "6.1",
+        "score": 4,
+        "shared": [
+          "sweet",
+          "sour",
+          "salty"
+        ],
+        "candidates": [
+          {
+            "key_point": "6.1",
+            "score": 4
+          },
+          {
+            "key_point": "1.1",
+            "score": 1
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 6,
+      "cell": "q1",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which one tastes sour?",
+      "answer_en": [
+        "lime"
+      ],
+      "labels_en": [
+        "lime",
+        "sugar",
+        "fresh bread"
+      ],
+      "explanation_en": "Yes! Green mangoes taste sour, too.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "6·q1",
+      "match": {
+        "key_point": "6.1",
+        "score": 3,
+        "shared": [
+          "tast",
+          "sour"
+        ],
+        "candidates": [
+          {
+            "key_point": "6.1",
+            "score": 3
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 6,
+      "cell": "q2",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Sugar tastes salty.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Sugar tastes sweet, not salty.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "6·q2",
+      "match": {
+        "key_point": "6.1",
+        "score": 3,
+        "shared": [
+          "tast",
+          "salty"
+        ],
+        "candidates": [
+          {
+            "key_point": "6.1",
+            "score": 3
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 6,
+      "cell": "q3",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which one feels prickly?",
+      "answer_en": [
+        "jackfruit"
+      ],
+      "labels_en": [
+        "pillow",
+        "jackfruit",
+        "ice cubes"
+      ],
+      "explanation_en": "Yes! Inside, a jackfruit is soft and sweet.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "6·q3",
+      "match": {
+        "key_point": "6.2",
+        "score": 3,
+        "shared": [
+          "feel",
+          "prickly"
+        ],
+        "candidates": [
+          {
+            "key_point": "6.2",
+            "score": 3
+          },
+          {
+            "key_point": "4.3",
+            "score": 1
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 6,
+      "cell": "q4",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which one tastes sweet, like sugar?",
+      "answer_en": [
+        "bananas"
+      ],
+      "labels_en": [
+        "bitter melon",
+        "lime",
+        "bananas"
+      ],
+      "explanation_en": "Yes! Ripe bananas are sweet, like ripe mangoes.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "6·q4",
+      "match": {
+        "key_point": "6.1",
+        "score": 3,
+        "shared": [
+          "tast",
+          "sweet"
+        ],
+        "candidates": [
+          {
+            "key_point": "6.1",
+            "score": 3
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 6,
+      "cell": "q5",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Your feet can feel cold, wet grass.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Yes! Skin all over your body can feel.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "6·q5",
+      "match": {
+        "key_point": "6.2",
+        "score": 3,
+        "shared": [
+          "feel",
+          "cold"
+        ],
+        "candidates": [
+          {
+            "key_point": "6.2",
+            "score": 3
+          },
+          {
+            "key_point": "4.3",
+            "score": 1
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 6,
+      "cell": "q6",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": "one_sense_at_a_time",
+      "question_en": "You use one sense at a time.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Eating pho, you see, smell and taste it.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "6·q6",
+      "match": {
+        "key_point": "6.3",
+        "score": 4,
+        "shared": [
+          "use",
+          "sens",
+          "tim"
+        ],
+        "candidates": [
+          {
+            "key_point": "6.3",
+            "score": 4
+          },
+          {
+            "key_point": "4.2",
+            "score": 2
+          },
+          {
+            "key_point": "4.1",
+            "score": 1
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    }
+  ],
+  "key_points": [
+    {
+      "id": "1.1",
+      "lesson": 1,
+      "index": 1,
+      "en": "Animals need food, water and air.",
+      "asked": [
+        "1·q1",
+        "1·q2",
+        "2·w1"
+      ],
+      "asked_count": 3,
+      "max_dok": 1,
+      "play": [],
+      "maybe": [
+        "1·play",
+        "1·q3",
+        "1·q4",
+        "1·q6",
+        "3·q4",
+        "5·q4",
+        "5·q5",
+        "6·w1"
+      ]
+    },
+    {
+      "id": "1.2",
+      "lesson": 1,
+      "index": 2,
+      "en": "Animals with the same features form groups.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [],
+      "maybe": [
+        "1·play",
+        "1·q3",
+        "1·q4",
+        "1·q6"
+      ]
+    },
+    {
+      "id": "1.3",
+      "lesson": 1,
+      "index": 3,
+      "en": "People are animals. We are mammals.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [],
+      "maybe": [
+        "1·play",
+        "1·q3",
+        "1·q4",
+        "1·q5",
+        "1·q6",
+        "4·w2"
+      ]
+    },
+    {
+      "id": "2.1",
+      "lesson": 2,
+      "index": 1,
+      "en": "Your body has many parts.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [],
+      "maybe": [
+        "2·play",
+        "2·q1",
+        "2·q3",
+        "2·q5",
+        "2·q6",
+        "3·w1",
+        "3·q6",
+        "4·q1",
+        "4·q3",
+        "4·q4",
+        "5·w1"
+      ]
+    },
+    {
+      "id": "2.2",
+      "lesson": 2,
+      "index": 2,
+      "en": "Each part has its own job.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [],
+      "maybe": [
+        "2·play",
+        "2·q1",
+        "2·q3",
+        "2·q5",
+        "2·q6",
+        "3·w1",
+        "4·q1",
+        "4·q3",
+        "4·q4",
+        "5·w1"
+      ]
+    },
+    {
+      "id": "2.3",
+      "lesson": 2,
+      "index": 3,
+      "en": "The parts work together all day.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [],
+      "maybe": [
+        "2·play",
+        "2·q1",
+        "2·q3",
+        "2·q5",
+        "2·q6",
+        "3·w1"
+      ]
+    },
+    {
+      "id": "3.1",
+      "lesson": 3,
+      "index": 1,
+      "en": "Some body parts are inside your body.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [],
+      "maybe": [
+        "3·q1",
+        "3·q2",
+        "3·q3",
+        "3·q6",
+        "4·w1",
+        "6·w2"
+      ]
+    },
+    {
+      "id": "3.2",
+      "lesson": 3,
+      "index": 2,
+      "en": "Your heart, lungs, stomach and brain are inside.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [
+        "3·play"
+      ],
+      "maybe": [
+        "3·q1",
+        "3·q2",
+        "3·q3",
+        "3·q4",
+        "3·q5",
+        "4·w1",
+        "6·w2"
+      ]
+    },
+    {
+      "id": "3.3",
+      "lesson": 3,
+      "index": 3,
+      "en": "Each inside part has its own job.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [],
+      "maybe": [
+        "3·q1",
+        "3·q2",
+        "3·q3",
+        "3·q6",
+        "4·w1",
+        "6·w2"
+      ]
+    },
+    {
+      "id": "4.1",
+      "lesson": 4,
+      "index": 1,
+      "en": "We have five main senses.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [],
+      "maybe": [
+        "5·q6"
+      ]
+    },
+    {
+      "id": "4.2",
+      "lesson": 4,
+      "index": 2,
+      "en": "Each sense uses a body part.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [],
+      "maybe": [
+        "4·q1",
+        "4·q3",
+        "4·q4",
+        "5·w1"
+      ]
+    },
+    {
+      "id": "4.3",
+      "lesson": 4,
+      "index": 3,
+      "en": "Skin all over your body can feel.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [],
+      "maybe": [
+        "4·q6"
+      ]
+    },
+    {
+      "id": "5.1",
+      "lesson": 5,
+      "index": 1,
+      "en": "Eyes, noses and ears help us know things.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [],
+      "maybe": [
+        "5·q2",
+        "5·q3",
+        "5·q6",
+        "6·w1"
+      ]
+    },
+    {
+      "id": "5.2",
+      "lesson": 5,
+      "index": 2,
+      "en": "Senses warn us about danger.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [],
+      "maybe": [
+        "5·play",
+        "5·q4",
+        "5·q6"
+      ]
+    },
+    {
+      "id": "5.3",
+      "lesson": 5,
+      "index": 3,
+      "en": "Stay away and tell a grown-up.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [],
+      "maybe": [
+        "5·q3",
+        "5·q4",
+        "6·w1"
+      ]
+    },
+    {
+      "id": "6.1",
+      "lesson": 6,
+      "index": 1,
+      "en": "Your tongue tastes sweet, sour, salty and bitter.",
+      "asked": [
+        "6·q1",
+        "6·q2",
+        "6·q4"
+      ],
+      "asked_count": 3,
+      "max_dok": 2,
+      "play": [
+        "6·play"
+      ],
+      "maybe": []
+    },
+    {
+      "id": "6.2",
+      "lesson": 6,
+      "index": 2,
+      "en": "Your skin feels soft, hard, prickly or cold.",
+      "asked": [
+        "6·q3",
+        "6·q5"
+      ],
+      "asked_count": 2,
+      "max_dok": 2,
+      "play": [],
+      "maybe": []
+    },
+    {
+      "id": "6.3",
+      "lesson": 6,
+      "index": 3,
+      "en": "You use many senses at the same time.",
+      "asked": [
+        "6·q6"
+      ],
+      "asked_count": 1,
+      "max_dok": 2,
+      "play": [],
+      "maybe": []
+    }
+  ],
+  "core_words": [
+    {
+      "lesson": 1,
+      "key": "human",
+      "term": "human",
+      "tested_in": [],
+      "in_question": [
+        "q5"
+      ],
+      "reviewed_in": [],
+      "last_lesson": false
+    },
+    {
+      "lesson": 1,
+      "key": "feature",
+      "term": "feature",
+      "tested_in": [],
+      "in_question": [],
+      "reviewed_in": [],
+      "last_lesson": false
+    },
+    {
+      "lesson": 2,
+      "key": "elbow",
+      "term": "elbow",
+      "tested_in": [
+        "q5"
+      ],
+      "in_question": [],
+      "reviewed_in": [
+        {
+          "lesson": 5,
+          "cell": "w2"
+        }
+      ],
+      "last_lesson": false
+    },
+    {
+      "lesson": 2,
+      "key": "knee",
+      "term": "knee",
+      "tested_in": [
+        "q4"
+      ],
+      "in_question": [],
+      "reviewed_in": [
+        {
+          "lesson": 3,
+          "cell": "w1"
+        }
+      ],
+      "last_lesson": false
+    },
+    {
+      "lesson": 3,
+      "key": "heart",
+      "term": "heart",
+      "tested_in": [],
+      "in_question": [
+        "q5"
+      ],
+      "reviewed_in": [
+        {
+          "lesson": 6,
+          "cell": "w2"
+        }
+      ],
+      "last_lesson": false
+    },
+    {
+      "lesson": 3,
+      "key": "lungs",
+      "term": "lungs",
+      "tested_in": [
+        "q3"
+      ],
+      "in_question": [],
+      "reviewed_in": [
+        {
+          "lesson": 4,
+          "cell": "w1"
+        }
+      ],
+      "last_lesson": false
+    },
+    {
+      "lesson": 3,
+      "key": "stomach",
+      "term": "stomach",
+      "tested_in": [
+        "q2 (câu hỏi)",
+        "q4"
+      ],
+      "in_question": [],
+      "reviewed_in": [
+        {
+          "lesson": 6,
+          "cell": "w2"
+        }
+      ],
+      "last_lesson": false
+    },
+    {
+      "lesson": 4,
+      "key": "sense",
+      "term": "sense",
+      "tested_in": [],
+      "in_question": [],
+      "reviewed_in": [
+        {
+          "lesson": 5,
+          "cell": "q6"
+        },
+        {
+          "lesson": 6,
+          "cell": "q6"
+        }
+      ],
+      "last_lesson": false
+    },
+    {
+      "lesson": 4,
+      "key": "tongue",
+      "term": "tongue",
+      "tested_in": [
+        "q4",
+        "q5"
+      ],
+      "in_question": [],
+      "reviewed_in": [],
+      "last_lesson": false
+    },
+    {
+      "lesson": 4,
+      "key": "skin",
+      "term": "skin",
+      "tested_in": [],
+      "in_question": [],
+      "reviewed_in": [],
+      "last_lesson": false
+    },
+    {
+      "lesson": 5,
+      "key": "smell",
+      "term": "smell",
+      "tested_in": [
+        "q2 (câu hỏi)"
+      ],
+      "in_question": [
+        "q4"
+      ],
+      "reviewed_in": [
+        {
+          "lesson": 6,
+          "cell": "w1"
+        }
+      ],
+      "last_lesson": false
+    },
+    {
+      "lesson": 5,
+      "key": "sound",
+      "term": "sound",
+      "tested_in": [],
+      "in_question": [
+        "q5"
+      ],
+      "reviewed_in": [],
+      "last_lesson": false
+    },
+    {
+      "lesson": 5,
+      "key": "danger",
+      "term": "danger",
+      "tested_in": [],
+      "in_question": [],
+      "reviewed_in": [],
+      "last_lesson": false
+    },
+    {
+      "lesson": 6,
+      "key": "taste",
+      "term": "taste",
+      "tested_in": [
+        "q2 (câu hỏi)"
+      ],
+      "in_question": [
+        "q1",
+        "q4"
+      ],
+      "reviewed_in": [],
+      "last_lesson": true
+    },
+    {
+      "lesson": 6,
+      "key": "touch",
+      "term": "touch",
+      "tested_in": [],
+      "in_question": [],
+      "reviewed_in": [],
+      "last_lesson": true
+    }
+  ],
+  "extra_words": [
+    {
+      "lesson": 1,
+      "key": "mammal",
+      "term": "mammal"
+    },
+    {
+      "lesson": 1,
+      "key": "hair",
+      "term": "hair"
+    },
+    {
+      "lesson": 2,
+      "key": "toe",
+      "term": "toe"
+    },
+    {
+      "lesson": 2,
+      "key": "finger",
+      "term": "finger"
+    },
+    {
+      "lesson": 3,
+      "key": "brain",
+      "term": "brain"
+    },
+    {
+      "lesson": 3,
+      "key": "inside",
+      "term": "inside"
+    },
+    {
+      "lesson": 4,
+      "key": "feel",
+      "term": "feel"
+    },
+    {
+      "lesson": 5,
+      "key": "siren",
+      "term": "siren"
+    },
+    {
+      "lesson": 6,
+      "key": "sour",
+      "term": "sour"
+    },
+    {
+      "lesson": 6,
+      "key": "bitter",
+      "term": "bitter"
+    },
+    {
+      "lesson": 6,
+      "key": "prickly",
+      "term": "prickly"
+    }
+  ],
+  "template": {
+    "lessons": [
+      {
+        "lesson": 1,
+        "quiz_formats": [
+          "single_choice",
+          "true_false",
+          "single_choice",
+          "single_choice",
+          "true_false",
+          "true_false"
+        ],
+        "warmup_formats": [
+          "true_false",
+          "single_choice"
+        ],
+        "warmup_distinct": 2,
+        "play": "build_tray",
+        "play_groups": 4,
+        "play_items": 7,
+        "q5_format": "true_false",
+        "q5_choices": 2,
+        "tier": 1,
+        "tier_source": "estimated",
+        "tier_play": null,
+        "tier_q5": 1
+      },
+      {
+        "lesson": 2,
+        "quiz_formats": [
+          "single_choice",
+          "true_false",
+          "single_choice",
+          "order_sequence",
+          "single_choice",
+          "true_false"
+        ],
+        "warmup_formats": [
+          "single_choice",
+          "true_false"
+        ],
+        "warmup_distinct": 2,
+        "play": "build_tray",
+        "play_groups": 4,
+        "play_items": 8,
+        "q5_format": "single_choice",
+        "q5_choices": 3,
+        "tier": 2,
+        "tier_source": "estimated",
+        "tier_play": null,
+        "tier_q5": 2
+      },
+      {
+        "lesson": 3,
+        "quiz_formats": [
+          "single_choice",
+          "true_false",
+          "single_choice",
+          "order_sequence",
+          "single_choice",
+          "true_false"
+        ],
+        "warmup_formats": [
+          "single_choice",
+          "true_false"
+        ],
+        "warmup_distinct": 2,
+        "play": "build_tray",
+        "play_groups": 4,
+        "play_items": 7,
+        "q5_format": "single_choice",
+        "q5_choices": 3,
+        "tier": 2,
+        "tier_source": "estimated",
+        "tier_play": null,
+        "tier_q5": 2
+      },
+      {
+        "lesson": 4,
+        "quiz_formats": [
+          "single_choice",
+          "true_false",
+          "single_choice",
+          "single_choice",
+          "order_sequence",
+          "true_false"
+        ],
+        "warmup_formats": [
+          "single_choice",
+          "true_false"
+        ],
+        "warmup_distinct": 2,
+        "play": "build_tray",
+        "play_groups": 4,
+        "play_items": 8,
+        "q5_format": "order_sequence",
+        "q5_choices": 3,
+        "tier": 2,
+        "tier_source": "estimated",
+        "tier_play": null,
+        "tier_q5": 2
+      },
+      {
+        "lesson": 5,
+        "quiz_formats": [
+          "single_choice",
+          "true_false",
+          "single_choice",
+          "single_choice",
+          "single_choice",
+          "true_false"
+        ],
+        "warmup_formats": [
+          "single_choice",
+          "true_false"
+        ],
+        "warmup_distinct": 2,
+        "play": "build_tray",
+        "play_groups": 4,
+        "play_items": 7,
+        "q5_format": "single_choice",
+        "q5_choices": 3,
+        "tier": 2,
+        "tier_source": "estimated",
+        "tier_play": null,
+        "tier_q5": 2
+      },
+      {
+        "lesson": 6,
+        "quiz_formats": [
+          "single_choice",
+          "true_false",
+          "single_choice",
+          "single_choice",
+          "true_false",
+          "true_false"
+        ],
+        "warmup_formats": [
+          "true_false",
+          "single_choice",
+          "true_false"
+        ],
+        "warmup_distinct": 2,
+        "play": "build_tray",
+        "play_groups": 4,
+        "play_items": 7,
+        "q5_format": "true_false",
+        "q5_choices": 2,
+        "tier": 1,
+        "tier_source": "estimated",
+        "tier_play": null,
+        "tier_q5": 1
+      }
+    ],
+    "allowed_formats": [
+      "single_choice",
+      "true_false",
+      "order_sequence"
+    ],
+    "unused_formats": [],
+    "same_sequence_pairs": [
+      [
+        2,
+        3
+      ]
+    ],
+    "play_types": [
+      "build_tray"
+    ],
+    "same_play_pairs": [
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        5,
+        6
+      ]
+    ],
+    "warmup_single_format_lessons": [],
+    "tier_source": "estimated",
+    "tier_drops": [
+      [
+        5,
+        6
+      ]
+    ],
+    "tier_trend": "giảm"
+  },
+  "warnings": [
+    {
+      "code": "lp_dok1_only",
+      "key_point": "1.1",
+      "lesson": 1,
+      "message": "ý 1.1 chỉ được hỏi ở DOK 1 (1·q1, 1·q2, 2·w1) (có thể thêm: 1·play, 1·q3, 1·q4, 1·q6, 3·q4, 5·q4, 5·q5, 6·w1 [?])"
+    },
+    {
+      "code": "lp_unasked",
+      "key_point": "1.2",
+      "lesson": 1,
+      "message": "ý 1.2 không được câu nào hỏi (có thể: 1·play, 1·q3, 1·q4, 1·q6 [?]): \"Animals with the same features form groups.\""
+    },
+    {
+      "code": "lp_unasked",
+      "key_point": "1.3",
+      "lesson": 1,
+      "message": "ý 1.3 không được câu nào hỏi (có thể: 1·play, 1·q3, 1·q4, 1·q5, 1·q6, 4·w2 [?]): \"People are animals. We are mammals.\""
+    },
+    {
+      "code": "lp_unasked",
+      "key_point": "2.1",
+      "lesson": 2,
+      "message": "ý 2.1 không được câu nào hỏi (có thể: 2·play, 2·q1, 2·q3, 2·q5, 2·q6, 3·w1, 3·q6, 4·q1, 4·q3, 4·q4, 5·w1 [?]): \"Your body has many parts.\""
+    },
+    {
+      "code": "lp_unasked",
+      "key_point": "2.2",
+      "lesson": 2,
+      "message": "ý 2.2 không được câu nào hỏi (có thể: 2·play, 2·q1, 2·q3, 2·q5, 2·q6, 3·w1, 4·q1, 4·q3, 4·q4, 5·w1 [?]): \"Each part has its own job.\""
+    },
+    {
+      "code": "lp_unasked",
+      "key_point": "2.3",
+      "lesson": 2,
+      "message": "ý 2.3 không được câu nào hỏi (có thể: 2·play, 2·q1, 2·q3, 2·q5, 2·q6, 3·w1 [?]): \"The parts work together all day.\""
+    },
+    {
+      "code": "lp_unasked",
+      "key_point": "3.1",
+      "lesson": 3,
+      "message": "ý 3.1 không được câu nào hỏi (có thể: 3·q1, 3·q2, 3·q3, 3·q6, 4·w1, 6·w2 [?]): \"Some body parts are inside your body.\""
+    },
+    {
+      "code": "lp_unasked",
+      "key_point": "3.2",
+      "lesson": 3,
+      "message": "ý 3.2 không được câu nào hỏi (có thể: 3·q1, 3·q2, 3·q3, 3·q4, 3·q5, 4·w1, 6·w2 [?]): \"Your heart, lungs, stomach and brain are inside.\""
+    },
+    {
+      "code": "lp_unasked",
+      "key_point": "3.3",
+      "lesson": 3,
+      "message": "ý 3.3 không được câu nào hỏi (có thể: 3·q1, 3·q2, 3·q3, 3·q6, 4·w1, 6·w2 [?]): \"Each inside part has its own job.\""
+    },
+    {
+      "code": "lp_unasked",
+      "key_point": "4.1",
+      "lesson": 4,
+      "message": "ý 4.1 không được câu nào hỏi (có thể: 5·q6 [?]): \"We have five main senses.\""
+    },
+    {
+      "code": "lp_unasked",
+      "key_point": "4.2",
+      "lesson": 4,
+      "message": "ý 4.2 không được câu nào hỏi (có thể: 4·q1, 4·q3, 4·q4, 5·w1 [?]): \"Each sense uses a body part.\""
+    },
+    {
+      "code": "lp_unasked",
+      "key_point": "4.3",
+      "lesson": 4,
+      "message": "ý 4.3 không được câu nào hỏi (có thể: 4·q6 [?]): \"Skin all over your body can feel.\""
+    },
+    {
+      "code": "lp_unasked",
+      "key_point": "5.1",
+      "lesson": 5,
+      "message": "ý 5.1 không được câu nào hỏi (có thể: 5·q2, 5·q3, 5·q6, 6·w1 [?]): \"Eyes, noses and ears help us know things.\""
+    },
+    {
+      "code": "lp_unasked",
+      "key_point": "5.2",
+      "lesson": 5,
+      "message": "ý 5.2 không được câu nào hỏi (có thể: 5·play, 5·q4, 5·q6 [?]): \"Senses warn us about danger.\""
+    },
+    {
+      "code": "lp_unasked",
+      "key_point": "5.3",
+      "lesson": 5,
+      "message": "ý 5.3 không được câu nào hỏi (có thể: 5·q3, 5·q4, 6·w1 [?]): \"Stay away and tell a grown-up.\""
+    },
+    {
+      "code": "word_untested",
+      "lesson": 1,
+      "word": "human",
+      "message": "từ core \"human\" (bài 1) không được kiểm ở bài 1 (chỉ có trong câu hỏi q5)"
+    },
+    {
+      "code": "word_not_reviewed",
+      "lesson": 1,
+      "word": "human",
+      "message": "từ core \"human\" (bài 1) không được ôn ở bài sau"
+    },
+    {
+      "code": "word_untested",
+      "lesson": 1,
+      "word": "feature",
+      "message": "từ core \"feature\" (bài 1) không được kiểm ở bài 1"
+    },
+    {
+      "code": "word_not_reviewed",
+      "lesson": 1,
+      "word": "feature",
+      "message": "từ core \"feature\" (bài 1) không được ôn ở bài sau"
+    },
+    {
+      "code": "word_untested",
+      "lesson": 3,
+      "word": "heart",
+      "message": "từ core \"heart\" (bài 3) không được kiểm ở bài 3 (chỉ có trong câu hỏi q5)"
+    },
+    {
+      "code": "word_untested",
+      "lesson": 4,
+      "word": "sense",
+      "message": "từ core \"sense\" (bài 4) không được kiểm ở bài 4"
+    },
+    {
+      "code": "word_not_reviewed",
+      "lesson": 4,
+      "word": "tongue",
+      "message": "từ core \"tongue\" (bài 4) không được ôn ở bài sau"
+    },
+    {
+      "code": "word_untested",
+      "lesson": 4,
+      "word": "skin",
+      "message": "từ core \"skin\" (bài 4) không được kiểm ở bài 4"
+    },
+    {
+      "code": "word_not_reviewed",
+      "lesson": 4,
+      "word": "skin",
+      "message": "từ core \"skin\" (bài 4) không được ôn ở bài sau"
+    },
+    {
+      "code": "word_untested",
+      "lesson": 5,
+      "word": "sound",
+      "message": "từ core \"sound\" (bài 5) không được kiểm ở bài 5 (chỉ có trong câu hỏi q5)"
+    },
+    {
+      "code": "word_not_reviewed",
+      "lesson": 5,
+      "word": "sound",
+      "message": "từ core \"sound\" (bài 5) không được ôn ở bài sau"
+    },
+    {
+      "code": "word_untested",
+      "lesson": 5,
+      "word": "danger",
+      "message": "từ core \"danger\" (bài 5) không được kiểm ở bài 5"
+    },
+    {
+      "code": "word_not_reviewed",
+      "lesson": 5,
+      "word": "danger",
+      "message": "từ core \"danger\" (bài 5) không được ôn ở bài sau"
+    },
+    {
+      "code": "word_untested",
+      "lesson": 6,
+      "word": "touch",
+      "message": "từ core \"touch\" (bài 6) không được kiểm ở bài 6"
+    },
+    {
+      "code": "topic_quiz_same_sequence",
+      "lesson": 3,
+      "message": "bài 2 và bài 3 cùng dãy format SC · TF · SC · OS · SC · TF (R3)"
+    },
+    {
+      "code": "topic_play_repeat",
+      "lesson": 2,
+      "message": "bài 1 và bài 2 cùng dạng Chơi build_tray (R2)"
+    },
+    {
+      "code": "topic_play_repeat",
+      "lesson": 3,
+      "message": "bài 2 và bài 3 cùng dạng Chơi build_tray (R2)"
+    },
+    {
+      "code": "topic_play_repeat",
+      "lesson": 4,
+      "message": "bài 3 và bài 4 cùng dạng Chơi build_tray (R2)"
+    },
+    {
+      "code": "topic_play_repeat",
+      "lesson": 5,
+      "message": "bài 4 và bài 5 cùng dạng Chơi build_tray (R2)"
+    },
+    {
+      "code": "topic_play_repeat",
+      "lesson": 6,
+      "message": "bài 5 và bài 6 cùng dạng Chơi build_tray (R2)"
+    },
+    {
+      "code": "play_legacy_tray",
+      "message": "6 bài Chơi còn là khay cũ (build_tray, chờ SK-079): bài 1, 2, 3, 4, 5, 6"
+    },
+    {
+      "code": "topic_curve_drop",
+      "lesson": 6,
+      "message": "bậc giảm từ bài 5 (2) sang bài 6 (1) (R1)"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 1,
+      "cell": "play",
+      "message": "1·play: không chắc ý chính nào (cách ý kế dưới 2 điểm: 1.3, 1.1) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 1,
+      "cell": "q3",
+      "message": "1·q3: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 1,
+      "cell": "q4",
+      "message": "1·q4: không chắc ý chính nào (cách ý kế dưới 2 điểm: 1.3, 1.1) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 1,
+      "cell": "q5",
+      "message": "1·q5: không chắc ý chính nào (không chung từ nào với ý chính) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 1,
+      "cell": "q6",
+      "message": "1·q6: không chắc ý chính nào (hoà điểm: 1.2, 1.3) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 2,
+      "cell": "play",
+      "message": "2·play: không chắc ý chính nào (cách ý kế dưới 2 điểm: 2.1, 2.2) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 2,
+      "cell": "q1",
+      "message": "2·q1: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 2,
+      "cell": "q2",
+      "message": "2·q2: không chắc ý chính nào (không chung từ nào với ý chính) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 2,
+      "cell": "q3",
+      "message": "2·q3: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 2,
+      "cell": "q4",
+      "message": "2·q4: không chắc ý chính nào (không chung từ nào với ý chính) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 2,
+      "cell": "q5",
+      "message": "2·q5: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 2,
+      "cell": "q6",
+      "message": "2·q6: không chắc ý chính nào (cách ý kế dưới 2 điểm: 2.1, 2.2) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 3,
+      "cell": "w1",
+      "message": "3·w1: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 3,
+      "cell": "q1",
+      "message": "3·q1: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 3,
+      "cell": "q2",
+      "message": "3·q2: không chắc ý chính nào (cách ý kế dưới 2 điểm: 3.2, 3.1) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 3,
+      "cell": "q3",
+      "message": "3·q3: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 3,
+      "cell": "q4",
+      "message": "3·q4: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 3,
+      "cell": "q5",
+      "message": "3·q5: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 3,
+      "cell": "q6",
+      "message": "3·q6: không chắc ý chính nào (cách ý kế dưới 2 điểm: 3.1, 3.3) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 4,
+      "cell": "w1",
+      "message": "4·w1: không chắc ý chính nào (hoà điểm: 3.1, 3.2, 3.3) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 4,
+      "cell": "w2",
+      "message": "4·w2: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 4,
+      "cell": "play",
+      "message": "4·play: không chắc ý chính nào (không chung từ nào với ý chính) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 4,
+      "cell": "q1",
+      "message": "4·q1: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 4,
+      "cell": "q2",
+      "message": "4·q2: không chắc ý chính nào (không chung từ nào với ý chính) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 4,
+      "cell": "q3",
+      "message": "4·q3: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 4,
+      "cell": "q4",
+      "message": "4·q4: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 4,
+      "cell": "q5",
+      "message": "4·q5: không chắc ý chính nào (không chung từ nào với ý chính) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 4,
+      "cell": "q6",
+      "message": "4·q6: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 5,
+      "cell": "w1",
+      "message": "5·w1: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 5,
+      "cell": "w2",
+      "message": "5·w2: không chắc ý chính nào (không chung từ nào với ý chính) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 5,
+      "cell": "play",
+      "message": "5·play: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 5,
+      "cell": "q1",
+      "message": "5·q1: không chắc ý chính nào (không chung từ nào với ý chính) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 5,
+      "cell": "q2",
+      "message": "5·q2: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 5,
+      "cell": "q3",
+      "message": "5·q3: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 5,
+      "cell": "q4",
+      "message": "5·q4: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 5,
+      "cell": "q5",
+      "message": "5·q5: không chắc ý chính nào (không chung từ nào với ý chính) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 5,
+      "cell": "q6",
+      "message": "5·q6: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 6,
+      "cell": "w1",
+      "message": "6·w1: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 6,
+      "cell": "w2",
+      "message": "6·w2: không chắc ý chính nào (hoà điểm: 3.1, 3.2, 3.3) [?]"
+    }
+  ],
+  "counts": {
+    "lessons": 6,
+    "key_points": 18,
+    "key_points_unasked": 14,
+    "key_points_dok1_only": 1,
+    "key_points_over_asked": 0,
+    "core_words": 15,
+    "core_untested": 8,
+    "core_untested_in_question": 3,
+    "core_not_reviewed": 6,
+    "same_sequence_pairs": 1,
+    "play_types": 1,
+    "same_play_pairs": 5,
+    "legacy_tray_lessons": 6,
+    "warmup_single_format_lessons": 0,
+    "tier_trend": "giảm",
+    "unsure_cells": 39,
+    "cells": 55
+  }
+}

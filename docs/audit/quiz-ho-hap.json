@@ -1,0 +1,3010 @@
+{
+  "format": "quiz-audit/1",
+  "generated_at": "2026-11-29 02:07",
+  "command": "quiz audit --all",
+  "topic": {
+    "slug": "ho-hap",
+    "dir": "content/discoverer/ho-hap",
+    "file": "content/discoverer/ho-hap/_topic.md",
+    "title_en": "Breathing",
+    "age_group": "discoverer",
+    "archived": false
+  },
+  "lessons": [
+    {
+      "n": 1,
+      "file": "01-vi-sao-ta-phai-tho.md",
+      "slug": "vi-sao-ta-phai-tho",
+      "title_en": "Why we breathe",
+      "key_points": [
+        "We breathe in and out, even when we sleep.",
+        "People and animals breathe, even fish in water.",
+        "Our body takes oxygen from the air we breathe."
+      ],
+      "vocab": [
+        {
+          "key": "breathe",
+          "tier": "core",
+          "term_en": "breathe"
+        },
+        {
+          "key": "oxygen",
+          "tier": "core",
+          "term_en": "oxygen"
+        },
+        {
+          "key": "chest",
+          "tier": "core",
+          "term_en": "chest"
+        },
+        {
+          "key": "gills",
+          "tier": "core",
+          "term_en": "gills"
+        }
+      ],
+      "cells": [
+        "w1",
+        "w2",
+        "play",
+        "q1",
+        "q2",
+        "q3",
+        "q4",
+        "q5",
+        "q6"
+      ]
+    },
+    {
+      "n": 2,
+      "file": "02-duong-di-cua-khong-khi.md",
+      "slug": "duong-di-cua-khong-khi",
+      "title_en": "The journey of air",
+      "key_points": [
+        "Air goes in through your nose or mouth.",
+        "Then it goes down a tube called the windpipe.",
+        "The windpipe takes air to your lungs, in your chest."
+      ],
+      "vocab": [
+        {
+          "key": "nostril",
+          "tier": "core",
+          "term_en": "nostril"
+        },
+        {
+          "key": "windpipe",
+          "tier": "core",
+          "term_en": "windpipe"
+        },
+        {
+          "key": "lungs",
+          "tier": "core",
+          "term_en": "lungs"
+        },
+        {
+          "key": "ribs",
+          "tier": "extra",
+          "term_en": "ribs"
+        },
+        {
+          "key": "stomach",
+          "tier": "extra",
+          "term_en": "stomach"
+        }
+      ],
+      "cells": [
+        "w1",
+        "w2",
+        "play",
+        "q1",
+        "q2",
+        "q3",
+        "q4",
+        "q5",
+        "q6"
+      ]
+    },
+    {
+      "n": 3,
+      "file": "03-tho-khi-chay-nhay.md",
+      "slug": "tho-khi-chay-nhay",
+      "title_en": "Breathing and exercise",
+      "key_points": [
+        "When you run and jump, you breathe faster.",
+        "When you rest, your breathing slows down again.",
+        "Working muscles need more oxygen, so you breathe faster."
+      ],
+      "vocab": [
+        {
+          "key": "exercise",
+          "tier": "core",
+          "term_en": "exercise"
+        },
+        {
+          "key": "muscle",
+          "tier": "core",
+          "term_en": "muscle"
+        },
+        {
+          "key": "blood",
+          "tier": "core",
+          "term_en": "blood"
+        },
+        {
+          "key": "heart",
+          "tier": "extra",
+          "term_en": "heart"
+        },
+        {
+          "key": "breath",
+          "tier": "core",
+          "term_en": "breath"
+        }
+      ],
+      "cells": [
+        "w1",
+        "w2",
+        "play",
+        "q1",
+        "q2",
+        "q3",
+        "q4",
+        "q5",
+        "q6"
+      ]
+    },
+    {
+      "n": 4,
+      "file": "04-moi-loai-tho-mot-kieu.md",
+      "slug": "moi-loai-tho-mot-kieu",
+      "title_en": "Different ways animals breathe",
+      "key_points": [
+        "Fish use gills to take oxygen from water.",
+        "Frogs breathe with lungs and through their wet skin.",
+        "Insects breathe through tiny holes along their body."
+      ],
+      "vocab": [
+        {
+          "key": "insect",
+          "tier": "core",
+          "term_en": "insect"
+        },
+        {
+          "key": "breathing_holes",
+          "tier": "core",
+          "term_en": "breathing holes"
+        },
+        {
+          "key": "skin",
+          "tier": "core",
+          "term_en": "skin"
+        },
+        {
+          "key": "gills",
+          "tier": "extra",
+          "term_en": "gills"
+        },
+        {
+          "key": "earthworm",
+          "tier": "extra",
+          "term_en": "earthworm"
+        }
+      ],
+      "cells": [
+        "w1",
+        "w2",
+        "w3",
+        "play",
+        "q1",
+        "q2",
+        "q3",
+        "q4",
+        "q5",
+        "q6"
+      ]
+    }
+  ],
+  "skipped_lessons": [
+    {
+      "file": "04-giu-phoi-khoe.md",
+      "slug": "giu-phoi-khoe",
+      "reason": "archived: true"
+    }
+  ],
+  "cells": [
+    {
+      "lesson": 1,
+      "cell": "w1",
+      "kind": "warmup",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": {
+        "kind": "prior_knowledge",
+        "same_topic": false,
+        "lesson_n": null
+      },
+      "misconception": null,
+      "question_en": "Which one is full of air?",
+      "answer_en": [
+        "balloon"
+      ],
+      "labels_en": [
+        "balloon",
+        "glass of water",
+        "stone"
+      ],
+      "explanation_en": "You blow your breath into a balloon to fill it.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "1·w1",
+      "match": {
+        "key_point": null,
+        "score": 0,
+        "status": "outside",
+        "reason": "kiến thức nền (recall_from.kind: prior_knowledge)",
+        "shared": [],
+        "candidates": []
+      }
+    },
+    {
+      "lesson": 1,
+      "cell": "w2",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "khung-long/vi-sao-khung-long-bien-mat",
+        "same_topic": false,
+        "lesson_n": null
+      },
+      "misconception": null,
+      "question_en": "Some kinds of animals lived on and still live today.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Crocodiles still live today, and they breathe air like you.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "1·w2",
+      "match": {
+        "key_point": null,
+        "score": 0,
+        "status": "outside",
+        "reason": "ôn chủ đề khác: khung-long/vi-sao-khung-long-bien-mat",
+        "shared": [],
+        "candidates": []
+      }
+    },
+    {
+      "lesson": 1,
+      "cell": "play",
+      "kind": "play",
+      "format": "sort_into_groups",
+      "dok": null,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Sort what breathes and what does not.",
+      "answer_en": [
+        "Breathes",
+        "Does not breathe"
+      ],
+      "labels_en": [
+        "Breathes",
+        "Does not breathe",
+        "Cat",
+        "Balloon",
+        "Carp",
+        "Sparrow",
+        "Seashell",
+        "Kite",
+        "Shrimp",
+        "Egret"
+      ],
+      "explanation_en": "",
+      "choice_count": 8,
+      "group_count": 2,
+      "cell_id": "1·play",
+      "match": {
+        "key_point": "1.1",
+        "score": 2,
+        "shared": [
+          "breath"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.1",
+            "score": 2
+          },
+          {
+            "key_point": "1.2",
+            "score": 2
+          },
+          {
+            "key_point": "1.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung"
+      }
+    },
+    {
+      "lesson": 1,
+      "cell": "q1",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "We breathe even when we are asleep.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Your body breathes by itself, even while you dream.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "1·q1",
+      "match": {
+        "key_point": "1.1",
+        "score": 3,
+        "shared": [
+          "breath",
+          "even"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.1",
+            "score": 3
+          },
+          {
+            "key_point": "1.2",
+            "score": 3
+          },
+          {
+            "key_point": "1.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "hoà điểm: 1.1, 1.2",
+        "hint": {
+          "key_point": "1.1",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 1,
+      "cell": "q2",
+      "kind": "quiz",
+      "format": "fill_blank_bank",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Pick the missing word Fish breathe in water with their {1}.",
+      "question_match_en": "Fish breathe in water with their {1}.",
+      "answer_en": [
+        "gills"
+      ],
+      "labels_en": [
+        "gills",
+        "fins",
+        "scales"
+      ],
+      "explanation_en": "Gills take oxygen from the water for the fish.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "1·q2",
+      "match": {
+        "key_point": "1.2",
+        "score": 4,
+        "shared": [
+          "breath",
+          "fish",
+          "water"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.2",
+            "score": 4
+          },
+          {
+            "key_point": "1.1",
+            "score": 2
+          },
+          {
+            "key_point": "1.3",
+            "score": 2
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 1,
+      "cell": "q3",
+      "kind": "quiz",
+      "format": "multi_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which ones need to breathe to live?",
+      "answer_en": [
+        "frog",
+        "hen"
+      ],
+      "labels_en": [
+        "frog",
+        "fan",
+        "pinwheel",
+        "hen"
+      ],
+      "explanation_en": "Every living animal breathes, from frogs to hens.",
+      "choice_count": 4,
+      "group_count": null,
+      "cell_id": "1·q3",
+      "match": {
+        "key_point": "1.1",
+        "score": 2,
+        "shared": [
+          "breath"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.1",
+            "score": 2
+          },
+          {
+            "key_point": "1.2",
+            "score": 2
+          },
+          {
+            "key_point": "1.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "1.2",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 1,
+      "cell": "q4",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Under the sea, what does a diver need every minute?",
+      "answer_en": [
+        "air tank"
+      ],
+      "labels_en": [
+        "water bottle",
+        "lunch box",
+        "air tank"
+      ],
+      "explanation_en": "Divers carry air on their backs to breathe underwater.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "1·q4",
+      "match": {
+        "key_point": "1.3",
+        "score": 2,
+        "shared": [
+          "air"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "1.3",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 1,
+      "cell": "q5",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "What happens when Mai breathes on cold glass?",
+      "answer_en": [
+        "foggy glass"
+      ],
+      "labels_en": [
+        "clear glass",
+        "foggy glass",
+        "dusty glass"
+      ],
+      "explanation_en": "Tiny water drops from your breath make the glass foggy.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "1·q5",
+      "match": {
+        "key_point": "1.1",
+        "score": 2,
+        "shared": [
+          "breath"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.1",
+            "score": 2
+          },
+          {
+            "key_point": "1.2",
+            "score": 2
+          },
+          {
+            "key_point": "1.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "1.2",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 1,
+      "cell": "q6",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 3,
+      "recall_from": null,
+      "misconception": "breathe_out_same_air",
+      "question_en": "Is Na right? I breathe out the same air I breathe in.",
+      "question_match_en": "I breathe out the same air I breathe in.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Your breath out is warmer, wetter and has less oxygen.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "1·q6",
+      "match": {
+        "key_point": "1.3",
+        "score": 3,
+        "shared": [
+          "air",
+          "breath"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.3",
+            "score": 3
+          },
+          {
+            "key_point": "1.1",
+            "score": 2
+          },
+          {
+            "key_point": "1.2",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 1.3, 1.1",
+        "hint": {
+          "key_point": "1.3",
+          "score": 4,
+          "sure": true
+        }
+      }
+    },
+    {
+      "lesson": 2,
+      "cell": "w1",
+      "kind": "warmup",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "ho-hap/vi-sao-ta-phai-tho",
+        "same_topic": true,
+        "lesson_n": 1
+      },
+      "misconception": null,
+      "question_en": "Which animal breathes with gills?",
+      "answer_en": [
+        "carp"
+      ],
+      "labels_en": [
+        "cat",
+        "sparrow",
+        "carp"
+      ],
+      "explanation_en": "A carp's gills are just behind its head.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "2·w1",
+      "match": {
+        "key_point": "1.2",
+        "score": 3,
+        "shared": [
+          "animal",
+          "breath"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.2",
+            "score": 3
+          },
+          {
+            "key_point": "1.1",
+            "score": 2
+          },
+          {
+            "key_point": "1.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 1.2, 1.1",
+        "hint": {
+          "key_point": "1.2",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 2,
+      "cell": "w2",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "ho-hap/vi-sao-ta-phai-tho",
+        "same_topic": true,
+        "lesson_n": 1
+      },
+      "misconception": null,
+      "question_en": "The air you breathe out is warm and wet.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "That is why a cold window gets foggy.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "2·w2",
+      "match": {
+        "key_point": "1.3",
+        "score": 3,
+        "shared": [
+          "air",
+          "breath"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.3",
+            "score": 3
+          },
+          {
+            "key_point": "1.1",
+            "score": 2
+          },
+          {
+            "key_point": "1.2",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 1.3, 1.1",
+        "hint": {
+          "key_point": "1.3",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 2,
+      "cell": "play",
+      "kind": "play",
+      "format": "build_tray",
+      "dok": null,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Help the air get to the lungs",
+      "answer_en": [
+        "Way in",
+        "Air tube",
+        "Where air goes",
+        "Not on the air path"
+      ],
+      "labels_en": [
+        "Way in",
+        "Air tube",
+        "Where air goes",
+        "Not on the air path",
+        "Nose",
+        "Stomach",
+        "Windpipe",
+        "Heart",
+        "Mouth",
+        "Food pipe",
+        "Lungs",
+        "Ribs"
+      ],
+      "explanation_en": "",
+      "choice_count": 8,
+      "group_count": 4,
+      "cell_id": "2·play",
+      "match": {
+        "key_point": "2.1",
+        "score": 5,
+        "shared": [
+          "air",
+          "goe",
+          "nos",
+          "mouth"
+        ],
+        "candidates": [
+          {
+            "key_point": "2.1",
+            "score": 5
+          },
+          {
+            "key_point": "2.2",
+            "score": 4
+          },
+          {
+            "key_point": "2.3",
+            "score": 4
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 2.1, 2.2"
+      }
+    },
+    {
+      "lesson": 2,
+      "cell": "q1",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Where are your lungs?",
+      "answer_en": [
+        "in your chest"
+      ],
+      "labels_en": [
+        "in your neck",
+        "in your chest",
+        "in your belly"
+      ],
+      "explanation_en": "Your ribs make a cage that keeps your lungs safe.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "2·q1",
+      "match": {
+        "key_point": "2.3",
+        "score": 3,
+        "shared": [
+          "lung",
+          "chest"
+        ],
+        "candidates": [
+          {
+            "key_point": "2.3",
+            "score": 3
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 2,
+      "cell": "q2",
+      "kind": "quiz",
+      "format": "fill_blank_bank",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Pick the missing words Air goes in through your {1}, then down your {2}.",
+      "question_match_en": "Air goes in through your {1}, then down your {2}.",
+      "answer_en": [
+        "nose",
+        "windpipe"
+      ],
+      "labels_en": [
+        "food pipe",
+        "nose",
+        "stomach",
+        "windpipe"
+      ],
+      "explanation_en": "From the windpipe, the air goes on into your lungs.",
+      "choice_count": 4,
+      "group_count": null,
+      "cell_id": "2·q2",
+      "match": {
+        "key_point": "2.1",
+        "score": 5,
+        "shared": [
+          "air",
+          "goe",
+          "through",
+          "nos"
+        ],
+        "candidates": [
+          {
+            "key_point": "2.1",
+            "score": 5
+          },
+          {
+            "key_point": "2.2",
+            "score": 4
+          },
+          {
+            "key_point": "2.3",
+            "score": 3
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 2.1, 2.2",
+        "hint": {
+          "key_point": "2.1",
+          "score": 5,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 2,
+      "cell": "q3",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "When Lan breathes by mouth, which part does air skip?",
+      "answer_en": [
+        "nose"
+      ],
+      "labels_en": [
+        "windpipe",
+        "lungs",
+        "nose"
+      ],
+      "explanation_en": "The air skips her nose, so it is not cleaned.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "2·q3",
+      "match": {
+        "key_point": "2.1",
+        "score": 4,
+        "shared": [
+          "air",
+          "nos",
+          "mouth"
+        ],
+        "candidates": [
+          {
+            "key_point": "2.1",
+            "score": 4
+          },
+          {
+            "key_point": "2.3",
+            "score": 2
+          },
+          {
+            "key_point": "1.3",
+            "score": 2
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 2,
+      "cell": "q4",
+      "kind": "quiz",
+      "format": "multi_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "What happens when you breathe in?",
+      "answer_en": [
+        "chest gets bigger",
+        "lungs fill with air"
+      ],
+      "labels_en": [
+        "chest gets bigger",
+        "stomach fills with air",
+        "lungs fill with air",
+        "lungs get smaller"
+      ],
+      "explanation_en": "Your ribs move out to make room for full lungs.",
+      "choice_count": 4,
+      "group_count": null,
+      "cell_id": "2·q4",
+      "match": {
+        "key_point": "2.3",
+        "score": 4,
+        "shared": [
+          "air",
+          "lung",
+          "chest"
+        ],
+        "candidates": [
+          {
+            "key_point": "2.3",
+            "score": 4
+          },
+          {
+            "key_point": "2.1",
+            "score": 2
+          },
+          {
+            "key_point": "1.3",
+            "score": 2
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 2,
+      "cell": "q5",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "When you breathe out, your lungs get bigger.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Air leaves your lungs, so they get smaller.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "2·q5",
+      "match": {
+        "key_point": "2.3",
+        "score": 2,
+        "shared": [
+          "lung"
+        ],
+        "candidates": [
+          {
+            "key_point": "2.3",
+            "score": 2
+          },
+          {
+            "key_point": "1.1",
+            "score": 1
+          },
+          {
+            "key_point": "1.2",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "2.3",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 2,
+      "cell": "q6",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 3,
+      "recall_from": null,
+      "misconception": "air_goes_to_belly",
+      "question_en": "Is Na right? My belly moves out, but air fills my lungs.",
+      "question_match_en": "My belly moves out, but air fills my lungs.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "A muscle under your lungs pushes your belly out.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "2·q6",
+      "match": {
+        "key_point": "2.3",
+        "score": 3,
+        "shared": [
+          "air",
+          "lung"
+        ],
+        "candidates": [
+          {
+            "key_point": "2.3",
+            "score": 3
+          },
+          {
+            "key_point": "2.1",
+            "score": 2
+          },
+          {
+            "key_point": "1.3",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 2.3, 2.1",
+        "hint": {
+          "key_point": "2.3",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 3,
+      "cell": "w1",
+      "kind": "warmup",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "ho-hap/duong-di-cua-khong-khi",
+        "same_topic": true,
+        "lesson_n": 2
+      },
+      "misconception": null,
+      "question_en": "Which part warms and cleans the air?",
+      "answer_en": [
+        "nose"
+      ],
+      "labels_en": [
+        "lungs",
+        "nose",
+        "windpipe"
+      ],
+      "explanation_en": "Tiny hairs inside your nose catch dust.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "3·w1",
+      "match": {
+        "key_point": "2.1",
+        "score": 3,
+        "shared": [
+          "air",
+          "nos"
+        ],
+        "candidates": [
+          {
+            "key_point": "2.1",
+            "score": 3
+          },
+          {
+            "key_point": "2.3",
+            "score": 2
+          },
+          {
+            "key_point": "1.3",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 2.1, 2.3",
+        "hint": {
+          "key_point": "2.1",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 3,
+      "cell": "w2",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "ho-hap/vi-sao-ta-phai-tho",
+        "same_topic": true,
+        "lesson_n": 1
+      },
+      "misconception": null,
+      "question_en": "Only animals on land need to breathe.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Shrimp and fish in water breathe with gills too.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "3·w2",
+      "match": {
+        "key_point": "1.2",
+        "score": 3,
+        "shared": [
+          "animal",
+          "breath"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.2",
+            "score": 3
+          },
+          {
+            "key_point": "1.1",
+            "score": 2
+          },
+          {
+            "key_point": "1.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 1.2, 1.1",
+        "hint": {
+          "key_point": "1.2",
+          "score": 5,
+          "sure": true
+        }
+      }
+    },
+    {
+      "lesson": 3,
+      "cell": "play",
+      "kind": "play",
+      "format": "build_tray",
+      "dok": null,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Pick three games that make you breathe fast",
+      "answer_en": [
+        "Jumping",
+        "Kicking",
+        "Running",
+        "Not moving much"
+      ],
+      "labels_en": [
+        "Jumping",
+        "Kicking",
+        "Running",
+        "Not moving much",
+        "Skipping",
+        "Reading",
+        "Kicking a shuttlecock",
+        "Colouring",
+        "Hopscotch",
+        "Football",
+        "Fishing",
+        "Running race",
+        "Relay race"
+      ],
+      "explanation_en": "",
+      "choice_count": 9,
+      "group_count": 4,
+      "cell_id": "3·play",
+      "match": {
+        "key_point": "3.1",
+        "score": 3,
+        "shared": [
+          "jump",
+          "breath"
+        ],
+        "candidates": [
+          {
+            "key_point": "3.1",
+            "score": 3
+          },
+          {
+            "key_point": "3.2",
+            "score": 2
+          },
+          {
+            "key_point": "3.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 3.1, 3.2"
+      }
+    },
+    {
+      "lesson": 3,
+      "cell": "q1",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "When do you breathe fastest?",
+      "answer_en": [
+        "skipping"
+      ],
+      "labels_en": [
+        "skipping",
+        "sleeping",
+        "reading"
+      ],
+      "explanation_en": "Skipping works your legs hard, so they need more oxygen.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "3·q1",
+      "match": {
+        "key_point": "3.1",
+        "score": 2,
+        "shared": [
+          "breath"
+        ],
+        "candidates": [
+          {
+            "key_point": "3.1",
+            "score": 2
+          },
+          {
+            "key_point": "3.2",
+            "score": 2
+          },
+          {
+            "key_point": "3.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "3.3",
+          "score": 5,
+          "sure": true
+        }
+      }
+    },
+    {
+      "lesson": 3,
+      "cell": "q2",
+      "kind": "quiz",
+      "format": "fill_blank_bank",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Pick the missing word Before you skip, count your {1} for one minute.",
+      "question_match_en": "Before you skip, count your {1} for one minute.",
+      "answer_en": [
+        "breaths"
+      ],
+      "labels_en": [
+        "jumps",
+        "steps",
+        "breaths"
+      ],
+      "explanation_en": "Then skip and count again to compare.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "3·q2",
+      "match": {
+        "key_point": "3.1",
+        "score": 2,
+        "shared": [
+          "breath"
+        ],
+        "candidates": [
+          {
+            "key_point": "3.1",
+            "score": 2
+          },
+          {
+            "key_point": "3.2",
+            "score": 2
+          },
+          {
+            "key_point": "3.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "3.2",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 3,
+      "cell": "q3",
+      "kind": "quiz",
+      "format": "multi_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which ones make you breathe faster?",
+      "answer_en": [
+        "climbing stairs"
+      ],
+      "labels_en": [
+        "lying in a hammock",
+        "climbing stairs",
+        "colouring",
+        "playing chess"
+      ],
+      "explanation_en": "Climbing stairs makes your leg muscles work hard.",
+      "choice_count": 4,
+      "group_count": null,
+      "cell_id": "3·q3",
+      "match": {
+        "key_point": "3.1",
+        "score": 3,
+        "shared": [
+          "breath",
+          "faster"
+        ],
+        "candidates": [
+          {
+            "key_point": "3.1",
+            "score": 3
+          },
+          {
+            "key_point": "3.3",
+            "score": 3
+          },
+          {
+            "key_point": "3.2",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "hoà điểm: 3.1, 3.3",
+        "hint": {
+          "key_point": "3.3",
+          "score": 5,
+          "sure": true
+        }
+      }
+    },
+    {
+      "lesson": 3,
+      "cell": "q4",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which bar shows Mai's breaths after skipping?",
+      "answer_en": [
+        "left bar"
+      ],
+      "labels_en": [
+        "left bar",
+        "middle bar",
+        "right bar"
+      ],
+      "explanation_en": "The other bars were for reading and walking.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "3·q4",
+      "match": {
+        "key_point": "3.1",
+        "score": 2,
+        "shared": [
+          "breath"
+        ],
+        "candidates": [
+          {
+            "key_point": "3.1",
+            "score": 2
+          },
+          {
+            "key_point": "3.2",
+            "score": 2
+          },
+          {
+            "key_point": "3.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "3.1",
+          "score": 2,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 3,
+      "cell": "q5",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "After a race, your breathing stays fast all day.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Rest for a few minutes, and breathing slows down.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "3·q5",
+      "match": {
+        "key_point": "3.1",
+        "score": 2,
+        "shared": [
+          "breath"
+        ],
+        "candidates": [
+          {
+            "key_point": "3.1",
+            "score": 2
+          },
+          {
+            "key_point": "3.2",
+            "score": 2
+          },
+          {
+            "key_point": "3.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "3.2",
+          "score": 5,
+          "sure": true
+        }
+      }
+    },
+    {
+      "lesson": 3,
+      "cell": "q6",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 3,
+      "recall_from": null,
+      "misconception": "only_lungs_need_oxygen",
+      "question_en": "Is Na right? Running legs need more oxygen, so I breathe faster.",
+      "question_match_en": "Running legs need more oxygen, so I breathe faster.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Blood takes more oxygen to your working legs.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "3·q6",
+      "match": {
+        "key_point": "3.3",
+        "score": 5,
+        "shared": [
+          "need",
+          "oxygen",
+          "breath",
+          "faster"
+        ],
+        "candidates": [
+          {
+            "key_point": "3.3",
+            "score": 5
+          },
+          {
+            "key_point": "3.1",
+            "score": 3
+          },
+          {
+            "key_point": "3.2",
+            "score": 2
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 4,
+      "cell": "w1",
+      "kind": "warmup",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "ho-hap/tho-khi-chay-nhay",
+        "same_topic": true,
+        "lesson_n": 3
+      },
+      "misconception": null,
+      "question_en": "Which one makes you breathe fastest?",
+      "answer_en": [
+        "skipping"
+      ],
+      "labels_en": [
+        "playing chess",
+        "lying in a hammock",
+        "skipping"
+      ],
+      "explanation_en": "Skipping works your leg muscles hard. They need more oxygen.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "4·w1",
+      "match": {
+        "key_point": "3.1",
+        "score": 2,
+        "shared": [
+          "breath"
+        ],
+        "candidates": [
+          {
+            "key_point": "3.1",
+            "score": 2
+          },
+          {
+            "key_point": "3.2",
+            "score": 2
+          },
+          {
+            "key_point": "3.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "3.3",
+          "score": 6,
+          "sure": true
+        }
+      }
+    },
+    {
+      "lesson": 4,
+      "cell": "w2",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "ho-hap/duong-di-cua-khong-khi",
+        "same_topic": true,
+        "lesson_n": 2
+      },
+      "misconception": null,
+      "question_en": "When we breathe in, the air goes into our belly.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Your belly moves, but the air goes into your lungs.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "4·w2",
+      "match": {
+        "key_point": "2.1",
+        "score": 3,
+        "shared": [
+          "air",
+          "goe"
+        ],
+        "candidates": [
+          {
+            "key_point": "2.1",
+            "score": 3
+          },
+          {
+            "key_point": "2.2",
+            "score": 2
+          },
+          {
+            "key_point": "2.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 2.1, 2.2",
+        "hint": {
+          "key_point": "2.1",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 4,
+      "cell": "w3",
+      "kind": "warmup",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "be-mat-trai-dat/dat-va-nuoc-tren-trai-dat",
+        "same_topic": false,
+        "lesson_n": null
+      },
+      "misconception": null,
+      "question_en": "Does Earth have more land or more water?",
+      "answer_en": [
+        "More water"
+      ],
+      "labels_en": [
+        "More land",
+        "More water",
+        "About the same"
+      ],
+      "explanation_en": "Water covers most of Earth, and many animals breathe there.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "4·w3",
+      "match": {
+        "key_point": null,
+        "score": 0,
+        "status": "outside",
+        "reason": "ôn chủ đề khác: be-mat-trai-dat/dat-va-nuoc-tren-trai-dat",
+        "shared": [],
+        "candidates": []
+      }
+    },
+    {
+      "lesson": 4,
+      "cell": "play",
+      "kind": "play",
+      "format": "sort_into_groups",
+      "dok": null,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Sort the animals by how they breathe.",
+      "answer_en": [
+        "Gills",
+        "Wet skin",
+        "Tiny holes"
+      ],
+      "labels_en": [
+        "Gills",
+        "Wet skin",
+        "Tiny holes",
+        "Goldfish",
+        "Ant",
+        "Crab",
+        "Earthworm",
+        "Grasshopper"
+      ],
+      "explanation_en": "",
+      "choice_count": 5,
+      "group_count": 3,
+      "cell_id": "4·play",
+      "match": {
+        "key_point": "4.2",
+        "score": 4,
+        "shared": [
+          "breath",
+          "wet",
+          "skin"
+        ],
+        "candidates": [
+          {
+            "key_point": "4.2",
+            "score": 4
+          },
+          {
+            "key_point": "4.3",
+            "score": 4
+          },
+          {
+            "key_point": "4.1",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "hoà điểm: 4.2, 4.3"
+      }
+    },
+    {
+      "lesson": 4,
+      "cell": "q1",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Frogs can breathe through their skin.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "A frog's wet skin lets oxygen pass into its body.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "4·q1",
+      "match": {
+        "key_point": "4.2",
+        "score": 5,
+        "shared": [
+          "frog",
+          "breath",
+          "through",
+          "skin"
+        ],
+        "candidates": [
+          {
+            "key_point": "4.2",
+            "score": 5
+          },
+          {
+            "key_point": "4.3",
+            "score": 3
+          },
+          {
+            "key_point": "1.1",
+            "score": 1
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 4,
+      "cell": "q2",
+      "kind": "quiz",
+      "format": "fill_blank_bank",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Pick the missing word Insects take in air through tiny {1}.",
+      "question_match_en": "Insects take in air through tiny {1}.",
+      "answer_en": [
+        "breathing holes"
+      ],
+      "labels_en": [
+        "breathing holes",
+        "gills",
+        "wings"
+      ],
+      "explanation_en": "Thin tubes then carry the air all through the insect.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "4·q2",
+      "match": {
+        "key_point": "4.3",
+        "score": 6,
+        "shared": [
+          "insect",
+          "breath",
+          "through",
+          "tiny",
+          "hol"
+        ],
+        "candidates": [
+          {
+            "key_point": "4.3",
+            "score": 6
+          },
+          {
+            "key_point": "4.2",
+            "score": 3
+          },
+          {
+            "key_point": "1.3",
+            "score": 3
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 4,
+      "cell": "q3",
+      "kind": "quiz",
+      "format": "multi_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which animals breathe with gills?",
+      "answer_en": [
+        "shark",
+        "shrimp",
+        "tadpole"
+      ],
+      "labels_en": [
+        "shark",
+        "sea turtle",
+        "shrimp",
+        "tadpole"
+      ],
+      "explanation_en": "Even a tadpole uses gills before it grows lungs.",
+      "choice_count": 4,
+      "group_count": null,
+      "cell_id": "4·q3",
+      "match": {
+        "key_point": "4.1",
+        "score": 2,
+        "shared": [
+          "gill"
+        ],
+        "candidates": [
+          {
+            "key_point": "4.1",
+            "score": 2
+          },
+          {
+            "key_point": "4.2",
+            "score": 2
+          },
+          {
+            "key_point": "4.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "4.1",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 4,
+      "cell": "q4",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which place is best for a frog?",
+      "answer_en": [
+        "pond"
+      ],
+      "labels_en": [
+        "desert",
+        "pond",
+        "dry ground"
+      ],
+      "explanation_en": "By a pond, a frog keeps its skin wet.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "4·q4",
+      "match": {
+        "key_point": "4.2",
+        "score": 2,
+        "shared": [
+          "frog"
+        ],
+        "candidates": [
+          {
+            "key_point": "4.2",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "4.2",
+          "score": 4,
+          "sure": true
+        }
+      }
+    },
+    {
+      "lesson": 4,
+      "cell": "q5",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Why does a fish keep opening its mouth?",
+      "answer_en": [
+        "to breathe"
+      ],
+      "labels_en": [
+        "to eat",
+        "to breathe",
+        "to blow bubbles"
+      ],
+      "explanation_en": "Water goes in the mouth and out over the gills.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "4·q5",
+      "match": {
+        "key_point": "4.1",
+        "score": 2,
+        "shared": [
+          "fish"
+        ],
+        "candidates": [
+          {
+            "key_point": "4.1",
+            "score": 2
+          },
+          {
+            "key_point": "4.2",
+            "score": 2
+          },
+          {
+            "key_point": "4.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "4.1",
+          "score": 4,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 4,
+      "cell": "q6",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 3,
+      "recall_from": null,
+      "misconception": "all_animals_have_lungs",
+      "question_en": "Is Na right? An ant breathes with tiny lungs, just like me.",
+      "question_match_en": "An ant breathes with tiny lungs, just like me.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Ants have no lungs. Air goes in through tiny holes.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "4·q6",
+      "match": {
+        "key_point": "4.2",
+        "score": 3,
+        "shared": [
+          "breath",
+          "lung"
+        ],
+        "candidates": [
+          {
+            "key_point": "4.2",
+            "score": 3
+          },
+          {
+            "key_point": "4.3",
+            "score": 3
+          },
+          {
+            "key_point": "1.1",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "hoà điểm: 4.2, 4.3",
+        "hint": {
+          "key_point": "4.3",
+          "score": 5,
+          "sure": false
+        }
+      }
+    }
+  ],
+  "key_points": [
+    {
+      "id": "1.1",
+      "lesson": 1,
+      "index": 1,
+      "en": "We breathe in and out, even when we sleep.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [],
+      "maybe": [
+        "1·play",
+        "1·q1",
+        "1·q3",
+        "1·q5",
+        "1·q6",
+        "2·w1",
+        "2·w2",
+        "2·q5",
+        "3·w2",
+        "4·q6"
+      ]
+    },
+    {
+      "id": "1.2",
+      "lesson": 1,
+      "index": 2,
+      "en": "People and animals breathe, even fish in water.",
+      "asked": [
+        "1·q2"
+      ],
+      "asked_count": 1,
+      "max_dok": 1,
+      "play": [],
+      "maybe": [
+        "1·play",
+        "1·q1",
+        "1·q3",
+        "1·q5",
+        "1·q6",
+        "2·w1",
+        "2·w2",
+        "2·q5",
+        "3·w2"
+      ]
+    },
+    {
+      "id": "1.3",
+      "lesson": 1,
+      "index": 3,
+      "en": "Our body takes oxygen from the air we breathe.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [],
+      "maybe": [
+        "1·play",
+        "1·q1",
+        "1·q3",
+        "1·q4",
+        "1·q5",
+        "1·q6",
+        "2·w1",
+        "2·w2",
+        "2·q6",
+        "3·w1",
+        "3·w2"
+      ]
+    },
+    {
+      "id": "2.1",
+      "lesson": 2,
+      "index": 1,
+      "en": "Air goes in through your nose or mouth.",
+      "asked": [
+        "2·q3"
+      ],
+      "asked_count": 1,
+      "max_dok": 2,
+      "play": [],
+      "maybe": [
+        "2·play",
+        "2·q2",
+        "2·q6",
+        "3·w1",
+        "4·w2"
+      ]
+    },
+    {
+      "id": "2.2",
+      "lesson": 2,
+      "index": 2,
+      "en": "Then it goes down a tube called the windpipe.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [],
+      "maybe": [
+        "2·play",
+        "2·q2",
+        "4·w2"
+      ]
+    },
+    {
+      "id": "2.3",
+      "lesson": 2,
+      "index": 3,
+      "en": "The windpipe takes air to your lungs, in your chest.",
+      "asked": [
+        "2·q1",
+        "2·q4"
+      ],
+      "asked_count": 2,
+      "max_dok": 2,
+      "play": [],
+      "maybe": [
+        "2·play",
+        "2·q2",
+        "2·q5",
+        "2·q6",
+        "3·w1",
+        "4·w2"
+      ]
+    },
+    {
+      "id": "3.1",
+      "lesson": 3,
+      "index": 1,
+      "en": "When you run and jump, you breathe faster.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [],
+      "maybe": [
+        "3·play",
+        "3·q1",
+        "3·q2",
+        "3·q3",
+        "3·q4",
+        "3·q5",
+        "4·w1"
+      ]
+    },
+    {
+      "id": "3.2",
+      "lesson": 3,
+      "index": 2,
+      "en": "When you rest, your breathing slows down again.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [],
+      "maybe": [
+        "3·play",
+        "3·q1",
+        "3·q2",
+        "3·q3",
+        "3·q4",
+        "3·q5",
+        "4·w1"
+      ]
+    },
+    {
+      "id": "3.3",
+      "lesson": 3,
+      "index": 3,
+      "en": "Working muscles need more oxygen, so you breathe faster.",
+      "asked": [
+        "3·q6"
+      ],
+      "asked_count": 1,
+      "max_dok": 3,
+      "play": [],
+      "maybe": [
+        "3·play",
+        "3·q1",
+        "3·q2",
+        "3·q3",
+        "3·q4",
+        "3·q5",
+        "4·w1"
+      ]
+    },
+    {
+      "id": "4.1",
+      "lesson": 4,
+      "index": 1,
+      "en": "Fish use gills to take oxygen from water.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [],
+      "maybe": [
+        "4·play",
+        "4·q3",
+        "4·q5"
+      ]
+    },
+    {
+      "id": "4.2",
+      "lesson": 4,
+      "index": 2,
+      "en": "Frogs breathe with lungs and through their wet skin.",
+      "asked": [
+        "4·q1"
+      ],
+      "asked_count": 1,
+      "max_dok": 1,
+      "play": [],
+      "maybe": [
+        "4·play",
+        "4·q3",
+        "4·q4",
+        "4·q5",
+        "4·q6"
+      ]
+    },
+    {
+      "id": "4.3",
+      "lesson": 4,
+      "index": 3,
+      "en": "Insects breathe through tiny holes along their body.",
+      "asked": [
+        "4·q2"
+      ],
+      "asked_count": 1,
+      "max_dok": 1,
+      "play": [],
+      "maybe": [
+        "4·play",
+        "4·q3",
+        "4·q5",
+        "4·q6"
+      ]
+    }
+  ],
+  "core_words": [
+    {
+      "lesson": 1,
+      "key": "breathe",
+      "term": "breathe",
+      "tested_in": [
+        "q2 (câu hỏi)"
+      ],
+      "in_question": [
+        "q1",
+        "q3",
+        "q5",
+        "q6"
+      ],
+      "reviewed_in": [
+        {
+          "lesson": 2,
+          "cell": "w1"
+        },
+        {
+          "lesson": 2,
+          "cell": "w2"
+        },
+        {
+          "lesson": 2,
+          "cell": "q3"
+        },
+        {
+          "lesson": 2,
+          "cell": "q4"
+        },
+        {
+          "lesson": 2,
+          "cell": "q5"
+        },
+        {
+          "lesson": 3,
+          "cell": "w2"
+        },
+        {
+          "lesson": 3,
+          "cell": "q1"
+        },
+        {
+          "lesson": 3,
+          "cell": "q2"
+        },
+        {
+          "lesson": 3,
+          "cell": "q3"
+        },
+        {
+          "lesson": 3,
+          "cell": "q4"
+        },
+        {
+          "lesson": 3,
+          "cell": "q5"
+        },
+        {
+          "lesson": 3,
+          "cell": "q6"
+        },
+        {
+          "lesson": 4,
+          "cell": "w1"
+        },
+        {
+          "lesson": 4,
+          "cell": "w2"
+        },
+        {
+          "lesson": 4,
+          "cell": "q1"
+        },
+        {
+          "lesson": 4,
+          "cell": "q2"
+        },
+        {
+          "lesson": 4,
+          "cell": "q3"
+        },
+        {
+          "lesson": 4,
+          "cell": "q5"
+        },
+        {
+          "lesson": 4,
+          "cell": "q6"
+        }
+      ],
+      "last_lesson": false
+    },
+    {
+      "lesson": 1,
+      "key": "oxygen",
+      "term": "oxygen",
+      "tested_in": [],
+      "in_question": [],
+      "reviewed_in": [
+        {
+          "lesson": 3,
+          "cell": "q6"
+        }
+      ],
+      "last_lesson": false
+    },
+    {
+      "lesson": 1,
+      "key": "chest",
+      "term": "chest",
+      "tested_in": [],
+      "in_question": [],
+      "reviewed_in": [
+        {
+          "lesson": 2,
+          "cell": "q1"
+        },
+        {
+          "lesson": 2,
+          "cell": "q4"
+        }
+      ],
+      "last_lesson": false
+    },
+    {
+      "lesson": 1,
+      "key": "gills",
+      "term": "gills",
+      "tested_in": [
+        "q2"
+      ],
+      "in_question": [],
+      "reviewed_in": [
+        {
+          "lesson": 2,
+          "cell": "w1"
+        },
+        {
+          "lesson": 4,
+          "cell": "q2"
+        },
+        {
+          "lesson": 4,
+          "cell": "q3"
+        }
+      ],
+      "last_lesson": false
+    },
+    {
+      "lesson": 2,
+      "key": "nostril",
+      "term": "nostril",
+      "tested_in": [],
+      "in_question": [],
+      "reviewed_in": [],
+      "last_lesson": false
+    },
+    {
+      "lesson": 2,
+      "key": "windpipe",
+      "term": "windpipe",
+      "tested_in": [
+        "q2"
+      ],
+      "in_question": [],
+      "reviewed_in": [
+        {
+          "lesson": 3,
+          "cell": "w1"
+        }
+      ],
+      "last_lesson": false
+    },
+    {
+      "lesson": 2,
+      "key": "lungs",
+      "term": "lungs",
+      "tested_in": [
+        "q4"
+      ],
+      "in_question": [
+        "q1",
+        "q5",
+        "q6"
+      ],
+      "reviewed_in": [
+        {
+          "lesson": 3,
+          "cell": "w1"
+        },
+        {
+          "lesson": 4,
+          "cell": "q6"
+        }
+      ],
+      "last_lesson": false
+    },
+    {
+      "lesson": 3,
+      "key": "exercise",
+      "term": "exercise",
+      "tested_in": [],
+      "in_question": [],
+      "reviewed_in": [],
+      "last_lesson": false
+    },
+    {
+      "lesson": 3,
+      "key": "muscle",
+      "term": "muscle",
+      "tested_in": [],
+      "in_question": [],
+      "reviewed_in": [],
+      "last_lesson": false
+    },
+    {
+      "lesson": 3,
+      "key": "blood",
+      "term": "blood",
+      "tested_in": [],
+      "in_question": [],
+      "reviewed_in": [],
+      "last_lesson": false
+    },
+    {
+      "lesson": 3,
+      "key": "breath",
+      "term": "breath",
+      "tested_in": [
+        "q2"
+      ],
+      "in_question": [
+        "q1",
+        "q3",
+        "q4",
+        "q5",
+        "q6"
+      ],
+      "reviewed_in": [
+        {
+          "lesson": 4,
+          "cell": "w1"
+        },
+        {
+          "lesson": 4,
+          "cell": "w2"
+        },
+        {
+          "lesson": 4,
+          "cell": "q1"
+        },
+        {
+          "lesson": 4,
+          "cell": "q2"
+        },
+        {
+          "lesson": 4,
+          "cell": "q3"
+        },
+        {
+          "lesson": 4,
+          "cell": "q5"
+        },
+        {
+          "lesson": 4,
+          "cell": "q6"
+        }
+      ],
+      "last_lesson": false
+    },
+    {
+      "lesson": 4,
+      "key": "insect",
+      "term": "insect",
+      "tested_in": [
+        "q2 (câu hỏi)"
+      ],
+      "in_question": [],
+      "reviewed_in": [],
+      "last_lesson": true
+    },
+    {
+      "lesson": 4,
+      "key": "breathing_holes",
+      "term": "breathing holes",
+      "tested_in": [
+        "q2"
+      ],
+      "in_question": [],
+      "reviewed_in": [],
+      "last_lesson": true
+    },
+    {
+      "lesson": 4,
+      "key": "skin",
+      "term": "skin",
+      "tested_in": [],
+      "in_question": [
+        "q1"
+      ],
+      "reviewed_in": [],
+      "last_lesson": true
+    }
+  ],
+  "extra_words": [
+    {
+      "lesson": 2,
+      "key": "ribs",
+      "term": "ribs"
+    },
+    {
+      "lesson": 2,
+      "key": "stomach",
+      "term": "stomach"
+    },
+    {
+      "lesson": 3,
+      "key": "heart",
+      "term": "heart"
+    },
+    {
+      "lesson": 4,
+      "key": "gills",
+      "term": "gills"
+    },
+    {
+      "lesson": 4,
+      "key": "earthworm",
+      "term": "earthworm"
+    }
+  ],
+  "template": {
+    "lessons": [
+      {
+        "lesson": 1,
+        "quiz_formats": [
+          "true_false",
+          "fill_blank_bank",
+          "multi_choice",
+          "single_choice",
+          "single_choice",
+          "true_false"
+        ],
+        "warmup_formats": [
+          "single_choice",
+          "true_false"
+        ],
+        "warmup_distinct": 2,
+        "play": "sort_into_groups",
+        "play_groups": 2,
+        "play_items": 8,
+        "q5_format": "single_choice",
+        "q5_choices": 3,
+        "tier": 1,
+        "tier_source": "estimated",
+        "tier_play": 1,
+        "tier_q5": 1
+      },
+      {
+        "lesson": 2,
+        "quiz_formats": [
+          "single_choice",
+          "fill_blank_bank",
+          "single_choice",
+          "multi_choice",
+          "true_false",
+          "true_false"
+        ],
+        "warmup_formats": [
+          "single_choice",
+          "true_false"
+        ],
+        "warmup_distinct": 2,
+        "play": "build_tray",
+        "play_groups": 4,
+        "play_items": 8,
+        "q5_format": "true_false",
+        "q5_choices": 2,
+        "tier": 1,
+        "tier_source": "estimated",
+        "tier_play": null,
+        "tier_q5": 1
+      },
+      {
+        "lesson": 3,
+        "quiz_formats": [
+          "single_choice",
+          "fill_blank_bank",
+          "multi_choice",
+          "single_choice",
+          "true_false",
+          "true_false"
+        ],
+        "warmup_formats": [
+          "single_choice",
+          "true_false"
+        ],
+        "warmup_distinct": 2,
+        "play": "build_tray",
+        "play_groups": 4,
+        "play_items": 9,
+        "q5_format": "true_false",
+        "q5_choices": 2,
+        "tier": 1,
+        "tier_source": "estimated",
+        "tier_play": null,
+        "tier_q5": 1
+      },
+      {
+        "lesson": 4,
+        "quiz_formats": [
+          "true_false",
+          "fill_blank_bank",
+          "multi_choice",
+          "single_choice",
+          "single_choice",
+          "true_false"
+        ],
+        "warmup_formats": [
+          "single_choice",
+          "true_false",
+          "single_choice"
+        ],
+        "warmup_distinct": 2,
+        "play": "sort_into_groups",
+        "play_groups": 3,
+        "play_items": 5,
+        "q5_format": "single_choice",
+        "q5_choices": 3,
+        "tier": 1,
+        "tier_source": "estimated",
+        "tier_play": 1,
+        "tier_q5": 1
+      }
+    ],
+    "allowed_formats": [
+      "single_choice",
+      "multi_choice",
+      "true_false",
+      "fill_blank_bank",
+      "order_sequence",
+      "picture_bar_chart"
+    ],
+    "unused_formats": [
+      "order_sequence",
+      "picture_bar_chart"
+    ],
+    "same_sequence_pairs": [],
+    "play_types": [
+      "sort_into_groups",
+      "build_tray"
+    ],
+    "same_play_pairs": [
+      [
+        2,
+        3
+      ]
+    ],
+    "warmup_single_format_lessons": [],
+    "tier_source": "estimated",
+    "tier_drops": [],
+    "tier_trend": "phẳng"
+  },
+  "warnings": [
+    {
+      "code": "lp_unasked",
+      "key_point": "1.1",
+      "lesson": 1,
+      "message": "ý 1.1 không được câu nào hỏi (có thể: 1·play, 1·q1, 1·q3, 1·q5, 1·q6, 2·w1, 2·w2, 2·q5, 3·w2, 4·q6 [?]): \"We breathe in and out, even when we sleep.\""
+    },
+    {
+      "code": "lp_dok1_only",
+      "key_point": "1.2",
+      "lesson": 1,
+      "message": "ý 1.2 chỉ được hỏi ở DOK 1 (1·q2) (có thể thêm: 1·play, 1·q1, 1·q3, 1·q5, 1·q6, 2·w1, 2·w2, 2·q5, 3·w2 [?])"
+    },
+    {
+      "code": "lp_unasked",
+      "key_point": "1.3",
+      "lesson": 1,
+      "message": "ý 1.3 không được câu nào hỏi (có thể: 1·play, 1·q1, 1·q3, 1·q4, 1·q5, 1·q6, 2·w1, 2·w2, 2·q6, 3·w1, 3·w2 [?]): \"Our body takes oxygen from the air we breathe.\""
+    },
+    {
+      "code": "lp_unasked",
+      "key_point": "2.2",
+      "lesson": 2,
+      "message": "ý 2.2 không được câu nào hỏi (có thể: 2·play, 2·q2, 4·w2 [?]): \"Then it goes down a tube called the windpipe.\""
+    },
+    {
+      "code": "lp_unasked",
+      "key_point": "3.1",
+      "lesson": 3,
+      "message": "ý 3.1 không được câu nào hỏi (có thể: 3·play, 3·q1, 3·q2, 3·q3, 3·q4, 3·q5, 4·w1 [?]): \"When you run and jump, you breathe faster.\""
+    },
+    {
+      "code": "lp_unasked",
+      "key_point": "3.2",
+      "lesson": 3,
+      "message": "ý 3.2 không được câu nào hỏi (có thể: 3·play, 3·q1, 3·q2, 3·q3, 3·q4, 3·q5, 4·w1 [?]): \"When you rest, your breathing slows down again.\""
+    },
+    {
+      "code": "lp_unasked",
+      "key_point": "4.1",
+      "lesson": 4,
+      "message": "ý 4.1 không được câu nào hỏi (có thể: 4·play, 4·q3, 4·q5 [?]): \"Fish use gills to take oxygen from water.\""
+    },
+    {
+      "code": "lp_dok1_only",
+      "key_point": "4.2",
+      "lesson": 4,
+      "message": "ý 4.2 chỉ được hỏi ở DOK 1 (4·q1) (có thể thêm: 4·play, 4·q3, 4·q4, 4·q5, 4·q6 [?])"
+    },
+    {
+      "code": "lp_dok1_only",
+      "key_point": "4.3",
+      "lesson": 4,
+      "message": "ý 4.3 chỉ được hỏi ở DOK 1 (4·q2) (có thể thêm: 4·play, 4·q3, 4·q5, 4·q6 [?])"
+    },
+    {
+      "code": "word_untested",
+      "lesson": 1,
+      "word": "oxygen",
+      "message": "từ core \"oxygen\" (bài 1) không được kiểm ở bài 1"
+    },
+    {
+      "code": "word_untested",
+      "lesson": 1,
+      "word": "chest",
+      "message": "từ core \"chest\" (bài 1) không được kiểm ở bài 1"
+    },
+    {
+      "code": "word_untested",
+      "lesson": 2,
+      "word": "nostril",
+      "message": "từ core \"nostril\" (bài 2) không được kiểm ở bài 2"
+    },
+    {
+      "code": "word_not_reviewed",
+      "lesson": 2,
+      "word": "nostril",
+      "message": "từ core \"nostril\" (bài 2) không được ôn ở bài sau"
+    },
+    {
+      "code": "word_untested",
+      "lesson": 3,
+      "word": "exercise",
+      "message": "từ core \"exercise\" (bài 3) không được kiểm ở bài 3"
+    },
+    {
+      "code": "word_not_reviewed",
+      "lesson": 3,
+      "word": "exercise",
+      "message": "từ core \"exercise\" (bài 3) không được ôn ở bài sau"
+    },
+    {
+      "code": "word_untested",
+      "lesson": 3,
+      "word": "muscle",
+      "message": "từ core \"muscle\" (bài 3) không được kiểm ở bài 3"
+    },
+    {
+      "code": "word_not_reviewed",
+      "lesson": 3,
+      "word": "muscle",
+      "message": "từ core \"muscle\" (bài 3) không được ôn ở bài sau"
+    },
+    {
+      "code": "word_untested",
+      "lesson": 3,
+      "word": "blood",
+      "message": "từ core \"blood\" (bài 3) không được kiểm ở bài 3"
+    },
+    {
+      "code": "word_not_reviewed",
+      "lesson": 3,
+      "word": "blood",
+      "message": "từ core \"blood\" (bài 3) không được ôn ở bài sau"
+    },
+    {
+      "code": "word_untested",
+      "lesson": 4,
+      "word": "skin",
+      "message": "từ core \"skin\" (bài 4) không được kiểm ở bài 4 (chỉ có trong câu hỏi q1)"
+    },
+    {
+      "code": "topic_format_unused",
+      "message": "format cho phép chưa dùng ở Quiz cả chủ đề: order_sequence, picture_bar_chart (R3)"
+    },
+    {
+      "code": "topic_play_repeat",
+      "lesson": 3,
+      "message": "bài 2 và bài 3 cùng dạng Chơi build_tray (R2)"
+    },
+    {
+      "code": "play_legacy_tray",
+      "message": "2 bài Chơi còn là khay cũ (build_tray, chờ SK-079): bài 2, 3"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 1,
+      "cell": "play",
+      "message": "1·play: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 1,
+      "cell": "q1",
+      "message": "1·q1: không chắc ý chính nào (hoà điểm: 1.1, 1.2) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 1,
+      "cell": "q3",
+      "message": "1·q3: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 1,
+      "cell": "q4",
+      "message": "1·q4: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 1,
+      "cell": "q5",
+      "message": "1·q5: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 1,
+      "cell": "q6",
+      "message": "1·q6: không chắc ý chính nào (cách ý kế dưới 2 điểm: 1.3, 1.1) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 2,
+      "cell": "w1",
+      "message": "2·w1: không chắc ý chính nào (cách ý kế dưới 2 điểm: 1.2, 1.1) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 2,
+      "cell": "w2",
+      "message": "2·w2: không chắc ý chính nào (cách ý kế dưới 2 điểm: 1.3, 1.1) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 2,
+      "cell": "play",
+      "message": "2·play: không chắc ý chính nào (cách ý kế dưới 2 điểm: 2.1, 2.2) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 2,
+      "cell": "q2",
+      "message": "2·q2: không chắc ý chính nào (cách ý kế dưới 2 điểm: 2.1, 2.2) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 2,
+      "cell": "q5",
+      "message": "2·q5: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 2,
+      "cell": "q6",
+      "message": "2·q6: không chắc ý chính nào (cách ý kế dưới 2 điểm: 2.3, 2.1) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 3,
+      "cell": "w1",
+      "message": "3·w1: không chắc ý chính nào (cách ý kế dưới 2 điểm: 2.1, 2.3) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 3,
+      "cell": "w2",
+      "message": "3·w2: không chắc ý chính nào (cách ý kế dưới 2 điểm: 1.2, 1.1) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 3,
+      "cell": "play",
+      "message": "3·play: không chắc ý chính nào (cách ý kế dưới 2 điểm: 3.1, 3.2) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 3,
+      "cell": "q1",
+      "message": "3·q1: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 3,
+      "cell": "q2",
+      "message": "3·q2: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 3,
+      "cell": "q3",
+      "message": "3·q3: không chắc ý chính nào (hoà điểm: 3.1, 3.3) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 3,
+      "cell": "q4",
+      "message": "3·q4: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 3,
+      "cell": "q5",
+      "message": "3·q5: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 4,
+      "cell": "w1",
+      "message": "4·w1: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 4,
+      "cell": "w2",
+      "message": "4·w2: không chắc ý chính nào (cách ý kế dưới 2 điểm: 2.1, 2.2) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 4,
+      "cell": "play",
+      "message": "4·play: không chắc ý chính nào (hoà điểm: 4.2, 4.3) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 4,
+      "cell": "q3",
+      "message": "4·q3: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 4,
+      "cell": "q4",
+      "message": "4·q4: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 4,
+      "cell": "q5",
+      "message": "4·q5: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 4,
+      "cell": "q6",
+      "message": "4·q6: không chắc ý chính nào (hoà điểm: 4.2, 4.3) [?]"
+    }
+  ],
+  "counts": {
+    "lessons": 4,
+    "key_points": 12,
+    "key_points_unasked": 6,
+    "key_points_dok1_only": 3,
+    "key_points_over_asked": 0,
+    "core_words": 14,
+    "core_untested": 7,
+    "core_untested_in_question": 1,
+    "core_not_reviewed": 4,
+    "same_sequence_pairs": 0,
+    "play_types": 2,
+    "same_play_pairs": 1,
+    "legacy_tray_lessons": 2,
+    "warmup_single_format_lessons": 0,
+    "tier_trend": "phẳng",
+    "unsure_cells": 27,
+    "cells": 37
+  }
+}

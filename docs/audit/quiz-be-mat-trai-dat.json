@@ -1,0 +1,3789 @@
+{
+  "format": "quiz-audit/1",
+  "generated_at": "2026-11-29 02:07",
+  "command": "quiz audit --all",
+  "topic": {
+    "slug": "be-mat-trai-dat",
+    "dir": "content/discoverer/be-mat-trai-dat",
+    "file": "content/discoverer/be-mat-trai-dat/_topic.md",
+    "title_en": "Earth's surface: volcanoes, earthquakes and oceans",
+    "age_group": "discoverer",
+    "archived": false
+  },
+  "lessons": [
+    {
+      "n": 1,
+      "file": "01-dat-va-nuoc-tren-trai-dat.md",
+      "slug": "dat-va-nuoc-tren-trai-dat",
+      "title_en": "Land and water on Earth",
+      "key_points": [
+        "Earth's surface has land and water.",
+        "A globe is a small model of Earth.",
+        "Water covers most of Earth's surface."
+      ],
+      "vocab": [
+        {
+          "key": "land",
+          "tier": "core",
+          "term_en": "land"
+        },
+        {
+          "key": "surface",
+          "tier": "core",
+          "term_en": "surface"
+        },
+        {
+          "key": "globe",
+          "tier": "core",
+          "term_en": "globe"
+        },
+        {
+          "key": "model",
+          "tier": "core",
+          "term_en": "model"
+        },
+        {
+          "key": "sea",
+          "tier": "extra",
+          "term_en": "sea"
+        },
+        {
+          "key": "island",
+          "tier": "extra",
+          "term_en": "island"
+        },
+        {
+          "key": "lake",
+          "tier": "extra",
+          "term_en": "lake"
+        }
+      ],
+      "cells": [
+        "w1",
+        "w2",
+        "play",
+        "q1",
+        "q2",
+        "q3",
+        "q4",
+        "q5",
+        "q6"
+      ]
+    },
+    {
+      "n": 2,
+      "file": "02-cac-chau-luc-va-dai-duong.md",
+      "slug": "cac-chau-luc-va-dai-duong",
+      "title_en": "Continents and oceans",
+      "key_points": [
+        "Continents are very big areas of land.",
+        "Oceans are very big areas of salty water.",
+        "Earth has seven continents and five oceans."
+      ],
+      "vocab": [
+        {
+          "key": "continent",
+          "tier": "core",
+          "term_en": "continent"
+        },
+        {
+          "key": "ocean",
+          "tier": "core",
+          "term_en": "ocean"
+        },
+        {
+          "key": "asia",
+          "tier": "core",
+          "term_en": "Asia"
+        },
+        {
+          "key": "pacific_ocean",
+          "tier": "core",
+          "term_en": "Pacific Ocean"
+        },
+        {
+          "key": "antarctica",
+          "tier": "extra",
+          "term_en": "Antarctica"
+        },
+        {
+          "key": "east_sea",
+          "tier": "extra",
+          "term_en": "East Sea"
+        },
+        {
+          "key": "salty",
+          "tier": "extra",
+          "term_en": "salty"
+        },
+        {
+          "key": "country",
+          "tier": "extra",
+          "term_en": "country"
+        }
+      ],
+      "cells": [
+        "w1",
+        "w2",
+        "play",
+        "q1",
+        "q2",
+        "q3",
+        "q4",
+        "q5",
+        "q6"
+      ]
+    },
+    {
+      "n": 3,
+      "file": "03-ben-trong-trai-dat.md",
+      "slug": "ben-trong-trai-dat",
+      "title_en": "Inside the Earth",
+      "key_points": [
+        "We live on the crust, Earth's outside layer.",
+        "Under the crust is the mantle, very hot rock.",
+        "The core is in the middle and is the hottest."
+      ],
+      "vocab": [
+        {
+          "key": "crust",
+          "tier": "core",
+          "term_en": "crust"
+        },
+        {
+          "key": "mantle",
+          "tier": "core",
+          "term_en": "mantle"
+        },
+        {
+          "key": "core",
+          "tier": "core",
+          "term_en": "core"
+        },
+        {
+          "key": "layer",
+          "tier": "core",
+          "term_en": "layer"
+        },
+        {
+          "key": "rock",
+          "tier": "extra",
+          "term_en": "rock"
+        },
+        {
+          "key": "centre",
+          "tier": "extra",
+          "term_en": "centre"
+        },
+        {
+          "key": "melt",
+          "tier": "extra",
+          "term_en": "melt"
+        }
+      ],
+      "cells": [
+        "w1",
+        "w2",
+        "play",
+        "q1",
+        "q2",
+        "q3",
+        "q4",
+        "q5",
+        "q6"
+      ]
+    },
+    {
+      "n": 4,
+      "file": "04-nui-lua.md",
+      "slug": "nui-lua",
+      "title_en": "Volcanoes",
+      "key_points": [
+        "Hot melted rock comes out of a volcano.",
+        "It is magma underground and lava outside.",
+        "Lava cools into new rock and new land."
+      ],
+      "vocab": [
+        {
+          "key": "volcano",
+          "tier": "core",
+          "term_en": "volcano"
+        },
+        {
+          "key": "magma",
+          "tier": "core",
+          "term_en": "magma"
+        },
+        {
+          "key": "lava",
+          "tier": "core",
+          "term_en": "lava"
+        },
+        {
+          "key": "erupt",
+          "tier": "core",
+          "term_en": "erupt"
+        },
+        {
+          "key": "crater",
+          "tier": "extra",
+          "term_en": "crater"
+        },
+        {
+          "key": "ash",
+          "tier": "extra",
+          "term_en": "ash"
+        },
+        {
+          "key": "extinct",
+          "tier": "extra",
+          "term_en": "extinct"
+        }
+      ],
+      "cells": [
+        "w1",
+        "w2",
+        "w3",
+        "play",
+        "q1",
+        "q2",
+        "q3",
+        "q4",
+        "q5",
+        "q6"
+      ]
+    },
+    {
+      "n": 5,
+      "file": "05-dong-dat-va-song-than.md",
+      "slug": "dong-dat-va-song-than",
+      "title_en": "Earthquakes and tsunamis",
+      "key_points": [
+        "Earth's crust is broken into giant pieces called plates.",
+        "When plates slip suddenly, the ground shakes.",
+        "An earthquake under the sea can make a tsunami."
+      ],
+      "vocab": [
+        {
+          "key": "earthquake",
+          "tier": "core",
+          "term_en": "earthquake"
+        },
+        {
+          "key": "tsunami",
+          "tier": "core",
+          "term_en": "tsunami"
+        },
+        {
+          "key": "plate",
+          "tier": "core",
+          "term_en": "plate"
+        },
+        {
+          "key": "shake",
+          "tier": "core",
+          "term_en": "shake"
+        },
+        {
+          "key": "wave",
+          "tier": "extra",
+          "term_en": "wave"
+        },
+        {
+          "key": "sea_floor",
+          "tier": "extra",
+          "term_en": "sea floor"
+        }
+      ],
+      "cells": [
+        "w1",
+        "w2",
+        "w3",
+        "play",
+        "q1",
+        "q2",
+        "q3",
+        "q4",
+        "q5",
+        "q6"
+      ]
+    }
+  ],
+  "skipped_lessons": [],
+  "cells": [
+    {
+      "lesson": 1,
+      "cell": "w1",
+      "kind": "warmup",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": {
+        "kind": "prior_knowledge",
+        "same_topic": false,
+        "lesson_n": null
+      },
+      "misconception": null,
+      "question_en": "Which one is round on all sides, like Earth?",
+      "answer_en": [
+        "ball"
+      ],
+      "labels_en": [
+        "clock",
+        "ball",
+        "box"
+      ],
+      "explanation_en": "From every side, a ball and Earth look round.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "1·w1",
+      "match": {
+        "key_point": null,
+        "score": 0,
+        "status": "outside",
+        "reason": "kiến thức nền (recall_from.kind: prior_knowledge)",
+        "shared": [],
+        "candidates": []
+      }
+    },
+    {
+      "lesson": 1,
+      "cell": "w2",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "prior_knowledge",
+        "same_topic": false,
+        "lesson_n": null
+      },
+      "misconception": null,
+      "question_en": "Sea water tastes sweet.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Sea water is salty, so we cannot drink it.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "1·w2",
+      "match": {
+        "key_point": null,
+        "score": 0,
+        "status": "outside",
+        "reason": "kiến thức nền (recall_from.kind: prior_knowledge)",
+        "shared": [],
+        "candidates": []
+      }
+    },
+    {
+      "lesson": 1,
+      "cell": "play",
+      "kind": "play",
+      "format": "sort_into_groups",
+      "dok": null,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Sort the places with water.",
+      "answer_en": [
+        "Sea",
+        "Rivers and streams",
+        "Lakes and ponds"
+      ],
+      "labels_en": [
+        "Sea",
+        "Rivers and streams",
+        "Lakes and ponds",
+        "Open sea",
+        "Ha Long Bay",
+        "Pond",
+        "Stream"
+      ],
+      "explanation_en": "",
+      "choice_count": 4,
+      "group_count": 3,
+      "cell_id": "1·play",
+      "match": {
+        "key_point": "1.1",
+        "score": 2,
+        "shared": [
+          "water"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.1",
+            "score": 2
+          },
+          {
+            "key_point": "1.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung"
+      }
+    },
+    {
+      "lesson": 1,
+      "cell": "q1",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which one is land, not water?",
+      "answer_en": [
+        "mountain"
+      ],
+      "labels_en": [
+        "sea",
+        "lake",
+        "mountain"
+      ],
+      "explanation_en": "Mountains, hills and fields are all dry land.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "1·q1",
+      "match": {
+        "key_point": "1.1",
+        "score": 3,
+        "shared": [
+          "land",
+          "water"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.1",
+            "score": 3
+          },
+          {
+            "key_point": "1.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 1.1, 1.3",
+        "hint": {
+          "key_point": "1.1",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 1,
+      "cell": "q2",
+      "kind": "quiz",
+      "format": "fill_blank_bank",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Pick the missing word A globe is a small {1} of Earth.",
+      "question_match_en": "A globe is a small {1} of Earth.",
+      "answer_en": [
+        "model"
+      ],
+      "labels_en": [
+        "piece",
+        "model",
+        "cloud"
+      ],
+      "explanation_en": "A model looks like the real thing, only smaller.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "1·q2",
+      "match": {
+        "key_point": "1.2",
+        "score": 5,
+        "shared": [
+          "glob",
+          "small",
+          "model",
+          "earth"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.2",
+            "score": 5
+          },
+          {
+            "key_point": "1.1",
+            "score": 2
+          },
+          {
+            "key_point": "1.3",
+            "score": 2
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 1,
+      "cell": "q3",
+      "kind": "quiz",
+      "format": "multi_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Tap all the pictures of land.",
+      "answer_en": [
+        "island"
+      ],
+      "labels_en": [
+        "island",
+        "river",
+        "lake",
+        "pond"
+      ],
+      "explanation_en": "People build houses and grow food on islands.",
+      "choice_count": 4,
+      "group_count": null,
+      "cell_id": "1·q3",
+      "match": {
+        "key_point": "1.1",
+        "score": 2,
+        "shared": [
+          "land"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.1",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "1.1",
+          "score": 2,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 1,
+      "cell": "q4",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which one holds the most water?",
+      "answer_en": [
+        "sea"
+      ],
+      "labels_en": [
+        "lake",
+        "sea",
+        "pond"
+      ],
+      "explanation_en": "Most of Earth's water is in the sea.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "1·q4",
+      "match": {
+        "key_point": "1.1",
+        "score": 2,
+        "shared": [
+          "water"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.1",
+            "score": 2
+          },
+          {
+            "key_point": "1.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "1.1",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 1,
+      "cell": "q5",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "What will her finger touch more often?",
+      "answer_en": [
+        "water"
+      ],
+      "labels_en": [
+        "water",
+        "land",
+        "both the same"
+      ],
+      "explanation_en": "Blue water covers most of the globe and of Earth.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "1·q5",
+      "match": {
+        "key_point": "1.1",
+        "score": 2,
+        "shared": [
+          "water"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.1",
+            "score": 2
+          },
+          {
+            "key_point": "1.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "1.3",
+          "score": 4,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 1,
+      "cell": "q6",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 3,
+      "recall_from": null,
+      "misconception": "earth_mostly_land",
+      "question_en": "Is Na right? We live on land, so Earth is mostly land.",
+      "question_match_en": "We live on land, so Earth is mostly land.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "We live on land, but water covers most of Earth.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "1·q6",
+      "match": {
+        "key_point": "1.1",
+        "score": 3,
+        "shared": [
+          "earth",
+          "land"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.1",
+            "score": 3
+          },
+          {
+            "key_point": "1.2",
+            "score": 2
+          },
+          {
+            "key_point": "1.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 1.1, 1.2",
+        "hint": {
+          "key_point": "1.1",
+          "score": 4,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 2,
+      "cell": "w1",
+      "kind": "warmup",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "be-mat-trai-dat/dat-va-nuoc-tren-trai-dat",
+        "same_topic": true,
+        "lesson_n": 1
+      },
+      "misconception": null,
+      "question_en": "On a globe, what does blue show?",
+      "answer_en": [
+        "water"
+      ],
+      "labels_en": [
+        "land",
+        "sky",
+        "water"
+      ],
+      "explanation_en": "Seas are blue, so a globe is mostly blue.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "2·w1",
+      "match": {
+        "key_point": "1.1",
+        "score": 2,
+        "shared": [
+          "water"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.1",
+            "score": 2
+          },
+          {
+            "key_point": "1.2",
+            "score": 2
+          },
+          {
+            "key_point": "1.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "1.1",
+          "score": 2,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 2,
+      "cell": "w2",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "be-mat-trai-dat/dat-va-nuoc-tren-trai-dat",
+        "same_topic": true,
+        "lesson_n": 1
+      },
+      "misconception": null,
+      "question_en": "An island is land.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "An island is land with water all around it.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "2·w2",
+      "match": {
+        "key_point": "1.1",
+        "score": 2,
+        "shared": [
+          "land"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.1",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "1.1",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 2,
+      "cell": "play",
+      "kind": "play",
+      "format": "build_tray",
+      "dok": null,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Find two continents and an ocean",
+      "answer_en": [
+        "Our continent",
+        "Another continent",
+        "Ocean",
+        "Only continents and oceans"
+      ],
+      "labels_en": [
+        "Our continent",
+        "Another continent",
+        "Ocean",
+        "Only continents and oceans",
+        "Vietnam",
+        "Atlantic Ocean",
+        "Africa",
+        "Asia",
+        "Pacific Ocean",
+        "Japan",
+        "Antarctica",
+        "Arctic Ocean"
+      ],
+      "explanation_en": "",
+      "choice_count": 8,
+      "group_count": 4,
+      "cell_id": "2·play",
+      "match": {
+        "key_point": "2.3",
+        "score": 3,
+        "shared": [
+          "continent",
+          "ocean"
+        ],
+        "candidates": [
+          {
+            "key_point": "2.3",
+            "score": 3
+          },
+          {
+            "key_point": "2.1",
+            "score": 2
+          },
+          {
+            "key_point": "2.2",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 2.3, 2.1"
+      }
+    },
+    {
+      "lesson": 2,
+      "cell": "q1",
+      "kind": "quiz",
+      "format": "fill_blank_bank",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Pick the missing word Very big areas of salty water are called {1}.",
+      "question_match_en": "Very big areas of salty water are called {1}.",
+      "answer_en": [
+        "oceans"
+      ],
+      "labels_en": [
+        "oceans",
+        "continents",
+        "islands"
+      ],
+      "explanation_en": "The Pacific is the biggest ocean on Earth.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "2·q1",
+      "match": {
+        "key_point": "2.2",
+        "score": 6,
+        "shared": [
+          "ocean",
+          "big",
+          "area",
+          "salty",
+          "water"
+        ],
+        "candidates": [
+          {
+            "key_point": "2.2",
+            "score": 6
+          },
+          {
+            "key_point": "2.1",
+            "score": 3
+          },
+          {
+            "key_point": "2.3",
+            "score": 2
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 2,
+      "cell": "q2",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which continent is Vietnam in?",
+      "answer_en": [
+        "Asia"
+      ],
+      "labels_en": [
+        "Asia",
+        "Africa",
+        "Europe"
+      ],
+      "explanation_en": "Asia is the biggest continent, and Vietnam is in it.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "2·q2",
+      "match": {
+        "key_point": "2.1",
+        "score": 2,
+        "shared": [
+          "continent"
+        ],
+        "candidates": [
+          {
+            "key_point": "2.1",
+            "score": 2
+          },
+          {
+            "key_point": "2.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "2.1",
+          "score": 2,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 2,
+      "cell": "q3",
+      "kind": "quiz",
+      "format": "multi_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Tap all the oceans.",
+      "answer_en": [
+        "Atlantic Ocean",
+        "Arctic Ocean",
+        "Pacific Ocean"
+      ],
+      "labels_en": [
+        "Atlantic Ocean",
+        "Arctic Ocean",
+        "Antarctica",
+        "Pacific Ocean"
+      ],
+      "explanation_en": "The Arctic Ocean is water with floating ice.",
+      "choice_count": 4,
+      "group_count": null,
+      "cell_id": "2·q3",
+      "match": {
+        "key_point": "2.2",
+        "score": 2,
+        "shared": [
+          "ocean"
+        ],
+        "candidates": [
+          {
+            "key_point": "2.2",
+            "score": 2
+          },
+          {
+            "key_point": "2.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "2.2",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 2,
+      "cell": "q4",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which one is the biggest?",
+      "answer_en": [
+        "Asia"
+      ],
+      "labels_en": [
+        "Vietnam",
+        "Asia",
+        "Cat Ba Island"
+      ],
+      "explanation_en": "Asia holds Vietnam, and Vietnam holds Cat Ba.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "2·q4",
+      "match": {
+        "key_point": null,
+        "score": 0,
+        "status": "unsure",
+        "reason": "không chung từ nào với ý chính",
+        "shared": [],
+        "candidates": [],
+        "hint": {
+          "key_point": null,
+          "score": 0,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 2,
+      "cell": "q5",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "At a Da Nang beach, where is Mai swimming?",
+      "answer_en": [
+        "East Sea"
+      ],
+      "labels_en": [
+        "Arctic Ocean",
+        "Atlantic Ocean",
+        "East Sea"
+      ],
+      "explanation_en": "The East Sea is part of the Pacific Ocean.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "2·q5",
+      "match": {
+        "key_point": null,
+        "score": 0,
+        "status": "unsure",
+        "reason": "không chung từ nào với ý chính",
+        "shared": [],
+        "candidates": [],
+        "hint": {
+          "key_point": "2.2",
+          "score": 2,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 2,
+      "cell": "q6",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 3,
+      "recall_from": null,
+      "misconception": "continent_is_country",
+      "question_en": "Is Na right? Asia is one country, with Japan and Vietnam in it.",
+      "question_match_en": "Asia is one country, with Japan and Vietnam in it.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Asia is a continent with many countries, like Laos.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "2·q6",
+      "match": {
+        "key_point": null,
+        "score": 0,
+        "status": "unsure",
+        "reason": "không chung từ nào với ý chính",
+        "shared": [],
+        "candidates": [],
+        "hint": {
+          "key_point": "2.1",
+          "score": 2,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 3,
+      "cell": "w1",
+      "kind": "warmup",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "be-mat-trai-dat/cac-chau-luc-va-dai-duong",
+        "same_topic": true,
+        "lesson_n": 2
+      },
+      "misconception": null,
+      "question_en": "What is a very big area of salty water?",
+      "answer_en": [
+        "ocean"
+      ],
+      "labels_en": [
+        "lake",
+        "river",
+        "ocean"
+      ],
+      "explanation_en": "Oceans cover most of Earth's surface.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "3·w1",
+      "match": {
+        "key_point": "2.2",
+        "score": 6,
+        "shared": [
+          "ocean",
+          "big",
+          "area",
+          "salty",
+          "water"
+        ],
+        "candidates": [
+          {
+            "key_point": "2.2",
+            "score": 6
+          },
+          {
+            "key_point": "2.1",
+            "score": 3
+          },
+          {
+            "key_point": "2.3",
+            "score": 2
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 3,
+      "cell": "w2",
+      "kind": "warmup",
+      "format": "fill_blank_bank",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "be-mat-trai-dat/dat-va-nuoc-tren-trai-dat",
+        "same_topic": true,
+        "lesson_n": 1
+      },
+      "misconception": null,
+      "question_en": "Pick the missing word We live on Earth's {1}.",
+      "question_match_en": "We live on Earth's {1}.",
+      "answer_en": [
+        "surface"
+      ],
+      "labels_en": [
+        "model",
+        "surface",
+        "shape"
+      ],
+      "explanation_en": "The surface is the outside, where we build homes.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "3·w2",
+      "match": {
+        "key_point": "1.1",
+        "score": 3,
+        "shared": [
+          "earth",
+          "surfac"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.1",
+            "score": 3
+          },
+          {
+            "key_point": "1.3",
+            "score": 3
+          },
+          {
+            "key_point": "1.2",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "hoà điểm: 1.1, 1.3",
+        "hint": {
+          "key_point": "1.1",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 3,
+      "cell": "play",
+      "kind": "play",
+      "format": "build_tray",
+      "dok": null,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Make a model of Earth's three layers",
+      "answer_en": [
+        "Crust",
+        "Mantle",
+        "Core",
+        "Not a layer of Earth"
+      ],
+      "labels_en": [
+        "Crust",
+        "Mantle",
+        "Core",
+        "Not a layer of Earth",
+        "Avocado seed",
+        "Eggshell",
+        "Sea of melted rock",
+        "Avocado flesh",
+        "Egg yolk",
+        "Avocado skin",
+        "Egg white"
+      ],
+      "explanation_en": "",
+      "choice_count": 7,
+      "group_count": 4,
+      "cell_id": "3·play",
+      "match": {
+        "key_point": "3.1",
+        "score": 4,
+        "shared": [
+          "crust",
+          "earth",
+          "layer"
+        ],
+        "candidates": [
+          {
+            "key_point": "3.1",
+            "score": 4
+          },
+          {
+            "key_point": "3.2",
+            "score": 4
+          },
+          {
+            "key_point": "3.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "hoà điểm: 3.1, 3.2"
+      }
+    },
+    {
+      "lesson": 3,
+      "cell": "q1",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which layer do we live on?",
+      "answer_en": [
+        "crust"
+      ],
+      "labels_en": [
+        "crust",
+        "core",
+        "mantle"
+      ],
+      "explanation_en": "The crust is thin, like an eggshell.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "3·q1",
+      "match": {
+        "key_point": "3.1",
+        "score": 4,
+        "shared": [
+          "liv",
+          "crust",
+          "layer"
+        ],
+        "candidates": [
+          {
+            "key_point": "3.1",
+            "score": 4
+          },
+          {
+            "key_point": "3.2",
+            "score": 2
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 3,
+      "cell": "q2",
+      "kind": "quiz",
+      "format": "fill_blank_bank",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Pick the missing word The {1} is in the middle of Earth.",
+      "question_match_en": "The {1} is in the middle of Earth.",
+      "answer_en": [
+        "core"
+      ],
+      "labels_en": [
+        "crust",
+        "core",
+        "mantle"
+      ],
+      "explanation_en": "The core is the hottest part of Earth.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "3·q2",
+      "match": {
+        "key_point": "3.3",
+        "score": 3,
+        "shared": [
+          "cor",
+          "middl"
+        ],
+        "candidates": [
+          {
+            "key_point": "3.3",
+            "score": 3
+          },
+          {
+            "key_point": "3.1",
+            "score": 2
+          },
+          {
+            "key_point": "1.1",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 3.3, 3.1",
+        "hint": {
+          "key_point": "3.3",
+          "score": 4,
+          "sure": true
+        }
+      }
+    },
+    {
+      "lesson": 3,
+      "cell": "q3",
+      "kind": "quiz",
+      "format": "multi_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "What is under the crust?",
+      "answer_en": [
+        "mantle",
+        "core"
+      ],
+      "labels_en": [
+        "mantle",
+        "mountains",
+        "ocean",
+        "core"
+      ],
+      "explanation_en": "The mantle comes next, and the core is deepest.",
+      "choice_count": 4,
+      "group_count": null,
+      "cell_id": "3·q3",
+      "match": {
+        "key_point": "3.2",
+        "score": 3,
+        "shared": [
+          "crust",
+          "mantl"
+        ],
+        "candidates": [
+          {
+            "key_point": "3.2",
+            "score": 3
+          },
+          {
+            "key_point": "3.1",
+            "score": 2
+          },
+          {
+            "key_point": "3.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 3.2, 3.1",
+        "hint": {
+          "key_point": "3.2",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 3,
+      "cell": "q4",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which part of the peach is like the core?",
+      "answer_en": [
+        "the seed"
+      ],
+      "labels_en": [
+        "the flesh",
+        "the seed",
+        "the skin"
+      ],
+      "explanation_en": "Skin, flesh, seed: three layers, just like Earth.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "3·q4",
+      "match": {
+        "key_point": "3.3",
+        "score": 2,
+        "shared": [
+          "cor"
+        ],
+        "candidates": [
+          {
+            "key_point": "3.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "3.1",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 3,
+      "cell": "q5",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "How is Earth's core different from an egg yolk?",
+      "answer_en": [
+        "much hotter"
+      ],
+      "labels_en": [
+        "in the middle",
+        "under other layers",
+        "much hotter"
+      ],
+      "explanation_en": "The core is much hotter than any egg.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "3·q5",
+      "match": {
+        "key_point": "3.1",
+        "score": 2,
+        "shared": [
+          "earth"
+        ],
+        "candidates": [
+          {
+            "key_point": "3.1",
+            "score": 2
+          },
+          {
+            "key_point": "3.3",
+            "score": 2
+          },
+          {
+            "key_point": "1.1",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "3.1",
+          "score": 2,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 3,
+      "cell": "q6",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 3,
+      "recall_from": null,
+      "misconception": "inside_is_lava",
+      "question_en": "Is Na right? Earth is hot deep inside, but the crust is solid.",
+      "question_match_en": "Earth is hot deep inside, but the crust is solid.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Even the mantle below the crust is mostly solid.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "3·q6",
+      "match": {
+        "key_point": "3.1",
+        "score": 3,
+        "shared": [
+          "crust",
+          "earth"
+        ],
+        "candidates": [
+          {
+            "key_point": "3.1",
+            "score": 3
+          },
+          {
+            "key_point": "3.2",
+            "score": 3
+          },
+          {
+            "key_point": "1.1",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "hoà điểm: 3.1, 3.2",
+        "hint": {
+          "key_point": "3.2",
+          "score": 4,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 4,
+      "cell": "w1",
+      "kind": "warmup",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "be-mat-trai-dat/ben-trong-trai-dat",
+        "same_topic": true,
+        "lesson_n": 3
+      },
+      "misconception": null,
+      "question_en": "Which layer of Earth do we live on?",
+      "answer_en": [
+        "crust"
+      ],
+      "labels_en": [
+        "mantle",
+        "crust",
+        "core"
+      ],
+      "explanation_en": "Land, seas and mountains all sit on the crust.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "4·w1",
+      "match": {
+        "key_point": "3.1",
+        "score": 5,
+        "shared": [
+          "liv",
+          "crust",
+          "earth",
+          "layer"
+        ],
+        "candidates": [
+          {
+            "key_point": "3.1",
+            "score": 5
+          },
+          {
+            "key_point": "3.2",
+            "score": 2
+          },
+          {
+            "key_point": "1.1",
+            "score": 1
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 4,
+      "cell": "w2",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "be-mat-trai-dat/ben-trong-trai-dat",
+        "same_topic": true,
+        "lesson_n": 3
+      },
+      "misconception": null,
+      "question_en": "The mantle is a layer of melted rock.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "The mantle is very hot, but mostly solid.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "4·w2",
+      "match": {
+        "key_point": "3.2",
+        "score": 3,
+        "shared": [
+          "mantl",
+          "rock"
+        ],
+        "candidates": [
+          {
+            "key_point": "3.2",
+            "score": 3
+          },
+          {
+            "key_point": "3.1",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 3.2, 3.1",
+        "hint": {
+          "key_point": "3.2",
+          "score": 4,
+          "sure": true
+        }
+      }
+    },
+    {
+      "lesson": 4,
+      "cell": "w3",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "be-mat-trai-dat/dat-va-nuoc-tren-trai-dat",
+        "same_topic": true,
+        "lesson_n": 1
+      },
+      "misconception": null,
+      "question_en": "An island is land with water all around it.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Cat Ba and Ly Son are islands of Vietnam.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "4·w3",
+      "match": {
+        "key_point": "1.1",
+        "score": 3,
+        "shared": [
+          "land",
+          "water"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.1",
+            "score": 3
+          },
+          {
+            "key_point": "1.3",
+            "score": 2
+          },
+          {
+            "key_point": "2.1",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 1.1, 1.3",
+        "hint": {
+          "key_point": "1.1",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 4,
+      "cell": "play",
+      "kind": "play",
+      "format": "sort_into_groups",
+      "dok": null,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Did a volcano make it? Sort them.",
+      "answer_en": [
+        "From volcanoes",
+        "Not from volcanoes"
+      ],
+      "labels_en": [
+        "From volcanoes",
+        "Not from volcanoes",
+        "Dark rock",
+        "Seashell",
+        "Island crater",
+        "Coconut tree",
+        "Red soil",
+        "Dark rocks by the sea",
+        "Wooden boat"
+      ],
+      "explanation_en": "",
+      "choice_count": 7,
+      "group_count": 2,
+      "cell_id": "4·play",
+      "match": {
+        "key_point": "4.1",
+        "score": 3,
+        "shared": [
+          "rock",
+          "volcano"
+        ],
+        "candidates": [
+          {
+            "key_point": "4.1",
+            "score": 3
+          },
+          {
+            "key_point": "4.3",
+            "score": 2
+          },
+          {
+            "key_point": "3.2",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 4.1, 4.3"
+      }
+    },
+    {
+      "lesson": 4,
+      "cell": "q1",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "What comes out when a volcano erupts?",
+      "answer_en": [
+        "hot melted rock"
+      ],
+      "labels_en": [
+        "ice",
+        "hot melted rock",
+        "rain"
+      ],
+      "explanation_en": "Melted rock is so hot that it glows red.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "4·q1",
+      "match": {
+        "key_point": "4.1",
+        "score": 6,
+        "shared": [
+          "hot",
+          "melt",
+          "rock",
+          "com",
+          "volcano"
+        ],
+        "candidates": [
+          {
+            "key_point": "4.1",
+            "score": 6
+          },
+          {
+            "key_point": "4.3",
+            "score": 2
+          },
+          {
+            "key_point": "3.2",
+            "score": 2
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 4,
+      "cell": "q2",
+      "kind": "quiz",
+      "format": "fill_blank_bank",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Pick the missing words Melted rock is {1} underground and {2} outside.",
+      "question_match_en": "Melted rock is {1} underground and {2} outside.",
+      "answer_en": [
+        "lava",
+        "magma"
+      ],
+      "labels_en": [
+        "lava",
+        "ash",
+        "magma"
+      ],
+      "explanation_en": "Magma rises up and flows out as lava.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "4·q2",
+      "match": {
+        "key_point": "4.2",
+        "score": 5,
+        "shared": [
+          "magma",
+          "underground",
+          "lava",
+          "outsid"
+        ],
+        "candidates": [
+          {
+            "key_point": "4.2",
+            "score": 5
+          },
+          {
+            "key_point": "4.1",
+            "score": 3
+          },
+          {
+            "key_point": "4.3",
+            "score": 3
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 4,
+      "cell": "q3",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "How does a volcano erupt?",
+      "answer_en": [
+        "Magma pushes up and out"
+      ],
+      "labels_en": [
+        "A fire burns inside it",
+        "The sun makes it hot",
+        "Magma pushes up and out"
+      ],
+      "explanation_en": "Magma rises up a narrow pipe, then flows out.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "4·q3",
+      "match": {
+        "key_point": "4.1",
+        "score": 2,
+        "shared": [
+          "volcano"
+        ],
+        "candidates": [
+          {
+            "key_point": "4.1",
+            "score": 2
+          },
+          {
+            "key_point": "4.2",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "4.1",
+          "score": 2,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 4,
+      "cell": "q4",
+      "kind": "quiz",
+      "format": "multi_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which pictures show lava?",
+      "answer_en": [
+        "on a volcano",
+        "into the sea"
+      ],
+      "labels_en": [
+        "ash in the sky",
+        "on a volcano",
+        "under the ground",
+        "into the sea"
+      ],
+      "explanation_en": "Lava can flow down a volcano or into the sea.",
+      "choice_count": 4,
+      "group_count": null,
+      "cell_id": "4·q4",
+      "match": {
+        "key_point": "4.1",
+        "score": 2,
+        "shared": [
+          "volcano"
+        ],
+        "candidates": [
+          {
+            "key_point": "4.1",
+            "score": 2
+          },
+          {
+            "key_point": "4.2",
+            "score": 2
+          },
+          {
+            "key_point": "4.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "4.1",
+          "score": 2,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 4,
+      "cell": "q5",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "What can lava make when it cools in the sea?",
+      "answer_en": [
+        "new land"
+      ],
+      "labels_en": [
+        "new land",
+        "more sea water",
+        "ice"
+      ],
+      "explanation_en": "New land can grow out into the sea this way.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "4·q5",
+      "match": {
+        "key_point": "4.3",
+        "score": 5,
+        "shared": [
+          "lava",
+          "cool",
+          "new",
+          "land"
+        ],
+        "candidates": [
+          {
+            "key_point": "4.3",
+            "score": 5
+          },
+          {
+            "key_point": "4.2",
+            "score": 2
+          },
+          {
+            "key_point": "1.1",
+            "score": 1
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 4,
+      "cell": "q6",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 3,
+      "recall_from": null,
+      "misconception": "volcanoes_far_away",
+      "question_en": "Is Na right? I only see volcanoes on TV, so Vietnam has none.",
+      "question_match_en": "I only see volcanoes on TV, so Vietnam has none.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Vietnam has old volcanoes, like on Ly Son Island.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "4·q6",
+      "match": {
+        "key_point": "4.1",
+        "score": 2,
+        "shared": [
+          "volcano"
+        ],
+        "candidates": [
+          {
+            "key_point": "4.1",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "4.1",
+          "score": 2,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 5,
+      "cell": "w1",
+      "kind": "warmup",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "be-mat-trai-dat/nui-lua",
+        "same_topic": true,
+        "lesson_n": 4
+      },
+      "misconception": null,
+      "question_en": "What is melted rock called outside a volcano?",
+      "answer_en": [
+        "lava"
+      ],
+      "labels_en": [
+        "magma",
+        "sand",
+        "lava"
+      ],
+      "explanation_en": "Lava cools down into new rock.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "5·w1",
+      "match": {
+        "key_point": "4.1",
+        "score": 4,
+        "shared": [
+          "melt",
+          "rock",
+          "volcano"
+        ],
+        "candidates": [
+          {
+            "key_point": "4.1",
+            "score": 4
+          },
+          {
+            "key_point": "4.2",
+            "score": 3
+          },
+          {
+            "key_point": "4.3",
+            "score": 3
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 4.1, 4.2",
+        "hint": {
+          "key_point": "4.3",
+          "score": 5,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 5,
+      "cell": "w2",
+      "kind": "warmup",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "be-mat-trai-dat/dat-va-nuoc-tren-trai-dat",
+        "same_topic": true,
+        "lesson_n": 1
+      },
+      "misconception": null,
+      "question_en": "Does Earth have more land or more water?",
+      "answer_en": [
+        "More water"
+      ],
+      "labels_en": [
+        "More land",
+        "More water",
+        "About the same"
+      ],
+      "explanation_en": "Water covers most of Earth, mostly as oceans.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "5·w2",
+      "match": {
+        "key_point": "1.1",
+        "score": 4,
+        "shared": [
+          "earth",
+          "land",
+          "water"
+        ],
+        "candidates": [
+          {
+            "key_point": "1.1",
+            "score": 4
+          },
+          {
+            "key_point": "1.3",
+            "score": 3
+          },
+          {
+            "key_point": "1.2",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 1.1, 1.3",
+        "hint": {
+          "key_point": "1.1",
+          "score": 4,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 5,
+      "cell": "w3",
+      "kind": "warmup",
+      "format": "true_false",
+      "dok": 1,
+      "recall_from": {
+        "kind": "lesson",
+        "lesson": "be-mat-trai-dat/cac-chau-luc-va-dai-duong",
+        "same_topic": true,
+        "lesson_n": 2
+      },
+      "misconception": null,
+      "question_en": "Asia is one country.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Asia is the biggest continent, with many countries.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "5·w3",
+      "match": {
+        "key_point": null,
+        "score": 0,
+        "status": "unsure",
+        "reason": "không chung từ nào với ý chính",
+        "shared": [],
+        "candidates": [],
+        "hint": {
+          "key_point": "2.1",
+          "score": 2,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 5,
+      "cell": "play",
+      "kind": "play",
+      "format": "build_tray",
+      "dok": null,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Find three steps, from plates to a tsunami",
+      "answer_en": [
+        "Plates slip",
+        "Shaking",
+        "Tsunami",
+        "Not from plates"
+      ],
+      "labels_en": [
+        "Plates slip",
+        "Shaking",
+        "Tsunami",
+        "Not from plates",
+        "Rocks slip deep down",
+        "Waves from the wind",
+        "Water shakes in a glass",
+        "The sea floor slips",
+        "Heavy rain",
+        "A hanging lamp swings",
+        "A big wave from the sea floor",
+        "The sea pulls far back"
+      ],
+      "explanation_en": "",
+      "choice_count": 8,
+      "group_count": 4,
+      "cell_id": "5·play",
+      "match": {
+        "key_point": "5.2",
+        "score": 4,
+        "shared": [
+          "plat",
+          "slip",
+          "shak"
+        ],
+        "candidates": [
+          {
+            "key_point": "5.2",
+            "score": 4
+          },
+          {
+            "key_point": "5.3",
+            "score": 3
+          },
+          {
+            "key_point": "5.1",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 5.2, 5.3"
+      }
+    },
+    {
+      "lesson": 5,
+      "cell": "q1",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "What happens in an earthquake?",
+      "answer_en": [
+        "the ground shakes"
+      ],
+      "labels_en": [
+        "heavy rain",
+        "the ground shakes",
+        "lava comes out"
+      ],
+      "explanation_en": "Plates slip, and the shaking spreads through the ground.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "5·q1",
+      "match": {
+        "key_point": "5.2",
+        "score": 3,
+        "shared": [
+          "ground",
+          "shak"
+        ],
+        "candidates": [
+          {
+            "key_point": "5.2",
+            "score": 3
+          },
+          {
+            "key_point": "5.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 5.2, 5.3",
+        "hint": {
+          "key_point": "5.2",
+          "score": 5,
+          "sure": true
+        }
+      }
+    },
+    {
+      "lesson": 5,
+      "cell": "q2",
+      "kind": "quiz",
+      "format": "fill_blank_bank",
+      "dok": 1,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Pick the missing word Earth's crust is broken into giant {1}.",
+      "question_match_en": "Earth's crust is broken into giant {1}.",
+      "answer_en": [
+        "plates"
+      ],
+      "labels_en": [
+        "plates",
+        "waves",
+        "volcanoes"
+      ],
+      "explanation_en": "We live on these plates, and they move slowly.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "5·q2",
+      "match": {
+        "key_point": "5.1",
+        "score": 6,
+        "shared": [
+          "earth",
+          "crust",
+          "broken",
+          "giant",
+          "plat"
+        ],
+        "candidates": [
+          {
+            "key_point": "5.1",
+            "score": 6
+          },
+          {
+            "key_point": "5.2",
+            "score": 2
+          },
+          {
+            "key_point": "3.1",
+            "score": 2
+          }
+        ],
+        "status": "ok",
+        "reason": null
+      }
+    },
+    {
+      "lesson": 5,
+      "cell": "q3",
+      "kind": "quiz",
+      "format": "multi_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Which ones can start a tsunami?",
+      "answer_en": [
+        "the sea floor slips"
+      ],
+      "labels_en": [
+        "heavy rain",
+        "the sea floor slips",
+        "a big ship"
+      ],
+      "explanation_en": "Slipping plates push up all the water above them.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "5·q3",
+      "match": {
+        "key_point": "5.3",
+        "score": 3,
+        "shared": [
+          "sea",
+          "tsunami"
+        ],
+        "candidates": [
+          {
+            "key_point": "5.3",
+            "score": 3
+          },
+          {
+            "key_point": "5.2",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 5.3, 5.2",
+        "hint": {
+          "key_point": "5.2",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 5,
+      "cell": "q4",
+      "kind": "quiz",
+      "format": "fill_blank_bank",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "Pick the missing words Plates slip, and the ground {1}. Under the sea, this can make a {2}.",
+      "question_match_en": "Plates slip, and the ground {1}. Under the sea, this can make a {2}.",
+      "answer_en": [
+        "shakes",
+        "tsunami"
+      ],
+      "labels_en": [
+        "lava",
+        "shakes",
+        "erupts",
+        "tsunami"
+      ],
+      "explanation_en": "An earthquake under the sea can make giant waves.",
+      "choice_count": 4,
+      "group_count": null,
+      "cell_id": "5·q4",
+      "match": {
+        "key_point": "5.2",
+        "score": 5,
+        "shared": [
+          "plat",
+          "slip",
+          "ground",
+          "shak"
+        ],
+        "candidates": [
+          {
+            "key_point": "5.2",
+            "score": 5
+          },
+          {
+            "key_point": "5.3",
+            "score": 4
+          },
+          {
+            "key_point": "5.1",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "cách ý kế dưới 2 điểm: 5.2, 5.3",
+        "hint": {
+          "key_point": "5.2",
+          "score": 5,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 5,
+      "cell": "q5",
+      "kind": "quiz",
+      "format": "single_choice",
+      "dok": 2,
+      "recall_from": null,
+      "misconception": null,
+      "question_en": "In the avocado model, which part is like the plates?",
+      "answer_en": [
+        "the skin"
+      ],
+      "labels_en": [
+        "the flesh",
+        "the skin",
+        "the seed"
+      ],
+      "explanation_en": "The thin skin is like the crust, cut into plates.",
+      "choice_count": 3,
+      "group_count": null,
+      "cell_id": "5·q5",
+      "match": {
+        "key_point": "5.1",
+        "score": 2,
+        "shared": [
+          "plat"
+        ],
+        "candidates": [
+          {
+            "key_point": "5.1",
+            "score": 2
+          },
+          {
+            "key_point": "5.2",
+            "score": 2
+          },
+          {
+            "key_point": "1.2",
+            "score": 1
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "5.1",
+          "score": 3,
+          "sure": false
+        }
+      }
+    },
+    {
+      "lesson": 5,
+      "cell": "q6",
+      "kind": "quiz",
+      "format": "true_false",
+      "dok": 3,
+      "recall_from": null,
+      "misconception": "tsunami_from_wind",
+      "question_en": "Is Na right? A tsunami can start even when there is no wind.",
+      "question_match_en": "A tsunami can start even when there is no wind.",
+      "answer_en": [],
+      "labels_en": [],
+      "explanation_en": "Tsunamis start at the sea floor, with or without wind.",
+      "choice_count": 2,
+      "group_count": null,
+      "cell_id": "5·q6",
+      "match": {
+        "key_point": "5.3",
+        "score": 2,
+        "shared": [
+          "tsunami"
+        ],
+        "candidates": [
+          {
+            "key_point": "5.3",
+            "score": 2
+          }
+        ],
+        "status": "unsure",
+        "reason": "dưới 2 từ chung",
+        "hint": {
+          "key_point": "5.3",
+          "score": 3,
+          "sure": true
+        }
+      }
+    }
+  ],
+  "key_points": [
+    {
+      "id": "1.1",
+      "lesson": 1,
+      "index": 1,
+      "en": "Earth's surface has land and water.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [],
+      "maybe": [
+        "1·play",
+        "1·q1",
+        "1·q3",
+        "1·q4",
+        "1·q5",
+        "1·q6",
+        "2·w1",
+        "2·w2",
+        "3·w2",
+        "3·q2",
+        "3·q5",
+        "3·q6",
+        "4·w3",
+        "5·w2"
+      ]
+    },
+    {
+      "id": "1.2",
+      "lesson": 1,
+      "index": 2,
+      "en": "A globe is a small model of Earth.",
+      "asked": [
+        "1·q2"
+      ],
+      "asked_count": 1,
+      "max_dok": 1,
+      "play": [],
+      "maybe": [
+        "1·q6",
+        "2·w1",
+        "3·w2",
+        "5·w2",
+        "5·q5"
+      ]
+    },
+    {
+      "id": "1.3",
+      "lesson": 1,
+      "index": 3,
+      "en": "Water covers most of Earth's surface.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [],
+      "maybe": [
+        "1·play",
+        "1·q1",
+        "1·q4",
+        "1·q5",
+        "1·q6",
+        "2·w1",
+        "3·w2",
+        "4·w3",
+        "5·w2"
+      ]
+    },
+    {
+      "id": "2.1",
+      "lesson": 2,
+      "index": 1,
+      "en": "Continents are very big areas of land.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [],
+      "maybe": [
+        "2·play",
+        "2·q2",
+        "2·q6",
+        "4·w3",
+        "5·w3"
+      ]
+    },
+    {
+      "id": "2.2",
+      "lesson": 2,
+      "index": 2,
+      "en": "Oceans are very big areas of salty water.",
+      "asked": [
+        "2·q1",
+        "3·w1"
+      ],
+      "asked_count": 2,
+      "max_dok": 1,
+      "play": [],
+      "maybe": [
+        "2·play",
+        "2·q3",
+        "2·q5"
+      ]
+    },
+    {
+      "id": "2.3",
+      "lesson": 2,
+      "index": 3,
+      "en": "Earth has seven continents and five oceans.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [],
+      "maybe": [
+        "2·play",
+        "2·q2",
+        "2·q3"
+      ]
+    },
+    {
+      "id": "3.1",
+      "lesson": 3,
+      "index": 1,
+      "en": "We live on the crust, Earth's outside layer.",
+      "asked": [
+        "3·q1",
+        "4·w1"
+      ],
+      "asked_count": 2,
+      "max_dok": 1,
+      "play": [],
+      "maybe": [
+        "3·play",
+        "3·q2",
+        "3·q3",
+        "3·q4",
+        "3·q5",
+        "3·q6",
+        "4·w2"
+      ]
+    },
+    {
+      "id": "3.2",
+      "lesson": 3,
+      "index": 2,
+      "en": "Under the crust is the mantle, very hot rock.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [],
+      "maybe": [
+        "3·play",
+        "3·q3",
+        "3·q6",
+        "4·w2",
+        "4·play"
+      ]
+    },
+    {
+      "id": "3.3",
+      "lesson": 3,
+      "index": 3,
+      "en": "The core is in the middle and is the hottest.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [],
+      "maybe": [
+        "3·play",
+        "3·q2",
+        "3·q3",
+        "3·q4",
+        "3·q5"
+      ]
+    },
+    {
+      "id": "4.1",
+      "lesson": 4,
+      "index": 1,
+      "en": "Hot melted rock comes out of a volcano.",
+      "asked": [
+        "4·q1"
+      ],
+      "asked_count": 1,
+      "max_dok": 1,
+      "play": [],
+      "maybe": [
+        "4·play",
+        "4·q3",
+        "4·q4",
+        "4·q6",
+        "5·w1"
+      ]
+    },
+    {
+      "id": "4.2",
+      "lesson": 4,
+      "index": 2,
+      "en": "It is magma underground and lava outside.",
+      "asked": [
+        "4·q2"
+      ],
+      "asked_count": 1,
+      "max_dok": 1,
+      "play": [],
+      "maybe": [
+        "4·q3",
+        "4·q4",
+        "5·w1"
+      ]
+    },
+    {
+      "id": "4.3",
+      "lesson": 4,
+      "index": 3,
+      "en": "Lava cools into new rock and new land.",
+      "asked": [
+        "4·q5"
+      ],
+      "asked_count": 1,
+      "max_dok": 2,
+      "play": [],
+      "maybe": [
+        "4·play",
+        "4·q4",
+        "5·w1"
+      ]
+    },
+    {
+      "id": "5.1",
+      "lesson": 5,
+      "index": 1,
+      "en": "Earth's crust is broken into giant pieces called plates.",
+      "asked": [
+        "5·q2"
+      ],
+      "asked_count": 1,
+      "max_dok": 1,
+      "play": [],
+      "maybe": [
+        "5·play",
+        "5·q4",
+        "5·q5"
+      ]
+    },
+    {
+      "id": "5.2",
+      "lesson": 5,
+      "index": 2,
+      "en": "When plates slip suddenly, the ground shakes.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [],
+      "maybe": [
+        "5·play",
+        "5·q1",
+        "5·q3",
+        "5·q4",
+        "5·q5"
+      ]
+    },
+    {
+      "id": "5.3",
+      "lesson": 5,
+      "index": 3,
+      "en": "An earthquake under the sea can make a tsunami.",
+      "asked": [],
+      "asked_count": 0,
+      "max_dok": null,
+      "play": [],
+      "maybe": [
+        "5·play",
+        "5·q1",
+        "5·q3",
+        "5·q4",
+        "5·q6"
+      ]
+    }
+  ],
+  "core_words": [
+    {
+      "lesson": 1,
+      "key": "land",
+      "term": "land",
+      "tested_in": [],
+      "in_question": [
+        "q1",
+        "q3",
+        "q6"
+      ],
+      "reviewed_in": [
+        {
+          "lesson": 2,
+          "cell": "w1"
+        },
+        {
+          "lesson": 2,
+          "cell": "w2"
+        },
+        {
+          "lesson": 4,
+          "cell": "w3"
+        },
+        {
+          "lesson": 4,
+          "cell": "q5"
+        },
+        {
+          "lesson": 5,
+          "cell": "w2"
+        }
+      ],
+      "last_lesson": false
+    },
+    {
+      "lesson": 1,
+      "key": "surface",
+      "term": "surface",
+      "tested_in": [],
+      "in_question": [],
+      "reviewed_in": [
+        {
+          "lesson": 3,
+          "cell": "w2"
+        }
+      ],
+      "last_lesson": false
+    },
+    {
+      "lesson": 1,
+      "key": "globe",
+      "term": "globe",
+      "tested_in": [
+        "q2 (câu hỏi)"
+      ],
+      "in_question": [],
+      "reviewed_in": [
+        {
+          "lesson": 2,
+          "cell": "w1"
+        }
+      ],
+      "last_lesson": false
+    },
+    {
+      "lesson": 1,
+      "key": "model",
+      "term": "model",
+      "tested_in": [
+        "q2"
+      ],
+      "in_question": [],
+      "reviewed_in": [
+        {
+          "lesson": 3,
+          "cell": "w2"
+        },
+        {
+          "lesson": 5,
+          "cell": "q5"
+        }
+      ],
+      "last_lesson": false
+    },
+    {
+      "lesson": 2,
+      "key": "continent",
+      "term": "continent",
+      "tested_in": [
+        "q2 (câu hỏi)"
+      ],
+      "in_question": [],
+      "reviewed_in": [],
+      "last_lesson": false
+    },
+    {
+      "lesson": 2,
+      "key": "ocean",
+      "term": "ocean",
+      "tested_in": [
+        "q1",
+        "q3"
+      ],
+      "in_question": [],
+      "reviewed_in": [
+        {
+          "lesson": 3,
+          "cell": "w1"
+        },
+        {
+          "lesson": 3,
+          "cell": "q3"
+        }
+      ],
+      "last_lesson": false
+    },
+    {
+      "lesson": 2,
+      "key": "asia",
+      "term": "Asia",
+      "tested_in": [
+        "q2",
+        "q4"
+      ],
+      "in_question": [
+        "q6"
+      ],
+      "reviewed_in": [
+        {
+          "lesson": 5,
+          "cell": "w3"
+        }
+      ],
+      "last_lesson": false
+    },
+    {
+      "lesson": 2,
+      "key": "pacific_ocean",
+      "term": "Pacific Ocean",
+      "tested_in": [
+        "q3"
+      ],
+      "in_question": [],
+      "reviewed_in": [],
+      "last_lesson": false
+    },
+    {
+      "lesson": 3,
+      "key": "crust",
+      "term": "crust",
+      "tested_in": [
+        "q1"
+      ],
+      "in_question": [
+        "q3",
+        "q6"
+      ],
+      "reviewed_in": [
+        {
+          "lesson": 4,
+          "cell": "w1"
+        },
+        {
+          "lesson": 5,
+          "cell": "q2"
+        }
+      ],
+      "last_lesson": false
+    },
+    {
+      "lesson": 3,
+      "key": "mantle",
+      "term": "mantle",
+      "tested_in": [
+        "q3"
+      ],
+      "in_question": [],
+      "reviewed_in": [
+        {
+          "lesson": 4,
+          "cell": "w1"
+        },
+        {
+          "lesson": 4,
+          "cell": "w2"
+        }
+      ],
+      "last_lesson": false
+    },
+    {
+      "lesson": 3,
+      "key": "core",
+      "term": "core",
+      "tested_in": [
+        "q2",
+        "q3"
+      ],
+      "in_question": [
+        "q4",
+        "q5"
+      ],
+      "reviewed_in": [
+        {
+          "lesson": 4,
+          "cell": "w1"
+        }
+      ],
+      "last_lesson": false
+    },
+    {
+      "lesson": 3,
+      "key": "layer",
+      "term": "layer",
+      "tested_in": [],
+      "in_question": [
+        "q1"
+      ],
+      "reviewed_in": [
+        {
+          "lesson": 4,
+          "cell": "w1"
+        },
+        {
+          "lesson": 4,
+          "cell": "w2"
+        }
+      ],
+      "last_lesson": false
+    },
+    {
+      "lesson": 4,
+      "key": "volcano",
+      "term": "volcano",
+      "tested_in": [
+        "q4"
+      ],
+      "in_question": [
+        "q1",
+        "q3",
+        "q6"
+      ],
+      "reviewed_in": [
+        {
+          "lesson": 5,
+          "cell": "w1"
+        },
+        {
+          "lesson": 5,
+          "cell": "q2"
+        }
+      ],
+      "last_lesson": false
+    },
+    {
+      "lesson": 4,
+      "key": "magma",
+      "term": "magma",
+      "tested_in": [
+        "q2",
+        "q3"
+      ],
+      "in_question": [],
+      "reviewed_in": [
+        {
+          "lesson": 5,
+          "cell": "w1"
+        }
+      ],
+      "last_lesson": false
+    },
+    {
+      "lesson": 4,
+      "key": "lava",
+      "term": "lava",
+      "tested_in": [
+        "q2"
+      ],
+      "in_question": [
+        "q4",
+        "q5"
+      ],
+      "reviewed_in": [
+        {
+          "lesson": 5,
+          "cell": "w1"
+        },
+        {
+          "lesson": 5,
+          "cell": "q1"
+        },
+        {
+          "lesson": 5,
+          "cell": "q4"
+        }
+      ],
+      "last_lesson": false
+    },
+    {
+      "lesson": 4,
+      "key": "erupt",
+      "term": "erupt",
+      "tested_in": [],
+      "in_question": [
+        "q1",
+        "q3"
+      ],
+      "reviewed_in": [
+        {
+          "lesson": 5,
+          "cell": "q4"
+        }
+      ],
+      "last_lesson": false
+    },
+    {
+      "lesson": 5,
+      "key": "earthquake",
+      "term": "earthquake",
+      "tested_in": [],
+      "in_question": [
+        "q1"
+      ],
+      "reviewed_in": [],
+      "last_lesson": true
+    },
+    {
+      "lesson": 5,
+      "key": "tsunami",
+      "term": "tsunami",
+      "tested_in": [
+        "q4"
+      ],
+      "in_question": [
+        "q3",
+        "q6"
+      ],
+      "reviewed_in": [],
+      "last_lesson": true
+    },
+    {
+      "lesson": 5,
+      "key": "plate",
+      "term": "plate",
+      "tested_in": [
+        "q2"
+      ],
+      "in_question": [
+        "q4",
+        "q5"
+      ],
+      "reviewed_in": [],
+      "last_lesson": true
+    },
+    {
+      "lesson": 5,
+      "key": "shake",
+      "term": "shake",
+      "tested_in": [
+        "q1",
+        "q4"
+      ],
+      "in_question": [],
+      "reviewed_in": [],
+      "last_lesson": true
+    }
+  ],
+  "extra_words": [
+    {
+      "lesson": 1,
+      "key": "sea",
+      "term": "sea"
+    },
+    {
+      "lesson": 1,
+      "key": "island",
+      "term": "island"
+    },
+    {
+      "lesson": 1,
+      "key": "lake",
+      "term": "lake"
+    },
+    {
+      "lesson": 2,
+      "key": "antarctica",
+      "term": "Antarctica"
+    },
+    {
+      "lesson": 2,
+      "key": "east_sea",
+      "term": "East Sea"
+    },
+    {
+      "lesson": 2,
+      "key": "salty",
+      "term": "salty"
+    },
+    {
+      "lesson": 2,
+      "key": "country",
+      "term": "country"
+    },
+    {
+      "lesson": 3,
+      "key": "rock",
+      "term": "rock"
+    },
+    {
+      "lesson": 3,
+      "key": "centre",
+      "term": "centre"
+    },
+    {
+      "lesson": 3,
+      "key": "melt",
+      "term": "melt"
+    },
+    {
+      "lesson": 4,
+      "key": "crater",
+      "term": "crater"
+    },
+    {
+      "lesson": 4,
+      "key": "ash",
+      "term": "ash"
+    },
+    {
+      "lesson": 4,
+      "key": "extinct",
+      "term": "extinct"
+    },
+    {
+      "lesson": 5,
+      "key": "wave",
+      "term": "wave"
+    },
+    {
+      "lesson": 5,
+      "key": "sea_floor",
+      "term": "sea floor"
+    }
+  ],
+  "template": {
+    "lessons": [
+      {
+        "lesson": 1,
+        "quiz_formats": [
+          "single_choice",
+          "fill_blank_bank",
+          "multi_choice",
+          "single_choice",
+          "single_choice",
+          "true_false"
+        ],
+        "warmup_formats": [
+          "single_choice",
+          "true_false"
+        ],
+        "warmup_distinct": 2,
+        "play": "sort_into_groups",
+        "play_groups": 3,
+        "play_items": 4,
+        "q5_format": "single_choice",
+        "q5_choices": 3,
+        "tier": 1,
+        "tier_source": "estimated",
+        "tier_play": 1,
+        "tier_q5": 1
+      },
+      {
+        "lesson": 2,
+        "quiz_formats": [
+          "fill_blank_bank",
+          "single_choice",
+          "multi_choice",
+          "single_choice",
+          "single_choice",
+          "true_false"
+        ],
+        "warmup_formats": [
+          "single_choice",
+          "true_false"
+        ],
+        "warmup_distinct": 2,
+        "play": "build_tray",
+        "play_groups": 4,
+        "play_items": 8,
+        "q5_format": "single_choice",
+        "q5_choices": 3,
+        "tier": 1,
+        "tier_source": "estimated",
+        "tier_play": null,
+        "tier_q5": 1
+      },
+      {
+        "lesson": 3,
+        "quiz_formats": [
+          "single_choice",
+          "fill_blank_bank",
+          "multi_choice",
+          "single_choice",
+          "single_choice",
+          "true_false"
+        ],
+        "warmup_formats": [
+          "single_choice",
+          "fill_blank_bank"
+        ],
+        "warmup_distinct": 2,
+        "play": "build_tray",
+        "play_groups": 4,
+        "play_items": 7,
+        "q5_format": "single_choice",
+        "q5_choices": 3,
+        "tier": 1,
+        "tier_source": "estimated",
+        "tier_play": null,
+        "tier_q5": 1
+      },
+      {
+        "lesson": 4,
+        "quiz_formats": [
+          "single_choice",
+          "fill_blank_bank",
+          "single_choice",
+          "multi_choice",
+          "single_choice",
+          "true_false"
+        ],
+        "warmup_formats": [
+          "single_choice",
+          "true_false",
+          "true_false"
+        ],
+        "warmup_distinct": 2,
+        "play": "sort_into_groups",
+        "play_groups": 2,
+        "play_items": 7,
+        "q5_format": "single_choice",
+        "q5_choices": 3,
+        "tier": 1,
+        "tier_source": "estimated",
+        "tier_play": 1,
+        "tier_q5": 1
+      },
+      {
+        "lesson": 5,
+        "quiz_formats": [
+          "single_choice",
+          "fill_blank_bank",
+          "multi_choice",
+          "fill_blank_bank",
+          "single_choice",
+          "true_false"
+        ],
+        "warmup_formats": [
+          "single_choice",
+          "single_choice",
+          "true_false"
+        ],
+        "warmup_distinct": 2,
+        "play": "build_tray",
+        "play_groups": 4,
+        "play_items": 8,
+        "q5_format": "single_choice",
+        "q5_choices": 3,
+        "tier": 1,
+        "tier_source": "estimated",
+        "tier_play": null,
+        "tier_q5": 1
+      }
+    ],
+    "allowed_formats": [
+      "single_choice",
+      "multi_choice",
+      "true_false",
+      "fill_blank_bank",
+      "order_sequence",
+      "picture_bar_chart"
+    ],
+    "unused_formats": [
+      "order_sequence",
+      "picture_bar_chart"
+    ],
+    "same_sequence_pairs": [],
+    "play_types": [
+      "sort_into_groups",
+      "build_tray"
+    ],
+    "same_play_pairs": [
+      [
+        2,
+        3
+      ]
+    ],
+    "warmup_single_format_lessons": [],
+    "tier_source": "estimated",
+    "tier_drops": [],
+    "tier_trend": "phẳng"
+  },
+  "warnings": [
+    {
+      "code": "lp_unasked",
+      "key_point": "1.1",
+      "lesson": 1,
+      "message": "ý 1.1 không được câu nào hỏi (có thể: 1·play, 1·q1, 1·q3, 1·q4, 1·q5, 1·q6, 2·w1, 2·w2, 3·w2, 3·q2, 3·q5, 3·q6, 4·w3, 5·w2 [?]): \"Earth's surface has land and water.\""
+    },
+    {
+      "code": "lp_dok1_only",
+      "key_point": "1.2",
+      "lesson": 1,
+      "message": "ý 1.2 chỉ được hỏi ở DOK 1 (1·q2) (có thể thêm: 1·q6, 2·w1, 3·w2, 5·w2, 5·q5 [?])"
+    },
+    {
+      "code": "lp_unasked",
+      "key_point": "1.3",
+      "lesson": 1,
+      "message": "ý 1.3 không được câu nào hỏi (có thể: 1·play, 1·q1, 1·q4, 1·q5, 1·q6, 2·w1, 3·w2, 4·w3, 5·w2 [?]): \"Water covers most of Earth's surface.\""
+    },
+    {
+      "code": "lp_unasked",
+      "key_point": "2.1",
+      "lesson": 2,
+      "message": "ý 2.1 không được câu nào hỏi (có thể: 2·play, 2·q2, 2·q6, 4·w3, 5·w3 [?]): \"Continents are very big areas of land.\""
+    },
+    {
+      "code": "lp_dok1_only",
+      "key_point": "2.2",
+      "lesson": 2,
+      "message": "ý 2.2 chỉ được hỏi ở DOK 1 (2·q1, 3·w1) (có thể thêm: 2·play, 2·q3, 2·q5 [?])"
+    },
+    {
+      "code": "lp_unasked",
+      "key_point": "2.3",
+      "lesson": 2,
+      "message": "ý 2.3 không được câu nào hỏi (có thể: 2·play, 2·q2, 2·q3 [?]): \"Earth has seven continents and five oceans.\""
+    },
+    {
+      "code": "lp_dok1_only",
+      "key_point": "3.1",
+      "lesson": 3,
+      "message": "ý 3.1 chỉ được hỏi ở DOK 1 (3·q1, 4·w1) (có thể thêm: 3·play, 3·q2, 3·q3, 3·q4, 3·q5, 3·q6, 4·w2 [?])"
+    },
+    {
+      "code": "lp_unasked",
+      "key_point": "3.2",
+      "lesson": 3,
+      "message": "ý 3.2 không được câu nào hỏi (có thể: 3·play, 3·q3, 3·q6, 4·w2, 4·play [?]): \"Under the crust is the mantle, very hot rock.\""
+    },
+    {
+      "code": "lp_unasked",
+      "key_point": "3.3",
+      "lesson": 3,
+      "message": "ý 3.3 không được câu nào hỏi (có thể: 3·play, 3·q2, 3·q3, 3·q4, 3·q5 [?]): \"The core is in the middle and is the hottest.\""
+    },
+    {
+      "code": "lp_dok1_only",
+      "key_point": "4.1",
+      "lesson": 4,
+      "message": "ý 4.1 chỉ được hỏi ở DOK 1 (4·q1) (có thể thêm: 4·play, 4·q3, 4·q4, 4·q6, 5·w1 [?])"
+    },
+    {
+      "code": "lp_dok1_only",
+      "key_point": "4.2",
+      "lesson": 4,
+      "message": "ý 4.2 chỉ được hỏi ở DOK 1 (4·q2) (có thể thêm: 4·q3, 4·q4, 5·w1 [?])"
+    },
+    {
+      "code": "lp_dok1_only",
+      "key_point": "5.1",
+      "lesson": 5,
+      "message": "ý 5.1 chỉ được hỏi ở DOK 1 (5·q2) (có thể thêm: 5·play, 5·q4, 5·q5 [?])"
+    },
+    {
+      "code": "lp_unasked",
+      "key_point": "5.2",
+      "lesson": 5,
+      "message": "ý 5.2 không được câu nào hỏi (có thể: 5·play, 5·q1, 5·q3, 5·q4, 5·q5 [?]): \"When plates slip suddenly, the ground shakes.\""
+    },
+    {
+      "code": "lp_unasked",
+      "key_point": "5.3",
+      "lesson": 5,
+      "message": "ý 5.3 không được câu nào hỏi (có thể: 5·play, 5·q1, 5·q3, 5·q4, 5·q6 [?]): \"An earthquake under the sea can make a tsunami.\""
+    },
+    {
+      "code": "word_untested",
+      "lesson": 1,
+      "word": "land",
+      "message": "từ core \"land\" (bài 1) không được kiểm ở bài 1 (chỉ có trong câu hỏi q1, q3, q6)"
+    },
+    {
+      "code": "word_untested",
+      "lesson": 1,
+      "word": "surface",
+      "message": "từ core \"surface\" (bài 1) không được kiểm ở bài 1"
+    },
+    {
+      "code": "word_not_reviewed",
+      "lesson": 2,
+      "word": "continent",
+      "message": "từ core \"continent\" (bài 2) không được ôn ở bài sau"
+    },
+    {
+      "code": "word_not_reviewed",
+      "lesson": 2,
+      "word": "Pacific Ocean",
+      "message": "từ core \"Pacific Ocean\" (bài 2) không được ôn ở bài sau"
+    },
+    {
+      "code": "word_untested",
+      "lesson": 3,
+      "word": "layer",
+      "message": "từ core \"layer\" (bài 3) không được kiểm ở bài 3 (chỉ có trong câu hỏi q1)"
+    },
+    {
+      "code": "word_untested",
+      "lesson": 4,
+      "word": "erupt",
+      "message": "từ core \"erupt\" (bài 4) không được kiểm ở bài 4 (chỉ có trong câu hỏi q1, q3)"
+    },
+    {
+      "code": "word_untested",
+      "lesson": 5,
+      "word": "earthquake",
+      "message": "từ core \"earthquake\" (bài 5) không được kiểm ở bài 5 (chỉ có trong câu hỏi q1)"
+    },
+    {
+      "code": "topic_format_unused",
+      "message": "format cho phép chưa dùng ở Quiz cả chủ đề: order_sequence, picture_bar_chart (R3)"
+    },
+    {
+      "code": "topic_play_repeat",
+      "lesson": 3,
+      "message": "bài 2 và bài 3 cùng dạng Chơi build_tray (R2)"
+    },
+    {
+      "code": "play_legacy_tray",
+      "message": "3 bài Chơi còn là khay cũ (build_tray, chờ SK-079): bài 2, 3, 5"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 1,
+      "cell": "play",
+      "message": "1·play: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 1,
+      "cell": "q1",
+      "message": "1·q1: không chắc ý chính nào (cách ý kế dưới 2 điểm: 1.1, 1.3) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 1,
+      "cell": "q3",
+      "message": "1·q3: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 1,
+      "cell": "q4",
+      "message": "1·q4: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 1,
+      "cell": "q5",
+      "message": "1·q5: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 1,
+      "cell": "q6",
+      "message": "1·q6: không chắc ý chính nào (cách ý kế dưới 2 điểm: 1.1, 1.2) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 2,
+      "cell": "w1",
+      "message": "2·w1: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 2,
+      "cell": "w2",
+      "message": "2·w2: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 2,
+      "cell": "play",
+      "message": "2·play: không chắc ý chính nào (cách ý kế dưới 2 điểm: 2.3, 2.1) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 2,
+      "cell": "q2",
+      "message": "2·q2: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 2,
+      "cell": "q3",
+      "message": "2·q3: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 2,
+      "cell": "q4",
+      "message": "2·q4: không chắc ý chính nào (không chung từ nào với ý chính) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 2,
+      "cell": "q5",
+      "message": "2·q5: không chắc ý chính nào (không chung từ nào với ý chính) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 2,
+      "cell": "q6",
+      "message": "2·q6: không chắc ý chính nào (không chung từ nào với ý chính) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 3,
+      "cell": "w2",
+      "message": "3·w2: không chắc ý chính nào (hoà điểm: 1.1, 1.3) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 3,
+      "cell": "play",
+      "message": "3·play: không chắc ý chính nào (hoà điểm: 3.1, 3.2) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 3,
+      "cell": "q2",
+      "message": "3·q2: không chắc ý chính nào (cách ý kế dưới 2 điểm: 3.3, 3.1) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 3,
+      "cell": "q3",
+      "message": "3·q3: không chắc ý chính nào (cách ý kế dưới 2 điểm: 3.2, 3.1) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 3,
+      "cell": "q4",
+      "message": "3·q4: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 3,
+      "cell": "q5",
+      "message": "3·q5: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 3,
+      "cell": "q6",
+      "message": "3·q6: không chắc ý chính nào (hoà điểm: 3.1, 3.2) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 4,
+      "cell": "w2",
+      "message": "4·w2: không chắc ý chính nào (cách ý kế dưới 2 điểm: 3.2, 3.1) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 4,
+      "cell": "w3",
+      "message": "4·w3: không chắc ý chính nào (cách ý kế dưới 2 điểm: 1.1, 1.3) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 4,
+      "cell": "play",
+      "message": "4·play: không chắc ý chính nào (cách ý kế dưới 2 điểm: 4.1, 4.3) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 4,
+      "cell": "q3",
+      "message": "4·q3: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 4,
+      "cell": "q4",
+      "message": "4·q4: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 4,
+      "cell": "q6",
+      "message": "4·q6: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 5,
+      "cell": "w1",
+      "message": "5·w1: không chắc ý chính nào (cách ý kế dưới 2 điểm: 4.1, 4.2) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 5,
+      "cell": "w2",
+      "message": "5·w2: không chắc ý chính nào (cách ý kế dưới 2 điểm: 1.1, 1.3) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 5,
+      "cell": "w3",
+      "message": "5·w3: không chắc ý chính nào (không chung từ nào với ý chính) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 5,
+      "cell": "play",
+      "message": "5·play: không chắc ý chính nào (cách ý kế dưới 2 điểm: 5.2, 5.3) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 5,
+      "cell": "q1",
+      "message": "5·q1: không chắc ý chính nào (cách ý kế dưới 2 điểm: 5.2, 5.3) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 5,
+      "cell": "q3",
+      "message": "5·q3: không chắc ý chính nào (cách ý kế dưới 2 điểm: 5.3, 5.2) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 5,
+      "cell": "q4",
+      "message": "5·q4: không chắc ý chính nào (cách ý kế dưới 2 điểm: 5.2, 5.3) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 5,
+      "cell": "q5",
+      "message": "5·q5: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    },
+    {
+      "code": "match_unsure",
+      "lesson": 5,
+      "cell": "q6",
+      "message": "5·q6: không chắc ý chính nào (dưới 2 từ chung) [?]"
+    }
+  ],
+  "counts": {
+    "lessons": 5,
+    "key_points": 15,
+    "key_points_unasked": 8,
+    "key_points_dok1_only": 6,
+    "key_points_over_asked": 0,
+    "core_words": 20,
+    "core_untested": 5,
+    "core_untested_in_question": 4,
+    "core_not_reviewed": 2,
+    "same_sequence_pairs": 0,
+    "play_types": 2,
+    "same_play_pairs": 1,
+    "legacy_tray_lessons": 3,
+    "warmup_single_format_lessons": 0,
+    "tier_trend": "phẳng",
+    "unsure_cells": 36,
+    "cells": 47
+  }
+}
