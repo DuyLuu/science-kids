@@ -30,39 +30,6 @@ import Testing
     }
 }
 
-@Suite struct PlayDragTests {
-    @Test func payloadRoundTrip() {
-        let payload = PlayDragPayload(key: "tray_rice", source: .shelf)
-        #expect(payload.encoded == "shelf:tray_rice")
-        #expect(PlayDragPayload(encoded: payload.encoded) == payload)
-        #expect(PlayDragPayload(encoded: "tray:a:b") == PlayDragPayload(key: "a:b", source: .tray))
-        #expect(PlayDragPayload(encoded: "rice") == nil)
-        #expect(PlayDragPayload(encoded: "shelf:") == nil)
-        #expect(PlayDragPayload(encoded: "other:rice") == nil)
-    }
-
-    /// The drop zone is the tray grown by 16 pt.
-    @Test func dropZone() {
-        let tray = CGRect(x: 20, y: 200, width: 350, height: 120)
-        #expect(PlayDrop.at(CGPoint(x: 190, y: 260), trayFrame: tray) == .tray)
-        #expect(PlayDrop.at(CGPoint(x: 10, y: 190), trayFrame: tray) == .tray, "within 16 pt of the edge")
-        #expect(PlayDrop.at(CGPoint(x: 190, y: 340), trayFrame: tray) == .outside)
-        #expect(PlayDrop.at(CGPoint(x: 190, y: 600), trayFrame: tray) == .outside)
-    }
-
-    /// Shelf → tray adds; tray → outside removes; anything else slides back.
-    @Test func dropEffects() {
-        let shelf = PlayDragPayload(key: "k", source: .shelf)
-        let tray = PlayDragPayload(key: "k", source: .tray)
-        #expect(PlayDrop.tray.effect(of: shelf, onTray: false) == .add)
-        #expect(PlayDrop.tray.effect(of: shelf, onTray: true) == .none)
-        #expect(PlayDrop.outside.effect(of: shelf, onTray: false) == .none)
-        #expect(PlayDrop.outside.effect(of: tray, onTray: true) == .remove)
-        #expect(PlayDrop.tray.effect(of: tray, onTray: true) == .none, "dropped back on the tray: no change")
-        #expect(PlayDrop.outside.effect(of: tray, onTray: false) == .none)
-    }
-}
-
 @Suite struct PlayHintTests {
     @Test func firstTimeThenGone() {
         var hint = PlayHintState(firstTime: true)
@@ -135,78 +102,19 @@ import Testing
     }
 
     /// The hint lines come from the app's string catalog, both languages.
+    /// SK-078: only the baskets' hint is left (the tray's `explorer` / `discoverer` lines are gone).
     @Test func hintKeys() {
-        #expect(PlayHintText.key(.first, explorer: true) == "lesson.play.hint.first.explorer")
-        #expect(PlayHintText.key(.again, explorer: false) == "lesson.play.hint.again.discoverer")
+        #expect(SortAppLine.hintKey(.first) == "lesson.play.hint.first.sort")
+        #expect(SortAppLine.hintKey(.again) == "lesson.play.hint.again.sort")
+        // SK-079: the Discoverer baskets have their own two lines.
+        #expect(SortAppLine.hintKey(.first, discoverer: true) == "lesson.play.hint.first.sort_discoverer")
+        #expect(SortAppLine.hintKey(.again, discoverer: true) == "lesson.play.hint.again.sort_discoverer")
     }
 }
 
-/// The session side of drops and VoiceOver actions: the engine's tap, never a toggle by mistake.
+/// The session side of the Chơi hint (SK-078: the tray's drop tests went with the tray).
 @MainActor
-@Suite struct PlayTraySessionTests {
-    @Test func addRemoveAndFull() throws {
-        let harness = try SessionHarness()
-        defer { harness.cleanUp() }
-        let session = harness.session()
-        let tray = try #require(session.tray)
-        #expect(session.addToTray("tray_rice") == .added)
-        #expect(session.addToTray("tray_rice") == .unchanged, "already in: no change (the old tap would take it out)")
-        #expect(session.trayState?.tray == ["tray_rice"])
-        session.removeFromTray("tray_fish")
-        #expect(session.trayState?.tray == ["tray_rice"], "not in: no change")
-        session.removeFromTray("tray_rice")
-        #expect(session.trayState?.tray == [])
-        // Fill the tray, then one more: the tray stays, the engine says `full`.
-        let limitGroups = Set(tray.groups.filter { $0.role == .limit }.map(\.key))
-        let keys = tray.items.filter { !limitGroups.contains($0.group) }.map(\.key)
-        for key in keys.prefix(tray.capacity) { #expect(session.addToTray(key) == .added) }
-        let full = session.trayState?.tray
-        #expect(full?.count == tray.capacity)
-        if let extra = keys.dropFirst(tray.capacity).first {
-            #expect(session.addOutcome(extra) == .full)
-            #expect(session.addToTray(extra) == .full)
-            #expect(session.trayState?.tray == full)
-            #expect(session.trayState?.message == .full)
-        }
-    }
-
-    /// SK-072: a `limit` item never goes on the tray, before any room check, and is never ticked;
-    /// the flag is about the last tap only, and a tray that already succeeded stays `balanced`.
-    @Test func limitItemIsRefused() throws {
-        let harness = try SessionHarness()
-        defer { harness.cleanUp() }
-        let session = harness.session()
-        let tray = try #require(session.tray)
-        #expect(tray.successWhen == .allRequiredAndNoLimit)
-        #expect(session.addOutcome("tray_candy") == .refused)
-        #expect(session.trayState?.refused == false, "addOutcome only looks")
-        #expect(session.addToTray("tray_candy") == .refused)
-        #expect(session.trayState?.tray == [])
-        #expect(session.trayState?.refused == true)
-        #expect(session.trayState?.full == false)
-        #expect(session.trayState?.hasLimited == false, "nothing of the limit group is on the tray")
-        #expect(session.trayState?.message == .hasLimited)
-        #expect(session.trayMessage == tray.messages.hasLimited)
-        #expect(session.progress.tray == [])
-        #expect(session.addToTray("tray_candy") == .refused, "twice: still refused, tray unchanged")
-        #expect(session.trayState?.tray == [])
-        #expect(session.addToTray("tray_rice") == .added)
-        #expect(session.trayState?.refused == false)
-        // Fill to the tray's capacity and success, then try the limit item again.
-        for key in ["tray_fish", "tray_greens"] { session.addToTray(key) }
-        #expect(session.trayState?.success == true)
-        #expect(session.addToTray("tray_soda") == .refused)
-        #expect(session.trayState?.success == true)
-        #expect(session.trayState?.refused == true)
-        #expect(session.trayState?.message == .balanced, "T2: the tray's message stays balanced")
-        #expect(session.trayState?.tray == ["tray_rice", "tray_fish", "tray_greens"])
-        // The voice for the refused item is always `has_limited`, after its name.
-        let soda = try #require(tray.items.first { $0.key == "tray_soda" })
-        #expect(session.trayRefusedUtterance(soda).id == "play.refused.tray_soda")
-        #expect(session.trayRefusedUtterance(soda).clips
-                == session.utterance("x", soda.label, tray.messages.hasLimited).clips)
-    }
-
+@Suite struct PlayHintSessionTests {
     /// The hint flag goes in the attempts' folder, per child.
     @Test func hintFlagPerChild() throws {
         let harness = try SessionHarness()

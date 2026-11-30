@@ -48,7 +48,7 @@ import Testing
         let url = Fixtures.root.appendingPathComponent("variants/play-sort-into-groups.json")
         let lesson = try ContentDecoder().decodeLesson(from: Data(contentsOf: url))
         guard case .sortIntoGroups(let sort) = lesson.play else {
-            Issue.record("play decoded as \(lesson.play.type)")
+            Issue.record("play decoded as \(lesson.play?.type ?? "no play")")
             return
         }
         #expect(lesson.skipped.isEmpty)
@@ -59,8 +59,9 @@ import Testing
         #expect(Set(sort.items.map(\.group)).isSubset(of: Set(sort.groups.map(\.key))))
     }
 
-    /// The tray still decodes as a tray; an unknown play type is still `.unknown`.
-    @Test func otherPlayTypesUnchanged() throws {
+    /// SK-078: the tray is gone, so a play type this build does not know (here `hotspot_image`)
+    /// decodes as `.unknown` and the lesson has no Chơi step.
+    @Test func unknownPlayTypeDecodesAsUnknown() throws {
         let unknown = try JSONDecoder().decode(PlayBlock.self, from: Data(#"{"type": "hotspot_image", "key": "x"}"#.utf8))
         #expect(unknown.isUnknown)
     }

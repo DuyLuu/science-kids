@@ -114,10 +114,8 @@ final class SyncUITests: XCTestCase {
         // SK-035 tester #1: the fixture lesson through its topic, not the Home card.
         fixture.open(in: app)
         for question in fixture.warmup { answer(question, check: false, in: app) }
-        A2Lesson.learn(app)
-        for food in fixture.balancedTray { PlayDrag.pick(app, food) }
-        tap(app, "lesson.play.done")
-        A2Lesson.waitQuiz(app)
+        // Học, then the baskets when the sample lesson has them (29/11 pack, SK-079), to the quiz.
+        A2Lesson.learnThroughPlay(app, cards: fixture.sortCards, slug: "sample lesson")
         for question in fixture.quiz { answer(question, check: true, in: app) }
         A2Lesson.throughRecap(app)
         return element(app, "lesson.reward.stars").label

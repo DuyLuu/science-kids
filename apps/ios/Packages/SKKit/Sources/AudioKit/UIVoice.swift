@@ -12,6 +12,9 @@ public struct UIVoiceCatalog: Sendable, Equatable {
     public struct Clip: Sendable, Equatable {
         public let sha256: String
         public let url: URL
+        /// The words the clip was made from (`text` of the manifest, = `strings.json`), when
+        /// the manifest has them.
+        public var text: String? = nil
     }
 
     /// key → language (`en`, `vi`) → clip.
@@ -38,6 +41,7 @@ public struct UIVoiceCatalog: Sendable, Equatable {
             struct Entry: Decodable {
                 let file: String
                 let sha256: String
+                let text: String?
             }
             let clips: [String: [String: Entry]]
         }
@@ -52,7 +56,7 @@ public struct UIVoiceCatalog: Sendable, Equatable {
             for (language, entry) in languages {
                 let url = folder.appendingPathComponent(entry.file)
                 guard FileManager.default.fileExists(atPath: url.path) else { continue }
-                clips[key, default: [:]][language] = Clip(sha256: entry.sha256.lowercased(), url: url)
+                clips[key, default: [:]][language] = Clip(sha256: entry.sha256.lowercased(), url: url, text: entry.text)
             }
         }
         self.clips = clips
@@ -61,6 +65,15 @@ public struct UIVoiceCatalog: Sendable, Equatable {
     /// sha256 of the clip of `key` in `language`, `nil` when there is none.
     public func hash(for key: String, language: String) -> String? {
         clips[key]?[language]?.sha256
+    }
+
+    /// sha256 of the clip of `key` in `language` only when it says `text` (the words the screen
+    /// prints). SK-071 step 2: a line whose words changed in the app before its clip was made
+    /// again stays silent instead of saying the old words.
+    public func hash(for key: String, language: String, saying text: String) -> String? {
+        guard let clip = clips[key]?[language] else { return nil }
+        if let said = clip.text, said != text { return nil }
+        return clip.sha256
     }
 
     func url(forHash hash: String) -> URL? {

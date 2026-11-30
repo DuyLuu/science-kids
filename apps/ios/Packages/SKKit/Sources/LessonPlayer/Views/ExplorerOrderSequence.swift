@@ -22,6 +22,9 @@ import SwiftUI
 ///   places show the right order on vàng hoè nhạt.
 /// - VoiceOver: every card and place is a button ("Place 2: chick", "Place 3, empty"); a locked
 ///   place says so and has no hint.
+/// - SK-084 (Explorer): the hint goes to the card for the next empty place (`ExplorerOrderBoard.
+///   hintedCard`): bậc 1 after a wrong try; out of tries, bậc 2 on the first place the last try
+///   had wrong (it now shows the right card), and a tap on that place goes on.
 struct ExplorerOrderSequence: View {
     let order: QuizItem.OrderSequence
     /// The cards in the bank's order (shuffled per attempt).
@@ -31,18 +34,26 @@ struct ExplorerOrderSequence: View {
     /// Set while the name of the last card is read: the places show the try, not the result yet.
     let naming: String?
     let mode: LanguageMode
+    /// SK-084: the hint level of the question (`.off` for Discoverer).
+    let hint: ChoiceHintLevel
     let onPlace: (String) -> Void
     let onComplete: ([String]) -> Void
+    /// SK-084: out of tries, the hinted place tapped.
+    let onGoOn: () -> Void
 
     @State private var slots: [String?]
     /// Cards that came back to the bank after a wrong try: they slide in instead of laying.
     @State private var returned: Set<String> = []
+    /// SK-084 bậc 1 runs once per question (PM 29/11): the card for the next empty place when
+    /// the level turned soft; placing cards after that does not light the next one.
+    @State private var softCard: String?
     @Environment(\.layoutMetrics) private var metrics
     @Environment(\.ageGroup) private var ageGroup
 
     init(
         order: QuizItem.OrderSequence, cards: [QuizItem.OrderSequence.SequenceItem], status: QuestionStatus, tried: [Try],
-        naming: String?, mode: LanguageMode, onPlace: @escaping (String) -> Void, onComplete: @escaping ([String]) -> Void
+        naming: String?, mode: LanguageMode, hint: ChoiceHintLevel = .off, onPlace: @escaping (String) -> Void,
+        onComplete: @escaping ([String]) -> Void, onGoOn: @escaping () -> Void = {}
     ) {
         self.order = order
         self.cards = cards
@@ -50,8 +61,10 @@ struct ExplorerOrderSequence: View {
         self.tried = tried
         self.naming = naming
         self.mode = mode
+        self.hint = hint
         self.onPlace = onPlace
         self.onComplete = onComplete
+        self.onGoOn = onGoOn
         // A lesson reopened on a retry keeps the locked cards in their places.
         _slots = State(initialValue: ExplorerOrderBoard.draft(answer: order.answer, locked: ExplorerOrderBoard.locked(answer: order.answer, status: status)))
     }
@@ -92,6 +105,9 @@ struct ExplorerOrderSequence: View {
         }
         .padding(.trailing, metrics.gridTrailingInset)
         .padding(.bottom, Tokens.Space.s6)
+        .onChange(of: hint, initial: true) { _, now in
+            softCard = now == .soft ? ExplorerOrderBoard.hintedCard(answer: order.answer, slots: slots) : nil
+        }
         // A wrong try with a try left: the cards in their right place stay, the others go back.
         .onChange(of: tried.count) {
             let next = ExplorerOrderBoard.draft(answer: order.answer, locked: ExplorerOrderBoard.locked(answer: order.answer, status: status))
@@ -149,15 +165,23 @@ struct ExplorerOrderSequence: View {
         .accessibilityLabel(Text("lesson.explorer.order.places"))
     }
 
+    /// SK-084: out of tries, the place that carries the strong hint.
+    private var hintedPlace: Int? {
+        guard hint == .strong else { return nil }
+        return ExplorerOrderBoard.firstWrongPlace(answer: order.answer, lastTry: lastTry)
+    }
+
     @ViewBuilder private func place(index: Int, key: String?) -> some View {
         if let key, let item = item(key) {
             let isLocked = locked.contains(index)
+            let placeHint: ChoiceHintLevel = hintedPlace == index ? .strong : .off
             Button {
+                if placeHint == .strong { onGoOn(); return }
                 guard isEditing, !isLocked else { return }
                 slots[index] = nil
             } label: {
                 ExplorerCardFace(look: isLocked ? .right : (isEditing || rowRight ? .idle : look), showsRetry: false, height: layout.place,
-                                 showsSeal: false) {
+                                 showsSeal: false, hint: placeHint) {
                     ContentPicture(asset: item.image?.asset, color: nil, size: layout.place - 2 * Tokens.Space.s6, box: .fillWidth, accessibilityLabel: nil)
                         .frame(maxWidth: max(layout.place - 2 * Tokens.Space.s6, 0))
                         .clipShape(RoundedRectangle(cornerRadius: max(radius - Tokens.Space.s6, Tokens.Radius.tag), style: .continuous))
@@ -173,12 +197,14 @@ struct ExplorerOrderSequence: View {
                 }
             }
             .buttonStyle(.paperPress)
-            .allowsHitTesting(isEditing && !isLocked)
+            .choiceHint(placeHint, hand: .fitted)
+            .allowsHitTesting((isEditing && !isLocked) || placeHint == .strong)
             .modifier(OrderDrag(key: key, enabled: isEditing && !isLocked) { dragPreview(item) })
             .dropDestination(for: String.self) { keys, _ in isLocked ? false : drop(keys, at: index) }
             .accessibilityLabel(Text("lesson.explorer.order.place_filled \(index + 1) \(mode.sentence(item.label))"))
             .accessibilityValue(placeValue(locked: isLocked))
-            .accessibilityHint(isEditing && !isLocked ? Text("lesson.explorer.order.take_out") : Text(verbatim: ""))
+            .accessibilityHint(placeHint == .strong ? ChoiceHintLook.accessibilityHint(placeHint)
+                : (isEditing && !isLocked ? Text("lesson.explorer.order.take_out") : Text(verbatim: "")))
             .accessibilityIdentifier("lesson.order.place.\(index + 1)")
             .motion(Tokens.Motion.Preset.pop)
         } else {
@@ -231,6 +257,8 @@ struct ExplorerOrderSequence: View {
 
     private var pool: some View {
         let placed = Set(slots.compactMap { $0 })
+        // SK-084 bậc 1: the card for the next empty place, taken once when the level turned soft.
+        let hinted = hint == .soft ? softCard : nil
         return HStack(alignment: .top, spacing: Tokens.Space.s12) {
             ForEach(Array(cards.enumerated()), id: \.element.key) { offset, item in
                 Group {
@@ -242,10 +270,11 @@ struct ExplorerOrderSequence: View {
                             .frame(height: cardHeight)
                             .accessibilityHidden(true)
                     } else {
+                        let cardHint: ChoiceHintLevel = hinted == item.key ? .soft : .off
                         let card = Button {
                             placeNext(item.key)
                         } label: {
-                            ExplorerCardFace(look: .idle, showsRetry: false, height: cardHeight) {
+                            ExplorerCardFace(look: .idle, showsRetry: false, height: cardHeight, hint: cardHint) {
                                 ContentPicture(asset: item.image?.asset, color: nil, size: cardHeight - 2 * Tokens.Space.s6, box: .fillWidth, accessibilityLabel: nil)
                                     // Never wider than the cell (a stand-in picture has a fixed size).
                                     .frame(maxWidth: max(cardWidth - 2 * Tokens.Space.s6, 0))
@@ -254,6 +283,7 @@ struct ExplorerOrderSequence: View {
                             }
                         }
                         .buttonStyle(.paperPress)
+                        .choiceHint(cardHint, hand: .none)
                         .draggable(item.key) { dragPreview(item) }
                         .accessibilityLabel(Text(verbatim: mode.sentence(item.label)))
                         .accessibilityHint(Text("lesson.explorer.order.put_hint"))
@@ -436,6 +466,18 @@ enum ExplorerOrderBoard {
             if correct, let lastTry { return lastTry }
             return answer
         }
+    }
+
+    /// SK-084: the card that belongs in the first empty place (the hint of bậc 1), if any.
+    static func hintedCard(answer: [String], slots: [String?]) -> String? {
+        guard let free = slots.firstIndex(where: { $0 == nil }), answer.indices.contains(free) else { return nil }
+        return answer[free]
+    }
+
+    /// SK-084: out of tries, the first place the last try had wrong (bậc 2 goes there).
+    static func firstWrongPlace(answer: [String], lastTry: [String]?) -> Int? {
+        guard let lastTry else { return answer.isEmpty ? nil : 0 }
+        return answer.indices.first { !lastTry.indices.contains($0) || lastTry[$0] != answer[$0] }
     }
 
     static func look(status: QuestionStatus, naming: Bool) -> ExplorerCardLook {

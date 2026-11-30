@@ -1,0 +1,1129 @@
+import AudioKit
+import ContentModel
+import DesignSystem
+import LessonEngine
+import Profiles
+import SwiftUI
+import os
+
+/// Chơi · xếp vào giỏ, **từng giỏ một** (SK-071 step 2, Duy 28/11; designer 28–29/11
+/// `Explorer-Play-OneBasket`, spec "Spec màn một giỏ mở"). Used when the age group's rules say
+/// `play_mode: one_group_at_a_time` (Explorer); every basket at once stays on `SortStep`.
+///
+/// One basket is open, big in the middle with its photo and name; the baskets done sit small on
+/// the left with a lid and a seal, the baskets waiting small on the right, faded; each has a slip
+/// `n/N`. A tap on a card is the whole answer, a yes/no ("is this a bird?"): it belongs to the
+/// open basket → it flies in and the voice says its name; it does not → it hops towards the
+/// basket and back, the cell shows the folded corner, the mascot reads the card's `feedback`.
+/// The basket full → a lid falls, a seal, "Basket done! Great job!", then the next basket opens
+/// (the last basket: `messages.done` and the arrow to the quiz). No Done button.
+///
+/// Two wrong taps in the open basket (`max_tries`, T7) → every card of that basket still on the
+/// shelf lights (vàng hoè, lifted, one bounce). A drag onto the open basket is a tap; onto a
+/// small basket or outside, the card slides home, nothing said, not a mistake (SK-073 rules).
+/// A tap on the open basket says its name, `pick_group`, then the cards in it.
+///
+/// The engine (`LessonSession.sortMove`, `.pick`) decides every move; this screen shows it.
+/// Reduce Motion: no fly, hop, lid fall, bounce or slide; the states show at once.
+struct OneBasketSortStep<Header: View>: View {
+    let session: LessonSession
+    let sort: SortIntoGroups
+    @ViewBuilder let header: Header
+    @Environment(\.layoutMetrics) private var metrics
+    @Environment(\.speechPlayer) private var speech
+    @ReducedMotion private var reduced
+
+    /// The full basket kept big while it closes (the engine has already opened the next one,
+    /// or finished): set in the same turn as the move, so no frame shows the next basket early.
+    @State private var heldOpen: String?
+    /// The basket whose lid is down (closing, before the next opens).
+    @State private var closing: String?
+    @State private var height: CGFloat?
+    @State private var cellFrames: [String: CGRect] = [:]
+    @State private var openFrame: CGRect?
+    @State private var flying: Flying?
+    @State private var drag: Flying?
+    @State private var refusedKey: String?
+    @State private var refusedCount = 0
+    /// The card hopping towards the basket (wrong), and how many hops so far (the trigger).
+    @State private var hops: [String: Int] = [:]
+    @State private var newCard: String?
+    @State private var newCardCount = 0
+    @State private var litBounces = 0
+    @State private var hint: PlayHintState.Line?
+    @State private var hintChecked = false
+    @State private var reminded = false
+    @State private var idleGeneration = 0
+    @State private var gate = PlayTouchGate()
+    @State private var touchOpen = true
+    @State private var touchGeneration = 0
+    @GestureState private var movedTouch = false
+    @AccessibilityFocusState private var openFocused: Bool
+
+    private static var log: Logger { Logger(subsystem: "vn.sciencekids.app", category: "lesson") }
+    private static var now: TimeInterval { ProcessInfo.processInfo.systemUptime }
+    /// Content-editor §3: the reminder plays when the open basket got no card for this long.
+    static var reminderDelay: Duration { .seconds(10) }
+
+    private var mode: LanguageMode { session.languageMode }
+    private var showsSecond: Bool { session.isExplorer && session.showsSecondLanguage }
+    private var state: SortState? { session.sortState }
+    private var placed: [SortPlacement] { state?.placed ?? [] }
+    private var layout: OneBasketLayout {
+        OneBasketLayout.of(height: height, itemCount: session.sortShelfItems.count, isRegular: metrics.isRegular)
+    }
+    /// The basket drawn big: the engine's open basket, except while a full one closes.
+    private var shownOpen: String? { heldOpen ?? state?.currentGroup }
+    /// Every basket closed and the last lid down: the done row and the arrow.
+    private var showsDone: Bool { state?.done == true && heldOpen == nil }
+
+    private var groupIndex: [String: Int] {
+        Dictionary(uniqueKeysWithValues: sort.groups.enumerated().map { ($0.element.key, $0.offset) })
+    }
+
+    private var mood: ExplorerMood {
+        switch state?.message {
+        case .placed?, .groupDone?, .done?: .happy
+        case .wrong?: .think
+        default: .talk
+        }
+    }
+
+    var body: some View {
+        PaperFrame {
+            VStack(alignment: .leading, spacing: OneBasketLayout.gap) {
+                header
+                    .frame(height: OneBasketLayout.header)
+                    .allowsHitTesting(touchOpen)
+                    .reveal(order: 0)
+                messageRow.allowsHitTesting(touchOpen).reveal(order: 1)
+                stage.reveal(order: 2)
+                if showsDone {
+                    doneArrow
+                } else {
+                    shelf
+                }
+            }
+            // minHeight 0: the frame is the page's height even when the content is taller (else
+            // it would grow with the content and the sizes would never shrink to fit).
+            .frame(minHeight: 0, maxHeight: .infinity, alignment: .top)
+            .onGeometryChange(for: CGFloat.self) { $0.size.height } action: { height = $0 }
+            .coordinateSpace(.named(PlayDragMetrics.space))
+            .overlay(alignment: .topLeading) { floating }
+            .overlay(alignment: .topLeading) { hintHand }
+        }
+        .sensoryFeedback(.impact(weight: .light), trigger: drag?.key)
+        .onChange(of: movedTouch) { _, moved in
+            if moved { gate.fingerMoved(at: Self.now) } else { gate.fingerUp(at: Self.now) }
+            // A drag the system cancelled never calls `onEnded`: end it here (SortStep does the
+            // same with its `pressing` state), so the touches never stay locked.
+            if !moved, let key = drag?.key {
+                Task { @MainActor in
+                    try? await Task.sleep(for: .milliseconds(80))
+                    if drag?.key == key, drag?.ending == false { endDrag(key) }
+                }
+            }
+        }
+        .onChange(of: session.sortLitCards.isEmpty) { _, empty in
+            if !empty, !reduced { litBounces += 1 }
+        }
+        .onAppear(perform: appear)
+        .onDisappear { idleGeneration += 1 }
+        #if DEBUG
+        .overlay(alignment: .topLeading) {
+            if PlayProbe.isOn {
+                PlayProbe(dragMode: .immediate, detail: "one basket", hand: hint.flatMap { _ in handPoint == nil ? nil : "tap" },
+                          sortLit: session.sortLitCards.isEmpty ? nil : session.sortLitCards.sorted().joined(separator: ","),
+                          sortRefused: refusedCount > 0 ? "\(refusedCount)" : nil)
+                OneBasketProbe(open: shownOpen, engineOpen: state?.currentGroup, closing: closing, done: showsDone)
+            }
+        }
+        #endif
+    }
+
+    private func appear() {
+        guard !hintChecked else { return }
+        hintChecked = true
+        armReminder()
+        guard !showsDone, session.playHintFirstTime else { return }
+        hint = .first
+        session.markPlayHintSeen()
+        let hintVoice = hintUtterance(.first)
+        let opening = session.autoplayUtterance(for: .play)
+        guard !hintVoice.isEmpty else { return }
+        speech?.autoplay(Utterance(id: "play.hint.opening", clips: hintVoice.clips + (opening?.clips ?? [])))
+    }
+
+    // MARK: Message row (designer §1: mascot 88, the bubble a replay button, 122 high)
+
+    private var line: LessonSession.SortLine? {
+        if let hint { return .line(SortAppLine.spoken(SortAppLine.hintKey(hint))) }
+        // While a full basket closes, the praise stays (the engine already opened the next).
+        if closing != nil, case .groupDone? = state?.message { return .line(SortAppLine.groupDone()) }
+        return session.sortOneBasketLine
+    }
+
+    private var lineUtterance: Utterance {
+        switch line {
+        case .pickGroup(let group)?: session.sortPickGroupUtterance(group)
+        case .line(let spoken)?: session.utterance("play.message", spoken)
+        case nil: Utterance(id: "play.message", clips: [])
+        }
+    }
+
+    private var messageRow: some View {
+        HStack(alignment: .bottom, spacing: Tokens.Space.s6) {
+            Image(mood.imageName, bundle: .main)
+                .resizable()
+                .scaledToFit()
+                .frame(width: OneBasketLayout.mascot, height: OneBasketLayout.mascot)
+                .paperDropShadow(Tokens.Shadow.dropTag)
+                .accessibilityHidden(true)
+            Button {
+                speech?.play(lineUtterance)
+            } label: {
+                bubbleText
+                    .padding(EdgeInsets(top: 10, leading: 14, bottom: 10, trailing: 30))
+                    .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .leading)
+                    .paperSurface(Tokens.Role.surfacePaper, shadow: Tokens.Shadow.paper2, in: UnevenRoundedRectangle(
+                        topLeadingRadius: OneBasketMetrics.bubbleRadius, bottomLeadingRadius: OneBasketMetrics.bubbleTailRadius,
+                        bottomTrailingRadius: OneBasketMetrics.bubbleRadius, topTrailingRadius: OneBasketMetrics.bubbleRadius, style: .continuous
+                    ))
+                    .overlay(alignment: .topTrailing) { speakerBadge }
+            }
+            .buttonStyle(.paperPress)
+            .disabled(lineUtterance.isEmpty)
+            .accessibilityLabel(Text(verbatim: bubbleAccessibility))
+            .accessibilityAddTraits(.startsMediaSession)
+            .accessibilityIdentifier(hint == nil ? "lesson.play.message" : "lesson.play.hint")
+        }
+        .frame(height: layout.messageRow)
+    }
+
+    @ViewBuilder private var bubbleText: some View {
+        switch line {
+        case .pickGroup(let group)?:
+            bubbleLines(SortAppLine.pickGroup(), name: group)
+        case .line(let spoken)?:
+            bubbleLines(spoken)
+        case nil:
+            EmptyView()
+        }
+    }
+
+    /// The bubble's lines: EN 18 bold (up to 3 lines), VI 14 under it in "Cả hai". With `name`
+    /// (the open basket), the name stands first on a slip in the basket's colour, in the same
+    /// flow as the line (canvas: inline slip), and the VI line starts with the VI name.
+    private func bubbleLines(_ spoken: Spoken, name group: SortGroup? = nil) -> some View {
+        VStack(alignment: .leading, spacing: Tokens.Space.s2) {
+            Text(firstLine(spoken, name: group))
+                .typography(OneBasketMetrics.firstLine)
+                .foregroundStyle(Tokens.Role.textPrimary)
+                .lineLimit(3)
+                .minimumScaleFactor(PlayLayout.minimumScale)
+                .layoutPriority(1)
+            if showsSecond {
+                Text(verbatim: [group.map { "\(mode.secondSentence($0.label))." }, mode.secondSentence(spoken)].compactMap { $0 }.joined(separator: " "))
+                    .typography(OneBasketMetrics.secondLine)
+                    .foregroundStyle(Tokens.Role.textSecondary)
+                    .lineLimit(3)
+                    .minimumScaleFactor(PlayLayout.minimumScale)
+            }
+        }
+        .multilineTextAlignment(.leading)
+    }
+
+    private func firstLine(_ spoken: Spoken, name group: SortGroup?) -> AttributedString {
+        var line = AttributedString(mode.sentence(spoken))
+        guard let group else { return line }
+        var slip = AttributedString("\u{2009}\(mode.sentence(group.label))\u{2009}")
+        slip.font = SKFont.font(OneBasketMetrics.chip)
+        slip.foregroundColor = group.color.textColor
+        slip.backgroundColor = group.color.color
+        line = slip + AttributedString(" ") + line
+        return line
+    }
+
+    private var bubbleAccessibility: String {
+        switch line {
+        case .pickGroup(let group)?: "\(mode.sentence(group.label)). \(mode.sentence(SortAppLine.pickGroup()))"
+        case .line(let spoken)?: mode.sentence(spoken)
+        case nil: ""
+        }
+    }
+
+    private var speakerBadge: some View {
+        let speaking = speech?.speaking != nil
+        return ZStack {
+            Circle()
+                .fill(speaking ? Tokens.Role.stateCurrent : Tokens.Palette.giDong)
+                .paperDropShadow(Tokens.Shadow.paper2)
+            PaperIconView(.speaker, size: OneBasketMetrics.badgeGlyph, color: speaking ? Tokens.Role.textPrimary : Tokens.Role.textOnAccent)
+        }
+        .frame(width: OneBasketMetrics.badge, height: OneBasketMetrics.badge)
+        .offset(x: OneBasketMetrics.badgeOffset.width, y: OneBasketMetrics.badgeOffset.height)
+        .accessibilityHidden(true)
+    }
+
+    private func hintUtterance(_ line: PlayHintState.Line) -> Utterance {
+        let key = SortAppLine.hintKey(line)
+        return session.utterance("play.hint.\(key)", SortAppLine.spoken(key))
+    }
+
+    /// Content-editor §3: the hand taps a card of the open basket (never one of another basket:
+    /// that would teach a wrong tap); it only shows, it never sorts.
+    @ViewBuilder private var hintHand: some View {
+        if hint != nil, let point = handPoint {
+            PlayHintHand(from: point, to: point, drags: false, reduced: reduced) {
+                hint = nil
+            }
+            .id(hint)
+            .allowsHitTesting(false)
+            .accessibilityHidden(true)
+        }
+    }
+
+    private var handPoint: CGPoint? {
+        guard let open = state?.currentGroup,
+              let card = session.sortShelfItems.first(where: { $0.group == open && !isPlaced($0.key) }),
+              let frame = cellFrames[card.key] else { return nil }
+        return CGPoint(x: frame.midX, y: frame.midY)
+    }
+
+    /// The reminder (`hint.again.sort`) once per visit, when the open basket got no card for
+    /// `reminderDelay` and the child did not touch the screen meanwhile.
+    private func armReminder() {
+        idleGeneration += 1
+        let generation = idleGeneration
+        guard !reminded, session.playRemindersOn else { return }
+        Task { @MainActor in
+            try? await Task.sleep(for: Self.reminderDelay)
+            guard idleGeneration == generation, !reminded, !showsDone, closing == nil, flying == nil, drag == nil else { return }
+            reminded = true
+            hint = .again
+            speech?.play(hintUtterance(.again))
+        }
+    }
+
+    // MARK: Baskets (designer §1, §2)
+
+    private enum Role: Equatable {
+        case open, done, waiting, finished
+    }
+
+    private func role(of index: Int) -> Role {
+        if showsDone { return .finished }
+        guard let open = shownOpen.flatMap({ groupIndex[$0] }) else { return .finished }
+        if index == open { return .open }
+        return index < open ? .done : .waiting
+    }
+
+    /// Where a basket stands in the stage (stage coordinates, bottoms on the stage's bottom).
+    private func frame(of index: Int, width: CGFloat) -> CGRect {
+        let look = layout
+        let count = sort.groups.count
+        switch role(of: index) {
+        case .finished:
+            let gap = OneBasketMetrics.finishedGap
+            let w = min((width - gap * CGFloat(count - 1)) / CGFloat(count), look.open.width * OneBasketMetrics.finishedScale)
+            let h = w * OneBasketLayout.sheet.height / OneBasketLayout.sheet.width
+            let total = w * CGFloat(count) + gap * CGFloat(count - 1)
+            let x = (width - total) / 2 + CGFloat(index) * (w + gap)
+            return CGRect(x: x, y: look.stage - h - OneBasketMetrics.finishedBottom, width: w, height: h)
+        case .open:
+            return CGRect(x: (width - look.open.width) / 2, y: look.stage - look.open.height, width: look.open.width, height: look.open.height)
+        case .done, .waiting:
+            let open = shownOpen.flatMap { groupIndex[$0] } ?? 0
+            let left = role(of: index) == .done
+            // Left column: the baskets done, the first done on top. Right: the next basket on top.
+            let column = left ? Array(0..<open) : Array((open + 1)..<count)
+            let place = column.firstIndex(of: index) ?? 0
+            let fromBottom = column.count == 1 ? 0 : (column.count - 1 - place)
+            let y = look.stage - look.mini.height - CGFloat(fromBottom) * (look.mini.height + OneBasketLayout.gap)
+            let openX = (width - look.open.width) / 2
+            let x = left ? max(0, openX - look.sideGap - look.mini.width) : min(width - look.mini.width, openX + look.open.width + look.sideGap)
+            return CGRect(x: x, y: y, width: look.mini.width, height: look.mini.height)
+        }
+    }
+
+    private var stage: some View {
+        let width = metrics.contentWidth
+        return ZStack(alignment: .topLeading) {
+            ForEach(Array(sort.groups.enumerated()), id: \.element.key) { index, group in
+                let rect = frame(of: index, width: width)
+                basket(group, index: index, role: role(of: index), size: rect.size)
+                    .frame(width: rect.width, height: rect.height)
+                    .position(x: rect.midX, y: rect.midY)
+            }
+        }
+        .frame(width: width, height: layout.stage, alignment: .topLeading)
+    }
+
+    @ViewBuilder private func basket(_ group: SortGroup, index: Int, role: Role, size: CGSize) -> some View {
+        let isClosed = role == .done || role == .finished || closing == group.key
+        let cards = placed.filter { $0.group == group.key }.compactMap { sort.item($0.item) }
+        let face = OneBasketFace(
+            group: group, name: role == .open ? basketName(group) : nil, cards: role == .open ? cards : [],
+            lidDown: isClosed, animatesLid: role == .open && closing == group.key && !reduced,
+            mouthLit: role == .open && drag.map { $0.overOpen } == true, newCard: role == .open ? newCard : nil
+        )
+        .frame(width: OneBasketLayout.sheet.width, height: OneBasketLayout.sheet.height)
+        .scaleEffect(size.height / OneBasketLayout.sheet.height, anchor: .topLeading)
+        .frame(width: size.width, height: size.height, alignment: .topLeading)
+        .opacity(role == .waiting ? OneBasketMetrics.waitingOpacity : 1)
+        let tag = OneBasketTag(text: "\(index + 1)/\(sort.groups.count)", size: tagSize(role))
+        let seal = sealSize(role)
+        Group {
+            if role == .open {
+                Button {
+                    guard gate.acceptsTap(.groupChip, at: Self.now) else { return }
+                    tapOpenBasket()
+                } label: { face }
+                    .buttonStyle(.paperPress)
+                    .allowsHitTesting(touchOpen)
+                    .onGeometryChange(for: CGRect.self) { $0.frame(in: .named(PlayDragMetrics.space)) } action: { openFrame = $0 }
+                    .accessibilityRepresentation {
+                        Button { tapOpenBasket() } label: { openLabel(group, index: index, cards: cards) }
+                            .accessibilityIdentifier("lesson.sort.basket.\(group.key)")
+                    }
+                    .accessibilityFocused($openFocused)
+            } else {
+                face
+                    .accessibilityElement(children: .ignore)
+                    .accessibilityLabel(smallLabel(group, index: index, done: isClosed))
+                    .accessibilityAddTraits(.isImage)
+                    .accessibilityIdentifier("lesson.sort.basket.\(group.key)")
+            }
+        }
+        .overlay(alignment: .topTrailing) {
+            if isClosed, let seal {
+                Seal(icon: .check, size: seal, tone: .correct, animated: !reduced, delay: role == .open ? OneBasketMetrics.sealDelay : 0)
+                    .offset(x: sealOffset(role).width, y: sealOffset(role).height)
+                    .accessibilityHidden(true)
+            }
+        }
+        .overlay(alignment: .topLeading) {
+            tag.offset(x: tagOffset(role, height: size.height).width, y: tagOffset(role, height: size.height).height)
+        }
+    }
+
+    private func basketName(_ group: SortGroup) -> (top: String, sub: String?) {
+        showsSecond ? (group.label.en, group.label.vi) : (mode.name(group.label), nil)
+    }
+
+    private func tagSize(_ role: Role) -> CGFloat {
+        switch role {
+        case .open: 19
+        case .finished: 17
+        case .done, .waiting: 15
+        }
+    }
+
+    private func tagOffset(_ role: Role, height: CGFloat) -> CGSize {
+        switch role {
+        case .open: CGSize(width: -10, height: 66 * height / OneBasketLayout.sheet.height)
+        case .finished: CGSize(width: -4, height: -8)
+        case .done, .waiting: CGSize(width: -6, height: -6)
+        }
+    }
+
+    private func sealSize(_ role: Role) -> Seal.Size? {
+        switch role {
+        case .open: .large
+        case .finished: .goal
+        case .done: .medium
+        case .waiting: nil
+        }
+    }
+
+    private func sealOffset(_ role: Role) -> CGSize {
+        switch role {
+        case .open: CGSize(width: -6, height: 70)
+        case .finished: CGSize(width: 6, height: 46)
+        case .done, .waiting: CGSize(width: 6, height: 30)
+        }
+    }
+
+    /// Designer §5: "Basket 2 of 3, open: Flies, has parakeet" / "…, no pictures yet". Names as
+    /// `spokenName` (EN, then the name shown when it differs; Quyết định 20).
+    private func openLabel(_ group: SortGroup, index: Int, cards: [SortItem]) -> Text {
+        let name = mode.spokenName(group.label)
+        let total = sort.groups.count
+        if cards.isEmpty { return Text("lesson.play.a11y.basket_open_empty \(index + 1) \(total) \(name)", bundle: .main) }
+        let names = cards.map { mode.spokenName($0.label) }.joined(separator: "; ")
+        return Text("lesson.play.a11y.basket_open_with \(index + 1) \(total) \(name) \(names)", bundle: .main)
+    }
+
+    /// Designer §5: "Basket 1 of 3: Walks, done" / "Basket 3 of 3: Swims, not open yet".
+    private func smallLabel(_ group: SortGroup, index: Int, done: Bool) -> Text {
+        let name = mode.spokenName(group.label)
+        let total = sort.groups.count
+        return done
+            ? Text("lesson.play.a11y.basket_done \(index + 1) \(total) \(name)", bundle: .main)
+            : Text("lesson.play.a11y.basket_waiting \(index + 1) \(total) \(name)", bundle: .main)
+    }
+
+    private func tapOpenBasket() {
+        hint = nil
+        armReminder()
+        if let utterance = session.tapOpenBasket() { speech?.play(utterance) }
+        AccessibilityNotification.Announcement(bubbleAccessibility).post()
+    }
+
+    // MARK: Done (designer §2 "Màn xong")
+
+    private var doneArrow: some View {
+        ExplorerNextButton(label: "lesson.explorer.play.next") {
+            guard gate.accepts(.quizArrow, at: Self.now) else { return }
+            session.advance()
+        }
+        .frame(maxWidth: .infinity)
+        .frame(height: OneBasketMetrics.arrowHeight)
+        .padding(.trailing, metrics.gridTrailingInset)
+        .allowsHitTesting(touchOpen)
+        .accessibilityIdentifier("lesson.play.done")
+        .motion(Tokens.Motion.Preset.rise, delay: OneBasketMetrics.arrowDelay)
+    }
+
+    // MARK: Shelf (designer §1)
+
+    private func isPlaced(_ key: String) -> Bool { placed.contains { $0.item == key } }
+
+    private var shelf: some View {
+        let look = layout
+        let columns = Array(repeating: GridItem(.flexible(), spacing: PlayShelfLayout.gapOneBasket), count: look.columns)
+        return LazyVGrid(columns: columns, spacing: PlayShelfLayout.gapOneBasket) {
+            ForEach(Array(session.sortShelfItems.enumerated()), id: \.element.key) { index, item in
+                card(item, cell: look.cell)
+                    .reveal(order: index + 3, step: Tokens.Motion.Stagger.stepDense)
+            }
+        }
+        .padding(.trailing, metrics.gridTrailingInset)
+        .transition(.opacity.animation(reduced ? nil : .easeOut(duration: OneBasketMetrics.shelfFade)))
+    }
+
+    @ViewBuilder private func card(_ item: SortItem, cell: CGFloat) -> some View {
+        let shape = RoundedRectangle(cornerRadius: Tokens.Radius.explorer, style: .continuous)
+        if isPlaced(item.key) {
+            shape.fill(Tokens.Role.surfaceSunken)
+                .paperShadow(Tokens.Shadow.sunken, in: shape)
+                .frame(maxWidth: .infinity, minHeight: cell, maxHeight: cell)
+                .accessibilityHidden(true)
+        } else {
+            let lit = session.sortLitCards.contains(item.key)
+            let away = flying?.key == item.key || drag?.key == item.key
+            let picture = metrics.isRegular ? OneBasketMetrics.pictureRegular : (layout.columns == 2 ? OneBasketMetrics.picture : OneBasketMetrics.pictureDense)
+            Button {
+                guard touchOpen, gate.acceptsTap(.shelfCell, at: Self.now) else { return }
+                tap(item)
+            } label: {
+                ContentPicture(image: item.image, color: nil, size: min(picture, cell - 2 * Tokens.Space.s8), box: .fillWidth)
+                    .clipShape(RoundedRectangle(cornerRadius: Tokens.Radius.explorer - Tokens.Space.s6, style: .continuous))
+                    .opacity(refusedKey == item.key ? OneBasketMetrics.refusedPicture : 1)
+                    .padding(Tokens.Space.s6)
+                    .frame(maxWidth: .infinity, minHeight: cell, maxHeight: cell)
+            }
+            .buttonStyle(OneBasketCardStyle(refused: refusedKey == item.key, lit: lit))
+            .offset(y: lit ? -OneBasketMetrics.litLift : 0)
+            // SK-084 §2.4: the lit cards take bậc 2's paper and lift and bounce bậc 1 once (no
+            // loop: several cards may be lit); Reduce Motion: no bounce.
+            .choiceHintBounce(.soft, trigger: lit ? litBounces : 0)
+            .zIndex(lit ? 1 : 0)
+            .keyframeAnimator(initialValue: CGSize.zero, trigger: hops[item.key, default: 0]) { view, offset in
+                view.offset(offset)
+            } keyframes: { _ in
+                let toward = hopDirection(item.key)
+                KeyframeTrack {
+                    CubicKeyframe(.zero, duration: 0.01)
+                    CubicKeyframe(CGSize(width: toward * OneBasketMetrics.hop.width, height: -OneBasketMetrics.hop.height), duration: 0.15)
+                    SpringKeyframe(.zero, duration: 0.28)
+                }
+            }
+            .animation(reduced ? nil : .easeOut(duration: OneBasketMetrics.litFade), value: lit)
+            // Away (dragged or flying): a hole covers it; the card stays under it so its drag
+            // gesture is never cut off (an invisible view takes no touches).
+            .overlay {
+                if away {
+                    shape.fill(Tokens.Role.surfaceSunken).paperShadow(Tokens.Shadow.sunken, in: shape).allowsHitTesting(false)
+                }
+            }
+            .onGeometryChange(for: CGRect.self) { $0.frame(in: .named(PlayDragMetrics.space)) } action: { cellFrames[item.key] = $0 }
+            .simultaneousGesture(dragGesture(item.key), including: (touchOpen && drag == nil) || drag?.key == item.key ? .all : .subviews)
+            // SK-054: the card's name only, never its basket. SK-084 tester 29/11 finding 6: a
+            // lit card (two wrong tries) says "Answer" as its value, like the right card of bậc 2.
+            .accessibilityLabel(Text(verbatim: mode.spokenName(item.label)))
+            .accessibilityValue(lit ? ChoiceHintLook.accessibilityHint(.strong) : Text(verbatim: ""))
+            .accessibilityHint(Text("lesson.play.a11y.sort_into_open", bundle: .main))
+            .accessibilityIdentifier("lesson.shelf.\(item.key)")
+        }
+    }
+
+    /// The hop goes towards the open basket: right for a card on the left half, left otherwise.
+    private func hopDirection(_ key: String) -> CGFloat {
+        guard let frame = cellFrames[key], let open = openFrame else { return 0 }
+        return frame.midX < open.midX ? 1 : -1
+    }
+
+    // MARK: Moves
+
+    private func tap(_ item: SortItem) {
+        hint = nil
+        armReminder()
+        guard let preview = session.sortPreview(.pick(item.key)) else { return }
+        if Self.goesIn(preview.message) {
+            lockTouches()
+            if reduced || cellFrames[item.key] == nil || openFrame == nil {
+                answer(.pick(item.key))
+                settleTouches()
+            } else {
+                let home = cellFrames[item.key]!
+                flying = Flying(key: item.key, home: home, location: CGPoint(x: home.midX, y: home.midY))
+                flyIn { answer(.pick(item.key)) }
+            }
+        } else {
+            answer(.pick(item.key))
+        }
+    }
+
+    private static func goesIn(_ message: SortMessage) -> Bool {
+        switch message {
+        case .placed, .groupDone, .done: true
+        default: false
+        }
+    }
+
+    /// One move through the engine, then what the screen says and shows.
+    private func answer(_ move: SortAction) {
+        guard let state = session.sortMove(move) else { return }
+        switch state.message {
+        case .placed(let key):
+            showNewCard(key)
+            say(state)
+        case .groupDone(let group):
+            if case .pick(let key) = move { showNewCard(key) } else if case .drag(let key, _) = move { showNewCard(key) }
+            say(state)
+            close(group, last: false)
+        case .done:
+            if case .pick(let key) = move { showNewCard(key) } else if case .drag(let key, _) = move { showNewCard(key) }
+            say(state)
+            // SK-071 tester 29/11: no silent "" (no basket would match, the lid would not fall).
+            guard let group = shownOpen ?? state.placed.last?.group else {
+                Self.log.error("baskets done with no basket to close")
+                return
+            }
+            close(group, last: true)
+        case .wrong(let key):
+            refuse(key, state: state)
+        default:
+            if let utterance = session.sortOneBasketUtterance(state) { speech?.play(utterance) }
+        }
+    }
+
+    private func say(_ state: SortState) {
+        if let utterance = session.sortOneBasketUtterance(state) { speech?.play(utterance) }
+        let text: String? = switch state.message {
+        case .placed(let key): sort.item(key).map { mode.spokenName($0.label) }
+        case .groupDone: mode.sentence(SortAppLine.groupDone())
+        case .done: mode.sentence(sort.messages.done)
+        default: nil
+        }
+        if let text { AccessibilityNotification.Announcement(text).post() }
+    }
+
+    /// Wrong: the card hops towards the basket and back (440 ms), then the folded corner and the
+    /// faded picture for 900 ms, and the feedback starts (designer §4, option A). Reduce Motion:
+    /// no hop, the mark and the feedback at once.
+    private func refuse(_ key: String, state: SortState) {
+        let utterance = session.sortOneBasketUtterance(state)
+        let feedback = session.sortOneBasketLine
+        let mark = {
+            refusedKey = key
+            refusedCount += 1
+            let count = refusedCount
+            if let utterance { speech?.play(utterance) }
+            if case .line(let spoken)? = feedback { AccessibilityNotification.Announcement(mode.sentence(spoken)).post() }
+            Task { @MainActor in
+                try? await Task.sleep(for: .seconds(PlayDragMetrics.refusedFlash))
+                if refusedCount == count { refusedKey = nil }
+            }
+        }
+        if reduced {
+            mark()
+        } else {
+            hops[key, default: 0] += 1
+            Task { @MainActor in
+                try? await Task.sleep(for: .seconds(OneBasketMetrics.hopDuration))
+                mark()
+            }
+        }
+    }
+
+    private func showNewCard(_ key: String) {
+        newCard = key
+        newCardCount += 1
+        let count = newCardCount
+        Task { @MainActor in
+            try? await Task.sleep(for: .seconds(SortBasketLook.newRing))
+            if newCardCount == count { newCard = nil }
+        }
+    }
+
+    /// A full basket (designer §4): the last disc pops, 200 ms, the lid falls (280) and the seal
+    /// stamps; the praise plays; then, once it is said (+300, at least 1200 after the lid), the
+    /// baskets move (480) and the next one asks for its cards. The last basket: the lid and the
+    /// seal, then the three baskets in a row and the arrow. Touches stay locked meanwhile.
+    private func close(_ group: String, last: Bool) {
+        lockTouches()
+        heldOpen = group
+        Task { @MainActor in
+            if !reduced { try? await Task.sleep(for: .seconds(OneBasketMetrics.lidWait)) }
+            closing = group
+            let lidStart = Self.now
+            if last {
+                if !reduced { try? await Task.sleep(for: .seconds(OneBasketMetrics.lidFall + OneBasketMetrics.sealDelay + 0.3)) }
+                withAnimation(reduced ? nil : .timingCurve(0.2, 0.8, 0.2, 1, duration: OneBasketMetrics.move)) {
+                    heldOpen = nil
+                    closing = nil
+                }
+                settleTouches()
+                return
+            }
+            // Wait for the praise to end (at most a few seconds), then 300 ms.
+            let deadline = lidStart + OneBasketMetrics.praiseMost
+            try? await Task.sleep(for: .seconds(0.25))
+            while speech?.speaking != nil, Self.now < deadline { try? await Task.sleep(for: .seconds(0.1)) }
+            let waited = Self.now - lidStart
+            let rest = max(OneBasketMetrics.afterPraise, OneBasketMetrics.lidToMoveLeast - waited)
+            try? await Task.sleep(for: .seconds(reduced ? OneBasketMetrics.afterPraise : rest))
+            withAnimation(reduced ? nil : .timingCurve(0.2, 0.8, 0.2, 1, duration: OneBasketMetrics.move)) {
+                closing = nil
+                heldOpen = nil
+            }
+            if !reduced { try? await Task.sleep(for: .seconds(OneBasketMetrics.move)) }
+            if let utterance = session.sortOpenNextBasket() { speech?.play(utterance) }
+            AccessibilityNotification.Announcement(bubbleAccessibility).post()
+            openFocused = true
+            settleTouches()
+            armReminder()
+        }
+    }
+
+    // MARK: Touch lock (SK-073 A)
+
+    private func lockTouches() {
+        gate.lifted()
+        touchGeneration += 1
+        touchOpen = false
+    }
+
+    private func settleTouches() {
+        gate.settled(at: Self.now)
+        let generation = touchGeneration
+        Task { @MainActor in
+            try? await Task.sleep(for: .seconds(PlayTouchGate.lockAfterSettle))
+            if touchGeneration == generation { touchOpen = true }
+        }
+    }
+
+    // MARK: Fly and drag (SK-073 B: the page fits, a drag starts at once after 12 pt)
+
+    private var openTarget: CGPoint? {
+        guard let openFrame else { return nil }
+        return CGPoint(x: openFrame.midX, y: openFrame.minY + openFrame.height * 50 / OneBasketLayout.sheet.height)
+    }
+
+    /// Into the open basket's mouth, 220 ms, then `then` (the move), then the touches settle.
+    private func flyIn(then: @escaping () -> Void) {
+        guard let target = openTarget else {
+            flying = nil
+            then()
+            settleTouches()
+            return
+        }
+        withAnimation(.timingCurve(0.2, 0.8, 0.2, 1, duration: PlayDragMetrics.flyIn)) {
+            flying?.location = target
+        } completion: {
+            flying = nil
+            then()
+            settleTouches()
+        }
+    }
+
+    private func dragGesture(_ key: String) -> some Gesture {
+        DragGesture(minimumDistance: PlayDragMetrics.dragStart, coordinateSpace: .named(PlayDragMetrics.space))
+            .updating($movedTouch) { _, moved, _ in moved = true }
+            .onChanged { value in
+                guard touchOpen || drag?.key == key, flying == nil else { return }
+                if drag == nil {
+                    guard let home = cellFrames[key] else { return }
+                    hint = nil
+                    lockTouches()
+                    drag = Flying(key: key, home: home, location: value.location)
+                }
+                guard drag?.key == key, drag?.ending == false else { return }
+                drag?.location = value.location
+                drag?.overOpen = openFrame.map { $0.insetBy(dx: -SortDropTarget.outset, dy: -SortDropTarget.outset).contains(value.location) } ?? false
+            }
+            .onEnded { _ in
+                gate.fingerUp(at: Self.now)
+                endDrag(key)
+            }
+    }
+
+    /// The finger is up (or the gesture was cancelled, see `movedTouch`): the dragged card goes
+    /// into the open basket, or home.
+    private func endDrag(_ key: String) {
+                guard var current = drag, current.key == key, !current.ending else { return }
+                current.ending = true
+                drag = current
+                gate.dropped(at: Self.now, reduceMotion: reduced)
+                armReminder()
+                guard current.overOpen, let open = state?.currentGroup else {
+                    // Outside, or on a small basket: home, nothing said, not a mistake.
+                    session.sortMove(.drag(key, to: nil))
+                    slideHome()
+                    return
+                }
+                let move = SortAction.drag(key, to: open)
+                guard let preview = session.sortPreview(move) else { slideHome(); return }
+                if Self.goesIn(preview.message) {
+                    if reduced {
+                        drag = nil
+                        answer(move)
+                        settleTouches()
+                    } else {
+                        flying = current
+                        drag = nil
+                        flyIn { answer(move) }
+                    }
+                } else {
+                    slideHome { answer(move) }
+                }
+    }
+
+    /// Back to its cell (280 ms); `then` once it is home. Reduce Motion: home at once.
+    private func slideHome(then: (() -> Void)? = nil) {
+        guard let current = drag else { then?(); return }
+        guard !reduced else {
+            drag = nil
+            settleTouches()
+            then?()
+            return
+        }
+        drag?.overOpen = false
+        withAnimation(.timingCurve(0.2, 0.8, 0.2, 1, duration: PlayDragMetrics.slideBack)) {
+            drag?.location = CGPoint(x: current.home.midX, y: current.home.midY)
+        } completion: {
+            drag = nil
+            settleTouches()
+            then?()
+        }
+    }
+
+    @ViewBuilder private var floating: some View {
+        if let current = drag ?? flying, let item = sort.item(current.key) {
+            let shape = RoundedRectangle(cornerRadius: Tokens.Radius.explorer, style: .continuous)
+            let landing = flying != nil
+            ContentPicture(image: item.image, color: nil, size: current.home.height - 2 * Tokens.Space.s8, box: .fillWidth)
+                .clipShape(RoundedRectangle(cornerRadius: Tokens.Radius.explorer - Tokens.Space.s6, style: .continuous))
+                .padding(Tokens.Space.s6)
+                .frame(width: current.home.width, height: current.home.height)
+                .background(shape.fill(Tokens.Role.surfacePaper))
+                .paperShadow(Tokens.Shadow.offsetAccent, in: shape)
+                .scaleEffect(landing ? OneBasketMetrics.landingScale : (current.overOpen ? PlayDragMetrics.overTrayScale : PlayDragMetrics.liftScale))
+                .rotationEffect(.degrees(landing ? 0 : PlayDragMetrics.liftTilt))
+                .position(current.location)
+                .allowsHitTesting(false)
+                .accessibilityHidden(true)
+        }
+    }
+}
+
+/// A card dragged or flying into the open basket.
+struct Flying: Equatable {
+    let key: String
+    let home: CGRect
+    var location: CGPoint
+    var overOpen = false
+    /// The drop is being answered (home or into the basket): ending it again does nothing.
+    var ending = false
+}
+
+/// Numbers of the one-basket screen (designer 28–29/11 §1–§4).
+enum OneBasketMetrics {
+    static let bubbleRadius: CGFloat = 22
+    /// The bubble's tail corner, bottom left, towards the mascot.
+    static let bubbleTailRadius: CGFloat = 6
+    static let badge: CGFloat = 48
+    static let badgeGlyph: CGFloat = 26
+    static let badgeOffset = CGSize(width: 10, height: -14)
+    /// EN 18/22 bold; VI 14/18.5 (designer §1).
+    static let firstLine = Tokens.Typography(
+        family: Tokens.FontFamily.text, size: 18, weight: Tokens.FontWeight.textBold, lineHeight: 22.0 / 18.0, letterSpacing: 0, textCase: nil
+    )
+    static let secondLine = Tokens.Typography(
+        family: Tokens.FontFamily.text, size: 14, weight: Tokens.FontWeight.textRegular, lineHeight: 18.5 / 14.0, letterSpacing: 0, textCase: nil
+    )
+    /// The basket's name on its slip in the bubble: Phudu 900.
+    static let chip = Tokens.Typography(
+        family: Tokens.FontFamily.display, size: 18, weight: Tokens.FontWeight.displayBlack, lineHeight: 1.1, letterSpacing: 0, textCase: nil
+    )
+    /// Waiting baskets fade to 45 % (the slip `n/N` does not).
+    static let waitingOpacity: Double = 0.45
+    static let picture: CGFloat = 96
+    static let pictureDense: CGFloat = 80
+    static let pictureRegular: CGFloat = 120
+    static let refusedPicture: Double = 0.45
+    static let litLift: CGFloat = 6
+    /// The lit card's colour and lift (designer §4: 160 / 220 ms).
+    static let litFade: Double = 0.2
+    static let hop = CGSize(width: 30, height: 30)
+    static let hopDuration: Double = 0.44
+    static let landingScale: CGFloat = 0.4
+    static let lidWait: Double = 0.58
+    static let lidFall: Double = 0.28
+    static let sealDelay: Double = 0.4
+    static let praiseMost: Double = 5
+    static let afterPraise: Double = 0.3
+    static let lidToMoveLeast: Double = 1.2
+    static let move: Double = 0.48
+    static let shelfFade: Double = 0.16
+    static let arrowHeight: CGFloat = 84
+    static let arrowDelay: Double = 0.16
+    /// The done row: 110 × 174 on 350 (× 0.58 of the open basket), 10 apart, 8 above the bottom.
+    static let finishedScale: CGFloat = 0.58
+    static let finishedGap: CGFloat = 10
+    static let finishedBottom: CGFloat = 8
+}
+
+/// The cards of the one-basket shelf: paper; lit (designer §4: two wrong taps in the basket)
+/// vàng hoè nhạt on a vàng hoè layer 7 below; a wrong tap shows the folded corner of SK-044
+/// (`PaperChoiceStyle(.wrong)`).
+struct OneBasketCardStyle: ButtonStyle {
+    let refused: Bool
+    let lit: Bool
+
+    func makeBody(configuration: Configuration) -> some View {
+        if refused {
+            return AnyView(PaperChoiceStyle(state: .wrong).makeBody(configuration: configuration))
+        } else if lit {
+            let shape = RoundedRectangle(cornerRadius: Tokens.Radius.explorer, style: .continuous)
+            return AnyView(
+                configuration.label
+                    // SK-084 tester 29/11 finding 7: the hint's role colours, as `ChoiceHintLook`.
+                    .background(shape.fill(ChoiceHintLook.fill(.strong, reduced: false) ?? Tokens.Role.feedbackMissed))
+                    .background(shape.fill(ChoiceHintLook.strongUnder).offset(y: OneBasketMetrics.litUnder))
+                    .paperDropShadow(Tokens.Shadow.dropSheet)
+                    .scaleEffect(configuration.isPressed ? 0.97 : 1)
+            )
+        } else {
+            return AnyView(PaperChoiceStyle(state: .idle).makeBody(configuration: configuration))
+        }
+    }
+}
+
+extension OneBasketMetrics {
+    static let litUnder: CGFloat = 7
+}
+
+/// The slip `n/N` on a basket: light paper, tag radius, tilted −2°, never faded.
+struct OneBasketTag: View {
+    let text: String
+    let size: CGFloat
+
+    var body: some View {
+        Text(verbatim: text)
+            .typography(Tokens.Typography(family: Tokens.FontFamily.display, size: size, weight: Tokens.FontWeight.displayBold,
+                                          lineHeight: 1.1, letterSpacing: 0, textCase: nil), fixedBox: true)
+            .foregroundStyle(Tokens.Role.textPrimary)
+            .padding(EdgeInsets(top: 3, leading: 7, bottom: 2, trailing: 7))
+            .paperSurface(Tokens.Role.surfacePaper, shadow: Tokens.Shadow.dropTag, cornerRadius: Tokens.Radius.tag)
+            .rotationEffect(.degrees(-2))
+            .fixedSize()
+            .accessibilityHidden(true)
+    }
+}
+
+/// A basket drawn on its 190 × 300 sheet (designer §2), scaled by the screen: the mouth (oval
+/// 186 × 44 at y 50, giấy lõm đậm), the discs of the cards in it, the body in the group's colour
+/// from y 50 with a front rim 10 high (group colour under than tre 20 %) and a band 8 % darker at
+/// the bottom, the sample photo on light paper (140 × 112 at 25, 86), the name (y 204–262); a lid
+/// once full. No stroke.
+struct OneBasketFace: View {
+    let group: SortGroup
+    /// EN on top and VI under it (both languages), or one line; `nil` on the small baskets.
+    let name: (top: String, sub: String?)?
+    var cards: [SortItem] = []
+    var lidDown = false
+    var animatesLid = false
+    var mouthLit = false
+    var newCard: String?
+
+    private static let dip: CGFloat = 22
+    private var deep: Color { Tokens.Palette.thanTre.opacity(0.2) }
+    @ReducedMotion private var reduced
+
+    var body: some View {
+        ZStack(alignment: .topLeading) {
+            Ellipse()
+                .fill(mouthLit ? Tokens.Palette.vangHoeLight : Tokens.Palette.giayLomDeep)
+                .paperShadow(Tokens.Shadow.sunken, in: Ellipse())
+                .frame(width: 186, height: 44)
+                .offset(x: 2, y: 28)
+            Ellipse()
+                .fill(Tokens.Palette.giayLomDeep)
+                .overlay(Ellipse().fill(Tokens.Palette.thanTre.opacity(0.1)))
+                .frame(width: 164, height: 30)
+                .offset(x: 13, y: 39)
+            if !cards.isEmpty {
+                discs.opacity(lidDown ? 0 : 1).animation(reduced ? nil : .easeOut(duration: 0.12), value: lidDown)
+            }
+            bodySheet.offset(y: 28)
+            if lidDown { lid }
+        }
+        .frame(width: OneBasketLayout.sheet.width, height: OneBasketLayout.sheet.height, alignment: .topLeading)
+    }
+
+    private var discs: some View {
+        let overlap: CGFloat = cards.count >= 4 ? -11 : (cards.count > 1 ? -7 : 0)
+        return HStack(spacing: overlap * 2) {
+            ForEach(cards, id: \.key) { card in
+                ContentPicture(image: card.image, color: nil, size: 44)
+                    .frame(width: 44, height: 44)
+                    .clipShape(Circle())
+                    .frame(width: 54, height: 54)
+                    .background(Circle().fill(Tokens.Role.surfacePaper))
+                    .paperShadow(newCard == card.key ? Tokens.Shadow.offsetCorrect : Tokens.Shadow.dropTag, in: Circle())
+                    .motion(Tokens.Motion.Preset.pop)
+            }
+        }
+        .frame(width: OneBasketLayout.sheet.width)
+        .offset(y: 6)
+    }
+
+    private var bodySheet: some View {
+        let shape = SortBasketBody(dip: Self.dip)
+        return ZStack(alignment: .topLeading) {
+            shape.fill(group.color.color)
+            OneBasketRim(dip: Self.dip, height: 10).fill(deep)
+            Rectangle()
+                .fill(Tokens.Palette.thanTre.opacity(SortBasketLook.bandOpacity))
+                .frame(height: SortBasketLook.band)
+                .frame(maxHeight: .infinity, alignment: .bottom)
+            RoundedRectangle(cornerRadius: 12, style: .continuous)
+                .fill(Tokens.Role.surfacePaper)
+                .paperShadow(Tokens.Shadow.paper2, in: RoundedRectangle(cornerRadius: 12, style: .continuous))
+                .frame(width: 140, height: 112)
+                .offset(x: 25, y: 86 - 28)
+            ContentPicture(image: group.image, color: nil, size: 104, box: .fillWidth)
+                .frame(width: 132, height: 104)
+                .clipShape(RoundedRectangle(cornerRadius: 8, style: .continuous))
+                .offset(x: 29, y: 90 - 28)
+            if let name {
+                VStack(spacing: 1) {
+                    Text(verbatim: name.top)
+                        .typography(Tokens.Typography.titleL, fixedBox: true)
+                    if let sub = name.sub {
+                        Text(verbatim: sub)
+                            .typography(Tokens.Typography(family: Tokens.FontFamily.text, size: 15, weight: Tokens.FontWeight.textBold,
+                                                          lineHeight: 1.2, letterSpacing: 0, textCase: nil), fixedBox: true)
+                    }
+                }
+                .lineLimit(1)
+                .minimumScaleFactor(0.6)
+                .multilineTextAlignment(.center)
+                .foregroundStyle(group.color.textColor)
+                .frame(width: 174, height: 58)
+                .offset(x: 8, y: 204 - 28)
+            }
+        }
+        .frame(width: OneBasketLayout.sheet.width, height: OneBasketLayout.sheet.height - 28, alignment: .topLeading)
+        .clipShape(shape)
+        .paperDropShadow(Tokens.Shadow.dropSheet)
+    }
+
+    /// The lid (designer §2): oval 196 × 50 under (group colour, darker), oval 180 × 40 on top,
+    /// a knob 38 × 16; it falls from −36, faded → clear, in 280 ms.
+    private var lid: some View {
+        ZStack(alignment: .topLeading) {
+            Ellipse().fill(group.color.color).overlay(Ellipse().fill(deep))
+                .frame(width: 196, height: 50).offset(x: -3, y: 23)
+                .paperDropShadow(Tokens.Shadow.dropSheet)
+            Ellipse().fill(group.color.color)
+                .frame(width: 180, height: 40).offset(x: 5, y: 21)
+                .paperDropShadow(Tokens.Shadow.dropTag)
+            Capsule().fill(group.color.color).overlay(Capsule().fill(deep))
+                .frame(width: 38, height: 16).offset(x: 76, y: 20)
+                .paperDropShadow(Tokens.Shadow.dropTag)
+        }
+        .modifier(LidFall(animated: animatesLid))
+    }
+}
+
+/// The lid falls once when it appears (280 ms, from −36, faded → clear).
+private struct LidFall: ViewModifier {
+    let animated: Bool
+    @State private var down = false
+
+    func body(content: Content) -> some View {
+        content
+            .offset(y: animated && !down ? -36 : 0)
+            .opacity(animated && !down ? 0 : 1)
+            .onAppear {
+                guard animated else { return }
+                withAnimation(.timingCurve(0.2, 0.8, 0.2, 1, duration: OneBasketMetrics.lidFall)) { down = true }
+            }
+    }
+}
+
+/// The front rim: the lower half of the mouth's oval, `height` deep.
+struct OneBasketRim: Shape {
+    let dip: CGFloat
+    let height: CGFloat
+
+    func path(in rect: CGRect) -> Path {
+        var path = Path()
+        let w = rect.width, k: CGFloat = 0.5523
+        let top = rect.minY + dip
+        path.move(to: CGPoint(x: rect.minX, y: top))
+        path.addCurve(to: CGPoint(x: rect.minX + w / 2, y: top + dip),
+                      control1: CGPoint(x: rect.minX, y: top + k * dip),
+                      control2: CGPoint(x: rect.minX + w / 2 - k * w / 2, y: top + dip))
+        path.addCurve(to: CGPoint(x: rect.maxX, y: top),
+                      control1: CGPoint(x: rect.minX + w / 2 + k * w / 2, y: top + dip),
+                      control2: CGPoint(x: rect.maxX, y: top + k * dip))
+        path.addLine(to: CGPoint(x: rect.maxX, y: top + height))
+        path.addCurve(to: CGPoint(x: rect.minX + w / 2, y: top + dip + height),
+                      control1: CGPoint(x: rect.maxX, y: top + height + k * dip),
+                      control2: CGPoint(x: rect.minX + w / 2 + k * w / 2, y: top + dip + height))
+        path.addCurve(to: CGPoint(x: rect.minX, y: top + height),
+                      control1: CGPoint(x: rect.minX + w / 2 - k * w / 2, y: top + dip + height),
+                      control2: CGPoint(x: rect.minX, y: top + height + k * dip))
+        path.closeSubpath()
+        return path
+    }
+}
+
+#if DEBUG
+/// `-SKPlayProbe YES`: the basket drawn big, the engine's open basket, the basket closing and
+/// whether the done row shows (`lesson.play.sort.stage`, value JSON), for the UI tests.
+private struct OneBasketProbe: View {
+    let open: String?
+    let engineOpen: String?
+    let closing: String?
+    let done: Bool
+
+    var body: some View {
+        let value = "{\"open\":\"\(open ?? "")\",\"engine\":\"\(engineOpen ?? "")\",\"closing\":\"\(closing ?? "")\",\"done\":\(done)}"
+        Text(verbatim: " ")
+            .font(.system(size: 1))
+            .frame(width: 1, height: 1)
+            .opacity(0.01)
+            .accessibilityElement(children: .ignore)
+            .accessibilityLabel(Text(verbatim: "play probe"))
+            .accessibilityValue(Text(verbatim: value))
+            .accessibilityIdentifier("lesson.play.sort.stage")
+            .offset(y: 2)
+    }
+}
+#endif

@@ -46,6 +46,19 @@ extension ColorToken {
         }
     }
 
+    /// SK-079 B (designer §8): the darker paper of `color`, the Discoverer basket's front rim. The
+    /// palette has no `nau_dat_deep`: mực bóng instead (designer's note).
+    var deepColor: Color {
+        switch self {
+        case .doSon: Tokens.Palette.doSonDeep
+        case .vangHoe: Tokens.Palette.vangHoeDeep
+        case .giDong: Tokens.Palette.giDongDeep
+        case .cham: Tokens.Palette.chamDeep
+        case .nauDat: Tokens.Palette.mucBong
+        default: Tokens.Palette.giayLomDeep
+        }
+    }
+
     /// Letters and icons on `color` (SK-060, designer 20/11: `color.role.text_on_content`, every
     /// pair ≥ 4.5:1; than tre on vàng hoè, giấy on the others, text primary on the fallback).
     var textColor: Color {

@@ -1,4 +1,6 @@
 import Foundation
+import OSLog
+import LessonEngine
 import Profiles
 
 /// Debug switches read from launch arguments (`xcrun simctl launch … -SKGallery YES`).
@@ -57,6 +59,10 @@ struct LaunchOptions: Equatable {
     /// `-SKLearnGateOff YES`: Học's arrow never waits for the page's voice (SK-070), for the UI
     /// tests that run through Học without checking the gate.
     var learnGateOff = false
+    /// `-SKPlayMode one_group_at_a_time | all_at_once` (SK-071 step 2): how the baskets open,
+    /// over `play_mode` of the content's rules, so the UI tests of either screen do not depend on
+    /// the pack the build embeds.
+    var playMode: SortPlayMode?
 
     init(arguments: [String], environment: [String: String] = [:]) {
         #if DEBUG
@@ -67,6 +73,14 @@ struct LaunchOptions: Equatable {
         showsAudioProbe = Self.flag("-SKAudioProbe", in: arguments)
         assumesVoiceOver = Self.flag("-SKAssumeVoiceOver", in: arguments)
         learnGateOff = Self.flag("-SKLearnGateOff", in: arguments)
+        if let text = Self.value("-SKPlayMode", in: arguments) {
+            // SK-071 tester 29/11: a typo is reported, never played as the other screen.
+            playMode = SortPlayMode.exactly(text)
+            if playMode == nil {
+                Logger(subsystem: "vn.sciencekids.app", category: "launch").error("-SKPlayMode \(text, privacy: .public): not all_at_once or one_group_at_a_time")
+                assertionFailure("-SKPlayMode \(text): not all_at_once or one_group_at_a_time")
+            }
+        }
         syncOff = Self.flag("-SKSyncOff", in: arguments) || environment["XCTestConfigurationFilePath"] != nil
         resendLastAttempt = Self.value("-SKResendLastAttempt", in: arguments).flatMap(Int.init) ?? 0
         showsSyncProbe = Self.flag("-SKSyncProbe", in: arguments)

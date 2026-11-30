@@ -4,7 +4,7 @@ import Foundation
 ///
 /// Blocks and items the app does not know are dropped while decoding (technical-plan B4.2):
 /// `learn`, `warmup` and `quiz` hold only what LessonPlayer can render, and `skipped` lists what
-/// was dropped. `ContentDecoder` logs `skipped`. `play` keeps `.unknown` (there is exactly one
+/// was dropped. `ContentDecoder` logs `skipped`. `play` keeps `.unknown` (there is at most one
 /// play block), so LessonPlayer can skip the Play step; it is listed in `skipped` too.
 public struct Lesson: Codable, Hashable, Sendable {
     public let schemaVersion: Int
@@ -22,11 +22,15 @@ public struct Lesson: Codable, Hashable, Sendable {
     public let sensitive: Bool
     public let archived: Bool
     public let aiDraft: Bool
+    /// SK-080: the lesson's thinking picture (frontmatter, optional). Kept, not drawn yet.
+    public let thinkingTool: ThinkingTool?
     /// Hand-written warmup items, known formats only.
     public let warmup: [QuizItem]
     /// Learn blocks, known types only.
     public let learn: [LearnBlock]
-    public let play: PlayBlock
+    /// The Play block, or `nil` when the lesson has none (SK-078: no `play` key; `null` reads the
+    /// same). A lesson without Play goes Học → Quiz.
+    public let play: PlayBlock?
     /// Quiz items, known formats only (6 in a v1 lesson the app fully understands).
     public let quiz: [QuizItem]
     public let vocab: [VocabTerm]
@@ -56,6 +60,7 @@ public struct Lesson: Codable, Hashable, Sendable {
         case estMinutes = "est_minutes"
         case sensitive, archived
         case aiDraft = "ai_draft"
+        case thinkingTool = "thinking_tool"
         case warmup, learn, play, quiz, vocab, reward
     }
 
@@ -75,6 +80,7 @@ public struct Lesson: Codable, Hashable, Sendable {
         sensitive = try c.decodeIfPresent(Bool.self, forKey: .sensitive) ?? false
         archived = try c.decodeIfPresent(Bool.self, forKey: .archived) ?? false
         aiDraft = try c.decodeIfPresent(Bool.self, forKey: .aiDraft) ?? false
+        thinkingTool = try c.decodeIfPresent(ThinkingTool.self, forKey: .thinkingTool)
 
         var skipped: [SkippedContent] = []
 
@@ -92,7 +98,7 @@ public struct Lesson: Codable, Hashable, Sendable {
         }
         self.learn = learn
 
-        play = try c.decode(PlayBlock.self, forKey: .play)
+        play = try c.decodeIfPresent(PlayBlock.self, forKey: .play)
         if case .unknown(let type, let id) = play {
             skipped.append(SkippedContent(path: "/play", kind: .block(type: type), id: id))
         }
@@ -136,9 +142,10 @@ public struct Lesson: Codable, Hashable, Sendable {
         try c.encode(sensitive, forKey: .sensitive)
         try c.encode(archived, forKey: .archived)
         try c.encode(aiDraft, forKey: .aiDraft)
+        try c.encodeIfPresent(thinkingTool, forKey: .thinkingTool)
         try c.encode(warmup, forKey: .warmup)
         try c.encode(learn, forKey: .learn)
-        try c.encode(play, forKey: .play)
+        try c.encodeIfPresent(play, forKey: .play)
         try c.encode(quiz, forKey: .quiz)
         try c.encode(vocab, forKey: .vocab)
         try c.encode(reward, forKey: .reward)

@@ -33,6 +33,15 @@ import os
 ///
 /// Direction 2 (a Pick button, then a tap on a basket) would only change `zoomChoices` and the
 /// basket tap (`pick` then `basket` moves); the rest of the screen stays.
+///
+/// SK-079 B (designer 28–29/11, canvas `Discoverer-Play-Sort`): the same screen and engine for
+/// Discoverer (every basket at once), with words: the header carries the XP chip (from the caller),
+/// the mascot sits in a message row of fixed height (`DiscovererSortLayout`) with the speaker;
+/// baskets 110 × 210 with their names (both languages in "Cả hai"), radius 10; the shelf always 3
+/// columns (iPad 4), each card with its name in one language. Voice (B4.1 Discoverer): the start
+/// and done lines read themselves, a card's name when opened big; a wrong card's `feedback` is
+/// printed only, the speaker turns vàng hoè ("Nghe gợi ý") and reads it when tapped. Sizes shrink
+/// to fit one screen (`DiscovererSortLayout.of`).
 struct SortStep<Header: View>: View {
     let session: LessonSession
     let sort: SortIntoGroups
@@ -63,12 +72,18 @@ struct SortStep<Header: View>: View {
     /// The lit basket bounces once each time it lights (per basket, so a basket going dark
     /// does not bounce).
     @State private var bounces: [String: Int] = [:]
+    /// SK-084 (Explorer): the card dragged or open big bounces bậc 1 once when its basket lights.
+    /// Test-only path (SK-084 tester 29/11 finding 8): Explorer plays `one_group_at_a_time`
+    /// (`OneBasketSortStep`), so this screen is Explorer only under `-SKPlayMode all_at_once`.
+    @State private var focusBounces = 0
     @State private var hintRowHeight: CGFloat?
     @State private var messageRowHeight: CGFloat?
     @State private var lockedShelf: PlayShelfLayout.Shelf?
     @State private var lockedRoom: CGFloat?
     @State private var dragMode: PlayDragMode?
     @State private var zoomNudgeKey: String?
+    /// SK-079 B: the page's height for the content (Discoverer sizes fit it).
+    @State private var pageHeight: CGFloat?
     @AccessibilityFocusState private var focusedCell: String?
     @State private var gate = PlayTouchGate()
     @State private var touchOpen = true
@@ -80,12 +95,27 @@ struct SortStep<Header: View>: View {
     private static var now: TimeInterval { ProcessInfo.processInfo.systemUptime }
 
     private var mode: LanguageMode { session.languageMode }
-    private var showsSecond: Bool { session.isExplorer && session.showsSecondLanguage }
+    /// The Vietnamese line under the English one ("Cả hai"): the bubble and the big view; SK-079 B
+    /// also Discoverer (designer §1).
+    private var showsSecond: Bool { (session.isExplorer || isDiscoverer) && session.showsSecondLanguage }
+    /// SK-079 tester 29/11 finding 2: the Discoverer screen for Discoverer topics only, compared
+    /// as written. Scientist has no basket screen yet (no `sort_into_groups` in its `play_types`);
+    /// should one come, it gets the plain screen and a debug log, not Discoverer's sizes.
+    private var isDiscoverer: Bool { session.isDiscovererGroup }
+    private var discoverer: DiscovererSortLayout {
+        DiscovererSortLayout.of(height: pageHeight, itemCount: session.sortShelfItems.count, isRegular: metrics.isRegular)
+    }
     private var state: SortState? { session.sortState }
     private var placed: [SortPlacement] { state?.placed ?? [] }
     private var done: Bool { state?.done == true }
     private var layout: PlayLayout { PlayLayout.of(ageGroup) }
-    private var basketLook: SortBasketLook { SortBasketLook.screen(groupCount: sort.groups.count, isRegular: metrics.isRegular) }
+    private var basketLook: SortBasketLook {
+        if isDiscoverer { return SortBasketLook.discoverer(height: discoverer.basket, both: showsSecond, isRegular: metrics.isRegular) }
+        return SortBasketLook.screen(groupCount: sort.groups.count, isRegular: metrics.isRegular)
+    }
+    private var miniLook: SortBasketLook {
+        isDiscoverer ? SortBasketLook.discovererMini(both: showsSecond, isRegular: metrics.isRegular) : SortBasketLook.mini(isRegular: metrics.isRegular)
+    }
     private var litGroup: String? { session.sortLitGroup(focus: drag?.key ?? zoomKey, lastTouched: lastTouched) }
 
     private var mood: ExplorerMood {
@@ -101,22 +131,28 @@ struct SortStep<Header: View>: View {
             VStack(alignment: .leading, spacing: layout.rowGap) {
                 header
                     .overlay(alignment: .bottomTrailing) {
-                        Image(mood.imageName, bundle: .main)
-                            .resizable()
-                            .scaledToFit()
-                            .frame(width: layout.companion, height: layout.companion)
-                            .paperDropShadow(Tokens.Shadow.dropTag)
-                            .frame(width: ageGroup.touchTarget, alignment: .center)
-                            .accessibilityHidden(true)
+                        if !isDiscoverer {
+                            Image(mood.imageName, bundle: .main)
+                                .resizable()
+                                .scaledToFit()
+                                .frame(width: layout.companion, height: layout.companion)
+                                .paperDropShadow(Tokens.Shadow.dropTag)
+                                .frame(width: ageGroup.touchTarget, alignment: .center)
+                                .accessibilityHidden(true)
+                        }
                     }
+                    .frame(minHeight: isDiscoverer ? DiscovererSortLayout.header : nil)
                     .allowsHitTesting(touchOpen)
                     .reveal(order: 0)
                 message.allowsHitTesting(touchOpen).reveal(order: 1)
                 basketRow
-                    .padding(.bottom, SortStepMetrics.basketsToShelf - layout.rowGap)
+                    .padding(.top, isDiscoverer ? DiscovererSortLayout.discRoom : 0)
+                    .padding(.bottom, (isDiscoverer ? DiscovererSortLayout.basketsToShelf : SortStepMetrics.basketsToShelf) - layout.rowGap)
                     .reveal(order: 2)
                 if done {
                     doneButton
+                } else if isDiscoverer {
+                    discovererShelf.reveal(order: 3)
                 } else {
                     shelf.reveal(order: 3)
                 }
@@ -128,6 +164,15 @@ struct SortStep<Header: View>: View {
             .overlay(alignment: .topLeading) { hintHand }
         }
         .scrollDisabled(drag != nil || dragMode?.disablesScroll == true)
+        // SK-079 B: the page's height without the screen's paddings. The page is laid out in
+        // the safe area already (iPhone 16: 759 = 852 − 59 − 34; the proxy still reports the
+        // insets, which must not be taken off again).
+        .onGeometryChange(for: CGFloat.self) { proxy in
+            proxy.size.height
+        } action: { height in
+            let content = height - metrics.contentInsets.top - metrics.contentInsets.bottom
+            if content > 0, content != pageHeight { pageHeight = content }
+        }
         .onGeometryChange(for: CGFloat.self) { proxy in
             proxy.frame(in: .global).maxY - proxy.safeAreaInsets.bottom
         } action: { bottom in
@@ -137,9 +182,9 @@ struct SortStep<Header: View>: View {
             if let key = zoomKey, let item = sort.item(key) {
                 PlayZoomSheet(
                     item: item, picked: false, isExplorer: session.isExplorer, mode: mode, showsSecond: showsSecond,
-                    nudgePick: zoomNudgeKey == key, onListen: { sayName(item) }, onPick: {}, onClose: { closeZoom() },
+                    nudgePick: zoomNudgeKey == key, pictureBounce: focusBounces, onListen: { sayName(item) }, onPick: {}, onClose: { closeZoom() },
                     choices: AnyView(zoomChoices(item)),
-                    choicesHeight: SortBasketLook.mini(isRegular: metrics.isRegular).height,
+                    choicesHeight: miniLook.height,
                     pictureCap: metrics.isRegular ? nil : SortStepMetrics.zoomPictureCap
                 )
                 .transition(.opacity)
@@ -158,9 +203,19 @@ struct SortStep<Header: View>: View {
         .onChange(of: wantedDragMode) { refreshDragMode() }
         .onChange(of: drag == nil) { refreshDragMode() }
         .onChange(of: litGroup) { _, now in
-            if let now, !reduced { bounces[now, default: 0] += 1 }
+            if let now, !reduced {
+                bounces[now, default: 0] += 1
+                if session.isExplorer, (drag?.key ?? zoomKey) != nil { focusBounces += 1 }
+            }
         }
-        .onAppear(perform: startHint)
+        .onAppear {
+            #if DEBUG
+            if !session.isExplorer, !isDiscoverer {
+                Self.log.debug("baskets for \(session.context.ageGroup, privacy: .public): no screen of its own, the plain one")
+            }
+            #endif
+            startHint()
+        }
         #if DEBUG
         .overlay(alignment: .topLeading) {
             if PlayProbe.isOn { PlayProbe(dragMode: dragMode, detail: dragModeDetail, hand: hint.showing.flatMap { _ in handPoint == nil ? nil : "tap" },
@@ -172,9 +227,11 @@ struct SortStep<Header: View>: View {
     // MARK: Bubble and hint
 
     @ViewBuilder private var message: some View {
-        if let line = hint.showing {
+        if isDiscoverer {
+            discovererMessage
+        } else if let line = hint.showing {
             PlayBubbleRow(
-                text: SortAppLine.spoken(SortAppLine.hintKey(line)), mode: mode, showsSecond: showsSecond,
+                text: SortAppLine.spoken(SortAppLine.hintKey(line, discoverer: isDiscoverer)), mode: mode, showsSecond: showsSecond,
                 listen: hintUtterance(line), layout: layout, bubbleIdentifier: "lesson.play.hint"
             )
             .id("hint.\(line)")
@@ -194,13 +251,33 @@ struct SortStep<Header: View>: View {
         }
     }
 
+    /// SK-079 B (designer §1): mascot 52 · bubble · speaker 56, the row's height fixed so a long
+    /// line never moves the baskets. The hint (first time) shows in the same bubble.
+    @ViewBuilder private var discovererMessage: some View {
+        if let line = hint.showing {
+            DiscovererPlayMessageRow(
+                text: SortAppLine.spoken(SortAppLine.hintKey(line, discoverer: isDiscoverer)), mode: mode, showsSecond: showsSecond, listen: hintUtterance(line),
+                feedback: false, feedbackCount: refusedCount, mood: mood, sways: false, height: discoverer.messageRow,
+                bubbleIdentifier: "lesson.play.hint", isHint: true
+            )
+            .id("hint.\(line)")
+        } else if let text = session.sortBubble {
+            let feedback = session.sortShowsFeedback
+            DiscovererPlayMessageRow(
+                text: text, mode: mode, showsSecond: showsSecond, listen: session.sortBubbleUtterance(text),
+                feedback: feedback, feedbackCount: refusedCount, mood: mood, sways: !done && !feedback,
+                height: discoverer.messageRow, bubbleIdentifier: "lesson.play.message"
+            )
+        }
+    }
+
     private func lessonRow(_ text: Spoken) -> some View {
         PlayBubbleRow(text: text, mode: mode, showsSecond: showsSecond, listen: session.utterance("play.message", text), layout: layout,
                       bubbleIdentifier: "lesson.play.message")
     }
 
     private func hintUtterance(_ line: PlayHintState.Line) -> Utterance {
-        let key = SortAppLine.hintKey(line)
+        let key = SortAppLine.hintKey(line, discoverer: isDiscoverer)
         return session.utterance("play.hint.\(key)", SortAppLine.spoken(key))
     }
 
@@ -252,16 +329,17 @@ struct SortStep<Header: View>: View {
         let over = drag.map { $0.overGroup == group.key && !$0.returning && !$0.landing } ?? false
         let lit = litGroup == group.key
         let dimmed = litGroup != nil && !lit
-        let name = mode.name(group.label)
+        let name = basketName(group.label)
         let look = basketLook
         return Button {
             guard gate.acceptsTap(.groupChip, at: Self.now) else { return }
             tapBasket(group.key, empty: cards.isEmpty)
         } label: {
-            SortBasketFace(group: group, name: name, cards: cards, look: look, mouthLit: over, newCard: newCard)
+            SortBasketFace(group: group, name: name, secondName: basketSecondName(group.label), cards: cards, look: look,
+                           mouthLit: over, newCard: newCard)
                 .background {
                     if over || lit {
-                        SortBasketOutline(dip: look.dip)
+                        SortBasketOutline(dip: look.dip, corner: look.corner)
                             .fill(Tokens.Palette.vangHoe)
                             .offset(x: PlayDragMetrics.litOffset.width, y: PlayDragMetrics.litOffset.height)
                     }
@@ -299,6 +377,19 @@ struct SortStep<Header: View>: View {
         }
     }
 
+    /// The name printed on a basket: Explorer the name language (`mode.name`); SK-079 B Discoverer
+    /// the sentence language (English in "Cả hai" and English, Vietnamese in Tiếng Việt), with
+    /// the Vietnamese name under it in "Cả hai" (`basketSecondName`).
+    private func basketName(_ label: Spoken) -> String {
+        isDiscoverer ? mode.sentence(label) : mode.name(label)
+    }
+
+    private func basketSecondName(_ label: Spoken) -> String? {
+        guard isDiscoverer, showsSecond else { return nil }
+        let second = mode.secondSentence(label)
+        return second == mode.sentence(label) ? nil : second
+    }
+
     /// SK-071 tester đợt 2: the frame in the device language, every name as `spokenLabel` (the
     /// tray's rule), so a basket never reads "Biết đi, has con mèo".
     private func basketLabel(_ group: SortGroup, cards: [SortItem]) -> Text {
@@ -310,18 +401,18 @@ struct SortStep<Header: View>: View {
 
     /// The small baskets of the big view (direction 1): the same faces, no cards, one press.
     private func zoomChoices(_ item: SortItem) -> some View {
-        let look = SortBasketLook.mini(isRegular: metrics.isRegular)
+        let look = miniLook
         return HStack(spacing: metrics.isRegular ? SortBasketLook.miniGapRegular : SortBasketLook.miniGap) {
             ForEach(sort.groups, id: \.key) { group in
                 let lit = litGroup == group.key
-                let name = mode.name(group.label)
+                let name = basketName(group.label)
                 Button {
                     sortFromZoom(item, into: group.key)
                 } label: {
-                    SortBasketFace(group: group, name: name, look: look)
+                    SortBasketFace(group: group, name: name, secondName: basketSecondName(group.label), look: look)
                         .background {
                             if lit {
-                                SortBasketOutline(dip: look.dip)
+                                SortBasketOutline(dip: look.dip, corner: look.corner)
                                     .fill(Tokens.Palette.vangHoe)
                                     .offset(x: PlayDragMetrics.litOffset.width, y: PlayDragMetrics.litOffset.height)
                             }
@@ -394,6 +485,12 @@ struct SortStep<Header: View>: View {
     }
 
     private var wantedDragMode: PlayDragMode? {
+        if isDiscoverer {
+            // SK-079 B: the sizes fit the page (no scroll) or the page scrolls; the message row's
+            // height is fixed, so the hint never changes it.
+            guard pageHeight != nil else { return nil }
+            return discoverer.fits ? .immediate : .hold
+        }
         guard let lockedShelf, let lockedRoom else { return nil }
         var hintExtra: CGFloat? = 0
         if hint.showing != nil {
@@ -411,6 +508,11 @@ struct SortStep<Header: View>: View {
     }
 
     private var dragModeDetail: String {
+        if isDiscoverer {
+            guard let pageHeight else { return "not measured" }
+            let layout = discoverer
+            return "column \(Int(layout.height(itemCount: session.sortShelfItems.count))) pt, page \(Int(pageHeight)) pt, \(layout.columns) columns of \(Int(layout.cell))"
+        }
         guard let lockedShelf, let lockedRoom else { return "not measured" }
         let needed = lockedShelf.height(itemCount: session.sortShelfItems.count)
         return "shelf \(Int(needed)) pt, room \(Int(lockedRoom)) pt, \(lockedShelf.columns) columns"
@@ -420,7 +522,7 @@ struct SortStep<Header: View>: View {
     /// keeps its place (the shelf does not close up) and takes no touch.
     @ViewBuilder private func shelfCell(_ item: SortItem, cell: CGFloat) -> some View {
         let isPlaced = placed.contains { $0.item == item.key }
-        let shape = RoundedRectangle(cornerRadius: Tokens.Radius.explorer, style: .continuous)
+        let shape = RoundedRectangle(cornerRadius: ageGroup.radius, style: .continuous)
         if isPlaced {
             shape.fill(Tokens.Role.surfaceSunken)
                 .paperShadow(Tokens.Shadow.sunken, in: shape)
@@ -434,10 +536,14 @@ struct SortStep<Header: View>: View {
                 guard gate.acceptsTap(.shelfCell, at: Self.now) else { return }
                 openZoom(item)
             } label: {
-                ContentPicture(image: item.image, color: nil, size: cell - 2 * Tokens.Space.s6, box: .fillWidth)
-                    .clipShape(RoundedRectangle(cornerRadius: radius, style: .continuous))
-                    .padding(Tokens.Space.s6)
-                    .frame(maxWidth: .infinity, minHeight: cell)
+                if isDiscoverer {
+                    discovererCardFace(item, cell: cell)
+                } else {
+                    ContentPicture(image: item.image, color: nil, size: cell - 2 * Tokens.Space.s6, box: .fillWidth)
+                        .clipShape(RoundedRectangle(cornerRadius: radius, style: .continuous))
+                        .padding(Tokens.Space.s6)
+                        .frame(maxWidth: .infinity, minHeight: cell)
+                }
             }
             .buttonStyle(PaperChoiceStyle(state: refusedKey == item.key ? .wrong : .idle))
             .opacity(lifted ? 0 : 1)
@@ -463,6 +569,48 @@ struct SortStep<Header: View>: View {
             }
             .accessibilityIdentifier("lesson.shelf.\(item.key)")
         }
+    }
+
+    // MARK: Shelf (Discoverer, SK-079 B)
+
+    /// Always 3 columns (iPad 4), cells from `DiscovererSortLayout`; a card shows its name.
+    private var discovererShelf: some View {
+        let layout = discoverer
+        let columns = Array(repeating: GridItem(.flexible(), spacing: DiscovererSortLayout.gap), count: layout.columns)
+        return LazyVGrid(columns: columns, spacing: DiscovererSortLayout.gap) {
+            ForEach(Array(session.sortShelfItems.enumerated()), id: \.element.key) { index, item in
+                shelfCell(item, cell: layout.cell)
+                    .reveal(order: index, step: Tokens.Motion.Stagger.stepDense)
+            }
+        }
+        .padding(.trailing, metrics.gridTrailingInset)
+        .padding(.bottom, metrics.gridTrailingInset)
+        .transition(.opacity.animation(reduced ? nil : .easeOut(duration: SortBasketLook.holesFade)))
+    }
+
+    /// The card's name on the shelf (designer §3): one language, English in "Cả hai" (the A2
+    /// rule); the Vietnamese name is in the big view and the voice.
+    private func cardName(_ label: Spoken) -> String {
+        mode.sentence(label)
+    }
+
+    /// A Discoverer card: the picture (rounded 7), its name under it (13 bold, two lines).
+    private func discovererCardFace(_ item: SortItem, cell: CGFloat) -> some View {
+        let picture = max(0, cell - DiscovererSortLayout.cellTextAndPadding)
+        return VStack(spacing: SortStepMetrics.cardNameGap) {
+            ContentPicture(image: item.image, color: nil, size: picture, box: .fillWidth)
+                .frame(height: picture)
+                .clipShape(RoundedRectangle(cornerRadius: SortStepMetrics.cardPictureRadius, style: .continuous))
+            Text(verbatim: cardName(item.label))
+                .typography(SortStepMetrics.cardName, fixedBox: true)
+                .foregroundStyle(Tokens.Role.textPrimary)
+                .multilineTextAlignment(.center)
+                .lineLimit(2)
+                .minimumScaleFactor(PlayLayout.minimumScale)
+                .frame(maxWidth: .infinity, maxHeight: .infinity)
+        }
+        .padding(SortStepMetrics.cardPadding)
+        .frame(maxWidth: .infinity, minHeight: cell, maxHeight: cell)
     }
 
     private func spokenLabel(_ label: Spoken) -> String {
@@ -743,16 +891,23 @@ struct SortStep<Header: View>: View {
     @ViewBuilder private var floating: some View {
         if let current = drag, let item = sort.item(current.key) {
             let over = current.overGroup != nil && !current.returning
-            let shape = RoundedRectangle(cornerRadius: Tokens.Radius.explorer, style: .continuous)
-            ContentPicture(image: item.image, color: nil, size: current.home.height - 2 * Tokens.Space.s6, box: .fillWidth)
-                .clipShape(RoundedRectangle(cornerRadius: Tokens.Radius.explorer - Tokens.Space.s6, style: .continuous))
-                .padding(Tokens.Space.s6)
+            let shape = RoundedRectangle(cornerRadius: ageGroup.radius, style: .continuous)
+            Group {
+                if isDiscoverer {
+                    discovererCardFace(item, cell: current.home.height)
+                } else {
+                    ContentPicture(image: item.image, color: nil, size: current.home.height - 2 * Tokens.Space.s6, box: .fillWidth)
+                        .clipShape(RoundedRectangle(cornerRadius: Tokens.Radius.explorer - Tokens.Space.s6, style: .continuous))
+                        .padding(Tokens.Space.s6)
+                }
+            }
                 .frame(width: current.home.width, height: current.home.height)
                 .background(shape.fill(Tokens.Role.surfacePaper))
                 .paperShadow(Tokens.Shadow.offsetAccent, in: shape)
                 .scaleEffect(current.returning ? 1 : (over || current.landing ? PlayDragMetrics.overTrayScale : PlayDragMetrics.liftScale))
                 .rotationEffect(.degrees(current.returning || current.landing ? 0 : PlayDragMetrics.liftTilt))
                 .animation(reduced ? nil : .easeOut(duration: PlayDragMetrics.lightUp), value: over)
+                .choiceHintBounce(.soft, trigger: focusBounces)
                 .position(current.location)
                 .allowsHitTesting(false)
                 .accessibilityHidden(true)
@@ -775,4 +930,12 @@ enum SortStepMetrics {
     static let basketsToShelf: CGFloat = 12
     /// The big view's photo on iPhone (designer: "ảnh vuông kẹp ở 300").
     static let zoomPictureCap: CGFloat = 300
+    /// SK-079 B (designer §3): a Discoverer card, padding 5, picture radius 7, gap 4, name 13/1.22
+    /// bold.
+    static let cardPadding: CGFloat = 5
+    static let cardPictureRadius: CGFloat = 7
+    static let cardNameGap: CGFloat = 4
+    static let cardName = Tokens.Typography(
+        family: Tokens.FontFamily.text, size: 13, weight: Tokens.FontWeight.textBold, lineHeight: 1.22, letterSpacing: 0, textCase: nil
+    )
 }

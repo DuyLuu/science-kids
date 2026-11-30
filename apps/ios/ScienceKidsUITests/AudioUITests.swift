@@ -267,7 +267,7 @@ final class AudioUITests: XCTestCase {
         listenToAll(app)
         answerAndListen(app, w1)
 
-        // Khởi động 2 (true/false with the app's nod and shake: no name, the line only).
+        // Khởi động 2 (true/false with the app's thumbs up and down: no name, the line only).
         let w2 = fixture.warmup[1]
         waitProbe(app, "w2 did not play by itself") { $0.stats.autoplayed.contains("question.w2") }
         listenToAll(app)
@@ -290,19 +290,14 @@ final class AudioUITests: XCTestCase {
         try shot("\(voice)-09-learn-words")
         tap(app, "lesson.explorer.next")
 
-        // Chơi: the mascot's message by itself and by its button; every food on the shelf and on the tray.
-        XCTAssertTrue(element(app, "lesson.play.message").waitForExistence(timeout: 5))
-        waitProbe(app, "Chơi message did not play by itself") { $0.stats.autoplayed.contains("play.message") }
-        listen(app, "play.message", button: "lesson.explorer.listen")
-        // SK-059: a tap on a shelf picture opens it big and says its name; the drag picks.
-        for key in keys(app, prefix: "lesson.shelf.") {
-            say(app, button: "lesson.shelf.\(key)", as: "play.name.\(key)")
-            tap(app, "lesson.play.zoom.close")
+        // SK-079: the 29/11 pack gives the sample lesson baskets again: every card in, then the
+        // quiz (the baskets' own voice is checked in SK071RealLessonUITests); none → Học → Quiz.
+        if fixture.sortCards.isEmpty {
+            XCTAssertFalse(element(app, "lesson.play.message").waitForExistence(timeout: 1), "no Chơi")
+        } else {
+            XCTAssertTrue(element(app, "lesson.play.message").waitForExistence(timeout: 10), "Chơi; \(A2Lesson.screenNow(app))")
+            PlayDrag.sortAll(app, fixture.sortCards, slug: "sample lesson")
         }
-        for food in fixture.balancedTray { PlayDrag.pick(app, food) }
-        listen(app, "play.message", button: "lesson.explorer.listen")
-        try shot("\(voice)-10-play-balanced")
-        tap(app, "lesson.play.done")
 
         // Quiz: the question by itself and by its button, "Gợi ý" (SK-047: the button says the hint), a
         // wrong try and the right one (multi choice: every card says its name as it is chosen), the
@@ -377,13 +372,13 @@ final class AudioUITests: XCTestCase {
         print("both w1 VI button: \(vi)")
     }
 
-    /// SK-016 criterion 4: five foods tapped fast (each says its name): only the last plays to its
-    /// end, never two at once.
+    /// SK-016 criterion 4: words tapped fast (each says itself; SK-078: the "Từ mới" words, Chơi's
+    /// chips went with the tray): only the last plays to its end, never two at once.
     func testFiveFastTapsPlayOnlyTheLast() throws {
         try fiveFastTaps(voice: "en")
     }
 
-    /// SK-025 criterion 4b: the same with voice `both` (each food says EN then VI).
+    /// SK-025 criterion 4b: the same with voice `both`.
     func testBothFiveFastTapsPlayOnlyTheLast() throws {
         try fiveFastTaps(voice: "both")
     }
@@ -397,21 +392,24 @@ final class AudioUITests: XCTestCase {
             A2Lesson.answer(question, question.right, in: app)
             A2Lesson.next(app)
         }
-        A2Lesson.learn(app)
-        // Chơi: SK-059 a shelf tap opens a modal big view, so the fast taps go to the group chips
-        // (each says its group's name): every chip, fast.
-        XCTAssertTrue(element(app, "lesson.play.message").waitForExistence(timeout: 5))
-        let chips = keys(app, prefix: "lesson.meter.")
-        XCTAssertGreaterThanOrEqual(chips.count, 3)
-        let five = chips
-        for key in five { XCTAssertTrue(app.buttons["lesson.meter.\(key)"].isHittable, key) }
-        let targets = five.map { app.buttons["lesson.meter.\($0)"].coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.5)) }
+        // SK-078: the fast taps went to Chơi's group chips, gone with the tray; they go to the
+        // words of "Từ mới" (the last Học page; each says its word): every word, fast.
+        XCTAssertTrue(element(app, "lesson.learn.page").waitForExistence(timeout: 10), "Học did not open")
+        let words = app.buttons.matching(NSPredicate(format: "identifier BEGINSWITH %@", "lesson.word_list."))
+        for _ in 0..<fixture.exploreGroups.count where !words.firstMatch.exists {
+            tap(app, "lesson.explorer.next")
+            _ = words.firstMatch.waitForExistence(timeout: 2)
+        }
+        let five = keys(app, prefix: "lesson.word_list.")
+        XCTAssertGreaterThanOrEqual(five.count, 3)
+        for key in five { XCTAssertTrue(app.buttons["lesson.word_list.\(key)"].isHittable, key) }
+        let targets = five.map { app.buttons["lesson.word_list.\($0)"].coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.5)) }
         let before = probe(app)
         for target in targets { target.tap() }
-        let last = "play.group.\(five[five.count - 1])"
+        let last = "word.\(five[five.count - 1])"
         let after = waitProbe(app, timeout: 10, "the last word did not finish") { $0.stats.finished.last == last && $0.speaking == nil }
         let newFinished = Array(after.stats.finished.dropFirst(before.stats.finished.count))
-        let earlier = Set(five.dropLast().map { "play.group.\($0)" })
+        let earlier = Set(five.dropLast().map { "word.\($0)" })
         XCTAssertTrue(newFinished.allSatisfy { !earlier.contains($0) }, "an earlier tap played to its end: \(newFinished)")
         XCTAssertEqual(after.stats.maxPlaying, 1, "two voices at once")
         XCTAssertTrue(after.stats.failed.isEmpty)

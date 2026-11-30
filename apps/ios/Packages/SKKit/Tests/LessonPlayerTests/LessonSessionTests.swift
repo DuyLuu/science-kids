@@ -100,7 +100,9 @@ func wrongTry(_ item: QuizItem, variant: Int = 0) -> Try {
     }
 }
 
-/// Plays a session to the reward: warmup right, all groups seen, a balanced tray, `quizTries` per question.
+/// Plays a session to the reward: warmup right, all groups seen, every card in its basket (when
+/// the lesson has a game), `quizTries` per question. SK-078: a lesson without a game goes Học →
+/// Quiz.
 @MainActor
 func play(_ session: LessonSession, quizTries: (QuizItem) -> [Try]) {
     for (index, item) in session.warmupItems.enumerated() {
@@ -112,14 +114,15 @@ func play(_ session: LessonSession, quizTries: (QuizItem) -> [Try]) {
     for group in session.exploreBlock?.groups ?? [] { session.selectGroup(group.key) }
     #expect(session.learnComplete)
     session.advance()
-    #expect(session.step == .play)
-    if let tray = session.tray {
-        for group in tray.groups where group.role == .required {
-            session.tapTrayItem(tray.items.first { $0.group == group.key }!.key)
+    if let sort = session.sort {
+        #expect(session.step == .play)
+        // Basket by basket (works with every basket open and with one at a time).
+        for group in sort.groups {
+            for item in sort.items where item.group == group.key { session.sortMove(.drag(item.key, to: item.group)) }
         }
+        #expect(session.sortState?.done == true)
+        session.advance()
     }
-    #expect(session.trayState?.success == true)
-    session.advance()
     for (index, item) in session.quizItems.enumerated() {
         #expect(session.step == .quiz(index: index))
         for attempt in quizTries(item) { session.submit(attempt, for: item, in: .quiz) }
@@ -135,12 +138,14 @@ func play(_ session: LessonSession, quizTries: (QuizItem) -> [Try]) {
 
 @MainActor
 @Suite struct LessonSessionTests {
+    /// SK-078: lesson 1 has no `play` any more (its tray left the pack): no Chơi step.
     @Test func stepsOfLessonOne() throws {
         let harness = try SessionHarness()
         defer { harness.cleanUp() }
         let session = harness.session()
+        #expect(harness.lesson.play == nil)
         #expect(session.steps == [
-            .warmup(index: 0), .warmup(index: 1), .learn, .play,
+            .warmup(index: 0), .warmup(index: 1), .learn,
             .quiz(index: 0), .quiz(index: 1), .quiz(index: 2), .quiz(index: 3), .quiz(index: 4), .quiz(index: 5),
             .recap, .reward,
         ])
@@ -149,7 +154,8 @@ func play(_ session: LessonSession, quizTries: (QuizItem) -> [Try]) {
     }
 
     /// Criterion 3: what the Reward shows equals `scoreLesson`, `computeStars`, `computeXP` called
-    /// directly on the same input. All right: 6/6, ⭐⭐, 6 × 10 + 10 + 20 XP.
+    /// directly on the same input. All right: 6/6, ⭐⭐, 6 × 10 + 20 XP (SK-078: no game, so no
+    /// `xp_game_complete`).
     @Test func rewardMatchesTheEngineAllRight() throws {
         let harness = try SessionHarness()
         defer { harness.cleanUp() }
@@ -159,8 +165,9 @@ func play(_ session: LessonSession, quizTries: (QuizItem) -> [Try]) {
         try expectMatchesEngine(summary, session: session, harness: harness)
         #expect(summary.score == LessonScore(correct: 6, max: 6, completed: true))
         #expect(summary.stars.stars == 2)
-        #expect(summary.xp.total == 6 * harness.rules.xp.perCorrect + harness.rules.xp.gameComplete + harness.rules.xp.lessonComplete)
-        #expect(summary.xp.total == 90)
+        #expect(summary.xp.total == 6 * harness.rules.xp.perCorrect + harness.rules.xp.lessonComplete)
+        #expect(summary.xp.gameComplete == 0)
+        #expect(summary.xp.total == 80)
     }
 
     /// q3 and q5 wrong twice: 4/6, ⭐ at the 5/6 threshold; still equal to the engine.
@@ -175,7 +182,7 @@ func play(_ session: LessonSession, quizTries: (QuizItem) -> [Try]) {
         try expectMatchesEngine(summary, session: session, harness: harness)
         #expect(summary.score.correct == 4)
         #expect(summary.stars.stars == 1)
-        #expect(summary.xp.total == 4 * 10 + 10 + 20)
+        #expect(summary.xp.total == 4 * 10 + 20)
     }
 
     /// A right answer on the second try earns no point (B4.4) and no XP for that question.
@@ -242,7 +249,7 @@ func play(_ session: LessonSession, quizTries: (QuizItem) -> [Try]) {
         }
         let score = try scoreLesson(quizResults: quiz, warmupResults: warmup).get()
         #expect(summary.score == score)
-        #expect(summary.xp == computeXP(score: score, gameCompleted: true, rules: harness.rules.xp))
+        #expect(summary.xp == computeXP(score: score, gameCompleted: session.hasPlay, rules: harness.rules.xp))
         let attempt = LessonAttempt(
             attemptId: summary.record.id.uuidString.lowercased(),
             completion: .init(at: summary.record.completedAt, localDate: LocalDate(summary.record.localDate)!),
@@ -287,70 +294,6 @@ func play(_ session: LessonSession, quizTries: (QuizItem) -> [Try]) {
         #expect(session.learnComplete)
     }
 
-    /// The tray goes through `buildTray`; messages come from the block's `messages`.
-    @Test func trayUsesTheEngine() throws {
-        let harness = try SessionHarness()
-        defer { harness.cleanUp() }
-        let session = harness.session()
-        let tray = try #require(session.tray)
-        #expect(session.trayState?.message == .start)
-        #expect(session.trayMessage == tray.messages.start)
-        session.tapTrayItem("tray_rice")
-        #expect(session.trayState?.message == .missing(group: "tray_protein"), "groups order: protein first (Duy 29/10)")
-        #expect(session.trayMessage == tray.messages.missing?["tray_protein"])
-        // A full tray with no vegetable: SK-072, the candy (limit) is refused before the room
-        // check (`has_limited`, not `full`); the greens then meet the full tray (`full`).
-        for key in ["tray_fish", "tray_egg", "tray_bread", "tray_candy"] { session.tapTrayItem(key) }
-        #expect(session.trayState?.refused == true)
-        #expect(session.trayState?.full == false)
-        #expect(session.trayState?.message == .hasLimited)
-        #expect(session.trayMessage == tray.messages.hasLimited)
-        session.tapTrayItem("tray_greens")
-        #expect(session.trayState?.full == true)
-        #expect(session.trayState?.refused == false)
-        #expect(session.trayState?.message == .full)
-        #expect(session.trayMessage == tray.messages.full)
-        #expect(session.progress.tray == ["tray_rice", "tray_fish", "tray_egg", "tray_bread"])
-    }
-
-    // MARK: Chơi shelf (SK-031, kệ trung tính)
-
-    /// The shelf shows every item of the tray once, in the attempt's order; the app closed and
-    /// opened again (same attempt) shows the same shelf.
-    @Test func shelfKeepsItsOrderForTheAttempt() throws {
-        let harness = try SessionHarness()
-        defer { harness.cleanUp() }
-        let first = harness.session()
-        let tray = try #require(first.tray)
-        #expect(first.shelfItems.count == tray.items.count)
-        #expect(Set(first.shelfItems.map(\.key)) == Set(tray.items.map(\.key)))
-        #expect(first.shelfItems == ShelfOrder.shuffled(tray.items, seed: first.progress.attemptId))
-
-        let again = harness.session()
-        #expect(again.progress.attemptId == first.progress.attemptId)
-        #expect(again.shelfItems == first.shelfItems)
-    }
-
-    /// The content's order (group by group in lesson 1: rice, bread, fish, egg…) is not the
-    /// shelf's: each attempt id gives its own order, the same on every launch.
-    @Test func shelfOrderComesFromTheAttemptNotTheContent() throws {
-        let lesson = try Repo.lesson()
-        guard case .buildTray(let tray) = lesson.play else {
-            Issue.record("lesson 1 has no build_tray")
-            return
-        }
-        let contentOrder = tray.items.map(\.key)
-        let seeds = (1...8).map { UUID(uuidString: String(format: "00000000-0000-4000-8000-%012d", $0))! }
-        let orders = seeds.map { ShelfOrder.shuffled(tray.items, seed: $0).map(\.key) }
-        for (seed, order) in zip(seeds, orders) {
-            #expect(order.count == contentOrder.count)
-            #expect(Set(order) == Set(contentOrder))
-            #expect(ShelfOrder.shuffled(tray.items, seed: seed).map(\.key) == order, "same seed, same shelf")
-        }
-        #expect(Set(orders).count > 1, "different attempts, different shelves")
-        #expect(orders.contains { $0 != contentOrder })
-    }
-
     // MARK: Stop and resume (B4.4)
 
     @Test func resumesAtTheSameQuestionWithItsTries() throws {
@@ -363,8 +306,6 @@ func play(_ session: LessonSession, quizTries: (QuizItem) -> [Try]) {
             first.advance()
         }
         for group in first.exploreBlock!.groups { first.selectGroup(group.key) }
-        first.advance()
-        for key in ["tray_rice", "tray_fish", "tray_greens"] { first.tapTrayItem(key) }
         first.advance()
         let q1 = first.quizItems[0], q2 = first.quizItems[1], q3 = first.quizItems[2]
         first.submit(rightTry(q1), for: q1, in: .quiz)
@@ -381,8 +322,7 @@ func play(_ session: LessonSession, quizTries: (QuizItem) -> [Try]) {
         #expect(again.status(of: q1, in: .quiz) == .done(correct: true, firstTry: true, last: rightTry(q1)))
         #expect(again.status(of: q2, in: .quiz).isDone)
         #expect(again.status(of: q3, in: .quiz) == .retry(last: wrongTry(q3)))
-        #expect(again.progress.playCompleted)
-        #expect(again.trayState?.success == true)
+        #expect(!again.progress.playCompleted, "SK-078: no game, never completed")
     }
 
     @Test func pauseIsKeptAndClearedOnReturn() throws {
@@ -481,7 +421,78 @@ func play(_ session: LessonSession, quizTries: (QuizItem) -> [Try]) {
         defer { harness.cleanUp() }
         let session = harness.session()
         #expect(!session.steps.contains(.play))
-        #expect(session.tray == nil)
+        #expect(session.sort == nil)
+        #expect(!session.hasPlay)
+    }
+
+    // MARK: No Chơi (SK-078)
+
+    /// SK-078: a lesson without `play` has no Chơi step; Học goes straight to the first quiz
+    /// question, `playCompleted` stays false and the XP has no `xp_game_complete`.
+    @Test func lessonWithoutPlayGoesFromLearnToQuizWithoutGameXP() throws {
+        let harness = try SessionHarness()
+        defer { harness.cleanUp() }
+        #expect(harness.lesson.play == nil)
+        let session = harness.session()
+        #expect(!session.hasPlay)
+        #expect(!session.steps.contains(.play))
+        for item in session.warmupItems {
+            session.submit(rightTry(item), for: item, in: .warmup)
+            session.advance()
+        }
+        #expect(session.step == .learn)
+        for group in session.exploreBlock?.groups ?? [] { session.selectGroup(group.key) }
+        session.advance()
+        #expect(session.step == .quiz(index: 0), "Học → Quiz, no Chơi")
+        #expect(session.phases == [.warmup, .learn, .quiz], "no Chơi square")
+        #expect(session.phaseIndex == 2)
+        for (index, item) in session.quizItems.enumerated() {
+            #expect(session.step == .quiz(index: index))
+            session.submit(rightTry(item), for: item, in: .quiz)
+            session.advance()
+        }
+        #expect(session.step == .recap)
+        #expect(!session.progress.playCompleted)
+        let summary = try #require(session.summary)
+        #expect(summary.xp.gameComplete == 0)
+        #expect(summary.xp == XPAward(correct: 6 * harness.rules.xp.perCorrect, gameComplete: 0, lessonComplete: harness.rules.xp.lessonComplete))
+        #expect(summary.record.xp == 6 * harness.rules.xp.perCorrect + harness.rules.xp.lessonComplete)
+    }
+
+    /// SK-078: a pack older than SK-078 may still hold the meal tray: it decodes as `.unknown`
+    /// (listed in `skipped`), the lesson opens and plays Học → Quiz.
+    @Test func oldTrayBlockDecodesAsUnknownAndIsSkipped() throws {
+        let url = Repo.find("packages/content-schema/fixtures/invalid/play-build-tray.json")
+        let data = try Data(contentsOf: url)
+        // The type as the file writes it (read raw: the app has no name for it any more).
+        let raw = try #require(try JSONSerialization.jsonObject(with: data) as? [String: Any])
+        let fileType = try #require((raw["play"] as? [String: Any])?["type"] as? String)
+        let lesson = try ContentDecoder().decodeLesson(from: data)
+        guard case .unknown(let type, let id) = lesson.play else {
+            Issue.record("the tray should decode as .unknown, got \(String(describing: lesson.play))")
+            return
+        }
+        #expect(type == fileType)
+        #expect(id != nil)
+        #expect(lesson.skipped.map(\.kind) == [.block(type: fileType)])
+        #expect(lesson.quiz.count == 6, "the rest of the lesson is read")
+        let harness = try SessionHarness(lesson: lesson)
+        defer { harness.cleanUp() }
+        let session = harness.session()
+        #expect(!session.hasPlay)
+        #expect(!session.steps.contains(.play))
+        #expect(session.steps.contains(.quiz(index: 0)))
+    }
+
+    /// SK-078: `play: null` (the schema refuses it) reads as no `play`, never a crash.
+    @Test func playNullReadsAsNoPlay() throws {
+        let url = Repo.find("packages/content-schema/fixtures/invalid/play-null.json")
+        let lesson = try ContentDecoder().decodeLesson(from: Data(contentsOf: url))
+        #expect(lesson.play == nil)
+        #expect(lesson.skipped.isEmpty)
+        let harness = try SessionHarness(lesson: lesson)
+        defer { harness.cleanUp() }
+        #expect(!harness.session().steps.contains(.play))
     }
 }
 
@@ -518,24 +529,6 @@ func play(_ session: LessonSession, quizTries: (QuizItem) -> [Try]) {
         #expect(QuizItem.Answer.unknown(format: "label_diagram").scoringItem == nil)
     }
 
-    /// The tray rules keep the block's group order; every message key has its text.
-    @Test func trayRulesAndMessages() throws {
-        let lesson = try Repo.lesson()
-        guard case .buildTray(let tray) = lesson.play else {
-            Issue.record("play should be build_tray")
-            return
-        }
-        #expect(tray.trayRules.groups.map(\.key) == tray.groups.map(\.key))
-        #expect(tray.trayRules.groups.map(\.role) == [.required, .required, .required, .limit])
-        for message in [TrayMessage.start, .full, .balanced, .hasLimited] {
-            #expect(tray.text(for: message) != nil, "\(message.code)")
-        }
-        for group in tray.groups where group.role == .required {
-            #expect(tray.text(for: .missing(group: group.key)) != nil, "\(group.key)")
-        }
-        #expect(tray.text(for: .missing(group: "tray_sweet")) == nil)
-    }
-
     /// Language rules shared with the app (moved from the app in SK-012).
     @Test func languageHelpers() {
         let spoken = Spoken(en: "Rice", vi: "Cơm", audio: SpokenAudio(en: "e", vi: nil))
@@ -558,7 +551,6 @@ func play(_ session: LessonSession, quizTries: (QuizItem) -> [Try]) {
         progress.quizTries = ["q1": [.selected("a")], "q5": [.selectedSet(["x", "y"]), .selectedSet(["x"])]]
         progress.warmupTries = ["w2": [.value(false)]]
         progress.hintsUsed = ["q5"]
-        progress.tray = ["tray_rice"]
         try store.save(progress)
         let read = try #require(store.inProgress(lessonId: progress.lessonId, childId: progress.childId, now: now))
         #expect(read == progress)

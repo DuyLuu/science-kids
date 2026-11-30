@@ -10,8 +10,17 @@ import Testing
 /// SK-071: the "sort into baskets" Chơi on the session (the engine's moves, the bubble, the voice,
 /// the lit basket, saving), with the iOS test lesson `apps/ios/TestContent/explorer/
 /// fixture-explorer-sort` (3 baskets walk, fly, swim; 4 cards dog, cat, parakeet, goldfish).
+/// Step 1's screen, every basket at once: the rules are pinned to `all_at_once` (Explorer's
+/// `rules.json` now says one basket at a time, step 2: `OneBasketSessionTests`).
 @MainActor
 struct SortSessionTests {
+    /// Explorer's rules with every basket at once.
+    static func allAtOnceRules() throws -> LessonRules {
+        var rules = try ExplorerTests.rules()
+        rules.scoring.playMode = .allAtOnce
+        return rules
+    }
+
     static let lessonURL = Repo.find("apps/ios/TestContent/explorer/fixture-explorer-sort/01-fixture-explorer-sort-lesson.json")
 
     static func lesson() throws -> Lesson {
@@ -23,7 +32,7 @@ struct SortSessionTests {
 
     func session(lesson: Lesson? = nil) throws -> LessonSession {
         LessonSession(
-            lesson: try lesson ?? Self.lesson(), rules: try ExplorerTests.rules(),
+            lesson: try lesson ?? Self.lesson(), rules: try Self.allAtOnceRules(),
             context: .init(childId: childId, timeZone: TimeZone(identifier: "Asia/Ho_Chi_Minh")!,
                            languageMode: .bilingual, voiceMode: .both, presentation: .explorer),
             store: AttemptStore(directory: directory)
@@ -47,7 +56,6 @@ struct SortSessionTests {
         let session = try session()
         #expect(session.steps.contains(.play))
         #expect(session.hasPlay)
-        #expect(session.tray == nil)
         #expect(session.sort?.key == "sort")
         #expect(Set(session.sortShelfItems.map(\.key)) == Set(sort.items.map(\.key)))
         #expect(session.sortState?.message == .start)
@@ -182,7 +190,7 @@ struct SortSessionTests {
         session.markPlayHintSeen()
         #expect(!session.playHintFirstTime)
         #expect(FileManager.default.fileExists(atPath: directory.appendingPathComponent(PlayHintStore.sortFileName).path))
-        #expect(!PlayHintStore(directory: directory).seen(childId: childId), "the tray's hint is still to come")
+        #expect(!PlayHintStore(directory: directory).seen(childId: childId), "the older hint flag is untouched")
     }
 
     @Test func dropTargetAndHighlight() {
@@ -212,18 +220,20 @@ struct SortSessionTests {
         #expect(block.isPlayable)
     }
 
-    /// A lesson whose `build_tray` is unchanged still plays the tray (SK-071: no lesson moved yet).
-    @Test func trayLessonsAreUntouched() throws {
-        let tray = try LessonSession(
+    /// SK-078: a lesson without baskets (the Explorer fixture, whose tray is gone) has no Chơi
+    /// and no basket state.
+    @Test func lessonWithoutBasketsHasNoChoi() throws {
+        let plain = try LessonSession(
             lesson: ExplorerTests.lesson(), rules: try ExplorerTests.rules(),
             context: .init(childId: childId, timeZone: TimeZone(identifier: "Asia/Ho_Chi_Minh")!,
                            languageMode: .bilingual, voiceMode: .both, presentation: .explorer),
             store: AttemptStore(directory: directory)
         )
-        #expect(tray.tray != nil)
-        #expect(tray.sort == nil)
-        #expect(tray.sortState == nil)
-        #expect(tray.sortShelfItems.isEmpty)
-        #expect(tray.hasPlay)
+        #expect(plain.lesson.play == nil)
+        #expect(plain.sort == nil)
+        #expect(plain.sortState == nil)
+        #expect(plain.sortShelfItems.isEmpty)
+        #expect(!plain.hasPlay)
+        #expect(!plain.steps.contains(.play))
     }
 }

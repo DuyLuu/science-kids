@@ -1,0 +1,631 @@
+{
+  "kind": "lesson",
+  "schema_version": 1,
+  "id": "00000000-0000-4000-8000-000000008002",
+  "topic_id": "00000000-0000-4000-8000-000000008001",
+  "slug": "fixture-explorer-arrange-cycle",
+  "order": 1,
+  "stage": "opener",
+  "title": {
+    "en": "Frog life cycle",
+    "vi": "Vòng đời của ếch"
+  },
+  "objective": {
+    "en": "I can name animals.",
+    "vi": "Em gọi tên được con vật."
+  },
+  "key_points": [
+    {
+      "en": "Animals move.",
+      "vi": "Con vật di chuyển."
+    },
+    {
+      "en": "Animals eat.",
+      "vi": "Con vật ăn."
+    },
+    {
+      "en": "Animals grow.",
+      "vi": "Con vật lớn lên."
+    }
+  ],
+  "est_minutes": 5,
+  "warmup": [],
+  "learn": [
+    {
+      "id": "00000000-0000-4000-8000-000080800102",
+      "key": "explore",
+      "type": "explore_groups",
+      "version": 1,
+      "prompt": {
+        "en": "Tap each group",
+        "vi": "Chạm từng nhóm"
+      },
+      "groups": [
+        {
+          "key": "g_birds",
+          "label": {
+            "en": "Birds",
+            "vi": "Chim"
+          },
+          "color": "vang_hoe",
+          "sentence": {
+            "en": "Birds have feathers.",
+            "vi": "Chim có lông vũ."
+          },
+          "image": {
+            "alt": {
+              "en": "A sparrow",
+              "vi": "Chim sẻ"
+            }
+          },
+          "examples": [
+            {
+              "en": "hen",
+              "vi": "gà"
+            },
+            {
+              "en": "duck",
+              "vi": "vịt"
+            }
+          ]
+        },
+        {
+          "key": "g_fish",
+          "label": {
+            "en": "Fish",
+            "vi": "Cá"
+          },
+          "color": "cham",
+          "sentence": {
+            "en": "Fish live in water.",
+            "vi": "Cá sống dưới nước."
+          },
+          "image": {
+            "alt": {
+              "en": "A goldfish",
+              "vi": "Cá vàng"
+            }
+          },
+          "examples": [
+            {
+              "en": "goldfish",
+              "vi": "cá vàng"
+            }
+          ]
+        },
+        {
+          "key": "g_mammals",
+          "label": {
+            "en": "Mammals",
+            "vi": "Thú"
+          },
+          "color": "nau_dat",
+          "sentence": {
+            "en": "Mammals have fur.",
+            "vi": "Thú có lông mao."
+          },
+          "image": {
+            "alt": {
+              "en": "A cat",
+              "vi": "Con mèo"
+            }
+          },
+          "examples": [
+            {
+              "en": "cat",
+              "vi": "mèo"
+            },
+            {
+              "en": "dog",
+              "vi": "chó"
+            }
+          ]
+        }
+      ],
+      "complete_when": "all_seen"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "00000000-0000-4000-8000-00008080010e",
+      "key": "q1",
+      "format": "single_choice",
+      "version": 1,
+      "dok": 1,
+      "prompt": {
+        "en": "Which one is a bird?",
+        "vi": "Con nào là chim?"
+      },
+      "hint": {
+        "en": "Look for a beak and feathers!",
+        "vi": "Tìm con có mỏ và lông vũ nhé!"
+      },
+      "explanation_correct": {
+        "en": "Yes! A hen is a bird.",
+        "vi": "Đúng rồi! Gà có mỏ và lông vũ."
+      },
+      "explanation_wrong": {
+        "en": "The hen is the bird.",
+        "vi": "Con gà mới là chim."
+      },
+      "options": [
+        {
+          "key": "q1_fish",
+          "label": {
+            "en": "fish",
+            "vi": "con cá"
+          },
+          "image": {
+            "alt": {
+              "en": "A fish",
+              "vi": "con cá"
+            }
+          },
+          "correct": false
+        },
+        {
+          "key": "q1_hen",
+          "label": {
+            "en": "hen",
+            "vi": "con gà"
+          },
+          "image": {
+            "alt": {
+              "en": "A hen",
+              "vi": "con gà"
+            }
+          },
+          "correct": true
+        },
+        {
+          "key": "q1_dog",
+          "label": {
+            "en": "dog",
+            "vi": "con chó"
+          },
+          "image": {
+            "alt": {
+              "en": "A dog",
+              "vi": "con chó"
+            }
+          },
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-4000-8000-00008080010f",
+      "key": "q2",
+      "format": "true_false",
+      "version": 1,
+      "dok": 1,
+      "prompt": {
+        "en": "A cow can fly.",
+        "vi": "Con bò biết bay."
+      },
+      "hint": {
+        "en": "Does a cow have wings?",
+        "vi": "Bò có cánh không?"
+      },
+      "explanation_correct": {
+        "en": "Yes! A cow cannot fly.",
+        "vi": "Đúng rồi! Bò không biết bay."
+      },
+      "explanation_wrong": {
+        "en": "A cow cannot fly.",
+        "vi": "Bò không biết bay."
+      },
+      "image": {
+        "alt": {
+          "en": "A cow",
+          "vi": "Con bò"
+        }
+      },
+      "answer": false
+    },
+    {
+      "id": "00000000-0000-4000-8000-000080800110",
+      "key": "q3",
+      "format": "single_choice",
+      "version": 1,
+      "dok": 1,
+      "prompt": {
+        "en": "Which one lives in water?",
+        "vi": "Con nào sống dưới nước?"
+      },
+      "hint": {
+        "en": "It can swim.",
+        "vi": "Con đó biết bơi."
+      },
+      "explanation_correct": {
+        "en": "Yes! A fish lives in water.",
+        "vi": "Đúng rồi! Cá sống dưới nước."
+      },
+      "explanation_wrong": {
+        "en": "The fish lives in water.",
+        "vi": "Con cá sống dưới nước."
+      },
+      "options": [
+        {
+          "key": "q3_fish",
+          "label": {
+            "en": "fish",
+            "vi": "con cá"
+          },
+          "image": {
+            "alt": {
+              "en": "A fish",
+              "vi": "con cá"
+            }
+          },
+          "correct": true
+        },
+        {
+          "key": "q3_cat",
+          "label": {
+            "en": "cat",
+            "vi": "con mèo"
+          },
+          "image": {
+            "alt": {
+              "en": "A cat",
+              "vi": "con mèo"
+            }
+          },
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-4000-8000-000080800111",
+      "key": "q4",
+      "format": "order_sequence",
+      "version": 1,
+      "dok": 2,
+      "prompt": {
+        "en": "Put them in order.",
+        "vi": "Xếp theo thứ tự."
+      },
+      "hint": {
+        "en": "What comes first?",
+        "vi": "Cái gì có trước?"
+      },
+      "explanation_correct": {
+        "en": "Yes! Egg, chick, hen.",
+        "vi": "Đúng rồi! Trứng, gà con, gà mái."
+      },
+      "explanation_wrong": {
+        "en": "Egg, then chick, then hen.",
+        "vi": "Trứng, rồi gà con, rồi gà mái."
+      },
+      "items": [
+        {
+          "key": "q4_hen",
+          "label": {
+            "en": "hen",
+            "vi": "gà mái"
+          },
+          "image": {
+            "alt": {
+              "en": "A hen",
+              "vi": "gà mái"
+            }
+          }
+        },
+        {
+          "key": "q4_egg",
+          "label": {
+            "en": "egg",
+            "vi": "quả trứng"
+          },
+          "image": {
+            "alt": {
+              "en": "An egg",
+              "vi": "quả trứng"
+            }
+          }
+        },
+        {
+          "key": "q4_chick",
+          "label": {
+            "en": "chick",
+            "vi": "gà con"
+          },
+          "image": {
+            "alt": {
+              "en": "A chick",
+              "vi": "gà con"
+            }
+          }
+        }
+      ],
+      "answer": [
+        "q4_egg",
+        "q4_chick",
+        "q4_hen"
+      ]
+    },
+    {
+      "id": "00000000-0000-4000-8000-000080800112",
+      "key": "q5",
+      "format": "single_choice",
+      "version": 1,
+      "dok": 2,
+      "prompt": {
+        "en": "Which one has fur?",
+        "vi": "Con nào có lông mao?"
+      },
+      "hint": {
+        "en": "Fur is soft, like a coat.",
+        "vi": "Lông mao mềm, như áo ấm."
+      },
+      "explanation_correct": {
+        "en": "Yes! A cat has fur.",
+        "vi": "Đúng rồi! Mèo có lông mao."
+      },
+      "explanation_wrong": {
+        "en": "The cat has fur.",
+        "vi": "Con mèo có lông mao."
+      },
+      "options": [
+        {
+          "key": "q5_sparrow",
+          "label": {
+            "en": "sparrow",
+            "vi": "chim sẻ"
+          },
+          "image": {
+            "alt": {
+              "en": "A sparrow",
+              "vi": "chim sẻ"
+            }
+          },
+          "correct": false
+        },
+        {
+          "key": "q5_cat",
+          "label": {
+            "en": "cat",
+            "vi": "con mèo"
+          },
+          "image": {
+            "alt": {
+              "en": "A cat",
+              "vi": "con mèo"
+            }
+          },
+          "correct": true
+        },
+        {
+          "key": "q5_duck",
+          "label": {
+            "en": "duck",
+            "vi": "con vịt"
+          },
+          "image": {
+            "alt": {
+              "en": "A duck",
+              "vi": "con vịt"
+            }
+          },
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-4000-8000-000080800113",
+      "key": "q6",
+      "format": "true_false",
+      "version": 1,
+      "dok": 2,
+      "prompt": {
+        "en": "A penguin is a bird.",
+        "vi": "Chim cánh cụt là chim."
+      },
+      "hint": {
+        "en": "Look! Does it have feathers?",
+        "vi": "Nhìn kìa! Nó có lông vũ không?"
+      },
+      "explanation_correct": {
+        "en": "Yes! Penguins have feathers.",
+        "vi": "Đúng rồi! Cánh cụt có lông vũ."
+      },
+      "explanation_wrong": {
+        "en": "A penguin is a bird.",
+        "vi": "Cánh cụt là một loài chim."
+      },
+      "image": {
+        "alt": {
+          "en": "A penguin",
+          "vi": "Chim cánh cụt"
+        }
+      },
+      "answer": true,
+      "misconception_id": "00000000-0000-4000-8000-000000008009"
+    }
+  ],
+  "vocab": [
+    {
+      "id": "00000000-0000-4000-8000-000080800109",
+      "key": "bird",
+      "term": {
+        "en": "bird",
+        "vi": "bird"
+      },
+      "example": {
+        "en": "I can see a bird.",
+        "vi": "Em thấy con bird."
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-00008080010a",
+      "key": "fish",
+      "term": {
+        "en": "fish",
+        "vi": "fish"
+      },
+      "example": {
+        "en": "I can see a fish.",
+        "vi": "Em thấy con fish."
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-00008080010b",
+      "key": "cow",
+      "term": {
+        "en": "cow",
+        "vi": "cow"
+      },
+      "example": {
+        "en": "I can see a cow.",
+        "vi": "Em thấy con cow."
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-00008080010c",
+      "key": "hen",
+      "term": {
+        "en": "hen",
+        "vi": "hen"
+      },
+      "example": {
+        "en": "I can see a hen.",
+        "vi": "Em thấy con hen."
+      }
+    }
+  ],
+  "reward": {
+    "collectible": {
+      "id": "00000000-0000-4000-8000-00008080010d",
+      "key": "sparrow",
+      "set": "animals",
+      "name": {
+        "en": "sparrow",
+        "vi": "Chim sẻ"
+      },
+      "tag": {
+        "en": "Birds",
+        "vi": "Chim"
+      },
+      "image": {
+        "alt": {
+          "en": "A sparrow",
+          "vi": "Chim sẻ"
+        }
+      },
+      "fact": {
+        "en": "A sparrow is a small bird.",
+        "vi": "Chim sẻ là loài chim nhỏ."
+      },
+      "rarity": "common"
+    }
+  },
+  "play": {
+    "id": "00000000-0000-4000-8000-000000008021",
+    "key": "arrange",
+    "type": "arrange_board",
+    "version": 1,
+    "prompt": {
+      "en": "How does a frog grow?",
+      "vi": "Ếch lớn lên thế nào?"
+    },
+    "layout": "cycle",
+    "slots": [
+      {
+        "key": "arrange_s1",
+        "answer": "arrange_eggs"
+      },
+      {
+        "key": "arrange_s2",
+        "answer": "arrange_tadpole"
+      },
+      {
+        "key": "arrange_s3",
+        "answer": "arrange_froglet"
+      },
+      {
+        "key": "arrange_s4",
+        "answer": "arrange_frog"
+      }
+    ],
+    "cards": [
+      {
+        "key": "arrange_eggs",
+        "label": {
+          "en": "Eggs",
+          "vi": "Trứng"
+        },
+        "image": {
+          "alt": {
+            "en": "Eggs",
+            "vi": "Trứng"
+          }
+        }
+      },
+      {
+        "key": "arrange_tadpole",
+        "label": {
+          "en": "Tadpole",
+          "vi": "Nòng nọc"
+        },
+        "image": {
+          "alt": {
+            "en": "Tadpole",
+            "vi": "Nòng nọc"
+          }
+        },
+        "feedback": {
+          "en": "What comes out of the egg?",
+          "vi": "Cái gì nở ra từ trứng?"
+        }
+      },
+      {
+        "key": "arrange_froglet",
+        "label": {
+          "en": "Froglet",
+          "vi": "Ếch con"
+        },
+        "image": {
+          "alt": {
+            "en": "Froglet",
+            "vi": "Ếch con"
+          }
+        },
+        "feedback": {
+          "en": "It still has a tail.",
+          "vi": "Nó vẫn còn đuôi."
+        }
+      },
+      {
+        "key": "arrange_frog",
+        "label": {
+          "en": "Frog",
+          "vi": "Con ếch"
+        },
+        "image": {
+          "alt": {
+            "en": "Frog",
+            "vi": "Con ếch"
+          }
+        },
+        "feedback": {
+          "en": "This one is all grown up.",
+          "vi": "Con này đã lớn rồi."
+        }
+      }
+    ],
+    "fixed": [
+      "arrange_s1"
+    ],
+    "messages": {
+      "start": {
+        "en": "Tap the next picture.",
+        "vi": "Em chạm hình tiếp theo."
+      },
+      "done": {
+        "en": "Yes! Frogs lay eggs again.",
+        "vi": "Đúng rồi! Ếch lại đẻ trứng."
+      }
+    }
+  }
+}

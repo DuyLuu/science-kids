@@ -62,6 +62,13 @@ public struct LessonPlayerView: View {
                 }
             }
             .onDisappear { speech?.stop() }
+            #if DEBUG
+            .overlay(alignment: .topLeading) {
+                // SK-071 / SK-079 (UI tests on the real pack): whether the attempt counts Chơi as
+                // played (`playCompleted`; Explorer earns no XP, so the reward cannot show it).
+                if PlayProbe.isOn { PlayCompletedProbe(completed: session.progress.playCompleted) }
+            }
+            #endif
     }
 
     @ViewBuilder private var stepView: some View {
@@ -100,15 +107,23 @@ public struct LessonPlayerView: View {
             // SK-043 hướng A: Học as a picture book.
             ExplorerLearnStep(session: session, onBack: exit)
         case .play:
-            if let tray = session.tray {
-                PlayStep(session: session, tray: tray) {
-                    // SK-043 Explorer-A: back and the step squares.
+            // SK-078: the tray is gone; a lesson without baskets has no Chơi step.
+            if let arrange = session.arrange {
+                // SK-080: the board, one place at a time (`arrange_mode`).
+                ArrangeStep(session: session, arrange: arrange) {
                     ExplorerStepHeader(session: session, backLabel: Text("lesson.play.back"), onBack: session.backToLearn)
                 }
             } else if let sort = session.sort {
-                // SK-071: Explorer's sort-into-baskets game.
-                SortStep(session: session, sort: sort) {
-                    ExplorerStepHeader(session: session, backLabel: Text("lesson.play.back"), onBack: session.backToLearn)
+                // SK-071: Explorer's sort-into-baskets game; step 2: one basket at a time when
+                // the rules say so (`play_mode`).
+                if session.sortOneAtATime {
+                    OneBasketSortStep(session: session, sort: sort) {
+                        ExplorerStepHeader(session: session, backLabel: Text("lesson.play.back"), onBack: session.backToLearn)
+                    }
+                } else {
+                    SortStep(session: session, sort: sort) {
+                        ExplorerStepHeader(session: session, backLabel: Text("lesson.play.back"), onBack: session.backToLearn)
+                    }
                 }
             }
         }
@@ -127,13 +142,17 @@ public struct LessonPlayerView: View {
         case .learn:
             ExplorerLearnStep(session: session, onBack: exit)
         case .play:
-            if let tray = session.tray {
-                PlayStep(session: session, tray: tray) {
-                    ExplorerStepHeader(session: session, backLabel: Text("lesson.play.back"), onBack: session.backToLearn)
+            // SK-079 B: every basket at once (Discoverer rules have no `play_mode`), with words and
+            // the XP chip in the header. SK-080: the board (place, then check).
+            if let arrange = session.arrange {
+                ArrangeStep(session: session, arrange: arrange) {
+                    ExplorerStepHeader(session: session, backLabel: Text("lesson.play.back"), onBack: session.backToLearn,
+                                       playXP: session.playXP, playDone: session.arrangeState?.done == true)
                 }
             } else if let sort = session.sort {
                 SortStep(session: session, sort: sort) {
-                    ExplorerStepHeader(session: session, backLabel: Text("lesson.play.back"), onBack: session.backToLearn)
+                    ExplorerStepHeader(session: session, backLabel: Text("lesson.play.back"), onBack: session.backToLearn,
+                                       playXP: session.playXP, playDone: session.sortState?.done == true)
                 }
             }
         case .quiz(let index):

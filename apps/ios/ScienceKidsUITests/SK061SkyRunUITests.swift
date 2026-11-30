@@ -3,8 +3,8 @@ import XCTest
 /// SK-061 (ios-dev 20/11): the run-through of Explorer #10 "Bầu trời ngày và đêm" on the built
 /// pack: the Explorer map (SK-064: two stages of 5, the last one #6–#10; six stages by Oak year
 /// until then; the sky icon), lesson 3 "Mặt Trời mọc, Mặt Trời lặn" played from Khởi động to
-/// Thưởng (tap to zoom and drag on the shelf, the order question), the card in the "Sky cards"
-/// set, and the shelf of lesson 2 (owl, bat, firefly).
+/// Thưởng (the order question; SK-078: no Chơi any more, its tray left the pack), the card in the
+/// "Sky cards" set, and lesson 2 going from Học to the quiz.
 ///
 /// A run with screenshots, not part of the normal suite: skipped unless `SK_SHOT_DIR` is set
 /// (`TEST_RUNNER_SK_SHOT_DIR=<dir> xcodebuild test … -only-testing:ScienceKidsUITests/SK061SkyRunUITests`).
@@ -82,23 +82,8 @@ final class SK061SkyRunUITests: XCTestCase {
             turns += 1
         }
         record("learn pages: \(turns)")
-        // Chơi.
-        XCTAssertTrue(element(app, "lesson.play.message").waitForExistence(timeout: 10), "Chơi did not open; \(screenNow(app))")
-        shot(app, "08-play-shelf")
-        let keys = lesson.trayOneOfEachGroup
-        record("tray keys: \(keys), shelf: \(app.buttons.matching(NSPredicate(format: "identifier BEGINSWITH 'lesson.shelf.'")).allElementsBoundByIndex.map(\.identifier))")
-        if let first = keys.first {
-            tapElement(app, "lesson.shelf.\(first)")
-            XCTAssertTrue(element(app, "lesson.play.zoom").waitForExistence(timeout: 3), "a tap opens the big view")
-            shot(app, "09-play-zoom")
-            tapElement(app, "lesson.play.zoom.close")
-            XCTAssertTrue(element(app, "lesson.play.zoom").waitForNonExistence(timeout: 3))
-        }
-        for key in keys { PlayDrag.pick(app, key) }
-        shot(app, "10-play-tray-full")
-        let done = app.buttons["lesson.play.done"].firstMatch
-        XCTAssertTrue(done.waitForExistence(timeout: 5), "the tray is not balanced")
-        done.tap()
+        // SK-078: no Chơi (the lesson's tray left the pack): Học goes to the quiz.
+        XCTAssertFalse(element(app, "lesson.play.message").waitForExistence(timeout: 2), "no Chơi since SK-078; \(screenNow(app))")
         // Quiz.
         record("quiz formats: \(lesson.quiz.map { "\($0.key):\($0.format)" })")
         for (index, item) in lesson.quiz.enumerated() {
@@ -155,11 +140,10 @@ final class SK061SkyRunUITests: XCTestCase {
             again.buttons["lesson.explorer.next"].firstMatch.tap()
             turns += 1
         }
-        XCTAssertTrue(element(again, "lesson.play.message").waitForExistence(timeout: 10), "Chơi of lesson 2; \(screenNow(again))")
-        record("lesson 2 shelf: \(again.buttons.matching(NSPredicate(format: "identifier BEGINSWITH 'lesson.shelf.'")).allElementsBoundByIndex.map { "\($0.identifier)=\($0.label)" })")
-        shot(again, "18-lesson2-shelf")
-        again.swipeUp(velocity: .slow)
-        shot(again, "19-lesson2-shelf-scrolled")
+        // SK-078: lesson 2 had only its shelf to show; its tray left the pack, Học goes to the quiz.
+        XCTAssertFalse(element(again, "lesson.play.message").waitForExistence(timeout: 2), "no Chơi since SK-078; \(screenNow(again))")
+        record("lesson 2: no Chơi since SK-078")
+        shot(again, "18-lesson2-quiz")
     }
 
     // MARK: - Helpers (as in SK047FlowUITests)

@@ -101,7 +101,7 @@ struct RecapStep: View {
     var body: some View {
         PaperFrame(scrolls: true) {
             VStack(alignment: .leading, spacing: LessonMetrics.gap) {
-                RecapHeader(title: page == 0 ? "lesson.recap.learned_a11y" : "lesson.recap.remember_a11y", onClose: onClose)
+                RecapHeader(title: page == 0 ? "lesson.recap.learned_a11y" : "lesson.recap.remember_a11y", steps: session.phases.count, onClose: onClose)
                     .reveal(order: 0)
                 Group {
                     if page == 0 {
@@ -498,13 +498,13 @@ struct RecapStep: View {
         .padding(.trailing, metrics.gridTrailingInset)
     }
 
-    /// The question's photo (`120`) with the shake on its bottom-left corner; under it the claim
+    /// The question's photo (`120`) with the thumbs down on its bottom-left corner; under it the claim
     /// struck and the truth, the speaker (and the "Cả hai" VI under it) at their right (designer
     /// 15/11, `r-x2-a`, `r-x2-a-bi`; SK-052 moved the controls off the photo). In "Cả hai" each
-    /// line has its Vietnamese line under it. Without a photo: [shake][lines][speaker].
+    /// line has its Vietnamese line under it. Without a photo: [thumbs down][lines][speaker].
     private func explorerMythCard(_ myth: LessonRecap.Myth) -> some View {
         let say = session.recapMythUtterance(myth)
-        let shake = Image("ArtExplorerShake", bundle: .main)
+        let shake = Image("ArtExplorerThumbDown", bundle: .main)
             .resizable()
             .scaledToFit()
             .frame(width: RecapMetrics.explorerShake, height: RecapMetrics.explorerShake)
@@ -637,10 +637,12 @@ struct RecapStep: View {
 
 // MARK: - Pieces
 
-/// Close and the four step squares, all done (lá tre with a tick); the page's name is only a
-/// VoiceOver heading ("Em đã học", "Nhớ nhé"), never printed nor read aloud.
+/// Close and the step squares (four, or three without Chơi, SK-078), all done (lá tre with a
+/// tick); the page's name is only a VoiceOver heading ("Em đã học", "Nhớ nhé"), never printed nor
+/// read aloud.
 private struct RecapHeader: View {
     let title: LocalizedStringKey
+    let steps: Int
     let onClose: () -> Void
     @Environment(\.ageGroup) private var ageGroup
 
@@ -650,7 +652,7 @@ private struct RecapHeader: View {
             PaperIconButton(.close, accessibilityLabel: Text("lesson.reward.close", bundle: .main), action: onClose)
                 .accessibilityIdentifier("lesson.back")
             ProgressSquares(
-                count: 4, current: 4,
+                count: steps, current: steps,
                 squareSize: ageGroup == .explorer ? ExplorerMetrics.pip : PaperMetrics.progressSquare,
                 accessibilityLabel: Text("lesson.recap.steps_done_a11y")
             )
@@ -731,7 +733,8 @@ private struct RecapSpeaker: View {
 
 /// Na's face between the gỉ đồng arrows of the shake (she was not right) or the nod (she was):
 /// the designer's `img/na-shake.svg`, `img/na-nod.svg`, built from `ArtSpeakerNa` and the arrows
-/// of `ArtExplorerShake` / `ArtExplorerNod` (no new art). Without a speaker, the shake or nod art.
+/// of the old Explorer nod / shake art (kept for Na's face, PM 30/11). Without a speaker, the
+/// thumbs up or down (`ArtExplorerThumbUp` / `ArtExplorerThumbDown`, Duy 30/11).
 /// VoiceOver: "Na said this. Na was (not) right".
 private struct SpeakerBadge: View {
     let speaker: String?
@@ -752,7 +755,7 @@ private struct SpeakerBadge: View {
                         .fill(Tokens.Palette.giDong)
                 }
             } else {
-                Image(nods ? "ArtExplorerNod" : "ArtExplorerShake", bundle: .main)
+                Image(nods ? "ArtExplorerThumbUp" : "ArtExplorerThumbDown", bundle: .main)
                     .resizable()
                     .scaledToFit()
             }

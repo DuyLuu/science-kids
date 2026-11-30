@@ -79,14 +79,9 @@ final class RecordingLog: ContentLog, @unchecked Sendable {
             Issue.record("learn[0] should be explore_groups")
         }
 
-        guard case .buildTray(let tray) = lesson.play else {
-            Issue.record("play should be build_tray, got \(lesson.play.type)")
-            return
-        }
-        #expect(tray.items.count == 8)
-        #expect(tray.capacity >= 3)
-        #expect(tray.messages.missing?.count == 3)
-        #expect(tray.successWhen == .allRequiredAndNoLimit)
+        // SK-078: the meal tray left the pack; lesson 1 has no `play` key (not `null`).
+        #expect(lesson.play == nil)
+        #expect(lesson.skipped.isEmpty)
 
         #expect(lesson.quiz.count == 6)
         #expect(lesson.quiz.map(\.key) == ["q1", "q2", "q3", "q4", "q5", "q6"])
@@ -193,13 +188,13 @@ final class RecordingLog: ContentLog, @unchecked Sendable {
 
     @Test func unknownPlayBlockIsKeptAsUnknown() throws {
         var object = try Fixtures.lessonObject()
-        var play = object["play"] as! [String: Any]
+        var play = try Fixtures.sortBlockObject()
         play["type"] = "fair_test"
         object["play"] = play
 
         let lesson = try ContentDecoder(log: RecordingLog()).decodeLesson(from: Fixtures.data(object))
-        #expect(lesson.play.isUnknown)
-        #expect(lesson.play.type == "fair_test")
+        #expect(lesson.play?.isUnknown == true)
+        #expect(lesson.play?.type == "fair_test")
         #expect(lesson.skipped.map(\.path) == ["/play"])
         #expect(lesson.quiz.count == 6)
     }
@@ -207,12 +202,12 @@ final class RecordingLog: ContentLog, @unchecked Sendable {
     @Test func playBlockInLearnIsDropped() throws {
         var object = try Fixtures.lessonObject()
         var learn = object["learn"] as! [[String: Any]]
-        learn.append(object["play"] as! [String: Any])
+        learn.append(try Fixtures.sortBlockObject())
         object["learn"] = learn
 
         let lesson = try ContentDecoder(log: RecordingLog()).decodeLesson(from: Fixtures.data(object))
         #expect(lesson.learn.count == 2)
-        #expect(lesson.skipped.map(\.kind) == [.block(type: "build_tray")])
+        #expect(lesson.skipped.map(\.kind) == [.block(type: "sort_into_groups")])
     }
 
     /// The app reads more loosely than the CLI (SK-009 decision 2).
@@ -236,23 +231,53 @@ final class RecordingLog: ContentLog, @unchecked Sendable {
     @Test func newEnumValuesDecode() throws {
         var object = try Fixtures.lessonObject()
         object["stage"] = "challenge"
-        var play = object["play"] as! [String: Any]
+        var play = try Fixtures.sortBlockObject()
         var groups = play["groups"] as! [[String: Any]]
         groups[0]["color"] = "xanh_la"
-        groups[3]["role"] = "sometimes"
         play["groups"] = groups
         object["play"] = play
 
         let lesson = try ContentDecoder(log: RecordingLog()).decodeLesson(from: Fixtures.data(object))
         #expect(lesson.stage.rawValue == "challenge")
         #expect(!lesson.stage.isKnown)
-        guard case .buildTray(let tray) = lesson.play else {
-            Issue.record("play should stay build_tray")
+        guard case .sortIntoGroups(let sort) = lesson.play else {
+            Issue.record("play should stay sort_into_groups")
             return
         }
-        #expect(tray.groups[0].color == ColorToken(rawValue: "xanh_la"))
-        #expect(!tray.groups[0].color.isKnown)
-        #expect(tray.groups[3].role.rawValue == "sometimes")
+        #expect(sort.groups[0].color == ColorToken(rawValue: "xanh_la"))
+        #expect(!sort.groups[0].color.isKnown)
+    }
+
+    /// SK-078: `play` is optional. No key and `null` (the schema refuses `null`, the app reads it
+    /// anyway) both give `nil`; encoding a lesson without Play writes no `play` key.
+    @Test func playIsOptional() throws {
+        var object = try Fixtures.lessonObject()
+        #expect(object["play"] == nil, "fixture lesson 1 has no play key")
+        let absent = try ContentDecoder().decodeLesson(from: Fixtures.data(object))
+        #expect(absent.play == nil)
+        object["play"] = NSNull()
+        let null = try ContentDecoder().decodeLesson(from: Fixtures.data(object))
+        #expect(null.play == nil)
+        #expect(null.skipped.isEmpty)
+        let encoded = try JSONEncoder().encode(absent)
+        let written = try #require(try JSONSerialization.jsonObject(with: encoded) as? [String: Any])
+        #expect(written["play"] == nil)
+        #expect(try ContentDecoder().decodeLesson(from: encoded) == absent)
+    }
+
+    /// SK-078: `fixtures/invalid/play-build-tray.json` (the retired meal tray, which packs before
+    /// SK-078 still hold): `.unknown`, listed in `skipped` at `/play`, no error.
+    @Test func retiredTrayDecodesAsUnknown() throws {
+        let data = try Data(contentsOf: Fixtures.invalid.appendingPathComponent("play-build-tray.json"))
+        let raw = try #require(try JSONSerialization.jsonObject(with: data) as? [String: Any])
+        let fileType = try #require((raw["play"] as? [String: Any])?["type"] as? String)
+        let log = RecordingLog()
+        let lesson = try ContentDecoder(log: log).decodeLesson(from: data)
+        #expect(lesson.play?.isUnknown == true)
+        #expect(lesson.play?.type == fileType)
+        #expect(lesson.skipped.map(\.path) == ["/play"])
+        #expect(log.entries.map(\.path) == ["/play"])
+        #expect(lesson.quiz.count == 6)
     }
 
     @Test func defaultsWhenOptionalFlagsAreAbsent() throws {
@@ -379,6 +404,13 @@ final class RecordingLog: ContentLog, @unchecked Sendable {
                 if name == "block-unknown-type.json" {
                     #expect(skipped.map(\.path) == ["/learn/1"])
                 }
+                // SK-078: the retired tray is skipped; `play: null` reads as no Play.
+                if name == "play-build-tray.json" {
+                    #expect(skipped.map(\.path) == ["/play"])
+                }
+                if name == "play-null.json" {
+                    #expect(skipped.isEmpty)
+                }
             } catch {
                 report.append("\(name): error \(error.path)")
                 #expect(rejectedByApp[name] == error.path, "\(name): \(error)")
@@ -388,66 +420,7 @@ final class RecordingLog: ContentLog, @unchecked Sendable {
     }
 }
 
-// MARK: - build_tray and fill_blank_bank helpers
-
-@Test func missingMessagesFollowGroupOrder() throws {
-    let lesson = try ContentDecoder().decodeLesson(from: Fixtures.lessonData())
-    guard case .buildTray(let tray) = lesson.play else {
-        Issue.record("play should be build_tray")
-        return
-    }
-    let requiredInGroupOrder = tray.groups.filter { $0.role == .required }.map(\.key)
-    #expect(Set(requiredInGroupOrder) == ["tray_carb", "tray_protein", "tray_veg"])
-    #expect(tray.missingMessagesInGroupOrder.map(\.group.key) == requiredInGroupOrder)
-
-    // SK-011: the fixture's `groups` order changes (main session, 29/10), so the order is not
-    // pinned here. Reverse `groups` in memory instead: the messages follow `groups`, never the
-    // order the file writes `missing` in.
-    var object = try Fixtures.lessonObject()
-    var play = try #require(object["play"] as? [String: Any])
-    let groups = try #require(play["groups"] as? [[String: Any]])
-    play["groups"] = Array(groups.reversed())
-    object["play"] = play
-    let reversed = try ContentDecoder().decodeLesson(from: Fixtures.data(object))
-    guard case .buildTray(let reversedTray) = reversed.play else {
-        Issue.record("play should be build_tray")
-        return
-    }
-    let reversedOrder = Array(requiredInGroupOrder.reversed())
-    #expect(reversedTray.missingMessagesInGroupOrder.map(\.group.key) == reversedOrder)
-    let messages = Dictionary(uniqueKeysWithValues: tray.missingMessagesInGroupOrder.map { ($0.group.key, $0.message.en) })
-    #expect(reversedTray.missingMessagesInGroupOrder.first?.message.en == messages[reversedOrder[0]])
-}
-
-/// SK-072: `success_when` is an enum: `fill_no_limit` (Explorer) decodes, its `messages.full` and
-/// `missing` may be left out; an unknown value decodes as the stricter `all_required_and_no_limit`.
-@Test func traySuccessRuleDecodes() throws {
-    func tray(_ edit: (inout [String: Any]) -> Void) throws -> BuildTray {
-        var object = try Fixtures.lessonObject()
-        var play = try #require(object["play"] as? [String: Any])
-        edit(&play)
-        object["play"] = play
-        let lesson = try ContentDecoder().decodeLesson(from: Fixtures.data(object))
-        guard case .buildTray(let tray) = lesson.play else { throw CocoaError(.coderInvalidValue) }
-        return tray
-    }
-    #expect(try tray { _ in }.successWhen == .allRequiredAndNoLimit)
-    let fill = try tray { play in
-        play["success_when"] = "fill_no_limit"
-        var messages = play["messages"] as? [String: Any] ?? [:]
-        messages["full"] = nil
-        messages["missing"] = nil
-        play["messages"] = messages
-    }
-    #expect(fill.successWhen == .fillNoLimit)
-    #expect(fill.messages.full == nil)
-    #expect(fill.messages.missing == nil)
-    #expect(fill.missingMessagesInGroupOrder.isEmpty)
-    #expect(try tray { $0["success_when"] = "something_else" }.successWhen == .allRequiredAndNoLimit)
-    // Encoding writes the schema's name back.
-    let encoded = try JSONEncoder().encode(TraySuccessRule.fillNoLimit)
-    #expect(String(decoding: encoded, as: UTF8.self) == "\"fill_no_limit\"")
-}
+// MARK: - fill_blank_bank helpers
 
 @Test func fillBlankSegments() throws {
     #expect(SentenceSegment.split("Carbohydrates give us {1}.") == [

@@ -21,7 +21,7 @@ enum DiscovererMetrics {
     /// `q3-select`: the square of a multi_choice card (top right), its check.
     static let checkBox: CGFloat = 28
     static let checkIcon: CGFloat = 16
-    /// `w2-ask`: the true / false nod and shake (`150`; Na `140`), the icon inside.
+    /// `w2-ask`: the true / false thumbs up and down (`150`; Na `140`), the icon inside.
     static let trueFalseHeight: CGFloat = 150
     static let trueFalseHeightNa: CGFloat = 140
     static let trueFalseIcon: CGFloat = 86
@@ -98,6 +98,8 @@ struct DiscovererQuestionStep: View {
     @State private var chosen: [String] = []
     /// fill_blank_bank with several blanks: the words placed so far.
     @State private var placed: [String] = []
+    /// arrange_board: the bank card lifted (tap a card, then a place).
+    @State private var arrangeSelected: String?
     @Environment(\.speechPlayer) private var speech
     @Environment(\.layoutMetrics) private var metrics
     @Environment(\.dynamicTypeSize) private var dynamicTypeSize
@@ -305,9 +307,44 @@ struct DiscovererQuestionStep: View {
             .reveal(order: 3)
         case .pictureBarChart(let chart):
             barChart(chart)
+        case .arrangeBoard(let board):
+            arrangeBoard(board)
         case .unknown:
             EmptyView()
         }
+    }
+
+    // MARK: arrange_board (SK-080, ráp rồi chấm)
+
+    /// The question's board (`ArrangeBoardView`, `check_all`): the tries are the checks; after a
+    /// wrong check the right places stay locked and the other cards are back in the bank; out of
+    /// checks the right cards show. The check is the bottom arrow ("Done, check").
+    @ViewBuilder private func arrangeBoard(_ board: ArrangeBoardFields) -> some View {
+        if let state = session.arrangeQuizState(item, in: phase) {
+            let out: Bool = if case .done(false, _, _) = status { true } else { false }
+            ArrangeBoardView(
+                board: board, bank: status.isDone ? [] : session.shownArrangeCards(item), state: state, oneAtATime: false,
+                litSlot: nil, reveal: out, editable: isEditing, mode: mode, title: item.prompt, selected: $arrangeSelected,
+                onCard: { key in speech?.play(session.utterance("word.\(key)", board.card(key)?.label)) },
+                onPlace: { card, slot in session.arrangeQuizMove(.place(card, to: slot), for: item, in: phase) },
+                onTake: { slot in session.arrangeQuizMove(.take(slot), for: item, in: phase) }
+            )
+            .reveal(order: 3)
+        }
+    }
+
+    private var arrangeFull: Bool {
+        guard case .arrangeBoard(let board) = item.answer, let state = session.arrangeQuizState(item, in: phase) else { return false }
+        return state.placed.count == board.slots.count
+    }
+
+    private func arrangeCheck() {
+        guard isEditing, arrangeFull else { return }
+        let before = tries.count
+        arrangeSelected = nil
+        session.arrangeQuizMove(.check, for: item, in: phase)
+        guard session.tries(for: item, in: phase).count > before else { return }
+        speech?.play(session.explorerAnswerUtterance(item, name: nil, status: status))
     }
 
     /// `picture_bar_chart` (A2 `chart-ask`; dev 14/11; SK-047 `c-ask`): bars left to right in
@@ -587,7 +624,7 @@ struct DiscovererQuestionStep: View {
                 } label: {
                     ExplorerCardFace(look: look, showsRetry: status.isRetry, height: height) {
                         VStack(spacing: Tokens.Space.s6) {
-                            Image(value ? "ArtExplorerNod" : "ArtExplorerShake", bundle: .main)
+                            Image(value ? "ArtExplorerThumbUp" : "ArtExplorerThumbDown", bundle: .main)
                                 .resizable()
                                 .scaledToFit()
                                 .frame(width: metrics.illustration(DiscovererMetrics.trueFalseIcon), height: metrics.illustration(DiscovererMetrics.trueFalseIcon))
@@ -739,6 +776,13 @@ struct DiscovererQuestionStep: View {
                 nextLabel: nextLabel,
                 action: session.advance
             )
+        } else if case .arrangeBoard = item.answer {
+            BottomBar {
+                ArrowButton(label: "lesson.arrange.a11y.check", action: arrangeCheck)
+                    .disabled(!arrangeFull || !isEditing)
+                    .accessibilityHint(arrangeFull ? Text(verbatim: "") : Text("lesson.arrange.a11y.fill_first", bundle: .main))
+                    .accessibilityIdentifier("lesson.arrange.check")
+            }
         } else if case .multiChoice = item.answer {
             BottomBar {
                 ArrowButton(label: "lesson.multi.done") {

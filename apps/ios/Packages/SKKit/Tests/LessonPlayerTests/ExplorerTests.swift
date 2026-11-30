@@ -58,7 +58,8 @@ struct ExplorerTests {
         #expect(explorer.warmupItems.count == 2)
         #expect(explorer.steps.first == .warmup(index: 0))
         #expect(explorer.steps.contains(.learn))
-        #expect(explorer.steps.contains(.play))
+        // SK-078: the fixture's tray is gone and it has no baskets: no Chơi.
+        #expect(!explorer.steps.contains(.play))
         #expect(explorer.steps.last == .reward)
         let discoverer = try session(.discoverer)
         #expect(discoverer.quizItems.count == 6, "A2: Discoverer keeps the order question too")
@@ -179,14 +180,13 @@ struct ExplorerTests {
 
     // MARK: Học and Chơi (lượt 2)
 
-    @Test func explorerReadsTheGameInstructionAndGroupSentences() throws {
+    /// SK-078: the game's instruction is the baskets' now (`SortSessionTests`); a lesson without
+    /// Chơi says nothing for it.
+    @Test func explorerReadsTheGroupSentences() throws {
         let session = try session()
-        #expect(session.autoplayUtterance(for: .play)?.id == "play.message")
+        #expect(session.autoplayUtterance(for: .play) == nil)
         let group = try #require(session.exploreBlock?.groups.first)
         #expect(session.explorerGroupUtterance(group).id == "learn.explore.\(group.key)")
-        let tray = try #require(session.tray)
-        session.tapTrayItem(tray.items[0].key)
-        #expect(session.explorerTrayTapUtterance(tray.items[0]).id == "play.tap.\(tray.items[0].key).1")
     }
 
     /// SK-043 hướng A: one page per group, then "Từ mới"; the page shown reads itself (name,
@@ -298,59 +298,6 @@ struct ExplorerTests {
         #expect(named.clips == wrong.label.voiceClips(for: .both) + plain.clips)
         let done = try #require(session.resultUtterance(item, status: .done(correct: true, firstTry: true, last: .selected("x"))))
         #expect(done.clips == item.explanationCorrect.voiceClips(for: .both))
-    }
-
-    /// SK-072: Explorer `fill_no_limit` (as `sinh-vat-song-o-dau/01`, `capacity: 2`): any two
-    /// right items fill the tray, even of one group; a `limit` item is refused and never goes on.
-    @Test func twoPlaceTrayFillsWithAnyTwoRightItems() throws {
-        var object = try #require(try JSONSerialization.jsonObject(with: Data(contentsOf: Self.lessonURL)) as? [String: Any])
-        var play = try #require(object["play"] as? [String: Any])
-        #expect(play["success_when"] as? String == "fill_no_limit")
-        play["capacity"] = 2
-        var groups = try #require(play["groups"] as? [[String: Any]])
-        var plant = groups[0]
-        plant["key"] = "tray_plant"
-        plant["label"] = ["en": "Plant", "vi": "Cây"]
-        groups.append(plant)
-        var rock = groups[0]
-        rock["key"] = "tray_rock"
-        rock["label"] = ["en": "Not alive", "vi": "Không sống"]
-        rock["role"] = "limit"
-        groups.append(rock)
-        play["groups"] = groups
-        var items = try #require(play["items"] as? [[String: Any]])
-        var cow = items[0]
-        cow["key"] = "tray_cow"
-        cow["label"] = ["en": "cow", "vi": "bò"]
-        var stone = items[0]
-        stone["key"] = "tray_stone"
-        stone["label"] = ["en": "stone", "vi": "đá"]
-        stone["group"] = "tray_rock"
-        items += [cow, stone]
-        play["items"] = items
-        object["play"] = play
-        let lesson = try ContentDecoder().decodeLesson(from: JSONSerialization.data(withJSONObject: object))
-        let session = LessonSession(
-            lesson: lesson, rules: try Self.rules(),
-            context: .init(childId: UUID(), timeZone: .current, languageMode: .bilingual, voiceMode: .both, presentation: .explorer),
-            store: AttemptStore(directory: directory)
-        )
-        let tray = try #require(session.tray)
-        #expect(tray.successWhen == .fillNoLimit)
-        #expect(tray.messages.full == nil && tray.messages.missing == nil)
-        #expect(session.addToTray("tray_hen") == .added)
-        #expect(session.trayState?.success == false)
-        #expect(session.trayState?.message == .start, "fill_no_limit: not yet full is `start`, never `missing`")
-        #expect(session.trayState?.missing == [])
-        #expect(session.trayMessage == tray.messages.start)
-        #expect(session.addToTray("tray_stone") == .refused)
-        #expect(session.trayState?.tray == ["tray_hen"])
-        #expect(session.trayState?.refused == true)
-        #expect(session.trayMessage == tray.messages.hasLimited)
-        #expect(session.addToTray("tray_cow") == .added, "two animals, no plant: still right")
-        #expect(session.trayState?.success == true)
-        #expect(session.trayState?.refused == false)
-        #expect(session.trayState?.tray == ["tray_hen", "tray_cow"])
     }
 
     // MARK: Reward (D1)

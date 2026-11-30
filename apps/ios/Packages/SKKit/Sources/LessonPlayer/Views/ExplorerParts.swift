@@ -141,6 +141,7 @@ func triedKeys(_ tries: [Try]) -> [String] {
         case .selected(let key): key
         case .value(let value): String(value)
         case .selectedSet(let keys), .filled(let keys), .order(let keys): keys.joined(separator: ",")
+        case .board(let board): board.keys.sorted().compactMap { board[$0] }.joined(separator: ",")
         }
     }
 }
@@ -156,11 +157,27 @@ struct ExplorerCardFace<Content: View>: View {
     let height: CGFloat
     /// The seal of a right card; off on the places of an order but the last (one seal a row).
     var showsSeal = true
+    /// SK-084: the hint on the right answer changes the paper (`ChoiceHintLook`); the motion is
+    /// `choiceHint(_:)` on the button.
+    var hint: ChoiceHintLevel = .off
     @ViewBuilder let content: Content
+    @ReducedMotion private var reduced
+
+    init(look: ExplorerCardLook, showsRetry: Bool, height: CGFloat, showsSeal: Bool = true, hint: ChoiceHintLevel = .off,
+         @ViewBuilder content: () -> Content) {
+        self.look = look
+        self.showsRetry = showsRetry
+        self.height = height
+        self.showsSeal = showsSeal
+        self.hint = hint
+        self.content = content()
+    }
 
     var body: some View {
         let radius = Tokens.Radius.explorer
         let peeled = look == .tried
+        let fill = ChoiceHintLook.fill(hint, reduced: reduced) ?? look.fill
+        let shadow = ChoiceHintLook.shadow(hint) ?? look.shadow
         ZStack {
             content
                 .grayscale(peeled ? 1 : 0)
@@ -169,8 +186,8 @@ struct ExplorerCardFace<Content: View>: View {
         .frame(maxWidth: .infinity, minHeight: height, maxHeight: height)
         .background {
             PeeledCard(radius: radius, peel: peeled ? ExplorerMetrics.peel : 0)
-                .fill(look.fill)
-                .paperShadow(look.shadow, in: PeeledCard(radius: radius, peel: peeled ? ExplorerMetrics.peel : 0))
+                .fill(fill)
+                .paperShadow(shadow, in: PeeledCard(radius: radius, peel: peeled ? ExplorerMetrics.peel : 0))
         }
         .overlay(alignment: .topTrailing) {
             if peeled {
@@ -198,6 +215,7 @@ struct ExplorerCardFace<Content: View>: View {
             }
         }
         .paperStateAnimation(value: look)
+        .paperStateAnimation(value: hint)
     }
 }
 
@@ -433,6 +451,8 @@ struct ExplorerNextButton: View {
     var held = false
     /// The page's play the gate counts: its utterance id and the cells before it starts.
     var listening: (id: String, clips: Int)?
+    /// SK-084: `false` while another piece is the screen's loop (the strong hint of a question).
+    var nudges = true
     let action: () -> Void
     @Environment(\.ageGroup) private var ageGroup
     @ReducedMotion private var reduced
@@ -468,7 +488,7 @@ struct ExplorerNextButton: View {
                     .accessibilityHidden(true)
             }
         }
-        .modifier(LoopMotion(preset: Tokens.Motion.Preset.nudge, active: !held))
+        .modifier(LoopMotion(preset: Tokens.Motion.Preset.nudge, active: !held && nudges))
         .onChange(of: held) { was, now in
             if was, !now, !reduced { opens += 1 }
         }

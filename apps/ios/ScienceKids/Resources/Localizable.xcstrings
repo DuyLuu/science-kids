@@ -2557,6 +2557,312 @@
         }
       }
     },
+    "lesson.arrange.a11y.after_arrow %@" : {
+      "comment" : "Arrange board: VoiceOver hint of a place after a named arrow; %@ is the arrow's name. (SK-080)",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "After the arrow %@"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sau mũi tên %@"
+          }
+        }
+      }
+    },
+    "lesson.arrange.a11y.bank" : {
+      "comment" : "Arrange board: VoiceOver name of the group of cards to place. (SK-080)",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cards to place"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Thẻ để đặt"
+          }
+        }
+      }
+    },
+    "lesson.arrange.a11y.check" : {
+      "comment" : "Arrange board, Discoverer: VoiceOver label of the check button (an arrow only). (SK-080)",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Done, check"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Xong, kiểm tra"
+          }
+        }
+      }
+    },
+    "lesson.arrange.a11y.empty %lld %lld" : {
+      "comment" : "Arrange board: VoiceOver label of an empty place: its number and how many places (never its answer, SK-054). (SK-080)",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Place %1$lld of %2$lld, empty"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ô %1$lld trên %2$lld, trống"
+          }
+        }
+      }
+    },
+    "lesson.arrange.a11y.empty_named %@" : {
+      "comment" : "Arrange board: VoiceOver label of an empty place with a word (a layer); %@ is the place's word. (SK-080)",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Empty place: %@"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ô trống: %@"
+          }
+        }
+      }
+    },
+    "lesson.arrange.a11y.fill_first" : {
+      "comment" : "Arrange board, Discoverer: VoiceOver hint of the check button while the board is not full. (SK-080)",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Put every card first"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Đặt đủ thẻ trước"
+          }
+        }
+      }
+    },
+    "lesson.arrange.a11y.filled %@" : {
+      "comment" : "Arrange board, Discoverer: VoiceOver label of a place with a card not checked yet; %@ is the card's name. (SK-080)",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@, tap to take it out"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@, chạm để lấy ra"
+          }
+        }
+      }
+    },
+    "lesson.arrange.a11y.fixed %@" : {
+      "comment" : "Arrange board: VoiceOver label of a fixed place (a landmark); %@ is the card's name. (SK-080)",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@, placed already"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@, đã đặt sẵn"
+          }
+        }
+      }
+    },
+    "lesson.arrange.a11y.lifted" : {
+      "comment" : "Arrange board, Discoverer: VoiceOver value of the card lifted (tap a place next). (SK-080)",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "lifted"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "đang nhấc"
+          }
+        }
+      }
+    },
+    "lesson.arrange.a11y.lit" : {
+      "comment" : "Arrange board, Explorer: VoiceOver value of the place lit now. (SK-080)",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The lit place"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ô đang sáng"
+          }
+        }
+      }
+    },
+    "lesson.arrange.a11y.locked %@" : {
+      "comment" : "Arrange board: VoiceOver label of a place locked right; %@ is the card's name. (SK-080)",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@, locked"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@, đã khoá"
+          }
+        }
+      }
+    },
+    "lesson.arrange.a11y.place_n %lld" : {
+      "comment" : "Arrange board: a place without a word in “Put in …”. (SK-080)",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "place %lld"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ô %lld"
+          }
+        }
+      }
+    },
+    "lesson.arrange.a11y.put_in %@" : {
+      "comment" : "Arrange board, Discoverer: VoiceOver action on a card, one per open place; %@ is the place. (SK-080)",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Put in %@"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Đặt vào %@"
+          }
+        }
+      }
+    },
+    "lesson.arrange.a11y.put_in_lit" : {
+      "comment" : "Arrange board, Explorer: VoiceOver action on a card. (SK-080)",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Put in the lit place"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Đặt vào ô đang sáng"
+          }
+        }
+      }
+    },
+    "lesson.arrange.a11y.shown %@" : {
+      "comment" : "Arrange board: out of checks, a place that shows its right card; %@ is the card's name. (SK-080)",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@, the right card"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@, thẻ đúng"
+          }
+        }
+      }
+    },
+    "lesson.arrange.check_partial" : {
+      "comment" : "Arrange board, Discoverer: the bubble after a check with places still wrong, read by the mascot (content/ui-voice/strings.json, PM 29/11: no count). (SK-080)",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Not every card is right yet. Try again."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vẫn còn thẻ chưa đúng chỗ. Em thử lại nhé."
+          }
+        }
+      }
+    },
+    "lesson.arrange.revealed" : {
+      "comment" : "Arrange board, Discoverer: out of checks, the right cards show; read by the mascot (content/ui-voice/strings.json). (SK-080)",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Here is where each card goes. Look closely."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Đây là chỗ đúng của từng thẻ. Em xem kỹ nhé."
+          }
+        }
+      }
+    },
     "lesson.back" : {
       "comment" : "Lesson header: back button (icon only), leaves the lesson; the attempt stays saved.",
       "extractionState" : "manual",
@@ -2666,7 +2972,7 @@
       }
     },
     "lesson.explorer.false" : {
-      "comment" : "Explorer quiz: VoiceOver label of the shake card (not true), which shows no word (SK-026 D2, SK-040).",
+      "comment" : "Explorer quiz: VoiceOver label of the thumbs-down card (not true), which shows no word (SK-026 D2, SK-040).",
       "extractionState" : "manual",
       "localizations" : {
         "en" : {
@@ -2900,25 +3206,25 @@
       }
     },
     "lesson.explorer.tf_intro" : {
-      "comment" : "Explorer quiz: subtitle under the first true/false question of a lesson, how to answer with the nod and shake cards. No voice clip yet (interface voice open in SK-026). Wording from canvas Explorer-QuizTF, to be checked by content-editor (SK-040).",
+      "comment" : "Explorer quiz: subtitle under the first true/false question of a lesson, how to answer with the thumbs-up and thumbs-down cards (Duy 30/11). Voiced: ui-voice clip from content/ui-voice/strings.json, words must match character for character (content-editor 30/11, SK-084).",
       "extractionState" : "manual",
       "localizations" : {
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "True? Tap the nod. Not true? Tap the shake."
+            "value" : "True? Tap the thumbs up. Not true? Tap the thumbs down."
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Đúng thì chạm bạn gật đầu, sai thì chạm bạn lắc đầu."
+            "value" : "Đúng thì chạm ngón tay cái chỉ lên, sai thì chạm ngón tay cái chỉ xuống."
           }
         }
       }
     },
     "lesson.explorer.true" : {
-      "comment" : "Explorer quiz: VoiceOver label of the nod card (true), which shows no word (SK-026 D2, SK-040).",
+      "comment" : "Explorer quiz: VoiceOver label of the thumbs-up card (true), which shows no word (SK-026 D2, SK-040).",
       "extractionState" : "manual",
       "localizations" : {
         "en" : {
@@ -2936,7 +3242,7 @@
       }
     },
     "lesson.explorer.true_false" : {
-      "comment" : "Explorer quiz: VoiceOver label of the nod and shake cards together (SK-040).",
+      "comment" : "Explorer quiz: VoiceOver label of the thumbs-up and thumbs-down cards together (SK-040).",
       "extractionState" : "manual",
       "localizations" : {
         "en" : {
@@ -3637,6 +3943,24 @@
         }
       }
     },
+    "lesson.play.a11y.basket_done %lld %lld %@" : {
+      "comment" : "Chơi · one basket at a time (SK-071 step 2): VoiceOver label of a small basket already full (lid and seal).",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Basket %1$lld of %2$lld: %3$@, done"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Giỏ %1$lld trên %2$lld: %3$@, đã đủ"
+          }
+        }
+      }
+    },
     "lesson.play.a11y.basket_empty %@" : {
       "comment" : "Chơi · baskets (SK-071): VoiceOver label of an empty basket; the group name comes from the content.",
       "extractionState" : "manual",
@@ -3651,6 +3975,60 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "%@, chưa có hình nào"
+          }
+        }
+      }
+    },
+    "lesson.play.a11y.basket_open_empty %lld %lld %@" : {
+      "comment" : "Chơi · one basket at a time (SK-071 step 2): VoiceOver label of the open basket with no picture yet: its place, how many baskets, its name (content).",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Basket %1$lld of %2$lld, open: %3$@, no pictures yet"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Giỏ %1$lld trên %2$lld, đang mở: %3$@, chưa có hình nào"
+          }
+        }
+      }
+    },
+    "lesson.play.a11y.basket_open_with %lld %lld %@ %@" : {
+      "comment" : "Chơi · one basket at a time (SK-071 step 2): VoiceOver label of the open basket: its place, how many baskets, its name, the names of the pictures in it (content).",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Basket %1$lld of %2$lld, open: %3$@, has %4$@"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Giỏ %1$lld trên %2$lld, đang mở: %3$@, có %4$@"
+          }
+        }
+      }
+    },
+    "lesson.play.a11y.basket_waiting %lld %lld %@" : {
+      "comment" : "Chơi · one basket at a time (SK-071 step 2): VoiceOver label of a small basket that opens later.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Basket %1$lld of %2$lld: %3$@, not open yet"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Giỏ %1$lld trên %2$lld: %3$@, chưa mở"
           }
         }
       }
@@ -3745,20 +4123,20 @@
         }
       }
     },
-    "lesson.play.a11y.unpick" : {
-      "comment" : "Chơi (SK-059): VoiceOver custom action, item picked (on the shelf).",
+    "lesson.play.a11y.sort_into_open" : {
+      "comment" : "Chơi · one basket at a time (SK-071 step 2): VoiceOver hint of a shelf picture (double-tap puts it in the open basket; never says right or wrong).",
       "extractionState" : "manual",
       "localizations" : {
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Remove it"
+            "value" : "Puts it in the open basket."
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Bỏ chọn"
+            "value" : "Bỏ vào giỏ đang mở."
           }
         }
       }
@@ -3835,128 +4213,110 @@
         }
       }
     },
-    "lesson.play.done" : {
-      "comment" : "Play: button once the picks meet the lesson's rule (generic: every build_tray lesson, not only meals).",
-      "extractionState" : "manual",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Done! Take the quiz"
-          }
-        },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Xong rồi! Làm quiz"
-          }
-        }
-      }
-    },
-    "lesson.play.hint.again.discoverer" : {
-      "comment" : "Chơi (SK-059): reminder after three big views with no pick, Discoverer.",
-      "extractionState" : "manual",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ready to pick? Tap a picture, then tap the tick button. Or drag a picture to a circle."
-          }
-        },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Em chọn được chưa? Em chạm một hình, rồi bấm nút có dấu tích. Hoặc em kéo hình vào ô tròn nhé."
-          }
-        }
-      }
-    },
-    "lesson.play.hint.again.explorer" : {
-      "comment" : "Chơi (SK-059): reminder after three big views with no pick, Explorer.",
-      "extractionState" : "manual",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Let's pick now! Tap a picture, then tap the tick. Or drag one into a circle."
-          }
-        },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Chọn thôi nào! Em chạm một hình, rồi bấm dấu tích. Hoặc em kéo hình vào ô tròn nhé."
-          }
-        }
-      }
-    },
     "lesson.play.hint.again.sort" : {
-      "comment" : "Chơi · baskets (SK-071): the reminder after three big views with no picture sorted, printed and read (ui-voice clip by the same key); the hand only taps. Words: content/ui-voice/strings.json (content-editor 27/11); copy them character for character.",
+      "comment" : "Chơi · baskets (SK-071): the reminder when the open basket got no picture for a while, printed and read (ui-voice clip by the same key). Step 2 words. Words: SK-071 \"Chữ chế độ từng giỏ một\" (content-editor 28–29/11); content/ui-voice/strings.json must carry the same words for the clip.",
       "extractionState" : "manual",
       "localizations" : {
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Let's fill the baskets! Tap a picture, then tap its basket."
+            "value" : "Your turn! Look at the basket. Tap a picture that fits."
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Xếp hình vào giỏ thôi nào! Em chạm một hình, rồi chạm vào giỏ của nó nhé."
+            "value" : "Đến lượt em rồi! Em nhìn cái giỏ, rồi chạm vào hình hợp với giỏ nhé."
           }
         }
       }
     },
-    "lesson.play.hint.first.discoverer" : {
-      "comment" : "Chơi (SK-059): the mascot's first-time hint, Discoverer (SK-073 T5 27/11: tap, then the tick button; no drag).",
+    "lesson.play.hint.again.sort_discoverer" : {
+      "comment" : "Chơi · Discoverer baskets (SK-079): the reminder when no picture was sorted yet after three big views closed, printed and read (ui-voice clip by the same key). Words: SK-079 \"Câu gợi ý Chơi Discoverer\" (content-editor 29/11); content/ui-voice/strings.json must carry the same words for the clip.",
       "extractionState" : "manual",
       "localizations" : {
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tap a picture to see it up close. Then tap the tick button to pick it."
+            "value" : "Your turn! Read the names on the baskets. Tap a picture, then tap its basket."
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Em chạm hình để xem rõ. Rồi bấm nút có dấu tích để chọn."
-          }
-        }
-      }
-    },
-    "lesson.play.hint.first.explorer" : {
-      "comment" : "Chơi (SK-059): the mascot's first-time hint, Explorer (content-editor 19/11; SK-073 T5 27/11: tap, then the tick; no drag).",
-      "extractionState" : "manual",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tap a picture to see it bigger. Then tap the tick to pick it."
-          }
-        },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Em chạm hình để xem to. Rồi bấm dấu tích để chọn."
+            "value" : "Đến lượt em rồi! Em đọc tên trên các giỏ nhé. Rồi chạm một hình, và chạm vào giỏ của nó."
           }
         }
       }
     },
     "lesson.play.hint.first.sort" : {
-      "comment" : "Chơi · baskets (SK-071): the mascot's first-time hint, printed and read (ui-voice clip by the same key); the hand only taps (SK-073 D2). Words: content/ui-voice/strings.json (content-editor 27/11); copy them character for character.",
+      "comment" : "Chơi · baskets (SK-071): the mascot's first-time hint, printed and read (ui-voice clip by the same key); the hand only taps a card of the open basket. Step 2 words (one basket at a time; the child never taps a basket). Words: SK-071 \"Chữ chế độ từng giỏ một\" (content-editor 28–29/11); content/ui-voice/strings.json must carry the same words for the clip.",
       "extractionState" : "manual",
       "localizations" : {
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tap a picture, then tap its basket."
+            "value" : "Look at the basket. Tap a picture that fits."
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Em chạm một hình, rồi chạm vào giỏ của nó nhé."
+            "value" : "Em nhìn cái giỏ nhé. Rồi chạm vào hình hợp với giỏ."
+          }
+        }
+      }
+    },
+    "lesson.play.hint.first.sort_discoverer" : {
+      "comment" : "Chơi · Discoverer baskets (SK-079): the mascot's first-time hint on the three open baskets, printed and read (ui-voice clip by the same key); the hand only taps a card. Words: SK-079 \"Câu gợi ý Chơi Discoverer\" (content-editor 29/11); content/ui-voice/strings.json must carry the same words for the clip.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tap a picture to see it up close. Then tap the basket where it belongs. You can also drag it there."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Em chạm vào một hình để xem to hơn. Rồi em chạm vào giỏ hợp với hình đó. Em cũng có thể kéo hình vào giỏ."
+          }
+        }
+      }
+    },
+    "lesson.play.listen_again" : {
+      "comment" : "Discoverer baskets: VoiceOver label of the speaker that replays the mascot's line (SK-079).",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Listen again"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nghe lại lời nhắn"
+          }
+        }
+      }
+    },
+    "lesson.play.listen_hint" : {
+      "comment" : "Discoverer baskets: VoiceOver label of the speaker while the bubble shows a card's feedback (it reads the hint only when tapped, SK-079).",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Listen to the hint"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nghe gợi ý"
           }
         }
       }
@@ -3979,74 +4339,20 @@
         }
       }
     },
-    "lesson.play.meter_missing" : {
-      "comment" : "VoiceOver value of a group chip: this required group has no pick yet.",
+    "lesson.play.sort.group_done" : {
+      "comment" : "Chơi · one basket at a time (SK-071 step 2): a basket full and closed, not the last one (the last reads the lesson's done line). App line, printed and read (ui-voice clip by the same key). Words: SK-071 \"Chữ chế độ từng giỏ một\" (content-editor 28–29/11); content/ui-voice/strings.json must carry the same words for the clip.",
       "extractionState" : "manual",
       "localizations" : {
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "missing"
+            "value" : "Basket done! Great job!"
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "còn thiếu"
-          }
-        }
-      }
-    },
-    "lesson.play.meter_ok" : {
-      "comment" : "VoiceOver value of a group chip: a pick of this required group is in place.",
-      "extractionState" : "manual",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "done"
-          }
-        },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "đã có"
-          }
-        }
-      }
-    },
-    "lesson.play.need %@" : {
-      "comment" : "Play: what the picks need; the group names come from the content.",
-      "extractionState" : "manual",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "You need %@"
-          }
-        },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Cần đủ %@"
-          }
-        }
-      }
-    },
-    "lesson.play.remove %@" : {
-      "comment" : "VoiceOver label of a pick in its place (button); the name comes from the content.",
-      "extractionState" : "manual",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Remove %@"
-          }
-        },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Bỏ chọn %@"
+            "value" : "Xong một giỏ rồi! Em giỏi lắm!"
           }
         }
       }
@@ -4069,38 +4375,38 @@
         }
       }
     },
-    "lesson.play.tray_a11y %lld %lld" : {
-      "comment" : "VoiceOver label of the places for the picks: filled / capacity.",
+    "lesson.play.sort.pick_group" : {
+      "comment" : "Chơi · one basket at a time (SK-071 step 2): said after the open basket's name, which stands alone before it (\"Walks. Tap the pictures for this basket.\"). App line, printed and read (ui-voice clip by the same key). Words: SK-071 \"Chữ chế độ từng giỏ một\" (content-editor 28–29/11); content/ui-voice/strings.json must carry the same words for the clip.",
       "extractionState" : "manual",
       "localizations" : {
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Your picks: %1$lld of %2$lld places filled"
+            "value" : "Tap the pictures for this basket."
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Em đã chọn: %1$lld trên %2$lld chỗ"
+            "value" : "Em chạm vào những hình hợp với giỏ này nhé."
           }
         }
       }
     },
-    "lesson.play.tray_label" : {
-      "comment" : "Play: line over the places for the picks (generic: every build_tray lesson).",
+    "lesson.play.xp_chip_a11y %lld" : {
+      "comment" : "Discoverer baskets: VoiceOver label of the XP chip in the header: the XP the game gives once every card is in (SK-079).",
       "extractionState" : "manual",
       "localizations" : {
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Your picks · tap one to take it off"
+            "value" : "Finish the game to get %lld XP"
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Em đã chọn · chạm vào để bỏ ra"
+            "value" : "Xong phần Chơi được %lld XP"
           }
         }
       }
@@ -4268,7 +4574,7 @@
       }
     },
     "lesson.recap.not_true_a11y" : {
-      "comment" : "SK-047 Tổng kết, Explorer: VoiceOver label of the shake on the question's photo.",
+      "comment" : "SK-047 Tổng kết, Explorer: VoiceOver label of the thumbs down on the question's photo.",
       "extractionState" : "manual",
       "localizations" : {
         "en" : {

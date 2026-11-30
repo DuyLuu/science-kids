@@ -69,6 +69,12 @@ public enum SortMessage: Hashable, Sendable {
     case shelf(item: String)
     /// Every card is in its basket; wins over every other key.
     case done
+    /// One basket at a time (T6): the card went into the open basket, which still waits for
+    /// more; the card's name.
+    case placed(item: String)
+    /// One basket at a time (T6): the card filled the open basket: it closes (short praise) and
+    /// the next basket opens. The last basket gives `done` instead.
+    case groupDone(group: String)
 
     /// The vector's spelling.
     public var code: String {
@@ -81,6 +87,8 @@ public enum SortMessage: Hashable, Sendable {
         case .wrong(let item): "wrong.\(item)"
         case .shelf(let item): "shelf.\(item)"
         case .done: "done"
+        case .placed(let item): "placed.\(item)"
+        case .groupDone(let group): "group_done.\(group)"
         }
     }
 }
@@ -100,14 +108,23 @@ public struct SortState: Hashable, Sendable {
     /// Every card is in its basket.
     public var done: Bool
     public var message: SortMessage
+    /// The mode the state was played in (`rules.playMode`).
+    public var mode: SortPlayMode
+    /// One basket at a time (T5): the open basket, the first in the block's order that still
+    /// has a card not placed; `nil` once every basket is closed. Always `nil` with every basket
+    /// at once (the vector has no `current_group` there).
+    public var currentGroup: String?
 
-    public init(placed: [SortPlacement], held: String?, wrongCounts: [(item: String, count: Int)], hinted: [String], done: Bool, message: SortMessage) {
+    public init(placed: [SortPlacement], held: String?, wrongCounts: [(item: String, count: Int)], hinted: [String], done: Bool, message: SortMessage,
+                mode: SortPlayMode = .allAtOnce, currentGroup: String? = nil) {
         self.placed = placed
         self.held = held
         self.wrongCounts = wrongCounts
         self.hinted = hinted
         self.done = done
         self.message = message
+        self.mode = mode
+        self.currentGroup = currentGroup
     }
 
     public func wrongCount(of item: String) -> Int {
@@ -123,6 +140,7 @@ public struct SortState: Hashable, Sendable {
             && lhs.wrongCounts.map(\.item) == rhs.wrongCounts.map(\.item)
             && lhs.wrongCounts.map(\.count) == rhs.wrongCounts.map(\.count)
             && lhs.hinted == rhs.hinted && lhs.done == rhs.done && lhs.message == rhs.message
+            && lhs.mode == rhs.mode && lhs.currentGroup == rhs.currentGroup
     }
 
     public func hash(into hasher: inout Hasher) {
@@ -133,6 +151,8 @@ public struct SortState: Hashable, Sendable {
         hasher.combine(hinted)
         hasher.combine(done)
         hasher.combine(message)
+        hasher.combine(mode)
+        hasher.combine(currentGroup)
     }
 }
 
@@ -167,6 +187,15 @@ public enum SortError: String, Error, Hashable, Sendable, CaseIterable {
 /// `done` wins over every other key. `hinted`: cards not placed with at least `rules.maxTries`
 /// wrong drops (decision 9: the caller passes `max_tries_by_format.sort_into_groups` or
 /// `max_tries`). Wrong counts start from 0 at each call (decision 12: not restored).
+///
+/// `rules.playMode == .oneGroupAtATime` (SK-071 step 2, T5–T8, cases 028–034): one basket open at
+/// a time, the first in `block.groups` with a card not placed (`currentGroup`, derived from
+/// `placed`, so the input keeps its shape). A tap on a card is the whole answer (nothing is ever
+/// held): its basket is the open one → in (`placed.<card>`; the basket now full → `group_done.<it>`
+/// and the next one opens; the last → `done`); another basket → not in, `wrong.<card>`. A tap on a
+/// basket: `pick_first`. A drag onto the open basket is a tap; onto another basket or outside:
+/// `shelf.<card>`, not a mistake. Wrong taps add up per open basket; at `maxTries` every card of
+/// that basket not placed is `hinted`; the count starts again at 0 when the next basket opens.
 public func sortIntoGroups(
     block: SortRules, placed: [SortPlacement], held: String?, actions: [SortAction], rules: Rules
 ) -> Result<SortState, SortError> {
@@ -192,6 +221,10 @@ public func sortIntoGroups(
           placed.allSatisfy({ groupOf[$0.item] == $0.group }),
           held.map({ key in !placed.contains { $0.item == key } }) ?? true
     else { return .failure(.invalidPlaced) }
+
+    if rules.playMode == .oneGroupAtATime {
+        return .success(sortOneGroupAtATime(block: block, groupOf: groupOf, placed: placed, actions: actions, rules: rules))
+    }
 
     var current = placed
     var wrong: [String: Int] = [:]
@@ -244,4 +277,69 @@ public func sortIntoGroups(
     let hinted = block.items.map(\.key).filter { !isPlaced($0) && wrong[$0, default: 0] >= rules.maxTries }
     let counts = block.items.compactMap { item in wrong[item.key].map { (item: item.key, count: $0) } }
     return .success(SortState(placed: current, held: hold, wrongCounts: counts, hinted: hinted, done: done, message: message))
+}
+
+/// The one-basket-at-a-time branch of `sortIntoGroups`, on input already checked. `held` of the
+/// input means nothing here and is ignored (README "Chưa phủ, cố ý": the reference engine does
+/// the same and returns `held: null`).
+private func sortOneGroupAtATime(
+    block: SortRules, groupOf: [String: String], placed: [SortPlacement], actions: [SortAction], rules: Rules
+) -> SortState {
+    var current = placed
+    var wrong: [String: Int] = [:]
+    var groupWrong = 0  // T7: wrong taps since the open basket opened
+    var message = SortMessage.start
+    func isPlaced(_ key: String) -> Bool { current.contains { $0.item == key } }
+    func openGroup() -> String? {
+        block.groups.first { group in block.items.contains { $0.group == group && !isPlaced($0.key) } }
+    }
+    var open = openGroup()
+    func put(_ card: String) {
+        if isPlaced(card) {
+            message = .locked(item: card)  // a card in a basket: its name again
+            return
+        }
+        guard let group = open, groupOf[card] == group else {
+            wrong[card, default: 0] += 1
+            groupWrong += 1
+            message = .wrong(item: card)
+            return
+        }
+        current.append(SortPlacement(item: card, group: group))
+        let next = openGroup()
+        if next != group {
+            open = next
+            groupWrong = 0
+            message = next == nil ? .done : .groupDone(group: group)
+        } else {
+            message = .placed(item: card)
+        }
+    }
+    for action in actions {
+        switch action {
+        case .pick(let item):
+            put(item)
+        case .basket:
+            message = .pickFirst  // nothing goes in, not a mistake
+        case .drag(let item, let to):
+            if isPlaced(item) {
+                message = .locked(item: item)
+            } else if let to, to == open {
+                put(item)
+            } else {
+                message = .shelf(item: item)  // outside, or a basket that is closed or not open yet
+            }
+        }
+    }
+    let done = current.count == block.items.count
+    if done { message = .done }
+    let hinted: [String]
+    if let open, groupWrong >= rules.maxTries {
+        hinted = block.items.filter { $0.group == open && !isPlaced($0.key) }.map(\.key)
+    } else {
+        hinted = []
+    }
+    let counts = block.items.compactMap { item in wrong[item.key].map { (item: item.key, count: $0) } }
+    return SortState(placed: current, held: nil, wrongCounts: counts, hinted: hinted, done: done, message: message,
+                     mode: .oneGroupAtATime, currentGroup: open)
 }

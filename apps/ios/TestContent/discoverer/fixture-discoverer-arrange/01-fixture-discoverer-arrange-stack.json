@@ -1,0 +1,470 @@
+{
+  "kind": "lesson",
+  "schema_version": 1,
+  "id": "00000000-0000-4000-8000-000000008012",
+  "topic_id": "00000000-0000-4000-8000-000000008011",
+  "slug": "fixture-discoverer-arrange-stack",
+  "order": 1,
+  "stage": "opener",
+  "title": {
+    "en": "Under the ground",
+    "vi": "Dưới mặt đất"
+  },
+  "objective": {
+    "en": "I can sort jobs of my brain.",
+    "vi": "Em xếp được các việc của bộ não."
+  },
+  "key_points": [
+    {
+      "en": "Your brain helps you think.",
+      "vi": "Bộ não giúp em suy nghĩ."
+    },
+    {
+      "en": "Your brain helps you move.",
+      "vi": "Bộ não giúp em cử động."
+    },
+    {
+      "en": "Your brain works without you thinking.",
+      "vi": "Bộ não làm việc cả khi em không nghĩ."
+    }
+  ],
+  "est_minutes": 5,
+  "warmup": [],
+  "learn": [
+    {
+      "id": "00000000-0000-4000-8000-000080800128",
+      "key": "explore",
+      "type": "explore_groups",
+      "version": 1,
+      "prompt": {
+        "en": "Tap each group",
+        "vi": "Chạm từng nhóm"
+      },
+      "groups": [
+        {
+          "key": "explore_head",
+          "label": {
+            "en": "Think",
+            "vi": "Suy nghĩ"
+          },
+          "color": "cham",
+          "sentence": {
+            "en": "Your brain helps you think.",
+            "vi": "Bộ não giúp em suy nghĩ."
+          },
+          "image": {
+            "alt": {
+              "en": "A head",
+              "vi": "Cái đầu"
+            }
+          },
+          "examples": [
+            {
+              "en": "read",
+              "vi": "đọc"
+            }
+          ]
+        },
+        {
+          "key": "explore_move",
+          "label": {
+            "en": "Move",
+            "vi": "Cử động"
+          },
+          "color": "do_son",
+          "sentence": {
+            "en": "Your brain helps you move.",
+            "vi": "Bộ não giúp em cử động."
+          },
+          "image": {
+            "alt": {
+              "en": "Legs kicking a ball",
+              "vi": "Đôi chân đá bóng"
+            }
+          },
+          "examples": [
+            {
+              "en": "kick",
+              "vi": "đá"
+            }
+          ]
+        },
+        {
+          "key": "explore_always",
+          "label": {
+            "en": "Always",
+            "vi": "Luôn luôn"
+          },
+          "color": "gi_dong",
+          "sentence": {
+            "en": "Your brain works while you sleep.",
+            "vi": "Bộ não làm việc cả khi em ngủ."
+          },
+          "image": {
+            "alt": {
+              "en": "A child asleep",
+              "vi": "Bạn nhỏ đang ngủ"
+            }
+          },
+          "examples": [
+            {
+              "en": "breathe",
+              "vi": "thở"
+            }
+          ]
+        }
+      ],
+      "complete_when": "all_seen"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "00000000-0000-4000-8000-00008080012d",
+      "key": "q1",
+      "format": "single_choice",
+      "version": 1,
+      "dok": 1,
+      "prompt": {
+        "en": "Which part of your body is in charge?",
+        "vi": "Bộ phận nào điều khiển cơ thể em?"
+      },
+      "hint": {
+        "en": "It is inside your head.",
+        "vi": "Nó nằm trong đầu em."
+      },
+      "explanation_correct": {
+        "en": "Yes! Your brain is in charge.",
+        "vi": "Đúng rồi! Bộ não điều khiển cơ thể."
+      },
+      "explanation_wrong": {
+        "en": "Your brain is in charge.",
+        "vi": "Bộ não điều khiển cơ thể."
+      },
+      "options": [
+        {
+          "key": "q1_brain",
+          "label": {
+            "en": "brain",
+            "vi": "bộ não"
+          },
+          "image": {
+            "alt": {
+              "en": "A brain",
+              "vi": "Bộ não"
+            }
+          },
+          "correct": true
+        },
+        {
+          "key": "q1_hand",
+          "label": {
+            "en": "hand",
+            "vi": "bàn tay"
+          },
+          "image": {
+            "alt": {
+              "en": "A hand",
+              "vi": "Bàn tay"
+            }
+          },
+          "correct": false
+        },
+        {
+          "key": "q1_foot",
+          "label": {
+            "en": "foot",
+            "vi": "bàn chân"
+          },
+          "image": {
+            "alt": {
+              "en": "A foot",
+              "vi": "Bàn chân"
+            }
+          },
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000008041",
+      "key": "q5",
+      "format": "arrange_board",
+      "version": 1,
+      "dok": 2,
+      "prompt": {
+        "en": "Put them from less water to more water.",
+        "vi": "Em xếp từ ít nước đến nhiều nước."
+      },
+      "hint": {
+        "en": "Which one holds the most water?",
+        "vi": "Chỗ nào chứa nhiều nước nhất?"
+      },
+      "explanation_correct": {
+        "en": "Yes. A lake holds the most water.",
+        "vi": "Đúng. Hồ chứa nhiều nước nhất."
+      },
+      "explanation_wrong": {
+        "en": "A raindrop is tiny. A lake is huge.",
+        "vi": "Giọt mưa rất nhỏ. Hồ rất lớn."
+      },
+      "layout": "axis",
+      "slots": [
+        {
+          "key": "q5_s1",
+          "answer": "q5_drop"
+        },
+        {
+          "key": "q5_s2",
+          "answer": "q5_puddle"
+        },
+        {
+          "key": "q5_s3",
+          "answer": "q5_pond"
+        },
+        {
+          "key": "q5_s4",
+          "answer": "q5_lake"
+        }
+      ],
+      "cards": [
+        {
+          "key": "q5_drop",
+          "label": {
+            "en": "Raindrop",
+            "vi": "Giọt mưa"
+          },
+          "image": {
+            "alt": {
+              "en": "Raindrop",
+              "vi": "Giọt mưa"
+            }
+          }
+        },
+        {
+          "key": "q5_puddle",
+          "label": {
+            "en": "Puddle",
+            "vi": "Vũng nước"
+          },
+          "image": {
+            "alt": {
+              "en": "Puddle",
+              "vi": "Vũng nước"
+            }
+          }
+        },
+        {
+          "key": "q5_pond",
+          "label": {
+            "en": "Pond",
+            "vi": "Ao"
+          },
+          "image": {
+            "alt": {
+              "en": "Pond",
+              "vi": "Ao"
+            }
+          }
+        },
+        {
+          "key": "q5_lake",
+          "label": {
+            "en": "Lake",
+            "vi": "Hồ"
+          },
+          "image": {
+            "alt": {
+              "en": "Lake",
+              "vi": "Hồ"
+            }
+          }
+        }
+      ],
+      "axis": {
+        "ends": {
+          "low": {
+            "en": "Less water",
+            "vi": "Ít nước"
+          },
+          "high": {
+            "en": "More water",
+            "vi": "Nhiều nước"
+          }
+        }
+      }
+    }
+  ],
+  "vocab": [
+    {
+      "id": "00000000-0000-4000-8000-00008080012b",
+      "key": "brain",
+      "term": {
+        "en": "brain",
+        "vi": "bộ não"
+      },
+      "example": {
+        "en": "My brain helps me think.",
+        "vi": "Bộ não giúp em suy nghĩ."
+      }
+    }
+  ],
+  "reward": {
+    "collectible": {
+      "id": "00000000-0000-4000-8000-00008080012c",
+      "key": "brain_card",
+      "set": "body",
+      "name": {
+        "en": "brain",
+        "vi": "Bộ não"
+      },
+      "tag": {
+        "en": "Body",
+        "vi": "Cơ thể"
+      },
+      "image": {
+        "alt": {
+          "en": "A brain",
+          "vi": "Bộ não"
+        }
+      },
+      "fact": {
+        "en": "Your brain is in charge of your body.",
+        "vi": "Bộ não điều khiển cơ thể em."
+      },
+      "rarity": "common"
+    }
+  },
+  "play": {
+    "id": "00000000-0000-4000-8000-000000008031",
+    "key": "arrange",
+    "type": "arrange_board",
+    "version": 1,
+    "prompt": {
+      "en": "What is under the ground?",
+      "vi": "Dưới mặt đất có gì?"
+    },
+    "layout": "stack",
+    "slots": [
+      {
+        "key": "arrange_s1",
+        "answer": "arrange_grass",
+        "label": {
+          "en": "Ground",
+          "vi": "Mặt đất"
+        }
+      },
+      {
+        "key": "arrange_s2",
+        "answer": "arrange_soil",
+        "label": {
+          "en": "Soil",
+          "vi": "Lớp đất"
+        }
+      },
+      {
+        "key": "arrange_s3",
+        "answer": "arrange_groundwater",
+        "label": {
+          "en": "Water layer",
+          "vi": "Tầng chứa nước"
+        }
+      },
+      {
+        "key": "arrange_s4",
+        "answer": "arrange_rock",
+        "label": {
+          "en": "Rock",
+          "vi": "Đá"
+        }
+      }
+    ],
+    "cards": [
+      {
+        "key": "arrange_grass",
+        "label": {
+          "en": "Grass and trees",
+          "vi": "Cỏ và cây"
+        },
+        "image": {
+          "alt": {
+            "en": "Grass and trees",
+            "vi": "Cỏ và cây"
+          }
+        },
+        "feedback": {
+          "en": "What grows in the sun?",
+          "vi": "Thứ gì mọc dưới nắng?"
+        }
+      },
+      {
+        "key": "arrange_soil",
+        "label": {
+          "en": "Roots and worms",
+          "vi": "Rễ và giun"
+        },
+        "image": {
+          "alt": {
+            "en": "Roots and worms",
+            "vi": "Rễ và giun"
+          }
+        },
+        "feedback": {
+          "en": "What lives just under the grass?",
+          "vi": "Thứ gì sống ngay dưới cỏ?"
+        }
+      },
+      {
+        "key": "arrange_groundwater",
+        "label": {
+          "en": "Wet sand",
+          "vi": "Cát ướt"
+        },
+        "image": {
+          "alt": {
+            "en": "Wet sand",
+            "vi": "Cát ướt"
+          }
+        },
+        "feedback": {
+          "en": "Where does rain water stop?",
+          "vi": "Nước mưa dừng ở đâu?"
+        }
+      },
+      {
+        "key": "arrange_rock",
+        "label": {
+          "en": "Solid rock",
+          "vi": "Đá liền"
+        },
+        "image": {
+          "alt": {
+            "en": "Solid rock",
+            "vi": "Đá liền"
+          }
+        },
+        "feedback": {
+          "en": "What is at the very bottom?",
+          "vi": "Thứ gì ở dưới cùng?"
+        }
+      }
+    ],
+    "background_image": {
+      "alt": {
+        "en": "Layers under the ground",
+        "vi": "Các tầng dưới mặt đất"
+      },
+      "brief": "[hình vẽ] nuoc-ngam.svg"
+    },
+    "messages": {
+      "start": {
+        "en": "Put each card on its layer.",
+        "vi": "Em đặt mỗi thẻ vào đúng tầng."
+      },
+      "done": {
+        "en": "Well done! Water hides under the soil.",
+        "vi": "Giỏi quá! Nước nằm dưới lớp đất."
+      }
+    }
+  },
+  "thinking_tool": "layer"
+}

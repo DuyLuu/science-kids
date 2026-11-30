@@ -40,25 +40,13 @@ struct LessonFixture {
 
     let warmup: [Question]
     let quiz: [Question]
-    /// One item per required group, in `groups` order: a balanced tray.
-    let balancedTray: [String]
-    /// Tray texts by message key (`start`, `full`, `balanced`, `has_limited`, `missing.<group>`), EN.
-    let trayMessagesEN: [String: String]
     /// Keys of the explore groups.
     let exploreGroups: [String]
-    /// Names of Chơi's tray groups, EN and VI (the group chips `lesson.meter.*` print one of them).
-    let trayGroupLabels: Set<String>
-    /// Names (EN and VI) of the tray groups drawn in vàng hoè: the audit measures their dot on
-    /// giấy (2.0:1), the pair SK-011 allows (SK-060).
-    let lowContrastGroupLabels: Set<String>
-    /// The tray's groups in the block's order: the required ones, then the limit ones.
-    let requiredGroups: [String]
-    let limitGroups: [String]
-    /// Item keys of each group, in the block's order.
-    let itemsByGroup: [String: [String]]
-    /// Every item key on the shelf, in the block's order.
-    let trayItems: [String]
-    let trayCapacity: Int
+    /// SK-078: whether the lesson has a `play` key (the sample lesson's tray left the pack: no).
+    let hasPlay: Bool
+    /// SK-079 (29/11 pack `63dac8bca3f4`): the cards of its baskets and their basket (the sample
+    /// lesson has baskets again); empty without `sort_into_groups`.
+    let sortCards: [(key: String, group: String)]
     let xpPerCorrect: Int
     let xpLessonComplete: Int
     let xpGameComplete: Int
@@ -93,45 +81,14 @@ struct LessonFixture {
             throw NSError(domain: "LessonFixture", code: 2, userInfo: [NSLocalizedDescriptionKey: "lesson \(lessonID) is in no topic of content/syllabus.json"])
         }
         let discoverer = rules["discoverer"] as? [String: Any] ?? [:]
-        let play = lesson["play"] as? [String: Any] ?? [:]
-        let groups = play["groups"] as? [[String: Any]] ?? []
-        let items = play["items"] as? [[String: Any]] ?? []
-        let required = groups.filter { $0["role"] as? String == "required" }.compactMap { $0["key"] as? String }
-        let limit = groups.filter { $0["role"] as? String == "limit" }.compactMap { $0["key"] as? String }
-        var byGroup: [String: [String]] = [:]
-        for item in items {
-            guard let key = item["key"] as? String, let group = item["group"] as? String else { continue }
-            byGroup[group, default: []].append(key)
-        }
-        let messages = play["messages"] as? [String: Any] ?? [:]
-        var texts: [String: String] = [:]
-        for key in ["start", "full", "balanced", "has_limited"] {
-            texts[key] = en(messages[key])
-        }
-        // Discoverer A2 (`play-start`): an empty tray prints the block's prompt, not `messages.start`.
-        texts["prompt"] = en(play["prompt"])
-        for (group, text) in messages["missing"] as? [String: Any] ?? [:] {
-            texts["missing.\(group)"] = en(text)
-        }
         let explore = (lesson["learn"] as? [[String: Any]] ?? []).first { $0["type"] as? String == "explore_groups" }
         let threshold = discoverer["pass_threshold"] as? [String: Any] ?? [:]
-        func labels(_ group: [String: Any]) -> [String] {
-            let label = group["label"] as? [String: Any] ?? [:]
-            return [label["en"] as? String, label["vi"] as? String].compactMap { $0 }
-        }
         return LessonFixture(
             warmup: (lesson["warmup"] as? [[String: Any]] ?? []).map(question),
             quiz: (lesson["quiz"] as? [[String: Any]] ?? []).map(question),
-            balancedTray: required.compactMap { byGroup[$0]?.first },
-            trayMessagesEN: texts,
             exploreGroups: (explore?["groups"] as? [[String: Any]] ?? []).compactMap { $0["key"] as? String },
-            trayGroupLabels: Set(groups.flatMap(labels)),
-            lowContrastGroupLabels: Set(groups.filter { $0["color"] as? String == "vang_hoe" }.flatMap(labels)),
-            requiredGroups: required,
-            limitGroups: limit,
-            itemsByGroup: byGroup,
-            trayItems: items.compactMap { $0["key"] as? String },
-            trayCapacity: play["capacity"] as? Int ?? 0,
+            hasPlay: lesson["play"] != nil && !(lesson["play"] is NSNull),
+            sortCards: sortCards(of: lesson),
             xpPerCorrect: discoverer["xp_per_correct"] as? Int ?? 0,
             xpLessonComplete: discoverer["xp_lesson_complete"] as? Int ?? 0,
             xpGameComplete: discoverer["xp_game_complete"] as? Int ?? 0,
@@ -159,6 +116,11 @@ struct LessonFixture {
             }
         }
         throw NSError(domain: "LessonFixture", code: 4, userInfo: [NSLocalizedDescriptionKey: "lesson \(id) is in no pack.json under \(topics.path): build the pack first"])
+    }
+
+    private static func sortCards(of lesson: [String: Any]) -> [(key: String, group: String)] {
+        guard let play = lesson["play"] as? [String: Any], play["type"] as? String == "sort_into_groups" else { return [] }
+        return (play["items"] as? [[String: Any]] ?? []).map { ($0["key"] as? String ?? "", $0["group"] as? String ?? "") }
     }
 
     private static func en(_ spoken: Any?) -> String { (spoken as? [String: Any])?["en"] as? String ?? "" }
@@ -298,7 +260,38 @@ enum A2Lesson {
         tap(app, "lesson.result.next", timeout: 10, file: file, line: line)
     }
 
-    /// Học: turns every page, then goes on to Chơi.
+    /// SK-078: Học of a lesson without Chơi: turns every page; the last page's arrow (VoiceOver
+    /// "Go to the quiz") leaves Học, and no Chơi opens. The caller waits for its quiz screen
+    /// (`waitQuiz`, Discoverer; the Explorer quiz has no printed prompt).
+    static func learnToQuiz(_ app: XCUIApplication, file: StaticString = #filePath, line: UInt = #line) {
+        let page = element(app, "lesson.learn.page")
+        XCTAssertTrue(page.waitForExistence(timeout: 10), "Học did not open; on screen: \(screenNow(app))", file: file, line: line)
+        var turns = 0
+        while page.exists, turns < 12 {
+            tap(app, "lesson.explorer.next", file: file, line: line)
+            turns += 1
+            _ = page.waitForNonExistence(timeout: 1)
+        }
+        XCTAssertFalse(page.exists, "Học did not end after \(turns) pages; on screen: \(screenNow(app))", file: file, line: line)
+        XCTAssertFalse(element(app, "lesson.play.message").waitForExistence(timeout: 1),
+                       "a lesson without play opened Chơi; on screen: \(screenNow(app))", file: file, line: line)
+    }
+
+    /// Học, then the baskets when the lesson has `cards` (every card through its small basket,
+    /// `PlayDrag.sortAll`), up to the first quiz question; without cards Học goes to the quiz
+    /// (SK-078). The 29/11 pack gave the sample lesson baskets again (SK-079).
+    static func learnThroughPlay(_ app: XCUIApplication, cards: [(key: String, group: String)], slug: String,
+                                 file: StaticString = #filePath, line: UInt = #line) {
+        if cards.isEmpty {
+            learnToQuiz(app, file: file, line: line)
+        } else {
+            learn(app, file: file, line: line)
+            PlayDrag.sortAll(app, cards, slug: slug, file: file, line: line)
+        }
+        waitQuiz(app, file: file, line: line)
+    }
+
+    /// Học: turns every page, then goes on to Chơi (a lesson with baskets).
     static func learn(_ app: XCUIApplication, file: StaticString = #filePath, line: UInt = #line) {
         XCTAssertTrue(element(app, "lesson.learn.page").waitForExistence(timeout: 10), "Học did not open; on screen: \(screenNow(app))", file: file, line: line)
         var turns = 0

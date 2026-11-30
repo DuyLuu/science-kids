@@ -7,8 +7,8 @@ import SwiftUI
 /// SK-059 designer round 2 (Duy 19/11: a shelf of ≤ 6 items is always 2 columns on iPhone, "Cả
 /// hai" included, no scrolling): the part above the shelf is made compact. Canvas `x59-shelf2`,
 /// `x59-shelf2-done`. Explorer on iPhone: header 72 (the companion 56 in its right slot), message
-/// row 112, tray 88, gaps 10 (SK-072: no chips row any more). Discoverer: header 56, message row
-/// 64 (English only), tray 76, chips 56.
+/// row 112, gaps 10. Discoverer: header 56, message row 64 (English only). SK-078: the tray's
+/// sizes went with the tray; the baskets (`SortStep`) use the rest.
 struct PlayLayout: Equatable {
     /// Between the blocks of the screen.
     var rowGap: CGFloat
@@ -19,16 +19,8 @@ struct PlayLayout: Equatable {
     var speaker: CGFloat
     /// The "VI" button under the speaker ("Cả hai").
     var vi: CGSize
-    var trayHeight: CGFloat
-    /// A picked item's disc (photo + paper ring) and the empty place.
-    var disc: CGFloat
-    var discRing: CGFloat
-    var emptySlot: CGFloat
-    var slotGap: CGFloat
-    /// The arrow to the quiz, at the tray's right once the tray succeeds.
+    /// The arrow to the quiz once every card is in.
     var arrow: CGSize
-    var arrowGap: CGFloat
-    var chipDot: CGFloat
     /// Under the shelf, above the home indicator.
     var bottomMargin: CGFloat
 
@@ -49,21 +41,13 @@ struct PlayLayout: Equatable {
         if ageGroup == .explorer {
             return PlayLayout(
                 rowGap: 10, companion: 56, bubbleMinHeight: 112, speaker: ageGroup.touchTarget, vi: CGSize(width: 72, height: 36),
-                trayHeight: 88, disc: 78, discRing: 5, emptySlot: 70, slotGap: 8,
-                arrow: CGSize(width: 72, height: 80), arrowGap: 10, chipDot: 20, bottomMargin: 22
+                arrow: CGSize(width: 72, height: 80), bottomMargin: 22
             )
         }
         return PlayLayout(
             rowGap: 10, companion: 56, bubbleMinHeight: 64, speaker: ageGroup.touchTarget, vi: CGSize(width: 56, height: 28),
-            trayHeight: 76, disc: 64, discRing: 4, emptySlot: 58, slotGap: 8,
-            arrow: CGSize(width: 56, height: 64), arrowGap: 10, chipDot: 20, bottomMargin: 22
+            arrow: CGSize(width: 56, height: 64), bottomMargin: 22
         )
-    }
-
-    /// The tray's width for `capacity` places: the discs, their gaps, the capsule's inset.
-    func trayWidth(capacity: Int) -> CGFloat {
-        let count = CGFloat(max(capacity, 1))
-        return count * disc + (count - 1) * slotGap + (trayHeight - disc)
     }
 }
 
@@ -163,18 +147,175 @@ struct PlayBubbleRow: View {
     }
 }
 
-/// The tray of round 2: a capsule (radius = half its height) in gỉ đồng, its lower half darker.
-struct PlayTrayCapsule: View {
+/// SK-079 B (designer 28–29/11 §1, canvas `Discoverer-Play-Sort`): the Discoverer message row of
+/// the baskets, its height fixed (`DiscovererSortLayout.messageRow`) so a long line never moves
+/// the baskets: the mascot 52 at the bottom left (it sways while the child plays, stops on a
+/// feedback and once done), the bubble (radius 10, the tail corner 3 at the bottom left towards
+/// the mascot; EN 16/1.22 bold, VI 14/1.28 `chu_phu` in "Cả hai", centred vertically) and the
+/// speaker 56. While the bubble shows a card's `feedback` the speaker is vàng hoè and pops once,
+/// labelled "Listen to the hint": the feedback is read only when the child taps it (B4.1).
+struct DiscovererPlayMessageRow: View {
+    let text: Spoken
+    let mode: LanguageMode
+    let showsSecond: Bool
+    let listen: Utterance
+    /// The bubble shows a card's feedback.
+    let feedback: Bool
+    /// Changes with each wrong drop: the speaker pops again.
+    let feedbackCount: Int
+    let mood: ExplorerMood
+    let sways: Bool
+    let height: CGFloat
+    var bubbleIdentifier = "lesson.play.message"
+    /// SK-079 (designer 29/11 §2.1, PM 29/11 trưa): an app hint line prints one language only;
+    /// in "Cả hai" that is EN (rule A2), the voice still reads EN then VI.
+    var isHint = false
+    #if DEBUG
+    @State private var firstLineMeasure: BubbleLineMeasure?
+    #endif
+    @Environment(\.speechPlayer) private var speech
+    @Environment(\.ageGroup) private var ageGroup
+
+    static let mascot: CGFloat = 52
+    static let gap: CGFloat = 6
+    static let radius: CGFloat = 10
+    static let tailRadius: CGFloat = 3
+    static let insets = EdgeInsets(top: 8, leading: 12, bottom: 8, trailing: 12)
+    static let linesGap: CGFloat = 3
+    static let firstLine = Tokens.Typography(
+        family: Tokens.FontFamily.text, size: 16, weight: Tokens.FontWeight.textBold, lineHeight: 1.22, letterSpacing: 0, textCase: nil
+    )
+    static let secondLine = Tokens.Typography(
+        family: Tokens.FontFamily.text, size: 14, weight: Tokens.FontWeight.textRegular, lineHeight: 1.28, letterSpacing: 0, textCase: nil
+    )
+
+    private var speaking: Bool { speech?.speaking != nil }
+    private var secondShown: Bool { showsSecond && !isHint && mode.secondSentence(text) != mode.sentence(text) }
+    /// One language on the bubble: up to 5 lines (designer 29/11 §2.3, was 3).
+    static let oneLanguageLines = 5
+
     var body: some View {
-        ZStack {
-            Capsule().fill(Tokens.Palette.giDongDeep)
-            Capsule().fill(Tokens.Palette.giDong).clipShape(TopHalf())
+        HStack(alignment: .center, spacing: Self.gap) {
+            Image(mood.imageName, bundle: .main)
+                .resizable()
+                .scaledToFit()
+                .frame(width: Self.mascot, height: Self.mascot)
+                .paperDropShadow(Tokens.Shadow.dropTag)
+                .modifier(LoopMotion(preset: Tokens.Motion.Preset.sway, active: sways))
+                .frame(maxHeight: .infinity, alignment: .bottom)
+                .accessibilityHidden(true)
+            bubble
+            speaker
         }
+        .frame(height: height)
+        #if DEBUG
+        .overlay(alignment: .topLeading) {
+            if PlayProbe.isOn, let firstLine = firstLineMeasure {
+                Text(verbatim: " ")
+                    .font(.system(size: 1))
+                    .frame(width: 1, height: 1)
+                    .opacity(0.01)
+                    .accessibilityElement(children: .ignore)
+                    .accessibilityLabel(Text(verbatim: "play probe"))
+                    .accessibilityValue(Text(verbatim: "\(firstLine.fits ? "whole" : "cut");second=\(secondShown);shown=\(Int(firstLine.shown));needs=\(Int(firstLine.needs.rounded(.up)))"))
+                    .accessibilityIdentifier("\(bubbleIdentifier).first")
+                    .allowsHitTesting(false)
+            }
+        }
+        #endif
     }
 
-    private struct TopHalf: SwiftUI.Shape {
-        func path(in rect: CGRect) -> Path {
-            Path(CGRect(x: rect.minX, y: rect.minY, width: rect.width, height: rect.height / 2))
+    private var bubble: some View {
+        Button {
+            speech?.play(listen)
+        } label: {
+            VStack(alignment: .leading, spacing: Self.linesGap) {
+                Text(verbatim: mode.sentence(text))
+                    .typography(Self.firstLine)
+                    .foregroundStyle(Tokens.Role.textPrimary)
+                    .lineLimit(secondShown ? 2 : Self.oneLanguageLines)
+                    .minimumScaleFactor(PlayLayout.minimumScale)
+                    #if DEBUG
+                    .background { if PlayProbe.isOn { BubbleLineProbe(text: mode.sentence(text), typography: Self.firstLine, measure: $firstLineMeasure) } }
+                    #endif
+                if secondShown {
+                    Text(verbatim: mode.secondSentence(text))
+                        .typography(Self.secondLine)
+                        .foregroundStyle(Tokens.Role.textSecondary)
+                        .lineLimit(2)
+                        .minimumScaleFactor(PlayLayout.minimumScale)
+                }
+            }
+            .multilineTextAlignment(.leading)
+            .padding(Self.insets)
+            .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .leading)
+            .paperSurface(Tokens.Role.surfacePaper, shadow: Tokens.Shadow.paper2, in: UnevenRoundedRectangle(
+                topLeadingRadius: Self.radius, bottomLeadingRadius: Self.tailRadius,
+                bottomTrailingRadius: Self.radius, topTrailingRadius: Self.radius, style: .continuous
+            ))
         }
+        .buttonStyle(.paperPress)
+        .disabled(listen.isEmpty)
+        .accessibilityLabel(Text(verbatim: mode.sentence(text)))
+        .accessibilityAddTraits(.startsMediaSession)
+        .accessibilityIdentifier(bubbleIdentifier)
+    }
+
+    @ViewBuilder private var speaker: some View {
+        let face = ZStack {
+            Circle()
+                .fill(feedback || speaking ? Tokens.Role.stateCurrent : Tokens.Palette.giDong)
+                .paperDropShadow(Tokens.Shadow.paper2)
+            PaperIconView(.speaker, size: ExplorerMetrics.speakerGlyph,
+                          color: feedback || speaking ? Tokens.Role.textPrimary : Tokens.Role.textOnAccent)
+        }
+        .frame(width: ageGroup.touchTarget, height: ageGroup.touchTarget)
+        Button {
+            speech?.play(listen)
+        } label: {
+            if feedback {
+                face.motion(Tokens.Motion.Preset.pop).id(feedbackCount)
+            } else {
+                face
+            }
+        }
+        .buttonStyle(.paperPress)
+        .disabled(listen.isEmpty)
+        .accessibilityLabel(feedback ? Text("lesson.play.listen_hint", bundle: .main) : Text("lesson.play.listen_again", bundle: .main))
+        .accessibilityAddTraits(.startsMediaSession)
+        .accessibilityIdentifier("lesson.play.listen")
     }
 }
+
+#if DEBUG
+/// `-SKPlayProbe YES` (SK-079 designer 29/11 §2.5): measures whether the bubble's first line
+/// prints the whole sentence at its full size (else SwiftUI shrinks it to 0.85 or cuts it "…").
+/// The bubble is a button (its children are not in the accessibility tree), so the row shows the
+/// result beside it: `<bubble id>.first`, value `whole` or `cut`, then `;second=<true|false>`
+/// (the second-language line shows) and the two heights.
+struct BubbleLineMeasure: Equatable {
+    var shown: CGFloat
+    var needs: CGFloat
+    var fits: Bool { needs <= shown + 1 }
+}
+
+struct BubbleLineProbe: View {
+    let text: String
+    let typography: Tokens.Typography
+    @Binding var measure: BubbleLineMeasure?
+
+    var body: some View {
+        GeometryReader { shown in
+            Text(verbatim: text)
+                .typography(typography)
+                .fixedSize(horizontal: false, vertical: true)
+                .frame(width: shown.size.width, alignment: .leading)
+                .hidden()
+                .onGeometryChange(for: CGFloat.self) { $0.size.height } action: { needs in
+                    measure = BubbleLineMeasure(shown: shown.size.height, needs: needs)
+                }
+        }
+        .allowsHitTesting(false)
+    }
+}
+#endif

@@ -51,6 +51,12 @@ enum Fixtures {
         try JSONSerialization.jsonObject(with: lessonData()) as! [String: Any]
     }
 
+    /// SK-078: lesson 1 has no `play` any more; tests that need a play block in memory take the
+    /// baskets block of `SortIntoGroupsModelTests.json`.
+    static func sortBlockObject() throws -> [String: Any] {
+        try JSONSerialization.jsonObject(with: Data(SortIntoGroupsModelTests.json.utf8)) as! [String: Any]
+    }
+
     static func data(_ object: [String: Any]) throws -> Data {
         try JSONSerialization.data(withJSONObject: object)
     }

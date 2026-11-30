@@ -89,7 +89,7 @@ import Testing
         #expect(session.questionUtterance(q1).id == "question.q1")
     }
 
-    /// What plays when each step opens: the question, the Học instruction, the tray message.
+    /// What plays when each step opens: the question, the Học instruction, the baskets' message.
     /// Thưởng says nothing by itself.
     @Test func whatPlaysWhenAStepOpens() throws {
         let (session, harness) = try Self.session(voice: .en)
@@ -108,7 +108,9 @@ import Testing
                 let group = try #require(session.exploreBlock?.groups.first)
                 #expect(opening == session.explorerGroupUtterance(group))
             case .play:
-                #expect(opening?.clips.map(\.text) == session.tray.map { [$0.prompt.en, $0.messages.start.en] }, "fresh tray: the prompt, then the start message")
+                // SK-078: only the baskets have a Chơi step. SK-079 (Duy 29/11 sáng): the
+                // Discoverer baskets read `messages.start` alone, the prompt stays printed.
+                #expect(opening?.clips.map(\.text) == session.sort.map { [$0.messages.start.en] }, "fresh Discoverer baskets: the start message alone")
             case .recap:
                 // SK-047: the first key point; the page reads the next ones after it.
                 #expect(opening?.id == "recap.key_point.0")

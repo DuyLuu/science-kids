@@ -45,7 +45,7 @@ final class SK071SortUITests: XCTestCase {
         app.launchArguments = ["-AppleLanguages", "(en)", "-AppleLocale", "en_US", "-SKSyncOff", "YES",
                                "-SKTestProfile", "YES", "-SKResetProfile", "YES",
                                "-SKContentFolder", Self.contentFolder(), "-SKOpenLesson", Self.lessonID]
-            + PlayDrag.noHint + LearnGate.off + (reduceMotion ? ["-SKReduceMotion", "YES"] : [])
+            + PlayDrag.noHint + LearnGate.off + PlayDrag.allAtOnce + (reduceMotion ? ["-SKReduceMotion", "YES"] : [])
         app.launch()
         A2Lesson.learn(app)
         XCTAssertTrue(basket(app, "sort_walk").waitForExistence(timeout: 5), "the baskets; \(A2Lesson.screenNow(app))")

@@ -84,7 +84,9 @@ func vectorDefaultRules() throws -> Rules {
 
 @Test func rulesDecodeFromVectorDefaults() throws {
     let rules = try vectorDefaultRules()
-    #expect(rules == Rules(maxTries: 2, partialOrderMin: nil, passThreshold: Fraction(num: 5, den: 6), masteryGapDays: 1))
+    // The vectors' `default_rules` have no `arrange_mode` (SK-080 cases set it), so it is missing.
+    #expect(rules == Rules(maxTries: 2, partialOrderMin: nil, passThreshold: Fraction(num: 5, den: 6), masteryGapDays: 1,
+                           arrangeModeMissing: true))
 }
 
 @Test func tryCodableMatchesVectorShape() throws {

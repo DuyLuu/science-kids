@@ -19,6 +19,8 @@ extension QuizItem.Answer {
             return .orderSequence(items: item.items.map(\.key), answer: item.answer)
         case .pictureBarChart(let item):
             return .pictureBarChart(options: item.options.map { ScoringOption(key: $0.key, correct: $0.correct) })
+        case .arrangeBoard(let board):
+            return .arrangeBoard(answer: board.answerBoard)
         case .unknown:
             return nil
         }
@@ -40,32 +42,13 @@ extension QuizItem.Answer {
             true
         case (.explorer, .singleChoice), (.explorer, .trueFalse), (.explorer, .orderSequence):
             true
+        // SK-080 đợt 1: the Discoverer question board (ráp rồi chấm). Explorer's question board
+        // (one place at a time, scored silently) is not in this build: left out with a log, and
+        // `build` keeps the Explorer column of `arrange_board` empty (dev).
+        case (.discoverer, .arrangeBoard(let board)):
+            board.isPlayable
         default:
             false
-        }
-    }
-}
-
-extension BuildTray {
-    /// The rules part of the block, in the block's `groups` order.
-    public var trayRules: TrayRules {
-        TrayRules(
-            capacity: capacity,
-            groups: groups.map { TrayRules.Group(key: $0.key, role: TrayRules.Role($0.role.rawValue)) },
-            items: items.map { TrayRules.Item(key: $0.key, group: $0.group) },
-            successWhen: TrayRules.SuccessRule(successWhen.rawValue)
-        )
-    }
-
-    /// The text of a message key from `messages`; `nil` when the block has no text for it
-    /// (`missing.<group>` of a group without a prompt, `full` / `missing` of a `fill_no_limit` block).
-    public func text(for message: TrayMessage) -> Spoken? {
-        switch message {
-        case .start: messages.start
-        case .full: messages.full
-        case .balanced: messages.balanced
-        case .hasLimited: messages.hasLimited
-        case .missing(let group): messages.missing?[group]
         }
     }
 }

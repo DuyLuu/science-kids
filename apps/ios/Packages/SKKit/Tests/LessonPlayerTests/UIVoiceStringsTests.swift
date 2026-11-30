@@ -29,10 +29,21 @@ import Testing
     /// Every line the Chơi screens read through `UIVoiceCatalog` has words to make a clip from.
     @Test func everyKeyTheScreensReadHasWords() throws {
         let voiced = try #require(try Self.json("content/ui-voice/strings.json")["strings"] as? [String: Any])
-        var keys = [SortAppLine.pickFirstKey, SortAppLine.hintKey(.first), SortAppLine.hintKey(.again)]
-        for explorer in [true, false] {
-            keys += [PlayHintText.key(.first, explorer: explorer), PlayHintText.key(.again, explorer: explorer)]
+        let keys = [SortAppLine.pickFirstKey, SortAppLine.hintKey(.first), SortAppLine.hintKey(.again),
+                    SortAppLine.hintKey(.first, discoverer: true), SortAppLine.hintKey(.again, discoverer: true),
+                    SortAppLine.pickGroupKey, SortAppLine.groupDoneKey,
+                    // SK-080 E1d: the board's two mascot lines.
+                    ArrangeAppLine.checkPartialKey, ArrangeAppLine.revealedKey,
+                    // SK-084 E4b: the note under Explorer's first true / false (thumbs up / down).
+                    LessonSession.trueFalseIntroKey]
+        for key in keys {
+            #expect(voiced[key] != nil, "\(key) has no line in content/ui-voice/strings.json")
         }
-        for key in keys { #expect(voiced[key] != nil, "\(key) has no line in content/ui-voice/strings.json") }
+        // Every key the screens read is in the catalog in both languages.
+        let catalog = try #require(try Self.json("apps/ios/ScienceKids/Resources/Localizable.xcstrings")["strings"] as? [String: [String: Any]])
+        for key in keys {
+            let localizations = catalog[key]?["localizations"] as? [String: Any]
+            #expect(localizations?["en"] != nil && localizations?["vi"] != nil, "\(key) in both languages")
+        }
     }
 }

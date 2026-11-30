@@ -1,9 +1,10 @@
 import XCTest
 
-/// SK-012: the sample lesson played on the simulator, Home → Chủ đề → Khởi động → Học → Chơi → Quiz
-/// → Thưởng. Answers, tray items and expected texts come from the built pack and `content/rules.json`
+/// SK-012: the sample lesson played on the simulator, Home → Chủ đề → Khởi động → Học → Quiz →
+/// Thưởng. Answers and expected texts come from the built pack and `content/rules.json`
 /// (`LessonFixture`), not from the test. SK-062: the sample lesson is Discoverer #1 lesson 1, *Đất và
-/// nước trên Trái Đất* (was lesson 1 of Ăn uống lành mạnh, archived).
+/// nước trên Trái Đất* (was lesson 1 of Ăn uống lành mạnh, archived). SK-078: its tray left the
+/// pack, so the lesson has no Chơi: Học goes straight to the quiz (the UI test of that criterion).
 ///
 /// Set `SK_SCREENSHOT_DIR` (as `TEST_RUNNER_SK_SCREENSHOT_DIR` for xcodebuild) to save the six
 /// screens for the canvas comparison (`testScreenshots`).
@@ -87,16 +88,12 @@ final class LessonUITests: XCTestCase {
         XCTAssertTrue(element(app, "lesson.learn.page").waitForExistence(timeout: 5), "Học did not open")
     }
 
-    /// Học (SK-043): a picture book, one page per group then "Từ mới"; Chơi comes after the last page.
+    /// Học (SK-043): a picture book, one page per group then "Từ mới". SK-078 took the sample
+    /// lesson's Chơi away; the 29/11 pack gives it baskets (SK-079): every card in, then the quiz.
     private func doLearn(_ app: XCUIApplication) {
+        XCTAssertEqual(fixture.hasPlay, !fixture.sortCards.isEmpty, "the sample lesson's play is baskets or nothing")
         XCTAssertEqual(element(app, "lesson.learn.page").label, "Trang 1 trên \(fixture.exploreGroups.count + 1)")
-        A2Lesson.learn(app)
-    }
-
-    private func doPlay(_ app: XCUIApplication) {
-        for food in fixture.balancedTray { PlayDrag.pick(app, food) }
-        tap(app, "lesson.play.done")
-        A2Lesson.waitQuiz(app)
+        A2Lesson.learnThroughPlay(app, cards: fixture.sortCards, slug: "sample lesson")
     }
 
     /// Right on the first try: the result sheet with the ĐÚNG seal and the question's XP.
@@ -126,7 +123,9 @@ final class LessonUITests: XCTestCase {
     }
 
     private func expectedXP(correct: Int) -> Int {
-        correct * fixture.xpPerCorrect + fixture.xpGameComplete + fixture.xpLessonComplete
+        // SK-079: the baskets played to the end add `xp_game_complete` once (none without them).
+        correct * fixture.xpPerCorrect + fixture.xpLessonComplete
+            + (fixture.sortCards.isEmpty ? 0 : fixture.xpGameComplete)
     }
 
     /// SK-047: Tổng kết (two pages) comes between the last question and Thưởng.
@@ -137,8 +136,8 @@ final class LessonUITests: XCTestCase {
 
     // MARK: - Acceptance
 
-    /// Criterion 1: every answer right on the first try, balanced tray → 6/6, ⭐⭐, XP as the engine
-    /// (6 × xp_per_correct + xp_game_complete + xp_lesson_complete).
+    /// Criterion 1: every answer right on the first try → 6/6, ⭐⭐, XP as the engine
+    /// (6 × xp_per_correct + xp_lesson_complete, + xp_game_complete once when the lesson has baskets, SK-079).
     func testGoldenPathAllRight() throws {
         try playGoldenPath(launch(reset: true))
     }
@@ -156,7 +155,6 @@ final class LessonUITests: XCTestCase {
         startLesson(app)
         doWarmup(app)
         doLearn(app)
-        doPlay(app)
         for question in fixture.quiz { answerRight(question, in: app) }
         let result = reward(app)
         print("golden path reward: score '\(result.score)', stars '\(result.stars)', xp '\(result.xp)'")
@@ -176,7 +174,6 @@ final class LessonUITests: XCTestCase {
         startLesson(app)
         doWarmup(app)
         doLearn(app)
-        doPlay(app)
         for question in fixture.quiz {
             guard ["q3", "q5"].contains(question.key) else {
                 answerRight(question, in: app)
@@ -217,7 +214,6 @@ final class LessonUITests: XCTestCase {
         startLesson(app)
         doWarmup(app)
         doLearn(app)
-        doPlay(app)
         for question in fixture.quiz.prefix(2) { answerRight(question, in: app) }
         A2Lesson.waitQuiz(app)
         XCTAssertEqual(A2Lesson.quizCounter(app), "Câu 3 trên 6")
@@ -241,7 +237,6 @@ final class LessonUITests: XCTestCase {
         startLesson(app)
         doWarmup(app)
         doLearn(app)
-        doPlay(app)
         answerRight(fixture.quiz[0], in: app)
         let q2 = fixture.quiz[1]
         answer(q2, q2.wrongs[0], check: true, in: app)
@@ -260,94 +255,6 @@ final class LessonUITests: XCTestCase {
         XCTAssertTrue(element(again, "lesson.hint").exists, "the wrong first try of q2 is kept")
         // The tried word is peeled and cannot be tapped again; the others still can.
         XCTAssertEqual(again.buttons["lesson.bank.\(q2.wrongs[0][0])"].value as? String, "Chưa đúng")
-    }
-
-    /// Criterion 4 (app part): the seven tray messages, in one sequence of taps. Missing groups follow
-    /// the block's `groups` order (Duy 29/10). SK-072: a `limit` item never goes on the tray
-    /// (`refused`, before the room check); message order `balanced` > refused `has_limited` >
-    /// `full` > `has_limited` > `start` > `missing`.
-    ///
-    /// SK-062: written for the sample lesson's tray, read from the pack: three required groups r0,
-    /// r1, r2, a limit group, room for exactly one item per required group (the food tray of
-    /// Ăn uống lành mạnh had room for four).
-    func testSevenTrayMessages() throws {
-        let required = fixture.requiredGroups
-        try XCTSkipUnless(required.count == 3 && fixture.trayCapacity == 3 && !fixture.limitGroups.isEmpty,
-                          "the sequence is written for 3 required groups, room for 3 and a limit group: \(required), \(fixture.trayCapacity), \(fixture.limitGroups)")
-        func item(_ group: String, _ index: Int = 0) throws -> String {
-            let items = fixture.itemsByGroup[group] ?? []
-            guard items.indices.contains(index) else { throw XCTSkip("group \(group) has no item \(index + 1)") }
-            return items[index]
-        }
-        let r0 = try item(required[0]), r1 = try item(required[1]), r2 = try item(required[2])
-        let limited = try item(fixture.limitGroups[0])
-        // Fills the third place without r0's group, so the tray is full but not done.
-        let r0Group = Set(fixture.itemsByGroup[required[0]] ?? [])
-        let limitItems = Set(fixture.limitGroups.flatMap { fixture.itemsByGroup[$0] ?? [] })
-        let other = try XCTUnwrap(fixture.trayItems.first { ![r1, r2].contains($0) && !r0Group.contains($0) && !limitItems.contains($0) },
-                                  "a shelf picture of neither r0's group nor a limit group")
-
-        let app = launch(reset: true)
-        createProfile(app)
-        startLesson(app)
-        doWarmup(app)
-        doLearn(app)
-
-        var seen: [String] = []
-        func expect(_ key: String, after step: String) {
-            let message = element(app, "lesson.play.message")
-            XCTAssertTrue(message.waitForExistence(timeout: 3))
-            let text = fixture.trayMessagesEN[key] ?? "<no text for \(key)>"
-            XCTAssertTrue(message.label.hasPrefix(text), "\(step): expected \(key) '\(text)', got '\(message.label)'")
-            print("tray[\(seen.count + 1)] \(step) → \(key): \(message.label)")
-            seen.append(key)
-        }
-        func refused(_ key: String) {
-            XCTAssertFalse(app.buttons["lesson.tray.\(key)"].waitForExistence(timeout: 1), "\(key) never goes on the tray")
-            XCTAssertFalse(app.buttons["lesson.shelf.\(key)"].isSelected, "\(key) has no check")
-        }
-        expect("prompt", after: "empty tray (A2 prints the prompt)")
-        // SK-059: a drag onto the tray picks; a tap on the tray takes off.
-        PlayDrag.pick(app, r0)
-        expect("missing.\(required[1])", after: "+ \(r0)")
-        PlayDrag.pick(app, r1)
-        expect("missing.\(required[2])", after: "+ \(r1)")
-        PlayDrag.pick(app, r2)
-        expect("balanced", after: "+ \(r2) (tray full, 3/3)")
-        XCTAssertTrue(app.buttons["lesson.play.done"].exists, "balanced tray: the quiz button shows")
-        // Decision 3, T2: a balanced tray keeps "Great!" when the limit item is refused.
-        PlayDrag.pick(app, limited, expectOnTray: false)
-        refused(limited)
-        expect("balanced", after: "+ \(limited) refused, tray balanced")
-        XCTAssertTrue(app.buttons["lesson.play.done"].exists)
-        PlayDrag.unpick(app, r0)
-        expect("missing.\(required[0])", after: "− \(r0)")
-        // SK-072: the limit item is refused on a tray with room too.
-        PlayDrag.pick(app, limited, expectOnTray: false)
-        refused(limited)
-        expect("has_limited", after: "+ \(limited) refused (2/3)")
-        PlayDrag.pick(app, other)
-        expect("missing.\(required[0])", after: "+ \(other) (tray full, 3/3, no \(required[0]))")
-        PlayDrag.pick(app, r0, expectOnTray: false)
-        expect("full", after: "+ \(r0) refused (no room)")
-        XCTAssertFalse(app.buttons["lesson.tray.\(r0)"].exists, "a full tray does not take \(r0)")
-        // SK-072: refused before the room check: `has_limited`, not `full`.
-        PlayDrag.pick(app, limited, expectOnTray: false)
-        refused(limited)
-        expect("has_limited", after: "+ \(limited) refused (tray full)")
-        PlayDrag.unpick(app, r1)
-        expect("missing.\(required[0])", after: "− \(r1)")
-        XCTAssertEqual(Set(seen).count, 7, "all seven messages: \(seen)")
-        PlayDrag.unpick(app, r2)
-        PlayDrag.unpick(app, other)
-        expect("prompt", after: "tray emptied again (A2: the prompt, not `start`)")
-        PlayDrag.pick(app, limited, expectOnTray: false)
-        refused(limited)
-        expect("has_limited", after: "+ \(limited) refused on the empty tray")
-
-        for key in [r0, r1, r2] { PlayDrag.pick(app, key) }
-        expect("balanced", after: "+ \(r0), \(r1), \(r2)")
-        XCTAssertTrue(app.buttons["lesson.play.done"].exists)
     }
 
     // MARK: - Touch targets and accessibility
@@ -386,8 +293,6 @@ final class LessonUITests: XCTestCase {
         check("learn (scrolled)")
         app.swipeDown()
         doLearn(app)
-        check("play")
-        doPlay(app)
         for question in fixture.quiz {
             check("quiz \(question.key)")
             answer(question, question.right, check: true, in: app)
@@ -426,9 +331,7 @@ final class LessonUITests: XCTestCase {
                     print(line + " | " + issue.detailedDescription)
                     if issue.auditType == .dynamicType, issue.compactDescription.contains("partially") { return true }
                     if let frame = issue.element?.frame, !window.insetBy(dx: -1, dy: -1).contains(frame) { return true }
-                    if let reason = Self.allowed(issue.auditType, label: label, identifier: issue.element?.identifier ?? "", screen: screen,
-                                                    groupLabels: self.fixture.trayGroupLabels,
-                                                    vangHoeLabels: self.fixture.lowContrastGroupLabels) {
+                    if let reason = Self.allowed(issue.auditType, label: label) {
                         print("audit[\(screen)]: allowed (\(reason)): '\(label)'")
                         return true
                     }
@@ -457,9 +360,8 @@ final class LessonUITests: XCTestCase {
         XCTAssertTrue(words.firstMatch.exists, "no Từ mới page; on screen: \(screenNow(app))")
         try saveAuditScreenshot("audit-learn-words")
         try audit("learn words")
-        A2Lesson.learn(app)
-        try audit("play")
-        doPlay(app)
+        // SK-079: the sample lesson's baskets (29/11 pack), played through, not audited here.
+        A2Lesson.learnThroughPlay(app, cards: fixture.sortCards, slug: "sample lesson")
         for question in fixture.quiz {
             if question.key == "q5" || question.key == "q6" { try audit("quiz \(question.key)") }
             answer(question, question.right, check: true, in: app)
@@ -536,37 +438,12 @@ final class LessonUITests: XCTestCase {
     ///   together with the text; text on paper is than tre / chữ phụ (≥ 7:1);
     /// - text clipped on "fish": the same finding as the SK-008 gallery (the word shows whole at
     ///   AccessibilityXXXL there).
-    /// - SK-060 (phiên chính 20/11, cách b): contrast on Chơi's "VI" button (`listen.vi.*`): its
-    ///   touch area (56 × 56) is larger than the paper chip (56 × 28), so the audit compares the
-    ///   chip's paper with the điệp under it; the letters, chàm on giấy, are 8.39:1;
-    /// - SK-060 (cách b): contrast on the Chơi group chip drawn in vàng hoè (`lesson.meter.*`;
-    ///   "Carbohydrates" in Ăn uống lành mạnh, "Lakes and ponds" in the SK-062 sample lesson, read
-    ///   from the pack as `lowContrastGroupLabels`): the audit measures the vàng hoè dot on giấy
-    ///   (2.02:1), the pair SK-011 allows on Home; the name is than tre on giấy (15.89:1).
-    ///   The audit reports these as the text inside the button (type 48, label "VI" or the group's
-    ///   name, no identifier), so each is matched on Chơi by its identifier when there is one, else
-    ///   by that exact text.
-    /// - SK-060 (phiên chính 20/11, cách b, B7.8 "Dynamic Type có giới hạn trên để không vỡ bố cục
-    ///   giấy"): Dynamic Type "unsupported" on a Chơi group chip (`lesson.meter.*`, or with no id
-    ///   one of the lesson's tray group names): a two-line name already fills its chip, so
-    ///   `WordFit` keeps it at the same drawn size when the text grows.
-    private static func allowed(
-        _ type: XCUIAccessibilityAuditType, label: String, identifier: String, screen: String, groupLabels: Set<String>,
-        vangHoeLabels: Set<String>
-    ) -> String? {
+    /// - SK-078: the Chơi findings of SK-060 (the "VI" chip's touch area, the vàng hoè group-chip
+    ///   dot, the group chip's Dynamic Type cap) went with the tray screen: the sample lesson has no
+    ///   Chơi any more.
+    private static func allowed(_ type: XCUIAccessibilityAuditType, label: String) -> String? {
         if type == .contrast, label.contains("\u{2007}?\u{2007}") { return "empty blank, sunken background" }
         if type == .textClipped, label == "fish" { return "SK-008 known finding" }
-        if type == .dynamicType, screen == "play",
-           identifier.hasPrefix("lesson.meter.") || (identifier.isEmpty && groupLabels.contains(label)) {
-            return "SK-060: group chip, Dynamic Type capped (B7.8)"
-        }
-        guard type == .contrast, screen == "play" else { return nil }
-        if identifier.hasPrefix("listen.vi.") || (identifier.isEmpty && label == "VI") {
-            return "SK-060: VI touch area larger than its paper chip"
-        }
-        if (identifier.hasPrefix("lesson.meter.") || identifier.isEmpty) && vangHoeLabels.contains(label) {
-            return "SK-060: vàng hoè dot on giấy, as SK-011"
-        }
         return nil
     }
 
@@ -592,7 +469,6 @@ final class LessonUITests: XCTestCase {
         startLesson(app)
         doWarmup(app)
         doLearn(app)
-        doPlay(app)
         answerRight(fixture.quiz[0], in: app)
         let q2 = fixture.quiz[1]
         XCTAssertEqual(q2.format, "fill_blank_bank")
@@ -648,19 +524,8 @@ final class LessonUITests: XCTestCase {
         try shot("08-warmup-2-right")
         next(app)
         try shot("09-learn")
-        A2Lesson.learn(app)
-        // SK-062: the items come from the sample lesson's tray (the first of the balanced tray, then
-        // an item of the limit group), no longer the food keys of Ăn uống lành mạnh.
-        let first = try XCTUnwrap(fixture.balancedTray.first)
-        let limited = try XCTUnwrap(fixture.limitGroups.first.flatMap { fixture.itemsByGroup[$0]?.first })
-        PlayDrag.pick(app, first)
-        try shot("10-play")
-        // SK-072: the limit item bounces back, the bubble says `has_limited`.
-        PlayDrag.pick(app, limited, expectOnTray: false)
-        try shot("10-play-limited")
-        for item in fixture.balancedTray where item != first { PlayDrag.pick(app, item) }
-        try shot("10-play-balanced")
-        tap(app, "lesson.play.done")
+        // SK-079: the sample lesson's baskets (29/11 pack), played through.
+        A2Lesson.learnThroughPlay(app, cards: fixture.sortCards, slug: "sample lesson")
         for question in fixture.quiz {
             if question.format == "multi_choice" {
                 // A wrong try, then the right picks with "Xong" (the multi choice of the lesson).

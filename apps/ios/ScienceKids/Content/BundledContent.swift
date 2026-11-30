@@ -3,6 +3,7 @@ import ContentKit
 import ContentModel
 import DesignSystem
 import Foundation
+import LessonEngine
 import LessonPlayer
 import os
 
@@ -73,7 +74,11 @@ struct AppContent: Sendable {
             return nil
         }
         do {
-            return try LessonRules.load(from: rulesData, ageGroup: ageGroup.rawValue)
+            var rules = try LessonRules.load(from: rulesData, ageGroup: ageGroup.rawValue)
+            // Debug (`-SKPlayMode`, SK-071 step 2): the UI tests pin how the baskets open, whatever
+            // the embedded pack's rules say (a pack built before `play_mode` has none).
+            if let playMode = LaunchOptions.current.playMode { rules.scoring.playMode = playMode }
+            return rules
         } catch {
             BundledContent.log.error("rules unreadable: \(String(describing: error), privacy: .public)")
             return nil

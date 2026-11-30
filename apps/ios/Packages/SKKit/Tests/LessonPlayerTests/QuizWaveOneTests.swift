@@ -129,8 +129,10 @@ func packSession(_ lesson: Lesson, presentation: LessonPresentation, directory: 
             first.submit(rightTry(item), for: item, in: .warmup)
             first.advance()
         }
+        // Học → Quiz: the sample lesson has no Chơi since SK-078 (one step, was Học → Chơi → Quiz).
         first.advance()
-        first.advance()
+        if first.hasPlay { first.advance() }
+        #expect(first.step == .quiz(index: 0))
         first.submit(rightTry(first.quizItems[0]), for: first.quizItems[0], in: .quiz)
         first.advance()
         first.submit(rightTry(first.quizItems[1]), for: first.quizItems[1], in: .quiz)
@@ -391,7 +393,7 @@ func packSession(_ lesson: Lesson, presentation: LessonPresentation, directory: 
         #expect(session.step == .reward)
         #expect(harness.store.history().map(\.id) == [record.id])
         #expect(session.summary?.record == record)
-        #expect(session.phaseIndex == 3)
+        #expect(session.phaseIndex == session.phases.count - 1, "the last square: Quiz")
         // The next time the lesson opens it is a new attempt.
         #expect(harness.session().progress.attemptId != record.id)
     }
@@ -458,6 +460,10 @@ func packSession(_ lesson: Lesson, presentation: LessonPresentation, directory: 
         let summary = try #require(session.summary)
         #expect(summary.record.id == attemptId)
         #expect(summary.score.correct == 6)
+        // SK-078: the file says `play_completed: true` (the tray of an older pack); lesson 1 has no
+        // game any more, so no `xp_game_complete`.
+        #expect(!session.progress.playCompleted)
+        #expect(summary.xp.gameComplete == 0)
         #expect(harness.store.history().count == 1)
     }
 
@@ -557,10 +563,9 @@ func packSession(_ lesson: Lesson, presentation: LessonPresentation, directory: 
             case .warmup(let index): session.submit(rightTry(session.warmupItems[index]), for: session.warmupItems[index], in: .warmup)
             case .learn: for group in session.exploreBlock?.groups ?? [] { session.selectGroup(group.key) }
             case .play:
-                if let tray = session.tray {
-                    for group in tray.groups where group.role == .required {
-                        session.tapTrayItem(tray.items.first { $0.group == group.key }!.key)
-                    }
+                // Basket by basket (works with every basket open and with one at a time).
+                for group in session.sort?.groups ?? [] {
+                    for item in session.sort?.items ?? [] where item.group == group.key { session.sortMove(.drag(item.key, to: item.group)) }
                 }
             case .quiz(let index): session.submit(rightTry(session.quizItems[index]), for: session.quizItems[index], in: .quiz)
             case .recap, .reward: return
@@ -896,7 +901,7 @@ func packSession(_ lesson: Lesson, presentation: LessonPresentation, directory: 
         #expect(session.status(of: q1, in: .quiz).isDone && session.status(of: q3, in: .quiz).isDone)
         #expect(session.progress.quizTries["q9"] == nil)
         #expect(session.progress.hintsUsed == ["q3"])
-        #expect(session.progress.tray == ["tray_rice"])
+        // SK-078: the file's old `tray` key is read past (the progress has no tray any more).
         #expect(session.progress.exploreSeen == ["explore_carb"])
         #expect(session.progress.exploreSelected == nil)
 
@@ -918,7 +923,7 @@ func packSession(_ lesson: Lesson, presentation: LessonPresentation, directory: 
         saved.quizTries = ["q1": [rightTry(harness.lesson.quiz[0])], "q2": [wrongTry(harness.lesson.quiz[1])]]
         saved.hintsUsed = ["q2"]
         let checked = LessonSession.reconciled(
-            saved, warmup: harness.lesson.warmup, quiz: harness.lesson.quiz, rules: harness.rules, trayItems: nil, groups: nil
+            saved, warmup: harness.lesson.warmup, quiz: harness.lesson.quiz, rules: harness.rules, groups: nil
         )
         #expect(checked.dropped.isEmpty)
         #expect(checked.progress == saved)

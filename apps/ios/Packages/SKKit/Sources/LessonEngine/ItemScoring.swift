@@ -12,6 +12,11 @@ public enum ScoringItem: Hashable, Sendable {
     case orderSequence(items: [String], answer: [String])
     /// Scored like `singleChoice`.
     case pictureBarChart(options: [ScoringOption])
+    /// SK-080 (Duy 29/11 sáng: scored in two tiers): `answer` is the right card of every place,
+    /// `{slot: card}`, fixed places included. One try is the board at one check
+    /// (`arrangeBoard`); it is right when every place has its card, which is exactly when the
+    /// board ends `done` and not `revealed`.
+    case arrangeBoard(answer: [String: String])
 }
 
 public struct ScoringOption: Hashable, Sendable {
@@ -37,9 +42,11 @@ public enum Try: Hashable, Sendable, Codable {
     case filled([String])
     /// `order_sequence`: `{"order": ["a", "b", "c"]}`.
     case order([String])
+    /// `arrange_board` (SK-080): `{"board": {"s1": "egg", …}}`, the board when the child checked.
+    case board([String: String])
 
     enum CodingKeys: String, CodingKey {
-        case selected, value, filled, order
+        case selected, value, filled, order, board
     }
 
     public init(from decoder: any Decoder) throws {
@@ -47,7 +54,7 @@ public enum Try: Hashable, Sendable, Codable {
         guard c.allKeys.count == 1, let key = c.allKeys.first else {
             throw DecodingError.dataCorrupted(.init(
                 codingPath: c.codingPath,
-                debugDescription: "a try has exactly one of selected, value, filled, order"
+                debugDescription: "a try has exactly one of selected, value, filled, order, board"
             ))
         }
         switch key {
@@ -60,6 +67,7 @@ public enum Try: Hashable, Sendable, Codable {
         case .value: self = .value(try c.decode(Bool.self, forKey: .value))
         case .filled: self = .filled(try c.decode([String].self, forKey: .filled))
         case .order: self = .order(try c.decode([String].self, forKey: .order))
+        case .board: self = .board(try c.decode([String: String].self, forKey: .board))
         }
     }
 
@@ -71,6 +79,7 @@ public enum Try: Hashable, Sendable, Codable {
         case .value(let value): try c.encode(value, forKey: .value)
         case .filled(let keys): try c.encode(keys, forKey: .filled)
         case .order(let keys): try c.encode(keys, forKey: .order)
+        case .board(let board): try c.encode(board, forKey: .board)
         }
     }
 }
@@ -152,6 +161,11 @@ private func isRight(_ attempt: Try, for item: ScoringItem) -> Bool? {
     case (.orderSequence(let items, let answer), .order(let keys)):
         guard keys.count == items.count, Set(keys).count == keys.count, Set(keys) == Set(items) else { return nil }
         return keys == answer
+
+    case (.arrangeBoard(let answer), .board(let board)):
+        let cards = Set(answer.values)
+        guard board.keys.allSatisfy({ answer[$0] != nil }), board.values.allSatisfy(cards.contains) else { return nil }
+        return board == answer
 
     default:
         // The try has the shape of another format.

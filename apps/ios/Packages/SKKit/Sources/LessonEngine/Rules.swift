@@ -11,12 +11,25 @@ public struct Rules: Hashable, Sendable, Decodable {
     public var passThreshold: Fraction
     /// Calendar days between the first pass and a later pass for ⭐⭐⭐ (D4).
     public var masteryGapDays: Int
+    /// How the baskets of `sort_into_groups` open (`play_mode` of the age group, SK-071 step 2).
+    /// Missing: every basket at once.
+    public var playMode: SortPlayMode
+    /// How an `arrange_board` is played (`arrange_mode` of the age group, SK-080; Duy 29/11 sáng:
+    /// flat, beside `max_tries`). Missing: `check_all`.
+    public var arrangeMode: ArrangeMode
+    /// The rules had no `arrange_mode` (a manifest built before SK-080): the app picks the age
+    /// group's mode (Explorer: one place at a time, decision 11).
+    public var arrangeModeMissing: Bool
 
-    public init(maxTries: Int, partialOrderMin: Int?, passThreshold: Fraction, masteryGapDays: Int) {
+    public init(maxTries: Int, partialOrderMin: Int?, passThreshold: Fraction, masteryGapDays: Int,
+                playMode: SortPlayMode = .allAtOnce, arrangeMode: ArrangeMode = .checkAll, arrangeModeMissing: Bool = false) {
         self.maxTries = maxTries
         self.partialOrderMin = partialOrderMin
         self.passThreshold = passThreshold
         self.masteryGapDays = masteryGapDays
+        self.playMode = playMode
+        self.arrangeMode = arrangeMode
+        self.arrangeModeMissing = arrangeModeMissing
     }
 
     enum CodingKeys: String, CodingKey {
@@ -24,6 +37,8 @@ public struct Rules: Hashable, Sendable, Decodable {
         case partialOrderMin = "partial_order_min"
         case passThreshold = "pass_threshold"
         case masteryGapDays = "mastery_gap_days"
+        case playMode = "play_mode"
+        case arrangeMode = "arrange_mode"
     }
 
     public init(from decoder: any Decoder) throws {
@@ -32,6 +47,45 @@ public struct Rules: Hashable, Sendable, Decodable {
         partialOrderMin = try c.decodeIfPresent(Int.self, forKey: .partialOrderMin)
         passThreshold = try c.decode(Fraction.self, forKey: .passThreshold)
         masteryGapDays = try c.decode(Int.self, forKey: .masteryGapDays)
+        playMode = SortPlayMode(rawValue: try c.decodeIfPresent(String.self, forKey: .playMode))
+        let mode = try c.decodeIfPresent(String.self, forKey: .arrangeMode)
+        arrangeMode = ArrangeMode(rawValue: mode)
+        arrangeModeMissing = mode == nil
+    }
+}
+
+/// `rules.play_mode` (SK-071 step 2, Duy 28/11; `rules.schema.json`: `one_group_at_a_time` |
+/// `all_at_once`, the default). Every value but `one_group_at_a_time`, or no key, is "every
+/// basket at once", so a new value never breaks an older app.
+public enum SortPlayMode: String, Hashable, Sendable {
+    /// Every basket open: lift a card, then pick its basket (cases 001–027).
+    case allAtOnce = "all_at_once"
+    /// One basket open at a time, in the block's order; a tap on a card puts it in the open
+    /// basket (cases 028–034).
+    case oneGroupAtATime = "one_group_at_a_time"
+
+    public init(rawValue: String?) {
+        self = rawValue == Self.oneGroupAtATime.rawValue ? .oneGroupAtATime : .allAtOnce
+    }
+
+    /// One of the two spellings exactly, else `nil` (a debug flag with a typo must not quietly
+    /// play the other screen; SK-071 tester 29/11).
+    public static func exactly(_ text: String) -> SortPlayMode? {
+        [SortPlayMode.allAtOnce, .oneGroupAtATime].first { $0.rawValue == text }
+    }
+}
+
+/// `rules.arrange_mode` (SK-080): how an `arrange_board` is played. Every value but
+/// `one_slot_at_a_time`, or no key, is `check_all` (the vectors' default), so a new value never
+/// breaks an older app.
+public enum ArrangeMode: String, Hashable, Sendable {
+    /// Discoverer, Scientist: place and swap freely, then check (cases 020–037).
+    case checkAll = "check_all"
+    /// Explorer: the places light one at a time; a tap on a card is the answer (cases 001–019).
+    case oneSlotAtATime = "one_slot_at_a_time"
+
+    public init(rawValue: String?) {
+        self = rawValue == Self.oneSlotAtATime.rawValue ? .oneSlotAtATime : .checkAll
     }
 }
 

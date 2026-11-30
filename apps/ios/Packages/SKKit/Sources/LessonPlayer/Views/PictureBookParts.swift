@@ -41,31 +41,81 @@ struct ExplorerStepHeader: View {
     let session: LessonSession
     let backLabel: Text
     let onBack: () -> Void
+    /// SK-079 B (designer §1): Discoverer Chơi shows the game's XP (`xp_game_complete`) on the
+    /// right in place of the empty slot; it stamps once when the last card is in (`playDone`).
+    var playXP: Int? = nil
+    var playDone = false
     @Environment(\.ageGroup) private var ageGroup
 
     var body: some View {
         HStack(spacing: Tokens.Space.s12) {
             PaperIconButton(.arrowBack, accessibilityLabel: backLabel, action: onBack)
                 .accessibilityIdentifier("lesson.back")
-            StepSquaresPlain(current: session.phaseIndex)
+            StepSquaresPlain(phases: session.phases, current: session.phaseIndex)
                 .frame(maxWidth: .infinity)
             if session.isExplorer {
                 SecondLanguageSwitch(session: session)
             }
-            Color.clear.frame(width: ageGroup.touchTarget, height: 1)
+            if let playXP {
+                if playDone {
+                    PlayXPChip(xp: playXP).motion(Tokens.Motion.Preset.stamp)
+                } else {
+                    PlayXPChip(xp: playXP)
+                }
+            } else {
+                Color.clear.frame(width: ageGroup.touchTarget, height: 1)
+            }
         }
     }
 }
 
-/// The four steps as packed squares, no names (Explorer).
-struct StepSquaresPlain: View {
-    let current: Int
-    private static let labels: [LocalizedStringKey] = ["lesson.step.warmup", "lesson.step.learn", "lesson.step.play", "lesson.step.quiz"]
+/// SK-079 B (canvas `Discoverer-Play-Sort`, header): "+10 XP" on a paper tag (40 high, `tag`
+/// corners, `paper_2`), the star in vàng hoè. Not a button.
+struct PlayXPChip: View {
+    let xp: Int
 
     var body: some View {
+        HStack(spacing: Tokens.Space.s4) {
+            PaperIconView(.star, size: PaperMetrics.headerChipIcon, color: Tokens.Role.stateCurrent)
+            Text("lesson.xp_plus \(xp)", bundle: .main)
+                .typography(Tokens.Typography.number, fixedBox: true)
+                .foregroundStyle(Tokens.Role.textPrimary)
+                .lineLimit(1)
+                .fixedSize()
+        }
+        .padding(.leading, Tokens.Space.s8)
+        .padding(.trailing, Tokens.Space.s10)
+        .frame(height: PlayXPChip.height)
+        .paperSurface(Tokens.Role.surfacePaper, shadow: Tokens.Shadow.paper2, cornerRadius: Tokens.Radius.tag)
+        .accessibilityElement(children: .ignore)
+        .accessibilityLabel(Text("lesson.play.xp_chip_a11y \(xp)", bundle: .main))
+        .accessibilityIdentifier("lesson.play.xp")
+    }
+
+    static let height: CGFloat = 40
+}
+
+/// The steps as packed squares, no names (Explorer): four, or three when the lesson has no Chơi
+/// (SK-078).
+struct StepSquaresPlain: View {
+    let phases: [LessonSession.Phase]
+    let current: Int
+
+    private static func label(_ phase: LessonSession.Phase) -> LocalizedStringKey {
+        switch phase {
+        case .warmup: "lesson.step.warmup"
+        case .learn: "lesson.step.learn"
+        case .play: "lesson.step.play"
+        case .quiz: "lesson.step.quiz"
+        }
+    }
+
+    var body: some View {
+        let shown = phases.isEmpty ? [LessonSession.Phase.quiz] : phases
+        let index = min(max(current, 0), shown.count - 1)
         ProgressSquares(
-            count: Self.labels.count, current: current,
-            accessibilityLabel: Text("lesson.step_a11y \(current + 1) \(Self.labels.count) \(Text(Self.labels[min(current, Self.labels.count - 1)]))")
+            count: shown.count, current: index,
+            accessibilityLabel: Text("lesson.step_a11y \(index + 1) \(shown.count) \(Text(Self.label(shown[index])))")
         )
         .accessibilityIdentifier("lesson.steps")
     }

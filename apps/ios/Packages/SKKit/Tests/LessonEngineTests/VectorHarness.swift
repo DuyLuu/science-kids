@@ -128,11 +128,6 @@ enum Harness {
         case "stars":
             let attempts = try (field("attempts", in: input).array ?? []).map(attempt)
             return json(computeStars(attempts: attempts, rules: try rules.decode(Rules.self)))
-        case "build-tray":
-            let block = try trayRules(try field("block", in: input))
-            let tray = try strings(try field("tray", in: input))
-            let taps = try strings(try field("taps", in: input))
-            return json(buildTray(block: block, tray: tray, taps: taps))
         case "sort-into-groups":
             let block = try sortRules(try field("block", in: input))
             let placed = try placements(try field("placed", in: input))
@@ -141,6 +136,19 @@ enum Harness {
             if heldValue != .null, held == nil { throw HarnessError("held is neither a key nor null") }
             let actions = try (field("actions", in: input).array ?? []).map(sortAction)
             return json(sortIntoGroups(block: block, placed: placed, held: held, actions: actions, rules: try rules.decode(Rules.self)))
+        case "arrange-board":
+            let block = try arrangeRules(try field("block", in: input))
+            guard let placedObject = try field("placed", in: input).object else { throw HarnessError("placed is not an object") }
+            let placed = try placedObject.mapValues { value in
+                guard let card = value.string else { throw HarnessError("placed value is not a card key: \(value)") }
+                return card
+            }
+            let actions = try (field("actions", in: input).array ?? []).map(arrangeAction)
+            return json(arrangeBoard(block: block, placed: placed, actions: actions, rules: try rules.decode(Rules.self)))
+        case "arrange-board-scoring":
+            let block = try arrangeRules(try field("block", in: input))
+            let actions = try (field("actions", in: input).array ?? []).map(arrangeAction)
+            return arrangeQuizScore(block: block, actions: actions, rules: try rules.decode(Rules.self))
         case "streak":
             let dates = try strings(try field("studied_dates", in: input)).map(localDate)
             let today = try localDate(try field("today", in: input).string ?? "")
@@ -157,6 +165,38 @@ enum Harness {
         default:
             throw HarnessError("no engine function for suite \(suite)")
         }
+    }
+
+    /// `score_arrange_item(block, actions, rules)` (SK-080, the two tiers of an `arrange_board`
+    /// question joined the way `ArrangeSession.arrangeQuizMove` joins them): the board starts
+    /// empty; every check that counts (`tries` goes up) turns the board as it was at that check
+    /// into one `Try.board`; the board must end `done`, then `scoreItem` scores the tries.
+    /// Errors of the board tier pass through; `board_not_done` when it never finished.
+    static func arrangeQuizScore(block: ArrangeRules, actions: [ArrangeAction], rules: Rules) -> JSONValue {
+        func error(_ code: String) -> JSONValue { .object(["error": .string(code)]) }
+        var replayed: [ArrangeAction] = []
+        var state: ArrangeState
+        switch arrangeBoard(block: block, placed: [:], actions: [], rules: rules) {
+        case .success(let start): state = start
+        case .failure(let failure): return error(failure.code)
+        }
+        var tries: [Try] = []
+        for action in actions {
+            replayed.append(action)
+            switch arrangeBoard(block: block, placed: [:], actions: replayed, rules: rules) {
+            case .success(let next):
+                if action == .check, next.tries > state.tries { tries.append(.board(state.answer)) }
+                state = next
+            case .failure(let failure): return error(failure.code)
+            }
+        }
+        guard state.done else { return error("board_not_done") }
+        let answer = Dictionary(block.slots.map { ($0.key, $0.answer) }, uniquingKeysWith: { $1 })
+        let score = json(scoreItem(item: .arrangeBoard(answer: answer), tries: tries, rules: rules))
+        guard case .object(var fields) = score, fields["error"] == nil else { return score }
+        fields["board_message"] = .string(state.message.code)
+        fields["board_tries"] = .number(Double(state.tries))
+        return .object(fields)
     }
 
     // MARK: Input: vector JSON → engine types
@@ -208,30 +248,6 @@ enum Harness {
         }
     }
 
-    /// `input.block` of `build-tray`: `capacity`, `groups[].key/role`, `items[].key/group`,
-    /// `success_when` (SK-072; missing counts as `all_required_and_no_limit`).
-    static func trayRules(_ value: JSONValue) throws -> TrayRules {
-        guard let block = value.object, let capacity = block["capacity"]?.int,
-              let groups = block["groups"]?.array, let items = block["items"]?.array
-        else { throw HarnessError("block misses capacity, groups or items") }
-        return TrayRules(
-            capacity: capacity,
-            groups: try groups.map { group in
-                guard let key = group["key"]?.string, let role = group["role"]?.string else {
-                    throw HarnessError("group without key or role")
-                }
-                return TrayRules.Group(key: key, role: TrayRules.Role(role))
-            },
-            items: try items.map { item in
-                guard let key = item["key"]?.string, let group = item["group"]?.string else {
-                    throw HarnessError("item without key or group")
-                }
-                return TrayRules.Item(key: key, group: group)
-            },
-            successWhen: TrayRules.SuccessRule(block["success_when"]?.string ?? "all_required_and_no_limit")
-        )
-    }
-
     /// `input.block` of `sort-into-groups`: `groups[].key`, `items[].key/group` (SK-071).
     static func sortRules(_ value: JSONValue) throws -> SortRules {
         guard let block = value.object, let groups = block["groups"]?.array, let items = block["items"]?.array else {
@@ -271,6 +287,41 @@ enum Harness {
             if to == .null { return .drag(item, to: nil) }
             if let group = to.string { return .drag(item, to: group) }
         }
+        throw HarnessError("bad action \(value)")
+    }
+
+    /// `input.block` of `arrange-board`: `layout`, `slots[].key/answer`, `cards[].key`, `fixed[]`
+    /// (missing = none), `arrows[].from/to` (SK-080).
+    static func arrangeRules(_ value: JSONValue) throws -> ArrangeRules {
+        guard let block = value.object, let layout = block["layout"]?.string,
+              let slots = block["slots"]?.array, let cards = block["cards"]?.array else {
+            throw HarnessError("block misses layout, slots or cards")
+        }
+        return ArrangeRules(
+            layout: layout,
+            slots: try slots.map { slot in
+                guard let key = slot["key"]?.string, let answer = slot["answer"]?.string else { throw HarnessError("slot without key or answer") }
+                return ArrangeRules.Slot(key: key, answer: answer)
+            },
+            cards: try cards.map { card in
+                guard let key = card["key"]?.string else { throw HarnessError("card without key") }
+                return key
+            },
+            fixed: try block["fixed"].map(strings) ?? [],
+            arrows: try (block["arrows"]?.array ?? []).map { arrow in
+                guard let from = arrow["from"]?.string, let to = arrow["to"]?.string else { throw HarnessError("arrow without from or to") }
+                return (from, to)
+            }
+        )
+    }
+
+    /// `{"card": k}`, `{"card": k, "to": s}`, `{"take": s}` or `{"check": true}`.
+    static func arrangeAction(_ value: JSONValue) throws -> ArrangeAction {
+        guard let object = value.object else { throw HarnessError("bad action \(value)") }
+        if object.count == 1, let card = object["card"]?.string { return .card(card) }
+        if object.count == 2, let card = object["card"]?.string, let to = object["to"]?.string { return .place(card, to: to) }
+        if object.count == 1, let slot = object["take"]?.string { return .take(slot) }
+        if object.count == 1, object["check"]?.bool == true { return .check }
         throw HarnessError("bad action \(value)")
     }
 
@@ -341,22 +392,6 @@ enum Harness {
         }
     }
 
-    static func json(_ result: Result<TrayState, TrayError>) -> JSONValue {
-        switch result {
-        case .success(let state):
-            .object([
-                "tray": .array(state.tray.map(JSONValue.string)),
-                "full": .bool(state.full),
-                "refused": .bool(state.refused),
-                "missing": .array(state.missing.map(JSONValue.string)),
-                "has_limited": .bool(state.hasLimited),
-                "success": .bool(state.success),
-                "message": .string(state.message.code),
-            ])
-        case .failure(let error): .object(["error": .string(error.code)])
-        }
-    }
-
     static func json(_ result: Result<SortState, SortError>) -> JSONValue {
         switch result {
         case .success(let state):
@@ -365,6 +400,22 @@ enum Harness {
                 "held": state.held.map(JSONValue.string) ?? .null,
                 "wrong_counts": .object(Dictionary(uniqueKeysWithValues: state.wrongCounts.map { ($0.item, JSONValue.number(Double($0.count))) })),
                 "hinted": .array(state.hinted.map(JSONValue.string)),
+                "done": .bool(state.done),
+                "message": .string(state.message.code),
+            ].merging(state.mode == .oneGroupAtATime ? ["current_group": state.currentGroup.map(JSONValue.string) ?? .null] : [:]) { $1 })
+        case .failure(let error): .object(["error": .string(error.code)])
+        }
+    }
+
+    static func json(_ result: Result<ArrangeState, ArrangeError>) -> JSONValue {
+        switch result {
+        case .success(let state):
+            .object([
+                "placed": .object(Dictionary(uniqueKeysWithValues: state.placed.map { ($0.slot, JSONValue.string($0.card)) })),
+                "locked": .array(state.locked.map(JSONValue.string)),
+                "wrong_counts": .object(Dictionary(uniqueKeysWithValues: state.wrongCounts.map { ($0.card, JSONValue.number(Double($0.count))) })),
+                "hinted": .array(state.hinted.map(JSONValue.string)),
+                "tries": .number(Double(state.tries)),
                 "done": .bool(state.done),
                 "message": .string(state.message.code),
             ])

@@ -223,59 +223,6 @@
       "complete_when": "all_seen"
     }
   ],
-  "play": {
-    "id": "00000000-0000-4000-8000-0000000004ca",
-    "key": "tray",
-    "type": "build_tray",
-    "version": 1,
-    "prompt": {
-      "en": "Pick an animal.",
-      "vi": "Chọn một con vật."
-    },
-    "capacity": 1,
-    "groups": [
-      {
-        "key": "tray_animal",
-        "label": {
-          "en": "Animal",
-          "vi": "Con vật"
-        },
-        "color": "do_son",
-        "role": "required"
-      }
-    ],
-    "items": [
-      {
-        "key": "tray_hen",
-        "label": {
-          "en": "hen",
-          "vi": "gà mái"
-        },
-        "group": "tray_animal",
-        "image": {
-          "alt": {
-            "en": "A hen",
-            "vi": "Gà mái"
-          }
-        }
-      }
-    ],
-    "messages": {
-      "start": {
-        "en": "Pick one.",
-        "vi": "Chọn một nhé."
-      },
-      "balanced": {
-        "en": "Well done.",
-        "vi": "Giỏi lắm."
-      },
-      "has_limited": {
-        "en": "Try again.",
-        "vi": "Thử lại nhé."
-      }
-    },
-    "success_when": "fill_no_limit"
-  },
   "quiz": [
     {
       "id": "00000000-0000-4000-8000-0000000004c4",

@@ -96,15 +96,23 @@ final class SK047FlowUITests: XCTestCase {
         shot(explorer, "sk070-03-explorer-held")
     }
 
-    /// The golden flow of a Discoverer lesson: Khởi động → Học → Chơi → Quiz → Tổng kết (2 pages)
-    /// → Thưởng, with the hint opened on q4 (SK-047: the point still counts).
+    /// The golden flow of a Discoverer lesson: Khởi động → Học → Quiz (SK-078: no Chơi) → Tổng kết
+    /// (2 pages) → Thưởng, with the hint opened on q4 (SK-047: the point still counts).
     func testDiscovererGoldenFlowWithHintAndRecap() throws {
         let lesson = try pack.lesson("vi-sao-ta-phai-tho")
         let app = launch(openLesson: lesson.id, reset: true)
         open(lesson, in: app)
         playWarmupLearnPlay(lesson, in: app)
 
+        var shotTrueFalse = false
         for item in lesson.quiz {
+            // E4b 30/11: the thumbs up / down of a Discoverer true / false (screenshot only).
+            if item.format == "true_false", !shotTrueFalse,
+               app.buttons["lesson.tf.true"].firstMatch.waitForExistence(timeout: 10) {
+                sleep(1)
+                shot(app, "tf-discoverer-ho-hap-01-\(item.key)")
+                shotTrueFalse = true
+            }
             if item.key == "q4" {
                 let hint = app.buttons["lesson.hint.button"].firstMatch
                 XCTAssertTrue(hint.waitForExistence(timeout: 10), "no hint button on q4")
@@ -457,349 +465,10 @@ final class SK047FlowUITests: XCTestCase {
     /// `openLesson`: `-SKOpenLesson`, so a test does not have to find its lesson on the journey
     /// map (a lesson left half way reopens at launch, `AppModel.reopenCutOffLesson`, and then Home
     /// is not on the screen at all).
-    /// SK-059: a tap on a shelf picture opens it big (the tray does not change) and the close
-    /// button shuts it; a long press then a drag onto the tray picks it; a picked picture still
-    /// opens big; a drop outside the tray changes nothing; a drag from the tray to the shelf takes
-    /// it off.
-    func testShelfTapZoomsAndDragPicks() throws {
-        let lesson = try pack.lesson("vi-sao-ta-phai-tho")
-        let app = launch(openLesson: lesson.id, reset: true)
-        open(lesson, in: app)
-        playWarmupLearnPlay(lesson, in: app, stopAtPlay: true)
-        let keys = lesson.trayOneOfEachGroup
-        XCTAssertGreaterThanOrEqual(keys.count, 2)
-        let first = keys[0], second = keys[1]
-
-        tapElement(app, "lesson.shelf.\(first)")
-        XCTAssertTrue(element(app, "lesson.play.zoom").waitForExistence(timeout: 3), "a tap opens the big view")
-        XCTAssertFalse(app.buttons["lesson.tray.\(first)"].exists, "a tap does not pick")
-        XCTAssertTrue(app.buttons["lesson.play.zoom.listen"].exists)
-        tapElement(app, "lesson.play.zoom.close")
-        XCTAssertTrue(element(app, "lesson.play.zoom").waitForNonExistence(timeout: 3), "close shuts the big view")
-
-        PlayDrag.pick(app, first)
-        tapElement(app, "lesson.shelf.\(first)")
-        XCTAssertTrue(element(app, "lesson.play.zoom").waitForExistence(timeout: 3), "a picked picture opens big")
-        tapElement(app, "lesson.play.zoom.close")
-        XCTAssertTrue(app.buttons["lesson.tray.\(first)"].exists, "and stays picked")
-
-        let shelfSecond = app.buttons["lesson.shelf.\(second)"].firstMatch
-        shelfSecond.press(forDuration: 0.6, thenDragTo: app.buttons["lesson.shelf.\(first)"].firstMatch)
-        XCTAssertFalse(app.buttons["lesson.tray.\(second)"].waitForExistence(timeout: 1.5), "a drop on the shelf does not pick")
-
-        app.buttons["lesson.tray.\(first)"].firstMatch.press(forDuration: 0.6, thenDragTo: shelfSecond)
-        XCTAssertTrue(app.buttons["lesson.tray.\(first)"].firstMatch.waitForNonExistence(timeout: 3), "a drag out of the tray takes it off")
-    }
-
-    /// SK-072 on Explorer *Bắc Cực* (`fill_no_limit`): no group chips; a `limit` item dropped on
-    /// the tray never goes on it (no check on the shelf, the voice and the bubble say
-    /// `has_limited`); three right items of one group fill the tray; a `limit` item after that
-    /// still bounces back, the tray stays done (message `balanced`, arrow kept); a tap on a pick
-    /// takes it off. Needs the pack built after SK-072 (skipped on an older pack).
-    func testSK072ExplorerTrayRefusesWrongItems() throws {
-        let lesson = try pack.lesson("bac-cuc")
-        try XCTSkipUnless(lesson.traySuccessWhen == "fill_no_limit", "pack before SK-072: \(lesson.traySuccessWhen)")
-        let app = launch(openLesson: lesson.id, reset: true)
-        open(lesson, in: app)
-        playWarmupLearnPlay(lesson, in: app, stopAtPlay: true)
-        let message = element(app, "lesson.play.message")
-        func says(_ key: String) -> Bool {
-            let text = lesson.trayMessage(key)
-            return message.label.contains(text.en) || message.label.contains(text.vi)
-        }
-        XCTAssertTrue(app.buttons.matching(NSPredicate(format: "identifier BEGINSWITH 'lesson.meter.'")).count == 0,
-                      "Explorer: no group chips")
-        let limit = try XCTUnwrap(lesson.trayGroups(role: "limit").first.flatMap { lesson.trayItems(of: $0).first }, "a trap item")
-        let fullGroup = try XCTUnwrap(lesson.trayGroups(role: "required").first { lesson.trayItems(of: $0).count >= lesson.trayCapacity },
-                                      "a group with \(lesson.trayCapacity) items")
-        let same = Array(lesson.trayItems(of: fullGroup).prefix(lesson.trayCapacity))
-
-        PlayDrag.pick(app, limit, expectOnTray: false)
-        XCTAssertFalse(app.buttons["lesson.tray.\(limit)"].waitForExistence(timeout: 1.5), "the trap item never goes on the tray")
-        XCTAssertFalse(app.buttons["lesson.shelf.\(limit)"].isSelected, "no check on the trap item")
-        XCTAssertTrue(says("has_limited"), "refused: \(message.label)")
-        shot(app, "sk072-01-explorer-refused")
-
-        for key in same { PlayDrag.pick(app, key) }
-        let done = app.buttons["lesson.play.done"].firstMatch
-        XCTAssertTrue(done.waitForExistence(timeout: 5), "\(same) (one group) fill the tray")
-        XCTAssertTrue(says("balanced"), "done: \(message.label)")
-        PlayDrag.pick(app, limit, expectOnTray: false)
-        XCTAssertFalse(app.buttons["lesson.tray.\(limit)"].waitForExistence(timeout: 1.5))
-        XCTAssertTrue(done.exists, "a refused item after success keeps the arrow")
-        XCTAssertTrue(says("balanced"), "the tray's message stays balanced: \(message.label)")
-        shot(app, "sk072-02-explorer-done-refused")
-
-        PlayDrag.unpick(app, same[0])
-        XCTAssertTrue(app.buttons["lesson.tray.\(same[0])"].waitForNonExistence(timeout: 3), "a tap on a pick takes it off")
-        XCTAssertTrue(says("start"), "fill_no_limit, not full: start (\(message.label))")
-    }
-
-    // MARK: - SK-073: no big view by mistake, easier drag, the big view's Pick button
-
-    /// `nui-song-va-bien/03` (Explorer, 6 items, the page fits on iPhone 16): Chơi, fresh.
-    /// `contentSize`: the text size (`UICTContentSizeCategory…`). Prints the drag mode the screen
-    /// chose (`-SKPlayProbe`), so the run's log says which lesson dragged how (T3).
-    private func openSK073Play(_ slug: String, reduceMotion: Bool, profile: String = "YES",
-                               contentSize: String? = nil) throws -> (XCUIApplication, Pack.Lesson) {
-        let lesson = try pack.lesson(slug)
-        let app = launch(openLesson: lesson.id, reset: true, reduceMotion: reduceMotion, profile: profile, contentSize: contentSize)
-        open(lesson, in: app)
-        playWarmupLearnPlay(lesson, in: app, stopAtPlay: true)
-        sleep(1)  // the screen's reveal
-        printDragMode(app, "\(slug) (\(profile)\(contentSize.map { ", \($0)" } ?? ""))")
-        return (app, lesson)
-    }
-
-    /// T3: the drag mode Chơi chose now (`lesson.play.dragmode.<mode>` of `-SKPlayProbe`), `nil`
-    /// without the probe.
-    private func dragMode(_ app: XCUIApplication) -> (mode: String, detail: String)? {
-        let probe = app.descendants(matching: .any).matching(NSPredicate(format: "identifier BEGINSWITH 'lesson.play.dragmode.'")).firstMatch
-        guard probe.waitForExistence(timeout: 3) else { return nil }
-        return (probe.identifier.replacingOccurrences(of: "lesson.play.dragmode.", with: ""), probe.value as? String ?? "")
-    }
-
-    private func printDragMode(_ app: XCUIApplication, _ name: String) {
-        let mode = dragMode(app)
-        print("SK-073 play drag mode \(name): \(mode?.mode ?? "no probe") · \(mode?.detail ?? "")")
-    }
-
-    private func trayCount(_ app: XCUIApplication) -> Int {
-        app.buttons.matching(NSPredicate(format: "identifier BEGINSWITH 'lesson.tray.'")).count
-    }
-
-    /// A1/A2 and B1 (motion on): a press then a 40 pt sideways move, let go on the shelf, never
-    /// opens the big view (the picture goes home, the tray stays empty); a quick tap opens it; a
-    /// 0.05 s press then a drag picks; a still 0.25 s hold then a drag picks; a still 0.25 s hold
-    /// let go opens nothing.
-    func testSK073DragNeverOpensTheBigView() throws {
-        let (app, _) = try openSK073Play("dong-bang-va-ruong-lua", reduceMotion: false)
-        let zoom = element(app, "lesson.play.zoom")
-        let tray = element(app, "lesson.play.tray")
-        let field = app.buttons["lesson.shelf.tray_fields"].firstMatch
-        XCTAssertTrue(field.waitForExistence(timeout: 5))
-
-        let start = field.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.5))
-        start.press(forDuration: 0.05, thenDragTo: start.withOffset(CGVector(dx: 40, dy: 0)))
-        XCTAssertFalse(zoom.waitForExistence(timeout: 1.5), "a sideways drag opened the big view")
-        XCTAssertEqual(trayCount(app), 0, "a drop on the shelf picks nothing")
-        usleep(PlayDrag.settle)
-
-        field.tap()
-        XCTAssertTrue(zoom.waitForExistence(timeout: 3), "a quick tap opens the big view")
-        shot(app, "sk073-01-zoom-pick")
-        tapElement(app, "lesson.play.zoom.close")
-        XCTAssertTrue(zoom.waitForNonExistence(timeout: 3))
-        XCTAssertEqual(trayCount(app), 0, "closing changes nothing")
-
-        field.press(forDuration: 0.05, thenDragTo: tray)
-        XCTAssertTrue(app.buttons["lesson.tray.tray_fields"].firstMatch.waitForExistence(timeout: 3), "0.05 s then a drag picks (page fits)")
-        usleep(PlayDrag.settle)
-
-        let village = app.buttons["lesson.shelf.tray_village"].firstMatch
-        village.press(forDuration: 0.25)
-        XCTAssertFalse(zoom.waitForExistence(timeout: 1.5), "a still hold let go does not open the big view")
-        XCTAssertFalse(app.buttons["lesson.tray.tray_village"].exists)
-        usleep(PlayDrag.settle)
-        village.press(forDuration: 0.25, thenDragTo: tray)
-        XCTAssertTrue(app.buttons["lesson.tray.tray_village"].firstMatch.waitForExistence(timeout: 3), "a 0.25 s hold then a drag picks")
-    }
-
-    /// C1–C4 (motion on): Pick in the big view picks without a drag; a picked item has no Pick;
-    /// three right items by the button finish the tray (`balanced`, the arrow to the quiz).
-    func testSK073PickButtonFillsTheTray() throws {
-        let (app, lesson) = try openSK073Play("dong-bang-va-ruong-lua", reduceMotion: false)
-        let zoom = element(app, "lesson.play.zoom")
-        let pick = app.buttons["lesson.play.zoom.pick"].firstMatch
-        let window = app.windows.firstMatch.frame
-
-        tapElement(app, "lesson.shelf.tray_fields")
-        XCTAssertTrue(pick.waitForExistence(timeout: 3), "an item not picked has Pick")
-        XCTAssertGreaterThanOrEqual(pick.frame.height, 72, "Explorer touch target")
-        XCTAssertTrue(window.contains(pick.frame), "Pick on the screen: \(pick.frame)")
-        XCTAssertTrue(pick.isHittable)
-        pick.tap()
-        XCTAssertTrue(zoom.waitForNonExistence(timeout: 3), "the big view fades out")
-        XCTAssertTrue(app.buttons["lesson.tray.tray_fields"].firstMatch.waitForExistence(timeout: 3), "on the tray")
-        XCTAssertTrue(app.buttons["lesson.shelf.tray_fields"].isSelected, "the shelf cell has the check")
-        usleep(PlayDrag.settle)
-
-        tapElement(app, "lesson.shelf.tray_fields")
-        XCTAssertTrue(zoom.waitForExistence(timeout: 3))
-        XCTAssertFalse(pick.exists, "a picked item has no Pick")
-        tapElement(app, "lesson.play.zoom.close")
-        XCTAssertTrue(zoom.waitForNonExistence(timeout: 3))
-
-        for key in ["tray_young_rice", "tray_village"] {
-            tapElement(app, "lesson.shelf.\(key)")
-            XCTAssertTrue(pick.waitForExistence(timeout: 3))
-            pick.tap()
-            XCTAssertTrue(app.buttons["lesson.tray.\(key)"].firstMatch.waitForExistence(timeout: 3), "\(key) on the tray")
-            usleep(PlayDrag.settle)
-        }
-        XCTAssertTrue(app.buttons["lesson.play.done"].firstMatch.waitForExistence(timeout: 5), "three right items by the button")
-        let message = element(app, "lesson.play.message").label
-        let balanced = lesson.trayMessage("balanced")
-        XCTAssertTrue(message.contains(balanced.en) || message.contains(balanced.vi), "balanced: \(message)")
-        shot(app, "sk073-02-picked-by-button")
-    }
-
-    /// C1, C4 refused: the penguin of *Bắc Cực* has Pick like every item; pressed, the big view
-    /// closes, nothing goes on the tray, no check, the bubble says `has_limited`.
-    func testSK073PickButtonRefusesTheTrap() throws {
-        let (app, lesson) = try openSK073Play("bac-cuc", reduceMotion: false)
-        tapElement(app, "lesson.shelf.tray_penguin")
-        let pick = app.buttons["lesson.play.zoom.pick"].firstMatch
-        XCTAssertTrue(pick.waitForExistence(timeout: 3), "a trap item has Pick too (neutral shelf)")
-        pick.tap()
-        XCTAssertTrue(element(app, "lesson.play.zoom").waitForNonExistence(timeout: 3))
-        sleep(1)
-        XCTAssertEqual(trayCount(app), 0, "refused")
-        XCTAssertFalse(app.buttons["lesson.shelf.tray_penguin"].isSelected, "no check")
-        let message = element(app, "lesson.play.message").label
-        let limited = lesson.trayMessage("has_limited")
-        XCTAssertTrue(message.contains(limited.en) || message.contains(limited.vi), "has_limited: \(message)")
-        shot(app, "sk073-03-pick-refused")
-    }
-
-    /// C4 full (Discoverer *Khủng long là gì*): a tray full but not right (two giants and a
-    /// small one), then Pick on one more: the tray stays, the message is `full`.
-    func testSK073PickButtonOnAFullTray() throws {
-        let (app, lesson) = try openSK073Play("khung-long-la-gi", reduceMotion: true)
-        for key in ["tray_long_neck", "tray_t_rex", "tray_chicken_size"] { PlayDrag.pick(app, key) }
-        tapElement(app, "lesson.shelf.tray_triceratops")
-        let pick = app.buttons["lesson.play.zoom.pick"].firstMatch
-        XCTAssertTrue(pick.waitForExistence(timeout: 3))
-        XCTAssertGreaterThanOrEqual(pick.frame.height, 56, "Discoverer touch target")
-        pick.tap()
-        XCTAssertTrue(element(app, "lesson.play.zoom").waitForNonExistence(timeout: 3))
-        sleep(1)
-        XCTAssertEqual(trayCount(app), 3, "full: the tray stays")
-        XCTAssertFalse(app.buttons["lesson.tray.tray_triceratops"].exists)
-        let message = element(app, "lesson.play.message").label
-        let full = lesson.trayMessage("full")
-        XCTAssertTrue(message.contains(full.en) || message.contains(full.vi), "full: \(message)")
-    }
-
-    /// C4: a fast double tap on Pick adds one item. Reduce Motion: the item is on the tray at once.
-    func testSK073PickButtonDoubleTapAndReduceMotion() throws {
-        let (app, _) = try openSK073Play("dong-bang-va-ruong-lua", reduceMotion: true)
-        tapElement(app, "lesson.shelf.tray_fields")
-        let pick = app.buttons["lesson.play.zoom.pick"].firstMatch
-        XCTAssertTrue(pick.waitForExistence(timeout: 3))
-        pick.doubleTap()
-        XCTAssertTrue(app.buttons["lesson.tray.tray_fields"].firstMatch.waitForExistence(timeout: 1), "Reduce Motion: at once")
-        sleep(1)
-        XCTAssertEqual(trayCount(app), 1, "a double tap adds one item")
-    }
-
-    /// T7: the same fast double tap with motion on (the sheet fades 0.24 s, the picture flies
-    /// 0.22 s): one item on the tray, the big view gone, nothing else opened.
-    func testSK073PickButtonDoubleTapWithMotion() throws {
-        let (app, _) = try openSK073Play("dong-bang-va-ruong-lua", reduceMotion: false)
-        tapElement(app, "lesson.shelf.tray_fields")
-        let pick = app.buttons["lesson.play.zoom.pick"].firstMatch
-        XCTAssertTrue(pick.waitForExistence(timeout: 3))
-        pick.doubleTap()
-        XCTAssertTrue(app.buttons["lesson.tray.tray_fields"].firstMatch.waitForExistence(timeout: 3), "on the tray after the flight")
-        sleep(1)
-        XCTAssertEqual(trayCount(app), 1, "a double tap adds one item")
-        XCTAssertFalse(element(app, "lesson.play.zoom").exists, "the second tap opened nothing")
-    }
-
-    /// T3, B "the page scrolls" (Discoverer *Khủng long là gì*, 10 pictures, the largest text):
-    /// a vertical swipe that starts on a picture scrolls the page and lifts nothing; a still 0.25 s
-    /// hold then a drag puts a picture on the tray. Skipped when this device fits the page even
-    /// then (the mode is then checked by `PlayDragModeTests` only).
-    func testSK073HoldModeScrollsAndHoldDrags() throws {
-        let (app, _) = try openSK073Play("khung-long-la-gi", reduceMotion: true,
-                                         contentSize: "UICTContentSizeCategoryAccessibilityXXXL")
-        let mode = dragMode(app)
-        try XCTSkipUnless(mode?.mode == "hold", "the page fits at the largest text here: \(mode?.mode ?? "no probe") \(mode?.detail ?? "")")
-        shot(app, "sk073-05-hold-top")
-        let tray = element(app, "lesson.play.tray")
-        let zoom = element(app, "lesson.play.zoom")
-        let cells = app.buttons.matching(NSPredicate(format: "identifier BEGINSWITH 'lesson.shelf.'"))
-        XCTAssertTrue(cells.firstMatch.waitForExistence(timeout: 5))
-        XCTAssertGreaterThanOrEqual(cells.count, 3)
-
-        // Hold still 0.25 s, then drag into the tray: picked.
-        let held = cells.element(boundBy: 0)
-        let heldKey = held.identifier.replacingOccurrences(of: "lesson.shelf.", with: "")
-        held.press(forDuration: 0.25, thenDragTo: tray)
-        XCTAssertTrue(app.buttons["lesson.tray.\(heldKey)"].firstMatch.waitForExistence(timeout: 3), "a 0.25 s hold then a drag picks")
-        usleep(PlayDrag.settle)
-
-        // A swipe up from another picture: the page scrolls, nothing lifts, nothing opens.
-        let swiped = cells.element(boundBy: 1)
-        let before = swiped.frame.minY
-        swiped.swipeUp(velocity: .default)
-        sleep(1)
-        XCTAssertLessThan(swiped.frame.minY, before - 5, "the page did not scroll (\(before) → \(swiped.frame.minY))")
-        XCTAssertEqual(trayCount(app), 1, "a swipe lifted a picture")
-        XCTAssertFalse(zoom.exists, "a swipe opened the big view")
-        shot(app, "sk073-06-hold-scrolled")
-    }
-
-    /// T8, D (no `-SKNoPlayHint`, a fresh profile): Chơi shows the new first hint in the bubble
-    /// (the words of `lesson.play.hint.first.explorer` in the string catalog) with the hand, which
-    /// only taps (D2 after T5); the hint then gives way to the lesson's message. The same child
-    /// opening Chơi again sees no hint.
-    func testSK073FirstHintOnceForANewProfile() throws {
-        let lesson = try pack.lesson("dong-bang-va-ruong-lua")
-        let expected = try StringCatalog.load().value(of: "lesson.play.hint.first.explorer")
-        XCTAssertFalse(expected.en.isEmpty || expected.vi.isEmpty, "the catalog has both languages")
-        let app = launch(openLesson: lesson.id, reset: true, hint: true)
-        open(lesson, in: app)
-        playWarmupLearnPlay(lesson, in: app, stopAtPlay: true, playAnchor: "lesson.play.hint")
-        let bubble = element(app, "lesson.play.hint")
-        XCTAssertTrue(bubble.exists, "the first hint in the bubble; \(screenNow(app))")
-        XCTAssertTrue([expected.en, expected.vi].contains(bubble.label), "the new first hint, got: \(bubble.label)")
-        let hand = element(app, "lesson.play.hint.hand")
-        XCTAssertTrue(hand.waitForExistence(timeout: 3), "the hint's hand shows")
-        XCTAssertEqual(hand.value as? String, "tap", "D2: the first hint's hand only taps")
-        printDragMode(app, "\(lesson.slug) with the first hint")
-        shot(app, "sk073-07-first-hint")
-        // Reduce Motion: the still hand stays 6 s, then the lesson's own message.
-        XCTAssertTrue(element(app, "lesson.play.message").waitForExistence(timeout: 12), "the hint gives way to the message")
-        XCTAssertFalse(bubble.exists)
-        XCTAssertFalse(hand.exists)
-        app.terminate()
-
-        // The same child, Chơi again (the attempt reopens where it stopped): no hint.
-        let again = launch(openLesson: lesson.id, hint: true)
-        let message = element(again, "lesson.play.message")
-        let hint = element(again, "lesson.play.hint")
-        var waited = 0
-        while !message.exists, !hint.exists, waited < 200 {
-            usleep(100_000)
-            waited += 1
-        }
-        XCTAssertTrue(message.exists || hint.exists, "Chơi did not reopen; \(screenNow(again))")
-        XCTAssertFalse(hint.exists, "the hint showed a second time")
-        XCTAssertFalse(element(again, "lesson.play.hint.hand").exists, "the hand showed a second time")
-        shot(again, "sk073-08-no-hint-again")
-    }
-
-    /// C3: the button is there in every language mode (the printed words, "Pick it · Chọn" /
-    /// "Chọn" / "Pick it", are checked by `PlayPickTitleTests`; the VoiceOver label is the
-    /// device's "Pick it"). Screenshots for the printed words.
-    func testSK073PickButtonInEachLanguageMode() throws {
-        for (slug, profile, name) in [("dong-bang-va-ruong-lua", "bilingual", "explorer-both"),
-                                      ("dong-bang-va-ruong-lua", "vi_first", "explorer-vi"),
-                                      ("khung-long-la-gi", "bilingual", "discoverer-both")] {
-            let (app, _) = try openSK073Play(slug, reduceMotion: true, profile: profile)
-            let first = app.buttons.matching(NSPredicate(format: "identifier BEGINSWITH 'lesson.shelf.'")).firstMatch
-            XCTAssertTrue(first.waitForExistence(timeout: 5))
-            first.tap()
-            let pick = app.buttons["lesson.play.zoom.pick"].firstMatch
-            XCTAssertTrue(pick.waitForExistence(timeout: 3), "\(name): Pick")
-            XCTAssertEqual(pick.label, "Pick it", "\(name): VoiceOver label in the device's language")
-            shot(app, "sk073-04-pick-\(name)")
-            app.terminate()
-        }
-    }
-
+    ///
+    /// SK-078: the tray tests of SK-059, SK-072 and SK-073 (shelf, drag, Pick button, first hint)
+    /// went with the tray; the baskets keep the shared shelf, zoom and drag (`SK071SortUITests`,
+    /// `SK071RealLessonUITests`).
     /// `reset`: as after a fresh install (`-SKResetProfile`, then `-SKTestProfile` saves the test
     /// profile again), so a lesson another test left in the middle is not opened again at launch (B7.6).
     /// `gateOff`: `-SKLearnGateOff YES` (SK-070), on except in the test of the gate.
@@ -851,8 +520,9 @@ final class SK047FlowUITests: XCTestCase {
         XCTAssertTrue(onScreen, "lesson \(lesson.slug) did not open; on screen: \(screenNow(app))")
     }
 
-    /// Khởi động (every question right), the picture book (every page), and the tray (one food of
-    /// every required group), up to the first quiz question.
+    /// Khởi động (every question right), the picture book (every page), and the baskets when the
+    /// lesson has them, up to the first quiz question. SK-078: a lesson without `play` goes from
+    /// Học straight to the quiz.
     /// `playAnchor`: what shows when Chơi opens (`lesson.play.hint` while the first-time hint shows).
     private func playWarmupLearnPlay(_ lesson: Pack.Lesson, in app: XCUIApplication, stopAtPlay: Bool = false,
                                      playAnchor: String = "lesson.play.message") {
@@ -869,26 +539,19 @@ final class SK047FlowUITests: XCTestCase {
         if !lesson.sortCards.isEmpty {
             XCTAssertTrue(element(app, playAnchor).waitForExistence(timeout: 10), "Chơi did not open (\(lesson.slug)); \(screenNow(app))")
             if stopAtPlay { return }
-            for card in lesson.sortCards {
-                tapElement(app, "lesson.shelf.\(card.key)")
-                let mini = app.buttons["lesson.play.zoom.sort.\(card.group)"].firstMatch
-                XCTAssertTrue(mini.waitForExistence(timeout: 3), "small basket \(card.group) (\(lesson.slug))")
-                mini.tap()
-                XCTAssertTrue(app.buttons["lesson.shelf.\(card.key)"].firstMatch.waitForNonExistence(timeout: 3), "\(card.key) in its basket (\(lesson.slug))")
-                usleep(PlayDrag.settle)
-            }
-            let sorted = app.buttons["lesson.play.done"].firstMatch
-            XCTAssertTrue(sorted.waitForExistence(timeout: 5), "the baskets are not done (\(lesson.slug))")
-            sorted.tap()
+            // SK-071 step 2: either screen (every basket at once, or one basket at a time).
+            PlayDrag.sortAll(app, lesson.sortCards, slug: lesson.slug)
             return
         }
-        if lesson.trayRequired.isEmpty { return }
-        XCTAssertTrue(element(app, playAnchor).waitForExistence(timeout: 10), "Chơi did not open (\(lesson.slug)); \(screenNow(app))")
-        if stopAtPlay { return }
-        for key in lesson.trayOneOfEachGroup { tapShelf(app, key) }
-        let done = app.buttons["lesson.play.done"].firstMatch
-        XCTAssertTrue(done.waitForExistence(timeout: 5), "the tray is not balanced (\(lesson.slug))")
-        done.tap()
+        // SK-080: Explorer thinking picture, one place at a time.
+        if !lesson.arrangeCards.isEmpty {
+            XCTAssertTrue(element(app, playAnchor).waitForExistence(timeout: 10), "Chơi did not open (\(lesson.slug)); \(screenNow(app))")
+            if stopAtPlay { return }
+            PlayDrag.arrangeAll(app, lesson.arrangeCards, slug: lesson.slug)
+            return
+        }
+        XCTAssertFalse(lesson.hasPlay, "\(lesson.slug): a play this test cannot run")
+        XCTAssertFalse(element(app, playAnchor).waitForExistence(timeout: 1), "no Chơi without play (\(lesson.slug))")
     }
 
     /// Answers one question right, in the order the content gives (the screen shuffles).
@@ -948,13 +611,6 @@ final class SK047FlowUITests: XCTestCase {
         target.tap()
     }
 
-    /// Taps a shelf item and checks it reached the tray (tapping one already on the tray takes
-    /// it off again, so a missed tap must not pass unnoticed).
-    private func tapShelf(_ app: XCUIApplication, _ key: String, file: StaticString = #filePath, line: UInt = #line) {
-        // SK-059: a tap on the shelf opens the picture big; a drag picks it.
-        PlayDrag.pick(app, key, file: file, line: line)
-    }
-
     private func screenNow(_ app: XCUIApplication) -> String {
         let anchors = ["lesson.prompt", "lesson.statement", "lesson.learn.page", "lesson.play.message", "lesson.recap.title", "lesson.reward.title", "home.greeting"]
             .filter { element(app, $0).exists }
@@ -998,6 +654,8 @@ struct Pack {
         let raw: [String: Any]
         var id: String { (raw["id"] as? String ?? "").lowercased() }
         var slug: String { raw["slug"] as? String ?? "" }
+        /// `archived: true` lessons stay in the pack but the app leaves them out (`ContentPack`).
+        var archived: Bool { raw["archived"] as? Bool == true }
         var objective: String { (raw["objective"] as? [String: Any])?["en"] as? String ?? "" }
         var keyPoints: [String] { (raw["key_points"] as? [[String: Any]] ?? []).compactMap { $0["en"] as? String } }
         var warmup: [Item] { (raw["warmup"] as? [[String: Any]] ?? []).map(Item.init) }
@@ -1013,44 +671,22 @@ struct Pack {
             return list["term_keys"] as? [String] ?? []
         }
         private var play: [String: Any]? { raw["play"] as? [String: Any] }
-        /// SK-071: the cards of a `sort_into_groups` Chơi and their baskets (empty for a tray).
+        /// SK-071: the cards of a `sort_into_groups` Chơi and their baskets (empty without one).
         var sortCards: [(key: String, group: String)] {
             guard play?["type"] as? String == "sort_into_groups" else { return [] }
             return (play?["items"] as? [[String: Any]] ?? []).map { ($0["key"] as? String ?? "", $0["group"] as? String ?? "") }
         }
-        var trayRequired: [String] {
-            (play?["groups"] as? [[String: Any]] ?? []).filter { $0["role"] as? String == "required" }.compactMap { $0["key"] as? String }
+        /// SK-080: the cards a child puts on an `arrange_board` Chơi, in place order, fixed places
+        /// left out (empty without one).
+        var arrangeCards: [String] {
+            guard play?["type"] as? String == "arrange_board" else { return [] }
+            let fixed = Set(play?["fixed"] as? [String] ?? [])
+            return (play?["slots"] as? [[String: Any]] ?? [])
+                .filter { !fixed.contains($0["key"] as? String ?? "") }
+                .compactMap { $0["answer"] as? String }
         }
-        /// One food of every required group: a balanced tray (`buildTray`). SK-072: with
-        /// `fill_no_limit` (Explorer) topped up to `capacity` with other items not of a limit group.
-        var trayOneOfEachGroup: [String] {
-            let items = play?["items"] as? [[String: Any]] ?? []
-            var keys = trayRequired.compactMap { group in
-                items.first { $0["group"] as? String == group }?["key"] as? String
-            }
-            if traySuccessWhen == "fill_no_limit" {
-                let limit = Set(trayGroups(role: "limit"))
-                let others = items.filter { !limit.contains($0["group"] as? String ?? "") }
-                    .compactMap { $0["key"] as? String }.filter { !keys.contains($0) }
-                keys += others.prefix(max(0, trayCapacity - keys.count))
-            }
-            return keys
-        }
-        /// SK-072: `success_when` of the tray (`all_required_and_no_limit` when absent).
-        var traySuccessWhen: String { play?["success_when"] as? String ?? "all_required_and_no_limit" }
-        var trayCapacity: Int { play?["capacity"] as? Int ?? 0 }
-        func trayGroups(role: String) -> [String] {
-            (play?["groups"] as? [[String: Any]] ?? []).filter { $0["role"] as? String == role }.compactMap { $0["key"] as? String }
-        }
-        /// Item keys of a tray group, in the content's order.
-        func trayItems(of group: String) -> [String] {
-            (play?["items"] as? [[String: Any]] ?? []).filter { $0["group"] as? String == group }.compactMap { $0["key"] as? String }
-        }
-        /// A tray message (`start`, `balanced`, `has_limited`…), EN and VI.
-        func trayMessage(_ key: String) -> (en: String, vi: String) {
-            let text = (play?["messages"] as? [String: Any])?[key] as? [String: Any]
-            return (text?["en"] as? String ?? "<no \(key)>", text?["vi"] as? String ?? "<no \(key)>")
-        }
+        /// SK-078: whether the lesson has a `play` key (no tray any more: baskets or nothing).
+        var hasPlay: Bool { play != nil }
         func item(_ key: String) -> Item? { (warmup + quiz).first { $0.key == key } }
         func statement(of key: String) -> String {
             guard let item = item(key) else { return "" }
@@ -1112,6 +748,14 @@ struct Pack {
             throw NSError(domain: "Pack", code: 6, userInfo: [NSLocalizedDescriptionKey: "no \(ageGroup) topic in syllabus.json"])
         }
         return topics
+    }
+
+    /// SK-071 (29/11): the lessons of the syllabus topic `key` the app shows (not archived), by
+    /// their number in the topic.
+    func lessons(ofTopic key: String) -> [(number: Int, lesson: Lesson)] {
+        lessons.values
+            .compactMap { lesson in places[lesson.id].flatMap { $0.topic == key && !lesson.archived ? ($0.number, lesson) : nil } }
+            .sorted { $0.number < $1.number }
     }
 
     func topicKey(of lesson: Lesson) throws -> String {

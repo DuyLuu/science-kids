@@ -57,9 +57,13 @@ public struct LessonSummary: Hashable, Sendable {
     public var record: AttemptRecord
 }
 
-/// One lesson attempt from Khởi động to Thưởng (SK-012): the steps, the child's answers, the tray,
-/// the result. Scoring is the engine's (`scoreItem`, `scoreLesson`, `computeStars`, `computeXP`,
-/// `buildTray`), with the parameters of `rules`; nothing is decided here.
+/// One lesson attempt from Khởi động to Thưởng (SK-012): the steps, the child's answers, the
+/// baskets, the result. Scoring is the engine's (`scoreItem`, `scoreLesson`, `computeStars`,
+/// `computeXP`, `sortIntoGroups`), with the parameters of `rules`; nothing is decided here.
+///
+/// SK-078: a lesson without a game it can play (no `play`, or a type this build does not know,
+/// such as the retired meal tray) has no Chơi step: Học goes straight to the quiz,
+/// `playCompleted` stays false and the XP has no `xp_game_complete`.
 ///
 /// The progress is written to `store` after every step and every checked answer, so the attempt
 /// opens again where it stopped (B4.4). Finishing writes the attempt to the history and removes
@@ -102,15 +106,17 @@ public final class LessonSession {
     public let quizItems: [QuizItem]
     public let exploreBlock: ExploreGroups?
     public let wordList: WordList?
-    public let tray: BuildTray?
-    /// The tray's items in the order the Chơi shelf shows them: shuffled once per attempt
-    /// (`ShelfOrder`, SK-031), so the content's order does not give the groups away; empty
-    /// without a tray.
-    public let shelfItems: [TrayItem]
-    /// SK-071: the `sort_into_groups` block (Explorer Chơi), `nil` with a tray or no game.
+    /// SK-071: the `sort_into_groups` block (Chơi), `nil` when the lesson has no game this build
+    /// can play.
     public let sort: SortIntoGroups?
-    /// The cards in the order the shelf shows them: shuffled once per attempt like the tray's.
+    /// The cards in the order the shelf shows them: shuffled once per attempt (`ShelfOrder`,
+    /// SK-031), so the content's order does not give the baskets away.
     public let sortShelfItems: [SortItem]
+    /// SK-080: the `arrange_board` block (Chơi), `nil` when the lesson has none this build can play.
+    public let arrange: ArrangeBoard?
+    /// The cards the child places, in the bank's order: shuffled once per attempt, never in the
+    /// answer's order.
+    public let arrangeBankCards: [ArrangeCard]
     /// Every step of this lesson, in order.
     public let steps: [Step]
 
@@ -118,10 +124,17 @@ public final class LessonSession {
     /// finished attempt as `content_version` (B4.3); `nil` with the fixtures.
     public let contentVersion: String?
 
-    public private(set) var progress: AttemptProgress
-    public private(set) var trayState: TrayState?
+    public internal(set) var progress: AttemptProgress
     /// SK-071: the baskets now (`sortIntoGroups` over the moves since the screen opened).
     public private(set) var sortState: SortState?
+    /// SK-071 step 2: the bubble asks for the open basket again (its name, then `pick_group`)
+    /// until the next move: set when the next basket opens and when the open basket is tapped.
+    public private(set) var sortAsksOpenBasket = false
+    /// SK-080: the board of Chơi now (`arrangeBoard` over the moves since the screen opened).
+    public internal(set) var arrangeState: ArrangeState?
+    /// SK-080: the moves on an `arrange_board` question since its last check, by question
+    /// (`LessonSession.draftKey`); the checks themselves are the question's tries.
+    public internal(set) var arrangeQuizDrafts: [String: [ArrangeAction]] = [:]
     public private(set) var summary: LessonSummary?
     /// Tiếng Anh trước: the Vietnamese lines show only after the child asks for them.
     public var showsSecondLanguage: Bool
@@ -137,10 +150,13 @@ public final class LessonSession {
     /// wrong counts start from 0 each time Chơi opens (PM decision 12).
     @ObservationIgnored private var sortStart: [SortPlacement] = []
     @ObservationIgnored private var sortMoves: [SortAction] = []
+    /// SK-080: the board when Chơi opened, and the moves since (replayed by the engine).
+    @ObservationIgnored var arrangeStart: [String: String] = [:]
+    @ObservationIgnored var arrangeMoves: [ArrangeAction] = []
 
     @ObservationIgnored private let store: AttemptStore?
     @ObservationIgnored private let now: @Sendable () -> Date
-    @ObservationIgnored private let log = Logger(subsystem: Bundle.main.bundleIdentifier ?? "ScienceKids", category: "lesson")
+    @ObservationIgnored let log = Logger(subsystem: Bundle.main.bundleIdentifier ?? "ScienceKids", category: "lesson")
 
     /// Opens the attempt under way for this lesson and child (not older than 7 days), or starts one.
     public init(
@@ -168,12 +184,12 @@ public final class LessonSession {
             if case .wordList(let list) = block { return list }
             return nil
         }.first
-        if case .buildTray(let block) = lesson.play { tray = block } else { tray = nil }
         if case .sortIntoGroups(let block) = lesson.play, block.isPlayable { sort = block } else { sort = nil }
+        if case .arrangeBoard(let block) = lesson.play, block.board.isPlayable { arrange = block } else { arrange = nil }
 
         var steps: [Step] = warmupItems.indices.map { .warmup(index: $0) }
         if exploreBlock != nil || wordList != nil { steps.append(.learn) }
-        if tray != nil || sort != nil { steps.append(.play) }
+        if sort != nil || arrange != nil { steps.append(.play) }
         steps += quizItems.indices.map { .quiz(index: $0) }
         // SK-047: Tổng kết between the last quiz question and the reward.
         steps.append(.recap)
@@ -181,36 +197,36 @@ public final class LessonSession {
         self.steps = steps
 
         let date = now()
-        let attempt: AttemptProgress
+        var attempt: AttemptProgress
         if var saved = store?.inProgress(lessonId: lesson.id, childId: context.childId, now: date),
            steps.contains(saved.step) {
             saved.isPaused = false
             let checked = Self.reconciled(
                 saved, warmup: warmupItems, quiz: quizItems, rules: rules,
-                trayItems: tray.map { Set($0.items.map(\.key)) }, groups: exploreBlock.map { $0.groups.map(\.key) }
+                groups: exploreBlock.map { $0.groups.map(\.key) }
             )
             if !checked.dropped.isEmpty {
                 log.notice("saved tries no longer fit the content, questions open again: \(checked.dropped.joined(separator: ","), privacy: .public)")
             }
             attempt = checked.progress
+            // SK-078: a lesson without a game never completes one, also when the progress file
+            // was written on a pack that still had the tray (`play_completed: true`).
+            if !steps.contains(.play) { attempt.playCompleted = false }
         } else {
             attempt = AttemptProgress(childId: context.childId, lessonId: lesson.id, now: date, firstStep: steps[0])
         }
         progress = attempt
-        if case .buildTray(let block) = lesson.play {
-            shelfItems = ShelfOrder.shuffled(block.items, seed: attempt.attemptId)
-        } else {
-            shelfItems = []
-        }
         if case .sortIntoGroups(let block) = lesson.play {
             sortShelfItems = SeededOrder.shuffled(block.items, attemptId: attempt.attemptId, key: ShelfOrder.key)
         } else {
             sortShelfItems = []
         }
-        showsSecondLanguage = !context.languageMode.hidesSentenceSecondLanguage
-        if let tray {
-            trayState = try? buildTray(block: tray.trayRules, tray: progress.tray, taps: []).get()
+        if case .arrangeBoard(let block) = lesson.play {
+            arrangeBankCards = SeededOrder.arrangeCards(block.board, attemptId: attempt.attemptId, key: ShelfOrder.key)
+        } else {
+            arrangeBankCards = []
         }
+        showsSecondLanguage = !context.languageMode.hidesSentenceSecondLanguage
         if case .sortIntoGroups(let block) = lesson.play, !block.isPlayable {
             log.error("sort_into_groups \(block.key, privacy: .public): a card has no basket, Chơi is skipped")
         }
@@ -222,6 +238,13 @@ public final class LessonSession {
                 progress.sortPlaced = nil
             }
             openSort()
+        }
+        if case .arrangeBoard(let block) = lesson.play, !block.board.isPlayable {
+            log.error("arrange_board \(block.key, privacy: .public): the board breaks the rules, Chơi is skipped")
+        }
+        if arrange != nil {
+            restoreArrange()
+            openArrange()
         }
         for item in (lesson.warmup + lesson.quiz) where !item.answer.hasRenderer(for: context.presentation) {
             log.notice("question \(item.key, privacy: .public) (\(item.format, privacy: .public)) has no \(context.presentation.rawValue, privacy: .public) screen: left out")
@@ -239,11 +262,11 @@ public final class LessonSession {
     /// saved try, so its question would show as wrong without being asked and the attempt could
     /// never be complete. Each question whose saved tries the engine refuses for the content now
     /// loses them (and its `hint_used`) and opens again; an attempt standing after such a quiz
-    /// question goes back to the first one. Tray items and Học groups that are gone are dropped.
+    /// question goes back to the first one. Học groups that are gone are dropped.
     /// `dropped`: the question keys that open again, for the log.
     static func reconciled(
         _ saved: AttemptProgress, warmup: [QuizItem], quiz: [QuizItem], rules: LessonRules,
-        trayItems: Set<String>?, groups: [String]?
+        groups: [String]?
     ) -> (progress: AttemptProgress, dropped: [String]) {
         var progress = saved
         var dropped: [String] = []
@@ -279,9 +302,6 @@ public final class LessonSession {
             default: break
             }
         }
-        if let trayItems {
-            progress.tray = progress.tray.filter { trayItems.contains($0) }
-        }
         if let groups {
             progress.exploreSeen = progress.exploreSeen.filter { groups.contains($0) }
             if let selected = progress.exploreSelected, !groups.contains(selected) { progress.exploreSelected = nil }
@@ -293,24 +313,39 @@ public final class LessonSession {
     public var languageMode: LanguageMode { context.languageMode }
     public var presentation: LessonPresentation { context.presentation }
     public var isExplorer: Bool { context.presentation == .explorer }
+    /// The topic is Discoverer as written (`age_group`), not Scientist playing as Discoverer
+    /// (SK-079 tester 29/11: screens made for Discoverer compare this, not `!isExplorer`).
+    public var isDiscovererGroup: Bool { context.ageGroup == "discoverer" }
 
     // MARK: Steps
 
-    /// The four parts on the step squares (Khởi động · Học · Chơi · Quiz): index of the current one.
+    /// The parts on the step squares, in order.
+    public enum Phase: String, Hashable, Sendable {
+        case warmup, learn, play, quiz
+    }
+
+    /// The parts on the step squares: Khởi động · Học · Chơi · Quiz; SK-078: no Chơi square for a
+    /// lesson without a game it can play (Học → Quiz).
+    public var phases: [Phase] {
+        hasPlay ? [.warmup, .learn, .play, .quiz] : [.warmup, .learn, .quiz]
+    }
+
+    /// Index of the current part in `phases`.
     public var phaseIndex: Int {
-        switch step {
-        case .warmup: 0
-        case .learn: 1
-        case .play: 2
-        case .quiz, .recap, .reward: 3
+        let phase: Phase = switch step {
+        case .warmup: .warmup
+        case .learn: .learn
+        case .play: .play
+        case .quiz, .recap, .reward: .quiz
         }
+        return phases.firstIndex(of: phase) ?? phases.count - 1
     }
 
     /// Goes to the next step. The step after the last quiz question is Tổng kết (SK-047), which
     /// finishes the attempt on the way in: a child who closes the app there keeps the lesson.
     public func advance() {
         guard let index = steps.firstIndex(of: step), index + 1 < steps.count else { return }
-        if step == .play, trayState?.success == true || sortState?.done == true { progress.playCompleted = true }
+        if step == .play, sortState?.done == true || arrangeState?.done == true { progress.playCompleted = true }
         progress.step = steps[index + 1]
         prepareStep()
         if progress.step.finishesTheAttempt {
@@ -336,6 +371,7 @@ public final class LessonSession {
 
     private func prepareStep() {
         if step == .play, sort != nil { openSort() }
+        if step == .play, arrange != nil { openArrange() }
         if step == .learn, progress.exploreSelected == nil, let first = exploreBlock?.groups.first {
             progress.exploreSelected = first.key
             if !progress.exploreSeen.contains(first.key) { progress.exploreSeen.append(first.key) }
@@ -470,66 +506,11 @@ public final class LessonSession {
         return Set(explore.groups.map(\.key)).isSubset(of: Set(progress.exploreSeen))
     }
 
-    // MARK: Chơi
-
-    /// One tap on a food (shelf or tray): the engine decides the tray and its message.
-    public func tapTrayItem(_ key: String) {
-        guard let tray else { return }
-        switch buildTray(block: tray.trayRules, tray: progress.tray, taps: [key]) {
-        case .success(let state):
-            trayState = state
-            progress.tray = state.tray
-            save()
-        case .failure(let error):
-            log.error("tray tap refused: \(error.code, privacy: .public)")
-        }
-    }
-
-    /// What putting an item on the tray does (SK-072).
-    public enum TrayAddOutcome: Hashable, Sendable {
-        /// It went on the tray.
-        case added
-        /// An item of a `limit` group: never on the tray; the engine's flag `refused`, message
-        /// `has_limited` (unless the tray already succeeded: `balanced`).
-        case refused
-        /// The tray is at `capacity`: message `full`.
-        case full
-        /// Already on the tray, or a key the block does not have: nothing changes.
-        case unchanged
-    }
-
-    /// SK-072: what `addToTray(key)` would do, without doing it, so the screen can send a refused
-    /// item home before it ever reaches a place on the tray.
-    public func addOutcome(_ key: String) -> TrayAddOutcome {
-        guard let tray, !progress.tray.contains(key),
-              let state = try? buildTray(block: tray.trayRules, tray: progress.tray, taps: [key]).get()
-        else { return .unchanged }
-        if state.refused { return .refused }
-        if state.full { return .full }
-        return state.tray.contains(key) ? .added : .unchanged
-    }
-
-    /// SK-059: an item dropped on the tray (or chosen with VoiceOver "Pick it"). Already in: no
-    /// change (the old tap would take it out). A full tray stays as it is and the engine's message
-    /// is `full`; SK-072: a `limit` item is refused, the tray stays as it is.
-    @discardableResult
-    public func addToTray(_ key: String) -> TrayAddOutcome {
-        let outcome = addOutcome(key)
-        guard outcome != .unchanged else { return outcome }
-        tapTrayItem(key)
-        return outcome
-    }
-
-    /// SK-059: an item dragged out of the tray (or VoiceOver "Remove it"). Not in: no change.
-    public func removeFromTray(_ key: String) {
-        guard progress.tray.contains(key) else { return }
-        tapTrayItem(key)
-    }
-
     // MARK: Chơi · sort into baskets (SK-071)
 
-    /// Whether the lesson has a Chơi step this build can play (a tray or baskets).
-    public var hasPlay: Bool { tray != nil || sort != nil }
+    /// Whether the lesson has a Chơi step this build can play (baskets). SK-078: `false` for a
+    /// lesson without `play` or with a type this build does not know.
+    public var hasPlay: Bool { sort != nil || arrange != nil }
 
     /// PM decision 9: the baskets light after `max_tries_by_format.sort_into_groups`, else
     /// `max_tries`, wrong drops of a card.
@@ -540,6 +521,7 @@ public final class LessonSession {
         guard let sort else { return }
         sortStart = progress.sortPlaced ?? []
         sortMoves = []
+        sortAsksOpenBasket = false
         sortState = try? sortIntoGroups(block: sort.sortRules, placed: sortStart, held: nil, actions: [], rules: sortScoringRules).get()
     }
 
@@ -557,14 +539,20 @@ public final class LessonSession {
     @discardableResult
     public func sortMove(_ move: SortAction) -> SortState? {
         guard let sort else { return nil }
+        let openBefore = sortState?.currentGroup
         switch sortIntoGroups(block: sort.sortRules, placed: sortStart, held: nil, actions: sortMoves + [move], rules: sortScoringRules) {
         case .success(let state):
             sortMoves.append(move)
             let changed = state.placed != (progress.sortPlaced ?? [])
             sortState = state
-            if case .wrong(let item) = state.message, case .drag(_, let to?) = move {
+            sortAsksOpenBasket = false
+            // The basket it was dropped on; one basket at a time, a tapped card is answered
+            // against the basket open before the tap.
+            var wrongGroup: String?
+            if case .drag(_, let to?) = move { wrongGroup = to } else if case .pick = move { wrongGroup = openBefore }
+            if case .wrong(let item) = state.message, let group = wrongGroup {
                 store.map { SortMistakeLog(directory: $0.directory) }?.append(
-                    lessonId: lesson.id, attemptId: progress.attemptId, item: item, group: to, at: now()
+                    lessonId: lesson.id, attemptId: progress.attemptId, item: item, group: group, at: now()
                 )
             }
             if changed {
@@ -589,7 +577,20 @@ public final class LessonSession {
         case .pickFirst: return SortAppLine.pickFirst()
         case .done: return sort.messages.done
         case .start, .pick, .locked, .right, .shelf: return sort.messages.start
+        case .placed(let item): return sort.item(item)?.label ?? sort.messages.start
+        case .groupDone: return SortAppLine.groupDone()
         }
+    }
+
+    /// The bubble's words as the speaker reads them (SK-079 tester 29/11 finding 1): a card's
+    /// `feedback` has the id of that card and that wrong try, as Explorer's
+    /// (`play.sort.wrong.<card>.<n>`), so two feedbacks never look like one utterance to the
+    /// player; every other line is `play.message`.
+    public func sortBubbleUtterance(_ text: Spoken) -> Utterance {
+        if let state = sortState, case .wrong(let item) = state.message {
+            return utterance("play.sort.wrong.\(item).\(state.wrongCount(of: item))", text)
+        }
+        return utterance("play.message", text)
     }
 
     /// What the voice says after a move (PM decision 6): a right drop the basket's name (and
@@ -605,6 +606,9 @@ public final class LessonSession {
             let group = state.placed.last.flatMap { sort.group($0.group) }
             return utterance("play.sort.done", group?.label, sort.messages.done)
         case .wrong(let item):
+            // SK-079 B (B4.1 Discoverer): the feedback is printed, not read by itself; the
+            // speaker turns vàng hoè and reads it when the child taps it.
+            guard isExplorer else { return nil }
             return utterance("play.sort.wrong.\(item).\(state.wrongCount(of: item))", sort.item(item)?.feedback)
         case .pick(let item), .locked(let item):
             return utterance("play.sort.name.\(item)", sort.item(item)?.label)
@@ -612,6 +616,8 @@ public final class LessonSession {
             return utterance("play.sort.pick_first", SortAppLine.pickFirst())
         case .shelf, .start:
             return nil
+        case .placed, .groupDone:
+            return sortOneBasketUtterance(state)
         }
     }
 
@@ -630,12 +636,118 @@ public final class LessonSession {
         return utterance("play.sort.basket.\(key).\(inside.count)", list: [group.label] + inside)
     }
 
+    /// SK-079 B: the bubble shows a card's `feedback` (a wrong drop): the Discoverer speaker turns
+    /// vàng hoè ("Nghe gợi ý") until the next move.
+    public var sortShowsFeedback: Bool {
+        guard case .wrong(let item)? = sortState?.message else { return false }
+        return sort?.item(item)?.feedback != nil
+    }
+
+    /// SK-079 B (designer §1): the XP chip of the Discoverer basket screen, `xp_game_complete`;
+    /// `nil` for Explorer (no XP) and when the rules give none.
+    public var playXP: Int? {
+        guard !isExplorer, hasPlay, rules.xp.gameComplete > 0 else { return nil }
+        return rules.xp.gameComplete
+    }
+
     /// PM decision 10: the one basket lit now, or `nil`. `focus`: the card dragged or open big;
     /// `lastTouched`: the card last dragged, opened or dropped (used when nothing is in focus).
     public func sortLitGroup(focus: String?, lastTouched: String?) -> String? {
         guard let sort, let state = sortState else { return nil }
         return SortHighlight.group(hinted: state.hinted, focus: focus, lastTouched: lastTouched, groupOf: { sort.item($0)?.group })
     }
+
+    // MARK: Chơi · one basket at a time (SK-071 step 2)
+
+    /// `play_mode` of the age group's rules is `one_group_at_a_time` (Explorer, dev 29/11):
+    /// the one-basket screen. Otherwise every basket at once (Discoverer, SK-079 later).
+    public var sortOneAtATime: Bool { sort != nil && sortScoringRules.playMode == .oneGroupAtATime }
+
+    /// The open basket (`current_group`), `nil` once every basket is closed.
+    public var sortOpenGroup: SortGroup? {
+        guard let key = sortState?.currentGroup else { return nil }
+        return sort?.group(key)
+    }
+
+    /// What the bubble of the one-basket screen says.
+    public enum SortLine: Hashable, Sendable {
+        /// The open basket's name (a slip in its colour), then `pick_group`.
+        case pickGroup(SortGroup)
+        case line(Spoken)
+    }
+
+    /// Designer 28–29/11 §3: the open basket's name and `pick_group` at the start, after a drop
+    /// outside, and once the next basket opens or the open one is tapped; a card in: its name; a
+    /// wrong card: its `feedback`; a basket full: `group_done`; the last: `messages.done`.
+    public var sortOneBasketLine: SortLine? {
+        guard let sort, let state = sortState else { return nil }
+        let ask = sortOpenGroup.map(SortLine.pickGroup) ?? .line(sort.messages.done)
+        if sortAsksOpenBasket { return ask }
+        switch state.message {
+        case .placed(let item): return sort.item(item).map { .line($0.label) } ?? ask
+        case .wrong(let item): return sort.item(item)?.feedback.map(SortLine.line) ?? ask
+        case .groupDone: return .line(SortAppLine.groupDone())
+        case .done: return .line(sort.messages.done)
+        case .start, .pick, .locked, .right, .shelf, .pickFirst: return ask
+        }
+    }
+
+    /// The open basket's name, then `pick_group`, then `after`: content-editor §1, one phrase
+    /// per language ("Walks. Tap the pictures for this basket." then "Biết đi. Em chạm…"), not
+    /// EN/VI per string; the clips play one after the other (no added pause).
+    public func sortPickGroupUtterance(_ group: SortGroup, after: [Spoken] = []) -> Utterance {
+        let phrase = [group.label, SortAppLine.pickGroup()]
+        let byLanguage: [Utterance.Clip] = switch context.voiceMode {
+        case .both: phrase.flatMap { $0.voiceClips(for: .en) } + phrase.flatMap { $0.voiceClips(for: .vi) }
+        default: phrase.flatMap { $0.voiceClips(for: context.voiceMode) }
+        }
+        let rest = after.flatMap { $0.voiceClips(for: context.voiceMode) }
+        return Utterance(id: "play.sort.open.\(group.key).\(after.count)", clips: byLanguage + rest)
+    }
+
+    /// What the voice says after a move of the one-basket screen: a card in, its name; wrong,
+    /// its `feedback`; a basket full, `group_done` (the next basket's name comes once it is open,
+    /// `sortOpenNextBasket`); the last, `messages.done` only (content-editor §2: no two praises).
+    /// A drop outside: nothing.
+    public func sortOneBasketUtterance(_ state: SortState) -> Utterance? {
+        guard let sort else { return nil }
+        switch state.message {
+        case .placed(let item):
+            return utterance("play.sort.placed.\(item)", sort.item(item)?.label)
+        case .wrong(let item):
+            return utterance("play.sort.wrong.\(item).\(state.wrongCount(of: item))", sort.item(item)?.feedback)
+        case .groupDone(let group):
+            return utterance("play.sort.group_done.\(group)", SortAppLine.groupDone())
+        case .done:
+            return utterance("play.sort.done", sort.messages.done)
+        case .locked(let item):
+            return utterance("play.sort.name.\(item)", sort.item(item)?.label)
+        case .start, .pick, .right, .shelf, .pickFirst:
+            return nil
+        }
+    }
+
+    /// The next basket is open (the screen moved the baskets): the bubble and the voice ask for it.
+    @discardableResult
+    public func sortOpenNextBasket() -> Utterance? {
+        guard let open = sortOpenGroup else { return nil }
+        sortAsksOpenBasket = true
+        return sortPickGroupUtterance(open)
+    }
+
+    /// The open basket tapped (designer §3): its name, `pick_group`, then the names of the cards
+    /// in it. Not a move: nothing changes in the engine (it would say `pick_first`).
+    @discardableResult
+    public func tapOpenBasket() -> Utterance? {
+        guard let sort, let open = sortOpenGroup else { return nil }
+        sortAsksOpenBasket = true
+        let inside = (sortState?.placed ?? []).filter { $0.group == open.key }.compactMap { sort.item($0.item)?.label }
+        return sortPickGroupUtterance(open, after: inside)
+    }
+
+    /// One basket at a time: the cards to light (designer §4, T7): every card of the open basket
+    /// still on the shelf once the wrong taps in that basket reach `max_tries`.
+    public var sortLitCards: Set<String> { Set(sortState?.hinted ?? []) }
 
     /// SK-059 §4: the Chơi hint shows the first time this child opens Chơi on this device.
     public var playHintFirstTime: Bool {
@@ -654,14 +766,18 @@ public final class LessonSession {
         PlayHintStore(directory: store.directory, fileName: playHintFileName).markSeen(childId: context.childId)
     }
 
-    /// SK-071: the baskets have their own hint (another game), seen once per child as well.
-    private var playHintFileName: String { sort != nil ? PlayHintStore.sortFileName : PlayHintStore.fileName }
-
-    /// The message text of the tray now.
-    public var trayMessage: Spoken? {
-        guard let tray, let state = trayState else { return nil }
-        return tray.text(for: state.message)
+    /// SK-071 step 2: the one-basket reminder (`hint.again.sort` after the open basket waited);
+    /// off for the UI tests that are not about hints (`-SKNoPlayHint YES`).
+    public var playRemindersOn: Bool {
+        #if DEBUG
+        if let index = ProcessInfo.processInfo.arguments.firstIndex(of: "-SKNoPlayHint"),
+           ProcessInfo.processInfo.arguments.dropFirst(index + 1).first?.lowercased() == "yes" { return false }
+        #endif
+        return true
     }
+
+    /// SK-071: the baskets have their own hint (another game), seen once per child as well.
+    private var playHintFileName: String { PlayHintStore.sortFileName }
 
     // MARK: Finish
 
@@ -737,7 +853,7 @@ public final class LessonSession {
         LessonEngine.localDate(at: date, in: timeZone)
     }
 
-    private func save() {
+    func save() {
         guard summary == nil, let store else { return }
         progress.updatedAt = now().wholeSeconds
         do {

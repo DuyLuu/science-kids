@@ -35,12 +35,14 @@ public struct AttemptProgress: Codable, Hashable, Sendable {
     /// Keys of the `explore_groups` groups the child has opened, and the one open now.
     public var exploreSeen: [String]
     public var exploreSelected: String?
-    /// Item keys on the meal tray, in the order they were put on.
-    public var tray: [String]
     /// SK-071: cards already in their basket (`sort_into_groups`), in the order they went in.
     /// Optional so a progress file of an earlier build still opens; wrong counts are not kept
     /// (PM decision 12).
     public var sortPlaced: [SortPlacement]?
+    /// SK-080: the places of Chơi's `arrange_board` the child had filled, `{slot: card}` (fixed
+    /// places not included). Optional so an earlier progress file still opens; the checks of
+    /// `check_all` are not kept (the board opens again unchecked, like the wrong counts).
+    public var arrangePlaced: [String: String]?
     /// The mini-game reached its goal (`xp_game_complete`).
     public var playCompleted: Bool
     /// The child left with the close button. A paused attempt waits for the child to come back;
@@ -62,8 +64,8 @@ public struct AttemptProgress: Codable, Hashable, Sendable {
         hintsUsed = []
         exploreSeen = []
         exploreSelected = nil
-        tray = []
         sortPlaced = nil
+        arrangePlaced = nil
         playCompleted = false
         isPaused = false
     }
@@ -84,8 +86,8 @@ public struct AttemptProgress: Codable, Hashable, Sendable {
         case hintsUsed = "hints_used"
         case exploreSeen = "explore_seen"
         case exploreSelected = "explore_selected"
-        case tray
         case sortPlaced = "sort_placed"
+        case arrangePlaced = "arrange_placed"
         case playCompleted = "play_completed"
         case isPaused = "is_paused"
     }

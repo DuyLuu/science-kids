@@ -26,6 +26,9 @@ struct PlayZoomSheet: View {
     /// SK-073 C6: the Pick button bobs once after the sheet faded in (the caller passes `false`
     /// under Reduce Motion).
     var nudgePick = false
+    /// SK-084 (Explorer baskets): the picture bounces bậc 1 once each time this changes (its
+    /// basket lit while it is open big).
+    var pictureBounce = 0
     let onListen: () -> Void
     let onPick: () -> Void
     let onClose: () -> Void
@@ -88,6 +91,7 @@ struct PlayZoomSheet: View {
         let shape = RoundedRectangle(cornerRadius: radius, style: .continuous)
         return VStack(alignment: .leading, spacing: Tokens.Space.s10) {
             ContentPicture(image: item.image, color: nil, size: maxWidth, box: .whole(maxHeight: maxHeight))
+                .choiceHintBounce(.soft, trigger: pictureBounce)
                 .frame(maxWidth: .infinity)
                 .accessibilityElement(children: .ignore)
                 .accessibilityLabel(Text(verbatim: mode.sentence(item.label)))
@@ -190,7 +194,6 @@ protocol PlayPictureItem {
     var image: ContentImage? { get }
 }
 
-extension TrayItem: PlayPictureItem {}
 extension SortItem: PlayPictureItem {}
 
 /// Canvas numbers of the big view (designer 19/11).
@@ -217,38 +220,21 @@ enum PlayZoomMetrics {
     static let sealOutset = CGSize(width: 9, height: -10)
 }
 
-/// The mascot's hint lines (content-editor 19/11, string catalog `lesson.play.hint.*`). They are
-/// app lines, not lesson text, but follow the profile's language mode like the lesson's
-/// messages, so both languages are read from their own `.lproj`, whatever the device language.
+/// App lines read in both languages from their own `.lproj`, whatever the device language (the
+/// baskets' hint and line, `SortAppLine`; the big view's title, `PlayPickTitle`): they follow the
+/// profile's language mode like the lesson's messages. SK-078: the tray's own hint lines
+/// (`lesson.play.hint.*.explorer|discoverer`) went with the tray.
 enum PlayHintText {
-    static func key(_ line: PlayHintState.Line, explorer: Bool) -> String {
-        "lesson.play.hint.\(line == .first ? "first" : "again").\(explorer ? "explorer" : "discoverer")"
-    }
-
-    static func spoken(_ line: PlayHintState.Line, explorer: Bool, bundle: Bundle = .main) -> Spoken {
-        let key = key(line, explorer: explorer)
-        // SK-059 (dev 19/11): the clips of `ui-voice/`, by the same key; none: printed only.
-        let voice = UIVoiceCatalog.main
-        let audio = SpokenAudio(en: voice?.hash(for: key, language: "en"), vi: voice?.hash(for: key, language: "vi"))
-        return Spoken(en: text(key, language: "en", bundle: bundle), vi: text(key, language: "vi", bundle: bundle), audio: audio)
-    }
-
     static func text(_ key: String, language: String, bundle: Bundle = .main) -> String {
         guard let path = bundle.path(forResource: language, ofType: "lproj"), let localized = Bundle(path: path) else {
             return bundle.localizedString(forKey: key, value: nil, table: nil)
         }
         return localized.localizedString(forKey: key, value: nil, table: nil)
     }
-
-    /// The hint's voice in the profile's `voice_mode` (EN → VI for "Cả hai"), from the app-line
-    /// clips; a build without `ui-voice/` has none and the bubble's speaker hides.
-    @MainActor static func utterance(_ line: PlayHintState.Line, explorer: Bool, session: LessonSession) -> Utterance {
-        session.utterance("play.hint.\(key(line, explorer: explorer))", spoken(line, explorer: explorer))
-    }
 }
 
 /// The hint's hand (`ArtHintHand`, 68 × 89, iPad × 1.33; its fingertip at 26, 5; shadow baked
-/// in): it taps the first shelf picture, then holds it and drags it to the tray, twice, then
+/// in): it taps the first shelf picture, then holds it and drags it to its place, twice, then
 /// fades (designer timings); the only repeating motion of the screen. Reduce Motion: still, on
 /// the picture, with its tap ring.
 /// SK-073 D2 (after T5): `drags == false` (the first hint, whose words only say "tap, then the

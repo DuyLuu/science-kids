@@ -57,15 +57,23 @@ extension LessonSession {
         case .trueFalse(let tf):
             if let statement = tf.statement { spoken.append(statement) }
             spoken.append(item.prompt)
-        case .singleChoice, .multiChoice, .orderSequence, .pictureBarChart, .unknown:
+        case .singleChoice, .multiChoice, .orderSequence, .pictureBarChart, .arrangeBoard, .unknown:
             spoken.append(item.prompt)
         }
         return spoken
     }
 
     public func questionUtterance(_ item: QuizItem) -> Utterance {
-        utterance("question.\(item.key)", list: Self.questionSpoken(item))
+        var spoken: [Spoken?] = Self.questionSpoken(item)
+        // SK-084 E4b (Duy 30/11): Explorer's first true / false also says how to answer (the
+        // bubble's note), with the `ui-voice` clip of `lesson.explorer.tf_intro` when the build
+        // has one that says the catalog's very words; no clip: the note is only printed.
+        if isExplorer, isFirstTrueFalse(item) { spoken.append(SortAppLine.spoken(Self.trueFalseIntroKey)) }
+        return utterance("question.\(item.key)", list: spoken)
     }
+
+    /// The note under Explorer's first true / false (thumbs up / thumbs down), voiced (SK-084).
+    public nonisolated static let trueFalseIntroKey = "lesson.explorer.tf_intro"
 
     /// Answer words of a question (choices, bank words, the content's true/false labels).
     static func answerSpoken(_ item: QuizItem) -> [Spoken] {
@@ -76,6 +84,7 @@ extension LessonSession {
         case .trueFalse(let tf): tf.labels.map { [$0.trueLabel, $0.falseLabel] } ?? []
         case .orderSequence(let order): order.items.map(\.label)
         case .pictureBarChart(let chart): chart.chart.bars.map(\.label)
+        case .arrangeBoard(let board): ArrangeSpeech.boardWords(board)
         case .unknown: []
         }
     }
@@ -86,7 +95,8 @@ extension LessonSession {
     /// under VoiceOver (`SpeechPlayer.autoplay`):
     /// - Khởi động and Quiz: the question (`questionUtterance`);
     /// - Học: the instruction of `explore_groups` ("Tap each group");
-    /// - Chơi: the mascot's message of the tray as it is ("Pick foods for a healthy tray.");
+    /// - Chơi: the baskets' prompt, then the mascot's bubble (SK-071); Discoverer the bubble alone
+    ///   (`messages.start`, SK-079);
     /// - Tổng kết (SK-047): the first key point; the page reads the next ones after it
     ///   (`recapFirstPageReading`), and page 2 its own lines;
     /// - Thưởng: nothing (the screen celebrates; the card and its fact have a listen button).
@@ -105,11 +115,25 @@ extension LessonSession {
             }
             return nil
         case .play:
-            // SK-040 lượt 2, A2: the game's instruction too, then the message.
-            if let tray { return utterance("play.message", tray.prompt, trayMessage) }
             // SK-071: the baskets' prompt, then the bubble (`messages.start`).
-            if let sort { return utterance("play.message", sort.prompt, sortBubble) }
-            return nil
+            // Step 2, one basket at a time: `messages.start`, then the open basket's name and
+            // `pick_group` (designer 28–29/11 §3; the prompt "Put each … in its basket" is left out).
+            if let arrange {
+                // SK-080: Explorer reads the prompt, then `messages.start`; Discoverer
+                // `messages.start` alone, like its baskets (the prompt stays printed).
+                if isExplorer { return utterance("play.message", arrange.prompt, arrangeBubble) }
+                return utterance("play.message", arrangeBubble)
+            }
+            guard let sort else { return nil }
+            if sortOneAtATime {
+                guard let open = sortOpenGroup else { return utterance("play.message", sort.messages.done) }
+                let opening = sortPickGroupUtterance(open)
+                return Utterance(id: "play.message.\(open.key)", clips: utterance("play.start", sort.messages.start).clips + opening.clips)
+            }
+            // SK-079 (Duy 29/11 sáng, decision 4): the Discoverer baskets read `messages.start`
+            // alone (the prompt stays printed); Explorer keeps the prompt, then the bubble.
+            if isDiscovererGroup { return utterance("play.message", sortBubble) }
+            return utterance("play.message", sort.prompt, sortBubble)
         case .recap:
             // Explorer and Discoverer read the key points one after the other; Scientist will
             // not (D5) once it has screens of its own (it plays as Discoverer for now).
@@ -142,15 +166,14 @@ extension LessonSession {
             }
             return spoken
         case .play:
-            if let sort {
-                return [sort.prompt] + sort.groups.map(\.label) + sort.items.map(\.label)
-                    + sort.items.compactMap(\.feedback) + [sort.messages.start, sort.messages.done, SortAppLine.pickFirst()]
+            if let arrange {
+                return [arrange.prompt, arrange.messages.start, arrange.messages.done] + ArrangeSpeech.boardWords(arrange.board)
+                    + arrange.board.cards.compactMap(\.feedback)
             }
-            guard let tray else { return [] }
-            let messages = tray.messages
-            return [tray.prompt] + tray.groups.map(\.label) + tray.items.map(\.label)
-                + [messages.start, messages.full, messages.balanced, messages.hasLimited].compactMap { $0 }
-                + tray.missingMessagesInGroupOrder.map(\.message)
+            guard let sort else { return [] }
+            return [sort.prompt] + sort.groups.map(\.label) + sort.items.map(\.label)
+                + sort.items.compactMap(\.feedback) + [sort.messages.start, sort.messages.done, SortAppLine.pickFirst()]
+                + (sortOneAtATime ? [SortAppLine.pickGroup(), SortAppLine.groupDone()] : [])
         case .recap:
             let recap = recap
             var spoken = recap.keyPoints.map(\.text)
@@ -176,6 +199,7 @@ extension LessonSession {
         case .pictureBarChart(let chart): chart.options.compactMap(\.feedback)
         case .fillBlankBank(let fill): fill.bank.compactMap(\.feedback)
         case .trueFalse(let tf): [tf.feedbackTrue, tf.feedbackFalse].compactMap { $0 }
+        case .arrangeBoard(let board): board.cards.compactMap(\.feedback)
         case .orderSequence, .unknown: []
         }
     }
@@ -194,6 +218,15 @@ extension LessonSession {
     }
 }
 
+/// SK-080: the words of a board, read ahead with the step: the cards' names, the places'
+/// words, the named arrows, the axis's ends and marks.
+enum ArrangeSpeech {
+    static func boardWords(_ board: ArrangeBoardFields) -> [Spoken] {
+        board.cards.map(\.label) + board.slots.compactMap(\.label) + board.arrows.map(\.label)
+            + [board.axis?.ends.low, board.axis?.ends.high].compactMap { $0 } + (board.axis?.ticks ?? []).map(\.label)
+    }
+}
+
 // MARK: - Explorer (SK-040)
 
 extension LessonSession {
@@ -203,6 +236,7 @@ extension LessonSession {
         case .singleChoice(let choice): choice.options.first { $0.key == key }?.label
         case .multiChoice(let choice): choice.options.first { $0.key == key }?.label
         case .orderSequence(let order): order.items.first { $0.key == key }?.label
+        case .arrangeBoard(let board): board.card(key)?.label
         case .fillBlankBank(let fill): fill.bank.first { $0.key == key }?.label
         // `options[i]` answers `chart.bars[i]` (dev 14/11): the bar's name.
         case .pictureBarChart(let chart):
@@ -212,7 +246,7 @@ extension LessonSession {
     }
 
     /// The content's own label of a true/false card, if it has one. Explorer content leaves
-    /// `labels` out (TEMPLATE, luật Explorer 5): the nod and the shake are not named aloud then.
+    /// `labels` out (TEMPLATE, luật Explorer 5): the thumbs up and down are not named aloud then.
     public static func answerName(_ item: QuizItem, value: Bool) -> Spoken? {
         guard case .trueFalse(let tf) = item.answer, let labels = tf.labels else { return nil }
         return value ? labels.trueLabel : labels.falseLabel
@@ -221,12 +255,36 @@ extension LessonSession {
     /// What the mascot says about a question in its state, and what its bubble shows (SK-026,
     /// "Explorer: một câu không cần đọc"): the question while it is open, the hint after a wrong
     /// try with a try left, `explanation_correct` once right, `explanation_wrong` once out of tries.
-    public static func explorerLine(_ item: QuizItem, status: QuestionStatus) -> [Spoken] {
+    ///
+    /// SK-084 `namesAnswer` (the Explorer screen): out of tries, the right answer's name comes
+    /// before `explanation_wrong` (after the feedback of the last try), as its card lifts.
+    public static func explorerLine(_ item: QuizItem, status: QuestionStatus, namesAnswer: Bool = false) -> [Spoken] {
         switch status {
-        case .open: questionSpoken(item)
-        case .retry(let last): retryLines(item, last: last)
-        case .done(let correct, _, let last): resultLines(item, correct: correct, last: last)
+        case .open: return questionSpoken(item)
+        case .retry(let last): return retryLines(item, last: last)
+        case .done(let correct, _, let last):
+            guard namesAnswer, !correct else { return resultLines(item, correct: correct, last: last) }
+            return [feedback(item, for: last), rightAnswerName(item), item.explanationWrong].compactMap { $0 }
         }
+    }
+
+    /// SK-084: the name of the right answer (single choice: its option's label; true / false:
+    /// the content's label of the right side, when it has one); `nil` for the other formats.
+    public static func rightAnswerName(_ item: QuizItem) -> Spoken? {
+        switch item.answer {
+        case .singleChoice(let choice): choice.options.first { $0.correct }?.label
+        case .trueFalse(let tf): answerName(item, value: tf.answer)
+        default: nil
+        }
+    }
+
+    /// SK-084 bậc 0: the idle hint says the question again, then the `hint`.
+    public static func explorerIdleLines(_ item: QuizItem) -> [Spoken] {
+        questionSpoken(item) + [item.hint]
+    }
+
+    public func explorerIdleUtterance(_ item: QuizItem) -> Utterance {
+        utterance("explorer.\(item.key).idle", list: Self.explorerIdleLines(item))
     }
 
     /// Once done: `explanation_correct`; out of tries, the `feedback` of what the last try picked
@@ -281,26 +339,26 @@ extension LessonSession {
     }
 
     /// The bubble's line as its listen button replays it.
-    public func explorerLineUtterance(_ item: QuizItem, status: QuestionStatus) -> Utterance {
+    public func explorerLineUtterance(_ item: QuizItem, status: QuestionStatus, namesAnswer: Bool = false) -> Utterance {
         let suffix: String
         switch status {
         case .open: return questionUtterance(item)
         case .retry: suffix = "hint"
         case .done(let correct, _, _): suffix = correct ? "correct" : "wrong"
         }
-        return utterance("explorer.\(item.key).\(suffix)", list: Self.explorerLine(item, status: status))
+        return utterance("explorer.\(item.key).\(suffix)", list: Self.explorerLine(item, status: status, namesAnswer: namesAnswer))
     }
 
     /// After a tap: the picture's name, then what the mascot says about the try (hint or
     /// explanation), in one utterance so the two never overlap. `name` is `nil` for a card that
     /// has no name (true/false without `labels`).
-    public func explorerAnswerUtterance(_ item: QuizItem, name: Spoken?, status: QuestionStatus) -> Utterance {
-        let line: [Spoken] = status == .open ? [] : Self.explorerLine(item, status: status)
+    public func explorerAnswerUtterance(_ item: QuizItem, name: Spoken?, status: QuestionStatus, namesAnswer: Bool = false) -> Utterance {
+        let line: [Spoken] = status == .open ? [] : Self.explorerLine(item, status: status, namesAnswer: namesAnswer)
         return utterance("answer.\(item.key).\(tries(for: item, in: phaseOf(item)).count)", list: [name] + line)
     }
 
     /// Whether `item` is the first true/false question of the lesson: there the bubble also shows
-    /// how to answer with the nod and the shake (SK-026, "Nhãn Đúng/Sai").
+    /// how to answer with the thumbs up and down (SK-026, "Nhãn Đúng/Sai").
     public func isFirstTrueFalse(_ item: QuizItem) -> Bool {
         (warmupItems + quizItems).first { if case .trueFalse = $0.answer { true } else { false } }?.id == item.id
     }
@@ -321,18 +379,6 @@ extension LessonSession {
     public static func groupSpoken(_ group: ExploreGroup, readsFact: Bool) -> [Spoken] {
         if readsFact, let fact = group.fact { return [group.label, group.sentence, fact] }
         return [group.label, group.sentence] + group.examples
-    }
-
-    /// Chơi, Explorer: a tapped item says its name, then the mascot's new message (the engine's,
-    /// after the tap), in one utterance. Call after `tapTrayItem`.
-    public func explorerTrayTapUtterance(_ item: TrayItem) -> Utterance {
-        utterance("play.tap.\(item.key).\(progress.tray.count)", item.label, trayMessage)
-    }
-
-    /// Chơi (SK-072): a `limit` item the tray refused says its name, then `has_limited`, always:
-    /// the answer to that item, even when the tray's own message stays `balanced`.
-    public func trayRefusedUtterance(_ item: TrayItem) -> Utterance {
-        utterance("play.refused.\(item.key)", item.label, tray?.messages.hasLimited)
     }
 
     private func phaseOf(_ item: QuizItem) -> QuestionPhase {

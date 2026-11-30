@@ -112,16 +112,107 @@ public enum SortAppLine {
 
     public static func pickFirst(bundle: Bundle = .main) -> Spoken { spoken(pickFirstKey, bundle: bundle) }
 
-    /// The hint of the baskets (designer 27/11 §9): "tap a picture, then tap its group"; the hand
-    /// only taps (SK-073 D2).
-    public static func hintKey(_ line: PlayHintState.Line) -> String {
-        "lesson.play.hint.\(line == .first ? "first" : "again").sort"
+    /// SK-071 step 2 (content-editor 28–29/11 §1): said after the open basket's name, which
+    /// stands alone before it: "Walks. Tap the pictures for this basket."
+    public static let pickGroupKey = "lesson.play.sort.pick_group"
+    /// SK-071 step 2 (§2): a basket full, not the last one: "Basket done! Great job!"
+    public static let groupDoneKey = "lesson.play.sort.group_done"
+
+    public static func pickGroup(bundle: Bundle = .main) -> Spoken { spoken(pickGroupKey, bundle: bundle) }
+    public static func groupDone(bundle: Bundle = .main) -> Spoken { spoken(groupDoneKey, bundle: bundle) }
+
+    /// The hint of the baskets. SK-071 step 2 (content-editor §3): "Look at the basket. Tap a
+    /// picture that fits."; the hand only taps (SK-073 D2).
+    ///
+    /// SK-079 (content-editor 29/11 "Câu gợi ý Chơi Discoverer"): the Discoverer baskets (three
+    /// open at once, word labels, tap to see up close, then tap or drag into a basket) have their
+    /// own lines, `….sort_discoverer`; the Explorer lines stay for one basket at a time.
+    public static func hintKey(_ line: PlayHintState.Line, discoverer: Bool = false) -> String {
+        "lesson.play.hint.\(line == .first ? "first" : "again").sort\(discoverer ? "_discoverer" : "")"
     }
 
+    /// The line in both languages, with the `ui-voice` clip of each language when the build has
+    /// one that says these very words (a line rewritten before its clip is made again prints
+    /// only).
     public static func spoken(_ key: String, bundle: Bundle = .main) -> Spoken {
         let voice = UIVoiceCatalog.main
-        let audio = SpokenAudio(en: voice?.hash(for: key, language: "en"), vi: voice?.hash(for: key, language: "vi"))
-        return Spoken(en: PlayHintText.text(key, language: "en", bundle: bundle),
-                      vi: PlayHintText.text(key, language: "vi", bundle: bundle), audio: audio)
+        let en = PlayHintText.text(key, language: "en", bundle: bundle)
+        let vi = PlayHintText.text(key, language: "vi", bundle: bundle)
+        let audio = SpokenAudio(en: voice?.hash(for: key, language: "en", saying: en),
+                                vi: voice?.hash(for: key, language: "vi", saying: vi))
+        return Spoken(en: en, vi: vi, audio: audio)
     }
+}
+
+/// SK-071 step 2 (designer 28–29/11, `Explorer-Play-OneBasket`): the sizes of the one-basket
+/// screen, from the height the page has, so it fits one screen without scrolling (the canvas is
+/// 804 high; an iPhone 16 page has less). The canvas sizes are the most: shelf cells shrink
+/// first (120 → 104), then the message row (122 → 108), then the basket stage.
+///
+/// iPhone: header 72 · 12 · message row 122 · 12 · stage 322 (open basket 190 × 300 at the
+/// bottom, 22 above it; small baskets × 0.368 in a column each side) · 12 · shelf (4 cards: 2
+/// columns; 5–6: 3 columns; 2 rows, cells 120). iPad: open basket 240 × 360, small 88 × 138,
+/// shelf 3 columns of 150; never shrinks (touch targets do not shrink on iPad).
+public struct OneBasketLayout: Equatable, Sendable {
+    public var messageRow: CGFloat
+    public var stage: CGFloat
+    public var open: CGSize
+    public var mini: CGSize
+    public var columns: Int
+    public var cell: CGFloat
+    /// Space between the open basket and the small ones (each side).
+    public var sideGap: CGFloat
+
+    public static let header: CGFloat = 72
+    public static let gap: CGFloat = 12
+    public static let mascot: CGFloat = 88
+    /// The baskets are drawn on a 190 × 300 sheet, then scaled.
+    public static let sheet = CGSize(width: 190, height: 300)
+    public static let miniScale: CGFloat = 0.368
+    public static let messageRowMost: CGFloat = 122
+    public static let messageRowLeast: CGFloat = 108
+    public static let cellMost: CGFloat = 120
+    public static let cellLeast: CGFloat = 104
+    /// Above the open basket in the stage (canvas 22).
+    public static let openTop: CGFloat = 22
+    /// The open basket is never smaller than this (the name and photo stay readable).
+    public static let openLeast: CGFloat = 200
+
+    public func rows(itemCount: Int) -> Int { max(1, Int((Double(itemCount) / Double(columns)).rounded(.up))) }
+
+    public func shelfHeight(itemCount: Int) -> CGFloat {
+        let rows = rows(itemCount: itemCount)
+        return CGFloat(rows) * cell + CGFloat(rows - 1) * PlayShelfLayout.gapOneBasket
+    }
+
+    /// `height`: the page's height for the content (`nil` before it is measured: canvas sizes).
+    public static func of(height: CGFloat?, itemCount: Int, isRegular: Bool) -> OneBasketLayout {
+        if isRegular {
+            return OneBasketLayout(messageRow: messageRowMost, stage: 360 + openTop, open: CGSize(width: 240, height: 360),
+                                   mini: CGSize(width: 88, height: 138), columns: 3, cell: PlayShelfLayout.regularCellBig, sideGap: 24)
+        }
+        let columns = itemCount <= 4 ? 2 : 3
+        var layout = OneBasketLayout(messageRow: messageRowMost, stage: sheet.height + openTop, open: sheet,
+                                     mini: CGSize(width: sheet.width * miniScale, height: sheet.height * miniScale),
+                                     columns: columns, cell: cellMost, sideGap: 10)
+        guard let height, height > 0 else { return layout }
+        func stageRoom() -> CGFloat {
+            height - header - layout.messageRow - 3 * gap - layout.shelfHeight(itemCount: itemCount)
+        }
+        let wanted = sheet.height + openTop
+        let rows = CGFloat(layout.rows(itemCount: itemCount))
+        if stageRoom() < wanted { layout.cell = max(cellLeast, cellMost - (wanted - stageRoom()) / rows) }
+        if stageRoom() < wanted { layout.messageRow = max(messageRowLeast, messageRowMost - (wanted - stageRoom())) }
+        let stage = min(wanted, max(openLeast + openTop, stageRoom()))
+        let scale = (stage - openTop) / sheet.height
+        layout.stage = stage
+        layout.open = CGSize(width: sheet.width * scale, height: sheet.height * scale)
+        layout.mini = CGSize(width: layout.open.width * miniScale, height: layout.open.height * miniScale)
+        return layout
+    }
+}
+
+extension PlayShelfLayout {
+    /// The one-basket shelf's gap (designer 28–29/11 §1: 12).
+    public static let gapOneBasket: CGFloat = 12
 }

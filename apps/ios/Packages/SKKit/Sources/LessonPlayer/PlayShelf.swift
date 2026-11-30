@@ -3,9 +3,9 @@ import Foundation
 import os
 
 // SK-059 (Duy 19/11): on the Chơi shelf a tap opens the picture big ("xem to"), a long press then
-// a drag into the tray picks it. The pieces here have no SwiftUI so they can be tested: the
-// shelf's columns, what a drop does, and the first-time hint. The engine (`buildTray`) is not
-// touched: a drop on the tray is the old tap (`LessonSession.tapTrayItem`).
+// a drag picks it. The pieces here have no SwiftUI so they can be tested: the shelf's columns and
+// the first-time hint. SK-078: the tray's drop rules went with the tray; the baskets
+// (`SortStep`) keep the shelf and the hint.
 
 /// The shelf's grid (designer 19/11, "Ghi chú designer" of SK-059).
 ///
@@ -44,69 +44,6 @@ public enum PlayShelfLayout {
         if raw < compactCellMin { return Shelf(columns: 3, cell: compactCellMin) }
         return Shelf(columns: 2, cell: min(raw, compactCellMax))
     }
-
-    /// Required group chips share one row, equal widths, when there are at most this many
-    /// (designer 19/11, Duy approved); more wrap as before.
-    public static let evenChipsMax = 3
-}
-
-/// What a drag carries: the item's key and where it was lifted from.
-public struct PlayDragPayload: Codable, Equatable, Sendable {
-    public enum Source: String, Codable, Sendable { case shelf, tray }
-    public let key: String
-    public let source: Source
-
-    public init(key: String, source: Source) {
-        self.key = key
-        self.source = source
-    }
-
-    /// The text the drag session carries (in-app only: a type no other app reads).
-    public var encoded: String { "\(source.rawValue):\(key)" }
-
-    public init?(encoded: String) {
-        guard let colon = encoded.firstIndex(of: ":"),
-              let source = Source(rawValue: String(encoded[..<colon])) else { return nil }
-        let key = String(encoded[encoded.index(after: colon)...])
-        guard !key.isEmpty else { return nil }
-        self.init(key: key, source: source)
-    }
-}
-
-/// Where a drag ends, and what it does to the tray.
-public enum PlayDrop: Equatable, Sendable {
-    /// Over the tray (its frame grown by `trayDropOutset`).
-    case tray
-    /// Anywhere else on the screen.
-    case outside
-
-    /// The designer's drop zone: the tray's frame grown by 16 pt.
-    public static let trayDropOutset: CGFloat = 16
-
-    public enum Effect: Equatable, Sendable {
-        /// `addToTray(key)`: the item goes in (or, tray full, the engine says `full`; SK-072: a
-        /// `limit` item is refused and goes home).
-        case add
-        /// `tapTrayItem(key)` on an item already in: it comes out.
-        case remove
-        /// Nothing changes; the item slides back.
-        case none
-    }
-
-    /// From the shelf onto the tray: add (unless already in: the shelf does not lift it then).
-    /// From the tray to outside: remove. Everything else: nothing.
-    public func effect(of payload: PlayDragPayload, onTray: Bool) -> Effect {
-        switch (payload.source, self) {
-        case (.shelf, .tray): onTray ? .none : .add
-        case (.tray, .outside): onTray ? .remove : .none
-        default: .none
-        }
-    }
-
-    /// Whether the drop is over the tray.
-    public static func at(_ point: CGPoint, trayFrame: CGRect) -> PlayDrop {
-        trayFrame.insetBy(dx: -trayDropOutset, dy: -trayDropOutset).contains(point) ? .tray : .outside
-    }
 }
 
 /// The mascot's hint on Chơi (SK-059 §4): the first time a child profile opens Chơi on this
@@ -138,7 +75,7 @@ public struct PlayHintState: Equatable, Sendable {
         showing = nil
     }
 
-    /// An item went into the tray.
+    /// A card went into its basket.
     public mutating func didPick() {
         picked = true
         showing = nil
@@ -164,7 +101,7 @@ public struct PlayHintStore: Sendable {
     public static let fileName = "play_hint_seen_v2.json"
     /// SK-071: the baskets' hint (`sort_into_groups`), its own flag: another game, other words.
     public static let sortFileName = "play_sort_hint_seen.json"
-    /// Earlier versions of the tray's flag, deleted on the next save of the tray's flag.
+    /// Earlier versions of the (retired) tray's flag, deleted on the next save of that flag.
     public static let retiredFileNames = ["play_hint_seen.json"]
     public let url: URL
     private static let log = Logger(subsystem: "vn.sciencekids.app", category: "lesson")

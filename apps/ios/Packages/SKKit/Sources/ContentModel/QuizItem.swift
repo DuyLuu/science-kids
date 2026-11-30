@@ -41,6 +41,9 @@ public struct QuizItem: Codable, Hashable, Sendable {
         case fillBlankBank(FillBlankBank)
         case orderSequence(OrderSequence)
         case pictureBarChart(PictureBarChart)
+        /// SK-080: the board of an `arrange_board` question (a layout this app draws; another
+        /// layout decodes as `.unknown(format: "arrange_board")`).
+        case arrangeBoard(ArrangeBoardFields)
         /// A format this app version cannot show (for example `label_diagram`).
         case unknown(format: String)
 
@@ -52,6 +55,7 @@ public struct QuizItem: Codable, Hashable, Sendable {
             case .fillBlankBank: "fill_blank_bank"
             case .orderSequence: "order_sequence"
             case .pictureBarChart: "picture_bar_chart"
+            case .arrangeBoard: "arrange_board"
             case .unknown(let format): format
             }
         }
@@ -90,6 +94,9 @@ public struct QuizItem: Codable, Hashable, Sendable {
         case "fill_blank_bank": answer = .fillBlankBank(try FillBlankBank(from: decoder))
         case "order_sequence": answer = .orderSequence(try OrderSequence(from: decoder))
         case "picture_bar_chart": answer = .pictureBarChart(try PictureBarChart(from: decoder))
+        case "arrange_board":
+            let board = try ArrangeBoardFields(from: decoder)
+            answer = board.isKnown ? .arrangeBoard(board) : .unknown(format: format)
         default: answer = .unknown(format: format)
         }
     }
@@ -117,6 +124,7 @@ public struct QuizItem: Codable, Hashable, Sendable {
         case .fillBlankBank(let fields): try fields.encode(to: encoder)
         case .orderSequence(let fields): try fields.encode(to: encoder)
         case .pictureBarChart(let fields): try fields.encode(to: encoder)
+        case .arrangeBoard(let fields): try fields.encode(to: encoder)
         case .unknown: break
         }
     }

@@ -10,8 +10,8 @@ import UIKit
 
     @Test func versionAndBuild() {
         let appInfo = AppInfo(bundle: .main)
-        #expect(appInfo.version == "0.1.0")
-        #expect(appInfo.build == "1")
+        #expect(appInfo.version == "0.3.0", "SK-080: 0.3.0 renders arrange_board")
+        #expect(appInfo.build == "2", "E5 30/11: build 2 for the device install")
         #expect(appInfo.versionLine.hasSuffix(" · \(appInfo.bundleID)"))
     }
 
@@ -157,13 +157,13 @@ import UIKit
         }
     }
 
-    /// SK-031: the Play words fit every `build_tray` lesson (a meal, places with water…), so none
-    /// names a tray, a dish or a balance; what the picks are comes from the content.
+    /// SK-031: the Play words fit every game (SK-078: the baskets; the tray and its strings are
+    /// gone), so none names a tray, a dish or a balance; what the pictures are comes from the content.
     @Test(arguments: ["en", "vi"])
     func playStringsAreGeneric(language: String) throws {
         let bundle = try Self.bundle(language)
-        let keys = ["lesson.play.done", "lesson.play.tray_label", "lesson.play.remove %@", "lesson.play.tray_a11y %lld %lld",
-                    "lesson.play.meter_ok", "lesson.play.meter_missing", "lesson.play.need %@", "lesson.play.mascot"]
+        let keys = ["lesson.play.mascot", "lesson.play.a11y.pick", "lesson.play.a11y.picked", "lesson.play.a11y.shelf_hint",
+                    "lesson.play.back", "lesson.explorer.play.next"]
         for key in keys {
             let value = bundle.localizedString(forKey: key, value: "<missing>", table: nil)
             #expect(value != "<missing>", "\(language) \(key)")
@@ -171,20 +171,11 @@ import UIKit
                 #expect(!value.lowercased().contains(word), "\(language) \(key): \(value)")
             }
         }
-    }
-
-    @Test func playStringsFillIn() throws {
-        let en = try Self.bundle("en")
-        let vi = try Self.bundle("vi")
-        func format(_ bundle: Bundle, _ key: String, _ args: any CVarArg...) -> String {
-            String(format: bundle.localizedString(forKey: key, value: nil, table: nil), arguments: args)
+        // SK-078: the strings only the tray used are out of the catalog.
+        for key in ["lesson.play.done", "lesson.play.tray_label", "lesson.play.remove %@", "lesson.play.tray_a11y %lld %lld",
+                    "lesson.play.meter_ok", "lesson.play.meter_missing", "lesson.play.need %@", "lesson.play.a11y.unpick"] {
+            #expect(bundle.localizedString(forKey: key, value: "<missing>", table: nil) == "<missing>", "\(language) \(key)")
         }
-        #expect(format(en, "lesson.play.done") == "Done! Take the quiz")
-        #expect(format(vi, "lesson.play.done") == "Xong rồi! Làm quiz")
-        #expect(format(en, "lesson.play.tray_a11y %lld %lld", 2, 3) == "Your picks: 2 of 3 places filled")
-        #expect(format(vi, "lesson.play.tray_a11y %lld %lld", 2, 3) == "Em đã chọn: 2 trên 3 chỗ")
-        #expect(format(en, "lesson.play.remove %@", "Sea") == "Remove Sea")
-        #expect(format(vi, "lesson.play.remove %@", "Sea, Biển") == "Bỏ chọn Sea, Biển")
     }
 
     /// SK-031: the card names its set (`collectible.set.<set>`); a set the app has no name for yet

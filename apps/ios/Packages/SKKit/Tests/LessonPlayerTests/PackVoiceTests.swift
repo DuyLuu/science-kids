@@ -47,10 +47,13 @@ import Testing
         )
         var strings = 0
         var checked = Set<String>()
+        // The app's own lines on Chơi (the sample lesson has baskets since the 29/11 pack) have
+        // `ui-voice` clips, not pack clips (`UIVoiceStringsTests` checks their words).
+        let appLines: Set<Spoken> = [SortAppLine.pickFirst(), SortAppLine.pickGroup(), SortAppLine.groupDone()]
         for step in session.steps {
             let shown = session.spokenShown(on: step)
             #expect(!shown.isEmpty, "\(step)")
-            for spoken in shown {
+            for spoken in shown where !appLines.contains(spoken) {
                 strings += 1
                 let vi = try #require(spoken.audio?.vi, "\(step): no audio.vi for '\(spoken.vi)'")
                 #expect(spoken.voiceClips(for: .vi).map(\.hash) == [vi], "\(step): \(spoken.vi)")

@@ -81,14 +81,9 @@ final class IPadLayoutUITests: XCTestCase {
         XCTAssertTrue(element(app, "lesson.learn.page").waitForExistence(timeout: 5), "Học did not open")
     }
 
-    private func toPlay(_ app: XCUIApplication) {
-        A2Lesson.learn(app)
-    }
-
+    /// Học, then the sample lesson's baskets when it has them (29/11 pack, SK-079), to the quiz.
     private func toQuiz(_ app: XCUIApplication) {
-        for food in fixture.balancedTray { PlayDrag.pick(app, food) }
-        tap(app, "lesson.play.done")
-        A2Lesson.waitQuiz(app)
+        A2Lesson.learnThroughPlay(app, cards: fixture.sortCards, slug: "sample lesson")
     }
 
     private func shot(_ name: String) throws {
@@ -178,22 +173,7 @@ final class IPadLayoutUITests: XCTestCase {
             XCTAssertGreaterThanOrEqual(word.frame.height, 55.5, "Từ mới \(word.identifier) raised to 56")
         }
         try shotBothWays("09-learn-words")
-        toPlay(app)
-        // SK-059: picked by a drag; a tap on the tray takes it off. SK-062: the items of the sample
-        // lesson's tray (the first of a balanced tray, and a shelf picture not picked).
-        let picked = try XCTUnwrap(fixture.balancedTray.first)
-        let onShelf = try XCTUnwrap(fixture.trayItems.first { $0 != picked })
-        PlayDrag.pick(app, picked)
-        checkPaperFrame(app, anchor: "lesson.play.message", "Chơi")
-        // SK-059: the shelf cell is 96–132 on a phone (`PlayShelf.compactCell…`), bigger on iPad.
-        let cell = app.buttons["lesson.shelf.\(onShelf)"].frame
-        if isPad {
-            XCTAssertGreaterThanOrEqual(cell.height, 124, "shelf cell \(cell)")
-        } else {
-            XCTAssertTrue((95...133).contains(cell.height), "shelf cell \(cell)")
-        }
-        try shotBothWays("10-play")
-        PlayDrag.unpick(app, picked)
+        // SK-078: no Chơi in the sample lesson; the baskets' shelf on iPad is SK-071's (`SK071SortUITests`).
         toQuiz(app)
         checkPaperFrame(app, anchor: "lesson.prompt", "Quiz")
         // A2 `q1-ask`: three picture cards, 136 high one under the other (iPad: one row, 200).
@@ -230,7 +210,6 @@ final class IPadLayoutUITests: XCTestCase {
         let app = launch()
         try createProfile(app)
         try toLearn(app)
-        toPlay(app)
         toQuiz(app)
         let index = try XCTUnwrap(fixture.quiz.firstIndex { $0.format == "multi_choice" }, "the sample lesson has a multi choice question")
         let number = "Câu \(index + 1) trên \(fixture.quiz.count)"

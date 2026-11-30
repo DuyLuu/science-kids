@@ -11,6 +11,8 @@ import SwiftUI
 struct SortBasketFace: View {
     let group: SortGroup
     let name: String
+    /// SK-079 B: the Discoverer basket's Vietnamese name under the English one ("Cả hai").
+    var secondName: String? = nil
     /// The cards in the basket, in the order they went in (none on the small baskets).
     var cards: [SortItem] = []
     let look: SortBasketLook
@@ -45,7 +47,7 @@ struct SortBasketFace: View {
                 }
             }
             .frame(width: proxy.size.width)
-            .offset(y: -SortBasketLook.discLift)
+            .offset(y: -look.discLift)
         }
         .frame(height: look.disc)
     }
@@ -61,22 +63,19 @@ struct SortBasketFace: View {
     }
 
     private var bodyLayer: some View {
-        let shape = SortBasketBody(dip: look.dip)
+        let shape = SortBasketBody(dip: look.dip, corner: look.corner)
         return VStack(spacing: look.nameGap) {
             ContentPicture(image: group.image, color: nil, size: look.photo, box: .fillWidth)
-                .clipShape(RoundedRectangle(cornerRadius: SortBasketLook.photoRadius, style: .continuous))
-                .padding(SortBasketLook.photoPaper)
-                .background(RoundedRectangle(cornerRadius: SortBasketLook.photoPaperRadius, style: .continuous).fill(Tokens.Role.surfacePaper))
-            Text(verbatim: name)
-                .typography(look.nameStyle, fixedBox: true)
+                .clipShape(RoundedRectangle(cornerRadius: look.photoRadius, style: .continuous))
+                .padding(look.photoPaper)
+                .background(RoundedRectangle(cornerRadius: look.photoPaperRadius, style: .continuous).fill(Tokens.Role.surfacePaper))
+            names
                 .foregroundStyle(group.color.textColor)
                 .multilineTextAlignment(.center)
-                .lineLimit(2)
-                .minimumScaleFactor(PlayLayout.minimumScale)
                 .frame(maxWidth: .infinity, minHeight: look.nameHeight, maxHeight: look.nameHeight)
         }
-        .padding(.top, look.dip + SortBasketLook.photoTop)
-        .padding(.horizontal, SortBasketLook.sideInset)
+        .padding(.top, look.dip + look.photoTop)
+        .padding(.horizontal, look.sideInset)
         .padding(.bottom, look.bottomInset)
         .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .top)
         .background {
@@ -84,14 +83,65 @@ struct SortBasketFace: View {
                 shape.fill(group.color.color)
                 Rectangle()
                     .fill(Tokens.Palette.thanTre.opacity(SortBasketLook.bandOpacity))
-                    .frame(height: SortBasketLook.band)
+                    .frame(height: look.band)
                     .clipShape(shape)
+            }
+            .overlay(alignment: .top) {
+                // SK-079 B (designer §2): the front rim, `<colour>_deep`, under the mouth.
+                if look.rim > 0 {
+                    SortBasketRim(dip: look.dip, thickness: look.rim).fill(group.color.deepColor)
+                }
             }
             .clipShape(shape)
             .paperDropShadow(Tokens.Shadow.dropSheet)
         }
         .clipShape(shape)
         .frame(height: look.height)
+    }
+
+    /// One language: the name (two lines kept). SK-079 B, Discoverer "Cả hai": the English name
+    /// in Phudu, the Vietnamese one under it, two lines each at most.
+    @ViewBuilder private var names: some View {
+        VStack(spacing: SortBasketLook.namesGap) {
+            Text(verbatim: name)
+                .typography(look.nameStyle, fixedBox: true)
+                .lineLimit(2)
+                .minimumScaleFactor(PlayLayout.minimumScale)
+            if let secondName, let style = look.secondNameStyle {
+                Text(verbatim: secondName)
+                    .typography(style, fixedBox: true)
+                    .lineLimit(2)
+                    .minimumScaleFactor(PlayLayout.minimumScale)
+            }
+        }
+    }
+}
+
+/// SK-079 B: the band of the front rim, `thickness` high, along the lower half of the mouth.
+struct SortBasketRim: Shape {
+    let dip: CGFloat
+    let thickness: CGFloat
+
+    func path(in rect: CGRect) -> Path {
+        var path = Path()
+        let w = rect.width, k: CGFloat = 0.5523
+        func lowerHalf(top: CGFloat, reversed: Bool) {
+            let left = CGPoint(x: rect.minX, y: top), right = CGPoint(x: rect.maxX, y: top)
+            let bottom = CGPoint(x: rect.minX + w / 2, y: top + dip)
+            if !reversed {
+                path.addCurve(to: bottom, control1: CGPoint(x: left.x, y: top + k * dip), control2: CGPoint(x: bottom.x - k * w / 2, y: bottom.y))
+                path.addCurve(to: right, control1: CGPoint(x: bottom.x + k * w / 2, y: bottom.y), control2: CGPoint(x: right.x, y: top + k * dip))
+            } else {
+                path.addCurve(to: bottom, control1: CGPoint(x: right.x, y: top + k * dip), control2: CGPoint(x: bottom.x + k * w / 2, y: bottom.y))
+                path.addCurve(to: left, control1: CGPoint(x: bottom.x - k * w / 2, y: bottom.y), control2: CGPoint(x: left.x, y: top + k * dip))
+            }
+        }
+        path.move(to: CGPoint(x: rect.minX, y: rect.minY + dip))
+        lowerHalf(top: rect.minY + dip, reversed: false)
+        path.addLine(to: CGPoint(x: rect.maxX, y: rect.minY + dip + thickness))
+        lowerHalf(top: rect.minY + dip + thickness, reversed: true)
+        path.closeSubpath()
+        return path
     }
 }
 
@@ -145,7 +195,7 @@ struct SortBasketOutline: Shape {
     }
 }
 
-/// Sizes of a basket (designer 27/11 §1, §2, §4, §8).
+/// Sizes of a basket (designer 27/11 §1, §2, §4, §8; SK-079 B designer 28–29/11 §2 for Discoverer).
 struct SortBasketLook: Equatable {
     var height: CGFloat
     var dip: CGFloat
@@ -157,21 +207,37 @@ struct SortBasketLook: Equatable {
     var nameHeight: CGFloat
     var nameGap: CGFloat
     var bottomInset: CGFloat
+    /// Bottom corners: Explorer 20, Discoverer 10 (`radius.discoverer`).
+    var corner: CGFloat = SortBasketLook.corner
+    /// SK-079 B: the `<colour>_deep` front rim under the mouth (Discoverer 8; Explorer none).
+    var rim: CGFloat = 0
+    /// From the mouth's middle line to the photo's paper.
+    var photoTop: CGFloat = SortBasketLook.photoTopExplorer
+    var photoPaper: CGFloat = SortBasketLook.photoPaperExplorer
+    var photoPaperRadius: CGFloat = SortBasketLook.photoPaperRadiusExplorer
+    var photoRadius: CGFloat = SortBasketLook.photoRadiusExplorer
+    var sideInset: CGFloat = SortBasketLook.sideInsetExplorer
+    var band: CGFloat = SortBasketLook.band
+    /// The discs' top is this much above the basket's top.
+    var discLift: CGFloat = SortBasketLook.discLiftExplorer
+    /// SK-079 B: the Vietnamese name's style under the English one (Discoverer "Cả hai").
+    var secondNameStyle: Tokens.Typography? = nil
 
     static let corner: CGFloat = 20
-    static let photoTop: CGFloat = 6
-    static let sideInset: CGFloat = 8
-    static let photoPaper: CGFloat = 4
-    static let photoPaperRadius: CGFloat = 12
-    static let photoRadius: CGFloat = 8
+    static let photoTopExplorer: CGFloat = 6
+    static let sideInsetExplorer: CGFloat = 8
+    static let photoPaperExplorer: CGFloat = 4
+    static let photoPaperRadiusExplorer: CGFloat = 12
+    static let photoRadiusExplorer: CGFloat = 8
     static let band: CGFloat = 34
     static let bandOpacity: Double = 0.08
     static let discRing: CGFloat = 3
-    /// The discs' top is this much above the basket's top.
-    static let discLift: CGFloat = 4
+    static let discLiftExplorer: CGFloat = 4
     static let discOverlap: CGFloat = 14
     static let discOverlapDense: CGFloat = 22
     static let denseDiscCount = 4
+    /// Between the English and the Vietnamese name.
+    static let namesGap: CGFloat = 2
     /// Between baskets on the screen's row; the small baskets of the big view: 8 (iPad 12).
     static let gap: CGFloat = 10
     static let miniGap: CGFloat = 8
@@ -205,5 +271,54 @@ struct SortBasketLook: Equatable {
     static func mini(isRegular: Bool) -> SortBasketLook {
         SortBasketLook(height: isRegular ? 166 : 130, dip: 12, photo: isRegular ? 80 : 50, disc: 0,
                        nameStyle: Tokens.Typography.label, nameHeight: 36, nameGap: 4, bottomInset: 8)
+    }
+
+    // MARK: Discoverer (SK-079 B)
+
+    /// Discoverer names (designer §2): "Cả hai" EN Phudu 15/1.13 then VI Be Vietnam Pro 12/1.22
+    /// semibold; one language Phudu 16/1.13. iPad: EN 19 (`button_s`), VI 14.
+    static func discovererName(both: Bool, isRegular: Bool) -> Tokens.Typography {
+        let base = isRegular ? Tokens.Typography.buttonS : Tokens.Typography.label
+        let size: CGFloat = isRegular ? base.size : (both ? base.size : base.size + 1)
+        return Tokens.Typography(family: base.family, size: size, weight: base.weight, lineHeight: 1.13,
+                                 letterSpacing: base.letterSpacing, textCase: base.textCase)
+    }
+
+    static func discovererSecondName(isRegular: Bool) -> Tokens.Typography {
+        Tokens.Typography(family: Tokens.FontFamily.text, size: isRegular ? 14 : 12, weight: Tokens.FontWeight.textSemibold,
+                          lineHeight: 1.22, letterSpacing: 0, textCase: nil)
+    }
+
+    /// The row of baskets, `height` from `DiscovererSortLayout` (iPhone 110 × 210: mouth 26, photo
+    /// paper 96 × 84 at y 30, names y 120–186; iPad 175 × 280, photo up to 132, names 80).
+    static func discoverer(height: CGFloat, both: Bool, isRegular: Bool) -> SortBasketLook {
+        let dip: CGFloat = 13
+        let paper: CGFloat = 3
+        let nameHeight: CGFloat = isRegular ? 80 : 66
+        let bottomInset: CGFloat = isRegular ? 26 : 24
+        let photoTop: CGFloat = 30 - dip
+        let nameGap: CGFloat = 6
+        let photo = max(0, height - (dip + photoTop) - 2 * paper - nameGap - nameHeight - bottomInset)
+        return SortBasketLook(
+            height: height, dip: dip, photo: photo, disc: isRegular ? 48 : 40,
+            nameStyle: discovererName(both: both, isRegular: isRegular), nameHeight: nameHeight, nameGap: nameGap,
+            bottomInset: bottomInset, corner: Tokens.Radius.discoverer, rim: 8, photoTop: photoTop, photoPaper: paper,
+            photoPaperRadius: 8, photoRadius: 6, sideInset: 7, band: 26, discLift: 8,
+            secondNameStyle: both ? discovererSecondName(isRegular: isRegular) : nil
+        )
+    }
+
+    /// The small baskets of the big view (designer §4: ≈ 104 × 150, photo 52, EN 14 / VI 12;
+    /// iPad photo 80). "Cả hai": the names take 64 so two lines of each fit (58 cut the English
+    /// name of "Think and remember" on iPhone 16, 29/11).
+    static func discovererMini(both: Bool, isRegular: Bool) -> SortBasketLook {
+        let name = Tokens.Typography(family: Tokens.FontFamily.display, size: 14, weight: Tokens.FontWeight.displayBold,
+                                     lineHeight: 1.12, letterSpacing: 0, textCase: Tokens.Typography.label.textCase)
+        return SortBasketLook(
+            height: isRegular ? 180 : 150, dip: 9, photo: isRegular ? 80 : 52, disc: 0, nameStyle: name,
+            nameHeight: both ? 64 : 58, nameGap: 4, bottomInset: 6, corner: Tokens.Radius.discoverer, rim: 6, photoTop: 4,
+            photoPaper: 3, photoPaperRadius: 7, photoRadius: 5, sideInset: 8, band: 20, discLift: 0,
+            secondNameStyle: both ? discovererSecondName(isRegular: false) : nil
+        )
     }
 }

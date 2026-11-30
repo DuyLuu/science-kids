@@ -119,6 +119,9 @@ final class SK047ShotsUITests: XCTestCase {
     /// Plays a lesson up to its quiz, shooting the given questions (and the given hints opened).
     private func shootQuiz(of slug: String, shots: [String: String], hints: [String: String], profile: String = "YES") throws {
         let lesson = try pack.lesson(slug)
+        // `do-thoi-tiet`, `giu-phoi-khoe`, `nha-dia-chat-lam-gi` were archived by SK-062: the app
+        // does not show them, so their 16/11 shots cannot be taken any more.
+        try XCTSkipIf(lesson.archived, "\(slug) is archived (SK-062): the app leaves it out")
         let app = launch(openLesson: lesson.id, profile: profile)
         open(lesson, in: app)
         playWarmup(lesson, in: app)
@@ -207,15 +210,27 @@ final class SK047ShotsUITests: XCTestCase {
         }
     }
 
+    /// Chơi: the baskets when the lesson has them (SK-071); SK-078: no tray any more, a lesson
+    /// without `play` goes from Học straight to the quiz.
     private func playTray(_ lesson: Pack.Lesson, in app: XCUIApplication) {
-        if lesson.trayRequired.isEmpty { return }
+        // SK-080 (E4 30/11): `ca-va-luong-cu` now plays an `arrange_board` cycle.
+        if !lesson.arrangeCards.isEmpty {
+            guard element(app, "lesson.play.message").waitForExistence(timeout: 15) else {
+                XCTFail("Chơi không mở (\(lesson.slug))")
+                return
+            }
+            PlayDrag.arrangeAll(app, lesson.arrangeCards, slug: lesson.slug)
+            return
+        }
+        guard !lesson.sortCards.isEmpty else {
+            XCTAssertFalse(element(app, "lesson.play.message").waitForExistence(timeout: 1), "Chơi mở khi bài không có play (\(lesson.slug))")
+            return
+        }
         guard element(app, "lesson.play.message").waitForExistence(timeout: 15) else {
             XCTFail("Chơi không mở (\(lesson.slug))")
             return
         }
-        for key in lesson.trayOneOfEachGroup { tapShelf(app, key) }
-        let done = app.buttons["lesson.play.done"].firstMatch
-        if done.waitForExistence(timeout: 5) { done.tap() } else { XCTFail("mâm chưa cân (\(lesson.slug))") }
+        PlayDrag.sortAll(app, lesson.sortCards, slug: lesson.slug)
     }
 
     private func answerRight(_ item: Pack.Item, in app: XCUIApplication) {
@@ -266,13 +281,6 @@ final class SK047ShotsUITests: XCTestCase {
             return
         }
         target.tap()
-    }
-
-    /// Chạm một món trên kệ rồi kiểm món đã lên mâm (chạm lại món đã có trên mâm là bỏ nó ra,
-    /// nên một cú chạm trượt không được lọt qua).
-    private func tapShelf(_ app: XCUIApplication, _ key: String, file: StaticString = #filePath, line: UInt = #line) {
-        // SK-059: kéo lên mâm (chạm trên kệ giờ là xem to).
-        PlayDrag.pick(app, key, file: file, line: line)
     }
 
     private func shot(_ app: XCUIApplication, _ name: String) {

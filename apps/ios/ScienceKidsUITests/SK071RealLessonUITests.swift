@@ -4,8 +4,13 @@ import XCTest
 /// the built pack (`content/.build/pack`, the pack the app embeds): baskets Walks · Flies · Swims,
 /// cards dog, cat, parakeet, goldfish. Keys, words and right baskets are read from the pack, never
 /// copied here. Criteria "Chơi trên iPhone 16", "Sai không vào giỏ", "Kéo" (SK-074 đợt 4 bước 7),
-/// plus the old-tray check (`cay-quanh-em/01` to Quiz), the shots of lesson 2 ("In water") and
+/// plus SK-078 (lessons without Chơi: `thoi-tiet-va-cac-mua/05` and `song-ho-va-vong-tuan-hoan-nuoc/01`
+/// go Học → Quiz), the shots of lesson 2 ("In water") and
 /// lesson 5 ("Two legs"), and the round-3 checks (topic #9 lesson 3 title, `thoi-tiet-va-cac-mua/02`).
+///
+/// SK-071 step 2: these are step 1's screen (every basket at once, the big view's small baskets),
+/// pinned with `-SKPlayMode all_at_once` whatever the pack's rules say; one basket at a time is
+/// `SK071OneBasketUITests`.
 ///
 /// What a UI test cannot see is read from debug probes: `-SKAudioProbe YES` (`debug.audio`: every
 /// clip started, `language:text`) for what the mascot says; `-SKPlayProbe YES`
@@ -247,24 +252,77 @@ final class SK071RealLessonUITests: XCTestCase {
         }
     }
 
-    /// "Không hỏng bài cũ": `cay-quanh-em/01` (`cay-moc-len-tu-hat`) still plays the old tray to the quiz.
-    func testOldTrayLessonToQuiz() throws {
-        let old = try pack.lesson("cay-moc-len-tu-hat")
-        XCTAssertEqual((old.raw["play"] as? [String: Any])?["type"] as? String, "build_tray")
-        let app = launch(openLesson: old.id, reduceMotion: true)
-        warmupAndLearn(old, in: app)
-        XCTAssertTrue(element(app, "lesson.play.tray").waitForExistence(timeout: 10), "the old tray; \(A2Lesson.screenNow(app))")
-        shot(app, "sk071r-30-cay-quanh-em-01-tray")
-        for key in old.trayOneOfEachGroup { PlayDrag.pick(app, key) }
-        let done = app.buttons["lesson.play.done"].firstMatch
-        XCTAssertTrue(done.waitForExistence(timeout: 5), "the tray is done; \(A2Lesson.screenNow(app))")
-        done.tap()
-        waitExplorerQuiz(app)
-        shot(app, "sk071r-31-cay-quanh-em-01-quiz")
+    /// SK-078, criteria "Phần app" 1 and 2 (UI): the tray left the pack, so a lesson without Chơi
+    /// goes from the last Học arrow to the quiz (Explorer, when one is left, and Discoverer). The Discoverer lesson is played to Thưởng, all right on the first
+    /// try: XP = 6 × `xp_per_correct` + `xp_lesson_complete`, no `xp_game_complete`.
+    func testLessonsWithoutPlayGoFromLearnToQuiz() throws {
+        // E4 30/11 (pack 68a72d33ba4c): every Explorer lesson has Chơi now (56 baskets, 8 boards)
+        // and `song-bat-dau-tu-dau` plays a `row`, so the lessons are picked from the pack: the
+        // first Explorer and the first Discoverer lesson of the syllabus without `play`.
+        func firstWithoutPlay(_ group: String) throws -> Pack.Lesson? {
+            try pack.syllabusTopics(group).flatMap { pack.lessons(ofTopic: $0.key) }.map(\.lesson).first { !$0.hasPlay }
+        }
+        if let explorer = try firstWithoutPlay("explorer") {
+            let app = launch(openLesson: explorer.id, reduceMotion: true)
+            warmupAndLearn(explorer, in: app, toQuiz: true)
+            waitExplorerQuiz(app)
+            XCTAssertFalse(element(app, "lesson.play.message").exists, "no Chơi")
+            shot(app, "sk078-01-explorer-quiz")
+            app.terminate()
+        } else {
+            print("SK-078: every Explorer lesson has Chơi; the Explorer half has nothing to open")
+        }
+
+        let river = try XCTUnwrap(try firstWithoutPlay("discoverer"), "no Discoverer lesson without play in the pack")
+        print("SK-078: Discoverer lesson without Chơi: \(river.slug)")
+        let opened = launch(openLesson: river.id, reduceMotion: true)
+        warmupAndLearn(river, in: opened, toQuiz: true)
+        A2Lesson.waitQuiz(opened)
+        XCTAssertFalse(element(opened, "lesson.play.message").exists, "no Chơi")
+        shot(opened, "sk078-02-discoverer-quiz")
+        for item in river.quiz {
+            answerRight(item, in: opened)
+            A2Lesson.next(opened)
+        }
+        A2Lesson.throughRecap(opened)
+        let rules = try Self.discovererXP()
+        let expected = river.quiz.count * rules.perCorrect + rules.lessonComplete
+        let xp = element(opened, "lesson.reward.xp").label
+        print("SK-078 \(river.slug) reward: xp '\(xp)', expected +\(expected)")
+        XCTAssertTrue(xp.hasPrefix("+\(expected)"), "XP without xp_game_complete: '\(xp)', expected +\(expected)")
+        shot(opened, "sk078-03-discoverer-reward")
+    }
+
+    /// `xp_per_correct` and `xp_lesson_complete` of Discoverer in `content/rules.json`.
+    private static func discovererXP(file: String = #filePath) throws -> (perCorrect: Int, lessonComplete: Int) {
+        var dir = URL(fileURLWithPath: file).deletingLastPathComponent()
+        while dir.path != "/", !FileManager.default.fileExists(atPath: dir.appendingPathComponent("content/rules.json").path) {
+            dir.deleteLastPathComponent()
+        }
+        let data = try Data(contentsOf: dir.appendingPathComponent("content/rules.json"))
+        let rules = try XCTUnwrap(try JSONSerialization.jsonObject(with: data) as? [String: Any])
+        let discoverer = try XCTUnwrap(rules["discoverer"] as? [String: Any])
+        return (try XCTUnwrap(discoverer["xp_per_correct"] as? Int), try XCTUnwrap(discoverer["xp_lesson_complete"] as? Int))
+    }
+
+    /// One Discoverer question right on the first try (the content's order; the screen shuffles).
+    private func answerRight(_ item: Pack.Item, in app: XCUIApplication) {
+        switch item.format {
+        case "true_false": A2Lesson.tap(app, "lesson.tf.\(item.isTrue)", timeout: 10)
+        case "fill_blank_bank": for key in item.rightKeys { A2Lesson.tap(app, "lesson.bank.\(key)", timeout: 10) }
+        case "order_sequence": for key in item.answerOrder { A2Lesson.tap(app, "lesson.order.card.\(key)", timeout: 10) }
+        case "picture_bar_chart": A2Lesson.tap(app, "lesson.bar.\(item.rightKeys[0])", timeout: 10)
+        case "multi_choice":
+            for key in item.rightKeys { A2Lesson.tap(app, "lesson.choice.\(key)", timeout: 10) }
+            A2Lesson.tap(app, "lesson.check")
+        default: A2Lesson.tap(app, "lesson.choice.\(item.rightKeys[0])", timeout: 10)
+        }
+        A2Lesson.waitResult(app, item.key)
     }
 
     /// Round 3 (SK-075): topic #9 shows the new title of lesson 3; a changed #5 lesson
-    /// (`thoi-tiet-va-cac-mua/02`) opens and plays to Chơi.
+    /// (`thoi-tiet-va-cac-mua/02`) opens and plays to the quiz. SK-078 took its Chơi away; the
+    /// 29/11 pack (`63dac8bca3f4`) gives it baskets again, so it goes through them.
     func testRound3TitlesAndWeather02() throws {
         let app = launch(openLesson: nil, reduceMotion: true)
         XCTAssertTrue(app.staticTexts["home.greeting"].waitForExistence(timeout: 20), "Home; \(A2Lesson.screenNow(app))")
@@ -287,9 +345,11 @@ final class SK071RealLessonUITests: XCTestCase {
 
         let weather = try pack.lesson("mua-xuan-va-mua-he")
         let opened = launch(openLesson: weather.id, reduceMotion: true)
-        warmupAndLearn(weather, in: opened)
-        XCTAssertTrue(element(opened, "lesson.play.message").waitForExistence(timeout: 10), "Chơi of #5/02; \(A2Lesson.screenNow(opened))")
-        shot(opened, "sk071r-41-weather02-play")
+        let hasBaskets = !weather.sortCards.isEmpty
+        warmupAndLearn(weather, in: opened, toQuiz: !hasBaskets)
+        if hasBaskets { PlayDrag.sortAll(opened, weather.sortCards, slug: weather.slug) }
+        waitExplorerQuiz(opened)
+        shot(opened, "sk071r-41-weather02-quiz")
     }
 
     // MARK: - Flow
@@ -310,17 +370,20 @@ final class SK071RealLessonUITests: XCTestCase {
         let app = XCUIApplication()
         app.launchArguments = ["-AppleLanguages", "(en)", "-AppleLocale", "en_US", "-SKSyncOff", "YES",
                                "-SKTestProfile", "YES", "-SKResetProfile", "YES", "-SKAudioProbe", "YES"]
-            + PlayDrag.noHint + LearnGate.off + PlayDrag.probe + (reduceMotion ? ["-SKReduceMotion", "YES"] : [])
+            + PlayDrag.noHint + LearnGate.off + PlayDrag.probe + PlayDrag.allAtOnce + (reduceMotion ? ["-SKReduceMotion", "YES"] : [])
         if let openLesson { app.launchArguments += ["-SKOpenLesson", openLesson] }
         app.launch()
         return app
     }
 
-    /// Khởi động, every question right, then every Học page.
-    private func warmupAndLearn(_ target: Pack.Lesson, in app: XCUIApplication) {
+    /// Khởi động, every question right, then every Học page; `toQuiz` (SK-078): the lesson has
+    /// no Chơi, the last page opens the quiz.
+    private func warmupAndLearn(_ target: Pack.Lesson, in app: XCUIApplication, toQuiz: Bool = false) {
         for item in target.warmup {
             switch item.format {
             case "true_false": A2Lesson.tap(app, "lesson.tf.\(item.isTrue)", timeout: 20)
+            // E4b 30/11: a Discoverer Khởi động can be a `fill_blank_bank` (the bank's words).
+            case "fill_blank_bank": for key in item.rightKeys { A2Lesson.tap(app, "lesson.bank.\(key)", timeout: 20) }
             default: A2Lesson.tap(app, "lesson.choice.\(item.rightKeys[0])", timeout: 20)
             }
             let discoverer = app.buttons["lesson.result.next"].firstMatch
@@ -330,7 +393,7 @@ final class SK071RealLessonUITests: XCTestCase {
                 A2Lesson.tap(app, "lesson.explorer.next")
             }
         }
-        A2Lesson.learn(app)
+        if toQuiz { A2Lesson.learnToQuiz(app) } else { A2Lesson.learn(app) }
     }
 
     private func waitExplorerQuiz(_ app: XCUIApplication, file: StaticString = #filePath, line: UInt = #line) {

@@ -2,16 +2,18 @@ import Foundation
 import Testing
 @testable import LessonEngine
 
-/// The suites the engine covers (SK-010; `build-tray` SK-012; `streak`, `local-date` SK-022;
-/// `sort-into-groups` SK-071), with the minimum case count of each.
+/// The suites the engine covers (SK-010; `streak`, `local-date` SK-022; `sort-into-groups`
+/// SK-071; `arrange-board` SK-080), with the minimum case count of each. SK-078: the tray's suite was removed with the
+/// tray.
 let engineSuites: [(name: String, minimum: Int)] = [
     ("item-scoring", 20),
     ("lesson-score", 6),
     ("stars", 12),
-    ("build-tray", 20),
     ("streak", 18),
     ("local-date", 13),
     ("sort-into-groups", 12),
+    ("arrange-board", 15),
+    ("arrange-board-scoring", 7),
 ]
 
 /// Shared test vectors (SK-003): every case of every suite, `confirmed` and `proposed` alike.
