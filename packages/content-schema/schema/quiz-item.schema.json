@@ -19,7 +19,8 @@
             "true_false",
             "fill_blank_bank",
             "order_sequence",
-            "picture_bar_chart"
+            "picture_bar_chart",
+            "arrange_board"
           ]
         }
       },
@@ -112,6 +113,21 @@
           },
           "then": {
             "$ref": "#/$defs/PictureBarChart"
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "format": {
+                "const": "arrange_board"
+              }
+            },
+            "required": [
+              "format"
+            ]
+          },
+          "then": {
+            "$ref": "#/$defs/ArrangeBoardItem"
           }
         }
       ]
@@ -618,6 +634,68 @@
         "value"
       ],
       "additionalProperties": false
+    },
+    "ArrangeBoardItem": {
+      "description": "SK-080: câu ráp hình (thường câu 5). Chấm hai tầng: arrange_board lo trạng thái bảng (max_tries lần chấm); xong mà message là done thì câu đúng, revealed thì sai; kết quả đó vào score_item như mọi câu. options[] không dùng",
+      "$ref": "#/$defs/QuizBase",
+      "type": "object",
+      "properties": {
+        "format": {
+          "const": "arrange_board"
+        },
+        "layout": {
+          "$ref": "common.schema.json#/$defs/ArrangeLayout"
+        },
+        "slots": {
+          "description": "Ô của bảng (2–8); số ô = số thẻ, mỗi thẻ là đáp án của đúng một ô (kiểm chéo)",
+          "type": "array",
+          "items": {
+            "$ref": "common.schema.json#/$defs/ArrangeSlot"
+          },
+          "minItems": 2,
+          "maxItems": 8
+        },
+        "cards": {
+          "description": "Thẻ (2–8), gồm cả thẻ của ô mốc; số thẻ trong kho = cards − fixed, khoảng theo nhóm tuổi là arrange_card_count (content-cli)",
+          "type": "array",
+          "items": {
+            "$ref": "common.schema.json#/$defs/ArrangeCard"
+          },
+          "minItems": 2,
+          "maxItems": 8
+        },
+        "fixed": {
+          "description": "Key ô đặt sẵn làm mốc (thẻ answer hiện từ đầu, không chạm được). Không có ô mốc thì bỏ khoá. cycle luôn có ít nhất một (cycle_needs_fixed, kiểm chéo)",
+          "type": "array",
+          "items": {
+            "$ref": "common.schema.json#/$defs/Key"
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "axis": {
+          "$ref": "common.schema.json#/$defs/ArrangeAxis",
+          "description": "Chỉ layout axis (kiểm chéo)"
+        },
+        "arrows": {
+          "description": "Chỉ layout row, cycle (kiểm chéo): mũi tên có nhãn",
+          "type": "array",
+          "items": {
+            "$ref": "common.schema.json#/$defs/ArrangeArrow"
+          },
+          "minItems": 1
+        },
+        "background_image": {
+          "$ref": "common.schema.json#/$defs/Image",
+          "description": "Chỉ layout stack, cycle (kiểm chéo): hình nền bảng, khung 5:6; được dùng hình giấy cắt SVG (SK-080 quyết định 5)"
+        }
+      },
+      "required": [
+        "layout",
+        "slots",
+        "cards"
+      ],
+      "unevaluatedProperties": false
     }
   }
 }

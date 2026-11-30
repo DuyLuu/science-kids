@@ -17,8 +17,8 @@ export type RulesError = { pointer: string; message: string };
 export const QUIZ_LENGTH = 6;
 
 export type Range = [number, number];
-/** schema/rules.schema.json#/$defs/ImageSlot. */
-export const IMAGE_SLOTS = ["question", "choice_option", "sequence_item", "true_false", "bank_word", "tray_item"] as const;
+/** schema/rules.schema.json#/$defs/ImageSlot. SK-078: tray_item (build_tray items) removed with the tray. SK-080: arrange_card (cards of arrange_board, Quiz and Chơi). */
+export const IMAGE_SLOTS = ["question", "choice_option", "sequence_item", "true_false", "bank_word", "arrange_card"] as const;
 export type ImageSlot = (typeof IMAGE_SLOTS)[number];
 /** rules.<age_group>.authoring, shape of schema/rules.schema.json#/$defs/Authoring. */
 export type Authoring = {
@@ -41,8 +41,18 @@ export type Authoring = {
   vocab_item_uses_lesson_word?: boolean;
   /** SK-071: block types of ## Chơi; absent = PLAY_TYPES_BY_AGE of src/validate/age-rules.ts. */
   play_types?: string[];
+  /** SK-079: baskets of sort_into_groups (sort_count); absent = content schema limits only. */
+  sort_group_count?: Range;
+  /** SK-079: cards of sort_into_groups (sort_count); absent = content schema limits only. */
+  sort_item_count?: Range;
+  /** SK-080: layouts of arrange_board (arrange_layout_not_allowed); absent = every layout of the content schema. */
+  arrange_layouts?: string[];
+  /** SK-080: cards the child places (cards − fixed) of an arrange_board (arrange_card_count); absent = content schema limits only. */
+  arrange_card_count?: Range;
   /** SK-069: alt.en word limit (alt_words_en); absent = ALT_MAX_WORDS_EN (10). */
   alt_max_words_en?: number;
+  /** SK-084: false turns the four hint_* warnings off; absent = on. */
+  hint_warnings?: boolean;
   /** SK-069: false turns key_point_picture off; absent = on. */
   key_point_picture?: boolean;
   /** SK-069 mục 9: times one picture may be shown in one run of Khởi động + Quiz; absent = IMAGE_MAX_PER_RUN_BY_AGE of src/images/usage.ts. */
@@ -87,6 +97,7 @@ function authoringErrors(rules: Rules): RulesError[] {
     const ranges: [string, Range][] = [
       ...Object.entries(authoring.option_count).map(([format, range]) => [`${base}/option_count/${format}`, range!] as [string, Range]),
       [`${base}/misconception_items`, authoring.misconception_items],
+      ...(["sort_group_count", "sort_item_count", "arrange_card_count"] as const).filter((key) => authoring[key] !== undefined).map((key) => [`${base}/${key}`, authoring[key]!] as [string, Range]),
     ];
     for (const [pointer, [min, max]] of ranges) {
       if (min > max) errors.push({ pointer, message: `khoảng [${min}, ${max}] có min lớn hơn max` });

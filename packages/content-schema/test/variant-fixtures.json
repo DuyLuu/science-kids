@@ -8,19 +8,27 @@
     ]
   },
   {
-    "file": "fixtures/variants/tray-fill-no-limit.json",
-    "description": "build_tray fill_no_limit (SK-072, Explorer) không có messages.full và messages.missing",
+    "file": "fixtures/variants/play-sort-into-groups.json",
+    "description": "Chơi là sort_into_groups (SK-071, Explorer): 3 giỏ có ảnh khác mọi thẻ, 6 thẻ có ảnh và feedback, không món bẫy; bài theo luật Explorer, ở chủ đề Explorer (bản chép của chủ đề mẫu)",
+    "pointer": "/play",
+    "context": [
+      "fixtures/variants/explorer/an-uong-lanh-manh/topic.json"
+    ]
+  },
+  {
+    "file": "fixtures/variants/play-arrange-board.json",
+    "description": "Chơi là arrange_board layout row (SK-080, Discoverer): 4 thẻ có ảnh và feedback, một mũi tên có nhãn; bài có thinking_tool sequence",
     "pointer": "/play",
     "context": [
       "fixtures/valid/discoverer/an-uong-lanh-manh/topic.json"
     ]
   },
   {
-    "file": "fixtures/variants/play-sort-into-groups.json",
-    "description": "Chơi là sort_into_groups (SK-071, Explorer): 3 giỏ có ảnh khác mọi thẻ, 6 thẻ có ảnh và feedback, không món bẫy; bài theo luật Explorer, ở chủ đề Explorer (bản chép của chủ đề mẫu)",
-    "pointer": "/play",
+    "file": "fixtures/variants/quiz-arrange-board-axis.json",
+    "description": "câu 5 là arrange_board layout axis (SK-080): 3 thẻ có ảnh, hai đầu trục có chữ, không ô mốc",
+    "pointer": "/quiz/4",
     "context": [
-      "fixtures/variants/explorer/an-uong-lanh-manh/topic.json"
+      "fixtures/valid/discoverer/an-uong-lanh-manh/topic.json"
     ]
   }
 ]

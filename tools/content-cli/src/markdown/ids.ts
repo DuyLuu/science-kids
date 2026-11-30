@@ -52,6 +52,8 @@ export function fillIds(doc: ParsedMd, taken: Set<string>, make: () => string = 
     else if (ids.length > 0 && ids.every((field) => field.value === "")) fill.set(ids[0]!.line, fresh());
   }
   for (const section of doc.sections) {
+    // SK-081: a ## Lộ trình block names a lesson; it has no id.
+    if (section.spec.kind === "route") continue;
     for (const block of section.blocks) {
       const level = "tiêu đề sai cấp (### là câu hay khối, #### là lựa chọn, từ, thẻ, cột, nhóm bên trong); sửa theo validate rồi chạy lại ids";
       if (block.levelError) {

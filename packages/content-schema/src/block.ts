@@ -1,6 +1,6 @@
 // Mirror of schema/block.schema.json.
 import { z } from "zod";
-import { AppVersion, ColorToken, Image, Key, Spoken, Uuid, uniqueItems } from "./common.ts";
+import { AppVersion, arrangeBoardFields, ColorToken, Image, Key, Spoken, Uuid, uniqueItems } from "./common.ts";
 
 /** Common fields. Never used alone: always through Block, LearnBlock or PlayBlock. */
 export const BlockBase = z.strictObject({
@@ -41,54 +41,6 @@ export const WordList = BlockBase.extend({
   term_keys: uniqueItems(z.array(Key).min(1)),
 });
 
-export const TrayGroup = z.strictObject({
-  key: Key,
-  label: Spoken,
-  color: ColorToken,
-  role: z.enum(["required", "limit", "neutral"]),
-});
-
-export const TrayItem = z.strictObject({
-  key: Key,
-  label: Spoken,
-  group: Key,
-  image: Image.optional(),
-});
-
-/** SK-072: full and missing are required only when success_when is all_required_and_no_limit (BuildTray check). */
-export const TrayMessages = z.strictObject({
-  start: Spoken,
-  full: Spoken.optional(),
-  balanced: Spoken,
-  has_limited: Spoken,
-  missing: z
-    .record(Key, Spoken)
-    .refine((value) => Object.keys(value).length >= 1, {
-      message: "cần ít nhất 1 lời nhắc",
-    })
-    .optional(),
-});
-
-/** SK-072: all_required_and_no_limit (Discoverer, Scientist) | fill_no_limit (Explorer). */
-export const TRAY_SUCCESS_WHEN = ["all_required_and_no_limit", "fill_no_limit"] as const;
-const TRAY_MESSAGES_RULE = "success_when all_required_and_no_limit cần messages.full và messages.missing (fill_no_limit thì không, SK-072)";
-
-export const BuildTray = BlockBase.extend({
-  type: z.literal("build_tray"),
-  prompt: Spoken,
-  capacity: z.int().min(1),
-  groups: z.array(TrayGroup).min(1),
-  items: z.array(TrayItem).min(1),
-  messages: TrayMessages,
-  success_when: z.enum(TRAY_SUCCESS_WHEN),
-}).superRefine((block, ctx) => {
-  // JSON Schema: if/then on BuildTray. One issue per missing field, at the field (like Ajv `required`).
-  if (block.success_when !== "all_required_and_no_limit") return;
-  for (const name of ["full", "missing"] as const) {
-    if (block.messages[name] === undefined) ctx.addIssue({ code: "custom", path: ["messages", name], message: TRAY_MESSAGES_RULE });
-  }
-});
-
 /** SK-071: a basket of sort_into_groups. image: required by content-cli validate, not by the schema. */
 export const SortGroup = z.strictObject({
   key: Key,
@@ -116,19 +68,28 @@ export const SortIntoGroups = BlockBase.extend({
   type: z.literal("sort_into_groups"),
   prompt: Spoken,
   groups: z.array(SortGroup).min(2).max(3),
-  items: z.array(SortItem).min(4).max(6),
+  items: z.array(SortItem).min(4).max(8), // SK-079: 4–8 (Explorer 4–6: content-cli sort_count)
+  messages: SortMessages,
+});
+
+/** SK-080: Chơi, place each card on its slot of the board (layout row, cycle, axis, stack). Cross checks: refs.mjs. */
+export const ArrangeBoard = BlockBase.extend({
+  type: z.literal("arrange_board"),
+  prompt: Spoken,
+  ...arrangeBoardFields,
   messages: SortMessages,
 });
 
 export const LearnBlock = z.discriminatedUnion("type", [ExploreGroups, SentenceCard, WordList]);
-export const PlayBlock = z.discriminatedUnion("type", [BuildTray, SortIntoGroups]);
-export const Block = z.discriminatedUnion("type", [ExploreGroups, SentenceCard, WordList, BuildTray, SortIntoGroups]);
+// SK-078: build_tray removed (packs carry no tray); a lesson with no Chơi has no `play` key.
+export const PlayBlock = z.discriminatedUnion("type", [SortIntoGroups, ArrangeBoard]);
+export const Block = z.discriminatedUnion("type", [ExploreGroups, SentenceCard, WordList, SortIntoGroups, ArrangeBoard]);
 
 export type ExploreGroups = z.infer<typeof ExploreGroups>;
 export type SentenceCard = z.infer<typeof SentenceCard>;
 export type WordList = z.infer<typeof WordList>;
-export type BuildTray = z.infer<typeof BuildTray>;
 export type SortIntoGroups = z.infer<typeof SortIntoGroups>;
+export type ArrangeBoard = z.infer<typeof ArrangeBoard>;
 export type LearnBlock = z.infer<typeof LearnBlock>;
 export type PlayBlock = z.infer<typeof PlayBlock>;
 export type Block = z.infer<typeof Block>;

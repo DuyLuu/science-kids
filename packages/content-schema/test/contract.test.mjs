@@ -20,21 +20,25 @@ const CONTRACT = {
   Topic: "kind schema_version id slug age_group order title question? strand level difficulty prerequisite_topic_ids is_free oak_unit_ref? sensitive? archived? ai_draft? misconceptions",
   Difficulty: "abstraction prior_knowledge misconception vocabulary science_skill",
   Misconception: "id key statement correction note?",
-  Lesson: "kind schema_version id topic_id slug order stage title objective key_points est_minutes sensitive? archived? ai_draft? warmup learn play quiz vocab reward",
+  Lesson: "kind schema_version id topic_id slug order stage title objective key_points est_minutes sensitive? archived? ai_draft? thinking_tool? warmup learn play? legacy_tray_images? quiz vocab reward", // legacy_tray_images: SK-078, authoring only (build removes it); thinking_tool: SK-080
   Reward: "collectible?",
   BlockBase: BLOCK_BASE,
   ExploreGroups: `${BLOCK_BASE} prompt groups complete_when`,
   ExploreGroup: "key label color sentence image? examples fact?",
   SentenceCard: `${BLOCK_BASE} text image?`,
   WordList: `${BLOCK_BASE} title? term_keys`,
-  BuildTray: `${BLOCK_BASE} prompt capacity groups items messages success_when`,
-  TrayGroup: "key label color role",
-  TrayItem: "key label group image?",
-  TrayMessages: "start full? balanced has_limited missing?",
   SortIntoGroups: `${BLOCK_BASE} prompt groups items messages`,
   SortGroup: "key label color image?",
   SortItem: "key label group image? feedback?",
   SortMessages: "start done",
+  // SK-080: arrange_board (Chơi block and quiz item share the board fields).
+  ArrangeBoard: `${BLOCK_BASE} prompt layout slots cards fixed? axis? arrows? background_image? messages`,
+  ArrangeBoardItem: `${QUIZ_BASE} layout slots cards fixed? axis? arrows? background_image?`,
+  ArrangeSlot: "key label? answer",
+  ArrangeCard: "key label image? feedback?",
+  ArrangeArrow: "from to label",
+  ArrangeTick: "slot label",
+  ArrangeAxis: "ends ticks?",
   QuizBase: QUIZ_BASE,
   ChoiceOption: "key label image? correct feedback?",
   SingleChoice: `${QUIZ_BASE} options`,
@@ -55,26 +59,26 @@ const CONTRACT = {
 };
 
 const UNIONS = {
-  QuizItem: ["format", ["single_choice", "multi_choice", "true_false", "fill_blank_bank", "order_sequence", "picture_bar_chart"]],
+  QuizItem: ["format", ["single_choice", "multi_choice", "true_false", "fill_blank_bank", "order_sequence", "picture_bar_chart", "arrange_board"]],
   RecallFrom: ["kind", ["prior_knowledge", "lesson"]],
   LearnBlock: ["type", ["explore_groups", "sentence_card", "word_list"]],
-  PlayBlock: ["type", ["build_tray", "sort_into_groups"]],
-  Block: ["type", ["explore_groups", "sentence_card", "word_list", "build_tray", "sort_into_groups"]],
+  PlayBlock: ["type", ["sort_into_groups", "arrange_board"]], // SK-078: build_tray removed; SK-080: arrange_board
+  Block: ["type", ["explore_groups", "sentence_card", "word_list", "sort_into_groups", "arrange_board"]],
 };
 
 const ENUMS = {
   "Topic.age_group": ["explorer", "discoverer", "scientist"],
   "Topic.strand": ["plants_animals", "living_environment", "humans_health", "materials", "energy_forces", "earth_sky"],
   "Lesson.stage": ["opener", "core", "apply", "review"],
-  "TrayGroup.role": ["required", "limit", "neutral"],
-  "BuildTray.success_when": ["all_required_and_no_limit", "fill_no_limit"],
   "VocabTerm.tier": ["core", "extra"],
   "Collectible.rarity": ["common", "rare"],
 };
+const ARRANGE_LAYOUTS = ["row", "cycle", "axis", "stack"]; // SK-080 wave 1
+const THINKING_TOOLS = ["sequence", "cluster", "feedback_loop", "spectrum", "layer", "comparison", "timeline", "causal_chain", "hierarchy", "tension", "constellation", "open_field"];
 const COLOR_TOKENS = ["do_son", "vang_hoe", "gi_dong", "cham", "nau_dat"];
 
 // Not part of the field table: scalar types, rule wrappers around QuizItem.
-const NOT_IN_TABLE = ["NonEmptyString", "AssetHash", "Uuid", "Key", "Slug", "AppVersion", "ColorToken", "SchemaVersion", "WarmupItem", "LessonQuizItem"];
+const NOT_IN_TABLE = ["NonEmptyString", "AssetHash", "Uuid", "Key", "Slug", "AppVersion", "ColorToken", "SchemaVersion", "WarmupItem", "LessonQuizItem", "ThinkingTool", "ArrangeLayout"];
 
 const defs = Object.assign({}, ...loadSchemas().map((schema) => schema.$defs));
 const parse = (spec) => {
@@ -128,6 +132,10 @@ test("enum values match the contract in JSON Schema and zod", () => {
   }
   assert.deepEqual(defs.ColorToken.enum, COLOR_TOKENS);
   assert.deepEqual(zod.ColorToken.options, COLOR_TOKENS);
+  assert.deepEqual(defs.ArrangeLayout.enum, ARRANGE_LAYOUTS);
+  assert.deepEqual(zod.ArrangeLayout.options, ARRANGE_LAYOUTS);
+  assert.deepEqual(defs.ThinkingTool.enum, THINKING_TOOLS);
+  assert.deepEqual(zod.ThinkingTool.options, THINKING_TOOLS);
 });
 
 test("every schema file has a $id and draft 2020-12", () => {

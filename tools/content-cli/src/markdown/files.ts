@@ -120,8 +120,14 @@ export function contentRootFor(topicDirs: string[], explicit?: string): string {
 
 export type IdOccurrence = { value: string; path: string; display: string; line: number };
 
-/** Topics, lessons and ids of every markdown file under the root (syntax only, never fails). */
-export type RootIndex = { root: string; lookup: Lookup; ids: IdOccurrence[] };
+/** Where a lesson file of the root is (to read the pictures a reuse brief points to, SK-071 tester 29/11). */
+export type LessonPlace = { topicFile: string; file: string; slug: string; order: number };
+/**
+ * Topics, lessons and ids of every markdown file under the root (syntax only, never fails).
+ * `lessonFile`: the file of a lesson by topic slug and lesson slug (or order); "missing" when the
+ * topic or the lesson is not under the root.
+ */
+export type RootIndex = { root: string; lookup: Lookup; ids: IdOccurrence[]; lessonFile: (topicSlug: string, slug?: string, order?: number) => LessonPlace | "missing" };
 
 export function kindOf(file: string): DocKind {
   return path.basename(file) === TOPIC_FILE ? "topic" : "lesson";
@@ -188,6 +194,7 @@ export function scanRoot(root: string, extraTopicDirs: string[], exclude: Set<st
   const topics = new Map<string, { id?: string }>();
   const lessons = new Map<string, { id?: string }>();
   const ids: IdOccurrence[] = [];
+  const places = new Map<string, LessonPlace[]>();
   const dirs = existsSync(root) && statSync(root).isDirectory() ? topicDirsUnder(root) : [];
   for (const extra of extraTopicDirs) if (!dirs.includes(extra)) dirs.push(extra);
   const seen = new Set<string>();
@@ -208,6 +215,9 @@ export function scanRoot(root: string, extraTopicDirs: string[], exclude: Set<st
         const lessonSlug = frontValue(doc, "slug") ?? LESSON_NAME.exec(path.basename(file))![2]!;
         const key = `${topicSlug}/${lessonSlug}`;
         if (!lessons.has(key)) lessons.set(key, { id });
+        const list = places.get(topicSlug) ?? [];
+        places.set(topicSlug, list);
+        list.push({ topicFile, file, slug: lessonSlug, order: Number(LESSON_NAME.exec(path.basename(file))![1]) });
       }
       if (!exclude.has(real)) for (const occurrence of idsOf(doc)) ids.push({ ...occurrence, path: file, display: doc.display });
     }
@@ -218,5 +228,7 @@ export function scanRoot(root: string, extraTopicDirs: string[], exclude: Set<st
     lesson: (topicSlug, lessonSlug) => lessons.get(`${topicSlug}/${lessonSlug}`),
     lessonRefs: () => [...lessons.keys()],
   };
-  return { root, lookup, ids };
+  const lessonFile = (topicSlug: string, slug?: string, order?: number) =>
+    places.get(topicSlug)?.find((place) => (slug !== undefined ? place.slug === slug : place.order === order)) ?? "missing";
+  return { root, lookup, ids, lessonFile };
 }

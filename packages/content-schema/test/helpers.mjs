@@ -31,6 +31,10 @@ export const hash = (char) => char.repeat(64);
 const s = (en, vi = en) => ({ en, vi });
 const uuid = (n) => `00000000-0000-4000-8000-${String(n).padStart(12, "0")}`;
 const img = (alt) => ({ alt: s(alt), brief: `Ảnh ${alt}` });
+/** SK-078: the lesson with `play` put right after `learn` (key order of the schema; the valid sample has no play). */
+export const withPlay = (lesson, play) =>
+  Object.fromEntries(Object.entries(lesson).filter(([key]) => key !== "play").flatMap(([key, value]) => (key === "learn" ? [[key, value], ["play", play]] : [[key, value]])));
+
 /** SK-071: a valid sort_into_groups block (3 baskets, 4 cards), for lesson.play. */
 export const sortBlock = () => ({
   id: uuid(300), key: "sort", type: "sort_into_groups", version: 1,

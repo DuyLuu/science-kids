@@ -10,8 +10,8 @@ import { after, before, describe, test } from "node:test";
 import { validateDocuments } from "@science-kids/content-schema/validate";
 import { loadRules } from "../src/build/rules.ts";
 import { DEFAULT_RULES_FILE } from "../src/paths.ts";
-import { checkAgeRules, correctSpreadLimit, countWords, FACT_NUMBER_RULES, FACT_UNITS_VI, factDegreesVi, factNumbers, factUnits, factUnitsVi, formatIssue, ISSUE_LEVELS, sameWord, sentencesOf, type AgeDoc, type Issue } from "../src/validate/age-rules.ts";
-import { firstAppVersion, FORMAT_FIRST_APP_VERSION, FORMAT_FIRST_APP_VERSION_BY_GROUP, QUIZ_FORMATS } from "../src/validate/format-renderers.ts";
+import { checkAgeRules, reuseLookupOf, correctSpreadLimit, countWords, EXPLORER_ARRANGE_MAX_SLOTS, FACT_NUMBER_RULES, FACT_UNITS_VI, factDegreesVi, factNumbers, factUnits, factUnitsVi, formatIssue, ISSUE_LEVELS, sameWord, sentencesOf, type AgeDoc, type Issue } from "../src/validate/age-rules.ts";
+import { firstAppVersion, FORMAT_FIRST_APP_VERSION, FORMAT_FIRST_APP_VERSION_BY_GROUP, playFirstAppVersion, QUIZ_FORMATS } from "../src/validate/format-renderers.ts";
 import { CLI_ROOT, LESSON_FILE, rulesFileWithoutLaterWarnings, TOPIC_FILE, withOrderSequence, withoutLaterWarnings } from "./helpers.ts";
 
 const cli = path.join(CLI_ROOT, "src", "cli.ts");
@@ -38,7 +38,7 @@ const run = (...args: string[]) => {
 const LESSON1 = [path.relative(CLI_ROOT, TOPIC_FILE), path.relative(CLI_ROOT, LESSON_FILE)];
 
 describe("bảng mã và bảng format → bản app", () => {
-  test("11 mã của SK-026, 2 mã cảnh báo hình của SK-033, 2 mã của SK-047, 5 mã fact của SK-070/SK-076, 4 mã khay của SK-072 5 mã Chơi của SK-071 và 2 mã của SK-069, đúng mức", () => {
+  test("11 mã của SK-026, 2 mã cảnh báo hình của SK-033, 1 mã dùng lại hình liên bài (SK-071), 2 mã của SK-047, 5 mã fact của SK-070/SK-076, 6 mã Chơi của SK-071/SK-078/SK-079, 4 mã arrange_board của SK-080, 4 mã hint của SK-084 và 2 mã của SK-069, đúng mức", () => {
     assert.deepEqual(ISSUE_LEVELS, {
       age_rules_missing: "error",
       age_format_not_allowed: "error",
@@ -53,6 +53,8 @@ describe("bảng mã và bảng format → bản app", () => {
       format_not_rendered: "build: error, validate: warning",
       image_missing: "warning",
       image_brief_keywords: "warning",
+      // SK-071 tester 29/11: a cross-lesson "Dùng lại hình" brief whose lesson no longer has the key.
+      image_reuse_target_missing: "warning",
       // SK-047: a warning while content-editor reworked the 40 Discoverer lessons, an error since 15/11.
       multi_choice_correct_spread: "error",
       vocab_item_uses_lesson_word: "warning",
@@ -63,17 +65,27 @@ describe("bảng mã và bảng format → bản app", () => {
       // SK-076: fact_not_explorer renamed (Discoverer shows fact), numbers and units of a fact.
       fact_age_group: "warning",
       fact_numbers: "warning",
-      // SK-072: build_tray success_when per age group, unreachable tray.
-      explorer_tray_rule: "error",
-      tray_rule_age: "error",
-      tray_message_unused: "warning",
-      tray_unreachable: "error",
       // SK-071: type of ## Chơi per age group, sort_into_groups pictures and feedback.
+      // SK-078: the four SK-072 tray codes left with build_tray; play_legacy_tray replaces explorer_play_legacy.
       play_type_not_allowed: "error",
-      explorer_play_legacy: "warning",
+      play_legacy_tray: "warning",
       sort_image_required: "error",
       sort_feedback_required: "error",
       sort_image_reused: "error",
+      // SK-079: baskets / cards outside sort_group_count / sort_item_count of the age group.
+      sort_count: "error",
+      // SK-080: arrange_board layout and cards per age group, Chơi card feedback, layout vs thinking_tool.
+      arrange_layout_not_allowed: "error",
+      arrange_card_count: "error",
+      arrange_feedback_required: "error",
+      arrange_layout_mismatch: "warning",
+      // SK-080: Explorer board with more places than the layout fits at 72 pt (axis > 4, cycle > 5, stack > 4).
+      arrange_slot_count_explorer: "warning",
+      // SK-084: hint of a warm-up or quiz item, every age group.
+      hint_missing: "warning",
+      hint_reveals_answer: "warning",
+      hint_too_long: "warning",
+      hint_names_position: "warning",
       // SK-069: alt.en length, key point pictures of Tổng kết.
       alt_words_en: "warning",
       key_point_picture: "warning",
@@ -151,11 +163,8 @@ describe("fixture một lỗi (test/fixtures/age-rules/invalid)", () => {
       "discoverer-no-misconception",
       "scientist-3-misconceptions",
       "discoverer-2-formats",
-      // SK-072
-      "explorer-tray-required-rule",
-      "discoverer-tray-fill-rule",
-      "explorer-tray-unreachable",
-      "discoverer-tray-required-group-empty",
+      // SK-078 (the SK-072 tray cases left with build_tray)
+      "scientist-play-sort-into-groups",
     ]) assert.ok(names.includes(name), name);
   });
 
@@ -211,15 +220,15 @@ describe("content-cli validate", () => {
       "/quiz/3/options/0 [age_image_required]",
       "/quiz/5 [age_image_required]",
       "/quiz [age_dok_mix]",
-      "/play/success_when [explorer_tray_rule]",
     ]) assert.ok(result.lines.some((line) => line.startsWith(`${lesson} ${tail} `)), `${tail}\n${result.out}`);
     // Warnings come after errors and never count as errors.
     const firstWarning = result.lines.findIndex((line) => line.includes("] cảnh báo: "));
     const lastError = result.lines.findLastIndex((line) => /\] (?!cảnh báo: )/.test(line) && line.includes(" [age_"));
     assert.ok(firstWarning > lastError, result.out);
     // 9 age_words_en (Explorer: 8 words); SK-047 rewrote q2 of lesson 1, whose sentences pass 8 words.
-    // SK-072: + explorer_tray_rule (the Discoverer tray is all_required_and_no_limit).
-    assert.match(result.out, /9 lỗi · 9 cảnh báo/);
+    // SK-078: lesson 1 has no Chơi any more (the SK-072 explorer_tray_rule line is gone).
+    // SK-084: 8, the q2 hint (9 words) moved from age_words_en to hint_too_long, off in RULES_026.
+    assert.match(result.out, /8 lỗi · 8 cảnh báo/);
   });
 
   test("rules.json thiếu authoring của nhóm, hoặc thiếu cả nhóm: [age_rules_missing], exit 1", () => {
@@ -542,52 +551,147 @@ describe("SK-047: luật phân bố đáp án MC và câu Từ mới", () => {
   });
 });
 
-// SK-072: build_tray success_when per age group (explorer_tray_rule, tray_rule_age), unused messages, unreachable tray.
-describe("SK-072: luật khay theo nhóm tuổi", () => {
-  const explorerFiles = EXPECTED.valid.find((row) => row.group === "explorer")!.files;
-  const scientistFiles = EXPECTED.valid.find((row) => row.group === "scientist")!.files;
-  /** The valid fixture of the group with its lesson's play edited; returns every tray issue. */
-  const trayIssues = (files: string[], edit: (play: any) => void, mode: "build" | "validate" = "validate") => {
-    const docs = files.map(doc);
-    const lesson = docs.find((d) => d.data.kind === "lesson")!;
-    edit((lesson.data as any).play);
-    return checkAgeRules(docs, RULES_026, { minAppVersion: "0.1.0", mode, rulesDisplay: "content/rules.json" })
+// SK-078: Chơi is optional; a markdown build_tray reaches age-rules only as AgeDoc.legacyPlay.
+describe("SK-078: bài không có Chơi, khay cũ chỉ còn cảnh báo play_legacy_tray", () => {
+  const playIssues = (docs: AgeDoc[], mode: "build" | "validate" = "validate") =>
+    checkAgeRules(docs, RULES_026, { minAppVersion: "0.1.0", mode, rulesDisplay: "content/rules.json" })
       .filter((issue) => issue.pointer.startsWith("/play"))
       .map(({ pointer, code, severity }) => ({ pointer, code, severity }));
+  const withLegacy = (files: string[], edit?: (topic: any, lesson: any) => void) => {
+    const docs = files.map(doc);
+    const lesson = docs.find((d) => d.data.kind === "lesson")!;
+    const topic = docs.find((d) => d.data.kind === "topic")!;
+    delete (lesson.data as any).play;
+    lesson.legacyPlay = { type: "build_tray" };
+    edit?.(topic.data, lesson.data);
+    return docs;
   };
 
-  test("fixture hợp lệ: Explorer fill_no_limit không có full/missing, Discoverer và Scientist all_required_and_no_limit: không dòng nào ở /play", () => {
-    for (const row of EXPECTED.valid) assert.deepEqual(trayIssues(row.files, () => {}), [], row.group);
-    const play = doc(explorerFiles[1]!).data.play as any;
-    assert.equal(play.success_when, "fill_no_limit");
-    assert.equal(play.messages.full, undefined);
-    assert.equal(play.messages.missing, undefined);
+  test("fixture hợp lệ: Explorer có giỏ, Discoverer và Scientist không có khoá play; không dòng nào ở /play", () => {
+    for (const row of EXPECTED.valid) assert.deepEqual(playIssues(row.files.map(doc)), [], row.group);
+    assert.equal((doc(EXPECTED.valid.find((row) => row.group === "explorer")!.files[1]!).data.play as any).type, "sort_into_groups");
+    for (const group of ["discoverer", "scientist"]) assert.equal("play" in doc(EXPECTED.valid.find((row) => row.group === group)!.files[1]!).data, false, group);
   });
 
-  test("Explorer fill_no_limit còn messages.full và missing: hai cảnh báo tray_message_unused, không lỗi, kể cả ở build", () => {
-    const keep = (play: any) => {
-      play.messages = { start: play.messages.start, full: { en: "Full.", vi: "Đầy rồi." }, balanced: play.messages.balanced, has_limited: play.messages.has_limited, missing: { tray_animal: { en: "Add one.", vi: "Thêm một." } } };
+  test("khay cũ ở mọi nhóm tuổi: đúng một cảnh báo play_legacy_tray ở /play/type, không lỗi play_type_not_allowed, cả ở build", () => {
+    for (const row of EXPECTED.valid) {
+      const expected = [{ pointer: "/play/type", code: "play_legacy_tray", severity: "warning" }];
+      assert.deepEqual(playIssues(withLegacy(row.files)), expected, row.group);
+      assert.deepEqual(playIssues(withLegacy(row.files), "build"), expected, row.group);
+    }
+  });
+
+  test("bài hoặc chủ đề lưu kho (ARCHIVED_SKIPS): không báo play_legacy_tray", () => {
+    const files = EXPECTED.valid.find((row) => row.group === "discoverer")!.files;
+    assert.deepEqual(playIssues(withLegacy(files, (_topic, lesson) => (lesson.archived = true))), []);
+    assert.deepEqual(playIssues(withLegacy(files, (topic) => (topic.archived = true))), []);
+  });
+
+  test("SK-079: Discoverer dùng được sort_into_groups (không lỗi /play); Scientist chỉ có arrange_board (SK-080): sort_into_groups là play_type_not_allowed", () => {
+    const sort = doc(EXPECTED.valid.find((row) => row.group === "explorer")!.files[1]!).data.play;
+    const withSort = (group: string) => {
+      const docs = EXPECTED.valid.find((row) => row.group === group)!.files.map(doc);
+      (docs.find((d) => d.data.kind === "lesson")!.data as any).play = structuredClone(sort);
+      return docs;
     };
-    const expected = [
-      { pointer: "/play/messages/full", code: "tray_message_unused", severity: "warning" },
-      { pointer: "/play/messages/missing", code: "tray_message_unused", severity: "warning" },
-    ];
-    assert.deepEqual(trayIssues(explorerFiles, keep), expected);
-    assert.deepEqual(trayIssues(explorerFiles, keep, "build"), expected);
+    assert.deepEqual(playIssues(withSort("discoverer")).filter((issue) => issue.severity === "error"), []);
+    const issues = playIssues(withSort("scientist")).filter((issue) => issue.severity === "error");
+    assert.deepEqual(issues.filter((issue) => issue.code === "play_type_not_allowed"), [{ pointer: "/play/type", code: "play_type_not_allowed", severity: "error" }]);
+  });
+});
+
+// SK-079: basket and card ranges per age group (rules.json authoring.sort_group_count, sort_item_count),
+// the SK-071 basket codes at Discoverer, feedback length by max_words_en of the group.
+describe("SK-079: sort_count, luật giỏ ở Discoverer", () => {
+  const explorerFiles = EXPECTED.valid.find((row) => row.group === "explorer")!.files;
+  const discovererFiles = EXPECTED.valid.find((row) => row.group === "discoverer")!.files;
+  /** The Explorer fixture's sort block (2 baskets, 4 cards) in the lesson of `files`, edited. */
+  const withSort = (files: string[], edit: (play: any) => void = () => {}) => {
+    const docs = files.map(doc);
+    const lesson = docs.find((d) => d.data.kind === "lesson")!.data as any;
+    lesson.play = structuredClone(doc(explorerFiles[1]!).data.play);
+    edit(lesson.play);
+    return docs;
+  };
+  const addCards = (n: number) => (play: any) => {
+    for (let i = 0; i < n; i++) play.items.push({ ...structuredClone(play.items[0]), key: `sort_extra_${i + 1}` });
+  };
+  const sortIssues = (docs: AgeDoc[], withRules = RULES_026) =>
+    checkAgeRules(docs, withRules, { minAppVersion: "0.1.0", mode: "validate", rulesDisplay: "content/rules.json" })
+      .filter((issue) => issue.pointer.startsWith("/play"))
+      .map(({ pointer, code, severity }) => ({ pointer, code, severity }));
+  const rulesWith = (group: string, edit: (authoring: any) => void) => {
+    const copy = structuredClone(RULES_026) as any;
+    edit(copy[group].authoring);
+    return copy;
+  };
+
+  test("rules.json: Explorer 2–3 giỏ / 4–6 thẻ, Discoverer 2–3 / 4–8, Scientist không có khoá", () => {
+    const authoring = (group: string) => (rules as any)[group].authoring;
+    assert.deepEqual([authoring("explorer").sort_group_count, authoring("explorer").sort_item_count], [[2, 3], [4, 6]]);
+    assert.deepEqual([authoring("discoverer").sort_group_count, authoring("discoverer").sort_item_count], [[2, 3], [4, 8]]);
+    assert.equal(authoring("scientist").sort_item_count, undefined);
   });
 
-  test("Scientist dùng fill_no_limit: tray_rule_age (không phải explorer_tray_rule)", () => {
-    assert.deepEqual(trayIssues(scientistFiles, (play) => ((play.success_when = "fill_no_limit"), delete play.messages.full, delete play.messages.missing)), [
-      { pointer: "/play/success_when", code: "tray_rule_age", severity: "error" },
+  test("số thẻ ngoài sort_item_count: một lỗi sort_count ở /play/items (Explorer 4–6: 6 thẻ không báo; khoảng hẹp hơn thì báo)", () => {
+    assert.deepEqual(sortIssues(withSort(explorerFiles, addCards(2))), []);
+    const narrow = rulesWith("explorer", (a) => (a.sort_item_count = [4, 5]));
+    assert.deepEqual(sortIssues(withSort(explorerFiles, addCards(2)), narrow), [{ pointer: "/play/items", code: "sort_count", severity: "error" }]);
+    const message = checkAgeRules(withSort(explorerFiles, addCards(2)), narrow, { minAppVersion: "0.1.0", mode: "validate", rulesDisplay: "content/rules.json" }).find((issue) => issue.code === "sort_count")!.message;
+    assert.equal(message, "sort_into_groups có 6 thẻ; nhóm explorer cần 4–5 (sort_item_count, SK-079)");
+  });
+
+  test("SK-079 mục B: content schema cho 4–8 thẻ; Discoverer 8 thẻ hợp lệ (schema và luật tuổi), 9 thẻ lỗi schema ở /play/items; Explorer 7 thẻ qua schema nhưng lỗi sort_count", () => {
+    const schemaPointers = (docs: AgeDoc[]) => validateDocuments(docs.map((d) => ({ file: d.display, data: d.data }))).errors.map((error) => error.pointer);
+    const cards = (docs: AgeDoc[]) => (docs.find((d) => d.data.kind === "lesson")!.data as any).play.items.length;
+    const eight = withSort(discovererFiles, addCards(4));
+    assert.equal(cards(eight), 8);
+    assert.deepEqual(schemaPointers(eight), []);
+    assert.deepEqual(sortIssues(eight), []);
+    const nine = withSort(discovererFiles, addCards(5));
+    assert.equal(cards(nine), 9);
+    assert.deepEqual(schemaPointers(nine), ["/play/items"]);
+    const seven = withSort(explorerFiles, addCards(3));
+    assert.equal(cards(seven), 7);
+    assert.deepEqual(schemaPointers(seven), []);
+    assert.deepEqual(sortIssues(seven), [{ pointer: "/play/items", code: "sort_count", severity: "error" }]);
+    const message = checkAgeRules(seven, RULES_026, { minAppVersion: "0.1.0", mode: "validate", rulesDisplay: "content/rules.json" }).find((issue) => issue.code === "sort_count")!.message;
+    assert.equal(message, "sort_into_groups có 7 thẻ; nhóm explorer cần 4–6 (sort_item_count, SK-079)");
+  });
+
+  test("số giỏ ngoài sort_group_count: một lỗi sort_count ở /play/groups; thiếu khoá thì không kiểm (chỉ content schema)", () => {
+    const three = rulesWith("discoverer", (a) => (a.sort_group_count = [3, 3]));
+    assert.deepEqual(sortIssues(withSort(discovererFiles), three), [{ pointer: "/play/groups", code: "sort_count", severity: "error" }]);
+    const none = rulesWith("discoverer", (a) => (delete a.sort_group_count, delete a.sort_item_count));
+    assert.deepEqual(sortIssues(withSort(discovererFiles), none), []);
+  });
+
+  test("Discoverer: thẻ thiếu feedback, thẻ và giỏ thiếu ảnh, ảnh giỏ trùng ảnh thẻ: các mã sort_* của SK-071, như Explorer", () => {
+    const docs = withSort(discovererFiles, (play) => {
+      delete play.items[1].feedback;
+      delete play.items[2].image;
+      delete play.groups[1].image;
+      play.groups[0].image.alt = structuredClone(play.items[0].image.alt);
+    });
+    assert.deepEqual(sortIssues(docs), [
+      { pointer: "/play/groups/1", code: "sort_image_required", severity: "error" },
+      { pointer: "/play/items/1", code: "sort_feedback_required", severity: "error" },
+      { pointer: "/play/items/2", code: "sort_image_required", severity: "error" },
+      { pointer: "/play/groups/0/image", code: "sort_image_reused", severity: "error" },
     ]);
+    const message = checkAgeRules(docs, RULES_026, { minAppVersion: "0.1.0", mode: "validate", rulesDisplay: "content/rules.json" }).find((issue) => issue.code === "sort_feedback_required")!.message;
+    assert.match(message, /≤ 10 từ EN/);
   });
 
-  test("tray_unreachable: capacity 2 với 1 món đúng (fill_no_limit và all_required_and_no_limit); món limit không được đếm", () => {
-    assert.deepEqual(trayIssues(explorerFiles, (play) => (play.capacity = 2)), [{ pointer: "/play/capacity", code: "tray_unreachable", severity: "error" }]);
-    assert.deepEqual(trayIssues(scientistFiles, (play) => (play.capacity = 2)), [{ pointer: "/play/capacity", code: "tray_unreachable", severity: "error" }]);
-    // Same capacity, a second correct item: reachable.
-    const twoRight = (play: any) => ((play.capacity = 2), play.items.push({ key: "tray_cow", label: { en: "cow", vi: "con bò" }, group: "tray_animal", image: { alt: { en: "A cow", vi: "Con bò" } } }));
-    assert.deepEqual(trayIssues(explorerFiles, twoRight), []);
+  test("feedback dài: age_words_en theo max_words_en của nhóm (Discoverer 10 từ: 10 không báo, 11 báo; Explorer 8)", () => {
+    const feedback = (en: string) => (play: any) => (play.items[0].feedback = { en, vi: "Em nhìn lại nhé." });
+    const words = (docs: AgeDoc[]) => sortIssues(docs).filter((issue) => issue.code === "age_words_en");
+    const tenWords = "Look again at it and think hard where it lives.";
+    const elevenWords = "Look again at it and think hard about where it lives.";
+    assert.deepEqual([countWords(tenWords), countWords(elevenWords)], [10, 11]);
+    assert.deepEqual(words(withSort(discovererFiles, feedback(tenWords))), []);
+    assert.deepEqual(words(withSort(discovererFiles, feedback(elevenWords))), [{ pointer: "/play/items/0/feedback/en", code: "age_words_en", severity: "warning" }]);
+    assert.deepEqual(words(withSort(explorerFiles, feedback(tenWords))), [{ pointer: "/play/items/0/feedback/en", code: "age_words_en", severity: "warning" }]);
   });
 });
 
@@ -684,5 +788,206 @@ describe("fact_numbers: đơn vị VI bằng EN (SK-076 tester dev lượt 3)", 
       ["Núi có độ cao lớn.", []],
     ];
     for (const [text, want] of cases) assert.deepEqual(factDegreesVi(text), want, text);
+  });
+});
+
+// SK-071 (tester 29/11): "Dùng lại hình `<key>` ở bài `<topic>/<lesson>`" whose lesson no longer has
+// the key (content-editor dropped tray keys). legacy_tray_images (SK-078) still counts as there.
+describe("image_reuse_target_missing: brief dùng lại hình của bài khác", () => {
+  const files = EXPECTED.valid.find((row) => row.group === "discoverer")!.files;
+  /** Topic + lesson 1 of the fixture + a lesson 2 (copy) whose q1 option 0 brief is `brief`. */
+  const docsWith = (brief: string, edit?: (lesson1: any, lesson2: any, topic: any) => void) => {
+    const [topic, lesson1] = files.map(doc);
+    const lesson2 = { ...lesson1!, display: "02-bai-hai.json", data: structuredClone(lesson1!.data) } as AgeDoc & { text: string };
+    Object.assign(lesson2.data, { slug: "bai-hai", order: 2 });
+    (lesson2.data as any).quiz[0].options[0].image.brief = brief;
+    edit?.(lesson1!.data, lesson2.data, topic!.data);
+    return [topic!, lesson1!, lesson2];
+  };
+  const reuseIssues = (docs: AgeDoc[], options: { reuseLookup?: Parameters<typeof reuseLookupOf>[1] } = {}) =>
+    checkAgeRules(docs, rules!, { minAppVersion: "0.1.0", mode: "validate", rulesDisplay: "content/rules.json", ...options })
+      // Only the brief under test (the fixture's own briefs point to topics that are not in the call).
+      .filter((issue) => issue.code === "image_reuse_target_missing" && issue.file === "02-bai-hai.json" && issue.pointer === "/quiz/0/options/0/image/brief")
+      .map(({ file, pointer, severity, message }) => ({ file, pointer, severity, message }));
+  const at = { file: "02-bai-hai.json", pointer: "/quiz/0/options/0/image/brief", severity: "warning" };
+
+  test("bài một còn khoá (ảnh Học, câu quiz, khay cũ legacy_tray_images): không cảnh báo", () => {
+    const lesson1 = doc(files[1]!).data as any;
+    assert.ok(lesson1.legacy_tray_images.includes("tray.tray_rice"));
+    for (const key of ["explore_carb", "w2", "q1_orange", "tray_rice", "tray.tray_rice"]) {
+      assert.deepEqual(reuseIssues(docsWith(`Dùng lại hình \`${key}\` ở bài \`an-uong-lanh-manh/thuc-an-cho-ta-nhung-gi\`.`)), [], key);
+    }
+    assert.deepEqual(reuseIssues(docsWith("Dùng lại hình bát cơm của món tray_rice ở bài một")), []);
+    assert.deepEqual(reuseIssues(docsWith("[sơ đồ ghép ảnh] Hai ảnh: cơm (`an-uong-lanh-manh/thuc-an-cho-ta-nhung-gi/tray_rice`) và trứng (`explore_protein` ở bài `an-uong-lanh-manh/thuc-an-cho-ta-nhung-gi`).")), []);
+  });
+
+  test("khoá đã bỏ khỏi bài một: một cảnh báo ở brief của bài hai, nêu khoá và bài", () => {
+    const issues = reuseIssues(docsWith("Dùng lại hình `tray_rice` ở bài `an-uong-lanh-manh/thuc-an-cho-ta-nhung-gi`.", (lesson1) => (lesson1.legacy_tray_images = lesson1.legacy_tray_images.filter((key: string) => key !== "tray.tray_rice"))));
+    assert.equal(issues.length, 1);
+    assert.deepEqual({ ...issues[0], message: undefined }, { ...at, message: undefined });
+    assert.match(issues[0]!.message, /dùng lại hình `tray_rice` ở bài an-uong-lanh-manh\/thuc-an-cho-ta-nhung-gi, nhưng bài đó không còn hình này/);
+    assert.deepEqual(reuseIssues(docsWith("Dùng lại hình `tray_gone` ở bài hai")).length, 0, "ở bài hai = chính bài này: checkBriefs lo");
+    assert.equal(reuseIssues(docsWith("Dùng lại hình `tray_gone` ở bài một")).length, 1);
+    assert.equal(reuseIssues(docsWith("[ảnh ghép] Ghép `an-uong-lanh-manh/thuc-an-cho-ta-nhung-gi/tray_gone` với `explore_carb` ở bài `an-uong-lanh-manh/thuc-an-cho-ta-nhung-gi`.")).length, 1);
+  });
+
+  test("bài đích không có trong lượt gọi (JSON): không kiểm; lookup báo không có bài: cảnh báo không có bài đó", () => {
+    const brief = "Dùng lại hình `tray_sea` ở bài `be-mat-trai-dat/dat-va-nuoc-tren-trai-dat`.";
+    assert.deepEqual(reuseIssues(docsWith(brief)), []);
+    const issues = reuseIssues(docsWith(brief), { reuseLookup: () => "missing" });
+    assert.equal(issues.length, 1);
+    assert.match(issues[0]!.message, /ở bài be-mat-trai-dat\/dat-va-nuoc-tren-trai-dat, nhưng không có bài đó/);
+    assert.deepEqual(reuseIssues(docsWith(brief), { reuseLookup: () => ({ refs: [] }) }).length, 1);
+  });
+
+  test("bài hai lưu kho (ARCHIVED_SKIPS) hoặc luật tắt image_search_keywords: không cảnh báo", () => {
+    const gone = "Dùng lại hình `tray_gone` ở bài `an-uong-lanh-manh/thuc-an-cho-ta-nhung-gi`.";
+    assert.deepEqual(reuseIssues(docsWith(gone, (_l1, lesson2) => (lesson2.archived = true))), []);
+    assert.equal(checkAgeRules(docsWith(gone), RULES_026, { minAppVersion: "0.1.0", mode: "validate", rulesDisplay: "x" }).filter((issue) => issue.code === "image_reuse_target_missing").length, 0);
+  });
+});
+
+// SK-080: arrange_board in ## Chơi and in the quiz (variants of content-schema: Discoverer row with
+// arrows, quiz item 5 axis), checked with the real rules.json (wave-1 layouts, card counts, pictures).
+describe("SK-080: arrange_board theo nhóm tuổi", () => {
+  const VARIANTS = path.resolve(CLI_ROOT, "../../packages/content-schema/fixtures/variants");
+  const topicFile = path.relative(CLI_ROOT, TOPIC_FILE);
+  const docsOf = (variant: string, edit: (lesson: any, topic: any) => void = () => {}) => {
+    const docs = [topicFile, path.relative(CLI_ROOT, path.join(VARIANTS, variant))].map(doc);
+    edit(docs[1]!.data, docs[0]!.data);
+    return docs;
+  };
+  const arrangeIssues = (docs: AgeDoc[], mode: "build" | "validate" = "validate", withRules = rules!) =>
+    checkAgeRules(docs, withRules, { minAppVersion: "0.1.0", mode, rulesDisplay: "content/rules.json" })
+      .filter((issue) => issue.code.startsWith("arrange_") || issue.code === "format_not_rendered" || issue.code === "age_image_required" || issue.code === "age_format_not_allowed" || issue.code === "play_type_not_allowed")
+      .map(({ pointer, code, severity }) => ({ pointer, code, severity }));
+  const NOT_RENDERED_PLAY = { pointer: "/play/type", code: "format_not_rendered", severity: "warning" };
+  const NOT_RENDERED_Q5 = { pointer: "/quiz/4/format", code: "format_not_rendered", severity: "warning" };
+
+  test("bảng bản app: arrange_board từ 0.3.0 (Chơi mọi nhóm, câu Discoverer), câu Explorer null; dưới 0.3.0 validate cảnh báo, build báo lỗi", () => {
+    assert.equal(firstAppVersion("arrange_board", "discoverer"), "0.3.0");
+    assert.equal(firstAppVersion("arrange_board", "scientist"), "0.3.0");
+    assert.equal(firstAppVersion("arrange_board", "explorer"), null);
+    assert.equal(playFirstAppVersion("arrange_board", "explorer"), "0.3.0");
+    assert.equal(playFirstAppVersion("arrange_board", "discoverer"), "0.3.0");
+    assert.deepEqual(arrangeIssues(docsOf("play-arrange-board.json")), [NOT_RENDERED_PLAY]);
+    assert.deepEqual(arrangeIssues(docsOf("play-arrange-board.json"), "build"), [{ ...NOT_RENDERED_PLAY, severity: "error" }]);
+    assert.deepEqual(arrangeIssues(docsOf("quiz-arrange-board-axis.json")), [NOT_RENDERED_Q5]);
+    assert.deepEqual(arrangeIssues(docsOf("quiz-arrange-board-axis.json"), "build", rules!).map((issue) => issue.severity), ["error"]);
+    // --min-app-version 0.3.0: nothing.
+    const at = (variant: string, minAppVersion: string) =>
+      checkAgeRules(docsOf(variant), rules!, { minAppVersion, mode: "build", rulesDisplay: "x" }).filter((issue) => issue.code === "format_not_rendered");
+    assert.deepEqual(at("play-arrange-board.json", "0.3.0"), []);
+    assert.deepEqual(at("quiz-arrange-board-axis.json", "0.3.0"), []);
+    assert.match(at("play-arrange-board.json", "0.2.0")[0]!.message, /^Chơi arrange_board chưa hiện được ở app 0\.2\.0: app vẽ được từ 0\.3\.0, cần --min-app-version 0\.3\.0 trở lên; app cũ sẽ bỏ bước Chơi$/);
+  });
+
+  test("arrange_layout_not_allowed: layout ngoài arrange_layouts của nhóm, ở Chơi và ở Quiz", () => {
+    const narrow = structuredClone(rules!) as any;
+    narrow.discoverer.authoring.arrange_layouts = ["cycle", "stack"];
+    assert.deepEqual(arrangeIssues(docsOf("play-arrange-board.json"), "validate", narrow).filter((issue) => issue.code === "arrange_layout_not_allowed"), [{ pointer: "/play/layout", code: "arrange_layout_not_allowed", severity: "error" }]);
+    assert.deepEqual(arrangeIssues(docsOf("quiz-arrange-board-axis.json"), "validate", narrow).filter((issue) => issue.code === "arrange_layout_not_allowed"), [{ pointer: "/quiz/4/layout", code: "arrange_layout_not_allowed", severity: "error" }]);
+  });
+
+  test("arrange_card_count: đếm thẻ bé phải đặt (trừ thẻ của ô mốc); Discoverer 3–6", () => {
+    const counts = (docs: AgeDoc[]) => arrangeIssues(docs).filter((issue) => issue.code === "arrange_card_count");
+    assert.deepEqual(counts(docsOf("play-arrange-board.json")), []); // 4 cards
+    // Two fixed slots: 2 cards to place, under 3.
+    const twoFixed = docsOf("play-arrange-board.json", (lesson) => (lesson.play.fixed = ["arrange_s1", "arrange_s4"]));
+    assert.deepEqual(counts(twoFixed), [{ pointer: "/play/cards", code: "arrange_card_count", severity: "error" }]);
+    const message = checkAgeRules(twoFixed, rules!, { minAppVersion: "0.1.0", mode: "validate", rulesDisplay: "x" }).find((issue) => issue.code === "arrange_card_count")!.message;
+    assert.equal(message, "arrange_board có 2 thẻ bé phải đặt (4 thẻ, 2 ở ô mốc); nhóm discoverer cần 3–6 (arrange_card_count, SK-080)");
+    // A fixed key with no slot counts no card (tester 29/11: no undefined in the set).
+    const withUnknown = docsOf("play-arrange-board.json", (lesson) => (lesson.play.fixed = ["arrange_s1", "arrange_s4", "arrange_s9"]));
+    const unknownMessage = checkAgeRules(withUnknown, rules!, { minAppVersion: "0.1.0", mode: "validate", rulesDisplay: "x" }).find((issue) => issue.code === "arrange_card_count")!.message;
+    assert.equal(unknownMessage, "arrange_board có 2 thẻ bé phải đặt (4 thẻ, 2 ở ô mốc); nhóm discoverer cần 3–6 (arrange_card_count, SK-080)");
+    // Quiz item with 3 cards is in range; Scientist needs 4–6.
+    assert.deepEqual(counts(docsOf("quiz-arrange-board-axis.json")), []);
+    const scientist = docsOf("quiz-arrange-board-axis.json", (_lesson, topic) => (topic.age_group = "scientist"));
+    assert.deepEqual(counts(scientist), [{ pointer: "/quiz/4/cards", code: "arrange_card_count", severity: "error" }]);
+  });
+
+  test("ảnh thẻ (image_required arrange_card, Explorer và Discoverer) và feedback thẻ Chơi (arrange_feedback_required, trừ thẻ ô mốc)", () => {
+    const docs = docsOf("play-arrange-board.json", (lesson) => {
+      delete lesson.play.cards[1].image;
+      delete lesson.play.cards[2].feedback;
+      delete lesson.play.cards[0].feedback;
+      lesson.play.fixed = ["arrange_s1"];
+      lesson.play.cards.push({ key: "arrange_rice", label: { en: "Rice", vi: "Gạo" }, image: structuredClone(lesson.play.cards[3].image), feedback: structuredClone(lesson.play.cards[3].feedback) });
+      lesson.play.slots.push({ key: "arrange_s5", answer: "arrange_rice" });
+      delete lesson.play.arrows;
+    });
+    assert.deepEqual(arrangeIssues(docs).filter((issue) => issue.code !== "format_not_rendered"), [
+      { pointer: "/play/cards/1", code: "age_image_required", severity: "error" },
+      { pointer: "/play/cards/2", code: "arrange_feedback_required", severity: "error" },
+    ]);
+    const quiz = docsOf("quiz-arrange-board-axis.json", (lesson) => delete lesson.quiz[4].cards[0].image);
+    assert.deepEqual(arrangeIssues(quiz).filter((issue) => issue.code !== "format_not_rendered"), [{ pointer: "/quiz/4/cards/0", code: "age_image_required", severity: "error" }]);
+    // A quiz card needs no feedback (hint and explanation_* say it).
+    assert.equal(arrangeIssues(docsOf("quiz-arrange-board-axis.json")).some((issue) => issue.code === "arrange_feedback_required"), false);
+  });
+
+  test("arrange_slot_count_explorer: Explorer axis > 4, cycle > 5, stack > 4 ô (gồm ô mốc) là cảnh báo; row và Discoverer không", () => {
+    assert.deepEqual(EXPLORER_ARRANGE_MAX_SLOTS, { axis: 4, cycle: 5, stack: 4 });
+    const slotWarnings = (docs: AgeDoc[]) => arrangeIssues(docs).filter((issue) => issue.code === "arrange_slot_count_explorer");
+    // n slots (one card per slot), layout, age group.
+    const board = (layout: string, n: number, group = "explorer", where: "play" | "quiz" = "play") =>
+      docsOf(where === "play" ? "play-arrange-board.json" : "quiz-arrange-board-axis.json", (lesson, topic) => {
+        topic.age_group = group;
+        const target = where === "play" ? lesson.play : lesson.quiz[4];
+        const card = target.cards[0];
+        target.layout = layout;
+        delete target.arrows;
+        target.cards = Array.from({ length: n }, (_, i) => ({ ...structuredClone(card), key: `arrange_c${i + 1}` }));
+        target.slots = Array.from({ length: n }, (_, i) => ({ key: `arrange_s${i + 1}`, answer: `arrange_c${i + 1}` }));
+        target.fixed = layout === "cycle" ? ["arrange_s1"] : undefined;
+        if (target.fixed === undefined) delete target.fixed;
+      });
+    const WARN = { pointer: "/play/slots", code: "arrange_slot_count_explorer", severity: "warning" };
+    assert.deepEqual(slotWarnings(board("axis", 4)), []);
+    assert.deepEqual(slotWarnings(board("axis", 5)), [WARN]);
+    assert.deepEqual(slotWarnings(board("cycle", 5)), []);
+    assert.deepEqual(slotWarnings(board("cycle", 6)), [WARN]); // the fixed slot counts as a place
+    assert.deepEqual(slotWarnings(board("stack", 4)), []);
+    assert.deepEqual(slotWarnings(board("stack", 5)), [WARN]);
+    assert.deepEqual(slotWarnings(board("row", 6)), []); // row folds into a snake from 5 places
+    assert.deepEqual(slotWarnings(board("axis", 5, "discoverer")), []);
+    // Explorer quiz has no arrange_board (age_format_not_allowed stops the item first).
+    assert.deepEqual(slotWarnings(board("axis", 5, "explorer", "quiz")), []);
+    const message = checkAgeRules(board("cycle", 6), rules!, { minAppVersion: "0.3.0", mode: "build", rulesDisplay: "x" }).find((issue) => issue.code === "arrange_slot_count_explorer")!;
+    assert.equal(message.severity, "warning"); // build does not stop on it
+    assert.equal(message.message, "arrange_board layout cycle có 6 ô; Explorer nên ≤ 5 ô (ô nhỏ hơn vùng chạm 72 pt trên iPhone; designer/tester SK-080)");
+  });
+
+  test("arrange_layout_mismatch: thinking_tool và layout của Chơi / câu 5 lệch bảng (cảnh báo, đúng chỗ)", () => {
+    const mismatch = (docs: AgeDoc[]) => arrangeIssues(docs).filter((issue) => issue.code === "arrange_layout_mismatch");
+    assert.deepEqual(mismatch(docsOf("play-arrange-board.json")), []); // sequence + row
+    const stack = docsOf("play-arrange-board.json", (lesson) => ((lesson.play.layout = "stack"), delete lesson.play.arrows));
+    assert.deepEqual(mismatch(stack), [{ pointer: "/play/layout", code: "arrange_layout_mismatch", severity: "warning" }]);
+    const message = checkAgeRules(stack, rules!, { minAppVersion: "0.1.0", mode: "validate", rulesDisplay: "x" }).find((issue) => issue.code === "arrange_layout_mismatch")!.message;
+    assert.equal(message, "Chơi arrange_board layout stack lệch hình tư duy thinking_tool: sequence của bài (hình hợp: row; SK-080)");
+    // Quiz item 5 axis: matches spectrum, not feedback_loop; no thinking_tool: nothing; open_field has no shape.
+    const q5 = (tool: string | undefined) => docsOf("quiz-arrange-board-axis.json", (lesson) => (tool === undefined ? delete lesson.thinking_tool : (lesson.thinking_tool = tool)));
+    assert.deepEqual(mismatch(q5("spectrum")), []);
+    assert.deepEqual(mismatch(q5("feedback_loop")), [{ pointer: "/quiz/4/layout", code: "arrange_layout_mismatch", severity: "warning" }]);
+    assert.deepEqual(mismatch(q5(undefined)), []);
+    assert.deepEqual(mismatch(q5("open_field")), []);
+    // sort_into_groups counts as groups: cluster fits, layer does not.
+    const sort = doc(EXPECTED.valid.find((row) => row.group === "explorer")!.files[1]!).data.play;
+    const withSort = (tool: string) => docsOf("play-arrange-board.json", (lesson) => ((lesson.play = structuredClone(sort)), (lesson.thinking_tool = tool)));
+    assert.deepEqual(mismatch(withSort("cluster")), []);
+    assert.deepEqual(mismatch(withSort("layer")), [{ pointer: "/play/type", code: "arrange_layout_mismatch", severity: "warning" }]);
+  });
+
+  test("Explorer: arrange_board chỉ ở Chơi (T12 (b), PM 29/11 chiều); Discoverer có ở Quiz và Chơi; Scientist chỉ có arrange_board ở Chơi", () => {
+    for (const group of ["explorer", "discoverer", "scientist"]) assert.ok((rules as any)[group].authoring.play_types.includes("arrange_board"), group);
+    assert.equal((rules as any).explorer.authoring.quiz_formats.includes("arrange_board"), false);
+    for (const group of ["discoverer", "scientist"]) assert.ok((rules as any)[group].authoring.quiz_formats.includes("arrange_board"), group);
+    assert.deepEqual((rules as any).scientist.authoring.play_types, ["arrange_board"]);
+    // An Explorer arrange_board question is age_format_not_allowed (one line, no format_not_rendered).
+    const explorerQ5 = docsOf("quiz-arrange-board-axis.json", (_lesson, topic) => (topic.age_group = "explorer")).map((d) => d);
+    const codes = arrangeIssues(explorerQ5).filter((issue) => issue.pointer.startsWith("/quiz/4")).map((issue) => issue.code);
+    assert.ok(codes.includes("age_format_not_allowed"), JSON.stringify(codes));
+    assert.equal(codes.includes("format_not_rendered"), false);
   });
 });

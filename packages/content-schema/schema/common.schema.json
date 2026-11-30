@@ -82,6 +82,85 @@
     "SchemaVersion": {
       "description": "Phiên bản schema nội dung. v1 = 1.",
       "const": 1
+    },
+    "ThinkingTool": {
+      "description": "SK-080: hình tư duy của bài (đề xuất quiz-thinking-tools mục 3, 5). Cấp bài, tuỳ chọn; app lưu, chưa vẽ",
+      "type": "string",
+      "enum": ["sequence", "cluster", "feedback_loop", "spectrum", "layer", "comparison", "timeline", "causal_chain", "hierarchy", "tension", "constellation", "open_field"]
+    },
+    "ArrangeLayout": {
+      "description": "SK-080 đợt 1: kiểu bảng của arrange_board. tree, table, groups, venn thêm ở đợt 2 (chỉ thêm giá trị; app gặp layout lạ thì coi như block/câu lạ)",
+      "type": "string",
+      "enum": ["row", "cycle", "axis", "stack"]
+    },
+    "ArrangeSlot": {
+      "description": "Một ô của bảng, theo thứ tự slots[] (row, axis: trái → phải; stack: trên → xuống; cycle: theo chiều mũi tên). answer = key thẻ đúng của ô",
+      "type": "object",
+      "properties": {
+        "key": { "$ref": "#/$defs/Key" },
+        "label": {
+          "$ref": "#/$defs/Spoken",
+          "description": "Nhãn chữ trên ô (vd tên tầng của stack); không lộ đáp án"
+        },
+        "answer": { "$ref": "#/$defs/Key" }
+      },
+      "required": ["key", "answer"],
+      "additionalProperties": false
+    },
+    "ArrangeCard": {
+      "description": "Một thẻ. Thẻ đáp án của ô mốc (fixed) vẫn nằm ở cards[] nhưng không bao giờ ở kho. image: bắt buộc theo nhóm tuổi (content-cli validate, image_required arrange_card); feedback: gợi ý khi đặt sai, không nói đáp án",
+      "type": "object",
+      "properties": {
+        "key": { "$ref": "#/$defs/Key" },
+        "label": { "$ref": "#/$defs/Spoken" },
+        "image": { "$ref": "#/$defs/Image" },
+        "feedback": { "$ref": "#/$defs/Spoken" }
+      },
+      "required": ["key", "label"],
+      "additionalProperties": false
+    },
+    "ArrangeArrow": {
+      "description": "Nhãn của một mũi tên (row, cycle). App luôn vẽ mũi tên giữa hai ô liền nhau (cycle: cả ô cuối → ô đầu); arrows[] chỉ ghi mũi tên có nhãn. from, to là hai ô liền nhau theo slots[]",
+      "type": "object",
+      "properties": {
+        "from": { "$ref": "#/$defs/Key" },
+        "to": { "$ref": "#/$defs/Key" },
+        "label": { "$ref": "#/$defs/Spoken" }
+      },
+      "required": ["from", "to", "label"],
+      "additionalProperties": false
+    },
+    "ArrangeTick": {
+      "description": "Mốc số đo dưới một ô của trục (axis, Discoverer bậc 3)",
+      "type": "object",
+      "properties": {
+        "slot": { "$ref": "#/$defs/Key" },
+        "label": { "$ref": "#/$defs/Spoken" }
+      },
+      "required": ["slot", "label"],
+      "additionalProperties": false
+    },
+    "ArrangeAxis": {
+      "description": "Riêng layout axis: chữ hai đầu trục và mốc tuỳ chọn",
+      "type": "object",
+      "properties": {
+        "ends": {
+          "type": "object",
+          "properties": {
+            "low": { "$ref": "#/$defs/Spoken" },
+            "high": { "$ref": "#/$defs/Spoken" }
+          },
+          "required": ["low", "high"],
+          "additionalProperties": false
+        },
+        "ticks": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/ArrangeTick" },
+          "minItems": 1
+        }
+      },
+      "required": ["ends"],
+      "additionalProperties": false
     }
   }
 }

@@ -49,7 +49,7 @@ function checkUniqueIds(docs, report) {
 
 // Every `key` that names something (an object's `key` field) is unique in its file: in a
 // lesson that includes child keys (options, groups, items, bank, bars), as in the contract
-// ("duy nhất trong bài") and the SK-002 template (q5_egg, tray_egg); in a topic, misconceptions.
+// ("duy nhất trong bài") and the SK-002 template (q5_egg); in a topic, misconceptions.
 // References by key (term_keys, answers, group, messages.missing) are checked elsewhere.
 function checkKeyLists(doc, report) {
   const scope = doc.kind === "lesson" ? "trong bài" : "trong chủ đề";
@@ -95,6 +95,7 @@ function checkLesson({ file, data }, topics, report) {
     if (item.format === "fill_blank_bank") checkFillBlank(item, pointer, file, report);
     if (item.format === "order_sequence") checkOrderSequence(item, pointer, file, report);
     if (item.format === "picture_bar_chart") checkBarChart(item, pointer, file, report);
+    if (item.format === "arrange_board") checkArrangeBoard(item, pointer, file, report);
     checkFeedback(item, pointer, file, report);
   }
 
@@ -105,8 +106,9 @@ function checkLesson({ file, data }, topics, report) {
     });
   });
 
-  if (data.play.type === "build_tray") checkBuildTray(data.play, "/play", file, report);
-  if (data.play.type === "sort_into_groups") checkSortIntoGroups(data.play, "/play", file, report);
+  // SK-078: play is optional (no Chơi step = no key); build_tray is gone from the schema.
+  if (data.play?.type === "sort_into_groups") checkSortIntoGroups(data.play, "/play", file, report);
+  if (data.play?.type === "arrange_board") checkArrangeBoard(data.play, "/play", file, report);
 }
 
 function blanks(text) {
@@ -199,34 +201,6 @@ function checkBarChart(item, pointer, file, report) {
   }
 }
 
-// SK-072: capacity vs required groups and a missing message per required group only matter for
-// all_required_and_no_limit. fill_no_limit (Explorer) never says missing.*; if the lesson still has
-// messages.missing, its keys must still name required groups (content-cli warns tray_message_unused).
-function checkBuildTray(block, pointer, file, report) {
-  const groups = new Map(block.groups.map((group) => [group.key, group]));
-  const required = block.groups.filter((group) => group.role === "required");
-  const everyGroup = block.success_when === "all_required_and_no_limit";
-  if (required.length === 0) report(file, `${pointer}/groups`, 'cần ít nhất một nhóm role "required"');
-  if (everyGroup && block.capacity < required.length) {
-    report(file, `${pointer}/capacity`, `capacity ${block.capacity} nhỏ hơn số nhóm required (${required.length}), mâm không bao giờ đạt`);
-  }
-  block.items.forEach((item, index) => {
-    if (!groups.has(item.group)) report(file, `${pointer}/items/${index}/group`, `không có nhóm nào có key "${item.group}"`);
-  });
-  const missing = block.messages.missing ?? {};
-  for (const key of Object.keys(missing)) {
-    if (groups.get(key)?.role !== "required") {
-      report(file, join(`${pointer}/messages/missing`, key), `"${key}" không phải key của một nhóm role "required"`);
-    }
-  }
-  if (!everyGroup) return;
-  for (const group of required) {
-    if (!(group.key in missing)) {
-      report(file, `${pointer}/messages/missing`, `thiếu lời nhắc cho nhóm required "${group.key}"`);
-    }
-  }
-}
-
 // SK-071 (decision 14): keys are unique (the lesson-wide key check), every card names a basket of
 // the block, and every basket gets at least one card (else the child sees a basket nothing fits).
 function checkSortIntoGroups(block, pointer, file, report) {
@@ -237,6 +211,56 @@ function checkSortIntoGroups(block, pointer, file, report) {
   block.groups.forEach((group, index) => {
     if (!block.items.some((item) => item.group === group.key)) report(file, `${pointer}/groups/${index}`, `giỏ "${group.key}" không có thẻ nào`);
   });
+}
+
+// SK-080: arrange_board (Chơi block and quiz item). Scored like order_sequence: one right card per
+// slot, so there are as many cards as slots and every card is the answer of exactly one slot. Fixed
+// slots (landmarks) are slots of the board, and at least one slot is left to fill. cycle needs a
+// fixed slot (decision 7: no "any rotation is right" rule). axis only on axis; arrows only on row and
+// cycle, and an arrow joins two slots next to each other (cycle: also last -> first); a background
+// only on stack and cycle. Messages start with the code (cycle_needs_fixed) so content-cli shows it.
+function checkArrangeBoard(board, pointer, file, report) {
+  const slotKeys = board.slots.map((slot) => slot.key);
+  const cardKeys = new Set(board.cards.map((card) => card.key));
+  const answered = new Map();
+  board.slots.forEach((slot, i) => {
+    if (!cardKeys.has(slot.answer)) report(file, `${pointer}/slots/${i}/answer`, `arrange_answer_unknown: ô "${slot.key}" có answer "${slot.answer}" nhưng không có thẻ nào key đó trong cards`);
+    else if (answered.has(slot.answer)) report(file, `${pointer}/slots/${i}/answer`, `arrange_answer_twice: thẻ "${slot.answer}" đã là đáp án của ô "${answered.get(slot.answer)}"; mỗi thẻ đúng một ô`);
+    else answered.set(slot.answer, slot.key);
+  });
+  // Same count + every answer a distinct card of cards = every card is the answer of one slot.
+  if (board.cards.length !== board.slots.length) {
+    report(file, `${pointer}/cards`, `arrange_card_slot_count: ${board.cards.length} thẻ cho ${board.slots.length} ô; số thẻ phải bằng số ô (mỗi thẻ là đáp án của đúng một ô, thẻ của ô mốc cũng nằm trong cards)`);
+  }
+  const fixed = board.fixed ?? [];
+  fixed.forEach((key, i) => {
+    if (!slotKeys.includes(key)) report(file, `${pointer}/fixed/${i}`, `arrange_fixed_unknown: không có ô nào key "${key}" trong slots`);
+  });
+  if (fixed.length > 0 && fixed.length >= board.slots.length) report(file, `${pointer}/fixed`, "arrange_all_fixed: mọi ô đều là ô mốc, bé không còn ô nào để đặt");
+  if (board.layout === "cycle" && fixed.length === 0) report(file, `${pointer}/layout`, "cycle_needs_fixed: layout cycle cần ít nhất một ô mốc (fixed), để vòng có điểm bắt đầu (SK-080 quyết định 7)");
+  if (board.axis !== undefined && board.layout !== "axis") report(file, `${pointer}/axis`, `arrange_field_layout: axis chỉ dùng với layout axis, đang là ${board.layout}`);
+  (board.axis?.ticks ?? []).forEach((tick, i) => {
+    if (!slotKeys.includes(tick.slot)) report(file, `${pointer}/axis/ticks/${i}/slot`, `arrange_tick_unknown: không có ô nào key "${tick.slot}" trong slots`);
+  });
+  if (board.arrows !== undefined && board.layout !== "row" && board.layout !== "cycle") report(file, `${pointer}/arrows`, `arrange_field_layout: arrows chỉ dùng với layout row, cycle, đang là ${board.layout}`);
+  else {
+    const n = slotKeys.length;
+    const seen = new Set();
+    (board.arrows ?? []).forEach((arrow, i) => {
+      const from = slotKeys.indexOf(arrow.from);
+      const to = slotKeys.indexOf(arrow.to);
+      if (from < 0 || to < 0) {
+        report(file, `${pointer}/arrows/${i}`, `arrange_arrow_unknown: mũi tên ${arrow.from} → ${arrow.to} nối ô không có trong slots`);
+        return;
+      }
+      const next = to === from + 1 || (board.layout === "cycle" && from === n - 1 && to === 0);
+      if (!next) report(file, `${pointer}/arrows/${i}`, `arrange_arrow_not_next: mũi tên ${arrow.from} → ${arrow.to} phải nối một ô với ô ngay sau nó theo thứ tự slots${board.layout === "cycle" ? " (vòng: ô cuối → ô đầu cũng được)" : ""}`);
+      const id = `${arrow.from}>${arrow.to}`;
+      if (seen.has(id)) report(file, `${pointer}/arrows/${i}`, `arrange_arrow_twice: mũi tên ${arrow.from} → ${arrow.to} viết hai lần`);
+      seen.add(id);
+    });
+  }
+  if (board.background_image !== undefined && board.layout !== "stack" && board.layout !== "cycle") report(file, `${pointer}/background_image`, `arrange_field_layout: background_image chỉ dùng với layout stack, cycle, đang là ${board.layout}`);
 }
 
 function isObject(value) {

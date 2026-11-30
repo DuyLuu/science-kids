@@ -1,7 +1,8 @@
 // `validate` / `import` on markdown: the three steps of SK-027, per topic folder.
 //   1. markdown (syntax.ts + convert.ts, ids across the content root): codes md_*;
 //   2. packages/content-schema on the JSON in memory: code `schema`;
-//   3. authoring rules of the age group (validate/age-rules.ts, SK-026): codes age_*.
+//   3. authoring rules of the age group (validate/age-rules.ts, SK-026): codes age_*;
+//      then the topic-level rules of SK-081 (validate/topic-route.ts, ## Lộ trình): warnings topic_*.
 // A topic with errors in one step does not run the next, except md_id_missing: validate then
 // uses placeholder ids in memory so the editor sees every content problem at once.
 // Every issue points at a line of a .md file. Pure apart from reading files.
@@ -10,9 +11,10 @@ import path from "node:path";
 import { validateDocuments } from "@science-kids/content-schema/validate";
 import { loadRules, type Rules } from "../build/rules.ts";
 import { displayPointer, parsePointer } from "../json-pointer.ts";
-import { checkAgeRules, type AgeDoc } from "../validate/age-rules.ts";
+import { checkAgeRules, reuseLookupOf, reusableRefs, type AgeDoc, type ReuseLookup } from "../validate/age-rules.ts";
+import { checkTopicRoute, realFormat, realPlayForm, TOPIC_CODES, type RouteLesson, type TopicRules, type TopicSummary } from "../validate/topic-route.ts";
 import { convertLesson, convertTopic, type Converted } from "./convert.ts";
-import { contentRootFor, discover, isArchived, readParsed, scanRoot, type IdOccurrence } from "./files.ts";
+import { contentRootFor, discover, isArchived, lessonFilesOf, readParsed, scanRoot, type IdOccurrence, type RootIndex } from "./files.ts";
 import { parentPointer } from "./locator.ts";
 import { MD_CODES, NEEDS_CHECK, type MdIssue } from "./source.ts";
 import type { ParsedMd } from "./syntax.ts";
@@ -27,13 +29,15 @@ export type MdCheckOptions = {
   display: (file: string) => string;
   /** How the `ids` command is spelt for this user (for the md_id_missing hint). */
   idsCommand: (file: string) => string;
+  /** SK-081: false = no topic-level rule (validate --topic-rules=off). Default on. */
+  topicRules?: boolean;
 };
 
 export type TopicResult = { dir: string; topic: Converted; lessons: Converted[]; errors: number; stepReached: 1 | 2 | 3 };
 
 export type MdReport =
   | { ok: false; exit: 1 | 2; messages: string[] }
-  | { ok: true; root: string; topics: TopicResult[]; issues: MdIssue[]; files: number; rulesDisplay: string };
+  | { ok: true; root: string; topics: TopicResult[]; issues: MdIssue[]; files: number; rulesDisplay: string; topicSummaries: TopicSummary[]; topicSkipped: string[] };
 
 const isError = (issue: MdIssue) => issue.severity === "error";
 
@@ -80,10 +84,20 @@ export function checkMarkdown(options: MdCheckOptions): MdReport {
     }
   }
 
+  // Pictures of other lessons for image_reuse_target_missing: the lessons of this call, else read
+  // from the content root (a topic folder alone still checks briefs that point to other topics).
+  const ageDocOf = (conv: Converted): AgeDoc => ({ display: conv.doc.display, data: conv.data as AgeDoc["data"], notes: noteLines(conv.doc), ...(conv.legacyPlay ? { legacyPlay: conv.legacyPlay } : {}) });
+  // A file with markdown errors may have lost pictures: it answers through the root (undefined there too).
+  const clean = allConverted.filter((conv) => conv.data.kind === "topic" || ![...conv.doc.issues, ...conv.issues].some(isError));
+  const reuseLookup = reuseLookupOf(clean.map(ageDocOf), rootReuseLookup(index, options.display));
+
   // Steps 2 and 3, per topic.
   let rules: Rules | undefined;
   const rulesDisplay = options.display(path.resolve(options.rulesFile));
   const topics: TopicResult[] = [];
+  const topicSummaries: TopicSummary[] = [];
+  /** _topic.md of topics whose topic-level rules did not run because the call had only some lessons. */
+  const topicSkipped: string[] = [];
   for (const { entry, topic, lessons } of converted) {
     const docs = [topic, ...lessons];
     const files = new Set([...docs.map((conv) => conv.doc.display), ...entry.input.misnamed.map(options.display)]);
@@ -109,10 +123,18 @@ export function checkMarkdown(options: MdCheckOptions): MdReport {
       }
       rules = loaded.rules;
     }
-    const ageDocs: AgeDoc[] = docs.map((conv) => ({ display: conv.doc.display, data: conv.data as AgeDoc["data"], notes: noteLines(conv.doc) }));
-    for (const issue of checkAgeRules(ageDocs, rules, { minAppVersion: options.minAppVersion, mode: "validate", rulesDisplay })) {
+    const ageDocs: AgeDoc[] = docs.map(ageDocOf);
+    for (const issue of checkAgeRules(ageDocs, rules, { minAppVersion: options.minAppVersion, mode: "validate", rulesDisplay, reuseLookup })) {
       const conv = docs.find((doc) => doc.doc.display === issue.file)!;
       issues.push({ file: issue.file, line: conv.loc.line(issue.pointer), pointer: issue.pointer, code: issue.code, severity: issue.severity, message: mdWords(issue.message) });
+    }
+    // Topic-level rules need every lesson of the topic: a call on single lesson files skips them.
+    if (options.topicRules !== false) {
+      if (lessonFilesOf(entry.input.dir).lessons.length === entry.input.lessons.length) {
+        const checked = checkTopicRoute(routeTopic(topic, lessons, rules), topicRulesOf(rules, String(topic.data.age_group)));
+        for (const issue of checked.issues) issues.push({ file: issue.file, line: issue.line, pointer: "", code: issue.code, severity: TOPIC_CODES[issue.code], message: issue.message });
+        topicSummaries.push(checked.summary);
+      } else topicSkipped.push(topic.doc.display);
     }
     result.errors = mine().length;
   }
@@ -125,7 +147,69 @@ export function checkMarkdown(options: MdCheckOptions): MdReport {
     }
   }
   issues.sort((a, b) => Number(isError(b)) - Number(isError(a)) || (order.get(a.file) ?? 0) - (order.get(b.file) ?? 0) || a.line - b.line);
-  return { ok: true, root, topics, issues, files: callFiles.length + parsed.reduce((n, entry) => n + entry.input.misnamed.length, 0), rulesDisplay };
+  return { ok: true, root, topics, issues, files: callFiles.length + parsed.reduce((n, entry) => n + entry.input.misnamed.length, 0), rulesDisplay, topicSummaries, topicSkipped };
+}
+
+/** rules.<group>.topic (SK-081), undefined when the group has none. */
+function topicRulesOf(rules: Rules, group: string): TopicRules | undefined {
+  if (!Object.hasOwn(rules, group)) return undefined;
+  return rules[group as keyof Rules]?.topic as TopicRules | undefined;
+}
+
+/** What topic-route.ts needs of a topic that passed steps 1–3. */
+function routeTopic(topic: Converted, lessons: Converted[], rules: Rules): Parameters<typeof checkTopicRoute>[0] {
+  const group = String(topic.data.age_group);
+  const playMode = Object.hasOwn(rules, group) ? (rules[group as keyof Rules]?.play_mode as string | undefined) : undefined;
+  const topicArchived = isArchived(topic.doc);
+  const routeLessons: RouteLesson[] = lessons.map((conv) => {
+    const data = conv.data as { play?: { type?: unknown; layout?: unknown }; quiz?: { format?: unknown; layout?: unknown }[]; warmup?: { format?: unknown; layout?: unknown }[]; thinking_tool?: unknown };
+    return {
+      key: path.basename(conv.doc.path).replace(/\.md$/, ""),
+      archived: topicArchived || isArchived(conv.doc),
+      play: realPlayForm(data.play, conv.legacyPlay !== undefined, playMode),
+      ...(conv.legacyPlay ? { playNote: `khay cũ ${conv.legacyPlay.type}` } : {}),
+      quiz: (data.quiz ?? []).map(realFormat),
+      warmup: (data.warmup ?? []).map(realFormat),
+      display: conv.doc.display,
+      warmupLine: conv.loc.line("/warmup"),
+      ...(typeof data.thinking_tool === "string" ? { thinkingTool: data.thinking_tool } : {}),
+    };
+  });
+  return {
+    display: topic.doc.display,
+    slug: String(topic.data.slug),
+    group,
+    archived: topicArchived,
+    ...(playMode ? { playMode } : {}),
+    route: topic.doc.sections.find((section) => section.spec.kind === "route"),
+    lessons: routeLessons,
+  };
+}
+
+/**
+ * ReuseLookup for lessons outside the call: converts the lesson file (and its _topic.md) found under
+ * the content root, once per file. A file that does not convert cleanly answers undefined (its own
+ * validate reports it; nothing is said about briefs pointing to it).
+ */
+function rootReuseLookup(index: RootIndex, display: (file: string) => string): ReuseLookup {
+  const topics = new Map<string, Converted>();
+  const cache = new Map<string, ReturnType<ReuseLookup>>();
+  return (place) => {
+    const found = index.lessonFile(place.topic, place.slug, place.order);
+    if (found === "missing") return "missing";
+    if (cache.has(found.file)) return cache.get(found.file);
+    let answer: ReturnType<ReuseLookup>;
+    try {
+      let topic = topics.get(found.topicFile);
+      if (!topic) topics.set(found.topicFile, (topic = convertTopic(readParsed(found.topicFile, display), index.lookup)));
+      const lesson = topic.topicRef ? convertLesson(readParsed(found.file, display), topic.topicRef, index.lookup) : undefined;
+      answer = lesson && ![...lesson.doc.issues, ...lesson.issues].some(isError) ? { refs: reusableRefs({ display: lesson.doc.display, data: lesson.data as AgeDoc["data"], ...(lesson.legacyPlay ? { legacyPlay: lesson.legacyPlay } : {}) }) } : undefined;
+    } catch {
+      answer = undefined;
+    }
+    cache.set(found.file, answer);
+    return answer;
+  };
 }
 
 /** `>` lines of a file (text after ">"), with their line number: age rules read a few of them (SK-069). */
@@ -310,7 +394,6 @@ export function schemaMessage(conv: Converted, pointer: string, raw: string): { 
     if (loc.has(pointer) && loc.nearest(pointer) === pointer && pointer !== block.pointer) {
       return { line, message: `${missingWhat(loc.name(pointer) ?? relative, inRecall)} đang trống` };
     }
-    if (lastToken === "play") return { line, message: "## Chơi cần đúng một ### (block chơi)" };
     return { line, message: `${label} thiếu ${missingWhat(relative, inRecall)}` };
   }
 

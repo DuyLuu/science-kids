@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // content-cli: Science Kids content pipeline (MVP). Commands: validate, import, ids (markdown),
-// tts, build, images (search, fetch: SK-033), ui-voice build (SK-059), fetch-model. Exit 0 = ok, 1 = content or runtime error, 2 = wrong usage.
+// tts, build, images (search, fetch: SK-033), ui-voice build (SK-059), quiz audit (SK-082), fetch-model. Exit 0 = ok, 1 = content or runtime error, 2 = wrong usage.
 // validate, import and ids never load a module of src/tts (no model, no Python, no network).
 
 // .ts runs through Node's type stripping (no build step): needs ^22.18 or >= 23.6.
@@ -28,6 +28,7 @@ const DEFAULT_MIN_APP_VERSION = "0.1.0";
 
 const MD_USAGE = `Cách dùng (markdown, SK-027):
   node src/cli.ts validate <thư mục hoặc file .md>... [--content-root <thư mục>] [--rules <file>] [--min-app-version <x.y.z>] [--key-points]
+                           [--topic-rules=on|off] [--topic-summary]
   node src/cli.ts import <thư mục hoặc file .md>... [--out <thư mục>] [--content-root <thư mục>] [--rules <file>] [--min-app-version <x.y.z>]
   node src/cli.ts ids <thư mục hoặc file .md>... [--content-root <thư mục>]
   Từ gốc repo: npm --prefix tools/content-cli run validate -- content/discoverer/an-uong-lanh-manh
@@ -40,6 +41,9 @@ validate: đọc bài markdown (thư mục: mọi thư mục chủ đề có _to
 import: như validate; không có lỗi thì ghi JSON schema v1 vào --out (mặc định content/.build/json),
      <age_group>/<topic_slug>/topic.json và <nn>-<slug>.json; thư mục của mỗi chủ đề bị thay cả. Có lỗi thì không ghi gì.
   --key-points          (SK-069) in thêm bảng ghép ý chính → ô Học của mỗi bài, như app ghép ảnh thẻ Tổng kết
+  --topic-rules=off     (SK-081) tắt luật cấp chủ đề (## Lộ trình của _topic.md, mã topic_* và warmup_same_format)
+  --topic-summary       (SK-081) in thêm tóm tắt lộ trình mỗi chủ đề: dạng Chơi, đường bậc, dãy Quiz trùng, số cảnh báo
+                        (luật cấp chủ đề chỉ chạy khi lần gọi có đủ mọi bài của chủ đề)
 ids: điền UUID vào các dòng "id:" còn trống (frontmatter và ngay dưới ###); không đụng id đã có.
   --content-root <dir>  gốc nội dung để kiểm id trùng và tìm prerequisites, recall_from.lesson; mặc định content/
                         (bản chép ngoài content/: thư mục trên <age_group>/ của chủ đề)`;
@@ -99,6 +103,22 @@ build: đọc content/ui-voice/strings.json (key = key của Localizable.xcstrin
   --cache <thư mục>    cache clip, mặc định content/.audio
   --no-self-check      vi: không chạy bước tự kiểm (evaluate.py) trên clip mới`;
 
+const QUIZ_USAGE = `Cách dùng (rà quiz, SK-082):
+  node src/cli.ts quiz audit <thư mục chủ đề>... [--content-root <thư mục>] [--rules <file>] [--out <thư mục>] [--force]
+  node src/cli.ts quiz audit --all [--content-root <thư mục>] [--rules <file>] [--out <thư mục>] [--force]
+  Từ gốc repo: npm --prefix tools/content-cli run quiz -- audit content/explorer/goi-ten-va-nhom-dong-vat
+
+audit: đọc markdown các chủ đề (không gọi mạng, không cần ảnh, không ghi gì vào content/), ghép mỗi câu Khởi động,
+     Chơi, Quiz với ý chính (bộ tách từ của SK-069, ngưỡng 2 từ chung; dưới ngưỡng hoặc hoà điểm là [?]), chấm từ core
+     (được kiểm, được ôn), dãy format, dạng Chơi, Khởi động một dạng, bậc. Ghi <out>/quiz-<slug>.md (bảng (a)–(e) và mục
+     trống "## Kết luận (content-editor)") và quiz-<slug>.json; --all thêm quiz-summary.md (một dòng mỗi chủ đề,
+     chủ đề lưu kho ở bảng riêng). File .md đã có chữ trong mục Kết luận (summary: "## Thứ tự sửa (PM)") không bị ghi đè.
+  --all                quét mọi thư mục có _topic.md dưới --content-root
+  --content-root <dir> gốc nội dung cho --all, mặc định content/
+  --rules <file>       đọc <nhóm>.authoring.quiz_formats, mặc định content/rules.json (chỉ đọc)
+  --out <thư mục>      nơi ghi, mặc định docs/audit/
+  --force              ghi đè cả file .md đã có kết luận`;
+
 function usage(defaults: { DEFAULT_DTYPE: string; DEFAULT_VOICE: string; DEFAULT_VI_VOICE: string }) {
   const { DEFAULT_DTYPE, DEFAULT_VOICE, DEFAULT_VI_VOICE } = defaults;
   return `Cách dùng:
@@ -110,6 +130,7 @@ function usage(defaults: { DEFAULT_DTYPE: string; DEFAULT_VOICE: string; DEFAULT
   node src/cli.ts validate <topic.json> <lesson.json>... [--rules <file>] [--min-app-version <x.y.z>]
   node src/cli.ts images search|fetch …                             (ảnh, xem dưới)
   node src/cli.ts ui-voice build [tuỳ chọn]                        (chữ giao diện có giọng, xem dưới)
+  node src/cli.ts quiz audit <thư mục chủ đề>... | --all           (rà quiz, xem dưới)
   node src/cli.ts fetch-model [--dtype fp32|fp16|q8]
 
 ${MD_USAGE}
@@ -117,6 +138,8 @@ ${MD_USAGE}
 ${IMAGES_USAGE}
 
 ${UI_VOICE_USAGE}
+
+${QUIZ_USAGE}
 
 tts: sinh clip cho mọi chuỗi Spoken (en hoặc vi) của các file topic/lesson, ghi bản sao có
      audio.<lang> (sha256 của file m4a) vào --out. Bài lẻ thì đưa kèm topic.json của chủ đề.
@@ -450,7 +473,9 @@ async function main(): Promise<number> {
           "min-app-version": { type: "string", default: DEFAULT_MIN_APP_VERSION },
           "content-root": { type: "string" },
           ...(command === "import" ? { out: { type: "string" as const } } : {}),
-          ...(command === "validate" ? { "key-points": { type: "boolean" as const, default: false } } : {}),
+          ...(command === "validate"
+            ? { "key-points": { type: "boolean" as const, default: false }, "topic-rules": { type: "string" as const, default: "on" }, "topic-summary": { type: "boolean" as const, default: false } }
+            : {}),
           help: { type: "boolean", short: "h", default: false },
         },
       });
@@ -514,7 +539,14 @@ async function main(): Promise<number> {
       cwd: userCwd,
       display: shown,
     };
-    if (command === "validate") return markdownCommand.runMarkdownValidate({ ...options, keyPoints: (values as { "key-points"?: boolean })["key-points"] === true });
+    if (command === "validate") {
+      const flags = values as { "key-points"?: boolean; "topic-rules"?: string; "topic-summary"?: boolean };
+      if (flags["topic-rules"] !== "on" && flags["topic-rules"] !== "off") {
+        console.error(`--topic-rules ${flags["topic-rules"]} không hợp lệ: on hoặc off (vd --topic-rules=off).`);
+        return 2;
+      }
+      return markdownCommand.runMarkdownValidate({ ...options, keyPoints: flags["key-points"] === true, topicRules: flags["topic-rules"] === "on", topicSummary: flags["topic-summary"] === true });
+    }
     if (command === "ids") return markdownCommand.runIds(options);
     const out = (values as { out?: string }).out;
     return markdownCommand.runImport({ ...options, out: out ? fromUser(out) : markdownCommand.DEFAULT_JSON_DIR });
@@ -572,6 +604,59 @@ async function main(): Promise<number> {
       reviewDir: values["review-dir"] ? fromUser(values["review-dir"]) : uiVoice.DEFAULT_UI_VOICE_REVIEW_DIR,
       selfCheck: values["self-check"],
       display: shown,
+    });
+  }
+  if (command === "quiz") {
+    const [sub, ...args] = rest;
+    if (!sub || sub === "-h" || sub === "--help" || sub === "help") {
+      console.log(QUIZ_USAGE);
+      return sub ? 0 : 2;
+    }
+    if (sub !== "audit") {
+      console.error(`quiz ${sub}: lệnh lạ (audit; plan, check, report thuộc SK-083).\n\n${QUIZ_USAGE}`);
+      return 2;
+    }
+    let parsed;
+    try {
+      parsed = parseArgs({
+        args,
+        allowPositionals: true,
+        options: {
+          all: { type: "boolean", default: false },
+          "content-root": { type: "string" },
+          rules: { type: "string" },
+          out: { type: "string" },
+          force: { type: "boolean", default: false },
+          help: { type: "boolean", short: "h", default: false },
+        },
+      });
+    } catch (error) {
+      console.error(`${(error as Error).message}\n\n${QUIZ_USAGE}`);
+      return 2;
+    }
+    const { values, positionals } = parsed;
+    if (values.help) {
+      console.log(QUIZ_USAGE);
+      return 0;
+    }
+    if (values.all === (positionals.length > 0)) {
+      console.error(`${values.all ? "--all không đi cùng thư mục chủ đề." : "Thiếu thư mục chủ đề (hoặc --all)."}\n\n${QUIZ_USAGE}`);
+      return 2;
+    }
+    if (positionals.some((target) => /\.[A-Za-z0-9]+$/.test(path.basename(target)))) {
+      console.error(`quiz audit đọc thư mục chủ đề, không đọc file: ${positionals.join(", ")}`);
+      return 2;
+    }
+    const { runQuizAudit, DEFAULT_AUDIT_DIR, DEFAULT_AUDIT_CONTENT_ROOT } = await import("./quiz/command.ts");
+    return runQuizAudit({
+      inputs: positionals.map(fromUser),
+      all: values.all,
+      contentRoot: values["content-root"] ? fromUser(values["content-root"]) : DEFAULT_AUDIT_CONTENT_ROOT,
+      rulesFile: values.rules ? fromUser(values.rules) : DEFAULT_RULES_FILE,
+      out: values.out ? fromUser(values.out) : DEFAULT_AUDIT_DIR,
+      force: values.force,
+      display: shown,
+      command: ["quiz audit", ...(values.all ? ["--all"] : positionals), ...(values.force ? ["--force"] : [])].join(" "),
     });
   }
   if (command === "fetch-model") {

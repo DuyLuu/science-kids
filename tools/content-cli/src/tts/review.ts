@@ -30,8 +30,9 @@ type Quiz = { format?: string; speaker?: string; misconception_id?: string; inst
 /**
  * The 10 sentences (SK-014): lesson title, objective, a key point, the fill-in sentence of the
  * first warmup and the first quiz fill_blank_bank (blank), the true_false statement said by a
- * character, a hint, an explanation_correct, a tray message, and the short challenge label.
- * Rules are generic (first match), so other lessons get a comparable pack.
+ * character, a hint, an explanation_correct, a Chơi message, and the short challenge label.
+ * Rules are generic (first match), so other lessons get a comparable pack. SK-078: a lesson with no
+ * Chơi (no `play`) has 9 sentences.
  */
 export function reviewPointers(lesson: Record<string, unknown>): { role: string; pointer: string }[] {
   const warmup = (lesson.warmup as Quiz[] | undefined) ?? [];
@@ -53,7 +54,7 @@ export function reviewPointers(lesson: Record<string, unknown>): { role: string;
     { role: `lời ${speaker === -1 ? "nhân vật" : capitalize(String(quiz[speaker]!.speaker))} q${speaker + 1}`, pointer: speaker === -1 ? null : `/quiz/${speaker}/statement` },
     { role: `hint q${(quizBlank === -1 ? 0 : quizBlank) + 1}`, pointer: `/quiz/${quizBlank === -1 ? 0 : quizBlank}/hint` },
     { role: "explanation_correct q1", pointer: "/quiz/0/explanation_correct" },
-    { role: "lời nhắn mâm cơm", pointer: getAt(lesson, "/play/messages/balanced") ? "/play/messages/balanced" : "/play/prompt" },
+    { role: "lời nhắn màn Chơi", pointer: getAt(lesson, "/play/messages/done") ? "/play/messages/done" : "/play/prompt" },
     { role: `nhãn thử thách q${challenge + 1}`, pointer: challenge === -1 ? null : `/quiz/${challenge}/instruction` },
   ];
   return picks.filter((pick): pick is { role: string; pointer: string } => pick.pointer !== null && getAt(lesson, pick.pointer) !== undefined);

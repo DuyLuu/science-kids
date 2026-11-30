@@ -234,58 +234,16 @@
       ]
     },
     {
-      "file": "test/fixtures/age-rules/invalid/explorer-tray-required-rule.json",
-      "description": "Explorer build_tray dùng all_required_and_no_limit (có full, missing như Discoverer)",
-      "group": "explorer",
+      "file": "test/fixtures/age-rules/invalid/scientist-play-sort-into-groups.json",
+      "description": "Scientist có Chơi sort_into_groups (play_types của Scientist rỗng từ SK-078)",
+      "group": "scientist",
       "context": [
-        "test/fixtures/age-rules/valid/explorer/fixture-explorer/topic.json"
+        "test/fixtures/age-rules/valid/scientist/fixture-scientist/topic.json"
       ],
       "errors": [
         {
-          "pointer": "/play/success_when",
-          "code": "explorer_tray_rule"
-        }
-      ]
-    },
-    {
-      "file": "test/fixtures/age-rules/invalid/discoverer-tray-fill-rule.json",
-      "description": "Discoverer build_tray dùng fill_no_limit (bỏ full, missing)",
-      "group": "discoverer",
-      "context": [
-        "../../packages/content-schema/fixtures/valid/discoverer/an-uong-lanh-manh/topic.json"
-      ],
-      "errors": [
-        {
-          "pointer": "/play/success_when",
-          "code": "tray_rule_age"
-        }
-      ]
-    },
-    {
-      "file": "test/fixtures/age-rules/invalid/explorer-tray-unreachable.json",
-      "description": "Explorer khay capacity 3 mà chỉ 2 món không thuộc nhóm limit (thêm 1 món đúng, 1 nhóm limit và 1 món bẫy)",
-      "group": "explorer",
-      "context": [
-        "test/fixtures/age-rules/valid/explorer/fixture-explorer/topic.json"
-      ],
-      "errors": [
-        {
-          "pointer": "/play/capacity",
-          "code": "tray_unreachable"
-        }
-      ]
-    },
-    {
-      "file": "test/fixtures/age-rules/invalid/discoverer-tray-required-group-empty.json",
-      "description": "Discoverer all_required_and_no_limit: nhóm required tray_veg không còn món nào (vẫn đủ 4 món không limit)",
-      "group": "discoverer",
-      "context": [
-        "../../packages/content-schema/fixtures/valid/discoverer/an-uong-lanh-manh/topic.json"
-      ],
-      "errors": [
-        {
-          "pointer": "/play/groups/1",
-          "code": "tray_unreachable"
+          "pointer": "/play/type",
+          "code": "play_type_not_allowed"
         }
       ]
     },

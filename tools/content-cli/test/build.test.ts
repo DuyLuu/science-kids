@@ -6,7 +6,7 @@ import { tmpdir } from "node:os";
 import path from "node:path";
 import { after, before, describe, mock, test } from "node:test";
 import sharp from "sharp";
-import { listFiles, outDirProblem } from "../src/build/command.ts";
+import { listFiles, outDirProblem, PACK_MIN_APP_VERSION } from "../src/build/command.ts";
 import { CACHE_FORMAT } from "../src/cache.ts";
 import { ImageCache } from "../src/images/cache.ts";
 import { runImagesFetch } from "../src/images/fetch.ts";
@@ -24,11 +24,53 @@ const runCli = (...args: string[]) =>
   spawnSync(process.execPath, [cli, "build", ...args, ...(args.includes("--images") ? [] : ["--images", NO_IMAGES, "--image-cache", NO_IMAGES])], { encoding: "utf8" });
 const readJsonFile = (file: string) => JSON.parse(readFileSync(file, "utf8"));
 
+/** SK-078: the former tray of lesson 1 (content-schema keeps it as data since the sample lost its Chơi). */
+const LEGACY_TRAY: Record<string, any> = readJson(path.resolve(CLI_ROOT, "../../packages/content-schema/scripts/legacy-build-tray.json"));
+
+/**
+ * SK-078: lesson 1 with a Chơi step again, as sort_into_groups built from its former tray (same
+ * `tray` block key and tray_* item keys, so selection keys like tray.tray_rice keep their place:
+ * /play/items/0 = tray_rice, /play/items/1 = tray_bread). Baskets: the learn pictures with their own
+ * alt (sort_image_reused compares alt.en); cards: the required items with a feedback. Discoverer has
+ * no Chơi type, so builds of it pass a rules copy (rulesWithSort).
+ */
+function withSortPlay(lesson: Record<string, any>) {
+  const tray = structuredClone(LEGACY_TRAY);
+  const learn = lesson.learn.find((block: { type: string }) => block.type === "explore_groups");
+  const pictureOf: Record<string, string> = { tray_carb: "explore_carb", tray_protein: "explore_protein", tray_veg: "explore_vit" };
+  const required = tray.groups.filter((group: { role: string }) => group.role === "required");
+  const play = {
+    id: tray.id, key: tray.key, type: "sort_into_groups", version: 1, prompt: tray.prompt,
+    groups: required.map((group: any) => {
+      const image = structuredClone(learn.groups.find((entry: any) => entry.key === pictureOf[group.key]).image);
+      image.alt = { en: `Basket picture of ${group.key}`, vi: `Ảnh giỏ ${group.key}` };
+      return { key: group.key, label: group.label, color: group.color, image };
+    }),
+    items: tray.items.filter((item: any) => required.some((group: any) => group.key === item.group)).map((item: any) => ({ ...item, feedback: structuredClone(lesson.quiz[0].hint) })),
+    messages: { start: tray.messages.start, done: tray.messages.balanced },
+  };
+  const entries = Object.entries(lesson).filter(([key]) => key !== "play");
+  for (const key of Object.keys(lesson)) delete lesson[key];
+  for (const [key, value] of entries) {
+    lesson[key] = value;
+    if (key === "learn") lesson.play = play;
+  }
+}
+/** content/rules.json with sort_into_groups allowed at Discoverer (for withSortPlay), written into `dir`. */
+function rulesWithSort(dir: string): string {
+  const file = path.join(dir, "rules-sort.json");
+  const rules = readJsonFile(path.join(CLI_ROOT, "..", "..", "content", "rules.json"));
+  rules.discoverer.authoring.play_types = ["sort_into_groups"];
+  writeFileSync(file, JSON.stringify(rules));
+  return file;
+}
+
 /**
  * Fixture of SK-001 with audio.en on every Spoken, plus a fake clip cache (bytes are not real
  * m4a: build only copies and hashes them). Same layout as tts output: <dir>/<slug>/{topic,lesson}.json.
+ * `editLesson` changes the lesson before the clips are made (SK-078: withSortPlay).
  */
-function makeWorkspace(root: string) {
+function makeWorkspace(root: string, editLesson?: (lesson: Record<string, any>) => void) {
   const inDir = path.join(root, "in", "an-uong-lanh-manh");
   const cacheDir = path.join(root, "cache");
   mkdirSync(inDir, { recursive: true });
@@ -38,6 +80,7 @@ function makeWorkspace(root: string) {
   const files: string[] = [];
   for (const source of [TOPIC_FILE, LESSON_FILE]) {
     const doc = readJson(source);
+    if (doc.kind === "lesson") editLesson?.(doc);
     for (const { node } of collectSpoken(doc.kind, doc)) {
       let hash = hashOf.get(node.en);
       if (!hash) {
@@ -72,9 +115,9 @@ describe("build (cache giả, không cần model)", () => {
   test("gói đúng B4.3: manifest, pack.json, assets; sha256 và size khớp; không còn brief", () => {
     const run = build(outA());
     assert.equal(run.status, 0, run.stderr);
-    // 110 distinct EN strings in lesson 1 since SK-047 (15/11, q2 rewritten): 107 before.
-    assert.match(run.stdout, /Chủ đề: 1 · bài: 1 · asset: 110 \(audio en 110\)/);
-    assert.match(run.stdout, /Tổng dung lượng gói: .*112 file/);
+    // 110 distinct EN strings in lesson 1 since SK-047 (15/11, q2 rewritten): 107 before. SK-078: 92 (the tray is gone).
+    assert.match(run.stdout, /Chủ đề: 1 · bài: 1 · asset: 92 \(audio en 92\)/);
+    assert.match(run.stdout, /Tổng dung lượng gói: .*94 file/);
     const manifest = readJsonFile(path.join(outA(), "catalog/v1/manifest.json"));
     assert.deepEqual(Object.keys(manifest), ["schema_version", "generated_at", "content_version", "topics", "rules", "assets"]);
     assert.equal(manifest.schema_version, 1);
@@ -83,7 +126,8 @@ describe("build (cache giả, không cần model)", () => {
     assert.equal(manifest.topics.length, 1);
     assert.deepEqual(Object.keys(topic), ["id", "slug", "age_group", "order", "title", "is_free", "version", "path", "sha256", "size", "min_app_version"]);
     assert.equal(topic.path, `topics/${topic.id}/${topic.version}/pack.json`);
-    assert.equal(topic.min_app_version, "0.1.0");
+    // SK-078: PACK_MIN_APP_VERSION (play optional) is the floor; the default --min-app-version 0.1.0 is lower.
+    assert.equal(topic.min_app_version, "0.2.0");
     assert.deepEqual(manifest.rules, readJsonFile(path.join(CLI_ROOT, "../../content/rules.json")));
     for (const group of ["explorer", "discoverer", "scientist"]) assert.ok(manifest.rules[group].authoring, `rules.${group}.authoring (SK-026)`);
 
@@ -96,23 +140,28 @@ describe("build (cache giả, không cần model)", () => {
     assert.deepEqual(Object.keys(pack), ["schema_version", "topic_id", "version", "topic", "lessons"]);
     assert.equal(pack.version, topic.version);
     assert.equal(pack.lessons.length, 1);
-    // Only brief is gone: put it back from the input and topic + lesson equal the inputs.
+    // Only brief and the authoring-only legacy_tray_images (SK-078 T1) are gone: put them back from
+    // the input and topic + lesson equal the inputs.
     const at = (doc: Record<string, any>, pointer: string) => pointer.slice(1).split("/").reduce((node, token) => node[token], doc);
     const input = readJsonFile(ws.files[1]!);
     const images = locateCommon("lesson", input, "Image");
-    // 39 since SK-047 (15/11): the three q2 bank words got a picture.
-    assert.equal(images.length, 39);
+    // 39 since SK-047 (15/11): the three q2 bank words got a picture. SK-078: 31 (8 tray items gone).
+    assert.equal(images.length, 31);
     const restored = structuredClone(pack.lessons[0]);
     for (const pointer of images) {
       const { brief } = at(input, pointer);
       if (brief !== undefined) at(restored, pointer).brief = brief;
     }
-    assert.deepEqual(restored, input);
+    assert.equal("legacy_tray_images" in restored, false);
+    assert.equal(input.legacy_tray_images.length, 8);
+    assert.deepEqual({ ...restored, legacy_tray_images: input.legacy_tray_images }, input);
+    // SK-078: a lesson without Chơi has no `play` key in the pack (not null).
+    assert.equal("play" in pack.lessons[0], false);
     assert.equal(JSON.stringify(pack.topic), JSON.stringify(readJsonFile(ws.files[0]!)));
 
     const assetFiles = readdirSync(path.join(outA(), "assets")).sort();
-    assert.equal(assetFiles.length, 110);
-    assert.equal(manifest.assets.length, 110);
+    assert.equal(assetFiles.length, 92);
+    assert.equal(manifest.assets.length, 92);
     for (const asset of manifest.assets) {
       const bytes = readFileSync(path.join(outA(), asset.path));
       assert.equal(asset.path, `assets/${asset.sha256}.m4a`);
@@ -123,7 +172,7 @@ describe("build (cache giả, không cần model)", () => {
     }
     const used = new Set<string>();
     for (const doc of [pack.topic, ...pack.lessons]) for (const { node } of collectSpoken(doc.kind, doc)) used.add(node.audio!.en!);
-    assert.equal(used.size, 110);
+    assert.equal(used.size, 92);
     for (const hash of used) assert.ok(existsSync(path.join(outA(), "assets", `${hash}.m4a`)), hash);
   });
 
@@ -360,9 +409,10 @@ describe("build (cache giả, không cần model)", () => {
     });
     const run = runCli(...files, "--out", path.join(root, "pack-age-warning"), "--cache", ws.cacheDir);
     // The hint text changed, so its audio.en no longer matches a clip of that text; build only
-    // checks hashes, so it still builds. What matters: one age_words_en warning, exit 0.
+    // checks hashes, so it still builds. What matters: one warning, exit 0. SK-084: a hint is
+    // counted by hint_too_long (whole hint), no longer by age_words_en.
     assert.equal(run.status, 0, run.stderr);
-    assert.match(run.stdout, /lesson\.json \/quiz\/1\/hint\/en \[age_words_en\] cảnh báo: câu EN 14 từ, nhóm discoverer tối đa 10/);
+    assert.match(run.stdout, /lesson\.json \/quiz\/1\/hint\/en \[hint_too_long\] cảnh báo: câu q2: hint EN 14 từ, nhóm discoverer tối đa 10/);
   });
 
   test("--out không phải gói: exit 2, không xoá gì", () => {
@@ -374,6 +424,17 @@ describe("build (cache giả, không cần model)", () => {
     assert.match(run.stderr, /"notes\.txt", không phải gói do build tạo/);
     assert.equal(readFileSync(path.join(out, "notes.txt"), "utf8"), "keep me");
     assert.match(outDirProblem(root) ?? "", /không phải gói/);
+  });
+
+  test("SK-078: min_app_version của chủ đề ≥ 0.2.0 (play tuỳ chọn); --min-app-version cao hơn thì theo cờ, thấp hơn thì vẫn 0.2.0", () => {
+    const minOf = (out: string, ...extra: string[]) => {
+      const run = build(path.join(root, out), ...extra);
+      assert.equal(run.status, 0, run.stderr);
+      return readJsonFile(path.join(root, out, "catalog/v1/manifest.json")).topics[0].min_app_version;
+    };
+    assert.equal(PACK_MIN_APP_VERSION, "0.2.0");
+    assert.equal(minOf("pack-min-low", "--min-app-version", "0.1.0"), "0.2.0");
+    assert.equal(minOf("pack-min-high", "--min-app-version", "0.3.1"), "0.3.1");
   });
 
   test("--min-app-version sai dạng: exit 2", () => {
@@ -412,11 +473,14 @@ describe("build với ảnh (SK-033: file chọn ảnh + cache ảnh giả)", ()
     mkdirSync(path.dirname(file), { recursive: true });
     writeFileSync(file, `${JSON.stringify({ images }, null, 2)}\n`);
   };
-  const build = (out: string, ...extra: string[]) => runCli(...ws.files, "--out", out, "--cache", ws.cacheDir, "--images", selectionDir, "--image-cache", imageCacheDir, ...extra);
+  let rulesFile: string;
+  // SK-078: the lesson gets a sort_into_groups Chơi from its former tray (withSortPlay), so play pictures keep their keys.
+  const build = (out: string, ...extra: string[]) => runCli(...ws.files, "--out", out, "--cache", ws.cacheDir, "--images", selectionDir, "--image-cache", imageCacheDir, "--rules", rulesFile, ...extra);
 
   before(async () => {
     root = mkdtempSync(path.join(tmpdir(), "content-cli-build-img-"));
-    ws = makeWorkspace(root);
+    ws = makeWorkspace(root, withSortPlay);
+    rulesFile = rulesWithSort(root);
     selectionDir = path.join(root, "images");
     imageCacheDir = path.join(root, "image-cache");
     // What `images fetch` would leave in the cache, without the network.
@@ -464,7 +528,7 @@ describe("build với ảnh (SK-033: file chọn ảnh + cache ảnh giả)", ()
     const lesson = readJsonFile(ws.files[1]!);
     const total = locateCommon("lesson", lesson, "Image").length;
     assert.match(run.stdout, new RegExp(`Hình: 2 file ảnh cho 5 Image · ${total - 5} Image chưa có ảnh`));
-    assert.match(run.stdout, /asset: 112 \(audio en 110, image 2\)/);
+    assert.match(run.stdout, new RegExp(`asset: ${ws.hashOf.size + 2} \\(audio en ${ws.hashOf.size}, image 2\\)`));
     assert.match(run.stdout, /cảnh báo hình \(image_missing, image_brief_keywords\); xem từng dòng bằng validate/);
     // SK-069: PICK_A at four places (tray, q1 and q5 through same_as, learn): image_reused, both reasons.
     const all = run.stdout + run.stderr;
@@ -573,33 +637,8 @@ describe("build với ảnh (SK-033: file chọn ảnh + cache ảnh giả)", ()
   });
 
   test("sort_into_groups (SK-071): vào gói với ảnh giỏ, ảnh và feedback của thẻ; check-pack.sh OK; ảnh giỏ cùng asset với ảnh thẻ thì exit 1 [sort_image_reused]", () => {
-    // The fixture is Discoverer: a rules copy lets Discoverer use sort_into_groups for this build only.
-    const rulesFile = path.join(root, "rules-sort.json");
-    const rules = readJsonFile(path.join(CLI_ROOT, "..", "..", "content", "rules.json"));
-    rules.discoverer.authoring.play_types = ["build_tray", "sort_into_groups"];
-    writeFileSync(rulesFile, JSON.stringify(rules));
-    const dir = path.join(root, "sort", "an-uong-lanh-manh");
-    mkdirSync(dir, { recursive: true });
-    const lesson = readJsonFile(ws.files[1]!);
-    const tray = lesson.play;
-    const learn = lesson.learn.find((block: { type: string }) => block.type === "explore_groups");
-    const pictureOf: Record<string, string> = { tray_carb: "explore_carb", tray_protein: "explore_protein", tray_veg: "explore_vit" };
-    const required = tray.groups.filter((group: { role: string }) => group.role === "required");
-    // Spoken texts already in the fake clip cache (they carry audio.en).
-    lesson.play = {
-      id: tray.id, key: tray.key, type: "sort_into_groups", version: 1, prompt: tray.prompt,
-      groups: required.map((group: any) => {
-        const image = structuredClone(learn.groups.find((entry: any) => entry.key === pictureOf[group.key]).image);
-        // The sample's learn pictures share alt.en with tray items (explore_carb = "A bowl of rice"): validate would say sort_image_reused.
-        image.alt = { en: `Basket picture of ${group.key}`, vi: `Ảnh giỏ ${group.key}` };
-        return { key: group.key, label: group.label, color: group.color, image };
-      }),
-      items: tray.items.filter((item: any) => required.some((group: any) => group.key === item.group)).map((item: any) => ({ ...item, feedback: structuredClone(lesson.quiz[0].hint) })),
-      messages: { start: tray.messages.start, done: tray.messages.balanced },
-    };
-    cpSync(ws.files[0]!, path.join(dir, "topic.json"));
-    writeFileSync(path.join(dir, "lesson.json"), JSON.stringify(lesson));
-    const buildSort = (out: string) => runCli(path.join(dir, "topic.json"), path.join(dir, "lesson.json"), "--out", out, "--cache", ws.cacheDir, "--images", selectionDir, "--image-cache", imageCacheDir, "--rules", rulesFile);
+    // SK-078: the workspace lesson already has the sort block (withSortPlay) and every build here uses the rules copy.
+    const buildSort = (out: string) => build(out);
 
     writeSelection({ "tray.tray_carb": PICK_B, "tray.tray_rice": PICK_A });
     const out = path.join(root, "pack-sort");
@@ -635,6 +674,30 @@ describe("build với ảnh (SK-033: file chọn ảnh + cache ảnh giả)", ()
     const bad = build(path.join(root, "pack-bad-selection"));
     assert.equal(bad.status, 1);
     assert.match(bad.stderr, /thuc-an-cho-ta-nhung-gi\.json \/images\/tray\.tray_rice\/license /);
+  });
+
+  test("SK-078: bài không có Chơi giữ khoá tray.* trong file chọn ảnh (khay cũ): không cảnh báo khoá lạ, ảnh không vào gói", () => {
+    const plain = makeWorkspace(path.join(root, "plain"));
+    // T2: only the keys import listed in legacy_tray_images are the old tray; tray.tray_gone (not in the
+    // markdown tray, eg an item renamed or removed) is an unknown key like q9.q9_gone.
+    const input = readJsonFile(plain.files[1]!);
+    assert.deepEqual(input.legacy_tray_images.slice(0, 2), ["tray.tray_rice", "tray.tray_bread"]);
+    assert.equal(input.legacy_tray_images.includes("tray.tray_gone"), false);
+    writeSelection({ "tray.tray_rice": PICK_A, "tray.tray_bread": { same_as: "tray_rice" }, "tray.tray_gone": PICK_A, "q1.q1_rice": { same_as: "tray_rice" }, "q9.q9_gone": PICK_A });
+    const out = path.join(root, "pack-legacy-tray");
+    const run = runCli(...plain.files, "--out", out, "--cache", plain.cacheDir, "--images", selectionDir, "--image-cache", imageCacheDir);
+    assert.equal(run.status, 0, run.stderr);
+    assert.match(run.stdout, /\/images\/q9\.q9_gone: .* không có hình nào mang khoá này/);
+    assert.match(run.stdout, /\/images\/tray\.tray_gone: .* không có hình nào mang khoá này/);
+    assert.doesNotMatch(run.stdout, /\/images\/tray\.tray_(rice|bread)/);
+    const manifest = readJsonFile(path.join(out, "catalog/v1/manifest.json"));
+    const pack = JSON.parse(readFileSync(path.join(out, manifest.topics[0].path), "utf8")).lessons[0];
+    assert.equal("play" in pack, false);
+    assert.equal("legacy_tray_images" in pack, false, "authoring only: build removes it");
+    // q1 still reuses the tray picture through the selection file: one image file, one place.
+    assert.equal(pack.quiz[0].options[1].image.asset, sha256Of.get(PICK_A.file_url));
+    assert.equal(manifest.assets.filter((asset: { kind: string }) => asset.kind === "image").length, 1);
+    assert.match(run.stdout, /Hình: 1 file ảnh cho 1 Image/);
   });
 
   test("hình ghép (dev 10/11): fetch xử lý file ghép không gọi mạng; manifest credit có parts, giấy phép chặt nhất; check-pack.sh kiểm parts", async () => {
@@ -872,7 +935,7 @@ describe("build với ảnh (SK-033: file chọn ảnh + cache ảnh giả)", ()
     bytes[bytes.length - 3] = bytes[bytes.length - 3]! ^ 0xff;
     writeFileSync(file, bytes);
     writeSelection({ "tray.tray_rice": PICK_A });
-    const run = runCli(...ws.files, "--out", path.join(root, "pack-tampered"), "--cache", ws.cacheDir, "--images", selectionDir, "--image-cache", copy);
+    const run = runCli(...ws.files, "--out", path.join(root, "pack-tampered"), "--cache", ws.cacheDir, "--images", selectionDir, "--image-cache", copy, "--rules", rulesFile);
     assert.equal(run.status, 1);
     assert.match(run.stderr, /index\.json ghi .*xoá file đó rồi chạy lại images fetch --force/);
   });

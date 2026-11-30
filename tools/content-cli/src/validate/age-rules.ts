@@ -8,10 +8,10 @@
 // finishing warnings (ARCHIVED_SKIPS) are not reported on it. Per-lesson rules still run on it.
 import { compareAppVersions, maxAppVersion } from "../app-version.ts";
 import { authoringOf, type Authoring, type ImageSlot, type Range, type Rules } from "../build/rules.ts";
-import { briefKeywords, composedPartSearches, composedReuses, crossReuse, imageRefs, isComposedBrief, isOwnBrief, isReuseBrief, KEYWORDS_LABEL, reuseTarget, type Here, type ImageNode } from "../images/slots.ts";
+import { briefKeywords, composedPartSearches, composedReuses, crossReuse, findRef, imageRefs, isComposedBrief, isOwnBrief, isReuseBrief, KEYWORDS_LABEL, legacyPlayRefs, legacyTrayKeyRefs, reuseTarget, type Here, type ImageNode, type ImageRef } from "../images/slots.ts";
 import { displayPointer, getAt } from "../json-pointer.ts";
 import { collectSpoken, locateCommon, type ContentKind } from "../spoken.ts";
-import { firstAppVersion } from "./format-renderers.ts";
+import { firstAppVersion, playFirstAppVersion } from "./format-renderers.ts";
 import { keyPointPictures, keyPointScores, keyPointWarnings, type KeyPointGroup } from "./key-points.ts";
 
 export type Severity = "error" | "warning";
@@ -29,6 +29,7 @@ export type IssueCode =
   | "format_not_rendered"
   | "image_missing"
   | "image_brief_keywords"
+  | "image_reuse_target_missing"
   | "multi_choice_correct_spread"
   | "vocab_item_uses_lesson_word"
   | "fact_words_en"
@@ -36,15 +37,21 @@ export type IssueCode =
   | "fact_same_as_reward"
   | "fact_age_group"
   | "fact_numbers"
-  | "explorer_tray_rule"
-  | "tray_rule_age"
-  | "tray_message_unused"
-  | "tray_unreachable"
   | "play_type_not_allowed"
-  | "explorer_play_legacy"
+  | "play_legacy_tray"
   | "sort_image_required"
   | "sort_feedback_required"
   | "sort_image_reused"
+  | "sort_count"
+  | "arrange_layout_not_allowed"
+  | "arrange_card_count"
+  | "arrange_feedback_required"
+  | "arrange_layout_mismatch"
+  | "arrange_slot_count_explorer"
+  | "hint_missing"
+  | "hint_reveals_answer"
+  | "hint_too_long"
+  | "hint_names_position"
   | "alt_words_en"
   | "key_point_picture";
 
@@ -63,6 +70,8 @@ export const ISSUE_LEVELS: Readonly<Record<IssueCode, Severity | "build: error, 
   format_not_rendered: "build: error, validate: warning",
   image_missing: "warning",
   image_brief_keywords: "warning",
+  // SK-071 (tester 29/11): a "Dùng lại hình `<key>` ở bài `<topic>/<lesson>`" brief whose lesson no longer has that key.
+  image_reuse_target_missing: "warning",
   // SK-047: a warning while content-editor reworked the 40 Discoverer lessons; an error since the
   // content passed (15/11), so validate exits 1 and build stops on it.
   multi_choice_correct_spread: "error",
@@ -76,17 +85,31 @@ export const ISSUE_LEVELS: Readonly<Record<IssueCode, Severity | "build: error, 
   fact_age_group: "warning",
   // SK-076: numbers and units of a fact (an approximation of the authoring rule, so a warning).
   fact_numbers: "warning",
-  // SK-072: success_when of build_tray per age group, and a tray the child can always finish.
-  explorer_tray_rule: "error",
-  tray_rule_age: "error",
-  tray_message_unused: "warning",
-  tray_unreachable: "error",
   // SK-071: type of ## Chơi per age group; sort_into_groups (Explorer) needs pictures and feedback.
+  // SK-078: build_tray left the packs (and with it the SK-072 tray codes explorer_tray_rule,
+  // tray_rule_age, tray_message_unused, tray_unreachable); a markdown tray is read, dropped, and
+  // reported once as play_legacy_tray (replaces explorer_play_legacy, every age group).
   play_type_not_allowed: "error",
-  explorer_play_legacy: "warning",
+  play_legacy_tray: "warning",
   sort_image_required: "error",
   sort_feedback_required: "error",
   sort_image_reused: "error",
+  // SK-079: number of baskets or cards outside sort_group_count / sort_item_count of the age group.
+  sort_count: "error",
+  // SK-080: arrange_board (Chơi and Quiz): layout and number of cards per age group, feedback of the
+  // Chơi cards, and the layout against the lesson's thinking_tool (a warning: the table is advice).
+  arrange_layout_not_allowed: "error",
+  arrange_card_count: "error",
+  arrange_feedback_required: "error",
+  arrange_layout_mismatch: "warning",
+  // SK-080 (designer/tester 29/11): an Explorer board with more places than the app draws at a 72 pt
+  // touch target on iPhone (axis does not fold); a warning, the app still draws it.
+  arrange_slot_count_explorer: "warning",
+  // SK-084: `hint` of a warm-up or quiz item (every age group); approximations, so warnings.
+  hint_missing: "warning",
+  hint_reveals_answer: "warning",
+  hint_too_long: "warning",
+  hint_names_position: "warning",
   // SK-069: VoiceOver text of a picture, and the picture of each key point on Tổng kết.
   alt_words_en: "warning",
   key_point_picture: "warning",
@@ -99,7 +122,19 @@ export const IMAGE_WARNING_CODES: ReadonlySet<IssueCode> = new Set(["image_missi
  * SK-062: finishing warnings (pictures still to find) that mean nothing for archived content, which
  * is never published. The markdown check skips md_needs_check on it the same way.
  */
-export const ARCHIVED_SKIPS: ReadonlySet<IssueCode> = new Set(["image_missing", "image_brief_keywords", "explorer_play_legacy", "alt_words_en", "key_point_picture"]);
+export const ARCHIVED_SKIPS: ReadonlySet<IssueCode> = new Set([
+  "image_missing",
+  "image_brief_keywords",
+  "image_reuse_target_missing",
+  "play_legacy_tray",
+  "alt_words_en",
+  "key_point_picture",
+  // SK-084: content-editor fixes hints when a lesson is opened again; archived lessons are not.
+  "hint_missing",
+  "hint_reveals_answer",
+  "hint_too_long",
+  "hint_names_position",
+]);
 
 export type Issue = { file: string; pointer: string; code: IssueCode; severity: Severity; message: string };
 export type AgeDoc = {
@@ -107,6 +142,8 @@ export type AgeDoc = {
   data: Record<string, unknown> & { kind: ContentKind };
   /** Markdown only: the `>` note lines (text after ">"), for what authors write there (SK-069 "Ghép ý chính"). */
   notes?: { line: number; text: string }[];
+  /** Markdown only (SK-078): the ## Chơi block that convert read but left out of `data` (build_tray). */
+  legacyPlay?: { type: string; block?: unknown };
 };
 export type AgeRulesOptions = {
   /** Lowest app version of every topic (--min-app-version); block min_app_version can raise it. */
@@ -115,7 +152,20 @@ export type AgeRulesOptions = {
   mode: "build" | "validate";
   /** How the rules file is named in messages. */
   rulesDisplay: string;
+  /**
+   * Pictures of other lessons, for image_reuse_target_missing. Default: the lessons of `docs` only
+   * (a lesson outside the call is not checked). The markdown path also reads the content root.
+   */
+  reuseLookup?: ReuseLookup;
 };
+
+/** A lesson a brief points to: topic slug, and its slug or its order in that topic. */
+export type ReusePlace = { topic: string; slug?: string; order?: number };
+/**
+ * Pictures of the lesson at `place` (image refs + SK-078 legacy tray keys), "missing" when the
+ * lesson does not exist, undefined when it cannot be known here (not in the call).
+ */
+export type ReuseLookup = (place: ReusePlace) => { refs: ImageRef[] } | "missing" | undefined;
 
 type Entry = { key: string; image?: unknown; label?: { en?: string }; correct?: boolean };
 type QuizItem = {
@@ -128,6 +178,8 @@ type QuizItem = {
   items?: Entry[];
   bank?: Entry[];
   answers?: string[];
+  /** SK-080: arrange_board. */
+  cards?: Entry[];
 };
 type VocabTerm = { key: string; term?: { en?: string }; tier?: "core" | "extra" };
 
@@ -173,6 +225,7 @@ export function checkAgeRules(docs: AgeDoc[], rules: Rules, options: AgeRulesOpt
   const issues: Issue[] = [];
   const topics = docs.filter((doc) => doc.data.kind === "topic");
   const lessons = docs.filter((doc) => doc.data.kind === "lesson");
+  const reuseLookup = options.reuseLookup ?? reuseLookupOf(docs);
   for (const topic of topics) {
     const group = String(topic.data.age_group);
     const authoring = authoringOf(rules, group);
@@ -211,20 +264,35 @@ export function checkAgeRules(docs: AgeDoc[], rules: Rules, options: AgeRulesOpt
         });
       }
       if (authoring) checkQuiz(lesson, (lesson.data.quiz ?? []) as QuizItem[], authoring, group, push);
-      if (authoring) checkTray(lesson, lesson.data.play as Tray | undefined, authoring, group, push);
-      checkTrayRule(lesson, lesson.data.play as Tray | undefined, group, push);
       checkPlayType(lesson, lesson.data.play as { type?: string } | undefined, authoring, group, push);
-      checkSort(lesson, lesson.data.play as Sort | undefined, { topic: String(topic.data.slug), slug: String(lesson.data.slug), order: Number(lesson.data.order) }, push);
+      // SK-080: a Chơi type needs an app that draws it too; an older app skips the Chơi step.
+      const playType = (lesson.data.play as { type?: string } | undefined)?.type;
+      if (playType !== undefined && playTypesFor(group, authoring).includes(playType)) {
+        const first = playFirstAppVersion(playType, group);
+        if (first === null || compareAppVersions(first, appVersion) > 0) {
+          const since = first === null ? `chưa bản app nào vẽ được dạng Chơi này ở nhóm ${group}` : `app vẽ được từ ${first}, cần --min-app-version ${first} trở lên`;
+          const effect = options.mode === "build" ? "app cũ sẽ bỏ bước Chơi" : "build sẽ báo lỗi";
+          push(lesson, "/play/type", "format_not_rendered", `Chơi ${playType} chưa hiện được ở app ${appVersion}: ${since}; ${effect}`, options.mode === "build" ? "error" : "warning");
+        }
+      }
+      if ((lesson.data.play as { type?: string } | undefined)?.type === "arrange_board") checkArrange(lesson, lesson.data.play as ArrangeBoard, "/play", "Chơi", authoring, group, push);
+      checkLayoutMismatch(lesson, push);
+      checkSort(lesson, lesson.data.play as Sort | undefined, authoring, group, { topic: String(topic.data.slug), slug: String(lesson.data.slug), order: Number(lesson.data.order) }, push);
       if (authoring?.vocab_item_uses_lesson_word === true) checkVocabItems(lesson, push);
     }
     if (authoring?.multi_choice_correct_spread !== undefined) checkCorrectSpread(topic, live, authoring.multi_choice_correct_spread, group, push);
     if (authoring?.image_search_keywords === true) {
-      for (const doc of [topic, ...own]) checkBriefs(doc, { topic: String(topic.data.slug), slug: doc.data.kind === "lesson" ? String(doc.data.slug) : undefined, order: doc.data.kind === "lesson" ? Number(doc.data.order) : undefined }, push);
+      for (const doc of [topic, ...own]) {
+        const here = { topic: String(topic.data.slug), slug: doc.data.kind === "lesson" ? String(doc.data.slug) : undefined, order: doc.data.kind === "lesson" ? Number(doc.data.order) : undefined };
+        checkBriefs(doc, here, push);
+        checkReuseTargets(doc, here, reuseLookup, push);
+      }
     }
     if (authoring?.max_words_en !== undefined) {
       for (const doc of [topic, ...own]) checkWords(doc, authoring.max_words_en, group, push);
     }
     for (const lesson of own) checkFacts(lesson, authoring?.max_words_en, group, push);
+    if (authoring && authoring.hint_warnings !== false) for (const lesson of own) checkHints(lesson, authoring?.max_words_en, group, push);
     // SK-069: on by default (rules.json can turn them off); not checked without authoring, like the other age rules.
     if (authoring) for (const doc of [topic, ...own]) checkAltWords(doc, authoring.alt_max_words_en ?? ALT_MAX_WORDS_EN, push);
     if (authoring && authoring.key_point_picture !== false) for (const lesson of own) checkKeyPoints(lesson, push);
@@ -254,20 +322,20 @@ function checkItem(doc: AgeDoc, item: QuizItem, pointer: string, sectionName: st
     if (outside(n, limits)) push(doc, `${pointer}/${counted.field}`, "age_option_count", `${item.format} có ${n} ${counted.noun}; nhóm ${group} cần ${range(limits)}`);
   }
   const missing: Missing[] = [];
-  if (item.image === undefined) {
+  // SK-080: the board is the picture of an arrange_board question; its cards carry the pictures.
+  if (item.image === undefined && item.format !== "arrange_board") {
     if (item.format === "true_false") missing.push({ pointer, slot: "true_false", key: item.key });
     missing.push({ pointer, slot: "question", key: item.key });
   }
   if (CHOICE_FORMATS.has(item.format)) item.options?.forEach((option, j) => option.image === undefined && missing.push({ pointer: `${pointer}/options/${j}`, slot: "choice_option", key: option.key }));
   if (item.format === "order_sequence") item.items?.forEach((card, j) => card.image === undefined && missing.push({ pointer: `${pointer}/items/${j}`, slot: "sequence_item", key: card.key }));
   if (item.format === "fill_blank_bank") item.bank?.forEach((word, j) => word.image === undefined && missing.push({ pointer: `${pointer}/bank/${j}`, slot: "bank_word", key: word.key }));
+  if (item.format === "arrange_board") item.cards?.forEach((card, j) => card.image === undefined && missing.push({ pointer: `${pointer}/cards/${j}`, slot: "arrange_card", key: card.key }));
   reportMissing(doc, missing, authoring, group, push);
+  if (item.format === "arrange_board") checkArrange(doc, item as unknown as ArrangeBoard, pointer, sectionName, authoring, group, push);
 }
 
 type Missing = { pointer: string; slot: ImageSlot; key: string };
-type TrayGroup = { key: string; role?: string };
-type TrayItem = Entry & { group?: string };
-type Tray = { type?: string; capacity?: number; groups?: TrayGroup[]; items?: TrayItem[]; messages?: Record<string, unknown>; success_when?: string };
 
 /** What each slot is called: [noun for the message, "mọi …" for the rule]. */
 const SLOT_WORDS: Readonly<Record<ImageSlot, [string, string]>> = {
@@ -276,7 +344,7 @@ const SLOT_WORDS: Readonly<Record<ImageSlot, [string, string]>> = {
   sequence_item: ["thẻ", "mọi thẻ sắp thứ tự có hình"],
   true_false: ["câu true_false", "câu đúng/sai có hình"],
   bank_word: ["thẻ từ", "mọi thẻ từ trong ngân hàng có hình"],
-  tray_item: ["món", "mọi món ở phần Chơi có hình"],
+  arrange_card: ["thẻ", "mọi thẻ ráp hình (arrange_board) có hình"],
 };
 
 /**
@@ -305,86 +373,36 @@ function reportMissing(doc: AgeDoc, missing: Missing[], authoring: Authoring, gr
   }
 }
 
-/** build_tray of ## Chơi: every item is a tray_item slot. */
-function checkTray(doc: AgeDoc, play: Tray | undefined, authoring: Authoring, group: string, push: Push) {
-  if (play?.type !== "build_tray") return;
-  const missing: Missing[] = [];
-  play.items?.forEach((item, j) => item.image === undefined && missing.push({ pointer: `/play/items/${j}`, slot: "tray_item", key: item.key }));
-  reportMissing(doc, missing, authoring, group, push);
-}
-
-/** SK-072: success_when of build_tray per age group; a group not listed uses TRAY_RULE_DEFAULT. */
-export const TRAY_RULE_BY_AGE: Readonly<Record<string, string>> = { explorer: "fill_no_limit" };
-export const TRAY_RULE_DEFAULT = "all_required_and_no_limit";
-export const trayRuleFor = (group: string): string => TRAY_RULE_BY_AGE[group] ?? TRAY_RULE_DEFAULT;
-
 /**
- * SK-072, build_tray of ## Chơi (lessons that already passed content-schema):
- * - explorer_tray_rule (error): an Explorer tray whose success_when is not fill_no_limit.
- * - tray_rule_age (error): a Discoverer / Scientist tray whose success_when is not all_required_and_no_limit.
- * - tray_message_unused (warning): fill_no_limit with messages.full or messages.missing, which the
- *   app never says (the tray starts empty, nothing is ever "missing"). One line per field.
- * - tray_unreachable (error): the child can never finish the tray. For every success_when: fewer
- *   items outside the limit groups than capacity (one line at /play/capacity). For
- *   all_required_and_no_limit also: a required group with no item (one line at the group).
+ * SK-071: types of ## Chơi per age group when rules.<group>.authoring.play_types is absent.
+ * SK-078: build_tray is gone. SK-079: Discoverer sorts into baskets too. SK-080: arrange_board in
+ * every age group.
  */
-function checkTrayRule(doc: AgeDoc, play: Tray | undefined, group: string, push: Push) {
-  if (play?.type !== "build_tray") return;
-  const rule = trayRuleFor(group);
-  if (play.success_when !== rule) {
-    const code: IssueCode = group === "explorer" ? "explorer_tray_rule" : "tray_rule_age";
-    const why = rule === "fill_no_limit" ? "chọn đủ capacity món đúng là đạt, không đòi đủ từng nhóm" : "mỗi nhóm required phải có món";
-    push(doc, "/play/success_when", code, `success_when ${String(play.success_when)}; nhóm ${group} dùng ${rule} (${why}, SK-072)`);
-  }
-  if (play.success_when === "fill_no_limit") {
-    for (const name of ["full", "missing"] as const) {
-      if (play.messages?.[name] !== undefined) {
-        push(doc, `/play/messages/${name}`, "tray_message_unused", `fill_no_limit không bao giờ đọc messages.${name} (khay bắt đầu rỗng, không đòi đủ nhóm); bỏ messages.${name}${name === "missing" ? ".*" : ""} (SK-072)`);
-      }
-    }
-  }
-  const groups = play.groups ?? [];
-  const items = play.items ?? [];
-  const limits = new Set(groups.filter((entry) => entry.role === "limit").map((entry) => entry.key));
-  const usable = items.filter((item) => !limits.has(String(item.group))).length;
-  const capacity = Number(play.capacity);
-  if (usable < capacity) {
-    push(doc, "/play/capacity", "tray_unreachable", `khay ${capacity} chỗ mà chỉ có ${usable} món không thuộc nhóm limit: bé không bao giờ đạt; thêm món đúng hoặc giảm capacity (SK-072)`);
-  }
-  if (play.success_when === "all_required_and_no_limit") {
-    groups.forEach((entry, g) => {
-      if (entry.role === "required" && !items.some((item) => item.group === entry.key)) {
-        push(doc, `/play/groups/${g}`, "tray_unreachable", `nhóm required ${entry.key} không có món nào: all_required_and_no_limit không bao giờ đạt (SK-072)`);
-      }
-    });
-  }
-}
-
-/** SK-071: types of ## Chơi per age group when rules.<group>.authoring.play_types is absent. */
 export const PLAY_TYPES_BY_AGE: Readonly<Record<string, readonly string[]>> = {
-  explorer: ["sort_into_groups"],
-  discoverer: ["build_tray"],
-  scientist: ["build_tray"],
+  explorer: ["sort_into_groups", "arrange_board"],
+  discoverer: ["sort_into_groups", "arrange_board"],
+  scientist: ["arrange_board"],
 };
-export const playTypesFor = (group: string, authoring: Authoring | undefined): readonly string[] => authoring?.play_types ?? PLAY_TYPES_BY_AGE[group] ?? ["build_tray"];
+export const playTypesFor = (group: string, authoring: Authoring | undefined): readonly string[] => authoring?.play_types ?? PLAY_TYPES_BY_AGE[group] ?? [];
 
 /**
- * SK-071:
- * - explorer_play_legacy (warning): build_tray at Explorer while the 64 lessons move to
- *   sort_into_groups one topic at a time (SK-071 step 2); the build still runs.
- * - play_type_not_allowed (error): any other type the age group does not use (sort_into_groups at
- *   Discoverer or Scientist).
+ * - play_legacy_tray (warning, SK-078): the markdown ## Chơi is still a build_tray block. convert read
+ *   it and left it out of the JSON (no `play` key: the lesson goes Học → Quiz); every age group, one
+ *   line per lesson, none on archived content (ARCHIVED_SKIPS). Not checked against play_types.
+ * - play_type_not_allowed (error, SK-071): any other type the age group does not use
+ *   (sort_into_groups at Scientist, which has none yet).
  */
 function checkPlayType(doc: AgeDoc, play: { type?: string } | undefined, authoring: Authoring | undefined, group: string, push: Push) {
+  if (doc.legacyPlay?.type === "build_tray") {
+    const next =
+      group === "explorer" ? "đổi sang sort_into_groups (xếp vào giỏ, SK-071 bước 2)" : group === "discoverer" ? "khay phân nhóm đổi sang sort_into_groups (SK-079), khay vòng/chuỗi/tầng chờ arrange_board (SK-080)" : "chờ dạng Chơi mới (SK-080)";
+    push(doc, "/play/type", "play_legacy_tray", `## Chơi còn là khay build_tray: khay không còn vào gói từ SK-078, bài đi thẳng Học → Quiz; ${next}. Block giữ trong markdown làm nguyên liệu`);
+  }
   const type = play?.type;
   if (type === undefined) return;
   const allowed = playTypesFor(group, authoring);
   if (allowed.includes(type)) return;
-  if (group === "explorer" && type === "build_tray") {
-    push(doc, "/play/type", "explorer_play_legacy", `Chơi Explorer còn là build_tray; đổi sang sort_into_groups (xếp vào giỏ, SK-071 bước 2). App vẫn chơi được khay cũ`);
-    return;
-  }
-  push(doc, "/play/type", "play_type_not_allowed", `type ${type} không dùng ở ## Chơi của nhóm ${group} (được dùng: ${allowed.join(", ")}, SK-071)`);
+  push(doc, "/play/type", "play_type_not_allowed", `type ${type} không dùng ở ## Chơi của nhóm ${group} (được dùng: ${allowed.length > 0 ? allowed.join(", ") : "chưa có dạng nào"}, SK-071)`);
 }
 
 type SortGroup = { key: string; image?: ImageNode };
@@ -392,24 +410,39 @@ type SortItem = { key: string; group?: string; image?: ImageNode; feedback?: unk
 type Sort = { type?: string; groups?: SortGroup[]; items?: SortItem[] };
 
 /**
- * SK-071, sort_into_groups of ## Chơi (any age group; only Explorer may use it, checkPlayType):
+ * SK-071, SK-079, sort_into_groups of ## Chơi (any age group; play_types says which may use it,
+ * checkPlayType: Explorer and Discoverer):
+ * - sort_count (error, SK-079): number of baskets outside authoring.sort_group_count, or of cards
+ *   outside authoring.sort_item_count (Explorer 2–3 / 4–6, Discoverer 2–3 / 4–8); one line each.
+ *   Without the key only the content schema limits hold (2–3 baskets; cards: block.schema.json,
+ *   still 4–6 until content-schema widens it to 8 for Discoverer, SK-079).
  * - sort_image_required (error): a basket or a card without image (one line each).
  * - sort_feedback_required (error): a card without feedback (the hint the mascot says on a wrong basket).
+ *   Its EN length is age_words_en (max_words_en of the group: Explorer 8, Discoverer 10).
  * - sort_image_reused (error): a basket shows the same picture as a card (the child would only
  *   match two equal pictures). Same picture = a "Dùng lại hình" brief that leads to the other one,
  *   both briefs reusing the same picture, or the same alt.en. build also compares the assets.
- * Counts (2–3 baskets, 4–6 cards), unique keys, item.group and a card per basket: content-schema.
+ * Labels (en and vi, non-empty) of baskets and cards, unique keys, item.group and a card per basket:
+ * content-schema.
  */
-function checkSort(doc: AgeDoc, play: Sort | undefined, here: Here, push: Push) {
+function checkSort(doc: AgeDoc, play: Sort | undefined, authoring: Authoring | undefined, group: string, here: Here, push: Push) {
   if (play?.type !== "sort_into_groups") return;
   const groups = play.groups ?? [];
   const items = play.items ?? [];
+  const counts = [
+    { field: "groups", noun: "giỏ", n: groups.length, limits: authoring?.sort_group_count, key: "sort_group_count" },
+    { field: "items", noun: "thẻ", n: items.length, limits: authoring?.sort_item_count, key: "sort_item_count" },
+  ] as const;
+  for (const { field, noun, n, limits, key } of counts) {
+    if (limits && outside(n, limits)) push(doc, `/play/${field}`, "sort_count", `sort_into_groups có ${n} ${noun}; nhóm ${group} cần ${range(limits)} (${key}, SK-079)`);
+  }
+  const maxWords = authoring?.max_words_en;
   groups.forEach((entry, g) => {
     if (entry.image === undefined) push(doc, `/play/groups/${g}`, "sort_image_required", `giỏ ${entry.key} thiếu image (ảnh mẫu dán trên giỏ, lấy từ ô Học, SK-071)`);
   });
   items.forEach((item, j) => {
     if (item.image === undefined) push(doc, `/play/items/${j}`, "sort_image_required", `thẻ ${item.key} thiếu image (mọi thẻ xếp vào giỏ có hình, SK-071)`);
-    if (item.feedback === undefined) push(doc, `/play/items/${j}`, "sort_feedback_required", `thẻ ${item.key} thiếu feedback.en/feedback.vi (gợi ý khi xếp sai, ≤ 8 từ EN, không nói đáp án, SK-071)`);
+    if (item.feedback === undefined) push(doc, `/play/items/${j}`, "sort_feedback_required", `thẻ ${item.key} thiếu feedback.en/feedback.vi (gợi ý khi xếp sai, ${maxWords === undefined ? "" : `≤ ${maxWords} từ EN, `}không nói đáp án, SK-071)`);
   });
   const refs = refsOf(doc);
   const pictureOf = (pointer: string): { id: string; alt: string } | undefined => {
@@ -439,6 +472,97 @@ function checkSort(doc: AgeDoc, play: Sort | undefined, here: Here, push: Push) 
   });
 }
 
+type ArrangeCard = { key: string; image?: ImageNode; feedback?: unknown };
+type ArrangeBoard = { type?: string; format?: string; layout?: string; slots?: { key: string; answer: string }[]; cards?: ArrangeCard[]; fixed?: string[] };
+
+/**
+ * SK-080, arrange_board of ## Chơi (`/play`) or of a warm-up / quiz item (any age group; play_types
+ * and quiz_formats say which may use it). Shape, answers, fixed slots and cycle_needs_fixed:
+ * content-schema (refs.mjs).
+ * - arrange_layout_not_allowed (error): layout not in authoring.arrange_layouts of the group.
+ * - arrange_card_count (error): cards the child places (cards − cards of fixed slots) outside
+ *   authoring.arrange_card_count (Explorer 3–5, Discoverer 3–6, Scientist 4–6).
+ * - pictures of the cards: image_required / image_expected slot arrange_card (age_image_required,
+ *   image_missing); cards of fixed slots too (they are shown on the board).
+ * - arrange_feedback_required (error, Chơi only): a card the child places without feedback (the
+ *   mascot says it on a wrong place; Explorer always, Discoverer on "Nghe gợi ý"). A quiz item has
+ *   hint and explanation_* instead. Its EN length is age_words_en like every Spoken.
+ * - arrange_slot_count_explorer (warning): Explorer board with more slots than
+ *   EXPLORER_ARRANGE_MAX_SLOTS of its layout (axis > 4, cycle > 5, stack > 4).
+ */
+/**
+ * SK-080 (designer spec 29/11, tester E1e lỗi 3): most places (fixed slots included) of an Explorer
+ * arrange_board per layout before a place gets under the 72 pt touch target on iPhone 16. row is not
+ * listed: from 5 places the app folds it into a two-row snake.
+ */
+export const EXPLORER_ARRANGE_MAX_SLOTS: Readonly<Record<string, number>> = { axis: 4, cycle: 5, stack: 4 };
+
+function checkArrange(doc: AgeDoc, board: ArrangeBoard, pointer: string, where: string, authoring: Authoring | undefined, group: string, push: Push) {
+  const layouts = authoring?.arrange_layouts;
+  if (layouts && board.layout !== undefined && !layouts.includes(board.layout)) {
+    push(doc, `${pointer}/layout`, "arrange_layout_not_allowed", `arrange_board layout ${board.layout} không dùng ở ${where} của nhóm ${group} (được dùng: ${layouts.join(", ")}; arrange_layouts, SK-080)`);
+  }
+  const cards = board.cards ?? [];
+  // A fixed key with no slot (already md_ref_unknown / arrange_fixed_unknown) adds nothing (tester 29/11).
+  const fixedCards = new Set((board.fixed ?? []).flatMap((slot) => board.slots?.find((entry) => entry.key === slot)?.answer ?? []));
+  const placed = cards.filter((card) => !fixedCards.has(card.key));
+  const limits = authoring?.arrange_card_count;
+  if (limits && outside(placed.length, limits)) {
+    const fixedNote = fixedCards.size > 0 ? ` (${cards.length} thẻ, ${fixedCards.size} ở ô mốc)` : "";
+    push(doc, `${pointer}/cards`, "arrange_card_count", `arrange_board có ${placed.length} thẻ bé phải đặt${fixedNote}; nhóm ${group} cần ${range(limits)} (arrange_card_count, SK-080)`);
+  }
+  const slotMax = group === "explorer" && board.layout !== undefined ? EXPLORER_ARRANGE_MAX_SLOTS[board.layout] : undefined;
+  const slotCount = board.slots?.length ?? 0;
+  if (slotMax !== undefined && slotCount > slotMax) {
+    push(doc, `${pointer}/slots`, "arrange_slot_count_explorer", `arrange_board layout ${board.layout} có ${slotCount} ô; Explorer nên ≤ ${slotMax} ô (ô nhỏ hơn vùng chạm 72 pt trên iPhone; designer/tester SK-080)`);
+  }
+  if (pointer === "/play" && authoring) {
+    const missing = cards.flatMap((card, j) => (card.image === undefined ? [{ pointer: `${pointer}/cards/${j}`, slot: "arrange_card" as const, key: card.key }] : []));
+    reportMissing(doc, missing, authoring, group, push);
+  }
+  if (pointer !== "/play") return;
+  const maxWords = authoring?.max_words_en;
+  cards.forEach((card, j) => {
+    if (!fixedCards.has(card.key) && card.feedback === undefined) push(doc, `${pointer}/cards/${j}`, "arrange_feedback_required", `thẻ ${card.key} thiếu feedback.en/feedback.vi (gợi ý khi đặt sai, ${maxWords === undefined ? "" : `≤ ${maxWords} từ EN, `}không nói đáp án, SK-080)`);
+  });
+}
+
+/** SK-080: layouts (and formats) that draw each thinking tool; a tool not listed is not checked. */
+export const THINKING_TOOL_SHAPES: Readonly<Record<string, readonly string[]>> = {
+  sequence: ["row"],
+  causal_chain: ["row"],
+  cluster: ["groups", "venn", "tree"],
+  feedback_loop: ["cycle"],
+  spectrum: ["axis"],
+  timeline: ["axis"],
+  layer: ["stack"],
+  comparison: ["table", "picture_bar_chart"],
+  hierarchy: ["tree"],
+};
+
+/**
+ * - arrange_layout_mismatch (warning, SK-080): the lesson has thinking_tool and its Chơi (arrange_board
+ *   layout; sort_into_groups counts as groups) or quiz item 5 (arrange_board layout, picture_bar_chart)
+ *   draws another shape than THINKING_TOOL_SHAPES gives. Other Chơi types and quiz formats are not
+ *   shapes, so they are not compared.
+ */
+function checkLayoutMismatch(doc: AgeDoc, push: Push) {
+  const tool = doc.data.thinking_tool;
+  if (typeof tool !== "string") return;
+  const shapes = THINKING_TOOL_SHAPES[tool];
+  if (!shapes) return;
+  const play = doc.data.play as ArrangeBoard | undefined;
+  const places: { pointer: string; shape: string; what: string }[] = [];
+  if (play?.type === "arrange_board" && play.layout) places.push({ pointer: "/play/layout", shape: play.layout, what: `Chơi arrange_board layout ${play.layout}` });
+  if (play?.type === "sort_into_groups") places.push({ pointer: "/play/type", shape: "groups", what: "Chơi sort_into_groups (giỏ = groups)" });
+  const q5 = ((doc.data.quiz ?? []) as ArrangeBoard[])[4];
+  if (q5?.format === "arrange_board" && q5.layout) places.push({ pointer: "/quiz/4/layout", shape: q5.layout, what: `câu 5 arrange_board layout ${q5.layout}` });
+  if (q5?.format === "picture_bar_chart") places.push({ pointer: "/quiz/4/format", shape: "picture_bar_chart", what: "câu 5 picture_bar_chart" });
+  for (const place of places) {
+    if (!shapes.includes(place.shape)) push(doc, place.pointer, "arrange_layout_mismatch", `${place.what} lệch hình tư duy thinking_tool: ${tool} của bài (hình hợp: ${shapes.join(", ")}; SK-080)`);
+  }
+}
+
 /**
  * Every Image brief carries "Từ khoá tìm ảnh (EN): …", or reuses another picture ("Dùng lại hình
  * `<key>`…", no keywords needed). A reuse of this document must name one of its keys; a reuse of
@@ -449,22 +573,95 @@ function checkSort(doc: AgeDoc, play: Sort | undefined, here: Here, push: Push) 
  */
 function checkBriefs(doc: AgeDoc, here: Here, push: Push) {
   const refs = refsOf(doc);
+  // SK-078: a reuse may still name a picture of the dropped markdown tray (kept in the selection file):
+  // markdown has the block (legacyPlay), JSON has its image keys (legacy_tray_images, written by import).
+  const targets = [...refs, ...(doc.legacyPlay ? legacyPlayRefs(doc.data, doc.legacyPlay.block) : []), ...legacyTrayKeyRefs(doc.data)];
   for (const ref of refs) {
     const brief = ref.image.brief;
     if (brief === undefined) {
       push(doc, ref.pointer, "image_brief_keywords", `hình ${ref.key} chưa có brief nên chưa có "${KEYWORDS_LABEL} …" (từ khoá tiếng Anh cho content-cli images search)`);
     } else if (isComposedBrief(brief)) {
-      if (composedPartSearches(brief).length === 0 && composedReuses(brief, refs, ref.key, here).length === 0) {
+      if (composedPartSearches(brief).length === 0 && composedReuses(brief, targets, ref.key, here).length === 0) {
         push(doc, `${ref.pointer}/brief`, "image_brief_keywords", `brief ghép của hình ${ref.key} không có "${KEYWORDS_LABEL} …" cho ảnh cần tìm và không nêu hình dùng lại nào (vd "dùng lại hình \`tray_sea\`"; bài khác thì "\`<bài>/<key>\`")`);
       }
     } else if (isReuseBrief(brief)) {
-      if (!crossReuse(brief, here) && reuseTarget(brief, refs, ref.key, here) === undefined) {
+      if (!crossReuse(brief, here) && reuseTarget(brief, targets, ref.key, here) === undefined) {
         push(doc, `${ref.pointer}/brief`, "image_brief_keywords", `brief "Dùng lại …" của hình ${ref.key} không nêu key của hình nào trong bài (vd "Dùng lại hình \`tray_sea\`."; bài khác thì thêm "ở bài \`<chủ đề>/<bài>\`")`);
       }
     } else if (isOwnBrief(brief)) {
       // Drawn by Science Kids: the brief says what to draw, no search.
     } else if (briefKeywords(brief) === undefined) {
       push(doc, `${ref.pointer}/brief`, "image_brief_keywords", `brief của hình ${ref.key} thiếu "${KEYWORDS_LABEL} …" ở cuối dòng (từ khoá cho images search); hình dùng lại thì mở đầu bằng "Dùng lại hình \`<key>\`."`);
+    }
+  }
+}
+
+/**
+ * Pictures a lesson offers to a "Dùng lại hình" brief of another lesson: its image refs plus the
+ * pictures of a dropped tray (SK-078: legacy_tray_images in JSON and in converted markdown, the
+ * ## Chơi block read by convert). The selection file keeps those, so a reuse of them still works.
+ */
+export function reusableRefs(doc: AgeDoc): ImageRef[] {
+  return [...refsOf(doc), ...(doc.legacyPlay ? legacyPlayRefs(doc.data, doc.legacyPlay.block) : []), ...legacyTrayKeyRefs(doc.data)];
+}
+
+/**
+ * ReuseLookup over the lessons of `docs` (a lesson finds its topic through topic_id); `fallback`
+ * answers for a lesson that is not among them. A document whose pictures cannot be listed (shape
+ * not valid yet) answers undefined: nothing is reported against it.
+ */
+export function reuseLookupOf(docs: AgeDoc[], fallback?: ReuseLookup): ReuseLookup {
+  const topicSlugs = new Map(docs.filter((doc) => doc.data.kind === "topic").map((doc) => [doc.data.id, String(doc.data.slug)]));
+  const lessons = docs
+    .filter((doc) => doc.data.kind === "lesson")
+    .map((doc) => ({ doc, topic: topicSlugs.get(doc.data.topic_id), slug: String(doc.data.slug), order: Number(doc.data.order) }));
+  return (place) => {
+    const found = lessons.find((entry) => entry.topic === place.topic && (place.slug !== undefined ? entry.slug === place.slug : entry.order === place.order));
+    if (!found) return fallback?.(place);
+    try {
+      return { refs: reusableRefs(found.doc) };
+    } catch {
+      return undefined;
+    }
+  };
+}
+
+const placeText = (place: ReusePlace) => (place.slug !== undefined ? `${place.topic}/${place.slug}` : `bài ${place.order} của ${place.topic}`);
+
+/**
+ * image_reuse_target_missing (warning, SK-071 tester 29/11): a brief that reuses a picture of another
+ * lesson ("Dùng lại hình `<key>` ở bài `<topic>/<lesson>`", "ở bài hai", `<topic>/<lesson>/<key>`, or
+ * a part of a composed brief) whose lesson no longer has that key (dropped tray keys still count:
+ * legacy_tray_images), or a lesson that does not exist. A lesson the lookup does not know (JSON
+ * validate without that file) is not checked. A brief without any key in it is left to checkBriefs.
+ */
+function checkReuseTargets(doc: AgeDoc, here: Here, lookup: ReuseLookup, push: Push) {
+  for (const ref of refsOf(doc)) {
+    const brief = ref.image.brief;
+    const wanted: { tokens: string[]; place: ReusePlace }[] = [];
+    if (isComposedBrief(brief)) {
+      for (const reuse of composedReuses(brief, [], ref.key, here)) {
+        const lesson = reuse.part.lesson;
+        if (lesson === undefined) continue;
+        const cut = lesson.lastIndexOf("/");
+        wanted.push({ tokens: [reuse.part.same_as], place: { topic: lesson.slice(0, cut), slug: lesson.slice(cut + 1) } });
+      }
+    } else {
+      const cross = crossReuse(brief, here);
+      const topic = cross?.lesson.topic ?? here.topic;
+      if (cross && topic !== undefined && cross.tokens.length > 0) {
+        wanted.push({ tokens: cross.tokens, place: { topic, ...(cross.lesson.slug !== undefined ? { slug: cross.lesson.slug } : { order: cross.lesson.order }) } });
+      }
+    }
+    for (const { tokens, place } of wanted) {
+      const target = lookup(place);
+      if (target === undefined) continue;
+      const names = tokens.map((token) => `\`${token}\``).join(", ");
+      if (target === "missing") {
+        push(doc, `${ref.pointer}/brief`, "image_reuse_target_missing", `brief của hình ${ref.key} dùng lại hình ${names} ở bài ${placeText(place)}, nhưng không có bài đó; sửa tên bài trong brief (\`<chủ đề>/<slug bài>\`) hoặc tìm ảnh mới`);
+      } else if (!tokens.some((token) => findRef(target.refs, token) !== undefined)) {
+        push(doc, `${ref.pointer}/brief`, "image_reuse_target_missing", `brief của hình ${ref.key} dùng lại hình ${names} ở bài ${placeText(place)}, nhưng bài đó không còn hình này; trỏ sang hình đang có của bài đó (vd ảnh ô Học) hoặc tìm ảnh mới`);
+      }
     }
   }
 }
@@ -495,13 +692,17 @@ function checkQuiz(doc: AgeDoc, quiz: QuizItem[], authoring: Authoring, group: s
 function checkWords(doc: AgeDoc, max: number, group: string, push: Push) {
   for (const { pointer, node } of collectSpoken(doc.data.kind, doc.data)) {
     // SK-070: a group fact has its own rule (fact_words_en, an error): one line per problem.
-    if (GROUP_FACT.test(pointer)) continue;
+    // SK-084: a hint too (hint_too_long counts the whole hint, so it covers each of its sentences).
+    if (GROUP_FACT.test(pointer) || ITEM_HINT.test(pointer)) continue;
     for (const sentence of sentencesOf(node.en)) {
       const n = countWords(sentence);
       if (n > max) push(doc, `${pointer}/en`, "age_words_en", `câu EN ${n} từ, nhóm ${group} tối đa ${max}: "${sentence}"`);
     }
   }
 }
+
+/** JSON pointer of the hint of a warm-up or quiz item: /warmup/<i>/hint, /quiz/<i>/hint. */
+const ITEM_HINT = /^\/(warmup|quiz)\/\d+\/hint$/;
 
 /** JSON pointer of the fact of an explore_groups group: /learn/<b>/groups/<g>/fact. */
 const GROUP_FACT = /^\/learn\/\d+\/groups\/\d+\/fact$/;
@@ -780,6 +981,136 @@ function checkFactUnitsVi(lesson: AgeDoc, pointer: string, vi: string, rule: Fac
   if (rule.degrees === "never") push(lesson, pointer, "fact_numbers", `fact VI nói nhiệt độ bằng độ (${degrees.map((n) => `"${n} độ"`).join(", ")}), nhóm ${group} không dùng: "${vi}"`);
   else if (!degrees.every((n) => n === "không" || n === "một trăm")) {
     push(lesson, pointer, "fact_numbers", `fact VI nói độ khác "không độ" / "một trăm độ" viết bằng chữ; nhóm ${group} chỉ dùng hai mốc đó (SK-067): "${vi}"`);
+  }
+}
+
+/**
+ * SK-084: text compared by hint_reveals_answer: lower case, no diacritics ("đ" as "d"), letters and
+ * digits only, single spaces. "Chim cánh cụt!" -> "chim canh cut".
+ */
+export function foldText(text: string): string {
+  return text.toLowerCase().normalize("NFD").replace(/\p{M}/gu, "").replace(/đ/g, "d").replace(/[^\p{L}\p{N}]+/gu, " ").trim();
+}
+
+const EN_ARTICLE = /^(a|an|the) /;
+
+/**
+ * SK-084: does `hint` (one language) say `label` of a right answer? Whole words, folded (foldText).
+ * EN: a leading article of the label is dropped and its last word may differ by -s, -es, -ed, -ing
+ * (sameWord), so "Look at the birds" says "A bird". A label of 3 letters or fewer once folded must
+ * also match with its diacritics (VI "cá" is not "cả", "cà"), else short words would match by chance.
+ */
+export function hintSays(hint: string, label: string, lang: "en" | "vi"): boolean {
+  let wanted = foldText(label);
+  if (lang === "en") wanted = wanted.replace(EN_ARTICLE, "");
+  if (!/[\p{L}\p{N}]/u.test(wanted) || wanted.replace(/ /g, "").length < 2) return false;
+  const short = wanted.replace(/ /g, "").length <= 3;
+  const exact = (text: string) => text.toLowerCase().normalize("NFC").replace(/[^\p{L}\p{N}]+/gu, " ").trim();
+  const hintTokens = (short ? exact(hint) : foldText(hint)).split(" ");
+  const labelTokens = (short ? exact(lang === "en" ? label.replace(/^\s*(a|an|the)\s+/i, "") : label) : wanted).split(" ");
+  const k = labelTokens.length;
+  for (let i = 0; i + k <= hintTokens.length; i++) {
+    const window = hintTokens.slice(i, i + k);
+    const head = window.slice(0, -1).every((token, j) => token === labelTokens[j]);
+    if (!head) continue;
+    const [last, want] = [window[k - 1]!, labelTokens[k - 1]!];
+    if (last === want || (lang === "en" && sameWord(last, want))) return true;
+  }
+  return false;
+}
+
+/**
+ * SK-084, TEMPLATE "Thứ tự trên màn" (SK-047): the app shuffles options and cards, so a hint never
+ * names a place on the screen. EN: a place word before a card word ("the first card", "the last
+ * picture", "the left one", "the top box"), "on/to the left/right", "left-hand", "the one above".
+ * VI: a card word before a place word ("thẻ đầu", "hình bên trái", "ô cuối cùng"), "bên trái/phải".
+ * Time words alone ("What happens first?", "at the end") are fine: order_sequence hints use them.
+ * A capitalised place word inside a sentence is the name of a Học box, not a place: "Remember the
+ * Middle picture.", "Em nhớ lại ô Cuối chuỗi nhé." are fine (whether that box gives the answer away
+ * is hint_reveals_answer's job when its name is the answer).
+ * Returns the phrases found (lower case).
+ */
+const EN_PLACE = [
+  /(?<!\p{L})(?:first|second|third|last|middle|top|bottom|left|leftmost|rightmost)\s+(?:card|picture|photo|image|one|option|box|tile|button|answer|choice)s?(?!\p{L})/gu,
+  /(?<!\p{L})right\s+(?:card|picture|photo|image|box|tile|button|side)s?(?!\p{L})/gu,
+  /(?<!\p{L})(?:on|to)\s+the\s+(?:left|right)(?!\p{L})/gu,
+  /(?<!\p{L})(?:left|right)-hand(?!\p{L})/gu,
+  /(?<!\p{L})the\s+one\s+(?:above|below|beside|next\s+to)(?!\p{L})/gu,
+];
+const VI_PLACE = [
+  /(?<!\p{L})(?:thẻ|hình|ảnh|ô|lựa chọn|đáp án|bức|tấm)\s+(?:ở\s+)?(?:đầu tiên|đầu|thứ nhất|thứ hai|thứ ba|cuối cùng|cuối|giữa|bên trái|bên phải|trên cùng|dưới cùng)(?!\p{L})/gu,
+  /(?<!\p{L})bên\s+(?:trái|phải)(?!\p{L})/gu,
+];
+export function hintPlaces(text: string, lang: "en" | "vi"): string[] {
+  const original = text.normalize("NFC");
+  // toLowerCase keeps the length of these scripts, so match places index the original text.
+  const lower = original.toLowerCase();
+  const sentenceStart = (at: number) => /^[\s"“'(]*$/.test(original.slice(0, at)) || /[.!?…][\s"“'(]*$/.test(original.slice(0, at));
+  const found: { at: number; end: number; text: string }[] = [];
+  for (const pattern of lang === "en" ? EN_PLACE : VI_PLACE) {
+    for (const match of lower.matchAll(pattern)) {
+      const at = match.index!;
+      const end = at + match[0].length;
+      const words = [...original.slice(at, end).matchAll(/\p{L}+/gu)];
+      const named = words.some((word, j) => /^\p{Lu}/u.test(word[0]) && !(j === 0 && sentenceStart(at)));
+      if (!named) found.push({ at, end, text: match[0].replace(/\s+/g, " ") });
+    }
+  }
+  // One phrase per place: "thẻ bên trái" also matches "bên trái"; keep the longer one.
+  found.sort((a, b) => a.at - b.at || b.end - a.end);
+  const kept: typeof found = [];
+  for (const entry of found) if (!kept.some((other) => entry.at >= other.at && entry.end <= other.end)) kept.push(entry);
+  return kept.map((entry) => entry.text);
+}
+
+/** Placeholder hints ("TODO", "…", "?"): no real text yet. */
+const HINT_PLACEHOLDER = /^\s*(?:todo|tbd|xxx|\.\.\.|…|\?+|-+|\[.*\])\s*$/iu;
+
+type HintItem = QuizItem & { hint?: SpokenText; answer?: unknown };
+
+/** Labels of the right answers: right options (single, multi, picture_bar_chart), bank words in answers. None for true_false, order_sequence. */
+function rightLabels(item: HintItem): Entry[] {
+  if (item.format === "fill_blank_bank") return (item.answers ?? []).map((key) => item.bank?.find((word) => word.key === key)).filter((word): word is Entry => word !== undefined);
+  return (item.options ?? []).filter((option) => option.correct === true);
+}
+
+/**
+ * SK-084: `hint` of every warm-up and quiz item, every age group (all warnings):
+ * - hint_missing: no hint, a side without a letter or digit, or a placeholder ("TODO", "…").
+ *   content-schema already requires hint.en and hint.vi (non-blank), so on valid content it only
+ *   catches placeholders.
+ * - hint_reveals_answer: hint.en says label.en, or hint.vi says label.vi, of a right answer (hintSays).
+ *   One line per item and language, all labels found in it. Not for true_false, order_sequence.
+ * - hint_too_long: words of the whole hint.en (countWords) above max_words_en of the group. The hint
+ *   is one sentence (TEMPLATE), so age_words_en leaves hints to this code.
+ * - hint_names_position: hint.en or hint.vi names a place on the screen (hintPlaces).
+ */
+function checkHints(lesson: AgeDoc, max: number | undefined, group: string, push: Push) {
+  for (const section of SECTIONS) {
+    ((lesson.data[section.field] ?? []) as HintItem[]).forEach((item, i) => {
+      const pointer = `/${section.field}/${i}/hint`;
+      const hint = item.hint;
+      const blank = (text: string | undefined) => text === undefined || !/[\p{L}\p{N}]/u.test(text) || HINT_PLACEHOLDER.test(text);
+      if (!hint || blank(hint.en) || blank(hint.vi)) {
+        const sides = !hint ? "không có hint" : (["en", "vi"] as const).filter((lang) => blank(hint[lang])).map((lang) => `hint.${lang} ${hint[lang] === undefined ? "thiếu" : `là "${hint[lang]}"`}`).join(", ");
+        push(lesson, pointer, "hint_missing", `câu ${item.key} (${section.name}): ${sides}; mọi câu có gợi ý dẫn đường (TEMPLATE mục Quiz; Explorer tự đọc sau 8 s đứng im, SK-084)`);
+        if (!hint) return;
+      }
+      const labels = rightLabels(item);
+      for (const lang of ["en", "vi"] as const) {
+        const text = hint[lang];
+        if (text === undefined || blank(text)) continue;
+        const said = labels.map((entry) => (entry.label as SpokenText | undefined)?.[lang]).filter((label): label is string => label !== undefined && hintSays(text, label, lang));
+        if (said.length > 0) push(lesson, `${pointer}/${lang}`, "hint_reveals_answer", `câu ${item.key}: hint.${lang} nói tên đáp án đúng (${said.map((label) => `"${label}"`).join(", ")}): "${text}"; gợi ý trỏ tới điều nhìn thấy hay cách nghĩ, không gọi tên đáp án (TEMPLATE mục Quiz, SK-084)`);
+        const places = hintPlaces(text, lang);
+        if (places.length > 0) push(lesson, `${pointer}/${lang}`, "hint_names_position", `câu ${item.key}: hint.${lang} nói vị trí trên màn (${places.map((place) => `"${place}"`).join(", ")}): "${text}"; app xáo thứ tự lựa chọn, gọi vật bằng tên hay điều nhìn thấy (TEMPLATE SK-047, SK-084)`);
+      }
+      if (max !== undefined && hint.en !== undefined && !blank(hint.en)) {
+        const n = countWords(hint.en);
+        const sentences = sentencesOf(hint.en).length;
+        if (n > max) push(lesson, `${pointer}/en`, "hint_too_long", `câu ${item.key}: hint EN ${n} từ${sentences > 1 ? ` (${sentences} câu)` : ""}, nhóm ${group} tối đa ${max} (một câu): "${hint.en}"`);
+      }
+    });
   }
 }
 

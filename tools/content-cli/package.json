@@ -15,6 +15,7 @@
     "ids": "node src/cli.ts ids",
     "images": "node src/cli.ts images",
     "ui-voice": "node src/cli.ts ui-voice",
+    "quiz": "node src/cli.ts quiz",
     "make-age-fixtures": "node scripts/make-age-fixtures.ts",
     "fetch-model": "node src/cli.ts fetch-model",
     "test": "node --test \"test/*.test.ts\"",

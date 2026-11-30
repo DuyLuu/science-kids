@@ -10,14 +10,22 @@
 // default. A field with an empty value counts as absent.
 import { randomUUID } from "node:crypto";
 import path from "node:path";
+import { legacyPlayRefs } from "../images/slots.ts";
 import { escapeToken } from "../json-pointer.ts";
 import { Locator } from "./locator.ts";
 import { didYouMean, NEEDS_CHECK, suggest, type MdIssue } from "./source.ts";
 import type { Block, Child, Field, ParsedMd, Section } from "./syntax.ts";
 
-export const QUIZ_FORMATS_MD = ["single_choice", "multi_choice", "true_false", "fill_blank_bank", "order_sequence", "picture_bar_chart"] as const;
+export const QUIZ_FORMATS_MD = ["single_choice", "multi_choice", "true_false", "fill_blank_bank", "order_sequence", "picture_bar_chart", "arrange_board"] as const;
 export const LEARN_TYPES = ["explore_groups", "sentence_card", "word_list"] as const;
-export const PLAY_TYPES = ["build_tray", "sort_into_groups"] as const;
+/** Types a ## Chơi block may have in markdown. build_tray is still read (SK-078) but never written: see LEGACY_PLAY_TYPES. */
+export const PLAY_TYPES = ["build_tray", "sort_into_groups", "arrange_board"] as const;
+/**
+ * SK-078: Chơi types read through (md checks, ids) and then left out of the JSON: the lesson has no
+ * `play` key and goes Học → Quiz. The block stays in markdown as material for SK-071 step 2 / SK-079;
+ * validate reports it once as play_legacy_tray (validate/age-rules.ts).
+ */
+export const LEGACY_PLAY_TYPES: readonly string[] = ["build_tray"];
 export const DIFFICULTY_KEYS = ["abstraction", "prior_knowledge", "misconception", "vocabulary", "science_skill"] as const;
 const UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/;
 /** Fields only a ### (question, block, word, card) has: seeing one inside another block means a deleted heading. */
@@ -40,7 +48,8 @@ export type Lookup = {
   lessonRefs(): string[];
 };
 
-export type Converted = { doc: ParsedMd; data: Json; loc: Locator; issues: MdIssue[]; ids: IdSlot[]; topicRef?: TopicRef };
+/** legacyPlay (SK-078): the ## Chơi block read but left out of `data` (a build_tray). */
+export type Converted = { doc: ParsedMd; data: Json; loc: Locator; issues: MdIssue[]; ids: IdSlot[]; topicRef?: TopicRef; legacyPlay?: { type: string; block: Json } };
 
 /** `merged`: some place looked like two blocks run together (a deleted heading); later key references and foreign children are then not reported. */
 type Ctx = { doc: ParsedMd; loc: Locator; issues: MdIssue[]; ids: IdSlot[]; merged: boolean };
@@ -520,6 +529,119 @@ function checkItemGroups(ctx: Ctx, block: Block, p: string, groups: Json[], item
   return groupKeys;
 }
 
+/**
+ * SK-080: the board of an arrange_board (Chơi block or quiz item). Block lines: `layout:`, `fixed:`
+ * (keys of #### slot, comma list), `axis.low.*` / `axis.high.*` (axis), `background_image.*` (stack,
+ * cycle). `#### slot <key>`: `answer:` (key of a #### card), `label.*`, `arrow.*` (label of the arrow
+ * that comes into this slot from the slot before; cycle: into the first slot from the last), `tick.*`
+ * (axis: measure under the slot). `#### card <key>`: `label.*`, `image.*`, `feedback.*`. Slots in
+ * file order are the board order (row, axis: left to right; stack: top down; cycle: arrow order).
+ * Returns the JSON fields in schema order: layout, slots, cards, fixed, axis, arrows, background_image.
+ */
+function arrangeBoard(ctx: Ctx, block: Block, reader: Reader, owner: string): [string, unknown][] {
+  const p = block.pointer;
+  const layoutField = reader.field("layout", `${p}/layout`);
+  const layout = layoutField?.value || undefined;
+  const fixed = reader.keys("fixed", `${p}/fixed`);
+  const low = reader.pair("axis.low", `${p}/axis/ends/low`);
+  const high = reader.pair("axis.high", `${p}/axis/ends/high`);
+  const background = reader.image("background_image", `${p}/background_image`);
+  type Extra = { answerLine?: number; arrow?: { label: Spoken; line: number }; tick?: { label: Spoken; line: number } };
+  const extras: Extra[] = [];
+  const slotBuilder: ChildBuilder = (_ctx, child, slotReader) => {
+    const cp = child.pointer;
+    const label = slotReader.pair("label", `${cp}/label`);
+    const answerField = slotReader.field("answer", `${cp}/answer`);
+    // Read here so the field is known (no md_unknown_field); their pointers are set below, once the
+    // index of the arrow or tick in its own array is known.
+    const arrow = slotReader.pair("arrow", `${cp}/arrow`);
+    const tick = slotReader.pair("tick", `${cp}/tick`);
+    extras.push({
+      answerLine: answerField?.value ? answerField.line : undefined,
+      arrow: arrow ? { label: arrow, line: ctx.loc.line(`${cp}/arrow`) } : undefined,
+      tick: tick ? { label: tick, line: ctx.loc.line(`${cp}/tick`) } : undefined,
+    });
+    return assemble([
+      ["key", child.key],
+      ["label", label],
+      ["answer", answerField?.value || undefined],
+    ]);
+  };
+  const cardBuilder: ChildBuilder = (_ctx, child, cardReader) => {
+    const cp = child.pointer;
+    const label = cardReader.pair("label", `${cp}/label`);
+    const image = cardReader.image("image", `${cp}/image`);
+    const feedback = cardReader.pair("feedback", `${cp}/feedback`);
+    return assemble([
+      ["key", child.key],
+      ["label", label],
+      ["image", image],
+      ["feedback", feedback],
+    ]);
+  };
+  const children = readChildren(ctx, block, owner, { slot: slotBuilder, card: cardBuilder }, reader.suspectMerged);
+  const slots = children.get("slot")!;
+  const cards = children.get("card")!;
+  // Tester 29/11: /slots and /cards (arrange_card_count, arrange_card_slot_count…) point at the first
+  // #### slot / #### card, not at the block heading.
+  for (const type of ["slot", "card"] as const) {
+    const first = block.children.find((child) => child.type === type);
+    if (first) ctx.loc.mark(`${p}/${type}s`, first.line);
+  }
+  const slotKeys = slots.map((slot) => String(slot.key));
+  const cardKeys = cards.map((card) => String(card.key));
+  slots.forEach((slot, i) => {
+    const line = extras[i]?.answerLine;
+    const answer = slot.answer as string | undefined;
+    if (answer !== undefined && line !== undefined && !cardKeys.includes(answer)) {
+      report(ctx, line, `${p}/slots/${i}/answer`, "md_ref_unknown", `answer: không có #### card "${answer}" trong ${block.heading}.${didYouMean(answer, cardKeys)} Đang có: ${cardKeys.join(", ") || "(chưa có)"}`);
+    }
+  });
+  checkKeys(ctx, fixed, `${p}/fixed`, slotKeys, "#### slot");
+
+  const arrows: Json[] = [];
+  extras.forEach((extra, i) => {
+    if (!extra.arrow) return;
+    const from = i > 0 ? slotKeys[i - 1] : layout === "cycle" ? slotKeys[slotKeys.length - 1] : undefined;
+    if (from === undefined || slotKeys.length < 2) {
+      report(ctx, extra.arrow.line, `${p}/slots/${i}`, "md_bad_value", `arrow: ô đầu tiên không có mũi tên đi vào (chỉ layout cycle mới có mũi tên từ ô cuối về ô đầu); arrow.* ghi ở ô mà mũi tên chỉ tới`);
+      return;
+    }
+    const at = `${p}/arrows/${arrows.length}`;
+    ctx.loc.mark(at, extra.arrow.line, "arrow");
+    ctx.loc.mark(`${at}/label`, extra.arrow.line, "arrow");
+    arrows.push({ from, to: slotKeys[i], label: extra.arrow.label });
+  });
+  if (arrows.length > 0) ctx.loc.mark(`${p}/arrows`, ctx.loc.line(`${p}/arrows/0`), "arrow");
+  const ticks: Json[] = [];
+  extras.forEach((extra, i) => {
+    if (!extra.tick) return;
+    const at = `${p}/axis/ticks/${ticks.length}`;
+    ctx.loc.mark(at, extra.tick.line, "tick");
+    ctx.loc.mark(`${at}/label`, extra.tick.line, "tick");
+    ticks.push({ slot: slotKeys[i], label: extra.tick.label });
+  });
+  let axis: Json | undefined;
+  if (low || high || ticks.length > 0) {
+    const lines = [low && ctx.loc.line(`${p}/axis/ends/low`), high && ctx.loc.line(`${p}/axis/ends/high`), ticks.length > 0 && ctx.loc.line(`${p}/axis/ticks/0`)].filter((line): line is number => typeof line === "number");
+    ctx.loc.mark(`${p}/axis`, Math.min(...lines), "axis");
+    if (low || high) ctx.loc.mark(`${p}/axis/ends`, Math.min(...lines), "axis");
+    axis = assemble([
+      ["ends", low || high ? assemble([["low", low], ["high", high]]) : undefined],
+      ["ticks", ticks.length > 0 ? ticks : undefined],
+    ]);
+  }
+  return [
+    ["layout", layout],
+    ["slots", slots],
+    ["cards", cards],
+    ["fixed", fixed?.keys],
+    ["axis", axis],
+    ["arrows", arrows.length > 0 ? arrows : undefined],
+    ["background_image", background],
+  ];
+}
+
 /** messages object from its entries; marks /messages at its first line. undefined when none is written. */
 function messagesOf(ctx: Ctx, p: string, entries: [string, unknown][]): Json | undefined {
   const object = entries.some(([, value]) => value !== undefined) ? assemble(entries) : undefined;
@@ -684,6 +806,9 @@ function quizItem(ctx: Ctx, block: Block, topic: TopicRef, lookup: Lookup): Json
       ],
       ["options", children.get("option")],
     ];
+  } else if (format === "arrange_board") {
+    // SK-080: #### slot / #### card, same lines as the Chơi block (arrangeBoard) without prompt and messages.
+    extra = arrangeBoard(ctx, block, reader, owner);
   }
   reader.finish();
   return assemble([...base, ...extra]);
@@ -787,6 +912,12 @@ function lessonBlock(ctx: Ctx, block: Block, allowedTypes: readonly string[], se
       ["items", items],
       ["messages", messagesOf(ctx, p, messages)],
     ];
+  } else if (type === "arrange_board") {
+    // SK-080: the board (arrangeBoard) between prompt and messages, the key order of the schema.
+    const prompt = reader.pair("prompt", `${p}/prompt`);
+    const messages: [string, unknown][] = ["start", "done"].map((name) => [name, reader.pair(`messages.${name}`, `${p}/messages/${name}`)]);
+    const board = arrangeBoard(ctx, block, reader, owner);
+    extra = [["prompt", prompt], ...board, ["messages", messagesOf(ctx, p, messages)]];
   }
   reader.finish();
   return assemble([...base, ...extra]);
@@ -979,6 +1110,8 @@ export function convertLesson(doc: ParsedMd, topic: TopicRef, lookup: Lookup): C
   const sensitive = fm.bool("sensitive", "/sensitive");
   const archived = fm.bool("archived", "/archived");
   const aiDraft = fm.bool("ai_draft", "/ai_draft");
+  // SK-080: optional thinking tool of the lesson (content-schema checks the 12 values).
+  const thinkingTool = fm.str("thinking_tool", "/thinking_tool");
   fm.finish();
   requireFrontmatter(ctx, doc, fm, REQUIRED_FRONTMATTER.lesson);
 
@@ -1007,13 +1140,19 @@ export function convertLesson(doc: ParsedMd, topic: TopicRef, lookup: Lookup): C
 
   const playSection = blocksOf(doc, "play");
   markSection(ctx, playSection.entry);
+  // SK-078: ## Chơi is optional (no section = no `play` key). A build_tray block is read like any
+  // block (md errors, ids) and then dropped: legacyPlay tells validate to warn play_legacy_tray.
   let play: Json | undefined;
+  let legacyPlay: { type: string; block: Json } | undefined;
   if (playSection.entry && playSection.blocks.length === 0 && playSection.entry.orphan === undefined) {
-    report(ctx, playSection.entry.line, "/play", "md_block_count", `## Chơi cần đúng một ### (block chơi, vd "### tray" với "type: build_tray"); đang trống`);
+    report(ctx, playSection.entry.line, "/play", "md_block_count", `## Chơi cần đúng một ### (block chơi, vd "### tray" với "type: sort_into_groups"); đang trống. Bài không có Chơi thì bỏ cả dòng "## Chơi"`);
   }
   playSection.blocks.forEach((block, i) => {
-    if (i === 0) play = lessonBlock(ctx, block, PLAY_TYPES, "Chơi", (check) => later.push(check));
-    else report(ctx, block.line, "/play", "md_block_count", `## Chơi chỉ có một ### (block chơi); "${block.heading}" là ### thứ ${i + 1}`);
+    if (i === 0) {
+      const read = lessonBlock(ctx, block, PLAY_TYPES, "Chơi", (check) => later.push(check));
+      if (typeof read.type === "string" && LEGACY_PLAY_TYPES.includes(read.type)) legacyPlay = { type: read.type, block: read };
+      else play = read;
+    } else report(ctx, block.line, "/play", "md_block_count", `## Chơi chỉ có một ### (block chơi); "${block.heading}" là ### thứ ${i + 1}`);
   });
 
   const quiz = quizSection("quiz");
@@ -1063,14 +1202,28 @@ export function convertLesson(doc: ParsedMd, topic: TopicRef, lookup: Lookup): C
     ["sensitive", sensitive],
     ["archived", archived],
     ["ai_draft", aiDraft],
+    ["thinking_tool", thinkingTool],
     ["warmup", warmup],
     ["learn", learn],
     ["play", play],
+    ["legacy_tray_images", legacyPlay ? legacyTrayImages(legacyPlay.block) : undefined],
     ["quiz", quiz],
     ["vocab", vocab],
     ["reward", reward],
   ]);
-  return { doc, data, loc: ctx.loc, issues: ctx.issues, ids: ctx.ids };
+  return { doc, data, loc: ctx.loc, issues: ctx.issues, ids: ctx.ids, ...(legacyPlay ? { legacyPlay } : {}) };
+}
+
+/**
+ * SK-078: image keys of the dropped build_tray (selection-file keys, "tray.tray_sea"), written into
+ * the JSON as legacy_tray_images so the JSON path (validate on .build/json, tts, build) knows them
+ * too: reuse briefs naming a tray picture resolve, build skips exactly these selection keys. build
+ * removes the field from the pack. Undefined when the block has no well-formed item picture.
+ */
+const LEGACY_IMAGE_KEY = /^[a-z][a-z0-9_]{0,39}(\.[a-z][a-z0-9_]{0,39})+$/;
+function legacyTrayImages(block: Json): string[] | undefined {
+  const keys = [...new Set(legacyPlayRefs({}, block).map((ref) => ref.key))].filter((key) => LEGACY_IMAGE_KEY.test(key));
+  return keys.length > 0 ? keys : undefined;
 }
 
 function basename(file: string): string {

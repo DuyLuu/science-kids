@@ -8,7 +8,7 @@
   "additionalProperties": false,
   "properties": {
     "$schema": { "type": "string" },
-    "suite": { "enum": ["item-scoring", "lesson-score", "stars", "streak", "local-date", "warmup-selection", "build-tray", "sort-into-groups", "key-point-pictures"] },
+    "suite": { "enum": ["item-scoring", "lesson-score", "stars", "streak", "local-date", "warmup-selection", "build-tray", "sort-into-groups", "arrange-board", "arrange-board-scoring", "key-point-pictures"] },
     "version": { "const": 1 },
     "source": { "type": "string", "minLength": 1 },
     "function": { "type": "string", "minLength": 1 },
@@ -67,6 +67,16 @@
         "id": { "pattern": "^sort-into-groups-[0-9]{3}$" },
         "input": { "$ref": "#/$defs/SortInput" },
         "expected": { "oneOf": [ { "$ref": "#/$defs/SortResult" }, { "$ref": "#/$defs/SortError" } ] } } } } } } },
+    { "if": { "properties": { "suite": { "const": "arrange-board" } } },
+      "then": { "properties": { "cases": { "items": { "properties": {
+        "id": { "pattern": "^arrange-board-[0-9]{3}$" },
+        "input": { "$ref": "#/$defs/ArrangeInput" },
+        "expected": { "oneOf": [ { "$ref": "#/$defs/ArrangeResult" }, { "$ref": "#/$defs/ArrangeError" } ] } } } } } } },
+    { "if": { "properties": { "suite": { "const": "arrange-board-scoring" } } },
+      "then": { "properties": { "cases": { "items": { "properties": {
+        "id": { "pattern": "^arrange-board-scoring-[0-9]{3}$" },
+        "input": { "$ref": "#/$defs/ArrangeScoringInput" },
+        "expected": { "oneOf": [ { "$ref": "#/$defs/ArrangeScoringResult" }, { "$ref": "#/$defs/ArrangeScoringError" } ] } } } } } } },
     { "if": { "properties": { "suite": { "const": "key-point-pictures" } } },
       "then": { "properties": { "cases": { "items": { "properties": {
         "id": { "pattern": "^key-point-pictures-[0-9]{3}$" },
@@ -106,6 +116,14 @@
     "RulePartialOrderMin": { "oneOf": [ { "type": "null" }, { "type": "integer", "minimum": 1 } ] },
     "RuleMasteryGapDays": { "type": "integer", "minimum": 0 },
     "RuleRestDaysPerWeek": { "type": "integer", "minimum": 0, "maximum": 6 },
+    "RulePlayMode": {
+      "description": "SK-071 bước 2: cách chơi của sort_into_groups. all_at_once (mặc định khi vắng khoá; trước 29/11 vector gọi là free, đổi cho khớp rules.schema.json của content-cli và Swift) = mọi giỏ mở cùng lúc, có bước nhấc thẻ lên. one_group_at_a_time = mỗi lúc chỉ một giỏ nhận thẻ, một chạm là một quyết định. Chế độ nằm ở rules vì nội dung bài không đổi trường nào.",
+      "enum": ["all_at_once", "one_group_at_a_time"]
+    },
+    "RuleArrangeMode": {
+      "description": "SK-080: cách chơi của arrange_board. one_slot_at_a_time (Explorer, quyết định 11) = ô sáng lần lượt, chạm thẻ là đặt luôn, không nút Xong. check_all (Discoverer, Scientist; mặc định khi vắng khoá) = ráp hết rồi bấm Kiểm tra, tối đa max_tries lần chấm. Chế độ nằm ở rules vì nội dung bài không đổi trường nào.",
+      "enum": ["one_slot_at_a_time", "check_all"]
+    },
     "Rules": {
       "description": "Bản sao tham số của content/rules.json (B5.3). Phải giống hệt nhau ở mọi file.",
       "type": "object",
@@ -117,7 +135,9 @@
         "pass_threshold": { "$ref": "#/$defs/Fraction" },
         "mastery_gap_days": { "$ref": "#/$defs/RuleMasteryGapDays" },
         "rest_days_per_week": { "$ref": "#/$defs/RuleRestDaysPerWeek" },
-        "warmup": { "$ref": "#/$defs/WarmupRules" }
+        "warmup": { "$ref": "#/$defs/WarmupRules" },
+        "play_mode": { "$ref": "#/$defs/RulePlayMode" },
+        "arrange_mode": { "$ref": "#/$defs/RuleArrangeMode" }
       }
     },
     "RulesOverride": {
@@ -129,7 +149,9 @@
         "pass_threshold": { "$ref": "#/$defs/Fraction" },
         "mastery_gap_days": { "$ref": "#/$defs/RuleMasteryGapDays" },
         "rest_days_per_week": { "$ref": "#/$defs/RuleRestDaysPerWeek" },
-        "warmup": { "$ref": "#/$defs/WarmupRules" }
+        "warmup": { "$ref": "#/$defs/WarmupRules" },
+        "play_mode": { "$ref": "#/$defs/RulePlayMode" },
+        "arrange_mode": { "$ref": "#/$defs/RuleArrangeMode" }
       }
     },
     "Case": {
@@ -369,16 +391,155 @@
           "additionalProperties": { "type": "integer", "minimum": 1 }
         },
         "hinted": {
-          "description": "Thẻ chưa xếp đã sai từ rules.max_tries lần trở lên: giỏ đúng của thẻ sáng lên. Theo thứ tự thẻ trong block.",
+          "description": "play_mode all_at_once: thẻ chưa xếp đã sai từ rules.max_tries lần trở lên (giỏ đúng của thẻ sáng lên). play_mode one_group_at_a_time (SK-071/T7): sai từ max_tries lần trở lên cộng dồn TRONG giỏ đang mở thì mọi thẻ đúng chưa xếp của giỏ đó sáng lên. Cả hai theo thứ tự thẻ trong block.",
           "type": "array", "uniqueItems": true, "items": { "$ref": "#/$defs/Key" }
         },
+        "current_group": {
+          "description": "Chỉ có ở play_mode one_group_at_a_time (SK-071/T5): giỏ đang mở = giỏ đầu tiên theo thứ tự block.groups còn thẻ chưa xếp, null khi mọi giỏ đã đóng. Suy ra từ placed nên input không cần trường nào thêm. Chế độ all_at_once không trả khoá này.",
+          "anyOf": [ { "$ref": "#/$defs/Key" }, { "type": "null" } ]
+        },
         "done": { "type": "boolean" },
-        "message": { "type": "string", "pattern": "^(start|pick_first|done|(pick|locked|wrong|shelf|right)\\.[a-z][a-z0-9_]{0,39})$" }
+        "message": { "type": "string", "pattern": "^(start|pick_first|done|(pick|locked|wrong|shelf|right|placed|group_done)\\.[a-z][a-z0-9_]{0,39})$" }
       }
     },
     "SortError": {
       "type": "object", "required": ["error"], "additionalProperties": false,
       "properties": { "error": { "enum": ["unknown_item", "unknown_group", "invalid_placed"] } }
+    },
+
+    "ArrangeBlock": {
+      "description": "Phần luật của block arrange_board (SK-080 đợt 0, bảng Hình dạng): layout, ô và thẻ đúng của từng ô, kho thẻ, ô mốc, mũi tên. Bỏ mọi chữ hiển thị (label, image, feedback, messages, axis.ends, background_image) và phần chưa làm trước beta (distractors, follow_up).",
+      "type": "object",
+      "required": ["layout", "slots", "cards", "fixed"],
+      "additionalProperties": false,
+      "properties": {
+        "layout": {
+          "description": "Bốn layout của đợt 1. tree, table, groups, venn là đợt 2 (groups dùng lại vector sort-into-groups.json).",
+          "enum": ["row", "cycle", "axis", "stack"]
+        },
+        "slots": {
+          "description": "Ô trên bảng, theo thứ tự hiện trên màn: row và axis trái → phải, stack trên → xuống, cycle theo chiều mũi tên (SK-080/T2).",
+          "type": "array", "minItems": 2, "maxItems": 6,
+          "items": {
+            "type": "object", "required": ["key", "answer"], "additionalProperties": false,
+            "properties": { "key": { "$ref": "#/$defs/Key" }, "answer": { "$ref": "#/$defs/Key" } }
+          }
+        },
+        "cards": {
+          "description": "Thẻ của bài, kể cả thẻ đáp án của ô mốc (thẻ đó hiện trên bảng, không có trong kho).",
+          "type": "array", "minItems": 2, "maxItems": 6, "items": { "$ref": "#/$defs/KeyOnly" }
+        },
+        "fixed": {
+          "description": "Khoá ô đặt sẵn làm mốc; cycle luôn có ít nhất một (SK-080 quyết định 7). Kiểu string chứ không phải Key, để dựng được ca khoá lạ.",
+          "type": "array", "uniqueItems": true, "items": { "type": "string", "minLength": 1, "maxLength": 64 }
+        },
+        "arrows": {
+          "description": "Chỉ row và cycle. Nhãn mũi tên là chữ hiển thị nên bỏ; vector chỉ giữ from, to để kiểm khoá ô có thật.",
+          "type": "array",
+          "items": {
+            "type": "object", "required": ["from", "to"], "additionalProperties": false,
+            "properties": { "from": { "type": "string", "minLength": 1, "maxLength": 64 }, "to": { "type": "string", "minLength": 1, "maxLength": 64 } }
+          }
+        }
+      }
+    },
+    "ArrangePlacement": {
+      "description": "Bảng đang có gì: {ô: thẻ}, đúng hình dạng quiz_answers.answer của SK-080 (SK-080/T1). Ô mốc không nằm ở input (SK-080/T10) nhưng có ở output.",
+      "type": "object",
+      "propertyNames": { "pattern": "^[a-z][a-z0-9_]{0,39}$" },
+      "additionalProperties": { "type": "string", "minLength": 1, "maxLength": 64 }
+    },
+    "ArrangeAction": {
+      "description": "Một thao tác của bé: chạm thẻ trong kho (card), đặt thẻ vào ô (card + to, chạm thẻ rồi chạm ô hoặc kéo), nhấc thẻ khỏi ô (take), bấm nút Kiểm tra (check). Không có thao tác \"nhấc lên\" riêng vì kết quả không có held (SK-080/T3).",
+      "type": "object",
+      "oneOf": [
+        { "required": ["card"], "additionalProperties": false,
+          "properties": {
+            "card": { "type": "string", "minLength": 1, "maxLength": 64 },
+            "to": { "type": "string", "minLength": 1, "maxLength": 64 }
+          } },
+        { "required": ["take"], "additionalProperties": false,
+          "properties": { "take": { "type": "string", "minLength": 1, "maxLength": 64 } } },
+        { "required": ["check"], "additionalProperties": false,
+          "properties": { "check": { "const": true } } }
+      ]
+    },
+    "ArrangeInput": {
+      "type": "object", "required": ["block", "placed", "actions"], "additionalProperties": false,
+      "properties": {
+        "block": { "$ref": "#/$defs/ArrangeBlock" },
+        "placed": { "$ref": "#/$defs/ArrangePlacement" },
+        "actions": { "type": "array", "items": { "$ref": "#/$defs/ArrangeAction" } }
+      }
+    },
+    "ArrangeResult": {
+      "type": "object",
+      "required": ["placed", "locked", "wrong_counts", "hinted", "tries", "done", "message"],
+      "additionalProperties": false,
+      "properties": {
+        "placed": { "$ref": "#/$defs/ArrangePlacement" },
+        "locked": {
+          "description": "Ô đã chốt đúng, theo thứ tự slots[]: ô mốc từ đầu; one_slot_at_a_time thì mọi ô có thẻ đều khoá; check_all thì chỉ ô đã qua một lần chấm đúng (SK-047).",
+          "type": "array", "uniqueItems": true, "items": { "$ref": "#/$defs/Key" }
+        },
+        "wrong_counts": {
+          "description": "Số lần đặt sai của từng thẻ, chỉ ghi thẻ đã sai ít nhất một lần, theo thứ tự thẻ trong block (SK-080/T4).",
+          "type": "object", "propertyNames": { "pattern": "^[a-z][a-z0-9_]{0,39}$" },
+          "additionalProperties": { "type": "integer", "minimum": 1 }
+        },
+        "hinted": {
+          "description": "one_slot_at_a_time (SK-080/T5): [thẻ đúng của ô đang sáng] khi sai ≥ max_tries lần cộng dồn trong chính ô đó, rỗng khi chưa tới ngưỡng hay đã xong. check_all: luôn rỗng (SK-080/T6).",
+          "type": "array", "uniqueItems": true, "maxItems": 1, "items": { "$ref": "#/$defs/Key" }
+        },
+        "tries": {
+          "description": "Số lần bấm Kiểm tra đã dùng (SK-080/T7). one_slot_at_a_time luôn 0 vì không có nút Xong; lần bấm khi bảng chưa đủ (fill_all) không tính.",
+          "type": "integer", "minimum": 0
+        },
+        "done": { "type": "boolean" },
+        "message": { "type": "string", "pattern": "^(start|done|revealed|check_partial|fill_all|pick_slot|no_check|no_take|(placed|wrong|took)\\.[a-z][a-z0-9_]{0,39}|(closed|fixed|empty)\\.[a-z][a-z0-9_]{0,39})$" }
+      }
+    },
+    "ArrangeError": {
+      "type": "object", "required": ["error"], "additionalProperties": false,
+      "properties": { "error": { "enum": ["cycle_needs_fixed", "unknown_card", "unknown_slot", "invalid_placed"] } }
+    },
+    "ArrangeScoringInput": {
+      "description": "SK-080 đợt 1: một câu quiz format arrange_board, từ bảng trống (placed luôn rỗng ở bộ này) tới lúc chấm xong.",
+      "type": "object", "required": ["block", "actions"], "additionalProperties": false,
+      "properties": {
+        "block": { "$ref": "#/$defs/ArrangeBlock" },
+        "actions": { "type": "array", "items": { "$ref": "#/$defs/ArrangeAction" } }
+      }
+    },
+    "ArrangeScoringResult": {
+      "description": "Kết quả của score_item (points, try_results, final_correct, tries_used) cộng hai trường của tầng bảng để đọc vector cho dễ.",
+      "type": "object",
+      "required": ["board_message", "board_tries", "points", "try_results", "final_correct", "tries_used"],
+      "additionalProperties": false,
+      "properties": {
+        "board_message": {
+          "description": "message của arrange_board khi done: done (bé ráp đúng) hay revealed (hết lượt, app hiện thẻ đúng). Chỉ hai giá trị này mới chấm được câu.",
+          "enum": ["done", "revealed"]
+        },
+        "board_tries": {
+          "description": "Số lần bấm Kiểm tra CÓ CHẤM của tầng bảng; bằng tries_used của tầng điểm (fill_all không tính).",
+          "type": "integer", "minimum": 1
+        },
+        "points": { "type": "integer", "minimum": 0, "maximum": 1 },
+        "try_results": { "type": "array", "minItems": 1, "items": { "type": "boolean" } },
+        "final_correct": { "type": "boolean" },
+        "tries_used": { "type": "integer", "minimum": 1 }
+      }
+    },
+    "ArrangeScoringError": {
+      "description": "Lỗi tầng bảng (bốn mã đầu, truyền thẳng lên) · board_not_done khi bảng chưa xong · lỗi tầng điểm của item-scoring.",
+      "type": "object", "required": ["error"], "additionalProperties": false,
+      "properties": {
+        "error": {
+          "enum": ["cycle_needs_fixed", "unknown_card", "unknown_slot", "invalid_placed", "board_not_done",
+            "no_tries", "too_many_tries", "invalid_answer", "try_after_correct"]
+        }
+      }
     },
 
     "KeyPointInput": {

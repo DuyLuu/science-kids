@@ -86,6 +86,52 @@ export const Image = z
     }
   });
 
+/** SK-080: thinking tool of a lesson (frontmatter thinking_tool:). */
+export const ThinkingTool = z.enum(["sequence", "cluster", "feedback_loop", "spectrum", "layer", "comparison", "timeline", "causal_chain", "hierarchy", "tension", "constellation", "open_field"]);
+
+/** SK-080 wave 1 layouts of arrange_board (tree, table, groups, venn come in wave 2). */
+export const ArrangeLayout = z.enum(["row", "cycle", "axis", "stack"]);
+
+export const ArrangeSlot = z.strictObject({
+  key: Key,
+  label: Spoken.optional(),
+  answer: Key,
+});
+
+export const ArrangeCard = z.strictObject({
+  key: Key,
+  label: Spoken,
+  image: Image.optional(),
+  feedback: Spoken.optional(),
+});
+
+export const ArrangeArrow = z.strictObject({
+  from: Key,
+  to: Key,
+  label: Spoken,
+});
+
+export const ArrangeTick = z.strictObject({
+  slot: Key,
+  label: Spoken,
+});
+
+export const ArrangeAxis = z.strictObject({
+  ends: z.strictObject({ low: Spoken, high: Spoken }),
+  ticks: z.array(ArrangeTick).min(1).optional(),
+});
+
+/** Fields of an arrange_board shared by the Chơi block and the quiz item (same order as the schema). */
+export const arrangeBoardFields = {
+  layout: ArrangeLayout,
+  slots: z.array(ArrangeSlot).min(2).max(8),
+  cards: z.array(ArrangeCard).min(2).max(8),
+  fixed: uniqueItems(z.array(Key).min(1)).optional(),
+  axis: ArrangeAxis.optional(),
+  arrows: z.array(ArrangeArrow).min(1).optional(),
+  background_image: Image.optional(),
+};
+
 /** Array whose items must be pairwise different (JSON Schema uniqueItems). */
 export function uniqueItems<T extends z.ZodType>(array: z.ZodArray<T>) {
   return array.superRefine((items, ctx) => {
@@ -110,3 +156,5 @@ export type Text = z.infer<typeof Text>;
 export type SpokenAudio = z.infer<typeof SpokenAudio>;
 export type Spoken = z.infer<typeof Spoken>;
 export type Image = z.infer<typeof Image>;
+export type ThinkingTool = z.infer<typeof ThinkingTool>;
+export type ArrangeLayout = z.infer<typeof ArrangeLayout>;

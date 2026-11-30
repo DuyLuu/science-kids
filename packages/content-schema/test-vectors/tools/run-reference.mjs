@@ -1,5 +1,7 @@
 #!/usr/bin/env node
-// Chạy mọi case của 9 bộ vector qua bản cài tham chiếu (reference-engine.mjs) và so với expected.
+// Chạy mọi case của 10 bộ vector (SK-078: bỏ build-tray; SK-080: thêm arrange-board và arrange-board-scoring)
+// qua bản cài tham chiếu
+// (reference-engine.mjs) và so với expected.
 // Dùng: node tools/run-reference.mjs [--verbose]
 // Exit 0 khi mọi case khớp, 1 khi có case lệch.
 
@@ -11,8 +13,8 @@ import { deepEqual } from './mini-json-schema.mjs';
 
 const dir = join(dirname(fileURLToPath(import.meta.url)), '..');
 const verbose = process.argv.includes('--verbose');
-const SUITE_ORDER = ['item-scoring', 'lesson-score', 'stars', 'streak', 'local-date', 'warmup-selection', 'build-tray',
-  'sort-into-groups', 'key-point-pictures'];
+const SUITE_ORDER = ['item-scoring', 'lesson-score', 'stars', 'streak', 'local-date', 'warmup-selection',
+  'sort-into-groups', 'arrange-board', 'arrange-board-scoring', 'key-point-pictures'];
 
 let failed = 0;
 let total = 0;
@@ -37,7 +39,7 @@ for (const suite of SUITE_ORDER) {
       console.log(`  FAIL ${c.id}\n       expected ${JSON.stringify(c.expected)}\n       actual   ${JSON.stringify(actual)}`);
     }
   }
-  console.log(`${suite.padEnd(18)} ${pass}/${file.cases.length} khớp`);
+  console.log(`${suite.padEnd(22)} ${pass}/${file.cases.length} khớp`);
 }
 console.log(failed === 0 ? `\nOK: ${total}/${total} case khớp bản cài tham chiếu` : `\nLỖI: ${failed}/${total} case lệch`);
 

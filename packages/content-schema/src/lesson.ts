@@ -2,7 +2,7 @@
 import { z } from "zod";
 import { LearnBlock, PlayBlock } from "./block.ts";
 import { Collectible } from "./collectible.ts";
-import { SchemaVersion, Slug, Spoken, Uuid } from "./common.ts";
+import { SchemaVersion, Slug, Spoken, ThinkingTool, uniqueItems, Uuid } from "./common.ts";
 import { QuizItem } from "./quiz-item.ts";
 import { VocabTerm } from "./vocab-term.ts";
 
@@ -45,9 +45,14 @@ export const Lesson = z.strictObject({
   sensitive: z.boolean().default(false),
   archived: z.boolean().default(false),
   ai_draft: z.boolean().default(false),
+  // SK-080: optional thinking tool of the lesson (the app stores it, does not draw it yet).
+  thinking_tool: ThinkingTool.optional(),
   warmup: z.array(WarmupItem).max(3),
   learn: z.array(LearnBlock).min(1),
-  play: PlayBlock,
+  // SK-078: optional; a lesson with no Chơi step has no `play` key (never null).
+  play: PlayBlock.optional(),
+  // SK-078: authoring only (content-cli import writes it, build removes it from the pack).
+  legacy_tray_images: uniqueItems(z.array(z.string().regex(/^[a-z][a-z0-9_]{0,39}(\.[a-z][a-z0-9_]{0,39})+$/)).min(1)).optional(),
   quiz: z.array(LessonQuizItem).length(6),
   vocab: z.array(VocabTerm).min(4).max(8),
   reward: Reward,

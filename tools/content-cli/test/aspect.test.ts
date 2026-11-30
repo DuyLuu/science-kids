@@ -30,7 +30,7 @@ import { CLI_ROOT } from "./helpers.ts";
 
 const TABLE: SlotTable = {
   max_factor: 1.5,
-  default: { question: "4:3", choice_2: "2:1", choice_3: "3:1", choice_4: "1:1", order_item: "1:1", bank_item: "1:1", learn_group: "1:1", tray_item: "1:1", vocab: "1:1", reward: "1:1" },
+  default: { question: "4:3", choice_2: "2:1", choice_3: "3:1", choice_4: "1:1", order_item: "1:1", bank_item: "1:1", learn_group: "1:1", tray_item: "1:1", vocab: "1:1", reward: "1:1", arrange_card: "1:1", arrange_background: "5:6" },
   age_groups: { explorer: { hide_question_image_with_picture_choices: true, ratios: { choice_3: "5:2" } }, discoverer: { max_factor: 2 } },
 };
 
@@ -342,5 +342,25 @@ describe("dòng theo chủ đề của image_small / image_reused (SK-069 tester
     );
     // The plain code count stays as before (images check sums it for the summary line).
     assert.equal(byTopic.get("a")!.get("image_reused"), 3);
+  });
+});
+
+// SK-080: arrange_board pictures: cards 1:1 (Quiz and Chơi), background of stack/cycle 5:6.
+describe("SK-080: khung ảnh arrange_board", () => {
+  const doc = {
+    quiz: [{ key: "q1", format: "arrange_board", image: img, cards: [{ key: "c1", image: img }, { key: "c2", image: img }], background_image: img }],
+    play: { key: "arrange", type: "arrange_board", cards: [{ key: "p1", image: img }], background_image: img },
+  };
+  test("thẻ: arrange_card; nền: arrange_background 5:6; hình câu ẩn khi mọi thẻ có hình (Explorer)", () => {
+    assert.equal(slotOf(doc, "/quiz/0/cards/1/image", "discoverer", TABLE)?.kind, "arrange_card");
+    assert.equal(slotOf(doc, "/play/cards/0/image", "explorer", TABLE)?.kind, "arrange_card");
+    assert.equal(slotOf(doc, "/play/background_image", "discoverer", TABLE)?.kind, "arrange_background");
+    assert.equal(slotOf(doc, "/quiz/0/background_image", "discoverer", TABLE)?.kind, "arrange_background");
+    assert.equal(slotRatio(TABLE, "discoverer", "arrange_background").ratio, 5 / 6);
+    assert.equal(slotOf(doc, "/quiz/0/image", "explorer", TABLE), undefined);
+    assert.equal(slotOf(doc, "/quiz/0/image", "discoverer", TABLE)?.kind, "question");
+    const real = loadSlotTable();
+    assert.equal(slotRatio(real, "discoverer", "arrange_card").ratio, 1);
+    assert.equal(slotRatio(real, "explorer", "arrange_background").ratio, 5 / 6);
   });
 });

@@ -42,6 +42,14 @@
         "xp_lesson_complete": { "description": "XP khi hoàn thành bài", "$ref": "#/$defs/Xp" },
         "xp_game_complete": { "description": "XP khi xong mini-game", "$ref": "#/$defs/Xp" },
         "xp_mastery_review": { "description": "XP khi ôn lại đạt thành thạo (⭐⭐⭐)", "$ref": "#/$defs/Xp" },
+        "play_mode": {
+          "description": "SK-071 bước 2: cách app mở giỏ của sort_into_groups. one_group_at_a_time = mỗi lúc một giỏ nhận thẻ, giỏ đủ thẻ thì đóng, giỏ kế mở (Explorer); all_at_once = mọi giỏ nhận thẻ cùng lúc (Discoverer, SK-079 Quyết định 1). Thiếu khoá = all_at_once (app cũ chưa đọc khoá này cũng chơi kiểu cùng lúc). Đặt ở cấp nhóm tuổi, không ở authoring, vì app đọc (rules.<nhóm> của manifest, như max_tries_by_format) và engine nhận qua rules.play_mode (test vector truyền rules); nội dung bài không có trường này",
+          "enum": ["one_group_at_a_time", "all_at_once"]
+        },
+        "arrange_mode": {
+          "description": "SK-080 (Duy 29/11 sáng: cấp nhóm, ngoài authoring, như play_mode): cách chơi arrange_board ở Chơi và Quiz. one_slot_at_a_time = ô sáng lần lượt, chạm thẻ là đặt vào ô đang sáng, sai thì nảy về, không nút Xong (Explorer, quyết định 11); check_all = ráp hết rồi bấm Kiểm tra, tối đa max_tries lần chấm (Discoverer, Scientist). Thiếu khoá = check_all. App đọc (rules.<nhóm> của manifest) và engine arrangeBoard nhận qua rules.arrange_mode (test vector arrange-board.json)",
+          "enum": ["one_slot_at_a_time", "check_all"]
+        },
         "default_voice_mode": {
           "description": "voice_mode gợi ý lúc onboarding theo language_mode (B4.1)",
           "type": "object",
@@ -53,7 +61,24 @@
             "vi_first": { "$ref": "#/$defs/VoiceMode" }
           }
         },
-        "authoring": { "$ref": "#/$defs/Authoring" }
+        "authoring": { "$ref": "#/$defs/Authoring" },
+        "topic": { "$ref": "#/$defs/TopicRules" }
+      }
+    },
+    "TopicRules": {
+      "description": "SK-081: luật cấp chủ đề R1–R6, kiểm ## Lộ trình của _topic.md với các bài của chủ đề (content-cli validate, mọi mã là cảnh báo). Chỉ content-cli đọc; app bỏ qua (Rules.swift giải mã theo CodingKeys). Thiếu khoá thì validate không kiểm luật cấp chủ đề của nhóm đó. Số là (đ), chỉnh sau playtest",
+      "type": "object",
+      "required": ["min_play_types", "curve", "required_formats"],
+      "additionalProperties": false,
+      "properties": {
+        "min_play_types": { "description": "R2: số dạng Chơi khác nhau tối thiểu trong một chủ đề (dạng = type + layout, không tính none); thiếu thì cảnh báo topic_play_variety. Chủ đề ít bài hơn số này thì cần bằng số bài", "type": "integer", "minimum": 1 },
+        "curve": { "description": "R1: rising = bậc (tier) của bài sau không nhỏ hơn bài trước; giảm thì cảnh báo topic_curve_drop", "enum": ["rising"] },
+        "required_formats": {
+          "description": "R3: format cả chủ đề phải dùng ít nhất một lần ở Quiz (câu 1–4 trong bài, câu 5–6 theo lộ trình); thiếu thì cảnh báo topic_format_unused. Không phải mọi format cho phép (SK-081 Quyết định 2: picture_bar_chart, và order_sequence ở Explorer, không bắt buộc). Rỗng = không kiểm",
+          "type": "array",
+          "uniqueItems": true,
+          "items": { "$ref": "#/$defs/QuizFormat" }
+        }
       }
     },
     "Fraction": {
@@ -135,16 +160,38 @@
           "maximum": 1
         },
         "play_types": {
-          "description": "SK-071: type được dùng ở ## Chơi (lesson.play). Thiếu khoá thì theo mặc định trong content-cli (PLAY_TYPES_BY_AGE: Explorer sort_into_groups, Discoverer và Scientist build_tray). Type không có ở đây là lỗi play_type_not_allowed, trừ build_tray ở Explorer trong lúc chuyển dần (cảnh báo explorer_play_legacy)",
+          "description": "SK-071: type được dùng ở ## Chơi (lesson.play). Thiếu khoá thì theo mặc định trong content-cli (PLAY_TYPES_BY_AGE: Explorer và Discoverer sort_into_groups, Scientist rỗng). Type không có ở đây là lỗi play_type_not_allowed. Rỗng = nhóm chưa có dạng Chơi nào. SK-079: Discoverer có sort_into_groups. SK-080: arrange_board ở cả ba nhóm. build_tray không còn (SK-078): khay trong markdown bị bỏ khi đọc, chỉ cảnh báo play_legacy_tray, không xét play_types",
+          "type": "array",
+          "uniqueItems": true,
+          "items": { "enum": ["sort_into_groups", "arrange_board"] }
+        },
+        "arrange_layouts": {
+          "description": "SK-080: layout của arrange_board (Chơi và Quiz) được dùng ở nhóm này; layout khác là lỗi arrange_layout_not_allowed. Content schema đợt 1 chỉ có row, cycle, axis, stack (tree, table, groups, venn ở đợt 2), nên rules.json hiện chỉ ghi bốn layout đó. Thiếu khoá thì mọi layout của content schema",
           "type": "array",
           "minItems": 1,
           "uniqueItems": true,
-          "items": { "enum": ["build_tray", "sort_into_groups"] }
+          "items": { "enum": ["row", "cycle", "axis", "stack", "tree", "table", "groups", "venn"] }
+        },
+        "arrange_card_count": {
+          "description": "SK-080: [min, max] số thẻ bé phải đặt của một arrange_board (cards trừ thẻ của ô mốc fixed); ngoài khoảng là lỗi arrange_card_count. Content schema cho 2–8 ô. Thiếu khoá thì chỉ theo content schema. Explorer [3, 5], Discoverer [3, 6], Scientist [4, 6]",
+          "$ref": "#/$defs/Range"
+        },
+        "sort_group_count": {
+          "description": "SK-079: [min, max] số giỏ của sort_into_groups ở nhóm này; ngoài khoảng là lỗi sort_count. Content schema cho 2–3 giỏ ở mọi nhóm, khoảng ở đây hẹp hơn hoặc bằng. Thiếu khoá thì chỉ theo content schema. Explorer, Discoverer [2, 3]",
+          "$ref": "#/$defs/Range"
+        },
+        "sort_item_count": {
+          "description": "SK-079: [min, max] số thẻ của sort_into_groups ở nhóm này; ngoài khoảng là lỗi sort_count. Content schema đặt giới hạn chung cho mọi nhóm (block.schema.json SortIntoGroups.items, 4–8 từ SK-079; phải rộng bằng khoảng rộng nhất ở đây). Thiếu khoá thì chỉ theo content schema. Explorer [4, 6] (SK-071), Discoverer [4, 8] (SK-079)",
+          "$ref": "#/$defs/Range"
         },
         "alt_max_words_en": {
           "description": "SK-069 mục 3: số từ tối đa của alt.en mọi hình (từ có gạch nối tính hai); vượt thì cảnh báo alt_words_en. Thiếu khoá = 10 (content-cli ALT_MAX_WORDS_EN)",
           "type": "integer",
           "minimum": 1
+        },
+        "hint_warnings": {
+          "description": "SK-084: false tắt bốn cảnh báo hint_missing, hint_reveals_answer, hint_too_long, hint_names_position (gợi ý của câu Khởi động và Quiz, mọi nhóm). Thiếu khoá = true (bật)",
+          "type": "boolean"
         },
         "key_point_picture": {
           "description": "SK-069 mục 7: false tắt cảnh báo key_point_picture (ghép ảnh ý chính ở màn Tổng kết như app). Thiếu khoá = true (bật)",
@@ -162,13 +209,13 @@
       }
     },
     "ImageSlot": {
-      "description": "Chỗ đặt hình trong Khởi động và Quiz (và món Chơi): question = trường image của chính câu, mọi format; choice_option = mọi lựa chọn của single_choice, multi_choice (không gồm picture_bar_chart: bé chạm cột, lựa chọn không có hình, SK-043); sequence_item = mọi thẻ của order_sequence; true_false = trường image của chính câu true_false; bank_word = mọi thẻ từ trong bank của fill_blank_bank; tray_item = mọi món của build_tray ở Chơi",
-      "enum": ["question", "choice_option", "sequence_item", "true_false", "bank_word", "tray_item"]
+      "description": "Chỗ đặt hình trong Khởi động và Quiz: question = trường image của chính câu, mọi format; choice_option = mọi lựa chọn của single_choice, multi_choice (không gồm picture_bar_chart: bé chạm cột, lựa chọn không có hình, SK-043); sequence_item = mọi thẻ của order_sequence; true_false = trường image của chính câu true_false; bank_word = mọi thẻ từ trong bank của fill_blank_bank. tray_item (món build_tray) bỏ ở SK-078; ảnh giỏ sort_into_groups kiểm bằng sort_image_required. arrange_card (SK-080) = mọi thẻ của arrange_board, ở Quiz và ở Chơi",
+      "enum": ["question", "choice_option", "sequence_item", "true_false", "bank_word", "arrange_card"]
     },
     "FormatList": { "type": "array", "minItems": 1, "uniqueItems": true, "items": { "$ref": "#/$defs/QuizFormat" } },
     "QuizFormat": {
       "description": "Trùng enum format của packages/content-schema/schema/quiz-item.schema.json (test/age-rules.test.ts kiểm)",
-      "enum": ["single_choice", "multi_choice", "true_false", "fill_blank_bank", "order_sequence", "picture_bar_chart"]
+      "enum": ["single_choice", "multi_choice", "true_false", "fill_blank_bank", "order_sequence", "picture_bar_chart", "arrange_board"]
     },
     "Range": {
       "description": "[min, max], min <= max (content-cli kiểm khi đọc file)",

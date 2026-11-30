@@ -7,7 +7,7 @@
 import { didYouMean, foldName, NEEDS_CHECK, splitSource, suggest, type MdIssue, type SourceText } from "./source.ts";
 
 export type DocKind = "topic" | "lesson";
-export type SectionKind = "pair" | "numbered" | "quiz" | "learn" | "play" | "vocab" | "reward" | "misconceptions" | "notes";
+export type SectionKind = "pair" | "numbered" | "quiz" | "learn" | "play" | "vocab" | "reward" | "misconceptions" | "route" | "notes";
 export type SectionSpec = { name: string; kind: SectionKind; json?: string; required: boolean; aliases?: string[] };
 
 /** Canonical order (TEMPLATE.md section B). Notes sections may be left out. */
@@ -17,7 +17,8 @@ export const LESSON_SECTIONS: readonly SectionSpec[] = [
   { name: "Ý chính", kind: "numbered", json: "key_points", required: true },
   { name: "Khởi động", kind: "quiz", json: "warmup", required: true },
   { name: "Học", kind: "learn", json: "learn", required: true },
-  { name: "Chơi", kind: "play", json: "play", required: true },
+  // SK-078: optional; a lesson with no Chơi has no ## Chơi (and no `play` key in the JSON).
+  { name: "Chơi", kind: "play", json: "play", required: false },
   { name: "Quiz", kind: "quiz", json: "quiz", required: true },
   { name: "Từ vựng", kind: "vocab", json: "vocab", required: true },
   { name: "Thưởng", kind: "reward", json: "reward", required: true },
@@ -29,12 +30,15 @@ export const TOPIC_SECTIONS: readonly SectionSpec[] = [
   { name: "Tiêu đề", kind: "pair", json: "title", required: true },
   { name: "Câu hỏi lớn", kind: "pair", json: "question", required: true },
   { name: "Misconceptions", kind: "misconceptions", json: "misconceptions", required: true },
+  // SK-081: topic route (one ### per lesson, key: value); read by validate only, never in the JSON.
+  // `json` only names the pointer of its blocks (/route/0…) in messages.
+  { name: "Lộ trình", kind: "route", json: "route", required: false },
   { name: "Ghi chú", kind: "notes", required: false },
 ];
 
-const BLOCK_SECTIONS = new Set<SectionKind>(["quiz", "learn", "play", "vocab", "reward", "misconceptions"]);
+const BLOCK_SECTIONS = new Set<SectionKind>(["quiz", "learn", "play", "vocab", "reward", "misconceptions", "route"]);
 /** `#### <type>` -> array of the parent object (bars live in chart.bars). */
-export const CHILD_ARRAYS: Readonly<Record<string, string>> = { option: "options", bank: "bank", item: "items", bar: "chart/bars", group: "groups" };
+export const CHILD_ARRAYS: Readonly<Record<string, string>> = { option: "options", bank: "bank", item: "items", bar: "chart/bars", group: "groups", slot: "slots", card: "cards" };
 
 export type Field = { name: string; value: string; line: number };
 /** `levelError`: written with the wrong number of # (md_heading_level); read as if corrected, never given an id by `ids`. */
@@ -375,7 +379,7 @@ function contentStart(spec: SectionSpec, sections: Section[], misplaced: { line:
   const belongs: Partial<Record<SectionKind, (block: Block) => boolean>> = {
     quiz: (block) => value(block, "format") !== undefined && (spec.json === "warmup") === (value(block, "recall_from.kind") !== undefined),
     learn: (block) => ["explore_groups", "sentence_card", "word_list"].includes(value(block, "type") ?? ""),
-    play: (block) => value(block, "type") === "build_tray",
+    play: (block) => ["build_tray", "sort_into_groups", "arrange_board"].includes(value(block, "type") ?? ""),
     vocab: (block) => value(block, "term.en") !== undefined || value(block, "term.vi") !== undefined,
     reward: (block) => value(block, "set") !== undefined || value(block, "fact.en") !== undefined,
     misconceptions: (block) => value(block, "statement.en") !== undefined || value(block, "correction.en") !== undefined,

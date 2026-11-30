@@ -44,7 +44,8 @@ describe("WAV", () => {
 });
 
 describe("file nghe thử", () => {
-  test("10 câu theo SK-014 + 16 mục từ vựng", () => {
+  // SK-078: lesson 1 has no Chơi any more, so no Chơi message (9 sentences); a lesson with a sort block reads messages.done.
+  test("10 câu theo SK-014 (9 khi bài không có Chơi) + 16 mục từ vựng", () => {
     const lesson = readJson(LESSON_FILE);
     assert.deepEqual(
       reviewPointers(lesson).map(({ pointer }) => pointer),
@@ -57,10 +58,11 @@ describe("file nghe thử", () => {
         "/quiz/5/statement",
         "/quiz/1/hint",
         "/quiz/0/explanation_correct",
-        "/play/messages/balanced",
         "/quiz/5/instruction",
       ],
     );
+    const sort = readJson(path.resolve(CLI_ROOT, "../../packages/content-schema/fixtures/variants/play-sort-into-groups.json"));
+    assert.ok(reviewPointers(sort).some(({ pointer }) => pointer === "/play/messages/done"));
     const vocab = vocabPointers(lesson);
     assert.equal(vocab.length, 16);
     assert.deepEqual(vocab.slice(0, 2).map(({ pointer }) => pointer), ["/vocab/0/term", "/vocab/0/example"]);

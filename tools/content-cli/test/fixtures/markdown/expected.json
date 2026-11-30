@@ -552,7 +552,7 @@
     },
     {
       "name": "23-section-heading-deleted",
-      "description": "(thêm) xoá dòng ## Chơi: ### tray rơi vào ## Học; chỉ một dòng md_missing_section",
+      "description": "(thêm) xoá dòng ## Chơi: ### tray rơi vào ## Học; SK-078: ## Chơi tuỳ chọn nên không còn md_missing_section, chỉ một dòng md_unknown_type ở type của khay",
       "edits": [
         {
           "file": "discoverer/an-uong-lanh-manh/01-thuc-an-cho-ta-nhung-gi.md",
@@ -565,14 +565,13 @@
       "errors": [
         {
           "file": "discoverer/an-uong-lanh-manh/01-thuc-an-cho-ta-nhung-gi.md",
-          "line": 288,
-          "pointer": "/play",
-          "code": "md_missing_section"
+          "line": 178,
+          "pointer": "/learn/2/type",
+          "code": "md_unknown_type"
         }
       ],
       "message_includes": [
-        "giữa \"## Học\" (dòng 89) và \"## Quiz\" (dòng 288)",
-        "dòng 176 (\"### tray\")"
+        "type \"build_tray\" không dùng ở ## Học"
       ]
     },
     {

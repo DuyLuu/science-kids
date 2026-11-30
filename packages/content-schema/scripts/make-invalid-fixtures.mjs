@@ -18,6 +18,22 @@ const indexOf = (list, predicate, what) => {
   if (index < 0) throw new Error(`valid sample has no ${what}; adjust this mutation`);
   return index;
 };
+// SK-078: the valid sample has no Chơi step (no `play` key), like every Discoverer lesson since the
+// tray left the packs. Its former build_tray block is kept here as data: the source of the
+// sort_into_groups variant and of the invalid fixture "play-build-tray".
+const LEGACY_TRAY = read("scripts/legacy-build-tray.json");
+/** Puts `play` right after `learn`, the key order of lesson.schema.json. A lesson with a Chơi block has no dropped tray: legacy_tray_images (SK-078 T1, written by content-cli import) goes. */
+const withPlay = (lesson, play) => {
+  const out = {};
+  for (const [field, value] of Object.entries(lesson)) {
+    if (field === "play" || field === "legacy_tray_images") continue;
+    out[field] = value;
+    if (field === "learn") out.play = play;
+  }
+  for (const field of Object.keys(lesson)) delete lesson[field];
+  return Object.assign(lesson, out);
+};
+
 const quizIndex = (lesson, format) => indexOf(lesson.quiz, (item) => item.format === format, `quiz item ${format}`);
 const learnIndex = (lesson, type) => indexOf(lesson.learn, (block) => block.type === type, `learn block ${type}`);
 
@@ -30,14 +46,14 @@ const BASKET_IMAGE = {
   },
 };
 
-// SK-071: the sample tray as sort_into_groups: required groups become baskets (image from a learn
+// SK-071: the former sample tray as sort_into_groups: required groups become baskets (image from a learn
 // group), their items become cards with feedback; limit items are dropped (no traps). 3 baskets, 6 cards.
 const toSort = (lesson) => {
-  const tray = lesson.play;
+  const tray = structuredClone(LEGACY_TRAY);
   const required = tray.groups.filter((group) => group.role === "required");
   const learn = lesson.learn[learnIndex(lesson, "explore_groups")];
   const pictureOf = { tray_protein: "explore_protein", tray_veg: "explore_vit", tray_carb: "explore_carb" };
-  lesson.play = {
+  withPlay(lesson, {
     id: tray.id,
     key: tray.key,
     type: "sort_into_groups",
@@ -52,7 +68,7 @@ const toSort = (lesson) => {
       .filter((item) => required.some((group) => group.key === item.group))
       .map((item) => ({ ...item, feedback: { en: "Look again. What is it made of?", vi: "Em nhìn lại nhé. Món này làm từ gì?" } })),
     messages: { start: { en: "Tap a food, then its basket.", vi: "Em chạm một món, rồi chạm giỏ của nó." }, done: { en: "Well done! Every food is in its basket.", vi: "Giỏi quá! Món nào cũng vào đúng giỏ rồi." } },
-  };
+  });
   return lesson.play;
 };
 
@@ -122,6 +138,67 @@ const toExplorer = (lesson) => {
   q6.explanation_correct = { en: "A little fat gives us energy.", vi: "Một ít chất béo cho ta năng lượng." };
   q6.image = picture("Na holding a bottle of oil", "Na cầm chai dầu ăn", "Bạn Na cầm chai dầu ăn, vẻ mặt thắc mắc", "girl holding cooking oil");
   return lesson;
+};
+
+// SK-080: a Discoverer Chơi arrange_board, layout row: 4 cards from rice seed to a bowl of rice, every
+// card with a picture and feedback, one arrow with a label. Keys are unique in the lesson (slots and cards too).
+const ARRANGE_ID = fixedUuid(80);
+const toArrange = (lesson) => {
+  const card = (key, en, vi, brief, keywords, feedbackEn, feedbackVi) => ({ key, label: { en, vi }, image: picture(en, vi, brief, keywords), feedback: { en: feedbackEn, vi: feedbackVi } });
+  withPlay(lesson, {
+    id: ARRANGE_ID,
+    key: "arrange",
+    type: "arrange_board",
+    version: 1,
+    prompt: { en: "Put the steps in order.", vi: "Em xếp các bước theo thứ tự." },
+    layout: "row",
+    slots: [
+      { key: "arrange_s1", answer: "arrange_seed" },
+      { key: "arrange_s2", answer: "arrange_plant" },
+      { key: "arrange_s3", answer: "arrange_grain" },
+      { key: "arrange_s4", answer: "arrange_bowl" },
+    ],
+    cards: [
+      card("arrange_seed", "Rice seeds", "Hạt thóc", "Nắm hạt thóc giống trên lòng bàn tay", "rice seeds hand", "What do we plant first?", "Mình gieo gì trước tiên?"),
+      card("arrange_plant", "Rice plants", "Cây lúa", "Ruộng lúa xanh đang lớn", "green rice field", "The seed grows first.", "Hạt phải nảy mầm trước đã."),
+      card("arrange_grain", "Ripe grain", "Bông lúa chín", "Bông lúa chín vàng trĩu hạt", "ripe rice grain", "The plant must grow first.", "Cây phải lớn trước đã."),
+      card("arrange_bowl", "A bowl of rice", "Bát cơm", "Bát cơm trắng nóng trên bàn", "bowl of cooked rice", "We cook it at the end.", "Nấu cơm là bước cuối."),
+    ],
+    arrows: [{ from: "arrange_s1", to: "arrange_s2", label: { en: "grows", vi: "lớn lên" } }],
+    messages: { start: { en: "Tap a card, then a box.", vi: "Em chạm một thẻ, rồi chạm một ô." }, done: { en: "Well done! From seed to rice.", vi: "Giỏi quá! Từ hạt thóc tới bát cơm." } },
+  });
+  return lesson.play;
+};
+
+// SK-080: quiz item 5 (multi_choice in the sample) as arrange_board, layout axis: little -> lots of sugar.
+const toArrangeQuiz = (lesson) => {
+  const q = quizIndex(lesson, "multi_choice");
+  const old = lesson.quiz[q];
+  const card = (key, en, vi, brief, keywords) => ({ key, label: { en, vi }, image: picture(en, vi, brief, keywords) });
+  lesson.quiz[q] = {
+    id: old.id,
+    key: old.key,
+    format: "arrange_board",
+    version: 1,
+    dok: old.dok,
+    prompt: { en: "Put the drinks from little to lots of sugar.", vi: "Em xếp đồ uống từ ít tới nhiều đường." },
+    hint: { en: "Which one tastes the sweetest?", vi: "Thứ nào ngọt nhất?" },
+    explanation_correct: { en: "Yes. Water has no sugar, soda has lots.", vi: "Đúng. Nước lọc không có đường, nước ngọt có nhiều đường." },
+    explanation_wrong: { en: "Water has no sugar. Soda has the most.", vi: "Nước lọc không có đường. Nước ngọt nhiều đường nhất." },
+    layout: "axis",
+    slots: [
+      { key: "q5_s1", answer: "q5_water" },
+      { key: "q5_s2", answer: "q5_milk" },
+      { key: "q5_s3", answer: "q5_soda" },
+    ],
+    cards: [
+      card("q5_water", "Water", "Nước lọc", "Cốc nước lọc trong", "glass of water"),
+      card("q5_milk", "Milk", "Sữa", "Cốc sữa trắng", "glass of milk"),
+      card("q5_soda", "Soda", "Nước ngọt", "Lon nước ngọt có ga", "soda can"),
+    ],
+    axis: { ends: { low: { en: "Little sugar", vi: "Ít đường" }, high: { en: "Lots of sugar", vi: "Nhiều đường" } } },
+  };
+  return lesson.quiz[q];
 };
 
 // stage "schema": Ajv and zod both reject at `pointer`.
@@ -295,15 +372,6 @@ const MUTATIONS = [
     },
   },
   {
-    name: "tray-item-unknown-group",
-    description: "món trong build_tray trỏ tới nhóm không có",
-    stage: "refs",
-    mutate: (lesson) => {
-      lesson.play.items[0].group = "dairy";
-      return "/play/items/0/group";
-    },
-  },
-  {
     name: "feedback-on-correct-option",
     description: "lựa chọn đúng có feedback (SK-044: chỉ lựa chọn sai có)",
     stage: "refs",
@@ -346,26 +414,16 @@ const MUTATIONS = [
     },
   },
   {
-    name: "tray-success-when-unknown",
-    description: "build_tray có success_when lạ (SK-072: chỉ all_required_and_no_limit hoặc fill_no_limit)",
+    name: "play-build-tray",
+    description: "Chơi là build_tray (SK-078: khay đã bỏ khỏi schema; gói không còn khay)",
     stage: "schema",
-    mutate: (lesson) => ((lesson.play.success_when = "something_else"), "/play/success_when"),
+    mutate: (lesson) => (withPlay(lesson, structuredClone(LEGACY_TRAY)), "/play/type"),
   },
   {
-    name: "tray-required-rule-no-missing",
-    description: "build_tray all_required_and_no_limit thiếu messages.missing (SK-072: vẫn bắt buộc với luật này)",
+    name: "play-null",
+    description: "play: null (SK-078: bài không có Chơi thì không có khoá play, không dùng null)",
     stage: "schema",
-    mutate: (lesson) => {
-      if (lesson.play.success_when !== "all_required_and_no_limit") throw new Error("valid sample tray is not all_required_and_no_limit");
-      delete lesson.play.messages.missing;
-      return "/play/messages/missing";
-    },
-  },
-  {
-    name: "tray-required-rule-no-full",
-    description: "build_tray all_required_and_no_limit thiếu messages.full (SK-072: vẫn bắt buộc với luật này)",
-    stage: "schema",
-    mutate: (lesson) => (delete lesson.play.messages.full, "/play/messages/full"),
+    mutate: (lesson) => (withPlay(lesson, null), "/play"),
   },
   {
     name: "sort-item-unknown-group",
@@ -395,12 +453,13 @@ const MUTATIONS = [
     },
   },
   {
-    name: "sort-seven-cards",
-    description: "sort_into_groups có 7 thẻ (SK-071: 4–6 thẻ)",
+    name: "sort-nine-cards",
+    description: "sort_into_groups có 9 thẻ (SK-079: 4–8 thẻ; Explorer 4–6 do content-cli kiểm, sort_count)",
     stage: "schema",
     mutate: (lesson) => {
       const sort = toSort(lesson);
-      sort.items.push({ ...structuredClone(sort.items[0]), key: "tray_noodles" });
+      if (sort.items.length !== 6) throw new Error(`toSort gives ${sort.items.length} cards, expected 6; adjust sort-nine-cards`);
+      for (const key of ["tray_noodles", "tray_corn", "tray_milk"]) sort.items.push({ ...structuredClone(sort.items[0]), key });
       return "/play/items";
     },
   },
@@ -416,9 +475,41 @@ const MUTATIONS = [
     stage: "schema",
     mutate: (lesson) => (delete toSort(lesson).messages.done, "/play/messages/done"),
   },
+  {
+    name: "arrange-cycle-no-fixed",
+    description: "arrange_board layout cycle không có ô mốc (SK-080 quyết định 7: lỗi cycle_needs_fixed)",
+    stage: "refs",
+    mutate: (lesson) => {
+      const board = toArrange(lesson);
+      board.layout = "cycle";
+      return "/play/layout";
+    },
+  },
+  {
+    name: "arrange-answer-unknown",
+    description: "ô arrange_board có answer trỏ thẻ không có (SK-080)",
+    stage: "refs",
+    mutate: (lesson) => ((toArrange(lesson).slots[0].answer = "arrange_corn"), "/play/slots/0/answer"),
+  },
+  {
+    name: "arrange-layout-tree",
+    description: "arrange_board layout tree (SK-080: đợt 1 chỉ row, cycle, axis, stack)",
+    stage: "schema",
+    mutate: (lesson) => ((toArrange(lesson).layout = "tree"), "/play/layout"),
+  },
+  {
+    name: "arrange-axis-on-row",
+    description: "câu arrange_board layout row có axis (SK-080: axis chỉ dùng với layout axis)",
+    stage: "refs",
+    mutate: (lesson) => {
+      const item = toArrangeQuiz(lesson);
+      item.layout = "row";
+      return `/quiz/${lesson.quiz.indexOf(item)}/axis`;
+    },
+  },
 ];
 
-// Valid variants (SK-070, SK-072): the valid lesson with ONE optional field added (or one rule switched). Not in fixtures/valid,
+// Valid variants (SK-070, SK-071): the valid lesson with ONE optional field added (or the Chơi step added). Not in fixtures/valid,
 // which the iOS app bundles as its fallback content; ios-dev reads them in decode tests.
 const VARIANTS = [
   {
@@ -435,20 +526,31 @@ const VARIANTS = [
     },
   },
   {
-    name: "tray-fill-no-limit",
-    description: "build_tray fill_no_limit (SK-072, Explorer) không có messages.full và messages.missing",
-    mutate: (lesson) => {
-      lesson.play.success_when = "fill_no_limit";
-      delete lesson.play.messages.full;
-      delete lesson.play.messages.missing;
-      return "/play";
-    },
-  },
-  {
     name: "play-sort-into-groups",
     description: "Chơi là sort_into_groups (SK-071, Explorer): 3 giỏ có ảnh khác mọi thẻ, 6 thẻ có ảnh và feedback, không món bẫy; bài theo luật Explorer, ở chủ đề Explorer (bản chép của chủ đề mẫu)",
     mutate: (lesson) => (toSort(toExplorer(lesson)), "/play"),
     context: [EXPLORER_TOPIC],
+  },
+  {
+    name: "play-arrange-board",
+    description: "Chơi là arrange_board layout row (SK-080, Discoverer): 4 thẻ có ảnh và feedback, một mũi tên có nhãn; bài có thinking_tool sequence",
+    mutate: (lesson) => {
+      toArrange(lesson);
+      const out = {};
+      for (const [field, value] of Object.entries(lesson)) {
+        out[field] = value;
+        if (field === "ai_draft") out.thinking_tool = "sequence";
+      }
+      if (!("thinking_tool" in out)) throw new Error("valid sample has no ai_draft; adjust play-arrange-board");
+      for (const field of Object.keys(lesson)) delete lesson[field];
+      Object.assign(lesson, out);
+      return "/play";
+    },
+  },
+  {
+    name: "quiz-arrange-board-axis",
+    description: "câu 5 là arrange_board layout axis (SK-080): 3 thẻ có ảnh, hai đầu trục có chữ, không ô mốc",
+    mutate: (lesson) => `/quiz/${lesson.quiz.indexOf(toArrangeQuiz(lesson))}`,
   },
 ];
 

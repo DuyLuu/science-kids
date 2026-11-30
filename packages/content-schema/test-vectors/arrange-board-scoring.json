@@ -1,0 +1,557 @@
+{
+  "$schema": "./vector.schema.json",
+  "suite": "arrange-board-scoring",
+  "version": 1,
+  "source": "docs/backlog/SK-080-arrange-board-and-thinking-tool.md (Quyết định đã ghi, \"Duy 29/11 sáng\" điểm 3: câu quiz arrange_board chấm hai tầng; mục \"Kết quả dev đợt 1 (29/11)\" phần \"JSON ra\" và \"Đề xuất cho tester\"); technical-plan.md B4.4 (score_item, D1: chỉ lần thử 1 có điểm); SK-003 (bộ item-scoring); SK-080 mục \"Tester 29/11 chiều\"",
+  "function": "score_arrange_item(block, actions, rules) -> {board_message, board_tries, points, try_results, final_correct, tries_used} | {error}",
+  "platforms": [
+    "app"
+  ],
+  "notes": [
+    "Bộ này KHÔNG thêm luật mới: nó ghim chỗ NỐI giữa hai hàm đã có. arrange_board(block, placed, actions, rules) lo trạng thái bảng (bộ arrange-board.json, 37 case); score_item(item, tries, rules) lo điểm (bộ item-scoring.json, D1). Nếu một trong hai bộ kia đổi thì bộ này đổi theo, không viết lại luật.",
+    "Quy tắc nối (Duy 29/11 sáng, quyết định 3): một lần bấm Kiểm tra CÓ CHẤM = một lần thử của score_item; bấm khi bảng chưa đủ thẻ là fill_all nên không thành lần thử (case 004); mọi lần chấm trừ lần cuối là sai (đúng thì màn đã dừng); lần cuối đúng khi board.message là done, sai khi revealed. Hệ quả: done ở lần chấm 1 → 1 điểm; done ở lần chấm 2 → 0 điểm nhưng final_correct true; revealed → 0 điểm, final_correct false.",
+    "placed đầu vào luôn rỗng ở bộ này (một câu quiz bắt đầu với bảng trống); trạng thái giữa chừng viết thẳng bằng chuỗi actions có {check: true}, như bộ arrange-board.json.",
+    "Lần thử gửi vào score_item có hình dạng {\"value\": <bool>} (dùng lại Try.value của true_false): tầng bảng đã quyết đúng/sai rồi, tầng điểm KHÔNG chấm lại bảng. Hình dạng lưu ở quiz_answers.answer vẫn là {ô: thẻ} của bảng (SK-080 mục Tương thích), không phải lần thử này.",
+    "Lỗi của tầng bảng (cycle_needs_fixed, unknown_card, unknown_slot, invalid_placed) truyền thẳng lên; thêm board_not_done khi bé chưa chấm xong. Lỗi của tầng điểm (no_tries, too_many_tries, invalid_answer, try_after_correct) giữ nguyên tên của item-scoring.",
+    "Chưa phủ, cố ý: sao và XP (score_lesson, compute_stars, XP là bộ khác); Chơi arrange_board (không chấm điểm, chỉ xp_game_complete); Explorer one_slot_at_a_time ở Quiz — xem case 007, chờ dev/PM chốt (SK-080/T12)."
+  ],
+  "default_rules": {
+    "max_tries": 2,
+    "partial_order_min": null,
+    "pass_threshold": {
+      "num": 5,
+      "den": 6
+    },
+    "mastery_gap_days": 1,
+    "rest_days_per_week": 1,
+    "warmup": {
+      "min": 2,
+      "max": 3,
+      "week": {
+        "target": 7,
+        "min": 5,
+        "max": 10
+      },
+      "month": {
+        "target": 30,
+        "min": 21,
+        "max": 45
+      },
+      "exclude_dok": [
+        3
+      ]
+    }
+  },
+  "cases": [
+    {
+      "id": "arrange-board-scoring-001",
+      "description": "Câu 5 `arrange_board` của Discoverer, bé ráp đúng hết rồi bấm Kiểm tra lần đầu: bảng trả `done` sau 1 lần chấm, nên câu đúng ngay lần thử 1 → 1 điểm (`score_item` D1, tính vào sao và `xp_per_correct` như mọi câu).",
+      "status": "confirmed",
+      "rules": {
+        "arrange_mode": "check_all"
+      },
+      "input": {
+        "block": {
+          "layout": "row",
+          "slots": [
+            {
+              "key": "d_s1",
+              "answer": "d_spring"
+            },
+            {
+              "key": "d_s2",
+              "answer": "d_stream"
+            },
+            {
+              "key": "d_s3",
+              "answer": "d_river"
+            },
+            {
+              "key": "d_s4",
+              "answer": "d_sea"
+            }
+          ],
+          "cards": [
+            {
+              "key": "d_spring"
+            },
+            {
+              "key": "d_stream"
+            },
+            {
+              "key": "d_river"
+            },
+            {
+              "key": "d_sea"
+            }
+          ],
+          "fixed": []
+        },
+        "actions": [
+          {
+            "card": "d_spring",
+            "to": "d_s1"
+          },
+          {
+            "card": "d_stream",
+            "to": "d_s2"
+          },
+          {
+            "card": "d_river",
+            "to": "d_s3"
+          },
+          {
+            "card": "d_sea",
+            "to": "d_s4"
+          },
+          {
+            "check": true
+          }
+        ]
+      },
+      "expected": {
+        "board_message": "done",
+        "board_tries": 1,
+        "points": 1,
+        "try_results": [
+          true
+        ],
+        "final_correct": true,
+        "tries_used": 1
+      }
+    },
+    {
+      "id": "arrange-board-scoring-002",
+      "description": "Lần chấm 1 sai hai ô (hai ô đúng khoá, hai thẻ về kho), lần chấm 2 đúng hết: bảng trả `done` sau 2 lần chấm, nên câu đúng ở lần thử 2 → 0 điểm nhưng `final_correct` true, đúng luật `score_item` đang có (chỉ lần thử 1 có điểm). Trạng thái bảng của chính chuỗi này là `arrange-board-023`.",
+      "status": "confirmed",
+      "rules": {
+        "arrange_mode": "check_all"
+      },
+      "input": {
+        "block": {
+          "layout": "row",
+          "slots": [
+            {
+              "key": "d_s1",
+              "answer": "d_spring"
+            },
+            {
+              "key": "d_s2",
+              "answer": "d_stream"
+            },
+            {
+              "key": "d_s3",
+              "answer": "d_river"
+            },
+            {
+              "key": "d_s4",
+              "answer": "d_sea"
+            }
+          ],
+          "cards": [
+            {
+              "key": "d_spring"
+            },
+            {
+              "key": "d_stream"
+            },
+            {
+              "key": "d_river"
+            },
+            {
+              "key": "d_sea"
+            }
+          ],
+          "fixed": []
+        },
+        "actions": [
+          {
+            "card": "d_spring",
+            "to": "d_s1"
+          },
+          {
+            "card": "d_stream",
+            "to": "d_s2"
+          },
+          {
+            "card": "d_sea",
+            "to": "d_s3"
+          },
+          {
+            "card": "d_river",
+            "to": "d_s4"
+          },
+          {
+            "check": true
+          },
+          {
+            "card": "d_river",
+            "to": "d_s3"
+          },
+          {
+            "card": "d_sea",
+            "to": "d_s4"
+          },
+          {
+            "check": true
+          }
+        ]
+      },
+      "expected": {
+        "board_message": "done",
+        "board_tries": 2,
+        "points": 0,
+        "try_results": [
+          false,
+          true
+        ],
+        "final_correct": true,
+        "tries_used": 2
+      }
+    },
+    {
+      "id": "arrange-board-scoring-003",
+      "description": "Hết `max_tries` 2 lần chấm mà hai ô vẫn sai: bảng trả `revealed` (app hiện thẻ đúng), nên câu SAI — 0 điểm, `final_correct` false. Đây là chỗ `done` và `revealed` tách nhau: cả hai đều `done: true` ở tầng bảng, chỉ `message` quyết đúng/sai (Duy 29/11 sáng, quyết định 3). Trạng thái bảng của chuỗi này là `arrange-board-024`.",
+      "status": "confirmed",
+      "rules": {
+        "arrange_mode": "check_all"
+      },
+      "input": {
+        "block": {
+          "layout": "row",
+          "slots": [
+            {
+              "key": "d_s1",
+              "answer": "d_spring"
+            },
+            {
+              "key": "d_s2",
+              "answer": "d_stream"
+            },
+            {
+              "key": "d_s3",
+              "answer": "d_river"
+            },
+            {
+              "key": "d_s4",
+              "answer": "d_sea"
+            }
+          ],
+          "cards": [
+            {
+              "key": "d_spring"
+            },
+            {
+              "key": "d_stream"
+            },
+            {
+              "key": "d_river"
+            },
+            {
+              "key": "d_sea"
+            }
+          ],
+          "fixed": []
+        },
+        "actions": [
+          {
+            "card": "d_spring",
+            "to": "d_s1"
+          },
+          {
+            "card": "d_stream",
+            "to": "d_s2"
+          },
+          {
+            "card": "d_sea",
+            "to": "d_s3"
+          },
+          {
+            "card": "d_river",
+            "to": "d_s4"
+          },
+          {
+            "check": true
+          },
+          {
+            "card": "d_sea",
+            "to": "d_s3"
+          },
+          {
+            "card": "d_river",
+            "to": "d_s4"
+          },
+          {
+            "check": true
+          }
+        ]
+      },
+      "expected": {
+        "board_message": "revealed",
+        "board_tries": 2,
+        "points": 0,
+        "try_results": [
+          false,
+          false
+        ],
+        "final_correct": false,
+        "tries_used": 2
+      }
+    },
+    {
+      "id": "arrange-board-scoring-004",
+      "description": "Bấm Kiểm tra khi bảng chưa đủ thẻ (`fill_all`) không tiêu một lần chấm, nên cũng KHÔNG thành một lần thử của `score_item`: đặt nốt thẻ cuối rồi chấm lần đầu đúng hết vẫn được 1 điểm. Câu 5 `axis` của *Sông hồ* bài 6 (bốn mốc nước).",
+      "status": "confirmed",
+      "rules": {
+        "arrange_mode": "check_all"
+      },
+      "input": {
+        "block": {
+          "layout": "axis",
+          "slots": [
+            {
+              "key": "q_s1",
+              "answer": "q_drop"
+            },
+            {
+              "key": "q_s2",
+              "answer": "q_puddle"
+            },
+            {
+              "key": "q_s3",
+              "answer": "q_pond"
+            },
+            {
+              "key": "q_s4",
+              "answer": "q_lake"
+            }
+          ],
+          "cards": [
+            {
+              "key": "q_drop"
+            },
+            {
+              "key": "q_puddle"
+            },
+            {
+              "key": "q_pond"
+            },
+            {
+              "key": "q_lake"
+            }
+          ],
+          "fixed": []
+        },
+        "actions": [
+          {
+            "card": "q_drop",
+            "to": "q_s1"
+          },
+          {
+            "card": "q_puddle",
+            "to": "q_s2"
+          },
+          {
+            "card": "q_pond",
+            "to": "q_s3"
+          },
+          {
+            "check": true
+          },
+          {
+            "card": "q_lake",
+            "to": "q_s4"
+          },
+          {
+            "check": true
+          }
+        ]
+      },
+      "expected": {
+        "board_message": "done",
+        "board_tries": 1,
+        "points": 1,
+        "try_results": [
+          true
+        ],
+        "final_correct": true,
+        "tries_used": 1
+      }
+    },
+    {
+      "id": "arrange-board-scoring-005",
+      "description": "Bé đặt đủ thẻ nhưng chưa bấm Kiểm tra: bảng chưa `done` nên câu chưa được chấm → `board_not_done`. App chỉ gọi `score_item` khi bảng xong; không có chuyện tự chấm lúc bé rời màn.",
+      "status": "confirmed",
+      "rules": {
+        "arrange_mode": "check_all"
+      },
+      "input": {
+        "block": {
+          "layout": "axis",
+          "slots": [
+            {
+              "key": "q_s1",
+              "answer": "q_drop"
+            },
+            {
+              "key": "q_s2",
+              "answer": "q_puddle"
+            },
+            {
+              "key": "q_s3",
+              "answer": "q_pond"
+            },
+            {
+              "key": "q_s4",
+              "answer": "q_lake"
+            }
+          ],
+          "cards": [
+            {
+              "key": "q_drop"
+            },
+            {
+              "key": "q_puddle"
+            },
+            {
+              "key": "q_pond"
+            },
+            {
+              "key": "q_lake"
+            }
+          ],
+          "fixed": []
+        },
+        "actions": [
+          {
+            "card": "q_drop",
+            "to": "q_s1"
+          },
+          {
+            "card": "q_puddle",
+            "to": "q_s2"
+          },
+          {
+            "card": "q_pond",
+            "to": "q_s3"
+          },
+          {
+            "card": "q_lake",
+            "to": "q_s4"
+          }
+        ]
+      },
+      "expected": {
+        "error": "board_not_done"
+      }
+    },
+    {
+      "id": "arrange-board-scoring-006",
+      "description": "Lỗi của tầng bảng truyền thẳng lên tầng điểm, không bị nuốt: câu `cycle` mà nội dung quên ô mốc → `cycle_needs_fixed` (quyết định 7), không phải một câu 0 điểm.",
+      "status": "confirmed",
+      "rules": {
+        "arrange_mode": "check_all"
+      },
+      "input": {
+        "block": {
+          "layout": "cycle",
+          "slots": [
+            {
+              "key": "c_s1",
+              "answer": "c_sea"
+            },
+            {
+              "key": "c_s2",
+              "answer": "c_vapour"
+            },
+            {
+              "key": "c_s3",
+              "answer": "c_cloud"
+            }
+          ],
+          "cards": [
+            {
+              "key": "c_sea"
+            },
+            {
+              "key": "c_vapour"
+            },
+            {
+              "key": "c_cloud"
+            }
+          ],
+          "fixed": []
+        },
+        "actions": [
+          {
+            "card": "c_sea",
+            "to": "c_s1"
+          },
+          {
+            "check": true
+          }
+        ]
+      },
+      "expected": {
+        "error": "cycle_needs_fixed"
+      }
+    },
+    {
+      "id": "arrange-board-scoring-007",
+      "description": "CHƯA CHỐT (dev/PM): câu `arrange_board` ở nhóm Explorer chạy chế độ `one_slot_at_a_time`, không có nút Kiểm tra nên `tries` luôn 0 (SK-080/T7); ghép thẳng hai tầng thì không có lần thử nào và `score_item` trả `no_tries`. Nghĩa là tiêu chí đợt 1 \"Explorer: một câu `row` 3 thẻ từng ô một\" chưa có luật tính điểm. Hai hướng để dev/PM chọn (SK-080/T12): (a) câu Explorer tính 1 lần thử, đúng khi `wrong_counts` rỗng; (b) Explorer không dùng `arrange_board` ở Quiz, chỉ ở Chơi. Case này ghim hành vi hiện tại để không ai âm thầm cho điểm.",
+      "status": "proposed",
+      "decision": "SK-080/T12",
+      "rules": {
+        "arrange_mode": "one_slot_at_a_time"
+      },
+      "input": {
+        "block": {
+          "layout": "row",
+          "slots": [
+            {
+              "key": "e_s1",
+              "answer": "e_egg"
+            },
+            {
+              "key": "e_s2",
+              "answer": "e_chick"
+            },
+            {
+              "key": "e_s3",
+              "answer": "e_hen"
+            }
+          ],
+          "cards": [
+            {
+              "key": "e_egg"
+            },
+            {
+              "key": "e_chick"
+            },
+            {
+              "key": "e_hen"
+            }
+          ],
+          "fixed": []
+        },
+        "actions": [
+          {
+            "card": "e_egg",
+            "to": "e_s1"
+          },
+          {
+            "card": "e_chick",
+            "to": "e_s2"
+          },
+          {
+            "card": "e_hen",
+            "to": "e_s3"
+          }
+        ]
+      },
+      "expected": {
+        "error": "no_tries"
+      }
+    }
+  ]
+}

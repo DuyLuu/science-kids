@@ -31,14 +31,30 @@ test("fixtures/invalid covers every case named in SK-001", () => {
   for (const name of required) assert.ok(TABLE.some((row) => row.file === `fixtures/invalid/${name}.json`), name);
 });
 
-test("fixtures/invalid + variants cover SK-072 (success_when enum, full/missing by rule)", () => {
-  for (const name of ["tray-success-when-unknown", "tray-required-rule-no-missing", "tray-required-rule-no-full"]) {
-    assert.ok(TABLE.some((row) => row.file === `fixtures/invalid/${name}.json`), name);
+test("SK-078: the valid lesson has no play key and passes; build_tray and play: null are rejected; schema_version stays 1", () => {
+  const lesson = readJson("fixtures/valid/discoverer/an-uong-lanh-manh/01-thuc-an-cho-ta-nhung-gi.json");
+  assert.equal("play" in lesson, false, "the valid sample is the lesson without a Chơi step");
+  assert.equal(lesson.schema_version, 1);
+  for (const [name, pointer] of [["play-build-tray", "/play/type"], ["play-null", "/play"]]) {
+    const row = TABLE.find((entry) => entry.file === `fixtures/invalid/${name}.json`);
+    assert.ok(row, name);
+    assert.equal(row.pointer, pointer);
+    assert.equal(readJson(row.file).schema_version, 1);
   }
-  const variant = readJson("fixtures/variants/tray-fill-no-limit.json").play;
-  assert.equal(variant.success_when, "fill_no_limit");
-  assert.equal(variant.messages.full, undefined);
-  assert.equal(variant.messages.missing, undefined);
+  assert.equal(readJson("fixtures/invalid/play-build-tray.json").play.type, "build_tray");
+  assert.equal(readJson("fixtures/invalid/play-null.json").play, null);
+});
+
+test("SK-078 (T1): legacy_tray_images, authoring only: image keys of the dropped tray are valid; empty, repeated or not an image key is rejected by Ajv and zod", () => {
+  const lesson = readJson("fixtures/valid/discoverer/an-uong-lanh-manh/01-thuc-an-cho-ta-nhung-gi.json");
+  const topic = { file: "fixtures/valid/discoverer/an-uong-lanh-manh/topic.json", text: readFileSync(`${ROOT}fixtures/valid/discoverer/an-uong-lanh-manh/topic.json`, "utf8") };
+  const run = (keys) => validateDocuments([topic, { file: "mem/lesson.json", data: { ...lesson, legacy_tray_images: keys } }]);
+  assert.deepEqual(run(["tray.tray_rice", "tray.tray_tofu"]).errors, []);
+  for (const keys of [[], ["tray.tray_rice", "tray.tray_rice"], ["tray_rice"], ["tray.Tray_rice"], ["tray."], [3]]) {
+    const report = run(keys);
+    assert.equal(report.ok, false, JSON.stringify(keys));
+    assert.ok(report.errors.every((error) => error.stage === "schema" && error.pointer.startsWith("/legacy_tray_images")), JSON.stringify(report.errors));
+  }
 });
 
 for (const row of TABLE) {

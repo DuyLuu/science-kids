@@ -8,6 +8,7 @@
 //   /quiz/1/bank/0          image -> q2.q2_piece     /play/items/4         -> tray.tray_sea
 //   /learn/0/groups/1       image -> learn.explore.explore_water
 //   /vocab/3                image -> vocab.model     /reward/collectible   -> reward.ha_long
+//   /play background_image -> arrange.background_image (SK-080: an Image field not named "image" adds its name)
 // content-schema makes every key unique inside a lesson, so the image key is unique too.
 // Pure: no I/O.
 import { getAt, parsePointer } from "../json-pointer.ts";
@@ -47,12 +48,42 @@ export function imageKeyOf(doc: unknown, pointer: string): { key: string; owner:
       parts.push(token);
     }
   });
+  // SK-080: an Image field not named "image" (background_image) adds its name, so it never takes the
+  // key of the question picture of the same item (q5 vs q5.background_image).
+  const last = tokens[tokens.length - 1];
+  if (last !== undefined && last !== "image" && !/^\d+$/.test(last)) parts.push(last);
   return { key: parts.length > 0 ? parts.join(".") : tokens.join("."), owner };
 }
 
 /** Every Image of a (schema-valid) document, in document order, with its key. */
 export function imageRefs(kind: ContentKind, doc: unknown): ImageRef[] {
   return locateCommon(kind, doc, "Image").map((pointer) => ({ pointer, ...imageKeyOf(doc, pointer), image: getAt(doc, pointer) as ImageNode }));
+}
+
+/**
+ * SK-078: the pictures of a ## Chơi block that convert read and dropped (build_tray, see
+ * LEGACY_PLAY_TYPES in markdown/convert.ts). They are never in the JSON or the pack, but a brief
+ * elsewhere in the lesson may still say "Dùng lại hình `tray_sea`" (its selection entry stays), so
+ * only the reuse lookups (reuseTarget, composedReuses) see them. Keys as if the block were `play`.
+ */
+export function legacyPlayRefs(data: unknown, block: unknown): ImageRef[] {
+  if (!isObject(data) || !isObject(block) || !Array.isArray(block.items)) return [];
+  const doc = { ...data, play: block };
+  return block.items.flatMap((item, j) => {
+    if (!isObject(item) || !isObject(item.image)) return [];
+    const pointer = `/play/items/${j}/image`;
+    return [{ pointer, ...imageKeyOf(doc, pointer), image: item.image as ImageNode }];
+  });
+}
+
+/**
+ * SK-078, JSON path: the same pictures as legacyPlayRefs, from the lesson's legacy_tray_images
+ * (image keys written by import; build removes the field from the pack). Only the key and its
+ * owner (last part) are known, enough for the reuse lookups (findRef); the image is a stub.
+ */
+export function legacyTrayKeyRefs(data: unknown): ImageRef[] {
+  const keys = isObject(data) && Array.isArray(data.legacy_tray_images) ? data.legacy_tray_images : [];
+  return keys.flatMap((key, i) => (typeof key === "string" && key.includes(".") ? [{ pointer: `/legacy_tray_images/${i}`, key, owner: key.slice(key.lastIndexOf(".") + 1), image: { alt: { en: "", vi: "" } } }] : []));
 }
 
 /** Keys used twice (cannot happen in schema-valid content; build checks anyway). */

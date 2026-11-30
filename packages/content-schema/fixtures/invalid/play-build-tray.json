@@ -470,6 +470,10 @@
         "en": "Pick foods for a healthy tray.",
         "vi": "Chọn món cho mâm cơm khoẻ mạnh nhé."
       },
+      "full": {
+        "en": "Your tray is full!",
+        "vi": "Mâm đầy rồi — chạm món trong mâm để bỏ ra."
+      },
       "balanced": {
         "en": "Great! Your tray is balanced.",
         "vi": "Tuyệt! Mâm cơm cân bằng rồi."

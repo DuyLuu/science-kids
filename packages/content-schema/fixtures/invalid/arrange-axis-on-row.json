@@ -295,192 +295,16 @@
       ]
     }
   ],
-  "play": {
-    "id": "bd0706ad-2c42-4e59-a6ee-66c1feac9ff7",
-    "key": "tray",
-    "type": "build_tray",
-    "version": 1,
-    "prompt": {
-      "en": "Build a balanced meal",
-      "vi": "Xếp mâm cơm cân bằng"
-    },
-    "capacity": 4,
-    "groups": [
-      {
-        "key": "tray_protein",
-        "label": {
-          "en": "Protein",
-          "vi": "Đạm"
-        },
-        "color": "do_son",
-        "role": "required"
-      },
-      {
-        "key": "tray_veg",
-        "label": {
-          "en": "Vegetables and fruit",
-          "vi": "Rau và quả"
-        },
-        "color": "gi_dong",
-        "role": "required"
-      },
-      {
-        "key": "tray_carb",
-        "label": {
-          "en": "Carbohydrates",
-          "vi": "Bột đường"
-        },
-        "color": "vang_hoe",
-        "role": "required"
-      },
-      {
-        "key": "tray_sweet",
-        "label": {
-          "en": "Sweets: just a little",
-          "vi": "Đồ ngọt: nên ăn ít"
-        },
-        "color": "cham",
-        "role": "limit"
-      }
-    ],
-    "items": [
-      {
-        "key": "tray_rice",
-        "label": {
-          "en": "Rice",
-          "vi": "Cơm"
-        },
-        "group": "tray_carb",
-        "image": {
-          "alt": {
-            "en": "A bowl of rice",
-            "vi": "Bát cơm"
-          },
-          "brief": "Bát cơm trắng nhìn từ trên xuống, vừa một ô mâm"
-        }
-      },
-      {
-        "key": "tray_bread",
-        "label": {
-          "en": "Bread",
-          "vi": "Bánh mì"
-        },
-        "group": "tray_carb",
-        "image": {
-          "alt": {
-            "en": "A Vietnamese bread roll",
-            "vi": "Ổ bánh mì"
-          },
-          "brief": "Ổ bánh mì Việt Nam vỏ vàng giòn, chưa kẹp nhân"
-        }
-      },
-      {
-        "key": "tray_fish",
-        "label": {
-          "en": "Braised fish",
-          "vi": "Cá kho"
-        },
-        "group": "tray_protein",
-        "image": {
-          "alt": {
-            "en": "Braised fish in a clay pot",
-            "vi": "Cá kho trong nồi đất"
-          },
-          "brief": "Cá kho tộ màu nâu cánh gián trong nồi đất nhỏ, vài lát ớt đỏ"
-        }
-      },
-      {
-        "key": "tray_egg",
-        "label": {
-          "en": "Egg",
-          "vi": "Trứng"
-        },
-        "group": "tray_protein",
-        "image": {
-          "alt": {
-            "en": "Boiled eggs",
-            "vi": "Trứng luộc"
-          },
-          "brief": "Hai quả trứng luộc, một quả đã bóc vỏ và bổ đôi"
-        }
-      },
-      {
-        "key": "tray_greens",
-        "label": {
-          "en": "Water spinach",
-          "vi": "Rau muống"
-        },
-        "group": "tray_veg",
-        "image": {
-          "alt": {
-            "en": "A plate of boiled water spinach",
-            "vi": "Đĩa rau muống luộc"
-          },
-          "brief": "Đĩa rau muống luộc xanh mướt, kiểu đĩa rau trong mâm cơm miền Bắc"
-        }
-      },
-      {
-        "key": "tray_banana",
-        "label": {
-          "en": "Banana",
-          "vi": "Chuối"
-        },
-        "group": "tray_veg",
-        "image": {
-          "alt": {
-            "en": "A bunch of bananas",
-            "vi": "Nải chuối"
-          },
-          "brief": "Nải chuối tiêu chín vàng, ba quả"
-        }
-      },
-      {
-        "key": "tray_candy",
-        "label": {
-          "en": "Sweets",
-          "vi": "Kẹo"
-        },
-        "group": "tray_sweet",
-        "image": {
-          "alt": {
-            "en": "Some sweets",
-            "vi": "Mấy viên kẹo"
-          },
-          "brief": "Vài viên kẹo bọc giấy nhiều màu, xoắn hai đầu"
-        }
-      },
-      {
-        "key": "tray_soda",
-        "label": {
-          "en": "Fizzy drink",
-          "vi": "Nước ngọt"
-        },
-        "group": "tray_sweet",
-        "image": {
-          "alt": {
-            "en": "A can of fizzy drink",
-            "vi": "Lon nước ngọt"
-          },
-          "brief": "Lon nước ngọt có ga màu đỏ, có bọt ở miệng lon, không có nhãn hiệu thật"
-        }
-      }
-    ],
-    "messages": {
-      "start": {
-        "en": "Pick foods for a healthy tray.",
-        "vi": "Chọn món cho mâm cơm khoẻ mạnh nhé."
-      },
-      "balanced": {
-        "en": "Great! Your tray is balanced.",
-        "vi": "Tuyệt! Mâm cơm cân bằng rồi."
-      },
-      "has_limited": {
-        "en": "Sweets are for sometimes.",
-        "vi": "Kẹo và nước ngọt chỉ nên ăn ít thôi."
-      }
-    },
-    "success_when": "fill_no_limit"
-  },
+  "legacy_tray_images": [
+    "tray.tray_rice",
+    "tray.tray_bread",
+    "tray.tray_fish",
+    "tray.tray_egg",
+    "tray.tray_greens",
+    "tray.tray_banana",
+    "tray.tray_candy",
+    "tray.tray_soda"
+  ],
   "quiz": [
     {
       "id": "1462983f-bd03-44ee-a91b-65b4ee731e51",
@@ -770,121 +594,96 @@
     {
       "id": "59dd3f4a-3967-436a-aec9-4048d8bb501c",
       "key": "q5",
-      "format": "multi_choice",
+      "format": "arrange_board",
       "version": 1,
       "dok": 2,
       "prompt": {
-        "en": "Tap all the foods with lots of protein.",
-        "vi": "Chạm vào tất cả thức ăn giàu chất đạm."
-      },
-      "instruction": {
-        "en": "Pick all the right answers.",
-        "vi": "Chọn tất cả đáp án đúng"
+        "en": "Put the drinks from little to lots of sugar.",
+        "vi": "Em xếp đồ uống từ ít tới nhiều đường."
       },
       "hint": {
-        "en": "Protein helps us grow. Fish, meat, eggs and beans have it.",
-        "vi": "Chất đạm giúp cơ thể lớn lên. Thường có trong cá, thịt, trứng và các loại đậu."
+        "en": "Which one tastes the sweetest?",
+        "vi": "Thứ nào ngọt nhất?"
       },
       "explanation_correct": {
-        "en": "Fish, eggs and tofu are all rich in protein.",
-        "vi": "Cá, trứng và đậu phụ đều giàu chất đạm."
+        "en": "Yes. Water has no sugar, soda has lots.",
+        "vi": "Đúng. Nước lọc không có đường, nước ngọt có nhiều đường."
       },
       "explanation_wrong": {
-        "en": "The protein foods are fish, eggs and tofu.",
-        "vi": "Các món giàu chất đạm là cá, trứng và đậu phụ."
+        "en": "Water has no sugar. Soda has the most.",
+        "vi": "Nước lọc không có đường. Nước ngọt nhiều đường nhất."
       },
-      "options": [
+      "layout": "row",
+      "slots": [
         {
-          "key": "q5_fish",
+          "key": "q5_s1",
+          "answer": "q5_water"
+        },
+        {
+          "key": "q5_s2",
+          "answer": "q5_milk"
+        },
+        {
+          "key": "q5_s3",
+          "answer": "q5_soda"
+        }
+      ],
+      "cards": [
+        {
+          "key": "q5_water",
           "label": {
-            "en": "fish",
-            "vi": "cá"
+            "en": "Water",
+            "vi": "Nước lọc"
           },
-          "correct": true,
           "image": {
             "alt": {
-              "en": "A fresh fish",
-              "vi": "Con cá tươi"
+              "en": "Water",
+              "vi": "Nước lọc"
             },
-            "brief": "Con cá rô phi tươi nguyên con nằm trên lá chuối"
+            "brief": "Cốc nước lọc trong. Từ khoá tìm ảnh (EN): glass of water"
           }
         },
         {
-          "key": "q5_rice",
+          "key": "q5_milk",
           "label": {
-            "en": "rice",
-            "vi": "cơm"
+            "en": "Milk",
+            "vi": "Sữa"
           },
-          "correct": false,
           "image": {
             "alt": {
-              "en": "A bowl of rice",
-              "vi": "Bát cơm"
+              "en": "Milk",
+              "vi": "Sữa"
             },
-            "brief": "Dùng lại hình bát cơm của món tray_rice"
+            "brief": "Cốc sữa trắng. Từ khoá tìm ảnh (EN): glass of milk"
           }
         },
         {
-          "key": "q5_egg",
+          "key": "q5_soda",
           "label": {
-            "en": "egg",
-            "vi": "trứng"
+            "en": "Soda",
+            "vi": "Nước ngọt"
           },
-          "correct": true,
           "image": {
             "alt": {
-              "en": "Boiled eggs",
-              "vi": "Trứng luộc"
+              "en": "Soda",
+              "vi": "Nước ngọt"
             },
-            "brief": "Dùng lại hình trứng luộc của món tray_egg"
-          }
-        },
-        {
-          "key": "q5_banana",
-          "label": {
-            "en": "banana",
-            "vi": "chuối"
-          },
-          "correct": false,
-          "image": {
-            "alt": {
-              "en": "A bunch of bananas",
-              "vi": "Nải chuối"
-            },
-            "brief": "Dùng lại hình nải chuối của món tray_banana"
-          }
-        },
-        {
-          "key": "q5_tofu",
-          "label": {
-            "en": "tofu",
-            "vi": "đậu phụ"
-          },
-          "correct": true,
-          "image": {
-            "alt": {
-              "en": "Pieces of tofu on a plate",
-              "vi": "Đĩa đậu phụ"
-            },
-            "brief": "Bìa đậu phụ trắng cắt miếng vuông trên đĩa, vài miếng rán vàng"
-          }
-        },
-        {
-          "key": "q5_bread",
-          "label": {
-            "en": "bread",
-            "vi": "bánh mì"
-          },
-          "correct": false,
-          "image": {
-            "alt": {
-              "en": "A Vietnamese bread roll",
-              "vi": "Ổ bánh mì"
-            },
-            "brief": "Dùng lại hình ổ bánh mì của món tray_bread"
+            "brief": "Lon nước ngọt có ga. Từ khoá tìm ảnh (EN): soda can"
           }
         }
-      ]
+      ],
+      "axis": {
+        "ends": {
+          "low": {
+            "en": "Little sugar",
+            "vi": "Ít đường"
+          },
+          "high": {
+            "en": "Lots of sugar",
+            "vi": "Nhiều đường"
+          }
+        }
+      }
     },
     {
       "id": "9efe4b78-71d1-4398-b9f8-e4e9e1c250d4",

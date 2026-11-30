@@ -27,14 +27,16 @@ function tempDir(): string {
 }
 
 describe("ui-voice source (SK-059)", () => {
-  test("content/ui-voice/strings.json is valid: the 4 hint keys of SK-059 table A, then the 3 sort keys of SK-071, EN and VI", () => {
+  test("content/ui-voice/strings.json is valid: the 5 basket keys of SK-071 step 2, the 2 Discoverer basket hints of SK-079 and the 2 arrange board lines of SK-080, the Explorer true/false line of SK-084 (the 4 tray hints left with SK-078), EN and VI", () => {
     const { strings, problems } = parseUiVoiceSource(readFileSync(SOURCE, "utf8"));
     assert.deepEqual(problems, []);
     assert.deepEqual(
       strings.map((s) => s.key),
       [
-        "lesson.play.hint.first.explorer", "lesson.play.hint.first.discoverer", "lesson.play.hint.again.explorer", "lesson.play.hint.again.discoverer",
-        "lesson.play.sort.pick_first", "lesson.play.hint.first.sort", "lesson.play.hint.again.sort",
+        "lesson.play.sort.pick_first", "lesson.play.sort.pick_group", "lesson.play.sort.group_done", "lesson.play.hint.first.sort", "lesson.play.hint.again.sort",
+        "lesson.play.hint.first.sort_discoverer", "lesson.play.hint.again.sort_discoverer",
+        "lesson.arrange.revealed", "lesson.arrange.check_partial",
+        "lesson.explorer.tf_intro",
       ],
     );
     for (const s of strings) {
@@ -132,7 +134,11 @@ describe("ui-voice build command (SK-059)", () => {
 
   // Needs the clips of an earlier real run in content/.audio (gitignored); with them, no model loads.
   const manifestOfRealRun = path.join(REPO_ROOT, "content", ".build", "ui-voice", "manifest.json");
-  test("from the cache: every clip (keys × en, vi) whose bytes match the manifest", { skip: !existsSync(manifestOfRealRun) && "chưa chạy ui-voice build thật trên máy này" }, () => {
+  // A source edited after the last real run would make this test synthesize the new sentences (TTS in
+  // a test, VI without self-check, written to the shared cache): skip until ui-voice build runs again.
+  const realRunIsCurrent = existsSync(manifestOfRealRun) && JSON.parse(readFileSync(manifestOfRealRun, "utf8")).source_sha256 === sha256OfFile(SOURCE);
+  const skipCache = !existsSync(manifestOfRealRun) ? "chưa chạy ui-voice build thật trên máy này" : !realRunIsCurrent && "strings.json đã sửa sau lần ui-voice build thật gần nhất: chạy lại ui-voice build";
+  test("from the cache: every clip (keys × en, vi) whose bytes match the manifest", { skip: skipCache }, () => {
     const out = path.join(tempDir(), "ui-voice");
     mkdirSync(out);
     const keys = parseUiVoiceSource(readFileSync(SOURCE, "utf8")).strings.length;

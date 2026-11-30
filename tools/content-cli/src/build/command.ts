@@ -39,7 +39,7 @@ import {
   type PartCredit,
   type Selection,
 } from "../images/selection.ts";
-import { duplicateKeys, imageRefs } from "../images/slots.ts";
+import { duplicateKeys, imageRefs, legacyTrayKeyRefs } from "../images/slots.ts";
 import { aspectWarnings, aspectWarningText, loadSlotTable, type AspectSource, type SizedRef, type SlotTable } from "../images/aspect.ts";
 import { countUsageWarning, usageCountsText, usedImage } from "../images/aspect-report.ts";
 import { imageMaxPerRun, imageUsageWarnings, usageWarningText, type UsedImage } from "../images/usage.ts";
@@ -50,6 +50,17 @@ export const CATALOG_PATH = "catalog/v1/manifest.json";
 const VERSION_LENGTH = 12;
 const PACK_ENTRIES = new Set(["catalog", "topics", "assets"]);
 const IGNORED_ENTRIES = new Set([".DS_Store"]);
+/**
+ * SK-078: lowest app version of every topic of a pack built by this content-cli. A lesson may have no
+ * `play` key now; apps before 0.2.0 decode `play` as required and would fail on it, and they skip a
+ * topic whose min_app_version is higher than their own (ContentPack.appTooOld) instead. iOS
+ * MARKETING_VERSION 0.1.0 -> 0.2.0 ships the optional play (ios-dev, SK-078). Raised again only by a
+ * later format change; --min-app-version and block min_app_version can only raise it.
+ * SK-080 (dev 29/11): arrange_board (app 0.3.0) does not raise this floor. An app before 0.3.0 still
+ * decodes such a pack (unknown Chơi / question -> skipped), so it is a per-format gate like SK-026:
+ * build refuses the pack (format_not_rendered) until it runs with --min-app-version 0.3.0.
+ */
+export const PACK_MIN_APP_VERSION = "0.2.0";
 
 export type BuildOptions = {
   files: string[];
@@ -442,7 +453,13 @@ export async function runBuild(options: BuildOptions): Promise<number> {
       }
     }
     if (selection) {
+      // SK-078: a lesson without `play` lost its markdown ### tray (build_tray, dropped by convert); the
+      // pictures of that tray stay in the selection file as material for SK-071 step 2 / SK-079 and as
+      // same_as targets of other places. import lists their keys in legacy_tray_images: exactly those
+      // keys get no warning (never in the pack). Any other unknown key, "tray.*" included, still does.
+      const legacyTray = new Set(input.data.kind === "lesson" && input.data.play === undefined ? legacyTrayKeyRefs(input.data).map((ref) => ref.key) : []);
       for (const key of Object.keys(selection.images)) {
+        if (legacyTray.has(key)) continue;
         if (!refs.some((ref) => ref.key === key)) warnings.push(`${selectionDisplay} /images/${key}: ${input.display} không có hình nào mang khoá này (bài đổi key?); bỏ qua`);
       }
     }
@@ -464,9 +481,11 @@ export async function runBuild(options: BuildOptions): Promise<number> {
     return 1;
   }
 
-  // 5. pack.json per topic: topic + its lessons (by order), Image.brief removed (SK-001).
+  // 5. pack.json per topic: topic + its lessons (by order), Image.brief removed (SK-001), and the
+  //    authoring-only legacy_tray_images (SK-078: image keys of the dropped markdown tray).
   const strip = (input: Input): Doc => {
     const copy = structuredClone(input.data);
+    delete copy.legacy_tray_images;
     for (const pointer of imagesByInput.get(input) ?? []) {
       const image = getAt(copy, pointer) as { brief?: string; asset?: string };
       delete image.brief;
@@ -488,7 +507,7 @@ export async function runBuild(options: BuildOptions): Promise<number> {
     const schemaVersion = Number(topicData.schema_version);
     const version = shortHash({ schema_version: schemaVersion, topic: topicData, lessons: lessonData });
     const text = json({ schema_version: schemaVersion, topic_id: topicData.id, version, topic: topicData, lessons: lessonData });
-    const appVersions = [options.minAppVersion];
+    const appVersions = [options.minAppVersion, PACK_MIN_APP_VERSION];
     for (const [input, data] of [[topic, topicData] as const, ...own.map((lesson, i) => [lesson, lessonData[i]!] as const)]) {
       for (const pointer of locateCommon(input.data.kind, data, "AppVersion")) appVersions.push(String(getAt(data, pointer)));
     }

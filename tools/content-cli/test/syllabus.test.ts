@@ -123,7 +123,8 @@ describe("validate <thư mục> kiểm luôn syllabus.json (SK-030)", () => {
     const result = validate(root);
     assert.equal(result.status, 0, result.lines.join("\n"));
     assert.deepEqual(syllabusLines(result.lines), []);
-    assert.match(result.lines.at(-1)!, / · 0 lỗi · 2 cảnh báo · .* · syllabus syllabus\.json \(3 nhóm, 40 chủ đề, 317 bài; 1 bài có lesson_id(, \d+ bài chưa có tên vi)?\)$/);
+    // SK-078: + play_legacy_tray (the markdown fixture keeps its ### tray, read and dropped).
+    assert.match(result.lines.at(-1)!, / · 0 lỗi · 3 cảnh báo · .* · syllabus syllabus\.json \(3 nhóm, 40 chủ đề, 317 bài; 1 bài có lesson_id(, \d+ bài chưa có tên vi)?\)$/);
   });
 
   test("bản chép có lesson_id sai (CLI): exit 1, một dòng <file> <pointer> [syllabus_lesson_ref] nêu đúng chủ đề và bài", () => {

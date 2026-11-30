@@ -33,6 +33,9 @@ export const FORMAT_FIRST_APP_VERSION: Readonly<Record<string, string | null>> =
   // SK-043 (ios-dev 14/11, lượt 2): Discoverer A2 screens, before the first shipped build.
   order_sequence: "0.1.0",
   picture_bar_chart: "0.1.0",
+  // SK-080 (ios-dev 29/11, PM 29/11 chiều mục 5): Discoverer question in DiscovererQuestionStep,
+  // MARKETING_VERSION 0.3.0. A pack with an arrange_board question builds with --min-app-version 0.3.0.
+  arrange_board: "0.3.0",
 };
 
 /**
@@ -48,6 +51,9 @@ export const FORMAT_FIRST_APP_VERSION_BY_GROUP: Readonly<Record<string, Readonly
     multi_choice: null,
     fill_blank_bank: null,
     picture_bar_chart: null,
+    // SK-080: no Explorer question screen in app 0.3.0 (hasRenderer drops it). PM 29/11 chiều (T12 (b)):
+    // arrange_board is out of explorer quiz_formats for wave 1; wave 2 decides (a).
+    arrange_board: null,
   },
 };
 
@@ -55,4 +61,20 @@ export const FORMAT_FIRST_APP_VERSION_BY_GROUP: Readonly<Record<string, Readonly
 export function firstAppVersion(format: string, ageGroup: string): string | null {
   const column = FORMAT_FIRST_APP_VERSION_BY_GROUP[ageGroup] ?? FORMAT_FIRST_APP_VERSION;
   return column[format] ?? null;
+}
+
+/**
+ * SK-080: Chơi type (lesson.play.type) -> first app version that draws it. An app without it skips
+ * the Chơi step (PlayBlock.unknown); build refuses such a pack like a quiz format (format_not_rendered
+ * at /play/type), so a new Chơi never ships to an app that cannot show it. Same for every age group
+ * so far. null = no app version yet.
+ */
+export const PLAY_FIRST_APP_VERSION: Readonly<Record<string, string | null>> = {
+  sort_into_groups: "0.1.0", // SK-071 (Explorer), SK-079 (Discoverer), before the first shipped build
+  arrange_board: "0.3.0", // SK-080 (ios-dev 29/11): ArrangeStep, every group; build with --min-app-version 0.3.0
+};
+
+/** First app version that draws the Chơi `type` in a topic of `ageGroup`; null = none yet. */
+export function playFirstAppVersion(type: string, _ageGroup: string): string | null {
+  return PLAY_FIRST_APP_VERSION[type] ?? null;
 }

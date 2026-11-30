@@ -1,0 +1,3 @@
+{
+  "explorer": { "authoring": { "quiz_formats": ["single_choice", "true_false", "order_sequence"] } }
+}

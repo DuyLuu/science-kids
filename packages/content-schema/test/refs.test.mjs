@@ -2,7 +2,7 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 import { validateDocuments } from "../scripts/lib/core.mjs";
-import { TOPIC_FILE, check, sortBlock, validLesson, validTopic } from "./helpers.mjs";
+import { TOPIC_FILE, check, sortBlock, validLesson, validTopic, withPlay } from "./helpers.mjs";
 
 const refErrors = (report) => report.errors.map(({ file, pointer, stage }) => `${stage} ${file} ${pointer}`);
 const only = (report, ...expected) => assert.deepEqual(report.errors.map((e) => e.pointer), expected, JSON.stringify(report.errors, null, 2));
@@ -57,12 +57,13 @@ test("keys: one scope for the whole lesson, child keys included", () => {
   clash.warmup[0].key = clash.vocab[0].key; // warmup vs vocab
   only(check([clash]), "/vocab/0/key");
 
-  const nested = validLesson();
-  nested.quiz[q].options[0].key = nested.play.items[0].key; // a child key of the quiz vs a child key of the tray
+  // SK-078: the valid sample has no play; a sort_into_groups block (Explorer) stands in, placed after learn.
+  const nested = withPlay(validLesson(), sortBlock());
+  nested.quiz[q].options[0].key = nested.play.items[0].key; // a child key of the quiz vs a child key of the play block
   only(check([nested]), `/quiz/${q}/options/0/key`);
 
-  const reference = validLesson();
-  reference.quiz[0].key = reference.play.items[0].group; // same name as a tray group, defined earlier at /play/groups/…/key
+  const reference = withPlay(validLesson(), sortBlock());
+  reference.quiz[0].key = reference.play.items[0].group; // same name as a basket, defined earlier at /play/groups/…/key
   only(check([reference]), "/quiz/0/key");
 });
 
@@ -142,40 +143,6 @@ test("picture_bar_chart: options[i] goes with chart.bars[i]", () => {
   // Every bar at 0.
   only(check([withChart((item) => item.chart.bars.forEach((b) => (b.value = 0)))]), "/quiz/1/chart/bars");
 });
-
-test("build_tray: groups, items, missing messages and capacity agree", () => {
-  const tray = validLesson().play;
-  const required = tray.groups.find((g) => g.role === "required").key;
-  const limit = tray.groups.find((g) => g.role === "limit").key;
-  const cases = [
-    [(b) => delete b.messages.missing[required], "/play/messages/missing"],
-    [(b) => (b.messages.missing[limit] = { en: "x", vi: "x" }), `/play/messages/missing/${limit}`],
-    [(b) => (b.capacity = 2), "/play/capacity"],
-    [(b) => ((b.groups = b.groups.map((g) => ({ ...g, role: "neutral" }))), (b.messages.missing = { zz: { en: "x", vi: "x" } })), "/play/groups"],
-  ];
-  for (const [mutate, pointer] of cases) {
-    const lesson = validLesson();
-    mutate(lesson.play);
-    const report = check([lesson]);
-    assert.ok(report.errors.some((e) => e.pointer === pointer && e.stage === "refs"), `${pointer}: ${JSON.stringify(report.errors)}`);
-  }
-});
-test("build_tray fill_no_limit (SK-072): no missing per required group, capacity below required count is fine; stray missing keys still caught", () => {
-  const fill = (mutate) => {
-    const lesson = validLesson();
-    lesson.play.success_when = "fill_no_limit";
-    delete lesson.play.messages.full;
-    delete lesson.play.messages.missing;
-    mutate?.(lesson.play);
-    return check([lesson]);
-  };
-  assert.deepEqual(fill().errors, []);
-  assert.deepEqual(fill((b) => (b.capacity = 1)).errors, []);
-  const limit = validLesson().play.groups.find((g) => g.role === "limit").key;
-  const stray = fill((b) => (b.messages.missing = { [limit]: { en: "x", vi: "x" } }));
-  assert.deepEqual(stray.errors.map(({ pointer, stage }) => ({ pointer, stage })), [{ pointer: `/play/messages/missing/${limit}`, stage: "refs" }]);
-});
-
 
 // SK-071 decision 14: card group names a basket of the block; every basket gets a card; keys unique lesson-wide.
 test("sort_into_groups: unknown basket, empty basket, duplicate key are refs errors", () => {

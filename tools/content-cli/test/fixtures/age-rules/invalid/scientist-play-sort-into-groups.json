@@ -1,9 +1,9 @@
 {
   "kind": "lesson",
   "schema_version": 1,
-  "id": "00000000-0000-4000-8000-000000000110",
-  "topic_id": "00000000-0000-4000-8000-000000000100",
-  "slug": "fixture-explorer-lesson",
+  "id": "00000000-0000-4000-8000-000000000210",
+  "topic_id": "00000000-0000-4000-8000-000000000200",
+  "slug": "fixture-scientist-lesson",
   "order": 1,
   "stage": "opener",
   "title": {
@@ -31,14 +31,14 @@
   "est_minutes": 5,
   "warmup": [
     {
-      "id": "00000000-0000-4000-8000-000000000120",
+      "id": "00000000-0000-4000-8000-000000000220",
       "key": "w1",
       "format": "single_choice",
       "version": 1,
       "dok": 1,
       "prompt": {
-        "en": "Which one can fly?",
-        "vi": "Con nào biết bay?"
+        "en": "Which part of a plant makes food?",
+        "vi": "Bộ phận nào của cây làm ra thức ăn?"
       },
       "hint": {
         "en": "Look at the pictures.",
@@ -61,50 +61,48 @@
       },
       "options": [
         {
-          "key": "w1_bird",
+          "key": "w1_a",
           "label": {
-            "en": "bird",
-            "vi": "con chim"
-          },
-          "image": {
-            "alt": {
-              "en": "A bird",
-              "vi": "con chim"
-            }
+            "en": "leaf",
+            "vi": "lá"
           },
           "correct": true
         },
         {
-          "key": "w1_cat",
+          "key": "w1_b",
           "label": {
-            "en": "cat",
-            "vi": "con mèo"
+            "en": "root",
+            "vi": "rễ"
           },
-          "image": {
-            "alt": {
-              "en": "A cat",
-              "vi": "con mèo"
-            }
+          "correct": false
+        },
+        {
+          "key": "w1_c",
+          "label": {
+            "en": "stem",
+            "vi": "thân"
+          },
+          "correct": false
+        },
+        {
+          "key": "w1_d",
+          "label": {
+            "en": "flower",
+            "vi": "hoa"
           },
           "correct": false
         }
       ]
     },
     {
-      "id": "00000000-0000-4000-8000-000000000121",
+      "id": "00000000-0000-4000-8000-000000000221",
       "key": "w2",
       "format": "true_false",
       "version": 1,
       "dok": 1,
       "prompt": {
-        "en": "A fish can swim.",
-        "vi": "Cá biết bơi."
-      },
-      "image": {
-        "alt": {
-          "en": "A fish",
-          "vi": "Con cá"
-        }
+        "en": "Plants need light to grow.",
+        "vi": "Cây cần ánh sáng để lớn."
       },
       "hint": {
         "en": "Look at the pictures.",
@@ -130,7 +128,7 @@
   ],
   "learn": [
     {
-      "id": "00000000-0000-4000-8000-000000000111",
+      "id": "00000000-0000-4000-8000-000000000211",
       "key": "card",
       "type": "sentence_card",
       "version": 1,
@@ -141,78 +139,139 @@
     }
   ],
   "play": {
-    "id": "00000000-0000-4000-8000-000000000112",
+    "id": "00000000-0000-4000-8000-000000000250",
     "key": "tray",
-    "type": "build_tray",
+    "type": "sort_into_groups",
     "version": 1,
     "prompt": {
-      "en": "Pick an animal.",
-      "vi": "Chọn một con vật."
+      "en": "Put each animal in its basket.",
+      "vi": "Xếp mỗi con vào đúng giỏ."
     },
-    "capacity": 1,
     "groups": [
       {
-        "key": "tray_animal",
+        "key": "sort_fly",
         "label": {
-          "en": "Animal",
-          "vi": "Con vật"
+          "en": "Flies",
+          "vi": "Biết bay"
         },
-        "color": "do_son",
-        "role": "required"
+        "color": "vang_hoe",
+        "image": {
+          "alt": {
+            "en": "A pigeon",
+            "vi": "Chim bồ câu"
+          }
+        }
+      },
+      {
+        "key": "sort_swim",
+        "label": {
+          "en": "Swims",
+          "vi": "Biết bơi"
+        },
+        "color": "cham",
+        "image": {
+          "alt": {
+            "en": "A carp",
+            "vi": "Cá chép"
+          }
+        }
       }
     ],
     "items": [
       {
-        "key": "tray_hen",
+        "key": "sort_bird",
         "label": {
-          "en": "hen",
-          "vi": "gà mái"
+          "en": "bird",
+          "vi": "con chim"
         },
-        "group": "tray_animal",
+        "group": "sort_fly",
         "image": {
           "alt": {
-            "en": "A hen",
-            "vi": "Gà mái"
+            "en": "A sparrow",
+            "vi": "Chim sẻ"
           }
+        },
+        "feedback": {
+          "en": "Does it have wings?",
+          "vi": "Nó có cánh không?"
+        }
+      },
+      {
+        "key": "sort_bat",
+        "label": {
+          "en": "bat",
+          "vi": "con dơi"
+        },
+        "group": "sort_fly",
+        "image": {
+          "alt": {
+            "en": "A bat",
+            "vi": "Con dơi"
+          }
+        },
+        "feedback": {
+          "en": "Look at its wings.",
+          "vi": "Nhìn cánh của nó nhé."
+        }
+      },
+      {
+        "key": "sort_fish",
+        "label": {
+          "en": "fish",
+          "vi": "con cá"
+        },
+        "group": "sort_swim",
+        "image": {
+          "alt": {
+            "en": "A goldfish",
+            "vi": "Cá vàng"
+          }
+        },
+        "feedback": {
+          "en": "Where does it live?",
+          "vi": "Nó sống ở đâu?"
+        }
+      },
+      {
+        "key": "sort_duck",
+        "label": {
+          "en": "duck",
+          "vi": "con vịt"
+        },
+        "group": "sort_swim",
+        "image": {
+          "alt": {
+            "en": "A duck",
+            "vi": "Con vịt"
+          }
+        },
+        "feedback": {
+          "en": "Look at its feet.",
+          "vi": "Nhìn chân của nó nhé."
         }
       }
     ],
     "messages": {
       "start": {
-        "en": "Pick one.",
-        "vi": "Chọn một nhé."
+        "en": "Tap an animal.",
+        "vi": "Chạm một con vật."
       },
-      "full": {
-        "en": "The tray is full.",
-        "vi": "Khay đầy rồi."
-      },
-      "balanced": {
+      "done": {
         "en": "Well done.",
         "vi": "Giỏi lắm."
-      },
-      "has_limited": {
-        "en": "Try again.",
-        "vi": "Thử lại nhé."
-      },
-      "missing": {
-        "tray_animal": {
-          "en": "Add an animal.",
-          "vi": "Thêm một con vật."
-        }
       }
-    },
-    "success_when": "all_required_and_no_limit"
+    }
   },
   "quiz": [
     {
-      "id": "00000000-0000-4000-8000-000000000130",
+      "id": "00000000-0000-4000-8000-000000000230",
       "key": "q1",
       "format": "single_choice",
       "version": 1,
       "dok": 1,
       "prompt": {
-        "en": "Which animal can fly?",
-        "vi": "Con nào biết bay?"
+        "en": "Which part of a plant makes food?",
+        "vi": "Bộ phận nào của cây làm ra thức ăn?"
       },
       "hint": {
         "en": "Look at the pictures.",
@@ -228,141 +287,48 @@
       },
       "options": [
         {
-          "key": "q1_bird",
+          "key": "q1_a",
           "label": {
-            "en": "bird",
-            "vi": "con chim"
-          },
-          "image": {
-            "alt": {
-              "en": "A bird",
-              "vi": "con chim"
-            }
+            "en": "leaf",
+            "vi": "lá"
           },
           "correct": true
         },
         {
-          "key": "q1_cow",
+          "key": "q1_b",
           "label": {
-            "en": "cow",
-            "vi": "con bò"
-          },
-          "image": {
-            "alt": {
-              "en": "A cow",
-              "vi": "con bò"
-            }
+            "en": "root",
+            "vi": "rễ"
           },
           "correct": false
         },
         {
-          "key": "q1_fish",
+          "key": "q1_c",
           "label": {
-            "en": "fish",
-            "vi": "con cá"
+            "en": "stem",
+            "vi": "thân"
           },
-          "image": {
-            "alt": {
-              "en": "A fish",
-              "vi": "con cá"
-            }
+          "correct": false
+        },
+        {
+          "key": "q1_d",
+          "label": {
+            "en": "flower",
+            "vi": "hoa"
           },
           "correct": false
         }
       ]
     },
     {
-      "id": "00000000-0000-4000-8000-000000000131",
+      "id": "00000000-0000-4000-8000-000000000231",
       "key": "q2",
-      "format": "true_false",
-      "version": 1,
-      "dok": 1,
-      "prompt": {
-        "en": "A cow can fly.",
-        "vi": "Con bò biết bay."
-      },
-      "image": {
-        "alt": {
-          "en": "A cow",
-          "vi": "Con bò"
-        }
-      },
-      "hint": {
-        "en": "Look at the pictures.",
-        "vi": "Em nhìn hình nhé."
-      },
-      "explanation_correct": {
-        "en": "Yes, well done.",
-        "vi": "Đúng rồi."
-      },
-      "explanation_wrong": {
-        "en": "Let us look again.",
-        "vi": "Mình xem lại nhé."
-      },
-      "answer": false
-    },
-    {
-      "id": "00000000-0000-4000-8000-000000000132",
-      "key": "q3",
-      "format": "single_choice",
-      "version": 1,
-      "dok": 1,
-      "prompt": {
-        "en": "Which one lives in water?",
-        "vi": "Con nào sống dưới nước?"
-      },
-      "hint": {
-        "en": "Look at the pictures.",
-        "vi": "Em nhìn hình nhé."
-      },
-      "explanation_correct": {
-        "en": "Yes, well done.",
-        "vi": "Đúng rồi."
-      },
-      "explanation_wrong": {
-        "en": "Let us look again.",
-        "vi": "Mình xem lại nhé."
-      },
-      "options": [
-        {
-          "key": "q3_fish",
-          "label": {
-            "en": "fish",
-            "vi": "con cá"
-          },
-          "image": {
-            "alt": {
-              "en": "A fish",
-              "vi": "con cá"
-            }
-          },
-          "correct": true
-        },
-        {
-          "key": "q3_cat",
-          "label": {
-            "en": "cat",
-            "vi": "con mèo"
-          },
-          "image": {
-            "alt": {
-              "en": "A cat",
-              "vi": "con mèo"
-            }
-          },
-          "correct": false
-        }
-      ]
-    },
-    {
-      "id": "00000000-0000-4000-8000-000000000133",
-      "key": "q4",
-      "format": "order_sequence",
+      "format": "multi_choice",
       "version": 1,
       "dok": 2,
       "prompt": {
-        "en": "Put them in order.",
-        "vi": "Xếp theo thứ tự."
+        "en": "Which things does a plant need?",
+        "vi": "Cây cần những gì?"
       },
       "hint": {
         "en": "Look at the pictures.",
@@ -376,31 +342,105 @@
         "en": "Let us look again.",
         "vi": "Mình xem lại nhé."
       },
-      "items": [
+      "options": [
         {
-          "key": "q4_egg",
+          "key": "q2_light",
           "label": {
-            "en": "egg",
-            "vi": "quả trứng"
+            "en": "light",
+            "vi": "ánh sáng"
           },
-          "image": {
-            "alt": {
-              "en": "A egg",
-              "vi": "quả trứng"
-            }
+          "correct": true
+        },
+        {
+          "key": "q2_water",
+          "label": {
+            "en": "water",
+            "vi": "nước"
+          },
+          "correct": true
+        },
+        {
+          "key": "q2_sweets",
+          "label": {
+            "en": "sweets",
+            "vi": "kẹo"
+          },
+          "correct": false
+        },
+        {
+          "key": "q2_music",
+          "label": {
+            "en": "music",
+            "vi": "âm nhạc"
+          },
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000232",
+      "key": "q3",
+      "format": "true_false",
+      "version": 1,
+      "dok": 2,
+      "prompt": {
+        "en": "A heavy ball falls faster than a light one.",
+        "vi": "Quả bóng nặng rơi nhanh hơn quả bóng nhẹ."
+      },
+      "hint": {
+        "en": "Look at the pictures.",
+        "vi": "Em nhìn hình nhé."
+      },
+      "explanation_correct": {
+        "en": "Yes, well done.",
+        "vi": "Đúng rồi."
+      },
+      "explanation_wrong": {
+        "en": "Let us look again.",
+        "vi": "Mình xem lại nhé."
+      },
+      "misconception_id": "00000000-0000-4000-8000-000000000201",
+      "answer": false
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000233",
+      "key": "q4",
+      "format": "fill_blank_bank",
+      "version": 1,
+      "dok": 2,
+      "prompt": {
+        "en": "Fill in the gap.",
+        "vi": "Điền vào chỗ trống."
+      },
+      "hint": {
+        "en": "Look at the pictures.",
+        "vi": "Em nhìn hình nhé."
+      },
+      "explanation_correct": {
+        "en": "Yes, well done.",
+        "vi": "Đúng rồi."
+      },
+      "explanation_wrong": {
+        "en": "Let us look again.",
+        "vi": "Mình xem lại nhé."
+      },
+      "sentence": {
+        "en": "A {1} lives in water.",
+        "vi": "{1} sống dưới nước."
+      },
+      "bank": [
+        {
+          "key": "q4_fish",
+          "label": {
+            "en": "fish",
+            "vi": "con cá"
           }
         },
         {
-          "key": "q4_chick",
+          "key": "q4_cow",
           "label": {
-            "en": "chick",
-            "vi": "gà con"
-          },
-          "image": {
-            "alt": {
-              "en": "A chick",
-              "vi": "gà con"
-            }
+            "en": "cow",
+            "vi": "con bò"
           }
         },
         {
@@ -408,30 +448,22 @@
           "label": {
             "en": "hen",
             "vi": "gà mái"
-          },
-          "image": {
-            "alt": {
-              "en": "A hen",
-              "vi": "gà mái"
-            }
           }
         }
       ],
-      "answer": [
-        "q4_egg",
-        "q4_chick",
-        "q4_hen"
+      "answers": [
+        "q4_fish"
       ]
     },
     {
-      "id": "00000000-0000-4000-8000-000000000134",
+      "id": "00000000-0000-4000-8000-000000000234",
       "key": "q5",
       "format": "single_choice",
       "version": 1,
-      "dok": 2,
+      "dok": 3,
       "prompt": {
-        "en": "What does a cow eat?",
-        "vi": "Con bò ăn gì?"
+        "en": "Where does a plant get its food from?",
+        "vi": "Cây lấy thức ăn từ đâu?"
       },
       "hint": {
         "en": "Look at the pictures.",
@@ -445,66 +477,51 @@
         "en": "Let us look again.",
         "vi": "Mình xem lại nhé."
       },
+      "misconception_id": "00000000-0000-4000-8000-000000000202",
       "options": [
         {
-          "key": "q5_grass",
+          "key": "q5_a",
           "label": {
-            "en": "grass",
-            "vi": "cỏ"
-          },
-          "image": {
-            "alt": {
-              "en": "A grass",
-              "vi": "cỏ"
-            }
+            "en": "leaf",
+            "vi": "lá"
           },
           "correct": true
         },
         {
-          "key": "q5_fish",
+          "key": "q5_b",
           "label": {
-            "en": "fish",
-            "vi": "cá"
-          },
-          "image": {
-            "alt": {
-              "en": "A fish",
-              "vi": "cá"
-            }
+            "en": "root",
+            "vi": "rễ"
           },
           "correct": false
         },
         {
-          "key": "q5_meat",
+          "key": "q5_c",
           "label": {
-            "en": "meat",
-            "vi": "thịt"
+            "en": "stem",
+            "vi": "thân"
           },
-          "image": {
-            "alt": {
-              "en": "A meat",
-              "vi": "thịt"
-            }
+          "correct": false
+        },
+        {
+          "key": "q5_d",
+          "label": {
+            "en": "flower",
+            "vi": "hoa"
           },
           "correct": false
         }
       ]
     },
     {
-      "id": "00000000-0000-4000-8000-000000000135",
+      "id": "00000000-0000-4000-8000-000000000235",
       "key": "q6",
       "format": "true_false",
       "version": 1,
-      "dok": 2,
+      "dok": 3,
       "prompt": {
-        "en": "A bat is a bird.",
-        "vi": "Con dơi là chim."
-      },
-      "image": {
-        "alt": {
-          "en": "A bat",
-          "vi": "Con dơi"
-        }
+        "en": "A plant in a dark box will stay green for months.",
+        "vi": "Cây trong hộp tối sẽ xanh tốt nhiều tháng."
       },
       "hint": {
         "en": "Look at the pictures.",
@@ -518,13 +535,12 @@
         "en": "Let us look again.",
         "vi": "Mình xem lại nhé."
       },
-      "misconception_id": "00000000-0000-4000-8000-000000000101",
       "answer": false
     }
   ],
   "vocab": [
     {
-      "id": "00000000-0000-4000-8000-000000000113",
+      "id": "00000000-0000-4000-8000-000000000213",
       "key": "bird",
       "term": {
         "en": "bird",
@@ -536,7 +552,7 @@
       }
     },
     {
-      "id": "00000000-0000-4000-8000-000000000114",
+      "id": "00000000-0000-4000-8000-000000000214",
       "key": "fish",
       "term": {
         "en": "fish",
@@ -548,7 +564,7 @@
       }
     },
     {
-      "id": "00000000-0000-4000-8000-000000000115",
+      "id": "00000000-0000-4000-8000-000000000215",
       "key": "cow",
       "term": {
         "en": "cow",
@@ -560,7 +576,7 @@
       }
     },
     {
-      "id": "00000000-0000-4000-8000-000000000116",
+      "id": "00000000-0000-4000-8000-000000000216",
       "key": "hen",
       "term": {
         "en": "hen",

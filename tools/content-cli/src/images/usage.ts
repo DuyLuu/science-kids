@@ -41,8 +41,8 @@ export type UsageWarning =
   | { code: "image_reused"; reason: UsageReason; key: string; pointer: string; places: { key: string; pointer: string; hidden?: boolean }[]; maxPerRun?: number };
 
 const RUN = /^\/(warmup|quiz)\//;
-/** "/quiz/2/options/1/image" → item "/quiz/2", role option; items/bank → card. */
-const RUN_ROLE = /^(\/(?:warmup|quiz)\/\d+)\/(options|items|bank)\/\d+\/image$/;
+/** "/quiz/2/options/1/image" → item "/quiz/2", role option; items/bank/cards (SK-080) → card. */
+const RUN_ROLE = /^(\/(?:warmup|quiz)\/\d+)\/(options|items|bank|cards)\/\d+\/image$/;
 
 /**
  * TEMPLATE luật 7: one place is a choice of an item and another a card of a different item.

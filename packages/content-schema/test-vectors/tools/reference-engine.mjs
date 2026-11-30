@@ -1,7 +1,7 @@
 // Bản cài tham chiếu (oracle) của luật chấm v1, chỉ để tester chạy thử vector.
 // KHÔNG phải engine sản phẩm: engine thật viết bằng Swift/Kotlin/SQL ở sprint 1–2 và phải qua
 // cùng bộ vector này. Nếu vector và file này lệch nhau thì một trong hai sai — sửa theo luật
-// trong SK-003 (D1–D6, T1–T6 của SK-003; T1–T4 của SK-012 cho build_tray), không sửa vector cho khớp code.
+// trong SK-003 (D1–D6, T1–T6 của SK-003), không sửa vector cho khớp code.
 
 import { addDays, dayDiff, isoWeek, localDate as tzLocalDate } from './calendar.mjs';
 
@@ -37,6 +37,13 @@ function judgeTry(item, t) {
       const bank = new Set(item.bank.map((b) => b.key));
       if (!t.filled.every((k) => bank.has(k))) return INVALID;
       return { correct: t.filled.every((k, i) => k === item.answers[i]) };
+    }
+    case 'arrange_board': {
+      // SK-080 đợt 1 (Duy 29/11 sáng, quyết định 3): câu ráp hình chấm hai tầng. Tầng bảng
+      // (arrangeBoard) đã quyết đúng/sai của mỗi lần bấm Kiểm tra, nên lần thử chỉ mang kết quả đó:
+      // {"value": true} = lần chấm ấy đúng hết. Không chấm lại bảng ở đây ("không viết lại luật điểm").
+      if (typeof t.value !== 'boolean') return INVALID;
+      return { correct: t.value };
     }
     case 'order_sequence': {
       if (!Array.isArray(t.order)) return INVALID;
@@ -179,45 +186,7 @@ export function selectWarmup(history, currentLesson, today, rules) {
   return { items: out.slice(0, W.max) };
 }
 
-// ---------------------------------------------------------------- build_tray (SK-012, SK-072)
-// Chạy lần lượt từng lần chạm trên mâm. full và refused là cờ của LẦN CHẠM CUỐI, không bao giờ cùng true (SK-072 A):
-//   chạm món đang trên mâm → bỏ ra, cả hai tắt; chạm món mới thuộc nhóm limit → bị từ chối (refused, mâm không đổi),
-//   xét TRƯỚC chỗ trống; chạm món mới thường khi mâm đã đủ capacity → full; thêm được món → cả hai tắt.
-// has_limited = trên mâm có món limit: từ SK-072 chỉ xảy ra khi mâm ban đầu (tray) đã có món đó.
-// Luật đạt theo block.success_when (SK-072 B): fill_no_limit = đủ capacity món, không món limit, missing luôn [];
-//   mọi giá trị khác (all_required_and_no_limit, hay giá trị lạ) = mỗi nhóm required có món và không món limit.
-// Ưu tiên lời nhắn: balanced (khi success, kể cả refused/full, T2 SK-012) > has_limited khi refused > full >
-//   has_limited khi mâm có món limit > start khi mâm rỗng > start (fill_no_limit) | missing.<nhóm required đầu theo groups>.
-// Dữ liệu hỏng trả lỗi, không đoán (T4).
-export function buildTray(block, tray, taps) {
-  const groupOf = new Map(block.items.map((i) => [i.key, i.group]));
-  if ([...tray, ...taps].some((k) => !groupOf.has(k))) return { error: 'unknown_item' };
-  if (new Set(tray).size !== tray.length || tray.length > block.capacity) return { error: 'invalid_tray' };
-  const roleOf = new Map(block.groups.map((g) => [g.key, g.role]));
-  const isLimit = (k) => roleOf.get(groupOf.get(k)) === 'limit';
-  let cur = [...tray];
-  let full = false;
-  let refused = false;
-  for (const k of taps) {
-    if (cur.includes(k)) { cur = cur.filter((x) => x !== k); full = false; refused = false; }
-    else if (isLimit(k)) { refused = true; full = false; }
-    else if (cur.length >= block.capacity) { full = true; refused = false; }
-    else { cur.push(k); full = false; refused = false; }
-  }
-  const fill = block.success_when === 'fill_no_limit';
-  const present = new Set(cur.map((k) => groupOf.get(k)));
-  const missing = fill ? [] : block.groups.filter((g) => g.role === 'required' && !present.has(g.key)).map((g) => g.key);
-  const hasLimited = block.groups.some((g) => g.role === 'limit' && present.has(g.key));
-  const success = !hasLimited && (fill ? cur.length === block.capacity : missing.length === 0);
-  let message;
-  if (success) message = 'balanced';
-  else if (refused) message = 'has_limited';
-  else if (full) message = 'full';
-  else if (hasLimited) message = 'has_limited';
-  else if (cur.length === 0 || fill) message = 'start';
-  else message = `missing.${missing[0]}`;
-  return { tray: cur, full, refused, missing, has_limited: hasLimited, success, message };
-}
+// build_tray (SK-012, SK-072) bỏ ở SK-078 (28/11): khay rút khỏi gói và app, vector build-tray.json đã xoá.
 
 // ---------------------------------------------------------------- sort_into_groups (SK-071)
 // Chơi Explorer: bé chạm một thẻ (nhấc lên) rồi chạm một giỏ, hoặc kéo thẻ thả vào giỏ.
@@ -228,6 +197,15 @@ export function buildTray(block, tray, taps) {
 //   locked.<thẻ> | shelf.<thẻ> | pick_first | start (chưa có hành động nào).
 // hinted (SK-071/T3) = các thẻ chưa xếp đã sai ≥ rules.max_tries lần: giỏ đúng của thẻ đó sáng lên.
 // Dữ liệu hỏng trả lỗi, không đoán (SK-071/T4).
+//
+// SK-071 bước 2 (Duy 28/11, đề xuất 9.2 "từng giỏ một"): rules.play_mode = 'one_group_at_a_time' đổi luật chơi,
+// KHÔNG đổi nội dung bài (block giữ nguyên hình dạng). Vắng khoá, hay 'all_at_once' (trước 29/11 gọi là 'free'), là chế độ trên.
+// Chế độ mới (T5–T8, xem README mục sort-into-groups):
+//   - current_group = giỏ đầu tiên theo thứ tự block.groups còn thẻ chưa xếp (null khi xong); chỉ chế độ này trả khoá đó;
+//   - một chạm là một quyết định: pick xếp luôn vào giỏ đang mở, không có bước nhấc lên nên held luôn null;
+//   - lời nhắn mới placed.<thẻ> (xếp đúng, app đọc tên hình) và group_done.<giỏ vừa đóng>; không dùng pick.<thẻ>, right.<giỏ>;
+//   - hinted đếm lần sai CỘNG DỒN TRONG GIỎ đang mở (đặt lại khi mở giỏ khác), sáng mọi thẻ đúng chưa xếp của giỏ đó;
+//   - kéo thả ra ngoài, hay vào giỏ không phải giỏ đang mở: thẻ về kệ (shelf.<thẻ>), KHÔNG tính lần sai.
 export function sortIntoGroups(block, placed, held, actions, rules) {
   const groupOf = new Map(block.items.map((i) => [i.key, i.group]));
   const groupKeys = new Set(block.groups.map((g) => g.key));
@@ -244,6 +222,52 @@ export function sortIntoGroups(block, placed, held, actions, rules) {
   const cur = placed.map((p) => ({ item: p.item, group: p.group }));
   const isPlaced = (k) => cur.some((p) => p.item === k);
   const wrong = new Map();
+  const wrongCountsOf = () => {
+    const out = {};
+    for (const i of block.items) if (wrong.has(i.key)) out[i.key] = wrong.get(i.key);
+    return out;
+  };
+
+  // ------------------------------------------------ chế độ "từng giỏ một" (SK-071 bước 2, đề xuất 9.2)
+  if ((rules.play_mode ?? 'all_at_once') === 'one_group_at_a_time') {
+    const openGroup = () => block.groups.map((g) => g.key)
+      .find((g) => block.items.some((i) => i.group === g && !isPlaced(i.key))) ?? null;
+    let current = openGroup();
+    let groupWrong = 0; // lần sai cộng dồn trong giỏ đang mở; về 0 khi mở giỏ khác (T7)
+    let message = 'start';
+    const place = (card) => {
+      if (isPlaced(card)) { message = `locked.${card}`; return; } // thẻ trong giỏ: chỉ đọc lại tên
+      if (groupOf.get(card) === current) {
+        cur.push({ item: card, group: current });
+        const next = openGroup();
+        if (next !== current) { // giỏ vừa đủ: đóng lại, khen ngắn, giỏ kế mở
+          const closed = current;
+          current = next;
+          groupWrong = 0;
+          message = next === null ? 'done' : `group_done.${closed}`;
+        } else message = `placed.${card}`; // app đọc tên hình
+      } else { // thẻ không thuộc giỏ đang mở: lắc, về kệ, linh vật đọc feedback của thẻ
+        wrong.set(card, (wrong.get(card) ?? 0) + 1);
+        groupWrong += 1;
+        message = `wrong.${card}`;
+      }
+    };
+    for (const a of actions) {
+      if ('pick' in a) place(a.pick); // chạm hình là một quyết định luôn: không có bước nhấc lên
+      else if ('basket' in a) message = 'pick_first'; // chạm giỏ: nhắc bé chạm một hình, không tính sai
+      else if (isPlaced(a.drag)) message = `locked.${a.drag}`;
+      else if (a.to === null || a.to !== current) message = `shelf.${a.drag}`; // ra ngoài, hay vào giỏ đã đóng
+      else place(a.drag);
+    }
+    const done = cur.length === block.items.length;
+    if (done) message = 'done';
+    const hinted = (current !== null && groupWrong >= rules.max_tries)
+      ? block.items.filter((i) => i.group === current && !isPlaced(i.key)).map((i) => i.key)
+      : [];
+    return { placed: cur, held: null, wrong_counts: wrongCountsOf(), hinted, current_group: current, done, message };
+  }
+
+  // ------------------------------------------------ chế độ all_at_once (mọi giỏ mở cùng lúc)
   let hold = held;
   let message = 'start';
   const drop = (group) => { // thả thẻ đang nhấc vào một giỏ
@@ -270,9 +294,162 @@ export function sortIntoGroups(block, placed, held, actions, rules) {
   if (done) message = 'done';
   const hinted = block.items.map((i) => i.key)
     .filter((k) => !isPlaced(k) && (wrong.get(k) ?? 0) >= rules.max_tries);
-  const wrongCounts = {};
-  for (const i of block.items) if (wrong.has(i.key)) wrongCounts[i.key] = wrong.get(i.key);
-  return { placed: cur, held: hold, wrong_counts: wrongCounts, hinted, done, message };
+  return { placed: cur, held: hold, wrong_counts: wrongCountsOf(), hinted, done, message };
+}
+
+// ---------------------------------------------------------------- arrange_board (SK-080 đợt 0)
+// Ráp "hình tư duy": bé chạm thẻ trong kho rồi đặt vào ô trên bảng. Một dạng, bốn layout của đợt 1
+// (row, cycle, axis, stack); mỗi ô có đúng một thẻ đúng (chấm như order_sequence).
+// Hai chế độ, lấy từ rules.arrange_mode (SK-080 Hình dạng, quyết định 11):
+//   - one_slot_at_a_time (Explorer): ô sáng lần lượt; thẻ sai nảy về kho, không bao giờ nằm trên bảng;
+//     sai đủ max_tries lần Ở CÙNG MỘT Ô thì thẻ đúng sáng trong kho (hinted); không nút Xong, không bỏ thẻ ra.
+//   - check_all (Discoverer, Scientist; mặc định khi vắng khoá): đặt và đổi chỗ thoải mái, nút Kiểm tra;
+//     chấm lần 1 khoá ô đúng và trả thẻ sai về kho (SK-047); hết max_tries lần chấm thì kết thúc (revealed).
+// Lựa chọn tạm của tester SK-080/T1–T11 (mục "Vector đợt 0 (tester 29/11)" của ticket), dev chốt khi làm đợt 1.
+export function arrangeBoard(block, placed, actions, rules) {
+  const slotKeys = block.slots.map((s) => s.key);
+  const answerOf = new Map(block.slots.map((s) => [s.key, s.answer]));
+  const cardKeys = new Set(block.cards.map((c) => c.key));
+  const fixed = block.fixed ?? [];
+  const mode = rules.arrange_mode ?? 'check_all'; // T7
+
+  // T11: thứ tự kiểm lỗi — cycle_needs_fixed, rồi khoá lạ, rồi trạng thái khởi đầu hỏng.
+  if (block.layout === 'cycle' && fixed.length === 0) return { error: 'cycle_needs_fixed' }; // quyết định 7
+  const slotsIn = [...Object.keys(placed), ...fixed,
+    ...(block.arrows ?? []).flatMap((a) => [a.from, a.to]),
+    ...actions.flatMap((a) => [...(a.to === undefined ? [] : [a.to]), ...('take' in a ? [a.take] : [])])];
+  if (slotsIn.some((k) => !answerOf.has(k))) return { error: 'unknown_slot' };
+  const cardsIn = [...Object.values(placed), ...block.slots.map((s) => s.answer),
+    ...actions.flatMap((a) => ('card' in a ? [a.card] : []))];
+  if (cardsIn.some((k) => !cardKeys.has(k))) return { error: 'unknown_card' };
+  const vals = Object.values(placed);
+  if (new Set(vals).size !== vals.length) return { error: 'invalid_placed' }; // một thẻ ở hai ô
+  if (Object.keys(placed).some((k) => fixed.includes(k))) return { error: 'invalid_placed' }; // T10: ô mốc không nằm ở input
+
+  // T2: thứ tự ô trên bảng là thứ tự slots[] (row, axis trái → phải; stack trên → xuống);
+  // cycle bắt đầu ngay sau ô mốc đầu tiên rồi vòng lại.
+  const order = block.layout === 'cycle'
+    ? (() => { const i = slotKeys.findIndex((k) => fixed.includes(k)); return [...slotKeys.slice(i + 1), ...slotKeys.slice(0, i + 1)]; })()
+    : slotKeys;
+
+  const board = new Map(); // ô → thẻ đang nằm trên bảng
+  for (const k of slotKeys) if (fixed.includes(k)) board.set(k, answerOf.get(k)); // ô mốc hiện từ đầu
+  for (const [k, c] of Object.entries(placed)) board.set(k, c);
+  const locked = new Set(fixed);
+  const wrong = new Map();
+  let tries = 0;
+  let done = false;
+  let message = 'start';
+  let hinted = [];
+  const result = () => ({
+    placed: Object.fromEntries(slotKeys.filter((k) => board.has(k)).map((k) => [k, board.get(k)])),
+    locked: slotKeys.filter((k) => locked.has(k)),
+    wrong_counts: Object.fromEntries(block.cards.map((c) => c.key).filter((k) => wrong.has(k)).map((k) => [k, wrong.get(k)])),
+    hinted,
+    tries,
+    done,
+    message,
+  });
+  const slotOf = (card) => slotKeys.find((k) => board.get(k) === card);
+
+  // ------------------------------------------------ Explorer: từng ô một (mục 9.3)
+  if (mode === 'one_slot_at_a_time') {
+    for (const [k, c] of Object.entries(placed)) if (answerOf.get(k) !== c) return { error: 'invalid_placed' }; // thẻ sai không bao giờ trên bảng
+    const seq = order.filter((k) => !fixed.includes(k));
+    const filled = seq.map((k) => board.has(k));
+    const hole = filled.indexOf(false);
+    if (hole >= 0 && filled.slice(hole).some(Boolean)) return { error: 'invalid_placed' }; // ô đã điền phải là tiền tố
+    for (const k of Object.keys(placed)) locked.add(k);
+    let current = seq.find((k) => !board.has(k)) ?? null;
+    let slotWrong = 0; // T5: đếm sai cộng dồn TRONG ô đang sáng, về 0 khi sang ô khác
+    for (const a of actions) {
+      if (done) continue; // T9
+      if ('check' in a) { message = 'no_check'; continue; } // không có nút Xong
+      if ('take' in a) { message = 'no_take'; continue; } // không bỏ thẻ ra, không đổi chỗ
+      if (a.to !== undefined && a.to !== current) { // ô chưa tới lượt là lỗ lõm, không nhận chạm
+        message = fixed.includes(a.to) ? `fixed.${a.to}` : `closed.${a.to}`;
+        continue;
+      }
+      const at = slotOf(a.card);
+      if (at !== undefined) { message = fixed.includes(at) ? `fixed.${at}` : `closed.${at}`; continue; }
+      if (current !== null && answerOf.get(current) === a.card) {
+        board.set(current, a.card);
+        locked.add(current);
+        slotWrong = 0;
+        current = seq.find((k) => !board.has(k)) ?? null;
+        message = current === null ? 'done' : `placed.${a.card}`;
+        if (current === null) done = true;
+      } else { // thẻ nảy về kho, không dấu sai, chỉ đếm
+        wrong.set(a.card, (wrong.get(a.card) ?? 0) + 1);
+        slotWrong += 1;
+        message = `wrong.${a.card}`;
+      }
+    }
+    if (current === null) { done = true; message = 'done'; }
+    hinted = (current !== null && slotWrong >= rules.max_tries) ? [answerOf.get(current)] : [];
+    return result();
+  }
+
+  // ------------------------------------------------ Discoverer, Scientist: ráp rồi chấm
+  for (const a of actions) {
+    if (done) continue; // T9
+    if ('check' in a) {
+      const open = slotKeys.filter((k) => !locked.has(k));
+      if (open.some((k) => !board.has(k))) { message = 'fill_all'; continue; } // nút mờ, không tính một lần chấm
+      tries += 1;
+      for (const k of open) {
+        const c = board.get(k);
+        if (c === answerOf.get(k)) locked.add(k); // ô đúng khoá lại
+        else { board.delete(k); wrong.set(c, (wrong.get(c) ?? 0) + 1); } // thẻ sai về kho (SK-047)
+      }
+      if (locked.size === slotKeys.length) { done = true; message = 'done'; }
+      else if (tries >= rules.max_tries) { done = true; message = 'revealed'; } // T8: hết lượt, app hiện đáp án từ slots[].answer
+      else message = 'check_partial';
+      continue;
+    }
+    if ('take' in a) {
+      if (fixed.includes(a.take)) { message = `fixed.${a.take}`; continue; }
+      if (locked.has(a.take)) { message = `closed.${a.take}`; continue; }
+      if (!board.has(a.take)) { message = `empty.${a.take}`; continue; }
+      message = `took.${board.get(a.take)}`;
+      board.delete(a.take);
+      continue;
+    }
+    if (a.to === undefined) { message = 'pick_slot'; continue; } // mới nhấc thẻ, chưa chọn ô
+    if (fixed.includes(a.to)) { message = `fixed.${a.to}`; continue; }
+    if (locked.has(a.to)) { message = `closed.${a.to}`; continue; }
+    const from = slotOf(a.card);
+    if (from !== undefined) {
+      if (fixed.includes(from)) { message = `fixed.${from}`; continue; }
+      if (locked.has(from)) { message = `closed.${from}`; continue; }
+      board.delete(from); // thẻ rời ô cũ
+    }
+    if (board.has(a.to)) board.delete(a.to); // thẻ cũ của ô đích về kho
+    board.set(a.to, a.card);
+    message = `placed.${a.card}`;
+  }
+  return result(); // T6: check_all không tự sáng, hinted luôn rỗng
+}
+
+// ------------------------------------------------- score_arrange_item (SK-080 đợt 1, nối hai tầng)
+// Câu quiz format arrange_board. Duy chốt 29/11 sáng (quyết định 3): arrangeBoard lo TRẠNG THÁI BẢNG
+// (khoá ô, thẻ về kho, tries, done, revealed) với rules.max_tries; khi done thì câu ĐÚNG nếu
+// message là 'done' và SAI nếu 'revealed'; kết quả đó vào scoreItem như mọi câu (sao, xp_per_correct).
+// Luật điểm nằm nguyên ở scoreItem (D1: chỉ lần thử 1 có điểm), hàm này chỉ là chỗ nối:
+//   - một lần bấm Kiểm tra CÓ CHẤM = một lần thử của scoreItem (bấm khi bảng chưa đủ là fill_all,
+//     không tính, nên không thành lần thử);
+//   - mọi lần chấm trừ lần cuối là sai (nếu đúng thì màn đã dừng ở đó);
+//   - lần cuối đúng khi message là 'done'.
+// Lỗi của tầng bảng truyền thẳng lên. Bảng chưa xong thì câu chưa được chấm: board_not_done.
+export function scoreArrangeItem(block, actions, rules) {
+  const board = arrangeBoard(block, {}, actions, rules);
+  if (board.error) return { error: board.error };
+  if (!board.done) return { error: 'board_not_done' };
+  const tries = [];
+  for (let i = 0; i < board.tries; i++) tries.push({ value: i === board.tries - 1 && board.message === 'done' });
+  const score = scoreItem({ format: 'arrange_board' }, tries, rules);
+  if (score.error) return { error: score.error };
+  return { board_message: board.message, board_tries: board.tries, ...score };
 }
 
 // ---------------------------------------------------------------- key_point_pictures (SK-069 mục 7)
@@ -380,7 +557,8 @@ export const SUITES = {
   streak: (input, rules) => computeStreak(input.studied_dates, input.today, rules),
   'local-date': (input) => localDate(input.completed_at, input.timezone),
   'warmup-selection': (input, rules) => selectWarmup(input.history, input.current_lesson, input.today, rules),
-  'build-tray': (input) => buildTray(input.block, input.tray, input.taps),
   'sort-into-groups': (input, rules) => sortIntoGroups(input.block, input.placed, input.held, input.actions, rules),
+  'arrange-board': (input, rules) => arrangeBoard(input.block, input.placed, input.actions, rules),
+  'arrange-board-scoring': (input, rules) => scoreArrangeItem(input.block, input.actions, rules),
   'key-point-pictures': (input) => keyPointPictures(input.key_points, input.groups),
 };

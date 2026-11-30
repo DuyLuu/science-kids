@@ -17,19 +17,20 @@ export const LESSON_FILE = path.join(FIXTURE_DIR, "01-thuc-an-cho-ta-nhung-gi.js
  *   passes it since 15/11 (q2 asks "nutrients", a core word). The SK-047 tests in
  *   test/age-rules.test.ts use the real file.
  * multi_choice_correct_spread stays: lesson 1 has one multi_choice, so it never fires on it.
+ * - SK-081 `topic` (topic-level rules): the one-lesson fixture topic has no ## Lộ trình, so every
+ *   run would add topic_route_missing; test/topic-route.test.ts uses the real file.
  */
 export function withoutLaterWarnings<T extends Record<string, any>>(rules: T): T {
   const copy = structuredClone(rules);
   for (const group of Object.values(copy)) {
+    delete group?.topic;
     delete group?.authoring?.image_expected;
     delete group?.authoring?.image_search_keywords;
     delete group?.authoring?.vocab_item_uses_lesson_word;
     // SK-069 warnings that are on unless rules.json turns them off.
-    if (group?.authoring) Object.assign(group.authoring, { key_point_picture: false, alt_max_words_en: 1000 });
+    // SK-084 hint warnings, on unless rules.json turns them off (lesson 1 q5 names its answers in the hint).
+    if (group?.authoring) Object.assign(group.authoring, { key_point_picture: false, alt_max_words_en: 1000, hint_warnings: false });
   }
-  // SK-071: explorer_play_legacy (warning) on every Explorer build_tray came after these tests; let
-  // Explorer keep build_tray so they still count only their own lines.
-  if (copy.explorer?.authoring) copy.explorer.authoring.play_types = ["sort_into_groups", "build_tray"];
   return copy;
 }
 

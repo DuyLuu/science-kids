@@ -32,6 +32,7 @@
   "sensitive": false,
   "archived": false,
   "ai_draft": true,
+  "thinking_tool": "sequence",
   "warmup": [
     {
       "id": "8c88f06a-e6dc-4c85-8da8-3d41913f3f03",
@@ -296,204 +297,125 @@
     }
   ],
   "play": {
-    "id": "bd0706ad-2c42-4e59-a6ee-66c1feac9ff7",
-    "key": "tray",
-    "type": "sort_into_groups",
+    "id": "00000000-0000-4000-8000-000000000080",
+    "key": "arrange",
+    "type": "arrange_board",
     "version": 1,
     "prompt": {
-      "en": "Put each food in its basket.",
-      "vi": "Xếp mỗi món vào đúng giỏ."
+      "en": "Put the steps in order.",
+      "vi": "Em xếp các bước theo thứ tự."
     },
-    "groups": [
+    "layout": "row",
+    "slots": [
       {
-        "key": "tray_protein",
+        "key": "arrange_s1",
+        "answer": "arrange_seed"
+      },
+      {
+        "key": "arrange_s2",
+        "answer": "arrange_plant"
+      },
+      {
+        "key": "arrange_s3",
+        "answer": "arrange_grain"
+      },
+      {
+        "key": "arrange_s4",
+        "answer": "arrange_bowl"
+      }
+    ],
+    "cards": [
+      {
+        "key": "arrange_seed",
         "label": {
-          "en": "Protein",
-          "vi": "Đạm"
+          "en": "Rice seeds",
+          "vi": "Hạt thóc"
         },
-        "color": "do_son",
         "image": {
           "alt": {
-            "en": "A fried egg",
-            "vi": "Trứng ốp la"
+            "en": "Rice seeds",
+            "vi": "Hạt thóc"
           },
-          "brief": "Quả trứng ốp la lòng đỏ tròn trên đĩa sứ trắng"
+          "brief": "Nắm hạt thóc giống trên lòng bàn tay. Từ khoá tìm ảnh (EN): rice seeds hand"
+        },
+        "feedback": {
+          "en": "What do we plant first?",
+          "vi": "Mình gieo gì trước tiên?"
         }
       },
       {
-        "key": "tray_veg",
+        "key": "arrange_plant",
         "label": {
-          "en": "Vegetables and fruit",
-          "vi": "Rau và quả"
+          "en": "Rice plants",
+          "vi": "Cây lúa"
         },
-        "color": "gi_dong",
         "image": {
           "alt": {
-            "en": "An orange and some vegetables",
-            "vi": "Quả cam và rau"
+            "en": "Rice plants",
+            "vi": "Cây lúa"
           },
-          "brief": "Quả cam sành bổ đôi đặt cạnh bó rau muống buộc lạt"
+          "brief": "Ruộng lúa xanh đang lớn. Từ khoá tìm ảnh (EN): green rice field"
+        },
+        "feedback": {
+          "en": "The seed grows first.",
+          "vi": "Hạt phải nảy mầm trước đã."
         }
       },
       {
-        "key": "tray_carb",
+        "key": "arrange_grain",
         "label": {
-          "en": "Carbohydrates",
-          "vi": "Bột đường"
+          "en": "Ripe grain",
+          "vi": "Bông lúa chín"
         },
-        "color": "vang_hoe",
         "image": {
           "alt": {
-            "en": "A bundle of ripe rice plants",
-            "vi": "Bó lúa chín"
+            "en": "Ripe grain",
+            "vi": "Bông lúa chín"
           },
-          "brief": "Bó lúa chín vàng buộc lạt, bông trĩu hạt, nền trơn; không có bát cơm. Từ khoá tìm ảnh (EN): rice sheaf, ripe rice plants"
+          "brief": "Bông lúa chín vàng trĩu hạt. Từ khoá tìm ảnh (EN): ripe rice grain"
+        },
+        "feedback": {
+          "en": "The plant must grow first.",
+          "vi": "Cây phải lớn trước đã."
+        }
+      },
+      {
+        "key": "arrange_bowl",
+        "label": {
+          "en": "A bowl of rice",
+          "vi": "Bát cơm"
+        },
+        "image": {
+          "alt": {
+            "en": "A bowl of rice",
+            "vi": "Bát cơm"
+          },
+          "brief": "Bát cơm trắng nóng trên bàn. Từ khoá tìm ảnh (EN): bowl of cooked rice"
+        },
+        "feedback": {
+          "en": "We cook it at the end.",
+          "vi": "Nấu cơm là bước cuối."
         }
       }
     ],
-    "items": [
+    "arrows": [
       {
-        "key": "tray_rice",
+        "from": "arrange_s1",
+        "to": "arrange_s2",
         "label": {
-          "en": "Rice",
-          "vi": "Cơm"
-        },
-        "group": "tray_carb",
-        "image": {
-          "alt": {
-            "en": "A bowl of rice",
-            "vi": "Bát cơm"
-          },
-          "brief": "Bát cơm trắng nhìn từ trên xuống, vừa một ô mâm"
-        },
-        "feedback": {
-          "en": "Look again. What is it made of?",
-          "vi": "Em nhìn lại nhé. Món này làm từ gì?"
-        }
-      },
-      {
-        "key": "tray_bread",
-        "label": {
-          "en": "Bread",
-          "vi": "Bánh mì"
-        },
-        "group": "tray_carb",
-        "image": {
-          "alt": {
-            "en": "A Vietnamese bread roll",
-            "vi": "Ổ bánh mì"
-          },
-          "brief": "Ổ bánh mì Việt Nam vỏ vàng giòn, chưa kẹp nhân"
-        },
-        "feedback": {
-          "en": "Look again. What is it made of?",
-          "vi": "Em nhìn lại nhé. Món này làm từ gì?"
-        }
-      },
-      {
-        "key": "tray_fish",
-        "label": {
-          "en": "Braised fish",
-          "vi": "Cá kho"
-        },
-        "group": "tray_protein",
-        "image": {
-          "alt": {
-            "en": "Braised fish in a clay pot",
-            "vi": "Cá kho trong nồi đất"
-          },
-          "brief": "Cá kho tộ màu nâu cánh gián trong nồi đất nhỏ, vài lát ớt đỏ"
-        },
-        "feedback": {
-          "en": "Look again. What is it made of?",
-          "vi": "Em nhìn lại nhé. Món này làm từ gì?"
-        }
-      },
-      {
-        "key": "tray_egg",
-        "label": {
-          "en": "Egg",
-          "vi": "Trứng"
-        },
-        "group": "tray_protein",
-        "image": {
-          "alt": {
-            "en": "Boiled eggs",
-            "vi": "Trứng luộc"
-          },
-          "brief": "Hai quả trứng luộc, một quả đã bóc vỏ và bổ đôi"
-        },
-        "feedback": {
-          "en": "Look again. What is it made of?",
-          "vi": "Em nhìn lại nhé. Món này làm từ gì?"
-        }
-      },
-      {
-        "key": "tray_greens",
-        "label": {
-          "en": "Water spinach",
-          "vi": "Rau muống"
-        },
-        "group": "tray_veg",
-        "image": {
-          "alt": {
-            "en": "A plate of boiled water spinach",
-            "vi": "Đĩa rau muống luộc"
-          },
-          "brief": "Đĩa rau muống luộc xanh mướt, kiểu đĩa rau trong mâm cơm miền Bắc"
-        },
-        "feedback": {
-          "en": "Look again. What is it made of?",
-          "vi": "Em nhìn lại nhé. Món này làm từ gì?"
-        }
-      },
-      {
-        "key": "tray_banana",
-        "label": {
-          "en": "Banana",
-          "vi": "Chuối"
-        },
-        "group": "tray_veg",
-        "image": {
-          "alt": {
-            "en": "A bunch of bananas",
-            "vi": "Nải chuối"
-          },
-          "brief": "Nải chuối tiêu chín vàng, ba quả"
-        },
-        "feedback": {
-          "en": "Look again. What is it made of?",
-          "vi": "Em nhìn lại nhé. Món này làm từ gì?"
-        }
-      },
-      {
-        "key": "tray_noodles",
-        "label": {
-          "en": "Rice",
-          "vi": "Cơm"
-        },
-        "group": "tray_carb",
-        "image": {
-          "alt": {
-            "en": "A bowl of rice",
-            "vi": "Bát cơm"
-          },
-          "brief": "Bát cơm trắng nhìn từ trên xuống, vừa một ô mâm"
-        },
-        "feedback": {
-          "en": "Look again. What is it made of?",
-          "vi": "Em nhìn lại nhé. Món này làm từ gì?"
+          "en": "grows",
+          "vi": "lớn lên"
         }
       }
     ],
     "messages": {
       "start": {
-        "en": "Tap a food, then its basket.",
-        "vi": "Em chạm một món, rồi chạm giỏ của nó."
+        "en": "Tap a card, then a box.",
+        "vi": "Em chạm một thẻ, rồi chạm một ô."
       },
       "done": {
-        "en": "Well done! Every food is in its basket.",
-        "vi": "Giỏi quá! Món nào cũng vào đúng giỏ rồi."
+        "en": "Well done! From seed to rice.",
+        "vi": "Giỏi quá! Từ hạt thóc tới bát cơm."
       }
     }
   },

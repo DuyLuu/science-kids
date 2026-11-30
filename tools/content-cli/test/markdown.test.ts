@@ -15,7 +15,7 @@ import { after, before, describe, mock, test } from "node:test";
 import { DEFAULT_RULES_FILE } from "../src/paths.ts";
 import { checkMarkdown, type MdReport } from "../src/markdown/check.ts";
 import { runImport, runIds, runMarkdownValidate } from "../src/markdown/command.ts";
-import { DIFFICULTY_KEYS, LEARN_TYPES, PLAY_TYPES, QUIZ_FORMATS_MD } from "../src/markdown/convert.ts";
+import { DIFFICULTY_KEYS, LEARN_TYPES, LEGACY_PLAY_TYPES, PLAY_TYPES, QUIZ_FORMATS_MD } from "../src/markdown/convert.ts";
 import { formatMdIssue, MD_CODES, type MdIssue } from "../src/markdown/source.ts";
 import { QUIZ_FORMATS } from "../src/validate/format-renderers.ts";
 import { CLI_ROOT, LESSON_FILE, rulesFileWithoutLaterWarnings, TOPIC_FILE } from "./helpers.ts";
@@ -153,12 +153,14 @@ describe("bài 1: markdown -> JSON khớp fixture (A1, A2)", () => {
     }
   });
 
-  test("validate: 0 lỗi; cảnh báo chỉ có md_needs_check, mỗi file một dòng (5 dòng ở bài, 2 ở _topic.md)", () => {
+  // SK-078: the fixture keeps its ### tray (build_tray): read, dropped from the JSON, one play_legacy_tray.
+  test("validate: 0 lỗi; cảnh báo md_needs_check mỗi file một dòng (5 dòng ở bài, 2 ở _topic.md) và một play_legacy_tray", () => {
     const report = check(materialize("valid"));
     assert.deepEqual(errorsOf(report), []);
     assert.deepEqual(warningsOf(report).map(brief), [
       { file: `${TOPIC_REL}/_topic.md`, line: 46, pointer: "/", code: "md_needs_check" },
       { file: LESSON_REL, line: 41, pointer: "/", code: "md_needs_check" },
+      { file: LESSON_REL, line: 179, pointer: "/play/type", code: "play_legacy_tray" },
     ]);
     assert.match(warningsOf(report)[0]!.message, /2 dòng \[CẦN KIỂM\] \(dòng 46, 55\)/);
     assert.match(warningsOf(report)[1]!.message, /5 dòng \[CẦN KIỂM\] \(dòng 41, 74, 162, 463, 643\)/);
@@ -232,7 +234,8 @@ describe("một lỗi, một dòng (B1, B3)", () => {
     test(`${row.name}: ${row.description}`, () => {
       const report = check(materialize(row.name, row.edits));
       assert.deepEqual(errorsOf(report), []);
-      const warnings = warningsOf(report).filter((issue) => issue.code !== "md_needs_check");
+      // SK-078: play_legacy_tray of the fixture's ### tray is checked in "validate: 0 lỗi" above.
+      const warnings = warningsOf(report).filter((issue) => issue.code !== "md_needs_check" && issue.code !== "play_legacy_tray");
       assert.deepEqual(warnings.map(brief), row.warnings);
     });
   }
@@ -447,7 +450,9 @@ describe("thứ tự khoá theo JSON Schema (quyết định 6)", () => {
   test("format và type của convert.ts đúng enum của content-schema", () => {
     assert.deepEqual([...QUIZ_FORMATS_MD].sort(), [...QUIZ_FORMATS].sort());
     assert.deepEqual([...LEARN_TYPES], schemas["block.schema.json"].$defs.LearnBlock.properties.type.enum);
-    assert.deepEqual([...PLAY_TYPES], schemas["block.schema.json"].$defs.PlayBlock.properties.type.enum);
+    // SK-078: build_tray is still read in markdown but no longer a schema type (never written to JSON).
+    assert.deepEqual([...LEGACY_PLAY_TYPES], ["build_tray"]);
+    assert.deepEqual([...PLAY_TYPES].filter((type) => !LEGACY_PLAY_TYPES.includes(type)), schemas["block.schema.json"].$defs.PlayBlock.properties.type.enum);
     assert.deepEqual([...DIFFICULTY_KEYS], props("topic.schema.json", "Difficulty"));
   });
 
@@ -483,10 +488,8 @@ describe("thứ tự khoá theo JSON Schema (quyết định 6)", () => {
     assert.deepEqual(lesson.warmup[0].bank[0].image, { alt: { en: "Air bubbles in water", vi: "Bọt khí trong nước" }, brief: "Bọt khí trong cốc nước" });
     assert.deepEqual(keysIn(lesson.warmup[0].bank[0]), ["key", "label", "image"]);
     assert.equal(lesson.warmup[0].bank[1].image, undefined);
-    ordered(keysIn(lesson.play), merged("block.schema.json", "BlockBase", "BuildTray"));
-    ordered(keysIn(lesson.play.messages), props("block.schema.json", "TrayMessages"));
-    ordered(keysIn(lesson.play.items[0]), props("block.schema.json", "TrayItem"));
-    ordered(keysIn(lesson.play.groups[0]), props("block.schema.json", "TrayGroup"));
+    // SK-078: the fixture's ### tray is build_tray, read and dropped (key order of sort_into_groups: SK-071 tests).
+    assert.equal(lesson.play, undefined);
     ordered(keysIn(lesson.learn[0]), merged("block.schema.json", "BlockBase", "ExploreGroups"));
     ordered(keysIn(lesson.learn[0].groups[0]), props("block.schema.json", "ExploreGroup"));
     ordered(keysIn(lesson.vocab[0]), props("vocab-term.schema.json", "VocabTerm"));
@@ -531,7 +534,7 @@ describe("thứ tự khoá theo JSON Schema (quyết định 6)", () => {
     const root = materialize("cli-validate");
     const result = quiet(() => runMarkdownValidate(mdOptions(root, [TOPIC_REL])));
     assert.equal(result.status, 0, result.out);
-    assert.match(result.out, /validate: 2 file markdown \(1 topic, 1 bài\) · nhóm discoverer · 0 lỗi · 2 cảnh báo/);
+    assert.match(result.out, /validate: 2 file markdown \(1 topic, 1 bài\) · nhóm discoverer · 0 lỗi · 3 cảnh báo/);
   });
 });
 
@@ -822,57 +825,54 @@ describe("SK-070 fact của #### group explore_groups", () => {
   });
 });
 
-// SK-072: success_when fill_no_limit (Explorer) lets ### tray leave out messages.full and messages.missing.*.
-describe("SK-072 ### tray: success_when theo nhóm tuổi, full/missing tuỳ luật", () => {
+// SK-078: ## Chơi is optional; a ### tray with type: build_tray is read (md checks, ids) and dropped:
+// no `play` in the JSON, one play_legacy_tray warning (every age group), none on archived lessons.
+describe("SK-078 ### tray build_tray: đọc qua, không xuất, cảnh báo play_legacy_tray", () => {
   const LESSON = LESSON_REL;
   const TOPIC = `${TOPIC_REL}/_topic.md`;
   const explorer: Edit = { file: TOPIC, replace: ["age_group: discoverer\n", "age_group: explorer\n"] };
-  const fillRule: Edit = { file: LESSON, replace: ["success_when: all_required_and_no_limit\n", "success_when: fill_no_limit\n"] };
-  // messages.full.* (with its > note) and every messages.missing.* line of the tray.
-  const dropFullAndMissing: Edit[] = [
-    { file: LESSON, cut: ["messages.full.en:", "messages.balanced.en:"] },
-    { file: LESSON, cut: ["messages.missing.tray_protein.en:", "\n#### group tray_protein"] },
-  ];
   const lineOf = (root: string, start: string) => readFileSync(path.join(root, LESSON), "utf8").split("\n").findIndex((line) => line.startsWith(start)) + 1;
-  const trayIssues = (report: { issues: MdIssue[] }) => report.issues.filter((issue) => issue.pointer.startsWith("/play"));
+  const playIssues = (report: { issues: MdIssue[] }) => report.issues.filter((issue) => issue.pointer.startsWith("/play"));
+  const lessonData = (report: Extract<MdReport, { ok: true }>) => report.topics[0]!.lessons[0]!.data as Record<string, unknown>;
 
-  test("fill_no_limit không có full, missing: import ra JSON không có hai khoá đó, đúng thứ tự khoá, không lỗi schema", () => {
-    const root = materialize("tray-fill-ok", [explorer, fillRule, ...dropFullAndMissing]);
+  test("Discoverer: JSON không có khoá play, trùng fixture bài 1; một cảnh báo play_legacy_tray ở dòng type, không lỗi", () => {
+    const root = materialize("legacy-discoverer");
     const report = check(root);
-    assert.deepEqual(errorsOf(report).filter((issue) => issue.code === "schema" || issue.code.startsWith("md_")).map(brief), []);
-    const play = (report.topics[0]!.lessons[0]!.data as any).play;
-    assert.equal(play.success_when, "fill_no_limit");
-    assert.deepEqual(Object.keys(play.messages), ["start", "balanced", "has_limited"]);
-    assert.deepEqual(trayIssues(report).map(brief), []);
+    assert.deepEqual(errorsOf(report), []);
+    assert.equal("play" in lessonData(report), false);
+    // T1: the image keys of the dropped tray go into the JSON (authoring only; build removes them).
+    assert.deepEqual(lessonData(report).legacy_tray_images, ["tray_rice", "tray_bread", "tray_fish", "tray_egg", "tray_greens", "tray_banana", "tray_candy", "tray_soda"].map((key) => `tray.${key}`));
+    assert.equal(`${JSON.stringify(lessonData(report), null, 2)}\n`, readFileSync(LESSON_FILE, "utf8"));
+    const issues = playIssues(report);
+    assert.deepEqual(issues.map(brief), [{ file: LESSON, line: lineOf(root, "type: build_tray"), pointer: "/play/type", code: "play_legacy_tray" }]);
+    assert.equal(issues[0]!.severity, "warning");
   });
 
-  test("all_required_and_no_limit thiếu messages.missing: lỗi schema như cũ", () => {
-    const root = materialize("tray-required-no-missing", [dropFullAndMissing[1]!]);
+  test("Explorer: cũng chỉ play_legacy_tray (không explorer_tray_rule, không play_type_not_allowed), kể cả khi luật khay cũ sai", () => {
+    const root = materialize("legacy-explorer", [explorer]);
     const report = check(root);
-    assert.ok(errorsOf(report).some((issue) => issue.code === "schema" && issue.pointer === "/play/messages/missing"), JSON.stringify(errorsOf(report).map(brief)));
+    assert.deepEqual(errorsOf(report).filter((issue) => issue.pointer.startsWith("/play")).map(brief), []);
+    assert.deepEqual(playIssues(report).map(({ pointer, code }) => ({ pointer, code })), [{ pointer: "/play/type", code: "play_legacy_tray" }]);
+    assert.equal("play" in lessonData(report), false);
   });
 
-  test("Explorer dùng all_required_and_no_limit: explorer_tray_rule ở dòng success_when", () => {
-    const root = materialize("tray-explorer-required", [explorer]);
-    const report = check(root);
-    assert.deepEqual(trayIssues(report).map(brief), [{ file: LESSON, line: lineOf(root, "success_when:"), pointer: "/play/success_when", code: "explorer_tray_rule" }]);
+  test("bài lưu kho: không báo play_legacy_tray (ARCHIVED_SKIPS)", () => {
+    const report = check(materialize("legacy-archived", [{ file: LESSON, replace: ["\narchived: false\n", "\narchived: true\n"] }]));
+    assert.deepEqual(errorsOf(report), []);
+    assert.deepEqual(playIssues(report), []);
   });
 
-  test("Discoverer dùng fill_no_limit: tray_rule_age ở dòng success_when", () => {
-    const root = materialize("tray-discoverer-fill", [fillRule, ...dropFullAndMissing]);
-    const report = check(root);
-    assert.deepEqual(trayIssues(report).map(brief), [{ file: LESSON, line: lineOf(root, "success_when:"), pointer: "/play/success_when", code: "tray_rule_age" }]);
+  test("khay vẫn được đọc: lỗi markdown trong khay (group trỏ sai) vẫn là lỗi", () => {
+    const report = check(materialize("legacy-broken", [{ file: LESSON, replace: ["label.vi: Cơm\ngroup: tray_carb\n", "label.vi: Cơm\ngroup: tray_carbs\n"] }]));
+    assert.deepEqual(errorsOf(report).map(({ pointer, code }) => ({ pointer, code })), [{ pointer: "/play/items/0/group", code: "md_ref_unknown" }]);
   });
 
-  test("Explorer fill_no_limit còn full, missing: hai cảnh báo tray_message_unused, không lỗi ở /play", () => {
-    const root = materialize("tray-explorer-unused", [explorer, fillRule]);
+  test("bài không có ## Chơi: hợp lệ, không có khoá play, không dòng nào ở /play", () => {
+    const root = materialize("no-play", [{ file: LESSON, cut: ["## Chơi\n", "## Quiz\n"] }]);
     const report = check(root);
-    const issues = trayIssues(report);
-    assert.deepEqual(issues.map(({ pointer, code, severity }) => ({ pointer, code, severity })), [
-      { pointer: "/play/messages/full", code: "tray_message_unused", severity: "warning" },
-      { pointer: "/play/messages/missing", code: "tray_message_unused", severity: "warning" },
-    ]);
-    assert.equal(issues[0]!.line, lineOf(root, "messages.full.en:"));
+    assert.deepEqual(errorsOf(report), []);
+    assert.equal("play" in lessonData(report), false);
+    assert.deepEqual(playIssues(report), []);
   });
 });
 
@@ -925,21 +925,35 @@ describe("SK-071 ### tray type sort_into_groups", () => {
     assert.deepEqual(play.messages, { start: { en: "Tap a food, then its basket.", vi: "Em chạm một món, rồi chạm giỏ của nó." }, done: { en: "Well done!", vi: "Giỏi quá!" } });
   });
 
-  test("Explorer còn build_tray: chỉ cảnh báo explorer_play_legacy ở dòng type, validate exit 0", () => {
+  test("Explorer còn build_tray: chỉ cảnh báo play_legacy_tray (SK-078, thay explorer_play_legacy) ở dòng type, validate exit 0", () => {
     const root = materialize("sort-legacy", [explorer, { file: LESSON, replace: ["success_when: all_required_and_no_limit\n", "success_when: fill_no_limit\n"] }, { file: LESSON, cut: ["messages.full.en:", "messages.balanced.en:"] }, { file: LESSON, cut: ["messages.missing.tray_protein.en:", "\n#### group tray_protein"] }]);
     const report = checkReal(root);
-    const legacy = report.issues.filter((issue) => issue.code === "explorer_play_legacy");
-    assert.deepEqual(legacy.map(brief), [{ file: LESSON, line: lineOf(root, "type: build_tray"), pointer: "/play/type", code: "explorer_play_legacy" }]);
+    const legacy = report.issues.filter((issue) => issue.code === "play_legacy_tray");
+    assert.deepEqual(legacy.map(brief), [{ file: LESSON, line: lineOf(root, "type: build_tray"), pointer: "/play/type", code: "play_legacy_tray" }]);
     assert.equal(legacy[0]!.severity, "warning");
     assert.deepEqual(errorsOf(report).filter((issue) => issue.pointer.startsWith("/play")).map(brief), []);
   });
 
-  test("Discoverer dùng sort_into_groups: lỗi play_type_not_allowed ở dòng type", () => {
+  test("Discoverer dùng sort_into_groups (SK-079): không dòng nào ở /play", () => {
     const root = materialize("sort-discoverer", playIs(sortMd()));
-    const issues = playIssues(checkReal(root));
-    assert.deepEqual(issues.map(brief), [{ file: LESSON, line: lineOf(root, "type: sort_into_groups"), pointer: "/play/type", code: "play_type_not_allowed" }]);
-    assert.equal(issues[0]!.severity, "error");
-    assert.match(issues[0]!.message, /được dùng: build_tray/);
+    assert.deepEqual(playIssues(checkReal(root)).map(brief), []);
+  });
+
+  test("Discoverer (SK-079, ca tester D): thẻ thiếu feedback, ảnh giỏ trùng ảnh thẻ: sort_feedback_required, sort_image_reused đúng dòng; 4 giỏ, 9 thẻ: lỗi schema", () => {
+    const baskets = basket("tray_carb", "Carbs", "vang_hoe", "Rice again", "Dùng lại hình `tray_rice`.") + basket("tray_protein", "Protein", "do_son", "A boiled egg") + basket("tray_veg", "Vegetables", "cham", "A bunch of spinach");
+    const cards = card("tray_rice", "Rice", "tray_carb", "A bowl of rice") + card("tray_noodles", "Noodles", "tray_carb", "A bowl of noodles", "") + card("tray_fish", "Fish", "tray_protein", "A cooked fish") + card("tray_greens", "Greens", "tray_veg", "Green vegetables");
+    const root = materialize("sort-discoverer-bad", playIs(sortMd({ baskets, cards })));
+    const issues = playIssues(checkReal(root)).filter((issue) => issue.code.startsWith("sort_"));
+    assert.deepEqual(issues.map(brief), [
+      { file: LESSON, line: lineOf(root, "image.brief: Dùng lại hình `tray_rice`"), pointer: "/play/groups/0/image", code: "sort_image_reused" },
+      { file: LESSON, line: lineOf(root, "#### item tray_noodles"), pointer: "/play/items/1", code: "sort_feedback_required" },
+    ]);
+    const four = sortMd().replace("#### item tray_rice", `${basket("tray_fat", "Fats", "nau_dat", "A bottle of oil")}#### item tray_rice`) + card("tray_oil", "Oil", "tray_fat", "A bottle of olive oil");
+    const fourRoot = materialize("sort-discoverer-four", playIs(four));
+    assert.ok(errorsOf(checkReal(fourRoot)).some((issue) => issue.code === "schema" && issue.pointer === "/play/groups"));
+    const nine = sortMd() + ["a", "b", "c", "d", "e"].map((x) => card(`tray_${x}`, x.toUpperCase(), "tray_veg", `Picture ${x}`)).join("");
+    const nineRoot = materialize("sort-discoverer-nine", playIs(nine));
+    assert.ok(errorsOf(checkReal(nineRoot)).some((issue) => issue.code === "schema" && issue.pointer === "/play/items"));
   });
 
   test("thẻ thiếu feedback: lỗi sort_feedback_required; thẻ và giỏ thiếu ảnh: sort_image_required, mỗi chỗ một dòng", () => {
@@ -975,7 +989,7 @@ describe("SK-071 ### tray type sort_into_groups", () => {
     assert.match(issues[2]!.message, /cùng alt\.en/);
   });
 
-  test("group: trỏ giỏ không có: md_ref_unknown ở dòng group; 4 giỏ hoặc 7 thẻ: lỗi schema", () => {
+  test("group: trỏ giỏ không có: md_ref_unknown ở dòng group; 4 giỏ hoặc 9 thẻ: lỗi schema; Explorer 7 thẻ: sort_count (SK-079)", () => {
     const wrong = card("tray_rice", "Rice", "tray_bread", "A bowl of rice") + card("tray_noodles", "Noodles", "tray_carb", "A bowl of noodles") + card("tray_fish", "Fish", "tray_protein", "A cooked fish") + card("tray_greens", "Greens", "tray_veg", "Green vegetables");
     const root = materialize("sort-unknown-group", [explorer, ...playIs(sortMd({ cards: wrong }))]);
     assert.deepEqual(errorsOf(checkReal(root)).filter((issue) => issue.pointer.startsWith("/play")).map(brief), [{ file: LESSON, line: lineOf(root, "group: tray_bread"), pointer: "/play/items/0/group", code: "md_ref_unknown" }]);
@@ -983,9 +997,13 @@ describe("SK-071 ### tray type sort_into_groups", () => {
     const four = sortMd().replace("#### item tray_rice", `${basket("tray_fat", "Fats", "nau_dat", "A bottle of oil")}#### item tray_rice`);
     const fourRoot = materialize("sort-four", [explorer, ...playIs(four.replace("#### item tray_greens", "#### item tray_oil\nlabel.en: Oil\nlabel.vi: Dầu\ngroup: tray_fat\nimage.brief: Dầu. Từ khoá tìm ảnh (EN): oil\nimage.alt.en: Oil\nimage.alt.vi: Dầu\nfeedback.en: Is it oily?\nfeedback.vi: Có béo không?\n\n#### item tray_greens"))]);
     assert.ok(errorsOf(checkReal(fourRoot)).some((issue) => issue.code === "schema" && issue.pointer === "/play/groups"));
-    const seven = sortMd() + ["a", "b", "c"].map((x) => card(`tray_${x}`, x.toUpperCase(), "tray_veg", `Picture ${x}`)).join("");
-    const sevenRoot = materialize("sort-seven", [explorer, ...playIs(seven)]);
-    assert.ok(errorsOf(checkReal(sevenRoot)).some((issue) => issue.code === "schema" && issue.pointer === "/play/items"));
+    // SK-079 mục B: content schema allows 4–8 cards; Explorer stays 4–6 through rules.json (sort_count).
+    const extra = (names: string[]) => sortMd() + names.map((x) => card(`tray_${x}`, x.toUpperCase(), "tray_veg", `Picture ${x}`)).join("");
+    const sevenRoot = materialize("sort-seven", [explorer, ...playIs(extra(["a", "b", "c"]))]);
+    const sevenErrors = errorsOf(checkReal(sevenRoot)).filter((issue) => issue.pointer === "/play/items");
+    assert.deepEqual(sevenErrors.map((issue) => issue.code), ["sort_count"]);
+    const nineRoot = materialize("sort-nine", [explorer, ...playIs(extra(["a", "b", "c", "d", "e"]))]);
+    assert.ok(errorsOf(checkReal(nineRoot)).some((issue) => issue.code === "schema" && issue.pointer === "/play/items"));
   });
 });
 
@@ -1064,5 +1082,175 @@ describe("SK-069 alt_words_en, key_point_picture, --key-points", () => {
     assert.match(out, /  ý 3 → ô 3 "Fats" · 3 từ chung \(fat, keep, warm\)/);
     const plain = quiet(() => runMarkdownValidate({ ...mdOptions(root, [TOPIC_REL]), rulesFile: DEFAULT_RULES_FILE }));
     assert.doesNotMatch(plain.out, /Ghép ý chính với ô Học/);
+  });
+});
+
+// SK-071 (tester 29/11): image_reuse_target_missing on markdown. The target lesson may be in the call
+// or only under the content root (validate of one lesson file reads lesson 1 from disk); a dropped
+// markdown tray (build_tray, SK-078) still offers its keys.
+describe("image_reuse_target_missing trên markdown", () => {
+  const LESSON2 = `${TOPIC_REL}/02-bai-hai.md`;
+  /** valid/ + lesson 2 = lesson 1 without ids (md_id_missing only), other slug and order, warm-up w2 brief = `brief`. */
+  const rootWith = (name: string, brief: string) => {
+    const root = materialize(name);
+    const text = readFileSync(path.join(root, LESSON_REL), "utf8")
+      .replace(/^id: .*\n/gm, "")
+      .replace("slug: thuc-an-cho-ta-nhung-gi", "slug: bai-hai")
+      .replace(/^order: 1$/m, "order: 2")
+      .replace(/^image\.brief: Cây non hai lá.*$/m, `image.brief: ${brief}`);
+    writeFileSync(path.join(root, LESSON2), text);
+    return root;
+  };
+  const reuseOf = (root: string, inputs: string[]) =>
+    checkMarkdown({ inputs: inputs.map((input) => path.join(root, input)), contentRoot: root, rulesFile: DEFAULT_RULES_FILE, minAppVersion: "0.1.0", display: relativeTo(root), idsCommand: (file) => `ids ${file}` });
+  // Only the brief under test: the fixture's own briefs point to topics outside this temporary root.
+  const codes = (report: MdReport) => (report.ok ? report.issues.filter((issue) => issue.code === "image_reuse_target_missing" && issue.pointer === "/warmup/1/image/brief").map(({ file, pointer, message }) => ({ file, pointer, message })) : assert.fail(JSON.stringify(report)));
+
+  test("khoá còn ở bài một (ô Học, khay cũ build_tray): không cảnh báo, cả khi chỉ validate bài hai", () => {
+    for (const key of ["explore_carb", "tray_rice"]) {
+      const root = rootWith(`reuse-ok-${key}`, `Dùng lại hình \`${key}\` ở bài \`an-uong-lanh-manh/thuc-an-cho-ta-nhung-gi\`.`);
+      assert.deepEqual(codes(reuseOf(root, [TOPIC_REL])), [], key);
+      assert.deepEqual(codes(reuseOf(root, [LESSON2])), [], key);
+    }
+  });
+
+  test("khoá không có ở bài một: cảnh báo ở dòng brief, cả khi validate thư mục chủ đề lẫn chỉ bài hai (bài một đọc từ gốc)", () => {
+    const root = rootWith("reuse-gone", "Dùng lại hình `tray_gone` ở bài `an-uong-lanh-manh/thuc-an-cho-ta-nhung-gi`.");
+    for (const inputs of [[TOPIC_REL], [LESSON2], ["."]]) {
+      const issues = codes(reuseOf(root, inputs));
+      assert.equal(issues.length, 1, inputs.join(" "));
+      assert.equal(issues[0]!.file, LESSON2);
+      assert.equal(issues[0]!.pointer, "/warmup/1/image/brief");
+      assert.match(issues[0]!.message, /`tray_gone`/);
+    }
+  });
+
+  test("bài đích không có dưới gốc nội dung: cảnh báo không có bài đó", () => {
+    const root = rootWith("reuse-no-lesson", "Dùng lại hình `tray_sea` ở bài `be-mat-trai-dat/dat-va-nuoc-tren-trai-dat`.");
+    const issues = codes(reuseOf(root, [LESSON2]));
+    assert.equal(issues.length, 1);
+    assert.match(issues[0]!.message, /nhưng không có bài đó/);
+  });
+});
+
+// SK-080: ### arrange with type: arrange_board (Chơi) and a quiz item format: arrange_board. Slots
+// (#### slot, board order), cards (#### card), fixed:, layout:, arrow.* on the slot an arrow points
+// to, axis.low/high.* and tick.* (axis), background_image.* (stack, cycle); thinking_tool: in the
+// frontmatter. Rules: the real content/rules.json (Discoverer: arrange_board in play_types and quiz_formats).
+describe("SK-080 ### arrange (arrange_board) và câu arrange_board", () => {
+  const LESSON = LESSON_REL;
+  const picture = (alt: string) => `image.brief: [ảnh] ${alt}. Từ khoá tìm ảnh (EN): ${alt}\nimage.alt.en: ${alt}\nimage.alt.vi: ${alt} (vi)\n`;
+  const slot = (key: string, answer: string, extra = "") => `#### slot ${key}\nanswer: ${answer}\n${extra}\n`;
+  const card = (key: string, en: string, feedback = true) => `#### card ${key}\nlabel.en: ${en}\nlabel.vi: ${en} (vi)\n${picture(en)}${feedback ? "feedback.en: Look at it again.\nfeedback.vi: Em nhìn lại nhé.\n" : ""}\n`;
+  const arrangeMd = (opts: { layout?: string; lines?: string; slots?: string; cards?: string } = {}) =>
+    `### arrange\nid: 00000000-0000-4000-8000-000000000080\ntype: arrange_board\nversion: 1\nlayout: ${opts.layout ?? "cycle"}\n` +
+    "prompt.en: Put the water cycle in order.\nprompt.vi: Em xếp vòng tuần hoàn của nước.\n" +
+    (opts.lines ?? "fixed: wc_s1\nbackground_image.brief: [hình vẽ] Vòng tuần hoàn nước, giấy cắt\nbackground_image.alt.en: The water cycle\nbackground_image.alt.vi: Vòng tuần hoàn của nước\n") +
+    "messages.start.en: Tap a card.\nmessages.start.vi: Em chạm một thẻ.\nmessages.done.en: Well done!\nmessages.done.vi: Giỏi quá!\n\n" +
+    (opts.slots ?? slot("wc_s1", "wc_sea", "arrow.en: rain flows back\narrow.vi: mưa chảy về\n") + slot("wc_s2", "wc_vapour", "arrow.en: heats up\narrow.vi: nóng lên\n") + slot("wc_s3", "wc_cloud") + slot("wc_s4", "wc_rain")) +
+    (opts.cards ?? card("wc_sea", "Sea", false) + card("wc_vapour", "Vapour") + card("wc_cloud", "Cloud") + card("wc_rain", "Rain"));
+  const playIs = (md: string): Edit[] => [
+    { file: LESSON, cut: ["### tray\n", "\n## Quiz\n"] },
+    { file: LESSON, replace: ["\n## Quiz\n", `${md}\n## Quiz\n`] },
+  ];
+  const quizMd =
+    "### q5\nid: 59dd3f4a-3967-436a-aec9-4048d8bb501c\nformat: arrange_board\nversion: 1\ndok: 2\nlayout: axis\n" +
+    "prompt.en: Put the drinks from little to lots of sugar.\nprompt.vi: Em xếp đồ uống từ ít tới nhiều đường.\n" +
+    "hint.en: Which one tastes the sweetest?\nhint.vi: Thứ nào ngọt nhất?\n" +
+    "explanation_correct.en: Yes. Soda has the most sugar.\nexplanation_correct.vi: Đúng. Nước ngọt nhiều đường nhất.\n" +
+    "explanation_wrong.en: Water has no sugar.\nexplanation_wrong.vi: Nước lọc không có đường.\n" +
+    "axis.low.en: Little sugar\naxis.low.vi: Ít đường\naxis.high.en: Lots of sugar\naxis.high.vi: Nhiều đường\n\n" +
+    slot("q5_s1", "q5_water") + slot("q5_s2", "q5_milk", "tick.en: 5 g\ntick.vi: 5 g\n") + slot("q5_s3", "q5_soda") +
+    card("q5_water", "Water", false) + card("q5_milk", "Milk", false) + card("q5_soda", "Soda", false);
+  const quizIs = (md: string): Edit[] => [
+    { file: LESSON, cut: ["### q5\n", "\n### q6\n"] },
+    { file: LESSON, replace: ["\n### q6\n", `\n${md}\n### q6\n`] },
+  ];
+  const thinking = (tool: string): Edit => ({ file: LESSON, replace: ["ai_draft: true\n---", `ai_draft: true\nthinking_tool: ${tool}\n---`] });
+  const checkReal = (root: string) => {
+    const report = checkMarkdown({ inputs: [path.join(root, TOPIC_REL)], contentRoot: root, rulesFile: DEFAULT_RULES_FILE, minAppVersion: "0.1.0", display: relativeTo(root), idsCommand: (file) => `ids ${file}` });
+    assert.ok(report.ok, JSON.stringify(report));
+    return report;
+  };
+  const lineOf = (root: string, start: string, from = 0) => readFileSync(path.join(root, LESSON), "utf8").split("\n").findIndex((line, i) => i >= from && line.startsWith(start)) + 1;
+  const hard = (report: { issues: MdIssue[] }) => errorsOf(report).filter((issue) => issue.code === "schema" || issue.code.startsWith("md_") || issue.code.startsWith("arrange_") || issue.code === "age_image_required");
+
+  test("Chơi cycle: JSON theo thứ tự khoá của schema (prompt, layout, slots, cards, fixed, arrows, background_image, messages); mũi tên vào ô đầu đi từ ô cuối; thinking_tool vào JSON", () => {
+    const root = materialize("arrange-cycle", [thinking("feedback_loop"), ...playIs(arrangeMd())]);
+    const report = checkReal(root);
+    assert.deepEqual(hard(report).map(brief), []);
+    const data = report.topics[0]!.lessons[0]!.data as any;
+    assert.equal(data.thinking_tool, "feedback_loop");
+    assert.deepEqual(Object.keys(data).slice(Object.keys(data).indexOf("ai_draft"), Object.keys(data).indexOf("ai_draft") + 3), ["ai_draft", "thinking_tool", "warmup"]);
+    const play = data.play;
+    assert.deepEqual(Object.keys(play), ["id", "key", "type", "version", "prompt", "layout", "slots", "cards", "fixed", "arrows", "background_image", "messages"]);
+    assert.deepEqual(play.slots.map((s: any) => [s.key, s.answer]), [["wc_s1", "wc_sea"], ["wc_s2", "wc_vapour"], ["wc_s3", "wc_cloud"], ["wc_s4", "wc_rain"]]);
+    assert.deepEqual(Object.keys(play.cards[1]), ["key", "label", "image", "feedback"]);
+    assert.deepEqual(play.fixed, ["wc_s1"]);
+    assert.deepEqual(play.arrows, [
+      { from: "wc_s4", to: "wc_s1", label: { en: "rain flows back", vi: "mưa chảy về" } },
+      { from: "wc_s1", to: "wc_s2", label: { en: "heats up", vi: "nóng lên" } },
+    ]);
+    assert.deepEqual(play.background_image.alt, { en: "The water cycle", vi: "Vòng tuần hoàn của nước" });
+    // Only the renderer warning (no app draws arrange_board yet) at /play.
+    assert.deepEqual(report.issues.filter((issue) => issue.pointer.startsWith("/play")).map(({ code, severity }) => [code, severity]), [["format_not_rendered", "warning"]]);
+  });
+
+  test("câu arrange_board axis: axis.ends, tick dưới ô; không cần feedback thẻ, không cần hình câu", () => {
+    const root = materialize("arrange-quiz", quizIs(quizMd));
+    const report = checkReal(root);
+    assert.deepEqual(hard(report).map(brief), []);
+    const q5 = (report.topics[0]!.lessons[0]!.data as any).quiz[4];
+    assert.deepEqual(Object.keys(q5), ["id", "key", "format", "version", "dok", "prompt", "hint", "explanation_correct", "explanation_wrong", "layout", "slots", "cards", "axis"]);
+    assert.deepEqual(q5.axis, { ends: { low: { en: "Little sugar", vi: "Ít đường" }, high: { en: "Lots of sugar", vi: "Nhiều đường" } }, ticks: [{ slot: "q5_s2", label: { en: "5 g", vi: "5 g" } }] });
+    assert.deepEqual(report.issues.filter((issue) => issue.pointer.startsWith("/quiz/4")).map(({ code }) => code), ["format_not_rendered"]);
+  });
+
+  test("lỗi đúng dòng: answer trỏ thẻ không có (md_ref_unknown), fixed trỏ ô không có, cycle không ô mốc (cycle_needs_fixed), mũi tên ở ô đầu của row", () => {
+    const badAnswer = materialize("arrange-bad-answer", playIs(arrangeMd({ slots: slot("wc_s1", "wc_sea") + slot("wc_s2", "wc_steam") + slot("wc_s3", "wc_cloud") + slot("wc_s4", "wc_rain") })));
+    assert.deepEqual(hard(checkReal(badAnswer)).map(brief), [{ file: LESSON, line: lineOf(badAnswer, "answer: wc_steam"), pointer: "/play/slots/1/answer", code: "md_ref_unknown" }]);
+
+    const badFixed = materialize("arrange-bad-fixed", playIs(arrangeMd({ lines: "fixed: wc_s9\n" })));
+    assert.deepEqual(hard(checkReal(badFixed)).map(brief), [{ file: LESSON, line: lineOf(badFixed, "fixed: wc_s9"), pointer: "/play/fixed/0", code: "md_ref_unknown" }]);
+
+    const noFixed = materialize("arrange-no-fixed", playIs(arrangeMd({ lines: "" })));
+    const issues = hard(checkReal(noFixed));
+    assert.deepEqual(issues.map(brief), [{ file: LESSON, line: lineOf(noFixed, "layout: cycle"), pointer: "/play/layout", code: "schema" }]);
+    assert.match(issues[0]!.message, /cycle_needs_fixed/);
+
+    const rowFirstArrow = materialize("arrange-row-arrow", playIs(arrangeMd({ layout: "row", lines: "" })));
+    assert.deepEqual(hard(checkReal(rowFirstArrow)).map(brief), [{ file: LESSON, line: lineOf(rowFirstArrow, "arrow.en: rain flows back"), pointer: "/play/slots/0", code: "md_bad_value" }]);
+  });
+
+  test("dòng của /play/cards: arrange_card_count và arrange_card_slot_count trỏ #### card đầu, không trỏ ## Chơi (tester 29/11)", () => {
+    const twoFixed = materialize("arrange-two-fixed", playIs(arrangeMd({ lines: "fixed: wc_s1, wc_s2\n" })));
+    assert.deepEqual(
+      errorsOf(checkReal(twoFixed)).filter((issue) => issue.code === "arrange_card_count").map(brief),
+      [{ file: LESSON, line: lineOf(twoFixed, "#### card wc_sea"), pointer: "/play/cards", code: "arrange_card_count" }],
+    );
+    const fiveCards = materialize("arrange-five-cards", playIs(arrangeMd({ lines: "fixed: wc_s1\n", cards: card("wc_sea", "Sea", false) + card("wc_vapour", "Vapour") + card("wc_cloud", "Cloud") + card("wc_rain", "Rain") + card("wc_snow", "Snow") })));
+    const slotCount = errorsOf(checkReal(fiveCards)).filter((issue) => issue.pointer === "/play/cards");
+    assert.deepEqual(slotCount.map(brief), [{ file: LESSON, line: lineOf(fiveCards, "#### card wc_sea"), pointer: "/play/cards", code: "schema" }]);
+    assert.match(slotCount[0]!.message, /arrange_card_slot_count/);
+  });
+
+  test("luật theo tuổi trên markdown: thẻ thiếu ảnh (age_image_required), thẻ Chơi thiếu feedback (arrange_feedback_required), lệch thinking_tool (arrange_layout_mismatch ở dòng layout)", () => {
+    const cards = "#### card wc_sea\nlabel.en: Sea\nlabel.vi: Biển\n\n" + card("wc_vapour", "Vapour", false) + card("wc_cloud", "Cloud") + card("wc_rain", "Rain");
+    const root = materialize("arrange-rules", [thinking("layer"), ...playIs(arrangeMd({ cards }))]);
+    const report = checkReal(root);
+    assert.deepEqual(report.issues.filter((issue) => ["age_image_required", "arrange_feedback_required", "arrange_layout_mismatch"].includes(issue.code)).map(brief), [
+      { file: LESSON, line: lineOf(root, "layout: cycle"), pointer: "/play/layout", code: "arrange_layout_mismatch" },
+      { file: LESSON, line: lineOf(root, "#### card wc_sea"), pointer: "/play/cards/0", code: "age_image_required" },
+      { file: LESSON, line: lineOf(root, "#### card wc_vapour"), pointer: "/play/cards/1", code: "arrange_feedback_required" },
+    ].sort((a, b) => Number(b.code !== "arrange_layout_mismatch") - Number(a.code !== "arrange_layout_mismatch") || a.line - b.line));
+    // wc_sea is the card of the fixed slot: no feedback needed.
+    assert.equal(report.issues.some((issue) => issue.code === "arrange_feedback_required" && issue.pointer === "/play/cards/0"), false);
+  });
+
+  test("thinking_tool lạ: lỗi schema ở dòng frontmatter; #### lạ trong ### arrange: md_unknown_child", () => {
+    const root = materialize("arrange-tool", [thinking("mind_map")]);
+    assert.deepEqual(hard(checkReal(root)).map(brief), [{ file: LESSON, line: lineOf(root, "thinking_tool:"), pointer: "/thinking_tool", code: "schema" }]);
+    const child = materialize("arrange-child", playIs(arrangeMd() + "#### item wc_x\nlabel.en: X\nlabel.vi: X\n\n"));
+    assert.deepEqual(hard(checkReal(child)).map(({ code }) => code), ["md_unknown_child"]);
   });
 });

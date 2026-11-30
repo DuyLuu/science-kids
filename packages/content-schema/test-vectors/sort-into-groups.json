@@ -2,8 +2,8 @@
   "$schema": "./vector.schema.json",
   "suite": "sort-into-groups",
   "version": 1,
-  "source": "docs/backlog/SK-071-explorer-play-sort-into-groups.md (mục \"Luật cốt lõi\" bốn luật Duy chốt 25/11, mục \"Luật chơi và chấm\", phạm vi tester, tiêu chí nghiệm thu bước 1); SK-026 mục sort_into_groups; canvas design/play-ui/project/Explorer-Play.dc.html; luật kéo của SK-073 mục A, B",
-  "function": "sort_into_groups(block, placed, held, actions, rules) -> {placed[], held, wrong_counts, hinted[], done, message} | {error}",
+  "source": "docs/backlog/SK-071-explorer-play-sort-into-groups.md (mục \"Luật cốt lõi\" bốn luật Duy chốt 25/11, mục \"Luật chơi và chấm\", phạm vi tester, tiêu chí nghiệm thu bước 1); SK-026 mục sort_into_groups; canvas design/play-ui/project/Explorer-Play.dc.html; luật kéo của SK-073 mục A, B. Bước 2 (chế độ \"từng giỏ một\", case 028–034): docs/quiz-thinking-tools-proposal.md mục 9.2 và 9.3, Duy 28/11",
+  "function": "sort_into_groups(block, placed, held, actions, rules) -> {placed[], held, wrong_counts, hinted[], current_group?, done, message} | {error}",
   "platforms": [
     "app"
   ],
@@ -14,8 +14,15 @@
     "Luật một thao tác. pick thẻ đã trong giỏ: chỉ đọc lại tên (locked), không nhấc lên. pick thẻ trên kệ: thẻ thành held. basket khi chưa nhấc thẻ: pick_first. basket đúng giỏ của thẻ đang nhấc: thẻ vào giỏ, khoá ở đó, held về null. basket sai giỏ: thẻ KHÔNG vào giỏ, placed không đổi, held về null (thẻ trượt về kệ, bé chạm lại để thử tiếp), wrong_counts của thẻ tăng 1. drag thẻ đã trong giỏ: không đổi gì (locked). drag thẻ trên kệ: như pick rồi basket; to = null thì về kệ, không tính lần sai.",
     "wrong_counts chỉ liệt kê thẻ đã sai ít nhất một lần, theo thứ tự thẻ trong block; app lưu cục bộ cho PM xem sau playtest, không gửi lên server. hinted là các thẻ chưa xếp đã sai từ rules.max_tries lần trở lên: giỏ đúng của thẻ đó sáng lên khi bé cầm thẻ, bé vẫn phải tự xếp. Thẻ vào giỏ rồi thì rời khỏi hinted.",
     "message là khoá lời nhắn, không phải chữ: start (chưa có thao tác nào), pick.<thẻ>, locked.<thẻ>, pick_first, right.<giỏ>, wrong.<thẻ> (linh vật đọc feedback của thẻ), shelf.<thẻ>, done. done thắng mọi khoá khác: khi mọi thẻ đã vào giỏ thì message là done và màn hiện mũi tên sang Quiz.",
-    "Chơi không tính sao; xong thì cộng XP xp_game_complete như khay cũ (ngoài phạm vi hàm này). Không có món bẫy, không có \"hết chỗ\", không có luật \"đủ mỗi nhóm một món\": đó là khay build_tray của Discoverer, giữ ở bộ build-tray.",
-    "Lỗi: unknown_item (khoá thẻ không có trong block, ở placed, held hay actions), unknown_group (khoá giỏ không có trong block), invalid_placed (trạng thái khởi đầu hỏng: thẻ trùng trong giỏ, thẻ nằm sai giỏ của nó, hoặc held là thẻ đã trong giỏ). Mỗi case lỗi chỉ có đúng một lỗi."
+    "Chơi không tính sao; xong thì cộng XP xp_game_complete (ngoài phạm vi hàm này). Không có món bẫy, không có \"hết chỗ\", không có luật \"đủ mỗi nhóm một món\": đó là khay build_tray cũ, đã bỏ hẳn ở SK-078 (28/11) cùng bộ vector build-tray.",
+    "Lỗi: unknown_item (khoá thẻ không có trong block, ở placed, held hay actions), unknown_group (khoá giỏ không có trong block), invalid_placed (trạng thái khởi đầu hỏng: thẻ trùng trong giỏ, thẻ nằm sai giỏ của nó, hoặc held là thẻ đã trong giỏ). Mỗi case lỗi chỉ có đúng một lỗi.",
+    "CHẾ ĐỘ CHƠI (case 028–034, SK-071 bước 2). Chế độ lấy từ rules, khoá play_mode: vắng mặt (hoặc \"all_at_once\", trước 29/11 gọi là \"free\") là chế độ của case 001–027, mọi giỏ mở cùng lúc — 27 case cũ không ghi khoá này nên không đổi nghĩa. \"one_group_at_a_time\" là chế độ Explorer mới của Duy 28/11 (đề xuất mục 9.2): mỗi lúc chỉ một giỏ nhận thẻ. Nội dung bài KHÔNG đổi trường nào, nên chế độ không nằm trong block.",
+    "current_group là giỏ đang mở: giỏ đầu tiên theo thứ tự block.groups còn thẻ chưa xếp, null khi mọi giỏ đã đóng. Suy thẳng từ placed nên app khôi phục trạng thái không cần lưu thêm trường; input giữ nguyên hình dạng. Trường này chỉ có trong kết quả của chế độ one_group_at_a_time (T5).",
+    "Một chạm là một quyết định (nguyên tắc \"một việc một lúc\", đề xuất mục 9.3): pick một thẻ trên kệ xếp luôn vào giỏ đang mở, không có bước nhấc lên, nên held luôn là null. Thẻ thuộc giỏ đang mở → vào giỏ, khoá, app đọc tên hình (placed.<thẻ>). Thẻ không thuộc giỏ đang mở → không vào giỏ, lắc, về kệ, linh vật đọc feedback (wrong.<thẻ>), wrong_counts của thẻ tăng 1 (T6).",
+    "Giỏ đủ (mọi thẻ của nó đã xếp): app tự đóng, khen ngắn, giỏ kế mở — message group_done.<giỏ vừa đóng>, current_group đổi sang giỏ kế. Không có nút Xong. Giỏ cuối đóng → done (thắng mọi khoá khác), current_group = null.",
+    "hinted trong chế độ này KHÁC chế độ all_at_once: sai từ rules.max_tries lần trở lên CỘNG DỒN TRONG MỘT GIỎ (không đếm theo thẻ) thì mọi thẻ đúng chưa xếp của giỏ đang mở sáng lên. Đếm đặt lại về 0 khi mở giỏ khác (case sort-into-groups-034). wrong_counts vẫn đếm theo thẻ như cũ, chỉ để PM xem sau playtest (T7).",
+    "Thao tác khác trong chế độ này (T8): chạm giỏ (basket) không xếp gì, nhắc bé chạm một hình (pick_first), không tính lần sai. Kéo thẻ vào giỏ đang mở = pick. Kéo thả ra ngoài mọi giỏ, hoặc thả vào một giỏ đã đóng hay chưa mở, thì thẻ về kệ và KHÔNG tính lần sai (shelf.<thẻ>) — giỏ đóng không nhận thẻ nên đó không phải một câu trả lời sai. Chạm hay kéo thẻ đã trong giỏ: locked.<thẻ>.",
+    "Khoá lời nhắn mới của chế độ này: placed.<thẻ>, group_done.<giỏ>. Dùng lại: start, pick_first, wrong.<thẻ>, shelf.<thẻ>, locked.<thẻ>, done. KHÔNG dùng pick.<thẻ> (không có bước nhấc lên) và right.<giỏ> (app đọc tên hình chứ không đọc tên giỏ). Câu \"Em bỏ <tên giỏ> vào giỏ nhé\" (pick_group trong Localizable) do màn nói theo current_group, không phải một khoá message."
   ],
   "default_rules": {
     "max_tries": 2,
@@ -370,6 +377,97 @@
         "actions": []
       },
       "expected": {"error":"invalid_placed"}
+    },
+    {
+      "id": "sort-into-groups-028",
+      "description": "Chế độ từng giỏ một, vào màn chưa chạm gì: giỏ đang mở là giỏ ĐẦU TIÊN theo thứ tự `#### group` trong file bài (`current_group`), lời nhắn vẫn là câu mở đầu `start`. Màn nói thêm \"Em bỏ <tên giỏ> vào giỏ nhé\" theo `current_group`, không phải một khoá message.",
+      "status": "confirmed",
+      "rules": {"play_mode":"one_group_at_a_time"},
+      "input": {
+        "block": {"groups":[{"key":"sort_walk"},{"key":"sort_fly"},{"key":"sort_swim"}],"items":[{"key":"sort_dog","group":"sort_walk"},{"key":"sort_cat","group":"sort_walk"},{"key":"sort_parakeet","group":"sort_fly"},{"key":"sort_goldfish","group":"sort_swim"}]},
+        "placed": [],
+        "held": null,
+        "actions": []
+      },
+      "expected": {"placed":[],"held":null,"wrong_counts":{},"hinted":[],"current_group":"sort_walk","done":false,"message":"start"}
+    },
+    {
+      "id": "sort-into-groups-029",
+      "description": "Xếp đúng bằng MỘT chạm: chạm thẻ thuộc giỏ đang mở thì thẻ bay vào giỏ và khoá ở đó, không có bước nhấc lên nên `held` vẫn null, app đọc tên hình (`placed.<thẻ>`). Giỏ còn thẻ chưa xếp nên `current_group` không đổi.",
+      "status": "confirmed",
+      "rules": {"play_mode":"one_group_at_a_time"},
+      "input": {
+        "block": {"groups":[{"key":"sort_walk"},{"key":"sort_fly"},{"key":"sort_swim"}],"items":[{"key":"sort_dog","group":"sort_walk"},{"key":"sort_cat","group":"sort_walk"},{"key":"sort_parakeet","group":"sort_fly"},{"key":"sort_goldfish","group":"sort_swim"}]},
+        "placed": [],
+        "held": null,
+        "actions": [{"pick":"sort_dog"}]
+      },
+      "expected": {"placed":[{"item":"sort_dog","group":"sort_walk"}],"held":null,"wrong_counts":{},"hinted":[],"current_group":"sort_walk","done":false,"message":"placed.sort_dog"}
+    },
+    {
+      "id": "sort-into-groups-030",
+      "description": "Chạm thẻ KHÔNG thuộc giỏ đang mở (vẹt khi giỏ \"biết đi\" đang mở): thẻ lắc rồi trượt về kệ, không vào giỏ nào (luật cốt lõi 1), số lần sai của thẻ tăng 1, linh vật đọc `feedback` của thẻ. Giỏ đang mở và `placed` không đổi; mới sai một lần nên chưa sáng thẻ nào.",
+      "status": "confirmed",
+      "rules": {"play_mode":"one_group_at_a_time"},
+      "input": {
+        "block": {"groups":[{"key":"sort_walk"},{"key":"sort_fly"},{"key":"sort_swim"}],"items":[{"key":"sort_dog","group":"sort_walk"},{"key":"sort_cat","group":"sort_walk"},{"key":"sort_parakeet","group":"sort_fly"},{"key":"sort_goldfish","group":"sort_swim"}]},
+        "placed": [],
+        "held": null,
+        "actions": [{"pick":"sort_parakeet"}]
+      },
+      "expected": {"placed":[],"held":null,"wrong_counts":{"sort_parakeet":1},"hinted":[],"current_group":"sort_walk","done":false,"message":"wrong.sort_parakeet"}
+    },
+    {
+      "id": "sort-into-groups-031",
+      "description": "Giỏ đủ thì đóng và giỏ kế mở: xếp cả chó và mèo vào giỏ \"biết đi\" (mọi thẻ của giỏ đó đã xong) thì app tự biết, giỏ đóng, khen ngắn (`group_done.<giỏ vừa đóng>`) và `current_group` chuyển sang giỏ kế theo thứ tự trong file. Không có nút Xong, chưa `done` vì còn hai thẻ.",
+      "status": "confirmed",
+      "rules": {"play_mode":"one_group_at_a_time"},
+      "input": {
+        "block": {"groups":[{"key":"sort_walk"},{"key":"sort_fly"},{"key":"sort_swim"}],"items":[{"key":"sort_dog","group":"sort_walk"},{"key":"sort_cat","group":"sort_walk"},{"key":"sort_parakeet","group":"sort_fly"},{"key":"sort_goldfish","group":"sort_swim"}]},
+        "placed": [],
+        "held": null,
+        "actions": [{"pick":"sort_dog"},{"pick":"sort_cat"}]
+      },
+      "expected": {"placed":[{"item":"sort_dog","group":"sort_walk"},{"item":"sort_cat","group":"sort_walk"}],"held":null,"wrong_counts":{},"hinted":[],"current_group":"sort_fly","done":false,"message":"group_done.sort_walk"}
+    },
+    {
+      "id": "sort-into-groups-032",
+      "description": "Sai hai lần CỘNG DỒN TRONG MỘT GIỎ (hai thẻ khác nhau, mỗi thẻ mới sai một lần) thì mọi thẻ đúng chưa xếp của giỏ đang mở sáng lên: `hinted` là cà rốt và củ dền theo thứ tự thẻ trong block. Ca này ghim rằng ngưỡng đếm theo GIỎ, không theo thẻ như chế độ cũ (ở chế độ cũ `hinted` sẽ rỗng).",
+      "status": "confirmed",
+      "rules": {"play_mode":"one_group_at_a_time"},
+      "input": {
+        "block": {"groups":[{"key":"sort_root"},{"key":"sort_leaf"},{"key":"sort_flower"}],"items":[{"key":"sort_carrot","group":"sort_root"},{"key":"sort_beet","group":"sort_root"},{"key":"sort_cabbage","group":"sort_leaf"},{"key":"sort_lettuce","group":"sort_leaf"},{"key":"sort_broccoli","group":"sort_flower"},{"key":"sort_rose","group":"sort_flower"}]},
+        "placed": [],
+        "held": null,
+        "actions": [{"pick":"sort_cabbage"},{"pick":"sort_rose"}]
+      },
+      "expected": {"placed":[],"held":null,"wrong_counts":{"sort_cabbage":1,"sort_rose":1},"hinted":["sort_carrot","sort_beet"],"current_group":"sort_root","done":false,"message":"wrong.sort_rose"}
+    },
+    {
+      "id": "sort-into-groups-033",
+      "description": "Giỏ cuối: chơi tiếp từ trạng thái đã lưu, hai giỏ đầu đã đóng nên `current_group` là giỏ thứ ba. Mọi thẻ còn lại đều thuộc giỏ này nên bé chạm từng thẻ và KHÔNG THỂ sai (`wrong_counts` rỗng); thẻ cuối đóng nốt giỏ cuối → `done`, `current_group` về null, lời nhắn `done` thắng `group_done`.",
+      "status": "confirmed",
+      "rules": {"play_mode":"one_group_at_a_time"},
+      "input": {
+        "block": {"groups":[{"key":"sort_root"},{"key":"sort_leaf"},{"key":"sort_flower"}],"items":[{"key":"sort_carrot","group":"sort_root"},{"key":"sort_beet","group":"sort_root"},{"key":"sort_cabbage","group":"sort_leaf"},{"key":"sort_lettuce","group":"sort_leaf"},{"key":"sort_broccoli","group":"sort_flower"},{"key":"sort_rose","group":"sort_flower"}]},
+        "placed": [{"item":"sort_carrot","group":"sort_root"},{"item":"sort_beet","group":"sort_root"},{"item":"sort_cabbage","group":"sort_leaf"},{"item":"sort_lettuce","group":"sort_leaf"}],
+        "held": null,
+        "actions": [{"pick":"sort_broccoli"},{"pick":"sort_rose"}]
+      },
+      "expected": {"placed":[{"item":"sort_carrot","group":"sort_root"},{"item":"sort_beet","group":"sort_root"},{"item":"sort_cabbage","group":"sort_leaf"},{"item":"sort_lettuce","group":"sort_leaf"},{"item":"sort_broccoli","group":"sort_flower"},{"item":"sort_rose","group":"sort_flower"}],"held":null,"wrong_counts":{},"hinted":[],"current_group":null,"done":true,"message":"done"}
+    },
+    {
+      "id": "sort-into-groups-034",
+      "description": "Đếm sai đặt lại khi mở giỏ mới: bé sai hai lần ở giỏ \"rễ\" (thẻ đúng của giỏ sáng), xếp xong giỏ rễ, rồi sai một lần ở giỏ \"lá\". Nếu đếm cộng dồn cả bài thì đã là ba lần và giỏ lá phải sáng; vector chốt đếm theo từng giỏ nên `hinted` rỗng. `wrong_counts` theo thẻ vẫn giữ đủ ba lần sai.",
+      "status": "confirmed",
+      "rules": {"play_mode":"one_group_at_a_time"},
+      "input": {
+        "block": {"groups":[{"key":"sort_root"},{"key":"sort_leaf"},{"key":"sort_flower"}],"items":[{"key":"sort_carrot","group":"sort_root"},{"key":"sort_beet","group":"sort_root"},{"key":"sort_cabbage","group":"sort_leaf"},{"key":"sort_lettuce","group":"sort_leaf"},{"key":"sort_broccoli","group":"sort_flower"},{"key":"sort_rose","group":"sort_flower"}]},
+        "placed": [],
+        "held": null,
+        "actions": [{"pick":"sort_cabbage"},{"pick":"sort_lettuce"},{"pick":"sort_carrot"},{"pick":"sort_beet"},{"pick":"sort_broccoli"}]
+      },
+      "expected": {"placed":[{"item":"sort_carrot","group":"sort_root"},{"item":"sort_beet","group":"sort_root"}],"held":null,"wrong_counts":{"sort_cabbage":1,"sort_lettuce":1,"sort_broccoli":1},"hinted":[],"current_group":"sort_leaf","done":false,"message":"wrong.sort_broccoli"}
     }
   ]
 }

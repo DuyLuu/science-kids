@@ -18,7 +18,7 @@ import { renderCandidatesHtml } from "./candidates-html.ts";
 import { normalizeUrl } from "./license.ts";
 import { DailyQuota, getJson, HttpError, JsonCache, OPENVERSE_GAP_MS, COMMONS_GAP_MS, realSleep, searchCacheDir, Throttle, type Http, type Sleep } from "./net.ts";
 import { loadSelection, selectionFileFor, type Entry, type Own, type Picked, type SameAs } from "./selection.ts";
-import { briefKeywords, composedPartSearches, composedReuses, crossReuse, imageRefs, isComposedBrief, isOwnBrief, isReuseBrief, reuseTarget, type ComposedReuse, type Here, type ImageRef } from "./slots.ts";
+import { briefKeywords, composedPartSearches, composedReuses, crossReuse, imageRefs, isComposedBrief, isOwnBrief, isReuseBrief, legacyPlayRefs, reuseTarget, type ComposedReuse, type Here, type ImageRef } from "./slots.ts";
 import { commonsSearchUrl, openverseCategory, openverseSearchUrl, parseCommonsSearch, parseOpenverseSearch, type Candidate, type Found } from "./sources.ts";
 
 export const DEFAULT_PER_IMAGE = 6;
@@ -199,8 +199,10 @@ export async function runImagesSearch(options: SearchOptions): Promise<number> {
     for (const lesson of topic.lessons) {
       const data = lesson.data as { id: string; slug: string; order: number; title: { en: string; vi: string } };
       const here: Here = { topic: topicData.slug, slug: data.slug, order: data.order };
-      const refs = imageRefs("lesson", data);
-      const wanted = options.keys.length > 0 ? refs.filter((ref) => options.keys.includes(ref.key)) : refs;
+      const lessonRefs = imageRefs("lesson", data);
+      const wanted = options.keys.length > 0 ? lessonRefs.filter((ref) => options.keys.includes(ref.key)) : lessonRefs;
+      // SK-078: briefs may still reuse a picture of the dropped markdown tray (never searched itself).
+      const refs = lesson.legacyPlay ? [...lessonRefs, ...legacyPlayRefs(data, lesson.legacyPlay.block)] : lessonRefs;
       const selectionFile = selectionFileFor(options.selectionDir, topicData.age_group, topicData.slug, data.slug);
       const current = existsSync(selectionFile) ? loadSelection(selectionFile) : undefined;
       if (current && !current.selection) {

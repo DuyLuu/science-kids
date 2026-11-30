@@ -1,6 +1,6 @@
 // Mirror of schema/quiz-item.schema.json.
 import { z } from "zod";
-import { Image, Key, Spoken, Text, Uuid, uniqueItems } from "./common.ts";
+import { arrangeBoardFields, Image, Key, Spoken, Text, Uuid, uniqueItems } from "./common.ts";
 
 export const RecallFromPriorKnowledge = z.strictObject({
   kind: z.literal("prior_knowledge"),
@@ -142,6 +142,12 @@ export const PictureBarChart = QuizBase.extend({
   options: singleCorrectOptions,
 });
 
+/** SK-080: arrange_board question (scored in two steps: board state, then score_item). Cross checks: refs.mjs. */
+export const ArrangeBoardItem = QuizBase.extend({
+  format: z.literal("arrange_board"),
+  ...arrangeBoardFields,
+});
+
 export const QuizItem = z.discriminatedUnion("format", [
   SingleChoice,
   MultiChoice,
@@ -149,6 +155,7 @@ export const QuizItem = z.discriminatedUnion("format", [
   FillBlankBank,
   OrderSequence,
   PictureBarChart,
+  ArrangeBoardItem,
 ]);
 
 export type RecallFrom = z.infer<typeof RecallFrom>;
@@ -159,5 +166,6 @@ export type TrueFalse = z.infer<typeof TrueFalse>;
 export type FillBlankBank = z.infer<typeof FillBlankBank>;
 export type OrderSequence = z.infer<typeof OrderSequence>;
 export type PictureBarChart = z.infer<typeof PictureBarChart>;
+export type ArrangeBoardItem = z.infer<typeof ArrangeBoardItem>;
 export type QuizItem = z.infer<typeof QuizItem>;
 export type QuizFormat = QuizItem["format"];

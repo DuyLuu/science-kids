@@ -10,10 +10,11 @@ describe("chuỗi Spoken lấy theo schema", () => {
   const lesson = collectSpoken("lesson", readJson(LESSON_FILE));
 
   // SK-047 (15/11): q2 of lesson 1 became "nutrients" and its two wrong bank words got feedback (126 -> 128).
-  test("bài 1: topic 2, bài 128, tổng 130, 110 chuỗi EN khác nhau", () => {
+  // SK-078: lesson 1 lost its tray (no `play`): 20 strings fewer (128 -> 108), 92 different EN strings.
+  test("bài 1: topic 2, bài 108, tổng 110, 92 chuỗi EN khác nhau", () => {
     assert.equal(topic.length, 2);
-    assert.equal(lesson.length, 128);
-    assert.equal(new Set([...topic, ...lesson].map(({ node }) => node.en)).size, 110);
+    assert.equal(lesson.length, 108);
+    assert.equal(new Set([...topic, ...lesson].map(({ node }) => node.en)).size, 92);
     assert.deepEqual(topic.map(({ pointer }) => pointer), ["/title", "/question"]);
   });
 
@@ -29,12 +30,29 @@ describe("chuỗi Spoken lấy theo schema", () => {
     assert.equal(lesson.some(({ pointer }) => pointer.endsWith("/fact") && pointer.startsWith("/learn/")), false);
   });
 
+  test("SK-080: arrange_board là Spoken ở prompt, label thẻ và ô, feedback, nhãn mũi tên, hai đầu trục, mốc, messages (tts đọc, build gắn audio)", () => {
+    const variants = path.resolve(CLI_ROOT, "../../packages/content-schema/fixtures/variants");
+    const play = collectSpoken("lesson", readJson(path.join(variants, "play-arrange-board.json"))).map(({ pointer }) => pointer).filter((pointer) => pointer.startsWith("/play"));
+    assert.deepEqual(play, [
+      "/play/prompt",
+      ...[0, 1, 2, 3].flatMap((j) => [`/play/cards/${j}/label`, `/play/cards/${j}/feedback`]),
+      "/play/arrows/0/label",
+      "/play/messages/start",
+      "/play/messages/done",
+    ]);
+    const quiz = readJson(path.join(variants, "quiz-arrange-board-axis.json")) as any;
+    quiz.quiz[4].slots[1].label = { en: "Middle", vi: "Giữa" };
+    quiz.quiz[4].axis.ticks = [{ slot: "q5_s2", label: { en: "5 g", vi: "5 g" } }];
+    const q5 = collectSpoken("lesson", quiz).map(({ pointer }) => pointer).filter((pointer) => pointer.startsWith("/quiz/4/") && !/\/(prompt|hint|explanation_correct|explanation_wrong)$/.test(pointer));
+    assert.deepEqual(q5, ["/quiz/4/slots/1/label", "/quiz/4/cards/0/label", "/quiz/4/cards/1/label", "/quiz/4/cards/2/label", "/quiz/4/axis/ends/low", "/quiz/4/axis/ends/high", "/quiz/4/axis/ticks/0/label"]);
+  });
+
   test("không lấy Text: alt, recall_from.note, statement/correction của misconception", () => {
     const pointers = lesson.map(({ pointer }) => pointer);
     assert.deepEqual(pointers.filter((pointer) => /\/alt$|\/note$|\/correction$|misconceptions/.test(pointer)), []);
   });
 
-  test("có mọi nhánh: if/then theo format, additionalProperties (messages.missing), true_false statement", () => {
+  test("có mọi nhánh: if/then theo format, true_false statement; Chơi sort_into_groups (SK-078: bài 1 không còn khay)", () => {
     const pointers = new Set(lesson.map(({ pointer }) => pointer));
     for (const pointer of [
       "/title",
@@ -45,8 +63,6 @@ describe("chuỗi Spoken lấy theo schema", () => {
       "/warmup/1/prompt",
       "/learn/0/groups/3/examples/2",
       "/learn/1/title",
-      "/play/messages/missing/tray_protein",
-      "/play/items/7/label",
       "/quiz/4/instruction",
       "/quiz/5/statement",
       "/quiz/5/labels/false",
@@ -55,6 +71,9 @@ describe("chuỗi Spoken lấy theo schema", () => {
     ]) {
       assert.ok(pointers.has(pointer), pointer);
     }
+    assert.equal([...pointers].some((pointer) => pointer.startsWith("/play")), false);
+    const sort = new Set(collectSpoken("lesson", readJson(path.resolve(CLI_ROOT, "../../packages/content-schema/fixtures/variants/play-sort-into-groups.json"))).map(({ pointer }) => pointer));
+    for (const pointer of ["/play/prompt", "/play/groups/2/label", "/play/items/5/label", "/play/items/5/feedback", "/play/messages/done"]) assert.ok(sort.has(pointer), pointer);
   });
 
   test("hình của thẻ từ fill_blank_bank (SK-033): alt là Text, không đọc; nhãn vẫn đọc", () => {

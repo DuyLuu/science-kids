@@ -1,0 +1,2908 @@
+{
+  "$schema": "./vector.schema.json",
+  "suite": "arrange-board",
+  "version": 1,
+  "source": "docs/backlog/SK-080-arrange-board-and-thinking-tool.md (mục \"Hình dạng\", \"Đợt 0\" phần tester, \"Quyết định đã ghi\" 7 và 11, mục \"Đợt 0 designer (28–29/11)\" bảng Explorer/Discoverer và \"Luật ô sáng của Explorer\"); docs/quiz-thinking-tools-proposal.md mục 4 (bảy kiểu bảng, trường chung), 9.3 (Explorer từng ô một), 10 (độ khó theo nhóm tuổi); SK-047 (lần 1 sai: ô đúng khoá, thẻ sai về kho). Lựa chọn tạm của tester: SK-080 mục \"Vector đợt 0 (tester 29/11)\", mã SK-080/T1–T11",
+  "function": "arrange_board(block, placed, actions, rules) -> {placed, locked, wrong_counts, hinted, tries, done, message} | {error}",
+  "platforms": [
+    "app"
+  ],
+  "notes": [
+    "ĐÃ CHỐT Ở ĐỢT 1 (dev 29/11). Tên trường và khoá lời nhắn là đề xuất SK-080/T1–T11 của tester; dev đối chiếu với ba quyết định Duy 29/11 sáng (arrange_mode cấp nhóm, ngoài authoring; không có bước nhấc held, bốn hành động nguyên tử; câu quiz chấm hai tầng: hàm này lo trạng thái bảng, xong mà message là done thì câu đúng, revealed thì sai, rồi kết quả đó vào score_item) và với content schema (block.schema.json ArrangeBoard, quiz-item.schema.json ArrangeBoardItem): không ca nào phải sửa expected, nên cả 37 case là confirmed. Khác biệt chỉ ở hình dạng nội dung, không ở luật: block thật bỏ khoá fixed khi không có ô mốc (engine coi thiếu là []), arrows[] của nội dung luôn có label và chỉ nối hai ô liền nhau (vector bỏ chữ hiển thị).",
+    "block chỉ gồm phần luật, bỏ mọi chữ hiển thị (label, image, feedback, messages, axis.ends, background_image, nhãn mũi tên): layout (đợt 1: row, cycle, axis, stack), slots[].key và slots[].answer (thẻ đúng của ô), cards[].key (kho), fixed[] (khoá ô đặt sẵn làm mốc), arrows[] (from, to) chỉ để kiểm khoá ô có thật — chiều mũi tên KHÔNG đổi thứ tự ô, thứ tự ô là thứ tự slots[] (SK-080/T2).",
+    "Bất biến authoring: số ô = số thẻ, mỗi thẻ là đáp án của đúng một ô (chấm như order_sequence). Thẻ đáp án của ô mốc vẫn nằm trong cards[] nhưng không bao giờ ở kho. Luật authoring khác (arrange_card_count, arrange_layouts theo nhóm tuổi, ảnh bắt buộc) là việc của content-cli validate, không phải của hàm này.",
+    "placed là các ô bé đã đặt thẻ lúc bắt đầu (app khôi phục màn), dạng {ô: thẻ} giống quiz_answers.answer (SK-080/T1). Ô mốc KHÔNG nằm ở input: engine tự điền từ fixed, nên ghi ô mốc vào placed là invalid_placed (SK-080/T10). Trạng thái sau một lần chấm không khôi phục bằng placed được: viết thẳng chuỗi actions có {check: true} (xem arrange-board-022).",
+    "actions là chuỗi thao tác, chạy lần lượt rồi tính trạng thái cuối. Bốn dạng: {\"card\": \"<thẻ>\"} chạm thẻ trong kho; {\"card\": \"<thẻ>\", \"to\": \"<ô>\"} đặt thẻ vào ô (chạm thẻ rồi chạm ô, hoặc kéo); {\"take\": \"<ô>\"} nhấc thẻ khỏi ô về kho; {\"check\": true} bấm nút Kiểm tra. Không mô hình \"thẻ đang nhấc\" vì hình dạng kết quả ở ticket không có held (SK-080/T3) — nếu dev muốn giữ bước nhấc như sort_into_groups thì phải thêm trường, tester sẽ viết thêm ca.",
+    "Chế độ lấy từ rules.arrange_mode: one_slot_at_a_time (Explorer, quyết định 11) hoặc check_all (Discoverer, Scientist; cũng là mặc định khi vắng khoá). Khoá này không có trong default_rules nên mọi case đều ghi rõ trong rules của chính nó.",
+    "one_slot_at_a_time (case 001–019): ô sáng là ô chưa có thẻ đầu tiên theo thứ tự bảng; chạm thẻ là đặt luôn, không cần chạm ô. Đúng → ô khoá ngay, ô kế sáng. Sai → thẻ nảy về kho, placed không đổi, wrong_counts của thẻ tăng 1. Sai ≥ max_tries lần CỘNG DỒN TRONG Ô đang sáng → hinted = [thẻ đúng của ô đó], đếm về 0 khi sang ô khác (SK-080/T5). Không nút Xong (no_check), không bỏ thẻ ra (no_take), không đổi chỗ. tries luôn 0 (SK-080/T7).",
+    "check_all (case 020–037): đặt, đổi chỗ, nhấc ra thoải mái; {\"check\": true} mới chấm. Bảng chưa đủ thì nút mờ: fill_all, không tính một lần chấm. Chấm: ô đúng vào locked, thẻ sai rời bảng về kho và wrong_counts tăng 1 (SK-047). Đúng hết → done + message done. Hết max_tries lần chấm mà còn ô sai → done + message revealed; placed GIỮ NGUYÊN những gì bé đặt, app lấy đáp án từ slots[].answer để hiện (SK-080/T8). hinted luôn rỗng: nút gợi ý của Discoverer chỉ đọc feedback, không sáng thẻ (SK-080/T6).",
+    "message là khoá lời nhắn, không phải chữ, và mô tả hành động CUỐI trong actions (như sort_into_groups); start khi chưa có hành động nào. Khoá theo THẺ: placed.<thẻ>, wrong.<thẻ>, took.<thẻ>. Khoá theo Ô: closed.<ô> (ô không nhận chạm: chưa tới lượt ở Explorer, đã khoá ở check_all), fixed.<ô> (ô mốc), empty.<ô> (nhấc ở ô trống). Khoá trơn: start, done, revealed, check_partial, fill_all, pick_slot, no_check, no_take. done và revealed thắng mọi khoá khác; xong rồi thì mọi thao tác sau bị bỏ qua (SK-080/T9).",
+    "Lỗi: cycle_needs_fixed (layout cycle mà fixed rỗng — quyết định 7), unknown_card, unknown_slot (khoá lạ ở placed, fixed, arrows hay actions), invalid_placed (một thẻ ở hai ô; ghi ô mốc vào placed; ở Explorer còn là thẻ sai nằm trên bảng, hay ô đã điền không liền mạch từ đầu). Kiểm theo đúng thứ tự đó (SK-080/T11); mỗi case lỗi chỉ dựng đúng một lỗi.",
+    "Chưa phủ, cố ý: distractors[] và follow_up (Scientist, sau beta), tree/table/groups/venn (đợt 2; groups dùng lại vector sort-into-groups.json), ticks của axis và nhãn mũi tên (chỉ là chữ hiển thị), XP và sao (ngoài phạm vi hàm)."
+  ],
+  "default_rules": {
+    "max_tries": 2,
+    "partial_order_min": null,
+    "pass_threshold": {
+      "num": 5,
+      "den": 6
+    },
+    "mastery_gap_days": 1,
+    "rest_days_per_week": 1,
+    "warmup": {
+      "min": 2,
+      "max": 3,
+      "week": {
+        "target": 7,
+        "min": 5,
+        "max": 10
+      },
+      "month": {
+        "target": 30,
+        "min": 21,
+        "max": 45
+      },
+      "exclude_dok": [
+        3
+      ]
+    }
+  },
+  "cases": [
+    {
+      "id": "arrange-board-001",
+      "description": "Explorer vào màn `row` ba thẻ (trứng → gà con → gà mái), chưa chạm gì: bảng trống, chưa ô nào khoá, lời nhắn là câu mở đầu `start`. Ô đang sáng là ô đầu tiên, suy ra từ placed nên kết quả không có trường riêng cho nó.",
+      "status": "confirmed",
+      "rules": {
+        "arrange_mode": "one_slot_at_a_time"
+      },
+      "input": {
+        "block": {
+          "layout": "row",
+          "slots": [
+            {
+              "key": "r_s1",
+              "answer": "r_egg"
+            },
+            {
+              "key": "r_s2",
+              "answer": "r_chick"
+            },
+            {
+              "key": "r_s3",
+              "answer": "r_hen"
+            }
+          ],
+          "cards": [
+            {
+              "key": "r_egg"
+            },
+            {
+              "key": "r_chick"
+            },
+            {
+              "key": "r_hen"
+            }
+          ],
+          "fixed": [],
+          "arrows": [
+            {
+              "from": "r_s1",
+              "to": "r_s2"
+            },
+            {
+              "from": "r_s2",
+              "to": "r_s3"
+            }
+          ]
+        },
+        "placed": {},
+        "actions": []
+      },
+      "expected": {
+        "placed": {},
+        "locked": [],
+        "wrong_counts": {},
+        "hinted": [],
+        "tries": 0,
+        "done": false,
+        "message": "start"
+      }
+    },
+    {
+      "id": "arrange-board-002",
+      "description": "Explorer chạm đúng thẻ của ô đang sáng: thẻ bay vào ô 1 và ô đó khoá ngay (không chờ nút Kiểm tra), ô 2 thành ô sáng. Lời nhắn `placed.<thẻ>` để app đọc tên hình vừa đặt.",
+      "status": "confirmed",
+      "rules": {
+        "arrange_mode": "one_slot_at_a_time"
+      },
+      "input": {
+        "block": {
+          "layout": "row",
+          "slots": [
+            {
+              "key": "r_s1",
+              "answer": "r_egg"
+            },
+            {
+              "key": "r_s2",
+              "answer": "r_chick"
+            },
+            {
+              "key": "r_s3",
+              "answer": "r_hen"
+            }
+          ],
+          "cards": [
+            {
+              "key": "r_egg"
+            },
+            {
+              "key": "r_chick"
+            },
+            {
+              "key": "r_hen"
+            }
+          ],
+          "fixed": [],
+          "arrows": [
+            {
+              "from": "r_s1",
+              "to": "r_s2"
+            },
+            {
+              "from": "r_s2",
+              "to": "r_s3"
+            }
+          ]
+        },
+        "placed": {},
+        "actions": [
+          {
+            "card": "r_egg"
+          }
+        ]
+      },
+      "expected": {
+        "placed": {
+          "r_s1": "r_egg"
+        },
+        "locked": [
+          "r_s1"
+        ],
+        "wrong_counts": {},
+        "hinted": [],
+        "tries": 0,
+        "done": false,
+        "message": "placed.r_egg"
+      }
+    },
+    {
+      "id": "arrange-board-003",
+      "description": "Explorer chạm thẻ sai: thẻ nảy về kho, bảng không đổi, không có dấu sai nào trên ô, chỉ `wrong_counts` của thẻ tăng 1 và linh vật đọc `feedback` của thẻ (lời nhắn `wrong.<thẻ>`). Mới sai một lần nên chưa sáng thẻ đúng.",
+      "status": "confirmed",
+      "rules": {
+        "arrange_mode": "one_slot_at_a_time"
+      },
+      "input": {
+        "block": {
+          "layout": "row",
+          "slots": [
+            {
+              "key": "r_s1",
+              "answer": "r_egg"
+            },
+            {
+              "key": "r_s2",
+              "answer": "r_chick"
+            },
+            {
+              "key": "r_s3",
+              "answer": "r_hen"
+            }
+          ],
+          "cards": [
+            {
+              "key": "r_egg"
+            },
+            {
+              "key": "r_chick"
+            },
+            {
+              "key": "r_hen"
+            }
+          ],
+          "fixed": [],
+          "arrows": [
+            {
+              "from": "r_s1",
+              "to": "r_s2"
+            },
+            {
+              "from": "r_s2",
+              "to": "r_s3"
+            }
+          ]
+        },
+        "placed": {},
+        "actions": [
+          {
+            "card": "r_hen"
+          }
+        ]
+      },
+      "expected": {
+        "placed": {},
+        "locked": [],
+        "wrong_counts": {
+          "r_hen": 1
+        },
+        "hinted": [],
+        "tries": 0,
+        "done": false,
+        "message": "wrong.r_hen"
+      }
+    },
+    {
+      "id": "arrange-board-004",
+      "description": "Explorer sai đủ `max_tries` (2) lần ở cùng ô 1: thẻ đúng của ô đang sáng sáng lên trong kho, `hinted` = [thẻ đúng]. Hai thẻ sai khác nhau nên `wrong_counts` ghi mỗi thẻ một lần; ngưỡng tính theo Ô, không theo thẻ.",
+      "status": "confirmed",
+      "rules": {
+        "arrange_mode": "one_slot_at_a_time"
+      },
+      "input": {
+        "block": {
+          "layout": "row",
+          "slots": [
+            {
+              "key": "r_s1",
+              "answer": "r_egg"
+            },
+            {
+              "key": "r_s2",
+              "answer": "r_chick"
+            },
+            {
+              "key": "r_s3",
+              "answer": "r_hen"
+            }
+          ],
+          "cards": [
+            {
+              "key": "r_egg"
+            },
+            {
+              "key": "r_chick"
+            },
+            {
+              "key": "r_hen"
+            }
+          ],
+          "fixed": [],
+          "arrows": [
+            {
+              "from": "r_s1",
+              "to": "r_s2"
+            },
+            {
+              "from": "r_s2",
+              "to": "r_s3"
+            }
+          ]
+        },
+        "placed": {},
+        "actions": [
+          {
+            "card": "r_hen"
+          },
+          {
+            "card": "r_chick"
+          }
+        ]
+      },
+      "expected": {
+        "placed": {},
+        "locked": [],
+        "wrong_counts": {
+          "r_chick": 1,
+          "r_hen": 1
+        },
+        "hinted": [
+          "r_egg"
+        ],
+        "tries": 0,
+        "done": false,
+        "message": "wrong.r_chick"
+      }
+    },
+    {
+      "id": "arrange-board-005",
+      "description": "Explorer ráp xong cả ba ô (sai hai lần ở ô 1 rồi đi tiếp): ô cuối đúng là xong luôn, `done` true và lời nhắn `done` — không có hành động `check` nào trong chuỗi vì màn Explorer không có nút Xong. `tries` vẫn 0.",
+      "status": "confirmed",
+      "rules": {
+        "arrange_mode": "one_slot_at_a_time"
+      },
+      "input": {
+        "block": {
+          "layout": "row",
+          "slots": [
+            {
+              "key": "r_s1",
+              "answer": "r_egg"
+            },
+            {
+              "key": "r_s2",
+              "answer": "r_chick"
+            },
+            {
+              "key": "r_s3",
+              "answer": "r_hen"
+            }
+          ],
+          "cards": [
+            {
+              "key": "r_egg"
+            },
+            {
+              "key": "r_chick"
+            },
+            {
+              "key": "r_hen"
+            }
+          ],
+          "fixed": [],
+          "arrows": [
+            {
+              "from": "r_s1",
+              "to": "r_s2"
+            },
+            {
+              "from": "r_s2",
+              "to": "r_s3"
+            }
+          ]
+        },
+        "placed": {},
+        "actions": [
+          {
+            "card": "r_hen"
+          },
+          {
+            "card": "r_chick"
+          },
+          {
+            "card": "r_egg"
+          },
+          {
+            "card": "r_chick"
+          },
+          {
+            "card": "r_hen"
+          }
+        ]
+      },
+      "expected": {
+        "placed": {
+          "r_s1": "r_egg",
+          "r_s2": "r_chick",
+          "r_s3": "r_hen"
+        },
+        "locked": [
+          "r_s1",
+          "r_s2",
+          "r_s3"
+        ],
+        "wrong_counts": {
+          "r_chick": 1,
+          "r_hen": 1
+        },
+        "hinted": [],
+        "tries": 0,
+        "done": true,
+        "message": "done"
+      }
+    },
+    {
+      "id": "arrange-board-006",
+      "description": "Explorer `cycle` vòng đời ếch, ô mốc là trứng (quyết định 7): chưa chạm gì mà ô mốc đã có thẻ và đã khoá, vì app hiện thẻ `answer` của ô mốc từ đầu. Kho chỉ còn ba thẻ kia.",
+      "status": "confirmed",
+      "rules": {
+        "arrange_mode": "one_slot_at_a_time"
+      },
+      "input": {
+        "block": {
+          "layout": "cycle",
+          "slots": [
+            {
+              "key": "c_s1",
+              "answer": "c_egg"
+            },
+            {
+              "key": "c_s2",
+              "answer": "c_tadpole"
+            },
+            {
+              "key": "c_s3",
+              "answer": "c_legs"
+            },
+            {
+              "key": "c_s4",
+              "answer": "c_frog"
+            }
+          ],
+          "cards": [
+            {
+              "key": "c_egg"
+            },
+            {
+              "key": "c_tadpole"
+            },
+            {
+              "key": "c_legs"
+            },
+            {
+              "key": "c_frog"
+            }
+          ],
+          "fixed": [
+            "c_s1"
+          ],
+          "arrows": [
+            {
+              "from": "c_s1",
+              "to": "c_s2"
+            },
+            {
+              "from": "c_s2",
+              "to": "c_s3"
+            },
+            {
+              "from": "c_s3",
+              "to": "c_s4"
+            },
+            {
+              "from": "c_s4",
+              "to": "c_s1"
+            }
+          ]
+        },
+        "placed": {},
+        "actions": []
+      },
+      "expected": {
+        "placed": {
+          "c_s1": "c_egg"
+        },
+        "locked": [
+          "c_s1"
+        ],
+        "wrong_counts": {},
+        "hinted": [],
+        "tries": 0,
+        "done": false,
+        "message": "start"
+      }
+    },
+    {
+      "id": "arrange-board-007",
+      "description": "Explorer `cycle`: ô sáng đầu tiên là ô NGAY SAU ô mốc theo chiều mũi tên, nên thẻ nòng nọc vào được ô 2. Vì ô mốc đã chặn một chỗ nên không cần luật xoay vòng khi chấm.",
+      "status": "confirmed",
+      "rules": {
+        "arrange_mode": "one_slot_at_a_time"
+      },
+      "input": {
+        "block": {
+          "layout": "cycle",
+          "slots": [
+            {
+              "key": "c_s1",
+              "answer": "c_egg"
+            },
+            {
+              "key": "c_s2",
+              "answer": "c_tadpole"
+            },
+            {
+              "key": "c_s3",
+              "answer": "c_legs"
+            },
+            {
+              "key": "c_s4",
+              "answer": "c_frog"
+            }
+          ],
+          "cards": [
+            {
+              "key": "c_egg"
+            },
+            {
+              "key": "c_tadpole"
+            },
+            {
+              "key": "c_legs"
+            },
+            {
+              "key": "c_frog"
+            }
+          ],
+          "fixed": [
+            "c_s1"
+          ],
+          "arrows": [
+            {
+              "from": "c_s1",
+              "to": "c_s2"
+            },
+            {
+              "from": "c_s2",
+              "to": "c_s3"
+            },
+            {
+              "from": "c_s3",
+              "to": "c_s4"
+            },
+            {
+              "from": "c_s4",
+              "to": "c_s1"
+            }
+          ]
+        },
+        "placed": {},
+        "actions": [
+          {
+            "card": "c_tadpole"
+          }
+        ]
+      },
+      "expected": {
+        "placed": {
+          "c_s1": "c_egg",
+          "c_s2": "c_tadpole"
+        },
+        "locked": [
+          "c_s1",
+          "c_s2"
+        ],
+        "wrong_counts": {},
+        "hinted": [],
+        "tries": 0,
+        "done": false,
+        "message": "placed.c_tadpole"
+      }
+    },
+    {
+      "id": "arrange-board-008",
+      "description": "Explorer `cycle`: thẻ ếch là đáp án của ô 4 nhưng ô đang sáng là ô 2, nên vẫn tính sai — ở chế độ từng ô một, bé chỉ trả lời cho ô đang sáng, không được chọn ô. Thẻ nảy về kho và đếm một lần sai.",
+      "status": "confirmed",
+      "rules": {
+        "arrange_mode": "one_slot_at_a_time"
+      },
+      "input": {
+        "block": {
+          "layout": "cycle",
+          "slots": [
+            {
+              "key": "c_s1",
+              "answer": "c_egg"
+            },
+            {
+              "key": "c_s2",
+              "answer": "c_tadpole"
+            },
+            {
+              "key": "c_s3",
+              "answer": "c_legs"
+            },
+            {
+              "key": "c_s4",
+              "answer": "c_frog"
+            }
+          ],
+          "cards": [
+            {
+              "key": "c_egg"
+            },
+            {
+              "key": "c_tadpole"
+            },
+            {
+              "key": "c_legs"
+            },
+            {
+              "key": "c_frog"
+            }
+          ],
+          "fixed": [
+            "c_s1"
+          ],
+          "arrows": [
+            {
+              "from": "c_s1",
+              "to": "c_s2"
+            },
+            {
+              "from": "c_s2",
+              "to": "c_s3"
+            },
+            {
+              "from": "c_s3",
+              "to": "c_s4"
+            },
+            {
+              "from": "c_s4",
+              "to": "c_s1"
+            }
+          ]
+        },
+        "placed": {},
+        "actions": [
+          {
+            "card": "c_frog"
+          }
+        ]
+      },
+      "expected": {
+        "placed": {
+          "c_s1": "c_egg"
+        },
+        "locked": [
+          "c_s1"
+        ],
+        "wrong_counts": {
+          "c_frog": 1
+        },
+        "hinted": [],
+        "tries": 0,
+        "done": false,
+        "message": "wrong.c_frog"
+      }
+    },
+    {
+      "id": "arrange-board-009",
+      "description": "Explorer `cycle` xong: ba thẻ vào đúng ba ô còn lại theo chiều mũi tên, ô mốc tính là đã xong nên `done` true ngay khi ô cuối đúng. Mỗi ô một thẻ đúng, không ô nào trống.",
+      "status": "confirmed",
+      "rules": {
+        "arrange_mode": "one_slot_at_a_time"
+      },
+      "input": {
+        "block": {
+          "layout": "cycle",
+          "slots": [
+            {
+              "key": "c_s1",
+              "answer": "c_egg"
+            },
+            {
+              "key": "c_s2",
+              "answer": "c_tadpole"
+            },
+            {
+              "key": "c_s3",
+              "answer": "c_legs"
+            },
+            {
+              "key": "c_s4",
+              "answer": "c_frog"
+            }
+          ],
+          "cards": [
+            {
+              "key": "c_egg"
+            },
+            {
+              "key": "c_tadpole"
+            },
+            {
+              "key": "c_legs"
+            },
+            {
+              "key": "c_frog"
+            }
+          ],
+          "fixed": [
+            "c_s1"
+          ],
+          "arrows": [
+            {
+              "from": "c_s1",
+              "to": "c_s2"
+            },
+            {
+              "from": "c_s2",
+              "to": "c_s3"
+            },
+            {
+              "from": "c_s3",
+              "to": "c_s4"
+            },
+            {
+              "from": "c_s4",
+              "to": "c_s1"
+            }
+          ]
+        },
+        "placed": {},
+        "actions": [
+          {
+            "card": "c_tadpole"
+          },
+          {
+            "card": "c_legs"
+          },
+          {
+            "card": "c_frog"
+          }
+        ]
+      },
+      "expected": {
+        "placed": {
+          "c_s1": "c_egg",
+          "c_s2": "c_tadpole",
+          "c_s3": "c_legs",
+          "c_s4": "c_frog"
+        },
+        "locked": [
+          "c_s1",
+          "c_s2",
+          "c_s3",
+          "c_s4"
+        ],
+        "wrong_counts": {},
+        "hinted": [],
+        "tries": 0,
+        "done": true,
+        "message": "done"
+      }
+    },
+    {
+      "id": "arrange-board-010",
+      "description": "`cycle` mà `fixed` rỗng là dữ liệu sai: quyết định 7 bắt vòng luôn có ít nhất một ô mốc, vì không có mốc thì mọi cách xoay vòng đều đúng và máy không chấm được. Engine trả lỗi `cycle_needs_fixed`, không đoán.",
+      "status": "confirmed",
+      "rules": {
+        "arrange_mode": "one_slot_at_a_time"
+      },
+      "input": {
+        "block": {
+          "layout": "cycle",
+          "slots": [
+            {
+              "key": "c_s1",
+              "answer": "c_egg"
+            },
+            {
+              "key": "c_s2",
+              "answer": "c_tadpole"
+            },
+            {
+              "key": "c_s3",
+              "answer": "c_legs"
+            },
+            {
+              "key": "c_s4",
+              "answer": "c_frog"
+            }
+          ],
+          "cards": [
+            {
+              "key": "c_egg"
+            },
+            {
+              "key": "c_tadpole"
+            },
+            {
+              "key": "c_legs"
+            },
+            {
+              "key": "c_frog"
+            }
+          ],
+          "fixed": [],
+          "arrows": [
+            {
+              "from": "c_s1",
+              "to": "c_s2"
+            },
+            {
+              "from": "c_s2",
+              "to": "c_s3"
+            },
+            {
+              "from": "c_s3",
+              "to": "c_s4"
+            },
+            {
+              "from": "c_s4",
+              "to": "c_s1"
+            }
+          ]
+        },
+        "placed": {},
+        "actions": []
+      },
+      "expected": {
+        "error": "cycle_needs_fixed"
+      }
+    },
+    {
+      "id": "arrange-board-011",
+      "description": "Ô mốc không đổi được ở Explorer: bé chạm thẻ trứng (đang nằm sẵn ở ô mốc, không có trong kho) thì không có gì đổi, không tính một lần sai, lời nhắn `fixed.<ô>` để VoiceOver đọc \"đã đặt sẵn\".",
+      "status": "confirmed",
+      "rules": {
+        "arrange_mode": "one_slot_at_a_time"
+      },
+      "input": {
+        "block": {
+          "layout": "cycle",
+          "slots": [
+            {
+              "key": "c_s1",
+              "answer": "c_egg"
+            },
+            {
+              "key": "c_s2",
+              "answer": "c_tadpole"
+            },
+            {
+              "key": "c_s3",
+              "answer": "c_legs"
+            },
+            {
+              "key": "c_s4",
+              "answer": "c_frog"
+            }
+          ],
+          "cards": [
+            {
+              "key": "c_egg"
+            },
+            {
+              "key": "c_tadpole"
+            },
+            {
+              "key": "c_legs"
+            },
+            {
+              "key": "c_frog"
+            }
+          ],
+          "fixed": [
+            "c_s1"
+          ],
+          "arrows": [
+            {
+              "from": "c_s1",
+              "to": "c_s2"
+            },
+            {
+              "from": "c_s2",
+              "to": "c_s3"
+            },
+            {
+              "from": "c_s3",
+              "to": "c_s4"
+            },
+            {
+              "from": "c_s4",
+              "to": "c_s1"
+            }
+          ]
+        },
+        "placed": {},
+        "actions": [
+          {
+            "card": "c_egg"
+          }
+        ]
+      },
+      "expected": {
+        "placed": {
+          "c_s1": "c_egg"
+        },
+        "locked": [
+          "c_s1"
+        ],
+        "wrong_counts": {},
+        "hinted": [],
+        "tries": 0,
+        "done": false,
+        "message": "fixed.c_s1"
+      }
+    },
+    {
+      "id": "arrange-board-012",
+      "description": "Explorer có thể kéo thẻ, nhưng chỉ vào ô đang sáng: kéo nòng nọc vào ô 2 (đang sáng) thì nhận; kéo chân vào ô 4 (chưa tới lượt, trên màn là lỗ lõm) thì không nhận, lời nhắn `closed.<ô>`, không tính một lần sai vì bé chưa trả lời ô nào.",
+      "status": "confirmed",
+      "rules": {
+        "arrange_mode": "one_slot_at_a_time"
+      },
+      "input": {
+        "block": {
+          "layout": "cycle",
+          "slots": [
+            {
+              "key": "c_s1",
+              "answer": "c_egg"
+            },
+            {
+              "key": "c_s2",
+              "answer": "c_tadpole"
+            },
+            {
+              "key": "c_s3",
+              "answer": "c_legs"
+            },
+            {
+              "key": "c_s4",
+              "answer": "c_frog"
+            }
+          ],
+          "cards": [
+            {
+              "key": "c_egg"
+            },
+            {
+              "key": "c_tadpole"
+            },
+            {
+              "key": "c_legs"
+            },
+            {
+              "key": "c_frog"
+            }
+          ],
+          "fixed": [
+            "c_s1"
+          ],
+          "arrows": [
+            {
+              "from": "c_s1",
+              "to": "c_s2"
+            },
+            {
+              "from": "c_s2",
+              "to": "c_s3"
+            },
+            {
+              "from": "c_s3",
+              "to": "c_s4"
+            },
+            {
+              "from": "c_s4",
+              "to": "c_s1"
+            }
+          ]
+        },
+        "placed": {},
+        "actions": [
+          {
+            "card": "c_tadpole",
+            "to": "c_s2"
+          },
+          {
+            "card": "c_legs",
+            "to": "c_s4"
+          }
+        ]
+      },
+      "expected": {
+        "placed": {
+          "c_s1": "c_egg",
+          "c_s2": "c_tadpole"
+        },
+        "locked": [
+          "c_s1",
+          "c_s2"
+        ],
+        "wrong_counts": {},
+        "hinted": [],
+        "tries": 0,
+        "done": false,
+        "message": "closed.c_s4"
+      }
+    },
+    {
+      "id": "arrange-board-013",
+      "description": "Ngưỡng sáng lấy từ `rules.max_tries`: với `max_tries` 3 thì sai hai lần ở ô 1 của trục (chuột · chó · voi) vẫn chưa sáng thẻ đúng. Cặp với arrange-board-014.",
+      "status": "confirmed",
+      "rules": {
+        "arrange_mode": "one_slot_at_a_time",
+        "max_tries": 3
+      },
+      "input": {
+        "block": {
+          "layout": "axis",
+          "slots": [
+            {
+              "key": "a_s1",
+              "answer": "a_mouse"
+            },
+            {
+              "key": "a_s2",
+              "answer": "a_dog"
+            },
+            {
+              "key": "a_s3",
+              "answer": "a_elephant"
+            }
+          ],
+          "cards": [
+            {
+              "key": "a_mouse"
+            },
+            {
+              "key": "a_dog"
+            },
+            {
+              "key": "a_elephant"
+            }
+          ],
+          "fixed": []
+        },
+        "placed": {},
+        "actions": [
+          {
+            "card": "a_elephant"
+          },
+          {
+            "card": "a_dog"
+          }
+        ]
+      },
+      "expected": {
+        "placed": {},
+        "locked": [],
+        "wrong_counts": {
+          "a_dog": 1,
+          "a_elephant": 1
+        },
+        "hinted": [],
+        "tries": 0,
+        "done": false,
+        "message": "wrong.a_dog"
+      }
+    },
+    {
+      "id": "arrange-board-014",
+      "description": "Như arrange-board-013 nhưng sai lần thứ ba ở cùng ô 1: đủ `max_tries` 3 nên thẻ đúng (chuột, đầu trục \"nhỏ\") sáng lên trong kho. Trục sáng từ trái sang nên ô đang chờ vẫn là ô 1.",
+      "status": "confirmed",
+      "rules": {
+        "arrange_mode": "one_slot_at_a_time",
+        "max_tries": 3
+      },
+      "input": {
+        "block": {
+          "layout": "axis",
+          "slots": [
+            {
+              "key": "a_s1",
+              "answer": "a_mouse"
+            },
+            {
+              "key": "a_s2",
+              "answer": "a_dog"
+            },
+            {
+              "key": "a_s3",
+              "answer": "a_elephant"
+            }
+          ],
+          "cards": [
+            {
+              "key": "a_mouse"
+            },
+            {
+              "key": "a_dog"
+            },
+            {
+              "key": "a_elephant"
+            }
+          ],
+          "fixed": []
+        },
+        "placed": {},
+        "actions": [
+          {
+            "card": "a_elephant"
+          },
+          {
+            "card": "a_dog"
+          },
+          {
+            "card": "a_elephant"
+          }
+        ]
+      },
+      "expected": {
+        "placed": {},
+        "locked": [],
+        "wrong_counts": {
+          "a_dog": 1,
+          "a_elephant": 2
+        },
+        "hinted": [
+          "a_mouse"
+        ],
+        "tries": 0,
+        "done": false,
+        "message": "wrong.a_elephant"
+      }
+    },
+    {
+      "id": "arrange-board-015",
+      "description": "Đếm sai đặt lại khi sang ô mới: `stack` ao ba tầng sáng từ tầng trên xuống; bé sai một lần ở tầng 1, làm đúng tầng 1, rồi sai một lần ở tầng 2. Cả bài đã sai hai lần (bằng `max_tries`) nhưng mỗi ô mới sai một lần nên chưa sáng thẻ nào.",
+      "status": "confirmed",
+      "rules": {
+        "arrange_mode": "one_slot_at_a_time"
+      },
+      "input": {
+        "block": {
+          "layout": "stack",
+          "slots": [
+            {
+              "key": "p_s1",
+              "answer": "p_duck"
+            },
+            {
+              "key": "p_s2",
+              "answer": "p_fish"
+            },
+            {
+              "key": "p_s3",
+              "answer": "p_snail"
+            }
+          ],
+          "cards": [
+            {
+              "key": "p_duck"
+            },
+            {
+              "key": "p_fish"
+            },
+            {
+              "key": "p_snail"
+            }
+          ],
+          "fixed": []
+        },
+        "placed": {},
+        "actions": [
+          {
+            "card": "p_fish"
+          },
+          {
+            "card": "p_duck"
+          },
+          {
+            "card": "p_snail"
+          }
+        ]
+      },
+      "expected": {
+        "placed": {
+          "p_s1": "p_duck"
+        },
+        "locked": [
+          "p_s1"
+        ],
+        "wrong_counts": {
+          "p_fish": 1,
+          "p_snail": 1
+        },
+        "hinted": [],
+        "tries": 0,
+        "done": false,
+        "message": "wrong.p_snail"
+      }
+    },
+    {
+      "id": "arrange-board-016",
+      "description": "Explorer không có nút Xong và không bỏ thẻ ra: hành động `check` trả `no_check`, hành động `take` trả `no_take`, cả hai không đổi trạng thái và không tính lần sai. Hai hành động này chỉ có ở `check_all`.",
+      "status": "confirmed",
+      "rules": {
+        "arrange_mode": "one_slot_at_a_time"
+      },
+      "input": {
+        "block": {
+          "layout": "row",
+          "slots": [
+            {
+              "key": "r_s1",
+              "answer": "r_egg"
+            },
+            {
+              "key": "r_s2",
+              "answer": "r_chick"
+            },
+            {
+              "key": "r_s3",
+              "answer": "r_hen"
+            }
+          ],
+          "cards": [
+            {
+              "key": "r_egg"
+            },
+            {
+              "key": "r_chick"
+            },
+            {
+              "key": "r_hen"
+            }
+          ],
+          "fixed": [],
+          "arrows": [
+            {
+              "from": "r_s1",
+              "to": "r_s2"
+            },
+            {
+              "from": "r_s2",
+              "to": "r_s3"
+            }
+          ]
+        },
+        "placed": {},
+        "actions": [
+          {
+            "card": "r_egg"
+          },
+          {
+            "check": true
+          },
+          {
+            "take": "r_s1"
+          }
+        ]
+      },
+      "expected": {
+        "placed": {
+          "r_s1": "r_egg"
+        },
+        "locked": [
+          "r_s1"
+        ],
+        "wrong_counts": {},
+        "hinted": [],
+        "tries": 0,
+        "done": false,
+        "message": "no_take"
+      }
+    },
+    {
+      "id": "arrange-board-017",
+      "description": "Chơi tiếp từ trạng thái đã lưu: app khôi phục ô 1 đã đúng, nên ô đang sáng là ô 2 và thẻ gà con vào được ngay. Ô khôi phục vẫn nằm trong `locked` vì ở Explorer thẻ đã vào ô thì khoá.",
+      "status": "confirmed",
+      "rules": {
+        "arrange_mode": "one_slot_at_a_time"
+      },
+      "input": {
+        "block": {
+          "layout": "row",
+          "slots": [
+            {
+              "key": "r_s1",
+              "answer": "r_egg"
+            },
+            {
+              "key": "r_s2",
+              "answer": "r_chick"
+            },
+            {
+              "key": "r_s3",
+              "answer": "r_hen"
+            }
+          ],
+          "cards": [
+            {
+              "key": "r_egg"
+            },
+            {
+              "key": "r_chick"
+            },
+            {
+              "key": "r_hen"
+            }
+          ],
+          "fixed": [],
+          "arrows": [
+            {
+              "from": "r_s1",
+              "to": "r_s2"
+            },
+            {
+              "from": "r_s2",
+              "to": "r_s3"
+            }
+          ]
+        },
+        "placed": {
+          "r_s1": "r_egg"
+        },
+        "actions": [
+          {
+            "card": "r_chick"
+          }
+        ]
+      },
+      "expected": {
+        "placed": {
+          "r_s1": "r_egg",
+          "r_s2": "r_chick"
+        },
+        "locked": [
+          "r_s1",
+          "r_s2"
+        ],
+        "wrong_counts": {},
+        "hinted": [],
+        "tries": 0,
+        "done": false,
+        "message": "placed.r_chick"
+      }
+    },
+    {
+      "id": "arrange-board-018",
+      "description": "Trạng thái khởi đầu hỏng ở Explorer: ô 1 chứa thẻ gà con, nhưng thẻ sai không bao giờ nằm trên bảng ở chế độ từng ô một. Engine trả `invalid_placed` chứ không âm thầm nhận.",
+      "status": "confirmed",
+      "rules": {
+        "arrange_mode": "one_slot_at_a_time"
+      },
+      "input": {
+        "block": {
+          "layout": "row",
+          "slots": [
+            {
+              "key": "r_s1",
+              "answer": "r_egg"
+            },
+            {
+              "key": "r_s2",
+              "answer": "r_chick"
+            },
+            {
+              "key": "r_s3",
+              "answer": "r_hen"
+            }
+          ],
+          "cards": [
+            {
+              "key": "r_egg"
+            },
+            {
+              "key": "r_chick"
+            },
+            {
+              "key": "r_hen"
+            }
+          ],
+          "fixed": [],
+          "arrows": [
+            {
+              "from": "r_s1",
+              "to": "r_s2"
+            },
+            {
+              "from": "r_s2",
+              "to": "r_s3"
+            }
+          ]
+        },
+        "placed": {
+          "r_s1": "r_chick"
+        },
+        "actions": []
+      },
+      "expected": {
+        "error": "invalid_placed"
+      }
+    },
+    {
+      "id": "arrange-board-019",
+      "description": "Trạng thái khởi đầu hỏng kiểu thứ hai ở Explorer: ô 2 đã có thẻ đúng mà ô 1 còn trống. Từng ô một thì ô đã điền luôn liền mạch từ ô đầu, nên lỗ ở giữa là `invalid_placed`.",
+      "status": "confirmed",
+      "rules": {
+        "arrange_mode": "one_slot_at_a_time"
+      },
+      "input": {
+        "block": {
+          "layout": "row",
+          "slots": [
+            {
+              "key": "r_s1",
+              "answer": "r_egg"
+            },
+            {
+              "key": "r_s2",
+              "answer": "r_chick"
+            },
+            {
+              "key": "r_s3",
+              "answer": "r_hen"
+            }
+          ],
+          "cards": [
+            {
+              "key": "r_egg"
+            },
+            {
+              "key": "r_chick"
+            },
+            {
+              "key": "r_hen"
+            }
+          ],
+          "fixed": [],
+          "arrows": [
+            {
+              "from": "r_s1",
+              "to": "r_s2"
+            },
+            {
+              "from": "r_s2",
+              "to": "r_s3"
+            }
+          ]
+        },
+        "placed": {
+          "r_s2": "r_chick"
+        },
+        "actions": []
+      },
+      "expected": {
+        "error": "invalid_placed"
+      }
+    },
+    {
+      "id": "arrange-board-020",
+      "description": "Ghi ô mốc vào `placed` là `invalid_placed`, ở cả hai chế độ: ô mốc do engine tự điền từ `fixed`, app không gửi lên. Nếu nhận cả hai nguồn thì hai bên có thể lệch nhau khi biên tập sửa `answer`.",
+      "status": "confirmed",
+      "rules": {
+        "arrange_mode": "check_all"
+      },
+      "input": {
+        "block": {
+          "layout": "cycle",
+          "slots": [
+            {
+              "key": "c_s1",
+              "answer": "c_egg"
+            },
+            {
+              "key": "c_s2",
+              "answer": "c_tadpole"
+            },
+            {
+              "key": "c_s3",
+              "answer": "c_legs"
+            },
+            {
+              "key": "c_s4",
+              "answer": "c_frog"
+            }
+          ],
+          "cards": [
+            {
+              "key": "c_egg"
+            },
+            {
+              "key": "c_tadpole"
+            },
+            {
+              "key": "c_legs"
+            },
+            {
+              "key": "c_frog"
+            }
+          ],
+          "fixed": [
+            "c_s1"
+          ],
+          "arrows": [
+            {
+              "from": "c_s1",
+              "to": "c_s2"
+            },
+            {
+              "from": "c_s2",
+              "to": "c_s3"
+            },
+            {
+              "from": "c_s3",
+              "to": "c_s4"
+            },
+            {
+              "from": "c_s4",
+              "to": "c_s1"
+            }
+          ]
+        },
+        "placed": {
+          "c_s1": "c_egg"
+        },
+        "actions": []
+      },
+      "expected": {
+        "error": "invalid_placed"
+      }
+    },
+    {
+      "id": "arrange-board-021",
+      "description": "Discoverer `row` bốn thẻ có mũi tên (*Sông hồ* bài 1: nguồn → suối → sông → biển): đặt đủ bốn thẻ đúng rồi bấm Kiểm tra một lần là xong — mỗi ô một thẻ đúng, mọi ô khoá, `tries` 1, `done` true.",
+      "status": "confirmed",
+      "rules": {
+        "arrange_mode": "check_all"
+      },
+      "input": {
+        "block": {
+          "layout": "row",
+          "slots": [
+            {
+              "key": "d_s1",
+              "answer": "d_spring"
+            },
+            {
+              "key": "d_s2",
+              "answer": "d_stream"
+            },
+            {
+              "key": "d_s3",
+              "answer": "d_river"
+            },
+            {
+              "key": "d_s4",
+              "answer": "d_sea"
+            }
+          ],
+          "cards": [
+            {
+              "key": "d_spring"
+            },
+            {
+              "key": "d_stream"
+            },
+            {
+              "key": "d_river"
+            },
+            {
+              "key": "d_sea"
+            }
+          ],
+          "fixed": [],
+          "arrows": [
+            {
+              "from": "d_s1",
+              "to": "d_s2"
+            },
+            {
+              "from": "d_s2",
+              "to": "d_s3"
+            },
+            {
+              "from": "d_s3",
+              "to": "d_s4"
+            }
+          ]
+        },
+        "placed": {},
+        "actions": [
+          {
+            "card": "d_spring",
+            "to": "d_s1"
+          },
+          {
+            "card": "d_stream",
+            "to": "d_s2"
+          },
+          {
+            "card": "d_river",
+            "to": "d_s3"
+          },
+          {
+            "card": "d_sea",
+            "to": "d_s4"
+          },
+          {
+            "check": true
+          }
+        ]
+      },
+      "expected": {
+        "placed": {
+          "d_s1": "d_spring",
+          "d_s2": "d_stream",
+          "d_s3": "d_river",
+          "d_s4": "d_sea"
+        },
+        "locked": [
+          "d_s1",
+          "d_s2",
+          "d_s3",
+          "d_s4"
+        ],
+        "wrong_counts": {},
+        "hinted": [],
+        "tries": 1,
+        "done": true,
+        "message": "done"
+      }
+    },
+    {
+      "id": "arrange-board-022",
+      "description": "Discoverer chấm lần 1 với hai ô sai (đổi chỗ sông và biển): hai ô đúng khoá lại, hai thẻ sai rời bảng về kho (SK-047) và mỗi thẻ đếm một lần sai. Chưa hết lượt nên `done` false, lời nhắn `check_partial` (bong bóng \"Còn 2 chỗ chưa đúng\"); `hinted` rỗng vì Discoverer phải tự bấm nút gợi ý.",
+      "status": "confirmed",
+      "rules": {
+        "arrange_mode": "check_all"
+      },
+      "input": {
+        "block": {
+          "layout": "row",
+          "slots": [
+            {
+              "key": "d_s1",
+              "answer": "d_spring"
+            },
+            {
+              "key": "d_s2",
+              "answer": "d_stream"
+            },
+            {
+              "key": "d_s3",
+              "answer": "d_river"
+            },
+            {
+              "key": "d_s4",
+              "answer": "d_sea"
+            }
+          ],
+          "cards": [
+            {
+              "key": "d_spring"
+            },
+            {
+              "key": "d_stream"
+            },
+            {
+              "key": "d_river"
+            },
+            {
+              "key": "d_sea"
+            }
+          ],
+          "fixed": [],
+          "arrows": [
+            {
+              "from": "d_s1",
+              "to": "d_s2"
+            },
+            {
+              "from": "d_s2",
+              "to": "d_s3"
+            },
+            {
+              "from": "d_s3",
+              "to": "d_s4"
+            }
+          ]
+        },
+        "placed": {},
+        "actions": [
+          {
+            "card": "d_spring",
+            "to": "d_s1"
+          },
+          {
+            "card": "d_stream",
+            "to": "d_s2"
+          },
+          {
+            "card": "d_sea",
+            "to": "d_s3"
+          },
+          {
+            "card": "d_river",
+            "to": "d_s4"
+          },
+          {
+            "check": true
+          }
+        ]
+      },
+      "expected": {
+        "placed": {
+          "d_s1": "d_spring",
+          "d_s2": "d_stream"
+        },
+        "locked": [
+          "d_s1",
+          "d_s2"
+        ],
+        "wrong_counts": {
+          "d_river": 1,
+          "d_sea": 1
+        },
+        "hinted": [],
+        "tries": 1,
+        "done": false,
+        "message": "check_partial"
+      }
+    },
+    {
+      "id": "arrange-board-023",
+      "description": "Tiếp arrange-board-022: bé đặt lại hai thẻ cho đúng rồi chấm lần 2 → đúng hết, `done` true, `tries` 2. `wrong_counts` giữ lần sai của lượt 1; hai ô đã khoá từ lượt 1 không bị chấm lại.",
+      "status": "confirmed",
+      "rules": {
+        "arrange_mode": "check_all"
+      },
+      "input": {
+        "block": {
+          "layout": "row",
+          "slots": [
+            {
+              "key": "d_s1",
+              "answer": "d_spring"
+            },
+            {
+              "key": "d_s2",
+              "answer": "d_stream"
+            },
+            {
+              "key": "d_s3",
+              "answer": "d_river"
+            },
+            {
+              "key": "d_s4",
+              "answer": "d_sea"
+            }
+          ],
+          "cards": [
+            {
+              "key": "d_spring"
+            },
+            {
+              "key": "d_stream"
+            },
+            {
+              "key": "d_river"
+            },
+            {
+              "key": "d_sea"
+            }
+          ],
+          "fixed": [],
+          "arrows": [
+            {
+              "from": "d_s1",
+              "to": "d_s2"
+            },
+            {
+              "from": "d_s2",
+              "to": "d_s3"
+            },
+            {
+              "from": "d_s3",
+              "to": "d_s4"
+            }
+          ]
+        },
+        "placed": {},
+        "actions": [
+          {
+            "card": "d_spring",
+            "to": "d_s1"
+          },
+          {
+            "card": "d_stream",
+            "to": "d_s2"
+          },
+          {
+            "card": "d_sea",
+            "to": "d_s3"
+          },
+          {
+            "card": "d_river",
+            "to": "d_s4"
+          },
+          {
+            "check": true
+          },
+          {
+            "card": "d_river",
+            "to": "d_s3"
+          },
+          {
+            "card": "d_sea",
+            "to": "d_s4"
+          },
+          {
+            "check": true
+          }
+        ]
+      },
+      "expected": {
+        "placed": {
+          "d_s1": "d_spring",
+          "d_s2": "d_stream",
+          "d_s3": "d_river",
+          "d_s4": "d_sea"
+        },
+        "locked": [
+          "d_s1",
+          "d_s2",
+          "d_s3",
+          "d_s4"
+        ],
+        "wrong_counts": {
+          "d_river": 1,
+          "d_sea": 1
+        },
+        "hinted": [],
+        "tries": 2,
+        "done": true,
+        "message": "done"
+      }
+    },
+    {
+      "id": "arrange-board-024",
+      "description": "Tiếp arrange-board-022 nhưng lần 2 vẫn sai hai ô: hết `max_tries` 2 lần chấm nên màn kết thúc, `done` true với lời nhắn `revealed`. `placed` chỉ còn hai ô bé làm đúng; app lấy đáp án từ `slots[].answer` để hiện thẻ đúng ở hai ô sai, không có trường riêng trong kết quả.",
+      "status": "confirmed",
+      "rules": {
+        "arrange_mode": "check_all"
+      },
+      "input": {
+        "block": {
+          "layout": "row",
+          "slots": [
+            {
+              "key": "d_s1",
+              "answer": "d_spring"
+            },
+            {
+              "key": "d_s2",
+              "answer": "d_stream"
+            },
+            {
+              "key": "d_s3",
+              "answer": "d_river"
+            },
+            {
+              "key": "d_s4",
+              "answer": "d_sea"
+            }
+          ],
+          "cards": [
+            {
+              "key": "d_spring"
+            },
+            {
+              "key": "d_stream"
+            },
+            {
+              "key": "d_river"
+            },
+            {
+              "key": "d_sea"
+            }
+          ],
+          "fixed": [],
+          "arrows": [
+            {
+              "from": "d_s1",
+              "to": "d_s2"
+            },
+            {
+              "from": "d_s2",
+              "to": "d_s3"
+            },
+            {
+              "from": "d_s3",
+              "to": "d_s4"
+            }
+          ]
+        },
+        "placed": {},
+        "actions": [
+          {
+            "card": "d_spring",
+            "to": "d_s1"
+          },
+          {
+            "card": "d_stream",
+            "to": "d_s2"
+          },
+          {
+            "card": "d_sea",
+            "to": "d_s3"
+          },
+          {
+            "card": "d_river",
+            "to": "d_s4"
+          },
+          {
+            "check": true
+          },
+          {
+            "card": "d_sea",
+            "to": "d_s3"
+          },
+          {
+            "card": "d_river",
+            "to": "d_s4"
+          },
+          {
+            "check": true
+          }
+        ]
+      },
+      "expected": {
+        "placed": {
+          "d_s1": "d_spring",
+          "d_s2": "d_stream"
+        },
+        "locked": [
+          "d_s1",
+          "d_s2"
+        ],
+        "wrong_counts": {
+          "d_river": 2,
+          "d_sea": 2
+        },
+        "hinted": [],
+        "tries": 2,
+        "done": true,
+        "message": "revealed"
+      }
+    },
+    {
+      "id": "arrange-board-025",
+      "description": "Discoverer đổi chỗ thoải mái trước khi chấm: đặt nước ngầm vào tầng 1, rồi đặt cỏ đè lên tầng 1 thì thẻ cũ về kho, rồi đặt nước ngầm xuống tầng 3. Chưa bấm Kiểm tra nên `tries` 0, chưa ô nào khoá và chưa đếm lần sai nào.",
+      "status": "confirmed",
+      "rules": {
+        "arrange_mode": "check_all"
+      },
+      "input": {
+        "block": {
+          "layout": "stack",
+          "slots": [
+            {
+              "key": "st_s1",
+              "answer": "st_grass"
+            },
+            {
+              "key": "st_s2",
+              "answer": "st_soil"
+            },
+            {
+              "key": "st_s3",
+              "answer": "st_water"
+            },
+            {
+              "key": "st_s4",
+              "answer": "st_rock"
+            }
+          ],
+          "cards": [
+            {
+              "key": "st_grass"
+            },
+            {
+              "key": "st_soil"
+            },
+            {
+              "key": "st_water"
+            },
+            {
+              "key": "st_rock"
+            }
+          ],
+          "fixed": []
+        },
+        "placed": {},
+        "actions": [
+          {
+            "card": "st_water",
+            "to": "st_s1"
+          },
+          {
+            "card": "st_grass",
+            "to": "st_s1"
+          },
+          {
+            "card": "st_water",
+            "to": "st_s3"
+          }
+        ]
+      },
+      "expected": {
+        "placed": {
+          "st_s1": "st_grass",
+          "st_s3": "st_water"
+        },
+        "locked": [],
+        "wrong_counts": {},
+        "hinted": [],
+        "tries": 0,
+        "done": false,
+        "message": "placed.st_water"
+      }
+    },
+    {
+      "id": "arrange-board-026",
+      "description": "Đổi chỗ hai thẻ đã nằm trên bảng: kéo cỏ từ tầng 2 sang tầng 1 thì tầng 2 thành trống và thẻ đất đang ở tầng 1 về kho. Một thẻ không bao giờ nằm ở hai ô.",
+      "status": "confirmed",
+      "rules": {
+        "arrange_mode": "check_all"
+      },
+      "input": {
+        "block": {
+          "layout": "stack",
+          "slots": [
+            {
+              "key": "st_s1",
+              "answer": "st_grass"
+            },
+            {
+              "key": "st_s2",
+              "answer": "st_soil"
+            },
+            {
+              "key": "st_s3",
+              "answer": "st_water"
+            },
+            {
+              "key": "st_s4",
+              "answer": "st_rock"
+            }
+          ],
+          "cards": [
+            {
+              "key": "st_grass"
+            },
+            {
+              "key": "st_soil"
+            },
+            {
+              "key": "st_water"
+            },
+            {
+              "key": "st_rock"
+            }
+          ],
+          "fixed": []
+        },
+        "placed": {
+          "st_s1": "st_soil",
+          "st_s2": "st_grass"
+        },
+        "actions": [
+          {
+            "card": "st_grass",
+            "to": "st_s1"
+          }
+        ]
+      },
+      "expected": {
+        "placed": {
+          "st_s1": "st_grass"
+        },
+        "locked": [],
+        "wrong_counts": {},
+        "hinted": [],
+        "tries": 0,
+        "done": false,
+        "message": "placed.st_grass"
+      }
+    },
+    {
+      "id": "arrange-board-027",
+      "description": "Discoverer lấy thẻ ra khỏi ô chưa khoá: ô thành trống, thẻ về kho, lời nhắn `took.<thẻ>`. Không tính một lần sai vì bé chưa chấm. Đây là thao tác Explorer không có (arrange-board-016).",
+      "status": "confirmed",
+      "rules": {
+        "arrange_mode": "check_all"
+      },
+      "input": {
+        "block": {
+          "layout": "stack",
+          "slots": [
+            {
+              "key": "st_s1",
+              "answer": "st_grass"
+            },
+            {
+              "key": "st_s2",
+              "answer": "st_soil"
+            },
+            {
+              "key": "st_s3",
+              "answer": "st_water"
+            },
+            {
+              "key": "st_s4",
+              "answer": "st_rock"
+            }
+          ],
+          "cards": [
+            {
+              "key": "st_grass"
+            },
+            {
+              "key": "st_soil"
+            },
+            {
+              "key": "st_water"
+            },
+            {
+              "key": "st_rock"
+            }
+          ],
+          "fixed": []
+        },
+        "placed": {
+          "st_s1": "st_grass"
+        },
+        "actions": [
+          {
+            "take": "st_s1"
+          }
+        ]
+      },
+      "expected": {
+        "placed": {},
+        "locked": [],
+        "wrong_counts": {},
+        "hinted": [],
+        "tries": 0,
+        "done": false,
+        "message": "took.st_grass"
+      }
+    },
+    {
+      "id": "arrange-board-028",
+      "description": "Chạm một ô còn trống khi không cầm thẻ nào: không có gì để lấy ra, lời nhắn `empty.<ô>` và trạng thái không đổi. Tách khỏi `pick_slot` (đã nhấc thẻ nhưng chưa chọn ô) để VoiceOver đọc đúng.",
+      "status": "confirmed",
+      "rules": {
+        "arrange_mode": "check_all"
+      },
+      "input": {
+        "block": {
+          "layout": "stack",
+          "slots": [
+            {
+              "key": "st_s1",
+              "answer": "st_grass"
+            },
+            {
+              "key": "st_s2",
+              "answer": "st_soil"
+            },
+            {
+              "key": "st_s3",
+              "answer": "st_water"
+            },
+            {
+              "key": "st_s4",
+              "answer": "st_rock"
+            }
+          ],
+          "cards": [
+            {
+              "key": "st_grass"
+            },
+            {
+              "key": "st_soil"
+            },
+            {
+              "key": "st_water"
+            },
+            {
+              "key": "st_rock"
+            }
+          ],
+          "fixed": []
+        },
+        "placed": {
+          "st_s1": "st_grass"
+        },
+        "actions": [
+          {
+            "take": "st_s2"
+          }
+        ]
+      },
+      "expected": {
+        "placed": {
+          "st_s1": "st_grass"
+        },
+        "locked": [],
+        "wrong_counts": {},
+        "hinted": [],
+        "tries": 0,
+        "done": false,
+        "message": "empty.st_s2"
+      }
+    },
+    {
+      "id": "arrange-board-029",
+      "description": "Bấm Kiểm tra khi bảng chưa đủ thẻ: nút đang mờ nên không chấm, `tries` vẫn 0 và không ô nào khoá; lời nhắn `fill_all` (VoiceOver đọc \"đặt đủ thẻ trước\"). Lần chấm là tài nguyên hiếm nên không được tiêu vì chạm nhầm.",
+      "status": "confirmed",
+      "rules": {
+        "arrange_mode": "check_all"
+      },
+      "input": {
+        "block": {
+          "layout": "stack",
+          "slots": [
+            {
+              "key": "st_s1",
+              "answer": "st_grass"
+            },
+            {
+              "key": "st_s2",
+              "answer": "st_soil"
+            },
+            {
+              "key": "st_s3",
+              "answer": "st_water"
+            },
+            {
+              "key": "st_s4",
+              "answer": "st_rock"
+            }
+          ],
+          "cards": [
+            {
+              "key": "st_grass"
+            },
+            {
+              "key": "st_soil"
+            },
+            {
+              "key": "st_water"
+            },
+            {
+              "key": "st_rock"
+            }
+          ],
+          "fixed": []
+        },
+        "placed": {
+          "st_s1": "st_grass"
+        },
+        "actions": [
+          {
+            "check": true
+          }
+        ]
+      },
+      "expected": {
+        "placed": {
+          "st_s1": "st_grass"
+        },
+        "locked": [],
+        "wrong_counts": {},
+        "hinted": [],
+        "tries": 0,
+        "done": false,
+        "message": "fill_all"
+      }
+    },
+    {
+      "id": "arrange-board-030",
+      "description": "`row` mắt giữa trống (*Sông hồ* bài 3): hai ô hai đầu là ô mốc đặt sẵn, kho chỉ có một thẻ cho ô giữa. Đặt đúng rồi chấm: chỉ ô giữa được chấm, xong là `done` với đủ ba ô khoá.",
+      "status": "confirmed",
+      "rules": {
+        "arrange_mode": "check_all"
+      },
+      "input": {
+        "block": {
+          "layout": "row",
+          "slots": [
+            {
+              "key": "m_s1",
+              "answer": "m_spring"
+            },
+            {
+              "key": "m_s2",
+              "answer": "m_river"
+            },
+            {
+              "key": "m_s3",
+              "answer": "m_sea"
+            }
+          ],
+          "cards": [
+            {
+              "key": "m_spring"
+            },
+            {
+              "key": "m_river"
+            },
+            {
+              "key": "m_sea"
+            }
+          ],
+          "fixed": [
+            "m_s1",
+            "m_s3"
+          ],
+          "arrows": [
+            {
+              "from": "m_s1",
+              "to": "m_s2"
+            },
+            {
+              "from": "m_s2",
+              "to": "m_s3"
+            }
+          ]
+        },
+        "placed": {},
+        "actions": [
+          {
+            "card": "m_river",
+            "to": "m_s2"
+          },
+          {
+            "check": true
+          }
+        ]
+      },
+      "expected": {
+        "placed": {
+          "m_s1": "m_spring",
+          "m_s2": "m_river",
+          "m_s3": "m_sea"
+        },
+        "locked": [
+          "m_s1",
+          "m_s2",
+          "m_s3"
+        ],
+        "wrong_counts": {},
+        "hinted": [],
+        "tries": 1,
+        "done": true,
+        "message": "done"
+      }
+    },
+    {
+      "id": "arrange-board-031",
+      "description": "Ô mốc không đổi được ở `check_all`: đặt thẻ lên ô mốc không ăn, nhấc thẻ khỏi ô mốc cũng không ăn, cả hai trả `fixed.<ô>` và bảng giữ nguyên. Khác `closed.<ô>` (ô khoá sau khi chấm, arrange-board-032).",
+      "status": "confirmed",
+      "rules": {
+        "arrange_mode": "check_all"
+      },
+      "input": {
+        "block": {
+          "layout": "row",
+          "slots": [
+            {
+              "key": "m_s1",
+              "answer": "m_spring"
+            },
+            {
+              "key": "m_s2",
+              "answer": "m_river"
+            },
+            {
+              "key": "m_s3",
+              "answer": "m_sea"
+            }
+          ],
+          "cards": [
+            {
+              "key": "m_spring"
+            },
+            {
+              "key": "m_river"
+            },
+            {
+              "key": "m_sea"
+            }
+          ],
+          "fixed": [
+            "m_s1",
+            "m_s3"
+          ],
+          "arrows": [
+            {
+              "from": "m_s1",
+              "to": "m_s2"
+            },
+            {
+              "from": "m_s2",
+              "to": "m_s3"
+            }
+          ]
+        },
+        "placed": {},
+        "actions": [
+          {
+            "card": "m_river",
+            "to": "m_s1"
+          },
+          {
+            "take": "m_s3"
+          }
+        ]
+      },
+      "expected": {
+        "placed": {
+          "m_s1": "m_spring",
+          "m_s3": "m_sea"
+        },
+        "locked": [
+          "m_s1",
+          "m_s3"
+        ],
+        "wrong_counts": {},
+        "hinted": [],
+        "tries": 0,
+        "done": false,
+        "message": "fixed.m_s3"
+      }
+    },
+    {
+      "id": "arrange-board-032",
+      "description": "Tiếp arrange-board-022: ô đã khoá sau lần chấm 1 không nhận thẻ mới, lời nhắn `closed.<ô>` và bảng giữ nguyên. Bé chỉ được sửa những ô còn sai (SK-047).",
+      "status": "confirmed",
+      "rules": {
+        "arrange_mode": "check_all"
+      },
+      "input": {
+        "block": {
+          "layout": "row",
+          "slots": [
+            {
+              "key": "d_s1",
+              "answer": "d_spring"
+            },
+            {
+              "key": "d_s2",
+              "answer": "d_stream"
+            },
+            {
+              "key": "d_s3",
+              "answer": "d_river"
+            },
+            {
+              "key": "d_s4",
+              "answer": "d_sea"
+            }
+          ],
+          "cards": [
+            {
+              "key": "d_spring"
+            },
+            {
+              "key": "d_stream"
+            },
+            {
+              "key": "d_river"
+            },
+            {
+              "key": "d_sea"
+            }
+          ],
+          "fixed": [],
+          "arrows": [
+            {
+              "from": "d_s1",
+              "to": "d_s2"
+            },
+            {
+              "from": "d_s2",
+              "to": "d_s3"
+            },
+            {
+              "from": "d_s3",
+              "to": "d_s4"
+            }
+          ]
+        },
+        "placed": {},
+        "actions": [
+          {
+            "card": "d_spring",
+            "to": "d_s1"
+          },
+          {
+            "card": "d_stream",
+            "to": "d_s2"
+          },
+          {
+            "card": "d_sea",
+            "to": "d_s3"
+          },
+          {
+            "card": "d_river",
+            "to": "d_s4"
+          },
+          {
+            "check": true
+          },
+          {
+            "card": "d_river",
+            "to": "d_s1"
+          }
+        ]
+      },
+      "expected": {
+        "placed": {
+          "d_s1": "d_spring",
+          "d_s2": "d_stream"
+        },
+        "locked": [
+          "d_s1",
+          "d_s2"
+        ],
+        "wrong_counts": {
+          "d_river": 1,
+          "d_sea": 1
+        },
+        "hinted": [],
+        "tries": 1,
+        "done": false,
+        "message": "closed.d_s1"
+      }
+    },
+    {
+      "id": "arrange-board-033",
+      "description": "Xong rồi thì mọi thao tác sau bị bỏ qua: sau lần chấm thắng, nhấc thẻ và bấm Kiểm tra lần nữa đều không đổi gì, `tries` không tăng và lời nhắn vẫn là `done`. Màn đã chuyển sang nút Sang phần Quiz.",
+      "status": "confirmed",
+      "rules": {
+        "arrange_mode": "check_all"
+      },
+      "input": {
+        "block": {
+          "layout": "row",
+          "slots": [
+            {
+              "key": "d_s1",
+              "answer": "d_spring"
+            },
+            {
+              "key": "d_s2",
+              "answer": "d_stream"
+            },
+            {
+              "key": "d_s3",
+              "answer": "d_river"
+            },
+            {
+              "key": "d_s4",
+              "answer": "d_sea"
+            }
+          ],
+          "cards": [
+            {
+              "key": "d_spring"
+            },
+            {
+              "key": "d_stream"
+            },
+            {
+              "key": "d_river"
+            },
+            {
+              "key": "d_sea"
+            }
+          ],
+          "fixed": [],
+          "arrows": [
+            {
+              "from": "d_s1",
+              "to": "d_s2"
+            },
+            {
+              "from": "d_s2",
+              "to": "d_s3"
+            },
+            {
+              "from": "d_s3",
+              "to": "d_s4"
+            }
+          ]
+        },
+        "placed": {},
+        "actions": [
+          {
+            "card": "d_spring",
+            "to": "d_s1"
+          },
+          {
+            "card": "d_stream",
+            "to": "d_s2"
+          },
+          {
+            "card": "d_river",
+            "to": "d_s3"
+          },
+          {
+            "card": "d_sea",
+            "to": "d_s4"
+          },
+          {
+            "check": true
+          },
+          {
+            "take": "d_s1"
+          },
+          {
+            "check": true
+          }
+        ]
+      },
+      "expected": {
+        "placed": {
+          "d_s1": "d_spring",
+          "d_s2": "d_stream",
+          "d_s3": "d_river",
+          "d_s4": "d_sea"
+        },
+        "locked": [
+          "d_s1",
+          "d_s2",
+          "d_s3",
+          "d_s4"
+        ],
+        "wrong_counts": {},
+        "hinted": [],
+        "tries": 1,
+        "done": true,
+        "message": "done"
+      }
+    },
+    {
+      "id": "arrange-board-034",
+      "description": "Khoá thẻ lạ trong `actions` → `unknown_card`. Dữ liệu hỏng thì trả lỗi, không bỏ qua thao tác, vì gói nội dung và app lệch nhau là chuyện phải thấy ngay chứ không phải chơi tiếp.",
+      "status": "confirmed",
+      "rules": {
+        "arrange_mode": "one_slot_at_a_time"
+      },
+      "input": {
+        "block": {
+          "layout": "row",
+          "slots": [
+            {
+              "key": "r_s1",
+              "answer": "r_egg"
+            },
+            {
+              "key": "r_s2",
+              "answer": "r_chick"
+            },
+            {
+              "key": "r_s3",
+              "answer": "r_hen"
+            }
+          ],
+          "cards": [
+            {
+              "key": "r_egg"
+            },
+            {
+              "key": "r_chick"
+            },
+            {
+              "key": "r_hen"
+            }
+          ],
+          "fixed": [],
+          "arrows": [
+            {
+              "from": "r_s1",
+              "to": "r_s2"
+            },
+            {
+              "from": "r_s2",
+              "to": "r_s3"
+            }
+          ]
+        },
+        "placed": {},
+        "actions": [
+          {
+            "card": "r_duck"
+          }
+        ]
+      },
+      "expected": {
+        "error": "unknown_card"
+      }
+    },
+    {
+      "id": "arrange-board-035",
+      "description": "Khoá ô lạ trong `actions` (kéo thẻ vào ô không có trên bảng) → `unknown_slot`. Cùng một lỗi với ô lạ ở `placed`.",
+      "status": "confirmed",
+      "rules": {
+        "arrange_mode": "check_all"
+      },
+      "input": {
+        "block": {
+          "layout": "row",
+          "slots": [
+            {
+              "key": "d_s1",
+              "answer": "d_spring"
+            },
+            {
+              "key": "d_s2",
+              "answer": "d_stream"
+            },
+            {
+              "key": "d_s3",
+              "answer": "d_river"
+            },
+            {
+              "key": "d_s4",
+              "answer": "d_sea"
+            }
+          ],
+          "cards": [
+            {
+              "key": "d_spring"
+            },
+            {
+              "key": "d_stream"
+            },
+            {
+              "key": "d_river"
+            },
+            {
+              "key": "d_sea"
+            }
+          ],
+          "fixed": [],
+          "arrows": [
+            {
+              "from": "d_s1",
+              "to": "d_s2"
+            },
+            {
+              "from": "d_s2",
+              "to": "d_s3"
+            },
+            {
+              "from": "d_s3",
+              "to": "d_s4"
+            }
+          ]
+        },
+        "placed": {},
+        "actions": [
+          {
+            "card": "d_river",
+            "to": "d_s9"
+          }
+        ]
+      },
+      "expected": {
+        "error": "unknown_slot"
+      }
+    },
+    {
+      "id": "arrange-board-036",
+      "description": "`fixed` trỏ tới ô không có trong `slots` → `unknown_slot`. Bất biến \"`fixed` là tập con của `slots`\" được kiểm cả ở `check-vectors` lẫn ở chính engine, vì gói cũ có thể đổi khoá ô mà quên sửa danh sách ô mốc.",
+      "status": "confirmed",
+      "rules": {
+        "arrange_mode": "check_all"
+      },
+      "input": {
+        "block": {
+          "layout": "row",
+          "slots": [
+            {
+              "key": "m_s1",
+              "answer": "m_spring"
+            },
+            {
+              "key": "m_s2",
+              "answer": "m_river"
+            },
+            {
+              "key": "m_s3",
+              "answer": "m_sea"
+            }
+          ],
+          "cards": [
+            {
+              "key": "m_spring"
+            },
+            {
+              "key": "m_river"
+            },
+            {
+              "key": "m_sea"
+            }
+          ],
+          "fixed": [
+            "m_s9",
+            "m_s3"
+          ],
+          "arrows": [
+            {
+              "from": "m_s1",
+              "to": "m_s2"
+            },
+            {
+              "from": "m_s2",
+              "to": "m_s3"
+            }
+          ]
+        },
+        "placed": {},
+        "actions": []
+      },
+      "expected": {
+        "error": "unknown_slot"
+      }
+    },
+    {
+      "id": "arrange-board-037",
+      "description": "Một thẻ nằm ở hai ô trong trạng thái khởi đầu → `invalid_placed`. Mỗi thẻ chỉ có một bản trên bảng, nên trạng thái này không khôi phục được, phải báo lỗi chứ không chọn bừa một ô.",
+      "status": "confirmed",
+      "rules": {
+        "arrange_mode": "check_all"
+      },
+      "input": {
+        "block": {
+          "layout": "row",
+          "slots": [
+            {
+              "key": "d_s1",
+              "answer": "d_spring"
+            },
+            {
+              "key": "d_s2",
+              "answer": "d_stream"
+            },
+            {
+              "key": "d_s3",
+              "answer": "d_river"
+            },
+            {
+              "key": "d_s4",
+              "answer": "d_sea"
+            }
+          ],
+          "cards": [
+            {
+              "key": "d_spring"
+            },
+            {
+              "key": "d_stream"
+            },
+            {
+              "key": "d_river"
+            },
+            {
+              "key": "d_sea"
+            }
+          ],
+          "fixed": [],
+          "arrows": [
+            {
+              "from": "d_s1",
+              "to": "d_s2"
+            },
+            {
+              "from": "d_s2",
+              "to": "d_s3"
+            },
+            {
+              "from": "d_s3",
+              "to": "d_s4"
+            }
+          ]
+        },
+        "placed": {
+          "d_s1": "d_river",
+          "d_s2": "d_river"
+        },
+        "actions": []
+      },
+      "expected": {
+        "error": "invalid_placed"
+      }
+    }
+  ]
+}

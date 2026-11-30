@@ -19,6 +19,8 @@ const FORMATS = {
   fill_blank_bank: { sentence: s("We need {1} and {2}.", "Ta cần {1} và {2}."), bank: [{ key: "air", label: s("air") }, { key: "water", label: s("water") }], answers: ["air", "water"] },
   order_sequence: { items: [{ key: "a", label: s("a") }, { key: "b", label: s("b") }, { key: "c", label: s("c") }], answer: ["c", "a", "b"] },
   picture_bar_chart: { chart: { unit: s("children"), bars: [{ key: "bar_x", label: s("x"), value: 0 }, { key: "bar_y", label: s("y"), value: 4.5 }] }, options: [option("x", false), option("y", true)] },
+  // SK-080: minimal arrange_board (no picture, no feedback: content-cli asks for them per age group).
+  arrange_board: { layout: "row", slots: [{ key: "s1", answer: "c_egg" }, { key: "s2", answer: "c_chick" }, { key: "s3", answer: "c_hen" }], cards: [{ key: "c_egg", label: s("egg") }, { key: "c_chick", label: s("chick") }, { key: "c_hen", label: s("hen") }] },
 };
 
 const withQuiz0 = (item) => {
@@ -96,7 +98,7 @@ test("block types: sentence_card in learn is valid; wrong section or shape is re
   assert.deepEqual(check([lesson]).errors, []);
 
   const cases = [
-    [(l) => l.learn.push({ ...structuredClone(l.play), id: uuid(201), key: "tray2" }), "/learn/2/type"],
+    [(l) => l.learn.push({ id: uuid(201), key: "tray2", type: "build_tray", version: 1 }), "/learn/2/type"], // SK-078: no longer a block type
     [(l) => (l.play = { ...structuredClone(l.learn[0]) }), "/play/type"],
     [(l) => (l.learn[0].groups = l.learn[0].groups.slice(0, 1)), "/learn/0/groups"],
     [(l) => (l.learn[0].groups[0].color = "#8A5E3B"), "/learn/0/groups/0/color"],
@@ -104,9 +106,6 @@ test("block types: sentence_card in learn is valid; wrong section or shape is re
     [(l) => (l.learn[0].version = 0), "/learn/0/version"],
     [(l) => (l.learn.push({ ...card, min_app_version: "1.2" })), "/learn/2/min_app_version"],
     [(l) => (l.learn[0].data = {}), "/learn/0/data"],
-    [(l) => (l.play.groups[0].role = "must"), "/play/groups/0/role"],
-    [(l) => (l.play.messages.missing.Carb = s("x")), "/play/messages/missing/Carb"],
-    [(l) => (l.play.messages.missing = {}), "/play/messages/missing"],
     [(l) => (l.learn = []), "/learn"],
     [(l) => (l.warmup = [...l.warmup, ...l.warmup.slice(0, 2)]), "/warmup"],
     [(l) => (l.stage = "intro"), "/stage"],
@@ -144,7 +143,8 @@ test("topic fields: level, difficulty, strand, flags", () => {
   assert.equal(check([{ file: "t.json", data: minimal }], { alone: true }).ok, true, "optional topic fields may be left out");
 });
 
-// SK-071: sort_into_groups in lesson.play (Explorer). 2–3 baskets, 4–6 cards, no capacity, no role.
+// SK-071: sort_into_groups in lesson.play (Explorer). 2–3 baskets, no capacity, no role. Cards 4–8 since
+// SK-079 (Discoverer); Explorer stays 4–6 through content-cli (rules.json sort_item_count, sort_count).
 const withSort = (mutate = () => {}) => {
   const lesson = validLesson();
   lesson.play = sortBlock();
@@ -161,6 +161,10 @@ test("sort_into_groups (SK-071): minimal block is valid in play, also without im
   assert.deepEqual(check([bare]).errors, []);
   const six = withSort((b) => b.items.push({ key: "sort_horse", label: s("Horse"), group: "sort_walk" }, { key: "sort_duck", label: s("Duck"), group: "sort_swim" }));
   assert.deepEqual(check([six]).errors, []);
+  // SK-079: up to 8 cards (Discoverer).
+  const eight = withSort((b) => b.items.push(...["horse", "duck", "goat", "swan"].map((name, i) => ({ key: `sort_${name}`, label: s(name), group: i % 2 === 0 ? "sort_walk" : "sort_swim" }))));
+  assert.equal(eight.play.items.length, 8);
+  assert.deepEqual(check([eight]).errors, []);
   const two = withSort((b) => {
     b.groups.splice(2, 1);
     b.items[3].group = "sort_fly";
@@ -168,12 +172,12 @@ test("sort_into_groups (SK-071): minimal block is valid in play, also without im
   assert.deepEqual(check([two]).errors, []);
 });
 
-test("sort_into_groups (SK-071): 1 or 4 baskets, 3 or 7 cards, tray-only fields, missing done are rejected by both engines", () => {
+test("sort_into_groups (SK-071, SK-079): 1 or 4 baskets, 3 or 9 cards, tray-only fields, missing done are rejected by both engines", () => {
   const cases = [
     [(b) => b.groups.splice(1), "/play/groups"],
     [(b) => b.groups.push({ key: "sort_crawl", label: s("Crawls"), color: "nau_dat" }), "/play/groups"],
     [(b) => b.items.splice(3), "/play/items"],
-    [(b) => b.items.push(...[1, 2, 3].map((n) => ({ key: `sort_x${n}`, label: s("x"), group: "sort_walk" }))), "/play/items"],
+    [(b) => b.items.push(...[1, 2, 3, 4, 5].map((n) => ({ key: `sort_x${n}`, label: s("x"), group: "sort_walk" }))), "/play/items"], // 9 cards (SK-079: max 8)
     [(b) => (b.capacity = 3), "/play/capacity"],
     [(b) => (b.success_when = "fill_no_limit"), "/play/success_when"],
     [(b) => (b.groups[0].role = "required"), "/play/groups/0/role"],
@@ -189,4 +193,102 @@ test("sort_into_groups (SK-071): 1 or 4 baskets, 3 or 7 cards, tray-only fields,
   const inLearn = validLesson();
   inLearn.learn.push(sortBlock());
   expectRejected(inLearn, "/learn/2/type");
+});
+
+// SK-080: arrange_board, Chơi block and quiz item. Layout row, cycle, axis, stack (wave 1). Cross
+// checks (refs.mjs) carry the code at the start of the message: cycle_needs_fixed, arrange_*.
+const arrangeBlock = () => ({
+  id: uuid(400), key: "arrange", type: "arrange_board", version: 1,
+  prompt: s("Put the life cycle in order."),
+  layout: "cycle",
+  slots: [{ key: "ab_s1", answer: "ab_egg" }, { key: "ab_s2", answer: "ab_tadpole" }, { key: "ab_s3", answer: "ab_froglet" }, { key: "ab_s4", answer: "ab_frog" }],
+  cards: [
+    { key: "ab_egg", label: s("Eggs"), image: { alt: s("Frog eggs") } },
+    { key: "ab_tadpole", label: s("Tadpole"), image: { alt: s("A tadpole") }, feedback: s("Look at the tail.") },
+    { key: "ab_froglet", label: s("Froglet"), image: { alt: s("A froglet") }, feedback: s("It has legs now.") },
+    { key: "ab_frog", label: s("Frog"), image: { alt: s("A frog") }, feedback: s("Which one is grown up?") },
+  ],
+  fixed: ["ab_s1"],
+  arrows: [{ from: "ab_s4", to: "ab_s1", label: s("lays eggs") }],
+  background_image: { alt: s("A pond"), brief: "Ao giấy cắt" },
+  messages: { start: s("Tap a picture."), done: s("Well done!") },
+});
+const withArrange = (mutate = () => {}) => {
+  const lesson = validLesson();
+  lesson.play = arrangeBlock();
+  mutate(lesson.play);
+  return lesson;
+};
+const refsPointers = (lesson) => check([lesson]).errors.map((error) => error.pointer);
+const refsMessages = (lesson) => check([lesson]).errors.map((error) => error.message);
+
+test("arrange_board (SK-080): cycle with a fixed slot, labelled arrow last -> first and a background is valid; every wave-1 layout passes", () => {
+  assert.deepEqual(check([withArrange()]).errors, []);
+  const stack = withArrange((b) => ((b.layout = "stack"), delete b.arrows, (b.slots[0].label = s("Surface"))));
+  assert.deepEqual(check([stack]).errors, []);
+  const row = withArrange((b) => ((b.layout = "row"), delete b.background_image, delete b.fixed, (b.arrows = [{ from: "ab_s1", to: "ab_s2", label: s("hatches") }])));
+  assert.deepEqual(check([row]).errors, []);
+  const axis = withArrange((b) => ((b.layout = "axis"), delete b.arrows, delete b.background_image, (b.axis = { ends: { low: s("small"), high: s("big") }, ticks: [{ slot: "ab_s2", label: s("1 cm") }] })));
+  assert.deepEqual(check([axis]).errors, []);
+});
+
+test("arrange_board (SK-080): shape mistakes are rejected by both engines", () => {
+  const cases = [
+    [(b) => (b.layout = "tree"), "/play/layout"],
+    [(b) => (b.layout = "groups"), "/play/layout"],
+    [(b) => (b.slots = b.slots.slice(0, 1)), "/play/slots"],
+    [(b) => delete b.slots[0].answer, "/play/slots/0/answer"],
+    [(b) => delete b.cards[1].label, "/play/cards/1/label"],
+    [(b) => (b.cards[1].group = "x"), "/play/cards/1/group"],
+    [(b) => (b.fixed = []), "/play/fixed"],
+    [(b) => (b.fixed = ["ab_s1", "ab_s1"]), "/play/fixed"],
+    [(b) => delete b.arrows[0].label, "/play/arrows/0/label"],
+    [(b) => (b.arrows = []), "/play/arrows"],
+    [(b) => (b.axis = { ticks: [] }), "/play/axis/ends"],
+    [(b) => delete b.messages, "/play/messages"],
+    [(b) => (b.held = null), "/play/held"],
+  ];
+  for (const [mutate, pointer] of cases) expectRejected(withArrange(mutate), pointer);
+  const inLearn = validLesson();
+  inLearn.learn.push(arrangeBlock());
+  expectRejected(inLearn, "/learn/2/type");
+});
+
+test("arrange_board (SK-080): cross checks with their code (cycle_needs_fixed, answer, counts, layout-only fields, arrows next to each other)", () => {
+  const cases = [
+    [(b) => delete b.fixed, "/play/layout", /^cycle_needs_fixed: /],
+    [(b) => (b.slots[1].answer = "ab_toad"), "/play/slots/1/answer", /^arrange_answer_unknown: /],
+    [(b) => (b.slots[1].answer = "ab_egg"), "/play/slots/1/answer", /^arrange_answer_twice: /],
+    [(b) => b.cards.push({ key: "ab_toad", label: s("Toad") }), "/play/cards", /^arrange_card_slot_count: /],
+    [(b) => (b.fixed = ["ab_s9"]), "/play/fixed/0", /^arrange_fixed_unknown: /],
+    [(b) => (b.fixed = ["ab_s1", "ab_s2", "ab_s3", "ab_s4"]), "/play/fixed", /^arrange_all_fixed: /],
+    [(b) => (b.axis = { ends: { low: s("a"), high: s("b") } }), "/play/axis", /^arrange_field_layout: axis/],
+    [(b) => ((b.layout = "stack"), (b.arrows = [{ from: "ab_s1", to: "ab_s2", label: s("x") }])), "/play/arrows", /^arrange_field_layout: arrows/],
+    [(b) => ((b.layout = "axis"), delete b.arrows), "/play/background_image", /^arrange_field_layout: background_image/],
+    [(b) => (b.arrows = [{ from: "ab_s1", to: "ab_s3", label: s("x") }]), "/play/arrows/0", /^arrange_arrow_not_next: /],
+    [(b) => (b.arrows = [{ from: "ab_s1", to: "ab_x", label: s("x") }]), "/play/arrows/0", /^arrange_arrow_unknown: /],
+    [(b) => (b.arrows = [b.arrows[0], structuredClone(b.arrows[0])]), "/play/arrows/1", /^arrange_arrow_twice: /],
+    [(b) => ((b.layout = "row"), delete b.background_image), "/play/arrows/0", /^arrange_arrow_not_next: /], // row: last -> first is not next
+    [(b) => ((b.layout = "axis"), delete b.arrows, delete b.background_image, (b.axis = { ends: { low: s("a"), high: s("b") }, ticks: [{ slot: "ab_x", label: s("1") }] })), "/play/axis/ticks/0/slot", /^arrange_tick_unknown: /],
+  ];
+  for (const [mutate, pointer, message] of cases) {
+    const lesson = withArrange(mutate);
+    assert.deepEqual(refsPointers(lesson), [pointer], JSON.stringify(refsMessages(lesson)));
+    assert.match(refsMessages(lesson)[0], message);
+  }
+  // Same checks on a quiz item.
+  const lesson = validLesson();
+  lesson.quiz[4] = { ...base("arrange_board"), key: "q5", id: uuid(150), layout: "cycle", slots: FORMATS.arrange_board.slots, cards: FORMATS.arrange_board.cards };
+  assert.deepEqual(refsPointers(lesson), ["/quiz/4/layout"]);
+  lesson.quiz[4].fixed = ["s1"];
+  assert.deepEqual(check([lesson]).errors, []);
+});
+
+test("thinking_tool (SK-080): optional, one of 12 values", () => {
+  const lesson = validLesson();
+  lesson.thinking_tool = "feedback_loop";
+  assert.deepEqual(check([lesson]).errors, []);
+  lesson.thinking_tool = "mind_map";
+  expectRejected(lesson, "/thinking_tool");
+  assert.equal(validLesson().schema_version, 1, "schema_version stays 1");
 });

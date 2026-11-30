@@ -160,15 +160,6 @@
     ]
   },
   {
-    "file": "fixtures/invalid/tray-item-unknown-group.json",
-    "description": "món trong build_tray trỏ tới nhóm không có",
-    "stage": "refs",
-    "pointer": "/play/items/0/group",
-    "context": [
-      "fixtures/valid/discoverer/an-uong-lanh-manh/topic.json"
-    ]
-  },
-  {
     "file": "fixtures/invalid/feedback-on-correct-option.json",
     "description": "lựa chọn đúng có feedback (SK-044: chỉ lựa chọn sai có)",
     "stage": "refs",
@@ -205,28 +196,19 @@
     ]
   },
   {
-    "file": "fixtures/invalid/tray-success-when-unknown.json",
-    "description": "build_tray có success_when lạ (SK-072: chỉ all_required_and_no_limit hoặc fill_no_limit)",
+    "file": "fixtures/invalid/play-build-tray.json",
+    "description": "Chơi là build_tray (SK-078: khay đã bỏ khỏi schema; gói không còn khay)",
     "stage": "schema",
-    "pointer": "/play/success_when",
+    "pointer": "/play/type",
     "context": [
       "fixtures/valid/discoverer/an-uong-lanh-manh/topic.json"
     ]
   },
   {
-    "file": "fixtures/invalid/tray-required-rule-no-missing.json",
-    "description": "build_tray all_required_and_no_limit thiếu messages.missing (SK-072: vẫn bắt buộc với luật này)",
+    "file": "fixtures/invalid/play-null.json",
+    "description": "play: null (SK-078: bài không có Chơi thì không có khoá play, không dùng null)",
     "stage": "schema",
-    "pointer": "/play/messages/missing",
-    "context": [
-      "fixtures/valid/discoverer/an-uong-lanh-manh/topic.json"
-    ]
-  },
-  {
-    "file": "fixtures/invalid/tray-required-rule-no-full.json",
-    "description": "build_tray all_required_and_no_limit thiếu messages.full (SK-072: vẫn bắt buộc với luật này)",
-    "stage": "schema",
-    "pointer": "/play/messages/full",
+    "pointer": "/play",
     "context": [
       "fixtures/valid/discoverer/an-uong-lanh-manh/topic.json"
     ]
@@ -259,8 +241,8 @@
     ]
   },
   {
-    "file": "fixtures/invalid/sort-seven-cards.json",
-    "description": "sort_into_groups có 7 thẻ (SK-071: 4–6 thẻ)",
+    "file": "fixtures/invalid/sort-nine-cards.json",
+    "description": "sort_into_groups có 9 thẻ (SK-079: 4–8 thẻ; Explorer 4–6 do content-cli kiểm, sort_count)",
     "stage": "schema",
     "pointer": "/play/items",
     "context": [
@@ -281,6 +263,42 @@
     "description": "sort_into_groups thiếu messages.done",
     "stage": "schema",
     "pointer": "/play/messages/done",
+    "context": [
+      "fixtures/valid/discoverer/an-uong-lanh-manh/topic.json"
+    ]
+  },
+  {
+    "file": "fixtures/invalid/arrange-cycle-no-fixed.json",
+    "description": "arrange_board layout cycle không có ô mốc (SK-080 quyết định 7: lỗi cycle_needs_fixed)",
+    "stage": "refs",
+    "pointer": "/play/layout",
+    "context": [
+      "fixtures/valid/discoverer/an-uong-lanh-manh/topic.json"
+    ]
+  },
+  {
+    "file": "fixtures/invalid/arrange-answer-unknown.json",
+    "description": "ô arrange_board có answer trỏ thẻ không có (SK-080)",
+    "stage": "refs",
+    "pointer": "/play/slots/0/answer",
+    "context": [
+      "fixtures/valid/discoverer/an-uong-lanh-manh/topic.json"
+    ]
+  },
+  {
+    "file": "fixtures/invalid/arrange-layout-tree.json",
+    "description": "arrange_board layout tree (SK-080: đợt 1 chỉ row, cycle, axis, stack)",
+    "stage": "schema",
+    "pointer": "/play/layout",
+    "context": [
+      "fixtures/valid/discoverer/an-uong-lanh-manh/topic.json"
+    ]
+  },
+  {
+    "file": "fixtures/invalid/arrange-axis-on-row.json",
+    "description": "câu arrange_board layout row có axis (SK-080: axis chỉ dùng với layout axis)",
+    "stage": "refs",
+    "pointer": "/quiz/4/axis",
     "context": [
       "fixtures/valid/discoverer/an-uong-lanh-manh/topic.json"
     ]

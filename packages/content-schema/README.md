@@ -45,12 +45,12 @@ import { validateSyllabus } from "@science-kids/content-schema/syllabus";   // c
 2. **Schema**: Ajv trên `schema/` và zod trên `src/`. Thông báo in ra lấy từ Ajv. Nếu một bên nhận, một bên từ chối thì thêm lỗi `parity`.
 3. **Kiểm chéo** (`scripts/lib/refs.mjs`). Bước này chỉ chạy trên file đã qua bước 2, vì JSON Schema không diễn đạt được các luật này:
    - Mọi `id` (UUID) duy nhất trên mọi file được đưa vào.
-   - `key` duy nhất trong cả bài, kể cả key con (`options`, `groups`, `items`, `bank`, `bars`), theo quy ước `q5_egg`, `tray_egg` của `content/TEMPLATE.md`. Trong topic: key của `misconceptions`.
+   - `key` duy nhất trong cả bài, kể cả key con (`options`, `groups`, `items`, `bank`, `bars`), theo quy ước `q5_egg` của `content/TEMPLATE.md`. Trong topic: key của `misconceptions`.
    - `lesson.topic_id` trỏ tới một topic trong các file được đưa vào. `misconception_id` có trong `misconceptions` của topic đó.
    - `word_list.term_keys` có trong `vocab`. `fill_blank_bank.answers` có trong `bank`. `order_sequence.answer` là hoán vị của `items`. `picture_bar_chart`: `options[i]` đi với `chart.bars[i]` (cùng số, cùng `label`, lựa chọn không có hình, có cột > 0). `build_tray.items[].group` có trong `groups`. `sort_into_groups` (SK-071): `items[].group` có trong `groups`, mỗi giỏ có ít nhất một thẻ.
    - `feedback` (SK-044) chỉ ở lựa chọn sai: không ở option `correct: true`, không ở thẻ `bank` có trong `answers`; `true_false` chỉ có `feedback_true` khi `answer: false` và `feedback_false` khi `answer: true`.
    - `fill_blank_bank`: ô trống trong `sentence.en` đánh số `{1}…{n}`, mỗi số một lần, và `answers` có đúng `n` phần tử. Ô trống trong `vi` là tuỳ chọn, nhưng không được vượt quá `n`.
-   - `build_tray`: có ít nhất 1 nhóm `required`. `messages.missing` (nếu có) chỉ chứa nhóm `required`. Với `success_when: all_required_and_no_limit`: mỗi nhóm `required` có một lời nhắc trong `messages.missing`, và `capacity` không nhỏ hơn số nhóm `required`. Với `fill_no_limit` (SK-072) hai luật sau không áp.
+   - `build_tray`: bỏ khỏi schema từ SK-078 (28/11), không còn luật kiểm chéo.
    - File tên `topic.json` có `slug` trùng tên thư mục. Topic không là điều kiện của chính nó. `recall_from.lesson_id` không trỏ vào chính bài đó.
    - Chưa kiểm ở v1 (cần cả kho nội dung): `prerequisite_topic_ids` và `recall_from.lesson_id` có trỏ tới file có thật không.
 
@@ -109,7 +109,8 @@ Luật theo nhóm tuổi (format được dùng, số lựa chọn, hình bắt 
 | `sensitive?`, `archived?`, `ai_draft?` | boolean `= false` |
 | `warmup` | QuizItem[0..3], mỗi câu **bắt buộc** có `recall_from` |
 | `learn` | LearnBlock[1..] |
-| `play` | PlayBlock (đúng 1) |
+| `play?` | PlayBlock (0 hoặc 1). SK-078: tuỳ chọn; bài không có Chơi thì **không có khoá** `play` (không dùng `null`, `null` bị từ chối) |
+| `legacy_tray_images?` | Chỉ lúc soạn (SK-078, T1): mảng khoá hình (khoá file chọn ảnh, vd `tray.tray_sea`, không rỗng, không trùng) của khay `build_tray` mà `content-cli import` đã bỏ. Để đường JSON (validate trên `.build/json`, `tts`, `build`) biết ảnh của khay cũ như đường markdown. `build` xoá khoá này khỏi gói: app không bao giờ thấy |
 | `quiz` | QuizItem[], đúng 6, **không** câu nào có `recall_from` |
 | `vocab` | VocabTerm[4..8] |
 | `reward` | `{ collectible?: Collectible }` |
@@ -121,8 +122,8 @@ Luật theo nhóm tuổi (format được dùng, số lựa chọn, hình bắt 
 | `explore_groups` | learn | `prompt`, `groups[2..6]: { key, label, color: ColorToken, sentence, image?, examples: Spoken[1..4], fact?: Spoken }`, `complete_when: "all_seen"`. `fact` (SK-070): câu "Bé có biết?" của Explorer, tuỳ chọn; gói cũ không có vẫn hợp lệ |
 | `sentence_card` | learn | `text`, `image?` |
 | `word_list` | learn | `title?`, `term_keys: Key[1..]` (không trùng) |
-| `build_tray` | play | `prompt`, `capacity` (≥ 1), `groups[1..]: { key, label, color, role: required · limit · neutral }`, `items[1..]: { key, label, group: Key, image? }`, `messages: { start, full?, balanced, has_limited, missing?: { <key nhóm>: Spoken } }`, `success_when: "all_required_and_no_limit" | "fill_no_limit"` (SK-072). `full` và `missing` bắt buộc khi `all_required_and_no_limit` (`allOf`/`if`/`then` trong JSON Schema, `superRefine` trong zod), không bắt buộc khi `fill_no_limit`. Món nhóm `limit` bị từ chối, không lên mâm (luật ở `test-vectors/build-tray.json`) |
-| `sort_into_groups` | play | SK-071, Chơi Explorer: `prompt`, `groups[2..3]: { key, label, color, image? }` (giỏ), `items[4..6]: { key, label, group: Key, image?, feedback? }` (thẻ), `messages: { start, done }`. Không có `capacity`, `role`, `success_when`. Thẻ sai không vào giỏ, thẻ đã vào giỏ không bỏ ra (luật ở `test-vectors/sort-into-groups.json`). `image` của giỏ và thẻ, `feedback` của thẻ tuỳ chọn ở schema; `content-cli validate` bắt buộc (`sort_image_required`, `sort_feedback_required`) |
+| ~~`build_tray`~~ | ~~play~~ | Bỏ từ SK-078 (28/11): gói không còn khay, schema từ chối `type: build_tray`. Markdown vẫn giữ block `### tray` làm nguyên liệu; `content-cli` đọc qua, không xuất, cảnh báo `play_legacy_tray`. App gặp `play.type` lạ (gói cũ) thì bỏ bước Chơi |
+| `sort_into_groups` | play | SK-071, Chơi Explorer, Discoverer từ SK-079: `prompt`, `groups[2..3]: { key, label, color, image? }` (giỏ), `items[4..8]: { key, label, group: Key, image?, feedback? }` (thẻ; 4–8 từ SK-079 mục B, nới nên `schema_version` giữ 1; Explorer 4–6 do `content-cli` kiểm, mã `sort_count`), `messages: { start, done }`. Không có `capacity`, `role`, `success_when`. Thẻ sai không vào giỏ, thẻ đã vào giỏ không bỏ ra (luật ở `test-vectors/sort-into-groups.json`). `image` của giỏ và thẻ, `feedback` của thẻ tuỳ chọn ở schema; `content-cli validate` bắt buộc (`sort_image_required`, `sort_feedback_required`) |
 
 **QuizItem** (`quiz-item.schema.json`). Trường chung: `id`, `key`, `format`, `version` (≥ 1), `dok` (1–3), `prompt`, `instruction?`, `image?`, `hint`, `explanation_correct`, `explanation_wrong`, `misconception_id?`, `p_correct?` (0–1), `recall_from?`. Trong đó `recall_from` là `{ kind: "prior_knowledge", note: Text }` hoặc `{ kind: "lesson", lesson_id: Uuid }`.
 
@@ -174,7 +175,8 @@ src/                    zod + kiểu TS, mỗi file khớp một file schema
 scripts/validate.mjs    CLI
 scripts/lib/            ajv.mjs · zod.mjs · refs.mjs · core.mjs · pointer.mjs · syllabus.mjs
 scripts/make-invalid-fixtures.mjs   sinh fixtures/invalid/ + test/invalid-fixtures.json, fixtures/variants/ + test/variant-fixtures.json
-fixtures/valid/         bài mẫu Discoverer "Ăn uống lành mạnh", bài 1: chép tay 1:1 từ content/discoverer/an-uong-lanh-manh/ (_topic.md, 01-….md)
+scripts/legacy-build-tray.json      khay cũ của bài mẫu (SK-078): nguồn của biến thể giỏ và fixture sai play-build-tray
+fixtures/valid/         bài mẫu Discoverer "Ăn uống lành mạnh", bài 1: chép tay 1:1 từ content/discoverer/an-uong-lanh-manh/ (_topic.md, 01-….md). SK-078: bài không có khoá `play` (khay bị bỏ), cũng là fixture "bài không có Chơi"
 fixtures/invalid/       mỗi file sai đúng một lỗi (sinh bằng script, đừng sửa tay)
 fixtures/variants/      bài mẫu thêm đúng một trường tuỳ chọn, vẫn hợp lệ (sinh bằng script; SK-070: explore-group-fact.json có groups[0].fact kèm audio). Không nằm trong fixtures/valid vì app iOS đóng gói nguyên thư mục đó. SK-071: play-sort-into-groups.json là bài Explorer (topic_id trỏ fixtures/variants/explorer/an-uong-lanh-manh/topic.json, bản chép chủ đề mẫu với age_group explorer), qua `content-cli validate` 0 lỗi
 test/                   node:test: fixture, parity, hợp đồng trường, require-assets, kiểm chéo, CLI
@@ -205,3 +207,5 @@ Ví dụ thêm `hotspot_image` (Explorer Học):
 Thêm một `format` quiz cũng theo các bước trên, sửa ở `quiz-item.schema.json` / `src/quiz-item.ts` (`QuizBase`, `QuizItem`).
 
 Đổi kiểu phá vỡ (đổi tên, bỏ trường, thêm trường bắt buộc) thì tăng `schema_version` và báo SK-002 (khung markdown) và SK-003 (test vector).
+
+Nới (trường bắt buộc thành tuỳ chọn, bỏ một giá trị union mà app cũ đã có đường bỏ qua) giữ `schema_version`. Nếu app cũ không đọc được gói mới (ví dụ SK-078: `play` thành tuỳ chọn, app cũ coi là bắt buộc) thì nâng `min_app_version` của chủ đề khi `build` (`--min-app-version`) lên bản app đầu tiên đọc được.

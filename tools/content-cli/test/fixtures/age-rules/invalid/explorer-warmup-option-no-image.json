@@ -137,55 +137,126 @@
   "play": {
     "id": "00000000-0000-4000-8000-000000000112",
     "key": "tray",
-    "type": "build_tray",
+    "type": "sort_into_groups",
     "version": 1,
     "prompt": {
-      "en": "Pick an animal.",
-      "vi": "Chọn một con vật."
+      "en": "Put each animal in its basket.",
+      "vi": "Xếp mỗi con vào đúng giỏ."
     },
-    "capacity": 1,
     "groups": [
       {
-        "key": "tray_animal",
+        "key": "sort_fly",
         "label": {
-          "en": "Animal",
-          "vi": "Con vật"
+          "en": "Flies",
+          "vi": "Biết bay"
         },
-        "color": "do_son",
-        "role": "required"
+        "color": "vang_hoe",
+        "image": {
+          "alt": {
+            "en": "A pigeon",
+            "vi": "Chim bồ câu"
+          }
+        }
+      },
+      {
+        "key": "sort_swim",
+        "label": {
+          "en": "Swims",
+          "vi": "Biết bơi"
+        },
+        "color": "cham",
+        "image": {
+          "alt": {
+            "en": "A carp",
+            "vi": "Cá chép"
+          }
+        }
       }
     ],
     "items": [
       {
-        "key": "tray_hen",
+        "key": "sort_bird",
         "label": {
-          "en": "hen",
-          "vi": "gà mái"
+          "en": "bird",
+          "vi": "con chim"
         },
-        "group": "tray_animal",
+        "group": "sort_fly",
         "image": {
           "alt": {
-            "en": "A hen",
-            "vi": "Gà mái"
+            "en": "A sparrow",
+            "vi": "Chim sẻ"
           }
+        },
+        "feedback": {
+          "en": "Does it have wings?",
+          "vi": "Nó có cánh không?"
+        }
+      },
+      {
+        "key": "sort_bat",
+        "label": {
+          "en": "bat",
+          "vi": "con dơi"
+        },
+        "group": "sort_fly",
+        "image": {
+          "alt": {
+            "en": "A bat",
+            "vi": "Con dơi"
+          }
+        },
+        "feedback": {
+          "en": "Look at its wings.",
+          "vi": "Nhìn cánh của nó nhé."
+        }
+      },
+      {
+        "key": "sort_fish",
+        "label": {
+          "en": "fish",
+          "vi": "con cá"
+        },
+        "group": "sort_swim",
+        "image": {
+          "alt": {
+            "en": "A goldfish",
+            "vi": "Cá vàng"
+          }
+        },
+        "feedback": {
+          "en": "Where does it live?",
+          "vi": "Nó sống ở đâu?"
+        }
+      },
+      {
+        "key": "sort_duck",
+        "label": {
+          "en": "duck",
+          "vi": "con vịt"
+        },
+        "group": "sort_swim",
+        "image": {
+          "alt": {
+            "en": "A duck",
+            "vi": "Con vịt"
+          }
+        },
+        "feedback": {
+          "en": "Look at its feet.",
+          "vi": "Nhìn chân của nó nhé."
         }
       }
     ],
     "messages": {
       "start": {
-        "en": "Pick one.",
-        "vi": "Chọn một nhé."
+        "en": "Tap an animal.",
+        "vi": "Chạm một con vật."
       },
-      "balanced": {
+      "done": {
         "en": "Well done.",
         "vi": "Giỏi lắm."
-      },
-      "has_limited": {
-        "en": "Try again.",
-        "vi": "Thử lại nhé."
       }
-    },
-    "success_when": "fill_no_limit"
+    }
   },
   "quiz": [
     {

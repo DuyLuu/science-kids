@@ -39,7 +39,7 @@ import {
   type ResolvedComposed,
   type ResolvedOwn,
 } from "../src/images/selection.ts";
-import { briefKeywords, composedPartSearches, composedReuses, crossReuse, imageKeyOf, imageRefs, isComposedBrief, isOwnBrief, isReuseBrief, parseReuse, reuseTarget } from "../src/images/slots.ts";
+import { briefKeywords, composedPartSearches, composedReuses, crossReuse, imageKeyOf, imageRefs, isComposedBrief, isOwnBrief, isReuseBrief, legacyPlayRefs, legacyTrayKeyRefs, parseReuse, reuseTarget } from "../src/images/slots.ts";
 import { COMMONS_SMALL_THUMB_WIDTH, commonsDownloadUrl, commonsFileInfoUrl, commonsWidthForCrop, commonsSearchUrl, commonsSmallThumbWidthFor, openverseCategory, openverseDetailUrl, openverseSearchUrl, parseCommonsSearch, parseOpenverseSearch, type Candidate } from "../src/images/sources.ts";
 import { DEFAULT_RULES_FILE } from "../src/paths.ts";
 import { checkAgeRules, type AgeDoc, type Issue } from "../src/validate/age-rules.ts";
@@ -49,6 +49,13 @@ const FIXTURES = path.join(CLI_ROOT, "test", "fixtures", "images");
 const COMMONS_SEARCH = JSON.parse(readFileSync(path.join(FIXTURES, "commons-search.json"), "utf8"));
 const OPENVERSE_SEARCH = JSON.parse(readFileSync(path.join(FIXTURES, "openverse-search.json"), "utf8"));
 const MD_FIXTURE = path.join(CLI_ROOT, "test", "fixtures", "markdown", "valid");
+/**
+ * SK-078: lesson 1 has no Chơi any more. Image-key tests use the content-schema variant whose Chơi is
+ * sort_into_groups (same `### tray` block key and tray_* item keys); validate tests give lesson 1 its
+ * former tray as AgeDoc.legacyPlay, as markdown validate does.
+ */
+const SORT_LESSON_FILE = path.resolve(CLI_ROOT, "../../packages/content-schema/fixtures/variants/play-sort-into-groups.json");
+const LEGACY_TRAY = JSON.parse(readFileSync(path.resolve(CLI_ROOT, "../../packages/content-schema/scripts/legacy-build-tray.json"), "utf8"));
 const noSleep = async () => {};
 
 // ---------- fake HTTP ----------
@@ -105,7 +112,7 @@ async function quiet<T>(run: () => Promise<T>): Promise<{ result: T; out: string
 
 describe("khoá hình và từ khoá trong brief", () => {
   test("khoá = chuỗi key từ gốc tới hình; learn, vocab, reward có tiền tố; không trùng trong bài", () => {
-    const lesson = readJson(LESSON_FILE);
+    const lesson = readJson(SORT_LESSON_FILE);
     const refs = imageRefs("lesson", lesson);
     const byPointer = Object.fromEntries(refs.map((ref) => [ref.pointer, ref.key]));
     assert.equal(byPointer["/warmup/1/image"], "w2");
@@ -123,6 +130,12 @@ describe("khoá hình và từ khoá trong brief", () => {
     const doc = { quiz: [{ key: "q2", bank: [{ key: "q2_air", image: {} }], chart: { bars: [{ key: "bar_a", image: {} }] } }], extra: [{ image: {} }] };
     assert.deepEqual(imageKeyOf(doc, "/quiz/0/bank/0/image"), { key: "q2.q2_air", owner: "q2_air" });
     assert.deepEqual(imageKeyOf(doc, "/quiz/0/chart/bars/0/image"), { key: "q2.bar_a", owner: "bar_a" });
+    // SK-080: an Image field not named "image" adds its name (never the key of the question picture).
+    const board = { quiz: [{ key: "q5", image: {}, background_image: {}, cards: [{ key: "q5_sea", image: {} }] }], play: { key: "arrange", background_image: {} } };
+    assert.deepEqual(imageKeyOf(board, "/quiz/0/image"), { key: "q5", owner: "q5" });
+    assert.deepEqual(imageKeyOf(board, "/quiz/0/background_image"), { key: "q5.background_image", owner: "q5" });
+    assert.deepEqual(imageKeyOf(board, "/quiz/0/cards/0/image"), { key: "q5.q5_sea", owner: "q5_sea" });
+    assert.deepEqual(imageKeyOf(board, "/play/background_image"), { key: "arrange.background_image", owner: "arrange" });
     assert.deepEqual(imageKeyOf(doc, "/extra/0/image"), { key: "extra.0", owner: undefined });
   });
 
@@ -144,7 +157,7 @@ describe("khoá hình và từ khoá trong brief", () => {
   });
 
   test("brief dùng lại theo TEMPLATE: `<key>`, `<key>` ở bài `<chủ đề>/<bài>`, `<bài>/<key>`, ở bài một; bỏ phần từ khoá chép theo", () => {
-    const refs = imageRefs("lesson", readJson(LESSON_FILE));
+    const refs = imageRefs("lesson", readJson(SORT_LESSON_FILE));
     const here = { topic: "an-uong-lanh-manh", slug: "thuc-an-cho-ta-nhung-gi", order: 1 };
     assert.deepEqual(parseReuse("Dùng lại hình `tray_rice`. Từ khoá tìm ảnh (EN): bowl of rice `q9`"), { tokens: ["tray_rice"] });
     assert.equal(reuseTarget("Dùng lại hình `tray_rice`.", refs, "q1.q1_rice", here), "tray.tray_rice");
@@ -163,7 +176,7 @@ describe("khoá hình và từ khoá trong brief", () => {
   });
 
   test("brief dùng lại kiểu cũ: tìm key được nêu (ưu tiên token có _), bỏ qua chính nó", () => {
-    const refs = imageRefs("lesson", readJson(LESSON_FILE));
+    const refs = imageRefs("lesson", readJson(SORT_LESSON_FILE));
     assert.equal(isReuseBrief("Dùng lại hình bát cơm của món tray_rice"), true);
     assert.equal(isReuseBrief("Dùng lại hình `tray_rice`.".normalize("NFD")), true);
     assert.equal(isReuseBrief("[ảnh] Dùng lại hình kẹo"), true);
@@ -215,7 +228,7 @@ describe("khoá hình và từ khoá trong brief", () => {
   });
 
   test("brief ghép: hình dùng lại là key trong backtick của bài này, `<bài>/<key>`, `<chủ đề>/<bài>/<key>`, `<key>` ở bài `<chủ đề>/<bài>`", () => {
-    const refs = imageRefs("lesson", readJson(LESSON_FILE));
+    const refs = imageRefs("lesson", readJson(SORT_LESSON_FILE));
     const here = { topic: "an-uong-lanh-manh", slug: "thuc-an-cho-ta-nhung-gi", order: 1 };
     const brief =
       "[sơ đồ ghép ảnh] Bát cơm (dùng lại hình `tray_rice`) cạnh trứng `tray.tray_egg` và đậu phụ `02-mam-com-can-bang/q4_tofu`; " +
@@ -245,7 +258,7 @@ describe("luật hình của validate (SK-033)", () => {
   const { rules } = loadRules(DEFAULT_RULES_FILE);
   const docs = (): (AgeDoc & { data: any })[] => [
     { display: "topic.json", data: readJson(TOPIC_FILE) },
-    { display: "lesson.json", data: readJson(LESSON_FILE) },
+    { display: "lesson.json", data: readJson(LESSON_FILE), legacyPlay: { type: "build_tray", block: structuredClone(LEGACY_TRAY) } },
   ];
   const run = (input = docs(), withRules = rules!) => checkAgeRules(input, withRules, { minAppVersion: "0.1.0", mode: "validate", rulesDisplay: "rules.json" });
   const of = (issues: Issue[], code: string) => issues.filter((issue) => issue.code === code).map((issue) => issue.pointer);
@@ -253,7 +266,7 @@ describe("luật hình của validate (SK-033)", () => {
   test("rules.json: mọi nhóm có image_expected và image_search_keywords", () => {
     for (const group of ["explorer", "discoverer", "scientist"] as const) {
       const authoring = rules![group]!.authoring as Record<string, unknown>;
-      assert.deepEqual(authoring.image_expected, ["question", "choice_option", "sequence_item", "bank_word", "tray_item"]);
+      assert.deepEqual(authoring.image_expected, ["question", "choice_option", "sequence_item", "bank_word"]); // SK-078: no tray_item
       assert.equal(authoring.image_search_keywords, true);
     }
   });
@@ -269,7 +282,7 @@ describe("luật hình của validate (SK-033)", () => {
         for (const field of ["options", "bank"]) item[field]?.forEach((entry: any, j: number) => !entry.image && expected.push(`/${section}/${i}/${field}/${j}`));
       });
     }
-    lesson.play.items.forEach((item: any, j: number) => !item.image && expected.push(`/play/items/${j}`));
+    // SK-078: the tray (and its tray_item slot) is gone: nothing under /play.
     assert.ok(expected.length > 10);
     assert.deepEqual(of(issues, "image_missing").sort(), expected.sort());
     for (const issue of issues.filter((entry) => entry.code === "image_missing")) assert.equal(issue.severity, "warning");
@@ -282,28 +295,54 @@ describe("luật hình của validate (SK-033)", () => {
   test("image_brief_keywords: brief thiếu từ khoá thì cảnh báo; brief dùng lại có key thì không; dùng lại sai key thì có", () => {
     const input = docs();
     const lesson = input[1]!.data;
-    lesson.play.items[1].image.brief += ". Từ khoá tìm ảnh (EN): banh mi bread roll";
+    lesson.learn[0].groups[0].image.brief += ". Từ khoá tìm ảnh (EN): bowl of rice";
     lesson.quiz[0].options[2].image.brief = "Dùng lại hình kẹo của món tray_candyy";
     delete lesson.vocab[0].image.brief;
     const issues = run(input);
     const pointers = of(issues, "image_brief_keywords");
     const refs = imageRefs("lesson", lesson);
-    assert.ok(!pointers.includes("/play/items/1/image/brief"), "có từ khoá");
-    assert.ok(!pointers.includes("/quiz/0/options/1/image/brief"), "dùng lại tray_rice");
+    assert.ok(!pointers.includes("/learn/0/groups/0/image/brief"), "có từ khoá");
+    assert.ok(!pointers.includes("/quiz/0/options/1/image/brief"), "dùng lại tray_rice (hình của khay cũ, SK-078)");
     assert.ok(pointers.includes("/quiz/0/options/2/image/brief"), "dùng lại key sai");
     assert.ok(pointers.includes("/vocab/0/image"), "không có brief");
-    assert.ok(pointers.includes("/play/items/0/image/brief"));
+    assert.ok(pointers.includes("/learn/0/groups/1/image/brief"));
+    assert.equal(pointers.some((pointer) => pointer.startsWith("/play")), false, "hình của khay cũ không được kiểm (không vào gói)");
     // SK-047 (15/11): q2_air and q2_sunlight reuse pictures of other lessons ("… ở bài `<chủ đề>/<bài>`"): no warning either.
     const here = { topic: "an-uong-lanh-manh", slug: String(lesson.slug), order: Number(lesson.order) };
     assert.ok(!pointers.includes("/quiz/1/bank/1/image/brief"), "dùng lại hình bài khác");
-    const reuseOk = refs.filter((ref) => isReuseBrief(ref.image.brief) && (crossReuse(ref.image.brief, here) !== undefined || reuseTarget(ref.image.brief, refs, ref.key) !== undefined)).length;
+    const targets = [...refs, ...legacyPlayRefs(lesson, input[1]!.legacyPlay!.block)];
+    const reuseOk = refs.filter((ref) => isReuseBrief(ref.image.brief) && (crossReuse(ref.image.brief, here) !== undefined || reuseTarget(ref.image.brief, targets, ref.key) !== undefined)).length;
     assert.equal(pointers.length, refs.length - 1 - reuseOk);
-    assert.match(issues.find((issue) => issue.pointer === "/play/items/0/image/brief")!.message, /brief của hình tray\.tray_rice thiếu "Từ khoá tìm ảnh \(EN\): …"/);
+    assert.match(issues.find((issue) => issue.pointer === "/learn/0/groups/1/image/brief")!.message, /brief của hình learn\.explore\.explore_protein thiếu "Từ khoá tìm ảnh \(EN\): …"/);
+    // T1 (SK-078): JSON input (no legacyPlay) still knows the dropped tray through legacy_tray_images,
+    // written by import: same warnings as markdown. Without both, tray_rice names no picture of the lesson.
+    const json = docs();
+    delete json[1]!.legacyPlay;
+    Object.assign(json[1]!.data, structuredClone(input[1]!.data));
+    assert.ok(json[1]!.data.legacy_tray_images.includes("tray.tray_rice"));
+    assert.deepEqual(of(run(json), "image_brief_keywords"), pointers);
+    delete json[1]!.data.legacy_tray_images;
+    assert.ok(of(run(json), "image_brief_keywords").includes("/quiz/0/options/1/image/brief"));
+  });
+
+  test("SK-078 (T1): đường JSON không có legacyPlay; brief \"Dùng lại hình `tray_x`\" tìm thấy hình qua legacy_tray_images, khoá ngoài danh sách thì vẫn báo", () => {
+    const input = docs();
+    delete input[1]!.legacyPlay;
+    const lesson = input[1]!.data;
+    lesson.legacy_tray_images = ["tray.tray_rice", "tray.tray_bread"];
+    lesson.quiz[0].options[1].image.brief = "Dùng lại hình `tray_bread`.";
+    lesson.quiz[0].options[2].image.brief = "Dùng lại hình `tray_candy`."; // not in the list: the tray of this lesson never had it
+    lesson.vocab[0].image.brief = "[sơ đồ ghép ảnh] Bát cơm cạnh bánh mì, dùng lại hình `tray_rice` và `tray_bread`.";
+    const pointers = of(run(input), "image_brief_keywords");
+    assert.ok(!pointers.includes("/quiz/0/options/1/image/brief"));
+    assert.ok(pointers.includes("/quiz/0/options/2/image/brief"));
+    assert.ok(!pointers.includes("/vocab/0/image/brief"));
+    assert.deepEqual(legacyTrayKeyRefs(lesson).map(({ key, owner }) => ({ key, owner })), [{ key: "tray.tray_rice", owner: "tray_rice" }, { key: "tray.tray_bread", owner: "tray_bread" }]);
   });
 
   test("brief ghép: có từ khoá, có Từ khoá cho …, hay nêu hình dùng lại thì không cảnh báo; không có gì thì một dòng riêng", () => {
     const input = docs();
-    const items = input[1]!.data.play.items;
+    const items = input[1]!.data.vocab; // SK-078: was the tray items; any six pictures do
     items[0].image.brief = "[sơ đồ ghép ảnh] Bát cơm cạnh quả dừa. Từ khoá tìm ảnh (EN): coconut; rice bowl";
     items[1].image.brief = "[sơ đồ ghép ảnh] Dùng lại hình `tray_rice` và `tray_egg`, đặt cạnh nhau, không có chữ";
     items[2].image.brief = "[sơ đồ ghép ảnh] Trứng nứt cạnh Trái Đất. Từ khoá cho hình Trái Đất: globe Atlantic plates.";
@@ -312,29 +351,29 @@ describe("luật hình của validate (SK-033)", () => {
     items[5].image.brief = "[sơ đồ ghép ảnh] Ghép `tray_ricee` với `khong_co`";
     const issues = run(input);
     const pointers = of(issues, "image_brief_keywords");
-    for (const i of [0, 1, 2, 3]) assert.ok(!pointers.includes(`/play/items/${i}/image/brief`), `món ${i}`);
-    assert.ok(pointers.includes("/play/items/4/image/brief"));
-    assert.ok(pointers.includes("/play/items/5/image/brief"), "key gõ sai: không phải hình dùng lại");
-    assert.match(issues.find((issue) => issue.pointer === "/play/items/4/image/brief")!.message, /^brief ghép của hình tray\.\w+ không có "Từ khoá tìm ảnh \(EN\): …" cho ảnh cần tìm và không nêu hình dùng lại nào/);
-    assert.equal(issues.find((issue) => issue.pointer === "/play/items/4/image/brief")!.severity, "warning");
+    for (const i of [0, 1, 2, 3]) assert.ok(!pointers.includes(`/vocab/${i}/image/brief`), `từ ${i}`);
+    assert.ok(pointers.includes("/vocab/4/image/brief"));
+    assert.ok(pointers.includes("/vocab/5/image/brief"), "key gõ sai: không phải hình dùng lại");
+    assert.match(issues.find((issue) => issue.pointer === "/vocab/4/image/brief")!.message, /^brief ghép của hình vocab\.\w+ không có "Từ khoá tìm ảnh \(EN\): …" cho ảnh cần tìm và không nêu hình dùng lại nào/);
+    assert.equal(issues.find((issue) => issue.pointer === "/vocab/4/image/brief")!.severity, "warning");
   });
 
   test("brief hình tự vẽ [hình vẽ]: không cần từ khoá tìm ảnh, không cảnh báo; nhãn vẽ trên brief dùng lại vẫn kiểm như brief dùng lại", () => {
     const input = docs();
-    const items = input[1]!.data.play.items;
+    const items = input[1]!.data.vocab; // SK-078: was the tray items
     items[0].image.brief = "[hình vẽ] Quả địa cầu nhựa trên bàn học, nền trơn, không có chữ";
     items[1].image.brief = "[tự vẽ] Bình nước";
     items[2].image.brief = "[hình vẽ] Dùng lại hình `tray_ricee`.";
     const pointers = of(run(input), "image_brief_keywords");
-    assert.ok(!pointers.includes("/play/items/0/image/brief"));
-    assert.ok(!pointers.includes("/play/items/1/image/brief"));
-    assert.ok(pointers.includes("/play/items/2/image/brief"), "brief dùng lại sai key vẫn bị bắt");
-    assert.ok(pointers.includes("/play/items/3/image/brief"), "brief thường thiếu từ khoá vẫn cảnh báo");
+    assert.ok(!pointers.includes("/vocab/0/image/brief"));
+    assert.ok(!pointers.includes("/vocab/1/image/brief"));
+    assert.ok(pointers.includes("/vocab/2/image/brief"), "brief dùng lại sai key vẫn bị bắt");
+    assert.ok(pointers.includes("/vocab/3/image/brief"), "brief thường thiếu từ khoá vẫn cảnh báo");
   });
 
   test("chỗ có trong image_required là lỗi age_image_required (một dòng mỗi chỗ); không có khoá SK-033 thì không kiểm", () => {
     const strict = structuredClone(rules!);
-    strict.discoverer!.authoring = { ...(strict.discoverer!.authoring as object), image_required: ["bank_word", "tray_item", "question"] };
+    strict.discoverer!.authoring = { ...(strict.discoverer!.authoring as object), image_required: ["bank_word", "question"] };
     const issues = run(docs(), strict);
     const errors = issues.filter((issue) => issue.severity === "error");
     assert.ok(errors.length > 0);
@@ -970,7 +1009,10 @@ describe("images search (API giả)", () => {
     cpSync(MD_FIXTURE, path.join(root, "content"), { recursive: true });
     lessonMd = path.join(root, "content", "discoverer", "an-uong-lanh-manh", "01-thuc-an-cho-ta-nhung-gi.md");
     const text = readFileSync(lessonMd, "utf8");
-    const line = "image.brief: Ổ bánh mì Việt Nam vỏ vàng giòn, chưa kẹp nhân\n";
+    // SK-078: the tray pictures are no longer lesson pictures; vocab.fat stands in for tray_bread (brief with
+    // keywords), learn.explore.explore_carb for tray_rice (no keywords: alt "A bowl of rice"). q1_rice still
+    // reuses the dropped tray's tray_rice (its selection entry stays).
+    const line = "image.brief: Chai dầu ăn và một nắm lạc rang đặt cạnh nhau\n";
     assert.equal(text.split(line).length, 2);
     const tofu = "image.brief: Bìa đậu phụ trắng cắt miếng vuông trên đĩa, vài miếng rán vàng\n";
     assert.equal(text.split(tofu).length, 2);
@@ -983,7 +1025,8 @@ describe("images search (API giả)", () => {
   });
   after(() => rmSync(root, { recursive: true, force: true }));
 
-  const KEYS = ["tray.tray_bread", "tray.tray_rice", "q1.q1_rice", "q5.q5_tofu"];
+  const KEYS = ["vocab.fat", "learn.explore.explore_carb", "q1.q1_rice", "q5.q5_tofu"];
+  const BREAD = 3; // index in candidates.json (document order: learn, quiz, vocab)
   const handler = (url: string) => {
     if (url.startsWith("https://commons.wikimedia.org/w/api.php?")) return jsonResponse(url, COMMONS_SEARCH);
     if (url.startsWith("https://api.openverse.org/v1/images/?")) return jsonResponse(url, OPENVERSE_SEARCH);
@@ -1026,8 +1069,8 @@ describe("images search (API giả)", () => {
     const file = candidatesOf("run1");
     assert.equal(file.selection_file, path.relative(path.resolve(CLI_ROOT, "../.."), path.join(root, "content", "images", "discoverer", "an-uong-lanh-manh", "thuc-an-cho-ta-nhung-gi.json")));
     assert.equal(file.lesson.slug, "thuc-an-cho-ta-nhung-gi");
-    assert.deepEqual(file.images.map((image) => image.key), ["tray.tray_rice", "tray.tray_bread", "q1.q1_rice", "q5.q5_tofu"]);
-    const [rice, bread, reuse, tofu] = file.images;
+    assert.deepEqual(file.images.map((image) => image.key), ["learn.explore.explore_carb", "q1.q1_rice", "q5.q5_tofu", "vocab.fat"]);
+    const [rice, reuse, tofu, bread] = file.images;
     assert.equal(rice!.query_from, "alt");
     assert.deepEqual(rice!.queries, ["A bowl of rice"]);
     assert.match(rice!.notes[0]!, /tìm bằng alt\.en/);
@@ -1046,7 +1089,7 @@ describe("images search (API giả)", () => {
     assert.deepEqual(file.requests, { commons: 3, openverse: 3, cached: 0 });
 
     const html = readFileSync(path.join(root, "run1", "an-uong-lanh-manh", "thuc-an-cho-ta-nhung-gi", "candidates.html"), "utf8");
-    assert.match(html, /<code>tray\.tray_bread<\/code>/);
+    assert.match(html, /<code>vocab\.fat<\/code>/);
     assert.match(html, /River &amp; boat/);
     assert.match(html, /id="copy"/);
     assert.equal(html.match(/<\/script>/g)!.length, 2, "dữ liệu nhúng không đóng thẻ script");
@@ -1077,13 +1120,13 @@ describe("images search (API giả)", () => {
     const { result, out } = await search("run3", full.http, { quotaFile });
     assert.equal(result, 0);
     assert.ok(full.calls.every((url) => !url.includes("openverse")));
-    assert.match(candidatesOf("run3").images[1]!.notes.join(" "), /hết 190 lượt hôm nay/);
+    assert.match(candidatesOf("run3").images[BREAD]!.notes.join(" "), /hết 190 lượt hôm nay/);
     assert.match(out, /Openverse: hết 190 lượt/);
 
     const limited = fakeHttp((url) => (url.includes("openverse") ? jsonResponse(url, { detail: "throttled" }, 429) : handler(url)));
     await search("run4", limited.http);
     assert.equal(limited.calls.filter((url) => url.includes("openverse")).length, 1);
-    assert.equal(candidatesOf("run4").images[1]!.candidates.length, 3, "chỉ còn ứng viên Commons");
+    assert.equal(candidatesOf("run4").images[BREAD]!.candidates.length, 3, "chỉ còn ứng viên Commons");
   });
 
   test("trả lời 5xx: chờ rồi thử lại một lần; --cache-only không gọi mạng", async () => {
@@ -1104,19 +1147,19 @@ describe("images search (API giả)", () => {
     const fresh = fakeHttp(() => undefined);
     await search("run7", fresh.http, { cacheOnly: true });
     assert.deepEqual(fresh.calls, []);
-    assert.match(candidatesOf("run7").images[1]!.notes.join(" "), /chưa có trong cache \(--cache-only\)/);
+    assert.match(candidatesOf("run7").images[BREAD]!.notes.join(" "), /chưa có trong cache \(--cache-only\)/);
   });
 
   test("file chọn ảnh có sẵn: hiện lựa chọn cũ trong candidates.json và HTML", async () => {
     const selectionFile = path.join(root, "content", "images", "discoverer", "an-uong-lanh-manh", "thuc-an-cho-ta-nhung-gi.json");
     mkdirSync(path.dirname(selectionFile), { recursive: true });
-    writeFileSync(selectionFile, JSON.stringify({ images: { "tray.tray_bread": COMMONS_PICK } }));
+    writeFileSync(selectionFile, JSON.stringify({ images: { "vocab.fat": COMMONS_PICK } }));
     try {
       const { http } = fakeHttp(handler);
       await search("run5", http);
       const file = candidatesOf("run5");
       assert.equal(file.selection_exists, true);
-      assert.deepEqual(file.images[1]!.current, COMMONS_PICK);
+      assert.deepEqual(file.images[BREAD]!.current, COMMONS_PICK);
       assert.match(readFileSync(path.join(root, "run5", "an-uong-lanh-manh", "thuc-an-cho-ta-nhung-gi", "candidates.html"), "utf8"), /Đang chọn: <a href="https:\/\/commons\.wikimedia\.org\/wiki\/File:Blue_sea_horizon\.jpg"/);
     } finally {
       rmSync(selectionFile);
@@ -1125,7 +1168,7 @@ describe("images search (API giả)", () => {
 
   test("brief ghép: tìm riêng từng ảnh cần tìm, liệt kê hình dùng lại, đề xuất file ghép; trang có lựa chọn Hình ghép", async () => {
     const original = readFileSync(lessonMd, "utf8");
-    const fish = "image.brief: Cá kho tộ màu nâu cánh gián trong nồi đất nhỏ, vài lát ớt đỏ\n";
+    const fish = "image.brief: Con cá rô phi tươi nguyên con nằm trên lá chuối\n"; // SK-078: q5_fish (was tray_fish)
     assert.equal(original.split(fish).length, 2);
     writeFileSync(
       lessonMd,
@@ -1137,7 +1180,7 @@ describe("images search (API giả)", () => {
     const selectionFile = path.join(root, "content", "images", "discoverer", "an-uong-lanh-manh", "thuc-an-cho-ta-nhung-gi.json");
     try {
       const { http, calls } = fakeHttp(handler);
-      const { result, out } = await search("run8", http, { keys: ["tray.tray_fish"] });
+      const { result, out } = await search("run8", http, { keys: ["q5.q5_fish"] });
       assert.equal(result, 0, out);
       assert.deepEqual(calls.filter((url) => url.includes("commons")).map((url) => new URL(url).searchParams.get("gsrsearch")), [
         "filetype:bitmap banh mi bread roll",
@@ -1150,7 +1193,7 @@ describe("images search (API giả)", () => {
       assert.equal(fishImage!.query_from, "composed");
       assert.deepEqual(fishImage!.candidates, []);
       const composed = fishImage!.composed!;
-      assert.equal(composed.file, "content/images/composed/an-uong-lanh-manh/thuc-an-cho-ta-nhung-gi.tray.tray_fish.jpg");
+      assert.equal(composed.file, "content/images/composed/an-uong-lanh-manh/thuc-an-cho-ta-nhung-gi.q5.q5_fish.jpg");
       assert.equal(composed.title, fishImage!.alt.en);
       assert.deepEqual(composed.searches.map((part) => [part.name, part.queries, part.candidates.length]), [
         [undefined, ["banh mi bread roll"], 6],
@@ -1160,8 +1203,8 @@ describe("images search (API giả)", () => {
       assert.deepEqual(composed.reuses.map((reuse) => reuse.part), [{ same_as: "tray.tray_rice" }, { same_as: "q4_tofu", lesson: "an-uong-lanh-manh/mam-com-can-bang" }]);
       // What the page builds: a valid composed entry.
       const entry = { composed: { file: composed.file, parts: [composed.reuses[0]!.part, composed.reuses[1]!.part, composed.searches[2]!.candidates[0]!.selection] }, title: composed.title };
-      assert.deepEqual(checkSelection({ images: { "tray.tray_rice": COMMONS_PICK, "tray.tray_fish": entry } }).errors, []);
-      assert.match(out, /tray\.tray_fish: hình ghép · 3 ảnh cần tìm \(6 ứng viên, 6 ứng viên, 6 ứng viên\) · 2 ảnh dùng lại \(tray\.tray_rice, an-uong-lanh-manh\/mam-com-can-bang q4_tofu\)/);
+      assert.deepEqual(checkSelection({ images: { "tray.tray_rice": COMMONS_PICK, "q5.q5_fish": entry } }).errors, []);
+      assert.match(out, /q5\.q5_fish: hình ghép · 3 ảnh cần tìm \(6 ứng viên, 6 ứng viên, 6 ứng viên\) · 2 ảnh dùng lại \(tray\.tray_rice, an-uong-lanh-manh\/mam-com-can-bang q4_tofu\)/);
       assert.match(out, /0 hình có ứng viên · 0 dùng lại hình khác · 1 hình ghép · 0 chưa có ứng viên/);
 
       const html = readFileSync(path.join(root, "run8", "an-uong-lanh-manh", "thuc-an-cho-ta-nhung-gi", "candidates.html"), "utf8");
@@ -1176,9 +1219,9 @@ describe("images search (API giả)", () => {
 
       // A composed entry already in the file shows as the current choice.
       mkdirSync(path.dirname(selectionFile), { recursive: true });
-      writeFileSync(selectionFile, JSON.stringify({ images: { "tray.tray_rice": COMMONS_PICK, "tray.tray_fish": entry } }));
-      await search("run9", fakeHttp(handler).http, { keys: ["tray.tray_fish"], cacheOnly: true });
-      assert.match(readFileSync(path.join(root, "run9", "an-uong-lanh-manh", "thuc-an-cho-ta-nhung-gi", "candidates.html"), "utf8"), /Đang chọn: hình ghép <code>content\/images\/composed\/an-uong-lanh-manh\/thuc-an-cho-ta-nhung-gi\.tray\.tray_fish\.jpg<\/code> từ 3 ảnh/);
+      writeFileSync(selectionFile, JSON.stringify({ images: { "tray.tray_rice": COMMONS_PICK, "q5.q5_fish": entry } }));
+      await search("run9", fakeHttp(handler).http, { keys: ["q5.q5_fish"], cacheOnly: true });
+      assert.match(readFileSync(path.join(root, "run9", "an-uong-lanh-manh", "thuc-an-cho-ta-nhung-gi", "candidates.html"), "utf8"), /Đang chọn: hình ghép <code>content\/images\/composed\/an-uong-lanh-manh\/thuc-an-cho-ta-nhung-gi\.q5\.q5_fish\.jpg<\/code> từ 3 ảnh/);
     } finally {
       writeFileSync(lessonMd, original);
       rmSync(selectionFile, { force: true });
@@ -1187,13 +1230,13 @@ describe("images search (API giả)", () => {
 
   test("brief [hình vẽ] (dev 10/11): không tìm, không gọi mạng; đề xuất mục own; trang có lựa chọn Hình tự vẽ; lựa chọn cũ hiện ra", async () => {
     const original = readFileSync(lessonMd, "utf8");
-    const fish = "image.brief: Cá kho tộ màu nâu cánh gián trong nồi đất nhỏ, vài lát ớt đỏ\n";
+    const fish = "image.brief: Con cá rô phi tươi nguyên con nằm trên lá chuối\n"; // SK-078: q5_fish (was tray_fish)
     assert.equal(original.split(fish).length, 2);
     writeFileSync(lessonMd, original.replace(fish, "image.brief: [hình vẽ] Nồi cá kho tộ bằng đất, nhìn nghiêng, nền trơn, không có chữ. Từ khoá tìm ảnh (EN): fish clay pot\n"));
     const selectionFile = path.join(root, "content", "images", "discoverer", "an-uong-lanh-manh", "thuc-an-cho-ta-nhung-gi.json");
     try {
       const { http, calls } = fakeHttp(() => undefined);
-      const { result, out } = await search("run10", http, { keys: ["tray.tray_fish"] });
+      const { result, out } = await search("run10", http, { keys: ["q5.q5_fish"] });
       assert.equal(result, 0, out);
       assert.deepEqual(calls, [], "hình tự vẽ: không gọi mạng");
       const [fishImage] = candidatesOf("run10").images;
@@ -1201,9 +1244,9 @@ describe("images search (API giả)", () => {
       assert.deepEqual(fishImage!.queries, []);
       assert.deepEqual(fishImage!.candidates, []);
       const own = fishImage!.own!;
-      assert.deepEqual(own, { own: { file: "content/images/own/an-uong-lanh-manh/thuc-an-cho-ta-nhung-gi.tray.tray_fish.jpg", method: "drawn" }, title: fishImage!.alt.en });
-      assert.deepEqual(checkSelection({ images: { "tray.tray_fish": own } }).errors, [], "mục đề xuất hợp schema");
-      assert.match(out, /tray\.tray_fish: hình tự vẽ, không tìm · file đề xuất content\/images\/own\/an-uong-lanh-manh\/thuc-an-cho-ta-nhung-gi\.tray\.tray_fish\.jpg/);
+      assert.deepEqual(own, { own: { file: "content/images/own/an-uong-lanh-manh/thuc-an-cho-ta-nhung-gi.q5.q5_fish.jpg", method: "drawn" }, title: fishImage!.alt.en });
+      assert.deepEqual(checkSelection({ images: { "q5.q5_fish": own } }).errors, [], "mục đề xuất hợp schema");
+      assert.match(out, /q5\.q5_fish: hình tự vẽ, không tìm · file đề xuất content\/images\/own\/an-uong-lanh-manh\/thuc-an-cho-ta-nhung-gi\.q5\.q5_fish\.jpg/);
       assert.match(out, /0 hình có ứng viên · 0 dùng lại hình khác · 1 hình tự vẽ · 0 chưa có ứng viên/);
       const html = readFileSync(path.join(root, "run10", "an-uong-lanh-manh", "thuc-an-cho-ta-nhung-gi", "candidates.html"), "utf8");
       assert.match(html, /<input type="radio" name="pick-0" value="keep" checked> Chưa chọn/);
@@ -1212,9 +1255,9 @@ describe("images search (API giả)", () => {
       assert.deepEqual(data.images[0].own, own);
 
       mkdirSync(path.dirname(selectionFile), { recursive: true });
-      writeFileSync(selectionFile, JSON.stringify({ images: { "tray.tray_fish": own } }));
-      await search("run11", fakeHttp(() => undefined).http, { keys: ["tray.tray_fish"] });
-      assert.match(readFileSync(path.join(root, "run11", "an-uong-lanh-manh", "thuc-an-cho-ta-nhung-gi", "candidates.html"), "utf8"), /Đang chọn: hình tự vẽ <code>content\/images\/own\/an-uong-lanh-manh\/thuc-an-cho-ta-nhung-gi\.tray\.tray_fish\.jpg<\/code> · /);
+      writeFileSync(selectionFile, JSON.stringify({ images: { "q5.q5_fish": own } }));
+      await search("run11", fakeHttp(() => undefined).http, { keys: ["q5.q5_fish"] });
+      assert.match(readFileSync(path.join(root, "run11", "an-uong-lanh-manh", "thuc-an-cho-ta-nhung-gi", "candidates.html"), "utf8"), /Đang chọn: hình tự vẽ <code>content\/images\/own\/an-uong-lanh-manh\/thuc-an-cho-ta-nhung-gi\.q5\.q5_fish\.jpg<\/code> · /);
     } finally {
       writeFileSync(lessonMd, original);
       rmSync(selectionFile, { force: true });

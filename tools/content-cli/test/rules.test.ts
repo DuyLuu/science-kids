@@ -12,8 +12,30 @@ import { QUIZ_FORMATS } from "../src/validate/format-renderers.ts";
 import { CLI_ROOT } from "./helpers.ts";
 
 const VECTOR_DIR = path.resolve(CLI_ROOT, "../../packages/content-schema/test-vectors");
-/** Keys rules.json adds on top of the scoring vectors: XP (B4.4), default voice (B4.1), authoring (SK-026). */
-const EXTRA_KEYS = ["xp_per_correct", "xp_lesson_complete", "xp_game_complete", "xp_mastery_review", "default_voice_mode", "authoring"];
+/**
+ * SK-071 step 2: how the app opens the baskets; a group-level key (the app and the engine read it,
+ * `rules.play_mode`), Explorer only. Absent = all_at_once (Discoverer, SK-079 decision 1).
+ */
+const PLAY_MODE: Record<string, string | undefined> = { explorer: "one_group_at_a_time" };
+/**
+ * SK-080 (Duy 29/11 sáng, decision 1): how arrange_board is played; a group-level key like play_mode
+ * (the app and the engine read it, `rules.arrange_mode`), every group writes it.
+ */
+const ARRANGE_MODE: Record<string, string> = { explorer: "one_slot_at_a_time", discoverer: "check_all", scientist: "check_all" };
+/** SK-080 wave 1: content schema has only these four layouts (tree, table, groups, venn in wave 2). */
+const ARRANGE_LAYOUTS = ["row", "cycle", "axis", "stack"];
+/** Keys rules.json adds on top of the scoring vectors: XP (B4.4), default voice (B4.1), authoring (SK-026), topic (SK-081). */
+const EXTRA_KEYS = ["xp_per_correct", "xp_lesson_complete", "xp_game_complete", "xp_mastery_review", "default_voice_mode", "authoring", "topic"];
+/**
+ * SK-081 (R1–R3, decision 2): topic-level rules, read by content-cli only. required_formats is not
+ * "every allowed format": picture_bar_chart, and order_sequence in Explorer, are not required.
+ */
+const DISCOVERER_REQUIRED = ["single_choice", "true_false", "fill_blank_bank", "order_sequence"];
+const TOPIC: Record<string, unknown> = {
+  explorer: { min_play_types: 3, curve: "rising", required_formats: ["single_choice", "true_false"] },
+  discoverer: { min_play_types: 3, curve: "rising", required_formats: DISCOVERER_REQUIRED },
+  scientist: { min_play_types: 3, curve: "rising", required_formats: DISCOVERER_REQUIRED },
+};
 /**
  * Duy 14/11 (SK-043): true_false (and the "check Na's idea" question, which is true_false) has one
  * try in Explorer and Discoverer. Scientist gets the same (dev 14/11: the reason, two sides, holds
@@ -21,7 +43,7 @@ const EXTRA_KEYS = ["xp_per_correct", "xp_lesson_complete", "xp_game_complete", 
  * not in default_rules of the vectors yet (proposal for tester in SK-043 "dev 14/11").
  */
 const MAX_TRIES_BY_FORMAT: Record<string, Record<string, number> | undefined> = { explorer: { true_false: 1 }, discoverer: { true_false: 1 }, scientist: { true_false: 1 } };
-const V1_FORMATS = ["single_choice", "multi_choice", "true_false", "fill_blank_bank", "order_sequence", "picture_bar_chart"];
+const V1_FORMATS = ["single_choice", "multi_choice", "true_false", "fill_blank_bank", "order_sequence", "picture_bar_chart", "arrange_board"];
 const WARMUP_FORMATS = ["single_choice", "multi_choice", "true_false", "fill_blank_bank"];
 
 /**
@@ -36,15 +58,22 @@ const WARMUP_FORMATS = ["single_choice", "multi_choice", "true_false", "fill_bla
  * Scientist only (Explorer has neither format).
  */
 const SK047 = { multi_choice_correct_spread: 0.5, vocab_item_uses_lesson_word: true };
-/** SK-033 (Duy 9/11): every question, option, bank word and tray item should have a picture; a warning until Duy approves the pilot lesson. */
-const IMAGE_EXPECTED = ["question", "choice_option", "sequence_item", "bank_word", "tray_item"];
+/** SK-033 (Duy 9/11): every question, option and bank word should have a picture; a warning until Duy approves the pilot lesson. SK-078: tray_item left with the tray. */
+const IMAGE_EXPECTED = ["question", "choice_option", "sequence_item", "bank_word"];
 const AUTHORING = {
   explorer: {
+    // SK-080 (PM 29/11 chiều, T12 (b)): arrange_board only in Chơi for Explorer in wave 1.
     quiz_formats: ["single_choice", "true_false", "order_sequence"],
-    play_types: ["sort_into_groups"],
+    play_types: ["sort_into_groups", "arrange_board"],
+    // SK-080: wave-1 layouts, 3–5 cards to place (tier 1–2 three, tier 3–4 four or five).
+    arrange_layouts: ARRANGE_LAYOUTS,
+    arrange_card_count: [3, 5],
+    // SK-079: basket and card ranges per age group (SK-071 counts for Explorer).
+    sort_group_count: [2, 3],
+    sort_item_count: [4, 6],
     warmup_formats: ["single_choice", "true_false"],
     option_count: { single_choice: [2, 3], order_sequence: [3, 3] },
-    image_required: ["choice_option", "sequence_item", "true_false"],
+    image_required: ["choice_option", "sequence_item", "true_false", "arrange_card"],
     image_expected: IMAGE_EXPECTED,
     image_search_keywords: true,
     dok_mix: [3, 3, 0],
@@ -55,10 +84,15 @@ const AUTHORING = {
   },
   discoverer: {
     quiz_formats: V1_FORMATS,
-    play_types: ["build_tray"],
+    // SK-079 (PM decisions 1–2): baskets, 3 at once, 2–3 baskets and 4–8 cards.
+    play_types: ["sort_into_groups", "arrange_board"],
+    arrange_layouts: ARRANGE_LAYOUTS,
+    arrange_card_count: [3, 6],
+    sort_group_count: [2, 3],
+    sort_item_count: [4, 8],
     warmup_formats: WARMUP_FORMATS,
     option_count: { single_choice: [3, 4], multi_choice: [2, 6], order_sequence: [3, 5], picture_bar_chart: [3, 4] },
-    image_required: [],
+    image_required: ["arrange_card"], // SK-080: every arrange_board card has a picture (Explorer and Discoverer)
     image_expected: IMAGE_EXPECTED,
     image_search_keywords: true,
     dok_mix: [2, 3, 1],
@@ -70,7 +104,9 @@ const AUTHORING = {
   },
   scientist: {
     quiz_formats: V1_FORMATS,
-    play_types: ["build_tray"],
+    play_types: ["arrange_board"], // SK-080
+    arrange_layouts: ARRANGE_LAYOUTS,
+    arrange_card_count: [4, 6],
     warmup_formats: WARMUP_FORMATS,
     option_count: { single_choice: [4, 4], multi_choice: [2, 6], order_sequence: [3, 6], picture_bar_chart: [4, 4] },
     image_required: [],
@@ -98,7 +134,7 @@ describe("content/rules.json", () => {
   });
 
   test("mọi file vector có cùng default_rules", () => {
-    // 6 files at SK-015 (28/10); build-tray.json came later (29/10). What matters is that all agree.
+    // 6 files at SK-015 (28/10); build-tray.json came later (29/10) and left at SK-078. What matters is that all agree.
     assert.ok(vectors.length >= 6, `${vectors.length} file vector`);
     for (const { name, defaults } of vectors) assert.deepEqual(defaults, vectors[0]!.defaults, name);
   });
@@ -107,8 +143,8 @@ describe("content/rules.json", () => {
     test(`${group}: khoá và giá trị luật chấm trùng default_rules, thêm đúng XP, giọng mặc định và authoring`, () => {
       const own = rules![group]!;
       const defaults = vectors[0]!.defaults as Record<string, unknown>;
-      const optional = MAX_TRIES_BY_FORMAT[group] ? ["max_tries_by_format"] : [];
-      assert.deepEqual(Object.keys(own).sort(), [...Object.keys(defaults), ...EXTRA_KEYS, ...optional].sort());
+      const optional = [...(MAX_TRIES_BY_FORMAT[group] ? ["max_tries_by_format"] : []), ...(PLAY_MODE[group] && !("play_mode" in defaults) ? ["play_mode"] : []), ...(!("arrange_mode" in defaults) ? ["arrange_mode"] : [])];
+      assert.deepEqual(Object.keys(own).sort(), [...new Set([...Object.keys(defaults), ...EXTRA_KEYS, ...optional])].sort());
       for (const key of Object.keys(defaults)) assert.deepEqual(own[key], defaults[key], `${group}.${key}`);
     });
   }
@@ -153,7 +189,7 @@ describe("content/rules.json", () => {
     }
   });
 
-  test("SK-071: max_tries_by_format nhận khoá sort_into_groups (Quyết định 9); authoring.play_types chỉ nhận build_tray, sort_into_groups", () => {
+  test("SK-071: max_tries_by_format nhận khoá sort_into_groups (Quyết định 9); authoring.play_types chỉ nhận sort_into_groups, được rỗng (SK-078)", () => {
     const dir = mkdtempSync(path.join(tmpdir(), "rules-sort-"));
     try {
       const file = path.join(dir, "rules.json");
@@ -163,12 +199,97 @@ describe("content/rules.json", () => {
       writeFileSync(file, withExplorer({ max_tries_by_format: { sort_into_groups: 0 } }));
       assert.ok(loadRules(file).errors.some((error) => error.pointer === "/explorer/max_tries_by_format/sort_into_groups"));
       const authoring = rules!.explorer!.authoring as Record<string, unknown>;
-      writeFileSync(file, withExplorer({ authoring: { ...authoring, play_types: ["sort_into_groups", "build_tray"] } }));
-      assert.deepEqual(loadRules(file).errors, []);
-      for (const value of [["hotspot_image"], [], ["build_tray", "build_tray"]]) {
+      for (const value of [["sort_into_groups"], []]) {
+        writeFileSync(file, withExplorer({ authoring: { ...authoring, play_types: value } }));
+        assert.deepEqual(loadRules(file).errors, [], JSON.stringify(value));
+      }
+      // SK-078: build_tray is no longer a Chơi type.
+      for (const value of [["hotspot_image"], ["build_tray"], ["sort_into_groups", "build_tray"], ["sort_into_groups", "sort_into_groups"]]) {
         writeFileSync(file, withExplorer({ authoring: { ...authoring, play_types: value } }));
         assert.ok(loadRules(file).errors.some((error) => error.pointer.startsWith("/explorer/authoring/play_types")), JSON.stringify(value));
       }
+    } finally {
+      rmSync(dir, { recursive: true, force: true });
+    }
+  });
+
+  test("play_mode (SK-071 bước 2): Explorer one_group_at_a_time ở cấp nhóm (không trong authoring); Discoverer, Scientist không có khoá (= all_at_once)", () => {
+    for (const group of AGE_GROUPS) {
+      assert.equal(rules![group]!.play_mode, PLAY_MODE[group], group);
+      assert.equal("play_mode" in (rules![group]!.authoring as object), false, `${group}.authoring`);
+    }
+    const dir = mkdtempSync(path.join(tmpdir(), "rules-play-mode-"));
+    try {
+      const file = path.join(dir, "rules.json");
+      const withMode = (group: string, value: unknown) => JSON.stringify({ ...rules, [group]: { ...rules![group as "explorer"], play_mode: value } });
+      writeFileSync(file, withMode("discoverer", "all_at_once"));
+      assert.deepEqual(loadRules(file).errors, []);
+      for (const value of ["one_group", "", 1, null]) {
+        writeFileSync(file, withMode("explorer", value));
+        assert.ok(loadRules(file).errors.some((error) => error.pointer === "/explorer/play_mode"), JSON.stringify(value));
+      }
+      const bad = structuredClone(rules!) as any;
+      bad.explorer.authoring.play_mode = "one_group_at_a_time";
+      writeFileSync(file, JSON.stringify(bad));
+      assert.ok(loadRules(file).errors.some((error) => error.pointer === "/explorer/authoring" && error.message.includes("play_mode")), "authoring không nhận play_mode");
+    } finally {
+      rmSync(dir, { recursive: true, force: true });
+    }
+  });
+
+  test("arrange_mode (SK-080, Duy 29/11 sáng): cấp nhóm, ngoài authoring; arrange_layouts, arrange_card_count trong authoring; schema từ chối giá trị sai", () => {
+    for (const group of AGE_GROUPS) {
+      assert.equal(rules![group]!.arrange_mode, ARRANGE_MODE[group], group);
+      assert.equal("arrange_mode" in (rules![group]!.authoring as object), false, `${group}.authoring`);
+    }
+    const dir = mkdtempSync(path.join(tmpdir(), "rules-arrange-"));
+    try {
+      const file = path.join(dir, "rules.json");
+      const withExplorer = (explorer: Record<string, unknown>) => JSON.stringify({ ...rules, explorer: { ...rules!.explorer, ...explorer } });
+      const authoring = rules!.explorer!.authoring as Record<string, unknown>;
+      const bad: [Record<string, unknown>, string][] = [
+        [{ arrange_mode: "one_slot" }, "/explorer/arrange_mode"],
+        [{ authoring: { ...authoring, arrange_layouts: ["ladder"] } }, "/explorer/authoring/arrange_layouts/0"],
+        [{ authoring: { ...authoring, arrange_layouts: [] } }, "/explorer/authoring/arrange_layouts"],
+        [{ authoring: { ...authoring, arrange_card_count: [5, 3] } }, "/explorer/authoring/arrange_card_count"],
+        [{ authoring: { ...authoring, arrange_mode: "check_all" } }, "/explorer/authoring"],
+      ];
+      for (const [value, pointer] of bad) {
+        writeFileSync(file, withExplorer(value));
+        assert.ok(loadRules(file).errors.some((error) => error.pointer === pointer), `${JSON.stringify(value)}: ${JSON.stringify(loadRules(file).errors)}`);
+      }
+      const { arrange_mode: _mode, ...withoutMode } = rules!.explorer!;
+      writeFileSync(file, JSON.stringify({ ...rules, explorer: withoutMode }));
+      assert.deepEqual(loadRules(file).errors, [], "arrange_mode tuỳ chọn: thiếu = check_all");
+      // Wave 2 layouts are names the rules file may list already (content schema still refuses them).
+      writeFileSync(file, withExplorer({ authoring: { ...authoring, arrange_layouts: ["row", "groups"] } }));
+      assert.deepEqual(loadRules(file).errors, []);
+    } finally {
+      rmSync(dir, { recursive: true, force: true });
+    }
+  });
+
+  test("topic (SK-081): ba nhóm có min_play_types, curve, required_formats theo ticket; schema từ chối giá trị sai", () => {
+    for (const group of AGE_GROUPS) assert.deepEqual(rules![group]!.topic, TOPIC[group], group);
+    const dir = mkdtempSync(path.join(tmpdir(), "rules-topic-"));
+    try {
+      const file = path.join(dir, "rules.json");
+      const withTopic = (topic: unknown) => JSON.stringify({ ...rules, explorer: { ...rules!.explorer, topic } });
+      const bad: [unknown, string][] = [
+        [{ min_play_types: 0, curve: "rising", required_formats: [] }, "/explorer/topic/min_play_types"],
+        [{ min_play_types: 3, curve: "flat", required_formats: [] }, "/explorer/topic/curve"],
+        [{ min_play_types: 3, curve: "rising", required_formats: ["claim_check"] }, "/explorer/topic/required_formats/0"],
+        [{ min_play_types: 3, curve: "rising" }, "/explorer/topic"],
+        [{ min_play_types: 3, curve: "rising", required_formats: [], extra: 1 }, "/explorer/topic"],
+      ];
+      for (const [value, pointer] of bad) {
+        writeFileSync(file, withTopic(value));
+        assert.ok(loadRules(file).errors.some((error) => error.pointer === pointer), `${JSON.stringify(value)}: ${JSON.stringify(loadRules(file).errors)}`);
+      }
+      const { explorer, ...others } = rules!;
+      const { topic: _dropped, ...withoutTopic } = explorer!;
+      writeFileSync(file, JSON.stringify({ ...others, explorer: withoutTopic }));
+      assert.deepEqual(loadRules(file).errors, [], "khoá tuỳ chọn: thiếu thì không kiểm luật cấp chủ đề");
     } finally {
       rmSync(dir, { recursive: true, force: true });
     }
@@ -192,7 +313,8 @@ describe("content/rules.json", () => {
     const schema = JSON.parse(readFileSync(RULES_SCHEMA_FILE, "utf8"));
     assert.deepEqual(schema.$defs.QuizFormat.enum, [...QUIZ_FORMATS]);
     const counted = schema.$defs.Authoring.properties.option_count.propertyNames.enum;
-    assert.deepEqual(counted, QUIZ_FORMATS.filter((format) => format !== "true_false"));
+    // SK-080: arrange_board counts its cards with authoring.arrange_card_count, not option_count.
+    assert.deepEqual(counted, QUIZ_FORMATS.filter((format) => format !== "true_false" && format !== "arrange_board"));
   });
 });
 
@@ -244,6 +366,16 @@ describe("loadRules: authoring", () => {
     assert.ok(result.errors.some((e) => e.pointer === "/scientist/authoring/vocab_item_uses_lesson_word"), JSON.stringify(result.errors));
     // Optional keys: Explorer has neither, and a group without them is valid.
     assert.deepEqual(withAuthoring("discoverer", (a) => (delete a.multi_choice_correct_spread, delete a.vocab_item_uses_lesson_word)).errors, []);
+  });
+
+  test("sort_group_count, sort_item_count (SK-079): khoảng [min, max], tuỳ chọn; sai dạng hay min > max là lỗi có pointer", () => {
+    let result = withAuthoring("discoverer", (a) => (a.sort_item_count = [8, 4]));
+    assert.deepEqual(result.errors, [{ pointer: "/discoverer/authoring/sort_item_count", message: "khoảng [8, 4] có min lớn hơn max" }]);
+    result = withAuthoring("explorer", (a) => (a.sort_group_count = [3]));
+    assert.ok(result.errors.some((e) => e.pointer === "/explorer/authoring/sort_group_count"), JSON.stringify(result.errors));
+    result = withAuthoring("explorer", (a) => (a.sort_item_count = "4-6"));
+    assert.ok(result.errors.some((e) => e.pointer === "/explorer/authoring/sort_item_count"), JSON.stringify(result.errors));
+    assert.deepEqual(withAuthoring("discoverer", (a) => (delete a.sort_group_count, delete a.sort_item_count)).errors, []);
   });
 
   test("min > max và dok_mix không cộng ra 6: lỗi có pointer", () => {

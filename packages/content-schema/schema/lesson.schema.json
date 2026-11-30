@@ -71,6 +71,10 @@
           "type": "boolean",
           "default": false
         },
+        "thinking_tool": {
+          "$ref": "common.schema.json#/$defs/ThinkingTool",
+          "description": "SK-080, tuỳ chọn: hình tư duy của bài (frontmatter thinking_tool:). App lưu, chưa vẽ; content-cli cảnh báo arrange_layout_mismatch khi layout của Chơi/câu 5 lệch hình này"
+        },
         "warmup": {
           "type": "array",
           "items": {
@@ -86,7 +90,18 @@
           "minItems": 1
         },
         "play": {
-          "$ref": "block.schema.json#/$defs/PlayBlock"
+          "$ref": "block.schema.json#/$defs/PlayBlock",
+          "description": "Tuỳ chọn (SK-078): bài không có bước Chơi thì không có khoá play (không dùng null). App: không có play hoặc play.type lạ thì đi thẳng Học → Quiz"
+        },
+        "legacy_tray_images": {
+          "description": "Chỉ lúc soạn (SK-078): khoá hình (khoá của file chọn ảnh, vd tray.tray_sea) của khay build_tray ở ## Chơi mà content-cli import đã bỏ. content-cli dùng để brief \"Dùng lại hình `tray_x`\" vẫn tìm thấy hình và build không báo khoá lạ trong file chọn ảnh. build bỏ khoá này khỏi gói: app không bao giờ thấy",
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9_]{0,39}(\\.[a-z][a-z0-9_]{0,39})+$"
+          },
+          "minItems": 1,
+          "uniqueItems": true
         },
         "quiz": {
           "description": "Đúng 6 câu",
@@ -123,7 +138,6 @@
         "est_minutes",
         "warmup",
         "learn",
-        "play",
         "quiz",
         "vocab",
         "reward"

@@ -10,6 +10,7 @@ import { checkMarkdown, type MdReport, type TopicResult } from "./check.ts";
 import { contentRootFor, discover, readParsed, scanRoot } from "./files.ts";
 import { fillIds } from "./ids.ts";
 import { formatMdIssue } from "./source.ts";
+import { topicSummaryLines } from "../validate/topic-route.ts";
 import { checkSyllabus, formatSyllabusIssue, syllabusFilesOf, syllabusSummary, type SyllabusResult } from "./syllabus.ts";
 
 export const DEFAULT_JSON_DIR = path.join(REPO_ROOT, "content", ".build", "json");
@@ -24,6 +25,10 @@ export type MdOptions = {
   display: (file: string) => string;
   /** validate --key-points (SK-069): print the key point → Học group table of every lesson. */
   keyPoints?: boolean;
+  /** validate --topic-rules=off (SK-081): no topic-level warning. Default on (validate and import). */
+  topicRules?: boolean;
+  /** validate --topic-summary (SK-081): print the route summary of every topic. */
+  topicSummary?: boolean;
 };
 
 /** "npm run x --" in tools/content-cli, else "npm --prefix <rel> run x --". */
@@ -50,6 +55,7 @@ function check(options: MdOptions): MdReport {
     minAppVersion: options.minAppVersion,
     display: options.display,
     idsCommand: (file) => `${npmRun(options.cwd, "ids")} ${arg(options.cwd, file)}`,
+    ...(options.topicRules === false ? { topicRules: false } : {}),
   });
 }
 
@@ -102,6 +108,14 @@ export function runMarkdownValidate(options: MdOptions): number {
   const syllabi = syllabusFilesOf(options.inputs).map((file) => checkSyllabus(file, options.display));
   const errors = printReport("validate", report, options, syllabi);
   if (options.keyPoints) for (const line of keyPointTable(report)) console.log(line);
+  if (options.topicSummary) {
+    if (options.topicRules === false) console.log("\n--topic-summary: bỏ qua vì --topic-rules=off");
+    else {
+      // A call on single lesson files skips the topic-level rules: say so instead of "Tổng: 0" (tester SK-081 29/11).
+      for (const display of report.topicSkipped) console.log(`\n--topic-summary: ${display}: lần gọi không đủ bài của chủ đề, luật cấp chủ đề không chạy`);
+      if (report.topicSummaries.length > 0 || report.topicSkipped.length === 0) for (const line of topicSummaryLines(report.topicSummaries)) console.log(line);
+    }
+  }
   return errors > 0 ? 1 : 0;
 }
 

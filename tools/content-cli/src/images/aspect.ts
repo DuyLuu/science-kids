@@ -14,8 +14,11 @@
 //   /quiz|warmup/<i>/items/<j>/image       order_item
 //   /quiz|warmup/<i>/bank/<j>/image        bank_item
 //   /learn/<i>/groups/<j>/image            learn_group
-//   /play/items/<j>/image                  tray_item  (build_tray món, sort_into_groups thẻ)
+//   /play/items/<j>/image                  tray_item  (sort_into_groups thẻ; tên giữ từ build_tray, bỏ ở SK-078)
 //   /play/groups/<j>/image                 tray_item  (sort_into_groups giỏ, SK-071: ảnh mẫu ~93×74 trên giỏ, gần vuông)
+//   /quiz|warmup/<i>/cards/<j>/image       arrange_card (SK-080, thẻ arrange_board)
+//   /play/cards/<j>/image                  arrange_card (SK-080)
+//   /play/background_image, /quiz|warmup/<i>/background_image   arrange_background (SK-080, nền stack/cycle 5:6)
 //   /vocab/<i>/image                       vocab
 //   /reward/collectible/image              reward
 // Anything else (topic pictures, blocks without a known slot) is not checked.
@@ -27,7 +30,7 @@ import { CLI_ROOT } from "../paths.ts";
 import type { Crop } from "./selection.ts";
 
 export const SLOT_TABLE_FILE = path.join(CLI_ROOT, "image-slots.json");
-export const SLOT_KINDS = ["question", "choice_2", "choice_3", "choice_4", "order_item", "bank_item", "learn_group", "tray_item", "vocab", "reward"] as const;
+export const SLOT_KINDS = ["question", "choice_2", "choice_3", "choice_4", "order_item", "bank_item", "learn_group", "tray_item", "vocab", "reward", "arrange_card", "arrange_background"] as const;
 export type SlotKind = (typeof SLOT_KINDS)[number];
 type RatioValue = string | number;
 type MaxFactors = Partial<Record<SlotKind, number>>;
@@ -96,8 +99,8 @@ export function isHiddenQuestionImage(doc: unknown, pointer: string, ageGroup: s
   const tokens = parsePointer(pointer);
   if (tokens.length !== 3 || tokens[2] !== "image" || !QUESTION_SECTIONS.has(tokens[0]!) || !isIndex(tokens[1])) return false;
   if (!table.age_groups?.[ageGroup]?.hide_question_image_with_picture_choices) return false;
-  const item = getAt(doc, `/${tokens[0]}/${tokens[1]}`) as { options?: unknown[]; items?: unknown[]; bank?: unknown[] } | undefined;
-  return allHavePictures(item?.options) || allHavePictures(item?.items) || allHavePictures(item?.bank);
+  const item = getAt(doc, `/${tokens[0]}/${tokens[1]}`) as { options?: unknown[]; items?: unknown[]; bank?: unknown[]; cards?: unknown[] } | undefined;
+  return allHavePictures(item?.options) || allHavePictures(item?.items) || allHavePictures(item?.bank) || allHavePictures(item?.cards);
 }
 
 /**
@@ -106,12 +109,16 @@ export function isHiddenQuestionImage(doc: unknown, pointer: string, ageGroup: s
  */
 export function slotOf(doc: unknown, pointer: string, ageGroup: string, table: SlotTable): Slot | undefined {
   const tokens = parsePointer(pointer);
-  if (tokens[tokens.length - 1] !== "image") return undefined;
   const [section, a, b, c] = tokens;
+  // SK-080: background of an arrange_board (Chơi block or quiz item), 5:6 like the designer's board.
+  if (tokens[tokens.length - 1] === "background_image" && ((section === "play" && tokens.length === 2) || (QUESTION_SECTIONS.has(section!) && isIndex(a) && tokens.length === 3))) {
+    return { kind: "arrange_background", label: "hình nền bảng ráp hình" };
+  }
+  if (tokens[tokens.length - 1] !== "image") return undefined;
   if (QUESTION_SECTIONS.has(section!) && isIndex(a)) {
-    const item = getAt(doc, `/${section}/${a}`) as { options?: unknown[]; items?: unknown[]; bank?: unknown[] } | undefined;
+    const item = getAt(doc, `/${section}/${a}`) as { options?: unknown[]; items?: unknown[]; bank?: unknown[]; cards?: unknown[] } | undefined;
     if (tokens.length === 3) {
-      if (table.age_groups?.[ageGroup]?.hide_question_image_with_picture_choices && (allHavePictures(item?.options) || allHavePictures(item?.items) || allHavePictures(item?.bank))) return undefined;
+      if (table.age_groups?.[ageGroup]?.hide_question_image_with_picture_choices && (allHavePictures(item?.options) || allHavePictures(item?.items) || allHavePictures(item?.bank) || allHavePictures(item?.cards))) return undefined;
       return { kind: "question", label: "hình câu hỏi" };
     }
     if (tokens.length === 5 && isIndex(c)) {
@@ -122,10 +129,12 @@ export function slotOf(doc: unknown, pointer: string, ageGroup: string, table: S
       }
       if (b === "items") return { kind: "order_item", label: "thẻ xếp thứ tự" };
       if (b === "bank") return { kind: "bank_item", label: "thẻ từ có hình" };
+      if (b === "cards") return { kind: "arrange_card", label: "thẻ ráp hình" };
     }
     return undefined;
   }
   if (section === "learn" && tokens.length === 5 && isIndex(a) && b === "groups" && isIndex(c)) return { kind: "learn_group", label: "trang Học (nhóm)" };
+  if (section === "play" && tokens.length === 4 && a === "cards" && isIndex(b)) return { kind: "arrange_card", label: "thẻ ráp hình ở màn Chơi" };
   if (section === "play" && tokens.length === 4 && a === "items" && isIndex(b)) return { kind: "tray_item", label: "món ở màn Chơi" };
   if (section === "play" && tokens.length === 4 && a === "groups" && isIndex(b)) return { kind: "tray_item", label: "ảnh giỏ ở màn Chơi" };
   if (section === "vocab" && tokens.length === 3 && isIndex(a)) return { kind: "vocab", label: "thẻ từ vựng" };
