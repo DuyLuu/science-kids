@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 350 420" width="350" height="420">
+  <!-- Nền giấy cắt "vòng tuần hoàn của nước" (Sông hồ bài 6, SK-080 đợt 0). Style E: không nét viền, không chữ, không mũi tên (mũi tên và nhãn do app vẽ). Bốn góc khớp bốn ô của vòng: biển (dưới trái, ô mốc) · hơi nước (trên trái) · mây (trên phải) · sông trên núi (dưới phải). Designer 28–29/11, chờ Duy duyệt. -->
+  <defs>
+    <filter id="paperE" x="-10%" y="-10%" width="120%" height="135%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.04" numOctaves="2" seed="3" result="t"/>
+      <feDisplacementMap in="SourceGraphic" in2="t" scale="2.2" xChannelSelector="R" yChannelSelector="G" result="d"/>
+      <feDropShadow in="d" dx="0" dy="2.5" stdDeviation="1.8" flood-color="#5B3B17" flood-opacity="0.32"/>
+    </filter>
+  </defs>
+  <rect width="350" height="420" fill="#DCE6E4"/>
+  <!-- mặt trời giữa trên -->
+  <g filter="url(#paperE)"><circle cx="175" cy="58" r="30" fill="#F0C873"/></g>
+  <g filter="url(#paperE)"><circle cx="175" cy="58" r="21" fill="#E2A52A"/></g>
+  <!-- mây trên phải, mưa rơi xuống núi -->
+  <g filter="url(#paperE)"><path d="M228 118 Q214 118 214 104 Q214 90 232 90 Q236 70 258 70 Q272 58 290 72 Q314 70 318 92 Q332 96 330 108 Q328 118 314 118 Z" fill="#C9D3D8"/></g>
+  <g filter="url(#paperE)"><path d="M236 110 Q224 110 225 100 Q226 90 240 92 Q244 78 260 80 Q274 70 286 82 Q306 80 306 98 Q316 100 314 106 Q312 110 304 110 Z" fill="#FBF6EA"/></g>
+  <g fill="#6E93AE"><path d="M246 140 Q242 148 246 150 Q250 148 246 140 Z"/><path d="M266 156 Q262 164 266 166 Q270 164 266 156 Z"/><path d="M286 138 Q282 146 286 148 Q290 146 286 138 Z"/><path d="M304 158 Q300 166 304 168 Q308 166 304 158 Z"/><path d="M256 178 Q252 186 256 188 Q260 186 256 178 Z"/><path d="M296 186 Q292 194 296 196 Q300 194 296 186 Z"/></g>
+  <!-- núi phải -->
+  <g filter="url(#paperE)"><path d="M168 330 L268 186 L350 300 V330 Z" fill="#7D8A8C"/></g>
+  <path d="M248 214 L268 186 L288 214 L278 210 L268 220 L258 210 Z" fill="#FBF6EA"/>
+  <g filter="url(#paperE)"><path d="M232 330 L310 226 L350 270 V330 Z" fill="#6A7779"/></g>
+  <path d="M296 244 L310 226 L324 244 L316 241 L310 248 L304 241 Z" fill="#FBF6EA"/>
+  <!-- đồi xanh và sông từ núi chảy về biển -->
+  <g filter="url(#paperE)"><path d="M120 336 Q200 296 260 300 Q310 296 350 290 V420 H120 Z" fill="#7FA06A"/></g>
+  <g filter="url(#paperE)"><path d="M150 372 Q230 340 350 344 V420 H150 Z" fill="#5E8A4A"/></g>
+  <g filter="url(#paperE)"><path d="M276 252 Q284 290 262 318 Q236 350 196 360 Q160 370 128 368 L128 382 Q168 384 204 374 Q250 362 274 326 Q296 292 284 252 Z" fill="#6E93AE"/></g>
+  <g filter="url(#paperE)" fill="#3F7A33"><circle cx="318" cy="318" r="10"/><circle cx="336" cy="328" r="8"/><circle cx="214" cy="322" r="8"/><circle cx="298" cy="360" r="9"/></g>
+  <!-- biển dưới trái và hơi nước bốc lên -->
+  <g filter="url(#paperE)"><path d="M0 300 Q20 292 40 300 T80 300 T120 300 T160 300 Q170 330 150 360 Q130 390 120 420 H0 Z" fill="#6E93AE"/></g>
+  <g filter="url(#paperE)"><path d="M0 330 Q20 322 40 330 T80 330 T120 330 Q132 352 120 380 Q110 400 104 420 H0 Z" fill="#4F7A92"/></g>
+  <g filter="url(#paperE)"><path d="M0 364 Q20 356 40 364 T80 364 T110 364 Q104 392 96 420 H0 Z" fill="#2E4A6E"/></g>
+  <g filter="url(#paperE)" fill="#FBF6EA">
+    <path d="M46 282 Q38 270 46 258 Q54 246 46 232 L52 232 Q60 246 52 258 Q44 270 52 282 Z"/>
+    <path d="M78 276 Q70 264 78 252 Q86 240 78 224 L84 224 Q92 240 84 252 Q76 264 84 276 Z"/>
+    <path d="M110 284 Q102 272 110 260 Q118 248 110 236 L116 236 Q124 248 116 260 Q108 272 116 284 Z"/>
+  </g>
+</svg>

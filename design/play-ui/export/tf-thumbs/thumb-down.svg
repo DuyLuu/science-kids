@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120" viewBox="0 0 120 120">
+<!-- SK-084 · designer 30/11 · Sai: ngón cái chỉ xuống trên đĩa đỏ son. Cùng bàn tay của thumb-up.svg lật dọc quanh y 61
+     (không xoay 180°, để ngón cái vẫn ở nửa trái, góc phải dưới trống cho bàn tay gợi ý .fitted).
+     Nguồn của ArtExplorerThumbDown. -->
+<defs>
+<filter id="paperE" x="-10%" y="-10%" width="120%" height="135%">
+<feTurbulence type="fractalNoise" baseFrequency="0.04" numOctaves="2" seed="3" result="t"/>
+<feDisplacementMap in="SourceGraphic" in2="t" scale="2.2" xChannelSelector="R" yChannelSelector="G" result="d"/>
+<feDropShadow in="d" dx="0" dy="2.5" stdDeviation="1.8" flood-color="#5B3B17" flood-opacity="0.32"/>
+</filter>
+</defs>
+<g filter="url(#paperE)"><circle cx="60" cy="61" r="54" fill="#A93A27"/></g>
+<g filter="url(#paperE)"><rect x="30" y="18" width="22" height="30" rx="5" fill="#FBF6EA"/></g>
+<g filter="url(#paperE)"><rect x="38" y="20" width="40" height="46" rx="13" fill="#D9A577"/></g>
+<g filter="url(#paperE)" fill="#BC8656"><rect x="62" y="52.5" width="21" height="11.5" rx="5.75"/></g>
+<g filter="url(#paperE)" fill="#BC8656"><rect x="62" y="41" width="21" height="11.5" rx="5.75"/></g>
+<g filter="url(#paperE)" fill="#BC8656"><rect x="62" y="29.5" width="21" height="11.5" rx="5.75"/></g>
+<g filter="url(#paperE)" fill="#BC8656"><rect x="62" y="18.5" width="19" height="11" rx="5.5"/></g>
+<g filter="url(#paperE)"><rect x="41" y="58" width="19" height="46" rx="9.5" fill="#D9A577"/></g>
+<rect x="44.5" y="90.5" width="12" height="10" rx="5" fill="#EBC9A2"/>
+</svg>

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 350 420" width="350" height="420">
+  <!-- Nền giấy cắt "tầng nước ngầm" (Sông hồ bài 5, SK-080 đợt 0). Style E: không nét viền, không chữ, không gradient. Bốn tầng cao bằng nhau: mặt đất 0–105 · đất 105–210 · tầng nước ngầm 210–315 · đá 315–420. Designer 28–29/11, chờ Duy duyệt. -->
+  <defs>
+    <filter id="paperE" x="-10%" y="-10%" width="120%" height="135%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.04" numOctaves="2" seed="3" result="t"/>
+      <feDisplacementMap in="SourceGraphic" in2="t" scale="2.2" xChannelSelector="R" yChannelSelector="G" result="d"/>
+      <feDropShadow in="d" dx="0" dy="2.5" stdDeviation="1.8" flood-color="#5B3B17" flood-opacity="0.32"/>
+    </filter>
+  </defs>
+  <rect width="350" height="420" fill="#DCE6E4"/>
+  <g filter="url(#paperE)"><path d="M248 30 Q240 30 240 22 Q240 14 250 14 Q254 4 266 6 Q276 0 284 10 Q296 10 296 20 Q296 30 286 30 Z" fill="#FBF6EA"/></g>
+  <g fill="#6E93AE"><path d="M254 38 Q251 44 254 46 Q257 44 254 38 Z"/><path d="M270 42 Q267 48 270 50 Q273 48 270 42 Z"/><path d="M286 36 Q283 42 286 44 Q289 42 286 36 Z"/></g>
+  <!-- tầng 4: đá -->
+  <g filter="url(#paperE)"><path d="M0 318 Q90 310 175 316 T350 314 V420 H0 Z" fill="#7D7368"/></g>
+  <g filter="url(#paperE)" fill="#6A6058"><path d="M8 336 L70 330 L76 372 L12 378 Z"/><path d="M150 332 L214 336 L210 380 L146 376 Z"/><path d="M262 340 L340 334 L344 376 L266 382 Z"/></g>
+  <g filter="url(#paperE)" fill="#8E847A"><path d="M84 336 L140 334 L142 380 L86 384 Z"/><path d="M220 338 L256 336 L258 384 L222 386 Z"/><path d="M20 386 L104 390 L100 420 L16 420 Z"/><path d="M180 388 L290 386 L292 420 L178 420 Z"/></g>
+  <g filter="url(#paperE)" fill="#5E554E"><path d="M110 390 L170 388 L172 420 L108 420 Z"/><path d="M300 388 L350 386 V420 H298 Z"/></g>
+  <!-- tầng 3: tầng nước ngầm (cát sỏi, nước lấp kẽ) -->
+  <g filter="url(#paperE)"><path d="M0 212 Q88 204 175 210 T350 208 V322 Q262 316 175 322 T0 322 Z" fill="#D8C08E"/></g>
+  <path d="M0 214 Q88 206 175 212 T350 210 V226 Q262 220 175 226 T0 226 Z" fill="#8FB0C4"/>
+  <g filter="url(#paperE)" fill="#6E93AE">
+    <path d="M14 246 Q30 238 40 250 Q34 262 18 258 Z"/><path d="M70 270 Q86 262 94 274 Q88 286 72 282 Z"/><path d="M120 240 Q136 234 142 246 Q134 256 120 252 Z"/>
+    <path d="M168 280 Q184 272 192 284 Q186 296 170 292 Z"/><path d="M214 246 Q230 240 236 252 Q228 262 214 258 Z"/><path d="M262 284 Q278 276 286 288 Q280 300 264 296 Z"/>
+    <path d="M306 248 Q322 242 330 254 Q322 264 308 260 Z"/><path d="M36 296 Q50 290 56 300 Q50 310 38 306 Z"/><path d="M228 298 Q240 292 246 302 Q240 310 228 306 Z"/>
+  </g>
+  <g filter="url(#paperE)" fill="#BFA272">
+    <ellipse cx="54" cy="248" rx="9" ry="6"/><ellipse cx="100" cy="246" rx="8" ry="5"/><ellipse cx="160" cy="254" rx="10" ry="6"/><ellipse cx="196" cy="240" rx="7" ry="5"/>
+    <ellipse cx="252" cy="262" rx="9" ry="6"/><ellipse cx="296" cy="240" rx="8" ry="5"/><ellipse cx="22" cy="282" rx="8" ry="5"/><ellipse cx="124" cy="290" rx="9" ry="6"/>
+    <ellipse cx="208" cy="300" rx="8" ry="5"/><ellipse cx="320" cy="292" rx="9" ry="6"/><ellipse cx="88" cy="306" rx="7" ry="4.5"/><ellipse cx="290" cy="306" rx="7" ry="4.5"/>
+  </g>
+  <!-- tầng 2: đất (rễ cây, giun) -->
+  <g filter="url(#paperE)"><path d="M0 104 Q90 96 175 102 T350 100 V216 Q262 210 175 216 T0 216 Z" fill="#9A6E48"/></g>
+  <g fill="#7A5232"><ellipse cx="34" cy="140" rx="14" ry="8"/><ellipse cx="110" cy="178" rx="16" ry="8"/><ellipse cx="250" cy="150" rx="15" ry="8"/><ellipse cx="318" cy="186" rx="14" ry="7"/><ellipse cx="60" cy="196" rx="12" ry="6"/><ellipse cx="290" cy="124" rx="10" ry="6"/></g>
+  <g filter="url(#paperE)"><path d="M182 104 L190 104 Q188 132 200 150 Q212 168 204 196 L199 195 Q206 170 195 153 Q182 134 182 104 Z M188 128 Q170 138 160 160 L165 162 Q174 142 191 134 Z M196 160 Q214 168 222 186 L217 188 Q210 172 194 166 Z" fill="#D7B48A"/></g>
+  <g filter="url(#paperE)"><path d="M84 146 Q94 138 104 146 Q114 154 124 146 L125 151 Q114 160 104 152 Q94 144 85 152 Z" fill="#C97A6A"/></g>
+  <!-- tầng 1: mặt đất (cỏ, cây) -->
+  <g filter="url(#paperE)"><path d="M0 58 Q90 48 175 56 T350 54 V110 Q262 104 175 110 T0 110 Z" fill="#6F9A4E"/></g>
+  <g fill="#5E8A3A"><path d="M20 58 L25 40 L30 58 Z"/><path d="M34 57 L40 36 L45 57 Z"/><path d="M118 54 L123 38 L128 54 Z"/><path d="M250 54 L256 36 L261 54 Z"/><path d="M300 55 L305 40 L310 55 Z"/><path d="M314 55 L320 34 L326 55 Z"/></g>
+  <g filter="url(#paperE)"><rect x="182" y="40" width="8" height="24" rx="2" fill="#8A5E3B"/></g>
+  <g filter="url(#paperE)"><circle cx="186" cy="30" r="20" fill="#3F7A33"/></g>
+  <g filter="url(#paperE)"><circle cx="172" cy="38" r="12" fill="#4E8A3E"/></g>
+  <g filter="url(#paperE)"><circle cx="70" cy="56" r="5" fill="#E2A52A"/></g>
+</svg>

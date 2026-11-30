@@ -1,0 +1,835 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Explorer · Chơi: ráp hình hàng (row), từng ô một (SK-080 đợt 0)</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Phudu:wght@500;700;900&amp;family=Be+Vietnam+Pro:wght@400;600;700&amp;display=swap">
+<style>
+body{margin:0}
+a{color:#A93A27}a:hover{color:#1E1B18}
+@keyframes eLay { from { opacity: 0; translate: 0 -12px; scale: 1.03; } to { opacity: 1; translate: 0 0; scale: 1; } }
+@keyframes eRise { from { translate: 0 105%; } to { translate: 0 0; } }
+@keyframes eStamp { 0% { opacity: 0; scale: 1.7; } 55% { opacity: 1; scale: 0.9; } 78% { scale: 1.06; } 100% { opacity: 1; scale: 1; } }
+@keyframes ePop { 0% { opacity: 0; scale: 0.4; } 70% { opacity: 1; scale: 1.12; } 100% { opacity: 1; scale: 1; } }
+@keyframes eFall { 0% { opacity: 0; translate: 0 -70px; rotate: -50deg; } 15% { opacity: 1; } 100% { opacity: 1; translate: 0 0; rotate: 0deg; } }
+@keyframes eSlide { from { opacity: 0; translate: 28px 0; } to { opacity: 1; translate: 0 0; } }
+@keyframes eGrow { from { scale: 1 0; } to { scale: 1 1; } }
+@keyframes eSway { 0%, 100% { rotate: -3deg; } 50% { rotate: 3deg; } }
+@keyframes eNudge { 0%, 100% { translate: 0 0; } 20% { translate: 0 -5px; } 40% { translate: 0 0; } }
+.e-lay { animation: eLay 460ms cubic-bezier(.2, .8, .2, 1) backwards; animation-delay: var(--d, 0ms); }
+.e-rise { animation: eRise 440ms cubic-bezier(.2, .8, .2, 1) backwards; animation-delay: var(--d, 0ms); }
+.e-stamp { animation: eStamp 520ms cubic-bezier(.3, .7, .3, 1) backwards; animation-delay: var(--d, 0ms); }
+.e-pop { animation: ePop 380ms cubic-bezier(.3, .7, .3, 1.2) backwards; animation-delay: var(--d, 0ms); }
+.e-fall { animation: eFall 950ms cubic-bezier(.2, .7, .3, 1) backwards; animation-delay: var(--d, 0ms); }
+.e-slide { animation: eSlide 360ms cubic-bezier(.2, .8, .2, 1) backwards; animation-delay: var(--d, 0ms); }
+.e-grow { animation: eGrow 620ms cubic-bezier(.2, .8, .2, 1) backwards; animation-delay: var(--d, 0ms); transform-origin: 50% 100%; }
+.e-sway { animation: eSway 3.6s ease-in-out infinite; transform-origin: 50% 100%; }
+.e-nudge { animation: eNudge 2.8s ease-in-out 1.2s infinite; }
+.e-svg { transform-box: fill-box; transform-origin: 50% 50%; }
+.e-press { transition: translate 120ms ease, box-shadow 160ms ease, background-color 160ms ease; }
+.e-press:active { translate: 0 3px; }
+.e-flip { transition: rotate 560ms cubic-bezier(.3, .7, .3, 1), translate 120ms ease; transform-style: preserve-3d; }
+/* Riêng màn ráp hình arrange_board (SK-080 đợt 0). eHop, eMove, eHint1 chép từ màn giỏ SK-071/SK-084, số ms khớp spec trong SK-080. */
+@keyframes eHint1 { 0% { scale: 1; } 17.3% { scale: 1.06; } 40% { scale: 1; } 60% { scale: 1; } 77.3% { scale: 1.06; } 100% { scale: 1; } }
+@keyframes eHop { 0% { translate: 0 0; } 36% { translate: var(--hx, 0px) var(--hy, -28px); } 100% { translate: 0 0; } }
+@keyframes eMove { from { translate: var(--fx, 0px) var(--fy, 0px); scale: var(--fs, 1); opacity: var(--fo, 1); } to { translate: 0 0; scale: 1; opacity: 1; } }
+.e-hint1 { animation: eHint1 750ms cubic-bezier(.4, 0, .6, 1) backwards; animation-delay: var(--hd, 0ms); }
+.e-hop { animation: eHop 440ms cubic-bezier(.2, .8, .2, 1); }
+.e-move { animation: eMove var(--ms, 280ms) cubic-bezier(.2, .8, .2, 1) backwards; }
+.rm .e-lay, .rm .e-rise, .rm .e-stamp, .rm .e-pop, .rm .e-sway, .rm .e-nudge, .rm .e-hint1, .rm .e-hop, .rm .e-move { animation: none !important; }
+.rm .e-press { transition: none !important; }
+@media (prefers-reduced-motion: reduce) {
+  .e-lay, .e-rise, .e-stamp, .e-pop, .e-fall, .e-slide, .e-grow, .e-sway, .e-nudge { animation: none !important; }
+  .e-press, .e-flip { transition: none !important; }
+  .e-hint1, .e-hop, .e-move { animation: none !important; }
+}
+</style>
+</helmet>
+<div class="{{rootClass}}" style="width: 390px; height: 844px; box-sizing: border-box; position: relative; overflow: hidden; background: #F0E6CF; font-family: 'Be Vietnam Pro', 'Segoe UI', sans-serif; color: #1E1B18">
+  <svg width="0" height="0" aria-hidden="true" style="position: absolute">
+    <defs>
+      <filter id="paperE" x="-10%" y="-10%" width="120%" height="135%">
+        <feTurbulence type="fractalNoise" baseFrequency="0.04" numOctaves="2" seed="3" result="t"></feTurbulence>
+        <feDisplacementMap in="SourceGraphic" in2="t" scale="2.2" xChannelSelector="R" yChannelSelector="G" result="d"></feDisplacementMap>
+        <feDropShadow in="d" dx="0" dy="2.5" stdDeviation="1.8" flood-color="#5B3B17" flood-opacity="0.32"></feDropShadow>
+      </filter>
+      <symbol id="m-body" viewBox="0 0 100 100">
+        <rect x="48.5" y="9" width="3" height="18" rx="1.5" fill="#1E1B18"></rect>
+        <g filter="url(#paperE)"><circle cx="50" cy="9" r="6.5" fill="#E2A52A"></circle></g>
+        <g filter="url(#paperE)"><circle cx="50" cy="58" r="36" fill="#3B6E6A"></circle></g>
+        <g filter="url(#paperE)"><ellipse cx="50" cy="73" rx="21" ry="14" fill="#F0E6CF"></ellipse></g>
+        <circle cx="27" cy="62" r="4.5" fill="#A93A27" opacity="0.55"></circle><circle cx="73" cy="62" r="4.5" fill="#A93A27" opacity="0.55"></circle>
+      </symbol>
+      <symbol id="m-talk" viewBox="0 0 100 100">
+        <use href="#m-body"></use>
+        <g filter="url(#paperE)"><circle cx="38" cy="50" r="9.5" fill="#FBF6EA"></circle><circle cx="62" cy="50" r="9.5" fill="#FBF6EA"></circle></g>
+        <circle cx="40" cy="52" r="4.2" fill="#1E1B18"></circle><circle cx="64" cy="52" r="4.2" fill="#1E1B18"></circle>
+        <ellipse cx="50" cy="69.5" rx="7" ry="6" fill="#1E1B18"></ellipse><ellipse cx="50" cy="72.6" rx="4" ry="2.3" fill="#A93A27"></ellipse>
+      </symbol>
+      <symbol id="m-happy" viewBox="0 0 100 100">
+        <use href="#m-body"></use>
+        <path d="M29 54 Q38 39 47 54 Q38 47 29 54 Z" fill="#1E1B18"></path><path d="M53 54 Q62 39 71 54 Q62 47 53 54 Z" fill="#1E1B18"></path>
+        <path d="M38 64 Q50 83 62 64 Q50 70 38 64 Z" fill="#1E1B18"></path>
+      </symbol>
+      <symbol id="m-think" viewBox="0 0 100 100">
+        <use href="#m-body"></use>
+        <g filter="url(#paperE)"><circle cx="38" cy="50" r="9.5" fill="#FBF6EA"></circle><circle cx="62" cy="50" r="9.5" fill="#FBF6EA"></circle></g>
+        <circle cx="35.5" cy="46.5" r="4.2" fill="#1E1B18"></circle><circle cx="59.5" cy="46.5" r="4.2" fill="#1E1B18"></circle>
+        <ellipse cx="54" cy="69" rx="3.6" ry="3.3" fill="#1E1B18"></ellipse>
+      </symbol>
+      <symbol id="i-speaker" viewBox="0 0 24 24">
+        <path d="M3 9.5h4.2L13 4.8v14.4l-5.8-4.7H3z" fill="currentColor"></path>
+        <path d="M16.2 8.6a4.6 4.6 0 0 1 0 6.8M18.8 6a8.4 8.4 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"></path>
+      </symbol>
+      <!-- Ghim giấy "đặt sẵn" cho ô mốc (fixed) -->
+      <symbol id="i-pin" viewBox="0 0 28 28">
+        <g filter="url(#paperE)"><circle cx="14" cy="13" r="10" fill="#8A5E3B"></circle></g>
+        <circle cx="11" cy="10" r="3.4" fill="#B98B5A"></circle>
+      </symbol>
+      <!-- Hình thẻ giấy cắt tạm cho canvas (app dùng ảnh của gói theo chính sách ảnh). Khung 100 × 100. -->
+      <symbol id="p-egg" viewBox="0 0 100 100">
+        <g filter="url(#paperE)"><path d="M12 68 Q50 98 88 68 Q86 86 50 90 Q14 86 12 68 Z" fill="#8A5E3B"></path></g>
+        <g fill="#B98B5A"><path d="M18 72 L34 76 L33 79 L17 75 Z"></path><path d="M66 77 L83 72 L84 75 L67 80 Z"></path></g>
+        <g filter="url(#paperE)"><ellipse cx="50" cy="52" rx="21" ry="27" fill="#F7F0E1"></ellipse></g>
+        <ellipse cx="43" cy="42" rx="5" ry="8" fill="#FFFDF6"></ellipse>
+      </symbol>
+      <symbol id="p-chick" viewBox="0 0 100 100">
+        <g fill="#D9803A"><rect x="44" y="78" width="4" height="12" rx="2"></rect><rect x="56" y="78" width="4" height="12" rx="2"></rect></g>
+        <g filter="url(#paperE)"><ellipse cx="54" cy="62" rx="25" ry="21" fill="#F2C94C"></ellipse></g>
+        <g filter="url(#paperE)"><circle cx="40" cy="38" r="16" fill="#F2C94C"></circle></g>
+        <g filter="url(#paperE)"><ellipse cx="60" cy="62" rx="13" ry="9" fill="#E2A52A"></ellipse></g>
+        <path d="M24 38 L13 42 L24 45 Z" fill="#D9803A"></path>
+        <circle cx="35" cy="34" r="3" fill="#1E1B18"></circle>
+      </symbol>
+      <symbol id="p-hen" viewBox="0 0 100 100">
+        <g fill="#E2A52A"><rect x="44" y="76" width="4" height="15" rx="2"></rect><rect x="56" y="76" width="4" height="15" rx="2"></rect></g>
+        <g filter="url(#paperE)"><path d="M70 50 Q92 28 88 18 Q80 30 66 40 Z M72 58 Q96 46 94 34 Q84 46 68 50 Z" fill="#6E2216"></path></g>
+        <g filter="url(#paperE)"><ellipse cx="54" cy="60" rx="27" ry="20" fill="#B5653A"></ellipse></g>
+        <g filter="url(#paperE)"><circle cx="33" cy="36" r="13" fill="#B5653A"></circle></g>
+        <g filter="url(#paperE)"><path d="M25 25 Q28 15 33 22 Q36 13 40 23 Q44 18 43 28 Z" fill="#A93A27"></path></g>
+        <g filter="url(#paperE)"><ellipse cx="58" cy="60" rx="14" ry="9" fill="#8F4A28"></ellipse></g>
+        <path d="M20 35 L10 38 L20 41 Z" fill="#E2A52A"></path>
+        <path d="M24 43 Q22 52 27 50 Z" fill="#A93A27"></path>
+        <circle cx="29" cy="33" r="2.6" fill="#1E1B18"></circle>
+      </symbol>
+      <symbol id="p-spawn" viewBox="0 0 100 100">
+        <g filter="url(#paperE)" fill="#EEF3EF"><circle cx="34" cy="38" r="12"></circle><circle cx="56" cy="32" r="12"></circle><circle cx="72" cy="50" r="12"></circle><circle cx="46" cy="58" r="12"></circle><circle cx="28" cy="64" r="11"></circle><circle cx="64" cy="72" r="11"></circle></g>
+        <g fill="#2B3324"><circle cx="34" cy="38" r="4"></circle><circle cx="56" cy="32" r="4"></circle><circle cx="72" cy="50" r="4"></circle><circle cx="46" cy="58" r="4"></circle><circle cx="28" cy="64" r="3.6"></circle><circle cx="64" cy="72" r="3.6"></circle></g>
+      </symbol>
+      <symbol id="p-tadpole" viewBox="0 0 100 100">
+        <g filter="url(#paperE)"><path d="M48 46 Q70 38 90 54 Q72 50 66 58 Q60 62 50 58 Z" fill="#5E6E4A"></path></g>
+        <g filter="url(#paperE)"><ellipse cx="38" cy="52" rx="19" ry="15" fill="#4A5A3A"></ellipse></g>
+        <circle cx="30" cy="47" r="4.5" fill="#FBF6EA"></circle><circle cx="29" cy="47" r="2.2" fill="#1E1B18"></circle>
+      </symbol>
+      <symbol id="p-froglet" viewBox="0 0 100 100">
+        <g filter="url(#paperE)"><path d="M60 56 Q80 54 88 64 Q74 64 62 66 Z" fill="#5E8A3A"></path></g>
+        <g filter="url(#paperE)" fill="#5E8A3A"><ellipse cx="34" cy="70" rx="12" ry="6"></ellipse><ellipse cx="62" cy="70" rx="12" ry="6"></ellipse></g>
+        <g filter="url(#paperE)"><ellipse cx="48" cy="58" rx="22" ry="15" fill="#7FA84E"></ellipse></g>
+        <g filter="url(#paperE)" fill="#7FA84E"><circle cx="38" cy="45" r="7"></circle><circle cx="56" cy="45" r="7"></circle></g>
+        <circle cx="38" cy="44" r="3" fill="#1E1B18"></circle><circle cx="56" cy="44" r="3" fill="#1E1B18"></circle>
+      </symbol>
+      <symbol id="p-frog" viewBox="0 0 100 100">
+        <g filter="url(#paperE)"><path d="M8 82 Q50 66 92 82 Q50 98 8 82 Z" fill="#3F7A33"></path></g>
+        <g filter="url(#paperE)" fill="#5E8A3A"><ellipse cx="26" cy="70" rx="15" ry="8"></ellipse><ellipse cx="74" cy="70" rx="15" ry="8"></ellipse></g>
+        <g filter="url(#paperE)"><ellipse cx="50" cy="58" rx="27" ry="20" fill="#7FA84E"></ellipse></g>
+        <ellipse cx="50" cy="66" rx="15" ry="9" fill="#C9D99A"></ellipse>
+        <g filter="url(#paperE)" fill="#7FA84E"><circle cx="37" cy="40" r="10"></circle><circle cx="63" cy="40" r="10"></circle></g>
+        <circle cx="37" cy="39" r="5.5" fill="#FBF6EA"></circle><circle cx="63" cy="39" r="5.5" fill="#FBF6EA"></circle>
+        <circle cx="38" cy="40" r="3" fill="#1E1B18"></circle><circle cx="64" cy="40" r="3" fill="#1E1B18"></circle>
+      </symbol>
+      <symbol id="p-mouse" viewBox="0 0 100 100">
+        <g filter="url(#paperE)"><path d="M70 66 Q92 64 90 46 Q88 38 82 40 Q86 46 84 54 Q80 62 68 60 Z" fill="#7D7368"></path></g>
+        <g filter="url(#paperE)"><ellipse cx="52" cy="62" rx="24" ry="16" fill="#9C9184"></ellipse></g>
+        <g filter="url(#paperE)" fill="#9C9184"><circle cx="30" cy="42" r="10"></circle></g>
+        <circle cx="30" cy="42" r="5.5" fill="#E9C3B5"></circle>
+        <g filter="url(#paperE)"><path d="M18 64 Q22 48 38 50 Q42 60 34 66 Z" fill="#9C9184"></path></g>
+        <circle cx="27" cy="57" r="2.4" fill="#1E1B18"></circle><circle cx="17" cy="63" r="2.6" fill="#A93A27"></circle>
+      </symbol>
+      <symbol id="p-dog" viewBox="0 0 100 100">
+        <g filter="url(#paperE)"><ellipse cx="50" cy="77" rx="24" ry="15" fill="#D9A066"></ellipse></g>
+        <g filter="url(#paperE)"><circle cx="50" cy="42" r="22" fill="#D9A066"></circle></g>
+        <g filter="url(#paperE)" fill="#8A5E3B"><path d="M31 28 Q16 34 21 58 Q31 54 33 42 Z"></path><path d="M69 28 Q84 34 79 58 Q69 54 67 42 Z"></path></g>
+        <g filter="url(#paperE)"><ellipse cx="50" cy="53" rx="10" ry="8" fill="#EFD9B8"></ellipse></g>
+        <ellipse cx="50" cy="49" rx="4" ry="3" fill="#1E1B18"></ellipse>
+        <circle cx="42" cy="39" r="3.6" fill="#1E1B18"></circle><circle cx="58" cy="39" r="3.6" fill="#1E1B18"></circle>
+      </symbol>
+      <symbol id="p-elephant" viewBox="0 0 100 100">
+        <g filter="url(#paperE)" fill="#7D8385"><rect x="34" y="62" width="11" height="26" rx="4"></rect><rect x="66" y="62" width="11" height="26" rx="4"></rect></g>
+        <g filter="url(#paperE)"><ellipse cx="60" cy="56" rx="30" ry="22" fill="#8E9496"></ellipse></g>
+        <g filter="url(#paperE)"><path d="M30 44 Q14 50 16 70 Q14 82 22 86 Q26 80 22 74 Q24 62 34 58 Z" fill="#8E9496"></path></g>
+        <g filter="url(#paperE)"><circle cx="34" cy="44" r="15" fill="#8E9496"></circle></g>
+        <g filter="url(#paperE)"><ellipse cx="46" cy="46" rx="11" ry="15" fill="#7D8385"></ellipse></g>
+        <path d="M24 56 Q18 60 22 64 Q24 60 28 59 Z" fill="#FBF6EA"></path>
+        <circle cx="30" cy="40" r="2.6" fill="#1E1B18"></circle>
+      </symbol>
+      <symbol id="p-duck" viewBox="0 0 100 100">
+        <g filter="url(#paperE)"><path d="M0 74 Q25 68 50 74 T100 74 V100 H0 Z" fill="#6E93AE"></path></g>
+        <g filter="url(#paperE)"><path d="M26 62 Q30 80 56 80 Q82 80 86 60 Q70 66 58 60 Z" fill="#FBF8F1"></path></g>
+        <g filter="url(#paperE)"><path d="M48 62 Q62 52 80 58 Q70 68 52 68 Z" fill="#E9E2D2"></path></g>
+        <g filter="url(#paperE)"><circle cx="36" cy="44" r="13" fill="#FBF8F1"></circle></g>
+        <g filter="url(#paperE)"><path d="M22 46 L10 49 L23 52 Z" fill="#E2A52A"></path></g>
+        <circle cx="32" cy="41" r="2.6" fill="#1E1B18"></circle>
+      </symbol>
+      <symbol id="p-fish" viewBox="0 0 100 100">
+        <g filter="url(#paperE)"><path d="M66 50 L93 32 L87 50 L93 68 Z" fill="#B85A2E"></path></g>
+        <g filter="url(#paperE)"><path d="M34 34 Q48 14 64 35 Z" fill="#B85A2E"></path></g>
+        <g filter="url(#paperE)"><ellipse cx="44" cy="50" rx="30" ry="20" fill="#D9803A"></ellipse></g>
+        <path d="M40 33 Q 30 50 40 67 Q 36 50 43 33.5 Z" fill="#B85A2E"></path>
+        <g filter="url(#paperE)"><circle cx="26" cy="46" r="5.2" fill="#FBF6EA"></circle></g>
+        <circle cx="25.5" cy="46" r="3" fill="#1E1B18"></circle>
+      </symbol>
+      <symbol id="p-snail" viewBox="0 0 100 100">
+        <g filter="url(#paperE)"><path d="M0 80 Q50 74 100 80 V100 H0 Z" fill="#8A6E4E"></path></g>
+        <g filter="url(#paperE)"><path d="M14 78 Q16 64 30 66 L70 70 Q84 72 86 78 Z" fill="#D9B48A"></path></g>
+        <g fill="#D9B48A"><rect x="18" y="48" width="3.5" height="20" rx="1.7" transform="rotate(-12 20 58)"></rect><rect x="27" y="50" width="3.5" height="18" rx="1.7" transform="rotate(8 29 59)"></rect></g>
+        <circle cx="16" cy="48" r="3" fill="#1E1B18"></circle><circle cx="31" cy="50" r="3" fill="#1E1B18"></circle>
+        <g filter="url(#paperE)"><circle cx="58" cy="50" r="23" fill="#B5653A"></circle></g>
+        <g filter="url(#paperE)"><circle cx="60" cy="50" r="14" fill="#D98B4A"></circle></g>
+        <circle cx="62" cy="50" r="6" fill="#B5653A"></circle>
+      </symbol>
+      <symbol id="p-spring" viewBox="0 0 100 100">
+        <g filter="url(#paperE)"><path d="M4 76 L42 18 L80 76 Z" fill="#7D8A8C"></path></g>
+        <path d="M33 32 L42 18 L51 32 L46 30 L42 35 L38 30 Z" fill="#FBF6EA"></path>
+        <g filter="url(#paperE)"><path d="M0 70 Q40 60 100 68 V100 H0 Z" fill="#6F9A4E"></path></g>
+        <g filter="url(#paperE)"><ellipse cx="56" cy="72" rx="13" ry="5" fill="#6E93AE"></ellipse></g>
+        <path d="M62 76 Q70 84 66 92 Q76 86 70 76 Z" fill="#6E93AE"></path>
+      </symbol>
+      <symbol id="p-stream" viewBox="0 0 100 100">
+        <g filter="url(#paperE)"><path d="M44 0 Q30 24 50 46 Q68 66 50 100 H62 Q80 66 62 44 Q44 24 56 0 Z" fill="#6E93AE"></path></g>
+        <g filter="url(#paperE)" fill="#9C9184"><ellipse cx="34" cy="40" rx="7" ry="4.5"></ellipse><ellipse cx="72" cy="72" rx="8" ry="5"></ellipse><ellipse cx="40" cy="84" rx="6" ry="4"></ellipse></g>
+        <g filter="url(#paperE)" fill="#3F7A33"><circle cx="16" cy="20" r="9"></circle><circle cx="84" cy="30" r="8"></circle></g>
+      </symbol>
+      <symbol id="p-river" viewBox="0 0 100 100">
+        <g filter="url(#paperE)"><path d="M0 34 Q40 44 60 36 Q80 28 100 34 V70 Q78 62 58 72 Q34 82 0 72 Z" fill="#5F86A0"></path></g>
+        <path d="M10 52 Q30 56 48 52 L48 55 Q30 59 10 55 Z M60 48 Q72 45 86 48 L86 51 Q72 48 60 51 Z" fill="#8FB0C4"></path>
+        <g filter="url(#paperE)" fill="#3F7A33"><circle cx="18" cy="20" r="9"></circle><circle cx="36" cy="16" r="7"></circle><circle cx="80" cy="86" r="9"></circle></g>
+        <g fill="#8A5E3B"><rect x="17" y="26" width="2.5" height="8"></rect><rect x="35" y="20" width="2.5" height="9"></rect><rect x="79" y="92" width="2.5" height="8"></rect></g>
+      </symbol>
+      <symbol id="p-sea" viewBox="0 0 100 100">
+        <g filter="url(#paperE)"><circle cx="72" cy="26" r="13" fill="#E2A52A"></circle></g>
+        <g filter="url(#paperE)"><path d="M0 50 Q12 44 25 50 T50 50 T75 50 T100 50 V100 H0 Z" fill="#6E93AE"></path></g>
+        <g filter="url(#paperE)"><path d="M0 64 Q12 58 25 64 T50 64 T75 64 T100 64 V100 H0 Z" fill="#4F7A92"></path></g>
+        <g filter="url(#paperE)"><path d="M0 80 Q12 74 25 80 T50 80 T75 80 T100 80 V100 H0 Z" fill="#2E4A6E"></path></g>
+      </symbol>
+      <symbol id="p-vapour" viewBox="0 0 100 100">
+        <g filter="url(#paperE)"><circle cx="18" cy="18" r="10" fill="#E2A52A"></circle></g>
+        <g filter="url(#paperE)"><path d="M0 74 Q25 68 50 74 T100 74 V100 H0 Z" fill="#4F7A92"></path></g>
+        <g filter="url(#paperE)" fill="#FBF6EA">
+          <path d="M30 70 Q22 60 30 50 Q38 40 30 28 L36 28 Q44 40 36 50 Q28 60 36 70 Z"></path>
+          <path d="M50 66 Q42 56 50 46 Q58 36 50 22 L56 22 Q64 36 56 46 Q48 56 56 66 Z"></path>
+          <path d="M70 70 Q62 60 70 50 Q78 40 70 30 L76 30 Q84 40 76 50 Q68 60 76 70 Z"></path>
+        </g>
+      </symbol>
+      <symbol id="p-cloud" viewBox="0 0 100 100">
+        <g filter="url(#paperE)"><path d="M18 66 Q8 66 8 56 Q8 44 22 44 Q24 28 42 28 Q54 18 68 30 Q86 28 88 46 Q96 50 94 60 Q92 68 82 68 Z" fill="#E2E8EA"></path></g>
+        <g filter="url(#paperE)"><path d="M24 60 Q14 60 15 52 Q16 44 26 46 Q28 34 42 35 Q54 26 64 37 Q80 36 80 50 Q88 52 86 58 Q84 62 78 62 Z" fill="#FBF6EA"></path></g>
+        <g fill="#6E93AE"><path d="M34 72 Q30 80 34 82 Q38 80 34 72 Z"></path><path d="M54 74 Q50 82 54 84 Q58 82 54 74 Z"></path><path d="M72 72 Q68 80 72 82 Q76 80 72 72 Z"></path></g>
+      </symbol>
+      <symbol id="p-drop" viewBox="0 0 100 100">
+        <g filter="url(#paperE)"><path d="M50 14 Q28 44 28 60 Q28 82 50 82 Q72 82 72 60 Q72 44 50 14 Z" fill="#6E93AE"></path></g>
+        <path d="M40 56 Q40 46 46 40 Q44 50 46 60 Z" fill="#A9C4D4"></path>
+      </symbol>
+      <symbol id="p-puddle" viewBox="0 0 100 100">
+        <g filter="url(#paperE)"><ellipse cx="50" cy="66" rx="36" ry="12" fill="#6E93AE"></ellipse></g>
+        <g fill="#8FB0C4"><path d="M30 64 Q40 60 50 64 Q40 62 30 64 Z"></path><ellipse cx="60" cy="68" rx="8" ry="2.4"></ellipse></g>
+        <g fill="#6E93AE"><path d="M30 30 Q27 36 30 38 Q33 36 30 30 Z"></path><path d="M62 22 Q59 28 62 30 Q65 28 62 22 Z"></path><path d="M74 38 Q71 44 74 46 Q77 44 74 38 Z"></path></g>
+      </symbol>
+      <symbol id="p-pond" viewBox="0 0 100 100">
+        <g filter="url(#paperE)"><ellipse cx="50" cy="62" rx="42" ry="20" fill="#5F86A0"></ellipse></g>
+        <g filter="url(#paperE)"><path d="M58 62 A9 5 0 1 0 72 60 L65 61 Z" fill="#3F7A33"></path></g>
+        <g filter="url(#paperE)" fill="#5E8A3A"><rect x="14" y="30" width="3" height="30" rx="1.5"></rect><rect x="20" y="24" width="3" height="34" rx="1.5"></rect><rect x="82" y="32" width="3" height="28" rx="1.5"></rect></g>
+        <g fill="#8A5E3B"><rect x="19" y="18" width="5" height="12" rx="2.5"></rect><rect x="13" y="26" width="5" height="10" rx="2.5"></rect></g>
+      </symbol>
+      <symbol id="p-lake" viewBox="0 0 100 100">
+        <g filter="url(#paperE)"><path d="M0 50 L22 22 L40 44 L60 16 L86 46 L100 36 V56 H0 Z" fill="#7D8A8C"></path></g>
+        <path d="M54 24 L60 16 L66 24 L62 23 L60 26 L57 23 Z" fill="#FBF6EA"></path>
+        <g filter="url(#paperE)"><path d="M0 52 Q50 46 100 52 V90 Q50 98 0 90 Z" fill="#4F7A92"></path></g>
+        <path d="M14 66 H40 V69 H14 Z M54 74 H86 V77 H54 Z" fill="#8FB0C4"></path>
+        <g filter="url(#paperE)"><path d="M0 88 Q50 82 100 88 V100 H0 Z" fill="#6F9A4E"></path></g>
+      </symbol>
+      <symbol id="p-surface" viewBox="0 0 100 100">
+        <g filter="url(#paperE)"><path d="M0 56 Q50 50 100 56 V100 H0 Z" fill="#9A6E48"></path></g>
+        <g filter="url(#paperE)"><path d="M0 48 Q50 42 100 48 V64 Q50 58 0 64 Z" fill="#6F9A4E"></path></g>
+        <g fill="#5E8A3A"><path d="M14 48 L18 32 L22 48 Z"></path><path d="M24 47 L30 28 L34 47 Z"></path><path d="M62 46 L66 30 L70 46 Z"></path><path d="M78 47 L84 34 L88 47 Z"></path></g>
+        <g filter="url(#paperE)"><circle cx="48" cy="34" r="6" fill="#E2A52A"></circle></g>
+        <rect x="47" y="38" width="2.4" height="10" fill="#5E8A3A"></rect>
+      </symbol>
+      <symbol id="p-soil" viewBox="0 0 100 100">
+        <g fill="#7A5232"><ellipse cx="22" cy="26" rx="10" ry="6"></ellipse><ellipse cx="72" cy="20" rx="12" ry="7"></ellipse><ellipse cx="80" cy="70" rx="10" ry="6"></ellipse><ellipse cx="28" cy="78" rx="12" ry="7"></ellipse></g>
+        <g filter="url(#paperE)"><path d="M46 0 L52 0 Q50 20 58 34 Q66 46 60 62 L57 61 Q62 47 54 36 Q46 22 46 0 Z M52 30 Q40 38 34 52 L37 53 Q42 40 54 33 Z" fill="#D7B48A"></path></g>
+        <g filter="url(#paperE)"><path d="M18 50 Q26 44 34 50 Q42 56 50 50 L51 54 Q42 60 34 54 Q26 48 19 54 Z" fill="#C97A6A"></path></g>
+      </symbol>
+      <symbol id="p-aquifer" viewBox="0 0 100 100">
+        <g filter="url(#paperE)" fill="#6E93AE"><path d="M14 30 Q24 24 32 32 Q30 42 18 40 Z"></path><path d="M54 18 Q66 14 70 24 Q64 32 54 28 Z"></path><path d="M40 56 Q52 50 58 60 Q52 70 40 66 Z"></path><path d="M74 62 Q86 58 88 70 Q80 78 72 72 Z"></path><path d="M12 76 Q22 70 28 80 Q20 88 12 84 Z"></path></g>
+        <g filter="url(#paperE)" fill="#BFA272"><ellipse cx="38" cy="28" rx="7" ry="5"></ellipse><ellipse cx="80" cy="36" rx="8" ry="5.5"></ellipse><ellipse cx="22" cy="56" rx="8" ry="5"></ellipse><ellipse cx="66" cy="44" rx="6" ry="4.5"></ellipse><ellipse cx="50" cy="84" rx="9" ry="5.5"></ellipse><ellipse cx="86" cy="88" rx="6" ry="4"></ellipse></g>
+      </symbol>
+      <symbol id="p-rock" viewBox="0 0 100 100">
+        <g filter="url(#paperE)"><path d="M4 8 L46 6 L50 40 L8 44 Z" fill="#8E847A"></path></g>
+        <g filter="url(#paperE)"><path d="M54 6 L96 10 L94 46 L56 42 Z" fill="#6A6058"></path></g>
+        <g filter="url(#paperE)"><path d="M6 50 L38 48 L36 94 L4 92 Z" fill="#6A6058"></path></g>
+        <g filter="url(#paperE)"><path d="M42 50 L96 52 L94 94 L40 96 Z" fill="#8E847A"></path></g>
+      </symbol>
+
+      <!-- Nền ao 3 tầng cho Explorer stack (canvas; bài thật dùng background_image của bài) -->
+      <symbol id="bg-pond" viewBox="0 0 350 450">
+        <rect width="350" height="450" fill="#DCE6E4"></rect>
+        <g filter="url(#paperE)"><path d="M0 96 Q44 88 88 96 T175 96 T262 96 T350 96 V450 H0 Z" fill="#8FB3C2"></path></g>
+        <g filter="url(#paperE)"><path d="M0 160 Q88 152 175 158 T350 156 V450 H0 Z" fill="#6E93AE"></path></g>
+        <g filter="url(#paperE)"><path d="M0 312 Q88 300 175 310 T350 306 V450 H0 Z" fill="#8A6E4E"></path></g>
+        <g filter="url(#paperE)" fill="#A88A64"><ellipse cx="40" cy="360" rx="14" ry="7"></ellipse><ellipse cx="300" cy="380" rx="16" ry="8"></ellipse><ellipse cx="250" cy="420" rx="12" ry="6"></ellipse><ellipse cx="70" cy="420" rx="10" ry="5"></ellipse></g>
+        <g filter="url(#paperE)" fill="#5E8A3A"><rect x="22" y="40" width="5" height="140" rx="2.5"></rect><rect x="34" y="28" width="5" height="150" rx="2.5"></rect><rect x="312" y="50" width="5" height="130" rx="2.5"></rect><rect x="324" y="36" width="5" height="146" rx="2.5"></rect><rect x="300" y="200" width="5" height="120" rx="2.5"></rect><rect x="40" y="220" width="5" height="100" rx="2.5"></rect></g>
+        <g fill="#8A5E3B"><rect x="32" y="16" width="9" height="22" rx="4.5"></rect><rect x="322" y="24" width="9" height="20" rx="4.5"></rect></g>
+        <g filter="url(#paperE)"><circle cx="292" cy="30" r="16" fill="#E2A52A"></circle></g>
+      </symbol>
+      <!-- Nền giấy cắt, chép từ design/play-ui/export/arrange-bg/nuoc-ngam.svg -->
+      <symbol id="bg-gw" viewBox="0 0 350 420">
+  <!-- Nền giấy cắt "tầng nước ngầm" (Sông hồ bài 5, SK-080 đợt 0). Style E: không nét viền, không chữ, không gradient. Bốn tầng cao bằng nhau: mặt đất 0–105 · đất 105–210 · tầng nước ngầm 210–315 · đá 315–420. Designer 28–29/11, chờ Duy duyệt. -->
+  
+  <rect width="350" height="420" fill="#DCE6E4"></rect>
+  <g filter="url(#paperE)"><path d="M248 30 Q240 30 240 22 Q240 14 250 14 Q254 4 266 6 Q276 0 284 10 Q296 10 296 20 Q296 30 286 30 Z" fill="#FBF6EA"></path></g>
+  <g fill="#6E93AE"><path d="M254 38 Q251 44 254 46 Q257 44 254 38 Z"></path><path d="M270 42 Q267 48 270 50 Q273 48 270 42 Z"></path><path d="M286 36 Q283 42 286 44 Q289 42 286 36 Z"></path></g>
+  <!-- tầng 4: đá -->
+  <g filter="url(#paperE)"><path d="M0 318 Q90 310 175 316 T350 314 V420 H0 Z" fill="#7D7368"></path></g>
+  <g filter="url(#paperE)" fill="#6A6058"><path d="M8 336 L70 330 L76 372 L12 378 Z"></path><path d="M150 332 L214 336 L210 380 L146 376 Z"></path><path d="M262 340 L340 334 L344 376 L266 382 Z"></path></g>
+  <g filter="url(#paperE)" fill="#8E847A"><path d="M84 336 L140 334 L142 380 L86 384 Z"></path><path d="M220 338 L256 336 L258 384 L222 386 Z"></path><path d="M20 386 L104 390 L100 420 L16 420 Z"></path><path d="M180 388 L290 386 L292 420 L178 420 Z"></path></g>
+  <g filter="url(#paperE)" fill="#5E554E"><path d="M110 390 L170 388 L172 420 L108 420 Z"></path><path d="M300 388 L350 386 V420 H298 Z"></path></g>
+  <!-- tầng 3: tầng nước ngầm (cát sỏi, nước lấp kẽ) -->
+  <g filter="url(#paperE)"><path d="M0 212 Q88 204 175 210 T350 208 V322 Q262 316 175 322 T0 322 Z" fill="#D8C08E"></path></g>
+  <path d="M0 214 Q88 206 175 212 T350 210 V226 Q262 220 175 226 T0 226 Z" fill="#8FB0C4"></path>
+  <g filter="url(#paperE)" fill="#6E93AE">
+    <path d="M14 246 Q30 238 40 250 Q34 262 18 258 Z"></path><path d="M70 270 Q86 262 94 274 Q88 286 72 282 Z"></path><path d="M120 240 Q136 234 142 246 Q134 256 120 252 Z"></path>
+    <path d="M168 280 Q184 272 192 284 Q186 296 170 292 Z"></path><path d="M214 246 Q230 240 236 252 Q228 262 214 258 Z"></path><path d="M262 284 Q278 276 286 288 Q280 300 264 296 Z"></path>
+    <path d="M306 248 Q322 242 330 254 Q322 264 308 260 Z"></path><path d="M36 296 Q50 290 56 300 Q50 310 38 306 Z"></path><path d="M228 298 Q240 292 246 302 Q240 310 228 306 Z"></path>
+  </g>
+  <g filter="url(#paperE)" fill="#BFA272">
+    <ellipse cx="54" cy="248" rx="9" ry="6"></ellipse><ellipse cx="100" cy="246" rx="8" ry="5"></ellipse><ellipse cx="160" cy="254" rx="10" ry="6"></ellipse><ellipse cx="196" cy="240" rx="7" ry="5"></ellipse>
+    <ellipse cx="252" cy="262" rx="9" ry="6"></ellipse><ellipse cx="296" cy="240" rx="8" ry="5"></ellipse><ellipse cx="22" cy="282" rx="8" ry="5"></ellipse><ellipse cx="124" cy="290" rx="9" ry="6"></ellipse>
+    <ellipse cx="208" cy="300" rx="8" ry="5"></ellipse><ellipse cx="320" cy="292" rx="9" ry="6"></ellipse><ellipse cx="88" cy="306" rx="7" ry="4.5"></ellipse><ellipse cx="290" cy="306" rx="7" ry="4.5"></ellipse>
+  </g>
+  <!-- tầng 2: đất (rễ cây, giun) -->
+  <g filter="url(#paperE)"><path d="M0 104 Q90 96 175 102 T350 100 V216 Q262 210 175 216 T0 216 Z" fill="#9A6E48"></path></g>
+  <g fill="#7A5232"><ellipse cx="34" cy="140" rx="14" ry="8"></ellipse><ellipse cx="110" cy="178" rx="16" ry="8"></ellipse><ellipse cx="250" cy="150" rx="15" ry="8"></ellipse><ellipse cx="318" cy="186" rx="14" ry="7"></ellipse><ellipse cx="60" cy="196" rx="12" ry="6"></ellipse><ellipse cx="290" cy="124" rx="10" ry="6"></ellipse></g>
+  <g filter="url(#paperE)"><path d="M182 104 L190 104 Q188 132 200 150 Q212 168 204 196 L199 195 Q206 170 195 153 Q182 134 182 104 Z M188 128 Q170 138 160 160 L165 162 Q174 142 191 134 Z M196 160 Q214 168 222 186 L217 188 Q210 172 194 166 Z" fill="#D7B48A"></path></g>
+  <g filter="url(#paperE)"><path d="M84 146 Q94 138 104 146 Q114 154 124 146 L125 151 Q114 160 104 152 Q94 144 85 152 Z" fill="#C97A6A"></path></g>
+  <!-- tầng 1: mặt đất (cỏ, cây) -->
+  <g filter="url(#paperE)"><path d="M0 58 Q90 48 175 56 T350 54 V110 Q262 104 175 110 T0 110 Z" fill="#6F9A4E"></path></g>
+  <g fill="#5E8A3A"><path d="M20 58 L25 40 L30 58 Z"></path><path d="M34 57 L40 36 L45 57 Z"></path><path d="M118 54 L123 38 L128 54 Z"></path><path d="M250 54 L256 36 L261 54 Z"></path><path d="M300 55 L305 40 L310 55 Z"></path><path d="M314 55 L320 34 L326 55 Z"></path></g>
+  <g filter="url(#paperE)"><rect x="182" y="40" width="8" height="24" rx="2" fill="#8A5E3B"></rect></g>
+  <g filter="url(#paperE)"><circle cx="186" cy="30" r="20" fill="#3F7A33"></circle></g>
+  <g filter="url(#paperE)"><circle cx="172" cy="38" r="12" fill="#4E8A3E"></circle></g>
+  <g filter="url(#paperE)"><circle cx="70" cy="56" r="5" fill="#E2A52A"></circle></g>
+</symbol>
+      <!-- Nền giấy cắt, chép từ design/play-ui/export/arrange-bg/vong-tuan-hoan-nuoc.svg -->
+      <symbol id="bg-cycle" viewBox="0 0 350 420">
+  <!-- Nền giấy cắt "vòng tuần hoàn của nước" (Sông hồ bài 6, SK-080 đợt 0). Style E: không nét viền, không chữ, không mũi tên (mũi tên và nhãn do app vẽ). Bốn góc khớp bốn ô của vòng: biển (dưới trái, ô mốc) · hơi nước (trên trái) · mây (trên phải) · sông trên núi (dưới phải). Designer 28–29/11, chờ Duy duyệt. -->
+  
+  <rect width="350" height="420" fill="#DCE6E4"></rect>
+  <!-- mặt trời giữa trên -->
+  <g filter="url(#paperE)"><circle cx="175" cy="58" r="30" fill="#F0C873"></circle></g>
+  <g filter="url(#paperE)"><circle cx="175" cy="58" r="21" fill="#E2A52A"></circle></g>
+  <!-- mây trên phải, mưa rơi xuống núi -->
+  <g filter="url(#paperE)"><path d="M228 118 Q214 118 214 104 Q214 90 232 90 Q236 70 258 70 Q272 58 290 72 Q314 70 318 92 Q332 96 330 108 Q328 118 314 118 Z" fill="#C9D3D8"></path></g>
+  <g filter="url(#paperE)"><path d="M236 110 Q224 110 225 100 Q226 90 240 92 Q244 78 260 80 Q274 70 286 82 Q306 80 306 98 Q316 100 314 106 Q312 110 304 110 Z" fill="#FBF6EA"></path></g>
+  <g fill="#6E93AE"><path d="M246 140 Q242 148 246 150 Q250 148 246 140 Z"></path><path d="M266 156 Q262 164 266 166 Q270 164 266 156 Z"></path><path d="M286 138 Q282 146 286 148 Q290 146 286 138 Z"></path><path d="M304 158 Q300 166 304 168 Q308 166 304 158 Z"></path><path d="M256 178 Q252 186 256 188 Q260 186 256 178 Z"></path><path d="M296 186 Q292 194 296 196 Q300 194 296 186 Z"></path></g>
+  <!-- núi phải -->
+  <g filter="url(#paperE)"><path d="M168 330 L268 186 L350 300 V330 Z" fill="#7D8A8C"></path></g>
+  <path d="M248 214 L268 186 L288 214 L278 210 L268 220 L258 210 Z" fill="#FBF6EA"></path>
+  <g filter="url(#paperE)"><path d="M232 330 L310 226 L350 270 V330 Z" fill="#6A7779"></path></g>
+  <path d="M296 244 L310 226 L324 244 L316 241 L310 248 L304 241 Z" fill="#FBF6EA"></path>
+  <!-- đồi xanh và sông từ núi chảy về biển -->
+  <g filter="url(#paperE)"><path d="M120 336 Q200 296 260 300 Q310 296 350 290 V420 H120 Z" fill="#7FA06A"></path></g>
+  <g filter="url(#paperE)"><path d="M150 372 Q230 340 350 344 V420 H150 Z" fill="#5E8A4A"></path></g>
+  <g filter="url(#paperE)"><path d="M276 252 Q284 290 262 318 Q236 350 196 360 Q160 370 128 368 L128 382 Q168 384 204 374 Q250 362 274 326 Q296 292 284 252 Z" fill="#6E93AE"></path></g>
+  <g filter="url(#paperE)" fill="#3F7A33"><circle cx="318" cy="318" r="10"></circle><circle cx="336" cy="328" r="8"></circle><circle cx="214" cy="322" r="8"></circle><circle cx="298" cy="360" r="9"></circle></g>
+  <!-- biển dưới trái và hơi nước bốc lên -->
+  <g filter="url(#paperE)"><path d="M0 300 Q20 292 40 300 T80 300 T120 300 T160 300 Q170 330 150 360 Q130 390 120 420 H0 Z" fill="#6E93AE"></path></g>
+  <g filter="url(#paperE)"><path d="M0 330 Q20 322 40 330 T80 330 T120 330 Q132 352 120 380 Q110 400 104 420 H0 Z" fill="#4F7A92"></path></g>
+  <g filter="url(#paperE)"><path d="M0 364 Q20 356 40 364 T80 364 T110 364 Q104 392 96 420 H0 Z" fill="#2E4A6E"></path></g>
+  <g filter="url(#paperE)" fill="#FBF6EA">
+    <path d="M46 282 Q38 270 46 258 Q54 246 46 232 L52 232 Q60 246 52 258 Q44 270 52 282 Z"></path>
+    <path d="M78 276 Q70 264 78 252 Q86 240 78 224 L84 224 Q92 240 84 252 Q76 264 84 276 Z"></path>
+    <path d="M110 284 Q102 272 110 260 Q118 248 110 236 L116 236 Q124 248 116 260 Q108 272 116 284 Z"></path>
+  </g>
+</symbol>
+    </defs>
+  </svg>
+
+  <svg width="390" height="844" aria-hidden="true" style="position: absolute; left: 0; top: 0; z-index: 0">
+    <filter id="fiberE" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="0.02 0.5" numOctaves="2" seed="4"></feTurbulence><feColorMatrix type="matrix" values="0 0 0 0 0.45  0 0 0 0 0.35  0 0 0 0 0.2  0 0 0 0.9 -0.35"></feColorMatrix></filter>
+    <filter id="diepE" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="1" seed="21"></feTurbulence><feColorMatrix type="matrix" values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 11 -7.2"></feColorMatrix></filter>
+    <rect width="390" height="844" filter="url(#fiberE)" opacity="0.25"></rect>
+    <rect width="390" height="844" filter="url(#diepE)" opacity="0.8"></rect>
+  </svg>
+
+  <div style="position: relative; z-index: 1; height: 844px; box-sizing: border-box; padding: {{pad}}; display: flex; flex-direction: column; gap: {{gap}}">
+    <!-- Explorer: header 72 và hàng lời 122 như màn giỏ Explorer -->
+    <sc-if value="{{isE}}">
+      <div class="e-lay" style="display: flex; align-items: center; gap: 12px; height: 72px; flex-shrink: 0">
+        <a href="Explorer-Learn.dc.html" class="e-press" aria-label="Quay lại phần học" style="display: block; width: 72px; height: 72px; flex-shrink: 0">
+          <svg width="72" height="72" viewBox="0 0 72 72" aria-hidden="true"><g filter="url(#paperE)"><circle cx="36" cy="35" r="32" fill="#FBF6EA"></circle></g><path d="M40 23L28 35l12 12" fill="none" stroke="#1E1B18" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+        </a>
+        <div style="flex: 1; display: flex; flex-direction: column; align-items: center; gap: 4px; padding-right: 72px">
+          <svg width="150" height="36" viewBox="0 0 150 36" role="img" aria-label="Bước 3 trên 4: Chơi">
+            <g filter="url(#paperE)"><rect x="3" y="3" width="30" height="30" rx="2" fill="#A93A27"></rect><rect x="41" y="3" width="30" height="30" rx="2" fill="#A93A27"></rect><rect x="79" y="3" width="30" height="30" rx="2" fill="#E2A52A"></rect><rect x="117" y="3" width="30" height="30" rx="2" fill="#E2D4B4"></rect></g>
+            <path d="M11.5 18.5l4.6 4.6 8.4-9.2M49.5 18.5l4.6 4.6 8.4-9.2" fill="none" stroke="#FBF6EA" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"></path>
+          </svg>
+          <span style="font-size: 13px; font-weight: 600; color: #4E4336">bước 3 · Chơi</span>
+        </div>
+      </div>
+      <div class="e-lay" style="--d: 60ms; display: flex; align-items: flex-end; gap: 6px; height: 122px; flex-shrink: 0">
+        <span aria-hidden="true" class="e-sway" style="display: block; width: 88px; height: 88px; flex-shrink: 0; animation-name: {{swayName}}">
+          <svg width="88" height="88" viewBox="0 0 100 100"><use href="{{face}}"></use></svg>
+        </span>
+        <button class="e-press" style="position: relative; flex: 1; min-width: 0; height: 122px; box-sizing: border-box; border: none; border-radius: 22px 22px 22px 6px; background: #FBF6EA; box-shadow: 0 3px 4px rgba(91, 59, 23, 0.22); cursor: pointer; padding: 10px 30px 10px 14px; font-family: inherit; color: #1E1B18; text-align: left; display: flex; flex-direction: column; justify-content: center; gap: 3px">
+          <span style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap">Nghe lại: </span>
+          <span aria-hidden="true" style="position: absolute; left: -9px; bottom: 9px; width: 12px; height: 16px; background: #FBF6EA; clip-path: polygon(100% 0, 0 100%, 100% 100%)"></span>
+          <span style="font-size: 18px; font-weight: 700; line-height: 1.22">{{msg.en}}</span>
+          <span style="font-size: 14px; line-height: 1.32; color: #4E4336">{{msg.vi}}</span>
+          <span aria-hidden="true" style="position: absolute; right: -10px; top: -14px; width: 48px; height: 48px"><svg width="48" height="48" viewBox="0 0 48 48"><g filter="url(#paperE)"><circle cx="24" cy="23" r="21" fill="#E2A52A"></circle></g><g transform="translate(10.5 10.4) scale(1.12)"><path d="M3 9.5h4.2L13 4.8v14.4l-5.8-4.7H3z" fill="#1E1B18"></path><path d="M15.6 9.2a3.8 3.8 0 0 1 0 5.6M18.2 6.8a7.4 7.4 0 0 1 0 10.4M20.8 4.4a11 11 0 0 1 0 15.2" fill="none" stroke="#1E1B18" stroke-width="2.2" stroke-linecap="round"></path></g></svg></span>
+        </button>
+      </div>
+    </sc-if>
+
+    <!-- Discoverer: header 56 có chip XP, hàng lời 112 như màn giỏ Discoverer -->
+    <sc-if value="{{isD}}">
+      <div class="e-lay" style="display: flex; align-items: center; gap: 10px; height: 56px; flex-shrink: 0">
+        <a href="Discoverer-Learn.dc.html" class="e-press" aria-label="Quay lại phần Học" style="display: block; width: 56px; height: 56px; flex-shrink: 0">
+          <svg width="56" height="56" viewBox="0 0 56 56" aria-hidden="true"><g filter="url(#paperE)"><circle cx="28" cy="27" r="25" fill="#FBF6EA"></circle></g><g transform="translate(41.8 13.05) scale(-1.15 1.15)"><path d="M4 10.5h10.2l-4.1-4.1 2.1-2.1L20 12l-7.8 7.7-2.1-2.1 4.1-4.1H4z" fill="#1E1B18"></path></g></svg>
+        </a>
+        <div role="img" aria-label="Bước 3 trên 4: Chơi" style="flex: 1; display: flex; gap: 7px; justify-content: center">
+          <span style="width: 20px; height: 20px; border-radius: 2px; background: #3F7A33; box-shadow: 0 2px 2px rgba(91, 59, 23, 0.28); display: flex; align-items: center; justify-content: center"><svg width="15" height="15" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 12.5l2.4-2.4 3.9 3.9 8.3-8.3 2.4 2.4L9.8 18.8z" fill="#FBF6EA"></path></svg></span>
+          <span style="width: 20px; height: 20px; border-radius: 2px; background: #3F7A33; box-shadow: 0 2px 2px rgba(91, 59, 23, 0.28); display: flex; align-items: center; justify-content: center"><svg width="15" height="15" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 12.5l2.4-2.4 3.9 3.9 8.3-8.3 2.4 2.4L9.8 18.8z" fill="#FBF6EA"></path></svg></span>
+          <span style="width: 20px; height: 20px; border-radius: 2px; background: #E2A52A; box-shadow: 0 2px 2px rgba(91, 59, 23, 0.28)"></span>
+          <span style="width: 20px; height: 20px; border-radius: 2px; background: #E2D4B4; box-shadow: inset 0 2px 3px rgba(91, 59, 23, 0.22)"></span>
+        </div>
+        <span class="{{xpCls}}" aria-label="Xong phần Chơi được 10 XP" style="height: 40px; box-sizing: border-box; padding: 0 10px 0 8px; flex-shrink: 0; border-radius: 3px; background: #FBF6EA; box-shadow: 0 2px 3px rgba(91, 59, 23, 0.28); display: flex; align-items: center; gap: 5px; font-family: 'Phudu', sans-serif; font-size: 17px; font-weight: 700; color: #1E1B18"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><g filter="url(#paperE)"><path d="M12 2.5l2.9 6 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.2 1.3-6.6L2.5 9.3l6.6-.8z" fill="#E2A52A"></path></g></svg>+10 XP</span>
+      </div>
+      <div class="e-lay" style="--d: 60ms; display: flex; align-items: center; gap: 6px; height: 112px; flex-shrink: 0">
+        <span aria-hidden="true" class="e-sway" style="display: block; width: 52px; height: 52px; flex-shrink: 0; align-self: flex-end; animation-name: {{swayName}}">
+          <svg width="52" height="52" viewBox="0 0 100 100"><use href="{{face}}"></use></svg>
+        </span>
+        <div aria-live="polite" style="position: relative; flex: 1; min-width: 0; height: 112px; box-sizing: border-box; border-radius: 10px 10px 10px 3px; background: #FBF6EA; box-shadow: 0 3px 4px rgba(91, 59, 23, 0.22); padding: 8px 12px; display: flex; flex-direction: column; justify-content: center; gap: 3px">
+          <span style="font-size: 16px; font-weight: 700; line-height: 1.22">{{msg.en}}</span>
+          <span style="font-size: 14px; line-height: 1.28; color: #4E4336">{{msg.vi}}</span>
+        </div>
+        <button class="e-press {{spk.cls}}" aria-label="{{spk.label}}" style="width: 56px; height: 56px; flex-shrink: 0; border: none; background: transparent; padding: 0; cursor: pointer; color: #1E1B18">
+          <svg width="56" height="56" viewBox="0 0 56 56" aria-hidden="true"><g filter="url(#paperE)"><circle cx="28" cy="27" r="25" fill="{{spk.fill}}"></circle></g><svg x="14.2" y="13" width="27.6" height="27.6" viewBox="0 0 24 24"><use href="#i-speaker"></use></svg></svg>
+        </button>
+      </div>
+    </sc-if>
+
+    <!-- Bảng: nền (nếu có) · mũi tên · nhãn · ô -->
+    <div class="e-lay" role="group" aria-label="{{boardLabel}}" style="--d: 120ms; position: relative; height: {{boardH}}; flex-shrink: 0; {{boardStyle}}">
+      <sc-if value="{{bg.on}}"><svg width="350" height="{{bg.h}}" viewBox="0 0 350 {{bg.h}}" preserveAspectRatio="none" aria-hidden="true" style="position: absolute; left: 0; top: 0; border-radius: {{bg.r}}"><use href="{{bg.href}}"></use></svg></sc-if>
+      <svg width="350" height="{{boardHnum}}" aria-hidden="true" style="position: absolute; left: 0; top: 0; overflow: visible">
+        <sc-for list="{{decor}}" as="dc"><g filter="url(#paperE)"><path d="{{dc.d}}" fill="{{dc.fill}}"></path></g></sc-for>
+        <sc-for list="{{arrows}}" as="ar"><g filter="url(#paperE)"><path d="{{ar.d}}" fill="{{ar.fill}}"></path></g></sc-for>
+      </svg>
+      <sc-for list="{{tags}}" as="tg">
+        <span aria-hidden="{{tg.hide}}" style="position: absolute; left: {{tg.x}}; top: {{tg.y}}; translate: {{tg.tr}}; padding: 3px 7px 3px 7px; border-radius: 3px; background: #FBF6EA; box-shadow: 0 2px 2px rgba(91, 59, 23, 0.3); display: flex; flex-direction: column; align-items: {{tg.align}}; gap: 0; white-space: nowrap; {{tg.style}}">
+          <span style="font-family: 'Phudu', sans-serif; font-size: {{tg.size}}; font-weight: 700; line-height: 1.1; color: #1E1B18">{{tg.en}}</span>
+          <sc-if value="{{tg.hasVi}}"><span style="font-size: 12px; font-weight: 600; line-height: 1.2; color: #4E4336">{{tg.vi}}</span></sc-if>
+        </span>
+      </sc-for>
+      <sc-for list="{{slots}}" as="sl">
+        <div style="position: absolute; left: {{sl.x}}; top: {{sl.y}}; width: {{sl.w}}; height: {{sl.h}}">
+          <sc-if value="{{sl.empty}}">
+            <button onClick="{{sl.tap}}" aria-label="{{sl.label}}" class="e-press" style="position: absolute; inset: 0; border: none; padding: 0; cursor: pointer; border-radius: {{sl.r}}; {{sl.emptyStyle}}"></button>
+          </sc-if>
+          <sc-if value="{{sl.filled}}">
+            <button onClick="{{sl.tap}}" aria-label="{{sl.label}}" class="e-press {{sl.cls}}" style="--fx: {{sl.fx}}; --fy: {{sl.fy}}; --fs: 0.8; --ms: 220ms; position: absolute; inset: 0; box-sizing: border-box; border: none; cursor: pointer; border-radius: {{sl.r}}; padding: {{sl.cardPad}}; display: flex; flex-direction: column; gap: 3px; font-family: inherit; color: #1E1B18; {{sl.cardStyle}}">
+              <svg width="100%" height="{{sl.picH}}" viewBox="0 0 100 74" preserveAspectRatio="xMidYMid slice" aria-hidden="true" style="display: block; flex-shrink: 0; border-radius: {{sl.picR}}"><rect width="100" height="74" fill="{{sl.bgc}}"></rect><svg x="10" y="0" width="80" height="74" viewBox="0 0 100 100" preserveAspectRatio="xMidYMid meet"><use href="{{sl.pic}}"></use></svg></svg>
+              <sc-if value="{{sl.hasName}}"><span style="flex: 1; display: flex; align-items: center; justify-content: center; text-align: center; font-size: {{sl.nameSize}}; font-weight: 700; line-height: 1.15">{{sl.name}}</span></sc-if>
+            </button>
+            <sc-if value="{{sl.pin}}"><svg class="{{sl.pinCls}}" width="28" height="28" viewBox="0 0 28 28" aria-hidden="true" style="position: absolute; left: 50%; top: -11px; translate: -50% 0"><use href="#i-pin"></use></svg></sc-if>
+            <sc-if value="{{sl.seal}}"><span aria-hidden="true" class="{{sl.sealCls}}" style="position: absolute; right: -7px; top: -8px; width: 26px; height: 26px; border-radius: 3px; background: #3F7A33; transform: rotate(-8deg); box-shadow: 0 2px 2px rgba(91, 59, 23, 0.3); display: flex; align-items: center; justify-content: center"><svg width="16" height="16" viewBox="0 0 24 24"><path d="M3.5 12.5l2.4-2.4 3.9 3.9 8.3-8.3 2.4 2.4L9.8 18.8z" fill="#FBF6EA"></path></svg></span></sc-if>
+          </sc-if>
+        </div>
+      </sc-for>
+    </div>
+
+    <!-- Kho thẻ -->
+    <sc-if value="{{showKho}}">
+      <div role="group" aria-label="Kho thẻ" style="display: grid; grid-template-columns: repeat({{khoCols}}, minmax(0, 1fr)); gap: {{khoGap}}; flex-shrink: 0">
+        <sc-for list="{{kho}}" as="k">
+          <div class="e-lay" style="--d: {{k.d}}; position: relative; height: {{k.h}}">
+            <sc-if value="{{k.hole}}"><span aria-hidden="true" style="position: absolute; inset: 0; border-radius: {{k.r}}; background: #E6D9BC; box-shadow: inset 0 2px 5px rgba(91, 59, 23, 0.28)"></span></sc-if>
+            <sc-if value="{{k.show}}">
+              <button onClick="{{k.tap}}" aria-label="{{k.label}}" aria-pressed="{{k.pressed}}" class="e-press {{k.motion}}" style="--hd: 900ms; --hx: {{k.hx}}; --hy: {{k.hy}}; --fx: {{k.fx}}; --fy: {{k.fy}}; --fs: 0.8; --ms: 280ms; position: absolute; inset: 0; box-sizing: border-box; border: none; border-radius: {{k.r}}; cursor: pointer; padding: {{k.cardPad}}; display: flex; flex-direction: column; gap: 3px; font-family: inherit; color: #1E1B18; {{k.style}}">
+                <svg width="100%" height="{{k.picH}}" viewBox="0 0 100 74" preserveAspectRatio="xMidYMid slice" aria-hidden="true" style="display: block; flex-shrink: 0; border-radius: {{k.picR}}; {{k.picStyle}}"><rect width="100" height="74" fill="{{k.bgc}}"></rect><svg x="10" y="0" width="80" height="74" viewBox="0 0 100 100" preserveAspectRatio="xMidYMid meet"><use href="{{k.pic}}"></use></svg></svg>
+                <sc-if value="{{k.isD}}"><span style="flex: 1; display: flex; align-items: center; justify-content: center; text-align: center; font-size: 13px; font-weight: 700; line-height: 1.15">{{k.name}}</span></sc-if>
+                <sc-if value="{{k.scrap}}"><span aria-hidden="true" class="e-pop" style="--d: 300ms; position: absolute; right: 0; top: 0; width: {{k.scrapW}}; height: {{k.scrapW}}; filter: drop-shadow(-1px 2px 2px rgba(91, 59, 23, 0.35))"><span style="position: absolute; inset: 0; background: #E2D4B4; border-radius: 0 {{k.r}} 0 0; clip-path: polygon(0 0, 0 100%, 100% 100%)"></span></span></sc-if>
+              </button>
+            </sc-if>
+          </div>
+        </sc-for>
+      </div>
+    </sc-if>
+    <div style="flex: 1"></div>
+
+    <!-- Explorer xong: mũi tên sang Quiz (không nút Xong) -->
+    <sc-if value="{{eDone}}">
+      <div class="e-pop" style="--d: 160ms; flex-shrink: 0">
+        <a href="Explorer-Quiz.dc.html" aria-label="Sang phần Quiz" class="e-nudge e-press" style="position: relative; display: block; height: 84px"><svg width="100%" height="100%" viewBox="0 0 350 84" preserveAspectRatio="none" aria-hidden="true" style="position: absolute; left: 0; top: 0"><g filter="url(#paperE)"><rect x="4" y="10" width="342" height="70" rx="20" fill="#6E2216"></rect></g><g filter="url(#paperE)"><rect x="4" y="3" width="342" height="70" rx="20" fill="#A93A27"></rect></g></svg><span aria-hidden="true" style="position: relative; display: flex; align-items: center; justify-content: center; height: 76px"><svg width="48" height="48" viewBox="0 0 24 24"><path d="M4 10.5h10.2l-4.1-4.1 2.1-2.1L20 12l-7.8 7.7-2.1-2.1 4.1-4.1H4z" fill="#FBF6EA"></path></svg></span></a>
+      </div>
+    </sc-if>
+
+    <!-- Discoverer: nút Kiểm tra (mũi tên, nhãn "Xong, kiểm tra" như A2), xám khi bảng chưa đủ; xong thì thành mũi tên sang Quiz -->
+    <sc-if value="{{isD}}">
+      <button onClick="{{check.tap}}" aria-label="{{check.label}}" aria-disabled="{{check.off}}" class="e-press {{check.cls}}" style="position: relative; display: block; width: 100%; height: 66px; flex-shrink: 0; border: none; background: transparent; padding: 0; cursor: pointer">
+        <svg width="100%" height="100%" viewBox="0 0 350 66" preserveAspectRatio="none" aria-hidden="true" style="position: absolute; left: 0; top: 0"><g filter="url(#paperE)"><rect x="4" y="10" width="342" height="52" rx="10" fill="{{check.under}}"></rect></g><g filter="url(#paperE)"><rect x="4" y="3" width="342" height="52" rx="10" fill="{{check.face}}"></rect></g></svg>
+        <span aria-hidden="true" style="position: relative; display: flex; align-items: center; justify-content: center; height: 58px"><svg width="32" height="32" viewBox="0 0 24 24"><path d="M4 10.5h10.2l-4.1-4.1 2.1-2.1L20 12l-7.8 7.7-2.1-2.1 4.1-4.1H4z" fill="{{check.icon}}"></path></svg></span>
+      </button>
+    </sc-if>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"state": {"editor": "enum", "options": ["1 · bắt đầu: ô 1 sáng", "2 · đúng: thẻ vào ô, ô kế sáng", "3 · sai: thẻ nảy về", "4 · sai lần 2: thẻ đúng sáng", "5 · xong"], "default": "1 · bắt đầu: ô 1 sáng"}, "reduceMotion": {"editor": "boolean", "default": false}, "$preview": {"width": 390, "height": 844}}'>
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    this.state = { p: null };
+  }
+  renderVals() {
+    const AGE = 'explorer', LAYOUT = 'row';
+    const isE = AGE === 'explorer', isD = !isE;
+    const reduced = !!this.props.reduceMotion;
+
+    // Thẻ: tên (EN, VI), hình tạm, màu nền ảnh, feedback (nháp designer, ≤ 8 từ EN Explorer, ≤ 10 từ Discoverer, không nói đáp án)
+    const C = {
+      egg: ['Egg', 'Quả trứng', '#p-egg', '#EFE3C8', ['Has anything hatched yet?', 'Đã có gì nở ra chưa?']],
+      chick: ['Chick', 'Gà con', '#p-chick', '#EAF0D8', ['Look! It is still very small.', 'Nhìn kìa, nó còn bé xíu.']],
+      hen: ['Hen', 'Gà mái', '#p-hen', '#EDE4D0', ['Look! It is all grown up.', 'Nhìn kìa, nó lớn hẳn rồi.']],
+      spawn: ['Frog eggs', 'Trứng ếch', '#p-spawn', '#D9E6E3', ['', '']],
+      tadpole: ['Tadpole', 'Nòng nọc', '#p-tadpole', '#D9E6E3', ['Look! Does it have legs yet?', 'Nhìn kìa, nó đã có chân chưa?']],
+      froglet: ['Froglet', 'Ếch con', '#p-froglet', '#D9E6E3', ['Look at its little tail.', 'Em nhìn cái đuôi nhỏ của nó nhé.']],
+      frog: ['Frog', 'Con ếch', '#p-frog', '#D9E6E3', ['Look! Its tail is all gone.', 'Nhìn kìa, đuôi nó mất hẳn rồi.']],
+      mouse: ['Mouse', 'Con chuột', '#p-mouse', '#EFE6D3', ['Is it small or big?', 'Nó nhỏ hay to?']],
+      dog: ['Dog', 'Con chó', '#p-dog', '#EFE3C8', ['Is it bigger than a mouse?', 'Nó có to hơn con chuột không?']],
+      elephant: ['Elephant', 'Con voi', '#p-elephant', '#E3E6DE', ['Look! It is very, very big.', 'Nhìn kìa, nó to lắm lắm.']],
+      duck: ['Duck', 'Con vịt', '#p-duck', '#D5E3EA', ['Where does it float?', 'Nó nổi ở đâu?']],
+      fish: ['Fish', 'Con cá', '#p-fish', '#CFE0E6', ['Where does it swim?', 'Nó bơi ở đâu?']],
+      snail: ['Snail', 'Con ốc', '#p-snail', '#E5DCC6', ['Where does it crawl?', 'Nó bò ở đâu?']],
+      source: ['Source', 'Nguồn', '#p-spring', '#DCE6E4', ['Where does a river begin?', 'Dòng sông bắt đầu từ đâu?']],
+      stream: ['Stream', 'Suối', '#p-stream', '#CFE0C4', ['Is this water still small?', 'Dòng nước này còn nhỏ không?']],
+      river: ['River', 'Sông', '#p-river', '#CFE0C4', ['Many streams join to make this.', 'Nhiều dòng suối gộp lại thành nó.']],
+      sea: ['Sea', 'Biển', '#p-sea', '#DCE6E4', ['Where does all the water end up?', 'Cuối cùng nước chảy về đâu?']],
+      vapour: ['Water vapour', 'Hơi nước', '#p-vapour', '#DCE6E4', ['What rises when the sun warms water?', 'Nắng làm nước nóng thì cái gì bay lên?']],
+      cloud: ['Cloud', 'Mây', '#p-cloud', '#CFDDE6', ['Where do tiny drops gather up high?', 'Giọt nước li ti tụ lại ở đâu trên cao?']],
+      drop: ['Raindrop', 'Giọt mưa', '#p-drop', '#E6EEF0', ['How much water is in one drop?', 'Một giọt có bao nhiêu nước?']],
+      puddle: ['Puddle', 'Vũng nước', '#p-puddle', '#D9C9A6', ['A puddle dries up in a day.', 'Vũng nước khô đi trong một ngày.']],
+      pond: ['Pond', 'Ao', '#p-pond', '#CFE0C4', ['Is a pond bigger than a puddle?', 'Ao có to hơn vũng nước không?']],
+      lake: ['Lake', 'Hồ', '#p-lake', '#DCE6E4', ['Which one holds the most water?', 'Cái nào chứa nhiều nước nhất?']],
+      surface: ['Grass and flowers', 'Cỏ và hoa', '#p-surface', '#DCE6E4', ['What can you see when you stand here?', 'Đứng trên đây em thấy gì?']],
+      soil: ['Roots and worms', 'Rễ cây và giun', '#p-soil', '#9A6E48', ['Where do roots grow?', 'Rễ cây mọc ở đâu?']],
+      aquifer: ['Water in the gaps', 'Nước trong kẽ cát', '#p-aquifer', '#D8C08E', ['Where does rain water stop and fill gaps?', 'Nước mưa dừng lại, lấp kẽ ở đâu?']],
+      rock: ['Solid rock', 'Đá liền', '#p-rock', '#7D7368', ['Can water soak through this?', 'Nước có thấm qua được không?']]
+    };
+
+    // Bảng theo nhóm tuổi và layout. Toạ độ trong khung bảng 350 × H. order = thứ tự ô sáng (Explorer).
+    const BW = 350;
+    const D = {};
+    // ----- Explorer -----
+    D['explorer.row'] = {
+      H: 250, title: 'Trứng, gà con, gà mái', bg: null,
+      slots: [['s1', 'egg', 0, 70, 96, 100], ['s2', 'chick', 127, 70, 96, 100], ['s3', 'hen', 254, 70, 96, 100]], arrowGap: 2,
+      fixed: [], kho: ['chick', 'hen', 'egg'], arrows: [['s1', 's2', 0], ['s2', 's3', 0]],
+      start: ['What comes first? Tap a picture.', 'Cái gì có trước? Em chạm một hình nhé.'],
+      done: ['Egg, chick, hen. Well done!', 'Trứng, gà con, gà mái. Giỏi quá!']
+    };
+    D['explorer.cycle'] = {
+      H: 440, title: 'Vòng đời của ếch', bg: null,
+      slots: [['s1', 'spawn', 125, 10, 100, 100], ['s2', 'tadpole', 240, 170, 100, 100], ['s3', 'froglet', 125, 330, 100, 100], ['s4', 'frog', 10, 170, 100, 100]],
+      fixed: ['s1'], kho: ['frog', 'tadpole', 'froglet'], arrows: [['s1', 's2', 36], ['s2', 's3', 36], ['s3', 's4', 36], ['s4', 's1', 36]],
+      pond: true,
+      start: ['Eggs first. What hatches out?', 'Trứng trước. Cái gì nở ra?'],
+      done: ['Round and round! Eggs again.', 'Vòng lại rồi! Lại có trứng.']
+    };
+    D['explorer.axis'] = {
+      H: 280, title: 'Từ nhỏ đến to', bg: null,
+      slots: [['s1', 'mouse', 0, 40, 100, 100], ['s2', 'dog', 125, 40, 100, 100], ['s3', 'elephant', 250, 40, 100, 100]],
+      fixed: [], kho: ['elephant', 'mouse', 'dog'], arrows: [], axis: { y: 166, ends: null },
+      start: ['From small to big. Which is smallest?', 'Từ nhỏ đến to. Con nào nhỏ nhất?'],
+      done: ['Small, bigger, biggest!', 'Nhỏ, to hơn, to nhất!']
+    };
+    D['explorer.stack'] = {
+      H: 450, title: 'Ao có ba tầng', bg: { href: '#bg-pond', h: 450 },
+      slots: [['s1', 'duck', 120, 40, 110, 110], ['s2', 'fish', 120, 182, 110, 110], ['s3', 'snail', 120, 326, 110, 110]],
+      fixed: [], kho: ['fish', 'snail', 'duck'], arrows: [],
+      start: ['Who lives on top of the water?', 'Ai sống trên mặt nước?'],
+      done: ['Top, middle, bottom. Great!', 'Trên, giữa, dưới. Tuyệt!']
+    };
+    // ----- Discoverer (Sông hồ) -----
+    D['discoverer.row'] = {
+      H: 250, title: 'Dòng sông từ nguồn ra biển', bg: null,
+      slots: [['s1', 'source', 0, 60, 70, 120], ['s2', 'stream', 93, 60, 70, 120], ['s3', 'river', 187, 60, 70, 120], ['s4', 'sea', 280, 60, 70, 120]], arrowGap: 2,
+      fixed: [], kho: ['river', 'sea', 'source', 'stream'], arrows: [['s1', 's2', 0], ['s2', 's3', 0], ['s3', 's4', 0]],
+      start: ['Follow a river from start to end.', 'Lần theo dòng sông từ đầu đến cuối.'],
+      done: ['Great! Source, stream, river, sea.', 'Tuyệt! Nguồn, suối, sông, biển.']
+    };
+    D['discoverer.cycle'] = {
+      H: 420, title: 'Vòng tuần hoàn của nước', bg: { href: '#bg-cycle', h: 420 },
+      slots: [['s1', 'sea', 14, 282, 100, 122], ['s2', 'vapour', 14, 16, 100, 122], ['s3', 'cloud', 236, 16, 100, 122], ['s4', 'river', 236, 282, 100, 122]],
+      fixed: ['s1'], kho: ['cloud', 'river', 'vapour'],
+      arrows: [['s1', 's2', -26, ['Evaporate', 'bay hơi']], ['s2', 's3', -18, ['Condense', 'ngưng tụ']], ['s3', 's4', -26, ['Rain', 'mưa']], ['s4', 's1', -18, ['Flow', 'chảy']]],
+      start: ['Finish the water cycle.', 'Ghép tiếp vòng tuần hoàn của nước.'],
+      done: ['The water goes round and round!', 'Nước cứ đi một vòng rồi lại một vòng!']
+    };
+    D['discoverer.axis'] = {
+      H: 290, title: 'Từ ít nước đến nhiều nước', bg: null,
+      slots: [['s1', 'drop', 0, 30, 79, 120], ['s2', 'puddle', 90, 30, 79, 120], ['s3', 'pond', 181, 30, 79, 120], ['s4', 'lake', 271, 30, 79, 120]],
+      fixed: [], kho: ['pond', 'drop', 'lake', 'puddle'], arrows: [],
+      axis: { y: 172, ends: [['Less water', 'Ít nước'], ['More water', 'Nhiều nước']] },
+      start: ['Order them from less water to more.', 'Xếp từ ít nước đến nhiều nước nhé.'],
+      done: ['Great! A lake holds the most.', 'Tuyệt! Hồ chứa nhiều nước nhất.']
+    };
+    D['discoverer.stack'] = {
+      H: 420, title: 'Các tầng dưới chân em', bg: { href: '#bg-gw', h: 420 },
+      slots: [['s1', 'surface', 222, 6, 120, 96, ['Ground', 'Mặt đất']], ['s2', 'soil', 222, 112, 120, 96, ['Soil', 'Đất']], ['s3', 'aquifer', 222, 218, 120, 96, ['Groundwater', 'Tầng nước ngầm']], ['s4', 'rock', 222, 320, 120, 96, ['Rock', 'Đá']]],
+      fixed: [], kho: ['aquifer', 'rock', 'surface', 'soil'], arrows: [],
+      start: ['Put each picture in its layer.', 'Đặt mỗi hình vào đúng tầng của nó.'],
+      done: ['Great! Rain soaks down to the rock.', 'Tuyệt! Nước mưa thấm xuống tới tầng đá.']
+    };
+    const B = D[AGE + '.' + LAYOUT];
+    const SL = B.slots.map(([key, answer, x, y, w, h, label]) => ({ key, answer, x, y, w, h, label }));
+    const byKey = Object.fromEntries(SL.map((s) => [s.key, s]));
+    const order = SL.filter((s) => !B.fixed.includes(s.key)).map((s) => s.key);
+    const answerOf = (k) => byKey[k].answer;
+    const cardSlot = (c) => SL.find((s) => s.answer === c).key;
+
+    // ----- Trạng thái mẫu -----
+    let PRESETS;
+    if (isE) {
+      const s1 = order[0], s2 = order[1];
+      const wrongFor2 = B.kho.find((c) => c !== answerOf(s1) && c !== answerOf(s2));
+      const all = Object.fromEntries(order.map((k) => [k, answerOf(k)]));
+      PRESETS = {
+        '1 · bắt đầu: ô 1 sáng': { placed: {}, last: 'start' },
+        '2 · đúng: thẻ vào ô, ô kế sáng': { placed: { [s1]: answerOf(s1) }, ring: s1, last: 'ok' },
+        '3 · sai: thẻ nảy về': { placed: { [s1]: answerOf(s1) }, refused: wrongFor2, wrong: 1, last: 'wrong:' + wrongFor2 },
+        '4 · sai lần 2: thẻ đúng sáng': { placed: { [s1]: answerOf(s1) }, refused: wrongFor2, wrong: 2, last: 'wrong:' + wrongFor2 },
+        '5 · xong': { placed: all, last: 'done', done: true }
+      };
+    } else {
+      // Đặt sai có chủ đích: đổi chỗ hai thẻ đầu (hoặc hai thẻ của hai ô cuối) để chấm lần 1 có 2 ô sai.
+      const k = order;
+      const wrongPlace = Object.fromEntries(k.map((s) => [s, answerOf(s)]));
+      const a = k[k.length - 2], b = k[k.length - 1];
+      wrongPlace[a] = answerOf(b); wrongPlace[b] = answerOf(a);
+      const right = Object.fromEntries(k.map((s) => [s, answerOf(s)]));
+      const lockedFirst = k.filter((s) => s !== a && s !== b);
+      const afterCheck = Object.fromEntries(lockedFirst.map((s) => [s, answerOf(s)]));
+      PRESETS = {
+        '1 · bắt đầu: bảng trống': { placed: {}, last: 'start' },
+        '2 · đã nhấc một thẻ': { placed: { [k[0]]: answerOf(k[0]) }, sel: answerOf(k[1]), last: 'start' },
+        '3 · đã đặt đủ, đổi chỗ được': { placed: wrongPlace, last: 'ready' },
+        '4 · chấm lần 1: ô đúng khoá, thẻ sai về kho': { placed: afterCheck, locked: lockedFirst, returned: [answerOf(a), answerOf(b)], tries: 1, last: 'check1' },
+        '5 · lần 2 đúng hết: xong': { placed: right, locked: k, tries: 2, last: 'done', done: true },
+        '6 · lần 2 vẫn sai: hiện thẻ đúng': { placed: right, locked: lockedFirst, revealed: [a, b], tries: 2, last: 'revealed', done: true }
+      };
+    }
+    const names = Object.keys(PRESETS);
+    const preset = PRESETS[this.props.state] ? this.props.state : names[0];
+    const base = { placed: {}, last: 'start', ring: null, refused: null, wrong: 0, sel: null, locked: [], returned: [], revealed: [], tries: 0, done: false };
+    const s = this.state.p === preset ? this.state : { ...base, ...PRESETS[preset], p: preset };
+    const set = (n) => this.setState({ ...s, ...n, p: preset });
+    const fixedCard = Object.fromEntries(B.fixed.map((f) => [f, answerOf(f)]));
+    const inSlot = (k) => fixedCard[k] || s.placed[k] || null;
+    const placedCards = new Set(Object.values(s.placed));
+    const current = isE && !s.done ? order.find((k) => !s.placed[k]) : null;
+
+    // ----- Lời -----
+    let msg = { en: B.start[0], vi: B.start[1] }, mood = 'talk', hintOn = false;
+    const [kind, who] = s.last.split(':');
+    if (kind === 'ok') { mood = 'happy'; msg = { en: 'What comes next?', vi: 'Tiếp theo là gì nhỉ?' }; if (LAYOUT === 'stack') msg = { en: 'And who lives below?', vi: 'Còn ai sống ở dưới?' }; if (LAYOUT === 'axis') msg = { en: 'Which one is next in size?', vi: 'Con nào to tiếp theo?' }; }
+    else if (kind === 'wrong') { msg = { en: C[who][4][0], vi: C[who][4][1] }; mood = 'think'; }
+    else if (kind === 'ready') msg = { en: 'All placed. Tap the arrow to check.', vi: 'Đặt đủ rồi. Em chạm mũi tên để kiểm tra.' };
+    else if (kind === 'check1') { const n = s.returned.length; msg = { en: n + ' are not right yet. Try again.', vi: 'Còn ' + n + ' chỗ chưa đúng. Em thử lại nhé.' }; mood = 'think'; hintOn = true; }
+    else if (kind === 'done') { msg = { en: B.done[0], vi: B.done[1] }; mood = 'happy'; }
+    else if (kind === 'revealed') { msg = { en: 'Here is the right order. Look again.', vi: 'Đây là thứ tự đúng. Em nhìn lại nhé.' }; mood = 'talk'; }
+    if (isD && LAYOUT === 'stack' && kind === 'revealed') msg = { en: 'Here is where each one goes.', vi: 'Đây là chỗ đúng của từng hình.' };
+
+    // ----- Hành động -----
+    const eTap = (c) => () => {
+      if (s.done || placedCards.has(c)) return;
+      if (answerOf(current) === c) {
+        const placed = { ...s.placed, [current]: c };
+        const done = order.every((k) => placed[k]);
+        set({ placed, ring: current, refused: null, wrong: 0, last: done ? 'done' : 'ok', done });
+      } else set({ refused: c, wrong: s.wrong + 1, ring: null, last: 'wrong:' + c });
+    };
+    const dPickKho = (c) => () => { if (s.done) return; set({ sel: s.sel === c ? null : c, returned: s.returned.filter((x) => x !== c) }); };
+    const dTapSlot = (k) => () => {
+      if (s.done || fixedCard[k] || s.locked.includes(k)) return;
+      const placed = { ...s.placed };
+      if (s.sel) {
+        Object.keys(placed).forEach((q) => { if (placed[q] === s.sel) delete placed[q]; });
+        placed[k] = s.sel;
+        const full = order.every((q) => placed[q]);
+        set({ placed, sel: null, last: full ? 'ready' : (s.last === 'check1' ? 'check1' : 'start') });
+      } else if (placed[k]) {
+        const c = placed[k]; delete placed[k];
+        set({ placed, sel: c, last: s.last === 'ready' ? 'start' : s.last });
+      }
+    };
+    const full = order.every((k) => s.placed[k]);
+    const dCheck = () => {
+      if (s.done || !full) return;
+      const wrong = order.filter((k) => s.placed[k] !== answerOf(k) && !s.locked.includes(k));
+      const okNow = order.filter((k) => s.placed[k] === answerOf(k));
+      if (!wrong.length) { set({ locked: order, done: true, last: 'done', tries: s.tries + 1 }); return; }
+      if (s.tries + 1 >= 2) {
+        const placed = Object.fromEntries(order.map((k) => [k, answerOf(k)]));
+        set({ placed, locked: okNow, revealed: wrong, done: true, last: 'revealed', tries: 2 });
+        return;
+      }
+      const placed = { ...s.placed }; const returned = wrong.map((k) => placed[k]); wrong.forEach((k) => delete placed[k]);
+      set({ placed, locked: okNow, returned, tries: 1, last: 'check1' });
+    };
+
+    // ----- Ô -----
+    const R = isE ? 20 : 10;
+    const showName = isD;
+    const slots = SL.map((sl) => {
+      const c = inSlot(sl.key);
+      const isFixed = !!fixedCard[sl.key];
+      const lit = isE && current === sl.key;
+      const locked = s.locked.includes(sl.key) || (isE && !!s.placed[sl.key]);
+      const revealed = s.revealed.includes(sl.key);
+      const target = isD && s.sel && !isFixed && !s.locked.includes(sl.key);
+      let emptyStyle = 'background: #E6D9BC; box-shadow: inset 0 2px 5px rgba(91, 59, 23, 0.28);';
+      if (lit) emptyStyle = 'background: #F0C873; box-shadow: 0 7px 0 #E2A52A, 0 10px 10px rgba(91, 59, 23, 0.25); translate: 0 -4px;';
+      else if (target) emptyStyle = 'background: #F3DDA6; box-shadow: inset 0 2px 5px rgba(91, 59, 23, 0.22);';
+      let cardStyle = 'background: #FBF6EA; box-shadow: 0 3px 4px rgba(91, 59, 23, 0.22);';
+      if (isD && s.locked.includes(sl.key)) cardStyle = 'background: #FBF6EA; box-shadow: 5px 6px 0 #3F7A33, 0 3px 4px rgba(91, 59, 23, 0.22);';
+      if (revealed) cardStyle = 'background: #F0C873; box-shadow: 5px 6px 0 #E2A52A, 0 3px 4px rgba(91, 59, 23, 0.22);';
+      if (isE && s.ring === sl.key) cardStyle = 'background: #FBF6EA; box-shadow: 4px 5px 0 #3F7A33, 0 3px 4px rgba(91, 59, 23, 0.22);';
+      if (isD && !locked && !isFixed && c && s.sel) cardStyle += ' outline: 0;';
+      const picH = showName ? (sl.h - 8 - 3 - (sl.w < 90 ? 34 : 30)) : sl.h - 12;
+      const nm = c ? C[c] : null;
+      // Bay vào ô: từ ô kho của thẻ (ước lượng) về ô, 220 ms, co 0,8 → 1.
+      const ki = c ? B.kho.indexOf(c) : 0;
+      const label = isFixed ? (nm[1] + ', đã đặt sẵn') : c ? (nm[1] + (locked ? ', đã khoá' : ', chạm để lấy ra')) : (isE ? (lit ? 'Ô đang sáng' : 'Ô trống') : ('Ô trống' + (sl.label ? ': ' + sl.label[1] : '')));
+      return {
+        x: sl.x + 'px', y: sl.y + 'px', w: sl.w + 'px', h: sl.h + 'px',
+        empty: !c, filled: !!c, emptyStyle, cardStyle, label,
+        tap: isE ? () => {} : dTapSlot(sl.key),
+        cls: isE && s.ring === sl.key && !reduced ? 'e-move' : '',
+        fx: (22 + ki * 118 - sl.x) * 0.5 + 'px', fy: '120px',
+        pic: nm ? nm[2] : '', bgc: nm ? nm[3] : '#FBF6EA', picH: picH + 'px',
+        hasName: showName, name: nm ? nm[0] : '', nameSize: sl.w < 90 ? '12px' : '13px',
+        pin: isFixed, pinCls: '',
+        seal: isD && s.locked.includes(sl.key) && s.last !== 'start', sealCls: reduced ? '' : 'e-stamp',
+        r: R + 'px', cardPad: isE ? '6px' : '4px', picR: (isE ? 14 : 7) + 'px'
+      };
+    });
+
+    // ----- Mũi tên giấy (hình khối tô màu, không nét) -----
+    const centerOf = (k) => { const q = byKey[k]; return [q.x + q.w / 2, q.y + q.h / 2]; };
+    const edge = (k, toward) => {
+      const q = byKey[k], [cx, cy] = centerOf(k), [tx, ty] = toward;
+      const dx = tx - cx, dy = ty - cy; const g = B.arrowGap ?? 6; const sx = (q.w / 2 + g) / Math.abs(dx || 1e-6), sy = (q.h / 2 + g) / Math.abs(dy || 1e-6);
+      const t = Math.min(sx, sy); return [cx + dx * t, cy + dy * t];
+    };
+    const bez = (p0, p1, p2, t) => [(1 - t) * (1 - t) * p0[0] + 2 * (1 - t) * t * p1[0] + t * t * p2[0], (1 - t) * (1 - t) * p0[1] + 2 * (1 - t) * t * p1[1] + t * t * p2[1]];
+    const arrowPath = (p0, p1, p2, w, hl, hw) => {
+      const N = 18, L = [], Rr = [];
+      const len = Math.hypot(p2[0] - p0[0], p2[1] - p0[1]); const tEnd = Math.max(0.5, 1 - hl / Math.max(len, 1));
+      for (let i = 0; i <= N; i++) {
+        const t = (i / N) * tEnd, a = bez(p0, p1, p2, t), b = bez(p0, p1, p2, Math.min(1, t + 0.01));
+        let nx = -(b[1] - a[1]), ny = b[0] - a[0]; const nl = Math.hypot(nx, ny) || 1; nx /= nl; ny /= nl;
+        L.push([a[0] + nx * w / 2, a[1] + ny * w / 2]); Rr.push([a[0] - nx * w / 2, a[1] - ny * w / 2]);
+      }
+      const e = bez(p0, p1, p2, tEnd), f = p2; let dx = f[0] - e[0], dy = f[1] - e[1]; const dl = Math.hypot(dx, dy) || 1; dx /= dl; dy /= dl;
+      const h1 = [e[0] - dy * hw / 2, e[1] + dx * hw / 2], h2 = [e[0] + dy * hw / 2, e[1] - dx * hw / 2];
+      const pts = [...L, h1, f, h2, ...Rr.reverse()];
+      return 'M' + pts.map((p) => p[0].toFixed(1) + ' ' + p[1].toFixed(1)).join(' L') + ' Z';
+    };
+    const arrows = [], tags = [];
+    const onBg = !!B.bg;
+    (B.arrows || []).forEach(([a, b, bulge, lab]) => {
+      const ca = centerOf(a), cb = centerOf(b);
+      const p0 = edge(a, cb), p2 = edge(b, ca);
+      const mx = (p0[0] + p2[0]) / 2, my = (p0[1] + p2[1]) / 2;
+      let nx = -(p2[1] - p0[1]), ny = p2[0] - p0[0]; const nl = Math.hypot(nx, ny) || 1; nx /= nl; ny /= nl;
+      const p1 = [mx + nx * bulge, my + ny * bulge];
+      const w = isE ? 10 : 8;
+      arrows.push({ d: arrowPath(p0, p1, p2, w, isE ? 16 : 13, isE ? 24 : 20), fill: onBg ? '#FBF6EA' : '#C9B993' });
+      if (lab) { const m = bez(p0, p1, p2, 0.5); tags.push({ x: m[0] + 'px', y: m[1] + 'px', tr: '-50% -50%', en: lab[0], vi: lab[1], hasVi: true, size: '13px', align: 'center', hide: 'false', style: '' }); }
+    });
+    // Trục: nêm giấy mảnh → dày (ít → nhiều); Explorer hai đầu là chấm nhỏ, chấm to (không chữ)
+    const decor = [];
+    if (B.axis) {
+      const y = B.axis.y;
+      decor.push({ d: 'M6 ' + (y + 14) + ' L344 ' + (y - 4) + ' L344 ' + (y + 30) + ' L6 ' + (y + 20) + ' Z', fill: '#C9B993' });
+      if (B.axis.ends) {
+        tags.push({ x: '0px', y: (y + 40) + 'px', tr: '0 0', en: B.axis.ends[0][0], vi: B.axis.ends[0][1], hasVi: true, size: '14px', align: 'flex-start', hide: 'false', style: '' });
+        tags.push({ x: '350px', y: (y + 40) + 'px', tr: '-100% 0', en: B.axis.ends[1][0], vi: B.axis.ends[1][1], hasVi: true, size: '14px', align: 'flex-end', hide: 'false', style: '' });
+      } else {
+        const c1 = 'M22 ' + (y + 56) + ' a10 10 0 1 0 0.1 0 Z', c2 = 'M318 ' + (y + 44) + ' a24 24 0 1 0 0.1 0 Z';
+        decor.push({ d: c1, fill: '#8A5E3B' }, { d: c2, fill: '#8A5E3B' });
+      }
+    }
+    if (B.pond) decor.push({ d: 'M110 220 Q175 176 240 220 Q175 264 110 220 Z', fill: '#8FB3C2' }, { d: 'M150 214 A20 11 0 1 0 186 210 L170 214 Z', fill: '#3F7A33' });
+    if (isD && LAYOUT === 'stack') SL.forEach((sl) => tags.push({ x: '12px', y: (sl.y + sl.h / 2) + 'px', tr: '0 -50%', en: sl.label[0], vi: sl.label[1], hasVi: true, size: '15px', align: 'flex-start', hide: 'true', style: 'max-width: 190px; white-space: normal;' }));
+
+    // ----- Kho -----
+    const khoCols = isE ? B.kho.length : Math.min(4, B.kho.length);
+    const kho = B.kho.map((c, i) => {
+      const used = isE ? placedCards.has(c) : placedCards.has(c);
+      const refused = isE && s.refused === c;
+      const litE = isE && s.wrong >= 2 && current && answerOf(current) === c;
+      const selected = isD && s.sel === c;
+      const returned = isD && s.returned.includes(c);
+      let style = 'background: #FBF6EA; box-shadow: 0 3px 4px rgba(91, 59, 23, 0.22);';
+      if (litE) style = 'background: #F0C873; box-shadow: 0 7px 0 #E2A52A, 0 10px 10px rgba(91, 59, 23, 0.25); translate: 0 -6px;';
+      if (selected) style = 'background: #FBF6EA; box-shadow: 5px 6px 0 #E2A52A, 0 8px 10px rgba(91, 59, 23, 0.28); translate: 0 -6px; rotate: -3deg; scale: 1.06;';
+      let motion = '';
+      if (refused && !reduced) motion = 'e-hop'; else if (litE && !reduced) motion = 'e-hint1';
+      else if (returned && !reduced) motion = 'e-move';
+      // Nảy về (Explorer): nhảy lên phía ô đang sáng rồi về. Về kho (Discoverer): trượt từ ô sai về chỗ cũ 280 ms.
+      const cs = current ? byKey[current] : null;
+      return {
+        d: (200 + 40 * i) + 'ms', hole: used, show: !used, pic: C[c][2], bgc: C[c][3], name: C[c][0],
+        label: C[c][1] + (selected ? ', đang nhấc' : ''), pressed: selected ? 'true' : 'false',
+        style, motion, scrap: refused || returned, picStyle: refused || returned ? 'opacity: 0.5;' : '',
+        hx: cs ? Math.max(-60, Math.min(60, (cs.x + cs.w / 2) - (i + 0.5) * (350 / khoCols))) + 'px' : '0px', hy: '-40px',
+        fx: returned ? ((byKey[cardSlot(c)].x + 40) - (i + 0.5) * (350 / khoCols)) + 'px' : '0px', fy: returned ? '-220px' : '0px',
+        tap: isE ? eTap(c) : dPickKho(c),
+        r: R + 'px', cardPad: isE ? '6px' : '4px', picR: (isE ? 14 : 7) + 'px', picH: (isE ? 96 : 60) + 'px',
+        isD, scrapW: isE ? '34px' : '26px', h: (isE ? 108 : 104) + 'px'
+      };
+    });
+
+    const check = (() => {
+      if (s.done) return { tap: () => {}, label: 'Sang phần Quiz', off: 'false', under: '#6E2216', face: '#A93A27', icon: '#FBF6EA', cls: reduced ? '' : 'e-pop e-nudge' };
+      if (full) return { tap: dCheck, label: 'Xong, kiểm tra', off: 'false', under: '#6E2216', face: '#A93A27', icon: '#FBF6EA', cls: '' };
+      return { tap: () => {}, label: 'Xong, kiểm tra (đặt đủ thẻ trước)', off: 'true', under: '#C9B993', face: '#E2D4B4', icon: '#4E4336', cls: '' };
+    })();
+
+    const boardStyle = B.bg ? 'border-radius: ' + R + 'px; box-shadow: 0 3px 4px rgba(91, 59, 23, 0.25);' : '';
+    return {
+      rootClass: reduced ? 'rm' : '', isE, isD,
+      pad: isE ? '18px 20px 22px 20px' : '16px 20px 20px 20px', gap: isE ? '12px' : '10px',
+      face: '#m-' + mood, swayName: s.done || kind === 'wrong' || kind === 'check1' ? 'none' : 'eSway',
+      msg,
+      spk: hintOn ? { fill: '#E2A52A', cls: reduced ? '' : 'e-pop', label: 'Nghe gợi ý' } : { fill: '#F0E6CF', cls: '', label: 'Nghe lại lời nhắn' },
+      xpCls: s.done && !reduced ? 'e-stamp' : '',
+      boardLabel: B.title, boardH: B.H + 'px', boardHnum: B.H, boardStyle,
+      bg: B.bg ? { on: true, href: B.bg.href, h: B.bg.h, r: R + 'px' } : { on: false },
+      arrows, tags, decor, slots,
+      r: R + 'px', picR: (isE ? 14 : 7) + 'px', cardPad: isE ? '6px' : '4px',
+      showKho: !(isE && s.done), kho, khoCols, khoGap: isE ? '12px' : '10px',
+      khoH: (isE ? 108 : 104) + 'px', khoPicH: (isE ? 96 : 60) + 'px', scrapW: isE ? '34px' : '26px',
+      eDone: isE && s.done, check
+    };
+  }
+}
+</script>
+</body>
+</html>

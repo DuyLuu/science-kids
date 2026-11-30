@@ -87,7 +87,7 @@
       "y": 4228,
       "w": 390,
       "h": 844,
-      "title": "Discoverer 10 · Chơi",
+      "title": "Discoverer 10 · Chơi (khay, đã bỏ SK-078; thay bằng 10b)",
       "radius": 24,
       "is_interactive": true
     },
@@ -364,7 +364,7 @@
       "y": 6676,
       "w": 834,
       "h": 1194,
-      "title": "Discoverer 10 · Chơi · iPad",
+      "title": "Discoverer 10 · Chơi · iPad (khay, đã bỏ SK-078)",
       "radius": 24,
       "is_interactive": true
     },
@@ -532,6 +532,141 @@
       "title": "Icon chủ đề (45) và trạng thái chặng",
       "radius": 24,
       "is_interactive": true
+    },
+    "Explorer-Play-OneBasket.dc.html": {
+      "x": 0,
+      "y": 16730,
+      "w": 390,
+      "h": 844,
+      "title": "Explorer 3b · Chơi · một giỏ mở (SK-071 bước 2)",
+      "radius": 24,
+      "is_interactive": true
+    },
+    "Explorer-Play-OneBasket-RM.dc.html": {
+      "x": 470,
+      "y": 16730,
+      "w": 390,
+      "h": 844,
+      "title": "Explorer 3b · Chơi · một giỏ mở · Giảm chuyển động",
+      "radius": 24,
+      "is_interactive": true
+    },
+    "Explorer-Quiz-Hint.dc.html": {
+      "x": 1440,
+      "y": 16730,
+      "w": 390,
+      "h": 844,
+      "title": "Explorer 4 · Quiz · gợi ý bằng mắt bậc 2 (SK-084)",
+      "radius": 24,
+      "is_interactive": true
+    },
+    "Explorer-Quiz-Hint-RM.dc.html": {
+      "x": 1910,
+      "y": 16730,
+      "w": 390,
+      "h": 844,
+      "title": "Explorer 4 · Quiz · gợi ý bằng mắt · Giảm chuyển động",
+      "radius": 24,
+      "is_interactive": true
+    },
+    "Discoverer-Play-Sort.dc.html": {
+      "x": 0,
+      "y": 18080,
+      "w": 390,
+      "h": 844,
+      "title": "Discoverer 10b · Chơi · xếp vào ba giỏ (SK-079)",
+      "radius": 24,
+      "is_interactive": true
+    },
+    "Discoverer-Play-Sort-RM.dc.html": {
+      "x": 470,
+      "y": 18080,
+      "w": 390,
+      "h": 844,
+      "title": "Discoverer 10b · Chơi · xếp vào ba giỏ · Giảm chuyển động",
+      "radius": 24,
+      "is_interactive": true
+    },
+    "Explorer-Arrange-Row.dc.html": {
+      "x": 0,
+      "y": 19430,
+      "w": 390,
+      "h": 844,
+      "title": "Explorer · Ráp hình hàng (row) · từng ô một · trứng → gà con → gà mái (SK-080)",
+      "radius": 24,
+      "is_interactive": true
+    },
+    "Discoverer-Arrange-Row.dc.html": {
+      "x": 0,
+      "y": 20354,
+      "w": 390,
+      "h": 844,
+      "title": "Discoverer · Ráp hình hàng (row) · ráp rồi chấm · Sông hồ bài 1: nguồn → suối → sông → biển (SK-080)",
+      "radius": 24,
+      "is_interactive": true
+    },
+    "Explorer-Arrange-Cycle.dc.html": {
+      "x": 470,
+      "y": 19430,
+      "w": 390,
+      "h": 844,
+      "title": "Explorer · Ráp hình vòng (cycle) · từng ô một · vòng đời ếch, ô mốc trứng (SK-080)",
+      "radius": 24,
+      "is_interactive": true
+    },
+    "Discoverer-Arrange-Cycle.dc.html": {
+      "x": 470,
+      "y": 20354,
+      "w": 390,
+      "h": 844,
+      "title": "Discoverer · Ráp hình vòng (cycle) · ráp rồi chấm · Sông hồ bài 6: vòng nước, ô mốc biển, tên mũi tên (SK-080)",
+      "radius": 24,
+      "is_interactive": true
+    },
+    "Explorer-Arrange-Axis.dc.html": {
+      "x": 940,
+      "y": 19430,
+      "w": 390,
+      "h": 844,
+      "title": "Explorer · Ráp hình trục (axis) · từng ô một · nhỏ → to: chuột, chó, voi (SK-080)",
+      "radius": 24,
+      "is_interactive": true
+    },
+    "Discoverer-Arrange-Axis.dc.html": {
+      "x": 940,
+      "y": 20354,
+      "w": 390,
+      "h": 844,
+      "title": "Discoverer · Ráp hình trục (axis) · ráp rồi chấm · ít → nhiều nước (mẫu câu 5) (SK-080)",
+      "radius": 24,
+      "is_interactive": true
+    },
+    "Explorer-Arrange-Stack.dc.html": {
+      "x": 1410,
+      "y": 19430,
+      "w": 390,
+      "h": 844,
+      "title": "Explorer · Ráp hình tầng (stack) · từng ô một · ao 3 tầng: vịt, cá, ốc (SK-080)",
+      "radius": 24,
+      "is_interactive": true
+    },
+    "Discoverer-Arrange-Stack.dc.html": {
+      "x": 1410,
+      "y": 20354,
+      "w": 390,
+      "h": 844,
+      "title": "Discoverer · Ráp hình tầng (stack) · ráp rồi chấm · Sông hồ bài 5: 4 tầng có nhãn (SK-080)",
+      "radius": 24,
+      "is_interactive": true
+    },
+    "Art-SongHo-Arrange-BG.dc.html": {
+      "x": 1880,
+      "y": 19430,
+      "w": 1560,
+      "h": 700,
+      "title": "Hình nền giấy cắt · tầng nước ngầm và vòng tuần hoàn nước (SK-080)",
+      "radius": 24,
+      "is_interactive": true
     }
   },
   "order": [
@@ -546,6 +681,10 @@
     "Explorer-Quiz-C.dc.html",
     "Explorer-QuizTF.dc.html",
     "Explorer-QuizTF-Icons.dc.html",
+    "Explorer-Play-OneBasket.dc.html",
+    "Explorer-Play-OneBasket-RM.dc.html",
+    "Explorer-Quiz-Hint.dc.html",
+    "Explorer-Quiz-Hint-RM.dc.html",
     "Discoverer-Welcome.dc.html",
     "Discoverer-Profile.dc.html",
     "Discoverer-Profiles.dc.html",
@@ -561,6 +700,8 @@
     "Discoverer-Warmup.dc.html",
     "Discoverer-Learn.dc.html",
     "Discoverer-Play.dc.html",
+    "Discoverer-Play-Sort.dc.html",
+    "Discoverer-Play-Sort-RM.dc.html",
     "Discoverer-QuizFill.dc.html",
     "Discoverer-Quiz.dc.html",
     "Discoverer-QuizMyth.dc.html",
@@ -594,7 +735,16 @@
     "Style-E-Tile.dc.html",
     "Brand-Icons.dc.html",
     "Brand-Launch.dc.html",
-    "Brand-Final.dc.html"
+    "Brand-Final.dc.html",
+    "Explorer-Arrange-Row.dc.html",
+    "Explorer-Arrange-Cycle.dc.html",
+    "Explorer-Arrange-Axis.dc.html",
+    "Explorer-Arrange-Stack.dc.html",
+    "Discoverer-Arrange-Row.dc.html",
+    "Discoverer-Arrange-Cycle.dc.html",
+    "Discoverer-Arrange-Axis.dc.html",
+    "Discoverer-Arrange-Stack.dc.html",
+    "Art-SongHo-Arrange-BG.dc.html"
   ],
   "notes": {
     "explorerTitle": {
@@ -818,6 +968,51 @@
       "x": 3400,
       "y": 14450,
       "text": "Bản đồ trên iPad (regular width, chưa dựng artboard)\n• Bố cục A của Trang chủ iPad giữ nguyên khung: thanh bên 340 bên trái, cột nội dung bên phải\n• Nếu chọn A: bản đồ chuyển sang cột nội dung, dưới thẻ Học tiếp (cột này đang trống phần dưới), rộng tối đa 600 canh giữa; chặng trái ở x = 70, chặng phải ở x = rộng − 70, chữ rộng tối đa 300\n• Thanh bên giữ 4 tab, thêm danh sách 3 chặng (\"Chặng 1 · 1/5 xong\"…); chạm một chặng thì cuộn bản đồ tới cột cây số đó\n• Nếu chọn B: đường mòn vừa đúng thanh bên 340, giữ hành trình trong thanh bên như hiện nay, chỉ đổi cách vẽ\n• Vùng chạm không co: đĩa 64 (A) hoặc 56 (B), cả hàng là một nút"
+    },
+    "explorerOneBasketTitle": {
+      "x": 0,
+      "y": 16480,
+      "text": "Explorer · Chơi từng giỏ một (SK-071 bước 2) và gợi ý bằng mắt (SK-084) · designer 28–29/11, chờ Duy duyệt",
+      "kind": "title1",
+      "maxW": 2770
+    },
+    "explorerOneBasketRules": {
+      "x": 940,
+      "y": 16730,
+      "w": 400,
+      "text": "Chơi · một giỏ mở (SK-071 bước 2, Duy quyết định 8, 9)\n• Một giỏ mở to ở giữa (190 × 300), có ảnh mẫu và tên; giỏ đã đủ thu nhỏ sang trái (70 × 110, có nắp và triện lá tre), giỏ chờ thu nhỏ bên phải, mờ 45 %. Nhãn số 1/3, 2/3, 3/3 luôn rõ (không mờ)\n• Chạm thẻ = hỏi \"thẻ này có vào giỏ đang mở không\". Đúng: bay vào miệng giỏ, đĩa có lớp lá tre lệch 0,9 s, app đọc tên thẻ. Sai: thẻ nhảy về phía giỏ rồi về ô (440 ms), mẩu gấp góc 0,9 s, đọc feedback. Tweak wrongStyle B là \"lắc nghiêng\" theo chữ đề xuất 9.2, không khuyến nghị vì luật style không rung khi sai\n• Sai 2 lần cộng dồn trong giỏ: mọi thẻ đúng còn trên kệ sáng (vàng hoè nhạt, lớp dưới vàng hoè 7, nâng 6) và nhún nhẹ một lần\n• Giỏ đủ: nắp đậy 280 ms, triện, khen ngắn (chữ tạm), rồi giỏ thu sang trái và giỏ kế lớn lên từ bên phải (480 ms), linh vật đọc pick_group. Không nút Xong\n• Xong: ba giỏ đóng xếp một hàng, mũi tên sang Quiz (chuyển động lặp duy nhất)\n• Giảm chuyển động: đổi ngay, không bay, không nhảy, không nhún; vẫn có màu sáng, nắp, triện, mẩu gấp góc\n• iPad (chưa dựng artboard): khung giấy 600, nội dung 544; giỏ mở 240 × 360, giỏ thu 88 × 138, kệ 3 cột ô 150 (6 thẻ hai hàng), vùng chạm không co\n• Spec số đo đầy đủ: SK-071 mục \"Spec màn một giỏ mở\""
+    },
+    "explorerHintRules": {
+      "x": 2380,
+      "y": 16730,
+      "w": 400,
+      "text": "Quiz · gợi ý bằng mắt (SK-084)\n• Bậc 0 (đứng im 8 s): chỉ lời, không động\n• Bậc 1 (sai lần 1, sau khi đọc xong feedback + hint): lựa chọn đúng nhún 1 → 1,06 → 1 hai nhịp, mỗi nhịp 300 ms, cách 150 ms; không đổi màu\n• Bậc 2 (hết lượt): nền vàng hoè nhạt, lớp dưới vàng hoè 7, bóng rơi dày, nâng 6 pt (220 ms), rồi nhún 1 → 1,1 ba nhịp (280 ms, cách 80 ms), lặp mỗi 4 s tới khi bé chạm. Đây là chuyển động lặp duy nhất: linh vật không đung đưa, mũi tên không nhún\n• Giảm chuyển động: bậc 1 chỉ đổi nền vàng hoè nhạt; bậc 2 nền + lớp dưới + bàn tay chỉ tĩnh (ArtHintHand) cạnh lựa chọn\n• Tweak state: bậc 0, 1, 2; chạm thẻ để chơi tiếp\n• Spec đầy đủ, bốn chỗ áp, danh sách component đã kiểm reduceMotion: SK-084 mục \"Spec designer\""
+    },
+    "discovererSortTitle": {
+      "x": 0,
+      "y": 17830,
+      "text": "Discoverer · Chơi xếp vào ba giỏ (SK-079 mục B) · designer 28–29/11, chờ Duy duyệt",
+      "kind": "title1",
+      "maxW": 1800
+    },
+    "discovererSortRules": {
+      "x": 940,
+      "y": 18080,
+      "w": 400,
+      "text": "Chơi · ba giỏ cùng lúc cho Discoverer (SK-079 mục B; luật chơi giữ SK-071)\n• Thay màn khay (đã bỏ SK-078). Màn khay cũ giữ file, chỉ đổi tiêu đề board\n• Ví dụ thật: nao-bo-va-giac-quan/01, giỏ Suy nghĩ và ghi nhớ · Cử động · Không cần nghĩ (2·2·2). Tweak cards = 8 thêm hai thẻ nháp (dấu *) để kiểm trần 8 thẻ. Lời start và feedback là nháp designer\n• Header 56 có chip +10 XP (xp_game_complete); hàng lời cao cố định 112 (linh vật 52, bong bóng, loa 56)\n• Giỏ 3 × 110 × 210, bo 10, ảnh ô Học, nhãn chữ luôn hiện: Cả hai = EN Phudu 15 + VI 12; một thứ tiếng = Phudu 16\n• Kệ trung tính luôn 3 cột: ≤ 6 thẻ ô 140, 7–8 thẻ ô 118. Nhãn thẻ một thứ tiếng (Cả hai in EN, luật A2). 8 thẻ: đáy kệ y ≈ 806\n• Chạm thẻ = xem to, có hàng giỏ mini thay nút Chọn (SK-071 hướng 1). Giữ rồi kéo (SK-073): thẻ ×1,08, −3°, bóng lệch vàng hoè; qua giỏ co ×0,7, giỏ sáng không lộ đúng sai\n• Sai: thẻ nảy về ô 280 ms, mẩu gấp góc, in feedback; không tự đọc, nút loa chuyển vàng hoè (Nghe gợi ý). Sai lần 2: giỏ đúng sáng, hai giỏ kia mờ 40 %\n• Xong: lỗ mờ, nút → đỏ son dưới hàng giỏ, chip XP đóng triện\n• Giảm chuyển động: không bay, không trượt, không nhún; vẫn còn màu, độ mờ, lá tre, gấp góc\n• iPad (chưa dựng): khung 600, giỏ 175 × 280, kệ 4 cột ô 128\n• Spec đủ: SK-079 mục \"Spec màn giỏ Discoverer\""
+    },
+    "arrangeTitle": {
+      "x": 0,
+      "y": 19180,
+      "text": "Ráp hình arrange_board · 4 layout × 2 nhóm tuổi và 2 hình nền (SK-080 đợt 0) · designer 28–29/11, chờ Duy duyệt",
+      "kind": "title1",
+      "maxW": 3440
+    },
+    "arrangeRules": {
+      "x": 1880,
+      "y": 20354,
+      "w": 420,
+      "text": "Ráp hình arrange_board (SK-080 đợt 0)\n• Một cách chơi cho mọi layout: chạm thẻ trong kho rồi chạm ô (hoặc kéo). Bảng đổi hình theo layout: row (hàng, mũi tên giấy), cycle (vòng, ô mốc có ghim), axis (nêm giấy mảnh → dày, hai đầu), stack (tầng trên hình nền)\n• Explorer, từng ô một: ô đang sáng vàng hoè (lớp dưới 7, nâng 4); chạm thẻ là thẻ vào ô sáng, không cần chạm ô. Đúng: thẻ bay vào 220 ms, lớp lá tre lệch 0,9 s, ô kế sáng. Sai: thẻ nhảy về phía ô rồi về kho 440 ms, mẩu gấp góc, linh vật đọc feedback. Sai 2 lần: thẻ đúng trong kho sáng và nhún. Không nút Xong; xong thì mũi tên thay kho\n• Discoverer, ráp rồi chấm: chạm thẻ (nhấc, bóng lệch vàng hoè, nghiêng −3°), ô trống sáng nhạt, chạm ô để đặt; chạm thẻ trong ô để lấy ra hoặc đổi chỗ. Nút mũi tên xám tới khi đủ ô. Chấm lần 1: ô đúng khoá (lớp lá tre + triện), thẻ sai trượt về kho với mẩu gấp góc, loa thành Nghe gợi ý. Lần 2: xong, hoặc hiện thẻ đúng (vàng hoè nhạt). Tối đa 2 lần\n• Nhãn chữ: Discoverer có tên thẻ, nhãn tầng (stack), nhãn mũi tên (cycle bậc 3), hai đầu trục. Explorer không chữ\n• Tweak state chọn trạng thái, reduceMotion xem bản giảm chuyển động; chạm để chơi tiếp\n• Hình thẻ là giấy cắt tạm; app dùng ảnh của bài. Chữ là nháp designer\n• Spec đủ, iPad, VoiceOver: SK-080 mục \"Đợt 0 designer\""
     }
   },
   "designSystems": []
