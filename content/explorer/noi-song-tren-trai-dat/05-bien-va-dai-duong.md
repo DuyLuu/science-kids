@@ -8,6 +8,7 @@ est_minutes: 6
 sensitive: false
 archived: false
 ai_draft: true
+thinking_tool: cluster
 ---
 
 ## Tiêu đề
@@ -90,7 +91,7 @@ feedback_false.vi: Cá heo mẹ cho cá heo con bú sữa.
 > Bốn ô xếp từ nông tới sâu, đúng thứ tự câu q4: biển nông gần bờ, rạn san hô, biển khơi, biển sâu. Mỗi ô có con vật của vùng đó, để phần Chơi (ba vùng) và câu q5 có chỗ dựa.
 > Ví dụ ô rạn san hô có "sea turtles rest on the reef", để món rùa biển ở nhóm rạn san hô không nước đôi. Ví dụ ô biển khơi có "dolphins swim here, too" cho món cá heo.
 > Không cá lồng đèn, không bò biển. Không nói rác biển, san hô bị hại, con vật gặp nguy.
-> SK-070 (25/11, nháp AI): mỗi ô có thêm `fact` ("Bé có biết?"); ô có `fact` thì app không đọc `examples` nữa. Ý quiz và Chơi cần đã chuyển sang `fact`: nắng chiếu tới đáy cát (gợi ý câu q2, q3; câu q4) ở ô "Shallow water"; rùa biển ở rạn san hô (nhóm món rùa biển ở Chơi; bài 8 câu q3) ở ô "Coral reef"; cá heo ở biển khơi (nhóm món cá heo ở Chơi) ở ô "Open sea"; sứa ở biển sâu (câu q5; nhóm món sứa) ở ô "Deep sea". Cá hề ở rạn san hô: ảnh món Chơi thấy cá hề trong hải quỳ, lời nhắn `missing.tray_reef` dẫn bé. Bảng hệ quả ở SK-070.
+> SK-070 (25/11, nháp AI): mỗi ô có thêm `fact` ("Bé có biết?"); ô có `fact` thì app không đọc `examples` nữa. Ý quiz và Chơi cần đã chuyển sang `fact`: nắng chiếu tới đáy cát (gợi ý câu q2, q3; câu q4) ở ô "Shallow water"; rùa biển ở rạn san hô (nhóm món rùa biển ở Chơi; bài 8 câu q3) ở ô "Coral reef"; cá heo ở biển khơi (nhóm món cá heo ở Chơi) ở ô "Open sea"; sứa ở biển sâu (câu q5; nhóm món sứa) ở ô "Deep sea". Cá hề ở rạn san hô: ảnh món Chơi thấy cá hề trong hải quỳ, lời nhắn `missing.tray_reef` dẫn bé. Bảng hệ quả ở SK-070. (SK-071 29/11: lời `missing.*` đã bỏ từ SK-072; nay cá hề là thẻ của giỏ "Coral reef", mở đầu tiên, và `feedback` của thẻ trỏ màu sắc rực rỡ quanh nó, như câu chính ô "Coral reef". Dòng hệ quả "cá hề bài 5" của SK-070 lô 0 vẫn đúng.)
 
 ### explore
 id: 653b5999-813f-42be-b6d7-e2b6f67dcbdd
@@ -200,52 +201,48 @@ term_keys: ocean, coral_reef
 
 ## Chơi
 
-> Bé chọn ba con vật biển; kệ chia ba vùng: rạn san hô (cá hề, rùa biển), biển khơi (cá voi, cá heo), biển sâu (con sứa). Đạt khi khay có đủ ba con vật biển (SK-072, `fill_no_limit`: không cần mỗi vùng một con; cá hề, rùa biển, cá voi vẫn đạt). Con vật nước ngọt không vào khay: nó trượt về kệ và app đọc `has_limited`.
-> SK-072 (25/11): bỏ "đủ nhóm" làm Chơi **mất phần sửa `sea_same_everywhere`** (mỗi vùng biển có con vật riêng): bé không còn phải tìm con vật ở ba vùng. Ý chính về biển (con vật sống ở biển, khác con vật nước ngọt) vẫn còn. Ghi chú ở mục Học (dòng đầu) và câu q4, q6 còn nói "phần Chơi (ba vùng)"; SK-072 không sửa Học, Quiz, nên để nguyên. Đã báo trong ticket SK-072.
-> Món bẫy cũng bơi giỏi nhưng sống ở nước ngọt, bé đã gặp ở chủ đề trước và bài 4: cá chép (bơi như cá hề), ếch (bơi, sống ở ao), cá sấu (thân to, bơi như rùa biển). Bé phải nghĩ về nơi sống, không chọn theo dáng hay theo nền nước.
-> Ba nhóm theo vùng biển là cách sửa `sea_same_everywhere` bằng tay: mỗi vùng có con vật riêng. Kệ tám món, toàn ảnh chụp.
+> Xếp vào giỏ (`sort_into_groups`, SK-071 bước 2, 29/11, nháp AI; chế độ từng giỏ một): ba giỏ là ba vùng biển, đúng ba nhóm `required` cũ: "Coral reef" · "Rạn san hô" (cá hề, rùa biển), "Open sea" · "Biển khơi" (cá heo), "Deep sea" · "Biển sâu" (con sứa). Bốn thẻ. Thẻ sai không vào giỏ; xếp hết bốn thẻ là xong.
+> Giỏ lấy lại phần sửa `sea_same_everywhere` mà SK-072 làm mất: mỗi vùng biển có con vật riêng (`done` nói lại ý này). Theo luật ticket (mỗi nhóm `required` một giỏ). Nhóm `limit` "Not a sea animal" (cá chép, ếch, cá sấu: con vật nước ngọt) không phải ý chính của bài, nên bỏ cả ba món bẫy, không thành giỏ. Ý của bẫy cũ (con vật nước ngọt không sống ở biển) vẫn ở câu q1 (lựa chọn sai cá chép, cá thòi lòi).
+> Ảnh giỏ: "Open sea" lấy đúng ảnh ô Học "Open sea" (cá voi lưng gù), nên bỏ thẻ cá voi; ảnh này đã bốn chỗ từ trước, thẻ cũ thành ảnh giỏ nên số chỗ không tăng. "Coral reef" không lấy ảnh ô Học (rạn san hô `q4` đã bốn chỗ): dùng ảnh rạn san hô nông có nắng, không con vật, của ô Học *Rạn san hô* (Discoverer). "Deep sea" không lấy ảnh ô Học (là con sứa, cùng loài thẻ): dùng ảnh bạch tuộc biển sâu màu nhạt trong nước tối, của ô Học *Biển sâu tối tăm* (Discoverer), khác loài và khác dáng con sứa.
+> Thứ tự giỏ theo ô Học, từ nông tới sâu: "Coral reef" mở trước (màu sắc rực rỡ, dễ thấy nhất), rồi "Open sea", "Deep sea" là giỏ cuối. Lúc giỏ "Coral reef" mở, chạm cá heo hay con sứa thì thẻ về kệ và bé nghe `feedback` của thẻ.
+> Bỏ thẻ cá chép: khoá `tray_carp` còn được *Bờ biển và vùng triều* (Discoverer) trỏ tới bằng "Dùng lại hình `tray_carp`"; content-editor không sửa Discoverer. Designer giữ mục ảnh `tray.tray_carp`; đề xuất PM sửa chỗ đó trỏ thẳng ảnh gốc (`explore_fish` ở bài `goi-ten-va-nhom-dong-vat/ca-va-luong-cu`), ghi ở SK-071 mục "Lô bước 2".
 
 ### tray
 id: bf4258c1-c023-4ba5-8100-569888931c35
-type: build_tray
+type: sort_into_groups
 version: 1
-prompt.en: Pick three sea animals
-prompt.vi: Chọn ba con vật sống ở biển
-capacity: 3
-success_when: fill_no_limit
-messages.start.en: Pick three sea animals.
-messages.start.vi: Em chọn ba con vật sống ở biển nhé.
-messages.balanced.en: Great! They all live in the sea.
-messages.balanced.vi: Tuyệt! Cả ba con đều sống ở biển.
-messages.has_limited.en: That one does not live in the sea.
-messages.has_limited.vi: Con này không sống ở biển.
-> Lời nhắn `has_limited` đúng với cả ba món bẫy (cá chép, ếch, cá sấu Xiêm trong ảnh đều sống ở nước ngọt). Lời nhắn `balanced` đúng với mọi bộ ba đạt, kể cả ba con cùng vùng.
-> SK-072 (25/11): `success_when` đổi sang `fill_no_limit`; bỏ `messages.full` và ba `messages.missing.*`. `start` cũ "Find animals from three parts of the sea." · "Em tìm con vật ở ba vùng biển khác nhau nhé." đòi ba vùng (nhóm con), đổi thành lời mời chọn ba con. Sinh lại hai clip `start`.
-> [CẦN KIỂM] Cá sấu nước mặn (cá sấu hoa cà) sống được ở cửa sông, ven biển; ảnh `tray_croc` (bài 1, từ 16/11 thay `q1_reptiles` của *Khủng long*) là cá sấu Xiêm nước ngọt, nên lời nhắn đúng với ảnh.
+prompt.en: Put each animal in its basket.
+prompt.vi: Em xếp mỗi con vật vào đúng giỏ nhé.
+messages.start.en: Where in the sea does it live?
+messages.start.vi: Con này sống ở vùng biển nào nhỉ?
+messages.done.en: Great! Each part of the sea has different animals.
+messages.done.vi: Tuyệt! Mỗi vùng biển có những con vật riêng.
+> E2 (29/11 tối; tester E1e SK-071 mục 8, `age_words_en`): `done` câu sau chín từ → tám ("its own" → "different", cùng ý). VI không đổi. Cần clip EN mới cho `done`.
+> `prompt` sáu từ, `start` bảy từ, `done` mười từ (sửa `sea_same_everywhere`, đúng với cả bộ thẻ). Lời `balanced`, `has_limited` của khay SK-072 bỏ. Sinh lại clip `prompt`, `start`, `done` EN và VI.
 
 #### group tray_reef
 label.en: Coral reef
 label.vi: Rạn san hô
 color: vang_hoe
-role: required
+image.brief: Dùng lại hình `explore_warm` ở bài `dai-duong/ran-san-ho`. Từ khoá tìm ảnh (EN): shallow coral reef sunlight clear water
+image.alt.en: A sunny reef in clear, shallow water
+image.alt.vi: Rạn san hô trong làn nước nông, trong, đầy nắng
 
 #### group tray_open
 label.en: Open sea
 label.vi: Biển khơi
 color: gi_dong
-role: required
+image.brief: Dùng lại hình `tray_pacific` ở bài `be-mat-trai-dat/cac-chau-luc-va-dai-duong`. Từ khoá tìm ảnh (EN): humpback whale breaching ocean
+image.alt.en: A whale in a wide blue ocean
+image.alt.vi: Cá voi giữa đại dương xanh
 
 #### group tray_deep
 label.en: Deep sea
 label.vi: Biển sâu
 color: cham
-role: required
-
-#### group tray_not
-label.en: Not a sea animal
-label.vi: Không sống ở biển
-color: do_son
-role: limit
+image.brief: Dùng lại hình `explore_cold` ở bài `dai-duong/bien-sau-toi-tam`. Từ khoá tìm ảnh (EN): dumbo octopus deep sea NOAA
+image.alt.en: A soft, pale octopus with fins like ears
+image.alt.vi: Con bạch tuộc mềm, màu nhạt, có vây như đôi tai
 
 #### item tray_clownfish
 label.en: Clownfish
@@ -254,23 +251,9 @@ group: tray_reef
 image.brief: [ảnh] Một hoặc hai con cá hề màu cam sọc trắng bơi giữa các tua của hải quỳ, nhìn ngang, thấy cả con cá; ảnh dưới nước ngoài biển tự nhiên, nước sáng; ảnh ngang có khoảng trống quanh cá (dùng cả khung vuông kệ Chơi và thẻ ba lựa chọn rất ngang câu q5); không phải cá trong bể kính, không có thợ lặn, người, tay người, chữ hay logo. Ảnh chụp ở Nha Trang thì tốt; nếu ảnh không chụp ở đó thì bỏ tên nơi. Từ khoá tìm ảnh (EN): clownfish anemone; Amphiprion ocellaris
 image.alt.en: A clownfish in an anemone
 image.alt.vi: Cá hề trong hải quỳ
+feedback.en: Look at the bright colours around it.
+feedback.vi: Em nhìn những màu sắc rực rỡ quanh nó nhé.
 > Hình gốc của cả chủ đề: giữ đúng key, `alt` và truy vấn đầu.
-
-#### item tray_carp
-label.en: Carp
-label.vi: Cá chép
-group: tray_not
-image.brief: Dùng lại hình `explore_fish` ở bài `goi-ten-va-nhom-dong-vat/ca-va-luong-cu`. Từ khoá tìm ảnh (EN): common carp swimming underwater side view
-image.alt.en: A carp swimming
-image.alt.vi: Con cá chép đang bơi
-
-#### item tray_whale
-label.en: Whale
-label.vi: Cá voi
-group: tray_open
-image.brief: Dùng lại hình `tray_pacific` ở bài `be-mat-trai-dat/cac-chau-luc-va-dai-duong`. Từ khoá tìm ảnh (EN): humpback whale breaching ocean
-image.alt.en: A whale in a wide blue ocean
-image.alt.vi: Cá voi giữa đại dương xanh
 
 #### item tray_jellyfish
 label.en: Jellyfish
@@ -279,14 +262,8 @@ group: tray_deep
 image.brief: Dùng lại hình `explore_deep`. Từ khoá tìm ảnh (EN): deep sea jellyfish NOAA
 image.alt.en: A see-through jellyfish
 image.alt.vi: Con sứa trong suốt
-
-#### item tray_frog
-label.en: Frog
-label.vi: Con ếch
-group: tray_not
-image.brief: Dùng lại hình `q4_frog` ở bài `khung-long/khung-long-la-gi`. Từ khoá tìm ảnh (EN): rice field frog Hoplobatrachus front view
-image.alt.en: A frog seen from the front
-image.alt.vi: Con ếch nhìn từ phía trước
+feedback.en: Look! Is the water around it dark?
+feedback.vi: Em nhìn xem, nước quanh nó có tối không?
 
 #### item tray_sea_turtle
 label.en: Sea turtle
@@ -295,15 +272,9 @@ group: tray_reef
 image.brief: [ảnh] Một con rùa biển xanh đang bơi trong nước biển xanh trong, nhìn ngang hoặc hơi chếch từ trên xuống, thấy cả mai, bốn chân chèo và đầu; ưu tiên ảnh rùa bơi ngang qua hoặc nằm nghỉ trên rạn san hô, không có thì ảnh rùa bơi giữa nước xanh cũng được; ảnh ngang có khoảng trống quanh con vật (dùng cả khung vuông kệ Chơi, từ `sea_turtle`, thẻ thưởng và thẻ ba lựa chọn rất ngang câu q5; bài 7 còn dùng); không có thợ lặn, người, tay người, thiết bị gắn trên mai, lưới, rác, túi ni lông, chữ hay logo; không phải rùa nằm trên bãi cát. Ảnh chụp ở Côn Đảo thì tốt; nếu ảnh không chụp ở đó thì bỏ tên nơi. Từ khoá tìm ảnh (EN): Chelonia mydas; green sea turtle swimming
 image.alt.en: A sea turtle swimming
 image.alt.vi: Rùa biển đang bơi
-> Hình gốc của cả chủ đề: giữ đúng key, `alt` và truy vấn đầu. Rùa biển cũng bơi ra biển khơi; nhóm của món này dựa vào `fact` ô "Coral reef" (từ SK-070; trước là ví dụ ba).
-
-#### item tray_croc
-label.en: Crocodile
-label.vi: Cá sấu
-group: tray_not
-image.brief: Dùng lại hình `tray_croc` ở bài `noi-song-tren-trai-dat/bac-cuc`. Từ khoá tìm ảnh (EN): Crocodylus siamensis
-image.alt.en: A crocodile on a riverbank
-image.alt.vi: Con cá sấu trên bờ sông
+feedback.en: Where do sea turtles sleep?
+feedback.vi: Rùa biển ngủ ở đâu nhỉ?
+> Hình gốc của cả chủ đề: giữ đúng key, `alt` và truy vấn đầu. Rùa biển cũng bơi ra biển khơi; giỏ của thẻ này dựa vào `fact` ô "Coral reef" (từ SK-070; trước là ví dụ ba), và `feedback` gợi bé nhớ đúng câu đó. Giỏ "Coral reef" mở trước "Open sea", nên rùa biển vào giỏ rạn san hô trước khi giỏ biển khơi mở: không có lần từ chối nào trái với ý có lý của bé.
 
 #### item tray_dolphin
 label.en: Dolphin
@@ -312,6 +283,9 @@ group: tray_open
 image.brief: Dùng lại hình `tray_dolphin` ở bài `goi-ten-va-nhom-dong-vat/dong-vat-co-vu`. Từ khoá tìm ảnh (EN): dolphin jumping out of sea NOAA
 image.alt.en: A dolphin jumping out of the sea
 image.alt.vi: Cá heo nhảy lên khỏi mặt biển
+feedback.en: Remember who swims with the whales.
+feedback.vi: Em nhớ lại con nào bơi cùng cá voi nhé.
+> `feedback` năm tới bảy từ EN, không gọi tên giỏ (không nói "reef", "open", "deep"). Cá heo: gợi `fact` ô "Open sea" ("Whales and dolphins breathe air"). Bỏ thẻ cá sấu (khoá gốc `tray_croc` ở bài 1 còn nguyên).
 
 ## Quiz
 
@@ -324,13 +298,14 @@ id: a5897b2a-7fcc-4aec-8135-313248b76d3c
 format: single_choice
 version: 1
 dok: 1
-prompt.en: Which one swims in the wide open sea?
-prompt.vi: Con nào bơi ngoài biển khơi rộng lớn?
+prompt.en: Which one swims in the wide open ocean?
+prompt.vi: Con nào bơi ngoài đại dương rộng lớn?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
 image.alt.en: A bamboo fence in a garden
 image.alt.vi: Hàng rào tre trước khu vườn
 hint.en: Think about who needs the most room.
 hint.vi: Em nghĩ xem con nào cần nhiều chỗ nhất nhé.
+> E2 (content-editor 29/11 tối, nháp AI; SK-082 danh sách E2 #4 bài 5 · q1): "sea" → "ocean" để từ core `ocean` có trong câu hỏi; VI "biển khơi" → "đại dương" cho khớp. Giữ ý một, ô q1, `single_choice`, DOK 1, lựa chọn và đáp án. Đổi chữ: `prompt`.
 explanation_correct.en: Yes! Whales swim far from land.
 explanation_correct.vi: Đúng rồi! Cá voi bơi rất xa đất liền.
 explanation_wrong.en: The answer is the whale. Whales need wide water.
@@ -544,7 +519,7 @@ explanation_wrong.en: This is false. Each part of the sea is different.
 explanation_wrong.vi: Câu này sai. Mỗi vùng biển một khác.
 feedback_true.en: The deep sea is darker than a reef.
 feedback_true.vi: Biển sâu tối hơn rạn san hô.
-> Câu misconception (`sea_same_everywhere`), bằng hình, DOK 2: bé chỉ thấy mặt biển xanh ngoài bãi tắm sẽ nghĩ biển chỗ nào cũng thế và chạm gật đầu. Bé áp điều đã học (bốn ô Học, ba nhóm ở kệ Chơi, câu q4) để bác câu nói. Câu khẳng định, không chữ phủ định; chỉ kiểm một việc.
+> Câu misconception (`sea_same_everywhere`), bằng hình, DOK 2: bé chỉ thấy mặt biển xanh ngoài bãi tắm sẽ nghĩ biển chỗ nào cũng thế và chạm ngón cái lên. Bé áp điều đã học (bốn ô Học, ba giỏ vùng biển ở Chơi, câu q4) để bác câu nói. Câu khẳng định, không chữ phủ định; chỉ kiểm một việc.
 > Hình là mặt đại dương có sóng: không thấy đáy, không thấy rạn san hô hay nước tối, nên không làm bằng chứng cho phía nào. Gợi ý trỏ tới cả bốn ô, không gọi tên ô nào.
 > `explanation_correct` đứng một mình được cho thẻ "Ý sai → Ý đúng" ở bước Tổng kết: "The sea is the same everywhere." → "Reefs are bright. The deep sea is dark." Chữ sửa của key ở `_topic.md` ("Reefs are bright, but the deep sea is dark.") có chín từ, quá giới hạn tám từ, nên ở đây tách hai câu.
 
@@ -647,12 +622,26 @@ image.alt.vi: Rùa biển đang bơi
   - ảnh mang tên nơi (Côn Đảo, Nha Trang): trang gốc phải ghi đúng nơi; không thì bỏ tên nơi.
 - **Cần kiểm thêm (xong 16/11):** ảnh `q1_reptiles` há miệng thấy răng; designer đã đổi sang ảnh cá sấu Xiêm miệng khép (`tray_croc` ở bài 1).
 - **Còn mở (PM):** ảnh `explore_deep` (NOAA Hidden Ocean 2005) có thể chụp trong bể trên tàu; trang gốc không nói (ghi chú dưới ô "Deep sea").
-- **Màu:** Học: biển nông `nau_dat`, rạn san hô `vang_hoe`, biển khơi `gi_dong`, biển sâu `cham`. Chơi: rạn san hô `vang_hoe`, biển khơi `gi_dong`, biển sâu `cham` (cùng màu với ô Học), không sống ở biển `do_son`.
+- **Màu:** Học: biển nông `nau_dat`, rạn san hô `vang_hoe`, biển khơi `gi_dong`, biển sâu `cham`. Giỏ (SK-071, 29/11): rạn san hô `vang_hoe`, biển khơi `gi_dong`, biển sâu `cham` (cùng màu với ô Học). (Khay cũ có thêm nhóm không sống ở biển `do_son`.)
+- **Màn giỏ (SK-071 bước 2):** "Coral reef" là ảnh rạn san hô nông có nắng của ô Học `explore_warm` bài *Rạn san hô* (Discoverer; thẻ: cá hề, rùa biển), khung vuông `tray_item` thấy san hô và nước trong, không con vật nổi bật; "Open sea" là ảnh cá voi lưng gù của ô Học "Open sea" (thẻ: cá heo), dùng mục `crop` vuông cũ của thẻ cá voi; "Deep sea" là ảnh bạch tuộc biển sâu của ô Học `explore_cold` bài *Biển sâu tối tăm* (Discoverer; thẻ: con sứa), khung vuông thấy con bạch tuộc trên nền tối. Mục ảnh `tray.tray_whale` của bài này đổi thành mục giỏ `tray.tray_open` (cùng ảnh, cùng crop). **Giữ** mục `tray.tray_carp` (Discoverer *Bờ biển và vùng triều* trỏ tới); `tray.tray_frog`, `tray.tray_croc` của bài này không còn chỗ nào trỏ tới.
+- **Số chỗ dùng mỗi ảnh trong bài** (luật 7 tối đa ba chỗ), các ảnh của màn giỏ; chốt sau khi phiên chính chạy `images check`:
+
+  | Ảnh (gốc) | Chỗ dùng trong bài | Số chỗ |
+  | --- | --- | --- |
+  | `dai-duong/ran-san-ho/explore_warm` rạn san hô nông | giỏ "Coral reef" | 1 |
+  | `dai-duong/bien-sau-toi-tam/explore_cold` bạch tuộc biển sâu | giỏ "Deep sea" | 1 |
+  | `be-mat-trai-dat/tray_pacific` cá voi | ô Học, giỏ "Open sea", q1_whale, từ `whale` | 4 (thẻ cũ thành ảnh giỏ, không tăng; quá luật 7 từ trước, SK-077) |
+  | `tray_clownfish` cá hề | thẻ, q5_clownfish | 2 |
+  | `tray_sea_turtle` rùa biển | thẻ, q5_turtle, từ `sea_turtle`, thẻ thưởng | 4 (quá luật 7 từ trước; SK-077) |
+  | `goi-ten…/tray_dolphin` cá heo | w2, thẻ | 2 |
+  | `explore_deep` con sứa | ô Học, thẻ, q3, q4, q5, từ `deep_sea` | 6 (quá luật 7 từ trước; SK-077) |
+  | `ho-hap/q4` rạn san hô | ô Học, q3, q4, từ `coral_reef` | 4 (không dùng ở giỏ; SK-077) |
+  | `goi-ten…/explore_fish` cá chép | q1_carp | 1 (bỏ thẻ) |
 
 ## Ghi chú cho dev
 
-- **Block và format:** Học `explore_groups` bốn nhóm + `word_list` (ocean, coral_reef). Chơi `build_tray` ba chỗ, ba nhóm `required`, một nhóm `limit`, tám món. Khởi động `true_false` (w1 Sai, w2 Đúng). Quiz `single_choice` (q1, q3, q5; ba lựa chọn), `true_false` (q2 Đúng, q6 Sai), `order_sequence` (q4, ba thẻ, `answer: q4_beach, q4_reef, q4_deep`). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`sea_same_everywhere`). Không có `labels` ở câu `true_false`.
+- **Block và format:** Học `explore_groups` bốn nhóm + `word_list` (ocean, coral_reef). Chơi `sort_into_groups` (SK-071 bước 2): ba giỏ (`tray_reef`, `tray_open`, `tray_deep`, theo thứ tự mở), bốn thẻ (hai, một, một), không món bẫy. Khởi động `true_false` (w1 Sai, w2 Đúng). Quiz `single_choice` (q1, q3, q5; ba lựa chọn), `true_false` (q2 Đúng, q6 Sai), `order_sequence` (q4, ba thẻ, `answer: q4_beach, q4_reef, q4_deep`). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`sea_same_everywhere`). Không có `labels` ở câu `true_false`.
 - **Thứ tự lựa chọn trong file** (theo bảng ở `_topic.md`; app xáo trên màn, SK-047): q1 đáp án ở chỗ ba, q3 chỗ hai, q5 chỗ một. Thẻ q4 trong file: rạn san hô, biển sâu, biển nông (không theo thứ tự đúng).
-- **Màn Chơi, ví dụ để kiểm (SK-072, `fill_no_limit`):** Cá hề, Cá voi, Con sứa → `balanced`; Cá voi, Cá heo, Con sứa → `balanced`; Rùa biển, Cá heo (hai món) → `start`; đưa Cá chép, Ếch hay Cá sấu vào → món bị từ chối, trượt về kệ, app đọc `has_limited`, khay không đổi.
+- **Màn Chơi, ví dụ để kiểm (`sort_into_groups`, từng giỏ một):** mở màn → `start`, giỏ "Coral reef" mở; chạm Con sứa → thẻ về kệ, đọc `feedback` ("Look! Is the water around it dark?"); chạm Cá hề, Rùa biển → giỏ đóng, giỏ "Open sea" mở; chạm Cá heo → giỏ đóng, giỏ "Deep sea" mở; chạm Con sứa → `done` và mũi tên sang Quiz.
 - **Khởi động trỏ sang bài khác:** w1 → `noi-song-tren-trai-dat/rung-ngap-man-va-dam-lay` (bài 4 phải có id trước khi chạy `ids` bài này); w2 → `goi-ten-va-nhom-dong-vat/dong-vat-co-vu` (đã có id).
 - **Từ EN có thể ngoài Starters/Movers:** ocean, coral reef, reef, deep sea, open sea, shallow, sandy, bottom, colours, clownfish, sea turtle, whale, dolphin, mammal, breathe, jellyfish, glow, waves, swamp, lotus, carp, mudskipper, mangrove, crocodile, sea ice, sunlight, darker. Nghe thử giọng EN đọc "clownfish", "jellyfish", "coral reef"; giọng VI đọc "rạn san hô", "biển khơi".

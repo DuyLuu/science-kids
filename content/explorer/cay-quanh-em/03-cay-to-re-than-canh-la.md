@@ -8,6 +8,7 @@ est_minutes: 6
 sensitive: false
 archived: false
 ai_draft: true
+thinking_tool: cluster
 ---
 
 ## Tiêu đề
@@ -193,98 +194,53 @@ term_keys: tree, tree_trunk, branch
 
 ## Chơi
 
-> Bé tìm ba bộ phận của cây to: rễ, thân cây (thân cây to hoặc vỏ cây), lá (lá bàng xanh hoặc lá bàng đỏ). Đạt khi khay có đủ ba bộ phận của cây, không cần mỗi nhóm một món (`fill_no_limit`, SK-072); con vật bị từ chối, không lên khay.
-> Món bẫy: chim sẻ, con ve: hay gặp trên cây nhưng không phải bộ phận của cây. Kệ bảy món, toàn ảnh chụp. Ảnh con ve có vỏ cây làm nền: nhãn món là "Cicada" · "Con ve", con ve to rõ giữa khung.
+> Xếp vào giỏ (`sort_into_groups`, SK-071 bước 2, 29/11, nháp AI; chế độ từng giỏ một): ba giỏ "Leaves" · "Lá" (lá bàng xanh, lá bàng đỏ), "Roots" · "Rễ" (rễ to ở gốc), "Trunk" · "Thân cây" (vỏ cây). Bốn thẻ, hai, một, một. Thẻ sai không vào giỏ; xếp hết bốn thẻ là xong.
+> **Lấy lại ý SK-072 làm mất:** khay cũ cho chọn vỏ cây, thân cây, lá mà bỏ sót rễ; nay mỗi bộ phận là một giỏ, bé phải xếp đủ rễ, thân, lá (mục tiêu "name the parts of a tree", ý chính hai, ba). Theo luật: ba nhóm `required` thành ba giỏ.
+> **Bỏ nhóm `limit` "Animals on trees"** (chim sẻ, con ve), theo SK-071 Quyết định 2: không phải ý chính. Ý "con vật đến chơi trên cây, không phải bộ phận của cây" không câu Quiz nào hỏi; không là ý chính (câu w2 có kiến trên thân cây, theo chiều "thân cây là nơi sống"). Không đề xuất câu mới. Hai khoá bỏ đều là "Dùng lại hình" (`tray_sparrow` gốc ở *Gọi tên và nhóm động vật* bài 2, `tray_cicada` gốc ở *Thời tiết và các mùa* bài 2); đã grep cả `content/`: không chỗ nào trỏ khoá của bài này.
+> **Ảnh giỏ:** "Trunk" là ô Học `explore_tree_trunk` (thẻ cũ "Thick trunk" thành ảnh giỏ, số chỗ không đổi); thẻ còn lại là vỏ cây chụp cận: bé phải biết vỏ cây bọc thân (`fact` ô Trunk, câu q2). "Roots" là chùm rễ nhỏ của khóm cây vừa nhổ (E2 29/11 tối, xem dòng `>` ở giỏ; 29/11 chiều là rễ đước, trước nữa rễ cây bám bờ đất của Discoverer, cả hai trông giống thẻ rễ to); ô Học `explore_roots` của bài này giữ làm thẻ (ảnh quen từ ô Học, câu q1, q4). "Leaves" là lá phượng của bài 6 (`explore_flame_leaf`; ô Học "Branches and leaves" là chùm xoài `mango_card` đã ba chỗ, hai ảnh lá bàng là thẻ). Ảnh giỏ khác cây với mọi thẻ; cùng loại bộ phận vì tên giỏ chính là bộ phận (như cò với sếu ở *Nơi sống trên Trái Đất* bài 4).
+> Thứ tự giỏ: "Leaves" trước (dễ thấy nhất), rồi "Roots", "Trunk" cuối. Thẻ rễ to có thấy gốc thân: giỏ "Roots" mở trước "Trunk" nên rễ vào giỏ đúng trước khi giỏ "Trunk" mở.
+> Nhãn thẻ "Green leaves", "Red leaves", "Big roots" (VI "Lá bàng xanh", "Lá bàng đỏ", "Rễ to ở gốc") có chữ của tên giỏ: bài dạy gọi tên bộ phận, nên tên bộ phận là chữ bé cần nghe. Giữ; PM chọn nếu muốn bỏ (ví dụ "Indian almond, green" · "Bàng xanh"), như nhãn "Sandy beach" ở *Núi, sông và biển* bài 5.
+> Khay cũ (lịch sử trước 29/11): ba nhóm Roots, Trunk, Leaves và nhóm `limit` Animals on trees (chim sẻ, con ve), bảy món, `fill_no_limit`.
 
 ### tray
 id: 8749887f-df1e-4427-b2c3-9158708161da
-type: build_tray
+type: sort_into_groups
 version: 1
-prompt.en: Find the parts of a tree
-prompt.vi: Tìm các bộ phận của cây
-capacity: 3
-success_when: fill_no_limit
-messages.start.en: Pick three parts of a tree.
-messages.start.vi: Em chọn ba bộ phận của cây nhé.
-messages.balanced.en: Great! These are all parts of a tree.
-messages.balanced.vi: Tuyệt! Đây đều là bộ phận của cây.
-messages.has_limited.en: That animal just visits the tree.
-messages.has_limited.vi: Con vật này chỉ đến chơi trên cây thôi.
-> Lời nhắn `has_limited` đúng với cả hai món bẫy (chim sẻ, con ve).
-> SK-072: bỏ `messages.full`, `messages.missing.*`. `prompt` cũ "Find the roots, trunk and leaves" · "Tìm rễ, thân cây và lá" nêu ba nhóm; `start` cũ "Go from the ground up the tree." mời đi đủ từ rễ lên lá; `balanced` cũ "You found three parts of a tree." sai khi khay có vỏ cây và thân cây (cùng là thân). Cả ba đã đổi.
-> **SK-072, Chơi mất ý chính:** bỏ "đủ nhóm" thì khay không còn đòi đủ rễ, thân, lá (bé chọn vỏ cây, thân cây to, lá bàng xanh vẫn đạt, không có rễ). Ý "rễ nằm dưới đất" (ý chính hai) không còn ở Chơi; vẫn có ở Học và Quiz. Chờ SK-071 (xếp vào giỏ).
-
-#### group tray_root
-label.en: Roots
-label.vi: Rễ
-color: nau_dat
-role: required
-
-#### group tray_trunk
-label.en: Trunk
-label.vi: Thân cây
-color: vang_hoe
-role: required
+prompt.en: Put each part in its basket.
+prompt.vi: Em xếp mỗi bộ phận vào đúng giỏ nhé.
+messages.start.en: Look closely. Which part of a tree?
+messages.start.vi: Em nhìn kỹ nhé. Đây là bộ phận nào của cây?
+messages.done.en: Great! You found the parts of a tree.
+messages.done.vi: Tuyệt! Em đã tìm ra các bộ phận của cây.
+> `prompt` sáu từ, `start` bảy từ, `done` tám từ EN. `start` nói cách nghĩ, không nêu tên giỏ. `done` đúng với cả bộ thẻ. Lời `has_limited` cũ bỏ (khay SK-072).
 
 #### group tray_leaves
 label.en: Leaves
 label.vi: Lá
 color: gi_dong
-role: required
+image.brief: Dùng lại hình `explore_flame_leaf` ở bài `cay-quanh-em/la-cay-nhieu-hinh-nhieu-co`. Từ khoá tìm ảnh (EN): Delonix regia leaves
+image.alt.en: A leaf made of tiny leaves
+image.alt.vi: Chiếc lá gồm nhiều lá li ti
 
-#### group tray_visitors
-label.en: Animals on trees
-label.vi: Con vật trên cây
-color: do_son
-role: limit
+#### group tray_root
+label.en: Roots
+label.vi: Rễ
+color: nau_dat
+image.brief: Dùng lại hình `explore_roots` ở bài `da-va-dat/the-nao-la-dat-tot`. Từ khoá tìm ảnh (EN): plant roots in soil close up
+image.alt.en: Plant roots spreading through soil
+image.alt.vi: Rễ cây len trong đất
+> **E2 29/11 tối (PM chốt sau E1 mục 5; tester SK-071 E1e mục 4):** rễ đước vẫn là rễ cây gỗ to, cong, trên mặt đất, trông gần thẻ "Big roots". Đổi sang **ảnh chụp có sẵn** chùm rễ nhỏ, mảnh, chằng chịt của một khóm cây vừa nhổ còn bám đất (Flickr "9: Uprooted plant ready to be plated", CC BY 2.0, fra-NCIS; mục `learn.explore.explore_roots` của Discoverer *Đá và đất* bài mười). Giỏ "Roots" vẫn phải là rễ (tên giỏ là bộ phận, như giỏ "Leaves" là một chiếc lá khác loài), nhưng nay khác loài, khác cỡ, khác dáng hẳn thẻ rễ to ở gốc cây. `same_as` không qua nhóm tuổi: designer **chép mục ảnh** đó sang `tray.tray_root`, crop vuông **chỉ lấy phần rễ** (không lấy lá, thân khóm cây, để khỏi lẫn giỏ "Leaves"). Không cần `tts` (nhãn giỏ giữ).
+> *(Trước E2:)* rễ đước, `alt` "Mangrove roots in the mud" · "Rễ cây đước trên bùn".
+> Sửa 29/11 chiều (tester "Lô nội dung 2" mục a): ảnh cũ rễ cây bám bờ đất trông giống thẻ "Big roots" (cùng là rễ cây to trên đất). Nay là rễ đước chằng chịt trên bùn (mục `tray.tray_mangrove` crop vuông ở `sinh-vat-song-o-dau/noi-song-cua-cay`, cùng ảnh ô Học `noi-song-cua-con-vat`): khác cây, khác dáng rễ (rễ cong như chân, đứng trên bùn), vẫn là rễ. `alt` riêng ở chỗ này nói "roots" vì tên giỏ là "Roots". Bé gặp ảnh này ở chủ đề số hai.
 
-#### item tray_bark
-label.en: Bark
-label.vi: Vỏ cây
-group: tray_trunk
-image.brief: [ảnh] Cận cảnh vỏ một thân cây to, sần sùi, nứt thành từng mảng, kín khung, không thấy lá; không rêu phủ kín, không kiến hay côn trùng, không chữ khắc, không chữ. Ảnh vuông (món Chơi, khung 4:3 câu q2, thẻ từ 2:1). Từ khoá tìm ảnh (EN): tree bark close-up; rough tree bark texture
-image.alt.en: Rough tree bark
-image.alt.vi: Vỏ cây sần sùi
-
-#### item tray_sparrow
-label.en: Sparrow
-label.vi: Chim sẻ
-group: tray_visitors
-image.brief: Dùng lại hình `tray_sparrow` ở bài `goi-ten-va-nhom-dong-vat/chim-va-bo-sat`. Từ khoá tìm ảnh (EN): Eurasian tree sparrow perched branch
-image.alt.en: A sparrow on a branch
-image.alt.vi: Chim sẻ đậu trên cành
-
-#### item tray_roots
-label.en: Big roots
-label.vi: Rễ to ở gốc
-group: tray_root
-image.brief: Dùng lại hình `explore_roots`. Từ khoá tìm ảnh (EN): tree roots exposed
-image.alt.en: Big roots at the bottom of a tree
-image.alt.vi: Rễ to ở gốc cây
-
-#### item tray_red_leaves
-label.en: Red leaves
-label.vi: Lá bàng đỏ
-group: tray_leaves
-image.brief: Dùng lại hình `almond_card` ở bài `sinh-vat-song-o-dau/dang-song-da-chet-chua-tung-song`. Từ khoá tìm ảnh (EN): Terminalia catappa red leaves
-image.alt.en: Red leaves on an Indian almond tree
-image.alt.vi: Lá bàng chuyển màu đỏ
-
-#### item tray_big_trunk
-label.en: Thick trunk
-label.vi: Thân cây to
-group: tray_trunk
+#### group tray_trunk
+label.en: Trunk
+label.vi: Thân cây
+color: vang_hoe
 image.brief: Dùng lại hình `explore_tree_trunk`. Từ khoá tìm ảnh (EN): tree trunk bark
 image.alt.en: A thick tree trunk
 image.alt.vi: Thân cây to
-
-#### item tray_cicada
-label.en: Cicada
-label.vi: Con ve
-group: tray_visitors
-image.brief: Dùng lại hình `tray_cicada` ở bài `thoi-tiet-va-cac-mua/mua-xuan-va-mua-he`. Từ khoá tìm ảnh (EN): cicada tree bark
-image.alt.en: A cicada on tree bark
-image.alt.vi: Con ve trên thân cây
+> Thẻ cũ `tray_big_trunk` thành ảnh giỏ (cùng ảnh, cùng crop vuông). Khoá giỏ giữ `tray_trunk` (khoá nhóm cũ).
 
 #### item tray_green_leaves
 label.en: Green leaves
@@ -293,6 +249,40 @@ group: tray_leaves
 image.brief: Dùng lại hình `explore_alive` ở bài `sinh-vat-song-o-dau/dang-song-da-chet-chua-tung-song`. Từ khoá tìm ảnh (EN): Terminalia catappa green leaves branch
 image.alt.en: Green leaves on a branch
 image.alt.vi: Lá xanh trên cành cây
+feedback.en: Look up high. Where does it grow?
+feedback.vi: Em nhìn lên cao. Nó mọc ở đâu?
+
+#### item tray_roots
+label.en: Big roots
+label.vi: Rễ to ở gốc
+group: tray_root
+image.brief: Dùng lại hình `explore_roots`. Từ khoá tìm ảnh (EN): tree roots exposed
+image.alt.en: Big roots at the bottom of a tree
+image.alt.vi: Rễ to ở gốc cây
+feedback.en: Look low, near the ground.
+feedback.vi: Em nhìn xuống thấp, sát mặt đất nhé.
+
+#### item tray_bark
+label.en: Bark
+label.vi: Vỏ cây
+group: tray_trunk
+image.brief: [ảnh] Cận cảnh vỏ một thân cây to, sần sùi, nứt thành từng mảng, kín khung, không thấy lá; không rêu phủ kín, không kiến hay côn trùng, không chữ khắc, không chữ. Ảnh vuông (món Chơi, khung 4:3 câu q2, thẻ từ 2:1). Từ khoá tìm ảnh (EN): tree bark close-up; rough tree bark texture
+image.alt.en: Rough tree bark
+image.alt.vi: Vỏ cây sần sùi
+feedback.en: What does this bark wrap around?
+feedback.vi: Lớp vỏ này bọc quanh cái gì nhỉ?
+
+#### item tray_red_leaves
+label.en: Red leaves
+label.vi: Lá bàng đỏ
+group: tray_leaves
+image.brief: Dùng lại hình `almond_card` ở bài `sinh-vat-song-o-dau/dang-song-da-chet-chua-tung-song`. Từ khoá tìm ảnh (EN): Terminalia catappa red leaves
+image.alt.en: Red leaves on an Indian almond tree
+image.alt.vi: Lá bàng chuyển màu đỏ
+feedback.en: Look at its shape, not its colour.
+feedback.vi: Em nhìn hình dáng, đừng nhìn màu nhé.
+> `feedback` năm tới bảy từ EN, gợi chỗ cần nhìn (cao, thấp, hình dáng) hay việc cần nghĩ (vỏ bọc quanh cái gì), không chứa chữ của tên giỏ đúng ở EN lẫn VI ("leaves", "lá"; "roots", "rễ"; "trunk", "thân", "cây"). Thẻ rễ có thể bị chạm sai khi giỏ "Leaves" mở; thẻ vỏ cây khi giỏ "Leaves" hay "Roots" mở. Hai thẻ lá không bao giờ bị từ chối (giỏ đầu).
+> `tray_bark` là hình gốc của bài (câu q2, từ `bark` dùng lại): khoá giữ, vẫn là thẻ.
 
 ## Quiz
 
@@ -434,46 +424,49 @@ id: fa7d2681-2aa8-41cc-b6ba-31911c5d9097
 format: single_choice
 version: 1
 dok: 2
-prompt.en: Which plant has a big, strong trunk?
-prompt.vi: Cây nào có thân to và chắc?
+prompt.en: Oranges grow on a tree. Which part holds them?
+prompt.vi: Quả cam mọc trên cây. Bộ phận nào giữ quả cam?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
 image.alt.en: A bamboo fence in a garden
 image.alt.vi: Hàng rào tre trước khu vườn
-hint.en: Look for rough bark.
-hint.vi: Em tìm cây có vỏ sần sùi nhé.
-explanation_correct.en: Yes! An Indian almond tree is a big tree.
-explanation_correct.vi: Đúng rồi! Cây bàng là cây to.
-explanation_wrong.en: The answer is the Indian almond tree. It is big.
-explanation_wrong.vi: Đáp án là cây bàng. Cây bàng rất to.
-> DOK 2: so sánh ba cây theo thân (thân to, chắc, có vỏ; thân nhỏ, mềm), phân loại "cây to". Hai lựa chọn sai cũng là cây, để bé thấy cây to và cây nhỏ đều là cây.
+hint.en: Fruit hangs up high, above the trunk.
+hint.vi: Quả treo trên cao, phía trên thân cây.
+explanation_correct.en: Yes! Branches hold leaves, flowers and fruit.
+explanation_correct.vi: Đúng rồi! Cành cây giữ lá, hoa và quả.
+explanation_wrong.en: The answer is branches. Fruit hangs from branches.
+explanation_wrong.vi: Đáp án là cành cây. Quả treo trên cành.
+> **E2 29/11 tối (SK-082 danh sách Quiz Explorer, #7 3·q5):** câu cũ "Which plant has a big, strong trunk?" (ý 3.1) thay bằng câu hỏi ý chính ba (3.3, trước chỉ có câu DOK 1), nhãn đáp án "branches" (từ `core` `branch` chưa kiểm). `## Lộ trình` ghi câu 5 là `single_choice`: câu mới **giữ đúng SC**, không đổi khoá format; không chuyển sang ô khác vì ô DOK 2 còn lại là q4 (`order_sequence` cũ, ý 3.2) và q6 (misconception). Câu thay, giữ `id` cũ của ô (gắn lại 29/11 đêm), cần `tts` `prompt`, `hint`, giải thích, nhãn và `feedback` ba lựa chọn.
+> DOK 2: áp câu chính ô "Branches and leaves" ("Branches hold leaves, flowers and fruit.", ảnh chùm xoài) vào một quả khác (cam). Ba lựa chọn là ba bộ phận bé vừa học; rễ và thân là bộ phận thật của cây nhưng không giữ quả. Đáp án đúng vẫn ở chỗ hai trong file.
+> [CẦN KIỂM] Quả cam mọc trên cành nhỏ, không mọc trên thân hay rễ (khác quả mít mọc cả trên thân; vì vậy câu không dùng mít).
+> 29/11 đêm: `hint` cũ "Think of mangoes hanging on a tree." trỏ thẳng vào ảnh lựa chọn đúng (chùm xoài trên cành), đổi sang cách nghĩ "quả treo trên cao, phía trên thân" (loại rễ, loại thân, không gọi tên cành). Cần `tts` `hint` (EN, VI). Số chỗ dùng ảnh trong bài tăng vì câu mới (vượt trần luật 7, PM xem): `mango_card` bốn (ô Học, q3, q5, từ `branch`), `explore_tree_trunk` sáu, `explore_roots` năm; không có ảnh cành, rễ, thân khác trong bài để thay.
 
-#### option q5_young
+#### option q5_roots
 correct: false
-feedback.en: Young plants are small and soft.
-feedback.vi: Cây non còn nhỏ và mềm.
-label.en: young plants
-label.vi: hàng rau non
-image.brief: Dùng lại hình `explore_plants` ở bài `sinh-vat-song-o-dau/vat-song-hay-khong-song`. Từ khoá tìm ảnh (EN): young vegetable seedlings soil row
-image.alt.en: Young plants in the soil
-image.alt.vi: Cây non mọc trên đất
+feedback.en: Roots are down in the soil.
+feedback.vi: Rễ ở dưới đất.
+label.en: roots
+label.vi: rễ cây
+image.brief: Dùng lại hình `explore_roots`. Từ khoá tìm ảnh (EN): tree roots exposed
+image.alt.en: Big roots at the bottom of a tree
+image.alt.vi: Rễ to ở gốc cây
 
-#### option q5_tree
+#### option q5_branches
 correct: true
-label.en: Indian almond tree
-label.vi: cây bàng
-image.brief: Dùng lại hình `explore_tree`. Từ khoá tìm ảnh (EN): Terminalia catappa tree
-image.alt.en: An Indian almond tree
-image.alt.vi: Cây bàng
+label.en: branches
+label.vi: cành cây
+image.brief: Dùng lại hình `mango_card` ở bài `thoi-tiet-va-cac-mua/mua-mua-va-mua-kho`. Từ khoá tìm ảnh (EN): mango tree fruit
+image.alt.en: Mangoes on a tree
+image.alt.vi: Những quả xoài trên cây
 
-#### option q5_lotus
+#### option q5_trunk
 correct: false
-feedback.en: A lotus is soft, with no trunk.
-feedback.vi: Cây sen mềm, không có thân to.
-label.en: lotus
-label.vi: hoa sen
-image.brief: Dùng lại hình `w1_lotus` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): pink lotus flower pond
-image.alt.en: A lotus flower on a pond
-image.alt.vi: Bông hoa sen trên mặt ao
+feedback.en: The trunk holds up the branches.
+feedback.vi: Thân cây đỡ các cành.
+label.en: trunk
+label.vi: thân cây
+image.brief: Dùng lại hình `explore_tree_trunk`. Từ khoá tìm ảnh (EN): tree trunk bark
+image.alt.en: A thick tree trunk
+image.alt.vi: Thân cây to
 
 ### q6
 id: 4c70da92-413e-4c35-984c-f2e239383b66
@@ -572,13 +565,27 @@ image.alt.vi: Hoa đỏ trên cây trụi lá
 - **Ảnh dùng lại:** bài 2 `explore_dark` (w1, `alt` riêng); *Sinh vật sống ở đâu?* bài 1 `explore_plants` (q5), bài 3 `explore_alive` (món Chơi, q1, q4), `almond_card` (món Chơi), bài 6 `explore_trunk` (w2); *Thời tiết và các mùa* bài 2 `tray_cicada` (món Chơi), bài 4 `mango_card` (ô Branches and leaves, q3, từ `branch`; cả ba chỗ trỏ thẳng về `mango_card`, sửa 18/11 theo rà chữ tester C1); *Gọi tên và nhóm động vật* bài 3 `tray_sparrow` (món Chơi; trỏ thẳng về ảnh gốc, không qua *Chuỗi thức ăn* bài 4, sửa 18/11 C1); *Gọi tên và nhóm động vật* bài 1 `w1` (hàng rào tre), `w1_lotus` (q5).
 - **`alt` riêng:** w1 dùng `explore_dark` với `alt` "A handful of bean sprouts" · "Một nắm giá đỗ".
 - **Ảnh khó:** rễ cây to trồi lên ở gốc mà không phải cây đa hay rễ phụ; ba thẻ q4 (rễ, thân, lá) cắt vuông, mỗi thẻ chỉ một bộ phận; cây gạo đúng loài.
-- **Màu:** Học: cây to là thực vật `gi_dong`, rễ `nau_dat`, thân cây `vang_hoe`, cành và lá `cham`. Chơi: rễ `nau_dat`, thân cây `vang_hoe`, lá `gi_dong`, con vật trên cây `do_son`.
+- **Màu:** Học: cây to là thực vật `gi_dong`, rễ `nau_dat`, thân cây `vang_hoe`, cành và lá `cham`. Giỏ: lá `gi_dong`, rễ `nau_dat`, thân cây `vang_hoe` (nhóm `limit` `do_son` cũ đã bỏ).
+- **Màn giỏ (SK-071 bước 2, 29/11; E2 29/11 tối đổi ảnh giỏ "Roots" sang chùm rễ nhỏ `da-va-dat/the-nao-la-dat-tot` `explore_roots`, chép mục ảnh; phần dưới là trước E2):** giỏ "Leaves" là lá phượng `cay-quanh-em/la-cay-nhieu-hinh-nhieu-co` `explore_flame_leaf` (thẻ: lá bàng xanh, lá bàng đỏ); giỏ "Roots" là rễ đước chằng chịt trên bùn, `sinh-vat-song-o-dau/noi-song-cua-cay` `tray.tray_mangrove` (crop vuông có sẵn; từ 29/11 chiều, thay rễ cây bám bờ đất của Discoverer vì giống thẻ; thẻ: rễ to ở gốc `explore_roots` của bài này); giỏ "Trunk" là thân cây to `explore_tree_trunk` (thẻ cũ `tray_big_trunk` thành ảnh giỏ, cùng ảnh, cùng crop; thẻ: vỏ cây `tray_bark`). Ảnh giỏ khung vuông. Bỏ thẻ chim sẻ (`tray_sparrow`, gốc ở *Gọi tên và nhóm động vật*), con ve (`tray_cicada`, gốc ở *Thời tiết và các mùa*). Không ảnh mới. Dòng "Ảnh dùng lại" ở trên là trước SK-071.
+- **Số chỗ dùng mỗi ảnh trong bài** (luật 7 tối đa ba chỗ), các ảnh của màn giỏ; chốt sau khi phiên chính chạy `images check`:
+
+  | Ảnh (gốc) | Chỗ dùng trong bài | Số chỗ |
+  | --- | --- | --- |
+  | `explore_tree_trunk` thân cây to | ô Học, giỏ "Trunk", q1, q4, từ `tree_trunk` | 5 (từ trước, thẻ cũ thành giỏ; SK-077) |
+  | `explore_roots` rễ to ở gốc | ô Học, thẻ, q1, q4 | 4 (từ trước; SK-077) |
+  | `sinh-vat-song-o-dau/noi-song-cua-cay` `tray_mangrove` rễ đước | giỏ "Roots" | 1 |
+  | `la-cay-nhieu-hinh-nhieu-co/explore_flame_leaf` lá phượng | giỏ "Leaves" | 1 |
+  | `dang-song-da-chet-chua-tung-song/explore_alive` lá bàng xanh | thẻ, q1, q4 | 3 |
+  | `dang-song-da-chet-chua-tung-song/almond_card` lá bàng đỏ | thẻ | 1 |
+  | `tray_bark` vỏ cây | thẻ, q2, từ `bark` | 3 |
 
 ## Ghi chú cho dev
 
-- **Block và format:** Học `explore_groups` bốn nhóm + `word_list` (tree, tree_trunk, branch). Chơi `build_tray` ba chỗ, ba nhóm `required`, một nhóm `limit`, bảy món. Khởi động `true_false` (w1 Sai, w2 Đúng). Quiz `single_choice` (q1, q5; ba lựa chọn), `true_false` (q2 Đúng, q3 Sai, q6 Sai), `order_sequence` (q4). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`trees_not_plants`). Không có `labels` ở câu `true_false`.
+- **Block và format:** Học `explore_groups` bốn nhóm + `word_list` (tree, tree_trunk, branch). Chơi `sort_into_groups` (SK-071 bước 2): ba giỏ (`tray_leaves`, `tray_root`, `tray_trunk`, theo thứ tự mở), bốn thẻ, không món bẫy. Khởi động `true_false` (w1 Sai, w2 Đúng). Quiz `single_choice` (q1, q5; ba lựa chọn), `true_false` (q2 Đúng, q3 Sai, q6 Sai), `order_sequence` (q4). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`trees_not_plants`). Không có `labels` ở câu `true_false`.
 - **`order_sequence` q4:** thứ tự đúng `q4_roots`, `q4_trunk`, `q4_leaves`.
-- **Màn Chơi, ví dụ để kiểm (`fill_no_limit`, SK-072):** Rễ to ở gốc, Thân cây to, Lá bàng xanh → `balanced`; Thân cây to, Vỏ cây, Lá bàng xanh → `balanced` (không cần đủ nhóm); Rễ to ở gốc, Lá bàng đỏ → `start`; kéo Chim sẻ hay Con ve vào khay → bị từ chối, đọc `has_limited`, khay không đổi. Nhãn món "Big roots", "Thick trunk" khác nhãn nhóm "Roots", "Trunk" (sửa 18/11 theo rà chữ tester N4).
+- **Màn Chơi, ví dụ để kiểm (`sort_into_groups`, từng giỏ một):** mở màn → `start`, giỏ "Leaves" mở; chạm Vỏ cây → thẻ về kệ, đọc `feedback` ("What does this bark wrap around?"); chạm Lá bàng xanh, Lá bàng đỏ → giỏ đóng, giỏ "Roots" mở; chạm Vỏ cây → về kệ, đọc `feedback`; chạm Rễ to ở gốc → giỏ đóng, giỏ "Trunk" mở; chạm Vỏ cây → `done` và mũi tên sang Quiz.
+- **Khay cũ (lịch sử, `fill_no_limit`, SK-072):** ba nhóm `required`, nhóm `limit` Animals on trees, bảy món; ví dụ kiểm cũ không còn dùng.
+- **Khoá Chơi đổi 29/11 (SK-071 bước 2):** thẻ `tray_big_trunk` thành ảnh giỏ `tray_trunk` (cùng ảnh `explore_tree_trunk`); bỏ `tray_sparrow`, `tray_cicada`; khoá giỏ `tray_root`, `tray_trunk`, `tray_leaves` là khoá nhóm cũ.
 - **Khởi động trỏ:** w1 → `cay-quanh-em/cay-can-gi-de-lon` (bài 2 phải có id trước), w2 → `sinh-vat-song-o-dau/nhung-noi-song-nho-xiu` (đã có id).
 - **Từ vựng:** key `tree_trunk`, `term.en` "trunk". Không trùng key `trunk` của *Gọi tên và nhóm động vật* bài 5 (key chỉ cần duy nhất trong bài; đặt khác để dễ tra).
 - **Từ EN có thể ngoài Starters/Movers:** trunk, branch, bark, roots, shade, nests, Indian almond, kapok, beetles, cicada, sparrow, bare, underground.

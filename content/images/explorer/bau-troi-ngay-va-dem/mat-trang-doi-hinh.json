@@ -5,8 +5,9 @@
       "lesson": "bau-troi-ngay-va-dem/mat-troi-moc-mat-troi-lan"
     },
     "w2": {
-      "same_as": "learn.explore.explore_plants",
-      "lesson": "bau-troi-ngay-va-dem/mat-troi-cho-anh-sang-va-hoi-am"
+      "same_as": "learn.explore.explore_light",
+      "lesson": "bau-troi-ngay-va-dem/mat-troi-cho-anh-sang-va-hoi-am",
+      "note": "designer 29/11 đêm (SK-082 E2b): theo brief `explore_light` (bau-troi-ngay-va-dem/mat-troi-cho-anh-sang-va-hoi-am) → ảnh gốc bau-troi-ngay-va-dem/mat-troi-cho-anh-sang-va-hoi-am learn.explore.explore_light"
     },
     "learn.explore.explore_full": {
       "source": "Wikimedia Commons",
@@ -202,9 +203,6 @@
       },
       "note": "SK-061 (designer 19/11): mục cắt riêng khung ngang (thẻ lựa chọn 5:2, thẻ từ 2:1) của cùng ảnh tray_lantern: hai đèn lồng giấy tròn đang sáng ở nửa dưới ảnh, nền tối; không chữ, không người."
     },
-    "q5.q5_crescent": {
-      "same_as": "learn.explore.explore_crescent"
-    },
     "q5.q5_banana": {
       "same_as": "tray.tray_banana"
     },
@@ -243,6 +241,28 @@
       },
       "title": "A big golden Moon behind lanterns",
       "note": "Designer (agent) 19/11 vẽ bằng SVG theo style E giấy cắt (Duy cho phép ở SK-058, SK-061 khuyến nghị designer 2): lớp giấy phẳng, không nét viền, không gradient, không chữ; bóng giấy nướng sẵn. Vẽ vì không tìm được ảnh CC0/PD/CC BY hợp lệ: như explore_mid_autumn; thẻ thưởng: trăng tròn lớn chiếm giữa khung, ba đèn lồng đỏ, vàng phía trước, mái nhà in đen. JPEG 1024×1024 (khung vuông)."
+    },
+    "tray.tray_round": {
+      "same_as": "q4.q4_full"
+    },
+    "tray.tray_thin": {
+      "same_as": "q4.q4_thin"
+    },
+    "q5.q5_full": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Moon_over_a_house_(9572153400).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Moon_over_a_house_%289572153400%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Moon over a house (9572153400)",
+      "author": "Tomi Lattu",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.0,
+        "top": 0.0,
+        "width": 1.0,
+        "height": 0.27
+      },
+      "note": "designer 29/11 đêm (SK-082 E2b): bản cắt khung 5:2 (thẻ lựa chọn) của ảnh bau-troi-ngay-va-dem/mat-trang-doi-hinh tray.tray_moon_roofs; ghi đủ nguồn vì same_as không mang crop riêng. Lấy dải trên cùng để thấy trăng tròn (mái nhà nằm ngoài khung)."
     }
   }
 }

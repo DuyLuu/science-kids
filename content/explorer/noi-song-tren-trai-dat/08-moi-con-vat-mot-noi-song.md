@@ -8,6 +8,7 @@ est_minutes: 6
 sensitive: false
 archived: false
 ai_draft: true
+thinking_tool: cluster
 ---
 
 ## Tiêu đề
@@ -21,8 +22,8 @@ vi: Em ghép được con vật với nơi sống trên Trái Đất.
 > Trạng thái: **nháp do AI soạn (content-editor), chưa duyệt.** Ngày 16/11/2026. Ticket SK-048. Mọi dòng `id:` để trống; chạy `ids` sau bài 7 (Khởi động trỏ bài 7 và bài 2 của chủ đề này).
 > Sườn: không có lesson Oak riêng; dùng ý chung của Oak Địa lý Year 2 unit 3 *Cold places* và unit 4 *Hot places* (so sánh nơi nóng, nơi lạnh). Không bản đồ, không quả địa cầu, không ảnh Trái Đất từ vũ trụ. Không dùng "adaptation", "adapt", "thích nghi"; nói "giúp", "giữ ấm", không nói con vật "thay đổi để".
 > Bài tổng kết (`review`): gom bảy nơi sống của bài 1 tới 7 thành bốn kiểu nơi (lạnh; nóng và khô; nóng và ướt; dưới nước). Không có con vật hay nơi sống mới; mọi hình là hình dùng lại, cộng một hình ghép cho từ `earth`.
-> Sửa `animals_live_anywhere` ở ý chính hai và ba, `fact` ô "Hot and dry" ("Here, thick fur feels like a winter coat.", từ SK-070 25/11; trước là ví dụ ba "too hot for thick, warm fur", nay app không đọc `examples`), phần Chơi (ba nơi khác nhau, bẫy vật nuôi) và câu q6 (gắn key). Khởi động w3 ôn ý đúng của `plants_grow_anywhere` (cặp đôi, phía cây).
-> Hai chỗ lệch `_topic.md`, ghi ở đúng chỗ: (1) `alt` của lựa chọn `w1_camel` rút thành "A camel" · "Con lạc đà"; (2) kệ Chơi nhóm "Hot and dry" dùng thằn lằn (`tray_lizard`) thay lạc đà.
+> Sửa `animals_live_anywhere` ở ý chính hai và ba, `fact` ô "Hot and dry" ("Here, thick fur feels like a winter coat.", từ SK-070 25/11; trước là ví dụ ba "too hot for thick, warm fur", nay app không đọc `examples`), phần Chơi (ba giỏ ba kiểu nơi, SK-071 29/11; bẫy vật nuôi của khay cũ đã bỏ) và câu q6 (gắn key). Khởi động w3 ôn ý đúng của `plants_grow_anywhere` (cặp đôi, phía cây).
+> Hai chỗ lệch `_topic.md`, ghi ở đúng chỗ: (1) `alt` của lựa chọn `w1_camel` rút thành "A camel" · "Con lạc đà"; (2) kệ Chơi nhóm "Hot and dry" dùng thằn lằn (`tray_lizard`) thay lạc đà (từ SK-071: thằn lằn là thẻ giỏ "Hot and dry", lạc đà là ảnh giỏ đó).
 
 ## Ý chính
 1.en: Earth has hot, cold, wet and dry places.
@@ -242,53 +243,48 @@ term_keys: earth, hot, cold
 
 ## Chơi
 
-> Bé chọn ba con vật hoang dã; kệ chia ba kiểu nơi: nơi lạnh (gấu trắng, chim cánh cụt hoàng đế), nóng và khô (cáo fennec, thằn lằn), nóng và ướt (con lười, chim hồng hoàng). Đạt khi khay có đủ ba con vật hoang dã (SK-072, `fill_no_limit`: không cần mỗi nơi một con; gấu trắng, chim cánh cụt hoàng đế, con lười vẫn đạt). Vật nuôi không vào khay: nó trượt về kệ và app đọc `has_limited`.
-> SK-072 (25/11): **Chơi mất ý chính một** ("Earth has hot, cold, wet and dry places"): trước đây bé phải tìm con vật ở ba kiểu nơi, nay chọn ba con nơi lạnh vẫn đạt. Ý chính ba ("Wild animals need their own wild places") vẫn còn, nhờ hai bẫy vật nuôi. `prompt` cũ "Pick animals from three places" · "Chọn con vật ở ba nơi khác nhau" sai với luật mới nên đổi. Đã báo trong ticket SK-072, chờ SK-071 (xếp vào giỏ theo nơi).
-> Món bẫy là vật nuôi trong chuồng trại ở quê mình (con trâu, con gà mái). Cả hai sống ở Việt Nam nóng và mưa nhiều, nên bé phải nghĩ "nơi sống hoang dã hay chuồng trại" (ý chính ba), không chọn theo nóng, ướt. Con gà mái còn giống chim hồng hoàng, chim cánh cụt (có lông vũ).
-> Lệch `_topic.md` (nhóm "Hot and dry" ghi cáo fennec, lạc đà): dùng thằn lằn (`tray_lizard`, bài 7) thay lạc đà. Lý do: bài 7 dạy "most camels live with people" · "phần lớn lạc đà do người nuôi", và chủ đề không gọi lạc đà là động vật hoang dã; đặt lạc đà ở nhóm bắt buộc ngay cạnh nhãn bẫy "Farm animal" · "Vật nuôi trong chuồng" làm bé lúng túng (lạc đà cũng là vật nuôi). Thằn lằn đuôi gai là con vật hoang dã của sa mạc bé đã gặp ở bài 7 (kệ Chơi, câu q1). Nếu PM muốn giữ lạc đà thì đổi lại món `tray_lizard` thành `tray_camel` (hình `explore_camel`), chữ khác không đổi.
-> Kệ tám món, toàn ảnh dùng lại.
+> Xếp vào giỏ (`sort_into_groups`, SK-071 bước 2, 29/11, nháp AI; chế độ từng giỏ một): ba giỏ là ba kiểu nơi, đúng ba nhóm `required` cũ và ba ô Học trên cạn: "Cold" · "Nơi lạnh" (gấu trắng, chim cánh cụt hoàng đế), "Hot and dry" · "Nóng và khô" (cáo fennec, thằn lằn), "Hot and wet" · "Nóng và ướt" (con lười, chim hồng hoàng). Sáu thẻ, hai mỗi giỏ. Thẻ sai không vào giỏ; xếp hết sáu thẻ là xong.
+> Giỏ lấy lại ý chính một mà SK-072 làm mất ("Earth has hot, cold, wet and dry places": bé phải đặt con vật vào đúng kiểu nơi) và sửa `animals_live_anywhere` bằng tay (`done` nói "Each animal needs its own kind of place"). Theo luật ticket (mỗi nhóm `required` một giỏ).
+> **Nhóm `limit` "Farm animal" (trâu, gà mái) bỏ, không thành giỏ dù gần ý chính ba** ("Wild animals need their own wild places"; PM chốt qua đêm, Duy xem lại): luật Explorer tối đa ba giỏ, và ba kiểu nơi đã đủ ba giỏ; ý chính một và ý sửa misconception cần cả ba. Ý "hoang dã, không phải vật nuôi" chưa có câu Quiz nào hỏi: đề xuất câu mới ở SK-071 mục "Lô bước 2" (không tự thêm). *(29/11 chiều: Duy duyệt; câu q2 mới "A buffalo is a wild animal." (Sai) hỏi ý này.)*
+> Ảnh giỏ: "Hot and wet" lấy ảnh ô Học (rừng mưa Cát Tiên, ảnh cảnh). "Cold" không lấy ô Học (băng biển đã ba chỗ: ô Học, q3, từ `cold`): dùng ảnh đất phủ băng Nam Cực (ô Học bài 2, ảnh cảnh, không con vật). "Hot and dry" không lấy ô Học (Xa-ha-ra đã bốn chỗ): dùng ảnh lạc đà trên cát (ô Học bài 7; đã có ở câu w1, q1 bài này), khác loài hai thẻ. Lạc đà ở đây chỉ là ảnh trên giỏ, không phải thẻ, và nhóm bẫy vật nuôi đã bỏ, nên lý do cũ không đặt lạc đà ở kệ (dòng `>` dưới thẻ thằn lằn) không còn vướng.
+> Thứ tự giỏ: "Cold" mở trước (băng tuyết, dễ thấy nhất), rồi "Hot and dry", "Hot and wet" là giỏ cuối. Lúc giỏ "Cold" mở, chạm cáo fennec (cũng là cáo như cáo Bắc Cực) thì thẻ về kệ và bé nghe `feedback` "Look at its big ears and sandy fur.".
 
 ### tray
 id: 5c98af49-4277-4152-ae1c-6c38b41d82e7
-type: build_tray
+type: sort_into_groups
 version: 1
-prompt.en: Pick three wild animals
-prompt.vi: Chọn ba con vật hoang dã
-capacity: 3
-success_when: fill_no_limit
-messages.start.en: Pick three wild animals.
-messages.start.vi: Em chọn ba con vật hoang dã nhé.
-messages.balanced.en: Great! Each one lives in its own place.
-messages.balanced.vi: Tuyệt! Mỗi con sống ở đúng nơi của nó.
-messages.has_limited.en: That one lives on a farm.
-messages.has_limited.vi: Con này sống ở chuồng trại.
-> Lời nhắn `has_limited` đúng với cả hai món bẫy (trâu và gà mái đều sống ở chuồng trại). Lời nhắn `balanced` không gọi các con là "động vật hoang dã" (đúng cả khi PM đổi lại lạc đà), và đúng cả khi ba con cùng một kiểu nơi (gấu trắng và chim cánh cụt hoàng đế cùng nơi lạnh nhưng mỗi con một nơi riêng).
-> SK-072 (25/11): `success_when` đổi sang `fill_no_limit`; bỏ `messages.full` và ba `messages.missing.*`. `prompt` cũ "Pick animals from three places" · "Chọn con vật ở ba nơi khác nhau" và `start` cũ "Find one animal for each place." · "Em tìm cho mỗi nơi một con vật nhé." đòi mỗi nơi một con, đổi thành lời mời chọn ba con vật hoang dã (từ "wild" của ý chính ba). Sáu món đúng đều là con vật hoang dã (thằn lằn thay lạc đà, ghi chú trên); nếu PM đổi lại lạc đà thì `prompt`, `start` phải viết lại, vì chủ đề không gọi lạc đà là động vật hoang dã. Sinh lại bốn clip (`prompt`, `start`, EN và VI).
+prompt.en: Put each animal in its basket.
+prompt.vi: Em xếp mỗi con vật vào đúng giỏ nhé.
+messages.start.en: What is each animal's place like?
+messages.start.vi: Nơi sống của mỗi con vật như thế nào nhỉ?
+messages.done.en: Great! Each animal needs its own kind of place.
+messages.done.vi: Tuyệt! Mỗi con vật cần đúng kiểu nơi sống của nó.
+> `prompt` sáu từ, `start` sáu từ, `done` chín từ (đúng chữ `correction` của `animals_live_anywhere`, đúng với cả bộ thẻ). Lời `balanced`, `has_limited` của khay SK-072 bỏ. Sinh lại clip `prompt`, `start`, `done` EN và VI.
 
 #### group tray_cold
 label.en: Cold
 label.vi: Nơi lạnh
 color: cham
-role: required
+image.brief: Dùng lại hình `explore_land` ở bài `noi-song-tren-trai-dat/nam-cuc`. Từ khoá tìm ảnh (EN): Transantarctic Mountains; Antarctica ice sheet
+image.alt.en: Snowy mountains on icy land
+image.alt.vi: Núi tuyết trên vùng đất phủ băng
 
 #### group tray_hot_dry
 label.en: Hot and dry
 label.vi: Nóng và khô
 color: vang_hoe
-role: required
+image.brief: Dùng lại hình `explore_camel` ở bài `noi-song-tren-trai-dat/sa-mac`. Từ khoá tìm ảnh (EN): Camelus dromedarius
+image.alt.en: A camel on the sand
+image.alt.vi: Lạc đà trên cát
 
 #### group tray_hot_wet
 label.en: Hot and wet
 label.vi: Nóng và ướt
 color: gi_dong
-role: required
-
-#### group tray_farm
-label.en: Farm animal
-label.vi: Vật nuôi trong chuồng
-color: do_son
-role: limit
-> Nhãn `limit` là câu khẳng định gọi tên loại (như "Has a backbone" của chủ đề số một), chốt ở `_topic.md`. Ba nhãn bắt buộc trùng chữ nhãn ba ô Học (một ý một nhãn).
+image.brief: Dùng lại hình `explore_vietnam` ở bài `noi-song-tren-trai-dat/rung-mua-nhiet-doi`. Từ khoá tìm ảnh (EN): Cat Tien forest
+image.alt.en: Tall trees in a thick forest
+image.alt.vi: Cây cao trong khu rừng rậm
+> Ba nhãn giỏ trùng chữ nhãn ba ô Học (một ý một nhãn).
 
 #### item tray_bear
 label.en: Polar bear
@@ -297,6 +293,8 @@ group: tray_cold
 image.brief: Dùng lại hình `explore_bear` ở bài `noi-song-tren-trai-dat/bac-cuc`. Từ khoá tìm ảnh (EN): polar bear sea ice
 image.alt.en: A polar bear on floating ice
 image.alt.vi: Gấu trắng trên tảng băng trôi
+feedback.en: Look at its thick white fur.
+feedback.vi: Em nhìn bộ lông trắng và dày của nó nhé.
 
 #### item tray_fennec
 label.en: Fennec fox
@@ -305,14 +303,8 @@ group: tray_hot_dry
 image.brief: Dùng lại hình `explore_fennec` ở bài `noi-song-tren-trai-dat/sa-mac`. Từ khoá tìm ảnh (EN): Vulpes zerda
 image.alt.en: A sandy-coloured fox
 image.alt.vi: Con cáo màu cát
-
-#### item tray_buffalo
-label.en: Buffalo
-label.vi: Con trâu
-group: tray_farm
-image.brief: Dùng lại hình `w1_buffalo` ở bài `khung-long/trai-dat-rat-lau-ve-truoc`. Từ khoá tìm ảnh (EN): water buffalo drinking stream horns
-image.alt.en: A water buffalo
-image.alt.vi: Con trâu
+feedback.en: Look at its big ears and sandy fur.
+feedback.vi: Em nhìn đôi tai to và bộ lông màu cát của nó.
 
 #### item tray_sloth
 label.en: Sloth
@@ -321,6 +313,8 @@ group: tray_hot_wet
 image.brief: Dùng lại hình `explore_trees` ở bài `noi-song-tren-trai-dat/rung-mua-nhiet-doi`. Từ khoá tìm ảnh (EN): Bradypus sloth
 image.alt.en: A sloth hanging from a branch
 image.alt.vi: Con lười treo trên cành cây
+feedback.en: Look! It hangs from a leafy branch.
+feedback.vi: Em nhìn xem, nó treo mình trên cành nhiều lá.
 
 #### item tray_emperor
 label.en: Emperor penguin
@@ -329,14 +323,8 @@ group: tray_cold
 image.brief: Dùng lại hình `tray_emperor` ở bài `noi-song-tren-trai-dat/nam-cuc`. Từ khoá tìm ảnh (EN): Aptenodytes forsteri
 image.alt.en: An emperor penguin on the ice
 image.alt.vi: Chim cánh cụt hoàng đế trên băng
-
-#### item tray_hen
-label.en: Hen
-label.vi: Con gà mái
-group: tray_farm
-image.brief: Dùng lại hình `w3_hen` ở bài `khung-long/khung-long-la-gi`. Từ khoá tìm ảnh (EN): brown hen standing farmyard side view
-image.alt.en: A hen in a yard
-image.alt.vi: Con gà mái trong sân
+feedback.en: Look at the ice under its feet.
+feedback.vi: Em nhìn lớp băng dưới chân nó nhé.
 
 #### item tray_lizard
 label.en: Lizard
@@ -345,7 +333,9 @@ group: tray_hot_dry
 image.brief: Dùng lại hình `tray_lizard` ở bài `noi-song-tren-trai-dat/sa-mac`. Từ khoá tìm ảnh (EN): Uromastyx
 image.alt.en: A spiny-tailed lizard
 image.alt.vi: Con thằn lằn đuôi gai
-> Lệch `_topic.md` (xem `>` ở đầu mục Chơi): món này thay lạc đà. Bảng Hình dùng chung cần thêm "8 (tray_lizard)" vào dòng `tray_lizard` và bỏ "tray_camel" ở dòng `explore_camel`.
+feedback.en: Look at the ground under it.
+feedback.vi: Em nhìn mặt đất bên dưới nó nhé.
+> Lệch `_topic.md` (16/11): món này thay lạc đà, vì lạc đà phần lớn do người nuôi mà khay cũ có nhóm bẫy "Farm animal". Từ SK-071 nhóm bẫy đã bỏ; thằn lằn vẫn là thẻ (con vật hoang dã của sa mạc, bài 7), lạc đà là ảnh giỏ "Hot and dry".
 > [CẦN KIỂM] Thằn lằn đuôi gai (Uromastyx) là con vật hoang dã sống ở sa mạc Xa-ha-ra (như bài 7).
 
 #### item tray_hornbill
@@ -355,10 +345,13 @@ group: tray_hot_wet
 image.brief: Dùng lại hình `tray_hornbill` ở bài `noi-song-tren-trai-dat/rung-mua-nhiet-doi`. Từ khoá tìm ảnh (EN): Buceros bicornis
 image.alt.en: A hornbill on a branch
 image.alt.vi: Chim hồng hoàng đậu trên cành
+feedback.en: Look at the green trees around it.
+feedback.vi: Em nhìn những cây xanh quanh nó nhé.
+> `feedback` sáu tới bảy từ EN, không gọi tên giỏ (không nói "cold", "hot", "dry", "wet"). Mỗi câu trỏ một điều nhìn thấy trên cơ thể hay quanh con vật (lông dày, tai to, băng, cát, cành lá).
 
 ## Quiz
 
-> Sáu câu, dễ tới khó. DOK từ q1 tới q6: 1, 1, 1, 2, 2, 2. Ba format: `single_choice` (q1, q3, q5; ba lựa chọn), `true_false` (q2 Đúng, q6 Sai), `order_sequence` (q4, ba thẻ, một thứ tự đúng).
+> Sáu câu, dễ tới khó. DOK từ q1 tới q6: 1, 1, 1, 2, 2, 2. Ba format: `single_choice` (q1, q5; ba lựa chọn), `true_false` (q2 Sai, câu mới 29/11 chiều; q3 Sai, đổi từ SC 29/11 tối, SK-081; q6 Sai), `order_sequence` (q4, ba thẻ, một thứ tự đúng). Ba câu TF đều đáp án Sai; câu w2, w3 Khởi động là Đúng.
 > Hình câu `single_choice` và `order_sequence` là hàng rào tre trung tính (như *Sinh vật sống ở đâu?* bài năm câu q4). Câu nào cũng tự đủ nghĩa khi chỉ nghe.
 > Không câu nào hỏi gấu trắng, lạc đà, cá hề hay voi sống ở đâu (ranh giới câu Oak Science). Câu q6 hỏi gấu trắng có sống được ở sa mạc không, là câu sửa misconception, không phải câu ghép con vật với nơi sống.
 > Thứ tự `#### option` trong file theo bảng "Vị trí đáp án đúng" của `_topic.md` (w1 chỗ một, q1 chỗ ba, q3 chỗ hai, q5 chỗ một); app xáo lựa chọn (SK-047).
@@ -411,75 +404,52 @@ image.alt.en: A walrus resting on the ice
 image.alt.vi: Hải mã nằm nghỉ trên băng
 
 ### q2
-id: ef6ccd85-e93d-4413-9ba7-bfe513ab1822
+id: 0f110fce-97e7-44d4-9db9-93153bbda22d
 format: true_false
 version: 1
 dok: 1
-prompt.en: A sloth lives high in rainforest trees.
-prompt.vi: Con lười sống trên cây cao trong rừng mưa nhiệt đới.
-image.brief: Dùng lại hình `explore_trees` ở bài `noi-song-tren-trai-dat/rung-mua-nhiet-doi`. Từ khoá tìm ảnh (EN): Bradypus sloth
-image.alt.en: A sloth hanging from a branch
-image.alt.vi: Con lười treo trên cành cây
-answer: true
-hint.en: Look at what the sloth holds on to.
-hint.vi: Em nhìn xem con lười đang bám vào đâu nhé.
-explanation_correct.en: Yes! Long claws help it hold on.
-explanation_correct.vi: Đúng rồi! Móng dài giúp con lười bám chặt cành cây.
-explanation_wrong.en: This is true. It hangs high on a branch.
-explanation_wrong.vi: Câu này đúng. Con lười treo mình trên cành cao.
-feedback_false.en: Sloths sleep and eat up in the trees.
-feedback_false.vi: Con lười ngủ và ăn ngay trên cây.
-> DOK 1: nhớ lại ô "Hot and wet" (câu chính: con vật leo cây cao, nhiều lá) và ô "Up in the trees" bài 3 (câu chính "A sloth lives high in the trees."). Từ SK-070 (25/11) app không đọc ví dụ hai ô "Hot and wet" nữa. Hình là con lười treo trên cành (đúng vật được nói tới). Giải thích khi đúng thêm một ý của ý chính hai (bộ phận cơ thể giúp con vật sống ở nơi đó).
-> `prompt.vi` sửa 16/11 (tester n4): viết đủ "rừng mưa nhiệt đới" vì là lần nhắc đầu trên màn.
-> [CẦN KIỂM] Con lười có móng dài, cong để bám cành; con lười ngủ và ăn trên cây.
+prompt.en: A buffalo is a wild animal.
+prompt.vi: Con trâu là động vật hoang dã.
+image.brief: Dùng lại hình `w1_buffalo` ở bài `khung-long/trai-dat-rat-lau-ve-truoc`. Từ khoá tìm ảnh (EN): water buffalo drinking stream horns
+image.alt.en: A buffalo drinking at a stream
+image.alt.vi: Con trâu uống nước bên suối
+answer: false
+hint.en: Think where a buffalo sleeps at night.
+hint.vi: Em nghĩ xem ban đêm con trâu ngủ ở đâu nhé.
+explanation_correct.en: A buffalo is a farm animal. People look after it.
+explanation_correct.vi: Trâu là vật nuôi. Con người chăm sóc trâu.
+explanation_wrong.en: This is false. A buffalo lives on a farm.
+explanation_wrong.vi: Câu này sai. Trâu sống ở chuồng, cùng con người.
+feedback_true.en: Wild animals live free, far from homes.
+feedback_true.vi: Động vật hoang dã sống tự do, xa nhà của người.
+> **Câu mới 29/11 chiều** (Duy 29/11 sáng: theo đề xuất PM; SK-071 Quyết định 37). Ý chính ba "Wild animals need their own wild places." trước chỉ có ở nhóm bẫy "Farm animal" (trâu, gà mái) của khay cũ, mất khi đổi sang giỏ; bảng audit `docs/audit/quiz-noi-song-tren-trai-dat.md` ghi ý 8.3 được hỏi **0** lần. Câu này hỏi lại ý "hoang dã khác vật nuôi".
+> **Câu bị thay:** q2 cũ "A sloth lives high in rainforest trees." (`true_false`, DOK 1, Đúng; id `ef6ccd85-e93d-4413-9ba7-bfe513ab1822`). Lý do chọn: cùng vai (`true_false`, DOK 1, vị trí hai), và là câu yếu nhất: nhắc lại gần đúng chữ câu chính ô "Up in the trees" bài 3 ("A sloth lives high in the trees."), bài 3 đã hỏi ý này (audit: ý 3.3); ảnh con lười đang dùng ba chỗ trong bài (thẻ Chơi, `q1_sloth`, q2). Bỏ q2 thì con lười còn ở thẻ và `q1_sloth`. Khung sáu vai, `dok_mix` 3·3·0 (q1 tới q6: 1, 1, 1, 2, 2, 2), `first_item_dok` giữ; format `true_false` có hình. Câu mới cần `id` mới (chạy `ids`).
+> DOK 1: nhớ lại *Gọi tên và nhóm động vật* bài 1: ô "Farm animals" ("Farm animals live in a shed or yard.", ảnh chính con trâu này) và ô "Wild animals" ("Wild animals live free, far from homes."). Bé nối với ý chính ba hôm nay: con vật hoang dã cần nơi sống hoang dã; trâu là vật nuôi, sống cùng con người. Câu khẳng định, không chữ phủ định; đáp án Sai (q2 Sai, q6 Sai; Khởi động w2, w3 Đúng). `feedback_true` chép đúng câu chính ô "Wild animals" của bài đó (bé đã nghe), không nói đáp án thẳng.
+> Hình là con trâu uống nước bên suối (vật được nói tới): không thấy chuồng, không thấy rừng, không làm bằng chứng cho phía nào. Ảnh này không có chỗ nào khác trong bài, không lặp trong lượt.
+> [CẦN KIỂM] Trâu nước ở Việt Nam là vật nuôi (còn trâu rừng hoang dã là loài khác, bài không nói tới).
 
 ### q3
 id: ff41e47c-cbbb-4be2-9fc8-4f59cce12a78
-format: single_choice
+format: true_false
 version: 1
 dok: 1
-prompt.en: Where does a sea turtle live?
-prompt.vi: Rùa biển sống ở đâu?
-image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
-image.alt.en: A bamboo fence in a garden
-image.alt.vi: Hàng rào tre trước khu vườn
-hint.en: Think of warm water where turtles swim.
-hint.vi: Em nghĩ tới vùng nước ấm, nơi rùa biển bơi nhé.
-explanation_correct.en: Yes! The reef is warm and full of fish.
-explanation_correct.vi: Đúng rồi! Rạn san hô ấm và có rất nhiều cá.
-explanation_wrong.en: The answer is the coral reef. Sea turtles rest there.
-explanation_wrong.vi: Đáp án là rạn san hô. Rùa biển nghỉ ở đó.
-> DOK 1: nhớ lại ô "In the water" (câu chính "Fish, turtles and whales swim in the sea.", ảnh rạn san hô) và bài 5 (`fact` ô "Coral reef": "Sea turtles sleep underwater on the reef."). Từ SK-070 (25/11) app không đọc ví dụ hai ô "In the water" nữa. Ba cảnh khác nhau rõ bằng mắt (cát, nước có san hô, băng); cả ba là cảnh bé đã gặp, đáp án không là ảnh lạ duy nhất.
-> `alt` của rạn san hô và của băng biển đều có chữ "sea" · "biển", nên chữ "sea turtle" của câu hỏi không chỉ về một lựa chọn.
-> [CẦN KIỂM] Rùa biển xanh sống ở vùng biển ấm, nghỉ ở rạn san hô.
-
-#### option q3_desert
-correct: false
-feedback.en: The desert is hot, dry sand.
-feedback.vi: Sa mạc toàn cát nóng và khô.
-label.en: desert
-label.vi: sa mạc
-image.brief: Dùng lại hình `explore_sahara` ở bài `noi-song-tren-trai-dat/sa-mac`. Từ khoá tìm ảnh (EN): Sahara dunes
-image.alt.en: Big sand dunes in the Sahara
-image.alt.vi: Những đồi cát lớn ở Xa-ha-ra
-
-#### option q3_reef
-correct: true
-label.en: coral reef
-label.vi: rạn san hô
-image.brief: Dùng lại hình `q4` ở bài `ho-hap/vi-sao-ta-phai-tho`. Từ khoá tìm ảnh (EN): coral reef underwater fish NOAA
-image.alt.en: A coral reef under the sea
-image.alt.vi: Rạn san hô dưới biển
-
-#### option q3_ice
-correct: false
-feedback.en: Sea ice is too cold for a turtle.
-feedback.vi: Băng biển quá lạnh với rùa biển.
-label.en: sea ice
-label.vi: băng biển
-image.brief: Dùng lại hình `explore_ice` ở bài `noi-song-tren-trai-dat/bac-cuc`. Từ khoá tìm ảnh (EN): Arctic sea ice
-image.alt.en: Sea ice on a cold sea
-image.alt.vi: Băng nổi trên biển lạnh
+prompt.en: This place on Earth is hot and dry.
+prompt.vi: Nơi này trên Trái Đất nóng và khô.
+image.brief: Dùng lại hình `explore_land` ở bài `noi-song-tren-trai-dat/nam-cuc`. Từ khoá tìm ảnh (EN): Transantarctic Mountains; Antarctica ice sheet
+image.alt.en: Snowy mountains on icy land
+image.alt.vi: Núi tuyết trên vùng đất phủ băng
+answer: false
+hint.en: Look at the ground. What covers it?
+hint.vi: Em nhìn mặt đất xem. Có gì phủ lên?
+explanation_correct.en: This place is cold and icy.
+explanation_correct.vi: Nơi này lạnh và đầy băng.
+explanation_wrong.en: This is false. Snow means a cold place.
+explanation_wrong.vi: Câu này sai. Có tuyết là nơi lạnh.
+feedback_true.en: Look at the snow. Is it hot here?
+feedback_true.vi: Em nhìn tuyết kìa. Ở đây có nóng không?
+> E2 (content-editor 29/11 tối, nháp AI; SK-082 danh sách E2 #4 bài 8 · q3): câu "Sea turtles live in cold, icy seas." (ôn ý hai bài 5) đổi sang ý một của bài (Trái Đất có nơi nóng, lạnh, ướt, khô), đưa từ core `Earth`, `hot` vào câu. Giữ ô q3, `true_false` (E1a vừa đổi từ SC), DOK 1, đáp án Sai: bé nhìn ảnh núi tuyết (ảnh giỏ "Cold" của Chơi, gốc ở bài 2) và bác chữ "hot and dry". Câu có chữ chỉ định "This place" vì nói về ảnh (như câu q6 *Chuỗi thức ăn* bài 2). Câu EN tám từ. Đổi cả câu. `alt` chép đúng mục gốc bài 2. Cờ cũ (rùa biển xanh sống ở biển ấm) hết chỗ dùng.
+> Ghi chú SK-081 cũ (câu rùa biển): đổi `single_choice` (sa mạc, rạn san hô, băng biển) → `true_false`, cùng ý, cùng vai (Hiểu, DOK 1), để dãy sáu format khác bài 7 (trước bài 5, 6, 7, 8 cùng dãy SC · TF · SC · OS · SC · TF). Câu khẳng định, đáp án Sai (lựa chọn sai cũ "băng biển" thành câu để bác). Hình là ảnh rùa biển đang bơi của bài 5 (không thấy băng, không thấy san hô, nên không làm bằng chứng). Bỏ ba lựa chọn (ảnh "Dùng lại hình", không bài nào trỏ khoá của câu này). Chữ mới **cần clip**: `prompt`, `explanation_correct`, `explanation_wrong`, `feedback_true` (EN, VI).
+> DOK 1: nhớ lại ô "In the water" và bài 5 (`fact` ô "Coral reef": "Sea turtles sleep underwater on the reef."). Đáp án Sai: giải thích khi đúng không mở đầu bằng "Yes!".
 
 ### q4
 id: dc2ea680-7101-4153-90c9-d3a084f836e6
@@ -594,7 +564,7 @@ explanation_wrong.en: This is false. Deserts are too hot for polar bears.
 explanation_wrong.vi: Câu này sai. Sa mạc quá nóng với gấu trắng.
 feedback_true.en: A desert is very hot and dry.
 feedback_true.vi: Sa mạc rất nóng và rất khô.
-> Câu misconception (`animals_live_anywhere`), bằng hình, DOK 2: bé còn nghĩ "con vật nào cũng sống được ở bất cứ đâu" sẽ chạm gật đầu. Bé áp ý chính hai (bộ lông dày, lớp mỡ dày giữ ấm ở nơi lạnh) vào một nơi khác hẳn (`fact` ô "Hot and dry" từ SK-070, trước là ví dụ ba). Câu chỉ kiểm một việc: gấu trắng có sống được ở sa mạc không.
+> Câu misconception (`animals_live_anywhere`), bằng hình, DOK 2: bé còn nghĩ "con vật nào cũng sống được ở bất cứ đâu" sẽ chạm ngón cái lên. Bé áp ý chính hai (bộ lông dày, lớp mỡ dày giữ ấm ở nơi lạnh) vào một nơi khác hẳn (`fact` ô "Hot and dry" từ SK-070, trước là ví dụ ba). Câu chỉ kiểm một việc: gấu trắng có sống được ở sa mạc không.
 > Hình là gấu trắng một mình trên băng (đúng vật được nói tới), không có ảnh sa mạc, không làm bằng chứng cho phía nào. Gợi ý trỏ tới bộ lông dày, không nói thẳng "quá nóng"; phản hồi nói về sa mạc, không lặp gợi ý.
 > `explanation_correct` đứng một mình được cho thẻ "Ý sai → Ý đúng" ở bước Tổng kết: "A polar bear could live in a desert." → "A polar bear needs a cold, icy place.".
 > [CẦN KIỂM] Gấu trắng không sống được ở sa mạc nóng: bộ lông dày và lớp mỡ dày giữ nhiệt nên gấu dễ bị quá nóng.
@@ -675,25 +645,42 @@ image.alt.vi: Con lười treo trên cành cây
 - **Ảnh dùng lại trong chủ đề này** (chờ các bài gốc xong; key và `alt` lấy từ bảng Hình dùng chung của `_topic.md`):
   - bài 1 `bac-cuc`: `explore_ice` (ô Cold, q3, từ `cold`, hình ghép), `explore_walrus` (w1, q1), `explore_fox` (q5), `explore_bear` (gấu trắng: kệ Chơi, q6; từ 16/11 thay `tray_arctic` của *Bề mặt Trái Đất*);
   - bài 2 `nam-cuc`: `explore_sea_food` (w2), `tray_emperor` (kệ Chơi), `explore_seal` (q5);
-  - bài 3 `rung-mua-nhiet-doi`: `explore_vietnam` (ô Hot and wet, hình ghép), `explore_trees` (q1, q2, kệ Chơi, thẻ), `tray_hornbill` (kệ Chơi);
+  - bài 3 `rung-mua-nhiet-doi`: `explore_vietnam` (ô Hot and wet, hình ghép), `explore_trees` (q1, kệ Chơi, thẻ; q2 thôi dùng từ 29/11 chiều), `tray_hornbill` (kệ Chơi);
   - bài 4 `rung-ngap-man-va-dam-lay`: `explore_swamp` (q4, từ `habitat`);
   - bài 7 `sa-mac`: `explore_sahara` (ô Hot and dry, q3, q4, từ `hot`, hình ghép), `explore_camel` (w1, q1), `explore_fennec` (kệ Chơi, q5), `tray_lizard` (kệ Chơi).
-- **Ảnh dùng lại từ chủ đề khác:** *Bề mặt Trái Đất* bài hai `tray_atlantic` (q4); *Hô hấp* bài một `q4` (rạn san hô: ô In the water, q3, hình ghép); *Gọi tên và nhóm động vật* bài một `w1` (hàng rào tre: hình câu w1, q1, q3, q4, q5), `w1_lotus` (w3); *Khủng long* `trai-dat-rat-lau-ve-truoc` `w1_buffalo` (kệ Chơi), `khung-long-la-gi` `w3_hen` (kệ Chơi).
+- **Ảnh dùng lại từ chủ đề khác:** *Bề mặt Trái Đất* bài hai `tray_atlantic` (q4); *Hô hấp* bài một `q4` (rạn san hô: ô In the water, q3, hình ghép); *Gọi tên và nhóm động vật* bài một `w1` (hàng rào tre: hình câu w1, q1, q3, q4, q5), `w1_lotus` (w3); *Khủng long* `trai-dat-rat-lau-ve-truoc` `w1_buffalo` (kệ Chơi), `khung-long-la-gi` `w3_hen` (kệ Chơi): hai ảnh này không còn trong bài từ SK-071 (bỏ nhóm bẫy vật nuôi). Thêm từ SK-071: bài 2 `explore_land` (giỏ "Cold"), bài 7 `explore_camel` (giỏ "Hot and dry").
 - **Khung cần kiểm:**
   - q4 (`order_sequence`): ba cảnh sa mạc, đầm lầy, đại dương cắt vuông cùng cỡ; ô đầm lầy thấy rõ mặt nước nông giữa sen, cỏ năng;
   - q5: thẻ ba lựa chọn rất ngang 5:2 phải thấy rõ đôi tai của cáo fennec và cáo Bắc Cực (câu hỏi dựa vào tai);
   - w1: thẻ hai lựa chọn 17:10 cho lạc đà và hải mã; q1 thẻ 5:2 cho lạc đà, con lười (con lười treo trên cành cần `crop` ngang riêng, như bài 6).
 - **Ảnh khó:** không có ảnh mới. Rủi ro nằm ở ảnh gốc của bài 1 tới 7 (xem Ghi chú cho hoạ sĩ các bài đó); nếu ảnh gốc đổi `alt` (ví dụ đồi cát không ghi Xa-ha-ra) thì sửa cả các chỗ dùng ở bài này.
 - **Lệch so với `_topic.md`:** kệ Chơi dùng `tray_lizard` thay `explore_camel` cho nhóm Hot and dry; `w1_camel` dùng ảnh `explore_camel` nhưng `alt` rút thành "A camel" · "Con lạc đà".
-- **Màu:** Học: nơi lạnh `cham`, nóng và khô `vang_hoe`, nóng và ướt `gi_dong`, dưới nước `nau_dat`. Chơi: nơi lạnh `cham`, nóng và khô `vang_hoe`, nóng và ướt `gi_dong`, vật nuôi trong chuồng `do_son`.
+- **Màu:** Học: nơi lạnh `cham`, nóng và khô `vang_hoe`, nóng và ướt `gi_dong`, dưới nước `nau_dat`. Giỏ (SK-071, 29/11): nơi lạnh `cham`, nóng và khô `vang_hoe`, nóng và ướt `gi_dong` (cùng màu ô Học; nhóm vật nuôi `do_son` của khay cũ bỏ).
+- **Màn giỏ (SK-071 bước 2):** "Cold" là ảnh đất phủ băng Nam Cực của bài 2 (thẻ: gấu trắng, chim cánh cụt hoàng đế), "Hot and dry" là ảnh lạc đà trên cát của bài 7 (thẻ: cáo fennec, thằn lằn), "Hot and wet" là ảnh rừng mưa Cát Tiên của ô Học "Hot and wet" (thẻ: con lười, chim hồng hoàng). Khung vuông `tray_item`: núi tuyết không có con vật; lạc đà thấy bướu và cát; rừng thấy nhiều tầng cây. Mục ảnh `tray.tray_buffalo`, `tray.tray_hen` của bài này không còn chỗ nào trỏ tới (khoá gốc ở bài khác).
+- **Số chỗ dùng mỗi ảnh trong bài** (luật 7 tối đa ba chỗ), các ảnh của màn giỏ; chốt sau khi phiên chính chạy `images check`:
+
+  | Ảnh (gốc) | Chỗ dùng trong bài | Số chỗ |
+  | --- | --- | --- |
+  | `nam-cuc/explore_land` đất phủ băng | giỏ "Cold" | 1 |
+  | `sa-mac/explore_camel` lạc đà | w1_camel, q1_camel, giỏ "Hot and dry" | 3 |
+  | `rung-mua…/explore_vietnam` rừng Cát Tiên | ô Học "Hot and wet", giỏ "Hot and wet" | 2 (cộng hình ghép từ `earth`, ảnh riêng) |
+  | `bac-cuc/explore_bear` gấu trắng | thẻ, q6 | 2 |
+  | `nam-cuc/tray_emperor` | thẻ | 1 |
+  | `sa-mac/explore_fennec` cáo fennec | thẻ, q5_fennec | 2 |
+  | `sa-mac/tray_lizard` thằn lằn | thẻ | 1 |
+  | `rung-mua…/explore_trees` con lười | thẻ, q1_sloth, thẻ thưởng | 3 (29/11 chiều: q2 con lười bị thay; trước là 4) |
+  | `khung-long/w1_buffalo` trâu bên suối (qua `goi-ten…/explore_farm`) | q2 (mới 29/11 chiều) | 1 |
+  | `rung-mua…/tray_hornbill` | thẻ | 1 |
+  | `bac-cuc/explore_ice` băng biển | ô Học "Cold", q3, từ `cold` | 3 (không dùng ở giỏ) |
+  | `sa-mac/explore_sahara` | ô Học "Hot and dry", q3, q4, từ `hot` | 4 (không dùng ở giỏ; SK-077) |
 
 ## Ghi chú cho dev
 
-- **Block và format:** Học `explore_groups` bốn nhóm + `word_list` (earth, hot, cold). Chơi `build_tray` ba chỗ, ba nhóm `required`, một nhóm `limit`, tám món. Khởi động `single_choice` (w1, hai lựa chọn), `true_false` (w2 Đúng, w3 Đúng). Quiz `single_choice` (q1, q3, q5; ba lựa chọn), `true_false` (q2 Đúng, q6 Sai), `order_sequence` (q4, ba thẻ). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`animals_live_anywhere`). Không có `labels` ở câu `true_false`.
+- **Block và format:** Học `explore_groups` bốn nhóm + `word_list` (earth, hot, cold). Chơi `sort_into_groups` (SK-071 bước 2): ba giỏ (`tray_cold`, `tray_hot_dry`, `tray_hot_wet`, theo thứ tự mở), sáu thẻ (hai, hai, hai), không món bẫy. Khởi động `single_choice` (w1, hai lựa chọn), `true_false` (w2 Đúng, w3 Đúng). Quiz `single_choice` (q1, q3, q5; ba lựa chọn), `true_false` (q2 Sai, câu mới 29/11 chiều, `id` trống chờ `ids`; q6 Sai), `order_sequence` (q4, ba thẻ). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`animals_live_anywhere`). Không có `labels` ở câu `true_false`.
 - **Thứ tự đúng q4:** `q4_desert`, `q4_swamp`, `q4_ocean`. Thẻ trong file không theo thứ tự đúng.
 - **Vị trí đáp án:** app xáo lựa chọn (SK-047). Thứ tự trong file theo bảng ở `_topic.md`: w1 chỗ một, q1 chỗ ba, q3 chỗ hai, q5 chỗ một.
-- **Màn Chơi, ví dụ để kiểm (SK-072, `fill_no_limit`):** Gấu trắng, Cáo fennec, Con lười → `balanced`; Gấu trắng, Chim cánh cụt hoàng đế, Chim hồng hoàng → `balanced`; Cáo fennec, Thằn lằn (hai món) → `start`; đưa Con trâu hay Con gà mái vào → món bị từ chối, trượt về kệ, app đọc `has_limited`, khay không đổi.
+- **Màn Chơi, ví dụ để kiểm (`sort_into_groups`, từng giỏ một):** mở màn → `start`, giỏ "Cold" mở; chạm Cáo fennec → thẻ về kệ, đọc `feedback` ("Look at its big ears and sandy fur."); chạm Gấu trắng, Chim cánh cụt hoàng đế → giỏ đóng, giỏ "Hot and dry" mở; chạm Con lười → thẻ về kệ, đọc `feedback` ("Look! It hangs from a leafy branch."); chạm Cáo fennec, Thằn lằn → giỏ đóng, giỏ "Hot and wet" mở; chạm Con lười, Chim hồng hoàng → `done` và mũi tên sang Quiz.
 - **Khởi động trỏ bài khác:** w1 → `noi-song-tren-trai-dat/sa-mac`, w2 → `noi-song-tren-trai-dat/nam-cuc` (hai bài này phải có id trước khi chạy `ids` bài 8), w3 → `sinh-vat-song-o-dau/noi-song-cua-cay` (đã có id).
-- **Hình dùng lại bài 1 tới 7:** mọi brief trỏ sang bài gốc của chủ đề này chỉ hợp lệ khi bài gốc đặt đúng key ở bảng Hình dùng chung (`explore_ice`, `explore_walrus`, `explore_fox`, `explore_sea_food`, `tray_emperor`, `explore_seal`, `explore_vietnam`, `explore_trees`, `tray_hornbill`, `explore_swamp`, `explore_sahara`, `explore_camel`, `explore_fennec`, `tray_lizard`). Phiên chính đối chiếu sau khi bài 2 tới 7 xong.
+- **Hình dùng lại bài 1 tới 7:** mọi brief trỏ sang bài gốc của chủ đề này chỉ hợp lệ khi bài gốc đặt đúng key ở bảng Hình dùng chung (`explore_ice`, `explore_walrus`, `explore_fox`, `explore_sea_food`, `tray_emperor`, `explore_seal`, `explore_land` (ảnh giỏ "Cold", SK-071), `explore_vietnam`, `explore_trees`, `tray_hornbill`, `explore_swamp`, `explore_sahara`, `explore_camel`, `explore_fennec`, `tray_lizard`). Phiên chính đối chiếu sau khi bài 2 tới 7 xong.
 - **Từ vựng trùng chủ đề trước:** `habitat` (cố ý, `extra`) trùng key với *Sinh vật sống ở đâu?* bài bốn.
 - **Từ EN có thể ngoài Starters/Movers:** Earth, Arctic, Antarctic, walrus, seals, emperor penguins, huddle, desert, Sahara, fennec fox, lizard, rainforest, sloth, claws, hornbill, coral reef, ocean, salty, swamp, habitat, hump, camel, lotus, buffalo. Nghe thử giọng EN đọc "fennec", "Antarctic", "huddle"; giọng VI đọc "cáo fennec", "Xa-ha-ra".

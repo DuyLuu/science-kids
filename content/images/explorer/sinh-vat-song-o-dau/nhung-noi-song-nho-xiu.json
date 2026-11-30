@@ -336,6 +336,14 @@
     },
     "reward.cricket_card": {
       "same_as": "tray.tray_cricket"
+    },
+    "tray.tray_insect": {
+      "same_as": "learn.explore.explore_insects",
+      "lesson": "goi-ten-va-nhom-dong-vat/con-trung-va-con-vat-nhieu-chan"
+    },
+    "tray.tray_not": {
+      "same_as": "learn.explore.explore_millipedes",
+      "lesson": "goi-ten-va-nhom-dong-vat/con-trung-va-con-vat-nhieu-chan"
     }
   }
 }

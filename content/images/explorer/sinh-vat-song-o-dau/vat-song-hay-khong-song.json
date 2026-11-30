@@ -382,6 +382,20 @@
         "height": 1.0
       },
       "note": "SK-046 (designer 14/11): Bụi tre gai (Bambusa vulgaris) trong công viên. Crop cho khung sq."
+    },
+    "tray.tray_alive": {
+      "same_as": "learn.explore.explore_people",
+      "lesson": "goi-ten-va-nhom-dong-vat/dong-vat-co-vu"
+    },
+    "tray.tray_not": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Beach_pebble.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Beach_pebble.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "A pebble on the sand",
+      "author": "Foncea ( talk )",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "note": "SK-071/SK-079 (designer 29/11): chép mục `w1.w1_stone` ở discoverer/ho-hap/vi-sao-ta-phai-tho (same_as không trỏ được sang nhóm tuổi khác); cùng ảnh, cùng crop."
     }
   }
 }

@@ -8,6 +8,7 @@ est_minutes: 6
 sensitive: false
 archived: false
 ai_draft: true
+thinking_tool: cluster
 ---
 
 ## Tiêu đề
@@ -68,7 +69,7 @@ image.alt.vi: Lá xanh trên cành cây
 correct: true
 label.en: dry leaf
 label.vi: lá khô
-image.brief: Dùng lại hình `tray_dry_leaf` ở bài `da-va-dat/hoa-thach-hinh-thanh-the-nao`. Từ khoá tìm ảnh (EN): dry fallen leaf on ground top view
+image.brief: Dùng lại hình `explore_dead` ở bài `sinh-vat-song-o-dau/dang-song-da-chet-chua-tung-song`. Từ khoá tìm ảnh (EN): dry fallen leaf on ground top view
 image.alt.en: A dry fallen leaf
 image.alt.vi: Chiếc lá khô vừa rụng
 
@@ -178,7 +179,7 @@ fact.en: Doucs climb tall trees to eat leaves.
 fact.vi: Voọc leo lên cây cao để ăn lá.
 > [CẦN KIỂM] Voọc chà vá sống trên cây, ăn chủ yếu lá. Nguồn (đã mở 25/11): Animal Diversity Web (University of Michigan), "Pygathrix nemaeus", https://animaldiversity.org/accounts/Pygathrix_nemaeus/ ("This species is arboreal and diurnal." · "Douc langurs eat mainly leaves, which comprise about 82% of their diet.").
 > `fact` gộp ví dụ một ("tall trees to climb") và ví dụ hai ("leaves and fruit to eat"): ý chính hai (nơi sống có thức ăn), câu w1 bài năm ("Which animal lives in the forest?", gợi ý "climbs trees") và câu w2 bài 3 *Những nơi sống trên Trái Đất* ("Forests have tall trees to climb.") cần (ngoại lệ luật 4). Luật 7: ảnh tán rừng từ trên cao, không thấy voọc.
-image.brief: Dùng lại hình `tray_forest` ở bài `be-mat-trai-dat/dat-va-nuoc-tren-trai-dat`. Từ khoá tìm ảnh (EN): forest green canopy aerial
+image.brief: Dùng lại hình `w1_forest` ở bài `thoi-tiet-va-thien-tai/lu-lut-va-han-han`. Từ khoá tìm ảnh (EN): forest green canopy aerial
 image.alt.en: A green forest
 image.alt.vi: Khu rừng xanh
 examples.1.en: tall trees to climb
@@ -239,107 +240,99 @@ term_keys: habitat, pond, forest
 
 ## Chơi
 
-> Bé chọn ba con vật sống ở ao; kệ có cá (cá rô đồng, cá chép), lưỡng cư (ếch), côn trùng (chuồn chuồn) (ôn ba nhóm của chủ đề trước). Đạt khi khay có đủ ba con vật sống ở ao (SK-072, `fill_no_limit`: không cần mỗi nhóm một con; cá rô đồng, cá chép, con ếch vẫn đạt). Con vật nơi khác không vào khay: nó trượt về kệ và app đọc `has_limited`. Bỏ "đủ nhóm" không làm mất ý chính (con vật sống ở nơi có thứ nó cần); chỉ bớt phần ôn ba nhóm con vật của chủ đề trước.
-> Món bẫy giống một nhóm nhưng sống nơi khác: cá heo bơi như cá nhưng sống ở biển, sông lớn; sao biển sống dưới nước nhưng là nước mặn; voọc sống trong rừng. Bé phải nghĩ về nơi sống, không chọn theo dáng.
-> Kệ bảy món, toàn ảnh chụp.
+> Xếp vào giỏ (`sort_into_groups`, SK-071 bước 2, 28–29/11, nháp AI; chế độ từng giỏ một): ba giỏ là ba nơi sống của ô Học, đúng mục tiêu "ghép được con vật với nơi sống": rừng (voọc), ao (ếch, cá chép), biển (sao biển, cá heo). Năm thẻ. Thẻ sai không vào giỏ; xếp hết năm thẻ là xong.
+> **Giỏ theo nơi sống, không theo ba nhóm `required` cũ** (cá, lưỡng cư, côn trùng: phần ôn chủ đề trước, không phải ý của bài). Ba món bẫy cũ (voọc, sao biển, cá heo) có nơi sống thật trong bài, nên thành thẻ của giỏ rừng và giỏ biển; **không còn món bẫy** (SK-071 Quyết định 2). Lệch luật "mỗi nhóm `required` một giỏ" (PM chốt qua đêm, Duy xem lại).
+> Bỏ thẻ cá rô đồng và chuồn chuồn (giỏ tối đa sáu thẻ; chuồn chuồn có dòng `[CẦN KIỂM]` "con của ao", không hợp làm thẻ chấm đúng sai). Phần ôn ba nhóm con vật (cá, lưỡng cư, côn trùng) không còn ở Chơi; câu w3 vẫn ôn côn trùng. Ý phân biệt của bẫy cũ (cá heo, sao biển ở dưới nước nhưng không sống ở ao) nay là ranh giới giữa giỏ ao và giỏ biển; câu q3 (sao biển sống ở đâu) và q5 (cá heo sống ở ao, Sai) vẫn hỏi.
+> Thứ tự giỏ: rừng trước (voọc ngồi trên cây, dễ thấy nhất), rồi ao (bé phải tách cá chép, ếch khỏi hai con biển: chỗ cần nghĩ nhất), biển là giỏ cuối.
+> Ảnh giỏ là ảnh cảnh, không là con vật nào trong thẻ (TEMPLATE: giỏ nói nơi sống thì dùng ảnh cảnh). "Biển" dùng ảnh rạn san hô của ô Học "Sea". "Ao" và "Rừng" **không** lấy ảnh ô Học: ảnh ao làng và ảnh rừng nhìn từ trên cao đã dùng bốn chỗ mỗi ảnh trong bài (ô Học, q3, q4, một từ; luật 7 tối đa ba). "Ao" dùng ảnh hoa sen trên mặt ao (chủ đề *Gọi tên và nhóm động vật*); "Rừng" dùng ảnh rừng A-ma-dôn nhìn từ trên cao (chủ đề *Những nơi sống trên Trái Đất*; có dòng sông nhỏ ở xa, tán rừng chiếm gần hết khung). Designer xem lại: nếu sông làm bé nghĩ tới nước thì tìm ảnh rừng khác (brief ở Ghi chú cho hoạ sĩ).
 
 ### tray
 id: 8b391670-b126-41ad-b41b-a39c04ad94ed
-type: build_tray
+type: sort_into_groups
 version: 1
-prompt.en: Pick three animals from the pond
-prompt.vi: Chọn ba con vật sống ở ao
-capacity: 3
-success_when: fill_no_limit
-messages.start.en: Pick three animals from the pond.
-messages.start.vi: Em chọn ba con vật sống ở ao nhé.
-messages.balanced.en: Great! They all live in the pond.
-messages.balanced.vi: Tuyệt! Cả ba con đều sống ở ao.
-messages.has_limited.en: That one does not live in a pond.
-messages.has_limited.vi: Con này không sống ở ao.
-> Lời nhắn `has_limited` đúng với cả ba món bẫy (cá heo, sao biển, voọc). Lời nhắn `balanced` đúng với mọi bộ ba đạt.
-> SK-072 (25/11): `success_when` đổi sang `fill_no_limit`; bỏ `messages.full` và ba `messages.missing.*`. `start` cũ "Find a fish, an amphibian and an insect." · "Em tìm một con cá, một con lưỡng cư, một con côn trùng nhé." nêu tên ba nhóm, đổi thành lời mời chọn ba con vật sống ở ao. Sinh lại hai clip `start`.
+prompt.en: Put each animal in its basket.
+prompt.vi: Em xếp mỗi con vật vào đúng giỏ nhé.
+messages.start.en: Where does each animal live?
+messages.start.vi: Mỗi con vật sống ở đâu nhỉ?
+messages.done.en: Great! Each habitat gives animals what they need.
+messages.done.vi: Tuyệt! Mỗi nơi sống cho con vật đủ thứ chúng cần.
+> `prompt` sáu từ, `start` năm từ, `done` tám từ (ý chính ba; dùng từ mới `habitat`). Sửa theo tester 29/11: câu cũ "Great! Each animal lives where it finds what it needs." quá tám từ của Explorer. **Chạy lại `tts`** cho `done`. Không viết "home" · "nhà" ở bất cứ câu nào (`habitat_is_a_home`). Lời `balanced`, `has_limited` cũ bỏ (khay SK-072).
 
-#### group tray_fish
-label.en: Fish
-label.vi: Cá
-color: cham
-role: required
-
-#### group tray_amph
-label.en: Amphibian
-label.vi: Lưỡng cư
+#### group tray_forest
+label.en: Forest
+label.vi: Rừng
 color: gi_dong
-role: required
+image.brief: Dùng lại hình `explore_amazon` ở bài `noi-song-tren-trai-dat/rung-mua-nhiet-doi`. Từ khoá tìm ảnh (EN): Amazon rainforest aerial; Amazon river forest
+image.alt.en: A huge forest with a river
+image.alt.vi: Khu rừng rộng lớn có dòng sông
 
-#### group tray_insect
-label.en: Insect
-label.vi: Côn trùng
+#### group tray_pond
+label.en: Pond
+label.vi: Ao
+color: cham
+image.brief: Dùng lại hình `w1_lotus` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): pink lotus flower pond
+image.alt.en: A lotus flower on a pond
+image.alt.vi: Bông hoa sen trên mặt ao
+
+#### group tray_sea
+label.en: Sea
+label.vi: Biển
 color: vang_hoe
-role: required
-
-#### group tray_not
-label.en: Not a pond animal
-label.vi: Không sống ở ao
-color: do_son
-role: limit
-
-#### item tray_perch
-label.en: Climbing perch
-label.vi: Cá rô đồng
-group: tray_fish
-image.brief: Dùng lại hình `tray_perch` ở bài `goi-ten-va-nhom-dong-vat/ca-va-luong-cu`. Từ khoá tìm ảnh (EN): climbing perch Anabas testudineus live
-image.alt.en: A climbing perch in water
-image.alt.vi: Cá rô đồng dưới nước
+image.brief: Dùng lại hình `explore_sea`. Từ khoá tìm ảnh (EN): coral reef underwater fish NOAA
+image.alt.en: A coral reef under the sea
+image.alt.vi: Rạn san hô dưới biển
 
 #### item tray_starfish
 label.en: Starfish
 label.vi: Sao biển
-group: tray_not
+group: tray_sea
 image.brief: Dùng lại hình `explore_spiny` ở bài `goi-ten-va-nhom-dong-vat/oc-bach-tuoc-va-con-vat-bien`. Từ khoá tìm ảnh (EN): starfish on rock tide pool
 image.alt.en: A starfish on a rock
 image.alt.vi: Con sao biển trên tảng đá
+feedback.en: Look at the rock it holds on to.
+feedback.vi: Em nhìn tảng đá mà nó đang bám vào nhé.
+> Sửa theo tester 29/11: câu VI cũ có chữ "sao biển", nghe như lộ tên giỏ "Biển". Câu mới (tám từ EN) chỉ chỗ cần nhìn trong ảnh (tảng đá ven bờ), không gọi tên con vật hay tên giỏ. **Chạy lại `tts`** cho câu này.
 
 #### item tray_frog
 label.en: Frog
 label.vi: Con ếch
-group: tray_amph
+group: tray_pond
 image.brief: Dùng lại hình `q4_frog` ở bài `khung-long/khung-long-la-gi`. Từ khoá tìm ảnh (EN): rice field frog Hoplobatrachus front view
 image.alt.en: A frog seen from the front
 image.alt.vi: Con ếch nhìn từ phía trước
+feedback.en: Its skin must stay wet.
+feedback.vi: Da của nó lúc nào cũng phải ẩm ướt.
 
 #### item tray_douc
 label.en: Douc
 label.vi: Con voọc
-group: tray_not
+group: tray_forest
 image.brief: Dùng lại hình `explore_wild` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): red-shanked douc langur tree
 image.alt.en: A douc in a tree
 image.alt.vi: Con voọc trên cây
-
-#### item tray_dragonfly
-label.en: Dragonfly
-label.vi: Chuồn chuồn
-group: tray_insect
-image.brief: Dùng lại hình `q6_dragonfly` ở bài `goi-ten-va-nhom-dong-vat/chim-va-bo-sat`. Từ khoá tìm ảnh (EN): dragonfly perched grass side view
-image.alt.en: A dragonfly on a grass stem
-image.alt.vi: Con chuồn chuồn đậu trên ngọn cỏ
-> [CẦN KIỂM] Chuồn chuồn đẻ trứng xuống ao, con non sống dưới nước, con trưởng thành bay quanh ao; tính là con vật của ao.
+feedback.en: Look where it sits. Can it swim?
+feedback.vi: Em nhìn chỗ nó ngồi. Nó có bơi được không?
 
 #### item tray_carp
 label.en: Carp
 label.vi: Cá chép
-group: tray_fish
+group: tray_pond
 image.brief: Dùng lại hình `explore_fish` ở bài `goi-ten-va-nhom-dong-vat/ca-va-luong-cu`. Từ khoá tìm ảnh (EN): common carp swimming underwater side view
 image.alt.en: A carp swimming
 image.alt.vi: Con cá chép đang bơi
+feedback.en: It needs water all the time.
+feedback.vi: Nó lúc nào cũng cần ở trong nước.
 
 #### item tray_dolphin
 label.en: Dolphin
 label.vi: Cá heo
-group: tray_not
+group: tray_sea
 image.brief: Dùng lại hình `tray_dolphin` ở bài `goi-ten-va-nhom-dong-vat/dong-vat-co-vu`. Từ khoá tìm ảnh (EN): dolphin jumping out of sea NOAA
 image.alt.en: A dolphin jumping out of the sea
 image.alt.vi: Cá heo nhảy lên khỏi mặt biển
+feedback.en: It is very big. Where can it swim?
+feedback.vi: Nó to lắm. Nó bơi được ở đâu nhỉ?
+> `feedback` năm tới tám từ EN, không gọi tên giỏ (không nói "pond", "sea", "forest"). Ếch: da cần ẩm [CẦN KIỂM: ếch thở một phần qua da ẩm, phải giữ da ướt; *Hô hấp* bài bốn của Discoverer dạy ý này]. Sao biển: chỉ tảng đá ven bờ trong ảnh (từ 29/11; câu cũ gợi nhớ ô Học "Sea" nhưng chữ VI "sao biển" nghe như tên giỏ).
 
 ## Quiz
 
@@ -418,23 +411,22 @@ id: 6f1f3c8b-edc3-4eff-b9e2-7c88d3d96055
 format: single_choice
 version: 1
 dok: 1
-prompt.en: Where does a starfish live?
-prompt.vi: Sao biển sống ở đâu?
-image.brief: Dùng lại hình `explore_spiny` ở bài `goi-ten-va-nhom-dong-vat/oc-bach-tuoc-va-con-vat-bien`. Từ khoá tìm ảnh (EN): starfish on rock tide pool
-image.alt.en: A starfish on a rock
-image.alt.vi: Con sao biển trên tảng đá
-hint.en: Where did you see a starfish today?
-hint.vi: Hôm nay em thấy sao biển ở ô nào?
-explanation_correct.en: Yes! A starfish lives on rocks in the sea.
-explanation_correct.vi: Đúng rồi! Sao biển sống trên đá dưới biển.
-explanation_wrong.en: The answer is the sea. Its water is salty.
-explanation_wrong.vi: Đáp án là biển. Nước biển mặn.
-> Ba ảnh nơi sống bé vừa xem ở Học. Hình câu hỏi là sao biển (vật được hỏi); app Explorer ẩn hình này khi mọi lựa chọn có hình.
+prompt.en: Tadpoles hide in water plants. Which habitat is it?
+prompt.vi: Nòng nọc trốn trong cây cỏ dưới nước. Đó là nơi sống nào?
+image.brief: Dùng lại hình `explore_tadpoles` ở bài `goi-ten-va-nhom-dong-vat/ca-va-luong-cu`. Từ khoá tìm ảnh (EN): tadpoles swimming shallow water
+image.alt.en: Tadpoles in water
+image.alt.vi: Nòng nọc dưới nước
+hint.en: Where did tadpoles hide today?
+hint.vi: Hôm nay nòng nọc trốn ở ô nào?
+explanation_correct.en: Yes! Pond plants hide the tadpoles.
+explanation_correct.vi: Đúng rồi! Cây cỏ dưới ao cho nòng nọc chỗ trốn.
+explanation_wrong.en: The answer is the pond. It has hiding places.
+explanation_wrong.vi: Đáp án là cái ao. Ao có chỗ để trốn.
+> E2 (content-editor 29/11 tối, nháp AI; SK-082 danh sách E2 #2 bài 4 · q3): câu cũ "Where does a starfish live?" (ý một, đã hỏi năm lần) đổi sang ý hai (nơi sống có chỗ trú ẩn), đưa từ core `habitat` vào câu hỏi. Giữ ô q3, `single_choice`, DOK 1 (nhớ lại `fact` ô "Pond"), cùng ba lựa chọn ảnh nơi sống (khoá giữ). Hình câu hỏi là đàn nòng nọc (vật được nói tới); app Explorer ẩn hình này khi mọi lựa chọn có hình. Đổi chữ: `prompt`, `hint`, hai `explanation`, `feedback` hai lựa chọn sai; `q3_pond` thành đáp án, `q3_sea` thành lựa chọn sai. Ý "sao biển sống ở biển" còn ở thẻ Chơi giỏ "Biển".
+> Hai câu EN năm và bốn từ.
 
 #### option q3_pond
-correct: false
-feedback.en: A pond has fresh water, not salty.
-feedback.vi: Nước ao là nước ngọt, không mặn.
+correct: true
 label.en: pond
 label.vi: cái ao
 image.brief: Dùng lại hình `q1` ở bài `goi-ten-va-nhom-dong-vat/ca-va-luong-cu`. Từ khoá tìm ảnh (EN): village pond duckweed bank
@@ -442,7 +434,9 @@ image.alt.en: A pond in a village
 image.alt.vi: Cái ao ở làng quê
 
 #### option q3_sea
-correct: true
+correct: false
+feedback.en: Tadpoles do not live in the salty sea.
+feedback.vi: Nòng nọc không sống ở biển nước mặn.
 label.en: sea
 label.vi: biển
 image.brief: Dùng lại hình `q4` ở bài `ho-hap/vi-sao-ta-phai-tho`. Từ khoá tìm ảnh (EN): coral reef underwater fish NOAA
@@ -451,11 +445,11 @@ image.alt.vi: Rạn san hô dưới biển
 
 #### option q3_forest
 correct: false
-feedback.en: A forest has trees, not sea water.
-feedback.vi: Rừng có cây, không có nước biển.
+feedback.en: A forest has trees, but tadpoles need water.
+feedback.vi: Rừng có cây, nhưng nòng nọc cần nước.
 label.en: forest
 label.vi: khu rừng
-image.brief: Dùng lại hình `tray_forest` ở bài `be-mat-trai-dat/dat-va-nuoc-tren-trai-dat`. Từ khoá tìm ảnh (EN): forest green canopy aerial
+image.brief: Dùng lại hình `w1_forest` ở bài `thoi-tiet-va-thien-tai/lu-lut-va-han-han`. Từ khoá tìm ảnh (EN): forest green canopy aerial
 image.alt.en: A green forest
 image.alt.vi: Khu rừng xanh
 
@@ -491,7 +485,7 @@ feedback.en: Fish cannot swim between the trees.
 feedback.vi: Cá không bơi được giữa những thân cây.
 label.en: forest
 label.vi: khu rừng
-image.brief: Dùng lại hình `tray_forest` ở bài `be-mat-trai-dat/dat-va-nuoc-tren-trai-dat`. Từ khoá tìm ảnh (EN): forest green canopy aerial
+image.brief: Dùng lại hình `w1_forest` ở bài `thoi-tiet-va-thien-tai/lu-lut-va-han-han`. Từ khoá tìm ảnh (EN): forest green canopy aerial
 image.alt.en: A green forest
 image.alt.vi: Khu rừng xanh
 
@@ -547,7 +541,7 @@ explanation_wrong.en: This is true. A pond has food for frogs.
 explanation_wrong.vi: Câu này đúng. Ở ao có thức ăn cho ếch.
 feedback_false.en: A pond gives a frog food and water.
 feedback_false.vi: Ao cho ếch thức ăn và nước.
-> Câu misconception (`habitat_is_a_home`): bé nghĩ "nơi sống chỉ là chỗ ngủ" sẽ chạm lắc đầu. DOK 2: áp ý "nơi sống cho thức ăn, nước, chỗ trốn" vào ếch và ao. Ảnh không thấy ếch đang bắt mồi (không làm bằng chứng).
+> Câu misconception (`habitat_is_a_home`): bé nghĩ "nơi sống chỉ là chỗ ngủ" sẽ chạm ngón cái xuống. DOK 2: áp ý "nơi sống cho thức ăn, nước, chỗ trốn" vào ếch và ao. Ảnh không thấy ếch đang bắt mồi (không làm bằng chứng).
 > Chỉ nói "ao có thức ăn cho ếch", không nói ếch ăn con gì (rà chữ tester 14/11 n2: *Chuỗi thức ăn* bài hai dạy "Ếch ăn châu chấu"). Hình gốc, dùng lại ở từ `pond`.
 > Gợi ý đổi 25/11 theo tester lô 1 (góp ý): bản trước "Remember what the pond gives a frog." · "Em nhớ lại cái ao cho ếch những gì nhé." Từ chốt nguồn 25/11 `fact` ô Pond nói nòng nọc (ếch con), nên gợi ý trỏ đúng câu bé vừa nghe; bé nối từ nòng nọc sang ếch. Cần sinh lại hai clip `hint`.
 
@@ -582,7 +576,7 @@ term.en: forest
 term.vi: rừng
 example.en: Doucs live in the forest.
 example.vi: Voọc sống trong rừng.
-image.brief: Dùng lại hình `tray_forest` ở bài `be-mat-trai-dat/dat-va-nuoc-tren-trai-dat`. Từ khoá tìm ảnh (EN): forest green canopy aerial
+image.brief: Dùng lại hình `w1_forest` ở bài `thoi-tiet-va-thien-tai/lu-lut-va-han-han`. Từ khoá tìm ảnh (EN): forest green canopy aerial
 image.alt.en: A green forest
 image.alt.vi: Khu rừng xanh
 
@@ -631,12 +625,26 @@ image.alt.vi: Con cá thòi lòi trên bùn
 - **Loại hình:** toàn ảnh chụp thật. Cảnh nơi sống là ảnh ngang rộng, hợp thẻ ba lựa chọn 5:2.
 - **Ảnh cần tìm (bốn):** rừng đước lúc nước ròng (Học); đồi cát (q4); ếch ngồi trên lá súng giữa ao (q6, từ `pond`); cá thòi lòi trên bùn (từ, thẻ).
 - **Ảnh khó:** ảnh rừng ngập mặn Việt Nam có giấy phép, không có thuyền du lịch, biển chữ; cá thòi lòi thấy rõ cả con.
-- **Dùng lại:** bài ba (`explore_alive`); chủ đề *Gọi tên và nhóm động vật* (`w1`, `q1` ao làng, `explore_fish`, `tray_perch`, `explore_wild`, `q6_dragonfly`, `explore_spiders`, `tray_dolphin`, `explore_spiny`); *Khủng long* (`q4_frog`); *Đá và đất* (`tray_dry_leaf`); *Hô hấp* (`w1_balloon`, `q4` rạn san hô); *Bề mặt Trái Đất* (`tray_forest`).
-- **Màu:** Học: ao `cham`, rừng `gi_dong`, biển `vang_hoe`, rừng ngập mặn `nau_dat`. Chơi: cá `cham`, lưỡng cư `gi_dong`, côn trùng `vang_hoe`, không sống ở ao `do_son`.
+- **Dùng lại:** bài ba (`explore_alive`; `explore_dead` lá khô, gốc từ 29/11 thay `tray_dry_leaf` của *Đá và đất* đã bỏ); chủ đề *Gọi tên và nhóm động vật* (`w1`, `q1` ao làng, `explore_fish`, `tray_perch`, `explore_wild`, `q6_dragonfly`, `explore_spiders`, `tray_dolphin`, `explore_spiny`); *Khủng long* (`q4_frog`); *Hô hấp* (`w1_balloon`, `q4` rạn san hô); *Bề mặt Trái Đất* (`tray_forest`).
+- **Màu:** Học: ao `cham`, rừng `gi_dong`, biển `vang_hoe`, rừng ngập mặn `nau_dat`. Giỏ: rừng `gi_dong`, ao `cham`, biển `vang_hoe` (cùng màu ô Học).
+- **Màn giỏ (SK-071 bước 2):** ba ảnh giỏ là ảnh cảnh, không có con vật nào của thẻ: "Forest" là rừng A-ma-dôn nhìn từ trên cao (thẻ: voọc); "Pond" là hoa sen trên mặt ao (thẻ: ếch, cá chép); "Sea" là rạn san hô của ô Học (thẻ: sao biển, cá heo). Ảnh giỏ khung vuông `tray_item`: rừng phải là tán cây xanh kín gần hết khung, sông chỉ là vệt nhỏ; hoa sen phải thấy mặt nước ao quanh hoa. Nếu khung vuông của ảnh A-ma-dôn thấy sông rõ quá, tìm ảnh mới: [ảnh] Tán rừng nhiệt đới xanh kín nhìn từ trên cao hoặc từ dưới tán, không thấy sông, hồ, đường, nhà, người, chữ; ảnh thật miễn phí cho phép thương mại (CC0, PD, CC BY), không ảnh AI. Từ khoá tìm ảnh (EN): tropical forest canopy green.
+- **Số chỗ dùng mỗi ảnh trong bài** (luật 7 tối đa ba chỗ), các ảnh của màn giỏ; chốt sau khi phiên chính chạy `images check`:
+
+  | Ảnh (gốc) | Chỗ dùng trong bài | Số chỗ |
+  | --- | --- | --- |
+  | `ho-hap/q4` rạn san hô | ô Học "Sea", q3_sea, giỏ "Sea" | 3 |
+  | `noi-song-tren-trai-dat/explore_amazon` rừng A-ma-dôn | giỏ "Forest" | 1 |
+  | `w1_lotus` hoa sen trên mặt ao | giỏ "Pond" | 1 |
+  | `explore_wild` voọc | thẻ, q1_douc, q2 | 3 |
+  | `explore_spiny` sao biển | thẻ, q1_starfish, hình câu q3 | 3 |
+  | `q4_frog` ếch nhìn thẳng | thẻ, q1_frog | 2 |
+  | `explore_fish` cá chép | thẻ, hình câu q4 | 2 |
+  | `tray_dolphin` cá heo | thẻ, q5 | 2 |
+  | `q1` ao làng, `tray_forest` rừng (không dùng ở giỏ) | ô Học, q3, q4, một từ | 4 mỗi ảnh (quá luật 7 từ trước; SK-077) |
 
 ## Ghi chú cho dev
 
-- **Block và format:** Học `explore_groups` bốn nhóm + `word_list` (habitat, pond, forest). Chơi `build_tray` ba chỗ, ba nhóm `required`, một nhóm `limit`, bảy món. Khởi động `single_choice` (w1, w3; hai lựa chọn), `true_false` (w2 Sai). Quiz `single_choice` (q1, q3, q4), `true_false` (q2 Đúng, q5 Sai, q6 Đúng). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`habitat_is_a_home`).
+- **Block và format:** Học `explore_groups` bốn nhóm + `word_list` (habitat, pond, forest). Chơi `sort_into_groups` (SK-071 bước 2): ba giỏ (`tray_forest`, `tray_pond`, `tray_sea`, theo thứ tự mở), năm thẻ (một, hai, hai), không món bẫy. Khởi động `single_choice` (w1, w3; hai lựa chọn), `true_false` (w2 Sai). Quiz `single_choice` (q1, q3, q4), `true_false` (q2 Đúng, q5 Sai, q6 Đúng). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`habitat_is_a_home`).
 - **Vị trí đáp án đúng:** hết hiệu lực 15/11 (SK-047, app xáo lựa chọn).
-- **Màn Chơi, ví dụ để kiểm (SK-072, `fill_no_limit`):** Cá rô đồng, Con ếch, Chuồn chuồn → `balanced`; Cá chép, Cá rô đồng, Con ếch → `balanced`; Cá chép, Con ếch (hai món) → `start`; đưa Cá heo, Sao biển hay Con voọc vào → món bị từ chối, trượt về kệ, app đọc `has_limited`, khay không đổi.
+- **Màn Chơi, ví dụ để kiểm (`sort_into_groups`, từng giỏ một):** mở màn → `start`, giỏ "Forest" mở; chạm Con voọc → giỏ đóng, giỏ "Pond" mở; chạm Cá heo → thẻ về kệ, đọc `feedback` ("It is very big. Where can it swim?"); chạm Con ếch, Cá chép → giỏ đóng, giỏ "Sea" mở; chạm Sao biển, Cá heo → `done` và mũi tên sang Quiz.
 - **Từ EN có thể ngoài Starters/Movers:** habitat, pond, forest, mangrove, mudskipper, amphibian, insect, douc, coral, salty, hiding places.

@@ -8,6 +8,7 @@ est_minutes: 6
 sensitive: false
 archived: false
 ai_draft: true
+thinking_tool: cluster
 ---
 
 ## Tiêu đề
@@ -217,84 +218,73 @@ term_keys: plain, rice_field
 
 ## Chơi
 
-> Bé chọn ba thứ có trên đồng bằng; kệ có ruộng lúa (ruộng lúa, lúa non), làng quê, dòng sông. Đạt khi khay có đủ ba thứ đúng (SK-072, `fill_no_limit`: không cần mỗi nhóm một món; ruộng lúa, lúa non, dòng sông vẫn đạt). Đất cao không vào khay: nó trượt về kệ và app đọc `has_limited`.
-> SK-072 (25/11): bỏ "đủ nhóm" làm Chơi **mất một phần ý chính ba** (trên đồng bằng có cả ruộng, làng, sông; sửa `plain_is_one_field`): bé có thể chọn hai món ruộng lúa và dòng sông, không có làng. Kệ chỉ có bốn món đúng nên bộ ba nào cũng có ít nhất hai nhóm. Ý chính một (đồng bằng khác đất cao) vẫn còn nhờ bẫy núi, đồi. Đã báo trong ticket SK-072.
-> Món bẫy là đất cao (núi, đồi): cũng là đất, cũng xanh, nhưng không phải đồng bằng. Kệ nhắc lại ý bài 1, 2.
-> Kệ sáu món, toàn ảnh chụp. Lượt sửa 19/11 (tester C2): bỏ món `tray_plain` (ảnh toàn cảnh đồng bằng có làng `explore_plain` từng nằm trong nhóm "Ruộng lúa", ngược câu q1, q6). Ảnh `explore_plain` không vào kệ nữa.
+> Xếp vào giỏ (`sort_into_groups`, SK-071 bước 2, 29/11, nháp AI; chế độ từng giỏ một): hai giỏ "On a plain" · "Trên đồng bằng" (ruộng lúa, làng quê, dòng sông), "Up high" · "Trên cao" (ngọn núi, quả đồi). Năm thẻ, ba và hai. Thẻ sai không vào giỏ; xếp hết năm thẻ là xong.
+> **Lệch luật "mỗi nhóm `required` một giỏ" (PM chốt qua đêm, Duy xem lại):** ba nhóm cũ (Ruộng lúa, Làng xóm, Sông) gộp thành giỏ "On a plain"; nhóm `limit` "Not on a plain" (núi, đồi) thành giỏ thật "Up high". Lý do: (1) tên ba nhóm cũ gọi đúng tên thẻ (trái quy ước tên giỏ số sáu) và ảnh ô Học của chúng đều là thẻ (ruộng lúa, làng) nên không có ảnh giỏ hợp lệ; (2) ranh giới đồng bằng với đất cao là ý chính một ("A plain is wide, flat land."), như PM chốt cho nhóm `limit` là ý chính; (3) giỏ "On a plain" nhận cả ruộng, làng lẫn sông, nên bé xếp đủ ba thứ vào một đồng bằng: **lấy lại phần ý chính ba SK-072 làm mất** (sửa `plain_is_one_field`).
+> **Bỏ thẻ lúa non** (`tray_young_rice`): hai giỏ thì mỗi giỏ hai tới ba thẻ; lúa non cùng ý với ruộng lúa. Thẻ là "Dùng lại hình" (gốc `tray_rice` ở bài `sinh-vat-song-o-dau/noi-song-cua-cay`), không chỗ nào trỏ vào khoá của bài này. Không món bẫy nào bị bỏ (nhóm bẫy cũ nay là giỏ), nên không cần kiểm Quiz cho ý bẫy.
+> Thứ tự giỏ: "On a plain" trước, "Up high" sau. Làng, sông cũng có ở vùng núi: chúng vào giỏ đồng bằng trước khi giỏ "Up high" mở, nên không có lần từ chối nào trái với điều bé biết. Núi, đồi bị từ chối ở giỏ đầu: đúng chỗ bé cần nghĩ (đồng bằng là đất phẳng).
+> Ảnh giỏ: ô Học Plain (`explore_plain`) đã dùng bảy chỗ, ô Rice fields và Villages là thẻ, ô Near rivers (sông Tràng An) có núi đá; nên giỏ "On a plain" dùng đồng cỏ xavan phẳng (`noi-song-tren-trai-dat/dong-co-xavan` `explore_savanna`, như giỏ đất bằng bài 1, 2), giỏ "Up high" dùng biển mây dưới đỉnh núi (`nui-song-va-bien/nui-va-doi` `explore_cool`, như giỏ bài 1, 2). Cả hai khác mọi thẻ.
+> Toàn ảnh chụp. Lượt sửa 19/11 (tester C2): bỏ món `tray_plain` (ảnh toàn cảnh đồng bằng có làng `explore_plain` từng nằm trong nhóm "Ruộng lúa", ngược câu q1, q6). Ảnh `explore_plain` không vào Chơi nữa.
 
 ### tray
 id: 20339029-511b-4be5-a039-b5e088062004
-type: build_tray
+type: sort_into_groups
 version: 1
-prompt.en: Find what is on a plain
-prompt.vi: Tìm những gì có trên đồng bằng
-capacity: 3
-success_when: fill_no_limit
-messages.start.en: Pick three things on a plain.
-messages.start.vi: Em chọn ba thứ có trên đồng bằng nhé.
-messages.balanced.en: Great! A plain has all of these.
-messages.balanced.vi: Tuyệt! Đồng bằng có đủ những thứ này.
-messages.has_limited.en: That is high land, not a plain.
-messages.has_limited.vi: Đó là đất cao, không phải đồng bằng.
-> Lời nhắn `has_limited` đúng với cả hai món bẫy (núi, đồi). Lời nhắn `balanced` nhắc ý chính ba; "những thứ này" chỉ ba món trên khay, đúng với mọi bộ ba đạt (kể cả hai món ruộng lúa).
-> SK-072 (25/11): `success_when` đổi sang `fill_no_limit`; bỏ `messages.full` và ba `messages.missing.*`. `start` cũ "Pick rice fields, a village and a river." · "Em chọn ruộng lúa, một làng quê và một dòng sông nhé." nêu tên ba nhóm, đổi thành lời mời chọn ba thứ. Sinh lại hai clip `start`.
+prompt.en: Put each place in its basket.
+prompt.vi: Em xếp mỗi nơi vào đúng giỏ nhé.
+messages.start.en: Is it flat and wide, or high?
+messages.start.vi: Chỗ này rộng và phẳng, hay ở trên cao nhỉ?
+messages.done.en: Great! You found what is on a plain.
+messages.done.vi: Tuyệt! Em đã tìm ra những gì có ở đồng bằng.
+> `prompt` sáu từ, `start` bảy từ, `done` tám từ EN. `start` là cách nghĩ để xếp, không gọi tên giỏ. `done` không chép câu `correction` của câu q6 ("A plain has fields, villages and towns."). Lời `balanced`, `has_limited` cũ bỏ (khay SK-072).
 
-#### group tray_ricefields
-label.en: Rice fields
-label.vi: Ruộng lúa
+#### group tray_on_plain
+label.en: On a plain
+label.vi: Trên đồng bằng
 color: gi_dong
-role: required
-
-#### group tray_villages
-label.en: Villages
-label.vi: Làng xóm
-color: nau_dat
-role: required
-
-#### group tray_rivers
-label.en: Rivers
-label.vi: Sông
-color: cham
-role: required
+image.brief: Dùng lại hình `explore_savanna` ở bài `noi-song-tren-trai-dat/dong-co-xavan`. Từ khoá tìm ảnh (EN): savanna acacia tree
+image.alt.en: A wide plain with a few trees
+image.alt.vi: Đồng bằng rộng có vài cây
+> Ảnh giỏ: đồng cỏ phẳng tới chân trời (đồng bằng ở nơi khác, G5), khác thẻ ruộng lúa, làng, sông. Crop khung vuông sao cho đồi xa không nổi rõ.
 
 #### group tray_highland
-label.en: Not on a plain
-label.vi: Không ở đồng bằng
-color: do_son
-role: limit
+label.en: Up high
+label.vi: Trên cao
+color: nau_dat
+image.brief: Dùng lại hình `explore_cool` ở bài `nui-song-va-bien/nui-va-doi`. Từ khoá tìm ảnh (EN): sea of clouds mountains
+image.alt.en: Clouds below the mountain tops
+image.alt.vi: Mây trắng dưới các đỉnh núi
 > Lượt sửa 19/11 (tester n10): nhãn cũ "High land" · "Đất cao" là nhóm bắt buộc ở bài 1, 6 mà ở đây là nhóm bẫy; đổi nhãn để một nhãn không lúc đúng lúc sai. Key nhóm giữ.
+> SK-071 bước 2 (29/11): nhóm bẫy "Not on a plain" · "Không ở đồng bằng" thành giỏ thật, nhãn mới "Up high" · "Trên cao" (cùng dạng chỉ nơi với "On a plain", không phủ định). Không dùng "High land" để giữ quy ước tester n10 ở trên. Màu `do_son` (màu bẫy) đổi sang `nau_dat` (màu đất cao của chủ đề).
 
 #### item tray_fields
 label.en: Rice field
 label.vi: Ruộng lúa
-group: tray_ricefields
+group: tray_on_plain
 image.brief: Dùng lại hình `q2_rice` ở bài `discoverer/khung-long/trai-dat-rat-lau-ve-truoc`. Từ khoá tìm ảnh (EN): green rice paddy field Vietnam wide view
 image.alt.en: A green rice field
 image.alt.vi: Ruộng lúa xanh
-
-#### item tray_young_rice
-label.en: Young rice
-label.vi: Lúa non
-group: tray_ricefields
-image.brief: Dùng lại hình `tray_rice` ở bài `sinh-vat-song-o-dau/noi-song-cua-cay`. Từ khoá tìm ảnh (EN): young rice plants flooded paddy
-image.alt.en: Young rice in a wet field
-image.alt.vi: Lúa non trên ruộng nước
+feedback.en: Look! Is there any slope to climb?
+feedback.vi: Em nhìn xem, có con dốc nào phải leo không?
 
 #### item tray_village
 label.en: Village
 label.vi: Làng quê
-group: tray_villages
+group: tray_on_plain
 image.brief: Dùng lại hình `explore_village`. Từ khoá tìm ảnh (EN): Vietnamese village rice fields
 image.alt.en: Houses among trees and fields
 image.alt.vi: Nhà cửa giữa cây xanh và ruộng
+feedback.en: Look at the ground around the houses.
+feedback.vi: Em nhìn mặt đất quanh những ngôi nhà nhé.
 
 #### item tray_river
 label.en: River
 label.vi: Dòng sông
-group: tray_rivers
+group: tray_on_plain
 image.brief: Dùng lại hình `explore_river` ở bài `nui-song-va-bien/song-va-ho`. Từ khoá tìm ảnh (EN): wide river ripples
 image.alt.en: A wide river with ripples
 image.alt.vi: Dòng sông rộng gợn sóng
+feedback.en: Look! Is the land beside it steep?
+feedback.vi: Em nhìn xem, đất hai bên bờ có dốc không?
 > Lượt 4 (designer 19/11): ảnh Tràng An có ruộng lúa và núi đá, nước đôi với nhóm Ruộng lúa và nhóm bẫy; món nay dùng sông Lô. Nhãn giữ.
 
 #### item tray_mountain
@@ -304,6 +294,8 @@ group: tray_highland
 image.brief: Dùng lại hình `tray_mountain` ở bài `nui-song-va-bien/dat-lien-va-bien`. Từ khoá tìm ảnh (EN): steep mountain peak clouds
 image.alt.en: A tall, steep peak
 image.alt.vi: Đỉnh cao, sườn dốc đứng
+feedback.en: Look at its steep, rocky sides.
+feedback.vi: Em nhìn sườn núi dốc và nhiều đá nhé.
 
 #### item tray_hill
 label.en: Hill
@@ -312,7 +304,11 @@ group: tray_highland
 image.brief: Dùng lại hình `tray_grass_hills` ở bài `nui-song-va-bien/nui-va-doi`. Từ khoá tìm ảnh (EN): rolling grassy hills
 image.alt.en: Soft, grassy slopes
 image.alt.vi: Những quả đồi cỏ thoai thoải
+feedback.en: Look! It rises in soft, round bumps.
+feedback.vi: Em nhìn xem, nó nhô lên thành những gò tròn.
 > Lượt 4 (designer 19/11): ảnh đồi chè `tray_hill` có luống chè giống ruộng, nước đôi với nhóm Ruộng lúa; món bẫy nay dùng đồi cỏ tròn của bài 2. Nhãn "Hill" · "Quả đồi" giữ.
+> `feedback` năm thẻ sáu tới bảy từ EN, chỉ chỗ cần nhìn (con dốc, mặt đất, bờ sông, sườn núi, chỗ nhô lên), không chứa chữ của tên giỏ đúng ở EN lẫn VI ("plain", "trên", "đồng", "bằng"; "up", "high", "cao"). Ba thẻ đồng bằng thuộc giỏ đầu nên không bao giờ bị từ chối (vẫn cần `feedback`); ngọn núi, quả đồi bị chạm sai khi giỏ "On a plain" mở. Câu ruộng lúa, ngọn núi giống bài 1 (cùng ảnh, cùng ý).
+> SK-071 bước 2 (29/11): bỏ thẻ `tray_young_rice` (lúa non; lý do ở đầu mục Chơi). Designer bỏ mục `tray.tray_young_rice` trong `dong-bang-va-ruong-lua.json` nếu không chỗ nào trỏ; thêm mục giỏ `tray.tray_on_plain`, `tray.tray_highland`.
 
 ## Quiz
 
@@ -413,18 +409,20 @@ id: a71e544f-d9ec-4c91-80c6-3da14ae657f1
 format: single_choice
 version: 1
 dok: 2
-prompt.en: Which land is easier to walk across?
-prompt.vi: Đi bộ qua chỗ nào dễ hơn?
+prompt.en: Which land is often beside a big river?
+prompt.vi: Cạnh những con sông lớn thường là vùng đất nào?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
 image.alt.en: A bamboo fence in a garden
 image.alt.vi: Hàng rào tre trước khu vườn
-hint.en: Think of walking uphill and on flat ground.
-hint.vi: Em nghĩ tới lúc leo dốc và lúc đi đường bằng nhé.
-explanation_correct.en: Yes! Long, straight roads cross the plains.
-explanation_correct.vi: Đúng rồi! Đồng bằng có những con đường dài và thẳng.
-explanation_wrong.en: The answer is the plain. It is flat.
-explanation_wrong.vi: Đáp án là đồng bằng. Đồng bằng phẳng.
-> DOK 2: so hai loại đất bằng trải nghiệm quen (đi bộ, leo dốc). Hai ảnh bé đã gặp hôm nay (ô Plain, kệ Chơi). `alt` đáp án không có chữ của câu hỏi. Gợi ý nêu cả hai cách đi, không chỉ một bên.
+hint.en: Think of rice fields that need lots of water.
+hint.vi: Em nghĩ tới ruộng lúa cần thật nhiều nước nhé.
+explanation_correct.en: Yes! Plains are often near big rivers.
+explanation_correct.vi: Đúng rồi! Đồng bằng thường ở gần những con sông lớn.
+explanation_wrong.en: The answer is the plain. It lies near rivers.
+explanation_wrong.vi: Đáp án là đồng bằng. Đồng bằng nằm gần sông.
+> **E2 29/11 tối (SK-082 danh sách Quiz Explorer, #9 3·q4):** câu cũ "Which land is easier to walk across?" (ý 3.1, đã hỏi năm lần) thay bằng câu hỏi ý chính hai (3.2, trước chỉ có câu DOK 1). Cùng ô, SC hai lựa chọn, DOK 2; `## Lộ trình` khoá câu 5 (TF) và câu 6, không khoá ô này. Hai lựa chọn giữ (đồng bằng ✓, ngọn núi); `feedback` ngọn núi viết lại. Câu thay, giữ `id` cũ của ô (gắn lại 29/11 đêm), cần `tts` `prompt`, `hint`, giải thích, `feedback` lựa chọn sai.
+> DOK 2: nối ý chính hai với ý "ruộng lúa cần nước" (ô Học, Chơi bài này) để chọn vùng đất cạnh sông lớn. "Often" · "thường": có núi cũng nằm cạnh sông, câu không nói "luôn".
+> [CẦN KIỂM] Đồng bằng lớn thường do sông bồi đắp, nằm dọc hai bên và ở hạ lưu các sông lớn (đồng bằng sông Hồng, sông Cửu Long). Chữ bé nghe không nói "bồi đắp".
 
 #### option q4_plain
 correct: true
@@ -436,8 +434,8 @@ image.alt.vi: Ruộng đồng trải dài tít tắp
 
 #### option q4_mountain
 correct: false
-feedback.en: These steep slopes are hard to climb.
-feedback.vi: Sườn núi dốc này rất khó leo.
+feedback.en: Mountains are high, steep land.
+feedback.vi: Núi là vùng đất cao, dốc.
 label.en: mountain
 label.vi: ngọn núi
 image.brief: Dùng lại hình `tray_mountain` ở bài `nui-song-va-bien/dat-lien-va-bien`. Từ khoá tìm ảnh (EN): steep mountain peak clouds
@@ -485,7 +483,7 @@ explanation_wrong.en: This is false. Plains have villages and towns, too.
 explanation_wrong.vi: Câu này sai. Đồng bằng còn có làng và phố.
 feedback_true.en: Look, houses stand among these fields.
 feedback_true.vi: Nhìn kìa, giữa ruộng còn có nhà cửa.
-> Câu misconception (`plain_is_one_field`), bằng hình, DOK 2: bé hiểu "đồng bằng" là "một cánh đồng" sẽ chạm gật đầu. Câu chỉ kiểm một việc: đồng bằng rộng, có nhiều thứ, không chỉ một cánh đồng. Hình đồng bằng nhìn từ trên cao (đúng vật được nói tới). `explanation_correct` là đúng câu `correction` ở `_topic.md`.
+> Câu misconception (`plain_is_one_field`), bằng hình, DOK 2: bé hiểu "đồng bằng" là "một cánh đồng" sẽ chạm ngón cái lên. Câu chỉ kiểm một việc: đồng bằng rộng, có nhiều thứ, không chỉ một cánh đồng. Hình đồng bằng nhìn từ trên cao (đúng vật được nói tới). `explanation_correct` là đúng câu `correction` ở `_topic.md`.
 > Lượt sửa 19/11 theo ảnh thật (designer lệch 3: đồng bằng Bali, thấy đường thẳng và hàng dừa, không thấy cụm nhà): `feedback_true` cũ "Look, houses stand among these fields." · "Nhìn kìa, giữa ruộng còn có nhà cửa." → "Look, roads and trees cross these fields." · "Nhìn kìa, giữa ruộng còn có đường và cây.". Rà ảnh tester c7 (phiên chính chốt): ảnh có nhà rõ ở dải trên (designer cắt lấy nửa phải), nên trả lại câu cũ "Look, houses stand among these fields." · "Nhìn kìa, giữa ruộng còn có nhà cửa." (bằng chứng mạnh hơn cho `plain_is_one_field`).
 > [CẦN KIỂM] Quan niệm `plain_is_one_field` (mục Misconceptions ở `_topic.md`).
 
@@ -562,13 +560,26 @@ image.alt.vi: Chiếc xuồng nhỏ trên kênh rợp dừa nước
 - **Ảnh mới (ba):** `explore_plain` (đồng bằng nhìn từ trên cao, **thấy cụm làng giữa ruộng**, không núi đồi, không ruộng bậc thang, không bờ biển), `explore_village` (làng quê giữa ruộng), `mekong_delta_card` (kênh rạch có xuồng; **cần ảnh đúng nơi**). `explore_plain` là **hình gốc của cả chủ đề** (bài 4 w1; bài 6 q4, w3): giữ đúng key và `alt`.
 - **Không ruộng bậc thang** ở bất kỳ ảnh nào (SK-058 khuyến nghị 8); ảnh đồi chè `tray_hill` dùng lại không được trông như ruộng bậc thang.
 - **Dùng lại trong chủ đề (bài 1):** `explore_water` (ô Near rivers, kệ, q2), `tray_mountain`, `tray_hill`, `tray_sea`.
-- **Dùng lại chủ đề khác:** `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha` `w1` (hàng rào tre); Discoverer `khung-long/trai-dat-rat-lau-ve-truoc` `q2_rice` (ruộng lúa, ô Rice fields, kệ, w2, q3, từ `rice_field`; *Thời tiết và các mùa* bài 4 đã chép mục ảnh này thành `explore_fields`; trỏ thẳng mục gốc theo tester n5); `sinh-vat-song-o-dau/noi-song-cua-cay` `tray_rice` (kệ).
-- **Màu:** Học (thứ tự ô từ 19/11): Plain `vang_hoe`, Near rivers `cham`, Villages and towns `nau_dat`, Rice fields `gi_dong`. Chơi: Ruộng lúa `gi_dong`, Làng xóm `nau_dat`, Sông `cham`, Không ở đồng bằng `do_son`.
+- **Dùng lại chủ đề khác:** `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha` `w1` (hàng rào tre); Discoverer `khung-long/trai-dat-rat-lau-ve-truoc` `q2_rice` (ruộng lúa, ô Rice fields, kệ, w2, q3, từ `rice_field`; *Thời tiết và các mùa* bài 4 đã chép mục ảnh này thành `explore_fields`; trỏ thẳng mục gốc theo tester n5); `sinh-vat-song-o-dau/noi-song-cua-cay` `tray_rice` (kệ). *(SK-071 bước 2: `tray_rice` không còn dùng ở bài này; thêm `noi-song-tren-trai-dat/dong-co-xavan` `explore_savanna` và bài 2 `explore_cool` cho hai giỏ.)*
+- **Ảnh giỏ (SK-071 bước 2, 29/11), không ảnh mới:** giỏ "On a plain" `explore_savanna` (đồng cỏ phẳng; crop sao cho đồi xa không nổi); giỏ "Up high" `explore_cool` (bài `nui-song-va-bien/nui-va-doi`, biển mây dưới đỉnh núi). Thẻ cùng giỏ: ruộng lúa, làng quê, dòng sông (giỏ đồng bằng); ngọn núi, quả đồi cỏ (giỏ trên cao).
+- **Số chỗ dùng mỗi ảnh trong bài** (luật 7 tối đa ba chỗ), các ảnh của màn giỏ; chốt sau `images check`:
+
+  | Ảnh (gốc) | Chỗ dùng trong bài | Số chỗ |
+  | --- | --- | --- |
+  | `dong-co-xavan/explore_savanna` đồng cỏ | giỏ "On a plain" | 1 |
+  | `nui-va-doi/explore_cool` biển mây | giỏ "Up high" | 1 |
+  | `q2_rice` ruộng lúa | ô Rice fields, thẻ, w2, q3, từ `rice_field` | 5 (từ trước, không do giỏ; SK-077) |
+  | `explore_village` làng | ô Học, thẻ, từ `village` | 3 |
+  | `song-va-ho/explore_river` sông | thẻ | 1 |
+  | `tray_mountain` đỉnh núi | w1, thẻ, q1, q4 | 4 (từ trước; SK-077) |
+  | `nui-va-doi/tray_grass_hills` đồi cỏ | thẻ | 1 |
+- **Màu:** Học (thứ tự ô từ 19/11): Plain `vang_hoe`, Near rivers `cham`, Villages and towns `nau_dat`, Rice fields `gi_dong`. Giỏ: Trên đồng bằng `gi_dong`, Trên cao `nau_dat`. (Khay cũ: Ruộng lúa `gi_dong`, Làng xóm `nau_dat`, Sông `cham`, Không ở đồng bằng `do_son`.)
 
 ## Ghi chú cho dev
 
-- **Block và format:** Học `explore_groups` bốn nhóm + `word_list` (plain, rice_field). Chơi `build_tray` ba chỗ, ba nhóm `required`, một nhóm `limit`, sáu món. Khởi động `single_choice` (w1, hai lựa chọn), `true_false` (w2 Sai). Quiz `single_choice` (q1 ba lựa chọn, q4 hai lựa chọn), `true_false` (q2 Đúng, q3 Đúng, q5 Sai, q6 Sai). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`plain_is_one_field`). Không có `labels` ở câu `true_false`.
-- **Màn Chơi, ví dụ để kiểm (SK-072, `fill_no_limit`):** Ruộng lúa, Làng quê, Dòng sông → `balanced`; Ruộng lúa, Lúa non, Dòng sông → `balanced`; Làng quê, Dòng sông (hai món) → `start`; đưa Ngọn núi hay Quả đồi vào → món bị từ chối, trượt về kệ, app đọc `has_limited`, khay không đổi.
+- **Block và format:** Học `explore_groups` bốn nhóm + `word_list` (plain, rice_field). Chơi `sort_into_groups` (SK-071 bước 2): hai giỏ (`tray_on_plain`, `tray_highland`, theo thứ tự mở), năm thẻ, không món bẫy. Khởi động `single_choice` (w1, hai lựa chọn), `true_false` (w2 Sai). Quiz `single_choice` (q1 ba lựa chọn, q4 hai lựa chọn), `true_false` (q2 Đúng, q3 Đúng, q5 Sai, q6 Sai). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`plain_is_one_field`). Không có `labels` ở câu `true_false`.
+- **Màn Chơi, ví dụ để kiểm (`sort_into_groups`, từng giỏ một):** mở màn → `start`, giỏ "On a plain" mở; chạm Ngọn núi → thẻ về kệ, đọc `feedback` ("Look at its steep, rocky sides."); chạm Ruộng lúa, Làng quê, Dòng sông → giỏ đóng, giỏ "Up high" mở; chạm Ngọn núi, Quả đồi → `done` và mũi tên sang Quiz.
+- **Khoá giỏ `tray_highland`** là khoá nhóm bẫy cũ (nhãn mới "Up high"); `tray_on_plain` là khoá mới.
 - **Khởi động:** w1 → `nui-song-va-bien/nui-va-doi` (id có sẵn); w2 → `thoi-tiet-va-cac-mua/mua-mua-va-mua-kho` (đã có id).
 - **Thẻ thưởng:** `mekong_delta_card` (dự phòng `canal_card`), bộ `landforms`.
 - **Từ EN có thể ngoài Starters/Movers:** plain, plains, steeper, slopes, egrets, golden, villages, towns, banyan, canal, Mekong Delta, Hanoi. Nghe thử giọng EN đọc "Mekong Delta", "Hanoi", "egrets"; giọng VI đọc "tít tắp", "Cửu Long".

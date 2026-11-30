@@ -75,16 +75,17 @@
       "license_url": "https://creativecommons.org/licenses/by/2.5",
       "note": "SK-068 (designer 24/11). Benh LIEU SONG (CC BY 2.5), hẻm Verdon, Pháp (không có ảnh hẻm Tu Sản giấy phép hợp lệ). Câu tả ảnh thật: \"A narrow, deep gorge with a river far below\" · \"Hẻm núi hẹp, sâu, dòng sông tít dưới đáy\"."
     },
-    "tray.tray_volcano": {
-      "same_as": "explore_erupt",
-      "lesson": "be-mat-trai-dat/nui-lua"
+    "tray.tray_falls": {
+      "same_as": "tray.tray_waterfall",
+      "lesson": "nuoc-doi-dang/suong-may-va-giot-nuoc",
+      "note": "Designer 29/11 chiều (SK-079 lô 2): giỏ \"Thác nước\" đổi từ hình giấy cắt lát cắt thác (explore_steps) sang ảnh chụp một thác nước trong rừng (Waterfall Forest, crop vuông có sẵn), để giỏ cùng kiểu ảnh chụp với bốn thẻ; khác ảnh thẻ tray_forest_falls (thác Whirinaki) và tray_iguazu. Cần content-editor sửa image.brief và alt của #### group tray_falls theo ảnh mới."
+    },
+    "tray.tray_canyon": {
+      "same_as": "reward.canyon_card",
+      "note": "SK-079 (content-editor 29/11, nháp; designer xem lại khung giỏ): ảnh giỏ 'Hẻm núi', cùng ảnh thẻ thưởng (Goosenecks sông San Juan)."
     },
     "tray.tray_iguazu": {
       "same_as": "learn.explore.explore_waterfall"
-    },
-    "tray.tray_dunes": {
-      "same_as": "tray_sand",
-      "lesson": "nuoc-doi-dang/the-ran-long-va-khi"
     },
     "tray.tray_grand": {
       "same_as": "learn.explore.explore_canyon"
@@ -271,6 +272,54 @@
       "license": "CC BY 2.0",
       "license_url": "https://creativecommons.org/licenses/by/2.0",
       "note": "SK-068 (designer 24/11). James St. John (CC BY 2.0), Goosenecks sông San Juan, Utah. Câu tả ảnh thật: \"A river looping deep inside a canyon with layered rock walls\" · \"Dòng sông uốn vòng sâu trong hẻm núi có vách đá nhiều lớp\"."
+    },
+    "w1.w1_river": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Alatna.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/98/Alatna.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Alatna",
+      "author": "Steve Hillebrand, U.S. Fish and Wildlife Service",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Alatna.jpg",
+      "crop": {
+        "left": 0,
+        "top": 0.3,
+        "width": 1,
+        "height": 0.6
+      },
+      "note": "Designer 29/11 chiều (SK-080 Khởi động mới): lựa chọn 3 thẻ Discoverer, crop 5:2 (khúc sông uốn qua rừng) từ ảnh của song-ho-va-vong-tuan-hoan-nuoc/song-bat-dau-tu-dau learn.explore.explore_join; ghi đủ nguồn vì same_as không mang crop riêng."
+    },
+    "w1.w1_glacier": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Glacier_Bay_National_Park_Aerial_Survey_La_Perouse_Glacier-Alaska.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Glacier_Bay_National_Park_Aerial_Survey_La_Perouse_Glacier-Alaska.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Glacier Bay National Park Aerial Survey La Perouse Glacier-Alaska",
+      "author": "Forest Service Alaska Region, USDA",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0,
+        "top": 0.2,
+        "width": 1,
+        "height": 0.5333
+      },
+      "note": "Designer 29/11 chiều (SK-080 Khởi động mới): lựa chọn 3 thẻ Discoverer, crop 5:2 (núi tuyết và lưỡi băng) từ ảnh của nuoc-doi-dang/bang-o-hai-cuc-va-tren-nui-cao learn.explore.explore_glacier; ghi đủ nguồn vì same_as không mang crop riêng."
+    },
+    "w1.w1_dunes": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sand_Avalanche_and_Ripples_(39428290505).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Sand_Avalanche_and_Ripples_%2839428290505%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Sand Avalanche and Ripples (39428290505)",
+      "author": "Great Sand Dunes National Park and Preserve",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Sand_Avalanche_and_Ripples_(39428290505).jpg",
+      "crop": {
+        "left": 0,
+        "top": 0.275,
+        "width": 1,
+        "height": 0.3
+      },
+      "note": "Designer 29/11 chiều (SK-080 Khởi động mới): lựa chọn 3 thẻ Discoverer, crop 5:2 (vệt cát khô chảy trên sườn đồi cát) từ ảnh của nuoc-doi-dang/the-ran-long-va-khi tray.tray_sand; ghi đủ nguồn vì same_as không mang crop riêng."
     }
   }
 }

@@ -8,6 +8,7 @@ est_minutes: 6
 sensitive: false
 archived: false
 ai_draft: true
+thinking_tool: cluster
 ---
 
 ## Tiêu đề
@@ -20,7 +21,7 @@ en: I can name some parts inside my body.
 vi: Em gọi tên được vài bộ phận bên trong cơ thể.
 > Trạng thái: **nháp do AI soạn (content-editor), chưa duyệt.** Ngày 17/11/2026. Ticket SK-049. Mọi dòng `id:` để trống; chạy `ids` sau bài 2, trước bài 4.
 > Sườn: lesson 3 `body-parts-on-the-inside` (`docs/oak/human-body-parts.md`). Không dùng chữ "organs" · "cơ quan" ở bất cứ đâu; dạ dày "chứa và trộn đều" thay "nghiền nhỏ"; mẹo "nhìn vào bên trong" thành hình vẽ cơ thể như trong suốt. Thêm ô tổng "Inside you" (năm ô).
-> Sửa `body_parts_only_outside` ở ý chính một, ô Inside you, phần Chơi (món bẫy là bộ phận bên ngoài) và câu q6 (gắn key).
+> Sửa `body_parts_only_outside` ở ý chính một, ô Inside you, phần Chơi (giỏ "Outside" và "Inside"; bộ phận bên trong bị từ chối ở giỏ "Outside", SK-071 bước 2) và câu q6 (gắn key).
 > Mỗi bộ phận chỉ "tên và một việc". Phổi chỉ "giúp em thở". Bộ não chỉ "giúp em suy nghĩ" (ví dụ thêm "ghi nhớ"). Không dây thần kinh, không "não điều khiển", không đường đi của không khí, không ruột (ranh giới với *Não bộ và giác quan*, *Hô hấp*, *Tiêu hoá*).
 
 ## Ý chính
@@ -101,7 +102,7 @@ feedback_false.vi: Quần áo cũ của em dần chật đi.
 
 > Năm ô: ô tổng "Inside you" (ý chính một, sửa `body_parts_only_outside`) rồi bốn bộ phận, mỗi ô một tên và một việc (ý chính hai, ba). Phiên chính chốt 17/11: bài này được năm ô.
 > Ô Heart không nói "ngực" (để câu q5 là DOK 2); bé thấy chỗ của tim ở hình ô Inside you và hình ô Heart, và nghe "lồng ngực" ở ô Lungs.
-> SK-070 lô 2 (26/11, nháp AI): mỗi ô có thêm `fact`; ô có `fact` thì app không đọc `examples`. Hệ quả: "dạ dày nằm trong bụng" (ví dụ hai ô Stomach; câu q2, DOK 1) nay ở `fact` ô Stomach; "hộp sọ cứng che bộ não" (ví dụ hai ô Brain; gợi ý câu w1 bài 4) nay ở `fact` ô Brain; "bụng sôi" (ví dụ hai ô Inside you; gợi ý câu q6) nay ở `fact` ô Inside you. "Two lungs in your chest" (ví dụ một ô Lungs; câu q5, DOK 2) không chuyển: bé dựa vào hình ô Inside you (tim giữa hai lá phổi trong lồng ngực) và nhóm "In your chest" của kệ Chơi (app không đọc câu ví dụ từ vựng, nên câu "Your lungs are inside your chest." không là căn cứ; tester lô 2 Nên sửa 1); `fact` ô Lungs không nói tim, không nói ngực, để câu q5 vẫn phải suy. "Food goes down from your mouth" (ví dụ một ô Stomach; câu q4, DOK 2) không chuyển: bé biết mình ăn bằng miệng, câu thành suy luận thật. "Feel it beat with your hand" (ô Heart; gợi ý w2 bài 6) không chuyển: việc bé tự làm được. Bảng hệ quả ở SK-070 mục "Content-editor lô 2".
+> SK-070 lô 2 (26/11, nháp AI): mỗi ô có thêm `fact`; ô có `fact` thì app không đọc `examples`. Hệ quả: "dạ dày nằm trong bụng" (ví dụ hai ô Stomach; câu q2, DOK 1) nay ở `fact` ô Stomach; "hộp sọ cứng che bộ não" (ví dụ hai ô Brain; gợi ý câu w1 bài 4) nay ở `fact` ô Brain; "bụng sôi" (ví dụ hai ô Inside you; gợi ý câu q6) nay ở `fact` ô Inside you. "Two lungs in your chest" (ví dụ một ô Lungs; câu q5, DOK 2) không chuyển: bé dựa vào hình ô Inside you (tim giữa hai lá phổi trong lồng ngực) và nhóm "In your chest" của kệ Chơi (nhóm này bỏ từ SK-071 bước 2; giỏ "Inside" dùng lại hình ô Inside you) (app không đọc câu ví dụ từ vựng, nên câu "Your lungs are inside your chest." không là căn cứ; tester lô 2 Nên sửa 1); `fact` ô Lungs không nói tim, không nói ngực, để câu q5 vẫn phải suy. "Food goes down from your mouth" (ví dụ một ô Stomach; câu q4, DOK 2) không chuyển: bé biết mình ăn bằng miệng, câu thành suy luận thật. "Feel it beat with your hand" (ô Heart; gợi ý w2 bài 6) không chuyển: việc bé tự làm được. Bảng hệ quả ở SK-070 mục "Content-editor lô 2".
 
 ### explore
 id: 1e0919d4-5310-45a8-92d6-91dba5d14114
@@ -232,57 +233,50 @@ term_keys: heart, lungs, stomach
 
 ## Chơi
 
-> Bé tìm ba bộ phận bên trong; kệ có bộ phận trong đầu (bộ não), trong lồng ngực (tim, phổi), trong bụng (dạ dày). Đạt khi khay có đủ ba bộ phận bên trong, không cần mỗi chỗ một món (`fill_no_limit`, SK-072); bộ phận bên ngoài bị từ chối, không lên khay.
-> Món bẫy là bộ phận bên ngoài, cùng chỗ với nhóm bắt buộc (tai, mũi ở đầu như bộ não; bàn tay): bé phải nghĩ trong hay ngoài (sửa `body_parts_only_outside`). Bảy món, cả kệ hình vẽ cùng nét, nền kem.
+> Xếp vào giỏ (`sort_into_groups`, SK-071 bước 2, 29/11, nháp AI; chế độ từng giỏ một): hai giỏ, "Outside" · "Bên ngoài" (tai, mũi, bàn tay) và "Inside" · "Bên trong" (bộ não, trái tim, dạ dày). Sáu thẻ, ba và ba. Thẻ sai không vào giỏ; xếp hết sáu thẻ là xong.
+> **Lệch luật "mỗi nhóm `required` một giỏ" (PM chốt qua đêm, Duy xem lại):** ý chính một và misconception `body_parts_only_outside` nằm ở ranh giới trong hay ngoài, tức nhóm `limit` cũ "On the outside", nên nhóm đó **thành giỏ thật**; ba nhóm "In your head / In your chest / In your tummy" gộp thành giỏ "Inside". Mỗi chỗ vẫn có một thẻ bên trong (bộ não ở đầu, tim ở ngực, dạ dày ở bụng), và tai, mũi ở đầu như bộ não: bé phải nghĩ trong hay ngoài, không xếp theo chỗ. Mọi thẻ có giỏ, không có món bẫy.
+> Ảnh giỏ "Outside" là con mắt (`w1_eye` của *Não bộ và giác quan* bài một): bộ phận bên ngoài, khác mọi thẻ, bài này chưa dùng. Ảnh giỏ "Inside" là hình bạn nhỏ như trong suốt của ô Inside you (`explore_inside`). Ngoại lệ chủ đề cơ thể người (TEMPLATE mục "Hình" luật 9): hình giỏ "Inside" vẽ cả cơ thể, có bộ não, tim, dạ dày nhỏ ở đúng chỗ; thẻ là từng bộ phận vẽ riêng, to. Chỗ bé cần nghĩ là tai, mũi (ở đầu, cạnh bộ não) và dạ dày (sau cái bụng nhìn thấy được).
+> Thẻ phổi bỏ, để mỗi chỗ một thẻ bên trong và hai giỏ chia đều.
+> Thứ tự giỏ: "Outside" trước (bộ phận em nhìn thấy trên người mình, dễ nhất); bộ não, tim, dạ dày bị từ chối ở giỏ này, nghe câu gợi ý (đúng chỗ sửa misconception). "Inside" là giỏ cuối.
 
 ### tray
 id: 9bfc8972-683b-42cb-a190-ad1ae0fb896c
-type: build_tray
+type: sort_into_groups
 version: 1
-prompt.en: Find three parts inside your body
-prompt.vi: Tìm ba bộ phận ở bên trong cơ thể em
-capacity: 3
-success_when: fill_no_limit
-messages.start.en: Pick three parts hidden inside you.
-messages.start.vi: Em chọn ba bộ phận nằm bên trong cơ thể nhé.
-messages.balanced.en: Great! They are all hidden inside you.
-messages.balanced.vi: Tuyệt! Cả ba đều nằm bên trong cơ thể em.
-messages.has_limited.en: You can see that one outside.
-messages.has_limited.vi: Bộ phận này ở bên ngoài, em nhìn thấy được.
-> Lời nhắn `has_limited` đúng với cả ba món bẫy (tai, mũi, bàn tay đều ở bên ngoài, nhìn thấy được).
-> SK-072: bỏ `messages.full`, `messages.missing.*`. `start` cũ "Find one in your head, chest and tummy." nêu ba nhóm, đã đổi. `prompt`, `balanced` đúng với mọi khay ba bộ phận bên trong nên giữ. Ý chính (trong hay ngoài, sửa `body_parts_only_outside`) nằm ở món bẫy nên còn nguyên.
-
-#### group tray_head
-label.en: In your head
-label.vi: Trong đầu
-color: gi_dong
-role: required
-
-#### group tray_chest
-label.en: In your chest
-label.vi: Trong lồng ngực
-color: cham
-role: required
-
-#### group tray_tummy
-label.en: In your tummy
-label.vi: Trong bụng
-color: vang_hoe
-role: required
+prompt.en: Sort the body parts into baskets.
+prompt.vi: Em xếp các bộ phận cơ thể vào giỏ nhé.
+messages.start.en: Can you see this part on you?
+messages.start.vi: Em có nhìn thấy bộ phận này trên người mình không?
+messages.done.en: Great! Some parts are hidden inside you.
+messages.done.vi: Tuyệt! Có những bộ phận nằm khuất bên trong em.
+> `prompt` sáu từ, `start` bảy từ, `done` bảy từ EN. `done` nói lại ý chính một (giữ ý `balanced` cũ). Lời `has_limited` cũ bỏ (khay SK-072).
 
 #### group tray_outside
-label.en: On the outside
-label.vi: Ở bên ngoài
-color: do_son
-role: limit
+label.en: Outside
+label.vi: Bên ngoài
+color: vang_hoe
+image.brief: Dùng lại hình `w1_eye` ở bài `nao-bo-va-giac-quan/nao-dieu-khien-co-the`.
+image.alt.en: An eye
+image.alt.vi: Một con mắt
+
+#### group tray_inside
+label.en: Inside
+label.vi: Bên trong
+color: nau_dat
+image.brief: Dùng lại hình `explore_inside`.
+image.alt.en: A body drawing with parts inside
+image.alt.vi: Hình vẽ cơ thể, thấy các bộ phận bên trong
+> Hai tên giỏ cùng dạng, một từ. Khoá `tray_outside` giữ từ nhóm cũ.
 
 #### item tray_brain
 label.en: Brain
 label.vi: Bộ não
-group: tray_head
+group: tray_inside
 image.brief: Dùng lại hình `q2_brain` ở bài `nao-bo-va-giac-quan/nao-dieu-khien-co-the`.
 image.alt.en: A brain
 image.alt.vi: Bộ não
+feedback.en: Can you see it in a mirror?
+feedback.vi: Em soi gương, có thấy nó không?
 
 #### item tray_ear
 label.en: Ear
@@ -291,15 +285,19 @@ group: tray_outside
 image.brief: Dùng lại hình `w1_ear` ở bài `nao-bo-va-giac-quan/nao-dieu-khien-co-the`.
 image.alt.en: An ear
 image.alt.vi: Một cái tai
+feedback.en: Touch it. Is it on your head?
+feedback.vi: Em sờ thử. Nó nằm trên đầu em chứ?
 
 #### item tray_heart
 label.en: Heart
 label.vi: Trái tim
-group: tray_chest
+group: tray_inside
 image.brief: Dùng lại hình `tray_heart` ở bài `ho-hap/duong-di-cua-khong-khi`.
 image.alt.en: A heart
 image.alt.vi: Trái tim
-> Key món trùng key hình gốc của *Hô hấp*; `brief` ghi đủ "ở bài" để trỏ đúng hình gốc.
+feedback.en: Can you see it, or only feel it?
+feedback.vi: Em nhìn thấy nó, hay chỉ cảm thấy nó đập?
+> Key thẻ trùng key hình gốc của *Hô hấp*; `brief` ghi đủ "ở bài" để trỏ đúng hình gốc.
 
 #### item tray_nose
 label.en: Nose
@@ -308,14 +306,18 @@ group: tray_outside
 image.brief: Dùng lại hình `tray_nose` ở bài `ho-hap/duong-di-cua-khong-khi`.
 image.alt.en: A nose
 image.alt.vi: Cái mũi
+feedback.en: Look in a mirror. Can you see it?
+feedback.vi: Em soi gương xem. Em thấy nó chứ?
 
 #### item tray_stomach
 label.en: Stomach
 label.vi: Dạ dày
-group: tray_tummy
+group: tray_inside
 image.brief: Dùng lại hình `tray_stomach` ở bài `ho-hap/duong-di-cua-khong-khi`.
 image.alt.en: A stomach
 image.alt.vi: Dạ dày
+feedback.en: Look at your tummy. Can you see it?
+feedback.vi: Em nhìn bụng mình. Em có thấy nó không?
 
 #### item tray_hand
 label.en: Hand
@@ -324,18 +326,14 @@ group: tray_outside
 image.brief: Dùng lại hình `q5_hand` ở bài `nao-bo-va-giac-quan/day-than-kinh-truyen-tin`.
 image.alt.en: A hand
 image.alt.vi: Một bàn tay
-
-#### item tray_lungs
-label.en: Lungs
-label.vi: Phổi
-group: tray_chest
-image.brief: Dùng lại hình `tray_lungs` ở bài `ho-hap/duong-di-cua-khong-khi`.
-image.alt.en: Two lungs
-image.alt.vi: Hai lá phổi
+feedback.en: Look down. Can you see it now?
+feedback.vi: Em nhìn xuống. Em thấy nó ngay chứ?
+> `feedback` sáu tới bảy từ EN, bảo bé thử nhìn, soi gương, sờ trên chính người mình, không chứa chữ của tên giỏ đúng ở EN lẫn VI ("outside", "inside"; "ngoài", "trong"). Ba thẻ giỏ cuối (bộ não, tim, dạ dày) là ba thẻ bé có thể chạm sai khi giỏ "Outside" mở: câu gợi ý hỏi bé có nhìn thấy nó không. Ba thẻ giỏ đầu không bao giờ sai ở chế độ từng giỏ một.
+> Bỏ thẻ `tray_lungs` (dùng lại `tray_lungs` của *Hô hấp*; câu w1 bài bốn trỏ thẳng bài gốc *Hô hấp*, không trỏ bài này). Đã grep cả `content/`.
 
 ## Quiz
 
-> Sáu câu, dễ tới khó. DOK từ q1 tới q6: 1, 1, 1, 2, 2, 2. Ba format: `single_choice` (q1, q3, q5; ba lựa chọn), `true_false` (q2 Đúng, q6 Sai), `order_sequence` (q4, ba thẻ).
+> Sáu câu, dễ tới khó. DOK từ q1 tới q6: 1, 1, 1, 2, 2, 2. Ba format: `single_choice` (q1, q5; ba lựa chọn), `true_false` (q2 Đúng, q3 Sai, q6 Sai), `order_sequence` (q4, ba thẻ). *(q3 đổi SC → TF 29/11 tối, SK-081.)*
 > Hình câu `single_choice` và `order_sequence` là hàng rào tre trung tính. Mọi lựa chọn và thẻ của một câu là hình vẽ cùng nét. Thứ tự `#### option` theo bảng Vị trí đáp án ở `_topic.md`.
 
 ### q1
@@ -407,49 +405,24 @@ feedback_false.vi: Ăn no xong, em thấy bụng căng tròn.
 
 ### q3
 id: 3d5548e2-2e9a-4b3e-9eb7-4beced466806
-format: single_choice
+format: true_false
 version: 1
 dok: 1
-prompt.en: Which part do you breathe with?
-prompt.vi: Em thở bằng bộ phận nào?
-image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
-image.alt.en: A bamboo fence in a garden
-image.alt.vi: Hàng rào tre trước khu vườn
-hint.en: Think about blowing up a balloon.
-hint.vi: Em nghĩ tới lúc thổi bóng bay nhé.
-explanation_correct.en: Yes! Your lungs are inside your chest.
-explanation_correct.vi: Đúng rồi! Phổi nằm trong lồng ngực em.
-explanation_wrong.en: The answer is the lungs. They help you breathe.
-explanation_wrong.vi: Đáp án là phổi. Phổi giúp em thở.
-> DOK 1: nhớ lại câu chính ô Lungs.
-
-#### option q3_heart
-correct: false
-feedback.en: Your heart pumps blood around your body.
-feedback.vi: Tim bơm máu đi khắp cơ thể em.
-label.en: heart
-label.vi: trái tim
+prompt.en: You breathe with your heart.
+prompt.vi: Em thở bằng trái tim.
 image.brief: Dùng lại hình `tray_heart` ở bài `ho-hap/duong-di-cua-khong-khi`.
 image.alt.en: A heart
 image.alt.vi: Trái tim
-
-#### option q3_lungs
-correct: true
-label.en: lungs
-label.vi: phổi
-image.brief: Dùng lại hình `tray_lungs` ở bài `ho-hap/duong-di-cua-khong-khi`.
-image.alt.en: Two lungs
-image.alt.vi: Hai lá phổi
-
-#### option q3_brain
-correct: false
-feedback.en: Your brain helps you think and remember.
-feedback.vi: Bộ não giúp em suy nghĩ và ghi nhớ.
-label.en: brain
-label.vi: bộ não
-image.brief: Dùng lại hình `q2_brain` ở bài `nao-bo-va-giac-quan/nao-dieu-khien-co-the`.
-image.alt.en: A brain
-image.alt.vi: Bộ não
+answer: false
+hint.en: Think about blowing up a balloon.
+hint.vi: Em nghĩ tới lúc thổi bóng bay nhé.
+explanation_correct.en: You breathe with your lungs. Your heart pumps blood.
+explanation_correct.vi: Em thở bằng phổi. Tim bơm máu.
+explanation_wrong.en: This is false. Your lungs help you breathe.
+explanation_wrong.vi: Câu này sai. Phổi giúp em thở.
+feedback_true.en: Your heart pumps blood around your body.
+feedback_true.vi: Tim bơm máu đi khắp cơ thể em.
+> SK-081 (29/11 tối, nháp AI): đổi `single_choice` (tim, phổi, não) → `true_false`, cùng ý, cùng vai (Hiểu, DOK 1: nhớ lại câu chính ô Lungs), để dãy sáu format khác bài 2 (trước cả hai bài là SC · TF · SC · OS · SC · TF). Câu khẳng định, đáp án Sai (q2 Đúng, q6 Sai). Hình tim vẽ riêng; `feedback_true` giữ chữ `feedback` cũ của lựa chọn tim. Bỏ ba lựa chọn (ảnh "Dùng lại hình", không bài nào trỏ khoá của câu này). Đáp án Sai: giải thích khi đúng không mở đầu bằng "Yes!". Chữ mới **cần clip**: `prompt`, `explanation_correct`, `explanation_wrong` (EN, VI).
 
 ### q4
 id: 559b2577-ff0b-4ae3-a1cc-e9863468d1fa
@@ -508,7 +481,7 @@ explanation_correct.en: Yes! Your heart sits between your lungs.
 explanation_correct.vi: Đúng rồi! Tim nằm giữa hai lá phổi.
 explanation_wrong.en: The answer is the chest. Your heart is there.
 explanation_wrong.vi: Đáp án là ngực. Tim nằm trong lồng ngực.
-> DOK 2: ô Heart không nói "ngực"; bé suy ra từ hình ô Inside you (tim giữa hai lá phổi), ví dụ ô Lungs ("two lungs in your chest"; từ SK-070 lô 2 không còn được đọc; app không đọc câu ví dụ từ vựng, bé dựa vào hình và nhóm Chơi) và nhóm "In your chest" của kệ Chơi. Gợi ý trỏ tới hình vẽ ô Inside you (bằng chứng), không chứa chữ "ngực" và không trỏ tới ví dụ "two lungs in your chest" (tester 17/11 mục N4).
+> DOK 2: ô Heart không nói "ngực"; bé suy ra từ hình ô Inside you (tim giữa hai lá phổi), ví dụ ô Lungs ("two lungs in your chest"; từ SK-070 lô 2 không còn được đọc; app không đọc câu ví dụ từ vựng, bé dựa vào hình và nhóm Chơi) và nhóm "In your chest" của kệ Chơi (từ SK-071 bước 2 không còn nhóm này: giỏ "Inside" dùng lại hình ô Inside you, bé thấy tim giữa hai lá phổi thêm một lần; câu vẫn là DOK 2 vì không chỗ nào nói chữ "ngực" với tim). Gợi ý trỏ tới hình vẽ ô Inside you (bằng chứng), không chứa chữ "ngực" và không trỏ tới ví dụ "two lungs in your chest" (tester 17/11 mục N4).
 > Ba lựa chọn là cùng khuôn người nhìn nghiêng, tô ba vùng khác nhau (đầu, bụng, ngực): khác nhau rõ bằng mắt. `alt` của đáp án không có chữ "heart".
 > [CẦN KIỂM] Tim nằm trong lồng ngực, ở giữa hơi lệch trái, giữa hai lá phổi; đặt bàn tay lên ngực thì cảm thấy tim đập.
 
@@ -560,7 +533,7 @@ explanation_wrong.en: This is false. Some parts are inside you.
 explanation_wrong.vi: Câu này sai. Có những bộ phận nằm bên trong em.
 feedback_true.en: Your brain is hidden inside your skull.
 feedback_true.vi: Bộ não nằm khuất trong hộp sọ.
-> Câu misconception (`body_parts_only_outside`), bằng hình, DOK 2: bé còn nghĩ "bộ phận nào cũng nhìn thấy được" sẽ chạm gật đầu. Câu chỉ kiểm một việc: có bộ phận nằm bên trong không. Gợi ý trỏ tới bằng chứng cảm nhận được (bụng sôi khi đói), không trỏ tới ô Inside you.
+> Câu misconception (`body_parts_only_outside`), bằng hình, DOK 2: bé còn nghĩ "bộ phận nào cũng nhìn thấy được" sẽ chạm ngón cái lên. Câu chỉ kiểm một việc: có bộ phận nằm bên trong không. Gợi ý trỏ tới bằng chứng cảm nhận được (bụng sôi khi đói), không trỏ tới ô Inside you.
 > Hình là khuôn người nhìn nghiêng không tô, không thấy bộ phận bên trong: không đẩy bé về phía nào. `explanation_correct` đứng một mình được: "All your body parts are on the outside." → "Your heart and lungs are inside your body.".
 
 ## Từ vựng
@@ -645,14 +618,16 @@ image.alt.vi: Trái tim
 - **Hình dùng lại:** *Hô hấp*: `blood` (ô Heart), `explore_lungs` (ô Lungs, từ `lungs`), `tray_heart` (món Chơi, q3, từ `heart`, thẻ thưởng), `tray_lungs` (món Chơi, q1, q3), `tray_stomach` (món Chơi, q1, q2, q4), `tray_nose` (món Chơi), `tray_mouth` (q4). *Não bộ và giác quan*: `explore_head` (ô Brain), `q2_brain` (món Chơi, q1, q3, từ `brain`), `w1_ear` (món Chơi), `q5_hand` (món Chơi, w1), `q1_head`, `q1_tummy`, `q1_chest` (q5), `q1` (q6), `q5_banana` (q4). Bài 2 chủ đề này: `tray_knee` (w1). *Gọi tên và nhóm động vật*: `w1` hàng rào tre (hình câu w1, q1, q3, q4, q5), `explore_people` (w2).
 - **Khung:** hình vẽ của Discoverer (1024×768, nền kem) dùng ở thẻ ba lựa chọn 5:2, thẻ hai lựa chọn 17:10 (w1), thẻ từ 2:1: làm mục riêng đệm nền kem hai bên, không cắt mất bộ phận. Thẻ `order_sequence` và món Chơi vuông. Hình câu `true_false` (q2 dạ dày, q6 khuôn người) khung 4:3.
 - **Nếu lệch khung ô Học:** năm ô trộn ba hình dùng lại (thân người có tim và đường máu, sơ đồ thân trên tô phổi, đầu có bộ não nhìn nghiêng) với hai hình vẽ mới. Nếu designer thấy lệch, phương án thay là một bộ năm hình cùng khuôn `explore_inside` (bản gốc và bốn bản tô tim, phổi, dạ dày, não), thêm ba hình vẽ mới; báo phiên chính trước khi đổi.
-- **Màu:** Học: Inside you `nau_dat`, Heart `do_son`, Lungs `cham`, Stomach `vang_hoe`, Brain `gi_dong`. Chơi: Trong đầu `gi_dong`, Trong lồng ngực `cham`, Trong bụng `vang_hoe`, Ở bên ngoài `do_son`.
+- **Màu:** Học: Inside you `nau_dat`, Heart `do_son`, Lungs `cham`, Stomach `vang_hoe`, Brain `gi_dong`. Chơi (giỏ, SK-071): Bên ngoài `vang_hoe`, Bên trong `nau_dat` (như ô Inside you).
+- **Chơi từ SK-071 bước 2 (29/11, nháp AI):** hai giỏ. Giỏ "Outside" là hình vẽ con mắt `w1_eye` (*Não bộ và giác quan* bài một); thẻ tai, mũi, bàn tay. Giỏ "Inside" là hình vẽ `explore_inside` (ô Inside you); thẻ bộ não, trái tim, dạ dày. Thẻ phổi bỏ. Cả hai ảnh giỏ và sáu thẻ là hình vẽ cùng nét. Không cần ảnh mới. Mục chọn ảnh (designer): thêm `tray.tray_outside` (`same_as` `w1_eye` của `nao-bo-va-giac-quan/nao-dieu-khien-co-the`), `tray.tray_inside` (`same_as` `explore.explore_inside`), crop vuông đệm nền kem, thấy cả thân bạn nhỏ; bỏ `tray.tray_lungs` nếu không còn chỗ trỏ.
+- **Số chỗ dùng mỗi ảnh (luật 7, sau SK-071; chốt sau `images check`):** `explore_inside` (ô, giỏ, từ `inside`) ba; `w1_eye` (giỏ) một; `tray_lungs` (q1, q3) hai (trước ba); `w1_ear`, `tray_nose` (thẻ) một mỗi ảnh; `q5_hand` (thẻ, w1) hai. Có từ trước, không do giỏ (SK-077): `q2_brain` (thẻ, q1, q3, từ `brain`) bốn; `tray_heart` (thẻ, q3, từ `heart`, thẻ thưởng) bốn; `tray_stomach` (thẻ, q1, q2, q4) bốn.
 
 ## Ghi chú cho dev
 
-- **Block và format:** Học `explore_groups` năm nhóm + `word_list` (heart, lungs, stomach). Chơi `build_tray` ba chỗ, ba nhóm `required`, một nhóm `limit`, bảy món. Khởi động `single_choice` (w1, hai lựa chọn), `true_false` (w2 Đúng). Quiz `single_choice` (q1, q3, q5; ba lựa chọn), `true_false` (q2 Đúng, q6 Sai), `order_sequence` (q4, ba thẻ). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`body_parts_only_outside`). Không có `labels` ở câu `true_false`.
+- **Block và format:** Học `explore_groups` năm nhóm + `word_list` (heart, lungs, stomach). Chơi `sort_into_groups` (SK-071 bước 2, từng giỏ một): hai giỏ (`tray_outside`, `tray_inside`, theo thứ tự mở), sáu thẻ (ba, ba), không món bẫy. Khởi động `single_choice` (w1, hai lựa chọn), `true_false` (w2 Đúng). Quiz `single_choice` (q1, q3, q5; ba lựa chọn), `true_false` (q2 Đúng, q6 Sai), `order_sequence` (q4, ba thẻ). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`body_parts_only_outside`). Không có `labels` ở câu `true_false`.
 - **Thứ tự đúng `order_sequence` q4:** `q4_banana`, `q4_mouth`, `q4_stomach` (thẻ trong file: `q4_stomach`, `q4_banana`, `q4_mouth`).
 - **Vị trí đáp án:** app xáo lựa chọn (SK-047). Thứ tự trong file theo bảng ở `_topic.md`: w1 chỗ một (trên hai), q1 chỗ một, q3 chỗ hai, q5 chỗ ba.
-- **Màn Chơi, ví dụ để kiểm (`fill_no_limit`, SK-072):** Bộ não, Trái tim, Dạ dày → `balanced`; Trái tim, Phổi, Dạ dày → `balanced` (không cần đủ ba chỗ); Bộ não, Phổi → `start`; kéo Tai, Mũi hay Bàn tay vào khay → bị từ chối, đọc `has_limited`, khay không đổi.
+- **Màn Chơi, ví dụ để kiểm (`sort_into_groups`, từng giỏ một):** giỏ "Outside" mở trước. Chạm Bộ não → thẻ lắc, về kệ, đọc "Can you see it in a mirror?". Chạm Tai, Mũi, Bàn tay → vào giỏ, giỏ đóng, giỏ "Inside" mở. Chạm Bộ não, Trái tim, Dạ dày → `messages.done` "Great! Some parts are hidden inside you.", mũi tên sang Quiz.
 - **Khởi động:** w1 → `co-the-cua-em/bo-phan-ben-ngoai-co-the` (bài 2; cần chạy `ids` cho bài 2 trước, nếu không `validate` báo `md_ref_unknown` "chưa có id"), w2 → `sinh-vat-song-o-dau/vat-song-hay-khong-song` (đã có id).
 - **Năm ô Học** (phiên chính chốt 17/11); `est_minutes` vẫn 6 (Còn mở 3 ở `_topic.md`).
 - **Từ EN có thể ngoài Starters/Movers:** heart, lungs, stomach, brain, skull, blood, pumps, breathe, rumble, hidden, mixes, swallow, chest, tummy, jigsaw puzzle, balloon, fist, grown-ups. Nghe thử giọng EN "lungs", "stomach", "rumble"; giọng VI "lồng ngực", "ùng ục", "dạ dày".

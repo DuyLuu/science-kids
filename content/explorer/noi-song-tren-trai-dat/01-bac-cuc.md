@@ -8,6 +8,7 @@ est_minutes: 6
 sensitive: false
 archived: false
 ai_draft: true
+thinking_tool: cluster
 ---
 
 ## Tiêu đề
@@ -20,7 +21,7 @@ en: I can name animals of the Arctic.
 vi: Em kể được tên con vật sống ở Bắc Cực.
 > Trạng thái: **nháp do AI soạn (content-editor), chưa duyệt.** Ngày 16/11/2026. Ticket SK-048. Mọi dòng `id:` để trống; chạy `ids` sau `_topic.md`.
 > Sườn một phần: Oak Địa lý Year 2, unit 3 *Cold places*, lesson 5 `arctic-wildlife` (`docs/oak/geography-y2-cold-and-hot-places.md`). Dùng ý, viết lại; không chép câu quiz. Bỏ "ngủ đông", băng theo tháng, biến đổi khí hậu.
-> Bài mở chủ đề: nơi xa nhất, lạnh nhất. Sửa `polar_bears_eat_penguins` ở ý chính ba, `fact` ô Học "Polar bear" (từ SK-070, 25/11; trước là ví dụ ba, nay app không đọc `examples`), món bẫy chim cánh cụt ở phần Chơi và câu q6 (gắn key).
+> Bài mở chủ đề: nơi xa nhất, lạnh nhất. Sửa `polar_bears_eat_penguins` ở ý chính ba, `fact` ô Học "Polar bear" (từ SK-070, 25/11; trước là ví dụ ba, nay app không đọc `examples`), thẻ chim cánh cụt ở phần Chơi (giỏ "Not in the Arctic", SK-071 29/11; trước là món bẫy của khay) và câu q6 (gắn key).
 
 ## Ý chính
 1.en: The Arctic is icy and very cold.
@@ -211,120 +212,107 @@ term_keys: arctic, ice
 
 ## Chơi
 
-> Bé chọn ba con vật Bắc Cực, mỗi con giữ ấm một cách: lông dày (gấu trắng, cáo Bắc Cực, tuần lộc), lông vũ dày (cú tuyết), lớp mỡ dày (hải mã). Đạt khi khay có đủ ba con vật Bắc Cực (SK-072, `fill_no_limit`: không cần mỗi nhóm một con; ba con lông dày vẫn đạt). Con vật nơi khác không vào khay: nó trượt về kệ và app đọc `has_limited`.
-> SK-072 (25/11): bỏ luật "đủ nhóm" không làm mất ý chính (ý chính hai "Thick fur and fat keep animals warm" vẫn đúng với mọi bộ ba đạt; ý chính ba "gấu trắng và chim cánh cụt sống xa nhau" vẫn ở bẫy chim cánh cụt). Chỉ mất ý phụ "mỗi con giữ ấm một cách" (lông vũ của cú tuyết). Hàng chip nhóm không còn hiện ở Explorer; ba nhóm giữ để chia kệ và cho SK-071.
-> Món bẫy giống một nhóm nhưng sống nơi khác: chim cánh cụt có lông vũ dày, sau lưng là băng vụn và núi tuyết (đúng ý misconception: nơi lạnh nào cũng có chim cánh cụt); voọc có lông nhưng sống ở rừng ấm; cá sấu thân to nằm bên mép nước như hải mã. Bé phải nghĩ về nơi sống, không chọn theo nền tuyết hay theo dáng.
-> Cú tuyết cho bé thấy Bắc Cực có chim, chỉ là không có chim cánh cụt. Kệ tám món, toàn ảnh chụp.
+> Xếp vào giỏ (`sort_into_groups`, SK-071 bước 2, 29/11, nháp AI; chế độ từng giỏ một): hai giỏ "In the Arctic" · "Ở Bắc Cực" (gấu trắng, cú tuyết, tuần lộc) và "Other places" · "Nơi khác" (chim cánh cụt, voọc, cá sấu; tên đổi 29/11 chiều từ "Not in the Arctic"). Sáu thẻ, ba và ba. Thẻ sai không vào giỏ; xếp hết sáu thẻ là xong.
+> **Nhóm `limit` cũ thành giỏ thật** (lệch luật "mỗi nhóm `required` một giỏ"; PM chốt qua đêm, Duy xem lại): mục tiêu bài là "kể được tên con vật sống ở Bắc Cực", và ý chính ba (gấu trắng, chim cánh cụt sống xa nhau) nằm đúng ở ranh giới "ở Bắc Cực / không ở Bắc Cực". Ba nhóm `required` cũ (lông dày, lông vũ dày, lớp mỡ dày) không làm giỏ được: lông vũ chỉ có cú tuyết, lớp mỡ chỉ có hải mã, nên không có ảnh giỏ khác loài với thẻ. Ý chính hai (lông dày, lớp mỡ giữ ấm) vẫn ở câu q2, q4 và `feedback` thẻ cá sấu. Mọi thẻ đều có giỏ: không còn món bẫy (SK-071 Quyết định 2).
+> **Thứ tự giỏ:** "In the Arctic" mở trước: ảnh băng tuyết dễ thấy nhất, và là nơi bài hôm nay dạy. Lúc giỏ này mở, chạm chim cánh cụt thì thẻ về kệ và bé nghe `feedback` "Does a polar bear ever meet it?": chỗ sửa `polar_bears_eat_penguins` bằng tay. "Other places" là giỏ cuối: giỏ "phần còn lại" khó thấy nhất, mở sau cùng thì ba thẻ còn lại đều thuộc nó.
+> Bỏ thẻ cáo Bắc Cực và hải mã (hai ảnh ô Học, đã có ở câu q1, q2 và từ vựng; bỏ thì mỗi ảnh còn ba chỗ). Giữ tuần lộc và cú tuyết vì bài 2 dùng lại khoá ảnh `tray_reindeer`, `tray_owl`; giữ cá sấu vì bài 4 tới 7 dùng lại `tray_croc`. Cú tuyết cho bé thấy Bắc Cực có chim, chỉ là không có chim cánh cụt.
+> Ảnh giỏ không lấy ở ô Học: ảnh băng biển `explore_ice` đã ba chỗ (ô Học, q3, từ `arctic`); gấu trắng là thẻ; cáo, hải mã đã ba chỗ. "In the Arctic" dùng ảnh băng trôi ở Grin-len (vùng Bắc Cực) của từ `ice`, là ảnh cảnh, không có con vật (TEMPLATE: giỏ nói nơi sống thì dùng ảnh cảnh). "Not in the Arctic" dùng ảnh cá thòi lòi của câu q1: con vật nơi ấm, khác loài với mọi thẻ.
 
 ### tray
 id: bd2763a3-4117-451e-96da-cdb27bbfda01
-type: build_tray
+type: sort_into_groups
 version: 1
-prompt.en: Pick three Arctic animals
-prompt.vi: Chọn ba con vật sống ở Bắc Cực
-capacity: 3
-success_when: fill_no_limit
-messages.start.en: Pick three Arctic animals.
-messages.start.vi: Em chọn ba con vật sống ở Bắc Cực nhé.
-messages.balanced.en: Great! They all keep warm in the Arctic.
-messages.balanced.vi: Tuyệt! Cả ba con đều giữ ấm được ở Bắc Cực.
-messages.has_limited.en: That one does not live in the Arctic.
-messages.has_limited.vi: Con này không sống ở Bắc Cực.
-> Lời nhắn `has_limited` đúng với cả ba món bẫy (chim cánh cụt, voọc, cá sấu đều không sống ở Bắc Cực).
-> SK-072 (25/11): `success_when` đổi sang `fill_no_limit`; bỏ `messages.full` và ba `messages.missing.*`. `start` cũ "Find thick fur, feathers and fat." · "Em tìm con có lông dày, con có lông vũ dày và con có lớp mỡ dày nhé." nêu tên ba nhóm, đổi thành lời mời chọn ba con. `prompt`, `balanced` đúng cả khi ba con cùng nhóm lông dày. Sinh lại hai clip `start`.
+prompt.en: Put each animal in its basket.
+prompt.vi: Em xếp mỗi con vật vào đúng giỏ nhé.
+messages.start.en: Does it live in the icy Arctic?
+messages.start.vi: Con này có sống ở Bắc Cực băng giá không nhỉ?
+messages.done.en: Great! Polar bears and penguins live far apart.
+messages.done.vi: Tuyệt! Gấu trắng và chim cánh cụt sống ở hai nơi rất xa nhau.
+> `prompt` sáu từ, `start` sáu từ, `done` tám từ (đúng chữ ý chính ba, đúng với cả bộ thẻ). Lời `balanced`, `has_limited` của khay SK-072 bỏ. Sinh lại clip `prompt`, `start`, `done` EN và VI.
 
-#### group tray_fur
-label.en: Thick fur
-label.vi: Lông dày
-color: gi_dong
-role: required
-
-#### group tray_feathers
-label.en: Thick feathers
-label.vi: Lông vũ dày
+#### group tray_in_arctic
+label.en: In the Arctic
+label.vi: Ở Bắc Cực
 color: cham
-role: required
+image.brief: Dùng lại hình `explore_more_oceans` ở bài `be-mat-trai-dat/cac-chau-luc-va-dai-duong`. Từ khoá tìm ảnh (EN): iceberg ocean floating ice
+image.alt.en: Floating ice in a cold ocean
+image.alt.vi: Băng trôi trên đại dương lạnh
 
-#### group tray_fat
-label.en: Thick fat
-label.vi: Lớp mỡ dày
-color: vang_hoe
-role: required
-
-#### group tray_not
-label.en: Not an Arctic animal
-label.vi: Không sống ở Bắc Cực
-color: do_son
-role: limit
+#### group tray_not_arctic
+label.en: Other places
+label.vi: Nơi khác
+color: nau_dat
+> Sửa 29/11 chiều (tester SK-071 "Lô nội dung 2" mục c): tên cũ "Not in the Arctic" · "Không ở Bắc Cực" bốn từ EN, quá quy ước một tới ba từ. Tên mới "Other places" · "Nơi khác": hai từ EN, không phủ định, đọc riêng vẫn hiểu khi đứng sau giỏ "In the Arctic" (giỏ này luôn mở sau). Không dùng "Somewhere warm" vì thẻ chim cánh cụt sống ở nơi lạnh. Cần sinh lại clip nhãn giỏ EN và VI.
+image.brief: Dùng lại hình `mudskipper` ở bài `sinh-vat-song-o-dau/noi-song-cua-con-vat`. Từ khoá tìm ảnh (EN): mudskipper on mud Periophthalmus
+image.alt.en: A mudskipper by the water
+image.alt.vi: Cá thòi lòi bên mép nước
+> `alt` riêng của chủ đề (như câu q1): ảnh thật là cá thòi lòi trên mỏm đá bùn ven nước.
 
 #### item tray_bear
 label.en: Polar bear
 label.vi: Gấu trắng
-group: tray_fur
+group: tray_in_arctic
 image.brief: Dùng lại hình `explore_bear`. Từ khoá tìm ảnh (EN): polar bear sea ice
 image.alt.en: A polar bear on floating ice
 image.alt.vi: Gấu trắng trên tảng băng trôi
+feedback.en: Look at its thick white fur.
+feedback.vi: Em nhìn bộ lông trắng và dày của nó nhé.
 
 #### item tray_penguin
 label.en: Penguin
 label.vi: Chim cánh cụt
-group: tray_not
+group: tray_not_arctic
 image.brief: Dùng lại hình `tray_antarctica` ở bài `be-mat-trai-dat/cac-chau-luc-va-dai-duong`. Từ khoá tìm ảnh (EN): penguins Antarctica rocks glacier
 image.alt.en: Penguins on a cold, stony beach
 image.alt.vi: Chim cánh cụt trên bãi đá lạnh
+feedback.en: Does a polar bear ever meet it?
+feedback.vi: Gấu trắng có bao giờ gặp con chim này không?
+> `feedback` gợi bé nhớ `fact` ô "Polar bear" ("Wild polar bears never meet penguins."), không nói tên giỏ.
 > Ảnh gốc là chim cánh cụt Gentoo trên bãi sỏi ven biển đảo Danco (Nam Cực); sau lưng là biển có băng vụn và núi phủ tuyết. Designer đã làm mục `crop` vuông riêng thấy rõ hai con, cắt bỏ nhóm du khách ở góc trên phải ảnh gốc. Gấu trắng và chim cánh cụt không chung một ảnh.
 > `alt` đổi 16/11 theo ảnh thật (designer): bản trước "Penguins on icy land" · "Chim cánh cụt trên vùng đất phủ băng", nhưng mặt đất trong ảnh là sỏi, không phải băng. `alt` gốc ở *Bề mặt Trái Đất* chưa đổi, nên đây là `alt` riêng của chủ đề (bảng "alt riêng" ở `_topic.md`).
-
-#### item tray_walrus
-label.en: Walrus
-label.vi: Hải mã
-group: tray_fat
-image.brief: Dùng lại hình `explore_walrus`. Từ khoá tìm ảnh (EN): walrus ice Odobenus
-image.alt.en: A walrus resting on the ice
-image.alt.vi: Hải mã nằm nghỉ trên băng
 
 #### item tray_douc
 label.en: Douc
 label.vi: Con voọc
-group: tray_not
+group: tray_not_arctic
 image.brief: Dùng lại hình `explore_wild` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): red-shanked douc langur tree
 image.alt.en: A douc in a tree
 image.alt.vi: Con voọc trên cây
+feedback.en: Look where it sits. Is it icy there?
+feedback.vi: Em nhìn chỗ nó ngồi. Ở đó có băng không?
 
 #### item tray_owl
 label.en: Snowy owl
 label.vi: Cú tuyết
-group: tray_feathers
+group: tray_in_arctic
 image.brief: [ảnh] Một con cú tuyết lông trắng đậu trên mặt đất phủ tuyết hoặc trên tảng đá giữa tuyết, nhìn ngang hoặc nhìn thẳng, thấy cả con và lớp lông vũ dày phủ tới chân; ảnh ngang có khoảng trống quanh con chim (dùng cả khung vuông và thẻ ba lựa chọn ở bài sau); chim hoang dã: không thấy chuồng, găng tay người nuôi chim, dây buộc chân, người hay chữ; không có con mồi trong mỏ, trong móng. Từ khoá tìm ảnh (EN): Bubo scandiacus; snowy owl snow
 image.alt.en: A snowy owl on the snow
 image.alt.vi: Cú tuyết trên nền tuyết
+feedback.en: Look at its thick, fluffy feathers.
+feedback.vi: Em nhìn lớp lông vũ dày và xù của nó nhé.
 > Hình gốc của cả chủ đề (bài 2, 3, 4 dùng lại).
 > [CẦN KIỂM] Cú tuyết sống ở vùng Bắc Cực, có lông vũ dày phủ cả chân; không có ở Nam Cực.
-
-#### item tray_fox
-label.en: Arctic fox
-label.vi: Cáo Bắc Cực
-group: tray_fur
-image.brief: Dùng lại hình `explore_fox`. Từ khoá tìm ảnh (EN): Vulpes lagopus
-image.alt.en: An Arctic fox in the snow
-image.alt.vi: Cáo Bắc Cực trên tuyết
 
 #### item tray_croc
 label.en: Crocodile
 label.vi: Cá sấu
-group: tray_not
+group: tray_not_arctic
 image.brief: [ảnh] Một con cá sấu Xiêm hoang dã nằm nghỉ trên bờ sông bùn, miệng khép, nhìn ngang, thấy cả con từ đầu tới đuôi và lớp vảy; ảnh ngang có khoảng trống quanh con vật (dùng cả khung vuông kệ Chơi, thẻ ba lựa chọn rất ngang 5:2 câu q4 và hình câu đúng sai 4:3 ở bài 4, bài 6); không há miệng nhe nanh, không có con mồi, máu, chuồng, hàng rào trại nuôi, người, thuyền hay chữ. Từ khoá tìm ảnh (EN): Crocodylus siamensis; Siamese crocodile riverbank
 image.alt.en: A crocodile on a riverbank
 image.alt.vi: Con cá sấu trên bờ sông
+feedback.en: Look at its skin. Is there thick fur?
+feedback.vi: Em nhìn da nó xem. Có bộ lông dày không?
 > Hình gốc của cả chủ đề từ 16/11 (câu q4 bài này; bài 4, 5, 6, 7 dùng lại). Trước đó món này dùng lại `q1_reptiles` của *Khủng long*: cá sấu há miệng, thấy rõ răng, trái Quy ước hình số bốn ở `_topic.md`. Designer đổi sang ảnh cá sấu Xiêm non hoang dã, miệng khép, trên bờ sông bùn (CC0, SK-048 mục "designer 16/11 · ảnh bài 2–8"). `alt` giữ.
 
 #### item tray_reindeer
 label.en: Reindeer
 label.vi: Tuần lộc
-group: tray_fur
+group: tray_in_arctic
 image.brief: [ảnh] Tuần lộc có gạc (một con hoặc vài con) đứng, kiếm ăn trên nền tuyết, nhìn ngang, thấy cả con và bộ lông dày; ảnh ngang có khoảng trống hai bên (dùng cả khung vuông kệ Chơi và thẻ ba lựa chọn câu q4 bài 2); không thấy dây cương, yên, vòng cổ, chuông, xe trượt, hàng rào, nhà, người hay chữ. Từ khoá tìm ảnh (EN): Rangifer tarandus; reindeer tundra
 image.alt.en: Reindeer in the snow
 image.alt.vi: Tuần lộc trên tuyết
+feedback.en: Look at its thick, warm fur.
+feedback.vi: Em nhìn bộ lông dày và ấm của nó nhé.
 > Hình gốc (câu q4 bài 2 dùng lại). Ảnh designer đã chọn 16/11: đàn tuần lộc hoang dã (caribou, cùng loài) kiếm ăn trên sườn đồi tuyết ở Alaska; ô vuông có hai con, một con có gạc. `alt.en` bỏ "A" vì ảnh có nhiều con; `alt.vi` giữ.
 > Câu q4 bài này **không** dùng ảnh này nữa (tester N1, 16/11): ảnh riêng `q4_reindeer`, không có tuyết (ghi chú dưới câu q4).
 > [CẦN KIỂM] Tuần lộc có lông dày giữ ấm; ở Bắc Cực có đàn hoang dã và đàn do người chăn (bài không gọi tuần lộc là động vật hoang dã, chỉ nói lông dày).
@@ -437,7 +425,7 @@ feedback.en: This forest is warm and green.
 feedback.vi: Khu rừng này ấm áp và xanh tươi.
 label.en: forest
 label.vi: khu rừng
-image.brief: Dùng lại hình `tray_forest` ở bài `be-mat-trai-dat/dat-va-nuoc-tren-trai-dat`. Từ khoá tìm ảnh (EN): forest green canopy aerial
+image.brief: Dùng lại hình `w1_forest` ở bài `thoi-tiet-va-thien-tai/lu-lut-va-han-han`. Từ khoá tìm ảnh (EN): forest green canopy aerial
 image.alt.en: A green forest
 image.alt.vi: Khu rừng xanh
 
@@ -506,22 +494,21 @@ id: 589e5cd8-3472-4040-8db0-65317ac8d67c
 format: true_false
 version: 1
 dok: 2
-prompt.en: White fur helps polar bears hide on ice.
-prompt.vi: Bộ lông trắng giúp gấu trắng ẩn mình trên băng.
-image.brief: Dùng lại hình `explore_bear`. Từ khoá tìm ảnh (EN): polar bear sea ice
-image.alt.en: A polar bear on floating ice
-image.alt.vi: Gấu trắng trên tảng băng trôi
-answer: true
-hint.en: Look at the bear's fur and the ice.
-hint.vi: Em nhìn màu lông gấu và màu băng nhé.
-explanation_correct.en: Yes! White on white is hard to see.
-explanation_correct.vi: Đúng rồi! Màu trắng trên nền trắng rất khó nhìn thấy.
-explanation_wrong.en: This is true. White fur is hard to see on ice.
-explanation_wrong.vi: Câu này đúng. Lông trắng rất khó nhìn thấy trên băng.
-feedback_false.en: The bear's fur is white, like the ice.
-feedback_false.vi: Lông gấu trắng giống màu băng.
-> DOK 2: suy ra từ điều nhìn thấy (lông trắng như tuyết ở ô "Polar bear", nền băng trắng trong ảnh) tới tác dụng (khó bị nhìn thấy). Ô Học chỉ nói "white fur, like snow", không nói "hide".
-> [CẦN KIỂM] Lông gấu trắng (sợi lông trong, trông trắng) giúp gấu lẫn vào băng tuyết khi rình hải cẩu.
+prompt.en: A T-shirt keeps you warm in the Arctic.
+prompt.vi: Áo cộc tay giữ ấm cho em ở Bắc Cực.
+image.brief: Dùng lại hình `tray_tshirt` ở bài `thoi-tiet-va-cac-mua/thoi-tiet-hom-nay`. Từ khoá tìm ảnh (EN): plain t-shirt flat lay
+image.alt.en: A short-sleeved T-shirt
+image.alt.vi: Chiếc áo cộc tay
+answer: false
+hint.en: Is the Arctic hot or cold?
+hint.vi: Bắc Cực nóng hay lạnh nhỉ?
+explanation_correct.en: The Arctic is icy and very cold. Wear a warm coat!
+explanation_correct.vi: Bắc Cực đầy băng và rất lạnh. Em phải mặc áo thật ấm!
+explanation_wrong.en: This is false. The Arctic is very cold.
+explanation_wrong.vi: Câu này sai. Bắc Cực rất lạnh.
+feedback_true.en: Thin sleeves cannot keep you warm on ice.
+feedback_true.vi: Tay áo mỏng không giữ ấm được cho em trên băng.
+> E2 (content-editor 29/11 tối, nháp AI; SK-082 danh sách E2 #4 bài 1 · q5): câu cũ "White fur helps polar bears hide on ice." (ý hai, đã hỏi sáu lần) đổi sang ý một (Bắc Cực đầy băng, rất lạnh), ý chỉ hỏi ở DOK 1. Giữ ô q5, `true_false` (khớp Lộ trình câu 5), DOK 2: bé áp "rất lạnh" vào một tình huống mới (mặc gì ở đó). Đáp án Sai, giải thích khi đúng không mở đầu bằng "Yes!". Hình là áo cộc tay (vật được nói tới; ảnh gốc ở *Thời tiết và các mùa* bài một, cùng nhóm tuổi), không phải ảnh băng của ô Học. Đổi cả câu. Cờ cũ ("lông gấu trắng giúp lẫn vào băng") hết chỗ dùng; ý lông và mỡ giữ ấm còn ở ô Học và các câu khác.
 
 ### q6
 id: 1896d28d-75a1-49b6-b823-8fb545536368
@@ -543,7 +530,7 @@ explanation_wrong.en: This is false. No penguins live in the Arctic.
 explanation_wrong.vi: Câu này sai. Ở Bắc Cực không có chim cánh cụt.
 feedback_true.en: Polar bears catch seals on the sea ice.
 feedback_true.vi: Gấu trắng bắt hải cẩu trên băng biển.
-> Câu misconception (`polar_bears_eat_penguins`, misconception của sườn), bằng hình, DOK 2: bé còn nghĩ "nơi lạnh nào cũng có chim cánh cụt" sẽ chạm gật đầu. Bé áp điều đã học (`fact` ô "Polar bear" từ SK-070, trước là ví dụ ba; món bẫy chim cánh cụt ở Chơi) để bác câu nói. Câu chỉ kiểm một việc: gấu trắng và chim cánh cụt có ở cùng một nơi không.
+> Câu misconception (`polar_bears_eat_penguins`, misconception của sườn), bằng hình, DOK 2: bé còn nghĩ "nơi lạnh nào cũng có chim cánh cụt" sẽ chạm ngón cái lên. Bé áp điều đã học (`fact` ô "Polar bear" từ SK-070, trước là ví dụ ba; thẻ chim cánh cụt bị từ chối ở giỏ "In the Arctic" phần Chơi, SK-071) để bác câu nói. Câu chỉ kiểm một việc: gấu trắng và chim cánh cụt có ở cùng một nơi không.
 > Hình là gấu trắng một mình trên băng, không có chim cánh cụt, không cảnh săn mồi; ảnh không làm bằng chứng cho phía nào. Gợi ý trỏ tới các con vật bé đã gặp trên băng Bắc Cực (gấu trắng, cáo, hải mã, cú tuyết), không nói thẳng.
 > `explanation_correct` đứng một mình được cho thẻ "Ý sai → Ý đúng" ở bước Tổng kết: "Polar bears eat penguins." → "Penguins live far away from polar bears.".
 
@@ -636,12 +623,25 @@ image.alt.vi: Gấu trắng trên tảng băng trôi
   - cú tuyết, cáo Bắc Cực: nhiều ảnh ở sở thú hay có găng tay người nuôi chim; chọn ảnh ngoài tự nhiên;
   - băng biển: phải không có gấu trắng hay con vật nào (ảnh này là đáp án câu q3 và hình từ `arctic`); không chọn núi băng cao (dễ thành ảnh Nam Cực) hay ảnh vệ tinh.
 - **Cần kiểm thêm (xong 16/11):** ảnh gấu trắng cũ `tray_arctic` có tên trang gốc nói băng biển ngắn lại và giấy phép không rõ; designer đã đổi sang ảnh USFWS gấu đi trên băng biển (`explore_bear`, Public domain, tên trung tính "Polar bear walking on sea ice"). Ảnh cá sấu cũ `q1_reptiles` há miệng thấy răng; designer đã đổi sang ảnh cá sấu miệng khép (`tray_croc`).
-- **Màu:** Học: băng `cham`, gấu trắng `vang_hoe`, cáo Bắc Cực `gi_dong`, hải mã `nau_dat`. Chơi: lông dày `gi_dong`, lông vũ dày `cham`, lớp mỡ dày `vang_hoe`, không sống ở Bắc Cực `do_son`.
+- **Màu:** Học: băng `cham`, gấu trắng `vang_hoe`, cáo Bắc Cực `gi_dong`, hải mã `nau_dat`. Giỏ (SK-071, 29/11): "In the Arctic" `cham`, "Other places" `nau_dat`. (Khay cũ: lông dày `gi_dong`, lông vũ dày `cham`, lớp mỡ dày `vang_hoe`, không sống ở Bắc Cực `do_son`.)
+- **Màn giỏ (SK-071 bước 2):** "In the Arctic" là ảnh băng trôi Grin-len của từ `ice` (thẻ: gấu trắng, cú tuyết, tuần lộc), khung vuông `tray_item` phải thấy băng nổi trên nước, không con vật; "Other places" (tên cũ "Not in the Arctic") là ảnh cá thòi lòi của câu q1 (thẻ: chim cánh cụt, voọc, cá sấu), khung vuông thấy cả con cá. Không ảnh giỏ nào là con vật của thẻ.
+- **Số chỗ dùng mỗi ảnh trong bài** (luật 7 tối đa ba chỗ), các ảnh của màn giỏ; chốt sau khi phiên chính chạy `images check`:
+
+  | Ảnh (gốc) | Chỗ dùng trong bài | Số chỗ |
+  | --- | --- | --- |
+  | `be-mat-trai-dat/explore_more_oceans` băng trôi | từ `ice`, giỏ "In the Arctic" | 2 |
+  | `sinh-vat-song-o-dau/mudskipper` cá thòi lòi | q1_mudskipper, giỏ "Other places" | 2 |
+  | `explore_wild` voọc | w2_douc, q1_douc, thẻ | 3 |
+  | `tray_croc` cá sấu | thẻ, q4_croc | 2 |
+  | `tray_antarctica` chim cánh cụt, `tray_owl`, `tray_reindeer` | thẻ | 1 mỗi ảnh |
+  | `explore_ice` băng biển | ô Học, q3_ice, từ `arctic` | 3 (không dùng ở giỏ) |
+  | `explore_fox`, `explore_walrus` | ô Học, q1 hoặc q2, từ | 3 mỗi ảnh (trước là 4; bỏ thẻ) |
+  | `explore_bear` gấu trắng | ô Học, thẻ, q5, q6, từ, thẻ thưởng | 6 (quá luật 7 từ trước, không do giỏ; SK-077) |
 
 ## Ghi chú cho dev
 
-- **Block và format:** Học `explore_groups` bốn nhóm + `word_list` (arctic, ice). Chơi `build_tray` ba chỗ, ba nhóm `required`, một nhóm `limit`, tám món. Khởi động `true_false` (w1 Đúng), `single_choice` (w2, hai lựa chọn). Quiz `single_choice` (q1, q3, q4; ba lựa chọn), `true_false` (q2 Đúng, q5 Đúng, q6 Sai). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`polar_bears_eat_penguins`). Không có `labels` ở câu `true_false`.
+- **Block và format:** Học `explore_groups` bốn nhóm + `word_list` (arctic, ice). Chơi `sort_into_groups` (SK-071 bước 2): hai giỏ (`tray_in_arctic`, `tray_not_arctic`, theo thứ tự mở), sáu thẻ (ba, ba), không món bẫy. Khởi động `true_false` (w1 Đúng), `single_choice` (w2, hai lựa chọn). Quiz `single_choice` (q1, q3, q4; ba lựa chọn), `true_false` (q2 Đúng, q5 Đúng, q6 Sai). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`polar_bears_eat_penguins`). Không có `labels` ở câu `true_false`.
 - **Vị trí đáp án:** app xáo lựa chọn (SK-047). Thứ tự trong file theo bảng ở `_topic.md`: w2 đáp án ở chỗ hai, q1 chỗ ba, q3 chỗ một, q4 chỗ hai.
-- **Màn Chơi, ví dụ để kiểm (SK-072, `fill_no_limit`):** Gấu trắng, Cú tuyết, Hải mã → `balanced`; Gấu trắng, Cáo Bắc Cực, Tuần lộc (cùng nhóm lông dày) → `balanced`; Gấu trắng, Hải mã (hai món) → `start`; đưa Chim cánh cụt, Con voọc hay Cá sấu vào (khay rỗng, khay hai món, hay khay đã đạt) → món bị từ chối, trượt về kệ, app đọc `has_limited`, khay không đổi.
+- **Màn Chơi, ví dụ để kiểm (`sort_into_groups`, từng giỏ một):** mở màn → `start`, giỏ "In the Arctic" mở; chạm Chim cánh cụt → thẻ về kệ, đọc `feedback` ("Does a polar bear ever meet it?"); chạm Gấu trắng, Cú tuyết, Tuần lộc → giỏ đóng, giỏ "Other places" mở; chạm Chim cánh cụt, Con voọc, Cá sấu → `done` và mũi tên sang Quiz.
 - **Khởi động trỏ sang chủ đề khác:** w1 → `sinh-vat-song-o-dau/noi-song-cua-con-vat`, w2 → `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha` (hai bài đã có id).
 - **Từ EN có thể ngoài Starters/Movers:** Arctic, icy, walrus, tusks, reindeer, snowy owl, seals, penguins, freezer, fluffy, layer, habitat, hiding places, douc, mudskipper, crocodile, buffalo. Nghe thử giọng EN đọc "walrus", "reindeer", "Arctic fox".

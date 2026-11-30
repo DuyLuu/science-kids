@@ -8,6 +8,7 @@ est_minutes: 9
 sensitive: false
 archived: false
 ai_draft: true
+thinking_tool: cluster
 ---
 
 ## Tiêu đề
@@ -37,33 +38,59 @@ vi: Em kể được hồ hình thành thế nào và vùng ngập nước làm 
 
 ## Khởi động
 
-> Ba câu `true_false`, DOK một, trỏ ba bài Discoverer (bảng Khởi động ở `_topic.md`). Bài này là bài thứ sáu mươi tư của Discoverer.
+> Ba câu, DOK một, hai dạng (w1 `single_choice` từ 29/11, SK-081 R5; w2, w3 `true_false`), trỏ ba bài Discoverer (bảng Khởi động ở `_topic.md`). Bài này là bài thứ sáu mươi tư của Discoverer.
 > - w1 ôn bài 3 (hôm trước): sông chậm lại thì cát bùn lắng (ý chính một bài 3).
 > - w2 ôn *Cá voi và rùa biển đi xa* (mười ba bài trước): rùa biển sống ngoài biển. Đáp án Sai (quan niệm `sea_turtles_live_on_beach`). Nhắc từ `migrate` trước ô Chim dừng chân.
 > - w3 ôn *Băng ở hai cực và trên núi cao* (bốn bài trước): sông băng là lớp băng dày trượt xuống núi. Giải thích khi đúng bắc cầu sang ý chính một (sông băng khoét chỗ trũng).
 
 ### w1
 id: 790737d2-e50c-4445-92d8-482fadb5223d
-format: true_false
+format: single_choice
 version: 1
 dok: 1
 recall_from.kind: lesson
 recall_from.lesson: song-ho-va-vong-tuan-hoan-nuoc/song-boi-dat
-prompt.en: When a river slows, its sand and mud settle.
-prompt.vi: Sông chảy chậm lại thì cát và bùn lắng xuống.
+prompt.en: A river slows down. What do its sand and mud do?
+prompt.vi: Sông chảy chậm lại. Cát và bùn của sông làm gì?
 image.brief: Dùng lại hình `explore_recall` ở bài `song-ho-va-vong-tuan-hoan-nuoc/song-boi-dat`. Từ khoá tìm ảnh (EN): muddy brown river green hills
 image.alt.en: A wide, muddy brown river between green forests
 image.alt.vi: Dòng sông rộng nước nâu đục giữa rừng xanh
-answer: true
 hint.en: Think of a still jar of muddy water.
 hint.vi: Em nghĩ tới lọ nước bùn để yên nhé.
 explanation_correct.en: Yes! That is how sandbanks and deltas grow.
 explanation_correct.vi: Đúng rồi! Nhờ thế mà bãi bồi và châu thổ lớn dần.
 explanation_wrong.en: Slow water drops its sand and mud. They settle.
 explanation_wrong.vi: Nước chậm thả cát và bùn xuống. Cát bùn lắng lại.
-feedback_false.en: Slow water cannot carry mud, so the mud settles.
-feedback_false.vi: Nước chậm không cuốn được bùn, nên bùn lắng xuống.
-> Câu khẳng định đúng nguyên ý chính một bài 3.
+> 29/11 (SK-081 R5, lượt sửa Khởi động; Duy 29/11 sáng: theo đề xuất PM): đổi từ `true_false` ("When a river slows, its sand and mud settle.", Đúng) sang `single_choice`, giữ ý (ý chính một bài 3) và `recall_from`. Ba lựa chọn là ba thẻ từ câu q2 bài 3 (lắng, nổi, đóng băng; cùng ảnh, bé đã gặp), chữ câu hỏi khác câu q2 bài 3. Hình câu hỏi giữ (app ẩn; khác ảnh mọi lựa chọn). Gợi ý, hai giải thích giữ (đã có clip). Chữ mới: `prompt`, ba nhãn, hai `feedback`. `feedback_false` cũ bỏ. Không dùng w3 (sông băng) vì ảnh `explore_glacier` là ảnh giỏ "Sông băng" ở Chơi bài này.
+> Ảnh trong lượt (luật ảnh 11): `explore_settle` (bài 3), `explore_three`, `explore_freeze` không hiện ở câu nào khác của bài này.
+
+#### option w1_settle
+correct: true
+label.en: They sink and settle.
+label.vi: Lắng xuống đáy.
+image.brief: Dùng lại hình `explore_settle` ở bài `song-ho-va-vong-tuan-hoan-nuoc/song-boi-dat`. Từ khoá tìm ảnh (EN): river bend sandbar point bar aerial
+image.alt.en: A river bend with a pale sandbank on the inside
+image.alt.vi: Khúc sông cong có bãi cát bồi nhạt màu ở bờ trong
+
+#### option w1_float
+correct: false
+feedback.en: Sand and mud are heavy. They do not float up.
+feedback.vi: Cát và bùn nặng. Cát bùn không nổi lên được.
+label.en: They float to the top.
+label.vi: Nổi lên mặt nước.
+image.brief: Dùng lại hình `explore_three` ở bài `nuoc-doi-dang/the-ran-long-va-khi`. Từ khoá tìm ảnh (EN): ice floes river spring thaw
+image.alt.en: Ice floating on a cold lake
+image.alt.vi: Băng nổi trên mặt hồ lạnh
+
+#### option w1_freeze
+correct: false
+feedback.en: Freezing needs cold. Slow water does not freeze mud.
+feedback.vi: Đóng băng cần trời lạnh. Nước chậm không làm bùn đóng băng.
+label.en: They freeze into ice.
+label.vi: Đóng băng.
+image.brief: Dùng lại hình `explore_freeze` ở bài `nuoc-doi-dang/bang-tan-nuoc-dong-bang`. Từ khoá tìm ảnh (EN): frozen lake winter ice cracks
+image.alt.en: A frozen lake in winter
+image.alt.vi: Mặt hồ đóng băng giữa mùa đông
 
 ### w2
 id: 811e1796-59ca-4393-8525-f2b21b1aebc8
@@ -156,7 +183,7 @@ label.vi: Hồ hình thành thế nào
 color: gi_dong
 sentence.en: A lake fills a low hollow in the land. Glaciers, volcanoes or rivers make the hollow.
 sentence.vi: Hồ là chỗ trũng đầy nước. Sông băng, núi lửa hay dòng sông tạo ra chỗ trũng ấy.
-image.brief: [ảnh] Hồ Crây-tơ (Crater Lake, Mỹ): hồ xanh thẫm, tròn, nằm trong vành đá của miệng một núi lửa cũ, có đảo nhỏ, chụp từ vành hồ, cây thông ở tiền cảnh phải (designer đã chọn `Crater Lake National Park - HCP - October 13, 2022 - 020.jpg`, CC0, Vulturesong; không phải ảnh NPS); phải đúng hồ miệng núi lửa (luật ảnh 9); không người, lan can, đường, thuyền, chữ. Món kệ `tray_crater`, lựa chọn `q3_crater` dùng lại. Từ khoá tìm ảnh (EN): Crater Lake Oregon caldera NPS
+image.brief: [ảnh] Hồ Crây-tơ (Crater Lake, Mỹ): hồ xanh thẫm, tròn, nằm trong vành đá của miệng một núi lửa cũ, có đảo nhỏ, chụp từ vành hồ, cây thông ở tiền cảnh phải (designer đã chọn `Crater Lake National Park - HCP - October 13, 2022 - 020.jpg`, CC0, Vulturesong; không phải ảnh NPS); phải đúng hồ miệng núi lửa (luật ảnh 9); không người, lan can, đường, thuyền, chữ. Thẻ Chơi `tray_crater`, lựa chọn `q3_crater` dùng lại. Từ khoá tìm ảnh (EN): Crater Lake Oregon caldera NPS
 image.alt.en: A deep blue lake inside a round, rocky rim
 image.alt.vi: Hồ xanh thẫm nằm trong vành đá tròn
 > `alt` rút còn chín từ EN ngày 25/11 (tester vòng 2: bản cũ mười một từ); bỏ "with an island" (đảo không phải điều cần nhìn), không nói "núi lửa" (lựa chọn `q3_crater` không lộ đáp án).
@@ -168,7 +195,7 @@ examples.3.en: glaciers dug the Great Lakes of North America
 examples.3.vi: sông băng khoét nên Ngũ Đại Hồ ở Bắc Mỹ
 examples.4.en: a river bend can be cut off as a lake
 examples.4.vi: một khúc sông cong có thể bị tách ra thành hồ
-> Ba cách tạo chỗ trũng, mỗi cách ít nhất một ví dụ; Biển Hồ (Việt Nam) đứng cạnh hồ Crây-tơ. Ví dụ ba nối *Nước đổi dạng* bài 7 (sông băng). Ví dụ bốn dẫn sang món kệ hồ hình móng ngựa.
+> Ba cách tạo chỗ trũng, mỗi cách ít nhất một ví dụ; Biển Hồ (Việt Nam) đứng cạnh hồ Crây-tơ. Ví dụ ba nối *Nước đổi dạng* bài 7 (sông băng). Ví dụ bốn dẫn sang thẻ hồ hình móng ngựa ở phần Chơi; ví dụ ba là chỗ bé cần nhớ để xếp thẻ Ngũ Đại Hồ.
 > [CẦN KIỂM] Hồ Crây-tơ nằm trong miệng núi lửa Ma-da-ma đã sụp (NPS, mục "Crater Lake geology"); Biển Hồ (hồ T'Nưng, Plây-cu, Gia Lai) là miệng núi lửa cũ (tỉnh Gia Lai, nguồn du lịch, chưa có nguồn khoa học); Ngũ Đại Hồ do sông băng khoét (USGS, EPA "Great Lakes"); hồ hình móng ngựa hình thành khi khúc sông uốn bị cắt rời (USGS).
 
 #### group explore_sponge
@@ -238,77 +265,70 @@ term_keys: wetland, pond, migrate
 
 ## Chơi
 
-> "Hồ này do đâu mà có?". Bé chọn ba cái hồ, mỗi hồ một cách hình thành: hồ trong miệng núi lửa cũ, hồ dưới sông băng, hồ hình móng ngựa do sông để lại. Nhóm `limit` "Nước đang chảy": suối, thác (không phải hồ). Trò chơi dùng ngay ý chính một.
-> Ba nhóm `required`, ba chỗ. Cả kệ là ảnh chụp.
+> Xếp vào ba giỏ cùng lúc (`sort_into_groups`, SK-079, 29/11, nháp AI; thay khay `build_tray` đã bỏ ở SK-078). "Hồ này do đâu mà có?": ba giỏ theo **cách hình thành**, đúng ý chính một: "From a glacier" · "Do sông băng" (hồ dưới sông băng, Ngũ Đại Hồ), "From a volcano" · "Do núi lửa" (hồ Crây-tơ, hồ nhỏ nước đục), "From a river" · "Do sông" (hồ hình móng ngựa). Năm thẻ, 2·2·1. Thẻ sai không vào giỏ; xếp hết năm thẻ là xong.
+> - **Giỏ thứ ba là "Do sông"** (Duy 29/11 sáng: theo đề xuất PM): bảng 11.3 ghi "người đắp", nhưng ý chính một và khay cũ là hồ do **sông** để lại; hồ nhân tạo để #14.
+> - **Bậc 2 (giữa chủ đề, SK-081):** khó hơn bài 2 (giỏ theo hình dạng: thác hay hẻm núi) vì tiêu chí là nguyên nhân, không nhìn ra ngay: thẻ "Ngũ Đại Hồ" có con sông đổ vào hồ, mà hồ do sông băng khoét (ví dụ ba ô "How lakes form"); thẻ "Hồ nhỏ nước đục" không có hình nón núi lửa, bé phải nhận ra lòng chảo tròn trơ trụi. Hai thẻ còn lại (hồ dưới sông băng, hồ hình móng ngựa) nhìn ra được, làm chỗ bám cho bé.
+> - **Năm thẻ, lệch 2·2·1:** chỉ có một ảnh hồ do sông (hồ hình móng ngựa) hợp lệ. Thẻ thứ sáu cần ảnh mới (brief ở SK-079, mục content-editor 29/11 ngày): một hồ hình móng ngựa khác, chụp ngang tầm từ bờ. Có ảnh thì thêm thẻ, thành 2·2·2.
+> - **Nhóm `limit` "Nước đang chảy" bỏ** (suối chảy xiết, thác nhỏ): không phải ý chính (bài không dạy "hồ khác suối"); câu q2 đã có lựa chọn thác nước. Không cần đề xuất câu mới.
+> - **Ảnh giỏ khác vật với mọi thẻ:** "Do sông băng" là dải sông băng giữa núi (câu w3 cùng ảnh, không có hồ), "Do núi lửa" là núi lửa đang phun (*Núi lửa* `explore_erupt`; câu q2 dùng cùng ảnh ở thẻ từ), "Do sông" là dòng sông uốn khúc (bài 1 `explore_recall`, không có hồ). Không trùng ảnh thẻ.
+> - Nhãn thẻ không lộ giỏ (TEMPLATE, Chơi Discoverer): "Hồ hình móng ngựa", không "Hồ do sông"; "Hồ dưới sông băng" có chữ "sông băng" (tên giỏ "Do sông băng"): **ngoại lệ có chủ ý**, vì ảnh thấy rõ sông băng phía sau; đây là thẻ bám, không phải thẻ khó. PM xem.
 
 ### tray
 id: f583cacc-ab7c-4422-88c8-c3ba0914e11e
-type: build_tray
+type: sort_into_groups
 version: 1
-prompt.en: How was each lake made?
-prompt.vi: Mỗi cái hồ hình thành thế nào?
-capacity: 3
-success_when: all_required_and_no_limit
-messages.start.en: Find three lakes, each made a different way.
-messages.start.vi: Em tìm ba cái hồ, mỗi hồ hình thành một cách khác nhau nhé.
-messages.full.en: No more room! Tap one to take it off.
-messages.full.vi: Hết chỗ rồi! Em chạm vào để bỏ ra nhé.
-messages.balanced.en: Great! Volcanoes, ice and rivers all make lakes.
-messages.balanced.vi: Tuyệt! Núi lửa, sông băng và dòng sông đều tạo nên hồ.
-messages.has_limited.en: That water is flowing. It is not a lake.
-messages.has_limited.vi: Nước ở đó đang chảy, không phải hồ.
-messages.missing.tray_volcano_group.en: You still need a lake made by a volcano.
-messages.missing.tray_volcano_group.vi: Em còn thiếu một hồ do núi lửa tạo ra.
-messages.missing.tray_ice_group.en: You still need a lake dug by ice.
-messages.missing.tray_ice_group.vi: Em còn thiếu một hồ do sông băng khoét.
-messages.missing.tray_river_group.en: You still need a lake left by a river.
-messages.missing.tray_river_group.vi: Em còn thiếu một hồ do dòng sông để lại.
+prompt.en: How was each lake made? Sort them.
+prompt.vi: Mỗi cái hồ hình thành thế nào? Em xếp vào đúng giỏ nhé.
+messages.start.en: Ask yourself: what made the hollow for this lake?
+messages.start.vi: Em tự hỏi: thứ gì đã tạo ra chỗ trũng cho hồ này?
+messages.done.en: Great! Glaciers, volcanoes and rivers all make lake hollows.
+messages.done.vi: Tuyệt! Sông băng, núi lửa và dòng sông đều tạo ra chỗ trũng cho hồ.
+> `prompt` bảy từ, `start` chín từ (đứng một mình đủ nghĩa: hỏi đúng tiêu chí nguyên nhân, có chữ "lake", "hollow"; app chỉ tự đọc `start` khi mở màn), `done` chín từ, đúng với cả bộ thẻ. Chữ mới cả ba, **cần clip**.
+> Bỏ `capacity`, `success_when`, `messages.full`, `messages.balanced`, `messages.has_limited`, `messages.missing.*`. Khoá nhóm cũ `tray_volcano_group`, `tray_ice_group`, `tray_river_group`, `tray_flowing_group` đổi thành `tray_glacier`, `tray_volcano`, `tray_river` (nhóm cũ không có ảnh, không bài nào trỏ).
 
-#### group tray_volcano_group
-label.en: Volcano lake
-label.vi: Hồ núi lửa
-color: do_son
-role: required
-
-#### group tray_ice_group
-label.en: Glacier lake
-label.vi: Hồ sông băng
+#### group tray_glacier
+label.en: From a glacier
+label.vi: Do sông băng
 color: cham
-role: required
+image.brief: Dùng lại hình `explore_glacier` ở bài `nuoc-doi-dang/bang-o-hai-cuc-va-tren-nui-cao`. Từ khoá tìm ảnh (EN): valley glacier Alaska NPS
+image.alt.en: A wide band of ice between mountains
+image.alt.vi: Dải băng rộng nằm giữa những ngọn núi
+> `alt` chép đúng câu w3 (cùng ảnh). Ảnh này hai chỗ trong bài (w3, giỏ); giỏ không ở lượt Khởi động + Quiz.
 
-#### group tray_river_group
-label.en: River lake
-label.vi: Hồ do sông
+#### group tray_volcano
+label.en: From a volcano
+label.vi: Do núi lửa
+color: do_son
+image.brief: Dùng lại hình `explore_erupt` ở bài `be-mat-trai-dat/nui-lua`. Từ khoá tìm ảnh (EN): volcano erupting lava night distant
+image.alt.en: A volcano with red lava
+image.alt.vi: Núi lửa có dung nham đỏ
+> `alt` chép đúng thẻ từ `q2_volcano` (cùng ảnh). Hai chỗ trong bài (q2, giỏ).
+
+#### group tray_river
+label.en: From a river
+label.vi: Do sông
 color: gi_dong
-role: required
-
-#### group tray_flowing_group
-label.en: Flowing water
-label.vi: Nước đang chảy
-color: vang_hoe
-role: limit
-> Dòng điều kiện sẽ là "Cần đủ Hồ núi lửa, Hồ sông băng, Hồ do sông · Nước đang chảy".
+image.brief: Dùng lại hình `explore_recall` ở bài `song-ho-va-vong-tuan-hoan-nuoc/song-bat-dau-tu-dau`. Từ khoá tìm ảnh (EN): river winding green valley from above
+image.alt.en: A river winding through green fields and forest
+image.alt.vi: Dòng sông uốn khúc qua đồng cỏ và rừng xanh
+> Dòng sông uốn khúc (ô Học bài 1), chưa có hồ: bé thấy khúc cong của sông, rồi ở thẻ hồ hình móng ngựa thấy khúc cong bị tách ra.
 
 #### item tray_oxbow
 label.en: Horseshoe lake
 label.vi: Hồ hình móng ngựa
-group: tray_river_group
+group: tray_river
+feedback.en: Look at the lake's curve beside the winding river.
+feedback.vi: Em nhìn đường cong của hồ, cạnh dòng sông uốn khúc.
 image.brief: [ảnh] Một hồ cong (hồ khúc uốn) nằm cạnh một dòng sông uốn khúc, chụp từ máy bay, thấy rõ hồ đã tách khỏi sông (designer đã chọn `Сердце Югры.jpg`, CC BY 4.0, Ted.ns, Tây Xi-bia, Nga; PM chốt 24/11 giữ ảnh này); không ảnh vệ tinh thấy Đông Nam Á; không thuyền, nhà, ruộng, đường, chữ. Lựa chọn `q3_oxbow` dùng lại. Từ khoá tìm ảnh (EN): oxbow lake aerial meandering river
 image.alt.en: A curved, heart-shaped lake beside a winding river
 image.alt.vi: Hồ cong hình trái tim cạnh dòng sông uốn khúc
 
-#### item tray_rapids
-label.en: Rushing stream
-label.vi: Suối chảy xiết
-group: tray_flowing_group
-image.brief: Dùng lại hình `explore_signs` ở bài `nuoc-doi-dang/khong-khi-o-quanh-ta`. Từ khoá tìm ảnh (EN): white water stream foam rapids rocks
-image.alt.en: White, bubbly water rushing over rocks
-image.alt.vi: Nước suối sủi bọt trắng chảy qua đá
-
 #### item tray_crater
 label.en: Crater Lake
 label.vi: Hồ Crây-tơ
-group: tray_volcano_group
+group: tray_volcano
+feedback.en: Look at the round rock rim around the lake.
+feedback.vi: Em nhìn vành đá tròn bao quanh hồ nhé.
 image.brief: Dùng lại hình `explore_hollow`. Từ khoá tìm ảnh (EN): Crater Lake Oregon caldera NPS
 image.alt.en: A deep blue lake inside a round, rocky rim
 image.alt.vi: Hồ xanh thẫm nằm trong vành đá tròn
@@ -316,23 +336,31 @@ image.alt.vi: Hồ xanh thẫm nằm trong vành đá tròn
 #### item tray_glacier_lake
 label.en: Lake below a glacier
 label.vi: Hồ dưới sông băng
-group: tray_ice_group
+group: tray_glacier
+feedback.en: What is the big ice above this lake doing?
+feedback.vi: Khối băng lớn phía trên hồ này đang làm gì?
 image.brief: [ảnh] Một hồ xanh xám có tảng băng nhỏ nổi, nằm dưới chân sông băng, thấy rõ sông băng phía sau (designer đã chọn `Kenai Glacier and Glacial Lake.jpg`, phạm vi công cộng, USFWS, A-lát-xca); phải là hồ do sông băng thật (luật ảnh 9); không người, thuyền, lều, chữ. Hình câu q5 dùng lại. Từ khoá tìm ảnh (EN): glacial lake below glacier NPS
 image.alt.en: A grey-green lake with ice chunks below a glacier
 image.alt.vi: Hồ xanh xám có tảng băng nhỏ dưới chân sông băng
 
-#### item tray_falls
-label.en: Waterfall
-label.vi: Thác nước
-group: tray_flowing_group
-image.brief: [ảnh] Một thác nước nhỏ đổ qua những bậc đá xuống một vũng nước giữa rừng (designer sửa theo tester vòng 2, 25/11, đã chọn `Small Waterfall near Virginia Falls (54005567295).jpg`, phạm vi công cộng, GlacierNPS, nguồn 6007 điểm ảnh; thay ảnh `tray_waterfall` của *Sóng và thuỷ triều* vì là bản rộng chín trăm sáu mươi, cắt vuông còn dưới sáu trăm bốn mươi); không người, cầu, lối đi, lan can, chữ (luật ảnh 6). Từ khoá tìm ảnh (EN): small waterfall rock steps pool forest
-image.alt.en: A waterfall pouring over rock steps into a pool
-image.alt.vi: Thác nước đổ qua những bậc đá xuống vũng nước
+#### item tray_great_lakes
+label.en: Great Lakes
+label.vi: Ngũ Đại Hồ
+group: tray_glacier
+feedback.en: Think back: what dug the Great Lakes long ago?
+feedback.vi: Em nhớ lại xem: thứ gì đã khoét nên Ngũ Đại Hồ từ rất lâu?
+image.brief: [ảnh] Một con sông nhỏ chảy qua đá đổ vào một hồ rất lớn, chụp ngang tầm từ bờ (cùng ảnh `tray_lake_end` bài `song-ho-va-vong-tuan-hoan-nuoc/song-bat-dau-tu-dau`: sông Hurricane đổ vào hồ Superior, `Hurricane River Flowing into Lake Superior`, NPS, phạm vi công cộng; mục chọn ảnh chép nguồn, cần bản cắt vuông); không người, thuyền, nhà, chữ. Từ khoá tìm ảnh (EN): Hurricane River Lake Superior shore
+image.alt.en: A small river running over rocks into a big lake
+image.alt.vi: Con sông nhỏ chảy qua đá đổ vào một hồ lớn
+> Thẻ mới (29/11), thẻ khó của bài: có sông trong ảnh mà hồ do sông băng khoét. Brief viết đủ (không "Dùng lại hình") vì khay bài 1 sẽ bỏ khi bài 1 đổi sang `arrange_board` (SK-080), khoá `tray_lake_end` khi đó mất. Nhãn "Ngũ Đại Hồ" (tên cả nhóm hồ; ảnh là hồ Su-pi-ri-ơ, một hồ trong nhóm): bé nối với ví dụ ba ô "How lakes form" ("glaciers dug the Great Lakes of North America").
+> [CẦN KIỂM] Lòng chảo Ngũ Đại Hồ do sông băng khoét sâu trong các kỷ băng hà (USGS, EPA "Great Lakes"); riêng hồ Su-pi-ri-ơ còn nằm trên một vùng đứt gãy cổ. Chữ cho bé chỉ nói "sông băng khoét", như ô Học.
 
 #### item tray_bien_ho
 label.en: Small muddy lake
 label.vi: Hồ nhỏ nước đục
-group: tray_volcano_group
+group: tray_volcano
+feedback.en: What could make a round bowl in bare rock?
+feedback.vi: Thứ gì có thể tạo ra lòng chảo tròn giữa đất đá trơ trụi?
 image.brief: [ảnh ghép] Một hồ nước đục nhỏ nằm trong miệng núi lửa trơ trụi (maar), chụp từ máy bay (designer đã chọn `West Ukinrek Maar 1995.jpg`, phạm vi công cộng, McGimsey, Game, USGS AVO, A-lát-xca; designer sửa theo tester vòng 2, 25/11: hình ghép đã xoá hai bóng người tí hon trên vành, cắt vuông bỏ viền phim và dấu ngày, không đổi gì khác); trông khác hẳn hồ Crây-tơ; không người, nhà, đường, chữ (luật ảnh 6: bài có ô an toàn). Không có ảnh Biển Hồ giấy phép hợp lệ, và Biển Hồ ở Đông Nam Á: PM chốt 24/11 đổi nhãn theo ảnh, không gọi tên Biển Hồ; Biển Hồ chỉ còn ở ví dụ hai ô Hồ hình thành thế nào (chữ, G5). Khoá `tray_bien_ho` giữ nguyên (đã có id, file chọn ảnh). Lựa chọn `q3_bien_ho` dùng lại. Từ khoá tìm ảnh (EN): Ukinrek maar crater lake Alaska
 > [CẦN KIỂM] Hai maar Ukinrek hình thành trong đợt phun năm một nghìn chín trăm bảy mươi bảy (USGS Alaska Volcano Observatory). Nhãn không nói "núi lửa cũ" vì hồ này còn trẻ.
 image.alt.en: A small muddy lake in a bare, rocky bowl
@@ -675,25 +703,24 @@ image.alt.vi: Đàn vịt trời lớn bay lên trên vùng ngập nước
   - `tray_oxbow`: món kệ, lựa chọn `q3_oxbow` (hai).
   - `tray_glacier_lake`: món kệ, hình câu q5 (hai).
   - `q2` (ao Crosagny): hình câu q2 (app ẩn), từ `pond` (hai).
-  - `q1_peaks` (Denali), `tray_falls` (thác gần Virginia Falls): một chỗ mỗi ảnh.
+  - `q1_peaks` (Denali): một chỗ. (`tray_falls`, `tray_rapids` bỏ cùng khay, 29/11.)
+  - (29/11, giỏ) `explore_glacier` (*Băng ở hai cực*): câu w3, giỏ "Do sông băng" (hai). `explore_erupt` (*Núi lửa*): thẻ từ `q2_volcano`, giỏ "Do núi lửa" (hai). `explore_recall` bài 1 (sông uốn khúc Costa Rica): giỏ "Do sông" (một). Ảnh hồ Su-pi-ri-ơ (thẻ `tray_great_lakes`, cùng ảnh `tray_lake_end` bài 1): một chỗ, cần bản cắt vuông.
   - `marsh`: từ vựng, hình câu q3 (app ẩn) (hai).
+  - (29/11, câu w1 `single_choice`) ba lựa chọn dùng lại, mỗi ảnh một chỗ: `explore_settle` (bài 3), `explore_three` (*Thể rắn, lỏng và khí*), `explore_freeze` (*Băng tan, nước đóng băng*); cùng ba ảnh thẻ từ câu q2 bài 3, đều ảnh chụp ngoài trời.
   - Mọi ảnh khác: một chỗ.
 - **Ảnh ở bài có ô an toàn (luật ảnh 6):** không người tí hon trên bờ hồ, lối gỗ, thuyền ở hồ Ba Bể, Biển Hồ, hồ Crây-tơ, Ê-vơ-glây.
-- **Màu:** Học: Hồ và đầm lầy `vang_hoe`, Hồ hình thành thế nào `gi_dong`, Như miếng bọt biển `cham`, Chim dừng chân `do_son`, Cùng người lớn `nau_dat`. Chơi: Hồ núi lửa `do_son`, Hồ sông băng `cham`, Hồ do sông `gi_dong`, nhóm `limit` `vang_hoe`.
+- **Màu:** Học: Hồ và đầm lầy `vang_hoe`, Hồ hình thành thế nào `gi_dong`, Như miếng bọt biển `cham`, Chim dừng chân `do_son`, Cùng người lớn `nau_dat`. Chơi (giỏ, 29/11): Do sông băng `cham`, Do núi lửa `do_son`, Do sông `gi_dong`.
 
 ## Ghi chú cho dev
 
 - **Block và format:**
   - Học: `explore_groups` (`explore`, năm nhóm; nhóm cuối là "Cùng người lớn"), `word_list` (`new_words`, ba từ core: wetland, pond, migrate).
-  - Chơi: `build_tray` (`tray`): **ba chỗ, ba nhóm `required`** (hồ núi lửa hai món, hồ sông băng một món, hồ do sông một món), một nhóm `limit` hai món, bảy món. Kệ có ba nhóm `required` lần đầu ở Discoverer: dev kiểm app xếp đủ ba nhãn nhóm, dòng điều kiện không tràn trên iPhone 16.
-  - Khởi động: ba câu `true_false` (w1 Đúng, `recall_from.lesson: song-ho-va-vong-tuan-hoan-nuoc/song-boi-dat`; w2 Sai, `dai-duong/ca-voi-va-rua-bien-di-xa`; w3 Đúng, `nuoc-doi-dang/bang-o-hai-cuc-va-tren-nui-cao`). DOK 1. Bài 3 chủ đề này chưa có id: chạy `ids` theo thứ tự.
+  - Chơi (29/11, SK-079): `sort_into_groups` (`tray`), ba giỏ cùng lúc `tray_glacier` (hai thẻ: `tray_glacier_lake`, `tray_great_lakes`), `tray_volcano` (hai: `tray_crater`, `tray_bien_ho`), `tray_river` (một: `tray_oxbow`); năm thẻ, không món bẫy; giỏ và thẻ có nhãn chữ EN/VI; mọi thẻ có `feedback`. Khoá bỏ: `tray_rapids`, `tray_falls`, bốn nhóm `*_group`. Khoá mới: ba giỏ, `tray_great_lakes`.
+  - Khởi động: w1 `single_choice` (ba lựa chọn, `recall_from.lesson: song-ho-va-vong-tuan-hoan-nuoc/song-boi-dat`), w2, w3 `true_false` (w2 Sai, `dai-duong/ca-voi-va-rua-bien-di-xa`; w3 Đúng, `nuoc-doi-dang/bang-o-hai-cuc-va-tren-nui-cao`). DOK 1. Bài 3 chủ đề này chưa có id: chạy `ids` theo thứ tự.
   - Quiz: `single_choice` (q1, ba lựa chọn), `fill_blank_bank` (q2), `multi_choice` (q3, bốn lựa chọn, hai đúng), `order_sequence` (q4, ba thẻ), `true_false` (q5 Đúng; q6 Sai, `speaker: na`, `misconception: all_lakes_dug_by_people`). Năm format. DOK 1, 1, 2, 2, 2, 3.
 - **Tham chiếu:** `topic: song-ho-va-vong-tuan-hoan-nuoc`; `misconception: all_lakes_dug_by_people` (key mới ở `_topic.md`).
-- **Màn Chơi, ví dụ để kiểm:**
-  - chạm Hồ Crây-tơ, Hồ dưới sông băng, Hồ hình móng ngựa → đạt;
-  - chạm Suối chảy xiết → `has_limited`;
-  - chạm Hồ Crây-tơ, Hồ nhỏ nước đục, Hồ dưới sông băng → `full` và `missing.tray_river_group`; bỏ Hồ nhỏ nước đục, đặt Hồ hình móng ngựa → đạt.
-- **Dòng điều kiện màn Chơi:** "Cần đủ Hồ núi lửa, Hồ sông băng, Hồ do sông · Nước đang chảy".
+- **Màn Chơi, ví dụ để kiểm (29/11, giỏ cùng lúc):** mở màn → app đọc `start`; nhấc Ngũ Đại Hồ, thả vào "Do sông" → nảy về kệ, in `feedback` "Think back: what dug the Great Lakes long ago?"; thả lại vào "Do sông" lần hai → giỏ "Do sông băng" sáng; thả vào "Do sông băng" → nằm trong giỏ; xếp hết năm thẻ → `done`, +10 XP `xp_game_complete`.
+- ~~Dòng điều kiện màn Chơi~~ (khay đã bỏ, SK-078).
 - **Số từ EN trên một màn:** Học khoảng năm mươi từ (mục tiêu mười, hướng dẫn ba, năm nhãn mười hai, câu dài nhất mười bảy ở ô How lakes form (hai câu), ô Từ mới khoảng năm), quá ba mươi; bài có ô "Cùng người lớn" được vượt (SK-068 mục B luật 6). Quiz nhiều chữ nhất: q6 (khoảng hai mươi lăm).
 - **Giọng đọc:** chuỗi VI không chữ số, không ký hiệu, không dấu "—". Nghe thử VI "Bai-can", "Crây-tơ", "Plây-cu", "Biển Hồ", "Pan-ta-nan", "Bra-xin", "Ê-vơ-glây", "Tràm Chim", "sếu đầu đỏ", "vùng ngập nước", "lau sậy". Nghe thử EN "Baikal", "Crater Lake", "Bien Ho", "Pleiku", "Pantanal", "Everglades", "Tram Chim", "wetland", "migrate".
 - **Từ EN có thể ngoài Starters/Movers:** wetland, pond, migrate, marsh, hollow, glacier, volcano, sponge, wading, crane, reeds, sticky, suddenly.

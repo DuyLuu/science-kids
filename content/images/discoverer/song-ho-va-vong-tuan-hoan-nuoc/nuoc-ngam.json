@@ -71,53 +71,6 @@
       "license_url": "https://commons.wikimedia.org/wiki/File:Oasis_in_Libya.jpg",
       "note": "SK-068 (designer 24/11). Sfivat (PD, tự phát hành), Um el Ma, Xa-ha-ra, Li-bi. Câu tả ảnh thật: \"A pool with palm trees and reeds below tall sand dunes\" · \"Hồ nước có cây cọ, lau sậy dưới đồi cát cao\"."
     },
-    "tray.tray_seep": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Lost_Maples_Spring_2022.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Lost_Maples_Spring_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Lost Maples Spring 2022",
-      "author": "Larry D. Moore",
-      "license": "CC BY 4.0",
-      "license_url": "https://creativecommons.org/licenses/by/4.0",
-      "crop": {
-        "left": 0.3,
-        "top": 0,
-        "width": 0.5625,
-        "height": 1
-      },
-      "note": "SK-068 designer sửa theo tester vòng 2 (25/11). Larry D. Moore (CC BY 4.0), mạch nước Lost Maples, Texas: nước rỉ ra dưới gờ đá vôi có dương xỉ, chảy thành dòng mảnh xuống vũng nước trong; không ống, máng, người. Thay Cave Spring mượn bài 1 (tester vòng 2: không thấy nước). Cắt vuông. q2_groundwater dùng lại. Nguồn 3556x2000. Câu tả ảnh thật: \"Spring water trickling from under a rock into a pool\" · \"Nước mạch rỉ ra dưới tảng đá, chảy vào vũng nước\"."
-    },
-    "tray.tray_puddle": {
-      "same_as": "tray_puddle",
-      "lesson": "da-va-dat/duoi-lop-dat-la-gi"
-    },
-    "tray.tray_oasis": {
-      "same_as": "learn.explore.explore_oasis"
-    },
-    "tray.tray_spring_pool": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Blautopf_in_Blaubeuren_(3).jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Blautopf_in_Blaubeuren_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Blautopf in Blaubeuren (3)",
-      "author": "Immanuel Giel",
-      "license": "CC0 1.0",
-      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-      "note": "SK-068 (designer 24/11). Immanuel Giel (CC0), Blautopf, góc khác. Lệch brief: không thấy đáy cát gợn. Câu tả ảnh thật: \"A clear blue spring pool seen between tree trunks\" · \"Hồ mạch nước xanh biếc nhìn qua các thân cây\"."
-    },
-    "tray.tray_rain": {
-      "same_as": "q2.q2_rain",
-      "lesson": "nuoc-doi-dang/nong-len-lanh-di"
-    },
-    "tray.tray_oasis2": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:49_Palms_Oasis_(53732413071).jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/49_Palms_Oasis_%2853732413071%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "49 Palms Oasis (53732413071)",
-      "author": "Joshua Tree National Park",
-      "license": "Public domain",
-      "license_url": "https://commons.wikimedia.org/wiki/File:49_Palms_Oasis_(53732413071).jpg",
-      "note": "SK-068 (designer 24/11). NPS Joshua Tree (PD), ốc đảo 49 Palms, Mỹ. Lệch brief: không thấy vũng nước (nước mạch nằm dưới tán cọ), không phải sa mạc cát, chụp ngang tầm. Câu tả ảnh thật: \"A grove of green palm trees among dry, rocky desert hills\" · \"Một khóm cọ xanh giữa đồi đá khô sa mạc\"."
-    },
     "q1": {
       "same_as": "explore_around",
       "lesson": "nuoc-doi-dang/the-ran-long-va-khi"
@@ -179,7 +132,20 @@
       "lesson": "da-va-dat/vo-trai-dat"
     },
     "q2.q2_groundwater": {
-      "same_as": "tray.tray_seep"
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Lost_Maples_Spring_2022.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Lost_Maples_Spring_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Lost Maples Spring 2022",
+      "author": "Larry D. Moore",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "crop": {
+        "left": 0.3,
+        "top": 0,
+        "width": 0.5625,
+        "height": 1
+      },
+      "note": "SK-068 designer sửa theo tester vòng 2 (25/11). Larry D. Moore (CC BY 4.0), mạch nước Lost Maples, Texas: nước rỉ ra dưới gờ đá vôi có dương xỉ, chảy thành dòng mảnh xuống vũng nước trong; không ống, máng, người. Thay Cave Spring mượn bài 1 (tester vòng 2: không thấy nước). Cắt vuông. q2_groundwater dùng lại. Nguồn 3556x2000. Câu tả ảnh thật: \"Spring water trickling from under a rock into a pool\" · \"Nước mạch rỉ ra dưới tảng đá, chảy vào vũng nước\". Designer 29/11 chiều (SK-080): khoá cũ tray.tray_seep (khay bỏ), ảnh gốc nay ở câu q2."
     },
     "q2.q2_river_water": {
       "same_as": "explore_water",
@@ -339,6 +305,68 @@
       "license": "CC BY 2.0",
       "license_url": "https://creativecommons.org/licenses/by/2.0",
       "note": "SK-068 (designer 24/11). David Stanley (CC BY 2.0), hồ Gaberoun, Li-bi. Lệch brief: không thấy hàng cọ soi bóng rõ. Ảnh hồ Mandara (CC BY 2.0) bị loại vì trang không ghi tác giả. Câu tả ảnh thật: \"A desert lake with palm trees and a tall sand dune behind\" · \"Hồ giữa sa mạc có cây cọ, đồi cát cao phía sau\"."
+    },
+    "arrange.arrange_rain": {
+      "same_as": "q2.q2_rain",
+      "lesson": "nuoc-doi-dang/nong-len-lanh-di",
+      "note": "Designer 29/11 chiều (SK-080): thẻ ráp hình 1:1; ảnh gốc đã gần vuông (lệch ≤ 5 %), dùng lại nguyên crop."
+    },
+    "arrange.arrange_roots": {
+      "source": "Openverse/Flickr",
+      "openverse_id": "f7ad7577-8b72-492a-b1a4-0b44fd16ea00",
+      "source_url": "https://www.flickr.com/photos/94837166@N00/4945357350",
+      "file_url": "https://live.staticflickr.com/4127/4945357350_82e02f6d39_b.jpg",
+      "title": "9: Uprooted plant ready to be plated",
+      "author": "fra-NCIS",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "crop": {
+        "left": 0.1892,
+        "top": 0.22,
+        "width": 0.5851,
+        "height": 0.78
+      },
+      "note": "Designer 29/11 chiều (SK-080): thẻ ráp hình, crop vuông 1:1 (chùm rễ trong đất ở giữa) từ ảnh của da-va-dat/the-nao-la-dat-tot learn.explore.explore_roots; ghi đủ nguồn vì same_as không mang crop riêng."
+    },
+    "arrange.arrange_bedrock": {
+      "source": "Openverse/Flickr",
+      "openverse_id": "49a26633-0179-44ec-bb95-87fcaf5bb70e",
+      "source_url": "https://www.flickr.com/photos/47445767@N05/51943242913",
+      "file_url": "https://live.staticflickr.com/65535/51943242913_4e7a62b656_b.jpg",
+      "title": "Schist (Hartland Formation, Cambrian-Ordovician; Manhattan, New York State, USA) 15",
+      "author": "James St. John",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "crop": {
+        "left": 0.126,
+        "top": 0,
+        "width": 0.748,
+        "height": 1
+      },
+      "note": "Designer 29/11 chiều (SK-080): thẻ ráp hình, crop vuông 1:1 (mặt đá liền, lấy hết chiều cao ảnh gốc (dải cũ chỉ 409 px)) từ ảnh của da-va-dat/duoi-lop-dat-la-gi q1.q1_bedrock; ghi đủ nguồn vì same_as không mang crop riêng."
+    },
+    "arrange.background_image": {
+      "own": {
+        "file": "content/images/own/song-ho-va-vong-tuan-hoan-nuoc/nuoc-ngam.arrange.background_image.jpg",
+        "method": "drawn"
+      },
+      "title": "Layers under the ground, from grass down to rock",
+      "note": "Designer 29/11 chiều (SK-080 đợt 0): nền bảng stack 5:6 (854×1024), xuất từ design/play-ui/export/arrange-bg/nuoc-ngam.svg bằng sharp, bóng paperE nướng sẵn; không chữ, không mũi tên."
+    },
+    "w3.w3_sandstone": {
+      "same_as": "tray.tray_sandstone",
+      "lesson": "da-va-dat/nhin-ky-cac-loai-da",
+      "note": "Designer 29/11 chiều (SK-080 Khởi động mới): mẫu đá ghép 4:3 trên nền trơn, không crop riêng (cùng cách câu w1 bài 3); khung 5:2 cắt bớt nền trên dưới."
+    },
+    "w3.w3_marble": {
+      "same_as": "vocab.marble",
+      "lesson": "da-va-dat/da-nao-cung-hon",
+      "note": "Designer 29/11 chiều (SK-080 Khởi động mới): mẫu đá ghép 4:3 trên nền trơn, không crop riêng (cùng cách câu w1 bài 3); khung 5:2 cắt bớt nền trên dưới."
+    },
+    "w3.w3_granite": {
+      "same_as": "vocab.granite",
+      "lesson": "da-va-dat/nhin-ky-cac-loai-da",
+      "note": "Designer 29/11 chiều (SK-080 Khởi động mới): mẫu đá ghép 4:3 trên nền trơn, không crop riêng (cùng cách câu w1 bài 3); khung 5:2 cắt bớt nền trên dưới."
     }
   }
 }

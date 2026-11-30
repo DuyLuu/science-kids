@@ -440,6 +440,14 @@
     "tray.tray_toy": {
       "same_as": "q6",
       "lesson": "khung-long/trai-dat-rat-lau-ve-truoc"
+    },
+    "tray.tray_fossils": {
+      "same_as": "reward.t_rex",
+      "lesson": "khung-long/trai-dat-rat-lau-ve-truoc"
+    },
+    "tray.tray_not_fossils": {
+      "same_as": "w3.w3_cat",
+      "lesson": "khung-long/khung-long-la-gi"
     }
   }
 }

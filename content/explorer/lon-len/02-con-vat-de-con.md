@@ -8,6 +8,7 @@ est_minutes: 6
 sensitive: false
 archived: false
 ai_draft: true
+thinking_tool: cluster
 ---
 
 ## Tiêu đề
@@ -232,109 +233,95 @@ term_keys: baby, adult
 
 ## Chơi
 
-> Bé chọn ba con non bú sữa mẹ; kệ có mèo con, nghé, lợn con. Đạt khi khay có đủ ba con non bú sữa (SK-072, `fill_no_limit`: không cần mỗi loài một con; đàn mèo con, mèo con, nghé vẫn đạt). Con non nở từ trứng không vào khay: nó trượt về kệ và app đọc `has_limited`. Bỏ "đủ nhóm" không làm mất ý chính (bé vẫn phải tách con non bú sữa khỏi con non nở từ trứng).
-> Món bẫy: gà con và nòng nọc, cũng là con non nhưng nở từ trứng, không bú sữa (nối sang bài 3, bài 4). Kệ bảy món, toàn ảnh chụp.
+> Xếp vào giỏ (`sort_into_groups`, SK-071 bước 2, 29/11, nháp AI; chế độ từng giỏ một): hai giỏ theo cách con non bắt đầu cuộc đời, "Drinks milk" · "Bú sữa" (đàn mèo con, mèo con, đàn chó con mới sinh; 29/11 chiều thay đàn lợn con đang bú, cùng cảnh với ảnh giỏ) và "Hatches" · "Nở từ trứng" (vịt con, nòng nọc; tên giỏ rút gọn 29/11 chiều). Năm thẻ, ba và hai. Thẻ sai không vào giỏ; xếp hết năm thẻ là xong.
+> **Lệch luật "mỗi nhóm `required` một giỏ" (PM chốt qua đêm, Duy xem lại):** ba nhóm cũ "Kitten / Calf / Piglet" là tên loài, tên giỏ gọi đúng tên thẻ (trái quy ước tên giỏ số sáu). Ý chính một, hai (mẹ đẻ ra, con non bú sữa) nằm ở ranh giới với nhóm `limit` cũ "From an egg", nên nhóm đó **thành giỏ thật**, như PM chốt cho lô bước 2. Mọi thẻ có giỏ, nên không có món bẫy.
+> Ảnh giỏ "Drinks milk" là nghé bú trâu mẹ của ô Học "Milk", khác loài với mọi thẻ; vì vậy hai thẻ nghé (bú sữa, trên đồng) bỏ. Ảnh giỏ "Hatches from an egg" là ổ trứng gà trong rơm (`explore_eggs` của *Gọi tên và nhóm động vật* bài ba): ô Học bài này không có ảnh trứng, nở. Vì giỏ là trứng gà, thẻ gà con đổi thành vịt con (`explore_ducklings` của bài ba chủ đề này, bài ngay sau), khác loài, trông khác hẳn ổ trứng. Gà con vẫn là lựa chọn sai của câu q1.
+> Thứ tự giỏ: "Drinks milk" trước (ý của bài, ảnh nghé bú dễ thấy); "Hatches" là giỏ cuối. *(29/11 chiều: thẻ đàn lợn con đang bú đổi thành đàn chó con mới sinh, vì cùng cảnh bú với ảnh giỏ; chỗ bé cần nghĩ nay là thẻ mèo con ngẩng đầu và đàn chó con, ảnh không thấy bú.)*
 
 ### tray
 id: dee9a88e-02ec-47b6-bada-0827d70501b0
-type: build_tray
+type: sort_into_groups
 version: 1
-prompt.en: Babies that drink milk
-prompt.vi: Con non bú sữa mẹ
-capacity: 3
-success_when: fill_no_limit
-messages.start.en: Pick three babies that drink milk.
-messages.start.vi: Em chọn ba con non bú sữa mẹ nhé.
-messages.balanced.en: Great! All three drink their mum's milk.
-messages.balanced.vi: Tuyệt! Cả ba đều bú sữa mẹ.
-messages.has_limited.en: That baby hatched from an egg.
-messages.has_limited.vi: Con non này nở ra từ trứng.
-> Lời nhắn `has_limited` đúng với cả hai món bẫy (gà con, nòng nọc). Lời nhắn `balanced` đúng với mọi bộ ba đạt, kể cả hai món mèo con.
-> SK-072 (25/11): `success_when` đổi sang `fill_no_limit`; bỏ `messages.full` và ba `messages.missing.*`. `start` cũ "Find a kitten, a calf and a piglet." · "Em tìm một mèo con, một nghé và một lợn con nhé." nêu tên ba nhóm, đổi thành lời mời chọn ba con non bú sữa. Sinh lại hai clip `start`.
+prompt.en: Put each baby in its basket.
+prompt.vi: Em xếp mỗi con non vào đúng giỏ nhé.
+messages.start.en: How does each baby start its life?
+messages.start.vi: Mỗi con non bắt đầu cuộc đời thế nào nhỉ?
+messages.done.en: Great! Some drink milk. Some hatch from eggs.
+messages.done.vi: Tuyệt! Có con bú sữa mẹ, có con nở ra từ trứng.
+> `prompt` sáu từ, `start` bảy từ, `done` tám từ EN. `start` không nêu tên giỏ. Lời `balanced`, `has_limited` cũ bỏ (khay SK-072).
 
-#### group tray_kitten
-label.en: Kitten
-label.vi: Mèo con
-color: gi_dong
-role: required
-
-#### group tray_calf
-label.en: Calf
-label.vi: Nghé
+#### group tray_milk
+label.en: Drinks milk
+label.vi: Bú sữa
 color: vang_hoe
-role: required
-
-#### group tray_piglet
-label.en: Piglet
-label.vi: Lợn con
-color: nau_dat
-role: required
-
-#### group tray_egg
-label.en: From an egg
-label.vi: Nở từ trứng
-color: do_son
-role: limit
-
-#### item tray_litter
-label.en: Kittens
-label.vi: Đàn mèo con
-group: tray_kitten
-image.brief: Dùng lại hình `explore_kittens`. Từ khoá tìm ảnh (EN): cat with kittens different colors
-image.alt.en: A cat with her kittens on the grass
-image.alt.vi: Mèo mẹ và đàn mèo con trên cỏ
-
-#### item tray_chick
-label.en: Chick
-label.vi: Gà con
-group: tray_egg
-image.brief: Dùng lại hình `w1_chick` ở bài `goi-ten-va-nhom-dong-vat/chim-va-bo-sat`. Từ khoá tìm ảnh (EN): yellow chick standing ground side view
-image.alt.en: A yellow chick
-image.alt.vi: Gà con lông vàng
-
-#### item tray_calf_milk
-label.en: Calf
-label.vi: Nghé
-group: tray_calf
 image.brief: Dùng lại hình `explore_calf`. Từ khoá tìm ảnh (EN): water buffalo calf suckling
 image.alt.en: A buffalo calf drinking milk
 image.alt.vi: Nghé đang bú sữa
 
+#### group tray_hatch
+label.en: Hatches
+label.vi: Nở từ trứng
+color: nau_dat
+image.brief: Dùng lại hình `explore_eggs` ở bài `goi-ten-va-nhom-dong-vat/chim-va-bo-sat`. Từ khoá tìm ảnh (EN): hen eggs straw nest
+image.alt.en: Eggs in a nest of straw
+image.alt.vi: Trứng trong ổ rơm
+> Sửa 29/11 chiều (tester "Lô nội dung 2" mục c): tên cũ "Hatches from an egg" · "Nở ra từ trứng" bốn từ EN, quá quy ước một tới ba từ. Tên mới "Hatches" · "Nở từ trứng": một từ EN (chữ "hatch" bé học ở bài 3, câu q1 bài này có "not hatched"), VI ba tiếng giữ chữ "trứng" để bé năm tuổi hiểu ngay. Hai tên vẫn cùng dạng động từ ("Drinks milk / Hatches"). Cần sinh lại clip nhãn giỏ EN và VI.
+
+#### item tray_litter
+label.en: Kittens
+label.vi: Đàn mèo con
+group: tray_milk
+image.brief: Dùng lại hình `explore_kittens`. Từ khoá tìm ảnh (EN): cat with kittens different colors
+image.alt.en: A cat with her kittens on the grass
+image.alt.vi: Mèo mẹ và đàn mèo con trên cỏ
+feedback.en: Look at their mum. Who feeds them?
+feedback.vi: Em nhìn mèo mẹ nhé. Ai nuôi các con?
+
+#### item tray_ducklings
+label.en: Ducklings
+label.vi: Vịt con
+group: tray_hatch
+image.brief: Dùng lại hình `explore_ducklings` ở bài `lon-len/con-vat-de-trung`. Từ khoá tìm ảnh (EN): ducklings
+image.alt.en: A group of fluffy ducklings
+image.alt.vi: Đàn vịt con lông tơ
+feedback.en: Look! Do they have beaks?
+feedback.vi: Em nhìn xem, chúng có mỏ không?
+
 #### item tray_kitten_up
 label.en: Kitten
 label.vi: Mèo con
-group: tray_kitten
+group: tray_milk
 image.brief: Dùng lại hình `q4` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): kitten sitting floor looking up
 image.alt.en: A kitten looking up
 image.alt.vi: Mèo con ngẩng đầu nhìn lên
+feedback.en: Think of its mum. Who feeds it?
+feedback.vi: Em nghĩ tới mèo mẹ. Ai nuôi mèo con?
 
 #### item tray_tadpoles
 label.en: Tadpoles
 label.vi: Nòng nọc
-group: tray_egg
+group: tray_hatch
 image.brief: Dùng lại hình `explore_tadpoles` ở bài `goi-ten-va-nhom-dong-vat/ca-va-luong-cu`. Từ khoá tìm ảnh (EN): tadpoles swimming shallow water
 image.alt.en: Tadpoles in water
 image.alt.vi: Nòng nọc dưới nước
+feedback.en: They live in water, like fish.
+feedback.vi: Chúng sống dưới nước, giống con cá.
 
-#### item tray_piglets
-label.en: Piglets
-label.vi: Lợn con
-group: tray_piglet
-image.brief: Dùng lại hình `explore_piglets`. Từ khoá tìm ảnh (EN): piglets nursing sow
-image.alt.en: Piglets drinking milk
-image.alt.vi: Đàn lợn con đang bú
-
-#### item tray_calf_field
-label.en: Calf
-label.vi: Nghé
-group: tray_calf
-image.brief: Dùng lại hình `q3` ở bài `goi-ten-va-nhom-dong-vat/dong-vat-co-vu`. Từ khoá tìm ảnh (EN): water buffalo calf standing field
-image.alt.en: A baby buffalo in a field
-image.alt.vi: Nghé con trên đồng
+#### item tray_puppies
+label.en: Newborn puppies
+label.vi: Chó con mới sinh
+group: tray_milk
+image.brief: Dùng lại hình `explore_born` ở bài `lon-len/vat-song-nao-cung-co-vong-doi`. Từ khoá tìm ảnh (EN): newborn puppies
+image.alt.en: Tiny puppies with closed eyes
+image.alt.vi: Những chú chó con nhỏ xíu, mắt nhắm
+feedback.en: Their eyes are shut. Who feeds them?
+feedback.vi: Mắt chúng còn nhắm. Ai nuôi chúng nhỉ?
+> Sửa 29/11 chiều (tester "Lô nội dung 2" mục a): thẻ cũ `tray_piglets` (đàn lợn con đang bú) cùng cảnh bú sữa với ảnh giỏ (nghé bú trâu mẹ): bé xếp theo cảnh giống, không cần nghĩ. Thẻ mới là đàn chó con mới sinh, mắt còn nhắm (ảnh của câu w2 bài này, gốc ở bài 1): con non của thú, ảnh không thấy cảnh bú, bé phải biết chó con bú sữa mẹ (ví dụ ô Học "kittens and puppies, too"). Ảnh nay hai chỗ trong bài (w2, thẻ). Ô Học lợn mẹ giữ; mục chọn ảnh `tray.tray_piglets` (crop vuông) không còn chỗ trỏ trong bài này, giữ lại cho designer quyết. `feedback` bảy từ EN, không chữ của tên giỏ ("drink", "milk", "bú", "sữa").
+> `feedback` năm tới tám từ EN, chỉ chỗ cần nhìn (mẹ, mỏ, nơi sống) hay gợi nhớ, không chứa chữ của tên giỏ đúng ở EN lẫn VI ("drink", "milk", "bú", "sữa"; "hatch", "egg", "nở", "trứng"). Tên giỏ VI là "Bú sữa" (không "Bú sữa mẹ") để câu gợi ý ba thẻ giỏ đầu nói được "mèo mẹ", "lợn mẹ". Hai thẻ giỏ cuối (vịt con, nòng nọc) là hai thẻ bé có thể chạm sai khi giỏ "Drinks milk" đang mở: mỏ (chim đẻ trứng, *Gọi tên và nhóm động vật* bài ba) và sống dưới nước như cá (bài bốn) gợi lại cách bắt đầu cuộc đời mà không nói đáp án.
 
 ## Quiz
 
-> Sáu câu, dễ tới khó. DOK từ q1 tới q6: 1, 1, 1, 2, 2, 2. Ba format: `single_choice` (q1, q5; ba lựa chọn), `true_false` (q2 Đúng, q3 Sai, q6 Sai), `order_sequence` (q4, ba thẻ hình vẽ).
+> Sáu câu, dễ tới khó. DOK từ q1 tới q6: 1, 1, 1, 2, 2, 2. Ba format: `single_choice` (q1, q2, q5; ba lựa chọn), `true_false` (q3 Sai, q6 Sai), `order_sequence` (q4, ba thẻ hình vẽ). *(q2 đổi TF → SC 29/11 tối, SK-081.)*
 > Hình câu `single_choice` và `order_sequence` là hàng rào tre trung tính. Câu nào cũng tự đủ nghĩa khi chỉ nghe.
 
 ### q1
@@ -353,7 +340,7 @@ explanation_correct.en: Yes! Piglets are born, then drink milk.
 explanation_correct.vi: Đúng rồi! Lợn con do mẹ đẻ ra, rồi bú sữa mẹ.
 explanation_wrong.en: The answer is the piglets. Their mum had them.
 explanation_wrong.vi: Đáp án là đàn lợn con. Lợn mẹ đẻ ra chúng.
-> DOK 1: nhớ lại ô Mum gives birth. Hai lựa chọn sai đều nở từ trứng, nên "not hatched" trong câu EN là gợi nghĩa, không phải bẫy phủ định. Ba ảnh bé đã gặp ở ô Học và kệ Chơi hôm nay.
+> DOK 1: nhớ lại ô Mum gives birth. Hai lựa chọn sai đều nở từ trứng, nên "not hatched" trong câu EN là gợi nghĩa, không phải bẫy phủ định. Ba ảnh bé đã gặp ở ô Học và kệ Chơi hôm nay. *(SK-071 bước 2, 29/11: thẻ gà con bỏ khỏi Chơi; đàn lợn con, nòng nọc vẫn là thẻ, nên đáp án vẫn là ảnh quen, không phải ảnh lạ duy nhất. 29/11 chiều: đàn lợn con không còn là thẻ Chơi, nhưng vẫn là ô Học "Mum gives birth" hôm nay, nên đáp án vẫn là ảnh quen.)*
 
 #### option q1_chick
 correct: false
@@ -385,24 +372,52 @@ image.alt.vi: Nòng nọc dưới nước
 
 ### q2
 id: 3d5c858b-148b-4d02-9501-6a6fd56c3931
-format: true_false
+format: single_choice
 version: 1
 dok: 1
-prompt.en: A calf grows into a buffalo.
-prompt.vi: Nghé lớn lên thành con trâu.
+prompt.en: Which one is an adult?
+prompt.vi: Con nào là con vật đã lớn?
+image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
+image.alt.en: A bamboo fence in a garden
+image.alt.vi: Hàng rào tre trước khu vườn
+hint.en: Look for the one that is all grown up.
+hint.vi: Em tìm con đã lớn hẳn nhé.
+explanation_correct.en: Yes! A kitten grows into an adult cat.
+explanation_correct.vi: Đúng rồi! Mèo con lớn lên thành mèo lớn.
+explanation_wrong.en: The answer is the cat. It is an adult.
+explanation_wrong.vi: Đáp án là con mèo. Mèo đã lớn rồi.
+> **E2 29/11 tối (SK-082 danh sách Quiz Explorer, #8 2·q2):** danh sách đề xuất đổi câu TF cũ "A calf grows into a buffalo." sang SC, ý 2.2, có từ `core` "adult". E1a đã đổi sang SC "Which one is a calf?" (lý do ở dòng dưới) nhưng chưa có "adult"; E2 đổi chữ câu sang "Which one is an adult?" (cùng ô, SC, DOK 1, ý 2.2: con non lớn lên thành con vật đã lớn). Hai con non (nghé, chó con mới sinh) là lựa chọn sai; đáp án là mèo lớn (ô Kittens "A kitten grows into a cat."). Không dùng trâu (đáp án câu q5 cũ; q5 nay hỏi ý 2.1 nhưng vẫn có trâu). Câu thay, giữ `id` cũ của ô (gắn lại 29/11 đêm), cần `tts` `prompt`, `hint`, giải thích, nhãn và `feedback` lựa chọn (`q2_cat` mới; `q2_calf` nay là lựa chọn sai, `feedback` mới). Đáp án đúng vẫn ở chỗ một trong file.
+> *(E1a, 29/11 tối, lịch sử:)* câu cũ `true_false` "A calf grows into a buffalo." (Đúng) đổi sang `single_choice` "Which one is a calf?", cùng vai, vì dãy sáu format của bài 1 tới 5 trước đây giống hệt nhau và câu cũ nói sẵn đáp án câu q5.
+
+#### option q2_cat
+correct: true
+label.en: cat
+label.vi: con mèo
+image.brief: Dùng lại hình `w3_cat` ở bài `khung-long/khung-long-la-gi`. Từ khoá tìm ảnh (EN): tabby cat on step side view
+image.alt.en: A cat on a step
+image.alt.vi: Con mèo trên bậc thềm
+
+#### option q2_calf
+correct: false
+feedback.en: A calf is a baby. It still drinks milk.
+feedback.vi: Nghé còn bé. Nghé vẫn bú sữa mẹ.
+label.en: calf
+label.vi: con nghé
 image.brief: Dùng lại hình `explore_calf`. Từ khoá tìm ảnh (EN): water buffalo calf suckling
 image.alt.en: A buffalo calf drinking milk
 image.alt.vi: Nghé đang bú sữa
-answer: true
-hint.en: Look at the calf and its mum.
-hint.vi: Em nhìn chú nghé và trâu mẹ nhé.
-explanation_correct.en: Yes! It drinks milk and grows big.
-explanation_correct.vi: Đúng rồi! Nghé bú sữa rồi lớn dần.
-explanation_wrong.en: This is true. A calf becomes a buffalo.
-explanation_wrong.vi: Câu này đúng. Nghé lớn lên thành trâu.
-feedback_false.en: A calf looks like a small buffalo.
-feedback_false.vi: Nghé trông như một con trâu nhỏ.
-> DOK 1: nhớ lại ô Milk: ảnh nghé bên trâu mẹ và câu chính "Babies drink milk and grow up." (từ SK-070 lô 3 ví dụ ba "it grows into a big buffalo" không còn được đọc). Hình câu này là chính ảnh đó.
+
+#### option q2_puppies
+correct: false
+feedback.en: These puppies were just born.
+feedback.vi: Đàn chó con này vừa mới sinh.
+label.en: puppies
+label.vi: chó con
+image.brief: Dùng lại hình `explore_born` ở bài `lon-len/vat-song-nao-cung-co-vong-doi`. Từ khoá tìm ảnh (EN): newborn puppies
+image.alt.en: Tiny puppies with closed eyes
+image.alt.vi: Những chú chó con nhỏ xíu, mắt nhắm
+> `alt` ba lựa chọn tả đồng đều. Ảnh chó con mới sinh ba chỗ trong bài (w2, thẻ Chơi, câu này). E2: bỏ lựa chọn mèo con (`q2_kitten`, ảnh `q4` của *Gọi tên và nhóm động vật* bài một; mèo con cạnh mèo lớn dễ thành "chọn con to hơn"), `feedback` chó con viết lại để nói "vừa sinh" (con non), cần `tts`.
+> Designer: `q2.q2_kitten` (crop 5:2 riêng, SK-071 mục "designer 29/11 tối") không còn chỗ trỏ ở bài này; thêm mục `q2.q2_cat` (crop 5:2 từ `w3_cat` của `khung-long/khung-long-la-gi`; bài này câu q5 cũ đã có mục cùng ảnh nếu còn).
 
 ### q3
 id: f014f51d-029f-484b-9041-0fd5ecb2d552
@@ -471,28 +486,29 @@ id: 1cf34fcb-9d05-4cc6-ac74-62272e8d0574
 format: single_choice
 version: 1
 dok: 2
-prompt.en: A calf grows up. What will it be?
-prompt.vi: Nghé lớn lên sẽ thành con gì?
+prompt.en: Like a pig mum, which mum gives birth?
+prompt.vi: Giống lợn mẹ, con mẹ nào đẻ ra con?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
 image.alt.en: A bamboo fence in a garden
 image.alt.vi: Hàng rào tre trước khu vườn
-hint.en: Think of the calf and its mum.
-hint.vi: Em nghĩ tới chú nghé và trâu mẹ nhé.
-explanation_correct.en: Yes! A calf grows into a big buffalo.
-explanation_correct.vi: Đúng rồi! Nghé lớn lên thành con trâu to.
-explanation_wrong.en: The answer is the buffalo. Calves become buffaloes.
-explanation_wrong.vi: Đáp án là con trâu. Nghé lớn lên thành trâu.
-> DOK 2: áp ý "con non lớn lên thành con giống loài mẹ" vào nghé. Ba ảnh trưởng thành bé đã gặp từ chủ đề số một. Gợi ý không nói "con trông giống mẹ" (bài 4 dạy có con non không giống bố mẹ).
+hint.en: Think of the calf drinking its mum's milk.
+hint.vi: Em nghĩ tới chú nghé bú sữa trâu mẹ nhé.
+explanation_correct.en: Yes! A buffalo mum gives birth to a calf.
+explanation_correct.vi: Đúng rồi! Trâu mẹ đẻ ra nghé con.
+explanation_wrong.en: The answer is the buffalo. It gives birth to a calf.
+explanation_wrong.vi: Đáp án là con trâu. Trâu mẹ đẻ ra nghé.
+> **E2 29/11 tối (SK-082 danh sách Quiz Explorer, #8 2·q5):** câu cũ "A calf grows up. What will it be?" (ý 2.2) thay bằng câu hỏi ý chính một (2.1 mẹ đẻ ra con, trước chỉ có câu DOK 1). `## Lộ trình` ghi câu 5 là `single_choice`: câu mới **giữ SC**, không đổi khoá format; không chuyển sang q4 (`order_sequence` cũ em bé → trẻ em → người lớn, ý 2.3 duy nhất ở DOK 2). Câu thay, giữ `id` cũ của ô (gắn lại 29/11 đêm), cần `tts` `prompt`, `hint`, giải thích, nhãn và `feedback` lựa chọn đổi (`q5_frog` mới, `q5_hen` `feedback` mới).
+> DOK 2: áp ý "lợn mẹ, mèo mẹ đẻ ra con" (ô Mum gives birth) sang một con vật khác; ảnh ô Milk là nghé bú trâu mẹ, nên bé suy được trâu mẹ đẻ con. Gà mái và ếch là hai con vật đẻ trứng bé đã gặp (chủ đề số một; Chơi bài này có giỏ con nở từ trứng). Đáp án đúng vẫn ở chỗ hai trong file.
 
-#### option q5_cat
+#### option q5_frog
 correct: false
-feedback.en: A kitten grows into a cat.
-feedback.vi: Mèo con lớn lên thành mèo.
-label.en: cat
-label.vi: con mèo
-image.brief: Dùng lại hình `w3_cat` ở bài `khung-long/khung-long-la-gi`. Từ khoá tìm ảnh (EN): tabby cat on step side view
-image.alt.en: A cat on a step
-image.alt.vi: Con mèo trên bậc thềm
+feedback.en: A frog lays eggs in the water.
+feedback.vi: Ếch đẻ trứng dưới nước.
+label.en: frog
+label.vi: con ếch
+image.brief: Dùng lại hình `q4_frog` ở bài `khung-long/khung-long-la-gi`. Từ khoá tìm ảnh (EN): rice field frog Hoplobatrachus front view
+image.alt.en: A frog seen from the front
+image.alt.vi: Con ếch nhìn từ phía trước
 
 #### option q5_buffalo
 correct: true
@@ -504,8 +520,8 @@ image.alt.vi: Con trâu
 
 #### option q5_hen
 correct: false
-feedback.en: A chick grows into a hen.
-feedback.vi: Gà con lớn lên thành gà.
+feedback.en: A hen lays eggs. Chicks hatch out.
+feedback.vi: Gà mái đẻ trứng. Gà con nở ra.
 label.en: hen
 label.vi: gà mái
 image.brief: Dùng lại hình `w3_hen` ở bài `khung-long/khung-long-la-gi`. Từ khoá tìm ảnh (EN): brown hen standing farmyard side view
@@ -607,17 +623,31 @@ image.alt.vi: Đàn lợn con đang bú
 - **Loại hình:** ảnh chụp thật, trừ bộ bốn hình tự vẽ người (ô People `explore_humans`, ba thẻ q4 `q4_baby`, `q4_child`, `q4_adult`; SK-053 quyết định 8; mục `own`, `changes: ["drawn"]`, credit "Science Kids"). Bốn hình cùng nét, cùng nền kem, không vẽ nét mặt, không chữ. Em bé mặc quần áo (không em bé trần).
 - **Ảnh mới, hình gốc của cả chủ đề:** lợn mẹ cho đàn con bú (`explore_piglets`; bài 3 w2, kệ Chơi bài 3 dùng lại), nghé bú trâu mẹ (`explore_calf`; bài 4 ô Like mum dùng lại).
 - **Ảnh mới chỉ dùng ở bài này:** mèo mẹ với đàn mèo con (`explore_kittens`; ảnh đã chọn 19/11: mèo mẹ vằn xám, ba mèo con đen đang bú trên cỏ, có con khác màu mẹ).
-- **Ảnh dùng lại:** *Gọi tên và nhóm động vật* bài 1 `w1` (hàng rào tre, hình câu w1, w2, q1, q4, q5), `q4` mèo con (món Chơi), bài 2 `q3` nghé (món Chơi), bài 3 `w1_chick` (món Chơi, q1), bài 4 `explore_tadpoles` (món Chơi, q1); bài 1 chủ đề này `explore_old`, `explore_born` (w2); Discoverer *Khủng long* `w3_cat` (w1, q5), `w3_hen` (w1, q5), `w1_buffalo` (q5).
+- **Ảnh dùng lại:** *Gọi tên và nhóm động vật* bài 1 `w1` (hàng rào tre, hình câu w1, w2, q1, q4, q5), `q4` mèo con (món Chơi), bài 2 `q3` nghé (món Chơi), bài 3 `w1_chick` (món Chơi, q1), bài 4 `explore_tadpoles` (món Chơi, q1); bài 1 chủ đề này `explore_old`, `explore_born` (w2); Discoverer *Khủng long* `w3_cat` (w1, q5), `w3_hen` (w1, q5), `w1_buffalo` (q5). *(Danh sách trước SK-071; chỗ dùng ở màn giỏ xem hai mục dưới.)*
+- **Màn giỏ (SK-071 bước 2):** giỏ "Drinks milk" là nghé bú trâu mẹ của ô Học (thẻ: đàn mèo con, mèo con ngẩng đầu, đàn chó con mới sinh `lon-len/vat-song-nao-cung-co-vong-doi` `explore_born`; 29/11 chiều thay đàn lợn con); giỏ "Hatches" là ổ trứng gà trong rơm `goi-ten-va-nhom-dong-vat/chim-va-bo-sat` `explore_eggs` (thẻ: vịt con `lon-len/con-vat-de-trung` `explore_ducklings`, nòng nọc). Ảnh giỏ khung vuông `tray_item`; giỏ nghé phải thấy rõ nghé đang bú; giỏ trứng không thấy gà, không thấy gà con. Bỏ thẻ gà con (`w1_chick` còn ở q1), hai thẻ nghé (`explore_calf` thành ảnh giỏ; `goi-ten-va-nhom-dong-vat/dong-vat-co-vu` `q3` không còn dùng ở bài này). Không ảnh mới.
+- **Số chỗ dùng mỗi ảnh trong bài** (luật 7 tối đa ba chỗ), các ảnh của màn giỏ; chốt sau khi phiên chính chạy `images check`:
+
+  | Ảnh (gốc) | Chỗ dùng trong bài | Số chỗ |
+  | --- | --- | --- |
+  | `explore_calf` nghé bú | ô Học "Milk", giỏ "Drinks milk", q2 | 3 |
+  | `chim-va-bo-sat/explore_eggs` ổ trứng | giỏ "Hatches" | 1 |
+  | `vat-song-nao-cung-co-vong-doi/explore_born` chó con mới sinh | w2, thẻ | 2 (từ 29/11 chiều) |
+  | `con-vat-de-trung/explore_ducklings` vịt con | thẻ | 1 |
+  | `explore_kittens` mèo mẹ và mèo con | ô Học "Kittens", thẻ, từ `kitten` | 3 |
+  | `con-vat-nuoi-trong-nha/q4` mèo con | thẻ | 1 |
+  | `ca-va-luong-cu/explore_tadpoles` nòng nọc | thẻ, q1 | 2 |
+  | `chim-va-bo-sat/w1_chick` gà con | q1 | 1 |
+  | `explore_piglets` lợn con | ô Học, q1, q3, từ `piglet`, thẻ thưởng | 5 (29/11 chiều bỏ thẻ; quá luật 7 từ trước, không do giỏ; SK-077) |
 - **`alt` riêng:** w2 `w2_old` dùng `explore_old` với `alt` "A pet with a grey face" · "Con vật có mõm bạc" (19/11, tester c7).
 - **Không có:** cảnh đang sinh, máu, nhau thai, con vật bị giết mổ, lợn ở chợ, thẻ tai có chữ. Lợn ở chuồng sạch.
 - **Ảnh khó:** nghé đang bú trâu mẹ (đúng trâu nước, không phải bò); mèo con khác màu mẹ trong cùng một ảnh.
-- **Màu:** Học: mẹ đẻ ra `nau_dat`, bú sữa `vang_hoe`, mèo con `gi_dong`, con người `cham`. Chơi: mèo con `gi_dong`, nghé `vang_hoe`, lợn con `nau_dat`, nở từ trứng `do_son`.
+- **Màu:** Học: mẹ đẻ ra `nau_dat`, bú sữa `vang_hoe`, mèo con `gi_dong`, con người `cham`. Giỏ: bú sữa `vang_hoe`, nở từ trứng `nau_dat`.
 
 ## Ghi chú cho dev
 
-- **Block và format:** Học `explore_groups` bốn nhóm + `word_list` (baby, adult). Chơi `build_tray` ba chỗ, ba nhóm `required`, một nhóm `limit`, bảy món. Khởi động `single_choice` hai lựa chọn (w1, w2). Quiz `single_choice` (q1, q5; ba lựa chọn), `true_false` (q2 Đúng, q3 Sai, q6 Sai), `order_sequence` (q4). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`grown_ups_never_babies`). Không có `labels` ở câu `true_false`.
+- **Block và format:** Học `explore_groups` bốn nhóm + `word_list` (baby, adult). Chơi `sort_into_groups` (SK-071 bước 2): hai giỏ (`tray_milk`, `tray_hatch`, theo thứ tự mở), năm thẻ, không món bẫy. Khởi động `single_choice` hai lựa chọn (w1, w2). Quiz `single_choice` (q1, q5; ba lựa chọn), `true_false` (q2 Đúng, q3 Sai, q6 Sai), `order_sequence` (q4). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`grown_ups_never_babies`). Không có `labels` ở câu `true_false`.
 - **`order_sequence` q4:** thứ tự đúng `q4_baby`, `q4_child`, `q4_adult`; ba thẻ hình vẽ.
-- **Màn Chơi, ví dụ để kiểm (SK-072, `fill_no_limit`):** Đàn mèo con, Nghé (bú sữa), Lợn con → `balanced`; Mèo con, Đàn mèo con, Nghé → `balanced`; Nghé, Lợn con (hai món) → `start`; đưa Gà con hay Nòng nọc vào → món bị từ chối, trượt về kệ, app đọc `has_limited`, khay không đổi.
+- **Màn Chơi, ví dụ để kiểm (`sort_into_groups`, từng giỏ một):** mở màn → `start`, giỏ "Drinks milk" mở; chạm Vịt con → thẻ về kệ, đọc `feedback` ("Look! Do they have beaks?"); chạm Đàn mèo con, Mèo con, Chó con mới sinh → vào giỏ, giỏ đóng, giỏ "Hatches" mở; chạm Vịt con, Nòng nọc → `done` và mũi tên sang Quiz.
 - **Khởi động trỏ:** w1 → `goi-ten-va-nhom-dong-vat/dong-vat-co-vu` (đã có id), w2 → `lon-len/vat-song-nao-cung-co-vong-doi` (chạy `ids` bài 1 trước).
 - **Thưởng:** `set: life_cycles`.
 - **Từ EN có thể ngoài Starters/Movers:** piglet, calf, kitten, buffalo, born, give birth, hatched, grown-up, adult, tadpoles, petting.

@@ -164,7 +164,7 @@ sentence.en: Reptiles have dry skin with scales.
 sentence.vi: Bò sát có da khô phủ vảy.
 fact.en: Crocodiles are reptiles with big, tough scales.
 fact.vi: Cá sấu là bò sát, có lớp vảy to và cứng.
-> [CẦN KIỂM] Cá sấu là bò sát; da có vảy to, dày, cứng. Nguồn (đã mở 25/11): Animal Diversity Web, "Crocodylia", https://animaldiversity.org/accounts/Crocodylia/ ("heavy scales which function as armor"); Animal Diversity Web, "Crocodylus siamensis", https://animaldiversity.org/accounts/Crocodylus_siamensis/ (cá sấu Xiêm thuộc lớp Reptilia).
+> Đã kiểm E2 (kiến thức phổ thông): Cá sấu là bò sát; da có vảy to, dày, cứng. Nguồn (đã mở 25/11): Animal Diversity Web, "Crocodylia", https://animaldiversity.org/accounts/Crocodylia/ ("heavy scales which function as armor"); Animal Diversity Web, "Crocodylus siamensis", https://animaldiversity.org/accounts/Crocodylus_siamensis/ (cá sấu Xiêm thuộc lớp Reptilia).
 > `fact` mang ý của ví dụ bốn ("a crocodile by the river"): câu q2 ("A crocodile lays eggs.", gợi ý "Is a crocodile a reptile?") và câu w2 bài sáu ("Which one is a reptile?", cá sấu) cần (ngoại lệ luật 4). Câu nói cụ thể một con, không chép chữ ý chính hai. Luật 7: ảnh con thằn lằn, không thấy cá sấu. Không trùng `fact` thẻ thạch sùng.
 image.brief: Dùng lại hình `w3_lizard` ở bài `khung-long/khung-long-la-gi`. Từ khoá tìm ảnh (EN): common sun skink Eutropis multifasciata on rock
 image.alt.en: A lizard on a rock
@@ -219,6 +219,7 @@ term_keys: bird, reptile, feathers
 > - Giỏ "Bird" ôm cả chim bay lẫn chim không bay, đúng ý chính một ("Birds have feathers, wings and a beak").
 > **Bỏ hai món bẫy** (dơi, ếch; nhóm "Not a bird or reptile"), theo Duy chốt 25/11. Ý của bẫy cũ đã có ở Quiz: dơi không phải chim (câu q6, lựa chọn sai), ếch không phải bò sát (câu q5, lựa chọn sai; câu q1). Không cần đề xuất câu mới.
 > Ảnh giỏ: "Bird" là con vịt của ô Học "Birds" (khác loài với chim sẻ, cò, chim cánh cụt). "Reptile" là cá sấu, con vật mà `fact` ô "Reptiles" nói tới ("Crocodiles are reptiles with big, tough scales"), ảnh có ở câu q2. Ảnh ô "Reptiles" là thằn lằn, trông gần giống thẻ thạch sùng, nên không dùng.
+> **Thứ tự giỏ** (ghi 29/11 chiều, tester SK-071 "Lô nội dung 2" mục d; thứ tự không đổi): "Bird" mở trước: lông vũ, cánh, mỏ dễ thấy nhất, và giỏ có ba thẻ. Lúc giỏ này mở, bé phải nhận chim cánh cụt là chim (chỗ sửa `all_birds_fly`) và để thạch sùng, rùa lại. "Reptile" là giỏ cuối.
 
 ### tray
 id: 5517b6e5-f3e3-46c7-b910-64cc8c3fd412
@@ -305,6 +306,7 @@ feedback.vi: Em nhìn chân của nó. Có lông vũ không?
 
 ## Quiz
 
+> Hình tư duy: cluster (lộ trình ở `_topic.md`).
 > Sáu câu, dễ tới khó. DOK từ q1 tới q6: 1, 1, 1, 2, 2, 2. Ba format: `single_choice` (q1, q3, q5, q6; ba lựa chọn), `true_false` (q2), `order_sequence` (q4).
 
 ### q1
@@ -371,7 +373,7 @@ explanation_wrong.en: This is true. Crocodiles lay eggs.
 explanation_wrong.vi: Câu này đúng. Cá sấu đẻ trứng.
 feedback_false.en: A mother crocodile lays eggs on land.
 feedback_false.vi: Cá sấu mẹ đẻ trứng trên bờ.
-> [CẦN KIỂM] Mọi loài cá sấu đều đẻ trứng (biên tập nhớ). Câu hỏi chọn cá sấu để khỏi vướng "phần lớn bò sát".
+> Đã kiểm E2 (kiến thức phổ thông): Mọi loài cá sấu đều đẻ trứng (biên tập nhớ). Câu hỏi chọn cá sấu để khỏi vướng "phần lớn bò sát".
 > Hình là cá sấu không có trứng (không đưa bằng chứng).
 
 ### q3

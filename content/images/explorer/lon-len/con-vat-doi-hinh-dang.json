@@ -96,7 +96,12 @@
       "author": "Semuasiji",
       "license": "CC BY 4.0",
       "license_url": "https://creativecommons.org/licenses/by/4.0",
-      "note": "Designer (agent) 19/11, SK-053: ếch con đủ bốn chân còn đuôi (giai đoạn chuyển), chụp trên nền trắng; trang gốc ghi Unidentified Anura (Indonesia). Ảnh thật nên không vẽ."
+      "note": "Designer (agent) 19/11, SK-053: ếch con đủ bốn chân còn đuôi (giai đoạn chuyển), chụp trên nền trắng; trang gốc ghi Unidentified Anura (Indonesia). Ảnh thật nên không vẽ. SK-071 (content-editor 29/11 chiều): không còn là thẻ Chơi (thay bằng tray.tray_frog_eggs); mục giữ vì là phần của hình ghép learn.explore.explore_frog."
+    },
+    "tray.tray_frog_eggs": {
+      "same_as": "arrange.arrange_eggs",
+      "lesson": "goi-ten-va-nhom-dong-vat/ca-va-luong-cu",
+      "note": "designer 29/11 tối: trỏ sang thẻ vuông arrange_eggs (q4_eggs nay crop 5:2 cho câu q4)"
     },
     "q4.q4_butterfly": {
       "source": "Wikimedia Commons",
@@ -193,7 +198,9 @@
       "lesson": "goi-ten-va-nhom-dong-vat/ca-va-luong-cu"
     },
     "q3": {
-      "same_as": "q4.q4_butterfly"
+      "same_as": "w1",
+      "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha",
+      "note": "designer 29/11 đêm (SK-082 E2b): theo brief `w1` (goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha)"
     },
     "q4": {
       "same_as": "w1",
@@ -209,18 +216,6 @@
     "q5": {
       "same_as": "w1",
       "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha"
-    },
-    "q5.q5_tadpoles": {
-      "same_as": "learn.explore.explore_tadpoles",
-      "lesson": "goi-ten-va-nhom-dong-vat/ca-va-luong-cu"
-    },
-    "q5.q5_kitten": {
-      "same_as": "q3.q3_kitten",
-      "lesson": "goi-ten-va-nhom-dong-vat/ca-va-luong-cu"
-    },
-    "q5.q5_caterpillar": {
-      "same_as": "learn.explore.explore_plant_food",
-      "lesson": "chuoi-thuc-an/chuoi-thuc-an-la-gi"
     },
     "q6": {
       "source": "Wikimedia Commons",
@@ -279,6 +274,72 @@
     },
     "reward.butterfly_card": {
       "same_as": "q4.q4_butterfly"
+    },
+    "tray.tray_like_mum": {
+      "same_as": "learn.explore.explore_like"
+    },
+    "tray.tray_frog": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Chinese_Bullfrog_(Hoplobatrachus_rugulosus)_%E8%99%8E%E7%B4%8B%E8%9B%99(%E7%94%B0%E9%9B%9E)7.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Chinese_Bullfrog_%28Hoplobatrachus_rugulosus%29_%E8%99%8E%E7%B4%8B%E8%9B%99%28%E7%94%B0%E9%9B%9E%297.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Chinese Bullfrog (Hoplobatrachus rugulosus) 虎紋蛙(田雞)7",
+      "author": "Thomas Brown",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "note": "SK-071/SK-079 (designer 29/11): chép mục `q4.q4_frog` ở discoverer/khung-long/khung-long-la-gi (same_as không trỏ được sang nhóm tuổi khác); cùng ảnh, cùng crop."
+    },
+    "tray.tray_butterfly": {
+      "same_as": "tray.tray_butterfly",
+      "lesson": "goi-ten-va-nhom-dong-vat/con-trung-va-con-vat-nhieu-chan"
+    },
+    "tray.tray_piglets": {
+      "same_as": "learn.explore.explore_piglets",
+      "lesson": "lon-len/con-vat-de-con"
+    },
+    "q3.q3_pond": {
+      "same_as": "q1",
+      "lesson": "goi-ten-va-nhom-dong-vat/ca-va-luong-cu"
+    },
+    "q3.q3_cabbage": {
+      "same_as": "q1.q1_cabbage",
+      "lesson": "chuoi-thuc-an/chuoi-thuc-an-la-gi",
+      "note": "designer 29/11 tối: bản crop 5:2 (khung 3 lựa chọn) của cùng ảnh tray_cabbage"
+    },
+    "q3.q3_nest": {
+      "same_as": "q4.q4_hen_eggs",
+      "lesson": "goi-ten-va-nhom-dong-vat/ca-va-luong-cu",
+      "note": "designer 29/11 tối: bản crop 5:2 của ảnh explore_eggs (khung 3 lựa chọn)"
+    },
+    "q5.q5_fish": {
+      "same_as": "learn.explore.explore_fish",
+      "lesson": "goi-ten-va-nhom-dong-vat/ca-va-luong-cu",
+      "note": "designer 29/11 đêm (SK-082 E2b): theo brief `explore_fish` (goi-ten-va-nhom-dong-vat/ca-va-luong-cu) → ảnh gốc goi-ten-va-nhom-dong-vat/ca-va-luong-cu learn.explore.explore_fish"
+    },
+    "q5.q5_frog": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Chinese_Bullfrog_(Hoplobatrachus_rugulosus)_%E8%99%8E%E7%B4%8B%E8%9B%99(%E7%94%B0%E9%9B%9E)7.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Chinese_Bullfrog_%28Hoplobatrachus_rugulosus%29_%E8%99%8E%E7%B4%8B%E8%9B%99%28%E7%94%B0%E9%9B%9E%297.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Chinese Bullfrog (Hoplobatrachus rugulosus) 虎紋蛙(田雞)7",
+      "author": "Thomas Brown",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "note": "designer 29/11 đêm (SK-082 E2b): chép mục `q4.q4_frog` ở discoverer/khung-long/khung-long-la-gi (same_as không qua nhóm tuổi; brief `q4_frog`)."
+    },
+    "q5.q5_lizard": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Eutropis_multifasciata_at_Zhigao_Canal_Walking_Trail,_Taichung_2022-05-31.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Eutropis_multifasciata_at_Zhigao_Canal_Walking_Trail%2C_Taichung_2022-05-31.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Eutropis multifasciata at Zhigao Canal Walking Trail, Taichung 2022-05-31",
+      "author": "LiCheng Shih",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.35,
+        "top": 0.15,
+        "width": 0.65,
+        "height": 0.8
+      },
+      "note": "designer 29/11 đêm (SK-082 E2b): chép mục `w3.w3_lizard` ở discoverer/khung-long/khung-long-la-gi (same_as không qua nhóm tuổi; brief `w3_lizard`)."
     }
   }
 }

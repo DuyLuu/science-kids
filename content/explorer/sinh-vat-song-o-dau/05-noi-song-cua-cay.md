@@ -8,6 +8,7 @@ est_minutes: 6
 sensitive: false
 archived: false
 ai_draft: true
+thinking_tool: cluster
 ---
 
 ## Tiêu đề
@@ -69,7 +70,7 @@ feedback.en: A climbing perch lives in water.
 feedback.vi: Cá rô đồng sống dưới nước.
 label.en: climbing perch
 label.vi: cá rô đồng
-image.brief: Dùng lại hình `tray_perch` ở bài `goi-ten-va-nhom-dong-vat/ca-va-luong-cu`. Từ khoá tìm ảnh (EN): climbing perch Anabas testudineus live
+image.brief: Dùng lại hình `q1_perch` ở bài `goi-ten-va-nhom-dong-vat/ca-va-luong-cu`. Từ khoá tìm ảnh (EN): climbing perch Anabas testudineus live
 image.alt.en: A climbing perch in water
 image.alt.vi: Cá rô đồng dưới nước
 
@@ -201,111 +202,85 @@ term_keys: dry, wet
 
 ## Chơi
 
-> Bé chọn ba cây sống ở chỗ có nhiều nước; kệ có cây ở ao (sen, bèo tây), ở ruộng lúa (lúa), ở bùn nước mặn (đước). Đạt khi khay có đủ ba cây mọc ở chỗ ngập nước (SK-072, `fill_no_limit`: không cần mỗi nơi một cây; hoa sen, bèo tây, cây lúa vẫn đạt). Cây mọc trên đất khô hơn không vào khay: nó trượt về kệ và app đọc `has_limited`. Bỏ "đủ nhóm" không làm mất ý chính (mỗi loài cây cần một nơi sống: cây cần nhiều nước khác cây ở đất khô); chỉ bớt phần "ao, ruộng, bùn mặn đều là chỗ ngập nước".
-> Món bẫy: xương rồng (đồi cát), dương xỉ (đất ẩm, không ngập nước), tre (đất liền). Dương xỉ là bẫy khó nhất: thích ẩm nhưng không sống trong nước.
-> Kệ bảy món, toàn ảnh chụp.
+> Xếp vào giỏ (`sort_into_groups`, SK-071 bước 2, 28–29/11, nháp AI; chế độ từng giỏ một): hai giỏ "In water" · "Mọc trong nước" (bèo tây, cây lúa) và "On land" · "Mọc trên cạn" (xương rồng, dương xỉ). Bốn thẻ. Thẻ sai không vào giỏ; xếp hết bốn thẻ là xong.
+> **Nhóm `limit` cũ "Not in water" thành giỏ thật**, như bài bốn: ý chính ba ("mỗi loài cây cần một nơi sống khác nhau") và `plants_grow_anywhere` nằm ở ranh giới trong nước / trên cạn. Ba nhóm `required` cũ (ao, ruộng lúa, bùn nước mặn) đều là chỗ ngập nước: gộp thành một giỏ, vì mỗi nhóm chỉ có một hai cây và ảnh ô Học của ao, bùn mặn trùng hẳn ảnh thẻ (hoa sen, cây đước). **Không còn món bẫy** (SK-071 Quyết định 2). Lệch luật "mỗi nhóm `required` một giỏ" (PM chốt qua đêm, Duy xem lại).
+> Bỏ thẻ hoa sen (ảnh sen thành ảnh giỏ), cây đước (bùn nước mặn ngập theo triều, không hợp hẳn "trong nước" hay "trên cạn" cho bé năm tuổi) và cây tre (ảnh tre thành ảnh giỏ "trên cạn"). Dương xỉ vẫn là thẻ khó nhất: thích chỗ ẩm nhưng không mọc trong nước; bé chạm nhầm ở giỏ một thì nghe `feedback` gợi nhớ ô Học "In the shade". Ý ba nơi ngập nước (ao, ruộng, bùn mặn) còn ở ô Học và câu q3 (cây đước mọc ở bùn nước mặn).
+> Thứ tự giỏ: "Mọc trong nước" trước (thấy mặt nước quanh cây trong ảnh), "Mọc trên cạn" là giỏ cuối.
+> Ảnh giỏ: "Mọc trong nước" là ảnh hoa sen của ô Học "In a pond" (thẻ hoa sen bỏ, nên không thêm chỗ dùng). "Mọc trên cạn" không lấy được ảnh ô Học (xương rồng, dương xỉ đều là thẻ cùng loài): dùng ảnh bụi tre, trước là thẻ của bài này (thẻ thành giỏ, không thêm chỗ dùng). Tre khác loài và khác dáng với xương rồng, dương xỉ.
 
 ### tray
 id: 44ebcf85-5abb-4a8f-943a-a0e7049eac12
-type: build_tray
+type: sort_into_groups
 version: 1
-prompt.en: Pick three plants that grow in water
-prompt.vi: Chọn ba cây mọc ở chỗ ngập nước
-capacity: 3
-success_when: fill_no_limit
-messages.start.en: Pick three plants that grow in water.
-messages.start.vi: Em chọn ba cây mọc ở chỗ ngập nước nhé.
-messages.balanced.en: Great! These plants all need lots of water.
-messages.balanced.vi: Tuyệt! Những cây này đều cần nhiều nước.
-messages.has_limited.en: That plant does not grow in water.
-messages.has_limited.vi: Cây này không mọc trong nước.
-> Lời nhắn `has_limited` đúng với cả ba món bẫy (xương rồng, dương xỉ, tre). Lời nhắn `balanced` đúng với mọi bộ ba đạt.
-> SK-072 (25/11): `success_when` đổi sang `fill_no_limit`; bỏ `messages.full` và ba `messages.missing.*`. `start` cũ "Find a pond, a field and salty mud." · "Em tìm một cây ở ao, một cây ở ruộng, một cây ở bùn nước mặn nhé." nêu tên ba nhóm, đổi thành lời mời chọn ba cây. Sinh lại hai clip `start`.
+prompt.en: Put each plant in its basket.
+prompt.vi: Em xếp mỗi cây vào đúng giỏ nhé.
+messages.start.en: Does this plant grow in water?
+messages.start.vi: Cây này có mọc trong nước không nhỉ?
+messages.done.en: Great! Each plant needs its own habitat.
+messages.done.vi: Tuyệt! Mỗi loài cây cần một nơi sống riêng.
+> `prompt` sáu từ, `start` sáu từ, `done` bảy từ (ý chính ba). Lời `balanced`, `has_limited` cũ bỏ (khay SK-072).
 
-#### group tray_pond
-label.en: Pond
-label.vi: Ao
+#### group tray_water
+label.en: In water
+label.vi: Mọc trong nước
 color: cham
-role: required
-
-#### group tray_field
-label.en: Rice field
-label.vi: Ruộng lúa
-color: vang_hoe
-role: required
-
-#### group tray_salty
-label.en: Salty mud
-label.vi: Bùn nước mặn
-color: nau_dat
-role: required
-
-#### group tray_dry
-label.en: Not in water
-label.vi: Không mọc trong nước
-color: do_son
-role: limit
-
-#### item tray_lotus
-label.en: Lotus
-label.vi: Hoa sen
-group: tray_pond
-image.brief: Dùng lại hình `w1_lotus` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): pink lotus flower pond
+image.brief: Dùng lại hình `explore_pond_plants`. Từ khoá tìm ảnh (EN): pink lotus flower pond
 image.alt.en: A lotus flower on a pond
 image.alt.vi: Bông hoa sen trên mặt ao
 
-#### item tray_cactus
-label.en: Cactus
-label.vi: Xương rồng
-group: tray_dry
-image.brief: Dùng lại hình `explore_dry_plants`. Từ khoá tìm ảnh (EN): cactus on sand dunes Vietnam
-image.alt.en: A cactus on the sand
-image.alt.vi: Cây xương rồng trên cát
-
-#### item tray_rice
-label.en: Rice plants
-label.vi: Cây lúa
-group: tray_field
-image.brief: [ảnh] Những khóm lúa non xanh mọc thẳng hàng trong ruộng còn ngập nước, chụp gần, thấy mặt nước giữa các khóm; không có người, không có máy, không có chữ. Từ khoá tìm ảnh (EN): young rice plants flooded paddy
-image.alt.en: Young rice in a wet field
-image.alt.vi: Lúa non trên ruộng nước
-> Hình gốc, dùng lại ở câu q5 và từ `wet`. [CẦN KIỂM] Lúa nước mọc trên ruộng ngập; cũng có lúa nương trồng trên đất khô ở vùng núi, nên nhóm ghi "Ruộng lúa", không ghi "lúa nào cũng cần ngập nước".
-
-#### item tray_fern
-label.en: Fern
-label.vi: Cây dương xỉ
-group: tray_dry
-image.brief: Dùng lại hình `tray_fern` ở bài `khung-long/trai-dat-rat-lau-ve-truoc`. Từ khoá tìm ảnh (EN): fern plant close up forest floor
-image.alt.en: A fern
-image.alt.vi: Cây dương xỉ
-
-#### item tray_mangrove
-label.en: Mangrove tree
-label.vi: Cây đước
-group: tray_salty
-image.brief: Dùng lại hình `explore_mangrove` ở bài `sinh-vat-song-o-dau/noi-song-cua-con-vat`. Từ khoá tìm ảnh (EN): mangrove forest roots mud Vietnam
-image.alt.en: Mangrove trees in the mud
-image.alt.vi: Rừng cây đước trên bùn
-
-#### item tray_hyacinth
-label.en: Water hyacinth
-label.vi: Bèo tây
-group: tray_pond
-image.brief: [ảnh] Một đám bèo tây (lục bình) xanh có hoa tím nổi trên mặt ao hoặc kênh, chụp gần, ảnh ngang; không có người, không có thuyền, không có chữ. Từ khoá tìm ảnh (EN): water hyacinth floating purple flowers
-image.alt.en: Water hyacinth on the water
-image.alt.vi: Bèo tây nổi trên mặt nước
-
-#### item tray_bamboo
-label.en: Bamboo
-label.vi: Cây tre
-group: tray_dry
+#### group tray_land
+label.en: On land
+label.vi: Mọc trên cạn
+color: vang_hoe
 image.brief: Dùng lại hình `bamboo_card` ở bài `sinh-vat-song-o-dau/vat-song-hay-khong-song`. Từ khoá tìm ảnh (EN): bamboo clump shoots Vietnam village
 image.alt.en: A clump of green bamboo
 image.alt.vi: Bụi tre xanh
 
+#### item tray_cactus
+label.en: Cactus
+label.vi: Xương rồng
+group: tray_land
+image.brief: Dùng lại hình `explore_dry_plants`. Từ khoá tìm ảnh (EN): cactus on sand dunes Vietnam
+image.alt.en: A cactus on the sand
+image.alt.vi: Cây xương rồng trên cát
+feedback.en: Look! Is there water around it?
+feedback.vi: Em nhìn xem, quanh nó có nước không?
+
+#### item tray_rice
+label.en: Rice plants
+label.vi: Cây lúa
+group: tray_water
+image.brief: [ảnh] Những khóm lúa non xanh mọc thẳng hàng trong ruộng còn ngập nước, chụp gần, thấy mặt nước giữa các khóm; không có người, không có máy, không có chữ. Từ khoá tìm ảnh (EN): young rice plants flooded paddy
+image.alt.en: Young rice in a wet field
+image.alt.vi: Lúa non trên ruộng nước
+feedback.en: Look at the ground around it.
+feedback.vi: Em nhìn mặt ruộng quanh nó nhé.
+> Hình gốc, dùng lại ở câu q5 và từ `wet`. [CẦN KIỂM] Lúa nước mọc trên ruộng ngập; cũng có lúa nương trồng trên đất khô ở vùng núi. Thẻ ghi "Cây lúa", ảnh là lúa trên ruộng nước, nên giỏ "Mọc trong nước" đúng với ảnh; không câu nào nói "lúa nào cũng cần ngập nước".
+
+#### item tray_fern
+label.en: Fern
+label.vi: Cây dương xỉ
+group: tray_land
+image.brief: Dùng lại hình `tray_fern` ở bài `khung-long/trai-dat-rat-lau-ve-truoc`. Từ khoá tìm ảnh (EN): fern plant close up forest floor
+image.alt.en: A fern
+image.alt.vi: Cây dương xỉ
+feedback.en: Where did you see ferns today?
+feedback.vi: Em nhớ lại xem, hôm nay em thấy dương xỉ ở đâu?
+
+#### item tray_hyacinth
+label.en: Water hyacinth
+label.vi: Bèo tây
+group: tray_water
+image.brief: [ảnh] Một đám bèo tây (lục bình) xanh có hoa tím nổi trên mặt ao hoặc kênh, chụp gần, ảnh ngang; không có người, không có thuyền, không có chữ. Từ khoá tìm ảnh (EN): water hyacinth floating purple flowers
+image.alt.en: Water hyacinth on the water
+image.alt.vi: Bèo tây nổi trên mặt nước
+feedback.en: Look! What is under its leaves?
+feedback.vi: Em nhìn xem, dưới lá của nó là gì?
+> `feedback` sáu từ EN, chỉ chỗ cần nhìn (mặt nước, mặt ruộng quanh cây) hoặc gợi nhớ ô Học (dương xỉ ở chỗ râm), không gọi tên giỏ.
+
 ## Quiz
 
-> Sáu câu, dễ tới khó. DOK từ q1 tới q6: 1, 1, 1, 2, 2, 2. Ba format: `single_choice` (q1, q3, q5; ba lựa chọn), `true_false` (q2, q6), `order_sequence` (q4).
+> Sáu câu, dễ tới khó. DOK từ q1 tới q6: 1, 1, 1, 2, 2, 2. Ba format: `single_choice` (q1, q5 ba lựa chọn; q3 hai lựa chọn), `true_false` (q2, q6), `order_sequence` (q4).
 
 ### q1
 id: 93e86a41-d741-4a66-a174-9a08d27cb894
@@ -379,45 +354,36 @@ id: c2cbc405-a9fb-458f-9a2b-70a71abe271b
 format: single_choice
 version: 1
 dok: 1
-prompt.en: Which plant grows in salty mud?
-prompt.vi: Cây nào mọc trong bùn nước mặn?
+prompt.en: What does a plant need to grow?
+prompt.vi: Cây cần gì để lớn?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
 image.alt.en: A bamboo fence in a garden
 image.alt.vi: Hàng rào tre trước khu vườn
-hint.en: Look for roots standing in mud.
-hint.vi: Em tìm cây có rễ đứng trong bùn nhé.
-explanation_correct.en: Yes! Mangrove roots hold the mud tight.
-explanation_correct.vi: Đúng rồi! Rễ đước giữ chặt lớp bùn.
-explanation_wrong.en: The answer is the mangrove tree. It loves salty mud.
-explanation_wrong.vi: Đáp án là cây đước. Cây đước mọc trong bùn mặn.
+hint.en: Plants need water, light and air.
+hint.vi: Cây cần nước, ánh sáng và không khí.
+explanation_correct.en: Yes! Plants need sunlight to grow.
+explanation_correct.vi: Đúng rồi! Cây cần ánh nắng để lớn.
+explanation_wrong.en: The answer is sunlight. Plants need light.
+explanation_wrong.vi: Đáp án là ánh nắng. Cây cần ánh sáng.
+> E2 (content-editor 29/11 tối, nháp AI; SK-082 danh sách E2 #2 bài 5 · q3): câu cũ "Which plant grows in salty mud?" (cây đước; ý một, đã hỏi năm lần) đổi sang ý hai (cây cần nước, ánh sáng, không khí), ý duy nhất của chủ đề chưa có câu nào hỏi. Giữ ô q3, `single_choice`, DOK 1 (nhớ lại ý chính hai), hai lựa chọn. Gợi ý nhắc ba thứ cây cần, không nói thứ nào trong hình; bé vẫn phải nối "ánh sáng" với ảnh Mặt Trời. Lựa chọn sai là chai nhựa (vật không sống, bé đã gặp ở bài ba). Ý "đước mọc trong bùn mặn" còn ở ô Học "Salty mud" và ở câu q4 *Những nơi sống trên Trái Đất* bài bốn. Đổi cả câu; khoá mới `q3_sun`, `q3_bottle`; bỏ `q3_mangrove`, `q3_bamboo`, `q3_lotus` (dùng lại ảnh, không chỗ nào trỏ khoá của bài này).
 
-#### option q3_mangrove
+#### option q3_sun
 correct: true
-label.en: mangrove tree
-label.vi: cây đước
-image.brief: Dùng lại hình `explore_mangrove` ở bài `sinh-vat-song-o-dau/noi-song-cua-con-vat`. Từ khoá tìm ảnh (EN): mangrove forest roots mud Vietnam
-image.alt.en: Mangrove trees in the mud
-image.alt.vi: Rừng cây đước trên bùn
+label.en: sunlight
+label.vi: ánh nắng
+image.brief: Dùng lại hình `explore_sunny` ở bài `thoi-tiet-va-cac-mua/thoi-tiet-hom-nay`. Từ khoá tìm ảnh (EN): bright sun blue sky
+image.alt.en: The bright sun in the sky
+image.alt.vi: Mặt Trời chói sáng trên trời
 
-#### option q3_bamboo
+#### option q3_bottle
 correct: false
-feedback.en: Bamboo grows on dry land.
-feedback.vi: Tre mọc trên đất liền khô ráo.
-label.en: bamboo
-label.vi: cây tre
-image.brief: Dùng lại hình `bamboo_card` ở bài `sinh-vat-song-o-dau/vat-song-hay-khong-song`. Từ khoá tìm ảnh (EN): bamboo clump shoots Vietnam village
-image.alt.en: A clump of green bamboo
-image.alt.vi: Bụi tre xanh
-
-#### option q3_lotus
-correct: false
-feedback.en: A lotus grows in fresh pond water.
-feedback.vi: Sen mọc trong nước ao, nước ngọt.
-label.en: lotus
-label.vi: hoa sen
-image.brief: Dùng lại hình `w1_lotus` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): pink lotus flower pond
-image.alt.en: A lotus flower on a pond
-image.alt.vi: Bông hoa sen trên mặt ao
+feedback.en: A bottle is not alive. Plants grow without it.
+feedback.vi: Cái chai không phải vật sống. Cây lớn mà không cần chai.
+label.en: plastic bottle
+label.vi: chai nhựa
+image.brief: Dùng lại hình `q4_bottle` ở bài `ho-hap/vi-sao-ta-phai-tho`. Từ khoá tìm ảnh (EN): plastic water bottle no label
+image.alt.en: A bottle of water
+image.alt.vi: Chai nước
 
 ### q4
 id: 5daadf75-3058-4c09-b186-2fb807af5284
@@ -525,7 +491,7 @@ explanation_wrong.en: This is false. A lotus needs pond water.
 explanation_wrong.vi: Câu này sai. Hoa sen cần nước ao.
 feedback_true.en: A lotus needs water and mud to grow.
 feedback_true.vi: Sen cần nước và bùn để lớn lên.
-> Câu misconception (`plants_grow_anywhere`): bé nghĩ "cây nào cũng mọc được ở mọi nơi" sẽ chạm gật đầu. DOK 2: áp nhu cầu của sen vào một nơi sống khác hẳn. Hình là đồi cát (nơi được nói tới), không phải ảnh sen trên ao (bằng chứng của đáp án). Đáp án Sai, giải thích khi đúng không mở đầu bằng "Yes!".
+> Câu misconception (`plants_grow_anywhere`): bé nghĩ "cây nào cũng mọc được ở mọi nơi" sẽ chạm ngón cái lên. DOK 2: áp nhu cầu của sen vào một nơi sống khác hẳn. Hình là đồi cát (nơi được nói tới), không phải ảnh sen trên ao (bằng chứng của đáp án). Đáp án Sai, giải thích khi đúng không mở đầu bằng "Yes!".
 
 ## Từ vựng
 
@@ -597,11 +563,23 @@ image.alt.vi: Giọt nước trên lá sen
 - **Ảnh khó:** xương rồng mọc hoang trên đồi cát Việt Nam có giấy phép (nếu không có, ảnh xương rồng trên cát nơi khác, không thấy chữ, biển, người; báo lại để biên tập bỏ chữ "Ninh Thuận" ở ghi chú).
 - **q4 (`order_sequence`):** đồi cát, rừng dương xỉ, ao cùng cắt vuông.
 - **Dùng lại:** bài một (`bamboo_card`), bài ba (`tray_stick`), bài bốn (`explore_mangrove`, `q4_dunes`); chủ đề *Gọi tên và nhóm động vật* (`w1`, `w1_lotus`, `explore_wild`, `tray_perch`, `q1` ao làng); *Khủng long* (`tray_fern`, `q2_ferns`).
-- **Màu:** Học: ở ao `cham`, đồi cát `vang_hoe`, bùn nước mặn `nau_dat`, chỗ râm `gi_dong`. Chơi: ao `cham`, ruộng lúa `vang_hoe`, bùn nước mặn `nau_dat`, không mọc trong nước `do_son`.
+- **Màu:** Học: ở ao `cham`, đồi cát `vang_hoe`, bùn nước mặn `nau_dat`, chỗ râm `gi_dong`. Giỏ: mọc trong nước `cham`, mọc trên cạn `vang_hoe`.
+- **Màn giỏ (SK-071 bước 2):** giỏ "In water" là hoa sen trên mặt ao của ô Học (thẻ: bèo tây, cây lúa); giỏ "On land" là bụi tre có măng (thẻ: xương rồng, dương xỉ). Ảnh giỏ khung vuông `tray_item`: sen phải thấy mặt nước; tre phải thấy gốc tre trên đất. Không ảnh mới.
+- **Số chỗ dùng mỗi ảnh trong bài** (luật 7 tối đa ba chỗ), các ảnh của màn giỏ; chốt sau khi phiên chính chạy `images check`:
+
+  | Ảnh (gốc) | Chỗ dùng trong bài | Số chỗ |
+  | --- | --- | --- |
+  | `w1_lotus` hoa sen | ô Học, giỏ "In water", q1_lotus, q3_lotus | 4 (trước khi đổi cũng 4: thẻ thành giỏ; SK-077) |
+  | `bamboo_card` bụi tre (bài một) | giỏ "On land", q3_bamboo | 2 |
+  | `tray_hyacinth` bèo tây | thẻ | 1 |
+  | `tray_rice` lúa non | thẻ, q5_rice, từ `wet` | 3 |
+  | `explore_dry_plants` xương rồng | ô Học, thẻ, q1_cactus, q5_cactus, từ `cactus` | 5 (quá luật 7 từ trước; SK-077) |
+  | `tray_fern` dương xỉ | thẻ, q1_fern, q5_fern | 3 |
+  | `explore_mangrove` rừng đước (bài bốn) | ô Học, q3_mangrove (không còn ở Chơi) | 2 |
 
 ## Ghi chú cho dev
 
-- **Block và format:** Học `explore_groups` bốn nhóm + `word_list` (dry, wet). Chơi `build_tray` ba chỗ, ba nhóm `required`, một nhóm `limit`, bảy món. Khởi động `single_choice` (w1, hai lựa chọn), `true_false` (w2 Đúng). Quiz `single_choice` (q1, q3, q5), `true_false` (q2 Sai, q6 Sai), `order_sequence` (q4). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`plants_grow_anywhere`).
+- **Block và format:** Học `explore_groups` bốn nhóm + `word_list` (dry, wet). Chơi `sort_into_groups` (SK-071 bước 2): hai giỏ (`tray_water`, `tray_land`), bốn thẻ, không món bẫy. Khởi động `single_choice` (w1, hai lựa chọn), `true_false` (w2 Đúng). Quiz `single_choice` (q1, q3, q5), `true_false` (q2 Sai, q6 Sai), `order_sequence` (q4). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`plants_grow_anywhere`).
 - **Vị trí đáp án đúng:** hết hiệu lực 15/11 (SK-047, app xáo lựa chọn và thẻ xếp thứ tự). q4 thứ tự đúng: đồi cát, rừng râm mát, ao.
-- **Màn Chơi, ví dụ để kiểm (SK-072, `fill_no_limit`):** Hoa sen, Cây lúa, Cây đước → `balanced`; Hoa sen, Bèo tây, Cây lúa → `balanced`; Bèo tây, Cây đước (hai món) → `start`; đưa Xương rồng, Cây dương xỉ hay Cây tre vào → món bị từ chối, trượt về kệ, app đọc `has_limited`, khay không đổi.
+- **Màn Chơi, ví dụ để kiểm (`sort_into_groups`, từng giỏ một):** mở màn → `start`, giỏ "In water" mở; chạm Cây dương xỉ → thẻ về kệ, đọc `feedback` ("Where did you see ferns today?"); chạm Bèo tây, Cây lúa → giỏ đóng, giỏ "On land" mở; chạm Xương rồng, Cây dương xỉ → `done` và mũi tên sang Quiz.
 - **Từ EN có thể ngoài Starters/Movers:** habitat, cactus, fern, mangrove, water hyacinth, lotus, shade, damp, salty, spines, moss.

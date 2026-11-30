@@ -373,6 +373,12 @@
     "tray.tray_shell": {
       "same_as": "tray_shell",
       "lesson": "be-mat-trai-dat/nui-lua"
+    },
+    "tray.tray_breathes": {
+      "same_as": "learn.explore.explore_in_out"
+    },
+    "tray.tray_not": {
+      "same_as": "w1.w1_stone"
     }
   }
 }

@@ -67,7 +67,7 @@ statement.vi: Hồ nào cũng do người đào.
 correction.en: Most lakes are natural. Glaciers, volcanoes and rivers made their hollows.
 correction.vi: Phần lớn hồ là hồ tự nhiên. Sông băng, núi lửa và dòng sông tạo ra chỗ trũng.
 > [CẦN KIỂM] Trẻ ở thành phố quen hồ đào, ao đào nên dễ nghĩ mọi hồ do người làm (biên tập nhớ, chưa tra nghiên cứu cụ thể). Không dùng key "vùng ngập nước là đất bỏ đi" vì gần `swamps_have_no_life` (Explorer). Chữ "phần lớn" để đúng cả khi bé học hồ nhân tạo ở #14.
-note: Bài bốn (*Hồ, đầm và vùng ngập nước*): ý chính một; kệ Chơi (ba cách hồ hình thành); câu q3, q5; câu q6 gắn key (Na chưa đúng: "Lakes are big holes full of water. So people dug every lake."), `explanation_correct` đúng chữ `correction`. Nháp AI 24/11/2026.
+note: Bài bốn (*Hồ, đầm và vùng ngập nước*): ý chính một; phần Chơi (ba giỏ theo cách hồ hình thành: sông băng, núi lửa, dòng sông; SK-079 29/11); câu q3, q5; câu q6 gắn key (Na chưa đúng: "Lakes are big holes full of water. So people dug every lake."), `explanation_correct` đúng chữ `correction`. Nháp AI 24/11/2026.
 
 ### groundwater_is_underground_lake
 id: c3902f90-43ca-4fe5-9f2b-bd48e9f32282
@@ -98,6 +98,67 @@ correction.vi: Chuồn chuồn lúc nhỏ sống dưới nước, rồi mới ba
 > Key và ý theo SK-068 mục B bài 7. Tránh gần `water_animals_are_fish`, `animals_live_anywhere`, `young_look_like_parents` (Explorer): key này nói nơi sống của con non. `correction` đúng chữ `explanation_correct` câu q6 bài 7.
 > [CẦN KIỂM] Chưa có nguồn nghiên cứu ghi đích danh quan niệm. Nguồn khoa học: British Dragonfly Society, Smithsonian (ấu trùng chuồn chuồn sống dưới nước nhiều tháng tới vài năm tuỳ loài).
 note: Bài bảy (*Sinh vật ở sông và hồ*): ý chính hai, ô `explore_young` (ảnh chuồn chuồn mới lột xác cạnh vỏ ấu trùng); câu q6 gắn key (Na chưa đúng: "I only ever see dragonflies flying. So they never live in water."). `explanation_correct` đúng chữ `correction`. Nháp AI 24/11/2026.
+
+## Lộ trình
+
+> SK-081 (content-editor 29/11, nháp AI; Duy 29/11 sáng: theo đề xuất PM, hai mẫu duyệt, Duy vẫn xem lại). Bảng ghi **dạng đích**. Thang bậc Discoverer theo 11.3 (bảng bậc SK-081): bậc 1 · 1 · 2 · 2 · 3 · 3 · 4.
+
+### 01-song-bat-dau-tu-dau
+thinking_tool: sequence
+play: arrange_board/row
+q5: true_false
+q6: true_false
+tier: 1
+> Chơi: hàng 4 thẻ nguồn → suối → sông → biển, có mũi tên. Hiện tại (29/11, SK-080 đợt 1): đã đổi, `row` 4 ô 4 thẻ, không nhãn mũi tên; câu 5 TF khớp. `thinking_tool` đã lên frontmatter bài.
+
+### 02-thac-nuoc-va-hem-nui
+thinking_tool: cluster
+play: sort_into_groups
+q5: single_choice
+q6: true_false
+tier: 1
+> Chơi (29/11): 2 giỏ cùng lúc Thác nước · Hẻm núi, 4 thẻ (bậc 1). 11.3 ghi "thác / hẻm núi / cả hai": chưa có ảnh nào thấy cả thác lẫn hẻm núi (brief ở SK-079), nên giỏ "cả hai" để sau; dạng, bậc không đổi. Câu 5 hiện là TF (chờ đổi SC).
+
+### 03-song-boi-dat
+thinking_tool: causal_chain
+play: arrange_board/row
+q5: fill_blank_bank
+q6: true_false
+tier: 2
+> Chơi: chuỗi nhân quả, mắt giữa trống: nước chảy chậm → ? → châu thổ. Hiện tại (29/11, SK-080 đợt 1): `row` 5 ô, 2 ô mốc hai đầu (suối xiết cuốn bùn · châu thổ lớn dần), 3 thẻ bé đặt (sông chậm · bùn lắng · phù sa bồi ở cửa sông) theo PM 29/11 trưa. Câu 5 còn TF (chờ đổi sang điền từ).
+
+### 04-ho-dam-va-vung-ngap-nuoc
+thinking_tool: cluster
+play: sort_into_groups
+q5: order_sequence
+q6: claim_check
+tier: 2
+> Chơi (29/11): 3 giỏ cùng lúc theo cách hình thành: sông băng · núi lửa · **dòng sông** (hồ hình móng ngựa; Duy 29/11 sáng: theo ý chính một, không "người đắp"). 5 thẻ. Bậc 2: thẻ "Ngũ Đại Hồ" có sông đổ vào mà do sông băng khoét, thẻ "Hồ nhỏ nước đục" không giống núi lửa; bé phải nghĩ nguyên nhân. Câu 5 hiện là TF, câu 6 TF (chờ đổi).
+
+### 05-nuoc-ngam
+thinking_tool: layer
+play: arrange_board/stack
+q5: picture_bar_chart
+q6: true_false
+tier: 3
+> Chơi: 4 tầng có nhãn: mặt đất · đất · tầng nước ngầm · đá. Hiện tại (29/11, SK-080 đợt 1): `stack` 4 tầng có nhãn, 4 thẻ (nước mưa · rễ cây · cát ướt · đá gốc), nền `nuoc-ngam.svg`. Câu 5 còn TF (chờ đổi sang biểu đồ cột).
+
+### 06-vong-tuan-hoan-cua-nuoc
+thinking_tool: feedback_loop
+play: arrange_board/cycle
+q5: arrange_board/axis
+q6: claim_check
+tier: 3
+> Chơi: vòng 4 bước, gắn tên mũi tên: bay hơi, ngưng tụ, mưa, chảy. Hiện tại (29/11, SK-080 đợt 1): `cycle` 4 ô, ô mốc biển, 3 thẻ (hơi nước · mây · sông), 4 nhãn mũi tên, nền `vong-tuan-hoan-nuoc.svg`; câu 5 đã là `arrange_board` `axis` (ít → nhiều nước). Câu 6 còn TF (chờ `claim_check`). Oak ý sáu (vòng chạy cả khi lạnh) rời câu 5, còn ở ô Học và bài 7 câu w1: PM sửa dòng ý 6 bảng "Sáu ý bắt buộc" nếu đồng ý.
+
+### 07-sinh-vat-o-song-va-ho
+thinking_tool: comparison
+play: arrange_board/table
+q5: arrange_board/tree
+q6: claim_check
+tier: 4
+capstone: true
+> Ráp hình lớn: bảng nơi sống × sinh vật, thẻ lấy từ bài 1–6. Câu 5: khoá có/không. Hiện tại: khay cũ (chờ SK-080 đợt 2).
 
 ## Ghi chú
 
@@ -148,7 +209,7 @@ Năm thứ dưới đây đã chốt; đổi thì báo phiên chính trước, v
 | --- | --- | --- |
 | 1 | Nước bay hơi từ biển, sông, hồ và cả mặt đất ướt | ý chính một; ô `explore_evaporate` |
 | 2 | Hơi nước bốc lên cao, lạnh đi, ngưng tụ thành mây | ý chính hai; ô `explore_clouds`; câu w2 |
-| 3 | Mưa, tuyết, mưa đá đều là nước từ mây rơi xuống (không dạy chữ "precipitation", Quyết định 6) | ý chính hai câu hai; ô `explore_clouds` ví dụ hai tới bốn; câu q1; kệ Chơi; từ `extra` hail, snow |
+| 3 | Mưa, tuyết, mưa đá đều là nước từ mây rơi xuống (không dạy chữ "precipitation", Quyết định 6) | ý chính hai câu hai; ô `explore_clouds` ví dụ hai tới bốn; câu q1; phần Chơi (khay cũ, chờ `arrange_board` SK-080); từ `extra` hail, snow |
 | 4 | Nước chảy về sông, thấm xuống đất, ra biển, rồi lại bay hơi; nước đi vòng mãi, không mất đi, không có nước "mới" | ý chính ba; ô `explore_cycle`; câu w1, q2, q4, q6 (`rain_is_new_water`) |
 | 5 | Trên đường đi, nước ở cả ba thể: lỏng, hơi nước (không nhìn thấy được), băng và tuyết | ô `explore_three`; câu q3 |
 | 6 | Vòng này diễn ra cả khi trời lạnh, không chỉ khi nắng nóng | ô `explore_evaporate` ví dụ bốn; ô `explore_cycle` ví dụ bốn; câu q5; bài 7 câu w1 |
@@ -528,7 +589,7 @@ Key `rivers_lakes`, tên "River and lake cards" · "Thẻ sông và hồ" (SK-06
 2. ~~*(phiên chính)* Đổi `level` danh mục thành 4.~~ **Xong 24/11** (phiên chính, bước H2).
 2b. *(PM)* Bài 6 câu q6 gắn `rain_is_new_water`; quan niệm Oak "vòng chỉ chạy khi trời nóng" ở câu q5 (DOK 2), không ở câu DOK 3 lời Na. PM muốn đổi thì đổi key câu q6 sang "trời lạnh" (key mới) và đưa `rain_is_new_water` về câu q5.
 3. *(phiên chính, designer)* Bài 2 và bài 4 có hình giấy cắt biên tập thêm ngoài danh sách ticket mục E (lát cắt thác `explore_steps`; chuỗi ba khung vùng ngập nước câu q4 bài 4). Không cần mẫu riêng; nếu designer thấy không đọc được thì ghi vào ticket.
-4. *(dev, ios-dev)* Kệ Chơi bài 4 có ba nhóm `required`, ba chỗ: lần đầu ở Discoverer. Kiểm dòng điều kiện "Cần đủ Hồ núi lửa, Hồ sông băng, Hồ do sông · Nước đang chảy" không tràn trên iPhone 16.
+4. ~~*(dev, ios-dev)* Kệ Chơi bài 4 có ba nhóm `required`, ba chỗ: lần đầu ở Discoverer. Kiểm dòng điều kiện "Cần đủ Hồ núi lửa, Hồ sông băng, Hồ do sông · Nước đang chảy" không tràn trên iPhone 16.~~ Đóng 29/11: khay đã bỏ (SK-078); bài 4 nay là giỏ ba giỏ cùng lúc (SK-079), bài 2 giỏ hai giỏ.
 5. *(PM)* Số từ EN trên màn Học khoảng ba mươi lăm (bài 1, 3) tới năm mươi (bài 2, 4, có ô "Cùng người lớn"), quá ba mươi như #7 tới #9. Ghi ở Ghi chú cho dev từng bài.
 6. *(dev, PM)* Câu "Em nghĩ sao?" (`think_first`) của bài 1 vẫn là đề xuất schema v1.1; bài 7 hỏi lại bằng một câu Khởi động thường.
 7. *(chuyên môn, Duy)* `[CẦN KIỂM]` của cả chủ đề; nghe clip VI tên riêng ở bảng "Tên riêng đã dùng".

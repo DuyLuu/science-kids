@@ -8,6 +8,7 @@ est_minutes: 6
 sensitive: false
 archived: false
 ai_draft: true
+thinking_tool: cluster
 ---
 
 ## Tiêu đề
@@ -188,7 +189,7 @@ sentence.vi: Côn trùng trốn trong lá khô và cành cây.
 fact.en: Some little bees make nests in bamboo tubes.
 fact.vi: Có loài ong nhỏ làm tổ trong ống tre.
 > [CẦN KIỂM] Một số loài ong sống đơn độc làm tổ trong ống tre, ống sậy rỗng. Nguồn (đã mở 25/11): Nebraska Extension, "Creating a Solitary Bee Hotel" (G2256), https://extensionpubs.unl.edu/publication/g2256/html/view ("…bamboo or pithy reed grasses … may be used as nesting structures."); NC State Extension, "What is a bee hotel?", https://content.ces.ncsu.edu/what-is-a-bee-hotel ("These species would ordinarily nest in hollow plant stems…").
-> `fact` mang ý của ví dụ ba ("bamboo tubes for little bees"): món "bó ống tre" ở kệ Chơi là một cách giúp con vật nhỏ, và không chỗ nào khác ở Học nói vì sao (ngoại lệ luật 4; món đúng của khay, không phải món bẫy). Luật 7: ảnh đống cành khô, không thấy ống tre. Chữ in mười lăm từ.
+> `fact` mang ý của ví dụ ba ("bamboo tubes for little bees"): thẻ "bó ống tre" ở giỏ Chơi "Giúp con vật nhỏ" (SK-071 bước 2) là một thứ con vật nhỏ cần, và không chỗ nào khác ở Học nói vì sao (ngoại lệ luật 4). Luật 7: ảnh đống cành khô, không thấy ống tre. Chữ in mười lăm từ.
 image.brief: [ảnh] Một góc vườn có cỏ mọc tự nhiên và một đống cành khô, lá khô xếp gọn dưới gốc cây, ảnh ngang; không có người, không có rác, không có lửa, không có chữ. Từ khoá tìm ảnh (EN): log pile wildlife garden corner
 image.alt.en: A pile of sticks in a garden
 image.alt.vi: Đống cành khô trong góc vườn
@@ -210,8 +211,8 @@ sentence.vi: Bướm bay tới hoa đầy nắng. Chim uống nước.
 fact.en: Butterflies taste with their feet!
 fact.vi: Bướm nếm vị bằng chân đấy!
 > [CẦN KIỂM] Bướm có cơ quan nếm ở chân. Nguồn (đã mở 25/11): Carleton University, Biology, "Do butterflies really taste through their feet?", https://carleton.ca/biology/cu-faq/do-butterflies-really-taste-through-their-feet/ ("Butterflies have chemoreceptors on their feet that act like human taste buds.").
-> Ảnh bướm đậu trên hoa: câu khớp ảnh. Không trùng `fact` thẻ đom đóm. Ví dụ ba ("no bug spray in the garden") không câu nào cần: phun thuốc sâu chỉ là món bẫy ở Chơi.
-> SK-075 (27/11): câu chính cũ "Flowers help butterflies. Water helps birds." · "Hoa giúp bướm. Nước giúp chim." Câu mới thêm "sunny" (ý "bướm thích nắng" trước chỉ ở ví dụ một, không còn được đọc) để ý chính ba ghép đúng ô này; bảy từ EN, chữ in với `fact` mười hai từ. Câu q3 ("What helps butterflies?", DOK 1) vẫn có căn cứ (bướm bay tới hoa). Chim uống nước: không trái ảnh (ảnh chỉ có bướm, luật 7; ý nước có ở món đĩa nước kệ Chơi).
+> Ảnh bướm đậu trên hoa: câu khớp ảnh. Không trùng `fact` thẻ đom đóm. Ví dụ ba ("no bug spray in the garden") không câu nào cần: phun thuốc sâu chỉ là thẻ của giỏ "Hại con vật nhỏ" ở Chơi (SK-071 bước 2; trước là món bẫy).
+> SK-075 (27/11): câu chính cũ "Flowers help butterflies. Water helps birds." · "Hoa giúp bướm. Nước giúp chim." Câu mới thêm "sunny" (ý "bướm thích nắng" trước chỉ ở ví dụ một, không còn được đọc) để ý chính ba ghép đúng ô này; bảy từ EN, chữ in với `fact` mười hai từ. Câu q3 ("What helps butterflies?", DOK 1) vẫn có căn cứ (bướm bay tới hoa). Chim uống nước: không trái ảnh (ảnh chỉ có bướm, luật 7; ý nước có ở thẻ đĩa nước của giỏ Chơi).
 image.brief: Dùng lại hình `tray_butterfly` ở bài `goi-ten-va-nhom-dong-vat/con-trung-va-con-vat-nhieu-chan`. Từ khoá tìm ảnh (EN): butterfly on flower wings open
 image.alt.en: A butterfly on a flower
 image.alt.vi: Con bướm đậu trên hoa
@@ -233,117 +234,115 @@ term_keys: protect, rubbish
 
 ## Chơi
 
-> Bé chọn ba thứ con vật nhỏ cần (SK-075; trước: "ba cách giúp con vật nhỏ"); kệ có chỗ trốn (đống cành khô, bó ống tre), chỗ có nước (đĩa nước), luống hoa. Đạt khi khay có đủ ba cách giúp (SK-072, `fill_no_limit`: không cần mỗi nhóm một món; đống cành khô, bó ống tre, luống hoa vẫn đạt). Việc gây hại không vào khay: nó trượt về kệ và app đọc `has_limited`. Bỏ "đủ nhóm" chỉ bớt một phần ý chính ba (mỗi con vật nhỏ cần một kiểu chỗ ở khác nhau): kệ có bốn món đúng nên bộ ba nào cũng có ít nhất hai kiểu chỗ. Ý chính một, hai (rác và lửa làm hại; mình giữ an toàn được) còn nguyên.
-> Món bẫy là việc gây hại do con người làm: vứt rác, đốt lá, phun thuốc sâu. Không có món "lũ lụt" (lũ không phải lỗi của bé hay của người).
-> Kệ bảy món, toàn ảnh chụp; mỗi món là một vật (không có người làm việc đó trong ảnh).
+> **Bài ráp hình lớn của chủ đề** (SK-081, content-editor 29/11 tối, nháp AI; kế hoạch `docs/explorer-device-plan.md` E1a; lộ trình ở `_topic.md`, khối 07, bậc 4, `capstone`). Xếp vào giỏ (`sort_into_groups`, chế độ từng giỏ một): ba giỏ là ba nơi sống bé đã gặp, "Pond" · "Ao" (cá chép, bèo tây), "Sea" · "Biển" (sao biển, cá heo), "In dry leaves" · "Trong đống lá khô" (cuốn chiếu, ốc sên). Sáu thẻ, hai mỗi giỏ, đều là ảnh có sẵn của bài trước: cá chép, sao biển, cá heo (bài bốn), bèo tây (bài năm), cuốn chiếu (bài sáu), ốc sên (bài ba). Thẻ sai không vào giỏ; xếp hết sáu thẻ là xong.
+> Ráp lại ý cả chủ đề: con vật (bài bốn), cây (bài năm) và con vật nhỏ (bài sáu) mỗi loài sống ở một nơi hợp với nó. Giỏ cuối giữ ý của chính bài này: đống lá khô là chỗ trốn của con vật nhỏ (ý chính hai), sửa `tiny_animals_same_place` cùng câu q5, q6.
+> **Bỏ giỏ cũ** (SK-071 bước 2, 28–29/11: "Helps tiny animals" · "Harms tiny animals", năm thẻ bó ống tre, đĩa nước, luống hoa, đốt lá khô, thuốc sâu). Ý "rác và lửa làm hại nơi sống nhỏ" (ý chính một) còn ở ô Học "Rubbish", câu q1 (cái nào làm hại), q4 (đốt lá khô), từ `harm`. Grep 29/11 tối: bốn thẻ cũ là hình gốc; brief gốc chuyển sang chỗ dùng còn lại: `tray_water_dish` → lựa chọn `q1_water_dish`, `tray_flower_bed` → `q1_flowers` (*Cây quanh em* bài bảy trỏ khoá này, đã đổi theo), `tray_tubes` → `q3_tubes`, `tray_fire` → từ `harm`. `tray_spray` không còn chỗ dùng (ảnh bình phun thuốc rời bài). Giỏ cũ dùng lại ảnh ô Học.
+> Thứ tự giỏ: "Pond" trước (cá chép, bèo tây nổi trên nước, dễ thấy nhất), rồi "Sea", "In dry leaves" là giỏ cuối (chỗ trốn nhỏ, phần của bài này). Lúc giỏ "Pond" mở, chạm cá heo thì thẻ về kệ (cá heo cũng bơi, nhưng ở biển).
+> Ảnh giỏ khác loài với mọi thẻ: ao làng không có con vật (`q1` của *Gọi tên và nhóm động vật* bài bốn), rạn san hô (`q4` của *Hô hấp*, như câu w1), đống lá khô không thấy con vật (ô Học "In dry leaves" bài sáu, như câu q4).
 
 ### tray
 id: 43476028-eb94-4273-9f56-cda7224826f5
-type: build_tray
+type: sort_into_groups
 version: 1
-prompt.en: Pick three things tiny animals need
-prompt.vi: Chọn ba thứ con vật nhỏ cần
-capacity: 3
-success_when: fill_no_limit
-messages.start.en: Pick three things tiny animals need.
-messages.start.vi: Em chọn ba thứ con vật nhỏ cần nhé.
-messages.balanced.en: Great! Tiny animals need all of these.
-messages.balanced.vi: Tuyệt! Con vật nhỏ cần những thứ này.
-messages.has_limited.en: That one harms tiny animals.
-messages.has_limited.vi: Thứ này làm hại con vật nhỏ.
-> Lời nhắn `has_limited` đúng với cả ba món bẫy (rác nhựa, đốt lá khô, thuốc sâu). Lời nhắn `balanced` đúng với mọi bộ ba đạt.
-> SK-075 (27/11, G3): chỉ sửa chữ, không đổi cấu trúc khay (SK-071 bước 2 sẽ thay khay). Cũ: `prompt` "Pick three ways to help tiny animals" · "Chọn ba cách giúp con vật nhỏ"; `start` "Pick three ways to help tiny animals." · "Em chọn ba cách giúp con vật nhỏ nhé."; `balanced` "Great! Now tiny animals have safe places." · "Tuyệt! Giờ con vật nhỏ có chỗ ở an toàn.". Ý "cách bé giúp" thôi là ý của bài; lời mới nói "thứ con vật nhỏ cần" (chỗ trốn, nước, hoa), đúng với bảy món: bốn món đúng là thứ con vật cần, ba món bẫy làm hại. Sáu clip mới.
-> SK-072 (25/11): `success_when` đổi sang `fill_no_limit`; bỏ `messages.full` và ba `messages.missing.*`. `start` cũ "Find a hiding place, water and flowers." · "Em tìm một chỗ trốn, một chỗ có nước và một luống hoa nhé." nêu tên ba nhóm, đổi thành lời mời chọn ba cách giúp. Sinh lại hai clip `start`.
+prompt.en: Put each one in its home.
+prompt.vi: Em xếp mỗi con, mỗi cây về đúng nơi sống nhé.
+messages.start.en: Where does each one live?
+messages.start.vi: Mỗi con, mỗi cây sống ở đâu nhỉ?
+messages.done.en: Great! Each one lives in its own place.
+messages.done.vi: Tuyệt! Mỗi con, mỗi cây sống ở nơi hợp với mình.
+> `prompt` sáu từ, `start` năm từ, `done` tám từ EN. "One" vì có cả cây (bèo tây) lẫn con vật; VI nói rõ "mỗi con, mỗi cây". `done` không chép câu `correction` của câu q6.
 
-#### group tray_hide
-label.en: Hiding place
-label.vi: Chỗ trốn
-color: gi_dong
-role: required
-
-#### group tray_water
-label.en: Water
-label.vi: Nước
+#### group tray_pond
+label.en: Pond
+label.vi: Ao
 color: cham
-role: required
+image.brief: Dùng lại hình `q1` ở bài `goi-ten-va-nhom-dong-vat/ca-va-luong-cu`. Từ khoá tìm ảnh (EN): village pond duckweed bank
+image.alt.en: A pond in a village
+image.alt.vi: Cái ao ở làng quê
 
-#### group tray_flowers
-label.en: Flowers
-label.vi: Hoa
+#### group tray_sea
+label.en: Sea
+label.vi: Biển
+color: gi_dong
+image.brief: Dùng lại hình `q4` ở bài `ho-hap/vi-sao-ta-phai-tho`. Từ khoá tìm ảnh (EN): coral reef underwater fish NOAA
+image.alt.en: A coral reef under the sea
+image.alt.vi: Rạn san hô dưới biển
+
+#### group tray_leaves
+label.en: In dry leaves
+label.vi: Trong đống lá khô
 color: vang_hoe
-role: required
+image.brief: Dùng lại hình `explore_leaves` ở bài `sinh-vat-song-o-dau/nhung-noi-song-nho-xiu`. Từ khoá tìm ảnh (EN): pile of dry leaves under tree
+image.alt.en: A pile of dry leaves
+image.alt.vi: Đống lá khô dưới gốc cây
+> Ba nhãn giỏ đúng chữ nhãn ô Học bài bốn ("Pond", "Sea") và bài sáu ("In dry leaves") (một ý một nhãn).
 
-#### group tray_harm
-label.en: Harmful
-label.vi: Gây hại
-color: do_son
-role: limit
-> Nhãn `limit` gọi tên loại, như nhóm "Too big" bài sáu.
+#### item tray_carp
+label.en: Carp
+label.vi: Cá chép
+group: tray_pond
+image.brief: Dùng lại hình `explore_fish` ở bài `goi-ten-va-nhom-dong-vat/ca-va-luong-cu`. Từ khoá tìm ảnh (EN): common carp swimming underwater side view
+image.alt.en: A carp swimming
+image.alt.vi: Con cá chép đang bơi
+feedback.en: Look! Is this water fresh or salty?
+feedback.vi: Em nhìn xem, nước này ngọt hay mặn?
 
-#### item tray_sticks
-label.en: Pile of sticks
-label.vi: Đống cành khô
-group: tray_hide
-image.brief: Dùng lại hình `explore_wild_corner`. Từ khoá tìm ảnh (EN): log pile wildlife garden corner
-image.alt.en: A pile of sticks in a garden
-image.alt.vi: Đống cành khô trong góc vườn
+#### item tray_starfish
+label.en: Starfish
+label.vi: Sao biển
+group: tray_sea
+image.brief: Dùng lại hình `explore_spiny` ở bài `goi-ten-va-nhom-dong-vat/oc-bach-tuoc-va-con-vat-bien`. Từ khoá tìm ảnh (EN): starfish on rock tide pool
+image.alt.en: A starfish on a rock
+image.alt.vi: Con sao biển trên tảng đá
+feedback.en: Look at the rock and salty water.
+feedback.vi: Em nhìn tảng đá và làn nước mặn nhé.
 
-#### item tray_rubbish
-label.en: Rubbish
-label.vi: Rác nhựa
-group: tray_harm
-image.brief: Dùng lại hình `explore_rubbish`. Từ khoá tìm ảnh (EN): plastic litter on grass
-image.alt.en: Plastic rubbish on the grass
-image.alt.vi: Rác nhựa vứt trên cỏ
+#### item tray_millipede
+label.en: Millipede
+label.vi: Cuốn chiếu
+group: tray_leaves
+image.brief: Dùng lại hình `explore_millipedes` ở bài `goi-ten-va-nhom-dong-vat/con-trung-va-con-vat-nhieu-chan`. Từ khoá tìm ảnh (EN): millipede on dry leaves side view
+image.alt.en: A millipede on dry leaves
+image.alt.vi: Con cuốn chiếu trên lá khô
+feedback.en: Look at what it is crawling on.
+feedback.vi: Em nhìn xem nó đang bò trên gì nhé.
 
-#### item tray_water_dish
-label.en: Dish of water
-label.vi: Đĩa nước
-group: tray_water
-image.brief: [ảnh] Một đĩa sành nông đựng nước trong đặt trên mặt đất trong vườn, có vài viên sỏi trong đĩa, chụp chếch từ trên xuống; không có người, không có chữ. Từ khoá tìm ảnh (EN): shallow water dish garden stones
-image.alt.en: A dish of water in a garden
-image.alt.vi: Đĩa nước trong vườn
-> [CẦN KIỂM] Đặt vài viên sỏi trong đĩa để ong, bướm đậu uống mà không bị chìm. Hình gốc, dùng lại ở câu q1.
+#### item tray_hyacinth
+label.en: Water hyacinth
+label.vi: Bèo tây
+group: tray_pond
+image.brief: Dùng lại hình `tray_hyacinth` ở bài `sinh-vat-song-o-dau/noi-song-cua-cay`. Từ khoá tìm ảnh (EN): water hyacinth floating purple flowers
+image.alt.en: Water hyacinth on the water
+image.alt.vi: Bèo tây nổi trên mặt nước
+feedback.en: It floats on calm, fresh water.
+feedback.vi: Nó nổi trên mặt nước ngọt, lặng.
 
-#### item tray_fire
-label.en: Burning leaves
-label.vi: Đốt lá khô
-group: tray_harm
-image.brief: [ảnh] Một đống lá khô nhỏ đang cháy, có khói, trên nền đất vườn, chụp từ xa vừa; không có người, không có nhà gần, không có cảnh cháy lớn, không có chữ. Từ khoá tìm ảnh (EN): burning pile of leaves smoke
-image.alt.en: Dry leaves burning
-image.alt.vi: Đống lá khô đang cháy
-> Hình gốc, dùng lại ở từ `harm`. Lửa nhỏ, không đáng sợ.
+#### item tray_dolphin
+label.en: Dolphin
+label.vi: Cá heo
+group: tray_sea
+image.brief: Dùng lại hình `tray_dolphin` ở bài `goi-ten-va-nhom-dong-vat/dong-vat-co-vu`. Từ khoá tìm ảnh (EN): dolphin jumping out of sea NOAA
+image.alt.en: A dolphin jumping out of the sea
+image.alt.vi: Cá heo nhảy lên khỏi mặt biển
+feedback.en: Look at the wide water around it.
+feedback.vi: Em nhìn làn nước rộng quanh nó nhé.
 
-#### item tray_flower_bed
-label.en: Flower bed
-label.vi: Luống hoa
-group: tray_flowers
-image.brief: [ảnh] Một luống hoa nhiều màu (hoa ngũ sắc, hoa cúc, hoa mười giờ) dưới nắng, ảnh ngang; không có người, không có biển, không có chữ. Từ khoá tìm ảnh (EN): colorful flower bed sunny garden
-image.alt.en: A sunny flower bed
-image.alt.vi: Luống hoa đầy nắng
-> Hình gốc, dùng lại ở câu q1, câu q3.
-
-#### item tray_spray
-label.en: Bug spray
-label.vi: Thuốc sâu
-group: tray_harm
-image.brief: [ảnh] Một bình phun thuốc bằng nhựa (loại bình bơm tay dùng trong vườn) đặt trên nền đất hoặc nền gạch, nhìn ngang; không có nhãn, không có chữ, không có hình đầu lâu, không có người. Từ khoá tìm ảnh (EN): garden pressure sprayer tank
-image.alt.en: A garden spray tank
-image.alt.vi: Bình phun thuốc trong vườn
-> Ảnh khó: bình phun thuốc hay có nhãn hiệu; chọn ảnh không thấy chữ hoặc cắt bỏ.
-
-#### item tray_tubes
-label.en: Bamboo tubes
-label.vi: Bó ống tre
-group: tray_hide
-image.brief: [ảnh] Một bó ống tre ngắn, cắt bằng, xếp nằm ngang, đầu ống rỗng hướng ra trước, treo hoặc đặt ở góc vườn, chụp gần; không có người, không có chữ. Từ khoá tìm ảnh (EN): bamboo tubes bee nest bundle
-image.alt.en: A bundle of bamboo tubes
-image.alt.vi: Bó ống tre
-> [CẦN KIỂM] như ô "Wild corner" (ong đơn độc làm tổ trong ống tre). Hình gốc, dùng lại ở câu q3.
+#### item tray_snail
+label.en: Snail
+label.vi: Ốc sên
+group: tray_leaves
+image.brief: Dùng lại hình `tray_snail` ở bài `goi-ten-va-nhom-dong-vat/oc-bach-tuoc-va-con-vat-bien`. Từ khoá tìm ảnh (EN): garden snail on leaf side view
+image.alt.en: A snail on a leaf
+image.alt.vi: Con ốc sên trên lá
+feedback.en: Can a snail swim? Where does it hide?
+feedback.vi: Ốc sên có bơi được không? Nó trốn ở đâu?
+> `feedback` sáu tới tám từ EN, chỉ chỗ cần nhìn (nước, đá, sóng, lá) hay gợi nghĩ, không chứa chữ của tên giỏ đúng ở EN lẫn VI ("pond", "ao"; "sea", "biển"; "dry leaves", "lá khô"). Hai thẻ ao thuộc giỏ đầu, không bao giờ bị từ chối (vẫn cần `feedback`); sao biển, cá heo bị chạm sai khi giỏ "Pond" mở; cuốn chiếu, ốc sên khi giỏ "Pond" hay "Sea" mở.
+> [CẦN KIỂM] Ốc sên vườn, cuốn chiếu trốn trong đống lá khô, lá mục (đã ghi ở câu q4 `feedback_true`). Cá chép, bèo tây sống ở nước ngọt; sao biển, cá heo ở biển (bài bốn).
+> Chữ mới **cần clip** EN và VI: `prompt`, `start`, `done`, ba nhãn giỏ, sáu nhãn thẻ (nhãn "Carp", "Starfish", "Dolphin", "Water hyacinth", "Millipede", "Snail" đã có clip ở bài khác, khoá mới thì sinh lại), sáu `feedback`.
 
 ## Quiz
 
-> Sáu câu, dễ tới khó. DOK từ q1 tới q6: 1, 1, 1, 2, 2, 2. Hai format: `single_choice` (q1, q3, q5, q6; ba lựa chọn), `true_false` (q2, q4). Bài này không dùng `order_sequence`: các việc bảo vệ không có thứ tự tự nhiên.
+> Sáu câu, dễ tới khó. DOK từ q1 tới q6: 1, 1, 1, 2, 2, 2. Hai format: `single_choice` (q1, q3, q6 ba lựa chọn; q5 hai lựa chọn), `true_false` (q2, q4). Bài này không dùng `order_sequence`: các việc bảo vệ không có thứ tự tự nhiên.
 
 ### q1
 id: 8e065059-5709-4bc5-9ba1-09a8cdbec813
@@ -368,9 +367,10 @@ feedback.en: Flowers give food to butterflies.
 feedback.vi: Hoa cho bướm thức ăn.
 label.en: flower bed
 label.vi: luống hoa
-image.brief: Dùng lại hình `tray_flower_bed`. Từ khoá tìm ảnh (EN): colorful flower bed sunny garden
+image.brief: [ảnh] Một luống hoa nhiều màu (hoa ngũ sắc, hoa cúc, hoa mười giờ) dưới nắng, ảnh ngang; không có người, không có biển, không có chữ. Từ khoá tìm ảnh (EN): colorful flower bed sunny garden
 image.alt.en: A sunny flower bed
 image.alt.vi: Luống hoa đầy nắng
+> Hình gốc từ 29/11 tối (trước là thẻ Chơi `tray_flower_bed`, bỏ cùng giỏ cũ; ảnh đã chọn, không tìm lại). Dùng lại ở câu q3; *Cây quanh em* bài bảy trỏ `q1_flowers` ở bài này.
 
 #### option q1_rubbish
 correct: true
@@ -386,9 +386,10 @@ feedback.en: A dish of water helps animals drink.
 feedback.vi: Đĩa nước giúp con vật có nước uống.
 label.en: dish of water
 label.vi: đĩa nước
-image.brief: Dùng lại hình `tray_water_dish`. Từ khoá tìm ảnh (EN): shallow water dish garden stones
+image.brief: [ảnh] Một đĩa sành nông đựng nước trong đặt trên mặt đất trong vườn, có vài viên sỏi trong đĩa, chụp chếch từ trên xuống; không có người, không có chữ. Từ khoá tìm ảnh (EN): shallow water dish garden stones
 image.alt.en: A dish of water in a garden
 image.alt.vi: Đĩa nước trong vườn
+> Hình gốc từ 29/11 tối (trước là thẻ Chơi `tray_water_dish`; ảnh đã chọn, không tìm lại). [CẦN KIỂM] Đặt vài viên sỏi trong đĩa để ong, bướm đậu uống mà không bị chìm.
 
 ### q2
 id: 0bf9cf24-df4e-4975-a08f-8dae41019bc2
@@ -433,9 +434,10 @@ feedback.en: Bamboo tubes are a home for bees.
 feedback.vi: Bó ống tre là chỗ ở cho ong.
 label.en: bamboo tubes
 label.vi: bó ống tre
-image.brief: Dùng lại hình `tray_tubes`. Từ khoá tìm ảnh (EN): bamboo tubes bee nest bundle
+image.brief: [ảnh] Một bó ống tre ngắn, cắt bằng, xếp nằm ngang, đầu ống rỗng hướng ra trước, treo hoặc đặt ở góc vườn, chụp gần; không có người, không có chữ. Từ khoá tìm ảnh (EN): bamboo tubes bee nest bundle
 image.alt.en: A bundle of bamboo tubes
 image.alt.vi: Bó ống tre
+> Hình gốc từ 29/11 tối (trước là thẻ Chơi `tray_tubes`; ảnh đã chọn, không tìm lại). [CẦN KIỂM] như ô "Wild corner" (ong đơn độc làm tổ trong ống tre).
 
 #### option q3_sticks
 correct: false
@@ -451,10 +453,10 @@ image.alt.vi: Đống cành khô trong góc vườn
 correct: true
 label.en: flower bed
 label.vi: luống hoa
-image.brief: Dùng lại hình `tray_flower_bed`. Từ khoá tìm ảnh (EN): colorful flower bed sunny garden
+image.brief: Dùng lại hình `q1_flowers`. Từ khoá tìm ảnh (EN): colorful flower bed sunny garden
 image.alt.en: A sunny flower bed
 image.alt.vi: Luống hoa đầy nắng
-> Rà chữ tester 14/11 (N3): ba lựa chọn nay đều là việc tốt, mỗi việc giúp một con khác nhau (ô Học: hoa với bướm, ống tre với ong, đống cành với con vật trốn), để bé phải nhớ ô Học, không chọn theo cảm giác "cái nào trông tốt" như câu q1. Không lấy đĩa nước làm lựa chọn sai (đĩa nước cũng giúp bướm uống). Ba món bé vừa gặp ở kệ Chơi.
+> Rà chữ tester 14/11 (N3): ba lựa chọn nay đều là việc tốt, mỗi việc giúp một con khác nhau (ô Học: hoa với bướm, ống tre với ong, đống cành với con vật trốn), để bé phải nhớ ô Học, không chọn theo cảm giác "cái nào trông tốt" như câu q1. Không lấy đĩa nước làm lựa chọn sai (đĩa nước cũng giúp bướm uống). *(Từ 29/11 tối, Chơi là bài ráp hình lớn, không còn ba món này; luống hoa bé gặp ở câu q1, đống cành ở ô Học, bó ống tre ở `fact` ô Học "Wild corner".)*
 
 ### q4
 id: 01964b44-77ad-4ec1-b488-7cd848aadc5d
@@ -482,47 +484,37 @@ id: 9af07053-08f8-492f-928c-f0d8d9651000
 format: single_choice
 version: 1
 dok: 2
-prompt.en: Which one needs a dark, damp place?
-prompt.vi: Con nào cần chỗ tối và ẩm?
+prompt.en: What can we make to protect tiny animals?
+prompt.vi: Mình làm gì để che chở cho con vật nhỏ?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
 image.alt.en: A bamboo fence in a garden
 image.alt.vi: Hàng rào tre trước khu vườn
-hint.en: Look for soft, wet skin.
-hint.vi: Em tìm con có da mềm và ướt nhé.
-explanation_correct.en: Yes! Sun and wind dry out its skin.
-explanation_correct.vi: Đúng rồi! Nắng và gió làm da giun khô đi.
-explanation_wrong.en: The answer is the earthworm. It likes damp soil.
-explanation_wrong.vi: Đáp án là giun đất. Giun thích đất ẩm.
-> DOK 2: nối nhu cầu (tối, ẩm) với con vật. `alt` của ảnh giun sửa thành "An earthworm" · "Con giun đất" để VoiceOver không đọc chữ "damp" của đáp án. [CẦN KIỂM] Giun đất thở qua da ẩm, da khô thì giun khó sống.
+hint.en: Where can tiny animals hide?
+hint.vi: Con vật nhỏ trốn ở đâu được nhỉ?
+explanation_correct.en: Yes! A pile of sticks is a hiding place.
+explanation_correct.vi: Đúng rồi! Đống cành khô là chỗ trốn cho con vật nhỏ.
+explanation_wrong.en: The answer is the pile of sticks. Tiny animals hide there.
+explanation_wrong.vi: Đáp án là đống cành khô. Con vật nhỏ trốn ở đó.
+> E2 (content-editor 29/11 tối, nháp AI; SK-082 danh sách E2 #2 bài 7 · q5): câu cũ "Which one needs a dark, damp place?" (bướm, giun đất, chim sẻ; ý ba, còn câu q3, q6) đổi sang ý hai (đống cành lá là chỗ trốn), ý chỉ hỏi ở DOK 1; thêm từ core `protect` vào câu hỏi. Giữ ô q5, `single_choice`, DOK 2 (khớp Lộ trình câu 5). DOK 2: cả hai lựa chọn đều là việc tốt bé làm được cho con vật; bé phải chọn việc cho con vật chỗ trốn (gợi ý), không chọn theo "việc nào trông tốt". Hai lựa chọn: đống cành (ô Học, lựa chọn sai ở câu q3 về bướm) và đĩa nước (lựa chọn sai câu q1); mỗi ảnh hai lần trong lượt, hỏi hai điều khác nhau. Không lấy luống hoa (đã hai lần trong lượt: q1, q3). Câu EN tám từ. Đổi cả câu; khoá mới `q5_sticks`, `q5_water_dish`; bỏ `q5_butterfly`, `q5_earthworm` (mục ảnh có `crop` riêng thành khoá lạ, designer bỏ), `q5_sparrow`.
+> Cờ kiểm của câu cũ ("giun đất thở qua da ẩm") hết chỗ dùng: câu mới không nói ý đó (ý còn ở câu q6, `feedback` giun).
 
-#### option q5_butterfly
-correct: false
-feedback.en: A butterfly likes sunny flowers.
-feedback.vi: Bướm thích hoa đầy nắng.
-label.en: butterfly
-label.vi: con bướm
-image.brief: Dùng lại hình `tray_butterfly` ở bài `goi-ten-va-nhom-dong-vat/con-trung-va-con-vat-nhieu-chan`. Từ khoá tìm ảnh (EN): butterfly on flower wings open
-image.alt.en: A butterfly on a flower
-image.alt.vi: Con bướm đậu trên hoa
-
-#### option q5_earthworm
+#### option q5_sticks
 correct: true
-label.en: earthworm
-label.vi: giun đất
-image.brief: Dùng lại hình `earthworm` ở bài `da-va-dat/the-nao-la-dat-tot`. Từ khoá tìm ảnh (EN): earthworm on moist soil close up
-image.alt.en: An earthworm
-image.alt.vi: Con giun đất
-> Rà chữ tester 14/11 (N5, phương án a): ô này cắt sát con giun, nền đất chỉ còn một dải mờ, không thấy rõ đất ướt (ảnh không nói sẵn chữ "ẩm" của câu hỏi). Mục riêng có `crop` riêng, không `same_as` với các chỗ dùng ảnh giun khác.
+label.en: pile of sticks
+label.vi: đống cành khô
+image.brief: Dùng lại hình `explore_wild_corner`. Từ khoá tìm ảnh (EN): log pile wildlife garden corner
+image.alt.en: A pile of sticks in a garden
+image.alt.vi: Đống cành khô trong góc vườn
 
-#### option q5_sparrow
+#### option q5_water_dish
 correct: false
-feedback.en: A sparrow flies in the bright sky.
-feedback.vi: Chim sẻ bay trên bầu trời sáng.
-label.en: sparrow
-label.vi: chim sẻ
-image.brief: Dùng lại hình `tray_sparrow` ở bài `ho-hap/vi-sao-ta-phai-tho`. Từ khoá tìm ảnh (EN): Eurasian tree sparrow perched branch
-image.alt.en: A sparrow on a branch
-image.alt.vi: Chim sẻ đậu trên cành
+feedback.en: A dish of water helps them drink, not hide.
+feedback.vi: Đĩa nước giúp con vật uống, không cho chỗ trốn.
+label.en: dish of water
+label.vi: đĩa nước
+image.brief: Dùng lại hình `q1_water_dish`. Từ khoá tìm ảnh (EN): shallow water dish garden stones
+image.alt.en: A dish of water in a garden
+image.alt.vi: Đĩa nước trong vườn
 
 ### q6
 id: ead12d8a-095d-45fc-bb0c-4ab1afa61c3b
@@ -615,9 +607,10 @@ term.en: harm
 term.vi: làm hại
 example.en: Smoke can harm tiny animals.
 example.vi: Khói có thể làm hại con vật nhỏ.
-image.brief: Dùng lại hình `tray_fire`. Từ khoá tìm ảnh (EN): burning pile of leaves smoke
+image.brief: [ảnh] Một đống lá khô nhỏ đang cháy, có khói, trên nền đất vườn, chụp từ xa vừa; không có người, không có nhà gần, không có cảnh cháy lớn, không có chữ. Từ khoá tìm ảnh (EN): burning pile of leaves smoke
 image.alt.en: Dry leaves burning
 image.alt.vi: Đống lá khô đang cháy
+> Hình gốc từ 29/11 tối (trước là thẻ Chơi `tray_fire`; ảnh đã chọn, không tìm lại). Lửa nhỏ, không đáng sợ.
 
 ## Thưởng
 
@@ -645,12 +638,27 @@ image.alt.vi: Con đom đóm trên lá
 - **Câu q5, ô `q5_earthworm`** (rà chữ tester 14/11 N5): cắt sát con giun, nền đất chỉ còn một dải mờ, không thấy rõ đất ướt; mục riêng có `crop` riêng.
 - **Câu q3** (rà chữ tester 14/11 N3): ba thẻ là bó ống tre, đống cành khô, luống hoa (bỏ lửa, bình phun thuốc); hai ảnh lửa và bình phun thuốc chỉ còn ở kệ Chơi (lửa còn ở từ `harm`).
 - **Dùng lại:** bài sáu (`explore_stone`, `explore_leaves`); chủ đề *Gọi tên và nhóm động vật* (`w1`, `explore_spiders`, `tray_butterfly`, `explore_millipedes`); *Khủng long* (`w3_lizard`); *Đá và đất* (`earthworm`); *Hô hấp* (`q4` rạn san hô, `q4_bottle`, `tray_sparrow`).
-- **Màu:** Học: rác `nau_dat`, nhìn nhẹ nhàng `cham`, góc vườn tự nhiên `gi_dong`, hoa và nước `vang_hoe`. Chơi: chỗ trốn `gi_dong`, nước `cham`, hoa `vang_hoe`, gây hại `do_son`.
+- **Màu:** Học: rác `nau_dat`, nhìn nhẹ nhàng `cham`, góc vườn tự nhiên `gi_dong`, hoa và nước `vang_hoe`. Giỏ: giúp con vật nhỏ `gi_dong`, hại con vật nhỏ `nau_dat` (cùng màu ô Học "Wild corner", "Rubbish").
+- **Màn giỏ (SK-081, 29/11 tối, bài ráp hình lớn), không ảnh mới:** giỏ "Pond" (ao làng `q1` của *Gọi tên và nhóm động vật* bài bốn), "Sea" (rạn san hô `q4` của *Hô hấp*), "In dry leaves" (`explore_leaves` bài sáu); sáu thẻ dùng lại: cá chép `explore_fish`, bèo tây `tray_hyacinth` (bài năm), sao biển `explore_spiny`, cá heo `tray_dolphin`, cuốn chiếu `explore_millipedes`, ốc sên `tray_snail` (*Gọi tên và nhóm động vật* bài tám). Crop vuông `tray_item`. Designer: chuyển mục `tray.tray_water_dish` → `q1.q1_water_dish`, `tray.tray_flower_bed` → `q1.q1_flowers`, `tray.tray_tubes` → `q3.q3_tubes`, `tray.tray_fire` → mục từ `harm` (cùng ảnh, giữ crop đang có); bỏ `tray.tray_spray`, `tray.tray_help`, `tray.tray_harm`; thêm ba mục giỏ và sáu mục thẻ (crop vuông, ảnh có sẵn).
+- *(Lịch sử)* Màn giỏ SK-071 bước 2 (28–29/11): "Helps tiny animals" (thẻ bó ống tre, đĩa nước, luống hoa), "Harms tiny animals" (thẻ đốt lá khô, thuốc sâu).
+- **Số chỗ dùng mỗi ảnh trong bài** (luật 7 tối đa ba chỗ; dự kiến 29/11 tối, chốt sau `images check`):
+
+  | Ảnh (gốc) | Chỗ dùng trong bài | Số chỗ |
+  | --- | --- | --- |
+  | `explore_wild_corner` đống cành khô | ô Học, q3, từ `protect` | 3 |
+  | `explore_rubbish` rác nhựa | ô Học, q1, từ `rubbish` | 3 |
+  | `explore_stone` (bài sáu) | w1_stone, ô Học "Look gently", q2 | 3 |
+  | `explore_leaves` (bài sáu) | giỏ "In dry leaves", q4 | 2 |
+  | `explore_millipedes` | thẻ, q6_millipede | 2 |
+  | `q4` rạn san hô (*Hô hấp*) | w1_sea, giỏ "Sea" | 2 |
+  | `q1_flowers` luống hoa | q1, q3 | 2 |
+  | `q1_water_dish`, `q3_tubes`, `tray_fire` (từ `harm`) | một chỗ mỗi ảnh | 1 |
+  | `earthworm` | q5 (mục riêng), q6 | 2 |
 
 ## Ghi chú cho dev
 
-- **Block và format:** Học `explore_groups` bốn nhóm + `word_list` (protect, rubbish). Chơi `build_tray` ba chỗ, ba nhóm `required`, một nhóm `limit`, bảy món. Khởi động `single_choice` (w1, hai lựa chọn), `true_false` (w2 Đúng, w3 Sai). Quiz `single_choice` (q1, q3, q5, q6), `true_false` (q2 Đúng, q4 Sai). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`tiny_animals_same_place`).
+- **Block và format:** Học `explore_groups` bốn nhóm + `word_list` (protect, rubbish). Chơi `sort_into_groups` (SK-081, 29/11 tối, bài ráp hình lớn): ba giỏ (`tray_pond`, `tray_sea`, `tray_leaves`), sáu thẻ (hai, hai, hai), không món bẫy; `thinking_tool: cluster` ở frontmatter. Khởi động `single_choice` (w1, hai lựa chọn), `true_false` (w2 Đúng, w3 Sai). Quiz `single_choice` (q1, q3, q5, q6), `true_false` (q2 Đúng, q4 Sai). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`tiny_animals_same_place`).
 - **Vị trí đáp án đúng:** hết hiệu lực 15/11 (SK-047, app xáo lựa chọn).
-- **Màn Chơi, ví dụ để kiểm (SK-072, `fill_no_limit`):** Đống cành khô, Đĩa nước, Luống hoa → `balanced`; Đống cành khô, Bó ống tre, Luống hoa → `balanced`; Bó ống tre, Đĩa nước (hai món) → `start`; đưa Rác nhựa, Đốt lá khô hay Thuốc sâu vào → món bị từ chối, trượt về kệ, app đọc `has_limited`, khay không đổi.
+- **Màn Chơi, ví dụ để kiểm (`sort_into_groups`, từng giỏ một):** mở màn → `start`, giỏ "Pond" mở; chạm Cá heo → thẻ về kệ, đọc `feedback` ("Look at the wide water around it."); chạm Cá chép, Bèo tây → giỏ đóng, giỏ "Sea" mở; chạm Ốc sên → về kệ; chạm Sao biển, Cá heo → giỏ "In dry leaves" mở; chạm Cuốn chiếu, Ốc sên → `done` và mũi tên sang Quiz.
 - **An toàn (cho người duyệt, không vào chữ bé nghe):** dưới đá, đống lá có thể có rết, bọ cạp, rắn; vì vậy mọi lời rủ quan sát đều kèm "đi cùng người lớn", và không câu nào bảo bé tự lật đá.
 - **Từ EN có thể ngoài Starters/Movers:** protect, rubbish, harm, habitat, bug spray, bamboo tubes, firefly, scaly, damp, grown-up.

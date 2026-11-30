@@ -108,56 +108,8 @@
       "same_as": "learn.explore.explore_day"
     },
     "q3": {
-      "same_as": "w1",
-      "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha"
-    },
-    "q3.q3_rooster": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:2011-04-02_Viking_Rooster.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/2011-04-02_Viking_Rooster.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "2011-04-02 Viking Rooster",
-      "author": "Bernard McManus",
-      "license": "CC BY 2.0",
-      "license_url": "https://creativecommons.org/licenses/by/2.0",
-      "crop": {
-        "left": 0,
-        "top": 0.1813,
-        "width": 1,
-        "height": 0.3749
-      },
-      "note": "SK-061 (designer 20/11): mục cắt riêng khung 5:2 thẻ ba lựa chọn của co-the-cua-em/nam-giac-quan-cua-em tray.tray_rooster (chép mục gốc, không same_as, vì ảnh gốc vuông hay dọc bị lệch khung ở chỗ này). Chép mục gốc discoverer/nao-bo-va-giac-quan/nao-dieu-khien-co-the w1 (same_as không trỏ sang nhóm tuổi khác hoặc khung khác) · Gà trống gáy chụp cận đầu, mỏ há (không có ảnh cả con đang gáy hợp giấy p"
-    },
-    "q3.q3_owl": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Great_horned_owl_along_lower_Columbia_River_(51904109965).jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Great_horned_owl_along_lower_Columbia_River_%2851904109965%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Great horned owl along lower Columbia River (51904109965)",
-      "author": "USFWS Pacific",
-      "license": "Public domain",
-      "license_url": "https://commons.wikimedia.org/wiki/File:Great_horned_owl_along_lower_Columbia_River_(51904109965).jpg",
-      "crop": {
-        "left": 0,
-        "top": 0.0468,
-        "width": 1,
-        "height": 0.883
-      },
-      "note": "SK-061 (designer 20/11): mục cắt riêng khung 5:2 thẻ ba lựa chọn của bau-troi-ngay-va-dem/ngay-va-dem learn.explore.explore_owl (chép mục gốc, không same_as, vì ảnh gốc vuông hay dọc bị lệch khung ở chỗ này). SK-061 (designer 19/11): cú sừng lớn mở to đôi mắt vàng tròn, đậu trên cành thông lúc trời chiều tối (U.S. Fish and Wildlife Service, Public domain); không người, không chữ. Ảnh cú riêng cho chủ đề (t"
-    },
-    "q3.q3_butterfly": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:20220702_Pieris_rapae_01.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/20220702_Pieris_rapae_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "20220702 Pieris rapae 01",
-      "author": "Flocci Nivis",
-      "license": "CC BY 4.0",
-      "license_url": "https://creativecommons.org/licenses/by/4.0",
-      "crop": {
-        "left": 0.24,
-        "top": 0.4701,
-        "width": 0.4,
-        "height": 0.2998
-      },
-      "note": "SK-061 (designer 20/11): mục cắt riêng khung 5:2 thẻ ba lựa chọn của lon-len/con-vat-doi-hinh-dang q4.q4_butterfly (chép mục gốc, không same_as, vì ảnh gốc vuông hay dọc bị lệch khung ở chỗ này). Designer (agent) 19/11, SK-053: bướm cải trắng Pieris rapae đậu trên hoa kế tím. Hình gốc của chủ đề."
+      "same_as": "learn.explore.explore_owl",
+      "note": "designer 29/11 đêm (SK-082 E2b): theo brief `learn.explore.explore_owl`"
     },
     "q4": {
       "same_as": "w1",
@@ -179,22 +131,6 @@
         "height": 0.5
       },
       "note": "SK-061 (designer 19/11): mục cắt riêng khung ngang cho thẻ ba lựa chọn 5:2 của cùng ảnh tray_school: nửa trái, các bạn quay lưng."
-    },
-    "q4.q4_rice": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:S%C3%A9chage_du_riz_au_bord_des_routes_(Delta_du_M%C3%A9kong,_Vietnam)_(6635535829).jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/23/S%C3%A9chage_du_riz_au_bord_des_routes_%28Delta_du_M%C3%A9kong%2C_Vietnam%29_%286635535829%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Séchage du riz au bord des routes (Delta du Mékong, Vietnam) (6635535829)",
-      "author": "dalbera from Paris, France",
-      "license": "CC BY 2.0",
-      "license_url": "https://creativecommons.org/licenses/by/2.0",
-      "crop": {
-        "left": 0.35,
-        "top": 0.55,
-        "width": 0.65,
-        "height": 0.45
-      },
-      "note": "SK-061 (designer 19/11): mục cắt riêng khung 5:2 của cùng ảnh tray_rice (bài 1): lớp thóc vàng trải dưới nắng."
     },
     "q4.q4_bed": {
       "same_as": "learn.explore.explore_sleep"
@@ -269,6 +205,17 @@
         "height": 1.0
       },
       "note": "SK-061 (designer 19/11): vầng trăng sáng trên thị trấn nhỏ dưới chân đồi lúc đêm, đèn nhà le lói, trời xanh thẫm (Sedona, Arizona); không người rõ mặt, không chữ đọc được. Cắt vuông, trăng gần giữa."
+    },
+    "tray.tray_day": {
+      "same_as": "learn.explore.explore_light",
+      "lesson": "bau-troi-ngay-va-dem/mat-troi-cho-anh-sang-va-hoi-am"
+    },
+    "tray.tray_night": {
+      "same_as": "reward.night_sky_card"
+    },
+    "q4.q4_fireflies": {
+      "same_as": "tray.tray_firefly_item",
+      "note": "designer 29/11 đêm (SK-082 E2b): theo brief `tray.tray_firefly_item`"
     }
   }
 }

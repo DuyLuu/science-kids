@@ -8,6 +8,7 @@ est_minutes: 8
 sensitive: false
 archived: false
 ai_draft: true
+thinking_tool: comparison
 ---
 
 ## Tiêu đề
@@ -38,7 +39,7 @@ vi: Em kể được những sinh vật sống ở sông và hồ.
 
 > Ba câu, DOK 1, ôn trộn trong chủ đề (bài ôn, SK-068 mục B bài 7). Bài này là bài thứ sáu mươi bảy:
 > - w1 ôn bài 6 (hôm trước), `true_false` Sai: "trời lạnh thì vũng nước thôi bay hơi" (Oak lesson 14 ý sáu, giãn cách một bài sau câu q5 bài 6).
-> - w2 ôn bài 1 (sáu bài trước, khoảng một tuần), `true_false` Đúng: **hỏi lại câu "Em nghĩ sao?" của bài 1** ("Where does a river's water come from?"), viết thành câu khẳng định theo ý chính một bài 1 (mạch nước, tuyết tan, mưa trên cao). Bé tự so với câu trả lời của mình ở bài 1.
+> - w2 ôn bài 1 (sáu bài trước, khoảng một tuần), `single_choice` từ 29/11 (SK-081 R5): **hỏi lại câu "Em nghĩ sao?" của bài 1** ("Where does a river's water come from?"), ba lựa chọn gần ba lựa chọn đề xuất ở bài 1 (từ biển; từ mưa, tuyết, mạch nước). Bé tự so với câu trả lời của mình ở bài 1.
 > - w3 ôn bài 5 (hai bài trước), `true_false` Sai: hỏi lại quan niệm `groundwater_is_underground_lake`, không gắn `misconception:` (Khởi động không tính; key đã gắn ở câu q6 bài 5).
 > Bài này không có mốc "rất xa": ba câu đều ôn trong chủ đề, như #9 bài 7 và *Đại dương* bài 8; cả chủ đề vẫn đủ ba mốc (bài 5 câu w3, bài 6 câu w3 là mốc rất xa; bài 5 câu w2, bài 6 câu w2 là mốc khoảng một tuần).
 
@@ -67,25 +68,52 @@ feedback_true.vi: Ngay cả ngày lạnh, vũng nước vẫn nhỏ dần.
 
 ### w2
 id: acb41120-3d64-418f-9691-5243ec8812ea
-format: true_false
+format: single_choice
 version: 1
 dok: 1
 recall_from.kind: lesson
 recall_from.lesson: song-ho-va-vong-tuan-hoan-nuoc/song-bat-dau-tu-dau
-prompt.en: River water comes from rain, melting snow and springs.
-prompt.vi: Nước sông đến từ nước mưa, tuyết tan và mạch nước.
+prompt.en: Where does a river's water come from?
+prompt.vi: Nước sông từ đâu mà có?
 image.brief: Dùng lại hình `tray_stream` ở bài `be-mat-trai-dat/dat-va-nuoc-tren-trai-dat`. Từ khoá tìm ảnh (EN): stream small rocks clear water
 image.alt.en: A small stream over rocks
 image.alt.vi: Con suối nhỏ chảy qua đá
-answer: true
 hint.en: Think back to where rivers begin, high up.
 hint.vi: Em nhớ lại sông bắt đầu từ đâu, ở trên cao nhé.
 explanation_correct.en: Yes! Rivers begin high up, then flow down to the sea.
 explanation_correct.vi: Đúng rồi! Sông bắt đầu trên cao, rồi chảy xuống biển.
 explanation_wrong.en: River water comes from rain, snow and springs up high.
 explanation_wrong.vi: Nước sông đến từ mưa, tuyết tan và mạch nước trên cao.
-feedback_false.en: High up, rain, snow and springs fill the streams.
-feedback_false.vi: Trên cao, mưa, tuyết và mạch nước làm đầy các con suối.
+> 29/11 (SK-081 R5, lượt sửa Khởi động; Duy 29/11 sáng: theo đề xuất PM): đổi từ `true_false` ("River water comes from rain, melting snow and springs.", Đúng) sang `single_choice`, giữ ý và `recall_from`; `prompt` nay đúng chữ câu "Em nghĩ sao?" của bài 1. Ba lựa chọn ảnh chụp: đỉnh núi tuyết nơi suối bắt đầu (ô Học bài 1, đáp án), sóng biển (quan niệm `rivers_come_from_sea`, không gắn key vì Khởi động không tính), đồi cát khô. Hình câu hỏi giữ (app ẩn khi mọi lựa chọn có hình; khác ảnh mọi lựa chọn). Gợi ý, hai giải thích giữ (đã có clip). Chữ mới: `prompt`, ba nhãn, hai `feedback`. `feedback_false` cũ bỏ.
+> Ảnh trong lượt (luật ảnh 11): `explore_source`, `q3_waves` (bài 1), `tray_sand` không hiện ở câu nào khác của bài này (câu q3 dùng ảnh biển khơi `tray_deep_ocean`, khác ảnh sóng).
+
+#### option w2_high
+correct: true
+label.en: rain, snow and springs up high
+label.vi: mưa, tuyết tan và mạch nước trên cao
+image.brief: Dùng lại hình `explore_source` ở bài `song-ho-va-vong-tuan-hoan-nuoc/song-bat-dau-tu-dau`. Từ khoá tìm ảnh (EN): river source headwaters snowfield meltwater stream
+image.alt.en: Snowy, icy peaks above a valley where a creek begins
+image.alt.vi: Đỉnh núi tuyết, băng trên thung lũng sỏi, nơi một con suối bắt đầu
+
+#### option w2_sea
+correct: false
+feedback.en: Rivers flow into the sea. Sea water does not flow uphill.
+feedback.vi: Sông chảy ra biển. Nước biển không tự chảy ngược lên núi.
+label.en: the sea
+label.vi: biển
+image.brief: Dùng lại hình `q3_waves` ở bài `song-ho-va-vong-tuan-hoan-nuoc/song-bat-dau-tu-dau`. Từ khoá tìm ảnh (EN): ocean waves breaking sandy beach
+image.alt.en: Waves breaking on a stony beach
+image.alt.vi: Sóng vỗ vào bãi biển có đá
+
+#### option w2_sand
+correct: false
+feedback.en: Dry sand has no water to give.
+feedback.vi: Cát khô không có nước để chảy đi.
+label.en: dry sand dunes
+label.vi: đồi cát khô
+image.brief: Dùng lại hình `tray_sand` ở bài `nuoc-doi-dang/the-ran-long-va-khi`. Từ khoá tìm ảnh (EN): dry sand flowing down dune close up
+image.alt.en: Dry sand trickling down a dune
+image.alt.vi: Cát khô chảy xuống sườn đồi cát
 > **Hỏi lại câu "Em nghĩ sao?" của bài 1** (SK-068 mục B bài 1, bài 7). Câu khẳng định theo ý chính một bài 1 trong ticket ("sông bắt đầu ở nơi cao: mạch nước, tuyết và băng tan, mưa trên núi đồi"); chữ ý đó do biên tập viên bài 1–4 chốt, đổi ý thì báo để sửa câu này. Hình là suối nhỏ (tình huống), không thấy tuyết hay mạch nước (không lộ đáp án). Bài 1 có ảnh nguồn sông riêng thì phiên chính có thể đổi sang ảnh đó.
 
 ### w3
@@ -723,6 +751,7 @@ image.alt.vi: Thú mỏ vịt bơi trên mặt sông sẫm
 | `tray_nymph` | kệ, hình câu q3 (app ẩn) | hai |
 | `explore_signs` | thẻ `q2_current`, từ `current` | hai |
 | `q3_pond` (ao Crosagny, cùng ảnh bài 4 `q2`) | hình ghép `explore_fast_still` (nửa dưới), lựa chọn `q3_pond` | hai |
+| (29/11, câu w2 `single_choice`) `explore_source`, `q3_waves` (bài 1), `tray_sand` (*Thể rắn, lỏng và khí*) | ba lựa chọn w2 | một mỗi ảnh |
 | Mọi ảnh khác | một chỗ | một |
 
 - Trong một lượt quiz không ảnh nào hiện hai lần (luật ảnh 11): hình câu q1, q2, q3 bị app ẩn; hình câu q4 (ốc) và ba cột khác mọi lựa chọn, thẻ; hình câu q5 (suối xiết mới) khác `explore_around` (cột q4) và `explore_signs` (thẻ q2); hình câu q6 (`tray_dragonfly`) không là lựa chọn nào.
@@ -735,7 +764,7 @@ image.alt.vi: Thú mỏ vịt bơi trên mặt sông sẫm
 - **Block và format:**
   - Học: `explore_groups` (`explore`, năm nhóm), `word_list` (`new_words`, ba từ core: freshwater, dragonfly, current).
   - Chơi: `build_tray` (`tray`): ba chỗ, ba nhóm `required` mỗi nhóm hai món, một nhóm `limit` hai món, tám món.
-  - Khởi động: `true_false` (w1 Sai, `recall_from.lesson: song-ho-va-vong-tuan-hoan-nuoc/vong-tuan-hoan-cua-nuoc`; w2 Đúng, `recall_from.lesson: song-ho-va-vong-tuan-hoan-nuoc/song-bat-dau-tu-dau`; w3 Sai, `recall_from.lesson: song-ho-va-vong-tuan-hoan-nuoc/nuoc-ngam`). DOK 1.
+  - Khởi động: w1 `true_false` Sai (`recall_from.lesson: song-ho-va-vong-tuan-hoan-nuoc/vong-tuan-hoan-cua-nuoc`); w2 `single_choice` ba lựa chọn (`recall_from.lesson: song-ho-va-vong-tuan-hoan-nuoc/song-bat-dau-tu-dau`); w3 `true_false` Sai ( `recall_from.lesson: song-ho-va-vong-tuan-hoan-nuoc/nuoc-ngam`). DOK 1.
   - Quiz: `single_choice` (q1, ba lựa chọn), `fill_blank_bank` (q2), `multi_choice` (q3, ba lựa chọn, một đúng), `picture_bar_chart` (q4, ba cột hai, năm, tám; ba lựa chọn không hình), `true_false` (q5 Đúng; q6 Sai, `speaker: na`, `misconception: dragonflies_start_in_air`). Năm format. DOK 1, 1, 2, 2, 2, 3.
 - **Tham chiếu:** Khởi động trỏ bài 6, bài 1, bài 5: chạy `ids` cho bài 1 tới 6 trước bài này. Câu w3 dùng lại `explore_oasis` của bài 5.
 - **Màn Chơi, ví dụ để kiểm:**

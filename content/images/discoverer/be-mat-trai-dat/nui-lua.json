@@ -347,6 +347,13 @@
     "vocab.crater": {
       "same_as": "tray.tray_island_crater",
       "note": "Theo brief mới (content-editor 10/11): dùng lại ảnh miệng núi lửa Thới Lới; bỏ tray_hill_crater."
+    },
+    "tray.tray_volcano": {
+      "same_as": "learn.explore.explore_magma"
+    },
+    "tray.tray_not_volcano": {
+      "same_as": "w2",
+      "lesson": "be-mat-trai-dat/ben-trong-trai-dat"
     }
   }
 }

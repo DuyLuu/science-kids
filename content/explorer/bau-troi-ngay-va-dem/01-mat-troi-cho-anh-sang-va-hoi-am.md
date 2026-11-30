@@ -8,6 +8,7 @@ est_minutes: 6
 sensitive: false
 archived: false
 ai_draft: true
+thinking_tool: cluster
 ---
 
 ## Tiêu đề
@@ -103,7 +104,7 @@ sentence.en: The Sun lights up the day.
 sentence.vi: Mặt Trời làm ban ngày sáng bừng.
 fact.en: Morning sunlight helps your body wake up.
 fact.vi: Nắng buổi sáng giúp cơ thể em tỉnh táo.
-> [CẦN KIỂM] Ánh sáng ban ngày, nhất là buổi sáng, chỉnh "đồng hồ sinh học" của cơ thể, giúp người tỉnh táo ban ngày, ngủ ngon ban đêm. Nguồn (đã mở 27/11): Johns Hopkins Medicine, "Sleep/Wake Cycles", https://www.hopkinsmedicine.org/health/conditions-and-diseases/sleepwake-cycles (mở bằng trình duyệt: "The optic nerve in your eyes senses the morning light. Then the SCN triggers the release of cortisol and other hormones to help you wake up."); Cleveland Clinic, "Circadian Rhythm", https://my.clevelandclinic.org/health/articles/circadian-rhythm ("Go outside when it's light out to boost your sense of wakefulness."). Thêm (mở bằng máy): Sleep Foundation, https://www.sleepfoundation.org/bedroom-environment/light-and-sleep ("getting morning sunlight and reducing evening light exposure"); NIGMS (NIH), https://www.nigms.nih.gov/education/fact-sheets/Pages/circadian-rhythms ("Light and dark have the biggest influence on circadian rhythms"). Khớp, không đổi câu. Câu không nói "đồng hồ sinh học" (khái niệm mới).
+> Đã kiểm E2 (nguồn đã dẫn) Ánh sáng ban ngày, nhất là buổi sáng, chỉnh "đồng hồ sinh học" của cơ thể, giúp người tỉnh táo ban ngày, ngủ ngon ban đêm. Nguồn (đã mở 27/11): Johns Hopkins Medicine, "Sleep/Wake Cycles", https://www.hopkinsmedicine.org/health/conditions-and-diseases/sleepwake-cycles (mở bằng trình duyệt: "The optic nerve in your eyes senses the morning light. Then the SCN triggers the release of cortisol and other hormones to help you wake up."); Cleveland Clinic, "Circadian Rhythm", https://my.clevelandclinic.org/health/articles/circadian-rhythm ("Go outside when it's light out to boost your sense of wakefulness."). Thêm (mở bằng máy): Sleep Foundation, https://www.sleepfoundation.org/bedroom-environment/light-and-sleep ("getting morning sunlight and reducing evening light exposure"); NIGMS (NIH), https://www.nigms.nih.gov/education/fact-sheets/Pages/circadian-rhythms ("Light and dark have the biggest influence on circadian rhythms"). Khớp, không đổi câu. Câu không nói "đồng hồ sinh học" (khái niệm mới).
 > Khớp ảnh (nắng sáng xuyên tán lá). Không chép ví dụ ("we see well in daylight", "sunlight comes in through windows", "the sky turns bright and blue"). Không nói nhìn Mặt Trời (q6), không nói khô, nhanh (q4), không nói tối (q5). Không trùng `fact` thẻ `sun_card` ("The Sun is huge, but very far away."). Câu chính sáu từ, `fact` bảy từ (chữ in mười ba). Từ ngoài: "sunlight" (?).
 image.brief: [ảnh] Buổi sáng, nắng chiếu xiên qua tán cây xanh thành từng vệt sáng rơi xuống một khoảng sân hay con đường làng; đĩa Mặt Trời bị lá che hoặc chỉ là một đốm sáng nhỏ sau lá, ảnh không chói cả khung; không người nhìn lên trời, không người rõ mặt, không chữ. Ảnh ngang có khoảng trống (khung vuông ở Học, thẻ hai lựa chọn 17:10 câu q1, thẻ ba lựa chọn không dùng, khung 4:3 câu q6, thẻ từ 2:1). Từ khoá tìm ảnh (EN): sunlight through trees morning; sun rays through leaves; sunbeams forest path
 image.alt.en: Bright rays through green leaves
@@ -125,7 +126,7 @@ sentence.en: Sunshine warms us and dries clothes.
 sentence.vi: Nắng sưởi ấm mình và phơi khô quần áo.
 fact.en: Lizards warm up by sitting in the sun.
 fact.vi: Thằn lằn nằm phơi nắng cho ấm người.
-> [CẦN KIỂM] Bò sát (thằn lằn, rắn, rùa) không tự giữ ấm cơ thể như người, nên nằm phơi nắng cho ấm. Nguồn (đã mở 27/11): San Diego Zoo Wildlife Alliance, "Reptiles", https://animals.sandiegozoo.org/animals/reptiles ("Ectothermic - depend on warmth from sunlight to become warm and active." · "…must bask in the sun or find a warm spot to get warm and become active."); National Park Service, Zion National Park, "Reptiles", https://home.nps.gov/zion/learn/nature/reptiles.htm ("…ectotherms that soak up the sun to warm up internally and get moving." · "Larger lizards will begin to bask later in the morning…"). Khớp, không đổi câu. Câu không nói "máu lạnh" (khái niệm mới).
+> Đã kiểm E2 (nguồn đã dẫn) Bò sát (thằn lằn, rắn, rùa) không tự giữ ấm cơ thể như người, nên nằm phơi nắng cho ấm. Nguồn (đã mở 27/11): San Diego Zoo Wildlife Alliance, "Reptiles", https://animals.sandiegozoo.org/animals/reptiles ("Ectothermic - depend on warmth from sunlight to become warm and active." · "…must bask in the sun or find a warm spot to get warm and become active."); National Park Service, Zion National Park, "Reptiles", https://home.nps.gov/zion/learn/nature/reptiles.htm ("…ectotherms that soak up the sun to warm up internally and get moving." · "Larger lizards will begin to bask later in the morning…"). Khớp, không đổi câu. Câu không nói "máu lạnh" (khái niệm mới).
 > Luật 7: ảnh ô là quần áo phơi trên dây, không có thằn lằn (ô ngoài ảnh duy nhất của bài, Quyết định 40). Khớp nhóm "Keeps warm" của kệ Chơi (món mèo sưởi nắng); không lặp ví dụ một ("a cat naps in the warm sun"). Tránh khuôn câu w1 bài 2 ("Cats lie in the sun to keep warm."): bản nháp "Lizards lie in the sun to warm up." chung năm chữ liền, đã đổi. Không nói khô, nhanh (câu q4 "Where do wet sandals dry fastest?", DOK 2). Không chép ví dụ hai, ba. Câu chính sáu từ, `fact` tám từ (chữ in mười bốn). Từ ngoài: "lizards".
 image.brief: [ảnh] Quần áo nhiều màu phơi trên dây ngoài sân, nắng chiếu rõ, trời xanh; thấy cả dây phơi; quần áo trơn, không chữ, không hình in, không nhãn hiệu; không người. Ưu tiên sân nhà Việt Nam (tường vôi, cây cau, chum nước). Ảnh ngang có khoảng trống (khung vuông ở Học và kệ Chơi, khung 4:3 câu q2). Từ khoá tìm ảnh (EN): clothes drying line sunny yard; laundry hanging sunshine; washing line sun
 image.alt.en: Clothes hanging on a line
@@ -147,7 +148,7 @@ sentence.en: Never look right at the Sun.
 sentence.vi: Không bao giờ nhìn thẳng vào Mặt Trời.
 fact.en: A wide hat keeps sun off your face.
 fact.vi: Nón rộng vành che nắng cho mặt em.
-> [CẦN KIỂM] Mũ, nón rộng vành che nắng cho mặt, mắt, tai, cổ. Nguồn (đã mở 27/11): World Health Organization, "Radiation: Protecting against skin cancer", https://www.who.int/news-room/questions-and-answers/item/radiation-protecting-against-skin-cancer ("A hat with a wide brim offers UV protection for the eyes, ears, face, and the back of the neck."); Cancer Council Australia, "Be SunSmart", https://www.cancer.org.au/cancer-information/causes-and-prevention/sun-safety/be-sunsmart ("Choose, a broad-brimmed, legionnaire or bucket style hat which shades your face, nose, neck and ears"). Khớp, không đổi câu. Hai nguồn nói chuyện ung thư da; câu bé nghe không nhắc.
+> Đã kiểm E2 (nguồn đã dẫn) Mũ, nón rộng vành che nắng cho mặt, mắt, tai, cổ. Nguồn (đã mở 27/11): World Health Organization, "Radiation: Protecting against skin cancer", https://www.who.int/news-room/questions-and-answers/item/radiation-protecting-against-skin-cancer ("A hat with a wide brim offers UV protection for the eyes, ears, face, and the back of the neck."); Cancer Council Australia, "Be SunSmart", https://www.cancer.org.au/cancer-information/causes-and-prevention/sun-safety/be-sunsmart ("Choose, a broad-brimmed, legionnaire or bucket style hat which shades your face, nose, neck and ears"). Khớp, không đổi câu. Hai nguồn nói chuyện ung thư da; câu bé nghe không nhắc.
 > Khớp hình (bạn nhỏ đội nón đi trên đường nắng). Brief lô 4: câu chính đã mang lời dặn "Never look right at the Sun.", nên `fact` **không** nhắc lại lời dặn và không nói mệnh đề sửa câu q6 (`safe_to_look_at_sun`: "It hurts your eyes.", Quyết định 26, 29). Câu mang ý ví dụ ba ("wear a hat outside") bằng một sự thật (nón che nắng cho mặt), không phải lời dặn mới. Ví dụ một ("it can hurt your eyes") và ví dụ hai ("even with sunglasses on") thôi được đọc: xem bảng "ví dụ bắt buộc" ở ticket. PM xác nhận 27/11 (Quyết định 47): ví dụ kính râm bỏ, câu chính "Never look right at the Sun." đã là lời dặn tuyệt đối, không cần ngoại lệ; giữ `fact` nón. Câu chính sáu từ, `fact` tám từ (chữ in mười bốn). Từ ngoài: "wide" (?).
 image.brief: [hình vẽ] Giấy cắt style E (designer vẽ 20/11 vì không có ảnh hợp lệ): một bạn nhỏ đội nón lá đi trên đường ruộng đầy nắng, chụp từ phía sau hoặc nghiêng xa, đầu hơi cúi nhìn đường; không thấy mặt, không thấy Mặt Trời trong khung; không người nhìn lên trời; không chữ, không logo trên nón hay áo. Ảnh ngang có khoảng trống (khung vuông ở Học, khung 4:3 câu w3 bài 5). Từ khoá tìm ảnh (EN): child sun hat walking from behind; kid wearing hat sunny path; child back view hat sunshine
 image.alt.en: A child in a sun hat, from behind
@@ -171,7 +172,7 @@ sentence.en: Plants grow well in the sunshine.
 sentence.vi: Cây lớn tốt khi có nắng.
 fact.en: Most vegetables need six sunny hours a day.
 fact.vi: Phần lớn rau cần sáu tiếng có nắng mỗi ngày.
-> [CẦN KIỂM] Phần lớn rau trồng trong vườn cần ít nhất sáu tới tám giờ nắng trực tiếp mỗi ngày. Nguồn (đã mở 27/11): Iowa State University Extension, "Which vegetables will grow in partial shade?", https://yardandgarden.extension.iastate.edu/faq/which-vegetables-will-grow-partial-shade ("Most vegetables require at least 6 hours of direct sun each day to produce a good crop."); University of Illinois Extension, "Get started" (gardening), https://extension.illinois.edu/gardening/get-started ("Most fruiting vegetables need at least 6 to 8 hours of sunlight for best growth."). Illinois nói rau ăn quả, Iowa State nói "most vegetables". RHS không có trang nêu con số. Khớp, không đổi câu. Một con số (sáu), không quá mười (luật 2).
+> Đã kiểm E2 (nguồn đã dẫn) Phần lớn rau trồng trong vườn cần ít nhất sáu tới tám giờ nắng trực tiếp mỗi ngày. Nguồn (đã mở 27/11): Iowa State University Extension, "Which vegetables will grow in partial shade?", https://yardandgarden.extension.iastate.edu/faq/which-vegetables-will-grow-partial-shade ("Most vegetables require at least 6 hours of direct sun each day to produce a good crop."); University of Illinois Extension, "Get started" (gardening), https://extension.illinois.edu/gardening/get-started ("Most fruiting vegetables need at least 6 to 8 hours of sunlight for best growth."). Illinois nói rau ăn quả, Iowa State nói "most vegetables". RHS không có trang nêu con số. Khớp, không đổi câu. Một con số (sáu), không quá mười (luật 2).
 > Khớp ảnh (luống rau xanh trong nắng). Không chữ "dark", "cupboard" của câu q5 (DOK 2 "Plants grow well in a dark cupboard.", Sai); câu chính đã mang ý cây cần nắng, `fact` thêm chi tiết (bao lâu). Không quang hợp (`_topic.md`). Không chép ví dụ ("rice grows in sunny fields", "vegetables grow in sunny gardens", "trees love the sunshine"). Câu chính năm từ, `fact` tám từ (chữ in mười ba). Từ ngoài: "vegetables" (từ của bài, nhãn kệ).
 image.brief: [ảnh] Một vườn rau xanh tốt (rau muống, rau cải) trong nắng sáng, chụp ngang tầm thấp thấy rõ từng luống; không người, không biển, không chữ, không nhà kính. Ảnh ngang có khoảng trống (khung vuông ở Học và kệ Chơi, thẻ ba lựa chọn 5:2 câu q3, khung 4:3 câu w2 bài 4). Từ khoá tìm ảnh (EN): vegetable garden sunshine Vietnam; green vegetable rows sunny; water spinach garden
 image.alt.en: Rows of green vegetables
@@ -195,101 +196,94 @@ term_keys: sun, sunshine
 
 ## Chơi
 
-> Bé chọn ba việc nắng giúp: một thứ được phơi khô, một cây xanh, một con vật sưởi nắng. Đạt khi khay có đủ ba món đúng, không cần mỗi nhóm một món (`fill_no_limit`, SK-072). Món bẫy bị từ chối, không lên khay.
-> Món bẫy là đồ chạy bằng điện làm việc giống nắng: đèn bàn cho ánh sáng, máy sấy tóc làm khô. Bẫy dạy: ánh sáng, hơi ấm này đến từ điện, không phải từ Mặt Trời.
-> Kệ sáu món, toàn ảnh chụp (SK-059: hai cột trên iPhone).
+> Xếp vào giỏ (`sort_into_groups`, SK-071 bước 2, 29/11, nháp AI; chế độ từng giỏ một): ba giỏ là ba việc nắng làm, "Dries things" · "Làm khô đồ" (thóc phơi), "Helps plants grow" · "Giúp cây lớn" (chậu cây bên cửa sổ, lúa non) và "Warms animals" · "Sưởi ấm con vật" (mèo sưởi nắng). Bốn thẻ: một, hai, một. Thẻ sai không vào giỏ; xếp hết bốn thẻ là xong.
+> Theo luật: ba nhóm `required` cũ thành ba giỏ, đổi tên cho cùng một dạng (việc làm cộng thứ được nắng giúp; nhãn cũ "Dried by the sun / Helps plants / Keeps warm" lệch dạng). **Bỏ nhóm `limit` "Uses electricity"** (đèn bàn, máy sấy tóc), không thành giỏ: ý chính và mục tiêu của bài là những gì Mặt Trời cho mình, không phải phân biệt nắng với điện. Ý của bẫy cũ đã có ở Quiz: câu q1 (đèn bàn là lựa chọn sai), q3 (đèn bàn, máy sấy tóc là lựa chọn sai). Không đề xuất câu mới.
+> Ảnh giỏ: hai giỏ đầu dùng đúng ảnh ô Học (quần áo phơi `explore_warm`, vườn rau `explore_plants`), nên hai thẻ cũ cùng ảnh ("Drying clothes", "Vegetable garden") bỏ; thay bằng hai thẻ cây dùng lại ảnh có sẵn (chậu cây bên cửa sổ của câu w2, lúa non của *Sinh vật sống ở đâu?*). Giỏ "Warms animals" dùng ảnh thằn lằn bóng trên đá (`fact` ô Warm sunshine "Lizards warm up by sitting in the sun."), khác loài với thẻ mèo; ô Học không có ảnh con vật nào.
+> Thứ tự giỏ: "Dries things" mở trước (quần áo trên dây dễ nhận nhất), rồi "Helps plants grow", rồi "Warms animals". Không thẻ nào thuộc hai giỏ. Lúc giỏ phơi mở, chạm Lúa non (cũng là lúa như thóc) thì thẻ về kệ và bé nghe `feedback` "Look! It is still green, in the field.".
 
 ### tray
 id: 77223bda-95fc-465f-9572-dbf61e2ec363
-type: build_tray
+type: sort_into_groups
 version: 1
-prompt.en: Find what sunshine helps with
-prompt.vi: Tìm những việc nắng giúp mình
-capacity: 3
-success_when: fill_no_limit
-messages.start.en: Pick three things sunshine helps with.
-messages.start.vi: Em chọn ba việc nắng giúp mình nhé.
-messages.balanced.en: Great! Sunshine helps in many ways.
-messages.balanced.vi: Tuyệt! Nắng giúp mình nhiều việc lắm.
-messages.has_limited.en: That one uses electricity, not sunshine.
-messages.has_limited.vi: Cái này chạy bằng điện, không nhờ nắng.
-> Lời nhắn `has_limited` đúng với cả hai món bẫy (đèn bàn, máy sấy tóc); app đọc nó mỗi lần bé đưa món bẫy vào khay.
-> SK-072: bỏ `messages.full` và `messages.missing.*` (luật `fill_no_limit` không phát hai lời này). Câu `start` cũ nêu tên ba nhóm, đã đổi. Ba món đúng nào cũng có ít nhất hai việc khác nhau (nhóm Phơi khô chỉ có hai món), nên `balanced` "nhiều việc" vẫn đúng.
+prompt.en: Put each picture in its basket.
+prompt.vi: Em xếp mỗi hình vào đúng giỏ nhé.
+messages.start.en: What does sunshine do for each one?
+messages.start.vi: Nắng làm gì cho mỗi thứ này nhỉ?
+messages.done.en: Great! Sunshine helps in many ways.
+messages.done.vi: Tuyệt! Nắng giúp mình nhiều việc lắm.
+> `prompt` sáu từ, `start` bảy từ, `done` sáu từ (đúng chữ `balanced` cũ; đúng với cả bộ thẻ: ba việc khác nhau). Lời `has_limited` của khay SK-072 bỏ. Sinh lại clip `prompt`, `start` EN và VI; `done` cùng chữ `balanced` cũ.
 
 #### group tray_dry
-label.en: Dried by the sun
-label.vi: Phơi khô
+label.en: Dries things
+label.vi: Làm khô đồ
 color: vang_hoe
-role: required
-
-#### group tray_grow
-label.en: Helps plants
-label.vi: Giúp cây lớn
-color: gi_dong
-role: required
-
-#### group tray_warm
-label.en: Keeps warm
-label.vi: Sưởi ấm
-color: nau_dat
-role: required
-
-#### group tray_power
-label.en: Uses electricity
-label.vi: Chạy bằng điện
-color: do_son
-role: limit
-
-#### item tray_clothes
-label.en: Drying clothes
-label.vi: Phơi quần áo
-group: tray_dry
 image.brief: Dùng lại hình `explore_warm`. Từ khoá tìm ảnh (EN): clothes drying line sunny yard
 image.alt.en: Clothes hanging on a line
 image.alt.vi: Quần áo phơi trên dây
+
+#### group tray_grow
+label.en: Helps plants grow
+label.vi: Giúp cây lớn
+color: gi_dong
+image.brief: Dùng lại hình `explore_plants`. Từ khoá tìm ảnh (EN): vegetable garden sunshine Vietnam
+image.alt.en: Rows of green vegetables
+image.alt.vi: Luống rau xanh mướt
+
+#### group tray_warm
+label.en: Warms animals
+label.vi: Sưởi ấm con vật
+color: nau_dat
+image.brief: Dùng lại hình `w3_lizard` ở bài `khung-long/khung-long-la-gi`. Từ khoá tìm ảnh (EN): common sun skink Eutropis multifasciata on rock
+image.alt.en: A lizard on a rock
+image.alt.vi: Con thằn lằn trên hòn đá
+> Ba nhãn cùng dạng (việc làm cộng thứ được giúp), không gọi tên thẻ; "Helps plants grow" mười bảy ký tự, "Sưởi ấm con vật" mười lăm. Màu giữ như khay cũ.
+> Ảnh thằn lằn là ảnh Discoverer (`khung-long/khung-long-la-gi` `w3_lizard`, đã dùng ở *Cơ thể của em* bài một): designer xem khung vuông có thấy nắng trên đá không. Nếu trông như ở chỗ râm, dùng ảnh cá sấu Xiêm phơi nắng `q1_reptiles` cùng bài đó (đã có), báo content-editor đổi brief.
 
 #### item tray_rice
 label.en: Drying rice
 label.vi: Phơi thóc
 group: tray_dry
-image.brief: [ảnh] Thóc vàng trải đều trên sân gạch hay sân xi măng dưới nắng, có vệt cào đều, có thể có cái cào gỗ nằm trên thóc; chụp chếch từ trên; không người rõ mặt, không chữ, không bao tải in chữ. Ưu tiên sân phơi ở Việt Nam. Ảnh ngang có khoảng trống (món Chơi vuông, thẻ ba lựa chọn 5:2 câu q4 bài 2, thẻ từ 2:1). Từ khoá tìm ảnh (EN): rice drying yard Vietnam; drying paddy rice sun; rice grain drying courtyard
+image.brief: [ảnh] Thóc vàng trải đều trên sân gạch hay sân xi măng dưới nắng, có vệt cào đều, có thể có cái cào gỗ nằm trên thóc; chụp chếch từ trên; không người rõ mặt, không chữ, không bao tải in chữ. Ưu tiên sân phơi ở Việt Nam. Ảnh ngang có khoảng trống (thẻ Chơi vuông, thẻ ba lựa chọn 5:2 câu q4 bài 2, thẻ từ 2:1). Từ khoá tìm ảnh (EN): rice drying yard Vietnam; drying paddy rice sun; rice grain drying courtyard
 image.alt.en: Golden grain spread on a yard
 image.alt.vi: Thóc vàng trải trên sân
-> Hình gốc của chủ đề (từ `sunshine`; bài 2 câu q4).
+feedback.en: Look at the grain spread in the sun.
+feedback.vi: Em nhìn thóc trải đều dưới nắng nhé.
+> Hình gốc của chủ đề (từ `sunshine`; bài 2 câu q4). Giữ là thẻ, khoá không đổi.
 
-#### item tray_veg
-label.en: Vegetable garden
-label.vi: Vườn rau
+#### item tray_window
+label.en: Pot by the window
+label.vi: Chậu bên cửa sổ
 group: tray_grow
-image.brief: Dùng lại hình `explore_plants`. Từ khoá tìm ảnh (EN): vegetable garden sunshine Vietnam
-image.alt.en: Rows of green vegetables
-image.alt.vi: Luống rau xanh mướt
+image.brief: Dùng lại hình `explore_needs` ở bài `cay-quanh-em/cay-can-gi-de-lon`.
+image.alt.en: A green plant by a sunny window
+image.alt.vi: Chậu cây xanh bên cửa sổ có nắng
+feedback.en: Look at its green leaves in the light.
+feedback.vi: Em nhìn những chiếc lá xanh trong nắng nhé.
+> Cùng ảnh câu w2 (hai chỗ). Nhãn không có chữ "plant" · "cây" của tên giỏ. `alt` gốc (của *Cây quanh em*, không sửa ở đây) có "plant" · "cây": nếu máy quét `alt` SK-054 báo, PM chọn giữ (chữ chung, không phải đáp án) hay nhờ phiên `cay-quanh-em` đổi `alt` gốc.
+
+#### item tray_young_rice
+label.en: Young rice
+label.vi: Lúa non
+group: tray_grow
+image.brief: Dùng lại hình `tray_rice` ở bài `sinh-vat-song-o-dau/noi-song-cua-cay`. Từ khoá tìm ảnh (EN): young rice plants flooded paddy
+image.alt.en: Young rice in a wet field
+image.alt.vi: Lúa non trên ruộng nước
+feedback.en: Look! It is still green, in the field.
+feedback.vi: Em nhìn xem, lúa còn xanh, ở ngoài ruộng.
+> Khác ảnh với thẻ `tray_rice` của bài này (thóc phơi): hai khoá cùng tên ở hai bài, designer trỏ đúng bài. Hai thẻ lúa đặt cạnh nhau là chỗ bé cần nghĩ: thóc đã gặt đem phơi, lúa non còn đang lớn ngoài ruộng.
 
 #### item tray_cat
 label.en: Cat in the sun
 label.vi: Mèo sưởi nắng
 group: tray_warm
-image.brief: [ảnh] Một con mèo nằm duỗi dài, mắt lim dim, trong một vệt nắng trên sàn, bậu cửa hay bậc thềm; thấy cả con và vệt nắng; không người, không chữ. Ảnh ngang có khoảng trống (món Chơi vuông, khung 4:3 câu w1 bài 2, thẻ từ 2:1). Từ khoá tìm ảnh (EN): cat sunbathing; cat lying in sunlight; cat napping sun patch
+image.brief: [ảnh] Một con mèo nằm duỗi dài, mắt lim dim, trong một vệt nắng trên sàn, bậu cửa hay bậc thềm; thấy cả con và vệt nắng; không người, không chữ. Ảnh ngang có khoảng trống (thẻ Chơi vuông, khung 4:3 câu w1 bài 2, thẻ từ 2:1). Từ khoá tìm ảnh (EN): cat sunbathing; cat lying in sunlight; cat napping sun patch
 image.alt.en: A cat stretched out in bright light
 image.alt.vi: Con mèo nằm duỗi trong vệt sáng
-> Hình gốc của chủ đề (từ `warmth`; bài 2 w1).
-
-#### item tray_lamp
-label.en: Desk lamp
-label.vi: Đèn bàn
-group: tray_power
-image.brief: [ảnh] Một chiếc đèn bàn học đang bật, ánh vàng chiếu xuống mặt bàn gỗ, phòng hơi tối; không nhãn hiệu, không chữ, không người. Ảnh ngang có khoảng trống (món Chơi vuông, thẻ hai lựa chọn 17:10 câu q1, thẻ ba lựa chọn 5:2 câu q3). Từ khoá tìm ảnh (EN): desk lamp on table; desk lamp glowing dark room
-image.alt.en: A lamp glowing on a desk
-image.alt.vi: Chiếc đèn sáng trên bàn học
-
-#### item tray_dryer
-label.en: Hair dryer
-label.vi: Máy sấy tóc
-group: tray_power
-image.brief: [ảnh] Một chiếc máy sấy tóc đặt trên mặt bàn trơn hay treo trên móc, thấy cả dây điện; không nhãn hiệu, không chữ, không người. Ảnh ngang có khoảng trống (món Chơi vuông, thẻ ba lựa chọn 5:2 câu q3). Từ khoá tìm ảnh (EN): hair dryer on table; hairdryer white background
-image.alt.en: A hair dryer with its cord
-image.alt.vi: Máy sấy tóc có dây điện
-> Món bẫy giống nhóm "Dries things": làm khô bằng điện, không nhờ nắng.
+feedback.en: How does the cat feel, lying there?
+feedback.vi: Mèo nằm ở đó thấy thế nào nhỉ?
+> Hình gốc của chủ đề (từ `warmth`; bài 2 w1). Giữ là thẻ, khoá không đổi.
+> `feedback` bảy tới tám từ EN, không chứa chữ của tên giỏ đúng ở EN lẫn VI (thẻ giỏ phơi không có "dry", "things", "khô", "đồ", "làm"; thẻ giỏ cây không có "helps", "plants", "grow", "giúp", "cây", "lớn"; thẻ mèo không có "warm", "animals", "sưởi", "ấm", "con vật"). Ở chế độ từng giỏ một, ba thẻ có thể bị từ chối: chậu cây, lúa non (lúc giỏ phơi mở), mèo (lúc giỏ phơi hay giỏ cây mở).
+> Thẻ bỏ: `tray_clothes`, `tray_veg` (dùng lại ảnh ô Học, nay là ảnh giỏ); `tray_lamp`, `tray_dryer` (hình gốc; brief chuyển nguyên văn sang lựa chọn `q1_lamp`, `q3_dryer`, chỗ còn dùng). Đã grep cả `content/` (`.md`): không bài nào khác trỏ bốn khoá này.
 
 ## Quiz
 
@@ -314,6 +308,7 @@ explanation_correct.vi: Đúng rồi! Nắng chiếu khắp đồng ruộng, ph�
 explanation_wrong.en: The answer is the Sun. It lights the day.
 explanation_wrong.vi: Đáp án là Mặt Trời. Mặt Trời làm ban ngày sáng.
 > DOK 1: nhớ lại ô Light. Hai lựa chọn (đèn bàn là món bẫy kệ Chơi, bé đã gặp).
+> SK-071 (29/11): kệ cũ bỏ, đèn bàn không còn ở Chơi; bé gặp ảnh đèn bàn lần đầu ở câu này. Đáp án (ảnh ô Học) là ảnh quen duy nhất cạnh một ảnh mới: PM chọn (a) chấp nhận (đèn bàn là vật quen ngoài đời; DOK không đổi) hay (b) đổi lựa chọn sai. Content-editor nghiêng về (a). Brief gốc của ảnh đèn bàn chuyển về `q1_lamp` (khoá `tray_lamp` bỏ cùng thẻ).
 
 #### option q1_sun
 correct: true
@@ -329,9 +324,10 @@ feedback.en: A desk lamp lights up a small corner.
 feedback.vi: Đèn bàn chỉ soi sáng một góc nhỏ.
 label.en: desk lamp
 label.vi: đèn bàn
-image.brief: Dùng lại hình `tray_lamp`. Từ khoá tìm ảnh (EN): desk lamp on table
+image.brief: [ảnh] Một chiếc đèn bàn học đang bật, ánh vàng chiếu xuống mặt bàn gỗ, phòng hơi tối; không nhãn hiệu, không chữ, không người. Ảnh ngang có khoảng trống (thẻ hai lựa chọn 17:10 câu q1, thẻ ba lựa chọn 5:2 câu q3). Từ khoá tìm ảnh (EN): desk lamp on table; desk lamp glowing dark room
 image.alt.en: A lamp glowing on a desk
 image.alt.vi: Chiếc đèn sáng trên bàn học
+> Hình gốc của bài từ SK-071 (29/11; trước là món kệ `tray_lamp`), câu q3 dùng lại. Cùng ảnh, cùng crop.
 
 ### q2
 id: f7128ccf-d7d2-4a75-a7cf-42b9bc06daec
@@ -371,6 +367,7 @@ explanation_correct.vi: Đúng rồi! Rau lớn nhanh trong vườn có nắng.
 explanation_wrong.en: The answer is the vegetables. Plants need sunshine.
 explanation_wrong.vi: Đáp án là vườn rau. Cây cần nắng.
 > DOK 1: nhớ lại ô Plants need sun. Hai lựa chọn sai là hai món bẫy của kệ Chơi (đồ vật, không lớn lên).
+> SK-071 (29/11): hai món bẫy không còn ở Chơi. Đáp án (vườn rau, ảnh ô Học và ảnh giỏ "Helps plants grow") là ảnh quen duy nhất giữa hai ảnh mới; câu cũng dễ hơn một chút vì bé vừa thấy ảnh này trên giỏ cây. PM chọn như câu q1; content-editor nghiêng về chấp nhận (vẫn DOK 1). Brief gốc ảnh máy sấy tóc chuyển về `q3_dryer`.
 
 #### option q3_lamp
 correct: false
@@ -378,7 +375,7 @@ feedback.en: A lamp is a thing, not a plant.
 feedback.vi: Đèn bàn là đồ vật, không phải cây.
 label.en: desk lamp
 label.vi: đèn bàn
-image.brief: Dùng lại hình `tray_lamp`. Từ khoá tìm ảnh (EN): desk lamp on table
+image.brief: Dùng lại hình `q1_lamp`. Từ khoá tìm ảnh (EN): desk lamp on table
 image.alt.en: A lamp glowing on a desk
 image.alt.vi: Chiếc đèn sáng trên bàn học
 
@@ -396,9 +393,10 @@ feedback.en: A hair dryer blows warm air.
 feedback.vi: Máy sấy tóc thổi ra gió ấm.
 label.en: hair dryer
 label.vi: máy sấy tóc
-image.brief: Dùng lại hình `tray_dryer`. Từ khoá tìm ảnh (EN): hair dryer on table
+image.brief: [ảnh] Một chiếc máy sấy tóc đặt trên mặt bàn trơn hay treo trên móc, thấy cả dây điện; không nhãn hiệu, không chữ, không người. Ảnh ngang có khoảng trống (thẻ ba lựa chọn 5:2 câu q3). Từ khoá tìm ảnh (EN): hair dryer on table; hairdryer white background
 image.alt.en: A hair dryer with its cord
 image.alt.vi: Máy sấy tóc có dây điện
+> Hình gốc của bài từ SK-071 (29/11; trước là món kệ `tray_dryer`). Cùng ảnh, cùng crop.
 
 ### q4
 id: b4a5609a-c298-4aba-be9b-60b025a4bd05
@@ -453,22 +451,24 @@ id: 2f99e606-5735-4274-8fb7-ee32be4c00c4
 format: true_false
 version: 1
 dok: 2
-prompt.en: Plants grow well in a dark cupboard.
-prompt.vi: Cây lớn tốt trong cái tủ tối.
-image.brief: Dùng lại hình `q4_cupboard`. Từ khoá tìm ảnh (EN): inside dark cupboard shelves
-image.alt.en: Dim shelves inside a wooden cabinet
-image.alt.vi: Ngăn tủ gỗ tối mờ
-answer: false
-hint.en: Think of what plants need to grow.
-hint.vi: Em nghĩ xem cây cần gì để lớn nhé.
-explanation_correct.en: Plants need sunshine to grow well.
-explanation_correct.vi: Cây cần nắng để lớn tốt.
-explanation_wrong.en: This is false. A cupboard is too dark.
-explanation_wrong.vi: Câu này sai. Trong tủ tối quá.
-feedback_true.en: This cupboard is dark inside.
-feedback_true.vi: Bên trong cái tủ này tối om.
-> DOK 2: áp ý "cây cần nắng" vào một chỗ mới (cái tủ tối ở câu q4). Câu khẳng định, đáp án Sai; `explanation_correct` đứng một mình.
-> [CẦN KIỂM] Cây để trong tủ tối lớn kém, lá nhạt màu (*Cây quanh em* bài 2 đã dạy "With no light, leaves turn pale").
+prompt.en: On a cloudy day, the Sun still gives light.
+prompt.vi: Trời nhiều mây, Mặt Trời vẫn cho mình ánh sáng.
+image.brief: Dùng lại hình `explore_cloudy` ở bài `thoi-tiet-va-cac-mua/thoi-tiet-hom-nay`. Từ khoá tìm ảnh (EN): sun behind clouds
+image.alt.en: Sunbeams through the clouds
+image.alt.vi: Tia nắng xuyên qua mây
+answer: true
+hint.en: Is it dark outside on a cloudy day?
+hint.vi: Trời nhiều mây, bên ngoài có tối om không?
+explanation_correct.en: Yes! Daylight comes through the clouds.
+explanation_correct.vi: Đúng rồi! Ánh sáng ban ngày vẫn xuyên qua mây.
+explanation_wrong.en: This is true. Sunlight still comes through the clouds.
+explanation_wrong.vi: Câu này đúng. Ánh nắng vẫn xuyên qua mây.
+feedback_false.en: Look! Light shines through the clouds.
+feedback_false.vi: Em nhìn kìa, ánh sáng chiếu qua mây.
+> **E2 29/11 tối (SK-082 danh sách Quiz Explorer, #10 1·q5):** câu cũ "Plants grow well in a dark cupboard." (ngoài chữ ý chính, ghi 1.2; ý "cây cần nắng" đã hỏi sáu lần) thay bằng câu hỏi ý chính một (1.1, trước chỉ có câu DOK 1). Cùng ô, `true_false` (đúng khoá câu 5 ở `## Lộ trình`), DOK 2; đáp án đổi Sai → Đúng. Câu thay, giữ `id` cũ của ô (gắn lại 29/11 đêm), cần `tts` `prompt`, `hint`, giải thích, `feedback_false`.
+> DOK 2: áp ý "Mặt Trời cho ánh sáng ban ngày" vào ngày nhiều mây (bé dễ nghĩ mây che thì không còn ánh sáng Mặt Trời). Hình tia nắng xuyên mây là bằng chứng (cũng là hình câu w1, ôn *Thời tiết và các mùa*). Mọi câu EN tối đa tám từ.
+> Đúng khoa học (kiến thức phổ thông, không cần cờ): ngày nhiều mây vẫn sáng vì ánh sáng Mặt Trời xuyên và tán qua lớp mây. Câu không giải thích vì sao.
+> Chưa chắc (29/11 đêm, PM xem): câu này cùng ảnh `explore_cloudy` và gần ý câu w1 ("The Sun is behind the clouds.") cùng bài; w1 hỏi Mặt Trời ở đâu (nhớ lại *Thời tiết*), q5 hỏi trời có còn sáng không (áp ý chính một), nên giữ. Ảnh `explore_cloudy` hai chỗ trong bài (w1, q5).
 
 ### q6
 id: ec31dc41-42cc-41c5-91db-cc934107f186
@@ -490,7 +490,7 @@ explanation_wrong.en: This is false. Bright sunlight hurts your eyes.
 explanation_wrong.vi: Câu này sai. Nắng chói làm đau mắt em.
 feedback_true.en: Sunlight is too strong for our eyes.
 feedback_true.vi: Ánh nắng quá mạnh với mắt mình.
-> Câu misconception (`safe_to_look_at_sun`), bằng hình, DOK 2: bé còn nghĩ "nhìn một chút cũng được" sẽ chạm gật đầu. Câu chỉ kiểm một việc. Hình là nắng xuyên tán lá, không có người nhìn lên trời (SK-061 quyết định 8: câu Đúng/Sai này không cần ảnh cảnh nguy hiểm).
+> Câu misconception (`safe_to_look_at_sun`), bằng hình, DOK 2: bé còn nghĩ "nhìn một chút cũng được" sẽ chạm ngón cái lên. Câu chỉ kiểm một việc. Hình là nắng xuyên tán lá, không có người nhìn lên trời (SK-061 quyết định 8: câu Đúng/Sai này không cần ảnh cảnh nguy hiểm).
 > Câu gợi ý của ticket "It is OK to look at the Sun." đổi "OK" thành "safe" (không chữ viết tắt). Câu VI tránh "cũng không sao" (có chữ "không", luật Explorer số năm).
 > `explanation_correct` là đúng câu `correction` ở `_topic.md` (hai câu ngắn, mỗi câu tối đa tám từ EN), đứng một mình cho thẻ "Ý sai → Ý đúng".
 > [CẦN KIỂM] Quan niệm `safe_to_look_at_sun` và độ nguy hiểm (mục Misconceptions ở `_topic.md`).
@@ -569,12 +569,26 @@ image.alt.vi: Vầng tròn dịu trên bầu trời mờ sương
 - **Dùng lại:** `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha` `w1` (hàng rào tre); `thoi-tiet-va-cac-mua/thoi-tiet-hom-nay` `explore_cloudy` (w1); `cay-quanh-em/cay-can-gi-de-lon` `explore_needs` (w2).
 - **Trẻ trong ảnh:** `explore_safe` chụp từ phía sau, không thấy mặt.
 - **Không chữ, không logo:** đèn bàn, máy sấy, quần áo, nón.
-- **Màu:** Học: Light `vang_hoe`, Warm sunshine `nau_dat`, Keep eyes safe `do_son`, Plants need sun `gi_dong`. Chơi: Phơi khô `vang_hoe`, Giúp cây lớn `gi_dong`, Sưởi ấm `nau_dat`, Chạy bằng điện `do_son`.
+- **Màu:** Học: Light `vang_hoe`, Warm sunshine `nau_dat`, Keep eyes safe `do_son`, Plants need sun `gi_dong`. Giỏ (SK-071, 29/11): Làm khô đồ `vang_hoe`, Giúp cây lớn `gi_dong`, Sưởi ấm con vật `nau_dat` (nhóm Chạy bằng điện `do_son` bỏ).
+- **Màn giỏ (SK-071 bước 2):** "Dries things" là ảnh quần áo phơi (`explore_warm`; thẻ: thóc phơi), "Helps plants grow" là ảnh vườn rau (`explore_plants`; thẻ: chậu cây bên cửa sổ, lúa non), "Warms animals" là ảnh thằn lằn bóng trên đá (`khung-long/khung-long-la-gi` `w3_lizard`, Discoverer; thẻ: mèo sưởi nắng). Giỏ và kệ toàn ảnh chụp. Khung vuông: quần áo thấy cả dây phơi; vườn rau thấy luống, khác hẳn chậu cây trong nhà và ruộng lúa; thằn lằn thấy nắng trên đá (dòng `>` dưới giỏ).
+- **Việc ảnh (mục ảnh `content/images/explorer/bau-troi-ngay-va-dem/mat-troi-cho-anh-sang-va-hoi-am.json`):** chuyển `tray.tray_lamp` → `q1.q1_lamp`, `tray.tray_dryer` → `q3.q3_dryer` (cùng ảnh, cùng crop). Thêm mục giỏ dùng lại ảnh có sẵn: `tray_dry` (`explore_warm`), `tray_grow` (`explore_plants`), `tray_warm` (Discoverer `khung-long/khung-long-la-gi` `w3_lizard`; chép mục nếu `same_as` không sang được nhóm tuổi khác). Thêm thẻ: `tray_window` (`cay-quanh-em/cay-can-gi-de-lon` `explore_needs`), `tray_young_rice` (`sinh-vat-song-o-dau/noi-song-cua-cay` `tray_rice`). Bỏ: `tray.tray_clothes`, `tray.tray_veg`. Giữ: `tray_rice`, `tray_cat` (hình gốc, bài 2 trỏ tới). Không cần ảnh mới.
+- **Số chỗ dùng mỗi ảnh trong bài** (luật 7 tối đa ba chỗ), sau khi đổi giỏ; chốt sau khi chạy `images check`:
+
+  | Ảnh (gốc) | Chỗ dùng trong bài | Số chỗ |
+  | --- | --- | --- |
+  | `explore_warm` quần áo phơi | Học, giỏ "Dries things", q2 | 3 (thẻ thành giỏ, không tăng) |
+  | `explore_plants` vườn rau | Học, giỏ "Helps plants grow", q3_veg | 3 (thẻ thành giỏ, không tăng) |
+  | `explore_light` nắng qua tán lá | Học, q1_sun, q6, từ `sun`, từ `bright` | 5 (không dùng ở Chơi; quá từ trước, SK-077) |
+  | `tray_rice` thóc phơi, `tray_cat` mèo | thẻ, từ `sunshine` / từ `warmth` | 2 mỗi ảnh |
+  | `q1_lamp` đèn bàn | q1, q3 | 2 (trước ba, bỏ thẻ) |
+  | `cay-quanh-em/cay-can-gi-de-lon` `explore_needs` | w2, thẻ chậu cây | 2 |
+  | `q3_dryer`, `w3_lizard`, `sinh-vat-song-o-dau/noi-song-cua-cay` `tray_rice` | một chỗ | 1 mỗi ảnh |
 
 ## Ghi chú cho dev
 
-- **Block và format:** Học `explore_groups` bốn nhóm + `word_list` (sun, sunshine). Chơi `build_tray` ba chỗ, ba nhóm `required`, một nhóm `limit`, sáu món. Khởi động `true_false` (w1 Đúng, w2 Đúng). Quiz `single_choice` (q1 hai lựa chọn; q3, q4 ba lựa chọn), `true_false` (q2 Đúng, q5 Sai, q6 Sai). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`safe_to_look_at_sun`). Không có `labels` ở câu `true_false`.
-- **Màn Chơi, ví dụ để kiểm (`fill_no_limit`, SK-072):** Phơi quần áo, Vườn rau, Mèo sưởi nắng → `balanced`; Phơi quần áo, Phơi thóc, Vườn rau → `balanced` (không cần đủ nhóm); Phơi thóc, Mèo sưởi nắng → `start`; kéo Đèn bàn hay Máy sấy tóc vào khay → bị từ chối, đọc `has_limited`, khay không đổi.
+- **Block và format:** Học `explore_groups` bốn nhóm + `word_list` (sun, sunshine). Chơi `sort_into_groups` (SK-071 bước 2, 29/11): ba giỏ (`tray_dry`, `tray_grow`, `tray_warm`, theo thứ tự mở), bốn thẻ (một, hai, một), không món bẫy. Khởi động `true_false` (w1 Đúng, w2 Đúng). Quiz `single_choice` (q1 hai lựa chọn; q3, q4 ba lựa chọn), `true_false` (q2 Đúng, q5 Sai, q6 Sai). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`safe_to_look_at_sun`). Không có `labels` ở câu `true_false`.
+- **Màn Chơi, ví dụ để kiểm (`sort_into_groups`, từng giỏ một):** mở màn → `start`, giỏ "Dries things" mở; chạm Lúa non → thẻ về kệ, đọc `feedback` ("Look! It is still green, in the field."); chạm Phơi thóc → giỏ đóng, giỏ "Helps plants grow" mở; chạm Mèo sưởi nắng → thẻ về kệ, đọc `feedback` ("How does the cat feel, lying there?"); chạm Chậu bên cửa sổ, Lúa non → giỏ đóng, giỏ "Warms animals" mở; chạm Mèo sưởi nắng → `done` và mũi tên sang Quiz.
+- *(Lịch sử, khay SK-072 trước 29/11: Phơi quần áo, Vườn rau, Mèo sưởi nắng → `balanced`; kéo Đèn bàn hay Máy sấy tóc vào khay → bị từ chối, đọc `has_limited`.)*
 - **Khởi động trỏ sang chủ đề khác:** w1 → `thoi-tiet-va-cac-mua/thoi-tiet-hom-nay`, w2 → `cay-quanh-em/cay-can-gi-de-lon` (đã có id).
 - **Thẻ thưởng:** `sun_card`, bộ mới `sky` (cần khoá `collectible.set.sky`).
 - **Từ EN có thể ngoài Starters/Movers:** sunshine, warmth, sunglasses, daylight, cupboard, sandals, damp, dim, electricity, hair dryer, haze. Nghe thử giọng VI đọc "sáng bừng", "tối om", "sưởi nắng".

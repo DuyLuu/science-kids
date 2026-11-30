@@ -590,7 +590,7 @@ image.alt.vi: Mặt Trời chụp từ vũ trụ
 #### item q5_mountain
 label.en: a mountain
 label.vi: một ngọn núi
-image.brief: Dùng lại hình `tray_mountain` ở bài `be-mat-trai-dat/dat-va-nuoc-tren-trai-dat`. Từ khoá tìm ảnh (EN): mountain green clouds peak
+image.brief: Dùng lại hình `q1_mountain` ở bài `be-mat-trai-dat/dat-va-nuoc-tren-trai-dat`. Từ khoá tìm ảnh (EN): mountain green clouds peak
 image.alt.en: A green mountain
 image.alt.vi: Ngọn núi xanh
 

@@ -8,6 +8,7 @@ est_minutes: 8
 sensitive: false
 archived: false
 ai_draft: true
+thinking_tool: feedback_loop
 ---
 
 ## Tiêu đề
@@ -39,33 +40,60 @@ vi: Em kể được nước bay hơi, ngưng tụ và đi thành vòng ra sao.
 ## Khởi động
 
 > Ba câu, DOK 1, mọi câu có hình ở câu hỏi. Bài này là bài thứ sáu mươi sáu của Discoverer:
-> - w1 ôn bài 5 (hôm trước), `true_false` Sai: "nước mưa thấm xuống đất là mất hẳn" (nối Oak ý bốn: nước thấm xuống đất rồi lại trồi lên, không mất đi).
+> - w1 ôn bài 5 (hôm trước), `single_choice` từ 29/11 (SK-081 R5): nước mưa thấm xuống đất thành nước ngầm, không mất đi (nối Oak ý bốn: nước thấm xuống đất rồi lại trồi lên).
 > - w2 ôn *Sương, mây và giọt nước* (#9 bài 6, bảy bài trước, khoảng một tuần), `true_false` Đúng: mây là giọt nước sinh ra từ hơi nước. Đây là chỗ "hơi nước" xuất hiện lần đầu trong bài, nên câu có "không nhìn thấy được".
 > - w3 ôn *Lũ lụt và hạn hán* (*Thời tiết và thiên tai* bài 4, bốn mươi bốn bài trước, rất xa), `true_false` Đúng: câu chính ô `explore_far_rain` ("mưa trên núi chảy theo sông về nơi khác"), không nói lũ.
 > **Lệch ticket:** SK-068 mục B bài 6 gợi ý "rất xa" trỏ *Thời tiết và thiên tai* bài 1 (*Nắng, mưa, gió, mây*). Bài đó là bài thứ mười chín, cách bài này bốn mươi bảy bài, ngoài mốc "rất xa" của `rules.json` (hai mươi mốt tới bốn mươi lăm). Bài 4 cách bốn mươi bốn bài, trong mốc, và ý "nước mưa chảy theo sông đi xa" là một chặng của vòng. Ý "mây là giọt nước" của bài 1 đã ở câu w2 (qua #9 bài 6).
 
 ### w1
 id: ea352c20-9427-4a4a-b828-116f9ddc20ee
-format: true_false
+format: single_choice
 version: 1
 dok: 1
 recall_from.kind: lesson
 recall_from.lesson: song-ho-va-vong-tuan-hoan-nuoc/nuoc-ngam
-prompt.en: Rain that soaks into the ground is gone for good.
-prompt.vi: Nước mưa thấm xuống đất là mất hẳn.
-image.brief: Dùng lại hình `explore_soak` ở bài `song-ho-va-vong-tuan-hoan-nuoc/nuoc-ngam`.
-image.alt.en: A cut-away hill, with rain soaking into the soil
-image.alt.vi: Sườn đồi cắt ngang, nước mưa thấm vào đất
-answer: false
-hint.en: Remember where a spring's water comes from.
-hint.vi: Em nhớ lại nước của mạch nước từ đâu tới nhé.
+prompt.en: Rain soaks into the ground. What does it become?
+prompt.vi: Nước mưa thấm xuống đất. Nước thành gì?
+image.brief: Dùng lại hình `explore_recall` ở bài `song-ho-va-vong-tuan-hoan-nuoc/nuoc-ngam`. Từ khoá tìm ảnh (EN): sandy ground texture close up
+image.alt.en: Sandy ground with big grains and tiny green plants
+image.alt.vi: Mặt đất cát hạt to, có vài cây non nhỏ
+hint.en: Think of water hiding between grains of sand.
+hint.vi: Em nghĩ tới nước nằm ẩn giữa những hạt cát nhé.
 explanation_correct.en: Rain that soaks in becomes groundwater. It comes back up at springs.
 explanation_correct.vi: Nước mưa thấm xuống thành nước ngầm. Rồi nước ngầm trồi lên ở mạch nước.
 explanation_wrong.en: It is not gone. It becomes groundwater.
 explanation_wrong.vi: Nước không mất đi. Nước thành nước ngầm.
-feedback_true.en: Soaked-in rain waits underground as groundwater.
-feedback_true.vi: Nước mưa thấm xuống nằm dưới đất thành nước ngầm.
-> Ôn ý chính một và ba bài 5. Câu đáp án Sai; `explanation_correct` hai câu, sáu và sáu từ EN, đứng một mình được (SK-047). Hình là giấy cắt ô `explore_soak` bài 5 (câu một hình, không trộn kiểu). Gợi ý trỏ ý chính ba bài 5 (mạch nước), không trỏ tên ô.
+> Ôn ý chính một và ba bài 5. `explanation_correct` hai câu, sáu và sáu từ EN, đứng một mình được (SK-047).
+> 29/11 (SK-081 R5, lượt sửa Khởi động; Duy 29/11 sáng: theo đề xuất PM): đổi từ `true_false` ("Rain that soaks into the ground is gone for good.", Sai) sang `single_choice`, giữ ý (nước thấm xuống không mất, thành nước ngầm) và `recall_from`. Ba lựa chọn ảnh chụp: nước mạch rỉ ra dưới gờ đá (bài 5, đáp án), hồ đóng băng, mặt đá liền. Hình câu hỏi đổi từ giấy cắt `explore_soak` sang ảnh mặt đất cát ô Học bài 5 (một kiểu hình với lựa chọn; app ẩn khi mọi lựa chọn có hình). Gợi ý đổi: bản cũ "Remember where a spring's water comes from." gần như trỏ thẳng ảnh đáp án (nước mạch). Chữ mới: `prompt`, `hint`, ba nhãn, hai `feedback`. Hai giải thích giữ (đã có clip). `feedback_true` cũ bỏ.
+> Ảnh trong lượt (luật ảnh 11): `q2_groundwater` (bài 5), `explore_freeze`, `q1_bedrock` không hiện ở câu nào khác của bài này (`explore_freeze` trước ở câu q5 cũ, nay q5 là `arrange_board`).
+
+#### option w1_groundwater
+correct: true
+label.en: groundwater
+label.vi: nước ngầm
+image.brief: Dùng lại hình `q2_groundwater` ở bài `song-ho-va-vong-tuan-hoan-nuoc/nuoc-ngam`. Từ khoá tìm ảnh (EN): natural spring water trickling from rock into pool
+image.alt.en: Spring water trickling from under a rock into a pool
+image.alt.vi: Nước mạch rỉ ra dưới tảng đá, chảy vào vũng nước
+
+#### option w1_ice
+correct: false
+feedback.en: Underground, rainwater stays liquid. It does not freeze.
+feedback.vi: Dưới lòng đất, nước mưa vẫn ở thể lỏng, không đóng băng.
+label.en: ice
+label.vi: băng
+image.brief: Dùng lại hình `explore_freeze` ở bài `nuoc-doi-dang/bang-tan-nuoc-dong-bang`. Từ khoá tìm ảnh (EN): frozen lake winter
+image.alt.en: A frozen lake in winter
+image.alt.vi: Mặt hồ đóng băng giữa mùa đông
+
+#### option w1_rock
+correct: false
+feedback.en: Water fills gaps in sand and rock. It stays water.
+feedback.vi: Nước lấp kẽ trong cát và đá. Nước vẫn là nước.
+label.en: rock
+label.vi: đá
+image.brief: Dùng lại hình `q1_bedrock` ở bài `da-va-dat/duoi-lop-dat-la-gi`. Từ khoá tìm ảnh (EN): bedrock surface close up solid rock
+image.alt.en: A dark grey surface of solid rock
+image.alt.vi: Mặt đá xám sẫm liền khối
 
 ### w2
 id: a773b733-1071-4d2d-b8cf-d96dabbdfa58
@@ -242,148 +270,88 @@ term_keys: water_cycle, evaporate, condense
 
 ## Chơi
 
-> "Ghép một vòng tuần hoàn của nước". Bé chọn bốn hình, mỗi chặng một hình: nước để bay hơi (biển hay hồ), mây, nước từ mây rơi xuống (mưa, tuyết hay mưa đá), nước chảy về (sông, suối). Đồi cát khô là nhóm `limit`: gần như không có nước để bay hơi. Trò chơi dùng ngay cả ba ý chính; nhóm "Mưa, tuyết hay mưa đá" là Oak ý ba.
-> Cả kệ là ảnh chụp (mười ảnh, đều dùng lại; không ảnh mới).
+> SK-080 đợt 1 (content-editor 29/11 chiều, nháp AI): ráp hình `arrange_board` `cycle` "Vòng tuần hoàn của nước". Bốn ô theo chiều mũi tên: Biển (ô mốc, đặt sẵn) → Hơi nước → Mây → Sông; ba thẻ bé đặt. Bốn mũi tên có nhãn: bay hơi (biển → hơi nước), ngưng tụ (hơi nước → mây), rơi thành mưa (mây → sông), chảy về (sông → biển). Nền là hình giấy cắt `vong-tuan-hoan-nuoc.svg` của designer (`design/play-ui/export/arrange-bg/`; bốn góc khớp bốn ô: biển dưới trái, hơi nước trên trái, mây mưa trên phải, núi tuyết và sông dưới phải). Bậc 3 theo lộ trình `_topic.md` (`cycle` gắn tên mũi tên). Thay khay `build_tray` cũ (SK-078).
+> Trò chơi dùng ngay cả ba ý chính và Oak ý một, hai, bốn (bay hơi, ngưng tụ thành mây, nước đi vòng mãi). Ô mốc là biển (quyết định 7 của SK-080: `cycle` luôn có ô mốc), như canvas designer.
+> **Thẻ "Hơi nước"**: hơi nước không nhìn thấy được, không có ảnh thật (SK-067 Quyết định 5: không vẽ làn khói). Thẻ dùng ảnh vũng nước đang khô của ô Bay hơi *Nước bay hơi* (bé học "nước thành hơi nước" ngay trên ảnh này ở #9 bài 5); `alt` tả đúng ảnh. Designer, tester xem bé có hiểu thẻ này không; nếu không, PM chọn giữa (a) bỏ ô Hơi nước (vòng ba ô, khi đó chỉ còn hai thẻ bé đặt, dưới `arrange_card_count`) và (b) thẻ giấy cắt cho cả bốn thẻ.
+> Cả bốn thẻ là ảnh chụp, đều dùng lại, không ảnh mới. Bỏ khay cũ: mọi món là "Dùng lại hình" (không món nào là ảnh gốc); grep 29/11 không bài nào trỏ khoá khay bài 6. Ý Oak ba (mưa, tuyết, mưa đá đều từ mây) còn ở ô `explore_clouds` và câu q3; ý "đồi cát khô không có nước để bay hơi" (nhóm `limit` cũ) không còn ở bài, không phải ý chính.
+> Câu q4 (`order_sequence` biển nắng, mây, mưa tuyết, sông về biển) gần cùng thứ tự: bảng là vòng (không có đầu, có ô mốc), câu q4 là chuỗi từ biển; **cần PM xem** có đổi câu q4 khi mở lại Quiz không.
 
-### tray
-id: 5de614f1-9f82-41a7-8f4c-6ce26799fd5d
-type: build_tray
+### arrange
+id: 0b943cae-0a0a-429b-ba9c-dd7942e811d2
+type: arrange_board
 version: 1
-prompt.en: Build a water cycle, one picture for each step
-prompt.vi: Ghép một vòng tuần hoàn của nước, mỗi chặng một hình
-capacity: 4
-success_when: all_required_and_no_limit
-messages.start.en: Pick one picture for each step of the cycle.
-messages.start.vi: Em chọn một hình cho mỗi chặng của vòng nhé.
-messages.full.en: No more room! Tap one to take it off.
-messages.full.vi: Hết chỗ rồi! Em chạm vào để bỏ ra nhé.
-messages.balanced.en: Great! Your water can go round and round.
-messages.balanced.vi: Tuyệt! Nước của em đi vòng mãi được rồi.
-messages.has_limited.en: Dry dunes have almost no water to evaporate.
-messages.has_limited.vi: Đồi cát khô gần như không có nước để bay hơi.
-messages.missing.tray_sea_group.en: You still need a sea or a lake.
-messages.missing.tray_sea_group.vi: Em còn thiếu biển hoặc hồ.
-messages.missing.tray_cloud_group.en: You still need a cloud.
-messages.missing.tray_cloud_group.vi: Em còn thiếu mây.
-messages.missing.tray_fall_group.en: You still need rain, snow or hail.
-messages.missing.tray_fall_group.vi: Em còn thiếu mưa, tuyết hoặc mưa đá.
-messages.missing.tray_flow_group.en: You still need a river or a stream.
-messages.missing.tray_flow_group.vi: Em còn thiếu sông hoặc suối.
+layout: cycle
+prompt.en: Finish the water cycle. Where does the water go?
+prompt.vi: Em ghép tiếp vòng tuần hoàn. Nước đi đâu tiếp?
+fixed: arrange_s1
+background_image.brief: [hình vẽ] Nền giấy cắt style E vòng tuần hoàn nước của designer (SK-080 đợt 0, `design/play-ui/export/arrange-bg/vong-tuan-hoan-nuoc.svg`): biển ba lớp sóng ở góc dưới trái, hơi nước bốc lên ở góc trên trái, mây và mưa ở góc trên phải, núi tuyết và sông chảy về biển ở góc dưới phải, Mặt Trời ở giữa trên; giữa vòng để trống. Khung 5:6; không chữ, không mũi tên, không người.
+background_image.alt.en: Sea, rising vapour, rain clouds and river in a loop
+background_image.alt.vi: Biển, hơi nước bốc lên, mây mưa và dòng sông quanh một vòng
+messages.start.en: The sea is set. Follow the arrows round.
+messages.start.vi: Biển đã đặt sẵn. Em đi theo mũi tên một vòng nhé.
+messages.done.en: Great! The same water goes round and round.
+messages.done.vi: Tuyệt! Vẫn chừng ấy nước, cứ đi vòng mãi.
 
-#### group tray_sea_group
-label.en: Sea or lake
-label.vi: Biển hay hồ
-color: gi_dong
-role: required
+#### slot arrange_s1
+answer: arrange_sea
+arrow.en: flows back
+arrow.vi: chảy về
 
-#### group tray_cloud_group
+#### slot arrange_s2
+answer: arrange_vapour
+arrow.en: evaporates
+arrow.vi: bay hơi
+
+#### slot arrange_s3
+answer: arrange_cloud
+arrow.en: condenses
+arrow.vi: ngưng tụ
+
+#### slot arrange_s4
+answer: arrange_river
+arrow.en: falls as rain
+arrow.vi: rơi thành mưa
+
+#### card arrange_sea
+label.en: Sea
+label.vi: Biển
+image.brief: Dùng lại hình `q3_waves` ở bài `song-ho-va-vong-tuan-hoan-nuoc/song-bat-dau-tu-dau`. Từ khoá tìm ảnh (EN): ocean waves breaking sandy beach
+image.alt.en: Waves breaking on a stony beach
+image.alt.vi: Sóng vỗ vào bãi biển có đá
+
+#### card arrange_vapour
+label.en: Water vapour
+label.vi: Hơi nước
+image.brief: Dùng lại hình `explore_evaporate` ở bài `nuoc-doi-dang/nuoc-bay-hoi`. Từ khoá tìm ảnh (EN): drying puddle wet edge sunny ground
+image.alt.en: A small puddle with a dark wet ring around it
+image.alt.vi: Vũng nước nhỏ, quanh mép còn vệt ướt sẫm màu
+feedback.en: We cannot see it. It rises from seas and lakes.
+feedback.vi: Ta không nhìn thấy nó. Nó bốc lên từ biển và hồ.
+
+#### card arrange_cloud
 label.en: Clouds
 label.vi: Mây
-color: cham
-role: required
+image.brief: Dùng lại hình `q2_cloud` ở bài `be-mat-trai-dat/dat-va-nuoc-tren-trai-dat` (một đám mây trắng lớn trên trời xanh, chụp ngửa lên). Thẻ 1:1: cắt vuông quanh đám mây. Từ khoá tìm ảnh (EN): cloud white blue sky
+image.alt.en: A white cloud in the sky
+image.alt.vi: Đám mây trắng trên trời
+> 29/11 tối: đổi ảnh. Bản cũ (`tray_peak_cloud`, mây quấn đỉnh núi) khó đọc ở cỡ kho (designer SK-080 mục E). Một đám mây trên nền trời trơn đọc được ở cỡ nhỏ. Chữ thẻ không đổi.
+feedback.en: Clouds form when vapour gets cold, up high.
+feedback.vi: Mây thành hình khi hơi nước gặp lạnh trên cao.
 
-#### group tray_fall_group
-label.en: Rain, snow or hail
-label.vi: Mưa, tuyết hay mưa đá
-color: vang_hoe
-role: required
-
-#### group tray_flow_group
-label.en: Rivers
-label.vi: Sông suối
-color: nau_dat
-role: required
-
-#### group tray_dry_group
-label.en: No water
-label.vi: Không có nước
-color: do_son
-role: limit
-> Dòng điều kiện sẽ là "Cần đủ Biển hay hồ, Mây, Mưa, tuyết hay mưa đá, Sông suối · Không có nước".
-
-#### item tray_hail
-label.en: Hail
-label.vi: Mưa đá
-group: tray_fall_group
-image.brief: Dùng lại hình `explore_ice` ở bài `thoi-tiet-va-thien-tai/giong-sam-va-set`. Từ khoá tìm ảnh (EN): hailstones on green grass
-image.alt.en: Hailstones on the grass
-image.alt.vi: Hạt mưa đá trên bãi cỏ
-
-#### item tray_sea
-label.en: Open sea
-label.vi: Biển khơi
-group: tray_sea_group
-image.brief: Dùng lại hình `tray_deep_ocean` ở bài `da-va-dat/vo-trai-dat`. Từ khoá tìm ảnh (EN): open ocean deep blue horizon no land
-image.alt.en: Deep blue ocean with no land
-image.alt.vi: Đại dương xanh thẫm, không thấy đất liền
-
-#### item tray_stream
-label.en: Stream
-label.vi: Con suối
-group: tray_flow_group
-image.brief: Dùng lại hình `tray_stream` ở bài `be-mat-trai-dat/dat-va-nuoc-tren-trai-dat`. Từ khoá tìm ảnh (EN): stream small rocks clear water
-image.alt.en: A small stream over rocks
-image.alt.vi: Con suối nhỏ chảy qua đá
-
-#### item tray_peak_cloud
-label.en: Cloud on a mountain
-label.vi: Mây trên đỉnh núi
-group: tray_cloud_group
-image.brief: Dùng lại hình `tray_peak_cloud` ở bài `nuoc-doi-dang/suong-may-va-giot-nuoc`. Từ khoá tìm ảnh (EN): clouds wrapping rocky mountain peak
-image.alt.en: White clouds wrapping a rocky mountain top
-image.alt.vi: Mây trắng quấn quanh đỉnh núi đá
-
-#### item tray_dunes
-label.en: Dry sand dunes
-label.vi: Đồi cát khô
-group: tray_dry_group
-image.brief: Dùng lại hình `tray_desert` ở bài `da-va-dat/cac-loai-dat-o-viet-nam`. Từ khoá tìm ảnh (EN): desert sand dunes sparse shrubs
-image.alt.en: Sand dunes in a dry desert
-image.alt.vi: Đồi cát giữa sa mạc khô
-
-#### item tray_rain
-label.en: Raindrops
-label.vi: Giọt mưa
-group: tray_fall_group
-image.brief: Dùng lại hình `tray_rain` ở bài `nuoc-doi-dang/nuoc-bay-hoi`. Từ khoá tìm ảnh (EN): raindrops puddle rings
-image.alt.en: Raindrops falling into a puddle, making rings
-image.alt.vi: Giọt mưa rơi xuống vũng nước thành những vòng tròn
-
-#### item tray_lake
-label.en: Lake
-label.vi: Hồ nước
-group: tray_sea_group
-image.brief: Dùng lại hình `tray_lake` ở bài `be-mat-trai-dat/dat-va-nuoc-tren-trai-dat`. Từ khoá tìm ảnh (EN): lake calm trees shore
-image.alt.en: A calm lake with trees
-image.alt.vi: Hồ nước có hàng cây
-
-#### item tray_cloud
-label.en: Clouds over fields
-label.vi: Mây trên cánh đồng
-group: tray_cloud_group
-image.brief: Dùng lại hình `explore_cloudy` ở bài `thoi-tiet-va-thien-tai/nang-mua-gio-may`. Từ khoá tìm ảnh (EN): cloudy sky grey white clouds countryside
-image.alt.en: White and grey clouds over the fields
-image.alt.vi: Mây trắng và mây xám trên cánh đồng
-
-#### item tray_river
-label.en: River to the sea
-label.vi: Sông đổ ra biển
-group: tray_flow_group
+#### card arrange_river
+label.en: River
+label.vi: Sông
 image.brief: Dùng lại hình `explore_water` ở bài `be-mat-trai-dat/dat-va-nuoc-tren-trai-dat`. Từ khoá tìm ảnh (EN): river mouth sea aerial
 image.alt.en: A river flowing into the sea
 image.alt.vi: Dòng sông chảy ra biển
-
-#### item tray_snow
-label.en: Snow on pines
-label.vi: Tuyết trên cành thông
-group: tray_fall_group
-image.brief: Dùng lại hình `q3_snow` ở bài `nuoc-doi-dang/bang-tan-nuoc-dong-bang`. Từ khoá tìm ảnh (EN): snow on pine branches
-image.alt.en: Snow on green pine branches
-image.alt.vi: Tuyết phủ trên cành thông xanh
+feedback.en: Rain runs into rivers. Where do rivers take it?
+feedback.vi: Nước mưa chảy vào sông. Sông đưa nước về đâu?
+> Thứ tự `#### slot` theo chiều mũi tên (luật T2): ô một là ô mốc; `arrow.*` ở ô một là mũi tên từ ô cuối (sông) về ô đầu (biển), như dev hướng dẫn cho `cycle`. Ba thẻ bé đặt trong `arrange_card_count` Discoverer ba tới sáu. `prompt` hai câu bốn và năm từ, `start` hai câu bốn và bốn từ, `done` tám từ, nhãn mũi tên một tới ba từ, `feedback` dài nhất chín từ. Mọi chữ mới, **cần clip** EN và VI (cả bốn nhãn mũi tên).
+> `feedback` thẻ Hơi nước không nói "nước ấm" (tránh làm bé nghĩ vòng chỉ chạy khi trời nóng, Oak ý sáu). "Mây thành hình khi hơi nước gặp lạnh trên cao" khớp ý chính hai.
 
 ## Quiz
 
-> Sáu câu, dễ tới khó. DOK q1 tới q6: 1, 1, 2, 2, 2, 3. Năm format: `single_choice` (q1), `fill_blank_bank` (q2), `multi_choice` (q3, ba đáp án đúng), `order_sequence` (q4, bốn thẻ), `true_false` (q5 Sai; q6 Sai, lời Na). Mọi câu có hình ở câu hỏi; mọi lựa chọn, thẻ từ, thẻ xếp thứ tự có hình.
+> Sáu câu, dễ tới khó. DOK q1 tới q6: 1, 1, 2, 2, 2, 3. Sáu format: `single_choice` (q1), `fill_blank_bank` (q2), `multi_choice` (q3, ba đáp án đúng), `order_sequence` (q4, bốn thẻ), `arrange_board` `axis` (q5, từ 29/11, SK-080), `true_false` (q6 Sai, lời Na). Mọi câu có hình ở câu hỏi; mọi lựa chọn, thẻ từ, thẻ xếp thứ tự có hình.
 > Kiểu hình: q4 toàn giấy cắt style E; q1, q2, q3, q5, q6 toàn ảnh chụp.
 > Mẹo Oak "ở mỗi chặng hỏi nước từ đâu tới, đi đâu tiếp, đang ở thể nào": q4 (đi đâu tiếp), q3 (đang ở thể nào), q6 (từ đâu tới).
 > **Lệch gợi ý ticket (ghi lý do):** SK-068 mục B bài 6 gợi ý key `rain_is_new_water` và gợi ý "DOK 3 lời Na hỏi về trời lạnh". Một bài chỉ có đúng một câu gắn `misconception:` (luật Discoverer), nên câu q6 (Na) gắn key theo ticket (`rain_is_new_water`, như phiên chính dặn "chưa có `_topic.md` thì theo ticket"); quan niệm Oak "vòng chỉ chạy khi trời nóng" là câu q5 (DOK 2, không gắn key) cộng ví dụ bốn ô Bay hơi, ví dụ bốn ô Vòng tuần hoàn, và câu w1 bài 7.
@@ -594,26 +562,69 @@ image.alt.en: Rain and snow falling on the mountains
 image.alt.vi: Mưa và tuyết rơi trên núi
 
 ### q5
-id: 42161e7c-7113-4016-9a2e-a0382cb29c67
-format: true_false
+id: f1c41ea0-1f85-404e-98c8-7ea76bb0b3e0
+format: arrange_board
 version: 1
 dok: 2
-prompt.en: On a freezing winter day, the water cycle stops.
-prompt.vi: Vào ngày đông giá lạnh, vòng tuần hoàn của nước dừng lại.
-image.brief: Dùng lại hình `explore_freeze` ở bài `nuoc-doi-dang/bang-tan-nuoc-dong-bang`. Từ khoá tìm ảnh (EN): frozen lake winter
-image.alt.en: A frozen lake in winter
-image.alt.vi: Mặt hồ đóng băng giữa mùa đông
-answer: false
-hint.en: Think of snow falling on a winter day.
-hint.vi: Em nghĩ tới tuyết rơi vào một ngày mùa đông nhé.
-explanation_correct.en: Water still evaporates on cold days, just more slowly.
-explanation_correct.vi: Ngày lạnh, nước vẫn bay hơi, chỉ chậm hơn.
-explanation_wrong.en: It keeps going. Snow falls, and water still evaporates.
-explanation_wrong.vi: Vòng vẫn chạy. Tuyết vẫn rơi, nước vẫn bay hơi.
-feedback_true.en: Even frozen lakes slowly lose water to the air.
-feedback_true.vi: Ngay cả hồ đóng băng cũng mất dần nước vào không khí.
-> **Oak ý sáu** (quan niệm sai Oak nêu: vòng chỉ chạy khi trời nóng, nắng). DOK 2: áp ví dụ bốn ô Bay hơi, ví dụ bốn ô Vòng tuần hoàn vào một cảnh mới (hồ đóng băng). Câu đáp án Sai, không gắn `misconception:` (key của bài ở câu q6). `explanation_correct` đứng một mình được (SK-047). Gợi ý đưa bằng chứng (tuyết rơi là một chặng của vòng), không nói phán quyết.
-> [CẦN KIỂM] Nước, cả băng và tuyết, vẫn bay hơi khi trời lạnh, chậm hơn khi trời ấm (USGS Water Science School, "Evaporation and the Water Cycle", "Sublimation and the Water Cycle"). Chữ cho trẻ không nói "thăng hoa".
+layout: axis
+prompt.en: Order these from less water to more water.
+prompt.vi: Em xếp từ ít nước đến nhiều nước nhé.
+hint.en: Think how big each one is, side by side.
+hint.vi: Em nghĩ xem mỗi nơi to cỡ nào, đặt cạnh nhau.
+explanation_correct.en: Yes! A lake holds the most water of all.
+explanation_correct.vi: Đúng rồi! Hồ chứa nhiều nước nhất.
+explanation_wrong.en: Drops, then a puddle, then a pond, then a lake.
+explanation_wrong.vi: Vài giọt nước, rồi vũng nước, rồi ao, rồi hồ.
+axis.low.en: Less water
+axis.low.vi: Ít nước
+axis.high.en: More water
+axis.high.vi: Nhiều nước
+> SK-080 đợt 1 (content-editor 29/11 chiều, nháp AI): thay câu q5 `true_false` cũ ("On a freezing winter day, the water cycle stops.", Sai; Oak ý sáu) bằng `arrange_board` `axis` theo lộ trình `_topic.md` (khối 06, `q5: arrange_board/axis`), đúng mẫu canvas designer (ít → nhiều nước, bốn thẻ). Giữ khung sáu vai: câu 5 vẫn DOK 2 (so sánh, xếp theo một thang), không gắn `misconception:` (key của bài ở câu q6). Không `ticks` (không số đo): bậc vẫn 3 do Chơi `cycle` có tên mũi tên (bảng bậc SK-081).
+> `id` để trống: câu mới, khác format và đáp án (chạy `ids`). Không có `image.*` của câu (bảng là hình, dev quyết định 5). Thẻ không có `feedback` (tuỳ chọn ở câu quiz; app đọc `hint`).
+> **Oak ý sáu rời khỏi Quiz bài 6:** ý "vòng chạy cả khi trời lạnh" còn ở ví dụ bốn ô Bay hơi, ví dụ bốn ô Vòng tuần hoàn và câu w1 bài 7 (đáp án Sai, "When the weather turns cold, puddles stop evaporating."). Bảng "Sáu ý bắt buộc" ở `_topic.md` (dòng ý 6) cần PM sửa cột "Chỗ trong bài 6" (bỏ "câu q5"); content-editor không sửa bảng đó lượt này.
+> Ảnh trong lượt (luật ảnh 11): bốn ảnh thẻ không hiện ở câu nào khác của bài này. Ảnh `explore_freeze` của câu q5 cũ chuyển sang lựa chọn `w1_ice` (Khởi động).
+> Giữ `axis` dù `validate` cảnh báo `arrange_layout_mismatch` với `thinking_tool: feedback_loop`: lộ trình đã duyệt ở `_topic.md` (khối 06) ghi `q5: arrange_board/axis`; Chơi đã là vòng `cycle`, câu 5 tập kỹ năng khác (so sánh trên một thang).
+
+#### slot q5_s1
+answer: q5_drops
+
+#### slot q5_s2
+answer: q5_puddle
+
+#### slot q5_s3
+answer: q5_pond
+
+#### slot q5_s4
+answer: q5_lake
+
+#### card q5_drops
+label.en: Water drops
+label.vi: Giọt nước
+image.brief: Dùng lại hình `tray_dew_grass` ở bài `nuoc-doi-dang/suong-may-va-giot-nuoc`. Từ khoá tìm ảnh (EN): dew drops grass blades morning
+image.alt.en: Dew drops on blades of grass
+image.alt.vi: Giọt sương đọng trên những ngọn cỏ
+
+#### card q5_puddle
+label.en: Puddle
+label.vi: Vũng nước
+image.brief: Dùng lại hình `tray_puddle` ở bài `da-va-dat/duoi-lop-dat-la-gi`. Từ khoá tìm ảnh (EN): puddle on dirt path
+image.alt.en: A puddle on a flat dirt path
+image.alt.vi: Vũng nước trên đường đất phẳng
+
+#### card q5_pond
+label.en: Pond
+label.vi: Ao
+image.brief: Dùng lại hình `q2` ở bài `song-ho-va-vong-tuan-hoan-nuoc/ho-dam-va-vung-ngap-nuoc`. Từ khoá tìm ảnh (EN): water lily pads still pond reeds
+image.alt.en: A pond covered in water lily leaves, with reeds
+image.alt.vi: Ao phủ đầy lá súng, có lau sậy quanh bờ
+
+#### card q5_lake
+label.en: Lake
+label.vi: Hồ
+image.brief: Dùng lại hình `explore_recall` ở bài `song-ho-va-vong-tuan-hoan-nuoc/ho-dam-va-vung-ngap-nuoc`. Từ khoá tìm ảnh (EN): long lake valley mountains Alaska
+image.alt.en: A long lake in a valley between mountains
+image.alt.vi: Hồ dài nằm trong thung lũng giữa núi
+> Bốn thẻ ảnh chụp, crop vuông 1:1. Ao (lá súng, cận hơn) và hồ (cả thung lũng núi) phải nhìn ra khác cỡ rõ ràng ở thẻ nhỏ; designer thấy ao trông to hơn hồ thì ghi ticket. `prompt` tám từ, `hint` chín từ, giải thích dài nhất chín từ, hai đầu trục hai từ. Mọi chữ mới, **cần clip** EN và VI.
 
 ### q6
 id: 520a2090-481b-487c-a9f6-1b6cb68be22c
@@ -751,36 +762,41 @@ image.alt.vi: Màn mưa rơi từ mây xuống biển
 | `explore_three` | ô Học, thẻ `q2_cycle` | hai |
 | `explore_cycle` (giấy cắt) | ô Học, từ `water_cycle` (bản 4:3) | hai |
 | `explore_evaporate` (giấy cắt) | ô Học, từ `evaporate` (bản 4:3) | hai |
-| `tray_peak_cloud` | câu w2, kệ, hình câu q3 (app ẩn) | ba |
-| `tray_deep_ocean` | kệ, lựa chọn `q1_sea` | hai |
-| `explore_cloudy` | kệ, lựa chọn `q1_clouds`, từ `condense` | ba |
-| `tray_rain` | kệ, lựa chọn `q3_rain` | hai |
-| `A field of hailstones` (`explore_ice` của *Giông, sấm và sét*) | kệ (khung cũ), lựa chọn `q3_hail` và từ `hail` (hai mục riêng cắt sát, 25/11) | ba |
-| `tray_stream` | kệ, lựa chọn `q3_stream` | hai |
-| `explore_water` | kệ, thẻ `q2_mouth` | hai |
-| `tray_lake` | kệ, hình câu q1, hình câu q2 (cả hai app ẩn) | ba |
+| `tray_peak_cloud` | câu w2, hình câu q3 (app ẩn) | hai |
+| (29/11 tối, Chơi) `q2_cloud` của *Đất và nước trên Trái Đất* (mây trắng trời xanh) | thẻ `arrange_cloud` (bản cắt vuông) | một |
+| `tray_deep_ocean` | lựa chọn `q1_sea` | một |
+| `explore_cloudy` | lựa chọn `q1_clouds`, từ `condense` | hai |
+| `tray_rain` | lựa chọn `q3_rain` | một |
+| `A field of hailstones` (`explore_ice` của *Giông, sấm và sét*) | lựa chọn `q3_hail` và từ `hail` (hai mục riêng cắt sát, 25/11) | hai |
+| `tray_stream` | lựa chọn `q3_stream` | một |
+| `explore_water` | thẻ Chơi `arrange_river`, thẻ `q2_mouth` | hai |
+| `tray_lake` | hình câu q1, hình câu q2 (cả hai app ẩn) | hai |
 | `tray_snow` | lựa chọn `q3_snow`, từ `snow` | hai |
+| `tray_dew_grass` (#9 bài 6) | ô Học `explore_recall`, thẻ `q5_drops` (29/11) | hai |
+| `explore_freeze` (#9 bài 3) | lựa chọn `w1_ice` (29/11; trước là hình câu q5 cũ) | một |
+| (29/11, Chơi) `q3_waves` (bài 1), `explore_evaporate` của *Nước bay hơi* (vũng nước đang khô) | thẻ `arrange_sea` (ô mốc), `arrange_vapour` | một mỗi ảnh |
+| (29/11, w1) `q2_groundwater` (bài 5), `q1_bedrock` (*Dưới lớp đất là gì?*), `explore_recall` (bài 5, hình câu app ẩn) | lựa chọn `w1_groundwater`, `w1_rock`, hình câu w1 | một mỗi ảnh |
+| (29/11, q5) `tray_puddle` (*Dưới lớp đất là gì?*), `q2` (bài 4, ao Crosagny), `explore_recall` (bài 4, hồ Lower Twin) | thẻ `q5_puddle`, `q5_pond`, `q5_lake` | một mỗi ảnh |
+| Nền `vong-tuan-hoan-nuoc.svg` (giấy cắt, designer) | `arrange.background_image` | một |
 | Mọi ảnh khác | một chỗ | một |
 
-- Trong một lượt (Khởi động cộng Quiz) không ảnh nào hiện hai lần (luật ảnh 11): hình câu q1, q2, q3 bị app ẩn; q4 toàn giấy cắt riêng; hình câu q5 (`explore_freeze`), q6 (ảnh mưa Yellowstone, cùng ảnh `q3_rain` của bài 1) không là lựa chọn, thẻ nào, và không trùng hình câu Khởi động nào (w1 `explore_soak` bài 5, w2 `tray_peak_cloud`, w3 `explore_clouds`). Tester vòng 1 (24/11): q6 đổi từ `explore_clouds` (trùng w3).
+- Trong một lượt (Khởi động cộng Quiz) không ảnh nào hiện hai lần (luật ảnh 11): hình câu w1, q1, q2, q3 bị app ẩn; q4 toàn giấy cắt riêng; q5 là bảng bốn thẻ, không ảnh nào trùng câu khác; hình câu q6 (ảnh mưa Yellowstone, cùng ảnh `q3_rain` của bài 1) không là lựa chọn, thẻ nào, và không trùng hình câu Khởi động nào (w2 `tray_peak_cloud`, w3 `explore_clouds`). Tester vòng 1 (24/11): q6 đổi từ `explore_clouds` (trùng w3).
+- **Chơi `arrange_board` (SK-080, 29/11):** bốn thẻ ảnh chụp crop vuông 1:1 (khung `arrange_card`); nền giấy cắt khung 5:6 (khung `arrange_background`), khoá ảnh `arrange.background_image`: designer chép `design/play-ui/export/arrange-bg/vong-tuan-hoan-nuoc.svg` vào chỗ ảnh của bài (mục `own`, `method: "drawn"`). Thẻ "Hơi nước" là ảnh vũng nước đang khô (hơi nước không chụp được): designer xem ở cỡ thẻ có đọc được không, ghi ticket. Câu q5: bốn thẻ ảnh chụp crop vuông 1:1, ao phải trông nhỏ hơn hồ.
 - Không ảnh nào vừa là lựa chọn câu này vừa là thẻ câu khác.
 - Ba đáp án đúng câu q3 trông khác nhau: mưa đá chụp gần, cắt sát, viên đá tròn trên cỏ xanh; đồi tuyết chụp rộng; sông băng giữa núi đá chụp từ trên cao.
 - **Không dùng:** làn khói, làn trắng bốc từ mặt nước; mũi tên; mưa có nhà, người, ô dù làm chủ thể; nồi, ấm; bản đồ, quả địa cầu, ảnh vệ tinh thấy Đông Nam Á; ảnh có chữ.
-- **Màu:** Học: Hơi nước và giọt nước `vang_hoe`, Bay hơi `do_son`, Mây và mưa `cham`, Vòng tuần hoàn của nước `gi_dong`, Ba thể `nau_dat`. Chơi: Biển hay hồ `gi_dong`, Mây `cham`, Mưa, tuyết hay mưa đá `vang_hoe`, Sông suối `nau_dat`, nhóm `limit` Không có nước `do_son`.
+- **Màu:** Học: Hơi nước và giọt nước `vang_hoe`, Bay hơi `do_son`, Mây và mưa `cham`, Vòng tuần hoàn của nước `gi_dong`, Ba thể `nau_dat`. Chơi: bảng `arrange_board` không dùng màu nhóm.
 
 ## Ghi chú cho dev
 
 - **Block và format:**
   - Học: `explore_groups` (`explore`, năm nhóm), `word_list` (`new_words`, ba từ core: water_cycle, evaporate, condense).
-  - Chơi: `build_tray` (`tray`): bốn chỗ, bốn nhóm `required` (hai, hai, ba, hai món), một nhóm `limit` một món, mười món.
-  - Khởi động: `true_false` (w1 Sai, `recall_from.lesson: song-ho-va-vong-tuan-hoan-nuoc/nuoc-ngam`; w2 Đúng, `recall_from.lesson: nuoc-doi-dang/suong-may-va-giot-nuoc`; w3 Đúng, `recall_from.lesson: thoi-tiet-va-thien-tai/lu-lut-va-han-han`). DOK 1.
-  - Quiz: `single_choice` (q1, ba lựa chọn), `fill_blank_bank` (q2), `multi_choice` (q3, năm lựa chọn, ba đúng), `order_sequence` (q4, bốn thẻ, `prompt` cố định chỗ bắt đầu), `true_false` (q5 Sai; q6 Sai, `speaker: na`, `misconception: rain_is_new_water`). Năm format. DOK 1, 1, 2, 2, 2, 3.
-- **Tham chiếu:** câu w1 trỏ bài 5 và dùng lại `explore_soak` của bài 5: chạy `ids` cho bài 5 trước bài này. Bài 7 câu w1 trỏ bài này.
-- **Màn Chơi, ví dụ để kiểm:**
-  - chạm Biển khơi, Mây trên đỉnh núi, Mưa đá, Con suối → đạt;
-  - chạm Đồi cát khô → `has_limited`;
-  - chạm Hồ nước, Mây trên cánh đồng, Giọt mưa, Tuyết trên cành thông → `missing.tray_flow_group` và đầy chỗ; chạm Sông đổ ra biển → `full`; bỏ Tuyết trên cành thông, đặt Sông đổ ra biển → đạt.
-- **Dòng điều kiện màn Chơi:** "Cần đủ Biển hay hồ, Mây, Mưa, tuyết hay mưa đá, Sông suối · Không có nước". Dòng dài; dev xem có xuống dòng gọn trên iPhone 16 không.
+  - Chơi (SK-080, 29/11): `arrange_board` (`arrange`), `layout: cycle`, bốn ô theo chiều mũi tên, `fixed: arrange_s1` (biển), ba thẻ bé đặt, bốn `arrow.*` (ô một mang mũi tên từ ô bốn về), `background_image` (nền `vong-tuan-hoan-nuoc.svg`). Discoverer `check_all`. `thinking_tool: feedback_loop` ở frontmatter.
+  - Khởi động: w1 `single_choice` ba lựa chọn (`recall_from.lesson: song-ho-va-vong-tuan-hoan-nuoc/nuoc-ngam`); w2, w3 `true_false` (w2 Đúng, `recall_from.lesson: nuoc-doi-dang/suong-may-va-giot-nuoc`; w3 Đúng, `recall_from.lesson: thoi-tiet-va-thien-tai/lu-lut-va-han-han`). DOK 1.
+  - Quiz: `single_choice` (q1, ba lựa chọn), `fill_blank_bank` (q2), `multi_choice` (q3, năm lựa chọn, ba đúng), `order_sequence` (q4, bốn thẻ, `prompt` cố định chỗ bắt đầu), `arrange_board` `axis` (q5, bốn thẻ, `axis.low/high`, không `ticks`, `id` trống), `true_false` (q6 Sai, `speaker: na`, `misconception: rain_is_new_water`). Sáu format. DOK 1, 1, 2, 2, 2, 3. Câu q5 chấm hai tầng (Duy 29/11 sáng QĐ 3).
+- **Tham chiếu:** câu w1 trỏ bài 5 và dùng lại `explore_recall`, `q2_groundwater` của bài 5; câu q5 dùng lại `q2`, `explore_recall` của bài 4: chạy `ids` cho bài 4, 5 trước bài này. Bài 7 câu w1 trỏ bài này.
+- **Màn Chơi, ví dụ để kiểm (SK-080, tiêu chí iPhone 16 của ticket):** ô Biển (dưới trái) hiện sẵn có ghim, bốn nhãn mũi tên hiện từ đầu; đặt Mây vào ô hai, Hơi nước ô ba, Sông ô bốn → kiểm tra lần một: ô bốn khoá, Mây và Hơi nước về kho; đặt lại → `done`, +10 XP. VoiceOver ô hai đọc hint "Sau mũi tên bay hơi".
+- **Màn câu q5:** trục hai đầu "Less water · Ít nước", "More water · Nhiều nước"; `max_tries` 2, lần một đúng hết → đúng, `xp_per_correct`; lần hai vẫn sai → `revealed`, câu sai, đọc `explanation_wrong`.
 - **Số từ EN trên một màn:** Học khoảng bốn mươi hai từ (mục tiêu mười, hướng dẫn ba, năm nhãn mười hai, câu dài nhất mười bốn ở ô Mây và mưa (hai câu mười và bốn), ô Từ mới khoảng sáu), quá ba mươi như #7 tới #9 (SK-065 Quyết định PM 2; `nuoc-doi-dang/_topic.md` Còn mở 4). Quiz nhiều chữ nhất: q6 (khoảng hai mươi hai), q3 (câu hỏi bảy, hướng dẫn năm, năm nhãn năm).
 - **Từ EN có thể ngoài Starters/Movers:** water cycle, evaporate, condense, vapour, invisible, hail, glacier, liquid, solid, gas, dunes, Mekong, Ganges.
 - **Giọng đọc:** chuỗi VI không chữ số, không ký hiệu, không dấu "—". Nghe thử VI "vòng tuần hoàn của nước", "ngưng tụ", "bay hơi", "mưa đá", "Mê Kông", "sông Hằng", "thể lỏng, thể khí", "Na chưa đúng". Nghe thử EN "water cycle", "evaporates", "condenses", "vapour", "Ganges".
@@ -789,10 +805,10 @@ image.alt.vi: Màn mưa rơi từ mây xuống biển
 
 | Ý bắt buộc (SK-068 mục A2) | Ô Học | Câu |
 | --- | --- | --- |
-| 1. Bay hơi từ biển, sông, hồ và mặt đất ướt | ý chính một; ô `explore_evaporate` (câu chính, ví dụ một, hai) | kệ Chơi nhóm "Biển hay hồ"; q6 (`explanation_wrong`) |
-| 2. Hơi nước lên cao, lạnh đi, ngưng tụ thành mây | ý chính hai; ô `explore_clouds` (câu chính, ví dụ một); ô `explore_recall` | w2; q4 thẻ `q4_cloud`; từ `condense` |
-| 3. Mưa, tuyết, mưa đá đều là nước từ mây | ý chính hai (câu hai); ô `explore_clouds` ví dụ hai tới bốn | q1; kệ Chơi nhóm "Mưa, tuyết hay mưa đá"; q4 thẻ `q4_fall`; từ `hail`, `snow` |
-| 4. Chảy về sông, thấm xuống đất, ra biển, lại bay hơi; đi vòng mãi, không nước mới | ý chính ba; ô `explore_cycle` (câu chính, ví dụ một tới ba); ô `explore_recall` ví dụ ba, bốn | w1; w3; q2; q4; q6 (`rain_is_new_water`) |
+| 1. Bay hơi từ biển, sông, hồ và mặt đất ướt | ý chính một; ô `explore_evaporate` (câu chính, ví dụ một, hai) | Chơi mũi tên "bay hơi", thẻ Hơi nước (29/11); q6 (`explanation_wrong`) |
+| 2. Hơi nước lên cao, lạnh đi, ngưng tụ thành mây | ý chính hai; ô `explore_clouds` (câu chính, ví dụ một); ô `explore_recall` | w2; Chơi mũi tên "ngưng tụ", thẻ Mây; q4 thẻ `q4_cloud`; từ `condense` |
+| 3. Mưa, tuyết, mưa đá đều là nước từ mây | ý chính hai (câu hai); ô `explore_clouds` ví dụ hai tới bốn | q1; q3; Chơi mũi tên "rơi thành mưa"; q4 thẻ `q4_fall`; từ `hail`, `snow` |
+| 4. Chảy về sông, thấm xuống đất, ra biển, lại bay hơi; đi vòng mãi, không nước mới | ý chính ba; ô `explore_cycle` (câu chính, ví dụ một tới ba); ô `explore_recall` ví dụ ba, bốn | w1; w3; Chơi (cả vòng, mũi tên "chảy về"); q2; q4; q6 (`rain_is_new_water`) |
 | 5. Nước ở cả ba thể | ô `explore_three` (câu chính, ví dụ một tới ba) | q3 |
-| 6. Vòng chạy cả khi lạnh | ô `explore_evaporate` ví dụ bốn; ô `explore_cycle` ví dụ bốn | q5; bài 7 câu w1 |
+| 6. Vòng chạy cả khi lạnh | ô `explore_evaporate` ví dụ bốn; ô `explore_cycle` ví dụ bốn | bài 7 câu w1 (câu q5 cũ đổi sang `arrange_board` `axis` 29/11, SK-080; PM xem có cần thêm chỗ hỏi trong bài 6 không) |
 | Mẹo Oak (từ đâu, đi đâu tiếp, thể nào) | | q6 (từ đâu), q4 (đi đâu tiếp), q3 (thể nào) |

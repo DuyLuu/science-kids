@@ -210,65 +210,60 @@ term_keys: fair_test, measure, result
 
 ## Chơi
 
-> Bé dựng một thí nghiệm công bằng: chọn một thứ giữ giống nhau ở hai bên, một thứ duy nhất được thay đổi, một thứ cần đo. Đạt khi đủ ba nhóm và không chọn cách làm không công bằng. Chạm hình đã chọn để bỏ ra.
+> Xếp vào ba giỏ cùng lúc (`sort_into_groups`, SK-079, 29/11, nháp AI; thay khay `build_tray` đã bỏ ở SK-078). Bé xếp sáu thẻ của thí nghiệm hai chai vào ba vai: hai bên giống nhau (một ca nước cho hai chai, hai chai rỗng), thứ được thay đổi (đất cát và đất sét, đất vườn và đất cát), thứ cần đo (thời gian nước chảy hết, lượng nước chảy xuống). Thẻ sai không vào giỏ; xếp hết sáu thẻ là xong. Dùng ngay ý chính hai (kỹ năng biến số).
 > Cả kệ là hình vẽ (bộ "Thí nghiệm chai"), theo `_topic.md`.
-> Ba món bẫy cùng dạng "một bên … hơn", mỗi món làm hai bên khác nhau thêm một thứ. Chúng giống nhóm "Hai bên giống nhau" (cũng nói về nước, chai, đất) nên có sức hút.
+> **Bỏ ba món bẫy** (một bên nhiều nước hơn, một bên chai to hơn, một bên đất ướt hơn; nhóm `limit` "Not fair"), theo luật giỏ: không món bẫy, không nhóm `limit` (SK-071 Quyết định 2, SK-079 mục B). Ý "làm hai bên khác thêm một thứ là không công bằng" đã có câu q2 (luật "chỉ thay một thứ") và câu q3 (thứ gì giữ nguyên) hỏi, nên không cần đề xuất câu Quiz. Ba thứ giữ nguyên mà bẫy cũ làm lệch (lượng nước, cỡ chai) nay là hai thẻ của giỏ "Same for both".
+> SK-079: Discoverer in nhãn thẻ lên màn, nên nhãn không được nói sẵn tên giỏ ("same"). Đổi hai nhãn: "Same jug of water" · "Cùng một ca nước" → "One jug for two bottles" · "Một ca nước cho hai chai"; "Two same-size bottles" · "Hai chai cùng cỡ" → "Two empty bottles" · "Hai chai rỗng" (bé tự nhìn ra hai chai y như nhau). **Chạy lại `tts`** cho hai nhãn.
+> Ảnh giỏ: bốn ảnh ô Học là cùng bộ "Thí nghiệm chai" và ba ảnh đã đủ ba chỗ (`explore_setup`, `explore_fair`, `explore_results`), nên giỏ lấy hình ở chỗ khác, không trùng thẻ: "Same for both" hình hai cốc đất cao bằng nhau (lựa chọn `q3_soil`); "The one change" hình ghép đất cát cạnh đất sét (ô Học bài chín `explore_sandy`); "What we measure" biểu đồ cột (từ `data`). *(PM chốt qua đêm, Duy xem lại: giỏ "The one change" và hai thẻ của nó cùng là "hai đống đất khác loại", nên giỏ này dễ ghép theo hình; hai giỏ kia vẫn phải nghĩ. Hình giỏ "Same for both" là một đáp án đúng của câu q3 (lượng đất); câu q3 còn hai đáp án đúng khác nên vẫn phải nghĩ. Nếu Duy muốn tránh, thay bằng một ảnh mới "hai vật giống hệt nhau" ngoài đề tài đất.)*
 
 ### tray
 id: 3d7d6a33-7555-4da4-8bfc-f848f0dc9636
-type: build_tray
+type: sort_into_groups
 version: 1
-prompt.en: Set up a fair test
-prompt.vi: Dựng một thí nghiệm công bằng
-capacity: 3
-success_when: all_required_and_no_limit
-messages.start.en: Find one of each to make a fair test.
-messages.start.vi: Em tìm mỗi nhóm một thứ để có thí nghiệm công bằng nhé.
-messages.full.en: No more room! Tap one to take it off.
-messages.full.vi: Hết chỗ rồi! Em chạm vào để bỏ ra nhé.
-messages.balanced.en: Great! Only one thing changes. That is fair.
-messages.balanced.vi: Tuyệt! Chỉ có một thứ thay đổi. Thế là công bằng.
-messages.has_limited.en: That makes two things different, so it is not fair.
-messages.has_limited.vi: Thế là có hai thứ khác nhau, chưa công bằng.
-messages.missing.tray_same_group.en: You still need something that stays the same.
-messages.missing.tray_same_group.vi: Em còn thiếu một thứ giữ nguyên ở hai bên.
-messages.missing.tray_change_group.en: You still need the one thing you change.
-messages.missing.tray_change_group.vi: Em còn thiếu thứ duy nhất được thay đổi.
-messages.missing.tray_measure_group.en: You still need something to measure.
-messages.missing.tray_measure_group.vi: Em còn thiếu thứ cần đo.
+prompt.en: Sort the parts of a fair test.
+prompt.vi: Em xếp các phần của thí nghiệm công bằng vào đúng giỏ nhé.
+messages.start.en: What job does each picture have in the test?
+messages.start.vi: Mỗi hình có vai trò gì trong thí nghiệm?
+messages.done.en: Great! Only one thing changes. That is fair.
+messages.done.vi: Tuyệt! Chỉ có một thứ thay đổi. Thế là công bằng.
+> `prompt` bảy từ, `start` chín từ, `done` tám từ. `done` giữ chữ `balanced` của khay cũ (clip có sẵn, chỉ đổi khoá). `start` không nêu tên giỏ. **Chạy lại `tts`** cho `prompt`, `start`.
+> Bỏ `capacity`, `success_when`, `messages.full`, `messages.has_limited`, `messages.missing.*`.
 
 #### group tray_same_group
 label.en: Same for both
 label.vi: Hai bên giống nhau
 color: cham
-role: required
+image.brief: Dùng lại hình `q3_soil`.
+image.alt.en: Two cups filled with soil to the same level
+image.alt.vi: Hai cốc đựng đất cao bằng nhau
 
 #### group tray_change_group
-label.en: The one change
+label.en: What we change
 label.vi: Thứ được thay đổi
 color: gi_dong
-role: required
+image.brief: [hình vẽ] Cùng nét bộ "Thí nghiệm chai": một nửa chai thí nghiệm rỗng úp ngược đứng giữa khung; phía trên chai là ba cái thìa xúc nhỏ xếp hàng ngang, mỗi thìa một loại đất khác màu (vàng nhạt hạt to, nâu xám mịn, nâu sẫm có vụn lá), như đang chọn một thìa đổ vào chai; không mũi tên, không dấu hỏi, không tay, không chữ, không nhãn; nền kem trơn. Không vẽ đống đất đặt cạnh nhau (để khác hai thẻ `tray_sand_clay`, `tray_garden_sand`). Khung vuông giỏ.
+image.alt.en: Three spoons of soil above an empty bottle
+image.alt.vi: Ba thìa đất khác nhau bên trên chiếc chai rỗng
+> Sửa 29/11 chiều (tester SK-071 "Lô nội dung 2" mục a, c): (1) ảnh cũ đất cát cạnh khối đất sét (ô Học bài 9 `explore_sandy`) gần như cùng một hình với thẻ "Sandy soil and clay soil": bé ghép theo hình, không cần hiểu biến số. Không có hình sẵn nào nói "thứ được thay đổi" mà không phải hai đống đất; **cần hình vẽ mới** (brief trên). Tới khi có hình, mục chọn ảnh `tray.tray_change_group` tạm vẫn trỏ ảnh cũ. (2) Tên EN cũ "The one change" có mạo từ đầu; tên mới "What we change" cùng dạng với "What we measure", không mạo từ, mười bốn ký tự. Tên VI giữ. Cần sinh lại clip nhãn giỏ EN.
 
 #### group tray_measure_group
 label.en: What we measure
 label.vi: Thứ cần đo
 color: vang_hoe
-role: required
-
-#### group tray_not_fair
-label.en: Not fair
-label.vi: Không công bằng
-color: nau_dat
-role: limit
-> Nhãn `limit` dạng "Not …" · "Không …", gọi tên loại, không gọi tên món bẫy. Dòng điều kiện sẽ là "Cần đủ Hai bên giống nhau, Thứ được thay đổi, Thứ cần đo · Không công bằng".
+image.brief: Dùng lại hình `data`.
+image.alt.en: A bar chart with three bars
+image.alt.vi: Biểu đồ cột có ba cột
+> Ba tên giỏ giữ như nhóm khay cũ (dài nhất "What we measure" mười lăm ký tự, "Hai bên giống nhau" mười tám ký tự).
 
 #### item tray_same_water
-label.en: Same jug of water
-label.vi: Cùng một ca nước
+label.en: One jug for two bottles
+label.vi: Một ca nước cho hai chai
 group: tray_same_group
 image.brief: [hình vẽ] Cùng nét bộ "Thí nghiệm chai": một ca đong nhựa đầy nước, đứng giữa hai chai thí nghiệm, không có vạch số; nền kem trơn; không có tay, không có chữ. Câu q3 dùng lại.
 image.alt.en: One jug of water for both bottles
 image.alt.vi: Một ca nước dùng cho cả hai chai
+feedback.en: Does each bottle get a different amount of water?
+feedback.vi: Mỗi chai có nhận lượng nước khác nhau không?
 
 #### item tray_sand_clay
 label.en: Sandy soil and clay soil
@@ -277,6 +272,8 @@ group: tray_change_group
 image.brief: [hình vẽ] Cùng nét bộ "Thí nghiệm chai": hai đống đất nhỏ cạnh nhau, bên trái đất cát vàng nhạt hạt to, bên phải đất sét nâu xám mịn, cùng cỡ; nền kem trơn; không có chữ. Câu q3 dùng lại.
 image.alt.en: A pile of sandy soil and a pile of clay
 image.alt.vi: Một đống đất cát và một đống đất sét
+feedback.en: Which thing are we testing in this experiment?
+feedback.vi: Trong thí nghiệm này, em đang thử thứ gì?
 
 #### item tray_timer
 label.en: Time for the water
@@ -285,22 +282,18 @@ group: tray_measure_group
 image.brief: [hình vẽ] Cùng nét bộ "Thí nghiệm chai": một chiếc đồng hồ bấm giờ cầm tay, mặt tròn có kim, chỉ có vạch, không có chữ số, không có chữ, không có logo; nền kem trơn; không có tay. Câu q1 và từ measure dùng lại.
 image.alt.en: A stopwatch with no numbers
 image.alt.vi: Chiếc đồng hồ bấm giờ không có số
-
-#### item tray_more_water
-label.en: More water on one side
-label.vi: Một bên nhiều nước hơn
-group: tray_not_fair
-image.brief: [hình vẽ] Cùng nét bộ "Thí nghiệm chai": hai ca đong đặt cạnh nhau, ca bên trái đầy nước, ca bên phải chỉ có một ít nước, không có vạch số; nền kem trơn; không có chữ.
-image.alt.en: A full jug and a nearly empty jug
-image.alt.vi: Một ca đầy nước và một ca gần cạn
+feedback.en: Is this something we set up, or find out?
+feedback.vi: Đây là thứ em chuẩn bị trước, hay thứ em tìm ra?
 
 #### item tray_same_bottles
-label.en: Two same-size bottles
-label.vi: Hai chai cùng cỡ
+label.en: Two empty bottles
+label.vi: Hai chai rỗng
 group: tray_same_group
 image.brief: [hình vẽ] Cùng nét bộ "Thí nghiệm chai": hai nửa chai nhựa trong úp ngược, giống hệt nhau về cỡ và dáng, chưa có đất; nền kem trơn; không có chữ, không có nhãn.
 image.alt.en: Two bottles the same size
 image.alt.vi: Hai chai cùng cỡ
+feedback.en: Look at the two bottles. How are they different?
+feedback.vi: Em nhìn hai chai. Chúng khác nhau ở điểm nào?
 
 #### item tray_garden_sand
 label.en: Garden soil and sandy soil
@@ -309,6 +302,8 @@ group: tray_change_group
 image.brief: [hình vẽ] Cùng khung với `tray_sand_clay`: bên trái đất vườn nâu sẫm có vụn lá, bên phải đất cát vàng nhạt hạt to, cùng cỡ; nền kem trơn; không có chữ. Câu q6 dùng lại làm hình câu hỏi.
 image.alt.en: A pile of garden soil and one of sand
 image.alt.vi: Một đống đất vườn và một đống đất cát
+feedback.en: Are these two soils the same kind?
+feedback.vi: Hai loại đất này có cùng một loại không?
 > Rà chữ tester 11/11 (n13): `alt.en` rút còn chín từ (trước mười một từ), vì câu q6 dùng lại hình này.
 
 #### item tray_drips
@@ -318,22 +313,9 @@ group: tray_measure_group
 image.brief: [hình vẽ] Cùng nét bộ "Thí nghiệm chai": đáy một chai thí nghiệm nhỏ giọt xuống cốc nhựa trong, trong cốc có một ít nước, không có vạch số; nền kem trơn; không có chữ. Câu q3 dùng lại.
 image.alt.en: Water dripping into a cup
 image.alt.vi: Nước nhỏ giọt xuống cốc
-
-#### item tray_bigger_bottle
-label.en: A bigger bottle on one side
-label.vi: Một bên chai to hơn
-group: tray_not_fair
-image.brief: [hình vẽ] Cùng nét bộ "Thí nghiệm chai": hai nửa chai nhựa úp ngược cạnh nhau, chai bên trái to gấp đôi chai bên phải; nền kem trơn; không có chữ, không có nhãn.
-image.alt.en: One big bottle and one small bottle
-image.alt.vi: Một chai to và một chai nhỏ
-
-#### item tray_wetter_soil
-label.en: Wetter soil on one side
-label.vi: Một bên đất ướt hơn
-group: tray_not_fair
-image.brief: [hình vẽ] Cùng nét bộ "Thí nghiệm chai": hai đống đất cát cùng cỡ cạnh nhau, đống bên trái khô màu vàng nhạt, đống bên phải sẫm màu và ướt, có vệt nước loang ra nền; nền kem trơn; không có chữ.
-image.alt.en: A dry pile of soil and a wet pile
-image.alt.vi: Một đống đất khô và một đống đất ướt
+feedback.en: Do we know this before we pour the water?
+feedback.vi: Trước khi đổ nước, em đã biết điều này chưa?
+> `feedback` sáu thẻ bảy tới chín từ EN, hỏi vai của thẻ (có khác giữa hai bên không, đang thử gì, biết trước hay tìm ra sau), không gọi tên giỏ.
 
 ## Quiz
 
@@ -720,26 +702,38 @@ image.alt.vi: Ruộng lúa bậc thang
 ## Ghi chú cho hoạ sĩ
 
 - **Theo hình designer làm 11/11** (file chọn ảnh `content/images/discoverer/da-va-dat/nuoc-tham-qua-dat-nao-nhanh-hon.json`): hình câu hỏi q5 (sân đất đọng nước) là hình vẽ; câu q5 ba lựa chọn là ba hình vẽ đất của bài 11; nhiệt kế câu q1 là hình ghép; ảnh muỗi w1 là ảnh CDC cắt sát.
-- **Loại hình:** gần hết là hình vẽ bộ "Thí nghiệm chai" (hình gốc `explore_setup`): bốn ô Học, cả kệ Chơi (chín món), câu q1 (thước kẻ), q2 (khối gỗ), q3 (một hình mới), q4 (biểu đồ), hình câu hỏi q5. Ảnh chụp ở câu w1 (sâu xanh, muỗi cắt sát) và thẻ thưởng. Hình không có chữ, không có chữ số, không có vạch số trên ca, cốc, đồng hồ, thước.
+- **Loại hình:** gần hết là hình vẽ bộ "Thí nghiệm chai" (hình gốc `explore_setup`): bốn ô Học, cả kệ Chơi (sáu thẻ, SK-079), câu q1 (thước kẻ), q2 (khối gỗ), q3 (một hình mới), q4 (biểu đồ), hình câu hỏi q5. Ảnh chụp ở câu w1 (sâu xanh, muỗi cắt sát) và thẻ thưởng. Hình không có chữ, không có chữ số, không có vạch số trên ca, cốc, đồng hồ, thước.
 - **Hình tự vẽ (hai mươi ba):**
   - Học (bốn): `explore_setup`, `explore_fair`, `explore_results`, `explore_better`.
-  - Chơi (chín): ca nước; hai chai cùng cỡ; đất cát và đất sét; đất vườn và đất cát; đồng hồ bấm giờ; cốc hứng nước nhỏ giọt; hai ca nhiều ít; chai to chai nhỏ; đất khô đất ướt.
+  - Chơi (sáu từ SK-079; chín trước đó): ca nước; hai chai cùng cỡ; đất cát và đất sét; đất vườn và đất cát; đồng hồ bấm giờ; cốc hứng nước nhỏ giọt. *(SK-079 bỏ ba món bẫy: hai ca nhiều ít, chai to chai nhỏ, đất khô đất ướt; gốc ở bài này, không chỗ nào dùng lại.)*
   - Quiz (mười): thước kẻ (q1); ba thẻ khối gỗ (q2); hai cốc đất cùng mực (q3); biểu đồ và ba bản đánh dấu (q4); sân đất đọng nước (hình câu hỏi q5).
 - **Hình ghép (một):** nhiệt kế câu q1, cắt từ hình vẽ `explore_thermometer` của *Thời tiết* bài hai.
 - **Ảnh (ba):** sâu xanh trên lá (w1); muỗi đậu trên da, cắt sát (w1, cùng ảnh nguồn với *Não bộ*); ruộng lúa bậc thang ở Sơn La (thẻ).
 - **Dùng lại từ bài khác:** `earthworm`, `explore_humus` của bài mười (SK-063, thay `explore_healthy` đã bỏ); `quarry` của bài 1; `sandy_soil` của bài 12; `tray_sand`, `clay`, `q2_silt` của bài 11.
 - **Hình gốc cho bài sau:** `explore_setup` (bắt buộc, bài 15 câu w1).
+- **Màn giỏ (SK-079):** ảnh giỏ không trùng thẻ: "Same for both" hai cốc đất cao bằng nhau (`q3_soil`), "What we change" (tên đổi 29/11 chiều từ "The one change") **chờ hình vẽ mới** ba thìa đất trên chiếc chai rỗng (brief ở giỏ; tạm dùng hình ghép ô Học bài chín `explore_sandy`, giống thẻ), "What we measure" biểu đồ cột (từ `data`). Ba ô Học đã đủ ba chỗ và cùng bộ với thẻ.
+- **Số chỗ dùng mỗi ảnh trong bài** (luật 7 tối đa ba chỗ; SK-079, dự kiến theo brief, chốt sau khi chạy `images check`):
+
+  | Ảnh (gốc) | Chỗ dùng trong bài | Số chỗ |
+  | --- | --- | --- |
+  | `explore_setup`, `explore_fair`, `explore_results` | ô Học và hai chỗ Quiz hay từ vựng | 3 mỗi ảnh |
+  | `data` biểu đồ cột | từ `data`, q2_chart, giỏ | 3 |
+  | `tray_timer` đồng hồ bấm giờ | thẻ, q1_timer, từ `measure` | 3 |
+  | `q3_soil` hai cốc đất | q3, giỏ | 2 |
+  | `cac-loai-dat-o-viet-nam/explore_sandy` | giỏ | 1 |
+  | `tray_same_water`, `tray_same_bottles`, `tray_sand_clay`, `tray_garden_sand` | thẻ và một câu (q3, q6) | 2 mỗi ảnh |
+  | `tray_drips` | thẻ | 1 |
 - **Bộ "Thí nghiệm chai":** hai nửa chai nhựa trong úp ngược làm phễu, giấy lọc trắng, cốc nhựa trong hứng nước, ca đong nhựa trong không vạch số, đồng hồ bấm giờ không chữ số; đất cát vàng nhạt hạt to, đất sét nâu xám mịn, đất vườn nâu sẫm có vụn lá; tay (nếu có) đeo găng làm vườn, không thấy mặt; nền kem trơn, màu chuyển nhẹ, không viền đen.
 - **Biểu đồ câu q4:** ba cột cùng một màu, chỉ khác chiều cao (trái vừa, giữa cao nhất, phải thấp nhất); đánh dấu bằng vầng sáng vàng nhạt, không bằng màu cột, không nét viền.
 - **14/11:** q4 nay là `picture_bar_chart`, app tự vẽ cột. Ba hình biểu đồ có vầng sáng (`q4_left`, `q4_middle`, `q4_right`) không cần nữa; hình biểu đồ không đánh dấu chỉ còn cho từ vựng `data`; hình câu q4 dùng lại `sandy_soil` của bài mười hai.
 - **Cùng kiểu trong một câu:** w1 ba ảnh con vật nhỏ chụp gần; q1 ba dụng cụ trên nền kem; q2 ba hình khối gỗ; q3 bốn hình bộ "Thí nghiệm chai"; q4 ba bản cùng biểu đồ; q5 ba hình vẽ đất của bài 11.
-- **Màu:** Học: Lập kế hoạch `cham`, Giữ công bằng `gi_dong`, Kết quả `vang_hoe`, Làm tốt hơn `do_son`. Chơi: Hai bên giống nhau `cham`, Thứ được thay đổi `gi_dong`, Thứ cần đo `vang_hoe`, nhóm bẫy `nau_dat`.
+- **Màu:** Học: Lập kế hoạch `cham`, Giữ công bằng `gi_dong`, Kết quả `vang_hoe`, Làm tốt hơn `do_son`. Giỏ: Hai bên giống nhau `cham`, Thứ được thay đổi `gi_dong`, Thứ cần đo `vang_hoe`.
 
 ## Ghi chú cho dev
 
 - **Block và format:**
   - Học: `explore_groups` (`explore`, bốn nhóm), `word_list` (`new_words`, ba từ core: fair_test, measure, result).
-  - Chơi: `build_tray` (`tray`): ba chỗ, ba nhóm `required` (mỗi nhóm hai món), một nhóm `limit` (ba món), chín món.
+  - Chơi: `sort_into_groups` (`tray`, SK-079): ba giỏ cùng lúc (`tray_same_group`, `tray_change_group`, `tray_measure_group`), sáu thẻ (hai mỗi giỏ), không món bẫy; giỏ và thẻ có nhãn chữ EN/VI.
   - Khởi động: `single_choice` (w1, ba lựa chọn), `true_false` (w2, Đúng). DOK một. `recall_from.lesson`: `da-va-dat/the-nao-la-dat-tot`, `da-va-dat/da-nao-tham-nuoc`.
   - Quiz: `single_choice` (q1, q5; ba lựa chọn), `picture_bar_chart` (q4, ba cột), `fill_blank_bank` (q2, ba thẻ), `multi_choice` (q3, bốn lựa chọn, hai đúng), `true_false` (q6 Sai, `speaker: na`, `misconception: all_soil_drains_same`). Năm format.
   - **q4 `picture_bar_chart` (14/11, `version` 2, theo dev SK-043):** `#### option` thứ i ứng với `#### bar` thứ i, cùng nhãn; lựa chọn không có hình; cột không có hình. Cột trái sang phải: `q4_bar_garden` (sáu), `q4_bar_sand` (chín), `q4_bar_clay` (hai), `value` [CẦN KIỂM]. `chart.unit` "water caught in one minute". Hình câu hỏi là ô ảnh đất cát (màn `chart-ask`). `FORMAT_FIRST_APP_VERSION.picture_bar_chart` còn `null` tới khi ios-dev có renderer, nên `build` có thể báo `format_not_rendered` cho bài này.
@@ -747,13 +741,8 @@ image.alt.vi: Ruộng lúa bậc thang
 - **Tham chiếu:** chạy `ids` cho bài 5 và bài 13 trước bài này (số bài cũ; theo SK-062 là bài 5 và bài 10, cả hai đã có id).
 - **Vị trí đáp án đúng:** hết hiệu lực 15/11 (SK-047, app xáo lựa chọn và kho thẻ từ; cột biểu đồ không xáo).
 - **15/11 (SK-047):** q2 câu Từ mới "fair test", `version` 2; q3 `multi_choice` ba đáp án đúng, `version` 2; q4 hỏi dữ liệu ("Which soil let the most water through?"), hình câu hỏi `explore_setup`, đơn vị "cups of water", `version` 3.
-- **Màn Chơi, ví dụ để kiểm:**
-  - mở màn → `start`;
-  - Cùng một ca nước, Đất cát và đất sét, Thời gian nước chảy hết → `balanced`;
-  - Một bên chai to hơn → `has_limited`;
-  - Hai chai cùng cỡ, Cùng một ca nước, Đất vườn và đất cát (thiếu thứ cần đo) → `missing.tray_measure_group`;
-  - rồi chạm Lượng nước chảy xuống → `full`; bỏ Hai chai cùng cỡ, đặt Lượng nước chảy xuống → `balanced`.
-  - Khay ba chỗ, ba nhóm bắt buộc, nên khi đạt thì mỗi nhóm đúng một món: không thể có hai "thứ được thay đổi" cùng lúc (khớp ý "chỉ đổi một thứ").
+- **Màn Chơi, ví dụ để kiểm (`sort_into_groups`, SK-079):** mở màn → tự đọc `start`; Hai chai rỗng vào giỏ "Thứ được thay đổi" → thẻ trượt về kệ, hiện `feedback` "Look at the two bottles. How are they different?"; sai lần hai → giỏ "Hai bên giống nhau" sáng; Lượng nước chảy xuống vào "Thứ cần đo" → thẻ vào giỏ, đọc tên giỏ; xếp hết sáu thẻ → `done`, mũi tên sang Quiz.
+- **Nhãn dài:** "One jug for two bottles", "Garden soil and sandy soil" (thẻ Chơi). Nhờ tester xem trên iPhone bề rộng nhỏ nhất.
 - **Số từ EN trên một màn:** Học khoảng ba mươi (mục tiêu 10, hướng dẫn 3, bốn nhãn 8, câu dài nhất 10, ô Từ mới 4). Quiz nhiều chữ nhất: q3 (câu hỏi 12, hướng dẫn 5, bốn nhãn 18), q4 (câu hỏi 16, ba nhãn 9), q6 (mười bảy).
 - **Từ EN có thể ngoài Starters/Movers:** từ mới fair test, measure, result, permeable, data; predict, filter paper, measuring jug, timer, stopwatch, grains, drips, puddles, caterpillar, mosquito, paddy, bar chart.
 - **Nhãn dài:** "Thời gian nước chảy hết", "Một bên chai to hơn" (món Chơi), "the amount of water poured in" (q3). Nhờ tester xem trên iPhone bề rộng nhỏ nhất.

@@ -37,7 +37,7 @@ statement.en: Humans are a group apart from animals.
 statement.vi: Con người là một nhóm riêng, không phải động vật.
 correction.en: Humans are animals. We are mammals.
 correction.vi: Con người là động vật. Chúng mình là động vật có vú.
-note: Misconception Oak lesson 1 humans-are-animals (key theo SK-049). Trùng ý có chủ đích với `people_not_animals` của Gọi tên và nhóm động vật bài 2 (xoắn ốc theo Oak; key khác vì misconception gắn theo chủ đề). Dạy ở bài 1: ý chính 3, ô Mammals và People, phần Chơi (nhóm People bắt buộc), câu q4, câu q6 gắn key ("People and animals are different groups.", Sai). Câu q6 khác hẳn câu q6 của chủ đề số một ("You have hair, so you are a mammal."). Nháp AI 17/11/2026.
+note: Misconception Oak lesson 1 humans-are-animals (key theo SK-049). Trùng ý có chủ đích với `people_not_animals` của Gọi tên và nhóm động vật bài 2 (xoắn ốc theo Oak; key khác vì misconception gắn theo chủ đề). Dạy ở bài 1: ý chính 3, ô Mammals và People, phần Chơi (từ SK-071: thẻ con người vào giỏ "Hair or fur" cùng mèo, trâu; trước là nhóm People bắt buộc), câu q4, câu q6 gắn key ("People and animals are different groups.", Sai). Câu q6 khác hẳn câu q6 của chủ đề số một ("You have hair, so you are a mammal."). Nháp AI 17/11/2026.
 
 ### body_is_one_part
 id: e117616c-2f88-4905-b28e-b13a8510673d
@@ -45,7 +45,7 @@ statement.en: The body is one big part.
 statement.vi: Cơ thể chỉ là một khối liền.
 correction.en: The body has many parts. Each has a job.
 correction.vi: Cơ thể có rất nhiều bộ phận. Mỗi bộ phận làm một việc.
-note: Misconception Oak lesson 2 body-parts-on-the-outside. Oak sửa bằng ví dụ các bộ phận và việc của chúng. Dạy ở bài 2: ba ý chính, bốn ô Học (nhất là ô Working together, đạp xe), phần Chơi (ba việc, ba bộ phận), câu q6 gắn key ("Your whole body is just one part.", Sai). Nháp AI 17/11/2026.
+note: Misconception Oak lesson 2 body-parts-on-the-outside. Oak sửa bằng ví dụ các bộ phận và việc của chúng. Dạy ở bài 2: ba ý chính, bốn ô Học (nhất là ô Working together, đạp xe), phần Chơi (từ SK-071: ba giỏ ba việc "For holding / For bending / For walking"), câu q6 gắn key ("Your whole body is just one part.", Sai). Nháp AI 17/11/2026.
 
 ### body_parts_only_outside
 id: 076ddeb8-cf25-48b0-91d0-df6ab08caf94
@@ -53,7 +53,7 @@ statement.en: All body parts are on the outside.
 statement.vi: Bộ phận cơ thể nào cũng ở bên ngoài.
 correction.en: Some parts are inside, like your heart.
 correction.vi: Có bộ phận nằm bên trong, như trái tim.
-note: Lấy từ exit quiz Oak lesson 3 body-parts-on-the-inside (trang lesson ghi misconception trùng lesson 2; key theo SK-049). Dạy ở bài 3: ý chính 1, ô Inside you, phần Chơi (món bẫy là bộ phận bên ngoài: tai, mũi, bàn tay), câu q6 gắn key ("All your body parts are on the outside.", Sai). Nháp AI 17/11/2026.
+note: Lấy từ exit quiz Oak lesson 3 body-parts-on-the-inside (trang lesson ghi misconception trùng lesson 2; key theo SK-049). Dạy ở bài 3: ý chính 1, ô Inside you, phần Chơi (từ SK-071: giỏ "Outside" mở trước, bộ não, tim, dạ dày bị từ chối; tai, mũi, bàn tay vào giỏ đó), câu q6 gắn key ("All your body parts are on the outside.", Sai). Nháp AI 17/11/2026.
 
 ### touch_only_hands
 id: a3ad9849-fa89-4507-a718-0c2fed599171
@@ -61,7 +61,7 @@ statement.en: You touch and feel only with your hands.
 statement.vi: Em chỉ sờ và cảm nhận được bằng bàn tay.
 correction.en: Skin all over your body can feel.
 correction.vi: Da khắp cơ thể em đều cảm nhận được.
-note: Misconception Oak lesson 4 body-parts-for-our-senses (Oak lesson 6 nhắc lại ý này; ở app chỉ gắn key một lần, ở bài 4). Dạy ở bài 4: ý chính 3, ô Touch (ảnh bàn chân trần trên cỏ; ví dụ bàn chân, má, từ SK-070 lô 2 không còn được đọc: bé dựa vào ảnh và câu chính "You feel things with your skin."), câu q6 gắn key ("Only your hands can feel things.", Sai). Bài 6 câu q5 ôn lại (bàn chân cảm nhận cỏ ướt, Đúng, không gắn key). Nháp AI 17/11/2026.
+note: Misconception Oak lesson 4 body-parts-for-our-senses (Oak lesson 6 nhắc lại ý này; ở app chỉ gắn key một lần, ở bài 4). Dạy ở bài 4: ý chính 3, ô Touch (ảnh bàn chân trần trên cỏ; ví dụ bàn chân, má, từ SK-070 lô 2 không còn được đọc: bé dựa vào ảnh và câu chính "You feel things with your skin."), câu q6 gắn key ("Only the skin on your hands can feel.", Sai; E2 29/11 tối thêm từ "skin", trước "Only your hands can feel things."). Bài 6 câu q5 ôn lại (bàn chân cảm nhận cỏ ướt, Đúng, không gắn key). Nháp AI 17/11/2026.
 
 ### senses_not_for_safety
 id: afb41831-9fef-454b-96ca-70575ca15627
@@ -69,7 +69,7 @@ statement.en: Senses are only for fun, not for safety.
 statement.vi: Giác quan chỉ để cảm nhận cho vui, không giúp giữ an toàn.
 correction.en: Senses warn you about danger.
 correction.vi: Giác quan báo cho em biết có nguy hiểm.
-note: Misconception Oak lesson 5 more-about-sight-smell-and-sound (trẻ không biết người dùng giác quan để giữ an toàn). Dạy ở bài 5: ý chính 2 và 3, ô Keep safe (khói, mùi khét, còi xe cứu thương, đèn đỏ), phần Chơi (ba dấu hiệu nguy hiểm theo ba giác quan), câu q3, q4, q5, câu q6 gắn key ("Senses are only for nice things.", Sai). Chỉ khói, mùi khét, còi, đèn đỏ; không cháy nhà, tai nạn, người bị thương. Nháp AI 17/11/2026.
+note: Misconception Oak lesson 5 more-about-sight-smell-and-sound (trẻ không biết người dùng giác quan để giữ an toàn). Dạy ở bài 5: ý chính 2 và 3, ô Keep safe (khói, mùi khét, còi xe cứu thương, đèn đỏ), phần Chơi (từ SK-071: giỏ "Danger" và "Safe", mỗi giác quan một thẻ ở mỗi giỏ), câu q3, q4, q5, câu q6 gắn key ("Senses are only for nice things.", Sai). Chỉ khói, mùi khét, còi, đèn đỏ; không cháy nhà, tai nạn, người bị thương. Nháp AI 17/11/2026.
 
 ### one_sense_at_a_time
 id: 3ae71676-b542-4d09-ab32-7e84472d12b9
@@ -78,6 +78,62 @@ statement.vi: Mỗi lúc em chỉ dùng được một giác quan.
 correction.en: You use many senses at once, like eating.
 correction.vi: Em dùng nhiều giác quan cùng lúc, như khi ăn.
 note: Ý thứ hai trong misconception Oak lesson 6 more-about-taste-and-touch (ý thứ nhất "chỉ sờ bằng bàn tay" đã là touch_only_hands ở bài 4). Không dùng ví dụ của Oak (cánh tay chạm kim loại lạnh, chỉ một giác quan). Dạy ở bài 6: ý chính 3, ô Many senses (ăn xoài: nhìn, ngửi, nếm, sờ; từ SK-070 lô 2 bốn việc này ở `fact` "You see, smell, taste and feel it.", ví dụ không còn được đọc), câu q6 gắn key ("You use one sense at a time.", Sai, hình bát phở). Không nói mũi giúp nếm (taste_only_tongue thuộc Discoverer Não bộ và giác quan). Nháp AI 17/11/2026.
+
+## Lộ trình
+
+> SK-081 (content-editor 29/11 tối, nháp AI; kế hoạch `docs/explorer-device-plan.md` E1a). Bảng ghi **theo bài thật** (đọc file bài 29/11 tối). Bậc 1 · 1 · 2 · 3 · 3 · 4. Cả chủ đề toàn giỏ (từng giỏ một): `topic_play_repeat` 5 cặp và `topic_play_variety` (1 dạng) là cảnh báo Duy đã chấp nhận cho chủ đề toàn giỏ (R2 phương án 1). Dạng đích khác giỏ chưa có trong SK-080 đợt 1 hợp chủ đề (bài 3 có thể là `stack` bên ngoài · bên trong sau mốc); chưa khai báo.
+> Cách đọc bậc giỏ Explorer như Explorer #1 bài 1 (từng giỏ một: số giỏ không tự làm tăng bậc).
+> Sửa dãy Quiz 29/11 tối: bài 3 câu q3 SC → TF (bài 2–3 trước cùng dãy SC · TF · SC · OS · SC · TF).
+> E2 29/11 tối (SK-082 danh sách Quiz Explorer): đổi chữ câu q3 bài 1, 2, 4 (ý chưa hỏi 1.2, 2.3, 4.1), thêm từ `core` ở bài 4 q6 (skin), bài 5 q3 (danger), bài 6 q3 (touch). Không ô nào trong khoá câu 5. Bài 2 q3 **giữ SC** (danh sách đề xuất TF để hết lặp 2–3, nhưng bài 3 đã đổi; đổi nữa thì lại trùng). Dãy sáu bài sau E2: SC·TF·SC·SC·TF·TF · SC·TF·SC·OS·SC·TF · SC·TF·TF·OS·SC·TF · SC·TF·SC·SC·OS·TF · SC·TF·SC·SC·SC·TF · SC·TF·SC·SC·TF·TF; không hai bài liền nhau trùng dãy.
+
+### 01-con-nguoi-cung-la-dong-vat
+thinking_tool: cluster
+play: sort_into_groups/one_group
+q5: true_false
+q6: true_false
+tier: 1
+> 2 giỏ Có lông, tóc · Không có lông, 5 thẻ (mèo, trâu, người; ếch, thằn lằn); câu 5 TF.
+
+### 02-bo-phan-ben-ngoai-co-the
+thinking_tool: cluster
+play: sort_into_groups/one_group
+q5: single_choice
+q6: true_false
+tier: 1
+> 3 giỏ Cầm nắm · Gập lại · Đi lại, 5 thẻ (bàn tay, ngón tay; khuỷu tay, đầu gối; bàn chân); câu 5 SC. Theo bảng là bậc 3; ghi 1 (từng giỏ một, bộ phận bé tự cử động được; ngoại lệ như Explorer #1 bài 1).
+
+### 03-bo-phan-ben-trong-co-the
+thinking_tool: cluster
+play: sort_into_groups/one_group
+q5: single_choice
+q6: true_false
+tier: 2
+> 2 giỏ Bên ngoài · Bên trong, 6 thẻ (tai, mũi, bàn tay; não, tim, dạ dày); câu 5 SC. Câu q3 đổi SC → TF 29/11 tối.
+
+### 04-nam-giac-quan-cua-em
+thinking_tool: cluster
+play: sort_into_groups/one_group
+q5: order_sequence
+q6: true_false
+tier: 3
+> 3 giỏ Nghe · Nếm · Ngửi, 5 thẻ (gà trống gáy, mưa; chanh, đường; hoa nhài); câu 5 `order_sequence` (có sẵn). Khớp bậc 3.
+
+### 05-nhin-ngui-va-nghe
+thinking_tool: cluster
+play: sort_into_groups/one_group
+q5: single_choice
+q6: true_false
+tier: 3
+> 2 giỏ Nguy hiểm · An toàn, 6 thẻ gần nhau (còi xe cứu thương, đèn đỏ, mùi khét; bánh mì, gà trống, cầu vồng); câu 5 SC. Theo bảng 2 giỏ là bậc 2; ghi 3 vì 6 thẻ, bé phải nghĩ "báo điều gì" chứ không chỉ nhìn hình.
+
+### 06-nem-va-so
+thinking_tool: cluster
+play: sort_into_groups/one_group
+q5: true_false
+q6: true_false
+tier: 4
+capstone: true
+> Ráp hình lớn (29/11 tối, đã đổi Chơi): 3 giỏ Nghe · Ngửi · Nếm, 6 thẻ (gà trống gáy, mưa trên mái của bài 4; hoa nhài của bài 4; bánh mì cháy của bài 5; xoài xanh, muối của bài 6). Giỏ vị cũ Ngọt · Chua · Mặn bỏ; ba vị còn ở ô Học, câu q1, q2, q4.
 
 ## Ghi chú
 
@@ -158,7 +214,8 @@ note: Ý thứ hai trong misconception Oak lesson 6 more-about-taste-and-touch (
 - **Frontmatter bài:** `topic: co-the-cua-em`, `slug` và `order` theo bảng Tổng quan, `stage` theo bảng, `est_minutes: 6`, `sensitive: false`, `archived: false`, `ai_draft: true`, mọi `id:` để trống.
 - **Khởi động:** hai câu (bài 6 ba câu), DOK 1, chỉ `single_choice` hai lựa chọn và `true_false`. Mỗi câu có `recall_from.kind: lesson` và `recall_from.lesson` (bảng Khởi động). Mọi câu có hình ở câu hỏi; mọi lựa chọn có hình.
 - **Học:** một `explore_groups` (`prompt` "Tap each picture" · "Chạm từng hình", `complete_when: all_seen`): bài 1, 2, 5, 6 bốn ô; bài 3, 4 năm ô. Mỗi ô một câu chính (bản chốt ở mục Ô Học) và ba ví dụ (được bốn), mỗi ví dụ tối đa tám từ EN. Rồi một `word_list` (`title` "New words" · "Từ mới") gồm đúng các từ `core`. Không `sentence_card`.
-- **Chơi:** một `build_tray`, `capacity: 3`, `success_when: fill_no_limit` (SK-072: đạt khi khay có đủ ba món đúng, không cần mỗi nhóm một món; món bẫy bị từ chối, không lên khay; không có `messages.full`, `messages.missing.*`; `has_limited` không mời bỏ ra), ba nhóm `required`, một nhóm `limit` màu `do_son` (nhóm `required` không dùng `do_son`), kệ bảy hoặc tám món, mỗi món một hình, **cả kệ một loại hình** (cả ảnh chụp hoặc cả hình vẽ). Key món khác key nhóm.
+- **Chơi (từ SK-071 bước 2, 29/11, nháp AI):** một `sort_into_groups`, chế độ từng giỏ một: hai hoặc ba giỏ, bốn tới sáu thẻ, không món bẫy; mỗi thẻ có `feedback` (tối đa tám từ EN, không chứa chữ của tên giỏ đúng); ảnh giỏ khác mọi thẻ. Bảng giỏ sáu bài ở mục "Phần Chơi sáu bài (giỏ, SK-071)". Đoạn dưới là khuôn khay cũ, giữ làm lịch sử.
+- **Chơi (khay cũ, lịch sử trước 29/11):** một `build_tray`, `capacity: 3`, `success_when: fill_no_limit` (SK-072: đạt khi khay có đủ ba món đúng, không cần mỗi nhóm một món; món bẫy bị từ chối, không lên khay; không có `messages.full`, `messages.missing.*`; `has_limited` không mời bỏ ra), ba nhóm `required`, một nhóm `limit` màu `do_son` (nhóm `required` không dùng `do_son`), kệ bảy hoặc tám món, mỗi món một hình, **cả kệ một loại hình** (cả ảnh chụp hoặc cả hình vẽ). Key món khác key nhóm.
 - **Quiz:** sáu câu, DOK 1·1·1·2·2·2, đúng theo mục Khung Quiz. Bài 1, 5, 6 hai format (`single_choice`, `true_false`); bài 2, 3, 4 ba format (thêm `order_sequence` ba thẻ).
 - **Hình câu `single_choice` và `order_sequence`** (Khởi động và Quiz): hàng rào tre trung tính (`w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`), vì app Explorer ẩn hình câu hỏi khi mọi lựa chọn hay mọi thẻ có hình (SK-043). Vì vậy `prompt` phải tự đủ nghĩa khi chỉ nghe.
 - **Từ vựng:** bốn hoặc năm từ, hai đến ba từ `core` (vào `word_list`), còn lại `extra` (mục Từ vựng từng bài).
@@ -488,7 +545,7 @@ Chữ câu hỏi là bản chốt; đáp án, dạng câu, DOK và các lựa ch
 | w2 | SC · 1 · ôn `goi-ten-va-nhom-dong-vat/co-the-cac-con-vat` | Which animal uses its trunk to eat? · Con nào dùng vòi để lấy thức ăn? | `w2_elephant` elephant · con voi (`explore_big_small`) ✓; `w2_buffalo` buffalo · con trâu (`w1_buffalo`) |
 | q1 | SC · 1 | What do animals need to live? · Con vật cần gì để sống? | `q1_duck` rubber duck · vịt cao su; `q1_water` glass of water · cốc nước (`w1_water`) ✓; `q1_stool` stool · ghế đẩu |
 | q2 | TF · 1 | People need food, water and air, too. · Con người cũng cần thức ăn, nước và không khí. | **Đúng** · `explore_humans` |
-| q3 | SC · 1 | Which animal has hair or fur, like you? · Con nào có lông hoặc có tóc, giống em? | `q3_goldfish` goldfish · cá vàng; `q3_frog` frog · con ếch; `q3_rabbit` rabbit · con thỏ (`explore_fur`) ✓ |
+| q3 | SC · 1 | Which feature do all birds have? · Loài chim nào cũng có đặc điểm gì? (E2 29/11 tối; trước "Which animal has hair or fur, like you?") | `q3_fins` fins · vây (`explore_fish`); `q3_scales` scales · vảy (`w3_lizard`); `q3_feathers` feathers · lông vũ (`w3_hen`) ✓ |
 | q4 | SC · 2 | Which animal is a mammal, like you? · Con nào là động vật có vú, giống em? | `q4_dog` dog · con chó (`explore_pets`) ✓; `q4_hen` hen · con gà mái (hai chân như em, nhưng là chim); `q4_carp` carp · cá chép |
 | q5 | TF · 2 | Human babies and kittens both drink milk. · Em bé và mèo con đều bú sữa mẹ. | **Đúng** · `q4` (mèo con) của *Gọi tên và nhóm động vật* bài 1 |
 | q6 | TF · 2 · `humans_not_animals` | People and animals are different groups. · Con người và động vật là hai nhóm khác nhau. | **Sai** · `explore_people` (tay em bé) của *Gọi tên và nhóm động vật* bài 2 |
@@ -503,7 +560,7 @@ Chữ câu hỏi là bản chốt; đáp án, dạng câu, DOK và các lựa ch
 | w2 | TF · 1 · ôn `goi-ten-va-nhom-dong-vat/chim-va-bo-sat` | A hen has a beak and two wings. · Con gà mái có mỏ và hai cánh. | **Đúng** · `w3_hen` |
 | q1 | SC · 1 | Which part helps you hold a spoon? · Bộ phận nào giúp em cầm thìa? | `q1_foot` foot · bàn chân (`q5_toe`); `q1_ear` ear · tai (`w1_ear`); `q1_hand` hand · bàn tay (`q5_hand`) ✓ |
 | q2 | TF · 1 | Your eyes and ears are on your head. · Mắt và tai nằm trên đầu em. | **Đúng** · `q1_head` (khuôn người, tô đầu) |
-| q3 | SC · 1 | Which part do you stand on? · Em đứng trên bộ phận nào? | `q3_foot` foot · bàn chân (`q5_toe`) ✓; `q3_mouth` mouth · miệng (`tray_mouth`); `q3_eye` eye · mắt (`w1_eye`) |
+| q3 | SC · 1 | You ride a bike. Which part watches the road? · Em đạp xe. Bộ phận nào nhìn đường? (E2 29/11 tối, ý 2.3; trước "Which part do you stand on?") | `q3_eye` eye · mắt (`w1_eye`) ✓; `q3_mouth` mouth · miệng (`tray_mouth`); `q3_foot` foot · bàn chân (`q5_toe`) |
 | q4 | OS · 2 | Order from head to toe. · Xếp từ đầu đến chân. | thẻ trong file: `q4_knee` knee · đầu gối (`tray_knee`), `q4_foot` foot · bàn chân (`q5_toe`), `q4_ear` ear · tai (`w1_ear`); **đúng: tai → đầu gối → bàn chân** |
 | q5 | SC · 2 | Which part bends when you brush your teeth? · Bộ phận nào gập lại khi em đánh răng? | `q5_knee` knee · đầu gối (`tray_knee`); `q5_elbow` elbow · khuỷu tay (`tray_elbow`) ✓; `q5_foot` foot · bàn chân (`q5_toe`) |
 | q6 | TF · 2 · `body_is_one_part` | Your whole body is just one part. · Cả cơ thể em chỉ là một bộ phận. | **Sai** · `explore_faster` (bóng các bạn nhỏ chơi đùa) của *Hô hấp* bài 3 |
@@ -533,10 +590,10 @@ Chữ câu hỏi là bản chốt; đáp án, dạng câu, DOK và các lựa ch
 | w2 | TF · 1 · ôn `co-the-cua-em/con-nguoi-cung-la-dong-vat` | A dog and a person are both mammals. · Chó và con người đều là động vật có vú. | **Đúng** · `explore_pets` (chó) |
 | q1 | SC · 1 | Which part do you see with? · Em nhìn bằng bộ phận nào? | `q1_ear` ear · tai (`w1_ear`); `q1_eye` eye · mắt (`w1_eye`) ✓; `q1_nose` nose · mũi (`tray_nose`) |
 | q2 | TF · 1 | You smell flowers with your nose. · Em ngửi mùi hoa bằng mũi. | **Đúng** · `w2` (hoa nhài) |
-| q3 | SC · 1 | Which part hears the school drum? · Bộ phận nào nghe thấy tiếng trống trường? | `q3_eye` eye · mắt (`w1_eye`); `q3_tongue` tongue · lưỡi (`q1_tongue`); `q3_ear` ear · tai (`w1_ear`) ✓ |
+| q3 | SC · 1 | Which one is one of your senses? · Đâu là một giác quan của em? (E2 29/11 tối, ý 4.1; trước "Which part hears the school drum?") | `q3_think` think · suy nghĩ (`q2_brain`); `q3_bend` bend · co duỗi (`tray_knee`); `q3_hear` hear · nghe (`w1_ear`) ✓ |
 | q4 | SC · 2 | Which part tells you a mango is sweet? · Bộ phận nào cho em biết xoài có vị ngọt? | `q4_tongue` tongue · lưỡi (`q1_tongue`) ✓; `q4_eye` eye · mắt (`w1_eye`); `q4_hand` hand · bàn tay (`q5_hand`) |
 | q5 | OS · 2 | Order from top to bottom on your head. · Xếp từ trên xuống dưới trên đầu em. | thẻ trong file: `q5_tongue` tongue · lưỡi (`q1_tongue`), `q5_eye` eye · mắt (`w1_eye`), `q5_nose` nose · mũi (`tray_nose`); **đúng: mắt → mũi → lưỡi** |
-| q6 | TF · 2 · `touch_only_hands` | Only your hands can feel things. · Chỉ có bàn tay mới cảm nhận được mọi thứ. | **Sai** · `q5_hand` (bàn tay xoè) |
+| q6 | TF · 2 · `touch_only_hands` | Only the skin on your hands can feel. · Chỉ có da ở bàn tay mới cảm nhận được. (E2 29/11 tối thêm "skin") | **Sai** · `q5_hand` (bàn tay xoè) |
 
 - q4 DOK 2: xoài không có trong ví dụ ô Taste; mắt là bẫy (xoài vàng trông chín nhưng vị ngọt là lưỡi nếm). Không đặt mũi làm lựa chọn (tránh chạm `taste_only_tongue` của Discoverer). q5: không đặt tai (ngang mắt), để chỉ một thứ tự đúng. q6 `explanation_correct` ví dụ "Skin all over your body can feel." · "Da khắp cơ thể em đều cảm nhận được."
 
@@ -548,7 +605,7 @@ Chữ câu hỏi là bản chốt; đáp án, dạng câu, DOK và các lựa ch
 | w2 | TF · 1 · ôn `co-the-cua-em/bo-phan-ben-ngoai-co-the` | Your elbows help you bend your arms. · Khuỷu tay giúp em co cánh tay. | **Đúng** · `tray_elbow` |
 | q1 | SC · 1 | Which one can you hear? · Em nghe thấy được thứ nào? | `q1_rainbow` rainbow · cầu vồng (`tray_rainbow`); `q1_mango` mango · quả xoài (`explore_join`); `q1_rain` rain on the roof · mưa trên mái nhà (`tray_rain_roof`) ✓ |
 | q2 | TF · 1 | You know fresh bread by its smell. · Em nhận ra bánh mì mới nướng nhờ mùi thơm. | **Đúng** · `explore_bread` |
-| q3 | SC · 1 | Which light tells you to stop? · Đèn nào báo em dừng lại? | `q3_green` green light · đèn xanh (ảnh mới); `q3_red` red light · đèn đỏ (`q3` Discoverer) ✓ |
+| q3 | SC · 1 | Which light means danger, so you stop? · Đèn nào báo nguy hiểm, em phải dừng lại? (E2 29/11 tối thêm "danger") | `q3_green` green light · đèn xanh (ảnh mới); `q3_red` red light · đèn đỏ (`q3` Discoverer) ✓ |
 | q4 | SC · 2 | Which smell means you need a grown-up? · Mùi nào báo em phải đi tìm người lớn? | `q4_burnt` burnt bread · bánh mì cháy (`tray_burnt`) ✓; `q4_bread` fresh bread · bánh mì mới nướng (`explore_bread`); `q4_jasmine` jasmine · hoa nhài (`w2`) |
 | q5 | SC · 2 | Which sound means move out of the way? · Tiếng nào báo em phải tránh đường? | `q5_rooster` rooster · gà trống (`w1`); `q5_siren` siren · còi xe cứu thương (`tray_siren`) ✓; `q5_rain` rain on the roof · mưa trên mái nhà (`tray_rain_roof`) |
 | q6 | TF · 2 · `senses_not_for_safety` | Senses are only for nice things. · Giác quan chỉ để cảm nhận những điều dễ chịu. | **Sai** · `explore_five` (năm bộ phận giác quan) |
@@ -564,7 +621,7 @@ Chữ câu hỏi là bản chốt; đáp án, dạng câu, DOK và các lựa ch
 | w3 | TF · 1 · ôn `chuoi-thuc-an/con-vat-kiem-an-the-nao` | People and animals both need food. · Con người và con vật đều cần thức ăn. | **Đúng** · `explore_fed` (bàn tay rải thóc cho gà) |
 | q1 | SC · 1 | Which one tastes sour? · Thứ nào có vị chua? | `q1_lime` lime · quả chanh (`q1` Discoverer) ✓; `q1_sugar` sugar · đường (`tray_sugar`); `q1_bread` fresh bread · bánh mì mới nướng (`explore_bread`) |
 | q2 | TF · 1 | Sugar tastes salty. · Đường có vị mặn. | **Sai** · `tray_sugar` |
-| q3 | SC · 1 | Which one feels prickly? · Thứ nào sờ vào thấy sần sùi, có gai? | `q3_pillow` pillow · cái gối (`q5_pillow`); `q3_jackfruit` jackfruit · quả mít (`explore_feel`) ✓; `q3_ice` ice cubes · đá viên (ảnh mới) |
+| q3 | SC · 1 | Which one feels prickly when you touch it? · Thứ nào sờ vào thấy sần sùi, có gai? (E2 29/11 tối thêm "touch") | `q3_pillow` pillow · cái gối (`q5_pillow`); `q3_jackfruit` jackfruit · quả mít (`explore_feel`) ✓; `q3_ice` ice cubes · đá viên (ảnh mới) |
 | q4 | SC · 2 | Which one tastes sweet, like sugar? · Thứ nào có vị ngọt, giống đường? | `q4_bitter_melon` bitter melon · mướp đắng (ảnh mới); `q4_lime` lime · quả chanh (`q1`); `q4_banana` bananas · nải chuối (`q4_banana` của *Gọi tên và nhóm động vật* bài 1) ✓ |
 | q5 | TF · 2 | Your feet can feel cold, wet grass. · Bàn chân em cảm nhận được cỏ ướt và lạnh. | **Đúng** · `explore_touch` |
 | q6 | TF · 2 · `one_sense_at_a_time` | You use one sense at a time. · Mỗi lúc em chỉ dùng được một giác quan. | **Sai** · `explore_taste` (bát phở, `alt` riêng) |
@@ -595,7 +652,7 @@ Chữ câu hỏi là bản chốt; đáp án, dạng câu, DOK và các lựa ch
 | 3 | q6 `body_parts_only_outside` "All your body parts are on the outside." | Sai | `q1` khuôn người |
 | 4 | w2 "A dog and a person are both mammals." | Đúng | `explore_pets` |
 | 4 | q2 "You smell flowers with your nose." | Đúng | `w2` hoa nhài |
-| 4 | q6 `touch_only_hands` "Only your hands can feel things." | Sai | `q5_hand` |
+| 4 | q6 `touch_only_hands` "Only the skin on your hands can feel." | Sai | `q5_hand` |
 | 5 | w2 "Your elbows help you bend your arms." | Đúng | `tray_elbow` |
 | 5 | q2 "You know fresh bread by its smell." | Đúng | `explore_bread` |
 | 5 | q6 `senses_not_for_safety` "Senses are only for nice things." | Sai | `explore_five` |
@@ -649,7 +706,25 @@ Thứ tự đúng của các câu `order_sequence` (mỗi câu đúng một th�
 - Hai câu ôn chủ đề cách xa: bài 3 w2 (#2) và bài 6 w3 (#3). Câu ôn chủ đề trước là câu mới, không chép câu cũ (*Gọi tên và nhóm động vật* đã có "A baby buffalo comes from an egg.", "People are animals, too.", "Which animal has wings?").
 - Mọi câu Khởi động DOK 1; câu SC hai lựa chọn.
 
-### Phần Chơi sáu bài (`build_tray`)
+### Phần Chơi sáu bài (giỏ, SK-071)
+
+*(SK-071 bước 2, 29/11, nháp AI; chờ tester và PM. Chế độ từng giỏ một: thứ tự trong bảng là thứ tự mở giỏ.)*
+
+| Bài | Giỏ, theo thứ tự mở (key · EN · VI · màu · ảnh giỏ) | Thẻ | Ghi chú |
+| --- | --- | --- | --- |
+| 1 | `tray_hair` · Hair or fur · Có lông hay tóc · `vang_hoe` · chó `explore_pets`; `tray_no_hair` · No hair · Không có lông (29/11 chiều rút gọn) · `cham` · cá vàng `tray_goldfish` | con người, mèo, trâu; ếch, thằn lằn (5) | nhóm `limit` thành giỏ, ba nhóm gộp; lấy lại `humans_not_animals` |
+| 2 | `tray_hold` · For holding · Để cầm nắm · `vang_hoe` · `explore_think`; `tray_bend` · For bending · Để co duỗi · `cham` · `explore_bend`; `tray_walk` · For walking · Để đi lại · `gi_dong` · `explore_move` | bàn tay, ngón tay; khuỷu tay, đầu gối; bàn chân (5) | theo luật; bỏ găng tay, đôi dép, đôi chân |
+| 3 | `tray_outside` · Outside · Bên ngoài · `vang_hoe` · mắt `w1_eye`; `tray_inside` · Inside · Bên trong · `nau_dat` · `explore_inside` | tai, mũi, bàn tay; bộ não, trái tim, dạ dày (6) | nhóm `limit` thành giỏ, ba nhóm gộp; bỏ phổi |
+| 4 | `tray_hear` · Hear · Nghe · `vang_hoe` · trống trường `explore_send`; `tray_taste` · Taste · Nếm · `nau_dat` · bát phở `explore_taste`; `tray_smell` · Smell · Ngửi · `gi_dong` · bó sả (thẻ cũ) | gà trống gáy, mưa trên mái nhà; quả chanh, đường; hoa nhài (5) | theo luật; bỏ cầu vồng, mây trắng; "Taste" mở trước "Smell" (chanh cũng có mùi) |
+| 5 | `tray_danger` · Danger · Nguy hiểm · `cham` · khói `explore_smoke`; `tray_safe` · Safe · An toàn · `vang_hoe` · xoài chín `explore_join` | đèn đỏ, mùi khét, còi xe cứu thương; bánh mì mới nướng, gà gáy, cầu vồng (6) | nhóm `limit` thành giỏ, ba nhóm gộp; bỏ hoa nhài |
+| 6 | `tray_sweet` · Sweet · Ngọt · `vang_hoe` · mía (`cay-quanh-em/rau-qua-ta-an-la-phan-nao-cua-cay` `q2`); `tray_sour` · Sour · Chua · `gi_dong` · chanh (thẻ cũ); `tray_salty` · Salty · Mặn · `cham` · cánh đồng muối (`be-mat-trai-dat/cac-chau-luc-va-dai-duong` `salty`) | xoài chín, nải chuối; xoài xanh; muối (4) | theo luật; bỏ bi thuỷ tinh, xà phòng |
+
+- **Lệch luật "mỗi nhóm `required` một giỏ" ở bài 1, 3, 5 (PM chốt qua đêm, Duy xem lại):** nhóm `limit` cũ chính là ý chính hay misconception của bài (động vật có vú; trong hay ngoài; nguy hiểm hay không), nên thành giỏ thật; ba nhóm `required` gộp thành giỏ còn lại. Bài 2, 4, 6: ba nhóm `required` thành ba giỏ, nhóm `limit` bỏ (không phải ý chính).
+- **Ngoại lệ ảnh chủ đề cơ thể người (TEMPLATE luật 9):** bài 2, 3 ảnh giỏ và thẻ cùng là bộ phận cơ thể; ảnh giỏ là cả cảnh một việc hay cả cơ thể, thẻ là từng bộ phận vẽ riêng.
+- **Khoá giữ vì chỗ khác trỏ tới:** `tray_elbow`, `tray_knee` (bài 2), `tray_lime`, `tray_sugar` (bài 4), `tray_burnt`, `tray_siren` (bài 5), `tray_green_mango` (bài 6): đều còn là thẻ. `q1_rainbow` (bài 5) vẫn là nơi giữ brief cầu vồng. `q1_duck`, `q1_stool` (bài 1) không đổi.
+- **Khoá bỏ (không chỗ nào trỏ, đã grep cả `content/`):** bài 1 `tray_carp`, `tray_dog` (ảnh thành giỏ); bài 2 `tray_glove`, `tray_sandals`, `tray_legs`; bài 3 `tray_lungs`; bài 4 `tray_rainbow`, `tray_clouds`, `tray_lemongrass` (ảnh thành giỏ `tray_smell`); bài 5 `tray_jasmine`; bài 6 `tray_marbles`, `tray_soap`, `tray_lime` (ảnh thành giỏ `tray_sour`). Bảng "Hình dùng chung" dưới còn dòng `tray_glove`, `tray_sandals`, `tray_lemongrass`, `tray_soap` (lịch sử).
+
+### Phần Chơi sáu bài (`build_tray`, lịch sử trước 29/11)
 
 Chữ `prompt`, nhãn nhóm, nhãn món, `messages.start`, `messages.has_limited` là bản chốt; `messages.balanced` người viết soạn. Mỗi món: key · nhãn EN · VI · nhóm · hình.
 

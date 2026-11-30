@@ -297,6 +297,54 @@
       "license": "CC0 1.0",
       "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
       "note": "SK-068 (designer 24/11). george_vaughan (CC0, iNaturalist), ngoài tự nhiên. Câu tả ảnh thật: \"A platypus swimming at the top of a dark river\" · \"Thú mỏ vịt bơi trên mặt sông sẫm\"."
+    },
+    "w2.w2_high": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:McCarthy_Creek_Headwaters_(21602383192).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/39/McCarthy_Creek_Headwaters_%2821602383192%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "McCarthy Creek Headwaters (21602383192)",
+      "author": "National Park Service, Alaska Region",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:McCarthy_Creek_Headwaters_(21602383192).jpg",
+      "crop": {
+        "left": 0,
+        "top": 0.15,
+        "width": 1,
+        "height": 0.6
+      },
+      "note": "Designer 29/11 chiều (SK-080 Khởi động mới): lựa chọn 3 thẻ Discoverer, crop 5:2 (đỉnh núi tuyết và thung lũng đầu nguồn) từ ảnh của song-ho-va-vong-tuan-hoan-nuoc/song-bat-dau-tu-dau learn.explore.explore_source; ghi đủ nguồn vì same_as không mang crop riêng."
+    },
+    "w2.w2_sea": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Northern_coast_Crete_rocks_waves_detail.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Northern_coast_Crete_rocks_waves_detail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Northern coast Crete rocks waves detail",
+      "author": "Jebulon",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0,
+        "top": 0.2,
+        "width": 1,
+        "height": 0.6658
+      },
+      "note": "Designer 29/11 chiều (SK-080 Khởi động mới): lựa chọn 3 thẻ Discoverer, crop 5:2 (sóng vỗ bờ đá) từ ảnh của song-ho-va-vong-tuan-hoan-nuoc/song-bat-dau-tu-dau q3.q3_waves; ghi đủ nguồn vì same_as không mang crop riêng."
+    },
+    "w2.w2_sand": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sand_Avalanche_and_Ripples_(39428290505).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Sand_Avalanche_and_Ripples_%2839428290505%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Sand Avalanche and Ripples (39428290505)",
+      "author": "Great Sand Dunes National Park and Preserve",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Sand_Avalanche_and_Ripples_(39428290505).jpg",
+      "crop": {
+        "left": 0,
+        "top": 0.275,
+        "width": 1,
+        "height": 0.3
+      },
+      "note": "Designer 29/11 chiều (SK-080 Khởi động mới): lựa chọn 3 thẻ Discoverer, crop 5:2 (vệt cát khô chảy trên sườn đồi cát) từ ảnh của nuoc-doi-dang/the-ran-long-va-khi tray.tray_sand; ghi đủ nguồn vì same_as không mang crop riêng."
     }
   }
 }

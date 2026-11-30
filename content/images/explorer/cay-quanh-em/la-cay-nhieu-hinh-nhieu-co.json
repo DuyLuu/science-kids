@@ -109,7 +109,7 @@
       "same_as": "reward.almond_card",
       "lesson": "sinh-vat-song-o-dau/dang-song-da-chet-chua-tung-song"
     },
-    "tray.tray_flame": {
+    "tray.tray_tiny": {
       "same_as": "learn.explore.explore_flame_leaf"
     },
     "tray.tray_mimosa": {
@@ -132,7 +132,7 @@
       "same_as": "tray.tray_lotus",
       "lesson": "thoi-tiet-va-cac-mua/mua-xuan-va-mua-he"
     },
-    "tray.tray_banana_leaf": {
+    "tray.tray_long": {
       "same_as": "learn.explore.explore_banana_leaf"
     },
     "tray.tray_mango": {
@@ -317,6 +317,38 @@
     },
     "reward.coconut_card": {
       "same_as": "learn.explore.explore_coconut_leaf"
+    },
+    "tray.tray_round": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Shinobazu_pond_@_Ueno_Park_(14089044089).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/92/Shinobazu_pond_%40_Ueno_Park_%2814089044089%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Shinobazu pond @ Ueno Park (14089044089)",
+      "author": "Guilhem Vellut from Annecy, France",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.471,
+        "top": 0.027,
+        "width": 0.529,
+        "height": 0.706
+      },
+      "note": "designer 29/11 tối (E1c): ảnh mới, một lá sen tròn nổi trên mặt ao (hồ sen Shinobazu), cắt vuông quanh lá"
+    },
+    "tray.tray_corn": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Green_leaves_corn_field.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/98/Green_leaves_corn_field.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Green corn plants with long leaves",
+      "author": "Rosendahl",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Green_leaves_corn_field.jpg",
+      "crop": {
+        "left": 0,
+        "top": 0.1,
+        "width": 1,
+        "height": 0.75
+      },
+      "note": "designer 29/11 tối (E1c): ảnh mới, cây ngô lá dài hẹp, cắt vuông"
     }
   }
 }

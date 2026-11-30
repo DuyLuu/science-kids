@@ -8,6 +8,7 @@ est_minutes: 6
 sensitive: false
 archived: false
 ai_draft: true
+thinking_tool: feedback_loop
 ---
 
 ## Tiêu đề
@@ -241,120 +242,78 @@ term_keys: change, warm
 
 ## Chơi
 
-> Bé chọn ba món hợp với các mùa; kệ có đồ mùa đông lạnh (áo khoác, khăn len), mùa hè (nón lá, áo cộc tay), mùa mưa (áo mưa, ủng cao su). Đạt khi khay có đủ ba món đúng (SK-072, `fill_no_limit`: không cần mỗi mùa một món; áo khoác, khăn len, nón lá vẫn đạt). Đồ không liên quan thời tiết không vào khay: nó trượt về kệ và app đọc `has_limited`.
-> SK-072 (25/11): bỏ "đủ nhóm" làm Chơi **mất một phần ý của bài ôn** (chọn đồ cho cả ba mùa; ý chính một "thời tiết thay đổi theo mùa"). Ý chính ba ("We dress to suit each season") vẫn còn: món nào trên khay cũng là đồ của một mùa, khác hai bẫy. `prompt` cũ "Pick clothes for three seasons" · "Chọn đồ cho ba mùa" và `balanced` cũ "Great! You are ready for every season." · "Tuyệt! Mùa nào em cũng sẵn sàng." sai khi khay thiếu một mùa; đổi cả hai. Đã báo trong ticket SK-072.
-> Món bẫy là cái gối (mềm như khăn len) và quả bóng (đồ chơi ngoài trời), như bài 1. Kệ tám món, toàn ảnh dùng lại.
-> Lời nhắn `has_limited` đúng với cả hai món bẫy (`_topic.md` mục Phần Chơi).
+> SK-080 đợt 1 (content-editor 29/11 chiều, nháp AI): ráp hình `arrange_board` `cycle` "Vòng bốn mùa", đúng layout ghi chờ ở SK-071 bước 2. Bốn ô theo chiều mũi tên: Mùa xuân (ô mốc, đặt sẵn như câu q4 bài 3) → Mùa hè → Mùa thu → Mùa đông → về Mùa xuân. Ba thẻ bé đặt. App tự vẽ bốn mũi tên, Explorer không nhãn mũi tên.
+> Bài cuối chủ đề (bậc 4) theo bảng bậc nên có bốn tới năm thẻ; vòng bốn mùa chỉ có bốn ô, một ô phải là ô mốc (quyết định 7), nên còn ba thẻ. Thẻ lấy từ bài 1, 2, 3 (ráp hình lớn từ nhiều bài). Không thêm vòng mùa mưa, mùa khô (SK-080 chưa có hai vòng trên một bảng). PM xem bậc.
+> Chế độ từng ô một: ô Mùa hè sáng trước (ngay sau ô mốc). `feedback` mỗi thẻ tả thời tiết của mùa đó (bé nối nóng → mát → lạnh), không nói ô nào.
+> Trò chơi dùng ngay ý chính một (thời tiết đổi theo mùa) và hai (năm nào các mùa cũng quay lại), sửa `same_weather_all_year`. Ý chính ba (mặc theo mùa) có thẻ áo khoác ở ô Mùa đông.
+> Bỏ khay cũ (SK-078): mọi món là "Dùng lại hình" bài 1 hay chủ đề số một; grep 29/11 không bài nào trỏ khoá khay bài này. Ý "mùa mưa, mùa khô" còn ở ô Học "Rainy and dry" và câu q6.
+> Câu q5 ("Peach trees bloom again. Which season is back?") dùng ảnh hoa đào: ô mốc Mùa xuân của bảng cũng là hoa đào, nên bé đã thấy hoa đào gắn với mùa xuân ngay trước Quiz (bài 2 cũng đã dạy). Tester xem câu q5 còn là suy luận không.
 
-### tray
-id: 69f4ddf3-8336-49d0-aab1-a4ae2178be08
-type: build_tray
+### arrange
+id: c4508626-abf1-4d67-a72e-29e3a548908b
+type: arrange_board
 version: 1
-prompt.en: Pick three things for the seasons
-prompt.vi: Chọn ba món hợp với các mùa
-capacity: 3
-success_when: fill_no_limit
-messages.start.en: Pick three things for the seasons.
-messages.start.vi: Em chọn ba món hợp với các mùa nhé.
-messages.balanced.en: Great! We dress to suit each season.
-messages.balanced.vi: Tuyệt! Mỗi mùa mình mặc cho hợp.
-messages.has_limited.en: That one does not help with weather.
-messages.has_limited.vi: Món này không giúp gì khi nắng, mưa hay lạnh.
-> SK-072 (25/11): `success_when` đổi sang `fill_no_limit`; bỏ `messages.full` và ba `messages.missing.*`. Đổi `prompt`, `start` (cũ "Find one thing for each season." · "Em tìm cho mỗi mùa một món nhé.") và `balanced` (ghi chú ở mục Chơi). `balanced` mới đúng chữ ý chính ba, đúng với mọi bộ ba đạt. Sinh lại sáu clip (`prompt`, `start`, `balanced`, EN và VI).
+layout: cycle
+prompt.en: How do the seasons go round?
+prompt.vi: Các mùa nối nhau thành vòng thế nào?
+fixed: arrange_s1
+messages.start.en: Spring is here. Tap the next season.
+messages.start.vi: Mùa xuân đây rồi. Em chạm vào mùa tiếp theo nhé.
+messages.done.en: Then spring comes back again!
+messages.done.vi: Rồi mùa xuân lại quay về!
 
-#### group tray_north_winter
-label.en: Cold winter
-label.vi: Mùa đông lạnh
-color: nau_dat
-role: required
+#### slot arrange_s1
+answer: arrange_spring
 
-#### group tray_summer
+#### slot arrange_s2
+answer: arrange_summer
+
+#### slot arrange_s3
+answer: arrange_autumn
+
+#### slot arrange_s4
+answer: arrange_winter
+
+#### card arrange_spring
+label.en: Spring
+label.vi: Mùa xuân
+image.brief: Dùng lại hình `explore_spring` ở bài `thoi-tiet-va-cac-mua/mua-xuan-va-mua-he`. Từ khoá tìm ảnh (EN): Prunus persica blossom
+image.alt.en: Pink blossoms on a branch
+image.alt.vi: Cành hoa màu hồng
+
+#### card arrange_summer
 label.en: Summer
 label.vi: Mùa hè
-color: vang_hoe
-role: required
+image.brief: Dùng lại hình `explore_summer` ở bài `thoi-tiet-va-cac-mua/mua-xuan-va-mua-he`. Từ khoá tìm ảnh (EN): Delonix regia
+image.alt.en: Red flowers on a big tree
+image.alt.vi: Hoa đỏ trên cây to
+feedback.en: Red flowers and long, hot days. When do they come?
+feedback.vi: Hoa đỏ, ngày dài và nóng. Lúc nào thì đến nhỉ?
 
-#### group tray_south_rain
-label.en: Rainy season
-label.vi: Mùa mưa
-color: cham
-role: required
+#### card arrange_autumn
+label.en: Autumn
+label.vi: Mùa thu
+image.brief: Dùng lại hình `q4_yellow` ở bài `thoi-tiet-va-cac-mua/mua-thu-va-mua-dong`. Từ khoá tìm ảnh (EN): autumn leaf on branch
+image.alt.en: A yellow leaf on a branch
+image.alt.vi: Chiếc lá vàng trên cành
+feedback.en: A yellow leaf. Do the hot days come first?
+feedback.vi: Một chiếc lá vàng. Ngày nóng có đến trước không nhỉ?
 
-#### group tray_other
-label.en: Not for sun, rain or cold
-label.vi: Không dùng khi nắng, mưa hay lạnh
-color: do_son
-role: limit
-> Nhãn `limit` dạng "Not for …" như bài 1 (đồ không liên quan thời tiết, không có cách nói khẳng định ngắn; `_topic.md` mục Phần Chơi).
-> SK-075 (27/11, G5): nhãn hai nhóm mùa thôi ghi miền. Cũ: "Winter in the north" · "Mùa đông miền Bắc", "Rainy season in the south" · "Mùa mưa miền Nam". Mới: "Cold winter" · "Mùa đông lạnh", "Rainy season" · "Mùa mưa". Key nhóm giữ (`tray_north_winter`, `tray_south_rain`). Chỉ sửa chữ, không đổi cấu trúc khay (SK-071 bước 2 sẽ thay khay).
-
-#### item tray_coat
-label.en: Coat
-label.vi: Áo khoác
-group: tray_north_winter
+#### card arrange_winter
+label.en: Winter
+label.vi: Mùa đông
 image.brief: Dùng lại hình `explore_cold` ở bài `thoi-tiet-va-cac-mua/thoi-tiet-hom-nay`. Từ khoá tìm ảnh (EN): winter coat hanger
 image.alt.en: A warm coat on a hanger
 image.alt.vi: Chiếc áo khoác ấm trên móc
-
-#### item tray_ball
-label.en: Ball
-label.vi: Quả bóng
-group: tray_other
-image.brief: Dùng lại hình `tray_ball` ở bài `thoi-tiet-va-cac-mua/thoi-tiet-hom-nay`. Từ khoá tìm ảnh (EN): colourful rubber bouncy balls
-image.alt.en: Colourful rubber balls
-image.alt.vi: Những quả bóng cao su nhiều màu
-
-#### item tray_raincoat
-label.en: Raincoat
-label.vi: Áo mưa
-group: tray_south_rain
-image.brief: Dùng lại hình `tray_raincoat` ở bài `thoi-tiet-va-cac-mua/thoi-tiet-hom-nay`. Từ khoá tìm ảnh (EN): yellow raincoat with hood
-image.alt.en: A yellow raincoat with a hood
-image.alt.vi: Chiếc áo mưa vàng có mũ
-
-#### item tray_hat
-label.en: Conical hat
-label.vi: Nón lá
-group: tray_summer
-image.brief: Dùng lại hình `w1_hat` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): Vietnamese conical hat non la
-image.alt.en: A conical hat
-image.alt.vi: Chiếc nón lá
-
-#### item tray_scarf
-label.en: Scarf
-label.vi: Khăn len
-group: tray_north_winter
-image.brief: Dùng lại hình `tray_scarf` ở bài `thoi-tiet-va-cac-mua/thoi-tiet-hom-nay`. Từ khoá tìm ảnh (EN): knitted wool scarf
-image.alt.en: A knitted scarf
-image.alt.vi: Chiếc khăn len
-
-#### item tray_pillow
-label.en: Pillow
-label.vi: Cái gối
-group: tray_other
-image.brief: Dùng lại hình `tray_pillow` ở bài `thoi-tiet-va-cac-mua/thoi-tiet-hom-nay`. Từ khoá tìm ảnh (EN): plain white pillow
-image.alt.en: A soft pillow
-image.alt.vi: Chiếc gối mềm
-
-#### item tray_tshirt
-label.en: T-shirt
-label.vi: Áo cộc tay
-group: tray_summer
-image.brief: Dùng lại hình `tray_tshirt` ở bài `thoi-tiet-va-cac-mua/thoi-tiet-hom-nay`. Từ khoá tìm ảnh (EN): plain t-shirt
-image.alt.en: A short-sleeved T-shirt
-image.alt.vi: Chiếc áo cộc tay
-
-#### item tray_boots
-label.en: Rubber boots
-label.vi: Ủng cao su
-group: tray_south_rain
-image.brief: Dùng lại hình `tray_boots` ở bài `thoi-tiet-va-cac-mua/thoi-tiet-hom-nay`. Từ khoá tìm ảnh (EN): rubber boots pair
-image.alt.en: A pair of rubber boots
-image.alt.vi: Đôi ủng cao su
+feedback.en: A thick coat for cold days. What comes before the cold?
+feedback.vi: Áo dày cho ngày lạnh. Trước ngày lạnh là mùa nào nhỉ?
+> Explorer không đọc chữ: thẻ chỉ có ảnh (dấu hiệu mùa bé học ở bài 2, 3: hoa đào, hoa phượng, lá vàng, áo khoác), `label` là tên mùa app đọc sau khi chạm. `prompt` sáu từ, `start` hai câu ba và bốn từ, `done` năm từ. Chữ mới **cần clip** EN và VI: `prompt`, `start`, `done`, bốn `label` (nếu khoá mới không dùng lại clip cũ), ba `feedback`.
+> E2 (content-editor 29/11 tối; tester E1e SK-071 mục 7): ba `feedback` cũ ("Summer days are hot and long." …) chỉ nhắc lại tên mùa của thẻ. Câu mới theo luật `feedback` của bảng ráp (tả điều nhìn thấy, không nói ô nào): câu đầu chỉ dấu hiệu trên ảnh (hoa đỏ, lá vàng, áo dày), câu sau là câu hỏi về thứ tự (cái gì đến trước), để bé tự nghĩ chỗ của thẻ trên vòng; không nói tên mùa, không nói "ô thứ hai", không nói thẻ nào đúng. Mỗi câu EN tối đa sáu từ. Cần clip EN và VI cho ba `feedback`.
+> Khoa học (kiến thức phổ thông, content-editor E2 bỏ cờ): ở nơi có bốn mùa, lá vàng là dấu hiệu mùa thu; hoa phượng nở mùa hè (bài 2, ô "Summer"); hoa đào nở mùa xuân (bài 2, ô "Spring"); áo khoác dày cho mùa đông lạnh.
 
 ## Quiz
 
-> Sáu câu, dễ tới khó. DOK từ q1 tới q6: 1, 1, 1, 2, 2, 2. Ba format: `single_choice` (q1, q3, q5; ba lựa chọn), `true_false` (q2 Đúng, q6 Sai), `order_sequence` (q4, ba thẻ, một thứ tự đúng). Chữ câu hỏi, đáp án, lựa chọn chốt ở `_topic.md` mục Khung Quiz.
+> Sáu câu, dễ tới khó. DOK từ q1 tới q6: 1, 1, 1, 2, 2, 2. Ba format: `single_choice` (q1, q5; ba lựa chọn), `true_false` (q2 Đúng, q3 Đúng, q6 Sai), `order_sequence` (q4, ba thẻ, một thứ tự đúng). Chữ câu hỏi, đáp án, lựa chọn chốt ở `_topic.md` mục Khung Quiz. *(q3 đổi SC → TF 29/11 tối, SK-081; mục Khung Quiz ở `_topic.md` chưa sửa theo, xem dòng `>` câu q3.)*
 > Hình câu `single_choice` và `order_sequence` là hàng rào tre trung tính. Câu nào cũng tự đủ nghĩa khi chỉ nghe.
 
 ### q1
@@ -362,42 +321,42 @@ id: 4a2368dd-91de-44fc-bbfe-de859ea15e7c
 format: single_choice
 version: 1
 dok: 1
-prompt.en: Which one do you wear on hot days?
-prompt.vi: Ngày nóng, em mặc gì?
+prompt.en: Which one do you wear on cold days?
+prompt.vi: Ngày lạnh, em mặc gì?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
 image.alt.en: A bamboo fence in a garden
 image.alt.vi: Hàng rào tre trước khu vườn
-hint.en: Think of playing outside in the sun.
-hint.vi: Em nghĩ tới lúc chơi ngoài nắng nhé.
-explanation_correct.en: Yes! A T-shirt is thin and cool.
-explanation_correct.vi: Đúng rồi! Áo cộc tay mỏng và mát.
-explanation_wrong.en: The answer is the T-shirt. It is thin.
-explanation_wrong.vi: Đáp án là áo cộc tay. Áo cộc tay mỏng, mặc mát.
-> DOK 1: nhớ lại ô Clothes (câu chính) và kệ Chơi. Ba đồ mặc khác hẳn dáng (áo ngắn tay, áo khoác dày, khăn dài), cả ba bé đã gặp từ bài 1.
-> Gợi ý là một cảnh quen, không trỏ vào câu chính ô Clothes (câu đó là phán quyết).
+hint.en: Think of a cold, windy day.
+hint.vi: Em nghĩ tới một ngày gió lạnh nhé.
+explanation_correct.en: Yes! A warm coat keeps you warm.
+explanation_correct.vi: Đúng rồi! Áo khoác ấm giữ ấm cho em.
+explanation_wrong.en: The answer is the warm coat.
+explanation_wrong.vi: Đáp án là áo khoác ấm.
+> E2 (content-editor 29/11 tối, nháp AI; SK-082 danh sách E2 #5 bài 6 · q1): đổi "hot days" → "cold days" để nhãn đáp án là "warm coat" (từ core `warm`). Giữ ý ba (mặc theo mùa), ô q1, `single_choice`, DOK 1, ba lựa chọn. Khăn len (cũng giữ ấm, sẽ thành hai đáp án) đổi sang nón lá (che nắng). Áo khoác là thẻ "Winter" của bảng ráp, nên đáp án là ảnh bé vừa gặp; áo cộc tay, nón lá bé gặp từ bài 1. Đổi chữ: `prompt`, `hint`, hai `explanation`, nhãn `q1_coat` ("coat" → "warm coat"), `feedback` áo cộc tay; lựa chọn mới `q1_hat` thay `q1_scarf` (dùng lại ảnh, không chỗ nào trỏ khoá này).
+> Ghi chú câu cũ: DOK 1: nhớ lại ô Clothes (câu chính; từ 29/11 Chơi là vòng bốn mùa, không còn kệ đồ mặc, chỉ còn thẻ áo khoác). Ba đồ mặc khác hẳn dáng, cả ba bé đã gặp từ bài 1.
 
 #### option q1_coat
-correct: false
-feedback.en: A warm coat is for cold days.
-feedback.vi: Áo khoác ấm dùng cho ngày lạnh.
-label.en: coat
-label.vi: áo khoác
+correct: true
+label.en: warm coat
+label.vi: áo khoác ấm
 image.brief: Dùng lại hình `explore_cold` ở bài `thoi-tiet-va-cac-mua/thoi-tiet-hom-nay`. Từ khoá tìm ảnh (EN): winter coat hanger
 image.alt.en: A warm coat on a hanger
 image.alt.vi: Chiếc áo khoác ấm trên móc
 
-#### option q1_scarf
+#### option q1_hat
 correct: false
-feedback.en: A scarf keeps your neck warm.
-feedback.vi: Khăn len giữ ấm cổ em.
-label.en: scarf
-label.vi: khăn len
-image.brief: Dùng lại hình `tray_scarf` ở bài `thoi-tiet-va-cac-mua/thoi-tiet-hom-nay`. Từ khoá tìm ảnh (EN): knitted wool scarf
-image.alt.en: A knitted scarf
-image.alt.vi: Chiếc khăn len
+feedback.en: A conical hat shades you from the sun.
+feedback.vi: Nón lá che nắng cho em.
+label.en: conical hat
+label.vi: nón lá
+image.brief: Dùng lại hình `w1_hat` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): Vietnamese conical hat non la
+image.alt.en: A conical hat
+image.alt.vi: Chiếc nón lá
 
 #### option q1_tshirt
-correct: true
+correct: false
+feedback.en: A T-shirt is for hot days.
+feedback.vi: Áo cộc tay để mặc ngày nóng.
 label.en: T-shirt
 label.vi: áo cộc tay
 image.brief: Dùng lại hình `tray_tshirt` ở bài `thoi-tiet-va-cac-mua/thoi-tiet-hom-nay`. Từ khoá tìm ảnh (EN): plain t-shirt
@@ -427,52 +386,25 @@ feedback_false.vi: Năm nào những bông hoa hồng này cũng lại nở.
 
 ### q3
 id: 5547e716-c769-4fe1-9dad-c0972d0ca8e9
-format: single_choice
+format: true_false
 version: 1
 dok: 1
-prompt.en: Which picture shows autumn?
-prompt.vi: Hình nào là mùa thu?
-image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
-image.alt.en: A bamboo fence in a garden
-image.alt.vi: Hàng rào tre trước khu vườn
+prompt.en: Some leaves turn yellow in autumn.
+prompt.vi: Mùa thu, có cây lá chuyển vàng.
+image.brief: Dùng lại hình `q4_yellow` ở bài `thoi-tiet-va-cac-mua/mua-thu-va-mua-dong`. Từ khoá tìm ảnh (EN): autumn leaf on branch
+image.alt.en: A yellow leaf on a branch
+image.alt.vi: Chiếc lá vàng trên cành
+answer: true
 hint.en: Think of cool days with blue skies.
 hint.vi: Em nghĩ tới những ngày mát, trời xanh trong nhé.
 explanation_correct.en: Yes! Yellow leaves are a sign of autumn.
 explanation_correct.vi: Đúng rồi! Lá vàng là một dấu hiệu của mùa thu.
-explanation_wrong.en: The answer is the yellow leaf. Some leaves turn yellow in autumn.
-explanation_wrong.vi: Đáp án là chiếc lá vàng. Mùa thu, có cây lá chuyển vàng.
-> DOK 1: nhớ lại bài 3 (ô Autumn: câu chính, `fact` lá vàng; câu q2) và ví dụ hai ô North hôm nay (không còn được đọc từ SK-070 lô 2). Ba hình của ba mùa, khác hẳn màu (vàng, hồng, đỏ); cả ba là ảnh quen.
-> Gợi ý nhắc câu chính ô Autumn bài 3 (trời mát, xanh trong), không nhắc lá; ảnh lá vàng không có trời xanh, nên gợi ý không chỉ thẳng một thẻ.
-> `alt` lá vàng không có chữ "autumn".
-
-#### option q3_peach
-correct: false
-feedback.en: Peach trees bloom in spring, at Tet.
-feedback.vi: Hoa đào nở vào mùa xuân, dịp Tết.
-label.en: peach blossom
-label.vi: hoa đào
-image.brief: Dùng lại hình `explore_spring` ở bài `thoi-tiet-va-cac-mua/mua-xuan-va-mua-he`. Từ khoá tìm ảnh (EN): Prunus persica blossom
-image.alt.en: Pink blossoms on a branch
-image.alt.vi: Cành hoa màu hồng
-
-#### option q3_yellow
-correct: true
-label.en: yellow leaf
-label.vi: lá vàng
-image.brief: Dùng lại hình `q4_yellow` ở bài `thoi-tiet-va-cac-mua/mua-thu-va-mua-dong`. Từ khoá tìm ảnh (EN): autumn leaf on branch
-image.alt.en: A yellow leaf on a branch
-image.alt.vi: Chiếc lá vàng trên cành
-> Ảnh lá vàng mới của chủ đề (gốc ở bài 3 `q4_yellow`, không tuyết); không dùng `q4_yellow` của *Sinh vật sống ở đâu?* (phiên chính 18/11). `alt` không có chữ "autumn" của câu hỏi.
-
-#### option q3_flame
-correct: false
-feedback.en: Flame trees bloom red in summer.
-feedback.vi: Hoa phượng nở đỏ vào mùa hè.
-label.en: flame tree
-label.vi: hoa phượng
-image.brief: Dùng lại hình `explore_summer` ở bài `thoi-tiet-va-cac-mua/mua-xuan-va-mua-he`. Từ khoá tìm ảnh (EN): Delonix regia
-image.alt.en: Red flowers on a big tree
-image.alt.vi: Hoa đỏ trên cây to
+explanation_wrong.en: This is true. Yellow leaves mean autumn.
+explanation_wrong.vi: Câu này đúng. Lá vàng là dấu hiệu mùa thu.
+feedback_false.en: In autumn, some leaves turn yellow, then fall.
+feedback_false.vi: Mùa thu, có lá chuyển vàng rồi rụng.
+> SK-081 (29/11 tối, nháp AI): đổi `single_choice` (hoa đào, lá vàng, hoa phượng) → `true_false`, cùng ý, cùng vai (Hiểu, DOK 1), để dãy sáu format khác bài 5 (trước cả hai bài là SC · TF · SC · OS · SC · TF). Câu khẳng định, đáp án Đúng. Không dùng câu "hoa đào nở mùa thu" (Sai) vì sẽ lộ đáp án câu q5 (hoa đào, mùa xuân). Hình lá vàng (trước là lựa chọn đáp án; số chỗ dùng ảnh trong bài không đổi). Bỏ hai lựa chọn hoa đào, hoa phượng (ảnh "Dùng lại hình", không bài nào trỏ khoá của câu này). Chữ mới **cần clip**: `prompt`, `explanation_wrong`, `feedback_false` (EN, VI).
+> DOK 1: nhớ lại bài 3 (ô Autumn: câu chính, `fact` lá vàng; câu q2). [CẦN KIỂM] Lá vàng là dấu hiệu mùa thu ở nơi có bốn mùa (bài 3).
 
 ### q4
 id: d77c5ccd-cf7a-4158-adb0-81150b29770a
@@ -572,21 +504,22 @@ format: true_false
 version: 1
 dok: 2
 misconception: same_weather_all_year
-prompt.en: The weather is the same all year.
-prompt.vi: Cả năm thời tiết đều như nhau.
+prompt.en: The weather changes from season to season.
+prompt.vi: Thời tiết thay đổi từ mùa này sang mùa khác.
 image.brief: Dùng lại hình `explore_seasons` ở bài `thoi-tiet-va-cac-mua/mua-xuan-va-mua-he`.
 image.alt.en: Four pictures from one year
 image.alt.vi: Bốn hình trong một năm
-answer: false
+answer: true
 hint.en: Look at the four pictures closely.
 hint.vi: Em nhìn thật kỹ bốn hình nhé.
 explanation_correct.en: The weather changes with the seasons.
 explanation_correct.vi: Thời tiết thay đổi theo mùa.
-explanation_wrong.en: This is false. Winter is cold, summer is hot.
-explanation_wrong.vi: Câu này sai. Mùa đông lạnh, mùa hè nóng.
-feedback_true.en: Each picture shows a different season.
-feedback_true.vi: Mỗi hình là một mùa khác nhau.
-> Câu misconception (`same_weather_all_year`), bằng hình, DOK 2: bé còn nghĩ "cả năm như nhau" sẽ chạm Đúng. Bé áp ý chính một vào bốn dấu hiệu đã học. Câu chỉ kiểm một việc.
+explanation_wrong.en: This is true. Winter is cold, summer is hot.
+explanation_wrong.vi: Câu này đúng. Mùa đông lạnh, mùa hè nóng.
+feedback_false.en: Each picture shows a different season.
+feedback_false.vi: Mỗi hình là một mùa khác nhau.
+> E2 (content-editor 29/11 tối, nháp AI; SK-082 danh sách E2 #5 bài 6 · q6): đưa từ core `change` vào câu. Câu cũ "The weather is the same all year." (Sai) viết lại thành câu khẳng định ý đúng, đáp án Đúng; không viết "never changes" (câu phủ định với đáp án Sai là phủ định kép với bé). Giữ key `same_weather_all_year`, ô q6, `true_false`, DOK 2, hình, gợi ý. Bé còn nghĩ "cả năm như nhau" sẽ chạm Sai. Bài nay có q2 Đúng, q3 Đúng, q6 Đúng (không câu TF nào Sai): PM xem; nếu cần cân, đổi q3 sang câu Sai ở lượt sau. `explanation_correct` giữ đúng câu `correction` ở `_topic.md` (không thêm "Yes!", vì câu đứng một mình trên thẻ "Ý sai → Ý đúng", dòng `>` dưới). Đổi chữ: `prompt`, `answer`, `explanation_wrong`, `feedback_false` (thay `feedback_true`).
+> Ghi chú câu cũ: câu misconception (`same_weather_all_year`), bằng hình, DOK 2: bé áp ý chính một vào bốn dấu hiệu đã học. Câu chỉ kiểm một việc.
 > Hình ghép bốn mùa (đúng vật được nói tới: một năm). Gợi ý trỏ tới bằng chứng nhìn thấy; phản hồi tả hình, không lặp gợi ý.
 > `explanation_correct` là đúng câu `correction` ở `_topic.md`, đứng một mình cho thẻ "Ý sai → Ý đúng".
 > Câu hỏi nói "the weather" chung, hình là bốn mùa; nơi có mùa mưa, mùa khô cũng làm câu này sai, đã dạy ở ô "Rainy and dry" (trước SK-075 là ô "South").
@@ -674,13 +607,14 @@ image.alt.vi: Chiếc đèn ông sao bằng giấy đỏ
   - bài 4 `mua-mua-va-mua-kho`: `explore_rainy_season`, `explore_dry_season` (hình ghép ô South).
 - **Ảnh dùng lại từ chủ đề khác:** *Gọi tên và nhóm động vật* bài một `w1` (hàng rào tre: hình câu w1, q1, q3, q4, q5), `w1_hat` (nón lá, kệ Chơi; designer kiểm có trông như đồ chơi không, `_topic.md` Đề xuất designer ý 2), bài tám `q3` (bãi biển, w1); *Khủng long* `trai-dat-rat-lau-ve-truoc` `w1_buffalo` (w3). Quả bóng kệ Chơi từ 18/11 dùng `tray_ball` bài 1, không dùng `q1_ball` của *Sinh vật sống ở đâu?* nữa (ảnh có chữ nhãn hiệu). Lá vàng q3 dùng ảnh mới của chủ đề, gốc ở bài 3 `q4_yellow` (18/11).
 - **Khung cần kiểm:** q4 ba áo cắt vuông cùng cỡ, cùng kiểu nền, thấy rõ độ dày khác nhau (áo khoác phồng, áo tay dài mỏng vừa, áo cộc tay); q5 ba ảnh cảnh (lộc non chụp gần, hàng cây trời thu, phố mùa đông trong sương mù) phải khác hẳn bằng mắt; q3 ba ảnh khác màu rõ.
-- **Màu:** Học: Four seasons (key `explore_north`) `nau_dat`, Rainy and dry (key `explore_south`) `cham`, Clothes `vang_hoe`, Again and again `gi_dong`. Chơi: Mùa đông lạnh `nau_dat`, Mùa hè `vang_hoe`, Mùa mưa `cham`, Không dùng khi nắng, mưa hay lạnh `do_son`.
+- **Màu:** Học: Four seasons (key `explore_north`) `nau_dat`, Rainy and dry (key `explore_south`) `cham`, Clothes `vang_hoe`, Again and again `gi_dong`. Chơi: bảng `arrange_board` không dùng màu nhóm.
+- **Chơi `arrange_board` (SK-080, 29/11):** bốn thẻ ảnh chụp crop vuông 1:1 (khung `arrange_card`), chủ thể giữa khung: hoa đào (`explore_spring` bài 2, ô mốc), hoa phượng (`explore_summer` bài 2), lá vàng (`q4_yellow` bài 3), áo khoác ấm (`explore_cold` bài 1). Không ảnh mới, không nền. Ảnh hoa đào là cành gần, hoa phượng là cây to: designer xem ở cỡ thẻ vuông có rõ không.
 
 ## Ghi chú cho dev
 
-- **Block và format:** Học `explore_groups` bốn nhóm + `word_list` (change, warm). Chơi `build_tray` ba chỗ, ba nhóm `required`, một nhóm `limit`, tám món. Khởi động `single_choice` (w1, hai lựa chọn), `true_false` (w2 Sai, w3 Sai). Quiz `single_choice` (q1, q3, q5; ba lựa chọn), `true_false` (q2 Đúng, q6 Sai), `order_sequence` (q4, ba thẻ). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`same_weather_all_year`). Không có `labels` ở câu `true_false`.
+- **Block và format:** Học `explore_groups` bốn nhóm + `word_list` (change, warm). Chơi (SK-080, 29/11) `arrange_board` (`arrange`), `layout: cycle`, bốn ô, `fixed: arrange_s1` (Mùa xuân), ba thẻ bé đặt, không nhãn mũi tên; Explorer `one_slot_at_a_time`; `thinking_tool: feedback_loop` ở frontmatter. Khởi động `single_choice` (w1, hai lựa chọn), `true_false` (w2 Sai, w3 Sai). Quiz `single_choice` (q1, q3, q5; ba lựa chọn), `true_false` (q2 Đúng, q6 Sai), `order_sequence` (q4, ba thẻ). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`same_weather_all_year`). Không có `labels` ở câu `true_false`.
 - **Thứ tự đúng q4:** `q4_coat`, `q4_long_sleeve`, `q4_tshirt`. Thẻ trong file không theo thứ tự đúng.
-- **Màn Chơi, ví dụ để kiểm (SK-072, `fill_no_limit`):** Áo khoác, Nón lá, Áo mưa → `balanced`; Áo khoác, Khăn len, Áo cộc tay → `balanced`; Nón lá, Ủng cao su (hai món) → `start`; đưa Quả bóng hay Cái gối vào → món bị từ chối, trượt về kệ, app đọc `has_limited`, khay không đổi.
+- **Màn Chơi, ví dụ để kiểm (SK-080, từng ô một):** ô Mùa xuân hiện sẵn có ghim, ô Mùa hè sáng; chạm Mùa đông → nảy về, đọc "Winter days are cold and short."; chạm Mùa thu → nảy về (lần hai) → thẻ Mùa hè sáng; chạm Mùa hè → vào ô, ô Mùa thu sáng; chạm Mùa thu, rồi Mùa đông → đọc `done`, mũi tên sang Quiz.
 - **Khởi động trỏ bài khác:** w1 → `thoi-tiet-va-cac-mua/muoi-hai-thang`, w2 → `thoi-tiet-va-cac-mua/mua-xuan-va-mua-he` (hai bài này phải có id trước khi chạy `ids` bài 6), w3 → `goi-ten-va-nhom-dong-vat/con-vat-an-gi` (đã có id).
 - **Hình dùng lại bài 1 tới 4:** brief trỏ sang bài gốc chỉ hợp lệ khi bài gốc đặt đúng key ở bảng Hình dùng chung (`explore_cold`, `tray_scarf`, `tray_raincoat`, `tray_boots`, `tray_pillow`, `tray_tshirt`, `explore_seasons`, `explore_spring`, `explore_summer`, `explore_buds`, `tray_banh_chung`, `explore_autumn`, `explore_winter`, `explore_rainy_season`, `explore_dry_season`). `tray_pillow` dùng đúng từ khoá và `alt` của bài 1 (bảng `alt` ở `_topic.md` đã có dòng này, 17/11).
 - **Hình gốc ở bài này:** `explore_south`, `explore_clothes` (hình ghép, mục `composed`), `q4_long_sleeve`, `star_lantern_card` (từ 18/11 là `[hình vẽ]`, mục `own`, `method: "drawn"`, như `explore_months` bài 5; bỏ mục ảnh đèn ông sao đã chọn trong file chọn ảnh).

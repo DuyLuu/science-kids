@@ -8,6 +8,7 @@ est_minutes: 6
 sensitive: false
 archived: false
 ai_draft: true
+thinking_tool: cluster
 ---
 
 ## Tiêu đề
@@ -214,7 +215,7 @@ examples.2.vi: bàn chân thấy nền gạch mát
 examples.3.en: cheeks feel the wind
 examples.3.vi: má em thấy gió thổi
 > Hình gốc của cả chủ đề (bảng Hình dùng chung ở `_topic.md`): bài 6 dùng lại ở câu q5 và thẻ `skin_card`. Không "nóng" trong ví dụ sờ.
-> Ô dùng `do_son` vì năm ô cần năm màu (`_topic.md` mục Ô Học); nhóm `limit` ở kệ Chơi là màn khác.
+> Ô dùng `do_son` vì năm ô cần năm màu (`_topic.md` mục Ô Học); từ SK-071 Chơi không còn nhóm `limit`.
 
 ### new_words
 id: 96656436-b2d4-433e-92ea-6a3506308f01
@@ -226,117 +227,102 @@ term_keys: sense, tongue, skin
 
 ## Chơi
 
-> Bé chọn ba thứ nghe, ngửi hay nếm được; kệ có tiếng để nghe (gà gáy, mưa trên mái nhà), mùi để ngửi (hoa nhài, sả), vị để nếm (chanh chua, đường ngọt). Đạt khi khay có đủ ba món đúng, không cần mỗi giác quan một món (`fill_no_limit`, SK-072); món bẫy bị từ chối, không lên khay.
-> Món bẫy là thứ chỉ nhìn thấy được, không nghe, không ngửi, không nếm, không sờ được: cầu vồng, mây trắng. Khác kệ Discoverer *Não bộ và giác quan* bài 3 (Tai, Mũi, Da).
-> Tám món, cả kệ ảnh chụp. Nhãn món nói rõ giác quan ("Rooster crowing", "Jasmine smell") vì app xếp món theo nhóm trong dữ liệu.
+> Xếp vào giỏ (`sort_into_groups`, SK-071 bước 2, 29/11, nháp AI; chế độ từng giỏ một): ba giỏ theo giác quan, "Hear" · "Nghe" (gà trống gáy, mưa trên mái nhà), "Taste" · "Nếm" (quả chanh, đường), "Smell" · "Ngửi" (hoa nhài). Năm thẻ, hai, hai, một. Thẻ sai không vào giỏ; xếp hết năm thẻ là xong.
+> **Lấy lại ý chính hai (SK-072 làm yếu):** ba nhóm `required` cũ thành ba giỏ; mỗi thứ vào đúng giác quan của nó. Nhóm `limit` "Only see it" (cầu vồng, mây trắng) không phải ý chính, bỏ; ý "nhìn bằng mắt" có ở ô See và câu q1.
+> Ảnh giỏ không lấy hình tai, mũi, lưỡi của ô Học: ba hình đó đã dùng ba chỗ trở lên trong bài (ô Học, câu q1, q3, q4, q5, từ `tongue`). Ảnh giỏ là một thứ của giác quan đó, khác mọi thẻ: trống trường (`explore_send` của *Não bộ và giác quan* bài ba) cho "Hear"; bát phở nóng (`explore_taste` cùng bài) cho "Taste"; bó sả tươi (ảnh gốc của bài này, thẻ cũ thành ảnh giỏ) cho "Smell". Hai ảnh Discoverer là ảnh ô Học, không phải món kệ (không mồ côi khi SK-079 đổi khay).
+> Thứ tự giỏ: "Hear" trước (tiếng kêu khác hẳn mùi và vị); "Taste" thứ hai; "Smell" là giỏ cuối. Lý do: quả chanh cũng có mùi, nên nếu giỏ "Smell" mở trước giỏ "Taste", bé chạm quả chanh sẽ bị từ chối dù nghĩ có lý. Hoa nhài không nếm, nên bị từ chối ở giỏ "Taste" là đúng.
+> Thẻ sả bỏ (thành ảnh giỏ; sả cũng nếm được trong món ăn). Nhãn thẻ chỉ còn tên vật ("Lime", "Jasmine"), không còn chữ "smell", "sour", "sweet": app chấm theo giỏ, nhãn không cần nói giác quan.
 
 ### tray
 id: 04dd482a-d352-441f-addb-516087b3c836
-type: build_tray
+type: sort_into_groups
 version: 1
-prompt.en: Pick things to hear, smell or taste
-prompt.vi: Chọn thứ để nghe, để ngửi hay để nếm
-capacity: 3
-success_when: fill_no_limit
-messages.start.en: Pick three things to hear, smell or taste.
-messages.start.vi: Em chọn ba thứ nghe, ngửi hay nếm được nhé.
-messages.balanced.en: Great! You hear, smell or taste these.
-messages.balanced.vi: Tuyệt! Em nghe, ngửi hay nếm được những thứ này.
-messages.has_limited.en: You can only see that one.
-messages.has_limited.vi: Thứ này em chỉ nhìn thấy được thôi.
-> Lời nhắn `has_limited` đúng với cả hai món bẫy (cầu vồng, mây trắng đều chỉ nhìn thấy).
-> SK-072: bỏ `messages.full`, `messages.missing.*`. `prompt` đổi "and" · "và" thành "or" · "hay" (không còn đòi đủ ba giác quan); `start` cũ "Find one for ears, nose and tongue." nêu ba nhóm; `balanced` cũ "Ears, nose and tongue all helped." sai khi khay có hai tiếng và một mùi. Cả ba đã đổi.
-> **SK-072, Chơi mất một phần ý chính:** khay không còn đòi mỗi giác quan một thứ (tai, mũi, lưỡi; ý chính hai). Kệ có hai món mỗi giác quan, nên ba món đúng nào cũng dùng ít nhất hai giác quan. Ý "nhiều hơn đôi mắt" (món bẫy chỉ nhìn thấy) còn. Chờ SK-071 (xếp vào giỏ).
+prompt.en: Put each one in its basket.
+prompt.vi: Em xếp mỗi thứ vào đúng giỏ nhé.
+messages.start.en: Hear it, taste it, or smell it?
+messages.start.vi: Em nghe, nếm hay ngửi thứ này?
+messages.done.en: Great! Each sense uses a body part.
+messages.done.vi: Tuyệt! Mỗi giác quan dùng một bộ phận cơ thể.
+> **E2 29/11 tối:** `messages.start.en` rút từ chín từ ("Do you hear it, taste it, or smell it?", cảnh báo `age_words_en`) còn sáu từ; VI giữ. Cần `tts` lại `messages.start.en`.
+> `prompt` sáu từ, `start` sáu từ, `done` bảy từ EN. `done` là ý chính hai. Lời `balanced`, `has_limited` cũ bỏ (khay SK-072).
 
 #### group tray_hear
 label.en: Hear
 label.vi: Nghe
 color: vang_hoe
-role: required
-
-#### group tray_smell
-label.en: Smell
-label.vi: Ngửi
-color: gi_dong
-role: required
+image.brief: Dùng lại hình `explore_send` ở bài `nao-bo-va-giac-quan/giac-quan-gui-tin-ve-nao`. Từ khoá tìm ảnh (EN): Vietnamese school drum wooden stand
+image.alt.en: A school drum
+image.alt.vi: Chiếc trống trường
 
 #### group tray_taste
 label.en: Taste
 label.vi: Nếm
 color: nau_dat
-role: required
+image.brief: Dùng lại hình `explore_taste` ở bài `nao-bo-va-giac-quan/giac-quan-gui-tin-ve-nao`. Từ khoá tìm ảnh (EN): pho bowl steaming Vietnamese noodle soup
+image.alt.en: A hot bowl of pho
+image.alt.vi: Bát phở nóng
 
-#### group tray_see_only
-label.en: Only see it
-label.vi: Chỉ nhìn thấy
-color: do_son
-role: limit
-
+#### group tray_smell
+label.en: Smell
+label.vi: Ngửi
+color: gi_dong
+image.brief: [ảnh] Một bó sả tươi (thân trắng xanh, lá dài) trên mặt bàn hay rổ tre, chụp gần, ảnh ngang; không người, không nhãn, không chữ. Từ khoá tìm ảnh (EN): lemongrass stalks bundle
+image.alt.en: Fresh lemongrass
+image.alt.vi: Bó sả tươi
+> Ba tên giỏ là ba chữ của ô Học (See, Hear, Smell, Taste, Touch), cùng dạng, bé vừa gặp. Màu khớp ô Học cùng ý. Ảnh giỏ "Hear" là hình vẽ (trống trường), hai ảnh giỏ kia là ảnh chụp; kệ thẻ vẫn một loại hình (năm ảnh chụp). Nếu designer thấy lệch, phương án thay là ảnh chụp một cái trống hay cái chuông không chữ (ảnh thật miễn phí cho phép thương mại, không AI), báo content-editor.
 #### item tray_rooster
 label.en: Rooster crowing
-label.vi: Tiếng gà gáy
+label.vi: Gà trống gáy
 group: tray_hear
 image.brief: Dùng lại hình `w1` ở bài `nao-bo-va-giac-quan/nao-dieu-khien-co-the`. Từ khoá tìm ảnh (EN): rooster crowing farm yard
 image.alt.en: A rooster crowing
 image.alt.vi: Con gà trống đang gáy
+feedback.en: Listen! What sound does it make?
+feedback.vi: Em lắng tai nhé! Nó kêu thế nào?
 
 #### item tray_lime
-label.en: Sour lime
-label.vi: Chanh chua
+label.en: Lime
+label.vi: Quả chanh
 group: tray_taste
 image.brief: Dùng lại hình `q1` ở bài `nao-bo-va-giac-quan/giac-quan-gui-tin-ve-nao`. Từ khoá tìm ảnh (EN): lime cut in half wooden board
 image.alt.en: A lime cut in half
 image.alt.vi: Quả chanh cắt đôi
-
-#### item tray_rainbow
-label.en: Rainbow
-label.vi: Cầu vồng
-group: tray_see_only
-image.brief: Dùng lại hình `tray_rainbow` ở bài `nao-bo-va-giac-quan/giac-quan-gui-tin-ve-nao`. Từ khoá tìm ảnh (EN): rainbow over green rice field
-image.alt.en: A rainbow over green fields
-image.alt.vi: Cầu vồng trên cánh đồng xanh
+feedback.en: Think of eating it. Sour or sweet?
+feedback.vi: Em nghĩ lúc ăn nó. Chua hay ngọt?
+> Khoá `tray_lime` giữ: `cay-quanh-em/rau-qua-ta-an-la-phan-nao-cua-cay` câu w2 trỏ "Dùng lại hình `tray_lime` ở bài `co-the-cua-em/nam-giac-quan-cua-em`".
 
 #### item tray_jasmine
-label.en: Jasmine smell
-label.vi: Mùi hoa nhài
+label.en: Jasmine
+label.vi: Hoa nhài
 group: tray_smell
 image.brief: Dùng lại hình `w2` ở bài `nao-bo-va-giac-quan/nao-dieu-khien-co-the`. Từ khoá tìm ảnh (EN): jasmine flowers white close up
 image.alt.en: White jasmine flowers
 image.alt.vi: Những bông hoa nhài trắng
+feedback.en: Bring it near your nose. Nice?
+feedback.vi: Em đưa lại gần mũi. Thơm không?
 
 #### item tray_sugar
-label.en: Sweet sugar
-label.vi: Đường ngọt
+label.en: Sugar
+label.vi: Đường
 group: tray_taste
 image.brief: [ảnh] Một bát nhỏ đựng đường cát trắng, có chiếc thìa, chụp gần chếch từ trên, nền trơn; không bao bì, không nhãn, không chữ; ảnh ngang có khoảng trống quanh bát (dùng ở khung vuông kệ Chơi, thẻ ba lựa chọn năm hai và hình câu đúng sai bốn ba ở bài 6). Từ khoá tìm ảnh (EN): white sugar bowl spoon
 image.alt.en: A bowl of sugar
 image.alt.vi: Bát đường
-> Hình gốc của cả chủ đề: bài 6 dùng lại ở câu q1 (`q1_sugar`) và q2. Kệ này không có muối (bát đường và bát muối trông giống nhau).
+feedback.en: Think of a spoonful. How is it?
+feedback.vi: Em nghĩ tới một thìa đầy. Vị thế nào nhỉ?
+> Hình gốc của cả chủ đề: bài 6 dùng lại ở câu q1 (`q1_sugar`) và q2. Giữ là thẻ, khoá không đổi. Kệ này không có muối (bát đường và bát muối trông giống nhau).
 
 #### item tray_rain
 label.en: Rain on the roof
-label.vi: Tiếng mưa trên mái nhà
+label.vi: Mưa trên mái nhà
 group: tray_hear
 image.brief: Dùng lại hình `tray_rain_roof` ở bài `nao-bo-va-giac-quan/giac-quan-gui-tin-ve-nao`. Từ khoá tìm ảnh (EN): rain on corrugated metal roof close up
 image.alt.en: Rain on a roof
 image.alt.vi: Mưa rơi trên mái nhà
-
-#### item tray_clouds
-label.en: White clouds
-label.vi: Mây trắng
-group: tray_see_only
-image.brief: Dùng lại hình `q2` ở bài `ho-hap/giu-phoi-khoe`. Từ khoá tìm ảnh (EN): blue sky white clouds tree tops
-image.alt.en: White clouds in a blue sky
-image.alt.vi: Mây trắng trên bầu trời xanh
-> `alt` riêng của chủ đề (bảng "alt riêng" ở `_topic.md`). Designer làm `crop` vuông riêng chỉ lấy bầu trời và mây, bỏ ngọn cây (cây sờ được, trái lời nhắn "chỉ nhìn thấy").
-
-#### item tray_lemongrass
-label.en: Lemongrass smell
-label.vi: Mùi sả
-group: tray_smell
-image.brief: [ảnh] Một bó sả tươi (thân trắng xanh, lá dài) trên mặt bàn hay rổ tre, chụp gần, ảnh ngang; không người, không nhãn, không chữ. Từ khoá tìm ảnh (EN): lemongrass stalks bundle
-image.alt.en: Fresh lemongrass
-image.alt.vi: Bó sả tươi
+feedback.en: Close your eyes and listen. What falls?
+feedback.vi: Em nhắm mắt lại, lắng tai. Cái gì đang rơi?
+> `feedback` sáu tới bảy từ EN, gợi bé nghĩ tới việc làm (lắng tai, ăn, đưa lại gần mũi, nhắm mắt), không chứa chữ của tên giỏ đúng ở EN lẫn VI ("hear", "nghe"; "taste", "nếm"; "smell", "ngửi"). Thẻ bé có thể chạm sai: chanh, đường, hoa nhài khi giỏ "Hear" mở; hoa nhài khi giỏ "Taste" mở. Hai thẻ giỏ đầu không bao giờ sai ở chế độ từng giỏ một.
+> Bỏ thẻ `tray_rainbow` (trỏ `q1_rainbow` của bài năm; không chỗ nào trỏ khoá này của bài này), `tray_clouds` (dùng lại `q2` của *Hô hấp*, `alt` riêng). Thẻ `tray_lemongrass` thành ảnh giỏ `tray_smell` (brief gốc chuyển theo; không chỗ nào trỏ `tray_lemongrass`). Đã grep cả `content/`.
 
 ## Quiz
 
@@ -416,43 +402,44 @@ id: 0233cd62-8f6f-448c-96e3-50ee06f1e25b
 format: single_choice
 version: 1
 dok: 1
-prompt.en: Which part hears the school drum?
-prompt.vi: Bộ phận nào nghe thấy tiếng trống trường?
+prompt.en: Which one is one of your senses?
+prompt.vi: Đâu là một giác quan của em?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
 image.alt.en: A bamboo fence in a garden
 image.alt.vi: Hàng rào tre trước khu vườn
-hint.en: Cover this part, and the drum goes quiet.
-hint.vi: Em bịt bộ phận này lại, tiếng trống nhỏ hẳn đi.
-explanation_correct.en: Yes! Your ears hear the rain, too.
-explanation_correct.vi: Đúng rồi! Tai còn nghe được tiếng mưa.
-explanation_wrong.en: The answer is the ear. You hear with ears.
-explanation_wrong.vi: Đáp án là tai. Em nghe bằng tai.
-> DOK 1: nhớ lại ví dụ "the school drum" của ô "Hear" (từ SK-070 lô 2 không còn được đọc; câu chính "You hear with your ears." đủ, trống trường là tiếng bé quen). Mắt là bẫy (bé nhìn thấy cái trống), lưỡi là bộ phận giác quan khác.
+hint.en: Remember the five pictures you tapped.
+hint.vi: Em nhớ lại năm hình vừa chạm nhé.
+explanation_correct.en: Yes! Hearing is one of five main senses.
+explanation_correct.vi: Đúng rồi! Nghe là một trong năm giác quan chính.
+explanation_wrong.en: The answer is hear. You hear with your ears.
+explanation_wrong.vi: Đáp án là nghe. Em nghe bằng tai.
+> **E2 29/11 tối (SK-082 danh sách Quiz Explorer, #6 4·q3):** câu cũ "Which part hears the school drum?" (ý 4.2, đã hỏi năm lần) thay bằng câu hỏi ý chính một (4.1, chưa hỏi), có từ `core` "sense". Cùng ô, cùng SC, cùng DOK 1; `## Lộ trình` chỉ khoá câu 5 (OS) và câu 6. Câu thay, giữ `id` cũ của ô (gắn lại 29/11 đêm), cần `tts` `prompt`, `hint`, giải thích, nhãn và `feedback` ba lựa chọn.
+> DOK 1: nhớ lại năm ô Học (mỗi ô một giác quan, tên ô là động từ "See", "Hear"…). Nhãn lựa chọn là việc làm, như tên ô; hình là bộ phận làm việc đó, cùng bộ hình vẽ. Suy nghĩ (bộ não, bài 3) và co duỗi (đầu gối, bài 2) là việc của cơ thể nhưng không phải giác quan. Đáp án đúng vẫn ở chỗ ba trong file.
 
-#### option q3_eye
+#### option q3_think
 correct: false
-feedback.en: Your eyes see the drum's colour.
-feedback.vi: Mắt nhìn thấy màu của cái trống.
-label.en: eye
-label.vi: mắt
-image.brief: Dùng lại hình `w1_eye` ở bài `nao-bo-va-giac-quan/nao-dieu-khien-co-the`.
-image.alt.en: An eye
-image.alt.vi: Một con mắt
+feedback.en: Your brain helps you think.
+feedback.vi: Bộ não giúp em suy nghĩ.
+label.en: think
+label.vi: suy nghĩ
+image.brief: Dùng lại hình `q2_brain` ở bài `nao-bo-va-giac-quan/nao-dieu-khien-co-the`.
+image.alt.en: A brain
+image.alt.vi: Bộ não
 
-#### option q3_tongue
+#### option q3_bend
 correct: false
-feedback.en: Your tongue tastes the food you eat.
-feedback.vi: Lưỡi nếm vị những món em ăn.
-label.en: tongue
-label.vi: lưỡi
-image.brief: Dùng lại hình `q1_tongue` ở bài `nao-bo-va-giac-quan/giac-quan-gui-tin-ve-nao`.
-image.alt.en: A tongue
-image.alt.vi: Cái lưỡi
+feedback.en: Your knees help you bend your legs.
+feedback.vi: Đầu gối giúp em co chân.
+label.en: bend
+label.vi: co duỗi
+image.brief: Dùng lại hình `tray_knee` ở bài `co-the-cua-em/bo-phan-ben-ngoai-co-the`.
+image.alt.en: A knee
+image.alt.vi: Đầu gối
 
-#### option q3_ear
+#### option q3_hear
 correct: true
-label.en: ear
-label.vi: tai
+label.en: hear
+label.vi: nghe
 image.brief: Dùng lại hình `w1_ear` ở bài `nao-bo-va-giac-quan/nao-dieu-khien-co-the`.
 image.alt.en: An ear
 image.alt.vi: Một cái tai
@@ -551,8 +538,8 @@ format: true_false
 version: 1
 dok: 2
 misconception: touch_only_hands
-prompt.en: Only your hands can feel things.
-prompt.vi: Chỉ có bàn tay mới cảm nhận được mọi thứ.
+prompt.en: Only the skin on your hands can feel.
+prompt.vi: Chỉ có da ở bàn tay mới cảm nhận được.
 image.brief: Dùng lại hình `q5_hand` ở bài `nao-bo-va-giac-quan/day-than-kinh-truyen-tin`.
 image.alt.en: A hand
 image.alt.vi: Một bàn tay
@@ -567,7 +554,8 @@ feedback_true.en: Your cheeks feel the wind, too.
 feedback_true.vi: Má em cũng thấy gió thổi.
 > Câu misconception (`touch_only_hands`), bằng hình, DOK 2: bé còn nghĩ "chỉ sờ bằng bàn tay" sẽ chạm Đúng. Bé áp ý chính ba và ô "Touch" (bàn chân, má) để bác câu nói. Từ SK-070 lô 2 ví dụ ô "Touch" không còn được đọc và cố ý không đưa vào `fact` (bài học lô 1 mục 6): bé dựa vào ảnh bàn chân trần và câu chính "with your skin" (app không đọc câu ví dụ từ vựng; tester lô 2 Nên sửa 1). Câu chỉ kiểm một việc: ngoài bàn tay, chỗ khác trên cơ thể có cảm nhận được không.
 > Hình là bàn tay xoè (đúng vật được nói tới), không làm bằng chứng cho phía nào. Gợi ý trỏ tới ảnh ô "Touch" (bằng chứng); phản hồi nói một chỗ khác (má), không lặp ý gợi ý.
-> `explanation_correct` đứng một mình cho thẻ "Ý sai → Ý đúng": "Only your hands can feel things." → "Skin all over your body can feel.".
+> `explanation_correct` đứng một mình cho thẻ "Ý sai → Ý đúng": "Only the skin on your hands can feel." → "Skin all over your body can feel.".
+> **E2 29/11 tối (SK-082 danh sách Quiz Explorer, #6 4·q6):** giữ ý 4.3, key `touch_only_hands`, format, DOK và đáp án Sai; `prompt` thêm từ `core` "skin" (trước "Only your hands can feel things.", từ "skin" chưa có trong Quiz). Câu vẫn là câu khẳng định, tám từ EN. Cần `tts` lại `prompt.en`, `prompt.vi` (id giữ: cùng câu, chỉ đổi chữ). Câu q5 `order_sequence` (vị trí mắt, mũi, lưỡi; không gắn ý chính) giữ là OS cũ, ngoại lệ đã ghi ở SK-082.
 
 ## Từ vựng
 
@@ -646,12 +634,14 @@ image.alt.vi: Một con mắt
   - *Gọi tên và nhóm động vật* bài 1: `w1` hàng rào tre (hình câu w1, q1, q3, q4, q5), `explore_pets` (w2).
 - **Crop riêng:** `tray_clouds` vuông chỉ trời và mây (bỏ ngọn cây). Hình vẽ bộ phận của Discoverer (1024×768 nền kem) dùng ở thẻ ba lựa chọn năm hai, thẻ hai lựa chọn mười bảy mười và thẻ từ hai một: làm mục riêng đệm nền kem hai bên, không cắt mất bộ phận. `q5_hand` dùng cả ở hình câu đúng sai bốn ba (q6). `explore_touch` dùng ở khung vuông, thẻ từ hai một, và bài 6 ở khung bốn ba.
 - **Một câu một loại hình:** q1, q3, q4, q5 toàn hình vẽ bộ phận; kệ Chơi toàn ảnh chụp.
-- **Màu:** Học: See `cham`, Hear `vang_hoe`, Smell `gi_dong`, Taste `nau_dat`, Touch `do_son`. Chơi: Nghe `vang_hoe`, Ngửi `gi_dong`, Nếm `nau_dat`, Chỉ nhìn thấy `do_son`.
+- **Màu:** Học: See `cham`, Hear `vang_hoe`, Smell `gi_dong`, Taste `nau_dat`, Touch `do_son`. Chơi (giỏ, SK-071): Nghe `vang_hoe`, Nếm `nau_dat`, Ngửi `gi_dong` (khớp ô Học).
+- **Chơi từ SK-071 bước 2 (29/11, nháp AI):** ba giỏ. "Hear" là hình vẽ trống trường `explore_send`, "Taste" là ảnh bát phở `explore_taste` (cả hai ô Học của *Não bộ và giác quan* bài ba), "Smell" là ảnh bó sả (ảnh gốc bài này, thẻ cũ thành ảnh giỏ). Thẻ: gà trống gáy, mưa trên mái nhà; quả chanh, đường; hoa nhài (năm ảnh chụp). Bỏ thẻ cầu vồng, mây trắng (cùng `crop` riêng của mây). Không cần ảnh mới. Mục chọn ảnh (designer): `tray.tray_lemongrass` → `tray.tray_smell` (cùng ảnh, crop vuông); thêm `tray.tray_hear` (`same_as` `explore_send`), `tray.tray_taste` (`same_as` `explore_taste`) của `nao-bo-va-giac-quan/giac-quan-gui-tin-ve-nao`, crop vuông; bỏ `tray.tray_rainbow`, `tray.tray_clouds` nếu không còn chỗ trỏ. Giữ `tray.tray_lime` (bài khác trỏ) và `tray.tray_sugar` (hình gốc). Ảnh phở: bát phở không đũa, thìa có chữ (brief gốc).
+- **Số chỗ dùng mỗi ảnh (luật 7, sau SK-071; chốt sau `images check`):** `explore_send`, `explore_taste`, bó sả, `q1` chanh, `tray_sugar`, `w1` gà trống, `tray_rain_roof` mỗi ảnh một chỗ; `w2` hoa nhài (thẻ, q2) hai; `q1_rainbow` không còn dùng ở bài này. Ảnh tai, mũi, lưỡi không thêm chỗ (đã ba chỗ trở lên từ trước, SK-077).
 
 ## Ghi chú cho dev
 
-- **Block và format:** Học `explore_groups` năm nhóm + `word_list` (sense, tongue, skin). Chơi `build_tray` ba chỗ, ba nhóm `required`, một nhóm `limit`, tám món. Khởi động `single_choice` (w1, hai lựa chọn), `true_false` (w2 Đúng). Quiz `single_choice` (q1, q3, q4; ba lựa chọn), `true_false` (q2 Đúng, q6 Sai), `order_sequence` (q5, ba thẻ). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`touch_only_hands`). Không có `labels` ở câu `true_false`.
+- **Block và format:** Học `explore_groups` năm nhóm + `word_list` (sense, tongue, skin). Chơi `sort_into_groups` (SK-071 bước 2, từng giỏ một): ba giỏ (`tray_hear`, `tray_taste`, `tray_smell`, theo thứ tự mở), năm thẻ (hai, hai, một), không món bẫy. Khởi động `single_choice` (w1, hai lựa chọn), `true_false` (w2 Đúng). Quiz `single_choice` (q1, q3, q4; ba lựa chọn), `true_false` (q2 Đúng, q6 Sai), `order_sequence` (q5, ba thẻ). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`touch_only_hands`). Không có `labels` ở câu `true_false`.
 - **Thứ tự trong file** (app xáo, SK-047): w1 đáp án chỗ hai, q1 chỗ hai, q3 chỗ ba, q4 chỗ một. `order_sequence` q5 đúng: `q5_eye`, `q5_nose`, `q5_tongue` (thẻ trong file: lưỡi, mắt, mũi).
-- **Màn Chơi, ví dụ để kiểm (`fill_no_limit`, SK-072):** Tiếng gà gáy, Mùi hoa nhài, Chanh chua → `balanced`; Tiếng gà gáy, Tiếng mưa trên mái nhà, Đường ngọt → `balanced` (không cần đủ ba giác quan); Mùi sả, Chanh chua → `start`; kéo Cầu vồng hay Mây trắng vào khay → bị từ chối, đọc `has_limited`, khay không đổi.
+- **Màn Chơi, ví dụ để kiểm (`sort_into_groups`, từng giỏ một):** giỏ "Hear" mở trước. Chạm Quả chanh → thẻ lắc, về kệ, đọc "Think of eating it. Sour or sweet?". Chạm Gà trống gáy, Mưa trên mái nhà → giỏ đóng, giỏ "Taste" mở. Chạm Hoa nhài → về kệ, đọc "Bring it near your nose. Nice?". Chạm Quả chanh, Đường → giỏ đóng, giỏ "Smell" mở. Chạm Hoa nhài → `messages.done` "Great! Each sense uses a body part.", mũi tên sang Quiz.
 - **Khởi động trỏ bài khác:** w1 → `co-the-cua-em/bo-phan-ben-trong-co-the`, w2 → `co-the-cua-em/con-nguoi-cung-la-dong-vat` (hai bài cùng chủ đề, do biên tập viên khác viết song song; chạy `ids` cho bài 1 đến 3 trước bài này).
 - **Từ EN có thể ngoài Starters/Movers:** sense, senses, tongue, skin, lemongrass, jasmine, rooster, crowing, skull, lungs, brain, mammals, puppies, cheeks, bush, blinking. Nghe thử giọng EN đọc "tongue", "lemongrass", "jasmine"; VI "lưỡi", "mùi sả".

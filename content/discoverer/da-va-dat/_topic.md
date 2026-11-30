@@ -38,7 +38,7 @@ statement.vi: Gạch, bê tông và nhựa đường là những loại đá.
 correction.en: Rock is natural. People make bricks, concrete and tarmac.
 correction.vi: Đá có sẵn trong tự nhiên. Gạch, bê tông và nhựa đường do con người làm ra.
 > [CẦN KIỂM] Gạch nung từ đất sét; bê tông trộn từ xi măng, cát, đá dăm và nước; nhựa đường là nhựa bi-tum trộn đá dăm (biên tập nhớ). Chữ cho trẻ nói "do con người làm ra, không phải đá tự nhiên", không nói "không có chút đá nào", vì bê tông và nhựa đường có đá dăm, còn xi măng làm từ đá vôi (bài 6).
-note: SK-063 (22/11): bài một không còn câu gắn key này (câu q6 nay gắn `neat_rocks_made_by_people`; G3, phân biệt đá với gạch còn một câu); ý này còn ở ví dụ bốn ô "From the ground" và nhóm bẫy "Not natural rock" của bài một, ôn ở bài hai w2. Phần dưới là ghi chú 11/11. Oak lesson 1 (`introduction-to-rocks`): trẻ xếp gạch, bê tông, nhựa đường vào nhóm đá; trẻ học tiếng Anh còn hiểu "rock" là một hòn đá chứ không phải một vật liệu. Tiếng Việt "đá" vừa là vật liệu vừa là hòn đá nên vế sau nhẹ hơn; ô Học "Materials" và từ `material` lo vế này. Dạy ở bài 1: ý chính 3, ô Học "Made by people", nhóm `limit` "Not natural rock" ở phần Chơi (viên gạch, khối bê tông, mặt đường nhựa), câu q6 gắn key này (Na chưa đúng). Ôn: bài 2 w2 ("Concrete is a natural rock.", Sai), bài 6 w3, nhóm `limit` "Not soil" ở bài 12. Nháp AI 11/11/2026.
+note: SK-063 (22/11): bài một không còn câu gắn key này (câu q6 nay gắn `neat_rocks_made_by_people`; G3, phân biệt đá với gạch còn một câu); ý này còn ở ví dụ bốn ô "From the ground" và giỏ "Made by people" của bài một (SK-079, 29/11: nhóm bẫy "Not natural rock" cũ thành giỏ thật; trò giỏ "Natural rock" · "Made by people"), ôn ở bài hai w2. Phần dưới là ghi chú 11/11. Oak lesson 1 (`introduction-to-rocks`): trẻ xếp gạch, bê tông, nhựa đường vào nhóm đá; trẻ học tiếng Anh còn hiểu "rock" là một hòn đá chứ không phải một vật liệu. Tiếng Việt "đá" vừa là vật liệu vừa là hòn đá nên vế sau nhẹ hơn; ô Học "Materials" và từ `material` lo vế này. Dạy ở bài 1: ý chính 3, ô Học "Made by people", nhóm `limit` "Not natural rock" ở phần Chơi (viên gạch, khối bê tông, mặt đường nhựa), câu q6 gắn key này (Na chưa đúng). Ôn: bài 2 w2 ("Concrete is a natural rock.", Sai), bài 6 w3, nhóm `limit` "Not soil" ở bài 12. Nháp AI 11/11/2026.
 
 ### rocks_all_look_same
 id: b9c16402-e50d-4d54-a326-d42e7cd57e19
@@ -81,7 +81,7 @@ statement.vi: Đá rắn chắc nên nước không bao giờ đi vào trong đ�
 correction.en: Some rocks are permeable. Water soaks into sandstone and chalk.
 correction.vi: Có loại đá thấm nước. Nước thấm được vào sa thạch và đá phấn.
 > [CẦN KIỂM] Sa thạch, đá phấn có rất nhiều khe rỗng nhỏ nối với nhau nên nước đi qua được; đá cẩm thạch, đá hoa cương, đá phiến gần như không thấm (biên tập nhớ). Vài bọt khí nhỏ lúc đầu khi thả đá vào nước chỉ là không khí bám ngoài mặt đá (ghi chú của Oak).
-note: Thêm cho trẻ Việt Nam. Misconception Oak lesson 5 là lỗi tiếng Anh (nhầm "permeable" với "permanent"); trẻ Việt Nam chưa biết chữ "permanent", nên cả chủ đề không dùng chữ đó ở đâu. Dạy ở bài 5: ý chính 2 và 3, phần Chơi (dấu hiệu nước thấm vào đá), câu q6 gắn key này (Na chưa đúng). Ôn: bài 6 w1, bài 14 w2 ("Some rocks let water soak in.", Đúng). Kinh nghiệm phổ thông, chưa có nguồn nghiên cứu. Nháp AI 11/11/2026.
+note: Thêm cho trẻ Việt Nam. Misconception Oak lesson 5 là lỗi tiếng Anh (nhầm "permeable" với "permanent"); trẻ Việt Nam chưa biết chữ "permanent", nên cả chủ đề không dùng chữ đó ở đâu. Dạy ở bài 5: ý chính 2 và 3, phần Chơi (SK-079: hai giỏ "Thấm nước" · "Không thấm nước", bé xếp tám kết quả thử nhỏ nước và thử bọt khí), câu q6 gắn key này (Na chưa đúng). Ôn: bài 6 w1, bài 14 w2 ("Some rocks let water soak in.", Đúng). Kinh nghiệm phổ thông, chưa có nguồn nghiên cứu. Nháp AI 11/11/2026.
 
 ### any_rock_for_any_job
 id: 51fc7e7b-81f5-44b9-a541-b44e92656ef2
@@ -202,7 +202,7 @@ statement.vi: Lá rụng tự biến thành đất, không cần gì cả.
 correction.en: Worms and tiny living things turn dead leaves into humus.
 correction.vi: Giun và những sinh vật rất nhỏ biến lá rụng thành mùn.
 > [CẦN KIỂM] Không có sinh vật phân huỷ thì lá rụng phân huỷ rất chậm, chất đống (biên tập nhớ). Chữ cho trẻ nói "những sinh vật rất nhỏ", không nói nấm, vi khuẩn (để dành *Nấm*).
-note: SK-063 (22/11), mới, thay `weather_is_climate` ở câu q6 bài mười (*Sự sống trong đất*). Dạy ở bài mười: ý chính ba, ô "Humus", kệ Chơi (nhóm "Rotting things" và bẫy "Never alive"); câu q6 gắn key (Na nói đúng: "Without soil life, dead leaves would just pile up."), suy luận ngược không có ở ô Học. Nháp AI 22/11/2026.
+note: SK-063 (22/11), mới, thay `weather_is_climate` ở câu q6 bài mười (*Sự sống trong đất*). Dạy ở bài mười: ý chính ba, ô "Humus", giỏ Chơi "Rotting things" (SK-079, 29/11: bẫy "Never alive" đã bỏ theo luật giỏ); câu q6 gắn key (Na nói đúng: "Without soil life, dead leaves would just pile up."), suy luận ngược không có ở ô Học. Nháp AI 22/11/2026.
 
 ### soil_goes_down_forever
 id: c840c6cd-e6f7-4564-8dde-7b4849136f73
@@ -510,7 +510,7 @@ Tên bài, slug và thứ tự theo `content/syllabus.json`; không đổi. Ngư
 
 > **Bản cũ 11/11, đánh số 15 bài.** Kế hoạch bài mới và bài sửa ở mục "SK-062, SK-063" phía trên; kế hoạch của bài 2, 5, 6 (bài 7 cũ), 8 (bài 11 cũ), 11 (bài 14 cũ) và năm bài lưu kho vẫn đọc ở đây.
 
-Mỗi bài theo đúng khung dưới đây: Khởi động hai tới ba câu; Học một `explore_groups` bốn ô và một `word_list`; Chơi một `build_tray`; Quiz sáu câu theo khuôn Quiz chung dưới đây (bảng "Vị trí đáp án" cũ hết hiệu lực 15/11, SK-047); Từ vựng; Thưởng một thẻ. Câu EN trong mục này là bản đề xuất: người soạn được sửa chữ, nhưng **giữ ý**, vì bài sau ôn đúng ý này (bảng Khởi động). Ô Học là gợi ý tên và ví dụ; người soạn chốt câu và ví dụ (mỗi ô tối đa bốn ví dụ).
+Mỗi bài theo đúng khung dưới đây: Khởi động hai tới ba câu; Học một `explore_groups` bốn ô và một `word_list`; Chơi một `build_tray` *(SK-078 bỏ khay; SK-079, 29/11: bài 1, 2, 4, 6, 7, 8, 9, 10, 11 đã đổi sang `sort_into_groups`, xem mục "Phần Chơi" dưới; các dòng "Chơi:" của từng bài dưới đây là kế hoạch khay cũ, giữ để tra)*; Quiz sáu câu theo khuôn Quiz chung dưới đây (bảng "Vị trí đáp án" cũ hết hiệu lực 15/11, SK-047); Từ vựng; Thưởng một thẻ. Câu EN trong mục này là bản đề xuất: người soạn được sửa chữ, nhưng **giữ ý**, vì bài sau ôn đúng ý này (bảng Khởi động). Ô Học là gợi ý tên và ví dụ; người soạn chốt câu và ví dụ (mỗi ô tối đa bốn ví dụ).
 
 **Khuôn Quiz chung (cả mười lăm bài):** q1 `single_choice` DOK 1 · q2 `fill_blank_bank` DOK 1 (ba thẻ, một ô trống) · q3 `multi_choice` DOK 2 (bốn lựa chọn) · q4 `single_choice` DOK 2 · q5 `single_choice` DOK 2 · q6 `true_false` DOK 3, lời Na, gắn key. Đủ bốn format app 0.1.0 hiện được, DOK 1·1·2·2·2·3 (Discoverer 2·3·1). Số lựa chọn theo mục "Vị trí đáp án đúng" (phần số lựa chọn vẫn dùng; phần vị trí hết hiệu lực 15/11, SK-047). Muốn đổi khuôn thì ghi đề xuất vào SK-039 trước.
 
@@ -1084,6 +1084,8 @@ Mỗi hình chỉ tìm hay vẽ một lần, ở bài phụ trách. **Bài phụ
 - **Với *Thời tiết* (SK-038, soạn song song):** ảnh ruộng ngập, đất nứt nẻ, sườn đồi sạt lở có thể trùng. Ai soạn xong trước là gốc; phiên chính chốt và báo bên kia viết "Dùng lại hình". Hiện bài 13 để mình là gốc của `tray_cracked`, `tray_flooded`.
 
 ### Phần Chơi: mặc định
+
+*(SK-079, 29/11, nháp AI)* **Giỏ thay khay.** Bài 1, 2, 4, 6, 7, 8, 9, 10, 11 nay là `sort_into_groups`: giỏ cùng lúc (ba giỏ; bài 1 hai giỏ "Natural rock" · "Made by people", tám thẻ), sáu thẻ hai mỗi giỏ, giỏ và thẻ có ảnh và nhãn chữ EN/VI, mọi thẻ có `feedback` ≤ mười từ EN không gọi tên giỏ, ảnh giỏ không trùng ảnh thẻ (ưu tiên ô Học), không món bẫy, không nhóm `limit`. Nhãn thẻ không nói sẵn tên giỏ. Bài 5 (lượt 3, 29/11) hai giỏ "Permeable" · "Thấm nước" và "Impermeable" · "Không thấm nước", tám thẻ (năm và ba), nhóm `limit` cũ thành giỏ thật (PM chốt qua đêm, Duy xem lại); ảnh giỏ là hai hình vẽ mới (mặt cắt trong đá). Bài 3, 13 (`axis`), 12, 14 (`stack`) chờ SK-080. Các gạch đầu dòng dưới là luật khay cũ, chỉ còn đúng cho bài chưa đổi.
 
 - `type: build_tray`, `version: 1`, `capacity: 3`, `success_when: all_required_and_no_limit`.
 - Ba nhóm `required`, mỗi nhóm hai món; một nhóm `limit` hai tới ba món bẫy; tổng tám tới chín món. Nhóm `required` chỉ một món thì ghi lý do ở Ghi chú cho dev. App xáo kệ mỗi lượt.

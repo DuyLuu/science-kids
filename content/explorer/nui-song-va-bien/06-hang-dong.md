@@ -8,6 +8,7 @@ est_minutes: 6
 sensitive: false
 archived: false
 ai_draft: true
+thinking_tool: cluster
 ---
 
 ## Tiêu đề
@@ -155,7 +156,7 @@ examples.2.en: many caves are in rocky mountains
 examples.2.vi: nhiều hang nằm trong núi đá
 examples.3.en: go into caves with a grown-up
 examples.3.vi: chỉ vào hang cùng người lớn
-> Hình gốc của bài (kệ, q1, q5, q6, từ `cave`). `alt` không có chữ "cave" · "hang" vì câu q1 hỏi "Which one is a cave?". Phải khác rõ `tray_tunnel` (luật Explorer số bảy): hang có vách đá gồ ghề tự nhiên; đường hầm có vòm bê tông, đường nhựa.
+> Hình gốc của bài (kệ, q1, q5, q6, từ `cave`). `alt` không có chữ "cave" · "hang" vì câu q1 hỏi "Which one is a cave?". Phải khác rõ ảnh đường hầm (`q5_tunnel`, trước SK-071 bước 2 là `tray_tunnel`; luật Explorer số bảy): hang có vách đá gồ ghề tự nhiên; đường hầm có vòm bê tông, đường nhựa.
 > Ảnh đã chọn (designer 19/11): cửa động Phong Nha (`Phongnhakebang2.jpg`, PD); chữ không nêu tên nơi, khớp.
 > Ví dụ ba là câu an toàn của bài.
 > [CẦN KIỂM] Nhiều hang ở Việt Nam nằm trong núi đá vôi.
@@ -240,51 +241,51 @@ term_keys: cave, rock
 
 ## Chơi
 
-> Bài `review`: kệ ôn cả chủ đề; kệ có hang (cửa hang, nhũ đá), đất cao (bài 1, 2; núi, đồi), nơi có nước (bài 1, 4, 5; sông, biển). Đạt khi khay có đủ ba nơi tự nhiên (SK-072, `fill_no_limit`: không cần mỗi nhóm một món; ngọn núi, quả đồi, biển vẫn đạt). Món bẫy không vào khay: nó trượt về kệ và app đọc `has_limited`.
-> SK-072 (25/11): **Chơi mất ý chính của bài**: bé có thể đạt mà không chọn cái hang nào (phần mới của bài là hang), và không còn phải ôn đủ đất cao, nơi có nước. Trò chơi chỉ còn kiểm "tự nhiên hay người làm" (đường hầm tối như cửa hang vẫn bắt ý hang). `prompt` cũ "Find a cave, high land and water" · "Tìm hang, đất cao và nơi có nước" và `balanced` cũ "Great! You know land, water and caves." · "Tuyệt! Em đã biết đất, nước và hang." (sai khi khay không có hang hay nước) đổi. Sáu món đúng đều là nơi tự nhiên (không có ruộng lúa), nên lệnh nói "nature made" · "tự nhiên tạo ra" được. Đã báo trong ticket SK-072, chờ SK-071.
-> Món bẫy do người làm ra nhưng trông giống nơi tự nhiên: đường hầm tối như cửa hang, bể bơi chứa nước như hồ.
-> Kệ tám món, toàn ảnh chụp.
+> Bài `review`. Xếp vào giỏ (`sort_into_groups`, SK-071 bước 2, 29/11, nháp AI; chế độ từng giỏ một): ba giỏ "Cave" · "Hang" (cửa hang, nhũ đá), "High land" · "Đất cao" (ngọn núi, quả đồi), "Water" · "Nơi có nước" (dòng sông, biển). Sáu thẻ, hai, hai, hai. Thẻ sai không vào giỏ; xếp hết sáu thẻ là xong.
+> **Lấy lại ý SK-072 làm mất** (bài thuộc danh sách lấy lại ý "đủ nhóm"): ba nhóm `required` thành ba giỏ; bé phải xếp đủ hang (phần mới của bài) và ôn đủ đất cao, nơi có nước (bài 1, 2, 4, 5). Theo luật. Nhãn "High land" · "Đất cao", "Water" · "Nơi có nước" đúng chữ giỏ bài 1 (một ý một nhãn).
+> **Bỏ nhóm `limit` "Made by people"** (đường hầm, bể bơi), theo SK-071 Quyết định 2: nguyên tắc N1 không là ý chính bài này. Ý "đường hầm do người đào, hang thì không" còn ở câu q5 ("Which one did people make?", đáp án đường hầm). Không cần đề xuất câu mới; nhưng đường hầm nay là ảnh mới duy nhất của câu q5 (dòng `>` dưới lựa chọn `q5_tunnel`). Thẻ đường hầm là **hình gốc của bài**: brief gốc chuyển sang lựa chọn `q5_tunnel`. Thẻ bể bơi là "Dùng lại hình" (nơi giữ brief gốc nay là `q3_pool` ở bài `nui-song-va-bien/song-va-ho`).
+> Thứ tự giỏ: "Cave" trước (lỗ tối trong đá, phần mới của bài), rồi "High land", "Water" là giỏ cuối. Cửa hang nằm trong vách núi: nó vào giỏ hang trước khi giỏ "High land" mở, nên không có lần từ chối nào trái với điều bé thấy.
+> Ảnh giỏ: ô Học Cave, Stalactites là chính ảnh hai thẻ hang; ô Dark and cool đã bốn chỗ. Nên giỏ "Cave" dùng ô Học Huge caves (`explore_big_cave`, lòng hang khổng lồ có người bé xíu; ô Học, giỏ: hai chỗ); giỏ "High land" dùng biển mây dưới đỉnh núi (`nui-song-va-bien/nui-va-doi` `explore_cool`, như bài 1; w2, giỏ: hai chỗ); giỏ "Water" dùng hồ lặng (`nui-song-va-bien/song-va-ho` `explore_lake`, như bài 1). Cả ba khác mọi thẻ.
+> Toàn ảnh chụp.
 
 ### tray
 id: d31ad335-ce09-4189-877b-8cb720802e10
-type: build_tray
+type: sort_into_groups
 version: 1
-prompt.en: Pick three places nature made
-prompt.vi: Chọn ba nơi do tự nhiên tạo ra
-capacity: 3
-success_when: fill_no_limit
-messages.start.en: Pick three places nature made.
-messages.start.vi: Em chọn ba nơi do tự nhiên tạo ra nhé.
-messages.balanced.en: Great! Nature made all three.
-messages.balanced.vi: Tuyệt! Cả ba nơi đều do tự nhiên tạo ra.
-messages.has_limited.en: People made that one.
-messages.has_limited.vi: Cái này do người làm ra.
-> Lời nhắn `has_limited` đúng với cả hai món bẫy (đường hầm, bể bơi). Nhãn và lời nhắn "High land", "Water", "Made by people" giữ đúng chữ của bài 1. Lời nhắn `balanced` đúng với mọi bộ ba đạt (hang, núi, đồi, sông, biển đều do tự nhiên tạo ra).
-> SK-072 (25/11): `success_when` đổi sang `fill_no_limit`; bỏ `messages.full` và ba `messages.missing.*`. Đổi `prompt`, `start` (cũ "Pick a cave, high land and water." · "Em chọn một cái hang, một chỗ đất cao và một nơi có nước nhé.") và `balanced` (ghi chú ở mục Chơi). Sinh lại sáu clip (`prompt`, `start`, `balanced`, EN và VI).
+prompt.en: Put each place in its basket.
+prompt.vi: Em xếp mỗi nơi vào đúng giỏ nhé.
+messages.start.en: Is it a cave, high land, or water?
+messages.start.vi: Chỗ này là hang, đất cao, hay nơi có nước nhỉ?
+messages.done.en: Great! Nature made all of these places.
+messages.done.vi: Tuyệt! Tự nhiên tạo ra tất cả những nơi này.
+> `prompt` sáu từ, `start` tám từ, `done` bảy từ EN. `start` ôn ba loại nơi của cả chủ đề. `done` giữ ý `balanced` cũ (nguyên tắc N1), đúng với cả sáu thẻ. Lời `has_limited` cũ bỏ (khay SK-072).
 
 #### group tray_caves
 label.en: Cave
 label.vi: Hang
 color: gi_dong
-role: required
+image.brief: Dùng lại hình `explore_big_cave`. Từ khoá tìm ảnh (EN): Phong Nha cave boat
+image.alt.en: A giant rock room with tiny people
+image.alt.vi: Khoảng hang khổng lồ, người trông bé xíu
+> Ảnh giỏ: lòng hang rất rộng, khác thẻ cửa hang (nhìn từ ngoài) và thẻ nhũ đá (cận cảnh). Designer crop khung vuông thấy rõ lòng hang và người bé xíu, không chỉ khối đá rủ xuống (giống thẻ nhũ đá).
 
 #### group tray_high
 label.en: High land
 label.vi: Đất cao
 color: nau_dat
-role: required
+image.brief: Dùng lại hình `explore_cool` ở bài `nui-song-va-bien/nui-va-doi`. Từ khoá tìm ảnh (EN): sea of clouds mountains
+image.alt.en: Clouds below the mountain tops
+image.alt.vi: Mây trắng dưới các đỉnh núi
+> Ảnh giỏ như bài 1. Cùng ảnh câu w2 (hình câu, khung 4:3); giỏ khung vuông.
 
 #### group tray_water
 label.en: Water
 label.vi: Nơi có nước
 color: cham
-role: required
-
-#### group tray_made
-label.en: Made by people
-label.vi: Do người làm ra
-color: do_son
-role: limit
+image.brief: Dùng lại hình `explore_lake` ở bài `nui-song-va-bien/song-va-ho`. Từ khoá tìm ảnh (EN): calm lake trees shore
+image.alt.en: Calm water ringed by trees
+image.alt.vi: Mặt nước lặng, cây mọc quanh bờ
+> Ảnh giỏ như bài 1, khác thẻ sông, biển.
 
 #### item tray_cave
 label.en: Cave mouth
@@ -293,6 +294,8 @@ group: tray_caves
 image.brief: Dùng lại hình `explore_cave`. Từ khoá tìm ảnh (EN): cave entrance limestone
 image.alt.en: A dark opening in a rocky hill
 image.alt.vi: Cửa tối trong vách núi đá
+feedback.en: Look at the dark hole in the rock.
+feedback.vi: Em nhìn cái lỗ tối trong vách đá nhé.
 
 #### item tray_icicles
 label.en: Stalactites
@@ -301,6 +304,8 @@ group: tray_caves
 image.brief: Dùng lại hình `explore_rock_icicles`. Từ khoá tìm ảnh (EN): stalactites cave
 image.alt.en: Long, pointy rocks pointing down
 image.alt.vi: Những khối đá dài, nhọn chĩa xuống
+feedback.en: Look! Where do these rocks point?
+feedback.vi: Em nhìn xem, những khối đá này chĩa đi đâu?
 
 #### item tray_mountain
 label.en: Mountain
@@ -309,6 +314,8 @@ group: tray_high
 image.brief: Dùng lại hình `tray_mountain` ở bài `nui-song-va-bien/dat-lien-va-bien`. Từ khoá tìm ảnh (EN): steep mountain peak clouds
 image.alt.en: A tall, steep peak
 image.alt.vi: Đỉnh cao, sườn dốc đứng
+feedback.en: Look at its pointy top in the sky.
+feedback.vi: Em nhìn đỉnh nhọn vươn lên trời của nó nhé.
 
 #### item tray_hill
 label.en: Hill
@@ -317,6 +324,8 @@ group: tray_high
 image.brief: Dùng lại hình `tray_hill` ở bài `nui-song-va-bien/dat-lien-va-bien`. Từ khoá tìm ảnh (EN): round green hill
 image.alt.en: A low, round, green slope
 image.alt.vi: Sườn đất thấp, tròn, xanh mướt
+feedback.en: Look! It rises up, round and green.
+feedback.vi: Em nhìn xem, nó nhô lên, tròn và xanh.
 
 #### item tray_river
 label.en: River
@@ -325,6 +334,8 @@ group: tray_water
 image.brief: Dùng lại hình `explore_river` ở bài `nui-song-va-bien/song-va-ho`. Từ khoá tìm ảnh (EN): wide river ripples
 image.alt.en: A wide river with ripples
 image.alt.vi: Dòng sông rộng gợn sóng
+feedback.en: Look! Can you see ripples moving along?
+feedback.vi: Em nhìn xem, có gợn sóng đang trôi đi không?
 
 #### item tray_sea
 label.en: Sea
@@ -333,23 +344,10 @@ group: tray_water
 image.brief: Dùng lại hình `tray_sea` ở bài `nui-song-va-bien/dat-lien-va-bien`. Từ khoá tìm ảnh (EN): open sea horizon
 image.alt.en: Wide blue water to the sky
 image.alt.vi: Nước xanh mênh mông tới chân trời
-
-#### item tray_tunnel
-label.en: Road tunnel
-label.vi: Đường hầm
-group: tray_made
-image.brief: [ảnh] Cửa một đường hầm cho xe xuyên qua núi: vòm bê tông nhẵn, con đường nhựa có vạch kẻ đi vào trong tối, sườn núi có cây phía trên; không xe, không người; không biển báo, biển tên hầm, chữ, số. Ảnh ngang có khoảng trống (món Chơi vuông, thẻ hai lựa chọn 17:10 câu q5). Từ khoá tìm ảnh (EN): road tunnel entrance mountain; tunnel portal road; highway tunnel entrance
-image.alt.en: A road going into a hill
-image.alt.vi: Con đường dẫn vào trong núi
-> Ảnh mới (kệ, câu q5). Món bẫy giống nhóm "Cave": cũng là lối tối dẫn vào núi, nhưng do người đào. `alt` không có chữ "people", "make" · "người", "làm ra" vì câu q5 hỏi "Which one did people make?".
-
-#### item tray_pool
-label.en: Swimming pool
-label.vi: Bể bơi
-group: tray_made
-image.brief: Dùng lại hình `tray_pool` ở bài `nui-song-va-bien/dat-lien-va-bien`. Từ khoá tìm ảnh (EN): empty outdoor swimming pool
-image.alt.en: An empty swimming pool
-image.alt.vi: Bể bơi vắng người
+feedback.en: Look! Could a boat sail here?
+feedback.vi: Em nhìn xem, thuyền đi ở đây được không?
+> `feedback` sáu thẻ sáu tới tám từ EN, chỉ chỗ cần nhìn, không chứa chữ của tên giỏ đúng ở EN lẫn VI ("cave", "hang"; "high", "land", "đất", "cao"; "water", "nước"). Câu quả đồi, dòng sông, biển giống bài 1 (cùng ảnh, cùng ý). Hai thẻ hang thuộc giỏ đầu nên không bao giờ bị từ chối (vẫn cần `feedback`); núi, đồi bị chạm sai khi giỏ "Cave" mở; sông, biển khi giỏ "Cave" hay "High land" mở. Câu ngọn núi khác bài 1 ("steep, rocky sides"): ở giỏ hang, chữ "rocky" dễ kéo bé về phía vách đá của hang.
+> SK-071 bước 2 (29/11): bỏ hai thẻ bẫy `tray_tunnel` (brief gốc chuyển sang lựa chọn `q5_tunnel`) và `tray_pool`. Designer chuyển mục `tray.tray_tunnel` → `q5.q5_tunnel` (cùng ảnh, cùng crop: ảnh đang có cả khung vuông và 17:10), bỏ `tray.tray_pool`; thêm ba mục giỏ `tray.tray_caves`, `tray.tray_high`, `tray.tray_water`.
 
 ## Quiz
 
@@ -506,24 +504,22 @@ id: 91014189-11ae-406c-bcd0-70b8902f86da
 format: single_choice
 version: 1
 dok: 2
-prompt.en: Which one did people make?
-prompt.vi: Cái nào do người làm ra?
+prompt.en: Which space inside rock did nature make?
+prompt.vi: Khoảng trống nào trong đá do tự nhiên tạo ra?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
 image.alt.en: A bamboo fence in a garden
 image.alt.vi: Hàng rào tre trước khu vườn
 hint.en: Look closely at the walls and floor.
 hint.vi: Em nhìn kỹ vách và nền nhé.
-explanation_correct.en: Yes! People dug it for cars to pass.
-explanation_correct.vi: Đúng rồi! Người ta đào hầm cho xe đi qua.
-explanation_wrong.en: The answer is the tunnel. People dug it.
-explanation_wrong.vi: Đáp án là đường hầm. Người ta đào ra nó.
-> DOK 2: so hai lối tối dẫn vào núi, phân biệt tự nhiên với do người làm (nguyên tắc N1, như nhóm bẫy cả chủ đề). Hai ảnh bé đã gặp hôm nay (ô Cave, kệ Chơi). `alt` đáp án không có chữ của câu hỏi. Gợi ý chỉ chỗ nhìn (vách, nền), không nói "bê tông", "đường".
-> Phản hồi lựa chọn hang chỉ tả điều thấy (vách đá gồ ghề), không nói hang hình thành thế nào.
+explanation_correct.en: Yes! A cave is a big space inside rock.
+explanation_correct.vi: Đúng rồi! Hang là một khoảng trống lớn bên trong đá.
+explanation_wrong.en: The answer is the cave. People dug the tunnel.
+explanation_wrong.vi: Đáp án là hang động. Đường hầm do người đào.
+> **E2 29/11 tối (SK-082 danh sách Quiz Explorer, #9 6·q5):** câu cũ "Which one did people make?" (không gắn ý chính, `—`) thay bằng câu hỏi ý chính một (6.1, trước chỉ có câu DOK 1), có từ `core` "rock". `## Lộ trình` ghi câu 5 là `single_choice`: câu mới **giữ SC**, giữ hai lựa chọn (hang, đường hầm), đáp án đổi sang hang. Câu thay, giữ `id` cũ của ô (gắn lại 29/11 đêm), cần `tts` `prompt`, giải thích, `feedback` (hang nay đúng, không cần `feedback`; đường hầm cần `feedback` mới). Đáp án đúng nay ở chỗ một trong file.
+> DOK 2: cả hai là khoảng trống trong đá; bé phải nhìn vách, nền (đá gồ ghề tự nhiên hay vòm bê tông nhẵn, đường nhựa) để chọn cái tự nhiên tạo ra, đúng ý chính một. Gợi ý chỉ chỗ nhìn, không nói "bê tông", "đường".
 
 #### option q5_cave
-correct: false
-feedback.en: This cave has rough, wild rock walls.
-feedback.vi: Hang này có vách đá gồ ghề, tự nhiên.
+correct: true
 label.en: cave
 label.vi: hang động
 image.brief: Dùng lại hình `explore_cave`. Từ khoá tìm ảnh (EN): cave entrance limestone
@@ -531,12 +527,16 @@ image.alt.en: A dark opening in a rocky hill
 image.alt.vi: Cửa tối trong vách núi đá
 
 #### option q5_tunnel
-correct: true
+correct: false
+feedback.en: People dug this tunnel for cars.
+feedback.vi: Người ta đào đường hầm này cho xe đi.
 label.en: tunnel
 label.vi: đường hầm
-image.brief: Dùng lại hình `tray_tunnel`. Từ khoá tìm ảnh (EN): road tunnel entrance mountain
+image.brief: [ảnh] Cửa một đường hầm cho xe xuyên qua núi: vòm bê tông nhẵn, con đường nhựa có vạch kẻ đi vào trong tối, sườn núi có cây phía trên; không xe, không người; không biển báo, biển tên hầm, chữ, số. Ảnh ngang có khoảng trống (thẻ hai lựa chọn 17:10). Từ khoá tìm ảnh (EN): road tunnel entrance mountain; tunnel portal road; highway tunnel entrance
 image.alt.en: A road going into a hill
 image.alt.vi: Con đường dẫn vào trong núi
+> Hình gốc của bài (SK-071 bước 2, 29/11: brief gốc chép từ thẻ `tray_tunnel` của khay cũ, đã bỏ). `alt` không có chữ "people", "make" · "người", "làm ra" vì câu hỏi là "Which one did people make?". Designer chuyển mục `tray.tray_tunnel` sang `q5.q5_tunnel`, cùng ảnh.
+> SK-071 bước 2: đường hầm không còn ở Chơi, nên đáp án là ảnh mới duy nhất cạnh ảnh hang quen (`_topic.md` Quy ước hình số ba). Không sửa Quiz lượt này; PM chọn ở SK-071 (Lô bước 2, chủ đề `nui-song-va-bien`, mục "Kiểm Quiz"). *(E2 29/11 tối: đáp án nay là hang (ảnh quen), đường hầm là lựa chọn sai, nên hết chỗ "đáp án là ảnh mới duy nhất".)*
 
 ### q6
 id: 11546322-7c20-446b-a7ee-8e9b1fbcba20
@@ -558,7 +558,7 @@ explanation_wrong.en: This is false. Some caves are huge.
 explanation_wrong.vi: Câu này sai. Có hang rất rộng.
 feedback_true.en: Some caves have a whole river inside.
 feedback_true.vi: Có hang rộng tới mức có cả dòng sông bên trong.
-> Câu misconception (`caves_are_small`), bằng hình, DOK 2: bé nghĩ hang là cái lỗ nhỏ trong vách đá sẽ chạm gật đầu. Câu chỉ kiểm một việc: hang có thể rất rộng không. Hình là cửa hang (vật bé phải nghĩ tới), không phải ảnh hang khổng lồ, để hình không làm bằng chứng thay cho việc nhớ. `explanation_correct` là đúng câu `correction` ở `_topic.md`. Gợi ý trỏ một cảnh quen của ô Huge caves (thuyền vào hang), không trỏ câu chính ô đó.
+> Câu misconception (`caves_are_small`), bằng hình, DOK 2: bé nghĩ hang là cái lỗ nhỏ trong vách đá sẽ chạm ngón cái lên. Câu chỉ kiểm một việc: hang có thể rất rộng không. Hình là cửa hang (vật bé phải nghĩ tới), không phải ảnh hang khổng lồ, để hình không làm bằng chứng thay cho việc nhớ. `explanation_correct` là đúng câu `correction` ở `_topic.md`. Gợi ý trỏ một cảnh quen của ô Huge caves (thuyền vào hang), không trỏ câu chính ô đó.
 
 ## Từ vựng
 
@@ -651,12 +651,27 @@ image.alt.vi: Khu rừng trong lòng hang khổng lồ
 - **An toàn** (khuyến nghị 7): người trong ảnh ở xa, đi theo đoàn trên lối đi có sẵn.
 - **Dùng lại trong chủ đề:** bài 1 `tray_mountain`, `tray_hill`, `tray_sea`, `tray_pool`; bài 2 `explore_cool` (w2); bài 3 `explore_plain` (w3, q4); bài 4 `explore_river` (kệ, q1); bài 5 `explore_island` (w1).
 - **Dùng lại chủ đề khác:** `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha` `w1` (hàng rào tre); `goi-ten-va-nhom-dong-vat/oc-bach-tuoc-va-con-vat-bien` `q3` (bãi biển, câu q4).
-- **Màu:** Học: Cave `nau_dat`, Dark and cool `cham`, Stalactites `vang_hoe`, Huge caves `gi_dong`. Chơi: Hang `gi_dong`, Đất cao `nau_dat`, Nơi có nước `cham`, Do người làm ra `do_son`.
+- **SK-071 bước 2 (29/11):** `tray_pool` không còn dùng ở bài này; ảnh đường hầm nay ở `q5_tunnel` (nơi giữ brief gốc). **Ảnh giỏ, không ảnh mới:** giỏ "Cave" `explore_big_cave` (ô Học; crop thấy lòng hang và người bé xíu); giỏ "High land" `explore_cool` (bài 2, như giỏ bài 1); giỏ "Water" `explore_lake` (bài 4, như giỏ bài 1). Thẻ cùng giỏ: cửa hang, nhũ đá (giỏ hang); ngọn núi, quả đồi (giỏ đất cao); dòng sông, biển (giỏ nước).
+- **Số chỗ dùng mỗi ảnh trong bài** (luật 7 tối đa ba chỗ), các ảnh của màn giỏ; chốt sau `images check`:
+
+  | Ảnh (gốc) | Chỗ dùng trong bài | Số chỗ |
+  | --- | --- | --- |
+  | `explore_big_cave` lòng hang | ô Học, giỏ "Cave" | 2 |
+  | `nui-va-doi/explore_cool` biển mây | w2, giỏ "High land" | 2 |
+  | `song-va-ho/explore_lake` hồ lặng | giỏ "Water" | 1 |
+  | `explore_cave` cửa hang | ô Học, thẻ, q1, q5, q6, từ `cave` | sáu (từ trước, không do giỏ; SK-077) |
+  | `tray_mountain` đỉnh núi | thẻ, q3, q4 | 3 |
+  | `tray_hill` quả đồi | thẻ, q1, w3 | 3 |
+  | `song-va-ho/explore_river` sông | thẻ, q1 | 2 |
+  | `tray_sea` biển | thẻ | 1 |
+  | `q5_tunnel` đường hầm (trước `tray_tunnel`) | q5 | 1 (trước hai) |
+- **Màu:** Học: Cave `nau_dat`, Dark and cool `cham`, Stalactites `vang_hoe`, Huge caves `gi_dong`. Giỏ: Hang `gi_dong`, Đất cao `nau_dat`, Nơi có nước `cham` (nhóm Do người làm ra `do_son` đã bỏ).
 
 ## Ghi chú cho dev
 
-- **Block và format:** Học `explore_groups` bốn nhóm + `word_list` (cave, rock). Chơi `build_tray` ba chỗ, ba nhóm `required`, một nhóm `limit`, tám món. Khởi động `true_false` (w1 Đúng, w2 Sai), `single_choice` (w3, hai lựa chọn). Quiz `single_choice` (q1 ba lựa chọn; q3, q5 hai lựa chọn), `true_false` (q2 Đúng, q6 Sai), `order_sequence` (q4, ba thẻ). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`caves_are_small`). Không có `labels` ở câu `true_false`.
-- **Màn Chơi, ví dụ để kiểm (SK-072, `fill_no_limit`):** Cửa hang, Ngọn núi, Dòng sông → `balanced`; Cửa hang, Nhũ đá, Biển → `balanced`; Ngọn núi, Quả đồi, Biển → `balanced` (không có hang); Nhũ đá, Quả đồi (hai món) → `start`; đưa Đường hầm hay Bể bơi vào → món bị từ chối, trượt về kệ, app đọc `has_limited`, khay không đổi.
+- **Block và format:** Học `explore_groups` bốn nhóm + `word_list` (cave, rock). Chơi `sort_into_groups` (SK-071 bước 2): ba giỏ (`tray_caves`, `tray_high`, `tray_water`, theo thứ tự mở), sáu thẻ, không món bẫy. Khởi động `true_false` (w1 Đúng, w2 Sai), `single_choice` (w3, hai lựa chọn). Quiz `single_choice` (q1 ba lựa chọn; q3, q5 hai lựa chọn), `true_false` (q2 Đúng, q6 Sai), `order_sequence` (q4, ba thẻ). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`caves_are_small`). Không có `labels` ở câu `true_false`.
+- **Màn Chơi, ví dụ để kiểm (`sort_into_groups`, từng giỏ một):** mở màn → `start`, giỏ "Cave" mở; chạm Ngọn núi → thẻ về kệ, đọc `feedback` ("Look at its pointy top in the sky."); chạm Cửa hang, Nhũ đá → giỏ đóng, giỏ "High land" mở; chạm Biển → thẻ về kệ, đọc `feedback` ("Look! Could a boat sail here?"); chạm Ngọn núi, Quả đồi → giỏ đóng, giỏ "Water" mở; chạm Dòng sông, Biển → `done` và mũi tên sang Quiz. Bài ba giỏ, sáu thẻ: dùng được để kiểm iPad.
+- **Khoá ảnh đổi chỗ:** `tray_tunnel` → `q5_tunnel` (bài này).
 - **Khởi động:** w1 → `nui-song-va-bien/bai-bien-dao-va-vinh`, w2 → `nui-song-va-bien/nui-va-doi`, w3 → `nui-song-va-bien/dong-bang-va-ruong-lua` (ba bài có id sẵn).
 - **Thẻ thưởng:** `son_doong_card` (dự phòng `phong_nha_card`, rồi `stalactite_card`), bộ `landforms`, `rarity: rare`.
 - **Từ EN có thể ngoài Starters/Movers:** cave, rock, stalactite, stalactites, torch, damp, drips, hall, huge, tunnel, dug, Phong Nha, Son Doong, jungle. Nghe thử giọng EN đọc "Phong Nha", "Son Doong", "stalactites"; giọng VI đọc "Sơn Đoòng", "nhũ đá", "gồ ghề", "nhỏ giọt".

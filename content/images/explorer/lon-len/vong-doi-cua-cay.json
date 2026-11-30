@@ -38,16 +38,6 @@
       },
       "note": "Designer (agent) 19/11, SK-053: hàng cây đậu tương (Glycine max) cuối vụ đã khô vàng nâu, quả đậu khô còn trên thân, chưa gặt (USDA, ảnh công). Khác loài với hoa và quả đậu xanh (Vigna radiata) của bài: không có ảnh đậu xanh khô cả cây đủ rõ hợp giấy phép (ảnh ruộng đậu xanh cuối vụ của Judgefloro còn quá xanh). Hình gốc của chủ đề."
     },
-    "tray.tray_tomato": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Cross_section_of_Cherry_Nebula_tomato_2017_F.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Cross_section_of_Cherry_Nebula_tomato_2017_F.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Cross section of Cherry Nebula tomato 2017 F",
-      "author": "Fructibus",
-      "license": "CC0 1.0",
-      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-      "note": "Designer (agent) 19/11, SK-053: quả cà chua bi bổ đôi, thấy hạt, nền trắng."
-    },
     "w1": {
       "same_as": "tray.tray_bud",
       "lesson": "cay-quanh-em/cay-co-hoa-re-than-la-hoa"
@@ -65,41 +55,8 @@
       "lesson": "lon-len/con-vat-doi-hinh-dang"
     },
     "learn.explore.explore_seedling": {
-      "same_as": "tray.tray_seedling",
+      "same_as": "vocab.soil",
       "lesson": "cay-quanh-em/cay-moc-len-tu-hat"
-    },
-    "tray.tray_beans": {
-      "same_as": "learn.explore.explore_seeds",
-      "lesson": "cay-quanh-em/cay-moc-len-tu-hat"
-    },
-    "tray.tray_marble": {
-      "same_as": "tray.tray_marble",
-      "lesson": "sinh-vat-song-o-dau/dang-song-da-chet-chua-tung-song"
-    },
-    "tray.tray_bean_seedling": {
-      "same_as": "tray.tray_seedling",
-      "lesson": "cay-quanh-em/cay-moc-len-tu-hat"
-    },
-    "tray.tray_pods": {
-      "same_as": "learn.explore.explore_pods"
-    },
-    "tray.tray_jackfruit_seeds": {
-      "same_as": "learn.explore.explore_jackfruit_seeds",
-      "lesson": "cay-quanh-em/cay-moc-len-tu-hat"
-    },
-    "tray.tray_stone": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Beach_pebble.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Beach_pebble.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "A pebble on the sand",
-      "author": "Foncea ( talk )",
-      "license": "CC0 1.0",
-      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-      "note": "Designer (agent) 19/11, SK-053: chép mục gốc discoverer/ho-hap/vi-sao-ta-phai-tho w1.w1_stone (same_as không sang nhóm tuổi khác)."
-    },
-    "tray.tray_young_plants": {
-      "same_as": "learn.explore.explore_plants",
-      "lesson": "sinh-vat-song-o-dau/vat-song-hay-khong-song"
     },
     "q1": {
       "same_as": "w1",
@@ -123,35 +80,13 @@
       "same_as": "learn.explore.explore_dry"
     },
     "q4": {
-      "same_as": "w1",
-      "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha"
-    },
-    "q4.q4_flowers": {
-      "same_as": "learn.explore.explore_flowers"
-    },
-    "q4.q4_seeds": {
-      "same_as": "learn.explore.explore_seeds",
-      "lesson": "cay-quanh-em/cay-moc-len-tu-hat"
-    },
-    "q4.q4_seedling": {
-      "same_as": "tray.tray_seedling",
-      "lesson": "cay-quanh-em/cay-moc-len-tu-hat"
+      "same_as": "vocab.soil",
+      "lesson": "cay-quanh-em/cay-moc-len-tu-hat",
+      "note": "designer 29/11 đêm (SK-082 E2b): theo brief `vocab.soil` (cay-quanh-em/cay-moc-len-tu-hat)"
     },
     "q5": {
       "same_as": "w1",
       "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha"
-    },
-    "q5.q5_carrot": {
-      "same_as": "q1.q1_carrot",
-      "lesson": "cay-quanh-em/rau-qua-ta-an-la-phan-nao-cua-cay"
-    },
-    "q5.q5_mango": {
-      "same_as": "q3.q3_mango",
-      "lesson": "cay-quanh-em/cay-co-hoa-re-than-la-hoa"
-    },
-    "q5.q5_spinach": {
-      "same_as": "vocab.vegetable",
-      "lesson": "cay-quanh-em/rau-qua-ta-an-la-phan-nao-cua-cay"
     },
     "q6": {
       "same_as": "learn.explore.explore_seeds",
@@ -193,10 +128,111 @@
       "note": "Designer (agent) 19/11 lượt 2, SK-053 (tester B5): chép mục learn.explore.explore_seeds của cay-quanh-em/cay-moc-len-tu-hat kèm khung thẻ từ 2:1, dải giữa đống hạt đậu xanh."
     },
     "vocab.fruit": {
-      "same_as": "tray.tray_tomato"
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Cross_section_of_Cherry_Nebula_tomato_2017_F.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Cross_section_of_Cherry_Nebula_tomato_2017_F.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Cross section of Cherry Nebula tomato 2017 F",
+      "author": "Fructibus",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "note": "Designer (agent) 19/11, SK-053: quả cà chua bi bổ đôi, thấy hạt, nền trắng. Designer 29/11 chiều (SK-080): khoá cũ tray.tray_tomato (khay bỏ), ảnh gốc nay ở từ fruit."
     },
     "reward.bean_card": {
       "same_as": "learn.explore.explore_pods"
+    },
+    "arrange.arrange_seeds": {
+      "same_as": "learn.explore.explore_seeds",
+      "lesson": "cay-quanh-em/cay-moc-len-tu-hat",
+      "note": "Designer 29/11 chiều (SK-080): thẻ ráp hình 1:1; ảnh gốc đã gần vuông (lệch ≤ 5 %), dùng lại nguyên crop."
+    },
+    "arrange.arrange_seedling": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Pinto_Bean_Plant_Growth.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/40/Pinto_Bean_Plant_Growth.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Pinto Bean Plant Growth",
+      "author": "Datadoggieein",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0,
+        "top": 0.17,
+        "width": 0.68,
+        "height": 0.5097
+      },
+      "note": "Designer 29/11 chiều (SK-080): thẻ ráp hình, crop vuông 1:1 (cây đậu con hai lá trong chậu, lấy từ ảnh gốc dọc) từ ảnh của cay-quanh-em/cay-moc-len-tu-hat vocab.soil; ghi đủ nguồn vì same_as không mang crop riêng."
+    },
+    "arrange.arrange_flowers": {
+      "same_as": "learn.explore.explore_flowers",
+      "note": "Designer 29/11 chiều (SK-080): thẻ ráp hình 1:1; ảnh gốc đã gần vuông (lệch ≤ 5 %), dùng lại nguyên crop."
+    },
+    "arrange.arrange_pods": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:09042jfVigna_radiata_plantations_Baliuag_Philippines_Monngo_mungofvf_30.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/20/09042jfVigna_radiata_plantations_Baliuag_Philippines_Monngo_mungofvf_30.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Open mung bean pod with seeds",
+      "author": "Judgefloro",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0.2,
+        "top": 0,
+        "width": 0.75,
+        "height": 1
+      },
+      "note": "Designer 29/11 chiều (SK-080): thẻ ráp hình, crop vuông 1:1 (quả đậu tách đôi thấy hạt ở giữa) từ ảnh của lon-len/vong-doi-cua-cay learn.explore.explore_pods; ghi đủ nguồn vì same_as không mang crop riêng."
+    },
+    "arrange.arrange_dry": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Mike_Starkey_Soybean_Harvest_(52490323112).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/07/Mike_Starkey_Soybean_Harvest_%2852490323112%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Dry bean plants at harvest time",
+      "author": "USDAgov",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Mike_Starkey_Soybean_Harvest_(52490323112).jpg",
+      "crop": {
+        "left": 0.567,
+        "top": 0.2,
+        "width": 0.391,
+        "height": 0.2607
+      },
+      "note": "Designer 29/11 tối (SK-080): thẻ ráp hình, crop vuông 1:1 sát một thân đậu khô có chùm quả khô treo dọc thân (phía trên giữa ảnh), thay cho cả ruộng; từ ảnh của learn.explore.explore_dry; ghi đủ nguồn vì same_as không mang crop riêng. Ảnh gốc không có cây nào đứng riêng: crop vẫn khó đọc thì cần ảnh mới (một cây đậu già khô có quả, nền trơn)."
+    },
+    "q5.q5_flowers": {
+      "source": "Openverse/iNaturalist",
+      "openverse_id": "50dcc9d3-2a86-45c1-af3c-c071bc8cd6b3",
+      "source_url": "https://www.inaturalist.org/photos/152113094",
+      "file_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/152113094/original.jpeg",
+      "title": "Vigna radiata",
+      "author": "Agnes Trekker",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0.0,
+        "top": 0.2905,
+        "width": 1.0,
+        "height": 0.419
+      },
+      "note": "designer 29/11 đêm (SK-082 E2b): bản cắt khung 5:2 (thẻ lựa chọn) của ảnh lon-len/vong-doi-cua-cay learn.explore.explore_flowers; ghi đủ nguồn vì same_as không mang crop riêng."
+    },
+    "q5.q5_seeds": {
+      "same_as": "learn.explore.explore_pods",
+      "note": "designer 29/11 đêm (SK-082 E2b): theo brief `learn.explore.explore_pods`"
+    },
+    "q5.q5_stems": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Mike_Starkey_Soybean_Harvest_(52490323112).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/07/Mike_Starkey_Soybean_Harvest_%2852490323112%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Dry bean plants at harvest time",
+      "author": "USDAgov",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Mike_Starkey_Soybean_Harvest_(52490323112).jpg",
+      "crop": {
+        "left": 0.0,
+        "top": 0.4002,
+        "width": 1.0,
+        "height": 0.2667
+      },
+      "note": "designer 29/11 đêm (SK-082 E2b): bản cắt khung 5:2 (thẻ lựa chọn) của ảnh lon-len/vong-doi-cua-cay learn.explore.explore_dry; ghi đủ nguồn vì same_as không mang crop riêng."
     }
   }
 }

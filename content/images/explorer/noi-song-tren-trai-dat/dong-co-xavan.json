@@ -197,58 +197,12 @@
       "note": "SK-048 (designer 16/11): đồng cỏ xavan khô vàng lúc bình minh, một cây ở xa (vườn quốc gia Kruger, Nam Phi, mùa đông khô); không con vật, không khói, lửa. Hình gốc của chủ đề. Crop 4:3 cho hình câu đúng/sai q2."
     },
     "q3": {
-      "same_as": "w1",
-      "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha"
-    },
-    "q3.q3_sloth": {
-      "same_as": "q3.q3_sloth",
-      "lesson": "noi-song-tren-trai-dat/rung-ngap-man-va-dam-lay"
-    },
-    "q3.q3_crab": {
-      "same_as": "q3.q3_crab",
-      "lesson": "noi-song-tren-trai-dat/rung-ngap-man-va-dam-lay"
-    },
-    "q3.q3_herd": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Wildebeest_migration_(7513599090).jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/77/Wildebeest_migration_%287513599090%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Wildebeest migration (7513599090)",
-      "author": "shankar s. from Dubai, united arab emirates",
-      "license": "CC BY 2.0",
-      "license_url": "https://creativecommons.org/licenses/by/2.0",
-      "crop": {
-        "left": 0,
-        "top": 0.2,
-        "width": 1,
-        "height": 0.6
-      },
-      "note": "SK-048 (designer 16/11): đàn linh dương đầu bò rất đông đứng sát nhau trên đồng cỏ Maasai Mara (Kenya) mùa di cư, vài con ngựa vằn ở xa; không sông, không thú săn mồi, không xe. Ảnh toàn cảnh Serengeti của William Warby đã thử nhưng chỉ cao 349 px sau khi tải bản 1280 px của Commons, nên đổi. Hình gốc của chủ đề. Crop thẻ ba lựa chọn 5:2."
+      "same_as": "learn.explore.explore_herd",
+      "note": "designer 29/11 đêm (SK-082 E2b): theo brief `learn.explore.explore_herd`"
     },
     "q4": {
-      "same_as": "w1",
-      "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha"
-    },
-    "q4.q4_giraffe": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Lascar_Giraffes_-_Nairobi_National_Park_(4540802988).jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Lascar_Giraffes_-_Nairobi_National_Park_%284540802988%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Lascar Giraffes - Nairobi National Park (4540802988)",
-      "author": "Jorge Láscar from Australia",
-      "license": "CC BY 2.0",
-      "license_url": "https://creativecommons.org/licenses/by/2.0",
-      "crop": {
-        "left": 0.27,
-        "top": 0,
-        "width": 0.664,
-        "height": 1
-      },
-      "note": "SK-048 (designer 16/11): chép mục gốc `tray.tray_africa` ở discoverer/be-mat-trai-dat/cac-chau-luc-va-dai-duong; hươu cao cổ ở vườn quốc gia Nairobi (CC BY 2.0, giữ tên gốc). Crop vuông cho thẻ xếp q4: cả con hươu, cắt gần hết cây keo bên trái (cây làm thước đo)."
-    },
-    "q4.q4_zebra": {
-      "same_as": "tray.tray_zebra"
-    },
-    "q4.q4_elephant": {
-      "same_as": "tray.tray_elephant"
+      "same_as": "tray.tray_zebra",
+      "note": "designer 29/11 đêm (SK-082 E2b): theo brief `tray.tray_zebra`"
     },
     "q5": {
       "same_as": "w1",
@@ -337,6 +291,18 @@
     },
     "reward.giraffe_card": {
       "same_as": "learn.explore.explore_giraffe"
+    },
+    "tray.tray_leaves": {
+      "same_as": "learn.explore.explore_wild",
+      "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha"
+    },
+    "tray.tray_grass": {
+      "same_as": "learn.explore.explore_plants",
+      "lesson": "goi-ten-va-nhom-dong-vat/con-vat-an-gi"
+    },
+    "tray.tray_meat": {
+      "same_as": "tray.tray_croc",
+      "lesson": "noi-song-tren-trai-dat/bac-cuc"
     }
   }
 }

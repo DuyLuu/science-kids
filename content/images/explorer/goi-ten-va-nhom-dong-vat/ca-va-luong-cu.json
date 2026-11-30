@@ -317,22 +317,6 @@
     "q4": {
       "same_as": "q1"
     },
-    "q4.q4_frog": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Dendropsophus_microcephalus_-_calling_male_(Cope,_1886)_2.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Dendropsophus_microcephalus_-_calling_male_%28Cope%2C_1886%29_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Dendropsophus microcephalus - calling male (Cope, 1886) 2",
-      "author": "Brian Gratwicke",
-      "license": "CC BY 2.0",
-      "license_url": "https://creativecommons.org/licenses/by/2.0",
-      "crop": {
-        "left": 0.29,
-        "top": 0.0,
-        "width": 0.6613,
-        "height": 1.0
-      },
-      "note": "SK-071 đợt 4 (designer 27/11): ếch cây đực đang kêu, phồng túi kêu dưới cằm, nhìn ngang, thấy cả con và bốn chân (khác loài, khác góc với ếch nhìn thẳng của ô Học). Không có ảnh ếch đang kêu ở mép nước hợp lệ; con này ngồi trên lá khô. Crop 1:1 cho thẻ thứ tự."
-    },
     "q4.q4_eggs": {
       "source": "Wikimedia Commons",
       "source_url": "https://commons.wikimedia.org/wiki/File:Frog_spawn_Haukipudas_Oulu_20220515.jpg",
@@ -342,28 +326,12 @@
       "license": "CC0 1.0",
       "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
       "crop": {
-        "left": 0.1844,
-        "top": 0.0579,
-        "width": 0.6413,
-        "height": 0.8542
+        "left": 0,
+        "top": 0.244,
+        "width": 1,
+        "height": 0.533
       },
-      "note": "SK-043 (designer 13/11): crop cho khung thẻ thứ tự 1:1, con vật nằm trọn trong khung."
-    },
-    "q4.q4_tadpole": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Tadpole_-_Flickr_-_GregTheBusker.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/21/Tadpole_-_Flickr_-_GregTheBusker.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Tadpole - Flickr - GregTheBusker",
-      "author": "Greg Schechter from San Francisco, USA",
-      "license": "CC BY 2.0",
-      "license_url": "https://creativecommons.org/licenses/by/2.0",
-      "crop": {
-        "left": 0.2,
-        "top": 0.03,
-        "width": 0.64,
-        "height": 0.8533
-      },
-      "note": "SK-071 đợt 4 (designer 27/11): một nòng nọc đã mọc hai chân sau, đuôi còn dài, bơi trong nước trong, nhìn từ trên xuống (khác ảnh đàn nòng nọc của ô Học). Crop 1:1 cho thẻ thứ tự."
+      "note": "designer 29/11 tối: q4 nay là single_choice 3 lựa chọn (khung 5:2); crop dải ngang qua đám trứng. Thẻ vuông dùng arrange.arrange_eggs"
     },
     "q5": {
       "own": {
@@ -502,17 +470,90 @@
       "note": "SK-071 đợt 4 (designer 27/11): cùng ảnh q4_tadpole, crop 2:1 cho thẻ Từ mới."
     },
     "reward.frog_card": {
-      "same_as": "q4.q4_frog"
+      "same_as": "arrange.arrange_frog"
     },
-    "tray.tray_fish": {
+    "arrange.arrange_eggs": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Frog_spawn_Haukipudas_Oulu_20220515.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/12/Frog_spawn_Haukipudas_Oulu_20220515.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Frog spawn Haukipudas Oulu 20220515",
+      "author": "Estormiz",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0.234,
+        "top": 0.156,
+        "width": 0.531,
+        "height": 0.707
+      },
+      "note": "designer 29/11 tối (SK-081 cycle vòng đời ếch, khung arrange_card 1:1): cùng ảnh q4_eggs, cắt cận đám trứng thấy chấm đen"
+    },
+    "arrange.arrange_tadpole": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Tadpoles-338633.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Tadpoles-338633.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Tadpoles-338633",
+      "author": "Huskyherz",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0.117,
+        "top": 0.118,
+        "width": 0.43,
+        "height": 0.649
+      },
+      "note": "designer 29/11 tối (SK-081 cycle vòng đời ếch, khung arrange_card 1:1): cùng ảnh explore_tadpoles, cắt cận ba con thấy đầu tròn và đuôi"
+    },
+    "q4.q4_hen_eggs": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Chicken_eggs_in_nest_(4782183732).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/78/Chicken_eggs_in_nest_%284782183732%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Chicken eggs in nest (4782183732)",
+      "author": "brittgow",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0,
+        "top": 0.19,
+        "width": 1,
+        "height": 0.533
+      },
+      "note": "designer 29/11 tối: cùng ảnh explore_eggs bài chim-va-bo-sat, crop 5:2 cho lựa chọn q4"
+    },
+    "q4.q4_carp": {
       "same_as": "learn.explore.explore_fish"
     },
-    "tray.tray_amph": {
-      "same_as": "learn.explore.explore_tadpoles"
+    "arrange.arrange_legs": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Tadpole_-_Flickr_-_GregTheBusker.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/21/Tadpole_-_Flickr_-_GregTheBusker.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Tadpole - Flickr - GregTheBusker",
+      "author": "Greg Schechter from San Francisco, USA",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.2,
+        "top": 0.03,
+        "width": 0.64,
+        "height": 0.8533
+      },
+      "note": "designer 29/11 tối (SK-081 cycle vòng đời ếch, khung arrange_card 1:1): chuyển từ q4.q4_tadpole (cùng ảnh, crop vuông có sẵn)"
     },
-    "tray.tray_goldfish": {
-      "same_as": "tray.tray_goldfish",
-      "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha"
+    "arrange.arrange_frog": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Dendropsophus_microcephalus_-_calling_male_(Cope,_1886)_2.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Dendropsophus_microcephalus_-_calling_male_%28Cope%2C_1886%29_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Dendropsophus microcephalus - calling male (Cope, 1886) 2",
+      "author": "Brian Gratwicke",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.29,
+        "top": 0.0,
+        "width": 0.6613,
+        "height": 1.0
+      },
+      "note": "designer 29/11 tối (SK-081 cycle vòng đời ếch, khung arrange_card 1:1): chuyển từ q4.q4_frog (cùng ảnh, crop vuông có sẵn)"
     }
   }
 }

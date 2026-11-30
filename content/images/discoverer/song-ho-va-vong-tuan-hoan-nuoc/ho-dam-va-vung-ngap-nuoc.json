@@ -83,9 +83,36 @@
       "license_url": "https://creativecommons.org/licenses/by/4.0",
       "note": "SK-068 (designer 24/11). Ted.ns (CC BY 4.0), Khanty-Mansi, Nga (Tây Xi-bia, châu Á; không phải ảnh vệ tinh). Brief ghi ngoài châu Á: PM xem. Câu tả ảnh thật: \"A curved, heart-shaped lake beside a winding river, from above\" · \"Hồ cong hình móng ngựa cạnh dòng sông uốn khúc, nhìn từ trên cao\"."
     },
-    "tray.tray_rapids": {
-      "same_as": "explore_signs",
-      "lesson": "nuoc-doi-dang/khong-khi-o-quanh-ta"
+    "tray.tray_glacier": {
+      "same_as": "learn.explore.explore_glacier",
+      "lesson": "nuoc-doi-dang/bang-o-hai-cuc-va-tren-nui-cao",
+      "note": "SK-079 (content-editor 29/11, nháp; designer xem lại): ảnh giỏ 'Do sông băng', cùng ảnh câu w3."
+    },
+    "tray.tray_volcano": {
+      "same_as": "learn.explore.explore_erupt",
+      "lesson": "be-mat-trai-dat/nui-lua",
+      "note": "SK-079 (content-editor 29/11, nháp; designer xem lại): ảnh giỏ 'Do núi lửa', cùng ảnh thẻ từ q2_volcano."
+    },
+    "tray.tray_river": {
+      "same_as": "learn.explore.explore_recall",
+      "lesson": "song-ho-va-vong-tuan-hoan-nuoc/song-bat-dau-tu-dau",
+      "note": "SK-079 (content-editor 29/11, nháp; designer xem lại): ảnh giỏ 'Do sông', sông uốn khúc Costa Rica của ô Học bài 1."
+    },
+    "tray.tray_great_lakes": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hurricane_River_Flowing_into_Lake_Superior_(6a2cb927-d675-41b2-8804-17308b627143).JPG",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Hurricane_River_Flowing_into_Lake_Superior_%286a2cb927-d675-41b2-8804-17308b627143%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Hurricane River Flowing into Lake Superior",
+      "author": "NPS",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Hurricane_River_Flowing_into_Lake_Superior_(6a2cb927-d675-41b2-8804-17308b627143).JPG",
+      "note": "SK-079 (content-editor 29/11, nháp): thẻ 'Ngũ Đại Hồ'. Chép nguồn mục tray.tray_lake_end của song-ho-va-vong-tuan-hoan-nuoc/song-bat-dau-tu-dau (khay bài 1 sẽ bỏ ở SK-080). Chưa có crop: designer cắt vuông cho thẻ giỏ. Câu tả ảnh thật: \"A small river running over rocks into a big lake\" · \"Con sông nhỏ chảy qua đá đổ vào một hồ lớn\". Designer 29/11 chiều: crop vuông 1:1 cho thẻ giỏ, giữ cả mặt hồ phía xa và dòng sông đổ vào.",
+      "crop": {
+        "left": 0.14,
+        "top": 0,
+        "width": 0.75,
+        "height": 1
+      }
     },
     "tray.tray_crater": {
       "same_as": "learn.explore.explore_hollow"
@@ -99,22 +126,6 @@
       "license": "Public domain",
       "license_url": "https://commons.wikimedia.org/wiki/File:Kenai_Glacier_and_Glacial_Lake.jpg",
       "note": "SK-068 (designer 24/11). USFWS / Steve Hillebrand (PD), Skilak Glacier, A-lát-xca. Câu tả ảnh thật: \"A grey-green lake with ice chunks below a glacier\" · \"Hồ xanh xám có tảng băng nhỏ dưới chân sông băng\"."
-    },
-    "tray.tray_falls": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Small_Waterfall_near_Virginia_Falls_(54005567295).jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Small_Waterfall_near_Virginia_Falls_%2854005567295%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Small Waterfall near Virginia Falls (54005567295)",
-      "author": "GlacierNPS",
-      "license": "Public domain",
-      "license_url": "https://commons.wikimedia.org/wiki/File:Small_Waterfall_near_Virginia_Falls_(54005567295).jpg",
-      "crop": {
-        "left": 0.2,
-        "top": 0,
-        "width": 0.6667,
-        "height": 1
-      },
-      "note": "SK-068 designer sửa theo tester vòng 2 (25/11). GlacierNPS (PD), thác nhỏ gần Virginia Falls, Glacier NP: nước đổ qua những bậc đá nhiều lớp xuống vũng nước, rừng thông phía trên; không người, lối đi. Mục riêng thay tray_waterfall của dai-duong/song-va-thuy-trieu (StockSnap 960w, cắt vuông còn 639 px; luật 1). Cắt vuông. Nguồn 6007x4005. Câu tả ảnh thật: \"A waterfall pouring over rock steps into a pool\" · \"Thác nước đổ qua những bậc đá xuống vũng nước\"."
     },
     "tray.tray_bien_ho": {
       "composed": {
@@ -294,6 +305,54 @@
       "license": "Public domain",
       "license_url": "https://commons.wikimedia.org/wiki/File:Group_of_Waterfowl_Flying_up_from_a_Prairie_Pond_Lake_Andes_Wetland_Management_District_South_Dakota_(52391325880).jpg",
       "note": "SK-068 (designer 24/11). USFWS Mountain-Prairie (PD), Lake Andes. Không thấy mặt nước phản chiếu như brief. Câu tả ảnh thật: \"A big flock of ducks taking off over a wetland\" · \"Đàn vịt trời lớn bay lên trên vùng ngập nước\"."
+    },
+    "w1.w1_settle": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Meandering_river_aerial_photography.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/47/Meandering_river_aerial_photography.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Meandering river aerial photography",
+      "author": "Hillebrand Steve, U.S. Fish and Wildlife Service",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Meandering_river_aerial_photography.jpg",
+      "crop": {
+        "left": 0,
+        "top": 0.3,
+        "width": 1,
+        "height": 0.6
+      },
+      "note": "Designer 29/11 chiều (SK-080 Khởi động mới): lựa chọn 3 thẻ Discoverer, crop 5:2 (bãi cát bồi trong khúc sông) từ ảnh của song-ho-va-vong-tuan-hoan-nuoc/song-boi-dat learn.explore.explore_settle; ghi đủ nguồn vì same_as không mang crop riêng."
+    },
+    "w1.w1_float": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:The_Breaking_Up_of_the_Ice_on_the_Teno_River_-_51260424877.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/The_Breaking_Up_of_the_Ice_on_the_Teno_River_-_51260424877.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "The Breaking Up of the Ice on the Teno River - 51260424877",
+      "author": "Ninara",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.0556,
+        "top": 0.42,
+        "width": 0.8888,
+        "height": 0.534
+      },
+      "note": "Designer 29/11 chiều (SK-080 Khởi động mới): lựa chọn 3 thẻ Discoverer, crop 5:2 (băng trôi trên mặt nước) từ ảnh của nuoc-doi-dang/the-ran-long-va-khi learn.explore.explore_three; ghi đủ nguồn vì same_as không mang crop riêng."
+    },
+    "w1.w1_freeze": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Frozen_Lake_Superior_shoreline_(6264ee06-e64a-49e9-ac7f-0e8d9dc53694).JPG",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/32/Frozen_Lake_Superior_shoreline_%286264ee06-e64a-49e9-ac7f-0e8d9dc53694%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Frozen Lake Superior shoreline",
+      "author": "NPS",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Frozen_Lake_Superior_shoreline_(6264ee06-e64a-49e9-ac7f-0e8d9dc53694).JPG",
+      "crop": {
+        "left": 0,
+        "top": 0.4,
+        "width": 1,
+        "height": 0.5333
+      },
+      "note": "Designer 29/11 chiều (SK-080 Khởi động mới): lựa chọn 3 thẻ Discoverer, crop 5:2 (mặt hồ đóng băng nứt) từ ảnh của nuoc-doi-dang/bang-tan-nuoc-dong-bang learn.explore.explore_freeze; ghi đủ nguồn vì same_as không mang crop riêng."
     }
   }
 }

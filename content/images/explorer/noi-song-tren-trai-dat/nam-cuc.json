@@ -153,8 +153,9 @@
       "same_as": "learn.explore.explore_walrus",
       "lesson": "noi-song-tren-trai-dat/bac-cuc"
     },
-    "tray.tray_adelie": {
-      "same_as": "learn.explore.explore_sea_food"
+    "tray.tray_in_antarctic": {
+      "same_as": "learn.explore.explore_land",
+      "note": "SK-071 (content-editor 29/11 chiều): ảnh giỏ \"In the Antarctic\" đổi từ chim cánh cụt Adélie (q5, giống thẻ chim cánh cụt hoàng đế) sang ô Học Icy land. Designer xem crop vuông."
     },
     "q1": {
       "same_as": "w1",
@@ -203,18 +204,6 @@
       "note": "SK-048 (designer 16/11): một con chim cánh cụt hoàng đế trưởng thành đứng một mình trên băng, nhìn ngang (iNaturalist, CC0, quan sát hoang dã). Mọi crop bỏ con chim nhỏ màu trắng ở góc dưới trái. Hình gốc của chủ đề. Crop 4:3 cho hình câu đúng/sai q2."
     },
     "q3": {
-      "same_as": "w1",
-      "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha"
-    },
-    "q3.q3_forest": {
-      "same_as": "q3.q3_forest",
-      "lesson": "sinh-vat-song-o-dau/noi-song-cua-con-vat"
-    },
-    "q3.q3_pond": {
-      "same_as": "q3.q3_pond",
-      "lesson": "noi-song-tren-trai-dat/bac-cuc"
-    },
-    "q3.q3_sea": {
       "source": "Wikimedia Commons",
       "source_url": "https://commons.wikimedia.org/wiki/File:Atlantic_Ocean_Waves_(54369360806).jpg",
       "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Atlantic_Ocean_Waves_%2854369360806%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -222,13 +211,7 @@
       "author": "Michael Gaylard from Horsham, UK",
       "license": "CC BY 2.0",
       "license_url": "https://creativecommons.org/licenses/by/2.0",
-      "crop": {
-        "left": 0,
-        "top": 0.15,
-        "width": 1,
-        "height": 0.7072
-      },
-      "note": "SK-048 (designer 16/11): chép mục gốc `tray.tray_atlantic` ở discoverer/be-mat-trai-dat/cac-chau-luc-va-dai-duong (same_as không sang được nhóm tuổi khác); sóng lớn giữa đại dương, không tàu. Crop thẻ ba lựa chọn 5:2."
+      "note": "designer 29/11 đêm (SK-082 E2b): chép mục `tray.tray_atlantic` ở discoverer/be-mat-trai-dat/cac-chau-luc-va-dai-duong (same_as không qua nhóm tuổi; brief `tray_atlantic`)."
     },
     "q4": {
       "same_as": "w1",
@@ -300,8 +283,9 @@
       "note": "SK-048 (designer 16/11): chim cánh cụt Adélie (mỏ đen, vòng trắng quanh mắt) đứng ở mép băng sát biển có băng trôi, Nam Cực; một con, không người, không tàu. Hình gốc của chủ đề. Crop 4:3 cho hình câu đúng/sai."
     },
     "q6": {
-      "same_as": "q5",
-      "lesson": "noi-song-tren-trai-dat/bac-cuc"
+      "same_as": "q6",
+      "lesson": "noi-song-tren-trai-dat/bac-cuc",
+      "note": "designer 29/11 đêm (SK-082 E2b): trỏ q6 (ảnh gốc chuyển từ q5)."
     },
     "vocab.antarctic": {
       "source": "Wikimedia Commons",
@@ -344,6 +328,10 @@
     },
     "reward.emperor_penguin_card": {
       "same_as": "tray.tray_emperor"
+    },
+    "tray.tray_in_arctic": {
+      "same_as": "learn.explore.explore_fox",
+      "lesson": "noi-song-tren-trai-dat/bac-cuc"
     }
   }
 }

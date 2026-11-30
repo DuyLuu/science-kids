@@ -52,46 +52,6 @@
       "license_url": "https://creativecommons.org/licenses/by/2.0",
       "note": "SK-068 (designer 24/11). Winky (CC BY 2.0), Torres del Paine, Chi-lê. Câu tả ảnh thật: \"A blue lake below snowy, jagged peaks and white clouds\" · \"Hồ xanh dưới những đỉnh núi nhọn phủ tuyết và mây trắng\"."
     },
-    "tray.tray_hail": {
-      "same_as": "explore_ice",
-      "lesson": "thoi-tiet-va-thien-tai/giong-sam-va-set"
-    },
-    "tray.tray_sea": {
-      "same_as": "tray_deep_ocean",
-      "lesson": "da-va-dat/vo-trai-dat"
-    },
-    "tray.tray_stream": {
-      "same_as": "tray_stream",
-      "lesson": "be-mat-trai-dat/dat-va-nuoc-tren-trai-dat"
-    },
-    "tray.tray_peak_cloud": {
-      "same_as": "tray_peak_cloud",
-      "lesson": "nuoc-doi-dang/suong-may-va-giot-nuoc"
-    },
-    "tray.tray_dunes": {
-      "same_as": "tray_desert",
-      "lesson": "da-va-dat/cac-loai-dat-o-viet-nam"
-    },
-    "tray.tray_rain": {
-      "same_as": "q2.q2_rain",
-      "lesson": "nuoc-doi-dang/nong-len-lanh-di"
-    },
-    "tray.tray_lake": {
-      "same_as": "tray_lake",
-      "lesson": "be-mat-trai-dat/dat-va-nuoc-tren-trai-dat"
-    },
-    "tray.tray_cloud": {
-      "same_as": "explore_cloudy",
-      "lesson": "thoi-tiet-va-thien-tai/nang-mua-gio-may"
-    },
-    "tray.tray_river": {
-      "same_as": "explore_water",
-      "lesson": "be-mat-trai-dat/dat-va-nuoc-tren-trai-dat"
-    },
-    "tray.tray_snow": {
-      "same_as": "q3_snow",
-      "lesson": "nuoc-doi-dang/bang-tan-nuoc-dong-bang"
-    },
     "q1": {
       "same_as": "tray_lake",
       "lesson": "be-mat-trai-dat/dat-va-nuoc-tren-trai-dat"
@@ -304,6 +264,141 @@
       "license": "CC BY 2.0",
       "license_url": "https://creativecommons.org/licenses/by/2.0",
       "note": "SK-068 (designer 24/11). Dmitry Karyshev (CC BY 2.0), Sochi. Không thuyền, chữ. Câu tả ảnh thật: \"A curtain of rain falling from clouds onto the sea\" · \"Màn mưa rơi từ mây xuống biển\"."
+    },
+    "arrange.arrange_sea": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Northern_coast_Crete_rocks_waves_detail.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Northern_coast_Crete_rocks_waves_detail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Northern coast Crete rocks waves detail",
+      "author": "Jebulon",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0.25,
+        "top": 0,
+        "width": 0.6006,
+        "height": 1
+      },
+      "note": "Designer 29/11 chiều (SK-080): thẻ ráp hình, crop vuông 1:1 (sóng vỗ bờ đá ở giữa) từ ảnh của song-ho-va-vong-tuan-hoan-nuoc/song-bat-dau-tu-dau q3.q3_waves; ghi đủ nguồn vì same_as không mang crop riêng."
+    },
+    "arrange.arrange_vapour": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Single_dandelion_seed_in_the_water_and_trees_and_a_dramatic_sky_in_the_blurry_background_(51145067415).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Single_dandelion_seed_in_the_water_and_trees_and_a_dramatic_sky_in_the_blurry_background_%2851145067415%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Single dandelion seed in the water and trees and a dramatic sky in the blurry background (51145067415)",
+      "author": "Ivan Radic",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0,
+        "top": 0.1475,
+        "width": 1,
+        "height": 0.7486
+      },
+      "note": "Designer 29/11 chiều (SK-080): thẻ ráp hình, crop vuông 1:1 (vũng nước đang khô, nền đất nứt) từ ảnh của nuoc-doi-dang/nuoc-bay-hoi learn.explore.explore_evaporate; ghi đủ nguồn vì same_as không mang crop riêng."
+    },
+    "arrange.arrange_cloud": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Cumulus_congestus_clouds_(27075262952).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Cumulus_congestus_clouds_%2827075262952%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Cumulus congestus clouds (27075262952)",
+      "author": "HO JJ from Taipei, Taiwan",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {"left": 0.2, "top": 0, "width": 0.667, "height": 1},
+      "note": "Designer 29/11 tối (SK-080): thẻ ráp hình đổi từ tray_peak_cloud (đỉnh núi lẫn mây, khó đọc ở cỡ kho) sang đám mây trắng trời xanh của be-mat-trai-dat/dat-va-nuoc-tren-trai-dat q2.q2_cloud; crop vuông 1:1 cả chiều cao quanh tháp mây chính; ghi đủ nguồn vì same_as không mang crop riêng."
+    },
+    "arrange.arrange_river": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Klamath_River_mouth_aerial_view.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/91/Klamath_River_mouth_aerial_view.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Klamath River mouth aerial view",
+      "author": "U.S. Army Corps of Engineers, photographer not specified or unknown",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Klamath_River_mouth_aerial_view.jpg",
+      "crop": {
+        "left": 0.1,
+        "top": 0,
+        "width": 0.667,
+        "height": 1
+      },
+      "note": "Designer 29/11 chiều (SK-080): thẻ ráp hình, crop vuông 1:1 (sông đổ ra biển ở giữa) từ ảnh của be-mat-trai-dat/dat-va-nuoc-tren-trai-dat learn.explore.explore_water; ghi đủ nguồn vì same_as không mang crop riêng."
+    },
+    "q5.q5_drops": {
+      "same_as": "tray.tray_dew_grass",
+      "lesson": "nuoc-doi-dang/suong-may-va-giot-nuoc",
+      "note": "Designer 29/11 chiều (SK-080): thẻ ráp hình 1:1; ảnh gốc đã gần vuông (lệch ≤ 5 %), dùng lại nguyên crop."
+    },
+    "q5.q5_puddle": {
+      "same_as": "tray.tray_puddle",
+      "lesson": "da-va-dat/duoi-lop-dat-la-gi",
+      "note": "Designer 29/11 chiều (SK-080): thẻ ráp hình 1:1; ảnh gốc đã gần vuông (lệch ≤ 5 %), dùng lại nguyên crop."
+    },
+    "q5.q5_pond": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:N%C3%A9nuphars_%26_roseaux_@_%C3%89tang_de_Crosagny_@_Albens_(50866215626).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/71/N%C3%A9nuphars_%26_roseaux_%40_%C3%89tang_de_Crosagny_%40_Albens_%2850866215626%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Nénuphars & roseaux @ Étang de Crosagny @ Albens (50866215626)",
+      "author": "Guilhem Vellut from Annecy, France",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.12,
+        "top": 0,
+        "width": 0.75,
+        "height": 1
+      },
+      "note": "Designer 29/11 chiều (SK-080): thẻ ráp hình, crop vuông 1:1 (mặt ao có lá súng, bờ lau sậy) từ ảnh của song-ho-va-vong-tuan-hoan-nuoc/ho-dam-va-vung-ngap-nuoc q2; ghi đủ nguồn vì same_as không mang crop riêng."
+    },
+    "q5.q5_lake": {
+      "same_as": "learn.explore.explore_recall",
+      "lesson": "song-ho-va-vong-tuan-hoan-nuoc/ho-dam-va-vung-ngap-nuoc",
+      "note": "Designer 29/11 chiều (SK-080): thẻ ráp hình 1:1; ảnh gốc đã gần vuông (lệch ≤ 5 %), dùng lại nguyên crop."
+    },
+    "arrange.background_image": {
+      "own": {
+        "file": "content/images/own/song-ho-va-vong-tuan-hoan-nuoc/vong-tuan-hoan-cua-nuoc.arrange.background_image.jpg",
+        "method": "drawn"
+      },
+      "title": "Sea, rising vapour, rain clouds and a river around a loop",
+      "note": "Designer 29/11 chiều (SK-080 đợt 0): nền bảng cycle 5:6 (854×1024), xuất từ design/play-ui/export/arrange-bg/vong-tuan-hoan-nuoc.svg bằng sharp, bóng paperE nướng sẵn; không chữ, không mũi tên."
+    },
+    "w1.w1_groundwater": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Lost_Maples_Spring_2022.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Lost_Maples_Spring_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Lost Maples Spring 2022",
+      "author": "Larry D. Moore",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "crop": {
+        "left": 0.3,
+        "top": 0.47,
+        "width": 0.5625,
+        "height": 0.4
+      },
+      "note": "Designer 29/11 chiều (SK-080 Khởi động mới): lựa chọn 3 thẻ Discoverer, crop 5:2 (mạch nước rỉ dưới tảng đá và vũng nước) từ ảnh của song-ho-va-vong-tuan-hoan-nuoc/nuoc-ngam q2.q2_groundwater; ghi đủ nguồn vì same_as không mang crop riêng."
+    },
+    "w1.w1_ice": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Frozen_Lake_Superior_shoreline_(6264ee06-e64a-49e9-ac7f-0e8d9dc53694).JPG",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/32/Frozen_Lake_Superior_shoreline_%286264ee06-e64a-49e9-ac7f-0e8d9dc53694%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Frozen Lake Superior shoreline",
+      "author": "NPS",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Frozen_Lake_Superior_shoreline_(6264ee06-e64a-49e9-ac7f-0e8d9dc53694).JPG",
+      "crop": {
+        "left": 0,
+        "top": 0.4,
+        "width": 1,
+        "height": 0.5333
+      },
+      "note": "Designer 29/11 chiều (SK-080 Khởi động mới): lựa chọn 3 thẻ Discoverer, crop 5:2 (mặt hồ đóng băng nứt) từ ảnh của nuoc-doi-dang/bang-tan-nuoc-dong-bang learn.explore.explore_freeze; ghi đủ nguồn vì same_as không mang crop riêng."
+    },
+    "w1.w1_rock": {
+      "same_as": "q1.q1_bedrock",
+      "lesson": "da-va-dat/duoi-lop-dat-la-gi",
+      "note": "Designer 29/11 chiều (SK-080 Khởi động mới): crop gốc đã là 5:2, dùng lại."
     }
   }
 }

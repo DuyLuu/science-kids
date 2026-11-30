@@ -206,66 +206,50 @@ term_keys: compare, grain, magnifying_glass
 
 ## Chơi
 
-> Bé chọn ba hòn đá trông khác nhau: một hòn có hạt lấp lánh, một hòn có lỗ nhỏ, một hòn có từng lớp. Không được chọn thứ chỉ trông giống đá.
-> - Ba món bẫy theo `_topic.md`, mỗi món giống một nhóm: miếng bọt biển có lỗ (giống nhóm Có lỗ nhỏ), khúc gỗ có vòng gỗ như từng lớp (giống nhóm Có từng lớp), cục đường phèn lấp lánh (giống nhóm Hạt lấp lánh).
-> - Nhãn món là tên đá (ý chính ba: mỗi loại đá có tên riêng); nhãn ba món bẫy là tên đồ vật, cùng một dạng. `alt` mẫu đá chỉ tả màu, không tả hạt, lỗ hay lớp (Quy ước hình mục năm), kể cả `tray_dark_rock` dùng lại của *Núi lửa*.
-> - Cả kệ là ảnh chụp; sáu mẫu đá cùng nền kem của Bộ mẫu đá.
+> Xếp vào ba giỏ cùng lúc (`sort_into_groups`, SK-079, 29/11, nháp AI; thay khay `build_tray` đã bỏ ở SK-078). Bé xếp sáu mẫu đá vào ba giỏ theo vẻ ngoài: có hạt (đá hoa cương xám, hồng), có lỗ nhỏ (đá bọt, đá ba-dan), có từng lớp (đá phiến, sa thạch). Thẻ sai không vào giỏ; xếp hết sáu thẻ là xong. Dùng ngay ý chính hai (hạt, lỗ, lớp) và ý chính ba (nhãn thẻ là tên đá).
+> **Bỏ ba món bẫy** (bọt biển, khúc gỗ, đường phèn; nhóm `limit` "Not rocks"), theo luật giỏ: không món bẫy, không nhóm `limit` (SK-071 Quyết định 2, SK-079 mục B). Ý "thứ chỉ trông giống đá" đã có câu q5 hỏi (đường phèn, bọt biển, hòn cuội), nên không cần đề xuất câu Quiz mới.
+> - Nhãn thẻ là tên đá, không nói hạt, lỗ hay lớp, nên bé phải nhìn ảnh. `alt` mẫu đá chỉ tả màu (Quy ước hình mục năm), kể cả `tray_dark_rock` dùng lại của *Núi lửa*.
+> - Ảnh giỏ: ba ảnh ô Học (`granite`, `pumice`, `tray_sandstone`) chính là ảnh thẻ, nên **không dùng được** (ảnh giỏ không trùng ảnh thẻ). Giỏ dùng lại ba hình vẽ đồ ăn của câu q2: hạt gạo (Grains), bánh bò nhiều lỗ (Tiny holes), bánh da lợn nhiều lớp (Layers; ô Học "like a layer cake"). Giỏ là hình vẽ, thẻ là ảnh mẫu đá, nên giỏ và thẻ khác hẳn nhau. *(PM chốt qua đêm, Duy xem lại: câu q2 "Granite has lots of shiny {1}" sẽ có thẻ hạt gạo bé đã thấy ở giỏ; câu q2 vẫn là DOK 1 nhớ lại, nên chấp nhận.)*
+> - Sáu thẻ là ảnh chụp, cùng nền kem của Bộ mẫu đá.
 
 ### tray
 id: f233b344-8136-4ac7-b556-0a64787d0e18
-type: build_tray
+type: sort_into_groups
 version: 1
-prompt.en: Find three rocks that look different
-prompt.vi: Tìm ba hòn đá trông khác nhau
-capacity: 3
-success_when: all_required_and_no_limit
-messages.start.en: Pick rocks with grains, with holes and with layers.
-messages.start.vi: Em chọn đá có hạt, đá có lỗ và đá có từng lớp nhé.
-messages.full.en: No more room! Tap one to take it off.
-messages.full.vi: Hết chỗ rồi! Em chạm vào để bỏ ra nhé.
-messages.balanced.en: Great! Three rocks, three different looks.
-messages.balanced.vi: Tuyệt! Ba hòn đá, ba vẻ ngoài khác nhau.
-messages.has_limited.en: That is not a rock. It only looks like one.
-messages.has_limited.vi: Thứ đó không phải đá. Nó chỉ trông giống đá thôi.
-messages.missing.tray_shiny.en: You still need a rock with shiny grains.
-messages.missing.tray_shiny.vi: Em còn thiếu một hòn đá có hạt lấp lánh.
-messages.missing.tray_holes.en: You still need a rock with tiny holes.
-messages.missing.tray_holes.vi: Em còn thiếu một hòn đá có lỗ nhỏ.
-messages.missing.tray_layers.en: You still need a rock with layers.
-messages.missing.tray_layers.vi: Em còn thiếu một hòn đá có từng lớp.
+prompt.en: Sort the rocks by how they look.
+prompt.vi: Em xếp các hòn đá theo vẻ ngoài nhé.
+messages.start.en: Look closely at each rock. Grains, holes or layers?
+messages.start.vi: Em nhìn kỹ từng hòn đá. Có hạt, có lỗ, hay có lớp?
+> 29/11 (SK-079, Duy chốt: màn giỏ Discoverer chỉ tự đọc `start`): vế "What do you see?" chưa nói tiêu chí xếp; đổi thành ba điều cần tìm (tên ba giỏ). Chín từ EN. Chữ mới, cần clip.
+messages.done.en: Great! Rocks can have grains, holes or layers.
+messages.done.vi: Tuyệt! Đá có thể có hạt, có lỗ hoặc có từng lớp.
+> `prompt` bảy từ, `start` hai câu sáu và bốn từ, `done` tám từ. `start` không nêu tên giỏ. `done` mới (chữ `balanced` cũ "Three rocks, three different looks" không còn đúng với sáu thẻ): là ý chính hai. **Chạy lại `tts`** cho `prompt`, `start`, `done`.
+> Bỏ `capacity`, `success_when`, `messages.full`, `messages.has_limited`, `messages.missing.*`.
 
 #### group tray_shiny
-label.en: Shiny grains
-label.vi: Hạt lấp lánh
+label.en: Grains
+label.vi: Có hạt
 color: vang_hoe
-role: required
+image.brief: Dùng lại hình `q2_grains`. Từ khoá tìm ảnh (EN): white rice grains close up
+image.alt.en: Grains of rice
+image.alt.vi: Những hạt gạo
 
 #### group tray_holes
 label.en: Tiny holes
 label.vi: Có lỗ nhỏ
 color: do_son
-role: required
+image.brief: Dùng lại hình `q2_holes`. Từ khoá tìm ảnh (EN): banh bo honeycomb cake cross section
+image.alt.en: A steamed cake full of holes
+image.alt.vi: Bánh bò có nhiều lỗ
 
 #### group tray_layers
 label.en: Layers
 label.vi: Có từng lớp
 color: cham
-role: required
-
-#### group tray_not_rocks
-label.en: Not rocks
-label.vi: Không phải đá
-color: nau_dat
-role: limit
-
-#### item tray_sponge
-label.en: Sponge
-label.vi: Miếng bọt biển
-group: tray_not_rocks
-image.brief: [ảnh] Miếng bọt biển rửa bát (xanh, hồng), chụp gần thấy rõ nhiều lỗ nhỏ, đặt trên nền trơn; không có nhãn hiệu, không có chữ. Câu q5 dùng lại ảnh này. Từ khoá tìm ảnh (EN): yellow kitchen sponge close up
-image.alt.en: A kitchen sponge
-image.alt.vi: Miếng bọt biển rửa bát
-> Theo hình designer 11/11: không có ảnh bọt biển vàng hợp lệ; ảnh bọt biển xanh, hồng (CC BY 2.0), brief và `alt` đổi theo.
+image.brief: Dùng lại hình `q2_layers`. Từ khoá tìm ảnh (EN): layered steamed cake slices
+image.alt.en: Layered cakes on plates
+image.alt.vi: Bánh nhiều lớp trên đĩa
+> Tên giỏ "Grains" · "Có hạt" theo tên ô Học (trước là "Shiny grains" · "Hạt lấp lánh"; hạt gạo trong ảnh giỏ không lấp lánh). Khoá giỏ `tray_shiny` giữ.
 
 #### item tray_granite
 label.en: Grey granite
@@ -274,6 +258,8 @@ group: tray_shiny
 image.brief: Dùng lại hình `granite`. Từ khoá tìm ảnh (EN): granite rock sample
 image.alt.en: A grey rock
 image.alt.vi: Hòn đá màu xám
+feedback.en: Look closely at the little spots of colour.
+feedback.vi: Em nhìn kỹ những đốm màu nhỏ trên đá nhé.
 
 #### item tray_slate
 label.en: Slate
@@ -282,6 +268,8 @@ group: tray_layers
 image.brief: [sơ đồ ghép ảnh] Bộ mẫu đá: khối đá phiến xám sẫm (ảnh James St. John, CC BY 2.0) tách khỏi nền ảnh gốc, đặt giữa nền trắng ngà chung, có bóng mềm; mép đá thấy rõ nhiều tấm mỏng chồng lên nhau (câu q4 hỏi bé nhìn ra "nhiều tấm mỏng"); không có nhãn số, thước, tay người, chữ; không dùng ảnh mái lợp đá phiến. Câu q4, hình ghép câu q6, bài ba câu q4, bài năm (từ slate, câu q3) dùng lại hình này. Từ khoá tìm ảnh (EN): slate rock sample
 image.alt.en: A dark grey rock
 image.alt.vi: Hòn đá màu xám sẫm
+feedback.en: Look at this rock from the side.
+feedback.vi: Em nhìn hòn đá này từ phía bên cạnh nhé.
 
 #### item tray_pumice
 label.en: Pumice
@@ -290,15 +278,8 @@ group: tray_holes
 image.brief: Dùng lại hình `pumice`. Từ khoá tìm ảnh (EN): pumice rock sample
 image.alt.en: A pale grey rock
 image.alt.vi: Hòn đá màu xám nhạt
-
-#### item tray_log
-label.en: Log
-label.vi: Khúc gỗ
-group: tray_not_rocks
-image.brief: [ảnh] Mặt cắt nhiều khúc gỗ tròn xếp chồng, thấy rõ các vòng gỗ như từng lớp; không có chữ. Từ khoá tìm ảnh (EN): cut log cross section tree rings
-image.alt.en: Cut logs
-image.alt.vi: Những khúc gỗ đã cưa
-> Theo hình designer 11/11: ảnh mặt cắt nhiều khúc gỗ (CC0); `alt` đổi theo. Nhãn "Log" · "Khúc gỗ" giữ.
+feedback.en: Look closely. What is all over its surface?
+feedback.vi: Em nhìn kỹ. Khắp mặt hòn đá có gì?
 
 #### item tray_pink_granite
 label.en: Pink granite
@@ -307,6 +288,8 @@ group: tray_shiny
 image.brief: [sơ đồ ghép ảnh] Bộ mẫu đá: mẫu đá hoa cương hồng lấm tấm hạt hồng, trắng, đen (ảnh James St. John, CC BY 2.0) tách khỏi nền ảnh gốc, đặt giữa nền trắng ngà chung, có bóng mềm; thấy rõ các hạt lấp lánh; không có nhãn số, thước, tay người, chữ. Câu q4 (lựa chọn sai), bài ba câu w1 và bài bốn câu q1 (hình câu hỏi) dùng lại hình này. Từ khoá tìm ảnh (EN): pink granite rock sample
 image.alt.en: A pink rock
 image.alt.vi: Hòn đá màu hồng
+feedback.en: What are the pink, white and black bits?
+feedback.vi: Những mẩu hồng, trắng và đen kia là gì?
 
 #### item tray_dark_rock
 label.en: Basalt
@@ -315,17 +298,9 @@ group: tray_holes
 image.brief: Dùng lại hình `tray_dark_rock` ở bài `be-mat-trai-dat/nui-lua`. Từ khoá tìm ảnh (EN): basalt vesicular rock sample
 image.alt.en: A dark rock
 image.alt.vi: Hòn đá sẫm màu
-> `alt` đổi so với chỗ gốc ("A dark rock with tiny holes" · "Hòn đá sẫm màu có lỗ nhỏ"), vì nhóm đang hỏi chính là "có lỗ nhỏ".
-
-#### item tray_rock_sugar
-label.en: Sugar crystal
-label.vi: Cục đường phèn
-group: tray_not_rocks
-image.brief: [ảnh] Đường phèn trắng trong, góc cạnh, lấp lánh, chụp gần; không có bao bì, không có chữ. Câu q5, bài bốn (món bẫy và câu q2) dùng lại ảnh này. Từ khoá tìm ảnh (EN): rock sugar crystal lump
-image.alt.en: Clear lumps
-image.alt.vi: Mấy cục trong suốt
-> Theo hình designer 11/11: ảnh cận cảnh đường phèn (CC BY 2.0) thấy nhiều cục; `alt` đổi theo. Nhãn "Sugar crystal" · "Cục đường phèn" giữ.
-> Nhãn EN là "Sugar crystal", không dùng "rock sugar" (tên tiếng Anh thường gặp) để trong nhóm "Not rocks" không có món mang chữ "rock".
+feedback.en: This rock was once lava. What did bubbles leave?
+feedback.vi: Đá này từng là dung nham. Bọt khí đã để lại gì?
+> `alt` đổi so với chỗ gốc ("A dark rock with tiny holes" · "Hòn đá sẫm màu có lỗ nhỏ"), vì giỏ đang hỏi chính là "có lỗ nhỏ".
 
 #### item tray_sandstone
 label.en: Sandstone
@@ -334,7 +309,10 @@ group: tray_layers
 image.brief: [sơ đồ ghép ảnh] Bộ mẫu đá: ảnh cận cảnh mặt sa thạch vàng nâu có vân sọc song song (ảnh James St. John, CC BY 2.0), cắt theo hình một hòn đá, thêm sáng tối nhẹ và bóng, đặt giữa nền trắng ngà chung (không có ảnh mẫu cầm tay hợp lệ); thấy rõ vân lớp và mặt sần hạt cát; không có nhãn số, thước, tay người, chữ. Ô Học explore_layers, câu q3, bài ba (thẻ câu q2), bài năm (từ sandstone, câu q3, câu q6), bài sáu câu w1, bài bảy (thẻ q2) dùng lại hình này. Từ khoá tìm ảnh (EN): sandstone rock sample layers
 image.alt.en: A yellow-brown rock
 image.alt.vi: Hòn đá màu vàng nâu
+feedback.en: Look at the stripes. How did they pile up?
+feedback.vi: Em nhìn các vân sọc. Chúng chồng lên nhau thế nào?
 > [CẦN KIỂM] "sa thạch" hay "đá cát kết" theo sách (bảng Tên gọi ở `_topic.md`).
+> `feedback` sáu thẻ bảy tới chín từ EN, chỉ cách nhìn (đốm màu, mặt đá, mép bên, vân sọc), không gọi tên giỏ. Thẻ đá phiến nói "from the side", không lặp gợi ý "edge" của câu q4.
 
 ## Quiz
 
@@ -571,9 +549,10 @@ feedback.en: People make sugar crystals from cane sugar.
 feedback.vi: Đường phèn do người nấu từ đường mía.
 label.en: sugar crystal
 label.vi: cục đường phèn
-image.brief: Dùng lại hình `tray_rock_sugar`. Từ khoá tìm ảnh (EN): rock sugar crystal lump
+image.brief: [ảnh] Đường phèn trắng trong, góc cạnh, lấp lánh, chụp gần; không có bao bì, không có chữ. Cùng ảnh đã chọn cho món Chơi cũ `tray_rock_sugar` (SK-079 bỏ món đó; giữ mục chọn ảnh cũ vì bài lưu kho `04-thang-do-cung-mohs` còn trỏ `tray_rock_sugar`; bài bốn bỏ món bẫy đường phèn ở SK-079). Từ khoá tìm ảnh (EN): rock sugar crystal lump
 image.alt.en: Clear lumps
 image.alt.vi: Mấy cục trong suốt
+> SK-079 (29/11): brief gốc chuyển từ món bẫy `tray_rock_sugar` (đã bỏ) xuống đây; ảnh, nhãn, chữ không đổi. Designer trỏ mục chọn ảnh mới `q5.q5_sugar` về đúng ảnh cũ (CC BY 2.0, cận cảnh nhiều cục).
 
 #### option q5_pebble
 correct: true
@@ -590,9 +569,10 @@ feedback.en: A kitchen sponge is soft and made in factories.
 feedback.vi: Bọt biển rửa bát mềm, do nhà máy làm ra.
 label.en: sponge
 label.vi: miếng bọt biển
-image.brief: Dùng lại hình `tray_sponge`. Từ khoá tìm ảnh (EN): yellow kitchen sponge close up
+image.brief: [ảnh] Miếng bọt biển rửa bát (xanh, hồng), chụp gần thấy rõ nhiều lỗ nhỏ, đặt trên nền trơn; không có nhãn hiệu, không có chữ. Cùng ảnh đã chọn cho món Chơi cũ `tray_sponge` (SK-079 bỏ món đó). Từ khoá tìm ảnh (EN): kitchen sponge close up
 image.alt.en: A kitchen sponge
 image.alt.vi: Miếng bọt biển rửa bát
+> SK-079 (29/11): brief gốc chuyển từ món bẫy `tray_sponge` (đã bỏ) xuống đây; ảnh, nhãn, chữ không đổi. Designer trỏ mục chọn ảnh mới `q5.q5_sponge` về đúng ảnh cũ (CC BY 2.0).
 
 ### q6
 id: 3c05c4da-a72b-4036-beb6-fcbd9f71663d
@@ -709,36 +689,45 @@ image.alt.vi: Đá bọt nổi trên mặt nước
 - **Bộ mẫu đá (gốc ở bài này):** `granite` (đá hoa cương xám), `tray_pink_granite`, `pumice`, `tray_sandstone`, `tray_slate`. Năm mẫu cùng nền kem, cùng góc chụp chéo nhẹ, cùng cỡ trong khung; ảnh khác nền thì tách nền, ghi `changes`. Ảnh `tray_dark_rock` của *Núi lửa* (đá ba-dan) cũng nên đưa về cùng nền này khi đặt cạnh năm mẫu kia (kệ Chơi, câu q3, hình ghép q6); nếu phải làm bản tách nền thì ghi vào file chọn ảnh của bài này.
 - **Ảnh cần tìm (mười bảy):**
   - Học: kính lúp trên hòn đá (`explore_look`).
-  - Chơi: bọt biển vàng, khúc gỗ cưa ngang, cục đường phèn; ba mẫu đá `tray_pink_granite`, `tray_sandstone`, `tray_slate`.
+  - Chơi: ba mẫu đá `tray_pink_granite`, `tray_sandstone`, `tray_slate`. *(SK-079: bọt biển, đường phèn chuyển gốc xuống câu q5; khúc gỗ cưa ngang bỏ, không chỗ nào dùng lại.)*
   - Quiz: bàn bày nhiều hòn đá (`q1`); đèn pin, gương soi để bàn hình chữ nhật (đổi 14/11, A2), kính lúp cán đen (q1); bánh bò, nắm hạt gạo (thẻ q2).
   - Từ vựng: kính lúp (`magnifying_glass`), đá hoa cương xám (`granite`), đá bọt (`pumice`).
   - Thưởng: đá bọt nổi trên mặt nước.
 - **Hình ghép (một):** câu q6, đá ba-dan và đá phiến cạnh nhau, cùng tông xám.
-- **Dùng lại trong bài:** `granite` (ô `explore_grains`, món `tray_granite`, câu q3, từ `grain`); `pumice` (ô `explore_holes`, món `tray_pumice`, câu q3); `tray_sandstone` (ô `explore_layers`, câu q3); `tray_slate` (câu q4, hình ghép q6); `tray_pink_granite` (câu q4); `tray_rock_sugar`, `tray_sponge` (câu q5); `explore_look` (câu q3); `magnifying_glass` (câu q2); `q1` (từ `compare`).
+- **Dùng lại trong bài:** `granite` (ô `explore_grains`, món `tray_granite`, câu q3, từ `grain`); `pumice` (ô `explore_holes`, món `tray_pumice`, câu q3); `tray_sandstone` (ô `explore_layers`, câu q3); `tray_slate` (câu q4, hình ghép q6); `tray_pink_granite` (câu q4); `q2_grains`, `q2_holes`, `q2_layers` (ba giỏ Chơi, SK-079); `explore_look` (câu q3); `magnifying_glass` (câu q2); `q1` (từ `compare`).
+- **Màn giỏ (SK-079):** ba ảnh giỏ là ba hình vẽ đồ ăn của câu q2 (hạt gạo, bánh bò, bánh da lợn), không trùng thẻ. Ảnh ô Học không dùng được vì chính là ảnh thẻ. Khung giỏ gần vuông: hạt gạo, lỗ bánh bò, lớp bánh phải rõ ở cỡ 90 × 78.
+- **Mục chọn ảnh phải giữ:** `tray.tray_rock_sugar` (bài lưu kho `04-thang-do-cung-mohs` còn trỏ khoá này, bài lưu kho không mở ở SK-079). Mục `tray.tray_sponge`, `tray.tray_log` không còn chỗ trỏ; designer chuyển ảnh bọt biển sang `q5.q5_sponge`, ảnh đường phèn sang `q5.q5_sugar`.
+- **Số chỗ dùng mỗi ảnh trong bài** (luật 7 tối đa ba chỗ; SK-079, dự kiến theo brief, chốt sau khi chạy `images check`):
+
+  | Ảnh (gốc) | Chỗ dùng trong bài | Số chỗ |
+  | --- | --- | --- |
+  | `granite` đá hoa cương xám | từ `granite`, ô Học, thẻ, q3_granite, từ `grain` | 5 (quá ba từ trước SK-079, không do giỏ; chuyển SK-077) |
+  | `pumice` đá bọt | từ `pumice`, ô Học, thẻ, q3_pumice | 4 (quá ba từ trước SK-079; chuyển SK-077) |
+  | `tray_sandstone` sa thạch | thẻ, ô Học, q3_sandstone | 3 |
+  | `tray_slate`, `tray_pink_granite` | thẻ, q4 | 2 mỗi ảnh |
+  | `nui-lua/tray_dark_rock` đá ba-dan | thẻ, q3_basalt | 2 |
+  | `q2_grains`, `q2_holes`, `q2_layers` | thẻ q2, giỏ | 2 mỗi ảnh |
+  | `q5_sugar`, `q5_sponge` | q5 | 1 mỗi ảnh |
 - **Dùng lại từ bài khác:** bài một `explore_mountains` (w1, SK-063 thay `explore_around`), `quarry` (w1, q4), `tray_concrete` (w2); bài ba `chalk` (q4, dùng trước khi bài ba có ảnh, cùng một ảnh gốc); *Khủng long* `trai-dat-rat-lau-ve-truoc/q2_rice` (w1); *Bề mặt Trái Đất* `dat-va-nuoc-tren-trai-dat/tray_pond` (w1), `nui-lua/tray_dark_rock` (món Chơi, q3, hình ghép q6), `ben-trong-trai-dat/rock` (q5); *Hô hấp* `vi-sao-ta-phai-tho/w1_stone` (q5).
 - **Khó tìm và phương án thay:**
   - Đá phiến thấy rõ mép tách lớp: nếu ảnh mẫu đá phiến chỉ thấy một mặt phẳng, chọn ảnh chụp chéo có mép. Không dùng ảnh mái lợp đá phiến (để dành bài sáu, và Oak dùng ví dụ mái nhà).
   - Bánh bò: ảnh bánh bò trên Commons ít; thay bằng ảnh lát bánh mì nhiều lỗ hay miếng bánh bông lan cắt ngang (cùng ý "lỗ"), giữ là đồ ăn chụp gần cho cùng kiểu với hai thẻ kia.
   - Kính lúp cán đen ở q1 phải khác ảnh từ vựng (khác kiểu kính hoặc góc chụp).
 - **Cùng kiểu trong một câu:** w1 ba ảnh cảnh rộng ngoài trời; q1 ba hình vẽ dụng cụ; q2 ba hình vẽ đồ ăn; q3, q4 mẫu đá cùng nền trắng ngà; q5 ba ảnh vật chụp gần.
-- **Màu:** Học: nhìn kỹ `gi_dong`, hạt `vang_hoe`, lỗ `do_son`, lớp `cham`. Chơi: hạt lấp lánh `vang_hoe`, có lỗ nhỏ `do_son`, có từng lớp `cham`, nhóm `limit` `nau_dat`.
+- **Màu:** Học: nhìn kỹ `gi_dong`, hạt `vang_hoe`, lỗ `do_son`, lớp `cham`. Giỏ: có hạt `vang_hoe`, có lỗ nhỏ `do_son`, có từng lớp `cham`.
 
 ## Ghi chú cho dev
 
 - **Block và format:**
   - Học: `explore_groups` (`explore`, bốn nhóm), `word_list` (`new_words`, ba từ core).
-  - Chơi: `build_tray` (`tray`): ba chỗ, ba nhóm `required` mỗi nhóm hai món, một nhóm `limit` ba món, chín món.
+  - Chơi: `sort_into_groups` (`tray`, SK-079): ba giỏ cùng lúc (`tray_shiny`, `tray_holes`, `tray_layers`), sáu thẻ (hai mỗi giỏ), không món bẫy; giỏ và thẻ có nhãn chữ EN/VI.
   - Khởi động: `single_choice` (w1), `true_false` (w2, đáp án Sai); cả hai ôn bài một.
   - Quiz: `single_choice` (q1, q4, q5), `fill_blank_bank` (q2), `multi_choice` (q3), `true_false` (q6, `speaker: na`, đáp án Đúng). Bốn format.
   - DOK từ q1 tới q6: 1, 1, 2, 2, 2, 3. Câu có `misconception`: q6, key `rocks_all_look_same`.
 - **Vị trí đáp án đúng:** hết hiệu lực 15/11 (SK-047, app xáo lựa chọn và kho thẻ từ).
 - **Tham chiếu:** `recall_from.lesson` trỏ `da-va-dat/lam-quen-voi-da` (w1, w2); bài một phải có id trước.
 - **`version` (tester SK-063 N1, 22/11):** w1 lên 2 (đổi hình câu hỏi; chữ giữ, nhưng thống nhất cả đợt). Câu, khối khác giữ.
-- **Màn Chơi, ví dụ để kiểm:**
-  - chạm Đá hoa cương hồng, Đá bọt, Sa thạch → đạt;
-  - chạm Cục đường phèn → `has_limited`;
-  - chạm Đá hoa cương xám, Đá hoa cương hồng, Đá phiến (thiếu nhóm có lỗ) → `missing.tray_holes`; chạm Đá ba-dan → `full`; bỏ Đá hoa cương xám, đặt Đá ba-dan → đạt.
-- **Dòng điều kiện màn Chơi:** "Cần đủ Hạt lấp lánh, Có lỗ nhỏ, Có từng lớp · Không phải đá".
+- **Màn Chơi, ví dụ để kiểm (`sort_into_groups`, SK-079):** mở màn → tự đọc `start`; Sa thạch vào giỏ "Có lỗ nhỏ" → thẻ trượt về kệ, hiện `feedback` "Look at the stripes. How did they pile up?"; sai lần hai → giỏ "Có từng lớp" sáng; Đá bọt vào "Có lỗ nhỏ" → thẻ vào giỏ, đọc tên giỏ; xếp hết sáu thẻ → `done`, mũi tên sang Quiz.
 - **Số từ EN trên một màn:**
   - Học khoảng hai mươi tám từ: mục tiêu 8, hướng dẫn 3, bốn nhãn 5, câu dài nhất 10, ô Từ mới 2.
   - Khởi động và Quiz: nhiều nhất là q5 (khoảng mười tám: câu hỏi 14, ba nhãn 4) và q6 (mười tám).

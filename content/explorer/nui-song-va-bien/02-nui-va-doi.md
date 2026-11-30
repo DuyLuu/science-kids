@@ -8,6 +8,7 @@ est_minutes: 6
 sensitive: false
 archived: false
 ai_draft: true
+thinking_tool: cluster
 ---
 
 ## Tiêu đề
@@ -119,7 +120,7 @@ sentence.en: Mountains are very high, with steep sides.
 sentence.vi: Núi rất cao, sườn núi dốc đứng.
 fact.en: Mountain goats can stand on very steep rocks.
 fact.vi: Dê núi đứng vững được trên vách đá rất dốc.
-> [CẦN KIỂM] Dê núi (*Oreamnos americanus*) leo, đứng được trên vách đá rất dốc nhờ móng có đệm bám. Nguồn (đã mở 27/11): National Park Service, "Mountain Goats", https://www.nps.gov/articles/mountain-goats.htm ("Exceptional climbers, mountain goats are often seen on steep, rocky cliffs." · "…allows the goats to grip the rocky ledges and cliffs they inhabit."); Animal Diversity Web (University of Michigan Museum of Zoology), "Oreamnos americanus", https://animaldiversity.org/accounts/Oreamnos_americanus/ ("Mountain goats prefer steep, rocky areas with cliffs or bluffs in alpine or sub-alpine regions."). Link NPS Glacier cũ trả 404. Khớp, không đổi câu.
+> Đã kiểm E2 (nguồn đã dẫn) Dê núi (*Oreamnos americanus*) leo, đứng được trên vách đá rất dốc nhờ móng có đệm bám. Nguồn (đã mở 27/11): National Park Service, "Mountain Goats", https://www.nps.gov/articles/mountain-goats.htm ("Exceptional climbers, mountain goats are often seen on steep, rocky cliffs." · "…allows the goats to grip the rocky ledges and cliffs they inhabit."); Animal Diversity Web (University of Michigan Museum of Zoology), "Oreamnos americanus", https://animaldiversity.org/accounts/Oreamnos_americanus/ ("Mountain goats prefer steep, rocky areas with cliffs or bluffs in alpine or sub-alpine regions."). Link NPS Glacier cũ trả 404. Khớp, không đổi câu.
 > Luật 7: ảnh ô là đỉnh núi đá trong mây, không có dê (một ô duy nhất của bài nói con vật ngoài ảnh, Quyết định 40). Câu nói ý tên ô (núi dốc) bằng một việc con vật làm được; dùng lại từ `steep` của bài. Không chép ví dụ hai ("steep sides are hard to climb": chung một chữ "steep"). Không chữ "highest", "cool", "hot", "summer" của câu q4, q5, q6 (DOK 2). Không nói người leo vách (luật An toàn của chủ đề). Câu chính bảy từ, `fact` tám từ (chữ in mười lăm). Từ ngoài: "goats" (?).
 image.brief: Dùng lại hình `tray_mountain` ở bài `nui-song-va-bien/dat-lien-va-bien`. Từ khoá tìm ảnh (EN): steep mountain peak clouds
 image.alt.en: A tall, steep peak
@@ -211,51 +212,52 @@ term_keys: mountain, hill
 
 ## Chơi
 
-> Bé chọn ba hình vùng đất; kệ có núi (đỉnh núi dốc, Phan Xi Păng), đồi (đồi xanh, đồi cỏ), đất bằng (ruộng lúa). Đạt khi khay có đủ ba vùng đất (SK-072, `fill_no_limit`: không cần mỗi nhóm một món; hai ngọn núi và một quả đồi vẫn đạt). Món bẫy không vào khay: nó trượt về kệ và app đọc `has_limited`.
-> SK-072 (25/11): **Chơi mất ý chính của bài** (núi cao và dốc, đồi thấp và tròn hơn; bé phải chọn cả núi lẫn đồi để so). Nay bé chọn hai quả đồi và ruộng lúa vẫn đạt; trò chơi chỉ còn kiểm "vùng đất hay đồ do người làm ra". `prompt` cũ "Find a mountain, a hill and flat land" · "Tìm núi, đồi và đất bằng" và `balanced` cũ "Great! You know high and flat land." · "Tuyệt! Em đã biết đất cao và đất bằng." (sai khi khay không có đất bằng) đổi. Đã báo trong ticket SK-072, chờ SK-071.
-> Món bẫy do người làm ra nhưng trông giống đất cao: đống rơm tròn như quả đồi, toà nhà cao vươn lên như núi.
-> Kệ bảy món, toàn ảnh chụp.
+> Xếp vào giỏ (`sort_into_groups`, SK-071 bước 2, 29/11, nháp AI; chế độ từng giỏ một): ba giỏ "Mountain" · "Núi" (đỉnh núi dốc, Phan Xi Păng), "Hill" · "Đồi" (đồi tròn), "Flat land" · "Đất bằng" (ruộng lúa). Bốn thẻ, hai, một, một. Thẻ sai không vào giỏ; xếp hết bốn thẻ là xong.
+> **Lấy lại ý SK-072 làm mất** (bài thuộc danh sách lấy lại ý "đủ nhóm"): ba nhóm `required` thành ba giỏ; giỏ "Mountain" mở đầu, bé phải để quả đồi lại cho giỏ sau (mục tiêu "tell mountains and hills apart"; ý chính một, hai). Theo luật.
+> **Bỏ nhóm `limit` "Made by people"** (đống rơm, toà nhà cao), theo SK-071 Quyết định 2: nguyên tắc N1 không là ý chính của bài này. Ý đó đã có ở bài 1 câu q3, q5 (toà nhà cao không phải đất cao); bài này không câu nào hỏi, không đề xuất câu mới (không là ý chính). Hai thẻ bỏ đều là "Dùng lại hình" (gốc ở bài 1, bài `chuoi-thuc-an/chuoi-thuc-an-la-gi`), không chỗ nào trỏ vào thẻ của bài này.
+> Ảnh giỏ: ô Học Mountain, Hill là chính ảnh hai thẻ (đỉnh núi dốc, đồi tròn), ô Fansipan là ảnh thẻ Phan Xi Păng. Nên giỏ "Mountain" dùng ô Học Cool up high (biển mây dưới các đỉnh núi; ô Học, q5, giỏ: ba chỗ); giỏ "Hill" dùng thẻ cũ đồi cỏ (`tray_grass_hills`, khoá giữ vì bài 3 và từ `hill` trỏ tới; cùng ảnh, cùng crop); giỏ "Flat land" dùng đồng cỏ xavan (`noi-song-tren-trai-dat/dong-co-xavan` `explore_savanna`, như bài 1). Ảnh giỏ cùng loại địa hình với thẻ nhưng khác cảnh, khác dáng (tên giỏ chính là loại địa hình; như cò với sếu ở `noi-song-tren-trai-dat/04`): chỗ bé cần nghĩ là núi hay đồi.
+> Thứ tự giỏ: "Mountain" trước (đỉnh nhọn, dốc, dễ thấy nhất), rồi "Hill", "Flat land" là giỏ cuối.
+> Toàn ảnh chụp.
 
 ### tray
 id: 61de1ad2-f0be-402e-a354-83f74814aa92
-type: build_tray
+type: sort_into_groups
 version: 1
-prompt.en: Pick three pictures of land
-prompt.vi: Chọn ba hình vùng đất
-capacity: 3
-success_when: fill_no_limit
-messages.start.en: Pick three pictures of land.
-messages.start.vi: Em chọn ba hình vùng đất nhé.
-messages.balanced.en: Great! Land can be high or flat.
-messages.balanced.vi: Tuyệt! Đất có chỗ cao, có chỗ bằng.
-messages.has_limited.en: People made that one.
-messages.has_limited.vi: Cái này do người làm ra.
-> Lời nhắn `has_limited` đúng với cả hai món bẫy (đống rơm, toà nhà). Lời nhắn `balanced` là câu chung (ôn ý chính hai của bài 1), không nói riêng món trên khay, nên đúng với mọi bộ ba đạt.
-> SK-072 (25/11): `success_when` đổi sang `fill_no_limit`; bỏ `messages.full` và ba `messages.missing.*`. Đổi `prompt`, `start` (cũ "Pick a mountain, a hill and flat land." · "Em chọn một ngọn núi, một quả đồi và một chỗ đất bằng nhé.") và `balanced` (ghi chú ở mục Chơi). Sinh lại sáu clip (`prompt`, `start`, `balanced`, EN và VI).
+prompt.en: Put each place in its basket.
+prompt.vi: Em xếp mỗi nơi vào đúng giỏ nhé.
+messages.start.en: Is it steep, round, or flat?
+messages.start.vi: Chỗ này dốc đứng, tròn, hay bằng phẳng nhỉ?
+messages.done.en: Great! Mountains are steep. Hills are round.
+messages.done.vi: Tuyệt! Núi thì dốc. Đồi thì tròn.
+> `prompt` sáu từ, `start` sáu từ, `done` bảy từ EN. `start` là cách nghĩ để xếp (ba hình dáng), không gọi tên giỏ. `done` nói lại ý chính một, hai, đúng với cả bộ thẻ. Lời `balanced`, `has_limited` cũ bỏ (khay SK-072).
 
 #### group tray_mountains
 label.en: Mountain
 label.vi: Núi
 color: nau_dat
-role: required
+image.brief: Dùng lại hình `explore_cool`. Từ khoá tìm ảnh (EN): sea of clouds mountains
+image.alt.en: Clouds below the mountain tops
+image.alt.vi: Mây trắng dưới các đỉnh núi
+> Ảnh giỏ: nhiều đỉnh núi nhô trên biển mây, khác thẻ đỉnh núi dốc (một đỉnh đá, chụp từ dưới) và thẻ Phan Xi Păng (dãy núi mờ sương, trời xanh). Designer kiểm khung vuông: thấy rõ đỉnh núi, không chỉ mây.
 
-#### group tray_hills
+#### group tray_grass_hills
 label.en: Hill
 label.vi: Đồi
 color: gi_dong
-role: required
+image.brief: [ảnh] Vài quả đồi thấp phủ cỏ, đỉnh tròn, sườn thoai thoải nối nhau, chụp ngang từ xa, trời xanh; không có núi nhọn cao trong khung; không người, không nhà lớn, không đường dây điện, không chữ. Ảnh Việt Nam (đồi cỏ Đà Lạt, Mộc Châu) thì tốt, `alt` không nêu tên nơi. Khác `tray_hill` (khác ảnh, cùng kiểu đồi). Từ khoá tìm ảnh (EN): rolling grassy hills; green grassy hills; grass hills Vietnam
+image.alt.en: Soft, grassy slopes
+image.alt.vi: Những quả đồi cỏ thoai thoải
+> Ảnh mới, chỉ dùng ở bài này (kệ Chơi, từ `hill`). Ảnh đã chọn (designer 19/11): đồi cỏ thoai thoải (Unsplash, không rõ nước); chữ không nói nơi chụp, khớp.
+> SK-071 bước 2 (29/11): thẻ cũ thành **ảnh giỏ "Hill"**, khoá `tray_grass_hills` và brief gốc giữ nguyên (bài `nui-song-va-bien/dong-bang-va-ruong-lua` và từ `hill` trỏ tới; Discoverer `sat-lo-dat-va-lu-quet` chép mục). Designer đổi mục ảnh từ thẻ sang giỏ, cùng ảnh, cùng crop. Khác thẻ đồi tròn (đồi chè, nhiều hàng chè).
 
 #### group tray_flat
 label.en: Flat land
 label.vi: Đất bằng
 color: vang_hoe
-role: required
-
-#### group tray_made
-label.en: Made by people
-label.vi: Do người làm ra
-color: do_son
-role: limit
+image.brief: Dùng lại hình `explore_savanna` ở bài `noi-song-tren-trai-dat/dong-co-xavan`. Từ khoá tìm ảnh (EN): savanna acacia tree
+image.alt.en: A wide plain with a few trees
+image.alt.vi: Đồng bằng rộng có vài cây
+> Ảnh giỏ như bài 1 (đồng cỏ phẳng tới chân trời), khác thẻ ruộng lúa. Crop khung vuông sao cho đồi xa không nổi rõ.
 
 #### item tray_mountain
 label.en: Steep peak
@@ -264,6 +266,8 @@ group: tray_mountains
 image.brief: Dùng lại hình `tray_mountain` ở bài `nui-song-va-bien/dat-lien-va-bien`. Từ khoá tìm ảnh (EN): steep mountain peak clouds
 image.alt.en: A tall, steep peak
 image.alt.vi: Đỉnh cao, sườn dốc đứng
+feedback.en: Look at its sharp, pointy top.
+feedback.vi: Em nhìn cái đỉnh nhọn hoắt của nó nhé.
 
 #### item tray_fansipan
 label.en: Fansipan
@@ -272,24 +276,20 @@ group: tray_mountains
 image.brief: Dùng lại hình `explore_fansipan`. Từ khoá tìm ảnh (EN): Fansipan peak
 image.alt.en: Fansipan, tall and misty
 image.alt.vi: Phan Xi Păng cao vút, mờ sương
+feedback.en: Look how tall and misty it is.
+feedback.vi: Em nhìn xem, nó cao vút và mờ sương.
 > Dự phòng khi thiếu ảnh đúng nơi: `label` "Tall mountains" · "Núi cao", `alt` theo ô Học.
 
 #### item tray_hill
 label.en: Round hill
 label.vi: Đồi tròn
-group: tray_hills
+group: tray_grass_hills
 image.brief: Dùng lại hình `tray_hill` ở bài `nui-song-va-bien/dat-lien-va-bien`. Từ khoá tìm ảnh (EN): round green hill
 image.alt.en: A low, round, green slope
 image.alt.vi: Sườn đất thấp, tròn, xanh mướt
-
-#### item tray_grass_hills
-label.en: Grassy hills
-label.vi: Đồi cỏ
-group: tray_hills
-image.brief: [ảnh] Vài quả đồi thấp phủ cỏ, đỉnh tròn, sườn thoai thoải nối nhau, chụp ngang từ xa, trời xanh; không có núi nhọn cao trong khung; không người, không nhà lớn, không đường dây điện, không chữ. Ảnh Việt Nam (đồi cỏ Đà Lạt, Mộc Châu) thì tốt, `alt` không nêu tên nơi. Khác `tray_hill` (khác ảnh, cùng kiểu đồi). Từ khoá tìm ảnh (EN): rolling grassy hills; green grassy hills; grass hills Vietnam
-image.alt.en: Soft, grassy slopes
-image.alt.vi: Những quả đồi cỏ thoai thoải
-> Ảnh mới, chỉ dùng ở bài này (kệ Chơi, từ `hill`). Ảnh đã chọn (designer 19/11): đồi cỏ thoai thoải (Unsplash, không rõ nước); chữ không nói nơi chụp, khớp.
+feedback.en: Look! Is its top sharp or round?
+feedback.vi: Em nhìn xem, đỉnh của nó nhọn hay tròn?
+> Thẻ đồi tròn bị chạm sai khi giỏ "Mountain" mở: câu gợi bé so đỉnh (nhọn hay tròn), đúng chỗ khác nhau của núi và đồi. Câu có chữ "round" là một trong hai lựa chọn của câu hỏi, không phải tên giỏ "Hill" · "Đồi".
 
 #### item tray_fields
 label.en: Rice fields
@@ -298,23 +298,10 @@ group: tray_flat
 image.brief: Dùng lại hình `q2_rice` ở bài `discoverer/khung-long/trai-dat-rat-lau-ve-truoc`. Từ khoá tìm ảnh (EN): green rice paddy field Vietnam wide view
 image.alt.en: A green rice field
 image.alt.vi: Ruộng lúa xanh
-
-#### item tray_straw
-label.en: Straw pile
-label.vi: Đống rơm
-group: tray_made
-image.brief: Dùng lại hình `tray_straw` ở bài `chuoi-thuc-an/chuoi-thuc-an-la-gi`. Từ khoá tìm ảnh (EN): rice straw pile Vietnam
-image.alt.en: A pile of rice straw
-image.alt.vi: Đống rơm khô
-> Món bẫy giống nhóm "Hill": tròn như quả đồi nhưng do người chất lên.
-
-#### item tray_building
-label.en: Tall building
-label.vi: Toà nhà cao
-group: tray_made
-image.brief: Dùng lại hình `tray_building` ở bài `nui-song-va-bien/dat-lien-va-bien`. Từ khoá tìm ảnh (EN): tall building blue sky
-image.alt.en: A tall building
-image.alt.vi: Toà nhà cao tầng
+feedback.en: Look! Is there any slope to climb?
+feedback.vi: Em nhìn xem, có con dốc nào phải leo không?
+> `feedback` bốn thẻ sáu tới bảy từ EN, chỉ chỗ cần nhìn (đỉnh, độ cao, con dốc), không chứa chữ của tên giỏ đúng ở EN lẫn VI ("mountain", "núi"; "hill", "đồi"; "flat", "bằng", "đất"). Hai thẻ núi thuộc giỏ đầu nên không bao giờ bị từ chối (vẫn cần `feedback`); đồi tròn bị chạm sai khi giỏ "Mountain" mở; ruộng lúa khi giỏ "Mountain" hay "Hill" mở. Câu ruộng lúa giống bài 1 (cùng ảnh, cùng ý).
+> SK-071 bước 2 (29/11): bỏ hai thẻ bẫy `tray_straw` (đống rơm, dùng lại ảnh `chuoi-thuc-an/chuoi-thuc-an-la-gi`) và `tray_building` (toà nhà, dùng lại ảnh bài 1). Không chỗ nào trỏ hai khoá này của bài 2; designer bỏ hai mục `tray.tray_straw`, `tray.tray_building` trong `nui-va-doi.json`.
 
 ## Quiz
 
@@ -509,7 +496,7 @@ explanation_wrong.en: This is false. Mountain tops are cool.
 explanation_wrong.vi: Câu này sai. Trên đỉnh núi trời mát.
 feedback_true.en: People bring warm coats up mountains.
 feedback_true.vi: Người ta mang áo ấm khi lên núi.
-> Câu misconception (`mountain_top_warmer`), bằng hình, DOK 2: bé còn nghĩ "lên cao gần Mặt Trời nên nóng" sẽ chạm gật đầu. Câu chỉ kiểm một việc: trên núi cao nóng hơn hay mát hơn. Câu không nhắc Mặt Trời (không gợi lý do sai, không bảo bé nhìn Mặt Trời). Hình là đỉnh núi (vật bé phải nghĩ tới), không phải biển mây, để hình không làm bằng chứng thay cho việc nhớ.
+> Câu misconception (`mountain_top_warmer`), bằng hình, DOK 2: bé còn nghĩ "lên cao gần Mặt Trời nên nóng" sẽ chạm ngón cái lên. Câu chỉ kiểm một việc: trên núi cao nóng hơn hay mát hơn. Câu không nhắc Mặt Trời (không gợi lý do sai, không bảo bé nhìn Mặt Trời). Hình là đỉnh núi (vật bé phải nghĩ tới), không phải biển mây, để hình không làm bằng chứng thay cho việc nhớ.
 > `explanation_correct` là đúng câu `correction` ở `_topic.md`. `feedback_true` (áo ấm) và gợi ý (mây, gió) không lặp ý.
 > [CẦN KIỂM] Nhiệt độ không khí giảm khi lên cao.
 
@@ -584,16 +571,29 @@ image.alt.vi: Phan Xi Păng cao vút, mờ sương
 - **Loại hình:** toàn ảnh chụp thật (CC0, PD, PDM, CC BY có ghi công). Hình vẽ toàn cảnh của bài 1 (bản 4:3 `q6`) chỉ ở câu w1 (câu `true_false`, một hình).
 - **Ảnh mới (ba):** `explore_fansipan` (đỉnh Phan Xi Păng, **cần ảnh đúng nơi**, mở trang gốc kiểm địa điểm và giấy phép; không cột mốc có chữ, không cáp treo, không chùa), `explore_cool` (biển mây dưới đỉnh núi), `tray_grass_hills` (đồi cỏ thoai thoải).
 - **Thiếu ảnh Phan Xi Păng hợp lệ:** dùng ảnh núi cao chung giữa mây cho `explore_fansipan` (giữ key), đổi chữ theo các dòng "Câu dự phòng" (ô Học, món `tray_fansipan`, câu q3, từ `peak`, thẻ `misty_peak_card`), ghi vào mục "Tên nơi đã bỏ" ở `_topic.md`.
-- **Dùng lại trong chủ đề (bài 1):** `tray_mountain`, `tray_hill`, `tray_building`, `q6` (hình vẽ toàn cảnh 4:3).
-- **Dùng lại chủ đề khác:** `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha` `w1` (hàng rào tre); `thoi-tiet-va-cac-mua/thoi-tiet-hom-nay` `explore_cold`, `tray_tshirt` (w2); Discoverer `khung-long/trai-dat-rat-lau-ve-truoc` `q2_rice` (ruộng lúa: kệ, q1, q4, q5; chép mục); `chuoi-thuc-an/chuoi-thuc-an-la-gi` `tray_straw` (kệ).
+- **Dùng lại trong chủ đề (bài 1):** `tray_mountain`, `tray_hill`, `tray_building`, `q6` (hình vẽ toàn cảnh 4:3). *(SK-071 bước 2: `tray_building` không còn dùng ở bài này.)*
+- **Dùng lại chủ đề khác:** `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha` `w1` (hàng rào tre); `thoi-tiet-va-cac-mua/thoi-tiet-hom-nay` `explore_cold`, `tray_tshirt` (w2); Discoverer `khung-long/trai-dat-rat-lau-ve-truoc` `q2_rice` (ruộng lúa: kệ, q1, q4, q5; chép mục); `chuoi-thuc-an/chuoi-thuc-an-la-gi` `tray_straw` (kệ). *(SK-071 bước 2: `tray_straw` không còn dùng; thêm `noi-song-tren-trai-dat/dong-co-xavan` `explore_savanna` cho giỏ "Flat land".)*
+- **Ảnh giỏ (SK-071 bước 2, 29/11), không ảnh mới:** giỏ "Mountain" `explore_cool` (ô Học bài này); giỏ "Hill" `tray_grass_hills` (thẻ cũ thành giỏ, cùng ảnh, cùng crop); giỏ "Flat land" `explore_savanna` (crop sao cho đồi xa không nổi). Mục ảnh: thêm `tray.tray_mountains` (`same_as` `explore.explore_cool`), `tray.tray_flat` (chép mục hay `same_as` `noi-song-tren-trai-dat/dong-co-xavan` `explore.explore_savanna`); `tray.tray_grass_hills` giữ, đổi từ thẻ sang giỏ. Bỏ `tray.tray_straw`, `tray.tray_building` (không chỗ nào trỏ). Thẻ cùng giỏ: đỉnh núi dốc, Phan Xi Păng (giỏ núi); đồi tròn (giỏ đồi); ruộng lúa (giỏ đất bằng).
+- **Số chỗ dùng mỗi ảnh trong bài** (luật 7 tối đa ba chỗ), các ảnh của màn giỏ; chốt sau `images check`:
+
+  | Ảnh (gốc) | Chỗ dùng trong bài | Số chỗ |
+  | --- | --- | --- |
+  | `explore_cool` biển mây | ô Học, giỏ "Mountain", q5 | 3 |
+  | `tray_grass_hills` đồi cỏ | giỏ "Hill", từ `hill` | 2 |
+  | `dong-co-xavan/explore_savanna` đồng cỏ | giỏ "Flat land" | 1 |
+  | `tray_mountain` đỉnh núi | ô Học, thẻ, q1, q4, q6, từ `mountain`, `steep`, `peak` | quá ba từ trước, không do giỏ (SK-077) |
+  | `explore_fansipan` Phan Xi Păng | ô Học, thẻ, q3, thẻ thưởng | 4 (từ trước; SK-077) |
+  | `tray_hill` đồi tròn | ô Học, thẻ, q1, q2, q4 | quá ba từ trước (SK-077) |
+  | `q2_rice` ruộng lúa | thẻ, q1, q4, q5 | 4 (từ trước; SK-077) |
 - **Núi khác đồi rõ bằng mắt** (luật Explorer số bảy): núi nhọn, dốc, đá; đồi thấp, tròn, phủ cỏ hay chè. Ba ảnh câu q4 phải thấy ngay cao, vừa, thấp.
 - **Không:** núi lửa, thác, hẻm núi, tuyết dày kiểu núi ôn đới, người leo vách đá.
-- **Màu:** Học: Mountain `nau_dat`, Hill `gi_dong`, Fansipan `vang_hoe`, Cool up high `cham`. Chơi: Núi `nau_dat`, Đồi `gi_dong`, Đất bằng `vang_hoe`, Do người làm ra `do_son`.
+- **Màu:** Học: Mountain `nau_dat`, Hill `gi_dong`, Fansipan `vang_hoe`, Cool up high `cham`. Giỏ: Núi `nau_dat`, Đồi `gi_dong`, Đất bằng `vang_hoe` (nhóm Do người làm ra `do_son` đã bỏ).
 
 ## Ghi chú cho dev
 
-- **Block và format:** Học `explore_groups` bốn nhóm + `word_list` (mountain, hill). Chơi `build_tray` ba chỗ, ba nhóm `required`, một nhóm `limit`, bảy món. Khởi động `true_false` (w1 Đúng), `single_choice` (w2, hai lựa chọn). Quiz `single_choice` (q1 ba lựa chọn, q5 hai lựa chọn), `true_false` (q2 Sai, q3 Đúng, q6 Sai), `order_sequence` (q4, ba thẻ). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`mountain_top_warmer`). Không có `labels` ở câu `true_false`.
-- **Màn Chơi, ví dụ để kiểm (SK-072, `fill_no_limit`):** Đỉnh núi dốc, Đồi tròn, Ruộng lúa → `balanced`; Đỉnh núi dốc, Phan Xi Păng, Ruộng lúa → `balanced`; Đồi tròn, Đồi cỏ (hai món) → `start`; đưa Đống rơm hay Toà nhà cao vào → món bị từ chối, trượt về kệ, app đọc `has_limited`, khay không đổi.
+- **Block và format:** Học `explore_groups` bốn nhóm + `word_list` (mountain, hill). Chơi `sort_into_groups` (SK-071 bước 2): ba giỏ (`tray_mountains`, `tray_grass_hills`, `tray_flat`, theo thứ tự mở), bốn thẻ, không món bẫy. Khởi động `true_false` (w1 Đúng), `single_choice` (w2, hai lựa chọn). Quiz `single_choice` (q1 ba lựa chọn, q5 hai lựa chọn), `true_false` (q2 Sai, q3 Đúng, q6 Sai), `order_sequence` (q4, ba thẻ). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`mountain_top_warmer`). Không có `labels` ở câu `true_false`.
+- **Màn Chơi, ví dụ để kiểm (`sort_into_groups`, từng giỏ một):** mở màn → `start`, giỏ "Mountain" mở; chạm Đồi tròn → thẻ về kệ, đọc `feedback` ("Look! Is its top sharp or round?"); chạm Đỉnh núi dốc, Phan Xi Păng → giỏ đóng, giỏ "Hill" mở; chạm Ruộng lúa → thẻ về kệ, đọc `feedback` ("Look! Is there any slope to climb?"); chạm Đồi tròn → giỏ đóng, giỏ "Flat land" mở; chạm Ruộng lúa → `done` và mũi tên sang Quiz.
+- **Khoá giỏ `tray_grass_hills`** là khoá thẻ cũ (bài 3, từ `hill` trỏ tới); mục ảnh đổi từ thẻ sang giỏ, cùng ảnh.
 - **Khởi động:** w1 → `nui-song-va-bien/dat-lien-va-bien` (id có sẵn ở frontmatter bài 1); w2 → `thoi-tiet-va-cac-mua/thoi-tiet-hom-nay` (đã có id).
 - **Thẻ thưởng:** `fansipan_card`, bộ `landforms`.
 - **Từ EN có thể ngoài Starters/Movers:** steep, peak, rounder, tallest, Fansipan, chilly, kites, hilltops, straw, grassy. Nghe thử giọng EN đọc "Fansipan", "Sa Pa"; giọng VI đọc "Phan Xi Păng", "thoai thoải", "dốc đứng".

@@ -8,6 +8,7 @@ est_minutes: 6
 sensitive: false
 archived: false
 ai_draft: true
+thinking_tool: cluster
 ---
 
 ## Tiêu đề
@@ -162,9 +163,9 @@ sentence.en: Grass is food for the grasshopper.
 sentence.vi: Cỏ là thức ăn của châu chấu.
 fact.en: The arrow shows where the food goes.
 fact.vi: Mũi tên cho em thấy thức ăn đi về đâu.
-> [CẦN KIỂM] Mũi tên trong chuỗi thức ăn chỉ đường thức ăn (năng lượng) đi: từ con bị ăn tới con ăn nó. Nguồn (đã mở 26/11): Science Learning Hub (New Zealand), "Marine food webs", https://www.sciencelearn.org.nz/resources/143-food-webs ("The arrows represent the transfer of energy and always point from the organism being eaten"); CK-12 (LibreTexts K12), "12.18 Food Chain", https://k12.libretexts.org/Bookshelves/Science_and_Technology/Life_Science_for_Middle_School_(CK-12)/12%3A_Ecology/12.18%3A_Food_Chain ("The arrow points from the organism being eaten to the organism that eats it."). "Food goes" là cách nói cho trẻ của "transfer of energy".
+> Đã kiểm E2 (kiến thức phổ thông): Mũi tên trong chuỗi thức ăn chỉ đường thức ăn (năng lượng) đi: từ con bị ăn tới con ăn nó. Nguồn (đã mở 26/11): Science Learning Hub (New Zealand), "Marine food webs", https://www.sciencelearn.org.nz/resources/143-food-webs ("The arrows represent the transfer of energy and always point from the organism being eaten"); CK-12 (LibreTexts K12), "12.18 Food Chain", https://k12.libretexts.org/Bookshelves/Science_and_Technology/Life_Science_for_Middle_School_(CK-12)/12%3A_Ecology/12.18%3A_Food_Chain ("The arrow points from the organism being eaten to the organism that eats it."). "Food goes" là cách nói cho trẻ của "transfer of energy".
 > Đổi 26/11 (tester lô 2 Nên sửa 4): bản trước "The arrow always points to the eater." · "Mũi tên luôn chỉ tới con vật ăn nó." gần nguyên văn ví dụ hai ("the arrow points to the eater"). Câu mới mang ý của quy tắc (ý chính ba, câu q6 `arrow_means_eats` DOK 2 cần; ngoại lệ một luật 4) bằng một góc nhìn mới: mũi tên là đường thức ăn đi (cỏ vào bụng châu chấu), chi tiết bất ngờ theo Quyết định 21. Không dùng chữ "starts at" của q6: bé vẫn phải nhìn hình ngược và tự hỏi "thức ăn có đi từ châu chấu sang cỏ không". EN bảy từ, chữ in mười ba. Khác câu ví dụ từ `arrow` ("The arrow goes from grass to grasshopper."; app không đọc câu này).
-image.brief: [sơ đồ ghép ảnh] Khung 4:3, hai ảnh vuông cùng cỡ xếp một hàng: bên trái là cỏ (`con-vat-nuoi-trong-nha/q4_grass`), bên phải là châu chấu (`con-trung-va-con-vat-nhieu-chan/explore_insects`, cắt vuông thấy cả con); ở giữa là một mũi tên đậm chỉ sang phải, từ cỏ tới châu chấu; nền giấy trơn; không có chữ, không có số.
+image.brief: [sơ đồ ghép ảnh] Khung 4:3, hai ảnh vuông cùng cỡ xếp một hàng: bên trái là cỏ (`goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha/q4_grass`), bên phải là châu chấu (`goi-ten-va-nhom-dong-vat/con-trung-va-con-vat-nhieu-chan/explore_insects`, cắt vuông thấy cả con); ở giữa là một mũi tên đậm chỉ sang phải, từ cỏ tới châu chấu; nền giấy trơn; không có chữ, không có số.
 image.alt.en: Grass, an arrow, then a grasshopper
 image.alt.vi: Cỏ, mũi tên, rồi con châu chấu
 examples.1.en: the arrow starts at the food
@@ -184,9 +185,9 @@ sentence.en: A food chain starts with a plant.
 sentence.vi: Chuỗi thức ăn bắt đầu từ một cây.
 fact.en: Grasshoppers jump far with their long back legs.
 fact.vi: Châu chấu nhảy thật xa nhờ đôi chân sau dài.
-> [CẦN KIỂM] Châu chấu có đôi chân sau to, dài, dùng để bật nhảy xa. Nguồn (đã mở 26/11): BioKIDS (University of Michigan), "Acrididae", https://biokids.umich.edu/critters/Acrididae (grasshoppers have "long hind legs for jumping."); University of St Andrews, "How the legs work", https://www.st-andrews.ac.uk/~wjh/jumping/leg-work.html ("Long legs are an advantage for jumping, because they increase the distance over which the jumper can push on the ground.").
+> Đã kiểm E2 (kiến thức phổ thông): Châu chấu có đôi chân sau to, dài, dùng để bật nhảy xa. Nguồn (đã mở 26/11): BioKIDS (University of Michigan), "Acrididae", https://biokids.umich.edu/critters/Acrididae (grasshoppers have "long hind legs for jumping."); University of St Andrews, "How the legs work", https://www.st-andrews.ac.uk/~wjh/jumping/leg-work.html ("Long legs are an advantage for jumping, because they increase the distance over which the jumper can push on the ground.").
 > Hợp ảnh: châu chấu ở giữa hình ghép, thấy chân sau. Không trùng câu ví dụ từ `grasshopper` ("A grasshopper is food for a frog.").
-image.brief: [sơ đồ ghép ảnh] Khung 4:3, ba ảnh vuông cùng cỡ xếp một hàng từ trái sang phải: cỏ (`con-vat-nuoi-trong-nha/q4_grass`), châu chấu (`con-trung-va-con-vat-nhieu-chan/explore_insects`), ếch (`khung-long-la-gi/q4_frog`); giữa hai ảnh là mũi tên chỉ sang phải, cùng kiểu với `explore_arrow`; nền giấy trơn; không có chữ, không có số.
+image.brief: [sơ đồ ghép ảnh] Khung 4:3, ba ảnh vuông cùng cỡ xếp một hàng từ trái sang phải: cỏ (`goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha/q4_grass`), châu chấu (`goi-ten-va-nhom-dong-vat/con-trung-va-con-vat-nhieu-chan/explore_insects`), ếch (`khung-long/khung-long-la-gi/q4_frog`); giữa hai ảnh là mũi tên chỉ sang phải, cùng kiểu với `explore_arrow`; nền giấy trơn; không có chữ, không có số.
 image.alt.en: Grass, a grasshopper, then a frog
 image.alt.vi: Cỏ, con châu chấu, rồi con ếch
 examples.1.en: grass is food for the grasshopper
@@ -207,51 +208,49 @@ term_keys: food_chain, arrow
 
 ## Chơi
 
-> Bé tìm thức ăn của con vật; kệ có thức ăn của con ếch, con sâu, con trâu. Đạt khi khay có đủ ba món là thức ăn, không cần mỗi con một món (`fill_no_limit`, SK-072); thứ không phải thức ăn bị từ chối, không lên khay.
-> Dùng ngay cách nói "là thức ăn của" của ô "Arrow": mỗi nhóm là một con vật, mỗi món là thức ăn của con đó. Nhóm ếch có hai món (châu chấu, giun), nhóm trâu hai món (cỏ, rơm), nhóm sâu một món (lá cải).
-> Món bẫy giống một nhóm: châu chấu đan bằng lá dừa trông như châu chấu thật; nón lá làm từ lá. Cả hai không phải thức ăn của con vật.
+> Xếp vào giỏ (`sort_into_groups`, SK-071 bước 2, 29/11, nháp AI; chế độ từng giỏ một): mỗi giỏ là một con vật ăn, mỗi thẻ là thức ăn của con đó, dùng ngay cách đọc "là thức ăn của" của ô "Arrow". Ba giỏ: thức ăn của ếch (châu chấu, giun), của sâu (lá cải), của trâu (cỏ, rơm). Năm thẻ. Thẻ sai không vào giỏ; xếp hết năm thẻ là xong. Lấy lại ý "thức ăn của từng con" mà khay SK-072 làm mất; ranh giới giữa giỏ ếch và hai giỏ kia cũng là ý chính một (con vật ăn cây hoặc ăn con vật khác).
+> **Giỏ theo ba nhóm `required` cũ, đúng luật ticket.** Nhóm `limit` "Không phải thức ăn" (nón lá, châu chấu lá dừa) không phải ý của bài, nên bỏ cả hai món bẫy, không thành giỏ (SK-071 Quyết định 2). Quiz không câu nào hỏi "đồ vật không phải thức ăn"; ý đó không là ý chính, không đề xuất câu mới (ghi ở SK-071 "Lô bước 2"). Khoá ảnh `tray_hat` không còn trong bài nhưng bốn bài *Thời tiết và các mùa* trỏ tới: designer giữ mục ảnh.
+> Thứ tự giỏ: ếch trước (bé tách hai con vật khỏi ba thứ là cây: khác nhau dễ thấy nhất); sâu giữa (một thẻ, đúng câu chính ô "Food from plants": "A caterpillar eats cabbage leaves."); trâu là giỏ cuối (cỏ, rơm). Đặt sâu trước trâu để lá cải đã vào giỏ trước khi giỏ trâu mở: trâu cũng có thể ăn lá rau, bé không bị từ chối một ý có lý.
+> Ảnh giỏ là chính con vật ăn, khác loài với mọi thẻ. "Food for frogs" dùng ảnh ếch của ô Học "Food from animals". "Food for buffaloes" dùng ảnh trâu bên suối của câu q5 (ô Học không có trâu). "Food for caterpillars" **cần ảnh mới**: ảnh sâu duy nhất của bài đã dùng bốn chỗ (ô Học, q4, từ `caterpillar`, thẻ thưởng; luật 7 tối đa ba), và ảnh đó có lá cải, giống thẻ lá cải. Brief ở giỏ và ở Ghi chú cho hoạ sĩ.
+> Tên giỏ đổi "Food for the frog" thành "Food for frogs" (bỏ mạo từ; "Food for the caterpillar" hai mươi bốn ký tự, quá dài cho giỏ). VI giữ.
 
 ### tray
 id: f33899a0-4688-4b24-9d6d-f3898d1c954e
-type: build_tray
+type: sort_into_groups
 version: 1
-prompt.en: Find food for animals
-prompt.vi: Tìm thức ăn cho con vật
-capacity: 3
-success_when: fill_no_limit
-messages.start.en: Pick three foods for animals.
-messages.start.vi: Em chọn ba món là thức ăn của con vật nhé.
-messages.balanced.en: Great! Each one is food for an animal.
-messages.balanced.vi: Tuyệt! Thứ nào cũng là thức ăn của một con vật.
-messages.has_limited.en: That one is not food for animals.
-messages.has_limited.vi: Thứ này không phải thức ăn của con vật.
-> Lời nhắn `has_limited` đúng với cả hai món bẫy (nón lá, châu chấu lá dừa).
-> SK-072: bỏ `messages.full`, `messages.missing.*`. `prompt` cũ "Find food for each animal" · "Tìm thức ăn cho từng con vật" và `start` cũ "Find food for the frog, caterpillar and buffalo." đòi mỗi con một món, đã đổi. `balanced` đúng với mọi khay ba món đúng nên giữ.
-> **SK-072, Chơi mất ý chính:** khay không còn đòi thức ăn cho đủ ếch, sâu, trâu. Tên ba con vật chỉ nằm ở nhãn nhóm (chip), mà Explorer bỏ hàng chip, nên bé không còn thấy món nào là thức ăn của con nào. Khay chỉ còn ý "thức ăn của con vật; đồ đan, nón lá thì không". Cách đọc "là thức ăn của" vẫn có ở Học và Quiz. Chờ SK-071 (xếp vào giỏ, mỗi giỏ một con vật).
+prompt.en: Put each food in its basket.
+prompt.vi: Em xếp mỗi món ăn vào đúng giỏ nhé.
+messages.start.en: Who is this food for?
+messages.start.vi: Món này là thức ăn của con nào nhỉ?
+messages.done.en: Great! Plants and animals can be food.
+messages.done.vi: Tuyệt! Cây và con vật đều có thể là thức ăn.
+> `prompt` sáu từ, `start` năm từ (cách đọc "là thức ăn của"), `done` bảy từ (ý chính một, đúng với cả bộ thẻ: ba thẻ là cây, hai thẻ là con vật). Lời `balanced`, `has_limited` của khay bỏ.
 
 #### group tray_frog
-label.en: Food for the frog
+label.en: Frog food
 label.vi: Thức ăn của ếch
 color: vang_hoe
-role: required
+image.brief: Dùng lại hình `explore_animal_food`. Từ khoá tìm ảnh (EN): rice field frog Hoplobatrachus front view
+image.alt.en: A frog seen from the front
+image.alt.vi: Con ếch nhìn từ phía trước
 
 #### group tray_caterpillar
-label.en: Food for the caterpillar
+label.en: Caterpillar food
 label.vi: Thức ăn của sâu
 color: gi_dong
-role: required
+image.brief: [ảnh] Một con sâu xanh của bướm cải trắng, chụp cận nhìn nghiêng, sâu nằm ngang giữa khung, thấy cả con từ đầu tới đuôi; nền xanh mờ, lá chỉ là một vệt nhỏ dưới thân, không thấy rõ hình lá cải; khác ảnh ô Học `explore_plant_food`; không có tay người, không có chữ. Ảnh thật miễn phí cho phép thương mại (CC0, PD, CC BY), không ảnh AI. Từ khoá tìm ảnh (EN): Pieris rapae caterpillar close up; cabbage white caterpillar macro
+image.alt.en: A green caterpillar
+image.alt.vi: Con sâu xanh
+> Hình gốc (mới), chỉ dùng ở giỏ. Cùng loài bướm cải trắng với ô Học và thẻ thưởng (`_topic.md`, Tên gọi). Khung giỏ gần 4:3; sâu phải rõ ở cỡ nhỏ (~93×74). Không tìm được ảnh hợp lệ thì designer báo; phương án thay: bản cắt sát con sâu từ một ảnh bướm cải trắng khác, không dùng lại ảnh `explore_plant_food`.
 
 #### group tray_buffalo
-label.en: Food for the buffalo
+label.en: Buffalo food
 label.vi: Thức ăn của trâu
 color: cham
-role: required
-
-#### group tray_not
-label.en: Not food
-label.vi: Không phải thức ăn
-color: do_son
-role: limit
+image.brief: Dùng lại hình `w1_buffalo` ở bài `khung-long/trai-dat-rat-lau-ve-truoc`. Từ khoá tìm ảnh (EN): water buffalo drinking stream horns
+image.alt.en: A water buffalo
+image.alt.vi: Con trâu
+> Sửa 29/11 chiều (tester SK-071 "Lô nội dung 2" mục c): "Food for caterpillars" hai mươi mốt ký tự, quá quy ước khoảng hai mươi. Đổi cả ba tên EN sang cùng dạng hai từ: "Frog food", "Caterpillar food" (mười sáu ký tự), "Buffalo food"; không mạo từ, không số nhiều khó đọc ("buffaloes"). Tên VI giữ ("Thức ăn của …", đọc trơn). Cần sinh lại clip ba nhãn giỏ EN. Các dòng `>` phía trên còn ghi tên cũ là lịch sử.
 
 #### item tray_grasshopper
 label.en: Grasshopper
@@ -260,14 +259,8 @@ group: tray_frog
 image.brief: Dùng lại hình `explore_insects` ở bài `goi-ten-va-nhom-dong-vat/con-trung-va-con-vat-nhieu-chan`. Từ khoá tìm ảnh (EN): grasshopper on leaf side view
 image.alt.en: A grasshopper on a leaf
 image.alt.vi: Con châu chấu trên lá
-
-#### item tray_hat
-label.en: Conical hat
-label.vi: Chiếc nón lá
-group: tray_not
-image.brief: Dùng lại hình `w1_hat` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): Vietnamese conical hat non la
-image.alt.en: A conical hat
-image.alt.vi: Chiếc nón lá
+feedback.en: Is it a plant or an animal?
+feedback.vi: Nó là cây hay con vật nhỉ?
 
 #### item tray_cabbage
 label.en: Cabbage leaf
@@ -276,6 +269,8 @@ group: tray_caterpillar
 image.brief: [ảnh] Một cây cải hoặc một lá cải xanh còn tươi trong vườn rau, chụp cận, lá chiếm phần lớn khung; ảnh vuông hoặc ngang; không có con sâu, không có lỗ thủng to, không có tay người, không có chữ. Từ khoá tìm ảnh (EN): green cabbage leaf vegetable garden
 image.alt.en: A green cabbage leaf
 image.alt.vi: Lá cải xanh
+feedback.en: Who makes little holes in these leaves?
+feedback.vi: Con nào ăn lá này thủng lỗ chỗ nhỉ?
 > Hình gốc; dùng lại ở q1, q3, q4 và bài bốn. Không có sâu trên lá, để thẻ này khác thẻ sâu ở q4.
 
 #### item tray_worm
@@ -285,16 +280,9 @@ group: tray_frog
 image.brief: Dùng lại hình `q1_worm` ở bài `goi-ten-va-nhom-dong-vat/con-vat-an-gi`. Từ khoá tìm ảnh (EN): earthworm on moist soil
 image.alt.en: A worm on the soil
 image.alt.vi: Con giun trên đất
+feedback.en: It wriggles. Is it an animal?
+feedback.vi: Nó ngọ nguậy. Nó có phải con vật không?
 > [CẦN KIỂM] Ếch đồng ăn cả giun đất (biên tập nhớ).
-
-#### item tray_toy_grasshopper
-label.en: Leaf toy grasshopper
-label.vi: Châu chấu lá dừa
-group: tray_not
-image.brief: [ảnh] Một con châu chấu đồ chơi đan bằng lá dừa (đồ chơi dân gian), đặt trên nền trơn, nhìn nghiêng, thấy cả con; không có tay người, không có giá tiền, không có chữ. Từ khoá tìm ảnh (EN): coconut leaf grasshopper toy
-image.alt.en: A grasshopper toy made of leaves
-image.alt.vi: Con châu chấu đan bằng lá dừa
-> Ảnh khó tìm. Phương án thay: chuồn chuồn tre (đồ chơi dân gian, giống côn trùng); khi đó đổi `label` thành "Bamboo dragonfly toy" · "Chuồn chuồn tre".
 
 #### item tray_grass
 label.en: Grass
@@ -303,6 +291,8 @@ group: tray_buffalo
 image.brief: Dùng lại hình `q4_grass` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): bundle fresh green grass
 image.alt.en: Fresh green grass
 image.alt.vi: Cỏ tươi
+feedback.en: Who chews this in the field?
+feedback.vi: Con nào nhai thứ này ngoài đồng nhỉ?
 
 #### item tray_straw
 label.en: Rice straw
@@ -311,7 +301,11 @@ group: tray_buffalo
 image.brief: [ảnh] Một đống rơm khô vàng ở sân hoặc ngoài ruộng sau mùa gặt, thấy rõ sợi rơm; ảnh vuông hoặc ngang; không có người, không có trâu, không có chữ. Từ khoá tìm ảnh (EN): rice straw pile Vietnam
 image.alt.en: A pile of rice straw
 image.alt.vi: Đống rơm khô
+feedback.en: Farmers give this to a big animal.
+feedback.vi: Nhà nông cho một con vật to ăn thứ này.
 > [CẦN KIỂM] Nhà nông cho trâu ăn rơm, nhất là mùa đông ít cỏ (biên tập nhớ).
+> `feedback` sáu, bảy từ EN, không gọi tên giỏ (không nói "frog", "caterpillar", "buffalo"). Châu chấu, giun: bé nhìn là biết con vật, đúng ý chính một. Lá cải: gợi câu giải thích q1 ("makes holes in leaves") và ô "Food from plants". Cỏ: gợi câu chính ô "Graze" bài một ("A buffalo grazes on grass in the field."). Rơm: gợi điều bé thấy ở quê, không gọi tên con vật.
+> Ở chế độ từng giỏ một: châu chấu, giun không bao giờ sai (giỏ đầu), câu `feedback` vẫn viết đủ (luật `sort_feedback_required`); lá cải sai được ở giỏ ếch; cỏ, rơm sai được ở giỏ ếch và giỏ sâu.
 
 ## Quiz
 
@@ -402,7 +396,7 @@ explanation_wrong.en: The answer is the grasshopper. Frogs eat insects.
 explanation_wrong.vi: Đáp án là con châu chấu. Ếch ăn côn trùng.
 > Hai lựa chọn sai là cây (cỏ, lá cải): bé phải nhớ ếch ăn con vật. Ba thẻ khác nhau rõ.
 > Rà chữ tester 14/11 (N1): `feedback` của thẻ cỏ không còn nói "cỏ là thức ăn của châu chấu" (gọi tên đáp án), chỉ nói cỏ là cây.
-> [CẦN KIỂM] Ếch phóng lưỡi dính để bắt côn trùng (biên tập nhớ). Câu EN tám từ.
+> Đã kiểm E2 (kiến thức phổ thông): Ếch phóng lưỡi dính để bắt côn trùng (biên tập nhớ). Câu EN tám từ.
 
 #### option q3_grass
 correct: false
@@ -528,9 +522,9 @@ format: true_false
 version: 1
 dok: 2
 misconception: arrow_means_eats
-prompt.en: The arrow starts at the food.
+prompt.en: This arrow starts at the food.
 prompt.vi: Mũi tên này bắt đầu từ thức ăn.
-image.brief: [sơ đồ ghép ảnh] Cùng khung, cùng kiểu mũi tên, cùng hai ảnh của `explore_arrow` nhưng đổi chỗ: bên trái là châu chấu (`con-trung-va-con-vat-nhieu-chan/explore_insects`), bên phải là cỏ (`con-vat-nuoi-trong-nha/q4_grass`), mũi tên vẫn chỉ sang phải (từ châu chấu tới cỏ); nền giấy trơn; không có chữ, không có dấu tích, dấu nhân hay màu đỏ báo sai.
+image.brief: [sơ đồ ghép ảnh] Cùng khung, cùng kiểu mũi tên, cùng hai ảnh của `explore_arrow` nhưng đổi chỗ: bên trái là châu chấu (`goi-ten-va-nhom-dong-vat/con-trung-va-con-vat-nhieu-chan/explore_insects`), bên phải là cỏ (`goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha/q4_grass`), mũi tên vẫn chỉ sang phải (từ châu chấu tới cỏ); nền giấy trơn; không có chữ, không có dấu tích, dấu nhân hay màu đỏ báo sai.
 image.alt.en: A grasshopper, an arrow, then grass
 image.alt.vi: Con châu chấu, mũi tên, rồi cỏ
 answer: false
@@ -542,10 +536,11 @@ explanation_wrong.en: This is false. The arrow starts at the grass.
 explanation_wrong.vi: Câu này sai. Mũi tên phải bắt đầu từ cỏ.
 feedback_true.en: The grasshopper is not food for grass.
 feedback_true.vi: Châu chấu không phải thức ăn của cỏ.
-> Câu misconception (`arrow_means_eats`), bằng hình: chuỗi đặt ngược (châu chấu rồi cỏ). Bé đọc mũi tên là "ăn" sẽ đọc hình thành "châu chấu ăn cỏ", thấy hình hợp lý nên chạm gật đầu. Bé nắm quy ước thấy mũi tên bắt đầu từ châu chấu, không phải từ thức ăn, và chạm lắc đầu.
+> Câu misconception (`arrow_means_eats`), bằng hình: chuỗi đặt ngược (châu chấu rồi cỏ). Bé đọc mũi tên là "ăn" sẽ đọc hình thành "châu chấu ăn cỏ", thấy hình hợp lý nên chạm ngón cái lên. Bé nắm quy ước thấy mũi tên bắt đầu từ châu chấu, không phải từ thức ăn, và chạm ngón cái xuống.
 > Rà chữ tester 14/11 (N2): câu hỏi dùng đúng chữ của ví dụ một ô "Arrow" ("the arrow starts at the food"), không dùng "đúng chiều" (chữ chưa dạy). Từ SK-070 lô 2 ví dụ không còn được đọc; bé nghe quy tắc ở `fact` ô "Arrow" ("The arrow shows where the food goes.", đổi 26/11 theo tester lô 2), chữ khác câu hỏi, nên câu vẫn là DOK 2 (bé tự đối chiếu với hình ngược). Main session chốt giữ hình chuỗi đặt ngược (Còn mở 3 đã đóng).
 > DOK 2: bắt lỗi một chuỗi bằng quy ước vừa học, như việc sửa chuỗi sai của bạn trong sườn.
 > Đáp án Sai: giải thích khi đúng không mở đầu bằng "Yes!".
+> E2 (content-editor 29/11 tối; tester E1e SK-071 mục 1, PM chốt sau E1 điểm 3): "The arrow…" → "This arrow…". Bản cũ thiếu chữ chỉ định nên nghe thành luật chung ("mũi tên bắt đầu từ thức ăn", đúng với bài) mà đáp án lại là Sai; VI đã có "này". Nay EN khớp VI: câu nói về mũi tên trong hình ngược. Cần clip EN mới cho `prompt`.
 
 ## Từ vựng
 
@@ -617,21 +612,36 @@ image.alt.vi: Con sâu trên lá cải
 - **Ảnh cần tìm (năm):**
   - Khởi động (một): chuột đồng (`w2`, hình gốc cho bài ba, bốn).
   - Học (một): sâu bướm cải trắng trên lá cải.
-  - Chơi (ba): lá cải (không có sâu); châu chấu đan lá dừa; đống rơm.
+  - Chơi (ba): lá cải (không có sâu); đống rơm; sâu xanh bướm cải trắng cho giỏ "Food for caterpillars" (mới, SK-071 bước 2, brief ở `#### group tray_caterpillar`). Châu chấu đan lá dừa bỏ cùng món bẫy (ảnh đã có, mục ảnh xem dòng "Màn giỏ").
 - **Hình ghép (ba):** mỗi món một ảnh vuông cùng cỡ, mũi tên đậm chỉ sang phải, khung 4:3, không chữ (`_topic.md`, Quy ước hình mục hai). `q6` là `explore_arrow` đổi chỗ hai ảnh, mũi tên giữ nguyên chiều; không thêm dấu gì báo sai.
-- **Ảnh khó:** châu chấu lá dừa (phương án thay ở món `tray_toy_grasshopper`); chuột đồng sống, sạch, không bẫy; sâu đúng loài bướm cải trắng.
+- **Ảnh khó:** chuột đồng sống, sạch, không bẫy; sâu đúng loài bướm cải trắng (cả ảnh giỏ mới).
 - **q4 (`order_sequence`):** lá cải, sâu, chim sẻ cắt vuông, cùng cỡ vật trong khung. Thẻ sâu cắt sát con sâu, thẻ lá cải không có sâu.
-- **Màu:** Học: thức ăn từ cây `gi_dong`, thức ăn từ con vật `vang_hoe`, mũi tên `cham`, chuỗi thức ăn `nau_dat`. Chơi: thức ăn của ếch `vang_hoe`, của sâu `gi_dong`, của trâu `cham`, không phải thức ăn `do_son`.
+- **Màu:** Học: thức ăn từ cây `gi_dong`, thức ăn từ con vật `vang_hoe`, mũi tên `cham`, chuỗi thức ăn `nau_dat`. Giỏ: thức ăn của ếch `vang_hoe`, của sâu `gi_dong`, của trâu `cham`.
+- **Màn giỏ (SK-071 bước 2):** ảnh giỏ là con vật ăn, khác loài với mọi thẻ: "Food for frogs" là ếch nhìn thẳng của ô Học "Food from animals" (thẻ: châu chấu, giun); "Food for caterpillars" là ảnh sâu mới (thẻ: lá cải; ảnh giỏ không được thấy rõ lá cải); "Food for buffaloes" là trâu bên suối của câu q5 (thẻ: cỏ, rơm). Ảnh giỏ khung gần 4:3 (~93×74). Mục ảnh mới designer thêm: `tray.tray_frog` (`same_as` ô Học), `tray.tray_buffalo` (`same_as` `q5.q5_buffalo`), `tray.tray_caterpillar` (ảnh mới). Giữ `tray.tray_hat` (bốn bài *Thời tiết và các mùa* trỏ tới); bỏ `tray.tray_toy_grasshopper` nếu không chỗ nào khác trỏ tới. Giỏ sâu xanh và thẻ giun cùng thân dài, mềm: sâu xanh lá, giun hồng nâu trên đất, không lẫn ở cỡ thẻ; designer xem lại khi có ảnh.
+- **Số chỗ dùng mỗi ảnh trong bài** (luật 7 tối đa ba chỗ), các ảnh của màn giỏ; chốt sau khi phiên chính chạy `images check`:
+
+  | Ảnh (gốc) | Chỗ dùng trong bài | Số chỗ |
+  | --- | --- | --- |
+  | `q4_frog` ếch nhìn thẳng | ô Học "Food from animals", giỏ "Food for frogs" (cộng phần ghép trong `explore_chain`) | 2 |
+  | sâu xanh mới | giỏ "Food for caterpillars" | 1 |
+  | `w1_buffalo` trâu bên suối | q5_buffalo, giỏ "Food for buffaloes" | 2 |
+  | `explore_plant_food` sâu trên lá cải (không dùng ở giỏ) | ô Học, q4_caterpillar, từ `caterpillar`, thẻ thưởng | 4 (quá luật 7 từ trước; SK-077) |
+  | `tray_cabbage` lá cải | thẻ, q1_cabbage, q3_cabbage, q4_cabbage (cộng phần ghép bài bốn) | 4 (quá luật 7 từ trước; SK-077) |
+  | `explore_insects` châu chấu | thẻ, q3_grasshopper, q5_grasshopper, từ `grasshopper` (cộng ba hình ghép) | 4 (quá luật 7 từ trước; SK-077) |
+  | `q1_worm` giun | thẻ, q1_worm | 2 |
+  | `tray_grass` cỏ | thẻ, q3_grass (cộng ba hình ghép) | 2 |
+  | `tray_straw` rơm | thẻ | 1 |
 
 ## Ghi chú cho dev
 
 - **Block và format:**
   - Học: `explore_groups` (bốn nhóm), `word_list` (food_chain, arrow).
-  - Chơi: `build_tray`: ba chỗ, ba nhóm `required`, một nhóm `limit`, bảy món.
+  - Chơi: `sort_into_groups` (SK-071 bước 2): ba giỏ (`tray_frog`, `tray_caterpillar`, `tray_buffalo`, theo thứ tự mở), năm thẻ (hai, một, hai), không món bẫy.
   - Khởi động: `single_choice` (w1, hai lựa chọn, ôn bài một), `true_false` (w2 Đúng, ôn chủ đề số một bài hai).
   - Quiz: `single_choice` (q1, q3, q5), `true_false` (q2 Đúng, q6 Sai), `order_sequence` (q4). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`arrow_means_eats`).
 - **Vị trí đáp án đúng:** hết hiệu lực 15/11 (SK-047, app xáo lựa chọn và thẻ xếp thứ tự). q4 thứ tự đúng: lá cải, sâu, chim sẻ.
-- **Màn Chơi, ví dụ để kiểm (`fill_no_limit`, SK-072):** Con châu chấu, Lá cải, Rơm → `balanced`; Con châu chấu, Cỏ, Rơm → `balanced` (không cần đủ ba con); Con giun, Lá cải → `start`; kéo Châu chấu lá dừa hay Chiếc nón lá vào khay → bị từ chối, đọc `has_limited`, khay không đổi.
+- **Màn Chơi, ví dụ để kiểm (`sort_into_groups`, từng giỏ một):** mở màn → `start`, giỏ "Frog food" mở; chạm Lá cải → thẻ về kệ, đọc `feedback` ("Who makes little holes in these leaves?"); chạm Con châu chấu, Con giun → giỏ đóng, giỏ "Caterpillar food" mở; chạm Cỏ → thẻ về kệ, đọc `feedback` ("Who chews this in the field?"); chạm Lá cải → giỏ đóng, giỏ "Buffalo food" mở; chạm Cỏ, Rơm → `done` và mũi tên sang Quiz.
+- **SK-081 (đề xuất cho PM):** mục tiêu bài này là "xếp chuỗi theo thứ tự". Nếu luật R2 (hai bài liền nhau không cùng dạng Chơi) buộc bài một và bài hai khác dạng, bài này hợp `arrange_board/row` (cỏ, châu chấu, ếch). Giỏ hiện tại dùng được tới khi đó.
 - **`order_sequence` Explorer:** đề xuất ô đặt thẻ có mũi tên chỉ sang phải giữa các ô (`_topic.md`, Đề xuất cho ios-dev). Nếu app xáo thẻ thì càng tốt.
 - **q6 dùng hình câu hỏi:** câu `true_false` Explorer hiện hình câu (khung 4:3), nên hình chuỗi ngược phải hiện đủ. Nhờ kiểm trên iPhone nhỏ: ba món nhỏ vẫn nhận ra được.
-- **Từ EN có thể ngoài Starters/Movers:** food chain, arrow, grasshopper, caterpillar, cabbage, sparrow, egret, straw, tongue, eater.
+- **Từ EN có thể ngoài Starters/Movers:** food chain, arrow, grasshopper, caterpillar, cabbage, sparrow, egret, straw, tongue, eater, wriggles, farmers.

@@ -457,7 +457,7 @@ feedback.en: Mountains sit on top of the crust.
 feedback.vi: Núi nằm trên vỏ Trái Đất.
 label.en: mountains
 label.vi: núi
-image.brief: Dùng lại hình `tray_mountain` ở bài `be-mat-trai-dat/dat-va-nuoc-tren-trai-dat`. Từ khoá tìm ảnh (EN): mountain green clouds peak
+image.brief: Dùng lại hình `q1_mountain` ở bài `be-mat-trai-dat/dat-va-nuoc-tren-trai-dat`. Từ khoá tìm ảnh (EN): mountain green clouds peak
 image.alt.en: A green mountain
 image.alt.vi: Ngọn núi xanh
 

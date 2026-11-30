@@ -19,7 +19,7 @@ vi: Não điều khiển cơ thể
 en: I can say what my brain does for my body.
 vi: Em kể được bộ não làm những việc gì cho cơ thể.
 > Trạng thái: **nháp do AI soạn (content-editor), chưa duyệt.** Ticket SK-037, ngày 10/11/2026. Đã chạy `ids`. Sửa theo rà chữ tester 10/11 (ticket SK-037, mục "content-editor 10/11 · sửa theo tester"); khối mới w3 để `id:` trống.
-> Bài mở màn (`opener`). Mục tiêu, ý chính, Học, Chơi theo hàng bài một trong bảng kế hoạch ở `_topic.md`. Bài sửa `brain_stops_when_resting` ở ý chính ba, ô "All the time", nhóm "Without thinking" ở phần Chơi, câu q3, và câu q6 (gắn key).
+> Bài mở màn (`opener`). Mục tiêu, ý chính, Học, Chơi theo hàng bài một trong bảng kế hoạch ở `_topic.md`. Bài sửa `brain_stops_when_resting` ở ý chính ba, ô "All the time", giỏ "Without thinking" ở phần Chơi (SK-079: trước là nhóm khay), câu q3, và câu q6 (gắn key).
 > 14/11 (SK-044, ngân sách chữ Discoverer A2): thêm `feedback` cho mọi lựa chọn sai và `feedback_true/false`; hai lời giải thích còn một câu, bỏ "Yes!" · "Đúng rồi!" và "The answer is…" · "Đáp án là…"; câu hỏi tối đa mười chữ VI, lời Na một câu tối đa mười hai chữ. Nháp AI.
 
 ## Ý chính
@@ -257,59 +257,50 @@ term_keys: brain, skull, heartbeat
 
 ## Chơi
 
-> Bé chọn ba việc bộ não làm: một việc cần suy nghĩ (đọc sách hoặc ghép tranh), một việc cử động (đạp xe hoặc nhảy dây), một việc bộ não tự làm mà em không cần nghĩ (tim đập hoặc đổ mồ hôi khi nóng). Không được chọn thứ không phải việc của cơ thể.
-> - Bẫy chính là kim đồng hồ và quạt: cũng "tự chạy, không cần nghĩ", nên bé chưa nắm ý "bộ não chỉ huy cơ thể" dễ đặt vào chỗ thứ ba. Mưa rơi là bẫy nhẹ.
-> - Nhóm "Without thinking" bắt buộc: bé phải chọn một việc bộ não tự làm, sửa `brain_stops_when_resting` ngay trong trò chơi.
-> - Cả kệ là hình vẽ (theo hình designer 10/11; trước đây định là ảnh chụp, nhưng bốn món không có ảnh hợp giấy phép, nên vẽ cả kệ cho cùng kiểu). Lời nhắn không gọi tên vật chứa.
+> Xếp vào ba giỏ cùng lúc (`sort_into_groups`, SK-079, 29/11, nháp AI; thay khay `build_tray` đã bỏ ở SK-078). Bé xếp sáu việc vào ba giỏ: việc cần suy nghĩ (đọc sách, ghép tranh), việc cử động (đạp xe, nhảy dây), việc bộ não tự làm mà em không cần nghĩ (tim đập, đổ mồ hôi khi nóng). Thẻ sai không vào giỏ; xếp hết sáu thẻ là xong.
+> - Giỏ "Without thinking" giữ `brain_stops_when_resting` ngay trong trò chơi: bé tự đặt tim đập và đổ mồ hôi vào giỏ việc bộ não tự làm. Câu q3 có gợi ý trỏ về giỏ này ("the Without thinking group in the game"), vẫn đúng.
+> - **Bỏ ba món bẫy** (quạt quay, mưa rơi, kim đồng hồ chạy; nhóm `limit` "Not done by your body"), theo luật giỏ: không món bẫy, không nhóm `limit` (SK-071 Quyết định 2, SK-079 mục B). Ý phân biệt của bẫy cũ (máy "tự chạy" không phải việc bộ não làm) chưa có câu Quiz nào hỏi: ghi đề xuất ở SK-079 mục "Lô giỏ pilot", không tự thêm câu. Ba hình bẫy không bài nào khác dùng lại (đã grep).
+> - Ảnh giỏ lấy từ ô Học, không trùng ảnh thẻ nào: đầu có bộ não (`explore_head`), đôi chân đá bóng (`explore_move`), bạn nhỏ ngủ trong màn (`explore_always`). Giỏ "Think and remember" không dùng `explore_think` vì ảnh đó đã là thẻ "Ghép tranh". Theo đề xuất của designer ở SK-079 mục "Spec màn giỏ Discoverer".
+> - Kệ sáu thẻ đều là hình vẽ; giỏ có một ảnh chụp (đá bóng) giữa hai hình vẽ, designer đã ghi ở SK-079 (Còn chưa chắc), xem lại khi chọn ảnh.
 
 ### tray
 id: f9fa92a8-9cab-486d-8c8c-48f22d24b7dc
-type: build_tray
+type: sort_into_groups
 version: 1
-prompt.en: Find three jobs of the brain
-prompt.vi: Tìm ba việc của bộ não
-capacity: 3
-success_when: all_required_and_no_limit
-messages.start.en: Find a job for thinking, moving, and one without thinking.
-messages.start.vi: Em tìm một việc cần suy nghĩ, một việc cử động, và một việc không cần nghĩ nhé.
-messages.full.en: No more room! Tap one to take it off.
-messages.full.vi: Hết chỗ rồi! Em chạm vào để bỏ ra nhé.
-messages.balanced.en: Great! Your brain does all these jobs.
-messages.balanced.vi: Tuyệt! Bộ não của em làm hết những việc này.
-messages.has_limited.en: Your body does not do that.
-messages.has_limited.vi: Việc đó không phải cơ thể em làm.
-> SK-072 (25/11): bỏ vế "Tap it to take it off." · "Em chạm vào để bỏ ra nhé." Món sai giờ không vào khay, nên không có gì để bỏ ra. Sinh lại hai clip.
-messages.missing.tray_think.en: You still need a thinking job.
-messages.missing.tray_think.vi: Em còn thiếu một việc cần suy nghĩ.
-messages.missing.tray_move.en: You still need a moving job.
-messages.missing.tray_move.vi: Em còn thiếu một việc cử động.
-messages.missing.tray_auto.en: You still need a job done without thinking.
-messages.missing.tray_auto.vi: Em còn thiếu một việc không cần nghĩ.
+prompt.en: Sort the jobs of your brain.
+prompt.vi: Em xếp các việc của bộ não vào đúng giỏ nhé.
+messages.start.en: Your brain does each job. Which kind of job is it?
+messages.start.vi: Bộ não làm từng việc này. Đó là loại việc nào?
+> 29/11 (SK-079, Duy chốt: màn giỏ Discoverer chỉ tự đọc `start`): "Look at each job" chưa nói việc của ai (cần `prompt` "Sort the jobs of your brain."). Câu mới mười từ EN. Chữ mới, cần clip.
+messages.done.en: Great! Your brain does all these jobs.
+messages.done.vi: Tuyệt! Bộ não của em làm hết những việc này.
+> `prompt` sáu từ, `start` tám từ, `done` bảy từ. `done` giữ chữ `balanced` của khay cũ (clip có sẵn, chỉ đổi khoá). `start` không nêu tên giỏ: giỏ có hình, có nhãn chữ và tự đọc tên.
+> Bỏ `capacity`, `success_when`, `messages.full`, `messages.has_limited`, `messages.missing.*`: giỏ không có các trường này.
 
 #### group tray_think
 label.en: Think and remember
 label.vi: Suy nghĩ và ghi nhớ
 color: cham
-role: required
+image.brief: Dùng lại hình `nao-dieu-khien-co-the/explore_head`
+image.alt.en: A head with the brain inside the skull
+image.alt.vi: Đầu một bạn nhỏ, bộ não nằm trong hộp sọ
 
 #### group tray_move
 label.en: Move
 label.vi: Cử động
 color: do_son
-role: required
+image.brief: Dùng lại hình `nao-dieu-khien-co-the/explore_move`
+image.alt.en: Legs kicking a ball
+image.alt.vi: Đôi chân đang đá bóng
 
 #### group tray_auto
 label.en: Without thinking
 label.vi: Không cần nghĩ
 color: gi_dong
-role: required
-
-#### group tray_not_body
-label.en: Not done by your body
-label.vi: Không phải việc cơ thể em làm
-color: nau_dat
-role: limit
-> Nhãn `limit` dạng "Not …" · "Không …", gọi tên loại, không gọi tên món bẫy (`_topic.md`, mục "Khi soạn bốn bài").
+image.brief: Dùng lại hình `q1` ở bài `ho-hap/vi-sao-ta-phai-tho`
+image.alt.en: A child asleep under a mosquito net
+image.alt.vi: Bạn nhỏ ngủ trong màn
+> Tên giỏ dài nhất "Think and remember" mười tám ký tự, "Suy nghĩ và ghi nhớ" mười chín ký tự: vừa giỏ trên canvas (designer). Giữ tên ba giỏ như nhóm khay cũ để câu q3 (gợi ý "Without thinking group") và ô Học khớp chữ.
 
 #### item tray_book
 label.en: Read a book
@@ -318,14 +309,8 @@ group: tray_think
 image.brief: [hình vẽ] Một bạn nhỏ ngồi trên ghế đá dưới gốc cây đọc sách, vẽ từ phía sau lưng, hơi xa; không vẽ nét mặt, không có chữ trên trang sách hay bìa sách; không có logo. Bài hai (câu w1) và bài lưu kho *Ngủ đủ giấc và đội mũ bảo hiểm* (món Chơi, câu q3) dùng lại hình này. Từ khoá tìm ảnh (EN): child reading book bench from behind
 image.alt.en: A child reading a book
 image.alt.vi: Bạn nhỏ đang đọc sách
-
-#### item tray_fan
-label.en: Fan spinning
-label.vi: Quạt quay
-group: tray_not_body
-image.brief: [hình vẽ] Một chiếc quạt cây đang quay, cánh quạt vẽ mờ như đang chuyển động, đặt trong phòng; không có nhãn hiệu, không có chữ, không có người. Từ khoá tìm ảnh (EN): electric fan spinning blades room
-image.alt.en: An electric fan spinning
-image.alt.vi: Chiếc quạt điện đang quay
+feedback.en: What does your brain do while you read?
+feedback.vi: Khi em đọc sách, bộ não làm gì nhỉ?
 
 #### item tray_bike
 label.en: Ride a bike
@@ -334,6 +319,8 @@ group: tray_move
 image.brief: [hình vẽ] Một bạn nhỏ đội mũ bảo hiểm đã cài quai, đạp xe đạp trên con đường làng hay ngõ vắng, vẽ từ phía sau; không vẽ nét mặt, không có logo trên xe hay trên mũ, không có chữ. Bạn đội mũ như mọi hình trẻ đi xe của app (bài lưu kho *Ngủ đủ giấc và đội mũ bảo hiểm* từng dạy ý này; bài bốn mới không dạy). Câu q3, q4 và câu w1 bài hai dùng lại hình này. Từ khoá tìm ảnh (EN): child riding bicycle helmet back view
 image.alt.en: A child riding a bike
 image.alt.vi: Bạn nhỏ đang đạp xe
+feedback.en: What do your legs do on a bike?
+feedback.vi: Khi đạp xe, đôi chân em làm gì?
 
 #### item tray_pulse
 label.en: Heart beating
@@ -342,15 +329,9 @@ group: tray_auto
 image.brief: [hình vẽ] Hai ngón tay đặt lên cổ tay phía trong của bàn tay kia để bắt mạch, vẽ gần, chỉ thấy hai bàn tay; không có đồng hồ thông minh, không có chữ. Câu q3, từ `heartbeat` và câu w1 bài hai dùng lại hình này. Từ khoá tìm ảnh (EN): fingers checking pulse wrist close up
 image.alt.en: Fingers feeling a heartbeat at the wrist
 image.alt.vi: Ngón tay bắt nhịp tim ở cổ tay
+feedback.en: Do you have to tell your heart to beat?
+feedback.vi: Em có phải bảo tim đập không?
 > [CẦN KIỂM] Mạch ở cổ tay đập theo nhịp tim; cách nói "bắt nhịp tim ở cổ tay" dùng được cho trẻ.
-
-#### item tray_rain
-label.en: Rain falling
-label.vi: Mưa rơi
-group: tray_not_body
-image.brief: [hình vẽ] Những hạt mưa rơi xuống vũng nước, mặt nước gợn nhiều vòng tròn, vẽ gần; không có người, không có chữ. Từ khoá tìm ảnh (EN): rain drops falling puddle close up
-image.alt.en: Rain falling into a puddle
-image.alt.vi: Mưa rơi xuống vũng nước
 
 #### item tray_puzzle
 label.en: Do a puzzle
@@ -359,6 +340,8 @@ group: tray_think
 image.brief: Dùng lại hình `nao-dieu-khien-co-the/explore_think`
 image.alt.en: Hands doing a jigsaw puzzle
 image.alt.vi: Đôi tay đang ghép tranh
+feedback.en: Do you plan where each piece goes?
+feedback.vi: Em có phải tính xem mỗi mảnh ghép vào đâu không?
 
 #### item tray_sweat
 label.en: Sweating when hot
@@ -367,6 +350,8 @@ group: tray_auto
 image.brief: [hình vẽ] Những giọt mồ hôi trên cánh tay hay trên gáy một người dưới nắng, vẽ gần, chỉ thấy da; không vẽ nét mặt, không có chữ. Câu q3 dùng lại hình này. Từ khoá tìm ảnh (EN): sweat drops skin arm close up
 image.alt.en: Drops of sweat on skin
 image.alt.vi: Giọt mồ hôi trên da
+feedback.en: Do you choose to sweat on a hot day?
+feedback.vi: Trời nóng, em có tự chọn đổ mồ hôi không?
 > [CẦN KIỂM] Đổ mồ hôi là việc bộ não tự điều khiển để làm mát cơ thể.
 
 #### item tray_jump
@@ -376,16 +361,9 @@ group: tray_move
 image.brief: [hình vẽ] Đôi chân một bạn nhỏ trên mặt sân, sợi dây nhảy vòng dưới chân, vẽ thấp, chỉ thấy chân và dây; không vẽ nét mặt, không có chữ. Từ khoá tìm ảnh (EN): jump rope feet playground
 image.alt.en: Feet and a skipping rope
 image.alt.vi: Đôi chân và sợi dây nhảy
-
-#### item tray_clock
-label.en: Clock ticking
-label.vi: Kim đồng hồ chạy
-group: tray_not_body
-image.brief: [hình vẽ] Một chiếc đồng hồ treo tường tròn trên tường trơn, vẽ thẳng, thấy rõ kim giờ, kim phút và kim giây; mặt đồng hồ chỉ có vạch, không có chữ số, không có chữ hay nhãn hiệu; không có người. Từ khoá tìm ảnh (EN): wall clock no numbers minimalist
-image.alt.en: A wall clock
-image.alt.vi: Chiếc đồng hồ treo tường
-> Rà chữ tester 10/11 (n11): hình riêng, không dùng lại `w1_clock` của *Bề mặt Trái Đất* nữa.
-> Theo hình designer 10/11: cả kệ Chơi bài này là hình vẽ (sách, xe đạp, bắt mạch, mồ hôi không có ảnh hợp giấy phép, nên vẽ cả kệ cho cùng kiểu). Ảnh đó chụp nghiêng để thấy đồng hồ dẹt (đúng ý câu của bài đó) và mặt có chữ số, trái luật "hình không có chữ" của chủ đề này. Nhãn "Clock ticking" · "Kim đồng hồ chạy" giữ: ảnh thấy kim giây.
+feedback.en: Watch your feet. What are they doing?
+feedback.vi: Em nhìn đôi chân. Chân đang làm gì nhỉ?
+> `feedback` sáu thẻ bảy tới chín từ EN, hỏi điều bé tự kiểm được trên cơ thể mình (có phải nghĩ không, bộ phận nào đang làm), không gọi tên giỏ. Theo hình designer 10/11: cả kệ là hình vẽ.
 
 ## Quiz
 
@@ -761,30 +739,41 @@ image.alt.vi: Bộ não
   - `explore_head` vẽ cùng khuôn đầu với bộ khuôn người, hộp sọ bên trong cùng nét hình `q2`.
 - **Dùng chung với *Hô hấp*** (rà chữ tester 10/11): `explore_always` (bạn ngủ trong màn) là `q1` của bài `ho-hap/vi-sao-ta-phai-tho`; `q6` (võng trống) là `q3_hammock` của bài `ho-hap/tho-khi-chay-nhay`; `w1_nose`, `q2_heart`, `q2_stomach`, `q4_heart`, `q4_stomach` là `tray_nose`, `tray_heart`, `tray_stomach` của bài `ho-hap/duong-di-cua-khong-khi`; câu w3 (SK-063, 22/11) dùng lại `w1`, `tray_sparrow` của bài `ho-hap/vi-sao-ta-phai-tho`, `tray_frog` của bài `khung-long/trai-dat-rat-lau-ve-truoc`, `w3_cat` của bài `khung-long/khung-long-la-gi` (trước dùng bốn hình của bài lưu kho `ho-hap/giu-phoi-khoe`).
 - **An toàn:** không có trẻ nhận ra mặt (ảnh chụp từ phía sau, chỉ thấy tay, chân; hình vẽ không vẽ nét mặt). Hình bộ não, hộp sọ, trái tim không có máu, không mổ xẻ; hốc mắt hộp sọ vẽ nhạt. Bạn nhỏ đạp xe đội mũ bảo hiểm đã cài quai.
-- **Các lựa chọn trong một câu cùng kiểu:** w1 ba hình vẽ giác quan; w3 ba ảnh con vật cả con (SK-063); q1 ba bản tô của cùng một khuôn; q2 ba hình vẽ cơ quan, hình câu hỏi cũng là hình vẽ; q3 bốn hình vẽ của kệ Chơi; q4 ba hình vẽ cơ quan; q5 ba ảnh đồ vật trên nền trơn. Kệ Chơi chín hình vẽ (theo hình designer 10/11).
-- **Ảnh chụp (sáu, theo file chọn ảnh 10/11):** gà trống gáy (cận đầu), hoa nhài (Khởi động); đá bóng (Học); gối, mũ vải (câu q5). SK-063: lựa chọn đúng của câu q5 đổi từ mũ bảo hiểm sang nửa quả dừa (`q5_coconut`, ảnh mới cần tìm).
-- **Hình tự vẽ (mười tám):** mắt, tai; khuôn người và ba bản tô; bộ não; hộp sọ; `explore_head`; ghép tranh (`explore_think`); tám món kệ Chơi (sách, quạt, xe đạp, bắt mạch, mưa, mồ hôi, dây nhảy, đồng hồ).
-- **Dùng lại trong bài:** `explore_think` (món `tray_puzzle`, từ `remember`); `explore_head` (từ `in_charge`); `tray_pulse`, `tray_book`, `tray_bike`, `tray_sweat` (câu q3; `tray_bike` cả câu q4; `tray_pulse` cả từ `heartbeat`); `q2_brain` (câu q4, từ `brain`, thẻ thưởng); `q2` (câu q5, từ `skull`).
-- **Dùng lại từ chủ đề khác:** *Hô hấp* như trên. `tray_clock` nay là ảnh riêng (rà chữ 10/11, n11), không dùng lại `w1_clock` của *Bề mặt Trái Đất*.
+- **Các lựa chọn trong một câu cùng kiểu:** w1 ba hình vẽ giác quan; w3 ba ảnh con vật cả con (SK-063); q1 ba bản tô của cùng một khuôn; q2 ba hình vẽ cơ quan, hình câu hỏi cũng là hình vẽ; q3 bốn hình vẽ của kệ Chơi; q4 ba hình vẽ cơ quan; q5 ba ảnh đồ vật trên nền trơn. Kệ Chơi sáu hình vẽ (theo hình designer 10/11; SK-079 bỏ ba hình bẫy).
+- **Ảnh chụp (sáu, theo file chọn ảnh 10/11):** gà trống gáy (cận đầu), hoa nhài (Khởi động); đá bóng (Học, giỏ "Move"); gối, mũ vải (câu q5). SK-063: lựa chọn đúng của câu q5 đổi từ mũ bảo hiểm sang nửa quả dừa (`q5_coconut`, ảnh mới cần tìm).
+- **Hình tự vẽ (mười lăm, SK-079):** mắt, tai; khuôn người và ba bản tô; bộ não; hộp sọ; `explore_head`; ghép tranh (`explore_think`); năm thẻ Chơi (sách, xe đạp, bắt mạch, mồ hôi, dây nhảy). SK-079 bỏ ba hình bẫy (quạt, mưa rơi vào vũng, đồng hồ treo tường); không bài nào khác dùng lại ba hình này (bài lưu kho *Đo thời tiết* từng ghi dùng lại `tray_clock` ở câu q3, câu đó đã bỏ 15/11).
+- **Màn giỏ (SK-079):** ba ảnh giỏ dùng lại ô Học, không trùng thẻ: giỏ "Think and remember" là `explore_head`, giỏ "Move" là `explore_move` (ảnh chụp), giỏ "Without thinking" là `explore_always` (hình vẽ của *Hô hấp*). Khung giỏ gần vuông (ảnh 90 × 78): đầu và bộ não phải nằm gọn giữa khung; chân và quả bóng phải thấy rõ. Nếu designer muốn ba giỏ cùng kiểu hình vẽ, có thể vẽ lại giỏ "Move" (đôi chân đá bóng, vẽ thấp, không thấy mặt), không bắt buộc.
+- **Dùng lại trong bài:** `explore_think` (món `tray_puzzle`, câu q3, từ `remember`); `explore_head` (giỏ, từ `in_charge`); `explore_move` (giỏ); `explore_always` (giỏ, câu q3); `tray_pulse`, `tray_book`, `tray_bike` (câu q3; `tray_bike` cả câu q4; `tray_pulse` cả từ `heartbeat`); `q2_brain` (câu q4, từ `brain`, thẻ thưởng); `q2` (câu q5, từ `skull`).
+- **Số chỗ dùng mỗi ảnh trong bài** (luật 7 tối đa ba chỗ; SK-079, dự kiến theo brief, chốt sau khi chạy `images check`):
+
+  | Ảnh (gốc) | Chỗ dùng trong bài | Số chỗ |
+  | --- | --- | --- |
+  | `explore_head` đầu có bộ não | ô Học, giỏ "Think and remember", từ `in_charge` | 3 |
+  | `explore_move` đá bóng | ô Học, giỏ "Move" | 2 |
+  | `vi-sao-ta-phai-tho/q1` ngủ trong màn | ô Học `explore_always`, giỏ "Without thinking", câu q3 | 3 |
+  | `explore_think` ghép tranh | ô Học, thẻ `tray_puzzle`, q3_puzzle, từ `remember` | 4 (quá ba từ trước SK-079, không do giỏ; chuyển SK-077) |
+  | `tray_bike` đạp xe | thẻ, q3_ride, câu q4 | 3 |
+  | `tray_pulse` bắt mạch | thẻ, q3_heart, từ `heartbeat` | 3 |
+  | `tray_book` đọc sách | thẻ, q3_read | 2 |
+  | `q2_brain` bộ não | q2_brain, q4_brain, từ `brain`, thẻ thưởng | 4 (quá ba từ trước, không do giỏ; chuyển SK-077) |
+  | `tray_sweat`, `tray_jump` | thẻ | 1 mỗi ảnh |
+
+- **Dùng lại từ chủ đề khác:** *Hô hấp* như trên.
 - **Bài khác dùng lại hình của bài này:** bảng hình dùng chung ở `_topic.md`, Quy ước hình mục tám.
-- **Màu:** Học: trong đầu `nau_dat`, suy nghĩ `cham`, cử động `do_son`, suốt ngày đêm `gi_dong`. Chơi: suy nghĩ `cham`, cử động `do_son`, không cần nghĩ `gi_dong`, nhóm `limit` `nau_dat`.
+- **Màu:** Học: trong đầu `nau_dat`, suy nghĩ `cham`, cử động `do_son`, suốt ngày đêm `gi_dong`. Giỏ: suy nghĩ `cham`, cử động `do_son`, không cần nghĩ `gi_dong`.
 
 ## Ghi chú cho dev
 
 - **Block và format:**
   - Học: `explore_groups` (`explore`, bốn nhóm), `word_list` (`new_words`, ba từ core).
-  - Chơi: `build_tray` (`tray`): ba chỗ, ba nhóm `required`, một nhóm `limit`, chín món.
+  - Chơi: `sort_into_groups` (`tray`, SK-079): ba giỏ cùng lúc (`tray_think`, `tray_move`, `tray_auto`), sáu thẻ (hai mỗi giỏ), không món bẫy; giỏ và thẻ có nhãn chữ EN/VI.
   - Khởi động: `single_choice` (w1, `prior_knowledge`), `true_false` (w2, `prior_knowledge`, đáp án Đúng), `single_choice` (w3, ôn `ho-hap/moi-loai-tho-mot-kieu`; SK-063 trỏ lại từ bài lưu kho `ho-hap/giu-phoi-khoe`, giữ `id`, `version` 2).
   - Quiz: `single_choice` (q1, q4, q5), `fill_blank_bank` (q2, một ô trống, ba thẻ từ có hình), `multi_choice` (q3), `true_false` (q6, `speaker: na`, đáp án Sai). Bốn format, đều hiện được ở app 0.1.0.
   - DOK từ q1 tới q6: 1, 1, 2, 2, 2, 3. Câu có `misconception`: q6, key `brain_stops_when_resting`.
 - **Vị trí đáp án đúng:** hết hiệu lực 15/11 (SK-047, app xáo lựa chọn).
 - **Tham chiếu:** `topic: nao-bo-va-giac-quan`; `misconception: brain_stops_when_resting`; `recall_from.lesson: ho-hap/moi-loai-tho-mot-kieu` (w3; bài mới SK-063, chạy `ids` cho bài đó trước khi `validate` bài này).
 - **Bộ thẻ `set: body`:** mới, riêng của chủ đề này (*Hô hấp* dùng `set: breathing`). Đề xuất ios-dev thêm khoá `collectible.set.body` "Body cards" · "Thẻ cơ thể".
-- **Màn Chơi, ví dụ để kiểm:**
-  - chạm Đọc sách, Đạp xe, Tim đập → đạt (`balanced`);
-  - chạm Kim đồng hồ chạy → `has_limited`;
-  - chạm Ghép tranh, Nhảy dây, Đạp xe (đủ ba chỗ, thiếu nhóm Không cần nghĩ) → `missing.tray_auto`; chạm thêm Tim đập → `full`; bỏ Đạp xe, đặt Tim đập → đạt.
-- **Dòng điều kiện màn Chơi** sẽ là "Cần đủ Suy nghĩ và ghi nhớ, Cử động, Không cần nghĩ · Không phải việc cơ thể em làm". Nhờ tester xem trên iPhone bề rộng nhỏ nhất.
+- **Màn Chơi, ví dụ để kiểm (`sort_into_groups`, SK-079):** mở màn → tự đọc `start`; Tim đập vào giỏ "Cử động" → thẻ trượt về kệ, hiện `feedback` "Do you have to tell your heart to beat?", nút loa đổi "Nghe gợi ý"; sai lần hai → giỏ "Không cần nghĩ" sáng; Đọc sách vào "Suy nghĩ và ghi nhớ" → thẻ vào giỏ, đọc tên giỏ; xếp hết sáu thẻ → `done`, mũi tên sang Quiz. Đây cũng là bài ví dụ trên canvas giỏ Discoverer của designer.
 - **Câu "Em nghĩ sao?"** (đề xuất schema v1.1 `think_first`): "When you sleep, your brain switches off. What do you think?" · "Khi em ngủ, bộ não tắt hẳn. Em nghĩ sao?"; lựa chọn không chấm điểm "True" · "Đúng", "False" · "Sai", "I am not sure" · "Em chưa chắc". Bài bốn hỏi lại ở w3.
 - **Số từ EN trên một màn** (đếm như các chủ đề trước):
   - Học khoảng ba mươi ba từ: mục tiêu 10, hướng dẫn 3, bốn nhãn 10, câu dài nhất 9, ô Từ mới 5. Vượt ba mươi vì có ô thứ tư.

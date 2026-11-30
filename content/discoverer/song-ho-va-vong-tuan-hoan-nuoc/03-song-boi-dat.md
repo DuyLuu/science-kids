@@ -8,6 +8,7 @@ est_minutes: 8
 sensitive: false
 archived: false
 ai_draft: true
+thinking_tool: causal_chain
 ---
 
 ## Tiêu đề
@@ -35,33 +36,59 @@ vi: Em kể được sông bồi nên đồng bằng và châu thổ thế nào.
 
 ## Khởi động
 
-> Ba câu `true_false`, DOK một, trỏ ba bài Discoverer (bảng Khởi động ở `_topic.md`). Bài này là bài thứ sáu mươi ba của Discoverer.
+> Ba câu, DOK một, hai dạng (w1 `single_choice` từ 29/11, SK-081 R5; w2, w3 `true_false`), trỏ ba bài Discoverer (bảng Khởi động ở `_topic.md`). Bài này là bài thứ sáu mươi ba của Discoverer.
 > - w1 ôn bài 2 (hôm trước): nước bào mòn đá mềm nhanh hơn đá cứng (ý chính hai bài 2).
 > - w2 ôn *Các loại đất ở Việt Nam* (ba mươi mốt bài trước, rất xa): đất đỏ không do sông bồi, đất phù sa mới do sông bồi. Đáp án Sai.
 > - w3 ôn bài 1 (hai bài trước): nước sông luôn chảy từ cao xuống thấp. Giải thích khi đúng bắc cầu sang ý chính một (sông mang bùn xuống nơi thấp).
 
 ### w1
 id: 5baf19b0-2cad-4ad3-8aa0-8b17278e4a99
-format: true_false
+format: single_choice
 version: 1
 dok: 1
 recall_from.kind: lesson
 recall_from.lesson: song-ho-va-vong-tuan-hoan-nuoc/thac-nuoc-va-hem-nui
-prompt.en: Water wears away soft rock faster than hard rock.
-prompt.vi: Nước bào mòn đá mềm nhanh hơn đá cứng.
+prompt.en: Which rock does running water wear away fastest?
+prompt.vi: Nước chảy bào mòn loại đá nào nhanh nhất?
 image.brief: Dùng lại hình `explore_recall` ở bài `song-ho-va-vong-tuan-hoan-nuoc/thac-nuoc-va-hem-nui`. Từ khoá tìm ảnh (EN): smooth round pebbles stream bed clear water
 image.alt.en: Clear water flowing over smooth, round stones
 image.alt.vi: Nước trong chảy qua những hòn đá tròn nhẵn
-answer: true
 hint.en: Think which rock a fingernail scratches easily.
 hint.vi: Em nghĩ xem móng tay dễ cào xước loại đá nào nhé.
 explanation_correct.en: Yes! That is how a step forms for a waterfall.
 explanation_correct.vi: Đúng rồi! Nhờ thế mà lòng sông thành bậc cho thác đổ.
 explanation_wrong.en: Soft rock wears away faster. Hard rock lasts longer.
 explanation_wrong.vi: Đá mềm mòn nhanh hơn. Đá cứng bền lâu hơn.
-feedback_false.en: Soft rock is weaker, so water wears it faster.
-feedback_false.vi: Đá mềm yếu hơn, nên nước bào mòn nhanh hơn.
 > Hình là cuội (tình huống), không phải lát cắt thác `explore_steps` (bằng chứng).
+> 29/11 (SK-081 R5, lượt sửa Khởi động; Duy 29/11 sáng: theo đề xuất PM): đổi từ `true_false` ("Water wears away soft rock faster than hard rock.", Đúng) sang `single_choice`, giữ ý (đá mềm mòn nhanh hơn) và `recall_from`. Ba lựa chọn đá phấn, đá hoa cương, đá ba-dan cùng ảnh câu q3 bài 2 (bé đã gặp); chữ câu hỏi khác câu q3 bài 2. Hình câu hỏi giữ (app ẩn). Chữ mới: `prompt`; nhãn, `feedback` chép câu q3 bài 2 (đã có clip).
+
+#### option w1_chalk
+correct: true
+label.en: chalk
+label.vi: đá phấn
+image.brief: Dùng lại hình `explore_soft` ở bài `da-va-dat/da-nao-cung-hon`. Từ khoá tìm ảnh (EN): chalk rock sample
+image.alt.en: A white rock
+image.alt.vi: Hòn đá màu trắng
+
+#### option w1_granite
+correct: false
+feedback.en: Granite is hard, so water wears it slowly.
+feedback.vi: Đá hoa cương cứng, nên nước bào mòn rất chậm.
+label.en: granite
+label.vi: đá hoa cương
+image.brief: Dùng lại hình `explore_hard` ở bài `da-va-dat/da-nao-cung-hon`. Từ khoá tìm ảnh (EN): granite rock sample
+image.alt.en: A grey rock
+image.alt.vi: Hòn đá màu xám
+
+#### option w1_basalt
+correct: false
+feedback.en: Basalt is hard, so it wears away slowly.
+feedback.vi: Đá ba-dan cứng, nên mòn rất chậm.
+label.en: basalt
+label.vi: đá ba-dan
+image.brief: Dùng lại hình `q3_basalt` ở bài `song-ho-va-vong-tuan-hoan-nuoc/thac-nuoc-va-hem-nui`. Từ khoá tìm ảnh (EN): vesicular basalt rock sample
+image.alt.en: A dark grey rock with round holes
+image.alt.vi: Hòn đá xám sẫm có nhiều lỗ tròn
 
 ### w2
 id: 4535669c-a064-4c04-a18f-9d6798a0fd7b
@@ -215,97 +242,82 @@ term_keys: delta, silt, settle
 
 ## Chơi
 
-> "Bùn đi đâu?". Bé chọn một nơi nước chảy xiết cuốn bùn đi và một nơi nước chậm để bùn lắng xuống. Nhóm `limit` "Không có nước sông": đồi cát, núi lửa. Trò chơi dùng ngay ý chính một và ba.
-> Bẫy: suối trên núi (đẹp, có đá, dễ tưởng là nơi lắng).
-> Cả kệ là ảnh chụp.
+> SK-080 đợt 1 (content-editor 29/11 chiều, nháp AI): ráp hình `arrange_board` `row` "Chuỗi nhân quả, mắt giữa trống" (PM chốt 29/11 trưa): năm ô, hai ô mốc ở hai đầu (suối xiết cuốn bùn · châu thổ lớn dần), ba thẻ bé đặt ở giữa (sông chảy chậm → bùn lắng → phù sa bồi ở cửa sông). Bậc 2 theo lộ trình `_topic.md`. App tự vẽ mũi tên, không nhãn mũi tên. Thay khay `build_tray` cũ (SK-078).
+> Trò chơi dùng ngay ý chính một (nước chậm thì bùn lắng) và ba (phù sa bồi thành châu thổ ở cửa sông). Mắt giữa buộc bé nghĩ nguyên nhân: biết hai đầu, phải tự nối "vì sao".
+> Cả bảng là ảnh chụp, đều dùng lại, không ảnh mới: suối núi (*Thể rắn, lỏng và khí*), sông uốn khúc trên đất bằng (bài 1 ô Học), bãi cát bồi (ô Học bài này), cửa sông Elwha (từ `river_mouth` bài 1), châu thổ trẻ (thẻ thưởng bài này).
+> Bỏ khay cũ: mọi món là "Dùng lại hình" (không món nào là ảnh gốc); grep 29/11 không bài nào trỏ khoá khay bài 3. Ý "đồi cát, núi lửa không có nước sông" (nhóm `limit`) đã có ở câu q1 (dung nham, cát do gió là lựa chọn sai).
+> Câu q5 (suối xiết không thả bùn) và câu q6 (sông còn bồi đất) gần ý bảng: bảng là luyện tập trước Quiz, câu q5, q6 vẫn là áp dụng vào cảnh khác; ghi để PM xem.
 
-### tray
-id: 498eedda-c387-4850-b7c2-d2ad4a3fb042
-type: build_tray
+### arrange
+id: 5243f7d4-afb1-476a-80fb-604dfdf2062c
+type: arrange_board
 version: 1
-prompt.en: Where is mud carried, and where does it settle?
-prompt.vi: Bùn bị cuốn đi ở đâu, lắng xuống ở đâu?
-capacity: 2
-success_when: all_required_and_no_limit
-messages.start.en: Find one place mud is carried and one it settles.
-messages.start.vi: Em tìm một nơi bùn bị cuốn đi và một nơi bùn lắng xuống nhé.
-messages.full.en: No more room! Tap one to take it off.
-messages.full.vi: Hết chỗ rồi! Em chạm vào để bỏ ra nhé.
-messages.balanced.en: Great! Fast water carries mud. Slow water drops it.
-messages.balanced.vi: Tuyệt! Nước xiết cuốn bùn đi. Nước chậm thả bùn xuống.
-messages.has_limited.en: There is no river water there.
-messages.has_limited.vi: Ở đó không có nước sông.
-messages.missing.tray_carry_group.en: You still need a place where mud is carried.
-messages.missing.tray_carry_group.vi: Em còn thiếu một nơi bùn bị cuốn đi.
-messages.missing.tray_settle_group.en: You still need a place where mud settles.
-messages.missing.tray_settle_group.vi: Em còn thiếu một nơi bùn lắng xuống.
+layout: row
+prompt.en: How do rivers build a delta? Fill the chain.
+prompt.vi: Sông bồi nên châu thổ thế nào? Em điền tiếp chuỗi nhé.
+fixed: arrange_s1, arrange_s5
+messages.start.en: The two ends are set. What happens in between?
+messages.start.vi: Hai đầu đã đặt sẵn. Ở giữa xảy ra điều gì?
+messages.done.en: Great! Slow water drops silt, and new land grows.
+messages.done.vi: Tuyệt! Nước chậm thả phù sa, đất mới lớn dần.
 
-#### group tray_carry_group
-label.en: Mud carried away
-label.vi: Bùn bị cuốn đi
-color: do_son
-role: required
+#### slot arrange_s1
+answer: arrange_carry
 
-#### group tray_settle_group
-label.en: Mud settles
-label.vi: Bùn lắng xuống
-color: cham
-role: required
+#### slot arrange_s2
+answer: arrange_slow
 
-#### group tray_dry_group
-label.en: No river water
-label.vi: Không có nước sông
-color: vang_hoe
-role: limit
-> Dòng điều kiện sẽ là "Cần đủ Bùn bị cuốn đi, Bùn lắng xuống · Không có nước sông".
+#### slot arrange_s3
+answer: arrange_settle
 
-#### item tray_sandbar
-label.en: Sandbank in a bend
-label.vi: Bãi cát bồi ở khúc cong
-group: tray_settle_group
-image.brief: Dùng lại hình `explore_settle`. Từ khoá tìm ảnh (EN): river bend sandbar point bar aerial
-image.alt.en: A river bend with a pale sandbank on the inside
-image.alt.vi: Khúc sông cong có bãi cát bồi nhạt màu ở bờ trong
+#### slot arrange_s4
+answer: arrange_pile
 
-#### item tray_rapids
-label.en: Rushing stream
-label.vi: Suối chảy xiết
-group: tray_carry_group
-image.brief: Dùng lại hình `explore_signs` ở bài `nuoc-doi-dang/khong-khi-o-quanh-ta`. Từ khoá tìm ảnh (EN): white water stream foam rapids rocks
-image.alt.en: White, bubbly water rushing over rocks
-image.alt.vi: Nước suối sủi bọt trắng chảy qua đá
+#### slot arrange_s5
+answer: arrange_delta
 
-#### item tray_dunes
-label.en: Sand dunes
-label.vi: Đồi cát
-group: tray_dry_group
-image.brief: Dùng lại hình `tray_sand` ở bài `nuoc-doi-dang/the-ran-long-va-khi`. Từ khoá tìm ảnh (EN): dry sand flowing down dune close up
-image.alt.en: Dry sand trickling down a dune
-image.alt.vi: Cát khô chảy xuống sườn đồi cát
-
-#### item tray_delta
-label.en: Growing delta
-label.vi: Châu thổ đang lớn
-group: tray_settle_group
-image.brief: Dùng lại hình `delta_card`. Từ khoá tìm ảnh (EN): young river delta aerial new land channels
-image.alt.en: Brown river channels around new muddy land
-image.alt.vi: Các nhánh sông nâu quanh bãi bùn mới
-
-#### item tray_mountain_stream
-label.en: Fast mountain stream
-label.vi: Suối núi chảy nhanh
-group: tray_carry_group
+#### card arrange_carry
+label.en: Fast stream carries mud
+label.vi: Suối xiết cuốn bùn đi
 image.brief: Dùng lại hình `explore_around` ở bài `nuoc-doi-dang/the-ran-long-va-khi`. Từ khoá tìm ảnh (EN): mountain stream boulders blue sky
 image.alt.en: Big rocks by a mountain stream
 image.alt.vi: Những tảng đá lớn bên dòng suối trên núi
 
-#### item tray_volcano
-label.en: Volcano
-label.vi: Núi lửa
-group: tray_dry_group
-image.brief: Dùng lại hình `explore_erupt` ở bài `be-mat-trai-dat/nui-lua`. Từ khoá tìm ảnh (EN): volcano erupting lava night distant
-image.alt.en: A volcano with red lava
-image.alt.vi: Núi lửa có dung nham đỏ
+#### card arrange_slow
+label.en: River slows on flat land
+label.vi: Sông chảy chậm trên đất bằng
+image.brief: Dùng lại hình `explore_recall` ở bài `song-ho-va-vong-tuan-hoan-nuoc/song-bat-dau-tu-dau`. Từ khoá tìm ảnh (EN): river winding green valley from above
+image.alt.en: A river winding through green fields and forest
+image.alt.vi: Dòng sông uốn khúc qua đồng cỏ và rừng xanh
+feedback.en: What must the water do before mud can drop?
+feedback.vi: Nước phải thế nào thì bùn mới lắng được?
+
+#### card arrange_settle
+label.en: Mud settles
+label.vi: Bùn lắng xuống
+image.brief: Dùng lại hình `explore_settle`. Từ khoá tìm ảnh (EN): river bend sandbar point bar aerial
+image.alt.en: A river bend with a pale sandbank on the inside
+image.alt.vi: Khúc sông cong có bãi cát bồi nhạt màu ở bờ trong
+feedback.en: Mud settles in slow water. Is the water slow yet?
+feedback.vi: Bùn lắng ở chỗ nước chậm. Nước đã chậm lại chưa?
+
+#### card arrange_pile
+label.en: Silt piles up at the mouth
+label.vi: Phù sa bồi ở cửa sông
+image.brief: Dùng lại hình `river_mouth` ở bài `song-ho-va-vong-tuan-hoan-nuoc/song-bat-dau-tu-dau`. Từ khoá tìm ảnh (EN): river mouth sediment aerial
+image.alt.en: A river flowing out into the misty sea
+image.alt.vi: Dòng sông chảy ra biển có sương mờ
+feedback.en: This happens where the river meets the sea.
+feedback.vi: Việc này xảy ra ở chỗ sông gặp biển.
+
+#### card arrange_delta
+label.en: A delta grows
+label.vi: Châu thổ lớn dần
+image.brief: Dùng lại hình `delta_card`. Từ khoá tìm ảnh (EN): young river delta aerial new land channels
+image.alt.en: Brown river channels around new muddy land
+image.alt.vi: Các nhánh sông nâu quanh bãi bùn mới
+> Ba thẻ bé đặt (`arrange_slow`, `arrange_settle`, `arrange_pile`) nằm trong `arrange_card_count` Discoverer ba tới sáu; hai thẻ ô mốc không cần `feedback`. `prompt` hai câu sáu và ba từ, `start` hai câu năm và bốn từ, `done` chín từ, `feedback` dài nhất chín từ. Mọi chữ mới, **cần clip** EN và VI.
+> Nhãn thẻ là câu ngắn tả việc xảy ra (chuỗi nhân quả), không lộ ô (ô không có nhãn).
 
 ## Quiz
 
@@ -628,31 +640,29 @@ image.alt.vi: Các nhánh sông nâu quanh bãi bùn mới
 - **Ảnh mượn (luật ảnh 10):** bài 1 `explore_downhill`, `explore_join`; bài 2 `explore_recall`, `explore_canyon`; *Nước đổi dạng* `explore_around`, `tray_sand`, `explore_three` (bài 1), `explore_signs` (bài 2), `explore_freeze` (bài 3), `explore_glacier` (bài 7); *Các loại đất ở Việt Nam* `explore_red` (không dùng nữa từ 25/11: câu w2 thành giấy cắt vì ảnh gốc dưới sáu trăm điểm ảnh); *Núi lửa* `explore_erupt`; *Đá bị bào mòn* `explore_erosion`.
 - **Số chỗ dùng mỗi ảnh trong bài (tối đa ba; không ảnh nào hiện hai lần trong lượt quiz):**
   - `explore_recall`: ô Học, hình câu q1, hình câu q2 (hai hình câu app ẩn) (ba).
-  - `explore_settle`: ô Học, món `tray_sandbar`, thẻ `q2_settle` (ba).
+  - `explore_settle`: ô Học, thẻ Chơi `arrange_settle`, thẻ `q2_settle` (ba).
   - `explore_high_water`: ô Học, lựa chọn `q3_plain`, từ `plain` (ba).
   - `explore_delta`: ô Học, lựa chọn `q3_delta`, từ `delta` (ba).
   - `explore_downhill` (bài 1): lựa chọn `q1_silt`, hình câu q3 (app ẩn), từ `silt` (ba).
-  - `delta_card`: thẻ thưởng, món `tray_delta` (hai).
+  - `delta_card`: thẻ thưởng, thẻ Chơi `arrange_delta` (ô mốc) (hai).
   - `q4_clear`: thẻ q4, từ `settle` (hai).
-  - `explore_signs`: món `tray_rapids`, hình câu q5 (hai).
-  - `tray_sand`: món `tray_dunes`, lựa chọn `q1_wind_sand` (hai).
-  - `explore_erupt`: món `tray_volcano`, lựa chọn `q1_lava` (hai).
+  - `explore_signs`: hình câu q5 (một).
+  - `tray_sand`: lựa chọn `q1_wind_sand` (một).
+  - `explore_erupt`: lựa chọn `q1_lava` (một).
+  - (29/11, Chơi) `explore_around` (*Thể rắn, lỏng và khí*): thẻ `arrange_carry` (ô mốc) (một); `explore_recall` của bài 1: thẻ `arrange_slow` (một); `river_mouth` của bài 1 (cửa sông Elwha): thẻ `arrange_pile` (một).
   - Mọi ảnh khác: một chỗ.
-- **Màu:** Học: Sông mang đi `vang_hoe`, Lắng xuống `cham`, Mùa nước lên `gi_dong`, Châu thổ `nau_dat`. Chơi: Bùn bị cuốn đi `do_son`, Bùn lắng xuống `cham`, nhóm `limit` `vang_hoe`.
+- **Chơi `arrange_board` (SK-080, 29/11):** năm thẻ ảnh chụp, crop vuông 1:1 (khung `arrange_card`), chủ thể giữa khung; không ảnh mới. Ảnh suối núi `explore_around` nước trong: nhãn nói "cuốn bùn" là việc nước xiết làm, ảnh không cần thấy bùn; designer thấy lệch thì ghi ticket.
+- **Màu:** Học: Sông mang đi `vang_hoe`, Lắng xuống `cham`, Mùa nước lên `gi_dong`, Châu thổ `nau_dat`. Chơi: bảng `arrange_board` không dùng màu nhóm.
 
 ## Ghi chú cho dev
 
 - **Block và format:**
   - Học: `explore_groups` (`explore`, bốn nhóm), `word_list` (`new_words`, ba từ core: delta, silt, settle).
-  - Chơi: `build_tray` (`tray`): hai chỗ, hai nhóm `required` mỗi nhóm hai món, một nhóm `limit` hai món, sáu món.
-  - Khởi động: ba câu `true_false` (w1 Đúng, `recall_from.lesson: song-ho-va-vong-tuan-hoan-nuoc/thac-nuoc-va-hem-nui`; w2 Sai, `da-va-dat/cac-loai-dat-o-viet-nam`; w3 Đúng, `song-ho-va-vong-tuan-hoan-nuoc/song-bat-dau-tu-dau`). DOK 1. Bài 1, 2 chủ đề này chưa có id: chạy `ids` theo thứ tự.
+  - Chơi (SK-080, 29/11): `arrange_board` (`arrange`), `layout: row`, năm ô `arrange_s1`…`arrange_s5`, `fixed: arrange_s1, arrange_s5`, ba thẻ bé đặt; không `arrows` có nhãn. Discoverer `check_all`. `thinking_tool: causal_chain` ở frontmatter.
+  - Khởi động: w1 `single_choice` (`recall_from.lesson: song-ho-va-vong-tuan-hoan-nuoc/thac-nuoc-va-hem-nui`), w2, w3 `true_false` (w2 Sai, `da-va-dat/cac-loai-dat-o-viet-nam`; w3 Đúng, `song-ho-va-vong-tuan-hoan-nuoc/song-bat-dau-tu-dau`). DOK 1. Bài 1, 2 chủ đề này chưa có id: chạy `ids` theo thứ tự.
   - Quiz: `single_choice` (q1, ba lựa chọn), `fill_blank_bank` (q2), `multi_choice` (q3, bốn lựa chọn, hai đúng), `order_sequence` (q4, ba thẻ), `true_false` (q5 Sai; q6 Sai, `speaker: na`, `misconception: rivers_only_take_land`). Năm format. DOK 1, 1, 2, 2, 2, 3.
 - **Tham chiếu:** `topic: song-ho-va-vong-tuan-hoan-nuoc`; `misconception: rivers_only_take_land` (key mới ở `_topic.md`).
-- **Màn Chơi, ví dụ để kiểm:**
-  - chạm Suối chảy xiết, Bãi cát bồi ở khúc cong → đạt;
-  - chạm Đồi cát → `has_limited`;
-  - chạm Bãi cát bồi ở khúc cong, Châu thổ đang lớn → `full` và `missing.tray_carry_group`; bỏ Châu thổ, đặt Suối núi chảy nhanh → đạt.
-- **Dòng điều kiện màn Chơi:** "Cần đủ Bùn bị cuốn đi, Bùn lắng xuống · Không có nước sông".
+- **Màn Chơi, ví dụ để kiểm (SK-080):** mở màn → ô một (suối xiết) và ô năm (châu thổ) hiện sẵn có ghim; kho ba thẻ. Đặt Bùn lắng ở ô hai, Sông chậm ở ô ba, Phù sa bồi ở ô bốn → kiểm tra lần một: ô bốn khoá, hai thẻ về kho; đặt lại → lần hai đúng hết → `done`, +10 XP. Chạm ô mốc → không đổi gì (`fixed.arrange_s1`).
 - **Số từ EN trên một màn:** Học khoảng ba mươi lăm từ (mục tiêu chín, hướng dẫn ba, bốn nhãn bảy, câu dài nhất mười bảy ở ô Mùa nước lên (hai câu), ô Từ mới khoảng năm), hơi quá ba mươi như #7 tới #9. Quiz nhiều chữ nhất: q6 (khoảng hai mươi hai).
 - **Giọng đọc:** chuỗi VI không chữ số, không ký hiệu, không dấu "—". Nghe thử VI "phù sa", "châu thổ", "lắng xuống", "Mi-xi-xi-pi", "Ô-ca-van-gô", "sông Cửu Long", "nước rút". Nghe thử EN "silt", "delta", "settle", "Mississippi", "Okavango".
 - **Từ EN có thể ngoài Starters/Movers:** delta, silt, settle, plain, erosion, alluvial, sandbank, bend, branch, spill, glacier, lava, dunes.

@@ -37,7 +37,7 @@ statement.en: Plants are not alive.
 statement.vi: Cây không phải là vật sống.
 correction.en: Plants are alive. They grow and need water.
 correction.vi: Cây là vật sống. Cây lớn lên và cần nước.
-note: Theo sườn bài 1 (Oak: cây không phải vật sống vì không thấy cây cử động). Dạy ở bài 1: ô Học "Plants", phần Chơi (nhóm Cây bắt buộc), câu q6 gắn key này (chọn vật sống giữa bóng bay, ô tô đồ chơi, hoa sen). Bài 2 nối tiếp (cây cũng cử động, rất chậm). Nháp AI 14/11/2026.
+note: Theo sườn bài 1 (Oak: cây không phải vật sống vì không thấy cây cử động). Dạy ở bài 1: ô Học "Plants", phần Chơi (giỏ "Vật sống" có hai cây, SK-071 bước 2), câu q6 gắn key này (chọn vật sống giữa bóng bay, ô tô đồ chơi, hoa sen). Bài 2 nối tiếp (cây cũng cử động, rất chậm). Nháp AI 14/11/2026.
 
 ### moving_means_alive
 id: e8d3dabc-c9be-41e2-84c6-269f1c04cd39
@@ -45,7 +45,7 @@ statement.en: Everything that moves is alive.
 statement.vi: Cái gì cử động được cũng là vật sống.
 correction.en: A toy car moves, but it is not alive.
 correction.vi: Ô tô đồ chơi chạy được, nhưng không phải vật sống.
-note: Theo sườn bài 2. Dạy ở bài 2: ô Học "Not alive", phần Chơi (món bẫy ô tô đồ chơi, bóng bay, khủng long đồ chơi), câu q6 gắn key này (chọn vật sống giữa cây trinh nữ, bóng bay, ô tô đồ chơi). Bài 4 ôn ở Khởi động w2 ("A balloon floats up, so it is alive.", Sai). Nháp AI 14/11/2026.
+note: Theo sườn bài 2. Dạy ở bài 2: ô Học "Not alive" (SK-071 bước 2 bỏ ba món bẫy ở phần Chơi), câu q6 gắn key này (chọn vật sống giữa cây trinh nữ, bóng bay, ô tô đồ chơi). Bài 4 ôn ở Khởi động w2 ("A balloon floats up, so it is alive.", Sai). Nháp AI 14/11/2026.
 
 ### non_living_means_dead
 id: d3edf87c-a9d5-499f-a4cc-39590046bcc6
@@ -53,7 +53,7 @@ statement.en: Things that are not alive are dead.
 statement.vi: Vật không sống là vật đã chết.
 correction.en: A stone was never alive. It cannot die.
 correction.vi: Hòn đá chưa từng sống, nên không thể chết.
-note: Theo sườn bài 3. Dạy ở bài 3: ô Học "Never alive", phần Chơi (món bẫy là vật chưa từng sống, lời nhắn "That one was never alive."), câu q6 gắn key này ("A stone is dead.", Sai). Nháp AI 14/11/2026.
+note: Theo sườn bài 3. Dạy ở bài 3: ô Học "Never alive", phần Chơi (giỏ "Đã chết" từ chối vật chưa từng sống, có giỏ "Chưa từng sống" riêng; SK-071 bước 2), câu q6 gắn key này ("A stone is dead.", Sai). Nháp AI 14/11/2026.
 
 ### habitat_is_a_home
 id: 92c3e941-367d-41f4-b2e5-0fa3586e5309
@@ -69,7 +69,7 @@ statement.en: Any plant can grow anywhere.
 statement.vi: Cây nào cũng mọc được ở bất cứ đâu.
 correction.en: A lotus needs a pond. A cactus needs dry sand.
 correction.vi: Sen cần ao nước. Xương rồng cần cát khô.
-note: Rút từ ý chính bài 5 của sườn (phần lớn sinh vật sống ở nơi hợp với chúng); sườn bài 5 ghi hai misconception đã dùng ở bài 1 và bài 4, nên bài 5 nhận key mới. Dạy ở bài 5: bốn ô Học, phần Chơi (cây mọc ở chỗ ngập nước, món bẫy cây đất khô hơn), câu q6 gắn key này ("A lotus can grow in dry sand.", Sai). Nháp AI 14/11/2026.
+note: Rút từ ý chính bài 5 của sườn (phần lớn sinh vật sống ở nơi hợp với chúng); sườn bài 5 ghi hai misconception đã dùng ở bài 1 và bài 4, nên bài 5 nhận key mới. Dạy ở bài 5: bốn ô Học, phần Chơi (giỏ "Mọc trong nước" và "Mọc trên cạn", SK-071 bước 2), câu q6 gắn key này ("A lotus can grow in dry sand.", Sai). Nháp AI 14/11/2026.
 
 ### small_animals_are_insects
 id: c1734919-0027-453a-b39e-9452dec09dc8
@@ -77,7 +77,7 @@ statement.en: Every tiny animal is an insect.
 statement.vi: Con vật nhỏ xíu nào cũng là côn trùng.
 correction.en: Earthworms and spiders are not insects.
 correction.vi: Giun đất và nhện không phải côn trùng.
-note: Theo sườn bài 6 (Oak còn ghi "nơi sống nào cũng là nơi sống nhỏ", sửa ở bài 6 câu q1 và câu q5 xếp nơi sống từ nhỏ tới lớn). Dạy ở bài 6: phần Chơi (sáu chân, tám chân, không có chân), câu q6 gắn key này ("An earthworm is an insect.", Sai). Nối chủ đề trước (bài 7: côn trùng sáu chân, nhện tám chân). Bài 7 ôn ở Khởi động w3 ("A spider is an insect.", Sai). Nháp AI 14/11/2026.
+note: Theo sườn bài 6 (Oak còn ghi "nơi sống nào cũng là nơi sống nhỏ", sửa ở bài 6 câu q1 và câu q5 xếp nơi sống từ nhỏ tới lớn). Dạy ở bài 6: phần Chơi (giỏ "Côn trùng" và "Không phải côn trùng", đếm chân; SK-071 bước 2), câu q6 gắn key này ("An earthworm is an insect.", Sai). Nối chủ đề trước (bài 7: côn trùng sáu chân, nhện tám chân). Bài 7 ôn ở Khởi động w3 ("A spider is an insect.", Sai). Nháp AI 14/11/2026.
 
 ### tiny_animals_same_place
 id: 6d80b46f-2a27-4710-ab62-0592ee77773d
@@ -86,6 +86,68 @@ statement.vi: Con vật nhỏ nào cũng thích chỗ tối và ẩm.
 correction.en: Worms like damp soil. Lizards like warm sun.
 correction.vi: Giun thích đất ẩm. Thằn lằn thích nắng ấm.
 note: Theo sườn bài 7 (Oak: con vật nhỏ nào cũng cần cùng điều kiện ẩm và tối; vế "con vật nhỏ nào cũng là côn trùng" đã gắn bài 6). Dạy ở bài 7: ý chính 3, hai ô Học "Look gently" (giun cần chỗ tối, ẩm) và "Flowers and water" (hoa cần nắng), câu q5 (con nào cần chỗ tối, ẩm), câu q6 gắn key này (con nào thích phơi nắng: thằn lằn). Nháp AI 14/11/2026.
+
+## Lộ trình
+
+> SK-081 (content-editor 29/11 tối, nháp AI; kế hoạch `docs/explorer-device-plan.md` E1a). Bảng ghi **theo bài thật** (đọc file bài 29/11 tối). Bậc 1 · 1 · 2 · 2 · 2 · 3 · 4. Cả chủ đề toàn giỏ (từng giỏ một): `topic_play_repeat` 6 cặp và `topic_play_variety` (1 dạng) là cảnh báo Duy đã chấp nhận cho chủ đề toàn giỏ (SK-081 Quyết định Duy 29/11 sáng, R2 phương án 1). Dạng đích khác giỏ chưa làm được: ghi ở dòng `>`.
+> Cách đọc bậc giỏ Explorer (như Explorer #1 bài 1): ở chế độ từng giỏ một, mỗi chạm là một câu có/không, nên số giỏ không tự làm tăng bậc; bậc theo số thẻ, độ gần nhau của thẻ, và câu 5. Chỗ nào bảng bậc cho số khác thì ghi ở dòng `>`.
+
+### 01-vat-song-hay-khong-song
+thinking_tool: cluster
+play: sort_into_groups/one_group
+q5: single_choice
+q6: single_choice
+tier: 1
+> 2 giỏ Vật sống · Không phải vật sống, 6 thẻ (gà mái, cây non, hoa sen; khủng long đồ chơi, ô tô, lon); câu 5 SC. Theo bảng bậc, 6 thẻ vượt "4 thẻ" của bậc 1; ghi 1 vì bài mở đầu, thẻ dễ phân biệt.
+
+### 02-vat-song-nao-cung-cu-dong
+thinking_tool: cluster
+play: sort_into_groups/one_group
+q5: true_false
+q6: single_choice
+tier: 1
+> 3 giỏ Bơi · Bay · Đi, 4 thẻ (mèo, chó; cá chép; chim sẻ); câu 5 TF. Ngoại lệ bậc 1 như Explorer #1 bài 1 (3 giỏ, từng giỏ một, cách di chuyển nhìn thấy được).
+
+### 03-dang-song-da-chet-chua-tung-song
+thinking_tool: cluster
+play: sort_into_groups/one_group
+q5: single_choice
+q6: true_false
+tier: 2
+> 3 giỏ Đang sống · Đã chết · Chưa từng sống, 5 thẻ (ốc sên, cây non; cành khô; chai nhựa, viên bi); câu 5 SC. Theo bảng bậc, 3 giỏ 5 thẻ là bậc 3; ghi 2 để đường không giảm ở bài 5 (2 giỏ 4 thẻ) và vì từng giỏ một. Đích sau mốc: `arrange_board/axis` không hợp ý bài, giữ giỏ.
+
+### 04-noi-song-cua-con-vat
+thinking_tool: cluster
+play: sort_into_groups/one_group
+q5: true_false
+q6: true_false
+tier: 2
+> 3 giỏ Rừng · Ao · Biển, 5 thẻ (voọc; ếch, cá chép; sao biển, cá heo); câu 5 TF. Như bài 3: bảng bậc cho 3, ghi 2.
+
+### 05-noi-song-cua-cay
+thinking_tool: cluster
+play: sort_into_groups/one_group
+q5: single_choice
+q6: true_false
+tier: 2
+> 2 giỏ Mọc trong nước · Mọc trên cạn, 4 thẻ gần nhau hơn (cây lúa, bèo tây; xương rồng, dương xỉ: lúa mọc dưới nước ruộng); câu 5 SC. Khớp bậc 2.
+
+### 06-nhung-noi-song-nho-xiu
+thinking_tool: cluster
+play: sort_into_groups/one_group
+q5: order_sequence
+q6: true_false
+tier: 3
+> 2 giỏ Côn trùng · Không phải côn trùng, 4 thẻ gần nhau (kiến, dế; giun đất, nhện); câu 5 `order_sequence` ba nơi sống từ nhỏ tới lớn (có sẵn). Bậc 3 nhờ câu 5 (ba thẻ, không mốc).
+
+### 07-bao-ve-nhung-noi-song-nho
+thinking_tool: cluster
+play: sort_into_groups/one_group
+q5: single_choice
+q6: single_choice
+tier: 4
+capstone: true
+> Ráp hình lớn (29/11 tối, đã đổi Chơi): 3 giỏ Ao · Biển · Trong đống lá khô, 6 thẻ lấy từ bài trước (cá chép, sao biển, cá heo của bài 4; bèo tây của bài 5; cuốn chiếu của bài 6; ốc sên của bài 3). Giỏ cuối giữ ý của chính bài 7 (đống lá khô là chỗ trốn). Giỏ cũ Giúp · Hại bỏ; ý rác, lửa còn ở câu q1, q4.
 
 ## Ghi chú
 
@@ -140,7 +202,7 @@ note: Theo sườn bài 7 (Oak: con vật nhỏ nào cũng cần cùng điều k
 
 - **Khởi động:** hai hoặc ba câu, DOK 1, chỉ `single_choice` hai lựa chọn và `true_false`. Mọi câu có hình ở câu hỏi; mọi lựa chọn có hình.
 - **Học:** một `explore_groups` ba ô (bài 3) hoặc bốn ô, `prompt` "Tap each picture" · "Chạm từng hình"; một `word_list` hai từ `core`. Không `sentence_card`.
-- **Chơi:** một `build_tray`, `success_when: fill_no_limit` (SK-072, xem đoạn cuối mục Phần Chơi), kệ bảy hoặc tám món, mỗi món một ảnh. Bài 1, 3 hai chỗ (hai nhóm bắt buộc); các bài khác ba chỗ. Nhóm `limit` luôn màu `do_son`, và `do_son` không dùng cho nhóm bắt buộc nào (rà chữ tester SK-041 13/11 N1).
+- **Chơi (SK-071 bước 2, 28–29/11, nháp AI):** một `sort_into_groups` (xếp vào giỏ, chế độ từng giỏ một), hai hoặc ba giỏ, bốn tới sáu thẻ, mỗi thẻ một ảnh và một `feedback`; không món bẫy. Bảng giỏ của bảy bài ở mục Phần Chơi. Khay `build_tray` cũ (kệ bảy, tám món, nhóm `limit` màu `do_son`) đã bỏ.
 - **Quiz:** sáu câu, DOK 1·1·1·2·2·2 (Explorer 3·3·0). Bài 1, 4, 7 hai format (`single_choice`, `true_false`); bài 2, 3, 5, 6 ba format (thêm `order_sequence` ba thẻ).
 - **Phản hồi (SK-044):** mọi lựa chọn sai có `feedback.en/.vi` (một câu, tối đa tám từ, nói về chính vật bé chọn, không nói đáp án); `true_false` có `feedback_true` (đáp án Sai) hoặc `feedback_false` (đáp án Đúng); `explanation_correct` luôn có thêm một ý. Câu `true_false` không dùng câu phủ định, không dùng "never" · "chưa từng" trong câu hỏi.
 - **Từ vựng:** bốn hoặc năm từ, hai đến ba từ `core` (vào `word_list`), còn lại `extra`.
@@ -307,7 +369,22 @@ Thứ tự đúng của các câu `order_sequence` (để tra, không liên quan
 - Theo rà chữ tester SK-041 (12/11 n15, 13/11 n9): bài 1 và bài cuối của chủ đề này có câu ôn chủ đề trước, để nhóm Explorer có mốc giãn cách dài (khoảng một tuần tới một tháng). Bài 1 ôn hai câu chủ đề trước (bé chưa học bài nào của chủ đề này); bài 2, 4, 6 mỗi bài một câu.
 - Câu ôn chủ đề trước dùng câu mới, không chép lại câu cũ; con vật nối với bài hôm nay (ếch sống hai nơi, côn trùng ở kệ Chơi bài 4, sáu chân ở kệ Chơi bài 6).
 
-### Phần Chơi bảy bài (`build_tray`)
+### Phần Chơi bảy bài (`sort_into_groups`, SK-071 bước 2)
+
+Giỏ theo thứ tự mở (chế độ từng giỏ một); thẻ trong ngoặc. Nháp AI 28–29/11, PM chốt qua đêm, Duy xem lại.
+
+| Bài | Giỏ (thẻ) | Ảnh giỏ | Đổi so với khay cũ |
+| --- | --- | --- | --- |
+| 1 | Vật sống (gà mái, cây non, hoa sen) · Vật không sống (khủng long đồ chơi, ô tô đồ chơi, bình tưới cây) | bàn tay em bé · hòn đá cuội | Giỏ theo mục tiêu sống / không sống; nhóm `limit` thành giỏ; bỏ thẻ ếch |
+| 2 | Biết bơi (cá chép) · Biết bay (chim sẻ) · Biết đi (mèo, chó) | cá heo · cò bay (ô Học) · trâu gặm cỏ | Ba nhóm `required` giữ nguyên; bỏ ba bẫy đồ vật cử động (ý đó ở ô Học "Not alive", câu q6) |
+| 3 | Đang sống (ốc sên, cây non) · Đã chết (cành khô) · Chưa từng sống (chai nhựa, bi thuỷ tinh) | bàn tay em bé · lá khô (ô Học) · hòn đá (ô Học) | Nhóm `limit` thành giỏ; thẻ lá khô, hòn đá thành ảnh giỏ |
+| 4 | Rừng (voọc) · Ao (ếch, cá chép) · Biển (sao biển, cá heo) | rừng A-ma-dôn · hoa sen trên ao · rạn san hô (ô Học) | Giỏ theo nơi sống (mục tiêu); ba bẫy thành thẻ rừng, biển; bỏ cá rô đồng, chuồn chuồn |
+| 5 | Mọc trong nước (bèo tây, cây lúa) · Mọc trên cạn (xương rồng, dương xỉ) | hoa sen (ô Học) · bụi tre | Ba nhóm ngập nước gộp một giỏ; nhóm `limit` thành giỏ; bỏ hoa sen, cây đước, cây tre làm thẻ |
+| 6 | Côn trùng (kiến, dế) · Không phải côn trùng (nhện, giun đất) | châu chấu · cuốn chiếu | Tám chân, không có chân gộp một giỏ (không có ảnh giỏ tám chân khác loài nhện); bỏ ba bẫy "quá to" |
+| 7 | Giúp con vật nhỏ (bó ống tre, đĩa nước, luống hoa) · Hại con vật nhỏ (đốt lá khô, thuốc sâu) | đống cành khô (ô Học) · rác nhựa (ô Học) | Nhóm `limit` thành giỏ (ý chính một); ba nhóm cần gộp một giỏ; thẻ đống cành, rác thành ảnh giỏ |
+
+- Nguyên tắc chung của lô: ranh giới giữa các giỏ là ý chính hay mục tiêu của bài (TEMPLATE: "giữ ý chính của bài ở ranh giới giữa các giỏ"). Ở bài 1, 3, 4, 5, 7, nhóm `limit` cũ chính là ý của bài (vật không sống, chưa từng sống, nơi sống khác, cây trên cạn, việc gây hại), nên thành giỏ thật thay vì bị bỏ; mọi thẻ đều có giỏ, nên vẫn **không có món bẫy**. Mỗi bài ghi lý do bằng dòng `>` ở mục Chơi.
+- Bảng khay cũ (lịch sử, không còn trong bài):
 
 | Bài | Lệnh | Nhóm bắt buộc (món) | Nhóm `limit` (món bẫy) |
 | --- | --- | --- | --- |
@@ -343,7 +420,7 @@ Cần ios-dev thêm khoá `collectible.set.living_things` (đề xuất "Living 
 - **Cái chết (bài 3):** chỉ lá, cành, vỏ sò (vỏ sò chỉ là chữ). Không con vật chết, không thú cưng, không xương; không nói vì sao vật chết; giọng đọc bình thường. Không gắn cờ `sensitive` (cờ đó ẩn bài); đề xuất PM ghi một dòng cho phụ huynh ở màn chủ đề nếu cần.
 - **Con vật nhỏ, lật đá (bài 6, 7):** không câu nào bảo bé tự lật đá, bắt con vật; mọi lời rủ quan sát kèm "đi cùng người lớn", "chỉ nhìn, không bắt", "đặt lại chỗ cũ". Ảnh không có rết, bọ cạp, rắn, nhện lông to. Không nói "rết, bọ cạp" trong chữ bé nghe để khỏi doạ.
 - **Cây trinh nữ (bài 2):** không rủ bé chạm; ví dụ nhắc "thân cây có gai nhỏ". Từ SK-070 lô 1 (25/11) app không đọc `examples` ở ô có `fact`, nên lời nhắc này ở `fact` ô "Sensitive plant" ("Its stem hides tiny, sharp thorns.").
-- **Lửa, thuốc sâu, rác (bài 7):** chỉ là món bẫy bằng ảnh vật, không có người làm việc đó, không cảnh cháy lớn. Nhặt rác luôn "cùng người lớn".
+- **Lửa, thuốc sâu, rác (bài 7):** chỉ là ảnh vật (thẻ và ảnh giỏ "Hại con vật nhỏ" từ SK-071 bước 2; trước là món bẫy), không có người làm việc đó, không cảnh cháy lớn. Nhặt rác luôn "cùng người lớn".
 - **Thiên tai:** không có lũ lụt, bão (trẻ miền Trung có thể vừa trải qua). Mối đe doạ chỉ là việc con người tránh được.
 
 ### Ranh giới với chủ đề khác
@@ -362,7 +439,7 @@ Cần ios-dev thêm khoá `collectible.set.living_things` (đề xuất "Living 
 - **Bài 5:** misconception mới `plants_grow_anywhere` (mục Misconceptions).
 - **Bài 6:** không dùng "minibeast"; "microhabitat" là từ vựng `core` vì là từ khoá chính của bài, có `[CẦN KIỂM]` về từ tiếng Việt.
 - **Bài 7:** "wildlife-friendly garden" thành ô Học "Wild corner" · "Góc vườn tự nhiên"; "threat" thay bằng từ dễ hơn "harm" · "làm hại".
-- **Hoạt động Oak** (cắt dán xếp nhóm, đi tìm nơi sống nhỏ, viết bưu thiếp, làm nơi sống nhỏ) thành phần Chơi `build_tray`, vì Explorer chưa có `sort_into_groups` (GĐ 2).
+- **Hoạt động Oak** (cắt dán xếp nhóm, đi tìm nơi sống nhỏ, viết bưu thiếp, làm nơi sống nhỏ) thành phần Chơi: trước là `build_tray`, từ SK-071 bước 2 (28–29/11) là `sort_into_groups` (xếp vào giỏ).
 
 ### Đề xuất cho người khác (biên tập không sửa vùng này)
 

@@ -91,7 +91,7 @@
       "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
       "note": "Chép mục gốc `q4.q4_bottle` ở discoverer/ho-hap/vi-sao-ta-phai-tho (same_as không trỏ được sang nhóm tuổi khác); cùng ảnh, cùng giấy phép."
     },
-    "tray.tray_dry_leaf": {
+    "tray.tray_dead": {
       "source": "Wikimedia Commons",
       "source_url": "https://commons.wikimedia.org/wiki/File:170927-FS-Superior-SAR-leaves_on_ground_(37325046602).jpg",
       "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/170927-FS-Superior-SAR-leaves_on_ground_%2837325046602%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -101,7 +101,7 @@
       "license_url": "https://commons.wikimedia.org/wiki/File:170927-FS-Superior-SAR-leaves_on_ground_(37325046602).jpg",
       "note": "Chép mục gốc `tray.tray_dry_leaf` ở discoverer/da-va-dat/hoa-thach-hinh-thanh-the-nao (same_as không trỏ được sang nhóm tuổi khác); cùng ảnh, cùng giấy phép."
     },
-    "tray.tray_stone": {
+    "tray.tray_never": {
       "source": "Wikimedia Commons",
       "source_url": "https://commons.wikimedia.org/wiki/File:Beach_pebble.jpg",
       "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Beach_pebble.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -271,10 +271,6 @@
       "same_as": "w1",
       "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha"
     },
-    "q5.q5_snail": {
-      "same_as": "vocab.mollusc",
-      "lesson": "goi-ten-va-nhom-dong-vat/oc-bach-tuoc-va-con-vat-bien"
-    },
     "q5.q5_stick": {
       "source": "Wikimedia Commons",
       "source_url": "https://commons.wikimedia.org/wiki/File:A_pile_of_dead_branches_if_birches,_in_the_moorlands_of_Focherloerveen;_The_Netherlands,_spring_of_2012.jpg",
@@ -290,22 +286,6 @@
         "height": 0.5333
       },
       "note": "SK-046 (designer 14/11): Cành bạch dương khô gãy nằm trên đất (cùng đợt chụp với ảnh đống cành của bài 7, khác khung). Crop cho khung c3."
-    },
-    "q5.q5_marble": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Several_marbles.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/63/Several_marbles.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Several marbles",
-      "author": "Conrad 7",
-      "license": "CC0 1.0",
-      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-      "crop": {
-        "left": 0.0,
-        "top": 0.3067,
-        "width": 1,
-        "height": 0.3865
-      },
-      "note": "SK-046 (designer 14/11): Bi thuỷ tinh có vân màu trên nền trắng. Crop cho khung c3."
     },
     "q6": {
       "source": "Wikimedia Commons",
@@ -384,6 +364,15 @@
         "height": 1.0
       },
       "note": "SK-046 (designer 14/11): Cành bàng có lá to chuyển đỏ. Crop cho khung sq."
+    },
+    "tray.tray_alive": {
+      "same_as": "learn.explore.explore_people",
+      "lesson": "goi-ten-va-nhom-dong-vat/dong-vat-co-vu"
+    },
+    "q5.q5_plants": {
+      "same_as": "learn.explore.explore_plants",
+      "lesson": "sinh-vat-song-o-dau/vat-song-hay-khong-song",
+      "note": "designer 29/11 đêm (SK-082 E2b): theo brief `explore_plants` (sinh-vat-song-o-dau/vat-song-hay-khong-song) → ảnh gốc sinh-vat-song-o-dau/vat-song-hay-khong-song learn.explore.explore_plants"
     }
   }
 }

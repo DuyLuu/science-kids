@@ -230,68 +230,50 @@ term_keys: volcano, magma, lava, erupt
 
 ## Chơi
 
-> Bé chọn hình từ kệ vào khay ba chỗ. Khay đạt khi có đủ ba dấu vết của núi lửa đã tắt (một loại đá do dung nham nguội tạo thành, đất đỏ, một miệng núi lửa cũ), loại mà Việt Nam cũng có, và không có thứ nào không do núi lửa tạo ra. Chạm hình trong khay để bỏ ra.
-> Trò chơi dùng ngay ý ba và ô "Núi lửa đã tắt" của phần Học, và là bước sửa thứ hai của `volcanoes_far_away`: bé tự tay tìm những dấu vết núi lửa mà Việt Nam cũng có, rồi câu q6 hỏi lại bằng chứng này.
-> SK-033 (10/11 tối): ảnh của hai món chụp ở Việt Nam (`tray_island_crater` ở Lý Sơn, `tray_shore_rocks` ở Gành Đá Đĩa); hai món chụp ở nước ngoài (`tray_red_soil` ở Brasil, `tray_dark_rock` ở Mỹ). Vì vậy lời nhắn khi đạt nói "Việt Nam cũng có đủ cả", không nói chính những thứ trong ảnh nằm ở Việt Nam.
-> Bẫy có chủ ý: ba món của nhóm `limit` (vỏ ốc, cây dừa, thuyền gỗ) đều là đồ ở bờ biển. Ngược lại, ghềnh đá đen ven biển lại do núi lửa tạo ra. Bé không xếp được theo kiểu "ở biển thì không phải"; bé phải hỏi "thứ này do đâu mà có".
-> Vì sao là `build_tray`: ở phần Chơi, schema v1 và app 0.1.0 chỉ có block này. Thứ tự nhắc khi thiếu nhóm theo thứ tự các `#### group`: đá, đất đỏ, miệng núi lửa.
+> Xếp vào hai giỏ cùng lúc (`sort_into_groups`, SK-079, 29/11, nháp AI; thay khay `build_tray` đã bỏ ở SK-078). **Chia giỏ lại** theo bảng rà SK-079: nhóm `required` cũ lệch 2·1·1 (đá, đất đỏ, miệng núi lửa), không chia ba giỏ đều được. Hai giỏ: "From volcanoes" · "Do núi lửa" (bốn thẻ: hòn đá sẫm màu, ghềnh đá đen, đất đỏ, miệng núi lửa trên đảo) và "Not from volcanoes" · "Không do núi lửa" (ba thẻ: vỏ ốc, cây dừa, thuyền gỗ). Bảy thẻ, lệch 4·3. Thẻ sai không vào giỏ; xếp hết bảy thẻ là xong.
+> - Trò chơi dùng ngay ý ba và ô "Núi lửa đã tắt", và là bước sửa thứ hai của `volcanoes_far_away`: bé tự xếp những dấu vết núi lửa mà Việt Nam cũng có, rồi câu q6 hỏi lại bằng chứng này (gợi ý q6 trỏ "miệng núi lửa và đất đỏ em vừa tìm thấy", vẫn đúng). **Nhóm `limit` cũ thành giỏ thật** (PM chốt qua đêm, Duy xem lại): câu hỏi "thứ này do đâu mà có" cần cả hai phía. Không còn món bẫy.
+> - Ba thẻ "Không do núi lửa" đều là đồ ở bờ biển, cùng bối cảnh với ghềnh đá đen ven biển (do núi lửa). Bé không xếp được theo kiểu "ở biển thì không phải"; bé phải hỏi "thứ này do đâu mà có" (lời `start`).
+> - SK-033 (10/11 tối): ảnh của hai thẻ chụp ở Việt Nam (`tray_island_crater` ở Lý Sơn, `tray_shore_rocks` ở Gành Đá Đĩa); hai thẻ chụp ở nước ngoài (`tray_red_soil` ở Brasil, `tray_dark_rock` ở Mỹ). Vì vậy lời `done` nói "Việt Nam cũng có núi lửa đã tắt", không nói chính những thứ trong ảnh nằm ở Việt Nam.
+> - Nhãn thẻ giữ nguyên. **Ngoại lệ có chủ ý:** nhãn VI "Miệng núi lửa trên đảo" có chữ "núi lửa" (tên giỏ "Do núi lửa"), vì "miệng núi lửa" là tên VI duy nhất của crater (từ `crater`, gợi ý câu q6 dùng đúng chữ này). Nhãn EN "Island crater" không lộ giỏ. PM xem, nếu cần đổi thì đổi cả gợi ý q6 (ngoài phạm vi SK-079).
+> - Ảnh giỏ: "Do núi lửa" lấy sơ đồ ô Học `explore_magma` (mặt cắt núi lửa, hình tự vẽ; không giống thẻ nào). `explore_erupt` đã ba chỗ; `explore_new_rock`, `explore_vietnam` giống thẻ ghềnh đá, miệng núi lửa. "Không do núi lửa": ô Học không có ảnh như vậy; lấy ảnh làng quê nhìn từ trên cao của câu w1 (ảnh `w2` bài ba: nhà, ruộng, cây do người và cây cối làm nên; không giống thẻ bờ biển; không là lựa chọn Quiz). Không trùng ảnh thẻ.
 
 ### tray
 id: a4a1575a-f7e8-441a-b80b-5b24b5d6215e
-type: build_tray
+type: sort_into_groups
 version: 1
-prompt.en: Find what old volcanoes made
-prompt.vi: Tìm những thứ núi lửa đã tắt tạo ra
-capacity: 3
-success_when: all_required_and_no_limit
-messages.start.en: Find rock, red soil and a crater. Lava cools into new rock and land.
-messages.start.vi: Em tìm đá, đất đỏ và miệng núi lửa nhé. Dung nham nguội đi thành đá mới, đất mới.
-> SK-044 (14/11, A2): đảo thứ tự, câu in trong bong bóng là việc cần làm; câu ôn ý ba thành câu chỉ đọc.
-messages.full.en: No more room! Tap one to take it off.
-messages.full.vi: Hết chỗ rồi! Em chạm vào để bỏ ra nhé.
-> Lời nhắn không gọi tên vật chứa ("tray", "mâm", "khay"), để vẫn đúng khi app đổi chữ giao diện màn Chơi. Rà chữ 9/11: "tap one", "chạm vào để bỏ ra" như nhãn của app (ios-dev 9/11).
-messages.balanced.en: Great! Old volcanoes made all of these. Vietnam has them too.
-messages.balanced.vi: Tuyệt! Núi lửa đã tắt tạo ra tất cả những thứ này. Ở Việt Nam cũng có đủ cả.
-> SK-033 (10/11 tối): sửa lời nhắn (trước: "Great! Old volcanoes in Vietnam made all of these." · "Tuyệt! Núi lửa đã tắt ở Việt Nam tạo ra tất cả những thứ này."). Mọi tổ hợp đạt đều có món `tray_red_soil`, mà ảnh món này chụp ở Brasil; ảnh `tray_dark_rock` cũng chụp ở Mỹ. Câu cũ nói chính những thứ trong khay do núi lửa ở Việt Nam tạo ra, nên sai với ảnh. Câu mới tách hai ý: núi lửa đã tắt tạo ra những thứ này (đúng với cả bốn ảnh đá, đất, miệng núi lửa); Việt Nam cũng có đủ ba loại (đá ba-dan, đất đỏ ba-dan, miệng núi lửa Thới Lới), nên vẫn sửa `volcanoes_far_away`. Câu EN dài nhất năm từ. Cần sinh lại hai clip (EN, VI).
-messages.has_limited.en: A volcano did not make that.
-messages.has_limited.vi: Núi lửa không tạo ra thứ này.
-> SK-072 (25/11): bỏ vế "Tap it to take it off." · "Em chạm vào để bỏ ra nhé." Món sai giờ không vào khay, nên không có gì để bỏ ra. Sinh lại hai clip.
-messages.missing.tray_rocks.en: You still need lava rock.
-messages.missing.tray_rocks.vi: Em còn thiếu đá từ dung nham.
-messages.missing.tray_soils.en: You still need red soil.
-messages.missing.tray_soils.vi: Em còn thiếu đất đỏ.
-messages.missing.tray_craters.en: You still need a crater.
-messages.missing.tray_craters.vi: Em còn thiếu miệng núi lửa.
-> Lời nhắn thiếu nhóm không dùng "Add/Thêm", vì khay ba chỗ có thể đã đầy khi còn thiếu nhóm (như bài một).
+prompt.en: Did a volcano make it? Sort them.
+prompt.vi: Núi lửa có tạo ra thứ này không? Em xếp vào đúng giỏ nhé.
+messages.start.en: Ask yourself: what made this?
+messages.start.vi: Em tự hỏi: thứ này do đâu mà có?
+messages.done.en: Great! Old volcanoes made new rock and land. Vietnam has them too.
+messages.done.vi: Tuyệt! Núi lửa đã tắt tạo ra đá mới, đất mới. Việt Nam cũng có núi lửa đã tắt.
+> `prompt` bảy từ, `start` năm từ (hỏi đúng tiêu chí, không chỉ thẻ nào vào giỏ nào), `done` hai câu tám và bốn từ. `done` là chữ mới: `balanced` cũ ("Old volcanoes made all of these.") sai khi màn có cả ba thẻ không do núi lửa. Câu mới nhắc ý chính ba và giữ ý sửa `volcanoes_far_away` ("them" là núi lửa đã tắt; bản VI nói rõ). **Chạy lại `tts`** cho `prompt`, `start`, `done`.
+> Bỏ `capacity`, `success_when`, `messages.full`, `messages.has_limited`, `messages.missing.*`. Ba nhóm cũ `tray_rocks`, `tray_soils`, `tray_craters` gộp thành `tray_volcano`; nhóm `tray_not_volcano` bỏ `role: limit`, thành giỏ.
 
-#### group tray_rocks
-label.en: Lava rock
-label.vi: Đá từ dung nham
+#### group tray_volcano
+label.en: From volcanoes
+label.vi: Do núi lửa
 color: nau_dat
-role: required
-
-#### group tray_soils
-label.en: Red soil
-label.vi: Đất đỏ
-color: do_son
-role: required
-
-#### group tray_craters
-label.en: Craters
-label.vi: Miệng núi lửa
-color: gi_dong
-role: required
+image.brief: Dùng lại hình `explore_magma`. Từ khoá tìm ảnh (EN): volcano cross section magma chamber
+image.alt.en: Magma under a volcano and lava outside
+image.alt.vi: Mác-ma dưới núi lửa và dung nham bên ngoài
+> `alt` chép đúng gốc. Màu nâu đất như nhóm đá cũ.
 
 #### group tray_not_volcano
 label.en: Not from volcanoes
 label.vi: Không do núi lửa
 color: cham
-role: limit
+image.brief: Dùng lại hình `w2` ở bài `be-mat-trai-dat/ben-trong-trai-dat`. Từ khoá tìm ảnh (EN): village Vietnam aerial rice fields
+image.alt.en: A village seen from above
+image.alt.vi: Làng quê nhìn từ trên cao
+> `alt` chép đúng gốc (câu w1).
 
 #### item tray_dark_rock
 label.en: Dark rock
 label.vi: Hòn đá sẫm màu
-group: tray_rocks
+group: tray_volcano
+feedback.en: What made the tiny holes in this rock?
+feedback.vi: Những lỗ nhỏ trên hòn đá này ở đâu ra?
 image.brief: [ảnh] Một hòn đá ba-dan màu đen xám, mặt có nhiều lỗ nhỏ li ti (lỗ bọt khí), chụp gần trên nền trơn hoặc nền cỏ, cả hòn đá gọn trong khung; cắt bỏ thước đo, nhãn mẫu vật và chữ; không có tay người. Từ khoá tìm ảnh (EN): basalt vesicular rock sample
 image.alt.en: A dark rock with tiny holes
 image.alt.vi: Hòn đá sẫm màu có lỗ nhỏ
@@ -301,6 +283,8 @@ image.alt.vi: Hòn đá sẫm màu có lỗ nhỏ
 label.en: Seashell
 label.vi: Vỏ ốc biển
 group: tray_not_volcano
+feedback.en: Which animal made this shell?
+feedback.vi: Con vật nào làm ra vỏ ốc này?
 image.brief: [ảnh] Một vỏ ốc biển màu kem có vân nâu nằm trên cát trắng, chụp gần; không có tay người, không có chữ. Từ khoá tìm ảnh (EN): seashell white sand
 image.alt.en: A seashell on the sand
 image.alt.vi: Vỏ ốc biển trên cát
@@ -308,7 +292,9 @@ image.alt.vi: Vỏ ốc biển trên cát
 #### item tray_island_crater
 label.en: Island crater
 label.vi: Miệng núi lửa trên đảo
-group: tray_craters
+group: tray_volcano
+feedback.en: Why is there a round hollow on this island?
+feedback.vi: Vì sao trên đảo có một hố tròn lõm xuống?
 image.brief: [ảnh] Một miệng núi lửa cũ trên đảo Lý Sơn chụp từ trên cao (flycam): miệng tròn, lõm, phủ cây xanh, thấy biển ở mép ảnh; chỉ thấy đảo và biển, không thấy đất liền, không phải bản đồ; người (nếu có) rất nhỏ, không có chữ. Ảnh thẻ ly_son thấy rõ miệng núi lửa thì dùng chung. Không có ảnh từ trên cao thì lấy ảnh miệng núi lửa Thới Lới chụp từ trên vành miệng; từ khoá thay thế: Thoi Loi crater Ly Son. Từ khoá tìm ảnh (EN): Ly Son Island crater aerial
 image.alt.en: An old crater on an island
 image.alt.vi: Miệng núi lửa cũ trên đảo
@@ -319,6 +305,8 @@ image.alt.vi: Miệng núi lửa cũ trên đảo
 label.en: Coconut tree
 label.vi: Cây dừa
 group: tray_not_volcano
+feedback.en: Did this tree grow, or did lava make it?
+feedback.vi: Cây này tự mọc lên, hay dung nham làm ra?
 image.brief: [ảnh] Một cây dừa cao trên bãi biển, có mấy quả dừa xanh trên ngọn, trời xanh, chụp ngang cả cây; ưu tiên bãi biển Việt Nam; không có người, không có chữ. Từ khoá tìm ảnh (EN): coconut tree beach
 image.alt.en: A coconut tree on the beach
 image.alt.vi: Cây dừa trên bãi biển
@@ -326,7 +314,9 @@ image.alt.vi: Cây dừa trên bãi biển
 #### item tray_red_soil
 label.en: Red soil
 label.vi: Đất đỏ
-group: tray_soils
+group: tray_volcano
+feedback.en: Which kind of rock broke down into this soil?
+feedback.vi: Đất đỏ này từ loại đá nào mà thành?
 image.brief: [ảnh] Một mảnh ruộng đất đỏ ba-dan vừa được cày xới ở bang São Paulo (Brasil), chưa trồng cây, cắt sát mặt ruộng thấy rõ màu đỏ và hạt đất; còn vài chồi cỏ nhỏ, không có cây trồng, để không lẫn với cây dừa; đã cắt bỏ trời, hàng rào, cột điện; không có người, không có chữ. Không có ảnh đất đỏ ba-dan ở Tây Nguyên hợp giấy phép; tìm được thì thay ảnh này. Từ khoá tìm ảnh (EN): red soil field Vietnam basalt
 image.alt.en: Red soil in a field
 image.alt.vi: Đất đỏ trên ruộng
@@ -336,7 +326,9 @@ image.alt.vi: Đất đỏ trên ruộng
 label.en: Dark rocks by the sea
 label.vi: Ghềnh đá đen ven biển
 > Rà chữ 9/11 (tester, lỗi nhỏ 9): nhãn EN cũ "Rocks by the sea" chung chung, chưa khớp nhãn VI "Ghềnh đá đen". Chữ "dark" nối với món ví dụ "dark rock · đá sẫm màu" ở ô Đá mới.
-group: tray_rocks
+group: tray_volcano
+feedback.en: What hot, runny thing cooled into these rocks?
+feedback.vi: Thứ gì nóng chảy đã nguội đi thành ghềnh đá này?
 image.brief: [ảnh] Ghềnh đá đen xám gồ ghề ven biển, sóng trắng vỗ vào, chụp gần vừa; ưu tiên bờ đá núi lửa ở đảo Lý Sơn; không có ảnh hợp giấy phép thì lấy Gành Đá Đĩa (Phú Yên), bờ đá ba-dan hình cột ven biển; không có người, không có chữ. Từ khoá thay thế: Ganh Da Dia basalt columns. Từ khoá tìm ảnh (EN): black rocks coast Ly Son Island
 image.alt.en: Dark rocks by the sea
 image.alt.vi: Ghềnh đá đen ven biển
@@ -346,9 +338,12 @@ image.alt.vi: Ghềnh đá đen ven biển
 label.en: Wooden boat
 label.vi: Thuyền gỗ
 group: tray_not_volcano
+feedback.en: Who built this boat?
+feedback.vi: Ai đóng chiếc thuyền này?
 image.brief: [ảnh] Chiếc thuyền gỗ đánh cá của Việt Nam sơn xanh đỏ, mũi thuyền vẽ đôi mắt, đậu trên bãi cát, chụp ngang; không có người; cắt bỏ hoặc chọn góc không thấy số đăng ký và chữ trên mạn thuyền. Từ khoá tìm ảnh (EN): fishing boat Vietnam painted eyes
 image.alt.en: A wooden fishing boat
 image.alt.vi: Thuyền gỗ đánh cá
+> `feedback` bảy thẻ bốn tới chín từ EN, không có chữ của nhãn giỏ ("volcano", "from", "not"; VI "núi lửa", "do", "không"), chỉ trỏ cách nghĩ: thứ này do đâu mà có (lỗ bọt khí, hố lõm, đá vỡ ra, thứ nóng chảy nguội đi; con vật, cây mọc, người đóng).
 
 ## Quiz
 
@@ -761,7 +756,18 @@ image.alt.vi: Đảo Lý Sơn bên biển xanh
   - Hòn đá sẫm màu và ghềnh đá ven biển phải thấy rõ mặt đá đen; hòn đá có lỗ nhỏ.
   - Đất đỏ: trong khung không có cây trồng, để không lẫn với cây dừa (nhóm "Không do núi lửa").
   - Miệng núi lửa trên đảo phải thấy rõ chỗ lõm hình cái bát; không khói.
-  - Vỏ ốc, cây dừa, thuyền gỗ là đồ ở bờ biển, cùng bối cảnh với ghềnh đá ven biển. Đây là bẫy có chủ ý; chọn ảnh ba món này cùng kiểu với ghềnh đá.
+  - Vỏ ốc, cây dừa, thuyền gỗ là đồ ở bờ biển, cùng bối cảnh với ghềnh đá ven biển. Đây là chủ ý (SK-079: nay là ba thẻ giỏ "Không do núi lửa", không còn là bẫy); chọn ảnh ba món này cùng kiểu với ghềnh đá.
+- **Màn giỏ (SK-079):** hai giỏ, bảy thẻ (kệ ba hàng, spec designer: bảy tới tám thẻ). Ảnh giỏ: "Do núi lửa" sơ đồ mặt cắt núi lửa `explore_magma` (hình tự vẽ); "Không do núi lửa" ảnh làng quê nhìn từ trên cao (`w2` bài ba, cùng ảnh câu w1). Không trùng ảnh thẻ, không ảnh mới. Không bỏ thẻ nào.
+- **Số chỗ dùng mỗi ảnh trong bài** (luật 7 tối đa ba chỗ; SK-079, dự kiến theo brief, chốt sau khi chạy `images check`; ba bản sơ đồ núi lửa là ba file riêng):
+
+  | Ảnh (gốc) | Chỗ dùng trong bài | Số chỗ |
+  | --- | --- | --- |
+  | `explore_magma` sơ đồ mặt cắt núi lửa | ô Học, từ `magma`, giỏ | 3 |
+  | `explore_erupt` núi lửa đang phun | ô Học, câu q6, từ `erupt` | 3 |
+  | `q4_slope` dòng dung nham | q4_slope, q1_melted_rock, q2_lava, từ `lava` | 4 (quá ba từ trước, không do giỏ; chuyển SK-077) |
+  | `tray_island_crater` miệng núi lửa | thẻ, từ `crater`, từ `extinct` | 3 |
+  | `ben-trong-trai-dat/w2` làng quê | câu w1, giỏ | 2 |
+  | `tray_dark_rock`, `tray_red_soil`, `tray_shore_rocks`, `tray_shell`, `tray_coconut`, `tray_boat` | thẻ | 1 mỗi ảnh |
 - **Không lộ đáp án:** ảnh câu hỏi q1, q3, q4 là núi lửa đang yên lặng (không có dung nham); hình câu q2 là sơ đồ tự vẽ không có chữ; ảnh câu q6 là núi lửa ở nơi xa; ảnh câu w3 là bãi cát nhìn từ trong đảo, không thấy nước bao quanh.
 - **Số hình (SK-033):** bốn mươi bảy ô hình trong bài (bỏ món `tray_hill_crater`, 10/11), từ hai mươi ba ảnh hoặc sơ đồ gốc riêng của bài, cộng năm hình dùng lại của bài ba (ảnh làng ở w1, ba bản sơ đồ mặt cắt Trái Đất ở w1, hình ghép `explore_mantle` ở w2).
   - Học: núi lửa đang phun; sơ đồ mặt cắt núi lửa (hình tự vẽ, ba bản); bãi đá dung nham nguội ra biển; đồi núi lửa đã tắt trên đảo Lý Sơn.
@@ -769,12 +775,12 @@ image.alt.vi: Đảo Lý Sơn bên biển xanh
   - Khởi động và Quiz: bãi cát trên đảo (w3); núi lửa yên lặng (q1, q3, q4); nước đá; mưa; cột tro; dòng dung nham trên sườn; dung nham chảy xuống biển; đống lửa; Mặt Trời; vòi dung nham; mặt nước biển.
   - Thẻ: đảo Lý Sơn từ trên cao.
 - **Dùng lại:**
-  - trong bài: `q4_slope` dùng ở q1, q2 và từ `lava`; `q4_ash` ở q2 và từ `ash`; `q4_underground` ở q2; `q4_sea` ở q5; `q1_ice` ở q5; `explore_new_rock` ở q5; `explore_erupt` ở q6 và từ `erupt`; ảnh núi lửa yên lặng của q1 ở q3, q4; `tray_island_crater` ở từ `crater` và `extinct`; bảy từ vựng dùng hình ô Học, kệ Chơi và câu q4;
-  - từ bài ba: câu w1 dùng ảnh làng của câu w2 và ba bản sơ đồ `q1_crust`, `q1_mantle`, `q1_core`; câu w2 dùng hình ô `explore_mantle`;
+  - trong bài: `explore_magma` ở từ `magma` và giỏ "Do núi lửa" (SK-079); `q4_slope` dùng ở q1, q2 và từ `lava`; `q4_ash` ở q2 và từ `ash`; `q4_underground` ở q2; `q4_sea` ở q5; `q1_ice` ở q5; `explore_new_rock` ở q5; `explore_erupt` ở q6 và từ `erupt`; ảnh núi lửa yên lặng của q1 ở q3, q4; `tray_island_crater` ở từ `crater` và `extinct`; bảy từ vựng dùng hình ô Học, kệ Chơi và câu q4;
+  - từ bài ba: câu w1 (và giỏ "Không do núi lửa", SK-079) dùng ảnh làng của câu w2; câu w1 dùng ba bản sơ đồ `q1_crust`, `q1_mantle`, `q1_core`; câu w2 dùng hình ô `explore_mantle`;
   - bài năm dùng lại: núi lửa yên lặng (q1, ở câu w1), `q4_slope` (w1_lava), `q4_underground` (w1_magma). Từ 10/11 tối bài năm không dùng lại `explore_erupt` và `q1_rain` nữa (lựa chọn q1_lava, thẻ q4_erupts, q4_lava, q1_rain của bài năm là hình tự vẽ).
 - **Màu:**
   - Ở Học: phun trào `do_son`, mác-ma và dung nham `vang_hoe`, đá mới `nau_dat`, Việt Nam `gi_dong`.
-  - Ở Chơi: đá `nau_dat`, đất đỏ `do_son`, miệng núi lửa `gi_dong`, nhóm "Không do núi lửa" `cham`.
+  - Ở Chơi (giỏ, SK-079): Do núi lửa `nau_dat`, Không do núi lửa `cham`.
 - **Địa danh để tìm ảnh** (ảnh không có chữ tên địa danh):
   - núi lửa Chư Đăng Ya mùa hoa dã quỳ;
   - miệng núi lửa Thới Lới, Cổng Tò Vò và bờ đá ở đảo Lý Sơn;
@@ -805,7 +811,7 @@ image.alt.vi: Đảo Lý Sơn bên biển xanh
 
 - **Block và format:**
   - Học: `explore_groups` (`explore`, bốn nhóm), `word_list` (`new_words`, bốn từ core).
-  - Chơi: `build_tray` (`tray`): ba chỗ, ba nhóm `required`, một nhóm `limit`, bảy món (bỏ `tray_hill_crater` 10/11; nhóm `tray_craters` còn một món `tray_island_crater`).
+  - Chơi: `sort_into_groups` (`tray`, SK-079): **hai** giỏ cùng lúc (`tray_volcano` bốn thẻ, `tray_not_volcano` ba thẻ), **bảy thẻ**, không món bẫy; giỏ và thẻ có nhãn chữ EN/VI; mọi thẻ có `feedback`. Khoá giỏ `tray_volcano` mới (ba nhóm cũ gộp lại).
   - Khởi động: `single_choice` (w1), `true_false` (w2 đáp án Sai, có hình; w3 đáp án Đúng).
   - Quiz: `single_choice` ×3 (q1, q3, q5), `fill_blank_bank` hai ô trống (q2), `multi_choice` (q4), `true_false` (q6, `speaker: na`). Bốn format, đều hiện được ở app 0.1.0.
   - DOK q1 đến q6: 1, 1, 2, 2, 2, 3 (Discoverer 2·3·1). Câu có `misconception`: q6, key `volcanoes_far_away`.
@@ -813,15 +819,9 @@ image.alt.vi: Đảo Lý Sơn bên biển xanh
   - `topic: be-mat-trai-dat` → `topic_id`.
   - w1, w2: `recall_from.lesson: be-mat-trai-dat/ben-trong-trai-dat` → `lesson_id` của bài ba (đã có id, slug khớp).
   - w3: `recall_from.lesson: be-mat-trai-dat/dat-va-nuoc-tren-trai-dat` → `lesson_id` của bài một (đã có id).
-  - `misconception: volcanoes_far_away` → `misconception_id`. `group:` trỏ nhóm của `tray`; `term_keys` trỏ Từ vựng; `answers: q2_magma, q2_lava` trỏ `#### bank`. Mọi key duy nhất trong bài.
+  - `misconception: volcanoes_far_away` → `misconception_id`. `group:` trỏ giỏ của `tray`; `term_keys` trỏ Từ vựng; `answers: q2_magma, q2_lava` trỏ `#### bank`. Mọi key duy nhất trong bài.
 - **Vị trí đáp án đúng:** hết hiệu lực 15/11 (SK-047, app xáo lựa chọn, kho thẻ từ và kệ Chơi).
-- **Màn Chơi, ví dụ để kiểm** (thứ tự ưu tiên lời nhắn theo SK-012: balanced, full, has_limited, start, missing):
-  - chạm đá sẫm màu, đất đỏ, miệng núi lửa trên đảo → đạt (`balanced`);
-  - chạm vỏ ốc → `has_limited`;
-  - chạm đá sẫm màu, ghềnh đá, đất đỏ (đủ ba chỗ, thiếu miệng núi lửa) → `missing.tray_craters`;
-  - rồi chạm miệng núi lửa trên đảo → `full`;
-  - bỏ ghềnh đá ra (→ `missing.tray_craters`), đặt miệng núi lửa trên đảo vào → đạt.
-  - Chỉ còn một món miệng núi lửa, nên mọi tổ hợp đạt đều có `tray_island_crater` và `tray_red_soil`, cộng một trong hai món đá.
+- **Màn Chơi, ví dụ để kiểm (`sort_into_groups`, SK-079):** mở màn → tự đọc `start`; Ghềnh đá đen ven biển vào giỏ "Không do núi lửa" → thẻ trượt về kệ, hiện `feedback` "What hot, runny thing cooled into these rocks?"; sai lần hai → giỏ "Do núi lửa" sáng; Cây dừa vào "Không do núi lửa" → thẻ vào giỏ, đọc tên giỏ; xếp hết bảy thẻ → `done`, mũi tên sang Quiz. Kệ bảy thẻ: ba hàng.
 - **Chữ giao diện màn Chơi:** ios-dev đã đổi sang chữ chung và kệ trung tính, xáo thứ tự mỗi lượt học (9/11, SK-031 Quyết định đã ghi). Lời nhắn trong bài vẫn tránh gọi tên vật chứa.
 - **Bộ thẻ `set: earth`:** app đã có khoá `collectible.set.earth` "Earth cards · Thẻ Trái Đất" (ios-dev 9/11). Không cần tạm xoá khối `### ly_son`.
 - **Đề xuất khi app hiện được `order_sequence`** (GĐ 1 S4): câu q3 nên đổi thành câu sắp thứ tự ba thẻ: "Magma pushes up" · "Lava comes out" · "Lava cools into rock". Câu này khớp mục tiêu "kể được núi lửa phun trào ra sao" hơn câu chọn một. Khi đổi thì tăng `version`.
@@ -832,7 +832,7 @@ image.alt.vi: Đảo Lý Sơn bên biển xanh
     - Cách thứ hai là gộp ô "Núi lửa đã tắt" vào ô "Đá mới". Cách này yếu hơn cho việc sửa `volcanoes_far_away`.
   - Khởi động: mọi màn từ hai mươi đến hai mươi lăm từ.
   - Quiz: mọi màn từ hai mươi bốn đến ba mươi mốt từ. q4 nhiều nhất, khoảng ba mươi mốt từ: câu hỏi 4, hướng dẫn 5, bốn nhãn 13, gợi ý 9.
-  - Chơi khoảng năm mươi ba từ: bảy tên 16, bốn chip 8, dòng điều kiện khoảng 10, lời nhắn dài nhất 14 (`start`), lệnh 5. Vượt như màn Chơi của bài một; vẫn chờ PM chốt cách đếm màn Chơi.
+  - Chơi (giỏ, SK-079) khoảng ba mươi lăm từ: bảy tên thẻ 14, hai tên giỏ 5, lời dài nhất 12 (`done`, hai câu), lệnh 7.
 - **Từ EN có thể ngoài Starters/Movers** (theo trí nhớ của biên tập, cần đối chiếu danh sách Cambridge):
   - từ của bài ba: crust, mantle, layer;
   - từ của bài này: melted, underground, flows, pushes, cools, erupting, soil, seashell, coconut, wooden, tiny, bits, crater, ash, extinct, Central Highlands, Ly Son Island;

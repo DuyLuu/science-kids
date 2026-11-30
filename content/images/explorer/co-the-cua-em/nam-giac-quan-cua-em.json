@@ -176,7 +176,7 @@
       },
       "note": "Chép mục gốc discoverer/ho-hap/giu-phoi-khoe q2 (same_as không trỏ sang nhóm tuổi khác hoặc khung khác) · chụp từ dưới lên ngọn cây"
     },
-    "tray.tray_lemongrass": {
+    "tray.tray_smell": {
       "source": "Wikimedia Commons",
       "source_url": "https://commons.wikimedia.org/wiki/File:Tanglad_(lemongrass,_Cymbopogon_citratus)_-_Philippines.jpg",
       "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Tanglad_%28lemongrass%2C_Cymbopogon_citratus%29_-_Philippines.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -226,10 +226,6 @@
       "same_as": "w1",
       "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha"
     },
-    "q3.q3_eye": {
-      "same_as": "q3.q3_eye",
-      "lesson": "co-the-cua-em/bo-phan-ben-ngoai-co-the"
-    },
     "q3.q3_tongue": {
       "own": {
         "file": "content/images/own/co-the-cua-em/tongue.5x2.jpg",
@@ -237,10 +233,6 @@
       },
       "title": "A tongue",
       "note": "Designer (agent) 17/11: bản khung 5:2 của nao-bo-va-giac-quan/giac-quan-gui-tin-ve-nao.q1.q1_tongue.jpg (cắt dải giữa, không mất bộ phận); cùng hình, cùng nét."
-    },
-    "q3.q3_ear": {
-      "same_as": "q1.q1_ear",
-      "lesson": "co-the-cua-em/bo-phan-ben-ngoai-co-the"
     },
     "q4": {
       "same_as": "w1",
@@ -365,6 +357,51 @@
     },
     "reward.eyes_card": {
       "same_as": "learn.explore.explore_see"
+    },
+    "tray.tray_hear": {
+      "own": {
+        "file": "content/images/own/nao-bo-va-giac-quan/giac-quan-gui-tin-ve-nao.learn.explore.explore_send.jpg",
+        "method": "drawn"
+      },
+      "title": "A school drum",
+      "note": "SK-071/SK-079 (designer 29/11): chép mục `learn.explore.explore_send` ở discoverer/nao-bo-va-giac-quan/giac-quan-gui-tin-ve-nao (same_as không trỏ được sang nhóm tuổi khác); cùng ảnh, cùng crop."
+    },
+    "tray.tray_taste": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:The_Big_Bowl_-_The_Big_Bowl_2024-12-18.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/The_Big_Bowl_-_The_Big_Bowl_2024-12-18.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "The Big Bowl - The Big Bowl 2024-12-18",
+      "author": "Andy Li",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0.02,
+        "top": 0.22,
+        "width": 0.66,
+        "height": 0.72
+      },
+      "note": "SK-071/SK-079 (designer 29/11): chép mục `learn.explore.explore_taste` ở discoverer/nao-bo-va-giac-quan/giac-quan-gui-tin-ve-nao (same_as không trỏ được sang nhóm tuổi khác); cùng ảnh, cùng crop."
+    },
+    "q3.q3_think": {
+      "own": {
+        "file": "content/images/own/nao-bo-va-giac-quan/nao-dieu-khien-co-the.q2.q2_brain.jpg",
+        "method": "drawn"
+      },
+      "title": "A brain",
+      "note": "designer 29/11 đêm (SK-082 E2b): chép mục `q2.q2_brain` ở discoverer/nao-bo-va-giac-quan/nao-dieu-khien-co-the (same_as không qua nhóm tuổi; brief `q2_brain`)."
+    },
+    "q3.q3_bend": {
+      "same_as": "tray.tray_knee",
+      "lesson": "co-the-cua-em/bo-phan-ben-ngoai-co-the",
+      "note": "designer 29/11 đêm (SK-082 E2b): theo brief `tray_knee` (co-the-cua-em/bo-phan-ben-ngoai-co-the) → ảnh gốc co-the-cua-em/bo-phan-ben-ngoai-co-the tray.tray_knee"
+    },
+    "q3.q3_hear": {
+      "own": {
+        "file": "content/images/own/nao-bo-va-giac-quan/nao-dieu-khien-co-the.w1.w1_ear.jpg",
+        "method": "drawn"
+      },
+      "title": "An ear",
+      "note": "designer 29/11 đêm (SK-082 E2b): chép mục `w1.w1_ear` ở discoverer/nao-bo-va-giac-quan/nao-dieu-khien-co-the (same_as không qua nhóm tuổi; brief `w1_ear`)."
     }
   }
 }

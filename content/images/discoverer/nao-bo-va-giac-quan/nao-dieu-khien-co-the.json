@@ -304,6 +304,16 @@
     },
     "reward.brain_card": {
       "same_as": "q2.q2_brain"
+    },
+    "tray.tray_think": {
+      "same_as": "learn.explore.explore_head"
+    },
+    "tray.tray_move": {
+      "same_as": "learn.explore.explore_move"
+    },
+    "tray.tray_auto": {
+      "same_as": "q1",
+      "lesson": "ho-hap/vi-sao-ta-phai-tho"
     }
   }
 }

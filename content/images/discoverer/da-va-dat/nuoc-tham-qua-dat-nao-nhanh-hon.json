@@ -269,6 +269,17 @@
       "license": "CC0 1.0",
       "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
       "note": "Ruộng bậc thang ở Sơn La (CC0); không có ảnh ruộng mới cấy phản chiếu trời hợp lệ ở đồng bằng."
+    },
+    "tray.tray_same_group": {
+      "same_as": "q3.q3_soil"
+    },
+    "tray.tray_change_group": {
+      "same_as": "learn.explore.explore_sandy",
+      "lesson": "da-va-dat/cac-loai-dat-o-viet-nam",
+      "note": "SK-079 (content-editor 29/11 chiều): TẠM. Brief hình vẽ mới trong .md (ba thìa đất trên chiếc chai rỗng); designer vẽ rồi thay mục này bằng mục own. Ảnh hiện tại gần như cùng hình thẻ tray_sand_clay."
+    },
+    "tray.tray_measure_group": {
+      "same_as": "vocab.data"
     }
   }
 }

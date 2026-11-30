@@ -243,7 +243,7 @@
       "note": "SK-063 (designer 22/11): tháp ăng-ten thép trên đỉnh đồi phủ rừng, trời xanh; cắt lấy ngọn tháp cao nhất bên phải (bỏ ba tháp bên trái); không biển, không chữ."
     },
     "q3.q3_peak": {
-      "same_as": "tray.tray_mountain",
+      "same_as": "q1.q1_mountain",
       "lesson": "be-mat-trai-dat/dat-va-nuoc-tren-trai-dat"
     },
     "q3.q3_bush": {
@@ -350,6 +350,13 @@
         "height": 1.0
       },
       "note": "SK-063 (designer 22/11): sét Catatumbo loé trên hồ Maracaibo ban đêm, chụp từ làng nổi Congo Mirador; cắt vuông bên trái, bỏ nhà sàn và thuyền bên phải, còn một cọc gỗ giữa nước; không người, không chữ."
+    },
+    "tray.tray_flash": {
+      "same_as": "learn.explore.explore_tall"
+    },
+    "tray.tray_falling": {
+      "same_as": "tray.tray_rain_roof",
+      "lesson": "nao-bo-va-giac-quan/giac-quan-gui-tin-ve-nao"
     }
   }
 }

@@ -8,6 +8,7 @@ est_minutes: 6
 sensitive: false
 archived: false
 ai_draft: true
+thinking_tool: cluster
 ---
 
 ## Tiêu đề
@@ -211,101 +212,96 @@ term_keys: egg, hatch
 
 ## Chơi
 
-> Bé chọn ba con non nở ra từ trứng; kệ có chim non (gà con, vịt con), rùa con, cá con. Đạt khi khay có đủ ba con non nở từ trứng (SK-072, `fill_no_limit`: không cần mỗi nhóm một con; gà con, vịt con, rùa biển con vẫn đạt). Con non do mẹ đẻ ra không vào khay: nó trượt về kệ và app đọc `has_limited`. Bỏ "đủ nhóm" không làm mất ý chính: kệ chỉ có bốn món đúng, nên bộ ba nào cũng có ít nhất hai loài khác nhau (ý chính một), và bé vẫn phải tách nở từ trứng với mẹ đẻ ra.
-> Món bẫy: mèo con và lợn con (do mẹ đẻ ra, bú sữa; ý bài 2). Kệ sáu món, toàn ảnh chụp.
+> Xếp vào giỏ (`sort_into_groups`, SK-071 bước 2, 29/11, nháp AI; chế độ từng giỏ một): hai giỏ theo cách con non bắt đầu cuộc đời, "Hatches" · "Nở từ trứng" (gà con, rùa biển con, cá con) và "Drinks milk" · "Bú sữa" (mèo con, chó con mới sinh). *(29/11 chiều: tên giỏ rút gọn từ "Hatches from an egg"; thẻ chó con thay lợn con đang bú, cùng cảnh với ảnh giỏ.)* Năm thẻ, ba và hai. Thẻ sai không vào giỏ; xếp hết năm thẻ là xong.
+> **Lệch luật "mỗi nhóm `required` một giỏ" (PM chốt qua đêm, Duy xem lại):** ba nhóm cũ "Baby bird / Baby turtle / Baby fish" mỗi nhóm gần như một con, tên giỏ gọi đúng tên thẻ (trái quy ước tên giỏ số sáu), và không có ảnh giỏ khác loài cho rùa con, cá con. Ý chính một, hai (nhiều con vật đẻ trứng, con non nở ra từ trứng) nằm ở ranh giới với nhóm `limit` cũ "Born, not hatched", nên nhóm đó **thành giỏ thật**. Ba loài trong giỏ trứng (chim, rùa, cá) vẫn giữ ý "nhiều loài đẻ trứng". Giỏ giống hệt bài 2 nhưng đảo thứ tự, đúng ý cũ "bài 2 và bài 3 dùng bẫy ngược nhau để bé so hai cách bắt đầu cuộc đời" (`_topic.md`).
+> Ảnh giỏ "Hatches from an egg" là trứng vịt trong ổ (`q4_egg` của câu q4): ba ảnh ô Học hợp (ổ trứng gà, gà con chui ra, gà mẹ và gà con) đều là gà, cùng loài thẻ gà con; hai ảnh đầu đã dùng ba chỗ. Vì giỏ là trứng vịt, thẻ vịt con bỏ (cùng loài); vịt con vẫn ở ô Học, câu q1, q3, q4. Câu q4 nói sẵn "Start with the duck eggs", nên ảnh trứng vịt ở giỏ không lộ thứ tự. Ảnh giỏ "Drinks milk" là nghé bú trâu mẹ (`explore_calf` của bài 2): ô Học bài này không có ảnh bú sữa; khác loài với mèo con, lợn con.
+> Thứ tự giỏ: "Hatches" trước (ý của bài, ảnh trứng dễ thấy); "Drinks milk" là giỏ cuối. Hai thẻ bé có thể chạm sai khi giỏ trứng đang mở là mèo con, chó con mới sinh: `feedback` gợi bé nghĩ tới con mẹ (ý bài 2).
 
 ### tray
 id: faba73e2-c513-44c0-b0bb-703998fad02a
-type: build_tray
+type: sort_into_groups
 version: 1
-prompt.en: Babies from eggs
-prompt.vi: Con non nở từ trứng
-capacity: 3
-success_when: fill_no_limit
-messages.start.en: Pick three babies from eggs.
-messages.start.vi: Em chọn ba con non nở từ trứng nhé.
-messages.balanced.en: Great! All three hatched from eggs.
-messages.balanced.vi: Tuyệt! Cả ba đều nở ra từ trứng.
-messages.has_limited.en: That baby was born, not hatched.
-messages.has_limited.vi: Con non này do mẹ đẻ ra.
-> Lời nhắn `has_limited` đúng với cả hai món bẫy (mèo con, lợn con). Lời nhắn `balanced` đúng với mọi bộ ba đạt.
-> SK-072 (25/11): `success_when` đổi sang `fill_no_limit`; bỏ `messages.full` và ba `messages.missing.*`. `start` cũ "Find a baby bird, turtle and fish." · "Em tìm một chim non, một rùa con và một cá con nhé." nêu tên ba nhóm, đổi thành lời mời chọn ba con non nở từ trứng. Sinh lại hai clip `start`.
+prompt.en: Put each baby in its basket.
+prompt.vi: Em xếp mỗi con non vào đúng giỏ nhé.
+messages.start.en: Which babies came out of a shell?
+messages.start.vi: Con non nào chui ra khỏi vỏ trứng nhỉ?
+messages.done.en: Great! Many animals start life in an egg.
+messages.done.vi: Tuyệt! Nhiều con vật bắt đầu cuộc đời trong quả trứng.
+> `prompt` sáu từ, `start` sáu từ, `done` tám từ EN. `start` không nêu tên giỏ; nói cách nghĩ (vỏ trứng, như ô Học "Hatch"). `done` nói lại ý chính một bằng chữ "start life" của câu q5 ("Which baby starts in an egg, too?"). Lời `balanced`, `has_limited` cũ bỏ (khay SK-072).
 
-#### group tray_bird
-label.en: Baby bird
-label.vi: Chim non
+#### group tray_hatch
+label.en: Hatches
+label.vi: Nở từ trứng
 color: vang_hoe
-role: required
+image.brief: Dùng lại hình `q4_egg`. Từ khoá tìm ảnh (EN): duck eggs nest
+image.alt.en: Duck eggs in a nest
+image.alt.vi: Trứng vịt trong ổ
 
-#### group tray_turtle
-label.en: Baby turtle
-label.vi: Rùa con
+#### group tray_milk
+label.en: Drinks milk
+label.vi: Bú sữa
 color: nau_dat
-role: required
-
-#### group tray_fish
-label.en: Baby fish
-label.vi: Cá con
-color: cham
-role: required
-
-#### group tray_mum
-label.en: Born, not hatched
-label.vi: Mẹ đẻ ra
-color: do_son
-role: limit
+image.brief: Dùng lại hình `explore_calf` ở bài `lon-len/con-vat-de-con`. Từ khoá tìm ảnh (EN): water buffalo calf suckling
+image.alt.en: A buffalo calf drinking milk
+image.alt.vi: Nghé đang bú sữa
+> Tên giỏ đúng chữ bài 2 (bé so được hai bài). Sửa 29/11 chiều (tester mục c): "Hatches from an egg" · "Nở ra từ trứng" (bốn từ EN) rút thành "Hatches" · "Nở từ trứng", như bài 2. Cần sinh lại clip nhãn giỏ EN và VI.
 
 #### item tray_chick
 label.en: Chick
 label.vi: Gà con
-group: tray_bird
+group: tray_hatch
 image.brief: Dùng lại hình `w1_chick` ở bài `goi-ten-va-nhom-dong-vat/chim-va-bo-sat`. Từ khoá tìm ảnh (EN): yellow chick standing ground side view
 image.alt.en: A yellow chick
 image.alt.vi: Gà con lông vàng
+feedback.en: Look! Does it have a beak?
+feedback.vi: Em nhìn xem, nó có mỏ không?
 
 #### item tray_kitten
 label.en: Kitten
 label.vi: Mèo con
-group: tray_mum
+group: tray_milk
 image.brief: Dùng lại hình `q4` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): kitten sitting floor looking up
 image.alt.en: A kitten looking up
 image.alt.vi: Mèo con ngẩng đầu nhìn lên
+feedback.en: Think of its mum. Who feeds it?
+feedback.vi: Em nghĩ tới mèo mẹ. Ai nuôi mèo con?
 
 #### item tray_turtles
 label.en: Baby sea turtles
 label.vi: Rùa biển con
-group: tray_turtle
+group: tray_hatch
 image.brief: [ảnh] Vài chú rùa biển con mới nở bò trên cát về phía biển, chụp thấp gần mặt cát, thấy rõ mai nhỏ và chân chèo; không người, không tay, không biển báo, không chữ. Ảnh ngang có khoảng trống (món Chơi vuông, thẻ ba lựa chọn 5:2 câu q5). Từ khoá tìm ảnh (EN): sea turtle hatchlings beach; Chelonia mydas hatchlings; baby sea turtles crawling sand
 image.alt.en: Baby turtles on the sand
 image.alt.vi: Rùa con bò trên cát
+feedback.en: Look at the sand they crawl on.
+feedback.vi: Em nhìn bãi cát chúng đang bò nhé.
 > Gọi "sea turtle" · "rùa biển" như *Những nơi sống trên Trái Đất* bài 5 (khác "turtle" · "con rùa" nước ngọt của chủ đề số một).
+> Hình gốc; *Núi, sông và biển* bài 5 và Discoverer *Đại dương* bài 6 dùng lại khoá `tray_turtles`, nên khoá giữ (vẫn là thẻ).
 
-#### item tray_ducklings
-label.en: Ducklings
-label.vi: Vịt con
-group: tray_bird
-image.brief: Dùng lại hình `explore_ducklings`. Từ khoá tìm ảnh (EN): ducklings
-image.alt.en: A group of fluffy ducklings
-image.alt.vi: Đàn vịt con lông tơ
-
-#### item tray_piglets
-label.en: Piglets
-label.vi: Lợn con
-group: tray_mum
-image.brief: Dùng lại hình `explore_piglets` ở bài `lon-len/con-vat-de-con`. Từ khoá tìm ảnh (EN): piglets nursing sow
-image.alt.en: Piglets drinking milk
-image.alt.vi: Đàn lợn con đang bú
+#### item tray_puppies
+label.en: Newborn puppies
+label.vi: Chó con mới sinh
+group: tray_milk
+image.brief: Dùng lại hình `explore_born` ở bài `lon-len/vat-song-nao-cung-co-vong-doi`. Từ khoá tìm ảnh (EN): newborn puppies
+image.alt.en: Tiny puppies with closed eyes
+image.alt.vi: Những chú chó con nhỏ xíu, mắt nhắm
+feedback.en: Their eyes are shut. Who feeds them?
+feedback.vi: Mắt chúng còn nhắm. Ai nuôi chúng nhỉ?
+> Sửa 29/11 chiều (tester "Lô nội dung 2" mục a): thẻ cũ `tray_piglets` (đàn lợn con đang bú) cùng cảnh bú sữa với ảnh giỏ "Drinks milk" (nghé bú trâu mẹ). Thẻ mới là đàn chó con mới sinh, mắt còn nhắm (ô Học bài 1, cùng thẻ bài 2): con non của thú, ảnh không thấy cảnh bú. Một chỗ trong bài này. Grep: khoá `tray_piglets` của bài này không chỗ nào trỏ. `feedback` bảy từ EN, không chữ của tên giỏ.
 
 #### item tray_fry
 label.en: Baby fish
 label.vi: Cá con
-group: tray_fish
+group: tray_hatch
 image.brief: [ảnh] Một đàn cá con nhỏ xíu bơi trong nước trong (ưu tiên cá chép con), chụp gần thấy rõ mắt và thân nhỏ; loài đẻ trứng, không phải loài cá đẻ con; không bể có nhãn hiệu, không tay, không chữ. Ảnh vuông hoặc ngang (món Chơi vuông). Từ khoá tìm ảnh (EN): carp fry; fish fry swimming; baby fish shoal
 image.alt.en: Tiny baby fish in water
 image.alt.vi: Đàn cá con nhỏ xíu dưới nước
+feedback.en: Look! They swim like big fish.
+feedback.vi: Em nhìn xem, chúng bơi giống cá lớn.
 > Ảnh khó: cá con phải trông khác ảnh cá lớn và khác nòng nọc. Người chọn ảnh ghi loài; không có ảnh hợp lệ thì báo content-editor (phương án thay: bỏ nhóm Cá con, đổi thành nhóm Rắn con hay Cá sấu con nếu có ảnh nở từ trứng).
 > [CẦN KIỂM] Loài trong ảnh đẻ trứng.
 > Ảnh thật (designer 19/11, SK-053 mục 11): cá hồi vân con (*Oncorhynchus mykiss*, loài đẻ trứng) trong bể ương, không phải cá chép. Đã rà: chữ bé nghe chỉ nói "baby fish" · "cá con", không nhắc cá chép; giữ chữ, giữ `alt`. "Cá chép, cá rô" chỉ còn ở dòng `[CẦN KIỂM]` ô Lay eggs (ví dụ loài đẻ trứng, không gắn ảnh).
+> `feedback` năm tới tám từ EN, chỉ chỗ cần nhìn (mỏ, bãi cát, cách bơi, bụng con mẹ) hay gợi nhớ, không chứa chữ của tên giỏ đúng ở EN lẫn VI ("hatch", "egg", "nở", "trứng", "ra", "từ"; "drink", "milk", "bú", "sữa"). Ba thẻ giỏ đầu không bao giờ bị từ chối (giỏ đầu mở trước); câu của chúng vẫn viết vì `validate` đòi.
 
 ## Quiz
 
@@ -586,13 +582,28 @@ image.alt.vi: Con vịt đứng trên bãi cỏ
 - **Ảnh dùng lại:** *Gọi tên và nhóm động vật* bài 1 `w1` (hàng rào tre), `explore_animals` (ô Grow up), `q4` mèo con (món Chơi, q1, q5), `w1_duck` (thẻ thưởng; q4 đổi sang ảnh mới `q4_duck` 19/11), bài 2 `q3` nghé (w2 `alt` riêng, q1), bài 3 `explore_eggs` (ô Lay eggs, q6, từ `egg`), `w1_chick` (món Chơi, từ `chick`); bài 2 chủ đề này `explore_piglets` (w2, món Chơi, q5); Discoverer *Hô hấp* `tray_sparrow` (w1).
 - **`alt` riêng:** w2 `w2_calf` dùng ảnh `q3` của *Gọi tên và nhóm động vật* bài 2 với `alt` "A calf in a field" · "Con nghé trên đồng cỏ"; q5 `q5_turtles` dùng `tray_turtles` với `alt.en` "Little turtles on the sand" (19/11, tester c7).
 - **Ảnh khó:** cá con nhận ra được, đúng loài đẻ trứng; gà con nở không có máu, không lộ phôi; đàn vịt con không lẫn với gà con.
-- **Màu:** Học: đẻ trứng `nau_dat`, nở `vang_hoe`, lớn lên `gi_dong`, vịt con `cham`. Chơi: chim non `vang_hoe`, rùa con `nau_dat`, cá con `cham`, mẹ đẻ ra `do_son`.
+- **Màu:** Học: đẻ trứng `nau_dat`, nở `vang_hoe`, lớn lên `gi_dong`, vịt con `cham`. Giỏ: nở ra từ trứng `vang_hoe`, bú sữa `nau_dat`.
+- **Màn giỏ (SK-071 bước 2):** giỏ "Hatches" là trứng vịt trong ổ (`q4_egg`; thẻ: gà con, rùa biển con, cá con); giỏ "Drinks milk" là nghé bú trâu mẹ `lon-len/con-vat-de-con` `explore_calf` (thẻ: mèo con, chó con mới sinh `lon-len/vat-song-nao-cung-co-vong-doi` `explore_born`; 29/11 chiều thay lợn con đang bú). Ảnh giỏ khung vuông `tray_item`; giỏ trứng thấy rõ trứng nguyên, không vịt, không gà; giỏ nghé thấy rõ nghé đang bú. Bỏ thẻ vịt con (cùng loài với trứng vịt; `explore_ducklings` còn ở ô Học, q1, q3, q4, từ `duckling`). Danh sách "Ảnh dùng lại" ở trên là trước SK-071 ("món Chơi" của `explore_ducklings` hết). Không ảnh mới.
+- **Số chỗ dùng mỗi ảnh trong bài** (luật 7 tối đa ba chỗ), các ảnh của màn giỏ; chốt sau khi phiên chính chạy `images check`:
+
+  | Ảnh (gốc) | Chỗ dùng trong bài | Số chỗ |
+  | --- | --- | --- |
+  | `q4_egg` trứng vịt | giỏ "Hatches", q4 | 2 |
+  | `con-vat-de-con/explore_calf` nghé bú | giỏ "Drinks milk" | 1 |
+  | `chim-va-bo-sat/w1_chick` gà con | thẻ, từ `chick` | 2 |
+  | `tray_turtles` rùa biển con | thẻ, q5 (`alt` riêng) | 2 |
+  | `tray_fry` cá con | thẻ | 1 |
+  | `con-vat-nuoi-trong-nha/q4` mèo con | thẻ, q1, q5 | 3 |
+  | `con-vat-de-con/explore_piglets` lợn con | w2, q5 | 2 (29/11 chiều bỏ thẻ) |
+  | `vat-song-nao-cung-co-vong-doi/explore_born` chó con mới sinh | thẻ | 1 |
+  | `explore_ducklings` vịt con | ô Học, q1, q3, q4, từ `duckling` | 5 (trước là 6; quá luật 7 từ trước, không do giỏ; SK-077) |
 
 ## Ghi chú cho dev
 
-- **Block và format:** Học `explore_groups` bốn nhóm + `word_list` (egg, hatch). Chơi `build_tray` ba chỗ, ba nhóm `required`, một nhóm `limit`, sáu món. Khởi động `true_false` (w1 Đúng), `single_choice` hai lựa chọn (w2). Quiz `single_choice` (q1, q5; ba lựa chọn), `true_false` (q2 Đúng, q3 Sai, q6 Sai), `order_sequence` (q4). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`egg_hatches_adult`). Không có `labels` ở câu `true_false`.
+- **Block và format:** Học `explore_groups` bốn nhóm + `word_list` (egg, hatch). Chơi `sort_into_groups` (SK-071 bước 2): hai giỏ (`tray_hatch`, `tray_milk`, theo thứ tự mở), năm thẻ, không món bẫy. Khởi động `true_false` (w1 Đúng), `single_choice` hai lựa chọn (w2). Quiz `single_choice` (q1, q5; ba lựa chọn), `true_false` (q2 Đúng, q3 Sai, q6 Sai), `order_sequence` (q4). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`egg_hatches_adult`). Không có `labels` ở câu `true_false`.
 - **`order_sequence` q4:** thứ tự đúng `q4_egg`, `q4_ducklings`, `q4_duck`.
-- **Màn Chơi, ví dụ để kiểm (SK-072, `fill_no_limit`):** Gà con, Rùa biển con, Cá con → `balanced`; Gà con, Vịt con, Cá con → `balanced`; Rùa biển con, Cá con (hai món) → `start`; đưa Mèo con hay Lợn con vào → món bị từ chối, trượt về kệ, app đọc `has_limited`, khay không đổi.
+- **Màn Chơi, ví dụ để kiểm (`sort_into_groups`, từng giỏ một):** mở màn → `start`, giỏ "Hatches" mở; chạm Mèo con → thẻ về kệ, đọc `feedback` ("Think of its mum. Who feeds it?"); chạm Gà con, Rùa biển con, Cá con → vào giỏ, giỏ đóng, giỏ "Drinks milk" mở; chạm Mèo con, Chó con mới sinh → `done` và mũi tên sang Quiz.
+- **`same_as` trong bài:** ảnh giỏ `tray_hatch` trỏ `q4_egg`, khoá nằm ở câu q4 phía dưới trong file. Nếu `images check` đòi khoá gốc đứng trước chỗ dùng lại thì báo content-editor.
 - **Khởi động trỏ:** w1 → `goi-ten-va-nhom-dong-vat/chim-va-bo-sat` (đã có id), w2 → `lon-len/con-vat-de-con` (chạy `ids` bài 2 trước).
 - **Thưởng:** `set: life_cycles`.
 - **Từ EN có thể ngoài Starters/Movers:** hatch, chick, duckling, sea turtle, rooster, sparrow, feathers, shell, pecks, calf, piglets.

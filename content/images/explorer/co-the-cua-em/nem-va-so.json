@@ -86,7 +86,7 @@
       },
       "note": "Chép mục gốc discoverer/nao-bo-va-giac-quan/giac-quan-gui-tin-ve-nao q5 (same_as không trỏ sang nhóm tuổi khác hoặc khung khác) · Sạp hoa quả ở chợ Hà Nội; cắt lấy phần trên (đu đủ, chuối, cam, xoài), bỏ hai người bán, thẻ mã QR và nhãn có chữ."
     },
-    "tray.tray_lime": {
+    "tray.tray_sour": {
       "same_as": "tray.tray_lime",
       "lesson": "co-the-cua-em/nam-giac-quan-cua-em"
     },
@@ -436,6 +436,82 @@
     "reward.skin_card": {
       "same_as": "learn.explore.explore_touch",
       "lesson": "co-the-cua-em/nam-giac-quan-cua-em"
+    },
+    "tray.tray_sweet": {
+      "same_as": "q2",
+      "lesson": "cay-quanh-em/rau-qua-ta-an-la-phan-nao-cua-cay"
+    },
+    "tray.tray_salty": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Phu_Yen_salt_field_27-01-2018.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Phu_Yen_salt_field_27-01-2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Phu Yen salt field 27-01-2018",
+      "author": "Vinnie Cartabiano",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "note": "SK-071/SK-079 (designer 29/11): chép mục `vocab.salty` ở discoverer/be-mat-trai-dat/cac-chau-luc-va-dai-duong (same_as không trỏ được sang nhóm tuổi khác); cùng ảnh, cùng crop."
+    },
+    "tray.tray_hear": {
+      "own": {
+        "file": "content/images/own/nao-bo-va-giac-quan/giac-quan-gui-tin-ve-nao.learn.explore.explore_send.jpg",
+        "method": "drawn"
+      },
+      "title": "A school drum",
+      "note": "designer 29/11 tối (E1c): chép mục ảnh của discoverer discoverer/nao-bo-va-giac-quan/giac-quan-gui-tin-ve-nao learn.explore.explore_send (brief dùng lại hình bài Discoverer; same_as không qua nhóm tuổi)"
+    },
+    "tray.tray_smell": {
+      "same_as": "tray_smell",
+      "lesson": "co-the-cua-em/nam-giac-quan-cua-em"
+    },
+    "tray.tray_taste": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:The_Big_Bowl_-_The_Big_Bowl_2024-12-18.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/The_Big_Bowl_-_The_Big_Bowl_2024-12-18.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "The Big Bowl - The Big Bowl 2024-12-18",
+      "author": "Andy Li",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0.02,
+        "top": 0.22,
+        "width": 0.66,
+        "height": 0.72
+      },
+      "note": "designer 29/11 tối (E1c): chép mục ảnh của discoverer discoverer/nao-bo-va-giac-quan/giac-quan-gui-tin-ve-nao learn.explore.explore_taste (brief dùng lại hình bài Discoverer; same_as không qua nhóm tuổi)"
+    },
+    "tray.tray_rooster": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2011-04-02_Viking_Rooster.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/2011-04-02_Viking_Rooster.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "2011-04-02 Viking Rooster",
+      "author": "Bernard McManus",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "note": "designer 29/11 tối (E1c): chép mục ảnh của discoverer discoverer/nao-bo-va-giac-quan/nao-dieu-khien-co-the w1 (brief dùng lại hình bài Discoverer; same_as không qua nhóm tuổi)"
+    },
+    "tray.tray_jasmine": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Jasminum_sambac_ou_jasmin_sambac_01.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/da/Jasminum_sambac_ou_jasmin_sambac_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Jasminum sambac ou jasmin sambac 01",
+      "author": "Azogbonon",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "note": "designer 29/11 tối (E1c): chép mục ảnh của discoverer discoverer/nao-bo-va-giac-quan/nao-dieu-khien-co-the w2 (brief dùng lại hình bài Discoverer; same_as không qua nhóm tuổi)"
+    },
+    "tray.tray_rain": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hard_rain_on_a_roof_-_bw.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Hard_rain_on_a_roof_-_bw.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Hard rain on a roof - bw",
+      "author": "W.carter",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "note": "designer 29/11 tối (E1c): chép mục ảnh của discoverer discoverer/nao-bo-va-giac-quan/giac-quan-gui-tin-ve-nao tray.tray_rain_roof (brief dùng lại hình bài Discoverer; same_as không qua nhóm tuổi)"
+    },
+    "tray.tray_burnt": {
+      "same_as": "tray_burnt",
+      "lesson": "co-the-cua-em/nhin-ngui-va-nghe"
     }
   }
 }

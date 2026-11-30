@@ -311,8 +311,20 @@
       "note": "Designer (agent) 11/11 vẽ bằng SVG, xuất JPEG 1024×768 (Duy 10/11 cho vẽ khi không có ảnh miễn phí hợp lệ); cùng nét hình tự vẽ của Hô hấp, Não bộ, Thời tiết: màu chuyển nhẹ, bóng mềm, không viền đen, không chữ, không số, không nét mặt người; trẻ vẽ từ phía sau. Không có ảnh thìa đất hợp lệ."
     },
     "w1.w1_honey": {
-      "same_as": "tray.tray_honey",
-      "lesson": "da-va-dat/hoa-thach-hinh-thanh-the-nao"
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Honey_dripper_load.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/48/Honey_dripper_load.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Honey dripper load",
+      "author": "Matankic",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0,
+        "top": 0.02,
+        "width": 1,
+        "height": 0.68
+      },
+      "note": "SK-071/SK-079 (designer 29/11): nơi giữ brief gốc; chép mục ảnh đang trỏ ({\"same_as\":\"tray.tray_honey\",\"lesson\":\"da-va-dat/hoa-thach-hinh-thanh-the-nao\"}), cùng ảnh, cùng crop, để chỗ khác same_as về đây."
     },
     "w1.w1_resin": {
       "same_as": "vocab.resin",
@@ -321,6 +333,17 @@
     "w1.w1_ice": {
       "same_as": "q1.q1_ice",
       "lesson": "be-mat-trai-dat/nui-lua"
+    },
+    "tray.tray_rock_group": {
+      "same_as": "q1",
+      "lesson": "da-va-dat/da-bi-bao-mon-theo-thoi-gian"
+    },
+    "tray.tray_organic_group": {
+      "same_as": "learn.explore.explore_organic"
+    },
+    "tray.tray_water_group": {
+      "same_as": "q1.q1_water",
+      "lesson": "da-va-dat/da-nao-cung-hon"
     }
   }
 }

@@ -124,8 +124,8 @@
       "note": "SK-058 (designer 19/11): con đường nhựa có vạch vàng uốn vào cửa đường hầm vòm đá xuyên qua sườn núi phủ cây; không xe, không người, không biển báo, không chữ. Khung vuông lấy cửa hầm và con đường."
     },
     "tray.tray_pool": {
-      "same_as": "tray.tray_pool",
-      "lesson": "nui-song-va-bien/dat-lien-va-bien"
+      "same_as": "q3.q3_pool",
+      "lesson": "nui-song-va-bien/song-va-ho"
     },
     "q1": {
       "same_as": "w1",
@@ -204,7 +204,20 @@
       "same_as": "learn.explore.explore_cave"
     },
     "q5.q5_tunnel": {
-      "same_as": "tray.tray_tunnel"
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Modestas_Urbonas_2015-04-14_(Unsplash).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/78/Modestas_Urbonas_2015-04-14_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Modestas Urbonas 2015-04-14 (Unsplash)",
+      "author": "Modestas Urbonas modestasu",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0.1,
+        "top": 0.25,
+        "width": 0.6,
+        "height": 0.75
+      },
+      "note": "SK-071/SK-079 (designer 29/11): nơi giữ brief gốc; chép mục ảnh đang trỏ ({\"same_as\":\"tray.tray_tunnel\"}), cùng ảnh, cùng crop, để chỗ khác same_as về đây."
     },
     "q6": {
       "same_as": "learn.explore.explore_cave"
@@ -272,6 +285,17 @@
         "height": 0.667
       },
       "note": "SK-058 (designer 19/11): lòng hang Sơn Đoòng (trang gốc: \"Bên trong Hang Sơn Đoòng ... Quảng Bình\"), ánh sáng rọi xuống từ hố trần, rêu và cây xanh trong lòng hang; người (nếu có) rất nhỏ, không chữ. Khung vuông lấy khoảng sáng và khu rừng."
+    },
+    "tray.tray_caves": {
+      "same_as": "learn.explore.explore_big_cave"
+    },
+    "tray.tray_high": {
+      "same_as": "learn.explore.explore_cool",
+      "lesson": "nui-song-va-bien/nui-va-doi"
+    },
+    "tray.tray_water": {
+      "same_as": "learn.explore.explore_lake",
+      "lesson": "nui-song-va-bien/song-va-ho"
     }
   }
 }

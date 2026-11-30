@@ -8,6 +8,7 @@ est_minutes: 6
 sensitive: false
 archived: false
 ai_draft: true
+thinking_tool: sequence
 ---
 
 ## Tiêu đề
@@ -170,7 +171,7 @@ examples.2.en: the mouse is food for the owl
 examples.2.vi: chuột là thức ăn của cú
 examples.3.en: a grasshopper is often in the middle
 examples.3.vi: châu chấu cũng hay đứng giữa chuỗi
-> [CẦN KIỂM] Chuột đồng ăn lúa, hạt và mầm cỏ (biên tập nhớ).
+> Đã kiểm E2 (kiến thức phổ thông): Chuột đồng ăn lúa, hạt và mầm cỏ (biên tập nhớ).
 
 #### group explore_end
 label.en: End
@@ -224,108 +225,61 @@ term_keys: role, mouse
 
 ## Chơi
 
-> Bé chọn ba cây, con vật có trong chuỗi thức ăn; kệ có cây đứng đầu, con ở giữa, con ở cuối. Đạt khi khay có đủ ba món đang sống, không cần đủ ba vai (`fill_no_limit`, SK-072); thứ không phải vật sống bị từ chối, không lên khay. Trước SK-072, khay đòi đủ ba vai nên luôn thành một chuỗi có thật (dòng dưới).
-> Mọi cách ghép đúng đều là chuỗi có thật: (lúa hoặc cỏ) → (chuột hoặc châu chấu) → cú. Nhóm cuối chỉ có con cú, vì cú ăn cả chuột lẫn châu chấu; thêm ếch thì "lúa, chuột, ếch" thành chuỗi sai.
-> Món bẫy giống một nhóm: chuột đồ chơi giống con chuột; tượng cú bằng gỗ giống con cú.
-> [CẦN KIỂM] Cú (nhất là cú mèo) ăn cả châu chấu và côn trùng lớn; chuột đồng ăn cả hạt cỏ (biên tập nhớ).
+> SK-080 đợt 1 (content-editor 29/11 chiều, nháp AI): ráp hình `arrange_board` `row`, đúng layout ghi chờ ở SK-071 bước 2. Ba ô theo chuỗi chính của bài lúa → chuột → cú, ba thẻ bé đặt, không ô mốc (bậc 2 của Explorer: ba thẻ, có hoặc không mốc; chủ đề bốn bài, bài 3 ở giữa). App tự vẽ hai mũi tên; Explorer không nhãn mũi tên.
+> Chế độ từng ô một (`arrange_mode: one_slot_at_a_time`): ô đầu sáng, bé chạm thẻ là thẻ vào ô đang sáng; sai thì thẻ nảy về và app tự đọc `feedback` của thẻ đó; sai hai lần ở một ô thì thẻ đúng sáng lên. Không nút Xong.
+> Trò chơi dùng ngay ba ý chính: cây đứng đầu chuỗi, con ở giữa vừa ăn vừa là thức ăn, mỗi con cần con đứng trước. Ba thẻ là ba ảnh ô Học (cùng ảnh chụp).
+> Bỏ khay cũ (SK-078). Món bẫy chuột đồ chơi, tượng cú gỗ (hai ảnh mới chỉ ở khay) bỏ; grep 29/11 không bài nào trỏ khoá khay bài này. Cỏ, châu chấu không làm thẻ thừa (Explorer không có thẻ nhiễu, đề xuất SK-080 mục 3); châu chấu vẫn ở câu q5 (`order_sequence` lúa → châu chấu → ếch), cỏ ở câu q3.
+> Câu q5 xếp một chuỗi ba thẻ khác (lúa → châu chấu → ếch), nên bảng này không làm sẵn đáp án câu q5; câu q1, q3, q4 dùng lại ba ảnh này (đã như thế từ trước, ảnh của chuỗi chính).
 
-### tray
-id: 5d3c9ac8-5073-45ff-8ff3-05b07b377dff
-type: build_tray
+### arrange
+id: f68865c0-c581-4945-a5de-3a5dfdce7a67
+type: arrange_board
 version: 1
-prompt.en: Find what is in a food chain
-prompt.vi: Tìm cây, con vật trong chuỗi thức ăn
-capacity: 3
-success_when: fill_no_limit
-messages.start.en: Pick three plants or animals.
-messages.start.vi: Em chọn ba cây hoặc con vật nhé.
-messages.balanced.en: Great! Each one has a role.
-messages.balanced.vi: Tuyệt! Cây và con vật nào cũng có vai của mình.
-messages.has_limited.en: That one is not alive. It is not food.
-messages.has_limited.vi: Thứ này không phải vật sống. Nó không làm thức ăn được.
-> Lời nhắn `has_limited` đúng với cả hai món bẫy (tượng cú bằng gỗ, chuột đồ chơi).
-> SK-072: bỏ `messages.full`, `messages.missing.*`. `prompt` cũ "Make a food chain: start, middle, end" · "Xếp một chuỗi thức ăn: đầu, giữa, cuối" và `start` cũ "Pick a start, a middle and an end." đòi đủ ba vai, sai khi bé chọn cây lúa, cỏ, con chuột (vẫn đạt), nên đổi. `balanced` nói chung (cây, con vật nào cũng có vai) nên giữ.
-> **SK-072, Chơi mất ý chính:** khay không còn là một chuỗi thức ăn. Bé chọn cây lúa, cỏ, con chuột vẫn đạt, mà ba món đó không thành chuỗi. Ý ba vai (đầu, giữa, cuối) và "mỗi con cần con đứng trước" không còn ở Chơi; vẫn có ở Học và Quiz. Chờ SK-071; bài này hợp với dạng xếp thứ tự hơn là xếp vào giỏ.
+layout: row
+prompt.en: Make the food chain.
+prompt.vi: Em xếp chuỗi thức ăn nhé.
+messages.start.en: Tap what starts the chain.
+messages.start.vi: Em chạm vào thứ đứng đầu chuỗi.
+messages.done.en: Rice, mouse, owl. Each needs the one before.
+messages.done.vi: Lúa, chuột, cú. Mỗi con cần cây hay con đứng trước.
 
-#### group tray_start
-label.en: Start
-label.vi: Đầu chuỗi
-color: gi_dong
-role: required
+#### slot arrange_s1
+answer: arrange_rice
 
-#### group tray_middle
-label.en: Middle
-label.vi: Giữa chuỗi
-color: vang_hoe
-role: required
+#### slot arrange_s2
+answer: arrange_mouse
 
-#### group tray_end
-label.en: End
-label.vi: Cuối chuỗi
-color: cham
-role: required
+#### slot arrange_s3
+answer: arrange_owl
 
-#### group tray_not
-label.en: Not alive
-label.vi: Không phải vật sống
-color: do_son
-role: limit
-
-#### item tray_mouse
-label.en: Mouse
-label.vi: Con chuột
-group: tray_middle
-image.brief: Dùng lại hình `w2` ở bài `chuoi-thuc-an/chuoi-thuc-an-la-gi`. Từ khoá tìm ảnh (EN): rice field rat sitting ground
-image.alt.en: A mouse on the ground
-image.alt.vi: Con chuột trên mặt đất
-
-#### item tray_wood_owl
-label.en: Wooden owl
-label.vi: Tượng cú bằng gỗ
-group: tray_not
-image.brief: [ảnh] Một tượng con cú tạc bằng gỗ, màu gỗ, đặt trên bàn hoặc kệ, nhìn thẳng, thấy rõ là đồ gỗ (vân gỗ, nét đục); ảnh vuông hoặc ngang; không có nhãn hiệu, không có giá tiền, không có chữ, không có người. Từ khoá tìm ảnh (EN): wooden owl carving
-image.alt.en: An owl carved from wood
-image.alt.vi: Tượng con cú bằng gỗ
-
-#### item tray_owl
-label.en: Owl
-label.vi: Con cú
-group: tray_end
-image.brief: Dùng lại hình `explore_hunt` ở bài `chuoi-thuc-an/con-vat-kiem-an-the-nao`. Từ khoá tìm ảnh (EN): owl perched branch wild
-image.alt.en: An owl on a branch
-image.alt.vi: Con cú đậu trên cành
-
-#### item tray_rice
+#### card arrange_rice
 label.en: Rice plant
 label.vi: Cây lúa
-group: tray_start
 image.brief: Dùng lại hình `explore_start`. Từ khoá tìm ảnh (EN): ripe rice ears close up paddy
 image.alt.en: Ripe rice in a field
 image.alt.vi: Bông lúa chín ngoài đồng
+feedback.en: Does rice eat anything?
+feedback.vi: Cây lúa có ăn gì không nhỉ?
 
-#### item tray_toy_mouse
-label.en: Toy mouse
-label.vi: Chuột đồ chơi
-group: tray_not
-image.brief: [ảnh] Một con chuột đồ chơi bằng vải nỉ hoặc nhựa (đồ chơi cho mèo), màu xám, đuôi bằng sợi dây, đặt trên sàn, nhìn nghiêng; thấy rõ là đồ chơi (đường may, mắt nhựa); không có nhãn hiệu, không có chữ, không có tay người, không có mèo. Từ khoá tìm ảnh (EN): toy mouse cat toy
-image.alt.en: A grey toy mouse
-image.alt.vi: Con chuột đồ chơi màu xám
+#### card arrange_mouse
+label.en: Mouse
+label.vi: Con chuột
+image.brief: Dùng lại hình `w2` ở bài `chuoi-thuc-an/chuoi-thuc-an-la-gi`. Từ khoá tìm ảnh (EN): rice field rat sitting ground
+image.alt.en: A mouse on the ground
+image.alt.vi: Con chuột trên mặt đất
+feedback.en: What does a mouse eat?
+feedback.vi: Con chuột ăn gì nhỉ?
 
-#### item tray_grasshopper
-label.en: Grasshopper
-label.vi: Con châu chấu
-group: tray_middle
-image.brief: Dùng lại hình `explore_insects` ở bài `goi-ten-va-nhom-dong-vat/con-trung-va-con-vat-nhieu-chan`. Từ khoá tìm ảnh (EN): grasshopper on leaf side view
-image.alt.en: A grasshopper on a leaf
-image.alt.vi: Con châu chấu trên lá
-
-#### item tray_grass
-label.en: Grass
-label.vi: Cỏ
-group: tray_start
-image.brief: Dùng lại hình `q4_grass` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): bundle fresh green grass
-image.alt.en: Fresh green grass
-image.alt.vi: Cỏ tươi
+#### card arrange_owl
+label.en: Owl
+label.vi: Con cú
+image.brief: Dùng lại hình `explore_hunt` ở bài `chuoi-thuc-an/con-vat-kiem-an-the-nao`. Từ khoá tìm ảnh (EN): owl perched branch wild
+image.alt.en: An owl on a branch
+image.alt.vi: Con cú đậu trên cành
+feedback.en: What does an owl eat?
+feedback.vi: Con cú ăn gì nhỉ?
+> Explorer không đọc chữ: thẻ chỉ có ảnh; `label` là tên app đọc sau khi bé chạm, và là nhãn VoiceOver. `feedback` bốn tới năm từ EN, hỏi điều bé đã học ở ô Học, không nói ô nào. `prompt` bốn từ, `start` năm từ, `done` hai câu ba và sáu từ (màn mười lăm từ trở xuống). Mọi chữ mới trừ ba `label` (đã có clip ở khay cũ), **cần clip** EN và VI.
+> Đã kiểm E2 (kiến thức phổ thông): Cú ăn chuột (như ô Học "End"); chuột đồng ăn lúa (biên tập nhớ, đã ghi ở ô "Middle").
 
 ## Quiz
 
@@ -449,8 +403,8 @@ id: c005513d-6f34-4e9e-8ae4-ea024fbd2d28
 format: single_choice
 version: 1
 dok: 2
-prompt.en: Rice, mouse, owl. Which one eats and is food?
-prompt.vi: Lúa, chuột, cú. Con nào vừa ăn, vừa là thức ăn?
+prompt.en: Rice, mouse, owl. Whose role is to eat and be food?
+prompt.vi: Lúa, chuột, cú. Con nào có vai vừa ăn, vừa là thức ăn?
 image.brief: Dùng lại hình `q3` ở bài `ho-hap/vi-sao-ta-phai-tho`. Từ khoá tìm ảnh (EN): village house yard Vietnam morning
 image.alt.en: A yard in a village
 image.alt.vi: Sân nhà ở làng quê
@@ -458,6 +412,7 @@ hint.en: Remember the Middle picture.
 hint.vi: Em nhớ lại ô Giữa chuỗi nhé.
 explanation_correct.en: Yes! The mouse eats rice. The owl eats it.
 explanation_correct.vi: Đúng rồi! Chuột ăn lúa, rồi cú ăn chuột.
+> E2 (content-editor 29/11 tối, nháp AI; SK-082 danh sách E2 #3 bài 3 · q4): thêm từ core `role` vào câu hỏi ("Whose role is…"). Giữ ý hai, ô q4, `single_choice`, DOK 2, ba lựa chọn, đáp án, giải thích. Hai câu EN ba và bảy từ. Đổi chữ: `prompt`.
 explanation_wrong.en: The answer is the mouse. It is in the middle.
 explanation_wrong.vi: Đáp án là con chuột. Chuột đứng giữa chuỗi.
 > DOK 2: nói vai của từng món trong chuỗi bé nghe bằng lời. Hai câu EN ba và sáu từ, cả màn chín từ.
@@ -511,7 +466,7 @@ explanation_correct.vi: Đúng rồi! Ngoài ruộng lúa, ếch bắt châu ch�
 explanation_wrong.en: The order is rice, grasshopper, frog.
 explanation_wrong.vi: Thứ tự là cây lúa, châu chấu, con ếch.
 > DOK 2: xếp một chuỗi mới ở ruộng lúa, ghép điều đã học ở bài hai (ếch ăn châu chấu) với cây lúa của bài này. Thẻ trong file không theo thứ tự đúng.
-> [CẦN KIỂM] Châu chấu ăn lá lúa (biên tập nhớ: châu chấu là loài hại lúa).
+> Đã kiểm E2 (kiến thức phổ thông): Châu chấu ăn lá lúa (biên tập nhớ: châu chấu là loài hại lúa).
 
 #### item q5_frog
 label.en: frog
@@ -554,7 +509,7 @@ explanation_wrong.en: This is true. Frogs eat grasshoppers, and grasshoppers eat
 explanation_wrong.vi: Câu này đúng. Ếch ăn châu chấu, mà châu chấu ăn cỏ.
 feedback_false.en: Grasshoppers need grass, and frogs need grasshoppers.
 feedback_false.vi: Châu chấu cần cỏ, ếch cần châu chấu.
-> Câu misconception (`end_animal_matters_most`), bằng hình: hình chuỗi cỏ, châu chấu, ếch của bài hai. Bé còn nghĩ "con cuối chuỗi là quan trọng nhất, chỉ cần con ngay trước nó" sẽ chạm lắc đầu (ếch không ăn cỏ).
+> Câu misconception (`end_animal_matters_most`), bằng hình: hình chuỗi cỏ, châu chấu, ếch của bài hai. Bé còn nghĩ "con cuối chuỗi là quan trọng nhất, chỉ cần con ngay trước nó" sẽ chạm ngón cái xuống (ếch không ăn cỏ).
 > DOK 2: áp ý "mỗi con cần cái đứng trước nó" (ô "The whole chain", chuỗi lúa, chuột, cú) sang một chuỗi khác.
 > Câu `explanation_wrong` EN thứ hai bảy từ. Hình gốc là hình ghép nên không có dòng từ khoá để chép.
 
@@ -619,28 +574,28 @@ fact.vi: Răng cửa của chuột dài ra suốt đời.
 image.brief: Dùng lại hình `w2` ở bài `chuoi-thuc-an/chuoi-thuc-an-la-gi`. Từ khoá tìm ảnh (EN): rice field rat sitting ground
 image.alt.en: A mouse on the ground
 image.alt.vi: Con chuột trên mặt đất
-> [CẦN KIỂM] Răng cửa của loài gặm nhấm mọc dài ra liên tục, chuột gặm để mài răng (biên tập nhớ). Câu EN tám từ. Tên thẻ EN "Field mouse" theo cách gọi trong bài; loài trong ảnh là chuột đồng (rice field rat), xem bảng Tên gọi ở `_topic.md`.
+> Đã kiểm E2 (kiến thức phổ thông): Răng cửa của loài gặm nhấm mọc dài ra liên tục, chuột gặm để mài răng (biên tập nhớ). Câu EN tám từ. Tên thẻ EN "Field mouse" theo cách gọi trong bài; loài trong ảnh là chuột đồng (rice field rat), xem bảng Tên gọi ở `_topic.md`.
 
 ## Ghi chú cho hoạ sĩ
 
 - **Loại hình:** ảnh chụp thật, cộng một hình ghép (`explore_whole`). Hình câu q4, q5 là hình vẽ sân nhà dùng lại của *Hô hấp* (hình câu hỏi, Explorer ẩn ở câu có thẻ).
 - **Ảnh cần tìm (ba):**
   - Học (một): bông lúa chín (hình gốc cho bài ba, bốn).
-  - Chơi (hai): tượng cú bằng gỗ; chuột đồ chơi.
+  - Chơi: không còn ảnh mới (29/11, SK-080: khay bỏ, hai món bẫy tượng cú gỗ, chuột đồ chơi bỏ; mục ảnh của chúng trong file chọn ảnh không còn dùng).
+- **Chơi `arrange_board` (SK-080, 29/11):** ba thẻ là ba ảnh ô Học (lúa, chuột, cú), crop vuông 1:1 (khung `arrange_card`), con vật, bông lúa ở giữa khung, cùng cỡ; không chữ.
 - **Hình ghép (một):** lúa, chuột, cú; cùng kiểu mũi tên và khung với hình ghép bài hai.
-- **Ảnh khó:** chuột đồ chơi trông rõ là đồ chơi (không giống chuột thật tới mức bé lẫn); tượng cú bằng gỗ không có chữ khắc.
 - **q1, q3, q4:** lúa, chuột, cú (và cỏ) cùng cỡ vật trong khung 5:2; cú dáng ngang (xem bài một).
 - **q5 (`order_sequence`):** lúa, châu chấu, ếch cắt vuông, cùng cỡ.
-- **Màu:** Học: đầu chuỗi `gi_dong`, giữa chuỗi `vang_hoe`, cuối chuỗi `cham`, cả chuỗi `nau_dat`. Chơi: đầu `gi_dong`, giữa `vang_hoe`, cuối `cham`, không phải vật sống `do_son`. Màu ba vai giống nhau ở Học và Chơi để bé nhớ vai theo màu.
+- **Màu:** Học: đầu chuỗi `gi_dong`, giữa chuỗi `vang_hoe`, cuối chuỗi `cham`, cả chuỗi `nau_dat`. Chơi: bảng `arrange_board` không dùng màu nhóm.
 
 ## Ghi chú cho dev
 
 - **Block và format:**
   - Học: `explore_groups` (bốn nhóm), `word_list` (role, mouse).
-  - Chơi: `build_tray`: ba chỗ, ba nhóm `required`, một nhóm `limit`, bảy món.
+  - Chơi (SK-080, 29/11): `arrange_board` (`arrange`), `layout: row`, ba ô, ba thẻ bé đặt, không `fixed`. Explorer `one_slot_at_a_time`. `thinking_tool: sequence` ở frontmatter.
   - Khởi động: `single_choice` (w1, hai lựa chọn, ôn bài hai), `true_false` (w2 Đúng, ôn bài một; w3 Sai, ôn chủ đề số một bài ba).
   - Quiz: `single_choice` (q1, q3, q4), `true_false` (q2 Sai, q6 Đúng), `order_sequence` (q5). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`end_animal_matters_most`).
 - **Vị trí đáp án đúng:** hết hiệu lực 15/11 (SK-047, app xáo lựa chọn và thẻ xếp thứ tự). q5 thứ tự đúng: lúa, châu chấu, ếch.
-- **Màn Chơi, ví dụ để kiểm (`fill_no_limit`, SK-072):** Cây lúa, Con chuột, Con cú → `balanced`; Cây lúa, Cỏ, Con cú → `balanced` (không cần đủ ba vai); Cỏ, Con châu chấu → `start`; kéo Chuột đồ chơi hay Tượng cú bằng gỗ vào khay → bị từ chối, đọc `has_limited`, khay không đổi.
+- **Màn Chơi, ví dụ để kiểm (SK-080, từng ô một):** mở màn → app đọc `start`, ô một sáng; chạm Con chuột → nảy về, đọc "What does a mouse eat?"; chạm Con cú → nảy về (sai lần hai ở ô này) → thẻ Cây lúa sáng; chạm Cây lúa → vào ô một, ô hai sáng; chạm Con chuột → vào ô hai; chạm Con cú → vào ô ba → đọc `done`, mũi tên sang Quiz, `xp_game_complete`. Không nút Xong.
 - **Tên bài mới:** đã có trong `content/syllabus.json` (phiên chính đổi 14/11).
 - **Từ EN có thể ngoài Starters/Movers:** role, owl, grasshopper, wooden, carved, ripe.

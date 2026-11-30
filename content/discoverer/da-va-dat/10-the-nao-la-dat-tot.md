@@ -271,97 +271,83 @@ term_keys: earthworm, tunnel, humus
 
 ## Chơi
 
-> "Tìm ba kiểu sự sống trong đất": một con vật đào đất, một loại rễ cây, một thứ đang mục. Không chọn thứ chưa từng sống. Trò chơi dùng ngay ba ý chính.
-> - Ba món bẫy chưa từng sống, mỗi món giống một nhóm ở một điểm: sợi dây ni-lông (giống rễ), dây chun (giống con giun), túi ni-lông (giống lá rụng). Lời nhắn `has_limited` nói chúng không mục thành mùn được.
-> - Cả kệ là hình vẽ, cùng nét (như kệ bài mười cũ); giữ ba hình vẽ cũ (giun, kiến, lá mục), vẽ thêm sáu món. Không có người, không có tay.
+> Xếp vào ba giỏ cùng lúc (`sort_into_groups`, SK-079, 29/11, nháp AI; thay khay `build_tray` đã bỏ ở SK-078). Bé xếp sáu thẻ sự sống trong đất vào ba giỏ: con vật đào đất (giun, kiến), rễ cây (rễ dưới gốc cây, khóm cỏ vừa nhổ), thứ đang mục (lá cũ, khúc gỗ cũ). Thẻ sai không vào giỏ; xếp hết sáu thẻ là xong. Trò chơi dùng ngay ba ý chính.
+> - **Bỏ ba món bẫy chưa từng sống** (sợi dây ni-lông, dây chun, túi ni-lông; nhóm `limit` "Never alive"), theo luật giỏ: không món bẫy, không nhóm `limit` (SK-071 Quyết định 2, SK-079 mục B). Ý "thứ chưa từng sống không mục thành mùn" không phải ý chính; ý "rác không phải thành phần của đất" đã có ở bài tám câu q3. Không bắt buộc đề xuất câu Quiz.
+> - SK-079: Discoverer in nhãn thẻ lên màn, nên nhãn không được nói sẵn tên giỏ ("roots", "rotting"). Đổi bốn nhãn: "Tree roots" · "Rễ cây to" → "Under a tree" · "Dưới gốc cây"; "Grass roots" · "Rễ cỏ" → "Pulled-up grass" · "Khóm cỏ vừa nhổ"; "Rotting leaves" · "Lá mục" → "Old leaves" · "Đống lá cũ"; "Rotting log" · "Khúc gỗ mục" → "Old log" · "Khúc gỗ cũ". **Chạy lại `tts`** cho bốn nhãn.
+> - *(29/11 chiều: ảnh giỏ "Diggers", "Roots" đã đổi, xem dòng `>` dưới hai giỏ; câu sau là lượt trước.)* Ảnh giỏ: "Diggers" lấy ô Học `explore_tunnels` (ụ đất kiến đùn), "Roots" lấy ô Học `explore_roots` (rễ cây trong đất). Ô `explore_humus` đã bốn chỗ (ô Học, câu q3, q5, từ `humus`), nên giỏ "Rotting things" lấy hình vẽ cành cây mục `tray_rotting_twig` của bài tám. Không trùng ảnh thẻ. Ảnh giỏ "Diggers" (ảnh chụp ụ đất) và thẻ kiến (hình vẽ đàn kiến bên tổ) cùng đề tài nhưng khác hình.
+> - Cả kệ là hình vẽ, cùng nét. Không có người, không có tay.
 > - SK-063: bỏ các món của góc "đất tốt" cũ (phân ủ, nước tưới gốc, rãnh thoát nước, đất nứt nẻ, vườn ngập, pin cũ).
 
 ### tray
 id: e0687e2f-1c36-4e33-a850-19c670454cc1
-type: build_tray
+type: sort_into_groups
 version: 2
-prompt.en: Find three kinds of life in soil
-prompt.vi: Tìm ba kiểu sự sống trong đất
-capacity: 3
-success_when: all_required_and_no_limit
-messages.start.en: Find a digger, some roots and something rotting.
-messages.start.vi: Em tìm một con vật đào đất, rễ cây và một thứ đang mục nhé.
-messages.full.en: No more room! Tap one to take it off.
-messages.full.vi: Hết chỗ rồi! Em chạm vào để bỏ ra nhé.
-messages.balanced.en: Great! Soil is full of life.
-messages.balanced.vi: Tuyệt! Trong đất đầy sự sống.
-messages.has_limited.en: That was never alive. It cannot rot into humus.
-messages.has_limited.vi: Thứ đó chưa từng sống, nên không mục thành mùn được.
-messages.missing.tray_diggers_group.en: You still need an animal that digs.
-messages.missing.tray_diggers_group.vi: Em còn thiếu một con vật đào đất.
-messages.missing.tray_roots_group.en: You still need some plant roots.
-messages.missing.tray_roots_group.vi: Em còn thiếu rễ cây.
-messages.missing.tray_rotting_group.en: You still need something rotting.
-messages.missing.tray_rotting_group.vi: Em còn thiếu một thứ đang mục.
+prompt.en: Sort the life you find in soil.
+prompt.vi: Em xếp những sự sống trong đất vào đúng giỏ nhé.
+messages.start.en: Is it a digger, a root, or a rotting thing?
+messages.start.vi: Đây là con vật đào đất, rễ cây, hay thứ đang mục?
+> 29/11 (SK-079, Duy chốt: màn giỏ Discoverer chỉ tự đọc `start`): `start` cũ "Look at each picture. Where does it belong?" không nói tiêu chí (cần `prompt` "Sort the life you find in soil."). Câu mới chín từ EN, gọi đúng ba nhóm. Chữ mới, cần clip.
+messages.done.en: Great! Soil is full of life.
+messages.done.vi: Tuyệt! Trong đất đầy sự sống.
+> `prompt` bảy từ, `start` hai câu bốn và bốn từ, `done` sáu từ. `done` giữ chữ `balanced` của khay cũ (clip có sẵn, chỉ đổi khoá). `start` không nêu tên giỏ. **Chạy lại `tts`** cho `prompt`, `start`.
+> Bỏ `capacity`, `success_when`, `messages.full`, `messages.has_limited`, `messages.missing.*`.
 
 #### group tray_diggers_group
 label.en: Diggers
 label.vi: Con vật đào đất
 color: cham
-role: required
+image.brief: Dùng lại hình `q2_dig` ở bài `dai-duong/sinh-vat-phu-du`. Từ khoá tìm ảnh (EN): ghost crab digging burrow sand
+image.alt.en: A crab digging a hole in the sand
+image.alt.vi: Con cua đang đào hang trên cát
+> Sửa 29/11 chiều (tester SK-071 "Lô nội dung 2" mục a): ảnh cũ ụ đất kiến đùn (ô Học `explore_tunnels`) cùng loài với thẻ đàn kiến bên tổ. Nay là con cua cát đang đào hang (ảnh của *Đại dương* bài 8): một con vật khác loài với cả hai thẻ (giun, kiến), thấy rõ việc **đào**, đúng tên giỏ. Không dùng ảnh chuột chũi của câu q3: câu đó cần chuột chũi là con vật mới (DOK 2). Lệch nhỏ: cua đào cát ở bờ biển, không đào đất vườn; tên giỏ "Diggers" · "Con vật đào đất" vẫn đúng với ý "con vật đào". Nếu PM muốn con vật đào đất vườn, cần hình vẽ mới (brief: một con dế dũi đang đào trong đất tơi, vẽ gần, cùng nét kệ; không tay, không chữ).
 
 #### group tray_roots_group
 label.en: Roots
 label.vi: Rễ cây
 color: gi_dong
-role: required
+image.brief: Dùng lại hình `explore_weathering` ở bài `da-va-dat/da-bi-bao-mon-theo-thoi-gian`. Từ khoá tìm ảnh (EN): banyan tree roots old stone wall
+image.alt.en: Tree roots over an old stone wall
+image.alt.vi: Rễ cây trùm lên bức tường đá cũ
+> Sửa 29/11 chiều (tester mục a): ảnh cũ rễ cây len trong đất (ô Học `explore_roots`) gần như cùng một hình với thẻ "Under a tree" (rễ cây toả trong đất). Nay là rễ cây trùm lên bức tường đá cũ (ô Học *Đá và đất* bài 6, bé đã gặp): vẫn là rễ, nhưng trên đá, không trong đất, khác hẳn hai thẻ rễ. `alt` chép đúng bài 6.
 
 #### group tray_rotting_group
 label.en: Rotting things
 label.vi: Thứ đang mục
 color: do_son
-role: required
-
-#### group tray_never_alive
-label.en: Never alive
-label.vi: Chưa từng sống
-color: nau_dat
-role: limit
+image.brief: Dùng lại hình `tray_rotting_twig` ở bài `da-va-dat/dat-gom-nhung-gi`. Từ khoá tìm ảnh (EN): rotting twig on ground moss
+image.alt.en: A rotting twig on the ground
+image.alt.vi: Cành cây mục trên mặt đất
+> Ba tên giỏ giữ như nhóm khay cũ.
 
 #### item tray_earthworm
 label.en: Earthworm
 label.vi: Giun đất
 group: tray_diggers_group
-image.brief: [hình vẽ] Một con giun đất hồng nâu bò trên mặt đất ẩm, vẽ gần, cùng nét với tám món kia của kệ; nền đất nâu; không có tay người, không có chữ.
+image.brief: [hình vẽ] Một con giun đất hồng nâu bò trên mặt đất ẩm, vẽ gần, cùng nét với năm thẻ kia của kệ; nền đất nâu; không có tay người, không có chữ.
 image.alt.en: An earthworm on damp soil
 image.alt.vi: Con giun đất trên đất ẩm
-
-#### item tray_string
-label.en: Nylon string
-label.vi: Sợi dây ni-lông
-group: tray_never_alive
-image.brief: [hình vẽ] Một đoạn dây ni-lông mảnh màu nâu nhạt nằm quăn queo trên mặt đất, trông hơi giống rễ cây, vẽ gần, cùng nét kệ; không có chữ, không có nhãn.
-image.alt.en: A thin string on the ground
-image.alt.vi: Sợi dây mảnh trên mặt đất
+feedback.en: What does this animal do under the ground?
+feedback.vi: Con vật này làm gì dưới lòng đất?
 
 #### item tray_tree_roots
-label.en: Tree roots
-label.vi: Rễ cây to
+label.en: Under a tree
+label.vi: Dưới gốc cây
 group: tray_roots_group
 image.brief: [hình vẽ] Mặt cắt đất dưới gốc một cái cây, rễ to rễ nhỏ toả xuống và sang hai bên, vẽ ngang, cùng nét kệ; không có người, không có chữ.
 image.alt.en: Tree roots spreading in the soil
 image.alt.vi: Rễ cây toả ra trong đất
+feedback.en: What spreads out under the tree?
+feedback.vi: Thứ gì toả ra dưới gốc cây?
 
 #### item tray_rotting_leaves
-label.en: Rotting leaves
-label.vi: Lá mục
+label.en: Old leaves
+label.vi: Đống lá cũ
 group: tray_rotting_group
 image.brief: Dùng lại hình `tray_rotting_leaves` ở bài `da-va-dat/dat-gom-nhung-gi`. Từ khoá tìm ảnh (EN): rotting leaves on soil close up
 image.alt.en: A pile of rotting leaves
 image.alt.vi: Một nắm lá mục
-
-#### item tray_rubber_band
-label.en: Rubber band
-label.vi: Dây chun
-group: tray_never_alive
-image.brief: [hình vẽ] Một sợi dây chun màu hồng nâu nằm cong trên mặt đất, trông hơi giống con giun, vẽ gần, cùng nét kệ; không có chữ.
-image.alt.en: A rubber band on the ground
-image.alt.vi: Dây chun trên mặt đất
+feedback.en: What is happening to these old leaves?
+feedback.vi: Những chiếc lá cũ này đang ra sao?
 
 #### item tray_ants
 label.en: Ants
@@ -370,31 +356,29 @@ group: tray_diggers_group
 image.brief: [hình vẽ] Một đàn kiến nhỏ bò quanh miệng tổ trên mặt đất, quanh miệng tổ có đất vụn đùn lên, vẽ gần; không có người, không có chữ. Từ khoá tìm ảnh (EN): ants nest entrance soil close up
 image.alt.en: Ants by their nest in the soil
 image.alt.vi: Đàn kiến bên tổ trong đất
+feedback.en: Look at the soil by the nest. Who moved it?
+feedback.vi: Em nhìn đất quanh tổ. Ai đã đưa đất lên?
 
 #### item tray_rotting_log
-label.en: Rotting log
-label.vi: Khúc gỗ mục
+label.en: Old log
+label.vi: Khúc gỗ cũ
 group: tray_rotting_group
 image.brief: [hình vẽ] Một khúc gỗ mục nằm trên mặt đất rừng, vỏ bong, gỗ nâu sẫm vỡ vụn thành bột ở một đầu, vẽ gần, cùng nét kệ; không có nấm to, không có người, không có chữ.
 image.alt.en: A crumbling old log on the ground
 image.alt.vi: Khúc gỗ mục vỡ vụn trên mặt đất
-
-#### item tray_plastic_bag
-label.en: Plastic bag
-label.vi: Túi ni-lông
-group: tray_never_alive
-image.brief: Dùng lại hình `tray_plastic_bag` ở bài `da-va-dat/dat-gom-nhung-gi`. Từ khoá tìm ảnh (EN): plastic bag litter on ground
-image.alt.en: A plastic bag on the ground
-image.alt.vi: Túi nhựa nằm trên đất
-> Nhãn VI "Túi ni-lông"; `alt` chép đúng gốc ("Túi nhựa"). Từ khoá chép theo câu q3 của bài tám (cùng hình).
+feedback.en: Why is this log crumbling into dust?
+feedback.vi: Vì sao khúc gỗ này vỡ vụn ra?
 
 #### item tray_grass_roots
-label.en: Grass roots
-label.vi: Rễ cỏ
+label.en: Pulled-up grass
+label.vi: Khóm cỏ vừa nhổ
 group: tray_roots_group
 image.brief: [hình vẽ] Một khóm cỏ vừa nhổ lên, chùm rễ trắng mảnh chằng chịt còn bám đất, vẽ gần, cùng nét kệ; không có tay, không có chữ.
 image.alt.en: A clump of grass with its roots
 image.alt.vi: Khóm cỏ còn nguyên chùm rễ
+feedback.en: What are the thin white parts at the bottom?
+feedback.vi: Những sợi trắng mảnh ở phía dưới là gì?
+> `feedback` sáu thẻ sáu tới chín từ EN, hỏi điều thấy trong hình (con vật làm gì, phần toả ra dưới đất, thứ đang vỡ vụn), không gọi tên giỏ.
 
 ## Quiz
 
@@ -473,7 +457,7 @@ label.en: leaves
 label.vi: lá cây
 feedback.en: Worms pull leaves down, but they do not dig them.
 feedback.vi: Giun kéo lá xuống đất, nhưng không đào ra lá.
-image.brief: Dùng lại hình `tray_dry_leaf` ở bài `da-va-dat/hoa-thach-hinh-thanh-the-nao`. Từ khoá tìm ảnh (EN): dry fallen leaf on ground top view
+image.brief: Dùng lại hình `explore_dead` ở bài `explorer/sinh-vat-song-o-dau/dang-song-da-chet-chua-tung-song`. Từ khoá tìm ảnh (EN): dry fallen leaf on ground top view
 image.alt.en: A dry fallen leaf
 image.alt.vi: Chiếc lá khô vừa rụng
 
@@ -749,29 +733,37 @@ image.alt.vi: Con giun đất trên đất ẩm
   - **Giữ:** `earthworm`, `tray_earthworm`, `tray_ants`, ba hình vẽ câu q4.
   - **Ảnh mới (bảy):** tổ kiến (`explore_tunnels`), rễ cây trong đất (`explore_roots`), mặt đất rừng lá mục, đất mùn (`explore_humus`), lỗ giun và đất đùn (`q2_tunnels`), kiến tha đất (`q3_ant`), chuột chũi (`q3_mole`), lớp lá rụng dày (câu q6).
   - **Ảnh thật khác brief (designer 22/11), giữ ảnh, `alt` đã sửa:** `explore_tunnels` (+ từ `tunnel`) là ụ đất kiến đùn quanh miệng tổ, không thấy kiến; `q2_tunnels` là một ụ đất giun đùn trên cỏ, lỗ bị cỏ che; `q3_ant` là kiến trên đất cạnh tổ, không thấy hạt đất trong hàm.
-  - **Hình tự vẽ mới (bảy):** mặt cắt đất có giun, kiến, rễ (`explore_living`); kệ: dây ni-lông, rễ cây to, dây chun, khúc gỗ mục, khóm rễ cỏ (cùng nét hình vẽ kệ cũ); túi ni-lông dùng lại hình vẽ bài tám.
+  - **Hình tự vẽ mới (bảy):** mặt cắt đất có giun, kiến, rễ (`explore_living`); kệ: dây ni-lông, rễ cây to, dây chun, khúc gỗ mục, khóm rễ cỏ (cùng nét hình vẽ kệ cũ); túi ni-lông dùng lại hình vẽ bài tám. *(SK-079: dây ni-lông, dây chun, túi ni-lông bỏ cùng ba món bẫy; designer không cần vẽ hai hình dây nếu chưa vẽ.)*
 - **Loại hình:** ô `explore_living`, kệ Chơi, câu q1, q4 là hình vẽ; ba ô Học sau, câu w1, w2, w3, q2, q3, q5, q6 là ảnh chụp. Một câu một kiểu hình. Hình không có chữ.
 - **Không có:** nấm to (để dành *Nấm*), cảnh lũ, hạn, đất nứt nẻ, pin, rác ngoài túi ni-lông.
-- **Dùng lại từ bài khác:** bài một `quarry`, `q1_rock`; bài bảy `tray_dry_leaf`; bài tám `soil`, `explore_organic`, `tray_rotting_leaves`, `tray_plastic_bag`, `q6`; bài chín `alluvial_soil`, `tray_coffee`, `tray_casuarina`, `q4_dark`, `q4_pale`, `q4_red`, `tray_desert`; *Khủng long* `q2_rice`, `tray_dragonfly`; *Hô hấp* bài một `w1`, `w1_balloon`, `w1_stone`.
+- **Màn giỏ (SK-079; đổi 29/11 chiều theo tester):** ảnh giỏ khác loài, khác vật với mọi thẻ: "Diggers" cua cát đào hang (*Đại dương* bài 8 `q2_dig`, ảnh chụp), "Roots" rễ cây trùm tường đá (bài 6 `explore_weathering`, ảnh chụp), "Rotting things" hình vẽ cành cây mục `tray_rotting_twig` của bài tám (ô `explore_humus` đã bốn chỗ). SK-079 bỏ ba món bẫy: dây ni-lông, dây chun (gốc ở bài này, không chỗ nào dùng lại) và túi ni-lông (dùng lại của bài tám; bài tám nay để gốc ở `q3_bag`).
+- **Số chỗ dùng mỗi ảnh trong bài** (luật 7 tối đa ba chỗ; SK-079, dự kiến theo brief, chốt sau khi chạy `images check`):
+
+  | Ảnh (gốc) | Chỗ dùng trong bài | Số chỗ |
+  | --- | --- | --- |
+  | `explore_tunnels` ụ đất kiến | ô Học, từ `tunnel` | 2 (29/11 chiều: không còn là giỏ) |
+  | `explore_roots` rễ trong đất | ô Học, q2 | 2 (29/11 chiều: không còn là giỏ) |
+  | `dai-duong/sinh-vat-phu-du` `q2_dig` cua cát đào hang | giỏ "Diggers" | 1 |
+  | `da-bi-bao-mon-theo-thoi-gian/explore_weathering` rễ trùm tường đá | giỏ "Roots" | 1 |
+  | `explore_humus` lá mục, mùn | ô Học, hình câu q3, q5, từ `humus` | 4 (quá ba từ trước SK-079, không do giỏ; chuyển SK-077) |
+  | `dat-gom-nhung-gi/tray_rotting_twig` cành mục | giỏ | 1 |
+  | `dat-gom-nhung-gi/tray_rotting_leaves` lá mục | thẻ, hình câu q1 | 2 |
+  | `tray_earthworm`, `tray_ants`, `tray_tree_roots`, `tray_rotting_log`, `tray_grass_roots` | thẻ | 1 mỗi ảnh |
+- **Dùng lại từ bài khác:** bài một `quarry`, `q1_rock`; lá khô `q2_leaves` (29/11: món gốc `tray_dry_leaf` của bài bảy đã bỏ ở SK-079, brief gốc chuyển về Explorer *Sinh vật sống ở đâu* bài ba `explore_dead`; designer trỏ `same_as` sang đó, hoặc chép mục nếu `same_as` không sang được nhóm tuổi khác); bài tám `soil`, `explore_organic`, `tray_rotting_leaves`, `tray_rotting_twig` (giỏ, SK-079), `q6`; bài chín `alluvial_soil`, `tray_coffee`, `tray_casuarina`, `q4_dark`, `q4_pale`, `q4_red`, `tray_desert`; *Khủng long* `q2_rice`, `tray_dragonfly`; *Hô hấp* bài một `w1`, `w1_balloon`, `w1_stone`.
 - **Gốc cho bài sau:** `earthworm` (bài mười một câu w1, bài mười hai câu q3); `explore_roots` (bài mười hai câu q3); `explore_humus` (bài mười hai câu q5, từ `humus`).
-- **Màu:** Học: Sống trong đất `vang_hoe`, Đường hầm `cham`, Rễ cây `gi_dong`, Mùn `do_son`. Chơi: Con vật đào đất `cham`, Rễ cây `gi_dong`, Thứ đang mục `do_son`, nhóm `limit` `nau_dat`.
+- **Màu:** Học: Sống trong đất `vang_hoe`, Đường hầm `cham`, Rễ cây `gi_dong`, Mùn `do_son`. Giỏ: Con vật đào đất `cham`, Rễ cây `gi_dong`, Thứ đang mục `do_son`.
 
 ## Ghi chú cho dev
 
 - **Block và format:**
   - Học: `explore_groups` (`explore`, bốn nhóm), `word_list` (`new_words`, ba từ core: earthworm, tunnel, humus).
-  - Chơi: `build_tray` (`tray`): ba chỗ, ba nhóm `required` mỗi nhóm hai món, một nhóm `limit` ba món, chín món.
+  - Chơi: `sort_into_groups` (`tray`, SK-079): ba giỏ cùng lúc (`tray_diggers_group`, `tray_roots_group`, `tray_rotting_group`), sáu thẻ (hai mỗi giỏ), không món bẫy; giỏ và thẻ có nhãn chữ EN/VI.
   - Khởi động: `single_choice` (w1 bốn lựa chọn, w3 ba lựa chọn), `true_false` (w2, Sai). DOK 1. `recall_from.lesson`: `da-va-dat/cac-loai-dat-o-viet-nam` (w1, w2), `ho-hap/vi-sao-ta-phai-tho` (w3, SK-063; có id).
   - Quiz: `single_choice` (q1, q4, q5; ba lựa chọn), `fill_blank_bank` (q2, ba thẻ), `multi_choice` (q3, bốn lựa chọn, ba đúng), `true_false` (q6 Đúng, `speaker: na`, `misconception: dead_leaves_rot_alone`). Bốn format.
 - **`version` (tester SK-063 N1, 22/11):** w1 2, w2 2 (gợi ý, giải thích), w3 2 (đổi cả câu), `explore` 2, `new_words` 2, `tray` 2, q1 2, q2 2, q3 2, q5 2, q6 2 (soạn lại). q4 giữ 1 (chữ không đổi).
 - **Id (SK-063):** giữ id bài, ba câu Khởi động, sáu câu Quiz, hai block, `new_words`, từ `earthworm`, `nutrient`, thẻ. Từ `tunnel`, `humus` mới, `id:` trống. Xoá từ `climate` (41cc0808…), `weather` (70605bf9…), `compost` (0e02d79c…). Misconception `dead_leaves_rot_alone` mới ở `_topic.md`.
 - **`tts`:** chạy lại gần hết bài (tên, Mục tiêu, ý chính, Học, Chơi, Quiz trừ q4, từ mới, câu w1, w2 phần đổi, cả câu w3).
-- **Màn Chơi, ví dụ để kiểm:**
-  - mở màn → `start`;
-  - Giun đất, Rễ cỏ, Lá mục → `balanced`;
-  - Dây chun → `has_limited`;
-  - Kiến, Rễ cây to, Giun đất (thiếu thứ đang mục) → `missing.tray_rotting_group`; rồi chạm Khúc gỗ mục → `full`; bỏ Giun đất, đặt Khúc gỗ mục → `balanced`.
-- **Dòng điều kiện màn Chơi:** "Cần đủ Con vật đào đất, Rễ cây, Thứ đang mục · Chưa từng sống".
+- **Màn Chơi, ví dụ để kiểm (`sort_into_groups`, SK-079):** mở màn → tự đọc `start`; Khóm cỏ vừa nhổ vào giỏ "Thứ đang mục" → thẻ trượt về kệ, hiện `feedback` "What are the thin white parts at the bottom?"; sai lần hai → giỏ "Rễ cây" sáng; Giun đất vào "Con vật đào đất" → thẻ vào giỏ, đọc tên giỏ; xếp hết sáu thẻ → `done`, mũi tên sang Quiz.
 - **Số từ EN trên một màn:** Học khoảng hai mươi tám (mục tiêu 10, hướng dẫn 3, bốn nhãn 5, câu dài nhất 10, ô Từ mới 3). Quiz nhiều chữ nhất: q3 (câu hỏi 6, hướng dẫn 5, bốn nhãn 5), q6 (khoảng mười sáu).
 - **Từ EN có thể ngoài Starters/Movers:** earthworm, tunnel, humus, nutrient, roots, rot, mole, dragonfly, rubber band, nylon, log, forest floor, alluvial soil, casuarina, quarry, balloon.
 - **Giọng đọc:** chuỗi VI không có chữ số, không ký hiệu, không dấu "—". Nghe thử EN "humus".

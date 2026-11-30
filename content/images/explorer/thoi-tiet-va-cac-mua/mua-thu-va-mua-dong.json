@@ -109,7 +109,7 @@
       "same_as": "tray.tray_hat",
       "lesson": "chuoi-thuc-an/chuoi-thuc-an-la-gi"
     },
-    "tray.tray_coat": {
+    "tray.tray_cold": {
       "same_as": "learn.explore.explore_cold",
       "lesson": "thoi-tiet-va-cac-mua/thoi-tiet-hom-nay"
     },
@@ -382,6 +382,10 @@
         "height": 1
       },
       "note": "SK-050 (designer 17/11): Chùm hoa sữa trắng ngà, lá dài xếp vòng quanh cành (Alstonia scholaris, trang gốc ghi đúng loài); không người, không chữ. Crop vuông."
+    },
+    "tray.tray_hot": {
+      "same_as": "learn.explore.explore_sunny",
+      "lesson": "thoi-tiet-va-cac-mua/thoi-tiet-hom-nay"
     }
   }
 }

@@ -171,7 +171,7 @@ sentence.en: Fins and a tail help fish swim.
 sentence.vi: Vây và đuôi giúp cá bơi.
 fact.en: Dolphins have fins, too, but they are mammals.
 fact.vi: Cá heo cũng có vây, nhưng cá heo là động vật có vú.
-> [CẦN KIỂM] Cá heo có vây nhưng là động vật có vú. Nguồn (đã mở 25/11): NOAA Ocean Service, "Is a dolphin a fish?", https://oceanservice.noaa.gov/facts/dolphin.html ("…dolphins are mammals, not fish."); NOAA Fisheries, "Common bottlenose dolphin", https://www.fisheries.noaa.gov/species/common-bottlenose-dolphin ("triangular dorsal fin").
+> Đã kiểm E2 (kiến thức phổ thông; nguồn NOAA ở bài 2 ô "Big and small"): Cá heo có vây nhưng là động vật có vú. Nguồn (đã mở 25/11): NOAA Ocean Service, "Is a dolphin a fish?", https://oceanservice.noaa.gov/facts/dolphin.html ("…dolphins are mammals, not fish."); NOAA Fisheries, "Common bottlenose dolphin", https://www.fisheries.noaa.gov/species/common-bottlenose-dolphin ("triangular dorsal fin").
 > `fact` mang ý của ví dụ ba ("a dolphin has fins, too") và nói rõ ý ghi chú cũ để ngỏ (cùng bộ phận không có nghĩa là cùng nhóm; ý chính ba). Bé đã học cá heo là động vật có vú ở bài hai, bốn, nên không thêm khái niệm mới. Luật 7: ảnh cá chép, không thấy cá heo. Chữ in mười lăm từ.
 image.brief: Dùng lại hình `explore_fish` ở bài `goi-ten-va-nhom-dong-vat/ca-va-luong-cu`. Từ khoá tìm ảnh (EN): common carp swimming underwater side view
 image.alt.en: A carp swimming
@@ -192,7 +192,7 @@ sentence.en: Each part helps the animal do a job.
 sentence.vi: Mỗi bộ phận giúp con vật làm một việc.
 fact.en: An elephant's trunk smells and grabs food.
 fact.vi: Vòi voi vừa để ngửi, vừa để lấy thức ăn.
-> [CẦN KIỂM] Voi dùng vòi để ngửi và để nhặt thức ăn. Nguồn (đã mở 25/11): National Geographic Kids, "African elephant", https://kids.nationalgeographic.com/animals/mammals/facts/african-elephant ("Like most noses, trunks are for smelling." · voi dùng vòi "picking a berry from the ground or plucking a single leaf off a tree"; sửa câu trích 25/11 theo tester lô 1); phụ: Animal Diversity Web, "Elephas maximus", https://animaldiversity.org/accounts/Elephas_maximus/ ("use their trunk to reach out and smell things"). Trang NatGeo nói voi châu Phi, ADW nói voi châu Á (ảnh ô này).
+> Đã kiểm E2 (kiến thức phổ thông): Voi dùng vòi để ngửi và để nhặt thức ăn. Nguồn (đã mở 25/11): National Geographic Kids, "African elephant", https://kids.nationalgeographic.com/animals/mammals/facts/african-elephant ("Like most noses, trunks are for smelling." · voi dùng vòi "picking a berry from the ground or plucking a single leaf off a tree"; sửa câu trích 25/11 theo tester lô 1); phụ: Animal Diversity Web, "Elephas maximus", https://animaldiversity.org/accounts/Elephas_maximus/ ("use their trunk to reach out and smell things"). Trang NatGeo nói voi châu Phi, ADW nói voi châu Á (ảnh ô này).
 > `fact` mang ý của ví dụ một ("an elephant's trunk picks up food"), thêm điều bất ngờ (vòi để ngửi): câu w2 bài một *Cơ thể của em* ("Which animal uses its trunk to eat?") cần (ngoại lệ luật 4). Ảnh con voi dưới nước, thấy vòi: khớp. Chữ in mười lăm từ.
 image.brief: Dùng lại hình `explore_big_small` ở bài `goi-ten-va-nhom-dong-vat/dong-vat-co-vu`. Từ khoá tìm ảnh (EN): Asian elephant standing in water
 image.alt.en: An elephant in the water
@@ -217,7 +217,7 @@ term_keys: body_part, wing, fin
 
 ## Chơi
 
-> Xếp vào giỏ (`sort_into_groups`, SK-071 bước 1, 27/11, nháp AI): bé đếm chân rồi xếp sáu con vào ba giỏ: không có chân (rắn, cá chép), hai chân (gà mái, cò), bốn chân (mèo, ếch). Thẻ sai không vào giỏ; xếp hết sáu thẻ là xong.
+> Xếp vào giỏ (`sort_into_groups`, SK-071 bước 1, 27/11, nháp AI): bé đếm chân rồi xếp sáu con vào ba giỏ, theo thứ tự mở: hai chân (gà mái, cò), bốn chân (mèo, ếch), không có chân (rắn, cá chép). *(29/11 chiều: giỏ "No legs" chuyển từ đầu xuống cuối; xem dòng `>` ở giỏ đó.)* Thẻ sai không vào giỏ; xếp hết sáu thẻ là xong.
 > Dùng ngay ô "Legs" (`all_animals_four_legs`): bé phải đếm chân từng con, và tự đặt rắn, cá vào giỏ "No legs", gà, cò vào giỏ "Two legs". Giỏ lấy lại ý "đủ ba kiểu chân" mà SK-072 làm yếu đi. Đúng ý chính ba mới ("We can group animals by counting legs.").
 > **Bỏ hai món bẫy** (ghế đẩu, vịt cao su; nhóm "Not an animal"), theo Duy chốt 25/11. Ý phân biệt của bẫy cũ là "đồ vật có chân, đồ vật giống con vật thì không phải con vật". **Quiz bài này chưa có câu nào hỏi ý đó**: đề xuất ở SK-071 mục "Content-editor bước 1 (đợt 4)", không thêm câu.
 > **Khoá `tray_stool`, `tray_rubber_duck` hết trong bài**, mà bốn bài ở chủ đề khác "Dùng lại hình" hai khoá này (`chuoi-thuc-an/01`, `co-the-cua-em/01`, `/02`, `lon-len/01`). Hai brief gốc chép ở đây để các bài đó trỏ lại ở đợt 10; designer giữ nguyên hai mục `tray.tray_stool`, `tray.tray_rubber_duck` trong file chọn ảnh của bài này tới khi đợt 10 xong (ghi ở SK-071):
@@ -236,15 +236,6 @@ messages.start.vi: Em đếm chân của từng con vật nhé.
 messages.done.en: Great! Not every animal has four legs.
 messages.done.vi: Tuyệt! Đâu phải con nào cũng có bốn chân.
 > `done` giữ chữ `balanced` cũ: bé xếp xong là đã thấy đủ ba kiểu chân, câu luôn đúng và nhắc lại `all_animals_four_legs`. `prompt` sáu từ, `start` sáu từ, `done` bảy từ.
-
-#### group tray_none
-label.en: No legs
-label.vi: Không có chân
-color: cham
-image.brief: Dùng lại hình `tray_dolphin` ở bài `goi-ten-va-nhom-dong-vat/dong-vat-co-vu`. Từ khoá tìm ảnh (EN): dolphin jumping out of sea NOAA
-image.alt.en: A dolphin jumping out of the sea
-image.alt.vi: Cá heo nhảy lên khỏi mặt biển
-> Nhãn "No legs" · "Không có chân" là tên loại, không phải câu phủ định về đáp án.
 
 #### group tray_two
 label.en: Two legs
@@ -265,6 +256,16 @@ image.alt.en: A dog lying on the floor
 image.alt.vi: Chú chó nằm trên sàn nhà
 > SK-071 sau tester đợt 4 (28/11, PM chốt): ảnh voi cũ (`explore_big_small` qua `explore_special`, hai chặng) là hai con voi đứng dưới nước, nước ngập quá nửa chân: không đếm được bốn chân, lại có hai con. Đổi sang ảnh chó nằm của bài một, trỏ thẳng hình gốc. Chó không là thẻ của bài (thẻ: rắn, cá chép, gà mái, cò, mèo, ếch). Chó là lựa chọn sai q1 ("Which animal has wings?", `feedback` "A dog has four legs, no wings."): giỏ dạy đúng điều `feedback` đó nói, không lộ đáp án q1.
 > Designer kiểm ảnh (cắt gần 4:3, 28/11) thấy đủ bốn chân. Không thấy thì báo content-editor; phương án dự phòng là ảnh rùa đang bò (`q3_turtle` ở bài `khung-long/vi-sao-khung-long-bien-mat`, thấy chân), không dùng trâu (thẻ q4) hay cóc (giống thẻ ếch).
+
+#### group tray_none
+label.en: No legs
+label.vi: Không có chân
+color: cham
+image.brief: Dùng lại hình `tray_dolphin` ở bài `goi-ten-va-nhom-dong-vat/dong-vat-co-vu`. Từ khoá tìm ảnh (EN): dolphin jumping out of sea NOAA
+image.alt.en: A dolphin jumping out of the sea
+image.alt.vi: Cá heo nhảy lên khỏi mặt biển
+> Nhãn "No legs" · "Không có chân" là tên loại, không phải câu phủ định về đáp án.
+> **Thứ tự giỏ, đổi 29/11 chiều** (tester SK-071 "Lô nội dung 2" mục d; TEMPLATE: giỏ dễ thấy nhất đứng đầu): giỏ phủ định "No legs" chuyển từ đầu xuống **cuối**. Thứ tự mở: "Two legs" (đếm hai chân dễ nhất, gà mái đứng thấy rõ), "Four legs", "No legs". Bé vẫn phải đếm: lúc hai giỏ đầu mở, chạm rắn hay cá chép thì thẻ về kệ và bé nghe `feedback` ("Look along its body. Any legs?", "Look under its body. Any legs?"); chạm mèo, ếch lúc giỏ "Two legs" mở thì nghe câu đếm chân. `start` "Count the legs on each animal." vẫn đúng.
 
 #### item tray_snake
 label.en: Snake
@@ -330,51 +331,53 @@ feedback.vi: Em đếm chân trước và chân sau của nó nhé.
 
 ## Quiz
 
+> Hình tư duy: spectrum (lộ trình ở `_topic.md`).
 > Sáu câu, dễ tới khó. DOK từ q1 tới q6: 1, 1, 1, 2, 2, 2. Ba format: `single_choice` (q1, q3, q5, q6; ba lựa chọn), `true_false` (q2), `order_sequence` (q4).
-> Mọi lựa chọn là một con vật cả con; câu hỏi nói tới bộ phận, bé nhìn bộ phận trên hình con vật. Không có lựa chọn là ảnh cận một bộ phận rời (khó nhận ra với bé năm tuổi).
+> Mọi lựa chọn là một con vật cả con; câu hỏi nói tới bộ phận, bé nhìn bộ phận trên hình con vật. Không có lựa chọn là ảnh cận một bộ phận rời (khó nhận ra với bé năm tuổi). Từ E2 (29/11 tối) câu q1, q3 có nhãn lựa chọn là tên bộ phận (wings, shell, legs; fins, legs, wings), ảnh vẫn là cả con.
 
 ### q1
 id: 152a9573-b69b-46d5-a86f-e5ba389074be
 format: single_choice
 version: 1
 dok: 1
-prompt.en: Which animal has wings?
-prompt.vi: Con nào có cánh?
+prompt.en: Which body part helps a bird fly?
+prompt.vi: Bộ phận nào giúp chim bay?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
 image.alt.en: A bamboo fence in a garden
 image.alt.vi: Hàng rào tre trước khu vườn
-hint.en: Look for a beak and feathers.
-hint.vi: Em tìm con có mỏ và lông vũ nhé.
-explanation_correct.en: Yes! A duck flaps its wings to fly.
-explanation_correct.vi: Đúng rồi! Vịt vỗ hai cánh để bay.
-explanation_wrong.en: The answer is the duck. It has wings.
-explanation_wrong.vi: Đáp án là con vịt. Vịt có cánh.
+hint.en: Think of a bird up in the sky.
+hint.vi: Em nghĩ tới con chim bay trên trời nhé.
+explanation_correct.en: Yes! Birds flap their wings to fly.
+explanation_correct.vi: Đúng rồi! Chim vỗ cánh để bay.
+explanation_wrong.en: The answer is wings. Wings help birds fly.
+explanation_wrong.vi: Đáp án là đôi cánh. Cánh giúp chim bay.
+> E2 (content-editor 29/11 tối, nháp AI; SK-082 danh sách E2 #1 bài 5 · q1): câu cũ "Which animal has wings?" (vịt, cóc, chó) đổi sang hỏi bộ phận, để từ core `wing` là nhãn đáp án và `body part` ở câu hỏi. Giữ ô q1, `single_choice`, DOK 1 (nhớ lại ô "Wings"). Như luật của bài, mỗi lựa chọn là ảnh cả con; nhãn là bộ phận bé nhìn thấy trên con đó. Bỏ hai lựa chọn vịt, cóc (đều dùng lại ảnh, không chỗ nào trỏ khoá `q1_duck`, `q1_toad` của bài này).
 
-#### option q1_duck
+#### option q1_wings
 correct: true
-label.en: duck
-label.vi: con vịt
+label.en: wings
+label.vi: đôi cánh
 image.brief: Dùng lại hình `w1_duck` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): duck standing pond bank
 image.alt.en: A duck standing on the grass
 image.alt.vi: Con vịt đứng trên bãi cỏ
+> Ảnh vịt (như lựa chọn đúng cũ), không dùng ảnh cò bay của ô "Wings": ảnh cò đã ba chỗ trong bài (ô Học, thẻ Chơi, từ `wing`). Ảnh vịt nay hai chỗ (giỏ "Two legs", câu này).
 
-#### option q1_toad
+#### option q1_shell
 correct: false
-feedback.en: A toad has four legs, no wings.
-feedback.vi: Con cóc có bốn chân, không có cánh.
-label.en: toad
-label.vi: con cóc
-image.brief: Dùng lại hình `tray_toad` ở bài `goi-ten-va-nhom-dong-vat/ca-va-luong-cu`. Từ khoá tìm ảnh (EN): Asian common toad Duttaphrynus melanostictus ground
-image.alt.en: A toad on the ground
-image.alt.vi: Con cóc trên mặt đất
-> SK-077 phần C (đợt 4): lựa chọn thằn lằn đổi sang con cóc (bài bốn). Ảnh thằn lằn hiện ba lần trong lượt (q1, q3, q6; tối đa hai). Cóc cũng bốn chân, không cánh, nên câu vẫn hỏi đúng một điều.
+feedback.en: A shell keeps a turtle safe.
+feedback.vi: Mai cứng che chở cho con rùa.
+label.en: shell
+label.vi: cái mai
+image.brief: Dùng lại hình `q3_turtle` ở bài `khung-long/vi-sao-khung-long-bien-mat`. Từ khoá tìm ảnh (EN): freshwater turtle walking side view scaly legs
+image.alt.en: A turtle walking
+image.alt.vi: Con rùa đang bò
 
 #### option q1_dog
 correct: false
-feedback.en: A dog has four legs, no wings.
-feedback.vi: Con chó có bốn chân, không có cánh.
-label.en: dog
-label.vi: con chó
+feedback.en: Legs help a dog walk and run.
+feedback.vi: Chân giúp chó đi và chạy.
+label.en: legs
+label.vi: chân
 image.brief: Dùng lại hình `explore_pets` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): yellow dog lying porch Vietnam
 image.alt.en: A dog lying on the floor
 image.alt.vi: Chú chó nằm trên sàn nhà
@@ -404,46 +407,48 @@ id: cd7d9540-f6b6-4d0b-8d35-71ae6a88facb
 format: single_choice
 version: 1
 dok: 1
-prompt.en: Which animal has a hard shell?
-prompt.vi: Con nào có mai cứng?
+prompt.en: Fish swim fast. What do they use?
+prompt.vi: Cá bơi nhanh lắm. Cá bơi bằng gì?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
 image.alt.en: A bamboo fence in a garden
 image.alt.vi: Hàng rào tre trước khu vườn
-hint.en: Look at each animal's back.
-hint.vi: Em nhìn lưng của từng con nhé.
-explanation_correct.en: Yes! A turtle's shell keeps it safe.
-explanation_correct.vi: Đúng rồi! Mai cứng che chở cho con rùa.
-explanation_wrong.en: The answer is the turtle. It has a shell.
-explanation_wrong.vi: Đáp án là con rùa. Rùa có mai cứng.
-> Ba lựa chọn khác bài ba q5 (ếch, rùa, mèo), để bé không nhớ vị trí: ở đây là thằn lằn, rùa, gà mái. Thằn lằn và rùa cùng là bò sát, nên câu hỏi về bộ phận, không về nhóm.
+hint.en: Look at the sides and back of a fish.
+hint.vi: Em nhìn hai bên và trên lưng con cá nhé.
+explanation_correct.en: Yes! Fins help fish swim.
+explanation_correct.vi: Đúng rồi! Vây giúp cá bơi.
+explanation_wrong.en: The answer is fins. Fish swim with fins.
+explanation_wrong.vi: Đáp án là vây. Cá bơi bằng vây.
+> E2 (content-editor 29/11 tối, nháp AI; SK-082 danh sách E2 #1 bài 5 · q3): câu cũ "Which animal has a hard shell?" (thằn lằn, rùa, gà mái; ý một) đổi sang ý hai (mỗi bộ phận một việc), để từ core `fin` là nhãn đáp án. Giữ ô q3, `single_choice`, DOK 1 (nhớ lại ô "Fins and tail"). Mỗi lựa chọn là ảnh cả con, nhãn là bộ phận con đó dùng để di chuyển. Ếch bơi bằng chân thật, nên lựa chọn "chân" đúng với con ếch mà sai với cá (`feedback` nói rõ). Câu q2 cùng ý ("A fish uses legs to swim.", Sai) hỏi theo chiều ngược, ở dạng Đúng/Sai; câu này bé phải chọn tên bộ phận. Mai rùa chuyển sang lựa chọn sai của câu q1. Bỏ ba lựa chọn cũ (đều dùng lại ảnh, không chỗ nào trỏ khoá `q3_*` của bài này).
 
-#### option q3_lizard
-correct: false
-feedback.en: A lizard has scaly skin, no shell.
-feedback.vi: Thằn lằn có da vảy, không có mai.
-label.en: lizard
-label.vi: thằn lằn
-image.brief: Dùng lại hình `w3_lizard` ở bài `khung-long/khung-long-la-gi`. Từ khoá tìm ảnh (EN): common sun skink Eutropis multifasciata on rock
-image.alt.en: A lizard on a rock
-image.alt.vi: Con thằn lằn trên hòn đá
-
-#### option q3_turtle
+#### option q3_fins
 correct: true
-label.en: turtle
-label.vi: con rùa
-image.brief: Dùng lại hình `q3_turtle` ở bài `khung-long/vi-sao-khung-long-bien-mat`. Từ khoá tìm ảnh (EN): freshwater turtle walking side view scaly legs
-image.alt.en: A turtle walking
-image.alt.vi: Con rùa đang bò
+label.en: fins
+label.vi: vây
+image.brief: Dùng lại hình `q1_perch` ở bài `goi-ten-va-nhom-dong-vat/ca-va-luong-cu`. Từ khoá tìm ảnh (EN): climbing perch Anabas testudineus live
+image.alt.en: A climbing perch in water
+image.alt.vi: Con rô đồng dưới nước
+> Ảnh cá rô đồng, không dùng ảnh cá chép: cá chép đã ba chỗ trong bài (ô Học, thẻ Chơi, lựa chọn q5). Ảnh rô đồng nay hai chỗ trong lượt (câu này hỏi vây; thẻ q4 hỏi số chân). Ảnh ếch hai chỗ trong lượt (câu này; lựa chọn q5), hai điều khác nhau.
 
-#### option q3_hen
+#### option q3_legs
 correct: false
-feedback.en: A hen has soft feathers, no shell.
-feedback.vi: Gà mái có lông vũ, không có mai.
-label.en: hen
-label.vi: con gà mái
-image.brief: Dùng lại hình `w3_hen` ở bài `khung-long/khung-long-la-gi`. Từ khoá tìm ảnh (EN): brown hen standing farmyard side view
-image.alt.en: A hen in a yard
-image.alt.vi: Con gà mái trong sân
+feedback.en: A frog swims with its legs. Fish have no legs.
+feedback.vi: Ếch bơi bằng chân. Cá không có chân.
+label.en: legs
+label.vi: chân
+image.brief: Dùng lại hình `q4_frog` ở bài `khung-long/khung-long-la-gi`. Từ khoá tìm ảnh (EN): rice field frog Hoplobatrachus front view
+image.alt.en: A frog seen from the front
+image.alt.vi: Con ếch nhìn từ phía trước
+
+#### option q3_wings
+correct: false
+feedback.en: A sparrow uses its wings to fly.
+feedback.vi: Chim sẻ dùng cánh để bay.
+label.en: wings
+label.vi: đôi cánh
+image.brief: Dùng lại hình `tray_sparrow` ở bài `ho-hap/vi-sao-ta-phai-tho`. Từ khoá tìm ảnh (EN): Eurasian tree sparrow perched branch
+image.alt.en: A sparrow on a branch
+image.alt.vi: Chim sẻ đậu trên cành
+> Ảnh chim sẻ nay hai chỗ trong bài (câu w1, câu này); câu q6 dùng ảnh chim sẻ riêng.
 
 ### q4
 id: 0729c27b-d45b-4417-951a-9c0eb336a819
@@ -476,7 +481,7 @@ image.alt.vi: Con trâu gặm cỏ
 #### item q4_perch
 label.en: climbing perch
 label.vi: cá rô đồng
-image.brief: Dùng lại hình `tray_perch` ở bài `goi-ten-va-nhom-dong-vat/ca-va-luong-cu`. Từ khoá tìm ảnh (EN): climbing perch Anabas testudineus live
+image.brief: Dùng lại hình `q1_perch` ở bài `goi-ten-va-nhom-dong-vat/ca-va-luong-cu`. Từ khoá tìm ảnh (EN): climbing perch Anabas testudineus live
 image.alt.en: A climbing perch in water
 image.alt.vi: Cá rô đồng dưới nước
 
@@ -691,11 +696,13 @@ image.alt.vi: Chim bói cá đậu trên cành
   | `tray_perch` cá rô đồng (bài bốn) | q4_perch | 1 | 1 |
   | các ảnh còn lại (chim sẻ hai ảnh, gà mái q3, chim cánh cụt, trâu gặm cỏ, vây cá, bàn chân, chim bói cá, cảnh câu hỏi) | một chỗ mỗi ảnh | 1 | ≤ 1 |
 
+  E2 (29/11 tối): câu q1, q3 đổi. Khoá mới, đều dùng lại ảnh có sẵn: `q1_wings` (vịt `w1_duck`), `q1_shell` (rùa `q3_turtle` *Khủng long*), `q3_fins` (rô đồng `q1_perch` bài bốn), `q3_legs` (ếch `q4_frog` *Khủng long*), `q3_wings` (chim sẻ `tray_sparrow` *Hô hấp*). Khoá bỏ: `q1_duck`, `q1_toad`, `q3_lizard`, `q3_turtle`, `q3_hen`. Bảng trên chưa cập nhật số chỗ; vịt, ếch, rô đồng mỗi ảnh hai chỗ trong lượt.
+
 ## Ghi chú cho dev
 
 - **Block và format:**
   - Học: `explore_groups` (bốn nhóm), `word_list` (body part, wing, fin).
-  - Chơi: `sort_into_groups` (SK-071 đợt 4): ba giỏ (`tray_none`, `tray_two`, `tray_four`), sáu thẻ, không món bẫy.
+  - Chơi: `sort_into_groups` (SK-071 đợt 4): ba giỏ (`tray_two`, `tray_four`, `tray_none`, theo thứ tự mở; đổi 29/11 chiều), sáu thẻ, không món bẫy.
   - Khởi động: `single_choice` (w1, ba lựa chọn, ôn bài bốn), `true_false` (w2 Đúng, ôn bài hai).
   - Quiz: `single_choice` (q1, q3, q5, q6), `true_false` (q2 Sai), `order_sequence` (q4). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`all_animals_four_legs`).
 - **Vị trí đáp án đúng:** hết hiệu lực 15/11 (SK-047, app xáo lựa chọn và thẻ xếp thứ tự). q4 thứ tự đúng: cá rô đồng, chim cánh cụt, trâu.

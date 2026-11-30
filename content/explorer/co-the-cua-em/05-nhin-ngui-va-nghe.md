@@ -8,6 +8,7 @@ est_minutes: 6
 sensitive: false
 archived: false
 ai_draft: true
+thinking_tool: cluster
 ---
 
 ## Tiêu đề
@@ -100,7 +101,7 @@ feedback_false.vi: Khuỷu tay gập lại khi em đánh răng.
 ## Học
 
 > Bốn ô: ba ô "nhận ra" (mắt thấy màu, to nhỏ, hình dạng; mũi nhận ra mùi bánh mì; tai nhận ra tiếng gà gáy), rồi ô "Keep safe" gom ba dấu hiệu nguy hiểm theo ba giác quan và việc phải làm.
-> Ô "Keep safe" cố ý không dùng `do_son`, để khỏi trùng màu nhóm bẫy "Not a danger" ở kệ Chơi.
+> Ô "Keep safe" cố ý không dùng `do_son` (từ SK-071, Chơi không còn nhóm bẫy; hai giỏ `cham`, `vang_hoe`).
 > SK-070 lô 2 (26/11, nháp AI): mỗi ô có thêm `fact`; ô có `fact` thì app không đọc `examples`. Ô "Keep safe" có ba lời dặn ở ví dụ (khói thì báo người lớn, còi xe thì tránh đường, đèn đỏ thì dừng) và ý chính ba ("Stay away and tell a grown-up.") chỉ ở các ví dụ đó. `fact` ô "Keep safe" mang việc phải làm ("Move away from danger, then tell a grown-up."; ngoại lệ hai luật 4, luật 5), không gọi tên khói, còi hay mùi khét để câu q4, q5 (DOK 2) vẫn phải nhận ra dấu hiệu. Câu q3 (đèn đỏ là dừng, DOK 1) dựa vào hiểu biết đời thường và gợi ý "waiting at the crossroads"; câu q1 (tiếng mưa trên mái) loại trừ hai thứ không phát ra tiếng. Bảng hệ quả ở SK-070 mục "Content-editor lô 2".
 
 ### explore
@@ -183,7 +184,7 @@ sentence.vi: Giác quan báo cho em biết có nguy hiểm.
 fact.en: Move away from danger, then tell a grown-up.
 fact.vi: Em tránh xa chỗ nguy hiểm, rồi báo cho người lớn.
 > [CẦN KIỂM] Lời dặn an toàn cho trẻ nhỏ: thấy khói, mùi khét hay dấu hiệu nguy hiểm thì tránh xa và báo người lớn, không tự xử lý. Nguồn (đã mở 26/11): US Fire Administration (FEMA), "Children", https://www.usfa.fema.gov/prevention/home-fires/at-risk-audiences/children/ ("Stay low and get to your exit if you smell or see smoke" · "If you find matches or lighters, tell an adult."); KidsHealth (Nemours), "Fire Safety", https://kidshealth.org/en/kids/fire-safety.html ("Never go back into a burning building once safely outside."). **Đỡ một phần:** lời khuyên an toàn, hai trang chỉ nói khói, lửa; không có câu chung "tránh xa rồi báo người lớn". Giữ vì mang ý chính ba của bài (ticket mục "Chốt nguồn 26/11"; PM chốt 26/11, Quyết định 26–29: giữ cả ba câu an toàn của #6, Quyết định 29).
-> **Ngoại lệ ghi ở TEMPLATE** (ngoại lệ hai luật 4) và luật 5: ý chính ba ("Stay away and tell a grown-up.") trước chỉ ở ba ví dụ ô này; câu chính phải giữ ý chính hai. `fact` nói cụ thể thứ tự việc làm (tránh xa rồi báo), không chép chữ ý chính. Không gọi tên khói, còi, mùi khét (câu q4, q5 là DOK 2). Không cảnh cháy, tai nạn. Khớp lời `balanced` kệ Chơi ("Now tell a grown-up.").
+> **Ngoại lệ ghi ở TEMPLATE** (ngoại lệ hai luật 4) và luật 5: ý chính ba ("Stay away and tell a grown-up.") trước chỉ ở ba ví dụ ô này; câu chính phải giữ ý chính hai. `fact` nói cụ thể thứ tự việc làm (tránh xa rồi báo), không chép chữ ý chính. Không gọi tên khói, còi, mùi khét (câu q4, q5 là DOK 2). Không cảnh cháy, tai nạn. Khớp lời `done` của Chơi ("Notice danger, then tell a grown-up.", SK-071; trước là `balanced` "Now tell a grown-up.").
 image.brief: Dùng lại hình `explore_smoke` ở bài `ho-hap/giu-phoi-khoe`. Từ khoá tìm ảnh (EN): burning rice straw field smoke
 image.alt.en: Smoke from burning straw in a field
 image.alt.vi: Khói đốt rơm rạ trên cánh đồng
@@ -205,50 +206,40 @@ term_keys: smell, sound, danger
 
 ## Chơi
 
-> Bé tìm ba dấu hiệu nguy hiểm, mỗi giác quan một dấu hiệu: đèn đỏ (nhìn), mùi khét (ngửi), còi xe cứu thương (nghe). Đạt khi khay có đủ ba dấu hiệu nguy hiểm (`fill_no_limit`, SK-072); món an toàn bị từ chối, không lên khay.
-> Mỗi món bẫy cùng giác quan với một nhóm bắt buộc nhưng vô hại: bánh mì thơm cạnh bánh mì cháy, hoa nhài cạnh mùi khét, gà gáy cạnh còi, cầu vồng cạnh đèn đỏ. Bé phải nghĩ "có nguy hiểm không", không chọn theo giác quan. Sửa `senses_not_for_safety`.
-> Bảy món, cả kệ ảnh chụp.
+> Xếp vào giỏ (`sort_into_groups`, SK-071 bước 2, 29/11, nháp AI; chế độ từng giỏ một): hai giỏ, "Danger" · "Nguy hiểm" (đèn đỏ, mùi khét, còi xe cứu thương) và "Safe" · "An toàn" (bánh mì mới nướng, gà gáy, cầu vồng). Sáu thẻ, ba và ba. Thẻ sai không vào giỏ; xếp hết sáu thẻ là xong.
+> **Lệch luật "mỗi nhóm `required` một giỏ" (PM chốt qua đêm, Duy xem lại):** ba nhóm cũ "See / Smell / Hear" mỗi nhóm một thẻ, chia theo giác quan; ý chính hai ("Senses warn us about danger.", sửa `senses_not_for_safety`) nằm ở ranh giới với nhóm `limit` cũ "Not a danger", nên nhóm đó **thành giỏ thật**, ba nhóm cũ gộp thành giỏ "Danger". Mọi thẻ có giỏ, không có món bẫy.
+> Mỗi giác quan có một thẻ ở mỗi giỏ (nhìn: đèn đỏ, cầu vồng; ngửi: mùi khét, bánh mì thơm; nghe: còi, gà gáy): bé phải nghĩ "có nguy hiểm không", không xếp theo giác quan. Thẻ hoa nhài bỏ (đã có một mùi an toàn).
+> Ảnh giỏ "Danger" là khói rơm rạ của ô "Keep safe" (`explore_smoke`), khác mọi thẻ. Ảnh giỏ "Safe" là quả xoài chín của ô "See" (`explore_join`), khác mọi thẻ.
+> Thứ tự giỏ: "Danger" trước (ý của bài; ba thẻ an toàn bị từ chối và nghe câu gợi ý); "Safe" là giỏ cuối.
 
 ### tray
 id: 0cd65969-998c-45a5-b666-651de124205a
-type: build_tray
+type: sort_into_groups
 version: 1
-prompt.en: Find three danger signs
-prompt.vi: Tìm ba dấu hiệu nguy hiểm
-capacity: 3
-success_when: fill_no_limit
-messages.start.en: Which ones warn you of danger?
-messages.start.vi: Thứ nào báo cho em biết có nguy hiểm?
-messages.balanced.en: Well done! Now tell a grown-up.
-messages.balanced.vi: Giỏi lắm! Giờ em báo cho người lớn nhé.
-messages.has_limited.en: That one is safe, not a danger.
-messages.has_limited.vi: Thứ này an toàn, không nguy hiểm.
-> Lời nhắn `has_limited` đúng với cả bốn món bẫy (bánh mì thơm, hoa nhài, gà gáy, cầu vồng đều an toàn). Lời `balanced` nhắc lại ý chính ba (báo người lớn).
-> SK-072: bỏ `messages.full`, `messages.missing.*`. `start` cũ "Find one to see, smell and hear." nêu ba nhóm, đã đổi. Kệ chỉ có ba món đúng (mỗi giác quan một món), nên khay đạt vẫn là đèn đỏ, mùi khét, còi xe cứu thương như trước; ý bài không mất.
+prompt.en: Put each picture in its basket.
+prompt.vi: Em xếp mỗi hình vào đúng giỏ nhé.
+messages.start.en: Which ones tell you to watch out?
+messages.start.vi: Thứ nào báo em phải cẩn thận?
+messages.done.en: Great! Notice danger, then tell a grown-up.
+messages.done.vi: Tuyệt! Thấy nguy hiểm thì em báo người lớn nhé.
+> `prompt` sáu từ, `start` bảy từ, `done` bảy từ EN. `done` nói lại ý chính hai, ba (giữ ý `balanced` cũ "Now tell a grown-up."). Lời `has_limited` cũ bỏ (khay SK-072).
 
-#### group tray_see
-label.en: See
-label.vi: Nhìn
+#### group tray_danger
+label.en: Danger
+label.vi: Nguy hiểm
 color: cham
-role: required
-
-#### group tray_smell
-label.en: Smell
-label.vi: Ngửi
-color: gi_dong
-role: required
-
-#### group tray_hear
-label.en: Hear
-label.vi: Nghe
-color: vang_hoe
-role: required
+image.brief: Dùng lại hình `explore_smoke` ở bài `ho-hap/giu-phoi-khoe`. Từ khoá tìm ảnh (EN): burning rice straw field smoke
+image.alt.en: Smoke from burning straw in a field
+image.alt.vi: Khói đốt rơm rạ trên cánh đồng
 
 #### group tray_safe
-label.en: Not a danger
-label.vi: Không nguy hiểm
-color: do_son
-role: limit
+label.en: Safe
+label.vi: An toàn
+color: vang_hoe
+image.brief: Dùng lại hình `explore_join` ở bài `nao-bo-va-giac-quan/giac-quan-gui-tin-ve-nao`. Từ khoá tìm ảnh (EN): ripe yellow mango whole plain background
+image.alt.en: A ripe yellow mango
+image.alt.vi: Quả xoài chín vàng
+> Hai tên giỏ một từ, đọc riêng như tấm biển. Màu không dùng `do_son` (đỏ dễ hiểu là "sai").
 
 #### item tray_bread
 label.en: Fresh bread
@@ -257,31 +248,29 @@ group: tray_safe
 image.brief: Dùng lại hình `explore_bread`. Từ khoá tìm ảnh (EN): Vietnamese baguette
 image.alt.en: Fresh bread
 image.alt.vi: Ổ bánh mì mới nướng
+feedback.en: Sniff! Does it smell yummy?
+feedback.vi: Em hít thử! Nó có thơm ngon không?
 
 #### item tray_siren
 label.en: Ambulance siren
 label.vi: Còi xe cứu thương
-group: tray_hear
+group: tray_danger
 image.brief: [ảnh] Cận cảnh dàn đèn còi ưu tiên trên nóc xe cứu thương, đèn đang sáng, nền trời; không chữ, số, logo, biểu tượng chữ thập đỏ, biển số, người, bệnh nhân; không cảnh tai nạn, bệnh viện; ảnh ngang có khoảng trống quanh dàn đèn (dùng ở khung vuông kệ Chơi và từ, thẻ ba lựa chọn năm hai câu q5). Từ khoá tìm ảnh (EN): ambulance light bar
 image.alt.en: The lights on an ambulance
 image.alt.vi: Đèn trên nóc xe cứu thương
-> Hình gốc của cả chủ đề. `alt` cố ý không có chữ "sound" (chữ của câu q5). Không biểu tượng chữ thập đỏ (biểu tượng được pháp luật bảo vệ).
-
-#### item tray_jasmine
-label.en: Jasmine
-label.vi: Hoa nhài
-group: tray_safe
-image.brief: Dùng lại hình `w2` ở bài `nao-bo-va-giac-quan/nao-dieu-khien-co-the`. Từ khoá tìm ảnh (EN): jasmine flowers white close up
-image.alt.en: White jasmine flowers
-image.alt.vi: Những bông hoa nhài trắng
+feedback.en: Listen! Who needs the road now?
+feedback.vi: Em nghe kìa! Ai đang cần đường đi?
+> Hình gốc của cả chủ đề: giữ là thẻ, khoá không đổi (câu q5, từ `siren` trỏ tới). `alt` cố ý không có chữ "sound" (chữ của câu q5). Không biểu tượng chữ thập đỏ (biểu tượng được pháp luật bảo vệ).
 
 #### item tray_red_light
 label.en: Red light
 label.vi: Đèn đỏ
-group: tray_see
+group: tray_danger
 image.brief: Dùng lại hình `q3` ở bài `nao-bo-va-giac-quan/giac-quan-gui-tin-ve-nao`. Từ khoá tìm ảnh (EN): traffic light red close up sky
 image.alt.en: A red traffic light
 image.alt.vi: Đèn giao thông màu đỏ
+feedback.en: What does this light tell you?
+feedback.vi: Đèn này bảo em làm gì nhỉ?
 
 #### item tray_rooster
 label.en: Rooster crowing
@@ -290,23 +279,31 @@ group: tray_safe
 image.brief: Dùng lại hình `w1` ở bài `nao-bo-va-giac-quan/nao-dieu-khien-co-the`. Từ khoá tìm ảnh (EN): rooster crowing farm yard
 image.alt.en: A rooster crowing
 image.alt.vi: Con gà trống đang gáy
+feedback.en: Listen. It just says good morning!
+feedback.vi: Em nghe nhé. Nó chỉ chào buổi sáng thôi!
 
 #### item tray_burnt
 label.en: Burning smell
 label.vi: Mùi khét
-group: tray_smell
+group: tray_danger
 image.brief: [ảnh] Một lát bánh mì nướng cháy đen một phần trên đĩa, chụp gần; không còn khói, không lửa, không lò hay máy nướng, không người, không chữ; ảnh ngang có khoảng trống quanh đĩa (dùng ở khung vuông kệ Chơi, thẻ ba lựa chọn năm hai câu q4 và hình câu đúng sai bốn ba ở bài 6). Từ khoá tìm ảnh (EN): burnt toast plate
 image.alt.en: A burnt slice of bread
 image.alt.vi: Lát bánh mì cháy đen
-> Hình gốc của cả chủ đề (bài 6 câu w1 dùng lại). `alt` cố ý không có chữ "smell" (chữ của câu q4). Bánh mì cháy đã nguội, không đồ nóng đang dùng.
+feedback.en: Sniff. Is something burning?
+feedback.vi: Em hít thử. Có gì đang cháy không?
+> Hình gốc của cả chủ đề (câu q4 và bài 6 câu w1 dùng lại): giữ là thẻ, khoá không đổi. `alt` cố ý không có chữ "smell" (chữ của câu q4). Bánh mì cháy đã nguội, không đồ nóng đang dùng.
 
 #### item tray_rainbow
 label.en: Rainbow
 label.vi: Cầu vồng
 group: tray_safe
-image.brief: Dùng lại hình `tray_rainbow` ở bài `nao-bo-va-giac-quan/giac-quan-gui-tin-ve-nao`. Từ khoá tìm ảnh (EN): rainbow over green rice field
+image.brief: Dùng lại hình `q1_rainbow`. Từ khoá tìm ảnh (EN): rainbow over green rice field
 image.alt.en: A rainbow over green fields
 image.alt.vi: Cầu vồng trên cánh đồng xanh
+feedback.en: Look! Is it pretty, or scary?
+feedback.vi: Em nhìn xem! Nó đẹp hay đáng sợ?
+> `feedback` bốn tới sáu từ EN, chỉ việc cần làm (nghe, hít, nhìn) và câu hỏi gợi nghĩ, không chứa chữ của tên giỏ đúng ở EN lẫn VI ("danger", "safe"; "nguy hiểm", "an toàn"). Ba thẻ giỏ cuối (bánh mì, gà gáy, cầu vồng) là ba thẻ bé có thể chạm sai khi giỏ "Danger" mở: câu gợi ý nói đây là điều dễ chịu. Ba thẻ giỏ đầu không bao giờ sai ở chế độ từng giỏ một.
+> Bỏ thẻ `tray_jasmine` (dùng lại `w2`, không bài nào trỏ khoá này). Đã grep cả `content/`: `tray_burnt` (bài 6 w1), `tray_siren` (q5, từ `siren`) còn là thẻ; `q1_rainbow` vẫn là nơi giữ brief cầu vồng.
 
 ## Quiz
 
@@ -338,9 +335,10 @@ feedback.en: You see a rainbow's colours with your eyes.
 feedback.vi: Em nhìn thấy màu cầu vồng bằng mắt.
 label.en: rainbow
 label.vi: cầu vồng
-image.brief: Dùng lại hình `tray_rainbow` ở bài `nao-bo-va-giac-quan/giac-quan-gui-tin-ve-nao`. Từ khoá tìm ảnh (EN): rainbow over green rice field
+image.brief: [ảnh] Một cầu vồng rõ màu vắt qua cánh đồng xanh (ruộng lúa hay ruộng rau) sau mưa, chụp rộng, ảnh ngang; không người, không nhà cao, không chữ. Cùng ảnh đã chọn cho món Chơi cũ `tray_rainbow` của *Não bộ và giác quan* bài ba (Discoverer; SK-079 bỏ món đó): cầu vồng trên ruộng khoai môn xanh ở Hawaii, phạm vi công cộng. Từ khoá tìm ảnh (EN): rainbow over green rice field
 image.alt.en: A rainbow over green fields
 image.alt.vi: Cầu vồng trên cánh đồng xanh
+> Sửa theo tester 29/11 (SK-079): đây là nơi giữ brief gốc của ảnh cầu vồng cho Explorer (món `tray_rainbow` ở *Não bộ và giác quan* bài ba đã bỏ). Kệ Chơi bài này, bài bốn và câu q1 *Bầu trời ngày và đêm* bài sáu trỏ về `q1_rainbow` ở bài này. Ảnh, nhãn, chữ không đổi; mục `q1.q1_rainbow` đã là bản chép đầy đủ.
 
 #### option q1_mango
 correct: false
@@ -386,8 +384,9 @@ id: 75032658-1c9f-4ca0-a834-58ad312139c6
 format: single_choice
 version: 1
 dok: 1
-prompt.en: Which light tells you to stop?
-prompt.vi: Đèn nào báo em dừng lại?
+prompt.en: Which light means danger, so you stop?
+prompt.vi: Đèn nào báo nguy hiểm, em phải dừng lại?
+> **E2 29/11 tối (SK-082 danh sách Quiz Explorer, #6 5·q3):** giữ ý 5.2, SC, DOK 1, hai lựa chọn và đáp án; `prompt` thêm từ `core` "danger" (trước "Which light tells you to stop?"). Bảy từ EN. Cần `tts` lại `prompt.en`, `prompt.vi` (id giữ: cùng câu, chỉ đổi chữ).
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
 image.alt.en: A bamboo fence in a garden
 image.alt.vi: Hàng rào tre trước khu vườn
@@ -613,12 +612,14 @@ image.alt.vi: Cái mũi
 - **Ảnh khó:** dàn đèn xe cứu thương sạch chữ và chữ thập đỏ; bánh mì không túi in chữ; bánh mì cháy không máy nướng; đèn xanh cùng bộ với đèn đỏ. Không có ảnh hợp lệ thì báo phiên chính để đổi món, không vẽ lẻ một hình giữa các ảnh của kệ.
 - **Crop riêng:** `explore_bread` dùng ở khung vuông, khung bốn ba (q2) và thẻ năm hai (q4); `tray_burnt` ở khung vuông và thẻ năm hai (q4), bài 6 khung bốn ba; `tray_siren` ở khung vuông và thẻ năm hai (q5); `q3_green` và `q3` đèn đỏ ở thẻ hai lựa chọn mười bảy mười. Hình ghép `explore_five` ở khung bốn ba (q6).
 - **An toàn:** không lửa gần, không nhà cháy, không tai nạn, không người bị thương, không bệnh viện; khói chỉ là khói rơm rạ ở xa.
-- **Màu:** Học: See `cham`, Smell `gi_dong`, Hear `vang_hoe`, Keep safe `nau_dat`. Chơi: Nhìn `cham`, Ngửi `gi_dong`, Nghe `vang_hoe`, Không nguy hiểm `do_son`.
+- **Màu:** Học: See `cham`, Smell `gi_dong`, Hear `vang_hoe`, Keep safe `nau_dat`. Chơi (giỏ, SK-071): Nguy hiểm `cham`, An toàn `vang_hoe`.
+- **Chơi từ SK-071 bước 2 (29/11, nháp AI):** hai giỏ. Giỏ "Danger" là ảnh khói rơm rạ `explore_smoke` (ô Keep safe); thẻ đèn đỏ, mùi khét, còi xe cứu thương. Giỏ "Safe" là ảnh xoài chín `explore_join` (ô See); thẻ bánh mì mới nướng, gà gáy, cầu vồng. Thẻ hoa nhài bỏ. Không cần ảnh mới. Mục chọn ảnh (designer): thêm `tray.tray_danger` (`same_as` `explore_smoke` của `ho-hap/giu-phoi-khoe`), `tray.tray_safe` (`same_as` `explore_join` của `nao-bo-va-giac-quan/giac-quan-gui-tin-ve-nao`), crop vuông; bỏ `tray.tray_jasmine` nếu không còn chỗ trỏ. Hai ảnh giỏ là ảnh chụp, như cả kệ.
+- **Số chỗ dùng mỗi ảnh (luật 7, sau SK-071; chốt sau `images check`):** `explore_smoke` (ô Keep safe, giỏ, từ `danger`) ba; `explore_join` (ô See, giỏ, q1_mango) ba; `tray_siren` (thẻ, q5, từ `siren`) ba; `tray_burnt` (thẻ, q4) hai; `q1_rainbow` (q1, thẻ) hai; `q3` đèn đỏ (thẻ, q3) hai; `w2` hoa nhài (q4, từ `smell`) hai (trước ba). Có từ trước, không do giỏ (SK-077): `explore_bread` (ô Smell, thẻ, q2, q4) bốn; `w1` gà trống (ô Hear, thẻ, q5, từ `sound`) bốn.
 
 ## Ghi chú cho dev
 
-- **Block và format:** Học `explore_groups` bốn nhóm + `word_list` (smell, sound, danger). Chơi `build_tray` ba chỗ, ba nhóm `required` (mỗi nhóm một món), một nhóm `limit` (bốn món), bảy món. Khởi động `single_choice` (w1, hai lựa chọn), `true_false` (w2 Đúng). Quiz `single_choice` (q1, q4, q5 ba lựa chọn; q3 hai lựa chọn), `true_false` (q2 Đúng, q6 Sai). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`senses_not_for_safety`). Không có `labels` ở câu `true_false`.
+- **Block và format:** Học `explore_groups` bốn nhóm + `word_list` (smell, sound, danger). Chơi `sort_into_groups` (SK-071 bước 2, từng giỏ một): hai giỏ (`tray_danger`, `tray_safe`, theo thứ tự mở), sáu thẻ (ba, ba), không món bẫy. Khởi động `single_choice` (w1, hai lựa chọn), `true_false` (w2 Đúng). Quiz `single_choice` (q1, q4, q5 ba lựa chọn; q3 hai lựa chọn), `true_false` (q2 Đúng, q6 Sai). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`senses_not_for_safety`). Không có `labels` ở câu `true_false`.
 - **Thứ tự trong file** (app xáo, SK-047): w1 đáp án chỗ một, q1 chỗ ba, q3 chỗ hai (trên hai), q4 chỗ một, q5 chỗ hai.
-- **Màn Chơi, ví dụ để kiểm (`fill_no_limit`, SK-072):** Đèn đỏ, Mùi khét, Còi xe cứu thương → `balanced`; Đèn đỏ, Mùi khét → `start`; kéo Gà gáy, Bánh mì mới nướng, Hoa nhài hay Cầu vồng vào khay → bị từ chối, đọc `has_limited`, khay không đổi.
+- **Màn Chơi, ví dụ để kiểm (`sort_into_groups`, từng giỏ một):** giỏ "Danger" mở trước. Chạm Gà gáy → thẻ lắc, về kệ, đọc "Listen. It just says good morning!". Chạm Bánh mì mới nướng lần hai → giỏ đầu có hai lần sai, ba thẻ đúng sáng lên. Chạm Đèn đỏ, Mùi khét, Còi xe cứu thương → giỏ đóng, giỏ "Safe" mở. Chạm ba thẻ còn lại → `messages.done` "Great! Notice danger, then tell a grown-up.", mũi tên sang Quiz.
 - **Khởi động trỏ bài khác:** w1 → `co-the-cua-em/nam-giac-quan-cua-em`, w2 → `co-the-cua-em/bo-phan-ben-ngoai-co-the` (bài 2 do biên tập viên khác viết song song; chạy `ids` cho bài 1 đến 4 trước bài này).
 - **Từ EN có thể ngoài Starters/Movers:** sense, senses, warn, danger, siren, ambulance, jasmine, lemongrass, rooster, crows, burnt, burning, smoke, grown-up, elbow, crossroads, cart, yummy, calm. Nghe thử giọng EN đọc "siren", "jasmine", "burnt bread"; VI "mùi khét", "còi xe cứu thương".

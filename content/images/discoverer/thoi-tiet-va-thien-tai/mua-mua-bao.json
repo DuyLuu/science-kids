@@ -62,7 +62,7 @@
       "lesson": "be-mat-trai-dat/dat-va-nuoc-tren-trai-dat"
     },
     "tray.tray_mountains": {
-      "same_as": "tray.tray_mountain",
+      "same_as": "q1.q1_mountain",
       "lesson": "be-mat-trai-dat/dat-va-nuoc-tren-trai-dat"
     },
     "tray.tray_cloud_tower": {
@@ -139,7 +139,7 @@
       "lesson": "be-mat-trai-dat/dat-va-nuoc-tren-trai-dat"
     },
     "q1.q1_mountain": {
-      "same_as": "tray.tray_mountain",
+      "same_as": "q1.q1_mountain",
       "lesson": "be-mat-trai-dat/dat-va-nuoc-tren-trai-dat"
     },
     "q1.q1_forest": {
@@ -331,6 +331,12 @@
       },
       "title": "The yard in a storm",
       "note": "Designer (agent) 11/11 vẽ bằng SVG, xuất JPEG 1024×768 (Duy 10/11 cho vẽ khi không có ảnh miễn phí hợp lệ); cùng nét hình tự vẽ của Hô hấp, Não bộ: màu chuyển nhẹ, bóng mềm, không viền đen, không chữ, không số, không nét mặt người; trẻ vẽ từ phía sau. SK-063 (designer 22/11): mục cũ, bài ba viết lại không còn chỗ này; giữ vì bài lưu kho an-toan-khi-co-bao-lu (q4) còn same_as tới."
+    },
+    "tray.tray_stronger": {
+      "same_as": "q3.q3_wind"
+    },
+    "tray.tray_weaker": {
+      "same_as": "learn.explore.explore_land"
     }
   }
 }

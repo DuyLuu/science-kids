@@ -116,7 +116,7 @@
       "same_as": "reward.almond_card",
       "lesson": "sinh-vat-song-o-dau/dang-song-da-chet-chua-tung-song"
     },
-    "tray.tray_big_trunk": {
+    "tray.tray_trunk": {
       "same_as": "learn.explore.explore_tree_trunk"
     },
     "tray.tray_cicada": {
@@ -218,30 +218,6 @@
       "same_as": "q6",
       "lesson": "goi-ten-va-nhom-dong-vat/dong-vat-co-vu"
     },
-    "q5.q5_young": {
-      "same_as": "q5.q5_seedlings",
-      "lesson": "sinh-vat-song-o-dau/vat-song-hay-khong-song"
-    },
-    "q5.q5_tree": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Terminalia_catappa_at_Plage_de_l%27Anse_de_Nogent_(1).jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/66/Terminalia_catappa_at_Plage_de_l%27Anse_de_Nogent_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Terminalia catappa at Plage de l'Anse de Nogent (1)",
-      "author": "Tournasol7",
-      "license": "CC BY 4.0",
-      "license_url": "https://creativecommons.org/licenses/by/4.0",
-      "note": "Designer (agent) 18/11, SK-051: bản cắt khung choice_3 của learn.explore.explore_tree.",
-      "crop": {
-        "left": 0.175,
-        "top": 0.3,
-        "width": 0.649,
-        "height": 0.4
-      }
-    },
-    "q5.q5_lotus": {
-      "same_as": "w1.w1_lotus",
-      "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha"
-    },
     "q6": {
       "source": "Wikimedia Commons",
       "source_url": "https://commons.wikimedia.org/wiki/File:Terminalia_catappa_at_Plage_de_l%27Anse_de_Nogent_(1).jpg",
@@ -322,6 +298,76 @@
         "width": 0.75,
         "height": 0.5
       }
+    },
+    "tray.tray_leaves": {
+      "same_as": "learn.explore.explore_flame_leaf",
+      "lesson": "cay-quanh-em/la-cay-nhieu-hinh-nhieu-co"
+    },
+    "tray.tray_root": {
+      "source": "Openverse/Flickr",
+      "openverse_id": "f7ad7577-8b72-492a-b1a4-0b44fd16ea00",
+      "source_url": "https://www.flickr.com/photos/94837166@N00/4945357350",
+      "file_url": "https://live.staticflickr.com/4127/4945357350_82e02f6d39_b.jpg",
+      "title": "9: Uprooted plant ready to be plated",
+      "author": "fra-NCIS",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "crop": {
+        "left": 0.08,
+        "top": 0.22,
+        "width": 0.84,
+        "height": 0.78
+      },
+      "note": "designer 29/11 đêm (SK-082 E2b): chép mục `learn.explore.explore_roots` ở discoverer/da-va-dat/the-nao-la-dat-tot (same_as không qua nhóm tuổi; brief `explore_roots`)."
+    },
+    "q5.q5_roots": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Exposed_tree_roots_along_Clearwater_River.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/84/Exposed_tree_roots_along_Clearwater_River.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Exposed tree roots along Clearwater River",
+      "author": "PinchyCC",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "crop": {
+        "left": 0.0,
+        "top": 0.2333,
+        "width": 1.0,
+        "height": 0.5333
+      },
+      "note": "designer 29/11 đêm (SK-082 E2b): bản cắt khung 5:2 (thẻ lựa chọn) của ảnh cay-quanh-em/cay-to-re-than-canh-la learn.explore.explore_roots; ghi đủ nguồn vì same_as không mang crop riêng."
+    },
+    "q5.q5_branches": {
+      "source": "Openverse/Flickr",
+      "openverse_id": "26302b91-645c-43bf-9c63-04cbb6cdceee",
+      "source_url": "https://www.flickr.com/photos/11211909@N00/51989672334",
+      "file_url": "https://live.staticflickr.com/65535/51989672334_b01784a4fe_b.jpg",
+      "title": "Mango tree",
+      "author": "corsi photo",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "crop": {
+        "left": 0.0,
+        "top": 0.35,
+        "width": 1.0,
+        "height": 0.3
+      },
+      "note": "designer 29/11 đêm (SK-082 E2b): bản cắt khung 5:2 (thẻ lựa chọn) của ảnh thoi-tiet-va-cac-mua/mua-mua-va-mua-kho reward.mango_card; ghi đủ nguồn vì same_as không mang crop riêng."
+    },
+    "q5.q5_trunk": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Trunk_and_top_of_a_bare_tree_in_Gullmarsskogen.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Trunk_and_top_of_a_bare_tree_in_Gullmarsskogen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "A thick tree trunk",
+      "author": "W.carter",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Trunk_and_top_of_a_bare_tree_in_Gullmarsskogen.jpg",
+      "crop": {
+        "left": 0.0,
+        "top": 0.3581,
+        "width": 1.0,
+        "height": 0.2829
+      },
+      "note": "designer 29/11 đêm (SK-082 E2b): bản cắt khung 5:2 (thẻ lựa chọn) của ảnh cay-quanh-em/cay-to-re-than-canh-la learn.explore.explore_tree_trunk; ghi đủ nguồn vì same_as không mang crop riêng."
     }
   }
 }

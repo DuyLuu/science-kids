@@ -130,7 +130,7 @@
       "same_as": "learn.explore.explore_fox",
       "lesson": "noi-song-tren-trai-dat/bac-cuc"
     },
-    "tray.tray_camel": {
+    "tray.tray_in_desert": {
       "same_as": "learn.explore.explore_camel"
     },
     "tray.tray_giraffe": {
@@ -208,38 +208,6 @@
     "q3": {
       "same_as": "w1",
       "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha"
-    },
-    "q3.q3_oasis": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Oasis_in_Libya.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Oasis_in_Libya.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Oasis in Libya",
-      "author": "Sfivat",
-      "license": "Public domain",
-      "license_url": "https://commons.wikimedia.org/wiki/File:Oasis_in_Libya.jpg",
-      "crop": {
-        "left": 0,
-        "top": 0.1,
-        "width": 1,
-        "height": 0.7843
-      },
-      "note": "SK-048 (designer 16/11): ốc đảo Um el Ma (Ubari, Fezzan, Libya; sa mạc Xa-ha-ra): hàng chà là quanh hồ nước, đồi cát phía sau, cỏ lau phía trước; mặt nước thấy rõ; không người, nhà, lều. Hình gốc của chủ đề. Crop thẻ hai lựa chọn 17:10, giữ rõ mặt hồ."
-    },
-    "q3.q3_dunes": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Erg_chebbi_sunrise.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Erg_chebbi_sunrise.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Erg chebbi sunrise",
-      "author": "JanSuchy",
-      "license": "Public domain",
-      "license_url": "https://commons.wikimedia.org/wiki/File:Erg_chebbi_sunrise.jpg",
-      "crop": {
-        "left": 0,
-        "top": 0,
-        "width": 1,
-        "height": 0.8418
-      },
-      "note": "SK-048 (designer 16/11): đồi cát Erg Chebbi (Ma Rốc, sa mạc Xa-ha-ra) lúc mặt trời mọc, gợn sóng trên cát; không người, lạc đà, dấu chân, xương rồng. Hình gốc của chủ đề. Crop thẻ hai lựa chọn 17:10."
     },
     "q4": {
       "same_as": "w1",
@@ -347,6 +315,18 @@
     },
     "reward.fennec_card": {
       "same_as": "learn.explore.explore_fennec"
+    },
+    "tray.tray_in_arctic": {
+      "same_as": "learn.explore.explore_walrus",
+      "lesson": "noi-song-tren-trai-dat/bac-cuc"
+    },
+    "q3.q3_fennec": {
+      "same_as": "learn.explore.explore_fennec",
+      "note": "designer 29/11 đêm (SK-082 E2b): theo brief `learn.explore.explore_fennec`"
+    },
+    "q3.q3_camel": {
+      "same_as": "learn.explore.explore_camel",
+      "note": "designer 29/11 đêm (SK-082 E2b): theo brief `learn.explore.explore_camel`"
     }
   }
 }

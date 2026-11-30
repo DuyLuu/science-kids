@@ -305,6 +305,16 @@
     "w3.w3_loose_soil": {
       "same_as": "tray_loose_soil",
       "lesson": "thoi-tiet-va-thien-tai/sat-lo-dat-va-lu-quet"
+    },
+    "tray.tray_water_group": {
+      "same_as": "learn.explore.explore_forces"
+    },
+    "tray.tray_wind_group": {
+      "same_as": "q2.q2_wind",
+      "lesson": "da-va-dat/da-sinh-ra-the-nao"
+    },
+    "tray.tray_plant_group": {
+      "same_as": "learn.explore.explore_slow"
     }
   }
 }

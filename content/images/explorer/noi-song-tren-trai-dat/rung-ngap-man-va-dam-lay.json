@@ -120,7 +120,7 @@
       "same_as": "tray.tray_emperor",
       "lesson": "noi-song-tren-trai-dat/nam-cuc"
     },
-    "tray.tray_egret": {
+    "tray.tray_bird": {
       "same_as": "tray.tray_egret",
       "lesson": "goi-ten-va-nhom-dong-vat/chim-va-bo-sat"
     },
@@ -188,26 +188,6 @@
         "height": 0.6002
       },
       "note": "SK-048 (designer 16/11): con lười ba ngón họng nâu treo trên cành giữa tán lá (iNaturalist, Puerto Jiménez, Costa Rica, quan sát hoang dã; giấy phép đã đối chiếu ở iNaturalist). Hình gốc của chủ đề. Crop thẻ ba lựa chọn 5:2: mặt và thân."
-    },
-    "q3.q3_seal": {
-      "same_as": "q4.q4_seal",
-      "lesson": "noi-song-tren-trai-dat/nam-cuc"
-    },
-    "q3.q3_crab": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Male_fiddler_crab_displaying_an_enlarged_claw_on_wet_mud,_Margarita_Island,_Venezuela.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Male_fiddler_crab_displaying_an_enlarged_claw_on_wet_mud%2C_Margarita_Island%2C_Venezuela.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Fiddler crab on wet mud",
-      "author": "Wilfredor",
-      "license": "CC0 1.0",
-      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-      "crop": {
-        "left": 0.1,
-        "top": 0.34,
-        "width": 0.84,
-        "height": 0.506
-      },
-      "note": "SK-048 (designer 16/11): con còng đực trên bùn ướt, một càng rất to (đảo Margarita, Venezuela; CC0). Hình gốc của chủ đề. Crop thẻ ba lựa chọn 5:2."
     },
     "q4": {
       "same_as": "w1",
@@ -285,6 +265,74 @@
     },
     "reward.sarus_crane_card": {
       "same_as": "learn.explore.explore_crane"
+    },
+    "tray.tray_fish": {
+      "same_as": "learn.explore.explore_fish",
+      "lesson": "goi-ten-va-nhom-dong-vat/ca-va-luong-cu"
+    },
+    "tray.tray_crab": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Crab_standing_in_rock_crevice_(Niue).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Crab_standing_in_rock_crevice_%28Niue%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Crab standing in rock crevice (Niue)",
+      "author": "Pseudopanax at English Wikipedia",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Crab_standing_in_rock_crevice_(Niue).jpg",
+      "crop": {
+        "left": 0.1397,
+        "top": 0,
+        "width": 0.6207,
+        "height": 1
+      },
+      "note": "SK-071 (content-editor 29/11 chiều): ảnh giỏ \"Crab\", chép nguyên mục tray.tray_crab của discoverer/dai-duong/bo-bien-va-vung-trieu (same_as không qua nhóm tuổi). Thay cua đồng trên bùn, giống thẻ con còng. Crop vuông."
+    },
+    "q3.q3_mangrove": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Tangled_Mangrove_Roots.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Tangled_Mangrove_Roots.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Tangled Mangrove Roots",
+      "author": "Vinno Christopan",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "crop": {
+        "left": 0.0,
+        "top": 0.2,
+        "width": 1.0,
+        "height": 0.6
+      },
+      "note": "designer 29/11 đêm (SK-082 E2b): bản cắt khung 5:2 (thẻ lựa chọn) của ảnh sinh-vat-song-o-dau/noi-song-cua-cay tray.tray_mangrove; ghi đủ nguồn vì same_as không mang crop riêng."
+    },
+    "q3.q3_desert": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Erg_chebbi_sunrise.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Erg_chebbi_sunrise.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Erg chebbi sunrise",
+      "author": "JanSuchy",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Erg_chebbi_sunrise.jpg",
+      "crop": {
+        "left": 0,
+        "top": 0.2136,
+        "width": 1.0,
+        "height": 0.5727
+      },
+      "note": "designer 29/11 đêm (SK-082 E2b): bản cắt khung 5:2 (thẻ lựa chọn) của ảnh noi-song-tren-trai-dat/sa-mac learn.explore.explore_sahara; ghi đủ nguồn vì same_as không mang crop riêng."
+    },
+    "q3.q3_ice": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Arctic_ice.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/68/Arctic_ice.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Arctic ice",
+      "author": "Patrick Kelley",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0,
+        "top": 0.2888,
+        "width": 1.0,
+        "height": 0.6024
+      },
+      "note": "designer 29/11 đêm (SK-082 E2b): bản cắt khung 5:2 (thẻ lựa chọn) của ảnh noi-song-tren-trai-dat/bac-cuc learn.explore.explore_ice; ghi đủ nguồn vì same_as không mang crop riêng."
     }
   }
 }

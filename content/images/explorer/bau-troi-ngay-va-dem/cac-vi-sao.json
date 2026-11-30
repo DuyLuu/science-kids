@@ -157,10 +157,6 @@
       "same_as": "w1",
       "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha"
     },
-    "q4.q4_fireflies": {
-      "same_as": "tray.tray_firefly_item",
-      "lesson": "bau-troi-ngay-va-dem/ngay-va-dem"
-    },
     "q4.q4_streetlights": {
       "same_as": "learn.explore.explore_lights",
       "lesson": "bau-troi-ngay-va-dem/mat-troi-moc-mat-troi-lan"
@@ -213,6 +209,31 @@
         "height": 1.0
       },
       "note": "SK-061 (designer 19/11): bầu trời đầy sao dày đặc trên rặng cây in đen ở dãy núi Great Smoky; không trăng, không người. Cắt vuông."
+    },
+    "tray.tray_far": {
+      "same_as": "learn.explore.explore_sunrise",
+      "lesson": "bau-troi-ngay-va-dem/mat-troi-moc-mat-troi-lan",
+      "note": "designer 29/11 đêm (SK-082 E2b): theo brief `explore_sunrise` (bau-troi-ngay-va-dem/mat-troi-moc-mat-troi-lan) → ảnh gốc bau-troi-ngay-va-dem/mat-troi-moc-mat-troi-lan learn.explore.explore_sunrise"
+    },
+    "tray.tray_near": {
+      "same_as": "tray.tray_lantern",
+      "lesson": "bau-troi-ngay-va-dem/mat-trang-doi-hinh"
+    },
+    "q4.q4_fireworks": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Fireworks_in_Sevierville,_Tennessee_on_4th_of_July_-_1.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/86/Fireworks_in_Sevierville%2C_Tennessee_on_4th_of_July_-_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Fireworks in Sevierville, Tennessee on 4th of July - 1",
+      "author": "Roc0ast3r",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0.0,
+        "top": 0.3437,
+        "width": 1.0,
+        "height": 0.3126
+      },
+      "note": "designer 29/11 đêm (SK-082 E2b): bản cắt khung 5:2 (thẻ lựa chọn) của ảnh bau-troi-ngay-va-dem/cac-vi-sao tray.tray_fireworks; ghi đủ nguồn vì same_as không mang crop riêng."
     }
   }
 }

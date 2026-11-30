@@ -433,6 +433,24 @@
     "reward.nose_card": {
       "same_as": "tray.tray_nose",
       "lesson": "co-the-cua-em/bo-phan-ben-trong-co-the"
+    },
+    "tray.tray_danger": {
+      "own": {
+        "file": "content/images/own/ho-hap/straw-smoke.jpg",
+        "method": "drawn"
+      },
+      "title": "Smoke from burning straw in a field",
+      "note": "SK-071/SK-079 (designer 29/11): chép mục `learn.explore.explore_smoke` ở discoverer/ho-hap/giu-phoi-khoe (same_as không trỏ được sang nhóm tuổi khác); cùng ảnh, cùng crop."
+    },
+    "tray.tray_safe": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Golden_Sweetness_By_Raju_C_Reddy.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Golden_Sweetness_By_Raju_C_Reddy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Golden Sweetness By Raju C Reddy",
+      "author": "rajucreddy",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "note": "SK-071/SK-079 (designer 29/11): chép mục `learn.explore.explore_join` ở discoverer/nao-bo-va-giac-quan/giac-quan-gui-tin-ve-nao (same_as không trỏ được sang nhóm tuổi khác); cùng ảnh, cùng crop."
     }
   }
 }

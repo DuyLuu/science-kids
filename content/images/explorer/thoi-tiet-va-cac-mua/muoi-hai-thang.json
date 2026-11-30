@@ -61,80 +61,6 @@
       },
       "note": "SK-050 (designer 17/11): chiếc cặp sách đeo lưng (randoseru) màu đen treo trên bàn học trong lớp, cạnh một chiếc đỏ; trơn màu, không người, không chữ, không hình in. Crop bỏ đồng hồ và bảng chữ ở mép trái. Không tìm được ảnh ba lô học sinh đứng một mình trên nền trơn hợp lệ (ảnh hợp lệ đều có người, trẻ em hoặc nhãn hiệu)."
     },
-    "tray.tray_banh_chung": {
-      "same_as": "tray.tray_banh_chung",
-      "lesson": "thoi-tiet-va-cac-mua/mua-xuan-va-mua-he"
-    },
-    "tray.tray_toothbrush": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Toothbrush_20050716_004.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Toothbrush_20050716_004.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Toothbrush 20050716 004",
-      "author": "Jonas Bergsten",
-      "license": "Public domain",
-      "license_url": "https://commons.wikimedia.org/wiki/File:Toothbrush_20050716_004.jpg",
-      "crop": {
-        "left": 0.2,
-        "top": 0,
-        "width": 0.75,
-        "height": 1
-      },
-      "note": "SK-050 (designer 17/11): một bàn chải đánh răng xanh lam trên nền vải trắng, chụp gần đầu bàn chải và một phần cán; không kem, không chữ, không nhãn hiệu (PD-user)."
-    },
-    "tray.tray_bucket": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Sand_bucket.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Sand_bucket.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Sand bucket",
-      "author": "David",
-      "license": "CC BY 2.0",
-      "license_url": "https://creativecommons.org/licenses/by/2.0",
-      "crop": {
-        "left": 0.286,
-        "top": 0,
-        "width": 0.714,
-        "height": 1
-      },
-      "note": "SK-050 (designer 17/11): xô nhựa xanh lam có xẻng nhựa vàng cắm bên trong, đặt trên bãi cát; không người, không chữ."
-    },
-    "tray.tray_bag": {
-      "same_as": "learn.explore.explore_school"
-    },
-    "tray.tray_mai": {
-      "same_as": "learn.explore.explore_tet"
-    },
-    "tray.tray_rice_bowl": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Steamed_rice_in_bowl_01.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/77/Steamed_rice_in_bowl_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Steamed rice in bowl 01",
-      "author": "Anna Frodesiak",
-      "license": "CC0 1.0",
-      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-      "crop": {
-        "left": 0.113,
-        "top": 0,
-        "width": 0.774,
-        "height": 1
-      },
-      "note": "SK-050 (designer 17/11): bát cơm trắng đầy trên nền tối, chụp chếch; không món khác, không đũa, không chữ."
-    },
-    "tray.tray_swim_ring": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Translucent_green_and_pink_swim_rings_on_water_2645435443.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Translucent_green_and_pink_swim_rings_on_water_2645435443.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Translucent green and pink swim rings on water 2645435443",
-      "author": "Ian Ransley from Berkeley, USA",
-      "license": "CC BY 2.0",
-      "license_url": "https://creativecommons.org/licenses/by/2.0",
-      "crop": {
-        "left": 0,
-        "top": 0,
-        "width": 0.54,
-        "height": 0.8143
-      },
-      "note": "SK-050 (designer 17/11): phao bơi tròn bơm hơi trong suốt màu xanh lá nổi trên mặt nước; trơn màu, không hình in, không người. Crop lấy chiếc xanh, mép phải còn thấy một chút phao hồng."
-    },
     "q1": {
       "same_as": "w1",
       "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha"
@@ -212,19 +138,17 @@
       "lesson": "thoi-tiet-va-cac-mua/mua-xuan-va-mua-he"
     },
     "q4": {
-      "same_as": "w1",
-      "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha"
-    },
-    "q4.q4_school": {
-      "same_as": "learn.explore.explore_school"
+      "same_as": "learn.explore.explore_school",
+      "note": "designer 29/11 đêm (SK-082 E2b): theo brief `learn.explore.explore_school`"
     },
     "q4.q4_tet": {
-      "same_as": "tray.tray_banh_chung",
-      "lesson": "thoi-tiet-va-cac-mua/mua-xuan-va-mua-he"
+      "same_as": "q1.q1_banh_chung",
+      "note": "designer 29/11 đêm (SK-082 E2b): q4 nay là single_choice hai lựa chọn (khung lựa chọn ngang thay thẻ vuông); trỏ bản cắt 5:2 của bánh chưng (q1_banh_chung) thay bản vuông tray_banh_chung."
     },
     "q4.q4_holiday": {
-      "same_as": "learn.explore.explore_beach",
-      "lesson": "noi-song-tren-trai-dat/bien-va-dai-duong"
+      "same_as": "q3",
+      "lesson": "goi-ten-va-nhom-dong-vat/oc-bach-tuoc-va-con-vat-bien",
+      "note": "designer 29/11 đêm (SK-082 E2b): q4 nay là single_choice hai lựa chọn (khung lựa chọn ngang thay thẻ vuông); trỏ ảnh gốc bãi biển vắng (ảnh ngang nguyên khung, như q5_holiday) thay bản cắt vuông explore_beach."
     },
     "q5": {
       "same_as": "w1",
@@ -291,6 +215,36 @@
     "reward.banh_chung_card": {
       "same_as": "tray.tray_banh_chung",
       "lesson": "thoi-tiet-va-cac-mua/mua-xuan-va-mua-he"
+    },
+    "arrange.arrange_tet": {
+      "same_as": "tray.tray_banh_chung",
+      "lesson": "thoi-tiet-va-cac-mua/mua-xuan-va-mua-he",
+      "note": "Designer 29/11 chiều (SK-080): thẻ ráp hình 1:1; ảnh gốc đã gần vuông (lệch ≤ 5 %), dùng lại nguyên crop."
+    },
+    "arrange.arrange_holiday": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sand_bucket.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Sand_bucket.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Sand bucket",
+      "author": "David",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.245,
+        "top": 0.3,
+        "width": 0.4711,
+        "height": 0.66
+      },
+      "note": "Designer 29/11 chiều (SK-080): thẻ ráp hình, crop vuông 1:1 (xô cát xanh trên cát, lấy rộng hơn dải cũ) từ ảnh của thoi-tiet-va-cac-mua/muoi-hai-thang q1.q1_bucket; ghi đủ nguồn vì same_as không mang crop riêng."
+    },
+    "arrange.arrange_school": {
+      "same_as": "learn.explore.explore_school",
+      "note": "Designer 29/11 chiều (SK-080): thẻ ráp hình 1:1; ảnh gốc đã gần vuông (lệch ≤ 5 %), dùng lại nguyên crop."
+    },
+    "arrange.arrange_winter": {
+      "same_as": "learn.explore.explore_cold",
+      "lesson": "thoi-tiet-va-cac-mua/thoi-tiet-hom-nay",
+      "note": "Designer 29/11 chiều (SK-080): thẻ ráp hình 1:1; ảnh gốc đã gần vuông (lệch ≤ 5 %), dùng lại nguyên crop."
     }
   }
 }

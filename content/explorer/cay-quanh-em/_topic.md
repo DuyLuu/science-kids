@@ -82,7 +82,7 @@ statement.en: All leaves look the same.
 statement.vi: Lá cây nào cũng giống nhau.
 correction.en: Leaves have many shapes and sizes.
 correction.vi: Lá cây có nhiều hình, nhiều cỡ.
-note: Key ở bảng "Phạm vi" SK-051. Nguồn: misconception Oak Y1 L3 naming-trees. Dạy ở bài 6: ý chính một, bốn ô Học (lá chuối, lá bàng, lá dừa, lá phượng), phần Chơi (xếp lá dài, lá tròn, lá li ti), câu q6 gắn key ("Every leaf has the same shape.", Sai). Không gắn lại trees_not_plants (mỗi key một lần trong chủ đề); ý đó ôn ở bài 6 w2. Nháp AI 18/11/2026.
+note: Key ở bảng "Phạm vi" SK-051. Nguồn: misconception Oak Y1 L3 naming-trees. Dạy ở bài 6: ý chính một, bốn ô Học (lá chuối, lá bàng, lá dừa, lá phượng), phần Chơi (xếp lá dài, lá tròn, lá li ti; từ 29/11 là ba giỏ, SK-071 bước 2), câu q6 gắn key ("Every leaf has the same shape.", Sai). Không gắn lại trees_not_plants (mỗi key một lần trong chủ đề); ý đó ôn ở bài 6 w2. Nháp AI 18/11/2026.
 
 ### all_plants_have_flowers
 id: 3a608be4-105a-4d04-960a-6875f98144b3
@@ -90,8 +90,72 @@ statement.en: Every plant has flowers.
 statement.vi: Cây nào cũng có hoa.
 correction.en: Some plants, like ferns, have no flowers.
 correction.vi: Có cây không có hoa, như dương xỉ.
-note: Key ở bảng "Phạm vi" SK-051. Nguồn: misconception Oak Y1 L6 common-flowering-plants (cây nào cũng có hoa quanh năm). Dạy ở bài 7: ý chính một, ô Học No flowers (dương xỉ, rêu), phần Chơi (nhóm limit "No flowers"), câu q6 gắn key ("Every plant has flowers.", Sai). Correction đổi từ "A fern has no flowers." của ticket sang câu có "Some plants" để đứng một mình được ở thẻ "Ý sai → Ý đúng". Ví dụ cây không có hoa chỉ là dương xỉ, rêu. Không dùng all_flowers_look_same (ý "hoa nhiều màu, nhiều hình" đã là ý chính hai, câu q1, q4). Nháp AI 18/11/2026.
+note: Key ở bảng "Phạm vi" SK-051. Nguồn: misconception Oak Y1 L6 common-flowering-plants (cây nào cũng có hoa quanh năm). Dạy ở bài 7: ý chính một, ô Học No flowers (dương xỉ, rêu), phần Chơi (nhóm limit "No flowers"; từ 29/11, SK-071 bước 2: giỏ "No flowers" mở đầu, thẻ rêu, ảnh giỏ dương xỉ), câu q6 gắn key ("Every plant has flowers.", Sai). Correction đổi từ "A fern has no flowers." của ticket sang câu có "Some plants" để đứng một mình được ở thẻ "Ý sai → Ý đúng". Ví dụ cây không có hoa chỉ là dương xỉ, rêu. Không dùng all_flowers_look_same (ý "hoa nhiều màu, nhiều hình" đã là ý chính hai, câu q1, q4). Nháp AI 18/11/2026.
 > [CẦN KIỂM] Dương xỉ và rêu không có hoa; cỏ, lúa, xoài có hoa (hoa nhỏ, khó thấy) nên không dùng làm ví dụ "không có hoa".
+
+## Lộ trình
+
+> SK-081 (content-editor 29/11 tối, nháp AI; kế hoạch `docs/explorer-device-plan.md` E1a). Bảng ghi **theo bài thật** (đọc file bài 29/11 tối). Bậc 1 · 1 · 2 · 2 · 3 · 3 · 4.
+> Cảnh báo còn lại, có lý do: `topic_play_variety` (2 dạng: `row`, giỏ) và `topic_play_repeat` bài 2–3, 3–4, 4–5, 5–6, 6–7 (giỏ liền nhau): nhóm cảnh báo giỏ Duy đã chấp nhận (R2 phương án 1). Dạng đích sau mốc (SK-080 đợt 2): bài 3 có thể là `stack` (lá · thân · rễ, trên xuống dưới), chưa khai báo.
+> Cách đọc bậc giỏ Explorer như Explorer #1 bài 1 (từng giỏ một: số giỏ không tự làm tăng bậc). Không đổi dãy Quiz: bảy bài, không cặp liền nhau nào cùng dãy sáu format.
+> E2 29/11 tối (SK-082 danh sách Quiz Explorer; PM chốt sau E1 mục 4, 8): bài 1 câu q4 `order_sequence` (lặp bảng ráp) → `true_false` ý 1.3 có từ "shoot"; câu q5 bài 1 giữ (khoá SC). Bài 2 q1 (đáp án "light"), bài 3 q5 (ý 3.3, "branches"), bài 4 q5 (ý 4.2), bài 5 q5 (thêm "fruit"), bài 7 q1 (thêm "petals"), q5 (ý 7.3). Mọi câu 5 đổi chữ vẫn giữ đúng format SC của khối dưới. Dãy sau E2: SC·TF·TF·TF·SC·TF · SC·TF·SC·OS·SC·TF · SC·TF·TF·OS·SC·TF · SC·TF·SC·OS·SC·TF · TF·TF·SC·SC·SC·TF · SC·TF·TF·TF·SC·TF · SC·TF·TF·SC·SC·TF; không hai bài liền nhau trùng.
+
+### 01-cay-moc-len-tu-hat
+thinking_tool: sequence
+play: arrange_board/row
+q5: single_choice
+q6: true_false
+tier: 1
+> `row` 3 ô hạt → mầm → cây non, 3 thẻ, không ô mốc; câu 5 SC. Theo bảng bậc, "3 thẻ không mốc" là bậc 3; ghi 1 vì bài mở đầu và ba chặng nhìn khác hẳn nhau. Đề xuất lượt sau (sau mốc): thêm ô mốc (ví dụ ô hạt đặt sẵn, thêm ô cây lớn) để khớp bậc 1; cần thêm một ảnh cây lớn có sẵn.
+
+### 02-cay-can-gi-de-lon
+thinking_tool: cluster
+play: sort_into_groups/one_group
+q5: single_choice
+q6: true_false
+tier: 1
+> 3 giỏ Cây khoẻ · Thiếu nước · Thiếu ánh sáng, 4 thẻ; câu 5 SC. Ngoại lệ bậc 1 như Explorer #1 bài 1 (3 giỏ, từng giỏ một).
+
+### 03-cay-to-re-than-canh-la
+thinking_tool: cluster
+play: sort_into_groups/one_group
+q5: single_choice
+q6: true_false
+tier: 2
+> 3 giỏ Lá · Rễ · Thân cây, 4 thẻ (lá xanh, lá đỏ; rễ to; vỏ cây); câu 5 SC.
+
+### 04-cay-co-hoa-re-than-la-hoa
+thinking_tool: cluster
+play: sort_into_groups/one_group
+q5: single_choice
+q6: true_false
+tier: 2
+> 3 giỏ Quả · Nụ · Hoa, 5 thẻ (xoài xanh, bí non; nụ bí; hoa bí, hoa mười giờ); câu 5 SC. Theo bảng 3 giỏ 5 thẻ là bậc 3; ghi 2 (từng giỏ một).
+
+### 05-rau-qua-ta-an-la-phan-nao-cua-cay
+thinking_tool: cluster
+play: sort_into_groups/one_group
+q5: single_choice
+q6: true_false
+tier: 3
+> 3 giỏ Rễ · Hoa · Hạt, 6 thẻ (cà rốt, củ cải; súp lơ, hoa bí; lạc, hạt sen); câu 5 SC. Bé phải nghĩ "mình ăn phần nào", không chỉ nhìn hình (súp lơ là hoa).
+
+### 06-la-cay-nhieu-hinh-nhieu-co
+thinking_tool: cluster
+play: sort_into_groups/one_group
+q5: single_choice
+q6: true_false
+tier: 3
+> 3 giỏ Lá dài · Lá tròn · Lá li ti, 4 thẻ gần nhau (lá ngô; lá bàng đỏ, lá bàng xanh; lá trinh nữ); câu 5 SC. Theo bảng 4 thẻ là bậc 2; ghi 3 vì thẻ bẫy màu (lá bàng đỏ vào giỏ lá tròn, phải nhìn hình dáng, không nhìn màu).
+
+### 07-hoa-nhieu-mau-nhieu-hinh
+thinking_tool: cluster
+play: sort_into_groups/one_group
+q5: single_choice
+q6: true_false
+tier: 4
+capstone: true
+> Ráp hình lớn (29/11 tối, đã đổi Chơi): 3 giỏ Hoa · Quả · Hạt, 6 thẻ (hoa sen, hoa giấy của bài 7; bí non, xoài xanh của bài 4; lạc của bài 5; đậu xanh của bài 1). Ý cả chủ đề: hạt mọc thành cây, hoa thành quả, trong quả có hạt. Giỏ màu cũ (Hồng · Vàng · Không có hoa) bỏ; ý "có cây không có hoa" còn ở ô Học, câu q6.
 
 ## Ghi chú
 
@@ -154,7 +218,8 @@ note: Key ở bảng "Phạm vi" SK-051. Nguồn: misconception Oak Y1 L6 common
 - **Frontmatter bài:** `topic: cay-quanh-em`, `slug`, `order`, `stage` theo bảng Tổng quan, `est_minutes: 6`, `sensitive: false`, `archived: false`, `ai_draft: true`, mọi `id:` để trống.
 - **Khởi động:** hai câu (bài 7 ba câu), DOK 1, chỉ `single_choice` hai lựa chọn và `true_false`. Mỗi câu `recall_from.kind: lesson`. Mọi câu có hình ở câu hỏi; mọi lựa chọn có hình.
 - **Học:** một `explore_groups` bốn ô (`prompt` "Tap each picture" · "Chạm từng hình", `complete_when: all_seen`), mỗi ô một câu chính và ba ví dụ, mỗi câu EN tối đa tám từ; một `word_list` (`title` "New words" · "Từ mới") gồm đúng các từ `core`. Không `sentence_card`. Câu chính ô Học gọi tên vật, không mở đầu bằng "It".
-- **Chơi:** một `build_tray`, `capacity: 3`, `success_when: fill_no_limit` (SK-072: đạt khi khay có đủ ba món đúng, không cần mỗi nhóm một món; món bẫy bị từ chối, không lên khay; không có `messages.full`, `messages.missing.*`; `has_limited` không mời bỏ ra), ba nhóm `required` (màu trong `vang_hoe`, `gi_dong`, `cham`, `nau_dat`), một nhóm `limit` màu `do_son`, kệ sáu tới tám món, mỗi món một ảnh, cả kệ ảnh chụp. Key món khác key nhóm.
+- **Chơi (SK-071 bước 2, 29/11, nháp AI):** một `sort_into_groups` chế độ từng giỏ một (`rules.json › explorer.play_mode`), 2–3 giỏ, 4–6 thẻ, không món bẫy; mỗi giỏ có ảnh khác loài với mọi thẻ; mỗi thẻ có `feedback` tối đa tám từ EN, không chứa chữ của tên giỏ đúng (EN và VI). Bài 2 tới 7 đã đổi; bài 1 chờ SK-080 (`arrange_board/row`), không vào gói. Bảng giỏ ở mục "Phần Chơi (giỏ, SK-071)". Khuôn khay cũ dưới đây là lịch sử trước 29/11.
+- **Chơi (lịch sử trước 29/11):** một `build_tray`, `capacity: 3`, `success_when: fill_no_limit` (SK-072: đạt khi khay có đủ ba món đúng, không cần mỗi nhóm một món; món bẫy bị từ chối, không lên khay; không có `messages.full`, `messages.missing.*`; `has_limited` không mời bỏ ra), ba nhóm `required` (màu trong `vang_hoe`, `gi_dong`, `cham`, `nau_dat`), một nhóm `limit` màu `do_son`, kệ sáu tới tám món, mỗi món một ảnh, cả kệ ảnh chụp. Key món khác key nhóm.
 - **Quiz:** sáu câu, DOK 1·1·1·2·2·2; câu 6 là câu misconception `true_false` Sai. Bài 1, 3, 4 ba format (thêm `order_sequence` ba thẻ ở q4); bài 2 ba format; bài 5, 6, 7 hai format (`single_choice`, `true_false`).
 - **Hình câu `single_choice` và `order_sequence`:** hàng rào tre trung tính `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha` (`alt` "A bamboo fence in a garden" · "Hàng rào tre trước khu vườn"; từ khoá "village garden bamboo fence grass"), vì app Explorer ẩn hình câu hỏi khi mọi lựa chọn có hình (SK-043). `prompt` phải tự đủ nghĩa khi chỉ nghe. Vì vậy không có câu "hình cây thiếu rễ, chọn phần thiếu" (mục Lệch).
 - **Từ vựng:** bốn từ mỗi bài, hai hoặc ba `core` (vào `word_list`), còn lại `extra`.
@@ -201,7 +266,7 @@ note: Key ở bảng "Phạm vi" SK-051. Nguồn: misconception Oak Y1 L6 common
 
 ### Quy ước hình cả chủ đề (TEMPLATE mục A "Hình", SK-033, SK-043)
 
-1. **Ảnh chụp thật** cho mọi hình (CC0, PD, PDM, CC BY có ghi công; không BY-SA, NC, ND). Không AI, không hoạt hình. Hình tự vẽ (PM đồng ý, SK-051 quyết định 10, 12, 13; mục `own`, `changes: ["drawn"]`, credit "Science Kids"): bài 1 `explore_sprout`, `q4_seed`, `q4_seedling` (cùng nét, cùng nền); bài 2 `explore_wilt`, `q4_fresh`, `q4_dry` (cùng chậu, cùng cửa sổ); bài 4 `explore_parts`.
+1. **Ảnh chụp thật** cho mọi hình (CC0, PD, PDM, CC BY có ghi công; không BY-SA, NC, ND). Không AI, không hoạt hình. Hình tự vẽ (PM đồng ý, SK-051 quyết định 10, 12, 13; mục `own`, `changes: ["drawn"]`, credit "Science Kids"): bài 1 `explore_sprout`, `arrange_seeds`, `arrange_seedling` (cùng nét, cùng nền; trước E2 29/11 tối khoá là `q4_seed`, `q4_seedling`); bài 2 `explore_wilt`, `q4_fresh`, `q4_dry` (cùng chậu, cùng cửa sổ); bài 4 `explore_parts`.
 2. **Một câu, một kệ: một loại hình.** Cả kệ Chơi là ảnh chụp. Không để lựa chọn hay món **đúng** là hình vẽ duy nhất giữa ảnh chụp. Ô Học được trộn ảnh và hình vẽ.
 3. **Người trong ảnh:** không có người là tốt nhất; nếu có thì ở xa, không nhận ra mặt; không trẻ em nhìn rõ mặt; không bàn tay trẻ cầm hạt (không ảnh trẻ ngậm hay cầm hạt gần miệng).
 4. **Không chữ, không nhãn hiệu, không tem giá, không bao bì** (rau quả ở chợ hay siêu thị hay có tem; gói hạt giống có chữ). Không biển tên cây.
@@ -230,7 +295,7 @@ Key ảnh gốc là bắt buộc: bài phụ trách đặt đúng key, `alt` và
 
 | Key gốc · bài | Nội dung | Từ khoá đầu | `alt.en` · `alt.vi` | Dùng ở |
 | --- | --- | --- | --- | --- |
-| `explore_seeds` · 1 | một nắm hạt đậu xanh khô, chụp gần trên nền trơn hay bát gốm | mung bean seeds | Small green beans · Đậu xanh nhỏ | 1 (Học, tray, q1, từ `seed`); 2 (w2) |
+| `explore_seeds` · 1 | một nắm hạt đậu xanh khô, chụp gần trên nền trơn hay bát gốm | mung bean seeds | Small mung beans · Đậu xanh nhỏ | 1 (Học, tray, q1, từ `seed`); 2 (w2) |
 | `explore_jackfruit_seeds` · 1 | một đống hạt mít to, nhẵn, màu nâu nhạt | jackfruit seeds | Big jackfruit seeds · Những hạt mít to | 1 (Học, tray, q2) |
 | `explore_sprout` · 1 | **hình vẽ:** một hạt đậu nảy mầm trên mặt đất nhìn ngang: rễ trắng đâm xuống, mầm xanh vươn lên | — (hình vẽ) | A bean seed with a root and shoot · Hạt đậu có rễ và mầm | 1 (Học, q3, q4, từ `shoot`, từ `root`) |
 | `tray_seedling` · 1 | một cây đậu con mới mọc trên đất, thấy hai, ba lá non (ảnh chụp; trước 18/11 là `q4_seedling`) | bean seedling soil | A young bean plant in the soil · Cây đậu con trên đất | 1 (tray, từ `soil`) |
@@ -297,6 +362,11 @@ Key ảnh gốc là bắt buộc: bài phụ trách đặt đúng key, `alt` và
 | `co-the-cua-em/nam-giac-quan-cua-em` `tray_lime` | A lime cut in half · Quả chanh cắt đôi | 5 (w2). Trỏ thẳng về ảnh gốc ở bài 4; mục ở `co-the-cua-em/nem-va-so` là `same_as`, không trỏ qua đó |
 | Discoverer `khung-long/trai-dat-rat-lau-ve-truoc` `tray_fern` | A fern · Cây dương xỉ | 7 (ô `explore_no_flowers`, tray, từ `fern`, thẻ). **Chép mục** (`same_as` không sang nhóm tuổi khác), như *Sinh vật sống ở đâu?* bài 5 đã làm |
 
+- **SK-071 bước 2 (29/11), đổi khay sang giỏ:** hai bảng trên ghi chỗ dùng **trước** 29/11; chỗ dùng mới ở bảng "Số chỗ dùng mỗi ảnh" trong Ghi chú cho hoạ sĩ từng bài.
+  - Không còn dùng ở Chơi (thẻ bỏ, khoá ở bài này là "Dùng lại hình", gốc ở chủ đề khác vẫn còn): `tray_car`, `tray_stick` (bài 2); `tray_sparrow`, `tray_cicada` (bài 3); `explore_eggs`, `tray_marble` (bài 4); `explore_eggs`, `q4_fish` (bài 5); `w1_lotus`, `tray_green_mango` (bài 6); `explore_summer`, `explore_tet` (bài 7). Bài 1 (khay chờ SK-080) giữ `tray_marble`; thẻ `tray_ball` bài 1 nay trỏ `q1_ball` ở `cay-quanh-em/cay-can-gi-de-lon` (nơi giữ brief gốc từ 29/11).
+  - Thẻ thành ảnh giỏ (cùng ảnh, cùng crop): `explore_dark` (bài 2 giỏ "No light"), `explore_tree_trunk` (bài 3 giỏ "Trunk"), `explore_banana_leaf`, `explore_flame_leaf` (bài 6 giỏ "Long leaves", "Tiny leaves"), `explore_no_flowers` (bài 7 giỏ "No flowers").
+  - Ảnh giỏ dùng lại mới: `explore_big_tree` (bài 2), `q4_dry` (bài 2), `explore_flame_leaf` (bài 3), `sinh-vat-song-o-dau/noi-song-cua-cay` `tray_mangrove` (bài 3; 29/11 chiều thay ảnh Discoverer rễ giữ bờ đất), `explore_eat_fruits`, `w1_lotus` (bài 4), `explore_roots`, `explore_look`, `explore_seeds` (bài 5), `explore_look`, `tray_pumpkin_flower` (bài 7).
+  - Khoá gốc của chủ đề vẫn là thẻ, không chuyển brief: `tray_bark` (bài 3), `tray_bud`, `tray_pumpkin_flower` (bài 4; bài 5, *Lớn lên* bài 5 trỏ), `tray_peanuts`, `tray_radish`, `tray_lotus_seeds` (bài 5), `tray_seedling` (bài 1, khay chờ; *Lớn lên* bài 5 trỏ). Đã grep cả `content/` (`.md`): không chỗ nào ngoài chủ đề trỏ một khoá Chơi đã bỏ của chủ đề này.
 - **`alt` riêng** (ảnh, key, `brief` giữ như hình gốc): bài 1 q5 `explore_big_tree` "A big tree with fruit" · "Cây to có quả"; bài 3 w1 `explore_dark` "A handful of bean sprouts" · "Một nắm giá đỗ"; bài 4 q1 `explore_look` "Bright pink petals" · "Những cánh hoa hồng tươi" (sửa 18/11, quyết định 15: ảnh là hoa kép màu hồng, không có màu cam); bài 6 q4 `almond_card` "Red leaves on a branch" · "Lá đỏ trên cành"; bài 7 w1 `explore_flame_leaf` "Feathery green leaves" · "Lá xanh như lông chim"; bài 7 q1 `explore_sunflower` "A big, round sunflower" · "Bông hướng dương to, tròn"; bài 7 q5 `explore_sunflower` "A big, round yellow flower" · "Bông hoa vàng to, tròn". Lý do chung: `alt` gốc có chữ của câu hỏi.
 - **Không trỏ chuỗi hai chặng** (sửa 18/11, tester C1): mọi "Dùng lại hình" phải trỏ thẳng về mục có ảnh thật, không trỏ vào một mục vốn đã là hình dùng lại (`images` báo lỗi). Riêng `explore_no_flowers` bài 7 là mục chép đầy đủ từ Discoverer, nên các chỗ trong bài 7 trỏ vào nó vẫn hợp lệ.
 - **Ảnh mới** (sửa 18/11 theo SK-051 quyết định 11–16): bài 1 tám (`explore_seeds`, `explore_jackfruit_seeds`, `explore_sprout` vẽ, `q4_seed` vẽ, `q4_seedling` vẽ, `tray_seedling`, `explore_big_tree`, `jackfruit_card`); bài 2 sáu (`explore_needs`, `explore_wilt` vẽ, `explore_dark`, `explore_warm`, `q4_fresh` vẽ, `q4_dry` vẽ); bài 3 năm (`explore_tree`, `explore_roots`, `explore_tree_trunk`, `tray_bark`, `kapok_card`); bài 4 bảy (`explore_parts`, `explore_stem`, `explore_look`, `explore_changes`, `tray_bud`, `tray_pumpkin_flower`, `q4_pumpkin`); bài 5 mười (`explore_eat_roots`, `explore_eat_leaves`, `explore_eat_flowers`, `explore_eat_fruits`, `q3_mustard`, `tray_radish`, `tray_peanuts`, `tray_lotus_seeds`, hình câu `q2` mía, hình câu `q6` rổ cà rốt); bài 6 bốn (`explore_banana_leaf`, `explore_coconut_leaf`, `explore_flame_leaf`, `q5_mimosa`); bài 7 hai (`explore_sunflower`, `explore_bougainvillea`). Tổng bốn mươi hai hình mới, trong đó bảy hình vẽ (bài 1 ba, bài 2 ba, bài 4 `explore_parts`); không hình ghép. Một mục chép từ Discoverer (`tray_fern`).
@@ -322,6 +392,7 @@ Key ảnh gốc là bắt buộc: bài phụ trách đặt đúng key, `alt` và
 | 4 | q2 "A stem holds up the flowers." | Đúng |
 | 4 | q6 `plant_same_all_year` "A plant looks the same all year." | Sai |
 | 5 | w2 "A lime tastes sweet." | Sai |
+| 5 | q1 "Eggs come from plants." (29/11 chiều, thay câu chọn rễ `single_choice`) | Sai |
 | 5 | q2 "Sugarcane is a stem." | Đúng |
 | 5 | q6 `food_not_from_plants` "Carrots are made in a factory." | Sai |
 | 6 | w2 "An Indian almond tree is a plant." | Đúng |
@@ -343,7 +414,7 @@ Key ảnh gốc là bắt buộc: bài phụ trách đặt đúng key, `alt` và
 
 | Bài | Câu | Thứ tự đúng | Ghi chú |
 | --- | --- | --- | --- |
-| 1 | q4 | hạt đậu (`q4_seed`), hạt nảy mầm (`explore_sprout`), cây đậu con (`q4_seedling`) | Cùng cây đậu; ba hình vẽ |
+| 1 | ~~q4~~ | *(bỏ E2 29/11 tối: lặp đúng bảng ráp; q4 nay TF "Plant a seed upside down. The shoot still grows up.", Đúng)* ba hình vẽ chuyển sang bảng ráp: `arrange_seeds` (trước `q4_seed`), `arrange_sprouts` (dùng lại `explore_sprout`), `arrange_seedling` (trước `q4_seedling`) | Cùng cây đậu; ba hình vẽ |
 | 2 | q4 | chậu cây tươi (`q4_fresh`), chậu cây rũ lá (`explore_wilt`), chậu cây khô héo (`q4_dry`) | Không tưới lâu dần; chữ không nói số ngày; ba hình vẽ cùng chậu |
 | 3 | q4 | rễ (`explore_roots`), thân cây (`explore_tree_trunk`), lá (`explore_alive`) | Từ dưới lên |
 | 4 | q4 | nụ (`tray_bud`), hoa (`tray_pumpkin_flower`), quả bí non (`q4_pumpkin`) | Cùng cây bí |
@@ -364,7 +435,27 @@ Key ảnh gốc là bắt buộc: bài phụ trách đặt đúng key, `alt` và
 - Câu ôn chủ đề khác là câu mới, không chép câu hỏi cũ: bài 1 w2 khác "Which one feels prickly?" của #6 bài 6 q3; bài 3 w2 viết lại câu chính ô `explore_trunk`; bài 4 w2 nói ngược chiều câu q2 của #2 bài 2; bài 5 w2 khác "Which one tastes sour?" của #6 bài 6 q1; bài 7 w3 không có trong câu hỏi nào của #5 (hoa sen ở #5 bài 2 là món kệ Chơi nhóm Hoa).
 - Bài 2 w1 ôn ý "cây cần nước" của #2 bài 5, không dùng xương rồng hay sen (ranh giới SK-051).
 
-### Phần Chơi bảy bài (`build_tray`)
+### Phần Chơi (giỏ, SK-071)
+
+*(SK-071 bước 2, 29/11, nháp AI; chỗ lệch luật PM chốt qua đêm, Duy xem lại.)* Chế độ từng giỏ một: thứ tự trong bảng là thứ tự mở giỏ. Lý do từng bài ở dòng `>` đầu mục Chơi của bài.
+
+| Bài | Giỏ (số thẻ) · màu · ảnh giỏ | Thẻ | Ghi chú |
+| --- | --- | --- | --- |
+| 1 | — (bảng ráp `arrange_board` `row`, SK-080 29/11 chiều) | ba hình vẽ cùng nét: hạt đậu xanh → hạt đậu nảy mầm (`explore_sprout`) → cây đậu con (E2 29/11 tối; trước là ba ảnh chụp, thẻ giữa là giá đỗ `explore_dark`) | không giỏ; câu q4 `order_sequence` lặp bảng đã đổi sang `true_false` (E2) |
+| 2 | Healthy · Khoẻ mạnh (2) `gi_dong` cây xoài to (bài 1 `explore_big_tree`); No water · Thiếu nước (1) `cham` mặt ruộng khô nứt nẻ (ảnh chụp `q2` của Discoverer `be-mat-trai-dat/dong-dat-va-song-than`, E2 29/11 tối; trước là hình vẽ `q4_dry`); No light · Thiếu ánh sáng (1) `vang_hoe` giá đỗ `explore_dark` | chậu cây xanh, hàng rau non; cỏ mùa khô; mầm khoai tây nhợt (`tray_pale`, ảnh CC0 khoai tây mọc mầm trong hầm, E2 29/11 tối; trước "cây non vàng nhợt") | theo luật; bỏ nhóm `limit` Not alive (cành khô, ô tô); "Healthy" khác dạng ngữ pháp hai giỏ kia (giữ nhãn ô Học) |
+| 3 | Leaves · Lá (2) `gi_dong` lá phượng (bài 6 `explore_flame_leaf`); Roots · Rễ (1) `nau_dat` chùm rễ nhỏ của khóm cây vừa nhổ (ảnh chụp `explore_roots` của Discoverer `da-va-dat/the-nao-la-dat-tot`, E2 29/11 tối; trước là rễ đước, trước nữa rễ giữ bờ đất, cả hai giống thẻ rễ to); Trunk · Thân cây (1) `vang_hoe` thân cây to `explore_tree_trunk` | lá bàng xanh, lá bàng đỏ; rễ to ở gốc; vỏ cây | theo luật; bỏ nhóm `limit` Animals on trees (chim sẻ, con ve) |
+| 4 | Fruit · Quả (2) `gi_dong` cây cà chua (bài 5 `explore_eat_fruits`); Bud · Nụ (1) `cham` nụ sen (ảnh mới); Flower · Hoa (2) `vang_hoe` hoa sen `w1_lotus` | quả xoài xanh, quả bí non; nụ hoa bí; hoa bí, hoa mười giờ | theo luật; bỏ nhóm `limit` Not from a plant (trứng, bi); thứ tự giỏ không theo chuỗi nụ, hoa, quả (khỏi làm sẵn câu q4) |
+| 5 | Root · Rễ (2) `vang_hoe` rễ cây (bài 3 `explore_roots`); Flower · Hoa (2) `cham` hoa mười giờ (bài 4 `explore_look`); Seed · Hạt (2) `nau_dat` đậu xanh (bài 1 `explore_seeds`) | cà rốt, củ cải trắng; súp lơ, hoa bí; hạt lạc, hạt sen | theo luật; bỏ nhóm `limit` From animals (trứng, cá) |
+| 6 | Long leaves · Lá dài (1) `cham` lá chuối `explore_banana_leaf`; Round leaves · Lá tròn (2) `vang_hoe` lá sen (ảnh mới); Tiny leaves · Lá li ti (1) `gi_dong` lá phượng `explore_flame_leaf` | lá ngô (ảnh mới); lá bàng, lá bàng đỏ; lá trinh nữ | theo luật; bỏ nhóm `limit` Not a leaf (hoa sen, xoài xanh) |
+| 7 | No flowers · Không có hoa (1) `gi_dong` dương xỉ `explore_no_flowers`; Pink flowers · Hoa màu hồng (2) `cham` hoa mười giờ (bài 4 `explore_look`); Yellow flowers · Hoa màu vàng (1) `vang_hoe` hoa bí (bài 4 `tray_pumpkin_flower`) | rêu; hoa sen, hoa giấy; hướng dương | lệch: nhóm `limit` No flowers thành giỏ thật (ý chính một, `all_plants_have_flowers`); 29/11 chiều giỏ này chuyển xuống mở **cuối** (luật giỏ dễ thấy đứng đầu), thứ tự mở Pink, Yellow, No flowers; bỏ nhóm Red (hoa phượng) và thẻ hoa mai (nhãn EN có chữ "Yellow") |
+
+- **Ý "đủ nhóm" SK-072 làm mất (bài 1 tới 5):** bài 2 tới 5 lấy lại bằng ba nhóm `required` thành ba giỏ; bài 1 lấy lại khi soạn SK-080 (hàng ba ô). Bài 6, 7 (mất một phần): lấy lại ba hình lá; bài 7 còn hai màu, thêm giỏ "No flowers".
+- **Ảnh mới (bốn, ảnh thật miễn phí cho phép thương mại, không AI):** bài 2 thẻ `tray_pale` (mầm khoai tây nhợt trong hầm, E2 29/11 tối; trước là cây non vàng nhợt, không tìm được ảnh), bài 4 giỏ `tray_buds` (nụ sen), bài 6 giỏ `tray_round` (lá sen), thẻ `tray_corn` (lá ngô). Brief đầy đủ ở chỗ dùng trong bài.
+- **Kệ thẻ toàn ảnh chụp** ở mọi bài (Quy ước hình số hai). Ảnh giỏ: một hình vẽ (bài 2 giỏ "No water", `q4_dry`) giữa hai ảnh chụp, như *Cơ thể của em* bài 2, 4; designer xem. *(E2 29/11 tối: đã đổi sang ảnh chụp mặt ruộng nứt nẻ; mọi giỏ, mọi thẻ của bài 2 tới 7 nay là ảnh chụp. Bài 1 bảng ráp nay toàn hình vẽ, xem dòng `>` ở thẻ bảng ráp bài 1.)*
+- **E2 29/11 tối, ảnh giỏ cùng vật với thẻ (tester SK-071 E1e mục 4):** bài 3 giỏ "Roots" đã đổi (trên). Bài 6 giỏ "Tiny leaves" (lá phượng) và thẻ lá trinh nữ vẫn giống nhau: không có ảnh chụp sẵn nào khác cho lá li ti; việc cho designer ở dòng `>` giỏ `tray_tiny` bài 6, chờ PM.
+- **Nhãn thẻ có chữ của tên giỏ** (bài 3 "Green leaves", "Big roots"; bài 4 "Ten o'clock flowers", "Pumpkin bud"…; bài 5 "Lotus seeds", "Hạt lạc"): tên gọi thường của vật, hay chính là từ bộ phận bé cần nghe. Giữ, PM chọn nếu muốn bỏ (như *Núi, sông và biển* bài 5).
+
+### Phần Chơi bảy bài (`build_tray`, lịch sử trước 29/11)
 
 | Bài | Lệnh | Nhóm bắt buộc (món) · màu | Nhóm `limit` (món bẫy) |
 | --- | --- | --- | --- |
@@ -455,19 +546,19 @@ Mọi ý chưa chắc có dòng `> [CẦN KIỂM]` ngay dưới trường trong 
 > [CẦN KIỂM] "Nhiều cây mọc lên từ hạt" (dương xỉ, rêu không có hạt; mía, sắn trồng bằng khúc thân); hạt mít, hạt xoài nảy mầm thấy rõ rễ và mầm; rễ mọc xuống trước, mầm vươn lên sau; hạt mít to, nhẵn; hạt xoài to, dẹt; cây lúa mọc từ hạt thóc, cây sen mọc từ hạt sen; cây xoài lớn nhiều năm; quả mít mọc trên thân và cành to; một số hạt có độc (đậu sống, hạt táo) nên không cho bé cầm hạt gần miệng.
 
 **Bài 2**
-> [CẦN KIỂM] Giá đỗ ủ tối thân trắng, dài, lá vàng nhợt; giá đỗ là hạt đậu xanh nảy mầm (bài 1 kệ Chơi, bài 2 thẻ); cây thiếu sáng lúc đầu vươn dài nhưng yếu; đưa ra chỗ sáng kịp thì cây khoẻ lại; cây thiếu nước tưới kịp thì tươi lại; tưới quá nhiều nước cây cũng yếu; nắng gắt giữa trưa hè làm lá rau héo; trời rét bà con che nilon (nhà kính, vòm nilon) cho cây non; ví dụ "thiếu ấm" trẻ ba miền đều hiểu (nay chỉ là ví dụ ô Warmth, không vào câu hỏi); cỏ xavan mùa khô vàng úa nhưng gốc vẫn sống, có mưa lại xanh (món `tray_dry_grass` xếp vào "No water"). Bỏ 18/11: cỏ dưới tấm bạt (quyết định 11).
+> [CẦN KIỂM] Giá đỗ ủ tối thân trắng, dài, lá vàng nhợt; giá đỗ là hạt đậu xanh nảy mầm (bài 1 kệ Chơi, bài 2 thẻ); cây thiếu sáng lúc đầu vươn dài nhưng yếu; đưa ra chỗ sáng kịp thì cây khoẻ lại; cây thiếu nước tưới kịp thì tươi lại; tưới quá nhiều nước cây cũng yếu; nắng gắt giữa trưa hè làm lá rau héo; trời rét bà con che nilon (nhà kính, vòm nilon) cho cây non; ví dụ "thiếu ấm" trẻ ba miền đều hiểu (nay chỉ là ví dụ ô Warmth, không vào câu hỏi); cỏ xavan mùa khô vàng úa nhưng gốc vẫn sống, có mưa lại xanh (món `tray_dry_grass` xếp vào "No water"). Bỏ 18/11: cỏ dưới tấm bạt (quyết định 11). Thêm 29/11 (SK-071 bước 2): cây non mọc trong tối thân dài, mảnh, lá vàng nhợt (thẻ `tray_pale`, giỏ "No light").
 
 **Bài 3**
 > [CẦN KIỂM] Bàng, xoài, mít là cây to quen ở cả ba miền; rễ giữ cây đứng vững, toả rộng dưới đất; vỏ cây bọc quanh thân; cành mọc ra từ thân, mang lá, hoa, quả; "lá giúp cây làm ra thức ăn" là cách nói chấp nhận được cho trẻ năm tới bảy tuổi; cây gạo ra hoa đỏ khi cành trụi lá.
 
 **Bài 4**
-> [CẦN KIỂM] Hoa mười giờ, cúc thấy đủ bốn bộ phận khi nhấc khỏi chậu; nụ → hoa → quả ở cây bí; quả xoài mọc ra từ hoa xoài; "thân cây to cũng là một loại thân"; hoa mười giờ nở khi nắng lên; tên EN "ten o'clock flower" (tên phổ biến là "moss rose", dễ lẫn với rêu "moss" của bài 7).
+> [CẦN KIỂM] Hoa mười giờ, cúc thấy đủ bốn bộ phận khi nhấc khỏi chậu; nụ → hoa → quả ở cây bí; quả xoài mọc ra từ hoa xoài; "thân cây to cũng là một loại thân"; hoa mười giờ nở khi nắng lên; tên EN "ten o'clock flower" (tên phổ biến là "moss rose", dễ lẫn với rêu "moss" của bài 7). Thêm 29/11 (SK-071 bước 2): nụ sen là hoa sen chưa nở (ảnh giỏ "Bud"); quả bí non bên trong đã có hạt non (`feedback` thẻ bí non).
 
 **Bài 5** (từng cặp, mỗi rau quả một bộ phận)
 > [CẦN KIỂM] Cà rốt, củ cải trắng là rễ; mía là thân; rau muống mình ăn cả thân và lá non (chỉ ở ô Thân và lá); rau cải, xà lách là lá; súp lơ là chùm nụ hoa; hoa bí là hoa; chuối, cam, xoài, cà chua là quả (cà chua thường gọi là rau); hạt lạc (người Việt quen gọi "củ lạc", lạc mọc dưới đất), hạt đậu xanh, hạt sen là hạt; hạt gạo là hạt của cây lúa; đường ở Việt Nam chủ yếu làm từ mía.
 
 **Bài 6**
-> [CẦN KIỂM] Lá dừa là một lá xẻ thành nhiều lá nhỏ (bài nói "a coconut leaf splits into many strips"); lá phượng là lá kép gồm rất nhiều lá li ti; lá chuối rất to, dài, gió to dễ rách; lá bàng to, tròn bầu, dày, bóng; trinh nữ có lá kép li ti, giống lá phượng về hình; cây dừa mọc nhiều ở vùng ven biển, ven sông; cây chuối, cây dừa không gọi là "tree" với trẻ; tàu lá dừa dài hơn cái giường.
+> [CẦN KIỂM] Lá dừa là một lá xẻ thành nhiều lá nhỏ (bài nói "a coconut leaf splits into many strips"); lá phượng là lá kép gồm rất nhiều lá li ti; lá chuối rất to, dài, gió to dễ rách; lá bàng to, tròn bầu, dày, bóng; trinh nữ có lá kép li ti, giống lá phượng về hình; cây dừa mọc nhiều ở vùng ven biển, ven sông; cây chuối, cây dừa không gọi là "tree" với trẻ; tàu lá dừa dài hơn cái giường. Thêm 29/11 (SK-071 bước 2): lá sen gần tròn (ảnh giỏ "Round leaves"); lá ngô dài, hẹp (thẻ `tray_corn`; miền Nam gọi "lá bắp").
 
 **Bài 7**
 > [CẦN KIỂM] Dương xỉ, rêu không có hoa; hoa giấy (phần màu là lá bắc, bài chỉ nói "hoa giấy") có nhiều màu, cành có gai; hướng dương hạt mọc ở giữa bông; cây hướng dương có thể cao hơn trẻ năm tới bảy tuổi; hoa sen có cánh to, mềm, có sen hồng, sen trắng; hoa sen nở mùa hè (đã ghi ở #5); hoa đào màu hồng, cánh nhỏ; dương xỉ có từ trước khủng long; tên EN hoa mai ("yellow apricot blossom", đã ghi ở #5).
@@ -495,3 +586,4 @@ Mọi ý chưa chắc có dòng `> [CẦN KIỂM]` ngay dưới trường trong 
 6. ~~Bài 2 q5, bài 6 q5~~: xử lý 18/11 lượt 2 theo rà ảnh tester B1, B2 (phiên chính chốt). Bài 2: hình câu q2 đổi sang `explore_needs`, giá đỗ trước q5 chỉ còn ở ô Học và kệ Chơi; `prompt` q5 đổi thành "Look closely. Which plant grew in the dark?" · "Em nhìn kỹ nhé. Cây nào đã lớn lên ở chỗ tối?" (không trùng nhãn "No light", bé suy từ màu lá ra chỗ tối), `hint` thành "Plants in the sun stay green." · "Cây ở chỗ có nắng thì lá vẫn xanh." (loại trừ). Còn một đường nhớ lại (ví dụ ô No light "bean sprouts grow in the dark"); muốn chắc DOK 2 thì cần ảnh cây nhợt khác (phương án b của tester). Bài 6: thêm món kệ `tray_mimosa` (dùng lại `q5_mimosa`) vào nhóm Tiny leaves.
 7. Bài 7 q6: hình câu là hàng rau non (cây chưa ra hoa), để không đẩy về phía misconception (luống hoa) hay tự làm bằng chứng (dương xỉ). Tester xem có cần hình khác (một khu vườn nhiều loại cây) không.
 8. Bài 5 bỏ ảnh mâm cơm của "Bảng soạn" (`Vietnamese family meal`): ô Học dùng ảnh từng món để thấy rõ bộ phận. PM xác nhận.
+9. *(SK-071 bước 2, 29/11; PM chốt qua đêm, Duy xem lại)* Phần Chơi giỏ: bài 1 chờ SK-080 (`arrange_board/row`); bài 4 xếp giỏ dù nụ, hoa, quả cũng là chuỗi (PM đổi sang chờ SK-080 nếu muốn); bài 7 nhóm `limit` "No flowers" thành giỏ thật, bỏ nhóm màu đỏ; bài 2 tên giỏ "Healthy" khác dạng ngữ pháp "No water", "No light". Bài 2 câu w2: bi thuỷ tinh (lựa chọn sai) nay là ảnh mới với bé trong chủ đề vì Chơi bài 1 không vào gói (content-editor nghiêng về giữ). Bốn ảnh mới (mục "Phần Chơi (giỏ, SK-071)"). R2 của SK-081: bài 2 tới 7 cùng `sort_into_groups` (sáu bài liền), bài 1 `arrange_board/row`.

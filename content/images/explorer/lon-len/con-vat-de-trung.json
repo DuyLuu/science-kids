@@ -98,9 +98,10 @@
     "tray.tray_ducklings": {
       "same_as": "learn.explore.explore_ducklings"
     },
-    "tray.tray_piglets": {
-      "same_as": "learn.explore.explore_piglets",
-      "lesson": "lon-len/con-vat-de-con"
+    "tray.tray_puppies": {
+      "same_as": "learn.explore.explore_born",
+      "lesson": "lon-len/vat-song-nao-cung-co-vong-doi",
+      "note": "SK-071 (content-editor 29/11 chiều): thẻ chó con mới sinh của giỏ \"Drinks milk\", thay tray.tray_piglets (cùng cảnh bú với ảnh giỏ nghé bú)."
     },
     "q1": {
       "same_as": "w1",
@@ -233,6 +234,13 @@
     "reward.duck_card": {
       "same_as": "tray.tray_duck",
       "lesson": "goi-ten-va-nhom-dong-vat/ca-va-luong-cu"
+    },
+    "tray.tray_hatch": {
+      "same_as": "q4.q4_egg"
+    },
+    "tray.tray_milk": {
+      "same_as": "learn.explore.explore_calf",
+      "lesson": "lon-len/con-vat-de-con"
     }
   }
 }

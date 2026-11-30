@@ -8,6 +8,7 @@ est_minutes: 6
 sensitive: false
 archived: false
 ai_draft: true
+thinking_tool: sequence
 ---
 
 ## Tiêu đề
@@ -107,8 +108,8 @@ fact.en: Each seed has a tiny baby plant inside.
 fact.vi: Trong mỗi hạt có một cây con tí hon.
 > [CẦN KIỂM] Trong hạt có phôi (một cây con rất nhỏ, có rễ mầm, thân mầm, lá mầm). Nguồn (đã mở 26/11): Royal Botanic Gardens, Kew, "What is a seed?", https://www.kew.org/read-and-watch/what-is-a-seed ("The embryo is essentially a very small version of the young plant."); New York Botanical Garden, "What Is a Seed?", https://www.nybg.org/planttalk/what-is-a-seed/ ("The embryo is a tiny plant that has a root, a stem, and one or more leaves."). Hạt lan có phôi chưa phát triển, vẫn là phôi.
 > Luật 7: ảnh hạt đậu xanh khô nguyên vỏ, không thấy phôi. "Each seed" nói về hạt, không nói "mọi cây mọc từ hạt" (luật chủ đề số mười lăm). Không trùng câu ví dụ từ `seed` ("A seed can grow into a plant."). Không lời dặn an toàn (dòng `>` đầu mục Học).
-image.brief: [ảnh] Một nắm hạt đậu xanh khô đựng trong bát gốm nhỏ hoặc rải trên nền trơn, chụp gần từ trên xuống, thấy rõ từng hạt nhỏ, tròn, xanh; không tay người, không bao bì, không chữ. Ảnh vuông hoặc ngang có khoảng trống (khung vuông ô Học, món Chơi; thẻ ba lựa chọn 5:2; thẻ từ 2:1; câu q4 dùng hình vẽ `q4_seed`, không dùng ảnh này). Hình gốc của cả chủ đề. Từ khoá tìm ảnh (EN): mung bean seeds; Vigna radiata seeds; green gram bowl
-image.alt.en: Small green beans
+image.brief: [ảnh] Một nắm hạt đậu xanh khô đựng trong bát gốm nhỏ hoặc rải trên nền trơn, chụp gần từ trên xuống, thấy rõ từng hạt nhỏ, tròn, xanh; không tay người, không bao bì, không chữ. Ảnh vuông hoặc ngang có khoảng trống (khung vuông ô Học, món Chơi; thẻ ba lựa chọn 5:2; thẻ từ 2:1; câu q4 và bảng ráp dùng hình vẽ `arrange_seeds`, không dùng ảnh này). Hình gốc của cả chủ đề. Từ khoá tìm ảnh (EN): mung bean seeds; Vigna radiata seeds; green gram bowl
+image.alt.en: Small mung beans
 image.alt.vi: Đậu xanh nhỏ
 examples.1.en: trees, flowers and vegetables around us
 examples.1.vi: cây to, cây hoa và rau quanh em
@@ -133,7 +134,7 @@ fact.vi: Có loại hạt cọ còn to hơn cả đầu em.
 image.brief: [ảnh] Một đống hạt mít to, nhẵn, màu nâu nhạt hoặc trắng ngà đặt trên đĩa hay nền trơn, chụp gần; không có múi mít, không dao, không tay người, không chữ. Ảnh ngang có khoảng trống (khung vuông ô Học và món Chơi; khung 4:3 câu q2). Từ khoá tìm ảnh (EN): jackfruit seeds; Artocarpus heterophyllus seeds
 image.alt.en: Big jackfruit seeds
 image.alt.vi: Những hạt mít to
-examples.1.en: tiny, round green beans
+examples.1.en: tiny, round mung beans
 examples.1.vi: hạt đậu xanh nhỏ, tròn
 examples.2.en: big, smooth jackfruit seeds
 examples.2.vi: hạt mít to, nhẵn
@@ -152,7 +153,7 @@ fact.en: Seeds soak up water, then sprout.
 fact.vi: Những hạt giống hút nước, rồi mới nảy mầm.
 > [CẦN KIỂM] Hạt hút nước, trương lên, rồi mới nảy mầm (bước đầu của nảy mầm). Nguồn (đã mở 26/11): Royal Horticultural Society (RHS School Gardening), "Seed sowing glossary", https://www.rhs.org.uk/education-learning/school-gardening/resources/getting-started/seed-sowing-glossary ("It starts with the seed coat absorbing water, expanding and splitting"); University of Florida IFAS, Plant Propagation, "Seed germination: imbibition", https://propg.ifas.ufl.edu/04-seeds/03-germination/08-seedsgermination-imbibition.html ("for germination to begin the seed must become hydrated.").
 > Câu chính đã tám từ nên `fact` sáu từ (chữ in mười bốn). Không nói rễ hút nước (ranh giới SK-051), chỉ nói hạt hút nước. Gần ý câu ví dụ từ `soil` ("Seeds sprout in wet soil."), khác chữ, khác ý (hạt hút nước trước); app không đọc câu ví dụ từ vựng. Không chữ khoá câu q4 ("The root comes out before the leaves" là gợi ý, không vào `fact`).
-image.brief: [hình vẽ] Một hạt đậu xanh đang nảy mầm nằm ở mặt đất, nhìn ngang như mặt cắt: phía dưới là đất nâu, một rễ trắng dài có vài rễ con đâm xuống; phía trên là nền kem, một mầm xanh có hai lá non vươn lên; vẽ gần thực tế, không tay người, không chữ, không mũi tên, không nét viền. Khung vuông ô Học, thẻ `order_sequence`; khung 4:3 câu q3; thẻ từ 2:1. Cùng nét, cùng nền với `q4_seed`, `q4_seedling` (ba thẻ câu q4). Hình gốc của cả chủ đề (SK-051 quyết định 10, đã vẽ).
+image.brief: [hình vẽ] Một hạt đậu xanh đang nảy mầm nằm ở mặt đất, nhìn ngang như mặt cắt: phía dưới là đất nâu, một rễ trắng dài có vài rễ con đâm xuống; phía trên là nền kem, một mầm xanh có hai lá non vươn lên; vẽ gần thực tế, không tay người, không chữ, không mũi tên, không nét viền. Khung vuông ô Học, thẻ ráp hình; khung 4:3 câu q3; thẻ từ 2:1. Cùng nét, cùng nền với `arrange_seeds`, `arrange_seedling` (ba thẻ bảng ráp; trước E2 29/11 tối là ba thẻ câu q4). Hình gốc của cả chủ đề (SK-051 quyết định 10, đã vẽ).
 image.alt.en: A bean seed with a root and shoot
 image.alt.vi: Hạt đậu có rễ và mầm
 examples.1.en: the seed cracks open
@@ -196,114 +197,66 @@ term_keys: seed, shoot
 
 ## Chơi
 
-> Bé chọn ba chặng của hạt: một hạt (hạt đậu xanh hoặc hạt mít), một hạt nảy mầm (giá đỗ), một cây non (cây đậu con hoặc hàng rau non). Đạt khi khay có đủ ba món lớn lên được, không cần mỗi chặng một món (`fill_no_limit`, SK-072); món bẫy bị từ chối, không lên khay.
-> Món bẫy: bi thuỷ tinh (tròn, nhỏ như hạt) và bóng cao su (tròn, nhiều màu): trông giống hạt nhưng không bao giờ nảy mầm. Kệ bảy món, toàn ảnh chụp.
-> Sửa 18/11 (SK-051 quyết định 13): món `tray_sprout` đổi từ hình vẽ hạt nảy mầm (món đúng duy nhất là hình vẽ trên kệ) sang ảnh giá đỗ (giá đỗ là hạt đậu xanh nảy mầm), dùng lại `explore_dark` của bài 2. Key món giữ `tray_sprout`. Cây đậu con trên kệ là ảnh chụp gốc `tray_seedling`.
+> SK-080 đợt 1 (content-editor 29/11 chiều, nháp AI): ráp hình `arrange_board` `row` "Từ hạt tới cây non", đúng layout ghi chờ ở SK-071 bước 2. Ba ô: Hạt đậu xanh → Giá đỗ (hạt nảy mầm) → Cây đậu con. Ba thẻ bé đặt, không ô mốc (bậc 1–2 của Explorer: ba thẻ; bài mở chủ đề). App tự vẽ hai mũi tên, không nhãn mũi tên. Ba thẻ là ba hình vẽ có sẵn cùng nét (từ E2 29/11 tối; trước là ba ảnh chụp, xem dòng `>` cuối khối `### arrange`), không hình mới.
+> **Lệch đề xuất cũ (hàng cây xoài: hạt xoài → cây xoài non → cây xoài to), ghi lý do:** (1) câu q5 hỏi đúng "A mango seed grows into what?" (DOK 2) và câu q6 là `trees_not_from_seeds` (cây to không mọc từ hạt, Sai): hàng xoài đặt ngay trước Quiz làm sẵn đáp án cả hai câu, trong đó có câu misconception; (2) cần hai ảnh mới (hạt xoài, cây xoài non). Hàng đậu lấy lại đúng ý của khay cũ (hạt → nảy mầm → cây non, ý chính một và ba) và dùng ảnh chụp có sẵn. Hàng đậu gần câu q4 (`order_sequence` ba hình vẽ hạt, hạt nảy mầm, cây đậu con): **cần PM xem** có đổi câu q4 khi mở lại Quiz không *(đã xử lý E2 29/11 tối: PM chốt mục 8, câu q4 nay `true_false`)*. *Lớn lên* bài 5 (vòng đời đậu năm ô, `cycle`) là chủ đề sau, ở mức cao hơn (cả vòng), nên lặp ở đây là xoắn ốc, không trùng dạng.
+> Chế độ từng ô một: ô đầu sáng; sai thì thẻ nảy về, app tự đọc `feedback`; sai hai lần thì thẻ đúng sáng. Không nút Xong.
+> Bỏ khay cũ (SK-078): ảnh gốc `tray_seedling` chuyển sang từ `soil` (chỗ dùng lại trong bài), *Lớn lên* bài 5 đổi năm chỗ "Dùng lại hình" sang `soil` cùng lượt. Hạt mít, hàng rau non không làm thẻ thừa (Explorer không thẻ nhiễu); bi thuỷ tinh, bóng cao su bỏ (grep 29/11: `tray_ball`, `tray_marble` của bài này chỉ là "Dùng lại hình", không bài nào trỏ khoá khay bài này).
 
-### tray
-id: 7ff03756-d469-4d1e-b44e-90d7563c33c7
-type: build_tray
+### arrange
+id: 3a69a2c8-663b-4f72-9181-075f42651d59
+type: arrange_board
 version: 1
-prompt.en: From seed to young plant
-prompt.vi: Từ hạt tới cây non
-capacity: 3
-success_when: fill_no_limit
-messages.start.en: Pick three things that can grow.
-messages.start.vi: Em chọn ba thứ lớn lên được nhé.
-messages.balanced.en: Great! A seed sprouts, then it grows.
-messages.balanced.vi: Tuyệt! Hạt nảy mầm, rồi lớn lên.
-messages.has_limited.en: That one cannot grow.
-messages.has_limited.vi: Món này không lớn lên được.
-> Lời nhắn `has_limited` đúng với cả hai món bẫy (bi thuỷ tinh, bóng cao su).
-> SK-072: bỏ `messages.full`, `messages.missing.*`; câu `start` cũ nêu tên ba chặng, đã đổi. `balanced` nói chung về hạt nên vẫn đúng khi khay có hai hạt và một cây non.
-> **SK-072, Chơi mất ý chính:** bỏ "đủ nhóm" thì khay không còn đòi đủ ba chặng hạt → hạt nảy mầm → cây non (bé chọn hạt đậu, hạt mít, cây đậu con vẫn đạt). Khay chỉ còn ý "hạt, cây lớn lên được; bi, bóng thì không". Ý ba chặng vẫn có ở câu q4 (`order_sequence`). Chờ SK-071 (xếp vào giỏ).
+layout: row
+prompt.en: How does a seed grow?
+prompt.vi: Hạt lớn lên thế nào?
+messages.start.en: Tap what comes first.
+messages.start.vi: Em chạm vào hình đầu tiên nhé.
+messages.done.en: Seed, sprout, then a young plant!
+messages.done.vi: Hạt, nảy mầm, rồi thành cây non!
 
-#### group tray_seed
-label.en: Seed
-label.vi: Hạt
-color: nau_dat
-role: required
+#### slot arrange_s1
+answer: arrange_seeds
 
-#### group tray_sprouting
-label.en: Sprout
-label.vi: Hạt nảy mầm
-color: vang_hoe
-role: required
+#### slot arrange_s2
+answer: arrange_sprouts
 
-#### group tray_young
-label.en: Young plant
-label.vi: Cây non
-color: gi_dong
-role: required
+#### slot arrange_s3
+answer: arrange_seedling
 
-#### group tray_never
-label.en: Cannot grow
-label.vi: Không lớn lên được
-color: do_son
-role: limit
-
-#### item tray_beans
-label.en: Green beans
+#### card arrange_seeds
+label.en: Mung beans
 label.vi: Hạt đậu xanh
-group: tray_seed
-image.brief: Dùng lại hình `explore_seeds`. Từ khoá tìm ảnh (EN): mung bean seeds
-image.alt.en: Small green beans
-image.alt.vi: Đậu xanh nhỏ
+image.brief: [hình vẽ] Một nhúm hạt đậu xanh nhỏ, tròn nằm trên mặt đất, nhìn gần; cùng nét, cùng nền với `explore_sprout` (đất nâu nhìn ngang như mặt cắt, nền kem phía trên); vẽ gần thực tế, không tay người, không chữ, không nét viền. Thẻ ráp hình vuông; khung 4:3 câu q4. Hình gốc từ E2 29/11 tối (trước là thẻ `q4_seed` của câu q4 `order_sequence`, đã vẽ; designer đổi khoá mục ảnh `q4.q4_seed` thành `arrange.arrange_seeds`).
+image.alt.en: Mung beans on the soil
+image.alt.vi: Đậu xanh trên mặt đất
+feedback.en: Look! These seeds have not sprouted yet.
+feedback.vi: Em nhìn kìa, hạt này chưa nảy mầm.
 
-#### item tray_marble
-label.en: Glass marbles
-label.vi: Bi thuỷ tinh
-group: tray_never
-image.brief: Dùng lại hình `tray_marble` ở bài `sinh-vat-song-o-dau/dang-song-da-chet-chua-tung-song`. Từ khoá tìm ảnh (EN): glass marbles close up
-image.alt.en: Glass marbles
-image.alt.vi: Những viên bi thuỷ tinh
+#### card arrange_sprouts
+label.en: Sprouting bean
+label.vi: Hạt đậu nảy mầm
+image.brief: Dùng lại hình `explore_sprout`.
+image.alt.en: A bean seed with a root and shoot
+image.alt.vi: Hạt đậu có rễ và mầm
+feedback.en: Look! A little root and shoot came out.
+feedback.vi: Em nhìn kìa, rễ và mầm nhỏ đã nhú ra.
 
-#### item tray_sprout
-label.en: Bean sprouts
-label.vi: Giá đỗ
-group: tray_sprouting
-image.brief: Dùng lại hình `explore_dark` ở bài `cay-quanh-em/cay-can-gi-de-lon`. Từ khoá tìm ảnh (EN): bean sprouts
-image.alt.en: White bean sprouts
-image.alt.vi: Giá đỗ trắng
-> Giá đỗ là hạt đậu xanh nảy mầm. Bài 2 dạy giá đỗ ủ trong tối; ở đây bé chỉ cần nhận ra hạt đã nảy mầm.
-> [CẦN KIỂM] Giá đỗ là hạt đậu xanh nảy mầm (đã ghi ở bài 2).
-
-#### item tray_young_plants
-label.en: Young plants
-label.vi: Hàng rau non
-group: tray_young
-image.brief: Dùng lại hình `explore_plants` ở bài `sinh-vat-song-o-dau/vat-song-hay-khong-song`. Từ khoá tìm ảnh (EN): young vegetable seedlings soil row
-image.alt.en: Young plants in the soil
-image.alt.vi: Cây non mọc trên đất
-
-#### item tray_jackfruit
-label.en: Jackfruit seeds
-label.vi: Hạt mít
-group: tray_seed
-image.brief: Dùng lại hình `explore_jackfruit_seeds`. Từ khoá tìm ảnh (EN): jackfruit seeds
-image.alt.en: Big jackfruit seeds
-image.alt.vi: Những hạt mít to
-
-#### item tray_ball
-label.en: Rubber balls
-label.vi: Bóng cao su
-group: tray_never
-image.brief: Dùng lại hình `tray_ball` ở bài `thoi-tiet-va-cac-mua/thoi-tiet-hom-nay`. Từ khoá tìm ảnh (EN): colourful rubber bouncy balls
-image.alt.en: Colourful rubber balls
-image.alt.vi: Những quả bóng cao su nhiều màu
-
-#### item tray_seedling
+#### card arrange_seedling
 label.en: Young bean plant
 label.vi: Cây đậu con
-group: tray_young
-image.brief: [ảnh] Một cây đậu con mới mọc trên đất, thấy thân non và hai, ba lá xanh đầu tiên, thấy mặt đất quanh gốc; chụp gần, nền đất; không tay người, không chậu có chữ, không chữ. Ảnh vuông hoặc ngang có khoảng trống (món Chơi vuông, thẻ từ 2:1). Hình gốc của cả chủ đề (món Chơi, từ `soil`). Từ khoá tìm ảnh (EN): bean seedling soil; young bean plant; mung bean seedling
+image.brief: [hình vẽ] Cây đậu con trên đất: cùng cây đậu xanh với hình hạt nảy mầm `explore_sprout` nhưng lớn hơn, thân xanh cao hơn, có hai, ba lá non; cùng nét, cùng nền (đất nâu nhìn ngang như mặt cắt, nền kem phía trên); vẽ gần thực tế, không tay người, không chữ, không nét viền. Thẻ ráp hình vuông. Hình gốc từ E2 29/11 tối (trước là thẻ `q4_seedling` của câu q4 `order_sequence`, đã vẽ; designer đổi khoá mục ảnh `q4.q4_seedling` thành `arrange.arrange_seedling`).
 image.alt.en: A young bean plant in the soil
 image.alt.vi: Cây đậu con trên đất
+feedback.en: Look! It has green leaves now.
+feedback.vi: Em nhìn kìa, cây đã có lá xanh.
+> **E2 29/11 tối (PM chốt sau E1 mục 4; tester SK-071 E1e mục 3):** thẻ `arrange_sprouts` không còn dùng ảnh giá đỗ `explore_dark` (giá đỗ mọc trong tối, là ảnh giỏ "No light" và đáp án câu q5 bài 2). Ảnh nảy mầm có ánh sáng **có sẵn** duy nhất là hình vẽ `explore_sprout` (mầm xanh, hai lá non, mọc trên mặt đất). Để cả bảng một kiểu hình (TEMPLATE "trên một kệ Chơi chỉ dùng một kiểu hình"), hai thẻ kia cũng đổi sang hai hình vẽ cùng nét, cùng cây đậu: `q4_seed` (nhúm đậu xanh trên đất), `q4_seedling` (cây đậu con). Ba hình vẽ này trước là ba thẻ câu q4 `order_sequence`; câu q4 nay đổi sang `true_false` (lặp đúng bảng ráp, PM chốt mục 8), nên ba hình chuyển sang bảng, số chỗ dùng mỗi hình không tăng. Nhãn thẻ giữa đổi "Bean sprouts" · "Giá đỗ" → "Sprouting bean" · "Hạt đậu nảy mầm" (giá đỗ là món ăn mọc trong tối; nhãn mới khớp hình). `alt` theo hình mới. Cần `tts` nhãn `arrange_sprouts` (EN, VI); ảnh ba thẻ: designer đổi mục chọn ảnh `arrange.arrange_seeds` ← mục `q4.q4_seed` (chuyển khoá), `arrange.arrange_sprouts` → `same_as` `learn.explore.explore_sprout`, `arrange.arrange_seedling` ← mục `q4.q4_seedling` (chuyển khoá); cả ba khung vuông (hình vẽ đã có bản vuông của thẻ `order_sequence`). Câu q4 mới dùng lại `arrange_seeds` ở khung 4:3 (cần crop 4:3). *Lớn lên* bài 5 có `arrange_seeds`, `arrange_seedling` riêng (ảnh chụp), không đổi.
+> Explorer không đọc chữ: thẻ chỉ có ảnh, `label` là tên app đọc sau khi chạm (nhãn hai thẻ đầu, cuối đã có clip; nhãn thẻ giữa đổi E2, sinh lại). `feedback` tả điều nhìn thấy trong ảnh, sáu tới tám từ EN, không nói ô nào. `prompt` năm từ, `start` bốn từ, `done` sáu từ. Chữ mới **cần clip** EN và VI: `prompt`, `start`, `done`, ba `feedback`.
+> [CẦN KIỂM] Giá đỗ là hạt đậu xanh nảy mầm (đã ghi ở bài 2). "Seeds have not sprouted yet" không phủ định hai lần: một chữ "not", nói điều nhìn thấy.
 
 ## Quiz
 
-> Sáu câu, dễ tới khó. DOK từ q1 tới q6: 1, 1, 1, 2, 2, 2. Ba format: `single_choice` (q1, q5; ba lựa chọn), `true_false` (q2 Đúng, q3 Sai, q6 Sai), `order_sequence` (q4, ba thẻ).
-> Hình câu `single_choice` và `order_sequence` là hàng rào tre trung tính. Câu nào cũng tự đủ nghĩa khi chỉ nghe.
+> Sáu câu, dễ tới khó. DOK từ q1 tới q6: 1, 1, 1, 2, 2, 2. Hai format (từ E2 29/11 tối): `single_choice` (q1, q5; ba lựa chọn), `true_false` (q2 Đúng, q3 Sai, q4 Đúng, q6 Sai). Câu q4 `order_sequence` cũ (hạt → hạt nảy mầm → cây con) bỏ vì lặp đúng bảng ráp.
+> Hình câu `single_choice` là hàng rào tre trung tính. Câu nào cũng tự đủ nghĩa khi chỉ nghe.
 
 ### q1
 id: ec99f275-5100-4200-b413-60be84158fbb
@@ -336,10 +289,10 @@ image.alt.vi: Lá xanh trên cành cây
 
 #### option q1_beans
 correct: true
-label.en: green beans
+label.en: mung beans
 label.vi: hạt đậu xanh
 image.brief: Dùng lại hình `explore_seeds`. Từ khoá tìm ảnh (EN): mung bean seeds
-image.alt.en: Small green beans
+image.alt.en: Small mung beans
 image.alt.vi: Đậu xanh nhỏ
 
 #### option q1_lotus
@@ -396,45 +349,26 @@ feedback_true.vi: Rễ trắng mới là phần đâm xuống.
 
 ### q4
 id: fad64be5-98b4-43eb-ab4d-0b45bbcd6735
-format: order_sequence
+format: true_false
 version: 1
 dok: 2
-prompt.en: Start with the seed. Put them in order.
-prompt.vi: Bắt đầu từ hạt. Em xếp theo thứ tự nhé.
-image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
-image.alt.en: A bamboo fence in a garden
-image.alt.vi: Hàng rào tre trước khu vườn
-answer: q4_seed, q4_sprout, q4_seedling
-hint.en: The root comes out before the leaves.
-hint.vi: Rễ nhú ra trước khi có lá.
-explanation_correct.en: Yes! The young plant will keep growing.
-explanation_correct.vi: Đúng rồi! Cây non sẽ còn lớn nữa.
-explanation_wrong.en: The order is seed, sprout, young plant.
-explanation_wrong.vi: Thứ tự là hạt, hạt nảy mầm, rồi cây non.
-> DOK 2: xếp ba chặng một cây đậu theo thời gian. Đúng một thứ tự. `prompt` nêu thẻ đầu (như nếp `order_sequence` của #5); gợi ý chỉ nhắc một mốc, không gọi tên cả ba thẻ. Thẻ trong file không theo thứ tự đúng.
-> Ba thẻ là hình vẽ cùng nét, cùng nền đất, cùng cây đậu xanh (SK-051 quyết định 13): `q4_seed`, `explore_sprout`, `q4_seedling`. Ảnh chụp hạt đậu (`explore_seeds`) và cây đậu con (`tray_seedling`) chỉ ở ô Học, kệ Chơi, từ vựng.
-
-#### item q4_sprout
-label.en: sprouting bean
-label.vi: hạt đậu nảy mầm
-image.brief: Dùng lại hình `explore_sprout`.
-image.alt.en: A bean seed with a root and shoot
-image.alt.vi: Hạt đậu có rễ và mầm
-
-#### item q4_seedling
-label.en: young bean plant
-label.vi: cây đậu con
-image.brief: [hình vẽ] Cây đậu con trên đất: cùng cây đậu xanh với hình hạt nảy mầm `explore_sprout` nhưng lớn hơn, thân xanh cao hơn, có hai, ba lá non; cùng nét, cùng nền (đất nâu nhìn ngang như mặt cắt, nền kem phía trên); vẽ gần thực tế, không tay người, không chữ, không nét viền. Thẻ `order_sequence` vuông.
-image.alt.en: A young bean plant in the soil
-image.alt.vi: Cây đậu con trên đất
-
-#### item q4_seed
-label.en: green beans
-label.vi: hạt đậu xanh
-image.brief: [hình vẽ] Một nhúm hạt đậu xanh nhỏ, tròn nằm trên mặt đất, nhìn gần; cùng nét, cùng nền với `explore_sprout` (đất nâu nhìn ngang như mặt cắt, nền kem phía trên); vẽ gần thực tế, không tay người, không chữ, không nét viền. Thẻ `order_sequence` vuông.
-image.alt.en: Green beans on the soil
+prompt.en: Plant a seed upside down. The shoot still grows up.
+prompt.vi: Gieo hạt lộn ngược. Mầm vẫn vươn lên trên.
+image.brief: Dùng lại hình `arrange_seeds`.
+image.alt.en: Mung beans on the soil
 image.alt.vi: Đậu xanh trên mặt đất
-> Sửa 18/11 lượt 2 (tester c4): `alt` riêng của hình vẽ, khác `alt` ảnh chụp `explore_seeds` ("Small green beans") để VoiceOver đọc hai hình khác nhau thành hai câu khác nhau. Không có chữ "seed" của `prompt`.
+answer: true
+hint.en: Think where the shoot always goes.
+hint.vi: Em nghĩ xem mầm lúc nào cũng vươn về đâu nhé.
+explanation_correct.en: Yes! The shoot turns and grows up.
+explanation_correct.vi: Đúng rồi! Mầm tự quay lại và vươn lên.
+explanation_wrong.en: This is true. The shoot still grows up.
+explanation_wrong.vi: Câu này đúng. Mầm vẫn vươn lên trên.
+feedback_false.en: The root turns down. The shoot turns up.
+feedback_false.vi: Rễ quay xuống dưới, mầm quay lên trên.
+> **E2 29/11 tối (PM chốt sau E1 mục 8; SK-082 danh sách Quiz Explorer, #7 1·q5):** câu cũ `order_sequence` "Start with the seed. Put them in order." (hạt → hạt nảy mầm → cây đậu con) lặp đúng bảng ráp ngay trước Quiz, nên đổi sang `true_false` cùng vai (ô q4, DOK 2). Danh sách SK-082 đề xuất đổi câu q5 sang ý 1.3 có từ "shoot"; `## Lộ trình` khoá câu 5 (SC), nên ý 1.3 và từ "shoot" chuyển vào ô q4 này (cùng DOK 2), câu q5 giữ. Câu thay, giữ `id` cũ của ô (gắn lại 29/11 đêm), cần `tts` `prompt`, `hint`, giải thích, `feedback_false` (EN, VI). Ba thẻ hình vẽ của câu cũ chuyển sang bảng ráp (`arrange_seeds`, `arrange_seedling` là hình gốc, `arrange_sprouts` dùng lại `explore_sprout`).
+> DOK 2: áp ý chính ba ("The root grows down. The shoot grows up.") vào một tình huống mới (hạt nằm lộn ngược). Câu khẳng định, đáp án Đúng, không phủ định. Khác câu q3 (DOK 1, nhớ lại chiều mầm mọc trên hình). Hình là nhúm hạt trên đất, không cho thấy chiều mọc (không làm bằng chứng).
+> Đúng khoa học (kiến thức phổ thông về hướng trọng lực của cây): hạt nằm theo chiều nào thì rễ vẫn quay xuống, mầm vẫn quay lên. Ví dụ dễ kiểm: thí nghiệm gieo đậu lộn ngược trong cốc ở sách khoa học tiểu học.
 
 ### q5
 id: cb1f32f4-0e41-4f7e-b8e8-3565f83384cc
@@ -520,7 +454,7 @@ term.vi: hạt
 example.en: A seed can grow into a plant.
 example.vi: Hạt có thể mọc thành cây.
 image.brief: Dùng lại hình `explore_seeds`. Từ khoá tìm ảnh (EN): mung bean seeds
-image.alt.en: Small green beans
+image.alt.en: Small mung beans
 image.alt.vi: Đậu xanh nhỏ
 
 ### shoot
@@ -554,7 +488,7 @@ term.en: soil
 term.vi: đất
 example.en: Seeds sprout in wet soil.
 example.vi: Hạt nảy mầm trong đất ẩm.
-image.brief: Dùng lại hình `tray_seedling`. Từ khoá tìm ảnh (EN): bean seedling soil
+image.brief: [ảnh] Một cây đậu con mới mọc trên đất, thấy thân non và hai, ba lá xanh đầu tiên, thấy mặt đất quanh gốc; chụp gần, nền đất; không tay người, không chậu có chữ, không chữ. Ảnh vuông hoặc ngang có khoảng trống (thẻ Chơi vuông, thẻ từ 2:1). Hình gốc của cả chủ đề từ 29/11 (trước là món kệ `tray_seedling`, khay bỏ ở SK-080; thẻ Chơi `arrange_seedling` và *Lớn lên* bài 5 trỏ khoá này). Từ khoá tìm ảnh (EN): bean seedling soil; young bean plant; mung bean seedling
 image.alt.en: A young bean plant in the soil
 image.alt.vi: Cây đậu con trên đất
 > Câu ví dụ không nói "cây cần đất" (sen, bèo sống trong nước; ranh giới SK-051).
@@ -580,19 +514,20 @@ image.alt.vi: Quả mít trên thân cây
 ## Ghi chú cho hoạ sĩ
 
 - **Loại hình:** ảnh chụp thật, trừ ba hình vẽ cây đậu (SK-051 quyết định 10, 13). Không người nhìn rõ mặt; không bàn tay trẻ cầm hạt; không bao bì, gói hạt giống có chữ.
-- **Hình vẽ (mục `own`, `changes: ["drawn"]`, credit "Science Kids"; cùng nét, cùng nền với `bean-sprout.jpg`):** hạt đậu nảy mầm thấy rễ và mầm (`explore_sprout`, đã vẽ; hình gốc cả chủ đề: ô Học, q3, q4, từ `shoot`, từ `root`), một nhúm hạt đậu xanh trên đất (`q4_seed`, vẽ mới), cây đậu con trên đất (`q4_seedling`, vẽ mới). Ba thẻ q4 đều là hình vẽ. Kệ Chơi không có hình vẽ nào.
-- **Ảnh mới, hình gốc của cả chủ đề (giữ đúng key, `alt`, truy vấn đầu ở `_topic.md`):** hạt đậu xanh (`explore_seeds`), hạt mít (`explore_jackfruit_seeds`), cây đậu con trên đất (`tray_seedling`: món Chơi, từ `soil`; trước 18/11 là `q4_seedling`), cây xoài to (`explore_big_tree`).
+- **Hình vẽ (mục `own`, `changes: ["drawn"]`, credit "Science Kids"; cùng nét, cùng nền với `bean-sprout.jpg`):** hạt đậu nảy mầm thấy rễ và mầm (`explore_sprout`, đã vẽ; hình gốc cả chủ đề: ô Học, q3, q4, từ `shoot`, từ `root`), một nhúm hạt đậu xanh trên đất (`q4_seed`, vẽ mới), cây đậu con trên đất (`q4_seedling`, vẽ mới). Ba thẻ q4 đều là hình vẽ. Kệ Chơi không có hình vẽ nào. *(E2 29/11 tối: ba hình vẽ này nay là ba thẻ bảng ráp; `q4_seed` → `arrange_seeds`, `q4_seedling` → `arrange_seedling` (đổi khoá mục ảnh), thẻ giữa dùng lại `explore_sprout`; câu q4 mới dùng lại `arrange_seeds` khung 4:3. Bảng ráp toàn hình vẽ; ảnh chụp `explore_seeds`, `soil` còn ở ô Học, q1, từ vựng.)*
+- **Ảnh mới, hình gốc của cả chủ đề (giữ đúng key, `alt`, truy vấn đầu ở `_topic.md`):** hạt đậu xanh (`explore_seeds`), hạt mít (`explore_jackfruit_seeds`), cây đậu con trên đất (`soil`, từ 29/11; trước là `tray_seedling`, trước 18/11 là `q4_seedling`: thẻ Chơi, từ `soil`; designer đổi khoá mục ảnh `tray.tray_seedling` thành `vocab.soil`), cây xoài to (`explore_big_tree`).
+- *(Trước E2 29/11 tối; nay ba hình vẽ, xem mục trên.)* **Chơi `arrange_board` (SK-080, 29/11):** ba thẻ ảnh chụp crop vuông 1:1 (khung `arrange_card`), chủ thể giữa khung, cùng cỡ: hạt đậu xanh (`explore_seeds`), giá đỗ (`explore_dark` bài 2), cây đậu con (`soil`). Không ảnh mới, không nền. Ảnh `explore_jackfruit_seeds`, `explore_plants`, `tray_marble`, `q1_ball` không còn dùng ở Chơi bài này.
 - **Ảnh mới chỉ dùng ở bài này:** quả mít trên thân cây (`jackfruit_card`).
-- **Ảnh dùng lại:** bài 2 `explore_dark` (giá đỗ, món `tray_sprout`); *Sinh vật sống ở đâu?* bài 1 `explore_plants` (w1, món Chơi), bài 3 `explore_alive` (q1), `tray_marble` (món Chơi), bài 5 `tray_rice` (q5); *Cơ thể của em* bài 6 `explore_feel` (w2); *Thời tiết và các mùa* bài 1 `tray_ball` (món Chơi); *Gọi tên và nhóm động vật* bài 1 `w1` (hàng rào tre, hình câu q1, q4, q5), `w1_lotus` (q1, q5).
+- **Ảnh dùng lại:** bài 2 `explore_dark` (giá đỗ, món `tray_sprout`); *Sinh vật sống ở đâu?* bài 1 `explore_plants` (w1, món Chơi), bài 3 `explore_alive` (q1), `tray_marble` (món Chơi), bài 5 `tray_rice` (q5); *Cơ thể của em* bài 6 `explore_feel` (w2); *Thời tiết và các mùa* bài 1 `tray_ball` (món Chơi; từ 29/11 trỏ `q1_ball` ở bài `cay-quanh-em/cay-can-gi-de-lon`, nơi giữ brief gốc, cùng ảnh); *Gọi tên và nhóm động vật* bài 1 `w1` (hàng rào tre, hình câu q1, q4, q5), `w1_lotus` (q1, q5).
 - **`alt` riêng:** q5 `q5_tree` dùng `explore_big_tree` với `alt` "A big tree with fruit" · "Cây to có quả".
 - **Ảnh khó:** cây xoài thấy cả cây, không bị nhà, dây điện che.
-- **Màu:** Học: hạt `nau_dat`, nhiều hình nhiều cỡ `vang_hoe`, rễ và mầm `cham`, cả cây to `gi_dong`. Chơi: hạt `nau_dat`, hạt nảy mầm `vang_hoe`, cây non `gi_dong`, không lớn lên được `do_son`.
+- **Màu:** Học: hạt `nau_dat`, nhiều hình nhiều cỡ `vang_hoe`, rễ và mầm `cham`, cả cây to `gi_dong`. Chơi: bảng `arrange_board` không dùng màu nhóm.
 
 ## Ghi chú cho dev
 
-- **Block và format:** Học `explore_groups` bốn nhóm + `word_list` (seed, shoot). Chơi `build_tray` ba chỗ, ba nhóm `required`, một nhóm `limit`, bảy món. Khởi động `true_false` (w1 Sai, w2 Sai). Quiz `single_choice` (q1, q5; ba lựa chọn), `true_false` (q2 Đúng, q3 Sai, q6 Sai), `order_sequence` (q4). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`trees_not_from_seeds`). Không có `labels` ở câu `true_false`.
-- **`order_sequence` q4:** thứ tự đúng `q4_seed`, `q4_sprout`, `q4_seedling`.
-- **Màn Chơi, ví dụ để kiểm (`fill_no_limit`, SK-072):** Hạt đậu xanh, Giá đỗ, Cây đậu con → `balanced`; Hạt đậu xanh, Hạt mít, Cây đậu con → `balanced` (không cần đủ ba chặng); Giá đỗ, Hàng rau non → `start`; kéo Bi thuỷ tinh hay Bóng cao su vào khay → bị từ chối, đọc `has_limited`, khay không đổi.
+- **Block và format:** Học `explore_groups` bốn nhóm + `word_list` (seed, shoot). Chơi (SK-080, 29/11) `arrange_board` (`arrange`), `layout: row`, ba ô, ba thẻ bé đặt, không `fixed`; Explorer `one_slot_at_a_time`; `thinking_tool: sequence` ở frontmatter. Khởi động `true_false` (w1 Sai, w2 Sai). Quiz `single_choice` (q1, q5; ba lựa chọn), `true_false` (q2 Đúng, q3 Sai, q4 Đúng, q6 Sai; q4 từ E2 29/11 tối, trước là `order_sequence`). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`trees_not_from_seeds`). Không có `labels` ở câu `true_false`.
+- **`order_sequence` q4:** *(bỏ E2 29/11 tối; q4 nay `true_false` Đúng "Plant a seed upside down. The shoot still grows up.", giữ `id` cũ. Bảng ráp `row`: `arrange_seeds` → `arrange_sprouts` → `arrange_seedling`, ba hình vẽ.)* Thứ tự cũ `q4_seed`, `q4_sprout`, `q4_seedling`.
+- **Màn Chơi, ví dụ để kiểm (SK-080, từng ô một):** ô một sáng; chạm Hạt đậu nảy mầm → nảy về, đọc "Look! A little root and shoot came out."; chạm Hạt đậu xanh → vào ô một, ô hai sáng; chạm Hạt đậu nảy mầm → vào ô hai; chạm Cây đậu con → vào ô ba → đọc `done`, mũi tên sang Quiz. Không nút Xong.
 - **Hình đổi 18/11:** món `tray_sprout` (key giữ) nay dùng lại `explore_dark` bài 2; `tray_seedling` thành ảnh gốc (thay `q4_seedling`); `q4_seed`, `q4_seedling` là hình vẽ.
 - **Khởi động trỏ:** w1 → `sinh-vat-song-o-dau/vat-song-hay-khong-song`, w2 → `co-the-cua-em/nem-va-so` (đều đã có id).
 - **Thưởng:** bộ mới `set: plants`; cần khoá `collectible.set.plants` (ios-dev, SK-051).

@@ -221,56 +221,9 @@
       "lesson": "cay-quanh-em/cay-co-hoa-re-than-la-hoa"
     },
     "q1": {
-      "same_as": "q6",
-      "lesson": "goi-ten-va-nhom-dong-vat/dong-vat-co-vu"
-    },
-    "q1.q1_cauliflower": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Cauliflower_heads_on_a_shelf.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Cauliflower_heads_on_a_shelf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "A white cauliflower",
-      "author": "Jeffery Martin",
-      "license": "CC0 1.0",
-      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-      "crop": {
-        "left": 0.0,
-        "top": 0.36,
-        "width": 0.75,
-        "height": 0.4
-      },
-      "note": "Designer (agent) 18/11, SK-051: bản cắt khung choice_3 của learn.explore.explore_eat_flowers."
-    },
-    "q1.q1_carrot": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Bunches_of_carrots.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Bunches_of_carrots.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Bunches of carrots",
-      "author": "Robert Couse-Baker",
-      "license": "CC BY 2.0",
-      "license_url": "https://creativecommons.org/licenses/by/2.0",
-      "note": "Designer (agent) 18/11, SK-051: bản cắt khung choice_3 của learn.explore.explore_eat_roots.",
-      "crop": {
-        "left": 0.162,
-        "top": 0.3,
-        "width": 0.675,
-        "height": 0.4
-      }
-    },
-    "q1.q1_tomato": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Tomato_plant_2026_G3.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Tomato_plant_2026_G3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Tomato plant 2026 G3",
-      "author": "George Chernilevsky",
-      "license": "CC BY 4.0",
-      "license_url": "https://creativecommons.org/licenses/by/4.0",
-      "note": "Designer (agent) 18/11, SK-051: bản cắt khung choice_3 của learn.explore.explore_eat_fruits.",
-      "crop": {
-        "left": 0.143,
-        "top": 0.3,
-        "width": 0.714,
-        "height": 0.4
-      }
+      "same_as": "learn.explore.explore_eggs",
+      "lesson": "goi-ten-va-nhom-dong-vat/chim-va-bo-sat",
+      "note": "SK-071 (content-editor 29/11 chiều): câu q1 mới true_false \"Eggs come from plants.\" (Sai), thay câu chọn rễ. Ba mục q1.q1_cauliflower, q1.q1_carrot, q1.q1_tomato không còn chỗ trỏ trong .md; giữ vì có thể mục khác same_as tới (designer dọn). Designer xem khung 4:3."
     },
     "q3": {
       "same_as": "q6",
@@ -466,6 +419,18 @@
         "width": 0.749,
         "height": 0.562
       }
+    },
+    "tray.tray_roots": {
+      "same_as": "learn.explore.explore_roots",
+      "lesson": "cay-quanh-em/cay-to-re-than-canh-la"
+    },
+    "tray.tray_flowers": {
+      "same_as": "learn.explore.explore_look",
+      "lesson": "cay-quanh-em/cay-co-hoa-re-than-la-hoa"
+    },
+    "tray.tray_seeds": {
+      "same_as": "learn.explore.explore_seeds",
+      "lesson": "cay-quanh-em/cay-moc-len-tu-hat"
     }
   }
 }

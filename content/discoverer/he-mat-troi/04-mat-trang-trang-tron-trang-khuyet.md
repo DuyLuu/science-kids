@@ -473,7 +473,7 @@ label.en: clouds
 label.vi: đám mây
 feedback.en: The Moon has no air, so no clouds.
 feedback.vi: Mặt Trăng không có không khí nên không có mây.
-image.brief: Dùng lại hình `tray_white_cloud` ở bài `thoi-tiet-va-thien-tai/giong-sam-va-set`. Từ khoá tìm ảnh (EN): fair weather cumulus clouds
+image.brief: Dùng lại hình `q1_white` ở bài `thoi-tiet-va-thien-tai/giong-sam-va-set`. Từ khoá tìm ảnh (EN): fair weather cumulus clouds
 image.alt.en: Small white clouds in a blue sky
 image.alt.vi: Mấy đám mây trắng nhỏ trên trời xanh
 

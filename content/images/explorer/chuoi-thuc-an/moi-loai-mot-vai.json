@@ -30,8 +30,9 @@
       "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha"
     },
     "w3": {
-      "same_as": "q2",
-      "lesson": "chuoi-thuc-an/con-vat-kiem-an-the-nao"
+      "same_as": "q4",
+      "lesson": "chuoi-thuc-an/con-vat-kiem-an-the-nao",
+      "note": "designer 29/11 đêm (SK-082 E2b): trỏ q4 (ảnh gốc chuyển từ q2)."
     },
     "learn.explore.explore_start": {
       "source": "Wikimedia Commons",
@@ -92,26 +93,6 @@
       },
       "note": "SK-045 (designer 14/11): Chuột đồng sọc (Apodemus agrarius) sống, ngoài bãi lá khô; không bẫy, không lồng, không tay người. Crop cho khung sq."
     },
-    "tray.tray_wood_owl": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Owl_Decoy-saam-1986.65.59_1.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Owl_Decoy-saam-1986.65.59_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Owl Decoy",
-      "author": "Anonymous",
-      "license": "CC0 1.0",
-      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-      "crop": {
-        "left": 0,
-        "top": 0.03,
-        "width": 1,
-        "height": 0.93
-      },
-      "note": "SK-045 (designer 14/11): Cú gỗ (mồi nhử cú, gỗ đánh bóng, mắt thuỷ tinh) trên cọc đỡ. Crop cho khung sq."
-    },
-    "tray.tray_owl": {
-      "same_as": "tray.tray_owl",
-      "lesson": "chuoi-thuc-an/con-vat-kiem-an-the-nao"
-    },
     "tray.tray_rice": {
       "source": "Wikimedia Commons",
       "source_url": "https://commons.wikimedia.org/wiki/File:Rice_Plants_(IRRI).jpg",
@@ -127,30 +108,6 @@
         "height": 1
       },
       "note": "SK-045 (designer 14/11): Bông lúa chín vàng trên ruộng thí nghiệm IRRI. Crop cho khung sq."
-    },
-    "tray.tray_toy_mouse": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Spielzeugmaus_-_Toy_mouse_1.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Spielzeugmaus_-_Toy_mouse_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Spielzeugmaus - Toy mouse 1",
-      "author": "Sciencia58",
-      "license": "CC0 1.0",
-      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-      "crop": {
-        "left": 0.14,
-        "top": 0,
-        "width": 0.729,
-        "height": 1
-      },
-      "note": "SK-045 (designer 14/11): Chuột đồ chơi lên dây cót bằng nhựa đen trên nền trắng, không nhãn hiệu. Crop cho khung sq."
-    },
-    "tray.tray_grasshopper": {
-      "same_as": "learn.explore.explore_insects",
-      "lesson": "goi-ten-va-nhom-dong-vat/con-trung-va-con-vat-nhieu-chan"
-    },
-    "tray.tray_grass": {
-      "same_as": "tray.tray_grass",
-      "lesson": "chuoi-thuc-an/chuoi-thuc-an-la-gi"
     },
     "q1": {
       "same_as": "q1",
@@ -292,6 +249,43 @@
     },
     "reward.mouse_card": {
       "same_as": "tray.tray_mouse"
+    },
+    "arrange.arrange_rice": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Rice_Plants_(IRRI).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/19/Rice_Plants_%28IRRI%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Rice Plants (IRRI)",
+      "author": "IRRI Images",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.1,
+        "top": 0,
+        "width": 0.75,
+        "height": 1
+      },
+      "note": "Designer 29/11 chiều (SK-080): thẻ ráp hình, crop vuông 1:1 (bông lúa chín ở giữa) từ ảnh của chuoi-thuc-an/moi-loai-mot-vai learn.explore.explore_start; ghi đủ nguồn vì same_as không mang crop riêng."
+    },
+    "arrange.arrange_mouse": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Striped_field_mouse_(51554361125).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Striped_field_mouse_%2851554361125%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Striped field mouse (51554361125)",
+      "author": "Andrey Gulivanov",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.3071,
+        "top": 0.14,
+        "width": 0.4135,
+        "height": 0.62
+      },
+      "note": "Designer 29/11 chiều (SK-080): thẻ ráp hình, crop vuông 1:1 (con chuột ở giữa) từ ảnh của chuoi-thuc-an/chuoi-thuc-an-la-gi w2; ghi đủ nguồn vì same_as không mang crop riêng."
+    },
+    "arrange.arrange_owl": {
+      "same_as": "learn.explore.explore_hunt",
+      "lesson": "chuoi-thuc-an/con-vat-kiem-an-the-nao",
+      "note": "Designer 29/11 chiều (SK-080): thẻ ráp hình 1:1; ảnh gốc đã gần vuông (lệch ≤ 5 %), dùng lại nguyên crop."
     }
   }
 }

@@ -228,7 +228,7 @@
       "same_as": "learn.explore.explore_star"
     },
     "q5.q5_mountain": {
-      "same_as": "tray_mountain",
+      "same_as": "q1.q1_mountain",
       "lesson": "be-mat-trai-dat/dat-va-nuoc-tren-trai-dat"
     },
     "q5.q5_moon": {

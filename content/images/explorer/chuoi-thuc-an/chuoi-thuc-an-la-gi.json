@@ -337,6 +337,30 @@
     },
     "reward.caterpillar_card": {
       "same_as": "q4.q4_caterpillar"
+    },
+    "tray.tray_frog": {
+      "same_as": "learn.explore.explore_amphibians",
+      "lesson": "goi-ten-va-nhom-dong-vat/ca-va-luong-cu"
+    },
+    "tray.tray_buffalo": {
+      "same_as": "q1",
+      "lesson": "goi-ten-va-nhom-dong-vat/con-vat-an-gi"
+    },
+    "tray.tray_caterpillar": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Kleiner_Kohlwei%C3%9Fling_Pieris_rapae.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Kleiner_Kohlwei%C3%9Fling_Pieris_rapae.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Kleiner Kohlweißling Pieris rapae",
+      "author": "Holger Krisp",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "crop": {
+        "left": 0.078,
+        "top": 0,
+        "width": 0.844,
+        "height": 1
+      },
+      "note": "designer 29/11 tối (E1c): ảnh mới, sâu bướm cải trắng nằm ngang trên cuống, nền mờ, khác ảnh explore_plant_food; cắt 4:3"
     }
   }
 }

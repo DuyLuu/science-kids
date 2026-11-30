@@ -123,7 +123,7 @@ recall_from.note.en: Prior knowledge. An island has water all around it.
 recall_from.note.vi: Kiến thức nền. Đảo là vùng đất có nước bao quanh.
 prompt.en: An island floats on the sea, like a boat.
 prompt.vi: Hòn đảo nổi trên mặt biển, như một con thuyền.
-image.brief: Dùng lại hình `tray_island` ở bài `be-mat-trai-dat/dat-va-nuoc-tren-trai-dat`. Từ khoá tìm ảnh (EN): island small sea aerial
+image.brief: Dùng lại hình `q3_island` ở bài `be-mat-trai-dat/dat-va-nuoc-tren-trai-dat`. Từ khoá tìm ảnh (EN): island small sea aerial
 image.alt.en: A small island in the sea
 image.alt.vi: Hòn đảo nhỏ giữa biển
 answer: false
@@ -327,7 +327,7 @@ image.alt.vi: Nắng chiếu trên đáy cát nông
 label.en: Mountain on land
 label.vi: Núi trên đất liền
 group: tray_land_group
-image.brief: Dùng lại hình `tray_mountain` ở bài `be-mat-trai-dat/dat-va-nuoc-tren-trai-dat`. Từ khoá tìm ảnh (EN): mountain green clouds peak
+image.brief: Dùng lại hình `q1_mountain` ở bài `be-mat-trai-dat/dat-va-nuoc-tren-trai-dat`. Từ khoá tìm ảnh (EN): mountain green clouds peak
 image.alt.en: A green mountain
 image.alt.vi: Ngọn núi xanh
 
@@ -536,7 +536,7 @@ image.alt.vi: Hải sâm trên đáy bùn phẳng, tối
 correct: true
 label.en: mountain on land
 label.vi: núi trên đất liền
-image.brief: Dùng lại hình `tray_mountain` ở bài `be-mat-trai-dat/dat-va-nuoc-tren-trai-dat`. Từ khoá tìm ảnh (EN): mountain green clouds peak
+image.brief: Dùng lại hình `q1_mountain` ở bài `be-mat-trai-dat/dat-va-nuoc-tren-trai-dat`. Từ khoá tìm ảnh (EN): mountain green clouds peak
 image.alt.en: A green mountain
 image.alt.vi: Ngọn núi xanh
 

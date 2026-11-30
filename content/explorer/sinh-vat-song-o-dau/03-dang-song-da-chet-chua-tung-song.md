@@ -8,6 +8,7 @@ est_minutes: 6
 sensitive: false
 archived: false
 ai_draft: true
+thinking_tool: cluster
 ---
 
 ## Tiêu đề
@@ -19,7 +20,7 @@ vi: Đang sống, đã chết, chưa từng sống
 en: I can tell alive, dead and never alive.
 vi: Em phân biệt được vật đang sống, đã chết và chưa từng sống.
 > Trạng thái: **nháp do AI soạn (content-editor), chưa duyệt.** Ngày 14/11/2026. Mọi dòng `id:` để trống; chạy `ids` sau bài hai.
-> Sửa `non_living_means_dead` ở ô Học "Never alive", phần Chơi (món bẫy là vật chưa từng sống) và câu q6 (gắn key).
+> Sửa `non_living_means_dead` ở ô Học "Never alive", phần Chơi (giỏ "Đã chết" từ chối vật chưa từng sống; SK-071 bước 2) và câu q6 (gắn key).
 > **Nói về cái chết nhẹ nhàng** (sườn ghi nội dung nhạy cảm: bé có thể vừa mất người thân hay thú cưng). Vật "đã chết" trong bài chỉ là lá khô, cành khô, vỏ sò rỗng (ví dụ chữ, không có ảnh). Không có con vật chết, bộ xương, xương cá, thú cưng; không nói vì sao vật chết. Cờ `sensitive` để `false` vì cờ này dành cho nội dung dậy thì (app ẩn bài); xem `_topic.md`, mục An toàn.
 > **Đúng khoa học:** lá rụng là "đã chết" (từng sống), không phải "không sống" như một câu quiz của nguồn tham khảo. Vật "chưa từng sống" chỉ lấy nhựa, thuỷ tinh, đá. Không đưa đồ gỗ, giấy, vải bông, đồ da vào nhóm "chưa từng sống": các thứ đó làm từ cây hay con vật từng sống.
 
@@ -142,7 +143,7 @@ fact.vi: Giun đất kéo lá khô xuống hang của mình.
 > [CẦN KIỂM] Giun đất kéo lá rụng xuống hang trong đất. Nguồn (đã mở 25/11): Missouri Department of Conservation, "Earthworms", https://mdc.mo.gov/discover-nature/field-guide/earthworms ("…eats dead leaves at the soil surface, sometimes dragging the leaves down into its burrows."); Washington State University, Ask Dr. Universe, "Worms", https://askdruniverse.wsu.edu/2021/05/14/worms-2/ ("Worms sometimes bring leaves and grasses down into their burrows…").
 > Câu chính chín từ, nên `fact` năm từ (chữ in mười bốn). Không nói về cái chết (brief PM lô 1); nối với giun ở bài sáu, bảy. Luật 7: ảnh chỉ có chiếc lá khô, không có giun.
 > VI đổi 25/11 theo tester lô 1 (Whisper nghe "xuống dưới đất" thành "dùng đất"): "Giun đất kéo lá khô xuống dưới đất." → "Giun đất kéo lá khô xuống hang của mình." Sát nguồn MDC ("dragging the leaves down into its burrows"); EN "underground" cùng ý.
-image.brief: Dùng lại hình `tray_dry_leaf` ở bài `da-va-dat/hoa-thach-hinh-thanh-the-nao`. Từ khoá tìm ảnh (EN): dry fallen leaf on ground top view
+image.brief: [ảnh] Một chiếc lá khô màu nâu vàng vừa rụng nằm trên mặt đất, chụp thẳng từ trên xuống; không có người, không có giun, không có chữ. Hình gốc từ 29/11: món `tray_dry_leaf` của *Đá và đất* bài bảy (Discoverer) đã bỏ, brief gốc chuyển về đây; *Sinh vật sống ở đâu* bài bốn, *Thời tiết và các mùa* bài hai, *Đá và đất* bài mười dùng lại. Từ khoá tìm ảnh (EN): dry fallen leaf on ground top view
 image.alt.en: A dry fallen leaf
 image.alt.vi: Chiếc lá khô vừa rụng
 examples.1.en: a dry leaf on the ground
@@ -185,46 +186,47 @@ term_keys: dead, never_alive
 
 ## Chơi
 
-> Bé chọn hai vật đang sống hoặc đã từng sống; kệ có vật đang sống (ốc sên, cây non) và vật đã chết (lá khô, cành khô). Đạt khi khay có đủ hai món (SK-072, `fill_no_limit`: không cần một vật sống và một vật đã chết; con ốc sên và cây non vẫn đạt). Vật chưa từng sống không vào khay: nó trượt về kệ và app đọc `has_limited`.
-> SK-072 (25/11): bỏ "đủ nhóm" làm Chơi **mất một phần ý chính hai** (lá khô đã từng sống, nay đã chết): bé có thể chọn hai vật đang sống, không chọn vật đã chết nào. Phần sửa quan niệm "vật không sống là vật đã chết" vẫn còn, vì ba bẫy chưa từng sống bị từ chối kèm lời `has_limited`. `prompt` cũ "Pick one alive and one dead" · "Chọn một vật đang sống và một vật đã chết" và `balanced` cũ "Great! The dead one was alive once." · "Tuyệt! Vật đã chết từng có lúc sống." sai khi khay không có vật đã chết; đổi cả hai. Đã báo trong ticket SK-072.
-> Món bẫy là vật chưa từng sống (hòn đá, chai nhựa, viên bi): bé mang quan niệm "vật không sống là vật đã chết" sẽ chọn chúng vào nhóm "Đã chết". Lời nhắn `has_limited` sửa ngay quan niệm đó.
-> Kệ bảy món, toàn ảnh chụp, hai chỗ.
+> Xếp vào giỏ (`sort_into_groups`, SK-071 bước 2, 28–29/11, nháp AI; chế độ từng giỏ một): ba giỏ đúng ba loại của mục tiêu bài: "Alive" · "Đang sống" (ốc sên, cây non), "Dead" · "Đã chết" (cành khô), "Never alive" · "Chưa từng sống" (chai nhựa, bi thuỷ tinh). Năm thẻ. Thẻ sai không vào giỏ; xếp hết năm thẻ là xong.
+> **Nhóm `limit` cũ "Never alive" thành giỏ thật**, như bài một: mục tiêu bài là phân biệt cả ba loại, nên ranh giới giữa ba giỏ là ý chính. Mọi thẻ có giỏ, nên **không còn món bẫy** (SK-071 Quyết định 2). Lệch luật "mỗi nhóm `required` một giỏ" (PM chốt qua đêm, Duy xem lại).
+> Lấy lại ý chính hai mà SK-072 làm yếu: giỏ "Đã chết" phải có cành khô. `non_living_means_dead` thành phép thử ngay trong Chơi: ở giỏ hai ("Đã chết"), bé mang quan niệm "vật không sống là vật đã chết" sẽ chạm chai nhựa hay bi thuỷ tinh, thẻ về kệ và `feedback` hỏi "nó có bao giờ lớn lên không".
+> Thứ tự giỏ: "Đang sống" (dễ thấy nhất: con vật, cây xanh), "Đã chết", rồi "Chưa từng sống" là giỏ cuối.
+> Ảnh giỏ: "Đã chết" là ảnh lá khô của ô Học "Dead" (thẻ lá khô bỏ, chỉ còn cành khô: lá khô và cành khô đều khô, nâu; đó chính là dấu hiệu bé cần nhìn, không phải hai hình giống hệt). "Chưa từng sống" là hòn đá của ô Học "Never alive" (thẻ hòn đá bỏ). "Đang sống" **không** lấy ảnh lá bàng xanh của ô Học "Alive": ảnh đó đã dùng bốn chỗ (ô Học, q1, q4, từ `leaf`; luật 7 tối đa ba). Dùng bàn tay em bé, ví dụ ba của ô đó ("you, too"), cùng ảnh giỏ "Alive" ở bài một. Đổi ảnh thẻ thành ảnh giỏ không thêm chỗ dùng cho lá khô, hòn đá.
 
 ### tray
 id: 742c7155-f279-4ee9-a727-7391d8471e36
-type: build_tray
+type: sort_into_groups
 version: 1
-prompt.en: Pick two that are or were alive
-prompt.vi: Chọn hai vật đang sống hoặc đã từng sống
-capacity: 2
-success_when: fill_no_limit
-messages.start.en: Pick two that are or were alive.
-messages.start.vi: Em chọn hai vật đang sống hoặc đã từng sống nhé.
-messages.balanced.en: Great! Both of these are or were alive.
-messages.balanced.vi: Tuyệt! Cả hai đều đang sống hoặc đã từng sống.
-messages.has_limited.en: That one was never alive.
-messages.has_limited.vi: Vật này chưa bao giờ sống.
-> Lời nhắn `has_limited` đúng với cả ba món bẫy (chai nhựa, hòn đá, bi thuỷ tinh). Lời nhắn `balanced` đúng với mọi cặp đạt (hai vật sống, hai vật đã chết, hay mỗi thứ một).
-> SK-072 (25/11): `success_when` đổi sang `fill_no_limit`; bỏ `messages.full` và hai `messages.missing.*`. Đổi `prompt`, `start` (cũ "Find something alive and something dead." · "Em tìm một vật đang sống và một vật đã chết nhé.") và `balanced` (ghi chú ở mục Chơi). Lệnh mới nói "are or were alive" · "đang sống hoặc đã từng sống": vẫn gọi tên hai loại nhưng nối bằng "or" · "hoặc", không đòi mỗi loại một món. Sinh lại sáu clip (`prompt`, `start`, `balanced`, EN và VI).
+prompt.en: Put each one in its basket.
+prompt.vi: Em xếp mỗi thứ vào đúng giỏ nhé.
+messages.start.en: Is it alive now? Was it alive once?
+messages.start.vi: Nó đang sống không? Nó đã từng sống không?
+messages.done.en: Great! Dead things were alive once.
+messages.done.vi: Tuyệt! Vật đã chết thì đã từng sống.
+> `prompt` sáu từ, `start` tám từ (hai câu hỏi, đúng hai bước nghĩ), `done` sáu từ. `done` nói thẳng ý sửa `non_living_means_dead`. Nói về cái chết nhẹ nhàng: chỉ lá khô, cành khô. Lời `balanced`, `has_limited` cũ bỏ (khay SK-072).
 
 #### group tray_alive
 label.en: Alive
 label.vi: Đang sống
 color: gi_dong
-role: required
+image.brief: Dùng lại hình `explore_people` ở bài `goi-ten-va-nhom-dong-vat/dong-vat-co-vu`. Từ khoá tìm ảnh (EN): baby hand holding adult finger
+image.alt.en: A baby's hand holding a finger
+image.alt.vi: Bàn tay em bé nắm ngón tay người lớn
 
 #### group tray_dead
 label.en: Dead
 label.vi: Đã chết
 color: nau_dat
-role: required
+image.brief: Dùng lại hình `explore_dead`. Từ khoá tìm ảnh (EN): dry fallen leaf on ground top view
+image.alt.en: A dry fallen leaf
+image.alt.vi: Chiếc lá khô vừa rụng
 
 #### group tray_never
 label.en: Never alive
 label.vi: Chưa từng sống
-color: do_son
-role: limit
-> Nhãn `limit` gọi tên loại ("Never alive"), không theo dạng "Not …" vì "Not alive" ở đây sẽ gom cả nhóm "Đã chết".
+color: cham
+image.brief: Dùng lại hình `explore_never`. Từ khoá tìm ảnh (EN): smooth pebble stone sand
+image.alt.en: A smooth stone
+image.alt.vi: Hòn đá cuội
 
 #### item tray_snail
 label.en: Snail
@@ -233,6 +235,8 @@ group: tray_alive
 image.brief: Dùng lại hình `tray_snail` ở bài `goi-ten-va-nhom-dong-vat/oc-bach-tuoc-va-con-vat-bien`. Từ khoá tìm ảnh (EN): garden snail on leaf side view
 image.alt.en: A snail on a leaf
 image.alt.vi: Con ốc sên trên lá
+feedback.en: Does it eat and grow?
+feedback.vi: Nó có ăn và lớn lên không?
 
 #### item tray_bottle
 label.en: Plastic bottle
@@ -241,22 +245,8 @@ group: tray_never
 image.brief: Dùng lại hình `q4_bottle` ở bài `ho-hap/vi-sao-ta-phai-tho`. Từ khoá tìm ảnh (EN): plastic water bottle no label
 image.alt.en: A bottle of water
 image.alt.vi: Chai nước
-
-#### item tray_dry_leaf
-label.en: Dry leaf
-label.vi: Lá khô
-group: tray_dead
-image.brief: Dùng lại hình `tray_dry_leaf` ở bài `da-va-dat/hoa-thach-hinh-thanh-the-nao`. Từ khoá tìm ảnh (EN): dry fallen leaf on ground top view
-image.alt.en: A dry fallen leaf
-image.alt.vi: Chiếc lá khô vừa rụng
-
-#### item tray_stone
-label.en: Stone
-label.vi: Hòn đá
-group: tray_never
-image.brief: Dùng lại hình `w1_stone` ở bài `ho-hap/vi-sao-ta-phai-tho`. Từ khoá tìm ảnh (EN): smooth pebble stone sand
-image.alt.en: A smooth stone
-image.alt.vi: Hòn đá cuội
+feedback.en: Did it ever grow, like a plant?
+feedback.vi: Nó có bao giờ lớn lên như cái cây không?
 
 #### item tray_seedlings
 label.en: Young plants
@@ -265,6 +255,8 @@ group: tray_alive
 image.brief: Dùng lại hình `explore_plants` ở bài `sinh-vat-song-o-dau/vat-song-hay-khong-song`. Từ khoá tìm ảnh (EN): young vegetable seedlings soil row
 image.alt.en: Young plants in the soil
 image.alt.vi: Cây non mọc trên đất
+feedback.en: Are these little plants still growing?
+feedback.vi: Những cây nhỏ này có còn lớn thêm không?
 
 #### item tray_stick
 label.en: Dry stick
@@ -273,6 +265,8 @@ group: tray_dead
 image.brief: [ảnh] Một cành cây khô đã gãy, không còn lá, nằm ngang trên mặt đất, ảnh ngang; không có người, không có chữ. Từ khoá tìm ảnh (EN): dry fallen branch stick ground
 image.alt.en: A dry stick on the ground
 image.alt.vi: Cành cây khô trên mặt đất
+feedback.en: Was it part of a tree once?
+feedback.vi: Nó đã từng là một phần của cây không?
 > Hình gốc, dùng lại ở câu q5 và bài năm. Cành nằm ngang, hợp thẻ rất ngang.
 
 #### item tray_marble
@@ -282,11 +276,15 @@ group: tray_never
 image.brief: [ảnh] Vài viên bi thuỷ tinh trong có vân màu nằm trên nền trơn, chụp gần, ảnh ngang; không có tay, không có chữ. Từ khoá tìm ảnh (EN): glass marbles close up
 image.alt.en: Glass marbles
 image.alt.vi: Những viên bi thuỷ tinh
+feedback.en: Were marbles ever a plant or animal?
+feedback.vi: Bi thuỷ tinh có bao giờ là cây hay con vật không?
 > Hình gốc, dùng lại ở câu q5.
+> `feedback` năm tới bảy từ EN, hỏi đúng bước nghĩ (đang lớn, từng là cây, từng lớn lên), không gọi tên giỏ.
+> Sửa theo góp ý tester 29/11: ba câu VI (chai nhựa, cây non, bi thuỷ tinh) không còn kết bằng "chưa?" hay chứa "đang lớn", vì nghe trùng chữ của nhãn giỏ "Chưa từng sống", "Đang sống". EN không đổi. **Chạy lại `tts` VI** cho ba câu này.
 
 ## Quiz
 
-> Sáu câu, dễ tới khó. DOK từ q1 tới q6: 1, 1, 1, 2, 2, 2. Ba format: `single_choice` (q1 hai lựa chọn; q3, q5 ba lựa chọn), `true_false` (q2, q6), `order_sequence` (q4).
+> Sáu câu, dễ tới khó. DOK từ q1 tới q6: 1, 1, 1, 2, 2, 2. Ba format: `single_choice` (q1, q5 hai lựa chọn; q3 ba lựa chọn), `true_false` (q2, q6), `order_sequence` (q4).
 
 ### q1
 id: 885162f6-90c8-46d1-a14a-1190483e62be
@@ -320,7 +318,7 @@ feedback.en: This leaf is dry and brown.
 feedback.vi: Chiếc lá này khô và nâu.
 label.en: dry leaf
 label.vi: lá khô
-image.brief: Dùng lại hình `tray_dry_leaf` ở bài `da-va-dat/hoa-thach-hinh-thanh-the-nao`. Từ khoá tìm ảnh (EN): dry fallen leaf on ground top view
+image.brief: Dùng lại hình `explore_dead`. Từ khoá tìm ảnh (EN): dry fallen leaf on ground top view
 image.alt.en: A dry fallen leaf
 image.alt.vi: Chiếc lá khô vừa rụng
 
@@ -331,7 +329,7 @@ version: 1
 dok: 1
 prompt.en: A dry leaf was once alive.
 prompt.vi: Chiếc lá khô đã từng sống.
-image.brief: Dùng lại hình `tray_dry_leaf` ở bài `da-va-dat/hoa-thach-hinh-thanh-the-nao`. Từ khoá tìm ảnh (EN): dry fallen leaf on ground top view
+image.brief: Dùng lại hình `explore_dead`. Từ khoá tìm ảnh (EN): dry fallen leaf on ground top view
 image.alt.en: A dry fallen leaf
 image.alt.vi: Chiếc lá khô vừa rụng
 answer: true
@@ -360,7 +358,7 @@ explanation_correct.en: Yes! People made this bottle in a factory.
 explanation_correct.vi: Đúng rồi! Chai nhựa do người làm ra trong nhà máy.
 explanation_wrong.en: The answer is the bottle. It was never alive.
 explanation_wrong.vi: Đáp án là chai nhựa. Chai chưa từng sống.
-> Gợi ý nhắc ô Học có ảnh hòn đá, không phải ảnh của đáp án. Chai nhựa, lá khô, ốc sên là ba món bé vừa gặp ở kệ Chơi.
+> Gợi ý nhắc ô Học có ảnh hòn đá, không phải ảnh của đáp án. Chai nhựa, ốc sên là hai thẻ bé vừa xếp ở Chơi; lá khô là ảnh giỏ "Dead" và ảnh ô Học (SK-071 bước 2).
 
 #### option q3_bottle
 correct: true
@@ -386,7 +384,7 @@ feedback.en: A dry leaf grew on a tree once.
 feedback.vi: Lá khô đã từng mọc trên cây.
 label.en: dry leaf
 label.vi: lá khô
-image.brief: Dùng lại hình `tray_dry_leaf` ở bài `da-va-dat/hoa-thach-hinh-thanh-the-nao`. Từ khoá tìm ảnh (EN): dry fallen leaf on ground top view
+image.brief: Dùng lại hình `explore_dead`. Từ khoá tìm ảnh (EN): dry fallen leaf on ground top view
 image.alt.en: A dry fallen leaf
 image.alt.vi: Chiếc lá khô vừa rụng
 
@@ -420,7 +418,7 @@ image.alt.vi: Chiếc lá vàng trên cành
 #### item q4_dry
 label.en: dry leaf
 label.vi: lá khô
-image.brief: Dùng lại hình `tray_dry_leaf` ở bài `da-va-dat/hoa-thach-hinh-thanh-the-nao`. Từ khoá tìm ảnh (EN): dry fallen leaf on ground top view
+image.brief: Dùng lại hình `explore_dead`. Từ khoá tìm ảnh (EN): dry fallen leaf on ground top view
 image.alt.en: A dry fallen leaf
 image.alt.vi: Chiếc lá khô vừa rụng
 
@@ -436,46 +434,36 @@ id: 7b15d98f-ff0a-476b-853e-0e2b451ea816
 format: single_choice
 version: 1
 dok: 2
-prompt.en: Which one is dead now?
-prompt.vi: Cái nào bây giờ đã chết?
+prompt.en: Both come from plants. Which one is alive?
+prompt.vi: Cả hai đều từ cây mà ra. Cái nào đang sống?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
 image.alt.en: A bamboo fence in a garden
 image.alt.vi: Hàng rào tre trước khu vườn
-hint.en: Which one grew once, but not now?
-hint.vi: Em tìm cái từng lớn lên, nay thì không nữa.
-explanation_correct.en: Yes! The stick grew on a tree once.
-explanation_correct.vi: Đúng rồi! Cành khô từng mọc trên cây.
-explanation_wrong.en: The answer is the dry stick. It was alive once.
-explanation_wrong.vi: Đáp án là cành cây khô. Cành từng sống.
-> DOK 2: tách "đã chết" khỏi "chưa từng sống" (viên bi) và "đang sống" (ốc sên). Ba món bé vừa gặp ở kệ Chơi.
+hint.en: Which one can still grow?
+hint.vi: Cái nào còn lớn lên được?
+explanation_correct.en: Yes! Young plants grow, so they are alive.
+explanation_correct.vi: Đúng rồi! Cây non còn lớn lên, nên cây đang sống.
+explanation_wrong.en: The answer is the young plants. They still grow.
+explanation_wrong.vi: Đáp án là cây non. Cây non vẫn đang lớn.
+> E2 (content-editor 29/11 tối, nháp AI; SK-082 danh sách E2 #2 bài 3 · q5): câu cũ "Which one is dead now?" (ốc sên, cành khô, viên bi; ý hai, đã hỏi năm lần) đổi sang ý một (vật đang sống), ý chỉ hỏi ở DOK 1. Giữ ô q5, `single_choice`, DOK 2 (khớp Lộ trình câu 5). DOK 2: cả hai đều là phần của cây; bé không chọn được theo "cây hay đồ vật", phải nghĩ cái nào còn lớn lên. Hai lựa chọn (cây non, cành khô) đều là thẻ Chơi bé vừa xếp; không thêm lá khô vì ảnh lá khô đã nhiều chỗ trong bài. Đổi cả câu: `prompt`, `hint`, hai `explanation`; lựa chọn mới `q5_plants`, `q5_stick` thành lựa chọn sai (có `feedback`); bỏ `q5_snail`, `q5_marble` (dùng lại ảnh, không chỗ nào trỏ).
 
-#### option q5_snail
-correct: false
-feedback.en: A snail is still alive.
-feedback.vi: Ốc sên vẫn đang sống.
-label.en: snail
-label.vi: ốc sên
-image.brief: Dùng lại hình `tray_snail` ở bài `goi-ten-va-nhom-dong-vat/oc-bach-tuoc-va-con-vat-bien`. Từ khoá tìm ảnh (EN): garden snail on leaf side view
-image.alt.en: A snail on a leaf
-image.alt.vi: Con ốc sên trên lá
+#### option q5_plants
+correct: true
+label.en: young plants
+label.vi: cây non
+image.brief: Dùng lại hình `explore_plants` ở bài `sinh-vat-song-o-dau/vat-song-hay-khong-song`. Từ khoá tìm ảnh (EN): young vegetable seedlings soil row
+image.alt.en: Young plants in the soil
+image.alt.vi: Cây non mọc trên đất
 
 #### option q5_stick
-correct: true
+correct: false
+feedback.en: This stick was alive once. Now it is dead.
+feedback.vi: Cành này từng sống. Bây giờ cành đã chết.
 label.en: dry stick
 label.vi: cành khô
 image.brief: Dùng lại hình `tray_stick`. Từ khoá tìm ảnh (EN): dry fallen branch stick ground
 image.alt.en: A dry stick on the ground
 image.alt.vi: Cành cây khô trên mặt đất
-
-#### option q5_marble
-correct: false
-feedback.en: A marble was never alive.
-feedback.vi: Viên bi chưa bao giờ sống.
-label.en: marbles
-label.vi: bi thuỷ tinh
-image.brief: Dùng lại hình `tray_marble`. Từ khoá tìm ảnh (EN): glass marbles close up
-image.alt.en: Glass marbles
-image.alt.vi: Những viên bi thuỷ tinh
 
 ### q6
 id: eb08905a-c82e-4a1b-8ad8-1cbeba508419
@@ -497,7 +485,7 @@ explanation_wrong.en: This is false. A stone was never alive.
 explanation_wrong.vi: Câu này sai. Hòn đá chưa từng sống.
 feedback_true.en: A stone never grew, ate or drank.
 feedback_true.vi: Hòn đá chưa bao giờ lớn lên, ăn hay uống.
-> Câu misconception (`non_living_means_dead`): bé nghĩ "vật không sống là vật đã chết" sẽ chạm gật đầu. DOK 2: áp định nghĩa "đã chết là đã từng sống" vào một vật bé thấy hằng ngày. Đáp án Sai, giải thích khi đúng không mở đầu bằng "Yes!".
+> Câu misconception (`non_living_means_dead`): bé nghĩ "vật không sống là vật đã chết" sẽ chạm ngón cái lên. DOK 2: áp định nghĩa "đã chết là đã từng sống" vào một vật bé thấy hằng ngày. Đáp án Sai, giải thích khi đúng không mở đầu bằng "Yes!".
 
 ## Từ vựng
 
@@ -508,7 +496,7 @@ term.en: dead
 term.vi: đã chết
 example.en: This dry leaf is dead.
 example.vi: Chiếc lá khô này đã chết.
-image.brief: Dùng lại hình `tray_dry_leaf` ở bài `da-va-dat/hoa-thach-hinh-thanh-the-nao`. Từ khoá tìm ảnh (EN): dry fallen leaf on ground top view
+image.brief: Dùng lại hình `explore_dead`. Từ khoá tìm ảnh (EN): dry fallen leaf on ground top view
 image.alt.en: A dry fallen leaf
 image.alt.vi: Chiếc lá khô vừa rụng
 
@@ -566,16 +554,30 @@ image.alt.vi: Lá bàng chuyển màu đỏ
 
 - **Loại hình:** toàn ảnh chụp thật. Ảnh lựa chọn chọn ảnh ngang (thẻ hai lựa chọn khung 17:10, ba lựa chọn 5:2).
 - **Ảnh cần tìm (năm):** cành bàng lá xanh (ô Học "Alive"); cành khô nằm trên đất; bi thuỷ tinh; một lá vàng còn trên cành (q4); cành bàng lá đỏ (thẻ).
+- **Hình gốc chuyển về bài này (29/11, sửa `image_reuse_target_missing`):** lá khô vừa rụng, nay là `explore_dead` (brief đầy đủ). Món `tray_dry_leaf` của *Đá và đất* bài bảy đã bỏ khi đổi khay sang giỏ (SK-079). Designer chuyển mục chọn ảnh `tray.tray_dry_leaf` của `discoverer/da-va-dat/hoa-thach-hinh-thanh-the-nao` sang `explore.explore_dead` của bài này; năm chỗ khác trong bài trỏ `explore_dead`. *Sinh vật sống ở đâu* bài bốn, *Thời tiết và các mùa* bài hai, *Đá và đất* bài mười trỏ về đây.
 - **An toàn:** không ảnh con vật chết, xương, vỏ sò, hoa héo; lá khô và cành khô là vật "đã chết" duy nhất có ảnh.
 - **q4 (`order_sequence`):** lá xanh, lá vàng, lá khô cùng cỡ lá trong khung vuông; lá xanh (ô Học) là cả cành, cắt sát một hai lá.
-- **Dùng lại:** bài một (`explore_plants`, `tray_car`), bài hai (`explore_slow_plants`); chủ đề *Gọi tên và nhóm động vật* (`w1`, `tray_snail`); *Đá và đất* (`tray_dry_leaf`); *Hô hấp* (`w1_stone`, `q4_bottle`).
-- **Màu:** Học: đang sống `gi_dong`, đã chết `nau_dat`, chưa từng sống `cham`. Chơi: đang sống `gi_dong`, đã chết `nau_dat`, chưa từng sống `do_son`.
+- **Dùng lại:** bài một (`explore_plants`, `tray_car`), bài hai (`explore_slow_plants`); chủ đề *Gọi tên và nhóm động vật* (`w1`, `tray_snail`); *Hô hấp* (`w1_stone`, `q4_bottle`).
+- **Màu:** Học: đang sống `gi_dong`, đã chết `nau_dat`, chưa từng sống `cham`. Giỏ: cùng ba màu đó.
+- **Màn giỏ (SK-071 bước 2):** giỏ "Alive" là bàn tay em bé (như bài một; thẻ: ốc sên, cây non); giỏ "Dead" là lá khô của ô Học (thẻ: cành khô); giỏ "Never alive" là hòn đá cuội của ô Học (thẻ: chai nhựa, bi thuỷ tinh). Ảnh giỏ khung vuông `tray_item`. Không ảnh mới. Không ảnh con vật chết (mục An toàn giữ nguyên).
+- **Số chỗ dùng mỗi ảnh trong bài** (luật 7 tối đa ba chỗ), các ảnh của màn giỏ; chốt sau khi phiên chính chạy `images check`:
+
+  | Ảnh (gốc) | Chỗ dùng trong bài | Số chỗ |
+  | --- | --- | --- |
+  | `explore_people` bàn tay em bé (chủ đề trước) | giỏ "Alive" | 1 |
+  | `explore_dead` lá khô (gốc từ 29/11; trước là `da-va-dat/tray_dry_leaf`) | ô Học, giỏ "Dead", q1, q2, q3, q4, từ `dead` | 7 (trước khi đổi cũng 7: thẻ thành giỏ; quá luật 7 từ trước, SK-077) |
+  | `ho-hap/w1_stone` hòn đá | ô Học, giỏ "Never alive", q6, từ `never_alive` | 4 (trước khi đổi cũng 4; SK-077) |
+  | `tray_snail` ốc sên | thẻ, q3_snail, q5_snail | 3 |
+  | `explore_plants` cây non (bài một) | w2, thẻ | 2 |
+  | `tray_stick` cành khô | thẻ, q5_stick | 2 |
+  | `q4_bottle` chai nhựa | thẻ, q3_bottle, từ `plastic` | 3 |
+  | `tray_marble` bi thuỷ tinh | thẻ, q5_marble | 2 |
 
 ## Ghi chú cho dev
 
-- **Block và format:** Học `explore_groups` ba nhóm + `word_list` (dead, never alive). Chơi `build_tray` hai chỗ, hai nhóm `required`, một nhóm `limit`, bảy món. Khởi động `single_choice` (w1, hai lựa chọn), `true_false` (w2 Đúng). Quiz `single_choice` (q1, q3, q5), `true_false` (q2 Đúng, q6 Sai), `order_sequence` (q4). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`non_living_means_dead`).
+- **Block và format:** Học `explore_groups` ba nhóm + `word_list` (dead, never alive). Chơi `sort_into_groups` (SK-071 bước 2): ba giỏ (`tray_alive`, `tray_dead`, `tray_never`), năm thẻ (hai, một, hai), không món bẫy. Khởi động `single_choice` (w1, hai lựa chọn), `true_false` (w2 Đúng). Quiz `single_choice` (q1, q3, q5), `true_false` (q2 Đúng, q6 Sai), `order_sequence` (q4). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`non_living_means_dead`).
 - **Vị trí đáp án đúng:** hết hiệu lực 15/11 (SK-047, app xáo lựa chọn và thẻ xếp thứ tự). q4 thứ tự đúng: lá xanh, lá vàng, lá khô.
-- **Màn Chơi, ví dụ để kiểm (SK-072, `fill_no_limit`, khay hai chỗ):** Con ốc sên, Lá khô → `balanced`; Cây non, Con ốc sên → `balanced`; Cành khô (một món) → `start`; đưa Hòn đá, Chai nhựa hay Bi thuỷ tinh vào → món bị từ chối, trượt về kệ, app đọc `has_limited`, khay không đổi.
+- **Màn Chơi, ví dụ để kiểm (`sort_into_groups`, từng giỏ một):** mở màn → `start`, giỏ "Alive" mở; chạm Con ốc sên, Cây non → giỏ đóng, giỏ "Dead" mở; chạm Chai nhựa → thẻ về kệ, đọc `feedback` ("Did it ever grow, like a plant?"); chạm Cành khô → giỏ đóng, giỏ "Never alive" mở; chạm Chai nhựa, Bi thuỷ tinh → `done` và mũi tên sang Quiz.
 - **Câu hỏi chiều phủ định** (rà chữ tester 14/11 n4): q3 "Which one was never alive?" · "Cái nào chưa từng sống?" không viết khẳng định được; đề xuất ios-dev cho giọng đọc chậm và nhấn "never" · "chưa từng".
 - **Giọng đọc:** chữ "dead" · "đã chết" đọc bình thường, không nhấn; không thêm âm thanh buồn ở màn này.
 - **Từ EN có thể ngoài Starters/Movers:** alive, dead, never alive, plastic, marble, stick, Indian almond tree, factory.

@@ -372,6 +372,19 @@
         "height": 0.68
       },
       "note": "SK-063 (designer 22/11): mật ong chảy thành dòng từ cái muỗng gỗ xuống lọ thuỷ tinh không nhãn, chụp gần trên nền trơn; không tay, không chữ. Cắt bỏ đáy lọ để khung còn khoảng 7:6 (dùng cho món kệ 1:1 và lựa chọn 5:2 của bài tám câu w1)."
+    },
+    "tray.tray_rock_group": {
+      "same_as": "vocab.fossil",
+      "note": "SK-079 (content-editor 29/11 chiều): thay phiến đá vỏ sò (giống thẻ cúc đá). Designer xem crop vuông của ảnh ghép."
+    },
+    "tray.tray_imprint_group": {
+      "same_as": "tray.tray_rock_print",
+      "lesson": "khung-long/hoa-thach-ke-chuyen-khung-long",
+      "note": "SK-079 (content-editor 29/11 chiều): thay hình vẽ đôi tay ấn vỏ ốc (bàn tay làm chủ thể, trái luật 9)."
+    },
+    "tray.tray_amber_group": {
+      "same_as": "vocab.resin",
+      "note": "SK-079 (content-editor 29/11 chiều): thay mẩu hổ phách (cùng vật với thẻ côn trùng, nhện trong hổ phách). Designer xem crop vuông."
     }
   }
 }

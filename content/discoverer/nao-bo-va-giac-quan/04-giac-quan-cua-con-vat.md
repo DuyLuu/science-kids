@@ -243,58 +243,53 @@ term_keys: whiskers, sniff, warmth
 
 ## Chơi
 
-> Bé chọn ba giác quan của con vật: một để ngửi, một dùng trong bóng tối, một cảm nhận hơi ấm. Đạt khi đủ ba nhóm và không chọn thứ nào không phải giác quan. Chạm hình đã chọn để bỏ ra.
-> Trò chơi dùng ngay ba ô Mũi thính, Mắt nhìn đêm, Giác quan đặc biệt. Hai món bẫy (mai rùa, cánh cò) là bộ phận giúp con vật sống (che chở, bay) nhưng không phải giác quan: bé phải phân biệt "giúp con vật" với "giúp con vật cảm nhận". Râu muỗi là điều mới nhỏ, nối với ví dụ "muỗi tìm tới làn da ấm".
-> Kệ tám món, toàn ảnh chụp; chỉ con muỗi trên cánh tay có da người (không thấy mặt), như hình gốc của bài hai. Nhãn nhóm `limit` "Not a sense" · "Không phải giác quan" gọi tên loại, không gọi tên món bẫy. App xáo kệ mỗi lượt học.
+> Xếp vào ba giỏ cùng lúc (`sort_into_groups`, SK-079, 29/11, nháp AI; thay khay `build_tray` đã bỏ ở SK-078). Bé xếp sáu giác quan của con vật vào ba giỏ: để ngửi (mũi chó, râu kiến), dùng trong bóng tối (mắt cú, ria mèo), cảm nhận hơi ấm (hố cảm nhiệt của rắn, râu muỗi). Thẻ sai không vào giỏ; xếp hết sáu thẻ là xong.
+> Trò chơi dùng ngay ba ô Mũi thính, Mắt nhìn đêm, Giác quan đặc biệt. Râu muỗi là điều mới nhỏ, nối với ví dụ "muỗi tìm tới làn da ấm". Lời `done` nói ý chính ba.
+> **Bỏ hai món bẫy** (mai rùa, cánh cò; nhóm `limit` "Not a sense"), theo luật giỏ: không món bẫy, không nhóm `limit` (SK-071 Quyết định 2, SK-079 mục B). Ý của bẫy cũ (bộ phận giúp con vật sống nhưng không phải giác quan) đã có ở Quiz: câu q2 có hai thẻ từ sai là đuôi (giữ thăng bằng) và bàn chân (đi, trèo) của mèo, đều là bộ phận không dùng để cảm nhận làn gió. Không đề xuất câu mới. Hai hình bẫy đều dùng lại hình của chủ đề khác (`khung-long/vi-sao-khung-long-bien-mat/q3_turtle`, `ho-hap/vi-sao-ta-phai-tho/tray_egret`), không bài nào dùng lại từ bài này.
+> **Ảnh giỏ không lấy ô Học được:** ba ô Mũi thính, Mắt nhìn đêm, Giác quan đặc biệt đã là ảnh của ba thẻ (mũi chó, mắt cú, đầu rắn); ô Giống em là hình ghép năm giác quan của người. Ảnh giỏ vì vậy là ảnh gợi giác quan, không cùng con vật với thẻ nào, để bé không xếp bằng cách ghép hai ảnh giống nhau:
+> - "Smell": gấu đang hếch mõm đánh hơi (`q3_bear`, lựa chọn đúng của câu q3 "tìm thức ăn nhờ mùi", cùng vai);
+> - "In the dark": hàng cây lúc chạng vạng (hình câu q1, không có con vật);
+> - "Warmth": **ảnh mới**, ảnh nhiệt của một con chuột (brief ở giỏ). Không dùng ảnh rắn của câu q5 vì trùng loài với thẻ rắn. (PM chốt qua đêm, Duy xem lại: nếu không có ảnh nhiệt hợp giấy phép, không chữ, designer báo; phương án dự phòng là hình vẽ bàn tay `day-than-kinh-truyen-tin/q5_hand` hơ gần một cốc nước ấm, cần vẽ mới.)
+> Kệ sáu thẻ, toàn ảnh chụp; chỉ con muỗi trên cánh tay có da người (không thấy mặt), như hình gốc của bài hai. App xáo kệ mỗi lượt học.
 
 ### tray
 id: 31283bd0-6973-4f61-abc3-e4e9fca2c716
-type: build_tray
+type: sort_into_groups
 version: 1
-prompt.en: Find three animal senses
-prompt.vi: Tìm ba giác quan của con vật
-capacity: 3
-success_when: all_required_and_no_limit
-messages.start.en: Find a sense for smell, for the dark, for warmth.
-messages.start.vi: Em tìm một giác quan để ngửi, một để dùng trong bóng tối, một để cảm nhận hơi ấm nhé.
-messages.full.en: No more room! Tap one to take it off.
-messages.full.vi: Hết chỗ rồi! Em chạm vào để bỏ ra nhé.
-messages.balanced.en: Great! Each animal has senses that fit its life.
-messages.balanced.vi: Tuyệt! Mỗi con vật có giác quan hợp với cách sống của nó.
-messages.has_limited.en: That helps the animal, but it is not a sense.
-messages.has_limited.vi: Thứ đó giúp con vật, nhưng không phải giác quan.
-messages.missing.tray_smell.en: You still need a sense for smell.
-messages.missing.tray_smell.vi: Em còn thiếu một giác quan để ngửi.
-messages.missing.tray_dark.en: You still need a sense for the dark.
-messages.missing.tray_dark.vi: Em còn thiếu một giác quan dùng trong bóng tối.
-messages.missing.tray_warmth.en: You still need a sense for warmth.
-messages.missing.tray_warmth.vi: Em còn thiếu một giác quan cảm nhận hơi ấm.
-> Lời nhắn đạt nói ý chính ba. Lời nhắn `has_limited` nói lý do, đúng cho cả hai món bẫy.
+prompt.en: Sort the animal senses.
+prompt.vi: Em xếp giác quan của con vật vào đúng giỏ nhé.
+messages.start.en: Look at each body part. What does it sense?
+messages.start.vi: Em xem từng bộ phận. Nó giúp con vật cảm nhận điều gì?
+messages.done.en: Great! Each animal has senses that fit its life.
+messages.done.vi: Tuyệt! Mỗi con vật có giác quan hợp với cách sống của nó.
+> `prompt` bốn từ, `start` hai câu năm và bốn từ, `done` chín từ. `done` giữ chữ `balanced` của khay cũ (clip có sẵn, chỉ đổi khoá), nói ý chính ba. `start` không nêu tên giỏ.
+> Bỏ `capacity`, `success_when`, `messages.full`, `messages.has_limited`, `messages.missing.*`.
 
 #### group tray_smell
 label.en: Smell
 label.vi: Ngửi
 color: gi_dong
-role: required
+image.brief: Dùng lại hình `q3_bear`. Từ khoá tìm ảnh (EN): brown bear sniffing air meadow
+image.alt.en: A bear in a meadow
+image.alt.vi: Con gấu trên đồng cỏ
 
 #### group tray_dark
 label.en: In the dark
 label.vi: Trong bóng tối
 color: cham
-role: required
+image.brief: Dùng lại hình `q1`. Từ khoá tìm ảnh (EN): forest edge dusk twilight trees
+image.alt.en: Trees at dusk
+image.alt.vi: Hàng cây lúc chạng vạng
 
 #### group tray_warmth
 label.en: Warmth
 label.vi: Hơi ấm
 color: do_son
-role: required
-
-#### group tray_not_sense
-label.en: Not a sense
-label.vi: Không phải giác quan
-color: nau_dat
-role: limit
-> Dòng điều kiện sẽ là "Cần đủ Ngửi, Trong bóng tối, Hơi ấm · Không phải giác quan".
+image.brief: [ảnh] Ảnh nhiệt (chụp bằng máy ảnh hồng ngoại) của một con chuột hoặc một con mèo nằm yên: thân con vật sáng màu vàng cam, nổi rõ trên nền xanh tím tối; thấy được hình dáng cả con; không có thang nhiệt độ, không có con số, không có chữ, không có logo máy ảnh, không có người. Ưu tiên ảnh PD hoặc CC0, CC BY trên Wikimedia Commons; nếu ảnh có thang nhiệt ở mép thì cắt bỏ phần đó. Không dùng ảnh AI. Từ khoá tìm ảnh (EN): thermal image mouse infrared
+image.alt.en: A heat picture of a mouse
+image.alt.vi: Ảnh nhiệt của con chuột
+> Ảnh mới (SK-079). Ảnh nhiệt cho bé thấy hơi ấm của con vật mà mắt người không thấy (ý chính hai), nối với câu ô Học "Some snakes feel a mouse's warmth in the dark." Nếu ảnh là con mèo thì `alt` đổi "A heat picture of a cat" · "Ảnh nhiệt của con mèo". [CẦN KIỂM] Màu ảnh nhiệt tuỳ máy; designer chọn ảnh mà thân con vật sáng hơn hẳn nền.
+> Ba tên giỏ giữ như nhóm khay cũ. Khác dạng ngữ pháp (động từ, cụm nơi chốn, danh từ), nhưng đổi tên thì ô Học và lời Quiz không còn khớp chữ; giữ (PM chốt qua đêm, Duy xem lại).
 
 #### item tray_dog_nose
 label.en: Dog's nose
@@ -303,14 +298,8 @@ group: tray_smell
 image.brief: Dùng lại hình `explore_nose`. Từ khoá tìm ảnh (EN): dog nose close up
 image.alt.en: A dog's wet nose
 image.alt.vi: Mũi ướt của chú chó
-
-#### item tray_turtle_shell
-label.en: Turtle's shell
-label.vi: Mai rùa
-group: tray_not_sense
-image.brief: Dùng lại hình `q3_turtle` ở bài `khung-long/vi-sao-khung-long-bien-mat`. Từ khoá tìm ảnh (EN): freshwater turtle walking side view scaly legs
-image.alt.en: A turtle walking
-image.alt.vi: Con rùa đang bò
+feedback.en: What does a dog do with its wet nose?
+feedback.vi: Chú chó dùng cái mũi ướt để làm gì?
 
 #### item tray_owl_eyes
 label.en: Owl's eyes
@@ -319,6 +308,8 @@ group: tray_dark
 image.brief: Dùng lại hình `explore_night`. Từ khoá tìm ảnh (EN): great horned owl perched
 image.alt.en: An owl on a branch
 image.alt.vi: Con cú đậu trên cành
+feedback.en: When does an owl hunt? Look at its big eyes.
+feedback.vi: Cú đi săn lúc nào? Em nhìn đôi mắt to của cú nhé.
 
 #### item tray_mosquito
 label.en: Mosquito's feelers
@@ -327,7 +318,9 @@ group: tray_warmth
 image.brief: Dùng lại hình `day-than-kinh-truyen-tin/explore_to_brain`
 image.alt.en: A mosquito on an arm
 image.alt.vi: Con muỗi đậu trên cánh tay
-> [CẦN KIỂM] như ô Giác quan đặc biệt (muỗi cảm nhận hơi ấm bằng râu). Nếu chuyên môn không xác nhận "bằng râu", đổi nhãn thành "Mosquito" · "Con muỗi" (nhóm Hơi ấm vẫn đúng).
+feedback.en: What does a mosquito look for on your arm?
+feedback.vi: Muỗi tìm điều gì trên cánh tay em?
+> [CẦN KIỂM] như ô Giác quan đặc biệt (muỗi cảm nhận hơi ấm bằng râu). Nếu chuyên môn không xác nhận "bằng râu", đổi nhãn thành "Mosquito" · "Con muỗi" (giỏ Hơi ấm vẫn đúng).
 
 #### item tray_ant_feelers
 label.en: Ant's feelers
@@ -336,6 +329,8 @@ group: tray_smell
 image.brief: Dùng lại hình `tray_ant` ở bài `goi-ten-va-nhom-dong-vat/con-trung-va-con-vat-nhieu-chan`. Từ khoá tìm ảnh (EN): weaver ant on leaf close up
 image.alt.en: An ant on a leaf
 image.alt.vi: Con kiến trên lá
+feedback.en: Ants follow trails. What do their feelers pick up?
+feedback.vi: Kiến đi theo vệt. Râu kiến nhận ra điều gì?
 
 #### item tray_snake_pits
 label.en: Snake's heat pits
@@ -344,14 +339,8 @@ group: tray_warmth
 image.brief: Dùng lại hình `explore_special`. Từ khoá tìm ảnh (EN): pit viper head heat pit close up
 image.alt.en: A snake's head up close
 image.alt.vi: Đầu con rắn nhìn gần
-
-#### item tray_egret_wings
-label.en: Egret's wings
-label.vi: Cánh cò
-group: tray_not_sense
-image.brief: Dùng lại hình `tray_egret` ở bài `ho-hap/vi-sao-ta-phai-tho`. Từ khoá tìm ảnh (EN): white egret flying over grass
-image.alt.en: An egret flying over the grass
-image.alt.vi: Con cò bay trên bãi cỏ
+feedback.en: What do these tiny pits feel?
+feedback.vi: Những hố nhỏ này cảm nhận được gì?
 
 #### item tray_cat_whiskers
 label.en: Cat's whiskers
@@ -360,6 +349,9 @@ group: tray_dark
 image.brief: Dùng lại hình `q2_whiskers`. Từ khoá tìm ảnh (EN): cat face whiskers close up
 image.alt.en: A cat's long whiskers
 image.alt.vi: Những sợi ria dài của mèo
+feedback.en: How does a cat find its way at night?
+feedback.vi: Ban đêm, mèo dò đường bằng cách nào?
+> `feedback` sáu thẻ sáu tới mười từ EN, hỏi bộ phận đó giúp con vật làm gì, lúc nào; không gọi tên giỏ. Thẻ rắn không nói "dark" để khỏi đẩy bé sang giỏ "In the dark".
 
 ## Quiz
 
@@ -409,9 +401,10 @@ feedback.en: Butterflies fly in the sunny daytime.
 feedback.vi: Bướm bay vào ban ngày, khi trời nắng.
 label.en: butterfly
 label.vi: con bướm
-image.brief: Dùng lại hình `giac-quan-gui-tin-ve-nao/tray_butterfly`
+image.brief: [ảnh] Một con bướm ngày cánh sặc sỡ đậu trên bông hoa, cánh mở, chụp gần, thấy cả thân và cánh; không phải ngài (bướm đêm); không tay người, không chữ. Cùng ảnh đã chọn cho món Chơi cũ `tray_butterfly` của bài *Giác quan gửi tin về não* (SK-079 bỏ món đó; mục chọn ảnh cũ còn giữ): bướm đậu trên hoa, chụp ở Bergen, Na Uy. Từ khoá tìm ảnh (EN): colorful butterfly on flower open wings
 image.alt.en: A colourful butterfly on a flower
 image.alt.vi: Con bướm nhiều màu trên bông hoa
+> SK-079 (29/11, sửa theo tester): đây là nơi giữ brief gốc của ảnh con bướm (món `tray_butterfly` ở bài ba đã bỏ). Câu q5 và giỏ "Tiny holes" của *Hô hấp* bài bốn trỏ về `q1_butterfly` ở bài này. Ảnh, nhãn, chữ không đổi; designer trỏ mục `q1.q1_butterfly` về đúng ảnh cũ.
 > [CẦN KIỂM] Bướm bay ban ngày; nhiều loài ngài (bướm đêm) bay ban đêm. Ảnh phải là bướm ngày cánh sặc sỡ, không phải ngài.
 
 ### q2
@@ -611,7 +604,7 @@ feedback.en: Butterflies find flowers in the light of day.
 feedback.vi: Bướm tìm hoa khi trời sáng.
 label.en: butterfly
 label.vi: con bướm
-image.brief: Dùng lại hình `giac-quan-gui-tin-ve-nao/tray_butterfly`
+image.brief: Dùng lại hình `q1_butterfly`. Từ khoá tìm ảnh (EN): colorful butterfly on flower open wings
 image.alt.en: A colourful butterfly on a flower
 image.alt.vi: Con bướm nhiều màu trên bông hoa
 
@@ -735,38 +728,46 @@ image.alt.vi: Con cá trê có râu dài
   - Thưởng: `catfish_card` (cá trê dưới nước, thấy râu).
 - **Dùng lại** (mọi "Dùng lại hình" trỏ thẳng hình gốc):
   - Trong chủ đề: `giac-quan-gui-tin-ve-nao/explore_five`, `tray_rain_roof`, `q1_tongue`, `tray_corn`, `tray_butterfly`; `nao-dieu-khien-co-the/w1_ear`, `w1_eye`; `day-than-kinh-truyen-tin/explore_to_brain` (con muỗi).
-  - *Hô hấp*: `duong-di-cua-khong-khi/tray_nose`, `vi-sao-ta-phai-tho/q1`, `tray_egret`.
-  - *Khủng long*: `khung-long-la-gi/w3_hen`, `w3_cat`; `vi-sao-khung-long-bien-mat/q3_turtle`.
+  - *Hô hấp*: `duong-di-cua-khong-khi/tray_nose`, `vi-sao-ta-phai-tho/q1`. (`tray_egret` thôi dùng từ SK-079: món bẫy cánh cò đã bỏ.)
+  - *Khủng long*: `khung-long-la-gi/w3_hen`, `w3_cat`. (`vi-sao-khung-long-bien-mat/q3_turtle` thôi dùng từ SK-079: món bẫy mai rùa đã bỏ.)
   - Explorer: `bau-troi-ngay-va-dem/ngay-va-dem/explore_owl`; `chuoi-thuc-an/con-vat-kiem-an-the-nao/explore_hunt`; `goi-ten-va-nhom-dong-vat/con-trung-va-con-vat-nhieu-chan/tray_ant`, `explore_insects`; `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha/explore_pets` (chó). Lựa chọn `q5_snake` là ảnh riêng của bài (rắn lục mép trắng, designer 22/11), không còn dùng lại ảnh rắn roi của Explorer `chim-va-bo-sat/q5`.
-  - Trong bài: `explore_nose` (món, q3, từ `sniff`), `explore_night` (món, từ `owl`), `explore_special` (món, từ `warmth`), `q2_whiskers` (món, từ `whiskers`).
+  - Trong bài: `explore_nose` (thẻ, q3, từ `sniff`), `explore_night` (thẻ, từ `owl`), `explore_special` (thẻ, từ `warmth`), `q2_whiskers` (thẻ, từ `whiskers`), `q3_bear` (giỏ "Smell"), hình câu q1 (giỏ "In the dark").
+- **Màn giỏ (SK-079):** ảnh giỏ không trùng loài với thẻ nào: gấu đánh hơi (`q3_bear`), bìa rừng lúc chạng vạng (hình câu q1), và **một ảnh mới cho giỏ "Warmth"**: ảnh nhiệt của con chuột (hoặc con mèo), thân sáng vàng cam trên nền tối, không thang nhiệt, không số, không chữ (brief đủ ở giỏ `tray_warmth`; CC0, PD, CC BY; không AI). Khung giỏ gần vuông (ảnh 90 × 78): gấu thấy cả con và mõm hếch; hàng cây chạng vạng còn đủ sáng để nhận ra là cây. Nếu không có ảnh nhiệt hợp lệ, báo PM (phương án dự phòng ghi ở phần Chơi).
+- **Số chỗ dùng mỗi ảnh trong bài** (luật 7 tối đa ba chỗ; SK-079, dự kiến theo brief, chốt sau khi chạy `images check`):
+
+  | Ảnh (gốc) | Chỗ dùng trong bài | Số chỗ |
+  | --- | --- | --- |
+  | `explore_nose` mũi chó | ô Học, thẻ `tray_dog_nose`, q3_dog, từ `sniff` | 4 (quá ba từ trước SK-079, không do giỏ; chuyển SK-077) |
+  | `explore_night` cú sừng | ô Học, thẻ `tray_owl_eyes`, từ `owl` | 3 |
+  | `explore_special` đầu rắn | ô Học, thẻ `tray_snake_pits`, từ `warmth` | 3 |
+  | `q2_whiskers` ria mèo | thẻ từ q2, thẻ `tray_cat_whiskers`, từ `whiskers` | 3 |
+  | `q3_bear` gấu | q3_bear, giỏ "Smell" | 2 |
+  | `q1` bìa rừng chạng vạng | hình câu q1, giỏ "In the dark" | 2 |
+  | ảnh nhiệt (mới) | giỏ "Warmth" | 1 |
+  | `tray_ant` kiến (Explorer) | thẻ `tray_ant_feelers`, q3_ant | 2 |
+  | `explore_to_brain` muỗi (bài hai) | thẻ `tray_mosquito` | 1 |
 - **Hai ảnh cú, hai ảnh rắn có chủ ý:** ô Học dùng cú sừng mắt to (`explore_owl` của Explorer) và đầu rắn cận (`explore_special`); câu q1, q5 dùng ảnh cú, ảnh rắn khác, để đáp án đúng không là ảnh duy nhất bé đã gặp ở phần Học.
-- **Cùng kiểu trong một câu:** q1, q3, q5 là ảnh con vật; q2 ba ảnh cận bộ phận mèo cùng cỡ; q4 ba hình vẽ của bộ giác quan; w1 ba hình vẽ. Kệ Chơi tám món toàn ảnh chụp.
+- **Cùng kiểu trong một câu:** q1, q3, q5 là ảnh con vật; q2 ba ảnh cận bộ phận mèo cùng cỡ; q4 ba hình vẽ của bộ giác quan; w1 ba hình vẽ. Kệ Chơi sáu thẻ toàn ảnh chụp; ba giỏ cũng là ảnh chụp (SK-079).
 - **Không lộ đáp án:** hình câu q1 là bìa rừng không có con vật; q3 là ngô nướng; q4 là con cú (vật được hỏi), không thấy chuột; q5 là cái hang trống; q6 là chó nằm, không đang đánh hơi.
 - **An toàn, không gây sợ:** rắn không há miệng, không nanh, không đang bắt mồi; không cảnh săn mồi, không máu; gấu ở xa, không có người gần; muỗi trên cánh tay không thấy máu (hình gốc bài hai).
-- **Màu:** Học: Giống em `vang_hoe`, Mũi thính `gi_dong`, Mắt nhìn đêm `cham`, Giác quan đặc biệt `do_son`. Chơi: Ngửi `gi_dong`, Trong bóng tối `cham`, Hơi ấm `do_son`, Không phải giác quan `nau_dat`.
+- **Màu:** Học: Giống em `vang_hoe`, Mũi thính `gi_dong`, Mắt nhìn đêm `cham`, Giác quan đặc biệt `do_son`. Giỏ: Ngửi `gi_dong`, Trong bóng tối `cham`, Hơi ấm `do_son`.
 - Ý chính chưa có trường hình. Gợi ý nếu sau này có màn tóm tắt: mũi chó; cú mắt to; đầu rắn.
 
 ## Ghi chú cho dev
 
 - **Block và format:**
   - Học: `explore_groups` (`explore`, bốn nhóm), `word_list` (`new_words`, ba từ core: whiskers, sniff, warmth).
-  - Chơi: `build_tray` (`tray`): ba chỗ, ba nhóm `required`, một nhóm `limit`, tám món.
+  - Chơi: `sort_into_groups` (`tray`, SK-079): ba giỏ cùng lúc (`tray_smell`, `tray_dark`, `tray_warmth`), sáu thẻ (hai mỗi giỏ), không món bẫy; giỏ và thẻ có nhãn chữ EN/VI.
   - Khởi động: `single_choice` (w1), `true_false` (w2 Đúng, w3 Sai). DOK một. `recall_from.lesson`: `nao-bo-va-giac-quan/giac-quan-gui-tin-ve-nao`, `ho-hap/moi-loai-tho-mot-kieu` (**bài mới, cần chạy `ids` cho bài đó trước**), `nao-bo-va-giac-quan/nao-dieu-khien-co-the`.
   - Quiz: `single_choice` (q1, q4, q5; ba lựa chọn), `fill_blank_bank` (q2, một ô trống, ba thẻ có hình), `multi_choice` (q3, bốn lựa chọn, ba đúng), `true_false` (q6 Đúng, `speaker: na`). Bốn format.
   - DOK từ q1 tới q6: 1, 1, 2, 2, 2, 3.
   - Câu có `misconception`: q6, key `animals_sense_like_us` (key mới ở `_topic.md`, `id:` trống).
 - **`order: 4`** trùng `order` với bài lưu kho `04-ngu-du-giac-va-doi-mu-bao-hiem.md` (`archived: true`). Nếu `validate`, `ids` hay `build` báo trùng thì dừng, báo PM (phương án dự phòng ở SK-063 mục A).
-- **Màn Chơi, ví dụ để kiểm:**
-  - mở màn → `start`;
-  - Mũi chó, Mắt cú, Hố cảm nhiệt của rắn → `balanced`;
-  - Mai rùa → `has_limited`;
-  - Mũi chó, Râu kiến, Ria mèo (thiếu nhóm Hơi ấm) → `missing.tray_warmth`;
-  - rồi chạm Râu muỗi → `full`;
-  - bỏ Râu kiến, đặt Râu muỗi → `balanced`.
+- **Màn Chơi, ví dụ để kiểm (`sort_into_groups`, SK-079):** mở màn → tự đọc `start`; Ria mèo vào giỏ "Hơi ấm" → thẻ trượt về kệ, hiện `feedback` "How does a cat find its way at night?"; sai lần hai → giỏ "Trong bóng tối" sáng; Mũi chó vào "Ngửi" → thẻ vào giỏ, đọc tên giỏ; xếp hết sáu thẻ → `done`, mũi tên sang Quiz. Nhãn thẻ dài nhất "Hố cảm nhiệt của rắn": xem không bị cắt trên ô kệ 108 pt.
 - **Số từ EN trên một màn** (đếm như các bài trước):
   - Học khoảng hai mươi tám: mục tiêu 9, hướng dẫn 3, bốn nhãn 7, câu dài nhất 9, ô Từ mới 5.
   - Quiz nhiều nhất là q5 (khoảng hai mươi lăm: câu hỏi 12, ba nhãn 3, giải thích đúng 9) và q6 (khoảng hai mươi bảy).
-  - Chơi khoảng bốn mươi lăm: tám tên 18, bốn chip 9, dòng điều kiện khoảng 10, lời nhắn dài nhất 10, lệnh 4. Chờ PM chốt cách đếm màn Chơi.
+  - Chơi (giỏ, SK-079) khoảng ba mươi hai: sáu tên thẻ 13, ba tên giỏ 4, lời dài nhất 10, lệnh 4. Chờ PM chốt cách đếm màn Chơi.
 - **Từ EN có thể ngoài Starters/Movers** (theo trí nhớ, cần đối chiếu): whiskers, sniff, warmth, feelers, owl, mosquito, catfish, taste buds, pits, dusk, dim, meadow (chỉ ở `alt`), egret, shell, paws, balance.
 - **Giọng đọc:** EN nghe thử "whiskers", "warmth", "feelers". VI "Hố cảm nhiệt của rắn" (nhãn món dài nhất, kiểm nhãn trên kệ không bị cắt). Không ký hiệu, không dấu "—" trong chuỗi VI.
 - **Bộ thẻ `set: body`:** như ba bài trước (khoá `collectible.set.body`).

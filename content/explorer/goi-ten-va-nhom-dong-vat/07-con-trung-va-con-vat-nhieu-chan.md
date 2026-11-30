@@ -32,7 +32,7 @@ vi: Em gọi tên được những con vật không có xương sống.
 3.vi: Chân của chúng gập được ở nhiều khớp nhỏ.
 > Ghép ý chính (SK-071 đợt 4, sửa `no_shared_words`; TEMPLATE luật 4): ý một và ý ba trước 27/11 chỉ chung một từ EN với mỗi ô Học. Không đổi ý của ý chính nào, vì Khởi động ở bốn bài chủ đề khác trỏ vào bài này. Ý một giữ chữ; câu chính ô "Backbone" thêm "along the back", nên ý một chung "backbone", "back" với ô đó. Ý ba đổi "many" thành "lots of" (cùng nghĩa, VI giữ nguyên), nên chung "lots", "legs" với ô "Lots of legs" (cuốn chiếu, ảnh thấy rõ các khớp chân). Ý hai ghép ô "Insects" như cũ. Tính tay theo `key-points.ts`; phiên chính in `validate --key-points` để chốt.
 > Từ cụ thể tới trừu tượng: điều bé tự sờ được (xương sống của mình), những con bé thấy quanh nhà, rồi điểm chung của cả nhóm (chân có khớp).
-> [CẦN KIỂM] Ý ba: động vật chân khớp có bộ xương ngoài cứng và chân có nhiều đốt nối bằng khớp. Chữ cho bé không nói "bộ xương ngoài".
+> Đã kiểm E2 (kiến thức phổ thông): Ý ba: động vật chân khớp có bộ xương ngoài cứng và chân có nhiều đốt nối bằng khớp. Chữ cho bé không nói "bộ xương ngoài".
 
 ## Khởi động
 
@@ -45,18 +45,20 @@ version: 1
 dok: 1
 recall_from.kind: lesson
 recall_from.lesson: goi-ten-va-nhom-dong-vat/con-vat-an-gi
-prompt.en: Which one is a meat-eater?
-prompt.vi: Con nào ăn thịt?
+prompt.en: Which one eats plants and meat?
+prompt.vi: Con nào ăn cả thực vật lẫn thịt?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
 image.alt.en: A bamboo fence in a garden
 image.alt.vi: Hàng rào tre trước khu vườn
-hint.en: Remember the Meat-eaters picture.
-hint.vi: Em nhớ lại ô Ăn thịt nhé.
-explanation_correct.en: Yes! An egret catches fish and frogs.
-explanation_correct.vi: Đúng rồi! Cò bắt cá và ếch nhái để ăn.
-explanation_wrong.en: The answer is the egret. It eats fish.
-explanation_wrong.vi: Đáp án là con cò. Cò ăn cá.
-> Hình câu hỏi là hàng rào tre trước khu vườn, trung tính cho cả thỏ lẫn cò. Không dùng ao, ruộng (gợi con cò), cũng không dùng trời chiều (gợi con biết bay; rà chữ tester 13/11 N4). Gợi ý nhắc tên ô Học vì điều cần biết (thức ăn) không nhìn thấy (main session chốt 12/11, câu 4).
+hint.en: Remember the Eat both picture.
+hint.vi: Em nhớ lại ô Ăn tạp nhé.
+explanation_correct.en: Yes! A duck eats rice and snails.
+explanation_correct.vi: Đúng rồi! Vịt ăn cả thóc lẫn ốc.
+explanation_wrong.en: The answer is the duck. It eats both.
+explanation_wrong.vi: Đáp án là con vịt. Vịt ăn tạp.
+> E2 (content-editor 29/11 tối, nháp AI; SK-082 danh sách E2 #1 bài 7 · w1): câu cũ "Which one is a meat-eater?" (thỏ, cò; ôn ý hai bài sáu, ý hỏi quá nhiều) đổi sang ôn ý ba bài sáu (ăn tạp). Giữ ô w1, `single_choice`, DOK 1, hai lựa chọn, `recall_from` bài sáu. Vịt là thẻ giỏ "Ăn tạp" bài sáu. Lựa chọn cò bỏ (khoá `w1_egret` dùng lại ảnh *Hô hấp*, không chỗ nào trỏ). Đổi chữ: `prompt`, `hint`, hai `explanation`, lựa chọn mới `w1_duck`.
+> Khoa học: vịt nhà ăn thóc, ốc, giun (ăn tạp), cùng ý ô "Eat both" bài sáu (ví dụ ba "a duck eats rice and snails"); kiến thức phổ thông, không thêm cờ.
+> Hình câu hỏi là hàng rào tre trước khu vườn, trung tính cho cả thỏ lẫn vịt. Không dùng ao, ruộng (gợi con cò), cũng không dùng trời chiều (gợi con biết bay; rà chữ tester 13/11 N4). Gợi ý nhắc tên ô Học vì điều cần biết (thức ăn) không nhìn thấy (main session chốt 12/11, câu 4).
 
 #### option w1_rabbit
 correct: false
@@ -68,13 +70,13 @@ image.brief: Dùng lại hình `explore_fur` ở bài `goi-ten-va-nhom-dong-vat/
 image.alt.en: A white rabbit on the grass
 image.alt.vi: Con thỏ trắng trên cỏ
 
-#### option w1_egret
+#### option w1_duck
 correct: true
-label.en: egret
-label.vi: con cò
-image.brief: Dùng lại hình `tray_egret` ở bài `ho-hap/vi-sao-ta-phai-tho`. Từ khoá tìm ảnh (EN): white egret flying over grass
-image.alt.en: An egret flying over the grass
-image.alt.vi: Con cò bay trên bãi cỏ
+label.en: duck
+label.vi: con vịt
+image.brief: Dùng lại hình `w1_duck` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): duck standing pond bank
+image.alt.en: A duck standing on the grass
+image.alt.vi: Con vịt đứng trên bãi cỏ
 
 ### w2
 id: 2eeb85ac-f2f8-4cdb-85eb-b307f4492e77
@@ -146,7 +148,7 @@ sentence.vi: Nhiều con vật có xương sống chạy dọc lưng.
 > Câu chính đổi 27/11 (SK-071 đợt 4, ghép ý chính một): cũ "Lots of animals have a backbone." · "Rất nhiều con vật có xương sống." Câu mới tám từ EN, cùng ý, thêm chỗ của xương sống (dọc lưng), khớp ý chính một "Feel it on your back" và ảnh bộ xương khủng long (thấy rõ cột sống dọc lưng). Bỏ chữ "Lots" để ô này không chung từ với ô "Lots of legs". `fact` ô này ("A snake's backbone has so many bones!") kiểm lại theo luật SK-070: bảy từ, không trùng câu chính, không số, vẫn hợp ô và hợp ảnh (luật 7: ảnh không thấy rắn). Không đổi `fact`.
 fact.en: A snake's backbone has so many bones!
 fact.vi: Xương sống của rắn có rất, rất nhiều đốt xương!
-> [CẦN KIỂM] Xương sống của rắn có rất nhiều đốt (hàng trăm đốt). Nguồn (đã mở 25/11): Florida Museum of Natural History, "Anatomy of a Burmese python", https://floridamuseum.ufl.edu/science/anatomy-of-a-burmese-python ("the Burmese python's 338 vertebrae").
+> Đã kiểm E2 (nguồn đã dẫn): Xương sống của rắn có rất nhiều đốt (hàng trăm đốt). Nguồn (đã mở 25/11): Florida Museum of Natural History, "Anatomy of a Burmese python", https://floridamuseum.ufl.edu/science/anatomy-of-a-burmese-python ("the Burmese python's 338 vertebrae").
 > Thay ví dụ hai ("frogs and snakes have one, too") bằng một điều bất ngờ: con không có chân vẫn có xương sống dài. Câu không có con số (trang nguồn nêu số lớn hơn mười). Luật 7: ảnh bộ xương khủng long, không thấy rắn.
 image.brief: Dùng lại hình `t_rex` ở bài `khung-long/trai-dat-rat-lau-ve-truoc`. Từ khoá tìm ảnh (EN): Tyrannosaurus rex skeleton museum mount side view horizontal posture
 image.alt.en: A T. rex skeleton in a museum
@@ -161,7 +163,7 @@ examples.4.en: it helps the body stand and move
 examples.4.vi: xương sống giúp cơ thể đứng thẳng và cử động
 > Rà chữ tester 13/11 (N2), phương án (a): ảnh bộ xương mèo bỏ (bé vừa thấy con mèo sống trong cùng bài, dễ hiểu thành "con mèo chết rồi"). Dùng lại bộ xương khủng long bạo chúa trong bảo tàng của chủ đề *Khủng long* (Discoverer): trẻ thấy vui, không thấy buồn, và thấy rõ cột sống dài. Designer chép mục gốc như các ảnh Discoverer khác. `sentence` đổi cho khớp hình; "cá, chim, động vật có vú" xuống ví dụ một.
 > Ô Học trộn một hình bộ xương với bốn ảnh con vật sống; luật "một loại hình" chỉ áp cho câu và kệ, nên không vướng.
-> [CẦN KIỂM] Ví dụ hai: lưỡng cư, bò sát có xương sống (động vật có xương sống gồm cá, lưỡng cư, bò sát, chim, thú).
+> Đã kiểm E2 (kiến thức phổ thông): Ví dụ hai: lưỡng cư, bò sát có xương sống (động vật có xương sống gồm cá, lưỡng cư, bò sát, chim, thú).
 
 #### group explore_insects
 label.en: Insects
@@ -171,7 +173,7 @@ sentence.en: Insects have six legs and no backbone.
 sentence.vi: Côn trùng có sáu chân và không có xương sống.
 fact.en: Grasshoppers hear with ears on their tummies.
 fact.vi: Châu chấu nghe bằng đôi tai nằm ở bụng.
-> [CẦN KIỂM] Châu chấu có cơ quan nghe (màng nhĩ) ở hai bên đốt bụng đầu tiên. Nguồn (đã mở 25/11): NC State University, General Entomology, "Mechanoreceptors", https://genent.cals.ncsu.edu/bug-bytes/senses/mechanoreceptors/ (tympanal organs "on the abdomen (in grasshoppers, cicadas, and some moths)"); NC State, "Family Acrididae", https://genent.cals.ncsu.edu/insect-identification/order-orthoptera/family-acrididae/ ("a tympanum on each side of the first abdominal segment").
+> Đã kiểm E2 (nguồn đã dẫn): Châu chấu có cơ quan nghe (màng nhĩ) ở hai bên đốt bụng đầu tiên. Nguồn (đã mở 25/11): NC State University, General Entomology, "Mechanoreceptors", https://genent.cals.ncsu.edu/bug-bytes/senses/mechanoreceptors/ (tympanal organs "on the abdomen (in grasshoppers, cicadas, and some moths)"); NC State, "Family Acrididae", https://genent.cals.ncsu.edu/insect-identification/order-orthoptera/family-acrididae/ ("a tympanum on each side of the first abdominal segment").
 > Ảnh châu chấu trên lá: câu nói về con trong ảnh (tai khó thấy trong ảnh). Không trùng `fact` thẻ kiến vàng. Chữ in mười bốn từ.
 image.brief: [ảnh] Một con châu chấu xanh đậu trên lá, ảnh ngang, nhìn nghiêng, thấy rõ cả sáu chân và các khớp chân; nền xanh mờ; không có tay người, không có chữ. Từ khoá tìm ảnh (EN): grasshopper on leaf side view
 image.alt.en: A grasshopper on a leaf
@@ -184,7 +186,7 @@ examples.3.en: a grasshopper
 examples.3.vi: con châu chấu
 examples.4.en: a dragonfly
 examples.4.vi: con chuồn chuồn
-> [CẦN KIỂM] Côn trùng trưởng thành có sáu chân. Chuồn chuồn bé đã gặp ở bài ba q6 (không phải chim).
+> Đã kiểm E2 (kiến thức phổ thông): Côn trùng trưởng thành có sáu chân. Chuồn chuồn bé đã gặp ở bài ba q6 (không phải chim).
 
 #### group explore_spiders
 label.en: Spiders
@@ -194,7 +196,7 @@ sentence.en: A spider has eight legs.
 sentence.vi: Con nhện có tám chân.
 fact.en: Its silk web says: look, but never touch.
 fact.vi: Mạng tơ của nhện như muốn nói: chỉ nhìn thôi, đừng chạm vào.
-> [CẦN KIỂM] Nhện giăng tơ bắt mồi; nhện có nọc, vài loài nguy hiểm với người. Nguồn (đã mở 25/11): University of Kentucky Entomology, EF-622 "Spiders", https://entomology.mgcafe.uky.edu/ef622 ("Some trap their prey in webs or snares…" · "Virtually all spiders have poison glands that connect with the fangs." · chỉ vài loài có nọc rất hại cho người). Phần "chỉ nhìn, đừng chạm" là lời dặn an toàn.
+> Đã kiểm E2 (nguồn đã dẫn): Nhện giăng tơ bắt mồi; nhện có nọc, vài loài nguy hiểm với người. Nguồn (đã mở 25/11): University of Kentucky Entomology, EF-622 "Spiders", https://entomology.mgcafe.uky.edu/ef622 ("Some trap their prey in webs or snares…" · "Virtually all spiders have poison glands that connect with the fangs." · chỉ vài loài có nọc rất hại cho người). Phần "chỉ nhìn, đừng chạm" là lời dặn an toàn.
 > `fact` mang lời dặn an toàn của ví dụ bốn ("look, but do not touch"), viết theo mẫu ếch phi tiêu độc ở *Những nơi sống trên Trái Đất* bài 3. Ảnh nhện giữa mạng tơ: khớp. Ý "nhện không phải côn trùng" (ví dụ ba) bé tự so: tám chân ở câu chính, sáu chân ở ô "Insects"; câu q3 và câu w3 bài bảy *Sinh vật sống ở đâu?* dựa vào đó.
 image.brief: [ảnh] Một con nhện vườn nhỏ màu vàng đen nằm giữa mạng tơ, ảnh ngang, chụp vừa, thấy rõ tám chân và mạng tơ; không chụp quá cận, không thấy răng nanh, không phải nhện lông lá to; nền xanh mờ; không có tay người, không có chữ. Từ khoá tìm ảnh (EN): garden orb spider web
 image.alt.en: A spider in its web
@@ -207,7 +209,7 @@ examples.3.en: spiders are not insects
 examples.3.vi: nhện không phải côn trùng
 examples.4.en: look, but do not touch
 examples.4.vi: chỉ nhìn thôi, đừng chạm vào
-> [CẦN KIỂM] Nhện và bọ cạp thuộc lớp hình nhện, có tám chân; càng của bọ cạp không tính là chân. Ví dụ bốn là lời dặn an toàn (một số loài nhện, bọ cạp cắn, chích đau).
+> Đã kiểm E2 (kiến thức phổ thông): Nhện và bọ cạp thuộc lớp hình nhện, có tám chân; càng của bọ cạp không tính là chân. Ví dụ bốn là lời dặn an toàn (một số loài nhện, bọ cạp cắn, chích đau).
 > Hình gốc, dùng lại ở câu q3 và thẻ Chơi. Từ SK-071 đợt 4, thẻ q4 và từ `spider` dùng ảnh nhện thứ hai (ảnh này dùng sáu chỗ, tối đa ba).
 
 #### group explore_crabs
@@ -218,7 +220,7 @@ sentence.en: Crabs have ten legs and hard shells.
 sentence.vi: Cua có mười chân và lớp vỏ cứng.
 fact.en: A crab's claws are not for walking.
 fact.vi: Cua không dùng càng để bò.
-> [CẦN KIỂM] Cua bò bằng các đôi chân sau; đôi trước là càng, không dùng để bò. Nguồn (đã mở 25/11): Animal Diversity Web, "Chionoecetes opilio", https://animaldiversity.org/accounts/Chionoecetes_opilio/ ("The back 4 pairs of limbs are used for crawling along the sea floor, while the front pair are chelae (claws)"); phụ: Animal Diversity Web, "Uca pugilator", https://animaldiversity.org/accounts/Uca_pugilator/ (càng là "chelipeds").
+> Đã kiểm E2 (nguồn đã dẫn): Cua bò bằng các đôi chân sau; đôi trước là càng, không dùng để bò. Nguồn (đã mở 25/11): Animal Diversity Web, "Chionoecetes opilio", https://animaldiversity.org/accounts/Chionoecetes_opilio/ ("The back 4 pairs of limbs are used for crawling along the sea floor, while the front pair are chelae (claws)"); phụ: Animal Diversity Web, "Uca pugilator", https://animaldiversity.org/accounts/Uca_pugilator/ (càng là "chelipeds").
 > `fact` đổi hai lần ngày 25/11. Bản đầu "A crab's two claws are legs, too!" chỉ đỡ một phần (ADW nói càng không gọi là chân). Bản hai "It walks on eight legs, not its claws." · "Cua bò bằng tám cái chân, không bò bằng càng." bị tester lô 1 chặn (LC1): chữ "tám chân" đẩy bé xếp cua vào nhóm "Eight legs" của khay Chơi cùng bài, trong khi cua thuộc nhóm "More than eight legs". Bản ba theo đề nghị của tester: không có con số, không trái câu chính "Crabs have ten legs", đúng với mọi loài cua (cua bơi cũng không bò bằng càng). Ảnh cua đồng thấy hai càng và các chân bò: khớp. Chữ in mười bốn từ.
 image.brief: [ảnh] Một con cua đồng nâu đứng trên bùn ruộng hoặc bờ đất ẩm, ảnh ngang, nhìn từ trên chếch xuống, thấy rõ hai càng và tám chân bò; không có tay người, không có chữ, không phải cua đã luộc. Từ khoá tìm ảnh (EN): freshwater rice field crab mud
 image.alt.en: A crab on the mud
@@ -229,7 +231,7 @@ examples.2.en: a shrimp in the pond
 examples.2.vi: tôm dưới ao
 examples.3.en: the front legs are big claws
 examples.3.vi: đôi chân trước là hai cái càng
-> [CẦN KIỂM] Cua, tôm (bộ mười chân) có mười chân, đôi trước của cua là đôi càng. Tôm còn có các chân bơi nhỏ dưới bụng; chữ cho bé chỉ nói "mười chân" ở cua.
+> Đã kiểm E2 (kiến thức phổ thông): Cua, tôm (bộ mười chân) có mười chân, đôi trước của cua là đôi càng. Tôm còn có các chân bơi nhỏ dưới bụng; chữ cho bé chỉ nói "mười chân" ở cua.
 > Hình gốc, dùng lại ở câu q5, từ `crab` (thẻ cua bỏ khỏi kệ Chơi ở SK-071 đợt 4: ảnh này dùng bốn chỗ, tối đa ba).
 
 #### group explore_millipedes
@@ -240,7 +242,7 @@ sentence.en: Millipedes and centipedes have lots of legs.
 sentence.vi: Cuốn chiếu và con rết có rất nhiều chân.
 fact.en: A centipede can bite, so never touch it.
 fact.vi: Rết có thể cắn, nên em đừng bao giờ chạm vào rết.
-> [CẦN KIỂM] Rết có nọc, cắn đau. Nguồn (đã mở 25/11): University of Kentucky Entomology, EF-647 "Centipedes", https://entomology.mgcafe.uky.edu/ef647 ("use sharp fangs to inject venom…" · "The bite can be painful, cause some localized inflammation.").
+> Đã kiểm E2 (nguồn đã dẫn): Rết có nọc, cắn đau. Nguồn (đã mở 25/11): University of Kentucky Entomology, EF-647 "Centipedes", https://entomology.mgcafe.uky.edu/ef647 ("use sharp fangs to inject venom…" · "The bite can be painful, cause some localized inflammation.").
 > Sửa 25/11 theo tester lô 1 (góp ý): bản trước "Centipedes can bite, so never touch one." — chữ "one" dễ hiểu là con cuốn chiếu trong ảnh. Câu mới gọi tên con rết ở đầu câu. VI không đổi. Chữ in mười lăm từ.
 > `fact` mang lời dặn an toàn của ví dụ ba ("do not touch a centipede"), có lý do ngắn (rết cắn). Không nói nọc, không tả vết cắn. Ý "cuốn chiếu cuộn tròn" (ví dụ một) là `fact` ô "In dry leaves" của *Sinh vật sống ở đâu?* bài sáu, nên ở đây không lặp. Luật 7: ảnh cuốn chiếu, không có ảnh rết (cố ý).
 image.brief: [ảnh] Một con cuốn chiếu nâu bò trên lá khô, ảnh ngang, thân nằm ngang khung, thấy rõ hàng chân dày; không có tay người, không có chữ. Không dùng ảnh rết. Từ khoá tìm ảnh (EN): millipede on dry leaves side view
@@ -273,6 +275,8 @@ term_keys: backbone, insect, spider
 > **Bỏ hai món bẫy** (chim sẻ, thằn lằn; nhóm "Has a backbone"), theo Duy chốt 25/11. Ý "có xương sống hay không" của bẫy cũ đã có ở Quiz: câu q2 (cá có xương sống), q5 (con nào không có xương sống: ếch, chim sẻ, cua). Không cần đề xuất câu mới.
 > Bỏ thêm ba thẻ cua, cuốn chiếu (ảnh của hai ô Học; cuốn chiếu nay là ảnh giỏ) và giữ bốn thẻ chia đều hai, hai. Ảnh cua dùng bốn chỗ trong bài (ô Học, thẻ, q5_crab, từ `crab`); bỏ thẻ là đủ ba.
 > Ảnh giỏ lấy từ ô Học, khác loài với mọi thẻ: châu chấu (ô "Insects") cho giỏ sáu chân; cuốn chiếu (ô "Lots of legs") cho giỏ nhiều hơn sáu chân.
+> **Thứ tự giỏ** (ghi 29/11 chiều, tester SK-071 "Lô nội dung 2" mục d; thứ tự không đổi): "Six legs" mở trước: số chân cụ thể, đếm được, đúng ý chính của bài (côn trùng sáu chân). Lúc giỏ này mở, chạm nhện thì thẻ về kệ và bé đếm lại: chỗ sửa "nhện là côn trùng". "More than six legs" là giỏ cuối.
+> Tên giỏ "More than six legs" bốn từ EN là **ngoại lệ đã duyệt** của quy ước tên giỏ (SK-071 "Quy ước tên giỏ" mục 1); tester 29/11 có liệt kê lại, không đổi.
 
 ### tray
 id: dd4c5ca8-bc23-4f89-8d65-64550f4a0af9
@@ -347,6 +351,7 @@ feedback.vi: Em đếm chân dưới thân nó nhé.
 
 ## Quiz
 
+> Hình tư duy: spectrum (lộ trình ở `_topic.md`).
 > Sáu câu, dễ tới khó. DOK từ q1 tới q6: 1, 1, 1, 2, 2, 2. Ba format: `single_choice` (q1, q5; ba lựa chọn), `true_false` (q2, q3, q6), `order_sequence` (q4).
 
 ### q1
@@ -486,40 +491,40 @@ id: 53678001-d5e5-4e39-bdfe-b69c813ca4c1
 format: single_choice
 version: 1
 dok: 2
-prompt.en: Which one has no backbone?
-prompt.vi: Con nào không có xương sống?
+prompt.en: Which one has legs with little joints?
+prompt.vi: Con nào có chân gập được ở nhiều khớp nhỏ?
 image.brief: Dùng lại hình `q3` ở bài `ho-hap/vi-sao-ta-phai-tho`. Từ khoá tìm ảnh (EN): village house yard Vietnam morning
 image.alt.en: A yard in a village
 image.alt.vi: Sân nhà ở làng quê
-hint.en: Look for a hard shell outside.
-hint.vi: Em tìm con có vỏ cứng bên ngoài nhé.
-explanation_correct.en: Yes! Crabs have hard shells, not backbones.
-explanation_correct.vi: Đúng rồi! Cua có vỏ cứng bên ngoài, không có xương sống.
-explanation_wrong.en: The answer is the crab. It has no backbone.
-explanation_wrong.vi: Đáp án là con cua. Cua không có xương sống.
-> DOK 2: phân loại. Vỏ cua cứng nên bé dễ nghĩ cua "có xương"; ếch và chim sẻ mềm mại hơn nhưng có xương sống. Hình câu hỏi là sân nhà, không dùng ruộng (gợi cua đồng).
-> Rà chữ tester 13/11: N5 ghi câu này có đáp án là con mới hôm nay giữa hai con quen, nhưng không đổi được (bài này chưa có con có xương sống nào mới để làm lựa chọn sai); chấp nhận. n10: gợi ý đổi sang "vỏ cứng bên ngoài", vì chân ếch, chân chim cũng gập ở khớp.
-> [CẦN KIỂM] Vỏ cua là bộ xương ngoài; chữ cho bé chỉ nói "vỏ cứng bên ngoài".
+hint.en: Look closely at the legs.
+hint.vi: Em nhìn kỹ chân của từng con nhé.
+explanation_correct.en: Yes! A crab's legs bend at little joints.
+explanation_correct.vi: Đúng rồi! Chân cua gập được ở nhiều khớp nhỏ.
+explanation_wrong.en: The answer is the crab. Its legs have joints.
+explanation_wrong.vi: Đáp án là con cua. Chân cua có nhiều khớp.
+> E2 (content-editor 29/11 tối, nháp AI; SK-082 danh sách E2 #1 bài 7 · q5): câu cũ "Which one has no backbone?" (ếch, chim sẻ, cua; ý hai, đã hỏi năm lần) đổi sang ý ba (chân gập ở nhiều khớp nhỏ), ý chỉ có một câu. Giữ ô q5, `single_choice`, DOK 2, ba lựa chọn (khớp Lộ trình câu 5). DOK 2: giun cũng không có xương sống, nên bé không chọn được theo "không xương sống"; bé phải nhìn chân. Hai lựa chọn sai đều không có chân (giun, rắn), vì chân ếch, chân chim cũng gập ở khớp (rà chữ tester 13/11 n10): câu không đặt con có xương sống có chân làm lựa chọn sai. Ảnh cua (ô Học), giun (bài sáu, câu q1), rắn (bài ba) bé đều đã gặp. Đổi cả câu: `prompt`, `hint`, hai `explanation`; lựa chọn mới `q5_worm`, `q5_snake`; bỏ `q5_frog`, `q5_sparrow` (dùng lại ảnh, không chỗ nào trỏ khoá của bài này).
+> Hình câu hỏi là sân nhà, không dùng ruộng (gợi cua đồng).
+> Khoa học (kiến thức phổ thông, content-editor E2 bỏ cờ): cua là động vật chân khớp (tên nhóm *Arthropoda* nghĩa là "chân có khớp"), chân có nhiều đốt nối bằng khớp, như ý chính ba; giun và rắn không có chân. Chữ cho bé không nói "chân khớp". Cờ cũ ở câu này ("vỏ cua là bộ xương ngoài") hết chỗ dùng vì câu không nói vỏ nữa.
 
-#### option q5_frog
+#### option q5_worm
 correct: false
-feedback.en: A frog has a backbone inside.
-feedback.vi: Ếch có xương sống bên trong.
-label.en: frog
-label.vi: con ếch
-image.brief: Dùng lại hình `q4_frog` ở bài `khung-long/khung-long-la-gi`. Từ khoá tìm ảnh (EN): rice field frog Hoplobatrachus front view
-image.alt.en: A frog seen from the front
-image.alt.vi: Con ếch nhìn từ phía trước
+feedback.en: A worm has no legs at all.
+feedback.vi: Con giun không có cái chân nào.
+label.en: worm
+label.vi: con giun
+image.brief: Dùng lại hình `q1_worm` ở bài `goi-ten-va-nhom-dong-vat/con-vat-an-gi`. Từ khoá tìm ảnh (EN): earthworm on moist soil
+image.alt.en: A worm on the soil
+image.alt.vi: Con giun trên đất
 
-#### option q5_sparrow
+#### option q5_snake
 correct: false
-feedback.en: A sparrow has a backbone, like all birds.
-feedback.vi: Chim sẻ có xương sống, như mọi loài chim.
-label.en: sparrow
-label.vi: chim sẻ
-image.brief: Dùng lại hình `tray_sparrow` ở bài `ho-hap/vi-sao-ta-phai-tho`. Từ khoá tìm ảnh (EN): Eurasian tree sparrow perched branch
-image.alt.en: A sparrow on a branch
-image.alt.vi: Chim sẻ đậu trên cành
+feedback.en: A snake slides on its belly. No legs!
+feedback.vi: Rắn trườn bằng bụng, không có chân.
+label.en: snake
+label.vi: con rắn
+image.brief: Dùng lại hình `q5` ở bài `goi-ten-va-nhom-dong-vat/chim-va-bo-sat`. Từ khoá tìm ảnh (EN): green snake resting on branch
+image.alt.en: A snake on the leaves
+image.alt.vi: Con rắn nằm trên lá
 
 #### option q5_crab
 correct: true
@@ -549,7 +554,7 @@ explanation_wrong.en: This is true. An ant moves and eats.
 explanation_wrong.vi: Câu này đúng. Kiến tự di chuyển và tự kiếm ăn.
 feedback_false.en: An ant moves and finds its own food.
 feedback_false.vi: Kiến tự đi lại và tự tìm thức ăn.
-> Câu misconception (`bugs_not_animals`): nhiều bé nghĩ "con vật" chỉ là con có lông, có bốn chân, còn kiến, sâu bọ là "bọ", không phải con vật. Bé giữ quan niệm này sẽ chạm lắc đầu.
+> Câu misconception (`bugs_not_animals`): nhiều bé nghĩ "con vật" chỉ là con có lông, có bốn chân, còn kiến, sâu bọ là "bọ", không phải con vật. Bé giữ quan niệm này sẽ chạm ngón cái xuống.
 > DOK 2: áp định nghĩa "con vật tự di chuyển và tự tìm thức ăn" của bài một vào một con vật nhỏ, không có xương sống. Gợi ý nhắc đúng định nghĩa đó, không nói Đúng hay Sai.
 
 ## Từ vựng

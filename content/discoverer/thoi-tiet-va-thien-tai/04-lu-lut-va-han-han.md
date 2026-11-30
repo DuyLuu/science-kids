@@ -78,7 +78,7 @@ label.en: mountain
 label.vi: núi
 feedback.en: Mountains get rain, but typhoons do not start there.
 feedback.vi: Núi có mưa, nhưng bão không sinh ra trên núi.
-image.brief: Dùng lại hình `tray_mountain` ở bài `be-mat-trai-dat/dat-va-nuoc-tren-trai-dat`. Từ khoá tìm ảnh (EN): mountain green clouds peak
+image.brief: Dùng lại hình `q1_mountain` ở bài `be-mat-trai-dat/dat-va-nuoc-tren-trai-dat`. Từ khoá tìm ảnh (EN): mountain green clouds peak
 image.alt.en: A green mountain
 image.alt.vi: Ngọn núi xanh
 
@@ -87,9 +87,10 @@ label.en: forest
 label.vi: rừng
 feedback.en: A forest is on land, far from where typhoons form.
 feedback.vi: Rừng ở trên đất liền, xa nơi bão sinh ra.
-image.brief: Dùng lại hình `tray_forest` ở bài `be-mat-trai-dat/dat-va-nuoc-tren-trai-dat`. Từ khoá tìm ảnh (EN): forest green canopy aerial
+image.brief: [ảnh] Một khu rừng cây xanh rậm chụp từ trên đồi hoặc từ trên cao, tán cây gần kín khung hình; không thấy suối, sông hay hồ; không có người hay chữ. Cùng ảnh đã chọn cho món Chơi cũ `tray_forest` của bài *Đất và nước trên Trái Đất* (SK-079 bỏ món đó; mục chọn ảnh cũ còn giữ): rừng nhiệt đới đảo Barro Colorado. Từ khoá tìm ảnh (EN): forest green canopy aerial
 image.alt.en: A green forest
 image.alt.vi: Khu rừng xanh
+> SK-079 (29/11, sửa theo tester): đây là nơi giữ brief gốc của ảnh khu rừng (món `tray_forest` ở *Đất và nước trên Trái Đất* đã bỏ). Mọi bài khác "Dùng lại hình" trỏ về `w1_forest` ở bài này. Ảnh, nhãn, chữ không đổi; designer trỏ mục `w1.w1_forest` về đúng ảnh cũ.
 
 ### w2
 id: f620a0b3-0350-4070-a814-a34ee871bf09

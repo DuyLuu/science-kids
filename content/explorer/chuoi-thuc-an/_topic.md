@@ -63,6 +63,44 @@ correction.en: Animals eat many foods. A chain shows one.
 correction.vi: Con vật ăn nhiều thứ. Mỗi chuỗi chỉ cho thấy một món.
 note: Theo sườn bài 4. Dạy ở bài 4: ô Học Eats many foods (ếch ăn châu chấu, ruồi, giun), Food for many (lúa là thức ăn của nhiều con), câu q6 gắn key ("A frog eats only grasshoppers.", Sai). Nháp AI 14/11/2026. SK-070 lô 2 (26/11): app không đọc ví dụ nữa; ô Eats many foods dạy bằng câu chính "A frog eats many kinds of insects.", ô Food for many bằng câu chính và `fact` chim sẻ.
 
+## Lộ trình
+
+> SK-081 (content-editor 29/11 tối, nháp AI; kế hoạch `docs/explorer-device-plan.md` E1a). Bảng ghi **theo bài thật** (đọc file bài 29/11 tối). Bậc 1 · 2 · 3 · 4. Chơi giỏ · giỏ · `row` · giỏ: 2 dạng, dưới `topic.min_play_types` 3 (`topic_play_variety`, cảnh báo) và bài 1–2 liền nhau cùng giỏ (`topic_play_repeat`, cảnh báo); cả hai thuộc nhóm cảnh báo giỏ Duy đã chấp nhận (R2 phương án 1). Chủ đề chỉ bốn bài; không thêm dạng thứ ba khi SK-080 chưa có `groups`, `table`.
+> Cách đọc bậc giỏ Explorer như Explorer #1 bài 1 (từng giỏ một: số giỏ không tự làm tăng bậc).
+
+### 01-con-vat-kiem-an-the-nao
+thinking_tool: cluster
+play: sort_into_groups/one_group
+q5: true_false
+q6: true_false
+tier: 1
+> 3 giỏ Được người cho ăn · Gặm cỏ · Săn mồi, 5 thẻ (cá vàng, chó; ngựa vằn; cò, cá sấu); câu 5 TF. Theo bảng bậc, 3 giỏ 5 thẻ là bậc 3; ghi 1 vì bài mở đầu, ba cách kiếm ăn nhìn thấy được (ngoại lệ như Explorer #1 bài 1).
+
+### 02-chuoi-thuc-an-la-gi
+thinking_tool: cluster
+play: sort_into_groups/one_group
+q5: single_choice
+q6: true_false
+tier: 2
+> 3 giỏ Thức ăn của ếch · của sâu · của trâu, 5 thẻ (châu chấu, giun; lá cải; cỏ, rơm); câu 5 SC. Bé phải nghĩ "ai ăn gì", không chỉ nhìn hình. Theo bảng là bậc 3; ghi 2 (từng giỏ một).
+
+### 03-moi-loai-mot-vai
+thinking_tool: sequence
+play: arrange_board/row
+q5: order_sequence
+q6: true_false
+tier: 3
+> `row` 3 ô lúa → chuột → cú, 3 thẻ, không ô mốc (bậc 3 theo bảng); câu 5 `order_sequence` lúa → châu chấu → ếch (có sẵn).
+
+### 04-so-sanh-cac-chuoi-thuc-an
+thinking_tool: cluster
+play: sort_into_groups/one_group
+q5: order_sequence
+q6: true_false
+tier: 4
+capstone: true
+> Ráp hình lớn (29/11 tối, đã đổi Chơi): 3 giỏ Cây · Ăn cây cỏ · Ăn con vật khác, 6 thẻ lấy từ bài 1–3 (lá cải, cỏ; châu chấu, chuột; cú, cò). Ba vai của cả chủ đề. Câu q3 đổi SC → TF cùng lượt (bài 3 và bài 4 trước cùng dãy SC · TF · SC · SC · OS · TF). Đích sau mốc (khi SK-080 có `table` hay `groups`): có thể đổi bài 1 hoặc bài 2 sang dạng khác để chủ đề đủ ba dạng Chơi.
+
 ## Ghi chú
 
 > Trạng thái: **nháp do AI soạn (content-editor), chưa duyệt.** Ngày 14/11/2026. Chủ đề Explorer số ba (Duy chọn 14/11 đặt sau *Sinh vật sống ở đâu?*). Mọi dòng `id:` để trống; phiên chính chạy `ids` cho file này trước, rồi bài 1 tới bài 4 theo thứ tự (Khởi động bài sau trỏ bài trước của chủ đề này).
@@ -102,7 +140,7 @@ note: Theo sườn bài 4. Dạy ở bài 4: ô Học Eats many foods (ếch ăn
 
 - **Khởi động:** hai hoặc ba câu, DOK 1, `single_choice` (hai lựa chọn) và `true_false`.
 - **Học:** một `explore_groups` bốn ô (`prompt` "Tap each picture" · "Chạm từng hình") và một `word_list` (hai hoặc ba từ `core`).
-- **Chơi:** một `build_tray` ba chỗ, `success_when: fill_no_limit` (SK-072), ba nhóm `required`, một nhóm `limit` màu `do_son`, kệ bảy món (bài 1 bảy, bài 2 bảy, bài 3 bảy, bài 4 bảy).
+- **Chơi:** *(SK-071 bước 2, 29/11, nháp AI)* bài 1, 2, 4: một `sort_into_groups` (xếp vào giỏ, chế độ từng giỏ một), hai hoặc ba giỏ có ảnh, năm thẻ, không món bẫy; bảng ở mục "Phần Chơi bốn bài (giỏ)". Bài 3 chờ SK-080 (`arrange_board/row`), không vào gói từ SK-078 (bài đi Học → Quiz); khối khay cũ để nguyên làm nguồn. *(Trước 29/11: một `build_tray` ba chỗ, `success_when: fill_no_limit` (SK-072), ba nhóm `required`, một nhóm `limit` màu `do_son`, kệ bảy món mỗi bài.)*
 - **Quiz:** sáu câu, DOK 1·1·1·2·2·2. Bài 1 hai format (`single_choice`, `true_false`); bài 2, 3, 4 ba format (thêm `order_sequence` ba thẻ: xếp một chuỗi thức ăn).
 - **Từ vựng:** bốn từ mỗi bài, hai hoặc ba từ `core`.
 - **Thưởng:** một thẻ, bộ `set: animals` (bộ đã có từ chủ đề số một).
@@ -121,7 +159,7 @@ Chuỗi nào cũng bắt đầu từ một cây, có ba món, mỗi mắt xích 
 | lúa → chuột → mèo | bài 4 ô Học, q4 | Mèo bắt chuột |
 
 - Chuỗi hai món cỏ → trâu chỉ dùng trong ví dụ, không thành câu hỏi.
-- Phần Chơi bài 3 cho bé tự ghép ba món từ ba nhóm. Mọi cách ghép đều là chuỗi có thật: (lúa hoặc cỏ) → (chuột hoặc châu chấu) → cú. [CẦN KIỂM] chuột đồng ăn cả hạt cỏ, mầm cỏ; cú (nhất là cú mèo) ăn cả châu chấu, côn trùng lớn.
+- Phần Chơi bài 3 cho bé tự ghép ba món từ ba nhóm. Mọi cách ghép đều là chuỗi có thật: (lúa hoặc cỏ) → (chuột hoặc châu chấu) → cú. [CẦN KIỂM] chuột đồng ăn cả hạt cỏ, mầm cỏ; cú (nhất là cú mèo) ăn cả châu chấu, côn trùng lớn. *(29/11: bài 3 chờ SK-080 `arrange_board/row`; khi soạn lại, các cách ghép này dùng cho kho thẻ.)*
 
 ### Tên gọi thống nhất cả chủ đề
 
@@ -175,8 +213,8 @@ Chuỗi nào cũng bắt đầu từ một cây, có ba món, mỗi mắt xích 
 - Hình câu `true_false` không là bằng chứng cho phía sai: bài 2 q2 ("A food chain starts with a plant.") dùng ao làng, không dùng hình chuỗi.
 - Không đặt đáp án ở cùng vị trí với thứ tự bé vừa nghe: bài 3 q4 đọc "Rice, mouse, owl" nên thẻ đúng (chuột) không đặt ở giữa.
   - **Hết hiệu lực 15/11 (SK-047, app xáo):** biên tập không còn chọn được chỗ thẻ. Khoảng một lần trong ba, thẻ chuột sẽ nằm giữa; câu vẫn dùng được vì bé phải hiểu vai "vừa ăn, vừa là thức ăn". Câu mới thì tránh kể lựa chọn theo một thứ tự trong lời hỏi.
-- Nhóm `limit` luôn `do_son`; nhóm `required` không dùng `do_son`.
-- Phần Chơi: món bẫy giống một nhóm bắt buộc (bài 1 cánh diều giống con chim săn mồi; bài 2 châu chấu lá dừa giống châu chấu; bài 3 chuột đồ chơi giống chuột, tượng cú gỗ giống cú; bài 4 cú và cò là chim như nhóm "Chim"). Món bẫy phải nhìn ảnh là biết đồ vật (luật Explorer số 7): không dùng hoa nhựa, vì ảnh hoa nhựa khó phân biệt với hoa thật.
+- Nhóm `limit` luôn `do_son`; nhóm `required` không dùng `do_son`. *(Khay cũ. Giỏ từ 29/11 không có nhóm `limit`; mỗi giỏ một màu, cùng màu ô Học tương ứng.)*
+- Phần Chơi (khay cũ, hết dùng ở bài 1, 2, 4 từ 29/11; giỏ không có món bẫy, SK-071 Quyết định 2): món bẫy giống một nhóm bắt buộc (bài 1 cánh diều giống con chim săn mồi; bài 2 châu chấu lá dừa giống châu chấu; bài 3 chuột đồ chơi giống chuột, tượng cú gỗ giống cú; bài 4 cú và cò là chim như nhóm "Chim"). Món bẫy phải nhìn ảnh là biết đồ vật (luật Explorer số 7): không dùng hoa nhựa, vì ảnh hoa nhựa khó phân biệt với hoa thật.
 
 ### Hình dùng chung
 
@@ -213,6 +251,7 @@ Hình gốc ở chủ đề khác (đã có ảnh) ghi "Dùng lại hình `key` 
 | `ho-hap/vi-sao-ta-phai-tho` `w1`: lúa nghiêng theo gió | — | 1 (q3); 2 (q5); 3 (từ `field`). Bài 4 w1 ("chuột ăn gì", đáp án lúa) không dùng ảnh ruộng lúa |
 | `ho-hap/vi-sao-ta-phai-tho` `q3`: sân nhà làng quê (hình vẽ) | — | 1 (q1); 3 (q4, q5); 4 (q1, q3, q4, q5). Chỉ làm hình câu hỏi (Explorer ẩn ở câu có thẻ), không làm lựa chọn |
 
+- *(29/11, SK-071 bước 2)* Bảng trên tả chỗ dùng trước khi đổi giỏ; chỗ dùng mới và số chỗ mỗi ảnh ở bảng "Số chỗ dùng mỗi ảnh" trong Ghi chú cho hoạ sĩ bài 1, 2, 4. Thay đổi chính: bài 1 thẻ cú, thẻ trâu bỏ, thêm thẻ ngựa vằn (`noi-song-tren-trai-dat/dong-co-xavan` `tray_zebra`; trước đó là thỏ `explore_fur`, đổi 29/11 theo tester), cá sấu (`q1_reptiles`), ba ảnh ô Học (trâu gặm cỏ, cú, bàn tay rải thóc) thành ảnh giỏ; bài 2 `q4_frog`, `w1_buffalo` thêm chỗ ảnh giỏ, một ảnh sâu mới cho giỏ; bài 4 thẻ gà, vịt bỏ, ruộng lúa `ho-hap/w1` và `q4_frog` thành ảnh giỏ. Mục ảnh `tray.tray_owl` (bài 1), `tray.tray_hat` (bài 2) giữ vì nơi khác trỏ tới.
 - Hình chuỗi ghép dùng lại ảnh trong bảng; designer cắt mỗi món vuông, cùng cỡ.
 - Hai hình ghép hai hàng của bài 4 (`explore_same`, `explore_compare`) chỉ dùng ở ô Học (khung 4:3); từ vựng `same`, `compare` dùng ảnh đơn (rà chữ tester 14/11, N4), vì thẻ Từ mới là khung 2:1 nhỏ.
 - `q4_grass` (*Gọi tên và nhóm động vật*) theo designer 12/11 là "khay cỏ tươi trong hộp kính". Nếu trông lạ trong hình chuỗi, designer đổi sang ảnh khóm cỏ mọc ngoài bãi và báo lại để cả chủ đề dùng ảnh mới.
@@ -228,14 +267,14 @@ Hình gốc ở chủ đề khác (đã có ảnh) ghi "Dùng lại hình `key` 
 | 1 | q6 `people_feed_all_animals` "People feed the douc in the forest." | Sai |
 | 2 | w2 "A mouse is a mammal." | Đúng |
 | 2 | q2 "A food chain starts with a plant." | Đúng |
-| 2 | q6 `arrow_means_eats` "The arrow starts at the food." (hình đặt ngược) | Sai |
+| 2 | q6 `arrow_means_eats` "This arrow starts at the food." (hình đặt ngược; E2 29/11 tối thêm "This") | Sai |
 | 3 | w2 "A buffalo grazes on grass." | Đúng |
 | 3 | w3 "An owl has fur, like a cat." | Sai |
 | 3 | q2 "The owl is food for the mouse." | Sai |
 | 3 | q6 `end_animal_matters_most` "The frog needs the grass, too." | Đúng |
 | 4 | w2 "Grass is food for a grasshopper." | Đúng |
 | 4 | w3 "An owl eats grass." | Sai |
-| 4 | q2 "A frog is food for an egret." | Đúng |
+| 4 | ~~q2 "A frog is food for an egret."~~ (E2 29/11 tối: q2 đổi sang `single_choice`; q3 "A sparrow eats rice, like a mouse." Đúng từ SK-081) | Đúng |
 | 4 | q6 `chain_shows_all_food` "A frog eats only grasshoppers." | Sai |
 
 Chín câu Đúng, bảy câu Sai; bài nào cũng có cả hai. Không câu nào phủ định ("only" là câu khẳng định). Câu đáp án Sai: giải thích khi đúng không mở đầu bằng "Yes!"; giải thích khi sai mở đầu "This is false." · "Câu này sai.". Câu đáp án Đúng: giải thích khi sai mở đầu "This is true." · "Câu này đúng.".
@@ -264,9 +303,23 @@ Thứ tự đúng của các câu `order_sequence` (để tra, không liên quan
 | 4 | bài 3, `single_choice`: chuột ăn gì (cú, lúa) | bài 2, `true_false`: "Grass is food for a grasshopper." (Đúng) | chủ đề 1 bài 6, `true_false`: "An owl eats grass." (Sai) |
 
 - Mỗi bài có ít nhất một câu ôn chủ đề số một (mốc dài, theo đề xuất rà chữ SK-041 n15).
-- **Chủ đề số 2 *Sinh vật sống ở đâu?*** đang soạn song song, chưa có `_topic.md` khi viết chủ đề này, nên chưa câu nào trỏ sang. Khi chủ đề đó có `id`, đề xuất thêm vào bài 2 (đang có hai câu) một câu w3 ôn bài "Vật sống hay không sống?" của chủ đề số 2 (ví dụ "A grasshopper is alive." · "Con châu chấu là vật sống.", Đúng, hình `explore_insects`). Phần Chơi bài 1 và bài 3 đã dùng nhóm "Not alive" · "Không phải vật sống", nối sẵn với chủ đề số 2.
+- **Chủ đề số 2 *Sinh vật sống ở đâu?*** đang soạn song song, chưa có `_topic.md` khi viết chủ đề này, nên chưa câu nào trỏ sang. Khi chủ đề đó có `id`, đề xuất thêm vào bài 2 (đang có hai câu) một câu w3 ôn bài "Vật sống hay không sống?" của chủ đề số 2 (ví dụ "A grasshopper is alive." · "Con châu chấu là vật sống.", Đúng, hình `explore_insects`). Phần Chơi bài 1 và bài 3 đã dùng nhóm "Not alive" · "Không phải vật sống", nối sẵn với chủ đề số 2. *(29/11, SK-071 bước 2: hết đúng. Giỏ bài 1 bỏ nhóm này; bài 3 chờ SK-080 và sẽ bỏ món bẫy khi soạn lại.)*
 
-### Phần Chơi bốn bài (`build_tray`)
+### Phần Chơi bốn bài (giỏ, SK-071 bước 2)
+
+*(29/11, nháp AI; chỗ lệch luật ticket: PM chốt qua đêm, Duy xem lại.)* Chế độ từng giỏ một: giỏ mở theo thứ tự trong bảng; giỏ đầu là giỏ dễ thấy nhất. Không món bẫy. Ảnh giỏ khác loài với mọi thẻ.
+
+| Bài | Giỏ, theo thứ tự mở (thẻ) | Ảnh giỏ | Ghi chú |
+| --- | --- | --- | --- |
+| 1 | Fed by people · Được người cho ăn (cá vàng, chó) · Grazes · Gặm cỏ (ngựa vằn) · Hunts · Săn mồi (cò, cá sấu) | ba ảnh ô Học: bàn tay rải thóc, trâu gặm cỏ, cú | theo luật: ba nhóm `required`; bỏ hai bẫy; thẻ trâu, cú đổi thành ngựa vằn, cá sấu vì ảnh giỏ là trâu, cú. Sửa 29/11 theo tester: giỏ "Fed by people" mở đầu (con vật nuôi dễ thấy nhất); thẻ thỏ đổi thành ngựa vằn (thỏ nuôi cũng được người cho ăn, sẽ bị từ chối ở giỏ đầu dù bé nghĩ có lý) |
+| 2 | Frog food · Thức ăn của ếch (châu chấu, giun) · Caterpillar food · Thức ăn của sâu (lá cải) · Buffalo food · Thức ăn của trâu (cỏ, rơm) *(tên EN đổi 29/11 chiều; trước là "Food for …", "Food for caterpillars" quá hai mươi ký tự)* | ếch (ô Học); sâu xanh (**ảnh mới**); trâu bên suối (q5) | theo luật: ba nhóm `required`; bỏ hai bẫy |
+| 3 | (chờ SK-080 `arrange_board/row`) | | không vào gói từ SK-078 |
+| 4 | Eats rice · Ăn lúa (châu chấu, chuột, chim sẻ) · Eats only meat · Chỉ ăn thịt (cú, cò) | ruộng lúa (`ho-hap` w1); ếch (ô Học) | lệch: nhóm `limit` thành giỏ, ba nhóm `required` gộp; bỏ thẻ gà, vịt |
+
+- Lấy lại ý "đủ nhóm" SK-072 làm mất: bài 1 (ba cách kiếm ăn), bài 2 (thức ăn của từng con). Bài 4 giữ ý "lúa là thức ăn của nhiều con" ở ranh giới hai giỏ; phần ôn nhóm con vật của chủ đề số một không còn ở Chơi.
+- **SK-081 (đề xuất cho PM):** bài 1, 2, 4 cùng `sort_into_groups`, bài 3 `arrange_board/row`: bài 1 và bài 2 liền nhau cùng dạng (luật R2), cả chủ đề hai dạng (dưới mức ba). Bài 2 có mục tiêu "xếp chuỗi theo thứ tự", cũng hợp `arrange_board/row`; PM chọn khi lập lộ trình.
+
+### Phần Chơi bốn bài (`build_tray`, lịch sử trước 29/11)
 
 | Bài | Lệnh | Nhóm bắt buộc (món) | Nhóm `limit` (món bẫy) |
 | --- | --- | --- | --- |
@@ -278,7 +331,7 @@ Thứ tự đúng của các câu `order_sequence` (để tra, không liên quan
 - Nhãn `limit` bài 4 là "Eats only meat" · "Chỉ ăn thịt" (câu khẳng định, như "Has a backbone" của chủ đề số một), vì "Not a rice-eater" khó nghe. Màu `do_son` cả bốn bài.
 - Bài 4 không dùng con mèo làm món bẫy: ở Việt Nam nhiều nhà cho mèo ăn cơm trộn cá, bé có thể cho là mèo ăn lúa.
 - **SK-072 (25/11):** cả bốn khay `success_when: fill_no_limit`: đạt khi khay có đủ ba món đúng, không cần mỗi nhóm một món; món bẫy bị từ chối, không lên khay. Bỏ `messages.full` chung (trước là "No more room! Tap one to take it off." · "Hết chỗ rồi! Em chạm vào để bỏ ra nhé.") và mọi `messages.missing.*`. Lệnh bài 1, 2, 3 đã đổi (bảng trên); bài 4 giữ. Bảng trên vẫn ghi nhóm để hoạ sĩ, dev biết món nào đúng.
-- **SK-072, Chơi mất ý chính:** bài 1 (ba cách kiếm ăn), bài 2 (thức ăn của từng con; tên con vật chỉ ở chip, Explorer bỏ chip), bài 3 (khay không còn là một chuỗi). Bài 4 giữ được ý (lúa là thức ăn của nhiều con). Chờ SK-071.
+- **SK-072, Chơi mất ý chính:** bài 1 (ba cách kiếm ăn), bài 2 (thức ăn của từng con; tên con vật chỉ ở chip, Explorer bỏ chip), bài 3 (khay không còn là một chuỗi). Bài 4 giữ được ý (lúa là thức ăn của nhiều con). Chờ SK-071. *(29/11: bài 1, 2 lấy lại bằng giỏ; bài 3 chờ SK-080; xem bảng giỏ ngay trên.)*
 
 ### Thẻ thưởng (bộ `set: animals`)
 
@@ -295,11 +348,11 @@ Thứ tự đúng của các câu `order_sequence` (để tra, không liên quan
 - **Chuột:** ảnh chuột sống, sạch, ngoài đồng; không bẫy, không thuốc chuột, không chuột chết. Không câu nào rủ bé bắt chuột hay chạm vào chuột.
 - **Thú cưng:** không chuỗi nào có thú cưng bị ăn. Mèo, chó chỉ là con ăn hoặc con được cho ăn.
 - **Động vật hoang dã:** bài 1 q6 dạy "voọc trong rừng tự tìm thức ăn", không khuyến khích cho thú hoang ăn.
-- **Đồ chơi, đồ vật:** chuột đồ chơi, tượng cú gỗ, vịt cao su, châu chấu lá dừa không có nhãn hiệu, giá tiền.
+- **Đồ chơi, đồ vật:** chuột đồ chơi, tượng cú gỗ, vịt cao su, châu chấu lá dừa không có nhãn hiệu, giá tiền. *(29/11: giỏ không có món bẫy; chỉ còn chuột đồ chơi, tượng cú gỗ trong khay cũ bài 3, chờ SK-080.)*
 
 ### Để dành cho chủ đề khác
 
-- *Sinh vật sống ở đâu?* (Explorer số 2): vật sống, không sống; nơi sống. Chủ đề này chỉ dùng nhóm "Không phải vật sống" ở phần Chơi.
+- *Sinh vật sống ở đâu?* (Explorer số 2): vật sống, không sống; nơi sống. Chủ đề này chỉ dùng nhóm "Không phải vật sống" ở phần Chơi. *(29/11: giỏ bài 1 bỏ nhóm này.)*
 - *Chuỗi thức ăn nâng cao* (Discoverer): sinh vật sản xuất, kẻ săn mồi, con mồi, lưới thức ăn, cây tự làm ra thức ăn. Chủ đề này không dùng các từ đó; chỉ nói "cây là thức ăn, cây đứng đầu chuỗi".
 - Chuỗi bốn món trở lên (rong, tôm, cá, cò): Explorer `order_sequence` chỉ có ba thẻ.
 
@@ -307,8 +360,8 @@ Thứ tự đúng của các câu `order_sequence` (để tra, không liên quan
 
 - **Tìm hiểu, tra cứu (research)** ở bài 1 và bài 3 của sườn: không thành câu hỏi, vì Explorer phải trả lời chỉ bằng hình mà ảnh sách, trang web không có chữ khó tìm và khó nhận ra. Đề xuất sau này làm một mục "Cùng bố mẹ tìm hiểu" ngoài bài học (Còn mở 4).
 - **Giác quan để tìm mồi** (bài 1): đưa vào câu của ô Học "Hunt" (cú lắng nghe tiếng chuột) và ví dụ ba (mắt, tai, mũi); không có câu hỏi riêng.
-- **Bài 3, vai:** Oak để trẻ tự tra và tự lập chuỗi. App Explorer cho bé ghép chuỗi ở phần Chơi (đầu, giữa, cuối) và xếp chuỗi ở q5.
-- **Hoạt động xếp thẻ chuỗi, cắt hình chuỗi** (bài 2, 4): thành `order_sequence` ở Quiz. Phần Chơi vẫn là `build_tray` (block duy nhất của schema v1).
+- **Bài 3, vai:** Oak để trẻ tự tra và tự lập chuỗi. App Explorer cho bé ghép chuỗi ở phần Chơi (đầu, giữa, cuối) và xếp chuỗi ở q5. *(29/11: phần Chơi này chờ SK-080 `arrange_board/row`.)*
+- **Hoạt động xếp thẻ chuỗi, cắt hình chuỗi** (bài 2, 4): thành `order_sequence` ở Quiz. Phần Chơi vẫn là `build_tray` (block duy nhất của schema v1). *(29/11: Chơi bài 1, 2, 4 là `sort_into_groups`; bài 3 chờ SK-080 `arrange_board/row`.)*
 - **Thứ tự chủ đề:** Oak đặt unit này trước *Living things and where they live*; danh mục đảo lại theo Duy 14/11.
 
 ### Đề xuất cho người khác (biên tập không sửa vùng này)

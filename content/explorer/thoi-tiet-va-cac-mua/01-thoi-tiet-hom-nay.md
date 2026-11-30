@@ -8,6 +8,7 @@ est_minutes: 6
 sensitive: false
 archived: false
 ai_draft: true
+thinking_tool: cluster
 ---
 
 ## Tiêu đề
@@ -105,6 +106,7 @@ feedback_true.vi: Chim cánh cụt đi bộ trên cạn và bơi dưới nước
 > Ô "Cloudy" mang ý sửa misconception (ví dụ bắt buộc "the Sun is still there"). Ô "Sunny" có ví dụ an toàn bắt buộc "never look straight at the Sun".
 > Chữ cần dạy trước khi hỏi: "clothes dry fast" (q4) ở ô "Sunny", thay gợi ý "drink lots of water"; "wear a hat in the sun" (bài 2 q4) cũng ở ô "Sunny".
 > SK-070 lô 2 (26/11, nháp AI): mỗi ô có thêm `fact`; ô có `fact` thì app không đọc `examples`. Lời dặn an toàn bắt buộc "never look straight at the Sun" (ví dụ một ô "Sunny") nay là `fact` ô đó, nói bằng lý do (luật 5, Quyết định 22). Ba ý khác không chuyển, xử lý ở câu hỏi: "wet clothes dry fast" (câu q4 thành DOK 2 thật: bé suy từ "nắng, nóng" và "mưa làm ướt"); "wear a hat in the sun" (bài 2 q4: hiểu biết đời thường và món nón lá ở nhóm Trời nắng của kệ Chơi bài này); "we wear a raincoat" (câu q1: tên đồ vật "raincoat" · "áo mưa" đã có chữ "mưa", món áo mưa ở nhóm Trời mưa của kệ Chơi). Sửa 26/11 theo tester lô 2 (Nên sửa 1): app không đọc câu ví dụ từ vựng (trang Từ mới chỉ đọc chữ `term`), nên câu ví dụ không là căn cứ. Ý "the Sun is still there" (ô "Cloudy", câu q6): câu chính "Clouds can hide the Sun for a while." và ảnh tia nắng sau mây mang ý sửa; câu q6 vẫn là DOK 2. Gió (ví dụ hai ô "Cold") không còn được đọc ở chủ đề này. Bảng hệ quả ở SK-070 mục "Content-editor lô 2".
+> SK-071 (29/11): "nhóm Trời nắng, Trời mưa của kệ Chơi" ở dòng trên nay là giỏ "Sunny" (thẻ nón lá, áo cộc tay) và giỏ "Rainy" (thẻ áo mưa, ủng cao su); hai căn cứ vẫn đúng.
 
 ### explore
 id: f9913591-f659-48b6-bb46-1c8e2ce0028a
@@ -201,7 +203,7 @@ examples.2.en: a cold wind blows
 examples.2.vi: gió lạnh thổi
 examples.3.en: warm socks, too
 examples.3.vi: đi cả tất ấm nữa
-> Hình gốc của cả chủ đề (kệ Chơi, q1 bài này; bài 2 đến 6 dùng lại, cả hình ghép `explore_seasons` và `explore_clothes`). Chọn ảnh áo thật ấm, nhìn ra ngay là áo mùa lạnh (khác áo tay dài `q4_long_sleeve` của bài 6).
+> Hình gốc của cả chủ đề (ảnh giỏ "Cold" ở Chơi từ SK-071, trước là món kệ; q1 bài này; bài 2 đến 6 dùng lại, cả hình ghép `explore_seasons` và `explore_clothes`). Chọn ảnh áo thật ấm, nhìn ra ngay là áo mùa lạnh (khác áo tay dài `q4_long_sleeve` của bài 6).
 
 ### new_words
 id: b9775d1f-345a-473c-8241-871feac87cf3
@@ -213,52 +215,50 @@ term_keys: weather, sunny, rainy
 
 ## Chơi
 
-> Bé chọn ba món hợp với thời tiết; kệ có đồ cho ngày nắng (nón lá, áo cộc tay), ngày mưa (áo mưa, ủng cao su), ngày lạnh (áo khoác, khăn len). Đạt khi khay có đủ ba món đúng (SK-072, `fill_no_limit`: không cần mỗi kiểu thời tiết một món; nón lá, áo cộc tay, áo khoác ấm vẫn đạt). Món bẫy không vào khay: nó trượt về kệ và app đọc `has_limited`.
-> SK-072 (25/11): bỏ "đủ nhóm" làm Chơi **mất một phần ý của trò** (chọn đồ cho cả ba kiểu thời tiết). Ý chính ba ("We dress for the weather") vẫn còn: món nào trên khay cũng là đồ dùng cho một kiểu thời tiết, khác hai món bẫy. `prompt` cũ "Dress for sun, rain and cold" · "Chọn đồ cho ngày nắng, ngày mưa, ngày lạnh" và `balanced` cũ "Great! You are ready for any weather." · "Tuyệt! Em đã sẵn sàng cho mọi thời tiết." sai khi khay thiếu một kiểu; đổi cả hai. Đã báo trong ticket SK-072.
-> Món bẫy giống đồ dùng hằng ngày nhưng không giúp gì khi nắng, mưa hay lạnh: cái gối mềm như khăn len, quả bóng là đồ chơi ngoài trời. Không có "cái ô" (che cả nắng lẫn mưa, nước đôi).
-> Kệ tám món, toàn ảnh chụp, đồ vật không có người mặc.
+> Xếp vào giỏ (`sort_into_groups`, SK-071 bước 2, 29/11, nháp AI; chế độ từng giỏ một): ba giỏ là ba kiểu thời tiết, đúng ba nhóm `required` cũ và nhãn ô Học: "Sunny" · "Trời nắng" (nón lá, áo cộc tay), "Rainy" · "Trời mưa" (áo mưa, ủng cao su), "Cold" · "Trời lạnh" (khăn len). Năm thẻ. Thẻ sai không vào giỏ; xếp hết năm thẻ là xong.
+> Giỏ lấy lại ý SK-072 làm mất (đồ cho cả ba kiểu thời tiết, ý chính ba "We dress for the weather"). Theo luật ticket (mỗi nhóm `required` một giỏ).
+> Bỏ nhóm `limit` "Not for sun, rain or cold" (cái gối, quả bóng): không phải ý của bài. Ý "đồ không liên quan thời tiết" không có câu Quiz nào hỏi, và không cần đề xuất (không là ý chính). Khoá `tray_pillow`, `tray_ball` là hình gốc mà bài khác còn trỏ tới: xem dòng `>` cuối khối giỏ.
+> Thẻ áo khoác ấm bỏ: ảnh của nó chính là ảnh ô Học "Cold" (`explore_cold`), nay làm ảnh giỏ "Cold" (luật ảnh giỏ khác thẻ). Giỏ "Cold" còn một thẻ (khăn len); ba giỏ một tới hai thẻ mỗi giỏ, đúng luật.
+> Ảnh giỏ: "Cold" lấy ảnh ô Học. "Sunny" và "Rainy" không lấy ô Học: ảnh Mặt Trời đã năm chỗ, ảnh mưa to trên nhà gỗ đã bốn chỗ trong bài (ô Học, q2 hay q3, q4, từ vựng). Dùng hai ảnh ô Học bài 4 cùng chủ đề: con đường khô dưới nắng (`explore_dry_season`, bóng cây đổ rõ) và mưa to trên phố (`explore_rainy_season`). Hai ảnh cảnh, không có đồ vật nào giống thẻ.
+> Thứ tự giỏ: "Sunny" mở trước, rồi "Rainy", "Cold" là giỏ cuối. Nón lá cũng dùng khi mưa (`_topic.md` mục Lệch, bài 1 q1), nên giỏ "Sunny" phải mở trước giỏ "Rainy": nón lá vào giỏ nắng trước khi giỏ mưa mở, không có lần từ chối nào trái với điều bé thấy ở nhà. Lúc giỏ "Sunny" mở, chạm ủng cao su thì thẻ về kệ và bé nghe `feedback` "Boots for splashing in big puddles.".
 
 ### tray
 id: 391e85b1-eddc-4c1b-add8-8d8bc345cb25
-type: build_tray
+type: sort_into_groups
 version: 1
-prompt.en: Pick three things for the weather
-prompt.vi: Chọn ba món hợp với thời tiết
-capacity: 3
-success_when: fill_no_limit
-messages.start.en: Pick three things for the weather.
-messages.start.vi: Em chọn ba món hợp với thời tiết nhé.
-messages.balanced.en: Great! We dress for the weather.
-messages.balanced.vi: Tuyệt! Mình mặc quần áo hợp với thời tiết.
-messages.has_limited.en: That one does not help with weather.
-messages.has_limited.vi: Món này không giúp gì khi nắng, mưa hay lạnh.
-> Lời nhắn `has_limited` đúng với cả hai món bẫy (gối, quả bóng). Lời nhắn `balanced` đúng chữ ý chính ba, đúng với mọi bộ ba đạt.
-> SK-072 (25/11): `success_when` đổi sang `fill_no_limit`; bỏ `messages.full` và ba `messages.missing.*`. Đổi `prompt`, `start` (cũ "Pick one for sun, rain and cold." · "Em chọn một món cho ngày nắng, một món cho ngày mưa, một món cho ngày lạnh nhé.") và `balanced` (ghi chú ở mục Chơi). Sinh lại sáu clip (`prompt`, `start`, `balanced`, EN và VI).
+prompt.en: Put each thing in its basket.
+prompt.vi: Em xếp mỗi món vào đúng giỏ nhé.
+messages.start.en: What weather is each thing for?
+messages.start.vi: Mỗi món này dùng khi trời thế nào nhỉ?
+messages.done.en: Great! We dress for the weather.
+messages.done.vi: Tuyệt! Mình mặc quần áo hợp với thời tiết.
+> `prompt` sáu từ, `start` sáu từ, `done` sáu từ (đúng chữ ý chính ba, đúng với cả bộ thẻ). Lời `balanced`, `has_limited` của khay SK-072 bỏ. Sinh lại clip `prompt`, `start`, `done` EN và VI.
 
 #### group tray_sunny
 label.en: Sunny
 label.vi: Trời nắng
 color: vang_hoe
-role: required
+image.brief: Dùng lại hình `explore_dry_season` ở bài `thoi-tiet-va-cac-mua/mua-mua-va-mua-kho`. Từ khoá tìm ảnh (EN): sunny dry road
+image.alt.en: A dry road in the sunshine
+image.alt.vi: Con đường khô dưới nắng
 
 #### group tray_rainy
 label.en: Rainy
 label.vi: Trời mưa
 color: cham
-role: required
+image.brief: Dùng lại hình `explore_rainy_season` ở bài `thoi-tiet-va-cac-mua/mua-mua-va-mua-kho`. Từ khoá tìm ảnh (EN): heavy rain street
+image.alt.en: Heavy rain on a street
+image.alt.vi: Mưa to trên phố
 
 #### group tray_cold
 label.en: Cold
 label.vi: Trời lạnh
 color: nau_dat
-role: required
-
-#### group tray_not
-label.en: Not for sun, rain or cold
-label.vi: Không dùng khi nắng, mưa hay lạnh
-color: do_son
-role: limit
-> Nhãn chép đúng bảng "Phần Chơi" của `_topic.md`. Nhãn có dấu phẩy, trái ghi chú "Nhãn nhóm không có dấu phẩy" của chính bảng đó; giữ chữ chốt, đã báo phiên chính.
+image.brief: Dùng lại hình `explore_cold`. Từ khoá tìm ảnh (EN): winter coat hanger
+image.alt.en: A warm coat on a hanger
+image.alt.vi: Chiếc áo khoác ấm trên móc
+> Ba nhãn giỏ trùng chữ nhãn ô Học và bảng Tên gọi của `_topic.md` (một ý một nhãn), cùng màu với ô Học.
+> **Khoá bỏ mà bài khác còn trỏ tới (SK-071 bước 2, 29/11):** `tray_ball` (hình gốc; `cay-quanh-em/cay-moc-len-tu-hat`, `cay-quanh-em/cay-can-gi-de-lon`, `lon-len/muon-lon-len-con-vat-can-gi` và bài 6 dùng lại) và `tray_pillow` (hình gốc; bài 6 dùng lại). Không giữ được là thẻ (không giỏ thời tiết nào nhận gối, bóng). Designer **giữ** hai mục ảnh `tray.tray_ball`, `tray.tray_pillow` của bài này trong `content/images/explorer/thoi-tiet-va-cac-mua/thoi-tiet-hom-nay.json` (như `tray.tray_carp` của *Những nơi sống trên Trái Đất* bài năm). Brief gốc cũ: `tray_pillow` "[ảnh] Một chiếc gối ngủ trơn màu, không hình in, đặt trên nền trơn hoặc trên giường trải ga trơn, thấy cả chiếc gối; không có người, không có nhãn hiệu, không có chữ. Từ khoá tìm ảnh (EN): plain white pillow; pillow on bed" (`alt` "A soft pillow" · "Chiếc gối mềm"); `tray_ball` "[ảnh] Những quả bóng nảy cao su nhiều màu chụp gần, nền sáng; không người, không nhãn hiệu, không chữ. Từ khoá tìm ảnh (EN): colourful rubber bouncy balls; rubber balls close up" (`alt` "Colourful rubber balls" · "Những quả bóng cao su nhiều màu"). Lô bước 2 của chủ đề đang trỏ tới (`cay-quanh-em`, `lon-len`) chép brief gốc này sang chỗ dùng nếu vẫn giữ quả bóng; đề xuất ở SK-071.
 
 #### item tray_hat
 label.en: Conical hat
@@ -267,6 +267,8 @@ group: tray_sunny
 image.brief: Dùng lại hình `w1_hat` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): Vietnamese conical hat non la
 image.alt.en: A conical hat
 image.alt.vi: Chiếc nón lá
+feedback.en: Look! It shades your face and head.
+feedback.vi: Em nhìn xem, nón che mát cho mặt và đầu em.
 > Ảnh trang gốc ghi "Nón lá đồ chơi": designer kiểm trên kệ 1:1 có trông như nón thật không (mục Đề xuất của `_topic.md`, designer ý 2).
 
 #### item tray_raincoat
@@ -276,25 +278,10 @@ group: tray_rainy
 image.brief: [ảnh] Một chiếc áo mưa vàng bóng có mũ trùm và hai tay áo, trải trên cỏ, thấy cả chiếc áo; phía sau có vài áo mưa khác; không có người mặc, không có nhãn hiệu, không có chữ hay hình in, không có bao bì. Từ khoá tìm ảnh (EN): yellow raincoat with hood; yellow rain jacket on grass
 image.alt.en: A yellow raincoat with a hood
 image.alt.vi: Chiếc áo mưa vàng có mũ
+feedback.en: Think of water falling from the clouds.
+feedback.vi: Em nghĩ tới nước rơi xuống từ những đám mây nhé.
 > Hình gốc của cả chủ đề (q1, từ `raincoat`; bài 4, 5, 6 dùng lại). Không dùng hình tự vẽ áo mưa của *Hô hấp* (cả chủ đề này toàn ảnh).
 > Ảnh đổi 18/11 (designer, sau chạy thử): áo mưa cánh dơi cũ không có tay áo, crop nào cũng chỉ ra một khối vàng; ảnh mới là áo mưa vàng có mũ, hai tay áo, trải trên cỏ. `alt` sửa theo ảnh mới.
-
-#### item tray_coat
-label.en: Warm coat
-label.vi: Áo khoác ấm
-group: tray_cold
-image.brief: Dùng lại hình `explore_cold`. Từ khoá tìm ảnh (EN): winter coat hanger
-image.alt.en: A warm coat on a hanger
-image.alt.vi: Chiếc áo khoác ấm trên móc
-
-#### item tray_pillow
-label.en: Pillow
-label.vi: Cái gối
-group: tray_not
-image.brief: [ảnh] Một chiếc gối ngủ trơn màu, không hình in, đặt trên nền trơn hoặc trên giường trải ga trơn, thấy cả chiếc gối; không có người, không có nhãn hiệu, không có chữ. Từ khoá tìm ảnh (EN): plain white pillow; pillow on bed
-image.alt.en: A soft pillow
-image.alt.vi: Chiếc gối mềm
-> Hình gốc của cả chủ đề (bài 6 dùng lại).
 
 #### item tray_tshirt
 label.en: T-shirt
@@ -303,25 +290,9 @@ group: tray_sunny
 image.brief: [ảnh] Một chiếc áo cộc tay trơn màu, trải phẳng hoặc treo trên móc, nền trơn sáng; không có người mặc, không có chữ, không có hình in, không có nhãn hiệu. Từ khoá tìm ảnh (EN): plain t-shirt; blank t-shirt flat lay
 image.alt.en: A short-sleeved T-shirt
 image.alt.vi: Chiếc áo cộc tay
+feedback.en: Short, thin sleeves. When do we feel hot?
+feedback.vi: Tay áo ngắn và mỏng. Khi nào em thấy nóng?
 > Hình gốc của cả chủ đề (q1; bài 3, 6 dùng lại, cả hình ghép `explore_clothes`).
-
-#### item tray_scarf
-label.en: Scarf
-label.vi: Khăn len
-group: tray_cold
-image.brief: [ảnh] Một chiếc khăn len đan gấp gọn hoặc treo trên móc, thấy rõ sợi len đan, nền trơn; không có người quàng, không có nhãn hiệu, không có chữ. Từ khoá tìm ảnh (EN): knitted wool scarf; folded knit scarf
-image.alt.en: A knitted scarf
-image.alt.vi: Chiếc khăn len
-> Hình gốc của cả chủ đề (q5; bài 2, 3, 4, 6 dùng lại).
-
-#### item tray_ball
-label.en: Ball
-label.vi: Quả bóng
-group: tray_not
-image.brief: [ảnh] Những quả bóng nảy cao su nhiều màu chụp gần, nền sáng; không người, không nhãn hiệu, không chữ. Hình gốc của cả chủ đề (bài 6 dùng lại). Từ khoá tìm ảnh (EN): colourful rubber bouncy balls; rubber balls close up
-image.alt.en: Colourful rubber balls
-image.alt.vi: Những quả bóng cao su nhiều màu
-> Ảnh đổi 18/11 (designer, tester L2): bỏ ảnh `q1_ball` của *Sinh vật sống ở đâu?* (quả bóng có chữ nhãn hiệu, crop nào cũng còn chữ). Ảnh mới là nhiều quả bóng; nhãn "Ball" · "Quả bóng" giữ, vì bé chọn loại đồ vật, không đếm.
 
 #### item tray_boots
 label.en: Rubber boots
@@ -330,7 +301,21 @@ group: tray_rainy
 image.brief: [ảnh] Một đôi ủng cao su trơn màu đứng cạnh nhau trên nền trơn hoặc trên thảm, chụp từ trên chếch xuống, thấy cả đôi; không có người đi, không có nhãn hiệu, không có chữ, không có bùn bẩn nhiều. Từ khoá tìm ảnh (EN): rubber boots pair; rain boots
 image.alt.en: A pair of rubber boots
 image.alt.vi: Đôi ủng cao su
+feedback.en: Boots for splashing in big puddles.
+feedback.vi: Ủng để lội qua những vũng nước to.
 > Hình gốc của cả chủ đề (bài 4, 6 dùng lại).
+
+#### item tray_scarf
+label.en: Scarf
+label.vi: Khăn len
+group: tray_cold
+image.brief: [ảnh] Một chiếc khăn len đan gấp gọn hoặc treo trên móc, thấy rõ sợi len đan, nền trơn; không có người quàng, không có nhãn hiệu, không có chữ. Từ khoá tìm ảnh (EN): knitted wool scarf; folded knit scarf
+image.alt.en: A knitted scarf
+image.alt.vi: Chiếc khăn len
+feedback.en: Feel the thick wool. It keeps you warm.
+feedback.vi: Em xem len dày này. Nó giữ ấm cho em.
+> Hình gốc của cả chủ đề (q5; bài 2, 3, 4, 6 dùng lại).
+> `feedback` sáu tới tám từ EN, không gọi tên giỏ đúng của thẻ (không "sun", "rain", "cold", "nắng", "mưa", "lạnh", "trời"). Mỗi câu trỏ một điều nhìn thấy hay việc đồ vật làm (che mặt, tay áo mỏng, nước rơi từ mây, lội vũng nước, len dày). Câu áo mưa, ủng không nói "dry" · "khô" để khỏi lẫn với giỏ nắng.
 
 ## Quiz
 
@@ -355,6 +340,7 @@ explanation_correct.vi: Đúng rồi! Áo mưa che mưa cho em.
 explanation_wrong.en: The answer is the raincoat. It keeps you dry.
 explanation_wrong.vi: Đáp án là áo mưa. Áo mưa giữ cho em khô ráo.
 > Nhớ lại ví dụ một ô "Rainy" ("we wear a raincoat") và nhóm Trời mưa ở kệ Chơi. Từ SK-070 lô 2 ví dụ không còn được đọc: tên đồ vật "raincoat" · "áo mưa" đã mang chữ "mưa", món áo mưa ở nhóm Trời mưa của kệ Chơi và gợi ý "how to stay dry" đủ cho câu DOK 1 này (app không đọc câu ví dụ từ vựng; `raincoat` không có trong `term_keys`). Lựa chọn sai là áo khoác, áo cộc tay, không có nón lá (nón lá cũng dùng khi mưa, nước đôi; mục Lệch của `_topic.md`).
+> SK-071 (29/11): "nhóm Trời mưa ở kệ Chơi" nay là giỏ "Rainy" · "Trời mưa" (thẻ áo mưa, ủng cao su); căn cứ không đổi.
 
 #### option q1_coat
 correct: false
@@ -410,13 +396,14 @@ id: fb4f0d94-44c9-449b-ad57-fe743a3ac7e9
 format: single_choice
 version: 1
 dok: 1
-prompt.en: Which picture shows a rainy day?
-prompt.vi: Hình nào là trời mưa?
+prompt.en: Which picture shows rainy weather?
+prompt.vi: Hình nào là thời tiết mưa?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
 image.alt.en: A bamboo fence in a garden
 image.alt.vi: Hàng rào tre trước khu vườn
 hint.en: Look for water falling from the sky.
 hint.vi: Em tìm hình có nước đang rơi xuống nhé.
+> E2 (content-editor 29/11 tối, nháp AI; SK-082 danh sách E2 #5 bài 1 · q3): "a rainy day" → "rainy weather" để từ core `weather` có trong Quiz bài giới thiệu. Giữ ý một, ô q3, `single_choice`, DOK 1, lựa chọn, đáp án. Câu EN năm từ. Đổi chữ: `prompt`.
 explanation_correct.en: Yes! Heavy rain is falling there.
 explanation_correct.vi: Đúng rồi! Ở đó mưa đang rơi rất to.
 explanation_wrong.en: The answer is the heavy rain. Water is falling.
@@ -529,7 +516,7 @@ explanation_wrong.en: This is false. The Sun is behind the clouds.
 explanation_wrong.vi: Câu này sai. Mặt Trời ở sau những đám mây.
 feedback_true.en: Sunbeams still shine through the clouds.
 feedback_true.vi: Tia nắng vẫn lọt qua những đám mây.
-> Câu misconception (`sun_gone_when_cloudy`), bằng hình, DOK 2: bé còn nghĩ "mây che là Mặt Trời đi mất" sẽ chạm gật đầu. Câu chỉ kiểm một việc: Mặt Trời còn ở đó không khi trời nhiều mây. Không nói ngày, đêm.
+> Câu misconception (`sun_gone_when_cloudy`), bằng hình, DOK 2: bé còn nghĩ "mây che là Mặt Trời đi mất" sẽ chạm ngón cái lên. Câu chỉ kiểm một việc: Mặt Trời còn ở đó không khi trời nhiều mây. Không nói ngày, đêm.
 > Hình là nắng hắt sau mây (đúng vật được nói tới); `explanation_correct` là đúng câu `correction` ở `_topic.md`, đứng một mình cho thẻ "Ý sai → Ý đúng".
 > Gợi ý trỏ tới ánh sáng ban ngày (trời vẫn sáng dù nhiều mây), không bảo bé nhìn lên trời; `feedback_true` nói tia nắng trong hình, không lặp ý gợi ý.
 
@@ -618,12 +605,27 @@ image.alt.vi: Cầu vồng trên cánh đồng
 - **Mặt Trời:** chỉ `explore_sunny` có đĩa Mặt Trời; `explore_cloudy` thấy tia nắng, đĩa Mặt Trời bị mây che, không chói. Không ảnh người nhìn lên trời, không kính râm. Thẻ cầu vồng không thấy Mặt Trời.
 - **Không thiên tai:** mưa to không ngập đường; mây không phải mây giông, không sét.
 - **Ảnh khó:** `explore_cloudy` cần thấy rõ tia nắng lọt qua mây (từ khoá "crepuscular rays"); ảnh tia nắng đẹp thường có đĩa Mặt Trời lộ ra, chọn ảnh mây che kín đĩa. Nón lá `w1_hat` là ảnh "Nón lá đồ chơi": kiểm cỡ trên kệ 1:1, nếu trông như đồ chơi thì báo phiên chính để tìm ảnh nón lá thật.
-- **Màu:** Học: nắng `vang_hoe`, nhiều mây `gi_dong`, mưa `cham`, lạnh `nau_dat`. Chơi: trời nắng `vang_hoe`, trời mưa `cham`, trời lạnh `nau_dat`, không dùng khi nắng, mưa hay lạnh `do_son`.
+- **Màu:** Học: nắng `vang_hoe`, nhiều mây `gi_dong`, mưa `cham`, lạnh `nau_dat`. Giỏ (SK-071, 29/11): trời nắng `vang_hoe`, trời mưa `cham`, trời lạnh `nau_dat` (cùng màu ô Học; nhóm `do_son` của khay cũ bỏ).
+- **Màn giỏ (SK-071 bước 2):** "Sunny" là ảnh con đường khô dưới nắng của bài 4 (thẻ: nón lá, áo cộc tay), "Rainy" là ảnh mưa to trên phố của bài 4 (thẻ: áo mưa, ủng cao su), "Cold" là ảnh áo phao trên móc của ô Học "Cold" (thẻ: khăn len). Khung vuông `tray_item`: con đường thấy rõ bóng cây đổ và nắng, không thấy đĩa Mặt Trời; phố mưa thấy vệt mưa, không người mặc áo mưa (nếu khung vuông lộ người mặc áo mưa thì báo, vì giống thẻ áo mưa); áo phao thấy cả chiếc áo. Ảnh `tray_coat` (thẻ cũ) nay là ảnh giỏ, cùng ảnh `explore_cold`. Mục ảnh `tray.tray_coat` của bài này bỏ được (không bài nào trỏ `tray_coat` của bài 1). **Giữ** mục `tray.tray_pillow`, `tray.tray_ball` (hình gốc, bài 6 và các chủ đề `cay-quanh-em`, `lon-len` trỏ tới; dòng `>` cuối khối giỏ).
+- **Số chỗ dùng mỗi ảnh trong bài** (luật 7 tối đa ba chỗ), sau khi đổi giỏ; chốt sau khi phiên chính chạy `images check`:
+
+  | Ảnh (gốc) | Chỗ dùng trong bài | Số chỗ |
+  | --- | --- | --- |
+  | `mua-mua-va-mua-kho/explore_dry_season` con đường nắng | giỏ "Sunny" | 1 |
+  | `mua-mua-va-mua-kho/explore_rainy_season` phố mưa | giỏ "Rainy" | 1 |
+  | `explore_cold` áo phao | ô Học "Cold", giỏ "Cold", q1_coat | 3 (thẻ áo khoác bỏ) |
+  | `w1_hat` nón lá | thẻ | 1 |
+  | `tray_tshirt` | thẻ, q1_tshirt | 2 |
+  | `tray_raincoat` | thẻ, q1_raincoat, từ `raincoat` | 3 |
+  | `tray_boots` | thẻ | 1 |
+  | `tray_scarf` | thẻ, q5 | 2 |
+  | `explore_sunny` Mặt Trời | ô Học, q2, q3_sunny, q4_sunny, từ `sunny` | 5 (quá luật 7 từ trước, không do giỏ; SK-077) |
+  | `explore_rainy` mưa trên nhà gỗ | ô Học, q3_rainy, q4_rainy, từ `rainy` | 4 (quá từ trước; SK-077) |
 
 ## Ghi chú cho dev
 
-- **Block và format:** Học `explore_groups` bốn nhóm + `word_list` (weather, sunny, rainy). Chơi `build_tray` ba chỗ, ba nhóm `required`, một nhóm `limit`, tám món. Khởi động `single_choice` (w1, hai lựa chọn), `true_false` (w2 Sai). Quiz `single_choice` (q1, q3 ba lựa chọn; q4 hai lựa chọn), `true_false` (q2 Đúng, q5 Sai, q6 Sai). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`sun_gone_when_cloudy`). Không có `labels` ở câu `true_false`.
-- **Màn Chơi, ví dụ để kiểm (SK-072, `fill_no_limit`):** Nón lá, Áo mưa, Áo khoác ấm → `balanced`; Nón lá, Áo cộc tay, Áo mưa → `balanced`; Áo mưa, Khăn len (hai món) → `start`; đưa Cái gối hay Quả bóng vào → món bị từ chối, trượt về kệ, app đọc `has_limited`, khay không đổi.
+- **Block và format:** Học `explore_groups` bốn nhóm + `word_list` (weather, sunny, rainy). Chơi `sort_into_groups` (SK-071 bước 2): ba giỏ (`tray_sunny`, `tray_rainy`, `tray_cold`, theo thứ tự mở), năm thẻ (hai, hai, một), không món bẫy. Khởi động `single_choice` (w1, hai lựa chọn), `true_false` (w2 Sai). Quiz `single_choice` (q1, q3 ba lựa chọn; q4 hai lựa chọn), `true_false` (q2 Đúng, q5 Sai, q6 Sai). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`sun_gone_when_cloudy`). Không có `labels` ở câu `true_false`.
+- **Màn Chơi, ví dụ để kiểm (`sort_into_groups`, từng giỏ một):** mở màn → `start`, giỏ "Sunny" mở; chạm Ủng cao su → thẻ về kệ, đọc `feedback` ("Boots for splashing in big puddles."); chạm Nón lá, Áo cộc tay → giỏ đóng, giỏ "Rainy" mở; chạm Khăn len → thẻ về kệ, đọc `feedback` ("Feel the thick wool. It keeps you warm."); chạm Áo mưa, Ủng cao su → giỏ đóng, giỏ "Cold" mở; chạm Khăn len → `done` và mũi tên sang Quiz.
 - **Khởi động trỏ sang chủ đề khác:** w1 → `noi-song-tren-trai-dat/bac-cuc`, w2 → `goi-ten-va-nhom-dong-vat/chim-va-bo-sat` (hai bài đã có id).
 - **Thẻ thưởng:** `rainbow_card`, bộ `weather` (đã có khoá giao diện; không thêm khoá).
 - **Từ EN có thể ngoài Starters/Movers:** weather, sunny, cloudy, rainy, raincoat, scarf, rubber boots, puddles, croak, sunbeams, conical hat, pillow, Arctic, Sahara, penguin. Nghe thử giọng EN đọc "Sahara", "sunbeams", "croak"; giọng VI đọc "áo cộc tay", "ủng cao su", "Xa-ha-ra".

@@ -45,7 +45,7 @@ statement.en: All animals sleep at night.
 statement.vi: Con vật nào cũng ngủ vào ban đêm.
 correction.en: Some animals sleep by day, wake at night.
 correction.vi: Có con vật ngủ ban ngày, thức ban đêm.
-note: Dạy ở bài 2: ý chính ba, ô Học Night animals, kệ Chơi (cú, dơi, đom đóm; bẫy gà trống, bướm, các bạn nhỏ đi bộ ban ngày), câu q3, câu q6 gắn key ("All animals sleep at night.", Sai, hình con cú `explore_owl`, ảnh mới lượt 4). Bài 6 w2 ôn lại ("Owls sleep all night long.", Sai). Nháp AI 19/11/2026.
+note: Dạy ở bài 2: ý chính ba, ô Học Night animals, Chơi (giỏ "Awake by day": gà trống, bướm, các bạn nhỏ đi bộ; giỏ "Awake at night": cú, dơi, đom đóm; SK-071, 29/11, trước là kệ có ba món bẫy thức ban ngày), câu q3, câu q6 gắn key ("All animals sleep at night.", Sai, hình con cú `explore_owl`, ảnh mới lượt 4). Bài 6 w2 ôn lại ("Owls sleep all night long.", Sai). Nháp AI 19/11/2026.
 > [CẦN KIỂM] Cú (phần lớn loài), dơi kiếm ăn ban đêm, ban ngày nghỉ; đom đóm phát sáng ban đêm; gà, bướm hoạt động ban ngày. Quan niệm: trẻ lấy giờ ngủ của mình áp cho mọi con vật (suy luận của biên tập, chưa có nghiên cứu dẫn).
 
 ### sun_stays_still
@@ -83,6 +83,65 @@ correction.en: The Moon is far; we see it everywhere.
 correction.vi: Mặt Trăng ở rất xa nên em đi đâu cũng thấy.
 note: Dạy ở bài 6: ý chính ba, ô Học Far away (ví dụ "far away, so we see it everywhere"), câu q4 (gần tới xa), câu q6 gắn key ("The Moon follows me when I walk.", Sai, hình trăng tròn `explore_full` của bài 4). Nháp AI 19/11/2026.
 > [CẦN KIỂM] Quan niệm "trăng đi theo mình" là ví dụ kinh điển về tư duy của trẻ nhỏ (Piaget); người chuyên môn xác nhận nguồn. Câu `correction` có dấu chấm phẩy để đủ ý trong tám từ; người duyệt nghe thử giọng EN đọc chỗ ngắt.
+
+## Lộ trình
+
+> SK-081 (content-editor 29/11 tối, nháp AI; kế hoạch `docs/explorer-device-plan.md` E1a). Bảng ghi **theo bài thật** (đọc file bài 29/11 tối). Bậc 1 · 1 · 2 · 2 · 3 · 4.
+> Cảnh báo còn lại, có lý do: `topic_play_variety` (2 dạng: giỏ, `row`) và `topic_play_repeat` bài 1–2, 4–5, 5–6 (giỏ liền nhau): nhóm cảnh báo giỏ Duy đã chấp nhận (R2 phương án 1).
+> Cách đọc bậc giỏ Explorer như Explorer #1 bài 1 (từng giỏ một: số giỏ không tự làm tăng bậc).
+> Sửa dãy Quiz 29/11 tối: bài 2 câu q3 SC → TF (bài 1–2 trước cùng dãy SC · TF · SC · SC · TF · TF).
+> E2 29/11 tối (SK-082 danh sách Quiz Explorer; PM chốt sau E1 mục 5, 7, 8): bài 1 q5 (ý 1.1, TF như khoá), bài 2 q4 (ý 2.1), bài 3 q4 `order_sequence` → SC (lặp bảng ráp), bài 4 q5 (ý 4.1, SC như khoá) và w2 (ôn ý 1.1), bài 5 q4 (ý 5.2), bài 6 q5 (ý 6.1, "sky"; SC như khoá). Ảnh giỏ: bài 5 giỏ "Far away" đổi sang ảnh chụp Mặt Trời mọc; bài 4 hai giỏ hình vẽ trăng **giữ** (không có ảnh thay sẵn, lý do ở dòng `>` giỏ bài 4). Dãy sáu bài sau E2: SC·TF·SC·SC·TF·TF · SC·TF·TF·SC·TF·TF · TF·SC·TF·SC·SC·TF · SC·TF·TF·OS·SC·TF · SC·TF·SC·SC·TF·TF · SC·TF·TF·OS·SC·TF; không hai bài liền nhau trùng.
+> **E2 29/11 tối (PM chốt sau E1 mục 7): bài 6 nay là bài ráp hình lớn thật, toàn ảnh chụp có sẵn.** 3 giỏ Ở gần mình · Trời ban đêm · Trời ban ngày (mở theo thứ tự đó), 6 thẻ lấy từ bài 2–5: đom đóm (bài 2), đèn đường (bài 3); trăng tròn, trăng lưỡi liềm (bài 4); Mặt Trời mọc (bài 3), trăng ban ngày (bài 4). Ảnh giỏ: đèn lồng tròn (bài 4), cánh đồng dưới trời sao (bài 5), nắng xuyên tán lá (bài 1). Không vẽ, không AI; bốn hình vẽ kệ cũ bỏ. Chi tiết và lý do ở dòng `>` mục Chơi bài 6. Đoạn dưới là trạng thái trước E2.
+> *(Trước E2:)* **Bài 6 chưa phải bài ráp hình lớn thật** (R4, PM kiểm tay): Chơi vẫn 2 giỏ Trời ban đêm · Trời ban ngày, 4 thẻ hình vẽ giấy cắt của chính bài. Không đổi được bằng ảnh có sẵn: kệ là hình vẽ (luật "một kệ một loại hình"), mà hình vẽ có sẵn của bài 1–5 không đủ hai thẻ cho một giỏ thứ ba không chồng ý (đèn ông sao, đèn lồng trùng giỏ đêm; Mặt Trời mọc, buổi trưa trùng giỏ ngày). Đề xuất cho PM, designer (chưa làm): giỏ thứ ba "Near us" · "Ở gần mình" mở **đầu tiên** (ý chính ba của bài: gần và xa), hai thẻ hình vẽ giấy cắt mới: con diều, con chim (designer vẽ, cùng nét bốn thẻ cũ); khi đó 3 giỏ 6 thẻ, thẻ ngày đêm gọi lại bài 1, 2, 4, 5. Bảng khai báo `tier: 4`, `capstone: true` cho bài 6 theo đích này.
+
+### 01-mat-troi-cho-anh-sang-va-hoi-am
+thinking_tool: cluster
+play: sort_into_groups/one_group
+q5: true_false
+q6: true_false
+tier: 1
+> 3 giỏ Làm khô · Giúp cây lớn · Sưởi ấm, 4 thẻ (thóc phơi; chậu cây bên cửa sổ, lúa non; mèo nằm nắng); câu 5 TF. Ngoại lệ bậc 1 như Explorer #1 bài 1 (3 giỏ, từng giỏ một).
+
+### 02-ngay-va-dem
+thinking_tool: cluster
+play: sort_into_groups/one_group
+q5: true_false
+q6: true_false
+tier: 1
+> 2 giỏ Ban ngày · Ban đêm, 6 thẻ (gà trống, bướm, đi bộ ngoài trời; cú, dơi, đom đóm); câu 5 TF. Theo bảng bậc, 6 thẻ vượt "4 thẻ" của bậc 1; ghi 1 vì giỏ ngày, đêm là ý quen. Câu q3 đổi SC → TF 29/11 tối.
+
+### 03-mat-troi-moc-mat-troi-lan
+thinking_tool: sequence
+play: arrange_board/row
+q5: single_choice
+q6: true_false
+tier: 2
+> `row` 3 ô sáng → trưa → tối (Mặt Trời mọc, buổi trưa, đèn đường), 3 thẻ, không ô mốc; câu 5 SC. Theo bảng "3 thẻ không mốc" là bậc 3; ghi 2 để đường không giảm ở bài 4 (2 giỏ 4 thẻ). Đề xuất sau mốc: thêm ô mốc để khớp bậc 2.
+
+### 04-mat-trang-doi-hinh
+thinking_tool: cluster
+play: sort_into_groups/one_group
+q5: single_choice
+q6: true_false
+tier: 2
+> 2 giỏ Trăng tròn · Trăng khuyết, 4 thẻ gần nhau hơn (trăng giữa đêm, trăng trên mái nhà; trăng lúc chạng vạng, trăng trên rặng cây); câu 5 SC.
+
+### 05-cac-vi-sao
+thinking_tool: cluster
+play: sort_into_groups/one_group
+q5: true_false
+q6: true_false
+tier: 3
+> 2 giỏ Ở rất xa · Ở gần mình, 6 thẻ gần nhau (trời sao, sao sáng, trăng tròn; đom đóm, đèn đường, pháo hoa: đều là đốm sáng ban đêm); câu 5 TF. Theo bảng 2 giỏ là bậc 2; ghi 3 vì 6 thẻ rất giống nhau bằng mắt, bé phải nghĩ "gần hay xa".
+
+### 06-tren-bau-troi-co-gi
+thinking_tool: cluster
+play: sort_into_groups/one_group
+q5: single_choice
+q6: true_false
+tier: 4
+capstone: true
+> Đã làm E2 29/11 tối: 3 giỏ Ở gần mình · Trời ban đêm · Trời ban ngày, 6 thẻ **ảnh chụp** lấy từ bài 2–5 (đom đóm, đèn đường; trăng tròn, trăng lưỡi liềm; Mặt Trời mọc, trăng ban ngày); câu 5 SC (đổi chữ, ý 6.1). Đạt R4. *(Trước E2: 2 giỏ, 4 thẻ hình vẽ của chính bài.)*
 
 ## Ghi chú
 
@@ -143,7 +202,8 @@ Tính tay theo `LessonRecap.swift` (chữ thường, bỏ từ hai chữ cái tr
 - **Frontmatter bài:** `topic: bau-troi-ngay-va-dem`, `slug`, `order`, `stage` theo bảng Tổng quan, `est_minutes: 6`, `sensitive: false`, `archived: false`, `ai_draft: true`; `id:` để trống.
 - **Khởi động:** hai câu (bài 5, 6 ba câu), DOK 1, chỉ `single_choice` hai lựa chọn và `true_false`. Mỗi câu `recall_from.kind: lesson`. Mọi câu có hình ở câu hỏi; mọi lựa chọn có hình.
 - **Học:** một `explore_groups` bốn ô (`prompt` "Tap each picture" · "Chạm từng hình", `complete_when: all_seen`), mỗi ô một câu chính và ba ví dụ, mỗi câu EN tối đa tám từ; một `word_list` (`title` "New words" · "Từ mới") gồm đúng các từ `core`. Câu chính ô Học không mở đầu bằng "It".
-- **Chơi:** một `build_tray`, `capacity: 3`, `success_when: fill_no_limit` (SK-072: đạt khi khay có đủ ba món đúng, không cần mỗi nhóm một món; món bẫy bị từ chối, không lên khay; không có `messages.full`, `messages.missing.*`; `has_limited` không mời bỏ ra), nhóm `required` (bài 1 ba nhóm, bài 2 ba nhóm, bài 3 tới 6 hai nhóm), một nhóm `limit` màu `do_son`. Kệ sáu món (bài 3 thêm món bẫy thứ hai ở lượt 2), nhóm bẫy mỗi kệ có ít nhất hai món, để kệ hai cột trên iPhone (SK-059, Duy chốt: ≤ 6 món thì hai cột). Mỗi kệ một kiểu hình: bài 1, 2, 4, 5 ảnh chụp; bài 3 (từ lượt 4) và bài 6 hình vẽ giấy cắt cả kệ. Từ SK-072 bỏ `messages.full` chung (trước là "No more room! Tap one to take it off." · "Hết chỗ rồi! Em chạm vào để bỏ ra nhé.").
+- **Chơi (SK-071 bước 2, 29/11, nháp AI; PM chốt qua đêm, Duy xem lại):** một `sort_into_groups`, chế độ từng giỏ một (TEMPLATE mục Chơi Explorer): 2–3 giỏ có ảnh, 4–6 thẻ, không món bẫy, mỗi thẻ có `feedback` một câu tối đa tám từ EN, không chứa chữ tên giỏ đúng. Năm bài đổi (1, 2, 4, 5, 6); **bài 3 chờ SK-080 (`arrange_board/row`)**, khay cũ để nguyên, không vào gói. Bảng giỏ ở mục "Phần Chơi (giỏ, SK-071)". Khuôn khay dưới đây là lịch sử trước 29/11.
+- *(Lịch sử)* **Chơi:** một `build_tray`, `capacity: 3`, `success_when: fill_no_limit` (SK-072: đạt khi khay có đủ ba món đúng, không cần mỗi nhóm một món; món bẫy bị từ chối, không lên khay; không có `messages.full`, `messages.missing.*`; `has_limited` không mời bỏ ra), nhóm `required` (bài 1 ba nhóm, bài 2 ba nhóm, bài 3 tới 6 hai nhóm), một nhóm `limit` màu `do_son`. Kệ sáu món (bài 3 thêm món bẫy thứ hai ở lượt 2), nhóm bẫy mỗi kệ có ít nhất hai món, để kệ hai cột trên iPhone (SK-059, Duy chốt: ≤ 6 món thì hai cột). Mỗi kệ một kiểu hình: bài 1, 2, 4, 5 ảnh chụp; bài 3 (từ lượt 4) và bài 6 hình vẽ giấy cắt cả kệ. Từ SK-072 bỏ `messages.full` chung (trước là "No more room! Tap one to take it off." · "Hết chỗ rồi! Em chạm vào để bỏ ra nhé.").
 - **Quiz:** sáu câu, DOK 1·1·1·2·2·2; câu 6 là câu misconception `true_false` Sai. Bài 1, 2, 5 hai format (`single_choice`, `true_false`); bài 3, 4, 6 ba format (thêm `order_sequence` ở q4).
 - **Hình câu `single_choice` và `order_sequence`:** hàng rào tre trung tính `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha` (SK-043: app Explorer ẩn hình câu hỏi khi mọi lựa chọn có hình). `prompt` tự đủ nghĩa khi chỉ nghe.
 - **Từ vựng:** bốn từ, hai `core` (vào `word_list`), hai `extra`.
@@ -189,7 +249,7 @@ Tính tay theo `LessonRecap.swift` (chữ thường, bỏ từ hai chữ cái tr
 - **"Ngắm sao cùng người lớn"**: chỉ ở ví dụ ô Học (bài 5 ô Very far, bài 6 ô Night sky), không thành câu quiz.
 - Kính râm: chỉ một ví dụ bài 1 "even with sunglasses on" · "kể cả khi đeo kính râm" `[CẦN KIỂM]`. Không nhắc ống nhòm, kính lúp.
 - **SK-070 lô 4 (27/11, nháp AI):** ô có `fact` thì app không đọc `examples`. Lời dặn mắt vẫn ở câu chính, ý chính ba, câu q6 bài 1 và câu w3 bài 5; `fact` ô Keep eyes safe bài 1 không nhắc lại (brief lô 4), nói nón che nắng. Ví dụ một ô Day sky bài 6 (lời dặn mắt) thôi được đọc, không vào `fact` (một lời dặn mỗi bài, Quyết định 29). "Ngắm sao cùng người lớn" vào `fact` ô Night sky bài 6, kèm lý do "trời tối" (Quyết định 22): "It is dark, so stay with grown-ups." · "Trời tối, em nhớ ở cạnh người lớn nhé." (bản trước "Watch the night sky with a grown-up." không có lý do), một lần trong chủ đề; ví dụ ba ô Very far bài 5 thôi được đọc (hình ô đã có người lớn). Ví dụ kính râm bỏ; ví dụ bốn ô Night sky (trăng ban ngày) bỏ. **PM chốt 27/11, Quyết định 47** (SK-070 "Quyết định PM trước TTS lô 4"). Ghi rõ 27/11 (tester lô 4 Ghi chú 2): chủ đề này có đúng **một câu lời dặn** trong `fact` (bài 6 ô Night sky); chữ "grown-ups" · "người lớn" còn ở `fact` ô Bedtime bài 2 ("Children need more sleep than grown-ups."), nhưng đó là sự thật về giấc ngủ, không phải lời dặn. Cả gói lô 4 có bốn câu lời dặn (ba ở *Núi, sông và biển*, một ở đây).
-- Không trẻ ở ngoài một mình ban đêm (chữ và ảnh). Ảnh ngắm sao có người lớn hoặc không có người. Pháo hoa chỉ là món bẫy bài 5 (ảnh không người).
+- Không trẻ ở ngoài một mình ban đêm (chữ và ảnh). Ảnh ngắm sao có người lớn hoặc không có người. Pháo hoa chỉ là thẻ giỏ "Near us" bài 5 (ảnh không người; trước SK-071 là món bẫy).
 
 ### Quy ước hình cả chủ đề (SK-061 khuyến nghị designer 1–6)
 
@@ -201,7 +261,7 @@ Tính tay theo `LessonRecap.swift` (chữ thường, bỏ từ hai chữ cái tr
    - bài 4 (vẽ thêm): `explore_mid_autumn`, thẻ `mid_autumn_moon_card` (đèn lồng giấy và trăng tròn); lượt 4 thêm ba thẻ câu q4 `q4_thin`, `q4_half`, `q4_full` (cùng nền xanh than, cùng cỡ, cùng màu trăng);
    - bài 5 (vẽ thêm): `explore_far` (người lớn và em nhỏ in đen ngắm sao; bài 6 ô Far away dùng lại);
    - bài 6: cả kệ Chơi `tray_sun`, `tray_rainbow`, `tray_moon`, `tray_stars`, `tray_round_lantern`, cộng `tray_star_lantern` dùng lại hình `star_lantern_card` đã vẽ của *Thời tiết và các mùa* bài 6.
-3. **Một câu, một kệ: một kiểu hình.** Kệ bài 1, 2, 4, 5 toàn ảnh; **kệ bài 3 và kệ bài 6 toàn hình vẽ** (bài 3 từ lượt 4). Câu q1 bài 2, câu w1 bài 3 (hai hình vẽ ngày, đêm), câu q2, q4, q5 bài 3 (ba hình vẽ, q2 và q5 từ lượt 4), câu q4 bài 1 (ba hình vẽ, lượt 3) và câu q4 bài 4 (ba hình vẽ, lượt 4) không có ảnh chụp. Ô Học bài 3 có cả ảnh và hình vẽ (`explore_noon`); ô Học không phải câu, không phải kệ. Các hình vẽ thêm khác (`explore_safe`, `explore_mid_autumn`, `explore_far`, `mid_autumn_moon_card`) chỉ đứng một mình: ô Học, câu Đúng/Sai một hình, thẻ từ, thẻ thưởng. Câu **w2 bài 3** (mắt, tai) cũng là hai hình vẽ: dùng lại `explore_see`, `explore_hear` của *Cơ thể của em* bài 4, gốc ở Discoverer `nao-bo-va-giac-quan` là hình vẽ gần thực tế nền kem trơn, **khác nét** giấy cắt style E của chủ đề này (tester n6, lượt 2). Câu vẫn đúng luật một câu một kiểu hình; giữ, không đổi sang ảnh chụp. Mọi câu chọn khác toàn ảnh chụp. Đáp án không là hình vẽ duy nhất giữa các ảnh, và ngược lại.
+3. **Một câu, một kệ: một kiểu hình.** *(SK-071, 29/11: kệ thẻ vẫn một kiểu hình; ảnh giỏ được khác kiểu với kệ ở bài 4 (hai hình vẽ trăng giấy, kệ ảnh chụp) và bài 5 (giỏ "Far away" hình vẽ, giỏ "Near us" ảnh chụp), như *Cơ thể của em* bài hai, bài bốn; designer xem các giỏ cạnh nhau.)* Kệ bài 1, 2, 4, 5 toàn ảnh; **kệ bài 3 và kệ bài 6 toàn hình vẽ** (bài 3 từ lượt 4). Câu q1 bài 2, câu w1 bài 3 (hai hình vẽ ngày, đêm), câu q2, q4, q5 bài 3 (ba hình vẽ, q2 và q5 từ lượt 4), câu q4 bài 1 (ba hình vẽ, lượt 3) và câu q4 bài 4 (ba hình vẽ, lượt 4) không có ảnh chụp. Ô Học bài 3 có cả ảnh và hình vẽ (`explore_noon`); ô Học không phải câu, không phải kệ. Các hình vẽ thêm khác (`explore_safe`, `explore_mid_autumn`, `explore_far`, `mid_autumn_moon_card`) chỉ đứng một mình: ô Học, câu Đúng/Sai một hình, thẻ từ, thẻ thưởng. Câu **w2 bài 3** (mắt, tai) cũng là hai hình vẽ: dùng lại `explore_see`, `explore_hear` của *Cơ thể của em* bài 4, gốc ở Discoverer `nao-bo-va-giac-quan` là hình vẽ gần thực tế nền kem trơn, **khác nét** giấy cắt style E của chủ đề này (tester n6, lượt 2). Câu vẫn đúng luật một câu một kiểu hình; giữ, không đổi sang ảnh chụp. Mọi câu chọn khác toàn ảnh chụp. Đáp án không là hình vẽ duy nhất giữa các ảnh, và ngược lại.
 4. **Không dùng:** bản đồ, quả địa cầu, ảnh Trái Đất từ vũ trụ, hình nét bờ biển Việt Nam; nhật thực, nguyệt thực, kính thiên văn, phi hành gia, cờ trên Mặt Trăng; chòm sao có nối nét hay có chữ; dải Ngân Hà rõ nét (bé dễ hỏi "đó là gì", ngoài phạm vi); ảnh người hoặc trẻ nhìn thẳng vào Mặt Trời; ảnh Mặt Trời chói toàn khung; ảnh Mặt Trời chụp qua kính lọc (quả cầu cam của SDO). Mặt Trời chỉ qua mây, qua tán cây, lúc mọc, lặn, hoặc là một vùng sáng ở mép khung.
 5. **Ảnh trăng:** trăng thật trên nền trời; có ảnh trăng ban ngày trên trời xanh (bài 4 `explore_day_moon`, thẻ bài 6). Ảnh Trung thu chỉ đèn lồng và trăng, không mặt người.
 6. **Trẻ trong ảnh:** chụp từ phía sau hay xa, không nhận ra mặt; không trẻ ở ngoài một mình ban đêm.
@@ -232,7 +292,7 @@ Tính tay theo `LessonRecap.swift` (chữ thường, bỏ từ hai chữ cái tr
 | `explore_full` · 4 | trăng tròn trắng xám, rõ vệt sẫm, nền trời đêm tối, không cây (lượt 4) | A bright white disc in a dark sky · Đĩa trắng sáng trên trời tối | 4 (Học, tray, q1, từ `moon`, `full_moon`); 5 (tray, w1); 6 (q1, q6). Câu q4 bài 4 từ lượt 4 dùng hình vẽ `q4_full` |
 | `explore_crescent` · 4 | trăng lưỡi liềm lúc chạng vạng | A bright curve of light · Vệt sáng cong cong trên trời | 4 (Học, tray, q1, q2, q4, q5, từ `crescent`); 5 (w1) |
 | `explore_day_moon` · 4 | trăng trên trời xanh ban ngày | A pale white shape in a blue sky · Vầng trắng mờ trên trời xanh | 4 (Học, q6) |
-| `tray_lantern` · 4 | đèn lồng giấy tròn treo | A round paper lantern · Chiếc đèn lồng giấy tròn | 4 (tray, q1, q5, từ `lantern`) |
+| `q1_lantern` · 4 (trước SK-071 là `tray_lantern`) | đèn lồng giấy tròn treo | A round paper lantern · Chiếc đèn lồng giấy tròn | 4 (q1, q5, từ `lantern`); 5 (giỏ "Near us") |
 | `explore_starry` · 5 | trời sao trên rặng cây ở quê | Countless dots of light above trees · Vô số chấm sáng phía trên rặng cây | 5 (Học, tray, q1, q6, từ `twinkle`, `countryside`). Lượt 2: câu q3 dùng ảnh mới `q3_countryside` (tester n4) |
 | `explore_twinkle` · 5 | nhiều ngôi sao sáng trên nền trời tím thẫm (lượt 4) | Bright dots on dark purple · Chấm sáng trên nền tím thẫm | 5 (Học, tray, q2, từ `star`); 6 (q5) |
 | `explore_far` · 5 | người lớn và em nhỏ ngắm sao, chụp từ phía sau | A grown-up and child gazing upward · Người lớn và em nhỏ ngước nhìn lên trời | 5 (Học, từ `far`); 6 (Học) |
@@ -240,21 +300,30 @@ Tính tay theo `LessonRecap.swift` (chữ thường, bỏ từ hai chữ cái tr
 | `night_sky_card` · 2 | trăng trên một thị trấn yên tĩnh (lượt 3, ảnh thật) | A quiet town under the Moon · Thị trấn yên tĩnh dưới trăng | 2 (thẻ); 6 (Học) |
 | `explore_near` · 6 | diều nhiều màu trên trời xanh (lượt 3, ảnh thật, không thấy cánh đồng) | A paper kite in a blue sky · Con diều giấy trên trời xanh | 6 (Học, q2, q4, q5, từ `near`, `kite`) |
 
+*(SK-071, 29/11, nháp AI)* Chỗ dùng đổi theo giỏ (cột "Dùng ở" ở trên là trước khi đổi; "tray" của các bài 1, 2, 4, 5, 6 nay là thẻ hay ảnh giỏ; bài 3 khay cũ để nguyên):
+- **Thẻ thành ảnh giỏ, cùng bài:** `explore_warm` (bài 1 giỏ "Dries things"), `explore_plants` (bài 1 giỏ "Helps plants grow").
+- **Ảnh giỏ dùng lại hình có sẵn:** `explore_light` (bài 2 giỏ "Awake by day"), `night_sky_card` (bài 2 giỏ "Awake at night"), `q4_full`, `q4_thin` (bài 4 hai giỏ), `explore_far` (bài 5 giỏ "Far away"), `q1_lantern` (bài 5 giỏ "Near us"), `explore_day`, `explore_night` (bài 6 hai giỏ).
+- **Hình gốc chuyển chỗ (brief chép nguyên văn):** bài 1 `tray_lamp` → `q1_lamp`, `tray_dryer` → `q3_dryer`; bài 4 `tray_lantern` → `q1_lantern`, `tray_banana` → `q5_banana`.
+- **Khoá giữ là thẻ** (bài khác trỏ tới): `tray_cat`, `tray_rice` (bài 1; bài 2 trỏ), `tray_firefly_item` (bài 2; bài 5 trỏ), `tray_fireworks` (bài 5; Discoverer `he-mat-troi/sao-choi-thien-thach-va-sao-bang` trỏ).
+- **Thẻ bỏ, không chỗ nào trỏ:** bài 1 `tray_clothes`, `tray_veg`; bài 6 `tray_star_lantern`, `tray_round_lantern`. Đã grep cả `content/` (`.md`).
+
 **Hình của chủ đề khác** (đã mở file nguồn 19/11; `alt` chép đúng gốc):
 
 | Hình gốc | `alt` gốc | Dùng ở |
 | --- | --- | --- |
 | `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha` `w1` | A bamboo fence in a garden · Hàng rào tre trước khu vườn | hình câu mọi `single_choice`, `order_sequence` |
 | `thoi-tiet-va-cac-mua/thoi-tiet-hom-nay` `explore_cloudy` | Sunbeams through the clouds · Tia nắng xuyên qua mây | 1 (w1); 6 (Học, q1, q3, từ `sky`, `cloud`) |
-| `cay-quanh-em/cay-can-gi-de-lon` `explore_needs` | A green plant by a sunny window · Chậu cây xanh bên cửa sổ có nắng | 1 (w2) |
+| `cay-quanh-em/cay-can-gi-de-lon` `explore_needs` | A green plant by a sunny window · Chậu cây xanh bên cửa sổ có nắng | 1 (w2; thẻ "Pot by the window", SK-071) |
+| `sinh-vat-song-o-dau/noi-song-cua-cay` `tray_rice` | Young rice in a wet field · Lúa non trên ruộng nước | 1 (thẻ "Young rice", SK-071) |
+| Discoverer `khung-long/khung-long-la-gi` `w3_lizard` | A lizard on a rock · Con thằn lằn trên hòn đá | 1 (giỏ "Warms animals", SK-071) |
 | ~~`chuoi-thuc-an/con-vat-kiem-an-the-nao` `explore_hunt`~~ | Từ lượt 4 không dùng; thay bằng hình gốc mới `explore_owl` ở bài 2 (cú sừng mắt vàng, "An owl on a branch" · "Con cú đậu trên cành"), dùng ở bài 2 (Học, tray, w2, q3, q6, từ `owl`), bài 6 (w2, q5) | — |
 | `goi-ten-va-nhom-dong-vat/dong-vat-co-vu` `explore_fur` | A white rabbit on the grass · Con thỏ trắng trên cỏ | 2 (w2) |
 | `goi-ten-va-nhom-dong-vat/dong-vat-co-vu` `tray_bat` | A bat hanging from a branch · Con dơi treo trên cành | 2 (tray, từ `awake`) |
 | `co-the-cua-em/nam-giac-quan-cua-em` `tray_rooster` | A rooster crowing · Con gà trống đang gáy | 2 (tray, q3); 3 (tray, q2, q5, từ `morning`); 6 (w3) |
 | `co-the-cua-em/nam-giac-quan-cua-em` `explore_see`, `explore_hear` | An eye · Một con mắt; An ear · Một cái tai | 3 (w2) |
 | `lon-len/con-vat-doi-hinh-dang` `q4_butterfly` | A white butterfly on a flower · Con bướm trắng trên bông hoa | 2 (tray, q3) |
-| `co-the-cua-em/nam-giac-quan-cua-em` `tray_rainbow` | A rainbow over green fields · Cầu vồng trên cánh đồng xanh | 6 (q1) |
-| `thoi-tiet-va-cac-mua/mua-lai-ve` `star_lantern_card` (hình vẽ) | A red paper star lantern · Chiếc đèn ông sao bằng giấy đỏ | 6 (tray, hình vẽ giấy cắt) |
+| `co-the-cua-em/nhin-ngui-va-nghe` `q1_rainbow` (trước ghi `co-the-cua-em/nam-giac-quan-cua-em` `tray_rainbow`; khoá đó bỏ ở SK-071, brief câu q1 bài 6 đã trỏ `q1_rainbow`) | A rainbow over green fields · Cầu vồng trên cánh đồng xanh | 6 (q1) |
+| ~~`thoi-tiet-va-cac-mua/mua-lai-ve` `star_lantern_card` (hình vẽ)~~ | A red paper star lantern · Chiếc đèn ông sao bằng giấy đỏ | Từ SK-071 không dùng (thẻ đèn ông sao bài 6 bỏ) |
 
 ### Khởi động (giãn cách)
 
@@ -263,7 +332,7 @@ Tính tay theo `LessonRecap.swift` (chữ thường, bỏ từ hai chữ cái tr
 | 1 | `thoi-tiet-va-cac-mua/thoi-tiet-hom-nay` (#5 bài 1, rất xa), TF "The Sun is behind the clouds." · Đúng | `cay-quanh-em/cay-can-gi-de-lon` (#7 bài 2, rất xa), TF "A plant by a sunny window grows well." · Đúng | — |
 | 2 | bài 1 (hôm trước), TF "Cats lie in the sun to keep warm." · Đúng | `chuoi-thuc-an/con-vat-kiem-an-the-nao` (#3 bài 1, rất xa), SC "Which animal hunts mice?" · cú ✓; thỏ | — |
 | 3 | bài 2 (hôm trước), SC "Which picture shows day?" · ngày ✓; đêm (hai hình vẽ) | `co-the-cua-em/nam-giac-quan-cua-em` (#6 bài 4, rất xa), SC "Which part helps you see the sky?" · mắt ✓; tai | — |
-| 4 | bài 3 (hôm trước), TF "The Sun sets in the evening." · Đúng | bài 1 (cách hai bài), TF "Plants grow best in the dark." · Sai | — |
+| 4 | bài 3 (hôm trước), TF "The Sun sets in the evening." · Đúng | bài 1 (cách hai bài), TF "Our daylight comes from the Moon." · Sai (E2 29/11 tối; trước "Plants grow best in the dark.") | — |
 | 5 | bài 4 (hôm trước), SC "Which one is a thin Moon?" · trăng lưỡi liềm ✓; trăng tròn | bài 3 (cách một bài), TF "Streetlights come on at sunrise." · Sai | bài 1 (cách bốn bài, khoảng một tuần), TF "Bright sunshine can hurt our eyes." · Đúng |
 | 6 | bài 5 (hôm trước), TF "City lights hide many stars." · Đúng | bài 2 (cách bốn bài, khoảng một tuần), TF "Owls sleep all night long." · Sai | bài 3 (cách ba bài), SC "What happens early in the morning?" · gà gáy ✓; đèn chiều tối |
 
@@ -271,7 +340,23 @@ Tính tay theo `LessonRecap.swift` (chữ thường, bỏ từ hai chữ cái tr
 - Bài 6 (`review`) ôn trộn bài 5, 2, 3 ở Khởi động; bài 1, 4 được ôn ở Học (an toàn mắt, trăng), câu q1, q6 và kệ Chơi bài 6.
 - Câu ôn chủ đề khác là câu mới, không chép câu cũ: bài 1 w1 khác q6 "On cloudy days, the Sun goes away." của #5 bài 1; bài 2 w2 khác các câu về cú của *Chuỗi thức ăn*; bài 3 w2 khác câu chính "You see with your eyes." của #6 bài 4.
 
-### Phần Chơi sáu bài (`build_tray`)
+### Phần Chơi (giỏ, SK-071)
+
+*(29/11, nháp AI; chế độ từng giỏ một; PM chốt qua đêm, Duy xem lại.)* Thứ tự giỏ là thứ tự mở. Bài 3 chờ SK-080.
+
+| Bài | Giỏ, theo thứ tự mở · màu · ảnh giỏ | Thẻ (số) | Ghi chú |
+| --- | --- | --- | --- |
+| 1 | `tray_dry` Dries things · Làm khô đồ · `vang_hoe` · quần áo phơi `explore_warm`; `tray_grow` Helps plants grow · Giúp cây lớn · `gi_dong` · vườn rau `explore_plants`; `tray_warm` Warms animals · Sưởi ấm con vật · `nau_dat` · thằn lằn `khung-long/khung-long-la-gi` `w3_lizard` | thóc phơi; chậu bên cửa sổ, lúa non; mèo sưởi nắng (4) | theo luật: ba nhóm `required`; bỏ bẫy "Uses electricity" (Quiz q1, q3 có); hai thẻ cũ thành ảnh giỏ |
+| 2 | `tray_day` Awake by day · Thức ban ngày · `vang_hoe` · nắng qua tán lá `mat-troi-cho-anh-sang-va-hoi-am` `explore_light`; `tray_night` Awake at night · Thức ban đêm · `cham` · trăng trên thị trấn `night_sky_card` | gà trống, bướm, đi bộ ngoài trời; cú, dơi, đom đóm (6) | lệch: nhóm `limit` thành giỏ, ba nhóm một con gộp; câu mở đầu nay nêu hai giỏ |
+| 3 | (khay cũ để nguyên) | — | **chờ SK-080 (`arrange_board/row`), không vào gói từ SK-078** |
+| 4 | `tray_round` Round Moon · Trăng tròn · `vang_hoe` · hình vẽ `q4_full`; `tray_thin` Thin Moon · Trăng lưỡi liềm · `cham` · hình vẽ `q4_thin` | trăng giữa đêm, trăng trên mái nhà; trăng lúc chạng vạng, trăng trên rặng cây (4) | theo luật: hai nhóm `required`; bỏ bẫy "Near us" (Quiz q1, q5 có); giỏ, không chờ SK-080 (mục tiêu là nhận hình, không thứ tự pha) |
+| 5 | `tray_far` Far away · Ở rất xa · `cham` · hình vẽ ngắm sao `explore_far`; `tray_near` Near us · Ở gần mình · `do_son` · đèn lồng `mat-trang-doi-hinh` `q1_lantern` | trời đầy sao, sao sáng, trăng tròn; đom đóm, đèn đường, pháo hoa (6) | lệch: nhóm `limit` thành giỏ (ý chính ba, `stars_are_tiny`), sao và trăng gộp |
+| 6 | *(E2 29/11 tối)* `tray_near` Near us · Ở gần mình · `gi_dong` · đèn lồng tròn `mat-trang-doi-hinh` `q1_lantern`; `tray_night` Night sky · Trời ban đêm · `cham` · cánh đồng dưới trời sao `cac-vi-sao` `q3_countryside`; `tray_day` Day sky · Trời ban ngày · `vang_hoe` · nắng qua tán lá `mat-troi-cho-anh-sang-va-hoi-am` `explore_light` | đom đóm, đèn đường; trăng tròn, trăng lưỡi liềm; Mặt Trời mọc, trăng ban ngày (6, ảnh chụp bài 2–5) | ráp hình lớn; giỏ gần mở trước (ý chính ba), giỏ đêm trước giỏ ngày vì trăng cũng thấy ban ngày (`moon_only_at_night`). *Trước E2: hai giỏ hình vẽ nhà, bốn thẻ hình vẽ (trăng, sao; Mặt Trời, cầu vồng).* |
+
+- **Lộ trình SK-081 (đề xuất cho PM):** bài 1, 2 `sort_into_groups` liền nhau; bài 3 `arrange_board/row`; bài 4, 5, 6 `sort_into_groups`. Chủ đề có hai dạng Chơi (dưới mức ba của SK-081 R2) và bốn cặp bài liền nhau cùng dạng; khi lập lộ trình, PM xem bài 2 (ngày và đêm) hay bài 6 (gần tới xa, như câu q4) có hợp một dạng khác không. Giỏ dùng được tới lúc đó.
+- **Câu mở đầu không nêu nhóm** (SK-071 mục Hiện trạng, `bau-troi…/02`): hết vướng; `start` mới "Is it awake by day or at night?".
+
+### Phần Chơi sáu bài (`build_tray`) *(lịch sử trước 29/11)*
 
 | Bài | Lệnh | Nhóm bắt buộc (món) · màu | Nhóm `limit` (món bẫy) | Kiểu hình · số món |
 | --- | --- | --- | --- | --- |
@@ -294,7 +379,7 @@ Tính tay theo `LessonRecap.swift` (chữ thường, bỏ từ hai chữ cái tr
 | 1 | `sun` sun · Mặt Trời; `sunshine` sunshine · nắng | `bright` bright · sáng; `warmth` warmth · hơi ấm | `explore_light`; `tray_rice`; `explore_light`; `tray_cat` |
 | 2 | `day` day · ban ngày; `night` night · ban đêm | `owl` owl · con cú; `awake` awake · thức | `explore_day`; `explore_night`; `explore_owl` (lượt 4); `tray_bat` (*Gọi tên và nhóm động vật* bài 2) |
 | 3 | `sunrise` sunrise · Mặt Trời mọc; `sunset` sunset · Mặt Trời lặn | `morning` morning · buổi sáng; `evening` evening · chiều tối | `explore_sunrise`; `explore_sunset`; `tray_rooster`; `explore_lights` |
-| 4 | `moon` Moon · Mặt Trăng; `full_moon` full Moon · trăng tròn | `crescent` crescent · trăng lưỡi liềm; `lantern` lantern · đèn lồng | `explore_full`; `explore_full`; `explore_crescent`; `tray_lantern` |
+| 4 | `moon` Moon · Mặt Trăng; `full_moon` full Moon · trăng tròn | `crescent` crescent · trăng lưỡi liềm; `lantern` lantern · đèn lồng | `explore_full`; `explore_full`; `explore_crescent`; `q1_lantern` (trước SK-071 là `tray_lantern`) |
 | 5 | `star` star · ngôi sao; `twinkle` twinkle · lấp lánh | `far` far · xa; `countryside` countryside · nông thôn, ở quê | `explore_twinkle`; `explore_starry`; `explore_far`; `explore_starry` |
 | 6 | `sky` sky · bầu trời; `near` near · gần | `cloud` cloud · đám mây; `kite` kite · con diều | `explore_cloudy` (*Thời tiết và các mùa* bài 1); `explore_near`; `explore_cloudy`; `explore_near` |
 
@@ -322,7 +407,7 @@ Key `sky`, tên "Sky cards" · "Thẻ bầu trời" (SK-061 quyết định 9). 
 | 1 | w1 "The Sun is behind the clouds." | Đúng |
 | 1 | w2 "A plant by a sunny window grows well." | Đúng |
 | 1 | q2 "Sunshine dries wet clothes." | Đúng |
-| 1 | q5 "Plants grow well in a dark cupboard." | Sai |
+| 1 | q5 "On a cloudy day, the Sun still gives light." (E2 29/11 tối; trước "Plants grow well in a dark cupboard.", Sai) | Đúng |
 | 1 | q6 `safe_to_look_at_sun` "It is safe to look at the Sun." | Sai |
 | 2 | w1 "Cats lie in the sun to keep warm." | Đúng |
 | 2 | q2 "In the day, we see the Sun." | Đúng |
@@ -332,7 +417,7 @@ Key `sky`, tên "Sky cards" · "Thẻ bầu trời" (SK-061 quyết định 9). 
 | 3 | q3 "The sky can turn orange at sunset." | Đúng |
 | 3 | q6 `sun_stays_still` "The Sun stays in one place all day." | Sai |
 | 4 | w1 "The Sun sets in the evening." | Đúng |
-| 4 | w2 "Plants grow best in the dark." | Sai |
+| 4 | w2 "Our daylight comes from the Moon." (E2 29/11 tối; trước "Plants grow best in the dark.") | Sai |
 | 4 | q2 "A thin Moon looks curved, like a banana." | Đúng |
 | 4 | q3 "At Mid-Autumn, the Moon looks round." | Đúng |
 | 4 | q6 `moon_only_at_night` "We can only see the Moon at night." | Sai |
@@ -355,7 +440,7 @@ Key `sky`, tên "Sky cards" · "Thẻ bầu trời" (SK-061 quyết định 9). 
 
 | Bài | Câu | Thứ tự đúng | Ghi chú |
 | --- | --- | --- | --- |
-| 3 | q4 | sáng (`q4_morning`), trưa (`q4_noon`), chiều tối (`q4_evening`) | "Start with the morning."; gợi ý nhắc đầu kia (chiều tối sau cùng). Ba hình vẽ cùng khung |
+| 3 | ~~q4~~ | *(bỏ E2 29/11 tối: lặp bảng ráp `row`; q4 nay SC "Which one comes just before noon?", ba hình vẽ này là ba lựa chọn, đáp án `q4_morning`)* sáng (`q4_morning`), trưa (`q4_noon`), chiều tối (`q4_evening`) | Ba hình vẽ cùng khung |
 | 4 | q4 | trăng lưỡi liềm (`q4_thin`), nửa vầng (`q4_half`), trăng tròn (`q4_full`) | "Start with the thinnest Moon."; chỉ xếp theo hình, không gọi tên pha, không nói trăng lớn dần qua các đêm |
 | 6 | q4 | diều (`q4_kite`), máy bay (`q4_plane`), Mặt Trăng (`q4_moon`) | "Start with the nearest."; gợi ý nhắc đầu kia (Mặt Trăng xa nhất) |
 

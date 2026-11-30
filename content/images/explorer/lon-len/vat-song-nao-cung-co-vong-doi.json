@@ -110,54 +110,6 @@
       "same_as": "learn.explore.explore_big_tree",
       "lesson": "cay-quanh-em/cay-moc-len-tu-hat"
     },
-    "tray.tray_puppies": {
-      "same_as": "learn.explore.explore_born"
-    },
-    "tray.tray_dinosaur": {
-      "source": "Openverse/Flickr",
-      "openverse_id": "de92c4a7-6181-4844-bebf-aa362d2ed49c",
-      "source_url": "https://www.flickr.com/photos/50192230@N07/32715292503",
-      "file_url": "https://live.staticflickr.com/2866/32715292503_72b3e3f2e8_b.jpg",
-      "title": "Spielzeugdino",
-      "author": "SebastianBartoschek",
-      "license": "CC BY 2.0",
-      "license_url": "https://creativecommons.org/licenses/by/2.0/",
-      "note": "Designer (agent) 19/11, SK-053: chép mục gốc discoverer/khung-long/trai-dat-rat-lau-ve-truoc q6 (same_as không sang nhóm tuổi khác)."
-    },
-    "tray.tray_hen": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Chicken_Posing_(209225885).jpeg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Chicken_Posing_%28209225885%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Chicken Posing",
-      "author": "Aleksei Belta",
-      "license": "CC BY 3.0",
-      "license_url": "https://creativecommons.org/licenses/by/3.0",
-      "note": "Designer (agent) 19/11, SK-053: chép mục gốc discoverer/khung-long/khung-long-la-gi w3.w3_hen (same_as không sang nhóm tuổi khác)."
-    },
-    "tray.tray_old_tree": {
-      "same_as": "learn.explore.explore_plants_too"
-    },
-    "tray.tray_chick": {
-      "same_as": "w1.w1_chick",
-      "lesson": "goi-ten-va-nhom-dong-vat/chim-va-bo-sat"
-    },
-    "tray.tray_rubber_duck": {
-      "same_as": "tray.tray_rubber_duck",
-      "lesson": "goi-ten-va-nhom-dong-vat/co-the-cac-con-vat"
-    },
-    "tray.tray_cat": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Tabby_cat_sitting_at_hallow_block_at_Japan_(edited).jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/47/Tabby_cat_sitting_at_hallow_block_at_Japan_%28edited%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Tabby cat sitting at hallow block at Japan (edited)",
-      "author": "Toshihiro Gamo from Yokohama, Kanagawa, Japan",
-      "license": "CC BY 2.0",
-      "license_url": "https://creativecommons.org/licenses/by/2.0",
-      "note": "Designer (agent) 19/11, SK-053: chép mục gốc discoverer/khung-long/khung-long-la-gi w3.w3_cat (same_as không sang nhóm tuổi khác)."
-    },
-    "tray.tray_old_dog": {
-      "same_as": "learn.explore.explore_old"
-    },
     "q1": {
       "same_as": "w1",
       "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha"
@@ -290,6 +242,58 @@
     },
     "reward.dog_card": {
       "same_as": "learn.explore.explore_young"
+    },
+    "arrange.arrange_born": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Newborn_Golden_Retriever_Puppies.JPG",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/62/Newborn_Golden_Retriever_Puppies.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Newborn Golden Retriever Puppies",
+      "author": "SapphireDreamPhotography",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "crop": {
+        "left": 0.15,
+        "top": 0.12,
+        "width": 0.6602,
+        "height": 0.88
+      },
+      "note": "Designer 29/11 chiều (SK-080): thẻ ráp hình, crop vuông 1:1 (đàn chó con mới sinh ở giữa) từ ảnh của lon-len/vat-song-nao-cung-co-vong-doi learn.explore.explore_born; ghi đủ nguồn vì same_as không mang crop riêng."
+    },
+    "arrange.arrange_grow": {
+      "same_as": "learn.explore.explore_grow",
+      "note": "Designer 29/11 chiều (SK-080): thẻ ráp hình 1:1; ảnh gốc đã gần vuông (lệch ≤ 5 %), dùng lại nguyên crop."
+    },
+    "arrange.arrange_grown": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Jack_Russell_Terrier_lying_on_the_floor_(2008).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/84/Jack_Russell_Terrier_lying_on_the_floor_%282008%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Jack Russell Terrier lying on the floor (2008)",
+      "author": "JazTan",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "crop": {
+        "left": 0.1,
+        "top": 0,
+        "width": 0.75,
+        "height": 1
+      },
+      "note": "Designer 29/11 chiều (SK-080): thẻ ráp hình, crop vuông 1:1 (con chó trưởng thành ở giữa) từ ảnh của goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha learn.explore.explore_pets; ghi đủ nguồn vì same_as không mang crop riêng."
+    },
+    "arrange.arrange_young": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sheepdog_mother_nurses_pups.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/20/Sheepdog_mother_nurses_pups.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Sheepdog mother nurses pups",
+      "author": "Brian Eager",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.06,
+        "top": 0.24,
+        "width": 0.5704,
+        "height": 0.76
+      },
+      "note": "Designer 29/11 chiều (SK-080): thẻ ráp hình, crop vuông 1:1 (chó mẹ đủ đầu và đàn con) từ ảnh của lon-len/vat-song-nao-cung-co-vong-doi learn.explore.explore_young; ghi đủ nguồn vì same_as không mang crop riêng."
     }
   }
 }

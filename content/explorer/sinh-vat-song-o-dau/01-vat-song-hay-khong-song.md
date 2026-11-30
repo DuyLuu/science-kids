@@ -8,6 +8,7 @@ est_minutes: 6
 sensitive: false
 archived: false
 ai_draft: true
+thinking_tool: cluster
 ---
 
 ## Tiêu đề
@@ -20,7 +21,7 @@ en: I can sort living and non-living things.
 vi: Em xếp được vật sống và vật không sống.
 > Trạng thái: **nháp do AI soạn (content-editor), chưa duyệt.** Ngày 14/11/2026. Mọi dòng `id:` để trống; chạy `ids` sau `_topic.md`.
 > Bài mở màn: chia hai nhóm sống, không sống. Theo `[CẦN KIỂM]` của sườn, bài này **không** đưa vật đã chết (lá rụng, cành khô, vỏ sò) vào câu hỏi nào; để dành bài ba. Mọi vật không sống trong bài là nhựa, thuỷ tinh, đá (không gỗ, giấy, vải bông, vì các thứ đó làm từ vật từng sống).
-> Sửa `plants_not_alive` ở ô Học "Plants", phần Chơi (nhóm Cây bắt buộc) và câu q6 (gắn key).
+> Sửa `plants_not_alive` ở ô Học "Plants", phần Chơi (giỏ "Vật sống" có hai cây; SK-071 bước 2) và câu q6 (gắn key).
 
 ## Ý chính
 1.en: People, animals and plants are alive.
@@ -206,54 +207,50 @@ term_keys: living_thing, non_living
 
 ## Chơi
 
-> Bé chọn hai vật sống; kệ có con vật (gà mái, ếch) và cây (cây non, hoa sen). Đạt khi khay có đủ hai vật sống (SK-072, `fill_no_limit`: không cần một con vật và một cây; con gà mái và con ếch vẫn đạt). Đồ vật không vào khay: nó trượt về kệ và app đọc `has_limited`.
-> SK-072 (25/11): bỏ "đủ nhóm" làm Chơi **mất một phần ý chính một** (cây cũng là vật sống; sửa `plants_not_alive`): bé có thể chọn hai con vật, không chọn cây nào. Lời `balanced` vẫn nói "con vật và cây đều là vật sống", nên bé vẫn nghe ý này khi đạt. Ý chính ba (vật không sống không lớn lên) còn nguyên nhờ ba bẫy. Đã báo trong ticket SK-072.
-> Món bẫy giống một nhóm bắt buộc: khủng long đồ chơi trông như con vật; bình tưới cây đi cùng cây; ô tô đồ chơi chạy được. Bé phải hỏi "nó có lớn lên không", không chọn theo dáng.
-> Kệ bảy món, toàn ảnh chụp. Hai chỗ (hai nhóm bắt buộc), như bài bốn chủ đề trước.
+> Xếp vào giỏ (`sort_into_groups`, SK-071 bước 2, 28–29/11, nháp AI; chế độ từng giỏ một): hai giỏ "Alive" · "Vật sống" (gà mái, cây non, hoa sen) và "Not alive" · "Vật không sống" (khủng long đồ chơi, ô tô đồ chơi, bình tưới cây). Ba thẻ mỗi giỏ. Thẻ sai không vào giỏ; xếp hết sáu thẻ là xong.
+> **Giỏ đặt theo ý chính của bài, không theo hai nhóm `required` cũ** (con vật, cây). Mục tiêu bài là "xếp được vật sống và vật không sống", nên ranh giới giữa hai giỏ phải là sống / không sống (TEMPLATE: "giữ ý chính của bài ở ranh giới giữa các giỏ"). Nhóm `limit` cũ thành giỏ thật: mọi thẻ đều có giỏ, nên **không còn món bẫy** (SK-071 Quyết định 2). Lệch luật "mỗi nhóm `required` một giỏ" (PM chốt qua đêm, Duy xem lại).
+> Lấy lại trọn ý mà SK-072 làm yếu: giỏ "Vật sống" chỉ đóng khi có đủ cả gà mái lẫn hai cây, nên bé phải tự đặt cây vào giỏ vật sống (`plants_not_alive`). Ba đồ vật giống vật sống (khủng long đồ chơi trông như con vật, ô tô chạy được, bình tưới đi cùng cây): bé chạm nhầm ở giỏ một thì nghe `feedback` hỏi "nó có lớn lên không" (ý chính ba).
+> Bỏ thẻ ếch (kệ cũ bảy món, giỏ tối đa sáu thẻ, chia đều ba và ba). Ếch còn ở câu q4.
+> **Thứ tự giỏ:** giỏ một là "Alive" · "Vật sống": bé tìm con vật, cây trước (dễ thấy hơn "không lớn lên"; giỏ khẳng định đứng trước giỏ phủ định). Giỏ hai "Not alive" là giỏ cuối, ba đồ vật còn lại bé chạm từng cái (Quyết định 9). *(Nhãn "Thứ tự giỏ" thêm 29/11 chiều theo tester SK-071 mục d; thứ tự không đổi.)*
 
 ### tray
 id: 601b2fab-cb58-4848-97ef-71dfd942b4b6
-type: build_tray
+type: sort_into_groups
 version: 1
-prompt.en: Pick two living things
-prompt.vi: Chọn hai vật sống
-capacity: 2
-success_when: fill_no_limit
-messages.start.en: Pick two living things.
-messages.start.vi: Em chọn hai vật sống nhé.
-messages.balanced.en: Great! Both can grow, so both are alive.
-messages.balanced.vi: Tuyệt! Cả hai đều lớn lên được, nên đều là vật sống.
-messages.has_limited.en: That one is not alive. It is a thing.
-messages.has_limited.vi: Thứ này không phải vật sống. Nó là đồ vật.
-> Lời nhắn `has_limited` đúng với cả ba món bẫy (khủng long đồ chơi, ô tô đồ chơi, bình tưới cây). Lời nhắn `balanced` tả đúng hai món bé vừa chọn, với mọi bộ đạt (hai con vật, hai cây, hay một con một cây): con gà mái, con ếch, cây non, hoa sen đều lớn lên được. Câu dùng ý chính ba (vật sống lớn lên).
-> Sửa theo tester SK-072 (25/11, góp ý 5): `balanced` cũ "Great! Animals and plants are alive." · "Tuyệt! Con vật và cây đều là vật sống." đúng chung nhưng phát cả khi khay chỉ có hai con vật, nên không tả bộ bé chọn. Câu mới không còn nhắc "cây cũng là vật sống" (`plants_not_alive`); ý đó vẫn có ở Học và Quiz. Sinh lại hai clip `balanced`.
-> SK-072 (25/11): `success_when` đổi sang `fill_no_limit`; bỏ `messages.full` và hai `messages.missing.*`. `start` cũ "Find an animal and a plant." · "Em tìm một con vật và một cái cây nhé." nêu tên hai nhóm, đổi thành lời mời chọn hai vật sống. Sinh lại hai clip `start`.
+prompt.en: Put each one in its basket.
+prompt.vi: Em xếp mỗi thứ vào đúng giỏ nhé.
+messages.start.en: Ask yourself: does it grow?
+messages.start.vi: Em tự hỏi nhé: nó có lớn lên không?
+messages.done.en: Great! Animals and plants grow. Things do not.
+messages.done.vi: Tuyệt! Con vật và cây lớn lên. Đồ vật thì không.
+> `prompt` sáu từ, `start` năm từ, `done` tám từ. `start` nói cách nghĩ (ý chính ba), không nêu tên giỏ. `done` đúng với cả bộ thẻ và nhắc lại "cây cũng lớn lên" (`plants_not_alive`). Lời `balanced`, `has_limited` cũ bỏ (khay SK-072).
+> Ảnh giỏ: "Vật sống" là bàn tay em bé của ô Học "People" (người không là thẻ nào; ảnh gà mẹ của ô "Animals" giống thẻ gà mái, ảnh cây non là thẻ). "Vật không sống" **không** lấy ảnh quả bóng của ô "Non-living things": ảnh đó đã dùng sáu chỗ trong bài (ô Học, q1, q2, q3, q5, từ `non_living`; luật 7 tối đa ba). Dùng ảnh hòn đá cuội, cũng là ví dụ một của ô đó ("a stone"); đá không là thẻ, không là lựa chọn Quiz của bài này.
 
-#### group tray_animal
-label.en: Animal
-label.vi: Con vật
+#### group tray_alive
+label.en: Alive
+label.vi: Vật sống
 color: gi_dong
-role: required
-
-#### group tray_plant
-label.en: Plant
-label.vi: Cây
-color: cham
-role: required
+image.brief: Dùng lại hình `explore_people`. Từ khoá tìm ảnh (EN): baby hand holding adult finger
+image.alt.en: A baby's hand holding a finger
+image.alt.vi: Bàn tay em bé nắm ngón tay người lớn
 
 #### group tray_not
-label.en: Non-living
+label.en: Not alive
 label.vi: Vật không sống
-color: do_son
-role: limit
+color: nau_dat
+image.brief: Dùng lại hình `w1_stone` ở bài `ho-hap/vi-sao-ta-phai-tho`. Từ khoá tìm ảnh (EN): smooth pebble stone sand
+image.alt.en: A smooth stone
+image.alt.vi: Hòn đá cuội
 
 #### item tray_hen
 label.en: Hen
 label.vi: Con gà mái
-group: tray_animal
+group: tray_alive
 image.brief: Dùng lại hình `w3_hen` ở bài `khung-long/khung-long-la-gi`. Từ khoá tìm ảnh (EN): brown hen standing farmyard side view
 image.alt.en: A hen in a yard
 image.alt.vi: Con gà mái trong sân
+feedback.en: Does it eat and grow bigger?
+feedback.vi: Nó có ăn và lớn lên không nhỉ?
 
 #### item tray_dinosaur
 label.en: Toy dinosaur
@@ -262,15 +259,19 @@ group: tray_not
 image.brief: Dùng lại hình `q6` ở bài `khung-long/trai-dat-rat-lau-ve-truoc`. Từ khoá tìm ảnh (EN): plastic toy dinosaur on table
 image.alt.en: A toy dinosaur on a table
 image.alt.vi: Khủng long đồ chơi trên bàn
+feedback.en: It looks like an animal. Does it grow?
+feedback.vi: Nó trông giống con vật. Nhưng nó có lớn lên không?
 > Không dùng vịt đồ chơi (sườn ghi đó là ví dụ trong quiz của nguồn tham khảo). Bé Explorer chưa học chủ đề *Khủng long*; ở đây chỉ là một món đồ chơi hình con vật.
 
 #### item tray_seedlings
 label.en: Young plants
 label.vi: Cây non
-group: tray_plant
+group: tray_alive
 image.brief: Dùng lại hình `explore_plants`. Từ khoá tìm ảnh (EN): young vegetable seedlings soil row
 image.alt.en: Young plants in the soil
 image.alt.vi: Cây non mọc trên đất
+feedback.en: Look! Will these little plants get taller?
+feedback.vi: Em nhìn xem, cây nhỏ này có cao lên không?
 
 #### item tray_car
 label.en: Toy car
@@ -279,15 +280,9 @@ group: tray_not
 image.brief: [ảnh] Một chiếc ô tô đồ chơi bằng nhựa màu đỏ đặt trên sàn gạch, nhìn ngang thấy cả xe; không có logo, không có biển số, không có chữ, không có người, không có tay. Từ khoá tìm ảnh (EN): red plastic toy car side view
 image.alt.en: A red toy car
 image.alt.vi: Chiếc ô tô đồ chơi màu đỏ
+feedback.en: It can roll. But does it grow?
+feedback.vi: Nó chạy được. Nhưng nó có lớn lên không?
 > Hình gốc, dùng lại ở câu q5, câu q6 và bài hai, ba. Xe nằm ngang, hợp thẻ rất ngang.
-
-#### item tray_frog
-label.en: Frog
-label.vi: Con ếch
-group: tray_animal
-image.brief: Dùng lại hình `q4_frog` ở bài `khung-long/khung-long-la-gi`. Từ khoá tìm ảnh (EN): rice field frog Hoplobatrachus front view
-image.alt.en: A frog seen from the front
-image.alt.vi: Con ếch nhìn từ phía trước
 
 #### item tray_can
 label.en: Watering can
@@ -296,14 +291,19 @@ group: tray_not
 image.brief: [ảnh] Một bình tưới cây bằng nhựa màu xanh lá đặt trên nền gạch hoặc nền đất, nhìn ngang, thấy vòi dài; không có cây trong khung, không có nhãn hiệu, không có chữ, không có người. Từ khoá tìm ảnh (EN): green plastic watering can side view
 image.alt.en: A green watering can
 image.alt.vi: Bình tưới cây màu xanh
+feedback.en: Does a watering can grow bigger?
+feedback.vi: Bình tưới cây có lớn lên không nhỉ?
 
 #### item tray_lotus
 label.en: Lotus
 label.vi: Hoa sen
-group: tray_plant
+group: tray_alive
 image.brief: Dùng lại hình `w1_lotus` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): pink lotus flower pond
 image.alt.en: A lotus flower on a pond
 image.alt.vi: Bông hoa sen trên mặt ao
+feedback.en: Does a lotus need water to grow?
+feedback.vi: Hoa sen có cần nước để lớn lên không?
+> `feedback` năm tới tám từ EN, hỏi đúng một điều (lớn lên, ăn, cần nước), không gọi tên giỏ. Ba đồ vật nói điều làm bé nhầm trước (giống con vật, chạy được) rồi hỏi "có lớn lên không".
 
 ## Quiz
 
@@ -438,7 +438,7 @@ explanation_correct.en: Yes! A toy dinosaur never eats or grows.
 explanation_correct.vi: Đúng rồi! Khủng long đồ chơi không ăn, không lớn lên.
 explanation_wrong.en: The answer is the toy dinosaur. It is plastic.
 explanation_wrong.vi: Đáp án là khủng long đồ chơi. Nó làm bằng nhựa.
-> DOK 2: món đồ chơi trông như con vật; bé phải dùng dấu hiệu "ăn, lớn lên", không dùng dáng. Hai lựa chọn sai là hai vật sống bé vừa gặp ở kệ Chơi.
+> DOK 2: món đồ chơi trông như con vật; bé phải dùng dấu hiệu "ăn, lớn lên", không dùng dáng. Hai lựa chọn sai là hai vật sống bé vừa gặp hôm nay (hoa sen ở giỏ Chơi, ếch ở câu w1; SK-071 bước 2 bỏ thẻ ếch).
 
 #### option q4_dinosaur
 correct: true
@@ -633,13 +633,27 @@ image.alt.vi: Bụi tre xanh
 - **Ảnh khó:** đồ chơi, dép, bình tưới thường có logo hay chữ in; chọn ảnh không thấy chữ hoặc cắt bỏ phần đó. Bóng bay (dùng lại của *Hô hấp*) là vật tròn có dây, trong thẻ 5:2 cần đặt vừa khung, không cắt mất bóng.
 - **Dùng lại:** chủ đề *Gọi tên và nhóm động vật* (`w1`, `w1_lotus`, `explore_animals`, `explore_wild`, `tray_goldfish`, `explore_people`); *Khủng long* (`w3_cat`, `w3_hen`, `q4_frog`, `q6` khủng long đồ chơi); *Hô hấp* (`w1_water`, `w1_balloon`, `w1` cánh đồng lúa); *Bề mặt Trái Đất* (`w1_ball`).
 - **Người trong hình:** chỉ hai bàn tay (ô "People", hình câu q6).
-- **Màu:** Học: con người `vang_hoe`, con vật `gi_dong`, cây `cham`, vật không sống `nau_dat`. Chơi: con vật `gi_dong`, cây `cham`, vật không sống `do_son` (rà chữ tester 14/11 n9: nhãn nhóm Chơi trùng nhãn ô Học "Non-living things").
+- **Màu:** Học: con người `vang_hoe`, con vật `gi_dong`, cây `cham`, vật không sống `nau_dat`. Giỏ (SK-071 bước 2): vật sống `gi_dong`, vật không sống `nau_dat` (cùng màu ô Học).
+- **Màn giỏ (SK-071 bước 2):** giỏ "Alive" là bàn tay em bé (ô Học "People"; thẻ: gà mái, cây non, hoa sen); giỏ "Not alive" là hòn đá cuội của *Hô hấp* (thẻ: khủng long đồ chơi, ô tô đồ chơi, bình tưới cây). Ảnh giỏ khung vuông `tray_item`: hòn đá phải thấy rõ là một hòn đá (không chỉ một mảng xám). Không ảnh mới.
+- **Số chỗ dùng mỗi ảnh trong bài** (luật 7 tối đa ba chỗ), chỉ các ảnh của màn giỏ; chốt sau khi phiên chính chạy `images check`:
+
+  | Ảnh (gốc) | Chỗ dùng trong bài | Số chỗ |
+  | --- | --- | --- |
+  | `explore_people` bàn tay em bé (chủ đề trước) | ô Học, hình câu q6, giỏ "Alive" | 3 |
+  | `ho-hap/w1_stone` hòn đá cuội | giỏ "Not alive" | 1 |
+  | `w3_hen` gà mái | thẻ | 1 |
+  | `explore_plants` cây non | ô Học, thẻ, q5_seedlings, từ `grow` | 4 (quá luật 7 từ trước, không do giỏ; SK-077) |
+  | `w1_lotus` hoa sen | thẻ, q4_lotus, q6_lotus | 3 |
+  | `q6` khủng long đồ chơi | thẻ, q4_dinosaur | 2 |
+  | `tray_car` ô tô đồ chơi | thẻ, q5_car, q6_car | 3 |
+  | `tray_can` bình tưới cây | thẻ | 1 |
+  | `w1_ball` quả bóng (không dùng ở giỏ) | ô Học, q1, q2, q3, q5, từ `non_living` | 6 (quá luật 7 từ trước; SK-077) |
 
 ## Ghi chú cho dev
 
-- **Block và format:** Học `explore_groups` bốn nhóm + `word_list` (living thing, non-living). Chơi `build_tray` hai chỗ, hai nhóm `required`, một nhóm `limit`, bảy món. Khởi động `single_choice` (w1, hai lựa chọn), `true_false` (w2 Đúng). Quiz `single_choice` (q1, q3, q4, q5, q6), `true_false` (q2 Sai). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`plants_not_alive`).
+- **Block và format:** Học `explore_groups` bốn nhóm + `word_list` (living thing, non-living). Chơi `sort_into_groups` (SK-071 bước 2): hai giỏ (`tray_alive`, `tray_not`), sáu thẻ, ba thẻ mỗi giỏ, không món bẫy. Khởi động `single_choice` (w1, hai lựa chọn), `true_false` (w2 Đúng). Quiz `single_choice` (q1, q3, q4, q5, q6), `true_false` (q2 Sai). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`plants_not_alive`).
 - **Vị trí đáp án đúng:** hết hiệu lực 15/11 (SK-047, app xáo lựa chọn).
-- **Màn Chơi, ví dụ để kiểm (SK-072, `fill_no_limit`, khay hai chỗ):** Con gà mái, Cây non → `balanced` (nhóm `limit` nay tên "Non-living" · "Vật không sống"); Con gà mái, Con ếch → `balanced`; Hoa sen (một món) → `start`; đưa Khủng long đồ chơi, Ô tô đồ chơi hay Bình tưới cây vào → món bị từ chối, trượt về kệ, app đọc `has_limited`, khay không đổi.
+- **Màn Chơi, ví dụ để kiểm (`sort_into_groups`, từng giỏ một):** mở màn → `start`, rồi giỏ "Alive" mở; chạm Khủng long đồ chơi → thẻ về kệ, đọc `feedback` ("It looks like an animal. Does it grow?"); chạm Con gà mái, Cây non, Hoa sen → vào giỏ, giỏ đóng, giỏ "Not alive" mở; chạm ba đồ vật còn lại → `done` và mũi tên sang Quiz.
 - **Câu hỏi chiều phủ định** (rà chữ tester 14/11 n4): q4 "Which one is non-living?" · "Cái nào là vật không sống?" không viết khẳng định được; đề xuất ios-dev cho giọng đọc chậm và nhấn "non-living" · "không" (như SK-041 13/11 n13).
 - **Thẻ thưởng:** bộ mới `set: living_things`; đề xuất khoá `collectible.set.living_things` "Living things cards" · "Thẻ sinh vật".
 - **Từ EN có thể ngoài Starters/Movers:** living thing, non-living, alive, grow, sandals, toy dinosaur, watering can, lotus, bamboo, seedlings (không dùng trong chữ bé nghe, chỉ trong từ khoá tìm ảnh).

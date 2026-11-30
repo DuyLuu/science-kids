@@ -62,7 +62,7 @@ statement.en: A baby animal always looks like its parents.
 statement.vi: Con non nào cũng giống bố mẹ.
 correction.en: A tadpole does not look like a frog.
 correction.vi: Nòng nọc không giống con ếch.
-note: Key ở bảng "Phạm vi" SK-053. Nguồn: misconception Oak Y2 L2 growing-up (con non luôn là bản thu nhỏ của bố mẹ) và L1 young-animals. Dạy ở bài 4: ô Like mum (có con non giống mẹ), ô Tadpole to frog, ô Butterfly, câu q5 (con non nào giống bố mẹ), câu q6 gắn key ("A baby animal always looks like its parents.", Sai, hình con ếch). Không dùng phương án caterpillar_is_a_worm (thành lựa chọn sai "con giun" ở câu q1). Nháp AI 18/11/2026.
+note: Key ở bảng "Phạm vi" SK-053. Nguồn: misconception Oak Y2 L2 growing-up (con non luôn là bản thu nhỏ của bố mẹ) và L1 young-animals. Dạy ở bài 4: ô Like mum (có con non giống mẹ), ô Tadpole to frog, ô Butterfly, câu q5 (con non nào giống bố mẹ; E2 29/11 tối đổi sang "A tadpole grows legs. What will it become?", ý nòng nọc thành ếch), câu q6 gắn key ("A baby animal always looks like its parents.", Sai, hình con ếch). Không dùng phương án caterpillar_is_a_worm (thành lựa chọn sai "con giun" ở câu q1). Nháp AI 18/11/2026.
 
 ### seeds_not_from_plants
 id: ef287b94-062e-4a9a-93b2-cbe89e4c0879
@@ -79,8 +79,64 @@ statement.en: Each animal needs different things to live.
 statement.vi: Mỗi con vật cần những thứ khác nhau để sống.
 correction.en: All animals need food, water and air.
 correction.vi: Con vật nào cũng cần thức ăn, nước và không khí.
-note: Key ở bảng "Phạm vi" SK-053. Nguồn: misconception Oak Y2 L5 the-basic-needs-of-animals. Dạy ở bài 6: ý chính một, ba; bốn ô Học; kệ Chơi; câu q4 (trâu và mèo đều cần nước); câu q6 gắn key ("Each animal needs different things to live.", Sai, hình con mèo). Gắn với all_animals_eat_same (Gọi tên và nhóm động vật bài 6): món khác nhau, nhu cầu giống nhau; không dùng lại key đó. Không dùng phương án animals_need_no_air (câu sẽ có chữ phủ định; ý không khí đã ở câu q2). Nháp AI 18/11/2026.
+note: Key ở bảng "Phạm vi" SK-053. Nguồn: misconception Oak Y2 L5 the-basic-needs-of-animals. Dạy ở bài 6: ý chính một, ba; bốn ô Học; ba giỏ Chơi Food, Water, Air (SK-071 bước 2, 29/11; trước là kệ khay); câu q4 (trâu và mèo đều cần nước); câu q6 gắn key ("Each animal needs different things to live.", Sai, hình con mèo). Gắn với all_animals_eat_same (Gọi tên và nhóm động vật bài 6): món khác nhau, nhu cầu giống nhau; không dùng lại key đó. Không dùng phương án animals_need_no_air (câu sẽ có chữ phủ định; ý không khí đã ở câu q2). Nháp AI 18/11/2026.
 > [CẦN KIỂM] "Con vật nào cũng cần không khí" với cá (cá lấy khí hoà trong nước qua mang); câu bé nghe ở bài 6 không hỏi về cá.
+
+## Lộ trình
+
+> SK-081 (content-editor 29/11 tối, nháp AI; kế hoạch `docs/explorer-device-plan.md` E1a). Bảng ghi **theo bài thật** (đọc file bài 29/11 tối). Bậc 1 · 1 · 2 · 3 · 3 · 4. Chơi `cycle` · giỏ · giỏ · giỏ · `cycle` · giỏ: 2 dạng (`topic_play_variety`, cảnh báo) và bài 2–3, 3–4 liền nhau cùng giỏ (`topic_play_repeat`, cảnh báo): nhóm cảnh báo giỏ Duy đã chấp nhận (R2 phương án 1).
+> Cách đọc bậc giỏ Explorer như Explorer #1 bài 1 (từng giỏ một: số giỏ không tự làm tăng bậc).
+> Sửa 29/11 tối: dãy Quiz bài 1–5 trước đây giống hệt nhau (SC · TF · TF · OS · SC · TF, `topic_quiz_same_sequence` bốn cặp): bài 2 câu q2 TF → SC ("Which one is a calf?"), bài 4 câu q3 TF → SC ("Where do cabbage white butterflies lay eggs?"). Khởi động bài 6 ba câu TF (`warmup_same_format`): câu w3 TF → SC.
+> E2 29/11 tối (SK-082 danh sách Quiz Explorer; PM chốt sau E1 mục 8): bài 1 q3 (ý 1.3, "life cycle"; giữ TF vì bài 1–2 đã khác dãy), bài 2 q2 ("Which one is an adult?", thêm "adult"), q5 (ý 2.1), bài 4 q5 (ý 4.2), bài 5 q4 `order_sequence` → TF (lặp bảng ráp), q5 (ý 5.3), bài 6 q4 (ý 6.2). Câu 5 đổi chữ vẫn giữ format SC của khối dưới. **Bài 3 không đổi format:** danh sách SK-082 (bảng 02:07) ghi bài 3–4 trùng dãy, nhưng E1a đã đổi bài 4 câu q3 sang SC; nay bài 3 SC·TF·TF·OS·SC·TF khác bài 2 (SC·SC·TF·OS·SC·TF) và bài 4 (SC·TF·SC·OS·SC·TF). Đổi một ô bất kỳ ở bài 3 (q2 hay q3 sang SC) sẽ làm bài 3 trùng đúng bài 2 hay bài 4. Dãy sáu bài sau E2: SC·TF·TF·OS·SC·TF · SC·SC·TF·OS·SC·TF · SC·TF·TF·OS·SC·TF · SC·TF·SC·OS·SC·TF · SC·TF·TF·TF·SC·TF · SC·TF·TF·SC·TF·TF; không hai bài liền nhau trùng (bài 1 và 3 cùng dãy, không liền nhau).
+
+### 01-vat-song-nao-cung-co-vong-doi
+thinking_tool: feedback_loop
+play: arrange_board/cycle
+q5: single_choice
+q6: true_false
+tier: 1
+> `cycle` 4 ô vòng đời chó, ô mốc chó con mới sinh, 3 thẻ bé đặt; câu 5 SC. Khớp bậc 1 (3 thẻ có ô mốc).
+
+### 02-con-vat-de-con
+thinking_tool: cluster
+play: sort_into_groups/one_group
+q5: single_choice
+q6: true_false
+tier: 1
+> 2 giỏ Bú sữa · Nở từ trứng, 5 thẻ (đàn mèo con, mèo con, chó con mới sinh; vịt con, nòng nọc); câu 5 SC. Câu q2 đổi TF → SC 29/11 tối.
+
+### 03-con-vat-de-trung
+thinking_tool: cluster
+play: sort_into_groups/one_group
+q5: single_choice
+q6: true_false
+tier: 2
+> 2 giỏ Nở từ trứng · Bú sữa, 5 thẻ gần nhau hơn (gà con, rùa con, cá con; mèo con, chó con); câu 5 SC.
+
+### 04-con-vat-doi-hinh-dang
+thinking_tool: cluster
+play: sort_into_groups/one_group
+q5: single_choice
+q6: true_false
+tier: 3
+> 3 giỏ Giống mẹ · Sẽ thành ếch · Sẽ thành bướm, 6 thẻ (mèo con, lợn con; nòng nọc mọc chân, trứng ếch; sâu, nhộng); câu 5 SC. Bé phải biết con non đổi hình dạng (ảnh giỏ khác hẳn thẻ). Câu q3 đổi TF → SC 29/11 tối.
+
+### 05-vong-doi-cua-cay
+thinking_tool: feedback_loop
+play: arrange_board/cycle
+q5: single_choice
+q6: true_false
+tier: 3
+> `cycle` 5 ô vòng đời cây đậu, ô mốc hạt, 4 thẻ bé đặt; câu 5 SC. Theo bảng 4 thẻ có mốc nằm giữa bậc 2 và 3; ghi 3 (nhiều thẻ nhất của Explorer `cycle`).
+
+### 06-muon-lon-len-con-vat-can-gi
+thinking_tool: cluster
+play: sort_into_groups/one_group
+q5: true_false
+q6: true_false
+tier: 4
+capstone: true
+> Bài ráp ý cả chủ đề (29/11 tối): 3 giỏ Thức ăn · Nước · Không khí, 6 thẻ (cỏ tươi, nải chuối; cái ao, mưa; bóng bay, bong bóng xà phòng). Thẻ lấy từ chủ đề trước (*Gọi tên và nhóm động vật*, *Cơ thể của em*, *Hô hấp*) và ô Học của chính bài: chủ đề *Lớn lên* không có ảnh hợp ba giỏ này. Lệch R4 (thẻ không lấy từ các bài trước của chính chủ đề): PM xem có muốn bài ráp khác (một vòng đời ráp từ ảnh bài 1–5) không; khi đó cần `cycle` liền sau bài 5 cũng là `cycle` (R2).
 
 ## Ghi chú
 
@@ -156,7 +212,8 @@ note: Key ở bảng "Phạm vi" SK-053. Nguồn: misconception Oak Y2 L5 the-ba
 - **Frontmatter bài:** `topic: lon-len`, `slug`, `order`, `stage` theo bảng Tổng quan, `est_minutes: 6`, `sensitive: false`, `archived: false`, `ai_draft: true`, mọi `id:` để trống.
 - **Khởi động:** hai câu (bài 6 ba câu), DOK 1, chỉ `single_choice` hai lựa chọn và `true_false`. Mỗi câu `recall_from.kind: lesson`. Mọi câu có hình ở câu hỏi; mọi lựa chọn có hình.
 - **Học:** một `explore_groups` bốn ô (bài 1 năm ô; `prompt` "Tap each picture" · "Chạm từng hình", `complete_when: all_seen`), mỗi ô một câu chính và ba, bốn ví dụ, mỗi câu EN tối đa tám từ; một `word_list` (`title` "New words" · "Từ mới") gồm đúng các từ `core`. Không `sentence_card`. Câu chính ô Học gọi tên vật, không mở đầu bằng "It".
-- **Chơi:** một `build_tray`, `capacity: 3`, `success_when: fill_no_limit` (SK-072, 25/11: đạt khi đủ ba món đúng, không cần mỗi nhóm một món; món nhóm `limit` không vào khay), ba nhóm `required` (màu trong `vang_hoe`, `gi_dong`, `cham`, `nau_dat`), một nhóm `limit` màu `do_son`, kệ sáu tới tám món, mỗi món một ảnh, cả kệ ảnh chụp. Không viết `messages.full`, `messages.missing.*`. `messages.start` mời chọn ba món đúng, không nêu tên nhóm; `prompt`, `balanced` đúng cả khi ba món cùng một nhóm; `has_limited` nói lý do, không nói "chạm để bỏ ra". Key món khác key nhóm.
+- **Chơi (SK-071 bước 2, 29/11, nháp AI):** bài 2, 3, 4, 6 là `sort_into_groups` (xếp vào giỏ, chế độ từng giỏ một): 2–3 giỏ, 4–6 thẻ, không món bẫy, mọi giỏ và thẻ có ảnh chụp, mọi thẻ có `feedback` ≤ 8 từ EN không chứa chữ của tên giỏ đúng; giỏ dễ thấy nhất mở trước. Bài 1, 5 **chờ SK-080 (`arrange_board/cycle`), không vào gói từ SK-078**; khay cũ để nguyên. Bảng giỏ ở mục "Phần Chơi (giỏ, SK-071)". Đoạn dưới là khuôn khay cũ (lịch sử, còn đúng cho bài 1, 5 tới SK-080).
+- **Chơi (khay cũ, trước 29/11):** một `build_tray`, `capacity: 3`, `success_when: fill_no_limit` (SK-072, 25/11: đạt khi đủ ba món đúng, không cần mỗi nhóm một món; món nhóm `limit` không vào khay), ba nhóm `required` (màu trong `vang_hoe`, `gi_dong`, `cham`, `nau_dat`), một nhóm `limit` màu `do_son`, kệ sáu tới tám món, mỗi món một ảnh, cả kệ ảnh chụp. Không viết `messages.full`, `messages.missing.*`. `messages.start` mời chọn ba món đúng, không nêu tên nhóm; `prompt`, `balanced` đúng cả khi ba món cùng một nhóm; `has_limited` nói lý do, không nói "chạm để bỏ ra". Key món khác key nhóm.
 - **Quiz:** sáu câu, DOK 1·1·1·2·2·2; câu 6 là câu misconception `true_false` Sai. Bài 1–5 ba format (`single_choice` q1, q5; `true_false` q2, q3, q6; `order_sequence` q4 ba thẻ); bài 6 hai format (`single_choice` q1, q4; `true_false` q2, q3, q5, q6).
 - **Hình câu `single_choice` và `order_sequence`:** hàng rào tre trung tính `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`, vì app Explorer ẩn hình câu hỏi khi mọi lựa chọn có hình (SK-043). `prompt` phải tự đủ nghĩa khi chỉ nghe.
 - **Từ vựng:** bốn từ mỗi bài, hai hoặc ba `core` (vào `word_list`), còn lại `extra`.
@@ -269,11 +326,11 @@ Key ảnh gốc là bắt buộc: bài phụ trách đặt đúng key, `alt` và
 | `chuoi-thuc-an/chuoi-thuc-an-la-gi` `w2` | A mouse on the ground · Con chuột trên mặt đất | 6 (q4) |
 | `sinh-vat-song-o-dau/vat-song-hay-khong-song` `tray_car`, `explore_plants` | A red toy car · Chiếc ô tô đồ chơi màu đỏ; Young plants in the soil · Cây non mọc trên đất | 1 (w1, q5); 5 (tray); 6 (tray, q1) |
 | `sinh-vat-song-o-dau/dang-song-da-chet-chua-tung-song` `tray_marble` | Glass marbles · Những viên bi thuỷ tinh | 5 (tray) |
-| `cay-quanh-em/cay-moc-len-tu-hat` `explore_big_tree`, `explore_seeds`, `explore_jackfruit_seeds`, `tray_seedling` | A big mango tree · Cây xoài to; Small green beans · Đậu xanh nhỏ; Big jackfruit seeds · Những hạt mít to; A young bean plant in the soil · Cây đậu con trên đất | 1 (w2; q5 dùng ảnh mới `q5_mango`, cây non mới trồng, từ 19/11); 5 (Học, tray, q1, q4, q6, từ) |
+| `cay-quanh-em/cay-moc-len-tu-hat` `explore_big_tree`, `explore_seeds`, `explore_jackfruit_seeds`, `tray_seedling` | A big mango tree · Cây xoài to; Small mung beans · Đậu xanh nhỏ; Big jackfruit seeds · Những hạt mít to; A young bean plant in the soil · Cây đậu con trên đất | 1 (w2; q5 dùng ảnh mới `q5_mango`, cây non mới trồng, từ 19/11); 5 (Học, tray, q1, q4, q6, từ) |
 | `cay-quanh-em/cay-co-hoa-re-than-la-hoa` `tray_bud` | Closed yellow petals on a vine · Cánh vàng còn khép trên dây bí | 5 (w1) |
 | `cay-quanh-em/rau-qua-ta-an-la-phan-nao-cua-cay` `explore_eat_roots`, `explore_eat_leaves` | Carrots with green leaves · Cà rốt còn lá xanh; A bunch of water spinach · Bó rau muống | 5 (q5) |
 | `co-the-cua-em/nem-va-so` `tray_green_mango` | A green mango · Quả xoài xanh | 5 (q5) |
-| `thoi-tiet-va-cac-mua/thoi-tiet-hom-nay` `tray_ball` | Colourful rubber balls · Những quả bóng cao su nhiều màu | 6 (tray) |
+| `thoi-tiet-va-cac-mua/thoi-tiet-hom-nay` `tray_ball` | Colourful rubber balls · Những quả bóng cao su nhiều màu | ~~6 (tray)~~ không còn dùng từ SK-071 bước 2 (29/11) |
 | Discoverer `khung-long/khung-long-la-gi` `w3_cat`, `w3_hen`, `q4_frog` | A cat on a step · Con mèo trên bậc thềm; A hen in a yard · Con gà mái trong sân; A frog seen from the front · Con ếch nhìn từ phía trước | 1 (tray, q1); 2 (w1, q5); 4 (w1, q6, phần ghép); 6 (q6). **Chép mục** (`same_as` không sang nhóm tuổi khác), như *Gọi tên và nhóm động vật* đã làm |
 | Discoverer `khung-long/trai-dat-rat-lau-ve-truoc` `w1_buffalo`, `q6` | A water buffalo · Con trâu; A toy dinosaur on a table · Khủng long đồ chơi trên bàn | 2 (q5); 1 (tray). Chép mục |
 | Discoverer `ho-hap/vi-sao-ta-phai-tho` `tray_sparrow`, `w1_water`, `w1`, `w1_stone` | A sparrow on a branch · Chim sẻ đậu trên cành; A glass of water · Cốc nước; Wind blowing over a rice field · Gió thổi trên cánh đồng lúa; A smooth stone · Hòn đá cuội | 3 (w1); 6 (tray `w1_water`, q1, q4; `w1` ruộng lúa không còn dùng từ 19/11: `tray_wind` và từ `air` dùng ảnh mới khăn phơi bay trong gió); 5 (tray `w1_stone`). Chép mục |
@@ -296,7 +353,7 @@ Key ảnh gốc là bắt buộc: bài phụ trách đặt đúng key, `alt` và
 | 1 | w1 "A toy car grows bigger and bigger." | Sai |
 | 1 | w2 "A big mango tree grew from a seed." | Đúng |
 | 1 | q2 "A puppy grows into a big dog." | Đúng |
-| 1 | q3 "Puppies are born with their eyes open." | Sai |
+| 1 | q3 "Newborn puppies start a new life cycle." (E2 29/11 tối; trước "Puppies are born with their eyes open.", Sai) | Đúng |
 | 1 | q6 `life_cycle_two_stages` "Animals are only babies or grown-ups." | Sai |
 | 2 | q2 "A calf grows into a buffalo." | Đúng |
 | 2 | q3 "A piglet hatches from an egg." | Sai |
@@ -312,6 +369,7 @@ Key ảnh gốc là bắt buộc: bài phụ trách đặt đúng key, `alt` và
 | 5 | w1 "A bud opens into a flower." | Đúng |
 | 5 | q2 "Bean flowers turn into pods." | Đúng |
 | 5 | q3 "Old bean plants stay green forever." | Sai |
+| 5 | q4 "A bean plant grows big before it flowers." (E2 29/11 tối; thay `order_sequence`) | Đúng |
 | 5 | q6 `seeds_not_from_plants` "Seeds just come from the soil." | Sai |
 | 6 | w1 "Old bean plants dry and turn brown." | Đúng |
 | 6 | w2 "An old dog was born old." | Sai |
@@ -333,7 +391,7 @@ Key ảnh gốc là bắt buộc: bài phụ trách đặt đúng key, `alt` và
 | 2 | q4 | em bé (`q4_baby`), trẻ em (`q4_child`), người lớn (`q4_adult`) | Ba hình vẽ; không xếp người già ở thẻ cuối (SK-053) |
 | 3 | q4 | trứng vịt (`q4_egg`), vịt con (`q4_ducklings`), vịt lớn (`q4_duck`) | Ba ảnh chụp; khác câu trứng gà, gà con, gà mái của *Gọi tên và nhóm động vật* bài 3 |
 | 4 | q4 | sâu (`q4_caterpillar`), nhộng (`q4_chrysalis`), bướm (`q4_butterfly`) | Ba ảnh *Pieris rapae*; khác câu trứng ếch, nòng nọc, ếch của *Gọi tên và nhóm động vật* bài 4 |
-| 5 | q4 | hạt đậu (`q4_seeds`), cây đậu con (`q4_seedling`), cây đậu ra hoa (`q4_flowers`) | Ba ảnh chụp; khác câu hạt, hạt nảy mầm, cây con (ba hình vẽ) của *Cây quanh em* bài 1 |
+| 5 | ~~q4~~ | *(bỏ E2 29/11 tối: nằm trọn trong bảng ráp `cycle` năm ô; q4 nay `true_false`)* hạt đậu (`q4_seeds`), cây đậu con (`q4_seedling`), cây đậu ra hoa (`q4_flowers`) | Ba ảnh chụp |
 
 - Mọi câu bắt đầu từ chặng sinh ra hay vừa nở (SK-053), `prompt` nêu thẻ đầu, `hint` chỉ nhắc một đầu.
 
@@ -351,7 +409,25 @@ Key ảnh gốc là bắt buộc: bài phụ trách đặt đúng key, `alt` và
 - Mỗi bài một câu ôn chủ đề khác (theo "Bảng soạn" SK-053) và một câu ôn bài ngay trước; bài 1 chưa có bài trước nên câu thứ hai ôn *Cây quanh em*. Bài 6 (`review`) có ba câu: bài 5, bài 1, và mốc khoảng một tháng (mười hai bài trước: bảy bài *Cây quanh em*, năm bài đầu chủ đề này, ba bài mỗi tuần; *Lớn lên* đứng ngay sau *Cây quanh em* từ 19/11, SK-057).
 - Câu ôn chủ đề khác là câu mới, không chép câu hỏi cũ: bài 2 w1 khác "Which baby drinks milk?" (#1 bài 3 w1) và "A baby buffalo drinks milk." (#1 bài 4 w3); bài 3 w1 khác "Which one lays eggs?" (#1 bài 4 w1); bài 4 không ôn *Chuỗi thức ăn* bài 2 vì câu q1 của bài đó đã hỏi "What is food for a caterpillar?"; bài 5 w1 khác "What comes after the flower?" (#7 bài 5 w1); bài 6 w3 khác "Which part do you breathe with?" (#6 bài 3 q3).
 
-### Phần Chơi sáu bài (`build_tray`)
+### Phần Chơi (giỏ, SK-071)
+
+*(SK-071 bước 2, 29/11, nháp AI; chỗ lệch luật ticket PM chốt qua đêm, Duy xem lại.)*
+
+| Bài | Giỏ, theo thứ tự mở (thẻ) | Ảnh giỏ | Ghi chú |
+| --- | --- | --- | --- |
+| 1 | — | — | **chờ SK-080 (`arrange_board/cycle`)**, khay cũ để nguyên; đề xuất bốn ô chó (sinh ra, lớn lên, có con, già đi) ở dòng `>` đầu mục Chơi |
+| 2 | Drinks milk · Bú sữa (đàn mèo con, mèo con, đàn chó con mới sinh) · Hatches · Nở từ trứng (vịt con, nòng nọc) *(29/11 chiều: tên giỏ rút gọn; chó con thay lợn con đang bú)* | nghé bú (`explore_calf`); ổ trứng gà (#1 bài 3 `explore_eggs`) | lệch: nhóm `limit` "From an egg" thành giỏ; ba nhóm tên loài gộp; thẻ gà con đổi vịt con, bỏ hai thẻ nghé |
+| 3 | Hatches · Nở từ trứng (gà con, rùa biển con, cá con) · Drinks milk · Bú sữa (mèo con, chó con mới sinh) *(29/11 chiều: như bài 2)* | trứng vịt (`q4_egg`); nghé bú (bài 2 `explore_calf`) | lệch: nhóm `limit` "Born, not hatched" thành giỏ; giỏ như bài 2, đảo thứ tự; bỏ thẻ vịt con |
+| 4 | Looks like mum · Giống mẹ (mèo con, đàn lợn con) · Becomes a frog · Sẽ thành ếch (nòng nọc mọc chân, trứng ếch; 29/11 chiều thay ếch con, giống ảnh giỏ) · Becomes a butterfly · Sẽ thành bướm (con sâu, cái nhộng) | trâu mẹ và nghé (`explore_like`); ếch (`q4_frog`); bướm trên hoa (#1 bài 7 `tray_butterfly`) | lệch: sâu, nhộng gộp; nhóm `limit` "Like mum" thành giỏ; nghé đổi lợn con; bỏ thẻ nòng nọc. Lấy lại ý "ếch và bướm" SK-072 làm mất |
+| 5 | — | — | **chờ SK-080 (`arrange_board/cycle`)**, khay cũ để nguyên; đề xuất năm ô cây đậu ở dòng `>` đầu mục Chơi |
+| 6 | Food · Thức ăn (cỏ tươi, nải chuối) · Water · Nước (cái ao) · Air · Không khí (quả bóng bay) | bàn tay rải thóc cho gà (*Chuỗi thức ăn* bài 1 `explore_fed`; E2 29/11 tối, trước là trâu gặm cỏ, chứa cỏ của thẻ); cốc nước (thẻ cũ); khăn phơi (`tray_wind`, thẻ cũ) | theo luật: ba nhóm `required`; bỏ nhóm "Toys". Lấy lại ý "đủ ba thứ" SK-072 làm mất |
+
+- Bài 2 và 3 dùng cùng hai tên giỏ, đảo thứ tự mở, giữ ý cũ "bẫy ngược nhau để bé so hai cách bắt đầu cuộc đời". Tên giỏ VI "Bú sữa" (không "Bú sữa mẹ") để câu `feedback` nói được "mèo mẹ", "lợn mẹ".
+- Bài 4: ảnh giỏ ếch, bướm là con lớn mà thẻ sẽ thành, khác loài với thẻ (ếch khác loài theo ghi chú designer 19/11; bướm giỏ không phải bướm cải trắng, designer kiểm) và trông khác hẳn thẻ. Bé chỉ xếp được khi biết con non đổi hình dạng: đó là ý của bài.
+- Khoá giữ vì chỗ khác trỏ: `tray_turtles` (bài 3, *Núi, sông và biển* bài 5 và Discoverer *Đại dương* bài 6 trỏ), `tray_chrysalis`, `tray_tadpole_legs`, `tray_froglet` (bài 4, từ vựng, câu q4, hình ghép), `tray_wind` (bài 6, nay là khoá giỏ; từ `air` trỏ), `tray_tomato` (bài 5, khay chưa đổi). Bài 1 vẫn trỏ `tray_rubber_duck` của #1 bài 5 (khối đã bỏ; xem dòng `>` đầu mục Chơi bài 1).
+- Bảng khay dưới là **lịch sử trước 29/11**; vẫn đúng cho bài 1, 5 tới khi SK-080 soạn lại.
+
+### Phần Chơi sáu bài (`build_tray`, lịch sử trước 29/11)
 
 | Bài | Lệnh | Nhóm bắt buộc (món) · màu | Nhóm `limit` (món bẫy) |
 | --- | --- | --- | --- |

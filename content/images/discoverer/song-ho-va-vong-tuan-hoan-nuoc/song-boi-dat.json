@@ -5,6 +5,21 @@
       "same_as": "explore_recall",
       "lesson": "song-ho-va-vong-tuan-hoan-nuoc/thac-nuoc-va-hem-nui"
     },
+    "w1.w1_chalk": {
+      "same_as": "vocab.chalk",
+      "lesson": "da-va-dat/da-nao-cung-hon",
+      "note": "SK-081 R5 (content-editor 29/11, nháp): cùng ảnh, cùng khung lựa chọn câu q3 bài 2. Dev 29/11 tối: trỏ thẳng chỗ gốc (q3.q3_chalk bài 2 đã là same_as sang da-va-dat; same_as chỉ đi được một bước sang bài khác)."
+    },
+    "w1.w1_granite": {
+      "same_as": "vocab.granite",
+      "lesson": "da-va-dat/nhin-ky-cac-loai-da",
+      "note": "SK-081 R5 (content-editor 29/11, nháp): cùng ảnh, cùng khung lựa chọn câu q3 bài 2. Dev 29/11 tối: trỏ thẳng chỗ gốc (q3.q3_granite bài 2 đã là same_as sang da-va-dat; same_as chỉ đi được một bước sang bài khác)."
+    },
+    "w1.w1_basalt": {
+      "same_as": "q3.q3_basalt",
+      "lesson": "song-ho-va-vong-tuan-hoan-nuoc/thac-nuoc-va-hem-nui",
+      "note": "SK-081 R5 (content-editor 29/11, nháp): cùng ảnh ghép, cùng khung lựa chọn câu q3 bài 2."
+    },
     "w2": {
       "own": {
         "file": "content/images/own/song-ho-va-vong-tuan-hoan-nuoc/song-boi-dat.w2.jpg",
@@ -56,28 +71,6 @@
       "license": "CC BY 2.0",
       "license_url": "https://creativecommons.org/licenses/by/2.0",
       "note": "SK-068 (designer 24/11). Louisiana Sea Grant (CC BY 2.0), châu thổ Wax Lake, Mỹ, chụp từ máy bay; khung dọc. Câu tả ảnh thật: \"A brown river splitting into many branches as it reaches the sea\" · \"Sông nâu chia nhiều nhánh khi ra tới biển\"."
-    },
-    "tray.tray_sandbar": {
-      "same_as": "learn.explore.explore_settle"
-    },
-    "tray.tray_rapids": {
-      "same_as": "explore_signs",
-      "lesson": "nuoc-doi-dang/khong-khi-o-quanh-ta"
-    },
-    "tray.tray_dunes": {
-      "same_as": "tray_sand",
-      "lesson": "nuoc-doi-dang/the-ran-long-va-khi"
-    },
-    "tray.tray_delta": {
-      "same_as": "reward.delta_card"
-    },
-    "tray.tray_mountain_stream": {
-      "same_as": "explore_around",
-      "lesson": "nuoc-doi-dang/the-ran-long-va-khi"
-    },
-    "tray.tray_volcano": {
-      "same_as": "explore_erupt",
-      "lesson": "be-mat-trai-dat/nui-lua"
     },
     "q1": {
       "same_as": "learn.explore.explore_recall"
@@ -236,6 +229,86 @@
         "height": 0.9
       },
       "note": "SK-068 (designer 24/11). Louisiana Sea Grant (CC BY 2.0), Wax Lake Pass. Cắt bỏ mép cửa sổ máy bay ở góc trên trái. Câu tả ảnh thật: \"Brown river channels around new muddy land\" · \"Các nhánh sông nâu quanh bãi bùn mới\"."
+    },
+    "arrange.arrange_carry": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Boulder_Canyon_Trail,_looking_back_up_trail_towards_Boulder_Basin_and_Palamino_Mountain_(3299555180).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Boulder_Canyon_Trail%2C_looking_back_up_trail_towards_Boulder_Basin_and_Palamino_Mountain_%283299555180%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Boulder Canyon Trail, looking back up trail towards Boulder Basin and Palamino Mountain (3299555180)",
+      "author": "Deborah Lee Soltesz from Flagstaff, AZ",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0.1813,
+        "top": 0.15,
+        "width": 0.6375,
+        "height": 0.85
+      },
+      "note": "Designer 29/11 chiều (SK-080): thẻ ráp hình, crop vuông 1:1 (lòng suối đá cuội, giữ một dải trời) từ ảnh của nuoc-doi-dang/the-ran-long-va-khi learn.explore.explore_around; ghi đủ nguồn vì same_as không mang crop riêng."
+    },
+    "arrange.arrange_slow": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:A_Meandering_River_in_Costa_Rica_-_aerial_photo.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/ad/A_Meandering_River_in_Costa_Rica_-_aerial_photo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "A Meandering River in Costa Rica - aerial photo",
+      "author": "Luke Jones (Accretion Disc on Flickr) https://www.flickr.com/photos/befuddledsenses/",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.252,
+        "top": 0.3,
+        "width": 0.5249,
+        "height": 0.7
+      },
+      "note": "Designer 29/11 chiều (SK-080): thẻ ráp hình, crop vuông 1:1 (khúc sông uốn ở giữa khung) từ ảnh của song-ho-va-vong-tuan-hoan-nuoc/song-bat-dau-tu-dau learn.explore.explore_recall; ghi đủ nguồn vì same_as không mang crop riêng."
+    },
+    "arrange.arrange_settle": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Meandering_river_aerial_photography.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/47/Meandering_river_aerial_photography.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Meandering river aerial photography",
+      "author": "Hillebrand Steve, U.S. Fish and Wildlife Service",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Meandering_river_aerial_photography.jpg",
+      "crop": {
+        "left": 0.25,
+        "top": 0,
+        "width": 0.666,
+        "height": 1
+      },
+      "note": "Designer 29/11 chiều (SK-080): thẻ ráp hình, crop vuông 1:1 (bãi cát lắng trong khúc sông ở giữa) từ ảnh của song-ho-va-vong-tuan-hoan-nuoc/song-boi-dat learn.explore.explore_settle; ghi đủ nguồn vì same_as không mang crop riêng."
+    },
+    "arrange.arrange_pile": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Elwha_river_mouth_coast_delta_restoration_project_science_aerial_NPS_photo_2005_(17325108891).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/11/Elwha_river_mouth_coast_delta_restoration_project_science_aerial_NPS_photo_2005_%2817325108891%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "A river flowing into the sea",
+      "author": "Olympic National Park",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Elwha_river_mouth_coast_delta_restoration_project_science_aerial_NPS_photo_2005_(17325108891).jpg",
+      "crop": {
+        "left": 0.214,
+        "top": 0.281,
+        "width": 0.4795,
+        "height": 0.719
+      },
+      "note": "Designer 29/11 chiều (SK-080): thẻ ráp hình, crop vuông 1:1 (doi cát cửa sông ở giữa) từ ảnh của song-ho-va-vong-tuan-hoan-nuoc/song-bat-dau-tu-dau vocab.river_mouth; ghi đủ nguồn vì same_as không mang crop riêng."
+    },
+    "arrange.arrange_delta": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sea_Grant_-_Wax_Lake_Pass.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/55/Sea_Grant_-_Wax_Lake_Pass.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Sea Grant - Wax Lake Pass",
+      "author": "Louisiana Sea Grant",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.2088,
+        "top": 0.1,
+        "width": 0.6586,
+        "height": 0.9
+      },
+      "note": "Designer 29/11 chiều (SK-080): thẻ ráp hình, crop vuông 1:1 (các nhánh châu thổ ở giữa) từ ảnh của song-ho-va-vong-tuan-hoan-nuoc/song-boi-dat reward.delta_card; ghi đủ nguồn vì same_as không mang crop riêng."
     }
   }
 }

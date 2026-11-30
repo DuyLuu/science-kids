@@ -161,8 +161,14 @@
       "note": "SK-063 (designer 22/11): chép mục `q1.q1_owl` của Explorer `chuoi-thuc-an/con-vat-kiem-an-the-nao` (same_as chỉ trỏ được trong cùng nhóm tuổi). Mục cắt 5:2 của Explorer (thẻ ba lựa chọn)."
     },
     "q1.q1_butterfly": {
-      "same_as": "tray.tray_butterfly",
-      "lesson": "nao-bo-va-giac-quan/giac-quan-gui-tin-ve-nao"
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Butterfly_on_a_flower_-_Bergen,_Norway.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/03/Butterfly_on_a_flower_-_Bergen%2C_Norway.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Butterfly on a flower - Bergen, Norway",
+      "author": "TimOve",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "note": "SK-071/SK-079 (designer 29/11): nơi giữ brief gốc; chép mục ảnh đang trỏ ({\"same_as\":\"tray.tray_butterfly\",\"lesson\":\"nao-bo-va-giac-quan/giac-quan-gui-tin-ve-nao\"}), cùng ảnh, cùng crop, để chỗ khác same_as về đây."
     },
     "q2": {
       "same_as": "w3.w3_cat",
@@ -311,8 +317,7 @@
       "note": "SK-063 (designer 22/11, sửa theo content-editor): rắn lục mép trắng (Trimeresurus albolabris, loài rắn lục có hố cảm nhiệt, có ở Việt Nam) cuộn tròn nằm yên trên lá, ban ngày, thấy cả con; miệng khép, không nanh, không con mồi, không người, không chữ. Thay ảnh rắn roi Philippines (Dendrelaphis) chép từ Explorer chim-va-bo-sat q5, loài đó không có hố cảm nhiệt. Khác ảnh đầu rắn đuôi chuông của ô explore_special. Crop 5:2 lấy trọn vòng cuộn. Giấy phép kiểm ở trang gốc (Commons API): CC BY 4.0."
     },
     "q5.q5_butterfly": {
-      "same_as": "tray.tray_butterfly",
-      "lesson": "nao-bo-va-giac-quan/giac-quan-gui-tin-ve-nao"
+      "same_as": "q1.q1_butterfly"
     },
     "q6": {
       "source": "Wikimedia Commons",
@@ -360,6 +365,12 @@
         "height": 0.7
       },
       "note": "SK-063 (designer 22/11): cá trê (Clarias batrachus, walking catfish) nằm sát đáy sỏi trong bể nước trong, nhìn nghiêng, thấy rõ những sợi râu dài quanh miệng; không lưới, móc câu, tay người, không chữ. Crop vuông lấy đầu, râu và nửa thân trước (thẻ thưởng). Giấy phép kiểm ở trang gốc (Commons API): CC0."
+    },
+    "tray.tray_smell": {
+      "same_as": "q3.q3_bear"
+    },
+    "tray.tray_dark": {
+      "same_as": "q1"
     }
   }
 }

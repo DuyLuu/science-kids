@@ -97,7 +97,7 @@
       "same_as": "reward.whale",
       "lesson": "ho-hap/vi-sao-ta-phai-tho"
     },
-    "tray.tray_frog": {
+    "tray.tray_skin": {
       "same_as": "tray.tray_frog",
       "lesson": "khung-long/trai-dat-rat-lau-ve-truoc"
     },
@@ -362,6 +362,26 @@
         "height": 0.85
       },
       "note": "SK-063 (designer 22/11): cá thòi lòi đốm vàng (Periophthalmus chrysospilos) trên bãi bùn ướt, hai vây ngực chống trên bùn, mắt lồi trên đỉnh đầu, chụp ngang tầm thấp; không người, không chữ. Crop vuông cho thẻ thưởng. Giấy phép kiểm ở trang gốc (Commons API): CC BY 4.0."
+    },
+    "tray.tray_gills": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Common_Carp_(Cyprinus_carpio)_(51022534501).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/60/Common_Carp_%28Cyprinus_carpio%29_%2851022534501%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Common carp, head and gill cover",
+      "author": "USFWS Mountain Prairie",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Common_Carp_(Cyprinus_carpio)_(51022534501).jpg",
+      "crop": {
+        "left": 0,
+        "top": 0,
+        "width": 0.6667,
+        "height": 1
+      },
+      "note": "SK-071 (designer 29/11): brief dùng lại `q2_gills`; lấy bản cắt vuông có sẵn của cùng ảnh (explorer/goi-ten-va-nhom-dong-vat/ca-va-luong-cu explore_gills, 1024×768) vì bản của `q2_gills` lệch khung vuông hoặc nhỏ dưới 600 px. Chép mục vì same_as không sang được nhóm tuổi khác."
+    },
+    "tray.tray_holes": {
+      "same_as": "q1.q1_butterfly",
+      "lesson": "nao-bo-va-giac-quan/giac-quan-cua-con-vat"
     }
   }
 }

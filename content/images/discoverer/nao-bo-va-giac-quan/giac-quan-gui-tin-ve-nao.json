@@ -319,6 +319,18 @@
     },
     "reward.tongue_card": {
       "same_as": "q1.q1_tongue"
+    },
+    "tray.tray_ears": {
+      "same_as": "w1.w1_ear",
+      "lesson": "nao-bo-va-giac-quan/nao-dieu-khien-co-the"
+    },
+    "tray.tray_nose": {
+      "same_as": "tray.tray_nose",
+      "lesson": "ho-hap/duong-di-cua-khong-khi"
+    },
+    "tray.tray_skin": {
+      "same_as": "q5.q5_hand",
+      "lesson": "nao-bo-va-giac-quan/day-than-kinh-truyen-tin"
     }
   }
 }

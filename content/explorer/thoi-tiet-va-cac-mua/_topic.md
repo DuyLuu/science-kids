@@ -45,7 +45,7 @@ statement.en: Flowers bloom only in spring.
 statement.vi: Hoa chỉ nở vào mùa xuân.
 correction.en: Flame tree flowers bloom in summer.
 correction.vi: Hoa phượng nở vào mùa hè.
-note: Key ở bảng "Phạm vi" của SK-050. Dạy ở bài 2: ô Học Summer (câu chính "Flame trees bloom red in summer."), kệ Chơi (nhóm Hoa có cả hoa đào, hoa phượng, hoa sen), câu q6 gắn key (Sai, hình hoa phượng `explore_summer`). Không dùng phương án `summer_always_sunny`: bài 1 đã có câu nắng, mưa; câu hoa gắn với dấu hiệu Việt Nam rõ hơn. Nháp AI 17/11/2026.
+note: Key ở bảng "Phạm vi" của SK-050. Dạy ở bài 2: ô Học Summer (câu chính "Flame trees bloom red in summer."), Chơi (SK-071, 29/11: giỏ "Spring" và "Summer"; hoa phượng, hoa sen phải vào giỏ hè, `done` nói "Both spring and summer have flowers."; trước là nhóm Hoa có cả hoa đào, hoa phượng, hoa sen ở kệ), câu q6 gắn key (Sai, hình hoa phượng `explore_summer`). Không dùng phương án `summer_always_sunny`: bài 1 đã có câu nắng, mưa; câu hoa gắn với dấu hiệu Việt Nam rõ hơn. Nháp AI 17/11/2026.
 > [CẦN KIỂM] Nguồn: PM 17/11; tranh, bài hát thiếu nhi gắn hoa với mùa xuân ("mùa xuân, trăm hoa đua nở"). Hoa phượng nở vào mùa hè ở cả hai miền.
 
 ### winter_means_snow
@@ -83,6 +83,62 @@ correction.en: The weather changes with the seasons.
 correction.vi: Thời tiết thay đổi theo mùa.
 note: Key ở bảng "Phạm vi" của SK-050. Dạy ở bài 6: ý chính một, bốn ô Học, câu q6 gắn key (Sai, hình ghép bốn mùa `explore_seasons`). Không dùng `seasons_come_once` (ý "mùa quay lại" đã có ở câu q2 Đúng của bài). Nháp AI 17/11/2026.
 > [CẦN KIỂM] Nguồn: ý chính của hai unit Year 1 (mục tiêu bắt buộc "quan sát thay đổi qua bốn mùa"); kinh nghiệm phổ thông.
+
+## Lộ trình
+
+> SK-081 (content-editor 29/11 tối, nháp AI; kế hoạch `docs/explorer-device-plan.md` E1a). Bảng ghi **theo bài thật** (đọc file bài 29/11 tối). Bậc 1 · 1 · 2 · 2 · 2 · 4.
+> Cảnh báo còn lại, có lý do: (1) `topic_play_variety`: 2 dạng (giỏ, `cycle`), dưới 3; (2) `topic_play_repeat` bài 1–2, 2–3, 3–4 (giỏ, nhóm cảnh báo giỏ Duy đã chấp nhận) và **bài 5–6 cùng `cycle`** (vòng mười hai tháng, vòng bốn mùa: hai hình tư duy vòng của chủ đề; đổi một bài sang dạng khác cần `axis` hay `table` của SK-080 đợt 2). PM xem cặp 5–6 có cùng mức chấp nhận như giỏ không.
+> Cách đọc bậc giỏ Explorer như Explorer #1 bài 1 (từng giỏ một: số giỏ không tự làm tăng bậc).
+> Sửa dãy Quiz 29/11 tối: bài 6 câu q3 SC → TF (bài 5–6 trước cùng dãy SC · TF · SC · OS · SC · TF).
+
+### 01-thoi-tiet-hom-nay
+thinking_tool: cluster
+play: sort_into_groups/one_group
+q5: true_false
+q6: true_false
+tier: 1
+> 3 giỏ Nắng · Mưa · Lạnh, 5 thẻ (nón lá, áo cộc tay; áo mưa, ủng; khăn len); câu 5 TF. Theo bảng là bậc 3; ghi 1 vì bài mở đầu, đồ dùng quen theo thời tiết (ngoại lệ như Explorer #1 bài 1).
+
+### 02-mua-xuan-va-mua-he
+thinking_tool: cluster
+play: sort_into_groups/one_group
+q5: single_choice
+q6: true_false
+tier: 1
+> 2 giỏ Mùa xuân · Mùa hè, 5 thẻ (hoa đào, bánh chưng; hoa phượng, hoa sen, ve sầu); câu 5 SC.
+
+### 03-mua-thu-va-mua-dong
+thinking_tool: cluster
+play: sort_into_groups/one_group
+q5: single_choice
+q6: true_false
+tier: 2
+> 2 giỏ Trời lạnh · Trời nóng, 6 thẻ (mũ len, khăn len, chăn bông; nón lá, quạt nan, áo cộc tay); câu 5 SC.
+
+### 04-mua-mua-va-mua-kho
+thinking_tool: cluster
+play: sort_into_groups/one_group
+q5: true_false
+q6: true_false
+tier: 2
+> 2 giỏ Mùa khô · Mùa mưa, 4 thẻ gần nhau hơn (nón lá, bình tưới cây; áo mưa, ủng); câu 5 TF.
+
+### 05-muoi-hai-thang
+thinking_tool: feedback_loop
+play: arrange_board/cycle
+q5: single_choice
+q6: true_false
+tier: 2
+> `cycle` 4 ô, ô mốc Tết, 3 thẻ bé đặt (nghỉ hè, khai giảng, mùa đông); câu 5 SC. Bậc 2 (3 thẻ có mốc, nội dung là mười hai tháng, khó hơn bài 1–2).
+
+### 06-mua-lai-ve
+thinking_tool: feedback_loop
+play: arrange_board/cycle
+q5: single_choice
+q6: true_false
+tier: 4
+capstone: true
+> Ráp hình lớn: `cycle` vòng bốn mùa, ô mốc Mùa xuân, 3 thẻ bé đặt (hè, thu, đông), thẻ lấy từ bài 1, 2, 3 (hoa phượng, lá vàng, áo khoác). Lệch bảng bậc (bậc 4 Explorer: "4 thẻ ráp"): vòng bốn mùa chỉ có bốn ô và `cycle` cần một ô mốc, nên còn ba thẻ (ghi ở dòng `>` mục Chơi của bài; PM xem bậc). Câu q3 đổi SC → TF 29/11 tối.
 
 ## Ghi chú
 
@@ -216,6 +272,7 @@ note: Key ở bảng "Phạm vi" của SK-050. Dạy ở bài 6: ý chính một
 - **Khởi động:** hai hoặc ba câu, DOK 1, chỉ `single_choice` hai lựa chọn và `true_false`. Mỗi câu `recall_from.kind: lesson` và `recall_from.lesson` đúng như mục Khởi động. Mọi câu có hình ở câu hỏi; mọi lựa chọn có hình.
 - **Học:** một `explore_groups` bốn ô (`prompt` "Tap each picture" · "Chạm từng hình", `complete_when: all_seen`), mỗi ô một câu chính và ba ví dụ; một `word_list` (`title` "New words" · "Từ mới") gồm đúng các từ `core`. Không `sentence_card`. Câu chính ô Học gọi tên vật, không mở đầu bằng "It".
 - **Chơi:** một `build_tray`, `capacity: 3`, `success_when: fill_no_limit` (SK-072, 25/11: đạt khi đủ ba món đúng, không cần mỗi nhóm một món; món nhóm `limit` không vào khay), ba nhóm `required`, một nhóm `limit` màu `do_son` (nhóm `required` chọn trong `vang_hoe`, `gi_dong`, `cham`, `nau_dat`), kệ bảy hoặc tám món, mỗi món một ảnh. Không viết `messages.full`, `messages.missing.*`. `messages.start` mời chọn ba món đúng, không nêu tên nhóm; `prompt`, `balanced` đúng cả khi ba món cùng một nhóm; `has_limited` nói lý do, không nói "chạm để bỏ ra". Key món khác key nhóm.
+  - **SK-071 bước 2 (29/11, nháp AI; thay đoạn trên và đoạn SK-072 ngay dưới, giữ làm lịch sử):** Chơi Explorer là `sort_into_groups`, chế độ từng giỏ một (rules `explorer.play_mode`). Bài 1 đến 4 có hai hoặc ba giỏ, bốn tới sáu thẻ, không món bẫy, không nhóm `limit`; mỗi thẻ có `feedback` ≤ tám từ EN không gọi tên giỏ đúng; ảnh giỏ khác thẻ. Bài 5, 6 **chờ SK-080 (`arrange_board/cycle`), không vào gói từ SK-078**: khay cũ để nguyên làm nguồn. Giỏ từng bài ở mục "Phần Chơi (giỏ, SK-071)".
   - SK-072, bài mất một phần ý khi bỏ "đủ nhóm": bài 1 (đồ cho cả nắng, mưa, lạnh), bài 5 (có thể không chọn món nghỉ hè), bài 6 (đồ cho cả ba mùa). Bài 2, 3, 4 giữ ý chính (bài 4: kệ có hai món mùa mưa, hai món mùa khô, bộ ba nào cũng đủ hai mùa). Lệnh và `balanced` bài 1, 5, 6 đổi: bài 1 "Pick three things for the weather" · "Chọn ba món hợp với thời tiết", `balanced` "Great! We dress for the weather."; bài 5 "Pick three things for special times" · "Chọn ba món cho những dịp đặc biệt", `balanced` "Great! These are for special times of year."; bài 6 "Pick three things for the seasons" · "Chọn ba món hợp với các mùa", `balanced` "Great! We dress to suit each season.".
 - **Quiz:** sáu câu, DOK 1·1·1·2·2·2, đúng theo mục Khung Quiz. Bài 1, 2, 4 hai format (`single_choice`, `true_false`); bài 3, 5, 6 ba format (thêm `order_sequence` ở q4). Bài 4 q4 đổi từ `order_sequence` sang `single_choice` 18/11 (phiên chính): không có ba ảnh mây đen, mưa, vũng nước cùng một cảnh hợp luật.
 - **Hình câu `single_choice` và `order_sequence`:** hàng rào tre trung tính `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha` `w1` (`alt` "A bamboo fence in a garden" · "Hàng rào tre trước khu vườn"; từ khoá "village garden bamboo fence grass"), vì app Explorer ẩn hình câu hỏi khi mọi lựa chọn có hình (SK-043). `prompt` phải tự đủ nghĩa khi chỉ nghe.
@@ -544,7 +601,24 @@ Thứ tự đúng của các câu `order_sequence` (mỗi câu đúng một th�
 - Câu ôn chủ đề trước là câu mới, không chép câu hỏi cũ: bài 1 w2 khác "Every bird can fly." của #1 bài 4 w2 (nói về một con vật bé nhìn thấy); bài 2 w2 không chép #2 bài 5 q1 ("Which plant grows in a pond?"); bài 4 w2 viết lại câu chính ô `explore_dry`; bài 6 w3 khác "A buffalo eats meat." của #1 bài 8 w3.
 - Bài 4 w2 nối xavan với miền Nam bằng ý "mùa khô" (không nói "miền Nam giống xavan").
 
-### Phần Chơi sáu bài (`build_tray`)
+### Phần Chơi (giỏ, SK-071)
+
+*(SK-071 bước 2, 29/11, nháp AI; chỗ lệch luật ticket PM chốt qua đêm, Duy xem lại.)* Giỏ theo thứ tự mở (chế độ từng giỏ một).
+
+| Bài | Giỏ (thẻ) · màu · ảnh giỏ | Ghi chú |
+| --- | --- | --- |
+| 1 | Sunny · Trời nắng (nón lá, áo cộc tay) `vang_hoe` · đường nắng `explore_dry_season` bài 4; Rainy · Trời mưa (áo mưa, ủng cao su) `cham` · phố mưa `explore_rainy_season` bài 4; Cold · Trời lạnh (khăn len) `nau_dat` · áo phao `explore_cold` | Theo luật (ba nhóm `required`). Bỏ bẫy gối, quả bóng; thẻ áo khoác thành ảnh giỏ. Giỏ nắng mở trước giỏ mưa vì nón lá cũng dùng khi mưa |
+| 2 | Spring · Mùa xuân (hoa đào, bánh chưng) `vang_hoe` · **ảnh mới** cây ra lộc non (29/11 chiều; tạm chép cây anh đào Discoverer *Hệ Mặt Trời* bài 2; cành đào thành thẻ lại, hết lệch "chia đều"); Summer · Mùa hè (hoa phượng, hoa sen, con ve) `nau_dat` · bãi biển `goi-ten-va-nhom-dong-vat/oc-bach-tuoc-va-con-vat-bien` `q3` | Lệch: giỏ theo mùa thay "Flowers / Animal / Tet food" (sửa `flowers_only_in_spring`); lệch "chia đều" (một và ba); bỏ bẫy áo khoác, khăn len |
+| 3 | Cold days · Ngày lạnh (mũ len, khăn len, chăn bông) `nau_dat` · áo phao `explore_cold` bài 1; Hot days · Ngày nóng (nón lá, quạt nan, áo cộc tay) `vang_hoe` · Mặt Trời `explore_sunny` bài 1 | Lệch: ba nhóm đồ ấm gộp, nhóm `limit` "For hot days" thành giỏ (ý chính hai); thẻ áo khoác thành ảnh giỏ |
+| 4 | Dry season · Mùa khô (nón lá, bình tưới cây) `vang_hoe` · Mặt Trời `explore_sunny` bài 1; Rainy season · Mùa mưa (áo mưa, ủng cao su) `cham` · mưa trên nhà gỗ `explore_rainy` bài 1 | Lệch: giỏ theo hai mùa (mục tiêu bài) thay ba việc của đồ vật; bỏ bẫy đồ mùa đông. Giỏ khô mở trước vì nón lá |
+| 5 | (khay cũ để nguyên) | **Chờ SK-080 (`arrange_board/cycle`)**: năm quay vòng; giỏ Tết, Khai giảng không có ảnh giỏ hợp lệ |
+| 6 | (khay cũ để nguyên) | **Chờ SK-080 (`arrange_board/cycle`)**: mùa quay vòng; giỏ theo mùa gần trùng bài 1 |
+
+- `feedback` (bài 1 đến 4): năm tới tám từ EN, không gọi tên giỏ đúng ở cả hai thứ tiếng; câu đồ mưa không nói "dry" · "khô" để khỏi lẫn với giỏ nắng, giỏ khô.
+- Ảnh giỏ: không ảnh nào làm số chỗ trong bài vượt ba; nhiều ảnh ô Học đã đủ ba chỗ trở lên từ trước, nên ảnh giỏ lấy ô Học của bài khác cùng chủ đề (bảng chỗ dùng ở Ghi chú cho hoạ sĩ từng bài).
+- Khoá giữ vì chỗ khác trỏ: bài 1 `tray_ball`, `tray_pillow` không còn là thẻ, designer giữ hai mục ảnh ở bài 1 (dòng `>` cuối khối giỏ bài 1). Các khoá gốc khác (`tray_scarf`, `tray_tshirt`, `tray_raincoat`, `tray_boots` bài 1; `tray_banh_chung`, `tray_cicada` bài 2; `tray_quilt` bài 3; `tray_watering_can` bài 4) vẫn là thẻ.
+
+### Phần Chơi sáu bài (`build_tray`, lịch sử trước 29/11)
 
 | Bài | Lệnh | Nhóm bắt buộc (món) · màu | Nhóm `limit` (món bẫy) |
 | --- | --- | --- | --- |
@@ -670,4 +744,4 @@ Mọi ý chưa chắc có dòng `> [CẦN KIỂM]` ngay dưới; người viết
 5. Bài 5 từ `festival` thay `calendar`: PM xác nhận, hay cho tự vẽ một tờ lịch không chữ số.
 6. ~~Ảnh `q4_yellow` (gốc có tuyết): giữ hay thay.~~ **Đã đóng 18/11:** thay bằng ảnh lá vàng mới, gốc ở bài 3 `q4_yellow`.
 7. Tên EN cần người chuyên môn chốt: flame tree, yellow apricot blossom, blackboard tree, Tet, banh chung.
-8. *(SK-075, 27/11)* Ô "Tet" bài 5 (câu chính, `fact` hoa mai, câu q1, q3, q4, q5, kệ Chơi) vẫn là ví dụ Việt Nam, đứng cạnh nghỉ hè, khai giảng (có ở nhiều nước). Ý chính ba đã thôi nói Tết. Nếu PM muốn đi xa hơn theo G5 (ví dụ ô "New Year" nói chung, Tết là một ví dụ) thì cần đổi nhiều câu và nguồn `fact` mới; content-editor đề xuất **chưa làm** ở SK-075, xem lại ở SK-071 bước 2 khi đổi khay bài 5.
+8. *(SK-075, 27/11)* Ô "Tet" bài 5 (câu chính, `fact` hoa mai, câu q1, q3, q4, q5, kệ Chơi) vẫn là ví dụ Việt Nam, đứng cạnh nghỉ hè, khai giảng (có ở nhiều nước). Ý chính ba đã thôi nói Tết. Nếu PM muốn đi xa hơn theo G5 (ví dụ ô "New Year" nói chung, Tết là một ví dụ) thì cần đổi nhiều câu và nguồn `fact` mới; content-editor đề xuất **chưa làm** ở SK-075, xem lại ở SK-071 bước 2 khi đổi khay bài 5. *(SK-071 bước 2, 29/11: Chơi bài 5 chờ SK-080 `arrange_board/cycle`, không đổi sang giỏ; câu hỏi G5 của ô "Tet" vẫn mở, PM quyết khi soạn lại Chơi bài 5.)*

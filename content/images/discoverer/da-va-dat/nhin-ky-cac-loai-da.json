@@ -342,6 +342,15 @@
       },
       "title": "Pumice floating on water",
       "note": "Designer (agent) 11/11 vẽ bằng SVG, xuất JPEG 1024×768 (Duy 10/11 cho vẽ khi không có ảnh miễn phí hợp lệ); cùng nét hình tự vẽ của các chủ đề trước: màu chuyển nhẹ, bóng mềm, không viền đen, không chữ, không số, không nét mặt người. Không có ảnh đá bọt nổi hợp lệ, rõ nét (Commons 11/11); vẽ mấy hòn đá bọt nổi trong chậu thuỷ tinh, cùng nét cốc nước của bài năm."
+    },
+    "tray.tray_shiny": {
+      "same_as": "q2.q2_grains"
+    },
+    "tray.tray_holes": {
+      "same_as": "q2.q2_holes"
+    },
+    "tray.tray_layers": {
+      "same_as": "q2.q2_layers"
     }
   }
 }

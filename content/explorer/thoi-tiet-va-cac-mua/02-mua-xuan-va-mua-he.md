@@ -8,6 +8,7 @@ est_minutes: 6
 sensitive: false
 archived: false
 ai_draft: true
+thinking_tool: cluster
 ---
 
 ## Tiêu đề
@@ -21,7 +22,7 @@ vi: Em kể được dấu hiệu của mùa xuân và mùa hè.
 > Trạng thái: **nháp do AI soạn (content-editor), chưa duyệt.** Ngày 17/11/2026. Ticket SK-050. Mọi dòng `id:` để trống; chạy `ids` sau `_topic.md` và bài 1.
 > Chủ đề mới, không bám Oak (`_topic.md` mục Nguồn). Ý gộp từ bốn lesson Year 1 cũ (thời tiết mùa xuân, mùa hè; dấu hiệu mùa xuân, mùa hè; độ dài ngày mùa hè): chỉ lấy ý, viết lại bằng dấu hiệu Việt Nam (hoa đào, Tết, lộc non, hoa phượng, con ve).
 > SK-075 (27/11, nháp AI, G1–G5): bài thôi nói theo miền. Ý chung là "có nơi một năm có bốn mùa" (ý chính một, câu chính ô "Four seasons"); bài 4 dạy nơi có mùa mưa, mùa khô. Hoa đào, Tết chỉ còn bên trong ô "Spring" và câu q1, q5, đứng cạnh ví dụ nơi khác (`fact` ô "Four seasons" nói nước Úc, `fact` ô "Spring" nói ong ở vùng ôn đới, `fact` ô "Summer" nói hoa sen). Ý chính hai bỏ hoa đào, Tết. Không tên tháng, không âm lịch, không vì sao có mùa, không vì sao ngày dài.
-> Sửa `flowers_only_in_spring` ở ô Học "Summer" (câu chính hoa phượng, ví dụ hoa sen), kệ Chơi (nhóm Hoa có cả hoa đào, hoa phượng, hoa sen) và câu q6 (gắn key).
+> Sửa `flowers_only_in_spring` ở ô Học "Summer" (câu chính hoa phượng, ví dụ hoa sen), Chơi (SK-071, 29/11: giỏ "Summer" nhận hoa phượng, hoa sen; trước là nhóm Hoa có cả hoa đào, hoa phượng, hoa sen ở kệ) và câu q6 (gắn key).
 
 ## Ý chính
 1.en: Some places have four seasons a year.
@@ -37,7 +38,7 @@ vi: Em kể được dấu hiệu của mùa xuân và mùa hè.
 
 ## Khởi động
 
-> Hai câu (nếp SK-045): w1 ôn bài ngay trước (bài 1, ô "Cloudy"); w2 ôn mốc dài *Sinh vật sống ở đâu?* bài năm (hoa sen sống ở ao), nối với lựa chọn hoa sen ở q1 và nhóm Hoa ở kệ Chơi.
+> Hai câu (nếp SK-045): w1 ôn bài ngay trước (bài 1, ô "Cloudy"); w2 ôn mốc dài *Sinh vật sống ở đâu?* bài năm (hoa sen sống ở ao), nối với lựa chọn hoa sen ở q1 và thẻ hoa sen ở giỏ "Summer" của Chơi (SK-071; trước là nhóm Hoa ở kệ).
 
 ### w1
 id: be3bb5f9-4573-4606-a7af-0ba2328ba0db
@@ -104,7 +105,7 @@ image.alt.vi: Cái ao ở làng quê
 ## Học
 
 > Bốn ô: khung bốn mùa (có nơi một năm có bốn mùa; SK-075 thôi nói "miền Bắc"), rồi ba dấu hiệu nhìn thấy được (hoa đào, lộc non của mùa xuân; hoa phượng của mùa hè).
-> Ô "Summer" mang ý sửa misconception: câu chính hoa phượng, ví dụ ba hoa sen (hai loài hoa nở mùa hè). Ví dụ ba ô "Summer" đổi gợi ý "short, heavy showers" · "có những cơn mưa rào" thành hoa sen (ví dụ không bắt buộc, người viết được tự soạn): hoa sen là món của nhóm Hoa ở kệ Chơi, lựa chọn ở q1 và `feedback_true` ở q6, nên cần dạy trước "sen nở mùa hè".
+> Ô "Summer" mang ý sửa misconception: câu chính hoa phượng, ví dụ ba hoa sen (hai loài hoa nở mùa hè). Ví dụ ba ô "Summer" đổi gợi ý "short, heavy showers" · "có những cơn mưa rào" thành hoa sen (ví dụ không bắt buộc, người viết được tự soạn): hoa sen là thẻ của giỏ "Summer" ở Chơi (SK-071; trước là món nhóm Hoa ở kệ), lựa chọn ở q1 và `feedback_true` ở q6, nên cần dạy trước "sen nở mùa hè".
 > Ô "New leaves" nói "many trees", không "all trees" (cây rụng lá, cây thường xanh để dành *Cây quanh em*).
 > SK-070 lô 2 (26/11, nháp AI): mỗi ô có thêm `fact`; ô có `fact` thì app không đọc `examples`. Ô "Summer" có ba ý trước chỉ ở ví dụ: tiếng ve (câu q2, DOK 1), hoa sen nở mùa hè (lựa chọn q1, `feedback_true` q6, câu w1 của *Cây quanh em* bài bảy) và "trời tối muộn" (ý chính ba). `fact` ô "Summer" mang ý hoa sen ("Lotus flowers open in summer, too.", chốt nguồn 26/11); ý tiếng ve không còn ở Học (chỉ một nguồn), nên câu q2 đổi 26/11 sang ý hoa sen nở mùa hè (tester lô 2 LC1, xem dòng `>` dưới q2). Ý "ngày hè dài" chỉ còn ở ý chính ba (Tổng kết) và câu chính ô "Short days" bài 3 ("Winter days are short."); không câu hỏi nào trong bài cần. Ý "trời ấm dần" (ý chính hai, ví dụ một ô "Spring") chỉ còn ở ý chính hai (Tổng kết); không câu hỏi nào cần. App không đọc câu ví dụ từ vựng (tester lô 2 Nên sửa 1), nên câu ví dụ từ `summer`, `spring` không là căn cứ. Bảng hệ quả ở SK-070 mục "Content-editor lô 2".
 
@@ -160,8 +161,8 @@ examples.2.en: light drizzle falls
 examples.2.vi: mưa phùn lất phất
 examples.3.en: families wrap banh chung
 examples.3.vi: nhà nhà gói bánh chưng
-> Hình gốc của cả chủ đề (kệ Chơi, q1, từ `spring`, hình ghép `explore_seasons`; bài 3, 5, 6 dùng lại). `alt` không có "Tet", "spring", vì hình là đáp án q1 ("Which flower blooms at Tet?").
-> Mưa phùn chỉ nói, không có ảnh. Ví dụ ba chuẩn bị cho món bánh chưng ở kệ Chơi.
+> Hình gốc của cả chủ đề (ảnh giỏ "Spring" ở Chơi từ SK-071, trước là món kệ; q1, từ `spring`, hình ghép `explore_seasons`; bài 3, 5, 6 dùng lại). `alt` không có "Tet", "spring", vì hình là đáp án q1 ("Which flower blooms at Tet?").
+> Mưa phùn chỉ nói, không có ảnh. Ví dụ ba chuẩn bị cho thẻ bánh chưng ở giỏ "Spring" của Chơi (SK-071; trước là món kệ); từ SK-070 lô 2 không còn được đọc, bé dựa vào câu chính "at Tet".
 > [CẦN KIỂM] Mưa phùn cuối đông, đầu xuân ở miền Bắc; hoa đào nở dịp Tết ở miền Bắc.
 
 #### group explore_buds
@@ -220,108 +221,98 @@ term_keys: season, spring, summer
 
 ## Chơi
 
-> Bé chọn ba dấu hiệu của mùa xuân và mùa hè; kệ có hoa (hoa đào, hoa phượng, hoa sen), con vật (con ve), món ngày Tết (bánh chưng). Đạt khi khay có đủ ba dấu hiệu đúng (SK-072, `fill_no_limit`: không cần mỗi nhóm một món; ba loài hoa vẫn đạt). Đồ ngày lạnh không vào khay: nó trượt về kệ và app đọc `has_limited`. Bỏ "đủ nhóm" không làm mất ý chính (ba loài hoa cũng là hoa của cả hai mùa, vẫn sửa `flowers_only_in_spring`).
-> Nhóm Hoa có hoa của cả hai mùa (sửa `flowers_only_in_spring`). Món bẫy là áo khoác, khăn len bé đã gặp ở bài 1: cũng là đồ của một mùa, nhưng là mùa lạnh.
-> Kệ bảy món, toàn ảnh chụp.
+> Xếp vào giỏ (`sort_into_groups`, SK-071 bước 2, 29/11, nháp AI; chế độ từng giỏ một): hai giỏ là hai mùa của bài: "Spring" · "Mùa xuân" (hoa đào, bánh chưng), "Summer" · "Mùa hè" (hoa phượng, hoa sen, con ve). Năm thẻ. *(29/11 chiều: thẻ hoa đào trở lại, ảnh giỏ xuân đổi sang ảnh mới cây ra lộc non; xem dòng `>` ở giỏ.)* Thẻ sai không vào giỏ; xếp hết năm thẻ là xong.
+> **Lệch luật "mỗi nhóm `required` một giỏ"** (PM chốt qua đêm, Duy xem lại): ba nhóm cũ "Flowers", "Animal", "Tet food" chỉ chia kệ theo loại vật, không phải ý của bài; giỏ "Tet food" chỉ có bánh chưng, giỏ "Animal" chỉ có con ve, nên tên giỏ gọi đúng tên thẻ (trái quy ước tên giỏ số sáu) và không có ảnh giỏ khác loài. Mục tiêu là dấu hiệu của mùa xuân và mùa hè, và misconception `flowers_only_in_spring`: chia giỏ theo mùa thì hoa phượng, hoa sen phải vào giỏ mùa hè, đúng chỗ sửa. Bỏ nhóm `limit` "For cold days" (áo khoác, khăn len): không phải ý bài này; câu q4 (hai lựa chọn sai khăn len, áo khoác) và q5 (lựa chọn mùa đông) đã hỏi.
+> *(29/11 chiều: đã làm theo "phương án khác" ở cuối đoạn này, nay hai và ba; đoạn giữ làm lịch sử.)* **Lệch "chia đều" (một và ba):** ảnh giỏ "Spring" là ảnh ô Học "Spring" (cành hoa đào), nên thẻ hoa đào bỏ (luật ảnh giỏ khác thẻ). Giỏ xuân còn một thẻ, vì hai dấu hiệu xuân khác đều không thêm được: ảnh lộc non đã ba chỗ (ô Học, q3, q5), và hoa mai không đứng cạnh hoa đào (`_topic.md` mục Phần Chơi). Phương án khác nếu Duy muốn hai và ba: thêm một ảnh mới làm ảnh giỏ "Spring" (cây ra lộc xanh non, chụp cả tán, khác ảnh lộc non chụp gần), giữ thẻ hoa đào.
+> Ảnh giỏ "Summer" không lấy ô Học: ảnh cây phượng đã bảy chỗ trong bài và là thẻ. Dùng ảnh bãi biển vắng (ô Học "Summer holiday" bài 5, gốc ở *Gọi tên và nhóm động vật* bài tám), ảnh cảnh, không có hoa hay con vật giống thẻ.
+> Thứ tự giỏ: "Spring" mở trước (thứ tự mùa trong năm; từ 29/11 chiều ảnh giỏ là cây ra lộc non, vẫn dễ thấy), "Summer" là giỏ cuối. Bé còn nghĩ "hoa chỉ nở mùa xuân" sẽ chạm hoa phượng hay hoa sen lúc giỏ xuân mở: thẻ về kệ và bé nghe `feedback` ("These red flowers bloom on hot days."). Giỏ hè cuối cùng nhận ba thẻ còn lại, cả hai loài hoa: chỗ sửa misconception bằng tay.
 
 ### tray
 id: 9bf02cf2-ef53-47b8-8117-37b9312ee7fa
-type: build_tray
+type: sort_into_groups
 version: 1
-prompt.en: Pick three signs of spring and summer
-prompt.vi: Chọn ba dấu hiệu của mùa xuân và mùa hè
-capacity: 3
-success_when: fill_no_limit
-messages.start.en: Pick three signs of spring and summer.
-messages.start.vi: Em chọn ba dấu hiệu của mùa xuân và mùa hè nhé.
-messages.balanced.en: Great! These are signs of spring and summer.
-messages.balanced.vi: Tuyệt! Đây đều là dấu hiệu của mùa xuân và mùa hè.
-messages.has_limited.en: That one is for cold days.
-messages.has_limited.vi: Món này dùng khi trời lạnh.
-> Lời nhắn `has_limited` đúng với cả hai món bẫy (áo khoác, khăn len). Lời nhắn `balanced` đúng với mọi bộ ba đạt.
-> SK-072 (25/11): `success_when` đổi sang `fill_no_limit`; bỏ `messages.full` và ba `messages.missing.*`. `start` cũ "Find a flower, an animal and Tet food." · "Em tìm một loài hoa, một con vật và một món ngày Tết nhé." nêu tên ba nhóm, đổi thành lời mời chọn ba dấu hiệu. Sinh lại hai clip `start`.
+prompt.en: Put each picture in its basket.
+prompt.vi: Em xếp mỗi hình vào đúng giỏ nhé.
+messages.start.en: When do we see each one?
+messages.start.vi: Mình thấy mỗi thứ này vào mùa nào nhỉ?
+messages.done.en: Great! Both spring and summer have flowers.
+messages.done.vi: Tuyệt! Mùa xuân và mùa hè đều có hoa nở.
+> `prompt` sáu từ, `start` sáu từ, `done` bảy từ (ý sửa `flowers_only_in_spring`, đúng với cả bộ thẻ). Lời `balanced`, `has_limited` của khay SK-072 bỏ. Sinh lại clip `prompt`, `start`, `done` EN và VI.
 
-#### group tray_flowers
-label.en: Flowers
-label.vi: Hoa
-color: gi_dong
-role: required
-
-#### group tray_animal
-label.en: Animal
-label.vi: Con vật
-color: nau_dat
-role: required
-
-#### group tray_tet_food
-label.en: Tet food
-label.vi: Món ngày Tết
+#### group tray_spring
+label.en: Spring
+label.vi: Mùa xuân
 color: vang_hoe
-role: required
+image.brief: [ảnh] Cả tán một cây lớn đang ra lộc non xanh nhạt kín cành (ví dụ cây sồi đầu xuân; ảnh đã chọn 29/11 tối là một cây sồi), chụp từ xa vừa thấy cả tán, trời sáng; **không có hoa**, không có quả; không người, không nhà gần, không chữ. Phải khác rõ ảnh lộc non chụp gần trên cành nhỏ của bài này: ảnh này là cả cái cây, nhìn xa. Khung vuông giỏ. Ảnh thật miễn phí cho phép thương mại (CC0, PD, CC BY), không AI. Từ khoá tìm ảnh (EN): oak tree new spring leaves whole canopy; tree new spring leaves
+image.alt.en: A tree full of new green leaves
+image.alt.vi: Cây ra đầy lộc non xanh
+> Sửa 29/11 chiều (tester SK-071 "Lô nội dung 2" mục e: giỏ "Spring" một thẻ, giỏ đầu chỉ một thao tác rồi đóng). Làm theo phương án đã ghi ở dòng `>` đầu mục Chơi: ảnh giỏ đổi sang **ảnh mới** cây ra lộc non cả tán (brief trên), để **thẻ hoa đào trở lại** (ảnh ô Học `explore_spring`, không còn là ảnh giỏ). Giỏ xuân hai thẻ (hoa đào, bánh chưng), giỏ hè ba thẻ. Không lấy ảnh có sẵn: cây anh đào nở hoa (Discoverer *Hệ Mặt Trời* bài 2) cũng là hoa hồng, giống thẻ hoa đào; ảnh lộc non của bài đã ba chỗ và là đáp án câu q3, q5. **Tạm thời**, tới khi có ảnh mới, mục chọn ảnh `tray.tray_spring` chép mục cây anh đào của *Hệ Mặt Trời* bài 2 (khác nhóm tuổi, chép mục) để thẻ hoa đào không trùng ảnh giỏ; designer thay khi chọn được ảnh.
+> E2 (29/11 tối, đề xuất designer SK-071 "designer 29/11 tối · ảnh Explorer" mục 2): designer đã thay mục tạm bằng ảnh thật (cả tán cây sồi ra lá non xanh nhạt, không hoa; Flickr IngaMun qua Openverse, CC BY 2.0). Brief sửa theo ảnh thật: ví dụ cây là cây sồi, bỏ bàng, xoan, sấu và "mờ sương"; bỏ câu "ảnh đó là câu q3, q5" (câu q3 đổi ở E2, ảnh lộc non không còn ở q3). `alt` "A tree full of new green leaves" · "Cây ra đầy lộc non xanh" vẫn đúng, không đổi.
 
-#### group tray_cold
-label.en: For cold days
-label.vi: Dùng khi trời lạnh
-color: do_son
-role: limit
-
-#### item tray_flame
-label.en: Flame tree flowers
-label.vi: Hoa phượng
-group: tray_flowers
-image.brief: Dùng lại hình `explore_summer`. Từ khoá tìm ảnh (EN): Delonix regia
-image.alt.en: Red flowers on a big tree
-image.alt.vi: Hoa đỏ trên cây to
-
-#### item tray_coat
-label.en: Warm coat
-label.vi: Áo khoác ấm
-group: tray_cold
-image.brief: Dùng lại hình `explore_cold` ở bài `thoi-tiet-va-cac-mua/thoi-tiet-hom-nay`. Từ khoá tìm ảnh (EN): winter coat hanger
-image.alt.en: A warm coat on a hanger
-image.alt.vi: Chiếc áo khoác ấm trên móc
-
-#### item tray_cicada
-label.en: Cicada
-label.vi: Con ve
-group: tray_animal
-image.brief: [ảnh] Một con ve sầu trưởng thành bám trên thân cây, chụp gần, nhìn ngang hoặc từ trên xuống, thấy rõ đôi cánh trong và thân; không phải xác lột ve, không có tay người cầm, không có người, không có chữ. Từ khoá tìm ảnh (EN): cicada tree bark; cicada on trunk
-image.alt.en: A cicada on tree bark
-image.alt.vi: Con ve trên thân cây
-> Hình gốc của cả chủ đề (q2, từ `cicada`; bài 3 dùng lại).
+#### group tray_summer
+label.en: Summer
+label.vi: Mùa hè
+color: nau_dat
+image.brief: Dùng lại hình `q3` ở bài `goi-ten-va-nhom-dong-vat/oc-bach-tuoc-va-con-vat-bien`. Từ khoá tìm ảnh (EN): empty beach blue sea
+image.alt.en: A beach by the sea
+image.alt.vi: Bãi biển vắng
+> Hai nhãn giỏ trùng chữ nhãn ô Học "Spring", "Summer", cùng màu ô Học. `alt` ảnh giỏ hè chép đúng bài 5 (ô "Summer holiday").
 
 #### item tray_peach
 label.en: Peach blossom
 label.vi: Hoa đào
-group: tray_flowers
+group: tray_spring
 image.brief: Dùng lại hình `explore_spring`. Từ khoá tìm ảnh (EN): Prunus persica blossom
 image.alt.en: Pink blossoms on a branch
 image.alt.vi: Cành hoa màu hồng
+feedback.en: When do these pink flowers bloom?
+feedback.vi: Hoa hồng này nở vào dịp nào nhỉ?
+> Thẻ trở lại 29/11 chiều (xem dòng `>` ở giỏ "Spring"). Ảnh ô Học "Spring"; số chỗ không tăng so với lượt trước (ảnh này trước là ảnh giỏ). `feedback` sáu từ EN, không chữ của tên giỏ ("spring", "summer", "mùa"). Bé còn `flowers_only_in_spring` sẽ thấy hoa đào vào giỏ xuân, rồi hoa phượng, hoa sen phải vào giỏ hè: chỗ sửa vẫn nằm ở giỏ hè. [CẦN KIỂM] Tên thẻ "Peach blossom" · "Hoa đào" khớp câu chính ô "Spring" ("Peach trees bloom in spring, at Tet.").
 
 #### item tray_banh_chung
 label.en: Banh chung
 label.vi: Bánh chưng
-group: tray_tet_food
+group: tray_spring
 image.brief: [ảnh] Hai chiếc bánh chưng vuông gói lá dong xanh, buộc lạt tre, chồng lên nhau, chụp chếch, thấy cả hai chiếc bánh; không bao bì, không giấy bóng kính, không nhãn hiệu, không câu đối, không có chữ, không có người. Từ khoá tìm ảnh (EN): banh chung; Vietnamese square rice cake; banh chung leaves
 image.alt.en: Two square cakes wrapped in leaves
 image.alt.vi: Hai chiếc bánh vuông gói lá
-> Hình gốc của cả chủ đề (bài 5 dùng lại ở kệ Chơi, q1, q4, q5, thẻ; bài 6 dùng ở w1).
+feedback.en: When do families wrap these cakes?
+feedback.vi: Nhà nhà gói bánh này vào dịp nào nhỉ?
+> Hình gốc của cả chủ đề (bài 5 dùng lại ở kệ Chơi, q1, q4, q5, thẻ; bài 6 dùng ở w1). Giữ là thẻ (bài 5, 6 trỏ tới).
+> Bánh chưng gắn với Tết, Tết là mùa xuân theo câu chính ô "Spring" ("Peach trees bloom in spring, at Tet."). [CẦN KIỂM] như câu q5 (`_topic.md` Còn mở số hai: Tết ở miền Bắc thường còn rét).
 
-#### item tray_scarf
-label.en: Scarf
-label.vi: Khăn len
-group: tray_cold
-image.brief: Dùng lại hình `tray_scarf` ở bài `thoi-tiet-va-cac-mua/thoi-tiet-hom-nay`. Từ khoá tìm ảnh (EN): knitted wool scarf
-image.alt.en: A knitted scarf
-image.alt.vi: Chiếc khăn len
+#### item tray_flame
+label.en: Flame tree flowers
+label.vi: Hoa phượng
+group: tray_summer
+image.brief: Dùng lại hình `explore_summer`. Từ khoá tìm ảnh (EN): Delonix regia
+image.alt.en: Red flowers on a big tree
+image.alt.vi: Hoa đỏ trên cây to
+feedback.en: These red flowers bloom on hot days.
+feedback.vi: Hoa đỏ này nở vào những ngày nóng nực.
 
 #### item tray_lotus
 label.en: Lotus
 label.vi: Hoa sen
-group: tray_flowers
+group: tray_summer
 image.brief: Dùng lại hình `w1_lotus` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): pink lotus flower pond
 image.alt.en: A lotus flower on a pond
 image.alt.vi: Bông hoa sen trên mặt ao
+feedback.en: Think of ponds on the hottest days.
+feedback.vi: Em nghĩ tới mặt ao vào những ngày nóng nhất nhé.
+
+#### item tray_cicada
+label.en: Cicada
+label.vi: Con ve
+group: tray_summer
+image.brief: [ảnh] Một con ve sầu trưởng thành bám trên thân cây, chụp gần, nhìn ngang hoặc từ trên xuống, thấy rõ đôi cánh trong và thân; không phải xác lột ve, không có tay người cầm, không có người, không có chữ. Từ khoá tìm ảnh (EN): cicada tree bark; cicada on trunk
+image.alt.en: A cicada on tree bark
+image.alt.vi: Con ve trên thân cây
+feedback.en: When do cicadas sing loudly?
+feedback.vi: Ve kêu râm ran vào lúc nào nhỉ?
+> Hình gốc của cả chủ đề (q2 cũ, từ `cicada`; bài 3 và *Cây quanh em* bài ba dùng lại). Giữ là thẻ.
+> [CẦN KIỂM] Ve kêu nhiều vào mùa hè (`_topic.md` mục Đúng khoa học). Ý ve không còn ở Học từ SK-070 lô 2 (dòng `>` dưới q2): bé dựa vào hiểu biết đời thường, `feedback` và giỏ cuối (con ve là thẻ cuối còn lại thì vào giỏ hè).
+> `feedback` năm tới bảy từ EN, không gọi tên giỏ đúng (không "spring", "summer", "mùa"). Câu hoa phượng, hoa sen trỏ "ngày nóng" (ý chính ba "Summer is hot", câu chính ô "Summer"); câu bánh chưng, con ve hỏi "dịp nào", "lúc nào".
 
 ## Quiz
 
@@ -395,7 +386,7 @@ explanation_wrong.vi: Câu này đúng. Hoa sen nở vào mùa hè.
 feedback_false.en: On hot summer days, lotus flowers open.
 feedback_false.vi: Những ngày hè nóng, hoa sen nở.
 > Đổi 26/11 (tester lô 2 LC1): câu cũ "Cicadas sing loudly in summer." · "Mùa hè, ve kêu râm ran." (hình con ve) không còn bằng chứng ở Học: ý ve chỉ ở ví dụ hai ô "Summer" (không còn được đọc), `fact` ô đó đổi sang hoa sen khi chốt nguồn (ý ve chỉ có một nguồn mở được), từ `cicada` không ở `term_keys`, kệ Chơi không nói ve kêu. Câu mới hỏi ý bé nghe ở `fact` ô "Summer" ("Lotus flowers open in summer, too."), giữ dạng `true_false`, đáp án Đúng, DOK 1, id cũ.
-> Hình câu hỏi là ao làng (nơi được nói tới), không có hoa sen, nên không làm bằng chứng. Ảnh này đã dùng ở lựa chọn câu w2 (Khởi động, không tính lượt Quiz), nay hai chỗ. Không dùng ảnh hoa sen `tray_lotus`, vì ảnh đó đã là lựa chọn của câu q1 (một ảnh một lần trong lượt Quiz). Ảnh con ve `tray_cicada` nay chỉ còn ở kệ Chơi và từ `cicada`.
+> Hình câu hỏi là ao làng (nơi được nói tới), không có hoa sen, nên không làm bằng chứng. Ảnh này đã dùng ở lựa chọn câu w2 (Khởi động, không tính lượt Quiz), nay hai chỗ. Không dùng ảnh hoa sen `tray_lotus`, vì ảnh đó đã là lựa chọn của câu q1 (một ảnh một lần trong lượt Quiz). Ảnh con ve `tray_cicada` nay chỉ còn ở Chơi (thẻ giỏ "Summer" từ SK-071) và từ `cicada`.
 > Gợi ý trỏ tới bằng chứng quen (bông hoa to màu hồng ngày nóng), không gọi tên hoa sen. Khác câu w1 *Cây quanh em* bài bảy ("Lotus flowers bloom in summer.", gợi ý "Think of hot days by the pond."): chữ khác, cùng ý vì câu đó ôn bài này.
 > [CẦN KIỂM] Hoa sen nở vào mùa hè (nguồn ở dòng `[CẦN KIỂM]` dưới `fact` ô "Summer": NC State Extension, Royal Horticultural Society).
 
@@ -404,47 +395,37 @@ id: 89ab1824-a524-408b-bb2b-dddcdf99e739
 format: single_choice
 version: 1
 dok: 1
-prompt.en: Which picture shows new leaves?
-prompt.vi: Hình nào là lộc non?
+prompt.en: Which picture shows four seasons?
+prompt.vi: Hình nào có đủ bốn mùa?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
 image.alt.en: A bamboo fence in a garden
 image.alt.vi: Hàng rào tre trước khu vườn
-hint.en: Look for a branch that is growing.
-hint.vi: Em tìm cành cây đang lớn nhé.
-explanation_correct.en: Yes! New leaves are small and light green.
-explanation_correct.vi: Đúng rồi! Lộc non nhỏ và xanh nhạt.
-explanation_wrong.en: The answer is the new leaves. They are light green.
-explanation_wrong.vi: Đáp án là lộc non. Lộc non màu xanh nhạt.
-> Ba ảnh lá khác nhau rõ bằng màu (xanh nhạt, vàng, nâu khô). Lá vàng, lá khô bé đã gặp ở *Sinh vật sống ở đâu?* bài ba (lá vàng ở đây là ảnh mới của chủ đề, gốc ở bài 3 `q4_yellow`); lộc non là ảnh bé vừa xem ở Học. `alt` của đáp án không có chữ "new".
+hint.en: Count the small pictures inside.
+hint.vi: Em đếm số hình nhỏ bên trong nhé.
+explanation_correct.en: Yes! Spring, summer, autumn and winter.
+explanation_correct.vi: Đúng rồi! Mùa xuân, mùa hè, mùa thu và mùa đông.
+explanation_wrong.en: The answer is the picture with four seasons.
+explanation_wrong.vi: Đáp án là hình có đủ bốn mùa.
+> E2 (content-editor 29/11 tối, nháp AI; SK-082 danh sách E2 #5 bài 2 · q3): câu cũ "Which picture shows new leaves?" (lộc non; ý hai, đã hỏi năm lần) đổi sang ý một (có nơi một năm có bốn mùa), ý trước chỉ được hỏi ở bài 3. Giữ ô q3, `single_choice`, DOK 1 (nhớ lại ô "Four seasons"), hai lựa chọn: hình ghép bốn mùa của ô Học (đáp án) và ảnh một chiếc lá vàng (một mùa). Gợi ý bảo đếm, không nói số. Đổi cả câu; khoá mới `q3_seasons`, `q3_autumn`; bỏ `q3_yellow`, `q3_dry`, `q3_buds` (dùng lại ảnh; `alt` riêng của `q3_buds` ở bảng `alt` riêng của `_topic.md` hết chỗ dùng).
 
-#### option q3_yellow
+#### option q3_seasons
+correct: true
+label.en: four seasons
+label.vi: bốn mùa
+image.brief: Dùng lại hình `explore_seasons`. Từ khoá tìm ảnh (EN): four seasons collage
+image.alt.en: Four pictures from one year
+image.alt.vi: Bốn hình trong một năm
+
+#### option q3_autumn
 correct: false
-feedback.en: This leaf is old and yellow.
-feedback.vi: Chiếc lá này đã già và ngả vàng.
-label.en: yellow leaf
-label.vi: lá vàng
+feedback.en: This picture shows only autumn.
+feedback.vi: Hình này chỉ có mùa thu.
+label.en: autumn leaf
+label.vi: lá mùa thu
 image.brief: Dùng lại hình `q4_yellow` ở bài `thoi-tiet-va-cac-mua/mua-thu-va-mua-dong`. Từ khoá tìm ảnh (EN): autumn leaf on branch
 image.alt.en: A yellow leaf on a branch
 image.alt.vi: Chiếc lá vàng trên cành
-
-#### option q3_dry
-correct: false
-feedback.en: This leaf is dry and has fallen.
-feedback.vi: Chiếc lá này đã khô và rụng xuống.
-label.en: dry leaf
-label.vi: lá khô
-image.brief: Dùng lại hình `tray_dry_leaf` ở bài `discoverer/da-va-dat/hoa-thach-hinh-thanh-the-nao`. Từ khoá tìm ảnh (EN): dry fallen leaf on ground top view
-image.alt.en: A dry fallen leaf
-image.alt.vi: Chiếc lá khô vừa rụng
-
-#### option q3_buds
-correct: true
-label.en: new leaves
-label.vi: lộc non
-image.brief: Dùng lại hình `explore_buds`. Từ khoá tìm ảnh (EN): leaf buds spring
-image.alt.en: Tiny light-green buds on a twig
-image.alt.vi: Những chồi nhỏ xanh nhạt trên cành
-> `alt` riêng ở chỗ này (khai ở bảng `alt` riêng của `_topic.md`): bỏ chữ "leaves" của câu hỏi. Ảnh, key, `brief` giữ nguyên; các chỗ khác dùng `alt` gốc (sửa 17/11 theo rà chữ g5).
+> Không dùng ảnh hoa phượng (`explore_summer`): ảnh đó đã bốn chỗ trong bài và hiện ở câu q6. Ảnh lá vàng trước là lựa chọn sai của câu cũ (một chỗ trong bài).
 
 ### q4
 id: 7f80fc17-7e24-4929-ad51-b294e19f1047
@@ -462,7 +443,7 @@ explanation_correct.en: Yes! A hat gives you shade.
 explanation_correct.vi: Đúng rồi! Nón lá che nắng cho em.
 explanation_wrong.en: The answer is the conical hat. It gives shade.
 explanation_wrong.vi: Đáp án là nón lá. Nón lá che nắng.
-> DOK 2: áp ý chính ba ("Summer is hot.") và ý "đội nón khi nắng" (hiểu biết đời thường; bài 1: món nón lá ở nhóm Trời nắng của kệ Chơi, giải thích khi đúng câu q2; từ SK-070 lô 2 ví dụ hai ô "Sunny" không còn được đọc, và app không đọc câu ví dụ từ vựng) vào việc chọn đồ. Hai lựa chọn sai là đồ ngày lạnh bé đã gặp ở bài 1 và kệ Chơi bài này.
+> DOK 2: áp ý chính ba ("Summer is hot.") và ý "đội nón khi nắng" (hiểu biết đời thường; bài 1: món nón lá ở nhóm Trời nắng của kệ Chơi, giải thích khi đúng câu q2; từ SK-070 lô 2 ví dụ hai ô "Sunny" không còn được đọc, và app không đọc câu ví dụ từ vựng) vào việc chọn đồ. Hai lựa chọn sai là đồ ngày lạnh bé đã gặp ở bài 1 (từ SK-071 không còn ở Chơi bài này: nhóm bẫy đã bỏ). SK-071: "nhóm Trời nắng của kệ Chơi" bài 1 nay là giỏ "Sunny".
 
 #### option q4_scarf
 correct: false
@@ -560,7 +541,7 @@ explanation_wrong.en: This is false. Flowers bloom in summer, too.
 explanation_wrong.vi: Câu này sai. Mùa hè cũng có hoa nở.
 feedback_true.en: Lotus flowers bloom on summer ponds.
 feedback_true.vi: Hoa sen nở trên mặt ao mùa hè.
-> Câu misconception (`flowers_only_in_spring`), bằng hình, DOK 2: bé còn nghĩ "hoa chỉ nở mùa xuân" sẽ chạm gật đầu. Câu chỉ kiểm một việc: có hoa nở ngoài mùa xuân không. "Only" là câu khẳng định, không chữ phủ định.
+> Câu misconception (`flowers_only_in_spring`), bằng hình, DOK 2: bé còn nghĩ "hoa chỉ nở mùa xuân" sẽ chạm ngón cái lên. Câu chỉ kiểm một việc: có hoa nở ngoài mùa xuân không. "Only" là câu khẳng định, không chữ phủ định.
 > Hình là cây phượng nở hoa (đúng vật được nói tới, phản ví dụ); `explanation_correct` là đúng câu `correction` ở `_topic.md`, đứng một mình cho thẻ "Ý sai → Ý đúng". `feedback_true` đưa phản ví dụ thứ hai (hoa sen; từ SK-070 lô 2 ở `fact` ô "Summer", ví dụ ba không còn được đọc), không lặp gợi ý.
 
 ## Từ vựng
@@ -645,15 +626,31 @@ image.alt.vi: Hoa đỏ trên cây to
 - **Ảnh mới (năm):** `explore_spring` (cành hoa đào hồng, không cành mai), `explore_buds` (lộc non xanh nhạt, không hoa), `explore_summer` (cây phượng nở đỏ, thấy tán, trời trắng mây), `tray_cicada` (con ve trên thân cây, không phải xác lột), `tray_banh_chung` (hai chiếc bánh chưng gói lá dong chồng nhau, không bao bì). Cả năm ảnh là **hình gốc của cả chủ đề** (bảng Hình dùng chung ở `_topic.md`): giữ đúng key và `alt`.
 - **Hình ghép (một):** `explore_seasons`, lưới hai nhân hai từ `explore_spring`, `explore_summer`, `q4_yellow` (bài 3 `mua-thu-va-mua-dong`), `explore_cold` (bài 1), đọc trái → phải, trên → dưới đúng thứ tự xuân, hè, thu, đông (18/11). Không chữ, không số, không mũi tên; ghi mục `composed` đủ ghi công bốn phần.
 - **Lá vàng (18/11):** dùng ảnh lá vàng mới của chủ đề, gốc ở bài 3 `q4_yellow` (lá vàng còn trên cành, nền trời xanh, không tuyết), ở q3 và trong hình ghép bốn mùa. Không dùng `q4_yellow` của *Sinh vật sống ở đâu?* (ảnh gốc có tuyết; phiên chính 18/11).
-- **Dùng lại:** bài 1: `explore_cold` (kệ Chơi, q4, q5, hình ghép), `tray_scarf` (kệ Chơi, q4); Discoverer *Thời tiết và thiên tai* bài 1: `explore_cloudy` (w1; trước SK-075 trỏ `q3_cloudy` bài 1, hai chặng); *Gọi tên và nhóm động vật*: `w1` hàng rào tre (hình câu w2, q1, q3, q4, q5), `w1_hat` nón lá (q4), `w1_lotus` hoa sen (kệ Chơi, q1, từ `flower`; q1 trước SK-075 trỏ `tray_lotus`, hai chặng), `ca-va-luong-cu` `q1` ao làng (w2); *Sinh vật sống ở đâu?*: `q4_dunes` (w2); Discoverer *Đá và đất* `hoa-thach-hinh-thanh-the-nao`: `tray_dry_leaf` (q3; trước SK-075 trỏ `q4_dry` của *Sinh vật sống ở đâu?* bài 3, hai chặng); bài 3: `q4_yellow` (q3, hình ghép). Ba dòng brief đổi chỗ trỏ, không đổi ảnh, `alt`, key (SK-075 mục A5).
+- **Dùng lại:** bài 1: `explore_cold` (kệ Chơi, q4, q5, hình ghép), `tray_scarf` (kệ Chơi, q4); Discoverer *Thời tiết và thiên tai* bài 1: `explore_cloudy` (w1; trước SK-075 trỏ `q3_cloudy` bài 1, hai chặng); *Gọi tên và nhóm động vật*: `w1` hàng rào tre (hình câu w2, q1, q3, q4, q5), `w1_hat` nón lá (q4), `w1_lotus` hoa sen (kệ Chơi, q1, từ `flower`; q1 trước SK-075 trỏ `tray_lotus`, hai chặng), `ca-va-luong-cu` `q1` ao làng (w2); *Sinh vật sống ở đâu?*: `q4_dunes` (w2); *Sinh vật sống ở đâu?* bài 3 `explore_dead` lá khô (q3; 29/11: món gốc `tray_dry_leaf` của Discoverer *Đá và đất* bài bảy đã bỏ, brief gốc chuyển về `explore_dead`; trước SK-075 trỏ `q4_dry` của cùng bài, hai chặng); bài 3: `q4_yellow` (q3, hình ghép). Ba dòng brief đổi chỗ trỏ, không đổi ảnh, `alt`, key (SK-075 mục A5).
 - **Không lộ đáp án:** `alt` của `explore_spring` không có "Tet", "spring"; của `explore_summer` không có "summer"; của `explore_buds` không có "new". Ba loài hoa ở q1 khác hẳn bằng mắt; không đặt hoa đào cạnh hoa mai ở bất cứ đâu.
 - **Ảnh khó:** hoa đào (nhiều ảnh là hoa anh đào Nhật, Hàn; kiểm loài *Prunus persica*, cánh hồng đậm, không lẫn mai vàng); bánh chưng không bao bì, không giấy bóng kính; con ve trưởng thành trên thân cây (nhiều ảnh là xác lột); cây phượng thấy tán, không biển hiệu trường.
-- **Màu:** Học: bốn mùa `cham`, mùa xuân `vang_hoe`, lộc non `gi_dong`, mùa hè `nau_dat`. Chơi: hoa `gi_dong`, con vật `nau_dat`, món ngày Tết `vang_hoe`, dùng khi trời lạnh `do_son`.
+- **Màu:** Học: bốn mùa `cham`, mùa xuân `vang_hoe`, lộc non `gi_dong`, mùa hè `nau_dat`. Giỏ (SK-071, 29/11): mùa xuân `vang_hoe`, mùa hè `nau_dat` (cùng màu ô Học; bốn màu nhóm của khay cũ bỏ).
+- **Màn giỏ (SK-071 bước 2):** "Spring" là ảnh cành hoa đào của ô Học "Spring" (thẻ: bánh chưng), "Summer" là ảnh bãi biển vắng (ô Học "Summer holiday" bài 5, gốc `goi-ten-va-nhom-dong-vat/oc-bach-tuoc-va-con-vat-bien` `q3`; thẻ: hoa phượng, hoa sen, con ve). Khung vuông `tray_item`: cành đào thấy rõ cánh hoa hồng; bãi biển thấy cát và nước xanh, không người, không hoa. Thẻ hoa đào cũ thành ảnh giỏ, cùng ảnh, cùng crop: đổi mục `tray.tray_peach` → `tray.tray_spring`. Thêm mục giỏ `tray.tray_summer` (dùng lại ảnh có sẵn). Bỏ nếu không chỗ nào trỏ tới: `tray.tray_coat`, `tray.tray_scarf` (hai mục dùng lại ảnh bài 1; đã grep: không bài nào trỏ tới hai khoá này của bài 2). Giữ `tray.tray_banh_chung`, `tray.tray_cicada` (hình gốc, còn là thẻ).
+- **Ảnh mới (29/11 chiều):** giỏ "Spring" cây ra lộc non cả tán, không hoa (brief ở giỏ `tray_spring`); tạm chép mục cây anh đào của Discoverer *Hệ Mặt Trời* bài 2.
+- **Ảnh giỏ cùng loại với thẻ (lượt trước):** cành hoa đào (giỏ "Spring") với hoa phượng, hoa sen (thẻ giỏ "Summer"): khác loài, khác màu, khác dáng (cành hoa hồng chụp gần; cây hoa đỏ; bông sen trên ao). Chỗ bé cần nghĩ chính là đây: hoa không chỉ của mùa xuân.
+- **Số chỗ dùng mỗi ảnh trong bài** (luật 7 tối đa ba chỗ), sau khi đổi giỏ; chốt sau khi phiên chính chạy `images check`:
+
+  | Ảnh (gốc) | Chỗ dùng trong bài | Số chỗ |
+  | --- | --- | --- |
+  | `explore_spring` hoa đào | ô Học, thẻ `tray_peach` (29/11 chiều; trước là giỏ), q1_peach, từ `spring` | 4 (không tăng; quá từ trước, SK-077) |
+  | ảnh mới cây ra lộc non (tạm: cây anh đào *Hệ Mặt Trời* bài 2) | giỏ "Spring" | 1 |
+  | `oc-bach-tuoc…/q3` bãi biển | giỏ "Summer" | 1 |
+  | `tray_banh_chung` | thẻ | 1 |
+  | `explore_summer` cây phượng | ô Học, thẻ, q1_flame, q5_summer, q6, từ `summer`, thẻ thưởng | 7 (quá từ trước, không do giỏ; SK-077) |
+  | `w1_lotus` hoa sen | thẻ, q1_lotus, từ `flower` | 3 |
+  | `tray_cicada` | thẻ, từ `cicada` | 2 |
+  | `explore_cold` áo phao (bài 1) | q4_coat, q5_winter | 2 (thẻ áo khoác bỏ) |
+  | `tray_scarf` (bài 1) | q4_scarf | 1 (thẻ khăn len bỏ) |
 
 ## Ghi chú cho dev
 
-- **Block và format:** Học `explore_groups` bốn nhóm + `word_list` (season, spring, summer). Chơi `build_tray` ba chỗ, ba nhóm `required`, một nhóm `limit`, bảy món. Khởi động `true_false` (w1 Đúng), `single_choice` (w2, hai lựa chọn). Quiz `single_choice` (q1, q3, q4, q5; ba lựa chọn), `true_false` (q2 Đúng, q6 Sai). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`flowers_only_in_spring`). Không có `labels` ở câu `true_false`.
-- **Màn Chơi, ví dụ để kiểm (SK-072, `fill_no_limit`):** Hoa đào, Con ve, Bánh chưng → `balanced`; Hoa đào, Hoa phượng, Hoa sen → `balanced`; Con ve, Bánh chưng (hai món) → `start`; đưa Áo khoác ấm hay Khăn len vào → món bị từ chối, trượt về kệ, app đọc `has_limited`, khay không đổi.
+- **Block và format:** Học `explore_groups` bốn nhóm + `word_list` (season, spring, summer). Chơi `sort_into_groups` (SK-071 bước 2): hai giỏ (`tray_spring`, `tray_summer`, theo thứ tự mở), năm thẻ (hai, ba; 29/11 chiều thêm `tray_peach`), không món bẫy. Khởi động `true_false` (w1 Đúng), `single_choice` (w2, hai lựa chọn). Quiz `single_choice` (q1, q3, q4, q5; ba lựa chọn), `true_false` (q2 Đúng, q6 Sai). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`flowers_only_in_spring`). Không có `labels` ở câu `true_false`.
+- **Màn Chơi, ví dụ để kiểm (`sort_into_groups`, từng giỏ một):** mở màn → `start`, giỏ "Spring" mở; chạm Hoa phượng → thẻ về kệ, đọc `feedback` ("These red flowers bloom on hot days."); chạm Hoa sen → thẻ về kệ, đọc `feedback` ("Think of ponds on the hottest days."), lần sai thứ hai trong giỏ nên thẻ bánh chưng sáng lên; chạm Bánh chưng → giỏ đóng, giỏ "Summer" mở; chạm Hoa phượng, Hoa sen, Con ve → `done` và mũi tên sang Quiz.
 - **Khởi động:** w1 → `thoi-tiet-va-cac-mua/thoi-tiet-hom-nay` (bài 1 cần có id trước: chạy `ids` bài 1 trước bài này); w2 → `sinh-vat-song-o-dau/noi-song-cua-cay` (đã có id).
 - **Thẻ thưởng:** `flame_tree_card`, bộ `weather` (đã có khoá giao diện; không thêm khoá).
 - **Từ EN có thể ngoài Starters/Movers:** season, spring, peach, bloom, blossom, Tet, banh chung, drizzle, flame tree, cicada, lotus, conical hat, scarf, favourite. Nghe thử giọng EN đọc "Tet", "banh chung", "Hanoi", "cicada", "flame tree"; giọng VI đọc "mưa phùn lất phất", "râm ran".

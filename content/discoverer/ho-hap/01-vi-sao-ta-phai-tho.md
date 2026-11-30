@@ -66,7 +66,7 @@ explanation_wrong.vi: Bóng bay chứa không khí, dù mắt em không thấy.
 correct: true
 label.en: balloon
 label.vi: quả bóng bay
-image.brief: [ảnh] Một quả bóng bay màu đỏ căng tròn, có dây buộc thả xuống, nền tường hoặc nền trời trơn; bóng không in chữ, không in hình; không có người, không có tay cầm. Cùng cỡ trong khung như hai hình kia. Món bẫy bóng bay ở phần Chơi dùng lại ảnh này. Từ khoá tìm ảnh (EN): red balloon plain background
+image.brief: [ảnh] Một quả bóng bay màu đỏ căng tròn, có dây buộc thả xuống, nền tường hoặc nền trời trơn; bóng không in chữ, không in hình; không có người, không có tay cầm. Cùng cỡ trong khung như hai hình kia. Thẻ bóng bay ở phần Chơi dùng lại ảnh này. Từ khoá tìm ảnh (EN): red balloon plain background
 image.alt.en: A red balloon
 image.alt.vi: Quả bóng bay màu đỏ
 
@@ -225,70 +225,53 @@ term_keys: breathe, oxygen, chest, gills
 
 ## Chơi
 
-> Bé chọn ba con vật biết thở: một con sống trên cạn, một con sống dưới nước, một con biết bay. Đạt khi đủ ba nhóm và không chọn thứ nào không biết thở. Chạm hình đã chọn để bỏ ra.
-> Trò chơi dùng ngay ô Con vật (con vật nào cũng thở, cả cá) và câu w1 (bóng bay chứa đầy không khí):
-> - mỗi món bẫy giống một nhóm bắt buộc: cánh diều và bóng bay ở trên trời như chim, cá đồ chơi ở dưới nước như cá thật. Bé phải nghĩ "có phải vật sống, biết thở không", không chọn theo chỗ ở;
-> - bóng bay là bẫy có chủ ý sau câu w1: chứa đầy không khí không có nghĩa là biết thở;
-> - con tôm là điều bất ngờ nhỏ: tôm cũng thở dưới nước bằng mang [CẦN KIỂM].
->
-> Vì sao là `build_tray`: ở phần Chơi, schema v1 và app 0.1.0 chỉ có block này. Lời nhắn không gọi tên vật chứa. App xáo kệ mỗi lượt học.
+> Xếp vào hai giỏ cùng lúc (`sort_into_groups`, SK-079, 29/11, nháp AI; thay khay `build_tray` đã bỏ ở SK-078). **Chia giỏ lại** theo bảng rà SK-079: nhóm khay cũ chia theo chỗ sống (trên cạn, dưới nước, biết bay) không dạy ý chính hai (người và con vật đều thở, cả cá). Hai giỏ mới: "Breathes" · "Biết thở" (năm thẻ: mèo, cá chép, tôm, chim sẻ, cò) và "Does not breathe" · "Không biết thở" (ba thẻ: bóng bay, vỏ ốc, cánh diều). Tám thẻ (trần Discoverer). Thẻ sai không vào giỏ; xếp hết tám thẻ là xong.
+> - **Nhóm `limit` cũ thành giỏ thật** (PM chốt qua đêm, Duy xem lại): "không phải vật sống thì không thở" là nửa kia của ý chính hai. Không còn món bẫy.
+> - Mỗi thẻ "Không biết thở" vẫn giống một thẻ biết thở: diều hình chim và bóng bay ở trên trời như chim, vỏ ốc ở bờ biển như tôm. Bé phải nghĩ "có phải vật sống không", không chọn theo chỗ ở. Bóng bay đặt sau câu w1: chứa đầy không khí không có nghĩa là biết thở. Con tôm vẫn là điều bất ngờ nhỏ: tôm thở dưới nước bằng mang [CẦN KIỂM].
+> - Bỏ thẻ "Water buffalo" (`tray_buffalo`; chỉ dùng lại ảnh `w1_buffalo` của *Khủng long* bài một, không bài nào trỏ khoá này) để tổng là tám; lệch 5·3. Giỏ "Biết thở" vẫn có con trên cạn, dưới nước, biết bay.
+> - Nhãn thẻ giữ nguyên (không thẻ nào có tên giỏ).
+> - Ảnh giỏ: "Biết thở" lấy ảnh ô Học `explore_in_out` (bàn tay đặt lên ngực; bé làm theo được ngay). "Không biết thở": ô Học không có vật không sống; lấy hòn cuội `w1_stone` của câu w1 (vật không sống, lựa chọn sai của w1 nên không lộ Quiz). Hòn cuội và vỏ ốc cùng nằm trên cát nhưng là hai vật khác hẳn; nhờ tester xem có giống thẻ không, nếu giống thì đổi sang cốc nước `w1_water`. Không trùng ảnh thẻ.
 
 ### tray
 id: 52f5ebf7-0bbc-4f29-aa7c-34919f95a156
-type: build_tray
+type: sort_into_groups
 version: 1
-prompt.en: Pick three animals that breathe
-prompt.vi: Chọn ba con vật biết thở
-capacity: 3
-success_when: all_required_and_no_limit
-messages.start.en: Pick one from land, one from water, one that flies.
-messages.start.vi: Em chọn một con trên cạn, một con dưới nước và một con biết bay nhé.
-messages.full.en: No more room! Tap one to take it off.
-messages.full.vi: Hết chỗ rồi! Em chạm vào để bỏ ra nhé.
-messages.balanced.en: Great! They all breathe, even under water.
-messages.balanced.vi: Tuyệt! Con nào cũng thở, cả con sống dưới nước.
-messages.has_limited.en: That one does not breathe. It is not alive.
-messages.has_limited.vi: Thứ này không biết thở. Nó không phải vật sống.
-> Lời nhắn khi đạt đúng với mọi cảnh đạt: cảnh nào cũng có một con sống dưới nước (cá chép hoặc tôm). Rà chữ tester 10/11 (N6): câu cũ "even the fish in water" · "cả con cá dưới nước" sai khi bé chọn con tôm. Lời nhắn `has_limited` nói lý do, đúng cho cả ba món bẫy. "Vật sống" là cách gọi của Tự nhiên và Xã hội [CẦN KIỂM].
-messages.missing.tray_land.en: You still need an animal from land.
-messages.missing.tray_land.vi: Em còn thiếu một con vật sống trên cạn.
-messages.missing.tray_water.en: You still need an animal from water.
-messages.missing.tray_water.vi: Em còn thiếu một con vật sống dưới nước.
-messages.missing.tray_fly.en: You still need an animal that flies.
-messages.missing.tray_fly.vi: Em còn thiếu một con vật biết bay.
+prompt.en: Sort what breathes and what does not.
+prompt.vi: Em xếp thứ biết thở và thứ không biết thở nhé.
+messages.start.en: Is it alive? Does it need air?
+messages.start.vi: Thứ này có phải vật sống? Có cần không khí không?
+messages.done.en: Great! Living things breathe, even under water.
+messages.done.vi: Tuyệt! Vật sống đều thở, cả con sống dưới nước.
+> `prompt` bảy từ, `start` hai câu ba và bốn từ (hỏi đúng tiêu chí, không chỉ thẻ nào vào giỏ nào), `done` bảy từ. `done` là chữ mới: `balanced` cũ ("They all breathe…") sai khi giỏ có cả thứ không thở. "Vật sống" là cách gọi của Tự nhiên và Xã hội [CẦN KIỂM]. [CẦN KIỂM] "Living things breathe" là cách nói giản lược cho trẻ (thực vật cũng trao đổi khí); bài chỉ nói về người và con vật. **Chạy lại `tts`** cho `prompt`, `start`, `done`.
+> Bỏ `capacity`, `success_when`, `messages.full`, `messages.has_limited`, `messages.missing.*`. Ba nhóm cũ `tray_land`, `tray_water`, `tray_fly` gộp thành `tray_breathes`; nhóm `tray_not` bỏ `role: limit`, thành giỏ.
 
-#### group tray_land
-label.en: Lives on land
-label.vi: Sống trên cạn
+#### group tray_breathes
+label.en: Breathes
+label.vi: Biết thở
 color: gi_dong
-role: required
-
-#### group tray_water
-label.en: Lives in water
-label.vi: Sống dưới nước
-color: cham
-role: required
-
-#### group tray_fly
-label.en: Flies
-label.vi: Biết bay
-color: vang_hoe
-role: required
+image.brief: Dùng lại hình `explore_in_out`. Từ khoá tìm ảnh (EN): hand on chest t-shirt close up
+image.alt.en: A hand resting on a chest
+image.alt.vi: Bàn tay đặt lên ngực
+> `alt` chép đúng gốc. Màu lá tre như ô Học "Con vật".
 
 #### group tray_not
 label.en: Does not breathe
 label.vi: Không biết thở
 color: do_son
-role: limit
-> Nhãn `limit` dạng "Không …", gọi tên loại, không gọi tên món bẫy (luật ở `_topic.md`). Dòng điều kiện sẽ là "Cần đủ Sống trên cạn, Sống dưới nước, Biết bay · Không biết thở".
+image.brief: Dùng lại hình `w1_stone`. Từ khoá tìm ảnh (EN): smooth pebble stone sand
+image.alt.en: A smooth stone
+image.alt.vi: Hòn đá cuội
+> `alt` chép đúng gốc.
 
 #### item tray_cat
 label.en: Cat
 label.vi: Con mèo
-group: tray_land
+group: tray_breathes
 image.brief: Dùng lại hình `w3_cat` ở bài `khung-long/khung-long-la-gi`. Từ khoá tìm ảnh (EN): tabby cat on step side view
 image.alt.en: A cat on a step
 image.alt.vi: Con mèo trên bậc thềm
+feedback.en: Watch a sleeping cat's tummy. Does it move?
+feedback.vi: Em nhìn bụng mèo lúc ngủ. Bụng có phồng xẹp?
 
 #### item tray_balloon
 label.en: Balloon
@@ -297,22 +280,28 @@ group: tray_not
 image.brief: Dùng lại hình `w1_balloon`. Từ khoá tìm ảnh (EN): red balloon plain background
 image.alt.en: A red balloon
 image.alt.vi: Quả bóng bay màu đỏ
+feedback.en: A balloon holds air. But is it alive?
+feedback.vi: Bóng bay chứa đầy hơi. Nhưng nó có phải vật sống?
 
 #### item tray_carp
 label.en: Carp
 label.vi: Cá chép
-group: tray_water
+group: tray_breathes
 image.brief: Dùng lại hình `q1_fish` ở bài `khung-long/khung-long-la-gi`. Từ khoá tìm ảnh (EN): common carp side view
 image.alt.en: A carp
 image.alt.vi: Con cá chép
+feedback.en: Look behind its eyes. What are those flaps for?
+feedback.vi: Em nhìn sau mắt cá. Nắp ấy để làm gì?
 
 #### item tray_sparrow
 label.en: Sparrow
 label.vi: Chim sẻ
-group: tray_fly
+group: tray_breathes
 image.brief: [ảnh] Một con chim sẻ đậu trên cành cây, nhìn nghiêng, thấy rõ cả con, nền xanh mờ; không có người, không có chữ. Câu w1 bài hai dùng lại ảnh này. Từ khoá tìm ảnh (EN): Eurasian tree sparrow perched branch
 image.alt.en: A sparrow on a branch
 image.alt.vi: Chim sẻ đậu trên cành
+feedback.en: A sparrow is alive. What do living things need?
+feedback.vi: Chim sẻ là vật sống. Vật sống cần gì?
 
 #### item tray_shell
 label.en: Seashell
@@ -321,20 +310,16 @@ group: tray_not
 image.brief: Dùng lại hình `tray_shell` ở bài `be-mat-trai-dat/nui-lua`. Từ khoá tìm ảnh (EN): seashell white sand
 image.alt.en: A seashell on the sand
 image.alt.vi: Vỏ ốc biển trên cát
-> Thay "Cá đồ chơi" (main session 11/11): không có ảnh cá đồ chơi hợp lệ đủ nét (SK-036). Vỏ ốc rỗng không sống, không thở; vẫn là bẫy giống nhóm dưới nước.
-
-#### item tray_buffalo
-label.en: Water buffalo
-label.vi: Con trâu
-group: tray_land
-image.brief: Dùng lại hình `w1_buffalo` ở bài `khung-long/trai-dat-rat-lau-ve-truoc`. Từ khoá tìm ảnh (EN): water buffalo drinking stream horns
-image.alt.en: A water buffalo
-image.alt.vi: Con trâu
+feedback.en: Is anything alive inside this empty shell?
+feedback.vi: Trong vỏ ốc rỗng này còn con gì sống?
+> Thay "Cá đồ chơi" (main session 11/11): không có ảnh cá đồ chơi hợp lệ đủ nét (SK-036). Vỏ ốc rỗng không sống, không thở; vẫn giống một thứ ở dưới nước.
 
 #### item tray_kite
 label.en: Kite
 label.vi: Cánh diều
 group: tray_not
+feedback.en: It looks like a bird. Is it alive?
+feedback.vi: Diều trông giống chim. Diều có phải vật sống?
 image.brief: [ảnh] Một cánh diều hình con chim có dải ruy băng hồng bay trên trời, không thấy người thả; không có chữ, không có hình in. Cắt từ ảnh CC0 bạn nhỏ thả diều của bài Trái Đất rất lâu về trước (chủ đề Khủng long), bỏ hẳn người thả diều. Từ khoá tìm ảnh (EN): child flying kite field back view
 image.alt.en: A bird-shaped kite in the sky
 image.alt.vi: Cánh diều hình con chim trên trời
@@ -343,7 +328,9 @@ image.alt.vi: Cánh diều hình con chim trên trời
 #### item tray_shrimp
 label.en: Shrimp
 label.vi: Con tôm
-group: tray_water
+group: tray_breathes
+feedback.en: Shrimps live in water, like fish. Think of gills.
+feedback.vi: Tôm sống dưới nước như cá. Em nhớ tới mang nhé.
 image.brief: [ảnh] Một con tôm còn sống trong nước trong (bể kính hoặc suối), nhìn nghiêng, thấy rõ cả con; không phải tôm đã nấu chín (không có màu đỏ cam của tôm luộc); không có người, không có chữ. Từ khoá tìm ảnh (EN): freshwater shrimp alive underwater side view
 image.alt.en: A shrimp in water
 image.alt.vi: Con tôm dưới nước
@@ -352,11 +339,14 @@ image.alt.vi: Con tôm dưới nước
 #### item tray_egret
 label.en: Egret
 label.vi: Con cò
-group: tray_fly
+group: tray_breathes
+feedback.en: An egret is alive, like you. What do you need?
+feedback.vi: Con cò là vật sống, như em. Em cần gì?
 image.brief: [ảnh] Một con cò trắng đang bay sải cánh trên bãi cỏ xanh, chụp ngang, thấy rõ cả con; không có người, không có chữ. Từ khoá tìm ảnh (EN): white egret flying over grass
 image.alt.en: An egret flying over the grass
 image.alt.vi: Con cò bay trên bãi cỏ
 > Theo hình designer chọn (SK-036, designer 10/11): cò bay trên bãi cỏ, không phải ruộng lúa; brief và `alt` sửa theo.
+> `feedback` tám thẻ bảy tới chín từ EN, không có chữ của nhãn giỏ ("breathe", "does", "not"; VI "thở", "biết", "không"), chỉ trỏ cách nghĩ: có phải vật sống không, vật sống cần gì, bụng có phồng xẹp, nhớ tới mang.
 
 ## Quiz
 
@@ -705,8 +695,8 @@ image.alt.vi: Cá voi thở ra trên mặt biển
   - Thưởng (một): cá voi thở trên mặt biển (NOAA).
   - Tổng: hai mươi tám ảnh.
 - **Hình tự vẽ (hai):** q1 bạn nhỏ ngủ trong màn (vẽ từ sau lưng); q5 Mai cạnh cửa kính lạnh (vẽ từ sau lưng, kính còn trong).
-- **Dùng lại từ chủ đề *Khủng long*:** `khung-long-la-gi/q1_fish` (ô Con vật, món cá chép), `khung-long-la-gi/w3_cat`, `khung-long-la-gi/w3_hen`, `trai-dat-rat-lau-ve-truoc/w1_buffalo`, `trai-dat-rat-lau-ve-truoc/tray_frog`, `trai-dat-rat-lau-ve-truoc/t_rex`.
-- **Dùng lại trong bài:** `w1_balloon` (món bóng bay); `q3_pinwheel` (câu q6); `explore_breath_out`, `explore_in_out` (từ `breathe`, `chest`); `q2_gills` (từ `gills`). Từ `oxygen` có ảnh riêng (bể cá có máy sục khí) từ rà chữ 10/11.
+- **Dùng lại từ chủ đề *Khủng long*:** `khung-long-la-gi/q1_fish` (ô Con vật, món cá chép), `khung-long-la-gi/w3_cat`, `khung-long-la-gi/w3_hen`, `trai-dat-rat-lau-ve-truoc/tray_frog`, `trai-dat-rat-lau-ve-truoc/t_rex`. SK-079: bài này thôi dùng `trai-dat-rat-lau-ve-truoc/w1_buffalo` (bỏ thẻ con trâu).
+- **Dùng lại trong bài:** `w1_balloon` (thẻ bóng bay); `w1_stone`, `explore_in_out` (hai giỏ, SK-079); `q3_pinwheel` (câu q6); `explore_breath_out`, `explore_in_out` (từ `breathe`, `chest`); `q2_gills` (từ `gills`). Từ `oxygen` có ảnh riêng (bể cá có máy sục khí) từ rà chữ 10/11.
 - **Bài khác dùng lại hình của bài này:** câu `w1` (bài hai q4, bài ba w1), `explore_in_out` (bài hai w2, bài ba q2_breaths), từ `oxygen` (bài bốn q2_oxygen), `explore_breath_out` (bài hai q2), `tray_sparrow` (bài hai w1), `q3_pinwheel` (bài hai q5). Bảng Hình dùng chung ở `_topic.md`.
 - **Các lựa chọn trong một câu cùng khung, cùng kiểu:**
   - w1: ba vật đơn lẻ trên nền trơn, cùng cỡ.
@@ -715,33 +705,37 @@ image.alt.vi: Cá voi thở ra trên mặt biển
   - q4: ba vật đơn lẻ trên nền trơn hoặc nền thật cùng kiểu.
   - q5: ba ô cửa kính cùng khung gỗ, cùng góc thẳng, chỉ khác mặt kính (trong, mờ hơi nước, bụi).
 - **An toàn:** không có trẻ em nhận ra mặt. Thợ lặn chụp từ phía sau. Không có cá chết, cá trên thớt (thẻ mang cá chọn ảnh cá còn sống). Tôm còn sống, không phải tôm luộc.
-- **Kệ Chơi:** chín món đều là ảnh chụp; ba món bẫy (bóng bay, cá đồ chơi, diều) cũng là ảnh, để kiểu hình không báo đúng sai.
-- **Màu:** Học: hít vào và thở ra `cham`, con vật `gi_dong`, khí ô-xi `vang_hoe`, hơi thở ra `do_son`. Chơi: trên cạn `gi_dong`, dưới nước `cham`, biết bay `vang_hoe`, nhóm "Không biết thở" `do_son`.
+- **Kệ Chơi:** chín món đều là ảnh chụp; ba món bẫy (bóng bay, cá đồ chơi, diều) cũng là ảnh, để kiểu hình không báo đúng sai. SK-079: còn tám thẻ (bỏ con trâu), ba thẻ giỏ "Không biết thở" (bóng bay, vỏ ốc, diều) vẫn là ảnh chụp.
+- **Màn giỏ (SK-079):** hai giỏ, tám thẻ (kệ ba hàng, spec designer). Ảnh giỏ: "Biết thở" hình vẽ bàn tay đặt lên ngực (ô Học `explore_in_out`); "Không biết thở" hòn cuội `w1_stone` (ảnh của câu w1). Không trùng ảnh thẻ, không ảnh mới. Mục chọn ảnh `tray.tray_buffalo` của bài này không còn chỗ trỏ (designer bỏ được; ảnh gốc `w1_buffalo` ở *Khủng long* bài một không đổi).
+- **Số chỗ dùng mỗi ảnh trong bài** (luật 7 tối đa ba chỗ; SK-079, dự kiến theo brief, chốt sau khi chạy `images check`):
+
+  | Ảnh (gốc) | Chỗ dùng trong bài | Số chỗ |
+  | --- | --- | --- |
+  | `explore_in_out` bàn tay trên ngực | ô Học, từ `chest`, giỏ | 3 |
+  | `w1_balloon` bóng bay | w1, thẻ | 2 |
+  | `w1_stone` hòn cuội | w1, giỏ | 2 |
+  | `khung-long-la-gi/q1_fish` cá chép | ô Học `explore_animals`, thẻ | 2 |
+  | `khung-long-la-gi/w3_cat`, `tray_sparrow`, `tray_shrimp`, `tray_egret`, `tray_kite`, `nui-lua/tray_shell` | thẻ | 1 mỗi ảnh |
+- **Màu:** Học: hít vào và thở ra `cham`, con vật `gi_dong`, khí ô-xi `vang_hoe`, hơi thở ra `do_son`. Chơi (giỏ, SK-079): Biết thở `gi_dong`, Không biết thở `do_son`.
 - Ý chính chưa có trường hình. Gợi ý nếu sau này có màn tóm tắt: bàn tay trên ngực; cá chép; thợ lặn.
 
 ## Ghi chú cho dev
 
 - **Block và format:**
   - Học: `explore_groups` (`explore`, bốn nhóm), `word_list` (`new_words`, bốn từ core: breathe, oxygen, chest, gills; `gills` thêm 15/11, SK-047).
-  - Chơi: `build_tray` (`tray`): ba chỗ, ba nhóm `required`, một nhóm `limit`, chín món.
+  - Chơi: `sort_into_groups` (`tray`, SK-079): **hai** giỏ cùng lúc (`tray_breathes` năm thẻ, `tray_not` ba thẻ), **tám thẻ**, không món bẫy; giỏ và thẻ có nhãn chữ EN/VI; mọi thẻ có `feedback`. Khoá giỏ `tray_breathes` mới (ba nhóm cũ gộp lại).
   - Khởi động: `single_choice` (w1, `prior_knowledge`), `true_false` (w2, `recall_from.lesson: khung-long/vi-sao-khung-long-bien-mat`, đáp án Đúng). DOK một.
   - Quiz: `true_false` (q1 Đúng, q6 Sai, `speaker: na`), `fill_blank_bank` (q2, một ô trống, ba thẻ có hình), `multi_choice` (q3, bốn lựa chọn, hai đúng), `single_choice` (q4, q5, ba lựa chọn). Bốn format, đều hiện được ở app 0.1.0.
   - DOK từ q1 tới q6: 1, 1, 2, 2, 2, 3.
   - Câu có `misconception`: q6, key `breathe_out_same_air`.
-- **Hình:** câu hỏi có `image`: w1, w2, q1 tới q6; mọi option, mọi thẻ từ, chín món Chơi, bốn nhóm Học, bốn từ vựng, thẻ thưởng.
+- **Hình:** câu hỏi có `image`: w1, w2, q1 tới q6; mọi option, mọi thẻ từ, tám thẻ và hai giỏ Chơi (SK-079), bốn nhóm Học, bốn từ vựng, thẻ thưởng.
 - **Tham chiếu:** `topic: ho-hap`; `recall_from.lesson` của w2 trỏ bài năm *Khủng long* (đã có id); `misconception: breathe_out_same_air` (id điền khi chạy `ids` cho `_topic.md`).
 - **Vị trí đáp án đúng:** hết hiệu lực 15/11 (SK-047, app xáo lựa chọn).
-- **Màn Chơi, ví dụ để kiểm:**
-  - mở màn → `start`;
-  - Con mèo, Cá chép, Chim sẻ → `balanced`;
-  - Cánh diều → `has_limited`;
-  - Con mèo, Con trâu, Con tôm (thiếu nhóm biết bay) → `missing.tray_fly`;
-  - rồi chạm Con cò → `full`;
-  - bỏ Con trâu, đặt Con cò → `balanced`.
+- **Màn Chơi, ví dụ để kiểm (`sort_into_groups`, SK-079):** mở màn → tự đọc `start`; Cánh diều vào giỏ "Biết thở" → thẻ trượt về kệ, hiện `feedback` "It looks like a bird. Is it alive?"; sai lần hai → giỏ "Không biết thở" sáng; Con tôm vào "Biết thở" → thẻ vào giỏ, đọc tên giỏ; xếp hết tám thẻ → `done`, mũi tên sang Quiz. Kệ tám thẻ: ba hàng.
 - **Số từ EN trên một màn** (đếm như các chủ đề trước, món ví dụ ở Học không tính):
   - Học khoảng hai mươi tám: mục tiêu 8, hướng dẫn 3, bốn nhãn 7, câu dài nhất 9 (hai câu ngắn ở ô Con vật cộng lại 10), ô Từ mới 5.
   - Khởi động và Quiz: nhiều nhất là q3 (khoảng hai mươi tám: câu hỏi 7, hướng dẫn 5, bốn nhãn 4, giải thích sai 11) và q6 (khoảng hai mươi tám: câu hỏi 3, hướng dẫn 4, lời Na 9, hai nhãn 2, giải thích đúng 13 trong hai câu).
-  - Chơi khoảng năm mươi: chín tên 12, bốn chip 9, dòng điều kiện khoảng 10, lời nhắn dài nhất 10, lệnh 5. Như các chủ đề trước, chờ PM chốt cách đếm màn Chơi.
+  - Chơi (giỏ, SK-079) khoảng hai mươi lăm: tám tên thẻ 9, hai tên giỏ 4, lời dài nhất 7, lệnh 7.
 - **Từ EN có thể ngoài Starters/Movers** (theo trí nhớ, cần đối chiếu danh sách Cambridge): từ mới breathe, oxygen, chest, gills; tên vật carp, shrimp, egret, sparrow, pinwheel, scales, fins, diver, tank, coral reef; từ khác asleep, alive, foggy, dusty, mist (chỉ ở `alt`), energy.
 - **Giọng đọc:** EN nghe thử "oxygen", "gills". VI "ô-xi" là hai âm tiết tiếng Việt. Không có ký hiệu, không có dấu "—" trong chuỗi VI.
 - **Câu "Em nghĩ sao?"** (đề xuất schema v1.1 `think_first`, như hai chủ đề trước), đặt trước phần Học:

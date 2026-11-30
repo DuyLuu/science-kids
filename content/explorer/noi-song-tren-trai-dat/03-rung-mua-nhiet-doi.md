@@ -8,6 +8,7 @@ est_minutes: 6
 sensitive: false
 archived: false
 ai_draft: true
+thinking_tool: cluster
 ---
 
 ## Tiêu đề
@@ -89,7 +90,7 @@ recall_from.kind: lesson
 recall_from.lesson: sinh-vat-song-o-dau/noi-song-cua-con-vat
 prompt.en: Forests have tall trees to climb.
 prompt.vi: Rừng có cây cao để leo trèo.
-image.brief: Dùng lại hình `tray_forest` ở bài `be-mat-trai-dat/dat-va-nuoc-tren-trai-dat`. Từ khoá tìm ảnh (EN): forest green canopy aerial
+image.brief: Dùng lại hình `w1_forest` ở bài `thoi-tiet-va-thien-tai/lu-lut-va-han-han`. Từ khoá tìm ảnh (EN): forest green canopy aerial
 image.alt.en: A green forest
 image.alt.vi: Khu rừng xanh
 answer: true
@@ -227,77 +228,52 @@ term_keys: rainforest, treetop
 
 ## Chơi
 
-> Bé chọn ba con vật rừng mưa ở ba tầng: một con leo trèo trên cây (con lười, con vượn), một con biết bay (chim hồng hoàng, vẹt đuôi dài), một con trên mặt đất (ếch phi tiêu độc). Đạt khi khay có đủ ba con vật rừng mưa (SK-072, `fill_no_limit`: không cần mỗi tầng một con; con lười, con vượn, chim hồng hoàng vẫn đạt). Con vật nơi khác không vào khay: nó trượt về kệ và app đọc `has_limited`.
-> SK-072 (25/11): **Chơi mất một phần ý của trò** (con vật rừng mưa sống cả trên cao lẫn dưới thấp, mỗi tầng một con). Nay bé chọn ba con trên cây vẫn đạt, nên trò chơi chủ yếu kiểm "con nào sống ở rừng mưa". Ý chính ba "Many animals live high in the trees" vẫn còn (bốn trong năm món đúng sống trên cây hoặc bay). Lời `balanced` nói chung về con vật rừng mưa, đúng với mọi bộ ba đạt. Đã báo trong ticket SK-072, chờ SK-071 (xếp vào giỏ theo tầng).
-> Món bẫy giống một nhóm nhưng sống nơi khác: cú tuyết (biết bay, giống nhóm chim), cáo Bắc Cực (đi trên mặt đất, giống nhóm trên mặt đất), chim cánh cụt hoàng đế (chim). Cả ba là con vật bài 1, bài 2.
-> Kệ tám món, toàn ảnh chụp. Lời nhắn mở đầu chỉ mời chọn ba con, không kể tên ba nhóm (SK-072).
+> Xếp vào giỏ (`sort_into_groups`, SK-071 bước 2, 29/11, nháp AI; chế độ từng giỏ một): hai giỏ theo tầng, đúng hai ô Học cuối: "In the trees" · "Trên cây cao" (con vượn, chim hồng hoàng, vẹt đuôi dài) và "On the ground" · "Trên mặt đất" (ếch phi tiêu độc, con cuốn chiếu). Năm thẻ. *(29/11 chiều: tên giỏ đầu rút từ "Up in the trees"; thêm thẻ cuốn chiếu để giỏ mặt đất có hai thẻ.)* Thẻ sai không vào giỏ; xếp hết năm thẻ là xong.
+> Giỏ lấy lại ý SK-072 làm mất ("con vật rừng mưa sống cả trên cao lẫn dưới thấp") và sửa `forest_animals_on_ground` bằng tay: ba thẻ vào giỏ trên cao, một thẻ vào giỏ mặt đất, đúng ý chính ba "Many animals live high in the trees". **Lệch luật "chia đều" (ba và một; PM chốt qua đêm, Duy xem lại):** rừng mưa của bài chỉ có một con sống trên mặt đất (ếch phi tiêu độc), và chính sự chênh này là ý của bài. Không thêm con mới để cân giỏ.
+> Ba nhóm `required` cũ gộp: "Climbs trees" và "Flies" thành giỏ "Up in the trees" (ô Học "Up in the trees" đã gồm cả con leo trèo lẫn chim; nhãn giỏ trùng nhãn ô Học, một ý một nhãn). Nhóm `limit` "Not a rainforest animal" không phải ý chính của bài, nên bỏ cả ba món bẫy (cú tuyết, cáo Bắc Cực, chim cánh cụt hoàng đế), không thành giỏ. Ý của bẫy cũ (con vật vùng cực không sống ở rừng mưa) vẫn ở câu q1 (lựa chọn sai chim cánh cụt hoàng đế), q4 (cáo Bắc Cực, hải cẩu).
+> Bỏ thẻ con lười: ảnh của nó (ô Học "Up in the trees") thành ảnh giỏ trên cao. Giỏ "On the ground" không lấy ảnh ô Học: ô đó là ếch phi tiêu độc (cùng loài thẻ), ảnh rừng Cát Tiên đã năm chỗ. Dùng ảnh đống lá khô của *Sinh vật sống ở đâu?* bài sáu (ảnh cảnh mặt đất, không con vật). Designer xem: nếu khung vuông trông giống khu vườn quá, tìm ảnh mặt đất rừng theo brief ở Ghi chú cho hoạ sĩ.
+> **Thứ tự giỏ:** "In the trees" mở trước (ý chính ba, con lười treo trên cành dễ thấy nhất; giỏ nhiều thẻ hơn). Lúc giỏ này mở, chạm ếch hay cuốn chiếu thì thẻ về kệ và bé nghe `feedback` ("Look at the fallen leaves around it.", "What is it crawling on?"). "On the ground" là giỏ cuối.
+> (Lượt trước: lệch luật "chia đều" ba và một; 29/11 chiều thêm thẻ cuốn chiếu, nay ba và hai, đúng luật.)
 
 ### tray
 id: e5c9d7ea-bc70-40d4-8893-6e0181ed845b
-type: build_tray
+type: sort_into_groups
 version: 1
-prompt.en: Pick three rainforest animals
-prompt.vi: Chọn ba con vật sống ở rừng mưa nhiệt đới
-capacity: 3
-success_when: fill_no_limit
-messages.start.en: Pick three rainforest animals.
-messages.start.vi: Em chọn ba con vật sống ở rừng mưa nhiệt đới nhé.
-messages.balanced.en: Great! Rainforest animals live high and low.
-messages.balanced.vi: Tuyệt! Con vật rừng mưa sống cả trên cao lẫn dưới thấp.
-messages.has_limited.en: That one does not live in the rainforest.
-messages.has_limited.vi: Con này không sống ở rừng mưa nhiệt đới.
-> Lời nhắn `has_limited` đúng với cả ba món bẫy. Lời nhắn `balanced` là câu chung về con vật rừng mưa (ý chính ba), không nói riêng ba con trên khay, nên vẫn đúng khi bé chọn ba con cùng tầng.
-> SK-072 (25/11): `success_when` đổi sang `fill_no_limit`; bỏ `messages.full` và ba `messages.missing.*`. `start` cũ "Look up high and down on the ground." · "Em nhìn cả lên cây cao lẫn xuống mặt đất nhé." gợi ba tầng (nhóm con), đổi thành lời mời chọn ba con. Sinh lại hai clip `start`.
-> Nhãn nhóm "On the ground" · "Trên mặt đất" trùng nhãn ô Học (một ý một nhãn). Nhóm "Climbs trees" theo bảng Chơi chung; ô Học "Up in the trees" gồm cả con leo trèo lẫn chim.
-> Sửa 16/11 (tester C1, n4): chữ VI "dưới mặt đất" đổi thành "trên mặt đất" ở nhãn, lời nhắn; lời nhắn mở đầu VI theo sát EN ("nhìn lên … xuống mặt đất"); lệnh và nhãn nhóm `limit` VI viết đủ "rừng mưa nhiệt đới" (lần nhắc đầu trên màn Chơi).
+prompt.en: Put each animal in its basket.
+prompt.vi: Em xếp mỗi con vật vào đúng giỏ nhé.
+messages.start.en: In the trees, or on the ground?
+messages.start.vi: Con này sống trên cây cao hay trên mặt đất nhỉ?
+messages.done.en: Great! Many rainforest animals live high in the trees.
+messages.done.vi: Tuyệt! Nhiều con vật rừng mưa sống trên cây cao.
+> `start` EN đổi 29/11 chiều theo tên giỏ mới ("Up in the trees, or on the ground?" → "In the trees, or on the ground?"); VI giữ. Cần sinh lại clip `start` EN.
+> `prompt` sáu từ, `start` bảy từ, `done` chín từ (ý chính ba, đúng với cả bộ thẻ). Lời `balanced`, `has_limited` của khay SK-072 bỏ. Chữ VI "trên mặt đất", không "dưới mặt đất" (tester C1, 16/11). VI viết "rừng mưa" ở `done` vì nhãn bài, ô Học đã nói đủ "rừng mưa nhiệt đới". Sinh lại clip `prompt`, `start`, `done` EN và VI.
 
-#### group tray_climb
-label.en: Climbs trees
-label.vi: Leo trèo trên cây
+#### group tray_up
+label.en: In the trees
+label.vi: Trên cây cao
+> Sửa 29/11 chiều (tester SK-071 "Lô nội dung 2" mục c): tên EN cũ "Up in the trees" bốn từ, quá quy ước. Tên mới "In the trees" ba từ, cùng dạng cụm chỉ nơi với "On the ground". VI giữ. Ô Học vẫn tên "Up in the trees" (ô Học không có trần đó); hai tên cùng một ý. Cần sinh lại clip nhãn giỏ EN.
 color: vang_hoe
-role: required
-
-#### group tray_fly
-label.en: Flies
-label.vi: Biết bay
-color: cham
-role: required
+image.brief: Dùng lại hình `explore_trees`. Từ khoá tìm ảnh (EN): Bradypus sloth
+image.alt.en: A sloth hanging from a branch
+image.alt.vi: Con lười treo trên cành cây
 
 #### group tray_ground
 label.en: On the ground
 label.vi: Trên mặt đất
 color: nau_dat
-role: required
-
-#### group tray_not
-label.en: Not a rainforest animal
-label.vi: Không sống ở rừng mưa nhiệt đới
-color: do_son
-role: limit
-
-#### item tray_sloth
-label.en: Sloth
-label.vi: Con lười
-group: tray_climb
-image.brief: Dùng lại hình `explore_trees`. Từ khoá tìm ảnh (EN): Bradypus sloth
-image.alt.en: A sloth hanging from a branch
-image.alt.vi: Con lười treo trên cành cây
-
-#### item tray_owl
-label.en: Snowy owl
-label.vi: Cú tuyết
-group: tray_not
-image.brief: Dùng lại hình `tray_owl` ở bài `noi-song-tren-trai-dat/bac-cuc`. Từ khoá tìm ảnh (EN): Bubo scandiacus
-image.alt.en: A snowy owl on the snow
-image.alt.vi: Cú tuyết trên nền tuyết
+image.brief: Dùng lại hình `explore_leaves` ở bài `sinh-vat-song-o-dau/nhung-noi-song-nho-xiu`. Từ khoá tìm ảnh (EN): pile of dry leaves under tree
+image.alt.en: A pile of dry leaves
+image.alt.vi: Đống lá khô dưới gốc cây
 
 #### item tray_hornbill
 label.en: Hornbill
 label.vi: Chim hồng hoàng
-group: tray_fly
+group: tray_up
 image.brief: [ảnh] Một con chim hồng hoàng (mỏ to màu vàng có cái mũ sừng phía trên, lông đen và trắng) đậu trên cành cây, nhìn ngang, thấy cả con và cái mỏ; ảnh ngang có khoảng trống quanh con chim (dùng ở khung vuông kệ Chơi, thẻ ba lựa chọn câu q1, thẻ thưởng); chim hoang dã: không lưới, chuồng, dây buộc, người, chữ. Từ khoá tìm ảnh (EN): Buceros bicornis; great hornbill tree
 image.alt.en: A hornbill on a branch
 image.alt.vi: Chim hồng hoàng đậu trên cành
+feedback.en: Look where it sits in the picture.
+feedback.vi: Em nhìn xem nó đang đậu ở đâu trong hình.
 > Hình gốc của cả chủ đề (bài 4, 8 dùng lại). Ảnh hồng hoàng hoang dã ít (khoảng năm ảnh qua luật, nhiều ảnh thấy lưới).
 > [CẦN KIỂM] Chim hồng hoàng (Buceros bicornis) có ở rừng Việt Nam; mỏ có mũ sừng.
 
@@ -308,42 +284,45 @@ group: tray_ground
 image.brief: Dùng lại hình `explore_ground`. Từ khoá tìm ảnh (EN): Dendrobates
 image.alt.en: A tiny frog on fallen leaves
 image.alt.vi: Con ếch nhỏ trên lá rụng
+feedback.en: Look at the fallen leaves around it.
+feedback.vi: Em nhìn lớp lá rụng quanh nó nhé.
 
-#### item tray_fox
-label.en: Arctic fox
-label.vi: Cáo Bắc Cực
-group: tray_not
-image.brief: Dùng lại hình `explore_fox` ở bài `noi-song-tren-trai-dat/bac-cuc`. Từ khoá tìm ảnh (EN): Vulpes lagopus
-image.alt.en: An Arctic fox in the snow
-image.alt.vi: Cáo Bắc Cực trên tuyết
+#### item tray_millipede
+label.en: Millipede
+label.vi: Con cuốn chiếu
+group: tray_ground
+image.brief: Dùng lại hình `explore_millipedes` ở bài `goi-ten-va-nhom-dong-vat/con-trung-va-con-vat-nhieu-chan`. Từ khoá tìm ảnh (EN): millipede on dry leaves side view
+image.alt.en: A millipede on dry leaves
+image.alt.vi: Con cuốn chiếu trên lá khô
+feedback.en: What is it crawling on?
+feedback.vi: Nó đang bò trên cái gì nhỉ?
+> Thẻ mới 29/11 chiều (tester SK-071 "Lô nội dung 2" mục e: giỏ "On the ground" chỉ một thẻ, TEMPLATE đòi hai tới ba thẻ mỗi giỏ khi có hai giỏ). Con cuốn chiếu bé đã gặp ở *Gọi tên và nhóm động vật* bài 7 và *Sinh vật sống ở đâu?* bài 6; ảnh bò trên lá khô, đúng tầng mặt đất rừng (ví dụ ô Học "hides under fallen leaves"). Nay ba và hai thẻ; ý "nhiều con vật sống trên cao" (ý chính ba) vẫn rõ vì giỏ trên cao nhiều thẻ hơn. `feedback` năm từ EN, không chữ của tên giỏ ("ground", "trees"; "mặt đất", "cây"). Một chỗ trong bài.
+> [CẦN KIỂM] Cuốn chiếu sống ở lớp lá rụng trên mặt đất rừng mưa nhiệt đới.
 
 #### item tray_gibbon
 label.en: Gibbon
 label.vi: Con vượn
-group: tray_climb
+group: tray_up
 image.brief: [ảnh] Một con vượn đen má vàng (con đực lông đen má vàng nhạt, hoặc con cái lông vàng nâu) đu hoặc ngồi trên cành cây cao giữa tán lá, thấy cả con và rõ đôi tay rất dài; ảnh ngang có khoảng trống quanh con vật (dùng ở khung vuông kệ Chơi, thẻ ba lựa chọn câu q4, bài 4 câu w1); vượn hoang dã: không lưới, chuồng, dây thừng, sàn gỗ trại cứu hộ, người, chữ. Ưu tiên ảnh iNaturalist chụp ở Cát Tiên. Từ khoá tìm ảnh (EN): Nomascus gabriellae; yellow-cheeked gibbon
 image.alt.en: A gibbon with long arms
 image.alt.vi: Con vượn có đôi tay dài
+feedback.en: What do its long arms hold on to?
+feedback.vi: Đôi tay dài của nó bám vào đâu nhỉ?
 > Hình gốc của cả chủ đề (bài 4 câu w1 dùng lại).
 > **Lệch `_topic.md`:** `alt` đổi từ "A gibbon in a tree" · "Con vượn trên cây" thành "A gibbon with long arms" · "Con vượn có đôi tay dài". Lý do: ảnh này là đáp án câu q4 bài này ("Which animal needs tall trees to live?" · "Con nào cần cây cao để sống?") và câu w1 bài 4 ("Which one lives high in the trees?" · "Con nào sống trên cây cao?"); `alt` cũ có chữ "tree" · "trên cây" của câu hỏi (Lỗi hay gặp số mười hai). Phiên chính sửa bảng `alt` ở `_topic.md` và chỗ dùng ở bài 4. Brief vì vậy đòi ảnh thấy rõ đôi tay dài.
 > [CẦN KIỂM] Vượn đen má vàng sống ở rừng Cát Tiên; con đực lông đen, con cái lông vàng.
 
-#### item tray_emperor
-label.en: Emperor penguin
-label.vi: Chim cánh cụt hoàng đế
-group: tray_not
-image.brief: Dùng lại hình `tray_emperor` ở bài `noi-song-tren-trai-dat/nam-cuc`. Từ khoá tìm ảnh (EN): Aptenodytes forsteri
-image.alt.en: An emperor penguin on the ice
-image.alt.vi: Chim cánh cụt hoàng đế trên băng
-
 #### item tray_macaw
 label.en: Macaw
 label.vi: Vẹt đuôi dài
-group: tray_fly
+group: tray_up
 image.brief: [ảnh] Một con vẹt đuôi dài đỏ (lông đỏ tươi, cánh có vàng và xanh dương, đuôi rất dài) đậu trên cành hoặc đang bay giữa cây xanh, thấy cả con và cái đuôi dài; ảnh ngang có khoảng trống quanh con chim (khung vuông kệ Chơi); chim hoang dã: không lồng, cầu đậu, dây xích chân, tay người, chữ. Từ khoá tìm ảnh (EN): Ara macao; scarlet macaw wild
 image.alt.en: A red macaw
 image.alt.vi: Vẹt đuôi dài màu đỏ
+feedback.en: Can it fly up high?
+feedback.vi: Nó có bay lên cao được không?
 > Hình gốc (chỉ dùng ở kệ Chơi bài này).
+> `feedback` năm tới tám từ EN, không gọi tên giỏ (không nói "trees", "ground"). Ếch: trỏ lớp lá rụng trong ảnh thẻ; ba thẻ trên cao: trỏ chỗ đậu, đôi tay bám cành, đôi cánh.
 > [CẦN KIỂM] Vẹt đuôi dài đỏ sống ở rừng mưa Trung Mỹ và A-ma-dôn.
 
 ## Quiz
@@ -357,8 +336,8 @@ id: 1ede20dc-2ddf-4c66-bd03-4daec94e0ce1
 format: single_choice
 version: 1
 dok: 1
-prompt.en: Which animal lives in the rainforest?
-prompt.vi: Con nào sống ở rừng mưa nhiệt đới?
+prompt.en: Which animal lives in the rainforest treetops?
+prompt.vi: Con nào sống trên ngọn cây rừng mưa nhiệt đới?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
 image.alt.en: A bamboo fence in a garden
 image.alt.vi: Hàng rào tre trước khu vườn
@@ -368,6 +347,7 @@ explanation_correct.en: Yes! A hornbill flies between tall trees.
 explanation_correct.vi: Đúng rồi! Chim hồng hoàng bay giữa những cây cao.
 explanation_wrong.en: The answer is the hornbill. It lives in treetops.
 explanation_wrong.vi: Đáp án là chim hồng hoàng. Chim hồng hoàng sống trên ngọn cây.
+> E2 (content-editor 29/11 tối, nháp AI; SK-082 danh sách E2 #4 bài 3 · q1): thêm từ core `treetop` vào câu hỏi ("rainforest treetops"); nhãn lựa chọn giữ tên con vật (mọi lựa chọn của câu là con vật). Giữ ý ba, ô q1, `single_choice`, DOK 1, ba lựa chọn. Câu EN bảy từ. Đổi chữ: `prompt`.
 > Hai lựa chọn sai là con vật nơi lạnh bé đã học ở bài 1, bài 2; đáp án là ảnh bé vừa gặp ở kệ Chơi (và nghe tên ở `fact` ô Việt Nam, từ SK-070 25/11; trước là ví dụ của ô đó), không phải ảnh mới duy nhất.
 
 #### option q1_walrus
@@ -460,7 +440,7 @@ explanation_correct.en: Yes! A gibbon swings from branch to branch.
 explanation_correct.vi: Đúng rồi! Vượn đu từ cành này sang cành khác.
 explanation_wrong.en: The answer is the gibbon. It lives high up.
 explanation_wrong.vi: Đáp án là con vượn. Vượn sống trên cây cao.
-> DOK 2: ô Học nói con lười sống "high in the trees"; vượn ở nhóm "Climbs trees" của kệ Chơi (từ SK-070 app không đọc ví dụ "gibbons ... live up here, too" nữa); câu hỏi đổi góc nhìn thành "cần cây cao để sống". Bé áp ý chính ba vào ba con vật, so tay chân (tay dài để đu cành, chân chạy trên tuyết, chân chèo) để chọn con không sống được nếu thiếu cây. Cáo Bắc Cực, hải cẩu bé đã học ở bài 1, bài 2.
+> DOK 2: ô Học nói con lười sống "high in the trees"; vượn ở giỏ "Up in the trees" của Chơi (SK-071; trước là nhóm "Climbs trees" của kệ; từ SK-070 app không đọc ví dụ "gibbons ... live up here, too" nữa); câu hỏi đổi góc nhìn thành "cần cây cao để sống". Bé áp ý chính ba vào ba con vật, so tay chân (tay dài để đu cành, chân chạy trên tuyết, chân chèo) để chọn con không sống được nếu thiếu cây. Cáo Bắc Cực, hải cẩu bé đã học ở bài 1, bài 2.
 > `alt` của đáp án đã đổi để không có chữ "tree" của câu hỏi (ghi chú dưới món `tray_gibbon`).
 > [CẦN KIỂM] Vượn đu từ cành này sang cành khác bằng đôi tay dài, sống gần như suốt đời trên cây.
 
@@ -561,7 +541,7 @@ explanation_wrong.en: This is false. Sloths and gibbons live in trees.
 explanation_wrong.vi: Câu này sai. Con lười và con vượn sống trên cây.
 feedback_true.en: Hornbills and macaws fly over the treetops.
 feedback_true.vi: Chim hồng hoàng và vẹt đuôi dài bay trên ngọn cây.
-> Câu misconception (`forest_animals_on_ground`), bằng hình, DOK 2: bé còn nghĩ "con vật trong rừng đều đi trên mặt đất" (như hổ, nai bé hay thấy trong truyện) sẽ chạm gật đầu. Bé áp điều đã học (ô "Up in the trees", ba nhóm ở kệ Chơi) để bác câu nói. Câu chỉ kiểm một việc: con vật rừng mưa có sống trên cây không. "Every" là câu khẳng định, không chữ phủ định.
+> Câu misconception (`forest_animals_on_ground`), bằng hình, DOK 2: bé còn nghĩ "con vật trong rừng đều đi trên mặt đất" (như hổ, nai bé hay thấy trong truyện) sẽ chạm ngón cái lên. Bé áp điều đã học (ô "Up in the trees", giỏ "In the trees" ba thẻ và giỏ "On the ground" hai thẻ ở Chơi, SK-071; số thẻ đổi 29/11 chiều) để bác câu nói. Câu chỉ kiểm một việc: con vật rừng mưa có sống trên cây không. "Every" là câu khẳng định, không chữ phủ định.
 > Hình là rừng nhiều tầng cây, không có con vật nổi bật trên mặt đất (không dùng ảnh ếch trên lá rụng), nên không đẩy bé về phía misconception.
 > Gợi ý trỏ tới trò chơi bé vừa chơi (bằng chứng: con leo trèo, con biết bay), không trỏ tới ô "Up in the trees" có câu chính là phán quyết. `feedback_true` (chim) và `explanation_wrong` (con leo trèo) nói hai nhóm khác nhau, không lặp ý.
 > `explanation_correct` đứng một mình được cho thẻ "Ý sai → Ý đúng" ở bước Tổng kết: "Every rainforest animal lives on the ground." → "Many rainforest animals live high in the trees.".
@@ -665,13 +645,26 @@ image.alt.vi: Chim hồng hoàng đậu trên cành
   - ếch phi tiêu độc: tránh ảnh bể nuôi (nền rêu nhân tạo, kính phản chiếu);
   - con lười: tránh ảnh người bế, ảnh ở trại cứu hộ;
   - rừng A-ma-dôn: tránh ảnh có khoảng rừng bị phá, khói cháy.
-- **Màu:** Học: rừng mưa Việt Nam `gi_dong`, A-ma-dôn `cham`, trên cây cao `vang_hoe`, trên mặt đất `nau_dat`. Chơi: leo trèo `vang_hoe`, biết bay `cham`, trên mặt đất `nau_dat`, không sống ở rừng mưa `do_son`.
+- **Màu:** Học: rừng mưa Việt Nam `gi_dong`, A-ma-dôn `cham`, trên cây cao `vang_hoe`, trên mặt đất `nau_dat`. Giỏ (SK-071, 29/11): "Up in the trees" `vang_hoe`, "On the ground" `nau_dat` (cùng màu ô Học). (Khay cũ: leo trèo `vang_hoe`, biết bay `cham`, trên mặt đất `nau_dat`, không sống ở rừng mưa `do_son`.)
+- **Màn giỏ (SK-071 bước 2):** "Up in the trees" là ảnh con lười treo trên cành của ô Học (thẻ: vượn, chim hồng hoàng, vẹt đuôi dài; con lười không còn là thẻ); "On the ground" là ảnh đống lá khô dưới gốc cây của *Sinh vật sống ở đâu?* bài sáu (thẻ: ếch phi tiêu độc). Khung vuông `tray_item`: con lười thấy cành và tán lá; đống lá thấy rõ là mặt đất. Nếu khung vuông đống lá trông giống vườn nhà quá, tìm ảnh mới: [ảnh] Mặt đất rừng mưa nhiệt đới phủ lớp lá rụng nâu, vài cây non nhỏ, gốc cây ở mép ảnh, chụp tầm thấp; không con vật, không người, không đường mòn, không chữ; ảnh thật miễn phí cho phép thương mại (CC0, PD, CC BY), không ảnh AI. Từ khoá tìm ảnh (EN): rainforest floor leaf litter.
+- **Số chỗ dùng mỗi ảnh trong bài** (luật 7 tối đa ba chỗ), các ảnh của màn giỏ; chốt sau khi phiên chính chạy `images check`:
+
+  | Ảnh (gốc) | Chỗ dùng trong bài | Số chỗ |
+  | --- | --- | --- |
+  | `explore_trees` con lười | ô Học, giỏ "In the trees", từ `sloth` | 3 (thẻ cũ thành ảnh giỏ, không tăng) |
+  | `con-trung-va-con-vat-nhieu-chan/explore_millipedes` cuốn chiếu | thẻ (từ 29/11 chiều) | 1 |
+  | `sinh-vat-song-o-dau/explore_leaves` đống lá khô | giỏ "On the ground" | 1 |
+  | `explore_ground` ếch phi tiêu độc | ô Học, thẻ | 2 |
+  | `tray_gibbon` vượn | thẻ, q4_gibbon, từ `gibbon` | 3 |
+  | `tray_macaw` vẹt đuôi dài | thẻ | 1 |
+  | `tray_hornbill` chim hồng hoàng | thẻ, q1_hornbill, từ `hornbill`, thẻ thưởng | 4 (quá luật 7 từ trước, không do giỏ; SK-077) |
+  | `bac-cuc/explore_fox`, `nam-cuc/tray_emperor` | q4_fox; q1_emperor | 1 mỗi ảnh (bỏ thẻ); `bac-cuc/tray_owl` không còn trong bài |
 
 ## Ghi chú cho dev
 
-- **Block và format:** Học `explore_groups` bốn nhóm + `word_list` (rainforest, treetop). Chơi `build_tray` ba chỗ, ba nhóm `required`, một nhóm `limit`, tám món. Khởi động `single_choice` (w1, hai lựa chọn), `true_false` (w2 Đúng). Quiz `single_choice` (q1, q4, q5; ba lựa chọn), `true_false` (q2 Sai, q3 Đúng, q6 Sai). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`forest_animals_on_ground`). Không có `labels` ở câu `true_false`.
+- **Block và format:** Học `explore_groups` bốn nhóm + `word_list` (rainforest, treetop). Chơi `sort_into_groups` (SK-071 bước 2): hai giỏ (`tray_up`, `tray_ground`, theo thứ tự mở), năm thẻ (ba, hai; 29/11 chiều thêm `tray_millipede`), không món bẫy. Khởi động `single_choice` (w1, hai lựa chọn), `true_false` (w2 Đúng). Quiz `single_choice` (q1, q4, q5; ba lựa chọn), `true_false` (q2 Sai, q3 Đúng, q6 Sai). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`forest_animals_on_ground`). Không có `labels` ở câu `true_false`.
 - **Vị trí đáp án:** app xáo lựa chọn (SK-047). Thứ tự trong file theo bảng ở `_topic.md`: w1 đáp án ở chỗ hai, q1 chỗ ba, q4 chỗ một, q5 chỗ hai.
-- **Màn Chơi, ví dụ để kiểm (SK-072, `fill_no_limit`):** Con lười, Chim hồng hoàng, Ếch phi tiêu độc → `balanced`; Con lười, Con vượn, Chim hồng hoàng → `balanced`; Con vượn, Vẹt đuôi dài (hai món) → `start`; đưa Cú tuyết, Cáo Bắc Cực hay Chim cánh cụt hoàng đế vào → món bị từ chối, trượt về kệ, app đọc `has_limited`, khay không đổi.
-- **Key:** nhóm Chơi là `tray_climb`, `tray_fly`, `tray_ground`, `tray_not`; món là `tray_sloth`, `tray_gibbon`, `tray_hornbill`, `tray_macaw`, `tray_dart_frog`, `tray_owl`, `tray_fox`, `tray_emperor` (không trùng key nhóm).
+- **Màn Chơi, ví dụ để kiểm (`sort_into_groups`, từng giỏ một):** mở màn → `start`, giỏ "In the trees" mở; chạm Ếch phi tiêu độc → thẻ về kệ, đọc `feedback` ("Look at the fallen leaves around it."); chạm Chim hồng hoàng, Con vượn, Vẹt đuôi dài → giỏ đóng, giỏ "On the ground" mở; chạm Ếch phi tiêu độc, Con cuốn chiếu → `done` và mũi tên sang Quiz.
+- **Key:** giỏ là `tray_up`, `tray_ground`; thẻ là `tray_hornbill`, `tray_dart_frog`, `tray_gibbon`, `tray_macaw` (không trùng key giỏ). Bỏ `tray_sloth`, `tray_owl`, `tray_fox`, `tray_emperor` (SK-071; ba khoá sau là ảnh dùng lại của bài 1, 2, khoá gốc ở bài đó còn nguyên).
 - **Khởi động trỏ sang bài khác:** w1 → `noi-song-tren-trai-dat/nam-cuc` (bài 2 phải có id trước: chạy `ids` cho `_topic.md`, bài 1, bài 2, rồi bài này); w2 → `sinh-vat-song-o-dau/noi-song-cua-con-vat` (đã có id).
 - **Từ EN có thể ngoài Starters/Movers:** rainforest, treetop, Amazon, Vietnam, sloth, gibbon, hornbill, macaw, poison dart frog, douc, huddle, emperor penguin, walrus, seal, Arctic fox, snowy owl, claws, figs, branch, rainy. Nghe thử giọng EN đọc "hornbill", "gibbon", "macaw", "Amazon"; giọng VI đọc "A-ma-dôn", "ếch phi tiêu độc".

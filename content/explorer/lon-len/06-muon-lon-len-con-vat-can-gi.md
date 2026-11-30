@@ -8,6 +8,7 @@ est_minutes: 6
 sensitive: false
 archived: false
 ai_draft: true
+thinking_tool: cluster
 ---
 
 ## Tiêu đề
@@ -86,26 +87,41 @@ feedback_true.vi: Chó già ngày xưa cũng là chó con bé xíu.
 
 ### w3
 id: e871bcb7-5ef1-4a6c-8ca7-42a072be900f
-format: true_false
+format: single_choice
 version: 1
 dok: 1
 recall_from.kind: lesson
 recall_from.lesson: co-the-cua-em/bo-phan-ben-trong-co-the
-prompt.en: Your stomach helps you breathe.
-prompt.vi: Dạ dày giúp em thở.
+prompt.en: Which part helps you breathe?
+prompt.vi: Bộ phận nào giúp em thở?
+image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
+image.alt.en: A bamboo fence in a garden
+image.alt.vi: Hàng rào tre trước khu vườn
+hint.en: Think of the parts in your chest.
+hint.vi: Em nghĩ tới bộ phận trong ngực nhé.
+explanation_correct.en: Yes! Your lungs help you breathe.
+explanation_correct.vi: Đúng rồi! Phổi giúp em thở.
+explanation_wrong.en: The answer is the lungs. They are in your chest.
+explanation_wrong.vi: Đáp án là phổi. Phổi nằm trong lồng ngực em.
+> SK-081 (29/11 tối, nháp AI): đổi `true_false` ("Your stomach helps you breathe.", Sai) → `single_choice` hai lựa chọn, cùng ý, vì ba câu Khởi động trước đều `true_false` (`warmup_same_format`, R5). Câu q3 *Cơ thể của em* bài 3 nay là `true_false` ("You breathe with your heart.", từ 29/11 tối), nên câu này không trùng câu bài nguồn. Hai hình vẽ cùng nét của *Hô hấp* (phổi, dạ dày), như câu w2 bài 6 *Cơ thể của em*. Chữ mới **cần clip**: `prompt`, `explanation_correct`, `explanation_wrong`, `feedback` của lựa chọn dạ dày (EN, VI).
+
+#### option w3_lungs
+correct: true
+label.en: lungs
+label.vi: phổi
+image.brief: Dùng lại hình `tray_lungs` ở bài `ho-hap/duong-di-cua-khong-khi`.
+image.alt.en: Two lungs
+image.alt.vi: Hai lá phổi
+
+#### option w3_stomach
+correct: false
+feedback.en: Your stomach holds and mixes your food.
+feedback.vi: Dạ dày chứa và nhào trộn thức ăn.
+label.en: stomach
+label.vi: dạ dày
 image.brief: Dùng lại hình `tray_stomach` ở bài `ho-hap/duong-di-cua-khong-khi`.
 image.alt.en: A stomach
 image.alt.vi: Dạ dày
-answer: false
-hint.en: Think of the parts in your chest.
-hint.vi: Em nghĩ tới bộ phận trong ngực nhé.
-explanation_correct.en: Your lungs help you breathe.
-explanation_correct.vi: Phổi giúp em thở.
-explanation_wrong.en: This is false. Your lungs help you breathe.
-explanation_wrong.vi: Câu này sai. Phổi mới giúp em thở.
-feedback_true.en: Your stomach holds and mixes your food.
-feedback_true.vi: Dạ dày chứa và nhào trộn thức ăn.
-> Câu mới; bài nguồn có câu q3 "Which part do you breathe with?" (chọn hình), không có câu Đúng/Sai này.
 
 ## Học
 
@@ -219,50 +235,52 @@ term_keys: air, need
 
 ## Chơi
 
-> Bé chọn ba thứ con vật cần; kệ có thức ăn (cỏ, chuối), nước, không khí (khăn phơi bay trong gió; ảnh đổi 19/11). Đạt khi khay có đủ ba món con vật cần (SK-072, `fill_no_limit`: không cần mỗi nhóm một món; cỏ tươi, nải chuối, cốc nước vẫn đạt). Đồ chơi không vào khay: nó trượt về kệ và app đọc `has_limited`.
-> SK-072 (25/11): **Chơi mất ý chính của bài** (con vật nào cũng cần cả ba: thức ăn, nước, không khí). Kệ có hai món thức ăn, nên bé chọn hai món ăn và nước (hay hai món ăn và không khí) vẫn đạt, bỏ sót một thứ cần. `prompt` cũ "Food, water and air" · "Thức ăn, nước và không khí" và `balanced` cũ "Great! Every animal needs all three." · "Tuyệt! Con vật nào cũng cần cả ba thứ." ("cả ba thứ" chỉ ba món trên khay) sai khi khay thiếu một thứ; đổi cả hai. Đã báo trong ticket SK-072, chờ SK-071.
-> Món bẫy: ô tô đồ chơi, bóng cao su. Không đặt cá lên kệ (ảnh cá có cả nước, dễ nước đôi giữa "Food" và "Water"). Kệ sáu món, toàn ảnh chụp.
+> **Bài ráp hình lớn của chủ đề** (SK-081, content-editor 29/11 tối, nháp AI; kế hoạch `docs/explorer-device-plan.md` E1a; lộ trình ở `_topic.md`, khối 06, bậc 4, `capstone`): giữ ba giỏ, thêm hai thẻ để đủ ba giỏ sáu thẻ (bảng bậc Explorer bậc 4). Thẻ thêm: mưa trên mái nhà (giỏ "Water"; ảnh bé gặp ở *Cơ thể của em* bài bốn), bong bóng xà phòng (giỏ "Air"; ảnh ô Học "People, too" hôm nay, nối ý chính ba: người cũng cần không khí). Bốn thẻ cũ cũng là ảnh của bài trước (*Gọi tên và nhóm động vật* bài một, bốn; *Hô hấp*). Chủ đề *Lớn lên* không có ảnh nào hợp ba giỏ thức ăn, nước, không khí, nên thẻ lấy từ chủ đề trước và chính bài; bài ráp ý "con vật nào cũng cần ba thứ này để lớn" của cả chủ đề (bài một tới năm nói con vật, cây lớn lên; bài sáu nói chúng cần gì). PM xem có muốn bài ráp hình lớn khác (ví dụ một vòng đời) không.
+> Xếp vào giỏ (`sort_into_groups`, SK-071 bước 2, 29/11, nháp AI; chế độ từng giỏ một): ba giỏ "Food" · "Thức ăn" (cỏ tươi, nải chuối), "Water" · "Nước" (cái ao, mưa trên mái nhà), "Air" · "Không khí" (quả bóng bay, bong bóng xà phòng). Sáu thẻ, hai mỗi giỏ (trước 29/11 tối bốn thẻ, hai, một, một). Thẻ sai không vào giỏ; xếp hết sáu thẻ là xong.
+> **Lấy lại ý SK-072 làm mất:** khay cũ cho chọn hai món ăn và nước mà bỏ sót không khí; nay mỗi thứ con vật cần là một giỏ, bé phải xếp đủ cả ba (ý chính một, ba; `animals_need_different_things`). Theo luật: ba nhóm `required` thành ba giỏ.
+> **Bỏ nhóm `limit` "Toys"** (ô tô đồ chơi, bóng cao su), theo SK-071 Quyết định 2: không phải ý của bài. Ý "con vật không cần đồ chơi" còn ở câu q1 (ô tô đồ chơi là lựa chọn sai, có `feedback`). Không cần đề xuất câu mới. Bỏ bóng cao su cũng hết một chỗ trỏ khoá `tray_ball` của *Thời tiết và các mùa* bài một (đề xuất PM trong SK-071, lô chủ đề số năm).
+> Ảnh giỏ: "Food" là trâu gặm cỏ của ô Học "Food" *(trước E2; từ E2 29/11 tối là bàn tay rải thóc cho gà, xem dòng `>` ở giỏ)*. Ô Học "Water", "Air" (chó uống nước, chó thở hổn hển) đã dùng ba chỗ mỗi ảnh (ô Học, câu q2 hay q3, từ vựng), nên hai giỏ lấy hai thẻ cũ: cốc nước (`w1_water`, giỏ "Water") và khăn phơi bay trong gió (`tray_wind`, giỏ "Air"; khoá giữ vì từ `air` dùng lại). Thẻ mới cho hai giỏ đó, khác hẳn ảnh giỏ: cái ao làng (`q1` của *Gọi tên và nhóm động vật* bài bốn) và quả bóng bay (`w1_balloon` của Discoverer *Hô hấp*, như *Sinh vật sống ở đâu?* bài một, hai; bóng bay căng vì được thổi đầy không khí). Ảnh giỏ "Food" có cỏ dưới chân trâu, còn thẻ cỏ tươi là một bó cỏ: chủ thể của giỏ là con trâu, chỗ bé cần nghĩ là nải chuối (con vật cũng ăn quả).
+> Thứ tự giỏ: "Food" trước (con trâu đang ăn, dễ thấy nhất), rồi "Water", "Air" là giỏ cuối (không khí khó thấy nhất). Không đặt ảnh cá (nước đôi giữa "Food" và "Water", `_topic.md` luật hình chín); ảnh ao không có cá.
 
 ### tray
 id: 6e672b1c-809e-45f4-a6cb-5b2bebc40050
-type: build_tray
+type: sort_into_groups
 version: 1
-prompt.en: Pick three things animals need
-prompt.vi: Chọn ba thứ con vật cần
-capacity: 3
-success_when: fill_no_limit
-messages.start.en: Pick three things animals need.
-messages.start.vi: Em chọn ba thứ con vật cần nhé.
-messages.balanced.en: Great! Animals need food, water and air.
-messages.balanced.vi: Tuyệt! Con vật cần thức ăn, nước và không khí.
-messages.has_limited.en: Animals do not need toys to live.
-messages.has_limited.vi: Con vật không cần đồ chơi để sống.
-> Lời nhắn `has_limited` đúng với cả hai món bẫy (ô tô đồ chơi, bóng cao su). Lời nhắn `balanced` là câu chung nhắc đủ ba thứ con vật cần, không nói riêng món trên khay, nên đúng với mọi bộ ba đạt (kể cả khi khay thiếu nước hay không khí, câu khen vẫn nhắc lại đủ ba).
-> SK-072 (25/11): `success_when` đổi sang `fill_no_limit`; bỏ `messages.full` và ba `messages.missing.*`. Đổi `prompt`, `start` (cũ "Pick food, water and air for animals." · "Em chọn thức ăn, nước và không khí cho con vật nhé.") và `balanced` (ghi chú ở mục Chơi). Sinh lại sáu clip (`prompt`, `start`, `balanced`, EN và VI).
+prompt.en: Put each thing in its basket.
+prompt.vi: Em xếp mỗi thứ vào đúng giỏ nhé.
+messages.start.en: Animals need three things. Find each one.
+messages.start.vi: Con vật cần ba thứ. Em tìm từng thứ nhé.
+messages.done.en: Great! Animals need food, water and air.
+messages.done.vi: Tuyệt! Con vật cần thức ăn, nước và không khí.
+> `prompt` sáu từ, `start` bảy từ, `done` bảy từ EN. `start` không nêu tên giỏ. `done` giữ đúng chữ `balanced` cũ (câu chung, đúng với cả bộ thẻ). Lời `has_limited` cũ bỏ (khay SK-072).
+> `done` gần câu `correction` của câu q6 ("All animals need food, water and air."); `balanced` cũ đã như vậy, không mới. PM xem có muốn câu q6 xa hơn không (không sửa).
 
 #### group tray_food
 label.en: Food
 label.vi: Thức ăn
 color: vang_hoe
-role: required
+image.brief: Dùng lại hình `explore_fed` ở bài `chuoi-thuc-an/con-vat-kiem-an-the-nao`. Từ khoá tìm ảnh (EN): hand feeding chickens grain yard
+image.alt.en: A hand feeding rice to hens
+image.alt.vi: Bàn tay rải thóc cho gà
+> **E2 29/11 tối (PM chốt sau E1 mục 5; tester SK-071 E1e mục 4):** ảnh giỏ cũ "trâu gặm cỏ" (ô Học Food) chứa luôn thứ của thẻ cỏ tươi. Đổi sang **ảnh chụp có sẵn** bàn tay rải thóc cho gà (khoá `explore_fed` của *Chuỗi thức ăn* bài một; *Cơ thể của em* bài sáu câu w3 đã dùng lại): con vật đang được cho ăn, món là thóc, khác cỏ và chuối của hai thẻ. Designer: mục `tray.tray_food` → `same_as` `learn.explore.explore_fed` của `chuoi-thuc-an/con-vat-kiem-an-the-nao` (crop vuông). Không cần `tts`. Ô Học Food vẫn là ảnh trâu gặm cỏ.
 
 #### group tray_water
 label.en: Water
 label.vi: Nước
 color: cham
-role: required
+image.brief: Dùng lại hình `w1_water` ở bài `ho-hap/vi-sao-ta-phai-tho`. Từ khoá tìm ảnh (EN): glass of water wooden table
+image.alt.en: A glass of water
+image.alt.vi: Cốc nước
 
-#### group tray_air
+#### group tray_wind
 label.en: Air
 label.vi: Không khí
 color: gi_dong
-role: required
-
-#### group tray_toys
-label.en: Toys
-label.vi: Đồ chơi
-color: do_son
-role: limit
+image.brief: [ảnh] Một dây phơi với những chiếc khăn vải nhiều màu bay lệch hẳn theo gió, nền trời xanh; không người, không chữ, không nhãn hiệu. Ảnh mới của bài (19/11, designer lượt 4; thay hình `w1` ruộng lúa rạp gió của Discoverer *Hô hấp*, rồi thay ảnh chiếc diều của lượt 3). Ảnh giỏ vuông (SK-071 bước 2; trước là món Chơi vuông); thẻ từ `air` có mục cắt 2:1 riêng. Từ khoá tìm ảnh (EN): laundry blowing in wind; washing line windy; cloths on clothesline wind
+image.alt.en: Cloths blowing on a washing line
+image.alt.vi: Khăn vải phơi bay phấp phới trên dây
+> Không khí không nhìn thấy được; khăn bay lệch theo gió, tức không khí đang chuyển động. Ảnh ruộng lúa và ảnh diều không còn dùng ở bài này.
+> Quyết định 19/11 (phiên chính theo PM): giữ nhóm bẫy "Toys", bỏ ảnh diều vì diều cũng là đồ chơi. *(SK-071 bước 2, 29/11: nhóm bẫy đã bỏ; khăn phơi thành ảnh giỏ "Air". Khoá `tray_wind` giữ nguyên vì từ `air` "Dùng lại hình `tray_wind`"; designer đổi mục ảnh từ thẻ sang giỏ, cùng ảnh, cùng crop.)*
 
 #### item tray_grass
 label.en: Grass
@@ -271,32 +289,18 @@ group: tray_food
 image.brief: Dùng lại hình `q4_grass` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): bundle fresh green grass
 image.alt.en: Fresh green grass
 image.alt.vi: Cỏ tươi
+feedback.en: Who likes to munch this?
+feedback.vi: Con nào thích nhai món này nhỉ?
 
-#### item tray_car
-label.en: Toy car
-label.vi: Ô tô đồ chơi
-group: tray_toys
-image.brief: Dùng lại hình `tray_car` ở bài `sinh-vat-song-o-dau/vat-song-hay-khong-song`. Từ khoá tìm ảnh (EN): red plastic toy car side view
-image.alt.en: A red toy car
-image.alt.vi: Chiếc ô tô đồ chơi màu đỏ
-
-#### item tray_glass
-label.en: Water
-label.vi: Cốc nước
+#### item tray_pond
+label.en: Pond
+label.vi: Cái ao
 group: tray_water
-image.brief: Dùng lại hình `w1_water` ở bài `ho-hap/vi-sao-ta-phai-tho`. Từ khoá tìm ảnh (EN): glass of water wooden table
-image.alt.en: A glass of water
-image.alt.vi: Cốc nước
-
-#### item tray_wind
-label.en: Air
-label.vi: Không khí
-group: tray_air
-image.brief: [ảnh] Một dây phơi với những chiếc khăn vải nhiều màu bay lệch hẳn theo gió, nền trời xanh; không người, không chữ, không nhãn hiệu. Ảnh mới của bài (19/11, designer lượt 4; thay hình `w1` ruộng lúa rạp gió của Discoverer *Hô hấp*, rồi thay ảnh chiếc diều của lượt 3). Món Chơi vuông; thẻ từ `air` có mục cắt 2:1 riêng. Từ khoá tìm ảnh (EN): laundry blowing in wind; washing line windy; cloths on clothesline wind
-image.alt.en: Cloths blowing on a washing line
-image.alt.vi: Khăn vải phơi bay phấp phới trên dây
-> Không khí không nhìn thấy được; khăn bay lệch theo gió, tức không khí đang chuyển động. Ảnh ruộng lúa và ảnh diều không còn dùng ở bài này.
-> Quyết định 19/11 (phiên chính theo PM): giữ nhóm bẫy "Toys", bỏ ảnh diều vì diều cũng là đồ chơi, dễ lẫn với nhóm bẫy trên kệ chỉ có ảnh. Khăn phơi là đồ dùng trong nhà, không phải đồ chơi, không phải thức ăn, không phải nước.
+image.brief: Dùng lại hình `q1` ở bài `goi-ten-va-nhom-dong-vat/ca-va-luong-cu`. Từ khoá tìm ảnh (EN): village pond duckweed bank
+image.alt.en: A pond in a village
+image.alt.vi: Cái ao ở làng quê
+feedback.en: What fills this pond?
+feedback.vi: Ao này chứa đầy gì nhỉ?
 
 #### item tray_bananas
 label.en: Bananas
@@ -305,14 +309,44 @@ group: tray_food
 image.brief: Dùng lại hình `q4_banana` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): bunch ripe bananas wooden table
 image.alt.en: A bunch of bananas
 image.alt.vi: Nải chuối chín
+feedback.en: Can a hungry animal munch it?
+feedback.vi: Con vật đói có nhai được không?
 
-#### item tray_ball
-label.en: Rubber balls
-label.vi: Bóng cao su
-group: tray_toys
-image.brief: Dùng lại hình `tray_ball` ở bài `thoi-tiet-va-cac-mua/thoi-tiet-hom-nay`. Từ khoá tìm ảnh (EN): colourful rubber bouncy balls
-image.alt.en: Colourful rubber balls
-image.alt.vi: Những quả bóng cao su nhiều màu
+#### item tray_balloon
+label.en: Balloon
+label.vi: Quả bóng bay
+group: tray_wind
+image.brief: Dùng lại hình `w1_balloon` ở bài `ho-hap/vi-sao-ta-phai-tho`. Từ khoá tìm ảnh (EN): red balloon plain background
+image.alt.en: A red balloon
+image.alt.vi: Quả bóng bay màu đỏ
+feedback.en: What was blown inside it?
+feedback.vi: Người ta thổi gì vào trong nó nhỉ?
+
+#### item tray_rain
+label.en: Rain
+label.vi: Mưa
+group: tray_water
+image.brief: Dùng lại hình `tray_rain_roof` ở bài `nao-bo-va-giac-quan/giac-quan-gui-tin-ve-nao`. Từ khoá tìm ảnh (EN): rain on corrugated metal roof close up
+image.alt.en: Rain on a roof
+image.alt.vi: Mưa rơi trên mái nhà
+feedback.en: Drip, drop! What falls from the clouds?
+feedback.vi: Tí tách! Thứ gì rơi xuống từ mây?
+> Thẻ thêm 29/11 tối (SK-081). Ảnh của Discoverer *Não bộ và giác quan* bài ba, Explorer đã dùng ở *Cơ thể của em* bài bốn (thẻ "Rain on the roof"): designer chép mục như bài đó. Nhãn ngắn "Rain" · "Mưa" (ý chính là nước, không phải tiếng mưa).
+
+#### item tray_bubbles
+label.en: Soap bubbles
+label.vi: Bong bóng xà phòng
+group: tray_wind
+image.brief: Dùng lại hình `explore_you`. Từ khoá tìm ảnh (EN): child blowing bubbles from behind
+image.alt.en: Soap bubbles floating in the air
+image.alt.vi: Bong bóng xà phòng bay trong không khí
+feedback.en: What is inside each bubble?
+feedback.vi: Bên trong mỗi quả bong bóng có gì?
+> Thẻ thêm 29/11 tối (SK-081). Ảnh ô Học "People, too" (ba chỗ trong bài: ô Học, câu q5, thẻ). `alt` gốc có chữ "air" của giỏ "Air": VoiceOver ở thẻ Explorer đọc `label`, không đọc `alt`; giữ `alt` gốc để khớp ô Học. Nếu tester thấy cần, đổi `alt` riêng "Soap bubbles floating" · "Bong bóng xà phòng bay".
+> [CẦN KIỂM] Bong bóng xà phòng chứa không khí (hơi thở thổi vào).
+> `feedback` bốn tới bảy từ EN, gợi việc làm (nhai, thổi) hay chỗ cần nhìn (cái ao, mây, bên trong bong bóng), không chứa chữ của tên giỏ đúng ở EN lẫn VI ("food", "thức ăn", "ăn"; "water", "nước"; "air", "không khí"). Thẻ cái ao, mưa có thể bị chạm sai khi giỏ "Food" mở; thẻ bóng bay, bong bóng khi giỏ "Food" hay "Water" mở. Chữ mới **cần clip** (29/11 tối): hai nhãn thẻ mới, hai `feedback` mới (EN, VI).
+> Ảnh `w1_balloon` thuộc Discoverer: `same_as` không sang nhóm tuổi khác, designer **chép mục** như *Sinh vật sống ở đâu?* bài một, hai đã làm (`_topic.md` bảng "Hình của chủ đề khác").
+> [CẦN KIỂM] Bóng bay thổi bằng hơi thở hay bơm là đầy không khí (bóng bay bơm khí heli cũng là chất khí, nhưng không phải không khí). Ảnh bóng bay đỏ không cho thấy cách bơm; `feedback` nói "blown" (thổi), hợp bóng bay bé tự thổi.
 
 ## Quiz
 
@@ -335,7 +369,7 @@ explanation_correct.en: Yes! Every animal needs water to drink.
 explanation_correct.vi: Đúng rồi! Con vật nào cũng cần nước để uống.
 explanation_wrong.en: The answer is the water. Animals drink it.
 explanation_wrong.vi: Đáp án là cốc nước. Con vật uống nước.
-> DOK 1: nhớ lại ô Water. Ba ảnh bé đã gặp (cốc nước, ô tô ở kệ Chơi; đá cuội ở bài 5).
+> DOK 1: nhớ lại ô Water. Ba ảnh bé đã gặp (cốc nước, ô tô ở kệ Chơi; đá cuội ở bài 5). *(SK-071 bước 2, 29/11: cốc nước nay là ảnh giỏ "Water"; ô tô đồ chơi bỏ khỏi Chơi, bé đã gặp ở chủ đề số hai và câu w1 bài 1. Đáp án vẫn là ảnh quen.)*
 
 #### option q1_stone
 correct: false
@@ -413,47 +447,48 @@ id: 4cf862f5-8f7e-4c35-acfd-3e6e70459b19
 format: single_choice
 version: 1
 dok: 2
-prompt.en: A buffalo and a cat both need what?
-prompt.vi: Trâu và mèo đều cần thứ gì?
+prompt.en: A buffalo eats grass. What does a cat eat?
+prompt.vi: Trâu ăn cỏ. Còn mèo ăn gì?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
 image.alt.en: A bamboo fence in a garden
 image.alt.vi: Hàng rào tre trước khu vườn
-hint.en: Think of what every animal needs.
-hint.vi: Em nghĩ tới thứ con vật nào cũng cần nhé.
-explanation_correct.en: Yes! Different food, but both need water.
-explanation_correct.vi: Đúng rồi! Ăn món khác nhau, nhưng đều cần nước.
-explanation_wrong.en: The answer is the water. Both drink it.
-explanation_wrong.vi: Đáp án là cốc nước. Cả hai đều uống nước.
-> DOK 2: so nhu cầu của hai con vật ăn khác nhau (ý "món khác nhau, nhu cầu giống nhau"). Hai lựa chọn sai là món chỉ một trong hai con ăn. Không dùng ảnh cá làm lựa chọn sai (ảnh cá có nước).
+hint.en: Animals eat different food. Think of a cat.
+hint.vi: Mỗi con vật ăn món khác nhau. Em nghĩ tới con mèo nhé.
+explanation_correct.en: Yes! Different animals eat different food.
+explanation_correct.vi: Đúng rồi! Mỗi con vật ăn một món khác nhau.
+explanation_wrong.en: The answer is the fish. Cats like fish.
+explanation_wrong.vi: Đáp án là con cá. Mèo thích ăn cá.
+> **E2 29/11 tối (SK-082 danh sách Quiz Explorer, #8 6·q4):** câu cũ "A buffalo and a cat both need what?" (ý 6.1, đã hỏi năm lần) thay bằng câu hỏi ý chính hai (6.2, chưa hỏi): mỗi con vật ăn món khác nhau. Cùng ô, SC, DOK 2. `## Lộ trình` khoá câu 5 (TF) và câu 6, không khoá ô này. Câu thay, giữ `id` cũ của ô (gắn lại 29/11 đêm), cần `tts` `prompt`, `hint`, giải thích, nhãn và `feedback` ba lựa chọn.
+> DOK 2: so món ăn của hai con vật (ô Food "Animals eat different food to grow.", ảnh trâu gặm cỏ). Cỏ là món của trâu (bẫy "con nào cũng ăn giống nhau", gần `all_animals_eat_same` của *Gọi tên và nhóm động vật* bài sáu, không gắn key); hòn đá cuội không phải thức ăn. Ảnh cá ở đây không nước đôi (không có lựa chọn "nước"). Đáp án đúng vẫn ở chỗ hai trong file.
 
 #### option q4_grass
 correct: false
-feedback.en: A cat does not eat grass.
-feedback.vi: Mèo không ăn cỏ.
+feedback.en: Buffaloes munch grass. Cats do not.
+feedback.vi: Trâu nhai cỏ, còn mèo thì không.
 label.en: grass
 label.vi: cỏ tươi
 image.brief: Dùng lại hình `q4_grass` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): bundle fresh green grass
 image.alt.en: Fresh green grass
 image.alt.vi: Cỏ tươi
 
-#### option q4_water
+#### option q4_fish
 correct: true
-label.en: water
-label.vi: cốc nước
-image.brief: Dùng lại hình `w1_water` ở bài `ho-hap/vi-sao-ta-phai-tho`. Từ khoá tìm ảnh (EN): glass of water wooden table
-image.alt.en: A glass of water
-image.alt.vi: Cốc nước
+label.en: fish
+label.vi: con cá
+image.brief: Dùng lại hình `explore_fish` ở bài `goi-ten-va-nhom-dong-vat/ca-va-luong-cu`. Từ khoá tìm ảnh (EN): common carp swimming underwater side view
+image.alt.en: A carp swimming
+image.alt.vi: Con cá chép đang bơi
 
-#### option q4_mouse
+#### option q4_stone
 correct: false
-feedback.en: A buffalo does not eat mice.
-feedback.vi: Trâu không ăn chuột.
-label.en: mouse
-label.vi: con chuột
-image.brief: Dùng lại hình `w2` ở bài `chuoi-thuc-an/chuoi-thuc-an-la-gi`. Từ khoá tìm ảnh (EN): rice field rat sitting ground
-image.alt.en: A mouse on the ground
-image.alt.vi: Con chuột trên mặt đất
-> Ảnh chuột sống, sạch (như gốc). Không cảnh mèo bắt chuột.
+feedback.en: A pebble is not food for animals.
+feedback.vi: Hòn đá cuội không phải thức ăn.
+label.en: pebble
+label.vi: hòn đá cuội
+image.brief: Dùng lại hình `w1_stone` ở bài `ho-hap/vi-sao-ta-phai-tho`. Từ khoá tìm ảnh (EN): smooth pebble stone sand
+image.alt.en: A smooth stone
+image.alt.vi: Hòn đá cuội
+> [CẦN KIỂM] Mèo nhà ăn cá (và thịt); trâu ăn cỏ, không ăn cá. Mèo ăn được cá nấu chín; câu không nói cá sống hay chín.
 
 ### q5
 id: c6f13d56-5001-48c0-828a-5859698eef91
@@ -573,12 +608,28 @@ image.alt.vi: Con voi dưới nước
 - **Ảnh dùng lại:** bài 1 `explore_old` (w2), bài 5 `explore_dry` (w1); *Gọi tên và nhóm động vật* bài 1 `w1` (hàng rào tre), `q4_grass` (món Chơi, q4), `q4_banana` (món Chơi), bài 2 `explore_big_small` (thẻ thưởng), bài 6 `explore_plants` (ô Food, từ `need`); *Chuỗi thức ăn* bài 2 `w2` chuột (q4); *Sinh vật sống ở đâu?* bài 1 `tray_car` (món Chơi, q1); *Thời tiết và các mùa* bài 1 `tray_ball` (món Chơi); Discoverer *Hô hấp* `w1_water` (món Chơi, q1, q4), `w1_stone` (q1), `tray_stomach` (w3); Discoverer *Khủng long* `w3_cat` (q6).
 - **Người trong ảnh:** `explore_you` không nhận ra mặt bạn nhỏ (chụp từ sau, hay chỉ thấy tay và bong bóng). Ảnh đã chọn không có người.
 - **Không có:** vòng cổ, bát, lọ xà phòng có chữ hay nhãn hiệu; chó ốm; cảnh mèo bắt chuột.
-- **Màu:** Học: thức ăn `vang_hoe`, nước `cham`, không khí `gi_dong`, người cũng vậy `nau_dat`. Chơi: thức ăn `vang_hoe`, nước `cham`, không khí `gi_dong`, đồ chơi `do_son`.
+- **Màu:** Học: thức ăn `vang_hoe`, nước `cham`, không khí `gi_dong`, người cũng vậy `nau_dat`. Giỏ: thức ăn `vang_hoe`, nước `cham`, không khí `gi_dong` (cùng màu ô Học).
+- **Màn giỏ (SK-071 bước 2):** giỏ "Food" là trâu gặm cỏ của ô Học (thẻ: cỏ tươi, nải chuối); giỏ "Water" là cốc nước `ho-hap/vi-sao-ta-phai-tho` `w1_water` (thẻ cũ thành ảnh giỏ; thẻ: cái ao làng `goi-ten-va-nhom-dong-vat/ca-va-luong-cu` `q1`); giỏ "Air" là khăn phơi bay trong gió `tray_wind` (thẻ cũ thành ảnh giỏ, cùng ảnh, cùng crop vuông; thẻ: quả bóng bay `ho-hap/vi-sao-ta-phai-tho` `w1_balloon`, chép mục vì khác nhóm tuổi). Ảnh giỏ khung vuông `tray_item`; trâu thấy rõ đang ăn. Bỏ thẻ ô tô đồ chơi (`tray_car` còn ở q1), bóng cao su (`tray_ball` không còn ở bài này). Danh sách "Ảnh dùng lại" ở trên là trước SK-071. Không ảnh mới.
+- **Số chỗ dùng mỗi ảnh trong bài** (luật 7 tối đa ba chỗ), các ảnh của màn giỏ; chốt sau khi phiên chính chạy `images check`:
+
+  | Ảnh (gốc) | Chỗ dùng trong bài | Số chỗ |
+  | --- | --- | --- |
+  | `con-vat-an-gi/explore_plants` trâu gặm cỏ | ô Học "Food", giỏ "Food", từ `need` | 3 |
+  | `vi-sao-ta-phai-tho/w1_water` cốc nước | giỏ "Water", q1, q4 | 3 |
+  | `tray_wind` khăn phơi | giỏ "Air", từ `air` (mục cắt 2:1 riêng) | 2 |
+  | `con-vat-nuoi-trong-nha/q4_grass` cỏ tươi | thẻ, q4 | 2 |
+  | `con-vat-nuoi-trong-nha/q4_banana` nải chuối | thẻ | 1 |
+  | `ca-va-luong-cu/q1` ao làng | thẻ | 1 |
+  | `vi-sao-ta-phai-tho/w1_balloon` bóng bay | thẻ | 1 |
+  | `vat-song-hay-khong-song/tray_car` ô tô đồ chơi | q1 | 1 |
+
+- **SK-081 (29/11 tối):** thêm hai thẻ Chơi crop vuông, ảnh có sẵn: `tray.tray_rain` (chép mục `tray_rain_roof` của *Não bộ và giác quan* bài ba, như *Cơ thể của em* bài bốn), `tray.tray_bubbles` (`same_as` ô Học `explore_you`; ảnh nay ba chỗ: ô Học, q5, thẻ). Câu w3 nay là `single_choice` hai lựa chọn (hình vẽ phổi, dạ dày của *Hô hấp*, thẻ 17:10 như câu w2 bài 6 *Cơ thể của em*); hình câu là hàng rào tre (ẩn); ảnh dạ dày không còn là hình câu.
 
 ## Ghi chú cho dev
 
-- **Block và format:** Học `explore_groups` bốn nhóm + `word_list` (air, need). Chơi `build_tray` ba chỗ, ba nhóm `required`, một nhóm `limit`, sáu món. Khởi động `true_false` (w1 Đúng, w2 Sai, w3 Sai). Quiz `single_choice` (q1, q4; ba lựa chọn), `true_false` (q2 Đúng, q3 Sai, q5 Đúng, q6 Sai). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`animals_need_different_things`). Không có `labels` ở câu `true_false`.
-- **Màn Chơi, ví dụ để kiểm (SK-072, `fill_no_limit`):** Cỏ tươi, Cốc nước, Không khí → `balanced`; Cỏ tươi, Nải chuối, Cốc nước → `balanced`; Cốc nước, Không khí (hai món) → `start`; đưa Ô tô đồ chơi hay Bóng cao su vào → món bị từ chối, trượt về kệ, app đọc `has_limited`, khay không đổi.
+- **Block và format:** Học `explore_groups` bốn nhóm + `word_list` (air, need). Chơi `sort_into_groups` (SK-071 bước 2; SK-081 29/11 tối thêm hai thẻ `tray_rain`, `tray_bubbles`): ba giỏ (`tray_food`, `tray_water`, `tray_wind`, theo thứ tự mở), sáu thẻ, không món bẫy; `thinking_tool: cluster` ở frontmatter. Khởi động `true_false` (w1 Đúng, w2 Sai), `single_choice` (w3, hai lựa chọn, đổi 29/11 tối). Quiz `single_choice` (q1, q4; ba lựa chọn), `true_false` (q2 Đúng, q3 Sai, q5 Đúng, q6 Sai). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`animals_need_different_things`). Không có `labels` ở câu `true_false`.
+- **Màn Chơi, ví dụ để kiểm (`sort_into_groups`, từng giỏ một):** mở màn → `start`, giỏ "Food" mở; chạm Quả bóng bay → thẻ về kệ, đọc `feedback` ("What was blown inside it?"); chạm Cỏ tươi, Nải chuối → giỏ đóng, giỏ "Water" mở; chạm Bong bóng xà phòng → về kệ, đọc "What is inside each bubble?"; chạm Cái ao, Mưa → giỏ đóng, giỏ "Air" mở; chạm Quả bóng bay, Bong bóng xà phòng → `done` và mũi tên sang Quiz.
+- **Khoá giỏ `tray_wind`** là khoá thẻ cũ (từ `air` trỏ "Dùng lại hình `tray_wind`"); mục ảnh đổi từ thẻ sang giỏ, cùng ảnh.
 - **Khởi động trỏ:** w1 → `lon-len/vong-doi-cua-cay` (chạy `ids` bài 5 trước), w2 → `lon-len/vat-song-nao-cung-co-vong-doi`, w3 → `co-the-cua-em/bo-phan-ben-trong-co-the` (đã có id).
 - **Thưởng:** `set: life_cycles`, `rarity: rare`.
 - **Từ EN có thể ngoài Starters/Movers:** breathe, air, need, buffalo, pants, gills, lungs, stomach, bubbles, elephant, trunk, pebble.

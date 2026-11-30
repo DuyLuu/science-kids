@@ -196,6 +196,14 @@
       "license": "CC BY 2.0",
       "license_url": "https://creativecommons.org/licenses/by/2.0",
       "note": "SK-058 (designer 19/11): kênh rạch ở đồng bằng sông Cửu Long (Mỹ Tho; trang gốc ghi \"Canal in Mekong Delta - My Tho - Vietnam\"), nước nâu, hai bờ dừa nước, một chiếc xuồng nhỏ ở xa; không chữ, không số."
+    },
+    "tray.tray_on_plain": {
+      "same_as": "learn.explore.explore_savanna",
+      "lesson": "noi-song-tren-trai-dat/dong-co-xavan"
+    },
+    "tray.tray_highland": {
+      "same_as": "learn.explore.explore_cool",
+      "lesson": "nui-song-va-bien/nui-va-doi"
     }
   }
 }

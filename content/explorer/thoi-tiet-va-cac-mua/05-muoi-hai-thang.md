@@ -8,6 +8,7 @@ est_minutes: 6
 sensitive: false
 archived: false
 ai_draft: true
+thinking_tool: feedback_loop
 ---
 
 ## Tiêu đề
@@ -224,115 +225,77 @@ term_keys: month, year
 
 ## Chơi
 
-> Bé chọn ba món cho những dịp đặc biệt trong năm; kệ có đồ Tết (bánh chưng, hoa mai), nghỉ hè (xô và xẻng, phao bơi), khai giảng (cặp sách). Đạt khi khay có đủ ba món đúng (SK-072, `fill_no_limit`: không cần mỗi dịp một món; bánh chưng, hoa mai, cặp sách vẫn đạt). Đồ dùng hằng ngày không vào khay: nó trượt về kệ và app đọc `has_limited`.
-> SK-075 (27/11): ý chính ba nay là "Special times, like summer holidays, come every year."; khay không đổi chữ (lời nhắn đã nói "special times").
-> SK-072 (25/11): bỏ "đủ nhóm" làm Chơi **mất một phần ý chính ba** (năm nào cũng có Tết, có nghỉ hè): bé có thể chọn hai món Tết và cặp sách, không có món nghỉ hè. Ý "món của một dịp khác món của mọi ngày" vẫn còn nhờ hai bẫy. `prompt` cũ "Pick things for three times of year" · "Chọn đồ cho ba dịp trong năm" và `balanced` cũ "Great! One thing for each time of year." · "Tuyệt! Mỗi dịp trong năm có một món." sai khi hai món cùng dịp; đổi cả hai. Đã báo trong ticket SK-072.
-> Món bẫy là đồ ngày nào cũng dùng (bàn chải đánh răng, bát cơm). Bát cơm là món ăn như bánh chưng, nên bé phải nghĩ "món của một dịp" hay "món của mọi ngày".
-> Lời nhắn `has_limited` đúng với cả hai món bẫy. Cặp sách cũng dùng nhiều ngày trong năm học; nhóm của nó là "Back to school" (cặp sách mới, ví dụ hai ô Back to school), không trùng nhãn bẫy "Every day".
-> Không thêm cành đào vào nhóm Tết (luật không đặt hoa đào cạnh hoa mai).
+> SK-080 đợt 1 (content-editor 29/11 chiều, nháp AI): ráp hình `arrange_board` `cycle` "Một năm quay vòng", đúng layout ghi chờ ở SK-071 bước 2. Bốn ô theo chiều mũi tên: Tết (ô mốc, đặt sẵn như câu q4 "bắt đầu từ Tết") → Nghỉ hè → Khai giảng → Mùa đông lạnh → về Tết. Ba thẻ bé đặt. App tự vẽ bốn mũi tên, Explorer không nhãn mũi tên.
+> **Lệch đề xuất SK-071 (ghi lý do):** đề xuất là ba ô (Tết, nghỉ hè, khai giảng) với Tết đặt sẵn, tức chỉ hai thẻ bé đặt, dưới `arrange_card_count` Explorer (ba tới năm). Thêm ô "Mùa đông lạnh" (ảnh áo khoác ấm, bé học ở bài 1, bài 3) giữa khai giảng và Tết: đúng thứ tự trong năm, và mũi tên cuối từ mùa đông về Tết nói đúng ý chính hai (hết tháng Mười Hai, năm lại bắt đầu). Bài là bài 5 trên sáu (bậc 3), nhưng vòng năm chỉ có bốn mốc rõ cho bé năm tới bảy tuổi; thêm mốc thứ năm (mùa thu, Trung thu) thì thứ tự dễ lẫn với khai giảng. Giữ ba thẻ, PM xem bậc.
+> Chế độ từng ô một: ô sáng theo chiều mũi tên, bắt đầu từ ô ngay sau ô mốc (Nghỉ hè). Sai thì thẻ nảy về, app tự đọc `feedback`; sai hai lần thì thẻ đúng sáng.
+> Trò chơi dùng ngay ý chính hai (năm quay vòng) và ba (dịp đặc biệt năm nào cũng có). Thẻ Nghỉ hè dùng ảnh xô xẻng như món kệ cũ: câu q1 (DOK 1, nhớ lại) vẫn dựa vào ảnh bé vừa gặp ở Chơi, đúng thiết kế cũ của câu đó.
+> Bỏ khay cũ (SK-078): ảnh gốc `tray_bucket` chuyển sang lựa chọn `q1_bucket` (chỗ dùng lại duy nhất); bàn chải, bát cơm, phao bơi (ảnh mới chỉ ở khay) bỏ; grep 29/11 không bài nào trỏ khoá khay bài này. Ô "Tet" vẫn chờ PM về G5 (`_topic.md` Còn mở số tám): thẻ ô mốc là bánh chưng như câu q4.
+> Câu q4 (`order_sequence` Tết, nghỉ hè, khai giảng) gần cùng thứ tự với ba ô đầu của vòng: **cần PM xem** có đổi câu q4 khi mở lại Quiz không. *E2 (29/11 tối, PM chốt sau E1 điểm 8): đã đổi câu q4 sang `single_choice` "School starts again. What came just before?" (đi ngược một bước trên vòng), không còn lặp bảng ráp.*
 
-### tray
-id: 522b5191-81f8-4827-a7af-fa763ec3cca4
-type: build_tray
+### arrange
+id: 4770ea5b-6db6-4c34-85a8-149068c45a9a
+type: arrange_board
 version: 1
-prompt.en: Pick three things for special times
-prompt.vi: Chọn ba món cho những dịp đặc biệt
-capacity: 3
-success_when: fill_no_limit
-messages.start.en: Pick three things for special times.
-messages.start.vi: Em chọn ba món cho những dịp đặc biệt trong năm nhé.
-messages.balanced.en: Great! These are for special times of year.
-messages.balanced.vi: Tuyệt! Đây là đồ cho những dịp đặc biệt trong năm.
-messages.has_limited.en: We use that one every day.
-messages.has_limited.vi: Món này ngày nào mình cũng dùng.
-> SK-072 (25/11): `success_when` đổi sang `fill_no_limit`; bỏ `messages.full` và ba `messages.missing.*`. Đổi `prompt`, `start` (cũ "Find one thing for each time of year." · "Em tìm cho mỗi dịp một món nhé.") và `balanced` (ghi chú ở mục Chơi). "Special times" · "dịp đặc biệt" đối lại nhãn bẫy "Every day" · "Ngày nào cũng dùng"; `balanced` đúng với mọi bộ ba đạt. Sinh lại sáu clip (`prompt`, `start`, `balanced`, EN và VI).
+layout: cycle
+prompt.en: What comes next in the year?
+prompt.vi: Trong năm, dịp nào đến tiếp theo?
+fixed: arrange_s1
+messages.start.en: Tet is here. Tap what comes next.
+messages.start.vi: Tết đây rồi. Em chạm vào dịp đến tiếp theo nhé.
+messages.done.en: Then Tet comes again. The year goes round!
+messages.done.vi: Rồi Tết lại về. Một năm cứ quay vòng!
 
-#### group tray_tet
+#### slot arrange_s1
+answer: arrange_tet
+
+#### slot arrange_s2
+answer: arrange_holiday
+
+#### slot arrange_s3
+answer: arrange_school
+
+#### slot arrange_s4
+answer: arrange_winter
+
+#### card arrange_tet
 label.en: Tet
 label.vi: Tết
-color: vang_hoe
-role: required
-
-#### group tray_holiday
-label.en: Summer holiday
-label.vi: Nghỉ hè
-color: cham
-role: required
-
-#### group tray_school
-label.en: Back to school
-label.vi: Khai giảng
-color: nau_dat
-role: required
-
-#### group tray_every_day
-label.en: Every day
-label.vi: Ngày nào cũng dùng
-color: do_son
-role: limit
-> Nhãn `limit` viết khẳng định (`_topic.md` mục Phần Chơi). Ba nhãn bắt buộc trùng chữ nhãn ba ô Học (một ý một nhãn), cùng màu với ô Học.
-
-#### item tray_banh_chung
-label.en: Banh chung
-label.vi: Bánh chưng
-group: tray_tet
 image.brief: Dùng lại hình `tray_banh_chung` ở bài `thoi-tiet-va-cac-mua/mua-xuan-va-mua-he`. Từ khoá tìm ảnh (EN): banh chung
 image.alt.en: Two square cakes wrapped in leaves
 image.alt.vi: Hai chiếc bánh vuông gói lá
 
-#### item tray_toothbrush
-label.en: Toothbrush
-label.vi: Bàn chải đánh răng
-group: tray_every_day
-image.brief: [ảnh] Một chiếc bàn chải đánh răng trơn màu, chụp gần đầu bàn chải, thấy lông bàn chải và nửa cán; không kem đánh răng, không bao bì, không nhãn hiệu, không chữ, không người. Từ khoá tìm ảnh (EN): toothbrush plain background
-image.alt.en: A toothbrush
-image.alt.vi: Chiếc bàn chải đánh răng
-
-#### item tray_bucket
-label.en: Bucket and spade
-label.vi: Xô và xẻng
-group: tray_holiday
-image.brief: [ảnh] Một chiếc xô nhựa và một chiếc xẻng nhựa xúc cát đặt trên bãi cát, chụp gần, màu tươi; không người, không nhãn hiệu, không chữ. Từ khoá tìm ảnh (EN): sand bucket spade
+#### card arrange_holiday
+label.en: Summer holiday
+label.vi: Nghỉ hè
+image.brief: Dùng lại hình `q1_bucket`. Từ khoá tìm ảnh (EN): sand bucket spade
 image.alt.en: A bucket and spade
 image.alt.vi: Xô và xẻng xúc cát
-> Hình gốc `tray_bucket` của chủ đề (bảng Hình dùng chung); câu q1 dùng lại.
+feedback.en: Think: when does school stop?
+feedback.vi: Em nghĩ xem: khi nào được nghỉ học?
 
-#### item tray_bag
-label.en: School bag
-label.vi: Cặp sách
-group: tray_school
+#### card arrange_school
+label.en: Back to school
+label.vi: Khai giảng
 image.brief: Dùng lại hình `explore_school`. Từ khoá tìm ảnh (EN): school backpack
 image.alt.en: A school bag
 image.alt.vi: Chiếc cặp sách
+feedback.en: Think: when does school start again?
+feedback.vi: Em nghĩ xem: khi nào lại đi học?
 
-#### item tray_mai
-label.en: Yellow apricot blossom
-label.vi: Hoa mai
-group: tray_tet
-image.brief: Dùng lại hình `explore_tet`. Từ khoá tìm ảnh (EN): Ochna integerrima; yellow mai flower branch
-image.alt.en: Yellow blossoms on a branch
-image.alt.vi: Cành hoa vàng
-
-#### item tray_rice_bowl
-label.en: Bowl of rice
-label.vi: Bát cơm
-group: tray_every_day
-image.brief: [ảnh] Một bát cơm trắng đầy đặt trên bàn hoặc trên mâm, chụp gần từ trên chéo xuống; không thức ăn khác nổi bật, không đũa có chữ, không người, không chữ. Từ khoá tìm ảnh (EN): bowl of white rice
-image.alt.en: A bowl of white rice
-image.alt.vi: Bát cơm trắng
-
-#### item tray_swim_ring
-label.en: Swim ring
-label.vi: Phao bơi
-group: tray_holiday
-image.brief: [ảnh] Một chiếc phao bơi tròn bơm hơi màu xanh lá trong suốt, nổi trên mặt nước; không người, không trẻ em, không hình in, không nhãn hiệu, không chữ. Từ khoá tìm ảnh (EN): inflatable swim ring; swim ring beach
-image.alt.en: A round swim ring
-image.alt.vi: Chiếc phao bơi tròn
-> Không ảnh trẻ đang dùng phao dưới nước (an toàn khi bơi không thuộc bài này).
+#### card arrange_winter
+label.en: Cold winter
+label.vi: Mùa đông lạnh
+image.brief: Dùng lại hình `explore_cold` ở bài `thoi-tiet-va-cac-mua/thoi-tiet-hom-nay`. Từ khoá tìm ảnh (EN): winter coat hanger
+image.alt.en: A warm coat on a hanger
+image.alt.vi: Chiếc áo khoác ấm trên móc
+feedback.en: When do we need a warm coat?
+feedback.vi: Khi nào mình cần áo khoác ấm nhỉ?
+> Explorer không đọc chữ: thẻ chỉ có ảnh; `label` là tên app đọc sau khi chạm (nhãn "Tet", "Summer holiday", "Back to school" trùng nhãn ô Học, đã có clip). `prompt` sáu từ, `start` hai câu ba và bốn từ, `done` hai câu bốn và bốn từ, `feedback` dài nhất bảy từ; không tên tháng. Chữ mới **cần clip** EN và VI: `prompt`, `start`, `done`, ba `feedback`, nhãn "Cold winter" · "Mùa đông lạnh" (nhãn giỏ cũ bài 6 có cùng chữ, nhưng khoá khác).
+> [CẦN KIỂM] Thứ tự trong năm theo dương lịch: Tết (tháng Một hoặc tháng Hai) → nghỉ hè (khoảng tháng Sáu tới tháng Tám) → khai giảng (tháng Chín) → mùa đông lạnh (khoảng tháng Mười Hai, nơi có mùa đông) → Tết. Nơi không có mùa đông lạnh (như phần lớn miền Nam), ô bốn vẫn đúng thứ tự vì là mùa của các nơi có bốn mùa (bài 6, G5); người duyệt xem có cần đổi thành "Year end" · "Cuối năm" không.
 
 ## Quiz
 
-> Sáu câu, dễ tới khó. DOK từ q1 tới q6: 1, 1, 1, 2, 2, 2. Ba format: `single_choice` (q1, q3, q5; ba lựa chọn), `true_false` (q2 Đúng, q6 Sai), `order_sequence` (q4, ba thẻ, một thứ tự đúng). Chữ câu hỏi, đáp án, lựa chọn chốt ở `_topic.md` mục Khung Quiz.
+> Sáu câu, dễ tới khó. DOK từ q1 tới q6: 1, 1, 1, 2, 2, 2. Hai format (từ E2 29/11 tối): `single_choice` (q1, q3, q5 ba lựa chọn; q4 hai lựa chọn), `true_false` (q2 Đúng, q6 Sai). Câu q4 trước là `order_sequence` (Tết, nghỉ hè, khai giảng), đổi vì trùng bảng ráp. Chữ câu hỏi, đáp án, lựa chọn chốt ở `_topic.md` mục Khung Quiz.
 > Hình câu `single_choice` và `order_sequence` là hàng rào tre trung tính. Câu nào cũng tự đủ nghĩa khi chỉ nghe.
 > Không câu nào hỏi tên tháng hay tháng thứ mấy. `hint`, `feedback`, giải thích không có tên tháng; chỉ câu q6 (câu nói) và giải thích khi đúng của nó (câu `correction` chốt) có tên tháng.
 
@@ -352,7 +315,7 @@ explanation_correct.en: Yes! We dig in the sand at the beach.
 explanation_correct.vi: Đúng rồi! Ra biển, mình xúc cát chơi.
 explanation_wrong.en: The answer is the bucket and spade. They are for the beach.
 explanation_wrong.vi: Đáp án là xô và xẻng. Xô và xẻng để chơi cát ở biển.
-> DOK 1: nhớ lại ô Summer holiday (ảnh bãi biển; ví dụ một không còn được đọc từ SK-070 lô 2) và kệ Chơi. Ba vật của ba dịp khác nhau, khác hẳn bằng mắt; cả ba bé đã gặp (bánh chưng bài 2, áo khoác bài 1, xô xẻng ở kệ Chơi hôm nay), nên đáp án không là ảnh lạ duy nhất.
+> DOK 1: nhớ lại ô Summer holiday (ảnh bãi biển; ví dụ một không còn được đọc từ SK-070 lô 2). Ba vật của ba dịp khác nhau, khác hẳn bằng mắt; cả ba bé đã gặp (bánh chưng bài 2, áo khoác bài 1; từ 29/11 cả ba là thẻ của bảng Chơi `arrange_board` hôm nay: xô xẻng ở ô Nghỉ hè, bánh chưng ở ô mốc Tết, áo khoác ở ô Mùa đông lạnh), nên đáp án không là ảnh lạ duy nhất.
 > Gợi ý trỏ tới một cảnh quen (ví dụ ô Học), không gọi tên đồ vật.
 
 #### option q1_coat
@@ -369,7 +332,7 @@ image.alt.vi: Chiếc áo khoác ấm trên móc
 correct: true
 label.en: bucket and spade
 label.vi: xô và xẻng
-image.brief: Dùng lại hình `tray_bucket`. Từ khoá tìm ảnh (EN): sand bucket spade
+image.brief: [ảnh] Một chiếc xô nhựa và một chiếc xẻng nhựa xúc cát đặt trên bãi cát, chụp gần, màu tươi; không người, không nhãn hiệu, không chữ. Ảnh gốc ở lựa chọn này từ 29/11 (trước là món kệ `tray_bucket`, khay bỏ ở SK-080). Từ khoá tìm ảnh (EN): sand bucket spade
 image.alt.en: A bucket and spade
 image.alt.vi: Xô và xẻng xúc cát
 
@@ -455,46 +418,40 @@ image.alt.vi: Hoa đỏ trên cây to
 
 ### q4
 id: 0b038a28-3f83-4bbf-b72d-625b6e7fb2f9
-format: order_sequence
+format: single_choice
 version: 1
 dok: 2
-prompt.en: Start at Tet. Put them in order.
-prompt.vi: Bắt đầu từ Tết. Em xếp theo thứ tự nhé.
-image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
-image.alt.en: A bamboo fence in a garden
-image.alt.vi: Hàng rào tre trước khu vườn
-answer: q4_tet, q4_holiday, q4_school
-hint.en: Think of when school stops and starts.
-hint.vi: Em nghĩ xem khi nào được nghỉ học, khi nào đi học lại nhé.
-explanation_correct.en: Yes! Next year, they all come again.
-explanation_correct.vi: Đúng rồi! Sang năm, các dịp ấy lại đến.
-explanation_wrong.en: The order is Tet, summer holiday, then school.
-explanation_wrong.vi: Thứ tự là Tết, nghỉ hè, rồi khai giảng.
-> DOK 2: xếp ba mốc quen theo thứ tự trong năm. `prompt` nêu thẻ đầu (năm là vòng, nên phải có điểm bắt đầu để chỉ một thứ tự đúng). Thứ tự ba ô Học là thứ tự đúng.
-> Gợi ý chỉ nhắc một cách nghĩ (năm học của bé), không gọi tên thẻ nào. Giải thích khi đúng nối sang ý chính ba (năm nào cũng có các mốc ấy).
-> Mỗi thẻ là ảnh một dấu hiệu, `label` gọi tên dịp (như quy ước câu lựa chọn là dịp ở `_topic.md`): app đọc "Tết", "nghỉ hè", "khai giảng" sau khi bé đặt thẻ. Thẻ trong file không theo thứ tự đúng.
-> [CẦN KIỂM] Tết (tháng Một hoặc tháng Hai dương lịch) đến trước nghỉ hè (khoảng tháng Sáu tới tháng Tám), nghỉ hè đến trước khai giảng (tháng Chín).
-
-#### item q4_school
-label.en: back to school
-label.vi: khai giảng
+prompt.en: School starts again. What came just before?
+prompt.vi: Năm học mới bắt đầu. Ngay trước đó là dịp gì?
 image.brief: Dùng lại hình `explore_school`. Từ khoá tìm ảnh (EN): school backpack
 image.alt.en: A school bag
 image.alt.vi: Chiếc cặp sách
+hint.en: Think of your school year.
+hint.vi: Em nghĩ về năm học của em nhé.
+explanation_correct.en: Yes! Summer holiday ends, then school starts.
+explanation_correct.vi: Đúng rồi! Hết nghỉ hè là tới khai giảng.
+explanation_wrong.en: The answer is the summer holiday.
+explanation_wrong.vi: Đáp án là nghỉ hè.
+> E2 (content-editor 29/11 tối, nháp AI; PM chốt sau E1 điểm 8, tester E1e SK-071 mục 6): câu `order_sequence` cũ "Start at Tet. Put them in order." (Tết → nghỉ hè → khai giảng) lặp đúng ba ô đầu của bảng ráp `cycle` ngay trước, nên đổi sang `single_choice` cùng vai (Áp dụng, DOK 2), cùng ý hai (các dịp đến theo thứ tự trong năm). Bé đi **ngược** một bước trên vòng năm (khai giảng → dịp ngay trước), việc bảng ráp không làm. Hai lựa chọn: nghỉ hè (đúng), Tết (cũng đến trước khai giảng, nhưng không ngay trước). Hình câu hỏi là cặp sách (vật được nói tới, ảnh ô Học); app Explorer ẩn khi mọi lựa chọn có hình. Dãy bài này thành SC · TF · SC · SC · SC · TF, khác bài 4 (SC · TF · SC · SC · TF · TF) và bài 6 (SC · TF · TF · OS · SC · TF). Đổi cả câu; khoá `q4_holiday`, `q4_tet` giữ (thành lựa chọn), bỏ thẻ `q4_school` (ảnh thành hình câu hỏi).
+> Khoa học, lịch (kiến thức phổ thông ở Việt Nam, content-editor E2 bỏ cờ): Tết Nguyên đán rơi vào cuối tháng Một hoặc tháng Hai dương lịch; nghỉ hè khoảng tháng Sáu tới tháng Tám; khai giảng đầu tháng Chín.
 
-#### item q4_tet
-label.en: Tet
-label.vi: Tết
-image.brief: Dùng lại hình `tray_banh_chung` ở bài `thoi-tiet-va-cac-mua/mua-xuan-va-mua-he`. Từ khoá tìm ảnh (EN): banh chung
-image.alt.en: Two square cakes wrapped in leaves
-image.alt.vi: Hai chiếc bánh vuông gói lá
-
-#### item q4_holiday
+#### option q4_holiday
+correct: true
 label.en: summer holiday
 label.vi: nghỉ hè
 image.brief: Dùng lại hình `q3` ở bài `goi-ten-va-nhom-dong-vat/oc-bach-tuoc-va-con-vat-bien`. Từ khoá tìm ảnh (EN): empty beach blue sea
 image.alt.en: A beach by the sea
 image.alt.vi: Bãi biển vắng
+
+#### option q4_tet
+correct: false
+feedback.en: Tet comes long before school starts.
+feedback.vi: Tết đến trước khai giảng lâu lắm.
+label.en: Tet
+label.vi: Tết
+image.brief: Dùng lại hình `tray_banh_chung` ở bài `thoi-tiet-va-cac-mua/mua-xuan-va-mua-he`. Từ khoá tìm ảnh (EN): banh chung
+image.alt.en: Two square cakes wrapped in leaves
+image.alt.vi: Hai chiếc bánh vuông gói lá
 
 ### q5
 id: da5a3170-7742-4467-836b-a92b09f5353a
@@ -642,23 +599,22 @@ image.alt.vi: Hai chiếc bánh vuông gói lá
 - **Ảnh mới (sáu):**
   - `explore_tet`: cành hoa mai vàng *Ochna integerrima*, chụp gần; không lẫn hoa đào, mai chiếu thuỷ; không câu đối, bao lì xì, chữ. Ảnh khó: kiểm loài ở trang gốc.
   - `explore_school`: cặp đeo lưng màu đen treo bên bàn trong lớp học, cạnh một chiếc đỏ; không nhãn hiệu, không hình nhân vật hoạt hình (ảnh thật 18/11).
-  - `tray_bucket`: xô và xẻng nhựa trên bãi cát, không người.
-  - `tray_swim_ring`: phao bơi tròn xanh lá trong suốt nổi trên mặt nước, không trẻ em, không hình in (ảnh thật 18/11).
-  - `tray_toothbrush`: chụp gần đầu bàn chải, thấy nửa cán; không kem, không bao bì (ảnh thật 18/11).
-  - `tray_rice_bowl`: bát cơm trắng, không đũa có chữ.
+  - `q1_bucket` (trước 29/11 là `tray_bucket`): xô và xẻng nhựa trên bãi cát, không người. Designer đổi khoá mục ảnh `tray.tray_bucket` thành `quiz.q1_bucket`.
+  - (29/11, SK-080) `tray_swim_ring`, `tray_toothbrush`, `tray_rice_bowl` không còn dùng (khay bỏ).
+- **Chơi `arrange_board` (SK-080, 29/11):** bốn thẻ ảnh chụp crop vuông 1:1 (khung `arrange_card`), vật ở giữa khung, cùng cỡ: bánh chưng (ô mốc), xô xẻng, cặp sách, áo khoác ấm (`explore_cold` bài 1). Không ảnh mới, không nền.
 - **Ảnh dùng lại trong chủ đề này** (chờ bài gốc xong; key và `alt` theo bảng Hình dùng chung của `_topic.md`): bài 1 `explore_cold` (q1), `tray_raincoat` (w1); bài 2 `explore_spring` (w2), `explore_summer` (q3), `tray_banh_chung` (hai chiếc bánh chồng nhau; kệ Chơi, q1, q4, q5, thẻ), `explore_seasons` (từ `year`); bài 4 `tray_watering_can` (w1).
 - **Ảnh dùng lại từ chủ đề khác:** *Gọi tên và nhóm động vật* bài một `w1` (hàng rào tre: hình câu w1, q1, q3, q4, q5), `w1_lotus` (q3); bài tám `q3` (bãi biển vắng: ô Summer holiday, q4, q5, từ `holiday`).
 - **Khung cần kiểm:** q4 ba thẻ vuông cùng kiểu ảnh (bánh chưng, bãi biển, cặp sách); bãi biển là cảnh rộng, hai thẻ kia là đồ vật chụp gần, nên designer xem ba thẻ có cân không. q3 ba hoa phải khác hẳn màu và dáng.
 - **Không có:** tờ lịch, chữ số, đồng hồ, cây đào cạnh cây mai, trẻ nhìn rõ mặt.
-- **Màu:** Học: Twelve months `gi_dong`, Tet `vang_hoe`, Summer holiday `cham`, Back to school `nau_dat`. Chơi: Tết `vang_hoe`, Nghỉ hè `cham`, Khai giảng `nau_dat`, Ngày nào cũng dùng `do_son`.
+- **Màu:** Học: Twelve months `gi_dong`, Tet `vang_hoe`, Summer holiday `cham`, Back to school `nau_dat`. Chơi: bảng `arrange_board` không dùng màu nhóm.
 
 ## Ghi chú cho dev
 
-- **Block và format:** Học `explore_groups` bốn nhóm + `word_list` (month, year). Chơi `build_tray` ba chỗ, ba nhóm `required`, một nhóm `limit`, bảy món. Khởi động `single_choice` (w1, hai lựa chọn), `true_false` (w2 Sai). Quiz `single_choice` (q1, q3, q5; ba lựa chọn), `true_false` (q2 Đúng, q6 Sai), `order_sequence` (q4, ba thẻ). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`months_stop_after_december`). Không có `labels` ở câu `true_false`.
-- **Thứ tự đúng q4:** `q4_tet`, `q4_holiday`, `q4_school`. Thẻ trong file không theo thứ tự đúng.
-- **Màn Chơi, ví dụ để kiểm (SK-072, `fill_no_limit`):** Bánh chưng, Xô và xẻng, Cặp sách → `balanced`; Bánh chưng, Hoa mai, Cặp sách → `balanced`; Hoa mai, Phao bơi (hai món) → `start`; đưa Bát cơm hay Bàn chải đánh răng vào → món bị từ chối, trượt về kệ, app đọc `has_limited`, khay không đổi.
+- **Block và format:** Học `explore_groups` bốn nhóm + `word_list` (month, year). Chơi (SK-080, 29/11) `arrange_board` (`arrange`), `layout: cycle`, bốn ô, `fixed: arrange_s1` (Tết), ba thẻ bé đặt, không nhãn mũi tên; Explorer `one_slot_at_a_time`; `thinking_tool: feedback_loop` ở frontmatter. Khởi động `single_choice` (w1, hai lựa chọn), `true_false` (w2 Sai). Quiz `single_choice` (q1, q3, q5; ba lựa chọn), `true_false` (q2 Đúng, q6 Sai), `order_sequence` (q4, ba thẻ). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`months_stop_after_december`). Không có `labels` ở câu `true_false`.
+- **Câu q4 (từ E2 29/11 tối):** `single_choice`, đáp án `q4_holiday`; hình câu hỏi `explore_school`. Thẻ `q4_school` bỏ.
+- **Màn Chơi, ví dụ để kiểm (SK-080, từng ô một):** ô Tết hiện sẵn có ghim; ô Nghỉ hè sáng (ngay sau ô mốc theo chiều mũi tên); chạm Áo khoác → nảy về, đọc "When do we need a warm coat?"; chạm Xô và xẻng → vào ô, ô Khai giảng sáng; chạm Cặp sách → vào ô; chạm Áo khoác → vào ô cuối → đọc `done`, mũi tên sang Quiz.
 - **Khởi động trỏ bài khác:** w1 → `thoi-tiet-va-cac-mua/mua-mua-va-mua-kho`, w2 → `thoi-tiet-va-cac-mua/mua-xuan-va-mua-he` (hai bài này phải có id trước khi chạy `ids` bài 5).
 - **Hình dùng lại bài 1 tới 4:** brief trỏ sang bài gốc chỉ hợp lệ khi bài gốc đặt đúng key ở bảng Hình dùng chung (`explore_cold`, `tray_raincoat`, `explore_spring`, `explore_summer`, `tray_banh_chung`, `explore_seasons`, `tray_watering_can`). Phiên chính đối chiếu sau khi bài 1 tới 4 xong.
-- **Hình gốc ở bài này:** `explore_months` (hình vẽ, mục `own`, `method: "drawn"`), `explore_tet`, `explore_school`, `tray_bucket`, `tray_swim_ring`, `tray_toothbrush`, `tray_rice_bowl`. Bài 6 không dùng lại hình gốc nào của bài này (w1 bài 6 dùng `tray_banh_chung` của bài 2 và bãi biển của chủ đề số một).
+- **Hình gốc ở bài này:** `explore_months` (hình vẽ, mục `own`, `method: "drawn"`), `explore_tet`, `explore_school`, `q1_bucket` (từ 29/11; trước là `tray_bucket`). `tray_swim_ring`, `tray_toothbrush`, `tray_rice_bowl` bỏ cùng khay (SK-080). Bài 6 không dùng lại hình gốc nào của bài này (w1 bài 6 dùng `tray_banh_chung` của bài 2 và bãi biển của chủ đề số một).
 - **Từ EN có thể ngoài Starters/Movers:** month (Movers), festival, holiday, Tet, banh chung, apricot, blossom, peach, flame tree, spade, swim ring, toothbrush, watering can, September và tên các tháng. Nghe thử giọng EN đọc "Tet", "banh chung", "yellow apricot", "dong leaves" và ba câu vè tên tháng; giọng VI đọc "tháng Tư", "tháng Mười Một", "tháng Mười Hai".
 - **Grep chữ bé nghe (tự kiểm 17/11):** không có chữ nào trong danh sách cấm ở `_topic.md` Lỗi hay gặp số 17.

@@ -230,10 +230,6 @@
       "same_as": "w1",
       "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha"
     },
-    "q1.q1_duck": {
-      "same_as": "w1_duck",
-      "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha"
-    },
     "q1.q1_dog": {
       "source": "Wikimedia Commons",
       "source_url": "https://commons.wikimedia.org/wiki/File:Jack_Russell_Terrier_lying_on_the_floor_(2008).jpg",
@@ -269,54 +265,6 @@
     "q3": {
       "same_as": "w1",
       "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha"
-    },
-    "q3.q3_lizard": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Eutropis_multifasciata_at_Zhigao_Canal_Walking_Trail,_Taichung_2022-05-31.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Eutropis_multifasciata_at_Zhigao_Canal_Walking_Trail%2C_Taichung_2022-05-31.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Eutropis multifasciata at Zhigao Canal Walking Trail, Taichung 2022-05-31",
-      "author": "LiCheng Shih",
-      "license": "CC BY 2.0",
-      "license_url": "https://creativecommons.org/licenses/by/2.0",
-      "crop": {
-        "left": 0.0,
-        "top": 0.2099,
-        "width": 1.0,
-        "height": 0.6002
-      },
-      "note": "Chép mục gốc `w3_lizard` ở discoverer/khung-long/khung-long-la-gi (same_as không trỏ được sang nhóm tuổi khác); cùng ảnh, cùng giấy phép. · SK-043 (designer 13/11): crop cho khung thẻ 3 lựa chọn 5:2, con vật nằm trọn trong khung."
-    },
-    "q3.q3_turtle": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Mauremys_caspica_119149878.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Mauremys_caspica_119149878.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Mauremys caspica 119149878",
-      "author": "Kseniia Marianna Prondzynska",
-      "license": "CC BY 4.0",
-      "license_url": "https://creativecommons.org/licenses/by/4.0",
-      "note": "Chép mục gốc `q3_turtle` ở discoverer/khung-long/vi-sao-khung-long-bien-mat (same_as không trỏ được sang nhóm tuổi khác); cùng ảnh, cùng giấy phép. · SK-043 (designer 13/11): crop cho khung thẻ 3 lựa chọn 5:2, con vật nằm trọn trong khung.",
-      "crop": {
-        "left": 0.0,
-        "top": 0.2933,
-        "width": 1.0,
-        "height": 0.5333
-      }
-    },
-    "q3.q3_hen": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Hen_0001.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Hen_0001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Hen 0001",
-      "author": "Lilly M",
-      "license": "CC BY 2.5",
-      "license_url": "https://creativecommons.org/licenses/by/2.5",
-      "crop": {
-        "left": 0.0,
-        "top": 0.1659,
-        "width": 1.0,
-        "height": 0.6282
-      },
-      "note": "SK-043 (designer 13/11): crop cho khung thẻ 3 lựa chọn 5:2, con vật nằm trọn trong khung. Đổi ảnh: ảnh cũ sai hướng với khung."
     },
     "q4": {
       "source": "Wikimedia Commons",
@@ -578,13 +526,49 @@
       },
       "note": "SK-071 sau tester đợt 4 (designer 28/11): ảnh giỏ 'Four legs'. Cùng ảnh learn.explore.explore_pets bài goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha (trỏ thẳng ảnh gốc, không qua explore_special). Không cắt vuông được: chó nằm duỗi ngang, cắt vuông mất chân trước hoặc chân sau; giữ gần trọn ảnh 4:3 (~1,29:1, gần khung giỏ ~93×74), thấy đủ bốn chân (chân trước trái duỗi, chân trước phải gập, hai chân sau). Thay hai con voi dưới nước."
     },
-    "q1.q1_toad": {
-      "same_as": "q5.q5_toad",
-      "lesson": "goi-ten-va-nhom-dong-vat/ca-va-luong-cu"
-    },
     "q4.q4_perch": {
       "same_as": "tray.tray_perch",
       "lesson": "goi-ten-va-nhom-dong-vat/ca-va-luong-cu"
+    },
+    "q1.q1_wings": {
+      "same_as": "w1.w1_duck",
+      "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha",
+      "note": "designer 29/11 đêm (SK-082 E2b): theo brief `w1_duck` (goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha) → ảnh gốc goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha w1.w1_duck"
+    },
+    "q1.q1_shell": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Mauremys_caspica_119149878.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Mauremys_caspica_119149878.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Mauremys caspica 119149878",
+      "author": "Kseniia Marianna Prondzynska",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "note": "designer 29/11 đêm (SK-082 E2b): chép mục `q3.q3_turtle` ở discoverer/khung-long/vi-sao-khung-long-bien-mat (same_as không qua nhóm tuổi; brief `q3_turtle`)."
+    },
+    "q3.q3_fins": {
+      "same_as": "q1.q1_perch",
+      "lesson": "goi-ten-va-nhom-dong-vat/ca-va-luong-cu",
+      "note": "designer 29/11 đêm (SK-082 E2b): theo brief `q1_perch` (goi-ten-va-nhom-dong-vat/ca-va-luong-cu) → ảnh gốc goi-ten-va-nhom-dong-vat/ca-va-luong-cu q1.q1_perch"
+    },
+    "q3.q3_legs": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Chinese_Bullfrog_(Hoplobatrachus_rugulosus)_%E8%99%8E%E7%B4%8B%E8%9B%99(%E7%94%B0%E9%9B%9E)7.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Chinese_Bullfrog_%28Hoplobatrachus_rugulosus%29_%E8%99%8E%E7%B4%8B%E8%9B%99%28%E7%94%B0%E9%9B%9E%297.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Chinese Bullfrog (Hoplobatrachus rugulosus) 虎紋蛙(田雞)7",
+      "author": "Thomas Brown",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "note": "designer 29/11 đêm (SK-082 E2b): chép mục `q4.q4_frog` ở discoverer/khung-long/khung-long-la-gi (same_as không qua nhóm tuổi; brief `q4_frog`)."
+    },
+    "q3.q3_wings": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sparrow_(136201105).jpeg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Sparrow_%28136201105%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Sparrow",
+      "author": "Vitalii Shmorgun",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "note": "designer 29/11 đêm (SK-082 E2b): chép mục `tray.tray_sparrow` ở discoverer/ho-hap/vi-sao-ta-phai-tho (same_as không qua nhóm tuổi; brief `tray_sparrow`)."
     }
   }
 }

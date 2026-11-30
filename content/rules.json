@@ -17,21 +17,28 @@
     "xp_lesson_complete": 20,
     "xp_game_complete": 10,
     "xp_mastery_review": 20,
+    "play_mode": "one_group_at_a_time",
+    "arrange_mode": "one_slot_at_a_time",
     "default_voice_mode": { "bilingual": "both", "en_first": "both", "vi_first": "both" },
     "authoring": {
       "quiz_formats": ["single_choice", "true_false", "order_sequence"],
-      "play_types": ["sort_into_groups"],
+      "play_types": ["sort_into_groups", "arrange_board"],
+      "arrange_layouts": ["row", "cycle", "axis", "stack"],
+      "arrange_card_count": [3, 5],
+      "sort_group_count": [2, 3],
+      "sort_item_count": [4, 6],
       "warmup_formats": ["single_choice", "true_false"],
       "option_count": { "single_choice": [2, 3], "order_sequence": [3, 3] },
-      "image_required": ["choice_option", "sequence_item", "true_false"],
-      "image_expected": ["question", "choice_option", "sequence_item", "bank_word", "tray_item"],
+      "image_required": ["choice_option", "sequence_item", "true_false", "arrange_card"],
+      "image_expected": ["question", "choice_option", "sequence_item", "bank_word"],
       "image_search_keywords": true,
       "dok_mix": [3, 3, 0],
       "first_item_dok": 1,
       "misconception_items": [1, 1],
       "min_formats": 2,
       "max_words_en": 8
-    }
+    },
+    "topic": { "min_play_types": 3, "curve": "rising", "required_formats": ["single_choice", "true_false"] }
   },
   "discoverer": {
     "max_tries": 2,
@@ -51,14 +58,19 @@
     "xp_lesson_complete": 20,
     "xp_game_complete": 10,
     "xp_mastery_review": 20,
+    "arrange_mode": "check_all",
     "default_voice_mode": { "bilingual": "both", "en_first": "en", "vi_first": "both" },
     "authoring": {
-      "quiz_formats": ["single_choice", "multi_choice", "true_false", "fill_blank_bank", "order_sequence", "picture_bar_chart"],
-      "play_types": ["build_tray"],
+      "quiz_formats": ["single_choice", "multi_choice", "true_false", "fill_blank_bank", "order_sequence", "picture_bar_chart", "arrange_board"],
+      "play_types": ["sort_into_groups", "arrange_board"],
+      "arrange_layouts": ["row", "cycle", "axis", "stack"],
+      "arrange_card_count": [3, 6],
+      "sort_group_count": [2, 3],
+      "sort_item_count": [4, 8],
       "warmup_formats": ["single_choice", "multi_choice", "true_false", "fill_blank_bank"],
       "option_count": { "single_choice": [3, 4], "multi_choice": [2, 6], "order_sequence": [3, 5], "picture_bar_chart": [3, 4] },
-      "image_required": [],
-      "image_expected": ["question", "choice_option", "sequence_item", "bank_word", "tray_item"],
+      "image_required": ["arrange_card"],
+      "image_expected": ["question", "choice_option", "sequence_item", "bank_word"],
       "image_search_keywords": true,
       "dok_mix": [2, 3, 1],
       "first_item_dok": 1,
@@ -67,7 +79,8 @@
       "max_words_en": 10,
       "multi_choice_correct_spread": 0.5,
       "vocab_item_uses_lesson_word": true
-    }
+    },
+    "topic": { "min_play_types": 3, "curve": "rising", "required_formats": ["single_choice", "true_false", "fill_blank_bank", "order_sequence"] }
   },
   "scientist": {
     "max_tries": 2,
@@ -87,14 +100,17 @@
     "xp_lesson_complete": 20,
     "xp_game_complete": 10,
     "xp_mastery_review": 20,
+    "arrange_mode": "check_all",
     "default_voice_mode": { "bilingual": "both", "en_first": "en", "vi_first": "both" },
     "authoring": {
-      "quiz_formats": ["single_choice", "multi_choice", "true_false", "fill_blank_bank", "order_sequence", "picture_bar_chart"],
-      "play_types": ["build_tray"],
+      "quiz_formats": ["single_choice", "multi_choice", "true_false", "fill_blank_bank", "order_sequence", "picture_bar_chart", "arrange_board"],
+      "play_types": ["arrange_board"],
+      "arrange_layouts": ["row", "cycle", "axis", "stack"],
+      "arrange_card_count": [4, 6],
       "warmup_formats": ["single_choice", "multi_choice", "true_false", "fill_blank_bank"],
       "option_count": { "single_choice": [4, 4], "multi_choice": [2, 6], "order_sequence": [3, 6], "picture_bar_chart": [4, 4] },
       "image_required": [],
-      "image_expected": ["question", "choice_option", "sequence_item", "bank_word", "tray_item"],
+      "image_expected": ["question", "choice_option", "sequence_item", "bank_word"],
       "image_search_keywords": true,
       "dok_mix": [1, 3, 2],
       "first_item_dok": 1,
@@ -103,6 +119,7 @@
       "max_words_en": 15,
       "multi_choice_correct_spread": 0.5,
       "vocab_item_uses_lesson_word": true
-    }
+    },
+    "topic": { "min_play_types": 3, "curve": "rising", "required_formats": ["single_choice", "true_false", "fill_blank_bank", "order_sequence"] }
   }
 }

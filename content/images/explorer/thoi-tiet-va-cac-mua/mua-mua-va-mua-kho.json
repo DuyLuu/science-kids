@@ -294,6 +294,14 @@
         "height": 0.75
       },
       "note": "SK-050 (designer 17/11): chùm quả xoài còn xanh treo trên cây giữa tán lá dài (Flickr, CC BY 2.0, tác giả julie corsi, đã mở trang gốc kiểm). Quả chưa ngả vàng: không tìm được ảnh hợp lệ có quả xoài chín vàng trên cây (ảnh Rawpixel CC0 không mở được trang gốc để kiểm; ảnh CSIRO quả màu tím)."
+    },
+    "tray.tray_dry": {
+      "same_as": "learn.explore.explore_sunny",
+      "lesson": "thoi-tiet-va-cac-mua/thoi-tiet-hom-nay"
+    },
+    "tray.tray_rainy": {
+      "same_as": "learn.explore.explore_rainy",
+      "lesson": "thoi-tiet-va-cac-mua/thoi-tiet-hom-nay"
     }
   }
 }

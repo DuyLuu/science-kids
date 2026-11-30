@@ -8,6 +8,7 @@ est_minutes: 6
 sensitive: false
 archived: false
 ai_draft: true
+thinking_tool: feedback_loop
 ---
 
 ## Tiêu đề
@@ -222,115 +223,71 @@ term_keys: life_cycle, born
 
 ## Chơi
 
-> Bé chọn ba vật sống; kệ chia ba chặng: còn nhỏ (chó con mới sinh, gà con), đã lớn (mèo, gà mái), đã già (chó già, cây già). Đạt khi khay có đủ ba vật sống (SK-072, `fill_no_limit`: không cần mỗi chặng một món; chó con mới sinh, gà con, con mèo vẫn đạt). Đồ chơi không vào khay: nó trượt về kệ và app đọc `has_limited`.
-> SK-072 (25/11): **Chơi mất ý chính của bài** (kể các chặng của vòng đời: còn nhỏ, đã lớn, đã già). Trước đây bé phải chọn mỗi chặng một món; nay trò chơi chỉ còn kiểm "vật sống hay đồ chơi" (ôn *Sinh vật sống ở đâu?* bài một). `prompt` cũ "Young, grown-up and old" · "Còn nhỏ, đã lớn và đã già" và `balanced` cũ "Great! Born, grown up, then old." · "Tuyệt! Sinh ra, lớn lên, rồi già đi." nói ba chặng nên sai khi bé chọn ba món cùng chặng; đổi cả hai. Đã báo trong ticket SK-072, chờ SK-071 (xếp vào giỏ theo chặng).
-> Món bẫy: khủng long đồ chơi và vịt cao su, trông như con vật nhưng không sinh ra, không lớn lên, không già đi. Kệ tám món, toàn ảnh chụp.
+> SK-080 đợt 1 (content-editor 29/11 chiều, nháp AI): ráp hình `arrange_board` `cycle` "Vòng đời của chó", đúng layout ghi chờ ở SK-071 bước 2 (mẫu Explorer #8 của SK-080). Bốn ô theo chiều mũi tên: Chó con mới sinh (ô mốc, đặt sẵn) → Chó con lớn dần → Chó đã lớn → Chó mẹ và đàn con → về Chó con mới sinh. Ba thẻ bé đặt (bậc 1 của Explorer: ba thẻ có ô mốc). App tự vẽ bốn mũi tên, không nhãn mũi tên.
+> **Lệch đề xuất SK-071 (ghi lý do):** đề xuất đặt chó già vào vòng (sinh ra → lớn lên → có con → già đi). Vòng có ô mốc thì mũi tên cuối nối ô cuối về ô đầu: chó già → chó con mới sinh sẽ nói sai (chó già đẻ con). Vòng đúng khoa học là sinh ra → lớn lên → trưởng thành → có con → con non lại sinh ra (ý chính ba "The young start a new life cycle."). Ô "Chó đã lớn" dùng ảnh con chó lớn của *Gọi tên và nhóm động vật* bài 1 (bé đã gặp nhiều lần). Chặng "già đi" (ý chính hai) vẫn ở ô Học Grow old, câu q2, q4, q6 và câu w2 bài 2; không vào vòng.
+> Chế độ từng ô một: ô sáng theo chiều mũi tên, bắt đầu từ ô ngay sau ô mốc. Sai thì thẻ nảy về, app tự đọc `feedback`; sai hai lần thì thẻ đúng sáng. Không nút Xong.
+> Bỏ khay cũ (SK-078): mọi món là "Dùng lại hình"; grep 29/11 không bài nào trỏ khoá khay bài này. Hết vướng khoá `tray_rubber_duck` trỏ khối đã bỏ (món bỏ cùng khay). Ý "đồ chơi không lớn lên" còn ở câu w1.
 
-### tray
-id: 88212ce5-9a1f-4a62-9866-ff659da501a3
-type: build_tray
+### arrange
+id: c9b421d4-2b7b-4e05-8db3-84bc55029931
+type: arrange_board
 version: 1
-prompt.en: Pick three living things
-prompt.vi: Chọn ba vật sống
-capacity: 3
-success_when: fill_no_limit
-messages.start.en: Pick three living things.
-messages.start.vi: Em chọn ba vật sống nhé.
-messages.balanced.en: Great! Living things are born and grow.
-messages.balanced.vi: Tuyệt! Vật sống sinh ra rồi lớn lên.
-messages.has_limited.en: That toy is not alive. It never grows.
-messages.has_limited.vi: Đồ chơi không phải vật sống, không bao giờ lớn lên.
-> Lời nhắn `has_limited` đúng với cả hai món bẫy (khủng long đồ chơi, vịt cao su). Lời nhắn `balanced` đúng chữ ý chính một, đúng với mọi bộ ba đạt (chó con, gà con, gà mái, mèo, chó già, cây già đều sinh ra rồi lớn lên).
-> SK-072 (25/11): `success_when` đổi sang `fill_no_limit`; bỏ `messages.full` và ba `messages.missing.*`. Đổi `prompt`, `start` (cũ "Find one baby, one grown-up, one old." · "Em tìm ba vật sống: còn nhỏ, đã lớn và đã già nhé.") và `balanced` (ghi chú ở mục Chơi). Sinh lại sáu clip (`prompt`, `start`, `balanced`, EN và VI).
+layout: cycle
+prompt.en: How does a dog grow?
+prompt.vi: Chú chó lớn lên thế nào?
+fixed: arrange_s1
+messages.start.en: Tap the picture that comes next.
+messages.start.vi: Em chạm vào hình tiếp theo nhé.
+messages.done.en: The puppies start a new life cycle!
+messages.done.vi: Đàn chó con lại bắt đầu một vòng mới!
 
-#### group tray_baby
-label.en: Baby
-label.vi: Còn nhỏ
-color: nau_dat
-role: required
+#### slot arrange_s1
+answer: arrange_born
 
-#### group tray_grown
-label.en: Grown-up
-label.vi: Đã lớn
-color: gi_dong
-role: required
+#### slot arrange_s2
+answer: arrange_grow
 
-#### group tray_old
-label.en: Old
-label.vi: Đã già
-color: cham
-role: required
+#### slot arrange_s3
+answer: arrange_grown
 
-#### group tray_toy
-label.en: Not alive
-label.vi: Không phải vật sống
-color: do_son
-role: limit
+#### slot arrange_s4
+answer: arrange_young
 
-#### item tray_puppies
+#### card arrange_born
 label.en: Newborn puppies
 label.vi: Chó con mới sinh
-group: tray_baby
 image.brief: Dùng lại hình `explore_born`. Từ khoá tìm ảnh (EN): newborn puppies
 image.alt.en: Tiny puppies with closed eyes
 image.alt.vi: Những chú chó con nhỏ xíu, mắt nhắm
 
-#### item tray_dinosaur
-label.en: Toy dinosaur
-label.vi: Khủng long đồ chơi
-group: tray_toy
-image.brief: Dùng lại hình `q6` ở bài `khung-long/trai-dat-rat-lau-ve-truoc`. Từ khoá tìm ảnh (EN): plastic toy dinosaur on table
-image.alt.en: A toy dinosaur on a table
-image.alt.vi: Khủng long đồ chơi trên bàn
+#### card arrange_grow
+label.en: Growing puppy
+label.vi: Chó con lớn dần
+image.brief: Dùng lại hình `explore_grow`. Từ khoá tìm ảnh (EN): puppy playing grass
+image.alt.en: A puppy playing on the grass
+image.alt.vi: Chú chó con chơi trên bãi cỏ
+feedback.en: Look! This puppy is still small.
+feedback.vi: Em nhìn kìa, chú chó con này còn nhỏ.
 
-#### item tray_hen
-label.en: Hen
-label.vi: Gà mái
-group: tray_grown
-image.brief: Dùng lại hình `w3_hen` ở bài `khung-long/khung-long-la-gi`. Từ khoá tìm ảnh (EN): brown hen standing farmyard side view
-image.alt.en: A hen in a yard
-image.alt.vi: Con gà mái trong sân
+#### card arrange_grown
+label.en: Grown dog
+label.vi: Chó đã lớn
+image.brief: Dùng lại hình `explore_pets` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): yellow dog lying porch Vietnam
+image.alt.en: A dog lying on the floor
+image.alt.vi: Chú chó nằm trên sàn nhà
+feedback.en: This dog is big. Is it a puppy?
+feedback.vi: Chú chó này to rồi. Có phải chó con không?
 
-#### item tray_old_tree
-label.en: Old tree
-label.vi: Cây già
-group: tray_old
-image.brief: Dùng lại hình `explore_plants_too`. Từ khoá tìm ảnh (EN): old tree thick gnarled trunk
-image.alt.en: A big tree with a thick, rough trunk
-image.alt.vi: Cây to, thân to và sần sùi
-
-#### item tray_chick
-label.en: Chick
-label.vi: Gà con
-group: tray_baby
-image.brief: Dùng lại hình `w1_chick` ở bài `goi-ten-va-nhom-dong-vat/chim-va-bo-sat`. Từ khoá tìm ảnh (EN): yellow chick standing ground side view
-image.alt.en: A yellow chick
-image.alt.vi: Gà con lông vàng
-
-#### item tray_rubber_duck
-label.en: Rubber duck
-label.vi: Vịt cao su
-group: tray_toy
-image.brief: Dùng lại hình `tray_rubber_duck` ở bài `goi-ten-va-nhom-dong-vat/co-the-cac-con-vat`. Từ khoá tìm ảnh (EN): yellow rubber duck side view
-image.alt.en: A yellow rubber duck
-image.alt.vi: Con vịt cao su màu vàng
-> Vịt cao su vàng đặt cạnh gà con vàng: bé phải nhìn kỹ vật nào là đồ chơi.
-
-#### item tray_cat
-label.en: Cat
-label.vi: Con mèo
-group: tray_grown
-image.brief: Dùng lại hình `w3_cat` ở bài `khung-long/khung-long-la-gi`. Từ khoá tìm ảnh (EN): tabby cat on step side view
-image.alt.en: A cat on a step
-image.alt.vi: Con mèo trên bậc thềm
-
-#### item tray_old_dog
-label.en: Old dog
-label.vi: Chó già
-group: tray_old
-image.brief: Dùng lại hình `explore_old`. Từ khoá tìm ảnh (EN): old dog grey muzzle
-image.alt.en: A dog with a grey face
-image.alt.vi: Chú chó có mõm bạc
+#### card arrange_young
+label.en: Mother dog and puppies
+label.vi: Chó mẹ và đàn con
+image.brief: Dùng lại hình `explore_young`. Từ khoá tìm ảnh (EN): mother dog with puppies
+image.alt.en: A mother dog with her puppies
+image.alt.vi: Chó mẹ và đàn chó con
+feedback.en: Look! She has puppies of her own.
+feedback.vi: Em nhìn kìa, chó mẹ có đàn con rồi.
+> Explorer không đọc chữ: thẻ chỉ có ảnh, `label` là tên app đọc sau khi chạm. `feedback` tả điều nhìn thấy trong ảnh (sáu tới bảy từ EN), không nói ô nào. `prompt` năm từ, `start` sáu từ, `done` bảy từ. Chữ mới **cần clip** EN và VI: `prompt`, `start`, `done`, nhãn "Growing puppy", "Grown dog", "Mother dog and puppies", ba `feedback` (nhãn "Newborn puppies" đã có clip ở khay cũ, khoá khác thì sinh lại).
+> Ảnh chó lớn (`explore_pets`) lông trắng đốm nâu, khác màu ba ảnh chó con, chó mẹ (đã ghi ở ô Have young: không câu nào nói các ảnh là một con chó).
 
 ## Quiz
 
@@ -409,22 +366,22 @@ id: 104c686a-11c3-4b3b-abcc-e1184d306077
 format: true_false
 version: 1
 dok: 1
-prompt.en: Puppies are born with their eyes open.
-prompt.vi: Chó con sinh ra đã mở mắt.
+prompt.en: Newborn puppies start a new life cycle.
+prompt.vi: Chó con mới sinh bắt đầu một vòng đời mới.
 image.brief: Dùng lại hình `explore_born`. Từ khoá tìm ảnh (EN): newborn puppies
 image.alt.en: Tiny puppies with closed eyes
 image.alt.vi: Những chú chó con nhỏ xíu, mắt nhắm
-answer: false
-hint.en: Look closely at their eyes.
-hint.vi: Em nhìn kỹ mắt chó con nhé.
-explanation_correct.en: Newborn puppies have their eyes closed.
-explanation_correct.vi: Chó con mới sinh mắt còn nhắm.
-explanation_wrong.en: This is false. Their eyes are closed.
-explanation_wrong.vi: Câu này sai. Mắt chó con còn nhắm.
-feedback_true.en: These puppies have their eyes shut tight.
-feedback_true.vi: Mắt mấy chú chó con này nhắm tịt.
-> DOK 1: nhìn ảnh (cùng ảnh ô Born, mắt nhắm rõ); từ SK-070 lô 3 ví dụ một ô Born không còn được đọc. `explanation_correct` đứng một mình được (thẻ "Ý sai → Ý đúng").
-> [CẦN KIỂM] Chó con mới sinh mắt nhắm (đã ghi ở ô Born).
+answer: true
+hint.en: Think of the dog life cycle you made.
+hint.vi: Em nhớ lại vòng đời chú chó em vừa ráp nhé.
+explanation_correct.en: Yes! They will grow, have young, and grow old.
+explanation_correct.vi: Đúng rồi! Chó con sẽ lớn lên, có con, rồi già đi.
+explanation_wrong.en: This is true. The young start a new life cycle.
+explanation_wrong.vi: Câu này đúng. Con non lại bắt đầu một vòng đời mới.
+feedback_false.en: The life cycle goes round and starts again.
+feedback_false.vi: Vòng đời quay một vòng rồi lại bắt đầu.
+> **E2 29/11 tối (SK-082 danh sách Quiz Explorer, #8 1·q3):** câu cũ "Puppies are born with their eyes open." (ý 1.1, Sai) thay bằng câu hỏi ý chính ba (1.3, chưa hỏi), có từ `core` "life cycle". Danh sách đề xuất đổi sang SC để hết dãy chung bài 1–2; E1a đã đổi bài 2 câu q2 sang SC nên dãy bài 1 (SC·TF·TF·OS·SC·TF) và bài 2 (SC·SC·TF·OS·SC·TF) đã khác; **giữ TF** (cùng ô, DOK 1). Đáp án đổi Sai → Đúng (bài nay q2, q3 Đúng, q6 Sai). Câu thay, giữ `id` cũ của ô (gắn lại 29/11 đêm), cần `tts` `prompt`, `hint`, giải thích, `feedback_false`.
+> DOK 1: nhớ lại ý chính ba qua bảng ráp ngay trước (ô mốc chó con mới sinh, `done` "The puppies start a new life cycle!") và `fact` ô Have young. Hình là chó con mới sinh (vật được nói tới). Ý 1.1 (chó con mới sinh mắt nhắm) vẫn có ở câu q1 và ô Born.
 
 ### q4
 id: b6b90f6e-cfd6-4879-8322-ec40311778d9
@@ -615,16 +572,18 @@ image.alt.vi: Chó mẹ và đàn chó con
 - **Ảnh mới chỉ dùng ở bài này:** cây non mới trồng thân mảnh, có cọc chống (`q5_mango`, thêm 19/11 theo tester B2; ảnh lượt 3 là cây anh đào non, không còn là xoài), chó con chơi trên cỏ (`explore_grow`), chó mẹ với đàn con đã mở mắt (`explore_young`), cây to già thân sần, gốc u mấu, có cành khô (`explore_plants_too`; brief đổi 19/11 theo tester C2, key giữ nguyên; ảnh đã chọn là cây đa to, thân sần nhiều rễ phụ, cành khô không rõ, nên chữ chỉ nói thân to, sần).
 - **Bốn ảnh chó:** nên cùng màu lông (vàng hay nâu) để bé thấy một con vật qua các chặng; không cần cùng một con. Ảnh đã chọn: `explore_young` chó mẹ trắng nâu, ba ảnh kia màu vàng; chữ không nói cùng màu, không nói cùng một con. Không vòng cổ, thẻ tên có chữ.
 - **Hình ghép (một):** thẻ từ `life_cycle`, khung 2:1, bốn ảnh chó và mũi tên, một mũi tên cong vòng về (brief ở mục Từ vựng). Không chữ.
-- **Ảnh dùng lại:** *Sinh vật sống ở đâu?* bài 1 `tray_car` (w1), `explore_plants` (q5); *Cây quanh em* bài 1 `explore_big_tree` (w2; q5 đổi sang ảnh mới `q5_mango` 19/11); *Gọi tên và nhóm động vật* bài 1 `w1` (hàng rào tre, hình câu q1, q4, q5), bài 3 `w1_chick` (món Chơi), bài 5 `tray_rubber_duck` (món Chơi); Discoverer *Khủng long* `w3_cat` (món Chơi, q1), `w3_hen` (món Chơi), `q6` khủng long đồ chơi (món Chơi; chép mục vì `same_as` không sang nhóm tuổi khác).
+- **Ảnh dùng lại:** *Sinh vật sống ở đâu?* bài 1 `tray_car` (w1), `explore_plants` (q5); *Cây quanh em* bài 1 `explore_big_tree` (w2; q5 đổi sang ảnh mới `q5_mango` 19/11); *Gọi tên và nhóm động vật* bài 1 `w1` (hàng rào tre, hình câu q1, q4, q5), bài 1 `explore_pets` (thẻ Chơi "Chó đã lớn", từ 29/11); Discoverer *Khủng long* `w3_cat` (q1). Từ 29/11 (SK-080) không còn dùng ở bài này: `w1_chick`, `tray_rubber_duck`, `w3_hen`, `q6` khủng long đồ chơi (món khay cũ).
 - **`alt` không lộ đáp án:** `explore_born` "Tiny puppies with closed eyes" (không chữ "born"); `explore_old` "A dog with a grey face" (không chữ "old"); `explore_plants_too` "A big tree with a thick, rough trunk" · "Cây to, thân to và sần sùi" (không chữ "old", "già"). Ba lựa chọn q5 có `alt` riêng không chữ "young", "old", "non", "già": `q5_young` "Small green plants in the soil", `q5_old_tree` "A big tree with many roots", `q5_mango` "A tree with a thin trunk" · "Cây thân mảnh".
 - **Ảnh khó:** cây trông già mà không chết, không đổ; dấu hiệu già là thân to, gốc sần, cành khô, không phải lá vàng hay lá rụng (dấu hiệu mùa). Ảnh đã chọn không thấy rõ cành khô; chữ chỉ dựa vào thân to, sần. Chó con mới sinh thấy rõ mắt nhắm.
-- **Màu:** Học: sinh ra `nau_dat`, lớn lên `vang_hoe`, có con `gi_dong`, già đi `cham`, cây cũng vậy `vang_hoe`. Chơi: còn nhỏ `nau_dat`, đã lớn `gi_dong`, đã già `cham`, không phải vật sống `do_son`.
+- **Màu:** Học: sinh ra `nau_dat`, lớn lên `vang_hoe`, có con `gi_dong`, già đi `cham`, cây cũng vậy `vang_hoe`. Chơi: bảng `arrange_board` không dùng màu nhóm.
+- **Chơi `arrange_board` (SK-080, 29/11):** bốn thẻ ảnh chụp crop vuông 1:1 (khung `arrange_card`), con vật giữa khung: `explore_born` (ô mốc), `explore_grow`, `explore_pets` (*Gọi tên và nhóm động vật* bài 1, chó lớn nằm), `explore_young`. Không ảnh mới, không nền. Ảnh `w1_chick`, `tray_rubber_duck`, `w3_cat`, `w3_hen`, `q6` khủng long đồ chơi không còn dùng ở Chơi bài này (`w3_cat` vẫn ở câu q1).
 
 ## Ghi chú cho dev
 
-- **Block và format:** Học `explore_groups` năm nhóm + `word_list` (life_cycle, born). Chơi `build_tray` ba chỗ, ba nhóm `required`, một nhóm `limit`, tám món. Khởi động `true_false` (w1 Sai, w2 Đúng). Quiz `single_choice` (q1, q5; ba lựa chọn), `true_false` (q2 Đúng, q3 Sai, q6 Sai), `order_sequence` (q4). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`life_cycle_two_stages`). Không có `labels` ở câu `true_false`.
+- **Block và format:** Học `explore_groups` năm nhóm + `word_list` (life_cycle, born). Chơi (SK-080, 29/11) `arrange_board` (`arrange`), `layout: cycle`, bốn ô, `fixed: arrange_s1` (chó con mới sinh), ba thẻ bé đặt, không nhãn mũi tên; Explorer `one_slot_at_a_time`; `thinking_tool: feedback_loop` ở frontmatter. Khởi động `true_false` (w1 Sai, w2 Đúng). Quiz `single_choice` (q1, q5; ba lựa chọn), `true_false` (q2 Đúng, q3 Sai, q6 Sai), `order_sequence` (q4). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`life_cycle_two_stages`). Không có `labels` ở câu `true_false`.
 - **`order_sequence` q4:** thứ tự đúng `q4_born`, `q4_grow`, `q4_old`.
-- **Màn Chơi, ví dụ để kiểm (SK-072, `fill_no_limit`):** Chó con mới sinh, Con mèo, Chó già → `balanced`; Gà con, Chó con mới sinh, Chó già → `balanced`; Gà mái, Cây già (hai món) → `start`; đưa Vịt cao su hay Khủng long đồ chơi vào → món bị từ chối, trượt về kệ, app đọc `has_limited`, khay không đổi.
+- **Màn Chơi, ví dụ để kiểm (SK-080, từng ô một; bài thử Explorer `cycle` của tiêu chí đợt 1):** ô Chó con mới sinh hiện sẵn có ghim; ô hai sáng (theo chiều mũi tên); chạm Chó mẹ và đàn con → nảy về, không dấu sai, đọc "Look! She has puppies of her own."; chạm Chó đã lớn → nảy về (lần hai) → thẻ Chó con lớn dần sáng; chạm thẻ đó → vào ô hai, ô ba sáng; chạm Chó đã lớn, rồi Chó mẹ và đàn con → đọc `done`, mũi tên sang Quiz, `xp_game_complete`. Không nút Xong. Reduce Motion: không nảy.
+- **Câu q4** (`order_sequence` chó con mới sinh → chó con → chó già) khác bảng Chơi (bảng không có chó già, có chó lớn và chó mẹ), nên bảng không làm sẵn đáp án q4.
 - **Khởi động trỏ:** w1 → `sinh-vat-song-o-dau/vat-song-hay-khong-song`, w2 → `cay-quanh-em/cay-moc-len-tu-hat` (đều đã có id).
 - **Thưởng:** bộ mới `set: life_cycles`; cần khoá `collectible.set.life_cycles` (ios-dev, SK-053).
 - **Từ EN có thể ngoài Starters/Movers:** life cycle, born, newborn, grown-up, puppies, grey, mango, seed, dinosaur, rubber duck, trunk, rough, branches.

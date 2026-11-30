@@ -8,6 +8,7 @@ est_minutes: 6
 sensitive: false
 archived: false
 ai_draft: true
+thinking_tool: cluster
 ---
 
 ## Tiêu đề
@@ -20,7 +21,7 @@ en: I can find life in tiny habitats.
 vi: Em tìm được cây và con vật ở những nơi sống nhỏ xíu.
 > Trạng thái: **nháp do AI soạn (content-editor), chưa duyệt.** Ngày 14/11/2026. Mọi dòng `id:` để trống; chạy `ids` sau bài năm.
 > Nơi sống nhỏ quen với trẻ Việt Nam: dưới hòn đá, trong đống lá khô, trên thân cây, trên bức tường cũ. Không dùng vũng nước trên đá ven biển và khúc gỗ mục làm ô Học (hai ví dụ chính của nguồn tham khảo), không coi cái ao là nơi sống nhỏ (sườn `[CẦN KIỂM]`: ranh giới mơ hồ; ở đây cái ao là nơi sống "vừa" trong câu q5).
-> Sửa `small_animals_are_insects` ở phần Chơi (ba nhóm chân) và câu q6 (gắn key).
+> Sửa `small_animals_are_insects` ở phần Chơi (giỏ "Côn trùng" và "Không phải côn trùng", SK-071 bước 2; trước là ba nhóm chân) và câu q6 (gắn key).
 > **An toàn:** lời cho bé chỉ rủ nhìn, không rủ lật đá hay bắt con vật; ảnh không có rết, bọ cạp, rắn. Lời dặn "đi cùng người lớn, xem xong đặt đá lại" ở bài bảy.
 
 ## Ý chính
@@ -226,109 +227,82 @@ term_keys: microhabitat, earthworm
 
 ## Chơi
 
-> Bé chọn ba con vật nhỏ xíu; kệ có con sáu chân (kiến, dế), tám chân (nhện), không có chân (giun đất). Đạt khi khay có đủ ba con vật nhỏ xíu (SK-072, `fill_no_limit`: không cần mỗi nhóm một con; con kiến, con dế, con nhện vẫn đạt). Con vật quá to không vào khay: nó trượt về kệ và app đọc `has_limited`. Bỏ "đủ nhóm" không làm mất ý của trò: kệ chỉ có hai côn trùng, nên bộ ba nào cũng có nhện hoặc giun (không phải con nào cũng là côn trùng).
-> Dùng ngay ý của bài: con vật nhỏ ở nơi sống nhỏ không phải con nào cũng là côn trùng (nhện tám chân, giun không có chân). Món bẫy là con vật to (trâu, voi, voọc) không chui vào được nơi sống nhỏ.
-> Kệ bảy món, toàn ảnh chụp.
+> Xếp vào giỏ (`sort_into_groups`, SK-071 bước 2, 28–29/11, nháp AI; chế độ từng giỏ một): hai giỏ "Insect" · "Côn trùng" (kiến, dế) và "Not an insect" · "Không phải côn trùng" (nhện, giun đất). Bốn thẻ. Thẻ sai không vào giỏ; xếp hết bốn thẻ là xong.
+> Dùng ngay ý của bài: con vật nhỏ ở nơi sống nhỏ không phải con nào cũng là côn trùng (`small_animals_are_insects`). Ở giỏ một ("Côn trùng") bé chạm nhện hay giun thì thẻ về kệ và `feedback` bảo đếm chân; giỏ chỉ đóng khi có đủ hai con sáu chân.
+> **Ba nhóm `required` cũ (sáu chân, tám chân, không có chân) gộp thành hai giỏ** (lệch luật "mỗi nhóm `required` một giỏ", PM chốt qua đêm, Duy xem lại): nhóm tám chân chỉ có nhện, nhóm không có chân chỉ có giun; ảnh giỏ "Tám chân" phải là một con tám chân khác loài nhện mà trông không giống nhện, và bài không có ảnh như vậy (TEMPLATE: "giỏ Tám chân là ảnh nhện mà thẻ cũng là nhện thì bé chỉ ghép hai hình giống nhau"). Ranh giới côn trùng / không phải côn trùng giữ đúng ý sửa misconception. Đếm chân (sáu, tám, không có) vẫn là cách nghĩ, nằm ở `start` và `feedback`.
+> **Bỏ ba món bẫy** (trâu, voi, voọc; nhóm "Too big"), theo SK-071 Quyết định 2. Ý "con vật to không ở nơi sống nhỏ" còn ở câu q3 (con nào sống dưới hòn đá; trâu là lựa chọn sai). Không cần đề xuất câu mới.
+> Thứ tự giỏ: "Côn trùng" trước (bé vừa ôn sáu chân ở câu w3), "Không phải côn trùng" là giỏ cuối.
+> Ảnh giỏ không lấy được từ ô Học: ô "Under a stone" và "On a tree trunk" có kiến, giun (cùng loài thẻ); ô "In dry leaves", "On an old wall" là cảnh không có con vật nào để đếm chân. Dùng lại hai ảnh của bài bảy *Gọi tên và nhóm động vật* (cùng là ảnh giỏ ở bài đó): châu chấu trên lá (sáu chân, khác loài kiến, dế) và cuốn chiếu trên lá khô (nhiều chân, không phải côn trùng; câu chính ô Học "In dry leaves" nói cuốn chiếu trốn trong đống lá khô).
 
 ### tray
 id: bd1a0641-3930-4d75-b032-627e84ed70e7
-type: build_tray
+type: sort_into_groups
 version: 1
-prompt.en: Pick three tiny animals
-prompt.vi: Chọn ba con vật nhỏ xíu
-capacity: 3
-success_when: fill_no_limit
-messages.start.en: Pick three tiny animals.
-messages.start.vi: Em chọn ba con vật nhỏ xíu nhé.
-messages.balanced.en: Great! Tiny animals come in many kinds.
-messages.balanced.vi: Tuyệt! Con vật nhỏ xíu có nhiều loại khác nhau.
-messages.has_limited.en: That animal is big, not tiny.
-messages.has_limited.vi: Con vật này to, không nhỏ xíu.
-> Lời nhắn `has_limited` đúng với cả ba món bẫy (trâu, voi, voọc): cả ba là con vật to, không phải con vật nhỏ xíu như lệnh hỏi.
-> Sửa theo tester SK-072 (25/11, góp ý 6): câu cũ "That one is too big for here." · "Con này quá to, không ở được chỗ nhỏ xíu." nói chuyện chỗ ở, không nói đúng lý do món bị từ chối (con này không phải con vật nhỏ xíu); EN cũng mơ hồ ("here" là đâu). Câu mới bám lệnh "Pick three tiny animals", EN và VI cùng nghĩa. Sinh lại hai clip `has_limited`. Lời nhắn `balanced` đúng với mọi bộ ba đạt (bộ nào cũng có ít nhất hai loại).
-> SK-072 (25/11): `success_when` đổi sang `fill_no_limit`; bỏ `messages.full` và ba `messages.missing.*`. `start` cũ "Find six legs, eight legs and no legs." · "Em tìm một con sáu chân, một con tám chân, một con không có chân nhé." nêu tên ba nhóm, đổi thành lời mời chọn ba con. Sinh lại hai clip `start`.
+prompt.en: Put each tiny animal in its basket.
+prompt.vi: Em xếp mỗi con vật nhỏ xíu vào đúng giỏ nhé.
+messages.start.en: Count the legs. Is it an insect?
+messages.start.vi: Em đếm chân nhé. Nó có phải côn trùng không?
+messages.done.en: Great! Not every tiny animal is an insect.
+messages.done.vi: Tuyệt! Con vật nhỏ xíu không phải con nào cũng là côn trùng.
+> `prompt` bảy từ, `start` bảy từ, `done` tám từ (ý sửa `small_animals_are_insects`). Lời `balanced`, `has_limited` cũ bỏ (khay SK-072).
 
-#### group tray_six
-label.en: Six legs
-label.vi: Sáu chân
+#### group tray_insect
+label.en: Insect
+label.vi: Côn trùng
 color: vang_hoe
-role: required
+image.brief: Dùng lại hình `explore_insects` ở bài `goi-ten-va-nhom-dong-vat/con-trung-va-con-vat-nhieu-chan`. Từ khoá tìm ảnh (EN): grasshopper on leaf side view
+image.alt.en: A grasshopper on a leaf
+image.alt.vi: Con châu chấu trên lá
 
-#### group tray_eight
-label.en: Eight legs
-label.vi: Tám chân
+#### group tray_not
+label.en: Not an insect
+label.vi: Không phải côn trùng
 color: nau_dat
-role: required
-
-#### group tray_none
-label.en: No legs
-label.vi: Không có chân
-color: cham
-role: required
-
-#### group tray_big
-label.en: Too big
-label.vi: Quá to
-color: do_son
-role: limit
-> Nhãn `limit` gọi tên loại ("Too big"), theo cách bài bảy, tám chủ đề trước ("Has a backbone").
+image.brief: Dùng lại hình `explore_millipedes` ở bài `goi-ten-va-nhom-dong-vat/con-trung-va-con-vat-nhieu-chan`. Từ khoá tìm ảnh (EN): millipede on dry leaves side view
+image.alt.en: A millipede on dry leaves
+image.alt.vi: Con cuốn chiếu trên lá khô
 
 #### item tray_ant
 label.en: Ant
 label.vi: Con kiến
-group: tray_six
+group: tray_insect
 image.brief: Dùng lại hình `tray_ant` ở bài `goi-ten-va-nhom-dong-vat/con-trung-va-con-vat-nhieu-chan`. Từ khoá tìm ảnh (EN): weaver ant on leaf close up
 image.alt.en: An ant on a leaf
 image.alt.vi: Con kiến trên lá
-
-#### item tray_buffalo
-label.en: Buffalo
-label.vi: Con trâu
-group: tray_big
-image.brief: Dùng lại hình `explore_plants` ở bài `goi-ten-va-nhom-dong-vat/con-vat-an-gi`. Từ khoá tìm ảnh (EN): water buffalo grazing grass field
-image.alt.en: A buffalo eating grass
-image.alt.vi: Con trâu gặm cỏ
+feedback.en: Count its legs, one by one.
+feedback.vi: Em đếm chân của nó, từng cái một nhé.
 
 #### item tray_earthworm
 label.en: Earthworm
 label.vi: Giun đất
-group: tray_none
+group: tray_not
 image.brief: Dùng lại hình `earthworm` ở bài `da-va-dat/the-nao-la-dat-tot`. Từ khoá tìm ảnh (EN): earthworm on moist soil close up
 image.alt.en: An earthworm on damp soil
 image.alt.vi: Con giun đất trên đất ẩm
+feedback.en: Look! Can you see any legs?
+feedback.vi: Em nhìn xem, nó có cái chân nào không?
 
 #### item tray_spider
 label.en: Spider
 label.vi: Con nhện
-group: tray_eight
+group: tray_not
 image.brief: Dùng lại hình `explore_spiders` ở bài `goi-ten-va-nhom-dong-vat/con-trung-va-con-vat-nhieu-chan`. Từ khoá tìm ảnh (EN): garden orb spider web
 image.alt.en: A spider in its web
 image.alt.vi: Con nhện trên mạng tơ
+feedback.en: Look! How many legs does it have?
+feedback.vi: Em nhìn xem, nó có mấy cái chân?
 
 #### item tray_cricket
 label.en: Cricket
 label.vi: Con dế
-group: tray_six
+group: tray_insect
 image.brief: [ảnh] Một con dế mèn nâu đen đứng trên mặt đất, nhìn ngang, thấy rõ sáu chân và đôi râu dài; không có tay người, không có lá khô (để không trùng ảnh ô Học), không có chữ. Từ khoá tìm ảnh (EN): field cricket on ground side view
 image.alt.en: A cricket on the ground
 image.alt.vi: Con dế trên mặt đất
+feedback.en: Look at its legs. How many?
+feedback.vi: Em nhìn chân của nó. Có mấy cái nhỉ?
 > Hình gốc, dùng lại ở câu q4, từ `cricket`, thẻ thưởng.
-
-#### item tray_elephant
-label.en: Elephant
-label.vi: Con voi
-group: tray_big
-image.brief: Dùng lại hình `explore_big_small` ở bài `goi-ten-va-nhom-dong-vat/dong-vat-co-vu`. Từ khoá tìm ảnh (EN): Asian elephant standing in water
-image.alt.en: An elephant in the water
-image.alt.vi: Con voi dưới nước
-
-#### item tray_douc
-label.en: Douc
-label.vi: Con voọc
-group: tray_big
-image.brief: Dùng lại hình `explore_wild` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): red-shanked douc langur tree
-image.alt.en: A douc in a tree
-image.alt.vi: Con voọc trên cây
+> `feedback` sáu, bảy từ EN, đều là đếm hay nhìn chân, không gọi tên giỏ.
 
 ## Quiz
 
@@ -339,7 +313,7 @@ id: 1cb35e2c-1e41-4b25-84a3-466f0b18c062
 format: single_choice
 version: 1
 dok: 1
-prompt.en: Which one is a tiny habitat?
+prompt.en: Which one is a microhabitat, a tiny habitat?
 prompt.vi: Đâu là một nơi sống nhỏ xíu?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
 image.alt.en: A bamboo fence in a garden
@@ -351,6 +325,7 @@ explanation_correct.vi: Đúng rồi! Nhiều con vật nhỏ sống dưới hò
 explanation_wrong.en: The answer is under a stone. It is tiny.
 explanation_wrong.vi: Đáp án là chỗ dưới hòn đá. Chỗ đó rất nhỏ.
 > Hai lựa chọn sai là hai nơi sống lớn của bài bốn (biển, rừng), không phải sa mạc như câu của nguồn tham khảo.
+> E2 (content-editor 29/11 tối, nháp AI; SK-082 danh sách E2 #2 bài 6 · q1): thêm từ core `microhabitat` vào câu hỏi, đặt ngay cạnh nghĩa ("a tiny habitat") để bé nghe từ mới mà vẫn hiểu câu. Giữ ý ba, ô q1, `single_choice`, DOK 1, ba lựa chọn. VI giữ "nơi sống nhỏ xíu" (không có từ quen tiếng Việt, dòng `>` ở từ `microhabitat`). Câu EN bảy từ. Đổi chữ: `prompt.en`.
 
 #### option q1_sea
 correct: false
@@ -368,7 +343,7 @@ feedback.en: A forest is a big habitat.
 feedback.vi: Rừng là một nơi sống lớn.
 label.en: forest
 label.vi: khu rừng
-image.brief: Dùng lại hình `tray_forest` ở bài `be-mat-trai-dat/dat-va-nuoc-tren-trai-dat`. Từ khoá tìm ảnh (EN): forest green canopy aerial
+image.brief: Dùng lại hình `w1_forest` ở bài `thoi-tiet-va-thien-tai/lu-lut-va-han-han`. Từ khoá tìm ảnh (EN): forest green canopy aerial
 image.alt.en: A green forest
 image.alt.vi: Khu rừng xanh
 
@@ -478,7 +453,7 @@ feedback.en: A climbing perch needs water to live.
 feedback.vi: Cá rô đồng cần nước để sống.
 label.en: climbing perch
 label.vi: cá rô đồng
-image.brief: Dùng lại hình `tray_perch` ở bài `goi-ten-va-nhom-dong-vat/ca-va-luong-cu`. Từ khoá tìm ảnh (EN): climbing perch Anabas testudineus live
+image.brief: Dùng lại hình `q1_perch` ở bài `goi-ten-va-nhom-dong-vat/ca-va-luong-cu`. Từ khoá tìm ảnh (EN): climbing perch Anabas testudineus live
 image.alt.en: A climbing perch in water
 image.alt.vi: Cá rô đồng dưới nước
 
@@ -538,8 +513,8 @@ format: true_false
 version: 1
 dok: 2
 misconception: small_animals_are_insects
-prompt.en: An earthworm is an insect.
-prompt.vi: Giun đất là một loài côn trùng.
+prompt.en: The earthworm under the stone is an insect.
+prompt.vi: Con giun đất dưới hòn đá là một loài côn trùng.
 image.brief: Dùng lại hình `earthworm` ở bài `da-va-dat/the-nao-la-dat-tot`. Từ khoá tìm ảnh (EN): earthworm on moist soil close up
 image.alt.en: An earthworm on damp soil
 image.alt.vi: Con giun đất trên đất ẩm
@@ -552,7 +527,8 @@ explanation_wrong.en: This is false. An earthworm is not an insect.
 explanation_wrong.vi: Câu này sai. Giun đất không phải côn trùng.
 feedback_true.en: An earthworm has no legs at all.
 feedback_true.vi: Giun đất không có cái chân nào.
-> Câu misconception (`small_animals_are_insects`): bé gọi mọi con vật bé tí là "côn trùng, sâu bọ" sẽ chạm gật đầu. DOK 2: áp dấu hiệu "sáu chân" của bài bảy chủ đề trước vào một con vật nhỏ mới. Đáp án Sai, giải thích khi đúng không mở đầu bằng "Yes!".
+> Câu misconception (`small_animals_are_insects`): bé gọi mọi con vật bé tí là "côn trùng, sâu bọ" sẽ chạm ngón cái lên. DOK 2: áp dấu hiệu "sáu chân" của bài bảy chủ đề trước vào một con vật nhỏ mới. Đáp án Sai, giải thích khi đúng không mở đầu bằng "Yes!".
+> E2 (content-editor 29/11 tối, nháp AI; SK-082 danh sách E2 #2 bài 6 · q6): câu cũ "An earthworm is an insect." không gắn ý chính nào của bài; thêm chỗ sống "under the stone" để câu đặt trong nơi sống nhỏ của ý một ("Worms and ants hide under stones."). Giữ key `small_animals_are_insects`, ô q6, `true_false`, DOK 2, đáp án Sai, ảnh, gợi ý, giải thích. Bé không được chọn theo chỗ sống: kiến cũng trốn dưới đá mà là côn trùng; dấu hiệu vẫn là số chân. Câu EN tám từ. Đổi chữ: `prompt`.
 
 ## Từ vựng
 
@@ -625,11 +601,23 @@ image.alt.vi: Con dế trên mặt đất
 - **Ảnh khó:** đất dưới hòn đá có con vật nhỏ nhưng không có rết, bọ cạp; thấy mép đá để bé hiểu "dưới hòn đá". Nếu ảnh có tay người nhấc đá thì chỉ thấy bàn tay người lớn, không thấy mặt.
 - **q5 (`order_sequence`):** dưới hòn đá, ao, biển cắt vuông.
 - **Dùng lại:** bài bốn (cảnh ao, biển, rừng), bài năm (`explore_dry_plants`); chủ đề *Gọi tên và nhóm động vật* (`w1`, `w1_lotus`, `explore_spiny`, `tray_ant`, `explore_spiders`, `explore_plants` con trâu, `explore_big_small`, `explore_wild`, `explore_fish`, `tray_perch`, `q1` ao làng); *Đá và đất* (`earthworm`); *Hô hấp* (`tray_egret`, `q4` rạn san hô); *Bề mặt Trái Đất* (`tray_forest`).
-- **Màu:** Học: dưới hòn đá `nau_dat`, đống lá khô `vang_hoe`, thân cây `gi_dong`, tường cũ `cham`. Chơi: sáu chân `vang_hoe`, tám chân `nau_dat`, không có chân `cham`, quá to `do_son`.
+- **Màu:** Học: dưới hòn đá `nau_dat`, đống lá khô `vang_hoe`, thân cây `gi_dong`, tường cũ `cham`. Giỏ: côn trùng `vang_hoe`, không phải côn trùng `nau_dat`.
+- **Màn giỏ (SK-071 bước 2):** giỏ "Insect" là châu chấu trên lá (thẻ: kiến, dế); giỏ "Not an insect" là cuốn chiếu trên lá khô (thẻ: nhện, giun đất). Hai ảnh giỏ dùng lại của bài bảy *Gọi tên và nhóm động vật*, không ảnh mới. Ảnh giỏ khung vuông `tray_item`: châu chấu thấy rõ chân; cuốn chiếu thấy rõ nhiều chân (không giống con giun).
+- **Số chỗ dùng mỗi ảnh trong bài** (luật 7 tối đa ba chỗ), các ảnh của màn giỏ; chốt sau khi phiên chính chạy `images check`:
+
+  | Ảnh (gốc) | Chỗ dùng trong bài | Số chỗ |
+  | --- | --- | --- |
+  | `con-trung-va-con-vat-nhieu-chan/explore_insects` châu chấu | giỏ "Insect" | 1 |
+  | `con-trung-va-con-vat-nhieu-chan/explore_millipedes` cuốn chiếu | giỏ "Not an insect" | 1 |
+  | `tray_ant` kiến | w3, thẻ | 2 |
+  | `explore_spiders` nhện | thẻ | 1 |
+  | `earthworm` giun đất | thẻ, q3_earthworm, hình câu q6, từ `earthworm` | 4 (quá luật 7 từ trước; SK-077) |
+  | `tray_cricket` dế | thẻ, q4_cricket, từ `cricket`, thẻ thưởng | 4 (quá luật 7 từ trước; SK-077) |
+  | `explore_plants` trâu, `explore_big_small` voi, `explore_wild` voọc | không còn ở Chơi; trâu còn ở q3 | 1, 0, 0 |
 
 ## Ghi chú cho dev
 
-- **Block và format:** Học `explore_groups` bốn nhóm + `word_list` (microhabitat, earthworm). Chơi `build_tray` ba chỗ, ba nhóm `required`, một nhóm `limit`, bảy món. Khởi động `single_choice` (w1, hai lựa chọn), `true_false` (w2 Sai, w3 Đúng). Quiz `single_choice` (q1, q3, q4), `true_false` (q2 Đúng, q6 Sai), `order_sequence` (q5). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`small_animals_are_insects`).
+- **Block và format:** Học `explore_groups` bốn nhóm + `word_list` (microhabitat, earthworm). Chơi `sort_into_groups` (SK-071 bước 2): hai giỏ (`tray_insect`, `tray_not`), bốn thẻ, không món bẫy. Khởi động `single_choice` (w1, hai lựa chọn), `true_false` (w2 Sai, w3 Đúng). Quiz `single_choice` (q1, q3, q4), `true_false` (q2 Đúng, q6 Sai), `order_sequence` (q5). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`small_animals_are_insects`).
 - **Vị trí đáp án đúng:** hết hiệu lực 15/11 (SK-047, app xáo lựa chọn và thẻ xếp thứ tự). q5 thứ tự đúng: dưới hòn đá, ao, biển.
-- **Màn Chơi, ví dụ để kiểm (SK-072, `fill_no_limit`):** Con kiến, Con nhện, Giun đất → `balanced`; Con kiến, Con dế, Con nhện → `balanced`; Con dế, Con nhện (hai món) → `start`; đưa Con trâu, Con voi hay Con voọc vào → món bị từ chối, trượt về kệ, app đọc `has_limited`, khay không đổi.
+- **Màn Chơi, ví dụ để kiểm (`sort_into_groups`, từng giỏ một):** mở màn → `start`, giỏ "Insect" mở; chạm Con nhện → thẻ về kệ, đọc `feedback` ("Look! How many legs does it have?"); chạm Con kiến, Con dế → giỏ đóng, giỏ "Not an insect" mở; chạm Con nhện, Giun đất → `done` và mũi tên sang Quiz.
 - **Từ EN có thể ngoài Starters/Movers:** microhabitat, habitat, earthworm, moss, cricket, millipede, bark, trunk, beetle, damp, insect.

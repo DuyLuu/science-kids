@@ -1,44 +1,66 @@
 {
   "format": "science-kids/ui-voice-strings@1",
-  "note": "Chữ giao diện có giọng đọc (lời mascot ngoài gói bài). Key trùng key trong apps/ios/ScienceKids/Resources/Localizable.xcstrings. Sinh clip: npm --prefix tools/content-cli run ui-voice -- build (SK-059). SK-073: bốn câu gợi ý nói tới nút dấu tích trong màn xem to. Hai câu first không nói kéo để clip ngắn (T5); hai câu again còn nhắc kéo. SK-071: ba câu màn giỏ Explorer (pick_first, hint.first.sort, hint.again.sort) chỉ nói chạm, khớp bàn tay gợi ý chỉ chạm.",
+  "note": "Chữ giao diện có giọng đọc (lời mascot ngoài gói bài). Key trùng key trong apps/ios/ScienceKids/Resources/Localizable.xcstrings, chữ phải khớp từng ký tự (app chỉ phát clip khi chữ trùng). Sinh clip: npm --prefix tools/content-cli run ui-voice -- build (SK-059). SK-078: bỏ bốn câu gợi ý của khay (hint.first/again.explorer/discoverer) vì app đã bỏ khay. SK-071 bước 2: chế độ từng giỏ một, năm câu màn giỏ (pick_first, pick_group, group_done, hint.first.sort, hint.again.sort). SK-084 (30/11): câu hướng dẫn Đúng/Sai Explorer theo icon ngón cái (lesson.explorer.tf_intro).",
   "strings": {
-    "lesson.play.hint.first.explorer": {
-      "ticket": "SK-059, SK-073",
-      "en": "Tap a picture to see it bigger. Then tap the tick to pick it.",
-      "vi": "Em chạm hình để xem to. Rồi bấm dấu tích để chọn."
-    },
-    "lesson.play.hint.first.discoverer": {
-      "ticket": "SK-059, SK-073",
-      "en": "Tap a picture to see it up close. Then tap the tick button to pick it.",
-      "vi": "Em chạm hình để xem rõ. Rồi bấm nút có dấu tích để chọn."
-    },
-    "lesson.play.hint.again.explorer": {
-      "ticket": "SK-059, SK-073",
-      "en": "Let's pick now! Tap a picture, then tap the tick. Or drag one into a circle.",
-      "vi": "Chọn thôi nào! Em chạm một hình, rồi bấm dấu tích. Hoặc em kéo hình vào ô tròn nhé."
-    },
-    "lesson.play.hint.again.discoverer": {
-      "ticket": "SK-059, SK-073",
-      "en": "Ready to pick? Tap a picture, then tap the tick button. Or drag a picture to a circle.",
-      "vi": "Em chọn được chưa? Em chạm một hình, rồi bấm nút có dấu tích. Hoặc em kéo hình vào ô tròn nhé."
-    },
     "lesson.play.sort.pick_first": {
       "ticket": "SK-071",
       "note": "Nháp AI (content-editor 27/11), chờ duyệt. Màn giỏ Explorer: bé chạm một giỏ rỗng khi chưa chọn hình nào; app đọc tên giỏ rồi đọc câu này. Giữ câu designer đề xuất.",
       "en": "Tap a picture first.",
       "vi": "Em chạm một hình trước nhé."
     },
+    "lesson.play.sort.pick_group": {
+      "ticket": "SK-071",
+      "note": "Nháp AI (content-editor 28–29/11, PM chốt qua đêm), chờ Duy xem. Chế độ từng giỏ một: app đọc tên giỏ (clip TTS của bài) rồi đọc câu này; tên không chèn vào giữa câu.",
+      "en": "Tap the pictures for this basket.",
+      "vi": "Em chạm vào những hình hợp với giỏ này nhé."
+    },
+    "lesson.play.sort.group_done": {
+      "ticket": "SK-071",
+      "note": "Nháp AI (content-editor 28–29/11, PM chốt qua đêm), chờ Duy xem. Khen khi một giỏ đóng; giỏ cuối không đọc câu này mà đọc thẳng messages.done.",
+      "en": "Basket done! Great job!",
+      "vi": "Xong một giỏ rồi! Em giỏi lắm!"
+    },
     "lesson.play.hint.first.sort": {
       "ticket": "SK-071",
-      "note": "Nháp AI (content-editor 27/11), chờ duyệt. Gợi ý lần đầu của màn giỏ, hướng 1: chạm hình để xem to, rồi chạm một giỏ nhỏ trong màn xem to. Một câu, 7 từ EN. Không nói kéo vì bàn tay gợi ý chỉ chạm (SK-073 D2).",
-      "en": "Tap a picture, then tap its basket.",
-      "vi": "Em chạm một hình, rồi chạm vào giỏ của nó nhé."
+      "note": "Nháp AI (content-editor 28–29/11, PM chốt qua đêm), chờ Duy xem. Chế độ từng giỏ một: chỉ cần chạm hình, không chạm giỏ. Thay câu 27/11.",
+      "en": "Look at the basket. Tap a picture that fits.",
+      "vi": "Em nhìn cái giỏ nhé. Rồi chạm vào hình hợp với giỏ."
     },
     "lesson.play.hint.again.sort": {
       "ticket": "SK-071",
-      "note": "Nháp AI (content-editor 27/11), chờ duyệt. Nhắc lại sau ba lần xem to mà chưa xếp hình nào. Hai câu, 4 và 7 từ EN. Không nói kéo vì bàn tay gợi ý của màn giỏ chỉ chạm ở cả first lẫn again.",
-      "en": "Let's fill the baskets! Tap a picture, then tap its basket.",
-      "vi": "Xếp hình vào giỏ thôi nào! Em chạm một hình, rồi chạm vào giỏ của nó nhé."
+      "note": "Nháp AI (content-editor 28–29/11, PM chốt qua đêm), chờ Duy xem. Nhắc lại khi giỏ mở không nhận thêm hình 10 s. Thay câu 27/11.",
+      "en": "Your turn! Look at the basket. Tap a picture that fits.",
+      "vi": "Đến lượt em rồi! Em nhìn cái giỏ, rồi chạm vào hình hợp với giỏ nhé."
+    },
+    "lesson.play.hint.first.sort_discoverer": {
+      "ticket": "SK-079",
+      "note": "Nháp AI (content-editor 29/11, PM chốt qua đêm), chờ Duy xem. Màn giỏ Discoverer (ba giỏ mở cùng lúc, nhãn chữ): lần đầu vào màn. Chép từ SK-079 mục \"Câu gợi ý Chơi Discoverer\".",
+      "en": "Tap a picture to see it up close. Then tap the basket where it belongs. You can also drag it there.",
+      "vi": "Em chạm vào một hình để xem to hơn. Rồi em chạm vào giỏ hợp với hình đó. Em cũng có thể kéo hình vào giỏ."
+    },
+    "lesson.play.hint.again.sort_discoverer": {
+      "ticket": "SK-079",
+      "note": "Nháp AI (content-editor 29/11, PM chốt qua đêm), chờ Duy xem. Màn giỏ Discoverer: nhắc khi bé chưa xếp được thẻ nào sau một khoảng không chạm. Chép từ SK-079 mục \"Câu gợi ý Chơi Discoverer\".",
+      "en": "Your turn! Read the names on the baskets. Tap a picture, then tap its basket.",
+      "vi": "Đến lượt em rồi! Em đọc tên trên các giỏ nhé. Rồi chạm một hình, và chạm vào giỏ của nó."
+    },
+    "lesson.arrange.revealed": {
+      "ticket": "SK-080",
+      "note": "Chữ chốt content-editor 29/11 tối (hợp cả bốn layout). Màn ráp hình Discoverer (Chơi và câu arrange_board): hết lượt Kiểm tra, thẻ đúng hiện ở các ô sai; app đọc câu này (ArrangeSession.arrangeMoveUtterance, .revealed). ios-dev chép cùng chữ vào Localizable.xcstrings ở lượt sau.",
+      "en": "Here is where each card goes. Look closely.",
+      "vi": "Đây là chỗ đúng của từng thẻ. Em xem kỹ nhé."
+    },
+    "lesson.arrange.check_partial": {
+      "ticket": "SK-080",
+      "note": "Chữ chốt content-editor 29/11 tối, PM nhận đề xuất bỏ %lld để câu đọc được (giọng mascot). Màn ráp hình Discoverer: lần Kiểm tra đầu còn thẻ sai, thẻ sai về kho. ios-dev chép cùng chữ vào Localizable.xcstrings ở lượt sau.",
+      "en": "Not every card is right yet. Try again.",
+      "vi": "Vẫn còn thẻ chưa đúng chỗ. Em thử lại nhé."
+    },
+    "lesson.explorer.tf_intro": {
+      "ticket": "SK-084",
+      "note": "Chữ chốt content-editor 30/11 (SK-084 mục \"content-editor 30/11 · câu Đúng/Sai\"), theo icon ngón cái lên/xuống Duy đổi 30/11. Phụ đề dưới câu Đúng/Sai đầu tiên của bài Explorer. Thay câu cũ nod/shake; ios-dev chép cùng chữ vào Localizable.xcstrings (app chỉ phát clip khi chữ trùng).",
+      "en": "True? Tap the thumbs up. Not true? Tap the thumbs down.",
+      "vi": "Đúng thì chạm ngón tay cái chỉ lên, sai thì chạm ngón tay cái chỉ xuống."
     }
   }
 }

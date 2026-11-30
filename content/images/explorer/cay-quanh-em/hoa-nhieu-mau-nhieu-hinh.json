@@ -130,7 +130,7 @@
       "same_as": "tray.tray_lotus",
       "lesson": "thoi-tiet-va-cac-mua/mua-xuan-va-mua-he"
     },
-    "tray.tray_fern": {
+    "tray.tray_no_flowers": {
       "source": "Wikimedia Commons",
       "source_url": "https://commons.wikimedia.org/wiki/File:Nephrolepis_cordifolia_kz02.jpg",
       "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/44/Nephrolepis_cordifolia_kz02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -277,22 +277,6 @@
       "same_as": "vocab.leaf",
       "lesson": "sinh-vat-song-o-dau/dang-song-da-chet-chua-tung-song"
     },
-    "q5.q5_flower": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Sunflower_head_2026_G1.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Sunflower_head_2026_G1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Sunflower head 2026 G1",
-      "author": "George Chernilevsky",
-      "license": "CC BY 4.0",
-      "license_url": "https://creativecommons.org/licenses/by/4.0",
-      "note": "Designer (agent) 18/11, SK-051: bản cắt khung choice_3 của learn.explore.explore_sunflower.",
-      "crop": {
-        "left": 0.167,
-        "top": 0.3,
-        "width": 0.667,
-        "height": 0.4
-      }
-    },
     "q6": {
       "same_as": "learn.explore.explore_plants",
       "lesson": "sinh-vat-song-o-dau/vat-song-hay-khong-song"
@@ -364,6 +348,58 @@
         "width": 0.666,
         "height": 1
       }
+    },
+    "tray.tray_pink": {
+      "same_as": "learn.explore.explore_look",
+      "lesson": "cay-quanh-em/cay-co-hoa-re-than-la-hoa"
+    },
+    "tray.tray_yellow": {
+      "same_as": "tray.tray_pumpkin_flower",
+      "lesson": "cay-quanh-em/cay-co-hoa-re-than-la-hoa"
+    },
+    "tray.tray_flowers": {
+      "same_as": "tray_pumpkin_flower",
+      "lesson": "cay-quanh-em/cay-co-hoa-re-than-la-hoa"
+    },
+    "tray.tray_fruits": {
+      "same_as": "explore_eat_fruits",
+      "lesson": "cay-quanh-em/rau-qua-ta-an-la-phan-nao-cua-cay"
+    },
+    "tray.tray_seeds": {
+      "same_as": "tray_lotus_seeds",
+      "lesson": "cay-quanh-em/rau-qua-ta-an-la-phan-nao-cua-cay"
+    },
+    "tray.tray_pumpkin": {
+      "same_as": "q4_pumpkin",
+      "lesson": "cay-quanh-em/cay-co-hoa-re-than-la-hoa"
+    },
+    "tray.tray_peanuts": {
+      "same_as": "tray_peanuts",
+      "lesson": "cay-quanh-em/rau-qua-ta-an-la-phan-nao-cua-cay"
+    },
+    "tray.tray_mango": {
+      "same_as": "tray_green_mango",
+      "lesson": "co-the-cua-em/nem-va-so"
+    },
+    "tray.tray_beans": {
+      "same_as": "explore_seeds",
+      "lesson": "cay-quanh-em/cay-moc-len-tu-hat"
+    },
+    "q5.q5_fruit": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Cucurbita_maxima_Zapallo_Plomo_semiller%C3%ADa_Costanzi_-_2014_01_21_-_squash_-1_photo1.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/23/Cucurbita_maxima_Zapallo_Plomo_semiller%C3%ADa_Costanzi_-_2014_01_21_-_squash_-1_photo1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "A small pumpkin on the vine",
+      "author": "RoRo",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0.0,
+        "top": 0.2013,
+        "width": 1.0,
+        "height": 0.5973
+      },
+      "note": "designer 29/11 đêm (SK-082 E2b): bản cắt khung 5:2 (thẻ lựa chọn) của ảnh cay-quanh-em/cay-co-hoa-re-than-la-hoa q4.q4_pumpkin; ghi đủ nguồn vì same_as không mang crop riêng."
     }
   }
 }

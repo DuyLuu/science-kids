@@ -8,6 +8,7 @@ est_minutes: 6
 sensitive: false
 archived: false
 ai_draft: true
+thinking_tool: cluster
 ---
 
 ## Tiêu đề
@@ -32,6 +33,7 @@ vi: Em nói được mình ăn bộ phận nào của cây.
 3.en: We eat flowers, fruits and seeds, too.
 3.vi: Ta còn ăn hoa, quả và hạt.
 > Ý một đổi từ "The food we eat comes from plants." ở "Bảng soạn" (sai khoa học: thịt, trứng, cá không từ cây; phần Chơi dùng chính ý này làm bẫy). Bản VI giữ ý câu Duy chốt ("rau quả ta ăn đều từ cây mà ra").
+> SK-071 bước 2 (29/11): Chơi đổi sang giỏ theo bộ phận (rễ, hoa, hạt); món bẫy trứng, cá đã bỏ. Ý chính không đổi.
 > Từ cụ thể tới trừu tượng: mâm cơm quen, rồi xếp từng món vào bộ phận cây, từ dưới đất (rễ) lên tới hoa, quả, hạt.
 
 ## Khởi động
@@ -210,58 +212,49 @@ term_keys: vegetable, fruit
 
 ## Chơi
 
-> Bé bày mâm cơm có ba bộ phận của cây: một món là rễ (cà rốt hoặc củ cải trắng), một món là hoa (súp lơ hoặc hoa bí), một món là hạt (hạt lạc hoặc hạt sen). Đạt khi khay có đủ ba món từ cây, không cần mỗi bộ phận một món (`fill_no_limit`, SK-072); món có từ con vật bị từ chối, không lên khay.
-> Món bẫy: trứng, cá: cũng là món trong mâm cơm, nhưng có từ con vật (vì vậy ý chính một nói "rau và quả", không nói "thức ăn"). Kệ tám món, toàn ảnh chụp.
+> Xếp vào giỏ (`sort_into_groups`, SK-071 bước 2, 29/11, nháp AI; chế độ từng giỏ một): ba giỏ "Root" · "Rễ" (cà rốt, củ cải trắng), "Flower" · "Hoa" (súp lơ, hoa bí), "Seed" · "Hạt" (hạt lạc, hạt sen). Sáu thẻ, hai mỗi giỏ. Thẻ sai không vào giỏ; xếp hết sáu thẻ là xong.
+> **Lấy lại ý SK-072 làm mất:** khay cũ không đòi mỗi bộ phận một món; nay mỗi bộ phận là một giỏ, bé phải nói được mình ăn bộ phận nào của từng món (mục tiêu bài, ý chính hai, ba). Theo luật: ba nhóm `required` thành ba giỏ.
+> **Bỏ nhóm `limit` "From animals"** (trứng, cá), theo SK-071 Quyết định 2. Nhóm này chỉ giải thích vì sao ý chính một nói "rau và quả", không nói "thức ăn"; mục tiêu bài là bộ phận nào của cây, nên không thành giỏ. Ý "trứng, cá có từ con vật" không câu Quiz nào hỏi: **đề xuất ở SK-071** (PM quyết, không tự thêm câu). *(29/11 chiều: Duy duyệt; câu q1 mới "Eggs come from plants." (Sai) hỏi ý này.)* Hai khoá bỏ đều là "Dùng lại hình" (`explore_eggs` gốc ở *Gọi tên và nhóm động vật* bài 2, `q4_fish` gốc ở bài 1); đã grep cả `content/`: không chỗ nào trỏ khoá của bài này.
+> **Ảnh giỏ** (ô Học `explore_eat_roots`, `explore_eat_flowers` là thẻ và đã năm, sáu chỗ; ô Fruits and seeds là quả cà chua, không phải hạt, và đã ba chỗ; nên lấy ảnh các bài khác của chủ đề): "Root" là rễ to ở gốc cây của bài 3 (`explore_roots`): bé phải nhận ra cà rốt, củ cải trắng cũng là rễ, đúng chỗ sửa `food_not_from_plants`. "Flower" là hoa mười giờ của bài 4 (`explore_look`): súp lơ trông không giống hoa, bé phải nhớ câu chính ô Flowers (chùm nụ hoa). "Seed" là hạt đậu xanh của bài 1 (`explore_seeds`; câu ví dụ ô Fruits and seeds "peanuts and beans are seeds"). Ảnh giỏ khác loài, khác dáng với mọi thẻ.
+> **Thứ tự giỏ:** "Root" trước (cà rốt là ví dụ đầu của bài và là misconception), rồi "Flower", "Seed" cuối. Bé còn nghĩ "củ lạc" có thể chạm hạt lạc khi giỏ "Root" mở: thẻ bị từ chối và `feedback` bảo nhìn vào trong vỏ. Đó là chỗ sửa ý sai (lạc là hạt, `_topic.md` luật mười chín), không phải ý có lý bị từ chối. Giỏ "Root" không đặt cuối để thẻ cà rốt không tự vào giỏ cuối mà bé không phải nghĩ.
+> Nhãn thẻ "Lotus seeds" · "Hạt sen", "Peanuts" · "Hạt lạc" có chữ của tên giỏ "Seed" · "Hạt" (tên gọi thường; chủ đề buộc nói "hạt lạc", không "củ lạc"). Giỏ "Seed" mở cuối nên chữ đó không giúp bé chọn ở giỏ nào. Giữ.
+> Khay cũ (lịch sử trước 29/11): ba nhóm Root, Flower, Seed và nhóm `limit` From animals (trứng, cá), tám món, `fill_no_limit`.
 
 ### tray
 id: fe51e03e-3ffe-4a68-b724-56de74f199d9
-type: build_tray
+type: sort_into_groups
 version: 1
-prompt.en: Make a meal from plants
-prompt.vi: Làm mâm cơm từ cây
-capacity: 3
-success_when: fill_no_limit
-messages.start.en: Pick three foods from plants.
-messages.start.vi: Em chọn ba món từ cây nhé.
-messages.balanced.en: Great! These three foods come from plants.
-messages.balanced.vi: Tuyệt! Ba món này đều từ cây mà ra.
-messages.has_limited.en: That food comes from an animal.
-messages.has_limited.vi: Món này có từ con vật.
-> Lời nhắn `has_limited` đúng với cả hai món bẫy (trứng, cá).
-> SK-072: bỏ `messages.full`, `messages.missing.*`. `prompt` cũ "Make a meal with three plant parts" · "Làm mâm cơm có ba bộ phận của cây" (ba bộ phận khác nhau) và `start` cũ "Choose a root, a flower and a seed." nêu ba nhóm, đã đổi. `balanced` đúng với mọi khay ba món từ cây nên giữ.
-> **SK-072, Chơi mất ý chính:** bỏ "đủ nhóm" thì khay không còn đòi mỗi bộ phận một món (rễ, hoa, hạt; ý chính hai, ba, mục tiêu "mình ăn bộ phận nào của cây"). Khay còn ý chính một (rau quả từ cây, trứng, cá từ con vật). Bộ phận nào được ăn vẫn có ở Học và Quiz. Chờ SK-071 (xếp vào giỏ).
+prompt.en: Put each food in its basket.
+prompt.vi: Em xếp mỗi món vào đúng giỏ nhé.
+messages.start.en: Which part of the plant do we eat?
+messages.start.vi: Mình ăn bộ phận nào của cây nhỉ?
+messages.done.en: Great! We eat roots, flowers and seeds.
+messages.done.vi: Tuyệt! Mình ăn cả rễ, hoa và hạt của cây.
+> `prompt` sáu từ, `start` tám từ, `done` bảy từ EN. `start` là câu hỏi cách nghĩ (mục tiêu bài), không nêu tên giỏ. `done` nói lại ý chính hai, ba bằng đúng ba bộ phận bé vừa xếp; đúng với cả bộ thẻ. Lời `has_limited` cũ bỏ (khay SK-072).
 
 #### group tray_roots
 label.en: Root
 label.vi: Rễ
 color: vang_hoe
-role: required
+image.brief: Dùng lại hình `explore_roots` ở bài `cay-quanh-em/cay-to-re-than-canh-la`. Từ khoá tìm ảnh (EN): tree roots exposed
+image.alt.en: Big roots at the bottom of a tree
+image.alt.vi: Rễ to ở gốc cây
 
 #### group tray_flowers
 label.en: Flower
 label.vi: Hoa
 color: cham
-role: required
+image.brief: Dùng lại hình `explore_look` ở bài `cay-quanh-em/cay-co-hoa-re-than-la-hoa`. Từ khoá tìm ảnh (EN): Portulaca grandiflora
+image.alt.en: Bright flowers with thick leaves
+image.alt.vi: Hoa tươi màu có lá mọng
 
 #### group tray_seeds
 label.en: Seed
 label.vi: Hạt
 color: nau_dat
-role: required
-
-#### group tray_animal
-label.en: From animals
-label.vi: Có từ con vật
-color: do_son
-role: limit
-
-#### item tray_peanuts
-label.en: Peanuts
-label.vi: Hạt lạc
-group: tray_seeds
-image.brief: [ảnh] Một nắm lạc còn vỏ, vài quả bóc vỏ lộ hạt đỏ hồng, trên nền trơn hay mẹt tre, chụp gần; không túi, không chữ. Ảnh vuông hoặc ngang (món Chơi, thẻ ba lựa chọn 5:2 câu q3). Từ khoá tìm ảnh (EN): peanuts in shell; raw peanuts shelled
-image.alt.en: Peanuts in their shells
-image.alt.vi: Lạc còn nguyên vỏ
+image.brief: Dùng lại hình `explore_seeds` ở bài `cay-quanh-em/cay-moc-len-tu-hat`. Từ khoá tìm ảnh (EN): mung bean seeds
+image.alt.en: Small mung beans
+image.alt.vi: Đậu xanh nhỏ
 
 #### item tray_carrot
 label.en: Carrots
@@ -270,14 +263,8 @@ group: tray_roots
 image.brief: Dùng lại hình `explore_eat_roots`. Từ khoá tìm ảnh (EN): carrot with leaves
 image.alt.en: Carrots with green leaves
 image.alt.vi: Cà rốt còn lá xanh
-
-#### item tray_eggs
-label.en: Eggs
-label.vi: Trứng
-group: tray_animal
-image.brief: Dùng lại hình `explore_eggs` ở bài `goi-ten-va-nhom-dong-vat/chim-va-bo-sat`. Từ khoá tìm ảnh (EN): hen eggs straw nest
-image.alt.en: Eggs in a nest of straw
-image.alt.vi: Trứng trong ổ rơm
+feedback.en: Look! Does it grow under the soil?
+feedback.vi: Em nhìn xem, nó lớn lên dưới đất không?
 
 #### item tray_cauliflower
 label.en: Cauliflower
@@ -286,14 +273,18 @@ group: tray_flowers
 image.brief: Dùng lại hình `explore_eat_flowers`. Từ khoá tìm ảnh (EN): cauliflower
 image.alt.en: A white cauliflower
 image.alt.vi: Cây súp lơ trắng
+feedback.en: Look closely. Lots of tiny buds!
+feedback.vi: Em nhìn kỹ nhé. Toàn là nụ nhỏ!
 
-#### item tray_lotus_seeds
-label.en: Lotus seeds
-label.vi: Hạt sen
+#### item tray_peanuts
+label.en: Peanuts
+label.vi: Hạt lạc
 group: tray_seeds
-image.brief: [ảnh] Một bát nhỏ hay một nắm hạt sen tươi màu trắng ngà, đã bóc vỏ xanh, chụp gần; không túi, không chữ. Ảnh vuông. Từ khoá tìm ảnh (EN): lotus seeds fresh; lotus seeds bowl
-image.alt.en: White lotus seeds
-image.alt.vi: Hạt sen trắng
+image.brief: [ảnh] Một nắm lạc còn vỏ, vài quả bóc vỏ lộ hạt đỏ hồng, trên nền trơn hay mẹt tre, chụp gần; không túi, không chữ. Ảnh vuông hoặc ngang (món Chơi, thẻ ba lựa chọn 5:2 câu q3). Từ khoá tìm ảnh (EN): peanuts in shell; raw peanuts shelled
+image.alt.en: Peanuts in their shells
+image.alt.vi: Lạc còn nguyên vỏ
+feedback.en: Look inside the shell. What is there?
+feedback.vi: Em nhìn trong vỏ. Có gì ở đó nhỉ?
 
 #### item tray_radish
 label.en: White radish
@@ -302,14 +293,8 @@ group: tray_roots
 image.brief: [ảnh] Một, hai củ cải trắng dài còn chùm lá xanh, nền trơn, chụp ngang; không tem, không chữ. Khác cà rốt rõ bằng màu (trắng, không cam). Ảnh ngang (món Chơi, thẻ ba lựa chọn 5:2 câu q4). Từ khoá tìm ảnh (EN): daikon radish; white radish with leaves
 image.alt.en: A long white radish
 image.alt.vi: Củ cải trắng dài
-
-#### item tray_fish
-label.en: Fish
-label.vi: Cá
-group: tray_animal
-image.brief: Dùng lại hình `q4_fish` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): small fish swimming shallow water
-image.alt.en: Small fish in water
-image.alt.vi: Cá nhỏ dưới nước
+feedback.en: Where did this grow, up or down?
+feedback.vi: Nó lớn lên ở đâu, trên cao hay dưới đất?
 
 #### item tray_pumpkin_flower
 label.en: Pumpkin flower
@@ -318,59 +303,49 @@ group: tray_flowers
 image.brief: Dùng lại hình `tray_pumpkin_flower` ở bài `cay-quanh-em/cay-co-hoa-re-than-la-hoa`. Từ khoá tìm ảnh (EN): pumpkin flower
 image.alt.en: An open yellow flower on a vine
 image.alt.vi: Bông hoa vàng đã nở trên dây
+feedback.en: Look at its open yellow petals.
+feedback.vi: Em nhìn những cánh vàng đang xoè.
+
+#### item tray_lotus_seeds
+label.en: Lotus seeds
+label.vi: Hạt sen
+group: tray_seeds
+image.brief: [ảnh] Một bát nhỏ hay một nắm hạt sen tươi màu trắng ngà, đã bóc vỏ xanh, chụp gần; không túi, không chữ. Ảnh vuông. Từ khoá tìm ảnh (EN): lotus seeds fresh; lotus seeds bowl
+image.alt.en: White lotus seeds
+image.alt.vi: Hạt sen trắng
+feedback.en: What could grow from these?
+feedback.vi: Những thứ này có thể mọc thành gì?
+> `feedback` năm tới bảy từ EN, gợi chỗ cần nhìn (dưới đất, trong vỏ, nụ nhỏ, cánh xoè) hay việc cần nghĩ (mọc thành gì), không chứa chữ của tên giỏ đúng ở EN lẫn VI ("root", "rễ"; "flower", "hoa"; "seed", "hạt"). Hai thẻ hoa có thể bị chạm sai khi giỏ "Root" mở; hai thẻ hạt khi giỏ "Root" hay "Flower" mở. Hai thẻ rễ không bao giờ bị từ chối (giỏ đầu).
+> Hình gốc của bài giữ khoá, vẫn là thẻ: `tray_peanuts` (câu q3), `tray_radish` (câu q4), `tray_lotus_seeds`.
 
 ## Quiz
 
-> Sáu câu, dễ tới khó. DOK từ q1 tới q6: 1, 1, 1, 2, 2, 2. Hai format: `single_choice` (q1, q3, q4, q5; ba lựa chọn), `true_false` (q2 Đúng, q6 Sai).
+> Sáu câu, dễ tới khó. DOK từ q1 tới q6: 1, 1, 1, 2, 2, 2. Hai format: `single_choice` (q3, q4, q5; ba lựa chọn), `true_false` (q1 Sai, câu mới 29/11 chiều; q2 Đúng; q6 Sai).
 > Hình câu `single_choice` là hàng rào tre trung tính. Câu nào cũng tự đủ nghĩa khi chỉ nghe.
 > Không dùng `order_sequence`: bộ phận ta ăn không có thứ tự tự nhiên (như *Gọi tên và nhóm động vật* bài 6).
 
 ### q1
-id: 7a153058-b6cb-493b-9d17-f330c470d37e
-format: single_choice
+id: 6754fe1b-9702-4956-92a6-e286243109b2
+format: true_false
 version: 1
 dok: 1
-prompt.en: Which one is a root we eat?
-prompt.vi: Món nào là rễ cây mình ăn?
-image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
-image.alt.en: A bamboo fence in a garden
-image.alt.vi: Hàng rào tre trước khu vườn
-hint.en: Think of what grows under the soil.
-hint.vi: Em nghĩ xem phần nào lớn lên dưới đất nhé.
-explanation_correct.en: Yes! A carrot grows under the soil.
-explanation_correct.vi: Đúng rồi! Cà rốt lớn lên dưới đất.
-explanation_wrong.en: The answer is the carrot. It is a root.
-explanation_wrong.vi: Đáp án là cà rốt. Cà rốt là rễ.
-> DOK 1: nhớ lại câu chính ô Roots. Ba lựa chọn khác màu, khác dáng rõ (cam có lá; trắng chùm nụ; đỏ trên cây).
-
-#### option q1_cauliflower
-correct: false
-feedback.en: Cauliflower is a bunch of flower buds.
-feedback.vi: Súp lơ là một chùm nụ hoa.
-label.en: cauliflower
-label.vi: súp lơ
-image.brief: Dùng lại hình `explore_eat_flowers`. Từ khoá tìm ảnh (EN): cauliflower
-image.alt.en: A white cauliflower
-image.alt.vi: Cây súp lơ trắng
-
-#### option q1_carrot
-correct: true
-label.en: carrots
-label.vi: cà rốt
-image.brief: Dùng lại hình `explore_eat_roots`. Từ khoá tìm ảnh (EN): carrot with leaves
-image.alt.en: Carrots with green leaves
-image.alt.vi: Cà rốt còn lá xanh
-
-#### option q1_tomato
-correct: false
-feedback.en: A tomato is a fruit.
-feedback.vi: Cà chua là quả.
-label.en: tomatoes
-label.vi: cà chua
-image.brief: Dùng lại hình `explore_eat_fruits`. Từ khoá tìm ảnh (EN): tomato plant fruit
-image.alt.en: Tomatoes on the plant
-image.alt.vi: Quả cà chua trên cây
-
+prompt.en: Eggs come from plants.
+prompt.vi: Trứng có từ cây cối.
+image.brief: Dùng lại hình `explore_eggs` ở bài `goi-ten-va-nhom-dong-vat/chim-va-bo-sat`. Từ khoá tìm ảnh (EN): hen eggs straw nest
+image.alt.en: Eggs in a nest of straw
+image.alt.vi: Trứng trong ổ rơm
+answer: false
+hint.en: Think of the hen in the yard.
+hint.vi: Em nghĩ tới con gà mái ngoài sân nhé.
+explanation_correct.en: A hen lays eggs. Eggs come from animals.
+explanation_correct.vi: Gà mái đẻ trứng. Trứng có từ con vật.
+explanation_wrong.en: This is false. Hens lay eggs.
+explanation_wrong.vi: Câu này sai. Gà mái đẻ ra trứng.
+feedback_true.en: Look! These eggs sit in a straw nest.
+feedback_true.vi: Em nhìn xem, trứng nằm trong ổ rơm đấy.
+> **Câu mới 29/11 chiều** (Duy 29/11 sáng: theo đề xuất PM; SK-071 Quyết định 37). Ý chính một "Vegetables and fruit come from plants." có ranh giới ở nhóm bẫy "From animals" (trứng, cá) của khay cũ, mất khi đổi sang giỏ; bảng audit `docs/audit/quiz-cay-quanh-em.md` ghi ý 5.1 được hỏi **0** lần chắc. Câu này hỏi đúng ranh giới đó, đúng chữ Duy duyệt.
+> **Câu bị thay:** q1 cũ "Which one is a root we eat?" (`single_choice`, DOK 1, đáp án cà rốt; id `7a153058-b6cb-493b-9d17-f330c470d37e`). Lý do chọn: cùng vai (câu đầu, DOK 1, nhớ lại), và ý "ta ăn rễ" đang được hỏi nhiều nhất bài: q1 (cà rốt), q4 (củ cải trắng, DOK 2), q6 (cà rốt, `food_not_from_plants`); ảnh cà rốt đang ở bốn câu (q1, q3, q5, q6). Không thay q2 (câu duy nhất hỏi thân cây, ý chính hai) hay q6 (câu misconception). **Lệch nhỏ (PM xem):** vị trí một đổi format từ `single_choice` sang `true_false` (Explorer cho phép cả hai; `dok_mix` 3·3·0, `first_item_dok` 1 giữ). Nay hai format: `single_choice` (q3, q4, q5), `true_false` (q1, q2, q6). Câu mới cần `id` mới (chạy `ids`).
+> DOK 1: nhớ lại *Gọi tên và nhóm động vật* bài 3 (chim đẻ trứng; ô "Birds", ảnh ổ trứng gà này) và ý chính một hôm nay (rau, quả có từ cây). Câu khẳng định, không chữ phủ định; đáp án Sai. Hình là ổ trứng trong rơm (vật được nói tới), không thấy gà, không làm bằng chứng mạnh; `feedback_true` trỏ vào ổ rơm (ổ của gà), không nói thẳng đáp án. Ảnh không có chỗ nào khác trong bài.
 ### q2
 id: a384a448-5d66-4c26-a733-27522708fa74
 format: true_false
@@ -490,8 +465,9 @@ id: 9456d14e-84c2-4ab9-ab00-dee7d3fbd748
 format: single_choice
 version: 1
 dok: 2
-prompt.en: Which one grew from a flower?
-prompt.vi: Món nào mọc ra từ một bông hoa?
+prompt.en: Which one is a fruit from a flower?
+prompt.vi: Món nào là quả, mọc ra từ hoa?
+> **E2 29/11 tối (SK-082 danh sách Quiz Explorer, #7 5·q5):** giữ ý 5.3, SC, DOK 2, ba lựa chọn và đáp án; `prompt` thêm từ `core` "fruit" (trước "Which one grew from a flower?"). Câu 5 vẫn SC như `## Lộ trình`. Bé vẫn phải xếp ba món theo bộ phận cây (rễ, lá, quả). Cần `tts` lại `prompt.en`, `prompt.vi` (id giữ). Bài 4 câu q5 (xoài mọc từ hoa) đã đổi ở E2; ý "hoa thành quả" bé học ở bài 4 qua ô "Bud, flower, fruit", câu q4 (nụ → hoa → quả bí) và Chơi.
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
 image.alt.en: A bamboo fence in a garden
 image.alt.vi: Hàng rào tre trước khu vườn
@@ -628,12 +604,29 @@ image.alt.vi: Những cây mía tím
 - **Ảnh dùng lại:** bài 4 `tray_bud`, `q4_pumpkin` (w1), `tray_pumpkin_flower` (món Chơi); *Cơ thể của em* bài 4 `tray_lime` (w2; trỏ thẳng về ảnh gốc ở bài 4, không qua bài 6, sửa 18/11 theo rà chữ tester C1), bài 6 `tray_green_mango` (q5); *Gọi tên và nhóm động vật* bài 1 `q4_banana` (q4), `q4_fish` (món Chơi), `w1` (hàng rào tre), bài 3 `explore_eggs` (món Chơi).
 - **Ảnh khó:** rau quả ở chợ hay có tem giá, túi có chữ: chọn ảnh rau trên nền trơn, nền tre; củ cải trắng khác rõ cà rốt; lạc có vài quả bóc thấy hạt.
 - **Mâm cơm:** "Bảng soạn" gợi ý ảnh `Vietnamese family meal`; bài không dùng (ô Học dùng ảnh từng món để bé nhìn rõ bộ phận). Designer có thể dùng ảnh mâm cơm không người cho nền màn Chơi nếu canvas có chỗ; không bắt buộc.
-- **Màu:** Học: rễ `vang_hoe`, thân và lá `gi_dong`, hoa `cham`, quả và hạt `nau_dat`. Chơi: rễ `vang_hoe`, hoa `cham`, hạt `nau_dat`, có từ con vật `do_son`.
+- **Màu:** Học: rễ `vang_hoe`, thân và lá `gi_dong`, hoa `cham`, quả và hạt `nau_dat`. Giỏ: rễ `vang_hoe`, hoa `cham`, hạt `nau_dat` (nhóm `limit` `do_son` cũ đã bỏ).
+- **Màn giỏ (SK-071 bước 2, 29/11):** giỏ "Root" là rễ to ở gốc cây `cay-quanh-em/cay-to-re-than-canh-la` `explore_roots` (thẻ: cà rốt, củ cải trắng); giỏ "Flower" là hoa mười giờ `cay-quanh-em/cay-co-hoa-re-than-la-hoa` `explore_look` (thẻ: súp lơ, hoa bí); giỏ "Seed" là hạt đậu xanh `cay-quanh-em/cay-moc-len-tu-hat` `explore_seeds` (thẻ: hạt lạc, hạt sen). Ảnh giỏ khung vuông. Bỏ thẻ trứng (`explore_eggs`, gốc ở *Gọi tên và nhóm động vật* bài 2), cá (`q4_fish`, gốc ở bài 1). Không ảnh mới. Dòng "Ảnh dùng lại" ở trên là trước SK-071.
+- **Số chỗ dùng mỗi ảnh trong bài** (luật 7 tối đa ba chỗ), các ảnh của màn giỏ; chốt sau khi phiên chính chạy `images check`:
+
+  | Ảnh (gốc) | Chỗ dùng trong bài | Số chỗ |
+  | --- | --- | --- |
+  | `explore_eat_roots` cà rốt | ô Học, thẻ, q3, q5, từ `carrot` | 5 (29/11 chiều: q1 bị thay, trước là 6; SK-077) |
+  | `explore_eat_flowers` súp lơ | ô Học, thẻ, q4, từ `plant_part` | 4 (29/11 chiều: q1 bị thay, trước là 5; SK-077) |
+  | `chim-va-bo-sat/explore_eggs` ổ trứng | hình câu q1 (mới 29/11 chiều) | 1 |
+  | `tray_radish` củ cải trắng | thẻ, q4 | 2 |
+  | `tray_peanuts` hạt lạc | thẻ, q3 | 2 |
+  | `tray_lotus_seeds` hạt sen | thẻ | 1 |
+  | `cay-co-hoa-re-than-la-hoa/tray_pumpkin_flower` hoa bí | thẻ | 1 |
+  | `cay-to-re-than-canh-la/explore_roots` rễ cây | giỏ "Root" | 1 |
+  | `cay-co-hoa-re-than-la-hoa/explore_look` hoa mười giờ | giỏ "Flower" | 1 |
+  | `cay-moc-len-tu-hat/explore_seeds` đậu xanh | giỏ "Seed" | 1 |
 
 ## Ghi chú cho dev
 
-- **Block và format:** Học `explore_groups` bốn nhóm + `word_list` (vegetable, fruit). Chơi `build_tray` ba chỗ, ba nhóm `required`, một nhóm `limit`, tám món. Khởi động `single_choice` (w1, hai lựa chọn), `true_false` (w2 Sai). Quiz `single_choice` (q1, q3, q4, q5; ba lựa chọn), `true_false` (q2 Đúng, q6 Sai). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`food_not_from_plants`). Không có `labels` ở câu `true_false`.
-- **Màn Chơi, ví dụ để kiểm (`fill_no_limit`, SK-072):** Cà rốt, Súp lơ, Hạt lạc → `balanced`; Cà rốt, Củ cải trắng, Hạt lạc → `balanced` (không cần đủ nhóm); Củ cải trắng, Hoa bí → `start`; kéo Trứng hay Cá vào khay → bị từ chối, đọc `has_limited`, khay không đổi.
+- **Block và format:** Học `explore_groups` bốn nhóm + `word_list` (vegetable, fruit). Chơi `sort_into_groups` (SK-071 bước 2): ba giỏ (`tray_roots`, `tray_flowers`, `tray_seeds`, theo thứ tự mở), sáu thẻ, không món bẫy. Khởi động `single_choice` (w1, hai lựa chọn), `true_false` (w2 Sai). Quiz `single_choice` (q3, q4, q5; ba lựa chọn), `true_false` (q1 Sai, câu mới 29/11 chiều, `id` trống chờ `ids`; q2 Đúng; q6 Sai). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`food_not_from_plants`). Không có `labels` ở câu `true_false`.
+- **Màn Chơi, ví dụ để kiểm (`sort_into_groups`, từng giỏ một):** mở màn → `start`, giỏ "Root" mở; chạm Hạt lạc → thẻ về kệ, đọc `feedback` ("Look inside the shell. What is there?"); chạm Cà rốt, Củ cải trắng → giỏ đóng, giỏ "Flower" mở; chạm Hạt sen → về kệ, đọc `feedback`; chạm Súp lơ, Hoa bí → giỏ đóng, giỏ "Seed" mở; chạm Hạt lạc, Hạt sen → `done` và mũi tên sang Quiz.
+- **Khay cũ (lịch sử, `fill_no_limit`, SK-072):** ba nhóm `required`, nhóm `limit` From animals, tám món; ví dụ kiểm cũ không còn dùng.
+- **Khoá Chơi đổi 29/11 (SK-071 bước 2):** bỏ `tray_eggs`, `tray_fish`; khoá giỏ `tray_roots`, `tray_flowers`, `tray_seeds` là khoá nhóm cũ.
 - **Khởi động trỏ:** w1 → `cay-quanh-em/cay-co-hoa-re-than-la-hoa` (bài 4 phải có id trước), w2 → `co-the-cua-em/nem-va-so` (đã có id).
 - **Danh mục:** bài này `oak_lessons: []`, `statutory: false`, `extension: true` (SK-051; dev đã nới luật `extension`).
 - **Từ EN có thể ngoài Starters/Movers:** vegetable, root, stem, cauliflower, buds, sugarcane, juicy, water spinach, mustard greens, lettuce, radish, peanuts, lotus seeds, factory, crunchy, grown-up.

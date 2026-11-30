@@ -13,6 +13,55 @@
       "same_as": "q2_rain",
       "lesson": "nuoc-doi-dang/nong-len-lanh-di"
     },
+    "w3.w3_clouds": {
+      "source": "Openverse/Flickr",
+      "openverse_id": "e9b7cf8e-e9ae-4b4e-9cb8-604b8727f197",
+      "source_url": "https://www.flickr.com/photos/58411470@N00/54221197912",
+      "file_url": "https://live.staticflickr.com/65535/54221197912_94425a7332_b.jpg",
+      "title": "Cumulus cloud formation over rural landscape",
+      "author": "kewl",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "crop": {
+        "left": 0,
+        "top": 0.1,
+        "width": 1,
+        "height": 0.599
+      },
+      "note": "SK-081 R5 (content-editor 29/11, nháp; designer xem lại crop 5:2): lựa chọn mây, cùng ảnh explore_cloudy của bài được ôn. · Designer 29/11 chiều: crop 5:2 (đám mây trắng xám trên cánh đồng) từ ảnh của thoi-tiet-va-thien-tai/nang-mua-gio-may learn.explore.explore_cloudy; ghi đủ nguồn vì same_as không mang crop riêng."
+    },
+    "w3.w3_sun": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:The_sun_shines_back_from_the_blue_skies.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/68/The_sun_shines_back_from_the_blue_skies.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "The sun shines back from the blue skies",
+      "author": "Philsacor",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0,
+        "top": 0.08,
+        "width": 1,
+        "height": 0.3
+      },
+      "note": "SK-081 R5 (content-editor 29/11, nháp): lựa chọn Mặt Trời, cùng ảnh explore_sunny/q4_sunny của thoi-tiet-va-thien-tai/nang-mua-gio-may. · Designer 29/11 chiều: crop 5:2 (Mặt Trời chói giữa trời, cành cây hai bên) từ ảnh của be-mat-trai-dat/nui-lua q3.q3_sun; ghi đủ nguồn vì same_as không mang crop riêng."
+    },
+    "w3.w3_wind": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:WIND_SWEPT_PADDIES,SATYAVEDU_AP_-_panoramio.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/77/WIND_SWEPT_PADDIES%2CSATYAVEDU_AP_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "WIND SWEPT PADDIES,SATYAVEDU AP - panoramio",
+      "author": "rajaraman sundaram",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "crop": {
+        "left": 0,
+        "top": 0.3,
+        "width": 1,
+        "height": 0.5333
+      },
+      "note": "SK-081 R5 (content-editor 29/11, nháp; designer xem lại crop 5:2): lựa chọn gió, cùng ảnh explore_windy của thoi-tiet-va-thien-tai/nang-mua-gio-may (lúa nghiêng theo gió). · Designer 29/11 chiều: crop 5:2 (mặt ruộng lúa xanh) từ ảnh của ho-hap/vi-sao-ta-phai-tho w1; ghi đủ nguồn vì same_as không mang crop riêng."
+    },
     "learn.explore.explore_recall": {
       "source": "Wikimedia Commons",
       "source_url": "https://commons.wikimedia.org/wiki/File:A_Meandering_River_in_Costa_Rica_-_aerial_photo.jpg",
@@ -58,46 +107,6 @@
       "license": "CC BY 2.0",
       "license_url": "https://creativecommons.org/licenses/by/2.0",
       "note": "SK-068 (designer 24/11). Phillip Capper (CC BY 2.0), cửa sông Rakaia, Niu Di-lân, chụp từ máy bay. Có ruộng phía trái (ví dụ, không chủ thể). Nước sông xám nhạt hơn là nâu. Câu tả ảnh thật: \"A wide, braided river spreading into the blue sea\" · \"Dòng sông rộng nhiều nhánh loang ra biển xanh\"."
-    },
-    "tray.tray_snowmelt": {
-      "same_as": "explore_melt",
-      "lesson": "nuoc-doi-dang/bang-tan-nuoc-dong-bang"
-    },
-    "tray.tray_valley_river": {
-      "same_as": "learn.explore.explore_recall"
-    },
-    "tray.tray_sea_end": {
-      "same_as": "learn.explore.explore_downhill"
-    },
-    "tray.tray_spring": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:NiagaraSpringsIdaho.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/85/NiagaraSpringsIdaho.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "NiagaraSpringsIdaho",
-      "author": "Samoht27",
-      "license": "CC0 1.0",
-      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-      "crop": {
-        "left": 0.22,
-        "top": 0,
-        "width": 0.5625,
-        "height": 1
-      },
-      "note": "SK-068 designer sửa theo tester vòng 2 (25/11). Samoht27 (CC0), Niagara Springs, hẻm sông Snake, Idaho: nước ngầm tự tuôn ra giữa sườn dốc đá ba-dan phủ rêu (không có sông, thác phía trên; không ống, máng, người). Thay Cave Spring (tester vòng 2: không thấy nước). Cắt vuông quanh dải mạch nước. q3_spring dùng lại (khung 4:5 cắt bớt hai bên). Nguồn 4000x2250. Câu tả ảnh thật: \"Spring water gushing out of a mossy hillside\" · \"Nước mạch tuôn ra từ sườn đồi phủ rêu\"."
-    },
-    "tray.tray_bank": {
-      "same_as": "explore_erosion",
-      "lesson": "da-va-dat/da-bi-bao-mon-theo-thoi-gian"
-    },
-    "tray.tray_lake_end": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Hurricane_River_Flowing_into_Lake_Superior_(6a2cb927-d675-41b2-8804-17308b627143).JPG",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Hurricane_River_Flowing_into_Lake_Superior_%286a2cb927-d675-41b2-8804-17308b627143%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Hurricane River Flowing into Lake Superior",
-      "author": "NPS",
-      "license": "Public domain",
-      "license_url": "https://commons.wikimedia.org/wiki/File:Hurricane_River_Flowing_into_Lake_Superior_(6a2cb927-d675-41b2-8804-17308b627143).JPG",
-      "note": "SK-068 (designer 24/11). NPS (PD), sông Hurricane đổ vào hồ Superior. Lệch brief: chụp ngang tầm, không từ trên cao. Câu tả ảnh thật: \"A small river running over rocks into a big lake\" · \"Con sông nhỏ chảy qua đá đổ vào một hồ lớn\"."
     },
     "q1": {
       "same_as": "learn.explore.explore_join"
@@ -149,8 +158,9 @@
       "same_as": "learn.explore.explore_source"
     },
     "q2.q2_cloud": {
-      "same_as": "explore_cloudy",
-      "lesson": "thoi-tiet-va-thien-tai/nang-mua-gio-may"
+      "same_as": "q2.q2_cloud",
+      "lesson": "be-mat-trai-dat/dat-va-nuoc-tren-trai-dat",
+      "note": "Designer 29/11 tối (SK-080): thẻ q2 đổi sang đám mây trắng trời xanh (Cumulus congestus, CC0) của be-mat-trai-dat/dat-va-nuoc-tren-trai-dat q2.q2_cloud, để không trùng ảnh mây w3_clouds trong lượt; khung thẻ như cũ, nguyên crop của bài gốc."
     },
     "q3": {
       "same_as": "tray_stream",
@@ -191,7 +201,20 @@
       "lesson": "nuoc-doi-dang/the-ran-long-va-khi"
     },
     "q3.q3_spring": {
-      "same_as": "tray.tray_spring"
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:NiagaraSpringsIdaho.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/85/NiagaraSpringsIdaho.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "NiagaraSpringsIdaho",
+      "author": "Samoht27",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0.22,
+        "top": 0,
+        "width": 0.5625,
+        "height": 1
+      },
+      "note": "SK-068 designer sửa theo tester vòng 2 (25/11). Samoht27 (CC0), Niagara Springs, hẻm sông Snake, Idaho: nước ngầm tự tuôn ra giữa sườn dốc đá ba-dan phủ rêu (không có sông, thác phía trên; không ống, máng, người). Thay Cave Spring (tester vòng 2: không thấy nước). Cắt vuông quanh dải mạch nước. q3_spring dùng lại (khung 4:5 cắt bớt hai bên). Nguồn 4000x2250. Câu tả ảnh thật: \"Spring water gushing out of a mossy hillside\" · \"Nước mạch tuôn ra từ sườn đồi phủ rêu\". Designer 29/11 chiều (SK-080): khoá cũ tray.tray_spring (khay bỏ), ảnh gốc nay ở câu q3."
     },
     "q4": {
       "own": {
@@ -292,6 +315,70 @@
       "license": "Public domain",
       "license_url": "https://commons.wikimedia.org/wiki/File:Water_scenery_along_the_Bradley_Fork_Trail_(57af438b-ef74-46ff-9f92-1aaa57d4b04c).jpg",
       "note": "SK-068 (designer 24/11). NPS (PD), Bradley Fork, Great Smoky Mountains. Đá ít rêu hơn brief. Câu tả ảnh thật: \"A clear stream running over rocks in a green forest\" · \"Suối trong chảy qua đá giữa rừng xanh\"."
+    },
+    "arrange.arrange_source": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Glacier_Bay_National_Park_Aerial_Survey_La_Perouse_Glacier-Alaska.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Glacier_Bay_National_Park_Aerial_Survey_La_Perouse_Glacier-Alaska.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Glacier Bay National Park Aerial Survey La Perouse Glacier-Alaska",
+      "author": "Forest Service Alaska Region, USDA",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0.1812,
+        "top": 0,
+        "width": 0.6375,
+        "height": 0.8496
+      },
+      "note": "Designer 29/11 chiều (SK-080): thẻ ráp hình, crop vuông 1:1 (đỉnh núi tuyết và lưỡi băng, cắt bớt hồ dưới chân) từ ảnh của nuoc-doi-dang/bang-o-hai-cuc-va-tren-nui-cao learn.explore.explore_glacier; ghi đủ nguồn vì same_as không mang crop riêng."
+    },
+    "arrange.arrange_stream": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Coal_Creek_04109.JPG",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Coal_Creek_04109.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Coal Creek 04109",
+      "author": "Walter Siegmund",
+      "license": "CC BY 2.5",
+      "license_url": "https://creativecommons.org/licenses/by/2.5",
+      "crop": {
+        "left": 0.17,
+        "top": 0.35,
+        "width": 0.667,
+        "height": 0.5
+      },
+      "note": "Designer 29/11 chiều (SK-080): thẻ ráp hình, crop vuông 1:1 (dòng suối giữa đá phủ rêu ở giữa khung) từ ảnh của be-mat-trai-dat/dat-va-nuoc-tren-trai-dat tray.tray_stream; ghi đủ nguồn vì same_as không mang crop riêng."
+    },
+    "arrange.arrange_river": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:A_Meandering_River_in_Costa_Rica_-_aerial_photo.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/ad/A_Meandering_River_in_Costa_Rica_-_aerial_photo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "A Meandering River in Costa Rica - aerial photo",
+      "author": "Luke Jones (Accretion Disc on Flickr) https://www.flickr.com/photos/befuddledsenses/",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.252,
+        "top": 0.3,
+        "width": 0.5249,
+        "height": 0.7
+      },
+      "note": "Designer 29/11 chiều (SK-080): thẻ ráp hình, crop vuông 1:1 (khúc sông uốn ở giữa khung) từ ảnh của song-ho-va-vong-tuan-hoan-nuoc/song-bat-dau-tu-dau learn.explore.explore_recall; ghi đủ nguồn vì same_as không mang crop riêng."
+    },
+    "arrange.arrange_sea": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Rakaia_River_mouth,_NZ.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/57/Rakaia_River_mouth%2C_NZ.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Rakaia River mouth, NZ",
+      "author": "Phillip Capper from Wellington, New Zealand",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.2,
+        "top": 0,
+        "width": 0.6699,
+        "height": 1
+      },
+      "note": "Designer 29/11 chiều (SK-080): thẻ ráp hình, crop vuông 1:1 (chỗ dòng sông nhiều nhánh gặp biển ở giữa) từ ảnh của song-ho-va-vong-tuan-hoan-nuoc/song-bat-dau-tu-dau learn.explore.explore_downhill; ghi đủ nguồn vì same_as không mang crop riêng."
     }
   }
 }

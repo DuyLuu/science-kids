@@ -316,6 +316,20 @@
     },
     "vocab.humus": {
       "same_as": "learn.explore.explore_humus"
+    },
+    "tray.tray_diggers_group": {
+      "same_as": "q2.q2_dig",
+      "lesson": "dai-duong/sinh-vat-phu-du",
+      "note": "SK-079 (content-editor 29/11 chiều): cua cát đào hang, thay ụ đất kiến (cùng loài thẻ kiến). Designer xem crop vuông."
+    },
+    "tray.tray_roots_group": {
+      "same_as": "learn.explore.explore_weathering",
+      "lesson": "da-va-dat/da-bi-bao-mon-theo-thoi-gian",
+      "note": "SK-079 (content-editor 29/11 chiều): rễ cây trùm tường đá, thay rễ len trong đất (gần như cùng hình thẻ rễ dưới gốc cây). Designer xem crop vuông."
+    },
+    "tray.tray_rotting_group": {
+      "same_as": "tray.tray_rotting_twig",
+      "lesson": "da-va-dat/dat-gom-nhung-gi"
     }
   }
 }

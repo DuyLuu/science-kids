@@ -8,6 +8,7 @@ est_minutes: 8
 sensitive: false
 archived: false
 ai_draft: true
+thinking_tool: layer
 ---
 
 ## Tiêu đề
@@ -40,7 +41,7 @@ vi: Em kể được nước mưa đi đâu khi thấm xuống lòng đất.
 > Ba câu, DOK 1, mọi câu có hình ở câu hỏi. Bài này là bài thứ sáu mươi lăm của Discoverer (#1 tới #9 có sáu mươi bài):
 > - w1 ôn bài 4 (hôm trước), `true_false` Sai: ý chính hai bài 4 theo ticket ("vùng ngập nước giữ nước như miếng bọt biển, rồi nhả dần ra"), viết thành câu sai. Nối thẳng sang ý "thấm, giữ nước" của bài này.
 > - w2 ôn *Không khí ở quanh ta* (#9 bài 2, mười bài trước, mép trên mốc "khoảng một tuần"): đất khô có khe nhỏ đầy không khí (câu chính ô `explore_soil`). Giải thích khi đúng dẫn vào bài: sau mưa, thứ gì lấp đầy những khe ấy.
-> - w3 ôn *Đá nào thấm nước?* (*Đá và đất* bài 5, ba mươi bảy bài trước, rất xa), `true_false` Sai.
+> - w3 ôn *Đá nào thấm nước?* (*Đá và đất* bài 5, ba mươi bảy bài trước, rất xa), `single_choice` từ 29/11 (SK-081 R5: Khởi động có ít nhất hai dạng).
 > *Đá và đất* bài 11 (ba mươi mốt bài) và bài 12 (ba mươi bài) cũng trong mốc rất xa; ý hai bài đó ở ô Học đầu, không làm câu Khởi động (ba câu là tối đa).
 
 ### w1
@@ -91,27 +92,53 @@ feedback_false.vi: Những khe nhỏ trong đất khô chứa không khí.
 
 ### w3
 id: 279526e0-9d7a-4f01-8a91-721e304e4034
-format: true_false
+format: single_choice
 version: 1
 dok: 1
 recall_from.kind: lesson
 recall_from.lesson: da-va-dat/da-nao-tham-nuoc
-prompt.en: Water can never soak into any kind of rock.
-prompt.vi: Nước không bao giờ thấm được vào bất kỳ loại đá nào.
-image.brief: Dùng lại hình `tray_sandstone` ở bài `da-va-dat/nhin-ky-cac-loai-da`. Từ khoá tìm ảnh (EN): sandstone rock sample layers
-image.alt.en: A yellow-brown rock
-image.alt.vi: Hòn đá màu vàng nâu
-answer: false
+prompt.en: Which rock lets water soak in?
+prompt.vi: Loại đá nào cho nước thấm vào?
+image.brief: Dùng lại hình `explore_recall`. Từ khoá tìm ảnh (EN): sandy ground texture close up
+image.alt.en: Sandy ground with big grains and tiny green plants
+image.alt.vi: Mặt đất cát hạt to, có vài cây non nhỏ
 hint.en: Remember the rock where a wet patch spread.
 hint.vi: Em nhớ lại hòn đá có vết ướt loang rộng nhé.
 explanation_correct.en: Some rocks, like sandstone and chalk, let water soak in.
 explanation_correct.vi: Có loại đá, như sa thạch và đá phấn, cho nước thấm vào.
-explanation_wrong.en: Sandstone and chalk let water soak in.
-explanation_wrong.vi: Sa thạch và đá phấn cho nước thấm vào.
-feedback_true.en: Sandstone has tiny gaps that water can fill.
-feedback_true.vi: Sa thạch có những khe rất nhỏ để nước lấp vào.
-> Ôn ô `explore_permeable` *Đá nào thấm nước?* (ví dụ sa thạch, đá phấn; ví dụ bốn "vết ướt loang rộng"). Không gắn `misconception:` (Khởi động không tính; ý gần `rocks_never_soak_water` của *Đá và đất*). Câu đáp án Sai; `explanation_correct` đứng một mình được. Gợi ý trỏ bằng chứng của bài đó (vết ướt loang), không trỏ tên ô.
-> Ảnh `tray_sandstone` là ảnh mượn chủ đề khác: designer mở lại, phóng to, xét như ảnh mới (luật ảnh 10). Chưa chắc đó là ảnh chụp hay hình vẽ nét cũ; nếu là hình vẽ nét cũ thì đổi sang ảnh chụp sa thạch tự nhiên (vách sa thạch vàng nâu có vân lớp, không người, không chữ).
+explanation_wrong.en: Sandstone lets water soak in. It has tiny gaps.
+explanation_wrong.vi: Sa thạch cho nước thấm vào. Sa thạch có những khe rất nhỏ.
+> Ôn ô `explore_permeable` *Đá nào thấm nước?* (ví dụ sa thạch, đá phấn; ví dụ bốn "vết ướt loang rộng"). Không gắn `misconception:` (Khởi động không tính). Gợi ý trỏ bằng chứng của bài đó (vết ướt loang), không trỏ tên ô.
+> 29/11 (SK-081 R5, lượt sửa Khởi động; Duy 29/11 sáng: theo đề xuất PM): đổi từ `true_false` ("Water can never soak into any kind of rock.", Sai) sang `single_choice`, giữ ý (có đá cho nước thấm) và `recall_from`. Ba lựa chọn là ba mẫu đá bé đã gặp ở *Đá nào thấm nước?* (sa thạch thấm; cẩm thạch, hoa cương không thấm). Hình câu hỏi đổi sang ảnh mặt đất cát ô Học bài này (app ẩn khi mọi lựa chọn có hình; khác ảnh mọi lựa chọn). Gợi ý, `explanation_correct` giữ (đã có clip). Chữ mới: `prompt`, `explanation_wrong`, ba nhãn, hai `feedback`. `feedback_true` cũ bỏ.
+> Ảnh `tray_sandstone` là ảnh mượn chủ đề khác: designer mở lại, phóng to, xét như ảnh mới (luật ảnh 10). Chưa chắc đó là ảnh chụp hay hình vẽ nét cũ; ba lựa chọn phải cùng một kiểu (hai mẫu kia là mẫu đá tách nền trên nền trắng ngà). Lệch kiểu thì designer ghi ticket, PM chọn đổi ảnh sa thạch.
+
+#### option w3_sandstone
+correct: true
+label.en: sandstone
+label.vi: sa thạch
+image.brief: Dùng lại hình `tray_sandstone` ở bài `da-va-dat/nhin-ky-cac-loai-da`. Từ khoá tìm ảnh (EN): sandstone rock sample layers
+image.alt.en: A yellow-brown rock
+image.alt.vi: Hòn đá màu vàng nâu
+
+#### option w3_marble
+correct: false
+feedback.en: Marble crystals fit tightly. A water drop stays round.
+feedback.vi: Tinh thể cẩm thạch khít chặt. Giọt nước nằm tròn trên mặt.
+label.en: marble
+label.vi: đá cẩm thạch
+image.brief: Dùng lại hình `marble` ở bài `da-va-dat/da-nao-cung-hon`. Từ khoá tìm ảnh (EN): white marble rock sample
+image.alt.en: A white sparkly rock
+image.alt.vi: Hòn đá trắng lấp lánh
+
+#### option w3_granite
+correct: false
+feedback.en: Granite has almost no gaps. Water stays on top.
+feedback.vi: Đá hoa cương gần như không có khe. Nước đọng lại ở trên.
+label.en: granite
+label.vi: đá hoa cương
+image.brief: Dùng lại hình `granite` ở bài `da-va-dat/nhin-ky-cac-loai-da`. Từ khoá tìm ảnh (EN): granite rock sample
+image.alt.en: A grey rock
+image.alt.vi: Hòn đá màu xám
 
 ## Học
 
@@ -242,96 +269,84 @@ term_keys: groundwater, soak, spring
 
 ## Chơi
 
-> "Tìm nước từ dưới lòng đất trồi lên". Bé chọn hai thứ: một mạch nước, một ốc đảo. Nước mưa đọng trên mặt đất (vũng nước, mưa vừa rơi) là nhóm `limit`: nước đó chưa thấm xuống. Trò chơi dùng ngay ý chính ba và phân biệt với nước mưa trên mặt đất.
-> Cả kệ là ảnh chụp (sáu ảnh: ba mới `tray_seep`, `tray_spring_pool`, `tray_oasis2`; hai dùng lại; một là ảnh ô Học của bài).
+> SK-080 đợt 1 (content-editor 29/11 chiều, nháp AI): ráp hình `arrange_board` `stack` "Các tầng dưới chân em". Bốn tầng có nhãn (Mặt đất · Lớp đất · Tầng nước ngầm · Lớp đá), không ô mốc, bốn thẻ bé đặt, mỗi thẻ là một thứ ở trong tầng đó. Nền là hình giấy cắt `nuoc-ngam.svg` của designer (`design/play-ui/export/arrange-bg/`). Bậc 3 theo lộ trình `_topic.md` (`stack` có nhãn tầng). Thay khay `build_tray` cũ (SK-078).
+> Trò chơi dùng ngay ý chính một (nước mưa thấm xuống) và hai (dưới sâu, nước ngầm lấp đầy lớp cát; dưới cùng là đá). Thứ tự ô là từ trên xuống (luật T2 của SK-080).
+> **Nhãn tầng không lộ đáp án:** thẻ tầng ba là "cát ướt" (không phải "nước ngầm"), nên nhãn "Tầng nước ngầm" là điều bé phải nối (nước ngầm nằm trong cát), không phải ghép chữ. Thẻ tầng bốn "Đá gốc" có chữ "đá" như nhãn "Lớp đá": chỗ dễ nhất của bảng, giữ vì tầng đá là mốc dưới cùng của nền; PM thấy dễ quá thì đổi nhãn tầng bốn thành "Dưới cùng".
+> Bốn thẻ là ảnh chụp (một kiểu): ba ảnh dùng lại, **một ảnh mới cần tìm** (cát ướt, `arrange_wet_sand`). Không dùng ảnh hồ, hang cho tầng nước ngầm (đúng câu q6, `groundwater_is_underground_lake`).
+> Bỏ khay cũ: ảnh gốc `tray_seep` chuyển sang thẻ `q2_groundwater` (chỗ dùng lại duy nhất); `tray_spring_pool`, `tray_oasis2` (ảnh mới, chỉ ở khay) bỏ, grep 29/11 không bài nào trỏ; `tray_puddle`, `tray_rain`, `tray_oasis` là "Dùng lại hình". Ý "nước mưa trên mặt đất khác nước từ dưới đất lên" (nhóm `limit` cũ) đã có ở câu q1 (vũng nước là lựa chọn sai).
+> [CẦN KIỂM] Nền `nuoc-ngam.svg` vẽ tầng đá là đá liền, không thấm (mô hình đơn giản, designer ghi ở SK-080); ô Học `explore_groundwater` lại nói "khe nứt trong đá cũng chứa nước ngầm" (ví dụ hai). Bảng không có thẻ nào nói đá không chứa nước (thẻ "Đá gốc" chỉ gọi tên); người duyệt chuyên môn xem nền có cần vài khe đá có nước cho khớp ô Học không.
 
-### tray
-id: 8d6d6ae6-dbbc-4032-82e9-cfd4be502f06
-type: build_tray
+### arrange
+id: 79677b9d-2ac6-4854-bcb8-ecfe026506c9
+type: arrange_board
 version: 1
-prompt.en: Find water that comes up from underground
-prompt.vi: Tìm nước từ dưới lòng đất trồi lên
-capacity: 2
-success_when: all_required_and_no_limit
-messages.start.en: Pick a spring and an oasis.
-messages.start.vi: Em chọn một mạch nước và một ốc đảo nhé.
-messages.full.en: No more room! Tap one to take it off.
-messages.full.vi: Hết chỗ rồi! Em chạm vào để bỏ ra nhé.
-messages.balanced.en: Great! Both get their water from underground.
-messages.balanced.vi: Tuyệt! Cả hai đều có nước từ dưới lòng đất.
-messages.has_limited.en: This is rainwater lying on top of the ground.
-messages.has_limited.vi: Đây là nước mưa đọng trên mặt đất.
-messages.missing.tray_spring_group.en: You still need a spring.
-messages.missing.tray_spring_group.vi: Em còn thiếu một mạch nước.
-messages.missing.tray_oasis_group.en: You still need an oasis.
-messages.missing.tray_oasis_group.vi: Em còn thiếu một ốc đảo.
+layout: stack
+prompt.en: What is in each layer under the ground?
+prompt.vi: Mỗi tầng dưới mặt đất có gì?
+background_image.brief: [hình vẽ] Nền giấy cắt style E tầng nước ngầm của designer (SK-080 đợt 0, `design/play-ui/export/arrange-bg/nuoc-ngam.svg`): bốn tầng cao bằng nhau, từ trên xuống mặt đất có cỏ, cây và mây mưa nhỏ; lớp đất có rễ, giun, cục đất; tầng cát sỏi có nước lấp kẽ; đá liền. Khung 5:6; không chữ, không mũi tên, không người.
+background_image.alt.en: Layers under the ground, from grass down to rock
+background_image.alt.vi: Các tầng dưới mặt đất, từ cỏ xuống tới đá
+messages.start.en: Put each card in its layer, top to bottom.
+messages.start.vi: Em đặt mỗi thẻ vào đúng tầng, từ trên xuống dưới.
+messages.done.en: Great! Rain soaks down and fills the wet sand.
+messages.done.vi: Tuyệt! Nước mưa thấm xuống, lấp đầy lớp cát ướt.
 
-#### group tray_spring_group
-label.en: Springs
-label.vi: Mạch nước
-color: gi_dong
-role: required
+#### slot arrange_s1
+answer: arrange_rain
+label.en: Ground
+label.vi: Mặt đất
 
-#### group tray_oasis_group
-label.en: Oases
-label.vi: Ốc đảo
-color: nau_dat
-role: required
+#### slot arrange_s2
+answer: arrange_roots
+label.en: Soil
+label.vi: Lớp đất
 
-#### group tray_rain_group
-label.en: Rain on top
-label.vi: Nước mưa trên mặt đất
-color: cham
-role: limit
-> Dòng điều kiện sẽ là "Cần đủ Mạch nước, Ốc đảo · Nước mưa trên mặt đất".
+#### slot arrange_s3
+answer: arrange_wet_sand
+label.en: Groundwater layer
+label.vi: Tầng nước ngầm
 
-#### item tray_seep
-label.en: Water from a rock
-label.vi: Nước rỉ ra từ đá
-group: tray_spring_group
-image.brief: [ảnh] Nước mạch rỉ ra dưới một gờ đá, chảy vào một vũng nước nhỏ (designer sửa theo tester vòng 2, 25/11, đã chọn `Lost Maples Spring 2022.jpg`, CC BY 4.0, Larry D. Moore; cắt vuông; thay ảnh Cave Spring dùng chung với bài 1 vì ở cỡ thẻ không thấy nước); nước phải tự chảy ra, không ống, vòi, máng, bể xây (luật ảnh 9); không người, tay, chữ. Thẻ `q2_groundwater` dùng lại. Từ khoá tìm ảnh (EN): natural spring water trickling from rock into pool
-image.alt.en: Spring water trickling from under a rock into a pool
-image.alt.vi: Nước mạch rỉ ra dưới tảng đá, chảy vào vũng nước
+#### slot arrange_s4
+answer: arrange_bedrock
+label.en: Rock
+label.vi: Lớp đá
 
-#### item tray_puddle
-label.en: Puddle after rain
-label.vi: Vũng nước sau mưa
-group: tray_rain_group
-image.brief: Dùng lại hình `tray_puddle` ở bài `da-va-dat/duoi-lop-dat-la-gi`. Từ khoá tìm ảnh (EN): puddle on dirt path
-image.alt.en: A puddle on a flat dirt path
-image.alt.vi: Vũng nước trên đường đất phẳng
-
-#### item tray_oasis
-label.en: Desert oasis
-label.vi: Ốc đảo sa mạc
-group: tray_oasis_group
-image.brief: Dùng lại hình `explore_oasis`. Từ khoá tìm ảnh (EN): oasis Sahara palm trees pool dunes
-image.alt.en: A pool with palm trees and reeds below sand dunes
-image.alt.vi: Hồ nước có cây cọ, lau sậy dưới đồi cát cao
-
-#### item tray_spring_pool
-label.en: Spring pool
-label.vi: Vũng nước mạch
-group: tray_spring_group
-image.brief: [ảnh] Một hồ mạch nước xanh biếc nhìn qua các thân cây (designer đã chọn `Blautopf in Blaubeuren (3).jpg`, CC0, Immanuel Giel; cùng hồ với `explore_spring`, góc khác; không thấy đáy cát gợn); không người, thuyền, bậc xây, lan can, biển báo, chữ; không phải bể bơi hay hồ nhân tạo. Từ khoá tìm ảnh (EN): spring pool sand boil clear water bottom
-image.alt.en: A clear blue spring pool seen between tree trunks
-image.alt.vi: Hồ mạch nước xanh biếc nhìn qua các thân cây
-
-#### item tray_rain
-label.en: Fresh rain
-label.vi: Mưa vừa rơi
-group: tray_rain_group
+#### card arrange_rain
+label.en: Rain
+label.vi: Nước mưa
 image.brief: Dùng lại hình `tray_rain` ở bài `nuoc-doi-dang/nuoc-bay-hoi`. Từ khoá tìm ảnh (EN): raindrops puddle rings
 image.alt.en: Raindrops falling into a puddle, making rings
 image.alt.vi: Giọt mưa rơi xuống vũng nước thành những vòng tròn
+feedback.en: Where does rain land first?
+feedback.vi: Nước mưa rơi xuống chạm vào đâu trước tiên?
 
-#### item tray_oasis2
-label.en: Palm oasis
-label.vi: Ốc đảo có rừng cọ
-group: tray_oasis_group
-image.brief: [ảnh] Một ốc đảo khác: khóm cọ xanh mọc nhờ mạch nước giữa đồi đá khô sa mạc, chụp ngang tầm (designer đã chọn `49 Palms Oasis (53732413071).jpg`, phạm vi công cộng, NPS Joshua Tree, Mỹ; nước mạch nằm dưới tán cọ, không thấy vũng nước); khác ảnh `explore_oasis`; không nhà, xe, lều, người, đường, chữ. Chỉ ở kệ (từ 25/11, từ `oasis` dùng ảnh thẻ thưởng `oasis_card` có mặt nước). Từ khoá tìm ảnh (EN): oasis palm grove desert from dune
-image.alt.en: A grove of green palm trees among dry, rocky hills
-image.alt.vi: Một khóm cọ xanh giữa đồi đá khô
+#### card arrange_roots
+label.en: Roots
+label.vi: Rễ cây
+image.brief: Dùng lại hình `explore_roots` ở bài `da-va-dat/the-nao-la-dat-tot`. Từ khoá tìm ảnh (EN): plant roots in soil close up
+image.alt.en: Plant roots spreading through soil
+image.alt.vi: Rễ cây len trong đất
+feedback.en: Roots grow just under the grass. Which layer is that?
+feedback.vi: Rễ mọc ngay dưới lớp cỏ. Đó là tầng nào?
+
+#### card arrange_wet_sand
+label.en: Wet sand
+label.vi: Cát ướt
+image.brief: [ảnh] Cát ướt sũng nước nhìn gần: hạt cát to nhỏ sát nhau, nước lấp lánh trong kẽ giữa các hạt, có thể thấy một vũng nước nhỏ rỉ ra ở mép (như một hố nhỏ đào trên bãi cát ven sông, đáy hố đầy nước); không xẻng, không tay, không chân, không người, không vật nhân tạo, không chữ; không phải bãi biển có sóng. Ảnh chụp như ba thẻ kia, crop vuông 1:1. Từ khoá tìm ảnh (EN): wet sand water between grains close up
+image.alt.en: Wet sand with water shining between the grains
+image.alt.vi: Cát ướt, nước lấp lánh giữa các hạt
+feedback.en: Soaked-in rain fills gaps between grains. Where are they?
+feedback.vi: Nước mưa thấm xuống lấp kẽ giữa các hạt. Kẽ ấy ở tầng nào?
+
+#### card arrange_bedrock
+label.en: Bedrock
+label.vi: Đá gốc
+image.brief: Dùng lại hình `q1_bedrock` ở bài `da-va-dat/duoi-lop-dat-la-gi`. Từ khoá tìm ảnh (EN): bedrock surface close up solid rock
+image.alt.en: A dark grey surface of solid rock
+image.alt.vi: Mặt đá xám sẫm liền khối
+feedback.en: Bedrock is solid. Is it close to the grass?
+feedback.vi: Đá gốc rắn chắc. Nó có nằm gần lớp cỏ không?
+> Bốn thẻ bé đặt, trong `arrange_card_count` Discoverer ba tới sáu. `prompt` tám từ, `start` tám từ, `done` chín từ; nhãn tầng một tới hai từ; `feedback` dài nhất chín từ (hai câu). `feedback` hỏi cách nghĩ, không nói tầng đúng. Mọi chữ mới, **cần clip** EN và VI (cả bốn nhãn tầng).
 
 ## Quiz
 
@@ -372,7 +387,7 @@ image.alt.vi: Thác nước đổ xuống vách đá
 correct: true
 label.en: spring
 label.vi: mạch nước
-image.brief: [ảnh] Nước ngầm tuôn ra giữa một sườn dốc phủ rêu, phía trên không có sông, thác (designer sửa theo tester vòng 2, 25/11: cùng ảnh Niagara Springs với `tray_spring` ở bài `song-ho-va-vong-tuan-hoan-nuoc/song-bat-dau-tu-dau`, CC0, Samoht27; mục riêng cắt 5:2; thay ảnh hồ Blautopf vì trông như cái ao, không có manh mối nước từ dưới lên); ảnh chụp như hai lựa chọn kia; không ống, máng, người, chữ. Từ khoá tìm ảnh (EN): natural spring water gushing from mossy hillside
+image.brief: [ảnh] Nước ngầm tuôn ra giữa một sườn dốc phủ rêu, phía trên không có sông, thác (designer sửa theo tester vòng 2, 25/11: cùng ảnh Niagara Springs với `q3_spring` ở bài `song-ho-va-vong-tuan-hoan-nuoc/song-bat-dau-tu-dau`, CC0, Samoht27; mục riêng cắt 5:2; thay ảnh hồ Blautopf vì trông như cái ao, không có manh mối nước từ dưới lên); ảnh chụp như hai lựa chọn kia; không ống, máng, người, chữ. Từ khoá tìm ảnh (EN): natural spring water gushing from mossy hillside
 image.alt.en: Water pouring out of a mossy hillside
 image.alt.vi: Nước tuôn ra từ sườn đồi phủ rêu
 > `alt` không nói "spring", "groundwater", "underground" (không lộ đáp án; TEMPLATE luật khung 3), chỉ tả điều thấy được.
@@ -420,7 +435,7 @@ image.alt.vi: Đại dương xanh thẫm, không thấy đất liền
 #### bank q2_groundwater
 label.en: groundwater
 label.vi: nước ngầm
-image.brief: Dùng lại hình `tray_seep`. Từ khoá tìm ảnh (EN): natural spring water trickling from rock into pool
+image.brief: [ảnh] Nước mạch rỉ ra dưới một gờ đá, chảy vào một vũng nước nhỏ (designer sửa theo tester vòng 2, 25/11, đã chọn `Lost Maples Spring 2022.jpg`, CC BY 4.0, Larry D. Moore; cắt vuông; thay ảnh Cave Spring dùng chung với bài 1 vì ở cỡ thẻ không thấy nước); nước phải tự chảy ra, không ống, vòi, máng, bể xây (luật ảnh 9); không người, tay, chữ. Ảnh gốc ở thẻ này từ 29/11 (trước là món kệ `tray_seep`, khay đã bỏ ở SK-080). Từ khoá tìm ảnh (EN): natural spring water trickling from rock into pool
 image.alt.en: Spring water trickling from under a rock into a pool
 image.alt.vi: Nước mạch rỉ ra dưới tảng đá, chảy vào vũng nước
 
@@ -695,39 +710,40 @@ image.alt.vi: Hồ giữa sa mạc có cây cọ, đồi cát cao phía sau
 
 | Ảnh | Chỗ dùng | Số chỗ |
 | --- | --- | --- |
-| `explore_oasis` | ô Học, kệ `tray_oasis`, hình câu q6 | ba |
+| `explore_oasis` | ô Học, hình câu q6 | hai |
 | `explore_spring` (Blautopf) | ô Học | một |
-| `q1_spring` (Niagara Springs, cùng ảnh bài 1 `tray_spring`) | lựa chọn `q1_spring` | một |
-| `tray_seep` (Lost Maples) | kệ, thẻ `q2_groundwater` | hai |
-| `tray_oasis2` | kệ | một |
+| `q1_spring` (Niagara Springs, cùng ảnh bài 1 `q3_spring`) | lựa chọn `q1_spring` | một |
+| `q2_groundwater` (Lost Maples; ảnh gốc từ 29/11, trước là `tray_seep`) | thẻ `q2_groundwater` | một |
 | `oasis_card` | thẻ thưởng, từ `oasis` | hai |
 | `vocab.spring` (giấy cắt) | từ `spring` (bài 1 cũng dùng) | một |
 | `explore_soak` (giấy cắt) | ô Học, từ `soak` (bản 4:3) | hai |
 | `explore_sponge` (bài 4) | câu w1, hình câu q3 (app ẩn) | hai |
 | `explore_groundwater` (giấy cắt) | ô Học, từ `groundwater` (bản 4:3) | hai |
-| `explore_recall` (mặt đất cát, ảnh mới 25/11) | ô Cát và sét, lựa chọn `q3_sand` | hai |
-| `tray_puddle` | kệ, lựa chọn `q1_puddle` | hai |
-| `tray_rain` | kệ, hình câu q2 (app ẩn) | hai |
+| `explore_recall` (mặt đất cát, ảnh mới 25/11) | ô Cát và sét, lựa chọn `q3_sand`, hình câu w3 (app ẩn, từ 29/11) | ba |
+| `tray_puddle` | lựa chọn `q1_puddle` | một |
+| `tray_rain` (*Nước bay hơi*) | hình câu q2 (app ẩn), thẻ Chơi `arrange_rain` | hai |
+| `tray_sandstone`, `marble`, `granite` (*Đá và đất*) | ba lựa chọn câu w3 (29/11) | một mỗi ảnh |
+| `explore_roots` (*Thế nào là đất tốt*), `q1_bedrock` (*Dưới lớp đất là gì?*) | thẻ Chơi `arrange_roots`, `arrange_bedrock` | một mỗi ảnh |
+| `arrange_wet_sand` (ảnh mới, cần tìm) | thẻ Chơi | một |
+| Nền `nuoc-ngam.svg` (giấy cắt, designer) | `arrange.background_image` | một |
 | Mọi ảnh khác | một chỗ | một |
+
+- **Chơi `arrange_board` (SK-080, 29/11):** bốn thẻ ảnh chụp crop vuông 1:1 (khung `arrange_card`); nền giấy cắt khung 5:6 (khung `arrange_background`), khoá ảnh trong file chọn ảnh là `arrange.background_image`: designer chép `design/play-ui/export/arrange-bg/nuoc-ngam.svg` vào chỗ ảnh của bài (mục `own`, `method: "drawn"`), xuất WebP như mọi hình giấy cắt. Một kiểu hình trên thẻ (ảnh chụp); nền là giấy cắt (ngoại lệ quyết định 5 của SK-080, chỉ cho nền). Ảnh mới cần tìm: `arrange_wet_sand` (cát ướt sũng nước nhìn gần). Ảnh `tray_spring_pool`, `tray_oasis2` không còn dùng ở bài này.
 
 - Trong một lượt quiz (q1 tới q6) không ảnh nào hiện hai lần (luật ảnh 11): hình câu q1, q2, q3 bị app ẩn (mọi lựa chọn có hình); hình câu q5, q6 khác mọi lựa chọn, thẻ.
 - Không ảnh nào vừa là lựa chọn câu này vừa là thẻ câu khác.
 - **Không dùng:** giếng khoan, máy bơm, ống nước, bể xây; ảnh hang có người, thuyền, đèn; nhũ đá; suối nước nóng, mạch nước phun; ảnh xê-nốt có người bơi; nước bẩn, rác; bản đồ, ảnh vệ tinh.
-- **Màu:** Học: Cát và sét `vang_hoe`, Thấm xuống `cham`, Nước ngầm `gi_dong`, Mạch nước `do_son`, Ốc đảo `nau_dat`. Chơi: Mạch nước `gi_dong`, Ốc đảo `nau_dat`, nhóm `limit` Nước mưa trên mặt đất `cham`.
+- **Màu:** Học: Cát và sét `vang_hoe`, Thấm xuống `cham`, Nước ngầm `gi_dong`, Mạch nước `do_son`, Ốc đảo `nau_dat`. Chơi: bảng `arrange_board` không dùng màu nhóm.
 
 ## Ghi chú cho dev
 
 - **Block và format:**
   - Học: `explore_groups` (`explore`, năm nhóm), `word_list` (`new_words`, ba từ core: groundwater, soak, spring).
-  - Chơi: `build_tray` (`tray`): hai chỗ, hai nhóm `required` mỗi nhóm hai món, một nhóm `limit` hai món, sáu món.
-  - Khởi động: `true_false` (w1 Sai, `recall_from.lesson: song-ho-va-vong-tuan-hoan-nuoc/ho-dam-va-vung-ngap-nuoc`; w2 Đúng, `recall_from.lesson: nuoc-doi-dang/khong-khi-o-quanh-ta`; w3 Sai, `recall_from.lesson: da-va-dat/da-nao-tham-nuoc`). DOK 1.
+  - Chơi (SK-080, 29/11): `arrange_board` (`arrange`), `layout: stack`, bốn ô có `label` (tầng), không `fixed`, bốn thẻ bé đặt, `background_image` (nền `nuoc-ngam.svg`). Discoverer `check_all`. `thinking_tool: layer` ở frontmatter.
+  - Khởi động: w1, w2 `true_false` (w1 Sai, `recall_from.lesson: song-ho-va-vong-tuan-hoan-nuoc/ho-dam-va-vung-ngap-nuoc`; w2 Đúng, `recall_from.lesson: nuoc-doi-dang/khong-khi-o-quanh-ta`); w3 `single_choice` ba lựa chọn (`recall_from.lesson: da-va-dat/da-nao-tham-nuoc`). DOK 1.
   - Quiz: `single_choice` (q1, ba lựa chọn), `fill_blank_bank` (q2), `multi_choice` (q3, bốn lựa chọn, hai đúng), `order_sequence` (q4, bốn thẻ), `true_false` (q5 Đúng; q6 **Đúng**, `speaker: na`, `misconception: groundwater_is_underground_lake`). Năm format. DOK 1, 1, 2, 2, 2, 3.
 - **Tham chiếu:** câu w1 trỏ bài 4 của chủ đề: chạy `ids` cho bài 4 trước bài này. Bài 6 (câu w1, `explore_soak`) và bài 7 (câu w3, `explore_oasis`) dùng lại hình bài này.
-- **Màn Chơi, ví dụ để kiểm:**
-  - chạm Nước rỉ ra từ đá, Ốc đảo sa mạc → đạt;
-  - chạm Vũng nước sau mưa → `has_limited`;
-  - chạm Vũng nước mạch, Nước rỉ ra từ đá → `missing.tray_oasis_group` và đầy chỗ; chạm Ốc đảo có rừng cọ → `full`; bỏ Vũng nước mạch, đặt Ốc đảo có rừng cọ → đạt.
-- **Dòng điều kiện màn Chơi:** "Cần đủ Mạch nước, Ốc đảo · Nước mưa trên mặt đất".
+- **Màn Chơi, ví dụ để kiểm (SK-080, tiêu chí iPhone 16 của ticket):** đặt Nước mưa ở Mặt đất, Cát ướt ở Lớp đất, Rễ cây ở Tầng nước ngầm, Đá gốc ở Lớp đá; trước khi chấm đổi chỗ được (kéo Rễ cây sang Lớp đất, Cát ướt bị đẩy về kho). Bản sai trên, kiểm tra lần một → Mặt đất và Lớp đá khoá, Cát ướt và Rễ cây về kho; đặt lại → lần hai đúng hết → `done`, +10 XP. VoiceOver ô trống đọc nhãn tầng ("Ô trống: Tầng nước ngầm").
 - **Số từ EN trên một màn:** Học khoảng ba mươi chín từ (mục tiêu mười, hướng dẫn ba, năm nhãn tám, câu dài nhất mười ba ở ô Nước ngầm (hai câu chín và bốn), ô Từ mới khoảng năm), hơi quá ba mươi như #7 tới #9 (SK-065 Quyết định PM 2). Quiz nhiều chữ nhất: q6 (khoảng hai mươi hai), q3 (câu hỏi bảy, hướng dẫn năm, bốn nhãn bảy).
 - **Từ EN có thể ngoài Starters/Movers:** groundwater, soak, spring (mạch nước), oasis, oases, well, seep, trickle, layer, gap, grain, pebbles, clay, granite, sandstone, chalk, limestone, bedrock, Sahara, Alps.
 - **Giọng đọc:** chuỗi VI không chữ số, không ký hiệu, không dấu "—". Nghe thử VI "nước ngầm", "mạch nước", "ốc đảo", "Xa-ha-ra", "An-pơ", "sa thạch", "đá hoa cương", "sỏi cuội", "Na chưa đúng". Nghe thử EN "groundwater", "oases", "spring" (không đọc nhầm sang nghĩa mùa xuân không quan trọng, chỉ cần đúng âm).

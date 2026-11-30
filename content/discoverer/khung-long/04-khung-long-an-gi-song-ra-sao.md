@@ -244,75 +244,51 @@ term_keys: herbivore, carnivore, nest, hatch
 
 ## Chơi
 
-> Trò "Manh mối của khủng long ăn thực vật". Bé chọn hình từ kệ vào ba chỗ. Đạt khi có đủ ba manh mối của khủng long ăn thực vật (một loại răng, một món thức ăn, một cách tự vệ) và không có manh mối nào của khủng long ăn thịt. Chạm hình đã chọn để bỏ ra.
-> Trò chơi dùng ngay bốn ô Học, nhưng bé phải tự xếp từng hình vào đúng nhóm. Đây là bước sửa thứ hai của `all_dinosaurs_ate_meat`: bé tự gom bằng chứng cho thấy có khủng long ăn thực vật, rồi câu q5 và q6 hỏi lại.
-> Bẫy có chủ ý, mỗi bẫy ứng với một nhóm bắt buộc:
-> - răng nhọn và cong của khủng long bạo chúa cũng là một chiếc răng, bé chọn vì thấy "răng" mà không xem răng kiểu gì;
-> - con cá và con thằn lằn nhỏ cũng là thức ăn, nhưng là thức ăn của khủng long ăn thịt.
->
-> Lệch bảng kế hoạch: món bẫy "miếng thịt" đổi thành "con thằn lằn nhỏ". Lý do:
-> - mọi món thức ăn trên kệ là vật có từ thời khủng long (dương xỉ, vạn tuế, cá, thằn lằn); miếng thịt ở chợ thì không;
-> - ảnh miếng thịt sống dễ thành hình có máu (Quy ước hình, mục sáu);
-> - bé phải tự suy "ăn con vật là ăn thịt", hợp bài vận dụng hơn;
-> - khớp bộ lựa chọn của câu w1 bài năm ("dương xỉ, con cá, con thằn lằn nhỏ"), nên bài năm dùng lại được ba hình của câu q3 bài này.
->
-> Vì sao là `build_tray`: ở phần Chơi, schema v1 và app 0.1.0 chỉ có block này. Lời nhắn không gọi tên vật chứa. Khi thiếu nhiều nhóm, lời nhắc theo thứ tự các `#### group`: răng, thức ăn, cách tự vệ.
+> Xếp vào hai giỏ cùng lúc (`sort_into_groups`, SK-079, 29/11, nháp AI; thay khay `build_tray` đã bỏ ở SK-078). **Chia giỏ lại** theo bảng rà SK-079: hình dạng kiến thức của bài là so sánh hai loại khủng long (`all_dinosaurs_ate_meat`), nên hai giỏ "Plant-eaters" · "Ăn thực vật" (năm thẻ: răng dẹt, răng như bút chì, dương xỉ, vạn tuế, đuôi chuỳ) và "Meat-eaters" · "Ăn thịt" (ba thẻ: răng nhọn và cong, con cá, con thằn lằn nhỏ). Tám thẻ (trần Discoverer). Thẻ sai không vào giỏ; xếp hết tám thẻ là xong.
+> - Trò chơi dùng ngay ba ô Học giữa (ăn thực vật, ăn thịt, cách tự vệ), và là bước sửa thứ hai của `all_dinosaurs_ate_meat`: bé tự xếp manh mối cho thấy có nhiều khủng long ăn thực vật, rồi câu q5 và q6 hỏi lại. **Nhóm `limit` cũ thành giỏ thật** (PM chốt qua đêm, Duy xem lại): manh mối của khủng long ăn thịt là nửa kia của phép so sánh, không còn là bẫy. Không còn món bẫy.
+> - Mỗi cặp vẫn bắt bé nhìn kỹ: răng nhọn và cong cũng là răng (bé phải xem răng kiểu gì); con cá, con thằn lằn cũng là thức ăn, nhưng là thức ăn của khủng long ăn thịt.
+> - Bỏ hai thẻ để tổng là tám (bảng rà: 7 + 3, bớt còn 8): "Footprints of a herd" (`tray_herd_tracks`, chỉ cắt lại ảnh ô Học `explore_safe`; dấu chân đi theo đàn cho biết cách sống, không cho biết ăn gì, và ý đàn đã có ở câu q4) và "Three horns" (`tray_horns`; giữ đuôi chuỳ làm thẻ tự vệ, vì sừng có lại ở ví dụ ô "Cách tự vệ", câu q5 có mô hình khủng long ba sừng). Hai khoá không bài nào khác trỏ tới.
+> - Giữ lệch bảng kế hoạch từ trước: thức ăn của khủng long ăn thịt là "con thằn lằn nhỏ", không phải "miếng thịt" (mọi thức ăn trên kệ là vật có từ thời khủng long; tránh ảnh thịt sống; khớp câu w1 bài năm).
+> - Nhãn thẻ giữ nguyên (không thẻ nào có tên giỏ).
+> - Ảnh giỏ: "Ăn thực vật" lấy ảnh ô Học `explore_plants` (hộp sọ khủng long cổ dài; ảnh riêng, khác ảnh thẻ răng như bút chì). "Ăn thịt": ảnh ô Học `explore_meat` đã dùng bốn chỗ trong bài (ô Học, q2_sharp, câu q6, từ `carnivore`), nên lấy bộ xương khủng long bạo chúa `t_rex` của bài một (không giống thẻ răng). Không trùng ảnh thẻ.
 
 ### tray
 id: 124f354c-5a8a-4c88-8ece-f3480bf65a0f
-type: build_tray
+type: sort_into_groups
 version: 1
-prompt.en: Find the plant-eater clues
-prompt.vi: Tìm manh mối của khủng long ăn thực vật
-capacity: 3
-success_when: all_required_and_no_limit
-messages.start.en: Find three plant-eater clues: teeth, food, staying safe.
-messages.start.vi: Em tìm ba manh mối: răng, thức ăn, cách tự vệ nhé.
-> SK-044 (14/11, A2): câu VI cũ mười chín tiếng, nay mười hai; "của khủng long ăn thực vật" đã có ở lệnh của trò chơi.
-messages.full.en: No more room! Tap one to take it off.
-messages.full.vi: Hết chỗ rồi! Em chạm vào để bỏ ra nhé.
-messages.balanced.en: Great! These clues show how plant-eaters lived.
-messages.balanced.vi: Tuyệt! Những manh mối này cho biết khủng long ăn thực vật sống ra sao.
-messages.has_limited.en: That is a meat-eater clue.
-messages.has_limited.vi: Đó là manh mối của khủng long ăn thịt.
-> SK-072 (25/11): bỏ vế "Tap it to take it off." · "Em chạm vào để bỏ ra nhé." Món sai giờ không vào khay, nên không có gì để bỏ ra. Sinh lại hai clip.
-messages.missing.tray_teeth.en: You still need plant-eater teeth.
-messages.missing.tray_teeth.vi: Em còn thiếu răng của khủng long ăn thực vật.
-messages.missing.tray_food.en: You still need a plant to eat.
-messages.missing.tray_food.vi: Em còn thiếu một loại cây làm thức ăn.
-messages.missing.tray_safe.en: You still need a way to stay safe.
-messages.missing.tray_safe.vi: Em còn thiếu một cách tự vệ.
-> Lời nhắn thiếu nhóm nói theo đặc điểm ("plant-eater teeth", "a plant to eat"), không dùng "Add" hay "Thêm", vì ba chỗ có thể đã đầy khi còn thiếu nhóm.
+prompt.en: Sort the clues: plant-eater or meat-eater?
+prompt.vi: Em xếp manh mối: khủng long ăn thực vật hay ăn thịt?
+messages.start.en: Look at each clue. Which dinosaur does it fit?
+messages.start.vi: Em xem từng manh mối. Manh mối hợp với khủng long nào?
+messages.done.en: Great! Clues show what each dinosaur ate.
+messages.done.vi: Tuyệt! Manh mối cho biết mỗi loài khủng long ăn gì.
+> `prompt` sáu từ, `start` hai câu bốn và năm từ, `done` bảy từ. `done` là chữ mới: `balanced` cũ ("These clues show how plant-eaters lived.") chỉ nói về khủng long ăn thực vật, nay giỏ có cả hai loại. **Chạy lại `tts`** cho `prompt`, `start`, `done`.
+> Bỏ `capacity`, `success_when`, `messages.full`, `messages.has_limited`, `messages.missing.*`. Ba nhóm cũ `tray_teeth`, `tray_food`, `tray_safe` gộp thành `tray_plants`; nhóm `tray_meat` bỏ `role: limit`, đổi nhãn, thành giỏ.
 
-#### group tray_teeth
-label.en: Teeth
-label.vi: Răng
-color: cham
-role: required
-
-#### group tray_food
-label.en: Food
-label.vi: Thức ăn
+#### group tray_plants
+label.en: Plant-eaters
+label.vi: Ăn thực vật
 color: gi_dong
-role: required
-
-#### group tray_safe
-label.en: Staying safe
-label.vi: Cách tự vệ
-color: nau_dat
-role: required
+image.brief: Dùng lại hình `explore_plants`. Từ khoá tìm ảnh (EN): Diplodocus skull teeth museum
+image.alt.en: A long-necked dinosaur skull
+image.alt.vi: Hộp sọ khủng long cổ dài
+> Nhãn như ô Học (EN "Plant-eaters"); VI rút "Khủng long ăn thực vật" còn "Ăn thực vật" cho vừa giỏ (trần hai mươi ký tự). `alt` rút so với gốc (bỏ "with pencil-like teeth" · "có răng như bút chì"), để VoiceOver không đọc trùng nhãn thẻ "Pencil-like teeth". Màu lá tre như ô Học.
 
 #### group tray_meat
-label.en: Not plant-eater clues
-label.vi: Không phải của khủng long ăn thực vật
+label.en: Meat-eaters
+label.vi: Ăn thịt
 color: do_son
-role: limit
-> Rà chéo 9/11: đổi từ "Meat-eater clues" · "Manh mối của khủng long ăn thịt" theo luật nhãn `limit` của cả chủ đề (`_topic.md`, mục "Khi soạn năm bài"). Nhãn có "Not" · "Không", nên dòng điều kiện "Cần đủ Răng, Thức ăn, Cách tự vệ · Không phải của khủng long ăn thực vật" không bị đọc thành một điều kiện cần có. Nhãn vẫn gọi tên loại, không gọi tên món bẫy. `messages.has_limited` ("That is a meat-eater clue." · "Đó là manh mối của khủng long ăn thịt.") giữ nguyên: nói lý do món đó không phải của khủng long ăn thực vật, cùng ý với nhãn.
+image.brief: Dùng lại hình `t_rex` ở bài `khung-long/trai-dat-rat-lau-ve-truoc`. Từ khoá tìm ảnh (EN): Tyrannosaurus rex skeleton museum mount side view horizontal posture
+image.alt.en: A T. rex skeleton in a museum
+image.alt.vi: Bộ xương khủng long bạo chúa trong bảo tàng
+> Khoá giữ `tray_meat`; nhãn đổi từ "Not plant-eater clues" · "Không phải của khủng long ăn thực vật" sang tên ô Học (VI rút như giỏ kia). Màu đỏ son như ô Học. `alt` chép đúng gốc.
 
 #### item tray_flat_teeth
 label.en: Flat teeth
 label.vi: Răng dẹt
-group: tray_teeth
+group: tray_plants
+feedback.en: Flat teeth grind. What do they grind up?
+feedback.vi: Răng dẹt dùng để nghiền. Nghiền thứ gì?
 image.brief: [ảnh] Hàng răng hoá thạch của khủng long mỏ vịt (Edmontosaurus) xếp sát nhau thành một mặt nghiền dẹt, ảnh màu chụp gần, cắt từ một ô hình trong bài báo khoa học; có thể còn chữ cái nhỏ hoặc vạch tỉ lệ ở mép, không đọc được ở cỡ ô; không có người. Câu q2 (lựa chọn q2_flat) cắt riêng từ ảnh này. Từ khoá tìm ảnh (EN): hadrosaur dental battery fossil teeth close up
 image.alt.en: A fossil jaw with many flat teeth
 image.alt.vi: Hàm hoá thạch có nhiều răng dẹt
@@ -321,7 +297,9 @@ image.alt.vi: Hàm hoá thạch có nhiều răng dẹt
 #### item tray_fern
 label.en: Fern
 label.vi: Dương xỉ
-group: tray_food
+group: tray_plants
+feedback.en: Which dinosaurs chewed leaves like these?
+feedback.vi: Khủng long nào nhai lá như thế này?
 image.brief: Dùng lại hình `trai-dat-rat-lau-ve-truoc/tray_fern`
 image.alt.en: A green fern
 image.alt.vi: Cây dương xỉ xanh
@@ -330,22 +308,18 @@ image.alt.vi: Cây dương xỉ xanh
 label.en: Sharp, curved tooth
 label.vi: Răng nhọn và cong
 group: tray_meat
+feedback.en: Sharp, curved teeth grip and tear. Tear what?
+feedback.vi: Răng nhọn và cong để giữ và xé. Xé gì?
 image.brief: [ảnh] Một chiếc răng hoá thạch của khủng long bạo chúa trên nền trắng trơn, chụp ngang: răng to, cong như quả chuối, đầu nhọn, thấy cả phần chân răng; mép răng cưa khó thấy ở cỡ nhỏ; đã cắt bỏ thước tỉ lệ và chiếc răng nhỏ bên dưới; không có tay người, không có chữ. Từ khoá tìm ảnh (EN): Tyrannosaurus rex tooth fossil isolated
 image.alt.en: A sharp, curved T. rex tooth
 image.alt.vi: Răng nhọn và cong của khủng long bạo chúa
-
-#### item tray_horns
-label.en: Three horns
-label.vi: Ba chiếc sừng
-group: tray_safe
-image.brief: [ảnh] Bản đúc hộp sọ khủng long ba sừng (bảo tàng Smithsonian) trên nền trắng, nhìn chéo phía trước, thấy rõ hai sừng dài trên mắt, một sừng ngắn trên mũi và diềm cổ; không có người, không có chữ. Từ khoá tìm ảnh (EN): Triceratops skull cast horns three quarter view
-image.alt.en: A Triceratops skull with three horns
-image.alt.vi: Hộp sọ khủng long ba sừng
 
 #### item tray_fish
 label.en: Fish
 label.vi: Con cá
 group: tray_meat
+feedback.en: Which teeth could catch a slippery fish?
+feedback.vi: Răng nào giữ được con cá trơn?
 image.brief: Dùng lại hình `khung-long-la-gi/q1_fish`
 image.alt.en: A fish
 image.alt.vi: Một con cá
@@ -354,7 +328,9 @@ image.alt.vi: Một con cá
 #### item tray_pencil_teeth
 label.en: Pencil-like teeth
 label.vi: Răng như bút chì
-group: tray_teeth
+group: tray_plants
+feedback.en: Teeth like pencils strip things. What do they strip?
+feedback.vi: Răng như bút chì để tuốt. Tuốt thứ gì?
 image.brief: [ảnh] Một hàng răng hoá thạch của khủng long cổ dài (Diplodocus) còn gắn trong đá, mỗi chiếc thẳng, mảnh như bút chì; đã cắt bỏ dải nhãn chữ phía trên; không có người. Ảnh riêng, rõ hình bút chì hơn bản cắt từ hộp sọ ở ô explore_plants như brief đầu; lựa chọn q2_pencil cắt riêng từ ảnh này. Từ khoá tìm ảnh (EN): Diplodocus teeth fossil in rock
 image.alt.en: Fossil teeth shaped like pencils
 image.alt.vi: Răng hoá thạch hình như bút chì
@@ -362,7 +338,9 @@ image.alt.vi: Răng hoá thạch hình như bút chì
 #### item tray_tail_club
 label.en: Tail club
 label.vi: Đuôi chuỳ
-group: tray_safe
+group: tray_plants
+feedback.en: This club kept it safe. Safe from whom?
+feedback.vi: Đuôi chuỳ giúp nó tự vệ. Tự vệ trước con nào?
 image.brief: [ảnh] Đuôi chuỳ hoá thạch của khủng long bọc giáp (Euoplocephalus): khối xương tròn to ở cuối đoạn đuôi, đặt trên giá trong tủ bảo tàng; đã cắt bỏ tấm nhãn xanh bên trái; không có người, không có chữ. Từ khoá tìm ảnh (EN): Euoplocephalus tail club fossil museum
 image.alt.en: A fossil tail club
 image.alt.vi: Đuôi chuỳ hoá thạch
@@ -372,6 +350,8 @@ image.alt.vi: Đuôi chuỳ hoá thạch
 label.en: Small lizard
 label.vi: Con thằn lằn nhỏ
 group: tray_meat
+feedback.en: Which dinosaurs would chase a lizard?
+feedback.vi: Khủng long nào sẽ đuổi bắt thằn lằn?
 image.brief: Dùng lại hình `khung-long-la-gi/w3_lizard`
 image.alt.en: A small lizard on a rock
 image.alt.vi: Con thằn lằn nhỏ trên tảng đá
@@ -380,18 +360,13 @@ image.alt.vi: Con thằn lằn nhỏ trên tảng đá
 #### item tray_cycad
 label.en: Cycad
 label.vi: Cây vạn tuế
-group: tray_food
+group: tray_plants
+feedback.en: Could sharp teeth or flat teeth chew this?
+feedback.vi: Răng nhọn hay răng dẹt nhai được cây này?
 image.brief: Dùng lại hình `trai-dat-rat-lau-ve-truoc/tray_cycad`
 image.alt.en: A cycad plant
 image.alt.vi: Cây vạn tuế
-
-#### item tray_herd_tracks
-label.en: Footprints of a herd
-label.vi: Dấu chân cả đàn
-group: tray_safe
-image.brief: Dùng lại hình `khung-long-an-gi-song-ra-sao/explore_safe`, cắt khung vuông vẫn thấy ít nhất bốn đường dấu chân song song, không có mũi tên, không có chữ
-image.alt.en: Many dinosaur footprints going one way
-image.alt.vi: Nhiều dấu chân khủng long đi cùng một hướng
+> `feedback` tám thẻ sáu tới chín từ EN, không có chữ của nhãn giỏ ("plant", "meat", "eat"; VI "ăn", "thực vật", "thịt"), chỉ trỏ cách nghĩ: răng dùng để làm gì, ai nhai lá, ai đuổi bắt con vật, tự vệ trước ai.
 
 ## Quiz
 
@@ -790,20 +765,32 @@ image.alt.vi: Trứng khủng long hoá thạch nằm trong đá
   - không có người và khủng long còn sống trong cùng một hình. Ảnh mô hình ở công viên phải không có khách;
   - không máu, không cảnh săn mồi, không xác con vật. Con cá là cá còn sống đang bơi (hình q1_fish bài hai), không bày như món ăn;
   - hộp sọ và mô hình khủng long bạo chúa chụp ngang, không há miệng gầm về phía người xem.
-- **Kệ Chơi, mười hình cùng khung vuông, mỗi hình một vật:**
+- **Kệ Chơi, mười hình cùng khung vuông, mỗi hình một vật** (SK-079: còn tám thẻ, bỏ `tray_horns`, `tray_herd_tracks`):
   - hai loại răng (dẹt, như bút chì) và chiếc răng nhọn cong phải khác nhau rõ bằng mắt: một mặt nhiều răng nhỏ sát nhau; một hàng răng thẳng, mảnh; một chiếc răng to, cong như quả chuối;
   - dương xỉ, vạn tuế là ảnh cây ngày nay; cá, thằn lằn cũng là ảnh con vật ngày nay. Bốn món này cùng kiểu chụp để bé không xếp theo kiểu "cây hay con";
-  - ba món tự vệ là hoá thạch hoặc ảnh trên đá: hộp sọ ba sừng, đuôi chuỳ, bãi dấu chân.
+  - món tự vệ còn đuôi chuỳ hoá thạch.
+- **Màn giỏ (SK-079):** hai giỏ, tám thẻ (kệ ba hàng, spec designer). Ảnh giỏ: "Ăn thực vật" ô Học `explore_plants` (hộp sọ khủng long cổ dài); "Ăn thịt" bộ xương khủng long bạo chúa `t_rex` bài một (ô Học `explore_meat` đã bốn chỗ). Không trùng ảnh thẻ, không ảnh mới. Mục chọn ảnh `tray.tray_horns`, `tray.tray_herd_tracks` không còn chỗ trỏ (designer bỏ được; `tray_herd_tracks` chỉ là bản cắt của `explore_safe`).
+- **Số chỗ dùng mỗi ảnh trong bài** (luật 7 tối đa ba chỗ; SK-079, dự kiến theo brief, chốt sau khi chạy `images check`):
+
+  | Ảnh (gốc) | Chỗ dùng trong bài | Số chỗ |
+  | --- | --- | --- |
+  | `explore_meat` hộp sọ khủng long bạo chúa | ô Học, q2_sharp (cắt cận), câu q6, từ `carnivore` | 4 (quá ba từ trước, không do giỏ; chuyển SK-077) |
+  | `hoa-thach-ke-chuyen-khung-long/tray_rock_nest` ổ trứng | ô Học `explore_eggs`, q1_nest, từ `nest` | 3 |
+  | `trai-dat-rat-lau-ve-truoc/tray_fern` dương xỉ | thẻ, q3_fern, hình câu q5 | 3 |
+  | `explore_plants` hộp sọ khủng long cổ dài | ô Học, giỏ | 2 |
+  | `tray_flat_teeth`, `tray_pencil_teeth`, `tray_sharp_tooth` | thẻ, và q2_flat, q2_pencil, từ `clue` | 2 mỗi ảnh |
+  | `khung-long-la-gi/q1_fish`, `khung-long-la-gi/w3_lizard` | thẻ, q3_fish, q3_lizard | 2 mỗi ảnh |
+  | `trai-dat-rat-lau-ve-truoc/t_rex`, `tray_cycad`, `tray_tail_club`, `explore_safe` | giỏ, thẻ, thẻ, ô Học | 1 mỗi ảnh |
 - **Ba tranh câu q4** cùng bối cảnh bãi bùn ven hồ, cùng góc nhìn ngang, chỉ khác số con và việc chúng làm. 10/11: designer ghép cả ba từ một tranh CC0 khủng long cổ dài (Brontosaurus) đặt lên nền bãi bùn ven hồ tự vẽ; ổ trứng ở q4_nest do designer vẽ thêm.
 - **Bốn mô hình câu q5** cùng kiểu chụp ngang cả con, ở công viên, nền cây cối tương tự. Hai mô hình dùng lại bài một (khủng long ba sừng `w1_triceratops`, khủng long cổ dài `tray_longneck`); hai mô hình tìm mới (khủng long bạo chúa, khủng long bọc giáp) phải hợp kiểu với hai ảnh đó.
 - **Ảnh cần tìm (mười tám; rà chéo 9/11 ghi mười chín, 10/11 bỏ ảnh quả dừa):**
   - Học, ba: hộp sọ khủng long cổ dài thấy răng (nửa trái `explore_plants`), `explore_meat`, `explore_safe`. `explore_eggs` dùng lại ổ trứng của bài ba; nửa phải `explore_plants` dùng lại dương xỉ, vạn tuế của bài một;
-  - Chơi, bốn: tray_flat_teeth, tray_sharp_tooth, tray_horns, tray_tail_club;
+  - Chơi, bốn: tray_flat_teeth, tray_sharp_tooth, tray_horns, tray_tail_club (SK-079 bỏ `tray_horns`; ảnh giỏ đều dùng lại);
   - Khởi động, không: cả ba câu và ba lựa chọn w1 dùng lại hình bài hai, bài ba;
   - Quiz, chín: q1_pond, q1_leaf, hộp sọ khủng long mỏ vịt (q3), bãi dấu chân thứ hai (q4), ba tranh q4, mô hình khủng long bạo chúa, mô hình khủng long bọc giáp (q5);
   - Từ vựng, hai: hatch, herd;
   - Thưởng, không: thẻ dùng lại nguyên ảnh `tray_rock_egg` của bài ba, không ghép quả dừa (Duy chốt 10/11).
-- **Dùng lại trong bài** (`brief` ghi "Dùng lại hình `khung-long-an-gi-song-ra-sao/<key>`"): SK-033 đổi: explore_plants chỉ còn ảnh hộp sọ, tray_pencil_teeth là ảnh riêng (q2_pencil cắt từ đó), hình câu q5 dùng lại dương xỉ `tray_fern` của bài một; explore_meat (q2_sharp cắt cận đoạn hàm, q6, từ carnivore); explore_safe (tray_herd_tracks, dự phòng cho q4); tray_flat_teeth (q2_flat); tray_sharp_tooth (từ clue); từ `hatch` (hình câu q1).
+- **Dùng lại trong bài** (`brief` ghi "Dùng lại hình `khung-long-an-gi-song-ra-sao/<key>`"): SK-033 đổi: explore_plants chỉ còn ảnh hộp sọ, tray_pencil_teeth là ảnh riêng (q2_pencil cắt từ đó), hình câu q5 dùng lại dương xỉ `tray_fern` của bài một; explore_meat (q2_sharp cắt cận đoạn hàm, q6, từ carnivore); explore_safe (dự phòng cho q4; SK-079 bỏ món `tray_herd_tracks`); explore_plants (giỏ "Ăn thực vật", SK-079); tray_flat_teeth (q2_flat); tray_sharp_tooth (từ clue); từ `hatch` (hình câu q1).
 - **Dùng lại từ bài khác** (bảng hình dùng chung ở `_topic.md`, Quy ước hình mục mười):
   - bài một: dương xỉ `tray_fern` (tray_fern, q3_fern), vạn tuế `tray_cycad` (tray_cycad), mô hình khủng long ba sừng `w1_triceratops` (q5_triceratops, từ herbivore), mô hình khủng long cổ dài `tray_longneck` (q5_long_neck), khủng long đồ chơi `q6` (w1_toy; cùng ảnh với món `tray_toy` bài ba);
   - bài hai: thằn lằn `w3_lizard` (tray_lizard, q3_lizard), cá chép `q1_fish` (tray_fish, q3_fish), tranh thằn lằn bay `tray_pterosaur` (câu w3; SK-033 thay bản cắt nửa trên của `explore_not_dinosaurs`);
@@ -811,39 +798,32 @@ image.alt.vi: Trứng khủng long hoá thạch nằm trong đá
 - **Cho bài năm:** câu w1 bài năm (khủng long cổ dài ăn gì: con cá, dương xỉ, con thằn lằn nhỏ) dùng cùng ba hình gốc với câu q3 bài này.
 - **Màu:**
   - Học: trứng và tổ `vang_hoe`, ăn thực vật `gi_dong`, ăn thịt `do_son`, cách tự vệ `nau_dat`;
-  - Chơi: răng `cham`, thức ăn `gi_dong`, cách tự vệ `nau_dat`, nhóm "Không phải của khủng long ăn thực vật" `do_son` (cùng màu ô Khủng long ăn thịt).
+  - Chơi (giỏ, SK-079): Ăn thực vật `gi_dong`, Ăn thịt `do_son` (cùng màu hai ô Học).
 - **Ý chính** chưa có trường hình trong schema v1. Gợi ý nếu sau này có màn tóm tắt: tổ trứng hoá thạch; răng dẹt cạnh răng nhọn; bãi dấu chân song song.
 
 ## Ghi chú cho dev
 
 - **Block và format:**
   - Học: `explore_groups` (`explore`, bốn nhóm), `word_list` (`new_words`, bốn từ core).
-  - Chơi: `build_tray` (`tray`): ba chỗ, ba nhóm `required`, một nhóm `limit`, mười món (bảy món đúng, ba món bẫy).
+  - Chơi: `sort_into_groups` (`tray`, SK-079): **hai** giỏ cùng lúc (`tray_plants` năm thẻ, `tray_meat` ba thẻ), **tám thẻ**, không món bẫy; giỏ và thẻ có nhãn chữ EN/VI; mọi thẻ có `feedback`. Khoá giỏ `tray_plants` mới (ba nhóm cũ gộp lại).
   - Khởi động: `single_choice` (w1), `true_false` (w2 đáp án Sai, w3 đáp án Đúng); cả ba có hình ở câu, ba lựa chọn của w1 có hình.
   - Quiz: `single_choice` ×4 (q1 đến q4), `multi_choice` (q5), `true_false` (q6, `speaker: na`). Ba format, đều hiện được ở app 0.1.0. Không có `fill_blank_bank` (Duy 9/11).
   - DOK q1 đến q6: 1, 1, 2, 2, 2, 3 (Discoverer 2·3·1). Câu có `misconception`: q6, key `all_dinosaurs_ate_meat`, đáp án Sai.
-  - Luật "chỗ nào cũng có hình" máy chưa kiểm (`image_required: []`); biên tập đã tự kiểm: chín câu (ba Khởi động, sáu Quiz) đều có `image` ở câu hỏi, mười chín lựa chọn đều có `image`, mười món kệ đều có `image`, bốn nhóm Học, sáu từ vựng và thẻ thưởng đều có `image`.
+  - Luật "chỗ nào cũng có hình" máy chưa kiểm (`image_required: []`); biên tập đã tự kiểm: chín câu (ba Khởi động, sáu Quiz) đều có `image` ở câu hỏi, mười chín lựa chọn đều có `image`, tám thẻ và hai giỏ Chơi đều có `image` (SK-079), bốn nhóm Học, sáu từ vựng và thẻ thưởng đều có `image`.
 - **Tham chiếu:**
   - `topic: khung-long` → `topic_id`.
   - w1, w2: `recall_from.lesson: khung-long/hoa-thach-ke-chuyen-khung-long` → `lesson_id` của bài ba. w3: `recall_from.lesson: khung-long/khung-long-la-gi` → `lesson_id` của bài hai. Hai bài đã có id; slug đúng (rà chéo 9/11).
   - `misconception: all_dinosaurs_ate_meat` → `misconception_id` (đã có id trong `_topic.md`).
   - `group:` trỏ nhóm của `tray`; `term_keys` trỏ Từ vựng. Mọi key duy nhất trong bài.
 - **Vị trí đáp án đúng:** hết hiệu lực 15/11 (SK-047, app xáo lựa chọn và kệ Chơi).
-- **Màn Chơi, ví dụ để kiểm** (ưu tiên lời nhắn theo SK-012: balanced, full, has_limited, start, missing):
-  - mở màn, chưa chạm gì → `start`;
-  - chạm Răng dẹt, Dương xỉ, Ba chiếc sừng → đạt (`balanced`);
-  - chạm Răng nhọn và cong → `has_limited`;
-  - chạm Răng dẹt, Răng như bút chì, Cây vạn tuế (đủ ba chỗ, thiếu cách tự vệ) → `missing.tray_safe`;
-  - rồi chạm Đuôi chuỳ → `full`;
-  - bỏ Răng như bút chì ra, đặt Đuôi chuỳ vào → đạt.
-- **Dòng điều kiện màn Chơi** sẽ là "Cần đủ Răng, Thức ăn, Cách tự vệ · Không phải của khủng long ăn thực vật" (rà chéo 9/11 đổi nhãn `limit` sang dạng "Không …"). Nhãn `limit` dài khoảng ba mươi bảy ký tự và giữ liền một khối; nhờ tester xem trên iPhone bề rộng nhỏ nhất, nếu tràn thì báo biên tập rút gọn.
+- **Màn Chơi, ví dụ để kiểm (`sort_into_groups`, SK-079):** mở màn → tự đọc `start`; Con cá vào giỏ "Ăn thực vật" → thẻ trượt về kệ, hiện `feedback` "Which teeth could catch a slippery fish?"; sai lần hai → giỏ "Ăn thịt" sáng; Đuôi chuỳ vào "Ăn thực vật" → thẻ vào giỏ, đọc tên giỏ; xếp hết tám thẻ → `done`, mũi tên sang Quiz. Kệ tám thẻ: ba hàng.
 - **Bộ thẻ `set: dinosaurs`:** ios-dev đã thêm khoá `collectible.set.dinosaurs` "Dinosaur cards" · "Thẻ khủng long" (SK-033, 9/11).
 - **Số từ EN mỗi câu:** mọi câu tối đa mười từ. Dài nhất: mục tiêu (10), giải thích khi đúng của w3 (10), giải thích khi đúng của q4 (10, không tính "Yes!"), câu ví dụ của `clue` (10).
 - **Số từ EN trên một màn** (đếm như bài mẫu: trạng thái nhiều chữ nhất, món ví dụ ở Học không tính):
   - Học khoảng ba mươi lăm từ: mục tiêu 10, hướng dẫn 3, bốn nhãn 7, câu dài nhất 9 (ô Khủng long ăn thịt), ô Từ mới 6. Vượt ba mươi vì có ô thứ tư, như các bài của *Bề mặt Trái Đất*; nếu PM muốn đúng ba mươi, cách nhẹ nhất là bỏ `title` của `word_list` và đổi nhãn "Eggs and nests" thành "Eggs".
   - Khởi động: từ mười bảy (w2) tới khoảng hai mươi sáu từ (w1: câu hỏi 4, ba nhãn 9, giải thích sai 13).
   - Quiz: từ hai mươi ba tới khoảng ba mươi mốt từ. Nhiều nhất là q4 (câu hỏi 8, ba nhãn 12, gợi ý 11) và q6 (câu hỏi 3, hướng dẫn 4, lời Na 9, hai nhãn 2, giải thích đúng 10).
-  - Chơi khoảng năm mươi lăm từ: mười tên món 20, bốn chip 6, dòng điều kiện khoảng 10, lời nhắn dài nhất 11 (`has_limited`), lệnh 4. Vẫn chờ PM chốt cách đếm màn Chơi.
+  - Chơi (giỏ, SK-079) khoảng ba mươi từ: tám tên thẻ 14, hai tên giỏ 2, lời dài nhất 9 (`start`), lệnh 6.
 - **Từ EN có thể ngoài Starters/Movers** (theo trí nhớ của biên tập, cần đối chiếu danh sách Cambridge):
   - từ mới của bài: herbivore, carnivore, nest, hatch, herd, clue;
   - từ đã học ở bài trước: fossil, footprint, dinosaur, flying reptile, T. rex, Triceratops, long-necked, armoured;

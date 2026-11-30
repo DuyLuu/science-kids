@@ -207,7 +207,7 @@
       "same_as": "q1.q1_mantle"
     },
     "q3.q3_mountains": {
-      "same_as": "tray.tray_mountain",
+      "same_as": "q1.q1_mountain",
       "lesson": "be-mat-trai-dat/dat-va-nuoc-tren-trai-dat"
     },
     "q3.q3_ocean": {

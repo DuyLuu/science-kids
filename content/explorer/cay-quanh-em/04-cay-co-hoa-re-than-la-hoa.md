@@ -8,6 +8,7 @@ est_minutes: 6
 sensitive: false
 archived: false
 ai_draft: true
+thinking_tool: cluster
 ---
 
 ## Tiêu đề
@@ -209,58 +210,51 @@ term_keys: stem, flower
 
 ## Chơi
 
-> Bé tìm ba chặng của cây có hoa: một nụ, một bông hoa (hoa mười giờ hoặc hoa bí), một quả (quả bí non hoặc quả xoài xanh). Đạt khi khay có đủ ba món mọc ra từ cây, không cần mỗi chặng một món (`fill_no_limit`, SK-072); món bẫy bị từ chối, không lên khay.
-> Món bẫy: trứng (tròn như quả, nhưng do gà đẻ; câu starter quiz của sườn Y2 L7 "trứng không phải bộ phận của cây"), bi thuỷ tinh (tròn như quả nhỏ). Kệ bảy món, toàn ảnh chụp.
+> Xếp vào giỏ (`sort_into_groups`, SK-071 bước 2, 29/11, nháp AI; chế độ từng giỏ một): ba giỏ "Fruit" · "Quả" (quả xoài xanh, quả bí non), "Bud" · "Nụ" (nụ hoa bí), "Flower" · "Hoa" (hoa bí, hoa mười giờ). Năm thẻ, hai, một, hai. Thẻ sai không vào giỏ; xếp hết năm thẻ là xong.
+> **Lấy lại ý SK-072 làm mất:** khay cũ cho chọn hai bông hoa và một quả mà bỏ qua nụ; nay nụ, hoa, quả mỗi thứ một giỏ, bé phải phân biệt cả ba (mục tiêu "name parts of a flowering plant", ý chính ba). Theo luật: ba nhóm `required` thành ba giỏ.
+> **Vì sao giỏ, không chờ `arrange_board/row`:** nụ, hoa, quả cũng là một chuỗi theo thời gian, nhưng chuỗi đó đã có ở câu q4 (`order_sequence`, cùng ba ảnh bí); mục tiêu bài là **gọi tên** bộ phận, tức xếp loại. PM đổi sang chờ SK-080 (`arrange_board/row`) nếu muốn bài 1 và bài 4 cùng dạng.
+> **Bỏ nhóm `limit` "Not from a plant"** (trứng, bi thuỷ tinh), theo SK-071 Quyết định 2: không phải ý chính. Ý "trứng không phải bộ phận của cây" (starter quiz sườn Y2 L7) không câu Quiz nào hỏi; không là ý chính. Không đề xuất câu mới. Hai khoá bỏ đều là "Dùng lại hình" (`explore_eggs` gốc ở *Gọi tên và nhóm động vật* bài 2, `tray_marble` gốc ở *Sinh vật sống ở đâu?* bài 3); đã grep cả `content/`: không chỗ nào trỏ khoá của bài này.
+> **Thứ tự giỏ:** "Fruit" trước (xoài, bí non: quả bé biết rõ nhất), rồi "Bud", "Flower" cuối. Nụ là hoa còn khép: nếu giỏ "Flower" mở trước thì nụ bị từ chối trong khi bé nghĩ có lý ("nụ cũng là hoa"), nên "Bud" mở trước "Flower". Thứ tự giỏ không đi theo chuỗi nụ, hoa, quả để không làm sẵn câu q4.
+> **Ảnh giỏ:** "Fruit" là cây cà chua có quả của bài 5 (`explore_eat_fruits`; ô Học `explore_changes` cây ớt có cả nụ, hoa, quả nên không làm ảnh giỏ nào). "Bud" là **ảnh mới** nụ sen còn khép (brief ở dưới): ảnh nụ duy nhất của chủ đề là nụ bí, đang là thẻ (hình gốc, câu q3, q4 dùng lại). "Flower" là hoa sen nở (`w1_lotus`): hai giỏ nụ sen, hoa sen cạnh nhau cho bé thấy nụ khép, hoa xoè. Ảnh giỏ khác loài với mọi thẻ (bí, mười giờ, xoài).
+> Nhãn thẻ "Ten o'clock flowers" · "Hoa mười giờ", "Green mango" · "Quả xoài xanh", "Young pumpkin" · "Quả bí non", "Pumpkin bud" · "Nụ hoa bí" có chữ của tên giỏ (tên gọi thường của vật; VI "quả", "hoa", "nụ" là chữ đứng đầu tên). Giữ; PM chọn nếu muốn bỏ.
+> Khay cũ (lịch sử trước 29/11): ba nhóm Bud, Flower, Fruit và nhóm `limit` Not from a plant (trứng, bi thuỷ tinh), bảy món, `fill_no_limit`.
 
 ### tray
 id: 88761314-fcbe-440b-a823-136f11060dc7
-type: build_tray
+type: sort_into_groups
 version: 1
-prompt.en: Find what grows on a plant
-prompt.vi: Tìm những thứ mọc ra từ cây
-capacity: 3
-success_when: fill_no_limit
-messages.start.en: Look closely at each picture.
-messages.start.vi: Em nhìn kỹ từng hình nhé.
-messages.balanced.en: Great! A bud becomes a flower, then fruit.
-messages.balanced.vi: Tuyệt! Nụ thành hoa, rồi thành quả.
-messages.has_limited.en: That one is not from a plant.
-messages.has_limited.vi: Món này không phải từ cây mà ra.
-> Lời nhắn `has_limited` đúng với cả hai món bẫy (trứng, bi thuỷ tinh).
-> SK-072: bỏ `messages.full`, `messages.missing.*`. `prompt` cũ "Find a bud, a flower and a fruit" · "Tìm một nụ, một bông hoa và một quả" đòi mỗi nhóm một món, đã đổi. `start` không nêu nhóm nên giữ. `balanced` nói chung về cây (nụ thành hoa, rồi thành quả), vẫn đúng khi khay có hai bông hoa và một quả.
-> **SK-072, Chơi mất ý chính:** bỏ "đủ nhóm" thì khay không còn đòi đủ nụ, hoa, quả (ý chính ba "nụ, rồi hoa, rồi quả"). Khay chỉ còn ý "thứ mọc ra từ cây; trứng, bi thì không". Ý ba chặng vẫn có ở câu q4 (`order_sequence`) và lời `balanced`. Chờ SK-071 (xếp vào giỏ).
-
-#### group tray_buds
-label.en: Bud
-label.vi: Nụ
-color: cham
-role: required
-
-#### group tray_flowers
-label.en: Flower
-label.vi: Hoa
-color: vang_hoe
-role: required
+prompt.en: Put each one in its basket.
+prompt.vi: Em xếp mỗi thứ vào đúng giỏ nhé.
+messages.start.en: Look closely at what grows on each plant.
+messages.start.vi: Em nhìn kỹ thứ mọc trên mỗi cây nhé.
+messages.done.en: Great! Fruit, buds and flowers grow on plants.
+messages.done.vi: Tuyệt! Quả, nụ và hoa đều mọc trên cây.
+> `prompt` sáu từ, `start` tám từ, `done` tám từ EN. `start` nói cách nghĩ, không nêu tên giỏ. `done` liệt kê theo thứ tự giỏ, **không** theo chuỗi nụ, hoa, quả: `balanced` cũ ("A bud becomes a flower, then fruit.") nói sẵn đáp án câu q4, câu đứng ngay sau Chơi. Lời `has_limited` cũ bỏ (khay SK-072).
 
 #### group tray_fruits
 label.en: Fruit
 label.vi: Quả
 color: gi_dong
-role: required
+image.brief: Dùng lại hình `explore_eat_fruits` ở bài `cay-quanh-em/rau-qua-ta-an-la-phan-nao-cua-cay`. Từ khoá tìm ảnh (EN): tomato plant fruit
+image.alt.en: Tomatoes on the plant
+image.alt.vi: Quả cà chua trên cây
 
-#### group tray_not_plant
-label.en: Not from a plant
-label.vi: Không phải từ cây
-color: do_son
-role: limit
+#### group tray_buds
+label.en: Bud
+label.vi: Nụ
+color: cham
+image.brief: [ảnh] Một nụ sen hồng còn khép chặt, đầu nhọn, trên cuống dài vươn khỏi mặt ao, phía sau có lá sen xanh mờ; chụp gần, nụ chiếm phần lớn khung vuông; không có bông sen đã nở trong khung, không người, không chữ. Đúng loài *Nelumbo nucifera*. Ảnh vuông (ảnh giỏ). Ảnh mới (SK-071 bước 2): ảnh thật miễn phí cho phép thương mại (CC0, PD, CC BY có ghi công; không BY-SA, NC, ND), không ảnh AI. Từ khoá tìm ảnh (EN): lotus bud; Nelumbo nucifera bud; pink lotus bud pond
+image.alt.en: A closed pink bud on a pond
+image.alt.vi: Nụ sen hồng còn khép trên mặt ao
+> [CẦN KIỂM] Nụ sen là hoa sen chưa nở (cánh còn khép chặt).
 
-#### item tray_eggs
-label.en: Eggs
-label.vi: Trứng
-group: tray_not_plant
-image.brief: Dùng lại hình `explore_eggs` ở bài `goi-ten-va-nhom-dong-vat/chim-va-bo-sat`. Từ khoá tìm ảnh (EN): hen eggs straw nest
-image.alt.en: Eggs in a nest of straw
-image.alt.vi: Trứng trong ổ rơm
+#### group tray_flowers
+label.en: Flower
+label.vi: Hoa
+color: vang_hoe
+image.brief: Dùng lại hình `w1_lotus` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): pink lotus flower pond
+image.alt.en: A lotus flower on a pond
+image.alt.vi: Bông hoa sen trên mặt ao
 
 #### item tray_pumpkin_flower
 label.en: Pumpkin flower
@@ -269,6 +263,9 @@ group: tray_flowers
 image.brief: [ảnh] Một bông hoa bí vàng đã nở to, xoè cánh, trên dây bí có lá xanh, chụp gần; không tay, không chữ. Cùng kiểu chụp với `tray_bud`, `q4_pumpkin` (ba thẻ vuông câu q4). Ảnh vuông hoặc ngang (món Chơi, thẻ `order_sequence`, thẻ ba lựa chọn 5:2 câu q5). Hình gốc của cả chủ đề (bài 5 dùng lại). Từ khoá tìm ảnh (EN): pumpkin flower; squash blossom on vine
 image.alt.en: An open yellow flower on a vine
 image.alt.vi: Bông hoa vàng đã nở trên dây
+feedback.en: Look! Are its petals wide open?
+feedback.vi: Em nhìn xem, cánh đã xoè rộng chưa?
+> Hình gốc của cả chủ đề (câu q4, q5; bài 5 thẻ; bài 7 ảnh giỏ "Yellow flowers" dùng lại): khoá giữ, vẫn là thẻ.
 
 #### item tray_bud
 label.en: Pumpkin bud
@@ -277,7 +274,9 @@ group: tray_buds
 image.brief: [ảnh] Một nụ hoa bí vàng còn khép chặt, nhọn đầu, trên dây bí có lá to xung quanh, chụp gần; không tay, không chữ. Cùng cây hoặc cùng kiểu chụp với `tray_pumpkin_flower`, `q4_pumpkin` (ba thẻ vuông câu q4). Hình gốc của cả chủ đề (bài 5 câu w1 dùng lại). Từ khoá tìm ảnh (EN): pumpkin flower bud; squash flower bud closed
 image.alt.en: Closed yellow petals on a vine
 image.alt.vi: Cánh vàng còn khép trên dây bí
-> `alt` cố ý không có chữ "bud" · "nụ" (ảnh là đáp án câu q3 "Which one is a bud?").
+feedback.en: Are its petals open or closed?
+feedback.vi: Cánh của nó đang mở hay còn khép?
+> `alt` cố ý không có chữ "bud" · "nụ" (ảnh là đáp án câu q3 "Which one is a bud?"). Hình gốc (bài 5 w1, *Lớn lên* bài 5 trỏ tới): khoá giữ, vẫn là thẻ.
 
 #### item tray_mango
 label.en: Green mango
@@ -286,14 +285,10 @@ group: tray_fruits
 image.brief: Dùng lại hình `tray_green_mango` ở bài `co-the-cua-em/nem-va-so`. Từ khoá tìm ảnh (EN): green mango whole unripe
 image.alt.en: A green mango
 image.alt.vi: Quả xoài xanh
-
-#### item tray_marble
-label.en: Glass marbles
-label.vi: Bi thuỷ tinh
-group: tray_not_plant
-image.brief: Dùng lại hình `tray_marble` ở bài `sinh-vat-song-o-dau/dang-song-da-chet-chua-tung-song`. Từ khoá tìm ảnh (EN): glass marbles close up
-image.alt.en: Glass marbles
-image.alt.vi: Những viên bi thuỷ tinh
+feedback.en: Which part of the tree do we eat?
+feedback.vi: Mình ăn phần nào của cây xoài nhỉ?
+> **E2 29/11 tối:** `feedback.en` chín từ (cảnh báo `age_words_en`) rút còn tám ("mango tree" → "the tree"; thẻ là quả xoài nên vẫn rõ); VI giữ. Cần `tts` `feedback.en`.
+> Sửa 29/11 chiều (tester SK-071 "Lô nội dung 2" mục f): câu cũ "What did the flower turn into?" · "Bông hoa đã dần biến thành gì nhỉ?" gọi tên giỏ "Flower" · "Hoa". Câu mới tám từ EN, gợi việc bé biết (mình ăn quả xoài), không chữ của tên giỏ nào ("fruit", "bud", "flower"; "quả", "nụ", "hoa"). Thẻ thuộc giỏ đầu nên ít khi bị từ chối; vẫn cần `feedback`. Cần sinh lại clip EN và VI.
 
 #### item tray_portulaca
 label.en: Ten o'clock flowers
@@ -302,6 +297,8 @@ group: tray_flowers
 image.brief: Dùng lại hình `explore_look`. Từ khoá tìm ảnh (EN): Portulaca grandiflora
 image.alt.en: Bright flowers with thick leaves
 image.alt.vi: Hoa tươi màu có lá mọng
+feedback.en: Look at the bright, open petals.
+feedback.vi: Em nhìn những cánh tươi đang xoè kia.
 
 #### item tray_pumpkin
 label.en: Young pumpkin
@@ -310,6 +307,10 @@ group: tray_fruits
 image.brief: Dùng lại hình `q4_pumpkin`. Từ khoá tìm ảnh (EN): young pumpkin on vine
 image.alt.en: A small pumpkin on the vine
 image.alt.vi: Quả bí non trên dây
+feedback.en: Look at its round shape. Seeds inside?
+feedback.vi: Em nhìn hình tròn của nó. Bên trong có hạt không?
+> `feedback` năm tới bảy từ EN, gợi chỗ cần nhìn (cánh mở hay khép, hình tròn) hay điều cần nhớ (hoa biến thành gì), không chứa chữ của tên giỏ đúng ở EN lẫn VI ("fruit", "quả"; "bud", "nụ"; "flower", "hoa"). Thẻ nụ bí có thể bị chạm sai khi giỏ "Fruit" mở; hai thẻ hoa khi giỏ "Fruit" hay "Bud" mở. Hai thẻ quả không bao giờ bị từ chối (giỏ đầu). Câu thẻ xoài nói "flower" (thẻ xoài thuộc giỏ "Fruit", chữ "flower" không phải tên giỏ đúng của nó).
+> [CẦN KIỂM] Quả bí non bên trong đã có hạt non.
 
 ## Quiz
 
@@ -477,37 +478,39 @@ id: 5dfc5ab0-e7ae-448f-956b-5540af1c8111
 format: single_choice
 version: 1
 dok: 2
-prompt.en: A mango grows from which part?
-prompt.vi: Quả xoài mọc ra từ bộ phận nào?
+prompt.en: It is thin and green. It holds a flower. Which part?
+prompt.vi: Nó mảnh và xanh. Nó đỡ một bông hoa. Đó là bộ phận nào?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
 image.alt.en: A bamboo fence in a garden
 image.alt.vi: Hàng rào tre trước khu vườn
-hint.en: Think of the chilli plant.
-hint.vi: Em nghĩ tới cây ớt nhé.
-explanation_correct.en: Yes! Mango flowers turn into mangoes.
-explanation_correct.vi: Đúng rồi! Hoa xoài dần thành quả xoài.
-explanation_wrong.en: The answer is the flower. Fruit grows from flowers.
-explanation_wrong.vi: Đáp án là hoa. Quả mọc ra từ hoa.
-> DOK 2: áp ý "hoa thành quả" (ô Bud, flower, fruit, học trên cây ớt) vào một cây khác (xoài). Lựa chọn là ảnh ba bộ phận (hoa, rễ, lá); nhãn gọi tên bộ phận. Gợi ý trỏ tới cảnh đã học, không tả đáp án.
-> [CẦN KIỂM] Quả xoài mọc ra từ hoa xoài.
+hint.en: Look closely between the roots and the flower.
+hint.vi: Em nhìn kỹ phần giữa rễ và bông hoa nhé.
+explanation_correct.en: Yes! A stem holds up leaves and flowers.
+explanation_correct.vi: Đúng rồi! Thân đỡ lá và hoa.
+explanation_wrong.en: The answer is the stem. It holds the flower.
+explanation_wrong.vi: Đáp án là thân. Thân đỡ bông hoa.
+> **E2 29/11 tối (SK-082 danh sách Quiz Explorer, #7 4·q5):** câu cũ "A mango grows from which part?" (ý 4.3, đã hỏi sáu lần) thay bằng câu hỏi ý chính hai (4.2 nhìn kỹ để thấy từng bộ phận, chưa hỏi) kèm ý một (bốn bộ phận). `## Lộ trình` ghi câu 5 là `single_choice`: câu mới **giữ SC**, không đổi khoá format; không chuyển sang q4 (`order_sequence` cũ nụ → hoa → quả, ý 4.3, không có ý nào khác ở ô đó). Câu thay, giữ `id` cũ của ô (gắn lại 29/11 đêm), cần `tts` `prompt`, `hint`, giải thích, nhãn và `feedback` lựa chọn đổi (`q5_stem`, `q5_leaf`).
+> DOK 2: bé đối chiếu ba đặc điểm nhìn thấy (mảnh, xanh, đỡ hoa) với bộ phận, như ô Look closely ("Look closely to see each part.") và ô Stem. Ba câu ngắn, mỗi câu dưới tám từ EN. Lá cũng xanh nhưng không đỡ hoa; rễ ở dưới đất. Khác câu q3 (`true_false` DOK 1 nhớ lại "A stem holds up the flowers."): câu này không gọi tên bộ phận, bé phải tự nhận ra. Đáp án đúng vẫn ở chỗ hai trong file.
+> 29/11 đêm: `feedback.en` của `q5_leaf` chín từ ("A leaf is green, but it holds no flower.") rút còn tám ("Leaves are green, but they hold no flowers."); VI giữ.
 
 #### option q5_leaf
 correct: false
-feedback.en: Leaves grow, but they do not become fruit.
-feedback.vi: Lá lớn lên, nhưng không thành quả.
+feedback.en: Leaves are green, but they hold no flowers.
+feedback.vi: Lá cũng xanh, nhưng lá không đỡ hoa.
 label.en: leaf
 label.vi: lá cây
 image.brief: Dùng lại hình `explore_alive` ở bài `sinh-vat-song-o-dau/dang-song-da-chet-chua-tung-song`. Từ khoá tìm ảnh (EN): Terminalia catappa green leaves branch
 image.alt.en: Green leaves on a branch
 image.alt.vi: Lá xanh trên cành cây
 
-#### option q5_flower
+#### option q5_stem
 correct: true
-label.en: flower
-label.vi: bông hoa
-image.brief: Dùng lại hình `tray_pumpkin_flower`. Từ khoá tìm ảnh (EN): pumpkin flower
-image.alt.en: An open yellow flower on a vine
-image.alt.vi: Bông hoa vàng đã nở trên dây
+label.en: stem
+label.vi: thân
+image.brief: Dùng lại hình `explore_stem`. Từ khoá tìm ảnh (EN): zinnia plant stem
+image.alt.en: A green stem
+image.alt.vi: Thân cây xanh
+> `alt` riêng ở chỗ này (ảnh gốc "A green stem with a flower" có chữ "flower" của câu hỏi).
 
 #### option q5_root
 correct: false
@@ -616,12 +619,28 @@ image.alt.vi: Hoa tươi màu có lá mọng
 - **Ảnh dùng lại:** bài 3 `explore_tree_trunk` (w1), `explore_roots` (q1, q5); *Sinh vật sống ở đâu?* bài 2 `explore_sensitive` (w2), bài 3 `explore_alive` (w1, q1, q5), `tray_marble` (món Chơi); *Cơ thể của em* bài 6 `tray_green_mango` (món Chơi, q3); *Gọi tên và nhóm động vật* bài 3 `explore_eggs` (món Chơi), bài 1 `w1` (hàng rào tre).
 - **`alt` riêng:** q1 `q1_flower` dùng `explore_look` với `alt` "Bright pink petals" · "Những cánh hoa hồng tươi".
 - **Ảnh khó:** ba thẻ q4 cùng cây bí (nụ khép, hoa nở, quả non), cùng kiểu chụp, khung vuông; cây ớt cùng lúc có hoa và quả.
-- **Màu:** Học: bốn bộ phận `gi_dong`, thân `vang_hoe`, nhìn kỹ `cham`, nụ hoa quả `nau_dat`. Chơi: nụ `cham`, hoa `vang_hoe`, quả `gi_dong`, không phải từ cây `do_son`.
+- **Màu:** Học: bốn bộ phận `gi_dong`, thân `vang_hoe`, nhìn kỹ `cham`, nụ hoa quả `nau_dat`. Giỏ: quả `gi_dong`, nụ `cham`, hoa `vang_hoe` (nhóm `limit` `do_son` cũ đã bỏ).
+- **Màn giỏ (SK-071 bước 2, 29/11):** giỏ "Fruit" là cây cà chua có quả `cay-quanh-em/rau-qua-ta-an-la-phan-nao-cua-cay` `explore_eat_fruits` (thẻ: quả xoài xanh, quả bí non); giỏ "Bud" là nụ sen còn khép (**ảnh mới** `tray_buds`, brief ở khối giỏ; thẻ: nụ hoa bí); giỏ "Flower" là hoa sen nở `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha` `w1_lotus` (thẻ: hoa bí, hoa mười giờ). Ảnh giỏ khung vuông; nụ sen và hoa sen nên cùng kiểu chụp (cận, nền ao) để bé so khép, xoè. Bỏ thẻ trứng (`explore_eggs`, gốc ở *Gọi tên và nhóm động vật*), bi thuỷ tinh (`tray_marble`, gốc ở *Sinh vật sống ở đâu?*). Dòng "Ảnh dùng lại" ở trên là trước SK-071.
+- **Ảnh mới (một):** nụ sen hồng còn khép (`tray_buds`; ảnh thật miễn phí cho phép thương mại, không AI; không có bông đã nở trong khung).
+- **Số chỗ dùng mỗi ảnh trong bài** (luật 7 tối đa ba chỗ), các ảnh của màn giỏ; chốt sau khi phiên chính chạy `images check`:
+
+  | Ảnh (gốc) | Chỗ dùng trong bài | Số chỗ |
+  | --- | --- | --- |
+  | `explore_look` hoa mười giờ | ô Học, thẻ, q1, q3, từ `flower`, thẻ thưởng | 6 (từ trước; SK-077) |
+  | `tray_bud` nụ hoa bí | thẻ, q3, q4, từ `bud` | 4 (từ trước; SK-077) |
+  | `tray_pumpkin_flower` hoa bí | thẻ, q4, q5 | 3 |
+  | `q4_pumpkin` quả bí non | thẻ, q4 | 2 |
+  | `nem-va-so/tray_green_mango` xoài xanh | thẻ, q3 | 2 |
+  | `rau-qua-ta-an-la-phan-nao-cua-cay/explore_eat_fruits` cà chua | giỏ "Fruit" | 1 |
+  | `tray_buds` nụ sen (mới) | giỏ "Bud" | 1 |
+  | `con-vat-nuoi-trong-nha/w1_lotus` hoa sen | giỏ "Flower" | 1 |
 
 ## Ghi chú cho dev
 
-- **Block và format:** Học `explore_groups` bốn nhóm + `word_list` (stem, flower). Chơi `build_tray` ba chỗ, ba nhóm `required`, một nhóm `limit`, bảy món. Khởi động `single_choice` (w1, hai lựa chọn), `true_false` (w2 Sai). Quiz `single_choice` (q1, q3, q5; ba lựa chọn), `true_false` (q2 Đúng, q6 Sai), `order_sequence` (q4). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`plant_same_all_year`). Không có `labels` ở câu `true_false`.
+- **Block và format:** Học `explore_groups` bốn nhóm + `word_list` (stem, flower). Chơi `sort_into_groups` (SK-071 bước 2): ba giỏ (`tray_fruits`, `tray_buds`, `tray_flowers`, theo thứ tự mở), năm thẻ, không món bẫy. Khởi động `single_choice` (w1, hai lựa chọn), `true_false` (w2 Sai). Quiz `single_choice` (q1, q3, q5; ba lựa chọn), `true_false` (q2 Đúng, q6 Sai), `order_sequence` (q4). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`plant_same_all_year`). Không có `labels` ở câu `true_false`.
 - **`order_sequence` q4:** thứ tự đúng `q4_bud`, `q4_flower`, `q4_pumpkin`.
-- **Màn Chơi, ví dụ để kiểm (`fill_no_limit`, SK-072):** Nụ hoa bí, Hoa bí, Quả bí non → `balanced`; Hoa bí, Hoa mười giờ, Quả bí non → `balanced` (không cần đủ ba chặng); Nụ hoa bí, Quả xoài xanh → `start`; kéo Trứng hay Bi thuỷ tinh vào khay → bị từ chối, đọc `has_limited`, khay không đổi.
+- **Màn Chơi, ví dụ để kiểm (`sort_into_groups`, từng giỏ một):** mở màn → `start`, giỏ "Fruit" mở; chạm Nụ hoa bí → thẻ về kệ, đọc `feedback` ("Are its petals open or closed?"); chạm Quả xoài xanh, Quả bí non → giỏ đóng, giỏ "Bud" mở; chạm Hoa bí → về kệ, đọc `feedback` ("Look! Are its petals wide open?"); chạm Nụ hoa bí → giỏ đóng, giỏ "Flower" mở; chạm Hoa bí, Hoa mười giờ → `done` và mũi tên sang Quiz.
+- **Khay cũ (lịch sử, `fill_no_limit`, SK-072):** ba nhóm `required`, nhóm `limit` Not from a plant, bảy món; ví dụ kiểm cũ không còn dùng.
+- **Khoá Chơi đổi 29/11 (SK-071 bước 2):** bỏ `tray_eggs`, `tray_marble`; khoá giỏ `tray_fruits`, `tray_buds`, `tray_flowers` là khoá nhóm cũ; `tray_buds` có ảnh mới (nụ sen).
 - **Khởi động trỏ:** w1 → `cay-quanh-em/cay-to-re-than-canh-la` (bài 3 phải có id trước), w2 → `sinh-vat-song-o-dau/vat-song-nao-cung-cu-dong` (đã có id).
 - **Từ EN có thể ngoài Starters/Movers:** stem, bud, flowering plant, hand lens, hollow, water spinach, chilli, pumpkin, vine, petals, sensitive plant, ten o'clock flower.

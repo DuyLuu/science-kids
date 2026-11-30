@@ -8,6 +8,7 @@ est_minutes: 6
 sensitive: false
 archived: false
 ai_draft: true
+thinking_tool: cluster
 ---
 
 ## Tiêu đề
@@ -62,7 +63,7 @@ feedback.en: A stool has legs but cannot eat.
 feedback.vi: Ghế đẩu có chân nhưng không ăn được.
 label.en: stool
 label.vi: ghế đẩu
-image.brief: Dùng lại hình `tray_stool` ở bài `goi-ten-va-nhom-dong-vat/co-the-cac-con-vat`. Từ khoá tìm ảnh (EN): wooden stool four legs floor
+image.brief: Dùng lại hình `q1_stool` ở bài `co-the-cua-em/con-nguoi-cung-la-dong-vat`. Từ khoá tìm ảnh (EN): wooden stool four legs floor
 image.alt.en: A wooden stool
 image.alt.vi: Chiếc ghế đẩu gỗ
 
@@ -206,50 +207,49 @@ term_keys: elbow, knee
 
 ## Chơi
 
-> Bé chọn ba bộ phận cơ thể; kệ có bộ phận cho ba việc: cầm nắm (bàn tay, ngón tay), co duỗi (khuỷu tay, đầu gối), đi lại (bàn chân, đôi chân). Đạt khi khay có đủ ba bộ phận, không cần mỗi việc một bộ phận (`fill_no_limit`, SK-072); thứ không phải bộ phận cơ thể bị từ chối, không lên khay.
-> Món bẫy giống bộ phận: găng tay có hình bàn tay, đôi dép đi ở bàn chân. Tám món, cả kệ hình vẽ cùng nét, nền kem (bộ giác quan của *Não bộ và giác quan*). Ba việc, ba bộ phận: sửa `body_is_one_part`.
+> Xếp vào giỏ (`sort_into_groups`, SK-071 bước 2, 29/11, nháp AI; chế độ từng giỏ một): ba giỏ theo việc của bộ phận, "For holding" · "Để cầm nắm" (bàn tay, ngón tay), "For bending" · "Để co duỗi" (khuỷu tay, đầu gối), "For walking" · "Để đi lại" (bàn chân). Năm thẻ, hai, hai, một. Thẻ sai không vào giỏ; xếp hết năm thẻ là xong.
+> **Lấy lại ý chính hai và `body_is_one_part` (SK-072 làm yếu):** ba nhóm `required` cũ thành ba giỏ; mỗi bộ phận vào đúng giỏ việc của nó. Nhóm `limit` "Not a body part" (găng tay, đôi dép) không phải ý của bài, bỏ.
+> Ảnh giỏ là cảnh bộ phận đang làm việc ở ba ô Học (ghép tranh, bước lên bậc, đá bóng), thẻ là bộ phận vẽ riêng. Ngoại lệ chủ đề cơ thể người (TEMPLATE mục "Hình" luật 9): ảnh giỏ và thẻ cùng là bộ phận cơ thể người, nhưng ảnh giỏ là cả cảnh một việc, không trùng thẻ nào. Thẻ "Legs" bỏ: ảnh đôi chân đang chạy (`q3_run`) trông giống ảnh giỏ đôi chân đá bóng.
+> Thứ tự giỏ: "For holding" trước (bàn tay dễ thấy nhất), rồi "For bending", "For walking" là giỏ cuối.
 
 ### tray
 id: 37c5c422-1a33-49d3-b223-fc3059835c4b
-type: build_tray
+type: sort_into_groups
 version: 1
-prompt.en: Pick parts of your body
-prompt.vi: Chọn bộ phận cơ thể em
-capacity: 3
-success_when: fill_no_limit
-messages.start.en: Pick three parts of your body.
-messages.start.vi: Em chọn ba bộ phận cơ thể nhé.
-messages.balanced.en: Great! Each part has its own job.
-messages.balanced.vi: Tuyệt! Mỗi bộ phận làm một việc riêng.
-messages.has_limited.en: That one is not part of your body.
-messages.has_limited.vi: Thứ này không phải bộ phận cơ thể em.
-> Lời nhắn `has_limited` đúng với cả hai món bẫy (găng tay, đôi dép là đồ dùng, không phải bộ phận cơ thể).
-> SK-072: bỏ `messages.full`, `messages.missing.*`. `prompt` cũ "Pick parts to hold, bend and walk" · "Chọn bộ phận để cầm, để co và để đi" và `start` cũ "Find one part for each job." đòi mỗi việc một bộ phận, đã đổi. `balanced` nói chung (mỗi bộ phận một việc riêng), vẫn đúng khi khay có bàn tay và ngón tay cùng nhóm cầm nắm.
-> **SK-072, Chơi mất một phần ý chính:** khay không còn đòi ba việc, ba bộ phận (sửa `body_is_one_part`). Kệ có hai món mỗi việc, nên ba món đúng nào cũng có ít nhất hai việc khác nhau; ý "mỗi bộ phận một việc" yếu hơn. Chờ SK-071 (xếp vào giỏ).
+prompt.en: Put each body part in its basket.
+prompt.vi: Em xếp mỗi bộ phận cơ thể vào đúng giỏ nhé.
+messages.start.en: What job does each part do?
+messages.start.vi: Mỗi bộ phận làm việc gì nhỉ?
+messages.done.en: Great! Each part has its own job.
+messages.done.vi: Tuyệt! Mỗi bộ phận làm một việc riêng.
+> `prompt` bảy từ, `start` sáu từ, `done` bảy từ EN. `done` là ý chính hai (giữ chữ `balanced` cũ). Lời `has_limited` cũ bỏ (khay SK-072).
 
 #### group tray_hold
-label.en: Hold
-label.vi: Cầm nắm
+label.en: For holding
+label.vi: Để cầm nắm
 color: vang_hoe
-role: required
+image.brief: Dùng lại hình `explore_think` ở bài `nao-bo-va-giac-quan/nao-dieu-khien-co-the`. Từ khoá tìm ảnh (EN): child hands jigsaw puzzle table top view
+image.alt.en: Hands doing a jigsaw puzzle
+image.alt.vi: Đôi tay đang ghép tranh
 
 #### group tray_bend
-label.en: Bend
-label.vi: Co duỗi
+label.en: For bending
+label.vi: Để co duỗi
 color: cham
-role: required
+image.brief: [ảnh] Một bạn nhỏ ngồi xổm trên bãi cỏ, chụp từ xa, thấy cả người; mặt khuất dưới mũ (mũ trắng đỏ, áo hồng); hai đầu gối và hai khuỷu tay gập rõ; không chữ, không logo. Khung vuông giỏ, người ở giữa, có khoảng cỏ quanh người. Từ khoá tìm ảnh (EN): child squatting on grass from a distance
+image.alt.en: A child squatting down
+image.alt.vi: Bạn nhỏ ngồi xổm
+> **E2 29/11 tối:** brief đổi `[hình vẽ]` → `[ảnh]` theo ảnh thật designer đã lấy (Commons "A child finds a four-leafed clover; 2010", CC BY 2.0, MIKI Yoshihito; SK-071 mục "designer 29/11 tối · ảnh Explorer"). `alt` giữ (vẫn đúng ảnh). Cả ba ảnh giỏ nay là ảnh chụp; năm thẻ vẫn là hình vẽ bộ phận cùng nét (ngoại lệ chủ đề cơ thể người, ảnh giỏ là cả cảnh một việc).
+> *(Trước E2, đã xong:)* Sửa 29/11 chiều (tester "Lô nội dung 2" mục a): ảnh cũ là chính hình ô Học (bạn nhỏ tô vàng khuỷu tay và đầu gối), tức ảnh giỏ chỉ thẳng vào hai thẻ của nó. Không có hình sẵn nào là trẻ đang co người mà không phải hình nguy hiểm (đã tìm cả Discoverer; hình trèo vách đá của *Đá và đất* bài 10 là việc không an toàn). **Cần hình vẽ mới** (brief trên, cho designer). Tới khi có hình, mục chọn ảnh `tray.tray_bend` tạm vẫn trỏ ô Học; designer thay khi vẽ xong.
 
 #### group tray_walk
-label.en: Walk
-label.vi: Đi lại
+label.en: For walking
+label.vi: Để đi lại
 color: gi_dong
-role: required
-
-#### group tray_not
-label.en: Not a body part
-label.vi: Không phải bộ phận cơ thể
-color: do_son
-role: limit
+image.brief: Dùng lại hình `explore_move` ở bài `nao-bo-va-giac-quan/nao-dieu-khien-co-the`. Từ khoá tìm ảnh (EN): child legs kicking football grass
+image.alt.en: Legs kicking a ball
+image.alt.vi: Đôi chân đang đá bóng
+> Ba tên giỏ cùng dạng "For …ing" · "Để …", đọc riêng như tấm biển, không phải câu mệnh lệnh (nhãn nhóm cũ "Hold / Bend / Walk" đọc như lời bảo). Ảnh giỏ lấy đúng ba ô Học; mỗi ảnh thêm một chỗ (hai chỗ mỗi ảnh). *(29/11 chiều: giỏ "For bending" chờ hình vẽ mới, bạn nhỏ ngồi xổm; xem dòng `>` ở giỏ.)* *(E2 29/11 tối: giỏ "For bending" nay là ảnh chụp, ba ảnh giỏ cùng là ảnh chụp; kệ thẻ vẫn một loại hình, năm hình vẽ cùng nét.)*
 
 #### item tray_hand
 label.en: Hand
@@ -258,15 +258,8 @@ group: tray_hold
 image.brief: Dùng lại hình `q5_hand` ở bài `nao-bo-va-giac-quan/day-than-kinh-truyen-tin`.
 image.alt.en: A hand
 image.alt.vi: Một bàn tay
-
-#### item tray_glove
-label.en: Glove
-label.vi: Găng tay
-group: tray_not
-image.brief: [hình vẽ] Một chiếc găng tay len màu trơn đặt phẳng, thấy rõ năm ngón găng, cùng nét, nền kem, cùng cỡ với `q5_hand` ở bài `nao-bo-va-giac-quan/day-than-kinh-truyen-tin`; không có tay người bên trong; không nhãn, không chữ.
-image.alt.en: A glove
-image.alt.vi: Chiếc găng tay
-> Hình vẽ mới (phiên chính chốt 17/11: designer vẽ). Phương án thay nếu không vẽ được: mũ vải `q1_hat` ở bài `ho-hap/giu-phoi-khoe`, nhãn "Sun hat" · "Mũ vải".
+feedback.en: What picks up your spoon at dinner?
+feedback.vi: Lúc ăn cơm, bộ phận nào nhấc chiếc thìa lên?
 
 #### item tray_elbow
 label.en: Elbow
@@ -275,7 +268,9 @@ group: tray_bend
 image.brief: [hình vẽ] Một cánh tay trẻ em co lại ở khuỷu, nhìn nghiêng, cắt từ vai tới cổ tay, khuỷu tay ở giữa khung; áo cộc tay trơn; cùng nét, nền kem, cùng cỡ với `q5_hand` ở bài `nao-bo-va-giac-quan/day-than-kinh-truyen-tin`; không vết xước, không băng; không có chữ. Dùng ở món Chơi vuông, thẻ ba lựa chọn 5:2, thẻ từ 2:1 và hình câu w2 bài 5 khung 4:3: vẽ có khoảng trống nền kem quanh cánh tay.
 image.alt.en: An elbow
 image.alt.vi: Khuỷu tay
-> Hình gốc của chủ đề (câu q5, từ `elbow`, bài 5 câu w2 dùng lại). `alt` cố ý không có chữ "bend".
+feedback.en: Move your arm. Where does it fold?
+feedback.vi: Em cử động cánh tay. Nó gập ở chỗ nào?
+> Hình gốc của chủ đề (câu q5, từ `elbow`, bài 5 câu w2 dùng lại): giữ là thẻ, khoá không đổi. `alt` cố ý không có chữ "bend".
 
 #### item tray_foot
 label.en: Foot
@@ -284,6 +279,8 @@ group: tray_walk
 image.brief: Dùng lại hình `q5_toe` ở bài `nao-bo-va-giac-quan/day-than-kinh-truyen-tin`.
 image.alt.en: A foot with toes
 image.alt.vi: Một bàn chân có các ngón chân
+feedback.en: What touches the floor when you step?
+feedback.vi: Khi em bước, bộ phận nào chạm đất?
 
 #### item tray_finger
 label.en: Finger
@@ -292,15 +289,8 @@ group: tray_hold
 image.brief: Dùng lại hình `tray_fingertip` ở bài `nao-bo-va-giac-quan/day-than-kinh-truyen-tin`.
 image.alt.en: A fingertip touching a table
 image.alt.vi: Đầu ngón tay chạm mặt bàn
-
-#### item tray_sandals
-label.en: Sandals
-label.vi: Đôi dép
-group: tray_not
-image.brief: [hình vẽ] Một đôi dép quai hậu màu trơn đặt cạnh nhau, nhìn từ trên xuống, cùng nét, nền kem, cùng cỡ với `q5_toe` ở bài `nao-bo-va-giac-quan/day-than-kinh-truyen-tin`; không có bàn chân người; không nhãn hiệu, không chữ.
-image.alt.en: A pair of sandals
-image.alt.vi: Đôi dép
-> Hình vẽ mới (phiên chính chốt 17/11: designer vẽ). Phương án thay nếu không vẽ được: khẩu trang `explore_mask` ở bài `ho-hap/giu-phoi-khoe`, nhãn "Mask" · "Khẩu trang".
+feedback.en: Try picking up one grain of rice.
+feedback.vi: Em thử nhặt một hạt cơm xem.
 
 #### item tray_knee
 label.en: Knee
@@ -309,15 +299,11 @@ group: tray_bend
 image.brief: [hình vẽ] Một cái chân trẻ em co ở đầu gối, nhìn nghiêng, cắt từ đùi tới cổ chân, đầu gối ở giữa khung; quần soóc trơn; cùng nét, nền kem, cùng cỡ với `tray_elbow`; không vết xước, không băng; không có chữ. Dùng ở món Chơi vuông, thẻ ba lựa chọn 5:2, thẻ hai lựa chọn 17:10 (bài 3), thẻ sắp thứ tự vuông và thẻ từ 2:1: vẽ có khoảng trống nền kem quanh chân.
 image.alt.en: A knee
 image.alt.vi: Đầu gối
-> Hình gốc của chủ đề (câu q4, q5, từ `knee`, bài 3 câu w1 dùng lại).
-
-#### item tray_legs
-label.en: Legs
-label.vi: Đôi chân
-group: tray_walk
-image.brief: Dùng lại hình `q3_run` ở bài `nao-bo-va-giac-quan/day-than-kinh-truyen-tin`. Từ khoá tìm ảnh (EN): child legs running path close up
-image.alt.en: Legs running
-image.alt.vi: Đôi chân đang chạy
+feedback.en: Sit down. Where does your leg fold?
+feedback.vi: Em ngồi xuống. Chân em gập ở chỗ nào?
+> Hình gốc của chủ đề (câu q4, q5, từ `knee`, bài 3 câu w1 dùng lại): giữ là thẻ, khoá không đổi.
+> `feedback` bảy từ EN mỗi câu, nói việc bé tự làm thử (nhấc thìa, nhặt hạt cơm, gập cánh tay, ngồi xuống, bước), không chứa chữ của tên giỏ đúng ở EN lẫn VI ("hold", "bend", "walk"; "cầm", "nắm", "co", "duỗi", "đi", "lại", "để"). Câu khuỷu tay, đầu gối nói "fold" · "gập", không nói "bend" · "co". Thẻ bé có thể chạm sai: khuỷu tay, đầu gối, bàn chân khi giỏ "For holding" mở; bàn chân khi giỏ "For bending" mở.
+> Bỏ ba thẻ: `tray_glove`, `tray_sandals` (hình vẽ gốc chỉ dùng ở bài này; grep cả `content/`: không bài nào trỏ) và `tray_legs` (dùng lại `q3_run`, không bài nào trỏ khoá này).
 
 ## Quiz
 
@@ -396,26 +382,27 @@ id: 214f14c2-ffbe-4f39-bd6e-ae3f7c3e2c0e
 format: single_choice
 version: 1
 dok: 1
-prompt.en: Which part do you stand on?
-prompt.vi: Em đứng trên bộ phận nào?
+prompt.en: You ride a bike. Which part watches the road?
+prompt.vi: Em đạp xe. Bộ phận nào nhìn đường?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
 image.alt.en: A bamboo fence in a garden
 image.alt.vi: Hàng rào tre trước khu vườn
-hint.en: Think about walking on the grass.
-hint.vi: Em nghĩ tới lúc đi trên bãi cỏ nhé.
-explanation_correct.en: Yes! Your feet carry you all day.
-explanation_correct.vi: Đúng rồi! Bàn chân đưa em đi suốt cả ngày.
-explanation_wrong.en: The answer is the foot. You stand on it.
-explanation_wrong.vi: Đáp án là bàn chân. Em đứng trên bàn chân.
-> DOK 1: nhớ lại ví dụ ô Legs and feet ("you stand on your feet"; từ SK-070 lô 2 không còn được đọc: câu chính "Legs and feet help you walk and run." và việc bé tự biết).
+hint.en: Look again at the child on the bike.
+hint.vi: Em nhớ lại bạn nhỏ đạp xe nhé.
+explanation_correct.en: Yes! Eyes, hands and legs work together.
+explanation_correct.vi: Đúng rồi! Mắt, bàn tay và chân cùng làm việc.
+explanation_wrong.en: The answer is the eye. Eyes look at the road.
+explanation_wrong.vi: Đáp án là mắt. Mắt nhìn đường.
+> **E2 29/11 tối (SK-082 danh sách Quiz Explorer, #6 2·q3):** câu cũ "Which part do you stand on?" (ý 2.2, đã hỏi năm lần) thay bằng câu hỏi ý chính ba (2.3, chưa hỏi): đạp xe cần nhiều bộ phận cùng làm. Danh sách đề xuất đổi sang TF để hết dãy lặp 2–3, nhưng E1a đã đổi bài 3 câu q3 sang TF; bài này đổi sang TF thì lại trùng dãy với bài 3, nên **giữ SC** (cùng ô, cùng DOK 1). Câu thay, giữ `id` cũ của ô (gắn lại 29/11 đêm), cần `tts` cả `prompt`, `hint`, giải thích, `feedback` hai lựa chọn sai.
+> DOK 1: nhớ lại ô Working together (câu chính "Many parts work together to ride a bike.", ảnh bạn nhỏ đạp xe). Ba lựa chọn là ba khoá cũ, đáp án đổi sang mắt (đáp án đúng vẫn ở chỗ một trong file). Bàn chân là lựa chọn sai gần: chân cũng làm việc khi đạp xe, nhưng không nhìn đường.
 
-#### option q3_foot
+#### option q3_eye
 correct: true
-label.en: foot
-label.vi: bàn chân
-image.brief: Dùng lại hình `q5_toe` ở bài `nao-bo-va-giac-quan/day-than-kinh-truyen-tin`.
-image.alt.en: A foot with toes
-image.alt.vi: Một bàn chân có các ngón chân
+label.en: eye
+label.vi: mắt
+image.brief: Dùng lại hình `w1_eye` ở bài `nao-bo-va-giac-quan/nao-dieu-khien-co-the`.
+image.alt.en: An eye
+image.alt.vi: Một con mắt
 
 #### option q3_mouth
 correct: false
@@ -427,15 +414,15 @@ image.brief: Dùng lại hình `tray_mouth` ở bài `ho-hap/duong-di-cua-khong-
 image.alt.en: A mouth
 image.alt.vi: Cái miệng
 
-#### option q3_eye
+#### option q3_foot
 correct: false
-feedback.en: Your eyes help you see.
-feedback.vi: Mắt giúp em nhìn.
-label.en: eye
-label.vi: mắt
-image.brief: Dùng lại hình `w1_eye` ở bài `nao-bo-va-giac-quan/nao-dieu-khien-co-the`.
-image.alt.en: An eye
-image.alt.vi: Một con mắt
+feedback.en: Your feet push the pedals.
+feedback.vi: Bàn chân đạp bàn đạp.
+label.en: foot
+label.vi: bàn chân
+image.brief: Dùng lại hình `q5_toe` ở bài `nao-bo-va-giac-quan/day-than-kinh-truyen-tin`.
+image.alt.en: A foot with toes
+image.alt.vi: Một bàn chân có các ngón chân
 
 ### q4
 id: b31d398f-feee-402c-823d-86ef24273ace
@@ -617,15 +604,17 @@ image.alt.vi: Đầu ngón tay chạm mặt bàn
 
 - **Loại hình:** bộ phận cơ thể là hình vẽ gần thực tế, cùng nét, nền kem trơn với bộ giác quan và bộ khuôn người của *Não bộ và giác quan* (`w1_eye`, `w1_ear`, `q5_hand`, `q5_toe`, `tray_fingertip`, `q1`). Cả kệ Chơi là hình vẽ; mọi lựa chọn và thẻ quiz là hình vẽ. Ô Học được khác loại (ô Legs and feet là ảnh). Không vết xước, không băng, không vẽ nét mặt, không chữ, không mũi tên.
 - **Hình vẽ mới (năm):** `tray_elbow` (cánh tay co ở khuỷu; món Chơi, q5, từ `elbow`, bài 5 w2), `tray_knee` (chân co ở đầu gối; món Chơi, q4, q5, từ `knee`, bài 3 w1), `explore_bend` (khuôn người nhìn nghiêng của `q1`, tư thế bước lên bậc, tô vàng nghệ khuỷu tay và đầu gối), `tray_glove` (găng tay len), `tray_sandals` (đôi dép quai hậu). Phiên chính chốt 17/11: designer vẽ găng tay và đôi dép (phương án thay ghi dưới hai món).
-- **Hình dùng lại:** *Não bộ và giác quan* bài một: `explore_think` (ô Hands), `explore_move` (ô Legs and feet, ảnh), `tray_bike` (ô Working together), `q1_head` (q2), `w1_ear` (q1, q4), `w1_eye` (q3); bài hai: `q5_hand` (món Chơi, q1), `q5_toe` (món Chơi, q1, q3, q4, q5, từ `toe`), `tray_fingertip` (món Chơi, từ `finger`, thẻ thưởng), `q3_run` (món Chơi). *Hô hấp*: `tray_mouth` (q3), `explore_faster` (q6, ảnh). *Gọi tên và nhóm động vật*: `w1` hàng rào tre (hình câu w1, q1, q3, q4, q5), `tray_stool` (w1). *Khủng long*: `w3_cat` (w1), `w3_hen` (w2).
+- **Hình dùng lại:** *Não bộ và giác quan* bài một: `explore_think` (ô Hands), `explore_move` (ô Legs and feet, ảnh), `tray_bike` (ô Working together), `q1_head` (q2), `w1_ear` (q1, q4), `w1_eye` (q3); bài hai: `q5_hand` (món Chơi, q1), `q5_toe` (món Chơi, q1, q3, q4, q5, từ `toe`), `tray_fingertip` (món Chơi, từ `finger`, thẻ thưởng), `q3_run` (món Chơi). *Hô hấp*: `tray_mouth` (q3), `explore_faster` (q6, ảnh). *Gọi tên và nhóm động vật*: `w1` hàng rào tre (hình câu w1, q1, q3, q4, q5), ghế đẩu (w1; gốc cũ `tray_stool` của bài năm đã bỏ, nay trỏ `q1_stool` của bài một chủ đề này, 29/11). *Khủng long*: `w3_cat` (w1), `w3_hen` (w2).
 - **Khung:** hình vẽ của Discoverer (1024×768, nền kem) dùng ở thẻ ba lựa chọn 5:2, thẻ hai lựa chọn 17:10, thẻ từ 2:1: làm mục riêng đệm nền kem hai bên, không cắt mất bộ phận. Thẻ `order_sequence` và món Chơi vuông.
-- **Màu:** Học: Hands `vang_hoe`, Elbows and knees `cham`, Legs and feet `gi_dong`, Working together `nau_dat`. Chơi: Cầm nắm `vang_hoe`, Co duỗi `cham`, Đi lại `gi_dong`, Không phải bộ phận cơ thể `do_son`.
+- **Màu:** Học: Hands `vang_hoe`, Elbows and knees `cham`, Legs and feet `gi_dong`, Working together `nau_dat`. Chơi (giỏ, SK-071): Để cầm nắm `vang_hoe`, Để co duỗi `cham`, Để đi lại `gi_dong` (khớp màu ô Học cùng ý).
+- **Chơi từ SK-071 bước 2 (29/11, nháp AI):** ba giỏ, ảnh giỏ là ba ô Học: "For holding" `explore_think` (đôi tay ghép tranh), "For bending" `explore_bend` (hình vẽ bước lên bậc), "For walking" `explore_move` (đôi chân đá bóng). Thẻ: bàn tay, ngón tay; khuỷu tay, đầu gối; bàn chân (năm hình vẽ cùng nét). Bỏ thẻ găng tay, đôi dép (hình vẽ gốc, nếu đã vẽ thì để trong kho, không bài nào trỏ) và đôi chân đang chạy (giống ảnh giỏ đá bóng). Không cần ảnh mới. Mục chọn ảnh (designer): thêm `tray.tray_hold` (`same_as` `explore_think`), `tray.tray_bend` (`same_as` `explore.explore_bend`), `tray.tray_walk` (`same_as` `explore_move`), crop vuông; bỏ `tray.tray_glove`, `tray.tray_sandals`, `tray.tray_legs` nếu không còn chỗ trỏ. Ảnh giỏ phải thấy bộ phận đang làm việc (đôi tay cầm mảnh ghép, khuỷu tay và đầu gối gập, chân chạm bóng).
+- **Số chỗ dùng mỗi ảnh (luật 7, sau SK-071; chốt sau `images check`):** `explore_think`, `explore_bend`, `explore_move` mỗi ảnh hai chỗ (ô Học, giỏ); `q3_run` không còn dùng ở bài này; `q5_hand` (thẻ, q1) hai; `tray_fingertip` (thẻ, từ `finger`, thẻ thưởng) ba; `tray_elbow` (thẻ, q5, từ `elbow`) ba; `tray_knee` (thẻ, q4, q5, từ `knee`) bốn và `q5_toe` (thẻ, q1, q3, q4, q5, từ `toe`) sáu có từ trước, không do giỏ (SK-077).
 
 ## Ghi chú cho dev
 
-- **Block và format:** Học `explore_groups` bốn nhóm + `word_list` (elbow, knee). Chơi `build_tray` ba chỗ, ba nhóm `required`, một nhóm `limit`, tám món. Khởi động `single_choice` (w1, hai lựa chọn), `true_false` (w2 Đúng). Quiz `single_choice` (q1, q3, q5; ba lựa chọn), `true_false` (q2 Đúng, q6 Sai), `order_sequence` (q4, ba thẻ). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`body_is_one_part`). Không có `labels` ở câu `true_false`.
+- **Block và format:** Học `explore_groups` bốn nhóm + `word_list` (elbow, knee). Chơi `sort_into_groups` (SK-071 bước 2, từng giỏ một): ba giỏ (`tray_hold`, `tray_bend`, `tray_walk`, theo thứ tự mở), năm thẻ (hai, hai, một), không món bẫy. Khởi động `single_choice` (w1, hai lựa chọn), `true_false` (w2 Đúng). Quiz `single_choice` (q1, q3, q5; ba lựa chọn), `true_false` (q2 Đúng, q6 Sai), `order_sequence` (q4, ba thẻ). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`body_is_one_part`). Không có `labels` ở câu `true_false`.
 - **Thứ tự đúng `order_sequence` q4:** `q4_ear`, `q4_knee`, `q4_foot` (thẻ trong file: `q4_knee`, `q4_foot`, `q4_ear`).
 - **Vị trí đáp án:** app xáo lựa chọn (SK-047). Thứ tự trong file theo bảng ở `_topic.md`: w1 chỗ hai (trên hai), q1 chỗ ba, q3 chỗ một, q5 chỗ hai.
-- **Màn Chơi, ví dụ để kiểm (`fill_no_limit`, SK-072):** Bàn tay, Khuỷu tay, Bàn chân → `balanced`; Bàn tay, Ngón tay, Đôi chân → `balanced` (không cần đủ ba việc); Ngón tay, Đầu gối → `start`; kéo Găng tay hay Đôi dép vào khay → bị từ chối, đọc `has_limited`, khay không đổi.
+- **Màn Chơi, ví dụ để kiểm (`sort_into_groups`, từng giỏ một):** giỏ "For holding" mở trước. Chạm Đầu gối → thẻ lắc, về kệ, đọc "Sit down. Where does your leg fold?". Chạm Bàn tay, Ngón tay → vào giỏ, giỏ đóng, giỏ "For bending" mở. Chạm Bàn chân → về kệ, đọc "What touches the floor when you step?". Chạm Khuỷu tay, Đầu gối → giỏ đóng, giỏ "For walking" mở. Chạm Bàn chân → vào giỏ → `messages.done` "Great! Each part has its own job.", mũi tên sang Quiz.
 - **Khởi động:** w1 → `co-the-cua-em/con-nguoi-cung-la-dong-vat` (bài 1; cần chạy `ids` cho bài 1 trước, nếu không `validate` báo `md_ref_unknown` "chưa có id"), w2 → `goi-ten-va-nhom-dong-vat/chim-va-bo-sat` (đã có id).
 - **Từ EN có thể ngoài Starters/Movers:** elbow, elbows, knee, knees, ankles, toe, toes, fingers, fingerprints, handlebars, pedals, bend, bends, wiggle, glove, sandals, puzzle piece, halfway, sink, beak, wings, stool. Nghe thử giọng EN "elbow", "knee", "ankles"; giọng VI "khuỷu tay", "tay lái".

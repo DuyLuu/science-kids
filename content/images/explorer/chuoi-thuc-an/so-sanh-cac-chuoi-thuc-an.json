@@ -42,8 +42,9 @@
       "lesson": "goi-ten-va-nhom-dong-vat/con-trung-va-con-vat-nhieu-chan"
     },
     "w3": {
-      "same_as": "q2",
-      "lesson": "chuoi-thuc-an/con-vat-kiem-an-the-nao"
+      "same_as": "q4",
+      "lesson": "chuoi-thuc-an/con-vat-kiem-an-the-nao",
+      "note": "designer 29/11 đêm (SK-082 E2b): trỏ q4 (ảnh gốc chuyển từ q2)."
     },
     "learn.explore.explore_same": {
       "composed": {
@@ -173,28 +174,19 @@
       "lesson": "chuoi-thuc-an/chuoi-thuc-an-la-gi"
     },
     "q2": {
-      "same_as": "learn.explore.explore_wings",
-      "lesson": "goi-ten-va-nhom-dong-vat/co-the-cac-con-vat"
+      "same_as": "learn.explore.explore_insects",
+      "lesson": "goi-ten-va-nhom-dong-vat/con-trung-va-con-vat-nhieu-chan",
+      "note": "designer 29/11 đêm (SK-082 E2b): theo brief `explore_insects` (goi-ten-va-nhom-dong-vat/con-trung-va-con-vat-nhieu-chan) → ảnh gốc goi-ten-va-nhom-dong-vat/con-trung-va-con-vat-nhieu-chan learn.explore.explore_insects"
     },
     "q3": {
-      "own": {
-        "file": "content/images/own/ho-hap/village-yard.jpg",
-        "method": "drawn"
-      },
-      "title": "A yard in a village",
-      "note": "Chép mục gốc `q3` ở discoverer/ho-hap/vi-sao-ta-phai-tho (same_as không trỏ được sang nhóm tuổi khác)."
-    },
-    "q3.q3_owl": {
-      "same_as": "q1.q1_owl",
-      "lesson": "chuoi-thuc-an/con-vat-kiem-an-the-nao"
-    },
-    "q3.q3_egret": {
-      "same_as": "q5.q5_egret",
-      "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha"
-    },
-    "q3.q3_sparrow": {
-      "same_as": "q1.q1_sparrow",
-      "lesson": "goi-ten-va-nhom-dong-vat/chim-va-bo-sat"
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sparrow_(136201105).jpeg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Sparrow_%28136201105%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Sparrow",
+      "author": "Vitalii Shmorgun",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "note": "designer 29/11 đêm (SK-082 E2b): chép mục `tray.tray_sparrow` ở discoverer/ho-hap/vi-sao-ta-phai-tho (same_as không qua nhóm tuổi; brief `tray_sparrow`)."
     },
     "q4": {
       "own": {
@@ -271,6 +263,80 @@
         "height": 1
       },
       "note": "SK-045 (designer 14/11): Cò ruồi (Bubulcus ibis) đứng trên lưng trâu nước nằm trong bãi cỏ. Crop cho khung sq."
+    },
+    "tray.tray_eats_rice": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:WIND_SWEPT_PADDIES,SATYAVEDU_AP_-_panoramio.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/77/WIND_SWEPT_PADDIES%2CSATYAVEDU_AP_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "WIND SWEPT PADDIES,SATYAVEDU AP - panoramio",
+      "author": "rajaraman sundaram",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "note": "SK-071/SK-079 (designer 29/11): chép mục `w1` ở discoverer/ho-hap/vi-sao-ta-phai-tho (same_as không trỏ được sang nhóm tuổi khác); cùng ảnh, cùng crop."
+    },
+    "tray.tray_meat": {
+      "same_as": "learn.explore.explore_amphibians",
+      "lesson": "goi-ten-va-nhom-dong-vat/ca-va-luong-cu"
+    },
+    "tray.tray_plants": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:WIND_SWEPT_PADDIES,SATYAVEDU_AP_-_panoramio.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/77/WIND_SWEPT_PADDIES%2CSATYAVEDU_AP_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "WIND SWEPT PADDIES,SATYAVEDU AP - panoramio",
+      "author": "rajaraman sundaram",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "note": "designer 29/11 tối (E1c): chép mục ảnh của discoverer discoverer/ho-hap/vi-sao-ta-phai-tho w1 (brief dùng lại hình bài Discoverer; same_as không qua nhóm tuổi)"
+    },
+    "tray.tray_eats_plants": {
+      "same_as": "learn.explore.explore_plants",
+      "lesson": "goi-ten-va-nhom-dong-vat/con-vat-an-gi",
+      "note": "designer 29/11 tối: brief trỏ explore_graze ở chuoi-thuc-an/con-vat-kiem-an-the-nao, mục đó lại same_as sang bài khác (hai bước không được); trỏ thẳng ảnh gốc"
+    },
+    "tray.tray_cabbage": {
+      "same_as": "tray_cabbage",
+      "lesson": "chuoi-thuc-an/chuoi-thuc-an-la-gi"
+    },
+    "tray.tray_grass": {
+      "same_as": "tray.tray_grass",
+      "lesson": "chuoi-thuc-an/chuoi-thuc-an-la-gi",
+      "note": "designer 29/11 tối: brief trỏ q4_grass (bản crop 5:2); thẻ Chơi khung vuông nên dùng bản vuông tray_grass của bài hai (ảnh cỏ tươi)"
+    },
+    "q2.q2_buffalo": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Water_buffalo._(9391143988).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/10/Water_buffalo._%289391143988%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Water buffalo drinking at a stream",
+      "author": "Bernard Spragg. NZ from Christchurch, New Zealand",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0.14,
+        "top": 0.48,
+        "width": 0.58,
+        "height": 0.333
+      },
+      "note": "designer 29/11 đêm (SK-082 E2b): chép mục `w1.w1_buffalo` ở discoverer/khung-long/trai-dat-rat-lau-ve-truoc (same_as không qua nhóm tuổi; brief `w1_buffalo`)."
+    },
+    "q2.q2_frog": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Chinese_Bullfrog_(Hoplobatrachus_rugulosus)_%E8%99%8E%E7%B4%8B%E8%9B%99(%E7%94%B0%E9%9B%9E)7.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Chinese_Bullfrog_%28Hoplobatrachus_rugulosus%29_%E8%99%8E%E7%B4%8B%E8%9B%99%28%E7%94%B0%E9%9B%9E%297.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Chinese Bullfrog (Hoplobatrachus rugulosus) 虎紋蛙(田雞)7",
+      "author": "Thomas Brown",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "note": "designer 29/11 đêm (SK-082 E2b): chép mục `q4.q4_frog` ở discoverer/khung-long/khung-long-la-gi (same_as không qua nhóm tuổi; brief `q4_frog`)."
+    },
+    "q2.q2_egret": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Little_egret_(Egretta_garzetta)_in_flight.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/45/Little_egret_%28Egretta_garzetta%29_in_flight.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "A little egret in flight",
+      "author": "Hobbyfotowiki",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "note": "designer 29/11 đêm (SK-082 E2b): chép mục `tray.tray_egret` ở discoverer/ho-hap/vi-sao-ta-phai-tho (same_as không qua nhóm tuổi; brief `tray_egret`)."
     }
   }
 }

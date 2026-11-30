@@ -8,6 +8,7 @@ est_minutes: 6
 sensitive: false
 archived: false
 ai_draft: true
+thinking_tool: sequence
 ---
 
 ## Tiêu đề
@@ -135,7 +136,7 @@ sentence.en: In the morning, the Sun rises slowly.
 sentence.vi: Buổi sáng, Mặt Trời từ từ mọc lên.
 fact.en: At sunrise, grass is often wet with dew.
 fact.vi: Lúc bình minh, cỏ thường ướt đẫm sương.
-> [CẦN KIỂM] Đêm trời mát, hơi nước đọng thành giọt sương trên cỏ lá; sáng sớm cỏ thường ướt sương. Nguồn (đã mở 27/11): Met Office, "Dew", https://weather.metoffice.gov.uk/learn-about/weather/types-of-weather/temperature/dew ("small droplets of water that appear on objects such as leaves or grass in the morning or evening."); University of Wisconsin–Madison, Space Science and Engineering Center, The Weather Guys, https://wxguys.ssec.wisc.edu/2017/04/24/morning-wet-grass/ (tiêu đề "Why is the grass wet in the morning, when it didn't rain?" · "Dew occurs when objects cool."). Thêm: National Weather Service, Glossary "dew", https://forecast.weather.gov/glossary.php?word=dew ("Moisture that has condensed on objects near the ground…"); National Geographic Education "Dew" ("Dew is most likely to form at night, as temperatures drop and objects cool."). Khớp, không đổi câu. Câu không giải thích sương hình thành thế nào (Discoverer).
+> Đã kiểm E2 (nguồn đã dẫn) Đêm trời mát, hơi nước đọng thành giọt sương trên cỏ lá; sáng sớm cỏ thường ướt sương. Nguồn (đã mở 27/11): Met Office, "Dew", https://weather.metoffice.gov.uk/learn-about/weather/types-of-weather/temperature/dew ("small droplets of water that appear on objects such as leaves or grass in the morning or evening."); University of Wisconsin–Madison, Space Science and Engineering Center, The Weather Guys, https://wxguys.ssec.wisc.edu/2017/04/24/morning-wet-grass/ (tiêu đề "Why is the grass wet in the morning, when it didn't rain?" · "Dew occurs when objects cool."). Thêm: National Weather Service, Glossary "dew", https://forecast.weather.gov/glossary.php?word=dew ("Moisture that has condensed on objects near the ground…"); National Geographic Education "Dew" ("Dew is most likely to form at night, as temperatures drop and objects cool."). Khớp, không đổi câu. Câu không giải thích sương hình thành thế nào (Discoverer).
 > Khớp ảnh (bình minh trên cánh đồng sương, ruộng còn ướt). Không nói gà trống (`fact` thẻ `sunrise_card` "Roosters often crow before sunrise."; ví dụ một). Không nói Mặt Trời di chuyển (câu sửa q6 `sun_stays_still`, Quyết định 26; chữ cấm "move"). Không chép ví dụ hai, ba ("the sky turns pink and gold", "we wake up for school"). Câu chính bảy từ, `fact` tám từ (chữ in mười lăm). Từ ngoài: "dew". **SK-061 chờ Duy (bài 3 có thể đổi): nếu đổi bài thì soạn lại.**
 image.brief: [ảnh] Bình minh trên cánh đồng lúa hay cánh đồng cỏ có sương mù mỏng là là mặt ruộng: Mặt Trời vừa nhô lên sát rặng cây hay chân trời, một phần còn khuất sau sương, trời hồng nhạt và vàng; dấu hiệu buổi sáng rõ (sương sớm, giọt sương, ruộng còn ướt); không người, không chữ; ảnh không chói, không chụp qua kính lọc. Ưu tiên cảnh Việt Nam. Ảnh ngang có khoảng trống (khung vuông ở Học và kệ Chơi, khung 4:3 câu q1 và q6, thẻ từ 2:1). Từ khoá tìm ảnh (EN): misty sunrise rice field; sunrise fog farmland; dawn mist countryside
 image.alt.en: A pink sky over misty fields
@@ -156,7 +157,7 @@ sentence.en: At noon, the Sun is high up.
 sentence.vi: Buổi trưa, Mặt Trời lên cao.
 fact.en: Many animals rest in the shade at noon.
 fact.vi: Nhiều con vật nghỉ ở chỗ râm mát lúc trưa.
-> [CẦN KIỂM] Nhiều con vật tránh nắng gắt giữa trưa, nghỉ ở chỗ râm, trong hang, dưới tán cây (nhất là ở nơi nóng). Nguồn (đã mở 27/11): National Geographic Education, "Desert", https://education.nationalgeographic.org/resource/desert/ ("Some xerocoles avoid the sun by resting in scarce shade." · "They sleep through the hot days and do their hunting and foraging at night."); National Park Service, Joshua Tree National Park, "Animal adaptations", https://www.nps.gov/jotr/learn/nature/animal-adaptations.htm ("These underground burrows are places where reptiles and small mammals take refuge from the blazing summer sun" · "Being active at night is a great way to beat the heat. So is seeking shelter."). Thêm: San Diego Zoo Wildlife Alliance, "Reptiles" ("must find shade or a cool spot to cool off."). **Nới:** nguồn nói "lúc nắng gắt, lúc nóng", không có nguyên chữ "noon"; câu nói "at noon" theo tên ô (giữa trưa là lúc nắng gắt), chấp nhận. Trang NPS "Animals" đề xuất cũ không nói ý này. Khớp, không đổi câu.
+> Đã kiểm E2 (nguồn đã dẫn) Nhiều con vật tránh nắng gắt giữa trưa, nghỉ ở chỗ râm, trong hang, dưới tán cây (nhất là ở nơi nóng). Nguồn (đã mở 27/11): National Geographic Education, "Desert", https://education.nationalgeographic.org/resource/desert/ ("Some xerocoles avoid the sun by resting in scarce shade." · "They sleep through the hot days and do their hunting and foraging at night."); National Park Service, Joshua Tree National Park, "Animal adaptations", https://www.nps.gov/jotr/learn/nature/animal-adaptations.htm ("These underground burrows are places where reptiles and small mammals take refuge from the blazing summer sun" · "Being active at night is a great way to beat the heat. So is seeking shelter."). Thêm: San Diego Zoo Wildlife Alliance, "Reptiles" ("must find shade or a cool spot to cool off."). **Nới:** nguồn nói "lúc nắng gắt, lúc nóng", không có nguyên chữ "noon"; câu nói "at noon" theo tên ô (giữa trưa là lúc nắng gắt), chấp nhận. Trang NPS "Animals" đề xuất cũ không nói ý này. Khớp, không đổi câu.
 > VI dùng "chỗ râm mát", không dùng chữ "bóng" (chữ cấm của chủ đề; EN "shade" không phải "shadow"). Luật 7: hình ô (giấy cắt đường làng trưa nắng) không có con vật (ô ngoài ảnh duy nhất của bài không có câu hỏi cần, Quyết định 40). Không chép ví dụ ("the sunshine feels very hot", "we eat lunch and rest", "the sky is bright blue"); món kệ "Resting at noon" là người nghỉ trưa, câu này nói con vật. Không chữ "highest", không nói Mặt Trời đi (q6). Câu chính bảy từ, `fact` tám từ (chữ in mười lăm). Từ ngoài: "shade". **SK-061 chờ Duy.**
 image.brief: [hình vẽ] Giấy cắt style E (designer vẽ 20/11, lượt 3, vì không có ảnh trưa nắng hợp lệ): đường làng giữa trưa nắng gắt, trời xanh trong, đường đất, ruộng, hàng cây sáng rực; Mặt Trời ở ngoài khung hoặc là vùng sáng ở mép trên; không bóng đổ; không người, không chữ. Khung vuông ở Học.
 image.alt.en: A sunny path between fields
@@ -178,7 +179,7 @@ sentence.en: In the evening, the Sun sets.
 sentence.vi: Chiều tối, Mặt Trời lặn.
 fact.en: Many birds fly home to sleep at sunset.
 fact.vi: Lúc Mặt Trời lặn, nhiều loài chim bay về ngủ.
-> [CẦN KIỂM] Nhiều loài chim bay về chỗ ngủ (tổ, cây, bãi đậu chung) lúc chạng vạng. Nguồn (đã mở 27/11): Cornell Lab of Ornithology, All About Birds, "Yesterday evening around dusk I watched hundreds and hundreds of birds flying over my house. What were they?", https://www.allaboutbirds.org/news/yesterday-evening-around-dusk-i-watched-hundreds-and-hundreds-of-birds-flying-over-my-house-what-were-they/ (mở bằng trình duyệt: "In the evening, hundreds of them may travel toward roosts and spend the night together."); Woodland Trust, "Starling murmurations", https://woodlandtrust.org.uk/blog/2024/12/starling-murmurations ("Flocks of starlings can often be seen coming into roost over towns across the UK in autumn" · "Always arrive well before dusk…"). Thêm: National Audubon Society, https://audubon.org/magazine/march-april-2009/how-flock-birds-can-fly-and-move-together ("…each afternoon, just before dusk, they fly in from the rural olive groves where they feed"). "Fly home to sleep" là cách nói cho trẻ của "bay về chỗ ngủ" (roost). RSPB murmuration trả 404. Khớp, không đổi câu.
+> Đã kiểm E2 (nguồn đã dẫn) Nhiều loài chim bay về chỗ ngủ (tổ, cây, bãi đậu chung) lúc chạng vạng. Nguồn (đã mở 27/11): Cornell Lab of Ornithology, All About Birds, "Yesterday evening around dusk I watched hundreds and hundreds of birds flying over my house. What were they?", https://www.allaboutbirds.org/news/yesterday-evening-around-dusk-i-watched-hundreds-and-hundreds-of-birds-flying-over-my-house-what-were-they/ (mở bằng trình duyệt: "In the evening, hundreds of them may travel toward roosts and spend the night together."); Woodland Trust, "Starling murmurations", https://woodlandtrust.org.uk/blog/2024/12/starling-murmurations ("Flocks of starlings can often be seen coming into roost over towns across the UK in autumn" · "Always arrive well before dusk…"). Thêm: National Audubon Society, https://audubon.org/magazine/march-april-2009/how-flock-birds-can-fly-and-move-together ("…each afternoon, just before dusk, they fly in from the rural olive groves where they feed"). "Fly home to sleep" là cách nói cho trẻ của "bay về chỗ ngủ" (roost). RSPB murmuration trả 404. Khớp, không đổi câu.
 > **Mang ý ví dụ hai** ("birds fly home") cho câu q5 (DOK 2, "Birds fly home. What comes next?": bé cần nối "chim bay về" với buổi chiều tối), thêm chi tiết "về ngủ" (ngoại lệ một luật 4, Quyết định 21). Luật 7: brief ảnh ghi "một con đò nhỏ hoặc đàn chim bay in đen"; content-editor chưa mở ảnh trong gói, tester xem có chim không; không có chim thì câu nói điều ảnh không thấy, vẫn được vì câu q5 cần (Quyết định 40). Không chép ví dụ một, ba. Không nói Mặt Trời đi (q6). Câu chính sáu từ, `fact` tám từ (chữ in mười bốn). Từ ngoài: không. **SK-061 chờ Duy.**
 image.brief: [ảnh] Hoàng hôn trên một dòng sông hay đầm nước lặng: Mặt Trời đỏ cam sát rặng tre hay chân trời, trời cam, đỏ, tím; một con đò nhỏ hoặc đàn chim bay in đen trên trời; không người rõ mặt, không chữ; ảnh không chói. Ưu tiên cảnh Việt Nam. Ảnh ngang có khoảng trống (khung vuông ở Học, khung 4:3 câu q3, thẻ từ 2:1). Từ khoá tìm ảnh (EN): sunset river boat; orange sunset river birds; sunset lake silhouette
 image.alt.en: An orange sky over a quiet river
@@ -200,7 +201,7 @@ sentence.en: After sunset, the streetlights come on.
 sentence.vi: Mặt Trời lặn rồi, đèn đường bật sáng.
 fact.en: The sky stays light a while after sunset.
 fact.vi: Trời vẫn còn sáng một lúc sau khi Mặt Trời lặn.
-> [CẦN KIỂM] Sau khi Mặt Trời lặn (lúc chạng vạng), bầu trời còn sáng mờ một lúc rồi mới tối hẳn. Nguồn (đã mở 27/11): National Weather Service (Sioux Falls), "Twilight", https://www.weather.gov/fsd/twilight ("Evening civil twilight begins at sunset" · "…the atmosphere is partially illuminated by the sun, being neither totally dark or completely lit."); Hong Kong Observatory, "What is twilight?", https://www.hko.gov.hk/en/education/astronomy-and-time/astronomy/00408-what-is-twilight.html (chạng vạng dân sự: "there will be still ample light to make possible large scale operations, requiring outline only."). Khớp.
+> Đã kiểm E2 (nguồn đã dẫn) Sau khi Mặt Trời lặn (lúc chạng vạng), bầu trời còn sáng mờ một lúc rồi mới tối hẳn. Nguồn (đã mở 27/11): National Weather Service (Sioux Falls), "Twilight", https://www.weather.gov/fsd/twilight ("Evening civil twilight begins at sunset" · "…the atmosphere is partially illuminated by the sun, being neither totally dark or completely lit."); Hong Kong Observatory, "What is twilight?", https://www.hko.gov.hk/en/education/astronomy-and-time/astronomy/00408-what-is-twilight.html (chạng vạng dân sự: "there will be still ample light to make possible large scale operations, requiring outline only."). Khớp.
 > Đổi 27/11 (chốt nguồn): bản trước "Soon after sunset, the sky turns deep blue." · "Mặt Trời vừa lặn, bầu trời chuyển xanh thẫm." chỉ đỡ một phần: không trang cơ quan nào mở được nói "deep blue" hay "blue hour" (chỉ có trang nhiếp ảnh, EarthSky, timeanddate; WMO Cloud Atlas chỉ tả bóng Trái Đất "dark blue−grey"). Câu mới là câu thay đã ghi sẵn, đỡ đủ bởi hai trích trên. Đảo vế so với câu thay ("After sunset, the sky stays light a while.") để không lặp ba chữ đầu "After sunset, the" của câu chính; VI cũng không mở đầu "Mặt Trời lặn rồi" như câu chính VI. Khớp ảnh (phố chạng vạng, trời còn xanh tím, đèn vàng): câu nói vì sao trời trong ảnh chưa tối. Không chép ví dụ ("families eat dinner together", "the first stars come out", "it is time to go home"); không nói đèn bật (đáp án câu q5, câu chính đã nói). Không chữ "night falls", "lights" của câu q5; "light" ở đây là tính từ (trời còn sáng). Không nói trời tối (q5). Câu chính sáu từ, `fact` tám từ (chữ in mười bốn). Từ ngoài: "while" (?). **SK-061 chờ Duy.**
 image.brief: [ảnh] Một con phố nhỏ hay đường làng lúc chạng vạng, trời còn xanh tím, đèn đường vừa bật ánh vàng, vài cửa sổ nhà sáng đèn; không biển hiệu có chữ, không biển số xe, không người rõ mặt. Ảnh ngang có khoảng trống (khung vuông ở Học và kệ Chơi, thẻ ba lựa chọn 5:2 câu q2, q5; bài 5 kệ và câu q4; bài 6 w3). Từ khoá tìm ảnh (EN): streetlights dusk street; street lamps twilight village; dusk street lights blue hour
 image.alt.en: Yellow lamps under a purple sky
@@ -223,99 +224,66 @@ term_keys: sunrise, sunset
 
 ## Chơi
 
-> Bé chọn ba cảnh buổi sáng hoặc chiều tối. Món bẫy là hai cảnh buổi trưa (cũng là một buổi trong ngày). Đạt khi khay có đủ ba món đúng (`fill_no_limit`, SK-072); món bẫy bị từ chối, không lên khay.
-> Kệ sáu món (lượt 2 thêm `tray_noon_rest`), **toàn hình vẽ giấy cắt** từ lượt 4 (designer 20/11), có dấu hiệu đời sống để nhận ra buổi (gà gáy, sương sớm; đèn đường, cửa sổ sáng đèn). **Không có ảnh hoàng hôn trên kệ** (dễ lẫn với bình minh).
+> SK-080 đợt 1 (content-editor 29/11 chiều, nháp AI): ráp hình `arrange_board` `row` "Một ngày của Mặt Trời", đúng layout ghi chờ ở SK-071 bước 2. Ba ô: buổi sáng (bình minh có sương) → buổi trưa (nắng trưa) → chiều tối (đèn đường bật). Ba thẻ bé đặt, không ô mốc (bậc 2 của Explorer). App tự vẽ hai mũi tên, không nhãn mũi tên.
+> **Lệch đề xuất SK-071 (ghi lý do):** đề xuất đặt sẵn ô buổi sáng và cho mỗi ô hai thẻ. SK-080 đợt 1 chấm mỗi ô đúng một thẻ, và đặt sẵn ô đầu thì chỉ còn hai thẻ bé đặt, dưới `arrange_card_count` Explorer (ba tới năm). Nên ba ô, ba thẻ, không ô mốc; ô đầu sáng trước (luật từng ô một), `start` mời bé tìm cảnh đầu ngày. Gà gáy, cửa sổ sáng đèn, nghỉ trưa (ba hình vẽ còn lại) không làm thẻ thừa (Explorer không thẻ nhiễu).
+> Cả ba thẻ là hình vẽ giấy cắt của kệ cũ (cùng nét, một kiểu hình), không ảnh chụp hoàng hôn (SK-061 khuyến nghị 7, Quy ước hình số bảy). Brief gốc ba hình chuyển sang ba thẻ (khoá mới `arrange_*`); `tray_rooster`, `tray_windows`, `tray_noon_rest` bỏ (grep 29/11: không bài nào trỏ khoá khay bài 3; bài 5 có `tray_streetlights` riêng của bài đó).
+> Chế độ từng ô một: sai thì thẻ nảy về, app tự đọc `feedback`; sai hai lần thì thẻ đúng sáng. Không nút Xong.
+> Câu q4 (`order_sequence` buổi sáng, buổi trưa, chiều tối; ba hình vẽ khác cùng một ngôi nhà) hỏi cùng thứ tự: **cần PM xem** có đổi câu q4 khi mở lại Quiz không. *(PM chốt 29/11 tối mục 8: đổi; E2 đã đổi q4 sang `single_choice` "Which one comes just before noon?".)* Câu q2 (lựa chọn gà trống) trước dựa một phần vào món gà gáy ở kệ; nay dựa vào câu chính ô Sunrise và thẻ thưởng `sunrise_card` ("Roosters often crow before sunrise.", sau Quiz) cùng câu ví dụ từ `sunrise`: tester xem câu q2 còn đỡ được không.
 
-### tray
-id: 479f4dc1-76e3-4e51-a103-bbca740468fc
-type: build_tray
+### arrange
+id: 0b99b487-dd19-43fd-9171-389ab6f4f56a
+type: arrange_board
 version: 1
-prompt.en: Find morning and evening
-prompt.vi: Tìm buổi sáng và chiều tối
-capacity: 3
-success_when: fill_no_limit
-messages.start.en: Pick three morning or evening pictures.
-messages.start.vi: Em chọn ba cảnh buổi sáng hoặc chiều tối nhé.
-messages.balanced.en: Great! You found morning and evening.
-messages.balanced.vi: Tuyệt! Em tìm được buổi sáng và chiều tối.
-messages.has_limited.en: That is midday, when the Sun is high.
-messages.has_limited.vi: Đó là buổi trưa, lúc Mặt Trời lên cao.
-> SK-072: bỏ `messages.full`, `messages.missing.*`. Câu `start` cũ "Pick a morning and an evening." mời chọn hai món, nay khay cần đủ ba món nên đổi. Kệ có hai cảnh sáng, hai cảnh chiều tối: ba món đúng nào cũng có cả sáng lẫn chiều tối, nên `balanced` vẫn đúng. `has_limited` đúng với cả hai món bẫy (nắng trưa, nghỉ trưa).
+layout: row
+prompt.en: Put the day in order.
+prompt.vi: Em xếp một ngày theo thứ tự nhé.
+messages.start.en: Tap what comes first in the day.
+messages.start.vi: Em chạm vào cảnh đến đầu tiên trong ngày.
+messages.done.en: Morning, noon, then evening!
+messages.done.vi: Buổi sáng, buổi trưa, rồi chiều tối!
 
-#### group tray_morning
-label.en: Morning
-label.vi: Buổi sáng
-color: vang_hoe
-role: required
+#### slot arrange_s1
+answer: arrange_sunrise
 
-#### group tray_evening
-label.en: Evening
-label.vi: Chiều tối
-color: cham
-role: required
+#### slot arrange_s2
+answer: arrange_noon
 
-#### group tray_midday
-label.en: Midday
-label.vi: Buổi trưa
-color: do_son
-role: limit
+#### slot arrange_s3
+answer: arrange_streetlights
 
-#### item tray_rooster
-label.en: Rooster crowing
-label.vi: Gà trống gáy
-group: tray_morning
-image.brief: [hình vẽ] Giấy cắt style E, cùng nét với năm món kia của kệ (lượt 3: cả kệ bài 3 là hình vẽ): một con gà trống đứng trên hàng rào tre, ngửa cổ gáy, nền sáng sớm hồng nhạt; không chữ. Khung vuông.
-image.alt.en: A rooster crowing
-image.alt.vi: Con gà trống đang gáy
-
-#### item tray_sunrise
+#### card arrange_sunrise
 label.en: Misty sunrise
 label.vi: Bình minh có sương
-group: tray_morning
-image.brief: [hình vẽ] Giấy cắt style E, cùng nét với kệ: Mặt Trời vừa nhô sau rặng tre, trời hồng nhạt, sương trắng mỏng trên ruộng; không chữ. Khung vuông.
+image.brief: [hình vẽ] Giấy cắt style E, cùng nét với hai thẻ kia của bảng (trước 29/11 là món kệ `tray_sunrise`): Mặt Trời vừa nhô sau rặng tre, trời hồng nhạt, sương trắng mỏng trên ruộng; không chữ. Khung vuông.
 image.alt.en: A pink sky over misty fields
 image.alt.vi: Trời hồng trên cánh đồng sương
-> Nếu designer không có ảnh bình minh với dấu hiệu buổi sáng rõ, thay món này bằng ảnh đời sống buổi sáng khác (`_topic.md` Còn mở số ba).
+feedback.en: Look! The Sun is just coming up.
+feedback.vi: Em nhìn kìa, Mặt Trời vừa nhô lên.
 
-#### item tray_streetlights
-label.en: Streetlights on
-label.vi: Đèn đường bật
-group: tray_evening
-image.brief: [hình vẽ] Giấy cắt style E, cùng nét với kệ: một con đường có hàng đèn đường vừa bật ánh vàng, trời xanh tím chạng vạng; không chữ, không biển hiệu. Khung vuông.
-image.alt.en: Yellow lamps under a purple sky
-image.alt.vi: Đèn vàng dưới trời tím
-
-#### item tray_windows
-label.en: Lit windows
-label.vi: Cửa sổ sáng đèn
-group: tray_evening
-image.brief: [hình vẽ] Giấy cắt style E, cùng nét với kệ: mấy ngôi nhà lúc chạng vạng, trời xanh thẫm, các cửa sổ sáng đèn vàng ấm; không đèn đường (khác món đèn đường), không người, không chữ. Khung vuông.
-image.alt.en: Warm lights in house windows
-image.alt.vi: Ánh đèn ấm trong cửa sổ
-
-#### item tray_noon
+#### card arrange_noon
 label.en: Midday sun
 label.vi: Nắng trưa
-group: tray_midday
-image.brief: [hình vẽ] Giấy cắt style E, cùng nét với kệ: đường làng giữa trưa nắng gắt, trời xanh trong; không bóng đổ, không người, không chữ. Khung vuông.
+image.brief: [hình vẽ] Giấy cắt style E, cùng nét với hai thẻ kia của bảng (trước 29/11 là món kệ `tray_noon`): đường làng giữa trưa nắng gắt, trời xanh trong; không bóng đổ, không người, không chữ. Khung vuông.
 image.alt.en: A sunny path between fields
 image.alt.vi: Lối đất giữa ruộng nắng gắt
+feedback.en: Look! The sunshine is bright and strong.
+feedback.vi: Em nhìn kìa, nắng sáng và gắt.
 
-#### item tray_noon_rest
-label.en: Resting at noon
-label.vi: Nghỉ trưa
-group: tray_midday
-image.brief: [hình vẽ] Giấy cắt style E, cùng nét với kệ: giữa trưa nắng gắt, một bác nông dân đội nón lá ngồi nghỉ dưới gốc cây bên bờ ruộng, vẽ nghiêng hay từ sau, không nét mặt; trời xanh trong, ruộng sáng rực; không chữ. Khung vuông.
-image.alt.en: A farmer resting under a tree
-image.alt.vi: Bác nông dân nghỉ dưới gốc cây
-> Lượt 2 (tester n7): món bẫy thứ hai cho nhóm Buổi trưa, kệ đủ sáu món (hai cột).
-> Lượt 3 (designer 20/11): không có ảnh người nghỉ trưa hợp giấy phép; ảnh đang dùng là đường làng Gò Công Tây nắng gắt, xe ngựa ở xa. Nhãn từng đổi sang "Lane at noon" · "Đường làng buổi trưa".
-> Lượt 4 (designer lượt 3, 20/11): cả kệ thành hình vẽ, món này vẽ bác nông dân nghỉ trưa dưới gốc cây; nhãn trở lại "Resting at noon" · "Nghỉ trưa", `alt` theo đề xuất designer.
+#### card arrange_streetlights
+label.en: Streetlights on
+label.vi: Đèn đường bật
+image.brief: [hình vẽ] Giấy cắt style E, cùng nét với hai thẻ kia của bảng (trước 29/11 là món kệ `tray_streetlights`): một con đường có hàng đèn đường vừa bật ánh vàng, trời xanh tím chạng vạng; không chữ, không biển hiệu. Khung vuông.
+image.alt.en: Yellow lamps under a purple sky
+image.alt.vi: Đèn vàng dưới trời tím
+feedback.en: Look! The lamps are on. Is it dark?
+feedback.vi: Em nhìn kìa, đèn đã bật. Trời tối chưa?
+> Explorer không đọc chữ: thẻ chỉ có ảnh, `label` là tên app đọc sau khi chạm (ba nhãn đã có clip ở khay cũ; khoá mới thì sinh lại). `feedback` tả điều nhìn thấy trong hình, không nói ô nào, không chữ "move" (câu q6 `sun_stays_still`); dài nhất tám từ (hai câu). `prompt` năm từ, `start` bảy từ, `done` bốn từ. Chữ mới **cần clip** EN và VI: `prompt`, `start`, `done`, ba `feedback`.
 
 ## Quiz
 
-> Sáu câu, dễ tới khó. DOK từ q1 tới q6: 1, 1, 1, 2, 2, 2. Ba format: `true_false` (q1 Đúng, q3 Đúng, q6 Sai), `single_choice` (q2, q5; ba lựa chọn), `order_sequence` (q4).
+> Sáu câu, dễ tới khó. DOK từ q1 tới q6: 1, 1, 1, 2, 2, 2. Hai format (từ E2 29/11 tối): `true_false` (q1 Đúng, q3 Đúng, q6 Sai), `single_choice` (q2, q4, q5; ba lựa chọn). Câu q4 `order_sequence` cũ bỏ vì lặp bảng ráp; q4 dùng lại ba hình vẽ đó ở khung 5:2.
 > Loại hình: q1, q3, q6 một ảnh; q2, q5 ba **hình vẽ** (lượt 4: gà trống, đường làng trưa, đèn đường; cùng nội dung với hình kệ, đều đã gặp); q4 ba **hình vẽ** giấy cắt mới, cùng khung. Không câu nào trộn ảnh với hình vẽ.
+> SK-071 (29/11): tới khi có bảng SK-080, bài không có Chơi, nên hình gà trống gáy (q2, q5) bé gặp lần đầu ở Quiz; đường làng trưa (ô Noon) và đèn đường (ô Lights on, bản ảnh chụp) bé đã gặp ở Học. Đáp án q2 (trưa), q5 (đèn) là hình quen, hình mới duy nhất là lựa chọn sai gà trống: vẫn đúng quy ước "đáp án không là ảnh mới duy nhất". Không đổi Quiz.
 
 ### q1
 id: bec88acb-9187-44c2-8ece-4a7c71edd003
@@ -407,42 +375,48 @@ feedback_false.vi: Bầu trời này ửng cam và đỏ.
 
 ### q4
 id: 17e4a3c0-ea25-49e0-87d5-0c58945a5bf0
-format: order_sequence
+format: single_choice
 version: 1
 dok: 2
-prompt.en: Start with the morning. Put them in order.
-prompt.vi: Bắt đầu từ buổi sáng. Em xếp theo thứ tự nhé.
+prompt.en: Which one comes just before noon?
+prompt.vi: Lúc nào đến ngay trước buổi trưa?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
 image.alt.en: A bamboo fence in a garden
 image.alt.vi: Hàng rào tre trước khu vườn
-answer: q4_morning, q4_noon, q4_evening
-hint.en: Evening comes at the end.
-hint.vi: Chiều tối đến sau cùng.
-explanation_correct.en: Yes! Then night comes, and we sleep.
-explanation_correct.vi: Đúng rồi! Sau đó là đêm, mình đi ngủ.
-explanation_wrong.en: The order is morning, noon, then evening.
-explanation_wrong.vi: Thứ tự là buổi sáng, buổi trưa, rồi chiều tối.
-> DOK 2: xếp ba cảnh của một ngày (SK-061 khuyến nghị 7). `prompt` nêu đầu buổi sáng; gợi ý chỉ nhắc đầu kia. Thẻ trong file không theo thứ tự đúng.
-> Ba **hình vẽ** giấy cắt mới, cùng ngôi nhà, cánh đồng như `explore_day` bài 2, cùng khung vuông; mỗi hình có một dấu hiệu đời sống ngoài vị trí Mặt Trời (gà gáy; nón lá phơi hiên lúc trưa; cửa sổ sáng đèn, chim bay về) để bé xếp được bằng nhiều cách nhìn. Không bóng đổ trong cả ba hình (Discoverer #12).
+hint.en: Think of what you do after waking up.
+hint.vi: Em nghĩ tới lúc em vừa thức dậy nhé.
+explanation_correct.en: Yes! Morning comes first, then noon.
+explanation_correct.vi: Đúng rồi! Buổi sáng đến trước, rồi tới buổi trưa.
+explanation_wrong.en: The answer is morning. It comes before noon.
+explanation_wrong.vi: Đáp án là buổi sáng. Buổi sáng đến trước buổi trưa.
+> **E2 29/11 tối (PM chốt sau E1 mục 8; tester SK-071 E1e mục 6):** câu cũ `order_sequence` "Start with the morning. Put them in order." (sáng → trưa → chiều tối) lặp đúng bảng ráp `row` ngay trước Quiz, nên đổi sang `single_choice` cùng vai (ô q4, DOK 2, ý thứ tự trong ngày). Giữ ba hình vẽ của câu cũ làm ba lựa chọn (khoá giữ); đáp án là buổi sáng, đặt ở chỗ hai trong file. Câu thay, giữ `id` cũ của ô (gắn lại 29/11 đêm), cần `tts` `prompt`, `hint`, giải thích, `feedback` hai lựa chọn sai (nhãn ba lựa chọn giữ chữ cũ).
+> DOK 2: bé suy thứ tự quanh một mốc (buổi trưa) mà không xếp lại cả dãy như bảng ráp. Không trùng câu q2 (lúc Mặt Trời cao nhất, đáp án trưa) và q5 (sau khi chim về tổ, đáp án lên đèn). Ba hình vẽ cùng ngôi nhà, mỗi hình có dấu hiệu đời sống (gà gáy; nón lá phơi hiên lúc trưa; cửa sổ sáng đèn, chim bay về).
 
-#### item q4_evening
+#### option q4_evening
+correct: false
+feedback.en: Evening comes after noon, at the end.
+feedback.vi: Chiều tối đến sau buổi trưa, cuối ngày.
 label.en: evening
 label.vi: chiều tối
-image.brief: [hình vẽ] Giấy cắt style E, cùng ngôi nhà mái ngói, cây cau, rặng tre, cánh đồng như `explore_day` bài 2: Mặt Trời tròn đỏ cam đã khuất một nửa sau rặng tre ở mép phải, trời cam ở thấp chuyển tím ở cao, cửa sổ sáng đèn vàng, một đàn chim nhỏ bay về phía rặng tre. Không người, không chữ, không bóng đổ. Khung vuông. Cùng nét, cùng bảng màu với `q4_morning`, `q4_noon`.
+image.brief: [hình vẽ] Giấy cắt style E, cùng ngôi nhà mái ngói, cây cau, rặng tre, cánh đồng như `explore_day` bài 2: Mặt Trời tròn đỏ cam đã khuất một nửa sau rặng tre ở mép phải, trời cam ở thấp chuyển tím ở cao, cửa sổ sáng đèn vàng, một đàn chim nhỏ bay về phía rặng tre. Không người, không chữ, không bóng đổ. Khung 5:2 (từ E2 29/11 tối: lựa chọn `single_choice`; trước là thẻ `order_sequence` vuông). Cùng nét, cùng bảng màu với `q4_morning`, `q4_noon`.
 image.alt.en: Orange sky and lit windows
 image.alt.vi: Trời cam và cửa sổ sáng đèn
 
-#### item q4_morning
+#### option q4_morning
+correct: true
 label.en: morning
 label.vi: buổi sáng
-image.brief: [hình vẽ] Giấy cắt style E, cùng ngôi nhà, cảnh như `q4_evening`: Mặt Trời tròn vàng nhạt vừa nhô một nửa lên sau rặng tre ở mép trái, trời hồng nhạt chuyển xanh nhạt, sương mỏng trắng trên ruộng, một con gà trống đứng trên hàng rào ngửa cổ gáy; cửa sổ không sáng đèn. Không người, không chữ, không bóng đổ. Khung vuông.
+image.brief: [hình vẽ] Giấy cắt style E, cùng ngôi nhà, cảnh như `q4_evening`: Mặt Trời tròn vàng nhạt vừa nhô một nửa lên sau rặng tre ở mép trái, trời hồng nhạt chuyển xanh nhạt, sương mỏng trắng trên ruộng, một con gà trống đứng trên hàng rào ngửa cổ gáy; cửa sổ không sáng đèn. Không người, không chữ, không bóng đổ. Khung 5:2 (từ E2 29/11 tối).
 image.alt.en: Pink sky and a crowing rooster
 image.alt.vi: Trời hồng và gà trống đang gáy
 
-#### item q4_noon
+#### option q4_noon
+correct: false
+feedback.en: This is noon. Look for an earlier time.
+feedback.vi: Đây là buổi trưa. Em tìm lúc sớm hơn nhé.
 label.en: noon
 label.vi: buổi trưa
-image.brief: [hình vẽ] Giấy cắt style E, cùng ngôi nhà, cảnh như `q4_evening`: Mặt Trời tròn vàng đậm ở chính giữa phía trên khung, trời xanh đậm, cánh đồng và sân sáng rực, một chiếc nón lá treo ở hiên; không gà, không chim, cửa sổ không sáng đèn. Không người, không chữ, không bóng đổ. Khung vuông.
+image.brief: [hình vẽ] Giấy cắt style E, cùng ngôi nhà, cảnh như `q4_evening`: Mặt Trời tròn vàng đậm ở chính giữa phía trên khung, trời xanh đậm, cánh đồng và sân sáng rực, một chiếc nón lá treo ở hiên; không gà, không chim, cửa sổ không sáng đèn. Không người, không chữ, không bóng đổ. Khung 5:2 (từ E2 29/11 tối).
 image.alt.en: Blue sky and a hat on the porch
 image.alt.vi: Trời xanh và nón lá treo hiên
 
@@ -512,7 +486,7 @@ explanation_wrong.en: This is false. The Sun sets each evening.
 explanation_wrong.vi: Câu này sai. Chiều nào Mặt Trời cũng lặn.
 feedback_true.en: This Sun is low, close to the fields.
 feedback_true.vi: Mặt Trời này còn thấp, sát cánh đồng.
-> Câu misconception (`sun_stays_still`), bằng hình, DOK 2: bé chưa để ý Mặt Trời ở chỗ khác nhau trong ngày sẽ chạm gật đầu. Câu chỉ kiểm một việc. Hình bình minh (Mặt Trời thấp) là đúng vật được nói tới; `feedback_true` chỉ vào điều thấy trong hình. `explanation_correct` là đúng câu `correction` ở `_topic.md`.
+> Câu misconception (`sun_stays_still`), bằng hình, DOK 2: bé chưa để ý Mặt Trời ở chỗ khác nhau trong ngày sẽ chạm ngón cái lên. Câu chỉ kiểm một việc. Hình bình minh (Mặt Trời thấp) là đúng vật được nói tới; `feedback_true` chỉ vào điều thấy trong hình. `explanation_correct` là đúng câu `correction` ở `_topic.md`.
 > Lời "rises, climbs high, sets" · "mọc, lên cao, lặn" là cách nói thường ngày (SK-061 khuyến nghị 2), không nói Mặt Trời hay Trái Đất chuyển động.
 > [CẦN KIỂM] Quan niệm `sun_stays_still` (mục Misconceptions ở `_topic.md`).
 
@@ -588,12 +562,13 @@ image.alt.vi: Bác nông dân ra đồng lúc bình minh
 - **Một câu, một kệ, một loại hình:** kệ sáu hình vẽ; câu q2, q5 ba hình vẽ; câu q4 ba hình vẽ; câu w1 hai hình vẽ giấy cắt; câu w2 hai hình dùng lại từ *Cơ thể của em* (gốc là hình vẽ gần thực tế của Discoverer, nền kem trơn, khác nét giấy cắt; tester n6), không trộn với ảnh chụp.
 - **Ảnh chụp mới (ba):** `explore_sunrise`, `explore_sunset`, `explore_lights`; `sunrise_card` là hình vẽ. `explore_noon`, `tray_windows`, `tray_noon_rest` và các món kệ từ lượt 4 là hình vẽ. Giữ đúng key và `alt` các hình gốc.
 - **Dùng lại:** `co-the-cua-em/nam-giac-quan-cua-em` `tray_rooster`, `explore_see`, `explore_hear`; bài 2 `explore_day`, `explore_night`; hàng rào tre.
-- **Màu:** Học: Sunrise `vang_hoe`, Noon `do_son`, Sunset `cham`, Lights on `gi_dong`. Chơi: Buổi sáng `vang_hoe`, Chiều tối `cham`, Buổi trưa `do_son`.
+- **Màu:** Học: Sunrise `vang_hoe`, Noon `do_son`, Sunset `cham`, Lights on `gi_dong`. Chơi: bảng `arrange_board` không dùng màu nhóm.
+- **Chơi `arrange_board` (SK-080, 29/11):** ba thẻ hình vẽ giấy cắt (đã vẽ ở lượt 4, 20/11), crop vuông 1:1 (khung `arrange_card`): bình minh có sương, nắng trưa, đèn đường bật. Designer chuyển ba mục ảnh `tray.tray_sunrise`, `tray.tray_noon`, `tray.tray_streetlights` sang khoá ba thẻ `arrange_sunrise`, `arrange_noon`, `arrange_streetlights` (dev xác nhận dạng khoá thẻ `arrange_board` trong file chọn ảnh); ba hình `tray_rooster`, `tray_windows`, `tray_noon_rest` không còn dùng. Không ảnh mới, không nền.
 
 ## Ghi chú cho dev
 
-- **Block và format:** Học `explore_groups` bốn nhóm + `word_list` (sunrise, sunset). Chơi `build_tray` ba chỗ, hai nhóm `required`, một nhóm `limit` (hai món), sáu món. Khởi động `single_choice` hai lựa chọn (w1, w2). Quiz `true_false` (q1 Đúng, q3 Đúng, q6 Sai), `single_choice` (q2, q5; ba lựa chọn), `order_sequence` (q4, ba thẻ). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`sun_stays_still`).
-- **Màn Chơi, ví dụ để kiểm (`fill_no_limit`, SK-072):** Gà trống gáy, Bình minh có sương, Đèn đường bật → `balanced`; Bình minh có sương, Đèn đường bật, Cửa sổ sáng đèn → `balanced`; Gà trống gáy, Đèn đường bật → `start` (khay ba chỗ, còn thiếu một món); kéo Nắng trưa hay Nghỉ trưa vào khay → bị từ chối, đọc `has_limited`, khay không đổi.
+- **Block và format:** Học `explore_groups` bốn nhóm + `word_list` (sunrise, sunset). Chơi (SK-080, 29/11) `arrange_board` (`arrange`), `layout: row`, ba ô, ba thẻ bé đặt, không `fixed`; Explorer `one_slot_at_a_time`; `thinking_tool: sequence` ở frontmatter. Khởi động `single_choice` hai lựa chọn (w1, w2). Quiz `true_false` (q1 Đúng, q3 Đúng, q6 Sai), `single_choice` (q2, q4, q5; ba lựa chọn; q4 đổi từ `order_sequence` ở E2 29/11 tối, đáp án `q4_morning`, giữ `id` cũ). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`sun_stays_still`).
+- **Màn Chơi, ví dụ để kiểm (SK-080, từng ô một):** ô một sáng; chạm Đèn đường bật → nảy về, đọc "Look! The lamps are on. Is it dark?"; chạm Bình minh có sương → vào ô một, ô hai sáng; chạm Nắng trưa → vào ô hai; chạm Đèn đường bật → vào ô ba → đọc `done`, mũi tên sang Quiz.
 - **Khởi động trỏ:** w1 → bài 2 của chủ đề này; w2 → `co-the-cua-em/nam-giac-quan-cua-em` (đã có id).
 - **Hình vẽ:** ba mục `own` trong `content/images/explorer/bau-troi-ngay-va-dem/mat-troi-moc-mat-troi-lan.json`.
 - **Từ EN có thể ngoài Starters/Movers:** sunrise, sunset, noon, midday, misty, blazing, streetlights, crow, glow. Nghe thử giọng VI đọc "chang chang", "ửng cam", "chạng vạng".

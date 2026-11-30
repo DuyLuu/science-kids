@@ -14,11 +14,11 @@
       "lesson": "be-mat-trai-dat/nui-lua"
     },
     "w3.w3_island": {
-      "same_as": "tray.tray_island",
+      "same_as": "q3.q3_island",
       "lesson": "be-mat-trai-dat/dat-va-nuoc-tren-trai-dat"
     },
     "w3.w3_mountain": {
-      "same_as": "tray.tray_mountain",
+      "same_as": "q1.q1_mountain",
       "lesson": "be-mat-trai-dat/dat-va-nuoc-tren-trai-dat"
     },
     "w3.w3_forest": {
@@ -137,10 +137,10 @@
       "lesson": "khung-long/vi-sao-khung-long-bien-mat"
     },
     "tray.tray_forest": {
-      "same_as": "tray.tray_forest",
-      "lesson": "be-mat-trai-dat/dat-va-nuoc-tren-trai-dat"
+      "same_as": "w1.w1_forest",
+      "lesson": "thoi-tiet-va-thien-tai/lu-lut-va-han-han"
     },
-    "tray.tray_valley": {
+    "tray.tray_slide": {
       "same_as": "learn.explore.explore_where"
     },
     "tray.tray_loose_soil": {
@@ -217,7 +217,7 @@
       "lesson": "be-mat-trai-dat/nui-lua"
     },
     "q4": {
-      "same_as": "tray.tray_mountain",
+      "same_as": "q1.q1_mountain",
       "lesson": "be-mat-trai-dat/dat-va-nuoc-tren-trai-dat"
     },
     "q4.q4_river": {
@@ -266,6 +266,9 @@
       },
       "title": "Vetiver grass with very long roots",
       "note": "SK-063 (designer 22/11): vẽ giấy cắt style E bằng SVG (lớp giấy chồng, bóng đổ paperE nướng sẵn; không nét viền, không gradient, không chữ, không nét mặt người, trẻ vẽ từ phía sau), xuất JPEG 1024x1024. Khung vuông 1:1 cho thẻ thưởng: khóm cỏ hương bài nhổ lên, còn cục đất ở gốc, chùm rễ nâu dài toả xuống, dài hơn hẳn phần lá; nền giấy điệp, đĩa giấy lõm; không tay, người, chữ. Vẽ vì không có ảnh rễ cỏ hương bài hợp giấy phép (brief cho phép); content-editor đổi nhãn brief thành [hình vẽ]."
+    },
+    "tray.tray_hold": {
+      "same_as": "reward.vetiver_roots"
     }
   }
 }

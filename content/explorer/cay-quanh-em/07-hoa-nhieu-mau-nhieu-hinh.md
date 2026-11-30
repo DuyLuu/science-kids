@@ -8,6 +8,7 @@ est_minutes: 6
 sensitive: false
 archived: false
 ai_draft: true
+thinking_tool: cluster
 ---
 
 ## Tiêu đề
@@ -22,7 +23,7 @@ vi: Em so sánh được hoa theo màu và hình.
 > Sườn: Oak Y1 L6 `common-flowering-plants` (`docs/oak/identifying-plants-and-their-basic-parts.md`). Hoa của sườn (anh túc, lưu ly, cúc) thay bằng sen, hướng dương, hoa giấy, hoa mai, hoa phượng. Không app nhận diện cây (sườn có): gọi tên hoa bằng chọn hình.
 > Bài `review`: Khởi động ôn trộn bài 6, bài 3 và *Thời tiết và các mùa* (mốc khoảng một tháng); câu q5 nối bài 1, 4, 5 (hạt có từ hoa).
 > Ví dụ cây không có hoa chỉ là dương xỉ, rêu; không cỏ, lúa, xoài. Chỉ nói "hoa giấy", không "cánh hoa giấy" (phần màu là lá bắc). Có câu ngắm hoa, không hái (ý chính ba, ô Colours, câu q3).
-> Sửa `all_plants_have_flowers` ở ý chính một, ô No flowers, phần Chơi (nhóm `limit`) và câu q6 (gắn key).
+> Sửa `all_plants_have_flowers` ở ý chính một, ô No flowers, phần Chơi (nhóm `limit`) và câu q6 (gắn key). *(SK-071 bước 2, 29/11: phần Chơi nay là giỏ "No flowers", không còn nhóm `limit`; 29/11 chiều giỏ này chuyển xuống mở cuối.)*
 
 ## Ý chính
 1.en: Some plants have flowers. Some do not.
@@ -235,106 +236,118 @@ term_keys: petal, colour
 
 ## Chơi
 
-> Bé chọn ba bông hoa ba màu: một hoa hồng (hoa sen hoặc hoa giấy), một hoa vàng (hướng dương hoặc hoa mai), một hoa đỏ (hoa phượng). Đạt khi khay có đủ ba bông hoa, không cần mỗi màu một bông (`fill_no_limit`, SK-072); cây không có hoa bị từ chối, không lên khay.
-> Món bẫy: dương xỉ, rêu: cũng là cây, xanh tươi, nhưng không có hoa (sửa `all_plants_have_flowers`). Kệ bảy món, toàn ảnh chụp. Kệ có hoa mai, không có hoa đào (luật không đặt hoa đào cạnh hoa mai). Nhãn nhóm `limit` "No flowers" trùng nhãn ô Học.
+> **Bài ráp hình lớn của chủ đề** (SK-081, content-editor 29/11 tối, nháp AI; kế hoạch `docs/explorer-device-plan.md` E1a; lộ trình ở `_topic.md`, khối 07, bậc 4, `capstone`). Xếp vào giỏ (`sort_into_groups`, chế độ từng giỏ một): ba giỏ là ba chặng của bông hoa bé học ở bài bốn, năm, "Flowers" · "Hoa" (hoa sen, hoa giấy), "Fruits" · "Quả" (bí non, xoài xanh), "Seeds" · "Hạt" (lạc, đậu xanh). Sáu thẻ, hai mỗi giỏ: bí non, xoài xanh (bài bốn), lạc (bài năm), đậu xanh (bài một), hoa sen, hoa giấy (bài này). Thẻ sai không vào giỏ; xếp hết sáu thẻ là xong.
+> Ráp lại cả chủ đề: hạt mọc thành cây (bài một), cây có hoa thì hoa thành quả, trong quả có hạt (bài bốn), mình ăn hoa, quả, hạt (bài năm), hoa nhiều màu (bài này). Giỏ đầu giữ ý của bài này (hoa sen hồng, hoa giấy hồng).
+> *(Lịch sử, giỏ SK-071 bước 2, 29/11 sáng tới 29/11 tối: ba giỏ "Pink flowers" (hoa sen, hoa giấy), "Yellow flowers" (hoa hướng dương), "No flowers" (rêu), bốn thẻ; không thêm được thẻ thứ năm, sáu cho ba giỏ màu mà không trùng loài với ảnh giỏ hay nhãn có chữ của giỏ. Đổi sang ba giỏ hoa · quả · hạt để thành bài ráp hình lớn. Ý "có cây không có hoa" (`all_plants_have_flowers`) còn ở ô Học "No flowers", câu q6; ý màu hoa ở giỏ đầu, câu q1, q4. Thẻ rêu, hướng dương bỏ (ảnh "Dùng lại hình"; grep 29/11 tối không bài nào trỏ `tray_moss`, `tray_sunflower` của bài này). Các dòng `>` dưới về giỏ màu giữ làm lịch sử.)*
+> Thứ tự giỏ: "Flowers" trước (cánh hoa dễ thấy nhất, ý của bài), rồi "Fruits", "Seeds" là giỏ cuối. Lúc giỏ "Flowers" mở, chạm bí non thì thẻ về kệ.
+> Ảnh giỏ khác thẻ: hoa bí vàng (`tray_pumpkin_flower` bài bốn, như giỏ "Yellow flowers" cũ), cà chua trên cây (`explore_eat_fruits` bài năm), hạt sen trắng (`tray_lotus_seeds` bài năm). Hạt sen là hạt của cây sen (thẻ hoa sen ở giỏ đầu): khác hẳn hình (hạt trắng ngà, không cánh), nên bé không ghép theo hình; còn gợi được "hoa sen rồi thành hạt sen".
+> **Nhóm `limit` "No flowers" thành giỏ thật** (PM chốt qua đêm 29/11, Duy xem lại; TEMPLATE "Khay đã bỏ"): đó là ý chính một và chỗ sửa `all_plants_have_flowers`. *(Lượt trước, đã đổi 29/11 chiều:)* Giỏ này mở **đầu**: bé phải tự nhận ra rêu là cây mà không có hoa, và các thẻ hoa bị từ chối kèm `feedback` chỉ cánh hoa. Đặt cuối thì rêu tự vào giỏ cuối, bé không phải nghĩ.
+> **Ba nhóm màu chỉ còn hai giỏ** (tối đa ba giỏ): giữ "Pink", "Yellow" (mỗi màu có thẻ và ảnh giỏ khác loài), bỏ nhóm "Red" (chỉ có một thẻ hoa phượng, không có ảnh hoa đỏ khác loài để làm ảnh giỏ). Ý "hoa nhiều màu" (ý chính hai, mục tiêu so màu) còn ở hai giỏ màu, `done`, câu q1, q4. Hoa phượng còn là lựa chọn câu q4 (ảnh quen từ *Thời tiết và các mùa*).
+> **Bỏ thẻ hoa mai:** nhãn EN "Yellow apricot blossoms" chứa đúng tên giỏ "Yellow flowers" (nói đáp án), mà tên EN của hoa mai không bỏ được chữ "yellow" ("apricot blossom" là hoa khác loài). Giỏ vàng còn một thẻ (hướng dương). Bỏ hoa mai cũng hết lo "hoa đào cạnh hoa mai".
+> Tên giỏ cùng dạng "X flowers" ở EN; VI "Không có hoa", "Hoa màu hồng", "Hoa màu vàng" (không viết "Hoa hồng": trùng tên hoa hồng). "No flowers" giữ đúng nhãn ô Học (một ý một nhãn).
+> **Ảnh giỏ:** "No flowers" là dương xỉ của ô Học (`explore_no_flowers`, mục chép từ Discoverer; thẻ cũ `tray_fern` thành ảnh giỏ, số chỗ không đổi); thẻ còn lại là rêu, khác loài. "Pink flowers" là hoa mười giờ hồng của bài 4 (`explore_look`). "Yellow flowers" là hoa bí của bài 4 (`tray_pumpkin_flower`). Ô Học "Petals", "Shapes", "Colours" là thẻ (sen, hướng dương, hoa giấy) nên không làm ảnh giỏ.
+> Khay cũ (lịch sử trước 29/11): ba nhóm Pink, Yellow, Red và nhóm `limit` No flowers (dương xỉ, rêu), bảy món, `fill_no_limit`.
 
 ### tray
 id: 51014ca1-8e88-4bba-b50b-f4480a39a96b
-type: build_tray
+type: sort_into_groups
 version: 1
-prompt.en: Choose three flowers
-prompt.vi: Chọn ba bông hoa
-capacity: 3
-success_when: fill_no_limit
-messages.start.en: Pick three plants with flowers.
-messages.start.vi: Em chọn ba cây có hoa nhé.
-messages.balanced.en: Great! Flowers come in many colours.
-messages.balanced.vi: Tuyệt! Hoa có thật nhiều màu.
-messages.has_limited.en: That plant has no flowers.
-messages.has_limited.vi: Cây này không có hoa.
-> Lời nhắn `has_limited` đúng với cả hai món bẫy (dương xỉ, rêu).
-> SK-072: bỏ `messages.full`, `messages.missing.*`. `prompt` cũ "Choose pink, yellow and red flowers" · "Chọn hoa màu hồng, màu vàng và màu đỏ" và `start` cũ "Find one flower of each colour." · "Em tìm mỗi màu một bông hoa nhé." đòi mỗi màu một bông, đã đổi. Kệ có hai hoa hồng, hai hoa vàng, một hoa đỏ: ba bông đúng nào cũng có ít nhất hai màu, nên `balanced` "nhiều màu" vẫn đúng.
-> **SK-072, Chơi mất một phần ý chính:** khay không còn đòi đủ ba màu; bé chọn hoa sen, hoa giấy, hoa mai vẫn đạt (hai màu). Ý chính một (có cây không có hoa: dương xỉ, rêu bị từ chối) còn nguyên; ý "hoa nhiều màu" yếu hơn. Chờ SK-071 (xếp vào giỏ).
+prompt.en: Put each one in its basket.
+prompt.vi: Em xếp mỗi hình vào đúng giỏ nhé.
+messages.start.en: Flower, fruit or seed? Look closely.
+messages.start.vi: Hoa, quả hay hạt? Em nhìn kỹ nhé.
+messages.done.en: Great! Flowers become fruits. Fruits hold seeds.
+messages.done.vi: Tuyệt! Hoa thành quả. Trong quả có hạt.
+> `prompt` sáu từ, `start` sáu từ, `done` bảy từ EN. `done` là ý của bài bốn ("hoa thành quả, trong quả có hạt"), nối bài bảy với cả chủ đề. Chữ mới **cần clip** EN và VI: `prompt`, `start`, `done`, ba nhãn giỏ, bốn thẻ mới (nhãn và `feedback`).
 
-#### group tray_pink
-label.en: Pink
-label.vi: Màu hồng
+#### group tray_flowers
+label.en: Flowers
+label.vi: Hoa
 color: cham
-role: required
+image.brief: Dùng lại hình `tray_pumpkin_flower` ở bài `cay-quanh-em/cay-co-hoa-re-than-la-hoa`. Từ khoá tìm ảnh (EN): pumpkin flower
+image.alt.en: An open yellow flower on a vine
+image.alt.vi: Bông hoa vàng đã nở trên dây
 
-#### group tray_yellow
-label.en: Yellow
-label.vi: Màu vàng
+#### group tray_fruits
+label.en: Fruits
+label.vi: Quả
 color: vang_hoe
-role: required
+image.brief: Dùng lại hình `explore_eat_fruits` ở bài `cay-quanh-em/rau-qua-ta-an-la-phan-nao-cua-cay`. Từ khoá tìm ảnh (EN): tomato plant fruit
+image.alt.en: Tomatoes on the plant
+image.alt.vi: Quả cà chua trên cây
 
-#### group tray_red
-label.en: Red
-label.vi: Màu đỏ
-color: nau_dat
-role: required
+#### group tray_seeds
+label.en: Seeds
+label.vi: Hạt
+color: gi_dong
+image.brief: Dùng lại hình `tray_lotus_seeds` ở bài `cay-quanh-em/rau-qua-ta-an-la-phan-nao-cua-cay`. Từ khoá tìm ảnh (EN): lotus seeds fresh; lotus seeds bowl
+image.alt.en: White lotus seeds
+image.alt.vi: Hạt sen trắng
+> Ba tên giỏ một từ, số nhiều EN cùng dạng. Nhãn VI giỏ "Quả", "Hạt" có trong nhãn VI thẻ ở bài bốn, năm ("Quả xoài xanh", "Hạt lạc"); ở bài này nhãn thẻ VI bỏ chữ "quả", "hạt" ("Xoài xanh", "Lạc") để nhãn không nói tên giỏ. Hai thẻ hoa giữ "Hoa sen", "Hoa giấy" (tên gọi tự nhiên, như giỏ "Hoa màu hồng" cũ).
 
-#### group tray_no_flowers
-label.en: No flowers
-label.vi: Không có hoa
-color: do_son
-role: limit
-
-#### item tray_sunflower
-label.en: Sunflower
-label.vi: Hoa hướng dương
-group: tray_yellow
-image.brief: Dùng lại hình `explore_sunflower`. Từ khoá tìm ảnh (EN): sunflower
-image.alt.en: A big yellow sunflower
-image.alt.vi: Bông hướng dương vàng to
-
-#### item tray_moss
-label.en: Moss
-label.vi: Rêu
-group: tray_no_flowers
-image.brief: Dùng lại hình `explore_wall` ở bài `sinh-vat-song-o-dau/nhung-noi-song-nho-xiu`. Từ khoá tìm ảnh (EN): old brick wall moss small ferns
-image.alt.en: Moss on an old wall
-image.alt.vi: Rêu trên bức tường cũ
-
-#### item tray_flame
-label.en: Flame tree flowers
-label.vi: Hoa phượng
-group: tray_red
-image.brief: Dùng lại hình `explore_summer` ở bài `thoi-tiet-va-cac-mua/mua-xuan-va-mua-he`. Từ khoá tìm ảnh (EN): Delonix regia
-image.alt.en: Red flowers on a big tree
-image.alt.vi: Hoa đỏ trên cây to
+#### item tray_pumpkin
+label.en: Young pumpkin
+label.vi: Bí non
+group: tray_fruits
+image.brief: Dùng lại hình `q4_pumpkin` ở bài `cay-quanh-em/cay-co-hoa-re-than-la-hoa`. Từ khoá tìm ảnh (EN): young pumpkin on vine
+image.alt.en: A small pumpkin on the vine
+image.alt.vi: Quả bí non trên dây
+feedback.en: Look! It grew where a flower was.
+feedback.vi: Em nhìn kìa, nó lớn lên từ chỗ bông hoa.
 
 #### item tray_lotus
 label.en: Lotus
 label.vi: Hoa sen
-group: tray_pink
+group: tray_flowers
 image.brief: Dùng lại hình `w1_lotus` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): pink lotus flower pond
 image.alt.en: A lotus flower on a pond
 image.alt.vi: Bông hoa sen trên mặt ao
+feedback.en: Look at its big, soft petals.
+feedback.vi: Em nhìn những cánh to, mềm kia nhé.
 
-#### item tray_fern
-label.en: Fern
-label.vi: Dương xỉ
-group: tray_no_flowers
-image.brief: Dùng lại hình `explore_no_flowers`. Từ khoá tìm ảnh (EN): fern plant close up forest floor
-image.alt.en: A fern
-image.alt.vi: Cây dương xỉ
+#### item tray_peanuts
+label.en: Peanuts
+label.vi: Lạc
+group: tray_seeds
+image.brief: Dùng lại hình `tray_peanuts` ở bài `cay-quanh-em/rau-qua-ta-an-la-phan-nao-cua-cay`. Từ khoá tìm ảnh (EN): peanuts in shell; raw peanuts shelled
+image.alt.en: Peanuts in their shells
+image.alt.vi: Lạc còn nguyên vỏ
+feedback.en: Could a new plant grow from these?
+feedback.vi: Cây mới có mọc lên từ những thứ này không?
 
-#### item tray_apricot
-label.en: Yellow apricot blossoms
-label.vi: Hoa mai
-group: tray_yellow
-image.brief: Dùng lại hình `explore_tet` ở bài `thoi-tiet-va-cac-mua/muoi-hai-thang`. Từ khoá tìm ảnh (EN): Ochna integerrima
-image.alt.en: Yellow blossoms on a branch
-image.alt.vi: Cành hoa vàng
+#### item tray_mango
+label.en: Green mango
+label.vi: Xoài xanh
+group: tray_fruits
+image.brief: Dùng lại hình `tray_green_mango` ở bài `co-the-cua-em/nem-va-so`. Từ khoá tìm ảnh (EN): green mango whole unripe
+image.alt.en: A green mango
+image.alt.vi: Quả xoài xanh
+feedback.en: What is inside it? A big stone!
+feedback.vi: Bên trong nó có gì? Một cái hột to!
 
 #### item tray_bougainvillea
 label.en: Bougainvillea
 label.vi: Hoa giấy
-group: tray_pink
+group: tray_flowers
 image.brief: Dùng lại hình `explore_bougainvillea`. Từ khoá tìm ảnh (EN): Bougainvillea
 image.alt.en: Pink bougainvillea over a gate
 image.alt.vi: Giàn hoa giấy hồng trên cổng
+feedback.en: Look at the bright bunches on the gate.
+feedback.vi: Em nhìn những chùm rực rỡ trên cổng nhé.
+
+#### item tray_beans
+label.en: Mung beans
+label.vi: Đậu xanh
+group: tray_seeds
+image.brief: Dùng lại hình `explore_seeds` ở bài `cay-quanh-em/cay-moc-len-tu-hat`. Từ khoá tìm ảnh (EN): mung bean seeds
+image.alt.en: Small mung beans
+image.alt.vi: Đậu xanh nhỏ
+feedback.en: Plant these, and what will grow?
+feedback.vi: Gieo xuống đất thì cái gì mọc lên?
+> `feedback` sáu tới tám từ EN, gợi chỗ cần nhìn (cánh, chùm, chỗ hoa cũ) hay việc cần nghĩ (cây mới mọc lên, bên trong có gì), không chứa chữ của tên giỏ đúng ở EN lẫn VI ("flower", "hoa"; "fruit", "quả"; "seed", "hạt"). Câu bí non nói "where a flower was" và câu VI "chỗ bông hoa": có chữ của giỏ đầu, không phải giỏ đúng (giỏ "Fruits"), nên gợi đường nghĩ "hoa thành quả" mà không nói đáp án. Câu xoài xanh dùng "stone" · "hột" (hột xoài) thay chữ "seed" · "hạt". Hai thẻ hoa thuộc giỏ đầu, không bao giờ bị từ chối (vẫn cần `feedback`); bí non, xoài xanh bị chạm sai khi giỏ "Flowers" mở; lạc, đậu xanh khi giỏ "Flowers" hay "Fruits" mở.
+> Câu thẻ hoa giấy không nói "cánh" (phần màu là lá bắc; chủ đề chỉ nói "hoa giấy").
+> [CẦN KIỂM] Lạc (đậu phộng): vỏ là quả, nhân là hạt; ảnh có cả lạc còn vỏ và nhân bóc vỏ, nhãn "Peanuts" · "Lạc" nói phần nhân. Đậu xanh là hạt (bài một, `explore_seeds`). Hột xoài là hạt của quả xoài.
+> Bỏ thẻ hoa phượng (`tray_flame`), hoa mai (`tray_apricot`) từ SK-071 bước 2; bỏ rêu (`tray_moss`), hướng dương (`tray_sunflower`) 29/11 tối. Đã grep cả `content/`: không chỗ nào trỏ khoá thẻ của bài này.
 
 ## Quiz
 
@@ -346,8 +359,9 @@ id: 937d7f4a-1e75-44a8-9eed-13228f02396b
 format: single_choice
 version: 1
 dok: 1
-prompt.en: Which flower is yellow?
-prompt.vi: Hoa nào màu vàng?
+prompt.en: Which flower has yellow petals?
+prompt.vi: Hoa nào có cánh hoa màu vàng?
+> **E2 29/11 tối (SK-082 danh sách Quiz Explorer, #7 7·q1):** giữ ý 7.2, SC, DOK 1, ba lựa chọn và đáp án; `prompt` thêm từ `core` "petals" (trước "Which flower is yellow?"). Cần `tts` lại `prompt.en`, `prompt.vi` (id giữ).
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
 image.alt.en: A bamboo fence in a garden
 image.alt.vi: Hàng rào tre trước khu vườn
@@ -416,7 +430,7 @@ version: 1
 dok: 1
 prompt.en: We pick the flowers we see in parks.
 prompt.vi: Thấy hoa trong công viên, mình hái hoa.
-image.brief: Dùng lại hình `tray_flower_bed` ở bài `sinh-vat-song-o-dau/bao-ve-nhung-noi-song-nho`. Từ khoá tìm ảnh (EN): colorful flower bed sunny garden
+image.brief: Dùng lại hình `q1_flowers` ở bài `sinh-vat-song-o-dau/bao-ve-nhung-noi-song-nho`. Từ khoá tìm ảnh (EN): colorful flower bed sunny garden
 image.alt.en: A sunny flower bed
 image.alt.vi: Luống hoa đầy nắng
 answer: false
@@ -481,48 +495,48 @@ id: 79eacef2-5f6f-4ca6-a9a9-c0a1088cb3ee
 format: single_choice
 version: 1
 dok: 2
-prompt.en: Where do sunflower seeds grow?
-prompt.vi: Hạt hướng dương mọc ở đâu?
+prompt.en: Leave a flower on its plant. What can it become?
+prompt.vi: Để bông hoa ở lại trên cây. Hoa có thể thành gì?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
 image.alt.en: A bamboo fence in a garden
 image.alt.vi: Hàng rào tre trước khu vườn
-hint.en: Think of what comes after a flower.
-hint.vi: Em nghĩ xem sau bông hoa là gì nhé.
-explanation_correct.en: Yes! They grow in the middle of the flower.
-explanation_correct.vi: Đúng rồi! Hạt mọc ở giữa bông hoa.
-explanation_wrong.en: The answer is the flower. Seeds grow in its middle.
-explanation_wrong.vi: Đáp án là bông hoa. Hạt mọc ở giữa bông.
-> DOK 2: ôn trộn (bài `review`): nối bài 4 (hoa thành quả, trong quả có hạt) và bài 1 (hạt) để suy ra chỗ hạt hướng dương. Ô Shapes cố ý không nói điều này. Lựa chọn là ảnh ba bộ phận (hoa, rễ, lá); nhãn gọi chỗ.
-> [CẦN KIỂM] Hạt hướng dương mọc ở giữa bông hoa (đầu hoa).
-
-#### option q5_roots
-correct: false
-feedback.en: Roots hold the plant in the soil.
-feedback.vi: Rễ giữ cây trong đất.
-label.en: in the roots
-label.vi: ở rễ
-image.brief: Dùng lại hình `explore_roots` ở bài `cay-quanh-em/cay-to-re-than-canh-la`. Từ khoá tìm ảnh (EN): tree roots exposed
-image.alt.en: Big roots at the bottom of a tree
-image.alt.vi: Rễ to ở gốc cây
+hint.en: Think of the pumpkin flower.
+hint.vi: Em nhớ lại bông hoa bí nhé.
+explanation_correct.en: Yes! So we look, and let flowers grow.
+explanation_correct.vi: Đúng rồi! Vì vậy mình ngắm hoa, để hoa ở lại trên cây.
+explanation_wrong.en: The answer is fruit. A flower can become fruit.
+explanation_wrong.vi: Đáp án là quả. Hoa có thể thành quả.
+> **E2 29/11 tối (SK-082 danh sách Quiz Explorer, #7 7·q5):** câu cũ "Where do sunflower seeds grow?" (ôn ý 4.3, không gắn ý bài 7) thay bằng câu hỏi ý chính ba (7.3 ngắm hoa, không hái; trước chỉ có câu q3 DOK 1). `## Lộ trình` ghi câu 5 là `single_choice`: câu mới **giữ SC**, không đổi khoá format; không chuyển sang q4 (q4 là câu DOK 2 duy nhất của ý 7.2). Câu thay, giữ `id` cũ của ô (gắn lại 29/11 đêm), cần `tts` `prompt`, `hint`, giải thích, nhãn và `feedback` ba lựa chọn.
+> DOK 2: nối ý 7.3 với ý "hoa thành quả" của bài 4 (ô "Bud, flower, fruit", Chơi bài 4): hoa để lại trên cây thì có thể thành quả, đó là một lý do không hái. Ba lựa chọn là ba bộ phận cây; ảnh quả bí non bé đã gặp ở bài 4 (câu q4, Chơi) và ở Chơi bài này. Đáp án đúng vẫn ở chỗ ba trong file. Nhãn là danh từ (quả, lá, rễ), không còn dạng "in the …".
+> [CẦN KIỂM] Hoa để lại trên cây có thể thành quả (cần thụ phấn; câu nói "can", không nói hoa nào cũng thành quả). Hoa bí (hoa cái) thành quả bí.
 
 #### option q5_leaves
 correct: false
-feedback.en: Leaves grow on the stems and branches.
-feedback.vi: Lá mọc trên thân và cành.
-label.en: in the leaves
-label.vi: ở lá
+feedback.en: A flower does not turn into a leaf.
+feedback.vi: Hoa không biến thành lá.
+label.en: a leaf
+label.vi: chiếc lá
 image.brief: Dùng lại hình `explore_alive` ở bài `sinh-vat-song-o-dau/dang-song-da-chet-chua-tung-song`. Từ khoá tìm ảnh (EN): Terminalia catappa green leaves branch
 image.alt.en: Green leaves on a branch
 image.alt.vi: Lá xanh trên cành cây
 
-#### option q5_flower
+#### option q5_roots
+correct: false
+feedback.en: Roots grow down in the soil.
+feedback.vi: Rễ mọc xuống dưới đất.
+label.en: roots
+label.vi: rễ cây
+image.brief: Dùng lại hình `explore_roots` ở bài `cay-quanh-em/cay-to-re-than-canh-la`. Từ khoá tìm ảnh (EN): tree roots exposed
+image.alt.en: Big roots at the bottom of a tree
+image.alt.vi: Rễ to ở gốc cây
+
+#### option q5_fruit
 correct: true
-label.en: in the flower
-label.vi: ở bông hoa
-image.brief: Dùng lại hình `explore_sunflower`. Từ khoá tìm ảnh (EN): sunflower
-image.alt.en: A big, round yellow flower
-image.alt.vi: Bông hoa vàng to, tròn
-> `alt` riêng ở chỗ này (`alt` gốc có chữ "sunflower" của câu hỏi).
+label.en: fruit
+label.vi: quả
+image.brief: Dùng lại hình `q4_pumpkin` ở bài `cay-quanh-em/cay-co-hoa-re-than-la-hoa`. Từ khoá tìm ảnh (EN): young pumpkin on vine
+image.alt.en: A small pumpkin on the vine
+image.alt.vi: Quả bí non trên dây
 
 ### q6
 id: b7bb65a8-e71d-4035-898b-e7bcf02b9757
@@ -620,12 +634,29 @@ image.alt.vi: Cây dương xỉ
 - **Ảnh dùng lại:** bài 3 `explore_roots` (w2, q5); bài 6 `explore_banana_leaf`, `explore_flame_leaf` (w1, `alt` riêng); *Sinh vật sống ở đâu?* bài 1 `explore_plants` (q6), bài 3 `explore_alive` (q5), bài 6 `explore_wall` (món Chơi), bài 7 `tray_flower_bed` (q3); *Thời tiết và các mùa* bài 2 `explore_summer` (món Chơi, q4), bài 5 `explore_tet` (món Chơi); *Gọi tên và nhóm động vật* bài 1 `w1` (hàng rào tre), `w1_lotus` (w3, ô Petals, món Chơi, q1, q4, từ `petal`; từ `petal` trỏ thẳng về `w1_lotus`, không qua `explore_petals`, sửa 18/11 tester C1); Discoverer *Khủng long* bài 1 `tray_fern` (chép mục: ô No flowers, món Chơi, từ `fern`, thẻ).
 - **`alt` riêng:** w1 `w1_flame` ("Feathery green leaves" · "Lá xanh như lông chim"); q1 `q1_sunflower` ("A big, round sunflower" · "Bông hướng dương to, tròn"); q5 `q5_flower` ("A big, round yellow flower" · "Bông hoa vàng to, tròn").
 - **Ảnh khó:** hoa giấy một màu hồng tím (ảnh nhiều màu sẽ nước đôi ở kệ Chơi); hướng dương chụp chính diện thấy rõ cánh và phần giữa (câu q5); loài hoa giấy, hoa mai, hoa phượng khớp trang gốc.
-- **Màu:** Học: cánh hoa `cham`, nhiều hình `vang_hoe`, nhiều màu `nau_dat`, không có hoa `gi_dong`. Chơi: màu hồng `cham`, màu vàng `vang_hoe`, màu đỏ `nau_dat`, không có hoa `do_son`.
+- **Màu:** Học: cánh hoa `cham`, nhiều hình `vang_hoe`, nhiều màu `nau_dat`, không có hoa `gi_dong`. Giỏ: không có hoa `gi_dong`, hoa màu hồng `cham`, hoa màu vàng `vang_hoe` (nhóm "Red" `nau_dat` và nhóm `limit` `do_son` cũ đã bỏ).
+- **Màn giỏ SK-081 (29/11 tối, bài ráp hình lớn), không ảnh mới:** giỏ "Flowers" (hoa bí `tray_pumpkin_flower` bài bốn; mục `tray.tray_yellow` đổi khoá thành `tray.tray_flowers`, cùng ảnh, cùng crop), "Fruits" (cà chua `explore_eat_fruits` bài năm, mục mới `tray.tray_fruits`), "Seeds" (hạt sen `tray_lotus_seeds` bài năm, mục mới `tray.tray_seeds`); thẻ hoa sen, hoa giấy giữ; thẻ mới bí non (`q4_pumpkin` bài bốn), xoài xanh (`tray_green_mango` của *Cơ thể của em* bài sáu), lạc (`tray_peanuts` bài năm), đậu xanh (`explore_seeds` bài một), crop vuông. Bỏ `tray.tray_pink`, `tray.tray_no_flowers`, `tray.tray_moss`, `tray.tray_sunflower`. Số chỗ dùng ảnh: hoa sen sáu, hoa giấy bốn (không đổi, quá luật 7 từ trước; SK-077); `explore_sunflower` còn sáu (bỏ thẻ); `explore_no_flowers` còn ba (bỏ giỏ); bốn ảnh thẻ mới và ba ảnh giỏ mỗi ảnh một chỗ.
+- *(Lịch sử)* **Màn giỏ (SK-071 bước 2, 29/11):** giỏ "No flowers" là dương xỉ `explore_no_flowers` (thẻ cũ `tray_fern` thành ảnh giỏ, cùng ảnh, cùng crop; thẻ: rêu `explore_wall`); giỏ "Pink flowers" là hoa mười giờ hồng `cay-quanh-em/cay-co-hoa-re-than-la-hoa` `explore_look` (thẻ: hoa sen, hoa giấy); giỏ "Yellow flowers" là hoa bí `cay-quanh-em/cay-co-hoa-re-than-la-hoa` `tray_pumpkin_flower` (thẻ: hướng dương). Ảnh giỏ khung vuông; màu giỏ phải thấy rõ (hồng, vàng). Bỏ thẻ hoa phượng (`explore_summer`, còn ở q4), hoa mai (`explore_tet`). Không ảnh mới. Dòng "Ảnh dùng lại" và "Ảnh khó … kệ Chơi" ở trên là trước SK-071.
+- **Số chỗ dùng mỗi ảnh trong bài** (luật 7 tối đa ba chỗ), các ảnh của màn giỏ; chốt sau khi phiên chính chạy `images check`:
+
+  | Ảnh (gốc) | Chỗ dùng trong bài | Số chỗ |
+  | --- | --- | --- |
+  | `explore_no_flowers` dương xỉ (chép mục Discoverer) | ô Học, giỏ "No flowers", từ `fern`, thẻ thưởng | 4 (từ trước, thẻ cũ thành giỏ; SK-077) |
+  | `con-vat-nuoi-trong-nha/w1_lotus` hoa sen | w3, ô Học, thẻ, q1, q4, từ `petal` | 6 (từ trước; SK-077) |
+  | `explore_sunflower` hướng dương | ô Học, thẻ, q1, q2, q4, q5, từ `bloom` | 7 (từ trước; SK-077) |
+  | `explore_bougainvillea` hoa giấy | ô Học, thẻ, q1, từ `colour` | 4 (từ trước; SK-077) |
+  | `nhung-noi-song-nho-xiu/explore_wall` rêu | thẻ | 1 |
+  | `cay-co-hoa-re-than-la-hoa/explore_look` hoa mười giờ | giỏ "Pink flowers" | 1 |
+  | `cay-co-hoa-re-than-la-hoa/tray_pumpkin_flower` hoa bí | giỏ "Yellow flowers" | 1 |
+  | `mua-xuan-va-mua-he/explore_summer` hoa phượng | q4 | 1 (trước hai) |
 
 ## Ghi chú cho dev
 
-- **Block và format:** Học `explore_groups` bốn nhóm + `word_list` (petal, colour). Chơi `build_tray` ba chỗ, ba nhóm `required`, một nhóm `limit`, bảy món. Khởi động `single_choice` (w1, hai lựa chọn), `true_false` (w2 Sai, w3 Đúng). Quiz `single_choice` (q1, q4, q5; ba lựa chọn), `true_false` (q2 Đúng, q3 Sai, q6 Sai). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`all_plants_have_flowers`). Không có `labels` ở câu `true_false`.
-- **Màn Chơi, ví dụ để kiểm (`fill_no_limit`, SK-072):** Hoa sen, Hoa hướng dương, Hoa phượng → `balanced`; Hoa sen, Hoa giấy, Hoa phượng → `balanced` (không cần đủ ba màu); Hoa giấy, Hoa mai → `start`; kéo Dương xỉ hay Rêu vào khay → bị từ chối, đọc `has_limited`, khay không đổi.
+- **Block và format:** Học `explore_groups` bốn nhóm + `word_list` (petal, colour). Chơi `sort_into_groups` (SK-081, 29/11 tối, bài ráp hình lớn): ba giỏ (`tray_flowers`, `tray_fruits`, `tray_seeds`, theo thứ tự mở), sáu thẻ (hai, hai, hai), không món bẫy; `thinking_tool: cluster` ở frontmatter. Khởi động `single_choice` (w1, hai lựa chọn), `true_false` (w2 Sai, w3 Đúng). Quiz `single_choice` (q1, q4, q5; ba lựa chọn), `true_false` (q2 Đúng, q3 Sai, q6 Sai). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`all_plants_have_flowers`). Không có `labels` ở câu `true_false`.
+- **Màn Chơi, ví dụ để kiểm (`sort_into_groups`, từng giỏ một):** mở màn → `start`, giỏ "Flowers" mở; chạm Bí non → thẻ về kệ, đọc `feedback` ("Look! It grew where a flower was."); chạm Hoa sen, Hoa giấy → giỏ đóng, giỏ "Fruits" mở; chạm Lạc → về kệ, đọc "Could a new plant grow from these?"; chạm Bí non, Xoài xanh → giỏ "Seeds" mở; chạm Lạc, Đậu xanh → `done` và mũi tên sang Quiz.
+- *(Lịch sử)* Chơi 29/11 sáng tới tối: ba giỏ `tray_pink`, `tray_yellow`, `tray_no_flowers`, bốn thẻ.
+- **Khay cũ (lịch sử, `fill_no_limit`, SK-072):** ba nhóm màu `required`, nhóm `limit` No flowers, bảy món; ví dụ kiểm cũ không còn dùng.
+- **Khoá Chơi đổi 29/11 (SK-071 bước 2):** nhóm `limit` `tray_no_flowers` thành giỏ thật (mở đầu); thẻ `tray_fern` thành ảnh giỏ `tray_no_flowers` (cùng ảnh `explore_no_flowers`); bỏ nhóm `tray_red`, thẻ `tray_flame`, `tray_apricot`; nhãn giỏ `tray_pink`, `tray_yellow` đổi thành "Pink flowers", "Yellow flowers".
 - **Khởi động trỏ:** w1 → `cay-quanh-em/la-cay-nhieu-hinh-nhieu-co` (bài 6 phải có id trước), w2 → `cay-quanh-em/cay-to-re-than-canh-la`, w3 → `thoi-tiet-va-cac-mua/mua-xuan-va-mua-he` (đã có id).
 - **Hình chép từ Discoverer:** ô `explore_no_flowers` dùng `tray_fern` của `khung-long/trai-dat-rat-lau-ve-truoc`; file chọn ảnh chép mục.
 - **Từ EN có thể ngoài Starters/Movers:** petal, colour, bloom, fern, moss, sunflower, bougainvillea, peach blossoms, yellow apricot blossoms, thorns, damp, shady.

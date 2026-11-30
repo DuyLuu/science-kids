@@ -332,9 +332,10 @@ image.alt.vi: Con cua ló ra từ khe đá
 label.en: Carp
 label.vi: Cá chép
 group: tray_fresh_group
-image.brief: Dùng lại hình `tray_carp` ở bài `noi-song-tren-trai-dat/bien-va-dai-duong`. Từ khoá tìm ảnh (EN): common carp swimming underwater side view
+image.brief: Dùng lại hình `explore_fish` ở bài `goi-ten-va-nhom-dong-vat/ca-va-luong-cu`. Từ khoá tìm ảnh (EN): common carp swimming underwater side view
 image.alt.en: A carp swimming
 image.alt.vi: Con cá chép đang bơi
+> Sửa theo tester 29/11 (SK-071 bước 2): thẻ cá chép `tray_carp` ở Explorer *Biển và đại dương* đã bỏ; trỏ thẳng ảnh gốc `explore_fish` (cùng ảnh, mục chọn ảnh ở bài này đã là bản chép, không đổi).
 
 #### item tray_starfish
 label.en: Starfish on a rock
@@ -758,7 +759,7 @@ image.alt.vi: Ốc mượn hồn mang vỏ bò đi
 - **Hình giấy cắt style E mới (hai, SK-066):** `explore_zone` (mặt cắt bờ đá lúc ngập và lúc khô, chuỗi hai khung xếp trên dưới, khung dọc) và `explore_safe` (ô Cùng người lớn: người lớn và bạn nhỏ ngồi xổm trên phiến đá khô cạnh vũng triều trong hõm đá, đá ướt có rong sát mép nước, vẽ từ phía sau, không ai chạm nước hay con vật; nền bờ đá, không bãi cát). Không mũi tên, không chữ, không số; nước gỉ đồng, đá nâu đất, rong nâu.
 - **Ảnh mới cần tìm (mười sáu):** `explore_tough` (sóng đập đá có vẹm, hà), `explore_hold` (sao biển và ốc trên đá), `explore_pool` (vũng triều có hải quỳ, sao biển; **không có ốc mượn hồn**), `tray_crab` (cua trong khe đá), `tray_starfish` (một con sao biển màu cam trên đá), `q1_cling` (sao biển màu tím, ảnh khác, cắt 5:2), `tray_mussels` (vẹm khép vỏ), `tray_hermit` (ốc mượn hồn trong vỏ), `tray_snail` (ốc đóng nắp), `tray_barnacles` (hà trên đá), `q1_swim` (cá nhỏ trong vũng triều), `q1_float` (rong nổi), `q2_fin` (vây cá), `q3_anemone` (hải quỳ, không cá hề), `q4_top` (mặt đá khô dưới nắng), `hermit_crab_card`.
 - **Không dùng:** người cầm sao biển, cua, ốc ra khỏi nước; trẻ một mình ở bờ đá; xô, vợt; con vật trong bể; vỏ ốc sơn màu (ốc mượn hồn bày bán); sứa dạt bờ (ô an toàn chỉ nói bằng chữ); rác.
-- **Dùng lại:** bài 3 `tray_low_rocks`, `tray_low_tide`; bài 4 `tray_reef_fish` (lựa chọn w1 `w1_reef`); bài 5 `explore_cold` (bạch tuộc Dumbo, lựa chọn q3); bài 6 `tray_nest`; Explorer *Nơi sống trên Trái Đất* bài 5 `tray_sea_turtle`, `explore_deep`, `tray_carp`; Explorer *Bãi biển, đảo và vịnh* `explore_sandy`, `explore_rocky`; Explorer *Cá và lưỡng cư* `explore_tadpoles`.
+- **Dùng lại:** bài 3 `tray_low_rocks`, `tray_low_tide`; bài 4 `tray_reef_fish` (lựa chọn w1 `w1_reef`); bài 5 `explore_cold` (bạch tuộc Dumbo, lựa chọn q3); bài 6 `tray_nest`; Explorer *Nơi sống trên Trái Đất* bài 5 `tray_sea_turtle`, `explore_deep`; Explorer *Gọi tên và nhóm động vật* `ca-va-luong-cu/explore_fish` (cá chép, thẻ `tray_carp`; sửa theo tester 29/11); Explorer *Bãi biển, đảo và vịnh* `explore_sandy`, `explore_rocky`; Explorer *Cá và lưỡng cư* `explore_tadpoles`.
 - **Một câu, một kệ, một kiểu hình:** kệ Chơi, mọi câu Khởi động và Quiz là ảnh chụp. Hình giấy cắt chỉ ở ô Học `explore_zone`, `explore_safe`.
 - **Màu ô Học:** Thuỷ triều `cham`, Vùng triều `vang_hoe`, Nơi ở khắc nghiệt `gi_dong`, Giữ mình `do_son`, Vũng triều `cham`, Cùng người lớn `nau_dat`. **Chơi:** Đóng chặt `vang_hoe`, Bám chặt `do_son`, Trốn kín `cham`, nhóm `limit` `nau_dat`.
 

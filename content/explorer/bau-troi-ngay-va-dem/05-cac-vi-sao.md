@@ -8,6 +8,7 @@ est_minutes: 6
 sensitive: false
 archived: false
 ai_draft: true
+thinking_tool: cluster
 ---
 
 ## Tiêu đề
@@ -143,7 +144,7 @@ sentence.en: On clear nights, the sky fills with stars.
 sentence.vi: Đêm trời quang, bầu trời đầy sao.
 fact.en: Stars are still there in the daytime.
 fact.vi: Ban ngày, các vì sao vẫn ở trên trời đấy.
-> [CẦN KIỂM] Ban ngày sao vẫn ở trên trời, chỉ là ánh sáng Mặt Trời làm bầu trời quá sáng nên mình không thấy. Nguồn (đã mở 27/11): Caltech IPAC, Cool Cosmos, "Why do stars only come out at night?", https://coolcosmos.ipac.caltech.edu/ask/212-Why-do-stars-only-come-out-at-night- ("The stars are in the sky both day and night." · "During the day our star, the Sun, makes our sky so bright that we cannot see the much dimmer stars."); NASA Goddard Space Flight Center, Cosmicopia (bản lưu), https://science.gsfc.nasa.gov/attic/cosmicopia.gsfc.nasa.gov/qa_star.html ("…because the sky is so bright (due to the Sun being bright), other stars are not visible."). Không tìm thấy trang Royal Museums Greenwich; StarDate 403. Khớp, không đổi câu. Câu không nói vì sao không thấy (không "because"; không nói Mặt Trời là ngôi sao, Discoverer #7).
+> Đã kiểm E2 (nguồn đã dẫn) Ban ngày sao vẫn ở trên trời, chỉ là ánh sáng Mặt Trời làm bầu trời quá sáng nên mình không thấy. Nguồn (đã mở 27/11): Caltech IPAC, Cool Cosmos, "Why do stars only come out at night?", https://coolcosmos.ipac.caltech.edu/ask/212-Why-do-stars-only-come-out-at-night- ("The stars are in the sky both day and night." · "During the day our star, the Sun, makes our sky so bright that we cannot see the much dimmer stars."); NASA Goddard Space Flight Center, Cosmicopia (bản lưu), https://science.gsfc.nasa.gov/attic/cosmicopia.gsfc.nasa.gov/qa_star.html ("…because the sky is so bright (due to the Sun being bright), other stars are not visible."). Không tìm thấy trang Royal Museums Greenwich; StarDate 403. Khớp, không đổi câu. Câu không nói vì sao không thấy (không "because"; không nói Mặt Trời là ngôi sao, Discoverer #7).
 > Ảnh ô là trời đêm đầy sao trên rặng cây; câu nói điều ảnh không thấy (ban ngày), không trái ảnh. Không chữ "cloudy", "best" của câu q5 (DOK 2), không nói to nhỏ, xa gần (q6 `stars_are_tiny`). Không trùng `fact` thẻ `starry_sky_card` ("On dark nights, we see thousands of stars."). Không chép ví dụ ("stars come out after sunset", "clouds can hide the stars", "darker nights show more stars"). Câu chính tám từ, `fact` sáu từ (chữ in mười bốn). Từ ngoài: "daytime" (từ của chủ đề, bài 2).
 image.brief: [ảnh] Bầu trời đêm đầy sao trên một vùng quê: rặng cây, mái nhà hay đồi thấp in đen ở mép dưới, phía trên là rất nhiều chấm sao trắng; không thấy dải Ngân Hà rõ, không vệt sao băng, không chòm sao nối nét, không vệt sao xoay tròn (ảnh phơi sáng lâu); không người, không đèn lớn, không chữ. Ảnh ngang có khoảng trống (khung vuông ở Học và kệ Chơi, thẻ ba lựa chọn 5:2 câu q1, thẻ hai lựa chọn 17:10 câu q3, khung 4:3 câu q6, thẻ từ 2:1). Từ khoá tìm ảnh (EN): starry night sky countryside; night sky stars trees silhouette; stars over village
 image.alt.en: Countless dots of light above trees
@@ -165,7 +166,7 @@ sentence.en: Stars twinkle and look very small.
 sentence.vi: Sao lấp lánh và trông rất nhỏ.
 fact.en: Stars can look red or blue.
 fact.vi: Có ngôi sao trông hơi đỏ hay hơi xanh.
-> [CẦN KIỂM] Nhìn bằng mắt thường, vài ngôi sao sáng có màu hơi đỏ (sao Betelgeuse), hơi xanh trắng (sao Rigel); sao có nhiều màu. Nguồn (đã mở 27/11, mở lại 27/11 sau khi đổi chữ EN, vẫn có chữ): Washington State University, Ask Dr. Universe, "Stars: what color are they?", https://askdruniverse.wsu.edu/2016/11/28/stars-what-color-are-they/ ("At first the stars looked white, but when I looked closer I noticed some appeared more blue and red."); The Open University, OpenLearn, "The colour of stars", https://www.open.edu/openlearn/science-maths-technology/astronomy/the-colour-stars ("some will appear slightly redder and others slightly bluer, for instance."). NASA Science "Stars" không nói màu; không tìm thấy trang Royal Museums Greenwich mở được. Khớp, không đổi câu. Câu không nói vì sao có màu (nhiệt độ sao, chữ cấm của brief lô 4).
+> Đã kiểm E2 (nguồn đã dẫn) Nhìn bằng mắt thường, vài ngôi sao sáng có màu hơi đỏ (sao Betelgeuse), hơi xanh trắng (sao Rigel); sao có nhiều màu. Nguồn (đã mở 27/11, mở lại 27/11 sau khi đổi chữ EN, vẫn có chữ): Washington State University, Ask Dr. Universe, "Stars: what color are they?", https://askdruniverse.wsu.edu/2016/11/28/stars-what-color-are-they/ ("At first the stars looked white, but when I looked closer I noticed some appeared more blue and red."); The Open University, OpenLearn, "The colour of stars", https://www.open.edu/openlearn/science-maths-technology/astronomy/the-colour-stars ("some will appear slightly redder and others slightly bluer, for instance."). NASA Science "Stars" không nói màu; không tìm thấy trang Royal Museums Greenwich mở được. Khớp, không đổi câu. Câu không nói vì sao có màu (nhiệt độ sao, chữ cấm của brief lô 4).
 > Ảnh ô là nhiều chấm sáng trên nền tím thẫm, ảnh không thấy rõ màu từng sao: câu nói điều em thấy ngoài đời khi nhìn kỹ (luật 7). Không chép ví dụ ("some stars look brighter", "they look like dots of light", "their light seems to flicker"). Không nói to nhỏ (q6, Quyết định 26), không chữ "far up", "light" của câu q4. Câu chính sáu từ, `fact` sáu từ (chữ in mười hai). Từ ngoài: không.
 > Đổi EN 27/11 (tester lô 4, Nên sửa 4 và Ghi chú 8): bản trước "Some stars look a little red or blue." chung ba chữ liền "some stars look" với ví dụ một, và đặt chữ "little" cạnh "stars" ngay trước câu q6 `stars_are_tiny` ("Stars are tiny, like little sparkles."). EN mới bỏ cả hai; "can" giữ nghĩa "có sao, không phải mọi sao" của nguồn (WSU "some appeared more blue and red"). VI giữ nguyên "Có ngôi sao trông hơi đỏ hay hơi xanh." (không có chữ "bé", "nhỏ" của q6 VI; "hơi" sát OpenLearn "slightly redder … slightly bluer"); VI nói hẹp hơn EN một chút ("hơi"), cùng loại ghi chú 9 của tester lô 4. Chỉ sinh lại một clip (`fact` EN). Nguồn không đổi.
 image.brief: [ảnh] Nhiều ngôi sao sáng trên nền trời đêm tím thẫm (ảnh lượt 4: "The Stars At Night Are Big And Bright", cắt lấy phần trời đầy sao; `alt` cũ "A few bright dots on dark blue" đổi theo ảnh, bỏ chữ "sky" vì câu q4 hỏi "…in the sky?"), không thấy mặt đất hay chỉ một mép cây rất nhỏ; sao là chấm sáng tròn, có thể có tia sáng nhỏ quanh sao sáng nhất; không trăng, không vệt sao băng, không chòm sao nối nét, không chữ. Ảnh vuông hoặc ngang (khung vuông ở Học và kệ Chơi, khung 4:3 câu q2, thẻ ba lựa chọn 5:2 câu q4 và bài 6 q5, thẻ từ 2:1). Từ khoá tìm ảnh (EN): bright stars night sky; few stars dark blue sky; stars close up sky
@@ -189,7 +190,7 @@ sentence.en: Stars are big, but very far away.
 sentence.vi: Sao rất to, nhưng ở rất xa.
 fact.en: Wait a while, and you see more stars.
 fact.vi: Đứng ngắm một lúc, em sẽ thấy thêm nhiều sao.
-> [CẦN KIỂM] Mắt cần khoảng hai mươi tới ba mươi phút trong tối để quen bóng đêm; khi đó thấy được nhiều sao mờ hơn. Nguồn (đã mở 27/11): National Park Service, "Stargazing", https://www.nps.gov/articles/000/idkt_stargazing.htm ("it takes 20-30 minutes for the human eye to maximize its ability to see in very low light conditions." · "…best able to enjoy the dark night sky if you give your eyes plenty of opportunity to adapt"); NASA Science, "How to find good places to stargaze", https://science.nasa.gov/skywatching/how-to-find-good-places-to-stargaze/ ("Finally, allow time for your eyes to become dark adapted." · "It can take half an hour or more for your vision to become fully sensitive…"). Thêm: Royal Museums Greenwich, https://rmg.co.uk/stories/topics/astronomy-naked-eye ("Allow your eyes to adjust to the darkness for at least 15 minutes"). **Nới:** "see more stars" suy từ "mắt nhạy hơn trong tối", nguồn không nói nguyên văn; chấp nhận. Link RMG "beginners guide" cũ trả 404. Khớp, không đổi câu. Câu không nêu số phút.
+> Đã kiểm E2 (nguồn đã dẫn) Mắt cần khoảng hai mươi tới ba mươi phút trong tối để quen bóng đêm; khi đó thấy được nhiều sao mờ hơn. Nguồn (đã mở 27/11): National Park Service, "Stargazing", https://www.nps.gov/articles/000/idkt_stargazing.htm ("it takes 20-30 minutes for the human eye to maximize its ability to see in very low light conditions." · "…best able to enjoy the dark night sky if you give your eyes plenty of opportunity to adapt"); NASA Science, "How to find good places to stargaze", https://science.nasa.gov/skywatching/how-to-find-good-places-to-stargaze/ ("Finally, allow time for your eyes to become dark adapted." · "It can take half an hour or more for your vision to become fully sensitive…"). Thêm: Royal Museums Greenwich, https://rmg.co.uk/stories/topics/astronomy-naked-eye ("Allow your eyes to adjust to the darkness for at least 15 minutes"). **Nới:** "see more stars" suy từ "mắt nhạy hơn trong tối", nguồn không nói nguyên văn; chấp nhận. Link RMG "beginners guide" cũ trả 404. Khớp, không đổi câu. Câu không nêu số phút.
 > Khớp hình (người lớn và em nhỏ đứng ngắm sao). Câu chính là câu sửa `stars_are_tiny` có từ trước; `fact` không nói thêm to, xa (Quyết định 26, `_topic.md`: hai câu khoảng cách không nói thêm). Lời dặn "go stargazing with a grown-up" (ví dụ ba, `_topic.md` An toàn khuyến nghị 3) **không vào `fact` bài này**: hình đã có người lớn đi cùng, và lời dặn này đi vào `fact` ô Night sky bài 6 (một lần trong chủ đề; PM xác nhận 27/11, Quyết định 47). Không chép ví dụ một ("far things look small"), hai. Câu chính bảy từ, `fact` tám từ (chữ in mười lăm). Từ ngoài: không.
 image.brief: [hình vẽ] Giấy cắt style E (designer vẽ 20/11 vì không có ảnh hợp lệ): một người lớn và một em nhỏ đứng hay ngồi cạnh nhau trên đồi cỏ hay sân nhà, ngước nhìn bầu trời đêm đầy sao, chụp từ phía sau, chỉ thấy dáng in đen; không thấy mặt, không đèn pin chiếu vào mắt, không kính thiên văn, không ống nhòm, không chữ. Có người lớn đi cùng (SK-061 khuyến nghị designer 6). Ảnh ngang có khoảng trống (khung vuông ở Học, thẻ từ 2:1; bài 6 ô Far away). Từ khoá tìm ảnh (EN): parent child stargazing silhouette; family looking at stars night; adult child night sky back view
 image.alt.en: A grown-up and child gazing upward
@@ -211,7 +212,7 @@ sentence.en: City lights hide many stars.
 sentence.vi: Đèn thành phố che khuất nhiều ngôi sao.
 fact.en: Some parks keep their skies dark for stars.
 fact.vi: Có những công viên giữ trời tối để ngắm sao.
-> [CẦN KIỂM] Có những công viên, khu bảo tồn được công nhận "nơi trời tối" (Dark Sky Places), hạn chế đèn để ngắm sao. Nguồn (đã mở 27/11): National Park Service, "Night Skies", https://www.nps.gov/subjects/nightskies/index.htm ("The National Park Service protects and restores natural night skies and nocturnal environments"); DarkSky International, "International Dark Sky Places", https://darksky.org/what-we-do/international-dark-sky-places/ (mở bằng trình duyệt: "The International Dark Sky Places program recognizes communities, parks, and protected areas committed to preserving natural darkness…"). Thêm: NPS Joshua Tree ("Joshua Tree is a designated International Dark Sky Park by DarkSky International."). Khớp, không đổi câu. G5: ví dụ chung thế giới, không tên nơi.
+> Đã kiểm E2 (nguồn đã dẫn) Có những công viên, khu bảo tồn được công nhận "nơi trời tối" (Dark Sky Places), hạn chế đèn để ngắm sao. Nguồn (đã mở 27/11): National Park Service, "Night Skies", https://www.nps.gov/subjects/nightskies/index.htm ("The National Park Service protects and restores natural night skies and nocturnal environments"); DarkSky International, "International Dark Sky Places", https://darksky.org/what-we-do/international-dark-sky-places/ (mở bằng trình duyệt: "The International Dark Sky Places program recognizes communities, parks, and protected areas committed to preserving natural darkness…"). Thêm: NPS Joshua Tree ("Joshua Tree is a designated International Dark Sky Park by DarkSky International."). Khớp, không đổi câu. G5: ví dụ chung thế giới, không tên nơi.
 > Luật 7: ảnh ô là thành phố sáng đèn; câu nói nơi khác (công viên trời tối), cùng ý tên ô (đèn che sao). Không chép ví dụ ("in the countryside, we see more", "streetlights make the sky glow", "turn off lights to see more"); câu q3 (DOK 1, ở đâu thấy nhiều sao hơn) vẫn dựa vào câu chính ô này. Câu chính năm từ, `fact` tám từ (chữ in mười ba). Từ ngoài: "parks" (?).
 image.brief: [ảnh] Một thành phố về đêm sáng rực đèn (nhà cao, đường phố), bầu trời phía trên sáng mờ màu cam xám, gần như không thấy ngôi sao nào; không biển hiệu, logo, chữ đọc được; không người rõ mặt. Ảnh ngang có khoảng trống (khung vuông ở Học, thẻ hai lựa chọn 17:10 câu q3, khung 4:3 câu w1 bài 6). Từ khoá tìm ảnh (EN): city night skyline glow sky; city lights night no stars; light pollution city sky
 image.alt.en: A glowing city under an empty sky
@@ -235,67 +236,71 @@ term_keys: star, twinkle
 
 ## Chơi
 
-> Bé chọn những thứ sáng ở rất xa trên trời: các vì sao và Mặt Trăng. Món bẫy là ánh sáng ở gần mình: đom đóm, đèn đường, pháo hoa (cùng sáng ban đêm nhưng không phải sao). Đạt khi khay có đủ ba món đúng (`fill_no_limit`, SK-072); món bẫy bị từ chối, không lên khay.
-> Kệ sáu món, toàn ảnh chụp (SK-059: hai cột).
+> Xếp vào giỏ (`sort_into_groups`, SK-071 bước 2, 29/11, nháp AI; chế độ từng giỏ một): hai giỏ "Far away" · "Ở rất xa" (trời đầy sao, sao sáng, trăng tròn) và "Near us" · "Ở gần mình" (đom đóm, đèn đường, pháo hoa). Sáu thẻ, ba mỗi giỏ. Thẻ sai không vào giỏ; xếp hết sáu thẻ là xong.
+> **Lệch luật "mỗi nhóm `required` một giỏ"** (PM chốt qua đêm, Duy xem lại, như *Sinh vật sống ở đâu?* bài một): ranh giới có ý của bài không nằm giữa sao và trăng (hai nhóm `required` cũ; nhóm trăng chỉ một thẻ, không có ảnh giỏ trăng khác), mà giữa thứ sáng ở rất xa và nhóm `limit` "Near us": ý chính ba "Stars are big, but very far away." và misconception `stars_are_tiny`. Vì vậy sao và trăng gộp thành giỏ "Far away", nhóm `limit` thành giỏ thật "Near us". Mọi thẻ có giỏ, không có món bẫy. Ba thẻ gần (đom đóm, pháo hoa trông như sao; đèn đường sáng ban đêm) là chỗ bé cần nghĩ.
+> Ảnh giỏ: "Far away" dùng hình vẽ ô Học Very far (người lớn và em nhỏ ngước nhìn trời sao, `explore_far`): đúng ý chính ba, không giống thẻ nào. *(E2 29/11 tối: đổi sang ảnh chụp Mặt Trời mọc, xem dòng `>` ở giỏ.)* "Near us" dùng ảnh đèn lồng giấy tròn của bài 4 (`q1_lantern`; nhãn "Near us" · "Ở gần mình" chính là nhãn nhóm của đèn lồng ở khay bài 4 cũ): vật treo thấp, với tới được, khác đom đóm, đèn đường, pháo hoa. Không lấy ô City lights: thành phố sáng đèn gần giống thẻ đèn đường.
+> Thứ tự giỏ: "Far away" mở trước (ý của bài; sao, trăng trên trời đêm dễ nhận), "Near us" là giỏ cuối. Lúc giỏ xa mở, chạm đom đóm hay pháo hoa thì thẻ về kệ và bé nghe `feedback` chỉ vào bãi cỏ, mái nhà, người bắn. Không thẻ nào thuộc cả hai giỏ.
 
 ### tray
 id: 927966b9-74c7-424f-917a-7bcf2fd03da6
-type: build_tray
+type: sort_into_groups
 version: 1
-prompt.en: Find what shines far up in the sky
-prompt.vi: Tìm những thứ sáng tít trên bầu trời
-capacity: 3
-success_when: fill_no_limit
-messages.start.en: Pick three things that shine far away.
-messages.start.vi: Em chọn ba thứ sáng ở tít trên cao nhé.
-messages.balanced.en: Great! Stars and the Moon are far away.
-messages.balanced.vi: Tuyệt! Sao và trăng đều ở rất xa.
-messages.has_limited.en: That light is near us, not far away.
-messages.has_limited.vi: Ánh sáng đó ở gần mình, không ở rất xa.
-> Lời nhắn `has_limited` đúng với cả ba món bẫy (đom đóm, đèn đường, pháo hoa). Nhãn "Near us" · "Ở gần mình" như bài 4.
-> SK-072: bỏ `messages.full`, `messages.missing.*`. Kệ chỉ có ba món đúng (hai ảnh sao, một trăng tròn), nên khay đạt luôn có cả sao lẫn trăng và `balanced` vẫn đúng. Câu `start` cũ mời chọn "sao và trăng" (hai món là đủ ở luật cũ), nay cần đủ ba món nên đổi.
+prompt.en: Put each light in its basket.
+prompt.vi: Em xếp mỗi thứ phát sáng vào đúng giỏ nhé.
+messages.start.en: Is this light far away or near?
+messages.start.vi: Ánh sáng này ở rất xa hay ở gần nhỉ?
+messages.done.en: Great! Stars and the Moon are far away.
+messages.done.vi: Tuyệt! Sao và trăng đều ở rất xa.
+> `prompt` sáu từ, `start` bảy từ, `done` tám từ (đúng chữ `balanced` cũ; nói lại ý chính ba). Lời `has_limited` của khay SK-072 bỏ. Sinh lại clip `prompt`, `start` EN và VI; `done` cùng chữ `balanced` cũ.
 
-#### group tray_stars
-label.en: Stars
-label.vi: Các vì sao
+#### group tray_far
+label.en: Far away
+label.vi: Ở rất xa
 color: cham
-role: required
-
-#### group tray_moon
-label.en: Moon
-label.vi: Mặt Trăng
-color: vang_hoe
-role: required
+image.brief: Dùng lại hình `explore_sunrise` ở bài `bau-troi-ngay-va-dem/mat-troi-moc-mat-troi-lan`. Từ khoá tìm ảnh (EN): misty sunrise rice field
+image.alt.en: A pink sky over misty fields
+image.alt.vi: Trời hồng trên cánh đồng sương
+> **E2 29/11 tối (PM chốt sau E1 mục 5; tester SK-071 E1e mục 5):** ảnh giỏ cũ là hình vẽ ô Học Very far (`explore_far`) đứng giữa sáu thẻ ảnh chụp. Đổi sang **ảnh chụp có sẵn** Mặt Trời mọc trên cánh đồng sương (ô Học bài 3): Mặt Trời là thứ phát sáng ở rất xa bé đã học (bài 1, bài 3; bài 6 ô Far away "The Sun, Moon and stars are very far."), khác hẳn ba thẻ giỏ này (trời sao, sao sáng, trăng tròn: đều là ảnh đêm). Designer: mục `tray.tray_far` → `same_as` `learn.explore.explore_sunrise` của `bau-troi-ngay-va-dem/mat-troi-moc-mat-troi-lan` (crop vuông). Không cần `tts`. Hai ảnh giỏ nay cùng là ảnh chụp.
 
 #### group tray_near
 label.en: Near us
 label.vi: Ở gần mình
 color: do_son
-role: limit
+image.brief: Dùng lại hình `q1_lantern` ở bài `bau-troi-ngay-va-dem/mat-trang-doi-hinh`. Từ khoá tìm ảnh (EN): round paper lantern glowing night
+image.alt.en: A round paper lantern
+image.alt.vi: Chiếc đèn lồng giấy tròn
+> Hai nhãn cùng dạng chỉ nơi ("Far away / Near us" · "Ở rất xa / Ở gần mình"), không gọi tên thẻ. "Near us" giữ đúng chữ nhóm cũ, ô Học bài 6 (một ý một nhãn); VI "Ở rất xa" thêm chữ "Ở" để cùng dạng với "Ở gần mình" (ô Học bài 5 là "Very far" · "Rất xa", bài 6 "Far away" · "Rất xa"). Màu: `cham` như nhóm sao cũ, `do_son` giữ như nhóm "Near us". Khoá `tray_near` giữ; khoá nhóm cũ `tray_stars`, `tray_moon` bỏ.
+> *(Trước E2:)* Hai ảnh giỏ khác loại hình (hình vẽ `explore_far`, ảnh chụp đèn lồng), kệ thẻ toàn ảnh chụp (như *Cơ thể của em* bài hai, bài bốn). Từ E2 29/11 tối: giỏ "Far away" là ảnh chụp Mặt Trời mọc, cả hai giỏ và sáu thẻ đều là ảnh chụp.
 
 #### item tray_starry
 label.en: Starry sky
 label.vi: Trời đầy sao
-group: tray_stars
+group: tray_far
 image.brief: Dùng lại hình `explore_starry`. Từ khoá tìm ảnh (EN): starry night sky countryside
 image.alt.en: Countless dots of light above trees
 image.alt.vi: Vô số chấm sáng phía trên rặng cây
+feedback.en: Could you climb up and touch them?
+feedback.vi: Em trèo lên có chạm được chúng không?
 
 #### item tray_bright_stars
 label.en: Bright stars
 label.vi: Sao sáng
-group: tray_stars
+group: tray_far
 image.brief: Dùng lại hình `explore_twinkle`. Từ khoá tìm ảnh (EN): bright stars night sky
 image.alt.en: Bright dots on dark purple
 image.alt.vi: Chấm sáng trên nền tím thẫm
+feedback.en: Are they higher than every roof?
+feedback.vi: Chúng có cao hơn mọi mái nhà không?
 
 #### item tray_full_moon
 label.en: Full Moon
 label.vi: Trăng tròn
-group: tray_moon
+group: tray_far
 image.brief: Dùng lại hình `explore_full` ở bài `bau-troi-ngay-va-dem/mat-trang-doi-hinh`. Từ khoá tìm ảnh (EN): full moon over trees
 image.alt.en: A bright white disc in a dark sky
 image.alt.vi: Đĩa trắng sáng trên trời tối
+feedback.en: Look! Is it higher than the clouds?
+feedback.vi: Em nhìn xem, nó có cao hơn cả mây không?
 
 #### item tray_fireflies
 label.en: Fireflies
@@ -304,7 +309,9 @@ group: tray_near
 image.brief: Dùng lại hình `tray_firefly_item` ở bài `bau-troi-ngay-va-dem/ngay-va-dem`. Từ khoá tìm ảnh (EN): fireflies glowing night grass
 image.alt.en: Tiny glowing lights over the grass
 image.alt.vi: Những đốm sáng nhỏ trên bãi cỏ
-> Món bẫy giống nhóm "Stars": nhiều đốm sáng nhỏ trong đêm, nhưng bay sát bãi cỏ.
+feedback.en: Look! They fly just above the grass.
+feedback.vi: Em nhìn xem, chúng bay ngay trên bãi cỏ.
+> Thẻ trông giống sao (nhiều đốm sáng nhỏ trong đêm), nhưng bay sát bãi cỏ.
 
 #### item tray_streetlights
 label.en: Streetlights
@@ -313,15 +320,21 @@ group: tray_near
 image.brief: Dùng lại hình `explore_lights` ở bài `bau-troi-ngay-va-dem/mat-troi-moc-mat-troi-lan`. Từ khoá tìm ảnh (EN): streetlights dusk street
 image.alt.en: Yellow lamps under a purple sky
 image.alt.vi: Đèn vàng dưới trời tím
+feedback.en: Look at the poles along the road.
+feedback.vi: Em nhìn những cột đèn dọc con đường nhé.
 
 #### item tray_fireworks
 label.en: Fireworks
 label.vi: Pháo hoa
 group: tray_near
-image.brief: [ảnh] Pháo hoa nở trên trời đêm, vài chùm sáng nhiều màu, thấy mép mái nhà hay hàng cây phía dưới để biết pháo ở gần; không người, không đám đông, không chữ, không biển hiệu. Ảnh vuông hoặc ngang có khoảng trống (món Chơi vuông, thẻ ba lựa chọn 5:2 câu q1). Từ khoá tìm ảnh (EN): fireworks night sky; colorful fireworks over trees
+image.brief: [ảnh] Pháo hoa nở trên trời đêm, vài chùm sáng nhiều màu, thấy mép mái nhà hay hàng cây phía dưới để biết pháo ở gần; không người, không đám đông, không chữ, không biển hiệu. Ảnh vuông hoặc ngang có khoảng trống (thẻ Chơi vuông, thẻ ba lựa chọn 5:2 câu q1). Từ khoá tìm ảnh (EN): fireworks night sky; colorful fireworks over trees
 image.alt.en: Bursts of coloured sparks
 image.alt.vi: Những chùm tia lửa nhiều màu
-> Món bẫy giống nhóm "Stars": sáng trên trời đêm, nhưng do người bắn lên, ở gần.
+feedback.en: People shoot these up from the ground.
+feedback.vi: Người ta bắn pháo hoa lên từ dưới đất.
+> Thẻ trông giống sao (sáng trên trời đêm), nhưng do người bắn lên, ở gần. Hình gốc của bài (câu q1; Discoverer `he-mat-troi/sao-choi-thien-thach-va-sao-bang` trỏ tới): giữ là thẻ, khoá không đổi.
+> `feedback` sáu tới tám từ EN, không chứa chữ của tên giỏ đúng ở EN lẫn VI (thẻ giỏ xa không có "far", "away", "xa"; thẻ giỏ gần không có "near", "us", "gần", "mình"). Ở chế độ từng giỏ một, chỉ ba thẻ giỏ gần có thể bị từ chối (lúc giỏ xa mở); câu của ba thẻ giỏ xa dùng khi chế độ khác cần ("climb up and touch" gần ví dụ ô Far away bài 6 "we can never reach them"; "higher than every roof" như gợi ý câu q4).
+> Không khoá ảnh nào bỏ: sáu thẻ giữ nguyên (`tray_fireworks` là hình gốc, Discoverer trỏ tới).
 
 ## Quiz
 
@@ -437,33 +450,34 @@ id: bffd5b10-4a36-4a00-918a-7842ad3835ad
 format: single_choice
 version: 1
 dok: 2
-prompt.en: Which light is far up in the sky?
-prompt.vi: Ánh sáng nào ở tít trên bầu trời?
+prompt.en: Which lights twinkle and look very small?
+prompt.vi: Ánh sáng nào lấp lánh và trông bé xíu?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
 image.alt.en: A bamboo fence in a garden
 image.alt.vi: Hàng rào tre trước khu vườn
-hint.en: Think of lights higher than any roof.
-hint.vi: Em nghĩ tới ánh sáng cao hơn mọi mái nhà nhé.
-explanation_correct.en: Yes! Stars shine far beyond the clouds.
-explanation_correct.vi: Đúng rồi! Sao sáng ở tít xa, sau cả những đám mây.
-explanation_wrong.en: The answer is the stars, very far away.
-explanation_wrong.vi: Đáp án là các vì sao, ở rất xa.
-> DOK 2: phân loại gần và xa (áp ý chính ba và kệ Chơi vào câu mới). Ba ảnh đã gặp ở kệ.
+hint.en: Think of tiny dots on a clear night.
+hint.vi: Em nghĩ tới những chấm nhỏ trong đêm trời quang nhé.
+explanation_correct.en: Yes! Stars twinkle and look very small.
+explanation_correct.vi: Đúng rồi! Sao lấp lánh và trông rất nhỏ.
+explanation_wrong.en: The answer is the stars. They twinkle.
+explanation_wrong.vi: Đáp án là các vì sao. Sao lấp lánh.
+> **E2 29/11 tối (SK-082 danh sách Quiz Explorer, #10 5·q4):** câu cũ "Which light is far up in the sky?" (ý 5.3; ý này còn ở câu q6 và Chơi) thay bằng câu hỏi ý chính hai (5.2, trước chỉ có câu DOK 1 q2). Cùng ô, SC, DOK 2; `## Lộ trình` khoá câu 5 (TF) và câu 6, không khoá ô này. Lựa chọn đom đóm đổi sang pháo hoa (đom đóm cũng là chấm sáng nhỏ: hai đáp án). Câu thay, giữ `id` cũ của ô (gắn lại 29/11 đêm), cần `tts` `prompt`, `hint`, giải thích, nhãn và `feedback` lựa chọn đổi (`q4_fireworks` mới, `q4_streetlights` `feedback` mới).
+> DOK 2: so ba ánh sáng ban đêm bằng hai dấu hiệu cùng lúc (lấp lánh, trông bé xíu): pháo hoa nở thành chùm to, đèn đường to và đứng yên. Câu không nói sao nhỏ thật (câu q6 `stars_are_tiny` bác ý đó); chữ "look" giữ đúng ý chính hai. Ba ảnh đã gặp ở kệ Chơi.
 
-#### option q4_fireflies
+#### option q4_fireworks
 correct: false
-feedback.en: Fireflies glow near the grass.
-feedback.vi: Đom đóm lập loè gần bãi cỏ.
-label.en: fireflies
-label.vi: đom đóm
-image.brief: Dùng lại hình `tray_firefly_item` ở bài `bau-troi-ngay-va-dem/ngay-va-dem`. Từ khoá tìm ảnh (EN): fireflies glowing night grass
-image.alt.en: Tiny glowing lights over the grass
-image.alt.vi: Những đốm sáng nhỏ trên bãi cỏ
+feedback.en: Fireworks burst into big, bright sparks.
+feedback.vi: Pháo hoa nở thành những chùm sáng to.
+label.en: fireworks
+label.vi: pháo hoa
+image.brief: Dùng lại hình `tray_fireworks`. Từ khoá tìm ảnh (EN): fireworks night sky
+image.alt.en: Bursts of coloured sparks
+image.alt.vi: Những chùm tia lửa nhiều màu
 
 #### option q4_streetlights
 correct: false
-feedback.en: Streetlights stand along the road.
-feedback.vi: Đèn đường đứng dọc con đường.
+feedback.en: Streetlights look big and stay still.
+feedback.vi: Đèn đường trông to và đứng yên.
 label.en: streetlights
 label.vi: đèn đường
 image.brief: Dùng lại hình `explore_lights` ở bài `bau-troi-ngay-va-dem/mat-troi-moc-mat-troi-lan`. Từ khoá tìm ảnh (EN): streetlights dusk street
@@ -519,7 +533,7 @@ explanation_wrong.en: This is false. Stars only look small.
 explanation_wrong.vi: Câu này sai. Sao chỉ trông nhỏ thôi.
 feedback_true.en: Far away things look small, like these.
 feedback_true.vi: Vật ở rất xa trông nhỏ, như những ngôi sao này.
-> Câu misconception (`stars_are_tiny`), bằng hình, DOK 2: bé tin điều mắt thấy (sao là chấm nhỏ) sẽ chạm gật đầu. Câu chỉ kiểm một việc. Gợi ý là một cảnh quen (máy bay trên cao trông bé), không nói đáp án. `explanation_correct` là đúng câu `correction` ở `_topic.md`.
+> Câu misconception (`stars_are_tiny`), bằng hình, DOK 2: bé tin điều mắt thấy (sao là chấm nhỏ) sẽ chạm ngón cái lên. Câu chỉ kiểm một việc. Gợi ý là một cảnh quen (máy bay trên cao trông bé), không nói đáp án. `explanation_correct` là đúng câu `correction` ở `_topic.md`.
 > [CẦN KIỂM] Quan niệm `stars_are_tiny` (mục Misconceptions ở `_topic.md`).
 
 ## Từ vựng
@@ -593,11 +607,26 @@ image.alt.vi: Bầu trời dày đặc những đốm sáng
 - **Một câu, một kệ, một loại hình:** kệ sáu ảnh; mọi câu là ảnh chụp.
 - **Ảnh mới (chín):** `explore_starry`, `explore_twinkle`, `explore_far`, `explore_city`, `tray_fireworks`, `q3_town`, `q3_countryside` (hai ảnh lượt 2, tester n4), `q5` (mây đêm), `starry_sky_card`. Bốn ảnh đầu là hình gốc của chủ đề: giữ đúng key và `alt`.
 - **Dùng lại:** bài 1 `explore_safe`; bài 2 `tray_firefly_item`; bài 3 `explore_lights`; bài 4 `explore_full`, `explore_crescent`; hàng rào tre.
-- **Màu:** Học: Starry night `cham`, Twinkle `vang_hoe`, Very far `nau_dat`, City lights `gi_dong`. Chơi: Các vì sao `cham`, Mặt Trăng `vang_hoe`, Ở gần mình `do_son`.
+- **Màu:** Học: Starry night `cham`, Twinkle `vang_hoe`, Very far `nau_dat`, City lights `gi_dong`. Giỏ (SK-071, 29/11): Ở rất xa `cham`, Ở gần mình `do_son` (nhóm Mặt Trăng `vang_hoe` bỏ).
+- **Màn giỏ (SK-071 bước 2):** "Far away" là hình vẽ người lớn và em nhỏ ngắm sao (`explore_far`; thẻ: trời đầy sao, sao sáng, trăng tròn), "Near us" là ảnh đèn lồng giấy tròn (`mat-trang-doi-hinh` `q1_lantern`; thẻ: đom đóm, đèn đường, pháo hoa). Hai giỏ khác loại hình với nhau, kệ toàn ảnh chụp. Khung vuông: hình ngắm sao thấy rõ trời sao phía trên hai dáng người; đèn lồng thấy quai treo, hiên hay cành (vật ở gần).
+- **Việc ảnh (mục ảnh `content/images/explorer/bau-troi-ngay-va-dem/cac-vi-sao.json`):** thêm mục giỏ dùng lại ảnh có sẵn: `tray.tray_far` (`explore_far`), `tray.tray_near` (`mat-trang-doi-hinh` `q1_lantern`; bài 4 chuyển mục `tray.tray_lantern` → `q1.q1_lantern` cùng lượt). Sáu thẻ giữ nguyên mục ảnh. Không cần ảnh mới.
+- **Số chỗ dùng mỗi ảnh trong bài** (luật 7 tối đa ba chỗ), sau khi đổi giỏ; chốt sau khi chạy `images check`:
+
+  | Ảnh (gốc) | Chỗ dùng trong bài | Số chỗ |
+  | --- | --- | --- |
+  | `explore_far` hình vẽ ngắm sao | Học, giỏ "Far away", từ `far` | 3 |
+  | `mat-trang-doi-hinh/q1_lantern` đèn lồng | giỏ "Near us" | 1 |
+  | `explore_starry` trời sao | Học, thẻ, q1, q6, từ `twinkle`, từ `countryside` | 6 (không do giỏ; quá từ trước, SK-077) |
+  | `explore_twinkle` sao sáng | Học, thẻ, q2, q4, từ `star` | 5 (không do giỏ; quá từ trước, SK-077) |
+  | `tray_firefly_item` đom đóm | thẻ, q1, q4 | 3 |
+  | `explore_lights` đèn đường | w2, thẻ, q4 | 3 |
+  | `explore_full` trăng tròn | w1, thẻ | 2 |
+  | `tray_fireworks` pháo hoa | thẻ, q1 | 2 |
 
 ## Ghi chú cho dev
 
-- **Block và format:** Học `explore_groups` bốn nhóm + `word_list` (star, twinkle). Chơi `build_tray` ba chỗ, hai nhóm `required`, một nhóm `limit`, sáu món. Khởi động `single_choice` hai lựa chọn (w1), `true_false` (w2 Sai, w3 Đúng). Quiz `single_choice` (q1, q4 ba lựa chọn; q3 hai lựa chọn), `true_false` (q2 Đúng, q5 Sai, q6 Sai). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`stars_are_tiny`).
-- **Màn Chơi, ví dụ để kiểm (`fill_no_limit`, SK-072):** Sao sáng, Trời đầy sao, Trăng tròn → `balanced`; Trời đầy sao, Trăng tròn → `start` (khay ba chỗ); kéo Pháo hoa, Đom đóm hay Đèn đường vào khay → bị từ chối, đọc `has_limited`, khay không đổi.
+- **Block và format:** Học `explore_groups` bốn nhóm + `word_list` (star, twinkle). Chơi `sort_into_groups` (SK-071 bước 2, 29/11): hai giỏ (`tray_far`, `tray_near`, theo thứ tự mở), sáu thẻ (ba, ba), không món bẫy. Khởi động `single_choice` hai lựa chọn (w1), `true_false` (w2 Sai, w3 Đúng). Quiz `single_choice` (q1, q4 ba lựa chọn; q3 hai lựa chọn), `true_false` (q2 Đúng, q5 Sai, q6 Sai). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`stars_are_tiny`).
+- **Màn Chơi, ví dụ để kiểm (`sort_into_groups`, từng giỏ một):** mở màn → `start`, giỏ "Far away" mở; chạm Đom đóm → thẻ về kệ, đọc `feedback` ("Look! They fly just above the grass."); chạm Trời đầy sao, Sao sáng, Trăng tròn → giỏ đóng, giỏ "Near us" mở; chạm Đom đóm, Đèn đường, Pháo hoa → `done` và mũi tên sang Quiz.
+- *(Lịch sử, khay SK-072 trước 29/11: Sao sáng, Trời đầy sao, Trăng tròn → `balanced`; kéo Pháo hoa, Đom đóm hay Đèn đường vào khay → bị từ chối, đọc `has_limited`.)*
 - **Khởi động trỏ:** w1 → bài 4, w2 → bài 3, w3 → bài 1 của chủ đề này.
 - **Từ EN có thể ngoài Starters/Movers:** twinkle, countryside, stargazing, flicker, sparkles, fireflies, fireworks, sparks, gazing. Nghe thử giọng EN đọc "stargazing"; giọng VI đọc "các vì sao", "lập loè", "nhấp nháy".

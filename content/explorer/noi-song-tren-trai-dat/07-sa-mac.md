@@ -8,6 +8,7 @@ est_minutes: 6
 sensitive: false
 archived: false
 ai_draft: true
+thinking_tool: cluster
 ---
 
 ## Tiêu đề
@@ -20,7 +21,7 @@ en: I can say how animals live in deserts.
 vi: Em biết con vật sống ở sa mạc ra sao.
 > Trạng thái: **nháp do AI soạn (content-editor), chưa duyệt.** Ngày 16/11/2026. Ticket SK-048. Mọi dòng `id:` để trống; chạy `ids` sau `_topic.md` và bài 1 đến 6 (câu w1 trỏ bài 6, câu w3 trỏ bài 1).
 > Sườn một phần: Oak Địa lý Year 2, unit 4 *Hot places*, lesson 3 `hot-deserts-climate-and-location` (`docs/oak/geography-y2-cold-and-hot-places.md`). Dùng ý, viết lại: Xa-ha-ra là sa mạc nóng rất rộng ở châu Phi; ban ngày rất nóng, rất ít mưa; ít sự sống (nói "ít", không nói "không có"). Không chép câu quiz. Bỏ con người, người Tuareg, ý "Xa-ha-ra đang rộng ra" (biến đổi khí hậu), câu "cây ở sa mạc là xương rồng", con số người sống ở đó. Lesson đó không nêu tên con vật nào; loài theo `_topic.md`.
-> Bài `apply`: so sánh với bài 1 (cáo Bắc Cực: câu w3, câu q5, món bẫy), bài 3 và bài 6 (câu q4 từ khô tới ướt), bài 5 (rùa biển, câu q1). Sửa `camel_hump_water` ở `fact` ô Học "Camel" ("Its hump stores fat, like a lunchbox.", từ SK-070 25/11; trước là ví dụ một, nay app không đọc `examples`) và câu q6 (gắn key).
+> Bài `apply`: so sánh với bài 1 (cáo Bắc Cực: câu w3, câu q5, thẻ của giỏ "In the Arctic" ở Chơi, SK-071; trước là món bẫy), bài 3 và bài 6 (câu q4 từ khô tới ướt), bài 5 (rùa biển, câu q1). Sửa `camel_hump_water` ở `fact` ô Học "Camel" ("Its hump stores fat, like a lunchbox.", từ SK-070 25/11; trước là ví dụ một, nay app không đọc `examples`) và câu q6 (gắn key).
 
 ## Ý chính
 1.en: A desert is very dry. Rain is rare.
@@ -204,7 +205,7 @@ examples.2.en: wide feet for soft sand
 examples.2.vi: bàn chân rộng, hợp với cát mềm
 examples.3.en: most camels live with people
 examples.3.vi: phần lớn lạc đà do người nuôi
-> Hình gốc của cả chủ đề (bài 8 dùng lại ở câu w1, q1, kệ Chơi). Ví dụ một dạy sẵn ý đúng của `camel_hump_water` trước câu q6 (dòng "Chữ cần dạy trước khi hỏi"). Ví dụ ba theo `_topic.md`: không gọi lạc đà là động vật hoang dã; ảnh không có người.
+> Hình gốc của cả chủ đề (bài 8 dùng lại ở câu w1, q1 và ảnh giỏ "Hot and dry" từ SK-071; bài này dùng ở ảnh giỏ "In the desert"). Ví dụ một dạy sẵn ý đúng của `camel_hump_water` trước câu q6 (dòng "Chữ cần dạy trước khi hỏi"). Ví dụ ba theo `_topic.md`: không gọi lạc đà là động vật hoang dã; ảnh không có người.
 > Nói "mỡ" như một bộ phận giúp con vật; không so với người (mục An toàn).
 > [CẦN KIỂM] Bướu lạc đà chứa mỡ, không chứa nước; lạc đà có bàn chân rộng, đi trên cát mềm không lún; lạc đà một bướu hầu như không còn sống hoang dã, phần lớn do người nuôi.
 
@@ -242,115 +243,88 @@ term_keys: desert, camel
 
 ## Chơi
 
-> Bé chọn ba con vật sống ở sa mạc, mỗi con một điều nhìn thấy: tai to (cáo fennec), có bướu (lạc đà), có vảy (thằn lằn). Đạt khi khay có đủ ba con vật sa mạc (SK-072, `fill_no_limit`). Kệ chỉ có đúng ba món đúng, nên bộ đạt duy nhất vẫn là cả ba con; bỏ "đủ nhóm" không đổi gì ở bài này. Con vật nơi khác không vào khay: nó trượt về kệ và app đọc `has_limited`.
-> Món bẫy giống một nhóm nhưng sống nơi khác (đúng bảng Chơi ở `_topic.md`): cáo Bắc Cực (cũng là cáo, nhưng tai nhỏ, sống nơi lạnh), hươu cao cổ (to, chân dài như lạc đà, sống ở xavan), cá sấu (có vảy như thằn lằn, sống ở sông, đầm), gấu trắng (nơi lạnh nhất, bẫy dễ nhất). Cả bốn là con vật bé đã gặp.
-> Mỗi nhóm bắt buộc chỉ có một món, nên bé phải bỏ qua cả bốn bẫy. Kệ bảy món, toàn ảnh chụp.
+> Xếp vào giỏ (`sort_into_groups`, SK-071 bước 2, 29/11, nháp AI; chế độ từng giỏ một): hai giỏ "In the desert" · "Ở sa mạc" (cáo fennec, thằn lằn) và "In the Arctic" · "Ở Bắc Cực" (cáo Bắc Cực, gấu trắng). Bốn thẻ, hai và hai. Thẻ sai không vào giỏ; xếp hết bốn thẻ là xong.
+> **Lệch luật "mỗi nhóm `required` một giỏ" (PM chốt qua đêm, Duy xem lại):** ba nhóm `required` cũ (tai to, có bướu, có vảy) mỗi nhóm chỉ có một con, và không có con nào khác có bướu để làm ảnh giỏ. Khay cũ thực ra chỉ hỏi "con nào sống ở sa mạc" (kệ chỉ có đúng ba món đúng). Bài là bài `apply`: so sa mạc với Bắc Cực của bài 1 (câu w3, q5: tai to của cáo fennec, tai nhỏ của cáo Bắc Cực). Vì vậy giỏ thứ hai lấy hai món bẫy Bắc Cực cũ (cáo Bắc Cực, gấu trắng) và gọi đúng nơi của chúng; hai bẫy kia (hươu cao cổ ở xavan, cá sấu ở sông) bỏ, không thành giỏ. Hai con cáo ở hai giỏ là chỗ bé cần nghĩ: cùng là cáo, khác tai, khác lông, khác nơi sống (ý chung bài 8 "cơ thể giúp con vật sống ở nơi đó"). Mọi thẻ đều có giỏ: không còn món bẫy.
+> Ảnh giỏ: "In the desert" lấy ảnh ô Học "Camel" (lạc đà trên cát), nên bỏ thẻ lạc đà; ảnh này đã năm chỗ từ trước, thẻ cũ thành ảnh giỏ nên số chỗ không tăng. Ô "Sahara" (năm chỗ), "Oasis" (ba chỗ) không dùng được; ô "Fennec fox" là thẻ. "In the Arctic" dùng ảnh hải mã trên băng (ô Học bài 1, đã có ở câu q1 bài này), khác loài hai thẻ.
+> **Thứ tự giỏ** (dòng này có từ 29/11; ghi rõ nhãn 29/11 chiều theo tester SK-071 mục d, thứ tự không đổi): giỏ "In the desert" mở trước (bài hôm nay, cát vàng và lạc đà dễ thấy nhất). Lúc giỏ này mở, chạm cáo Bắc Cực thì thẻ về kệ và bé nghe `feedback` "Look at its small ears and the snow.". "In the Arctic" là giỏ cuối.
+> Ý của hai bẫy bỏ (hươu cao cổ, cá sấu không sống ở sa mạc) không là ý chính; câu q1 vẫn có lựa chọn sai rùa biển, hải mã (con vật nơi khác).
 
 ### tray
 id: 8f3ec25f-e408-481b-aa52-e414b0865893
-type: build_tray
+type: sort_into_groups
 version: 1
-prompt.en: Pick three desert animals
-prompt.vi: Chọn ba con vật sống ở sa mạc
-capacity: 3
-success_when: fill_no_limit
-messages.start.en: Pick three desert animals.
-messages.start.vi: Em chọn ba con vật sống ở sa mạc nhé.
-messages.balanced.en: Great! All three live in the desert.
-messages.balanced.vi: Tuyệt! Cả ba con đều sống ở sa mạc.
-messages.has_limited.en: That one does not live in the desert.
-messages.has_limited.vi: Con này không sống ở sa mạc.
-> Lời nhắn `has_limited` đúng với cả bốn món bẫy, hiểu theo loài trong ảnh (cáo Bắc Cực, hươu cao cổ ở Nairobi, cá sấu Xiêm, gấu trắng).
-> SK-072 (25/11): `success_when` đổi sang `fill_no_limit`; bỏ `messages.full` và ba `messages.missing.*`. `start` cũ "Find big ears, a hump and scales." · "Em tìm con có tai to, con có bướu và con có vảy nhé." nêu tên ba nhóm, đổi thành lời mời chọn ba con. Sinh lại hai clip `start`.
-> [CẦN KIỂM] Có vài nhóm nhỏ ở rìa: hươu cao cổ ở vùng khô hạn phía tây bắc Namibia, cá sấu ở vài hồ nước giữa Xa-ha-ra (Mauritania, Chad). Câu "không sống ở sa mạc" nói chung cho trẻ năm tới bảy tuổi; người chuyên môn xác nhận cách nói này chấp nhận được.
+prompt.en: Put each animal in its basket.
+prompt.vi: Em xếp mỗi con vật vào đúng giỏ nhé.
+messages.start.en: Does it live somewhere hot or cold?
+messages.start.vi: Con này sống ở nơi nóng hay nơi lạnh nhỉ?
+messages.done.en: Great! A fennec fox stays cool. An Arctic fox stays warm.
+messages.done.vi: Tuyệt! Cáo fennec giữ được mát. Cáo Bắc Cực giữ được ấm.
+> `prompt` sáu từ, `start` bảy từ, `done` mười một từ (hai câu ngắn, so hai con cáo như câu q5). Lời `balanced`, `has_limited` của khay SK-072 bỏ. Sinh lại clip `prompt`, `start`, `done` EN và VI.
 
-#### group tray_ears
-label.en: Big ears
-label.vi: Tai to
+#### group tray_in_desert
+label.en: In the desert
+label.vi: Ở sa mạc
 color: vang_hoe
-role: required
-
-#### group tray_hump
-label.en: Has a hump
-label.vi: Có bướu
-color: nau_dat
-role: required
-
-#### group tray_scales
-label.en: Has scales
-label.vi: Có vảy
-color: gi_dong
-role: required
-
-#### group tray_not
-label.en: Not a desert animal
-label.vi: Không sống ở sa mạc
-color: do_son
-role: limit
-
-#### item tray_fennec
-label.en: Fennec fox
-label.vi: Cáo fennec
-group: tray_ears
-image.brief: Dùng lại hình `explore_fennec`. Từ khoá tìm ảnh (EN): Vulpes zerda
-image.alt.en: A sandy-coloured fox
-image.alt.vi: Con cáo màu cát
-
-#### item tray_fox
-label.en: Arctic fox
-label.vi: Cáo Bắc Cực
-group: tray_not
-image.brief: Dùng lại hình `explore_fox` ở bài `noi-song-tren-trai-dat/bac-cuc`. Từ khoá tìm ảnh (EN): Vulpes lagopus
-image.alt.en: An Arctic fox in the snow
-image.alt.vi: Cáo Bắc Cực trên tuyết
-
-#### item tray_camel
-label.en: Camel
-label.vi: Lạc đà
-group: tray_hump
 image.brief: Dùng lại hình `explore_camel`. Từ khoá tìm ảnh (EN): Camelus dromedarius
 image.alt.en: A camel on the sand
 image.alt.vi: Lạc đà trên cát
 
-#### item tray_giraffe
-label.en: Giraffe
-label.vi: Hươu cao cổ
-group: tray_not
-image.brief: Dùng lại hình `tray_africa` ở bài `be-mat-trai-dat/cac-chau-luc-va-dai-duong`. Từ khoá tìm ảnh (EN): savanna giraffe acacia
-image.alt.en: A giraffe on wide grassland
-image.alt.vi: Hươu cao cổ trên đồng cỏ rộng
+#### group tray_in_arctic
+label.en: In the Arctic
+label.vi: Ở Bắc Cực
+color: cham
+image.brief: Dùng lại hình `explore_walrus` ở bài `noi-song-tren-trai-dat/bac-cuc`. Từ khoá tìm ảnh (EN): walrus ice Odobenus
+image.alt.en: A walrus resting on the ice
+image.alt.vi: Hải mã nằm nghỉ trên băng
+
+#### item tray_fennec
+label.en: Fennec fox
+label.vi: Cáo fennec
+group: tray_in_desert
+image.brief: Dùng lại hình `explore_fennec`. Từ khoá tìm ảnh (EN): Vulpes zerda
+image.alt.en: A sandy-coloured fox
+image.alt.vi: Con cáo màu cát
+feedback.en: Look at its big ears and sandy fur.
+feedback.vi: Em nhìn đôi tai to và bộ lông màu cát của nó.
+
+#### item tray_fox
+label.en: Arctic fox
+label.vi: Cáo Bắc Cực
+group: tray_in_arctic
+image.brief: Dùng lại hình `explore_fox` ở bài `noi-song-tren-trai-dat/bac-cuc`. Từ khoá tìm ảnh (EN): Vulpes lagopus
+image.alt.en: An Arctic fox in the snow
+image.alt.vi: Cáo Bắc Cực trên tuyết
+feedback.en: Look at its small ears and the snow.
+feedback.vi: Em nhìn đôi tai nhỏ của nó, và tuyết quanh nó nữa.
 
 #### item tray_lizard
 label.en: Lizard
 label.vi: Thằn lằn
-group: tray_scales
+group: tray_in_desert
 image.brief: [ảnh] Một con thằn lằn đuôi gai nằm trên cát hoặc trên đá sa mạc, nhìn ngang, thấy cả con, rõ cái đuôi to phủ gai và lớp vảy; ảnh ngang có khoảng trống quanh con vật (dùng khung vuông kệ Chơi và thẻ ba lựa chọn rất ngang câu q1); con vật hoang dã: không bể kính, tay người, chậu, thảm lót, đèn sưởi hay chữ. Trông khác hẳn thằn lằn bóng ở câu w2. Trang gốc ghi Xa-ha-ra hay Bắc Phi thì tốt; brief và alt không ghi tên nơi. Từ khoá tìm ảnh (EN): Uromastyx; spiny-tailed lizard desert
 image.alt.en: A spiny-tailed lizard
 image.alt.vi: Con thằn lằn đuôi gai
-> Hình gốc (câu q1). Thay bọ cạp của proposal (mục An toàn của `_topic.md`).
+feedback.en: Look at the ground under it.
+feedback.vi: Em nhìn mặt đất bên dưới nó nhé.
+> Hình gốc (câu q1; bài 8 dùng lại khoá `tray_lizard`, giữ nguyên). Thay bọ cạp của proposal (mục An toàn của `_topic.md`).
 > [CẦN KIỂM] Thằn lằn đuôi gai (Uromastyx) sống ở sa mạc Bắc Phi, kể cả Xa-ha-ra; đuôi phủ gai.
-
-#### item tray_croc
-label.en: Crocodile
-label.vi: Cá sấu
-group: tray_not
-image.brief: Dùng lại hình `tray_croc` ở bài `noi-song-tren-trai-dat/bac-cuc`. Từ khoá tìm ảnh (EN): Crocodylus siamensis
-image.alt.en: A crocodile on a riverbank
-image.alt.vi: Con cá sấu trên bờ sông
 
 #### item tray_bear
 label.en: Polar bear
 label.vi: Gấu trắng
-group: tray_not
+group: tray_in_arctic
 image.brief: Dùng lại hình `explore_bear` ở bài `noi-song-tren-trai-dat/bac-cuc`. Từ khoá tìm ảnh (EN): polar bear sea ice
 image.alt.en: A polar bear on floating ice
 image.alt.vi: Gấu trắng trên tảng băng trôi
+feedback.en: Look at its thick white fur.
+feedback.vi: Em nhìn bộ lông trắng và dày của nó nhé.
+> `feedback` sáu tới tám từ EN, không gọi tên giỏ (không nói "desert", "Arctic"). Hai con cáo: trỏ đôi tai và nền ảnh (cát, tuyết), đúng điều câu q5 so; thằn lằn: trỏ mặt đất cát, đá; gấu trắng: trỏ bộ lông dày.
 
 ## Quiz
 
 > Sáu câu, dễ tới khó. DOK từ q1 tới q6: 1, 1, 1, 2, 2, 2. Ba format: `single_choice` (q1 ba lựa chọn; q3, q5 hai lựa chọn), `true_false` (q2 Sai, q6 Sai), `order_sequence` (q4, ba thẻ).
 > Hình câu `single_choice` và `order_sequence` là hàng rào tre trung tính. Câu nào cũng tự đủ nghĩa khi chỉ nghe.
-> Ranh giới Oak: không câu nào hỏi lạc đà sống ở đâu (cặp lạc đà với sa mạc của quiz Oak Science); lạc đà chỉ ở câu q6 (bướu) và kệ Chơi. Không câu xương rồng, không câu con người (quiz Oak Địa lý).
+> Ranh giới Oak: không câu nào hỏi lạc đà sống ở đâu (cặp lạc đà với sa mạc của quiz Oak Science); lạc đà chỉ ở câu q6 (bướu) và ảnh giỏ "In the desert" ở Chơi (SK-071; trước là món kệ). Không câu xương rồng, không câu con người (quiz Oak Địa lý).
 > Không câu nào dựa vào ảnh sa mạc ban đêm (không có ảnh).
 
 ### q1
@@ -427,38 +401,36 @@ id: 96074282-2e73-4aea-8cec-7c12cf34921e
 format: single_choice
 version: 1
 dok: 1
-prompt.en: Where can desert animals find water?
-prompt.vi: Con vật sa mạc tìm nước ở đâu?
+prompt.en: Which desert animal hides from the sun?
+prompt.vi: Con vật sa mạc nào trốn nắng?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
 image.alt.en: A bamboo fence in a garden
 image.alt.vi: Hàng rào tre trước khu vườn
-hint.en: Think about what plants need to grow.
-hint.vi: Em nghĩ xem cây cần gì để lớn nhé.
-explanation_correct.en: Yes! Date palms grow where there is water.
-explanation_correct.vi: Đúng rồi! Cây chà là mọc ở nơi có nước.
-explanation_wrong.en: The answer is the oasis. It has water.
-explanation_wrong.vi: Đáp án là ốc đảo. Ốc đảo có nước.
-> Hai lựa chọn, đều là ô Học hôm nay. Gợi ý là cách nghĩ (cây cần nước, ôn *Sinh vật sống ở đâu?* bài năm): bé thấy hàng cây xanh thì suy ra có nước; gợi ý không trỏ tới ô "Oasis" (câu chính ô đó là phán quyết).
-> Hai cảnh khác nhau rõ bằng mắt (cây xanh và mặt nước với đồi cát trống). Không đặt đồi cát Việt Nam cạnh đồi cát Xa-ha-ra.
+hint.en: Think of an animal that sleeps in a hole.
+hint.vi: Em nghĩ tới con vật ngủ trong hang nhé.
+explanation_correct.en: Yes! A fennec fox sleeps under the sand.
+explanation_correct.vi: Đúng rồi! Cáo fennec ngủ trong hang dưới cát.
+explanation_wrong.en: The answer is the fennec fox. It hides all day.
+explanation_wrong.vi: Đáp án là cáo fennec. Cáo trốn nắng cả ngày.
+> E2 (content-editor 29/11 tối, nháp AI; SK-082 danh sách E2 #4 bài 7 · q3): câu cũ "Where can desert animals find water?" (ốc đảo; ý một, đã hỏi bốn lần) đổi sang ý ba (có con vật trốn nắng cả ngày), ý chưa có câu nào hỏi. Giữ ô q3, `single_choice`, DOK 1 (nhớ lại `fact` ô "Fennec fox"), hai lựa chọn, đều là ô Học hôm nay. Lạc đà đi trên cát nóng ban ngày (câu chính ô "Camel"), nên là lựa chọn sai rõ. Câu q6 (bướu lạc đà, misconception chủ đề) giữ. Câu EN bảy từ. Đổi cả câu; khoá mới `q3_fennec`, `q3_camel`; bỏ `q3_oasis`, `q3_dunes` (dùng lại ảnh ô Học, không chỗ nào trỏ khoá của bài này).
 
-#### option q3_oasis
+#### option q3_fennec
 correct: true
-label.en: oasis
-label.vi: ốc đảo
-image.brief: Dùng lại hình `explore_oasis`. Từ khoá tìm ảnh (EN): oasis date palms
-image.alt.en: Palm trees in the desert
-image.alt.vi: Hàng cây chà là giữa sa mạc
+label.en: fennec fox
+label.vi: cáo fennec
+image.brief: Dùng lại hình `explore_fennec`. Từ khoá tìm ảnh (EN): fennec fox
+image.alt.en: A sandy-coloured fox
+image.alt.vi: Con cáo màu cát
 
-#### option q3_dunes
+#### option q3_camel
 correct: false
-feedback.en: These sand dunes are hot and dry.
-feedback.vi: Những đồi cát này nóng và khô.
-label.en: Sahara dunes
-label.vi: đồi cát Xa-ha-ra
-image.brief: Dùng lại hình `explore_sahara`. Từ khoá tìm ảnh (EN): Sahara dunes
-image.alt.en: Big sand dunes in the Sahara
-image.alt.vi: Những đồi cát lớn ở Xa-ha-ra
-> Nếu ảnh `explore_sahara` không chụp ở Xa-ha-ra thì nhãn đổi thành "desert dunes" · "đồi cát sa mạc", cùng lúc với `alt`.
+feedback.en: A camel walks far on the hot sand.
+feedback.vi: Lạc đà đi rất xa trên cát nóng.
+label.en: camel
+label.vi: lạc đà
+image.brief: Dùng lại hình `explore_camel`. Từ khoá tìm ảnh (EN): camel on sand dunes
+image.alt.en: A camel on the sand
+image.alt.vi: Lạc đà trên cát
 
 ### q4
 id: c1edc6d9-6091-4ab4-9404-53d1fd770788
@@ -560,7 +532,7 @@ explanation_wrong.en: This is false. The hump stores fat.
 explanation_wrong.vi: Câu này sai. Bướu lạc đà chứa mỡ.
 feedback_true.en: A camel drinks lots of water at once.
 feedback_true.vi: Lạc đà uống rất nhiều nước trong một lần.
-> Câu misconception (`camel_hump_water`), bằng hình, DOK 2: bé đã nghe "lạc đà trữ nước trong bướu" sẽ chạm gật đầu. Bé áp điều đã học (`fact` ô "Camel": "Its hump stores fat, like a lunchbox.", từ SK-070; trước là ví dụ một) để bác câu nói. Câu chỉ kiểm một việc: trong bướu có gì.
+> Câu misconception (`camel_hump_water`), bằng hình, DOK 2: bé đã nghe "lạc đà trữ nước trong bướu" sẽ chạm ngón cái lên. Bé áp điều đã học (`fact` ô "Camel": "Its hump stores fat, like a lunchbox.", từ SK-070; trước là ví dụ một) để bác câu nói. Câu chỉ kiểm một việc: trong bướu có gì.
 > Hình là lạc đà đứng trên cát, thấy bướu; ảnh không làm bằng chứng cho phía nào. Gợi ý là cách nghĩ (mỡ là thức ăn để dành cho chuyến đi xa), không trỏ tới ô "Camel" (`fact` của ô là phán quyết, từ SK-070; trước là ví dụ một). Phản hồi nói chỗ nước thật sự đi vào (lạc đà uống rất nhiều một lần), không lặp ý gợi ý.
 > `explanation_correct` đứng một mình được, đúng chữ `correction.en` ở `_topic.md`: "A camel keeps water in its hump." → "A camel's hump is full of fat.".
 > [CẦN KIỂM] Bướu lạc đà chứa mỡ, là thức ăn để dành khi đi xa; lạc đà uống được rất nhiều nước trong một lần.
@@ -662,13 +634,25 @@ image.alt.vi: Con cáo màu cát
   - đồi cát: trang gốc phải ghi Xa-ha-ra; không thì sửa `alt` ở mọi chỗ dùng (ghi trong brief) và nhãn câu q3;
   - thằn lằn đuôi gai: nhiều ảnh nuôi trong bể kính.
 - **Cần kiểm ảnh dùng lại (xong 16/11):** `q1_reptiles` (*Khủng long*) há miệng thấy răng; designer đã đổi sang ảnh cá sấu Xiêm miệng khép (`tray_croc` bài 1).
-- **Màu:** Học: Xa-ha-ra `vang_hoe`, ốc đảo `gi_dong`, lạc đà `nau_dat`, cáo fennec `cham`. Chơi: tai to `vang_hoe`, có bướu `nau_dat`, có vảy `gi_dong`, không sống ở sa mạc `do_son`.
+- **Màu:** Học: Xa-ha-ra `vang_hoe`, ốc đảo `gi_dong`, lạc đà `nau_dat`, cáo fennec `cham`. Giỏ (SK-071, 29/11): "In the desert" `vang_hoe`, "In the Arctic" `cham`. (Khay cũ: tai to `vang_hoe`, có bướu `nau_dat`, có vảy `gi_dong`, không sống ở sa mạc `do_son`.)
+- **Màn giỏ (SK-071 bước 2):** "In the desert" là ảnh lạc đà trên cát của ô Học "Camel" (thẻ: cáo fennec, thằn lằn), dùng mục `crop` vuông cũ của thẻ lạc đà; "In the Arctic" là ảnh hải mã nằm trên băng của bài 1 (thẻ: cáo Bắc Cực, gấu trắng). Mục ảnh `tray.tray_camel` của bài này đổi thành mục giỏ `tray.tray_in_desert` (cùng ảnh, cùng crop); `tray.tray_giraffe`, `tray.tray_croc` của bài này không còn chỗ nào trỏ tới (khoá gốc ở bài khác còn nguyên).
+- **Số chỗ dùng mỗi ảnh trong bài** (luật 7 tối đa ba chỗ), các ảnh của màn giỏ; chốt sau khi phiên chính chạy `images check`:
+
+  | Ảnh (gốc) | Chỗ dùng trong bài | Số chỗ |
+  | --- | --- | --- |
+  | `explore_camel` lạc đà | ô Học, giỏ "In the desert", q6, từ `camel`, từ `hump` | 5 (thẻ cũ thành ảnh giỏ, không tăng; quá luật 7 từ trước, SK-077) |
+  | `bac-cuc/explore_walrus` hải mã | q1_walrus, giỏ "In the Arctic" | 2 |
+  | `explore_fennec` cáo fennec | ô Học, thẻ, q5_fennec, từ `fennec_fox`, thẻ thưởng | 5 (quá luật 7 từ trước; SK-077) |
+  | `bac-cuc/explore_fox` cáo Bắc Cực | w3, thẻ, q5_fox | 3 |
+  | `tray_lizard` thằn lằn | thẻ, q1_lizard | 2 |
+  | `bac-cuc/explore_bear` gấu trắng | thẻ | 1 |
+  | `explore_sahara`, `explore_oasis` | ô Học, câu hỏi, từ | 5 và 3 (không dùng ở giỏ) |
 
 ## Ghi chú cho dev
 
-- **Block và format:** Học `explore_groups` bốn nhóm + `word_list` (desert, camel). Chơi `build_tray` ba chỗ, ba nhóm `required` (mỗi nhóm một món), một nhóm `limit` (bốn món), bảy món. Khởi động `single_choice` (w1, hai lựa chọn), `true_false` (w2 Đúng, w3 Đúng). Quiz `single_choice` (q1 ba lựa chọn; q3, q5 hai lựa chọn), `true_false` (q2 Sai, q6 Sai), `order_sequence` (q4, ba thẻ, `answer: q4_desert, q4_savanna, q4_rainforest`). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`camel_hump_water`). Không có `labels` ở câu `true_false`.
+- **Block và format:** Học `explore_groups` bốn nhóm + `word_list` (desert, camel). Chơi `sort_into_groups` (SK-071 bước 2): hai giỏ (`tray_in_desert`, `tray_in_arctic`, theo thứ tự mở), bốn thẻ (hai, hai), không món bẫy. Khởi động `single_choice` (w1, hai lựa chọn), `true_false` (w2 Đúng, w3 Đúng). Quiz `single_choice` (q1 ba lựa chọn; q3, q5 hai lựa chọn), `true_false` (q2 Sai, q6 Sai), `order_sequence` (q4, ba thẻ, `answer: q4_desert, q4_savanna, q4_rainforest`). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`camel_hump_water`). Không có `labels` ở câu `true_false`.
 - **Vị trí đáp án:** app xáo lựa chọn (SK-047). Thứ tự trong file theo bảng ở `_topic.md`: w1 đáp án ở chỗ hai (trên hai), q1 chỗ ba, q3 chỗ một (trên hai), q5 chỗ hai (trên hai). Thẻ `order_sequence` trong file không theo thứ tự đúng.
-- **Màn Chơi, ví dụ để kiểm (SK-072, `fill_no_limit`):** Cáo fennec, Lạc đà, Thằn lằn → `balanced` (bộ đạt duy nhất); Cáo fennec, Lạc đà (hai món) → `start`; đưa Cáo Bắc Cực, Hươu cao cổ, Cá sấu hay Gấu trắng vào → món bị từ chối, trượt về kệ, app đọc `has_limited`, khay không đổi.
+- **Màn Chơi, ví dụ để kiểm (`sort_into_groups`, từng giỏ một):** mở màn → `start`, giỏ "In the desert" mở; chạm Cáo Bắc Cực → thẻ về kệ, đọc `feedback` ("Look at its small ears and the snow."); chạm Cáo fennec, Thằn lằn → giỏ đóng, giỏ "In the Arctic" mở; chạm Cáo Bắc Cực, Gấu trắng → `done` và mũi tên sang Quiz.
 - **Khởi động trỏ sang bài khác:** w1 → `noi-song-tren-trai-dat/dong-co-xavan` (bài 6), w3 → `noi-song-tren-trai-dat/bac-cuc` (bài 1): hai bài này cần có id trước, chạy `ids` theo thứ tự bài; w2 → `goi-ten-va-nhom-dong-vat/chim-va-bo-sat` (đã có id).
-- **Key món khác key nhóm:** nhóm `tray_ears`, `tray_hump`, `tray_scales`, `tray_not`; món `tray_fennec`, `tray_camel`, `tray_lizard`, `tray_fox`, `tray_giraffe`, `tray_croc`, `tray_bear`.
+- **Key thẻ khác key giỏ:** giỏ `tray_in_desert`, `tray_in_arctic`; thẻ `tray_fennec`, `tray_fox`, `tray_lizard`, `tray_bear`. Bỏ `tray_camel`, `tray_giraffe`, `tray_croc` (SK-071; không bài nào dùng lại ba khoá này của bài 7; `tray_lizard` bài 8 dùng lại, giữ).
 - **Từ EN có thể ngoài Starters/Movers:** desert, Sahara, oasis, date palms, dunes, camel, hump, fat, fennec fox, Arctic fox, lizard, scales, reptiles, spiny, wildebeest, herd, sloth, walrus, sea turtle, savanna, rainforest, rare, huge. Nghe thử giọng EN đọc "Sahara", "oasis", "fennec"; giọng VI đọc "Xa-ha-ra", "cáo fennec", "ốc đảo".

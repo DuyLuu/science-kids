@@ -36,7 +36,7 @@ statement.en: Polar bears eat penguins.
 statement.vi: Gấu trắng ăn chim cánh cụt.
 correction.en: No penguins live in the Arctic.
 correction.vi: Ở Bắc Cực không có chim cánh cụt.
-note: Misconception của sườn Oak Địa lý Y2 unit 3 lesson 5 arctic-wildlife (bắt buộc theo SK-048). Dạy ở bài 1: ý chính 3, ô Học Polar bear (`fact`, từ SK-070 25/11; trước là ví dụ ba), phần Chơi (món bẫy chim cánh cụt, sau lưng là băng và núi tuyết), câu q6 gắn key ("Polar bears eat penguins.", Sai). Chỉ nói bằng lời, gấu trắng và chim cánh cụt luôn ở hai ảnh riêng, không cảnh săn mồi. Nháp AI 16/11/2026.
+note: Misconception của sườn Oak Địa lý Y2 unit 3 lesson 5 arctic-wildlife (bắt buộc theo SK-048). Dạy ở bài 1: ý chính 3, ô Học Polar bear (`fact`, từ SK-070 25/11; trước là ví dụ ba), phần Chơi (thẻ chim cánh cụt, sau lưng là băng và núi tuyết, bị từ chối ở giỏ "In the Arctic" và thuộc giỏ "Not in the Arctic"; SK-071 29/11, trước là món bẫy của khay), câu q6 gắn key ("Polar bears eat penguins.", Sai). Chỉ nói bằng lời, gấu trắng và chim cánh cụt luôn ở hai ảnh riêng, không cảnh săn mồi. Nháp AI 16/11/2026.
 > [CẦN KIỂM] Gấu trắng sống tự nhiên chỉ ở vùng Bắc Cực; mọi loài chim cánh cụt sống ở nửa phía nam Trái Đất (chim cánh cụt Galápagos sống sát xích đạo), nên ngoài tự nhiên hai loài không gặp nhau.
 
 ### polar_bears_in_antarctic
@@ -45,7 +45,7 @@ statement.en: Polar bears live in the Antarctic.
 statement.vi: Gấu trắng sống ở Nam Cực.
 correction.en: Polar bears live only in the Arctic.
 correction.vi: Gấu trắng chỉ sống ở Bắc Cực.
-note: Misconception của sườn Oak Địa lý Y2 unit 3 lesson 6 antarctic-wildlife (bắt buộc theo SK-048). Dạy ở bài 2: ô Học Icy land (`fact`, từ SK-070 25/11; trước là ví dụ ba), phần Chơi (món bẫy gấu trắng), câu q6 gắn key ("Polar bears live in the Antarctic.", Sai). Sửa cùng nhầm lẫn với bài 1 từ phía ngược lại. Không dùng key gộp polar_bears_meet_penguins (đã bỏ). Nháp AI 16/11/2026.
+note: Misconception của sườn Oak Địa lý Y2 unit 3 lesson 6 antarctic-wildlife (bắt buộc theo SK-048). Dạy ở bài 2: ô Học Icy land (`fact`, từ SK-070 25/11; trước là ví dụ ba), phần Chơi (thẻ gấu trắng bị từ chối ở giỏ "In the Antarctic" và thuộc giỏ "In the Arctic"; SK-071 29/11, trước là món bẫy của khay), câu q6 gắn key ("Polar bears live in the Antarctic.", Sai). Sửa cùng nhầm lẫn với bài 1 từ phía ngược lại. Không dùng key gộp polar_bears_meet_penguins (đã bỏ). Nháp AI 16/11/2026.
 > [CẦN KIỂM] Gấu trắng không có ở Nam Cực ngoài tự nhiên (chỉ tính nơi sống tự nhiên, không tính vườn thú).
 
 ### forest_animals_on_ground
@@ -54,7 +54,7 @@ statement.en: Forest animals all live on the ground.
 statement.vi: Con vật trong rừng đều sống trên mặt đất.
 correction.en: Many rainforest animals live high in trees.
 correction.vi: Nhiều con vật rừng mưa sống trên cây cao.
-note: Key ở bảng SK-048 (PM chọn thay misconception Oak "thời tiết và khí hậu là một", quá trừu tượng; Explorer không dạy từ khí hậu). Dạy ở bài 3: ý chính 3, ô Học Up in the trees và On the ground, phần Chơi (leo trèo, biết bay, trên mặt đất), câu q4, câu q6 gắn key ("Every rainforest animal lives on the ground.", Sai). Nháp AI 16/11/2026.
+note: Key ở bảng SK-048 (PM chọn thay misconception Oak "thời tiết và khí hậu là một", quá trừu tượng; Explorer không dạy từ khí hậu). Dạy ở bài 3: ý chính 3, ô Học Up in the trees và On the ground, phần Chơi (giỏ "Up in the trees" ba thẻ, giỏ "On the ground" một thẻ; SK-071 29/11, trước là ba nhóm khay leo trèo, biết bay, trên mặt đất), câu q4, câu q6 gắn key ("Every rainforest animal lives on the ground.", Sai). Nháp AI 16/11/2026.
 > 16/11 (tester C1): `statement.vi` đổi "sống dưới đất" thành "sống trên mặt đất"; "sống dưới đất" dễ hiểu là sống trong đất như con giun. Chữ VI cho "on the ground" cả chủ đề là "trên mặt đất" (mục Tên gọi).
 
 ### swamps_have_no_life
@@ -63,7 +63,7 @@ statement.en: Nothing lives in a muddy swamp.
 statement.vi: Đầm lầy đầy bùn, chẳng có gì sống.
 correction.en: Swamps are full of birds, fish and plants.
 correction.vi: Đầm lầy có rất nhiều chim, cá và cây.
-note: Key ở bảng SK-048. Phương án mangrove_water_fresh không dùng vì tên tiếng Việt "rừng ngập mặn" nói sẵn đáp án. Câu q6 bài 4 viết khẳng định để đáp án là Sai mà không có chữ phủ định ("Animals stay away from muddy swamps."). Dạy ở bài 4: ý chính 3, ô Học Swamp, Fiddler crab, Crane, phần Chơi, câu q6 gắn key. Nháp AI 16/11/2026.
+note: Key ở bảng SK-048. Phương án mangrove_water_fresh không dùng vì tên tiếng Việt "rừng ngập mặn" nói sẵn đáp án. Câu q6 bài 4 viết khẳng định để đáp án là Sai mà không có chữ phủ định ("Animals stay away from muddy swamps."). Dạy ở bài 4: ý chính 3, ô Học Swamp, Fiddler crab, Crane, phần Chơi (giỏ chim, cá, cua, toàn con vật nơi bùn lầy; `done` "Birds, fish and crabs all live in muddy places."; SK-071 29/11), câu q6 gắn key. Nháp AI 16/11/2026.
 
 ### sea_same_everywhere
 id: 0a16deb1-389a-48fa-a6ed-bcded2bc0881
@@ -80,7 +80,7 @@ statement.en: Lions live in the thick rainforest.
 statement.vi: Sư tử sống trong rừng mưa nhiệt đới rậm rạp.
 correction.en: Lions live on the grassy savanna.
 correction.vi: Sư tử sống ở đồng cỏ xavan.
-note: Key ở bảng SK-048 (trẻ Việt Nam quen câu "sư tử là chúa tể rừng xanh"). Dạy ở bài 6: ô Học Savanna, phần Chơi (sư tử ở nhóm ăn thịt của đồng cỏ), câu q6 gắn key ("Lions live in the thick rainforest.", Sai). Nháp AI 16/11/2026.
+note: Key ở bảng SK-048 (trẻ Việt Nam quen câu "sư tử là chúa tể rừng xanh"). Dạy ở bài 6: ô Học Savanna, phần Chơi (sư tử ở giỏ "Eats meat" cạnh ngựa vằn, hươu cao cổ; `done` "Lions, zebras and giraffes all live on the savanna."; SK-071 29/11), câu q6 gắn key ("Lions live in the thick rainforest.", Sai). Nháp AI 16/11/2026.
 > [CẦN KIỂM] Sư tử châu Phi sống ở xavan, đồng cỏ, rừng thưa, không sống trong rừng mưa nhiệt đới rậm.
 
 ### camel_hump_water
@@ -98,7 +98,78 @@ statement.en: Any animal can live anywhere.
 statement.vi: Con vật nào cũng sống được ở bất cứ đâu.
 correction.en: Each animal needs its own kind of place.
 correction.vi: Mỗi con vật cần đúng kiểu nơi sống của nó.
-note: Key ở bảng SK-048, cặp đôi với plants_grow_anywhere của chủ đề Sinh vật sống ở đâu? bài 5 (bài 8 w3 ôn ý đó). Dạy ở bài 8: ý chính 2 và 3, bốn ô Học, phần Chơi (ba nơi khác nhau), câu q6 gắn key ("A polar bear could live in a desert.", Sai). Nháp AI 16/11/2026.
+note: Key ở bảng SK-048, cặp đôi với plants_grow_anywhere của chủ đề Sinh vật sống ở đâu? bài 5 (bài 8 w3 ôn ý đó). Dạy ở bài 8: ý chính 2 và 3, bốn ô Học, phần Chơi (ba giỏ ba kiểu nơi lạnh, nóng và khô, nóng và ướt; `done` "Each animal needs its own kind of place."; SK-071 29/11), câu q6 gắn key ("A polar bear could live in a desert.", Sai). Nháp AI 16/11/2026.
+
+## Lộ trình
+
+> SK-081 (content-editor 29/11 tối, nháp AI; kế hoạch `docs/explorer-device-plan.md` E1a). Bảng ghi **theo bài thật** (đọc file bài 29/11 tối). Bậc 1 · 1 · 2 · 2 · 2 · 3 · 3 · 4. Cả chủ đề toàn giỏ (từng giỏ một): `topic_play_repeat` 7 cặp và `topic_play_variety` (1 dạng) là cảnh báo Duy đã chấp nhận cho chủ đề toàn giỏ (R2 phương án 1). Dạng đích khác giỏ (sau mốc, khi SK-080 có `axis`): bài 7 có thể là trục khô → ướt (`spectrum`); chưa khai báo.
+> Cách đọc bậc giỏ Explorer như Explorer #1 bài 1 (từng giỏ một: số giỏ không tự làm tăng bậc).
+> Sửa dãy Quiz 29/11 tối (`topic_quiz_same_sequence`): bài 2, 6, 8 mỗi bài đổi câu q3 từ SC sang TF, cùng ý. Trước: bài 1–2 cùng dãy, bài 5–6–7–8 cùng dãy.
+
+### 01-bac-cuc
+thinking_tool: cluster
+play: sort_into_groups/one_group
+q5: true_false
+q6: true_false
+tier: 1
+> 2 giỏ Sống ở Bắc Cực · Không sống ở Bắc Cực, 6 thẻ (gấu trắng, cú tuyết, tuần lộc; chim cánh cụt, voọc, cá sấu); câu 5 TF. Theo bảng bậc, 6 thẻ vượt "4 thẻ" của bậc 1; ghi 1 vì bài mở đầu, giỏ có/không.
+
+### 02-nam-cuc
+thinking_tool: cluster
+play: sort_into_groups/one_group
+q5: true_false
+q6: true_false
+tier: 1
+> 2 giỏ Nam Cực · Bắc Cực, 6 thẻ; câu 5 TF. Câu q3 đổi SC → TF 29/11 tối.
+
+### 03-rung-mua-nhiet-doi
+thinking_tool: cluster
+play: sort_into_groups/one_group
+q5: single_choice
+q6: true_false
+tier: 2
+> 2 giỏ Trên cao · Dưới đất, 5 thẻ (hồng hoàng, vượn, vẹt đuôi dài; ếch phi tiêu, cuốn chiếu); câu 5 SC.
+
+### 04-rung-ngap-man-va-dam-lay
+thinking_tool: cluster
+play: sort_into_groups/one_group
+q5: true_false
+q6: true_false
+tier: 2
+> 3 giỏ Chim · Cá · Cua, 4 thẻ (sếu; cá thòi lòi, cá rô đồng; còng); câu 5 TF. Cá thòi lòi trên bùn gần với còng, bé phải nhìn vây.
+
+### 05-bien-va-dai-duong
+thinking_tool: cluster
+play: sort_into_groups/one_group
+q5: single_choice
+q6: true_false
+tier: 2
+> 3 giỏ Rạn san hô · Biển khơi · Biển sâu, 4 thẻ; câu 5 SC.
+
+### 06-dong-co-xavan
+thinking_tool: cluster
+play: sort_into_groups/one_group
+q5: single_choice
+q6: true_false
+tier: 3
+> 3 giỏ Ăn lá cây · Ăn cỏ · Ăn thịt, 5 thẻ (hươu cao cổ, voi; ngựa vằn, linh dương đầu bò; sư tử); câu 5 SC. Khớp bậc 3. Câu q3 đổi SC → TF 29/11 tối.
+
+### 07-sa-mac
+thinking_tool: cluster
+play: sort_into_groups/one_group
+q5: single_choice
+q6: true_false
+tier: 3
+> 2 giỏ Sa mạc · Bắc Cực, 4 thẻ gần nhau (cáo fennec ↔ cáo Bắc Cực; thằn lằn, gấu trắng); câu 5 SC ba con cáo gần giống nhau ("Which fox lives in the hot desert?", bậc 3 theo bảng: lựa chọn gần giống nhau).
+
+### 08-moi-con-vat-mot-noi-song
+thinking_tool: cluster
+play: sort_into_groups/one_group
+q5: single_choice
+q6: true_false
+tier: 4
+capstone: true
+> Ráp hình lớn (có sẵn từ SK-071 bước 2, 29/11): 3 giỏ Nơi lạnh · Nóng và khô · Nóng và ướt, 6 thẻ lấy từ bài 1, 2, 3, 7 (gấu trắng, chim cánh cụt hoàng đế; cáo fennec, thằn lằn; con lười, chim hồng hoàng). Câu q3 đổi SC → TF 29/11 tối.
 
 ## Ghi chú
 
@@ -110,6 +181,7 @@ note: Key ở bảng SK-048, cặp đôi với plants_grow_anywhere của chủ 
 > **16/11, sửa theo ảnh thật bài 2 đến 8 của designer** (danh sách ở SK-048, mục "content-editor 16/11 · sửa theo tester và designer", đoạn "Lượt 2"): gấu trắng và cá sấu thành hình gốc của chủ đề ở bài 1 (`explore_bear`, `tray_croc`), bỏ hai dòng `tray_arctic`, `q1_reptiles` ở bảng hình chủ đề khác; số ảnh mới thành ba mươi sáu; truy vấn đầu `explore_vietnam` thành `Cat Tien forest`, `explore_savanna` thành `savanna acacia tree`; `brief` của chín hình gốc khác sửa theo ảnh thật; bài 6 câu w2 đổi `hint` (ảnh cá sấu mới không thấy răng).
 > **25/11, SK-070 lô 0 (nháp AI, content-editor):** ba mươi hai ô Học của tám bài có thêm `fact.en` / `fact.vi` ("Bé có biết?"), mỗi câu một dòng `[CẦN KIỂM]` kèm link nguồn. Ô có `fact` thì app đọc tên ô, câu chính, `fact`, không đọc `examples`. Hai câu chính đổi để giữ ý quiz cần: bài 3 ô `explore_vietnam` (thêm "hot and rainy"), bài 7 ô `explore_sahara` (thêm "dry"). Bảng hệ quả và bảng thời lượng ở `docs/backlog/SK-070-learn-listen-gate-and-fact.md`, mục "Content-editor (25/11)".
 > **25/11, sửa theo tester SK-070 (nháp AI, content-editor):** hai mươi hai dòng `[CẦN KIỂM]` thay link (link hỏng, trang không nói đúng ý, trang chặn máy) bằng trang đã mở được, kèm một câu trang nói gì; năm câu ghi "nguồn đỡ một phần". Đổi `fact` bài 3 ô `explore_vietnam` (vượn hát buổi sáng, thay rễ cây), bài 7 ô `explore_oasis` (nước ngầm, thay cá ở hồ ốc đảo), bài 4 ô `explore_crab` (EN có ý triều, khớp VI), bài 2 ô `explore_seal` (EN có ý bơi dưới băng); VI bài 6 ô `explore_savanna` bỏ "sống ở đây". Thẻ `giraffe_card` đổi `fact` sang cái lưỡi (bảng Thẻ thưởng). Bài 7 ô Sahara, Fennec fox giữ `fact`, ghi ngoại lệ ở TEMPLATE luật 4. Chi tiết ở ticket, mục "Content-editor sửa theo tester (25/11)".
+> **29/11, SK-071 bước 2 (nháp AI, content-editor):** Chơi của tám bài đổi từ khay `build_tray` sang xếp vào giỏ `sort_into_groups` (chế độ từng giỏ một). Đổi "Khuôn chung › Chơi", thêm mục "Phần Chơi tám bài (giỏ)" (bảng khay cũ giữ, ghi lịch sử), sửa `note` sáu misconception có nhắc Chơi, thêm ghi chú dưới bảng "Hình dùng chung" (khoá giữ, khoá bỏ, thẻ thành ảnh giỏ), Còn mở 7, 8 hết vướng, thêm Còn mở 10. Không đổi tên bài, ý chính, Học, Quiz.
 > **Người viết bài 2 đến 8:** những gì ghi ở đây là chung, không tự đổi: tên gọi, key ảnh gốc (mục Hình dùng chung), dạng câu và đáp án của từng câu (mục Khung Quiz và Khởi động), nhóm và món của phần Chơi, thẻ thưởng, từ vựng. Chữ câu hỏi EN và VI trong các bảng là bản chốt; chỉ sửa chữ nếu `validate` báo hoặc khi viết thấy sai, và khi sửa thì ghi một dòng `>` trong bài và báo phiên chính để sửa file này. Gợi ý, phản hồi, giải thích, ví dụ ô Học, câu ví dụ của từ, `brief` và `alt` là phần người viết tự soạn theo luật.
 
 ### Nguồn
@@ -152,6 +224,7 @@ note: Key ở bảng SK-048, cặp đôi với plants_grow_anywhere của chủ 
 - Cả tám câu q6 là `true_false` đáp án Sai, câu khẳng định, để bước Tổng kết (SK-047) có thẻ "Ý sai → Ý đúng". `explanation_correct` của tám câu này đứng một mình được (không "Yes!", không "This is false.").
 - **Không có câu lời Na** (Explorer, chốt 12/11). Câu misconception là câu sáu bằng hình, DOK 2.
 - `est_minutes: 6` cả tám bài.
+- *(SK-071, 29/11)* Chơi của tám bài đổi sang giỏ (mục "Phần Chơi tám bài (giỏ)"). Các chữ "bẫy", "kệ Chơi", "nhóm" về Chơi trong tám đoạn bài dưới đây là của khay cũ, giữ làm lịch sử.
 
 **Bài 1 · Bắc Cực · The Arctic (`opener`)**
 - Mục tiêu: "I can name animals of the Arctic." · "Em kể được tên con vật sống ở Bắc Cực."
@@ -214,7 +287,8 @@ note: Key ở bảng SK-048, cặp đôi với plants_grow_anywhere của chủ 
 
 - **Khởi động:** hai hoặc ba câu, DOK 1, chỉ `single_choice` hai lựa chọn và `true_false`. Mỗi câu có `recall_from.kind: lesson` và `recall_from.lesson`. Mọi câu có hình ở câu hỏi; mọi lựa chọn có hình.
 - **Học:** một `explore_groups` bốn ô (`prompt` "Tap each picture" · "Chạm từng hình", `complete_when: all_seen`), mỗi ô một câu chính và ba ví dụ; một `word_list` (`title` "New words" · "Từ mới") gồm đúng các từ `core`. Không `sentence_card`.
-- **Chơi:** một `build_tray`, `capacity: 3`, `success_when: fill_no_limit` (SK-072: đạt khi đủ ba món đúng, không cần mỗi nhóm một món; món nhóm `limit` không vào khay), ba nhóm `required`, một nhóm `limit` màu `do_son` (nhóm `required` không dùng `do_son`), kệ bảy hoặc tám món, mỗi món một ảnh. Không viết `messages.full`, `messages.missing.*`. `messages.start` mời chọn ba con đúng chủ đề, không nêu tên nhóm ("Pick three Arctic animals." · "Em chọn ba con vật sống ở Bắc Cực nhé."); `has_limited` nói lý do, không nói "chạm để bỏ ra". Key món khác key nhóm (lỗi `validate` đã gặp ở #2).
+- **Chơi (SK-071 bước 2, 29/11):** một `sort_into_groups` (xếp vào giỏ, chế độ từng giỏ một): hai hoặc ba giỏ, bốn tới sáu thẻ, không món bẫy. Mỗi giỏ có `label`, `color` (khác màu nhau), `image` lấy ở ô Học khi ảnh đó không phải thẻ và chưa ba chỗ, không thì ảnh có sẵn khác của chủ đề hay chủ đề trước (ghi lý do bằng dòng `>`); con trong ảnh giỏ khác loài mọi thẻ. Mỗi thẻ có `feedback` một câu tám từ EN trở xuống, không nói đáp án, không gọi tên giỏ. `prompt` "Put each animal in its basket." · "Em xếp mỗi con vật vào đúng giỏ nhé."; `messages.start` nói cách nghĩ; `messages.done` là câu khen đúng với cả bộ thẻ, thường nói lại ý chính hay câu sửa misconception. Giỏ dễ thấy nhất mở đầu. Tên giỏ theo bảy điều ở SK-071 mục "Chữ chế độ từng giỏ một" mục 5. Key thẻ khác key giỏ. Bảng giỏ tám bài ở mục "Phần Chơi tám bài (giỏ)".
+- **Chơi (lịch sử trước 29/11):** một `build_tray`, `capacity: 3`, `success_when: fill_no_limit` (SK-072: đạt khi đủ ba món đúng, không cần mỗi nhóm một món; món nhóm `limit` không vào khay), ba nhóm `required`, một nhóm `limit` màu `do_son` (nhóm `required` không dùng `do_son`), kệ bảy hoặc tám món, mỗi món một ảnh. Không viết `messages.full`, `messages.missing.*`. `messages.start` mời chọn ba con đúng chủ đề, không nêu tên nhóm ("Pick three Arctic animals." · "Em chọn ba con vật sống ở Bắc Cực nhé."); `has_limited` nói lý do, không nói "chạm để bỏ ra". Key món khác key nhóm (lỗi `validate` đã gặp ở #2).
 - **Quiz:** sáu câu, DOK 1·1·1·2·2·2, đúng theo mục Khung Quiz. Bài 1 đến 4 hai format (`single_choice`, `true_false`); bài 5 đến 8 ba format (thêm `order_sequence` ở q4).
 - **Câu hỏi `single_choice` và `order_sequence`:** hình câu hỏi là hàng rào tre trung tính (`goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha` `w1`), vì app Explorer ẩn hình câu hỏi khi mọi lựa chọn hay mọi thẻ có hình (SK-043). Vì vậy `prompt` phải tự đủ nghĩa khi chỉ nghe, không nói "this animal".
 - **Từ vựng:** bốn hoặc năm từ, hai đến ba từ `core` (vào `word_list`), còn lại `extra`.
@@ -460,6 +534,12 @@ Hình của chủ đề khác (đã có ảnh; khoá đã mở file kiểm 16/11
 - **Không dùng:** `noi-song-cua-con-vat` `q4_dunes` (đồi cát Việt Nam) làm sa mạc; `dong-vat-co-vu` `explore_big_small` (voi châu Á) ở bài 6; `khung-long` `q2_zoo` (sở thú); ảnh sứa `explore_jelly` của #1 cạnh sứa biển sâu.
 - **Ảnh mới thật theo tám bài** (đếm brief `[ảnh]` không phải "Dùng lại", 16/11): bài 1 tám (`explore_ice`, `explore_fox`, `explore_walrus`, `tray_owl`, `tray_reindeer`; `q4_reindeer` thêm 16/11 sau rà chữ; `explore_bear` và `tray_croc` thêm 16/11 sau lượt ảnh bài 2 đến 8, thay hai ảnh của chủ đề khác); bài 2 năm (`explore_huddle`, `explore_sea_food`, `explore_seal`, `tray_emperor`; `explore_land` thêm 16/11 sau kiểm nghiệm thu); bài 3 bảy (`explore_vietnam`, `explore_amazon`, `explore_trees`, `explore_ground`, `tray_hornbill`, `tray_gibbon`, `tray_macaw`); bài 4 ba (`explore_swamp`, `explore_crab`, `explore_crane`); bài 5 ba (`explore_deep`, `tray_clownfish`, `tray_sea_turtle`); bài 6 sáu (`explore_savanna`, `explore_dry`, `explore_herd`, `tray_zebra`, `tray_lion`, `tray_elephant`); bài 7 năm (`explore_sahara`, `explore_oasis`, `explore_camel`, `explore_fennec`, `tray_lizard`); bài 8 không ảnh mới, một hình ghép (`[sơ đồ ghép ảnh]`, từ `earth`). Tổng ba mươi bảy ảnh mới (ba mươi ba theo ước tính ban đầu, cộng `q4_reindeer`, cộng gấu trắng và cá sấu, cộng `explore_land`) và một hình ghép; cộng các mục `crop` riêng cho ảnh dùng ở hai khung (ghi ở Ghi chú cho hoạ sĩ từng bài). Đã đối chiếu file chọn ảnh `content/images/explorer/noi-song-tren-trai-dat/*.json` (16/11): ba mươi sáu ảnh khác nhau không lấy từ chủ đề khác, đúng bằng năm ảnh lượt bài 1 cộng ba mươi mốt ảnh lượt bài 2 đến 8 của designer.
 - **Đã đối chiếu 16/11:** mọi brief "Dùng lại hình … ở bài …" trong tám bài đều có trong hai bảng trên, và mọi chỗ trong bảng đều có trong bài. Đối chiếu lại sau lượt ảnh bài 2 đến 8: không còn brief nào trỏ `tray_arctic` hay `q1_reptiles`; mọi chỗ gấu trắng trỏ `explore_bear`, mọi chỗ cá sấu trỏ `tray_croc` (bài 1), truy vấn đầu chép đúng bảng từ khoá.
+- **SK-071 bước 2 (29/11, nháp AI): hai bảng trên chưa sửa theo giỏ; thay đổi ghi ở đây, phiên chính chép vào bảng sau khi chạy `images check`.**
+  - Khoá gốc mà bài khác còn trỏ tới đều **giữ là thẻ**: bài 1 `tray_owl`, `tray_reindeer`, `tray_croc`; bài 2 `tray_emperor`; bài 3 `tray_gibbon`, `tray_hornbill`; bài 5 `tray_clownfish`, `tray_sea_turtle`, `tray_dolphin`; bài 7 `tray_lizard`. Không brief gốc nào phải chuyển chỗ.
+  - **Một khoá bỏ mà chủ đề khác còn trỏ tới:** bài 5 `tray_carp` (thẻ cá chép, chính nó là ảnh dùng lại `goi-ten…/ca-va-luong-cu` `explore_fish`), Discoverer *Bờ biển và vùng triều* trỏ "Dùng lại hình `tray_carp` ở bài `noi-song-tren-trai-dat/bien-va-dai-duong`". Content-editor không sửa Discoverer: designer giữ mục ảnh `tray.tray_carp`; đề xuất PM sửa chỗ đó trỏ thẳng `explore_fish` ở bài `goi-ten-va-nhom-dong-vat/ca-va-luong-cu`.
+  - Thẻ thành ảnh giỏ (cùng ảnh, đổi mục `tray.<thẻ>` thành `tray.<giỏ>`): bài 2 `tray_adelie` → `tray_in_antarctic`; bài 3 `tray_sloth` → `tray_up`; bài 4 `tray_egret` → `tray_bird`; bài 5 `tray_whale` → `tray_open`; bài 7 `tray_camel` → `tray_in_desert`.
+  - Thẻ bỏ, không còn chỗ nào trỏ tới (đều là ảnh dùng lại, khoá gốc ở bài khác): bài 1 `tray_walrus`, `tray_fox`; bài 3 `tray_owl`, `tray_fox`, `tray_emperor`; bài 4 `tray_dolphin`, `tray_hornbill`, `tray_emperor`; bài 5 `tray_frog`, `tray_croc`; bài 6 `tray_sloth`, `tray_buffalo`, `tray_bear`; bài 7 `tray_giraffe`, `tray_croc`; bài 8 `tray_buffalo`, `tray_hen`.
+  - Ảnh giỏ dùng lại mới (không ảnh mới nào): `be-mat-trai-dat/cac-chau-luc-va-dai-duong` `explore_more_oceans` (bài 1); `sinh-vat-song-o-dau/noi-song-cua-con-vat` `mudskipper` (bài 1); `bac-cuc` `explore_fox` (bài 2), `explore_walrus` (bài 7), `tray_croc` (bài 6); `sinh-vat-song-o-dau/nhung-noi-song-nho-xiu` `explore_leaves` (bài 3); `ho-hap/vi-sao-ta-phai-tho` `tray_egret`, `goi-ten-va-nhom-dong-vat/ca-va-luong-cu` `explore_fish`, `goi-ten-va-nhom-dong-vat/con-trung-va-con-vat-nhieu-chan` `explore_crabs` (bài 4); `dai-duong/ran-san-ho` `explore_warm`, `dai-duong/bien-sau-toi-tam` `explore_cold` (bài 5, Discoverer, ảnh ô Học); `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha` `explore_wild`, `goi-ten-va-nhom-dong-vat/con-vat-an-gi` `explore_plants` (bài 6); `nam-cuc` `explore_land`, `sa-mac` `explore_camel`, `rung-mua-nhiet-doi` `explore_vietnam` (bài 8).
 
 ### Khung Quiz tám bài
 
@@ -565,7 +645,7 @@ Chữ câu hỏi là bản chốt; đáp án, dạng câu, DOK và các lựa ch
 | w2 | TF · 1 · ôn bài 2 | Penguins find their food in the sea. · Chim cánh cụt tìm thức ăn dưới biển. | Đúng · `explore_sea_food` |
 | w3 | TF · 1 · ôn #2 bài 5 | A lotus needs water to grow. · Cây sen cần nước để lớn. | Đúng · `w1_lotus` |
 | q1 | SC · 1 | Which animal lives in a cold place? · Con nào sống ở nơi lạnh? | lạc đà; con lười; hải mã ✓ |
-| q2 | TF · 1 | A sloth lives high in rainforest trees. · Con lười sống trên cây cao trong rừng mưa nhiệt đới. | Đúng · `explore_trees` |
+| q2 | TF · 1 | A buffalo is a wild animal. · Con trâu là động vật hoang dã. (29/11 chiều, thay câu con lười; ý chính ba) | Sai · `khung-long/w1_buffalo` |
 | q3 | SC · 1 | Where does a sea turtle live? · Rùa biển sống ở đâu? | sa mạc; rạn san hô ✓; băng biển |
 | q4 | OS · 2 | Order from least water to most water. · Xếp từ nơi ít nước tới nơi nhiều nước. | sa mạc → đầm lầy → đại dương (`tray_atlantic`) |
 | q5 | SC · 2 | Which one has ears that keep it cool? · Con nào có đôi tai giúp nó mát? | cáo fennec ✓; cáo Bắc Cực; hải cẩu |
@@ -610,7 +690,7 @@ Chữ câu hỏi là bản chốt; đáp án, dạng câu, DOK và các lựa ch
 | 7 | q6 `camel_hump_water` "A camel keeps water in its hump." | Sai |
 | 8 | w2 "Penguins find their food in the sea." | Đúng |
 | 8 | w3 "A lotus needs water to grow." | Đúng |
-| 8 | q2 "A sloth lives high in rainforest trees." | Đúng |
+| 8 | q2 "A buffalo is a wild animal." (29/11 chiều, thay "A sloth lives high in rainforest trees." Đúng) | Sai |
 | 8 | q6 `animals_live_anywhere` "A polar bear could live in a desert." | Sai |
 
 - Ba mươi hai câu: mười chín Đúng, mười ba Sai; bài nào cũng có cả hai. Không câu nào có chữ phủ định ("not", "no", "never", "không", "chẳng"); "every", "lots of", "few" là câu khẳng định. Không câu nào có `labels`.
@@ -661,7 +741,27 @@ Thứ tự đúng của các câu `order_sequence` (mỗi câu đúng một th�
 - Câu ôn chủ đề trước là câu mới, không chép câu hỏi cũ. Câu bài 1 w1 không hỏi một nơi cụ thể của #2 bài 4; hình là ảnh ao của từ `habitat`.
 - Bài 8 w3 không dùng xương rồng (tránh gắn xương rồng với sa mạc ngay sau bài 7) và không chép câu q6 của #2 bài 5.
 
-### Phần Chơi tám bài (`build_tray`)
+### Phần Chơi tám bài (giỏ, `sort_into_groups`, SK-071 bước 2, 29/11) *(nháp AI, chờ tester và PM)*
+
+Giỏ theo thứ tự mở (chế độ từng giỏ một); trong ngoặc là thẻ. `prompt` cả tám bài "Put each animal in its basket." · "Em xếp mỗi con vật vào đúng giỏ nhé."
+
+| Bài | Giỏ (thẻ) | Ảnh giỏ | `done` | Lệch luật "mỗi nhóm `required` một giỏ" |
+| --- | --- | --- | --- | --- |
+| 1 | In the Arctic · Ở Bắc Cực (gấu trắng, cú tuyết, tuần lộc); Other places · Nơi khác (chim cánh cụt, voọc, cá sấu; 29/11 chiều đổi từ "Not in the Arctic", quá ba từ) | băng trôi Grin-len (`be-mat-trai-dat` `explore_more_oceans`); cá thòi lòi | Polar bears and penguins live far apart. | Có: nhóm `limit` thành giỏ (mục tiêu, ý chính ba) |
+| 2 | In the Antarctic · Ở Nam Cực (chim cánh cụt hoàng đế, hải cẩu, cá voi); In the Arctic · Ở Bắc Cực (gấu trắng, hải mã, cú tuyết) | núi tuyết, đất phủ băng (`explore_land`; 29/11 chiều thay chim cánh cụt Adélie, giống thẻ); cáo Bắc Cực (bài 1) | The Antarctic has penguins, but no polar bears. | Có: nhóm `limit` (ba con Bắc Cực) thành giỏ "In the Arctic" |
+| 3 | Up in the trees · Trên cây cao (vượn, chim hồng hoàng, vẹt đuôi dài); On the ground · Trên mặt đất (ếch phi tiêu độc) | con lười (`explore_trees`); đống lá khô (`sinh-vat-song-o-dau` `explore_leaves`) | Many rainforest animals live high in the trees. | Gộp "Climbs trees" và "Flies"; ba và một thẻ (lệch "chia đều") |
+| 4 | Bird · Chim (con sếu); Fish · Cá (cá thòi lòi, cá rô đồng); Crab · Cua (con còng) | cò bay (`ho-hap` `tray_egret`); cá chép (`goi-ten…` `explore_fish`); cua đồng (`goi-ten…` `explore_crabs`) | Birds, fish and crabs all live in muddy places. | Không |
+| 5 | Coral reef · Rạn san hô (cá hề, rùa biển); Open sea · Biển khơi (cá heo); Deep sea · Biển sâu (con sứa) | rạn san hô nông (`dai-duong/ran-san-ho` `explore_warm`); cá voi (ô Học); bạch tuộc biển sâu (`dai-duong/bien-sau-toi-tam` `explore_cold`) | Each part of the sea has its own animals. | Không |
+| 6 | Eats leaves · Ăn lá cây (hươu cao cổ, voi); Eats grass · Ăn cỏ (ngựa vằn, linh dương đầu bò); Eats meat · Ăn thịt (sư tử) | voọc (`goi-ten…` `explore_wild`); trâu gặm cỏ (`goi-ten…` `explore_plants`); cá sấu (bài 1) | Lions, zebras and giraffes all live on the savanna. | Không |
+| 7 | In the desert · Ở sa mạc (cáo fennec, thằn lằn); In the Arctic · Ở Bắc Cực (cáo Bắc Cực, gấu trắng) | lạc đà (ô Học); hải mã (bài 1) | A fennec fox stays cool. An Arctic fox stays warm. | Có: ba nhóm `required` mỗi nhóm một con, không có ảnh giỏ; hai bẫy Bắc Cực thành giỏ |
+| 8 | Cold · Nơi lạnh (gấu trắng, chim cánh cụt hoàng đế); Hot and dry · Nóng và khô (cáo fennec, thằn lằn); Hot and wet · Nóng và ướt (con lười, chim hồng hoàng) | đất phủ băng (bài 2 `explore_land`); lạc đà (bài 7); rừng Cát Tiên (ô Học) | Each animal needs its own kind of place. | Không; nhóm `limit` "Farm animal" bỏ dù gần ý chính ba (tối đa ba giỏ), đề xuất câu Quiz ở SK-071 |
+
+- Bỏ "đủ nhóm" của SK-072 làm mất ý ở bài 3, 5, 8: giỏ lấy lại cả ba (tầng rừng; ba vùng biển; ba kiểu nơi).
+- Bài 1, 2, 7 có một giỏ gọi tên nơi bé đã học (Bắc Cực, Nam Cực, sa mạc) và giỏ kia là nơi đối lại: bé so hai nơi, đúng kiểu bài `opener`, `core`, `apply` của chủ đề. Bài 4, 5, 6, 8 giữ ba nhóm `required` cũ.
+- *(29/11 chiều: tên đổi thành "Other places" · "Nơi khác", không còn phủ định.)* Bài 1 "Not in the Arctic" là giỏ duy nhất dạng phủ định (như "Not alive", "Not an insect" của *Sinh vật sống ở đâu?*): chim cánh cụt, voọc, cá sấu không chung một nơi, nên không gọi được một tên nơi.
+- Không bài nào chờ SK-080: bài 3 có hình "tầng" nhưng chỉ hai tầng ở Học (dưới mức ba ô của `arrange_board/stack` Explorer), giỏ đủ dùng.
+
+### Phần Chơi tám bài (lịch sử trước 29/11, `build_tray`)
 
 | Bài | Lệnh | Nhóm bắt buộc (món) | Nhóm `limit` (món bẫy) |
 | --- | --- | --- | --- |
@@ -681,7 +781,7 @@ Thứ tự đúng của các câu `order_sequence` (mỗi câu đúng một th�
 - Bài 6 nhóm theo thức ăn chỉ nói "ăn cỏ, ăn lá, ăn thịt" bằng lời; không chuỗi, không mũi tên, ảnh sư tử nằm nghỉ.
 - Bài 5: rùa biển cũng bơi ngoài biển khơi; ô Học rạn san hô có ví dụ "sea turtles rest on the reef" để nhóm của món này rõ (từ SK-070 25/11 app không đọc `examples`; ý này ở `fact` "Sea turtles sleep underwater on the reef."). Nếu designer không có ảnh rùa biển ở rạn san hô, ảnh rùa đang bơi vẫn dùng được.
 - Màu: nhóm `limit` luôn `do_son`; ba nhóm bắt buộc chọn trong `vang_hoe`, `gi_dong`, `cham`, `nau_dat`.
-- **SK-072 (25/11), luật `fill_no_limit`:** ba nhóm bắt buộc ở bảng trên nay chỉ để chia kệ (và cho SK-071); bé chọn ba món đúng cùng một nhóm vẫn đạt. Bài mất ý của trò khi bỏ "đủ nhóm": bài 8 (mất ý chính một, ba kiểu nơi), bài 5 (mất phần sửa `sea_same_everywhere` bằng ba vùng biển), bài 3 (mất "mỗi tầng một con"; ý chính ba vẫn còn). Bài 7 không đổi gì (kệ chỉ có đúng ba món đúng). Ghi chú `note` của `animals_live_anywhere` và dòng đầu bài 8 vẫn nhắc "phần Chơi (ba nơi khác nhau)"; để nguyên tới khi SK-071 quyết cách Chơi.
+- **SK-072 (25/11), luật `fill_no_limit`:** ba nhóm bắt buộc ở bảng trên nay chỉ để chia kệ (và cho SK-071); bé chọn ba món đúng cùng một nhóm vẫn đạt. Bài mất ý của trò khi bỏ "đủ nhóm": bài 8 (mất ý chính một, ba kiểu nơi), bài 5 (mất phần sửa `sea_same_everywhere` bằng ba vùng biển), bài 3 (mất "mỗi tầng một con"; ý chính ba vẫn còn). Bài 7 không đổi gì (kệ chỉ có đúng ba món đúng). Ghi chú `note` của `animals_live_anywhere` và dòng đầu bài 8 vẫn nhắc "phần Chơi (ba nơi khác nhau)"; để nguyên tới khi SK-071 quyết cách Chơi. *(SK-071 29/11: đã sửa `note` và dòng đầu bài 8 theo giỏ; giỏ lấy lại ý của bài 3, 5, 8.)*
 ### Thẻ thưởng (bộ `set: animals`)
 
 | Bài | Key · tên EN · VI | `rarity` | `tag` EN · VI | Em có biết? (`fact`) EN · VI | Hình | [CẦN KIỂM] |
@@ -829,7 +929,8 @@ Mọi ý chưa chắc có dòng `> [CẦN KIỂM]` ngay dưới; người viết
 4. Bài 8 từ `habitat` cố ý trùng từ vựng của #2 bài 4: PM xem app có hiện trùng ở danh sách từ của bé không.
 5. Tên VI cần người chuyên môn chốt (mục Tên gọi): xavan, A-ma-dôn, Xa-ha-ra, rừng mưa nhiệt đới, con còng, ếch phi tiêu độc, cáo fennec.
 6. Bài 7 có thêm ví dụ "Vietnam has no deserts" · "Việt Nam không có sa mạc" ở ô Xa-ha-ra không (chưa dạy ở #2; cần `[CẦN KIỂM]`).
-7. Bài 8 kệ Chơi dùng thằn lằn thay lạc đà ở nhóm "Hot and dry" (mục Phần Chơi): PM xác nhận hay đổi lại.
-8. Bài 7 món bẫy hươu cao cổ, cá sấu "không sống ở sa mạc" (có nhóm nhỏ ở rìa sa mạc): người chuyên môn xác nhận cách nói chung cho bé.
+7. Bài 8 kệ Chơi dùng thằn lằn thay lạc đà ở nhóm "Hot and dry" (mục Phần Chơi): PM xác nhận hay đổi lại. *(SK-071 29/11: hết vướng; giỏ bỏ nhóm bẫy vật nuôi, thằn lằn là thẻ, lạc đà là ảnh giỏ "Hot and dry".)*
+8. Bài 7 món bẫy hươu cao cổ, cá sấu "không sống ở sa mạc" (có nhóm nhỏ ở rìa sa mạc): người chuyên môn xác nhận cách nói chung cho bé. *(SK-071 29/11: hết vướng; hai món này đã bỏ khỏi Chơi.)*
+10. *(SK-071 29/11)* Giỏ tám bài: các chỗ lệch luật "mỗi nhóm `required` một giỏ" (bài 1, 2, 7; bài 3 ba và một thẻ) và ảnh giỏ cùng loại nhưng khác loài thẻ (bài 2 chim cánh cụt Adélie với chim cánh cụt hoàng đế; bài 4 cò với sếu, cá chép với cá rô, cua đồng với còng; 29/11 chiều theo tester: bài 2 giỏ đổi sang núi tuyết `explore_land`, bài 4 giỏ "Crab" đổi sang cua đá trong khe đá; bài 3 giỏ đầu đổi tên "In the trees", thêm thẻ cuốn chiếu nên ba và hai thẻ; bài 1 giỏ hai đổi tên "Other places"): PM chốt qua đêm, Duy xem lại. Chi tiết ở SK-071 mục "Lô bước 2".
 9. (Đã xong 16/11) Ảnh cá sấu `q1_reptiles` há miệng: designer đã thay bằng ảnh miệng khép, hình gốc `tray_croc` bài 1.
 10. Ba điểm ảnh designer chờ PM (SK-048 mục "designer 16/11 · ảnh bài 2–8"): sứa biển sâu `explore_deep` có thể chụp trong bể trên tàu; đầm sen `explore_swamp` chụp ở Mỹ, không ở châu Á; ô "Icy land" bài 2 dựa vào núi tuyết nhỏ phía sau.

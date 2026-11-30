@@ -310,6 +310,11 @@
       "lesson": "goi-ten-va-nhom-dong-vat/con-vat-an-gi"
     },
     "q5": {
+      "same_as": "tray.tray_tshirt",
+      "lesson": "thoi-tiet-va-cac-mua/thoi-tiet-hom-nay",
+      "note": "designer 29/11 đêm (SK-082 E2b): theo brief `tray_tshirt` (thoi-tiet-va-cac-mua/thoi-tiet-hom-nay) → ảnh gốc thoi-tiet-va-cac-mua/thoi-tiet-hom-nay tray.tray_tshirt"
+    },
+    "q6": {
       "source": "Wikimedia Commons",
       "source_url": "https://commons.wikimedia.org/wiki/File:Male_Polar_Bear_on_Pack_Ice_(5165200832).jpg",
       "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Male_Polar_Bear_on_Pack_Ice_%285165200832%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -323,10 +328,7 @@
         "width": 0.65,
         "height": 0.65
       },
-      "note": "SK-048 (designer 16/11, lượt bài 2–8): cùng ảnh gấu trắng mới, crop 4:3 cho hình câu đúng/sai (q5, q6)."
-    },
-    "q6": {
-      "same_as": "q5"
+      "note": "SK-048 (designer 16/11, lượt bài 2–8): cùng ảnh gấu trắng mới, crop 4:3 cho hình câu đúng/sai (q5, q6). · designer 29/11 đêm (SK-082 E2b): mục ảnh chuyển từ khoá q5 (khoá đó nay trỏ hình khác theo brief E2) sang q6; ảnh không đổi."
     },
     "vocab.arctic": {
       "same_as": "learn.explore.explore_ice"
@@ -371,6 +373,26 @@
     },
     "reward.polar_bear_card": {
       "same_as": "learn.explore.explore_bear"
+    },
+    "tray.tray_in_arctic": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Danmark_O,_Fohn_Fjord,_Renodde.70%C2%B0N_26%C2%B0W_(76566707).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/95/Danmark_O%2C_Fohn_Fjord%2C_Renodde.70%C2%B0N_26%C2%B0W_%2876566707%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Danmark O, Fohn Fjord, Renodde.70°N 26°W (76566707)",
+      "author": "Rita Willaert from 9890 Gavere, Belgium",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.28,
+        "top": 0.05,
+        "width": 0.72,
+        "height": 0.95
+      },
+      "note": "SK-071/SK-079 (designer 29/11): chép mục `learn.explore.explore_more_oceans` ở discoverer/be-mat-trai-dat/cac-chau-luc-va-dai-duong (same_as không trỏ được sang nhóm tuổi khác); cùng ảnh, cùng crop."
+    },
+    "tray.tray_not_arctic": {
+      "same_as": "vocab.mudskipper",
+      "lesson": "sinh-vat-song-o-dau/noi-song-cua-con-vat"
     }
   }
 }

@@ -11,12 +11,18 @@
       "lesson": "be-mat-trai-dat/dat-va-nuoc-tren-trai-dat"
     },
     "w1.w1_mountain": {
-      "same_as": "tray_mountain",
+      "same_as": "q1.q1_mountain",
       "lesson": "be-mat-trai-dat/dat-va-nuoc-tren-trai-dat"
     },
     "w1.w1_forest": {
-      "same_as": "tray_forest",
-      "lesson": "be-mat-trai-dat/dat-va-nuoc-tren-trai-dat"
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Forest_on_Barro_Colorado.png",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Forest_on_Barro_Colorado.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Forest on Barro Colorado",
+      "author": "Photos courtesy of Christian Ziegler.",
+      "license": "CC BY 2.5",
+      "license_url": "https://creativecommons.org/licenses/by/2.5",
+      "note": "SK-071/SK-079 (designer 29/11): nơi giữ brief gốc; chép mục ảnh đang trỏ ({\"same_as\":\"tray_forest\",\"lesson\":\"be-mat-trai-dat/dat-va-nuoc-tren-trai-dat\"}), cùng ảnh, cùng crop, để chỗ khác same_as về đây."
     },
     "w2": {
       "same_as": "explore_cloudy",

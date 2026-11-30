@@ -119,7 +119,7 @@
       },
       "note": "SK-048 (designer 16/11): ếch phi tiêu độc vàng đen ngồi trên lá rụng ở mặt đất rừng (Annai, Guyana; iNaturalist, quan sát hoang dã, giấy phép đã đối chiếu). Hình gốc của chủ đề. Crop vuông."
     },
-    "tray.tray_sloth": {
+    "tray.tray_up": {
       "same_as": "learn.explore.explore_trees"
     },
     "tray.tray_owl": {
@@ -339,6 +339,15 @@
     },
     "reward.hornbill_card": {
       "same_as": "tray.tray_hornbill"
+    },
+    "tray.tray_ground": {
+      "same_as": "learn.explore.explore_leaves",
+      "lesson": "sinh-vat-song-o-dau/nhung-noi-song-nho-xiu"
+    },
+    "tray.tray_millipede": {
+      "same_as": "learn.explore.explore_millipedes",
+      "lesson": "goi-ten-va-nhom-dong-vat/con-trung-va-con-vat-nhieu-chan",
+      "note": "SK-071 (content-editor 29/11 chiều): thẻ thứ hai của giỏ \"On the ground\" (trước chỉ một thẻ). Designer xem crop vuông."
     }
   }
 }

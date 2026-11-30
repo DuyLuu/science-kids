@@ -149,7 +149,7 @@
       "license_url": "https://creativecommons.org/licenses/by/2.0/",
       "note": "Chép mục gốc `q6` ở discoverer/khung-long/trai-dat-rat-lau-ve-truoc (same_as không trỏ được sang nhóm tuổi khác); cùng ảnh, cùng giấy phép."
     },
-    "tray.tray_egret": {
+    "tray.tray_fly": {
       "same_as": "tray.tray_egret",
       "lesson": "goi-ten-va-nhom-dong-vat/chim-va-bo-sat"
     },
@@ -327,6 +327,14 @@
         "height": 1.0
       },
       "note": "SK-046 (designer 14/11): Cây trinh nữ lá xoè, hoa hồng. Crop cho khung sq."
+    },
+    "tray.tray_swim": {
+      "same_as": "tray.tray_dolphin",
+      "lesson": "goi-ten-va-nhom-dong-vat/dong-vat-co-vu"
+    },
+    "tray.tray_walk": {
+      "same_as": "learn.explore.explore_plants",
+      "lesson": "goi-ten-va-nhom-dong-vat/con-vat-an-gi"
     }
   }
 }

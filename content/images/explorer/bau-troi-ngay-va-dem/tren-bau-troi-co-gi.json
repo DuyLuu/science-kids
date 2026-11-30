@@ -158,9 +158,6 @@
       "same_as": "w1",
       "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha"
     },
-    "q5.q5_kite": {
-      "same_as": "learn.explore.explore_near"
-    },
     "q5.q5_stars": {
       "same_as": "learn.explore.explore_twinkle",
       "lesson": "bau-troi-ngay-va-dem/cac-vi-sao"
@@ -238,6 +235,56 @@
         "height": 1.0
       },
       "note": "SK-061 (designer 19/11): nửa vầng trăng trắng nhạt giữa trời xanh ban ngày, khác explore_day_moon bài 4 (trăng gần tròn có ngọn thông); cắt vuông, trăng giữa khung. Không có cành cây (ảnh trăng ban ngày có cành hợp giấy phép đều trăng quá nhỏ)."
+    },
+    "tray.tray_night": {
+      "same_as": "q3.q3_countryside",
+      "lesson": "bau-troi-ngay-va-dem/cac-vi-sao",
+      "note": "designer 29/11 đêm (SK-082 E2b): theo brief `q3.q3_countryside` (bau-troi-ngay-va-dem/cac-vi-sao)"
+    },
+    "tray.tray_day": {
+      "same_as": "learn.explore.explore_light",
+      "lesson": "bau-troi-ngay-va-dem/mat-troi-cho-anh-sang-va-hoi-am",
+      "note": "designer 29/11 đêm (SK-082 E2b): theo brief `explore_light` (bau-troi-ngay-va-dem/mat-troi-cho-anh-sang-va-hoi-am) → ảnh gốc bau-troi-ngay-va-dem/mat-troi-cho-anh-sang-va-hoi-am learn.explore.explore_light"
+    },
+    "tray.tray_near": {
+      "same_as": "tray.tray_lantern",
+      "lesson": "bau-troi-ngay-va-dem/mat-trang-doi-hinh",
+      "note": "designer 29/11 đêm (SK-082 E2b): theo brief `tray.tray_lantern` (bau-troi-ngay-va-dem/mat-trang-doi-hinh). Brief trỏ q1_lantern (bản 5:2); giỏ 1:1 dùng bản vuông tray_lantern của cùng ảnh."
+    },
+    "tray.tray_fireflies": {
+      "same_as": "tray.tray_firefly_item",
+      "lesson": "bau-troi-ngay-va-dem/ngay-va-dem",
+      "note": "designer 29/11 đêm (SK-082 E2b): theo brief `tray.tray_firefly_item` (bau-troi-ngay-va-dem/ngay-va-dem)"
+    },
+    "tray.tray_full_moon": {
+      "same_as": "learn.explore.explore_full",
+      "lesson": "bau-troi-ngay-va-dem/mat-trang-doi-hinh",
+      "note": "designer 29/11 đêm (SK-082 E2b): theo brief `explore_full` (bau-troi-ngay-va-dem/mat-trang-doi-hinh) → ảnh gốc bau-troi-ngay-va-dem/mat-trang-doi-hinh learn.explore.explore_full"
+    },
+    "tray.tray_sunrise": {
+      "same_as": "learn.explore.explore_sunrise",
+      "lesson": "bau-troi-ngay-va-dem/mat-troi-moc-mat-troi-lan",
+      "note": "designer 29/11 đêm (SK-082 E2b): theo brief `explore_sunrise` (bau-troi-ngay-va-dem/mat-troi-moc-mat-troi-lan) → ảnh gốc bau-troi-ngay-va-dem/mat-troi-moc-mat-troi-lan learn.explore.explore_sunrise"
+    },
+    "tray.tray_streetlights": {
+      "same_as": "learn.explore.explore_lights",
+      "lesson": "bau-troi-ngay-va-dem/mat-troi-moc-mat-troi-lan",
+      "note": "designer 29/11 đêm (SK-082 E2b): theo brief `explore_lights` (bau-troi-ngay-va-dem/mat-troi-moc-mat-troi-lan) → ảnh gốc bau-troi-ngay-va-dem/mat-troi-moc-mat-troi-lan learn.explore.explore_lights"
+    },
+    "tray.tray_thin_moon": {
+      "same_as": "learn.explore.explore_crescent",
+      "lesson": "bau-troi-ngay-va-dem/mat-trang-doi-hinh",
+      "note": "designer 29/11 đêm (SK-082 E2b): theo brief `explore_crescent` (bau-troi-ngay-va-dem/mat-trang-doi-hinh) → ảnh gốc bau-troi-ngay-va-dem/mat-trang-doi-hinh learn.explore.explore_crescent"
+    },
+    "tray.tray_pale_moon": {
+      "same_as": "learn.explore.explore_day_moon",
+      "lesson": "bau-troi-ngay-va-dem/mat-trang-doi-hinh",
+      "note": "designer 29/11 đêm (SK-082 E2b): theo brief `explore_day_moon` (bau-troi-ngay-va-dem/mat-trang-doi-hinh) → ảnh gốc bau-troi-ngay-va-dem/mat-trang-doi-hinh learn.explore.explore_day_moon"
+    },
+    "q5.q5_sunrise": {
+      "same_as": "learn.explore.explore_sunrise",
+      "lesson": "bau-troi-ngay-va-dem/mat-troi-moc-mat-troi-lan",
+      "note": "designer 29/11 đêm (SK-082 E2b): theo brief `explore_sunrise` (bau-troi-ngay-va-dem/mat-troi-moc-mat-troi-lan) → ảnh gốc bau-troi-ngay-va-dem/mat-troi-moc-mat-troi-lan learn.explore.explore_sunrise"
     }
   }
 }

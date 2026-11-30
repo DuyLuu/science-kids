@@ -212,57 +212,49 @@ term_keys: form, pressure, heat
 
 ## Chơi
 
-> Bé chọn một hòn đá cho mỗi cách hình thành: một hòn từ đá nóng chảy, một hòn từ các lớp, một hòn đá biến đổi. Không chọn thứ do con người làm ra. Trò chơi dùng ngay ba ý chính.
-> - Sáu mẫu đá đều là ảnh Bộ mẫu đá bé đã gặp ở bài hai, ba và *Núi lửa*; hôm nay bé xếp lại theo cách hình thành.
-> - Ba món bẫy, mỗi món giống một nhóm ở một điểm: đường phèn (tinh thể kết lại khi nước đường nguội, giống "từ đá nóng chảy"), khối bê tông (cát sỏi trộn rồi đông cứng, giống "từ các lớp"), chồng gạch (đất sét nung nóng, giống "đá biến đổi"). Cả ba do con người làm ra; lời nhắn `has_limited` nói đúng điều đó.
+> Xếp vào ba giỏ cùng lúc (`sort_into_groups`, SK-079, 29/11, nháp AI; thay khay `build_tray` đã bỏ ở SK-078). Bé xếp sáu mẫu đá quen vào ba giỏ theo cách đá hình thành: từ đá nóng chảy (đá ba-dan, đá bọt), từ các lớp (sa thạch, đá phấn), đá biến đổi (đá cẩm thạch, đá phiến). Thẻ sai không vào giỏ; xếp hết sáu thẻ là xong. Trò chơi dùng ngay ba ý chính.
+> - Sáu mẫu đá đều là ảnh Bộ mẫu đá bé đã gặp ở bài hai, ba và *Núi lửa*; hôm nay bé xếp lại theo cách hình thành. Nhãn thẻ là tên đá, không nói cách hình thành.
+> - **Bỏ ba món bẫy** (đường phèn, khối bê tông, chồng gạch; nhóm `limit` "Not rock"), theo luật giỏ: không món bẫy, không nhóm `limit` (SK-071 Quyết định 2, SK-079 mục B). Ý "đồ người làm không phải đá" không phải ý chính của bài này: bài một dạy (giỏ "Do người làm"), bài hai câu w2, q5 hỏi lại. Không cần đề xuất câu Quiz.
+> - Ảnh giỏ là ba ảnh ô Học (dung nham nguội bên biển, vách đá nhiều lớp, vách đá vân uốn cong), không trùng ảnh thẻ. Giỏ là ảnh cảnh rộng, thẻ là mẫu đá cầm tay trên nền kem, nên khác hẳn nhau.
 > - Cả kệ là ảnh chụp, cùng nền kem.
 
 ### tray
 id: 7b2cd4dd-c7b6-4676-aa91-24ab3a65f481
-type: build_tray
+type: sort_into_groups
 version: 1
-prompt.en: Find one rock for each way rocks form
-prompt.vi: Tìm một hòn đá cho mỗi cách đá hình thành
-capacity: 3
-success_when: all_required_and_no_limit
-messages.start.en: Pick one rock for each way rocks form.
-messages.start.vi: Em chọn một hòn đá cho mỗi cách đá hình thành nhé.
-messages.full.en: No more room! Tap one to take it off.
-messages.full.vi: Hết chỗ rồi! Em chạm vào để bỏ ra nhé.
-messages.balanced.en: Great! Rocks form in three different ways.
-messages.balanced.vi: Tuyệt! Đá hình thành theo ba cách khác nhau.
-messages.has_limited.en: People made that. It is not rock.
-messages.has_limited.vi: Thứ đó do con người làm ra, không phải đá.
-messages.missing.tray_melted_group.en: You still need a rock from melted rock.
-messages.missing.tray_melted_group.vi: Em còn thiếu một hòn đá từ đá nóng chảy.
-messages.missing.tray_layers_group.en: You still need a rock from layers.
-messages.missing.tray_layers_group.vi: Em còn thiếu một hòn đá từ các lớp.
-messages.missing.tray_changed_group.en: You still need a changed rock.
-messages.missing.tray_changed_group.vi: Em còn thiếu một hòn đá biến đổi.
+prompt.en: Sort the rocks by how they formed.
+prompt.vi: Em xếp các hòn đá theo cách đá hình thành nhé.
+messages.start.en: Look at each rock. How did it form?
+messages.start.vi: Em xem từng hòn đá. Đá đã hình thành thế nào?
+messages.done.en: Great! Rocks form in three different ways.
+messages.done.vi: Tuyệt! Đá hình thành theo ba cách khác nhau.
+> `prompt` bảy từ, `start` hai câu bốn và bốn từ, `done` bảy từ. `done` giữ chữ `balanced` của khay cũ (clip có sẵn, chỉ đổi khoá). `start` không nêu tên giỏ. **Chạy lại `tts`** cho `prompt`, `start`.
+> Bỏ `capacity`, `success_when`, `messages.full`, `messages.has_limited`, `messages.missing.*`.
 
 #### group tray_melted_group
 label.en: From melted rock
 label.vi: Từ đá nóng chảy
 color: do_son
-role: required
+image.brief: Dùng lại hình `explore_new_rock` ở bài `be-mat-trai-dat/nui-lua`. Từ khoá tìm ảnh (EN): lava field cooled coast ferns
+image.alt.en: Cooled lava made new land by the sea
+image.alt.vi: Dung nham nguội thành đất mới bên bờ biển
 
 #### group tray_layers_group
 label.en: From layers
 label.vi: Từ các lớp
 color: vang_hoe
-role: required
+image.brief: Dùng lại hình `explore_slow` ở bài `da-va-dat/lam-quen-voi-da`. Từ khoá tìm ảnh (EN): layered rock canyon wall
+image.alt.en: A cliff with many layers of rock
+image.alt.vi: Vách đá có nhiều lớp
 
 #### group tray_changed_group
 label.en: Changed rock
 label.vi: Đá biến đổi
 color: cham
-role: required
-
-#### group tray_not_rock
-label.en: Not rock
-label.vi: Không phải đá
-color: nau_dat
-role: limit
+image.brief: Dùng lại hình `explore_changed`. Từ khoá tìm ảnh (EN): folded metamorphic rock layers outcrop
+image.alt.en: Rock with bent, wavy bands
+image.alt.vi: Vách đá có vân uốn lượn
+> Ba tên giỏ giữ như ô Học và nhóm khay cũ (dài nhất "From melted rock" mười sáu ký tự, trong trần hai mươi ký tự của designer).
 
 #### item tray_basalt
 label.en: Basalt
@@ -271,15 +263,8 @@ group: tray_melted_group
 image.brief: Dùng lại hình `tray_dark_rock` ở bài `be-mat-trai-dat/nui-lua`. Từ khoá tìm ảnh (EN): basalt vesicular rock sample
 image.alt.en: A dark rock with tiny holes
 image.alt.vi: Hòn đá sẫm màu có lỗ nhỏ
-
-#### item tray_rock_sugar
-label.en: Sugar crystal
-label.vi: Cục đường phèn
-group: tray_not_rock
-image.brief: Dùng lại hình `tray_rock_sugar` ở bài `da-va-dat/nhin-ky-cac-loai-da`. Từ khoá tìm ảnh (EN): rock sugar crystal lump
-image.alt.en: Clear lumps
-image.alt.vi: Mấy cục trong suốt
-> Nhãn, từ khoá và `alt` chép đúng bài hai.
+feedback.en: Think of a volcano. What came out and cooled?
+feedback.vi: Em nghĩ tới núi lửa. Thứ gì phun ra rồi nguội đi?
 
 #### item tray_sandstone
 label.en: Sandstone
@@ -288,6 +273,8 @@ group: tray_layers_group
 image.brief: Dùng lại hình `tray_sandstone` ở bài `da-va-dat/nhin-ky-cac-loai-da`. Từ khoá tìm ảnh (EN): sandstone rock sample layers
 image.alt.en: A yellow-brown rock
 image.alt.vi: Hòn đá màu vàng nâu
+feedback.en: Look at the stripes. What piled up long ago?
+feedback.vi: Em nhìn các vân sọc. Thứ gì đã chồng lên nhau từ rất lâu?
 
 #### item tray_marble
 label.en: Marble
@@ -296,14 +283,8 @@ group: tray_changed_group
 image.brief: Dùng lại hình `marble` ở bài `da-va-dat/da-nao-cung-hon`. Từ khoá tìm ảnh (EN): white marble rock sample
 image.alt.en: A white sparkly rock
 image.alt.vi: Hòn đá trắng lấp lánh
-
-#### item tray_concrete
-label.en: Concrete block
-label.vi: Khối bê tông
-group: tray_not_rock
-image.brief: Dùng lại hình `tray_concrete` ở bài `da-va-dat/lam-quen-voi-da`. Từ khoá tìm ảnh (EN): concrete block plain background
-image.alt.en: A grey concrete block
-image.alt.vi: Khối bê tông màu xám
+feedback.en: Marble was once limestone. What turned it into marble?
+feedback.vi: Đá cẩm thạch từng là đá vôi. Điều gì biến nó thành đá cẩm thạch?
 
 #### item tray_pumice
 label.en: Pumice
@@ -312,6 +293,8 @@ group: tray_melted_group
 image.brief: Dùng lại hình `pumice` ở bài `da-va-dat/nhin-ky-cac-loai-da`. Từ khoá tìm ảnh (EN): pumice rock sample
 image.alt.en: A pale grey rock
 image.alt.vi: Hòn đá màu xám nhạt
+feedback.en: What made all those tiny holes?
+feedback.vi: Cái gì đã tạo ra những lỗ nhỏ li ti kia?
 
 #### item tray_slate
 label.en: Slate
@@ -320,14 +303,8 @@ group: tray_changed_group
 image.brief: Dùng lại hình `tray_slate` ở bài `da-va-dat/nhin-ky-cac-loai-da`. Từ khoá tìm ảnh (EN): slate rock sample
 image.alt.en: A dark grey rock
 image.alt.vi: Hòn đá màu xám sẫm
-
-#### item tray_brick
-label.en: Stack of bricks
-label.vi: Chồng gạch
-group: tray_not_rock
-image.brief: Dùng lại hình `tray_brick` ở bài `da-va-dat/lam-quen-voi-da`. Từ khoá tìm ảnh (EN): red clay brick plain background
-image.alt.en: Red bricks in a stack
-image.alt.vi: Mấy viên gạch xếp chồng
+feedback.en: Slate was once mud rock. What happened deep down?
+feedback.vi: Đá phiến từng là đá bùn. Sâu dưới lòng đất đã có chuyện gì?
 
 #### item tray_chalk
 label.en: Chalk
@@ -336,6 +313,9 @@ group: tray_layers_group
 image.brief: Dùng lại hình `chalk` ở bài `da-va-dat/da-nao-cung-hon`. Từ khoá tìm ảnh (EN): chalk rock sample
 image.alt.en: A white rock
 image.alt.vi: Hòn đá màu trắng
+feedback.en: Tiny sea shells made chalk. How did they pile up?
+feedback.vi: Vỏ sinh vật biển tí hon tạo nên đá phấn. Chúng chồng lên nhau thế nào?
+> `feedback` sáu thẻ sáu tới chín từ EN, nhắc nguồn gốc hay dấu vết của đá (núi lửa, lỗ, vân sọc, vỏ sinh vật, đá cũ bị đổi), không gọi tên giỏ. Ý của `feedback` đá cẩm thạch, đá phiến lấy đúng ví dụ ô "Changed rock".
 
 ## Quiz
 
@@ -711,27 +691,34 @@ image.alt.vi: Đá cẩm thạch trắng có vân xám
 - **Hình tự vẽ (ba, cộng hai bản ở mục "Hình vẽ mới cho câu w2"):** `q5_settle`, `q5_pile`, `q5_press`, cùng nét, cùng chỗ đáy biển, cùng khung với bộ "Mặt cắt lòng đất" (bài bảy).
 - **Hình ghép (một):** `explore_clues` (ba mẫu đá bài hai thành một hàng trên nền kem).
 - **Hình vẽ mới cho câu w2 (hai, tester SK-063 N2, 22/11):** `w2_lava`, `w2_ash`, hai bản mới của sơ đồ `explore_magma` *Núi lửa*, cùng khung, nét, màu với `q4_underground` (đáp án). Bản dung nham giữ rõ dòng dung nham bên ngoài; bản tro giữ rõ cột tro; cả hai làm nhạt túi mác-ma. Câu w2 nay toàn hình vẽ.
-- **Dùng lại từ bài khác:** *Núi lửa* `q1`, `explore_magma`, `q4_underground`, `explore_new_rock`, `explore_erupt`, `q1_rain`, `tray_dark_rock`; *Bên trong Trái Đất* `q5_hot`; bài một `explore_slow` (hình mới của bài một sau SK-063), `tray_brick`, `tray_concrete`; bài hai `pumice`, `granite`, `tray_sandstone`, `tray_slate`, `tray_rock_sugar`; bài ba `explore_properties`, `chalk`, `marble`, `tray_soapstone`; bài tám `tray_sand`.
-- **Dùng lại trong bài:** `explore_clues` (hình câu q2, từ `form`); `explore_changed` (lựa chọn `q4_changed`); `q2_pressure` (từ `pressure`).
+- **Dùng lại từ bài khác:** *Núi lửa* `q1`, `explore_magma`, `q4_underground`, `explore_new_rock`, `explore_erupt`, `q1_rain`, `tray_dark_rock`; *Bên trong Trái Đất* `q5_hot`; bài một `explore_slow` (hình mới của bài một sau SK-063); bài hai `pumice`, `granite`, `tray_sandstone`, `tray_slate`; bài ba `explore_properties`, `chalk`, `marble`, `tray_soapstone`; bài tám `tray_sand`.
+- **Dùng lại trong bài:** `explore_clues` (hình câu q2, từ `form`); `explore_changed` (lựa chọn `q4_changed`, giỏ "Changed rock"); `q2_pressure` (từ `pressure`).
+- **Màn giỏ (SK-079):** ba ảnh giỏ là ba ảnh ô Học (`nui-lua/explore_new_rock`, `lam-quen-voi-da/explore_slow`, `explore_changed`), không trùng thẻ. SK-079 bỏ ba món bẫy dùng lại của bài một, bài hai (`tray_brick`, `tray_concrete`, `tray_rock_sugar`); mục gốc ở bài đó không đổi vì bài này chỉ dùng lại. Khung giỏ gần vuông: dải vân uốn cong và các lớp vách đá phải rõ ở cỡ 90 × 78.
+- **Số chỗ dùng mỗi ảnh trong bài** (luật 7 tối đa ba chỗ; SK-079, dự kiến theo brief, chốt sau khi chạy `images check`):
+
+  | Ảnh (gốc) | Chỗ dùng trong bài | Số chỗ |
+  | --- | --- | --- |
+  | `nui-lua/explore_new_rock` dung nham nguội | ô Học, q4_lava, giỏ | 3 |
+  | `lam-quen-voi-da/explore_slow` vách nhiều lớp | ô Học, q4_layers, giỏ | 3 |
+  | `explore_changed` vách vân uốn cong | ô Học, q4_changed, giỏ | 3 |
+  | `nhin-ky-cac-loai-da/tray_sandstone` sa thạch | thẻ, q3_sandstone, từ `sedimentary_rock` | 3 |
+  | `nui-lua/tray_dark_rock`, `pumice`, `tray_slate`, `chalk`, `marble` | thẻ và một chỗ khác (q1_basalt, q3_pumice, q3_slate, q1_chalk, từ `metamorphic_rock`) | 2 mỗi ảnh |
+  | `explore_clues` ba mẫu đá | ô Học, hình câu q2, từ `form` | 3 |
 - **Cùng kiểu trong một câu:** w2 ba hình vẽ cùng sơ đồ `explore_magma` của *Núi lửa* (một hình dùng lại, hai bản mới); q1, q3 mẫu đá cùng nền kem; q2 ba ảnh chụp; q4 ba ảnh cảnh đá ngoài trời; q5 ba hình vẽ cùng bộ.
 - **Không có cảnh thiên tai, không có người.** Ảnh tay ấn bột chỉ thấy tay.
 - **Ảnh thật khác brief (designer 22/11):** `q2_pressure` (và từ `pressure`) là tay ấn bột nhào bánh, không phải đất nặn; giữ ảnh, `alt` đã sửa theo ảnh.
-- **Màu:** Học: Từ đá nóng chảy `do_son`, Từ các lớp `vang_hoe`, Đá biến đổi `cham`, Dấu vết trong đá `gi_dong`. Chơi: ba nhóm cùng màu ô Học tương ứng, nhóm `limit` `nau_dat`.
+- **Màu:** Học: Từ đá nóng chảy `do_son`, Từ các lớp `vang_hoe`, Đá biến đổi `cham`, Dấu vết trong đá `gi_dong`. Giỏ: ba giỏ cùng màu ô Học tương ứng.
 
 ## Ghi chú cho dev
 
 - **Block và format:**
   - Học: `explore_groups` (`explore`, bốn nhóm), `word_list` (`new_words`, ba từ core: form, pressure, heat).
-  - Chơi: `build_tray` (`tray`): ba chỗ, ba nhóm `required` mỗi nhóm hai món, một nhóm `limit` ba món, chín món.
+  - Chơi: `sort_into_groups` (`tray`, SK-079): ba giỏ cùng lúc (`tray_melted_group`, `tray_layers_group`, `tray_changed_group`), sáu thẻ (hai mỗi giỏ), không món bẫy; giỏ và thẻ có nhãn chữ EN/VI.
   - Khởi động: `true_false` (w1, ôn bài ba, Sai), `single_choice` (w2, ôn *Núi lửa*). DOK 1.
   - Quiz: `single_choice` (q1, q4), `fill_blank_bank` (q2), `multi_choice` (q3, hai đáp án đúng), `order_sequence` (q5, `version` 2, ba thẻ), `true_false` (q6 Đúng, `speaker: na`, `misconception: all_rocks_from_lava`). Năm format. DOK 1, 1, 2, 2, 2, 3.
 - **Tham chiếu:** `recall_from.lesson` trỏ `da-va-dat/da-nao-cung-hon` (w1; có id) và `be-mat-trai-dat/nui-lua` (w2; có id). Misconception `all_rocks_from_lava` mới ở `_topic.md`, dòng `id:` trống: chạy `ids` cho `_topic.md` trước bài này.
 - **Bài `extension`** (SK-062 bảng 1c): `oak_lessons: []`. Phiên chính gắn `lesson_id` vào ô #6 bài 4 sau `ids`.
-- **Màn Chơi, ví dụ để kiểm:**
-  - chạm Đá ba-dan, Sa thạch, Đá cẩm thạch → đạt;
-  - chạm Cục đường phèn → `has_limited`;
-  - chạm Đá bọt, Đá ba-dan, Đá phấn (thiếu đá biến đổi) → `missing.tray_changed_group`; chạm Đá phiến → `full`; bỏ Đá ba-dan, đặt Đá phiến → đạt.
-- **Dòng điều kiện màn Chơi:** "Cần đủ Từ đá nóng chảy, Từ các lớp, Đá biến đổi · Không phải đá".
+- **Màn Chơi, ví dụ để kiểm (`sort_into_groups`, SK-079):** mở màn → tự đọc `start`; Đá phiến vào giỏ "Từ các lớp" → thẻ trượt về kệ, hiện `feedback` "Slate was once mud rock. What happened deep down?"; sai lần hai → giỏ "Đá biến đổi" sáng; Đá bọt vào "Từ đá nóng chảy" → thẻ vào giỏ, đọc tên giỏ; xếp hết sáu thẻ → `done`, mũi tên sang Quiz.
 - **Số từ EN trên một màn:** Học khoảng hai mươi chín từ (mục tiêu 8, hướng dẫn 3, bốn nhãn 9, câu dài nhất 10, ô Từ mới 3). Quiz nhiều chữ nhất: q4 (câu hỏi 11, ba nhãn 11), q5 (câu hỏi 5, ba thẻ 17), q6 (khoảng mười bảy).
 - **Từ EN có thể ngoài Starters/Movers:** form, pressure, heat, melted, magma, lava, ash, basalt, pumice, granite, sandstone, chalk, slate, marble, soapstone, limestone, layer, band, igneous, sedimentary, metamorphic, dough, concrete, brick, rock sugar.
 - **Giọng đọc:** chuỗi VI không chữ số, không ký hiệu, không dấu "—". Nghe thử VI "mác-ma", "ba-dan", bốn ví dụ có dấu hai chấm ở ô Dấu vết trong đá; EN "igneous", "sedimentary", "metamorphic".

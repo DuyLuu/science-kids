@@ -148,8 +148,26 @@
       },
       "note": "SK-050 (designer 17/11): hình gốc của chủ đề. Con ve sầu trưởng thành màu xanh bạc bám trên thân cây, nhìn từ trên xuống, thấy rõ cánh trong; không xác lột, không tay người. Crop vuông."
     },
+    "tray.tray_spring": {
+      "source": "Openverse/Flickr",
+      "openverse_id": "a40ec961-816b-4aa3-beb6-cb49c0dce5c1",
+      "source_url": "https://www.flickr.com/photos/89181244@N00/4600566712",
+      "file_url": "https://live.staticflickr.com/1423/4600566712_8664f83573_b.jpg",
+      "title": "Oak tree with spring leaves",
+      "author": "IngaMun",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "crop": {
+        "left": 0,
+        "top": 0.08,
+        "width": 1,
+        "height": 0.75
+      },
+      "note": "designer 29/11 tối (E1c): ảnh mới, thay mục TẠM (ảnh hoa anh đào). Cả tán cây sồi ra lá non xanh nhạt, không hoa; cắt vuông phần tán, bỏ xe và nhà ở đáy ảnh"
+    },
     "tray.tray_peach": {
-      "same_as": "learn.explore.explore_spring"
+      "same_as": "learn.explore.explore_spring",
+      "note": "SK-071 (content-editor 29/11 chiều): thẻ hoa đào trở lại giỏ Spring."
     },
     "tray.tray_banh_chung": {
       "source": "Wikimedia Commons",
@@ -262,22 +280,6 @@
         "height": 0.2667
       },
       "note": "SK-050 (designer 18/11): cùng ảnh `q4_yellow` ở thoi-tiet-va-cac-mua/mua-thu-va-mua-dong (lá bạch quả vàng, trời xanh), crop 5:2 lấy phiến lá trên."
-    },
-    "q3.q3_dry": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:170927-FS-Superior-SAR-leaves_on_ground_(37325046602).jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/170927-FS-Superior-SAR-leaves_on_ground_%2837325046602%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Fallen leaves on the ground",
-      "author": "Superior National Forest",
-      "license": "Public domain",
-      "license_url": "https://commons.wikimedia.org/wiki/File:170927-FS-Superior-SAR-leaves_on_ground_(37325046602).jpg",
-      "crop": {
-        "left": 0.0,
-        "top": 0.2,
-        "width": 1,
-        "height": 0.5333
-      },
-      "note": "SK-050 (designer 17/11): cùng ảnh `q4_dry` ở sinh-vat-song-o-dau/dang-song-da-chet-chua-tung-song (lá rụng trên đất), crop 5:2 riêng."
     },
     "q3.q3_buds": {
       "source": "Wikimedia Commons",
@@ -441,6 +443,19 @@
     },
     "reward.flame_tree_card": {
       "same_as": "learn.explore.explore_summer"
+    },
+    "tray.tray_summer": {
+      "same_as": "q3",
+      "lesson": "goi-ten-va-nhom-dong-vat/oc-bach-tuoc-va-con-vat-bien"
+    },
+    "q3.q3_seasons": {
+      "same_as": "learn.explore.explore_seasons",
+      "note": "designer 29/11 đêm (SK-082 E2b): theo brief `learn.explore.explore_seasons`"
+    },
+    "q3.q3_autumn": {
+      "same_as": "q4.q4_yellow",
+      "lesson": "thoi-tiet-va-cac-mua/mua-thu-va-mua-dong",
+      "note": "designer 29/11 đêm (SK-082 E2b): theo brief `q4_yellow` (thoi-tiet-va-cac-mua/mua-thu-va-mua-dong) → ảnh gốc thoi-tiet-va-cac-mua/mua-thu-va-mua-dong q4.q4_yellow"
     }
   }
 }

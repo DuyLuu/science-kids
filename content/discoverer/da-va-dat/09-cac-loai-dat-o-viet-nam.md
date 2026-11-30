@@ -262,57 +262,49 @@ term_keys: alluvial_soil, red_soil, sandy_soil
 
 ## Chơi
 
-> Bé tìm cho mỗi loại đất một nơi có đất đó: một cảnh đất cát, một cảnh đất phù sa, một cảnh đất đỏ. Đạt khi đủ ba nhóm và không chọn mặt nền do người làm. Chạm hình đã chọn để bỏ ra.
-> SK-063 (G5): mỗi nhóm một nơi trên thế giới và một nơi ở Việt Nam: sa mạc và rừng phi lao ven biển (đất cát); ruộng bên sông Nin và ruộng lúa đồng bằng (đất phù sa); ruộng đất đỏ vừa cày (ảnh chụp ở Bra-xin) và đồi cà phê (đất đỏ). Bỏ ruộng dưa hấu, vườn cây ăn trái.
-> Nhãn món tả nơi chốn, không chứa tên loại đất của nhóm. Ba món bẫy là mặt nền do con người làm ra (sân xi măng, mặt đường nhựa, nền gạch lát), mỗi món giống một nhóm ở một điểm: sân xi măng xám như đất phù sa, nền gạch đỏ như đất đỏ, mặt đường nhựa có hạt đá dăm như đất cát.
+> Xếp vào ba giỏ cùng lúc (`sort_into_groups`, SK-079, 29/11, nháp AI; thay khay `build_tray` đã bỏ ở SK-078). Bé xếp sáu nơi vào ba giỏ theo loại đất ở nơi đó: đất phù sa, đất đỏ ba-dan, đất cát. Thẻ sai không vào giỏ; xếp hết sáu thẻ là xong.
+> SK-063 (G5): mỗi giỏ một nơi trên thế giới và một nơi ở Việt Nam: sa mạc và rừng phi lao ven biển (đất cát); ruộng bên sông Nin và ruộng lúa đồng bằng (đất phù sa); ruộng đất đỏ vừa cày (ảnh chụp ở Bra-xin) và đồi cà phê (đất đỏ).
+> Nhãn thẻ tả nơi chốn, không chứa tên loại đất của giỏ (giữ nguyên sáu nhãn).
+> **Bỏ ba món bẫy** (sân xi măng, mặt đường nhựa, nền gạch lát; nhóm `limit` "Not soil"), theo luật giỏ: không món bẫy, không nhóm `limit` (SK-071 Quyết định 2, SK-079 mục B). Ý "mặt nền do người làm không phải đất" không phải ý chính của bài; bài một đã dạy đồ người làm. Không bắt buộc đề xuất câu Quiz.
+> Ảnh giỏ: "Alluvial soil" lấy ô Học `explore_alluvial` (dòng sông có bờ lở). Ô "Red soil" là ảnh `tray_red_soil` (chính là ảnh thẻ, lại đã dùng năm chỗ), nên giỏ lấy hình vẽ nắm đất đỏ `q4_red`. Ô "Sand and clay" là hình ghép có cả đất sét, nên giỏ "Sandy soil" lấy ảnh từ `sandy_soil` (mặt đất cát chụp gần). Không trùng ảnh thẻ; sáu thẻ là ảnh phong cảnh rộng, khác ba ảnh giỏ.
 
 ### tray
 id: 83caad49-fd2d-40f7-8021-164fc226d6c2
-type: build_tray
+type: sort_into_groups
 version: 2
-prompt.en: Find a place for each soil
-prompt.vi: Tìm nơi có từng loại đất
-capacity: 3
-success_when: all_required_and_no_limit
-messages.start.en: Find a place for each kind of soil.
-messages.start.vi: Em tìm một nơi cho mỗi loại đất nhé.
-messages.full.en: No more room! Tap one to take it off.
-messages.full.vi: Hết chỗ rồi! Em chạm vào để bỏ ra nhé.
-messages.balanced.en: Great! Different places have different soils.
-messages.balanced.vi: Tuyệt! Mỗi nơi có loại đất khác nhau.
-messages.has_limited.en: People made that. It is not soil.
-messages.has_limited.vi: Thứ này do con người làm ra, không phải đất.
-messages.missing.tray_alluvial_group.en: You still need a place with alluvial soil.
-messages.missing.tray_alluvial_group.vi: Em còn thiếu một nơi có đất phù sa.
-messages.missing.tray_red_group.en: You still need a place with red soil.
-messages.missing.tray_red_group.vi: Em còn thiếu một nơi có đất đỏ.
-messages.missing.tray_sandy_group.en: You still need a place with sandy soil.
-messages.missing.tray_sandy_group.vi: Em còn thiếu một nơi có đất cát.
-> SK-063: `messages.balanced` cũ ("Each soil suits different plants." · "Mỗi loại đất hợp với những loại cây khác nhau.") nói về cây trồng; câu mới nói ý chính ba. Chạy lại `tts` cho hai chuỗi.
+prompt.en: Sort the places by their soil.
+prompt.vi: Em xếp các nơi theo loại đất ở đó nhé.
+messages.start.en: Look at each place. Which soil is there?
+messages.start.vi: Em xem từng nơi. Ở đó có loại đất nào?
+messages.done.en: Great! Different places have different soils.
+messages.done.vi: Tuyệt! Mỗi nơi có loại đất khác nhau.
+> `prompt` sáu từ, `start` hai câu bốn và bốn từ, `done` sáu từ. `done` giữ chữ `balanced` (SK-063, nói ý chính ba; clip có sẵn, chỉ đổi khoá). `start` không nêu tên giỏ. **Chạy lại `tts`** cho `prompt`, `start`.
+> Bỏ `capacity`, `success_when`, `messages.full`, `messages.has_limited`, `messages.missing.*`.
 
 #### group tray_alluvial_group
 label.en: Alluvial soil
 label.vi: Đất phù sa
 color: cham
-role: required
+image.brief: Dùng lại hình `explore_erosion` ở bài `da-va-dat/da-bi-bao-mon-theo-thoi-gian`. Từ khoá tìm ảnh (EN): muddy river eroded riverbank
+image.alt.en: A river with a worn bank
+image.alt.vi: Dòng sông có bờ bị lở
 
 #### group tray_red_group
 label.en: Red soil
 label.vi: Đất đỏ ba-dan
 color: do_son
-role: required
+image.brief: Dùng lại hình `q4_red`.
+image.alt.en: A handful of red crumbly soil
+image.alt.vi: Nắm đất đỏ tơi xốp
 
 #### group tray_sandy_group
 label.en: Sandy soil
 label.vi: Đất cát
 color: vang_hoe
-role: required
-
-#### group tray_not_soil
-label.en: Not soil
-label.vi: Không phải đất
-color: nau_dat
-role: limit
+image.brief: Dùng lại hình `sandy_soil`. Từ khoá tìm ảnh (EN): sandy soil close up coast grains
+image.alt.en: Sandy soil with big grains
+image.alt.vi: Đất cát hạt to
+> `alt` hai giỏ chép đúng gốc `q4_red`, `sandy_soil`. Ba tên giỏ giữ như ô Học và nhóm khay cũ.
 
 #### item tray_rice
 label.en: Delta rice fields
@@ -321,6 +313,8 @@ group: tray_alluvial_group
 image.brief: Dùng lại hình `q2_rice` ở bài `khung-long/trai-dat-rat-lau-ve-truoc`. Từ khoá tìm ảnh (EN): green rice paddy field Vietnam wide view
 image.alt.en: A green rice field
 image.alt.vi: Ruộng lúa xanh
+feedback.en: What does a big river leave on its fields?
+feedback.vi: Sông lớn để lại gì trên đồng ruộng?
 
 #### item tray_coffee
 label.en: Coffee hill
@@ -329,6 +323,8 @@ group: tray_red_group
 image.brief: [ảnh] Một đồi cà phê xanh, các hàng cây cà phê thẳng lối, thấy rõ đất đỏ giữa các hàng, chụp rộng; ưu tiên Tây Nguyên; không có ảnh Việt Nam hợp giấy phép thì lấy vườn cà phê trên đất đỏ ở nước khác, ghi rõ ở file chọn ảnh; không có người, không có nhà, không có chữ. Câu q3 dùng lại; bài mười câu w1 dùng lại. Từ khoá tìm ảnh (EN): coffee plantation red soil rows
 image.alt.en: Rows of coffee plants on a hill
 image.alt.vi: Những hàng cà phê trên đồi
+feedback.en: Look between the rows. What colour is the soil?
+feedback.vi: Em nhìn giữa các hàng cây. Đất có màu gì?
 > Giữ món này ở kệ (nơi có đất đỏ, ví dụ Việt Nam đứng cạnh ảnh `tray_red_soil` chụp ở Bra-xin). Cà phê không còn ở ý chính, ô Học, câu hỏi (SK-063).
 
 #### item tray_casuarina
@@ -338,14 +334,8 @@ group: tray_sandy_group
 image.brief: [ảnh] Một rừng phi lao xanh mọc trên bãi cát trắng ven biển, thấy rõ nền cát dưới gốc cây, chụp rộng; ưu tiên ven biển miền Trung; không có người, không có nhà, không có biển chữ. Câu q1 dùng lại; bài mười câu w1 dùng lại. Từ khoá tìm ảnh (EN): casuarina trees sand coast Vietnam
 image.alt.en: Casuarina trees growing on sand
 image.alt.vi: Rừng phi lao mọc trên cát
-
-#### item tray_cement
-label.en: Cement yard
-label.vi: Sân xi măng
-group: tray_not_soil
-image.brief: [ảnh] Mặt sân xi măng xám, hơi sứt và bẩn, chụp gần từ trên xuống; không có người, không có vạch kẻ, không có chữ. Từ khoá tìm ảnh (EN): grey concrete floor texture
-image.alt.en: A grey cement yard
-image.alt.vi: Sân xi măng xám
+feedback.en: Look under the trees. What is the ground made of?
+feedback.vi: Em nhìn dưới gốc cây. Mặt đất làm bằng gì?
 
 #### item tray_nile
 label.en: Green fields by the Nile
@@ -354,6 +344,8 @@ group: tray_alluvial_group
 image.brief: [ảnh] Những thửa ruộng xanh trải dọc một bờ sông lớn, phía xa là sa mạc vàng (cảnh hai bên sông Nin ở Ai Cập), chụp rộng; không có người nhận ra mặt, không có thuyền có chữ, không có công trình cổ, không có chữ. Câu q3 dùng lại. Từ khoá tìm ảnh (EN): Nile river green fields desert edge
 image.alt.en: Green fields beside a big river
 image.alt.vi: Ruộng xanh bên một con sông lớn
+feedback.en: A big river floods here each year. What stays?
+feedback.vi: Mỗi năm sông lớn tràn qua đây. Thứ gì còn lại?
 > SK-063 (G5): món mới thay vườn cây ăn trái. [CẦN KIỂM] Ruộng hai bên sông Nin nằm trên đất phù sa.
 
 #### item tray_red_soil
@@ -363,6 +355,8 @@ group: tray_red_group
 image.brief: Dùng lại hình `tray_red_soil` ở bài `be-mat-trai-dat/nui-lua`. Từ khoá tìm ảnh (EN): red soil field Vietnam basalt
 image.alt.en: A freshly ploughed field
 image.alt.vi: Ruộng vừa cày xới
+feedback.en: What colour is this soil? What rock made it?
+feedback.vi: Đất này màu gì? Loại đá nào tạo ra nó?
 > `alt` sửa so với gốc để không chứa tên nhóm "Red soil" · "Đất đỏ".
 
 #### item tray_desert
@@ -372,23 +366,10 @@ group: tray_sandy_group
 image.brief: [ảnh] Một vùng sa mạc đất cát vàng nhạt, lác đác bụi cây thấp, chụp rộng ngang tầm mắt; không phải đồi cát trơ hoàn toàn (thấy được đó là đất có cây mọc); không có người, lạc đà có người cưỡi, xe, không có chữ. Câu q1 dùng lại; bài mười ba (thẻ câu q2) dùng lại. Từ khoá tìm ảnh (EN): desert sand dunes sparse shrubs
 image.alt.en: Sand dunes in a dry desert
 image.alt.vi: Đồi cát giữa sa mạc khô
+feedback.en: Are the grains here big or tiny?
+feedback.vi: Hạt đất ở đây to hay rất nhỏ?
 > SK-063 (G5): món mới thay ruộng dưa hấu (đất cát sa mạc, bản rà 20/11 mục 8.4).
-
-#### item tray_road
-label.en: Tarmac road
-label.vi: Mặt đường nhựa
-group: tray_not_soil
-image.brief: Dùng lại hình `tray_road` ở bài `da-va-dat/lam-quen-voi-da`. Từ khoá tìm ảnh (EN): asphalt road surface close up
-image.alt.en: A tarmac road up close
-image.alt.vi: Mặt đường nhựa chụp gần
-
-#### item tray_tiles
-label.en: Tiled floor
-label.vi: Nền gạch lát
-group: tray_not_soil
-image.brief: [ảnh] Một khoảng nền lát gạch đỏ cam, chụp từ trên xuống; không có người, không có đồ vật, không có chữ, không có hoa văn thành chữ. Từ khoá tìm ảnh (EN): red terracotta floor tiles
-image.alt.en: A floor of red bricks
-image.alt.vi: Nền gạch đỏ
+> `feedback` sáu thẻ bảy tới mười từ EN, hỏi điều thấy được ở nơi đó (sông bồi, màu đất, cỡ hạt), không gọi tên giỏ.
 
 ## Quiz
 
@@ -763,24 +744,34 @@ image.alt.vi: Đất đỏ trên ruộng
   - **Giữ:** mọi ảnh của câu w1, w2, w3, q2, q5, q6, bốn hình vẽ câu q4, `tray_coffee`, `tray_casuarina`, `tray_rice`, `tray_red_soil`, ba món bẫy, từ vựng.
 - **G5:** mỗi nhóm kệ Chơi và mỗi ô Học có ví dụ thế giới; ảnh `tray_red_soil` (Bra-xin), `tray_nile`, `tray_desert`, `explore_black` là ví dụ thế giới; `tray_rice`, `tray_coffee`, `tray_casuarina` là ví dụ Việt Nam hay hợp cảnh Việt Nam.
 - **Cùng kiểu trong một câu:** w1 hình vẽ bài tám; w3 ba ảnh mặt đất chụp gần; q1, q3 ảnh cảnh chụp rộng; q2 ba ảnh mẫu chụp gần; q4 bốn hình vẽ cùng khung; q5 ba hình vẽ cùng khung.
-- **Kệ Chơi:** chín ảnh chụp cảnh nơi chốn hay mặt nền.
+- **Kệ Chơi (SK-079):** sáu ảnh chụp cảnh nơi chốn. SK-079 bỏ ba món bẫy: sân xi măng, nền gạch lát (gốc ở bài này, không chỗ nào dùng lại) và mặt đường nhựa (dùng lại `tray_road` của bài một; mục gốc ở bài một không đổi).
+- **Màn giỏ (SK-079):** ảnh giỏ không trùng thẻ: "Alluvial soil" ô Học (dòng sông có bờ lở, `explore_erosion` bài sáu), "Red soil" hình vẽ nắm đất đỏ `q4_red`, "Sandy soil" ảnh từ `sandy_soil`. Không dùng ảnh `tray_red_soil` (là ảnh thẻ, đã năm chỗ) và hình ghép `explore_sandy` (có cả đất sét).
+- **Số chỗ dùng mỗi ảnh trong bài** (luật 7 tối đa ba chỗ; SK-079, dự kiến theo brief, chốt sau khi chạy `images check`):
+
+  | Ảnh (gốc) | Chỗ dùng trong bài | Số chỗ |
+  | --- | --- | --- |
+  | `da-bi-bao-mon-theo-thoi-gian/explore_erosion` sông lở bờ | ô Học, hình câu q3, giỏ | 3 |
+  | `sandy_soil` đất cát | từ `sandy_soil`, w3_sandy, giỏ | 3 |
+  | `q4_red` nắm đất đỏ | q4, giỏ | 2 |
+  | `nui-lua/tray_red_soil` ruộng đất đỏ | w3_red, ô Học, thẻ, từ `red_soil`, thẻ thưởng | 5 (quá ba từ trước SK-079, không do giỏ; chuyển SK-077) |
+  | `alluvial_soil` | từ, w3_rice, hình câu q2 | 3 |
+  | `khung-long/.../q2_rice`, `tray_coffee`, `tray_nile` | thẻ, q3 | 2 mỗi ảnh |
+  | `tray_casuarina`, `tray_desert` | thẻ, q1 | 2 mỗi ảnh |
 - **Hình gốc cho bài sau:** `tray_coffee`, `tray_casuarina` (bài mười câu w1); `q4_pale`, `q4_dark` (bài mười hai câu w1); `tray_desert` (bài mười ba thẻ câu q2).
-- **Màu:** Học: Cát và sét `vang_hoe`, Đất phù sa `cham`, Đất đỏ ba-dan `do_son`, Đất đen `gi_dong`. Chơi: ba nhóm cùng màu với ô Học tương ứng, nhóm bẫy `nau_dat`.
+- **Màu:** Học: Cát và sét `vang_hoe`, Đất phù sa `cham`, Đất đỏ ba-dan `do_son`, Đất đen `gi_dong`. Giỏ: ba giỏ cùng màu với ô Học tương ứng.
 
 ## Ghi chú cho dev
 
 - **Block và format:**
   - Học: `explore_groups` (`explore`, bốn nhóm), `word_list` (`new_words`, ba từ core: alluvial_soil, red_soil, sandy_soil).
-  - Chơi: `build_tray` (`tray`): ba chỗ, ba nhóm `required` (mỗi nhóm hai món), một nhóm `limit` (ba món), chín món.
+  - Chơi: `sort_into_groups` (`tray`, SK-079): ba giỏ cùng lúc (`tray_alluvial_group`, `tray_red_group`, `tray_sandy_group`), sáu thẻ (hai mỗi giỏ), không món bẫy; giỏ và thẻ có nhãn chữ EN/VI.
   - Khởi động: `single_choice` (w1, w3), `true_false` (w2, Sai). DOK 1. `recall_from.lesson`: `da-va-dat/dat-gom-nhung-gi` (w1, w2), `be-mat-trai-dat/nui-lua` (w3).
   - Quiz: `single_choice` (q1 ba lựa chọn, q4 bốn lựa chọn, q5 ba lựa chọn), `fill_blank_bank` (q2), `multi_choice` (q3, ba lựa chọn, hai đúng), `true_false` (q6 Đúng, `speaker: na`, `misconception: all_soil_is_same`).
 - **Id (SK-063):** giữ mọi id cũ (bài, câu, block, năm từ vựng). Thẻ `coffee_card` xoá; thẻ `red_soil_card` mới `id:` trống. Câu q1, q3, q4 giữ id, đổi chữ.
 - **`version` (tester SK-063 N1, 22/11):** `explore` 2, `tray` 2, q1 2, q3 2, q4 2 (soạn lại), q2 3 (gợi ý), q5 2 (gợi ý). w1, w2, w3, `new_words`, q6 giữ.
 - **`tts`:** chạy lại cho tên bài VI, Mục tiêu, ba ý chính, câu ô `explore_sandy`, các ví dụ ô đổi, ô `explore_black`, `messages.balanced`, câu q1, q3, q4 (cả lựa chọn, `feedback`), gợi ý q2, q5, hai câu ví dụ từ vựng, thẻ thưởng.
-- **Màn Chơi, ví dụ để kiểm:**
-  - Ruộng lúa đồng bằng, Đồi cà phê, Sa mạc có bụi cây nhỏ → `balanced`;
-  - Sân xi măng → `has_limited`;
-  - Ruộng xanh bên sông Nin, Ruộng lúa đồng bằng, Rừng phi lao (thiếu đất đỏ) → `missing.tray_red_group`; rồi chạm Ruộng vừa cày xới → `full`; bỏ Ruộng lúa đồng bằng, đặt Ruộng vừa cày xới → `balanced`.
+- **Màn Chơi, ví dụ để kiểm (`sort_into_groups`, SK-079):** mở màn → tự đọc `start`; Rừng phi lao vào giỏ "Đất phù sa" → thẻ trượt về kệ, hiện `feedback` "Look under the trees. What is the ground made of?"; sai lần hai → giỏ "Đất cát" sáng; Đồi cà phê vào "Đất đỏ ba-dan" → thẻ vào giỏ, đọc tên giỏ; xếp hết sáu thẻ → `done`, mũi tên sang Quiz.
+- **Nhãn dài:** "Green fields by the Nile", "Desert with small bushes" (thẻ Chơi). Nhờ tester xem trên iPhone bề rộng nhỏ nhất.
 - **Số từ EN trên một màn:** Học khoảng hai mươi chín (mục tiêu 7, hướng dẫn 3, bốn nhãn 8, câu dài nhất 10, ô Từ mới 6). Quiz nhiều chữ nhất: q4 (câu hỏi 8, bốn nhãn 12), q3 (câu hỏi 6, hướng dẫn 5, ba nhãn 11), q6 (mười chín).
 - **Từ EN có thể ngoài Starters/Movers:** alluvial soil, red soil, sandy soil, clay, silt, texture, loam, grassland, desert, Nile, Egypt, Mekong, delta, Brazil, India, Central Highlands, casuarina, crumbly, rotted, tarmac, cement, pumice, lava.
 - **Giọng đọc:** "ba-dan", "Bra-xin", "Ấn Độ", "Ai Cập", "sông Nin" trong chuỗi VI; EN "Mekong", "Nile", "Central Highlands". Chuỗi VI không có chữ số, không ký hiệu, không dấu "—".

@@ -8,6 +8,7 @@ est_minutes: 6
 sensitive: false
 archived: false
 ai_draft: true
+thinking_tool: cluster
 ---
 
 ## Tiêu đề
@@ -20,7 +21,7 @@ en: I can say why people are animals.
 vi: Em nói được vì sao con người cũng là động vật.
 > Trạng thái: **nháp do AI soạn (content-editor), chưa duyệt.** Ngày 17/11/2026. Ticket SK-049. Mọi dòng `id:` để trống; chạy `ids` sau `_topic.md`, trước bài 2.
 > Sườn: lesson 1 `humans-are-animals` (`docs/oak/human-body-parts.md`). Chỉ lấy mục tiêu, ý chính, từ khoá, misconception; câu, hình, ví dụ, câu quiz là bản viết mới. Không dùng "máu nóng", "đẻ con" làm dấu hiệu của động vật có vú.
-> Bài mở chủ đề. Sửa `humans_not_animals` ở ý chính ba, ô Mammals và ô People, nhóm People bắt buộc ở phần Chơi, câu q4 và câu q6 (gắn key).
+> Bài mở chủ đề. Sửa `humans_not_animals` ở ý chính ba, ô Mammals và ô People, phần Chơi (thẻ con người vào giỏ "Hair or fur" cùng mèo, trâu; SK-071 bước 2), câu q4 và câu q6 (gắn key).
 
 ## Ý chính
 1.en: Animals need food, water and air.
@@ -123,7 +124,7 @@ sentence.vi: Con vật cần thức ăn, nước và không khí.
 fact.en: Frogs can drink water through their skin.
 fact.vi: Loài ếch uống nước được qua lớp da của mình.
 > [CẦN KIỂM] Ếch không uống nước bằng miệng như mình, mà thấm nước qua da (nhất là vùng da bụng). Nguồn (đã mở 26/11): PBS Nature, "Frog Fact Sheet", https://www.pbs.org/wnet/nature/blog/frog-fact-sheet ("Their skin absorbs water so they don't need to drink water."); Smithsonian's National Zoo, "How to Care for Frogs", https://nationalzoo.si.edu/animals/news/how-care-frogs ("an area on their belly that allows them to absorb water … through their semi-permeable skin"). Nguồn nói "absorb"; "drink" là cách nói cho trẻ.
-> Ví dụ chung của thế giới (G5). Luật 7: ảnh con trâu uống nước bên suối, không thấy ếch. Ếch là món bẫy "không có lông" ở kệ Chơi: `fact` không trái (nói về da trơn thấm nước).
+> Ví dụ chung của thế giới (G5). Luật 7: ảnh con trâu uống nước bên suối, không thấy ếch. Ếch là thẻ giỏ "No hair or fur" ở Chơi (SK-071): `fact` không trái (nói về da trơn thấm nước), và khớp câu gợi ý thẻ ếch "Smooth and wet!".
 image.brief: Dùng lại hình `w1_buffalo` ở bài `khung-long/trai-dat-rat-lau-ve-truoc`. Từ khoá tìm ảnh (EN): water buffalo drinking stream horns
 image.alt.en: A water buffalo
 image.alt.vi: Con trâu
@@ -165,7 +166,7 @@ sentence.vi: Mèo, trâu và con người đều là động vật có vú.
 fact.en: Buffaloes have hair, but only a little.
 fact.vi: Con trâu có lông, nhưng chỉ lưa thưa thôi.
 > [CẦN KIỂM] Trâu nước có lông rất thưa (nên hay đầm bùn cho khỏi nắng, côn trùng). Nguồn (đã mở 26/11): Animal Diversity Web, "Bubalus bubalis", https://animaldiversity.org/accounts/Bubalus_bubalis/ ("Water buffalo have sparse hair that is long and ashy gray to black."); National Geographic, "Water buffalo", https://www.nationalgeographic.com/animals/mammals/w/water-buffalo/ ("…formidable mammals with sparse gray-black coats."; trang nói trâu rừng).
-> Ý bất ngờ: con trâu trông như không có lông vẫn là động vật có lông (dấu hiệu động vật có vú). Khớp kệ Chơi (trâu ở nhóm "Farm animal", có lông). Không nói bú sữa (câu q5, DOK 2). Không trùng `fact` thẻ tóc (tóc dài ra mỗi ngày). Luật 7: ảnh bàn tay vuốt mèo, không thấy trâu.
+> Ý bất ngờ: con trâu trông như không có lông vẫn là động vật có lông (dấu hiệu động vật có vú). Khớp Chơi (thẻ trâu vào giỏ "Hair or fur"; câu gợi ý thẻ trâu "Look closely at its back and tail.", SK-071). Không nói bú sữa (câu q5, DOK 2). Không trùng `fact` thẻ tóc (tóc dài ra mỗi ngày). Luật 7: ảnh bàn tay vuốt mèo, không thấy trâu.
 image.brief: [ảnh] Bàn tay người (ưu tiên tay trẻ em) vuốt nhẹ lưng một con mèo đang nằm, chụp gần, chỉ thấy bàn tay, cổ tay và con mèo, rõ bộ lông; không thấy mặt người, không vòng cổ có chữ, không có chữ. Ảnh ngang có khoảng trống quanh con mèo (dùng ở ô Học và thẻ từ 2:1). Từ khoá tìm ảnh (EN): hand stroking cat; child hand petting cat
 image.alt.en: A hand stroking a cat
 image.alt.vi: Bàn tay vuốt lưng con mèo
@@ -209,76 +210,51 @@ term_keys: human, feature
 
 ## Chơi
 
-> Bé chọn ba loài động vật có lông hoặc có tóc; kệ có thú cưng (mèo, chó), vật nuôi trong chuồng (trâu) và con người. Đạt khi khay có đủ ba loài có lông hay tóc, không cần mỗi nhóm một món (`fill_no_limit`, SK-072); con không có lông, không có tóc bị từ chối, không lên khay.
-> Trước SK-072, nhóm People bắt buộc: muốn đạt, bé phải đặt con người cạnh mèo và trâu (sửa `humans_not_animals`). Nay không bắt buộc nữa (xem ghi chú ở khối `tray`). Món bẫy là con vật bé quen nhưng không có lông hay tóc (cá chép, ếch, thằn lằn); không có con chim (chữ "lông" trong tiếng Việt). Bảy món, cả kệ ảnh chụp.
+> Xếp vào giỏ (`sort_into_groups`, SK-071 bước 2, 29/11, nháp AI; chế độ từng giỏ một): hai giỏ theo thứ phủ bên ngoài cơ thể, "Hair or fur" · "Có lông hay tóc" (con người, con mèo, con trâu) và "No hair" · "Không có lông" (con ếch, thằn lằn; tên rút gọn 29/11 chiều). Năm thẻ, ba và hai. Thẻ sai không vào giỏ; xếp hết năm thẻ là xong.
+> **Lấy lại ý `humans_not_animals` (ý chính ba; SK-072 làm mất):** giỏ đầu chỉ đóng khi thẻ con người đã vào cùng giỏ với mèo và trâu; `done` nói "We are mammals, too!".
+> **Lệch luật "mỗi nhóm `required` một giỏ" (PM chốt qua đêm, Duy xem lại):** ba nhóm cũ "Pet / Farm animal / People" chia theo nơi nuôi, không phải ý của bài. Ý chính hai, ba (con vật giống nhau thì chung nhóm; con người là động vật có vú) nằm ở ranh giới với nhóm `limit` cũ "No hair or fur", nên nhóm đó **thành giỏ thật**, ba nhóm cũ gộp thành giỏ "Hair or fur". Mọi thẻ có giỏ, không có món bẫy. Vẫn không có con chim (tiếng Việt gọi lông vũ cũng là "lông").
+> Ảnh giỏ "Hair or fur" là con chó (`explore_pets`; thẻ chó cũ thành ảnh giỏ), khác loài với mèo, trâu, con người. Ảnh giỏ "No hair or fur" là cá vàng (`tray_goldfish`, lựa chọn sai của câu q3), khác loài với ếch, thằn lằn; vì vậy thẻ cá chép bỏ (cá chép và cá vàng trông giống nhau). Ô Học không có ảnh giỏ hợp lệ: mèo (ô Mammals) cùng loài thẻ mèo; trâu (ô Needs) và bạn nhỏ (ô People) là thẻ; gà (ô Groups) có lông vũ.
+> Thứ tự giỏ: "Hair or fur" trước (lông, tóc dễ thấy; đúng ý của bài); "No hair or fur" là giỏ cuối.
 
 ### tray
 id: e77c4a9b-d479-40b8-a642-5dfee179287e
-type: build_tray
+type: sort_into_groups
 version: 1
-prompt.en: Pick three animals with hair or fur
-prompt.vi: Chọn ba loài động vật có lông hoặc có tóc
-capacity: 3
-success_when: fill_no_limit
-messages.start.en: Pick three. People have hair, too!
-messages.start.vi: Em chọn ba loài nhé. Con người cũng có tóc đó!
-messages.balanced.en: Great! They are all mammals, like you.
-messages.balanced.vi: Tuyệt! Cả ba đều là động vật có vú, giống em.
-messages.has_limited.en: That one has no hair or fur.
-messages.has_limited.vi: Con này không có lông, cũng không có tóc.
-> Lời nhắn `has_limited` đúng với cả ba món bẫy (cá chép có vảy, ếch da trơn, thằn lằn có vảy).
-> SK-072: bỏ `messages.full`, `messages.missing.*` (cả câu `missing.tray_people` "People are mammals, too."). `start` cũ "Find a pet, a farm animal and people." nêu ba nhóm, đã đổi; câu mới nhắc con người cũng có tóc, để bé nghĩ tới món con người mà không bắt buộc. `balanced` "like you" đúng với mọi khay ba loài có lông, tóc nên giữ.
-> **SK-072, Chơi mất ý chính:** nhóm People không còn bắt buộc. Bé chọn mèo, chó, trâu vẫn đạt mà không đặt con người vào khay, nên Chơi không còn sửa `humans_not_animals` (ý chính ba). Ý này vẫn có ở ô Học Mammals, People, câu q4, q6 và lời `balanced` "like you". Chờ SK-071 (xếp vào giỏ).
+prompt.en: Put each animal in its basket.
+prompt.vi: Em xếp mỗi loài động vật vào đúng giỏ nhé.
+messages.start.en: Look closely. Does it have hair or fur?
+messages.start.vi: Em nhìn kỹ nhé. Nó có lông hay có tóc không?
+messages.done.en: Great! People have hair. We are mammals, too!
+messages.done.vi: Tuyệt! Con người có tóc. Chúng mình cũng là động vật có vú!
+> `prompt` sáu từ, `start` tám từ, `done` tám từ EN. `prompt` gọi cả con người là "animal" (ý chính ba). `done` nói lại ý chính ba, đúng với cả bộ thẻ. Lời `balanced`, `has_limited` cũ bỏ (khay SK-072).
 
-#### group tray_pet
-label.en: Pet
-label.vi: Thú cưng
+#### group tray_hair
+label.en: Hair or fur
+label.vi: Có lông hay tóc
 color: vang_hoe
-role: required
-
-#### group tray_farm
-label.en: Farm animal
-label.vi: Vật nuôi trong chuồng
-color: gi_dong
-role: required
-
-#### group tray_people
-label.en: People
-label.vi: Loài người
-color: cham
-role: required
-> Nhãn VI nhóm là "Loài người" để không đọc trùng nhãn món `tray_person` "Con người" trên cùng màn (tester 17/11 mục n9).
+image.brief: Dùng lại hình `explore_pets` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): yellow dog lying porch Vietnam
+image.alt.en: A dog lying on the floor
+image.alt.vi: Chú chó nằm trên sàn nhà
 
 #### group tray_no_hair
-label.en: No hair or fur
-label.vi: Không có lông hay tóc
-color: do_son
-role: limit
+label.en: No hair
+label.vi: Không có lông
+color: cham
+image.brief: Dùng lại hình `tray_goldfish` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): goldfish aquarium plants side view
+image.alt.en: A goldfish in a tank
+image.alt.vi: Cá vàng trong bể
+> **Sửa 29/11 chiều** (tester SK-071 "Lô nội dung 2" mục c): tên cũ "No hair or fur" (bốn từ EN) · "Không lông, không tóc" (hai mươi mốt ký tự) quá quy ước. Tên mới "No hair" · "Không có lông": hai từ EN, VI mười ba ký tự, vẫn là mặt phủ định của giỏ đầu "Hair or fur" · "Có lông hay tóc" (giỏ đầu đã nói "tóc", nên bé hiểu "lông" ở giỏ hai gồm cả tóc). Giỏ phủ định vẫn là giỏ cuối. Cần sinh lại clip nhãn giỏ EN và VI.
+> (Lượt trước: tên VI "Không lông, không tóc" thay nhãn nhóm cũ "Không có lông hay tóc".) Màu `cham` thay `do_son` của nhóm `limit` cũ: giỏ thật, không phải món sai.
 
 #### item tray_cat
 label.en: Cat
 label.vi: Con mèo
-group: tray_pet
+group: tray_hair
 image.brief: Dùng lại hình `w3_cat` ở bài `khung-long/khung-long-la-gi`. Từ khoá tìm ảnh (EN): tabby cat on step side view
 image.alt.en: A cat on a step
 image.alt.vi: Con mèo trên bậc thềm
-
-#### item tray_carp
-label.en: Carp
-label.vi: Cá chép
-group: tray_no_hair
-image.brief: Dùng lại hình `explore_fish` ở bài `goi-ten-va-nhom-dong-vat/ca-va-luong-cu`. Từ khoá tìm ảnh (EN): common carp swimming underwater side view
-image.alt.en: A carp swimming
-image.alt.vi: Con cá chép đang bơi
-
-#### item tray_buffalo
-label.en: Buffalo
-label.vi: Con trâu
-group: tray_farm
-image.brief: Dùng lại hình `w1_buffalo` ở bài `khung-long/trai-dat-rat-lau-ve-truoc`. Từ khoá tìm ảnh (EN): water buffalo drinking stream horns
-image.alt.en: A water buffalo
-image.alt.vi: Con trâu
-> `alt` riêng như câu w2.
+feedback.en: Look at its body. Soft and fluffy?
+feedback.vi: Em nhìn thân con mèo. Mềm và xù chứ?
 
 #### item tray_frog
 label.en: Frog
@@ -287,22 +263,29 @@ group: tray_no_hair
 image.brief: Dùng lại hình `q4_frog` ở bài `khung-long/khung-long-la-gi`. Từ khoá tìm ảnh (EN): rice field frog Hoplobatrachus front view
 image.alt.en: A frog seen from the front
 image.alt.vi: Con ếch nhìn từ phía trước
+feedback.en: Look at its skin. Smooth and wet!
+feedback.vi: Em nhìn da của nó nhé. Da trơn và ướt!
+
+#### item tray_buffalo
+label.en: Buffalo
+label.vi: Con trâu
+group: tray_hair
+image.brief: Dùng lại hình `w1_buffalo` ở bài `khung-long/trai-dat-rat-lau-ve-truoc`. Từ khoá tìm ảnh (EN): water buffalo drinking stream horns
+image.alt.en: A water buffalo
+image.alt.vi: Con trâu
+feedback.en: Look closely at its back and tail.
+feedback.vi: Em nhìn kỹ lưng và đuôi con trâu nhé.
+> `alt` riêng như câu w2. Câu gợi ý dựa vào `fact` ô Mammals (trâu có lông thưa).
 
 #### item tray_person
 label.en: Person
 label.vi: Con người
-group: tray_people
+group: tray_hair
 image.brief: Dùng lại hình `explore_humans`. Từ khoá tìm ảnh (EN): child seen from behind
 image.alt.en: A child seen from behind
 image.alt.vi: Một bạn nhỏ nhìn từ phía sau
-
-#### item tray_dog
-label.en: Dog
-label.vi: Con chó
-group: tray_pet
-image.brief: Dùng lại hình `explore_pets` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): yellow dog lying porch Vietnam
-image.alt.en: A dog lying on the floor
-image.alt.vi: Chú chó nằm trên sàn nhà
+feedback.en: Touch your own head. What grows there?
+feedback.vi: Em sờ lên đầu mình xem. Trên đó mọc gì nhỉ?
 
 #### item tray_lizard
 label.en: Lizard
@@ -311,6 +294,10 @@ group: tray_no_hair
 image.brief: Dùng lại hình `w3_lizard` ở bài `khung-long/khung-long-la-gi`. Từ khoá tìm ảnh (EN): common sun skink Eutropis multifasciata on rock
 image.alt.en: A lizard on a rock
 image.alt.vi: Con thằn lằn trên hòn đá
+feedback.en: Look closely. Do you see tiny scales?
+feedback.vi: Em nhìn kỹ nhé. Em thấy vảy nhỏ chứ?
+> `feedback` sáu tới bảy từ EN, chỉ chỗ cần nhìn (thân, da, lưng và đuôi, đầu mình), không chứa chữ của tên giỏ đúng ở EN lẫn VI ("hair", "fur", "no"; "có", "lông", "tóc", "không"). Hai thẻ giỏ cuối (ếch, thằn lằn) là hai thẻ bé có thể chạm sai khi giỏ "Hair or fur" đang mở: câu gợi ý trỏ vào da trơn, vảy. Ba thẻ giỏ đầu không bao giờ sai ở chế độ từng giỏ một; câu của chúng dùng khi Discoverer hay chế độ khác cần.
+> Bỏ thẻ `tray_carp` (dùng lại `explore_fish`, không bài nào trỏ khoá này của bài này) và `tray_dog` (ảnh thành ảnh giỏ `tray_hair`). Đã grep cả `content/`.
 
 ## Quiz
 
@@ -341,7 +328,7 @@ feedback.en: A rubber duck is a bath toy.
 feedback.vi: Vịt cao su là đồ chơi lúc em tắm.
 label.en: rubber duck
 label.vi: vịt cao su
-image.brief: Dùng lại hình `tray_rubber_duck` ở bài `goi-ten-va-nhom-dong-vat/co-the-cac-con-vat`. Từ khoá tìm ảnh (EN): yellow rubber duck side view
+image.brief: [ảnh] Một con vịt cao su màu vàng đặt trên thành chậu nước hoặc nền trơn, nhìn nghiêng; không có nhãn hiệu, không có chữ in trên vịt, không có tay người. Hình gốc từ 29/11: món `tray_rubber_duck` của *Gọi tên và nhóm động vật* bài năm đã bỏ, brief gốc chuyển về đây. Từ khoá tìm ảnh (EN): yellow rubber duck side view
 image.alt.en: A yellow rubber duck
 image.alt.vi: Con vịt cao su màu vàng
 
@@ -359,7 +346,7 @@ feedback.en: A stool is for people to sit on.
 feedback.vi: Ghế đẩu là chỗ để người ngồi.
 label.en: stool
 label.vi: ghế đẩu
-image.brief: Dùng lại hình `tray_stool` ở bài `goi-ten-va-nhom-dong-vat/co-the-cac-con-vat`. Từ khoá tìm ảnh (EN): wooden stool four legs floor
+image.brief: [ảnh] Một chiếc ghế đẩu gỗ chân cao trên nền tối, chụp chéo thấy rõ ba chân (chân thứ tư khuất phía sau); không có người, không có nhãn hiệu, không có chữ. Hình gốc từ 29/11: món `tray_stool` của *Gọi tên và nhóm động vật* bài năm đã bỏ, brief gốc chuyển về đây; bài hai dùng lại. Từ khoá tìm ảnh (EN): wooden stool four legs floor
 image.alt.en: A wooden stool
 image.alt.vi: Chiếc ghế đẩu gỗ
 
@@ -389,46 +376,48 @@ id: 3997e9f8-2369-476b-a19c-784de1ab8f20
 format: single_choice
 version: 1
 dok: 1
-prompt.en: Which animal has hair or fur, like you?
-prompt.vi: Con nào có lông hoặc có tóc, giống em?
+prompt.en: Which feature do all birds have?
+prompt.vi: Loài chim nào cũng có đặc điểm gì?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
 image.alt.en: A bamboo fence in a garden
 image.alt.vi: Hàng rào tre trước khu vườn
-hint.en: Look at what covers each animal.
-hint.vi: Em nhìn kỹ thứ phủ bên ngoài mỗi con vật nhé.
-explanation_correct.en: Yes! A rabbit is a mammal, like you.
-explanation_correct.vi: Đúng rồi! Con thỏ là động vật có vú, giống em.
-explanation_wrong.en: The answer is the rabbit. It has soft fur.
-explanation_wrong.vi: Đáp án là con thỏ. Thỏ có bộ lông mềm.
-> DOK 1: nhớ lại ví dụ ô Mammals ("a cat has soft fur", "you have hair on your head"; từ SK-070 lô 2 không còn được đọc: ảnh ô Mammals thấy bàn tay vuốt lông mèo, `fact` ô đó nói trâu cũng có lông) và nhìn hình. Không đặt con chim (tiếng Việt gọi lông gà cũng là "lông").
+hint.en: Think of the hen and her chicks.
+hint.vi: Em nhớ lại gà mẹ và gà con nhé.
+explanation_correct.en: Yes! Feathers put birds in one group.
+explanation_correct.vi: Đúng rồi! Có lông vũ thì chim xếp chung một nhóm.
+explanation_wrong.en: The answer is feathers. Only birds have them.
+explanation_wrong.vi: Đáp án là lông vũ. Chỉ loài chim có lông vũ.
+> **E2 29/11 tối (SK-082 danh sách Quiz Explorer, #6 1·q3):** câu cũ "Which animal has hair or fur, like you?" (ý 1.3, đã hỏi năm lần) thay bằng câu hỏi ý chính hai (1.2, chưa hỏi), có từ `core` "feature". Cùng ô, cùng format SC, cùng DOK 1; `## Lộ trình` không khoá ô này. Câu thay, giữ `id` cũ của ô (gắn lại 29/11 đêm), cần `tts` `prompt`, `hint`, giải thích, nhãn và `feedback` ba lựa chọn.
+> DOK 1: nhớ lại ô Groups (câu chính "Animals with the same features form groups.", `fact` "Only birds have feathers today.", ảnh gà mẹ gà con). Ba lựa chọn là ba đặc điểm của ba nhóm ở ô Groups và ở Chơi; không đặt "fur" · "lông" cạnh "feathers" · "lông vũ" (tiếng Việt dễ lẫn). Ba hình dùng lại, đều ảnh chụp; mỗi hình là một con vật có đặc điểm đó, nhãn là tên đặc điểm. Đáp án đúng vẫn ở chỗ ba trong file.
 
-#### option q3_goldfish
+#### option q3_fins
 correct: false
-feedback.en: A goldfish has smooth scales and fins.
-feedback.vi: Cá vàng có vảy trơn và có vây.
-label.en: goldfish
-label.vi: cá vàng
-image.brief: Dùng lại hình `tray_goldfish` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): goldfish aquarium plants side view
-image.alt.en: A goldfish in a tank
-image.alt.vi: Cá vàng trong bể
+feedback.en: Fins help a fish swim.
+feedback.vi: Vây giúp con cá bơi.
+label.en: fins
+label.vi: vây
+image.brief: Dùng lại hình `explore_fish` ở bài `goi-ten-va-nhom-dong-vat/ca-va-luong-cu`. Từ khoá tìm ảnh (EN): common carp swimming underwater side view
+image.alt.en: A carp swimming
+image.alt.vi: Con cá chép đang bơi
 
-#### option q3_frog
+#### option q3_scales
 correct: false
-feedback.en: A frog has smooth, wet skin.
-feedback.vi: Con ếch có da trơn và ướt.
-label.en: frog
-label.vi: con ếch
-image.brief: Dùng lại hình `q4_frog` ở bài `khung-long/khung-long-la-gi`. Từ khoá tìm ảnh (EN): rice field frog Hoplobatrachus front view
-image.alt.en: A frog seen from the front
-image.alt.vi: Con ếch nhìn từ phía trước
+feedback.en: A lizard has dry, tiny scales.
+feedback.vi: Thằn lằn có vảy nhỏ và khô.
+label.en: scales
+label.vi: vảy
+image.brief: Dùng lại hình `w3_lizard` ở bài `khung-long/khung-long-la-gi`. Từ khoá tìm ảnh (EN): common sun skink Eutropis multifasciata on rock
+image.alt.en: A lizard on a rock
+image.alt.vi: Con thằn lằn trên hòn đá
 
-#### option q3_rabbit
+#### option q3_feathers
 correct: true
-label.en: rabbit
-label.vi: con thỏ
-image.brief: Dùng lại hình `explore_fur` ở bài `goi-ten-va-nhom-dong-vat/dong-vat-co-vu`. Từ khoá tìm ảnh (EN): white rabbit sitting grass
-image.alt.en: A white rabbit on the grass
-image.alt.vi: Con thỏ trắng trên cỏ
+label.en: feathers
+label.vi: lông vũ
+image.brief: Dùng lại hình `w3_hen` ở bài `khung-long/khung-long-la-gi`. Từ khoá tìm ảnh (EN): brown hen standing farmyard side view
+image.alt.en: A hen in a yard
+image.alt.vi: Con gà mái trong sân
+> Ảnh gà mái (không dùng ảnh gà mẹ gà con của ô Groups để câu không thành "chạm lại đúng hình vừa xem"). Gà mái cũng là lựa chọn sai ở câu q4 (bẫy "hai chân giống em"); hai câu hỏi hai việc khác nhau (q3 đặc điểm của chim, q4 nhóm động vật có vú).
 
 ### q4
 id: dad386fa-b341-4db2-b150-b0c8fd4f56ff
@@ -517,7 +506,7 @@ explanation_wrong.en: This is false. People are mammals, a group of animals.
 explanation_wrong.vi: Câu này sai. Con người là động vật có vú, một nhóm động vật.
 feedback_true.en: Babies have hair and drink milk, like kittens.
 feedback_true.vi: Em bé có tóc và bú sữa mẹ, giống mèo con.
-> Câu misconception (`humans_not_animals`), bằng hình, DOK 2: bé còn nghĩ "con người là một nhóm riêng" sẽ chạm gật đầu. Câu chỉ kiểm một việc: con người có ở trong các nhóm động vật không. Khác câu q6 của chủ đề số một.
+> Câu misconception (`humans_not_animals`), bằng hình, DOK 2: bé còn nghĩ "con người là một nhóm riêng" sẽ chạm ngón cái lên. Câu chỉ kiểm một việc: con người có ở trong các nhóm động vật không. Khác câu q6 của chủ đề số một.
 > Hình là bàn tay em bé, không có con vật cạnh bên, không đẩy bé về phía nào. `explanation_correct` đứng một mình được: "People and animals are different groups." → "People are animals, too. We are mammals.".
 
 ## Từ vựng
@@ -591,16 +580,27 @@ image.alt.vi: Mái tóc của bạn nhỏ, nhìn từ phía sau
 - **Loại hình:** Học, kệ Chơi, quiz và từ là ảnh chụp thật; riêng từ `hair` và thẻ `hair_card` là hình vẽ (không có ảnh hợp lệ). Cả kệ Chơi là ảnh chụp. Người trong ảnh chỉ thấy bàn tay, cổ tay; không thấy mặt (SK-033).
 - **Ảnh mới (hai):** `explore_humans` (một bạn nhỏ nhìn từ phía sau, không thấy mặt; dùng ở ô Học, món Chơi vuông, hình câu q2 khung 4:3, thẻ từ 2:1), `explore_mammals` (bàn tay vuốt lưng con mèo; ô Học và thẻ từ 2:1). Hai ảnh là hình gốc của chủ đề: giữ đúng key.
 - **Hình vẽ mới (một):** `hair` (đầu và vai bạn nhỏ từ phía sau, mái tóc đen ngắn; cùng nét, nền kem với `w1_eye`, `w1_ear` của *Não bộ và giác quan* bài một). Dùng ở thẻ từ 2:1 và thẻ thưởng vuông.
-- **Hình dùng lại:** *Gọi tên và nhóm động vật*: `w1` hàng rào tre (hình câu w2, q1, q3, q4), `explore_pets` chó (w1, q4, món Chơi), `explore_animals` gà mẹ gà con (ô Groups), `q4` mèo con (q5), `tray_goldfish` (q3), `explore_big_small` voi (w2), `explore_fur` thỏ (q3, từ `feature`), `explore_people` tay em bé (q6), `explore_fish` cá chép (q4, món Chơi), `tray_rubber_duck`, `tray_stool` (q1). *Khủng long*: `w1_buffalo` trâu (`alt` riêng; ô Needs, w2, món Chơi), `w3_cat` (món Chơi), `w3_hen` (q4), `w3_lizard` (món Chơi), `q4_frog` (q3, món Chơi). *Hô hấp*: `w1_water` cốc nước (q1).
+- **Hình dùng lại:** *Gọi tên và nhóm động vật*: `w1` hàng rào tre (hình câu w2, q1, q3, q4), `explore_pets` chó (w1, q4, món Chơi), `explore_animals` gà mẹ gà con (ô Groups), `q4` mèo con (q5), `tray_goldfish` (q3), `explore_big_small` voi (w2), `explore_fur` thỏ (q3, từ `feature`), `explore_people` tay em bé (q6), `explore_fish` cá chép (q4, món Chơi). *Khoá đã bỏ ở bài năm* (29/11, sửa `image_reuse_target_missing`): vịt cao su, ghế đẩu nay là **hình gốc ở bài này** (`q1_duck`, `q1_stool`, brief đầy đủ); designer chuyển hai mục chọn ảnh `tray.tray_rubber_duck`, `tray.tray_stool` của `goi-ten-va-nhom-dong-vat/co-the-cac-con-vat` sang `q1.q1_duck`, `q1.q1_stool` của bài này. *Khủng long*: `w1_buffalo` trâu (`alt` riêng; ô Needs, w2, món Chơi), `w3_cat` (món Chơi), `w3_hen` (q4), `w3_lizard` (món Chơi), `q4_frog` (q3, món Chơi). *Hô hấp*: `w1_water` cốc nước (q1).
 - **Một ảnh, nhiều khung:** `explore_humans` ở khung ô Học, vuông, 4:3, 2:1; `explore_mammals` ở ô Học và 2:1; `explore_fur` ở thẻ ba lựa chọn 5:2 và thẻ từ 2:1; `explore_pets`, `explore_fish` ở 5:2 và vuông. Làm mục `crop` riêng cho từng khung khi cần.
 - **Ảnh khó:** đôi bàn tay bạn nhỏ bưng bát cơm không lộ mặt (tìm ảnh chụp từ trên xuống mâm cơm); bàn tay vuốt mèo không lộ mặt, mèo không đeo vòng có chữ.
 - **Kiểm thêm:** ảnh `w1_buffalo` có cảnh trâu cúi uống nước bên suối không (ví dụ bắt buộc ô Needs). Nếu không, báo phiên chính để đổi ví dụ thành "a buffalo needs water".
-- **Màu:** Học: Needs `nau_dat`, Groups `cham`, Mammals `vang_hoe`, People `gi_dong`. Chơi: Thú cưng `vang_hoe`, Vật nuôi trong chuồng `gi_dong`, Loài người `cham`, Không có lông hay tóc `do_son`.
+- **Màu:** Học: Needs `nau_dat`, Groups `cham`, Mammals `vang_hoe`, People `gi_dong`. Chơi (giỏ, SK-071): Có lông hay tóc `vang_hoe`, Không có lông `cham`.
+- **Chơi từ SK-071 bước 2 (29/11, nháp AI):** hai giỏ. Giỏ "Hair or fur" là ảnh chó `explore_pets` (thấy rõ bộ lông); thẻ con người, mèo, trâu. Giỏ "No hair or fur" là ảnh cá vàng `tray_goldfish` (thấy vảy, vây); thẻ ếch, thằn lằn. Thẻ cá chép bỏ (giống cá vàng), thẻ chó thành ảnh giỏ. Không cần ảnh mới. Mục chọn ảnh (designer): `tray.tray_dog` → `tray.tray_hair` (cùng ảnh, cùng crop vuông); thêm `tray.tray_no_hair` (`same_as` `tray_goldfish` của `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`, crop vuông); bỏ `tray.tray_carp` nếu không còn chỗ trỏ.
+- **Số chỗ dùng mỗi ảnh (luật 7, sau SK-071; chốt sau `images check`):**
+
+  | Ảnh | Chỗ dùng | Số chỗ |
+  | --- | --- | --- |
+  | `explore_pets` chó | w1, q4_dog, giỏ "Hair or fur" | 3 |
+  | `tray_goldfish` cá vàng | q3_goldfish, giỏ "No hair" | 2 |
+  | `w1_buffalo` trâu | ô Needs, w2_buffalo, thẻ | 3 |
+  | `q4_frog` ếch | q3_frog, thẻ | 2 |
+  | `explore_fish` cá chép | q4_carp | 1 (trước 2) |
+  | `explore_humans` bạn nhỏ | ô People, q2, thẻ, từ `human` | 4 (có từ trước, không do giỏ; SK-077) |
 
 ## Ghi chú cho dev
 
-- **Block và format:** Học `explore_groups` bốn nhóm + `word_list` (human, feature). Chơi `build_tray` ba chỗ, ba nhóm `required`, một nhóm `limit`, bảy món. Khởi động `true_false` (w1 Sai), `single_choice` (w2, hai lựa chọn). Quiz `single_choice` (q1, q3, q4; ba lựa chọn), `true_false` (q2 Đúng, q5 Đúng, q6 Sai). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`humans_not_animals`). Không có `labels` ở câu `true_false`.
+- **Block và format:** Học `explore_groups` bốn nhóm + `word_list` (human, feature). Chơi `sort_into_groups` (SK-071 bước 2, từng giỏ một): hai giỏ (`tray_hair`, `tray_no_hair`, theo thứ tự mở), năm thẻ (ba, hai), không món bẫy. Khởi động `true_false` (w1 Sai), `single_choice` (w2, hai lựa chọn). Quiz `single_choice` (q1, q3, q4; ba lựa chọn), `true_false` (q2 Đúng, q5 Đúng, q6 Sai). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`humans_not_animals`). Không có `labels` ở câu `true_false`.
 - **Vị trí đáp án:** app xáo lựa chọn (SK-047). Thứ tự trong file theo bảng ở `_topic.md`: w2 chỗ một (trên hai), q1 chỗ hai, q3 chỗ ba, q4 chỗ một.
-- **Màn Chơi, ví dụ để kiểm (`fill_no_limit`, SK-072):** Con mèo, Con trâu, Con người → `balanced`; Con mèo, Con chó, Con trâu → `balanced` (không cần con người); Con chó, Con người → `start`; kéo Cá chép, Con ếch hay Thằn lằn vào khay → bị từ chối, đọc `has_limited`, khay không đổi.
+- **Màn Chơi, ví dụ để kiểm (`sort_into_groups`, từng giỏ một):** mở màn đọc `prompt`, `messages.start`; giỏ "Hair or fur" mở trước. Chạm Con ếch → thẻ lắc, về kệ, đọc "Look at its skin. Smooth and wet!". Chạm Con người → vào giỏ. Xếp đủ Con người, Con mèo, Con trâu → giỏ đóng, khen giỏ, giỏ "No hair" mở. Chạm Con ếch, Thằn lằn → vào giỏ (giỏ cuối, không thể sai) → `messages.done` "Great! People have hair. We are mammals, too!", mũi tên sang Quiz.
 - **Khởi động trỏ sang chủ đề khác:** w1 → `goi-ten-va-nhom-dong-vat/dong-vat-co-vu`, w2 → `goi-ten-va-nhom-dong-vat/co-the-cac-con-vat` (hai bài đã có id).
 - **Từ EN có thể ngoài Starters/Movers:** human, feature, mammal, mammals, features, form groups, trunk, fins, feathers, scales, puppies, kittens, buffalo, buffaloes, carp, lizard, goldfish, stream, rice grains. Nghe thử giọng EN đọc "buffaloes", "mammals", "features".

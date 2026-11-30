@@ -272,59 +272,51 @@ term_keys: insect, breathing_holes, skin
 
 ## Chơi
 
-> Bé chọn ba con vật thở theo ba cách khác nhau: một con thở bằng mang, một con thở qua da ẩm, một con thở qua lỗ thở. Đạt khi đủ ba nhóm và không chọn con nào chỉ thở bằng phổi. Chạm hình đã chọn để bỏ ra.
-> Trò chơi dùng ngay ba ô Học đầu. Hai món bẫy (cá voi, rùa biển) sống dưới nước như con thở bằng mang, nhưng thở không khí bằng phổi: bé phải nghĩ "con này thở bằng gì", không chọn theo chỗ sống. Bẫy nhắm ý sai "con nào sống dưới nước cũng thở bằng mang" (không làm key riêng; thẻ cá voi bài một đã nói ngược ý này). Con cua đứng trên bùn ở nhóm Mang là chiều ngược lại: sống cả trên cạn mà vẫn thở bằng mang.
-> Nhãn nhóm `limit` "Only lungs" · "Chỉ thở bằng phổi" gọi tên loại, không gọi tên món bẫy. Không dùng dạng "Not lungs" · "Không có phổi" như các bài trước, vì ếch (nhóm bắt buộc) cũng có phổi.
-> Kệ tám món, toàn ảnh chụp, đều là hình gốc ở bài khác (không cần ảnh mới). App xáo kệ mỗi lượt học.
+> Xếp vào ba giỏ cùng lúc (`sort_into_groups`, SK-079, 29/11, nháp AI; thay khay `build_tray` đã bỏ ở SK-078). Bé xếp năm con vật vào ba giỏ theo cách thở: mang (cá vàng, cua), da ẩm (giun đất), lỗ thở nhỏ (kiến, châu chấu). Thẻ sai không vào giỏ; xếp hết năm thẻ là xong. Trò chơi dùng ngay ba ô Học đầu. Con cua đứng trên bùn ở giỏ Mang: sống cả trên cạn mà vẫn thở bằng mang.
+> **Bỏ hai món bẫy** (cá voi, rùa biển; nhóm `limit` "Only lungs"), theo luật giỏ: không món bẫy, không nhóm `limit` (SK-071 Quyết định 2, SK-079 mục B). Ý của bẫy cũ ("con nào sống dưới nước cũng thở bằng mang" là sai) đã có ở Quiz: câu q3 có rùa biển là lựa chọn sai, ô Học "Oxygen for all" có cá voi thở bằng phổi. Không đề xuất câu mới. Không thêm giỏ Phổi vì ếch thở cả bằng phổi lẫn qua da (một thẻ thuộc hai giỏ; bảng rà SK-079).
+> **Lệch bảng rà (PM chốt qua đêm, Duy xem lại):** bảng rà đề xuất 2·2·2; bài này còn **2·1·2, năm thẻ**. Lý do: ảnh ô Học "Wet skin" (ếch da bóng) và "Tiny holes" (sâu bướm) đã dùng ba chỗ mỗi ảnh trong bài (ô Học, một câu Quiz, một từ vựng), không làm ảnh giỏ được. Giỏ "Wet skin" vì vậy lấy ảnh con ếch trên lá sen, trước là thẻ "Frog" (ếch là ví dụ chính của ô Da ẩm), và bỏ thẻ ếch. Bé phải tự nối giun đất với ếch: cả hai thở qua làn da ẩm (ví dụ ba ô Da ẩm). Không có con vật thở qua da thứ hai có ảnh sẵn và quen với bé.
+> Ảnh giỏ: "Gills" là ô Học (cận cảnh mang cá, không phải thẻ); "Wet skin" là ếch trên lá sen; "Tiny holes" là con bướm (côn trùng, khác loài với hai thẻ kiến, châu chấu; dùng lại ảnh của *Não bộ* bài ba). Cả giỏ và thẻ là ảnh chụp có sẵn, không cần ảnh mới.
+> App xáo kệ mỗi lượt học.
 
 ### tray
 id: d9a91ba6-6ba4-407d-b932-87f2c3c8fa62
-type: build_tray
+type: sort_into_groups
 version: 1
-prompt.en: Pick three animals that breathe in different ways
-prompt.vi: Chọn ba con vật thở theo ba cách khác nhau
-capacity: 3
-success_when: all_required_and_no_limit
-messages.start.en: Find one animal for each way to breathe.
-messages.start.vi: Em tìm cho mỗi cách thở một con vật nhé.
-messages.full.en: No more room! Tap one to take it off.
-messages.full.vi: Hết chỗ rồi! Em chạm vào để bỏ ra nhé.
-messages.balanced.en: Great! Three animals, three ways to take in oxygen.
-messages.balanced.vi: Tuyệt! Ba con vật, ba cách lấy khí ô-xi.
-messages.has_limited.en: That animal breathes air with lungs, like you.
-messages.has_limited.vi: Con này thở không khí bằng phổi, giống em.
-messages.missing.tray_gills.en: You still need an animal with gills.
-messages.missing.tray_gills.vi: Em còn thiếu một con thở bằng mang.
-messages.missing.tray_skin.en: You still need an animal that breathes through skin.
-messages.missing.tray_skin.vi: Em còn thiếu một con thở qua da.
-messages.missing.tray_holes.en: You still need an animal with breathing holes.
-messages.missing.tray_holes.vi: Em còn thiếu một con thở qua lỗ thở.
-> Lời nhắn `has_limited` đúng cho cả hai món bẫy (cá voi, rùa biển). Lời nhắn đạt nhắc ý ô tổng kết. Ba cách thở hiện ở dòng điều kiện (tên ba nhóm), nên `start` không kể lại.
+prompt.en: Sort the animals by how they breathe.
+prompt.vi: Em xếp con vật vào đúng giỏ theo cách thở nhé.
+messages.start.en: Every animal takes in oxygen. Which way does each use?
+messages.start.vi: Con vật nào cũng lấy khí ô-xi. Mỗi con lấy theo cách nào?
+messages.done.en: Great! Each animal takes in oxygen its own way.
+messages.done.vi: Tuyệt! Mỗi con vật lấy khí ô-xi theo cách riêng.
+> `prompt` bảy từ, `start` hai câu năm và năm từ, `done` tám từ, nhắc ô tổng kết "Oxygen for all". `done` là chữ mới (khay cũ nói "ba con vật", nay năm con): **chạy `tts`** cho `done`.
+> Bỏ `capacity`, `success_when`, `messages.full`, `messages.has_limited`, `messages.missing.*`.
 
 #### group tray_gills
 label.en: Gills
 label.vi: Mang
 color: cham
-role: required
+image.brief: Dùng lại hình `q2_gills` ở bài `ho-hap/vi-sao-ta-phai-tho`. Từ khoá tìm ảnh (EN): fish gill cover close up
+image.alt.en: A close-up of fish gills
+image.alt.vi: Cận cảnh mang cá
 
 #### group tray_skin
 label.en: Wet skin
 label.vi: Da ẩm
 color: gi_dong
-role: required
+image.brief: Dùng lại hình `tray_frog` ở bài `khung-long/trai-dat-rat-lau-ve-truoc`. Từ khoá tìm ảnh (EN): green frog sitting on lotus leaf
+image.alt.en: A frog on a lotus leaf
+image.alt.vi: Con ếch trên lá sen
+> Cùng ảnh với hình câu q1 bài này (ếch thở qua da; vai đúng, không trái nhau).
 
 #### group tray_holes
 label.en: Tiny holes
 label.vi: Lỗ thở nhỏ
 color: vang_hoe
-role: required
-
-#### group tray_lungs
-label.en: Only lungs
-label.vi: Chỉ thở bằng phổi
-color: do_son
-role: limit
-> Dòng điều kiện sẽ là "Cần đủ Mang, Da ẩm, Lỗ thở nhỏ · Chỉ thở bằng phổi". Nhờ tester xem trên máy bé có hiểu nhầm nhãn `limit` là điều phải chọn không; nếu có, đổi thành "Lungs, not gills" · "Phổi, không có mang" (có dấu phẩy, phải hỏi PM vì nhãn nhóm không có dấu phẩy).
+image.brief: Dùng lại hình `q1_butterfly` ở bài `nao-bo-va-giac-quan/giac-quan-cua-con-vat`. Từ khoá tìm ảnh (EN): colorful butterfly on flower open wings
+image.alt.en: A colourful butterfly on a flower
+image.alt.vi: Con bướm nhiều màu trên bông hoa
+> Món `tray_butterfly` ở bài *Não bộ* bài ba đã bỏ ở SK-079 (món bẫy). Sửa theo tester 29/11: brief gốc nay ở lựa chọn `q1_butterfly` của *Não bộ* bài bốn; giỏ trỏ về đó (cùng ảnh, không đổi).
+> Ba tên giỏ giữ như ô Học và nhóm khay cũ.
 
 #### item tray_goldfish
 label.en: Goldfish
@@ -333,22 +325,8 @@ group: tray_gills
 image.brief: Dùng lại hình `tray_goldfish` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): goldfish aquarium plants side view
 image.alt.en: A goldfish in a tank
 image.alt.vi: Cá vàng trong bể
-
-#### item tray_whale
-label.en: Whale
-label.vi: Cá voi
-group: tray_lungs
-image.brief: Dùng lại hình `whale` ở bài `ho-hap/vi-sao-ta-phai-tho`. Từ khoá tìm ảnh (EN): whale blow spout surface NOAA
-image.alt.en: A whale breathing out at the top of the sea
-image.alt.vi: Cá voi thở ra trên mặt biển
-
-#### item tray_frog
-label.en: Frog
-label.vi: Con ếch
-group: tray_skin
-image.brief: Dùng lại hình `tray_frog` ở bài `khung-long/trai-dat-rat-lau-ve-truoc`. Từ khoá tìm ảnh (EN): green frog sitting on lotus leaf
-image.alt.en: A frog on a lotus leaf
-image.alt.vi: Con ếch trên lá sen
+feedback.en: How does a fish take oxygen from water?
+feedback.vi: Cá lấy khí ô-xi trong nước bằng cách nào?
 
 #### item tray_ant
 label.en: Ant
@@ -357,6 +335,8 @@ group: tray_holes
 image.brief: Dùng lại hình `tray_ant` ở bài `goi-ten-va-nhom-dong-vat/con-trung-va-con-vat-nhieu-chan`. Từ khoá tìm ảnh (EN): weaver ant on leaf close up
 image.alt.en: An ant on a leaf
 image.alt.vi: Con kiến trên lá
+feedback.en: An ant has no nose. Where does air go in?
+feedback.vi: Kiến không có mũi. Không khí đi vào chỗ nào?
 
 #### item tray_crab
 label.en: Crab
@@ -365,6 +345,8 @@ group: tray_gills
 image.brief: Dùng lại hình `explore_crabs` ở bài `goi-ten-va-nhom-dong-vat/con-trung-va-con-vat-nhieu-chan`. Từ khoá tìm ảnh (EN): freshwater rice field crab mud
 image.alt.en: A crab on the mud
 image.alt.vi: Con cua trên bùn
+feedback.en: A crab breathes the same way as a fish. How?
+feedback.vi: Cua thở giống như cá. Thở bằng gì nhỉ?
 > Cua đồng đứng trên bùn, không ở dưới nước: bé phải nhớ ví dụ "cua cũng có mang", không chọn theo chỗ sống. [CẦN KIỂM] như ô Mang.
 
 #### item tray_earthworm
@@ -374,15 +356,10 @@ group: tray_skin
 image.brief: Dùng lại hình `q1_worm` ở bài `goi-ten-va-nhom-dong-vat/con-vat-an-gi`. Từ khoá tìm ảnh (EN): earthworm on moist soil
 image.alt.en: A worm on the soil
 image.alt.vi: Con giun trên đất
-
-#### item tray_turtle
-label.en: Sea turtle
-label.vi: Rùa biển
-group: tray_lungs
-image.brief: Dùng lại hình `tray_sea_turtle` ở bài `noi-song-tren-trai-dat/bien-va-dai-duong`. Từ khoá tìm ảnh (EN): Chelonia mydas green sea turtle swimming
-image.alt.en: A sea turtle swimming
-image.alt.vi: Rùa biển đang bơi
-> [CẦN KIỂM] Rùa biển thở bằng phổi, phải ngoi lên mặt nước để thở.
+feedback.en: It has no nose. Where can air get in?
+feedback.vi: Giun không có mũi. Không khí vào người giun bằng đường nào?
+> Sửa 29/11 chiều (tester SK-079 "Nội dung lô giỏ Discoverer"): câu trước "It has no lungs or gills." · "Giun không có phổi, cũng không có mang." gọi tên hai giỏ kia ("Lungs", "Gills"), bé loại trừ là ra. Câu mới chín từ EN, không chữ của tên giỏ nào; gợi bé nghĩ không khí đi vào qua đâu (qua da), không nói đáp án. [CẦN KIỂM] Giun đất không có mũi, không có phổi; không khí đi vào qua lớp da ẩm.
+> SK-079 (29/11, sửa theo tester): câu cũ "What part stays wet?" · "…luôn ẩm?" lộ tên giỏ "Wet skin" · "Da ẩm". Câu mới (mười từ) loại hai giỏ kia (không phổi, không mang) và chỉ chỗ cần nhìn, không nói đáp án. **Chạy lại `tts`** cho câu này.
 
 #### item tray_grasshopper
 label.en: Grasshopper
@@ -391,6 +368,9 @@ group: tray_holes
 image.brief: Dùng lại hình `explore_insects` ở bài `goi-ten-va-nhom-dong-vat/con-trung-va-con-vat-nhieu-chan`. Từ khoá tìm ảnh (EN): grasshopper on leaf side view
 image.alt.en: A grasshopper on a leaf
 image.alt.vi: Con châu chấu trên lá
+feedback.en: A grasshopper is an insect. How do insects breathe?
+feedback.vi: Châu chấu là côn trùng. Côn trùng thở thế nào?
+> `feedback` năm thẻ tám tới chín từ EN, hỏi con vật lấy khí bằng bộ phận nào, không gọi tên giỏ.
 
 ## Quiz
 
@@ -742,40 +722,48 @@ image.alt.vi: Cá thòi lòi trên bãi bùn ướt
   - Quiz: `q3_shark` (cá mập bơi nghiêng, thấy khe mang); `q5_eat` (viên thức ăn cá nổi); `q5_breathe` (cận đầu cá há miệng); `q5_bubbles` (chuỗi bọt khí, không có cá).
   - Thưởng: `mudskipper` (cá thòi lòi trên bùn).
 - **Dùng lại** (mọi "Dùng lại hình" trỏ thẳng hình gốc):
-  - *Hô hấp*: `vi-sao-ta-phai-tho/q2_gills` (ô Mang, thẻ q2_gills), `whale` (ô Con nào cũng cần ô-xi, món tray_whale), `tray_shrimp` (q3), `q4` (hình câu q3); `duong-di-cua-khong-khi/q6` (w2); `tho-khi-chay-nhay/q1`, `q3_chess`, `q3_hammock`, `tray_rope` (w1).
-  - *Khủng long*: `trai-dat-rat-lau-ve-truoc/tray_frog` (món tray_frog, câu q1), `tray_dragonfly` (thẻ q2_wings).
+  - *Hô hấp*: `vi-sao-ta-phai-tho/q2_gills` (ô Mang, thẻ q2_gills), `whale` (ô Con nào cũng cần ô-xi; món tray_whale bỏ ở SK-079), `tray_shrimp` (q3), `q4` (hình câu q3); `duong-di-cua-khong-khi/q6` (w2); `tho-khi-chay-nhay/q1`, `q3_chess`, `q3_hammock`, `tray_rope` (w1).
+  - *Khủng long*: `trai-dat-rat-lau-ve-truoc/tray_frog` (giỏ "Wet skin" từ SK-079, trước là món tray_frog; câu q1), `tray_dragonfly` (thẻ q2_wings).
   - *Bề mặt Trái Đất*: `dat-va-nuoc-tren-trai-dat/explore_land`, `tray_sea`, `q5_same`, `tray_pond` (w3, q4); `dong-dat-va-song-than/w2`, `q2` (w3, q4).
   - Explorer: `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha/tray_goldfish`, `con-trung-va-con-vat-nhieu-chan/tray_ant`, `explore_crabs`, `explore_insects`, `con-vat-an-gi/q1_worm`, `ca-va-luong-cu/explore_tadpoles`; `noi-song-tren-trai-dat/bien-va-dai-duong/tray_sea_turtle`, `sa-mac/explore_sahara`.
   - Trong bài: `explore_skin` (q4, từ `skin`), `explore_holes` (thẻ q2_holes, từ `breathing_holes`), `q3_shark` (từ `gills`).
-- **Cùng kiểu trong một câu:** w3, q2, q3, q4, q5 toàn ảnh chụp; w1 ba hình của bài ba, cùng kiểu như ở câu q3 và kệ Chơi bài ba. Kệ Chơi tám món toàn ảnh chụp.
-- **Vai của một ảnh trong bài:** rùa biển sai ở cả kệ Chơi và q3; con kiến đúng ở kệ Chơi, là hình câu q6 (không là lựa chọn); ảnh mang cá là ô Học và thẻ sai q2 (Học không có vai đúng sai).
+- **Cùng kiểu trong một câu:** w3, q2, q3, q4, q5 toàn ảnh chụp; w1 ba hình của bài ba, cùng kiểu như ở câu q3 và kệ Chơi bài ba. Kệ Chơi năm thẻ toàn ảnh chụp (SK-079).
+- **Vai của một ảnh trong bài:** rùa biển sai ở q3 (SK-079: không còn ở phần Chơi); con kiến đúng ở kệ Chơi, là hình câu q6 (không là lựa chọn); ảnh mang cá là ô Học và thẻ sai q2 (Học không có vai đúng sai).
 - **Không lộ đáp án:** hình câu q3 là rạn san hô không có con vật trong lựa chọn; hình câu q4 là con ếch, nền không thấy ao; ảnh ao ở q4 không có ếch (xem dòng `>` dưới `q4_pond`); hình câu q6 là con kiến, không thấy lỗ thở.
 - **An toàn:** không cá chết, cá trên thớt, máu; cá mập không há miệng thấy răng; sâu bướm không phải loài có lông độc; không có người nhận ra mặt.
-- **Màu:** Học: Mang `cham`, Da ẩm `gi_dong`, Lỗ thở nhỏ `vang_hoe`, Con nào cũng cần ô-xi `do_son`. Chơi: Mang `cham`, Da ẩm `gi_dong`, Lỗ thở nhỏ `vang_hoe`, Chỉ thở bằng phổi `do_son`.
+- **Màn giỏ (SK-079):** không cần ảnh mới. Ảnh giỏ: "Gills" cận cảnh mang cá (ô Học, `vi-sao-ta-phai-tho/q2_gills`); "Wet skin" ếch trên lá sen (`khung-long/trai-dat-rat-lau-ve-truoc/tray_frog`, trước là thẻ "Frog"); "Tiny holes" con bướm (`nao-bo-va-giac-quan/giac-quan-cua-con-vat/q1_butterfly`; cùng ảnh món cũ `giac-quan-gui-tin-ve-nao/tray_butterfly`, sửa theo tester 29/11). Bỏ hai món bẫy cá voi, rùa biển (cá voi vẫn ở ô Học "Oxygen for all", rùa biển vẫn ở câu q3). Kệ năm thẻ toàn ảnh chụp. Khung giỏ gần vuông: mang cá thấy rõ khe mang; bướm thấy cả thân.
+- **Số chỗ dùng mỗi ảnh trong bài** (luật 7 tối đa ba chỗ; SK-079, dự kiến theo brief, chốt sau khi chạy `images check`):
+
+  | Ảnh (gốc) | Chỗ dùng trong bài | Số chỗ |
+  | --- | --- | --- |
+  | `vi-sao-ta-phai-tho/q2_gills` mang cá | ô Học, thẻ từ q2_gills, giỏ "Gills" | 3 |
+  | `explore_skin` ếch da bóng | ô Học, hình câu q4, từ `skin` | 3 |
+  | `explore_holes` sâu bướm | ô Học, thẻ từ q2_holes, từ `breathing_holes` | 3 |
+  | `trai-dat-rat-lau-ve-truoc/tray_frog` ếch trên lá sen | hình câu q1, giỏ "Wet skin" | 2 |
+  | `giac-quan-cua-con-vat/q1_butterfly` bướm | giỏ "Tiny holes" | 1 |
+  | `vi-sao-ta-phai-tho/whale` cá voi | ô Học "Oxygen for all" | 1 (thẻ bẫy bỏ) |
+  | `bien-va-dai-duong/tray_sea_turtle` rùa biển | q3_turtle | 1 (thẻ bẫy bỏ) |
+  | thẻ cá vàng, cua, giun đất, kiến, châu chấu | thẻ (kiến cả hình câu q6) | 1 hoặc 2 mỗi ảnh |
+
+- **Màu:** Học: Mang `cham`, Da ẩm `gi_dong`, Lỗ thở nhỏ `vang_hoe`, Con nào cũng cần ô-xi `do_son`. Giỏ: Mang `cham`, Da ẩm `gi_dong`, Lỗ thở nhỏ `vang_hoe`.
 - Ý chính chưa có trường hình. Gợi ý nếu sau này có màn tóm tắt: mang cá; ếch da ướt; sâu bướm có lỗ thở.
 
 ## Ghi chú cho dev
 
 - **Block và format:**
   - Học: `explore_groups` (`explore`, bốn nhóm), `word_list` (`new_words`, ba từ core: insect, breathing holes, skin).
-  - Chơi: `build_tray` (`tray`): ba chỗ, ba nhóm `required`, một nhóm `limit`, tám món.
+  - Chơi: `sort_into_groups` (`tray`, SK-079): ba giỏ cùng lúc (`tray_gills`, `tray_skin`, `tray_holes`), năm thẻ (2·1·2), không món bẫy; giỏ và thẻ có nhãn chữ EN/VI.
   - Khởi động: `single_choice` (w1, w3), `true_false` (w2, đáp án Sai). DOK một. `recall_from.lesson`: `ho-hap/tho-khi-chay-nhay`, `ho-hap/duong-di-cua-khong-khi`, `be-mat-trai-dat/dat-va-nuoc-tren-trai-dat` (đều đã có id).
   - Quiz: `true_false` (q1 Đúng, q6 Sai, `speaker: na`), `fill_blank_bank` (q2, một ô trống, ba thẻ có hình), `multi_choice` (q3, bốn lựa chọn, ba đúng), `single_choice` (q4, q5, ba lựa chọn). Bốn format, đều hiện được ở app hiện tại.
   - DOK từ q1 tới q6: 1, 1, 2, 2, 2, 3.
   - Câu có `misconception`: q6, key `all_animals_have_lungs` (key mới ở `_topic.md`, `id:` trống, chạy `ids` cho `_topic.md`).
 - **`order: 4`** trùng `order` với bài lưu kho `04-giu-phoi-khoe.md` (`archived: true`). Nếu `validate`, `ids` hay `build` báo trùng thì dừng, báo PM (phương án dự phòng ở SK-063 mục A: đổi `order` bài lưu kho thành 91–99).
 - **Thứ tự chạy `ids`:** bài này trước `nao-bo-va-giac-quan/giac-quan-cua-con-vat` (câu w2) và trước khi kiểm `nao-bo-va-giac-quan/nao-dieu-khien-co-the` (câu w3 trỏ lại về đây).
-- **Màn Chơi, ví dụ để kiểm:**
-  - mở màn → `start`;
-  - Cá vàng, Con ếch, Con kiến → `balanced`;
-  - Cá voi → `has_limited`;
-  - Cá vàng, Con cua, Con ếch (thiếu nhóm Lỗ thở nhỏ) → `missing.tray_holes`;
-  - rồi chạm Con châu chấu → `full`;
-  - bỏ Con cua, đặt Con châu chấu → `balanced`.
+- **Màn Chơi, ví dụ để kiểm (`sort_into_groups`, SK-079):** mở màn → tự đọc `start`; Con cua vào giỏ "Da ẩm" → thẻ trượt về kệ, hiện `feedback` "A crab breathes the same way as a fish. How?"; sai lần hai → giỏ "Mang" sáng; Giun đất vào "Da ẩm" → thẻ vào giỏ, đọc tên giỏ; xếp hết năm thẻ → `done`, mũi tên sang Quiz. Giỏ "Da ẩm" chỉ có một thẻ: kiểm hàng giỏ và kệ năm thẻ (2 hàng × 3 cột, ô cuối trống) trên iPhone 16.
 - **Số từ EN trên một màn** (đếm như các bài trước):
   - Học khoảng ba mươi: mục tiêu 7, hướng dẫn 3, bốn nhãn 7, câu dài nhất 10, ô Từ mới 5.
   - Quiz nhiều nhất là q3 (khoảng hai mươi tám: câu hỏi 5, hướng dẫn 5, bốn nhãn 6, giải thích sai 10) và q6 (khoảng hai mươi tám).
-  - Chơi khoảng bốn mươi lăm: tám tên 10, bốn chip 8, dòng điều kiện khoảng 10, lời nhắn dài nhất 10, lệnh 8. Chờ PM chốt cách đếm màn Chơi như các bài trước.
+  - Chơi (giỏ, SK-079) khoảng hai mươi lăm: năm tên thẻ 5, ba tên giỏ 5, lời dài nhất 10, lệnh 7. Chờ PM chốt cách đếm màn Chơi như các bài trước.
 - **Từ EN có thể ngoài Starters/Movers** (theo trí nhớ, cần đối chiếu): insect, breathing holes, gills, tadpole, earthworm, grasshopper, caterpillar, mudskipper, shark, sea turtle, shrimp, goldfish, desert, oxygen, lungs, tubes.
 - **Giọng đọc:** EN nghe thử "breathing holes", "mudskipper", "tadpole". VI "ô-xi" đọc "ô xi"; "Xa-ha-ra" chỉ ở `alt`. Không có ký hiệu, không có dấu "—" trong chuỗi VI.
 - **Bộ thẻ `set: breathing`:** như bài một (khoá `collectible.set.breathing`).

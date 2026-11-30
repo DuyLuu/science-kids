@@ -58,12 +58,9 @@
       "lesson": "lon-len/vat-song-nao-cung-co-vong-doi"
     },
     "w3": {
-      "own": {
-        "file": "content/images/own/ho-hap/stomach.jpg",
-        "method": "drawn"
-      },
-      "title": "A stomach",
-      "note": "Designer (agent) 19/11, SK-053: chép mục gốc discoverer/ho-hap/duong-di-cua-khong-khi tray.tray_stomach (same_as không sang nhóm tuổi khác)."
+      "same_as": "w1",
+      "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha",
+      "note": "designer 29/11 đêm (SK-082 E2b): theo brief `w1` (goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha)"
     },
     "learn.explore.explore_food": {
       "same_as": "learn.explore.explore_plants",
@@ -77,7 +74,7 @@
       "same_as": "tray.tray_car",
       "lesson": "sinh-vat-song-o-dau/vat-song-hay-khong-song"
     },
-    "tray.tray_glass": {
+    "tray.tray_water": {
       "source": "Wikimedia Commons",
       "source_url": "https://commons.wikimedia.org/wiki/File:Glass_of_Water_(50838445027).jpg",
       "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Glass_of_Water_%2850838445027%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -86,12 +83,12 @@
       "license": "CC0 1.0",
       "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
       "crop": {
-        "left": 0.3,
-        "top": 0.13,
-        "width": 0.4,
-        "height": 0.345
+        "left": 0,
+        "top": 0.07,
+        "width": 1,
+        "height": 0.862
       },
-      "note": "Designer (agent) 19/11, SK-053: chép mục gốc discoverer/ho-hap/vi-sao-ta-phai-tho w1.w1_water (same_as không sang nhóm tuổi khác). Bản cắt khung tray_item."
+      "note": "SK-071 (designer 29/11): brief dùng lại `w1_water`; lấy bản cắt vuông có sẵn của cùng ảnh (discoverer/da-va-dat/xuong-toi-loi-trai-dat tray_water_glass, 1024×1024) vì bản của `w1_water` lệch khung vuông hoặc nhỏ dưới 600 px. Chép mục vì same_as không sang được nhóm tuổi khác."
     },
     "tray.tray_wind": {
       "source": "Openverse/Flickr",
@@ -166,26 +163,6 @@
       "same_as": "q4.q4_grass",
       "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha"
     },
-    "q4.q4_water": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Glass_of_Water_(50838445027).jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Glass_of_Water_%2850838445027%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Glass of Water (50838445027)",
-      "author": "Alabama Extension",
-      "license": "CC0 1.0",
-      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-      "crop": {
-        "left": 0,
-        "top": 0.13,
-        "width": 1.0,
-        "height": 0.345
-      },
-      "note": "Designer (agent) 19/11, SK-053: chép mục gốc discoverer/ho-hap/vi-sao-ta-phai-tho w1.w1_water (same_as không sang nhóm tuổi khác)."
-    },
-    "q4.q4_mouse": {
-      "same_as": "w2",
-      "lesson": "chuoi-thuc-an/chuoi-thuc-an-la-gi"
-    },
     "q5": {
       "same_as": "learn.explore.explore_you"
     },
@@ -255,6 +232,75 @@
     "reward.elephant_card": {
       "same_as": "learn.explore.explore_big_small",
       "lesson": "goi-ten-va-nhom-dong-vat/dong-vat-co-vu"
+    },
+    "tray.tray_food": {
+      "same_as": "learn.explore.explore_fed",
+      "lesson": "chuoi-thuc-an/con-vat-kiem-an-the-nao",
+      "note": "designer 29/11 đêm (SK-082 E2b): theo brief `explore_fed` (chuoi-thuc-an/con-vat-kiem-an-the-nao) → ảnh gốc chuoi-thuc-an/con-vat-kiem-an-the-nao learn.explore.explore_fed"
+    },
+    "tray.tray_pond": {
+      "same_as": "q1",
+      "lesson": "goi-ten-va-nhom-dong-vat/ca-va-luong-cu"
+    },
+    "tray.tray_balloon": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Loneliness_(16590654240).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Loneliness_%2816590654240%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Loneliness (16590654240)",
+      "author": "Jevgenijs Slihto",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.507,
+        "top": 0.225,
+        "width": 0.345,
+        "height": 0.3
+      },
+      "note": "SK-071/SK-079 (designer 29/11): chép mục `w1.w1_balloon` ở discoverer/ho-hap/vi-sao-ta-phai-tho (same_as không trỏ được sang nhóm tuổi khác); cùng ảnh, cùng crop."
+    },
+    "w3.w3_lungs": {
+      "own": {
+        "file": "content/images/own/ho-hap/lungs.jpg",
+        "method": "drawn"
+      },
+      "title": "Two lungs",
+      "note": "designer 29/11 tối (E1c): chép mục ảnh của discoverer discoverer/ho-hap/duong-di-cua-khong-khi tray.tray_lungs (brief dùng lại hình bài Discoverer; same_as không qua nhóm tuổi)"
+    },
+    "w3.w3_stomach": {
+      "own": {
+        "file": "content/images/own/ho-hap/stomach.jpg",
+        "method": "drawn"
+      },
+      "title": "A stomach",
+      "note": "designer 29/11 tối (E1c): chép mục ảnh của discoverer discoverer/ho-hap/duong-di-cua-khong-khi tray.tray_stomach (brief dùng lại hình bài Discoverer; same_as không qua nhóm tuổi)"
+    },
+    "tray.tray_rain": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hard_rain_on_a_roof_-_bw.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Hard_rain_on_a_roof_-_bw.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Hard rain on a roof - bw",
+      "author": "W.carter",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "note": "designer 29/11 tối (E1c): chép mục ảnh của discoverer discoverer/nao-bo-va-giac-quan/giac-quan-gui-tin-ve-nao tray.tray_rain_roof (brief dùng lại hình bài Discoverer; same_as không qua nhóm tuổi)"
+    },
+    "tray.tray_bubbles": {
+      "same_as": "learn.explore.explore_you"
+    },
+    "q4.q4_fish": {
+      "same_as": "learn.explore.explore_fish",
+      "lesson": "goi-ten-va-nhom-dong-vat/ca-va-luong-cu",
+      "note": "designer 29/11 đêm (SK-082 E2b): theo brief `explore_fish` (goi-ten-va-nhom-dong-vat/ca-va-luong-cu) → ảnh gốc goi-ten-va-nhom-dong-vat/ca-va-luong-cu learn.explore.explore_fish"
+    },
+    "q4.q4_stone": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Beach_pebble.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Beach_pebble.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "A pebble on the sand",
+      "author": "Foncea ( talk )",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "note": "designer 29/11 đêm (SK-082 E2b): chép mục `w1.w1_stone` ở discoverer/ho-hap/vi-sao-ta-phai-tho (same_as không qua nhóm tuổi; brief `w1_stone`)."
     }
   }
 }

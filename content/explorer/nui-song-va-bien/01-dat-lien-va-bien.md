@@ -8,6 +8,7 @@ est_minutes: 6
 sensitive: false
 archived: false
 ai_draft: true
+thinking_tool: cluster
 ---
 
 ## Tiêu đề
@@ -105,7 +106,7 @@ sentence.en: From a plane, we see land and sea.
 sentence.vi: Từ máy bay, mình thấy đất liền và biển.
 fact.en: In a cup, sea water looks clear.
 fact.vi: Đựng trong cốc, nước biển trông trong veo.
-> [CẦN KIỂM] Nước biển nhìn rộng thì xanh, nhưng múc một ít vào cốc thì trông gần như không màu. Nguồn (đã mở 27/11): University of Illinois Physics, "Ask the Van", https://van.physics.illinois.edu/ask/listing/22358 ("A glass of water appears clear because the amount of water is too small for this effect to be noticeable"); University of Puerto Rico Mayagüez (S. Cruz-Pol), "Why is the ocean blue?", https://ece.uprm.edu/~pol/OceanBlue ("Although water appears clear in small quantities (like a glass of water)" · "the blue color becomes visible the more water we look through"). Thêm, đúng chữ "nước biển": UF/IFAS Extension Escambia County, https://blogs.ifas.ufl.edu/escambiaco/2017/06/30/seawater-its-a-blue-ocean ("and it is clear… like a glass of water."). USGS chặn máy bằng hộp xác minh; NOAA "Why is the ocean blue?" không nói ý cốc nước. Khớp, không đổi câu.
+> Đã kiểm E2 (nguồn đã dẫn) Nước biển nhìn rộng thì xanh, nhưng múc một ít vào cốc thì trông gần như không màu. Nguồn (đã mở 27/11): University of Illinois Physics, "Ask the Van", https://van.physics.illinois.edu/ask/listing/22358 ("A glass of water appears clear because the amount of water is too small for this effect to be noticeable"); University of Puerto Rico Mayagüez (S. Cruz-Pol), "Why is the ocean blue?", https://ece.uprm.edu/~pol/OceanBlue ("Although water appears clear in small quantities (like a glass of water)" · "the blue color becomes visible the more water we look through"). Thêm, đúng chữ "nước biển": UF/IFAS Extension Escambia County, https://blogs.ifas.ufl.edu/escambiaco/2017/06/30/seawater-its-a-blue-ocean ("and it is clear… like a glass of water."). USGS chặn máy bằng hộp xác minh; NOAA "Why is the ocean blue?" không nói ý cốc nước. Khớp, không đổi câu.
 > Ý của tên ô và ảnh (biển xanh nhìn từ trên cao), thêm chi tiết bất ngờ; không chép ví dụ một ("the sea looks wide and blue": chung hai chữ "sea", "looks"). Không chữ "land", "both" của câu q4 (DOK 2), không nói đất cao, đất bằng (q6 `land_all_flat`). Câu chính tám từ, `fact` bảy từ (chữ in mười lăm). Từ ngoài Starters/Movers (ước lượng): "clear".
 image.brief: [hình vẽ] Giấy cắt style E, không nét viền, màu từ design tokens: một vùng đất và biển nhìn chếch từ trên cao (như nhìn qua cửa sổ máy bay). Phía xa là dãy núi nhọn màu xanh đậm và vài quả đồi tròn xanh nhạt; ở giữa là đồng bằng phẳng chia ô ruộng xanh, một dòng sông uốn khúc chảy qua, một cái hồ nhỏ có bờ bao quanh, vài mái nhà nhỏ; phía trước là dải bãi cát vàng, rồi biển xanh chiếm khoảng một phần ba khung, có vài gợn sóng trắng và một hòn đảo nhỏ có cây. Đường chân trời thẳng, không cong; không thấy Trái Đất hình cầu, không vũ trụ, không quả địa cầu, không bản đồ, không la bàn; đường bờ biển là một đoạn cong đơn giản, không giống hình dạng bờ biển một nước nào; không người, không máy bay trong hình, không chữ. Ảnh ngang có khoảng trống (khung vuông ở Học, khung 4:3 câu q6, câu w1 bài 2).
 image.alt.en: Land and sea seen from up high
@@ -127,7 +128,7 @@ sentence.en: Mountains and hills are high land.
 sentence.vi: Núi và đồi là những chỗ đất cao.
 fact.en: Tea for drinking often grows on hills.
 fact.vi: Chè để pha nước uống thường được trồng trên đồi.
-> [CẦN KIỂM] Cây chè (*Camellia sinensis*) thường được trồng trên sườn đồi, vùng cao, nơi đất thoát nước tốt (Ấn Độ, Sri Lanka, Trung Quốc, Kenya…). Nguồn (đã mở 27/11): FAO EcoCrop, "Camellia sinensis", https://ecocrop.apps.fao.org/ecocrop/srv/en/cropView?id=599 ("Because most tea plants are grown on hillsides, erosion control is often necessary."); Penn State University, PlantVillage, "Tea", https://plantvillage.psu.edu/topics/tea/infos ("Plantations established on slopes are planted on contour rows."). Thêm (hiệp hội ngành, không phải cơ quan khoa học): Indian Tea Association, https://indiatea.org/tea_growing_regions ("Tea gardens are situated at up to 7,000-ft-high elevations on steep slopes"). Trang FAO commodities trả 404, Britannica 403. Khớp điều kiện nguồn của Quyết định 50 (hai tổ chức mở bằng máy), không đổi câu.
+> Đã kiểm E2 (nguồn đã dẫn) Cây chè (*Camellia sinensis*) thường được trồng trên sườn đồi, vùng cao, nơi đất thoát nước tốt (Ấn Độ, Sri Lanka, Trung Quốc, Kenya…). Nguồn (đã mở 27/11): FAO EcoCrop, "Camellia sinensis", https://ecocrop.apps.fao.org/ecocrop/srv/en/cropView?id=599 ("Because most tea plants are grown on hillsides, erosion control is often necessary."); Penn State University, PlantVillage, "Tea", https://plantvillage.psu.edu/topics/tea/infos ("Plantations established on slopes are planted on contour rows."). Thêm (hiệp hội ngành, không phải cơ quan khoa học): Indian Tea Association, https://indiatea.org/tea_growing_regions ("Tea gardens are situated at up to 7,000-ft-high elevations on steep slopes"). Trang FAO commodities trả 404, Britannica 403. Khớp điều kiện nguồn của Quyết định 50 (hai tổ chức mở bằng máy), không đổi câu.
 > Luật 7: ảnh ô (chép mục Discoverer `explore_land`, đồi chè Mộc Châu) thấy đồi trồng chè, núi xa, làng. Câu nói điều nhìn thấy được, không nêu tên nơi (G5: chè trồng trên đồi ở nhiều nước). Không nói "mát" (ý của bài 2, `mountain_top_warmer`). Không chép ví dụ ("mountains are very high", "hills are lower and round", "you climb up to the top"). Câu chính sáu từ, `fact` bảy từ (chữ in mười ba). Từ ngoài: "tea" (?).
 image.brief: Dùng lại hình `explore_land` ở bài `discoverer/be-mat-trai-dat/dat-va-nuoc-tren-trai-dat`. Từ khoá tìm ảnh (EN): hills tea plantation Vietnam village
 image.alt.en: Hills, mountains and a village
@@ -149,7 +150,7 @@ sentence.en: Plains are wide, flat land.
 sentence.vi: Đồng bằng là vùng đất rộng, bằng phẳng.
 fact.en: On some plains, grass grows taller than you.
 fact.vi: Ở vài đồng bằng, cỏ mọc cao hơn cả em.
-> [CẦN KIỂM] Có đồng bằng cỏ (đồng cỏ cao ở Bắc Mỹ) mà cỏ cao hơn người lớn (khoảng hai mét). Nguồn (đã mở 27/11): National Park Service, Tallgrass Prairie National Preserve, "Plants at the Preserve", https://home.nps.gov/tapr/learn/nature/plants-at-the-preserve.htm ("Though many grass species grow taller than people,"); Missouri Department of Conservation, "Big Bluestem", https://mdc.mo.gov/discover-nature/field-guide/big-bluestem ("Flowering stems can be 2 to nearly 10 feet tall, reaching the greater heights in moister soils."). Link NPS `plants.htm` cũ trả 404, U.S. Forest Service 403. Khớp, không đổi câu. So với em theo kiểu vui (luật 5).
+> Đã kiểm E2 (nguồn đã dẫn) Có đồng bằng cỏ (đồng cỏ cao ở Bắc Mỹ) mà cỏ cao hơn người lớn (khoảng hai mét). Nguồn (đã mở 27/11): National Park Service, Tallgrass Prairie National Preserve, "Plants at the Preserve", https://home.nps.gov/tapr/learn/nature/plants-at-the-preserve.htm ("Though many grass species grow taller than people,"); Missouri Department of Conservation, "Big Bluestem", https://mdc.mo.gov/discover-nature/field-guide/big-bluestem ("Flowering stems can be 2 to nearly 10 feet tall, reaching the greater heights in moister soils."). Link NPS `plants.htm` cũ trả 404, U.S. Forest Service 403. Khớp, không đổi câu. So với em theo kiểu vui (luật 5).
 > Luật 7: ảnh ô là ruộng lúa xanh; câu nói đồng bằng cỏ ở nơi khác, không có trong ảnh (một ô duy nhất của bài nói vật ngoài ảnh, Quyết định 40). Ví dụ chung của thế giới (G5). Không nói lúa (G5, Quyết định 44 cho bài 3). Không chép ví dụ ba ("you can see very far"). Câu chính năm từ, `fact` tám từ (chữ in mười ba). Từ ngoài: "plains" là từ của bài; "grass", "taller" trong Starters/Movers.
 image.brief: Dùng lại hình `q2_rice` ở bài `discoverer/khung-long/trai-dat-rat-lau-ve-truoc`. Từ khoá tìm ảnh (EN): green rice paddy field Vietnam wide view
 image.alt.en: A green rice field
@@ -171,7 +172,7 @@ sentence.en: Rivers and lakes hold water on land.
 sentence.vi: Sông và hồ chứa nước trên đất liền.
 fact.en: River water is not salty like the sea.
 fact.vi: Nước sông không mặn như nước biển.
-> [CẦN KIỂM] Nước sông là nước ngọt, chỉ có rất ít muối; nước biển mặn. Nguồn (đã mở 27/11): NOAA Ocean Service, "Why is the ocean salty, but rivers flowing into it are not?", https://oceanservice.noaa.gov/facts/riversnotsalty.html ("Rain replenishes freshwater in rivers and streams, so they don't taste salty."); Woods Hole Oceanographic Institution, "What makes the ocean salty?", https://www.whoi.edu/ocean-learning-hub/ocean-facts/what-makes-the-ocean-salty/ ("The water flowing into the ocean comes from freshwater streams and rivers." · "But those bodies of water don't seem salty-not like the ocean."). WHOI ghi nước sông vẫn có chút muối; câu nói "not salty like the sea", đúng. NOAA `whysalty.html` không nói ý sông; USGS chặn máy. Khớp, không đổi câu.
+> Đã kiểm E2 (nguồn đã dẫn) Nước sông là nước ngọt, chỉ có rất ít muối; nước biển mặn. Nguồn (đã mở 27/11): NOAA Ocean Service, "Why is the ocean salty, but rivers flowing into it are not?", https://oceanservice.noaa.gov/facts/riversnotsalty.html ("Rain replenishes freshwater in rivers and streams, so they don't taste salty."); Woods Hole Oceanographic Institution, "What makes the ocean salty?", https://www.whoi.edu/ocean-learning-hub/ocean-facts/what-makes-the-ocean-salty/ ("The water flowing into the ocean comes from freshwater streams and rivers." · "But those bodies of water don't seem salty-not like the ocean."). WHOI ghi nước sông vẫn có chút muối; câu nói "not salty like the sea", đúng. NOAA `whysalty.html` không nói ý sông; USGS chặn máy. Khớp, không đổi câu.
 > Nối với Khởi động w1 ("Sea water tastes salty.") và ví dụ ba ("the sea is much wider"), không chép. Ảnh ô thấy sông giữa ruộng; câu nói vị, không trái ảnh. Không nói nước chảy (ý của bài 4, `river_water_still`) hay đường đi của nước (Discoverer #10). Câu chính bảy từ, `fact` tám từ (chữ in mười lăm). Từ ngoài: "salty" (đã có ở w1 bài này).
 image.brief: [ảnh] Chụp từ flycam hay máy bay, nhìn chếch xuống: một dải sông uốn lượn qua những thửa ruộng xanh và vườn cây, thấy rõ cả hai bờ; không thấy biển, không thấy cửa sông; có thể có một con thuyền nhỏ; ưu tiên cảnh Việt Nam; không ảnh vệ tinh, không thấy hình dạng cả một vùng; không lũ, không nước tràn ruộng; không người nhìn rõ, không chữ. Ảnh ngang có khoảng trống (khung vuông ở Học và kệ Chơi, thẻ hai lựa chọn 17:10 câu q5 bài 4). Từ khoá tìm ảnh (EN): winding river aerial fields; river bend drone farmland; Vietnam river aerial
 image.alt.en: Water winding through rice fields
@@ -196,52 +197,51 @@ term_keys: land, sea
 
 ## Chơi
 
-> Bé chọn ba nơi; kệ chia đất cao (núi, đồi), đất bằng (ruộng lúa), nơi có nước (biển, sông). Đạt khi khay có đủ ba nơi đúng (SK-072, `fill_no_limit`: không cần mỗi nhóm một nơi; ngọn núi, quả đồi, ruộng lúa vẫn đạt). Món bẫy không vào khay: nó trượt về kệ và app đọc `has_limited`.
-> SK-072 (25/11): **Chơi mất ý chính của bài** (chia mặt đất thành đất cao, đất bằng và nơi có nước; ý chính hai, ba). Nay trò chơi chỉ còn kiểm "nơi tự nhiên hay do người làm ra" (nguyên tắc N1). `prompt` cũ "Find high land, flat land and water" · "Tìm đất cao, đất bằng và nơi có nước" và `balanced` cũ "Great! You found land and water." · "Tuyệt! Em đã tìm được đất và nước." sai khi khay chỉ có đất; đổi cả hai. Lệnh mới không nói "of nature" · "của tự nhiên", vì ruộng lúa (món đúng) do người làm trên đồng bằng. Đã báo trong ticket SK-072, chờ SK-071.
-> Món bẫy là thứ do người làm ra nhưng trông giống nơi tự nhiên: toà nhà cao vươn lên như núi, bể bơi chứa nước như hồ. Bẫy dạy nguyên tắc N1 (núi, sông, biển là của tự nhiên).
-> Kệ bảy món, toàn ảnh chụp, cùng kiểu chụp từ xa.
+> Xếp vào giỏ (`sort_into_groups`, SK-071 bước 2, 29/11, nháp AI; chế độ từng giỏ một): ba giỏ "High land" · "Đất cao" (ngọn núi, quả đồi), "Flat land" · "Đất bằng" (ruộng lúa), "Water" · "Nơi có nước" (biển, dòng sông). Năm thẻ, hai, một, hai. Thẻ sai không vào giỏ; xếp hết năm thẻ là xong.
+> **Lấy lại ý SK-072 làm mất** (bài thuộc danh sách lấy lại ý "đủ nhóm"): ba nhóm `required` thành ba giỏ, bé phải chia mặt đất thành đất cao, đất bằng và nơi có nước (ý chính hai, ba; `land_all_flat`). Theo luật.
+> **Bỏ nhóm `limit` "Made by people"** (toà nhà cao, bể bơi), theo SK-071 Quyết định 2: nguyên tắc N1 không là ý chính của bài này. Ý "toà nhà cao không phải đất cao" còn ở câu q3 (toà nhà là lựa chọn sai, có `feedback`) và câu q5 ("Tall buildings are high land.", Sai). Không cần đề xuất câu mới. Hai thẻ bỏ là **hình gốc của cả chủ đề**: brief gốc chuyển sang chỗ còn sống (`tray_building` → lựa chọn `q3_building` của bài này; `tray_pool` → lựa chọn `q3_pool` của bài 4), các chỗ trỏ trong chủ đề đổi theo.
+> Thứ tự giỏ: "High land" trước (núi, đồi nhô lên, dễ thấy nhất), rồi "Flat land", "Water" là giỏ cuối. Ruộng lúa nước cũng có nước: ruộng vào giỏ "Flat land" trước khi giỏ "Water" mở, nên không có lần từ chối nào trái với điều bé biết.
+> Ảnh giỏ (TEMPLATE: khác vật với mọi thẻ, không trùng thẻ). Ô Học không dùng được: ô High land (đồi chè, núi, làng) đã ba chỗ (ô Học, q2, từ `land`) và giống thẻ quả đồi (cũng là đồi chè); ô Flat land là chính ảnh thẻ ruộng lúa; ô Water on land (sông Tràng An) có cả ruộng lúa và vách núi, nước đôi với hai giỏ kia (lý do kệ lượt 4 đã bỏ ảnh này); ô From up high là hình vẽ, không đứng cùng ảnh chụp. Nên ba giỏ dùng ảnh có sẵn của chủ đề và của *Những nơi sống trên Trái Đất*: biển mây dưới các đỉnh núi (`nui-song-va-bien/nui-va-doi` `explore_cool`), đồng cỏ xavan phẳng tới chân trời (`noi-song-tren-trai-dat/dong-co-xavan` `explore_savanna`), hồ lặng có cây quanh bờ (`nui-song-va-bien/song-va-ho` `explore_lake`; đúng ý chính ba "sông và hồ").
+> Toàn ảnh chụp, cùng kiểu chụp từ xa.
 
 ### tray
 id: 845c3aa9-d904-4f5a-96a6-9e3a1be40b6b
-type: build_tray
+type: sort_into_groups
 version: 1
-prompt.en: Pick three pictures of land or water
-prompt.vi: Chọn ba hình đất liền hoặc mặt nước
-capacity: 3
-success_when: fill_no_limit
-messages.start.en: Pick three pictures of land or water.
-messages.start.vi: Em chọn ba hình đất liền hoặc mặt nước nhé.
-messages.balanced.en: Great! You can see these from up high.
-messages.balanced.vi: Tuyệt! Từ trên cao, mình thấy được những nơi này.
-messages.has_limited.en: People made that one.
-messages.has_limited.vi: Cái này do người làm ra.
-> Lời nhắn `has_limited` đúng với cả hai món bẫy (toà nhà, bể bơi). Lời nhắn `balanced` nối ý chính một ("From up high, we see land and sea"), đúng với mọi bộ ba đạt: năm món đúng đều là cảnh chụp từ xa, nhìn được từ trên cao.
-> SK-072 (25/11): `success_when` đổi sang `fill_no_limit`; bỏ `messages.full` và ba `messages.missing.*`. Đổi `prompt`, `start` (cũ "Pick high land, flat land and water." · "Em chọn một chỗ đất cao, một chỗ đất bằng và một nơi có nước nhé.") và `balanced` (ghi chú ở mục Chơi). Bể bơi cũng là mặt nước, nên vẫn là món bẫy trông hợp lệnh, như trước (giống nhóm "Water"); `has_limited` giải thích. Sinh lại sáu clip (`prompt`, `start`, `balanced`, EN và VI).
+prompt.en: Put each place in its basket.
+prompt.vi: Em xếp mỗi nơi vào đúng giỏ nhé.
+messages.start.en: Is it high, flat, or water?
+messages.start.vi: Chỗ này cao, bằng phẳng, hay có nước nhỉ?
+messages.done.en: Great! You sorted the land and water.
+messages.done.vi: Tuyệt! Em đã xếp xong đất và nước.
+> `prompt` sáu từ, `start` sáu từ, `done` bảy từ EN. `start` là cách nghĩ để xếp, đúng ba chữ của ba giỏ. Lời `balanced`, `has_limited` cũ bỏ (khay SK-072). `done` đúng với cả bộ thẻ (đất cao, đất bằng và nước); không chép câu `correction` của câu q6 ("Some land is high, some is flat.").
 
 #### group tray_high
 label.en: High land
 label.vi: Đất cao
 color: nau_dat
-role: required
+image.brief: Dùng lại hình `explore_cool` ở bài `nui-song-va-bien/nui-va-doi`. Từ khoá tìm ảnh (EN): sea of clouds mountains
+image.alt.en: Clouds below the mountain tops
+image.alt.vi: Mây trắng dưới các đỉnh núi
+> Ảnh giỏ: các đỉnh núi nhô lên trên biển mây, nhìn là biết "lên rất cao". Khác thẻ ngọn núi (một đỉnh đá đứng riêng, chụp từ dưới hay ngang) và thẻ quả đồi (đồi chè tròn). Designer kiểm khung vuông: thấy rõ nhiều đỉnh trên mây.
 
 #### group tray_flat
 label.en: Flat land
 label.vi: Đất bằng
 color: vang_hoe
-role: required
+image.brief: Dùng lại hình `explore_savanna` ở bài `noi-song-tren-trai-dat/dong-co-xavan`. Từ khoá tìm ảnh (EN): savanna acacia tree
+image.alt.en: A wide plain with a few trees
+image.alt.vi: Đồng bằng rộng có vài cây
+> Ảnh giỏ: đồng cỏ phẳng tới chân trời, khác thẻ ruộng lúa (màu, cây, cảnh). Ví dụ chung của thế giới (G5), nối `fact` ô Flat land (đồng bằng cỏ). Brief gốc có "đồi thấp phía xa": designer crop khung vuông sao cho đồi không nổi rõ.
 
 #### group tray_water
 label.en: Water
 label.vi: Nơi có nước
 color: cham
-role: required
-
-#### group tray_made
-label.en: Made by people
-label.vi: Do người làm ra
-color: do_son
-role: limit
-> Nhãn chung của nhóm bẫy ở bài 1, 2, 4, 6 (một ý một nhãn).
+image.brief: Dùng lại hình `explore_lake` ở bài `nui-song-va-bien/song-va-ho`. Từ khoá tìm ảnh (EN): calm lake trees shore
+image.alt.en: Calm water ringed by trees
+image.alt.vi: Mặt nước lặng, cây mọc quanh bờ
+> Ảnh giỏ: hồ lặng (ý chính ba "sông và hồ"), khác thẻ biển (không bờ) và thẻ dòng sông (nước nâu, gợn chảy).
 
 #### item tray_mountain
 label.en: Mountain
@@ -250,6 +250,8 @@ group: tray_high
 image.brief: [ảnh] Một ngọn núi cao đứng riêng, đỉnh nhọn, sườn dốc nhiều đá và cây, mây trắng vờn quanh đỉnh hay sườn, chụp từ xa ngang tầm hoặc từ dưới lên; thấy rõ cả ngọn núi từ chân tới đỉnh; không sông, suối, thác, hồ; không miệng núi lửa, không khói; không tuyết phủ dày (tránh cảnh núi ôn đới); không người, không cáp treo, không cột mốc, không chữ. Ưu tiên núi miền Bắc Việt Nam, nhưng `alt` không nêu tên nơi. Có thể chép mục `tray_mountain` của Discoverer `be-mat-trai-dat/dat-va-nuoc-tren-trai-dat` (Three Peak Green, PD) nếu ảnh đó dốc, nhọn rõ. Ảnh ngang có khoảng trống (món Chơi vuông, thẻ ba lựa chọn 5:2, thẻ `order_sequence` vuông). Từ khoá tìm ảnh (EN): steep mountain peak clouds; rocky mountain peak; Hoang Lien Son mountains
 image.alt.en: A tall, steep peak
 image.alt.vi: Đỉnh cao, sườn dốc đứng
+feedback.en: Look at its steep, rocky sides.
+feedback.vi: Em nhìn sườn núi dốc và nhiều đá nhé.
 > Hình gốc của cả chủ đề (q1, từ `high`; bài 2 ô Mountain, kệ, q1, q4, q6, từ `mountain`, `steep`; bài 3 kệ, q1, q4, w1; bài 6 kệ, q3, q4). `alt` không có chữ "mountain" · "núi" vì bài 2 câu q1 hỏi "Which one is a mountain?".
 > Ảnh đã chọn (designer 19/11): đỉnh núi đá trong mây (Unsplash, ở nước ngoài). Khớp chữ; chữ bé nghe không nói nơi chụp.
 > Phải khác rõ `tray_hill` (luật Explorer số bảy): núi nhọn, dốc, nhiều đá; đồi thấp, tròn, phủ cỏ hay chè.
@@ -261,6 +263,8 @@ group: tray_high
 image.brief: [ảnh] Một quả đồi thấp, đỉnh tròn, sườn thoai thoải phủ cỏ xanh hoặc hàng chè, chụp từ xa ngang tầm, trời xanh; thấy cả quả đồi; không có núi cao nhọn trong khung (tránh lẫn với núi); không sông, hồ; không người, không nhà lớn, không chữ. Ưu tiên đồi chè Việt Nam (Mộc Châu, Thái Nguyên), nhưng `alt` không nêu tên nơi. Ảnh ngang có khoảng trống. Từ khoá tìm ảnh (EN): round green hill; tea hill Vietnam; rolling green hill
 image.alt.en: A low, round, green slope
 image.alt.vi: Sườn đất thấp, tròn, xanh mướt
+feedback.en: Look! It rises up, round and green.
+feedback.vi: Em nhìn xem, nó nhô lên, tròn và xanh.
 > Hình gốc của cả chủ đề (q3; bài 2 ô Hill, kệ, q1, q2, q4; bài 3 kệ, w1; bài 6 kệ, w3). `alt` không có chữ "hill" · "đồi".
 > Ảnh đã chọn (designer 19/11, lệch 11): đồi chè Long Cốc, nhiều quả đồi tròn (khung vuông lấy đồi giữa), không phải một quả đồi đứng riêng. Những câu tả chính ảnh này (bài 2 q2 `feedback_true`, bài 6 w3, q1 `feedback`) đổi sang số nhiều "these hills" · "những quả đồi này"; nhãn "Hill" · "Quả đồi" giữ (tên loại đất).
 
@@ -271,6 +275,9 @@ group: tray_flat
 image.brief: Dùng lại hình `q2_rice` ở bài `discoverer/khung-long/trai-dat-rat-lau-ve-truoc`. Từ khoá tìm ảnh (EN): green rice paddy field Vietnam wide view
 image.alt.en: A green rice field
 image.alt.vi: Ruộng lúa xanh
+feedback.en: Look! Is there any slope to climb?
+feedback.vi: Em nhìn xem, có con dốc nào phải leo không?
+> Thẻ ruộng lúa chỉ có thể bị chạm sai khi giỏ "High land" mở; câu gợi bé tìm dốc (không có), không nói "flat" · "bằng".
 
 #### item tray_sea
 label.en: Sea
@@ -279,6 +286,8 @@ group: tray_water
 image.brief: [ảnh] Biển xanh rộng tới chân trời, có gợn sóng trắng, chụp ngang từ bờ hoặc từ thuyền; không thấy đất, đảo, bãi cát; không thuyền đọc được tên, số; không người, không chữ; trời xanh có mây nhẹ. Có thể chép mục `tray_sea` của Discoverer `be-mat-trai-dat/dat-va-nuoc-tren-trai-dat` (Open Ocean, CC BY 2.0) nếu khớp. Tiêu đề, mô tả ảnh ở nguồn không có tên biển (xem Quy ước hình số bốn ở `_topic.md`). Từ khoá tìm ảnh (EN): open sea horizon; blue sea waves horizon
 image.alt.en: Wide blue water to the sky
 image.alt.vi: Nước xanh mênh mông tới chân trời
+feedback.en: Look! Could a boat sail here?
+feedback.vi: Em nhìn xem, thuyền đi ở đây được không?
 > Hình gốc của cả chủ đề (q1, từ `sea`; bài 3 q1; bài 4 kệ, q1, q4; bài 6 kệ). `alt` không có chữ "sea" · "biển".
 > Ảnh lượt 2 (designer 19/11, c4): biển khơi Avşa (Unsplash, CC0), gợn sóng tới chân trời thẳng, không đất, không đảo, không thuyền; không còn chép mục Discoverer. `alt` khớp.
 
@@ -289,25 +298,11 @@ group: tray_water
 image.brief: Dùng lại hình `explore_river` ở bài `nui-song-va-bien/song-va-ho`. Từ khoá tìm ảnh (EN): wide river ripples
 image.alt.en: A wide river with ripples
 image.alt.vi: Dòng sông rộng gợn sóng
+feedback.en: Look! Can you see ripples moving along?
+feedback.vi: Em nhìn xem, có gợn sóng đang trôi đi không?
 > Lượt 4 (designer 19/11, Duy thấy trên máy): ảnh Tràng An `explore_water` có cả ruộng lúa và núi đá, nước đôi với nhóm Đất cao, Đất bằng của kệ; món nay dùng sông Lô (chỉ có nước và bờ tre). Nhãn giữ.
-
-#### item tray_building
-label.en: Tall building
-label.vi: Toà nhà cao
-group: tray_made
-image.brief: [ảnh] Một toà nhà cao tầng đứng một mình, chụp từ dưới lên hoặc từ xa, nền trời xanh; thấy rõ là nhà do người xây (tường, cửa sổ); không biển hiệu, logo, chữ, không cờ; không người. Từ khoá tìm ảnh (EN): tall building blue sky; high rise building
-image.alt.en: A tall building
-image.alt.vi: Toà nhà cao tầng
-> Hình gốc của cả chủ đề (q3, q5; bài 2 kệ). Món bẫy giống nhóm "High land": cao nhưng do người xây. Ảnh đã chọn: toà nhà ở San Francisco (Mỹ); chữ không nói nơi chụp, khớp.
-
-#### item tray_pool
-label.en: Swimming pool
-label.vi: Bể bơi
-group: tray_made
-image.brief: [ảnh] Một bể bơi ngoài trời vắng người, nước xanh trong, thành bể lát gạch, thấy rõ là bể do người xây; không người, không trẻ em, không biển báo, không chữ, không logo khách sạn. Từ khoá tìm ảnh (EN): empty outdoor swimming pool; swimming pool no people
-image.alt.en: An empty swimming pool
-image.alt.vi: Bể bơi vắng người
-> Hình gốc của cả chủ đề (bài 4 kệ, q3; bài 6 kệ). Món bẫy giống nhóm "Water": có nước nhưng do người làm ra. Ảnh đã chọn: bể bơi chụp từ trên cao, vắng người; khớp.
+> `feedback` năm thẻ sáu tới bảy từ EN, chỉ chỗ cần nhìn (sườn đá, chỗ nhô lên, con dốc, thuyền, gợn sóng), không chứa chữ của tên giỏ đúng ở EN lẫn VI ("high", "cao", "đất"; "flat", "bằng"; "water", "nước"). Ngọn núi, quả đồi thuộc giỏ đầu nên không bao giờ bị từ chối (vẫn cần `feedback`); biển, dòng sông có thể bị chạm sai khi giỏ "High land" hay "Flat land" mở.
+> SK-071 bước 2 (29/11): bỏ hai thẻ bẫy `tray_building` (toà nhà cao) và `tray_pool` (bể bơi). Brief gốc toà nhà chuyển sang lựa chọn `q3_building` của câu q3 bài này (câu q5, bài 2 trỏ về đó); brief gốc bể bơi chuyển sang lựa chọn `q3_pool` của bài 4 (bài 6 trỏ về đó). Designer chuyển mục ảnh tương ứng, không đổi ảnh.
 
 ## Quiz
 
@@ -387,36 +382,37 @@ id: 9d07b2a5-bde0-4a59-976e-66742b0274fa
 format: single_choice
 version: 1
 dok: 1
-prompt.en: Which one is flat land?
-prompt.vi: Đâu là đất bằng?
+prompt.en: Which one is water on land?
+prompt.vi: Đâu là nước trên đất liền?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
 image.alt.en: A bamboo fence in a garden
 image.alt.vi: Hàng rào tre trước khu vườn
-hint.en: Look for land as flat as a table.
-hint.vi: Em tìm chỗ đất phẳng như mặt bàn nhé.
-explanation_correct.en: Yes! Flat land is good for rice.
-explanation_correct.vi: Đúng rồi! Đất bằng hợp để làm ruộng lúa.
-explanation_wrong.en: The answer is the rice fields. They are flat.
-explanation_wrong.vi: Đáp án là ruộng lúa. Ruộng lúa bằng phẳng.
-> DOK 1: nhớ lại ô Flat land. Gợi ý dùng ví dụ "as flat as a table" (cách so, không gọi tên đáp án). Lựa chọn sai: quả đồi (đất cao), toà nhà (do người xây), cả hai bé đã gặp ở kệ Chơi.
+hint.en: Look for water with land on both sides.
+hint.vi: Em tìm chỗ nước có đất ở hai bên nhé.
+explanation_correct.en: Yes! Rivers and lakes hold water on land.
+explanation_correct.vi: Đúng rồi! Sông và hồ chứa nước trên đất liền.
+explanation_wrong.en: The answer is the river. It flows across land.
+explanation_wrong.vi: Đáp án là dòng sông. Sông chảy qua đất liền.
+> **E2 29/11 tối (SK-082 danh sách Quiz Explorer, #9 1·q3):** câu cũ "Which one is flat land?" (ý 1.2, đã hỏi năm lần) thay bằng câu hỏi ý chính ba (1.3, chưa hỏi). Cùng ô, SC, DOK 1; `## Lộ trình` khoá câu 5 (TF) và câu 6, không khoá ô này. Lựa chọn đúng đổi từ ruộng lúa sang dòng sông (`q3_river`, ảnh thẻ Chơi `tray_river`); quả đồi, toà nhà giữ (toà nhà là hình gốc của câu q5, khoá phải còn). Câu thay, giữ `id` cũ của ô (gắn lại 29/11 đêm), cần `tts` `prompt`, `hint`, giải thích, nhãn và `feedback` lựa chọn (`q3_hill` `feedback` mới; `q3_building` giữ chữ). Đáp án đúng vẫn ở chỗ hai trong file.
+> DOK 1: nhớ lại câu chính ô Water on land ("Rivers and lakes hold water on land."). Quả đồi là đất cao, toà nhà do người xây.
 
 #### option q3_hill
 correct: false
-feedback.en: A hill goes up, then down.
-feedback.vi: Quả đồi dốc lên rồi lại thoải xuống.
+feedback.en: A hill is high land, with no water.
+feedback.vi: Quả đồi là đất cao, không có nước.
 label.en: hill
 label.vi: quả đồi
 image.brief: Dùng lại hình `tray_hill`. Từ khoá tìm ảnh (EN): round green hill
 image.alt.en: A low, round, green slope
 image.alt.vi: Sườn đất thấp, tròn, xanh mướt
 
-#### option q3_fields
+#### option q3_river
 correct: true
-label.en: rice fields
-label.vi: ruộng lúa
-image.brief: Dùng lại hình `q2_rice` ở bài `discoverer/khung-long/trai-dat-rat-lau-ve-truoc`. Từ khoá tìm ảnh (EN): green rice paddy field Vietnam wide view
-image.alt.en: A green rice field
-image.alt.vi: Ruộng lúa xanh
+label.en: river
+label.vi: dòng sông
+image.brief: Dùng lại hình `explore_river` ở bài `nui-song-va-bien/song-va-ho`. Từ khoá tìm ảnh (EN): wide river ripples
+image.alt.en: A wide river with ripples
+image.alt.vi: Dòng sông rộng gợn sóng
 
 #### option q3_building
 correct: false
@@ -424,9 +420,10 @@ feedback.en: People built this tall building.
 feedback.vi: Toà nhà cao này do người xây.
 label.en: tall building
 label.vi: toà nhà cao
-image.brief: Dùng lại hình `tray_building`. Từ khoá tìm ảnh (EN): tall building blue sky
+image.brief: [ảnh] Một toà nhà cao tầng đứng một mình, chụp từ dưới lên hoặc từ xa, nền trời xanh; thấy rõ là nhà do người xây (tường, cửa sổ); không biển hiệu, logo, chữ, không cờ; không người. Từ khoá tìm ảnh (EN): tall building blue sky; high rise building
 image.alt.en: A tall building
 image.alt.vi: Toà nhà cao tầng
+> Hình gốc của cả chủ đề (q3, q5; bài 2 trước là kệ Chơi). SK-071 bước 2 (29/11): brief gốc chép nguyên văn từ thẻ `tray_building` của khay cũ (đã bỏ). Ảnh đã chọn: toà nhà ở San Francisco (Mỹ); chữ không nói nơi chụp, khớp. Designer chuyển mục ảnh `tray.tray_building` sang `q3.q3_building`, cùng ảnh, cùng crop.
 
 ### q4
 id: 98a06ce6-aaf2-4d86-b636-1963961efc26
@@ -483,7 +480,7 @@ version: 1
 dok: 2
 prompt.en: Tall buildings are high land.
 prompt.vi: Toà nhà cao là chỗ đất cao.
-image.brief: Dùng lại hình `tray_building`. Từ khoá tìm ảnh (EN): tall building blue sky
+image.brief: Dùng lại hình `q3_building`. Từ khoá tìm ảnh (EN): tall building blue sky
 image.alt.en: A tall building
 image.alt.vi: Toà nhà cao tầng
 answer: false
@@ -495,7 +492,7 @@ explanation_wrong.en: This is false. People built this building.
 explanation_wrong.vi: Câu này sai. Toà nhà này do người xây.
 feedback_true.en: Workers built this, floor by floor.
 feedback_true.vi: Thợ xây toà nhà này lên từng tầng một.
-> DOK 2: áp ý "đất cao là núi, đồi" vào một vật cao quen thuộc mà không phải đất (như món bẫy kệ Chơi). Câu khẳng định, đáp án Sai; `explanation_correct` đứng một mình. Gợi ý là cách nghĩ (ai làm ra), không nói "người" hay "đất".
+> DOK 2: áp ý "đất cao là núi, đồi" vào một vật cao quen thuộc mà không phải đất (như món bẫy kệ Chơi; SK-071 bước 2: nhóm bẫy đã bỏ, bé gặp ảnh toà nhà ở câu q3 ngay trước). Câu khẳng định, đáp án Sai; `explanation_correct` đứng một mình. Gợi ý là cách nghĩ (ai làm ra), không nói "người" hay "đất".
 
 ### q6
 id: d2176387-8193-4ce2-abba-0624ea07625c
@@ -517,7 +514,7 @@ explanation_wrong.en: This is false. Mountains and hills are high.
 explanation_wrong.vi: Câu này sai. Núi và đồi là chỗ đất cao.
 feedback_true.en: This picture has mountains, too.
 feedback_true.vi: Trong hình này cũng có núi.
-> Câu misconception (`land_all_flat`), bằng hình, DOK 2: bé còn nghĩ "đâu cũng bằng như chỗ em ở" sẽ chạm gật đầu. Câu chỉ kiểm một việc: đất có chỗ cao, chỗ bằng. Hình toàn cảnh (cả núi, đồi và đồng bằng) là đúng vật được nói tới, như ảnh nắng sau mây ở *Thời tiết và các mùa* bài 1 q6. `explanation_correct` là đúng câu `correction` ở `_topic.md`.
+> Câu misconception (`land_all_flat`), bằng hình, DOK 2: bé còn nghĩ "đâu cũng bằng như chỗ em ở" sẽ chạm ngón cái lên. Câu chỉ kiểm một việc: đất có chỗ cao, chỗ bằng. Hình toàn cảnh (cả núi, đồi và đồng bằng) là đúng vật được nói tới, như ảnh nắng sau mây ở *Thời tiết và các mùa* bài 1 q6. `explanation_correct` là đúng câu `correction` ở `_topic.md`.
 > Hình câu q6 là hình vẽ: câu `true_false` chỉ có một hình nên không có chuyện trộn loại hình.
 > [CẦN KIỂM] Quan niệm `land_all_flat` (mục Misconceptions ở `_topic.md`).
 
@@ -592,16 +589,31 @@ image.alt.vi: Dải đất chìa ra biển
 - **Loại hình:** bài duy nhất của chủ đề có hình vẽ (Duy chốt 19/11). Bốn hình `[hình vẽ]` giấy cắt style E, mục `own` (`method: "drawn"`), credit "Science Kids": `explore_above` (toàn cảnh, ô Học; bản khung 4:3 `q6` cho câu q6 và bài 2 w1, cùng bản vẽ) và ba lựa chọn câu q4 (`q4_only_land`, `q4_land_sea`, `q4_only_water`), cùng nét, cùng bảng màu, cùng góc nhìn. Mọi chỗ khác là ảnh chụp thật (CC0, PD, PDM, CC BY có ghi công).
 - **Không:** Trái Đất từ vũ trụ, đường chân trời cong, quả địa cầu, bản đồ, la bàn, ảnh vệ tinh, đường bờ biển giống hình một nước, chữ trong hình (SK-058 khuyến nghị 1, 5).
 - **Một câu, một kệ, một loại hình:** kệ Chơi bảy ảnh chụp; câu q1, q3 ba ảnh chụp; câu q4 ba hình vẽ. Hình toàn cảnh `explore_above` không vào câu chọn nào.
-- **Ảnh mới (bảy):** `explore_water` (sông uốn qua ruộng, flycam), `tray_mountain` (đỉnh núi dốc), `tray_hill` (đồi tròn thấp), `tray_sea` (biển tới chân trời), `tray_building` (toà nhà cao), `tray_pool` (bể bơi vắng), `cape_card` (mũi đất). Sáu ảnh đầu là **hình gốc của cả chủ đề** (bảng Hình dùng chung ở `_topic.md`): giữ đúng key và `alt`.
+- **Ảnh mới (bảy):** `explore_water` (sông uốn qua ruộng, flycam), `tray_mountain` (đỉnh núi dốc), `tray_hill` (đồi tròn thấp), `tray_sea` (biển tới chân trời), `tray_building` (toà nhà cao), `tray_pool` (bể bơi vắng), `cape_card` (mũi đất). Sáu ảnh đầu là **hình gốc của cả chủ đề** (bảng Hình dùng chung ở `_topic.md`): giữ đúng key và `alt`. *(SK-071 bước 2, 29/11: hai thẻ bẫy đã bỏ; nơi giữ brief gốc toà nhà là `q3_building` (bài này), bể bơi là `q3_pool` ở bài `nui-song-va-bien/song-va-ho`. Designer chuyển mục `tray.tray_building` → `q3.q3_building` trong file chọn ảnh bài này, `tray.tray_pool` → `q3.q3_pool` trong `song-va-ho.json`, cùng ảnh, cùng crop; rồi bỏ hai mục cũ khi không chỗ nào trỏ.)*
+- **Ảnh giỏ (SK-071 bước 2, 29/11), đều dùng lại ảnh có sẵn, không ảnh mới:** giỏ "High land" `explore_cool` (bài `nui-song-va-bien/nui-va-doi`, biển mây dưới đỉnh núi); giỏ "Flat land" `explore_savanna` (bài `noi-song-tren-trai-dat/dong-co-xavan`, đồng cỏ phẳng, crop sao cho đồi xa không nổi); giỏ "Water" `explore_lake` (bài `nui-song-va-bien/song-va-ho`, hồ lặng). Thêm ba mục giỏ `tray.tray_high`, `tray.tray_flat`, `tray.tray_water` (`same_as` các mục gốc). Thẻ cùng giỏ: ngọn núi, quả đồi (giỏ đất cao); ruộng lúa (giỏ đất bằng); biển, dòng sông (giỏ nước).
+- **Số chỗ dùng mỗi ảnh trong bài** (luật 7 tối đa ba chỗ), các ảnh của màn giỏ; chốt sau `images check`:
+
+  | Ảnh (gốc) | Chỗ dùng trong bài | Số chỗ |
+  | --- | --- | --- |
+  | `nui-va-doi/explore_cool` biển mây | giỏ "High land" | 1 |
+  | `dong-co-xavan/explore_savanna` đồng cỏ | giỏ "Flat land" | 1 |
+  | `song-va-ho/explore_lake` hồ lặng | giỏ "Water" | 1 |
+  | `tray_mountain` đỉnh núi | thẻ, q1, từ `high` | 3 |
+  | `tray_hill` quả đồi | thẻ, q3 | 2 |
+  | `q2_rice` ruộng lúa | ô Flat land, thẻ, q1, q3, từ `flat` | 5 (từ trước, không do giỏ; SK-077) |
+  | `tray_sea` biển | thẻ, q1, từ `sea` | 3 |
+  | `song-va-ho/explore_river` sông | thẻ | 1 |
+  | `q3_building` toà nhà (trước `tray_building`) | q3, q5 | 2 (trước ba) |
 - **Chép mục từ Discoverer** (`same_as` không sang nhóm tuổi khác): `be-mat-trai-dat/dat-va-nuoc-tren-trai-dat` `explore_land` → `explore_high` (ô Học, q2, từ `land`). Có thể chép thêm `tray_mountain`, `tray_sea` của bài đó nếu khớp brief (đã ghi ở brief).
 - **Dùng lại trong Explorer:** `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha` `w1` (hàng rào tre: hình câu q1, q3, q4); `goi-ten-va-nhom-dong-vat/oc-bach-tuoc-va-con-vat-bien` `q3` (bãi biển, w1); `noi-song-tren-trai-dat/nam-cuc` `explore_land` (w2). Chép mục Discoverer `khung-long/trai-dat-rat-lau-ve-truoc` `q2_rice` (ruộng lúa: ô Flat land, kệ, q1, q3, từ `flat`; *Thời tiết và các mùa* bài 4 cũng chép ảnh này thành `explore_fields`, cùng file ảnh).
-- **Bảy ảnh kệ Chơi** cùng kiểu chụp từ xa, mỗi ảnh một nơi; nhìn là biết đất hay nước. Núi khác đồi rõ bằng mắt.
-- **Màu:** Học: From up high `cham`, High land `nau_dat`, Flat land `vang_hoe`, Water on land `gi_dong`. Chơi: Đất cao `nau_dat`, Đất bằng `vang_hoe`, Nơi có nước `cham`, Do người làm ra `do_son`.
+- **Năm thẻ và ba ảnh giỏ** cùng kiểu chụp từ xa, mỗi ảnh một nơi; nhìn là biết đất hay nước. Núi khác đồi rõ bằng mắt. (Trước SK-071 bước 2: bảy ảnh kệ.)
+- **Màu:** Học: From up high `cham`, High land `nau_dat`, Flat land `vang_hoe`, Water on land `gi_dong`. Giỏ: Đất cao `nau_dat`, Đất bằng `vang_hoe`, Nơi có nước `cham` (nhóm Do người làm ra `do_son` đã bỏ).
 
 ## Ghi chú cho dev
 
-- **Block và format:** Học `explore_groups` bốn nhóm + `word_list` (land, sea). Chơi `build_tray` ba chỗ, ba nhóm `required`, một nhóm `limit`, bảy món. Khởi động `true_false` (w1 Đúng, w2 Sai). Quiz `single_choice` (q1, q3, q4; ba lựa chọn), `true_false` (q2 Đúng, q5 Sai, q6 Sai). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`land_all_flat`). Không có `labels` ở câu `true_false`.
-- **Màn Chơi, ví dụ để kiểm (SK-072, `fill_no_limit`):** Ngọn núi, Ruộng lúa, Biển → `balanced`; Ngọn núi, Quả đồi, Ruộng lúa → `balanced`; Biển, Dòng sông (hai món) → `start`; đưa Toà nhà cao hay Bể bơi vào → món bị từ chối, trượt về kệ, app đọc `has_limited`, khay không đổi.
+- **Block và format:** Học `explore_groups` bốn nhóm + `word_list` (land, sea). Chơi `sort_into_groups` (SK-071 bước 2): ba giỏ (`tray_high`, `tray_flat`, `tray_water`, theo thứ tự mở), năm thẻ, không món bẫy. Khởi động `true_false` (w1 Đúng, w2 Sai). Quiz `single_choice` (q1, q3, q4; ba lựa chọn), `true_false` (q2 Đúng, q5 Sai, q6 Sai). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`land_all_flat`). Không có `labels` ở câu `true_false`.
+- **Màn Chơi, ví dụ để kiểm (`sort_into_groups`, từng giỏ một):** mở màn → `start`, giỏ "High land" mở; chạm Ruộng lúa → thẻ về kệ, đọc `feedback` ("Look! Is there any slope to climb?"); chạm Ngọn núi, Quả đồi → giỏ đóng, giỏ "Flat land" mở; chạm Biển → thẻ về kệ, đọc `feedback` ("Look! Could a boat sail here?"); chạm Ruộng lúa → giỏ đóng, giỏ "Water" mở; chạm Biển, Dòng sông → `done` và mũi tên sang Quiz.
+- **Khoá ảnh đổi chỗ:** `tray_building` → `q3_building` (bài này), `tray_pool` → `q3_pool` (bài 4); xem Ghi chú cho hoạ sĩ.
 - **Khởi động trỏ sang chủ đề khác:** w1 → `noi-song-tren-trai-dat/bien-va-dai-duong`, w2 → `noi-song-tren-trai-dat/nam-cuc` (hai bài đã có id).
 - **Thẻ thưởng:** `cape_card`, bộ mới `landforms` (cần khoá `collectible.set.landforms`).
 - **Hình vẽ:** bốn mục `own` trong file chọn ảnh `content/images/explorer/nui-song-va-bien/dat-lien-va-bien.json`.

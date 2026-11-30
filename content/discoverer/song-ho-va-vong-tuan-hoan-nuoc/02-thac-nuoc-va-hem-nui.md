@@ -8,6 +8,7 @@ est_minutes: 9
 sensitive: false
 archived: false
 ai_draft: true
+thinking_tool: cluster
 ---
 
 ## Tiêu đề
@@ -36,33 +37,59 @@ vi: Em kể được nước làm nên thác nước và hẻm núi thế nào.
 
 ## Khởi động
 
-> Ba câu `true_false`, DOK một, trỏ ba bài Discoverer (bảng Khởi động ở `_topic.md`). Bài này là bài thứ sáu mươi hai của Discoverer.
+> Ba câu, DOK một, hai dạng (w1 `single_choice` từ 29/11, SK-081 R5; w2, w3 `true_false`), trỏ ba bài Discoverer (bảng Khởi động ở `_topic.md`). Bài này là bài thứ sáu mươi hai của Discoverer.
 > - w1 ôn bài 1 (hôm trước): suối nhỏ gặp nhau thành sông (ý chính hai bài 1).
 > - w2 ôn *Đá bị bào mòn theo thời gian* (ba mươi ba bài trước, rất xa): đá thay đổi rất chậm. Đáp án Sai.
 > - w3 ôn *Đá nào cứng hơn* (ba mươi sáu bài trước, rất xa): đá phấn là đá mềm. Nền cho ý chính hai và câu q3.
 
 ### w1
 id: 05ef32c8-c7a1-4e10-9173-571a6f37ad65
-format: true_false
+format: single_choice
 version: 1
 dok: 1
 recall_from.kind: lesson
 recall_from.lesson: song-ho-va-vong-tuan-hoan-nuoc/song-bat-dau-tu-dau
-prompt.en: Many small streams join to make a big river.
-prompt.vi: Nhiều suối nhỏ gặp nhau thành một dòng sông lớn.
+prompt.en: Many small streams join together. What do they make?
+prompt.vi: Nhiều suối nhỏ gặp nhau. Chúng tạo thành gì?
 image.brief: Dùng lại hình `explore_recall` ở bài `song-ho-va-vong-tuan-hoan-nuoc/song-bat-dau-tu-dau`. Từ khoá tìm ảnh (EN): river winding green valley from above
 image.alt.en: A river winding through green fields and forest
 image.alt.vi: Dòng sông uốn khúc qua đồng cỏ và rừng xanh
-answer: true
 hint.en: Think how a river grows on its way down.
 hint.vi: Em nghĩ xem dòng sông lớn dần thế nào trên đường xuống nhé.
 explanation_correct.en: Yes! Streams join, and the river grows bigger.
 explanation_correct.vi: Đúng rồi! Suối gặp nhau, dòng sông lớn dần.
 explanation_wrong.en: Small streams meet and join. Together they make a river.
 explanation_wrong.vi: Suối nhỏ gặp nhau, nhập lại. Gộp lại thành dòng sông.
-feedback_false.en: Each stream adds water, so the river gets bigger.
-feedback_false.vi: Mỗi con suối đổ thêm nước, nên dòng sông lớn dần.
-> Hình là dòng sông (tình huống), không phải chỗ hai suối gặp nhau (bằng chứng): không dùng `explore_join` của bài 1.
+> 29/11 (SK-081 R5, lượt sửa Khởi động; Duy 29/11 sáng: theo đề xuất PM): đổi từ `true_false` ("Many small streams join to make a big river.", Đúng) sang `single_choice`, giữ ý (suối nhập thành sông) và `recall_from`. Ba lựa chọn ảnh chụp: chỗ hai sông gặp nhau của ô Học bài 1 (đáp án), sông băng, đồi cát khô. Hình câu hỏi giữ (app ẩn khi mọi lựa chọn có hình; khác ảnh mọi lựa chọn). Gợi ý, hai giải thích giữ (đã có clip). Chữ mới: `prompt`, ba nhãn, hai `feedback`. `feedback_false` cũ bỏ.
+> Ảnh trong lượt (luật ảnh 11): `explore_join` (bài 1), `explore_glacier`, `tray_sand` không hiện ở câu nào khác của bài này.
+
+#### option w1_river
+correct: true
+label.en: a big river
+label.vi: một dòng sông lớn
+image.brief: Dùng lại hình `explore_join` ở bài `song-ho-va-vong-tuan-hoan-nuoc/song-bat-dau-tu-dau`. Từ khoá tìm ảnh (EN): confluence two streams forest from above
+image.alt.en: Two rivers meeting and winding across a green valley
+image.alt.vi: Hai con sông gặp nhau, uốn khúc qua thung lũng xanh
+
+#### option w1_glacier
+correct: false
+feedback.en: A glacier is thick ice, not running water.
+feedback.vi: Sông băng là lớp băng dày, không phải nước đang chảy.
+label.en: a glacier
+label.vi: sông băng
+image.brief: Dùng lại hình `explore_glacier` ở bài `nuoc-doi-dang/bang-o-hai-cuc-va-tren-nui-cao`. Từ khoá tìm ảnh (EN): valley glacier Alaska NPS
+image.alt.en: A wide band of ice between mountains
+image.alt.vi: Dải băng rộng nằm giữa những ngọn núi
+
+#### option w1_dunes
+correct: false
+feedback.en: Sand dunes are dry. Streams bring water, not sand hills.
+feedback.vi: Đồi cát thì khô. Suối mang nước tới, không tạo đồi cát.
+label.en: sand dunes
+label.vi: đồi cát
+image.brief: Dùng lại hình `tray_sand` ở bài `nuoc-doi-dang/the-ran-long-va-khi`. Từ khoá tìm ảnh (EN): dry sand flowing down dune close up
+image.alt.en: Dry sand trickling down a dune
+image.alt.vi: Cát khô chảy xuống sườn đồi cát
 
 ### w2
 id: 8da54b59-beda-4886-8102-65f0bf1b59d0
@@ -231,87 +258,70 @@ term_keys: waterfall, canyon, cliff
 
 ## Chơi
 
-> "Thác nước hay hẻm núi?". Bé chọn một thác nước và một hẻm núi. Nhóm `limit` "Không do sông tạo nên": núi lửa (dung nham tạo nên), đồi cát (gió tạo nên). Trò chơi dùng ngay ý chính một, ba và nối *Núi lửa*, *Đá bị bào mòn* (gió thổi cát).
-> Cả kệ là ảnh chụp.
+> Xếp vào hai giỏ cùng lúc (`sort_into_groups`, SK-079, 29/11, nháp AI; thay khay `build_tray` đã bỏ ở SK-078). "Thác nước hay hẻm núi?": giỏ "Waterfall" · "Thác nước" (thác I-goa-xu, thác giữa rừng), giỏ "Canyon" · "Hẻm núi" (hẻm núi hẹp, Hẻm núi lớn). Bốn thẻ, 2·2. Thẻ sai không vào giỏ; xếp hết bốn thẻ là xong. Trò chơi dùng ngay ý chính một, ba.
+> - **Bậc 1 (bài 2, SK-081):** bé xếp theo hình dạng nhìn thấy (nước đổ xuống vách đá hay sông nằm sâu giữa hai vách). Bài 4 mới hỏi nguyên nhân (bậc 2).
+> - **Hai giỏ, không ba:** bảng 11.3 ghi "thác / hẻm núi / cả hai". Chưa có ảnh hợp lệ nào thấy cả thác lẫn hẻm núi trong một khung, nên chưa có thẻ cho giỏ "cả hai"; brief ảnh mới ở SK-079 (mục content-editor 29/11 ngày). Có ảnh thì thêm giỏ "Both" · "Cả hai". Dạng Chơi và bậc không đổi.
+> - **Nhóm `limit` "Không do sông tạo nên" bỏ** (núi lửa, đồi cát): không phải ý chính. Ý "núi lửa không do sông" đã có ở câu q2 (thẻ từ núi lửa là thẻ sai). Không cần đề xuất câu mới.
+> - **Ảnh giỏ khác ảnh thẻ:** "Thác nước" là ảnh chụp thác rộng giữa rừng rêu (`tray_waterfall` của *Nước đổi dạng* bài 6, đổi 29/11 tối; trước là hình giấy cắt `explore_steps`), khác ảnh hai thẻ thác; "Hẻm núi" là ảnh hẻm núi xếp lớp của thẻ thưởng (`canyon_card`, khác `explore_canyon`, `tray_gorge`). Ảnh thẻ I-goa-xu, Hẻm núi lớn, hẻm hẹp, thác giữa rừng đều đã ba chỗ trong bài, không thêm chỗ nào.
 
 ### tray
 id: 898166fb-052c-46bc-bdb8-5918a02b7979
-type: build_tray
+type: sort_into_groups
 version: 1
-prompt.en: Waterfall or canyon?
-prompt.vi: Thác nước hay hẻm núi?
-capacity: 2
-success_when: all_required_and_no_limit
-messages.start.en: Find one waterfall and one canyon.
-messages.start.vi: Em tìm một thác nước và một hẻm núi nhé.
-messages.full.en: No more room! Tap one to take it off.
-messages.full.vi: Hết chỗ rồi! Em chạm vào để bỏ ra nhé.
-messages.balanced.en: Great! A river shaped both of them.
-messages.balanced.vi: Tuyệt! Dòng sông đã tạo nên cả hai.
-messages.has_limited.en: A river did not shape that one.
-messages.has_limited.vi: Chỗ đó không phải do dòng sông tạo nên.
-messages.missing.tray_falls_group.en: You still need a waterfall.
-messages.missing.tray_falls_group.vi: Em còn thiếu một thác nước.
-messages.missing.tray_canyon_group.en: You still need a canyon.
-messages.missing.tray_canyon_group.vi: Em còn thiếu một hẻm núi.
+prompt.en: Waterfall or canyon? Sort them.
+prompt.vi: Thác nước hay hẻm núi? Em xếp vào đúng giỏ nhé.
+messages.start.en: Does the river drop down, or run deep between walls?
+messages.start.vi: Dòng sông đổ xuống từ vách đá, hay chảy sâu giữa hai vách đá?
+messages.done.en: Great! A river shaped both of them.
+messages.done.vi: Tuyệt! Dòng sông đã tạo nên cả hai.
+> `prompt` năm từ, `start` mười từ (đứng một mình đủ nghĩa, nói đúng tiêu chí, có chữ "river"; app chỉ tự đọc `start` khi mở màn), `done` bảy từ (giữ chữ `balanced` cũ, đúng với cả bộ thẻ). `prompt`, `start` là chữ mới, **cần clip**; `done` đã có clip.
+> Bỏ `capacity`, `success_when`, `messages.full`, `messages.has_limited`, `messages.missing.*`. Khoá nhóm cũ `tray_falls_group`, `tray_canyon_group`, `tray_other_group` đổi thành `tray_falls`, `tray_canyon`; thẻ `tray_volcano`, `tray_dunes` bỏ (grep 29/11: không bài nào trỏ hai khoá này của bài 2).
 
-#### group tray_falls_group
-label.en: Waterfalls
+#### group tray_falls
+label.en: Waterfall
 label.vi: Thác nước
 color: cham
-role: required
+image.brief: Dùng lại hình `tray_waterfall` ở bài `nuoc-doi-dang/suong-may-va-giot-nuoc` (ảnh chụp *Waterfall Forest*, bản cắt vuông có sẵn). Khác ảnh hai thẻ thác (I-goa-xu, thác giữa rừng).
+image.alt.en: A wide waterfall pouring into a dark pool in a mossy forest
+image.alt.vi: Thác nước rộng đổ xuống vực nước tối giữa rừng rêu
+> 29/11 tối: giỏ đổi từ hình giấy cắt `explore_steps` sang ảnh chụp (designer, SK-080 mục C). Ảnh này một chỗ trong bài.
 
-#### group tray_canyon_group
-label.en: Canyons
+#### group tray_canyon
+label.en: Canyon
 label.vi: Hẻm núi
 color: gi_dong
-role: required
-
-#### group tray_other_group
-label.en: Not made by a river
-label.vi: Không do sông tạo nên
-color: do_son
-role: limit
-> Dòng điều kiện sẽ là "Cần đủ Thác nước, Hẻm núi · Không do sông tạo nên".
+image.brief: Dùng lại hình `canyon_card`.
+image.alt.en: A river looping deep inside a canyon with layered walls
+image.alt.vi: Dòng sông uốn vòng sâu trong hẻm núi có vách đá xếp lớp
+> `alt` chép thẻ thưởng (cùng ảnh). Hai chỗ trong bài (thẻ thưởng, giỏ).
 
 #### item tray_gorge
 label.en: Narrow gorge
 label.vi: Hẻm núi hẹp
-group: tray_canyon_group
+group: tray_canyon
+feedback.en: Look at the steep walls and the river below.
+feedback.vi: Em nhìn hai vách đá dựng và dòng sông dưới đáy nhé.
 image.brief: [ảnh] Một hẻm núi hẹp và sâu, vách đá dựng hai bên, dòng sông tít dưới đáy, chụp từ trên vành hẻm nhìn xuống (designer đã chọn hẻm Verdon, Pháp: `Verdon Trescaire.jpg`, CC BY 2.5, Benh LIEU SONG; không có ảnh hẻm Tu Sản giấy phép hợp lệ, nên nhãn và `alt` không gọi tên Tu Sản); không người, đường đèo, xe, thuyền, lan can, chữ. Hình câu q5, từ `canyon` dùng lại. Từ khoá tìm ảnh (EN): narrow deep gorge river below cliffs
 image.alt.en: A narrow, deep gorge with a river far below
 image.alt.vi: Hẻm núi hẹp, sâu, dòng sông tít dưới đáy
 > Ảnh là hẻm Verdon (Pháp), không phải Tu Sản; hẻm Tu Sản chỉ là ví dụ chữ ở ô `explore_canyon` (designer đợt 2, 24/11).
 
-#### item tray_volcano
-label.en: Volcano
-label.vi: Núi lửa
-group: tray_other_group
-image.brief: Dùng lại hình `explore_erupt` ở bài `be-mat-trai-dat/nui-lua`. Từ khoá tìm ảnh (EN): volcano erupting lava night distant
-image.alt.en: A volcano with red lava
-image.alt.vi: Núi lửa có dung nham đỏ
-> `alt` theo bản đã sửa ở *Đá bị bào mòn* câu q4 (bỏ chữ "erupting").
-
 #### item tray_iguazu
 label.en: Iguazu Falls
 label.vi: Thác I-goa-xu
-group: tray_falls_group
+group: tray_falls
+feedback.en: Look where the water pours over the cliffs.
+feedback.vi: Em nhìn chỗ nước đổ xuống qua các vách đá nhé.
 image.brief: Dùng lại hình `explore_waterfall`. Từ khoá tìm ảnh (EN): Iguazu Falls waterfalls forest cliffs
 image.alt.en: Many waterfalls pour over cliffs into a forest river
 image.alt.vi: Nhiều dòng thác đổ qua vách đá xuống sông giữa rừng
 
-#### item tray_dunes
-label.en: Sand dunes
-label.vi: Đồi cát
-group: tray_other_group
-image.brief: Dùng lại hình `tray_sand` ở bài `nuoc-doi-dang/the-ran-long-va-khi`. Từ khoá tìm ảnh (EN): dry sand flowing down dune close up
-image.alt.en: Dry sand trickling down a dune
-image.alt.vi: Cát khô chảy xuống sườn đồi cát
-
 #### item tray_grand
 label.en: Grand Canyon
 label.vi: Hẻm núi lớn Cô-lô-ra-đô
-group: tray_canyon_group
+group: tray_canyon
+feedback.en: Is the river falling, or far down between walls?
+feedback.vi: Dòng sông đang đổ xuống, hay nằm tít sâu giữa hai vách đá?
 image.brief: Dùng lại hình `explore_canyon`. Từ khoá tìm ảnh (EN): Grand Canyon Colorado River from rim NPS
 image.alt.en: A deep canyon with a green river far below
 image.alt.vi: Hẻm núi sâu, dòng sông xanh tít dưới đáy
@@ -319,7 +329,9 @@ image.alt.vi: Hẻm núi sâu, dòng sông xanh tít dưới đáy
 #### item tray_forest_falls
 label.en: Forest waterfall
 label.vi: Thác giữa rừng
-group: tray_falls_group
+group: tray_falls
+feedback.en: Where does this water fall from?
+feedback.vi: Nước ở đây rơi xuống từ đâu nhỉ?
 image.brief: Dùng lại hình `q3_waterfall` ở bài `nuoc-doi-dang/the-ran-long-va-khi`. Từ khoá tìm ảnh (EN): waterfall forest cliff
 image.alt.en: A waterfall pouring over a cliff
 image.alt.vi: Thác nước đổ xuống vách đá
@@ -645,7 +657,9 @@ image.alt.vi: Dòng sông uốn vòng sâu trong hẻm núi có vách đá nhi�
   - `tray_gorge`: món kệ, hình câu q5, từ `canyon` (ba).
   - `cliff`: từ vựng, hình câu q1 (app ẩn), thẻ `q2_cliff` (ba).
   - `q3_waterfall` (*Nước đổi dạng*): món `tray_forest_falls`, hình câu q6, từ `waterfall` (ba).
-  - `explore_erupt` (*Núi lửa*): món `tray_volcano`, thẻ `q2_volcano` (hai).
+  - `explore_erupt` (*Núi lửa*): thẻ `q2_volcano` (một; món `tray_volcano` bỏ 29/11).
+  - (29/11 tối, giỏ) giỏ "Thác nước" là ảnh `tray_waterfall` (*Nước đổi dạng* bài 6, *Waterfall Forest*): một chỗ; `explore_steps` về lại hai chỗ. `canyon_card`: thẻ thưởng, giỏ "Hẻm núi" (hai).
+  - (29/11, câu w1 `single_choice`) ba lựa chọn dùng lại, mỗi ảnh một chỗ: `explore_join` (bài 1), `explore_glacier` (*Băng ở hai cực và trên núi cao*), `tray_sand` (*Thể rắn, lỏng và khí*). Ba ảnh chụp ngoài trời, cùng kiểu.
   - Mọi ảnh khác: một chỗ.
 - **Ảnh ở bài có ô an toàn (luật ảnh 6):** không người tí hon trên lối đi, lan can, thuyền du lịch ở I-goa-xu, Vích-to-ri-a, Hẻm núi lớn, Tu Sản. Ảnh I-goa-xu, Hẻm núi lớn hay có lối đi bộ: cắt bỏ hay đổi ảnh.
 - **Màu:** Học: Nước mang đá đi `vang_hoe`, Thác nước `cham`, Đá mềm, đá cứng `do_son`, Hẻm núi `gi_dong`, Cùng người lớn `nau_dat`. Chơi: Thác nước `cham`, Hẻm núi `gi_dong`, nhóm `limit` `do_son`.
@@ -654,15 +668,11 @@ image.alt.vi: Dòng sông uốn vòng sâu trong hẻm núi có vách đá nhi�
 
 - **Block và format:**
   - Học: `explore_groups` (`explore`, năm nhóm; nhóm cuối là "Cùng người lớn"), `word_list` (`new_words`, ba từ core: waterfall, canyon, cliff).
-  - Chơi: `build_tray` (`tray`): hai chỗ, hai nhóm `required` mỗi nhóm hai món, một nhóm `limit` hai món, sáu món.
-  - Khởi động: ba câu `true_false` (w1 Đúng, `recall_from.lesson: song-ho-va-vong-tuan-hoan-nuoc/song-bat-dau-tu-dau`; w2 Sai, `da-va-dat/da-bi-bao-mon-theo-thoi-gian`; w3 Đúng, `da-va-dat/da-nao-cung-hon`). DOK 1. Bài 1 chủ đề này chưa có id: chạy `ids` theo thứ tự.
+  - Chơi (29/11, SK-079): `sort_into_groups` (`tray`), hai giỏ cùng lúc `tray_falls` (`tray_iguazu`, `tray_forest_falls`), `tray_canyon` (`tray_gorge`, `tray_grand`); bốn thẻ, không món bẫy; nhãn chữ EN/VI; mọi thẻ có `feedback`. Khoá bỏ: `tray_volcano`, `tray_dunes`, ba nhóm `*_group`.
+  - Khởi động: w1 `single_choice` (ba lựa chọn, `recall_from.lesson: song-ho-va-vong-tuan-hoan-nuoc/song-bat-dau-tu-dau`), w2, w3 `true_false` (w2 Sai, `da-va-dat/da-bi-bao-mon-theo-thoi-gian`; w3 Đúng, `da-va-dat/da-nao-cung-hon`). DOK 1. Bài 1 chủ đề này chưa có id: chạy `ids` theo thứ tự.
   - Quiz: `single_choice` (q1, q3; ba lựa chọn), `fill_blank_bank` (q2), `order_sequence` (q4, ba thẻ), `true_false` (q5 Sai; q6 **Đúng**, `speaker: na`, `misconception: water_too_soft_to_cut_rock`). Bốn format. DOK 1, 1, 2, 2, 2, 3.
 - **Tham chiếu:** `topic: song-ho-va-vong-tuan-hoan-nuoc`; `misconception: water_too_soft_to_cut_rock` (key mới ở `_topic.md`).
-- **Màn Chơi, ví dụ để kiểm:**
-  - chạm Thác I-goa-xu, Hẻm núi hẹp → đạt;
-  - chạm Núi lửa → `has_limited`;
-  - chạm Thác I-goa-xu, Thác giữa rừng → `full` và `missing.tray_canyon_group`; bỏ Thác giữa rừng, đặt Hẻm núi lớn Cô-lô-ra-đô → đạt.
-- **Dòng điều kiện màn Chơi:** "Cần đủ Thác nước, Hẻm núi · Không do sông tạo nên".
+- **Màn Chơi, ví dụ để kiểm (29/11, giỏ cùng lúc):** mở màn → app đọc `start`; nhấc Hẻm núi lớn, thả vào "Thác nước" → nảy về kệ, in `feedback`; thả vào "Hẻm núi" → nằm trong giỏ; xếp hết bốn thẻ → `done`, +10 XP `xp_game_complete`.
 - **Số từ EN trên một màn:** Học khoảng bốn mươi lăm từ (mục tiêu chín, hướng dẫn ba, năm nhãn mười hai, câu dài nhất mười sáu ở ô Đá mềm, đá cứng (hai câu), ô Từ mới khoảng năm), quá ba mươi; bài có ô "Cùng người lớn" được vượt (SK-068 mục B luật 6). Quiz nhiều chữ nhất: q6 (khoảng hai mươi lăm).
 - **Giọng đọc:** chuỗi VI không chữ số, không ký hiệu, không dấu "—". Nghe thử VI "I-goa-xu", "Vích-to-ri-a", "Đray Nur", "Ni-a-ga-ra", "Cô-lô-ra-đô", "Tu Sản", "Nho Quế", "ba-dan", "hẻm núi", "hõm nước". Nghe thử EN "Iguazu", "Dray Nur", "Tu San", "Nho Que", "canyon", "basalt".
 - **Từ EN có thể ngoài Starters/Movers:** waterfall, canyon, cliff, wear away, erosion, basalt, granite, chalk, curtain, layer, slippery, mossy, gorge.

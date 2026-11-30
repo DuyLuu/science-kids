@@ -177,7 +177,7 @@
       },
       "note": "Designer (agent) 18/11, SK-049 (Duy duyệt thay ảnh bát mì: trên máy ô tròn khay Chơi và thẻ từ chỉ thấy bát mì): một bạn nhỏ tóc vàng nhạt mặc áo khoác vàng nghệ, nhìn từ phía sau, đứng giữa bãi thạch nam; thấy rõ đầu, tóc, vai, không thấy mặt, không chữ, không logo. Hình gốc của chủ đề. Khung kệ 1:1 cắt sát (ô tròn trên khay nhỏ): đầu ở giữa phía trên, vai và áo lấp nửa dưới."
     },
-    "tray.tray_dog": {
+    "tray.tray_hair": {
       "source": "Wikimedia Commons",
       "source_url": "https://commons.wikimedia.org/wiki/File:Jack_Russell_Terrier_lying_on_the_floor_(2008).jpg",
       "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/84/Jack_Russell_Terrier_lying_on_the_floor_%282008%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -289,54 +289,6 @@
     "q3": {
       "same_as": "w1",
       "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha"
-    },
-    "q3.q3_goldfish": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Aquarium_tropical_de_Pierrefitte-Nestalas_03082018_Carassius_auratus_Lionhead_goldfish_2.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Aquarium_tropical_de_Pierrefitte-Nestalas_03082018_Carassius_auratus_Lionhead_goldfish_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Aquarium tropical de Pierrefitte-Nestalas 03082018 Carassius auratus Lionhead goldfish 2",
-      "author": "Vassil",
-      "license": "CC0 1.0",
-      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-      "crop": {
-        "left": 0,
-        "top": 0.2299,
-        "width": 1,
-        "height": 0.5602
-      },
-      "note": "Chép mục gốc explorer/goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha tray.tray_goldfish (same_as không trỏ sang nhóm tuổi khác hoặc khung khác) · SK-043 (designer 13/11): crop cho khung ô kệ Chơi 1:1, con vật nằm trọn trong khung."
-    },
-    "q3.q3_frog": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Chinese_Bullfrog_(Hoplobatrachus_rugulosus)_%E8%99%8E%E7%B4%8B%E8%9B%99(%E7%94%B0%E9%9B%9E)7.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Chinese_Bullfrog_%28Hoplobatrachus_rugulosus%29_%E8%99%8E%E7%B4%8B%E8%9B%99%28%E7%94%B0%E9%9B%9E%297.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Chinese Bullfrog (Hoplobatrachus rugulosus) 虎紋蛙(田雞)7",
-      "author": "Thomas Brown",
-      "license": "CC BY 2.0",
-      "license_url": "https://creativecommons.org/licenses/by/2.0",
-      "crop": {
-        "left": 0,
-        "top": 0.0006,
-        "width": 1,
-        "height": 0.5988
-      },
-      "note": "Chép mục gốc discoverer/khung-long/khung-long-la-gi q4.q4_frog (same_as không trỏ sang nhóm tuổi khác hoặc khung khác)"
-    },
-    "q3.q3_rabbit": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:White_rabbit_on_grass_(Unsplash).jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/08/White_rabbit_on_grass_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "White rabbit on grass (Unsplash)",
-      "author": "Andy Brunner andy_brunner",
-      "license": "CC0 1.0",
-      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-      "crop": {
-        "left": 0.1841,
-        "top": 0.2651,
-        "width": 0.8159,
-        "height": 0.4897
-      },
-      "note": "Chép mục gốc explorer/goi-ten-va-nhom-dong-vat/dong-vat-co-vu learn.explore.explore_fur (same_as không trỏ sang nhóm tuổi khác hoặc khung khác) · SK-043 (designer 13/11): crop cho khung trang Học 1:1, con vật nằm trọn trong khung."
     },
     "q4": {
       "same_as": "w1",
@@ -485,6 +437,41 @@
       },
       "title": "A child's hair, seen from behind",
       "note": "Designer (agent) 17/11 vẽ bằng SVG, xuất JPEG 1024×768, cùng nét bộ hình vẽ của Hô hấp và Não bộ và giác quan (màu chuyển nhẹ, bóng mềm, không viền, không chữ, không nét mặt)"
+    },
+    "tray.tray_no_hair": {
+      "same_as": "tray.tray_goldfish",
+      "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha"
+    },
+    "q3.q3_fins": {
+      "same_as": "learn.explore.explore_fish",
+      "lesson": "goi-ten-va-nhom-dong-vat/ca-va-luong-cu",
+      "note": "designer 29/11 đêm (SK-082 E2b): theo brief `explore_fish` (goi-ten-va-nhom-dong-vat/ca-va-luong-cu) → ảnh gốc goi-ten-va-nhom-dong-vat/ca-va-luong-cu learn.explore.explore_fish"
+    },
+    "q3.q3_scales": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Eutropis_multifasciata_at_Zhigao_Canal_Walking_Trail,_Taichung_2022-05-31.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Eutropis_multifasciata_at_Zhigao_Canal_Walking_Trail%2C_Taichung_2022-05-31.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Eutropis multifasciata at Zhigao Canal Walking Trail, Taichung 2022-05-31",
+      "author": "LiCheng Shih",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.35,
+        "top": 0.15,
+        "width": 0.65,
+        "height": 0.8
+      },
+      "note": "designer 29/11 đêm (SK-082 E2b): chép mục `w3.w3_lizard` ở discoverer/khung-long/khung-long-la-gi (same_as không qua nhóm tuổi; brief `w3_lizard`)."
+    },
+    "q3.q3_feathers": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Chicken_Posing_(209225885).jpeg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Chicken_Posing_%28209225885%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Chicken Posing",
+      "author": "Aleksei Belta",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "note": "designer 29/11 đêm (SK-082 E2b): chép mục `w3.w3_hen` ở discoverer/khung-long/khung-long-la-gi (same_as không qua nhóm tuổi; brief `w3_hen`)."
     }
   }
 }

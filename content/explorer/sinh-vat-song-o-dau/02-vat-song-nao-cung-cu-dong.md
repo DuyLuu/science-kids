@@ -8,6 +8,7 @@ est_minutes: 6
 sensitive: false
 archived: false
 ai_draft: true
+thinking_tool: cluster
 ---
 
 ## Tiêu đề
@@ -19,7 +20,7 @@ vi: Vật sống nào cũng cử động
 en: I can say how living things move.
 vi: Em kể được vật sống cử động thế nào.
 > Trạng thái: **nháp do AI soạn (content-editor), chưa duyệt.** Ngày 14/11/2026. Mọi dòng `id:` để trống; chạy `ids` sau bài một.
-> Bài cặp đôi hai ý: vật sống nào cũng cử động (kể cả cây, chỉ là rất chậm), nhưng cử động chưa chắc đã sống. Sửa `moving_means_alive` ở ô Học "Not alive", phần Chơi (món bẫy biết chạy, biết bay) và câu q6 (gắn key).
+> Bài cặp đôi hai ý: vật sống nào cũng cử động (kể cả cây, chỉ là rất chậm), nhưng cử động chưa chắc đã sống. Sửa `moving_means_alive` ở ô Học "Not alive" và câu q6 (gắn key). Phần Chơi trước có món bẫy biết chạy, biết bay; SK-071 bước 2 (28–29/11) bỏ bẫy, giỏ chỉ còn ba cách di chuyển của con vật.
 > Không dùng ví dụ hoa hướng dương (sườn ghi `[CẦN KIỂM]`: chỉ cây non quay theo mặt trời). Ví dụ cây cử động: dây mướp leo giàn, cây non nghiêng về phía sáng, cây trinh nữ cụp lá.
 
 ## Ý chính
@@ -216,51 +217,47 @@ term_keys: move, alive
 
 ## Chơi
 
-> Bé chọn ba con vật biết di chuyển; kệ có con biết đi (mèo, chó), biết bơi (cá chép), biết bay (chim sẻ, cò). Đạt khi khay có đủ ba con vật (SK-072, `fill_no_limit`: không cần mỗi kiểu di chuyển một con; con mèo, con chó, chim sẻ vẫn đạt). Đồ vật không vào khay: nó trượt về kệ và app đọc `has_limited`.
-> SK-072 (25/11): bỏ "đủ nhóm" làm Chơi **mất một phần ý chính một** (con vật di chuyển nhiều kiểu: đi, bơi, bay): bé có thể chọn hai con biết đi và một con biết bay. Ý chính ba (có thứ cử động được nhưng không phải vật sống) còn nguyên nhờ ba bẫy. `prompt` cũ "Pick three animals that move differently" · "Chọn ba con vật di chuyển khác nhau" và `balanced` cũ "Great! They each move in their own way." · "Tuyệt! Mỗi con di chuyển một kiểu." sai khi hai con cùng kiểu; đổi cả hai. Đã báo trong ticket SK-072.
-> Món bẫy cử động giống một nhóm: ô tô đồ chơi chạy (giống "Biết đi"), bóng bay bay lên (giống "Biết bay"), khủng long đồ chơi có chân. Không có món bẫy cho nhóm "Biết bơi" vì đồ chơi nổi (vịt nhựa) là ví dụ của nguồn tham khảo.
-> Kệ tám món, toàn ảnh chụp. Cấu trúc ba nhóm đi, bơi, bay giống kệ bài một chủ đề trước; ý khác: ở đây món bẫy là đồ vật biết cử động.
+> Xếp vào giỏ (`sort_into_groups`, SK-071 bước 2, 28–29/11, nháp AI; chế độ từng giỏ một): ba giỏ theo cách di chuyển, đúng mục tiêu "kể được vật sống cử động thế nào": biết bơi (cá chép), biết bay (chim sẻ), biết đi (mèo, chó). Bốn thẻ. Thẻ sai không vào giỏ; xếp hết bốn thẻ là xong. Lấy lại trọn ý chính một mà SK-072 làm yếu (con vật di chuyển nhiều kiểu): mỗi kiểu một giỏ.
+> **Bỏ ba món bẫy** (ô tô đồ chơi, bóng bay, khủng long đồ chơi; nhóm "Not alive"), theo SK-071 Quyết định 2. Ý chính ba và `moving_means_alive` (cử động chưa chắc là sống) còn ở ô Học "Not alive" và câu q6 (bóng bay, ô tô đồ chơi là lựa chọn sai, có `feedback`). Không cần đề xuất câu mới.
+> Thẻ cò thành ảnh giỏ "Biết bay": ảnh cò bay là ảnh ô Học "Animals move" (ưu tiên ô Học, luật SK-071 Quyết định 24), khác loài với thẻ chim sẻ. Giỏ "Biết đi" và "Biết bơi" không lấy được ảnh ô Học (ô Học chỉ có cò, dây mướp, trinh nữ, ô tô đồ chơi): dùng lại trâu gặm cỏ (thấy đủ bốn chân) và cá heo nhảy khỏi mặt biển của chủ đề *Gọi tên và nhóm động vật*, khác loài với mọi thẻ. Cá heo bơi mà không phải cá, không giống cá chép.
+> Thứ tự giỏ: "Biết bơi" trước (cá trong nước, dễ thấy nhất), rồi "Biết bay" (cánh), "Biết đi" là giỏ cuối. Để "Biết đi" cuối vì chim sẻ cũng đi, nhảy trên đất: mở giỏ "Biết đi" trước thì bé chạm chim sẻ sẽ bị từ chối dù không sai hẳn.
+> Ba giỏ đi, bơi, bay giống bài một *Gọi tên và nhóm động vật* (chế độ mẫu #1). Lộ trình mẫu #1 (SK-081) sẽ đổi giỏ bài đó sang "nuôi trong nhà / ngoài đồng", nên hai bài sẽ không còn trùng (PM chốt qua đêm, Duy xem lại).
 
 ### tray
 id: 9d91a8ae-c2a5-4742-b563-9a15234c3801
-type: build_tray
+type: sort_into_groups
 version: 1
-prompt.en: Pick three animals that move
-prompt.vi: Chọn ba con vật biết di chuyển
-capacity: 3
-success_when: fill_no_limit
-messages.start.en: Pick three animals that move.
-messages.start.vi: Em chọn ba con vật biết di chuyển nhé.
-messages.balanced.en: Great! All three are alive and move.
-messages.balanced.vi: Tuyệt! Cả ba đều là vật sống và biết di chuyển.
-messages.has_limited.en: Things can move, but they are not alive.
-messages.has_limited.vi: Đồ vật có thể cử động, nhưng không phải vật sống.
-> Lời nhắn `has_limited` đúng với cả ba món bẫy (ô tô đồ chơi, bóng bay, khủng long đồ chơi). SK-072 đổi câu cũ "That one moves, but it is not alive." · "Thứ này cử động được, nhưng không phải vật sống.": giờ câu phát mỗi lần bé đưa một món bẫy vào, mà khủng long đồ chơi tự nó không cử động. Câu mới nói chung về đồ vật (ý chính ba), đúng với cả ba món. Lời nhắn `balanced` đối lại `has_limited` (sống và di chuyển), đúng với mọi bộ ba đạt.
-> SK-072 (25/11): `success_when` đổi sang `fill_no_limit`; bỏ `messages.full` và ba `messages.missing.*`. Đổi `prompt`, `start` (cũ "Find one that walks, swims and flies." · "Em tìm một con biết đi, một con biết bơi, một con biết bay nhé.") và `balanced` (ghi chú ở mục Chơi), `has_limited` (ghi chú ngay trên). Sinh lại tám clip (`prompt`, `start`, `balanced`, `has_limited`, EN và VI).
-
-#### group tray_walk
-label.en: Walks
-label.vi: Biết đi
-color: gi_dong
-role: required
+prompt.en: Put each animal in its basket.
+prompt.vi: Em xếp mỗi con vật vào đúng giỏ nhé.
+messages.start.en: How does each animal move?
+messages.start.vi: Mỗi con vật di chuyển thế nào nhỉ?
+messages.done.en: Great! Animals swim, fly or walk.
+messages.done.vi: Tuyệt! Con vật có con bơi, có con bay, có con đi.
+> `prompt` sáu từ, `start` năm từ, `done` sáu từ. `start` không nêu tên giỏ. Lời `balanced`, `has_limited` cũ bỏ (khay SK-072).
 
 #### group tray_swim
 label.en: Swims
 label.vi: Biết bơi
 color: cham
-role: required
+image.brief: Dùng lại hình `tray_dolphin` ở bài `goi-ten-va-nhom-dong-vat/dong-vat-co-vu`. Từ khoá tìm ảnh (EN): dolphin jumping out of sea NOAA
+image.alt.en: A dolphin jumping out of the sea
+image.alt.vi: Cá heo nhảy lên khỏi mặt biển
 
 #### group tray_fly
 label.en: Flies
 label.vi: Biết bay
 color: vang_hoe
-role: required
+image.brief: Dùng lại hình `explore_animals_move`. Từ khoá tìm ảnh (EN): white egret flying over grass
+image.alt.en: An egret flying over the grass
+image.alt.vi: Con cò bay trên bãi cỏ
 
-#### group tray_not
-label.en: Not alive
-label.vi: Không phải vật sống
-color: do_son
-role: limit
+#### group tray_walk
+label.en: Walks
+label.vi: Biết đi
+color: gi_dong
+image.brief: Dùng lại hình `explore_plants` ở bài `goi-ten-va-nhom-dong-vat/con-vat-an-gi`. Từ khoá tìm ảnh (EN): water buffalo grazing grass field
+image.alt.en: A buffalo eating grass
+image.alt.vi: Con trâu gặm cỏ
 
 #### item tray_cat
 label.en: Cat
@@ -269,14 +266,8 @@ group: tray_walk
 image.brief: Dùng lại hình `w3_cat` ở bài `khung-long/khung-long-la-gi`. Từ khoá tìm ảnh (EN): tabby cat on step side view
 image.alt.en: A cat on a step
 image.alt.vi: Con mèo trên bậc thềm
-
-#### item tray_car
-label.en: Toy car
-label.vi: Ô tô đồ chơi
-group: tray_not
-image.brief: Dùng lại hình `tray_car` ở bài `sinh-vat-song-o-dau/vat-song-hay-khong-song`. Từ khoá tìm ảnh (EN): red plastic toy car side view
-image.alt.en: A red toy car
-image.alt.vi: Chiếc ô tô đồ chơi màu đỏ
+feedback.en: Look at its four legs.
+feedback.vi: Em nhìn bốn cái chân của nó nhé.
 
 #### item tray_carp
 label.en: Carp
@@ -285,14 +276,8 @@ group: tray_swim
 image.brief: Dùng lại hình `explore_fish` ở bài `goi-ten-va-nhom-dong-vat/ca-va-luong-cu`. Từ khoá tìm ảnh (EN): common carp swimming underwater side view
 image.alt.en: A carp swimming
 image.alt.vi: Con cá chép đang bơi
-
-#### item tray_balloon
-label.en: Balloon
-label.vi: Quả bóng bay
-group: tray_not
-image.brief: Dùng lại hình `w1_balloon` ở bài `ho-hap/vi-sao-ta-phai-tho`. Từ khoá tìm ảnh (EN): red balloon plain background
-image.alt.en: A red balloon
-image.alt.vi: Quả bóng bay màu đỏ
+feedback.en: Look at its fins and tail.
+feedback.vi: Em nhìn vây và đuôi của nó nhé.
 
 #### item tray_dog
 label.en: Dog
@@ -301,6 +286,8 @@ group: tray_walk
 image.brief: Dùng lại hình `explore_pets` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): yellow dog lying porch Vietnam
 image.alt.en: A dog lying on the floor
 image.alt.vi: Chú chó nằm trên sàn nhà
+feedback.en: Does it have wings or fins?
+feedback.vi: Nó có cánh hay có vây không?
 
 #### item tray_sparrow
 label.en: Sparrow
@@ -309,22 +296,9 @@ group: tray_fly
 image.brief: Dùng lại hình `tray_sparrow` ở bài `ho-hap/vi-sao-ta-phai-tho`. Từ khoá tìm ảnh (EN): Eurasian tree sparrow perched branch
 image.alt.en: A sparrow on a branch
 image.alt.vi: Chim sẻ đậu trên cành
-
-#### item tray_dinosaur
-label.en: Toy dinosaur
-label.vi: Khủng long đồ chơi
-group: tray_not
-image.brief: Dùng lại hình `q6` ở bài `khung-long/trai-dat-rat-lau-ve-truoc`. Từ khoá tìm ảnh (EN): plastic toy dinosaur on table
-image.alt.en: A toy dinosaur on a table
-image.alt.vi: Khủng long đồ chơi trên bàn
-
-#### item tray_egret
-label.en: Egret
-label.vi: Con cò
-group: tray_fly
-image.brief: Dùng lại hình `tray_egret` ở bài `ho-hap/vi-sao-ta-phai-tho`. Từ khoá tìm ảnh (EN): white egret flying over grass
-image.alt.en: An egret flying over the grass
-image.alt.vi: Con cò bay trên bãi cỏ
+feedback.en: Look! Does it have wings?
+feedback.vi: Em nhìn xem, nó có cánh không?
+> `feedback` bốn tới sáu từ EN, chỉ chỗ cần nhìn (chân, vây, cánh), không gọi tên giỏ. VI dùng "nó" vì app vừa đọc tên thẻ.
 
 ## Quiz
 
@@ -523,7 +497,7 @@ explanation_correct.vi: Đúng rồi! Cây trinh nữ lớn lên, nên là vật
 explanation_wrong.en: The answer is the sensitive plant. It grows.
 explanation_wrong.vi: Đáp án là cây trinh nữ. Cây trinh nữ lớn lên.
 > Câu misconception (`moving_means_alive`), bằng hình: hai lựa chọn sai là đồ vật cử động rõ (ô tô chạy, bóng bay bay lên), đáp án là cây. Bé nghĩ "cử động là sống" sẽ chọn đồ vật.
-> DOK 2: phân loại bằng dấu hiệu "lớn lên, cần nước", không bằng dấu hiệu "cử động". Ba hình bé đều đã gặp (trinh nữ ở Học hôm nay, ô tô ở bài một và kệ Chơi, bóng bay ở kệ Chơi).
+> DOK 2: phân loại bằng dấu hiệu "lớn lên, cần nước", không bằng dấu hiệu "cử động". Ba hình bé đều đã gặp (trinh nữ ở Học hôm nay, ô tô ở bài một và ô Học "Not alive", bóng bay ở câu q6 bài một). SK-071 bước 2 bỏ ô tô, bóng bay khỏi Chơi; đáp án vẫn không là hình lạ duy nhất.
 
 #### option q6_sensitive
 correct: true
@@ -623,11 +597,24 @@ image.alt.vi: Cây trinh nữ có hoa màu hồng
 - **Ảnh khó:** trinh nữ đang xoè lá (nhiều ảnh chụp lúc lá đã cụp; câu q2 cần ảnh lá xoè). Dây mướp: chọn ảnh thấy rõ tua xoắn, không chỉ thấy lá.
 - **q4 (`order_sequence`):** dây mướp, ốc sên, con cò cùng cỡ trong khung vuông.
 - **Dùng lại:** bài một (`explore_plants`, `tray_car`); chủ đề *Gọi tên và nhóm động vật* (`w1`, `w1_lotus`, `explore_pets`, `explore_fish`, `tray_snail`); *Khủng long* (`w3_cat`, `q4_frog`, `q6`); *Hô hấp* (`tray_egret`, `tray_sparrow`, `w1_balloon`); *Bề mặt Trái Đất* (`w1_ball`).
-- **Màu:** Học: con vật cử động `gi_dong`, cây cử động chậm `vang_hoe`, cây trinh nữ `cham`, không phải vật sống `nau_dat`. Chơi: biết đi `gi_dong`, biết bơi `cham`, biết bay `vang_hoe`, không phải vật sống `do_son`.
+- **Màu:** Học: con vật cử động `gi_dong`, cây cử động chậm `vang_hoe`, cây trinh nữ `cham`, không phải vật sống `nau_dat`. Giỏ: biết bơi `cham`, biết bay `vang_hoe`, biết đi `gi_dong`.
+- **Màn giỏ (SK-071 bước 2):** giỏ "Swims" là cá heo nhảy khỏi mặt biển (thẻ: cá chép); giỏ "Flies" là cò bay của ô Học (thẻ: chim sẻ); giỏ "Walks" là trâu gặm cỏ (thẻ: mèo, chó). Ảnh giỏ khung vuông `tray_item`; trâu phải thấy rõ bốn chân. Không ảnh mới.
+- **Số chỗ dùng mỗi ảnh trong bài** (luật 7 tối đa ba chỗ), các ảnh của màn giỏ; chốt sau khi phiên chính chạy `images check`:
+
+  | Ảnh (gốc) | Chỗ dùng trong bài | Số chỗ |
+  | --- | --- | --- |
+  | `ho-hap/tray_egret` cò bay | ô Học "Animals move", q4_egret, giỏ "Flies" | 3 |
+  | `dong-vat-co-vu/tray_dolphin` cá heo | giỏ "Swims" | 1 |
+  | `con-vat-an-gi/explore_plants` trâu gặm cỏ | giỏ "Walks" | 1 |
+  | `w3_cat` mèo | thẻ, q1_cat | 2 |
+  | `explore_pets` chó | thẻ | 1 |
+  | `ho-hap/tray_sparrow` chim sẻ | thẻ, q1_sparrow | 2 |
+  | `explore_fish` cá chép | thẻ, w2_carp, q1_carp, từ `move` | 4 (quá luật 7 từ trước, không do giỏ; SK-077) |
+  | `tray_car` ô tô đồ chơi, `w1_balloon` bóng bay | không còn ở Chơi; ô Học, q6 | 2 và 1 |
 
 ## Ghi chú cho dev
 
-- **Block và format:** Học `explore_groups` bốn nhóm + `word_list` (move, alive). Chơi `build_tray` ba chỗ, ba nhóm `required`, một nhóm `limit`, tám món. Khởi động `single_choice` (w1, w2; hai lựa chọn). Quiz `single_choice` (q1, q3, q6), `true_false` (q2 Đúng, q5 Sai), `order_sequence` (q4). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`moving_means_alive`).
+- **Block và format:** Học `explore_groups` bốn nhóm + `word_list` (move, alive). Chơi `sort_into_groups` (SK-071 bước 2): ba giỏ (`tray_swim`, `tray_fly`, `tray_walk`, theo thứ tự mở), bốn thẻ, không món bẫy. Khởi động `single_choice` (w1, w2; hai lựa chọn). Quiz `single_choice` (q1, q3, q6), `true_false` (q2 Đúng, q5 Sai), `order_sequence` (q4). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`moving_means_alive`).
 - **Vị trí đáp án đúng:** hết hiệu lực 15/11 (SK-047, app xáo lựa chọn và thẻ xếp thứ tự). q4 thứ tự đúng: dây mướp, ốc sên, con cò.
-- **Màn Chơi, ví dụ để kiểm (SK-072, `fill_no_limit`):** Con mèo, Cá chép, Chim sẻ → `balanced`; Con mèo, Con chó, Con cò → `balanced`; Con chó, Cá chép (hai món) → `start`; đưa Quả bóng bay, Ô tô đồ chơi hay Khủng long đồ chơi vào → món bị từ chối, trượt về kệ, app đọc `has_limited`, khay không đổi.
+- **Màn Chơi, ví dụ để kiểm (`sort_into_groups`, từng giỏ một; bài kiểm lại "Sai không vào giỏ" của SK-071):** mở màn → `start`, giỏ "Swims" mở; chạm Con mèo → thẻ về kệ, đọc `feedback` ("Look at its four legs."); chạm Cá chép → vào giỏ, giỏ đóng, giỏ "Flies" mở; chạm Chim sẻ → giỏ đóng, giỏ "Walks" mở; chạm Con mèo, Con chó → `done` và mũi tên sang Quiz.
 - **Từ EN có thể ngoài Starters/Movers:** move, alive, slowly, sensitive plant, vine, egret, carp, balloon, swing, fold.

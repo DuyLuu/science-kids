@@ -207,58 +207,50 @@ term_keys: sense, smell, taste
 
 ## Chơi
 
-> Mai nhắm mắt ngồi ở nhà bà. Bé tìm cho mỗi giác quan còn dùng được một tin: một tiếng động cho tai (gà gáy hoặc mưa trên mái nhà), một mùi cho mũi (hoa nhài hoặc ngô nướng), một điều chạm cho da (lông mèo con hoặc nước mát trên tay). Không được chọn thứ phải mở mắt mới thấy.
-> - Bẫy là cầu vồng và cánh bướm: đẹp, có ở làng quê, nhưng chỉ mắt mới nhận ra màu. Lời nhắn `has_limited` nói lý do.
-> - Trò chơi dạy ý chính hai: mỗi giác quan gửi tin riêng; mắt nhắm thì các giác quan khác vẫn gửi tin về não.
-> - Cả kệ là ảnh chụp (Quy ước hình, mục hai). Lời nhắn không gọi tên vật chứa. Nhãn món nói rõ tin là tiếng, mùi hay điều chạm, vì ảnh chỉ cho thấy nguồn của tin.
+> Xếp vào ba giỏ cùng lúc (`sort_into_groups`, SK-079, 29/11, nháp AI; thay khay `build_tray` đã bỏ ở SK-078). Mai nhắm mắt ngồi ở nhà bà. Bé xếp sáu tin vào ba giỏ theo giác quan nhận tin: tai (gà gáy, mưa trên mái nhà), mũi (hoa nhài, ngô nướng), da (lông mèo con, nước mát trên tay). Thẻ sai không vào giỏ; xếp hết sáu thẻ là xong.
+> - Trò chơi dạy ý chính hai: mỗi giác quan gửi tin riêng; mắt nhắm thì các giác quan khác vẫn gửi tin về não. Mỗi giỏ nay có hai tin, nên bé gặp đủ cả sáu tin (khay cũ chỉ cần ba).
+> - **Bỏ hai món bẫy** (cầu vồng, cánh bướm; nhóm `limit` "Not with eyes closed"), theo luật giỏ: không món bẫy, không nhóm `limit` (SK-071 Quyết định 2, SK-079 mục B). Ý của bẫy cũ (màu sắc chỉ mắt nhận ra) đã có ở Quiz: câu q3 (tin đèn đỏ cần mắt, lưỡi không nhận được), `feedback` q1_eye ("Your eyes see colours and shapes."), câu q4 (Lan bịt mắt, chỉ còn da cảm nhận). Không đề xuất câu mới.
+> - **Hai hình bẫy bài khác còn dùng lại**, nên mục chọn ảnh của chúng ở `content/images` phải giữ (SK-078: mục chọn ảnh của khay cũ vẫn còn): `tray_butterfly` (bài bốn, câu q1, q5) và `tray_rainbow` (Explorer *Cơ thể của em* bài bốn, bài năm). Biên tập không sửa bài bốn phần Quiz, không sửa Explorer; ghi ở SK-079 mục "Lô giỏ pilot" để tester kiểm `images check`.
+> - Ảnh giỏ: ba hình vẽ của bộ giác quan (tai `nao-dieu-khien-co-the/w1_ear`, mũi `tray_nose` của *Hô hấp*, bàn tay `day-than-kinh-truyen-tin/q5_hand`), cùng nét, không trùng ảnh thẻ nào (thẻ toàn ảnh chụp nguồn của tin). Không lấy ô Học vì: `explore_five` là hình ghép cả năm giác quan; `explore_send` (trống trường) là một nguồn tiếng, đặt trên giỏ dễ bị hiểu là một tin; `explore_taste` (bát phở) đã dùng ba chỗ (ô Học, q6, từ `taste`); `explore_join` (xoài) không gắn một giác quan. Bàn tay đứng cho làn da như ở ô `explore_five`.
+> - Kệ là ảnh chụp (Quy ước hình, mục hai). Nhãn thẻ nói rõ tin là tiếng, mùi hay điều chạm, vì ảnh chỉ cho thấy nguồn của tin.
 
 ### tray
 id: 9a113c6e-6de9-467a-ae92-d3398690a986
-type: build_tray
+type: sort_into_groups
 version: 1
-prompt.en: Eyes closed! Find three messages
-prompt.vi: Nhắm mắt lại! Tìm ba tin
-capacity: 3
-success_when: all_required_and_no_limit
-messages.start.en: Mai closes her eyes at Grandma's. Find one for each sense.
-messages.start.vi: Mai nhắm mắt ngồi ở nhà bà. Em tìm cho mỗi giác quan một tin nhé.
-messages.full.en: No more room! Tap one to take it off.
-messages.full.vi: Hết chỗ rồi! Em chạm vào để bỏ ra nhé.
-messages.balanced.en: Great! Her ears, nose and skin still send messages.
-messages.balanced.vi: Tuyệt! Tai, mũi và da của Mai vẫn gửi tin về não.
-messages.has_limited.en: Mai's eyes are closed. She cannot see that.
-messages.has_limited.vi: Mai đang nhắm mắt. Bạn ấy không nhìn thấy cái đó.
-messages.missing.tray_ears.en: You still need a message for the ears.
-messages.missing.tray_ears.vi: Em còn thiếu một tin cho tai.
-messages.missing.tray_nose.en: You still need a message for the nose.
-messages.missing.tray_nose.vi: Em còn thiếu một tin cho mũi.
-messages.missing.tray_skin.en: You still need a message for the skin.
-messages.missing.tray_skin.vi: Em còn thiếu một tin cho da.
+prompt.en: Eyes closed! Sort the messages.
+prompt.vi: Nhắm mắt lại! Em xếp các tin vào đúng giỏ nhé.
+messages.start.en: Mai closes her eyes at Grandma's. Which sense gets each message?
+messages.start.vi: Mai nhắm mắt ngồi ở nhà bà. Mỗi tin đến với giác quan nào?
+messages.done.en: Great! Her ears, nose and skin still send messages.
+messages.done.vi: Tuyệt! Tai, mũi và da của Mai vẫn gửi tin về não.
+> `prompt` năm từ, `start` hai câu sáu và năm từ, `done` chín từ. `done` giữ chữ `balanced` của khay cũ (clip có sẵn, chỉ đổi khoá). `start` không nêu tên giỏ.
+> Bỏ `capacity`, `success_when`, `messages.full`, `messages.has_limited`, `messages.missing.*`.
 
 #### group tray_ears
 label.en: Ears
 label.vi: Tai
 color: cham
-role: required
+image.brief: Dùng lại hình `nao-dieu-khien-co-the/w1_ear`
+image.alt.en: An ear
+image.alt.vi: Một cái tai
 
 #### group tray_nose
 label.en: Nose
 label.vi: Mũi
 color: vang_hoe
-role: required
+image.brief: Dùng lại hình `tray_nose` ở bài `ho-hap/duong-di-cua-khong-khi`
+image.alt.en: A nose
+image.alt.vi: Cái mũi
 
 #### group tray_skin
 label.en: Skin
 label.vi: Da
 color: gi_dong
-role: required
-
-#### group tray_eyes_only
-label.en: Not with eyes closed
-label.vi: Không nhận ra khi nhắm mắt
-color: do_son
-role: limit
-> Nhãn `limit` dạng "Not …" · "Không …", gọi tên loại, không gọi tên món bẫy (`_topic.md`, mục "Khi soạn bốn bài").
+image.brief: Dùng lại hình `day-than-kinh-truyen-tin/q5_hand`
+image.alt.en: A hand
+image.alt.vi: Một bàn tay
+> Ba tên giỏ là tên bộ phận, cùng dạng (danh từ một từ), như nhóm khay cũ.
 
 #### item tray_rooster
 label.en: Rooster crowing
@@ -267,14 +259,8 @@ group: tray_ears
 image.brief: Dùng lại hình `nao-dieu-khien-co-the/w1`
 image.alt.en: A rooster crowing
 image.alt.vi: Con gà trống đang gáy
-
-#### item tray_rainbow
-label.en: Rainbow colours
-label.vi: Màu cầu vồng
-group: tray_eyes_only
-image.brief: [ảnh] Cầu vồng hiện trên cánh đồng xanh sau cơn mưa, chụp rộng; không có người, không có nhà có biển chữ, không có chữ. Ảnh designer chọn 10/11 là ruộng khoai môn, gần cảnh ruộng lúa nhất trong ảnh hợp giấy phép. Từ khoá tìm ảnh (EN): rainbow over green rice field
-image.alt.en: A rainbow over green fields
-image.alt.vi: Cầu vồng trên cánh đồng xanh
+feedback.en: Eyes closed. How do you know it crows?
+feedback.vi: Mắt nhắm, sao em biết gà đang gáy?
 
 #### item tray_jasmine
 label.en: Jasmine smell
@@ -283,6 +269,8 @@ group: tray_nose
 image.brief: Dùng lại hình `nao-dieu-khien-co-the/w2`
 image.alt.en: White jasmine flowers
 image.alt.vi: Những bông hoa nhài trắng
+feedback.en: Mai cannot see the flowers. What reaches her?
+feedback.vi: Mai không thấy hoa. Điều gì tới được với Mai?
 
 #### item tray_kitten
 label.en: Soft kitten fur
@@ -291,6 +279,8 @@ group: tray_skin
 image.brief: [ảnh] Một chú mèo con lông xù nằm cuộn tròn, chụp gần thấy rõ bộ lông mềm, nền trơn hoặc tấm chăn; không có người, không có vòng cổ có chữ. Từ khoá tìm ảnh (EN): fluffy kitten curled up plain background
 image.alt.en: A fluffy kitten
 image.alt.vi: Chú mèo con lông xù
+feedback.en: How does Mai know the fur is soft?
+feedback.vi: Sao Mai biết lông mèo mềm?
 
 #### item tray_rain_roof
 label.en: Rain on the roof
@@ -299,6 +289,8 @@ group: tray_ears
 image.brief: [ảnh] Mưa to rơi trên mái nhà, chụp gần thấy những hạt nước bắn lên; không có người, không có chữ. Ưu tiên mái tôn (kiểu mái quen ở Việt Nam) nếu sau này có ảnh hợp giấy phép; lượt chọn 10/11 không có. Câu w1 bài `ngu-du-giac-va-doi-mu-bao-hiem` dùng lại ảnh này. Từ khoá tìm ảnh (EN): rain on corrugated metal roof close up
 image.alt.en: Rain on a roof
 image.alt.vi: Mưa rơi trên mái nhà
+feedback.en: Mai cannot see the rain. What tells her?
+feedback.vi: Mai không nhìn thấy mưa. Điều gì báo cho Mai?
 > Theo hình designer 10/11: ảnh là mái nhà chung, không phải mái tôn lượn sóng, nên nhãn đổi "tin roof" · "mái tôn" thành "roof" · "mái nhà" cho khớp hình.
 
 #### item tray_corn
@@ -308,14 +300,8 @@ group: tray_nose
 image.brief: [ảnh] Mấy bắp ngô đang nướng trên bếp than hồng, khói mỏng bốc lên, chụp gần; không thấy mặt người bán, không có biển quán, không có chữ. Từ khoá tìm ảnh (EN): grilled corn on charcoal street food
 image.alt.en: Corn grilling on charcoal
 image.alt.vi: Ngô đang nướng trên bếp than
-
-#### item tray_butterfly
-label.en: Butterfly colours
-label.vi: Màu cánh bướm
-group: tray_eyes_only
-image.brief: [ảnh] Một con bướm cánh nhiều màu đậu trên bông hoa, chụp gần, cánh xoè rõ; không có người, không có chữ. Từ khoá tìm ảnh (EN): colorful butterfly on flower open wings
-image.alt.en: A colourful butterfly on a flower
-image.alt.vi: Con bướm nhiều màu trên bông hoa
+feedback.en: What drifts from the corn to Mai?
+feedback.vi: Từ bắp ngô nướng, cái gì bay tới chỗ Mai?
 
 #### item tray_water
 label.en: Cool water on hands
@@ -324,6 +310,9 @@ group: tray_skin
 image.brief: [ảnh] Đôi bàn tay hứng dòng nước chảy từ vòi hoặc từ gáo nước, chụp gần, chỉ thấy tay và nước; vòi không có nhãn hiệu, không thấy mặt, không có chữ. Từ khoá tìm ảnh (EN): hands under running water close up
 image.alt.en: Hands under running water
 image.alt.vi: Đôi tay hứng dòng nước
+feedback.en: Where does Mai feel the cool water?
+feedback.vi: Mai thấy nước mát ở chỗ nào?
+> `feedback` sáu thẻ bảy tới tám từ EN, hỏi tin tới với Mai bằng cách nào (nghe, ngửi hay chạm, bé tự suy ra), không gọi tên giỏ. VI dùng tên Mai cho khớp `start`.
 
 ## Quiz
 
@@ -689,31 +678,41 @@ image.alt.vi: Cái lưỡi
 ## Ghi chú cho hoạ sĩ
 
 - **Loại hình** (Quy ước hình ở `_topic.md`): cảnh, đồ vật, thức ăn, con vật là ảnh chụp; bộ phận cơ thể là hình tự vẽ. Hình không có chữ.
-- **Kệ Chơi tám ảnh chụp:** gà gáy, hoa nhài (dùng lại bài một), cầu vồng (trên ruộng khoai môn), mèo con, mưa trên mái nhà, ngô nướng, cánh bướm, nước mát trên tay. Ảnh chỉ cho thấy nguồn của tin; nhãn món nói tin là gì.
+- **Kệ Chơi sáu ảnh chụp (SK-079):** gà gáy, hoa nhài (dùng lại bài một), mèo con, mưa trên mái nhà, ngô nướng, nước mát trên tay. Ảnh chỉ cho thấy nguồn của tin; nhãn thẻ nói tin là gì. SK-079 bỏ hai món bẫy cầu vồng và cánh bướm khỏi phần Chơi; **giữ mục chọn ảnh của hai ảnh này** ở `content/images`, vì bài bốn (câu q1, q5: `tray_butterfly`) và Explorer *Cơ thể của em* bài bốn, năm (`tray_rainbow`) còn dùng lại.
+- **Màn giỏ (SK-079):** ba ảnh giỏ là ba hình vẽ của bộ giác quan, không cần hình mới: giỏ "Ears" là `nao-dieu-khien-co-the/w1_ear`, giỏ "Nose" là `tray_nose` của *Hô hấp*, giỏ "Skin" là `day-than-kinh-truyen-tin/q5_hand`. Ba hình cùng nét, cùng nền kem; thẻ là ảnh chụp, nên giỏ và thẻ khác hẳn nhau.
+- **Số chỗ dùng mỗi ảnh trong bài** (luật 7 tối đa ba chỗ; SK-079, dự kiến theo brief, chốt sau khi chạy `images check`):
+
+  | Ảnh (gốc) | Chỗ dùng trong bài | Số chỗ |
+  | --- | --- | --- |
+  | `nao-dieu-khien-co-the/w1_ear` tai | q1_ear, giỏ "Ears" | 2 |
+  | `ho-hap/duong-di-cua-khong-khi/tray_nose` mũi | giỏ "Nose", từ `blocked_nose` | 2 |
+  | `day-than-kinh-truyen-tin/q5_hand` bàn tay | giỏ "Skin" | 1 |
+  | `nao-dieu-khien-co-the/w2` hoa nhài | thẻ `tray_jasmine`, từ `smell` | 2 |
+  | `q1_tongue` lưỡi | q1, q3_tongue, từ `tongue`, thẻ thưởng | 4 (quá ba từ trước SK-079, không do giỏ; chuyển SK-077) |
+  | `explore_taste` bát phở | ô Học, câu q6, từ `taste` | 3 |
+  | các thẻ còn lại (gà gáy, mèo con, mưa trên mái nhà, ngô nướng, nước trên tay) | thẻ | 1 mỗi ảnh |
+
+  Hình ghép `explore_five` (và thẻ từ q2_senses, từ `sense` dùng lại nó) là một file riêng, không tính vào số chỗ của tai, mũi, bàn tay.
 - **Hình vẽ gốc (chín, theo file chọn ảnh 10/11):** `q1_tongue` (bộ giác quan; lưỡi một màu, không chia vùng); trống trường (`explore_send`); bạn nhỏ bịt mắt (hình câu q4) và ba lựa chọn q4 (gối, mèo con, hòn cuội); ba quả của câu q5. Hình ghép: `explore_five` (năm hình vẽ của bộ giác quan, hai hàng trong ảnh vuông; phần mũi là `tray_nose` của *Hô hấp*).
-- **Ảnh chụp (mười một):** xoài chín, bát phở (Học); sáu món kệ Chơi mới (cầu vồng, mèo con, mưa trên mái nhà, ngô nướng, cánh bướm, nước trên tay); chanh cắt đôi (q1); đèn giao thông (q3); sạp hoa quả (q5).
+- **Ảnh chụp (chín trong bài từ SK-079; mười một trước đó):** xoài chín, bát phở (Học); bốn thẻ Chơi mới (mèo con, mưa trên mái nhà, ngô nướng, nước trên tay); chanh cắt đôi (q1); đèn giao thông (q3); sạp hoa quả (q5). Cầu vồng và cánh bướm không còn ở bài này, ảnh giữ cho các bài dùng lại (xem trên).
 - **Cùng kiểu trong một câu:** w1 ba hình vẽ bộ cơ quan; q1 ba hình vẽ bộ giác quan; q2 ba hình vẽ của bài hai; q3 bốn hình vẽ cùng nét (lưỡi, mắt, dây thần kinh, gân xanh); q4 ba hình vẽ riêng, một vật nguyên cái, nền trơn; q5 ba hình vẽ quả nguyên, nền trơn, cùng cỡ.
 - **An toàn:** đèn giao thông không có số đếm ngược, không có xe biển số. Ảnh ngô nướng, sạp hoa quả không thấy mặt người bán. Bát phở không có biển quán. Bạn nhỏ bịt mắt chụp từ sau.
 - **Dùng lại trong bài:** `explore_send` (câu q2), `explore_taste` (câu q6, từ `taste`), `explore_five` (từ `sense`), `q1_tongue` (ô `explore_five`, câu q3, từ `tongue`, thẻ thưởng). `explore_join` không còn dùng lại ở câu q5 (rà chữ 10/11, N8).
 - **Dùng lại từ bài khác:** bài một `w1` (gà gáy), `w2` (hoa nhài, cả từ `smell`), `explore_move` (w1), `q2_brain` (w1), `w1_ear`, `w1_eye` (q1, q3); bài hai `tray_veins` (w2, q2, q3), `q4_nerve` (q2, q3), `tray_wire` (q2), `q5_hand` (ô `explore_five`); *Hô hấp* `duong-di-cua-khong-khi/tray_heart`, `tray_stomach` (w1), `tray_nose` (ô `explore_five`, từ `blocked_nose`).
-- **Màu:** Học: năm giác quan `vang_hoe`, gửi về não `cham`, ghép lại `gi_dong`, mũi giúp nếm `do_son`. Chơi: tai `cham`, mũi `vang_hoe`, da `gi_dong`, nhóm `limit` `do_son`.
+- **Màu:** Học: năm giác quan `vang_hoe`, gửi về não `cham`, ghép lại `gi_dong`, mũi giúp nếm `do_son`. Giỏ: tai `cham`, mũi `vang_hoe`, da `gi_dong`.
 
 ## Ghi chú cho dev
 
 - **Block và format:**
   - Học: `explore_groups` (`explore`, bốn nhóm), `word_list` (`new_words`, ba từ core).
-  - Chơi: `build_tray` (`tray`): ba chỗ, ba nhóm `required`, một nhóm `limit`, tám món.
+  - Chơi: `sort_into_groups` (`tray`, SK-079): ba giỏ cùng lúc (`tray_ears`, `tray_nose`, `tray_skin`), sáu thẻ (hai mỗi giỏ), không món bẫy; giỏ và thẻ có nhãn chữ EN/VI.
   - Khởi động: `single_choice` (w1 ôn bài một), `true_false` (w2 ôn bài hai, đáp án Sai).
   - Quiz: `single_choice` (q1, q4, q5), `fill_blank_bank` (q2, ba thẻ từ có hình), `multi_choice` (q3), `true_false` (q6, `speaker: na`, đáp án Sai). Bốn format.
   - DOK từ q1 tới q6: 1, 1, 2, 2, 2, 3. Câu có `misconception`: q6, key `taste_only_tongue`.
 - **Vị trí đáp án đúng:** hết hiệu lực 15/11 (SK-047, app xáo lựa chọn).
 - **Tham chiếu:** `recall_from.lesson` trỏ bài một (w1) và bài hai (w2) của chủ đề này, đã có id.
 - **Key đổi sau rà chữ 10/11:** q3 `q3_toe` thành `q3_veins`; q5 `q5_green_mango`, `q5_lime`, `q5_ripe_mango` thành `q5_apple`, `q5_banana`, `q5_strawberry`. Khi `import`, các key cũ mất (lựa chọn không có dòng `id:`).
-- **Màn Chơi, ví dụ để kiểm:**
-  - chạm Tiếng gà gáy, Mùi hoa nhài, Lông mèo con mềm → đạt;
-  - chạm Màu cầu vồng → `has_limited`;
-  - chạm Tiếng gà gáy, Tiếng mưa trên mái nhà, Mùi ngô nướng (thiếu da) → `missing.tray_skin`; chạm Nước mát trên tay → `full`; bỏ Tiếng mưa trên mái nhà, đặt Nước mát trên tay → đạt.
-- **Dòng điều kiện màn Chơi:** "Cần đủ Tai, Mũi, Da · Không nhận ra khi nhắm mắt".
+- **Màn Chơi, ví dụ để kiểm (`sort_into_groups`, SK-079):** mở màn → tự đọc `start`; Mùi ngô nướng vào giỏ "Tai" → thẻ trượt về kệ, hiện `feedback` "What drifts from the corn to Mai?"; sai lần hai → giỏ "Mũi" sáng; Tiếng gà gáy vào "Tai" → thẻ vào giỏ, đọc tên giỏ; xếp hết sáu thẻ → `done`, mũi tên sang Quiz.
 - **Số từ EN trên một màn:**
   - Học khoảng ba mươi hai từ: mục tiêu 10, hướng dẫn 3, bốn nhãn 9, câu dài nhất 9, ô Từ mới 5.
   - Quiz nhiều nhất là q3 (khoảng ba mươi: câu hỏi 12, hướng dẫn 5, bốn nhãn 4, giải thích 9) và q4 (khoảng hai mươi tám).

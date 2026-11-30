@@ -148,7 +148,7 @@
       "same_as": "w1.w1_chick",
       "lesson": "goi-ten-va-nhom-dong-vat/chim-va-bo-sat"
     },
-    "tray.tray_calf_milk": {
+    "tray.tray_milk": {
       "same_as": "learn.explore.explore_calf"
     },
     "tray.tray_kitten_up": {
@@ -174,6 +174,11 @@
         "height": 0.7268
       },
       "note": "Designer (agent) 19/11 lượt 2, SK-053 (tester c5): bản cắt khung vuông món Chơi của learn.explore.explore_piglets, sát vào bốn lợn con đang bú, lợn mẹ chỉ còn mép bụng bên phải."
+    },
+    "tray.tray_puppies": {
+      "same_as": "learn.explore.explore_born",
+      "lesson": "lon-len/vat-song-nao-cung-co-vong-doi",
+      "note": "SK-071 (content-editor 29/11 chiều): thẻ chó con mới sinh của giỏ \"Drinks milk\", thay tray.tray_piglets (cùng cảnh bú với ảnh giỏ nghé bú). tray.tray_piglets ở trên không còn chỗ trỏ trong bài này."
     },
     "tray.tray_calf_field": {
       "same_as": "q3",
@@ -208,7 +213,9 @@
       "lesson": "goi-ten-va-nhom-dong-vat/ca-va-luong-cu"
     },
     "q2": {
-      "same_as": "learn.explore.explore_calf"
+      "same_as": "w1",
+      "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha",
+      "note": "designer 29/11 đêm (SK-082 E2b): theo brief `w1` (goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha)"
     },
     "q3": {
       "same_as": "learn.explore.explore_piglets"
@@ -220,16 +227,6 @@
     "q5": {
       "same_as": "w1",
       "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha"
-    },
-    "q5.q5_cat": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Tabby_cat_sitting_at_hallow_block_at_Japan_(edited).jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/47/Tabby_cat_sitting_at_hallow_block_at_Japan_%28edited%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Tabby cat sitting at hallow block at Japan (edited)",
-      "author": "Toshihiro Gamo from Yokohama, Kanagawa, Japan",
-      "license": "CC BY 2.0",
-      "license_url": "https://creativecommons.org/licenses/by/2.0",
-      "note": "Designer (agent) 19/11, SK-053: chép mục gốc discoverer/khung-long/khung-long-la-gi w3.w3_cat (same_as không sang nhóm tuổi khác)."
     },
     "q5.q5_buffalo": {
       "source": "Wikimedia Commons",
@@ -291,6 +288,54 @@
     },
     "reward.pig_card": {
       "same_as": "learn.explore.explore_piglets"
+    },
+    "tray.tray_hatch": {
+      "same_as": "learn.explore.explore_eggs",
+      "lesson": "goi-ten-va-nhom-dong-vat/chim-va-bo-sat"
+    },
+    "tray.tray_ducklings": {
+      "same_as": "learn.explore.explore_ducklings",
+      "lesson": "lon-len/con-vat-de-trung"
+    },
+    "q2.q2_calf": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Water_buffalo_suckling_calf,_Bario,_Sarawak_1.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Water_buffalo_suckling_calf%2C_Bario%2C_Sarawak_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Water buffalo suckling calf, Bario, Sarawak 1",
+      "author": "watchsmart",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0,
+        "top": 0.1,
+        "width": 1,
+        "height": 0.533
+      },
+      "note": "designer 29/11 tối: cùng ảnh explore_calf, crop 5:2 cho lựa chọn q2 (thấy cả trâu mẹ và nghé đang bú)"
+    },
+    "q2.q2_puppies": {
+      "same_as": "explore_born",
+      "lesson": "lon-len/vat-song-nao-cung-co-vong-doi"
+    },
+    "q2.q2_cat": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Tabby_cat_sitting_at_hallow_block_at_Japan_(edited).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/47/Tabby_cat_sitting_at_hallow_block_at_Japan_%28edited%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Tabby cat sitting at hallow block at Japan (edited)",
+      "author": "Toshihiro Gamo from Yokohama, Kanagawa, Japan",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "note": "designer 29/11 đêm (SK-082 E2b): chép mục `w3.w3_cat` ở discoverer/khung-long/khung-long-la-gi (same_as không qua nhóm tuổi; brief `w3_cat`)."
+    },
+    "q5.q5_frog": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Chinese_Bullfrog_(Hoplobatrachus_rugulosus)_%E8%99%8E%E7%B4%8B%E8%9B%99(%E7%94%B0%E9%9B%9E)7.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Chinese_Bullfrog_%28Hoplobatrachus_rugulosus%29_%E8%99%8E%E7%B4%8B%E8%9B%99%28%E7%94%B0%E9%9B%9E%297.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Chinese Bullfrog (Hoplobatrachus rugulosus) 虎紋蛙(田雞)7",
+      "author": "Thomas Brown",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "note": "designer 29/11 đêm (SK-082 E2b): chép mục `q4.q4_frog` ở discoverer/khung-long/khung-long-la-gi (same_as không qua nhóm tuổi; brief `q4_frog`)."
     }
   }
 }

@@ -55,19 +55,13 @@
     },
     "w3": {
       "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Water_buffalo._(9391143988).jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/10/Water_buffalo._%289391143988%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Water buffalo drinking at a stream",
-      "author": "Bernard Spragg. NZ from Christchurch, New Zealand",
-      "license": "CC0 1.0",
-      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-      "crop": {
-        "left": 0.1084,
-        "top": 0.0216,
-        "width": 0.7031,
-        "height": 0.7567
-      },
-      "note": "SK-043 (designer 13/11): crop cho khung ảnh câu Đúng/Sai 4:3, con vật nằm trọn trong khung."
+      "source_url": "https://commons.wikimedia.org/wiki/File:Chicken_Posing_(209225885).jpeg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Chicken_Posing_%28209225885%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Chicken Posing",
+      "author": "Aleksei Belta",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "note": "designer 29/11 đêm (SK-082 E2b): chép mục `w3.w3_hen` ở discoverer/khung-long/khung-long-la-gi (same_as không qua nhóm tuổi; brief `w3_hen`)."
     },
     "q1": {
       "same_as": "q1",
@@ -213,28 +207,6 @@
       "same_as": "q5",
       "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha"
     },
-    "q5.q5_octopus": {
-      "same_as": "q1.q1_octopus"
-    },
-    "q5.q5_starfish": {
-      "same_as": "q3.q3_starfish"
-    },
-    "q5.q5_seahorse": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Seahorse_-_Hippocampus_guttulatus.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Seahorse_-_Hippocampus_guttulatus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Seahorse - Hippocampus guttulatus",
-      "author": "prilfish",
-      "license": "CC BY 2.0",
-      "license_url": "https://creativecommons.org/licenses/by/2.0",
-      "crop": {
-        "left": 0.0,
-        "top": 0.1999,
-        "width": 1.0,
-        "height": 0.6002
-      },
-      "note": "SK-071 sau tester đợt 4 (designer 28/11): đổi khoá q4.q4_seahorse thành q5.q5_seahorse (lựa chọn cá ngựa ở q4 đổi sang cá vàng; cá ngựa nay chỉ ở q5, là hình gốc của bài). Cùng ảnh, cùng crop 5:2. SK-071 đợt 4 (designer 27/11): hình gốc cá ngựa của bài (thẻ tray_seahorse đã bỏ, brief gốc chuyển về q4_seahorse). Bỏ mục tray.tray_seahorse (crop 1:1), giữ mục này (crop 5:2 đúng khung thẻ 3 lựa chọn). SK-043 (designer 13/11): crop cho khung thẻ 3 lựa chọn 5:2, con vật nằm trọn trong khung."
-    },
     "q6": {
       "source": "Wikimedia Commons",
       "source_url": "https://commons.wikimedia.org/wiki/File:Orange_sea_star_on_a_rock_beside_a_driftwood_log,_Agate_Beach,_Sue-meg_State_Park,_California.jpg",
@@ -334,22 +306,6 @@
       },
       "note": "SK-043 (designer 13/11): crop cho khung ô kệ Chơi 1:1, con vật nằm trọn trong khung."
     },
-    "tray.tray_urchin": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Diadema_antillarum_Flower_Garden_Banks.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Diadema_antillarum_Flower_Garden_Banks.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Diadema antillarum Flower Garden Banks",
-      "author": "NOAA",
-      "license": "Public domain",
-      "license_url": "https://commons.wikimedia.org/wiki/File:Diadema_antillarum_Flower_Garden_Banks.jpg",
-      "crop": {
-        "left": 0.1459,
-        "top": 0.0089,
-        "width": 0.6582,
-        "height": 0.9911
-      },
-      "note": "SK-043 (designer 13/11): crop cho khung ô kệ Chơi 1:1, con vật nằm trọn trong khung."
-    },
     "vocab.octopus": {
       "source": "Wikimedia Commons",
       "source_url": "https://commons.wikimedia.org/wiki/File:Octopus_pacific.jpg",
@@ -446,13 +402,59 @@
       },
       "note": "SK-071 đợt 4 (designer 27/11): chuyển từ khoá tray.tray_octopus (thẻ đã bỏ). SK-043 (designer 13/11): crop cho khung ô kệ Chơi 1:1, con vật nằm trọn trong khung."
     },
+    "tray.tray_bird": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Tierpark_Walldorf_Laufente_1.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Tierpark_Walldorf_Laufente_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Tierpark Walldorf Laufente 1",
+      "author": "R. J. Mathar",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0.1214,
+        "top": 0,
+        "width": 0.6672,
+        "height": 1
+      },
+      "note": "SK-081/SK-071 (content-editor 29/11, nháp; designer xem lại): ảnh giỏ 'Bird' bài ráp hình lớn. Chép nguyên mục tray.tray_bird của goi-ten-va-nhom-dong-vat/chim-va-bo-sat (ảnh gốc w1.w1_duck bài con-vat-nuoi-trong-nha, crop 1:1)."
+    },
+    "tray.tray_fish": {
+      "source": "Openverse/Flickr",
+      "source_url": "https://www.flickr.com/photos/39136124@N00/52022433570",
+      "file_url": "https://live.staticflickr.com/65535/52022433570_5c7e128d06_b.jpg",
+      "title": "Sheepshead Minnow Cyprinodon variegatus",
+      "author": "Paul and Jill",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "openverse_id": "8f30d227-6912-4a67-b2f0-8441d58220cd",
+      "crop": {
+        "left": 0.336,
+        "top": 0.254,
+        "width": 0.328,
+        "height": 0.493
+      },
+      "note": "SK-081/SK-071 (content-editor 29/11, nháp; designer xem lại): ảnh giỏ 'Fish'. Chép nguyên mục tray.tray_fish của cay-quanh-em/rau-qua-ta-an-la-phan-nao-cua-cay (bản cắt vuông của q4.q4_fish bài con-vat-nuoi-trong-nha, designer 18/11)."
+    },
+    "tray.tray_penguin": {
+      "same_as": "tray.tray_penguin",
+      "lesson": "goi-ten-va-nhom-dong-vat/chim-va-bo-sat"
+    },
+    "tray.tray_sparrow": {
+      "same_as": "tray.tray_sparrow",
+      "lesson": "goi-ten-va-nhom-dong-vat/chim-va-bo-sat"
+    },
+    "tray.tray_carp": {
+      "same_as": "tray.tray_carp",
+      "lesson": "goi-ten-va-nhom-dong-vat/ca-va-luong-cu"
+    },
+    "tray.tray_perch": {
+      "same_as": "tray.tray_perch",
+      "lesson": "goi-ten-va-nhom-dong-vat/ca-va-luong-cu"
+    },
+    "tray.tray_octopus": {
+      "same_as": "reward.octopus_card"
+    },
     "tray.tray_soft": {
-      "same_as": "learn.explore.explore_soft"
-    },
-    "tray.tray_spiny": {
-      "same_as": "q6"
-    },
-    "tray.tray_squid": {
       "source": "Wikimedia Commons",
       "source_url": "https://commons.wikimedia.org/wiki/File:Bigfin_Reef_Squid_2.jpg",
       "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Bigfin_Reef_Squid_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -464,25 +466,33 @@
         "left": 0.12,
         "top": 0.0,
         "width": 0.748,
-        "height": 1.0
+        "height": 1
       },
-      "note": "SK-071 đợt 4 (designer 27/11): con mực ống còn sống bơi trên rạn san hô, nhìn nghiêng, thấy thân dài, vây và xúc tu; không thợ lặn, không chữ. Crop 1:1 cho thẻ xếp vào giỏ."
+      "note": "SK-081 (content-editor 29/11): chuyển từ khoá tray.tray_squid (thẻ đã bỏ) sang ảnh giỏ 'Soft body'; cùng ảnh, cùng crop. Mục hải sâm tray.tray_sea_cucumber (NOAA Reef1104, David Burdick, PD) bỏ cùng thẻ. SK-071 đợt 4 (designer 27/11): con mực ống còn sống bơi trên rạn san hô, nhìn nghiêng, thấy thân dài, vây và xúc tu; không thợ lặn, không chữ. Crop 1:1 cho thẻ xếp vào giỏ."
     },
-    "tray.tray_sea_cucumber": {
+    "q5.q5_sponge": {
+      "same_as": "learn.explore.explore_sponge",
+      "note": "designer 29/11 đêm (SK-082 E2b): theo brief `learn.explore.explore_sponge`"
+    },
+    "q5.q5_fern": {
       "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Reef1104_-_Flickr_-_NOAA_Photo_Library.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/43/Reef1104_-_Flickr_-_NOAA_Photo_Library.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "A prickly sea cucumber on the sand",
-      "author": "David Burdick.",
-      "license": "Public domain",
-      "license_url": "https://commons.wikimedia.org/wiki/File:Reef1104_-_Flickr_-_NOAA_Photo_Library.jpg",
-      "crop": {
-        "left": 0.2,
-        "top": 0.0,
-        "width": 0.75,
-        "height": 1.0
-      },
-      "note": "SK-071 đợt 4 (designer 27/11): hải sâm dứa (Thelenota ananas) còn sống nằm trên cát dưới biển, thấy rõ nhiều gai nhọn khắp lưng; NOAA, Guam. Crop 1:1 cho thẻ xếp vào giỏ, cắt bớt phần đuôi bên trái."
+      "source_url": "https://commons.wikimedia.org/wiki/File:Nephrolepis_cordifolia_kz02.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/44/Nephrolepis_cordifolia_kz02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Nephrolepis cordifolia kz02",
+      "author": "Krzysztof Ziarnek, Kenraiz",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "note": "designer 29/11 đêm (SK-082 E2b): chép mục `tray.tray_fern` ở discoverer/khung-long/trai-dat-rat-lau-ve-truoc (same_as không qua nhóm tuổi; brief `tray_fern`)."
+    },
+    "q5.q5_stone": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Beach_pebble.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Beach_pebble.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "A pebble on the sand",
+      "author": "Foncea ( talk )",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "note": "designer 29/11 đêm (SK-082 E2b): chép mục `w1.w1_stone` ở discoverer/ho-hap/vi-sao-ta-phai-tho (same_as không qua nhóm tuổi; brief `w1_stone`)."
     }
   }
 }

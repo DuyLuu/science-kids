@@ -85,7 +85,7 @@
       "same_as": "tray.tray_butterfly",
       "lesson": "goi-ten-va-nhom-dong-vat/con-trung-va-con-vat-nhieu-chan"
     },
-    "tray.tray_sticks": {
+    "tray.tray_help": {
       "source": "Wikimedia Commons",
       "source_url": "https://commons.wikimedia.org/wiki/File:A_pile_of_dead_branches_in_the_moorlands_of_Fochterloerveen;_North-Netherlands,_spring_of_2012.jpg",
       "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/A_pile_of_dead_branches_in_the_moorlands_of_Fochterloerveen%3B_North-Netherlands%2C_spring_of_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -101,7 +101,7 @@
       },
       "note": "SK-046 (designer 14/11): Đống cành khô trên nền cây xanh ở bìa rừng; không có người, không rác. Crop cho khung sq."
     },
-    "tray.tray_rubbish": {
+    "tray.tray_harm": {
       "source": "Wikimedia Commons",
       "source_url": "https://commons.wikimedia.org/wiki/File:Water_bottle,_plastic_jug,_plastic_bag_of_garbage_(34081668035).jpg",
       "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Water_bottle%2C_plastic_jug%2C_plastic_bag_of_garbage_%2834081668035%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -316,42 +316,6 @@
       "same_as": "w1",
       "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha"
     },
-    "q5.q5_butterfly": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Butterfly_Feeding_on_Nectar_(44575670234).jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Butterfly_Feeding_on_Nectar_%2844575670234%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Butterfly Feeding on Nectar (44575670234)",
-      "author": "John Brighenti from Rockville, MD, United States",
-      "license": "CC BY 2.0",
-      "license_url": "https://creativecommons.org/licenses/by/2.0",
-      "crop": {
-        "left": 0,
-        "top": 0.17,
-        "width": 0.9,
-        "height": 0.54
-      },
-      "note": "SK-046 (designer 14/11): cùng ảnh của goi-ten-va-nhom-dong-vat/con-trung-va-con-vat-nhieu-chan `tray_butterfly`, crop riêng. Thẻ 5:2, cả con bướm."
-    },
-    "q5.q5_earthworm": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Aporrectodea_rosea_258682963.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/96/Aporrectodea_rosea_258682963.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Aporrectodea rosea 258682963",
-      "author": "Поляков Александр",
-      "license": "CC BY 4.0",
-      "license_url": "https://creativecommons.org/licenses/by/4.0",
-      "crop": {
-        "left": 0.09,
-        "top": 0.22,
-        "width": 0.8,
-        "height": 0.48
-      },
-      "note": "SK-046 (designer 14/11): cùng ảnh của da-va-dat/the-nao-la-dat-tot `earthworm`, crop riêng. Rà chữ N5: cắt sát con giun, nền đất chỉ còn dải mỏng."
-    },
-    "q5.q5_sparrow": {
-      "same_as": "q1.q1_sparrow",
-      "lesson": "goi-ten-va-nhom-dong-vat/chim-va-bo-sat"
-    },
     "q6": {
       "same_as": "w1",
       "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha"
@@ -436,6 +400,56 @@
         "height": 1.0
       },
       "note": "SK-046 (designer 14/11): Đom đóm đậu trên lá, chụp ban ngày. Crop cho khung sq."
+    },
+    "tray.tray_pond": {
+      "same_as": "q1",
+      "lesson": "goi-ten-va-nhom-dong-vat/ca-va-luong-cu"
+    },
+    "tray.tray_sea": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sea_fans_coral_reef_Pagan_2022.png",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/af/Sea_fans_coral_reef_Pagan_2022.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Sea fans on a coral reef",
+      "author": "NOAA Fisheries/Andrew Gray",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Sea_fans_coral_reef_Pagan_2022.png",
+      "note": "designer 29/11 tối (E1c): chép mục ảnh của discoverer discoverer/ho-hap/vi-sao-ta-phai-tho q4 (brief dùng lại hình bài Discoverer; same_as không qua nhóm tuổi)"
+    },
+    "tray.tray_leaves": {
+      "same_as": "explore_leaves",
+      "lesson": "sinh-vat-song-o-dau/nhung-noi-song-nho-xiu"
+    },
+    "tray.tray_carp": {
+      "same_as": "explore_fish",
+      "lesson": "goi-ten-va-nhom-dong-vat/ca-va-luong-cu"
+    },
+    "tray.tray_starfish": {
+      "same_as": "explore_spiny",
+      "lesson": "goi-ten-va-nhom-dong-vat/oc-bach-tuoc-va-con-vat-bien"
+    },
+    "tray.tray_millipede": {
+      "same_as": "explore_millipedes",
+      "lesson": "goi-ten-va-nhom-dong-vat/con-trung-va-con-vat-nhieu-chan"
+    },
+    "tray.tray_hyacinth": {
+      "same_as": "tray_hyacinth",
+      "lesson": "sinh-vat-song-o-dau/noi-song-cua-cay"
+    },
+    "tray.tray_dolphin": {
+      "same_as": "tray_dolphin",
+      "lesson": "goi-ten-va-nhom-dong-vat/dong-vat-co-vu"
+    },
+    "tray.tray_snail": {
+      "same_as": "tray_snail",
+      "lesson": "goi-ten-va-nhom-dong-vat/oc-bach-tuoc-va-con-vat-bien"
+    },
+    "q5.q5_sticks": {
+      "same_as": "learn.explore.explore_wild_corner",
+      "note": "designer 29/11 đêm (SK-082 E2b): theo brief `learn.explore.explore_wild_corner`"
+    },
+    "q5.q5_water_dish": {
+      "same_as": "q1.q1_water_dish",
+      "note": "designer 29/11 đêm (SK-082 E2b): theo brief `q1.q1_water_dish`"
     }
   }
 }

@@ -142,7 +142,7 @@ sentence.en: Animals eat different foods.
 sentence.vi: Các con vật ăn những thức ăn khác nhau.
 fact.en: Hens even swallow tiny stones to grind food.
 fact.vi: Gà còn nuốt cả sỏi nhỏ để nghiền thức ăn.
-> [CẦN KIỂM] Gà nuốt sạn, sỏi nhỏ; mề có cơ khoẻ nghiền thức ăn cùng sạn. Nguồn (đã mở 25/11): University of Kentucky Cooperative Extension, ASC-203 (PDF), https://publications.mgcafe.uky.edu/sites/publications.ca.uky.edu/files/ASC203.pdf ("When allowed to free-range, chickens will typically eat small stones." · gizzard "made up of two sets of strong muscles which act as the bird's teeth.").
+> Đã kiểm E2 (nguồn đã dẫn): Gà nuốt sạn, sỏi nhỏ; mề có cơ khoẻ nghiền thức ăn cùng sạn. Nguồn (đã mở 25/11): University of Kentucky Cooperative Extension, ASC-203 (PDF), https://publications.mgcafe.uky.edu/sites/publications.ca.uky.edu/files/ASC203.pdf ("When allowed to free-range, chickens will typically eat small stones." · gizzard "made up of two sets of strong muscles which act as the bird's teeth.").
 > Ảnh gà mẹ, gà con bới đất tìm ăn: câu nói về con trong ảnh. Câu không nói "mề" (khái niệm mới); "để nghiền thức ăn" đủ cho bé. Chữ in mười hai từ.
 image.brief: Dùng lại hình `explore_animals` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): hen with chicks pecking yard
 image.alt.en: A hen and chicks looking for food
@@ -164,7 +164,7 @@ sentence.en: Herbivores eat only plants.
 sentence.vi: Con vật ăn thực vật chỉ ăn cây, lá, cỏ, quả.
 fact.en: Rabbits and elephants eat only plants, too.
 fact.vi: Thỏ và voi cũng chỉ ăn thực vật.
-> [CẦN KIỂM] Thỏ và voi là động vật ăn thực vật. Nguồn (đã mở 25/11): Smithsonian's National Zoo, "Asian elephant", https://nationalzoo.si.edu/animals/asian-elephant ("Asian elephants are herbivores."); Animal Diversity Web, "Oryctolagus cuniculus", https://animaldiversity.org/accounts/Oryctolagus_cuniculus/ ("…a generalized herbivore, eating a diverse diet of grasses, leaves…").
+> Đã kiểm E2 (nguồn đã dẫn): Thỏ và voi là động vật ăn thực vật. Nguồn (đã mở 25/11): Smithsonian's National Zoo, "Asian elephant", https://nationalzoo.si.edu/animals/asian-elephant ("Asian elephants are herbivores."); Animal Diversity Web, "Oryctolagus cuniculus", https://animaldiversity.org/accounts/Oryctolagus_cuniculus/ ("…a generalized herbivore, eating a diverse diet of grasses, leaves…").
 > `fact` mang ý của ví dụ hai, ba (thỏ, voi), thêm điều bất ngờ nhỏ (con rất nhỏ và con rất to cùng chỉ ăn cây): câu q2 ("A rabbit eats meat.", Sai), câu w1 bài một *Chuỗi thức ăn* ("Which one eats only plants?", thỏ) và phản hồi con voi ở câu q3 cần (ngoại lệ luật 4). Luật 7: ảnh trâu gặm cỏ, không thấy thỏ, voi.
 image.brief: [ảnh] Một con trâu đang cúi gặm cỏ trên cánh đồng xanh, nhìn ngang, thấy cả con; không có người, không có dây buộc mũi nổi bật, không có chữ. Từ khoá tìm ảnh (EN): water buffalo grazing grass field
 image.alt.en: A buffalo eating grass
@@ -188,7 +188,7 @@ sentence.en: Carnivores eat other animals.
 sentence.vi: Con vật ăn thịt ăn những con vật khác.
 fact.en: Crocodiles and egrets like to eat fish.
 fact.vi: Cá sấu và cò thích ăn cá.
-> [CẦN KIỂM] Cá sấu Xiêm và cò ăn nhiều cá. Nguồn (đã mở 25/11): Virginia Zoo, "Siamese crocodile", https://virginiazoo.org/animal/siamese-crocodile/ ("Diet consists of fish, small mammals, and invertebrates."); Audubon, "Great Egret", https://www.audubon.org/field-guide/bird/great-egret (cò đứng trong nước nông "waiting for fish to come near").
+> Đã kiểm E2 (nguồn đã dẫn): Cá sấu Xiêm và cò ăn nhiều cá. Nguồn (đã mở 25/11): Virginia Zoo, "Siamese crocodile", https://virginiazoo.org/animal/siamese-crocodile/ ("Diet consists of fish, small mammals, and invertebrates."); Audubon, "Great Egret", https://www.audubon.org/field-guide/bird/great-egret (cò đứng trong nước nông "waiting for fish to come near").
 > `fact` mang ý của ví dụ một, hai (cò ăn cá, cá sấu ăn cá): câu w2 bài 6 *Những nơi sống trên Trái Đất* ("A crocodile eats grass and leaves.", Sai) cần (ngoại lệ luật 4). Câu q5 ("An egret eats fish, so it eats meat.") vẫn là DOK 2: `fact` chỉ cho vế đầu, bé phải tự nối "cá là con vật, nên là thịt". Không cảnh săn mồi. Ảnh cò ngậm cá nhỏ: khớp vế cò. Bỏ chữ "both" · "đều" 25/11 theo tester lô 1 (Nên sửa 3): ô kế tiếp tên "Eat both" dùng "both" để dạy ăn tạp, hai câu liền nhau cùng khuôn "both … fish" dễ rối. Chữ in mười một từ.
 image.brief: [ảnh] Một con cò trắng đứng dưới ruộng nước, mỏ đang ngậm một con cá nhỏ, nhìn ngang, thấy cả con; không có máu, không có người, không có chữ. Từ khoá tìm ảnh (EN): egret catching fish rice paddy
 image.alt.en: An egret catching a fish
@@ -212,7 +212,7 @@ sentence.en: Omnivores eat plants and meat.
 sentence.vi: Con vật ăn tạp ăn cả thực vật lẫn thịt.
 fact.en: Bears eat both berries and fish.
 fact.vi: Gấu ăn cả quả mọng lẫn cá.
-> [CẦN KIỂM] Gấu nâu ăn tạp: ăn cây cỏ, quả mọng, cá và thú nhỏ. Nguồn (đã mở 25/11): National Park Service, "Brown bears", https://www.nps.gov/subjects/bears/brown-bears.htm ("Brown bears are omnivorous, eating a mixed diet of plants, berries, fish, and small mammals.").
+> Đã kiểm E2 (nguồn đã dẫn): Gấu nâu ăn tạp: ăn cây cỏ, quả mọng, cá và thú nhỏ. Nguồn (đã mở 25/11): National Park Service, "Brown bears", https://www.nps.gov/subjects/bears/brown-bears.htm ("Brown bears are omnivorous, eating a mixed diet of plants, berries, fish, and small mammals.").
 > Con vật mới, ví dụ chung của thế giới (G2), không lộ đáp án câu q4 (gà). Không trùng câu ví dụ của từ `omnivore` ("People are omnivores."). Luật 7: ảnh đĩa cơm, rau, cá, không thấy gấu. "Quả mọng" nghe thử giọng VI.
 image.brief: [ảnh] Một đĩa cơm có đậu xanh (đậu que) và một miếng cá, chụp từ trên xuống; không có người, không có tay, không có nhãn hiệu, không có chữ. Designer 12/11: không có ảnh hợp lệ mâm cơm gia đình Việt Nam không người, nên dùng một đĩa cơm có rau và cá. Từ khoá tìm ảnh (EN): Vietnamese family meal rice fish morning glory
 image.alt.en: A meal of rice, greens and fish
@@ -223,7 +223,7 @@ examples.2.en: a hen eats seeds and worms
 examples.2.vi: gà ăn thóc và giun
 examples.3.en: a duck eats rice and snails
 examples.3.vi: vịt ăn thóc và ốc
-> [CẦN KIỂM] Gà, vịt nhà ăn thóc, giun, ốc, côn trùng (ăn tạp; biên tập nhớ). Con người ăn tạp.
+> Đã kiểm E2 (kiến thức phổ thông): Gà, vịt nhà ăn thóc, giun, ốc, côn trùng (ăn tạp; biên tập nhớ). Con người ăn tạp.
 > Hình gốc, dùng lại ở câu q4 (hình câu hỏi) và giỏ "Eats both" (SK-071 đợt 4; từ `omnivore` đổi sang ảnh bàn tay em bé). Ảnh mâm cơm khó tìm không có người và chữ; nếu không có, designer báo để hỏi PM có cho phép `[hình vẽ]` riêng ô này không (ô Học được trộn loại hình, khác lựa chọn trong câu).
 
 ### new_words
@@ -244,6 +244,7 @@ term_keys: herbivore, carnivore, omnivore
 > - bỏ thẻ cò (cùng loài ảnh giỏ "Meat-eater"); cá sấu còn lại, `fact` ô "Meat-eaters" nói tới cá sấu;
 > - bỏ thẻ gà mái: câu q4 hỏi "con nào ăn cả thực vật lẫn thịt giống mình", đáp án gà mái. Bé xếp vịt vào giỏ "Ăn tạp", rồi ở câu q4 tự nghĩ sang con gà (vẫn là DOK 2, không nhớ lại đúng thẻ vừa xếp).
 > Bốn thẻ chia hai, một, một. Thêm thẻ ăn thịt thì đụng câu khác (mèo: câu q6 hỏi mèo ăn gì; cò: câu q5), nên để một.
+> **Thứ tự giỏ** (ghi 29/11 chiều, tester SK-071 "Lô nội dung 2" mục d; thứ tự không đổi): "Plant-eater" mở trước: ảnh trâu gặm cỏ dễ thấy nhất, giỏ có hai thẻ. Rồi "Meat-eater" (cò ngậm cá), "Eats both" cuối: ăn tạp là ý khó nhất (phải biết con vật ăn cả hai), nên mở sau cùng, khi thẻ vịt là thẻ còn lại.
 > **Bỏ hai món bẫy** (tượng sư tử đá, cánh diều; nhóm "Not alive"), theo Duy chốt 25/11. Ý phân biệt của bẫy cũ là "vật không sống thì không ăn". **Quiz bài này chưa có câu nào hỏi ý đó**: đề xuất ở SK-071 mục "Content-editor bước 1 (đợt 4)", không thêm câu.
 
 ### tray
@@ -325,6 +326,7 @@ feedback.vi: Em nghĩ xem nó kiếm được gì để ăn nhé.
 
 ## Quiz
 
+> Hình tư duy: cluster (lộ trình ở `_topic.md`).
 > Sáu câu, dễ tới khó. DOK từ q1 tới q6: 1, 1, 1, 2, 2, 2. Hai format: `single_choice` (q1, q3, q4, q6; ba lựa chọn), `true_false` (q2, q5). Bài này không dùng `order_sequence`: thức ăn không có thứ tự tự nhiên (chuỗi thức ăn để dành *Chuỗi thức ăn*, Explorer số ba).
 
 ### q1
@@ -332,17 +334,18 @@ id: 9448eddc-4c78-4570-9169-93aecdfa3f62
 format: single_choice
 version: 1
 dok: 1
-prompt.en: What does a buffalo eat?
-prompt.vi: Con trâu ăn gì?
+prompt.en: A buffalo is a herbivore. What does it eat?
+prompt.vi: Trâu là con vật ăn thực vật. Trâu ăn gì?
 image.brief: Dùng lại hình `w1_buffalo` ở bài `khung-long/trai-dat-rat-lau-ve-truoc`. Từ khoá tìm ảnh (EN): water buffalo drinking stream horns
 image.alt.en: A buffalo drinking at a stream
 image.alt.vi: Con trâu uống nước bên suối
 hint.en: Think of a buffalo in the field.
 hint.vi: Em nhớ lại con trâu ngoài đồng nhé.
-explanation_correct.en: Yes! A buffalo eats only plants.
-explanation_correct.vi: Đúng rồi! Trâu chỉ ăn thực vật.
+explanation_correct.en: Yes! A herbivore eats only plants.
+explanation_correct.vi: Đúng rồi! Con vật ăn thực vật chỉ ăn cây cỏ.
 explanation_wrong.en: The answer is grass. Buffaloes eat plants.
 explanation_wrong.vi: Đáp án là bó cỏ. Trâu ăn thực vật.
+> E2 (content-editor 29/11 tối, nháp AI; SK-082 danh sách E2 #1 bài 6 · q1): thêm từ core `herbivore` vào câu hỏi (câu đầu nói trâu thuộc nhóm nào, câu sau hỏi thức ăn), để bé nghe từ mới ngay cạnh nghĩa. Giữ ý hai, ô q1, `single_choice`, DOK 1, ba lựa chọn. Hai câu EN năm và bốn từ. Đổi chữ: `prompt`, `explanation_correct`.
 > Hình câu hỏi là trâu đang uống nước bên suối, không phải ảnh trâu gặm cỏ của ô Học (bằng chứng của đáp án). Khớp ví dụ Đạt ở luật Explorer số 2 của TEMPLATE.
 
 #### option q1_grass
@@ -493,21 +496,23 @@ id: 3b80c71c-70c5-414a-a0be-5ef95f2ca691
 format: true_false
 version: 1
 dok: 2
-prompt.en: An egret eats fish, so it eats meat.
-prompt.vi: Cò ăn cá, vậy cò là con vật ăn thịt.
+prompt.en: Egrets eat fish, so they are omnivores.
+prompt.vi: Cò ăn cá, vậy cò là con vật ăn tạp.
 image.brief: Dùng lại hình `tray_egret` ở bài `ho-hap/vi-sao-ta-phai-tho`. Từ khoá tìm ảnh (EN): white egret flying over grass
 image.alt.en: An egret flying over the grass
 image.alt.vi: Con cò bay trên bãi cỏ
-answer: true
-hint.en: Is a fish an animal?
-hint.vi: Em nghĩ xem con cá có phải con vật không?
-explanation_correct.en: Yes! An egret is a meat-eater.
-explanation_correct.vi: Đúng rồi! Cò là con vật ăn thịt.
-explanation_wrong.en: This is true. Fish is meat, too.
-explanation_wrong.vi: Câu này đúng. Cá cũng là thịt.
-feedback_false.en: Fish is meat, because fish are animals.
-feedback_false.vi: Cá cũng là thịt, vì cá là con vật.
-> DOK 2: suy ra một điều từ một điều đã biết. Bé hay nghĩ "thịt" chỉ là thịt lợn, thịt gà, nên có thể chạm lắc đầu. Ví dụ bốn của ô "Meat-eaters" đã nói ý này (từ SK-070 lô 1 app không đọc ví dụ: câu thành suy luận thật, gợi ý "Is a fish an animal?" dẫn bé; giải thích dạy lại "fish is meat, too").
+answer: false
+hint.en: What does an omnivore eat?
+hint.vi: Con vật ăn tạp ăn những gì nhỉ?
+explanation_correct.en: Egrets eat fish and frogs. They are meat-eaters.
+explanation_correct.vi: Cò ăn cá và ếch nhái. Cò là con vật ăn thịt.
+explanation_wrong.en: This is false. Omnivores eat plants, too.
+explanation_wrong.vi: Câu này sai. Con vật ăn tạp ăn cả thực vật nữa.
+feedback_true.en: An omnivore eats plants and meat.
+feedback_true.vi: Con vật ăn tạp ăn cả thực vật lẫn thịt.
+> E2 (content-editor 29/11 tối, nháp AI; SK-082 danh sách E2 #1 bài 6 · q5): câu cũ "An egret eats fish, so it eats meat." (Đúng; ý hai, ý hai đã hỏi sáu lần) đổi sang ý ba (ăn tạp), đưa từ core `omnivore` vào câu. Giữ ô q5, `true_false` (khớp Lộ trình câu 5), DOK 2, cùng ảnh cò bay, cùng khuôn "…, so …". DOK 2: bé phải nhớ ăn tạp là ăn **cả** thực vật lẫn thịt, rồi thấy cò chỉ ăn con vật. Đáp án Sai, nên giải thích khi đúng không mở đầu bằng "Yes!". Ý "cá cũng là thịt" của câu cũ còn ở `feedback` lựa chọn cá của câu q1. Câu EN bảy từ. Đổi cả câu: `prompt`, `answer`, `hint`, hai `explanation`, `feedback_true` (thay `feedback_false`).
+> Khoa học: cò là con vật ăn thịt (cá, ếch nhái, tôm tép, côn trùng), như ô "Meat-eaters" và thẻ giỏ "Meat-eater" của bài; nguồn Audubon "Great Egret" đã dẫn ở dòng `>` ô đó (cò rình cá ở nước nông). Không thêm cờ mới.
+> Ghi chú câu cũ: DOK 2: suy ra một điều từ một điều đã biết. Bé hay nghĩ "thịt" chỉ là thịt lợn, thịt gà, nên có thể chạm ngón cái xuống. Ví dụ bốn của ô "Meat-eaters" đã nói ý này (từ SK-070 lô 1 app không đọc ví dụ: câu thành suy luận thật, gợi ý "Is a fish an animal?" dẫn bé; giải thích dạy lại "fish is meat, too").
 > Hình là cò đang bay, không phải ảnh cò ngậm cá của ô Học (bằng chứng). Từ SK-071 đợt 4 ảnh cò ngậm cá còn là ảnh giỏ "Ăn thịt"; bé đã thấy ảnh đó cạnh nhãn "Meat-eaters" ở màn Học, nên giỏ không cho thêm điều gì. Câu vẫn cần bé tự nối "cá là con vật, nên là thịt".
 
 ### q6
@@ -636,7 +641,7 @@ image.brief: Dùng lại hình `w1_buffalo` ở bài `khung-long/trai-dat-rat-la
 image.alt.en: A buffalo drinking at a stream
 image.alt.vi: Con trâu uống nước bên suối
 > SK-077 phần C (đợt 4): thẻ đổi từ ảnh trâu gặm cỏ (ô "Plant-eaters"; từ đợt 4 ảnh đó là ô Học, giỏ "Plant-eater", từ `herbivore`, đủ ba chỗ) sang ảnh trâu bên suối (hình câu q1, lựa chọn q3_buffalo).
-> [CẦN KIỂM] Trâu là loài nhai lại: nuốt cỏ vào dạ cỏ, rồi ợ lên nhai lại (biên tập nhớ). Câu EN tám từ. Thẻ cuối chủ đề là con trâu, con vật gần gũi nhất với bé Việt Nam.
+> Đã kiểm E2 (kiến thức phổ thông): Trâu là loài nhai lại: nuốt cỏ vào dạ cỏ, rồi ợ lên nhai lại (biên tập nhớ). Câu EN tám từ. Thẻ cuối chủ đề là con trâu, con vật gần gũi nhất với bé Việt Nam.
 
 ## Ghi chú cho hoạ sĩ
 

@@ -160,8 +160,9 @@
       "lesson": "goi-ten-va-nhom-dong-vat/chim-va-bo-sat"
     },
     "q3": {
-      "same_as": "explore_spiny",
-      "lesson": "goi-ten-va-nhom-dong-vat/oc-bach-tuoc-va-con-vat-bien"
+      "same_as": "learn.explore.explore_tadpoles",
+      "lesson": "goi-ten-va-nhom-dong-vat/ca-va-luong-cu",
+      "note": "designer 29/11 đêm (SK-082 E2b): theo brief `explore_tadpoles` (goi-ten-va-nhom-dong-vat/ca-va-luong-cu) → ảnh gốc goi-ten-va-nhom-dong-vat/ca-va-luong-cu learn.explore.explore_tadpoles"
     },
     "q3.q3_pond": {
       "same_as": "q1",
@@ -323,6 +324,17 @@
         "height": 1.0
       },
       "note": "SK-046 (designer 14/11): Cá thòi lòi trên mỏm đá bùn ven nước. Crop cho khung sq."
+    },
+    "tray.tray_forest": {
+      "same_as": "learn.explore.explore_amazon",
+      "lesson": "noi-song-tren-trai-dat/rung-mua-nhiet-doi"
+    },
+    "tray.tray_pond": {
+      "same_as": "tray.tray_lotus",
+      "lesson": "sinh-vat-song-o-dau/vat-song-hay-khong-song"
+    },
+    "tray.tray_sea": {
+      "same_as": "learn.explore.explore_sea"
     }
   }
 }

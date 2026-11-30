@@ -8,6 +8,7 @@ est_minutes: 6
 sensitive: false
 archived: false
 ai_draft: true
+thinking_tool: cluster
 ---
 
 ## Tiêu đề
@@ -202,51 +203,62 @@ term_keys: river, lake
 
 ## Chơi
 
-> Bé chọn ba nơi có nước; kệ có sông (sông rộng, sông nhìn từ trên cao), hồ (hồ lặng, hồ Ba Bể), biển. Đạt khi khay có đủ ba nơi có nước đúng (SK-072, `fill_no_limit`: không cần mỗi nhóm một món; hai dòng sông và biển vẫn đạt). Món bẫy không vào khay: nó trượt về kệ và app đọc `has_limited`.
-> SK-072 (25/11): **Chơi mất ý chính của bài** (mục tiêu "phân biệt được sông và hồ"; ý chính một, hai). Nay bé chọn hai dòng sông và biển, hay hai cái hồ và biển, vẫn đạt; trò chơi chỉ còn kiểm "tự nhiên hay người làm". `prompt` cũ "Find a river, a lake and the sea" · "Tìm sông, hồ và biển" và `balanced` cũ "Great! You found three kinds of water." · "Tuyệt! Em đã tìm được ba nơi có nước." (sai khi hai món cùng loại) đổi. Đã báo trong ticket SK-072, chờ SK-071.
-> Món bẫy chứa nước nhưng do người làm ra: bể bơi, bể cá. Cả hai lặng như hồ, nên bé phải nghĩ "tự nhiên hay người làm".
-> Kệ bảy món, toàn ảnh chụp.
+> Xếp vào giỏ (`sort_into_groups`, SK-071 bước 2, 29/11, nháp AI; chế độ từng giỏ một): ba giỏ "Sea" · "Biển" (biển), "River" · "Sông" (sông rộng, sông nhìn từ trên cao), "Lake" · "Hồ" (hồ Ba Bể). Bốn thẻ, một, hai, một. Thẻ sai không vào giỏ; xếp hết bốn thẻ là xong.
+> **Lấy lại ý SK-072 làm mất** (bài thuộc danh sách lấy lại ý "đủ nhóm"): ba nhóm `required` thành ba giỏ, bé phải tách sông khỏi hồ (mục tiêu "tell rivers and lakes apart"; ý chính một, hai). Theo luật.
+> **Bỏ nhóm `limit` "Made by people"** (bể bơi, bể cá), theo SK-071 Quyết định 2: nguyên tắc N1 không là ý chính của bài này. Bể bơi còn ở câu q3 (lựa chọn sai); ý "bể do người làm, không phải hồ" không câu nào hỏi, không đề xuất câu mới (không là ý chính). Thẻ bể bơi là **hình gốc của cả chủ đề** (gốc ở khay bài 1, đã bỏ): brief gốc nay ở lựa chọn `q3_pool` của bài này (bài 6 trỏ về đó). Thẻ bể cá là ảnh mới chỉ dùng ở bài này, không chỗ nào trỏ: bỏ.
+> Thứ tự giỏ: "Sea" trước (nước tới chân trời, dễ thấy nhất), rồi "River", "Lake" là giỏ cuối. Ở giỏ biển, bé phải để sông, hồ lại (thấy bờ); ở giỏ sông, bé phải để hồ Ba Bể lại (bờ bao quanh, không phải dải dài): hai lần nghĩ đúng ý bài.
+> Ảnh giỏ: ô Học River, Lake là chính ảnh thẻ cũ. Giỏ "Lake" lấy thẻ cũ hồ lặng (`explore_lake`, ô Học; thẻ thành ảnh giỏ nên số chỗ không đổi), giỏ "River" lấy dòng nước chảy qua đá (Discoverer `be-mat-trai-dat/dat-va-nuoc-tren-trai-dat` `tray_stream`, chép mục; 29/11 chiều thay ô Học The Mekong vì giống thẻ sông rộng), giỏ "Sea" lấy bãi biển vắng (`goi-ten-va-nhom-dong-vat/oc-bach-tuoc-va-con-vat-bien` `q3`, như bài 1 w1; ô Học bài này không có biển). Ảnh giỏ cùng loại với thẻ nhưng khác cảnh (tên giỏ chính là loại nơi có nước, như cò với sếu ở `noi-song-tren-trai-dat/04`).
+> Toàn ảnh chụp.
 
 ### tray
 id: f43a0299-85e6-4373-960e-97c8480c85fc
-type: build_tray
+type: sort_into_groups
 version: 1
-prompt.en: Pick three pictures of water
-prompt.vi: Chọn ba hình nơi có nước
-capacity: 3
-success_when: fill_no_limit
-messages.start.en: Pick three pictures of water.
-messages.start.vi: Em chọn ba hình nơi có nước nhé.
-messages.balanced.en: Great! Water can flow or be still.
-messages.balanced.vi: Tuyệt! Nước có chỗ chảy đi, có chỗ đứng yên.
-messages.has_limited.en: People made that one.
-messages.has_limited.vi: Cái này do người làm ra.
-> Lời nhắn `has_limited` đúng với cả hai món bẫy (bể bơi, bể cá). Lời nhắn `balanced` là câu chung gộp ý chính một và hai (nước sông chảy, nước hồ đứng yên), không nói riêng món trên khay, nên đúng với mọi bộ ba đạt.
-> SK-072 (25/11): `success_when` đổi sang `fill_no_limit`; bỏ `messages.full` và ba `messages.missing.*`. Đổi `prompt`, `start` (cũ "Pick a river, a lake and the sea." · "Em chọn một dòng sông, một cái hồ và biển nhé.") và `balanced` (ghi chú ở mục Chơi). Bể bơi, bể cá cũng có nước, nên vẫn là món bẫy trông hợp lệnh như trước; `has_limited` giải thích. Sinh lại sáu clip (`prompt`, `start`, `balanced`, EN và VI).
-
-#### group tray_rivers
-label.en: River
-label.vi: Sông
-color: cham
-role: required
-
-#### group tray_lakes
-label.en: Lake
-label.vi: Hồ
-color: gi_dong
-role: required
+prompt.en: Put each picture in its basket.
+prompt.vi: Em xếp mỗi hình vào đúng giỏ nhé.
+messages.start.en: Look at the edges of the water.
+messages.start.vi: Em nhìn bờ quanh mặt nước nhé.
+messages.done.en: Great! Water can flow or be still.
+messages.done.vi: Tuyệt! Nước có chỗ chảy đi, có chỗ đứng yên.
+> `prompt` sáu từ, `start` bảy từ, `done` bảy từ EN. `start` là cách nghĩ để xếp (bờ ở đâu), không gọi tên giỏ; gần gợi ý câu q2 ("Look at the edges of the water."), chấp nhận vì cùng một cách nhìn. `done` giữ đúng chữ `balanced` cũ (câu chung gộp ý chính một, hai). Lời `has_limited` cũ bỏ (khay SK-072).
 
 #### group tray_seas
 label.en: Sea
 label.vi: Biển
 color: vang_hoe
-role: required
+image.brief: Dùng lại hình `q3` ở bài `goi-ten-va-nhom-dong-vat/oc-bach-tuoc-va-con-vat-bien`. Từ khoá tìm ảnh (EN): empty beach blue sea
+image.alt.en: A beach by the sea
+image.alt.vi: Bãi biển vắng
+> Ảnh giỏ: bãi cát và biển, khác thẻ biển (chỉ có nước tới chân trời).
 
-#### group tray_made
-label.en: Made by people
-label.vi: Do người làm ra
-color: do_son
-role: limit
+#### group tray_rivers
+label.en: River
+label.vi: Sông
+color: cham
+image.brief: Dùng lại hình `tray_stream` ở bài `be-mat-trai-dat/dat-va-nuoc-tren-trai-dat`. Từ khoá tìm ảnh (EN): stream small rocks clear water
+image.alt.en: Water flowing over rocks
+image.alt.vi: Nước chảy qua những hòn đá
+> Sửa 29/11 chiều (tester "Lô nội dung 2" mục a): ảnh cũ sông Mê Kông (sông rộng nước nâu, có thuyền) trông giống thẻ "Wide river" (sông Lô, cũng rộng, nước nâu). Nay là dòng nước trong chảy qua đá giữa hai bờ cây (ảnh thẻ suối của Discoverer *Bề mặt Trái Đất* bài 1; khác nhóm tuổi nên designer **chép mục**): khác cảnh với cả hai thẻ sông (nước trong, đá, hẹp), và cho thấy điều bé cần nhớ ở giỏ này: nước sông **chảy** (câu chính ô River). Nhãn giỏ vẫn là "River" · "Sông". `alt` riêng không có chữ "stream" để khỏi dạy thêm từ. Ô The Mekong giữ ở Học, nay một chỗ.
+
+#### group tray_lakes
+label.en: Lake
+label.vi: Hồ
+color: gi_dong
+image.brief: Dùng lại hình `explore_lake`. Từ khoá tìm ảnh (EN): calm lake trees shore
+image.alt.en: Calm water ringed by trees
+image.alt.vi: Mặt nước lặng, cây mọc quanh bờ
+> SK-071 bước 2 (29/11): thẻ cũ `tray_lake` (hồ lặng) thành ảnh giỏ; khoá thẻ cũ không chỗ nào trỏ (Discoverer có khoá `tray_lake` riêng ở bài `be-mat-trai-dat/dat-va-nuoc-tren-trai-dat`, khác bài). Khác thẻ hồ Ba Bể (hồ giữa núi). Designer đổi mục `tray.tray_lake` thành `tray.tray_lakes`, cùng ảnh, cùng crop.
+
+#### item tray_sea
+label.en: Open sea
+label.vi: Biển khơi
+group: tray_seas
+image.brief: Dùng lại hình `tray_sea` ở bài `nui-song-va-bien/dat-lien-va-bien`. Từ khoá tìm ảnh (EN): open sea horizon
+image.alt.en: Wide blue water to the sky
+image.alt.vi: Nước xanh mênh mông tới chân trời
+feedback.en: Look! Can you see the far shore?
+feedback.vi: Em nhìn xem, có thấy bờ bên kia không?
+> SK-071 bước 2: nhãn thẻ cũ "Sea" · "Biển" trùng tên giỏ, đổi thành "Open sea" · "Biển khơi" (chữ của bài 1 câu q4). Sinh lại hai clip nhãn.
 
 #### item tray_river
 label.en: Wide river
@@ -255,6 +267,8 @@ group: tray_rivers
 image.brief: Dùng lại hình `explore_river`. Từ khoá tìm ảnh (EN): wide river ripples
 image.alt.en: A wide river with ripples
 image.alt.vi: Dòng sông rộng gợn sóng
+feedback.en: Look! Can you see both banks?
+feedback.vi: Em nhìn xem, có thấy cả hai bờ không?
 
 #### item tray_river_above
 label.en: River from above
@@ -263,14 +277,8 @@ group: tray_rivers
 image.brief: Dùng lại hình `explore_water` ở bài `nui-song-va-bien/dat-lien-va-bien`. Từ khoá tìm ảnh (EN): winding river aerial fields
 image.alt.en: Water winding through rice fields
 image.alt.vi: Dải nước uốn lượn qua ruộng lúa
-
-#### item tray_lake
-label.en: Calm lake
-label.vi: Hồ lặng
-group: tray_lakes
-image.brief: Dùng lại hình `explore_lake`. Từ khoá tìm ảnh (EN): calm lake trees shore
-image.alt.en: Calm water ringed by trees
-image.alt.vi: Mặt nước lặng, cây mọc quanh bờ
+feedback.en: Look! It winds along like a ribbon.
+feedback.vi: Em nhìn xem, nó uốn lượn như dải lụa.
 
 #### item tray_ba_be
 label.en: Ba Be Lake
@@ -279,33 +287,12 @@ group: tray_lakes
 image.brief: [ảnh] **Cần ảnh đúng hồ Ba Bể, giấy phép hợp lệ (CC0, PD, PDM, CC BY); thiếu thì bỏ tên** (ảnh hồ giữa núi đồi chung, nhãn dự phòng). Mặt hồ xanh lặng nằm giữa núi rừng, chụp từ trên cao hay từ bờ, thấy núi bao quanh; có thể có một con thuyền nhỏ ở xa; trang gốc ghi rõ là hồ Ba Bể; không người nhìn rõ, không chữ, không biển hiệu. Khác `explore_lake` (khác ảnh; hồ này có núi quanh). Ảnh vuông hay ngang (món Chơi vuông, thẻ thưởng vuông). Từ khoá tìm ảnh (EN): Ba Be Lake; Ba Be National Park lake; lake among mountains Vietnam
 image.alt.en: A green lake among mountains
 image.alt.vi: Hồ nước xanh giữa núi rừng
+feedback.en: Look! Is there land on every side?
+feedback.vi: Em nhìn xem, mọi phía đều có bờ không?
 > Hình gốc (kệ Chơi, thẻ `ba_be_card`).
 > **Nhãn dự phòng khi thiếu ảnh đúng nơi:** `label` "Lake in the hills" · "Hồ giữa núi đồi"; `alt` giữ.
-
-#### item tray_sea
-label.en: Sea
-label.vi: Biển
-group: tray_seas
-image.brief: Dùng lại hình `tray_sea` ở bài `nui-song-va-bien/dat-lien-va-bien`. Từ khoá tìm ảnh (EN): open sea horizon
-image.alt.en: Wide blue water to the sky
-image.alt.vi: Nước xanh mênh mông tới chân trời
-
-#### item tray_pool
-label.en: Swimming pool
-label.vi: Bể bơi
-group: tray_made
-image.brief: Dùng lại hình `tray_pool` ở bài `nui-song-va-bien/dat-lien-va-bien`. Từ khoá tìm ảnh (EN): empty outdoor swimming pool
-image.alt.en: An empty swimming pool
-image.alt.vi: Bể bơi vắng người
-
-#### item tray_fishtank
-label.en: Fish tank
-label.vi: Bể cá
-group: tray_made
-image.brief: [ảnh] Một bể cá kính trong nhà có vài con cá vàng và cây thuỷ sinh, đặt trên kệ hay bàn, chụp ngang, thấy rõ thành kính; không người, không nhãn hiệu, không chữ. Từ khoá tìm ảnh (EN): home fish tank goldfish; aquarium goldfish plants
-image.alt.en: A glass tank with goldfish
-image.alt.vi: Bể kính có cá vàng
-> Ảnh mới, chỉ dùng ở bài này. Món bẫy giống nhóm "Lake" (nước lặng, có cá) nhưng do người làm ra. Ảnh lượt 2 (designer 19/11, c10): trọn một bể cá kính trên bàn gỗ, cây thuỷ sinh, ba con cá vàng; `alt` "A glass tank with goldfish" khớp.
+> `feedback` bốn thẻ sáu tới bảy từ EN, chỉ chỗ cần nhìn (bờ bên kia, hai bờ, dải uốn lượn, bờ mọi phía), không chứa chữ của tên giỏ đúng ở EN lẫn VI ("sea", "biển"; "river", "sông"; "lake", "hồ"). Thẻ biển thuộc giỏ đầu nên không bao giờ bị từ chối (vẫn cần `feedback`); hai thẻ sông bị chạm sai khi giỏ "Sea" mở; hồ Ba Bể khi giỏ "Sea" hay "River" mở. Câu hồ Ba Bể gần gợi ý câu q1 ("Look for land on every side."), cùng một cách nhìn.
+> SK-071 bước 2 (29/11): bỏ hai thẻ bẫy `tray_pool` (bể bơi; nơi giữ brief gốc nay là `q3_pool` của bài này) và `tray_fishtank` (bể cá, ảnh chỉ dùng ở bài này). Designer bỏ mục `tray.tray_fishtank`; mục `tray.tray_pool` của bài này bỏ, mục gốc `tray.tray_pool` ở `dat-lien-va-bien.json` chuyển thành `q3.q3_pool` ở `song-va-ho.json` (cùng ảnh, cùng crop).
 
 ## Quiz
 
@@ -395,7 +382,7 @@ explanation_correct.en: Yes! Boats go up and down rivers.
 explanation_correct.vi: Đúng rồi! Thuyền đi ngược xuôi trên sông.
 explanation_wrong.en: The answer is the river. Boats travel far there.
 explanation_wrong.vi: Đáp án là dòng sông. Thuyền đi được rất xa trên sông.
-> DOK 1: nhớ lại ý chính ba (người đi lại bên sông, ví dụ một ô By the river). Hai ảnh bé đã gặp hôm nay (ô Học, kệ Chơi). `alt` đáp án ("A busy riverbank by a bridge") không có chữ của câu hỏi.
+> DOK 1: nhớ lại ý chính ba (người đi lại bên sông, ví dụ một ô By the river). Hai ảnh bé đã gặp hôm nay (ô Học, kệ Chơi). `alt` đáp án ("A busy riverbank by a bridge") không có chữ của câu hỏi. *(SK-071 bước 2, 29/11: bể bơi không còn ở Chơi; xem dòng `>` dưới lựa chọn `q3_pool`.)*
 
 #### option q3_river
 correct: true
@@ -411,9 +398,11 @@ feedback.en: A swimming pool is for swimming.
 feedback.vi: Bể bơi là chỗ để bơi.
 label.en: swimming pool
 label.vi: bể bơi
-image.brief: Dùng lại hình `tray_pool` ở bài `nui-song-va-bien/dat-lien-va-bien`. Từ khoá tìm ảnh (EN): empty outdoor swimming pool
+image.brief: [ảnh] Một bể bơi ngoài trời vắng người, nước xanh trong, thành bể lát gạch, thấy rõ là bể do người xây; không người, không trẻ em, không biển báo, không chữ, không logo khách sạn. Từ khoá tìm ảnh (EN): empty outdoor swimming pool; swimming pool no people
 image.alt.en: An empty swimming pool
 image.alt.vi: Bể bơi vắng người
+> Hình gốc của cả chủ đề (bài này q3; bài 6 trước là kệ Chơi). SK-071 bước 2 (29/11): brief gốc chép nguyên văn từ thẻ `tray_pool` của khay bài 1 (đã bỏ). Ảnh đã chọn: bể bơi chụp từ trên cao, vắng người; khớp. Designer chuyển mục `tray.tray_pool` của `dat-lien-va-bien.json` sang `q3.q3_pool` ở file này, cùng ảnh, cùng crop.
+> SK-071 bước 2: bể bơi không còn ở Chơi, nên ở câu này đáp án (bờ sông, ảnh ô Học) là ảnh quen duy nhất cạnh một ảnh mới (`_topic.md` Quy ước hình số ba). Không sửa Quiz lượt này; PM chọn ở SK-071 (Lô bước 2, chủ đề `nui-song-va-bien`, mục "Kiểm Quiz").
 
 ### q4
 id: c2a8310c-3843-40c3-9a9e-05a0d7b332ad
@@ -463,18 +452,19 @@ id: 7ca5fe2d-dfaf-4be4-88b7-f8305bcfe58a
 format: single_choice
 version: 1
 dok: 2
-prompt.en: From up high, which one is a river?
-prompt.vi: Nhìn từ trên cao, đâu là dòng sông?
+prompt.en: A boat goes to the next town. On which one?
+prompt.vi: Thuyền đi sang thị trấn bên cạnh. Thuyền đi trên đâu?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
 image.alt.en: A bamboo fence in a garden
 image.alt.vi: Hàng rào tre trước khu vườn
-hint.en: Rivers are long, like a ribbon.
-hint.vi: Sông dài, uốn lượn như dải lụa.
-explanation_correct.en: Yes! It winds on and on through fields.
-explanation_correct.vi: Đúng rồi! Sông uốn lượn mãi qua cánh đồng.
-explanation_wrong.en: The answer is the long, winding river.
-explanation_wrong.vi: Đáp án là dòng sông dài, uốn lượn.
-> DOK 2: áp ý chính một vào góc nhìn mới (từ trên cao, như bài 1). Hai ảnh bé đã gặp hôm nay (kệ Chơi, ô Lake). `alt` đáp án ("Water winding through rice fields") không có chữ "river" · "sông". Gợi ý là cách so hình dáng (dài như dải lụa), không gọi tên đáp án.
+hint.en: Think of water that flows a long way.
+hint.vi: Em nghĩ tới dòng nước chảy rất xa nhé.
+explanation_correct.en: Yes! People travel and fish by rivers.
+explanation_correct.vi: Đúng rồi! Người ta đi lại và đánh cá trên sông.
+explanation_wrong.en: The answer is the river. It flows from place to place.
+explanation_wrong.vi: Đáp án là dòng sông. Sông chảy từ nơi này tới nơi khác.
+> **E2 29/11 tối (SK-082 danh sách Quiz Explorer, #9 4·q5):** câu cũ "From up high, which one is a river?" (ý 4.1) thay bằng câu hỏi ý chính ba (4.3, trước chỉ có câu DOK 1). `## Lộ trình` ghi câu 5 là `single_choice`: câu mới **giữ SC**, không đổi khoá format; không chuyển sang q4 (xem ô q4 bài này). Hai lựa chọn và đáp án giữ (dòng sông nhìn từ trên cao ✓, cái hồ); `feedback` hồ viết lại. Câu thay, giữ `id` cũ của ô (gắn lại 29/11 đêm), cần `tts` `prompt`, `hint`, giải thích, `feedback`.
+> DOK 2: áp ý "người đi lại trên sông" và ý chính một, hai (sông dài, nước chảy; hồ có đất bao quanh, nước đứng yên) để chọn chỗ đi thuyền từ nơi này tới nơi khác. Hồ cũng có thuyền, nhưng hồ có đất bao quanh, không dẫn tới thị trấn khác: lựa chọn sai gần.
 
 #### option q5_river
 correct: true
@@ -486,8 +476,8 @@ image.alt.vi: Dải nước uốn lượn qua ruộng lúa
 
 #### option q5_lake
 correct: false
-feedback.en: This water lies calm between its banks.
-feedback.vi: Mặt nước này nằm yên giữa các bờ.
+feedback.en: A lake has land all around it.
+feedback.vi: Hồ có đất bao quanh.
 label.en: lake
 label.vi: cái hồ
 image.brief: Dùng lại hình `explore_lake`. Từ khoá tìm ảnh (EN): calm lake trees shore
@@ -514,7 +504,7 @@ explanation_wrong.en: This is false. River water flows along.
 explanation_wrong.vi: Câu này sai. Nước sông chảy đi.
 feedback_true.en: Ripples show this water is moving.
 feedback_true.vi: Gợn sóng cho thấy nước đang chảy.
-> Câu misconception (`river_water_still`), bằng hình, DOK 2: bé nghĩ sông là "cái hồ dài" sẽ chạm gật đầu. Câu chỉ kiểm một việc: nước sông có chảy không. Hình là dòng sông có gợn chảy (đúng vật được nói tới). `explanation_correct` là đúng câu `correction` ở `_topic.md`. Gợi ý (chiếc lá trôi) và phản hồi (gợn sóng) không lặp ý.
+> Câu misconception (`river_water_still`), bằng hình, DOK 2: bé nghĩ sông là "cái hồ dài" sẽ chạm ngón cái lên. Câu chỉ kiểm một việc: nước sông có chảy không. Hình là dòng sông có gợn chảy (đúng vật được nói tới). `explanation_correct` là đúng câu `correction` ở `_topic.md`. Gợi ý (chiếc lá trôi) và phản hồi (gợn sóng) không lặp ý.
 > Không nói nước chảy về đâu (Discoverer #10 *Sông, hồ và vòng tuần hoàn nước*).
 
 ## Từ vựng
@@ -589,14 +579,29 @@ image.alt.vi: Hồ nước xanh giữa núi rừng
 - **Sông khác hồ rõ bằng mắt** (luật Explorer số bảy): sông là dải nước dài, thấy gợn chảy; hồ là mặt nước lặng, thấy bờ bao quanh. Câu q1, q5 đặt hai ảnh này cạnh nhau.
 - **Câu q4:** ao, hồ, biển phải nhìn ra ngay nhỏ, vừa, lớn (ghi chú dưới thẻ `q4_pond`).
 - **An toàn** (khuyến nghị 7): không trẻ em bơi, lội, đứng mép nước; không lũ, nước tràn bờ; không người đuối nước, thuyền lật.
-- **Dùng lại trong chủ đề:** bài 1 `explore_water`, `tray_sea`, `tray_pool`; bài 3 `explore_plain` (w1).
-- **Dùng lại chủ đề khác:** `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha` `w1` (hàng rào tre); `goi-ten-va-nhom-dong-vat/ca-va-luong-cu` `q1` (ao, câu q4); `noi-song-tren-trai-dat/rung-ngap-man-va-dam-lay` `explore_swamp` (w2).
-- **Màu:** Học: River `cham`, Lake `gi_dong`, The Mekong `vang_hoe`, By the river `nau_dat`. Chơi: Sông `cham`, Hồ `gi_dong`, Biển `vang_hoe`, Do người làm ra `do_son`.
+- **Dùng lại trong chủ đề:** bài 1 `explore_water`, `tray_sea`, `tray_pool`; bài 3 `explore_plain` (w1). *(SK-071 bước 2, 29/11: `tray_pool` nay có nơi giữ brief gốc ở `q3_pool` bài này, không còn trỏ sang bài 1.)*
+- **Dùng lại chủ đề khác:** `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha` `w1` (hàng rào tre); `goi-ten-va-nhom-dong-vat/ca-va-luong-cu` `q1` (ao, câu q4); `noi-song-tren-trai-dat/rung-ngap-man-va-dam-lay` `explore_swamp` (w2). *(SK-071 bước 2: thêm `goi-ten-va-nhom-dong-vat/oc-bach-tuoc-va-con-vat-bien` `q3` cho giỏ "Sea".)*
+- **Ảnh giỏ (SK-071 bước 2, 29/11), không ảnh mới:** giỏ "Sea" bãi biển vắng (`goi-ten-va-nhom-dong-vat/oc-bach-tuoc-va-con-vat-bien` `q3`); giỏ "River" nước chảy qua đá (Discoverer `be-mat-trai-dat/dat-va-nuoc-tren-trai-dat` `tray_stream`, chép mục; 29/11 chiều thay `explore_mekong`); giỏ "Lake" `explore_lake` (thẻ cũ `tray_lake` thành giỏ, cùng ảnh, cùng crop). Mục ảnh: thêm `tray.tray_seas`, `tray.tray_rivers`; đổi `tray.tray_lake` → `tray.tray_lakes`; bỏ `tray.tray_fishtank`, `tray.tray_pool` (bài này); thêm `q3.q3_pool` mang ảnh gốc bể bơi (chuyển từ `dat-lien-va-bien.json`). Thẻ cùng giỏ: biển (giỏ biển); sông rộng, sông nhìn từ trên cao (giỏ sông); hồ Ba Bể (giỏ hồ).
+- **Số chỗ dùng mỗi ảnh trong bài** (luật 7 tối đa ba chỗ), các ảnh của màn giỏ; chốt sau `images check`:
+
+  | Ảnh (gốc) | Chỗ dùng trong bài | Số chỗ |
+  | --- | --- | --- |
+  | `oc-bach-tuoc-va-con-vat-bien/q3` bãi biển | giỏ "Sea" | 1 |
+  | `explore_mekong` sông Mê Kông | ô Học | 1 (29/11 chiều: giỏ "River" đổi sang ảnh khác) |
+  | Discoverer `be-mat-trai-dat/dat-va-nuoc-tren-trai-dat` `tray_stream` nước chảy qua đá | giỏ "River" | 1 (chép mục; designer xem crop vuông) |
+  | `explore_lake` hồ lặng | ô Học, giỏ "Lake" (trước là thẻ), q1, q2, q4, q5, từ `lake` | bảy (từ trước, không do giỏ; SK-077) |
+  | `explore_river` sông rộng | ô Học, thẻ, q1, q6, từ `river` | năm (từ trước; SK-077) |
+  | `dat-lien-va-bien/explore_water` sông từ trên cao | thẻ, q5, từ `flow` | 3 |
+  | `tray_ba_be` hồ Ba Bể | thẻ, thẻ thưởng | 2 |
+  | `dat-lien-va-bien/tray_sea` biển | thẻ, q1, q4 | 3 |
+  | `q3_pool` bể bơi | q3 | 1 (trước hai) |
+- **Màu:** Học: River `cham`, Lake `gi_dong`, The Mekong `vang_hoe`, By the river `nau_dat`. Giỏ: Biển `vang_hoe`, Sông `cham`, Hồ `gi_dong` (nhóm Do người làm ra `do_son` đã bỏ).
 
 ## Ghi chú cho dev
 
-- **Block và format:** Học `explore_groups` bốn nhóm + `word_list` (river, lake). Chơi `build_tray` ba chỗ, ba nhóm `required`, một nhóm `limit`, bảy món. Khởi động `true_false` (w1 Đúng, w2 Sai). Quiz `single_choice` (q1 ba lựa chọn; q3, q5 hai lựa chọn), `true_false` (q2 Đúng, q6 Sai), `order_sequence` (q4, ba thẻ). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`river_water_still`). Không có `labels` ở câu `true_false`.
-- **Màn Chơi, ví dụ để kiểm (SK-072, `fill_no_limit`):** Sông rộng, Hồ lặng, Biển → `balanced`; Sông rộng, Hồ lặng, Hồ Ba Bể → `balanced`; Sông nhìn từ trên cao, Biển (hai món) → `start`; đưa Bể bơi hay Bể cá vào → món bị từ chối, trượt về kệ, app đọc `has_limited`, khay không đổi.
+- **Block và format:** Học `explore_groups` bốn nhóm + `word_list` (river, lake). Chơi `sort_into_groups` (SK-071 bước 2): ba giỏ (`tray_seas`, `tray_rivers`, `tray_lakes`, theo thứ tự mở), bốn thẻ, không món bẫy. Khởi động `true_false` (w1 Đúng, w2 Sai). Quiz `single_choice` (q1 ba lựa chọn; q3, q5 hai lựa chọn), `true_false` (q2 Đúng, q6 Sai), `order_sequence` (q4, ba thẻ). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`river_water_still`). Không có `labels` ở câu `true_false`.
+- **Màn Chơi, ví dụ để kiểm (`sort_into_groups`, từng giỏ một):** mở màn → `start`, giỏ "Sea" mở; chạm Sông rộng → thẻ về kệ, đọc `feedback` ("Look! Can you see both banks?"); chạm Biển khơi → giỏ đóng, giỏ "River" mở; chạm Hồ Ba Bể → thẻ về kệ, đọc `feedback` ("Look! Is there land on every side?"); chạm Sông rộng, Sông nhìn từ trên cao → giỏ đóng, giỏ "Lake" mở; chạm Hồ Ba Bể → `done` và mũi tên sang Quiz.
+- **Khoá ảnh đổi chỗ:** nơi giữ brief gốc bể bơi là `q3_pool` (bài này; trước là `tray_pool` bài 1).
 - **Khởi động:** w1 → `nui-song-va-bien/dong-bang-va-ruong-lua` (id có sẵn); w2 → `noi-song-tren-trai-dat/rung-ngap-man-va-dam-lay` (đã có id).
 - **Thẻ thưởng:** `ba_be_card` (dự phòng `mountain_lake_card`), bộ `landforms`.
 - **Từ EN có thể ngoài Starters/Movers:** ripples, flows, still, pond, riverbank, goods, Mekong, Hoan Kiem, Red River, swamp, lotus, ribbon, winds, goldfish, tank. Nghe thử giọng EN đọc "Mekong", "Hoan Kiem Lake", "Ba Be"; giọng VI đọc "Mê Kông", "Hồ Gươm", "Ba Bể", "ngược xuôi".

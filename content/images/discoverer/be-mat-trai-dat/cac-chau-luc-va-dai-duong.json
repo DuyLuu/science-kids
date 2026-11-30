@@ -29,7 +29,7 @@
       "lesson": "be-mat-trai-dat/dat-va-nuoc-tren-trai-dat"
     },
     "w2": {
-      "same_as": "tray.tray_island",
+      "same_as": "q3.q3_island",
       "lesson": "be-mat-trai-dat/dat-va-nuoc-tren-trai-dat"
     },
     "learn.explore.explore_continents": {
@@ -167,7 +167,7 @@
       "same_as": "learn.explore.explore_continents"
     },
     "q1.q1_islands": {
-      "same_as": "tray.tray_island",
+      "same_as": "q3.q3_island",
       "lesson": "be-mat-trai-dat/dat-va-nuoc-tren-trai-dat"
     },
     "q2": {
@@ -319,6 +319,12 @@
       "author": "ABI imagery from NOAA's GOES-18 satellite",
       "license": "Public domain",
       "license_url": "https://commons.wikimedia.org/wiki/File:Pacific_Ocean_as_viewed_from_GOES-18_on_September_23,_2023.jpg"
+    },
+    "tray.tray_continents": {
+      "same_as": "learn.explore.explore_more_continents"
+    },
+    "tray.tray_oceans": {
+      "same_as": "learn.explore.explore_more_oceans"
     }
   }
 }

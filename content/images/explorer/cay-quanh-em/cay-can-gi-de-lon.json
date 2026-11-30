@@ -160,7 +160,7 @@
     "tray.tray_window": {
       "same_as": "learn.explore.explore_needs"
     },
-    "tray.tray_sprouts": {
+    "tray.tray_no_light": {
       "same_as": "learn.explore.explore_dark"
     },
     "tray.tray_car": {
@@ -174,14 +174,6 @@
     "q1": {
       "same_as": "q6",
       "lesson": "goi-ten-va-nhom-dong-vat/dong-vat-co-vu"
-    },
-    "q1.q1_scarf": {
-      "same_as": "q4.q4_scarf",
-      "lesson": "thoi-tiet-va-cac-mua/mua-xuan-va-mua-he"
-    },
-    "q1.q1_can": {
-      "same_as": "q1.q1_can",
-      "lesson": "thoi-tiet-va-cac-mua/mua-mua-va-mua-kho"
     },
     "q1.q1_ball": {
       "source": "Openverse/Flickr",
@@ -310,6 +302,69 @@
     },
     "reward.bean_sprout_card": {
       "same_as": "learn.explore.explore_dark"
+    },
+    "tray.tray_healthy": {
+      "same_as": "learn.explore.explore_big_tree",
+      "lesson": "cay-quanh-em/cay-moc-len-tu-hat"
+    },
+    "tray.tray_no_water": {
+      "source": "Openverse/Flickr",
+      "openverse_id": "814472bf-3e1a-4fa2-902c-67d7eaf36744",
+      "source_url": "https://www.flickr.com/photos/193316968@N06/53101932555",
+      "file_url": "https://live.staticflickr.com/65535/53101932555_11fc963284_b.jpg",
+      "title": "Cracked mud on the Ka'ena Point Trail",
+      "author": "chris.rycroft",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "note": "designer 29/11 đêm (SK-082 E2b): chép mục `q2` ở discoverer/be-mat-trai-dat/dong-dat-va-song-than (same_as không qua nhóm tuổi; brief `q2`)."
+    },
+    "q1.q1_car": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Toy_car_(AM_1996.165.94).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/20/Toy_car_%28AM_1996.165.94%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "toy car",
+      "author": "Fun Ho! Toy Company",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "crop": {
+        "left": 0,
+        "top": 0.1988,
+        "width": 1.0,
+        "height": 0.6024
+      },
+      "note": "designer 29/11 đêm (SK-082 E2b): bản cắt khung 5:2 (thẻ lựa chọn) của ảnh sinh-vat-song-o-dau/vat-song-hay-khong-song tray.tray_car; ghi đủ nguồn vì same_as không mang crop riêng."
+    },
+    "q1.q1_light": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sunbeams_(2349813260).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/46/Sunbeams_%282349813260%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Sunbeams (2349813260)",
+      "author": "Chris Eason from London",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.0,
+        "top": 0.1988,
+        "width": 1.0,
+        "height": 0.6024
+      },
+      "note": "designer 29/11 đêm (SK-082 E2b): bản cắt khung 5:2 (thẻ lựa chọn) của ảnh thoi-tiet-va-cac-mua/thoi-tiet-hom-nay learn.explore.explore_cloudy; ghi đủ nguồn vì same_as không mang crop riêng."
+    },
+    "tray.tray_pale": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sprouted_potato_boxes_basement.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Sprouted_potato_boxes_basement.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Sprouted potato boxes basement",
+      "author": "B137",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0.344,
+        "top": 0.3056,
+        "width": 0.5208,
+        "height": 0.6944
+      },
+      "note": "designer 29/11 đêm (SK-082 E2b): ảnh mới (PM chốt phương án b, SK-071): thùng khoai tây mọc mầm dài nhợt trong hầm ẩm; crop vuông phần mầm và củ, bỏ hộp sơn góc trên phải. Trang gốc ghi CC0, không yêu cầu ghi công."
     }
   }
 }

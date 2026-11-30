@@ -8,6 +8,7 @@ Khung chuẩn cho mỗi bài `content/<age_group>/<topic_slug>/<nn>-<lesson_slug
 1. Chép khung ở mục B vào file mới, ví dụ `content/discoverer/be-mat-trai-dat/02-cac-chau-luc-va-dai-duong.md`. `nn` là thứ tự bài, hai chữ số; phần sau `nn-` trùng `slug`.
 2. Điền từ trên xuống. Không đổi, không thêm, không bỏ tên mục `##`. Mục không dùng (ví dụ Thưởng) thì giữ tiêu đề, để trống. Mọi dòng `id:` để trống (xem đoạn "id và key").
    - Máy bắt buộc mọi mục của khung, trừ các mục Ghi chú: `## Ghi chú cho hoạ sĩ`, `## Ghi chú cho dev` (bài) và `## Ghi chú` (chủ đề). Biên tập vẫn viết đủ các mục Ghi chú.
+   - Ngoại lệ: `## Chơi` bỏ hẳn (cả tiêu đề) khi bài chưa có dạng Chơi hợp (SK-078). `## Lộ trình` của chủ đề là mục tuỳ chọn ở `_topic.md`, máy đọc được từ 29/11 (SK-081; luật ở khung `_topic.md` dưới).
    - `## Câu hỏi lớn` của chủ đề phải có tiêu đề, phần dưới được để trống.
 3. Kiểm bài bằng máy (`content-cli`, SK-027). Hai lệnh, chạy từ gốc repo:
    ```sh
@@ -86,7 +87,7 @@ Duy chốt 9/11: trẻ học chủ yếu bằng hình. Hình là ảnh chụp th
 Duy chốt 10/11: đồ vật, cảnh không có ảnh miễn phí hợp lệ thì designer vẽ minh hoạ gần thực tế (hình tự vẽ, credit "Science Kids", `changes: ["drawn"]`); cảnh khó thì designer ghép từ ảnh đã có (hình ghép). Hình không có chữ ở mọi nhóm tuổi, kể cả nhãn chữ song ngữ ở phần Học: tên gọi nằm ở câu, món ví dụ và từ vựng.
 - **Chỗ phải có `image`** (mọi nhóm tuổi):
   - mọi câu Khởi động và Quiz, ở cấp câu (ba dòng `image.*` ngay sau `prompt.*`), kể cả câu đã có hình ở lựa chọn;
-  - mọi `#### option` của `single_choice`, `multi_choice`; mọi `#### bank` của `fill_blank_bank`; mọi `#### item` của `build_tray`; mọi `#### group` (giỏ) và `#### item` (thẻ) của `sort_into_groups` (SK-071; thiếu là lỗi `sort_image_required`);
+  - mọi `#### option` của `single_choice`, `multi_choice`; mọi `#### bank` của `fill_blank_bank`; mọi `#### group` (giỏ) và `#### item` (thẻ) của `sort_into_groups` (SK-071; thiếu là lỗi `sort_image_required`);
   - ô Học, từ vựng, thẻ thưởng vẫn có hình như trước; `#### item` của `order_sequence` và `#### bar` của `picture_bar_chart` cũng viết hình.
   - Máy: `validate` cảnh báo chỗ thiếu; Duy duyệt xong bài thử thì thành lỗi.
 - **`brief`**: một dòng tiếng Việt tả ảnh cần tìm, đủ để người chọn ảnh loại ứng viên sai.
@@ -325,6 +326,7 @@ est_minutes: 8
 sensitive: false
 archived: false
 ai_draft: true
+thinking_tool: sequence
 ---
 
 ## Tiêu đề
@@ -380,7 +382,7 @@ version: 1
 
 ### tray
 id:
-type: build_tray            (Discoverer, Scientist; Explorer dùng sort_into_groups, mẫu ở mục C)
+type: sort_into_groups      (Explorer và Discoverer; mẫu và luật ở mục C. build_tray đã bỏ (SK-078, 28/11). Bài chưa có dạng Chơi mới thì không viết ## Chơi. Ráp hình: `### arrange` với `type: arrange_board`, SK-080, mẫu ở mục C)
 version: 1
 …
 
@@ -493,10 +495,39 @@ correction.en: …
 correction.vi: …
 note: …
 
+## Lộ trình
+
+### 01-<slug bài>
+thinking_tool: sequence
+play: arrange_board/row
+q5: true_false
+q6: true_false
+tier: 1
+> Đích: … Hiện tại: … (một dòng cho người duyệt)
+
+### <nn>-<slug bài cuối>
+thinking_tool: comparison
+play: arrange_board/table
+q5: arrange_board/tree
+q6: claim_check
+tier: 4
+capstone: true
+
 ## Ghi chú
 
 Chữ tự do cho người duyệt và dev.
 ````
+
+**`## Lộ trình` (SK-081, 29/11)** *(nháp AI; cú pháp dev SK-081 chốt 29/11, README content-cli mục "Markdown")*
+- Mục tuỳ chọn, máy đọc được (`validate` cấp chủ đề, mười một mã `topic_*`, đều là cảnh báo). Chủ đề chưa có mục này nhận một dòng `topic_route_missing`. Hai mẫu: `explorer/goi-ten-va-nhom-dong-vat/_topic.md`, `discoverer/song-ho-va-vong-tuan-hoan-nuoc/_topic.md`.
+- Đặt sau `## Misconceptions`, ngay trước `## Ghi chú`. Mỗi bài một khối `###`, tên khối là tên file bài không có `.md`, theo thứ tự bài; bài `archived` không có khối. Không có dòng `id:`; mục này không vào `topic.json`.
+- Khoá bắt buộc `thinking_tool`, `play`, `q5`, `q6`, `tier`; tuỳ chọn `capstone`. Dòng `>` máy bỏ qua. Dòng gõ sai (khoá lạ, giá trị lạ, thiếu khoá) là cảnh báo `topic_route_invalid`; dòng `tên: giá trị` nằm ngay dưới `## Lộ trình` trước `###` đầu, hay `####` không đúng khuôn, là **lỗi** markdown (chặn cả chủ đề).
+- `thinking_tool`: hình tư duy của bài, snake_case (`sequence`, `cluster`, `feedback_loop`, `spectrum`, `layer`, `comparison`, `timeline`, `causal_chain`, `hierarchy`, `tension`, `constellation`, `open_field`; dev chốt danh sách ở SK-080).
+- `play`: `sort_into_groups`, `sort_into_groups/one_group` (Explorer, từng giỏ một), `arrange_board/<layout>`, hoặc `none` (bài tạm không có Chơi). `q5`, `q6`: format câu 5 và câu 6.
+- `tier` 1–4 theo bảng bậc ở SK-081 (bậc của bài là bậc cao hơn giữa Chơi và câu 5; câu 6 không tính). Bài 1–2 bậc 1, bài giữa bậc 2–3, bài cuối bậc 4 và `capstone: true`; bậc không giảm.
+- Hai bài liền nhau không cùng dạng Chơi (dạng = `type` + layout); cả chủ đề ít nhất ba dạng Chơi; dãy format sáu câu không lặp y hệt ở hai bài liền nhau.
+- Bảng ghi **dạng đích**. Bài thật chưa tới lượt đổi thì dòng `>` ghi "Đích: … Hiện tại: …", và `validate` báo `topic_route_mismatch` (cảnh báo, đo tiến độ).
+- Khi chủ đề đã có bảng: mỗi bài thêm một dòng `>` ở đầu mục Quiz, "Hình tư duy: <thinking_tool> (lộ trình ở `_topic.md`)". Khi bài có trường frontmatter `thinking_tool` (SK-080), chuyển giá trị lên frontmatter và bỏ dòng `>`.
 
 Giá trị cho phép: `age_group` = `explorer` · `discoverer` · `scientist`. `strand` = `plants_animals` · `living_environment` · `humans_health` · `materials` · `energy_forces` · `earth_sky`. `level` 1–5. Mỗi ô `difficulty` 1–3 (rubric syllabus-progression mục 3, thứ tự A-B-C-D-E). `prerequisites` là danh sách slug chủ đề tiên quyết, viết trên một dòng: `prerequisites: []` hoặc `prerequisites: [slug-a, slug-b]` (không viết dạng `- slug` nhiều dòng). `stage` = `opener` · `core` · `apply` · `review`.
 
@@ -612,30 +643,7 @@ title.en: New words              (không bắt buộc)
 title.vi: Từ mới
 term_keys: nutrient, carbohydrate
 
-### tray
-type: build_tray
-prompt.en: …
-prompt.vi: …
-capacity: 4
-success_when: all_required_and_no_limit   (Discoverer, Scientist; Explorer dùng fill_no_limit, xem đoạn "Luật khay" ngay dưới khung)
-messages.start.en: …   messages.balanced.*   messages.has_limited.*
-messages.full.en: No more room! Tap one to take it off.   (chỉ khi all_required_and_no_limit; chữ chung mọi bài, khớp nhãn "tap one to take it off · chạm vào để bỏ ra" của app; lời nhắn không gọi tên vật chứa: tray, mâm, khay)
-messages.full.vi: Hết chỗ rồi! Em chạm vào để bỏ ra nhé.
-messages.missing.<key nhóm required>.en: …   (chỉ khi all_required_and_no_limit)
-#### group tray_carb
-label.en: …
-label.vi: …
-color: vang_hoe
-role: required                   (required · limit · neutral)
-#### item tray_rice
-label.en: …
-label.vi: …
-group: tray_carb
-image.brief: [ảnh] … Từ khoá tìm ảnh (EN): …   (bắt buộc)
-image.alt.en: …
-image.alt.vi: …
-
-### tray                         (Explorer: xếp vào giỏ, SK-071)
+### tray                         (xếp vào giỏ, SK-071; Explorer từng giỏ một, Discoverer các giỏ mở cùng lúc)
 type: sort_into_groups
 prompt.en: Put each animal in its basket.   (một câu ≤ 8 từ EN)
 prompt.vi: Em xếp mỗi con vật vào đúng giỏ nhé.
@@ -643,50 +651,133 @@ messages.start.en: Is it a bird or a reptile?   (cách nghĩ để xếp; không
 messages.start.vi: Con này là chim hay bò sát nhỉ?
 messages.done.en: Great! Birds have feathers. Reptiles have scales.   (câu khen khi xếp xong, đúng với cả bộ thẻ)
 messages.done.vi: Tuyệt! Chim có lông vũ. Bò sát có vảy.
-#### group tray_bird                (2–3 giỏ, theo thứ tự hiện trên màn)
+#### group tray_bird                (2–3 giỏ; thứ tự trong file là thứ tự hiện trên màn, Explorer là thứ tự mở giỏ)
 label.en: Bird                   (tên giỏ ≤ khoảng 20 ký tự mỗi thứ tiếng)
 label.vi: Chim
 color: vang_hoe
 image.brief: Dùng lại hình `explore_birds`. Từ khoá tìm ảnh (EN): …   (bắt buộc; ảnh ô Học, khác loài với mọi thẻ)
 image.alt.en: …
 image.alt.vi: …
-#### item tray_penguin             (4–6 thẻ, chia đều cho các giỏ; mỗi giỏ ít nhất một thẻ)
+#### item tray_penguin             (Explorer 4–6 thẻ, Discoverer 4–8 thẻ; chia đều cho các giỏ; mỗi giỏ ít nhất một thẻ)
 label.en: Penguin
 label.vi: Chim cánh cụt
 group: tray_bird
 image.brief: [ảnh] … Từ khoá tìm ảnh (EN): …   (bắt buộc)
 image.alt.en: …
 image.alt.vi: …
-feedback.en: Look! Does it have feathers and a beak?   (bắt buộc; ≤ 8 từ EN; gợi ý khi xếp sai)
+feedback.en: Look! Does it have feathers and a beak?   (bắt buộc; Explorer ≤ 8 từ EN, Discoverer ≤ 10; gợi ý khi xếp sai)
 feedback.vi: Em nhìn xem, nó có lông vũ và có mỏ không?
+
+### arrange                      (ráp hình `arrange_board`, SK-080; Chơi Explorer và Discoverer; đúng một `###` trong `## Chơi`)
+id:
+type: arrange_board
+version: 1
+layout: cycle                    (đợt 1: row · cycle · axis · stack; phải nằm trong `arrange_layouts` của nhóm; khớp `thinking_tool`)
+prompt.en: How does a frog grow?
+prompt.vi: Ếch lớn lên thế nào?
+fixed: arrange_s1                (key ô đặt sẵn làm mốc, cách nhau dấu phẩy; `cycle` bắt buộc ít nhất một; không có thì bỏ dòng)
+axis.low.en: Less water          (chỉ `axis`: chữ hai đầu trục; Explorer thường không cần)
+axis.low.vi: Ít nước
+axis.high.en: More water
+axis.high.vi: Nhiều nước
+background_image.brief: [hình vẽ] Nền giấy cắt style E … (chỉ `stack`, `cycle`; khung 5:6; không chữ, không mũi tên)
+background_image.alt.en: …
+background_image.alt.vi: …
+messages.start.en: Tap the next picture.   (cách nghĩ để bắt đầu; app tự đọc)
+messages.start.vi: Em chạm hình tiếp theo nhé.
+messages.done.en: Yes! Frogs lay eggs again.   (câu khen khi ráp xong, đúng với cả hình)
+messages.done.vi: Đúng rồi! Ếch lại đẻ trứng.
+#### slot arrange_s1               (theo thứ tự bảng: row, axis trái → phải; stack trên → xuống; cycle theo chiều mũi tên, ô đầu thường là ô mốc)
+answer: arrange_eggs
+label.en: …                      (tuỳ chọn: chữ trên ô, vd tên tầng `stack`; không lộ đáp án)
+label.vi: …
+arrow.en: flows back             (tuỳ chọn, row/cycle: nhãn mũi tên ĐI VÀO ô này từ ô trước; ở ô đầu chỉ `cycle`; Discoverer bậc 3)
+arrow.vi: chảy về
+tick.en: …                       (tuỳ chọn, axis: mốc số đo dưới ô; Discoverer bậc 3)
+tick.vi: …
+#### card arrange_eggs              (mỗi thẻ là đáp án của đúng một ô; số card = số slot, kể cả thẻ của ô mốc)
+label.en: Eggs
+label.vi: Trứng
+image.brief: Dùng lại hình `…`. Từ khoá tìm ảnh (EN): …   (bắt buộc ở Explorer, Discoverer; thẻ crop vuông 1:1)
+image.alt.en: …
+image.alt.vi: …
+feedback.en: What comes out of the egg?   (bắt buộc ở thẻ bé phải đặt; thẻ ô mốc không cần; không nói ô đúng)
+feedback.vi: Cái gì nở ra từ trứng?
+
+### q5                           (câu quiz `arrange_board`, thường câu 5; phần chung như q1 ở mục B, không cần `image.*` của câu)
+format: arrange_board
+dok: 2
+layout: axis
+axis.low.en: Less water
+axis.low.vi: Ít nước
+axis.high.en: More water
+axis.high.vi: Nhiều nước
+#### slot q5_s1                    (như Chơi; không `messages.*`, không `#### option`)
+answer: q5_drops
+#### card q5_drops
+label.en: Water drops
+label.vi: Giọt nước
+image.brief: …                   (bắt buộc ở Explorer, Discoverer)
+image.alt.en: …
+image.alt.vi: …
+feedback.en: …                   (tuỳ chọn ở câu quiz: app đọc `hint`)
+feedback.vi: …
 ````
 
 (Ghi chú trong ngoặc ở mục C chỉ để giải thích, không chép vào bài. Mỗi `messages.*` viết thành hai dòng `.en` và `.vi` riêng.)
 
-**Luật khay `build_tray` (SK-072, 25/11)** *(nháp AI)*
-- **Món sai không vào khay, ở mọi nhóm tuổi.** Bé đưa món thuộc nhóm `role: limit` vào khay thì món bị từ chối: trượt về kệ, không có dấu chọn, app đọc `messages.has_limited`. Bé không bao giờ phải tự bỏ món sai ra.
-- **`messages.has_limited`** là phản hồi cho món vừa đưa vào, phát mỗi lần bé chọn một món bẫy. Câu nói vì sao món không hợp và phải đúng với **từng** món bẫy (một câu chung cho cả nhóm `limit`). Không nói "Tap it to take it off" · "chạm vào để bỏ ra", không nói "khay có…", "trên khay…": món sai không bao giờ nằm trên khay.
-- **Explorer: `success_when: fill_no_limit`.** Khay đạt khi đủ `capacity` món và không món nào thuộc nhóm `limit`; không đòi mỗi nhóm `required` một món. Vì vậy:
-  - **không viết** `messages.full.*` và `messages.missing.*` (không bao giờ phát; `validate` cảnh báo nếu còn);
-  - `messages.start` là lời mời chọn đủ món đúng chủ đề, có số món, không nêu tên nhóm con (ví dụ "Pick three Arctic animals." · "Em chọn ba con vật sống ở Bắc Cực nhé."); câu này phát cả khi khay đã có một, hai món;
-  - `prompt` và `messages.balanced` phải đúng khi bé chọn đủ món đúng mà cùng một nhóm (ba con lông dày vẫn đạt). Không viết "ba con khác nhau", "một con đi, một con bơi, một con bay";
-  - nhóm `required` vẫn giữ để chia kệ và cho SK-071; số món không thuộc nhóm `limit` phải từ `capacity` trở lên (`validate` báo `tray_unreachable` nếu thiếu).
-- **Discoverer, Scientist: `success_when: all_required_and_no_limit`** như cũ (đủ mỗi nhóm `required`, không món `limit`); vẫn cần `messages.full` và `messages.missing.<key nhóm required>`.
-- Dòng "Màn Chơi, ví dụ để kiểm" trong Ghi chú của bài Explorer còn `build_tray` chỉ dùng `start`, `has_limited`, `balanced`.
-- Khay `build_tray` ở Explorer là cách cũ: `validate` cảnh báo `explorer_play_legacy`. Bài Explorer mới và bài Explorer mở lại dùng giỏ (đoạn ngay dưới).
+**Khay `build_tray`: đã bỏ (SK-078, 28/11)** *(nháp AI)*
+- Không viết khay mới ở nhóm tuổi nào. Luật khay SK-072 (`capacity`, `success_when`, `messages.full`, `has_limited`, `missing`, `balanced`, nhóm `role`) hết hiệu lực.
+- Bài cũ còn khối `### tray` `type: build_tray`: giữ nguyên làm nguyên liệu cho lần đổi (SK-071 bước 2 cho Explorer, SK-079 cho Discoverer). Máy đọc qua không lỗi, **không đóng vào gói**, báo cảnh báo `play_legacy_tray`; trong app bài đó đi thẳng từ Học sang Quiz. Bài mới chưa có dạng Chơi hợp thì không viết `## Chơi`.
+- **Khi đổi khay sang giỏ:** mỗi nhóm `required` thành một giỏ; nhóm `limit` cũ mà **chính là ý chính của bài** (ví dụ "Alive / Not alive") thành giỏ thật, mọi thẻ có giỏ, vẫn không có bẫy *(PM chốt qua đêm 29/11, Duy xem lại)*; món bẫy khác bỏ, ghi lý do bằng dòng `>`, và kiểm ý của bẫy đã có câu Quiz hỏi chưa (chưa thì ghi đề xuất vào ticket, không tự thêm câu). Khay là vòng, chuỗi, tầng, thang, bảng thì chờ `arrange_board` (SK-080), không ép vào giỏ.
+- **Grep khoá trước khi bỏ một món khay.** Ảnh của món sắp bỏ có thể là hình gốc mà bài khác "Dùng lại hình". Grep khoá (vd `tray_rice`) trong cả `content/`: còn bài khác trỏ tới thì giữ ảnh ở một chỗ còn sống của bài (ô Học, câu hỏi) và sửa brief bài kia trỏ sang chỗ đó, hoặc giữ món đó làm thẻ của giỏ với khoá không đổi. Brief "Dùng lại hình" sang bài khác luôn ghi đủ `` `<slug chủ đề>/<slug bài>` ``, không chỉ tên bài. Thiếu chủ đề, hay trỏ khoá đã xoá, máy báo `image_reuse_target_missing`.
 
-**Chơi Explorer: xếp vào giỏ `sort_into_groups` (SK-071, 27/11)** *(nháp AI)*
+**Chơi Explorer: xếp vào giỏ `sort_into_groups`, từng giỏ một (SK-071, 27/11; từng giỏ một 28–29/11)** *(nháp AI)*
 
 Duy chốt 25/11: bé 5–7 tuổi xếp từng hình vào giỏ có hình, mỗi lần chạm một quyết định. Khung ở mục C (`### tray` với `type: sort_into_groups`); cú pháp ở `tools/content-cli/README.md` mục "Đọc markdown".
-- **Luật chơi (app lo, biên tập không viết):** thẻ sai không bao giờ vào giỏ, trượt về kệ và app đọc `feedback` của thẻ; thẻ đã vào giỏ là khoá, bé không phải bỏ ra; sai lần hai thì giỏ đúng sáng lên; xếp hết thẻ là xong, không tính sao. Không có "Hết chỗ rồi", không giới hạn số thẻ mỗi giỏ. Câu nhắc chung của màn ("Tap a picture first.", gợi ý bàn tay) là chuỗi của app, không viết trong bài.
-- **Giỏ:** 2–3 giỏ, mỗi nhóm ý của bài là một giỏ. Tên giỏ ngắn (khoảng 20 ký tự trở xuống mỗi thứ tiếng, vừa hai dòng trong giỏ hẹp), gọi tên loại ("Six legs", "Eats both"); app chỉ in một thứ tiếng. `color` là một trong năm màu nhóm, các giỏ khác màu nhau.
-- **Thẻ:** 4–6 thẻ, chia đều cho các giỏ (2 giỏ: 2–3 thẻ mỗi giỏ; 3 giỏ: 1–2 thẻ mỗi giỏ). Mỗi thẻ đúng một giỏ. **Không có món bẫy** (không `role`, không nhóm `limit`). Ý phân biệt mà khay cũ dùng bẫy để dạy ("không phải vật sống", "có xương sống") để Quiz lo: Quiz chưa có câu nào hỏi thì ghi đề xuất vào ticket, không tự thêm câu.
+- **Chế độ từng giỏ một** (Duy 28/11; `rules.json › explorer.play_mode: one_group_at_a_time`): mỗi lúc chỉ một giỏ mở; bé chạm hình là hình vào giỏ đang mở, không chạm giỏ. Giỏ đủ thẻ thì tự đóng, giỏ kế mở; không có nút Xong. **Thứ tự `#### group` trong file là thứ tự mở giỏ: đặt giỏ có đặc điểm dễ thấy nhất lên đầu** (vd "Bird" trước "Reptile" vì lông vũ và mỏ dễ thấy hơn vảy). Mở mỗi giỏ, app đọc tên giỏ rồi câu chung "Tap the pictures for this basket." · "Em chạm vào những hình hợp với giỏ này nhé."; giỏ đóng thì khen "Basket done! Great job!" · "Xong một giỏ rồi! Em giỏi lắm!". Các câu này là chuỗi của app, không viết trong bài.
+- **Luật chơi (app lo, biên tập không viết):** thẻ sai không bao giờ vào giỏ, trượt về kệ và app đọc `feedback` của thẻ; thẻ đã vào giỏ là khoá, bé không phải bỏ ra; sai hai lần trong một giỏ thì các thẻ đúng của giỏ đó sáng lên; ở giỏ cuối mọi thẻ còn lại đều đúng, bé vẫn chạm từng thẻ; xếp hết thẻ là xong, không tính sao. Không có "Hết chỗ rồi", không giới hạn số thẻ mỗi giỏ. Câu nhắc chung của màn và bàn tay gợi ý là của app, không viết trong bài.
+- **Giỏ:** 2–3 giỏ, mỗi nhóm ý của bài là một giỏ (nhóm `limit` của khay cũ là ý chính thì thành giỏ, đoạn "Khay đã bỏ" ngay trên). `color` là một trong năm màu nhóm, các giỏ khác màu nhau. **Tên giỏ** (quy ước SK-071 mục "Chữ chế độ từng giỏ một", phần 5) là một cụm đứng riêng như tấm biển, vì app đọc tên giỏ một mình rồi mới tới câu chung:
+  - EN 1–3 từ, viết hoa chữ đầu, không mạo từ ở đầu, không dấu chấm; VI viết hoa chữ đầu, khoảng 1–5 tiếng; khoảng 20 ký tự trở xuống mỗi thứ tiếng (app chỉ in một thứ tiếng);
+  - không chứa "basket", "group", "giỏ", "nhóm"; không viết thành câu (không dấu hỏi, không mệnh lệnh như "Find birds");
+  - gọi điều bé kiểm được bằng một câu có/không: loại ("Bird" · "Chim"), đặc điểm ("Six legs" · "Sáu chân"), việc làm ("Walks" · "Biết đi"), nơi ("On land" · "Trên cạn");
+  - các giỏ trong một bài cùng một dạng ngữ pháp ("Walks / Flies / Swims"); không gọi tên một thẻ; số trong tên VI viết bằng chữ.
+- **Thẻ:** 4–6 thẻ, chia đều cho các giỏ (2 giỏ: 2–3 thẻ mỗi giỏ; 3 giỏ: 1–2 thẻ mỗi giỏ). Mỗi thẻ đúng một giỏ. **Không có món bẫy** (không `role`, không nhóm `limit`). Ý phân biệt mà khay cũ dùng bẫy để dạy ("không phải vật sống", "có xương sống") để Quiz lo, trừ khi đó là ý chính của bài (thì thành giỏ, đoạn "Khay đã bỏ"): Quiz chưa có câu nào hỏi thì ghi đề xuất vào ticket, không tự thêm câu.
 - **Ảnh giỏ:** lấy một ảnh ô Học của bài ("Dùng lại hình `explore_…`."). Con vật hay vật trong ảnh giỏ **khác loài với mọi thẻ và trông không giống thẻ nào**: giỏ "Tám chân" là ảnh nhện mà thẻ cũng là nhện thì bé chỉ ghép hai hình giống nhau. Máy chỉ bắt ảnh giỏ trùng hẳn ảnh thẻ (`sort_image_reused`); giống chủ thể thì biên tập kiểm bằng mắt và ghi vào ticket. Ô Học không có ảnh hợp lệ thì dùng lại ảnh có sẵn khác của chủ đề, hoặc ảnh cảnh khi giỏ nói nơi sống (đất, trời, nước), và ghi lý do bằng dòng `>`. Ảnh giỏ là thêm một chỗ dùng (luật 7: tối đa ba chỗ mỗi ảnh trong bài).
 - **Không có ảnh giỏ hợp lệ cho một nhóm** (nhóm chỉ có một con, con đó phải là thẻ): gộp nhóm hay bớt nhóm, giữ ý chính của bài ở ranh giới giữa các giỏ, ghi lý do bằng dòng `>` (ví dụ *Gọi tên và nhóm động vật* bài 3, 7, 8).
 - **`feedback`** (bắt buộc mỗi thẻ): một câu ≤ 8 từ EN, chỉ chỗ cần nhìn hay việc cần làm ("Look! Does it have wings?", "Count its legs, one by one."), không nói đáp án, không gọi tên giỏ. Lần sai thứ hai app đọc lại câu này. Điều cần biết không nhìn thấy (thức ăn) thì gợi bé nhớ ("What does it like to nibble?").
-- **`prompt`** một câu ≤ 8 từ EN. **`messages.start`** nói cách nghĩ để xếp, không cần nêu tên từng giỏ (giỏ có hình và tự đọc tên). **`messages.done`** là câu khen khi xếp xong, đúng với cả bộ thẻ.
+- **`prompt`** một câu ≤ 8 từ EN. **`messages.start`** nói cách nghĩ để xếp, phát một lần khi mở giỏ đầu; không cần nêu tên từng giỏ (app tự đọc tên giỏ). **`messages.done`** là câu khen khi xếp xong cả màn, đúng với cả bộ thẻ (giỏ cuối không đọc câu khen giỏ mà đọc thẳng `done`).
 - **Ghi chú cho hoạ sĩ:** ghi ảnh giỏ của từng giỏ, thẻ nào cùng giỏ, và điều ảnh giỏ phải thấy được (ví dụ "thấy đủ bốn chân" cho giỏ "Four legs"). Bảng "số chỗ dùng mỗi ảnh" tính cả ảnh giỏ.
-- **Ghi chú cho dev, "Màn Chơi, ví dụ để kiểm":** một thao tác sai (thẻ nào, giỏ nào, câu `feedback` nào), một thao tác đúng, và lúc xong (`done`).
+- **Ghi chú cho dev, "Màn Chơi, ví dụ để kiểm":** giỏ nào mở trước, một thao tác sai ở giỏ đó (thẻ nào, câu `feedback` nào), một thao tác đúng, lúc giỏ đóng và giỏ kế mở, lúc xong (`done`).
+
+**Chơi Discoverer: xếp vào giỏ `sort_into_groups`, các giỏ mở cùng lúc (SK-079, 28/11)** *(nháp AI)*
+
+Khay Discoverer đã bỏ (SK-078). Khay nào thực chất là **phân nhóm** đổi sang giỏ; khay là vòng, chuỗi, tầng, thang, bảng chờ `arrange_board` (SK-080). Khung giống Explorer (mục C, `### tray` với `type: sort_into_groups`), khác ở các điểm dưới.
+- **Các giỏ mở cùng lúc**, thường 3 giỏ (lộ trình mẫu dùng 3; `rules.json › discoverer.authoring.sort_group_count` cho 2–3). Không dùng từng giỏ một: với bé 7–9 tuổi chế độ đó quá dễ. Bé nhấc một thẻ rồi chọn giỏ.
+- **Luật chơi** giữ như Explorer (app lo): thẻ sai không vào giỏ và nảy về kệ; thẻ đã vào giỏ là khoá; sai lần hai thì giỏ đúng sáng lên (`max_tries` = 2); xếp hết thẻ là xong, không nút Xong, không món bẫy, cộng `xp_game_complete`.
+- **Thẻ:** 4–8 thẻ (`sort_item_count`), chia đều cho các giỏ, mỗi thẻ đúng một giỏ. Độ khó đến từ thẻ nằm gần ranh giới hai giỏ, không đến từ việc thêm thẻ.
+- **Nhãn chữ hiện trên màn:** giỏ và thẻ có ảnh **và** chữ (bé 7–9 đọc được; Explorer chỉ hình). `label` của giỏ theo quy ước tên giỏ ở đoạn Explorer ngay trên; `label` của thẻ là tên vật, ngắn, không lộ giỏ (thẻ "Hồ móng ngựa" chứ không phải "Hồ do sông để lại" khi giỏ là "Do sông").
+- **`feedback`** (bắt buộc mỗi thẻ): một câu ≤ 10 từ EN, không nói đáp án, không gọi tên giỏ. App in câu này và **không tự đọc**; bé bấm loa mới nghe, nên câu phải đọc hiểu được bằng mắt.
+- **Ảnh giỏ:** như Explorer, khác loài, khác vật với mọi thẻ; ảnh giỏ không trùng ảnh thẻ (`sort_image_reused`).
+- **Bậc trong lộ trình chủ đề** (SK-081): giỏ ở bài 1–2 là bậc 1, giỏ ở giữa chủ đề là bậc 2, nên bộ giỏ giữa chủ đề phải buộc bé nghĩ (theo nguyên nhân, cách hình thành) chứ không chỉ nhìn hình.
+- **Tự đọc:** app tự đọc `messages.start`, `messages.done` và tên thẻ khi xem to; không đọc khi nhấc thẻ.
+
+**Ráp hình `arrange_board` (SK-080 đợt 1, 29/11)** *(nháp AI; cú pháp dev SK-080 mục "Kết quả dev đợt 1", README content-cli)*
+
+Bé ráp lại hình tư duy của bài: chạm thẻ trong kho rồi chạm ô (hay kéo). Một dạng, `layout` đổi hình bảng. Khung ở mục C (`### arrange`, `### q5`). Dùng ở Chơi (Explorer, Discoverer) và câu 5 (Discoverer, Scientist; Explorer khi lộ trình ghi).
+- **Chọn layout theo hình dạng kiến thức**, khớp `thinking_tool` ở frontmatter (máy cảnh báo `arrange_layout_mismatch`): `sequence`, `causal_chain` → `row` (chuỗi, quá trình một chiều); `feedback_loop` → `cycle` (vòng đời, vòng nước, vòng mùa); `spectrum` → `axis` (ít → nhiều, nhỏ → to); `layer` → `stack` (tầng đất, tầng nước). Đợt 1 chỉ có bốn layout này; `tree`, `table`, `groups` chờ đợt 2. Bài là phân nhóm thì dùng giỏ `sort_into_groups`.
+- **Ô và thẻ:** viết `#### slot` theo thứ tự bảng (engine sáng ô theo đúng thứ tự này); mỗi thẻ là đáp án của đúng một ô; số `#### card` bằng số `#### slot`, kể cả thẻ ô mốc. Khoá có tiền tố `arrange_` (Chơi), `q5_` (câu 5), không trùng khoá khác trong bài.
+- **Số thẻ bé đặt** (= thẻ trừ ô mốc), `rules.json › <nhóm>.authoring.arrange_card_count`: Explorer 3–5 (bậc 1–2 ba thẻ, bậc 3–4 bốn tới năm thẻ), Discoverer 3–6 (có hình nền thì nên tối đa năm trên iPhone). Vòng hay hàng có ô mốc thì thêm ô cho đủ ba thẻ bé đặt (vd *Sông hồ* bài 3: năm ô, hai ô mốc hai đầu, ba thẻ).
+- **`cycle` luôn có ô mốc** (`fixed`, lỗi `cycle_needs_fixed`); mũi tên cuối nối ô cuối về ô đầu, nên chỉ đặt vào vòng những chặng thật sự nối vòng (vd vòng đời chó: sinh ra → lớn dần → trưởng thành → có con; không đặt "già đi" trước ô đầu "mới sinh").
+- **Mũi tên:** app luôn vẽ mũi tên giữa các ô liền nhau của `row`, `cycle`. Chỉ viết `arrow.*` khi mũi tên có nhãn (Discoverer bậc 3, vd bay hơi, ngưng tụ). Explorer không nhãn mũi tên.
+- **Nhãn ô** (`label` của slot, vd tên tầng `stack` Discoverer): không lộ đáp án. Thẻ là "nước ngầm" thì nhãn tầng không viết "nước ngầm"; đặt thẻ là thứ ở trong tầng (cát ướt) để bé phải nối.
+- **Ảnh:** mọi thẻ có ảnh (Explorer, Discoverer bắt buộc), crop vuông 1:1 (khung `arrange_card`); một bảng một kiểu hình (cùng ảnh chụp hay cùng giấy cắt). Hình nền `background_image` chỉ ở `stack`, `cycle`, khung 5:6, được là giấy cắt SVG của designer (`design/play-ui/export/arrange-bg/`; khoá ảnh trong file chọn ảnh là `arrange.background_image`). Thẻ `arrange_board` tính là "thẻ" trong luật dùng lại ảnh (luật khung 7, 11).
+- **`feedback`** (bắt buộc ở thẻ Chơi bé phải đặt, lỗi `arrange_feedback_required`; tuỳ chọn ở câu quiz): một câu (Discoverer tối đa hai câu), Explorer ≤ 8 từ EN, Discoverer ≤ 10; nói điều nhìn thấy hay cách nghĩ về chính thẻ đó, không nói ô đúng, không "đặt ở ô hai". Explorer: app tự đọc khi thẻ nảy về. Discoverer: in ra, bé bấm loa "Nghe gợi ý" sau lần kiểm tra một.
+- **Chế độ theo nhóm tuổi (app lo, biên tập không viết):** Explorer `one_slot_at_a_time`: ô sáng lần lượt theo thứ tự `slot` (`cycle` từ ô ngay sau ô mốc), bé chạm thẻ là thẻ vào ô đang sáng, sai thì nảy về, sai hai lần thì thẻ đúng sáng, không nút Xong. Discoverer `check_all`: đặt đủ rồi bấm kiểm tra; lần một sai thì ô đúng khoá, thẻ sai về kho; lần hai hiện kết quả. Chơi xong cộng `xp_game_complete`; câu 5 chấm như câu khác (`max_tries` 2, đúng khi xong mà không phải "revealed").
+- **`messages.start`** (Chơi) nói cách nghĩ để bắt đầu, không nói đáp án ô đầu; có ô mốc thì nhắc ô mốc ("The sea is set."). **`messages.done`** là câu khen đúng với cả hình. Câu quiz không có `messages.*`.
+- **Explorer không đọc chữ:** thẻ chỉ có ảnh; `label` là tên app đọc sau khi chạm và là nhãn VoiceOver. Màn tối đa mười lăm từ EN.
+- **Kiểm trùng với Quiz:** bảng ráp ngay trước Quiz; nếu câu `order_sequence` của bài hỏi đúng cùng thứ tự, ghi dòng `>` cho PM (đổi câu đó khi mở lại Quiz). Không tự sửa câu Quiz trong lượt đổi Chơi.
+- **Ghi chú cho dev, "Màn Chơi, ví dụ để kiểm":** ô nào sáng trước (Explorer) hay một bản đặt sai cho lần kiểm tra một (Discoverer), câu `feedback` nào được đọc, lúc xong.
 
 ## D. Bảng ánh xạ markdown → trường SK-001
 
@@ -736,6 +827,7 @@ Duy chốt 25/11: bé 5–7 tuổi xếp từng hình vào giỏ có hình, mỗ
 | tên file `<nn>-<slug>.md` | `kind: "lesson"` |
 | (máy ghi) | `schema_version` = 1 |
 | frontmatter `id` · `slug` · `order` · `stage` · `est_minutes` · `sensitive` · `archived` · `ai_draft` | trường cùng tên |
+| frontmatter `thinking_tool` (tuỳ chọn, đặt sau `ai_draft`; một trong mười hai giá trị ở đoạn `## Lộ trình`, SK-080) | `thinking_tool?` |
 | frontmatter `topic` (slug) | `topic_id` (máy lấy `id` trong `_topic.md` cùng thư mục) |
 | `## Tiêu đề` → `en:` / `vi:` | `title` |
 | `## Mục tiêu` → `en:` / `vi:` | `objective` |
@@ -773,6 +865,7 @@ Duy chốt 25/11: bé 5–7 tuổi xếp từng hình vào giỏ có hình, mỗ
 | `fill_blank_bank` | `sentence.*` (ô trống `{1}`, `{2}` trong `en`, và ở đúng chỗ đó trong `vi`) · `answers: k1, k2` · mỗi `#### bank <key>`: `label.*` · `image.*` | `sentence` · `answers[]` · `bank[]`: `key` · `label` · `image?` |
 | `order_sequence` | mỗi `#### item <key>`: `label.*` · `image.*` · `answer: k1, k2, k3` | `items[]`: `key` · `label` · `image?` · `answer[]` |
 | `picture_bar_chart` | `chart.title.*` · `chart.unit.*` · mỗi `#### bar <key>`: `label.*` · `image.*` · `value:` · và các `#### option` | `chart.title?` · `chart.unit?` · `chart.bars[]`: `key` · `label` · `image?` · `value` · `options[]` |
+| `arrange_board` (SK-080) | `layout:` · `fixed:` · `axis.low.*` · `axis.high.*` · `background_image.*` · mỗi `#### slot <key>`: `answer:` · `label.*` · `arrow.*` · `tick.*` · mỗi `#### card <key>`: `label.*` · `image.*` · `feedback.*` | `layout` · `slots[]`: `key` · `label?` · `answer` · `cards[]`: `key` · `label` · `image?` · `feedback?` · `fixed?` · `axis?` (`ends.low/high`, `ticks[]`) · `arrows?[]` (`from`, `to`, `label`) · `background_image?` (không `options`) |
 
 **Block, phần chung** (dưới `## Học` và `## Chơi`)
 
@@ -787,8 +880,9 @@ Duy chốt 25/11: bé 5–7 tuổi xếp từng hình vào giỏ có hình, mỗ
 | --- | --- | --- |
 | `explore_groups` | `prompt.*` · `complete_when:` · mỗi `#### group <key>`: `label.*` · `color:` · `sentence.*` · `fact.*` (không bắt buộc, SK-070) · `image.*` · `examples.<n>.*` | `prompt` · `complete_when` · `groups[]`: `key` · `label` · `color` · `sentence` · `fact?` (cặp `en`/`vi`, có thì đủ hai thứ tiếng) · `image?` · `examples[n-1]` |
 | `sentence_card` | `text.*` · `image.*` | `text` · `image?` |
+| `arrange_board` (SK-080, `### arrange`) | `prompt.*` · `layout:` · `fixed:` · `axis.*` · `background_image.*` · `messages.start.*` · `messages.done.*` · mỗi `#### slot`, `#### card` như câu quiz `arrange_board` | `prompt` · `layout` · `slots[]` · `cards[]` · `fixed?` · `axis?` · `arrows?[]` · `background_image?` · `messages.start` · `messages.done` |
 | `word_list` | `title.*` · `term_keys: k1, k2` | `title?` · `term_keys[]` (key trong `## Từ vựng`) |
-| `build_tray` | `prompt.*` · `capacity:` · `success_when:` (`all_required_and_no_limit` hoặc `fill_no_limit`, SK-072) · `messages.start.*` · `messages.full.*` (bỏ khi `fill_no_limit`) · `messages.balanced.*` · `messages.has_limited.*` · `messages.missing.<key nhóm>.*` (bỏ khi `fill_no_limit`) · mỗi `#### group <key>`: `label.*` · `color:` · `role:` · mỗi `#### item <key>`: `label.*` · `group:` · `image.*` | `prompt` · `capacity` · `success_when` · `messages.start` · `.full` · `.balanced` · `.has_limited` · `.missing.<key nhóm>` · `groups[]`: `key` · `label` · `color` · `role` · `items[]`: `key` · `label` · `group` · `image?` |
+| `build_tray` (**đã bỏ, SK-078 28/11**: máy đọc qua, không đóng vào gói; dòng giữ để đọc bài cũ) | `prompt.*` · `capacity:` · `success_when:` (`all_required_and_no_limit` hoặc `fill_no_limit`, SK-072) · `messages.start.*` · `messages.full.*` (bỏ khi `fill_no_limit`) · `messages.balanced.*` · `messages.has_limited.*` · `messages.missing.<key nhóm>.*` (bỏ khi `fill_no_limit`) · mỗi `#### group <key>`: `label.*` · `color:` · `role:` · mỗi `#### item <key>`: `label.*` · `group:` · `image.*` | `prompt` · `capacity` · `success_when` · `messages.start` · `.full` · `.balanced` · `.has_limited` · `.missing.<key nhóm>` · `groups[]`: `key` · `label` · `color` · `role` · `items[]`: `key` · `label` · `group` · `image?` |
 
 **VocabTerm** (dưới `## Từ vựng`)
 

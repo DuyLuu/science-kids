@@ -8,6 +8,7 @@ est_minutes: 6
 sensitive: false
 archived: false
 ai_draft: true
+thinking_tool: cluster
 ---
 
 ## Tiêu đề
@@ -209,51 +210,66 @@ term_keys: leaf, shape
 
 ## Chơi
 
-> Bé chọn ba chiếc lá khác hình: một lá dài (lá chuối), một lá tròn (lá bàng xanh hoặc lá bàng đỏ), một lá li ti (lá phượng hoặc lá trinh nữ). Đạt khi khay có đủ ba chiếc lá, không cần mỗi hình một lá (`fill_no_limit`, SK-072); thứ không phải lá bị từ chối, không lên khay.
-> Món bẫy: hoa sen, quả xoài xanh: cũng là bộ phận của cây, có màu xanh hay hồng, nhưng không phải lá. Kệ bảy món, toàn ảnh chụp. Lá dừa không lên kệ (nước đôi giữa "dài" và "xẻ nhỏ").
-> Sửa 18/11 lượt 2 (tester B2, phiên chính chốt): lá trinh nữ (`tray_mimosa`, dùng lại ảnh `q5_mimosa`) lên kệ, nhóm Tiny leaves, để bé đã thấy ảnh này trước câu q5. Trước đó lá trinh nữ không lên kệ để giữ câu q5 là tình huống mới; nay ưu tiên luật "đáp án không là ảnh mới duy nhất".
+> Xếp vào giỏ (`sort_into_groups`, SK-071 bước 2, 29/11, nháp AI; chế độ từng giỏ một): ba giỏ "Long leaves" · "Lá dài" (lá ngô), "Round leaves" · "Lá tròn" (lá bàng xanh, lá bàng đỏ), "Tiny leaves" · "Lá li ti" (lá trinh nữ). Bốn thẻ, một, hai, một. Thẻ sai không vào giỏ; xếp hết bốn thẻ là xong.
+> **Lấy lại ý SK-072 làm yếu:** khay cũ cho chọn hai lá bàng và một lá phượng vẫn đạt; nay ba hình lá là ba giỏ, bé phải xếp đủ (ý chính một, sửa `all_leaves_look_same`). Theo luật: ba nhóm `required` thành ba giỏ; tên giỏ trùng nhãn ô Học.
+> **Bỏ nhóm `limit` "Not a leaf"** (hoa sen, quả xoài xanh), theo SK-071 Quyết định 2: không phải ý chính. Ý "hoa, quả không phải lá" không câu Quiz nào hỏi; không là ý chính. Không đề xuất câu mới. Hai khoá bỏ đều là "Dùng lại hình" (`w1_lotus` gốc ở *Gọi tên và nhóm động vật* bài 1, `tray_green_mango` gốc ở *Cơ thể của em* bài 6); đã grep cả `content/`: không chỗ nào trỏ khoá của bài này.
+> **Ảnh giỏ:** "Long leaves" là lá chuối của ô Học (`explore_banana_leaf`; thẻ cũ thành ảnh giỏ, số chỗ không đổi). "Tiny leaves" là lá phượng của ô Học (`explore_flame_leaf`; thẻ cũ thành ảnh giỏ); thẻ còn lại là lá trinh nữ: khác loài, cùng kiểu lá li ti (tên giỏ chính là hình lá, như cò với sếu ở *Nơi sống trên Trái Đất* bài 4). "Round leaves" là **ảnh mới** lá sen tròn (brief ở dưới): ô Học "Round leaves" là lá bàng xanh, lá bàng đỏ cũng là bàng, nên không lá bàng nào làm ảnh giỏ được.
+> **Thẻ mới "Corn leaves" · "Lá ngô"** (ảnh mới, brief ở dưới): lá chuối thành ảnh giỏ nên giỏ "Long leaves" cần một thẻ khác loài. Lá ngô dài, hẹp; lá chuối dài, to bản: bé so được "dài" ở hai dáng khác nhau. Lá dừa vẫn không lên kệ (nước đôi giữa "dài" và "xẻ nhỏ"; ô Học "Many strips" không có giỏ).
+> Thứ tự giỏ: "Long leaves" trước (lá chuối to, dài: dễ thấy nhất), rồi "Round leaves", "Tiny leaves" cuối (theo thứ tự ô Học). Không thẻ nào nước đôi giữa hai giỏ.
+> Lá trinh nữ vẫn trên kệ (sửa 18/11 lượt 2, tester B2): đáp án câu q5 không là ảnh mới duy nhất. Lá phượng thành ảnh giỏ nên bé vẫn thấy cả hai ảnh của câu q5 ở Chơi.
+> Khay cũ (lịch sử trước 29/11): ba nhóm Long, Round, Tiny leaves và nhóm `limit` Not a leaf (hoa sen, quả xoài xanh), bảy món, `fill_no_limit`.
 
 ### tray
 id: 0d976184-c9d0-4e5c-aa56-91d668facfb9
-type: build_tray
+type: sort_into_groups
 version: 1
-prompt.en: Choose three leaves
-prompt.vi: Chọn ba chiếc lá
-capacity: 3
-success_when: fill_no_limit
-messages.start.en: Look closely at each leaf.
-messages.start.vi: Em nhìn kỹ từng chiếc lá nhé.
-messages.balanced.en: Great! Leaves come in many shapes.
-messages.balanced.vi: Tuyệt! Lá cây có nhiều hình dáng.
-messages.has_limited.en: That one is not a leaf.
-messages.has_limited.vi: Món này không phải là lá.
-> Lời nhắn `has_limited` đúng với cả hai món bẫy (hoa sen, quả xoài xanh).
-> SK-072: bỏ `messages.full`, `messages.missing.*`. `prompt` cũ "Choose long, round and tiny leaves" · "Chọn lá dài, lá tròn và lá li ti" nêu ba nhóm, đã đổi. `start` không nêu nhóm nên giữ. Kệ có một lá dài, hai lá tròn, hai lá li ti: ba lá đúng nào cũng có ít nhất hai hình, nên `balanced` "nhiều hình dáng" vẫn đúng.
-> **SK-072, Chơi mất một phần ý chính:** khay không còn đòi đủ ba hình lá (dài, tròn, li ti); bé chọn hai lá bàng và một lá phượng vẫn đạt. Khay vẫn có ít nhất hai hình lá nên ý "lá nhiều hình" (sửa `all_leaves_look_same`) còn, nhưng yếu hơn. Chờ SK-071 (xếp vào giỏ).
+prompt.en: Put each leaf in its basket.
+prompt.vi: Em xếp mỗi chiếc lá vào đúng giỏ nhé.
+messages.start.en: Look closely at each leaf's shape.
+messages.start.vi: Em nhìn kỹ hình dáng từng chiếc lá nhé.
+messages.done.en: Great! Leaves come in many shapes.
+messages.done.vi: Tuyệt! Lá cây có nhiều hình dáng.
+> `prompt` sáu từ, `start` sáu từ, `done` sáu từ EN. `start` nói cách nghĩ (nhìn hình dáng), không nêu tên giỏ. `done` giữ đúng chữ `balanced` cũ; gần câu `correction` của q6 như trước, không mới. Lời `has_limited` cũ bỏ (khay SK-072).
 
 #### group tray_long
 label.en: Long leaves
 label.vi: Lá dài
 color: cham
-role: required
+image.brief: Dùng lại hình `explore_banana_leaf`. Từ khoá tìm ảnh (EN): banana leaf
+image.alt.en: A big, long banana leaf
+image.alt.vi: Tàu lá chuối to và dài
+> Thẻ cũ `tray_banana_leaf` thành ảnh giỏ (cùng ảnh, cùng crop vuông).
 
 #### group tray_round
 label.en: Round leaves
 label.vi: Lá tròn
 color: vang_hoe
-role: required
+image.brief: [ảnh] Một chiếc lá sen to, tròn, xanh, nổi hay vươn trên mặt ao, chụp gần từ trên chếch xuống thấy rõ cả vành lá tròn; có thể có giọt nước trên lá; không hoa sen, không nụ, không ếch hay con vật, không người, không chữ. Đúng loài *Nelumbo nucifera*. Ảnh vuông (ảnh giỏ). Ảnh mới (SK-071 bước 2): ảnh thật miễn phí cho phép thương mại (CC0, PD, CC BY có ghi công; không BY-SA, NC, ND), không ảnh AI. Từ khoá tìm ảnh (EN): lotus leaf; Nelumbo nucifera leaf; round lotus leaf pond
+image.alt.en: A big round leaf on a pond
+image.alt.vi: Chiếc lá to, tròn trên mặt ao
+> [CẦN KIỂM] Lá sen gần tròn, cuống đính ở giữa lá.
+> [CẦN KIỂM] **Loài trong ảnh đã chọn** (E2 29/11 tối, theo đề xuất designer SK-071 mục "designer 29/11 tối · ảnh Explorer" số 3): ảnh Commons "Shinobazu pond @ Ueno Park (14089044089)" (CC BY 2.0, Guilhem Vellut), một lá tròn nổi, mép lượn sóng, có giọt nước tròn trên mặt lá. Designer cho là sen *Nelumbo nucifera* (hồ Shinobazu nổi tiếng trồng sen; giọt nước tròn là hiệu ứng lá sen), nhưng **lá nổi sát mặt nước** cũng có thể là súng (*Nymphaea*, lá có khe xẻ tới cuống) hay lá sen non. Người có chuyên môn xem ảnh: nếu là súng thì đổi `alt` không cần (đã nói chung "A big round leaf on a pond"), chỉ sửa brief "Đúng loài" và ghi loài ở `note` mục ảnh; nếu lá có khe xẻ rõ thì ảnh không còn "tròn" và cần ảnh khác.
 
 #### group tray_tiny
 label.en: Tiny leaves
 label.vi: Lá li ti
 color: gi_dong
-role: required
+image.brief: Dùng lại hình `explore_flame_leaf`. Từ khoá tìm ảnh (EN): Delonix regia leaves
+image.alt.en: A leaf made of tiny leaves
+image.alt.vi: Chiếc lá gồm nhiều lá li ti
+> Thẻ cũ `tray_flame` thành ảnh giỏ (cùng ảnh, cùng crop vuông).
+> **E2 29/11 tối, chưa sửa được (tester SK-071 E1e mục 4):** ảnh giỏ lá phượng và thẻ lá trinh nữ trông giống nhau (cả hai là lá kép lông chim gồm nhiều lá li ti). Đã tìm cả `content/` (Explorer, Discoverer): **không có ảnh chụp sẵn nào khác** cho "lá gồm nhiều lá li ti" (chỉ có lá phượng, lá trinh nữ; rêu, dương xỉ ở bài 7 không đúng ý "lá"). Không đổi thẻ (lá trinh nữ là ảnh đáp án câu q5, phải có trên kệ trước câu q5, tester 18/11 B2). Việc cho designer (chờ PM): tìm một ảnh lá li ti **khác dáng lông chim**, ví dụ một cành cây lá nhỏ li ti mọc dày (cây cảnh lá nhỏ, ví dụ hoàng dương *Buxus*; từ khoá "boxwood leaves close up", "tiny leaves branch close up"), rồi content-editor đổi ảnh giỏ; hoặc PM chấp nhận giữ (cùng kiểu lá vì tên giỏ chính là kiểu lá, như ghi ở dòng `>` "Ảnh giỏ" đầu mục Chơi).
 
-#### group tray_not_leaf
-label.en: Not a leaf
-label.vi: Không phải lá
-color: do_son
-role: limit
+#### item tray_corn
+label.en: Corn leaves
+label.vi: Lá ngô
+group: tray_long
+image.brief: [ảnh] Mấy cây ngô xanh trên ruộng, chụp gần thấy rõ những chiếc lá dài, hẹp, cong rủ xuống hai bên thân; không bắp ngô to chiếm khung (râu ngô nhỏ thì được), không người, không chữ. Ảnh vuông (thẻ). Ảnh mới (SK-071 bước 2): ảnh thật miễn phí cho phép thương mại (CC0, PD, CC BY có ghi công; không BY-SA, NC, ND), không ảnh AI. Từ khoá tìm ảnh (EN): corn leaves; maize plant leaves; Zea mays leaves field
+image.alt.en: Green corn plants in a field
+image.alt.vi: Cây ngô xanh trên ruộng
+feedback.en: Look from one end to the other.
+feedback.vi: Em nhìn từ đầu này tới đầu kia nhé.
+> [CẦN KIỂM] Lá ngô dài, hẹp như dải băng. Miền Nam gọi "lá bắp": nghe thử nhãn VI.
 
 #### item tray_red_almond
 label.en: Red almond leaves
@@ -262,38 +278,8 @@ group: tray_round
 image.brief: Dùng lại hình `almond_card` ở bài `sinh-vat-song-o-dau/dang-song-da-chet-chua-tung-song`. Từ khoá tìm ảnh (EN): Terminalia catappa red leaves
 image.alt.en: Red leaves on an Indian almond tree
 image.alt.vi: Lá bàng chuyển màu đỏ
-
-#### item tray_flame
-label.en: Flame tree leaves
-label.vi: Lá phượng
-group: tray_tiny
-image.brief: Dùng lại hình `explore_flame_leaf`. Từ khoá tìm ảnh (EN): Delonix regia leaves
-image.alt.en: A leaf made of tiny leaves
-image.alt.vi: Chiếc lá gồm nhiều lá li ti
-
-#### item tray_lotus
-label.en: Lotus flower
-label.vi: Hoa sen
-group: tray_not_leaf
-image.brief: Dùng lại hình `w1_lotus` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): pink lotus flower pond
-image.alt.en: A lotus flower on a pond
-image.alt.vi: Bông hoa sen trên mặt ao
-
-#### item tray_banana_leaf
-label.en: Banana leaf
-label.vi: Lá chuối
-group: tray_long
-image.brief: Dùng lại hình `explore_banana_leaf`. Từ khoá tìm ảnh (EN): banana leaf
-image.alt.en: A big, long banana leaf
-image.alt.vi: Tàu lá chuối to và dài
-
-#### item tray_mango
-label.en: Green mango
-label.vi: Quả xoài xanh
-group: tray_not_leaf
-image.brief: Dùng lại hình `tray_green_mango` ở bài `co-the-cua-em/nem-va-so`. Từ khoá tìm ảnh (EN): green mango whole unripe
-image.alt.en: A green mango
-image.alt.vi: Quả xoài xanh
+feedback.en: Look at its shape, not its colour.
+feedback.vi: Em nhìn hình dáng, đừng nhìn màu nhé.
 
 #### item tray_green_almond
 label.en: Indian almond leaves
@@ -302,6 +288,8 @@ group: tray_round
 image.brief: Dùng lại hình `explore_alive` ở bài `sinh-vat-song-o-dau/dang-song-da-chet-chua-tung-song`. Từ khoá tìm ảnh (EN): Terminalia catappa green leaves branch
 image.alt.en: Green leaves on a branch
 image.alt.vi: Lá xanh trên cành cây
+feedback.en: Is it wide, like a hand fan?
+feedback.vi: Nó có to bản như cái quạt nan không?
 
 #### item tray_mimosa
 label.en: Sensitive plant leaves
@@ -310,7 +298,11 @@ group: tray_tiny
 image.brief: Dùng lại hình `q5_mimosa`.
 image.alt.en: Tiny leaves on a branch
 image.alt.vi: Lá li ti trên cành
-> Thêm 18/11 lượt 2 (tester B2): bé gặp ảnh lá trinh nữ trên kệ trước câu q5, để đáp án q5 không còn là ảnh mới duy nhất giữa hai ảnh quen (Quy ước hình số 6). Nhãn theo tên gọi thống nhất "sensitive plant" · "trinh nữ" (`_topic.md`), cùng chữ với nhãn lựa chọn q5. Nhóm `tray_tiny` nay có hai món (lá phượng, lá trinh nữ). Ảnh chụp, kệ vẫn toàn ảnh chụp.
+feedback.en: Count the little parts. Are there many?
+feedback.vi: Em đếm những phần nhỏ xíu. Có nhiều không?
+> Thêm 18/11 lượt 2 (tester B2): bé gặp ảnh lá trinh nữ trên kệ trước câu q5, để đáp án q5 không còn là ảnh mới duy nhất giữa hai ảnh quen (Quy ước hình số 6). Nhãn theo tên gọi thống nhất "sensitive plant" · "trinh nữ" (`_topic.md`), cùng chữ với nhãn lựa chọn q5. Ảnh chụp, kệ vẫn toàn ảnh chụp.
+> `feedback` sáu tới bảy từ EN, gợi chỗ cần nhìn (từ đầu tới cuối, hình dáng, to bản) hay việc cần làm (đếm), không chứa chữ của tên giỏ đúng ở EN lẫn VI ("long", "round", "tiny", "leaves", "lá", "dài", "tròn", "li ti"). Hai thẻ bàng có thể bị chạm sai khi giỏ "Long leaves" mở; thẻ trinh nữ khi giỏ "Long leaves" hay "Round leaves" mở. Thẻ lá ngô không bao giờ bị từ chối (giỏ đầu).
+> `alt` thẻ lá ngô không có chữ "long" (tên giỏ); `alt` thẻ trinh nữ có chữ "tiny" từ trước (`alt` dùng chung với câu q5; VoiceOver đọc nhãn thẻ, không đọc `alt`, SK-054).
 
 ## Quiz
 
@@ -574,11 +566,26 @@ image.alt.vi: Tàu lá dừa xẻ nhiều lá nhỏ
 - **Ảnh dùng lại:** bài 3 `explore_tree` (w2); bài 5 `explore_eat_roots`, `q3_mustard` (w1); *Sinh vật sống ở đâu?* bài 3 `explore_alive` (ô Round leaves, món Chơi, q1, q5, q6, từ `leaf`, `round`), `almond_card` (món Chơi, q4); *Cơ thể của em* bài 6 `tray_green_mango` (món Chơi); *Gọi tên và nhóm động vật* bài 1 `w1` (hàng rào tre), `w1_lotus` (món Chơi).
 - **`alt` riêng:** q4 dùng `almond_card` với `alt` "Red leaves on a branch" · "Lá đỏ trên cành".
 - **Ảnh khó:** lá phượng đúng loài *Delonix regia*, thấy rõ lá li ti, không bị hoa đỏ che; tàu lá dừa thấy rõ các dải lá trên nền trời; lá chuối thấy gần hết chiếc lá. Ba ảnh lá mới nên cùng kiểu chụp gần để so hình.
-- **Màu:** Học: lá dài `cham`, lá tròn `vang_hoe`, lá xẻ nhỏ `nau_dat`, lá li ti `gi_dong`. Chơi: lá dài `cham`, lá tròn `vang_hoe`, lá li ti `gi_dong`, không phải lá `do_son`.
+- **Màu:** Học: lá dài `cham`, lá tròn `vang_hoe`, lá xẻ nhỏ `nau_dat`, lá li ti `gi_dong`. Giỏ: lá dài `cham`, lá tròn `vang_hoe`, lá li ti `gi_dong` (nhóm `limit` `do_son` cũ đã bỏ).
+- **Màn giỏ (SK-071 bước 2, 29/11):** giỏ "Long leaves" là lá chuối `explore_banana_leaf` (thẻ cũ thành ảnh giỏ, cùng ảnh, cùng crop; thẻ: lá ngô, ảnh mới); giỏ "Round leaves" là lá sen tròn (**ảnh mới** `tray_round`; thẻ: lá bàng xanh, lá bàng đỏ); giỏ "Tiny leaves" là lá phượng `explore_flame_leaf` (thẻ cũ thành ảnh giỏ; thẻ: lá trinh nữ). Ảnh giỏ khung vuông. Bỏ thẻ hoa sen (`w1_lotus`, gốc ở *Gọi tên và nhóm động vật*), quả xoài xanh (`tray_green_mango`, gốc ở *Cơ thể của em*). Dòng "Ảnh dùng lại" ở trên là trước SK-071.
+- **Ảnh mới (hai):** lá sen tròn (`tray_round`, ảnh giỏ; không hoa, không ếch), cây ngô thấy rõ lá dài, hẹp (`tray_corn`, thẻ; không bắp to chiếm khung). Ảnh thật miễn phí cho phép thương mại, không AI. Kệ thẻ vẫn toàn ảnh chụp.
+- **Số chỗ dùng mỗi ảnh trong bài** (luật 7 tối đa ba chỗ), các ảnh của màn giỏ; chốt sau khi phiên chính chạy `images check`:
+
+  | Ảnh (gốc) | Chỗ dùng trong bài | Số chỗ |
+  | --- | --- | --- |
+  | `explore_banana_leaf` lá chuối | ô Học, giỏ "Long leaves", q3, q5, từ `long` | 5 (từ trước, thẻ cũ thành giỏ; SK-077) |
+  | `explore_flame_leaf` lá phượng | ô Học, giỏ "Tiny leaves", q1, q2 | 4 (từ trước, thẻ cũ thành giỏ; SK-077) |
+  | `dang-song-da-chet-chua-tung-song/explore_alive` lá bàng | ô Học, thẻ, q1, q5, q6, từ `leaf`, từ `round` | 7 (từ trước; SK-077) |
+  | `dang-song-da-chet-chua-tung-song/almond_card` lá bàng đỏ | thẻ, q4 | 2 |
+  | `q5_mimosa` lá trinh nữ | thẻ, q5 | 2 |
+  | `tray_round` lá sen (mới) | giỏ "Round leaves" | 1 |
+  | `tray_corn` lá ngô (mới) | thẻ | 1 |
 
 ## Ghi chú cho dev
 
-- **Block và format:** Học `explore_groups` bốn nhóm + `word_list` (leaf, shape). Chơi `build_tray` ba chỗ, ba nhóm `required`, một nhóm `limit`, bảy món (thêm `tray_mimosa` 18/11 lượt 2). Khởi động `single_choice` (w1, hai lựa chọn), `true_false` (w2 Đúng). Quiz `single_choice` (q1, q5; ba lựa chọn), `true_false` (q2 Đúng, q3 Sai, q4 Sai, q6 Sai). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`all_leaves_look_same`). Không có `labels` ở câu `true_false`.
-- **Màn Chơi, ví dụ để kiểm (`fill_no_limit`, SK-072):** Lá chuối, Lá bàng, Lá phượng → `balanced`; Lá bàng, Lá bàng đỏ, Lá phượng → `balanced` (không cần đủ ba hình); Lá chuối, Lá trinh nữ → `start`; kéo Hoa sen hay Quả xoài xanh vào khay → bị từ chối, đọc `has_limited`, khay không đổi.
+- **Block và format:** Học `explore_groups` bốn nhóm + `word_list` (leaf, shape). Chơi `sort_into_groups` (SK-071 bước 2): ba giỏ (`tray_long`, `tray_round`, `tray_tiny`, theo thứ tự mở), bốn thẻ, không món bẫy. Khởi động `single_choice` (w1, hai lựa chọn), `true_false` (w2 Đúng). Quiz `single_choice` (q1, q5; ba lựa chọn), `true_false` (q2 Đúng, q3 Sai, q4 Sai, q6 Sai). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`all_leaves_look_same`). Không có `labels` ở câu `true_false`.
+- **Màn Chơi, ví dụ để kiểm (`sort_into_groups`, từng giỏ một):** mở màn → `start`, giỏ "Long leaves" mở; chạm Lá bàng → thẻ về kệ, đọc `feedback` ("Is it wide, like a hand fan?"); chạm Lá ngô → giỏ đóng, giỏ "Round leaves" mở; chạm Lá trinh nữ → về kệ, đọc `feedback` ("Count the little parts. Are there many?"); chạm Lá bàng, Lá bàng đỏ → giỏ đóng, giỏ "Tiny leaves" mở; chạm Lá trinh nữ → `done` và mũi tên sang Quiz.
+- **Khay cũ (lịch sử, `fill_no_limit`, SK-072):** ba nhóm `required`, nhóm `limit` Not a leaf, bảy món; ví dụ kiểm cũ không còn dùng.
+- **Khoá Chơi đổi 29/11 (SK-071 bước 2):** thẻ `tray_banana_leaf` thành ảnh giỏ `tray_long`, thẻ `tray_flame` thành ảnh giỏ `tray_tiny` (cùng ảnh); bỏ `tray_lotus`, `tray_mango`; thêm thẻ `tray_corn` (ảnh mới); `tray_round` có ảnh mới (lá sen).
 - **Khởi động trỏ:** w1 → `cay-quanh-em/rau-qua-ta-an-la-phan-nao-cua-cay` (bài 5 phải có id trước), w2 → `cay-quanh-em/cay-to-re-than-canh-la` (bài 3).
 - **Từ EN có thể ngoài Starters/Movers:** shape, round, wide, strips, coconut palm, banana leaf, Indian almond, flame tree, feather, sway, sensitive plant, mustard greens.

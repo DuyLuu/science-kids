@@ -152,11 +152,15 @@
     "q3.q3_hill": {
       "same_as": "tray.tray_hill"
     },
-    "q3.q3_fields": {
-      "same_as": "q1.q1_fields"
-    },
     "q3.q3_building": {
-      "same_as": "tray.tray_building"
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:San_Francisco_skyscraper_(Unsplash).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/San_Francisco_skyscraper_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "San Francisco skyscraper (Unsplash)",
+      "author": "Jenna Beekhuis 2jennabean",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "note": "SK-071/SK-079 (designer 29/11): nơi giữ brief gốc; chép mục ảnh đang trỏ ({\"same_as\":\"tray.tray_building\"}), cùng ảnh, cùng crop, để chỗ khác same_as về đây."
     },
     "q4": {
       "same_as": "w1",
@@ -187,7 +191,7 @@
       "note": "Designer (agent) 19/11 vẽ bằng SVG theo style E giấy cắt (Duy chốt 19/11, SK-058 khuyến nghị 1): nhìn chếch từ trên cao, lớp giấy phẳng chồng nhau, không nét viền, không gradient, không chữ; đường chân trời thẳng, không quả cầu, không bản đồ, không la bàn, bờ biển là một đường cong đơn giản không giống bờ biển nước nào; bóng giấy (filter paperE) nướng sẵn; nền giấy điệp #F0E6CF. Ba hình câu q4 cùng bầu trời, cùng đường chân trời; hình này: chỉ có biển nhiều lớp sóng giấy tới chân trời; không đất, đảo, thuyền. JPEG 1024×410 (khung 5:2)."
     },
     "q5": {
-      "same_as": "tray.tray_building"
+      "same_as": "q3.q3_building"
     },
     "q6": {
       "own": {
@@ -224,6 +228,23 @@
         "height": 1
       },
       "note": "SK-058 (designer 19/11): mũi đất đá có cây bụi chìa ra biển, sóng trắng quanh chân, chụp từ flycam (Cape Schanck, Úc); chỉ một đoạn bờ ngắn; không ảnh vệ tinh, không người, không chữ. Khung vuông lấy mũi đất ở giữa. Lượt 2: nới khung ngang hơn (c11) để ảnh trong cache lớn hơn; thẻ vuông app tự cắt giữa."
+    },
+    "tray.tray_high": {
+      "same_as": "learn.explore.explore_cool",
+      "lesson": "nui-song-va-bien/nui-va-doi"
+    },
+    "tray.tray_flat": {
+      "same_as": "learn.explore.explore_savanna",
+      "lesson": "noi-song-tren-trai-dat/dong-co-xavan"
+    },
+    "tray.tray_water": {
+      "same_as": "learn.explore.explore_lake",
+      "lesson": "nui-song-va-bien/song-va-ho"
+    },
+    "q3.q3_river": {
+      "same_as": "learn.explore.explore_river",
+      "lesson": "nui-song-va-bien/song-va-ho",
+      "note": "designer 29/11 đêm (SK-082 E2b): theo brief `explore_river` (nui-song-va-bien/song-va-ho) → ảnh gốc nui-song-va-bien/song-va-ho learn.explore.explore_river"
     }
   }
 }

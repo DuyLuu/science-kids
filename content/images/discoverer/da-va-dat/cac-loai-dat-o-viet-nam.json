@@ -326,6 +326,16 @@
     },
     "q3.q3_nile": {
       "same_as": "tray.tray_nile"
+    },
+    "tray.tray_alluvial_group": {
+      "same_as": "learn.explore.explore_erosion",
+      "lesson": "da-va-dat/da-bi-bao-mon-theo-thoi-gian"
+    },
+    "tray.tray_red_group": {
+      "same_as": "q4.q4_red"
+    },
+    "tray.tray_sandy_group": {
+      "same_as": "vocab.sandy_soil"
     }
   }
 }

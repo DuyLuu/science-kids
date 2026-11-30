@@ -262,76 +262,72 @@ term_keys: weathering, erosion, crack
 
 ## Chơi
 
-> "Tìm ba lực tự nhiên đang làm đá thay đổi". Bé chọn một cảnh nước, một cảnh gió, một cảnh cây; không chọn cảnh do máy móc hay con người làm. Trò chơi dùng ngay ý chính một.
-> - Nước: đá vôi bị mưa bào mòn (phong hoá) và suối chảy qua đá. Gió: đồi cát gió thổi, tảng đá bị gió mài. Cây: rễ đa trùm tường đá, rễ cây làm nứt bậc đá.
-> - Hai món bẫy, mỗi món giống một kiểu thay đổi của đá: gầu máy xúc xúc đá (giống "mang đi"), cái đục đá (giống "làm vỡ"). Bỏ "máy khoan đá", "xe chở đá" của kế hoạch vì logo, biển số.
-> - Cả kệ là hình vẽ (designer 11/11): Commons không có ảnh hợp lệ gầu máy xúc đang xúc đá và tay đục đá không thấy mặt, nên vẽ cả tám món, kể cả suối và rễ đa (trước đây dùng lại `tray_stream` của *Đất và nước trên Trái Đất* và ảnh `explore_weathering`).
+> Xếp vào ba giỏ cùng lúc (`sort_into_groups`, SK-079, 29/11, nháp AI; thay khay `build_tray` đã bỏ ở SK-078). Bé xếp sáu cảnh đá đang đổi vào ba giỏ theo lực tự nhiên làm đá đổi: nước (đá vôi có rãnh, suối chảy qua đá), gió (đồi cát, tảng đá hình cây nấm), cây (rễ đa trùm tường đá, bậc đá nứt bung). Thẻ sai không vào giỏ; xếp hết sáu thẻ là xong. Trò chơi dùng ngay ý chính một.
+> - **Bỏ hai món bẫy** (gầu máy xúc, cái đục đá; nhóm `limit` "Not natural forces"), theo luật giỏ: không món bẫy, không nhóm `limit` (SK-071 Quyết định 2, SK-079 mục B). Ý "người và máy không phải lực tự nhiên" đã có câu q1 hỏi (máy xúc, cái đục, mưa), nên không cần đề xuất câu Quiz. Brief gốc hai hình chuyển xuống `q1_digger`, `q1_chisel`.
+> - Cả kệ là hình vẽ (designer 11/11), kể cả suối và rễ đa (trước đây dùng lại `tray_stream` của *Đất và nước trên Trái Đất* và ảnh `explore_weathering`).
 > - Món "rễ cây mọc qua khe đá" của kế hoạch đổi thành "rễ cây làm nứt bậc đá", để khác hẳn hình câu q6 (rễ cây trong khe tảng đá trong rừng).
-> - Nhãn món đều là cụm danh từ tả cảnh.
+> - Nhãn thẻ là cụm danh từ tả cảnh. SK-079: Discoverer in nhãn thẻ lên màn, nên nhãn không được nói sẵn lực làm đá đổi. Đổi ba nhãn: "Rain-worn limestone" · "Đá vôi bị mưa bào mòn" → "Grooved limestone" · "Đá vôi có rãnh sâu"; "Blowing sand dunes" · "Đồi cát gió thổi" → "Sand dunes" · "Đồi cát"; "Rock shaped by wind" · "Tảng đá bị gió mài" → "Mushroom-shaped rock" · "Tảng đá hình cây nấm"; VI "Rễ cây làm nứt bậc đá" → "Bậc đá nứt bung" (EN "Cracked stone steps"). **Chạy lại `tts`** cho bốn nhãn này.
+> - Ảnh giỏ: "Water" lấy ô Học `explore_forces` (mưa trên đá ven suối); "Plants" lấy ô Học `explore_slow` (cây phủ sườn đồi). Ô Học không có cảnh gió, và ảnh rễ cây `explore_weathering` đã đủ ba chỗ (lại gần giống thẻ rễ đa), nên giỏ "Wind" dùng lại ảnh hàng cây nghiêng trong gió `q2_wind` của bài bốn. Không trùng ảnh thẻ.
 
 ### tray
 id: 82d41111-245b-4228-819e-3f8332527fe9
-type: build_tray
+type: sort_into_groups
 version: 1
-prompt.en: Find three natural forces at work
-prompt.vi: Tìm ba lực tự nhiên đang làm đá thay đổi
-capacity: 3
-success_when: all_required_and_no_limit
-messages.start.en: Pick one for water, one for wind, one for plants.
-messages.start.vi: Em chọn một cảnh về nước, một cảnh về gió, một cảnh về cây nhé.
-messages.full.en: No more room! Tap one to take it off.
-messages.full.vi: Hết chỗ rồi! Em chạm vào để bỏ ra nhé.
-messages.balanced.en: Great! Water, wind and plants all change rocks slowly.
-messages.balanced.vi: Tuyệt! Nước, gió và cây đều làm đá thay đổi từ từ.
-messages.has_limited.en: People and machines did that, not nature.
-messages.has_limited.vi: Việc đó do người và máy làm, không phải thiên nhiên.
-messages.missing.tray_water_group.en: You still need water at work.
-messages.missing.tray_water_group.vi: Em còn thiếu một cảnh nước đang làm đá thay đổi.
-messages.missing.tray_wind_group.en: You still need wind at work.
-messages.missing.tray_wind_group.vi: Em còn thiếu một cảnh gió đang làm đá thay đổi.
-messages.missing.tray_plant_group.en: You still need plants at work.
-messages.missing.tray_plant_group.vi: Em còn thiếu một cảnh cây đang làm đá thay đổi.
+prompt.en: Sort the scenes by what changes the rock.
+prompt.vi: Em xếp các cảnh theo thứ làm đá thay đổi nhé.
+messages.start.en: Look at each scene. What is changing the rock?
+messages.start.vi: Em xem từng cảnh. Thứ gì đang làm đá thay đổi?
+messages.done.en: Great! Water, wind and plants all change rocks slowly.
+messages.done.vi: Tuyệt! Nước, gió và cây đều làm đá thay đổi từ từ.
+> `prompt` tám từ, `start` hai câu bốn và năm từ, `done` chín từ. `done` giữ chữ `balanced` của khay cũ (clip có sẵn, chỉ đổi khoá). `start` không nêu tên giỏ. **Chạy lại `tts`** cho `prompt`, `start`.
+> Bỏ `capacity`, `success_when`, `messages.full`, `messages.has_limited`, `messages.missing.*`.
 
 #### group tray_water_group
 label.en: Water
 label.vi: Nước
 color: cham
-role: required
+image.brief: Dùng lại hình `explore_forces`.
+image.alt.en: Rain falling on rocks
+image.alt.vi: Mưa rơi trên những tảng đá
 
 #### group tray_wind_group
 label.en: Wind
 label.vi: Gió
 color: vang_hoe
-role: required
+image.brief: Dùng lại hình `q2_wind` ở bài `da-va-dat/da-sinh-ra-the-nao`. Từ khoá tìm ảnh (EN): trees bending strong wind
+image.alt.en: Trees bending in a strong wind
+image.alt.vi: Hàng cây nghiêng trong gió mạnh
+> `alt` chép đúng thẻ `q2_wind` bài bốn. Ảnh chụp, khác kiểu sáu thẻ hình vẽ.
 
 #### group tray_plant_group
 label.en: Plants
 label.vi: Cây
 color: gi_dong
-role: required
-
-#### group tray_not_natural
-label.en: Not natural forces
-label.vi: Không phải lực tự nhiên
-color: nau_dat
-role: limit
+image.brief: Dùng lại hình `explore_slow`. Từ khoá tìm ảnh (EN): trees planted on hillside green slope
+image.alt.en: Trees growing on a hillside
+image.alt.vi: Cây xanh mọc trên sườn đồi
+> Ba tên giỏ giữ như nhóm khay cũ.
 
 #### item tray_rain_limestone
-label.en: Rain-worn limestone
-label.vi: Đá vôi bị mưa bào mòn
+label.en: Grooved limestone
+label.vi: Đá vôi có rãnh sâu
 group: tray_water_group
 image.brief: [hình vẽ] Mặt một khối đá vôi xám ngoài trời có nhiều rãnh sâu và lỗ chỗ do nước mưa chảy qua nhiều năm, vẽ gần vừa từ trên xuống; không có người, không có chữ. Câu q3 dùng lại hình này.
 image.alt.en: Grey rock with deep grooves
 image.alt.vi: Mặt đá xám có nhiều rãnh sâu
+feedback.en: What runs over this rock again and again?
+feedback.vi: Thứ gì chảy qua mặt đá này hết lần này tới lần khác?
 > [CẦN KIỂM] Rãnh trên mặt đá vôi ngoài trời do nước mưa làm mòn dần (biên tập nhớ).
 
 #### item tray_dunes
-label.en: Blowing sand dunes
-label.vi: Đồi cát gió thổi
+label.en: Sand dunes
+label.vi: Đồi cát
 group: tray_wind_group
 image.brief: [hình vẽ] Gió thổi cát bay thành làn mỏng trên đỉnh một đồi cát vàng ven biển, vẽ ngang; không có người, không có xe, không có chữ. Câu q3 dùng lại hình này.
 image.alt.en: Wind blowing sand over dunes
 image.alt.vi: Gió thổi cát bay trên đồi cát
+feedback.en: What is lifting the sand into the air?
+feedback.vi: Cái gì đang làm cát bay lên?
 
 #### item tray_banyan
 label.en: Banyan roots on a wall
@@ -340,14 +336,8 @@ group: tray_plant_group
 image.brief: [hình vẽ] Rễ to của một cây đa cổ thụ trùm lên bức tường đá cũ, rễ len vào khe làm đá nứt, vẽ gần vừa; không có người, không có tượng thờ, bát hương, không có chữ. Kệ toàn hình vẽ nên vẽ riêng; ảnh `explore_weathering` vẫn là gốc ở ô Học, câu q4, từ `weathering`.
 image.alt.en: Tree roots over an old stone wall
 image.alt.vi: Rễ cây trùm lên bức tường đá cũ
-
-#### item tray_digger
-label.en: Digger bucket
-label.vi: Gầu máy xúc
-group: tray_not_natural
-image.brief: [hình vẽ] Gầu của một chiếc máy xúc đang xúc đầy đá, vẽ gần chỉ thấy gầu, cánh tay máy và đống đá; không có logo, tên hãng, biển số, không có người lái trong khung, không có chữ. Câu q1 dùng lại hình này.
-image.alt.en: A digger scooping rocks
-image.alt.vi: Gầu máy xúc đang xúc đá
+feedback.en: What is growing into the cracks?
+feedback.vi: Thứ gì đang mọc len vào khe đá?
 
 #### item tray_stream
 label.en: Stream over rocks
@@ -356,32 +346,30 @@ group: tray_water_group
 image.brief: [hình vẽ] Một con suối nhỏ, nước trong chảy qua những hòn đá tròn nhẵn giữa hai bờ cỏ, vẽ chéo; không có thác lớn, không có người, không có chữ. Kệ toàn hình vẽ nên vẽ riêng thay ảnh `tray_stream` của *Đất và nước trên Trái Đất*. Câu q3 dùng lại hình này.
 image.alt.en: A small stream over rocks
 image.alt.vi: Con suối nhỏ chảy qua đá
+feedback.en: What made these stones round and smooth?
+feedback.vi: Điều gì làm những hòn đá này tròn và nhẵn?
 
 #### item tray_wind_rock
-label.en: Rock shaped by wind
-label.vi: Tảng đá bị gió mài
+label.en: Mushroom-shaped rock
+label.vi: Tảng đá hình cây nấm
 group: tray_wind_group
 image.brief: [hình vẽ] Một tảng đá đứng riêng ở vùng khô, bị gió và cát mài thành hình thù lạ (chân thắt nhỏ, đầu to như cây nấm), vẽ ngang cả tảng; không có người, không có chữ.
 image.alt.en: A rock with a strange worn shape
 image.alt.vi: Tảng đá có hình thù bị mài mòn lạ
+feedback.en: What rubbed sand on this rock for years?
+feedback.vi: Cái gì đã cọ cát vào tảng đá này nhiều năm?
 > [CẦN KIỂM] Gió mang cát mài mòn đá thành hình thù lạ ở vùng khô (biên tập nhớ).
 
 #### item tray_roots_steps
-label.en: Roots in stone steps
-label.vi: Rễ cây làm nứt bậc đá
+label.en: Cracked stone steps
+label.vi: Bậc đá nứt bung
 group: tray_plant_group
 image.brief: [hình vẽ] Rễ to của một cây cổ thụ len vào và làm bung, nứt mấy bậc đá cũ, vẽ gần vừa; không có người, không có chữ. Khác ảnh `explore_weathering` (tường đá) và hình câu q6 (tảng đá trong rừng). Câu q3 dùng lại hình này.
 image.alt.en: Tree roots lifting stone steps
 image.alt.vi: Rễ cây làm bậc đá nứt và bung lên
-
-#### item tray_chisel
-label.en: Stone chisel
-label.vi: Cái đục đá
-group: tray_not_natural
-image.brief: [hình vẽ] Đôi tay người thợ cầm cái đục và búa nhỏ đang đục một khối đá, vẽ gần, chỉ thấy tay, dụng cụ và khối đá; không vẽ mặt, không có logo trên dụng cụ, không có chữ. Câu q1 dùng lại hình này.
-image.alt.en: Hands chiselling a stone
-image.alt.vi: Đôi tay đục một khối đá
-> Búa và đục chỉ là việc của thợ đá người lớn, không mời bé dùng (mục An toàn).
+feedback.en: What pushed up from under these steps?
+feedback.vi: Thứ gì từ bên dưới đẩy bậc đá bung lên?
+> `feedback` sáu thẻ sáu tới tám từ EN, hỏi điều gì làm ra dấu vết trên đá (bé tự nghĩ ra nước, gió hay cây), không gọi tên giỏ.
 
 ## Quiz
 
@@ -412,7 +400,7 @@ feedback.en: A digger is a machine that people drive.
 feedback.vi: Máy xúc là máy do con người lái.
 label.en: digger
 label.vi: máy xúc
-image.brief: Dùng lại hình `tray_digger`.
+image.brief: [hình vẽ] Gầu của một chiếc máy xúc đang xúc đầy đá, vẽ gần chỉ thấy gầu, cánh tay máy và đống đá; không có logo, tên hãng, biển số, không có người lái trong khung, không có chữ. Cùng hình đã vẽ cho món Chơi cũ `tray_digger` (SK-079 bỏ món đó).
 image.alt.en: A digger scooping rocks
 image.alt.vi: Gầu máy xúc đang xúc đá
 
@@ -422,9 +410,10 @@ feedback.en: People use a chisel to cut rock by hand.
 feedback.vi: Cái đục là dụng cụ người dùng để đục đá.
 label.en: chisel
 label.vi: cái đục
-image.brief: Dùng lại hình `tray_chisel`.
+image.brief: [hình vẽ] Đôi tay người thợ cầm cái đục và búa nhỏ đang đục một khối đá, vẽ gần, chỉ thấy tay, dụng cụ và khối đá; không vẽ mặt, không có logo trên dụng cụ, không có chữ. Cùng hình đã vẽ cho món Chơi cũ `tray_chisel` (SK-079 bỏ món đó).
 image.alt.en: Hands chiselling a stone
 image.alt.vi: Đôi tay đục một khối đá
+> SK-079 (29/11): brief gốc của `q1_digger`, `q1_chisel` chuyển từ hai món bẫy đã bỏ xuống đây; hình, nhãn, chữ không đổi. Designer trỏ mục chọn ảnh mới `q1.q1_digger`, `q1.q1_chisel` về đúng hình cũ. Búa và đục chỉ là việc của thợ đá người lớn, không mời bé dùng (mục An toàn).
 
 #### option q1_rain
 correct: true
@@ -738,18 +727,32 @@ image.alt.vi: Bên trong động Phong Nha
 
 - **Loại hình** (theo file chọn ảnh designer 11/11): ô `explore_forces`, cả kệ Chơi (tám món), ba lựa chọn q5 là hình vẽ; còn lại là ảnh (ba ô Học kia, hình câu hỏi, từ `crack`, thẻ Phong Nha). Kệ vẽ cả tám món vì không có ảnh hợp lệ gầu máy xúc đang xúc đá và tay đục đá không thấy mặt.
 - **Ảnh nguồn (mười một):** `explore_weathering` (hình gốc của bảng Hình dùng chung), `explore_erosion` (hình gốc; sông Cowpasture, nước xanh đục), `explore_slow`; hình câu q1 (đá vụn), q2 (cây đa), q3 (tảng đá), q4 (cửa sông), q5 (bờ sông lở có tuyết), q6 (rễ cây trùm tảng đá); `crack`; thẻ Phong Nha (từ `cave` dùng lại).
-- **Hình tự vẽ (mười hai):** `explore_forces`; tám món kệ; `q5_cut`, `q5_bank`, `q5_dig`.
-- **Dùng lại trong bài:** `explore_forces` (q1); `explore_weathering` (q4, từ `weathering`); `explore_erosion` (q4, từ `erosion`); `tray_digger`, `tray_chisel` (q1); `tray_roots_steps`, `tray_rain_limestone`, `tray_dunes`, `tray_stream` (q3); `crack` (thẻ q2); `phong_nha_card` (từ `cave`).
+- **Hình tự vẽ (mười hai):** `explore_forces`; sáu thẻ Chơi và hai hình câu q1 (`q1_digger`, `q1_chisel`, trước là món kệ); `q5_cut`, `q5_bank`, `q5_dig`.
+- **Dùng lại trong bài:** `explore_forces` (q1, giỏ "Water"); `explore_slow` (giỏ "Plants"); `explore_weathering` (q4, từ `weathering`); `explore_erosion` (q4, từ `erosion`); `tray_roots_steps`, `tray_rain_limestone`, `tray_dunes`, `tray_stream` (q3); `crack` (thẻ q2); `phong_nha_card` (từ `cave`). *(SK-079: gầu máy xúc, cái đục nay có gốc ở `q1_digger`, `q1_chisel`; designer chuyển hình từ mục `tray.tray_digger`, `tray.tray_chisel`.)*
+- **Màn giỏ (SK-079):** ảnh giỏ "Water" là hình vẽ ô Học `explore_forces`, "Plants" là ảnh ô Học `explore_slow`, "Wind" là ảnh `q2_wind` của bài bốn (hàng cây nghiêng trong gió mạnh). Không trùng thẻ. Ba giỏ khác kiểu nhau (một hình vẽ, hai ảnh); nếu designer thấy lệch, có thể thay giỏ "Water" bằng ảnh chụp khác, báo PM.
+- **Số chỗ dùng mỗi ảnh trong bài** (luật 7 tối đa ba chỗ; SK-079, dự kiến theo brief, chốt sau khi chạy `images check`):
+
+  | Ảnh (gốc) | Chỗ dùng trong bài | Số chỗ |
+  | --- | --- | --- |
+  | `explore_forces` mưa trên đá | ô Học, q1_rain, giỏ "Water" | 3 |
+  | `explore_slow` cây phủ đồi | ô Học, giỏ "Plants" | 2 |
+  | `da-sinh-ra-the-nao/q2_wind` cây nghiêng | giỏ "Wind" | 1 |
+  | `explore_weathering` rễ trùm tường | ô Học, q4, từ `weathering` | 3 |
+  | `explore_erosion` sông lở bờ | ô Học, q4, từ `erosion` | 3 |
+  | `tray_rain_limestone`, `tray_dunes`, `tray_stream`, `tray_roots_steps` | thẻ, q3 | 2 mỗi ảnh |
+  | `tray_banyan` | thẻ, q3_banyan | 2 |
+  | `tray_wind_rock` | thẻ | 1 |
+  | `q1_digger`, `q1_chisel` | q1 | 1 mỗi ảnh |
 - **Dùng lại từ bài khác:** SK-063: w1 nay dùng `q4` của *Đất và nước trên Trái Đất* (hình câu hỏi), `marble`, `chalk` (bài ba), `tray_slate` (bài hai); bỏ bột xi măng `q2` và `laterite` của bài lưu kho *Đá dùng làm gì?*. Giữ: `tray_limestone`, `explore_scratch` (bài ba); `granite`, `tray_sandstone` (bài hai); `explore_erupt` (*Núi lửa*); `tray_rock_print` (*Hoá thạch kể chuyện khủng long*).
 - **Bài khác dùng lại hình của bài này** (bảng Hình dùng chung): `explore_weathering` (bài tám w1, bài mười lăm w2), `explore_erosion` (bài tám w1, bài mười hai, bài mười lăm w2). Không dùng `explore_weathering` làm hình câu w2 bài mười một.
 - **Cùng kiểu trong một câu:** w1 ba ảnh đá (cận cảnh tường đá ong cắt sát); q1 ba hình vẽ của Học và Chơi; q2 ba ảnh cận mặt đá; q3 bốn hình vẽ kệ Chơi; q4 ba ảnh phong cảnh; q5 ba hình vẽ bờ sông.
-- **Màu:** Học: lực tự nhiên `vang_hoe`, phong hoá `gi_dong`, xói mòn `cham`, làm chậm lại `do_son`. Chơi: nước `cham`, gió `vang_hoe`, cây `gi_dong`, nhóm `limit` `nau_dat`.
+- **Màu:** Học: lực tự nhiên `vang_hoe`, phong hoá `gi_dong`, xói mòn `cham`, làm chậm lại `do_son`. Giỏ: nước `cham`, gió `vang_hoe`, cây `gi_dong`.
 
 ## Ghi chú cho dev
 
 - **Block và format:**
   - Học: `explore_groups` (`explore`, bốn nhóm), `word_list` (`new_words`, ba từ core).
-  - Chơi: `build_tray` (`tray`): ba chỗ, ba nhóm `required` (mỗi nhóm hai món), một nhóm `limit` (hai món), tám món.
+  - Chơi: `sort_into_groups` (`tray`, SK-079): ba giỏ cùng lúc (`tray_water_group`, `tray_wind_group`, `tray_plant_group`), sáu thẻ (hai mỗi giỏ), không món bẫy; giỏ và thẻ có nhãn chữ EN/VI.
   - Khởi động: `single_choice` (w1 ôn bài năm; w3 ôn `thoi-tiet-va-thien-tai/sat-lo-dat-va-lu-quet`; cả hai SK-063), `true_false` (w2 ôn bài ba, Sai).
   - Quiz: `single_choice` (q1, q4, q5), `fill_blank_bank` (q2), `multi_choice` (q3), `true_false` (q6, `speaker: na`, Đúng). Bốn format.
   - DOK q1 tới q6: 1, 1, 2, 2, 2, 3. Câu có `misconception`: q6, key `weathering_is_erosion`.
@@ -758,11 +761,8 @@ image.alt.vi: Bên trong động Phong Nha
 - **Tham chiếu:** `recall_from.lesson` trỏ `da-va-dat/da-nao-tham-nuoc` (w1, SK-063; trước là bài lưu kho `da-dung-lam-gi`), `da-va-dat/da-nao-cung-hon` (w2), `thoi-tiet-va-thien-tai/sat-lo-dat-va-lu-quet` (w3, SK-063; bài này đã có id). Chạy `ids` cho bài này để điền id câu w3.
 - **`version` (tester SK-063 N1, G5, 22/11):** w1 lên 2 (đổi cả câu), `explore` lên 2 (ví dụ bốn ô Làm chậm lại), q4 lên 2 (giải thích khi đúng thêm sông Nin). w3 là câu mới, giữ 1. Thẻ `phong_nha_card` đổi `fact` (thẻ không có `version`).
 - **Câu "Em nghĩ sao?"** của bài một (`rocks_never_change`): bài này dạy ở ô `explore_forces`. Bài mười lăm cũ (hỏi lại ở w3) đã lưu kho (SK-062).
-- **Màn Chơi, ví dụ để kiểm:**
-  - chạm Suối chảy qua đá, Đồi cát gió thổi, Rễ đa trùm tường đá → đạt;
-  - chạm Gầu máy xúc → `has_limited`;
-  - chạm Đá vôi bị mưa bào mòn, Suối chảy qua đá, Rễ cây làm nứt bậc đá (thiếu gió) → `missing.tray_wind_group`; chạm Tảng đá bị gió mài → `full`; bỏ Suối chảy qua đá, đặt Tảng đá bị gió mài → đạt.
-- **Dòng điều kiện màn Chơi:** "Cần đủ Nước, Gió, Cây · Không phải lực tự nhiên".
+- **Màn Chơi, ví dụ để kiểm (`sort_into_groups`, SK-079):** mở màn → tự đọc `start`; Tảng đá hình cây nấm vào giỏ "Nước" → thẻ trượt về kệ, hiện `feedback` "What rubbed sand on this rock for years?"; sai lần hai → giỏ "Gió" sáng; Bậc đá nứt bung vào "Cây" → thẻ vào giỏ, đọc tên giỏ; xếp hết sáu thẻ → `done`, mũi tên sang Quiz.
+- **Nhãn dài:** "Mushroom-shaped rock", "Banyan roots on a wall" (thẻ Chơi, SK-079). Nhờ tester xem trên iPhone bề rộng nhỏ nhất.
 - **Số từ EN trên một màn:**
   - Học khoảng ba mươi mốt từ: mục tiêu 6, hướng dẫn 3, bốn nhãn 7, câu dài nhất 10, ô Từ mới 5.
   - Quiz nhiều nhất là q3 (khoảng ba mươi ba: câu hỏi 4, hướng dẫn 5, bốn nhãn 15, gợi ý 9; vượt ba mươi vì bốn nhãn cùng một khuôn dài) và q5 (khoảng hai mươi tám). q6 cả màn 17. Nếu PM muốn đúng ba mươi, bỏ chữ "down" và "away" ở hai nhãn q3.

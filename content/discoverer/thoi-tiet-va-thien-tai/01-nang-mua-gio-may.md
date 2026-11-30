@@ -19,7 +19,7 @@ vi: Nắng, mưa, gió, mây
 en: I can say what the weather is like today.
 vi: Em nói được thời tiết hôm nay ra sao.
 > Trạng thái: **nháp do AI soạn (content-editor), chưa duyệt.** Ticket SK-038, ngày 11/11/2026. Mọi dòng `id:` để trống; phiên chính chạy `ids` cho file này ngay sau `_topic.md`, vì bài hai, ba, bốn có câu Khởi động trỏ về bài này.
-> SK-063 (22/11): bài này không đổi chữ. Bài hai cũ *Đo thời tiết* (`do-thoi-tiet`) đã lưu kho; các ghi chú "bài hai" trong `brief` của `tray_puddle`, `tray_shadow`, `tray_kite` là bài cũ đó. Bài hai mới *Giông, sấm và sét* dùng lại `explore_cloudy` (câu w1, hỏi lại `clouds_are_smoke`). Món `tray_fan` vẫn trỏ hình của bài lưu kho `do-thoi-tiet`; thẻ q2_clouds và hình câu q3 vẫn trỏ `tray_dark` của bài ba, chỗ đó bài ba mới không còn dùng: designer giữ hai mục đó trong file chọn ảnh (xem Quy ước hình mục chín ở `_topic.md`).
+> SK-063 (22/11): bài này không đổi chữ. Bài hai cũ *Đo thời tiết* (`do-thoi-tiet`) đã lưu kho; các ghi chú "bài hai" trong `brief` của `tray_puddle`, `tray_shadow`, `tray_kite` là bài cũ đó. Bài hai mới *Giông, sấm và sét* dùng lại `explore_cloudy` (câu w1, hỏi lại `clouds_are_smoke`). Món `tray_fan` vẫn trỏ hình của bài lưu kho `do-thoi-tiet`; thẻ q2_clouds và hình câu q3 trước trỏ `tray_dark` của bài ba, chỗ đó bài ba mới không còn dùng (xem Quy ước hình mục chín ở `_topic.md`); từ 29/11 thẻ q2_clouds giữ brief đầy đủ, hình câu q3 trỏ `q2_clouds`.
 > Bài mở màn (`opener`): gọi tên thời tiết bé thấy hằng ngày, rồi đi từ thứ thấy được (nắng, mưa) tới thứ không thấy (gió là không khí) và thứ ẩn bên trong (mây là giọt nước). Câu q6 sửa `trees_make_wind`; câu q2 sửa `clouds_are_smoke` (không gắn key).
 > 14/11 (SK-044, ngân sách chữ Discoverer A2): thêm `feedback` cho mọi lựa chọn sai và `feedback_true/false`; hai lời giải thích còn một câu, bỏ "Yes!" · "Đúng rồi!" và "The answer is…" · "Đáp án là…"; câu hỏi tối đa mười chữ VI, lời Na một câu tối đa mười hai chữ. Nháp AI.
 
@@ -245,74 +245,59 @@ term_keys: weather, wind, cloud
 
 ## Chơi
 
-> Bé tìm ba dấu hiệu của thời tiết ngoài trời: một dấu hiệu của nắng, một của mưa, một của gió. Đạt khi đủ ba nhóm và không chọn món nào ở trong nhà. Chạm hình đã chọn để bỏ ra.
-> Ba món bẫy đều ở trong nhà và mỗi món giống một nhóm: quạt bàn cũng thổi ra gió, vòi hoa sen cũng là nước rơi xuống, đèn bàn cũng sáng như nắng. Lời nhắn `has_limited` nói đúng lý do cho cả ba: thời tiết là ở ngoài trời (ý chính một).
-> Theo hình designer 11/11: cả chín món là hình vẽ (không có ảnh hợp lệ cho đèn bàn đang sáng không logo và vài món khác, nên vẽ cả kệ cho cùng một loại hình). Quạt bàn dùng lại hình vẽ quạt của bài hai; cánh diều vẽ mới (diều hình chim, hai dải ruy băng hồng), câu q5 và câu w1 bài hai dùng lại.
+> Xếp vào ba giỏ cùng lúc (`sort_into_groups`, SK-079, 29/11, nháp AI; thay khay `build_tray` đã bỏ ở SK-078). Bé xếp sáu dấu hiệu thời tiết ngoài trời vào ba giỏ: nắng (bóng cây, thóc phơi), mưa (vũng nước, lá ướt), gió (cánh diều, hàng cây nghiêng). Thẻ sai không vào giỏ; xếp hết sáu thẻ là xong.
+> **Bỏ ba món bẫy** (quạt bàn, vòi hoa sen, đèn bàn; nhóm `limit` "Not weather"), theo luật giỏ: không món bẫy, không nhóm `limit` (SK-071 Quyết định 2, SK-079 mục B). Bảng rà SK-079 đã ghi: ý chính một "thời tiết ở ngoài trời" đang nằm ở bẫy trong nhà, mất khi bỏ. Chưa câu Quiz nào hỏi ý này (q1 hỏi dấu hiệu của gió giữa ba cảnh ngoài trời; q6 là `trees_make_wind`): **ghi đề xuất câu Quiz ở SK-079 mục "Lô giỏ pilot"**, không tự thêm câu. *(29/11 chiều: Duy duyệt đề xuất; câu q5 mới "A fan blowing in the house is weather." (Sai) hỏi ý này, thay câu diều.)* Lời `done` vẫn nói "the weather outside".
+> Ảnh giỏ: giỏ "Windy" lấy ô Học (lúa nghiêng theo gió). Giỏ "Sunny", "Rainy" **không lấy được ô Học**: ảnh Mặt Trời của ô nắng và ảnh mưa to của ô mưa đã dùng ba chỗ mỗi ảnh trong bài (ô Học, câu q4, w1 hoặc từ `weather`). Dùng lại ảnh có sẵn: bầu trời xanh (hình câu q1, của *Các châu lục và đại dương*) cho "Sunny"; mưa rơi trên mái nhà (thẻ `tray_rain_roof` của *Não bộ* bài ba) cho "Rainy". Ba ảnh giỏ là ảnh chụp; sáu thẻ là hình vẽ (designer 11/11), nên giỏ và thẻ khác hẳn nhau.
+> Theo hình designer 11/11: sáu thẻ là hình vẽ. Cánh diều vẽ mới (diều hình chim, hai dải ruy băng hồng), câu q5 và câu w1 bài hai dùng lại.
 
 ### tray
 id: be90c982-71a6-4cd6-8414-286599a8f503
-type: build_tray
+type: sort_into_groups
 version: 1
-prompt.en: Find a sign of each weather
-prompt.vi: Tìm dấu hiệu của từng kiểu thời tiết
-capacity: 3
-success_when: all_required_and_no_limit
-messages.start.en: Find one sign of sun, rain and wind.
-messages.start.vi: Em tìm một dấu hiệu của nắng, một của mưa và một của gió nhé.
-messages.full.en: No more room! Tap one to take it off.
-messages.full.vi: Hết chỗ rồi! Em chạm vào để bỏ ra nhé.
-messages.balanced.en: Great! You can read the weather outside.
-messages.balanced.vi: Tuyệt! Em đã biết nhìn thời tiết ngoài trời.
-messages.has_limited.en: That one is inside. Weather is outside.
-messages.has_limited.vi: Thứ đó ở trong nhà. Thời tiết là ở ngoài trời.
-messages.missing.tray_sunny.en: You still need a sign of sun.
-messages.missing.tray_sunny.vi: Em còn thiếu một dấu hiệu của nắng.
-messages.missing.tray_rainy.en: You still need a sign of rain.
-messages.missing.tray_rainy.vi: Em còn thiếu một dấu hiệu của mưa.
-messages.missing.tray_windy.en: You still need a sign of wind.
-messages.missing.tray_windy.vi: Em còn thiếu một dấu hiệu của gió.
+prompt.en: Sort the signs of the weather.
+prompt.vi: Em xếp các dấu hiệu thời tiết vào đúng giỏ nhé.
+messages.start.en: Look at each sign outside. Which weather is it?
+messages.start.vi: Em xem từng dấu hiệu ngoài trời. Đó là kiểu thời tiết nào?
+messages.done.en: Great! You can read the weather outside.
+messages.done.vi: Tuyệt! Em đã biết nhìn thời tiết ngoài trời.
+> `prompt` sáu từ, `start` hai câu năm và bốn từ, `done` bảy từ. `done` giữ chữ `balanced` của khay cũ (clip có sẵn, chỉ đổi khoá). `start` không nêu tên giỏ.
+> Bỏ `capacity`, `success_when`, `messages.full`, `messages.has_limited`, `messages.missing.*`.
 
 #### group tray_sunny
 label.en: Sunny
 label.vi: Trời nắng
 color: vang_hoe
-role: required
+image.brief: Dùng lại hình `w1_sky` ở bài `be-mat-trai-dat/cac-chau-luc-va-dai-duong`. Từ khoá tìm ảnh (EN): sky blue clear clouds
+image.alt.en: A blue sky
+image.alt.vi: Bầu trời xanh
+> Designer xem khung giỏ gần vuông: trời xanh phải sáng, ít mây. Nếu ảnh nhiều mây trắng dễ lẫn với giỏ khác, báo PM.
 
 #### group tray_rainy
 label.en: Rainy
 label.vi: Trời mưa
 color: cham
-role: required
+image.brief: Dùng lại hình `tray_rain_roof` ở bài `nao-bo-va-giac-quan/giac-quan-gui-tin-ve-nao`. Từ khoá tìm ảnh (EN): rain on corrugated metal roof close up
+image.alt.en: Rain on a roof
+image.alt.vi: Mưa rơi trên mái nhà
 
 #### group tray_windy
 label.en: Windy
 label.vi: Trời có gió
 color: gi_dong
-role: required
-
-#### group tray_inside
-label.en: Not weather
-label.vi: Không phải thời tiết
-color: do_son
-role: limit
-> Nhãn `limit` dạng "Not …" · "Không …", gọi tên loại, không gọi tên món bẫy. Dòng điều kiện sẽ là "Cần đủ Trời nắng, Trời mưa, Trời có gió · Không phải thời tiết".
+image.brief: Dùng lại hình `w1` ở bài `ho-hap/vi-sao-ta-phai-tho`. Từ khoá tìm ảnh (EN): rice field wind waves Vietnam
+image.alt.en: Wind blowing over a rice field
+image.alt.vi: Gió thổi trên cánh đồng lúa
+> Ba tên giỏ giữ như ô Học và nhóm khay cũ (cùng dạng "Trời …", tên EN một từ).
 
 #### item tray_puddle
 label.en: A puddle
-label.vi: Vũng nước mưa
+label.vi: Vũng nước
 group: tray_rainy
 image.brief: [hình vẽ] Một vũng nước mưa trên đường đất hoặc sân gạch, mặt nước phản chiếu bầu trời và hàng cây, vẽ gần mặt đất; trời đã tạnh; không có người, không có chân người, không có xe, không có chữ. Câu w1 bài hai và từ puddle dùng lại hình này. Từ khoá tìm ảnh (EN): rain puddle reflection ground
 image.alt.en: A puddle after rain
 image.alt.vi: Vũng nước sau mưa
-
-#### item tray_fan
-label.en: A desk fan
-label.vi: Cái quạt bàn
-group: tray_inside
-image.brief: Dùng lại hình `tray_fan` ở bài `thoi-tiet-va-thien-tai/do-thoi-tiet`.
-image.alt.en: A desk fan
-image.alt.vi: Cái quạt bàn
-> Món bẫy mạnh nhất: quạt cũng thổi ra không khí chuyển động. Gió của quạt không phải thời tiết vì ở trong nhà, do quạt làm ra.
+feedback.en: When do puddles form on the ground?
+feedback.vi: Vũng nước có trên mặt đất khi nào?
 
 #### item tray_shadow
 label.en: A tree's shadow
@@ -321,6 +306,8 @@ group: tray_sunny
 image.brief: [hình vẽ] Bóng một cái cây in đậm, rõ nét trên sân đất hoặc sân gạch lúc trời nắng, thấy cả gốc cây và nắng chiếu trên sân; vẽ chéo từ trên xuống; không có người, không có bóng người, không có chữ. Câu w1 bài hai và từ shadow dùng lại hình này. Từ khoá tìm ảnh (EN): tree shadow sunny ground
 image.alt.en: A tree's shadow on the ground
 image.alt.vi: Bóng cây in trên mặt đất
+feedback.en: What makes such a dark shadow on the yard?
+feedback.vi: Điều gì làm bóng cây in đậm trên sân?
 
 #### item tray_kite
 label.en: A kite up high
@@ -329,47 +316,41 @@ group: tray_windy
 image.brief: [hình vẽ] Diều hình chim màu vàng có hai dải ruy băng hồng, bay cao giữa trời xanh có mây; không thấy người thả, không có chữ, không có hình in. Câu q5 và câu w1 bài hai dùng lại hình này.
 image.alt.en: A bird-shaped kite in the sky
 image.alt.vi: Cánh diều hình con chim trên trời
-
-#### item tray_shower
-label.en: A shower
-label.vi: Vòi hoa sen
-group: tray_inside
-image.brief: [hình vẽ] Một vòi hoa sen trong phòng tắm đang phun nước thành nhiều tia, vẽ gần, tường gạch men trơn phía sau; không có người, không có nhãn hiệu, không có chữ. Từ khoá tìm ảnh (EN): shower head running water bathroom
-image.alt.en: Water from a shower
-image.alt.vi: Nước chảy từ vòi hoa sen
+feedback.en: What pushes the kite up high?
+feedback.vi: Cái gì đẩy cánh diều bay lên cao?
 
 #### item tray_wet_leaf
 label.en: A wet leaf
-label.vi: Chiếc lá ướt mưa
+label.vi: Chiếc lá ướt
 group: tray_rainy
 image.brief: [hình vẽ] Những giọt nước mưa đọng trên một chiếc lá xanh to (lá chuối, lá sen hay lá khoai môn), vẽ cận, nền mờ; không có người, không có chữ. Từ khoá tìm ảnh (EN): raindrops on green leaf
 image.alt.en: Raindrops on a green leaf
 image.alt.vi: Giọt mưa trên chiếc lá xanh
-
-#### item tray_lamp
-label.en: A desk lamp
-label.vi: Cái đèn bàn
-group: tray_inside
-image.brief: [hình vẽ] Một chiếc đèn bàn đang bật sáng trên bàn học trong phòng, vẽ chéo; không có người, không có logo, không có chữ, không có sách có chữ. Từ khoá tìm ảnh (EN): desk lamp switched on table
-image.alt.en: A desk lamp that is on
-image.alt.vi: Chiếc đèn bàn đang sáng
+feedback.en: Where did the drops on this leaf come from?
+feedback.vi: Những giọt nước trên lá từ đâu ra?
 
 #### item tray_rice
-label.en: Rice drying in the sun
+label.en: Rice drying in the yard
 label.vi: Thóc phơi trên sân
 group: tray_sunny
 image.brief: [hình vẽ] Thóc vàng rải đều trên sân gạch hoặc sân xi măng ở làng quê dưới nắng, thấy bóng cây hoặc bóng tường in rõ ở góc sân; không có người, không có chữ. Câu q3 dùng lại hình này. Từ khoá tìm ảnh (EN): rice grain drying sun yard Vietnam
 image.alt.en: Rice drying in a sunny yard
 image.alt.vi: Thóc phơi trên sân nắng
+feedback.en: On what kind of day do people dry rice?
+feedback.vi: Người ta phơi thóc vào hôm trời thế nào?
 > Người ta chỉ phơi thóc hôm trời nắng, nên thóc phơi là dấu hiệu của nắng. Nối với câu q3 (mây đen kéo tới thì phải cất thóc) và gợi ý câu q4.
+> SK-079: Discoverer in nhãn thẻ lên màn, nên nhãn không được nói sẵn tên giỏ. Đổi bốn nhãn: "Rice drying in the sun" → "Rice drying in the yard"; "Vũng nước mưa" → "Vũng nước"; "Chiếc lá ướt mưa" → "Chiếc lá ướt"; "Cây nghiêng theo gió" → "Hàng cây nghiêng". **Chạy lại `tts`** cho bốn nhãn này.
 
 #### item tray_bending
 label.en: A bending tree
-label.vi: Cây nghiêng theo gió
+label.vi: Hàng cây nghiêng
 group: tray_windy
 image.brief: [hình vẽ] Hàng dừa nghiêng về một phía vì gió, lá bay cùng một hướng, trời sáng; gió vừa, không phải bão: không có cây gãy, không có mưa to, không có mái nhà bị tốc; không có người, không có chữ. Câu q6, câu w3 bài ba dùng lại hình này. Từ khoá tìm ảnh (EN): palm trees bending wind
 image.alt.en: Trees leaning in the wind
 image.alt.vi: Hàng cây nghiêng trong gió
+feedback.en: What is pushing these trees to one side?
+feedback.vi: Cái gì đẩy hàng cây nghiêng về một phía?
+> `feedback` sáu thẻ sáu tới chín từ EN, hỏi điều gì làm ra dấu hiệu đó (bé tự nghĩ ra nắng, mưa hay gió), không gọi tên giỏ. Câu thẻ cây nghiêng hỏi "cái gì đẩy cây", đúng chiều nguyên nhân của câu q6 (`trees_make_wind`).
 
 ## Quiz
 
@@ -466,9 +447,10 @@ image.alt.vi: Mấy cục bông trắng
 #### bank q2_clouds
 label.en: clouds
 label.vi: mây
-image.brief: Dùng lại hình `tray_dark` ở bài `thoi-tiet-va-thien-tai/mua-mua-bao`.
+image.brief: [hình vẽ] Những đám mây đen dày kéo tới trên cánh đồng lúa xanh, nhìn từ xa, trời tối dần, chưa có mưa; cùng nét với hai thẻ khói, bông; không có sét, không có người, không có chữ. Hình gốc từ 29/11: hình đã vẽ là mục `tray.tray_dark` của bài ba bản cũ (bài ba mới không còn khoá này), brief chuyển về đây; câu q3 dùng lại.
 image.alt.en: Dark clouds over the rice fields
 image.alt.vi: Mây đen kéo tới trên cánh đồng lúa
+> Sửa 29/11 (`image_reuse_target_missing`, SK-079 lượt 4): máy chỉ đếm khoá có trong bài, nên brief "Dùng lại hình `tray_dark` ở bài `thoi-tiet-va-thien-tai/mua-mua-bao`" bị báo. Thẻ này nay giữ brief đầy đủ; designer chuyển mục `own` `tray.tray_dark` của `mua-mua-bao.json` sang `q2.q2_clouds` của bài này (cùng hình đã vẽ).
 > SK-047 (15/11): thay `q2_water`. Hình vẽ mây đen của bài ba (cùng nét hai thẻ kia), cũng là hình câu hỏi của câu q3; không cần hình mới. Hình giọt nước trên kính của thẻ cũ (đã vẽ, designer 11/11) không còn dùng ở bài này.
 
 ### q3
@@ -480,9 +462,10 @@ prompt.en: What should Mai bring in before the rain?
 prompt.vi: Mai nên mang gì vào nhà trước cơn mưa?
 instruction.en: Pick all the right answers.
 instruction.vi: Chọn tất cả đáp án đúng
-image.brief: Dùng lại hình `tray_dark` ở bài `thoi-tiet-va-thien-tai/mua-mua-bao`.
+image.brief: Dùng lại hình `q2_clouds`.
 image.alt.en: Dark clouds over the rice fields
 image.alt.vi: Mây đen kéo tới trên cánh đồng lúa
+> Sửa 29/11: trỏ thẻ `q2_clouds` của bài này (nơi giữ brief đầy đủ), thay `tray_dark` của bài ba không còn.
 > Theo hình designer 11/11: không có ảnh hợp lệ mây đen trên làng, nên dùng lại hình vẽ mây đen trên cánh đồng của bài ba; `alt` chép gốc.
 hint.en: Think which things must stay dry.
 hint.vi: Em nghĩ xem thứ nào phải giữ khô nhé.
@@ -579,26 +562,29 @@ image.alt.en: White and grey clouds over the fields
 image.alt.vi: Mây trắng và mây xám trên cánh đồng
 
 ### q5
-id: 4d39b170-ff1d-44dc-9341-c28c8021dc49
+id: be48e8bc-4337-401a-a788-5c5d490d64d0
 format: true_false
 version: 1
 dok: 2
-prompt.en: A kite needs wind to fly high.
-prompt.vi: Cánh diều cần có gió mới bay cao được.
-image.brief: Dùng lại hình `tray_kite`.
-image.alt.en: A bird-shaped kite in the sky
-image.alt.vi: Cánh diều hình con chim trên trời
-answer: true
-hint.en: Think of a day with no wind at all.
-hint.vi: Em nghĩ tới một hôm lặng gió nhé.
-explanation_correct.en: Moving air pushes the kite up.
-explanation_correct.vi: Không khí chuyển động đẩy cánh diều lên cao.
-explanation_wrong.en: Wind pushes the kite up high.
-explanation_wrong.vi: Gió đẩy cánh diều bay lên cao.
-feedback_false.en: Without moving air, nothing holds the kite up.
-feedback_false.vi: Không có gió, chẳng có gì đẩy diều lên.
-> DOK 2: vận dụng ý chính hai và ví dụ "gió đẩy lá cây và cánh diều" sang câu hỏi "cần gì thì diều mới bay". Câu khẳng định, đáp án Đúng. Hình câu hỏi là cánh diều đang bay (vật được hỏi), không nói gì về gió.
-> [CẦN KIỂM] Khi lặng gió, người chạy kéo diều cũng tạo ra luồng không khí, nhưng muốn diều bay cao và lâu thì cần có gió.
+prompt.en: A fan blowing in the house is weather.
+prompt.vi: Quạt thổi gió trong nhà cũng là thời tiết.
+image.brief: Dùng lại hình `tray_fan` ở bài `thoi-tiet-va-thien-tai/do-thoi-tiet`.
+image.alt.en: A desk fan
+image.alt.vi: Cái quạt bàn
+answer: false
+hint.en: Where do you look to see the weather?
+hint.vi: Muốn biết thời tiết, em nhìn ở đâu?
+explanation_correct.en: Weather is outside. A fan only moves air indoors.
+explanation_correct.vi: Thời tiết ở ngoài trời. Quạt chỉ làm không khí trong nhà chuyển động.
+explanation_wrong.en: A fan moves air, but weather happens outside.
+explanation_wrong.vi: Quạt làm không khí chuyển động, nhưng thời tiết ở ngoài trời.
+feedback_true.en: The fan's breeze stays inside. Weather is outside.
+feedback_true.vi: Gió quạt chỉ ở trong nhà. Thời tiết ở ngoài trời.
+> **Câu mới 29/11 chiều** (Duy 29/11 sáng: theo đề xuất PM; SK-079 "Duy 29/11 sáng" mục 5, bảng ý chính bị mất ở SK-079 mục "Lô giỏ pilot"). Ý chính một "Outside, the weather can be sunny, rainy, windy or cloudy." chỉ có ở ba món bẫy trong nhà của khay cũ (quạt bàn, vòi hoa sen, đèn bàn), mất khi đổi sang giỏ; bảng audit `docs/audit/quiz-thoi-tiet-va-thien-tai.md` ghi ý 1.1 được hỏi **0** lần. Câu này hỏi lại đúng ý đó.
+> **Câu bị thay:** q5 cũ "A kite needs wind to fly high." (`true_false`, DOK 2, Đúng; id `4d39b170-ff1d-44dc-9341-c28c8021dc49`). Lý do chọn: cùng vai (`true_false`, DOK 2, vị trí năm), và ý chính hai "Wind is air that is moving." đang được hỏi nhiều nhất bài (q1, q5, q6 theo bảng audit; ý 1.2 có bốn ô `[?]`); bỏ q5 thì ý gió vẫn còn ở q1 (DOK 1) và q6 (DOK 3, `trees_make_wind`). Khung sáu vai, `dok_mix` 2·3·1 (q1 tới q6: 1, 1, 2, 2, 2, 3) và `first_item_dok` giữ. Câu mới cần `id` mới (chạy `ids`), không dùng lại id cũ vì nội dung khác.
+> DOK 2: bé phải phân biệt không khí chuyển động (giống gió, ý chính hai) với thời tiết (ở ngoài trời, ý chính một). Quạt thổi ra gió như gió trời, nên bé còn nghĩ "có gió là thời tiết" sẽ chọn Đúng và nghe `feedback_true`. Câu khẳng định, không chữ phủ định; đáp án Sai. Hình câu hỏi là quạt bàn (vật được hỏi), hình vẽ có sẵn của bài lưu kho *Đo thời tiết* (trước là món bẫy ở kệ Chơi bài này), không nói gì về đáp án. Ảnh không lặp trong lượt.
+> Gợi ý không nói "outside" (gợi ý chỉ hỏi cách tìm, không cho đáp án). `prompt` tám từ EN, `explanation_correct` hai câu ba và sáu từ, `feedback_true` hai câu năm và ba từ (Discoverer tám tới mười từ mỗi câu).
+> [CẦN KIỂM] "Thời tiết" là trạng thái của không khí ngoài trời (nắng, mưa, gió, mây); gió quạt trong nhà không phải thời tiết.
 
 ### q6
 id: 4a9a51f3-46c5-4131-b41a-edbb51d192f3
@@ -716,8 +702,8 @@ image.alt.vi: Đám mây trắng trên trời
 
 - **Loại hình (theo hình designer làm 11/11):** kệ Chơi chín món, các lựa chọn câu q1, q2, q3 và hình câu q4 là hình tự vẽ, vì Commons và Openverse không có ảnh hợp giấy phép, không người, không nhãn hiệu cho đèn bàn đang sáng, áo bay trên dây phơi, khói mái bếp, bông gòn, chum ngoài sân, chậu cây, áo ướt trên móc; các ảnh lẻ tìm được bị bỏ để kệ và câu cùng một loại hình. Ảnh chụp còn ở ô Học (nắng, mưa, gió của chủ đề khác; ô mây là ảnh mới), câu q4 (ba ảnh ô Học), hình câu w1, q1 và thẻ thưởng. Câu w1, w2 là hình vẽ (khăn len vẽ mới; mũ vải, áo mưa, bốn hình cửa kính của *Hô hấp*). Hình không có chữ.
 - **Ảnh nguồn mới (một):** bầu trời nhiều mây trắng và xám (`explore_cloudy`, CC BY 2.0, Flickr).
-- **Hình tự vẽ (mười chín):** khăn len (w1); vũng nước, bóng cây, cánh diều hình chim, vòi hoa sen, lá đọng mưa, đèn bàn, thóc phơi, hàng dừa nghiêng (kệ Chơi, tám món); áo bay trên dây phơi, đường ướt, mặt ao lặng (q1); khói mái bếp, bông gòn, giọt nước trên kính (q2); chum sành, ớt phơi, chậu cây (q3); áo ướt trên móc (hình câu q4).
-- **Dùng lại:** từ *Bề mặt Trái Đất* `nui-lua/q3_sun` (ô nắng, q4, từ `weather`), `nui-lua/q1_rain` (w1, ô mưa, q4), `cac-chau-luc-va-dai-duong/w1_sky` (q1), `dat-va-nuoc-tren-trai-dat/q2_cloud` (thẻ thưởng); từ *Hô hấp* `vi-sao-ta-phai-tho/w1` (ô gió, từ `wind`), `q5` và ba ô kính (w2), `giu-phoi-khoe/q1_hat`, `q1_raincoat` (w1); từ bài hai `tray_fan` (kệ Chơi); từ bài ba `tray_dark` (hình câu q3). Trong bài: `explore_cloudy` (q2, q4, từ `cloud`), `tray_kite` (q5), `tray_rice` (q3), `tray_bending` (q6), `tray_puddle`, `tray_shadow` (từ vựng).
+- **Hình tự vẽ (mười bảy từ SK-079; mười chín trước đó):** khăn len (w1); vũng nước, bóng cây, cánh diều hình chim, lá đọng mưa, thóc phơi, hàng dừa nghiêng (kệ Chơi, sáu thẻ; vòi hoa sen, đèn bàn bỏ ở SK-079); áo bay trên dây phơi, đường ướt, mặt ao lặng (q1); khói mái bếp, bông gòn, giọt nước trên kính (q2); chum sành, ớt phơi, chậu cây (q3); áo ướt trên móc (hình câu q4).
+- **Dùng lại:** từ *Bề mặt Trái Đất* `nui-lua/q3_sun` (ô nắng, q4, từ `weather`), `nui-lua/q1_rain` (w1, ô mưa, q4), `cac-chau-luc-va-dai-duong/w1_sky` (q1), `dat-va-nuoc-tren-trai-dat/q2_cloud` (thẻ thưởng); từ *Hô hấp* `vi-sao-ta-phai-tho/w1` (ô gió, từ `wind`), `q5` và ba ô kính (w2), `giu-phoi-khoe/q1_hat`, `q1_raincoat` (w1); từ bài hai `tray_fan` (kệ Chơi); hình vẽ mây đen trên cánh đồng (thẻ q2_clouds giữ brief đầy đủ từ 29/11, hình câu q3 dùng lại; trước trỏ `tray_dark` của bài ba bản cũ, designer chuyển mục `own` sang `q2.q2_clouds`). Trong bài: `explore_cloudy` (q2, q4, từ `cloud`), `tray_kite` (q5), `tray_rice` (q3), `tray_bending` (q6), `tray_puddle`, `tray_shadow` (từ vựng).
 - **Bài khác dùng lại hình của bài này:** bài hai mới câu w1 (`explore_cloudy`; SK-063), bài ba câu w3 (`tray_bending`), bài bốn câu w2 (`explore_cloudy`). Bài lưu kho `do-thoi-tiet` câu w1 dùng `explore_cloudy`, `tray_puddle`, `tray_shadow`, `tray_kite`.
 - **Các lựa chọn trong một câu cùng khung, cùng kiểu:**
   - w1: ba thứ mặc trên cùng một kiểu bàn gỗ, vẽ chéo từ trên xuống.
@@ -726,28 +712,40 @@ image.alt.vi: Đám mây trắng trên trời
   - q2: ba thẻ vẽ gần một chất (khói, bông, giọt nước).
   - q3: bốn thứ đặt ngoài sân vẽ cùng cỡ cảnh.
   - q4: ba ảnh bầu trời của ô Học.
-- **Kệ Chơi:** chín hình vẽ cùng cỡ cảnh vừa. Ba món bẫy vẽ rõ là trong nhà (tường gạch men, bàn học, nền trơn), sáu món đúng vẽ rõ là ngoài trời.
-- **Màu:** Học: nắng `vang_hoe`, mưa `cham`, gió `gi_dong`, mây `nau_dat`. Chơi: nắng `vang_hoe`, mưa `cham`, gió `gi_dong`, nhóm "Không phải thời tiết" `do_son`.
+- **Kệ Chơi (SK-079):** sáu hình vẽ cùng cỡ cảnh vừa, đều ngoài trời. SK-079 bỏ ba món bẫy: vòi hoa sen, đèn bàn (hình vẽ riêng của bài này, không bài nào dùng lại) và quạt bàn (dùng lại `tray_fan` của bài lưu kho *Đo thời tiết*; mục gốc ở bài đó giữ nguyên).
+- **Màn giỏ (SK-079):** ba ảnh giỏ là ảnh chụp có sẵn, không trùng thẻ: "Sunny" bầu trời xanh (`cac-chau-luc-va-dai-duong/w1_sky`, cũng là hình câu q1), "Rainy" mưa trên mái nhà (`nao-bo-va-giac-quan/giac-quan-gui-tin-ve-nao/tray_rain_roof`), "Windy" lúa nghiêng theo gió (ô Học, `ho-hap/vi-sao-ta-phai-tho/w1`). Không dùng ảnh Mặt Trời, ảnh mưa to của ô Học vì đã đủ ba chỗ. Khung giỏ gần vuông: trời xanh cần sáng, ít mây; mái nhà cần thấy rõ hạt mưa.
+- **Số chỗ dùng mỗi ảnh trong bài** (luật 7 tối đa ba chỗ; SK-079, dự kiến theo brief, chốt sau khi chạy `images check`):
+
+  | Ảnh (gốc) | Chỗ dùng trong bài | Số chỗ |
+  | --- | --- | --- |
+  | `nui-lua/q3_sun` Mặt Trời | ô Học, q4_sunny, từ `weather` | 3 |
+  | `nui-lua/q1_rain` mưa to | hình câu w1, ô Học, q4_rainy | 3 |
+  | `vi-sao-ta-phai-tho/w1` lúa nghiêng | ô Học, giỏ "Windy", từ `wind` | 3 |
+  | `cac-chau-luc-va-dai-duong/w1_sky` trời xanh | hình câu q1, giỏ "Sunny" | 2 |
+  | `giac-quan-gui-tin-ve-nao/tray_rain_roof` mưa trên mái | giỏ "Rainy" | 1 |
+  | `explore_cloudy` mây | ô Học, q2_clouds, hình câu q3, q4_cloudy, từ `cloud` | 5 (quá ba từ trước SK-079, không do giỏ; chuyển SK-077) |
+  | `tray_puddle` vũng nước | thẻ, hình câu q2, từ `puddle` | 3 |
+  | `tray_shadow`, `tray_rice`, `tray_bending` | thẻ và một chỗ khác (từ `shadow`, q3_rice, q6) | 2 mỗi ảnh |
+  | `tray_kite` | thẻ (29/11 chiều: câu q5 diều bị thay) | 1 |
+  | `do-thoi-tiet/tray_fan` quạt bàn | hình câu q5 (mới 29/11 chiều) | 1 |
+  | `tray_wet_leaf` lá ướt | thẻ | 1 |
+
+- **Màu:** Học: nắng `vang_hoe`, mưa `cham`, gió `gi_dong`, mây `nau_dat`. Giỏ: nắng `vang_hoe`, mưa `cham`, gió `gi_dong`.
 
 ## Ghi chú cho dev
 
 - **Block và format:**
   - Học: `explore_groups` (`explore`, bốn nhóm), `word_list` (`new_words`, ba từ core: weather, wind, cloud).
-  - Chơi: `build_tray` (`tray`): ba chỗ, ba nhóm `required`, một nhóm `limit`, chín món.
+  - Chơi: `sort_into_groups` (`tray`, SK-079): ba giỏ cùng lúc (`tray_sunny`, `tray_rainy`, `tray_windy`), sáu thẻ (hai mỗi giỏ), không món bẫy; giỏ và thẻ có nhãn chữ EN/VI.
   - Khởi động: `single_choice` (w1 `prior_knowledge`, w2 `recall_from.lesson: ho-hap/vi-sao-ta-phai-tho`, đã có id). DOK một.
-  - Quiz: `single_choice` (q1, q4), `fill_blank_bank` (q2, ba thẻ có hình), `multi_choice` (q3, bốn lựa chọn, hai đúng), `true_false` (q5 Đúng; q6 Sai, `speaker: na`).
+  - Quiz: `single_choice` (q1, q4), `fill_blank_bank` (q2, ba thẻ có hình), `multi_choice` (q3, bốn lựa chọn, hai đúng), `true_false` (q5 Sai, câu mới 29/11 chiều, `id` trống chờ `ids`; q6 Sai, `speaker: na`).
   - DOK từ q1 tới q6: 1, 1, 2, 2, 2, 3.
   - Câu có `misconception`: q6, key `trees_make_wind`.
 - **Tham chiếu:** chạy `ids` cho `_topic.md` rồi bài này, trước bài hai, ba, bốn (Khởi động của ba bài đó trỏ về đây).
 - **Vị trí đáp án đúng:** hết hiệu lực 15/11 (SK-047, app xáo lựa chọn và kho thẻ từ).
 - **q2 (15/11, SK-047):** câu Từ mới "clouds", `version` 2. SK-063 (22/11): rút giải thích khi sai còn chín từ, `version` 3.
-- **Màn Chơi, ví dụ để kiểm:**
-  - mở màn → `start`;
-  - Vũng nước mưa, Bóng cây trên sân, Cánh diều bay cao → `balanced`;
-  - Cái quạt bàn → `has_limited`;
-  - Vũng nước mưa, Chiếc lá ướt mưa, Thóc phơi trên sân (thiếu gió) → `missing.tray_windy`;
-  - rồi chạm Cây nghiêng theo gió → `full`; bỏ Chiếc lá ướt mưa, đặt Cây nghiêng theo gió → `balanced`.
-- **Nhãn dài:** "Rice drying in the sun" (món Chơi), "chiếc áo bay phấp phới", "Không phải thời tiết" (chip nhóm). Nhờ tester xem trên iPhone bề rộng nhỏ nhất.
+- **Màn Chơi, ví dụ để kiểm (`sort_into_groups`, SK-079):** mở màn → tự đọc `start`; Thóc phơi trên sân vào giỏ "Trời mưa" → thẻ trượt về kệ, hiện `feedback` "On what kind of day do people dry rice?"; sai lần hai → giỏ "Trời nắng" sáng; Cánh diều bay cao vào "Trời có gió" → thẻ vào giỏ, đọc tên giỏ; xếp hết sáu thẻ → `done`, mũi tên sang Quiz.
+- **Nhãn dài:** "Rice drying in the yard" (thẻ Chơi, SK-079), "chiếc áo bay phấp phới". Nhờ tester xem trên iPhone bề rộng nhỏ nhất.
 - **Câu "Em nghĩ sao?"** (đề xuất schema v1.1 `think_first`): đầu bài hỏi "It is sunny here. Can the river flood?" · "Ở đây trời nắng. Sông có thể dâng lũ không?", hai lựa chọn "Yes" · "Có", "No" · "Không", không chấm điểm. Bài bốn dạy (câu q6), bài năm hỏi lại ở w1 dạng Đúng/Sai (SK-063: bài năm mới *Sạt lở đất và lũ quét*; bài năm cũ hỏi ở w2, đã lưu kho). Khi có `think_first`, app hiện được câu trả lời ở đầu chủ đề cạnh câu trả lời ở bài năm.
 - **Số từ EN trên một màn:** Học khoảng ba mươi mốt (mục tiêu 9, hướng dẫn 3, bốn nhãn 4, câu dài nhất 10, ô Từ mới 5), như các chủ đề trước. Nhiều chữ nhất ở Quiz là q3 (khoảng hai mươi tám: câu hỏi 9, hướng dẫn 5, bốn nhãn 12, giải thích 7 đến 8) và q6 (khoảng hai mươi lăm).
 - **Từ EN có thể ngoài Starters/Movers:** từ mới weather, wind, cloud, puddle, shadow; foggy, dusty, scarf, flapping, chillies, jar, rainwater, kite (có trong Movers), branches, drops, tiny, elephants.

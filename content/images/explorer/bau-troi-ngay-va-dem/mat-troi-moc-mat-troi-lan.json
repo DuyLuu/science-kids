@@ -68,49 +68,6 @@
       },
       "note": "SK-061 (designer 19/11): đường làng lúc chạng vạng (Mödlareuth, Đức), trời xanh tím, đèn đường vừa bật ánh vàng, nhà hai bên; cắt bỏ vầng trăng phía trên (ảnh còn là món 'ở gần mình' ở kệ bài 5) và biển báo tốc độ ở mép trái."
     },
-    "tray.tray_rooster": {
-      "own": {
-        "file": "content/images/own/bau-troi-ngay-va-dem/mat-troi-moc-mat-troi-lan.tray.tray_rooster.jpg",
-        "method": "drawn"
-      },
-      "title": "A rooster crowing",
-      "note": "Designer (agent) 20/11 vẽ bằng SVG theo style E giấy cắt (Duy cho phép ở SK-058; lượt 3 sửa A3, A4 của tester): lớp giấy phẳng, không nét viền, không gradient, không chữ; bóng giấy nướng sẵn. Kệ Chơi bài 3 và hai câu q2, q5 bài 3 đổi sang toàn hình vẽ (không có ảnh trưa nắng hợp lệ, xem SK-061 Ghi chú designer lượt 3), để mỗi câu, mỗi kệ một kiểu hình. Gà trống đứng trên hàng rào tre ngửa cổ gáy, trời sáng sớm xanh nhạt có dải hồng, Mặt Trời vàng nhạt nhô sau rặng tre. JPEG 1024×1024."
-    },
-    "tray.tray_sunrise": {
-      "own": {
-        "file": "content/images/own/bau-troi-ngay-va-dem/mat-troi-moc-mat-troi-lan.tray.tray_sunrise.jpg",
-        "method": "drawn"
-      },
-      "title": "A pink sky over misty fields",
-      "note": "Designer (agent) 20/11 vẽ bằng SVG theo style E giấy cắt (Duy cho phép ở SK-058; lượt 3 sửa A3, A4 của tester): lớp giấy phẳng, không nét viền, không gradient, không chữ; bóng giấy nướng sẵn. Kệ Chơi bài 3 và hai câu q2, q5 bài 3 đổi sang toàn hình vẽ (không có ảnh trưa nắng hợp lệ, xem SK-061 Ghi chú designer lượt 3), để mỗi câu, mỗi kệ một kiểu hình. Bình minh: Mặt Trời vàng nhạt nhô nửa sau rặng tre, trời xanh nhạt với hai dải hồng, hai dải sương trắng trên ruộng. Khác hẳn trời tím, đèn vàng của hai món chiều tối. JPEG 1024×1024."
-    },
-    "tray.tray_streetlights": {
-      "own": {
-        "file": "content/images/own/bau-troi-ngay-va-dem/mat-troi-moc-mat-troi-lan.tray.tray_streetlights.jpg",
-        "method": "drawn"
-      },
-      "title": "Yellow lamps under a purple sky",
-      "note": "Designer (agent) 20/11 vẽ bằng SVG theo style E giấy cắt (Duy cho phép ở SK-058; lượt 3 sửa A3, A4 của tester): lớp giấy phẳng, không nét viền, không gradient, không chữ; bóng giấy nướng sẵn. Kệ Chơi bài 3 và hai câu q2, q5 bài 3 đổi sang toàn hình vẽ (không có ảnh trưa nắng hợp lệ, xem SK-061 Ghi chú designer lượt 3), để mỗi câu, mỗi kệ một kiểu hình. Hàng đèn đường bật ánh vàng dọc đường làng, trời chạng vạng tím và hồng, rặng tre tối; không cửa sổ sáng đèn (khác tray_windows). JPEG 1024×1024."
-    },
-    "tray.tray_windows": {
-      "own": {
-        "file": "content/images/own/bau-troi-ngay-va-dem/mat-troi-moc-mat-troi-lan.tray.tray_windows.jpg",
-        "method": "drawn"
-      },
-      "title": "Warm lights in house windows",
-      "note": "Designer (agent) 20/11 vẽ bằng SVG theo style E giấy cắt (Duy cho phép ở SK-058; lượt 3 sửa A3, A4 của tester): lớp giấy phẳng, không nét viền, không gradient, không chữ; bóng giấy nướng sẵn. Kệ Chơi bài 3 và hai câu q2, q5 bài 3 đổi sang toàn hình vẽ (không có ảnh trưa nắng hợp lệ, xem SK-061 Ghi chú designer lượt 3), để mỗi câu, mỗi kệ một kiểu hình. Ngôi nhà mái ngói lúc trời tối xanh thẫm, cửa sổ và cửa ra vào sáng đèn vàng, vài sao bốn cánh; không đèn đường. JPEG 1024×1024."
-    },
-    "tray.tray_noon": {
-      "same_as": "learn.explore.explore_noon"
-    },
-    "tray.tray_noon_rest": {
-      "own": {
-        "file": "content/images/own/bau-troi-ngay-va-dem/mat-troi-moc-mat-troi-lan.tray.tray_noon_rest.jpg",
-        "method": "drawn"
-      },
-      "title": "Workers resting under a tree",
-      "note": "Designer (agent) 20/11 vẽ bằng SVG theo style E giấy cắt (Duy cho phép ở SK-058; lượt 3 sửa A3, A4 của tester): lớp giấy phẳng, không nét viền, không gradient, không chữ; bóng giấy nướng sẵn. Kệ Chơi bài 3 và hai câu q2, q5 bài 3 đổi sang toàn hình vẽ (không có ảnh trưa nắng hợp lệ, xem SK-061 Ghi chú designer lượt 3), để mỗi câu, mỗi kệ một kiểu hình. Một người đội nón lá áo chàm ngồi nghỉ trong bóng mát dưới gốc cây giữa ruộng, nhìn từ sau, không thấy mặt; Mặt Trời cao ở góc trên phải, trời xanh. JPEG 1024×1024."
-    },
     "q1": {
       "same_as": "learn.explore.explore_sunrise"
     },
@@ -221,6 +178,26 @@
       },
       "title": "A farmer walking to the fields at sunrise",
       "note": "Designer (agent) 20/11 vẽ bằng SVG theo style E giấy cắt (thẻ thưởng đứng một mình; ios-dev thấy ảnh vịnh cũ trông như hoàng hôn): Mặt Trời vàng nhạt vừa nhô nửa sau rặng tre, trời xanh nhạt với hai dải hồng, hai dải sương trắng trên ruộng lúa, gà trống đứng gáy, bác nông dân đội nón lá vác cuốc đi trên bờ ruộng ra đồng, nhìn từ sau. Không chữ, không mặt người, không nét viền; bóng giấy nướng sẵn. JPEG 1024×1024."
+    },
+    "arrange.arrange_sunrise": {
+      "own": {
+        "file": "content/images/own/bau-troi-ngay-va-dem/mat-troi-moc-mat-troi-lan.arrange.arrange_sunrise.jpg",
+        "method": "drawn"
+      },
+      "title": "A pink sky over misty fields",
+      "note": "Designer (agent) 20/11 vẽ bằng SVG theo style E giấy cắt (Duy cho phép ở SK-058; lượt 3 sửa A3, A4 của tester): lớp giấy phẳng, không nét viền, không gradient, không chữ; bóng giấy nướng sẵn. Kệ Chơi bài 3 và hai câu q2, q5 bài 3 đổi sang toàn hình vẽ (không có ảnh trưa nắng hợp lệ, xem SK-061 Ghi chú designer lượt 3), để mỗi câu, mỗi kệ một kiểu hình. Bình minh: Mặt Trời vàng nhạt nhô nửa sau rặng tre, trời xanh nhạt với hai dải hồng, hai dải sương trắng trên ruộng. Khác hẳn trời tím, đèn vàng của hai món chiều tối. JPEG 1024×1024. Designer 29/11 chiều (SK-080): khoá cũ tray.tray_sunrise (khay bỏ), thẻ ráp hình (hình vẽ vuông 1:1 sẵn)."
+    },
+    "arrange.arrange_streetlights": {
+      "own": {
+        "file": "content/images/own/bau-troi-ngay-va-dem/mat-troi-moc-mat-troi-lan.arrange.arrange_streetlights.jpg",
+        "method": "drawn"
+      },
+      "title": "Yellow lamps under a purple sky",
+      "note": "Designer (agent) 20/11 vẽ bằng SVG theo style E giấy cắt (Duy cho phép ở SK-058; lượt 3 sửa A3, A4 của tester): lớp giấy phẳng, không nét viền, không gradient, không chữ; bóng giấy nướng sẵn. Kệ Chơi bài 3 và hai câu q2, q5 bài 3 đổi sang toàn hình vẽ (không có ảnh trưa nắng hợp lệ, xem SK-061 Ghi chú designer lượt 3), để mỗi câu, mỗi kệ một kiểu hình. Hàng đèn đường bật ánh vàng dọc đường làng, trời chạng vạng tím và hồng, rặng tre tối; không cửa sổ sáng đèn (khác tray_windows). JPEG 1024×1024. Designer 29/11 chiều (SK-080): khoá cũ tray.tray_streetlights (khay bỏ), thẻ ráp hình (hình vẽ vuông 1:1 sẵn)."
+    },
+    "arrange.arrange_noon": {
+      "same_as": "learn.explore.explore_noon",
+      "note": "Designer 29/11 chiều (SK-080): khoá cũ tray.tray_noon (khay bỏ), thẻ ráp hình."
     }
   }
 }

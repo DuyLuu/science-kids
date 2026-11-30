@@ -8,6 +8,7 @@ est_minutes: 6
 sensitive: false
 archived: false
 ai_draft: true
+thinking_tool: cluster
 ---
 
 ## Tiêu đề
@@ -218,59 +219,51 @@ term_keys: tadpole, caterpillar, butterfly
 
 ## Chơi
 
-> Bé chọn ba con sẽ còn đổi hình dạng; kệ có ếch non (nòng nọc, nòng nọc mọc chân, ếch con còn đuôi), con sâu, cái nhộng. Đạt khi khay có đủ ba con sẽ còn đổi hình dạng (SK-072, `fill_no_limit`: không cần mỗi nhóm một món; nòng nọc, nòng nọc mọc chân, ếch con vẫn đạt). Con non đã giống mẹ không vào khay: nó trượt về kệ và app đọc `has_limited`.
-> SK-072 (25/11): bỏ "đủ nhóm" làm Chơi **mất một phần ý của bài**: bé có thể chọn ba chặng của ếch mà bỏ qua con bướm (mục tiêu "how frogs and butterflies change"). Ý "con non đổi hình dạng, khác con non giống mẹ" vẫn còn. Đã báo trong ticket SK-072.
-> Món bẫy: mèo con và nghé, trông giống mẹ, lớn lên chỉ to ra (ý ô Like mum). Kệ bảy món, toàn ảnh chụp (`tray_froglet` là ảnh; nếu designer phải vẽ thì đổi món này khỏi kệ, xem Ghi chú cho hoạ sĩ).
+> Xếp vào giỏ (`sort_into_groups`, SK-071 bước 2, 29/11, nháp AI; chế độ từng giỏ một): ba giỏ theo con non lớn lên trông thế nào, "Looks like mum" · "Giống mẹ" (mèo con, đàn lợn con), "Becomes a frog" · "Sẽ thành ếch" (nòng nọc mọc chân, trứng ếch; 29/11 chiều trứng ếch thay ếch con còn đuôi, xem dòng `>` ở thẻ), "Becomes a butterfly" · "Sẽ thành bướm" (con sâu, cái nhộng). Sáu thẻ, mỗi giỏ hai. Thẻ sai không vào giỏ; xếp hết sáu thẻ là xong.
+> **Lấy lại ý SK-072 làm mất:** khay cũ cho chọn ba chặng ếch mà bỏ qua con bướm; nay ếch và bướm mỗi loài một giỏ, bé phải xếp cả hai (mục tiêu "how frogs and butterflies change").
+> **Lệch luật "mỗi nhóm `required` một giỏ" (PM chốt qua đêm, Duy xem lại):** ba nhóm cũ "Young frog / Caterpillar / Chrysalis" gọi đúng tên thẻ (trái quy ước tên giỏ số sáu), và hai nhóm sâu, nhộng là hai chặng của cùng một con bướm. Gộp thành "Becomes a butterfly", đổi "Young frog" thành "Becomes a frog" (gọi con non sẽ thành gì, ý chính hai, ba). Nhóm `limit` cũ "Like mum" là ý chính một và là ranh giới của `young_look_like_parents`, nên **thành giỏ thật**. Mọi thẻ có giỏ, nên không có món bẫy.
+> Ảnh giỏ: "Looks like mum" là trâu mẹ và nghé của ô Học "Like mum", nên thẻ nghé bỏ (cùng loài), thay bằng đàn lợn con (`explore_piglets` bài 2, thấy cả lợn mẹ). "Becomes a frog" là con ếch nhìn từ phía trước (`q4_frog`, như câu w1, q6). "Becomes a butterfly" là một con bướm đậu trên hoa của *Gọi tên và nhóm động vật* bài bảy (`tray_butterfly`), không phải bướm cải trắng: ảnh `q4_butterfly` đã dùng bốn chỗ, và ô Học "Butterfly" là hình vòng có cả sâu, nhộng (giống thẻ). Hai giỏ ếch, bướm gọi con lớn mà thẻ sẽ thành: ếch trong giỏ khác loài với ảnh nòng nọc mọc chân, ếch con (designer ghi loài 19/11), bướm trong giỏ khác loài với sâu, nhộng; ảnh giỏ trông khác hẳn thẻ, nên bé phải biết con non đổi hình dạng mới xếp được. Chỗ này là chủ ý của bài, ghi vào ticket.
+> Bỏ thẻ nòng nọc (`explore_tadpoles`, còn ở câu w2, q1, q2, q5) để giữ sáu thẻ chia đều; hai thẻ ếch còn lại là hai chặng giữa, phần mới của bài (`_topic.md` mục Ranh giới).
+> Thứ tự giỏ: "Looks like mum" trước (trâu mẹ và nghé trông giống nhau, dễ thấy nhất; bé còn `young_look_like_parents` sẽ chạm nòng nọc mọc chân, sâu vào giỏ này và nghe `feedback`), rồi "Becomes a frog", "Becomes a butterfly" là giỏ cuối.
+> (Trước 29/11 chiều: `tray_froglet` là ảnh; nếu designer phải vẽ thì bỏ thẻ này. Nay không còn là thẻ.)
 
 ### tray
 id: b2981d91-4c5d-4719-895d-9a231fa7e791
-type: build_tray
+type: sort_into_groups
 version: 1
-prompt.en: They will change shape
-prompt.vi: Sẽ còn đổi hình dạng
-capacity: 3
-success_when: fill_no_limit
-messages.start.en: Pick three animals that will change shape.
-messages.start.vi: Em chọn ba con sẽ còn đổi hình dạng nhé.
-messages.balanced.en: Great! They will change to look like mum.
-messages.balanced.vi: Tuyệt! Các con này sẽ đổi dần để giống mẹ.
-messages.has_limited.en: That baby already looks like its mum.
-messages.has_limited.vi: Con non này đã giống mẹ rồi.
-> Lời nhắn `has_limited` đúng với cả hai món bẫy (mèo con, nghé). Lời nhắn `balanced` tả đúng mọi bộ ba đạt, kể cả ba chặng ếch: nòng nọc, nòng nọc mọc chân, ếch con còn đuôi đều chưa giống ếch mẹ và sẽ đổi dần cho giống; sâu, nhộng sẽ thành bướm như mẹ. Câu này là cặp đối với `has_limited` ("đã giống mẹ rồi").
-> Sửa theo tester SK-072 (25/11, góp ý 5): `balanced` cũ "Great! All three will change shape." · "Tuyệt! Cả ba sẽ còn đổi hình dạng." tính cả ếch con, mà ếch con chỉ còn rụng đuôi, đã gần giống ếch mẹ; "đổi hình dạng" nghe như đổi hẳn dáng. Câu mới nói đích đến (giống mẹ), đúng với từng món. Sinh lại hai clip `balanced`.
-> SK-072 (25/11): `success_when` đổi sang `fill_no_limit`; bỏ `messages.full` và ba `messages.missing.*`. `start` cũ "Find a young frog, a caterpillar, a chrysalis." · "Em tìm một ếch non, một con sâu và một cái nhộng nhé." nêu tên ba nhóm, đổi thành lời mời chọn ba con. Sinh lại hai clip `start`.
-
-#### group tray_young_frog
-label.en: Young frog
-label.vi: Ếch non
-color: cham
-role: required
-
-#### group tray_larva
-label.en: Caterpillar
-label.vi: Con sâu
-color: gi_dong
-role: required
-
-#### group tray_pupa
-label.en: Chrysalis
-label.vi: Nhộng
-color: nau_dat
-role: required
+prompt.en: Put each baby in its basket.
+prompt.vi: Em xếp mỗi con non vào đúng giỏ nhé.
+messages.start.en: What will each baby look like later?
+messages.start.vi: Mỗi con non lớn lên sẽ trông thế nào nhỉ?
+messages.done.en: Great! Some babies change shape as they grow.
+messages.done.vi: Tuyệt! Có con non đổi hình dạng khi lớn lên.
+> `prompt` sáu từ, `start` bảy từ, `done` tám từ EN. `start` không nêu tên giỏ. `done` nói lại ý sửa `young_look_like_parents` mà không chép câu `correction` (câu q6 vẫn là câu bé tự nghĩ). Lời `balanced`, `has_limited` cũ bỏ (khay SK-072).
 
 #### group tray_like_mum
-label.en: Like mum
+label.en: Looks like mum
 label.vi: Giống mẹ
-color: do_son
-role: limit
+color: vang_hoe
+image.brief: Dùng lại hình `explore_like`. Từ khoá tìm ảnh (EN): water buffalo mother horns calf
+image.alt.en: A buffalo mum and her calf
+image.alt.vi: Trâu mẹ và nghé
 
-#### item tray_tadpoles
-label.en: Tadpoles
-label.vi: Nòng nọc
-group: tray_young_frog
-image.brief: Dùng lại hình `explore_tadpoles` ở bài `goi-ten-va-nhom-dong-vat/ca-va-luong-cu`. Từ khoá tìm ảnh (EN): tadpoles swimming shallow water
-image.alt.en: Tadpoles in water
-image.alt.vi: Nòng nọc dưới nước
+#### group tray_frog
+label.en: Becomes a frog
+label.vi: Sẽ thành ếch
+color: cham
+image.brief: Dùng lại hình `q4_frog` ở bài `khung-long/khung-long-la-gi`. Từ khoá tìm ảnh (EN): rice field frog Hoplobatrachus front view
+image.alt.en: A frog seen from the front
+image.alt.vi: Con ếch nhìn từ phía trước
+> **E2 29/11 tối (tester SK-071 E1e mục 4, "giỏ ếch với thẻ trứng ếch cùng loài"): giữ, có lý do.** Tên giỏ "Becomes a frog" buộc ảnh giỏ là một con ếch (như giỏ "Becomes a butterfly" là một con bướm). Hai ảnh **khác loài**: giỏ là ếch đồng châu Á (*Hoplobatrachus*, ảnh `q4_frog`), thẻ trứng ếch là ảnh Commons "Frog spawn Haukipudas Oulu 20220515" chụp ở Phần Lan (trứng ếch châu Âu, không phải ếch đồng). Hai ảnh trông khác hẳn (con ếch, đám trứng trong nước): bé phải biết trứng sẽ thành ếch, đó là chủ ý của bài (dòng `>` "Ảnh giỏ" đầu mục Chơi). Không đổi.
+
+#### group tray_butterfly
+label.en: Becomes a butterfly
+label.vi: Sẽ thành bướm
+color: gi_dong
+image.brief: Dùng lại hình `tray_butterfly` ở bài `goi-ten-va-nhom-dong-vat/con-trung-va-con-vat-nhieu-chan`. Từ khoá tìm ảnh (EN): butterfly on flower wings open
+image.alt.en: A butterfly on a flower
+image.alt.vi: Con bướm đậu trên hoa
+> Ba tên giỏ cùng dạng cụm động từ. "Becomes a butterfly" mười chín ký tự. Khoá giỏ `tray_like_mum` giữ khoá nhóm cũ; `tray_butterfly` là khoá trong bài này, khác khoá gốc ở bài bảy chủ đề số một (brief trỏ đủ bài).
 
 #### item tray_kitten
 label.en: Kitten
@@ -279,53 +272,69 @@ group: tray_like_mum
 image.brief: Dùng lại hình `q4` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): kitten sitting floor looking up
 image.alt.en: A kitten looking up
 image.alt.vi: Mèo con ngẩng đầu nhìn lên
+feedback.en: Picture a big cat. Same shape?
+feedback.vi: Em nghĩ tới con mèo lớn. Có cùng dáng không?
 
 #### item tray_chrysalis
 label.en: Chrysalis
 label.vi: Nhộng
-group: tray_pupa
+group: tray_butterfly
 image.brief: [ảnh] Một cái nhộng bướm cải trắng (*Pieris rapae*) màu xanh lá hay nâu nhạt bám trên thân cây, cành nhỏ hay mặt tường, chụp gần thấy rõ dáng nhộng; đúng loài; nhộng trần, không bọc tơ; không tay, không chữ. Ảnh vuông hoặc ngang có khoảng trống (món Chơi, thẻ `order_sequence`, phần ghép `explore_butterfly`, thẻ từ 2:1). Hình gốc của cả chủ đề. Từ khoá tìm ảnh (EN): Pieris rapae chrysalis; Pieris rapae pupa; cabbage white chrysalis
 image.alt.en: A chrysalis on a leaf
 image.alt.vi: Cái nhộng nằm trên lá
+feedback.en: Think: what comes out of it?
+feedback.vi: Em nghĩ xem, con gì chui ra từ nó?
 > Loài trong ảnh phải khớp trang gốc (SK-053). Không dùng ảnh tổ tơ của tằm, bướm đêm.
 > Ảnh thật (designer 19/11, SK-053 mục 4): nhộng *Pieris rapae* màu nâu nhạt nằm trên mặt lá. `alt` đổi từ "A green chrysalis on a stem" · "Cái nhộng xanh trên thân cây" (ở món này, thẻ q4, từ `chrysalis`); câu ví dụ từ `chrysalis` đổi "on a stem" thành "on a leaf". Không câu bé nghe nào nói nhộng "xanh".
 
 #### item tray_caterpillar
 label.en: Caterpillar
 label.vi: Con sâu
-group: tray_larva
+group: tray_butterfly
 image.brief: Dùng lại hình `explore_plant_food` ở bài `chuoi-thuc-an/chuoi-thuc-an-la-gi`. Từ khoá tìm ảnh (EN): cabbage white caterpillar eating leaf
 image.alt.en: A caterpillar on a cabbage leaf
 image.alt.vi: Con sâu trên lá cải
+feedback.en: Does its mum have wings?
+feedback.vi: Mẹ của nó có cánh không?
 
 #### item tray_tadpole_legs
 label.en: Tadpole with legs
 label.vi: Nòng nọc mọc chân
-group: tray_young_frog
+group: tray_frog
 image.brief: [ảnh] Một con nòng nọc to đã mọc hai chân sau, đuôi còn dài, bơi hay nằm trong nước trong, chụp ngang gần thấy rõ hai chân; cùng nhóm ếch với `q4_frog` nếu được; không tay, không chữ. Ảnh vuông hoặc ngang có khoảng trống (món Chơi, phần ghép `explore_frog`, thẻ từ 2:1). Hình gốc của cả chủ đề. Từ khoá tìm ảnh (EN): tadpole with legs; tadpole hind legs; frog tadpole legs
 image.alt.en: A tadpole with tiny back legs
 image.alt.vi: Nòng nọc mới nhú hai chân sau
-> 19/11 `alt` đổi từ "A tadpole with two back legs" · "Nòng nọc đã mọc hai chân sau" (ảnh lượt 1 chân rất mờ). Lượt 2: ảnh mới chụp từ trên xuống trong suối nông, hai chân sau có bàn chân thấy rõ ở gốc đuôi (tester B3, designer lượt 2); `alt` hiện tại vẫn đúng, giữ. Món này thuộc nhóm Ếch non như nòng nọc.
+feedback.en: Does its mum have a long tail?
+feedback.vi: Mẹ của nó có đuôi dài thế không?
+> 19/11 `alt` đổi từ "A tadpole with two back legs" · "Nòng nọc đã mọc hai chân sau" (ảnh lượt 1 chân rất mờ). Lượt 2: ảnh mới chụp từ trên xuống trong suối nông, hai chân sau có bàn chân thấy rõ ở gốc đuôi (tester B3, designer lượt 2); `alt` hiện tại vẫn đúng, giữ. Thẻ này thuộc giỏ ếch (SK-071 bước 2).
 
-#### item tray_calf
-label.en: Calf
-label.vi: Nghé
+#### item tray_piglets
+label.en: Piglets
+label.vi: Lợn con
 group: tray_like_mum
-image.brief: Dùng lại hình `q3` ở bài `goi-ten-va-nhom-dong-vat/dong-vat-co-vu`. Từ khoá tìm ảnh (EN): water buffalo calf standing field
-image.alt.en: A baby buffalo in a field
-image.alt.vi: Nghé con trên đồng
+image.brief: Dùng lại hình `explore_piglets` ở bài `lon-len/con-vat-de-con`. Từ khoá tìm ảnh (EN): piglets nursing sow
+image.alt.en: Piglets drinking milk
+image.alt.vi: Đàn lợn con đang bú
+feedback.en: Compare them with the big pig.
+feedback.vi: Em so đàn lợn con với con lợn to nhé.
 
-#### item tray_froglet
-label.en: Young frog
-label.vi: Ếch con
-group: tray_young_frog
-image.brief: [ảnh] Một con ếch con đã có đủ bốn chân, còn một đoạn đuôi ngắn, ngồi trên lá hay mép nước, chụp gần thấy rõ đuôi; cùng nhóm ếch với `q4_frog` nếu được; không tay, không chữ. Ảnh vuông hoặc ngang (món Chơi, phần ghép `explore_frog`). Nếu không có ảnh hợp lệ thì designer vẽ (SK-053 quyết định 8) và bỏ món này khỏi kệ (giữ trong hình ghép). Từ khoá tìm ảnh (EN): froglet with tail; young frog tail; metamorphosing froglet
-image.alt.en: A young frog with a short tail
-image.alt.vi: Ếch con còn đuôi ngắn
+#### item tray_frog_eggs
+label.en: Frog eggs
+label.vi: Trứng ếch
+group: tray_frog
+image.brief: Dùng lại hình `q4_eggs` ở bài `goi-ten-va-nhom-dong-vat/ca-va-luong-cu`. Từ khoá tìm ảnh (EN): frog spawn eggs water
+image.alt.en: Frog eggs in water
+image.alt.vi: Trứng ếch dưới nước
+feedback.en: What hatches out of these eggs?
+feedback.vi: Con gì nở ra từ những quả trứng này?
+> Sửa 29/11 chiều (tester "Lô nội dung 2" mục a): thẻ cũ `tray_froglet` (ếch con đủ bốn chân, còn đuôi ngắn) trông như một con ếch, giống ảnh giỏ "Becomes a frog" (con ếch nhìn từ phía trước): bé xếp theo hình giống, không cần biết con non đổi hình dạng. Thẻ mới là trứng ếch (chặng đầu của vòng ếch ở ô Học, ví dụ "tiny eggs hatch into tadpoles"): không giống con ếch chút nào, bé phải biết trứng sẽ thành ếch. Ảnh có sẵn (thẻ câu q4 của *Gọi tên và nhóm động vật* bài 4), một chỗ trong bài này (hình ghép ô Học dùng ảnh đó như một phần, không tính là chỗ). `feedback` năm từ EN, như câu thẻ nhộng ("con gì chui ra"), không chữ của tên giỏ.
+> Khoá `tray_froglet` không còn là thẻ, nhưng ảnh vẫn là một phần của hình ghép `explore_frog` (mục `tray.tray_froglet` trong mục chọn ảnh giữ nguyên, phần ghép trỏ tới). Brief gốc của ảnh đó chuyển xuống đây để giữ lịch sử: "[ảnh] Một con ếch con đã có đủ bốn chân, còn một đoạn đuôi ngắn, ngồi trên lá hay mép nước, chụp gần thấy rõ đuôi; không tay, không chữ. Từ khoá tìm ảnh (EN): froglet with tail; young frog tail; metamorphosing froglet." Grep 29/11 chiều: ngoài hình ghép của bài này, không bài nào trỏ `tray_froglet`.
+> `feedback` năm tới tám từ EN, chỉ chỗ cần nhìn (đuôi, cánh, dáng) hay gợi nghĩ, không chứa chữ của tên giỏ đúng ở EN lẫn VI ("look", "like", "mum", "giống", "mẹ" cho hai thẻ giỏ đầu; "becomes", "frog", "butterfly", "sẽ", "thành", "ếch", "bướm" cho bốn thẻ còn lại). Bốn thẻ ếch, bướm có thể bị chạm sai khi giỏ "Looks like mum" mở: câu so con non với con mẹ (đuôi, cánh) để bé thấy con non chưa giống mẹ. Thẻ sâu, nhộng có thể bị chạm sai khi giỏ ếch mở: cánh, "con gì chui ra" kéo bé về con bướm mà không gọi tên.
+> Ếch con: dòng `>` của SK-053 ở trên vẫn đúng: nếu designer phải vẽ thì bỏ thẻ này.
 
 ## Quiz
 
-> Sáu câu, dễ tới khó. DOK từ q1 tới q6: 1, 1, 1, 2, 2, 2. Ba format: `single_choice` (q1, q5; ba lựa chọn), `true_false` (q2 Sai, q3 Đúng, q6 Sai), `order_sequence` (q4, ba thẻ).
+> Sáu câu, dễ tới khó. DOK từ q1 tới q6: 1, 1, 1, 2, 2, 2. Ba format: `single_choice` (q1, q3, q5; ba lựa chọn), `true_false` (q2 Sai, q6 Sai), `order_sequence` (q4, ba thẻ). *(q3 đổi TF → SC 29/11 tối, SK-081.)*
 > Hình câu `single_choice` và `order_sequence` là hàng rào tre trung tính. Câu nào cũng tự đủ nghĩa khi chỉ nghe.
 
 ### q1
@@ -399,25 +408,51 @@ feedback_true.vi: Nòng nọc mọc chân, còn cá có vây.
 
 ### q3
 id: b18fb193-614f-4603-827a-677bafd23ef2
-format: true_false
+format: single_choice
 version: 1
 dok: 1
-prompt.en: This butterfly lays eggs on cabbage.
-prompt.vi: Con bướm này đẻ trứng trên lá cải.
-image.brief: Dùng lại hình `q4_butterfly`. Từ khoá tìm ảnh (EN): Pieris rapae
-image.alt.en: A white butterfly on a flower
-image.alt.vi: Con bướm trắng trên bông hoa
-answer: true
-hint.en: Think of where this caterpillar eats.
-hint.vi: Em nghĩ xem con sâu này ăn ở đâu nhé.
-explanation_correct.en: Yes! Then tiny caterpillars hatch out.
-explanation_correct.vi: Đúng rồi! Rồi sâu non nhỏ xíu nở ra.
-explanation_wrong.en: This is true. Its eggs go on cabbage.
-explanation_wrong.vi: Câu này đúng. Con bướm này đẻ trứng trên lá cải.
-feedback_false.en: Its caterpillars hatch on cabbage leaves.
-feedback_false.vi: Sâu non nở ra ngay trên lá cải.
-> DOK 1: nhớ lại `fact` ô Butterfly ("Cabbage white butterflies lay eggs one by one."; từ SK-070 lô 3 ví dụ ba không còn được đọc) và hình vòng bướm (trứng trên lá cải). Câu nói về con bướm cải trắng trong hình: "This butterfly" · "Con bướm này", theo quy ước "con sâu này" của chủ đề (tester N2, 19/11); không nói bướm nào cũng đẻ trứng trên lá cải.
+prompt.en: Where do cabbage white butterflies lay eggs?
+prompt.vi: Bướm cải trắng đẻ trứng ở đâu?
+image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
+image.alt.en: A bamboo fence in a garden
+image.alt.vi: Hàng rào tre trước khu vườn
+hint.en: Think of where the caterpillar eats.
+hint.vi: Em nghĩ xem con sâu ăn ở đâu nhé.
+explanation_correct.en: Yes! Then tiny caterpillars hatch out there.
+explanation_correct.vi: Đúng rồi! Rồi sâu non nhỏ xíu nở ra ngay đó.
+explanation_wrong.en: The answer is the cabbage leaf.
+explanation_wrong.vi: Đáp án là lá cải.
+> SK-081 (29/11 tối, nháp AI): câu cũ `true_false` "This butterfly lays eggs on cabbage." (Đúng, hình bướm cải trắng) đổi sang `single_choice`, cùng ý, cùng vai (Hiểu, DOK 1: nhớ lại `fact` ô Butterfly và hình vòng bướm có trứng trên lá cải), vì dãy sáu format của bài 1 tới 5 trước đây giống hệt nhau (SC · TF · TF · OS · SC · TF). Explorer ẩn hình câu hỏi khi mọi lựa chọn có hình, nên câu gọi tên loài ("cabbage white" · "bướm cải trắng"), không nói "con bướm này"; không nói bướm nào cũng đẻ trứng trên lá cải. Hai lựa chọn sai là chỗ đẻ trứng của con vật khác bé đã học: ao (ếch, *Gọi tên và nhóm động vật* bài bốn), ổ rơm (gà, bài ba). Chữ mới **cần clip**: `prompt`, `hint`, `explanation_correct`, `explanation_wrong`, hai `feedback` (EN, VI).
 > [CẦN KIỂM] Bướm cải trắng đẻ trứng trên lá cây họ cải (cải bắp, cải xanh).
+
+#### option q3_pond
+correct: false
+feedback.en: Frogs lay their eggs in ponds.
+feedback.vi: Ếch đẻ trứng dưới ao.
+label.en: pond
+label.vi: cái ao
+image.brief: Dùng lại hình `q1` ở bài `goi-ten-va-nhom-dong-vat/ca-va-luong-cu`. Từ khoá tìm ảnh (EN): village pond duckweed bank
+image.alt.en: A pond in a village
+image.alt.vi: Cái ao ở làng quê
+
+#### option q3_cabbage
+correct: true
+label.en: cabbage leaf
+label.vi: lá cải
+image.brief: Dùng lại hình `tray_cabbage` ở bài `chuoi-thuc-an/chuoi-thuc-an-la-gi`. Từ khoá tìm ảnh (EN): green cabbage leaf vegetable garden
+image.alt.en: A green cabbage leaf
+image.alt.vi: Lá cải xanh
+
+#### option q3_nest
+correct: false
+feedback.en: Hens lay their eggs in straw nests.
+feedback.vi: Gà mái đẻ trứng trong ổ rơm.
+label.en: straw nest
+label.vi: ổ rơm
+image.brief: Dùng lại hình `explore_eggs` ở bài `goi-ten-va-nhom-dong-vat/chim-va-bo-sat`. Từ khoá tìm ảnh (EN): hen eggs straw nest
+image.alt.en: Eggs in a nest of straw
+image.alt.vi: Trứng trong ổ rơm
+> `alt` lá cải (đáp án) không có chữ "egg"; `alt` ổ rơm có chữ "Eggs" (`alt` gốc) nhưng là lựa chọn sai, nên chữ "eggs" của câu hỏi không chỉ về đáp án.
 
 ### q4
 id: a1b3e43f-cbbf-410e-915b-2942b9ee50a2
@@ -465,46 +500,49 @@ id: 739152a2-9b2a-4dc5-bdfc-46af27e01a17
 format: single_choice
 version: 1
 dok: 2
-prompt.en: Which baby looks like its parents?
-prompt.vi: Con non nào trông giống bố mẹ?
+prompt.en: A tadpole grows legs. What will it become?
+prompt.vi: Nòng nọc mọc chân. Nó sẽ thành con gì?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
 image.alt.en: A bamboo fence in a garden
 image.alt.vi: Hàng rào tre trước khu vườn
-hint.en: Picture each baby's mum or dad.
-hint.vi: Em hình dung bố mẹ của từng con non nhé.
-explanation_correct.en: Yes! A kitten looks like a small cat.
-explanation_correct.vi: Đúng rồi! Mèo con trông như con mèo nhỏ.
-explanation_wrong.en: The answer is the kitten. It looks like mum.
-explanation_wrong.vi: Đáp án là mèo con. Mèo con trông giống mèo mẹ.
-> DOK 2: so mỗi con non với bố mẹ của nó (bé phải tự hình dung ếch, bướm). Ba ảnh bé đã gặp ở kệ Chơi hôm nay.
+hint.en: Think of the tadpole's mum.
+hint.vi: Em nghĩ tới mẹ của nòng nọc nhé.
+explanation_correct.en: Yes! Its tail goes, and it becomes a frog.
+explanation_correct.vi: Đúng rồi! Đuôi mất dần, nòng nọc thành con ếch.
+explanation_wrong.en: The answer is the frog. A tadpole becomes a frog.
+explanation_wrong.vi: Đáp án là con ếch. Nòng nọc lớn lên thành ếch.
+> **E2 29/11 tối (SK-082 danh sách Quiz Explorer, #8 4·q5):** câu cũ "Which baby looks like its parents?" (ý 4.1; ý này còn ở câu q6 misconception và Chơi) thay bằng câu hỏi ý chính hai (4.2, trước chỉ có câu DOK 1 q2). `## Lộ trình` ghi câu 5 là `single_choice`: câu mới **giữ SC**, không đổi khoá format; không chuyển sang q4 (`order_sequence` cũ sâu → nhộng → bướm, ý 4.3). Câu thay, giữ `id` cũ của ô (gắn lại 29/11 đêm), cần `tts` `prompt`, `hint`, giải thích, nhãn và `feedback` ba lựa chọn.
+> DOK 2: áp ý "nòng nọc lớn lên thành ếch" vào chặng giữa (nòng nọc mọc chân, thẻ Chơi bé vừa xếp). Hai lựa chọn sai là bẫy theo hình: cá (nòng nọc bơi, có đuôi như cá; câu q2 bác ý này ở mức nhớ lại), thằn lằn (có bốn chân và đuôi như nòng nọc mọc chân). Đáp án đúng vẫn ở chỗ hai trong file.
+> 29/11 đêm: `feedback.en` `q5_fish` chín từ, tách thành hai câu ngắn ("A fish keeps its tail. It has no legs."; VI theo). Chưa chắc (PM xem): ảnh đáp án `q4_frog` cũng là ảnh giỏ "Becomes a frog" bé vừa thấy ở Chơi, nên câu dễ hơn DOK 2 dự kiến; không có ảnh ếch chụp sẵn khác trong chủ đề ngoài ảnh ếch con của bảng `goi-ten…/04` (`arrange_frog`, cùng ảnh `q4_frog`), nên giữ.
 
-#### option q5_tadpoles
+#### option q5_fish
 correct: false
-feedback.en: Tadpoles have tails. Frogs have four legs.
-feedback.vi: Nòng nọc có đuôi, còn ếch có bốn chân.
-label.en: tadpoles
-label.vi: nòng nọc
-image.brief: Dùng lại hình `explore_tadpoles` ở bài `goi-ten-va-nhom-dong-vat/ca-va-luong-cu`. Từ khoá tìm ảnh (EN): tadpoles swimming shallow water
-image.alt.en: Tadpoles in water
-image.alt.vi: Nòng nọc dưới nước
+feedback.en: A fish keeps its tail. It has no legs.
+feedback.vi: Cá giữ đuôi. Cá không có chân.
+label.en: fish
+label.vi: con cá
+image.brief: Dùng lại hình `explore_fish` ở bài `goi-ten-va-nhom-dong-vat/ca-va-luong-cu`. Từ khoá tìm ảnh (EN): common carp swimming underwater side view
+image.alt.en: A carp swimming
+image.alt.vi: Con cá chép đang bơi
 
-#### option q5_kitten
+#### option q5_frog
 correct: true
-label.en: kitten
-label.vi: mèo con
-image.brief: Dùng lại hình `q4` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): kitten sitting floor looking up
-image.alt.en: A kitten looking up
-image.alt.vi: Mèo con ngẩng đầu nhìn lên
+label.en: frog
+label.vi: con ếch
+image.brief: Dùng lại hình `q4_frog` ở bài `khung-long/khung-long-la-gi`. Từ khoá tìm ảnh (EN): rice field frog Hoplobatrachus front view
+image.alt.en: A frog seen from the front
+image.alt.vi: Con ếch nhìn từ phía trước
 
-#### option q5_caterpillar
+#### option q5_lizard
 correct: false
-feedback.en: A caterpillar has no wings yet.
-feedback.vi: Con sâu chưa có cánh.
-label.en: caterpillar
-label.vi: con sâu
-image.brief: Dùng lại hình `explore_plant_food` ở bài `chuoi-thuc-an/chuoi-thuc-an-la-gi`. Từ khoá tìm ảnh (EN): cabbage white caterpillar eating leaf
-image.alt.en: A caterpillar on a cabbage leaf
-image.alt.vi: Con sâu trên lá cải
+feedback.en: A baby lizard already looks like a lizard.
+feedback.vi: Thằn lằn con đã trông giống thằn lằn.
+label.en: lizard
+label.vi: thằn lằn
+image.brief: Dùng lại hình `w3_lizard` ở bài `khung-long/khung-long-la-gi`. Từ khoá tìm ảnh (EN): common sun skink Eutropis multifasciata on rock
+image.alt.en: A lizard on a rock
+image.alt.vi: Con thằn lằn trên hòn đá
+> [CẦN KIỂM] Thằn lằn con ra đời (nở từ trứng hay được đẻ ra tuỳ loài; thằn lằn bóng trong ảnh `w3_lizard` thường đẻ con) đã có dáng thằn lằn, không qua chặng nòng nọc. `feedback` cố ý không nói "nở" hay "đẻ".
 
 ### q6
 id: d5bb6854-6fcb-46b3-945e-d3ac5651f185
@@ -606,13 +644,28 @@ image.alt.vi: Con bướm trắng trên bông hoa
 - **Ảnh dùng lại:** *Gọi tên và nhóm động vật* bài 1 `w1` (hàng rào tre), `q4` mèo con (món Chơi, q5), bài 2 `q3` nghé (món Chơi), bài 4 `explore_tadpoles` (w2, món Chơi, q1, q2, q5, phần ghép), `q4_eggs` (phần ghép), bài 6 `q1_worm` (q1); *Chuỗi thức ăn* bài 2 `explore_plant_food` (ô Caterpillar, món Chơi, q1, q4, q5, từ `caterpillar`, phần ghép); bài 2 chủ đề này `explore_calf` (ô Like mum); bài 3 chủ đề này `explore_ducklings` (w2 `alt` riêng); Discoverer *Khủng long* `q4_frog` (w1, q6, phần ghép).
 - **`alt` riêng:** w2 `w2_ducklings` dùng `explore_ducklings` với `alt` "Fluffy yellow babies" · "Những con non lông vàng" (19/11 bỏ "on the grass" · "trên cỏ" vì ảnh không có cỏ).
 - **Không có:** tay người cầm sâu, ếch, nòng nọc; sâu róm; tổ tơ của tằm hay bướm đêm; bướm bị ghim, mẫu vật khô.
-- **Màu:** Học: giống mẹ `vang_hoe`, nòng nọc thành ếch `cham`, con sâu `gi_dong`, con bướm `nau_dat`. Chơi: ếch non `cham`, con sâu `gi_dong`, nhộng `nau_dat`, giống mẹ `do_son`.
+- **Màu:** Học: giống mẹ `vang_hoe`, nòng nọc thành ếch `cham`, con sâu `gi_dong`, con bướm `nau_dat`. Giỏ: giống mẹ `vang_hoe`, sẽ thành ếch `cham`, sẽ thành bướm `gi_dong`.
+- **Màn giỏ (SK-071 bước 2):** giỏ "Looks like mum" là trâu mẹ và nghé của ô Học (`explore_like`; thẻ: mèo con, đàn lợn con `lon-len/con-vat-de-con` `explore_piglets`); giỏ "Becomes a frog" là con ếch `khung-long/khung-long-la-gi` `q4_frog` (thẻ: nòng nọc mọc chân, trứng ếch `goi-ten-va-nhom-dong-vat/ca-va-luong-cu` `q4_eggs`; 29/11 chiều thẻ trứng ếch thay thẻ ếch con còn đuôi, vì ếch con trông giống ảnh giỏ); giỏ "Becomes a butterfly" là bướm đậu trên hoa `goi-ten-va-nhom-dong-vat/con-trung-va-con-vat-nhieu-chan` `tray_butterfly` (thẻ: con sâu, cái nhộng). Ảnh giỏ khung vuông `tray_item`. **Designer kiểm:** bướm của ảnh giỏ không phải bướm cải trắng (để khác loài với sâu, nhộng; nếu đúng là *Pieris rapae* thì báo content-editor); giỏ trâu thấy rõ cả mẹ lẫn nghé. Bỏ thẻ nòng nọc (`explore_tadpoles` còn ở w2, q1, q2, q5, phần ghép) và thẻ nghé (`goi-ten-va-nhom-dong-vat/dong-vat-co-vu` `q3` không còn dùng ở bài này). Danh sách "Ảnh dùng lại" ở trên là trước SK-071. Không ảnh mới.
+- **Số chỗ dùng mỗi ảnh trong bài** (luật 7 tối đa ba chỗ), các ảnh của màn giỏ; phần trong hình ghép là ảnh khác, không tính; chốt sau khi phiên chính chạy `images check`:
+
+  | Ảnh (gốc) | Chỗ dùng trong bài | Số chỗ |
+  | --- | --- | --- |
+  | `explore_like` trâu mẹ và nghé | ô Học "Like mum", giỏ "Looks like mum" | 2 |
+  | `khung-long-la-gi/q4_frog` ếch | w1, giỏ "Becomes a frog", q6 | 3 |
+  | `con-trung-va-con-vat-nhieu-chan/tray_butterfly` bướm | giỏ "Becomes a butterfly" | 1 |
+  | `con-vat-nuoi-trong-nha/q4` mèo con | thẻ, q5 | 2 |
+  | `con-vat-de-con/explore_piglets` lợn con | thẻ | 1 |
+  | `tray_tadpole_legs` nòng nọc mọc chân | thẻ, từ `tadpole` | 2 |
+  | `ca-va-luong-cu/q4_eggs` trứng ếch | thẻ (từ 29/11 chiều; trước là thẻ ếch con `tray_froglet`, nay ảnh đó chỉ còn trong hình ghép) | 1 |
+  | `tray_chrysalis` nhộng | thẻ, q4, từ `chrysalis` | 3 |
+  | `chuoi-thuc-an-la-gi/explore_plant_food` sâu | ô Học, thẻ, q1, q4, q5, từ `caterpillar` | 6 (quá luật 7 từ trước, không do giỏ; SK-077) |
+  | `ca-va-luong-cu/explore_tadpoles` nòng nọc | w2, q1, q2, q5 | 4 (trước là 5; quá luật 7 từ trước; SK-077) |
 
 ## Ghi chú cho dev
 
-- **Block và format:** Học `explore_groups` bốn nhóm + `word_list` (tadpole, caterpillar, butterfly). Chơi `build_tray` ba chỗ, ba nhóm `required`, một nhóm `limit`, bảy món. Khởi động `true_false` (w1 Đúng), `single_choice` hai lựa chọn (w2). Quiz `single_choice` (q1, q5; ba lựa chọn), `true_false` (q2 Sai, q3 Đúng, q6 Sai), `order_sequence` (q4). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`young_look_like_parents`). Không có `labels` ở câu `true_false`.
+- **Block và format:** Học `explore_groups` bốn nhóm + `word_list` (tadpole, caterpillar, butterfly). Chơi `sort_into_groups` (SK-071 bước 2): ba giỏ (`tray_like_mum`, `tray_frog`, `tray_butterfly`, theo thứ tự mở), sáu thẻ, không món bẫy. Khởi động `true_false` (w1 Đúng), `single_choice` hai lựa chọn (w2). Quiz `single_choice` (q1, q5; ba lựa chọn), `true_false` (q2 Sai, q3 Đúng, q6 Sai), `order_sequence` (q4). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`young_look_like_parents`). Không có `labels` ở câu `true_false`.
 - **`order_sequence` q4:** thứ tự đúng `q4_caterpillar`, `q4_chrysalis`, `q4_butterfly`.
-- **Màn Chơi, ví dụ để kiểm (SK-072, `fill_no_limit`):** Nòng nọc, Con sâu, Nhộng → `balanced`; Nòng nọc, Nòng nọc mọc chân, Con sâu → `balanced`; Con sâu, Nhộng (hai món) → `start`; đưa Mèo con hay Nghé vào → món bị từ chối, trượt về kệ, app đọc `has_limited`, khay không đổi.
+- **Màn Chơi, ví dụ để kiểm (`sort_into_groups`, từng giỏ một):** mở màn → `start`, giỏ "Looks like mum" mở; chạm Nòng nọc mọc chân → thẻ về kệ, đọc `feedback` ("Does its mum have a long tail?"); chạm Mèo con, Lợn con → giỏ đóng, giỏ "Becomes a frog" mở; chạm Con sâu → về kệ, đọc "Does its mum have wings?"; chạm Nòng nọc mọc chân, Trứng ếch → giỏ đóng, giỏ "Becomes a butterfly" mở; chạm Con sâu, Nhộng → `done` và mũi tên sang Quiz. Bài ba giỏ sáu thẻ: dùng được để kiểm iPad.
 - **Hình ghép:** `explore_frog`, `explore_butterfly` (mục `composed` trong file chọn ảnh).
 - **Khởi động trỏ:** w1 → `goi-ten-va-nhom-dong-vat/ca-va-luong-cu` (đã có id), w2 → `lon-len/con-vat-de-trung` (chạy `ids` bài 3 trước).
 - **Thưởng:** `set: life_cycles`, `rarity: rare`.

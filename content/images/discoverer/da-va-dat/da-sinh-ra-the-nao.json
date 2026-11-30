@@ -273,6 +273,17 @@
         "height": 0.86
       },
       "note": "SK-063 (designer 22/11): những khối đá cẩm thạch trắng lộ tự nhiên bên sườn cỏ (vết cắt đường ở New York, Mỹ), mặt đá vỡ tự nhiên có vân xám; cắt bỏ mép trên (có một ngôi nhà xa). Khác ảnh mẫu `marble` của bài ba."
+    },
+    "tray.tray_melted_group": {
+      "same_as": "learn.explore.explore_new_rock",
+      "lesson": "be-mat-trai-dat/nui-lua"
+    },
+    "tray.tray_layers_group": {
+      "same_as": "learn.explore.explore_slow",
+      "lesson": "da-va-dat/lam-quen-voi-da"
+    },
+    "tray.tray_changed_group": {
+      "same_as": "learn.explore.explore_changed"
     }
   }
 }

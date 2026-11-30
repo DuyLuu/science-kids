@@ -75,7 +75,7 @@
       "same_as": "tray.tray_carp",
       "lesson": "goi-ten-va-nhom-dong-vat/ca-va-luong-cu"
     },
-    "tray.tray_whale": {
+    "tray.tray_open": {
       "same_as": "tray.tray_whale",
       "lesson": "noi-song-tren-trai-dat/nam-cuc"
     },
@@ -280,6 +280,33 @@
     },
     "reward.sea_turtle_card": {
       "same_as": "tray.tray_sea_turtle"
+    },
+    "tray.tray_reef": {
+      "source": "Openverse/Flickr",
+      "openverse_id": "b4fc32f7-6de1-4ef2-8e3e-0947bfd4cb29",
+      "source_url": "https://www.flickr.com/photos/47445767@N05/15513720893",
+      "file_url": "https://live.staticflickr.com/7464/15513720893_d82237f299_b.jpg",
+      "title": "Acropora palmata (elkhorn coral) (San Salvador Island, Bahamas) 2",
+      "author": "James St. John",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "note": "SK-071/SK-079 (designer 29/11): chép mục `learn.explore.explore_warm` ở discoverer/dai-duong/ran-san-ho (same_as không trỏ được sang nhóm tuổi khác); cùng ảnh, cùng crop."
+    },
+    "tray.tray_deep": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Dumbo-hires_(cropped).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Dumbo-hires_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Dumbo-hires (cropped)",
+      "author": "NOAA Okeanos Explorer",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Dumbo-hires_(cropped).jpg",
+      "crop": {
+        "left": 0.1202,
+        "top": 0,
+        "width": 0.7195,
+        "height": 1
+      },
+      "note": "SK-071/SK-079 (designer 29/11): chép mục `learn.explore.explore_cold` ở discoverer/dai-duong/bien-sau-toi-tam (same_as không trỏ được sang nhóm tuổi khác); cùng ảnh, cùng crop."
     }
   }
 }

@@ -95,7 +95,7 @@ recall_from.kind: lesson
 recall_from.lesson: be-mat-trai-dat/dat-va-nuoc-tren-trai-dat
 prompt.en: An island is land.
 prompt.vi: Hòn đảo là đất.
-image.brief: Dùng lại hình `tray_island` ở bài `be-mat-trai-dat/dat-va-nuoc-tren-trai-dat`. Từ khoá tìm ảnh (EN): island small sea aerial
+image.brief: Dùng lại hình `q3_island` ở bài `be-mat-trai-dat/dat-va-nuoc-tren-trai-dat`. Từ khoá tìm ảnh (EN): island small sea aerial
 image.alt.en: A small island in the sea
 image.alt.vi: Hòn đảo nhỏ giữa biển
 answer: true
@@ -234,65 +234,53 @@ term_keys: continent, ocean, asia, pacific_ocean
 
 ## Chơi
 
-> Bé chọn hình từ kệ vào ba chỗ. Đạt khi có châu Á (châu lục của mình), thêm một châu lục khác và một đại dương, và không có quốc gia nào. Chạm hình đã chọn để bỏ ra.
-> Trò chơi dùng ngay phần Học: phân biệt châu lục (đất) với đại dương (nước), và nhận ra Việt Nam ở châu Á (ví dụ ở ô Việt Nam). Hai lá cờ (Việt Nam, Nhật Bản) là bẫy có chủ ý cho misconception `continent_is_country`: Việt Nam là đất, ở châu Á, nhưng là một quốc gia, không phải châu lục. Lời nhắn `has_limited` sửa thẳng ý này.
-> Châu Nam Cực (đất phủ băng) và Bắc Băng Dương (băng trôi trên nước) đứng cạnh nhau ở hàng hai của kệ để bé so; câu q3 hỏi lại.
-> Kệ không có châu Đại Dương (xem ghi chú ở ô Châu lục). Không có Thái Lan, vì "Thái Lan" và "Thái Bình Dương" cùng chữ "Thái" sẽ thành một bẫy chữ không thuộc mục tiêu bài.
-> Thứ tự nhắc khi thiếu nhóm theo thứ tự các `#### group`: châu lục của mình, châu lục khác, đại dương.
+> Xếp vào ba giỏ cùng lúc (`sort_into_groups`, SK-079 lượt 4, 29/11, nháp AI; thay khay `build_tray` đã bỏ ở SK-078). Bé xếp tám thẻ vào ba giỏ: Châu lục (châu Á, châu Phi, châu Nam Cực), Đại dương (Thái Bình Dương, Đại Tây Dương, Bắc Băng Dương), Quốc gia (cờ Việt Nam, cờ Nhật Bản). Thẻ sai không vào giỏ; xếp hết tám thẻ là xong. Đúng đề xuất của bảng rà SK-079 (3·3·2).
+> - **Chia giỏ lại** (PM chốt qua đêm, Duy xem lại): khay cũ chia châu lục thành "của mình" và "khác", còn nhóm `limit` "quốc gia" là ý của misconception `continent_is_country`, không phải bẫy. Theo luật giỏ (không món bẫy, nhóm `limit` là ý chính thì thành giỏ thật; SK-071 Quyết định 2, SK-079 mục B), "Quốc gia" thành giỏ thật; hai nhóm châu lục gộp thành một giỏ "Châu lục". Không bỏ thẻ nào: tám món của kệ cũ đều là thẻ.
+> - Ý "Việt Nam ở châu Á" của nhóm "châu lục của mình" vẫn còn: `feedback` của cờ Việt Nam, cờ Nhật Bản và châu Á đều nhắc hai quốc gia nằm trong châu Á; lời `done` giữ câu "Vietnam is in Asia".
+> - Châu Nam Cực (đất phủ băng) và Bắc Băng Dương (băng trôi trên nước) vẫn cùng kệ để bé so; câu q3 hỏi lại.
+> - Kệ không có châu Đại Dương (xem ghi chú ở ô Châu lục). Không có Thái Lan, vì "Thái Lan" và "Thái Bình Dương" cùng chữ "Thái" sẽ thành một bẫy chữ không thuộc mục tiêu bài.
+> - **Nhãn thẻ:** Discoverer in nhãn thẻ lên màn, nên nhãn không được nói sẵn tên giỏ. Đổi hai nhãn EN bỏ chữ "Ocean": "Pacific Ocean" → "The Pacific", "Atlantic Ocean" → "The Atlantic" (cách gọi tắt quen dùng; ô Học đã dạy đủ tên). **Ngoại lệ, PM xem:** "Arctic Ocean" giữ đủ tên, vì "the Arctic" là cả vùng Bắc Cực (có cả đất), gọi tắt thì thành sai; nhãn này cũng là chỗ bé so với "Antarctica" (câu q3). Nhãn VI là tên riêng, không đổi được: "Châu Á", "Châu Phi", "Châu Nam Cực" có chữ "châu", ba tên đại dương có chữ "Dương" (như ngoại lệ "Miệng núi lửa" của bài bốn). **Chạy lại `tts`** cho hai nhãn EN mới.
 
 ### tray
 id: b385801b-c0fa-41ff-a8e8-a0cf289324db
-type: build_tray
-version: 1
-prompt.en: Find two continents and an ocean
-prompt.vi: Tìm hai châu lục và một đại dương
-capacity: 3
-success_when: all_required_and_no_limit
-messages.start.en: Find our continent first. Then find one more continent and an ocean.
-messages.start.vi: Em tìm châu lục của mình trước nhé. Rồi tìm thêm một châu lục khác và một đại dương.
-messages.full.en: No more room! Tap one to take it off.
-messages.full.vi: Hết chỗ rồi! Em chạm vào để bỏ ra nhé.
-> Rà chữ 9/11: "tap one", "chạm vào để bỏ ra" như nhãn của app (ios-dev 9/11).
-> Lời nhắn không gọi tên vật chứa ("tray", "mâm", "khay"), như bài một.
-messages.balanced.en: Great! Vietnam is in Asia, next to the East Sea.
-messages.balanced.vi: Tuyệt! Việt Nam ở châu Á, bên bờ Biển Đông.
-> Lời nhắn đạt nhắc lại ví dụ ở ô Việt Nam ngay trước Quiz (câu q2, q5). Từ SK-063 câu này không còn là ý chính ba; giữ nguyên chữ (ví dụ Việt Nam được dùng ở Chơi).
-messages.has_limited.en: That is a country, not a continent or an ocean.
-messages.has_limited.vi: Đó là một quốc gia, không phải châu lục hay đại dương.
-> SK-072 (25/11): bỏ vế "Tap it to take it off." · "Em chạm vào để bỏ ra nhé." Món sai giờ không vào khay, nên không có gì để bỏ ra. Sinh lại hai clip.
-messages.missing.tray_our_continent.en: You still need our continent. Vietnam is in it.
-messages.missing.tray_our_continent.vi: Em còn thiếu châu lục của mình. Việt Nam nằm ở châu lục đó.
-messages.missing.tray_continents.en: You still need one more continent.
-messages.missing.tray_continents.vi: Em còn thiếu một châu lục khác.
-messages.missing.tray_oceans.en: You still need an ocean.
-messages.missing.tray_oceans.vi: Em còn thiếu một đại dương.
-> Lời nhắn thiếu nhóm không dùng "Add/Thêm", vì ba chỗ có thể đã đầy khi còn thiếu nhóm (như bài một).
-
-#### group tray_our_continent
-label.en: Our continent
-label.vi: Châu lục của mình
-color: do_son
-role: required
-> Màu đỏ son như ô Việt Nam ở phần Học.
+type: sort_into_groups
+version: 2
+prompt.en: Sort these places into the right baskets.
+prompt.vi: Em xếp các nơi này vào đúng giỏ nhé.
+messages.start.en: Look at each picture. What kind of place is it?
+messages.start.vi: Em nhìn từng hình nhé. Đây là nơi như thế nào?
+messages.done.en: Great! Vietnam is in Asia, next to the East Sea.
+messages.done.vi: Tuyệt! Việt Nam ở châu Á, bên bờ Biển Đông.
+> `prompt` bảy từ, `start` hai câu bốn và sáu từ, không nêu tên giỏ. `done` giữ chữ `balanced` của khay cũ (clip có sẵn, chỉ đổi khoá): câu nhắc lại ví dụ ở ô Việt Nam ngay trước Quiz (câu q2, q5), và nối ba giỏ (một quốc gia nằm trong một châu lục, bên một vùng biển). **Chạy lại `tts`** cho `prompt`, `start`.
+> Bỏ `capacity`, `success_when`, `messages.full`, `messages.has_limited`, `messages.missing.*`, nhóm `tray_our_continent` (gộp vào giỏ "Châu lục").
 
 #### group tray_continents
-label.en: Another continent
-label.vi: Châu lục khác
+label.en: Continents
+label.vi: Châu lục
 color: nau_dat
-role: required
+image.brief: Dùng lại hình `explore_more_continents`. Từ khoá tìm ảnh (EN): Earth from space Americas Antarctica
+image.alt.en: Earth with big areas of land
+image.alt.vi: Trái Đất với những vùng đất rộng lớn
+> Ảnh giỏ lấy ô Học "Các châu lục khác" (Trái Đất phía châu Mỹ). Không lấy ô `explore_continents` (đã bốn chỗ: ô Học, hình câu q1, thẻ từ `q1_continents`, từ `continent`). Ảnh không trùng ảnh thẻ nào (ba thẻ châu lục là phong cảnh chụp trên mặt đất). `alt` riêng, không kể tên châu lục (ảnh có thể không thấy châu Nam Cực, xem ghi chú ô Học). Màu nâu đất như hai ô châu lục.
 
 #### group tray_oceans
-label.en: Ocean
+label.en: Oceans
 label.vi: Đại dương
 color: cham
-role: required
+image.brief: Dùng lại hình `explore_more_oceans`. Từ khoá tìm ảnh (EN): iceberg ocean floating ice
+image.alt.en: Floating ice in a cold ocean
+image.alt.vi: Băng trôi trên đại dương lạnh
+> Ảnh giỏ lấy ô Học "Các đại dương khác" (băng trôi, không có gấu trắng). Không lấy ô `explore_oceans` (ảnh biển khơi `tray_sea` của bài một, đã ba chỗ: lựa chọn w1, ô Học, hình câu q3). Ảnh khác ảnh thẻ Bắc Băng Dương (thẻ có gấu trắng đứng trên băng). Ảnh băng trôi cũng nhắc bé: đại dương có băng vẫn là nước. Màu chàm như hai ô đại dương.
 
 #### group tray_countries
-label.en: Only continents and oceans
-label.vi: Chỉ chọn châu lục và đại dương
-color: vang_hoe
-role: limit
-> Rà chữ 9/11 (tester N6): nhãn cũ "No countries · Không chọn quốc gia" hiện trên dòng điều kiện trước khi bé chọn, báo trước hai lá cờ là bẫy. Nhãn mới nói điều được chọn, không gọi tên "quốc gia", viết khẳng định như bài năm ("Only safe things"). Lời nhắn `has_limited` vẫn nói thẳng "Đó là một quốc gia".
+label.en: Countries
+label.vi: Quốc gia
+color: do_son
+image.brief: [ảnh] Một hàng cột cờ với nhiều lá cờ quốc gia khác nhau bay trên nền trời xanh, chụp từ xa vừa, thấy rõ ít nhất bốn lá cờ khác nhau; không có cờ Việt Nam, không có cờ Nhật Bản (hai cờ đó là thẻ); chỉ cờ của quốc gia thành viên Liên Hợp Quốc, không có cờ của vùng lãnh thổ đang tranh chấp; không có người, toà nhà có chữ, biểu ngữ, logo hay chữ. Ảnh mới của màn giỏ (SK-079). Từ khoá tìm ảnh (EN): row of national flags flagpoles sky
+image.alt.en: Many different flags on poles
+image.alt.vi: Nhiều lá cờ khác nhau trên cột cờ
+> **Ảnh mới.** Giỏ thật cho misconception `continent_is_country` (câu q6). Ô Học không có ảnh quốc gia nào ngoài bản đồ Việt Nam (`explore_vietnam`): không dùng, vì đó là hình bản đồ duy nhất cần duyệt pháp lý của bài, và bản đồ Việt Nam gợi thẳng thẻ cờ Việt Nam. Ảnh nhiều lá cờ cho bé thấy "quốc gia" là một loại nơi có cờ riêng, có rất nhiều quốc gia. [CẦN KIỂM] Người chọn ảnh kiểm từng lá cờ trong ảnh, PM hoặc Duy duyệt trước khi dùng. Màu đỏ son như ô Việt Nam ở phần Học (nhóm cũ màu vàng hoè).
+> Ba tên giỏ là tên ô Học ("Continents", "Oceans") và từ `country` (số nhiều), mỗi tên dưới hai mươi ký tự.
 
 #### item tray_vietnam
 label.en: Vietnam
@@ -301,14 +289,18 @@ group: tray_countries
 image.brief: [ảnh] Lá cờ đỏ sao vàng năm cánh bay trên cột cờ, nền trời xanh, thấy trọn lá cờ, đúng màu, không bị che; không có người, toà nhà, biểu ngữ hay chữ; cùng kiểu ảnh với lá cờ của món `tray_japan`. Từ khoá tìm ảnh (EN): flag Vietnam flagpole sky
 image.alt.en: The flag of Vietnam
 image.alt.vi: Lá cờ Việt Nam
+feedback.en: Vietnam has one flag. Is Asia much bigger?
+feedback.vi: Việt Nam có một lá cờ. Châu Á có rộng hơn nhiều không?
 
 #### item tray_atlantic
-label.en: Atlantic Ocean
+label.en: The Atlantic
 label.vi: Đại Tây Dương
 group: tray_oceans
 image.brief: [ảnh] Sóng lớn giữa biển khơi, nước xanh xám, không thấy bờ, không có tàu; trang nguồn ghi đúng ảnh chụp ở Đại Tây Dương; không có người, logo hay chữ. Từ khoá tìm ảnh (EN): Atlantic Ocean waves
-image.alt.en: Big waves on a wide ocean
-image.alt.vi: Sóng lớn giữa đại dương rộng
+image.alt.en: Big waves with no land in sight
+image.alt.vi: Sóng lớn, không thấy đất liền
+feedback.en: Big waves and no shore. Can you stand here?
+feedback.vi: Sóng lớn, không thấy bờ. Em có đứng được ở đây không?
 > SK-033 (Duy duyệt ảnh 10/11): bỏ con tàu lớn của brief cũ, vì ảnh tàu giữa biển hợp giấy phép đều có watermark hoặc logo hãng tàu. Alt đổi theo, ở cả lựa chọn `q5_atlantic`.
 
 #### item tray_africa
@@ -318,25 +310,33 @@ group: tray_continents
 image.brief: [ảnh] Hươu cao cổ đứng cạnh cây tán rộng giữa đồng cỏ khô ở châu Phi, chụp từ xa, trời xanh; không có voi (không có ảnh hươu cao cổ và voi cùng khung hợp giấy phép); không có người, xe hay chữ. Alt ở đây và ở hai lựa chọn `q2_africa`, `q3_africa` nói một con hươu cao cổ. Từ khoá tìm ảnh (EN): savanna giraffe acacia
 image.alt.en: A giraffe on wide grassland
 image.alt.vi: Hươu cao cổ trên đồng cỏ rộng
+feedback.en: Giraffes walk here. Does it have one flag or many?
+feedback.vi: Hươu cao cổ đi trên vùng đất này. Ở đây có một lá cờ hay nhiều lá cờ?
 > SK-033 (Duy duyệt ảnh 10/11): ảnh chỉ có hươu cao cổ (vườn quốc gia Nairobi), theo phương án brief đã dặn; alt ba chỗ đã sửa.
 
 #### item tray_asia
 label.en: Asia
 label.vi: Châu Á
-group: tray_our_continent
+group: tray_continents
 image.brief: [ảnh] Ruộng bậc thang trên sườn núi cao ở miền núi phía Bắc Việt Nam (Mù Cang Chải, Hoàng Su Phì hoặc Sa Pa), lúa vàng hoặc xanh, mây lưng chừng núi, chụp từ xa thấy rộng; người (nếu có) ở xa, không nhận ra mặt; không có cờ, bản đồ hay chữ. Từ khoá tìm ảnh (EN): rice terraces Vietnam mountains
 image.alt.en: Rice terraces on the mountains
 image.alt.vi: Ruộng bậc thang trên núi
+feedback.en: Vietnam and Japan both fit inside this big land.
+feedback.vi: Cả Việt Nam và Nhật Bản đều nằm trong vùng đất rộng lớn này.
+> Thẻ dễ bị đặt nhầm vào giỏ "Quốc gia" (đúng misconception `continent_is_country`): câu `feedback` cho bé thấy châu Á chứa hai quốc gia, và là đất (không phải nước).
 > Châu lục là ảnh phong cảnh rộng, quốc gia là ảnh lá cờ: nhìn là thấy hai loại khác nhau.
 > SK-033 (9/11): bỏ con voi châu Á khỏi hình (ảnh thật hiếm có voi đứng dưới ruộng bậc thang); alt đổi theo, ở cả từ `asia`. Lựa chọn q4 "châu Á" và câu hỏi q6 dùng lại ảnh này.
 
 #### item tray_pacific
-label.en: Pacific Ocean
+label.en: The Pacific
 label.vi: Thái Bình Dương
 group: tray_oceans
 image.brief: [ảnh] Một con cá voi lưng gù nhảy lên hoặc nhô lưng phun nước giữa đại dương xanh thẫm, không thấy bờ; không có thuyền, người hay chữ; ưu tiên ảnh mà trang nguồn ghi chụp ở Thái Bình Dương (ví dụ ngoài khơi Hawaii, ảnh của NOAA). Từ khoá tìm ảnh (EN): humpback whale breaching ocean
-image.alt.en: A whale in a wide blue ocean
-image.alt.vi: Cá voi giữa đại dương xanh
+image.alt.en: A whale in deep blue water
+image.alt.vi: Cá voi giữa làn nước xanh thẫm
+feedback.en: A whale swims here. Can you walk on it?
+> `alt` của thẻ này và thẻ Đại Tây Dương ở màn giỏ bỏ chữ "ocean" · "đại dương" (SK-054: nhãn VoiceOver không nói sẵn tên giỏ); `alt` ở Quiz và từ vựng giữ như cũ. Chạy `tts` cho hai `alt` mới nếu `alt` có tiếng.
+feedback.vi: Cá voi bơi ở đây. Em có đi bộ trên đó được không?
 
 #### item tray_japan
 label.en: Japan
@@ -345,6 +345,8 @@ group: tray_countries
 image.brief: [ảnh] Lá cờ Nhật Bản (nền trắng, hình tròn đỏ ở giữa) bay trên cột cờ, nền trời xanh, thấy trọn lá cờ, đúng màu, không bị che; không có người, toà nhà, biểu ngữ hay chữ; cùng kiểu ảnh với lá cờ của món `tray_vietnam`. Từ khoá tìm ảnh (EN): flag Japan flagpole sky
 image.alt.en: The flag of Japan
 image.alt.vi: Lá cờ Nhật Bản
+feedback.en: Japan and Vietnam are both inside Asia.
+feedback.vi: Nhật Bản và Việt Nam đều nằm trong châu Á.
 
 #### item tray_antarctica
 label.en: Antarctica
@@ -354,14 +356,21 @@ image.brief: [ảnh] Đàn chim cánh cụt (loài Adélie hoặc gentoo) đứn
 > SK-033 (9/11): đổi chim cánh cụt hoàng đế sang Adélie hoặc gentoo. Đàn chim cánh cụt hoàng đế thường đứng trên băng biển, tức là nước đóng băng, nên ảnh đó sẽ dạy ngược ý "châu Nam Cực là đất" của câu q3. [CẦN KIỂM] chuyên môn xác nhận.
 image.alt.en: Penguins on icy land
 image.alt.vi: Chim cánh cụt trên vùng đất phủ băng
+feedback.en: Look under the ice. Is it rock or water?
+feedback.vi: Em nhìn dưới lớp băng nhé. Đó là đá hay là nước?
 
 #### item tray_arctic
-label.en: Arctic Ocean
+label.en: The Arctic
 label.vi: Bắc Băng Dương
 group: tray_oceans
+> Sửa 29/11 chiều (tester SK-079 "Nội dung lô giỏ Discoverer"): nhãn EN cũ "Arctic Ocean" chứa chữ "Ocean" của tên giỏ "Oceans". Nhãn mới "The Arctic", cùng dạng với hai thẻ "The Atlantic", "The Pacific". Nhãn VI giữ "Bắc Băng Dương": tên riêng, cùng kiểu với "Đại Tây Dương", "Thái Bình Dương" (ba tên VI đều có chữ "Dương"; không có cách gọi khác). Cần sinh lại clip nhãn EN.
 image.brief: [ảnh] Một con gấu trắng đứng trên tảng băng trôi, xung quanh là nước biển xanh thẫm và nhiều mảng băng nhỏ; thấy rõ băng nổi trên nước; không có người, thuyền, vòng đeo cổ nghiên cứu hay chữ; ưu tiên ảnh phạm vi công cộng của USGS hoặc NOAA. Từ khoá tìm ảnh (EN): polar bear sea ice
 image.alt.en: A polar bear on floating ice
 image.alt.vi: Gấu trắng trên tảng băng trôi
+feedback.en: The bear stands on ice. What is under it?
+feedback.vi: Gấu đứng trên băng. Dưới lớp băng là gì?
+> `feedback` tám thẻ bảy tới mười từ EN, hỏi điều thấy trong ảnh (đi bộ được không, dưới lớp băng là gì, mấy lá cờ), không có chữ của tên giỏ đúng: thẻ châu lục không có "continent", "châu lục", "châu"; thẻ đại dương không có "ocean", "đại dương", "dương"; thẻ cờ không có "country", "quốc gia". Hai câu nhắc "châu Á" là ở hai thẻ cờ (giỏ đúng "Quốc gia"): chữ "châu" ở đó là tên giỏ sai, nhắc bé quốc gia nằm trong châu lục. Câu châu Nam Cực ứng với câu q3 ("Antarctica is land under thick ice"), không nói thẳng.
+> [CẦN KIỂM] Dưới băng châu Nam Cực là đất đá (lục địa); băng Bắc Băng Dương nổi trên nước biển. Ý này đã có ở câu q3 và từ `antarctica`.
 
 ## Quiz
 
@@ -408,7 +417,7 @@ label.en: islands
 label.vi: hòn đảo
 feedback.en: An island is land with water all around it.
 feedback.vi: Đảo là đất, có nước bao quanh.
-image.brief: Dùng lại hình `tray_island` ở bài `be-mat-trai-dat/dat-va-nuoc-tren-trai-dat`. Từ khoá tìm ảnh (EN): island small sea aerial
+image.brief: Dùng lại hình `q3_island` ở bài `be-mat-trai-dat/dat-va-nuoc-tren-trai-dat`. Từ khoá tìm ảnh (EN): island small sea aerial
 image.alt.en: A small island in the sea
 image.alt.vi: Hòn đảo nhỏ giữa biển
 > SK-047 (15/11): ba thẻ dùng lại hình có sẵn (hình của từ `ocean`, từ `continent`, món đảo của bài một); không cần hình mới.
@@ -784,9 +793,10 @@ image.alt.vi: Trái Đất với Thái Bình Dương rộng mênh mông
   - quốc gia là lá cờ thật bay trên cột cờ (Việt Nam, Nhật Bản), hai ảnh cùng kiểu, cờ đúng màu.
 - **Châu Nam Cực khác Bắc Băng Dương:** châu Nam Cực là đất có núi, băng phủ, chim cánh cụt Adélie hoặc gentoo đứng trên bờ đá và tuyết (không dùng chim cánh cụt hoàng đế đứng trên băng biển); Bắc Băng Dương là tảng băng trôi giữa nước, gấu trắng đứng trên băng. Không có ảnh nào có cả chim cánh cụt và gấu trắng. Ô `explore_more_oceans` là ảnh băng trôi, không có chim cánh cụt, không có gấu trắng.
 - **Ảnh châu Phi:** đồng cỏ là một trong nhiều cảnh của châu Phi. Nếu designer thấy cảnh này rập khuôn thì đề xuất cảnh khác, miễn nhìn là thấy một vùng đất rất rộng.
-- **Ảnh cần tìm (hai mươi hai, trong đó một bản đồ):**
+- **Ảnh cần tìm (hai mươi ba, trong đó một bản đồ):**
   - năm ô ở Học (`explore_continents`, `explore_more_continents`, `explore_oceans`, `explore_more_oceans`, `explore_vietnam`);
-  - tám ảnh ở kệ Chơi;
+  - tám ảnh thẻ ở màn giỏ (trước là kệ khay);
+  - **mới (SK-079):** ảnh giỏ "Quốc gia" `tray_countries` (hàng cột cờ nhiều nước, không có cờ Việt Nam, Nhật Bản; người chọn ảnh kiểm từng lá cờ, PM hoặc Duy duyệt) [CẦN KIỂM];
   - bầu trời (w1);
   - núi tuyết châu Á, cối xay gió châu Âu (q2); cửa sổ máy bay, bờ đảo Cát Bà (q4); bãi biển Đà Nẵng, biển khơi Biển Đông (q5);
   - cánh đồng muối (từ `salty`);
@@ -815,9 +825,24 @@ image.alt.vi: Trái Đất với Thái Bình Dương rộng mênh mông
   - `tray_atlantic`, `tray_pacific`: ảnh mà trang nguồn ghi đúng đại dương.
 - **Màu:**
   - Ở Học: hai ô châu lục `nau_dat`, hai ô đại dương `cham`, ô Việt Nam `do_son`. Hai ô cùng hàng cùng màu có chủ ý, để bé thấy chúng cùng một loại.
-  - Ở Chơi: châu lục của mình `do_son`, châu lục khác `nau_dat`, đại dương `cham`, quốc gia `vang_hoe`.
+  - Ở Chơi (giỏ, SK-079): Châu lục `nau_dat` (vành dùng `muc_bong`, vì chưa có `nau_dat_deep`; spec màn giỏ Discoverer mục 8), Đại dương `cham`, Quốc gia `do_son` (như ô Việt Nam). *(Khay cũ: châu lục của mình `do_son`, châu lục khác `nau_dat`, đại dương `cham`, quốc gia `vang_hoe`.)*
 - **Màn Học có năm ô** (bài một có ba): kiểm lưới hai cột trên iPhone (ô Việt Nam đứng một mình ở hàng ba) và trên iPad.
-- **Màn Chơi:** dòng điều kiện trên nút mờ dài hơn bài một: "Cần đủ Châu lục của mình, Châu lục khác, Đại dương · Chỉ chọn châu lục và đại dương"; bản EN "You need Our continent, Another continent, Ocean · Only continents and oceans". Kiểm nút hai dòng không bị cắt (nhãn nhóm `limit` dài hơn bản trước, rà chữ 9/11).
+- **Màn giỏ (SK-079 lượt 4, 29/11):** ba giỏ, tám thẻ (kệ ba hàng). Ảnh giỏ không trùng ảnh thẻ: "Châu lục" là ảnh Trái Đất phía châu Mỹ (ô Học `explore_more_continents`), "Đại dương" là ảnh băng trôi (ô Học `explore_more_oceans`, không có gấu trắng), "Quốc gia" là ảnh mới hàng cột cờ nhiều nước. Ảnh giỏ "Đại dương" và thẻ Bắc Băng Dương cùng có băng: khung vuông của giỏ cắt lấy tảng băng lớn và nước, thẻ thấy rõ gấu trắng. Ảnh giỏ "Quốc gia" khác kiểu thẻ cờ (nhiều cờ nhỏ trên hàng cột, thẻ là một lá cờ to). *(Màn khay cũ có dòng điều kiện "Cần đủ Châu lục của mình…"; bỏ.)*
+- **Số chỗ dùng mỗi ảnh trong bài** (luật 7 tối đa ba chỗ; SK-079, dự kiến theo brief, chốt sau khi chạy `images check`):
+
+  | Ảnh (gốc) | Chỗ dùng trong bài | Số chỗ |
+  | --- | --- | --- |
+  | `explore_more_continents` Trái Đất phía châu Mỹ | ô Học, giỏ | 2 |
+  | `explore_more_oceans` băng trôi | ô Học, giỏ | 2 |
+  | `tray_countries` hàng cờ (mới) | giỏ | 1 |
+  | `tray_asia` ruộng bậc thang | thẻ, q4_asia, hình câu q6, từ `asia` | 4 (trước khi đổi cũng 4; SK-077) |
+  | `tray_vietnam` cờ Việt Nam | thẻ, hình câu q2, q4_vietnam, từ `country` | 4 (trước khi đổi cũng 4; SK-077) |
+  | `tray_pacific` cá voi | thẻ, q1_oceans, q3_pacific, từ `ocean`, từ `pacific_ocean` | 5 (trước khi đổi cũng 5; SK-077) |
+  | `tray_atlantic`, `tray_arctic` | thẻ, q3, q5 | 3 mỗi ảnh |
+  | `tray_antarctica` | thẻ, q3_antarctica, từ `antarctica` | 3 |
+  | `tray_africa` | thẻ, q2_africa | 2 |
+  | `tray_japan` | thẻ | 1 |
+  | `explore_continents` Trái Đất phía châu Phi | ô Học, hình câu q1, q1_continents, từ `continent` | 4 (không do giỏ; SK-077) |
 - Không có cảnh thiên tai, không có người gặp nguy. Ảnh bãi biển ở q5 chỉ có người tắm ở chỗ nông, không có cảnh trẻ em một mình.
 - Ý chính chưa có trường hình trong schema v1. Gợi ý nếu sau này có màn tóm tắt:
   1. ảnh Trái Đất thấy nhiều châu lục (không thấy vùng Đông Nam Á);
@@ -828,7 +853,7 @@ image.alt.vi: Trái Đất với Thái Bình Dương rộng mênh mông
 
 - **Block và format:**
   - Học: `explore_groups` (`explore`, năm nhóm), `word_list` (`new_words`, bốn từ core).
-  - Chơi: `build_tray` (`tray`): ba chỗ, ba nhóm `required`, một nhóm `limit`, tám món.
+  - Chơi: `sort_into_groups` (`tray`, giữ `id`, `version` 2; SK-079 lượt 4): ba giỏ cùng lúc (`tray_continents`, `tray_oceans`, `tray_countries`), tám thẻ, mỗi thẻ có `feedback`. Nhóm `tray_our_continent` bỏ (gộp vào "Châu lục"). *(Trước: `build_tray` ba chỗ, ba nhóm `required`, một nhóm `limit`, tám món.)*
   - Khởi động: `single_choice` (w1), `true_false` (w2); cả hai `recall_from.kind: lesson` trỏ bài một.
   - Quiz: `fill_blank_bank` (q1), `single_choice` ×3 (q2, q4, q5), `multi_choice` (q3), `true_false` (q6, `speaker: na`). Bốn format, đều hiện được ở app hiện tại.
   - Hình (SK-033): mọi câu Khởi động và Quiz có `image` ở câu hỏi; mọi lựa chọn, thẻ từ (`q1`) và món Chơi có `image`. Bốn mươi chín chỗ có hình, hai mươi hai ảnh mới (một bản đồ) và bốn ảnh dùng lại của bài một. Brief "Dùng lại hình `<key>` ở bài `be-mat-trai-dat/dat-va-nuoc-tren-trai-dat`." trỏ ảnh của bài một: file chọn ảnh của bài hai cần lấy được ảnh đã chọn ở bài một.
@@ -841,13 +866,11 @@ image.alt.vi: Trái Đất với Thái Bình Dương rộng mênh mông
   - Mọi key duy nhất trong bài.
 - **Vị trí đáp án đúng:** hết hiệu lực 15/11 (SK-047, app xáo lựa chọn, kho thẻ từ và kệ Chơi).
 - **15/11 (SK-047):** q1 câu Từ mới "oceans", `version` 2; q3 `multi_choice` ba đáp án đúng, `version` 2.
-- **Màn Chơi, ví dụ để kiểm:**
-  - chạm châu Á, châu Phi, Thái Bình Dương → đạt (`balanced`);
-  - chạm Việt Nam → `has_limited`;
-  - chạm Đại Tây Dương, Thái Bình Dương, Bắc Băng Dương (đủ ba chỗ) → `missing.tray_our_continent`;
-  - rồi chạm châu Á → `full`;
-  - bỏ Bắc Băng Dương, đặt châu Á → `missing.tray_continents`;
-  - bỏ Đại Tây Dương, đặt châu Nam Cực → đạt.
+- **Màn Chơi, ví dụ để kiểm (giỏ, SK-079):**
+  - kéo cờ Việt Nam vào giỏ "Châu lục" → nảy về, `feedback` cờ Việt Nam ("Vietnam has one flag…"); kéo lần hai vào "Đại dương" → giỏ "Quốc gia" sáng;
+  - kéo châu Nam Cực vào giỏ "Đại dương" → nảy về, `feedback` "Look under the ice…";
+  - kéo châu Á vào giỏ "Quốc gia" → nảy về, `feedback` "Vietnam and Japan both fit inside this big land.";
+  - xếp đủ tám thẻ → `done` ("Great! Vietnam is in Asia, next to the East Sea."), mũi tên sang Quiz, `xp_game_complete` một lần.
 - **Hình giữ chỗ trên kệ:** đã xử lý (ios-dev 9/11, SK-031 Quyết định đã ghi). Kệ dùng chung một mảnh giấy lõm trung tính, không tô màu nhóm, và xáo thứ tự mỗi lượt học, nên châu Á (nhóm đỏ son) và hai lá cờ (nhóm vàng hoè) không còn lộ qua màu hay vị trí.
 - **Năm ô ở màn Học:** chú thích trong `LearnStep.swift` nói "up to 4/4", và bài một có ba ô. Nhờ ios-dev xem lưới năm ô trên iPhone và iPad, và bộ đếm "5/5".
 - **Bộ thẻ `earth`:** app đã có khoá `collectible.set.earth` ("Earth cards · Thẻ Trái Đất"). Chữ giao diện màn Chơi đã là chữ chung ("Done! Take the quiz · Xong rồi! Làm quiz").

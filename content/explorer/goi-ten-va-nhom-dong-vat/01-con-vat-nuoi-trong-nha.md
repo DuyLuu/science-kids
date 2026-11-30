@@ -110,7 +110,7 @@ explanation_wrong.en: This is false. A buffalo cannot fly.
 explanation_wrong.vi: Câu này sai. Trâu không biết bay.
 feedback_true.en: A buffalo has no wings to fly.
 feedback_true.vi: Con trâu không có cánh để bay.
-> Câu dễ có chủ ý, để bé làm quen hai biểu tượng gật đầu, lắc đầu ngay ở bài đầu. Đáp án Sai, nên giải thích khi đúng không mở đầu bằng "Yes!". `alt` dùng bản "A buffalo drinking at a stream" · "Con trâu uống nước bên suối" như mọi chỗ dùng lại hình này trong chủ đề (SK-054 đợt 4: bản cũ "A water buffalo" · "Con trâu" có `alt.vi` trùng nhãn "con trâu" ở bài hai w2, bài sáu q3; đổi cả chủ đề cho đồng bộ).
+> Câu dễ có chủ ý, để bé làm quen hai biểu tượng ngón cái chỉ lên, ngón cái chỉ xuống ngay ở bài đầu. Đáp án Sai, nên giải thích khi đúng không mở đầu bằng "Yes!". `alt` dùng bản "A buffalo drinking at a stream" · "Con trâu uống nước bên suối" như mọi chỗ dùng lại hình này trong chủ đề (SK-054 đợt 4: bản cũ "A water buffalo" · "Con trâu" có `alt.vi` trùng nhãn "con trâu" ở bài hai w2, bài sáu q3; đổi cả chủ đề cho đồng bộ).
 > Không có `labels`: Explorer hiện hai biểu tượng, không có chữ (luật Explorer số 5).
 
 ## Học
@@ -235,6 +235,7 @@ term_keys: animal, pet, wild_animal
 > Dùng ngay ô "Pets": bé tự đặt vẹt vào giỏ "Biết bay" và cá vàng vào giỏ "Biết bơi", nên thấy thú cưng không chỉ là con bốn chân (`pets_have_four_legs`). Ý này SK-072 làm yếu đi (khay chỉ cần đủ ba thú cưng); giỏ lấy lại trọn.
 > **Bỏ ba món bẫy** (voọc, cò, cá sấu; nhóm "Not a pet"), theo Duy chốt 25/11 (SK-071 Quyết định 2). Ý "thú cưng hay động vật hoang dã" của bẫy cũ đã có ở Quiz: câu q2 (con nào là động vật hoang dã, đáp án voọc), q5 (con nào tự tìm thức ăn, đáp án cò), q6 (con nào làm thú cưng được, cá sấu và voọc là lựa chọn sai). Không cần đề xuất câu mới.
 > Ảnh giỏ không lấy được từ ô Học: ô Học không có con biết bay, biết bơi; ảnh trâu của ô "Farm animals" khuất hai chân sau (designer 12/11, ghi ở bài năm), không hợp giỏ "Biết đi"; ảnh chó là thẻ. Ba ảnh giỏ dùng lại ảnh có sẵn của chủ đề, khác loài với cả bốn thẻ: trâu gặm cỏ (bài sáu, thấy đủ bốn chân), cò đang bay (đã có ở câu q5), cá heo nhảy khỏi mặt biển (bài hai). Cá heo bơi mà không phải cá, không giống cá vàng.
+> **Thứ tự giỏ** (ghi 29/11 chiều, tester SK-071 "Lô nội dung 2" mục d; thứ tự không đổi): "Walks" mở trước: hai thẻ chó, mèo đi bằng bốn chân, thú cưng bé thấy hằng ngày, dễ nhận nhất. Rồi "Flies" (vẹt có cánh, thấy rõ), "Swims" cuối (cá vàng). Lúc giỏ "Walks" mở, bé chạm vẹt hay cá vàng thì thẻ về kệ: chính chỗ sửa `pets_have_four_legs`.
 
 ### tray
 id: e5503496-dbcf-4470-8455-2d504a5d11ca
@@ -319,6 +320,7 @@ feedback.vi: Em nhìn vây và đuôi của nó nhé.
 
 ## Quiz
 
+> Hình tư duy: cluster (lộ trình ở `_topic.md`).
 > Sáu câu, dễ tới khó. DOK từ q1 tới q6: 1, 1, 1, 2, 2, 2 (Explorer 3·3·0). Hai format: `true_false` (q1, q3), `single_choice` (q2, q4, q5, q6; ba lựa chọn). Bài này không dùng `order_sequence`: ý của bài không có thứ tự tự nhiên.
 > Mọi câu có hình ở câu hỏi; mọi lựa chọn có hình. Không câu nào hỏi tên hay chữ của lựa chọn (luật Explorer số 1).
 
@@ -670,13 +672,13 @@ image.alt.vi: Con voọc có đôi chân nâu đỏ
   - Chơi: `sort_into_groups` (`tray`, SK-071 đợt 4): ba giỏ (`tray_walk`, `tray_fly`, `tray_swim`), bốn thẻ, không món bẫy.
   - Khởi động: `single_choice` (w1, ba lựa chọn), `true_false` (w2, Sai). Cả hai `prior_knowledge`, DOK một.
   - Quiz: `true_false` (q1 Đúng, q3 Sai), `single_choice` (q2, q4, q5, q6, mỗi câu ba lựa chọn). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`pets_have_four_legs`).
-  - `true_false` không có `labels` (Explorer hiện biểu tượng gật đầu, lắc đầu).
+  - `true_false` không có `labels` (Explorer hiện biểu tượng ngón cái chỉ lên, ngón cái chỉ xuống; Duy đổi 30/11).
 - **Vị trí đáp án đúng:** hết hiệu lực 15/11 (SK-047, app xáo lựa chọn).
 - **Màn Chơi, ví dụ để kiểm (`sort_into_groups`, SK-071):** mở màn → `start`; Vẹt yến phụng vào giỏ "Biết bơi" → thẻ trượt về kệ, đọc `feedback` của vẹt ("Look! Does it have wings?"); sai lần hai → giỏ "Biết bay" sáng; Con mèo vào "Biết đi" → thẻ nằm trong giỏ, đọc tên giỏ; xếp xong cả bốn thẻ → `done` và mũi tên sang Quiz. Không có câu "Hết chỗ rồi", không bỏ thẻ ra được.
 - **Số từ EN trên một màn (Explorer tối đa mười lăm):** Khởi động và Quiz đều dưới mười lăm nếu chỉ tính câu hỏi (hình không chữ, lựa chọn không chữ). Màn nhiều chữ nhất là q4 (tám từ câu hỏi). Gợi ý và giải thích hiện sau khi chạm, nên tính riêng. Màn Học: mỗi ô một câu tối đa tám từ. Màn Chơi: tên giỏ một thứ tiếng (một từ mỗi giỏ), bong bóng một câu tối đa bảy từ; tên thẻ chỉ đọc khi chạm.
 - **Câu "Em nghĩ sao?"** (đề xuất schema v1.1 `think_first`, như các chủ đề Discoverer), đặt trước phần Học:
   - Câu: "Are people animals? What do you think?" · "Con người có phải là động vật không? Em nghĩ sao?"
-  - Lựa chọn, không chấm điểm: biểu tượng gật đầu, lắc đầu, và "I am not sure" · "Em chưa chắc" (Explorer cần một biểu tượng cho lựa chọn này).
+  - Lựa chọn, không chấm điểm: biểu tượng ngón cái chỉ lên, ngón cái chỉ xuống, và "I am not sure" · "Em chưa chắc" (Explorer cần một biểu tượng cho lựa chọn này).
   - Bài hai dạy ý này (ô "People", q6). Bài sáu hỏi lại ở Khởi động w3 ("People are animals, too.", Đúng).
 - **Bộ thẻ `set: animals`:** chưa có khoá `collectible.set.animals`; app hiện "Thẻ" tới khi ios-dev thêm.
 - **Từ EN có thể ngoài Starters/Movers** (theo trí nhớ, cần đối chiếu): pet, wild, douc, parakeet, egret, conical hat, lotus, crocodile, kitten (Movers?), shed, porch (chỉ ở `alt`).

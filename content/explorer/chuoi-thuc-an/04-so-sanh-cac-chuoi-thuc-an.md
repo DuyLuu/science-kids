@@ -8,6 +8,7 @@ est_minutes: 6
 sensitive: false
 archived: false
 ai_draft: true
+thinking_tool: cluster
 ---
 
 ## Tiêu đề
@@ -140,7 +141,7 @@ fact.en: In the sea, chains start with tiny plants.
 fact.vi: Dưới biển, chuỗi thức ăn bắt đầu từ cây tí hon.
 > [CẦN KIỂM] Ở biển, chuỗi thức ăn bắt đầu từ thực vật phù du (sinh vật nhỏ xíu giống cây, sống nhờ nắng). Nguồn (đã mở 26/11): NOAA Ocean Service, "What are phytoplankton?", https://oceanservice.noaa.gov/facts/phyto.html ("Phytoplankton are microscopic marine algae." · "Phytoplankton is the base of several aquatic food webs."); NASA Earth Observatory, "What are Phytoplankton?", https://science.nasa.gov/earth/earth-observatory/what-are-phytoplankton ("most are single-celled plants" · "Phytoplankton are the foundation of the aquatic food web"). NOAA gọi là tảo; "tiny plants" là cách nói cho trẻ, NASA đỡ.
 > Ví dụ chung của thế giới (G5). Luật 7: hình ghép hai chuỗi trên cạn, không thấy biển. Cùng khuôn "start with" với câu chính và câu ví dụ từ `same` ("Both chains start with rice."), có chủ ý: bé nghe cùng một quy tắc ở nơi khác.
-image.brief: [sơ đồ ghép ảnh] Khung 4:3, hai hàng thẳng cột. Hàng trên dùng lại nguyên `chuoi-thuc-an-la-gi/explore_chain` (cỏ, châu chấu, ếch). Hàng dưới cùng kiểu: lá cải (`chuoi-thuc-an-la-gi/tray_cabbage`), sâu (`chuoi-thuc-an-la-gi/explore_plant_food`, cắt sát con sâu), chim sẻ (`vi-sao-ta-phai-tho/tray_sparrow`); mũi tên chỉ sang phải; nền giấy trơn; không có chữ, không có số.
+image.brief: [sơ đồ ghép ảnh] Khung 4:3, hai hàng thẳng cột. Hàng trên dùng lại nguyên `chuoi-thuc-an-la-gi/explore_chain` (cỏ, châu chấu, ếch). Hàng dưới cùng kiểu: lá cải (`chuoi-thuc-an-la-gi/tray_cabbage`), sâu (`chuoi-thuc-an-la-gi/explore_plant_food`, cắt sát con sâu), chim sẻ (`ho-hap/vi-sao-ta-phai-tho/tray_sparrow`); mũi tên chỉ sang phải; nền giấy trơn; không có chữ, không có số.
 image.alt.en: Two food chains, each starting with a plant
 image.alt.vi: Hai chuỗi thức ăn, chuỗi nào cũng bắt đầu từ cây
 examples.1.en: grass, grasshopper, frog
@@ -160,7 +161,7 @@ sentence.vi: Lúa là thức ăn của nhiều con vật.
 fact.en: Sparrows come in big groups to eat rice.
 fact.vi: Chim sẻ kéo đến thành đàn đông để ăn lúa.
 > [CẦN KIỂM] Chim sẻ cây kiếm ăn theo đàn, ăn thóc lúa ngoài đồng. Nguồn (đã mở 26/11): Hong Kong Bird Watching Society, "Eurasian Tree Sparrow", https://avifauna.hkbws.org.hk/species/0430/052700 ("Larger aggregations of up to around 200 birds are sometimes found at sites where food is abundant … such as at Long Valley when the rice crop is ripe"); IRRI, Rice Today, "Don't scare away the birds", https://ricetoday.irri.org/dont-scare-away-the-birds/ ("Although these birds eat rice grains in at least part of the year"). Ý "đàn lớn" chỉ ở trang HKBWS.
-> `fact` mang ý ví dụ hai ("rice is food for sparrows"): câu q3 ("Which one eats rice, like a mouse?", DOK 1) cần (ngoại lệ một luật 4); chi tiết mới: chim sẻ đến theo đàn. Khớp kệ Chơi (chim sẻ ở nhóm Chim, ăn lúa). Luật 7: ảnh bông lúa, không thấy chim.
+> `fact` mang ý ví dụ hai ("rice is food for sparrows"): câu q3 ("Which one eats rice, like a mouse?", DOK 1) cần (ngoại lệ một luật 4); chi tiết mới: chim sẻ đến theo đàn. Khớp giỏ Chơi (chim sẻ ở giỏ "Eats rice"; SK-071 bước 2). Luật 7: ảnh bông lúa, không thấy chim.
 image.brief: Dùng lại hình `explore_start` ở bài `chuoi-thuc-an/moi-loai-mot-vai`. Từ khoá tìm ảnh (EN): ripe rice ears close up paddy
 image.alt.en: Ripe rice in a field
 image.alt.vi: Bông lúa chín ngoài đồng
@@ -170,7 +171,7 @@ examples.2.en: rice is food for sparrows
 examples.2.vi: lúa là thức ăn của chim sẻ
 examples.3.en: rice is food for grasshoppers
 examples.3.vi: lúa là thức ăn của châu chấu
-> Ba ví dụ là ba nhóm của phần Chơi (động vật có vú, chim, côn trùng).
+> Ba ví dụ là ba thẻ của giỏ "Eats rice" ở phần Chơi (chuột, chim sẻ, châu chấu; SK-071 bước 2).
 
 #### group explore_many_foods
 label.en: Eats many foods
@@ -204,9 +205,9 @@ sentence.en: What is the same? What is different?
 sentence.vi: Cái gì giống nhau? Cái gì khác nhau?
 fact.en: Mice are part of lots of food chains.
 fact.vi: Loài chuột có mặt trong rất nhiều chuỗi thức ăn.
-> [CẦN KIỂM] Chuột là thức ăn của nhiều con vật (cú, rắn, mèo, cò, chim ưng), nên có mặt trong nhiều chuỗi. Nguồn (đã mở 26/11): Animal Diversity Web, "Mus musculus", https://animaldiversity.org/accounts/Mus_musculus/ ("House mice are eaten by a wide variety of small predators throughout the world"); Missouri Department of Conservation, "Deer Mouse", https://mdc.mo.gov/discover-nature/field-guide/deer-mouse ("minks, badgers, bobcats, domestic cats, hawks, owls, and snakes" · "Deer mice are very important as a prey species for carnivorous animals.").
+> Đã kiểm E2 (kiến thức phổ thông): Chuột là thức ăn của nhiều con vật (cú, rắn, mèo, cò, chim ưng), nên có mặt trong nhiều chuỗi. Nguồn (đã mở 26/11): Animal Diversity Web, "Mus musculus", https://animaldiversity.org/accounts/Mus_musculus/ ("House mice are eaten by a wide variety of small predators throughout the world"); Missouri Department of Conservation, "Deer Mouse", https://mdc.mo.gov/discover-nature/field-guide/deer-mouse ("minks, badgers, bobcats, domestic cats, hawks, owls, and snakes" · "Deer mice are very important as a prey species for carnivorous animals.").
 > **Ngoại lệ ghi ở TEMPLATE** (ngoại lệ hai luật 4): ý chính hai ("One animal can be in many chains.") trước chỉ ở ví dụ ba ô này ("the mouse is food for both"). Câu chính là hai câu hỏi của kỹ năng so sánh, không thêm được. `fact` nói cụ thể bằng con chuột, không chép chữ ý chính. Không gọi tên con mèo, nên câu q4 ("Who else eats mice?", DOK 2) bé vẫn phải nhìn hình ghép để tìm.
-image.brief: [sơ đồ ghép ảnh] Khung 4:3, hai hàng thẳng cột. Hàng trên dùng lại nguyên `moi-loai-mot-vai/explore_whole` (lúa, chuột, cú). Hàng dưới cùng kiểu: lúa (`moi-loai-mot-vai/explore_start`), chuột (`chuoi-thuc-an-la-gi/w2`), mèo (`khung-long-la-gi/w3_cat`, cắt vuông thấy cả con); mũi tên chỉ sang phải; nền giấy trơn; không có chữ, không có số, không đánh dấu chỗ giống, chỗ khác.
+image.brief: [sơ đồ ghép ảnh] Khung 4:3, hai hàng thẳng cột. Hàng trên dùng lại nguyên `moi-loai-mot-vai/explore_whole` (lúa, chuột, cú). Hàng dưới cùng kiểu: lúa (`moi-loai-mot-vai/explore_start`), chuột (`chuoi-thuc-an-la-gi/w2`), mèo (`khung-long/khung-long-la-gi/w3_cat`, cắt vuông thấy cả con); mũi tên chỉ sang phải; nền giấy trơn; không có chữ, không có số, không đánh dấu chỗ giống, chỗ khác.
 image.alt.en: Two food chains with rice and a mouse
 image.alt.vi: Hai chuỗi thức ăn cùng có lúa và chuột
 examples.1.en: same: rice and the mouse
@@ -216,7 +217,7 @@ examples.2.vi: khác nhau: con cú và con mèo
 examples.3.en: the mouse is food for both
 examples.3.vi: chuột là thức ăn của cả cú lẫn mèo
 > Mẹo của sườn khi so sánh: hỏi "cái gì giống, cái gì khác". Câu của ô là hai câu hỏi đó.
-> [CẦN KIỂM] Mèo bắt chuột (biên tập chắc). Mèo đứng cuối chuỗi, không bị ăn (`_topic.md`, An toàn).
+> Đã kiểm E2 (kiến thức phổ thông): Mèo bắt chuột (biên tập chắc). Mèo đứng cuối chuỗi, không bị ăn (`_topic.md`, An toàn).
 
 ### new_words
 id: 83358196-1ed1-460c-954a-4608dcddf87e
@@ -228,58 +229,83 @@ term_keys: compare, same, different
 
 ## Chơi
 
-> Bé chọn ba con vật ăn lúa; kệ có một con côn trùng, một con động vật có vú, ba con chim. Đạt khi khay có đủ ba con ăn lúa, không cần mỗi nhóm một con (`fill_no_limit`, SK-072); con chỉ ăn thịt bị từ chối, không lên khay.
-> Dùng ngay ô "Food for many": lúa có mặt ở đầu nhiều chuỗi. Ba nhóm theo tên nhóm của chủ đề số một, để bé ôn luôn cách nhóm con vật.
-> Món bẫy là hai con chim chỉ ăn thịt (cú, cò), giống nhóm "Chim": bé phải nghĩ con đó ăn gì, không chọn theo dáng chim. Không dùng con mèo làm món bẫy (nhiều nhà cho mèo ăn cơm trộn cá).
+> **Bài ráp hình lớn của chủ đề** (SK-081, content-editor 29/11 tối, nháp AI; kế hoạch `docs/explorer-device-plan.md` E1a; lộ trình ở `_topic.md`, khối 04, bậc 4, `capstone`). Xếp vào giỏ (`sort_into_groups`, chế độ từng giỏ một): ba giỏ là ba vai trong chuỗi thức ăn bé đã học ở bài hai, ba, "Plants" · "Cây" (lá cải, cỏ), "Eats plants" · "Ăn cây cỏ" (châu chấu, chuột), "Eats animals" · "Ăn con vật khác" (cú, cò). Sáu thẻ, hai mỗi giỏ, đều lấy từ bài trước: lá cải, cỏ, chuột (bài hai), châu chấu (bài hai, ba), cú, cò (bài một). Thẻ sai không vào giỏ; xếp hết sáu thẻ là xong.
+> Ráp lại cả chủ đề: con vật kiếm ăn thế nào (bài một), thức ăn đi từ cây sang con vật (bài hai), mỗi loài một vai (bài ba). `done` là ý chính một của bài này ("Every food chain starts with a plant."). Ý "một con vật có mặt trong nhiều chuỗi" (ý chính hai) ở câu q2, q4, q5, q6.
+> *(Lịch sử, giỏ SK-071 bước 2, 29/11 sáng tới 29/11 tối: hai giỏ "Eats rice" (châu chấu, chuột, chim sẻ) và "Eats only meat" (cú, cò), năm thẻ. Đổi sang ba giỏ để thành bài ráp hình lớn; thẻ chim sẻ bỏ (chim sẻ ăn cả thóc lẫn sâu, nước đôi giữa hai giỏ ăn), ý "lúa là thức ăn của nhiều con" còn ở ô Học "Food for many" và câu q3. Các dòng `>` dưới về giỏ cũ giữ làm lịch sử.)*
+> **Lệch luật "mỗi nhóm `required` một giỏ" (PM chốt qua đêm, Duy xem lại).** Ba nhóm `required` cũ (côn trùng, động vật có vú, chim) chỉ là phần ôn chủ đề số một: mọi con trong đó đều ăn lúa, nên chia giỏ theo chúng thì Chơi không còn ý "lúa là thức ăn của nhiều con". Nhóm `limit` "Chỉ ăn thịt" (cú, cò) chính là ranh giới của ý đó, nên **thành giỏ thật**; ba nhóm `required` gộp thành giỏ "Eats rice". Mọi thẻ đều có giỏ: không còn món bẫy (SK-071 Quyết định 2). Phần ôn cách nhóm con vật không còn ở Chơi; không cần câu Quiz mới cho phần này (ôn, không phải ý của bài). Ý của bẫy cũ (cú, cò không ăn lúa) nay là giỏ, và câu q3 ("Which one eats rice, like a mouse?", lựa chọn sai cú, cò) vẫn hỏi.
+> Bỏ thẻ gà mái, vịt (hai giỏ: hai tới ba thẻ mỗi giỏ). Giữ một con mỗi loại, đúng ba ví dụ của ô "Food for many" (chuột, chim sẻ, châu chấu). Không dùng con mèo (nhiều nhà cho mèo ăn cơm trộn cá).
+> Thứ tự giỏ: "Eats rice" trước (ý của bài, nói điều có, bé vừa nghe ở ô "Food for many"); "Eats only meat" là giỏ cuối (cú, cò). Đặt giỏ lúa trước còn tránh một chỗ nước đôi: chim sẻ (chim non ăn côn trùng, `fact` bài một) đã vào giỏ lúa trước khi giỏ thịt mở.
+> Ảnh giỏ. "Eats rice": ảnh ruộng lúa nghiêng theo gió (`ho-hap/vi-sao-ta-phai-tho` w1, đã dùng ở bài một q3, bài hai q5), không lấy ảnh bông lúa của ô Học "Food for many": ảnh đó đã dùng bốn chỗ trong bài (w1_rice, ô Học, q5_rice, từ `same`; luật 7 tối đa ba). "Eats only meat": ảnh ếch của ô Học "Eats many foods" (ếch ăn côn trùng, khác loài với cú, cò).
+> Tên giỏ cùng dạng "Eats …"; "Eats only meat" · "Chỉ ăn thịt" giữ tên nhóm cũ (câu khẳng định, `_topic.md`).
 
 ### tray
 id: fc1613b8-84d0-4ee4-a39d-09ad2f641d19
-type: build_tray
+type: sort_into_groups
 version: 1
-prompt.en: Pick three animals that eat rice
-prompt.vi: Chọn ba con vật ăn lúa
-capacity: 3
-success_when: fill_no_limit
-messages.start.en: Find three animals that eat rice.
-messages.start.vi: Em tìm ba con vật ăn lúa nhé.
-messages.balanced.en: Great! Rice is food for all three.
-messages.balanced.vi: Tuyệt! Lúa là thức ăn của cả ba con.
-messages.has_limited.en: That one eats meat, not rice.
-messages.has_limited.vi: Con này ăn thịt, không ăn lúa.
-> Lời nhắn `has_limited` đúng với cả hai món bẫy (cú, cò).
-> SK-072: bỏ `messages.full`, `messages.missing.*`. `start` cũ "Find an insect, a mammal and a bird." nêu ba nhóm, đã đổi. `prompt` và `balanced` đúng với mọi khay ba con ăn lúa (kể cả gà, vịt, chim sẻ cùng nhóm chim) nên giữ. Ý chính của khay (lúa là thức ăn của nhiều con, ô "Food for many") còn nguyên; chỉ mất phần ôn cách nhóm con vật của chủ đề số một.
+prompt.en: Put each one in its basket.
+prompt.vi: Em xếp mỗi hình vào đúng giỏ nhé.
+messages.start.en: Is it a plant? What does it eat?
+messages.start.vi: Đây là cây, hay con vật? Nó ăn gì nhỉ?
+messages.done.en: Great! Every food chain starts with a plant.
+messages.done.vi: Tuyệt! Chuỗi thức ăn nào cũng bắt đầu từ cây.
+> `prompt` sáu từ, `start` bảy từ, `done` tám từ EN (`done` là ý chính một). "One" vì có cả cây lẫn con vật. Chữ mới **cần clip** EN và VI: `prompt`, `start`, `done`, ba nhãn giỏ, hai nhãn thẻ mới ("Cabbage leaf", "Grass"), hai `feedback` mới.
 
-#### group tray_insect
-label.en: Insect
-label.vi: Côn trùng
+#### group tray_plants
+label.en: Plants
+label.vi: Cây
+color: gi_dong
+image.brief: Dùng lại hình `w1` ở bài `ho-hap/vi-sao-ta-phai-tho`. Từ khoá tìm ảnh (EN): rice field wind waves Vietnam
+image.alt.en: Wind blowing over a rice field
+image.alt.vi: Gió thổi trên cánh đồng lúa
+
+#### group tray_eats_plants
+label.en: Eats plants
+label.vi: Ăn cây cỏ
 color: vang_hoe
-role: required
-
-#### group tray_mammal
-label.en: Mammal
-label.vi: Động vật có vú
-color: nau_dat
-role: required
-
-#### group tray_bird
-label.en: Bird
-label.vi: Chim
-color: cham
-role: required
+image.brief: Dùng lại hình `explore_plants` ở bài `goi-ten-va-nhom-dong-vat/con-vat-an-gi`. Từ khoá tìm ảnh (EN): water buffalo grazing grass field
+image.alt.en: A buffalo eating grass
+image.alt.vi: Con trâu gặm cỏ
+> E2 (29/11 tối, đề xuất designer SK-071 "designer 29/11 tối · ảnh Explorer" mục 4): brief trỏ thẳng ảnh gốc trâu gặm cỏ (`explore_plants` bài *Con vật ăn gì?*). Brief cũ trỏ `explore_graze` bài một chủ đề này, mà mục đó tự là "Dùng lại hình" sang ảnh gốc trên (hai bước, `images fetch` lỗi). Cùng ảnh, không đổi chữ trẻ đọc.
 
 #### group tray_meat
-label.en: Eats only meat
-label.vi: Chỉ ăn thịt
-color: do_son
-role: limit
+label.en: Eats animals
+label.vi: Ăn con vật khác
+color: cham
+image.brief: Dùng lại hình `explore_many_foods`. Từ khoá tìm ảnh (EN): rice field frog Hoplobatrachus front view
+image.alt.en: A frog seen from the front
+image.alt.vi: Con ếch nhìn từ phía trước
+> Ba tên giỏ là ba vai bé đã gặp: cây đứng đầu chuỗi (bài hai ô "Food chain", bài ba ô "Start"), con ăn cây (bài một ô "Graze"), con ăn con vật khác (bài hai ô "Food from animals"). Khoá giỏ thịt giữ `tray_meat`. Ảnh giỏ khác loài với mọi thẻ: ruộng lúa (thẻ là lá cải, cỏ), trâu gặm cỏ (thẻ là châu chấu, chuột), ếch (thẻ là cú, cò). Ảnh trâu có cỏ dưới chân; thẻ cỏ vào giỏ "Plants" mở trước, nên không có lần từ chối trái mắt.
+> Thứ tự giỏ: "Plants" trước (cây không có mắt, không có chân, dễ thấy nhất), rồi "Eats plants", "Eats animals" là giỏ cuối.
 
-#### item tray_hen
-label.en: Hen
-label.vi: Con gà mái
-group: tray_bird
-image.brief: Dùng lại hình `w3_hen` ở bài `khung-long/khung-long-la-gi`. Từ khoá tìm ảnh (EN): brown hen standing farmyard side view
-image.alt.en: A hen in a yard
-image.alt.vi: Con gà mái trong sân
+#### item tray_cabbage
+label.en: Cabbage leaf
+label.vi: Lá cải
+group: tray_plants
+image.brief: Dùng lại hình `tray_cabbage` ở bài `chuoi-thuc-an/chuoi-thuc-an-la-gi`. Từ khoá tìm ảnh (EN): green cabbage leaf vegetable garden
+image.alt.en: A green cabbage leaf
+image.alt.vi: Lá cải xanh
+feedback.en: It grows from the soil, in the sun.
+feedback.vi: Nó mọc lên từ đất, nhờ có nắng.
+
+#### item tray_grass
+label.en: Grass
+label.vi: Cỏ
+group: tray_plants
+image.brief: Dùng lại hình `q4_grass` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): bundle fresh green grass
+image.alt.en: Fresh green grass
+image.alt.vi: Cỏ tươi
+feedback.en: Look! Does it have eyes or legs?
+feedback.vi: Em nhìn xem, nó có mắt hay có chân không?
+
+#### item tray_grasshopper
+label.en: Grasshopper
+label.vi: Con châu chấu
+group: tray_eats_plants
+image.brief: Dùng lại hình `explore_insects` ở bài `goi-ten-va-nhom-dong-vat/con-trung-va-con-vat-nhieu-chan`. Từ khoá tìm ảnh (EN): grasshopper on leaf side view
+image.alt.en: A grasshopper on a leaf
+image.alt.vi: Con châu chấu trên lá
+feedback.en: Where does it hop? What does it munch?
+feedback.vi: Nó nhảy ở đâu? Nó gặm gì nhỉ?
 
 #### item tray_owl
 label.en: Owl
@@ -288,23 +314,18 @@ group: tray_meat
 image.brief: Dùng lại hình `explore_hunt` ở bài `chuoi-thuc-an/con-vat-kiem-an-the-nao`. Từ khoá tìm ảnh (EN): owl perched branch wild
 image.alt.en: An owl on a branch
 image.alt.vi: Con cú đậu trên cành
+feedback.en: What does it catch at night?
+feedback.vi: Ban đêm nó bắt con gì nhỉ?
 
-#### item tray_grasshopper
-label.en: Grasshopper
-label.vi: Con châu chấu
-group: tray_insect
-image.brief: Dùng lại hình `explore_insects` ở bài `goi-ten-va-nhom-dong-vat/con-trung-va-con-vat-nhieu-chan`. Từ khoá tìm ảnh (EN): grasshopper on leaf side view
-image.alt.en: A grasshopper on a leaf
-image.alt.vi: Con châu chấu trên lá
-
-#### item tray_sparrow
-label.en: Sparrow
-label.vi: Chim sẻ
-group: tray_bird
-image.brief: Dùng lại hình `tray_sparrow` ở bài `ho-hap/vi-sao-ta-phai-tho`. Từ khoá tìm ảnh (EN): Eurasian tree sparrow perched branch
-image.alt.en: A sparrow on a branch
-image.alt.vi: Chim sẻ đậu trên cành
-> Dùng ảnh chim sẻ đậu trên cành, không dùng ảnh chim sẻ mổ thóc của bài một (ảnh đó nói sẵn con nào ăn lúa).
+#### item tray_mouse
+label.en: Mouse
+label.vi: Con chuột
+group: tray_eats_plants
+image.brief: Dùng lại hình `w2` ở bài `chuoi-thuc-an/chuoi-thuc-an-la-gi`. Từ khoá tìm ảnh (EN): rice field rat sitting ground
+image.alt.en: A mouse on the ground
+image.alt.vi: Con chuột trên mặt đất
+feedback.en: What does it nibble in the field?
+feedback.vi: Nó gặm gì ngoài đồng nhỉ?
 
 #### item tray_egret
 label.en: Egret
@@ -313,27 +334,16 @@ group: tray_meat
 image.brief: Dùng lại hình `tray_egret` ở bài `ho-hap/vi-sao-ta-phai-tho`. Từ khoá tìm ảnh (EN): white egret flying over grass
 image.alt.en: An egret flying over the grass
 image.alt.vi: Con cò bay trên bãi cỏ
+feedback.en: What does it catch in the water?
+feedback.vi: Nó bắt con gì dưới nước nhỉ?
 
-#### item tray_mouse
-label.en: Mouse
-label.vi: Con chuột
-group: tray_mammal
-image.brief: Dùng lại hình `w2` ở bài `chuoi-thuc-an/chuoi-thuc-an-la-gi`. Từ khoá tìm ảnh (EN): rice field rat sitting ground
-image.alt.en: A mouse on the ground
-image.alt.vi: Con chuột trên mặt đất
-
-#### item tray_duck
-label.en: Duck
-label.vi: Con vịt
-group: tray_bird
-image.brief: Dùng lại hình `w1_duck` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): duck standing pond bank
-image.alt.en: A duck standing on the grass
-image.alt.vi: Con vịt đứng trên bãi cỏ
-> [CẦN KIỂM] Gà, vịt, chim sẻ ăn thóc; châu chấu ăn lá lúa; cò không ăn lúa (biên tập nhớ). Nhóm "Chỉ ăn thịt": cú và cò ăn con vật (cò ăn cá, ếch, tôm, côn trùng).
+> [CẦN KIỂM] Chuột đồng ăn thóc, châu chấu ăn lá lúa, cỏ (ăn cây cỏ); cú ăn chuột, cò ăn cá, ếch, tôm, côn trùng (ăn con vật khác) (biên tập nhớ). Ếch trưởng thành (ảnh giỏ) ăn côn trùng, giun.
+> `feedback` sáu tới tám từ EN, không gọi tên giỏ (không nói "plant", "cây", "animal", "con vật"). Lá cải, cỏ: chỉ điều cây có (mọc từ đất, nhờ nắng; không mắt, không chân). Cú: gợi câu chính ô "Hunt" bài một (cú bắt chuột ban đêm). Cò: gợi `fact` ô "Food from animals" bài hai (cò lội ruộng tìm ếch).
+> Ở chế độ từng giỏ một: lá cải, cỏ không bao giờ sai (giỏ đầu); châu chấu, chuột sai được ở giỏ "Plants"; cú, cò ở giỏ "Plants" hay "Eats plants". Vẫn viết đủ sáu câu (luật `sort_feedback_required`). Thẻ chim sẻ (29/11 sáng) bỏ 29/11 tối.
 
 ## Quiz
 
-> Sáu câu, dễ tới khó. DOK từ q1 tới q6: 1, 1, 1, 2, 2, 2. Ba format: `single_choice` (q1, q3, q4; ba lựa chọn), `true_false` (q2, q6), `order_sequence` (q5, ba thẻ).
+> Sáu câu, dễ tới khó. DOK từ q1 tới q6: 1, 1, 1, 2, 2, 2. Ba format: `single_choice` (q1, q2, q4; ba lựa chọn), `true_false` (q3, q6), `order_sequence` (q5, ba thẻ). *(q3 đổi SC → TF 29/11 tối, SK-081; q2 đổi TF → SC 29/11 tối, E2.)*
 
 ### q1
 id: a604a726-29f9-4f7c-b577-44e9efdc280a
@@ -382,70 +392,70 @@ image.alt.vi: Lá cải xanh
 
 ### q2
 id: ed693420-24b5-49b9-bf7a-87610f41d050
-format: true_false
-version: 1
-dok: 1
-prompt.en: A frog is food for an egret.
-prompt.vi: Ếch là thức ăn của cò.
-image.brief: Dùng lại hình `tray_egret` ở bài `ho-hap/vi-sao-ta-phai-tho`. Từ khoá tìm ảnh (EN): white egret flying over grass
-image.alt.en: An egret flying over the grass
-image.alt.vi: Con cò bay trên bãi cỏ
-answer: true
-hint.en: What does an egret catch?
-hint.vi: Em nghĩ xem cò hay bắt con gì?
-explanation_correct.en: Yes! Egrets catch frogs in the rice field.
-explanation_correct.vi: Đúng rồi! Cò bắt ếch ngoài ruộng lúa.
-explanation_wrong.en: This is true. Egrets eat frogs.
-explanation_wrong.vi: Câu này đúng. Cò ăn ếch.
-feedback_false.en: An egret catches frogs with its long beak.
-feedback_false.vi: Cò bắt ếch bằng cái mỏ dài.
-> Ếch có mặt ở một chuỗi khác (ếch là thức ăn của cò), chuẩn bị câu q6: một con vật ở nhiều chuỗi. Bé đã nghe "cò ăn ếch" ở bài hai (từ SK-070 lô 2: `fact` ô "Food from animals" "Egrets wade in fields to eat frogs."; ví dụ không còn được đọc).
-
-### q3
-id: 77eecd2e-dbb3-4423-a269-da4616a2d547
 format: single_choice
 version: 1
 dok: 1
-prompt.en: Which one eats rice, like a mouse?
-prompt.vi: Con nào ăn lúa giống con chuột?
-image.brief: Dùng lại hình `q3` ở bài `ho-hap/vi-sao-ta-phai-tho`. Từ khoá tìm ảnh (EN): village house yard Vietnam morning
-image.alt.en: A yard in a village
-image.alt.vi: Sân nhà ở làng quê
-hint.en: Remember the Food for many picture.
-hint.vi: Em nhớ lại ô Thức ăn của nhiều con nhé.
-explanation_correct.en: Yes! Sparrows peck rice grains in the field.
-explanation_correct.vi: Đúng rồi! Chim sẻ mổ thóc ngoài đồng.
-explanation_wrong.en: The answer is the sparrow. It eats rice.
-explanation_wrong.vi: Đáp án là chim sẻ. Chim sẻ ăn thóc.
-> Ba lựa chọn đều là chim, đều bé đã gặp ở phần Chơi; bé phải nghĩ con đó ăn gì, không chọn theo dáng. Ảnh chim sẻ đậu trên cành, không phải ảnh mổ thóc (bằng chứng).
+prompt.en: A grasshopper eats grass. Who eats the same?
+prompt.vi: Châu chấu ăn cỏ. Con nào cũng ăn cỏ giống vậy?
+image.brief: Dùng lại hình `explore_insects` ở bài `goi-ten-va-nhom-dong-vat/con-trung-va-con-vat-nhieu-chan`. Từ khoá tìm ảnh (EN): grasshopper on leaf side view
+image.alt.en: A grasshopper on a leaf
+image.alt.vi: Con châu chấu trên lá
+hint.en: Which one grazes in the field?
+hint.vi: Con nào gặm cỏ ngoài đồng?
+explanation_correct.en: Yes! Buffaloes and grasshoppers both eat grass.
+explanation_correct.vi: Đúng rồi! Trâu và châu chấu đều ăn cỏ.
+explanation_wrong.en: The answer is the buffalo. It eats grass, too.
+explanation_wrong.vi: Đáp án là con trâu. Trâu cũng ăn cỏ.
+> E2 (content-editor 29/11 tối, nháp AI; SK-082 danh sách E2 #3 bài 4 · q2): câu cũ "A frog is food for an egret." (`true_false`; ý của bài hai, không gắn ý nào của bài này) đổi sang ý ba (so sánh: tìm chỗ giống nhau), đưa từ core `same` vào câu hỏi. Giữ ô q2, DOK 1; format đổi `true_false` → `single_choice` theo danh sách E2 (không đụng câu 5 Lộ trình). Dãy bài này thành SC · SC · TF · SC · OS · TF, khác bài ba (SC · TF · SC · SC · OS · TF). Ba lựa chọn: trâu (lựa chọn sai câu q4: hai lần trong lượt, hai điều khác nhau), ếch (lựa chọn sai câu q1: như trên), cò (ảnh câu cũ). Hình câu hỏi là châu chấu (vật được nói tới), app Explorer ẩn khi mọi lựa chọn có hình. Ý "ếch là thức ăn của cò" còn ở `feedback` thẻ cò của Chơi và `fact` bài hai. Đổi cả câu; mọi chữ cần clip mới.
 
-#### option q3_owl
-correct: false
-feedback.en: An owl eats mice, not rice.
-feedback.vi: Cú ăn chuột, không ăn lúa.
-label.en: owl
-label.vi: con cú
-image.brief: Dùng lại hình `explore_hunt` ở bài `chuoi-thuc-an/con-vat-kiem-an-the-nao`. Từ khoá tìm ảnh (EN): owl perched branch wild
-image.alt.en: An owl on a branch
-image.alt.vi: Con cú đậu trên cành
+#### option q2_buffalo
+correct: true
+label.en: buffalo
+label.vi: con trâu
+image.brief: Dùng lại hình `w1_buffalo` ở bài `khung-long/trai-dat-rat-lau-ve-truoc`. Từ khoá tìm ảnh (EN): water buffalo drinking stream horns
+image.alt.en: A water buffalo
+image.alt.vi: Con trâu
 
-#### option q3_egret
+#### option q2_frog
 correct: false
-feedback.en: An egret eats fish and frogs.
-feedback.vi: Cò ăn cá và ếch nhái.
+feedback.en: A frog eats insects, like grasshoppers.
+feedback.vi: Ếch ăn côn trùng, như châu chấu.
+label.en: frog
+label.vi: con ếch
+image.brief: Dùng lại hình `q4_frog` ở bài `khung-long/khung-long-la-gi`. Từ khoá tìm ảnh (EN): rice field frog Hoplobatrachus front view
+image.alt.en: A frog seen from the front
+image.alt.vi: Con ếch nhìn từ phía trước
+
+#### option q2_egret
+correct: false
+feedback.en: An egret eats frogs and fish.
+feedback.vi: Cò ăn ếch và cá.
 label.en: egret
 label.vi: con cò
 image.brief: Dùng lại hình `tray_egret` ở bài `ho-hap/vi-sao-ta-phai-tho`. Từ khoá tìm ảnh (EN): white egret flying over grass
 image.alt.en: An egret flying over the grass
 image.alt.vi: Con cò bay trên bãi cỏ
 
-#### option q3_sparrow
-correct: true
-label.en: sparrow
-label.vi: chim sẻ
+### q3
+id: 77eecd2e-dbb3-4423-a269-da4616a2d547
+format: true_false
+version: 1
+dok: 1
+prompt.en: A sparrow eats rice, like a mouse.
+prompt.vi: Chim sẻ ăn lúa, giống con chuột.
 image.brief: Dùng lại hình `tray_sparrow` ở bài `ho-hap/vi-sao-ta-phai-tho`. Từ khoá tìm ảnh (EN): Eurasian tree sparrow perched branch
 image.alt.en: A sparrow on a branch
 image.alt.vi: Chim sẻ đậu trên cành
+answer: true
+hint.en: Remember the Food for many picture.
+hint.vi: Em nhớ lại ô Thức ăn của nhiều con nhé.
+explanation_correct.en: Yes! Sparrows peck rice grains in the field.
+explanation_correct.vi: Đúng rồi! Chim sẻ mổ thóc ngoài đồng.
+explanation_wrong.en: This is true. Sparrows eat rice, too.
+explanation_wrong.vi: Câu này đúng. Chim sẻ cũng ăn lúa.
+feedback_false.en: Sparrows come in big groups to eat rice.
+feedback_false.vi: Chim sẻ kéo đến thành đàn đông để ăn lúa.
+> SK-081 (29/11 tối, nháp AI): đổi `single_choice` (ba con chim: cú, cò, chim sẻ) → `true_false`, cùng ý, cùng vai (Hiểu, DOK 1), để dãy sáu format khác bài ba (trước đây cả hai bài là SC · TF · SC · SC · OS · TF; `topic_quiz_same_sequence`). Câu khẳng định, đáp án Đúng (bài có q2 Đúng, q6 Sai). Ảnh chim sẻ đậu trên cành, không phải ảnh mổ thóc (bằng chứng). `feedback_false` là `fact` ô "Food for many". Chữ mới **cần clip**: `prompt`, `explanation_wrong`, `feedback_false` (EN, VI).
 
 ### q4
 id: dbede660-be63-4417-a723-32aac47992f4
@@ -511,8 +521,8 @@ explanation_correct.vi: Đúng rồi! Gà ăn cả thóc lẫn châu chấu.
 explanation_wrong.en: The order is rice, grasshopper, hen.
 explanation_wrong.vi: Thứ tự là cây lúa, châu chấu, con gà mái.
 > DOK 2: chuỗi mới có châu chấu ở giữa và gà ở cuối (bài ba q5 là lúa, châu chấu, ếch), để bé thấy cùng một con châu chấu ở chuỗi khác. Gà cũng ăn lúa, nhưng gà không là thức ăn của châu chấu, nên chỉ có một thứ tự đúng. Thẻ trong file không theo thứ tự đúng.
-> Rà chữ tester 14/11 (N3): phần Chơi ngay trước vừa xếp gà vào nhóm "ăn lúa", nên lúa → gà là đường nghĩ hợp lý mà sai. Sửa cả hai chỗ: `hint` chỉ vào mắt xích gây lẫn ("Con nào ăn châu chấu?"), `explanation_correct` nói gà ăn cả thóc lẫn châu chấu, gỡ chỗ bé thấy mâu thuẫn.
-> [CẦN KIỂM] Gà bắt châu chấu để ăn (biên tập chắc).
+> Rà chữ tester 14/11 (N3): phần Chơi ngay trước vừa xếp gà vào nhóm "ăn lúa", nên lúa → gà là đường nghĩ hợp lý mà sai. Sửa cả hai chỗ: `hint` chỉ vào mắt xích gây lẫn ("Con nào ăn châu chấu?"), `explanation_correct` nói gà ăn cả thóc lẫn châu chấu, gỡ chỗ bé thấy mâu thuẫn. (SK-071 bước 2, 29/11: thẻ gà bỏ khỏi Chơi; bé vẫn vừa xếp châu chấu vào giỏ "Eats rice", và gà ăn thóc là hiểu biết đời thường, nên `hint` và giải thích vẫn cần, giữ nguyên.)
+> Đã kiểm E2 (kiến thức phổ thông): Gà bắt châu chấu để ăn (biên tập chắc).
 
 #### item q5_grasshopper
 label.en: grasshopper
@@ -555,7 +565,7 @@ explanation_wrong.en: This is false. Frogs eat many insects.
 explanation_wrong.vi: Câu này sai. Ếch ăn nhiều loại côn trùng.
 feedback_true.en: A frog eats flies and worms, too.
 feedback_true.vi: Ếch còn ăn cả ruồi và giun.
-> Câu misconception (`chain_shows_all_food`), bằng hình: hình chuỗi chỉ có châu chấu là thức ăn của ếch. Bé còn nghĩ "chuỗi cho thấy hết mọi thứ con vật ăn" sẽ chạm gật đầu.
+> Câu misconception (`chain_shows_all_food`), bằng hình: hình chuỗi chỉ có châu chấu là thức ăn của ếch. Bé còn nghĩ "chuỗi cho thấy hết mọi thứ con vật ăn" sẽ chạm ngón cái lên.
 > DOK 2: suy ra từ ô "Eats many foods" (câu chính "many kinds of insects"; từ SK-070 lô 2 ví dụ bốn "one chain shows just one food" không còn được đọc) rằng hình chuỗi chỉ là một phần. "Only" là câu khẳng định, không phải phủ định; nghe thử giọng VI nhấn chữ "chỉ".
 > Hình gốc là hình ghép nên không có dòng từ khoá để chép. Đáp án Sai: giải thích khi đúng không mở đầu bằng "Yes!".
 
@@ -633,16 +643,30 @@ image.alt.vi: Con cò bên cạnh con trâu
 - **Hình ghép (hai):** hai hàng thẳng cột, mỗi hàng là một chuỗi ba món; hàng trên dùng lại nguyên hình ghép đã có (`explore_chain` bài hai, `explore_whole` bài ba). Không đánh dấu chỗ giống, chỗ khác (bé tự tìm).
 - **q1, q3, q4:** ba lựa chọn cùng cỡ vật trong khung 5:2; q3 ba con chim cùng kiểu chụp (đậu hoặc bay, nền thật). Chim sẻ dùng ảnh đậu trên cành, không dùng ảnh mổ thóc.
 - **q5 (`order_sequence`):** lúa, châu chấu, gà mái cắt vuông, cùng cỡ.
-- **Kệ Chơi:** bảy món đều là ảnh đã có; chim sẻ dùng ảnh đậu trên cành.
-- **Màu:** Học: cùng bắt đầu từ cây `gi_dong`, thức ăn của nhiều con `vang_hoe`, ăn nhiều thứ `cham`, so sánh `nau_dat`. Chơi: côn trùng `vang_hoe`, động vật có vú `nau_dat`, chim `cham`, chỉ ăn thịt `do_son`.
+- **Màu:** Học: cùng bắt đầu từ cây `gi_dong`, thức ăn của nhiều con `vang_hoe`, ăn nhiều thứ `cham`, so sánh `nau_dat`. Giỏ: ăn lúa `vang_hoe`, chỉ ăn thịt `cham` (cùng màu hai ô Học "Food for many", "Eats many foods").
+- **Màn giỏ (SK-071 bước 2):** năm thẻ đều là ảnh đã có; chim sẻ dùng ảnh đậu trên cành. Hai ảnh giỏ không có con nào của thẻ: "Eats rice" là ruộng lúa nghiêng theo gió (cùng ảnh `q3` bài một, `q5` bài hai; thẻ: châu chấu, chuột, chim sẻ); "Eats only meat" là ếch nhìn thẳng của ô Học "Eats many foods" (thẻ: cú, cò). Ảnh giỏ khung gần 4:3 (~93×74); ruộng lúa phải thấy rõ là lúa ở cỡ nhỏ. Không ảnh mới. Mục ảnh mới designer thêm: `tray.tray_eats_rice` (chép mục `q5` của `chuoi-thuc-an-la-gi`, hay `same_as` tới đó), `tray.tray_meat` (`same_as` ô Học `explore_many_foods`). Bỏ `tray.tray_hen`, `tray.tray_duck` của bài này nếu không chỗ nào khác trỏ tới.
+- **Màn giỏ SK-081 (29/11 tối, bài ráp hình lớn), không ảnh mới:** giỏ "Plants" (ruộng lúa `ho-hap` `w1`, khoá mục đổi `tray.tray_eats_rice` → `tray.tray_plants`), "Eats plants" (trâu gặm cỏ `explore_graze` của bài một, mục mới `tray.tray_eats_plants`), "Eats animals" (ếch, mục `tray.tray_meat` giữ); thẻ mới `tray.tray_cabbage` (dùng lại `tray_cabbage` bài hai), `tray.tray_grass` (dùng lại `q4_grass` của *Gọi tên và nhóm động vật* bài một), crop gần 4:3 như các thẻ khác; bỏ `tray.tray_sparrow`. Câu q3 nay là `true_false` với hình chim sẻ (khung 4:3; mục `q3.q3` mới, bỏ ba mục lựa chọn `q3.q3_owl`, `q3.q3_egret`, `q3.q3_sparrow`). Bảng dưới là trước 29/11 tối: `tray_egret` còn hai chỗ (thẻ, q2), `explore_hunt` còn bốn (thẻ, w1_owl, w3, từ `compare`), `tray_sparrow` hai (q1_sparrow, q3).
+- **Số chỗ dùng mỗi ảnh trong bài** (luật 7 tối đa ba chỗ), các ảnh của màn giỏ; chốt sau khi phiên chính chạy `images check`:
+
+  | Ảnh (gốc) | Chỗ dùng trong bài | Số chỗ |
+  | --- | --- | --- |
+  | `ho-hap/w1` ruộng lúa | giỏ "Eats rice" | 1 |
+  | `q4_frog` ếch nhìn thẳng | ô Học "Eats many foods", q1_frog, giỏ "Eats only meat" | 3 |
+  | `explore_start` bông lúa (không dùng ở giỏ) | w1_rice, ô Học "Food for many", q5_rice, từ `same` (cộng hình ghép) | 4 (quá luật 7 từ trước; SK-077) |
+  | `explore_hunt` cú | thẻ, w1_owl, w3, q3_owl, từ `compare` (cộng hình ghép) | 5 (quá luật 7 từ trước; SK-077) |
+  | `tray_egret` cò | thẻ, q2, q3_egret | 3 |
+  | `tray_sparrow` chim sẻ | thẻ, q1_sparrow, q3_sparrow (cộng hình ghép) | 3 |
+  | `w2` chuột | thẻ, từ `both` (cộng hình ghép) | 2 |
+  | `explore_insects` châu chấu | thẻ, w2, q4_grasshopper, q5_grasshopper | 4 (quá luật 7 từ trước; SK-077) |
+  | `w3_hen` gà mái | q5_hen (thẻ gà bỏ) | 1 |
 
 ## Ghi chú cho dev
 
 - **Block và format:**
   - Học: `explore_groups` (bốn nhóm), `word_list` (compare, same, different).
-  - Chơi: `build_tray`: ba chỗ, ba nhóm `required`, một nhóm `limit`, bảy món.
+  - Chơi: `sort_into_groups` (SK-081, 29/11 tối, bài ráp hình lớn): ba giỏ (`tray_plants`, `tray_eats_plants`, `tray_meat`, theo thứ tự mở), sáu thẻ (hai, hai, hai), không món bẫy; `thinking_tool: cluster` ở frontmatter.
   - Khởi động: `single_choice` (w1, hai lựa chọn, ôn bài ba), `true_false` (w2 Đúng, ôn bài hai; w3 Sai, ôn chủ đề số một bài sáu).
-  - Quiz: `single_choice` (q1, q3, q4), `true_false` (q2 Đúng, q6 Sai), `order_sequence` (q5). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`chain_shows_all_food`).
+  - Quiz: `single_choice` (q1, q4), `true_false` (q2 Đúng, q3 Đúng, q6 Sai), `order_sequence` (q5). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`chain_shows_all_food`).
 - **Vị trí đáp án đúng:** hết hiệu lực 15/11 (SK-047, app xáo lựa chọn và thẻ xếp thứ tự). q5 thứ tự đúng: lúa, châu chấu, gà mái.
-- **Màn Chơi, ví dụ để kiểm (`fill_no_limit`, SK-072):** Con châu chấu, Con chuột, Con vịt → `balanced`; Con gà mái, Chim sẻ, Con vịt → `balanced` (không cần đủ ba nhóm); Con chuột, Chim sẻ → `start`; kéo Con cú hay Con cò vào khay → bị từ chối, đọc `has_limited`, khay không đổi.
-- **Từ EN có thể ngoài Starters/Movers:** compare, different, egret, grasshopper, insect, mammal, peck, grains.
+- **Màn Chơi, ví dụ để kiểm (`sort_into_groups`, từng giỏ một):** mở màn → `start`, giỏ "Plants" mở; chạm Con cú → thẻ về kệ, đọc `feedback` ("What does it catch at night?"); chạm Lá cải, Cỏ → giỏ đóng, giỏ "Eats plants" mở; chạm Con cò → về kệ; chạm Con châu chấu, Con chuột → giỏ "Eats animals" mở; chạm Con cú, Con cò → `done` và mũi tên sang Quiz.
+- **Từ EN có thể ngoài Starters/Movers:** compare, different, egret, grasshopper, insect, mammal, peck, grains, munch, nibble.

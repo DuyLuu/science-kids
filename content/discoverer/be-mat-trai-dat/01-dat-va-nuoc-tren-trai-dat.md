@@ -143,7 +143,7 @@ examples.3.en: forest
 examples.3.vi: rừng
 examples.4.en: island
 examples.4.vi: đảo
-> "Đảo" để ở nhóm đất có chủ ý: phần Chơi (hòn đảo là bẫy) và câu q3 kiểm lại ý này.
+> "Đảo" để ở nhóm đất có chủ ý: câu q3 kiểm lại ý này (SK-079: phần Chơi thôi có món bẫy hòn đảo; thẻ vịnh Hạ Long ở giỏ Biển cho thấy nước quanh đảo là biển).
 
 #### group explore_water
 label.en: Water
@@ -187,129 +187,96 @@ term_keys: land, surface, globe, model
 
 ## Chơi
 
-> Bé chọn hình từ kệ vào khay ba chỗ. Khay đạt khi có đủ ba nơi có nước (một biển, một sông hoặc suối, một hồ hoặc ao) và không có nơi nào là đất. Chạm hình trong khay để bỏ ra.
-> Trò chơi dùng ngay phần Học: phân biệt phần đất với phần nước. Có hai nơi mới chưa gặp ở phần Học (suối, ao), bé tự xếp vào nhóm. Hòn đảo là bẫy có chủ ý: có nước bao quanh nhưng vẫn là đất.
-> Vì sao là `build_tray`: ở phần Chơi, schema v1 và app 0.1.0 chỉ có block này. Chữ giao diện màn Chơi đã đổi sang chữ chung (ios-dev 9/11, xem Ghi chú cho dev).
-> Thứ tự nhắc khi thiếu nhóm theo thứ tự các `#### group`: biển, sông, hồ.
+> Xếp vào ba giỏ cùng lúc (`sort_into_groups`, SK-079, 29/11, nháp AI; thay khay `build_tray` đã bỏ ở SK-078). Ba giỏ là ba loại nơi có nước, ảnh giỏ là biển, sông, hồ (ba ảnh trước là món khay). Bé xếp bốn nơi mới vào giỏ: biển khơi và vịnh Hạ Long vào giỏ Biển, con suối vào giỏ Sông và suối, cái ao vào giỏ Hồ và ao. Thẻ sai không vào giỏ; xếp hết bốn thẻ là xong.
+> Trò chơi giữ ý của khay cũ: suối, ao chưa gặp ở phần Học, bé tự nối với sông, hồ. Thẻ vịnh Hạ Long cho bé thấy nước quanh các hòn đảo vẫn là biển (nối thẻ thưởng: "Each one has sea all around it.").
+> **Bỏ ba món bẫy** (hòn đảo, ngọn núi, khu rừng; nhóm `limit` "No land"), theo luật giỏ: không món bẫy, không nhóm `limit` (SK-071 Quyết định 2, SK-079 mục B). Ý phân biệt đất và nước của bẫy cũ đã có ở Quiz: câu q1 (nơi nào là đất, đáp án ngọn núi), câu q3 (đáp án hòn đảo: có nước bao quanh nhưng là đất). Không đề xuất câu mới. Brief gốc của ngọn núi, hòn đảo chuyển xuống `q1_mountain`, `q3_island` (chỉ đổi chỗ để brief; ảnh, nhãn, chữ không đổi). Khu rừng không còn chỗ nào trong bài.
+> **Lệch bảng rà (PM chốt qua đêm, Duy xem lại):** bảng rà đề xuất giỏ 1·2·2 và thêm một thẻ biển. Bài này còn **bốn thẻ (2·1·1)**. Lý do: ô Học không có ảnh riêng cho biển, sông, hồ (ô Phần nước là sông đổ ra biển, giỏ nào cũng hợp được), nên ảnh biển, sông, hồ của khay cũ làm ảnh giỏ (luật "ảnh giỏ không trùng ảnh thẻ"). Hai thẻ biển mới dùng lại ảnh có sẵn: biển khơi (`q5_east_sea` của bài hai) và vịnh Hạ Long (thẻ thưởng bài này). Không cần ảnh mới.
+> Khoá giỏ đặt trùng khoá món cũ (`tray_sea`, `tray_river`, `tray_lake`), để các câu "Dùng lại hình `tray_sea`" trong bài và ở bài khác vẫn trỏ đúng ảnh.
 
 ### tray
 id: 6eb17b58-9826-481f-9436-ed5c4d0636dc
-type: build_tray
+type: sort_into_groups
 version: 1
-prompt.en: Find the places with water
-prompt.vi: Tìm những nơi có nước
-capacity: 3
-success_when: all_required_and_no_limit
-messages.start.en: Find a sea, a river and a lake. Water covers most of Earth.
-messages.start.vi: Em tìm biển, sông và hồ nhé. Nước phủ phần lớn Trái Đất.
-> SK-044 (14/11, A2): đảo thứ tự hai câu. Bong bóng chỉ in câu đầu, nên câu đầu phải là việc bé cần làm; câu ôn ý ba thành câu chỉ đọc.
-messages.full.en: No more room! Tap one to take it off.
-messages.full.vi: Hết chỗ rồi! Em chạm vào để bỏ ra nhé.
-> Rà chữ 9/11: "tap one", "chạm vào để bỏ ra" như nhãn của app (ios-dev 9/11). Thứ đã chọn hiện bằng chấm màu và tên, không có hình.
-> Lời nhắn không gọi tên vật chứa ("tray", "mâm", "khay"), để vẫn đúng khi app đổi chữ giao diện màn Chơi.
-messages.balanced.en: Great! Seas, rivers and lakes all hold water.
-messages.balanced.vi: Tuyệt! Biển, sông và hồ đều chứa nước.
-messages.has_limited.en: That is land, not water.
-messages.has_limited.vi: Đó là đất, không phải nước.
-> SK-072 (25/11): bỏ vế "Tap it to take it off." · "Em chạm vào để bỏ ra nhé." Món sai giờ không vào khay, nên không có gì để bỏ ra. Sinh lại hai clip.
-> Một lời nhắn chung cho mọi hình thuộc nhóm đất. Riêng hòn đảo, câu q3 giải thích thêm ("có nước bao quanh nhưng vẫn là đất").
-messages.missing.tray_seas.en: You still need a sea.
-messages.missing.tray_seas.vi: Em còn thiếu biển.
-messages.missing.tray_rivers.en: You still need a river or a stream.
-messages.missing.tray_rivers.vi: Em còn thiếu sông hoặc suối.
-messages.missing.tray_lakes.en: You still need a lake or a pond.
-messages.missing.tray_lakes.vi: Em còn thiếu hồ hoặc ao.
-> Lời nhắn thiếu nhóm không dùng "Add/Thêm", vì khay ba chỗ có thể đã đầy khi còn thiếu nhóm (như bài hai của *Ăn uống lành mạnh*).
+prompt.en: Sort the places with water.
+prompt.vi: Em xếp những nơi có nước vào đúng giỏ nhé.
+messages.start.en: Which basket fits each place? Water covers most of Earth.
+messages.start.vi: Mỗi nơi hợp với giỏ nào? Nước phủ phần lớn Trái Đất.
+messages.done.en: Great! Seas, rivers and lakes all hold water.
+messages.done.vi: Tuyệt! Biển, sông và hồ đều chứa nước.
+> `prompt` năm từ, `start` hai câu năm từ. Câu đầu là việc bé cần làm, câu hai ôn ý chính ba (như SK-044 đã đảo). `done` giữ chữ `balanced` của khay cũ (clip có sẵn, chỉ đổi khoá). **Chạy `tts`** cho `prompt`, `start`.
+> Bỏ `capacity`, `success_when`, `messages.full`, `messages.has_limited`, `messages.missing.*`.
 
-#### group tray_seas
+#### group tray_sea
 label.en: Sea
 label.vi: Biển
 color: cham
-role: required
-
-#### group tray_rivers
-label.en: Rivers and streams
-label.vi: Sông và suối
-color: gi_dong
-role: required
-
-#### group tray_lakes
-label.en: Lakes and ponds
-label.vi: Hồ và ao
-color: vang_hoe
-role: required
-> Ba nhóm nước cần ba màu khác nhau để bé phân biệt chip, nên nhóm hồ mượn `vang_hoe`. Đề xuất designer làm token màu nước (xem Ghi chú cho hoạ sĩ).
-
-#### group tray_land
-label.en: No land
-label.vi: Không chọn đất
-color: nau_dat
-role: limit
-
-#### item tray_island
-label.en: Island
-label.vi: Hòn đảo
-group: tray_land
-image.brief: [ảnh] Một hòn đảo nhỏ có cây xanh (dừa hoặc cây rừng) giữa biển xanh, chụp từ xa hoặc từ trên cao; thấy rõ nước bao quanh cả bốn phía; không có nhà lớn, người hay chữ; ưu tiên đảo gần bờ Việt Nam. Từ khoá tìm ảnh (EN): island small sea aerial
-image.alt.en: A small island in the sea
-image.alt.vi: Hòn đảo nhỏ giữa biển
-
-#### item tray_river
-label.en: River
-label.vi: Dòng sông
-group: tray_rivers
-image.brief: [ảnh] Một dòng sông rộng uốn qua cánh đồng hoặc làng quê Việt Nam, có một con đò hoặc thuyền nhỏ, thấy cả hai bờ; người trên thuyền ở xa, không nhận ra mặt; không có chữ. Từ khoá tìm ảnh (EN): river boat countryside Vietnam
-image.alt.en: A river with a small boat
-image.alt.vi: Dòng sông có con đò nhỏ
-
-#### item tray_mountain
-label.en: Mountain
-label.vi: Ngọn núi
-group: tray_land
-image.brief: [ảnh] Một ngọn núi phủ cây xanh, mây trắng quanh đỉnh, chụp từ xa; không thấy sông, suối, thác hay hồ; không có người hay chữ. Từ khoá tìm ảnh (EN): mountain green clouds peak
-image.alt.en: A green mountain
-image.alt.vi: Ngọn núi xanh
-
-#### item tray_pond
-label.en: Pond
-label.vi: Cái ao
-group: tray_lakes
-image.brief: [ảnh] Một cái ao nhỏ ở làng quê, mặt nước có lá sen hoặc bèo, thấy bờ ao bao quanh và thấy hết cái ao; nhỏ rõ ràng so với hồ của món `tray_lake`; có ếch thì tốt, không bắt buộc; không có người hay chữ. Từ khoá tìm ảnh (EN): pond village lotus leaves
-image.alt.en: A small pond with lotus leaves
-image.alt.vi: Cái ao nhỏ có lá sen
-> SK-033 (9/11): alt cũ "A small pond with a frog" đổi theo ảnh thật: ảnh thấy hết cái ao thì con ếch quá nhỏ hoặc không có. Câu q4 cần thấy hết ao để so độ rộng với hồ và biển.
-
-#### item tray_sea
-label.en: Sea
-label.vi: Biển
-group: tray_seas
 image.brief: [ảnh] Biển xanh rộng tới chân trời, có sóng trắng, một chiếc thuyền đánh cá nhỏ ở xa; không thấy bờ bên kia, không thấy đảo; không đọc được số hay tên thuyền, không có cờ, người hay chữ. Từ khoá tìm ảnh (EN): sea horizon fishing boat
 image.alt.en: The wide blue sea
 image.alt.vi: Biển xanh rộng
 
-#### item tray_forest
-label.en: Forest
-label.vi: Khu rừng
-group: tray_land
-image.brief: [ảnh] Một khu rừng cây xanh rậm chụp từ trên đồi hoặc từ trên cao, tán cây gần kín khung hình; không thấy suối, sông hay hồ; không có người hay chữ. Từ khoá tìm ảnh (EN): forest green canopy aerial
-image.alt.en: A green forest
-image.alt.vi: Khu rừng xanh
+#### group tray_river
+label.en: Rivers and streams
+label.vi: Sông và suối
+color: gi_dong
+image.brief: [ảnh] Một dòng sông rộng uốn qua cánh đồng hoặc làng quê Việt Nam, có một con đò hoặc thuyền nhỏ, thấy cả hai bờ; người trên thuyền ở xa, không nhận ra mặt; không có chữ. Từ khoá tìm ảnh (EN): river boat countryside Vietnam
+image.alt.en: A river with a small boat
+image.alt.vi: Dòng sông có con đò nhỏ
 
-#### item tray_lake
-label.en: Lake
-label.vi: Hồ nước
-group: tray_lakes
+#### group tray_lake
+label.en: Lakes and ponds
+label.vi: Hồ và ao
+color: vang_hoe
 image.brief: [ảnh] Một hồ nước rộng, mặt nước phẳng lặng, hàng cây trên bờ, thấy bờ bên kia; rộng rõ ràng hơn cái ao, nhỏ hơn biển; không chọn hồ có công trình nổi tiếng (ví dụ hồ Hoàn Kiếm có tháp Rùa); không có người hay chữ. Từ khoá tìm ảnh (EN): lake calm trees shore
 image.alt.en: A calm lake with trees
 image.alt.vi: Hồ nước có hàng cây
+> Ba nhóm nước cần ba màu khác nhau, nên giỏ hồ mượn `vang_hoe`. Tên giỏ giữ như nhóm khay cũ ("Rivers and streams" mười tám ký tự).
+
+#### item tray_east_sea
+label.en: Water to the sky
+label.vi: Nước tới chân trời
+group: tray_sea
+image.brief: Dùng lại hình `q5_east_sea` ở bài `be-mat-trai-dat/cac-chau-luc-va-dai-duong`. Từ khoá tìm ảnh (EN): sea open horizon Vietnam
+image.alt.en: The East Sea
+image.alt.vi: Biển Đông
+feedback.en: Can you see land on the other side?
+feedback.vi: Em có thấy bờ đất ở phía bên kia không?
+> Thẻ mới (SK-079). Nhãn "Open sea" · "Biển khơi" tả hình, không gọi tên vùng biển; câu q5 bài hai mới hỏi tên Biển Đông.
+> **Sửa 29/11 chiều** (tester SK-079 "Nội dung lô giỏ Discoverer": 3/4 nhãn thẻ của bài tự lộ giỏ, bé đọc là xong). Nhãn cũ "Open sea" · "Biển khơi" chứa "sea" · "biển" của giỏ "Sea" · "Biển". Nhãn mới "Water to the sky" · "Nước tới chân trời" tả điều thấy trong ảnh (nước trải tới chân trời, không thấy bờ), không có chữ của tên giỏ nào; khớp `feedback` (bờ bên kia). Cần sinh lại clip nhãn EN và VI.
+
+#### item tray_ha_long
+label.en: Ha Long Bay
+label.vi: Vịnh Hạ Long
+group: tray_sea
+image.brief: Dùng lại hình `ha_long`. Từ khoá tìm ảnh (EN): Ha Long Bay aerial islands
+image.alt.en: Islands in Ha Long Bay
+image.alt.vi: Các hòn đảo ở vịnh Hạ Long
+feedback.en: Look at the water around the islands. What is it?
+feedback.vi: Em nhìn phần nước quanh các hòn đảo. Đó là gì?
+> Thẻ mới (SK-079). Vịnh là một phần của biển [CẦN KIỂM: cách nói cho trẻ "vịnh là phần biển ăn vào đất liền"]. Thẻ có nhiều đảo, nhưng bé xếp phần nước, không xếp đảo: giữ ý câu q3 (đảo là đất có nước bao quanh).
+
+#### item tray_pond
+label.en: Water with lotus leaves
+label.vi: Mặt nước có lá sen
+group: tray_lake
+image.brief: [ảnh] Một cái ao nhỏ ở làng quê, mặt nước có lá sen hoặc bèo, thấy bờ ao bao quanh và thấy hết cái ao; nhỏ rõ ràng so với hồ của giỏ `tray_lake`; có ếch thì tốt, không bắt buộc; không có người hay chữ. Từ khoá tìm ảnh (EN): pond village lotus leaves
+image.alt.en: A small pond with lotus leaves
+image.alt.vi: Cái ao nhỏ có lá sen
+feedback.en: Can you walk all the way around it?
+feedback.vi: Em có đi bộ quanh nó một vòng được không?
+> **Sửa 29/11 chiều** (tester SK-079): nhãn cũ "Pond" · "Cái ao" là đúng chữ "ponds" · "ao" của tên giỏ "Lakes and ponds" · "Hồ và ao". Nhãn mới "Water with lotus leaves" · "Mặt nước có lá sen" tả điều thấy trong ảnh, không gọi tên loại nơi; bé phải nhìn bờ bao quanh (theo `feedback` "Can you walk all the way around it?") mới biết vào giỏ hồ và ao. Cần sinh lại clip nhãn EN và VI.
+> SK-033 (9/11): alt cũ "A small pond with a frog" đổi theo ảnh thật: ảnh thấy hết cái ao thì con ếch quá nhỏ hoặc không có. Câu q4 cần thấy hết ao để so độ rộng với hồ và biển.
 
 #### item tray_stream
-label.en: Stream
-label.vi: Con suối
-group: tray_rivers
+label.en: Water between rocks
+label.vi: Nước giữa những hòn đá
+group: tray_river
 image.brief: [ảnh] Một con suối nhỏ, hẹp, nước trong chảy qua những hòn đá giữa hai bờ cỏ hoặc cây; không có thác lớn; không có người hay chữ. Từ khoá tìm ảnh (EN): stream small rocks clear water
 image.alt.en: A small stream over rocks
 image.alt.vi: Con suối nhỏ chảy qua đá
+feedback.en: Is this water still, or flowing along?
+feedback.vi: Nước ở đây đứng yên, hay đang chảy?
+> **Sửa 29/11 chiều** (tester SK-079): nhãn cũ "Stream" · "Con suối" là đúng chữ "streams" · "suối" của tên giỏ "Rivers and streams" · "Sông và suối". Nhãn mới "Water between rocks" · "Nước giữa những hòn đá" tả ảnh, không nói "chảy" (để `feedback` "still, or flowing along?" vẫn là chỗ bé phải nghĩ). Thẻ "Ha Long Bay" · "Vịnh Hạ Long" giữ (tên riêng, không chứa chữ của tên giỏ). Cần sinh lại clip nhãn EN và VI.
+> `feedback` bốn thẻ bảy tới mười từ EN, hỏi điều nhìn thấy được (thấy bờ bên kia không, nước chảy hay đứng yên, đi quanh được không), không gọi tên giỏ.
 
 ## Quiz
 
@@ -355,7 +322,7 @@ image.alt.vi: Hồ nước có hàng cây
 correct: true
 label.en: mountain
 label.vi: ngọn núi
-image.brief: Dùng lại hình `tray_mountain`. Từ khoá tìm ảnh (EN): mountain green clouds peak
+image.brief: [ảnh] Một ngọn núi phủ cây xanh, mây trắng quanh đỉnh, chụp từ xa; không thấy sông, suối, thác hay hồ; không có người hay chữ. Cùng ảnh đã chọn cho món Chơi cũ `tray_mountain` (SK-079 bỏ món đó; giữ mục chọn ảnh cũ vì bài khác còn trỏ tới). Từ khoá tìm ảnh (EN): mountain green clouds peak
 image.alt.en: A green mountain
 image.alt.vi: Ngọn núi xanh
 
@@ -432,9 +399,10 @@ explanation_wrong.vi: Đảo có nước bao quanh, nhưng đảo vẫn là đ�
 correct: true
 label.en: island
 label.vi: hòn đảo
-image.brief: Dùng lại hình `tray_island`. Từ khoá tìm ảnh (EN): island small sea aerial
+image.brief: [ảnh] Một hòn đảo nhỏ có cây xanh (dừa hoặc cây rừng) giữa biển xanh, chụp từ xa hoặc từ trên cao; thấy rõ nước bao quanh cả bốn phía; không có nhà lớn, người hay chữ; ưu tiên đảo gần bờ Việt Nam. Cùng ảnh đã chọn cho món Chơi cũ `tray_island` (SK-079 bỏ món đó; giữ mục chọn ảnh cũ). Từ khoá tìm ảnh (EN): island small sea aerial
 image.alt.en: A small island in the sea
 image.alt.vi: Hòn đảo nhỏ giữa biển
+> SK-079 (29/11): brief gốc chuyển từ món bẫy `tray_island` (đã bỏ) xuống đây; ảnh, nhãn, chữ không đổi. Từ `island` trỏ về đây.
 
 #### option q3_river
 correct: false
@@ -665,7 +633,7 @@ term.en: island
 term.vi: hòn đảo
 example.en: An island has water all around it.
 example.vi: Xung quanh hòn đảo là nước.
-image.brief: Dùng lại hình `tray_island`. Từ khoá tìm ảnh (EN): island small sea aerial
+image.brief: Dùng lại hình `q3_island`. Từ khoá tìm ảnh (EN): island small sea aerial
 image.alt.en: A small island in the sea
 image.alt.vi: Hòn đảo nhỏ giữa biển
 
@@ -709,11 +677,25 @@ image.alt.vi: Các hòn đảo ở vịnh Hạ Long
 
   Bản đồ Việt Nam ở bài hai (`explore_vietnam`).
 - **Phần nước phải nhiều hơn rõ** trong ảnh `surface`, `explore_globe` và `explore_water`, vì đó là ý chính ba và là bằng chứng của câu sáu.
-- **Tám ảnh ở kệ Chơi** cùng kiểu chụp (từ xa, nhìn ngang hoặc hơi từ trên cao); mỗi ảnh một nơi; nhìn là biết nước hay đất.
+- **Tám ảnh ở kệ Chơi** cùng kiểu chụp (từ xa, nhìn ngang hoặc hơi từ trên cao); mỗi ảnh một nơi; nhìn là biết nước hay đất. *(SK-079: kệ khay đã bỏ; tám ảnh giữ nguyên, nay là ba ảnh giỏ, hai thẻ, và ba ảnh chỉ còn ở Quiz hay bài khác. Các dòng dưới vẫn đúng cho từng ảnh.)*
   - Hòn đảo phải thấy rõ nước bao quanh cả bốn phía (đây là bẫy có chủ ý).
   - Suối khác sông: nhỏ, hẹp, có đá. Ao khác hồ: nhỏ, có lá sen hoặc bèo, thấy hết bờ.
   - Núi và rừng không có sông, suối, thác, để không lẫn sang nhóm nước.
   - Biển không thấy bờ bên kia; hồ thấy bờ bên kia. Câu q4 dùng lại ba ảnh ao, hồ, biển, nên độ rộng khác nhau phải nhìn ra được.
+- **Màn giỏ (SK-079):** không cần ảnh mới. Ba ảnh giỏ là ba ảnh khay cũ biển, sông, hồ (khoá giỏ `tray_sea`, `tray_river`, `tray_lake` trùng khoá món cũ, mục chọn ảnh giữ nguyên). Bốn thẻ: biển khơi (`cac-chau-luc-va-dai-duong/q5_east_sea`), vịnh Hạ Long (`ha_long`), suối, ao. Bỏ ba món bẫy hòn đảo, ngọn núi, khu rừng; **giữ cả ba mục chọn ảnh** `tray.tray_island`, `tray.tray_mountain`, `tray.tray_forest`, vì nhiều bài khác còn "Dùng lại hình" ba ảnh này (*Các châu lục và đại dương*, *Bên trong Trái Đất*, *Thời tiết và thiên tai* bài hai, ba…). Câu q1_mountain, q3_island nay mang brief gốc (cùng ảnh; designer trỏ mục `q1.q1_mountain`, `q3.q3_island` về đúng ảnh cũ). Khung giỏ gần vuông: biển thấy chân trời, sông thấy hai bờ, hồ thấy bờ bên kia.
+- **Số chỗ dùng mỗi ảnh trong bài** (luật 7 tối đa ba chỗ; SK-079, dự kiến theo brief, chốt sau khi chạy `images check`):
+
+  | Ảnh (gốc) | Chỗ dùng trong bài | Số chỗ |
+  | --- | --- | --- |
+  | `tray_sea` biển | giỏ "Sea", hình câu w2, q1_sea, q4_sea, q5_water, từ `sea` | 6 (quá ba từ trước SK-079, giỏ thay chỗ món cũ, không tăng; chuyển SK-077) |
+  | `tray_lake` hồ | giỏ "Lakes and ponds", q1_lake, q3_lake, q4_lake, từ `lake` | 5 (như trên) |
+  | `explore_land` phần đất | ô Học, q5_land, hình câu q6, từ `land` | 4 (như trên) |
+  | `tray_pond` ao | thẻ, q3_pond, q4_pond | 3 |
+  | `tray_river` sông | giỏ "Rivers and streams", q3_river | 2 |
+  | `ha_long` vịnh Hạ Long | thẻ `tray_ha_long`, thẻ thưởng | 2 |
+  | `q3_island` hòn đảo | q3_island, từ `island` | 2 |
+  | `q1_mountain`, `tray_stream`, `cac-chau-luc-va-dai-duong/q5_east_sea` | một chỗ mỗi ảnh | 1 |
+
 - **Ảnh cần tìm (hai mươi hai):**
   - ba ô ở Học (`explore_land`, `explore_water`, `explore_globe`);
   - tám nơi ở kệ Chơi;
@@ -740,7 +722,7 @@ image.alt.vi: Các hòn đảo ở vịnh Hạ Long
   - `q5_same`: bờ biển chia đôi gần bằng nhau.
 - **Màu:**
   - Ở Học: phần đất `nau_dat`, phần nước `cham`, quả địa cầu `do_son`.
-  - Ở Chơi: biển `cham`, sông và suối `gi_dong`, hồ và ao `vang_hoe`, đất `nau_dat`.
+  - Ở giỏ (SK-079): biển `cham`, sông và suối `gi_dong`, hồ và ao `vang_hoe`.
   - Ba nhóm nước cần ba màu khác nhau, nhưng bảng chỉ có năm token, nên hồ và ao mượn vàng hoè. Đề xuất designer làm một token màu nước nhạt (hoặc hai độ đậm nhạt của chàm) cho các chủ đề Trái Đất.
 - **Không có cảnh thiên tai** trong bài này.
 - Ý chính chưa có trường hình trong schema v1. Gợi ý nếu sau này có màn tóm tắt:
@@ -752,7 +734,7 @@ image.alt.vi: Các hòn đảo ở vịnh Hạ Long
 
 - **Block và format:**
   - Học: `explore_groups` (`explore`, ba nhóm), `word_list` (`new_words`, bốn từ core).
-  - Chơi: `build_tray` (`tray`): ba chỗ, ba nhóm `required`, một nhóm `limit`, tám món.
+  - Chơi: `sort_into_groups` (`tray`, SK-079): ba giỏ cùng lúc (`tray_sea`, `tray_river`, `tray_lake`), bốn thẻ (2·1·1), không món bẫy; giỏ và thẻ có nhãn chữ EN/VI.
   - Khởi động: `single_choice` (w1), `true_false` (w2, đáp án Sai); cả hai `prior_knowledge`.
   - Hình (SK-033): mọi câu Khởi động và Quiz có `image` ở câu hỏi; mọi lựa chọn, thẻ từ (`q2`) và món Chơi có `image`. Câu q5 trước chỉ có chữ ở lựa chọn, nay có hình. Bốn mươi sáu chỗ có hình, hai mươi hai ảnh khác nhau; brief "Dùng lại hình `<key>`." trỏ chỗ gốc trong bài.
   - Quiz: `single_choice` ×3 (q1, q4, q5), `fill_blank_bank` (q2), `multi_choice` (q3), `true_false` (q6, `speaker: na`). Bốn format, đều hiện được ở app 0.1.0.
@@ -760,12 +742,7 @@ image.alt.vi: Các hòn đảo ở vịnh Hạ Long
 - **Tham chiếu:** `topic: be-mat-trai-dat` → `topic_id`. `misconception: earth_mostly_land` → `misconception_id`. `group:` trỏ nhóm của `tray`; `term_keys` trỏ Từ vựng; `answers: q2_model` trỏ `#### bank`. Mọi key duy nhất trong bài.
 - **Vị trí đáp án đúng:** hết hiệu lực 15/11 (SK-047, app xáo lựa chọn, kho thẻ từ và kệ Chơi).
 - **q3 (15/11, SK-047):** `multi_choice` một đáp án đúng (đảo), `version` 2.
-- **Màn Chơi, ví dụ để kiểm:**
-  - chạm biển, sông, hồ → đạt (`balanced`);
-  - chạm hòn đảo → `has_limited`;
-  - chạm sông, suối, hồ (đủ ba chỗ, thiếu biển) → `missing.tray_seas`;
-  - rồi chạm biển → `full`;
-  - bỏ suối ra, đặt biển vào → đạt.
+- **Màn Chơi, ví dụ để kiểm (`sort_into_groups`, SK-079):** mở màn → tự đọc `start`; Mặt nước có lá sen (thẻ ao) vào giỏ "Biển" → thẻ trượt về kệ, hiện `feedback` "Can you walk all the way around it?"; sai lần hai → giỏ "Hồ và ao" sáng; Nước giữa những hòn đá (thẻ suối) vào "Sông và suối" → thẻ vào giỏ, đọc tên giỏ; xếp hết bốn thẻ → `done`, mũi tên sang Quiz.
 - **Chữ giao diện màn Chơi:** đã xử lý (ios-dev 9/11, SK-031 Quyết định đã ghi). App dùng chữ chung, không nói mâm hay món: `lesson.play.done` "Done! Take the quiz · Xong rồi! Làm quiz", `lesson.play.tray_label` "Your picks · tap one to take it off · Em đã chọn · chạm vào để bỏ ra". Kệ dùng hình giữ chỗ trung tính, thứ tự kệ xáo mỗi lượt học. Phương án để bài tự đặt chữ (`tray_label`, `done_label` ở schema v1.1) để sau. Lời nhắn trong bài vẫn tránh gọi tên vật chứa.
 - **Bộ thẻ `set: earth`:** app đã có khoá `collectible.set.earth` "Earth cards · Thẻ Trái Đất" (ios-dev 9/11). Không cần tạm xoá khối `### ha_long`.
 - **Câu "Em nghĩ sao?"** (đề xuất schema v1.1 `think_first` ở bài một *Ăn uống lành mạnh*): bài này hợp làm ví dụ thứ hai.

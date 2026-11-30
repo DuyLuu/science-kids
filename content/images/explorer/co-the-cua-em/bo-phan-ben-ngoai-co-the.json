@@ -309,6 +309,46 @@
     },
     "reward.fingers_card": {
       "same_as": "tray.tray_finger"
+    },
+    "tray.tray_hold": {
+      "own": {
+        "file": "content/images/own/nao-bo-va-giac-quan/nao-dieu-khien-co-the.learn.explore.explore_think.jpg",
+        "method": "drawn"
+      },
+      "title": "Hands doing a jigsaw puzzle",
+      "note": "SK-071/SK-079 (designer 29/11): chép mục `learn.explore.explore_think` ở discoverer/nao-bo-va-giac-quan/nao-dieu-khien-co-the (same_as không trỏ được sang nhóm tuổi khác); cùng ảnh, cùng crop."
+    },
+    "tray.tray_bend": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:A_child_finds_a_four-leafed_clover;_2010.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/A_child_finds_a_four-leafed_clover%3B_2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "A child finds a four-leafed clover; 2010",
+      "author": "MIKI Yoshihito from Sapporo City, Hokkaido, Japan",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.33,
+        "top": 0.23,
+        "width": 0.421,
+        "height": 0.631
+      },
+      "note": "designer 29/11 tối (E1c): ảnh mới, thay mục TẠM (same_as explore_bend). Ảnh thật bạn nhỏ ngồi xổm trên cỏ, chụp xa, mặt khuất dưới mũ; gối và khuỷu tay gập. Brief trong .md còn ghi [hình vẽ]: đề xuất content-editor sửa"
+    },
+    "tray.tray_walk": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:A-Boy-Playing-Football.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/A-Boy-Playing-Football.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "A-Boy-Playing-Football",
+      "author": "Pavan Prasad",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0.15,
+        "top": 0.44,
+        "width": 0.7,
+        "height": 0.56
+      },
+      "note": "SK-071/SK-079 (designer 29/11): chép mục `learn.explore.explore_move` ở discoverer/nao-bo-va-giac-quan/nao-dieu-khien-co-the (same_as không trỏ được sang nhóm tuổi khác); cùng ảnh, cùng crop."
     }
   }
 }

@@ -137,7 +137,7 @@
       },
       "note": "SK-050 (designer 18/11, sửa sau chạy thử): hình gốc của chủ đề, thay ảnh áo mưa cánh dơi (crop cũ chỉ còn khối vàng hình thang). Áo mưa vàng có mũ trùm, hai tay áo, túi, trải trên cỏ; phía sau có thêm hai áo mưa xanh than và một áo vàng. Không người, không chữ, không nhãn. Crop vuông sát chiếc áo vàng ở giữa: đủ mũ, thân, túi, hai tay áo (đầu cổ tay hơi lẹm), bớt cỏ."
     },
-    "tray.tray_coat": {
+    "tray.tray_cold": {
       "same_as": "learn.explore.explore_cold"
     },
     "tray.tray_pillow": {
@@ -506,6 +506,14 @@
         "height": 1
       },
       "note": "SK-050 (designer 17/11): cầu vồng rõ màu trên ruộng khoai nước, núi và trời xám mưa phía sau (Hanalei, Kauaʻi; USFWS, Public domain); không người, không xe, không chữ. Crop vuông bên phải: đỉnh cung và một chân cầu vồng xuống đồi."
+    },
+    "tray.tray_sunny": {
+      "same_as": "learn.explore.explore_dry_season",
+      "lesson": "thoi-tiet-va-cac-mua/mua-mua-va-mua-kho"
+    },
+    "tray.tray_rainy": {
+      "same_as": "learn.explore.explore_rainy_season",
+      "lesson": "thoi-tiet-va-cac-mua/mua-mua-va-mua-kho"
     }
   }
 }

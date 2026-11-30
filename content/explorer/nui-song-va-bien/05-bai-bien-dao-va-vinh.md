@@ -8,6 +8,7 @@ est_minutes: 6
 sensitive: false
 archived: false
 ai_draft: true
+thinking_tool: cluster
 ---
 
 ## Tiêu đề
@@ -239,100 +240,96 @@ term_keys: beach, island, bay
 
 ## Chơi
 
-> Bé chọn ba nơi ở biển; kệ có bãi cát, bãi đá, đảo (đảo xanh, đảo đá). Đạt khi khay có đủ ba nơi ở biển (SK-072, `fill_no_limit`: không cần mỗi nhóm một món; bãi cát, đảo xanh, đảo đá vẫn đạt). Sông, hồ không vào khay: nó trượt về kệ và app đọc `has_limited`.
-> SK-072 (25/11): bỏ "đủ nhóm" làm Chơi **mất một phần ý chính một** (bãi biển có bãi cát, có bãi đá): bé có thể chọn hai hòn đảo và một bãi, bỏ qua bãi kia. Kệ chỉ có bốn món đúng nên bộ ba nào cũng có ít nhất hai nhóm. `prompt` cũ "Find beaches and an island" · "Tìm bãi biển và hòn đảo" nêu nhóm (và sai số nhiều khi chỉ có một bãi) nên đổi. Đã báo trong ticket SK-072.
-> Món bẫy là sông và hồ của bài 4: cũng có nước, có bờ, nhưng không ở biển.
-> Kệ sáu món, toàn ảnh chụp.
+> Xếp vào giỏ (`sort_into_groups`, SK-071 bước 2, 29/11, nháp AI; chế độ từng giỏ một): ba giỏ "Island" · "Đảo" (đảo xanh, đảo nhỏ), "Sandy beach" · "Bãi cát" (thẻ "White sand" · "Cát trắng"), "Rocky beach" · "Bãi đá" (thẻ "Round rocks" · "Đá tròn"; hai nhãn thẻ đổi 29/11 chiều). Bốn thẻ, hai, một, một. Thẻ sai không vào giỏ; xếp hết bốn thẻ là xong.
+> **Lấy lại phần ý SK-072 làm mất:** ba nhóm `required` thành ba giỏ; bé phải tách bãi cát khỏi bãi đá (ý chính một, "Beaches can be sandy or rocky.") và bãi biển khỏi đảo (ý chính hai). Theo luật.
+> **Bỏ nhóm `limit` "River or lake"** (dòng sông, cái hồ), theo SK-071 Quyết định 2: ôn bài 4, không là ý chính bài này. Ý "hồ khác đảo" còn ở câu q5 ("A lake is land with water all around.", Sai) và câu w1 (sông, hồ). Không cần đề xuất câu mới. Hai thẻ bỏ là "Dùng lại hình" (gốc ở bài 4), không chỗ nào trỏ vào khoá của bài này.
+> Ảnh giỏ: ô Học Sandy beach, Rocky beach, Island là chính ảnh ba thẻ. Giỏ "Island" lấy thẻ cũ đảo đá Hạ Long (`tray_rock_islands`, khoá giữ vì thẻ thưởng `ha_long_bay_card` trỏ tới; cùng ảnh, cùng crop); giỏ "Sandy beach" lấy bãi biển vắng (`goi-ten-va-nhom-dong-vat/oc-bach-tuoc-va-con-vat-bien` `q3`, như bài 1 w1); giỏ "Rocky beach" lấy ảnh sóng xô vào đá của từ `wave` (từ, giỏ: hai chỗ). Thêm một thẻ đảo nhỏ, chép mục ảnh Discoverer (`discoverer/be-mat-trai-dat/dat-va-nuoc-tren-trai-dat` `q3_island`, lựa chọn câu hỏi, không phải món kệ), để giỏ đảo có hai thẻ và cả màn đủ bốn thẻ. Ảnh giỏ cùng loại với thẻ nhưng khác cảnh (tên giỏ là loại nơi, như cò với sếu ở `noi-song-tren-trai-dat/04`).
+> Thứ tự giỏ: "Island" trước (nước bao quanh, dễ thấy nhất), rồi "Sandy beach", "Rocky beach" là giỏ cuối. Ở giỏ đảo, bé để hai bãi biển lại (đất liền, nước chỉ một phía); ở giỏ bãi cát, bé để bãi đá lại.
+> Toàn ảnh chụp.
 
 ### tray
 id: a10b1328-1c6f-4d04-853e-c3ebccb9263c
-type: build_tray
+type: sort_into_groups
 version: 1
-prompt.en: Pick three places by the sea
-prompt.vi: Chọn ba nơi ở biển
-capacity: 3
-success_when: fill_no_limit
-messages.start.en: Pick three places by the sea.
-messages.start.vi: Em chọn ba nơi ở biển nhé.
-messages.balanced.en: Great! All three are by the sea.
-messages.balanced.vi: Tuyệt! Cả ba nơi đều ở biển.
-messages.has_limited.en: That is a river or a lake.
-messages.has_limited.vi: Đó là sông hoặc hồ, không phải biển.
-> Lời nhắn `has_limited` đúng với cả hai món bẫy (sông, hồ). Lời nhắn `balanced` đúng với mọi bộ ba đạt.
-> SK-072 (25/11): `success_when` đổi sang `fill_no_limit`; bỏ `messages.full` và ba `messages.missing.*`. Đổi `prompt` và `start` (cũ "Pick sand, rocks and an island." · "Em chọn một bãi cát, một bãi đá và một hòn đảo nhé.") thành lời mời chọn ba nơi ở biển. Sinh lại bốn clip (`prompt`, `start`, EN và VI).
+prompt.en: Put each place in its basket.
+prompt.vi: Em xếp mỗi nơi vào đúng giỏ nhé.
+messages.start.en: Is it sand, rocks, or water all around?
+messages.start.vi: Chỗ này là cát, là đá, hay nước bao quanh nhỉ?
+messages.done.en: Great! You know beaches and islands.
+messages.done.vi: Tuyệt! Em đã biết bãi biển và hòn đảo.
+> `prompt` sáu từ, `start` tám từ, `done` sáu từ EN. `start` là cách nghĩ để xếp (ba điều nhìn thấy), không đọc nguyên tên giỏ. `done` đúng với cả bộ thẻ. Lời `balanced`, `has_limited` cũ bỏ (khay SK-072).
+
+#### group tray_rock_islands
+label.en: Island
+label.vi: Đảo
+color: gi_dong
+image.brief: [ảnh] **Cần ảnh đúng vịnh Hạ Long, giấy phép hợp lệ (CC0, PD, PDM, CC BY); thiếu thì bỏ tên** (ảnh nhiều đảo đá vôi giữa biển chung, chữ đổi theo dòng dự phòng). Nhiều đảo đá vôi phủ cây xanh nhô lên khỏi mặt nước xanh ngọc, chụp từ thuyền, từ đỉnh núi trên đảo hay từ trên cao; có thuyền buồm nâu ở xa thì tốt; trang gốc ghi rõ là vịnh Hạ Long; không người nhìn rõ mặt, không biển quảng cáo, không chữ, không số trên thuyền; không bản đồ. Có thể chép mục `ha_long` của Discoverer `be-mat-trai-dat/dat-va-nuoc-tren-trai-dat` (Ha_Long_Bay.jpg, CC BY 2.5; mở trang gốc kiểm lại). Ảnh vuông hay ngang có khoảng trống (món Chơi vuông, thẻ thưởng vuông). Từ khoá tìm ảnh (EN): Ha Long Bay; Ha Long Bay islands; Halong Bay karst
+image.alt.en: Rocky islands in Ha Long Bay
+image.alt.vi: Những đảo đá ở vịnh Hạ Long
+> Hình gốc (kệ Chơi, thẻ `ha_long_bay_card`). **Dự phòng khi thiếu ảnh đúng nơi:** `label` giữ "Rocky islands" · "Đảo đá"; `alt` "Rocky islands in the sea" · "Những đảo đá giữa biển"; thẻ đổi theo dòng dự phòng ở mục Thưởng; ví dụ ba ô Bay đổi câu dự phòng.
+> SK-071 bước 2 (29/11): thẻ cũ thành **ảnh giỏ "Island"**, khoá và brief gốc giữ (thẻ thưởng trỏ tới). Nhãn thẻ cũ "Rocky islands" · "Đảo đá" thôi dùng; nhãn giỏ là "Island" · "Đảo" (dự phòng thiếu ảnh đúng nơi: nhãn giỏ giữ, chỉ đổi `alt`). Designer đổi mục ảnh từ thẻ sang giỏ, cùng ảnh, cùng crop. Khác hai thẻ đảo (một hòn đảo nhỏ phủ cây, nhìn từ trên cao): ảnh giỏ có nhiều đảo đá dựng đứng.
 
 #### group tray_sandy
 label.en: Sandy beach
 label.vi: Bãi cát
 color: vang_hoe
-role: required
+image.brief: Dùng lại hình `q3` ở bài `goi-ten-va-nhom-dong-vat/oc-bach-tuoc-va-con-vat-bien`. Từ khoá tìm ảnh (EN): empty beach blue sea
+image.alt.en: A beach by the sea
+image.alt.vi: Bãi biển vắng
+> Ảnh giỏ: bãi biển vắng (bãi cát), khác thẻ bãi cát Quy Nhơn (khác bãi, khác góc). Designer kiểm khung vuông: thấy rõ cát, không đá lớn.
 
 #### group tray_rocky
 label.en: Rocky beach
 label.vi: Bãi đá
 color: nau_dat
-role: required
-
-#### group tray_islands
-label.en: Island
-label.vi: Đảo
-color: gi_dong
-role: required
-
-#### group tray_inland
-label.en: River or lake
-label.vi: Sông hoặc hồ
-color: do_son
-role: limit
-
-#### item tray_sand_beach
-label.en: Sandy beach
-label.vi: Bãi cát
-group: tray_sandy
-image.brief: Dùng lại hình `explore_sandy`. Từ khoá tìm ảnh (EN): white sand beach Vietnam
-image.alt.en: Soft, pale sand by calm water
-image.alt.vi: Bãi cát trắng mịn bên làn nước lặng
-
-#### item tray_rock_beach
-label.en: Rocky beach
-label.vi: Bãi đá
-group: tray_rocky
-image.brief: Dùng lại hình `explore_rocky`. Từ khoá tìm ảnh (EN): rocky beach waves
-image.alt.en: Big round rocks by the sea
-image.alt.vi: Tảng đá tròn lớn bên bờ biển
+image.brief: Dùng lại hình `wave`. Từ khoá tìm ảnh (EN): wave splashing rock
+image.alt.en: A wave splashing on a rock
+image.alt.vi: Con sóng xô vào tảng đá
+> Ảnh giỏ: sóng xô vào tảng đá ven biển, khác thẻ bãi đá (đá tròn lớn, nước lặng). Ảnh của thẻ từ `wave` (khung 2:1); giỏ cần khung vuông, designer thêm mục cắt vuông `tray.tray_rocky` (cùng ảnh), thấy rõ tảng đá.
 
 #### item tray_island
 label.en: Green island
 label.vi: Đảo xanh
-group: tray_islands
+group: tray_rock_islands
 image.brief: Dùng lại hình `explore_island`. Từ khoá tìm ảnh (EN): small island aerial
 image.alt.en: A small, green land in the sea
 image.alt.vi: Khoảnh đất xanh nhỏ giữa biển
+feedback.en: Look! Is there water all around it?
+feedback.vi: Em nhìn xem, nước có bao quanh nó không?
 
-#### item tray_rock_islands
-label.en: Rocky islands
-label.vi: Đảo đá
-group: tray_islands
-image.brief: [ảnh] **Cần ảnh đúng vịnh Hạ Long, giấy phép hợp lệ (CC0, PD, PDM, CC BY); thiếu thì bỏ tên** (ảnh nhiều đảo đá vôi giữa biển chung, chữ đổi theo dòng dự phòng). Nhiều đảo đá vôi phủ cây xanh nhô lên khỏi mặt nước xanh ngọc, chụp từ thuyền, từ đỉnh núi trên đảo hay từ trên cao; có thuyền buồm nâu ở xa thì tốt; trang gốc ghi rõ là vịnh Hạ Long; không người nhìn rõ mặt, không biển quảng cáo, không chữ, không số trên thuyền; không bản đồ. Có thể chép mục `ha_long` của Discoverer `be-mat-trai-dat/dat-va-nuoc-tren-trai-dat` (Ha_Long_Bay.jpg, CC BY 2.5; mở trang gốc kiểm lại). Ảnh vuông hay ngang có khoảng trống (món Chơi vuông, thẻ thưởng vuông). Từ khoá tìm ảnh (EN): Ha Long Bay; Ha Long Bay islands; Halong Bay karst
-image.alt.en: Rocky islands in Ha Long Bay
-image.alt.vi: Những đảo đá ở vịnh Hạ Long
-> Hình gốc (kệ Chơi, thẻ `ha_long_bay_card`). **Dự phòng khi thiếu ảnh đúng nơi:** `label` giữ "Rocky islands" · "Đảo đá"; `alt` "Rocky islands in the sea" · "Những đảo đá giữa biển"; thẻ đổi theo dòng dự phòng ở mục Thưởng; ví dụ ba ô Bay đổi câu dự phòng.
+#### item tray_small_island
+label.en: Small island
+label.vi: Đảo nhỏ
+group: tray_rock_islands
+image.brief: Dùng lại hình `q3_island` ở bài `discoverer/be-mat-trai-dat/dat-va-nuoc-tren-trai-dat`. Từ khoá tìm ảnh (EN): island small sea aerial
+image.alt.en: A small island in the sea
+image.alt.vi: Hòn đảo nhỏ giữa biển
+feedback.en: Look at the water on every side.
+feedback.vi: Em nhìn nước ở mọi phía của nó nhé.
+> Thẻ mới (SK-071 bước 2). Ảnh của nhóm Discoverer: `same_as` không sang nhóm tuổi khác, designer **chép mục** (như ô High land bài 1). Ảnh phải khác hẳn `explore_island` (khác đảo, khác file; designer kiểm). `alt` không có chữ "island" · "đảo" thì hợp quy ước hình số mười hơn, nhưng thẻ Explorer chỉ hình, VoiceOver đọc `label`, nên giữ `alt` gốc.
 
-#### item tray_river
-label.en: River
-label.vi: Dòng sông
-group: tray_inland
-image.brief: Dùng lại hình `explore_river` ở bài `nui-song-va-bien/song-va-ho`. Từ khoá tìm ảnh (EN): wide river ripples
-image.alt.en: A wide river with ripples
-image.alt.vi: Dòng sông rộng gợn sóng
+#### item tray_sand_beach
+label.en: White sand
+label.vi: Cát trắng
+group: tray_sandy
+image.brief: Dùng lại hình `explore_sandy`. Từ khoá tìm ảnh (EN): white sand beach Vietnam
+image.alt.en: Soft, pale sand by calm water
+image.alt.vi: Bãi cát trắng mịn bên làn nước lặng
+feedback.en: Look at the soft, pale ground here.
+feedback.vi: Em nhìn mặt đất mịn, màu sáng ở đây nhé.
 
-#### item tray_lake
-label.en: Lake
-label.vi: Cái hồ
-group: tray_inland
-image.brief: Dùng lại hình `explore_lake` ở bài `nui-song-va-bien/song-va-ho`. Từ khoá tìm ảnh (EN): calm lake trees shore
-image.alt.en: Calm water ringed by trees
-image.alt.vi: Mặt nước lặng, cây mọc quanh bờ
+#### item tray_rock_beach
+label.en: Round rocks
+label.vi: Đá tròn
+group: tray_rocky
+image.brief: Dùng lại hình `explore_rocky`. Từ khoá tìm ảnh (EN): rocky beach waves
+image.alt.en: Big round rocks by the sea
+image.alt.vi: Tảng đá tròn lớn bên bờ biển
+feedback.en: Look at the big, round, hard lumps.
+feedback.vi: Em nhìn những khối to, tròn và cứng nhé.
+> `feedback` bốn thẻ bảy từ EN, chỉ chỗ cần nhìn (nước quanh đảo, mặt đất mịn, khối to cứng), không chứa chữ của tên giỏ đúng ở EN lẫn VI ("island", "đảo"; "sand", "beach", "cát", "bãi"; "rock", "đá"). Hai thẻ đảo thuộc giỏ đầu nên không bao giờ bị từ chối (vẫn cần `feedback`); bãi cát bị chạm sai khi giỏ "Island" mở; bãi đá khi giỏ "Island" hay "Sandy beach" mở.
+> **Sửa 29/11 chiều** (tester SK-071 "Lô nội dung 2" mục c: tên giỏ trùng y hệt nhãn thẻ): đổi hai nhãn thẻ theo phương án đã ghi, "White sand" · "Cát trắng" và "Round rocks" · "Đá tròn": tả điều thấy trong ảnh, không còn trùng tên giỏ "Sandy beach" · "Bãi cát", "Rocky beach" · "Bãi đá". Tên giỏ giữ (ý chính một "Beaches can be sandy or rocky."). Cần sinh lại clip hai nhãn thẻ EN và VI. (Lượt trước:) Nhãn thẻ "Sandy beach" · "Bãi cát", "Rocky beach" · "Bãi đá" trùng tên giỏ (quy ước tên giỏ số sáu: tên giỏ không gọi tên một thẻ). Giữ vì tên giỏ là loại nơi và thẻ là một nơi đúng loại đó; nhãn thẻ chỉ đọc khi bé chạm (VoiceOver, tên thẻ khi vào giỏ). PM chọn ở SK-071 nếu muốn đổi nhãn thẻ (ví dụ "White sand" · "Cát trắng", "Round rocks" · "Đá tròn").
+> SK-071 bước 2 (29/11): bỏ hai thẻ bẫy `tray_river`, `tray_lake` (dùng lại ảnh bài 4). Designer bỏ hai mục `tray.tray_river`, `tray.tray_lake` trong `bai-bien-dao-va-vinh.json`; thêm `tray.tray_sandy` (`same_as` `goi-ten-va-nhom-dong-vat/oc-bach-tuoc-va-con-vat-bien` `q3`), `tray.tray_rocky` (cùng ảnh `vocab.wave`, mục cắt vuông), `tray.tray_small_island` (chép mục Discoverer); đổi `tray.tray_rock_islands` từ thẻ sang giỏ.
 
 ## Quiz
 
@@ -484,21 +481,22 @@ id: dde5fbd7-566b-482d-b0a2-0131c7309456
 format: true_false
 version: 1
 dok: 2
-prompt.en: A lake is land with water all around.
-prompt.vi: Hồ là đất có nước bao quanh.
-image.brief: Dùng lại hình `explore_lake` ở bài `nui-song-va-bien/song-va-ho`. Từ khoá tìm ảnh (EN): calm lake trees shore
-image.alt.en: Calm water ringed by trees
-image.alt.vi: Mặt nước lặng, cây mọc quanh bờ
+prompt.en: A bay is land curving into the sea.
+prompt.vi: Vịnh là chỗ đất lượn vào biển.
+image.brief: Dùng lại hình `explore_bay`. Từ khoá tìm ảnh (EN): bay aerial curved beach hills
+image.alt.en: Sea held by curving hills
+image.alt.vi: Biển nằm trong vòng đồi
 answer: false
-hint.en: Look where the land is here.
-hint.vi: Em nhìn xem đất nằm ở đâu trong hình nhé.
-explanation_correct.en: A lake is water with land around it.
-explanation_correct.vi: Hồ là nước, có đất bao quanh.
-explanation_wrong.en: This is false. The lake is the water part.
-explanation_wrong.vi: Câu này sai. Hồ là phần nước.
-feedback_true.en: Here, the land is around the water.
-feedback_true.vi: Ở đây, đất nằm quanh mặt nước.
-> DOK 2: so hồ (bài 4) với đảo (bài này), hai hình dạng ngược nhau. Câu khẳng định, đáp án Sai; `explanation_correct` đứng một mình. Lượt sửa 19/11 (tester n4): `explanation_wrong` cũ "That is an island." · "Đó là hòn đảo." khiến bé hiểu ảnh hồ trên màn là hòn đảo; nay nói hồ là phần nước.
+hint.en: Look at the sea in this picture.
+hint.vi: Em nhìn phần biển trong hình nhé.
+explanation_correct.en: A bay is sea curving into the land.
+explanation_correct.vi: Vịnh là chỗ biển lượn vào đất liền.
+explanation_wrong.en: This is false. The bay is the sea part.
+explanation_wrong.vi: Câu này sai. Vịnh là phần biển.
+feedback_true.en: Here, the hills curve around the sea.
+feedback_true.vi: Ở đây, đồi lượn vòng quanh mặt biển.
+> **E2 29/11 tối (SK-082 danh sách Quiz Explorer, #9 5·q5):** câu cũ "A lake is land with water all around." (ý 5.2 đảo, so với hồ bài 4) thay bằng câu hỏi ý chính ba (5.3 vịnh, trước chỉ có câu DOK 1). Cùng ô, `true_false` (đúng khoá câu 5 ở `## Lộ trình`), DOK 2, đáp án Sai. Cùng khuôn câu cũ (đảo ngược đất và nước), nên bé phải nhìn ảnh và nghĩ phần nào là vịnh. Câu thay, giữ `id` cũ của ô (gắn lại 29/11 đêm), cần `tts` `prompt`, `hint`, giải thích, `feedback_true`.
+> DOK 2: bé so câu nói với câu chính ô Bay ("A bay is sea curving into the land.") và ảnh (biển nằm trong vòng đồi), nhận ra câu đảo ngược đất và nước. `explanation_correct` đứng một mình (thẻ "Ý sai → Ý đúng"); `explanation_wrong` nói vịnh là phần biển, không gọi đất trên màn là vịnh (bài học tester n4 ở câu cũ).
 
 ### q6
 id: a2a28e9a-c043-42d4-ae9d-ec12f0a1d58a
@@ -520,7 +518,7 @@ explanation_wrong.en: This is false. Islands stay in one place.
 explanation_wrong.vi: Câu này sai. Đảo đứng yên một chỗ.
 feedback_true.en: This island stays in the same spot.
 feedback_true.vi: Hòn đảo này luôn ở yên một chỗ.
-> Câu misconception (`islands_float`), bằng hình, DOK 2: bé nghĩ đảo nổi như cái bè sẽ chạm gật đầu. Câu chỉ kiểm một việc: đảo có trôi nổi không. Hình là hòn đảo (đúng vật được nói tới). VI dùng "trôi nổi" cho rõ nghĩa (khác "nổi lên giữa biển"). `explanation_correct` là đúng câu `correction` ở `_topic.md`.
+> Câu misconception (`islands_float`), bằng hình, DOK 2: bé nghĩ đảo nổi như cái bè sẽ chạm ngón cái lên. Câu chỉ kiểm một việc: đảo có trôi nổi không. Hình là hòn đảo (đúng vật được nói tới). VI dùng "trôi nổi" cho rõ nghĩa (khác "nổi lên giữa biển"). `explanation_correct` là đúng câu `correction` ở `_topic.md`.
 > Gợi ý là cách so (thứ nổi thì trôi theo gió, như con thuyền), không trỏ vào ví dụ "islands stay in one place" của ô Island (câu đó chính là phán quyết; SK-047).
 > SK-070 lô 4 (27/11): ví dụ ba ô Island thôi được đọc. Bằng chứng ở Học nay là `fact` ô Island "Seabirds come back to the same island." (ngoại lệ Quyết định 33, Quyết định 48): bé suy từ đó và gợi ý (thuyền trôi theo gió) rằng đảo ở yên một chỗ; `fact` không nói câu sửa, nên câu vẫn là DOK 2.
 > [CẦN KIỂM] Chân đảo liền với đáy biển; quan niệm "đảo nổi" ở trẻ.
@@ -610,13 +608,26 @@ image.alt.vi: Những đảo đá ở vịnh Hạ Long
 - **An toàn** (khuyến nghị 7): không người bơi, trẻ em leo đá, sóng dữ đánh vào người.
 - **Không con vật biển nổi bật** (khuyến nghị 3): không cá, san hô, rùa trong ảnh bài này (trừ ảnh rùa con của câu ôn w2).
 - **Bãi cát (lượt 2):** ảnh mới `explore_sandy` (Quy Nhơn), thay ảnh bãi triều của *Gọi tên và nhóm động vật* bài 8; dùng ở ô Học, kệ, q1, q4 (`alt` riêng), w3, từ `beach`, `sand`, bài 6 q4.
-- **Dùng lại:** `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha` `w1` (hàng rào tre); `lon-len/con-vat-de-trung` `tray_turtles` (w2); bài 4 `explore_river`, `explore_lake` (w1, kệ, q5).
-- **Màu:** Học: Sandy beach `vang_hoe`, Rocky beach `nau_dat`, Island `gi_dong`, Bay `cham`. Chơi: Bãi cát `vang_hoe`, Bãi đá `nau_dat`, Đảo `gi_dong`, Sông hoặc hồ `do_son`.
+- **Dùng lại:** `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha` `w1` (hàng rào tre); `lon-len/con-vat-de-trung` `tray_turtles` (w2); bài 4 `explore_river`, `explore_lake` (w1, kệ, q5). *(SK-071 bước 2: sông, hồ không còn ở Chơi, chỉ còn w1, q5.)*
+- **Ảnh giỏ (SK-071 bước 2, 29/11), không ảnh mới:** giỏ "Island" `tray_rock_islands` (thẻ cũ đảo đá Hạ Long thành giỏ, cùng ảnh, cùng crop); giỏ "Sandy beach" bãi biển vắng (`goi-ten-va-nhom-dong-vat/oc-bach-tuoc-va-con-vat-bien` `q3`); giỏ "Rocky beach" ảnh sóng xô vào đá của từ `wave` (thêm mục cắt vuông). Thẻ mới `tray_small_island` chép mục Discoverer `be-mat-trai-dat/dat-va-nuoc-tren-trai-dat` `q3_island` (phải khác file với `explore_island`). Thẻ cùng giỏ: đảo xanh, đảo nhỏ (giỏ đảo); bãi cát (giỏ bãi cát); bãi đá (giỏ bãi đá).
+- **Số chỗ dùng mỗi ảnh trong bài** (luật 7 tối đa ba chỗ), các ảnh của màn giỏ; chốt sau `images check`:
+
+  | Ảnh (gốc) | Chỗ dùng trong bài | Số chỗ |
+  | --- | --- | --- |
+  | `tray_rock_islands` Hạ Long | giỏ "Island" (trước là thẻ), thẻ thưởng | 2 |
+  | `oc-bach-tuoc-va-con-vat-bien/q3` bãi biển vắng | giỏ "Sandy beach" | 1 |
+  | `wave` sóng xô vào đá | từ `wave`, giỏ "Rocky beach" | 2 |
+  | Discoverer `q3_island` đảo nhỏ | thẻ | 1 |
+  | `explore_island` đảo xanh | ô Học, thẻ, q1, q3, q6, từ `island` | sáu (từ trước, không do giỏ; SK-077) |
+  | `explore_sandy` bãi cát | ô Học, thẻ, w3, q1, q4, từ `beach`, `sand` | bảy (từ trước; SK-077) |
+  | `explore_rocky` bãi đá | ô Học, thẻ, q1, q2, q4 | năm (từ trước; SK-077) |
+- **Màu:** Học: Sandy beach `vang_hoe`, Rocky beach `nau_dat`, Island `gi_dong`, Bay `cham`. Giỏ: Đảo `gi_dong`, Bãi cát `vang_hoe`, Bãi đá `nau_dat` (nhóm Sông hoặc hồ `do_son` đã bỏ).
 
 ## Ghi chú cho dev
 
-- **Block và format:** Học `explore_groups` bốn nhóm + `word_list` (beach, island, bay). Chơi `build_tray` ba chỗ, ba nhóm `required`, một nhóm `limit`, sáu món. Khởi động `single_choice` (w1, hai lựa chọn), `true_false` (w2 Đúng, w3 Đúng). Quiz `single_choice` (q1 ba lựa chọn; q3, q4 hai lựa chọn), `true_false` (q2 Đúng, q5 Sai, q6 Sai). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`islands_float`). Không có `labels` ở câu `true_false`.
-- **Màn Chơi, ví dụ để kiểm (SK-072, `fill_no_limit`):** Bãi cát, Bãi đá, Đảo xanh → `balanced`; Bãi cát, Đảo xanh, Đảo đá → `balanced`; Bãi đá, Đảo xanh (hai món) → `start`; đưa Dòng sông hay Cái hồ vào → món bị từ chối, trượt về kệ, app đọc `has_limited`, khay không đổi.
+- **Block và format:** Học `explore_groups` bốn nhóm + `word_list` (beach, island, bay). Chơi `sort_into_groups` (SK-071 bước 2): ba giỏ (`tray_rock_islands`, `tray_sandy`, `tray_rocky`, theo thứ tự mở), bốn thẻ, không món bẫy. Khởi động `single_choice` (w1, hai lựa chọn), `true_false` (w2 Đúng, w3 Đúng). Quiz `single_choice` (q1 ba lựa chọn; q3, q4 hai lựa chọn), `true_false` (q2 Đúng, q5 Sai, q6 Sai). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`islands_float`). Không có `labels` ở câu `true_false`.
+- **Màn Chơi, ví dụ để kiểm (`sort_into_groups`, từng giỏ một):** mở màn → `start`, giỏ "Island" mở; chạm Cát trắng → thẻ về kệ, đọc `feedback` ("Look at the soft, pale ground here."); chạm Đảo xanh, Đảo nhỏ → giỏ đóng, giỏ "Sandy beach" mở; chạm Đá tròn → thẻ về kệ, đọc `feedback` ("Look at the big, round, hard lumps."); chạm Cát trắng → giỏ đóng, giỏ "Rocky beach" mở; chạm Đá tròn → `done` và mũi tên sang Quiz.
+- **Khoá giỏ `tray_rock_islands`** là khoá thẻ cũ (thẻ thưởng `ha_long_bay_card` trỏ tới); mục ảnh đổi từ thẻ sang giỏ, cùng ảnh. Giỏ `tray_rocky` dùng ảnh của từ `wave` (mục cắt vuông riêng).
 - **Khởi động:** w1 → `nui-song-va-bien/song-va-ho` (id có sẵn); w2 → `lon-len/con-vat-de-trung` (đã có id); w3 → `nui-song-va-bien/dat-lien-va-bien` (id có sẵn).
 - **Thẻ thưởng:** `ha_long_bay_card` (dự phòng `rock_islands_card`), bộ `landforms`, `rarity: rare`.
 - **Từ EN có thể ngoài Starters/Movers:** sandy, rocky, foam, slippery, sandcastle, island, bay, curving, hug, Cat Ba, Phu Quoc, Ly Son, Ha Long, drifting, turtles, hatch. Nghe thử giọng EN đọc "Cat Ba, Phu Quoc, Ly Son", "Ha Long Bay", "sandcastle"; giọng VI đọc "Lý Sơn", "trơn trượt", "lâu đài cát".

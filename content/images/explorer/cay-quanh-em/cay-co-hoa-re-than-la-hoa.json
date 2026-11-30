@@ -286,22 +286,6 @@
       "same_as": "vocab.leaf",
       "lesson": "sinh-vat-song-o-dau/dang-song-da-chet-chua-tung-song"
     },
-    "q5.q5_flower": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Cucurbita_maxima_Hokkaido-K%C3%BCrbis_flower.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Cucurbita_maxima_Hokkaido-K%C3%BCrbis_flower.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Cucurbita maxima Hokkaido-Kürbis flower",
-      "author": "Maja Dumat from Deutschland (Germany)",
-      "license": "CC BY 2.0",
-      "license_url": "https://creativecommons.org/licenses/by/2.0",
-      "note": "Designer (agent) 18/11, SK-051: bản cắt khung choice_3 của tray.tray_pumpkin_flower.",
-      "crop": {
-        "left": 0.182,
-        "top": 0.3,
-        "width": 0.636,
-        "height": 0.4
-      }
-    },
     "q5.q5_root": {
       "source": "Wikimedia Commons",
       "source_url": "https://commons.wikimedia.org/wiki/File:Exposed_tree_roots_along_Clearwater_River.jpg",
@@ -371,6 +355,46 @@
     },
     "reward.portulaca_card": {
       "same_as": "learn.explore.explore_look"
+    },
+    "tray.tray_fruits": {
+      "same_as": "learn.explore.explore_eat_fruits",
+      "lesson": "cay-quanh-em/rau-qua-ta-an-la-phan-nao-cua-cay"
+    },
+    "tray.tray_flowers": {
+      "same_as": "tray.tray_lotus",
+      "lesson": "thoi-tiet-va-cac-mua/mua-xuan-va-mua-he"
+    },
+    "tray.tray_buds": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:LotusBud0048a.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/LotusBud0048a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Closed pink lotus bud",
+      "author": "Frank \"Fg2\" Gualtieri",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:LotusBud0048a.jpg",
+      "crop": {
+        "left": 0.125,
+        "top": 0,
+        "width": 0.75,
+        "height": 1
+      },
+      "note": "designer 29/11 tối (E1c): ảnh mới, nụ sen khép trước lá sen, cắt vuông giữa"
+    },
+    "q5.q5_stem": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Corn_marigold_with_knapweed.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/4/44/Corn_marigold_with_knapweed.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "A green stem with a flower",
+      "author": "Lee Raye",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "crop": {
+        "left": 0.0,
+        "top": 0.03,
+        "width": 1.0,
+        "height": 0.2999
+      },
+      "note": "designer 29/11 đêm (SK-082 E2b): bản cắt khung 5:2 (thẻ lựa chọn) của ảnh cay-quanh-em/cay-co-hoa-re-than-la-hoa learn.explore.explore_stem; ghi đủ nguồn vì same_as không mang crop riêng. Dời lên để thấy bông hoa vàng và thân cây ngay dưới."
     }
   }
 }

@@ -82,7 +82,7 @@
       },
       "note": "Chép mục gốc `q2.q2_ferns` ở discoverer/khung-long/trai-dat-rat-lau-ve-truoc (same_as không trỏ được sang nhóm tuổi khác); cùng ảnh, cùng giấy phép."
     },
-    "tray.tray_lotus": {
+    "tray.tray_water": {
       "same_as": "tray.tray_lotus",
       "lesson": "sinh-vat-song-o-dau/vat-song-hay-khong-song"
     },
@@ -161,7 +161,7 @@
       },
       "note": "SK-046 (designer 14/11): Bèo tây nở hoa tím. Crop cho khung sq."
     },
-    "tray.tray_bamboo": {
+    "tray.tray_land": {
       "same_as": "reward.bamboo_card",
       "lesson": "sinh-vat-song-o-dau/vat-song-hay-khong-song"
     },
@@ -236,26 +236,6 @@
         "height": 0.6
       },
       "note": "SK-046 (designer 14/11): Rễ đước chằng chịt trên nền bùn (Indonesia). Crop cho khung c3."
-    },
-    "q3.q3_bamboo": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Bamboos_bambusa_vulgaris_sao_paulo_botanical_garden_brazil.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/92/Bamboos_bambusa_vulgaris_sao_paulo_botanical_garden_brazil.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Bamboos bambusa vulgaris sao paulo botanical garden brazil",
-      "author": "Yuri Ribeiro Sucupira",
-      "license": "CC0 1.0",
-      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-      "crop": {
-        "left": 0.0,
-        "top": 0.1452,
-        "width": 1,
-        "height": 0.7096
-      },
-      "note": "SK-046 (designer 14/11): Bụi tre gai (Bambusa vulgaris) trong công viên. Crop cho khung c3."
-    },
-    "q3.q3_lotus": {
-      "same_as": "w1.w1_lotus",
-      "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha"
     },
     "q4": {
       "same_as": "w1",
@@ -426,6 +406,27 @@
         "height": 1.0
       },
       "note": "SK-046 (designer 14/11): Giọt nước tròn trên lá sen. Crop cho khung sq."
+    },
+    "q3.q3_sun": {
+      "same_as": "learn.explore.explore_sunny",
+      "lesson": "thoi-tiet-va-cac-mua/thoi-tiet-hom-nay",
+      "note": "designer 29/11 đêm (SK-082 E2b): theo brief `explore_sunny` (thoi-tiet-va-cac-mua/thoi-tiet-hom-nay) → ảnh gốc thoi-tiet-va-cac-mua/thoi-tiet-hom-nay learn.explore.explore_sunny"
+    },
+    "q3.q3_bottle": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Bottle_of_Water.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Bottle_of_Water.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "A bottle of water",
+      "author": "Jiafei Slay Queen",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "note": "designer 29/11 đêm (SK-082 E2b): chép mục `q4.q4_bottle` ở discoverer/ho-hap/vi-sao-ta-phai-tho (same_as không qua nhóm tuổi; brief `q4_bottle`).",
+      "crop": {
+        "left": 0,
+        "top": 0.1,
+        "width": 1.0,
+        "height": 0.3
+      }
     }
   }
 }

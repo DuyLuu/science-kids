@@ -260,130 +260,126 @@ term_keys: permeable, impermeable, sandstone
 
 ## Chơi
 
-> Bé chọn ba dấu hiệu cho thấy nước đang thấm vào đá: giọt nước biến mất, bọt khí cứ nổi lên, vết ướt loang rộng. Không được chọn cảnh nước không thấm vào.
-> - Ba món bẫy theo `_topic.md`, mỗi món giống một nhóm: giọt nước đọng tròn trên đá cẩm thạch (giống nhóm giọt nước), nước trượt khỏi đá phiến (cũng là nước chảy trên mặt đá, giống nhóm vết ướt), chỉ hai bọt khí bám trên đá hoa cương (giống nhóm bọt khí).
-> - Nhãn món cùng một dạng câu: việc xảy ra, rồi tên đá ("Drop disappears on sandstone" · "Giọt nước biến mất trên sa thạch").
-> - Cả kệ là hình tự vẽ của bộ "Bàn tay thử đá" (`_topic.md`: bài năm kệ toàn hình vẽ), vì cảnh nước thấm vào đá khó chụp cùng một kiểu.
+> Xếp vào hai giỏ cùng lúc (`sort_into_groups`, SK-079, 29/11, nháp AI; thay khay `build_tray` đã bỏ ở SK-078). **Chia giỏ lại** theo bảng rà SK-079: ba nhóm khay cũ (giọt nước biến mất, bọt khí nổi lên mãi, vết ướt loang rộng) đều là "thấm"; ý chính hai, ba và Mục tiêu ("sort rocks into permeable and impermeable") là thấm / không thấm. Hai giỏ: "Permeable" · "Thấm nước" (năm thẻ) và "Impermeable" · "Không thấm nước" (ba thẻ: giọt nước đọng tròn trên đá cẩm thạch, nước trượt khỏi đá phiến, chỉ hai bọt khí trên đá hoa cương). Tám thẻ (trần Discoverer). Thẻ sai không vào giỏ; xếp hết tám thẻ là xong.
+> - **Nhóm `limit` cũ thành giỏ thật** (PM chốt qua đêm, Duy xem lại): ba cảnh "nước không vào" là ý chính ba và nửa kia của Mục tiêu. Không còn món bẫy. Mỗi thẻ giỏ "Không thấm nước" vẫn giống một thẻ thấm (giọt nước, nước chảy trên mặt đá, bọt khí), nên bé phải đọc kết quả phép thử, không xếp theo hình.
+> - Bỏ thẻ "Drop disappears on chalk" (`tray_drop_chalk`; không bài nào dùng lại) để tổng là tám; lệch 5·3. Giỏ "Thấm nước" vẫn có đủ ba dấu hiệu (giọt nước biến mất, bọt khí, vết ướt) trên cả sa thạch lẫn đá phấn.
+> - **Nhãn thẻ viết lại 29/11 chiều** (tester SK-079 "Nội dung lô giỏ Discoverer": cả tám nhãn cũ kể luôn kết quả phép thử, "spreads", "disappears", "bubbles keep rising" là thấm, "stays round", "runs off", "only two bubbles" là không thấm; bé đọc nhãn là xong, bài thành đọc hiểu). Nhãn mới chỉ gọi **phép thử và tên đá**, không nói kết quả: "Drops on …" · "Nhỏ nước lên …" (năm thẻ thử nhỏ giọt: đá phấn, đá cẩm thạch, đá phiến, sa thạch, và "Sandstone, a bit later" · "Sa thạch, một lát sau" để khác thẻ sa thạch kia), "… in water" · "… trong cốc nước" (ba thẻ thử thả vào cốc: sa thạch, đá hoa cương, đá phấn). Bé phải nhìn hình (chấm ẩm, giọt tròn, dòng nước trượt đi, chuỗi bọt hay hai bọt) để biết kết quả. Tên đá vẫn có: bé nhớ đá nào thấm từ ô Học là áp dụng kiến thức, không phải dò chữ. Không nhãn nào có chữ "permeable" hay "thấm". `feedback` giữ (hỏi điều thấy trong hình, không gọi tên giỏ). **Cần sinh lại clip** mười sáu chuỗi nhãn (tám EN, tám VI).
+> - (Lượt trước: nhãn thẻ giữ nguyên, cùng một dạng câu: việc xảy ra, rồi tên đá.)
+> - Cả kệ là hình tự vẽ của bộ "Bàn tay thử đá" (`_topic.md`: bài năm kệ toàn hình vẽ).
+> - Ảnh giỏ là **hai hình vẽ mới** cùng bộ "Bàn tay thử đá": mặt cắt phóng to bên trong hòn đá (khe giữa các hạt, nước len vào; tinh thể khít chặt, giọt nước nằm trên). Lý do: hai ô Học `explore_permeable`, `explore_impermeable` đã ba chỗ mỗi ô (ô Học, thẻ q2, từ vựng) và gần giống thẻ; ảnh mẫu sa thạch đã ba chỗ; ảnh mẫu đá phấn, đá cẩm thạch, đá phiến là lựa chọn câu q3, đặt ở giỏ sẽ lộ đáp án q3. Hình mặt cắt không giống thẻ nào (thẻ là cảnh nhìn ngoài mặt đá, trong cốc) và dạy luôn chữ "tiny gaps" của giải thích câu q4.
 
 ### tray
 id: 1b97713b-9d1f-4cf7-81c4-70e73c521094
-type: build_tray
+type: sort_into_groups
 version: 1
-prompt.en: Find three signs that water soaks in
-prompt.vi: Tìm ba dấu hiệu nước thấm vào đá
-capacity: 3
-success_when: all_required_and_no_limit
-messages.start.en: Find a drop, bubbles and a wet patch.
-messages.start.vi: Em tìm giọt nước, bọt khí và vết ướt nhé.
-messages.full.en: No more room! Tap one to take it off.
-messages.full.vi: Hết chỗ rồi! Em chạm vào để bỏ ra nhé.
-messages.balanced.en: Great! Water soaks into these rocks.
-messages.balanced.vi: Tuyệt! Nước thấm được vào những hòn đá này.
-messages.has_limited.en: That rock keeps water out. It is impermeable.
-messages.has_limited.vi: Hòn đá đó không cho nước vào. Đó là đá không thấm nước.
-messages.missing.tray_drop.en: You still need a drop that disappears.
-messages.missing.tray_drop.vi: Em còn thiếu một giọt nước biến mất.
-messages.missing.tray_bubbles.en: You still need bubbles that keep rising.
-messages.missing.tray_bubbles.vi: Em còn thiếu bọt khí nổi lên mãi.
-messages.missing.tray_wet.en: You still need a wet patch that spreads.
-messages.missing.tray_wet.vi: Em còn thiếu một vết ướt loang rộng.
+prompt.en: Sort the water test results.
+prompt.vi: Em xếp kết quả thử nhỏ nước vào đúng giỏ nhé.
+messages.start.en: Look at each test. Did water get into the rock?
+messages.start.vi: Em xem từng phép thử. Nước có vào được trong đá không?
+messages.done.en: Great! Some rocks let water in. Some keep it out.
+messages.done.vi: Tuyệt! Có loại đá cho nước vào, có loại giữ nước ở ngoài.
+> `prompt` năm từ, `start` hai câu bốn và sáu từ (hỏi đúng tiêu chí, không chỉ thẻ nào vào giỏ nào), `done` hai câu năm và bốn từ. `done` là chữ mới: `balanced` cũ ("Water soaks into these rocks.") sai khi màn có cả đá không thấm. **Chạy lại `tts`** cho `prompt`, `start`, `done`.
+> Bỏ `capacity`, `success_when`, `messages.full`, `messages.has_limited`, `messages.missing.*`. Ba nhóm cũ `tray_drop`, `tray_bubbles`, `tray_wet` gộp thành `tray_permeable`; nhóm `tray_not_soaking` đổi khoá thành `tray_impermeable`, bỏ `role: limit`, thành giỏ.
 
-#### group tray_drop
-label.en: Drop disappears
-label.vi: Giọt nước biến mất
+#### group tray_permeable
+label.en: Permeable
+label.vi: Thấm nước
 color: cham
-role: required
+image.brief: [hình vẽ] Bộ "Bàn tay thử đá": mặt cắt phóng to bên trong một mẩu sa thạch, vẽ như nhìn qua một ô tròn lớn (không vẽ kính lúp có cán): những hạt cát tròn màu vàng nâu xếp cạnh nhau, giữa các hạt có khe hở nhỏ; vài giọt nước xanh nhạt từ mặt trên đang len xuống các khe; nền kem trơn; không có tay, không có chữ, không có mũi tên, không có số. Cùng nét, cùng màu đá với các hình vẽ khác của bài. Từ khoá tìm ảnh (EN): sandstone pores water cross section illustration
+image.alt.en: Water going into gaps between grains
+image.alt.vi: Nước len vào khe giữa các hạt
+> [CẦN KIỂM] Sa thạch có nhiều khe rỗng nhỏ nối với nhau giữa các hạt cát, nên nước đi vào được (ghi chú ở Ý chính).
 
-#### group tray_bubbles
-label.en: Bubbles keep rising
-label.vi: Bọt khí nổi lên mãi
-color: vang_hoe
-role: required
-
-#### group tray_wet
-label.en: Wet patch spreads
-label.vi: Vết ướt loang rộng
-color: gi_dong
-role: required
-
-#### group tray_not_soaking
-label.en: Not soaking in
-label.vi: Không phải nước thấm vào
-color: nau_dat
-role: limit
+#### group tray_impermeable
+label.en: Impermeable
+label.vi: Không thấm nước
+color: do_son
+image.brief: [hình vẽ] Bộ "Bàn tay thử đá": cùng khung ô tròn với giỏ "Thấm nước", mặt cắt phóng to bên trong một mẩu đá cẩm thạch: những tinh thể trắng vân xám khít chặt vào nhau, không có khe hở; một giọt nước tròn nằm trên mặt trên, không đi vào trong; nền kem trơn; không có tay, không có chữ, không có mũi tên, không có số. Từ khoá tìm ảnh (EN): marble interlocking crystals cross section illustration
+image.alt.en: Tight crystals with a drop on top
+image.alt.vi: Tinh thể khít chặt, giọt nước nằm trên mặt
+> [CẦN KIỂM] Tinh thể đá cẩm thạch xếp khít, gần như không có khe rỗng, nên nước gần như không thấm (ghi chú `rocks_never_soak_water`). Màu như ô Học "Không thấm nước" (`do_son`); giỏ kia `cham` như ô "Thấm nước".
 
 #### item tray_wet_chalk
-label.en: Wet patch spreads on chalk
-label.vi: Vết ướt loang rộng trên đá phấn
-group: tray_wet
+label.en: Drops on chalk
+label.vi: Nhỏ nước lên đá phấn
+group: tray_permeable
+feedback.en: The wet patch grows. Where is the drop going?
+feedback.vi: Vết ướt loang to dần. Giọt ấy đi đâu?
 image.brief: [hình vẽ] Bộ "Bàn tay thử đá": một hòn đá phấn trắng, trên mặt có một vết ướt xám nhạt loang to, mép vết ướt có vài vòng loang nhẹ cho thấy đang lan ra; không có giọt nước đọng; nền kem trơn; không có tay, không có chữ.
 image.alt.en: A wet patch on a white rock
 image.alt.vi: Vết ướt trên hòn đá trắng
 
 #### item tray_marble_drop
-label.en: Drop stays round on marble
-label.vi: Giọt nước đọng tròn trên đá cẩm thạch
-group: tray_not_soaking
+label.en: Drops on marble
+label.vi: Nhỏ nước lên đá cẩm thạch
+group: tray_impermeable
+feedback.en: The drop stays round on top. Is it going in?
+feedback.vi: Giọt vẫn tròn trên mặt đá. Giọt đã đi vào trong chưa?
 image.brief: [hình vẽ] Bộ "Bàn tay thử đá": một hòn đá cẩm thạch trắng có vân xám, trên mặt có một giọt nước tròn căng, bóng, mặt đá quanh giọt vẫn khô; khác hình `explore_impermeable` (không có ống nhỏ giọt, góc nhìn ngang hơn); nền kem trơn; không có tay, không có chữ.
 image.alt.en: A round drop on a white rock
 image.alt.vi: Giọt nước tròn trên hòn đá trắng
 
 #### item tray_bubbles_sandstone
-label.en: Bubbles keep rising from sandstone
-label.vi: Bọt khí cứ nổi lên từ sa thạch
-group: tray_bubbles
+label.en: Sandstone in water
+label.vi: Sa thạch trong cốc nước
+group: tray_permeable
+feedback.en: Bubbles keep coming. What is pushing the air out?
+feedback.vi: Bọt khí cứ nổi lên. Cái gì đẩy khí ra?
 image.brief: [hình vẽ] Bộ "Bàn tay thử đá": cốc nhựa trong đựng nước, hòn sa thạch vàng nâu dưới đáy, nhiều chuỗi bọt khí nhỏ nổi lên tới mặt nước; khác hình `explore_bubbles` (cốc thấp hơn, góc nhìn chéo); nền kem trơn; không có tay, không có chữ, không có vạch số.
 image.alt.en: Many bubbles rising from a brown rock
 image.alt.vi: Nhiều bọt khí nổi lên từ hòn đá nâu
 
 #### item tray_slate_runoff
-label.en: Water runs off slate
-label.vi: Nước trượt khỏi mặt đá phiến
-group: tray_not_soaking
+label.en: Drops on slate
+label.vi: Nhỏ nước lên đá phiến
+group: tray_impermeable
+feedback.en: It slides away. Did any go inside the rock?
+feedback.vi: Dòng chảy trượt đi. Có chút nào vào trong đá?
 image.brief: [hình vẽ] Bộ "Bàn tay thử đá": một tấm đá phiến xám sẫm đặt hơi nghiêng, nước từ ống nhỏ giọt rơi xuống rồi chảy thành dòng nhỏ trượt khỏi mép đá xuống khay, mặt đá không có vết ướt loang; nền kem trơn; không có tay, không có chữ.
 image.alt.en: Water running off a dark grey rock
 image.alt.vi: Nước trượt khỏi hòn đá xám sẫm
 
 #### item tray_drop_sandstone
-label.en: Drop disappears on sandstone
-label.vi: Giọt nước biến mất trên sa thạch
-group: tray_drop
+label.en: Drops on sandstone
+label.vi: Nhỏ nước lên sa thạch
+group: tray_permeable
+feedback.en: The drop is gone. Where did it go?
+feedback.vi: Giọt ấy biến mất rồi. Nó đi đâu?
 image.brief: [hình vẽ] Bộ "Bàn tay thử đá": một hòn sa thạch vàng nâu có vân sọc, ống nhỏ giọt ở phía trên; chỗ giọt nước vừa rơi chỉ còn một chấm ẩm nhỏ sẫm màu, không có giọt nước đọng; nền kem trơn; không có tay, không có chữ. Khác hình `explore_permeable` (chấm ẩm nhỏ, chưa loang rộng).
 image.alt.en: A damp spot on a brown rock
 image.alt.vi: Chấm ẩm trên hòn đá nâu
 
 #### item tray_granite_bubbles
-label.en: Only two bubbles from granite
-label.vi: Chỉ hai bọt khí từ đá hoa cương
-group: tray_not_soaking
+label.en: Granite in water
+label.vi: Đá hoa cương trong cốc nước
+group: tray_impermeable
+feedback.en: Just two bubbles, then nothing. Was that outside air?
+feedback.vi: Chỉ hai bọt rồi thôi. Đó là khí bám bên ngoài?
 image.brief: [hình vẽ] Bộ "Bàn tay thử đá": cốc nhựa trong đựng nước, hòn đá hoa cương xám lốm đốm dưới đáy, chỉ có hai bọt khí nhỏ bám trên mặt đá, không có chuỗi bọt nổi lên; cùng cỡ cốc và góc nhìn như `tray_bubbles_sandstone`; nền kem trơn; không có tay, không có chữ, không có vạch số. Câu q5 dùng lại hình này.
 image.alt.en: Two bubbles on a grey rock in water
 image.alt.vi: Hai bọt khí trên hòn đá xám trong nước
 > [CẦN KIỂM] Đá hoa cương gần như không thấm; vài bọt khí bám ngoài mặt đá lúc mới thả (ghi chú của Oak).
 
-#### item tray_drop_chalk
-label.en: Drop disappears on chalk
-label.vi: Giọt nước biến mất trên đá phấn
-group: tray_drop
-image.brief: [hình vẽ] Bộ "Bàn tay thử đá": một hòn đá phấn trắng, ống nhỏ giọt ở phía trên; chỗ giọt nước vừa rơi chỉ còn một chấm ẩm nhỏ xám nhạt, không có giọt nước đọng; nền kem trơn; không có tay, không có chữ.
-image.alt.en: A damp spot on a white rock
-image.alt.vi: Chấm ẩm trên hòn đá trắng
-
 #### item tray_bubbles_chalk
-label.en: Bubbles keep rising from chalk
-label.vi: Bọt khí cứ nổi lên từ đá phấn
-group: tray_bubbles
+label.en: Chalk in water
+label.vi: Đá phấn trong cốc nước
+group: tray_permeable
+feedback.en: Why does air keep leaving this rock?
+feedback.vi: Vì sao khí cứ thoát ra khỏi hòn đá này?
 image.brief: [hình vẽ] Bộ "Bàn tay thử đá": cốc nhựa trong đựng nước, hòn đá phấn trắng dưới đáy, một chuỗi dài bọt khí nhỏ nổi lên tới mặt nước; cùng cỡ cốc và góc nhìn như `tray_bubbles_sandstone`; nền kem trơn; không có tay, không có chữ, không có vạch số. Câu q5 dùng lại hình này.
 image.alt.en: A line of bubbles rising from a white rock
 image.alt.vi: Chuỗi bọt khí nổi lên từ hòn đá trắng
 
 #### item tray_wet_sandstone
-label.en: Wet patch spreads on sandstone
-label.vi: Vết ướt loang rộng trên sa thạch
-group: tray_wet
+label.en: Sandstone, a bit later
+label.vi: Sa thạch, một lát sau
+group: tray_permeable
+feedback.en: Why is the rock darker where it got wet?
+feedback.vi: Vì sao chỗ ướt trên đá lại sẫm màu?
 image.brief: [hình vẽ] Bộ "Bàn tay thử đá": một hòn sa thạch vàng nâu có vân sọc, trên mặt có một vết ướt sẫm màu loang to, mép vết ướt có vài vòng loang nhẹ cho thấy đang lan ra; không có giọt nước đọng, không có ống nhỏ giọt; nền kem trơn; không có tay, không có chữ. Khác hình `explore_permeable` (không có ống nhỏ giọt, vết loang to hơn).
 image.alt.en: A wet patch on a brown rock
 image.alt.vi: Vết ướt trên hòn đá nâu
+> `feedback` tám thẻ bảy tới mười từ EN, không có chữ của nhãn giỏ ("permeable", "impermeable"; VI "thấm", "nước", "không"), không dùng "soak"; chỉ trỏ cách đọc kết quả: giọt đi đâu, cái gì đẩy khí ra, giọt có vào trong không, khí bám bên ngoài.
 
 ## Quiz
 
@@ -751,32 +747,42 @@ image.alt.vi: Nước chảy ra từ cây bơm tay của giếng khoan
 
 - **Loại hình:** phần lớn là hình tự vẽ của bộ "Bàn tay thử đá" (gốc bài ba, `explore_scratch`): cả bốn ô Học, cả kệ Chơi, hình câu q4 và ba lựa chọn q4, hình câu q5 và một lựa chọn q5. Câu q1 (cả hình câu hỏi lẫn ba lựa chọn) và thẻ thưởng cũng là hình vẽ (theo hình designer 11/11). Ảnh ở câu w1, q3, q6 và từ `sandstone`, `slate` (mẫu đá, khoáng vật của bài hai, ba, bốn); hình câu w2 là hình vẽ của bài hai. Hình không có chữ, không có vạch số trên ống nhỏ giọt, cốc.
 - **Màu đá trong hình vẽ** theo ảnh Bộ mẫu đá đã chọn: sa thạch vàng nâu có vân sọc, đá phấn trắng, đá cẩm thạch trắng vân xám, đá phiến xám sẫm dạng tấm, đá hoa cương xám lốm đốm. Ba hình cốc nước của kệ (`tray_bubbles_sandstone`, `tray_bubbles_chalk`, `tray_granite_bubbles`) và lựa chọn `q5_none` cùng cỡ cốc, cùng góc nhìn; chỉ khác hòn đá và số bọt khí.
-- **Hình tự vẽ (mười chín):** bốn ô Học (`explore_water`, `explore_permeable`, `explore_bubbles`, `explore_impermeable`); chín món Chơi; hình câu q4 (ba hòn đá khô) và ba lựa chọn q4 (`q4_round`, `q4_gone`, `q4_runoff`: cùng ba hòn đá sau khi nhỏ giọt, chỉ khác vòng khoanh; vòng phải đủ dày để thấy rõ trên iPhone hẹp nhất); hình câu q5 (ba cốc nước), lựa chọn `q5_none`. Rà chữ tester 11/11 (N1): thêm ba hình lựa chọn q4.
+- **Hình tự vẽ (mười chín):** bốn ô Học (`explore_water`, `explore_permeable`, `explore_bubbles`, `explore_impermeable`); chín món Chơi (SK-079: còn tám thẻ, bỏ `tray_drop_chalk`; thêm hai hình vẽ giỏ, xem dưới); hình câu q4 (ba hòn đá khô) và ba lựa chọn q4 (`q4_round`, `q4_gone`, `q4_runoff`: cùng ba hòn đá sau khi nhỏ giọt, chỉ khác vòng khoanh; vòng phải đủ dày để thấy rõ trên iPhone hẹp nhất); hình câu q5 (ba cốc nước), lựa chọn `q5_none`. Rà chữ tester 11/11 (N1): thêm ba hình lựa chọn q4.
 - **Hình tự vẽ thêm (hai, theo hình designer 11/11):** ống nhỏ giọt bằng nhựa (q1); cây bơm tay giếng khoan (thẻ `groundwater_card`). Bài này không còn ảnh nào cần tìm; tổng hai mươi mốt hình vẽ.
-- **Dùng lại trong bài:** `explore_water` (q2); `explore_permeable` (thẻ đúng q2, từ `permeable`); `explore_impermeable` (thẻ q2, từ `impermeable`); `explore_bubbles` (từ `bubble`); `tray_bubbles_chalk`, `tray_granite_bubbles` (q5).
+- **Dùng lại trong bài:** `explore_water` (q2); `explore_permeable` (thẻ đúng q2, từ `permeable`); `explore_impermeable` (thẻ q2, từ `impermeable`); `explore_bubbles` (từ `bubble`); `tray_bubbles_chalk`, `tray_granite_bubbles` (q5). Hai ảnh giỏ (SK-079) là hình mới, không dùng lại.
 - **Dùng lại từ bài khác:** bài hai `magnifying_glass` (w2), `q1_magnifier`, `q1_torch` (q1), `q1` (q3), `tray_sandstone` (q3, q6, từ `sandstone`), `tray_slate` (q3, từ `slate`); bài ba `marble`, `chalk` (q3), `q5_none` (thẻ q2), `q1_water` (q1), `explore_scratch`, `tray_soapstone` (w1, SK-063), `tray_limestone` (w3); bài hai `granite` (w1, SK-063); bài bốn mới `explore_changed`, `q2_wind` (w3); *Núi lửa* `q1_rain` (w3). SK-063: bỏ bốn hình của bài lưu kho *Thang độ cứng Mohs* (`geologist`, `diamond`, `quartz`, `tray_gypsum`); ảnh kim cương thô nay là ảnh riêng của lựa chọn `w1_diamond`.
 - **Cùng kiểu trong một câu:** w1, q3 mẫu đá, khoáng vật cùng nền trắng ngà; q1 ba hình vẽ dụng cụ; q2, q4, q5 toàn hình vẽ cùng bộ.
-- **Màu:** Học: thử nhỏ nước `gi_dong`, thấm nước `cham`, bọt khí `vang_hoe`, không thấm nước `do_son`. Chơi: giọt nước biến mất `cham`, bọt khí nổi lên mãi `vang_hoe`, vết ướt loang rộng `gi_dong`, nhóm `limit` `nau_dat`.
+- **Màn giỏ (SK-079):** hai giỏ, tám thẻ (kệ ba hàng, spec designer). Ảnh giỏ là **hai hình vẽ mới** của bộ "Bàn tay thử đá" (brief ở giỏ `tray_permeable`, `tray_impermeable`): mặt cắt phóng to trong ô tròn, sa thạch có khe giữa các hạt và giọt nước len vào; đá cẩm thạch tinh thể khít chặt, giọt nước nằm trên. Hai hình cùng khung, cùng cỡ, chỉ khác bên trong. Không trùng, không giống thẻ. Mục chọn ảnh `tray.tray_drop_chalk` không còn chỗ trỏ (designer bỏ được).
+- **Số chỗ dùng mỗi ảnh trong bài** (luật 7 tối đa ba chỗ; SK-079, dự kiến theo brief, chốt sau khi chạy `images check`):
+
+  | Ảnh (gốc) | Chỗ dùng trong bài | Số chỗ |
+  | --- | --- | --- |
+  | `explore_permeable` sa thạch có vết ướt | ô Học, thẻ q2_permeable, từ `permeable` | 3 |
+  | `explore_impermeable` giọt nước trên đá cẩm thạch | ô Học, thẻ q2_impermeable, từ `impermeable` | 3 |
+  | `nhin-ky-cac-loai-da/tray_sandstone` mẫu sa thạch | q3_sandstone, câu q6, từ `sandstone` | 3 |
+  | `explore_water`, `explore_bubbles` | ô Học, và câu q2, từ `bubble` | 2 mỗi ảnh |
+  | `tray_bubbles_chalk`, `tray_granite_bubbles` | thẻ, và q5_line, q5_two | 2 mỗi ảnh |
+  | `tray_permeable`, `tray_impermeable` (hình vẽ giỏ mới) | giỏ | 1 mỗi ảnh |
+  | `tray_wet_chalk`, `tray_marble_drop`, `tray_bubbles_sandstone`, `tray_slate_runoff`, `tray_drop_sandstone`, `tray_wet_sandstone` | thẻ | 1 mỗi ảnh |
+- **Màu:** Học: thử nhỏ nước `gi_dong`, thấm nước `cham`, bọt khí `vang_hoe`, không thấm nước `do_son`. Chơi (giỏ, SK-079): Thấm nước `cham`, Không thấm nước `do_son` (cùng màu hai ô Học).
 
 ## Ghi chú cho dev
 
 - **Block và format:**
   - Học: `explore_groups` (`explore`, bốn nhóm), `word_list` (`new_words`, ba từ core).
-  - Chơi: `build_tray` (`tray`): ba chỗ, ba nhóm `required` mỗi nhóm hai món, một nhóm `limit` ba món, chín món. Kệ toàn hình tự vẽ.
+  - Chơi: `sort_into_groups` (`tray`, SK-079): **hai** giỏ cùng lúc (`tray_permeable` năm thẻ, `tray_impermeable` ba thẻ), **tám thẻ**, không món bẫy; giỏ và thẻ có nhãn chữ EN/VI; mọi thẻ có `feedback`. Khoá giỏ mới (ba nhóm cũ gộp thành `tray_permeable`; `tray_not_soaking` đổi thành `tray_impermeable`). Kệ và giỏ toàn hình tự vẽ.
   - Khởi động: `single_choice` (w1, ôn bài ba; w3, ôn bài bốn mới), `true_false` (w2, ôn bài hai, đáp án Đúng).
   - Quiz: `single_choice` (q1, q4, q5), `fill_blank_bank` (q2), `multi_choice` (q3), `true_false` (q6, `speaker: na`, đáp án Sai). Bốn format.
   - DOK từ q1 tới q6: 1, 1, 2, 2, 2, 3. Câu có `misconception`: q6, key `rocks_never_soak_water`.
 - **Vị trí đáp án đúng:** hết hiệu lực 15/11 (SK-047, app xáo lựa chọn và kho thẻ từ).
 - **Tham chiếu (SK-063):** `recall_from.lesson` trỏ `da-va-dat/da-nao-cung-hon` (w1), `da-va-dat/nhin-ky-cac-loai-da` (w2), `da-va-dat/da-sinh-ra-the-nao` (w3, bài mới: chạy `ids` cho bài bốn trước bài này, rồi `ids` bài này để điền id câu w3). Chuỗi VI không còn "Mohs".
 - **`version` (tester SK-063 N1, 22/11):** w1 lên 2 (đổi hai lựa chọn sai, gợi ý, giải thích khi sai, hình câu hỏi). w3 là câu mới, giữ 1. Câu, khối khác giữ.
-- **Màn Chơi, ví dụ để kiểm:**
-  - chạm Giọt nước biến mất trên sa thạch, Bọt khí cứ nổi lên từ đá phấn, Vết ướt loang rộng trên sa thạch → đạt;
-  - chạm Chỉ hai bọt khí từ đá hoa cương → `has_limited`;
-  - chạm Giọt nước biến mất trên đá phấn, Giọt nước biến mất trên sa thạch, Bọt khí cứ nổi lên từ sa thạch (thiếu vết ướt) → `missing.tray_wet`; chạm Vết ướt loang rộng trên đá phấn → `full`; bỏ Giọt nước biến mất trên đá phấn, đặt Vết ướt loang rộng trên đá phấn → đạt.
-- **Dòng điều kiện màn Chơi:** "Cần đủ Giọt nước biến mất, Bọt khí nổi lên mãi, Vết ướt loang rộng · Không phải nước thấm vào". Nhãn món dài (tới năm từ EN, tám tiếng VI); nên xem trên iPhone hẹp nhất.
+- **Màn Chơi, ví dụ để kiểm (`sort_into_groups`, SK-079):** mở màn → tự đọc `start`; Chỉ hai bọt khí từ đá hoa cương vào giỏ "Thấm nước" → thẻ trượt về kệ, hiện `feedback` "Just two bubbles, then nothing. Was that outside air?"; sai lần hai → giỏ "Không thấm nước" sáng; Vết ướt loang rộng trên sa thạch vào "Thấm nước" → thẻ vào giỏ, đọc tên giỏ; xếp hết tám thẻ → `done`, mũi tên sang Quiz. Kệ tám thẻ: ba hàng.
+- **Nhãn thẻ** (29/11 chiều viết lại, dài nhất EN "Sandstone, a bit later" bốn từ, VI "Đá hoa cương trong cốc nước" bảy tiếng): kệ ba hàng ô cao 118, nhãn tối đa hai dòng; nhờ tester xem trên iPhone 16.
 - **Số từ EN trên một màn:**
   - Học khoảng hai mươi chín từ: mục tiêu 8, hướng dẫn 3, bốn nhãn 6, câu dài nhất 9, ô Từ mới 2 (cộng ví dụ dài nhất 9 khi mở ô).
   - Khởi động và Quiz: nhiều nhất là q5 (khoảng hai mươi một: câu hỏi 11, ba nhãn 10), q4 (khoảng mười sáu) và q6 (mười tám).
+  - Chơi (giỏ, SK-079) khoảng bốn mươi lăm: tám tên thẻ 34, hai tên giỏ 2, lời dài nhất 10 (`start`), lệnh 5. Nhiều vì nhãn thẻ là câu kết quả; giữ, vì nhãn chính là điều bé phải đọc.
 - **Thí nghiệm ở nhà (chỉ ghi cho người duyệt):** cùng người lớn, nhỏ nước sạch lên vài hòn đá bằng ống nhỏ giọt hay thìa; thả từng hòn vào cốc nhựa trong có nước, chờ lâu để xem bọt khí có nổi lên mãi không. Không dùng cốc thuỷ tinh, không dùng giấm.
 - **Từ EN có thể ngoài Starters/Movers:** permeable, impermeable, sandstone, slate, bubble, dropper, soak, patch, spread, solid, marble, chalk, granite, groundwater, well, pump.
 - **Giọng đọc:** chuỗi VI không có chữ số, ký hiệu, dấu "—". Nghe thử EN "permeable", "impermeable" (hai từ gần giống nhau, giọng phải đọc rõ "im-") và tiêu đề có dấu hai chấm.

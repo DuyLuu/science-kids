@@ -47,7 +47,7 @@
       "license_url": "https://creativecommons.org/licenses/by/2.0/",
       "note": "SK-061 (designer 19/11): luống rau xà lách xanh mướt dưới nắng sáng, chụp thấp thấy rõ từng luống; không người, không chữ, không nhà kính."
     },
-    "tray.tray_clothes": {
+    "tray.tray_dry": {
       "same_as": "learn.explore.explore_warm"
     },
     "tray.tray_rice": {
@@ -66,7 +66,7 @@
       },
       "note": "SK-061 (designer 19/11): thóc vàng phơi trải trên sân bên đường ở đồng bằng sông Cửu Long dưới nắng, trời xanh mây trắng; cắt bỏ người cào thóc bên trái (tester B1)."
     },
-    "tray.tray_veg": {
+    "tray.tray_grow": {
       "same_as": "learn.explore.explore_plants"
     },
     "tray.tray_cat": {
@@ -211,7 +211,9 @@
       "note": "Designer (agent) 19/11 vẽ bằng SVG theo style E giấy cắt (Duy cho phép ở SK-058, SK-061 khuyến nghị designer 2): lớp giấy phẳng, không nét viền, không gradient, không chữ, không người; bóng giấy nướng sẵn. Cả ba lựa chọn câu q4 cùng là hình vẽ (một câu một kiểu hình): không có ảnh CC0/PD/CC BY hợp lệ cho tủ tối, bậc thềm nắng, phòng tắm tối (ảnh tìm được có nhãn hiệu, người, hoặc nguồn không phù hợp). JPEG 1024×768. Góc phòng tắm gạch xám tối, xô chàm, gáo đỏ, vệt nước trên sàn, cửa sổ nhỏ mờ."
     },
     "q5": {
-      "same_as": "q4.q4_cupboard"
+      "same_as": "learn.explore.explore_cloudy",
+      "lesson": "thoi-tiet-va-cac-mua/thoi-tiet-hom-nay",
+      "note": "designer 29/11 đêm (SK-082 E2b): theo brief `explore_cloudy` (thoi-tiet-va-cac-mua/thoi-tiet-hom-nay) → ảnh gốc thoi-tiet-va-cac-mua/thoi-tiet-hom-nay learn.explore.explore_cloudy"
     },
     "q6": {
       "same_as": "learn.explore.explore_light"
@@ -269,6 +271,30 @@
         "height": 1.0
       },
       "note": "SK-061 (designer 19/11): Mặt Trời buổi sáng qua lớp sương trên sông, vầng tròn dịu không chói, không chụp qua kính lọc; ảnh của U.S. Fish and Wildlife Service (Public domain). Cắt vuông, vầng Mặt Trời giữa khung."
+    },
+    "tray.tray_warm": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Eutropis_multifasciata_at_Zhigao_Canal_Walking_Trail,_Taichung_2022-05-31.jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Eutropis_multifasciata_at_Zhigao_Canal_Walking_Trail%2C_Taichung_2022-05-31.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Eutropis multifasciata at Zhigao Canal Walking Trail, Taichung 2022-05-31",
+      "author": "LiCheng Shih",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.35,
+        "top": 0.15,
+        "width": 0.65,
+        "height": 0.8
+      },
+      "note": "SK-071/SK-079 (designer 29/11): chép mục `w3.w3_lizard` ở discoverer/khung-long/khung-long-la-gi (same_as không trỏ được sang nhóm tuổi khác); cùng ảnh, cùng crop."
+    },
+    "tray.tray_window": {
+      "same_as": "learn.explore.explore_needs",
+      "lesson": "cay-quanh-em/cay-can-gi-de-lon"
+    },
+    "tray.tray_young_rice": {
+      "same_as": "tray.tray_rice",
+      "lesson": "sinh-vat-song-o-dau/noi-song-cua-cay"
     }
   }
 }

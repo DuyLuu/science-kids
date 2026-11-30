@@ -66,39 +66,6 @@
       "same_as": "learn.explore.explore_spring",
       "lesson": "thoi-tiet-va-cac-mua/mua-xuan-va-mua-he"
     },
-    "tray.tray_coat": {
-      "same_as": "learn.explore.explore_cold",
-      "lesson": "thoi-tiet-va-cac-mua/thoi-tiet-hom-nay"
-    },
-    "tray.tray_ball": {
-      "same_as": "tray.tray_ball",
-      "lesson": "thoi-tiet-va-cac-mua/thoi-tiet-hom-nay",
-      "note": "SK-050 (designer 18/11): trỏ quả bóng của bài 1 (ảnh sạch chữ), thay cho same_as sang sinh-vat-song-o-dau (ảnh có chữ \"Baden\")."
-    },
-    "tray.tray_raincoat": {
-      "same_as": "tray.tray_raincoat",
-      "lesson": "thoi-tiet-va-cac-mua/thoi-tiet-hom-nay"
-    },
-    "tray.tray_hat": {
-      "same_as": "tray.tray_hat",
-      "lesson": "chuoi-thuc-an/chuoi-thuc-an-la-gi"
-    },
-    "tray.tray_scarf": {
-      "same_as": "tray.tray_scarf",
-      "lesson": "thoi-tiet-va-cac-mua/thoi-tiet-hom-nay"
-    },
-    "tray.tray_pillow": {
-      "same_as": "tray.tray_pillow",
-      "lesson": "thoi-tiet-va-cac-mua/thoi-tiet-hom-nay"
-    },
-    "tray.tray_tshirt": {
-      "same_as": "tray.tray_tshirt",
-      "lesson": "thoi-tiet-va-cac-mua/thoi-tiet-hom-nay"
-    },
-    "tray.tray_boots": {
-      "same_as": "tray.tray_boots",
-      "lesson": "thoi-tiet-va-cac-mua/thoi-tiet-hom-nay"
-    },
     "q1": {
       "same_as": "w1",
       "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha"
@@ -106,10 +73,6 @@
     "q1.q1_coat": {
       "same_as": "q1.q1_coat",
       "lesson": "thoi-tiet-va-cac-mua/thoi-tiet-hom-nay"
-    },
-    "q1.q1_scarf": {
-      "same_as": "q4.q4_scarf",
-      "lesson": "thoi-tiet-va-cac-mua/mua-xuan-va-mua-he"
     },
     "q1.q1_tshirt": {
       "same_as": "q1.q1_tshirt",
@@ -120,21 +83,9 @@
       "lesson": "thoi-tiet-va-cac-mua/mua-xuan-va-mua-he"
     },
     "q3": {
-      "same_as": "w1",
-      "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha"
-    },
-    "q3.q3_peach": {
-      "same_as": "q1.q1_peach",
-      "lesson": "thoi-tiet-va-cac-mua/mua-xuan-va-mua-he"
-    },
-    "q3.q3_yellow": {
-      "same_as": "q3.q3_yellow",
-      "lesson": "thoi-tiet-va-cac-mua/mua-xuan-va-mua-he",
-      "note": "Lá vàng mới của chủ đề (An autumn leaf, cùng ảnh w2, q4.q4_yellow của mua-thu-va-mua-dong); trỏ tới mục 5:2 của bài 2 vì đúng khung thẻ ba lựa chọn. Không dùng q4_yellow của sinh-vat-song-o-dau (ảnh gốc có tuyết)."
-    },
-    "q3.q3_flame": {
-      "same_as": "q1.q1_flame",
-      "lesson": "thoi-tiet-va-cac-mua/mua-xuan-va-mua-he"
+      "same_as": "q4.q4_yellow",
+      "lesson": "thoi-tiet-va-cac-mua/mua-thu-va-mua-dong",
+      "note": "designer 29/11 đêm (SK-082 E2b): theo brief `q4_yellow` (thoi-tiet-va-cac-mua/mua-thu-va-mua-dong) → ảnh gốc thoi-tiet-va-cac-mua/mua-thu-va-mua-dong q4.q4_yellow"
     },
     "q4": {
       "same_as": "w1",
@@ -236,6 +187,31 @@
       },
       "title": "A red paper star lantern",
       "note": "Designer (agent) 18/11 vẽ bằng SVG theo style E giấy cắt (phiên chính duyệt 18/11, SK-050: ảnh thật hợp lệ duy nhất có nhiều trẻ rõ mặt, crop còn mờ): đèn ông sao năm cánh giấy đỏ son, mỗi cánh hai mặt sáng tối như gấp giấy, lớp dưới #6E2216, sao nhỏ lớp trên và bông giấy vàng hoè ở giữa; tua giấy vàng, nghệ, gỉ đồng treo ở bốn cánh dưới (cánh trên không tua); cán tre có hai đốt; đặt trên một mảnh giấy điệp tròn. Không chữ, không người, không nét viền; bóng giấy (filter paperE) nướng sẵn; nền giấy sáng #FBF6EA. JPEG 1024×1024 (khung 1:1 thẻ thưởng)."
+    },
+    "arrange.arrange_spring": {
+      "same_as": "learn.explore.explore_spring",
+      "lesson": "thoi-tiet-va-cac-mua/mua-xuan-va-mua-he",
+      "note": "Designer 29/11 chiều (SK-080): thẻ ráp hình 1:1; ảnh gốc đã gần vuông (lệch ≤ 5 %), dùng lại nguyên crop."
+    },
+    "arrange.arrange_summer": {
+      "same_as": "learn.explore.explore_summer",
+      "lesson": "thoi-tiet-va-cac-mua/mua-xuan-va-mua-he",
+      "note": "Designer 29/11 chiều (SK-080): thẻ ráp hình 1:1; ảnh gốc đã gần vuông (lệch ≤ 5 %), dùng lại nguyên crop."
+    },
+    "arrange.arrange_autumn": {
+      "same_as": "q4.q4_yellow",
+      "lesson": "thoi-tiet-va-cac-mua/mua-thu-va-mua-dong",
+      "note": "Designer 29/11 chiều (SK-080): thẻ ráp hình 1:1; ảnh gốc đã gần vuông (lệch ≤ 5 %), dùng lại nguyên crop."
+    },
+    "arrange.arrange_winter": {
+      "same_as": "learn.explore.explore_cold",
+      "lesson": "thoi-tiet-va-cac-mua/thoi-tiet-hom-nay",
+      "note": "Designer 29/11 chiều (SK-080): thẻ ráp hình 1:1; ảnh gốc đã gần vuông (lệch ≤ 5 %), dùng lại nguyên crop."
+    },
+    "q1.q1_hat": {
+      "same_as": "w1.w1_hat",
+      "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha",
+      "note": "designer 29/11 đêm (SK-082 E2b): theo brief `w1_hat` (goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha) → ảnh gốc goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha w1.w1_hat"
     }
   }
 }

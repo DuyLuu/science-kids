@@ -67,7 +67,7 @@
       "same_as": "learn.explore.explore_water",
       "lesson": "nui-song-va-bien/dat-lien-va-bien"
     },
-    "tray.tray_lake": {
+    "tray.tray_lakes": {
       "same_as": "learn.explore.explore_lake"
     },
     "tray.tray_ba_be": {
@@ -86,8 +86,7 @@
       "lesson": "nui-song-va-bien/dat-lien-va-bien"
     },
     "tray.tray_pool": {
-      "same_as": "tray.tray_pool",
-      "lesson": "nui-song-va-bien/dat-lien-va-bien"
+      "same_as": "q3.q3_pool"
     },
     "tray.tray_fishtank": {
       "source": "Openverse/Flickr",
@@ -125,8 +124,14 @@
       "same_as": "learn.explore.explore_by_river"
     },
     "q3.q3_pool": {
-      "same_as": "tray.tray_pool",
-      "lesson": "nui-song-va-bien/dat-lien-va-bien"
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Drone_pool_and_deck_chairs_(Unsplash).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Drone_pool_and_deck_chairs_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Drone pool and deck chairs (Unsplash)",
+      "author": "Tim Gouw punttim",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "note": "SK-071/SK-079 (designer 29/11): nơi giữ brief gốc; chép mục ảnh đang trỏ ({\"same_as\":\"tray.tray_pool\",\"lesson\":\"nui-song-va-bien/dat-lien-va-bien\"}), cùng ảnh, cùng crop, để chỗ khác same_as về đây."
     },
     "q4": {
       "same_as": "w1",
@@ -185,6 +190,26 @@
     },
     "reward.ba_be_card": {
       "same_as": "tray.tray_ba_be"
+    },
+    "tray.tray_seas": {
+      "same_as": "q3",
+      "lesson": "goi-ten-va-nhom-dong-vat/oc-bach-tuoc-va-con-vat-bien"
+    },
+    "tray.tray_rivers": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Coal_Creek_04109.JPG",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Coal_Creek_04109.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Coal Creek 04109",
+      "author": "Walter Siegmund",
+      "license": "CC BY 2.5",
+      "license_url": "https://creativecommons.org/licenses/by/2.5",
+      "crop": {
+        "left": 0.17,
+        "top": 0.35,
+        "width": 0.667,
+        "height": 0.5
+      },
+      "note": "SK-071 (content-editor 29/11 chiều): ảnh giỏ \"River\", chép nguyên mục tray.tray_stream của discoverer/be-mat-trai-dat/dat-va-nuoc-tren-trai-dat (same_as không qua nhóm tuổi). Thay explore_mekong, giống thẻ sông rộng. Crop chép y bản gốc (dải ngang); designer cắt lại cho khung giỏ vuông nếu cần. Designer 29/11 chiều: cắt lại vuông 1:1 (khung giỏ tray_item gần vuông), dòng nước giữa đá phủ rêu ở giữa; cùng crop thẻ arrange_stream của Sông hồ bài 1."
     }
   }
 }

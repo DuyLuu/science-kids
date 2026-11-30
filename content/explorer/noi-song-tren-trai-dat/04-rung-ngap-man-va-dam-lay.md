@@ -8,6 +8,7 @@ est_minutes: 6
 sensitive: false
 archived: false
 ai_draft: true
+thinking_tool: cluster
 ---
 
 ## Tiêu đề
@@ -31,7 +32,7 @@ vi: Em kể được tên con vật sống ở nơi đất ngập nước.
 3.en: Birds, fish and crabs live in muddy places.
 3.vi: Chim, cá và cua sống ở nơi bùn lầy.
 > Từ cụ thể tới trừu tượng: nơi nhìn thấy (đất ngập nước, bùn), điều phân biệt hai nơi (nước mặn, nước ngọt), rồi ý chung sửa misconception (nơi lầy lội đầy con vật).
-> **Lệch `_topic.md`:** ý ba EN đổi "live in the mud" thành "live in muddy places". Lý do: chim (sếu, cò) không sống trong bùn; câu mới khớp phụ đề VI "ở nơi bùn lầy" và lệnh phần Chơi "Pick three animals from muddy places" (một ý một chữ). Phiên chính sửa dòng bài 4 ở mục Tổng quan.
+> **Lệch `_topic.md`:** ý ba EN đổi "live in the mud" thành "live in muddy places". Lý do: chim (sếu, cò) không sống trong bùn; câu mới khớp phụ đề VI "ở nơi bùn lầy" và lệnh khay cũ "Pick three animals from muddy places" (một ý một chữ; từ SK-071 `done` của giỏ dùng đúng chữ "live in muddy places"). Phiên chính sửa dòng bài 4 ở mục Tổng quan.
 > [CẦN KIỂM] Nước ở rừng ngập mặn là nước mặn hoặc lợ (bài nói "mặn", và ô Học nói nước biển làm nước ở đó mặn; từ 16/11 không còn nói "mặn như nước biển"); đầm lầy trong bài là đầm lầy nước ngọt (kiểu Tràm Chim, Láng Sen).
 
 ## Khởi động
@@ -107,7 +108,7 @@ feedback_false.vi: Rễ cây rừng ngập mặn đứng trong nước biển m�
 > Bốn ô: hai nơi (rừng ngập mặn nước mặn, đầm lầy nước ngọt), rồi hai con vật Việt Nam sống ở nơi lầy lội (con còng trong bùn, con sếu ở chỗ nước nông).
 > Ô "Mangrove" dùng lại ảnh và nhãn của *Sinh vật sống ở đâu?* bài bốn, nhưng câu chính và ba ví dụ đều mới (không chép "trees with roots in water", "soft, wet mud", "crabs dig holes in the mud", "strong roots hold the mud", "fish hide between the roots"). Câu chính ô "Fiddler crab" gần với một ví dụ cũ của bài đó; ở đây là bé gặp lại, có ảnh con còng thật.
 > Không có cá sấu ở Học, để câu q5 là DOK 2. Không dạy mùa (sếu về Tràm Chim theo mùa khô).
-> SK-070 (25/11, nháp AI): mỗi ô có thêm `fact` ("Bé có biết?"); ô có `fact` thì app không đọc `examples` nữa. Ý quiz cần đã chuyển: "frogs and fish live here" (câu q6) thay bằng `fact` ô "Swamp" (ếch kêu ban đêm); "walks slowly in the swamp" (câu q1 nối sếu với đầm lầy) thay bằng `fact` ô "Crane" (sếu nhảy múa giữa đầm lầy). Cò đậu trong rừng ngập mặn (món Chơi "Egret") không cần cho đạt Chơi: cò thuộc nhóm "Bird", bé đã biết cò ở ruộng, đầm từ chủ đề số một. Bảng hệ quả ở SK-070.
+> SK-070 (25/11, nháp AI): mỗi ô có thêm `fact` ("Bé có biết?"); ô có `fact` thì app không đọc `examples` nữa. Ý quiz cần đã chuyển: "frogs and fish live here" (câu q6) thay bằng `fact` ô "Swamp" (ếch kêu ban đêm); "walks slowly in the swamp" (câu q1 nối sếu với đầm lầy) thay bằng `fact` ô "Crane" (sếu nhảy múa giữa đầm lầy). Cò đậu trong rừng ngập mặn (món Chơi "Egret") không cần cho đạt Chơi: cò thuộc nhóm "Bird", bé đã biết cò ở ruộng, đầm từ chủ đề số một. Bảng hệ quả ở SK-070. (SK-071 29/11: cò không còn là thẻ; ảnh cò bay là ảnh giỏ "Bird", nên dòng hệ quả "món cò bài 4" của SK-070 lô 0 không còn việc.)
 
 ### explore
 id: dec4fb79-afd2-49e8-88ab-f985331c6704
@@ -137,7 +138,7 @@ examples.2.vi: Việt Nam có những rừng ngập mặn rộng lớn
 examples.3.en: egrets rest on the branches
 examples.3.vi: cò đậu nghỉ trên cành cây
 > Câu chính sửa 16/11 (tester n9): bản trước "Mangrove water is salty, like the sea." · "… thì mặn, giống nước biển." nói nước ở đây mặn bằng nước biển, trong khi phần lớn là nước lợ (nước sông pha nước biển). Câu mới nói vì sao nước mặn (nước biển tràn vào, như câu w2), vẫn có chữ "salty" cho câu q4, không so độ mặn với biển.
-> Ví dụ hai là sự thật chung về Việt Nam, không gán tên nơi cho ảnh (ảnh chụp ở Indonesia). Ví dụ ba để món Chơi "Egret" có chỗ dựa trong bài.
+> Ví dụ hai là sự thật chung về Việt Nam, không gán tên nơi cho ảnh (ảnh chụp ở Indonesia). Ví dụ ba để món Chơi "Egret" có chỗ dựa trong bài (từ SK-071, cò là ảnh giỏ "Bird", không còn là thẻ).
 > [CẦN KIỂM] Rừng ngập mặn mọc ở cửa sông, ven biển (nơi sông gặp biển, nước lợ); Việt Nam có rừng ngập mặn lớn (Cần Giờ, Cà Mau); cò đậu nghỉ, làm tổ trong rừng ngập mặn (các sân chim Cà Mau).
 
 #### group explore_swamp
@@ -218,52 +219,49 @@ term_keys: swamp, mud
 
 ## Chơi
 
-> Bé chọn ba con vật sống ở nơi lầy lội; kệ có cá, cua và chim. Đạt khi khay có đủ ba con vật nơi lầy lội (SK-072, `fill_no_limit`: không cần mỗi nhóm một con; cá thòi lòi, cá rô đồng, con cò vẫn đạt). Con vật nơi khác không vào khay: nó trượt về kệ và app đọc `has_limited`. Bỏ "đủ nhóm" không làm mất ý chính (nơi lầy lội có nhiều con vật).
-> Món bẫy giống một nhóm nhưng sống nơi khác: cá heo bơi như cá nhưng sống ngoài biển; chim hồng hoàng là chim của rừng mưa (bài 3); chim cánh cụt hoàng đế là chim của Nam Cực (bài 2). Bé phải nghĩ về nơi sống, không chọn theo dáng.
-> Năm món đúng (cá thòi lòi, cá rô đồng, con còng, con sếu, con cò) cho bé thấy nơi lầy lội có rất nhiều con vật: sửa `swamps_have_no_life` thêm một lần bằng tay. Kệ tám món, toàn ảnh chụp.
-> Không có bẫy giống nhóm "Cua" (tester n7, 16/11, giữ): cua đồng, cua biển bé quen đều hay sống ở bùn ruộng, bùn ven biển, nên một món bẫy "cua không sống ở nơi lầy lội" sẽ nước đôi. Hai bẫy chim (hồng hoàng, chim cánh cụt hoàng đế) khác nhau rõ về nơi sống (rừng, băng).
+> Xếp vào giỏ (`sort_into_groups`, SK-071 bước 2, 29/11, nháp AI; chế độ từng giỏ một): ba giỏ là ba nhóm `required` cũ, đúng ý chính ba "Birds, fish and crabs live in muddy places": "Bird" · "Chim" (con sếu), "Fish" · "Cá" (cá thòi lòi, cá rô đồng), "Crab" · "Cua" (con còng). Bốn thẻ, đều là con vật nơi lầy lội của bài: xếp xong, bé đã gom chim, cá, cua của cùng một nơi bùn lầy (sửa `swamps_have_no_life` bằng tay; `done` nói lại ý đó).
+> Theo luật ticket (mỗi nhóm `required` một giỏ). Nhóm `limit` "Not from muddy places" không phải ý chính của bài (ý chính là nơi lầy lội có nhiều con vật), nên bỏ cả ba món bẫy (cá heo, chim hồng hoàng, chim cánh cụt hoàng đế), không thành giỏ. Ý của bẫy cũ (con vật nơi khác không sống ở đầm lầy) vẫn ở câu q1 (lựa chọn sai chim cánh cụt hoàng đế, cú tuyết).
+> Ảnh giỏ không lấy ô Học: ô "Mangrove", "Swamp" đã bốn, năm chỗ; ô "Fiddler crab", "Crane" là thẻ. Mỗi giỏ dùng ảnh một con khác loài thẻ, cùng loại với tên giỏ: "Bird" là con cò bay (ảnh của thẻ cò cũ; bỏ thẻ cò), "Fish" là cá chép của *Gọi tên và nhóm động vật* bài hai, "Crab" là cua đồng trên bùn của *Gọi tên và nhóm động vật* bài bảy. **Lệch nhỏ (PM chốt qua đêm):** ảnh giỏ khác loài thẻ nhưng cùng loại (cò với sếu, cá chép với cá rô, cua đồng với còng), vì tên giỏ chính là loại con vật; chỗ bé cần nghĩ là cá thòi lòi (cá mà sống trên bùn).
+> Thứ tự giỏ: "Bird" mở trước (lông vũ, chân dài, dễ thấy nhất), rồi "Fish" (bé phải nhận cá thòi lòi là cá, dù nó nằm trên bùn như con còng), "Crab" là giỏ cuối.
 
 ### tray
 id: 0c6e9020-1a6b-4583-aba4-984fa27905c7
-type: build_tray
+type: sort_into_groups
 version: 1
-prompt.en: Pick three animals from muddy places
-prompt.vi: Chọn ba con vật sống ở nơi lầy lội
-capacity: 3
-success_when: fill_no_limit
-messages.start.en: Pick three animals from muddy places.
-messages.start.vi: Em chọn ba con vật sống ở nơi lầy lội nhé.
-messages.balanced.en: Great! They all live in muddy places.
-messages.balanced.vi: Tuyệt! Cả ba con đều sống ở nơi lầy lội.
-messages.has_limited.en: That one does not live in muddy places.
-messages.has_limited.vi: Con này không sống ở nơi lầy lội.
-> Lời nhắn `has_limited` đúng với cả ba món bẫy (cá heo trong ảnh là cá heo biển khơi; chim hồng hoàng, chim cánh cụt hoàng đế). Lời nhắn `balanced` đúng với mọi bộ ba hợp lệ, kể cả ba con cùng nhóm (cá rô đồng sống ở ruộng, đầm; cò kiếm ăn ở ruộng, đầm, rừng ngập mặn).
-> SK-072 (25/11): `success_when` đổi sang `fill_no_limit`; bỏ `messages.full` và ba `messages.missing.*`. `start` cũ "Find a fish, a crab and a bird." · "Em tìm một con cá, một con cua và một con chim nhé." nêu tên ba nhóm, đổi thành lời mời chọn ba con. Sinh lại hai clip `start`.
-> [CẦN KIỂM] Vài loài cá heo (cá heo Irrawaddy) sống ở cửa sông, có khi vào vùng rừng ngập mặn; ảnh `tray_dolphin` là cá heo nhảy giữa biển khơi, nên lời nhắn đúng với ảnh.
-
-#### group tray_fish
-label.en: Fish
-label.vi: Cá
-color: cham
-role: required
-
-#### group tray_crab
-label.en: Crab
-label.vi: Cua
-color: vang_hoe
-role: required
+prompt.en: Put each animal in its basket.
+prompt.vi: Em xếp mỗi con vật vào đúng giỏ nhé.
+messages.start.en: Is it a bird, fish or crab?
+messages.start.vi: Con này là chim, cá hay cua nhỉ?
+messages.done.en: Great! Birds, fish and crabs live in muddy places.
+messages.done.vi: Tuyệt! Chim, cá và cua đều sống ở nơi bùn lầy.
+> E2 (29/11 tối; tester E1e SK-071 mục 8, `age_words_en`): `start` chín từ → bảy ("a" bỏ hai lần); `done` câu sau chín từ → tám ("all" bỏ). VI không đổi. Cần clip EN mới cho `start`, `done`.
+> `prompt` sáu từ, `start` chín từ (đọc ba tên giỏ một lần, như câu mẫu TEMPLATE "Is it a bird or a reptile?"), `done` mười từ (ý chính ba, đúng với cả bộ thẻ; VI "nơi bùn lầy" như ý chính ba VI). Lời `balanced`, `has_limited` của khay SK-072 bỏ. Sinh lại clip `prompt`, `start`, `done` EN và VI.
+> [CẦN KIỂM] Con còng (fiddler crab) là một loài cua; cá thòi lòi là cá.
 
 #### group tray_bird
 label.en: Bird
 label.vi: Chim
 color: gi_dong
-role: required
+image.brief: Dùng lại hình `tray_egret` ở bài `ho-hap/vi-sao-ta-phai-tho`. Từ khoá tìm ảnh (EN): white egret flying over grass
+image.alt.en: An egret flying over the grass
+image.alt.vi: Con cò bay trên bãi cỏ
 
-#### group tray_not
-label.en: Not from muddy places
-label.vi: Không sống ở nơi lầy lội
-color: do_son
-role: limit
+#### group tray_fish
+label.en: Fish
+label.vi: Cá
+color: cham
+image.brief: Dùng lại hình `explore_fish` ở bài `goi-ten-va-nhom-dong-vat/ca-va-luong-cu`. Từ khoá tìm ảnh (EN): common carp swimming underwater side view
+image.alt.en: A carp swimming
+image.alt.vi: Con cá chép đang bơi
+
+#### group tray_crab
+label.en: Crab
+label.vi: Cua
+color: vang_hoe
+image.brief: Dùng lại hình `tray_crab` ở bài `dai-duong/bo-bien-va-vung-trieu`. Từ khoá tìm ảnh (EN): shore crab hiding rock crevice
+image.alt.en: A crab peeking out of a rock crack
+image.alt.vi: Con cua ló ra từ khe đá
+> Sửa 29/11 chiều (tester "Lô nội dung 2" mục a): ảnh cũ cua đồng trên bùn trông giống thẻ con còng trên bùn (cùng loại, cùng nền). Nay là cua đá ló ra từ khe đá ở bờ biển (ảnh thẻ của *Đại dương* bài 7, Discoverer): khác loài, khác nền, vẫn là cua. Ảnh khác nhóm tuổi nên mục chọn ảnh chép nguyên mục, không `same_as`.
 
 #### item tray_mudskipper
 label.en: Mudskipper
@@ -272,15 +270,9 @@ group: tray_fish
 image.brief: Dùng lại hình `mudskipper` ở bài `sinh-vat-song-o-dau/noi-song-cua-con-vat`. Từ khoá tìm ảnh (EN): mudskipper on mud Periophthalmus
 image.alt.en: A mudskipper by the water
 image.alt.vi: Cá thòi lòi bên mép nước
+feedback.en: Look at its fins and tail.
+feedback.vi: Em nhìn vây và đuôi của nó nhé.
 > `alt` riêng của chủ đề (designer 16/11): ảnh thật là cá thòi lòi trên mỏm đá bùn ven nước; `alt` gốc ở *Sinh vật sống ở đâu?* bài bốn chưa đổi.
-
-#### item tray_dolphin
-label.en: Dolphin
-label.vi: Cá heo
-group: tray_not
-image.brief: Dùng lại hình `tray_dolphin` ở bài `goi-ten-va-nhom-dong-vat/dong-vat-co-vu`. Từ khoá tìm ảnh (EN): dolphin jumping out of sea NOAA
-image.alt.en: A dolphin jumping out of the sea
-image.alt.vi: Cá heo nhảy lên khỏi mặt biển
 
 #### item tray_fiddler_crab
 label.en: Fiddler crab
@@ -289,14 +281,8 @@ group: tray_crab
 image.brief: Dùng lại hình `explore_crab`. Từ khoá tìm ảnh (EN): fiddler crab
 image.alt.en: A fiddler crab on the mud
 image.alt.vi: Con còng trên bùn
-
-#### item tray_hornbill
-label.en: Hornbill
-label.vi: Chim hồng hoàng
-group: tray_not
-image.brief: Dùng lại hình `tray_hornbill` ở bài `noi-song-tren-trai-dat/rung-mua-nhiet-doi`. Từ khoá tìm ảnh (EN): Buceros bicornis
-image.alt.en: A hornbill on a branch
-image.alt.vi: Chim hồng hoàng đậu trên cành
+feedback.en: Look at its big claw and hard shell.
+feedback.vi: Em nhìn chiếc càng to và lớp vỏ cứng của nó.
 
 #### item tray_crane
 label.en: Crane
@@ -305,33 +291,21 @@ group: tray_bird
 image.brief: Dùng lại hình `explore_crane`. Từ khoá tìm ảnh (EN): Antigone antigone
 image.alt.en: A crane in shallow water
 image.alt.vi: Con sếu đứng trong nước nông
+feedback.en: Look! Does it have feathers and wings?
+feedback.vi: Em nhìn xem, nó có lông vũ và có cánh không?
 
 #### item tray_perch
 label.en: Climbing perch
 label.vi: Cá rô đồng
 group: tray_fish
-image.brief: Dùng lại hình `tray_perch` ở bài `goi-ten-va-nhom-dong-vat/ca-va-luong-cu`. Từ khoá tìm ảnh (EN): climbing perch Anabas testudineus live
+image.brief: Dùng lại hình `q1_perch` ở bài `goi-ten-va-nhom-dong-vat/ca-va-luong-cu`. Từ khoá tìm ảnh (EN): climbing perch Anabas testudineus live
 image.alt.en: A climbing perch in water
 image.alt.vi: Cá rô đồng dưới nước
+feedback.en: Look at its fins and scales.
+feedback.vi: Em nhìn vây và vảy của nó nhé.
 > Bài gốc ghi: nếu không có ảnh cá rô đồng còn sống hợp lệ thì đổi sang cá rô phi. Khi đó món này đổi nhãn theo ("Tilapia" · "Cá rô phi"); cá rô phi vẫn sống được ở ao, đầm nước ngọt.
 > [CẦN KIỂM] Cá rô đồng sống ở ruộng, ao, đầm lầy nước ngọt.
-
-#### item tray_emperor
-label.en: Emperor penguin
-label.vi: Chim cánh cụt hoàng đế
-group: tray_not
-image.brief: Dùng lại hình `tray_emperor` ở bài `noi-song-tren-trai-dat/nam-cuc`. Từ khoá tìm ảnh (EN): Aptenodytes forsteri
-image.alt.en: An emperor penguin on the ice
-image.alt.vi: Chim cánh cụt hoàng đế trên băng
-
-#### item tray_egret
-label.en: Egret
-label.vi: Con cò
-group: tray_bird
-image.brief: Dùng lại hình `tray_egret` ở bài `ho-hap/vi-sao-ta-phai-tho`. Từ khoá tìm ảnh (EN): white egret flying over grass
-image.alt.en: An egret flying over the grass
-image.alt.vi: Con cò bay trên bãi cỏ
-> Ảnh gốc là cò bay trên bãi cỏ, không phải trên bùn: bé chọn cò vì đã biết cò ở ruộng, đầm (chủ đề số một). Ví dụ ba ô "Mangrove" ("egrets rest on the branches") từ SK-070 (25/11) không còn được đọc; không cần cho đạt Chơi, vì cò thuộc nhóm "Bird" (xếp theo loài) và không lời nhắn nào sai khi bé bỏ qua cò.
+> `feedback` năm tới bảy từ EN, trỏ bộ phận nhìn thấy (vây, vảy, càng, lông vũ), không gọi tên giỏ.
 
 ## Quiz
 
@@ -413,47 +387,46 @@ id: d6a0a693-8f7a-4269-951f-f759607bb0d3
 format: single_choice
 version: 1
 dok: 1
-prompt.en: Which animal digs holes in the mud?
-prompt.vi: Con nào đào hang trong bùn?
+prompt.en: Which place is wet and muddy?
+prompt.vi: Nơi nào ướt và đầy bùn?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
 image.alt.en: A bamboo fence in a garden
 image.alt.vi: Hàng rào tre trước khu vườn
-hint.en: Look at the ground under each animal.
-hint.vi: Em nhìn chỗ dưới chân mỗi con vật nhé.
-explanation_correct.en: Yes! A fiddler crab hides in its hole.
-explanation_correct.vi: Đúng rồi! Con còng trốn trong hang của nó.
-explanation_wrong.en: The answer is the fiddler crab. It digs in mud.
-explanation_wrong.vi: Đáp án là con còng. Còng đào hang trong bùn.
-> DOK 1: nhớ lại câu chính ô "Fiddler crab". Hai lựa chọn sai là con vật của bài 2, bài 3 (hải cẩu trên băng, con lười treo trên cành): nền ảnh khác hẳn bãi bùn.
+hint.en: Where do crabs dig their holes?
+hint.vi: Còng đào hang ở đâu nhỉ?
+explanation_correct.en: Yes! Mangrove mud is wet and soft.
+explanation_correct.vi: Đúng rồi! Bùn rừng ngập mặn ướt và mềm.
+explanation_wrong.en: The answer is the mangrove. It is muddy.
+explanation_wrong.vi: Đáp án là rừng ngập mặn. Ở đó đầy bùn.
+> E2 (content-editor 29/11 tối, nháp AI; SK-082 danh sách E2 #4 bài 4 · q3): câu cũ "Which animal digs holes in the mud?" (còng; ý ba, đã hỏi bốn lần) đổi sang ý một (có nơi ướt và đầy bùn), ý chưa có câu nào hỏi; từ core `mud` ở câu hỏi. Giữ ô q3, `single_choice`, DOK 1, ba lựa chọn. Ba lựa chọn là ba cảnh nơi sống của chủ đề, khác nhau rõ bằng mắt: rừng đước trên bùn (ô Học bài này), sa mạc Xa-ha-ra (bài 7), băng tuyết Bắc Cực (bài 1). Bé chưa học bài 7 vẫn nhận ra cảnh sa mạc bằng mắt (cát vàng, không có nước). Đổi cả câu; khoá mới `q3_mangrove`, `q3_desert`, `q3_ice`; bỏ `q3_sloth`, `q3_seal`, `q3_crab` (dùng lại ảnh, không chỗ nào trỏ khoá của bài này).
 
-#### option q3_sloth
-correct: false
-feedback.en: A sloth hangs high up in the trees.
-feedback.vi: Con lười treo mình trên cây cao.
-label.en: sloth
-label.vi: con lười
-image.brief: Dùng lại hình `explore_trees` ở bài `noi-song-tren-trai-dat/rung-mua-nhiet-doi`. Từ khoá tìm ảnh (EN): Bradypus sloth
-image.alt.en: A sloth hanging from a branch
-image.alt.vi: Con lười treo trên cành cây
-
-#### option q3_seal
-correct: false
-feedback.en: A seal rests on ice and swims.
-feedback.vi: Hải cẩu nằm nghỉ trên băng và bơi lội.
-label.en: seal
-label.vi: hải cẩu
-image.brief: Dùng lại hình `explore_seal` ở bài `noi-song-tren-trai-dat/nam-cuc`. Từ khoá tìm ảnh (EN): Weddell seal Antarctica
-image.alt.en: A seal resting on the ice
-image.alt.vi: Hải cẩu nằm nghỉ trên băng
-
-#### option q3_crab
+#### option q3_mangrove
 correct: true
-label.en: fiddler crab
-label.vi: con còng
-image.brief: Dùng lại hình `explore_crab`. Từ khoá tìm ảnh (EN): fiddler crab
-image.alt.en: A fiddler crab with one big claw
-image.alt.vi: Con còng có một chiếc càng to
-> **Lệch `_topic.md` (chỉ ở chỗ này):** `alt` gốc "A fiddler crab on the mud" · "Con còng trên bùn" có chữ "mud" của câu hỏi (mục Lỗi hay gặp, số mười hai), nên chỗ này dùng `alt` tả chiếc càng to. Các chỗ khác giữ `alt` gốc.
+label.en: mangrove
+label.vi: rừng ngập mặn
+image.brief: Dùng lại hình `explore_mangrove`. Từ khoá tìm ảnh (EN): mangrove forest roots mud Vietnam
+image.alt.en: Mangrove trees in the mud
+image.alt.vi: Rừng cây đước trên bùn
+
+#### option q3_desert
+correct: false
+feedback.en: A desert is very dry, with sand.
+feedback.vi: Sa mạc rất khô, toàn là cát.
+label.en: desert
+label.vi: sa mạc
+image.brief: Dùng lại hình `explore_sahara` ở bài `noi-song-tren-trai-dat/sa-mac`. Từ khoá tìm ảnh (EN): Sahara sand dunes
+image.alt.en: Big sand dunes in the Sahara
+image.alt.vi: Những đồi cát lớn ở Xa-ha-ra
+
+#### option q3_ice
+correct: false
+feedback.en: The Arctic is icy and cold.
+feedback.vi: Bắc Cực đầy băng và lạnh giá.
+label.en: Arctic ice
+label.vi: băng Bắc Cực
+image.brief: Dùng lại hình `explore_ice` ở bài `noi-song-tren-trai-dat/bac-cuc`. Từ khoá tìm ảnh (EN): Arctic sea ice
+image.alt.en: Sea ice on a cold sea
+image.alt.vi: Băng nổi trên biển lạnh
 
 ### q4
 id: 3d4245af-7b65-406e-abfd-7a219a4e5b73
@@ -545,7 +518,7 @@ explanation_wrong.en: This is false. Many animals live in swamps.
 explanation_wrong.vi: Câu này sai. Rất nhiều con vật sống ở đầm lầy.
 feedback_true.en: Cranes and fish find food in swamps.
 feedback_true.vi: Sếu và cá kiếm được thức ăn ở đầm lầy.
-> Câu misconception (`swamps_have_no_life`), bằng hình, DOK 2: bé còn nghĩ "chỗ bùn lầy thì chẳng có gì sống" sẽ chạm gật đầu. Bé áp điều đã học (ô "Swamp" với `fact` ếch kêu ban đêm từ SK-070, trước là ví dụ ba; ô "Fiddler crab", ô "Crane", kệ Chơi) để bác câu nói. Câu khẳng định, không có chữ phủ định; chỉ kiểm một việc: con vật có sống ở đầm lầy không.
+> Câu misconception (`swamps_have_no_life`), bằng hình, DOK 2: bé còn nghĩ "chỗ bùn lầy thì chẳng có gì sống" sẽ chạm ngón cái lên. Bé áp điều đã học (ô "Swamp" với `fact` ếch kêu ban đêm từ SK-070, trước là ví dụ ba; ô "Fiddler crab", ô "Crane", kệ Chơi) để bác câu nói. Câu khẳng định, không có chữ phủ định; chỉ kiểm một việc: con vật có sống ở đầm lầy không.
 > Hình là đầm lầy có sen, không thấy con vật: không làm bằng chứng cho phía nào (cây sen cho thấy nơi này có sự sống, nhưng không phải con vật). Gợi ý trỏ tới các con vật bé vừa gặp, không gọi tên con nào.
 > `explanation_correct` đứng một mình được cho thẻ "Ý sai → Ý đúng" ở bước Tổng kết: "Animals stay away from muddy swamps." → "Swamps are full of birds, fish and plants." (chữ sửa của key trong `_topic.md`).
 > `prompt.vi` sửa 16/11 (tester N3): "đầm lầy lầy lội" lặp âm, nghe vấp; nay "đầm lầy đầy bùn", khớp chữ "muddy" của EN.
@@ -636,12 +609,25 @@ image.alt.vi: Con sếu đứng trong nước nông
   - cá rô đồng (dùng lại): bài gốc ghi có thể phải đổi sang cá rô phi; khi đó báo để đổi nhãn món Chơi.
 - **Cần kiểm thêm (xong 16/11):** ảnh `q1_reptiles` há miệng, thấy rõ răng; designer đã đổi cả chủ đề sang ảnh cá sấu Xiêm miệng khép trên bờ sông bùn (`tray_croc` ở bài 1).
 - **Đầm lầy (xong 16/11):** ảnh đã chọn là đầm sen nước ngọt ở Mỹ, xanh tốt, không thấy con vật; Tràm Chim, Láng Sen không có ảnh dùng được, `brief` đã bỏ "ở châu Á".
-- **Màu:** Học: rừng ngập mặn `nau_dat`, đầm lầy `cham`, con còng `vang_hoe`, con sếu `gi_dong`. Chơi: cá `cham`, cua `vang_hoe`, chim `gi_dong`, không sống ở nơi lầy lội `do_son`.
+- **Màu:** Học: rừng ngập mặn `nau_dat`, đầm lầy `cham`, con còng `vang_hoe`, con sếu `gi_dong`. Giỏ (SK-071, 29/11): chim `gi_dong`, cá `cham`, cua `vang_hoe` (như ba nhóm khay cũ; nhóm `limit` `do_son` bỏ).
+- **Màn giỏ (SK-071 bước 2):** "Bird" là con cò bay trên bãi cỏ (ảnh thẻ cò cũ; thẻ: con sếu), "Fish" là cá chép bơi của *Gọi tên và nhóm động vật* bài hai (thẻ: cá thòi lòi, cá rô đồng), "Crab" là cua đá ló ra từ khe đá của *Đại dương* bài 7 (Discoverer; từ 29/11 chiều, thay cua đồng trên bùn vì giống thẻ con còng; thẻ: con còng). Khung vuông `tray_item`: cò thấy rõ đôi cánh, cá chép thấy cả con và vây, cua đá thấy càng và mắt. Mục ảnh `tray.tray_egret` của bài này đổi thành mục giỏ `tray.tray_bird` (cùng ảnh); `tray.tray_dolphin`, `tray.tray_hornbill`, `tray.tray_emperor` của bài này không còn chỗ nào trỏ tới (khoá gốc ở bài khác còn nguyên).
+- **Số chỗ dùng mỗi ảnh trong bài** (luật 7 tối đa ba chỗ), các ảnh của màn giỏ; chốt sau khi phiên chính chạy `images check`:
+
+  | Ảnh (gốc) | Chỗ dùng trong bài | Số chỗ |
+  | --- | --- | --- |
+  | `ho-hap/tray_egret` cò bay | giỏ "Bird" | 1 (thẻ cũ thành ảnh giỏ) |
+  | `goi-ten…/explore_fish` cá chép | giỏ "Fish" | 1 |
+  | `dai-duong/bo-bien-va-vung-trieu` `tray_crab` cua đá (Discoverer, chép mục) | giỏ "Crab" | 1 |
+  | `mudskipper` cá thòi lòi | thẻ | 1 |
+  | `goi-ten…/tray_perch` cá rô đồng | thẻ | 1 |
+  | `explore_crab` con còng | ô Học, thẻ, q3_crab, từ `fiddler_crab` | 4 (quá luật 7 từ trước, không do giỏ; SK-077) |
+  | `explore_crane` con sếu | ô Học, thẻ, q1_crane, từ `crane`, thẻ thưởng | 5 (quá luật 7 từ trước; SK-077) |
+  | `explore_mangrove`, `explore_swamp` | ô Học, câu hỏi, từ | 4 và 5 (không dùng ở giỏ; SK-077) |
 
 ## Ghi chú cho dev
 
-- **Block và format:** Học `explore_groups` bốn nhóm + `word_list` (swamp, mud). Chơi `build_tray` ba chỗ, ba nhóm `required`, một nhóm `limit`, tám món. Khởi động `single_choice` (w1, hai lựa chọn), `true_false` (w2 Đúng). Quiz `single_choice` (q1, q3, q4; ba lựa chọn), `true_false` (q2 Đúng, q5 Đúng, q6 Sai). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`swamps_have_no_life`). Không có `labels` ở câu `true_false`.
+- **Block và format:** Học `explore_groups` bốn nhóm + `word_list` (swamp, mud). Chơi `sort_into_groups` (SK-071 bước 2): ba giỏ (`tray_bird`, `tray_fish`, `tray_crab`, theo thứ tự mở), bốn thẻ (một, hai, một), không món bẫy. Khởi động `single_choice` (w1, hai lựa chọn), `true_false` (w2 Đúng). Quiz `single_choice` (q1, q3, q4; ba lựa chọn), `true_false` (q2 Đúng, q5 Đúng, q6 Sai). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`swamps_have_no_life`). Không có `labels` ở câu `true_false`.
 - **Thứ tự lựa chọn trong file** (theo bảng ở `_topic.md`; app xáo trên màn, SK-047): w1 đáp án ở chỗ một, q1 chỗ hai, q3 chỗ ba, q4 chỗ một.
-- **Màn Chơi, ví dụ để kiểm (SK-072, `fill_no_limit`):** Cá thòi lòi, Con còng, Con sếu → `balanced`; Cá thòi lòi, Cá rô đồng, Con cò → `balanced`; Con sếu, Con cò (hai món) → `start`; đưa Cá heo, Chim hồng hoàng hay Chim cánh cụt hoàng đế vào → món bị từ chối, trượt về kệ, app đọc `has_limited`, khay không đổi.
+- **Màn Chơi, ví dụ để kiểm (`sort_into_groups`, từng giỏ một):** mở màn → `start`, giỏ "Bird" mở; chạm Con sếu → giỏ đóng, giỏ "Fish" mở; chạm Con còng → thẻ về kệ, đọc `feedback` ("Look at its big claw and hard shell."); chạm Cá thòi lòi, Cá rô đồng → giỏ đóng, giỏ "Crab" mở; chạm Con còng → `done` và mũi tên sang Quiz.
 - **Khởi động trỏ sang bài khác:** w1 → `noi-song-tren-trai-dat/rung-mua-nhiet-doi` (bài 3 phải có id trước khi chạy `ids` bài này); w2 → `sinh-vat-song-o-dau/noi-song-cua-cay` (đã có id).
 - **Từ EN có thể ngoài Starters/Movers:** mangrove, swamp, muddy, mud, sticky, fiddler crab, claw, crane, egret, gibbon, branch, poison dart frog, lotus, grass roots, emperor penguin, snowy owl, sloth, seal, hornbill, dolphin, climbing perch, mudskipper, crocodile, shallow, fresh, salty, rivers. Nghe thử giọng EN đọc "fiddler crab", "mudskipper", "egret"; giọng VI đọc "con còng", "sếu đầu đỏ".

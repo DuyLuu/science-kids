@@ -8,6 +8,7 @@ est_minutes: 6
 sensitive: false
 archived: false
 ai_draft: true
+thinking_tool: cluster
 ---
 
 ## Tiêu đề
@@ -142,7 +143,7 @@ sentence.en: By day, we see the Sun and clouds.
 sentence.vi: Ban ngày, mình thấy Mặt Trời và mây.
 fact.en: Wind blows the clouds across the sky.
 fact.vi: Gió thổi mây trôi ngang bầu trời.
-> [CẦN KIỂM] Mây trôi trên trời vì gió đẩy đi. Nguồn (đã mở 27/11): NOAA, JetStream, "Clouds", https://www.noaa.gov/jetstream/clouds ("Clouds can be carried along by winds of up to 150 mph (240 km/h)…"); NIWA (New Zealand), "Clouds", https://niwa.co.nz/climate-and-weather/clouds ("Clouds move because the wind is carrying the parcel of cloudy air along."). Thêm: National Weather Service, https://www.weather.gov/source/zhu/ZHU_Training_Page/clouds/cloud_development/clouds.htm ("…move from place to place by the wind."). Met Office "Clouds" không nói ý này. Khớp, không đổi câu. Câu không dùng "because", "vì".
+> Đã kiểm E2 (nguồn đã dẫn) Mây trôi trên trời vì gió đẩy đi. Nguồn (đã mở 27/11): NOAA, JetStream, "Clouds", https://www.noaa.gov/jetstream/clouds ("Clouds can be carried along by winds of up to 150 mph (240 km/h)…"); NIWA (New Zealand), "Clouds", https://niwa.co.nz/climate-and-weather/clouds ("Clouds move because the wind is carrying the parcel of cloudy air along."). Thêm: National Weather Service, https://www.weather.gov/source/zhu/ZHU_Training_Page/clouds/cloud_development/clouds.htm ("…move from place to place by the wind."). Met Office "Clouds" không nói ý này. Khớp, không đổi câu. Câu không dùng "because", "vì".
 > Khớp ảnh (nắng xuyên qua mây, dùng lại ảnh *Thời tiết và các mùa* bài 1). Không trùng `fact` ô Cloudy bài đó ("Clouds are made of tiny water drops.") và `fact` lô 2 cầu vồng; không nói mây che Mặt Trời (câu q3, DOK 1), không chữ "plane" của câu q4. Lời dặn ví dụ một ("never look right at the Sun") **không vào `fact`** (Quyết định 29: một lời dặn mỗi bài; bài 6 giữ lời dặn "cùng người lớn" ở ô Night sky; lời dặn mắt đã là câu chính, ý chính ba, câu q6 bài 1 và câu w3 bài 5). **Bỏ lời dặn mắt ở bài 6, Quyết định 47** (PM 27/11). `examples` vẫn giữ trong dữ liệu nhưng app không đọc (PM đã ghi chú ở SK-061 tiêu chí "không nhìn thẳng … ô Học bài 6"). Câu chính tám từ, `fact` bảy từ (chữ in mười lăm). Từ ngoài: không. **SK-061 chờ Duy (bài 6 có thể đổi): nếu đổi bài thì soạn lại.**
 image.brief: Dùng lại hình `explore_cloudy` ở bài `thoi-tiet-va-cac-mua/thoi-tiet-hom-nay`. Từ khoá tìm ảnh (EN): sun behind clouds
 image.alt.en: Sunbeams through the clouds
@@ -178,6 +179,7 @@ examples.4.en: sometimes the Moon is out by day
 examples.4.vi: có hôm, trăng hiện cả ban ngày
 > Ví dụ ba là câu "cùng người lớn" của bài 6 (SK-061 khuyến nghị 3).
 > Ví dụ bốn (lượt 2, tester n12): kệ Chơi xếp trăng vào nhóm "Trời ban đêm", nên nhắc lại ý bài 4 (`moon_only_at_night`) và nối sang thẻ thưởng `day_moon_card`.
+> SK-071 (29/11): Chơi nay là giỏ, thẻ trăng vẫn vào giỏ "Night sky". Giỏ đêm mở trước giỏ ngày, nên bé không bao giờ bị từ chối khi chưa xếp trăng; không lần nào app nói trăng "không thuộc" ban ngày.
 
 #### group explore_near
 label.en: Near us
@@ -187,7 +189,7 @@ sentence.en: Birds and kites fly near us.
 sentence.vi: Chim và diều bay gần mình.
 fact.en: Kites need wind to stay up high.
 fact.vi: Diều cần có gió mới bay lên cao được.
-> [CẦN KIỂM] Diều bay được nhờ gió thổi vào mặt diều; không có gió thì diều rơi xuống. Nguồn (đã mở 27/11): NASA Glenn Research Center, "Beginner's Guide to Kites: Kite flying", https://www.grc.nasa.gov/www/k-12/airplane/kitefly.html ("On windy days, this velocity plus a small tug on the line is usually enough velocity to lift the kite into the air."); Science Learning Hub (New Zealand), "Gliders and kites", https://www.sciencelearn.org.nz/resources/306-gliders-and-kites ("To fly, a kite must have wind (moving air particles)."). Thêm: Smithsonian National Air and Space Museum, https://airandspace.si.edu/stories/editorial/how-kites-fly ("Wind is obviously a big part of kite flying."). Trang `kite1.html` không nói gió. Khớp, không đổi câu. Câu không nói "lực nâng".
+> Đã kiểm E2 (nguồn đã dẫn) Diều bay được nhờ gió thổi vào mặt diều; không có gió thì diều rơi xuống. Nguồn (đã mở 27/11): NASA Glenn Research Center, "Beginner's Guide to Kites: Kite flying", https://www.grc.nasa.gov/www/k-12/airplane/kitefly.html ("On windy days, this velocity plus a small tug on the line is usually enough velocity to lift the kite into the air."); Science Learning Hub (New Zealand), "Gliders and kites", https://www.sciencelearn.org.nz/resources/306-gliders-and-kites ("To fly, a kite must have wind (moving air particles)."). Thêm: Smithsonian National Air and Space Museum, https://airandspace.si.edu/stories/editorial/how-kites-fly ("Wind is obviously a big part of kite flying."). Trang `kite1.html` không nói gió. Khớp, không đổi câu. Câu không nói "lực nâng".
 > Khớp ảnh (diều giấy bay trên trời xanh, dây diều kéo xuống). Không chép ví dụ ("we hold the kite string", "birds land on the trees", "a plane looks small up high"); không chữ "plane", "nearest" của câu q4 (DOK 2). Câu chính sáu từ, `fact` bảy từ (chữ in mười ba). Từ ngoài: không. **SK-061 chờ Duy.**
 image.brief: [ảnh] Một con diều giấy (ưu tiên diều sáo, diều cánh cong Việt Nam) bay trên cánh đồng hay bãi cỏ, trời xanh có mây; thấy rõ dây diều kéo xuống mép khung; có thể có vài con chim nhỏ bay xa; không người rõ mặt (nếu có người thì chỉ thấy tay cầm dây hay dáng xa), không chữ, không logo trên diều. Ảnh ngang có khoảng trống (khung vuông ở Học, khung 4:3 câu q2, thẻ `order_sequence` vuông, thẻ ba lựa chọn 5:2 câu q5, thẻ từ 2:1). Từ khoá tìm ảnh (EN): kite flying field sky; paper kite blue sky string; Vietnamese kite flying
 image.alt.en: A paper kite in a blue sky
@@ -209,7 +211,7 @@ sentence.en: The Sun, Moon and stars are very far.
 sentence.vi: Mặt Trời, trăng và sao đều ở rất xa.
 fact.en: The Sun is bigger than the Moon.
 fact.vi: Mặt Trời to hơn Mặt Trăng đấy.
-> [CẦN KIỂM] Nhìn từ Trái Đất, Mặt Trời và Mặt Trăng trông to gần bằng nhau, nhưng thật ra Mặt Trời to hơn Mặt Trăng khoảng bốn trăm lần (Mặt Trời cũng xa hơn khoảng bốn trăm lần); câu không nêu số. Nguồn (đã mở 27/11): NASA Space Place, "Total solar eclipse", https://spaceplace.nasa.gov/total-solar-eclipse/en/ ("Even though the Moon is 400 times smaller than the Sun, it's also about 400 times closer to Earth than the Sun is."); Royal Museums Greenwich, "Interesting facts about the Moon", https://www.rmg.co.uk/stories/topics/interesting-facts-about-moon ("From Earth, both the Sun and the Moon look about same size." · "In fact the Moon is 400 times smaller than the Sun, but also 400 times closer to Earth."). Khớp.
+> Đã kiểm E2 (nguồn đã dẫn) Nhìn từ Trái Đất, Mặt Trời và Mặt Trăng trông to gần bằng nhau, nhưng thật ra Mặt Trời to hơn Mặt Trăng khoảng bốn trăm lần (Mặt Trời cũng xa hơn khoảng bốn trăm lần); câu không nêu số. Nguồn (đã mở 27/11): NASA Space Place, "Total solar eclipse", https://spaceplace.nasa.gov/total-solar-eclipse/en/ ("Even though the Moon is 400 times smaller than the Sun, it's also about 400 times closer to Earth than the Sun is."); Royal Museums Greenwich, "Interesting facts about the Moon", https://www.rmg.co.uk/stories/topics/interesting-facts-about-moon ("From Earth, both the Sun and the Moon look about same size." · "In fact the Moon is 400 times smaller than the Sun, but also 400 times closer to Earth."). Khớp.
 > Đổi 27/11 (PM, Quyết định 49): bản trước "Starlight travels a long time to us." · "Ánh sao phải đi rất lâu mới tới chỗ mình." nói ý ánh sáng đi trong thời gian dài (cùng họ với số khoảng cách, tuổi sao mà brief lô 4 đã loại; bé năm tuổi chưa có khái niệm ánh sáng "đi"), lại có hai từ ngoài ("starlight", "travels"; lệch Quyết định 30). Câu mới theo hướng (b) của Quyết định 49; hướng (a) (lên núi thì sao không gần hơn) không có nguồn tổ chức và dễ hiểu sai (lên cao thì sao rõ hơn), bỏ. Bản agent web đề xuất "The Sun is much bigger than the Moon." có tám từ, quá trần bảy từ (chữ in mười sáu), nên bỏ "much"; VI thêm "đấy" cho câu nghe tự nhiên, không thêm ý. Soát điều kiện Quyết định 49: bảy từ, không từ ngoài, không số; không "ánh sáng đi", không "Mặt Trời là một ngôi sao"; không nói trăng ở xa nên đi đâu cũng thấy (câu sửa q6 `moon_follows_me`), không nói sao ở xa nhất (đáp án q5), không nói Mặt Trăng ở gần nhất (ngược gợi ý q4 "The Moon is the farthest."); khác ý `fact` ô Very far bài 5 (chờ một lúc thấy thêm sao). **Gần ý thẻ `sun_card` bài 1** ("The Sun is huge, but very far away."): cùng nói Mặt Trời to; khác ở chỗ `fact` so với Mặt Trăng, không nói xa (câu chính ô này đã nói xa); chung ba chữ mở đầu "The Sun is" (khuôn câu, không mang ý), ngoài ra không chung chữ nào. Thẻ ở bài 1, `fact` ở bài 6. Ghi để PM xem. Luật 7: hình ô (người lớn và em nhỏ ngước nhìn sao, dùng chung với ô Very far bài 5) không có Mặt Trời, Mặt Trăng; đây là ô ngoài ảnh duy nhất của bài (Quyết định 40). Không chép ví dụ ("we can never reach them", "they look small from here", "we see the Moon from everywhere"). Câu chính tám từ, `fact` bảy từ (chữ in mười lăm). Từ ngoài: không. **SK-061 chờ Duy.**
 image.brief: Dùng lại hình `explore_far` ở bài `bau-troi-ngay-va-dem/cac-vi-sao`. Từ khoá tìm ảnh (EN): parent child stargazing silhouette
 image.alt.en: A grown-up and child gazing upward
@@ -233,98 +235,119 @@ term_keys: sky, near
 
 ## Chơi
 
-> Bé chọn thứ trên trời ban ngày (Mặt Trời, cầu vồng) và thứ trên trời ban đêm (trăng, sao). Món bẫy là đồ người làm ra trông giống trăng, sao: đèn ông sao, đèn lồng tròn. Đạt khi khay có đủ ba món đúng (`fill_no_limit`, SK-072); món bẫy bị từ chối, không lên khay.
-> **Cả kệ là hình vẽ giấy cắt** (SK-061 khuyến nghị designer 5), sáu món cùng nét, cùng bảng màu, cùng cỡ, nền trơn (SK-059: hai cột).
+> **Bài ráp hình lớn của chủ đề (E2 29/11 tối, nháp AI; PM chốt sau E1 mục 7; lộ trình `_topic.md` khối 06, bậc 4, `capstone`):** ba giỏ, sáu thẻ, **toàn ảnh chụp có sẵn, thẻ lấy từ bài 2 tới 5 của chủ đề** (không vẽ mới, không AI). Thứ tự mở giỏ: "Near us" · "Ở gần mình" (đom đóm của bài 2, đèn đường của bài 3) → "Night sky" · "Trời ban đêm" (trăng tròn, trăng lưỡi liềm của bài 4) → "Day sky" · "Trời ban ngày" (Mặt Trời mọc của bài 3, trăng ban ngày của bài 4). Ráp ba ý chính của bài (trời ngày, trời đêm, gần và xa) và gọi lại cả chủ đề: ngày và đêm (bài 2), Mặt Trời mọc (bài 3), trăng đổi hình và trăng ban ngày (bài 4, `moon_only_at_night`), ánh sáng gần và xa (bài 5). Thẻ sai không vào giỏ; xếp hết sáu thẻ là xong.
+> Thứ tự giỏ: "Near us" mở **đầu tiên** (ý chính ba; hai ánh sáng ban đêm ở gần, bé phải tách khỏi trăng, sao); "Night sky" thứ hai; "Day sky" là giỏ cuối. Lý do "Night sky" trước "Day sky": thẻ trăng ban ngày phải bị từ chối ở giỏ đêm (nó ở trên trời xanh), đúng điều bé học ở bài 4; không có lần từ chối nào trái với bài trước. Đèn đường trong ảnh có trời tím chạng vạng: thẻ đó vào giỏ "Near us" trước khi giỏ "Night sky" mở, nên không nước đôi.
+> Ảnh giỏ (ảnh chụp có sẵn, khác mọi thẻ): "Near us" là đèn lồng giấy tròn (`q1_lantern` bài 4; đã là ảnh giỏ "Near us" ở bài 5); "Night sky" là cánh đồng tối dưới trời sao (`q3_countryside` bài 5; thẻ giỏ này là hai vầng trăng, không có thẻ sao); "Day sky" là nắng xuyên qua tán lá (`explore_light` bài 1; đã là ảnh giỏ ban ngày ở bài 2).
+> *(Lịch sử, trước E2: hai giỏ "Night sky" (trăng, các vì sao) và "Day sky" (Mặt Trời, cầu vồng), bốn thẻ hình vẽ giấy cắt của bài, ảnh giỏ là hai hình vẽ ngôi nhà ngày, đêm của bài 2. Đề xuất cũ cần hai hình vẽ mới (con diều, con chim) cho giỏ "Near us"; E2 không vẽ, dùng ảnh có sẵn. Bốn hình vẽ `tray_sun`, `tray_rainbow`, `tray_moon`, `tray_stars` bỏ, không chỗ nào khác trỏ (grep 29/11 tối).)*
+> *(Lịch sử, các dòng dưới:)* Theo luật: hai nhóm `required` thành hai giỏ (ý chính một, hai). **Bỏ nhóm `limit` "Made by people"** (đèn ông sao, đèn lồng tròn), không thành giỏ: "do người làm ra" không là ý chính bài này (ý chính ba là gần và xa; Quiz q2, q4, q5, q6 lo); thêm giỏ "Near us" cho hai đèn lồng thì giỏ đó chồng lên giỏ trời đêm (đèn lồng cũng sáng ban đêm), bé không trả lời được bằng một câu có hay không. Ý của bẫy cũ (đèn lồng tròn giống trăng mà ở gần, do người làm) có ở bài 4 câu q1, q5; không đề xuất câu mới.
+> Ảnh giỏ: hai hình vẽ ngôi nhà của bài 2 (`explore_day`, `explore_night`; cùng ngôi nhà, cùng khung, chỉ đổi trời): ảnh cảnh khi giỏ nói nơi (trời), cùng loại hình giấy cắt với kệ. Không lấy ô Học: ô Day sky (nắng sau mây) đã năm chỗ trong bài, ô Night sky (`night_sky_card`) là ảnh chụp, ô Near us, Far away không là trời ngày, đêm. Hai hình cảnh có Mặt Trời nhỏ ở góc, trăng lưỡi liềm và vài chấm sao nhỏ trên trời cùng ngôi nhà, cây cau, rặng tre; thẻ là từng vật vẽ to trên nền trơn. Designer xem hai giỏ cạnh kệ: nếu thẻ trăng trông như cắt ra từ hình đêm, báo content-editor.
+> Thứ tự giỏ: **"Night sky" mở trước** dù giỏ ngày quen hơn: Mặt Trăng cũng có khi thấy ban ngày (bài 4, `moon_only_at_night`), nên thẻ trăng phải vào giỏ đêm trước khi giỏ ngày mở; không có lần từ chối nào trái với điều bé vừa học ở bài 4. Lúc giỏ đêm mở, chạm Mặt Trời hay cầu vồng thì thẻ về kệ và bé nghe `feedback`.
 
 ### tray
 id: aa4ffb7e-cce0-4886-8a2a-e9894d280d6e
-type: build_tray
+type: sort_into_groups
 version: 1
-prompt.en: Find things in the day and night sky
-prompt.vi: Tìm những thứ trên trời ban ngày và ban đêm
-capacity: 3
-success_when: fill_no_limit
-messages.start.en: Pick three things up in the sky.
-messages.start.vi: Em chọn ba thứ ở trên bầu trời nhé.
-messages.balanced.en: Great! You know the day and night sky.
-messages.balanced.vi: Tuyệt! Em biết bầu trời ngày và đêm rồi.
-messages.has_limited.en: People made that one.
-messages.has_limited.vi: Cái này do người làm ra.
-> Lời nhắn `has_limited` đúng với cả hai món bẫy (đèn ông sao, đèn lồng tròn), cùng chữ với *Núi, sông và biển*.
-> SK-072: bỏ `messages.full`, `messages.missing.*`. Câu `start` cũ mời chọn hai món (một ngày, một đêm), nay khay cần ba món nên đổi. Kệ có hai món trời ngày, hai món trời đêm: ba món đúng nào cũng có cả ngày lẫn đêm, nên `balanced` vẫn đúng.
+prompt.en: Put each picture in its basket.
+prompt.vi: Em xếp mỗi hình vào đúng giỏ nhé.
+messages.start.en: Look closely. Where is each one?
+messages.start.vi: Em nhìn kỹ nhé. Mỗi thứ ở đâu?
+messages.done.en: Great! You know what is in the sky.
+messages.done.vi: Tuyệt! Em biết trên bầu trời có gì rồi.
+> E2 29/11 tối: `prompt` giữ (sáu từ); `start` mới năm từ (không nêu tên giỏ), `done` mới tám từ (nói lại câu hỏi lớn của bài "Trên bầu trời có gì?"). Cần `tts` `messages.start`, `messages.done` (EN, VI).
 
-#### group tray_day
-label.en: Day sky
-label.vi: Trời ban ngày
-color: vang_hoe
-role: required
+#### group tray_near
+label.en: Near us
+label.vi: Ở gần mình
+color: gi_dong
+image.brief: Dùng lại hình `q1_lantern` ở bài `bau-troi-ngay-va-dem/mat-trang-doi-hinh`. Từ khoá tìm ảnh (EN): round paper lantern glowing night
+image.alt.en: A round paper lantern
+image.alt.vi: Chiếc đèn lồng giấy tròn
 
 #### group tray_night
 label.en: Night sky
 label.vi: Trời ban đêm
 color: cham
-role: required
+image.brief: Dùng lại hình `q3_countryside` ở bài `bau-troi-ngay-va-dem/cac-vi-sao`. Từ khoá tìm ảnh (EN): starry sky over farmland
+image.alt.en: A dark field under twinkling dots
+image.alt.vi: Cánh đồng tối dưới những chấm lấp lánh
 
-#### group tray_made
-label.en: Made by people
-label.vi: Do người làm ra
-color: do_son
-role: limit
+#### group tray_day
+label.en: Day sky
+label.vi: Trời ban ngày
+color: vang_hoe
+image.brief: Dùng lại hình `explore_light` ở bài `bau-troi-ngay-va-dem/mat-troi-cho-anh-sang-va-hoi-am`.
+image.alt.en: Bright rays through green leaves
+image.alt.vi: Tia sáng xuyên qua tán lá xanh
+> Ba nhãn đúng chữ ba ô Học (Near us, Night sky, Day sky; một ý một nhãn). Màu theo ô Học (`gi_dong` ô Near us) và khay cũ (`cham`, `vang_hoe`). Khoá `tray_night`, `tray_day` giữ; `tray_near` mới. Cần `tts` nhãn giỏ `tray_near` (EN, VI; cùng chữ nhãn giỏ bài 5 nhưng khoá khác). Designer: ba mục chọn ảnh giỏ `same_as` (crop vuông) `q1.q1_lantern` của `mat-trang-doi-hinh`, `q3.q3_countryside` của `cac-vi-sao`, `learn.explore.explore_light` của `mat-troi-cho-anh-sang-va-hoi-am`; bỏ hai mục giỏ cũ trỏ hình vẽ `explore_night`, `explore_day`.
 
-#### item tray_sun
-label.en: Sun
-label.vi: Mặt Trời
-group: tray_day
-image.brief: [hình vẽ] Giấy cắt style E, không nét viền, màu từ design tokens: Mặt Trời là một hình tròn vàng hoè, quanh là một vành giấy vàng nhạt lượn sóng (không tia nhọn dài, không mặt người), trên nền giấy xanh da trời trơn. Không chữ. Khung vuông, cùng cỡ, cùng nền với năm món kia của kệ (nền ban ngày xanh nhạt, nền ban đêm xanh than).
-image.alt.en: A yellow paper circle on blue
-image.alt.vi: Hình tròn giấy vàng trên nền xanh
+#### item tray_fireflies
+label.en: Fireflies
+label.vi: Đom đóm
+group: tray_near
+image.brief: Dùng lại hình `tray_firefly_item` ở bài `bau-troi-ngay-va-dem/ngay-va-dem`. Từ khoá tìm ảnh (EN): fireflies glowing night grass
+image.alt.en: Tiny glowing lights over the grass
+image.alt.vi: Những đốm sáng nhỏ trên bãi cỏ
+feedback.en: Look! They glow just above the grass.
+feedback.vi: Em nhìn xem, chúng lập loè ngay trên bãi cỏ.
 
-#### item tray_rainbow
-label.en: Rainbow
-label.vi: Cầu vồng
-group: tray_day
-image.brief: [hình vẽ] Giấy cắt style E: một cầu vồng là các dải giấy cong nhiều màu xếp chồng, hai chân có mây trắng giấy, trên nền giấy xanh da trời trơn. Không chữ. Khung vuông, cùng kiểu với `tray_sun`.
-image.alt.en: Curved paper stripes of many colours
-image.alt.vi: Những dải giấy cong nhiều màu
-
-#### item tray_moon
-label.en: Moon
-label.vi: Trăng
+#### item tray_full_moon
+label.en: Full Moon
+label.vi: Trăng tròn
 group: tray_night
-image.brief: [hình vẽ] Giấy cắt style E: một vầng trăng lưỡi liềm giấy vàng nhạt trên nền giấy xanh than trơn, có hai ba chấm sao nhỏ. Không mặt người, không chú Cuội, không chữ. Khung vuông, cùng kiểu với `tray_sun`.
-image.alt.en: A pale paper curve on navy
-image.alt.vi: Vệt giấy cong vàng nhạt trên nền xanh than
+image.brief: Dùng lại hình `explore_full` ở bài `bau-troi-ngay-va-dem/mat-trang-doi-hinh`. Từ khoá tìm ảnh (EN): full moon over trees
+image.alt.en: A bright white disc in a dark sky
+image.alt.vi: Đĩa trắng sáng trên trời tối
+feedback.en: Is it higher than every roof?
+feedback.vi: Nó có cao hơn mọi mái nhà không?
 
-#### item tray_stars
-label.en: Stars
-label.vi: Các vì sao
+#### item tray_sunrise
+label.en: Sunrise
+label.vi: Mặt Trời mọc
+group: tray_day
+image.brief: Dùng lại hình `explore_sunrise` ở bài `bau-troi-ngay-va-dem/mat-troi-moc-mat-troi-lan`. Từ khoá tìm ảnh (EN): misty sunrise rice field
+image.alt.en: A pink sky over misty fields
+image.alt.vi: Trời hồng trên cánh đồng sương
+feedback.en: Look! The Sun is just coming up.
+feedback.vi: Em nhìn kìa, Mặt Trời vừa nhô lên.
+
+#### item tray_streetlights
+label.en: Streetlights
+label.vi: Đèn đường
+group: tray_near
+image.brief: Dùng lại hình `explore_lights` ở bài `bau-troi-ngay-va-dem/mat-troi-moc-mat-troi-lan`. Từ khoá tìm ảnh (EN): streetlights dusk street
+image.alt.en: Yellow lamps under a purple sky
+image.alt.vi: Đèn vàng dưới trời tím
+feedback.en: Look at the poles along the road.
+feedback.vi: Em nhìn những cột đèn dọc con đường nhé.
+
+#### item tray_thin_moon
+label.en: Thin Moon
+label.vi: Trăng lưỡi liềm
 group: tray_night
-image.brief: [hình vẽ] Giấy cắt style E: nhiều ngôi sao nhỏ là chấm tròn hay sao bốn cánh nhỏ màu trắng, vàng nhạt rải trên nền giấy xanh than trơn; không sao năm cánh (để khác hẳn đèn ông sao), không nối nét chòm sao, không trăng. Không chữ. Khung vuông, cùng kiểu với `tray_sun`.
-image.alt.en: Tiny paper sparkles on navy
-image.alt.vi: Những đốm giấy nhỏ trên nền xanh than
+image.brief: Dùng lại hình `explore_crescent` ở bài `bau-troi-ngay-va-dem/mat-trang-doi-hinh`. Từ khoá tìm ảnh (EN): crescent moon twilight
+image.alt.en: A bright curve of light
+image.alt.vi: Vệt sáng cong cong trên trời
+feedback.en: Is it higher than the treetops?
+feedback.vi: Nó có cao hơn ngọn cây không?
 
-#### item tray_star_lantern
-label.en: Star lantern
-label.vi: Đèn ông sao
-group: tray_made
-image.brief: Dùng lại hình `star_lantern_card` ở bài `thoi-tiet-va-cac-mua/mua-lai-ve`.
-image.alt.en: A red paper star lantern
-image.alt.vi: Chiếc đèn ông sao bằng giấy đỏ
-> Hình vẽ giấy cắt có sẵn (phiên chính duyệt 18/11). Designer xem lại: nền của hình gốc phải hợp với kệ này (nếu gốc là nền trơn sáng thì để nguyên; không cần đổi nền theo ngày, đêm). Món bẫy giống nhóm "Night sky" (hình ngôi sao) nhưng do người làm ra.
-
-#### item tray_round_lantern
-label.en: Round lantern
-label.vi: Đèn lồng tròn
-group: tray_made
-image.brief: [hình vẽ] Giấy cắt style E: một chiếc đèn lồng giấy tròn màu vàng nhạt có nan tre và quai treo, phía dưới có tua đỏ, trên nền giấy xanh than trơn; tròn gần giống vầng trăng nhưng thấy rõ quai, nan, tua. Không chữ. Khung vuông, cùng kiểu với `tray_sun`.
-image.alt.en: A round paper lamp with a handle
-image.alt.vi: Chiếc đèn giấy tròn có quai
-> Món bẫy giống nhóm "Night sky" (tròn, sáng như trăng) nhưng do người làm ra.
+#### item tray_pale_moon
+label.en: Pale Moon
+label.vi: Vầng trăng nhạt
+group: tray_day
+image.brief: Dùng lại hình `explore_day_moon` ở bài `bau-troi-ngay-va-dem/mat-trang-doi-hinh`. Từ khoá tìm ảnh (EN): moon in daytime blue sky
+image.alt.en: A pale white shape in a blue sky
+image.alt.vi: Vầng trắng mờ trên trời xanh
+feedback.en: Look at the blue behind it.
+feedback.vi: Em nhìn màu xanh phía sau nó nhé.
+> E2 29/11 tối. Sáu thẻ, hai mỗi giỏ (bảng bậc Explorer bậc 4: ba giỏ, sáu thẻ), toàn ảnh chụp lấy từ bài 2 (đom đóm), bài 3 (Mặt Trời mọc, đèn đường), bài 4 (trăng tròn, trăng lưỡi liềm, trăng ban ngày). Nhãn thẻ không chứa chữ tên giỏ ("near", "us", "night", "day", "sky"; "gần", "mình", "đêm", "ngày", "trời"): thẻ trăng ban ngày gọi "Pale Moon" · "Vầng trăng nhạt" (không "Moon by day" như ô Học bài 4). `feedback` năm tới bảy từ EN, chỉ chỗ cần nhìn (bãi cỏ, cột đèn, mái nhà, màu nền) hay điều thấy trong ảnh, không chứa chữ tên giỏ đúng. Câu Mặt Trời mọc không bảo bé nhìn Mặt Trời.
+> Thẻ bé có thể chạm sai: bốn thẻ trên trời khi giỏ "Near us" mở (câu trăng tròn hỏi "cao hơn mái nhà", câu Mặt Trời mọc, trăng nhạt chỉ vào ảnh); hai thẻ giỏ ngày khi giỏ "Night sky" mở (thẻ trăng nhạt là chỗ bé cần nghĩ: trăng trên nền trời xanh, đúng ý `moon_only_at_night` bài 4; câu chỉ màu xanh phía sau). Hai thẻ giỏ cuối không bị từ chối khi giỏ cuối mở.
+> Số chỗ dùng ảnh trong bài sau E2 (luật 7): `explore_full` ba (q1, q6, thẻ); `explore_day_moon` hai (q4, thẻ); `explore_lights` hai (w3, thẻ); `explore_sunrise` hai (thẻ, q5; ghi thêm 29/11 đêm); các ảnh khác một. Cần `tts`: sáu nhãn thẻ, sáu `feedback` (EN, VI; khoá mới, kể cả nhãn đã có clip ở bài khác). Designer: sáu mục chọn ảnh thẻ `same_as` (crop vuông) theo brief; bỏ bốn mục hình vẽ `tray.tray_sun`, `tray.tray_rainbow`, `tray.tray_moon`, `tray.tray_stars`.
+> *(Lịch sử, trước E2:)* bốn thẻ hình vẽ giấy cắt (Mặt Trời, cầu vồng, trăng, các vì sao) trên nền xanh nhạt hay xanh than; thẻ bỏ trước đó: `tray_star_lantern`, `tray_round_lantern`.
 
 ## Quiz
 
 > Sáu câu, dễ tới khó. DOK từ q1 tới q6: 1, 1, 1, 2, 2, 2. Ba format: `single_choice` (q1, q5; ba lựa chọn), `true_false` (q2 Đúng, q3 Đúng, q6 Sai), `order_sequence` (q4).
-> Loại hình: toàn ảnh chụp (kệ Chơi là hình vẽ, nhưng không câu quiz nào dùng hình vẽ). q1 có ảnh của bài 4 và *Cơ thể của em* (mới với bài này) cạnh ảnh đã gặp; đáp án không là ảnh mới duy nhất.
+> Loại hình: toàn ảnh chụp (từ E2 29/11 tối kệ Chơi cũng toàn ảnh chụp). q1 có ảnh của bài 4 và *Cơ thể của em* (mới với bài này) cạnh ảnh đã gặp; đáp án không là ảnh mới duy nhất.
 
 ### q1
 id: 0cee8436-ef16-44a3-8c05-de5ca6053d45
@@ -360,7 +383,7 @@ feedback.en: Rainbows come out after rain, by day.
 feedback.vi: Cầu vồng hiện ra sau mưa, vào ban ngày.
 label.en: rainbow
 label.vi: cầu vồng
-image.brief: Dùng lại hình `tray_rainbow` ở bài `discoverer/nao-bo-va-giac-quan/giac-quan-gui-tin-ve-nao`. Từ khoá tìm ảnh (EN): rainbow over green rice field
+image.brief: Dùng lại hình `q1_rainbow` ở bài `co-the-cua-em/nhin-ngui-va-nghe`. Từ khoá tìm ảnh (EN): rainbow over green rice field
 image.alt.en: A rainbow over green fields
 image.alt.vi: Cầu vồng trên cánh đồng xanh
 
@@ -460,43 +483,43 @@ id: 75d0c537-43b3-4c8b-a42c-fee67d1bac2e
 format: single_choice
 version: 1
 dok: 2
-prompt.en: Which one is the farthest away?
-prompt.vi: Cái nào ở xa nhất?
+prompt.en: Which one do we see in the day sky?
+prompt.vi: Ban ngày, mình thấy gì trên bầu trời?
 image.brief: Dùng lại hình `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`. Từ khoá tìm ảnh (EN): village garden bamboo fence grass
 image.alt.en: A bamboo fence in a garden
 image.alt.vi: Hàng rào tre trước khu vườn
-hint.en: Think of what you can never reach.
-hint.vi: Em nghĩ tới thứ mình không bao giờ với tới nhé.
-explanation_correct.en: Yes! Stars are farther than the Moon.
-explanation_correct.vi: Đúng rồi! Sao còn xa hơn cả Mặt Trăng.
-explanation_wrong.en: The answer is the stars, farthest of all.
-explanation_wrong.vi: Đáp án là các vì sao, ở xa nhất.
-> DOK 2: áp ý gần và xa vào ba thứ đã gặp (diều ở ô Học, cú ở w2, sao ở bài 5). `alt` đáp án ("Bright dots on dark purple") không có chữ "far", "farthest".
-> Lượt 2 (tester n8): "far, far away" đổi thành "the farthest away", và lựa chọn sai máy bay (bé dễ thấy máy bay trên mây là "rất xa") đổi thành con cú đậu trên cành. Ba ảnh vẫn là ảnh chụp, đều đã gặp trong bài.
-> [CẦN KIỂM] Sao xa hơn Mặt Trăng rất nhiều.
-
-#### option q5_kite
-correct: false
-feedback.en: A kite flies near, on a string.
-feedback.vi: Diều bay gần, có dây buộc.
-label.en: kite
-label.vi: con diều
-image.brief: Dùng lại hình `explore_near`. Từ khoá tìm ảnh (EN): kite flying field sky
-image.alt.en: A paper kite in a blue sky
-image.alt.vi: Con diều giấy trên trời xanh
+hint.en: Think of the sky when you wake up.
+hint.vi: Em nghĩ tới bầu trời lúc em thức dậy nhé.
+explanation_correct.en: Yes! By day, we see the Sun and clouds.
+explanation_correct.vi: Đúng rồi! Ban ngày, mình thấy Mặt Trời và mây.
+explanation_wrong.en: The answer is the sunrise. The Sun shines by day.
+explanation_wrong.vi: Đáp án là Mặt Trời mọc. Ban ngày có Mặt Trời.
+> **E2 29/11 tối (SK-082 danh sách Quiz Explorer, #10 6·q5):** câu cũ "Which one is the farthest away?" (ý 6.3, đã hỏi bốn lần) thay bằng câu hỏi ý chính một (6.1, trước chỉ có câu DOK 1), có từ `core` "sky". `## Lộ trình` ghi câu 5 là `single_choice`: câu mới **giữ SC**, không đổi khoá format; không chuyển sang q4 (`order_sequence` cũ gần → xa, ý 6.3, khác bảng ráp: bảng không có thứ tự). Đáp án đổi sang Mặt Trời mọc (`q5_sunrise`, ảnh bài 3); bỏ lựa chọn diều (diều cũng bay trên trời ban ngày: hai đáp án). Câu thay, giữ `id` cũ của ô (gắn lại 29/11 đêm), cần `tts` `prompt`, `hint`, giải thích, nhãn `q5_sunrise`, `feedback` hai lựa chọn sai. Đáp án đúng vẫn ở chỗ hai trong file.
+> DOK 2: xếp ba thứ theo trời ngày hay đêm. Các vì sao là lựa chọn sai gần (sao vẫn ở trên trời, nhưng ban ngày mình không thấy); con cú thức ban đêm (bài 2). Ảnh Mặt Trời mọc cũng là thẻ Chơi giỏ "Day sky" ngay trước Quiz: câu gần nhớ lại hơn, vẫn phải xếp ngày, đêm.
+> Đúng khoa học (kiến thức phổ thông): ban ngày sao vẫn ở trên trời nhưng ánh Mặt Trời sáng hơn nên mình không thấy sao; câu nói "see", không nói sao biến mất.
 
 #### option q5_stars
-correct: true
+correct: false
+feedback.en: We see stars when the sky is dark.
+feedback.vi: Mình thấy sao khi trời tối.
 label.en: stars
 label.vi: các vì sao
 image.brief: Dùng lại hình `explore_twinkle` ở bài `bau-troi-ngay-va-dem/cac-vi-sao`. Từ khoá tìm ảnh (EN): bright stars night sky
 image.alt.en: Bright dots on dark purple
 image.alt.vi: Chấm sáng trên nền tím thẫm
 
+#### option q5_sunrise
+correct: true
+label.en: sunrise
+label.vi: Mặt Trời mọc
+image.brief: Dùng lại hình `explore_sunrise` ở bài `bau-troi-ngay-va-dem/mat-troi-moc-mat-troi-lan`. Từ khoá tìm ảnh (EN): misty sunrise rice field
+image.alt.en: A pink sky over misty fields
+image.alt.vi: Trời hồng trên cánh đồng sương
+
 #### option q5_owl
 correct: false
-feedback.en: An owl sits on a branch near us.
-feedback.vi: Con cú đậu trên cành, gần mình.
+feedback.en: Owls wake up at night.
+feedback.vi: Cú thức dậy vào ban đêm.
 label.en: owl
 label.vi: con cú
 image.brief: Dùng lại hình `explore_owl` ở bài `bau-troi-ngay-va-dem/ngay-va-dem`. Từ khoá tìm ảnh (EN): great horned owl perched
@@ -523,7 +546,7 @@ explanation_wrong.en: This is false. The Moon stays far away.
 explanation_wrong.vi: Câu này sai. Mặt Trăng vẫn ở rất xa.
 feedback_true.en: This Moon is far up in the sky.
 feedback_true.vi: Vầng trăng này ở tít trên trời cao.
-> Câu misconception (`moon_follows_me`), bằng hình, DOK 2: bé thấy trăng "đi theo" khi ngồi xe sẽ chạm gật đầu. Câu chỉ kiểm một việc. `explanation_correct` là đúng câu `correction` ở `_topic.md` (mô tả khoảng cách, SK-061 khuyến nghị 1).
+> Câu misconception (`moon_follows_me`), bằng hình, DOK 2: bé thấy trăng "đi theo" khi ngồi xe sẽ chạm ngón cái lên. Câu chỉ kiểm một việc. `explanation_correct` là đúng câu `correction` ở `_topic.md` (mô tả khoảng cách, SK-061 khuyến nghị 1).
 > [CẦN KIỂM] Quan niệm `moon_follows_me` (mục Misconceptions ở `_topic.md`); giọng EN đọc chỗ dấu chấm phẩy.
 
 ## Từ vựng
@@ -594,19 +617,31 @@ image.alt.vi: Nửa vầng trăng mờ trên trời xanh
 
 ## Ghi chú cho hoạ sĩ
 
-- **Loại hình:** kệ Chơi là **sáu hình vẽ giấy cắt** (mục `own`, `method: "drawn"`, credit "Science Kids"): năm hình mới `tray_sun`, `tray_rainbow`, `tray_moon`, `tray_stars`, `tray_round_lantern`, cộng `tray_star_lantern` dùng lại `star_lantern_card` của *Thời tiết và các mùa* bài 6. Cùng nét, cùng cỡ, nền trơn (ngày xanh nhạt, đêm xanh than). Mọi chỗ khác là ảnh chụp.
+- **E2 29/11 tối:** cả bài nay **toàn ảnh chụp**. Chơi ba giỏ, sáu thẻ, mọi ảnh "Dùng lại hình" của bài 1 tới 5 (danh sách và mục chọn ảnh ở hai dòng `>` cuối khối `### tray`); không ảnh mới, không hình vẽ mới. Bốn hình vẽ kệ cũ bỏ. Câu q5 dùng thêm `explore_sunrise` khung 5:2.
+- **Loại hình (trước E2):** kệ Chơi là **sáu hình vẽ giấy cắt** (mục `own`, `method: "drawn"`, credit "Science Kids"): năm hình mới `tray_sun`, `tray_rainbow`, `tray_moon`, `tray_stars`, `tray_round_lantern`, cộng `tray_star_lantern` dùng lại `star_lantern_card` của *Thời tiết và các mùa* bài 6. Cùng nét, cùng cỡ, nền trơn (ngày xanh nhạt, đêm xanh than). Mọi chỗ khác là ảnh chụp.
 - **Không dùng:** quả địa cầu, bản đồ, ảnh Trái Đất từ vũ trụ, máy bay có logo hay chữ, diều có chữ, Mặt Trời có mặt người, trăng có chú Cuội.
 - **Sao trong hình vẽ:** chấm tròn hay sao bốn cánh nhỏ; chỉ đèn ông sao mới có năm cánh (để món bẫy khác rõ).
 - **Một câu, một kệ, một loại hình:** kệ toàn hình vẽ; mọi câu quiz và Khởi động toàn ảnh chụp.
 - **Ảnh mới (ba):** `explore_near` (diều nhiều màu trên trời xanh, không thấy cánh đồng; lượt 3), `q4_plane` (máy bay), `day_moon_card` (nửa vầng trăng trên trời xanh, không cành cây; lượt 3).
-- **Dùng lại:** `thoi-tiet-va-cac-mua/thoi-tiet-hom-nay` `explore_cloudy`; bài 2 `explore_owl` (cú, lượt 4); `co-the-cua-em/nam-giac-quan-cua-em` `tray_rooster`, `tray_rainbow`; `thoi-tiet-va-cac-mua/mua-lai-ve` `star_lantern_card`; bài 2 `night_sky_card`; bài 3 `explore_lights`; bài 4 `explore_full`, `explore_day_moon`; bài 5 `explore_city`, `explore_far`, `explore_twinkle`; hàng rào tre.
-- **Màu:** Học: Day sky `vang_hoe`, Night sky `cham`, Near us `gi_dong`, Far away `nau_dat`. Chơi: Trời ban ngày `vang_hoe`, Trời ban đêm `cham`, Do người làm ra `do_son`.
+- **Dùng lại:** `thoi-tiet-va-cac-mua/thoi-tiet-hom-nay` `explore_cloudy`; bài 2 `explore_owl` (cú, lượt 4); `discoverer/nao-bo-va-giac-quan/nao-dieu-khien-co-the` `w1` (gà trống, câu w3); `co-the-cua-em/nhin-ngui-va-nghe` `q1_rainbow` (cầu vồng, câu q1; sửa 29/11 cho khớp brief: chữ cũ ghi `co-the-cua-em/nam-giac-quan-cua-em` `tray_rooster`, `tray_rainbow`; `tray_rainbow` ở đó đã bỏ ở SK-071, brief câu q1 trỏ `q1_rainbow`); bài 2 `night_sky_card`, `explore_day`, `explore_night` (hai ảnh giỏ, SK-071); bài 3 `explore_lights`; bài 4 `explore_full`, `explore_day_moon`; bài 5 `explore_city`, `explore_far`, `explore_twinkle`; hàng rào tre. `thoi-tiet-va-cac-mua/mua-lai-ve` `star_lantern_card` không còn dùng (thẻ đèn ông sao bỏ, SK-071).
+- **Màu:** Học: Day sky `vang_hoe`, Night sky `cham`, Near us `gi_dong`, Far away `nau_dat`. Giỏ (SK-071, 29/11): Trời ban đêm `cham`, Trời ban ngày `vang_hoe` (nhóm Do người làm ra `do_son` bỏ).
+- **Màn giỏ (SK-071 bước 2):** "Night sky" là hình vẽ ngôi nhà ban đêm (`ngay-va-dem` `explore_night`; thẻ: trăng, các vì sao), "Day sky" là hình vẽ cùng ngôi nhà ban ngày (`ngay-va-dem` `explore_day`; thẻ: Mặt Trời, cầu vồng). Giỏ và kệ toàn hình vẽ giấy cắt. Kệ còn bốn thẻ (hai đèn bỏ). Khung vuông: hình nhà thấy cả trời; trăng, Mặt Trời trong hình nhà nhỏ hơn hẳn thẻ.
+- **Việc ảnh (mục ảnh `content/images/explorer/bau-troi-ngay-va-dem/tren-bau-troi-co-gi.json`):** thêm mục giỏ dùng lại hình có sẵn: `tray.tray_night` (`ngay-va-dem` `explore_night`), `tray.tray_day` (`ngay-va-dem` `explore_day`). Bốn thẻ giữ nguyên mục ảnh. Bỏ: `tray.tray_star_lantern` (trỏ hình của *Thời tiết và các mùa*, hình gốc ở đó giữ nguyên), `tray.tray_round_lantern` (hình vẽ `own` chỉ dùng ở kệ; designer giữ file vẽ nếu muốn dùng sau). Không cần hình mới.
+- **Số chỗ dùng mỗi ảnh trong bài** (luật 7 tối đa ba chỗ), sau khi đổi giỏ; chốt sau khi chạy `images check`:
+
+  | Ảnh (gốc) | Chỗ dùng trong bài | Số chỗ |
+  | --- | --- | --- |
+  | `ngay-va-dem/explore_night`, `ngay-va-dem/explore_day` hình vẽ | ảnh giỏ | 1 mỗi hình |
+  | `tray_sun`, `tray_rainbow`, `tray_moon`, `tray_stars` hình vẽ | thẻ | 1 mỗi hình |
+  | `thoi-tiet-hom-nay/explore_cloudy` nắng sau mây | Học, q1_clouds, q3, từ `sky`, từ `cloud` | 5 (không dùng ở Chơi; quá từ trước, SK-077) |
+  | `explore_near` diều | Học, q2, q4_kite, q5_kite, từ `near`, từ `kite` | 6 (không dùng ở Chơi; quá từ trước, SK-077) |
 
 ## Ghi chú cho dev
 
-- **Block và format:** Học `explore_groups` bốn nhóm + `word_list` (sky, near). Chơi `build_tray` ba chỗ, hai nhóm `required`, một nhóm `limit`, sáu món (toàn hình vẽ). Khởi động `true_false` (w1 Đúng, w2 Sai), `single_choice` hai lựa chọn (w3). Quiz `single_choice` (q1, q5; ba lựa chọn), `true_false` (q2 Đúng, q3 Đúng, q6 Sai), `order_sequence` (q4, ba thẻ). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`moon_follows_me`).
-- **Màn Chơi, ví dụ để kiểm (`fill_no_limit`, SK-072):** Mặt Trời, Cầu vồng, Trăng → `balanced`; Mặt Trời, Trăng, Các vì sao → `balanced`; Mặt Trời, Trăng → `start` (khay ba chỗ); kéo Đèn ông sao hay Đèn lồng tròn vào khay → bị từ chối, đọc `has_limited`, khay không đổi.
+- **Block và format:** Học `explore_groups` bốn nhóm + `word_list` (sky, near). Chơi `sort_into_groups` (SK-071 bước 2, 29/11): ba giỏ (`tray_near`, `tray_night`, `tray_day`, theo thứ tự mở; E2 29/11 tối), sáu thẻ (hai mỗi giỏ; toàn ảnh chụp từ bài 2 tới 5), không món bẫy. Câu q5 E2 đổi: "Which one do we see in the day sky?", đáp án `q5_sunrise`. Khởi động `true_false` (w1 Đúng, w2 Sai), `single_choice` hai lựa chọn (w3). Quiz `single_choice` (q1, q5; ba lựa chọn), `true_false` (q2 Đúng, q3 Đúng, q6 Sai), `order_sequence` (q4, ba thẻ). DOK 1, 1, 1, 2, 2, 2. Câu có `misconception`: q6 (`moon_follows_me`).
+- **Màn Chơi, ví dụ để kiểm (`sort_into_groups`, từng giỏ một):** mở màn → `start`, giỏ "Night sky" mở; chạm Mặt Trời → thẻ về kệ, đọc `feedback` ("Is it out while you eat lunch?"); chạm Trăng, Các vì sao → giỏ đóng, giỏ "Day sky" mở; chạm Mặt Trời, Cầu vồng → `done` và mũi tên sang Quiz.
+- *(Lịch sử, khay SK-072 trước 29/11: Mặt Trời, Cầu vồng, Trăng → `balanced`; kéo Đèn ông sao hay Đèn lồng tròn vào khay → bị từ chối, đọc `has_limited`.)*
 - **Khởi động trỏ:** w1 → bài 5, w2 → bài 2, w3 → bài 3 của chủ đề này.
-- **Hình vẽ:** năm mục `own` mới trong `content/images/explorer/bau-troi-ngay-va-dem/tren-bau-troi-co-gi.json`; `tray_star_lantern` trỏ hình đã có.
+- **Hình vẽ:** năm mục `own` mới trong `content/images/explorer/bau-troi-ngay-va-dem/tren-bau-troi-co-gi.json`; `tray_star_lantern` trỏ hình đã có. *(SK-071, 29/11: còn bốn mục `own` dùng ở thẻ; `tray_round_lantern`, `tray_star_lantern` bỏ khỏi bài; hai ảnh giỏ trỏ hình vẽ của bài 2.)*
 - **Thẻ thưởng:** `day_moon_card`, `rare`.
 - **Từ EN có thể ngoài Starters/Movers:** daytime, stargazing, rainbow, kite string, jet, farthest, nearest, beyond. Nghe thử giọng EN đọc câu có dấu chấm phẩy "The Moon is far; we see it everywhere."; giọng VI đọc "lộng gió", "các vì sao".

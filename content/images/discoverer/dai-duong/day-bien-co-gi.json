@@ -34,7 +34,7 @@
       "lesson": "be-mat-trai-dat/dat-va-nuoc-tren-trai-dat"
     },
     "w3": {
-      "same_as": "tray_island",
+      "same_as": "q3.q3_island",
       "lesson": "be-mat-trai-dat/dat-va-nuoc-tren-trai-dat"
     },
     "learn.explore.explore_ocean": {
@@ -99,7 +99,7 @@
       "note": "SK-066 (designer 23/11): nước biển nông trong vắt gần La Paz (Mê-hi-cô): nắng thành vệt sáng lăn tăn trên đáy cát trắng; không người, không chữ."
     },
     "tray.tray_land_mountain": {
-      "same_as": "tray_mountain",
+      "same_as": "q1.q1_mountain",
       "lesson": "be-mat-trai-dat/dat-va-nuoc-tren-trai-dat"
     },
     "tray.tray_dark_floor": {
@@ -179,7 +179,7 @@
       "same_as": "tray.tray_deep_mud"
     },
     "q3.q3_land": {
-      "same_as": "tray_mountain",
+      "same_as": "q1.q1_mountain",
       "lesson": "be-mat-trai-dat/dat-va-nuoc-tren-trai-dat"
     },
     "q4": {

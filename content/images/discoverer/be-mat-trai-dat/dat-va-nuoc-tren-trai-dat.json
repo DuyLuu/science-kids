@@ -338,6 +338,13 @@
       "author": "Ondřej Žváček",
       "license": "CC BY 2.5",
       "license_url": "https://creativecommons.org/licenses/by/2.5"
+    },
+    "tray.tray_east_sea": {
+      "same_as": "q5.q5_east_sea",
+      "lesson": "be-mat-trai-dat/cac-chau-luc-va-dai-duong"
+    },
+    "tray.tray_ha_long": {
+      "same_as": "reward.ha_long"
     }
   }
 }

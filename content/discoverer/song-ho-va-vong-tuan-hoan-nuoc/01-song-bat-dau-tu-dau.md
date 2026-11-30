@@ -8,6 +8,7 @@ est_minutes: 8
 sensitive: false
 archived: false
 ai_draft: true
+thinking_tool: sequence
 ---
 
 ## Tiêu đề
@@ -36,7 +37,7 @@ vi: Em kể được sông bắt đầu từ đâu và chảy về đâu.
 
 ## Khởi động
 
-> Ba câu `true_false`, DOK một, trỏ ba bài Discoverer (bảng Khởi động ở `_topic.md`). Bài này là bài thứ sáu mươi mốt của Discoverer.
+> Ba câu, DOK một, hai dạng (w1, w2 `true_false`; w3 `single_choice` từ 29/11, SK-081 R5), trỏ ba bài Discoverer (bảng Khởi động ở `_topic.md`). Bài này là bài thứ sáu mươi mốt của Discoverer.
 > - w1 ôn *Băng ở hai cực và trên núi cao* (hôm trước): băng sông băng tan chảy thành suối (ví dụ ba ô Sông băng). Mở đường cho ý chính một.
 > - w2 ôn *Băng tan, nước đóng băng* (năm bài trước, khoảng một tuần): băng gặp ấm thì tan thành nước. Đáp án Sai.
 > - w3 ôn *Nắng, mưa, gió, mây* (bốn mươi hai bài trước, rất xa): mưa là nước rơi từ mây. Giải thích khi đúng bắc cầu sang ý chính một.
@@ -89,26 +90,52 @@ feedback_true.vi: Băng gặp ấm không cứng mãi được, băng tan ra.
 
 ### w3
 id: 2821d81a-40a0-4d2e-9651-78c7d13eb396
-format: true_false
+format: single_choice
 version: 1
 dok: 1
 recall_from.kind: lesson
 recall_from.lesson: thoi-tiet-va-thien-tai/nang-mua-gio-may
-prompt.en: Rain is water that falls from clouds.
-prompt.vi: Mưa là nước rơi xuống từ những đám mây.
+prompt.en: Where does rain fall from?
+prompt.vi: Mưa rơi xuống từ đâu?
 image.brief: Dùng lại hình `q2_rain` ở bài `nuoc-doi-dang/nong-len-lanh-di`. Từ khoá tìm ảnh (EN): raindrops puddle rings
 image.alt.en: Raindrops falling into a puddle, making rings
 image.alt.vi: Giọt mưa rơi xuống vũng nước thành những vòng tròn
-answer: true
 hint.en: Think what the sky looks like before rain.
 hint.vi: Em nghĩ xem trước cơn mưa, bầu trời trông thế nào nhé.
-explanation_correct.en: Yes! Rain on hills runs into streams, too.
-explanation_correct.vi: Đúng rồi! Mưa trên đồi cũng chảy vào suối.
+explanation_correct.en: Yes! Rain falls from clouds, then runs into streams.
+explanation_correct.vi: Đúng rồi! Mưa rơi từ mây xuống, rồi chảy vào suối.
 explanation_wrong.en: Rain is water from clouds. Clouds are tiny water drops.
 explanation_wrong.vi: Mưa là nước từ mây. Mây là những giọt nước nhỏ li ti.
-feedback_false.en: Dark clouds bring rain. Rain is water from clouds.
-feedback_false.vi: Mây đen kéo tới thì mưa. Mưa là nước từ mây.
-> Câu khẳng định đúng nguyên câu chính ô `explore_rainy` của bài được ôn. Không dùng lại ảnh `q1_rain` của *Núi lửa* (mưa có nhà gỗ làm chủ thể, SK-067 tester vòng 2).
+> 29/11 (SK-081 R5, lượt sửa Khởi động; Duy 29/11 sáng: theo đề xuất PM): đổi từ `true_false` ("Rain is water that falls from clouds.", Đúng) sang `single_choice`, giữ ý (mưa là nước rơi từ mây) và `recall_from`. Ba lựa chọn là ba ảnh ô Học của bài được ôn (nắng, gió, mây), bé đã gặp cả ba. Hình câu hỏi giữ (app ẩn khi lựa chọn có hình). `explanation_correct` đổi chữ (chín từ EN), `explanation_wrong` giữ. Chữ mới: `prompt`, `explanation_correct`, ba nhãn, hai `feedback`.
+
+#### option w3_clouds
+correct: true
+label.en: clouds
+label.vi: mây
+image.brief: Dùng lại hình `explore_cloudy` ở bài `thoi-tiet-va-thien-tai/nang-mua-gio-may`. Từ khoá tìm ảnh (EN): white grey clouds over fields
+image.alt.en: White and grey clouds over the fields
+image.alt.vi: Mây trắng và mây xám trên cánh đồng
+
+#### option w3_sun
+correct: false
+feedback.en: The sun gives light and heat, not rain.
+feedback.vi: Mặt Trời cho ánh sáng và hơi ấm, không cho mưa.
+label.en: the sun
+label.vi: Mặt Trời
+image.brief: Dùng lại hình `explore_sunny` ở bài `thoi-tiet-va-thien-tai/nang-mua-gio-may`. Từ khoá tìm ảnh (EN): bright sun blue sky
+image.alt.en: The bright sun in the sky
+image.alt.vi: Mặt Trời sáng chói trên bầu trời
+
+#### option w3_wind
+correct: false
+feedback.en: Wind can push rain along, but rain falls from clouds.
+feedback.vi: Gió có thể đẩy mưa đi, nhưng mưa rơi xuống từ mây.
+label.en: the wind
+label.vi: gió
+image.brief: Dùng lại hình `explore_windy` ở bài `thoi-tiet-va-thien-tai/nang-mua-gio-may`. Từ khoá tìm ảnh (EN): wind blowing rice field
+image.alt.en: A green rice field, leaves leaning one way
+image.alt.vi: Cánh đồng lúa xanh, lá lúa ngả về một phía
+> 29/11 tối: `alt` tả đúng điều thấy trong ảnh (ruộng lúa nhìn gần, lá nghiêng), theo designer SK-080 mục C.
 
 ## Học
 
@@ -215,99 +242,72 @@ term_keys: source, stream, downhill
 
 ## Chơi
 
-> "Đầu sông hay cuối sông?". Bé chọn một nơi sông bắt đầu và một nơi sông kết thúc. Nhóm `limit` "Khúc giữa sông": sông đang chảy giữa đường, chưa phải đầu, cũng chưa phải cuối. Trò chơi dùng ngay ý chính một và ba.
-> Bẫy: sông giữa thung lũng (to, đẹp, dễ chọn nhầm làm "nơi bắt đầu").
-> Cả kệ là ảnh chụp.
+> SK-080 đợt 1 (content-editor 29/11 chiều, nháp AI): ráp hình `arrange_board` `row` "Dòng sông từ nguồn ra biển". Bốn ô, bốn thẻ bé đặt, không ô mốc. Bậc 1 theo lộ trình `_topic.md`: `row` có mũi tên, không mắt trống. App tự vẽ ba mũi tên giữa các ô; bài không ghi nhãn mũi tên (nhãn mũi tên là dấu hiệu bậc 3, để dành bài 6). Thay khay `build_tray` cũ (đã bỏ ở SK-078).
+> Trò chơi dùng ngay ba ý chính: nguồn ở nơi cao (ý một), suối nhập thành sông (ý hai), sông xuôi ra biển (ý ba). Bé ráp xong rồi bấm kiểm tra; lần một sai thì ô đúng khoá, thẻ sai về kho (Discoverer `check_all`).
+> Cả bảng là ảnh chụp, bốn ảnh đều dùng lại, không ảnh mới. Thẻ "Nguồn" dùng ảnh sông băng của *Băng ở hai cực và trên núi cao* (câu w1 cũng dùng): ảnh `explore_source` đã đủ ba chỗ trong bài. Khoá ô và thẻ có tiền tố `arrange_`.
+> Bỏ khay cũ: các món `tray_valley_river`, `tray_sea_end` vốn là "Dùng lại hình" ô Học; `tray_snowmelt`, `tray_bank` mượn chủ đề khác; `tray_lake_end` (ảnh mới, chỉ ở khay) bỏ hẳn; ảnh gốc `tray_spring` chuyển sang lựa chọn `q3_spring` (grep 29/11: bài 5 chỉ nhắc tên khoá trong brief `q1_spring`, đã sửa trỏ `q3_spring`).
+> **Cần PM xem:** câu q4 (`order_sequence` nguồn, suối gặp nhau, sông rộng, cửa sông; bốn thẻ giấy cắt) hỏi gần cùng thứ tự với bảng này. Bé ráp ở Chơi rồi gặp lại ở Quiz; đề xuất khi mở lại Quiz bài 1 thì đổi câu q4 (không thuộc lượt này).
 
-### tray
-id: 396dfbed-2e7f-48c3-9a4e-6c27255744a4
-type: build_tray
+### arrange
+id: f765d810-5858-4aea-b84f-49e7869b2e2e
+type: arrange_board
 version: 1
-prompt.en: Where does a river begin and end?
-prompt.vi: Sông bắt đầu ở đâu, kết thúc ở đâu?
-capacity: 2
-success_when: all_required_and_no_limit
-messages.start.en: Find one place a river begins and one it ends.
-messages.start.vi: Em tìm một nơi sông bắt đầu và một nơi sông kết thúc nhé.
-messages.full.en: No more room! Tap one to take it off.
-messages.full.vi: Hết chỗ rồi! Em chạm vào để bỏ ra nhé.
-messages.balanced.en: Great! It begins high up and ends low down.
-messages.balanced.vi: Tuyệt! Sông bắt đầu ở nơi cao và kết thúc ở nơi thấp.
-messages.has_limited.en: That is the middle of a river.
-messages.has_limited.vi: Chỗ đó là khúc giữa của dòng sông.
-messages.missing.tray_begin_group.en: You still need a place where a river begins.
-messages.missing.tray_begin_group.vi: Em còn thiếu một nơi sông bắt đầu.
-messages.missing.tray_end_group.en: You still need a place where a river ends.
-messages.missing.tray_end_group.vi: Em còn thiếu một nơi sông kết thúc.
+layout: row
+prompt.en: Follow the water from the mountains to the sea.
+prompt.vi: Em theo dòng nước từ núi ra tới biển.
+messages.start.en: Start high up. Where does a river begin?
+messages.start.vi: Bắt đầu từ trên cao nhé. Sông bắt đầu ở đâu?
+messages.done.en: Great! Source, stream, river, then the sea.
+messages.done.vi: Tuyệt! Nguồn, suối, sông, rồi ra biển.
 
-#### group tray_begin_group
-label.en: Where it begins
-label.vi: Nơi bắt đầu
-color: gi_dong
-role: required
+#### slot arrange_s1
+answer: arrange_source
 
-#### group tray_end_group
-label.en: Where it ends
-label.vi: Nơi kết thúc
-color: cham
-role: required
+#### slot arrange_s2
+answer: arrange_stream
 
-#### group tray_middle_group
-label.en: The middle part
-label.vi: Khúc giữa sông
-color: vang_hoe
-role: limit
-> Dòng điều kiện sẽ là "Cần đủ Nơi bắt đầu, Nơi kết thúc · Khúc giữa sông".
+#### slot arrange_s3
+answer: arrange_river
 
-#### item tray_snowmelt
-label.en: Melting snow
-label.vi: Tuyết tan
-group: tray_begin_group
-image.brief: Dùng lại hình `explore_melt` ở bài `nuoc-doi-dang/bang-tan-nuoc-dong-bang`. Từ khoá tìm ảnh (EN): snowmelt stream spring mountain
-image.alt.en: Melting snow running into a stream
-image.alt.vi: Tuyết tan chảy thành dòng suối nhỏ
+#### slot arrange_s4
+answer: arrange_sea
 
-#### item tray_valley_river
-label.en: Winding river
-label.vi: Sông uốn khúc
-group: tray_middle_group
+#### card arrange_source
+label.en: Source
+label.vi: Nguồn
+image.brief: Dùng lại hình `explore_glacier` ở bài `nuoc-doi-dang/bang-o-hai-cuc-va-tren-nui-cao`. Từ khoá tìm ảnh (EN): valley glacier Alaska NPS
+image.alt.en: A wide band of ice between mountains
+image.alt.vi: Dải băng rộng nằm giữa những ngọn núi
+feedback.en: Where does a river's water first come from?
+feedback.vi: Nước sông đầu tiên từ đâu mà có?
+
+#### card arrange_stream
+label.en: Stream
+label.vi: Suối
+image.brief: Dùng lại hình `tray_stream` ở bài `be-mat-trai-dat/dat-va-nuoc-tren-trai-dat`. Từ khoá tìm ảnh (EN): stream small rocks clear water
+image.alt.en: A small stream over rocks
+image.alt.vi: Con suối nhỏ chảy qua đá
+feedback.en: Streams are small. They join to make something bigger.
+feedback.vi: Suối còn nhỏ. Nhiều suối nhập lại thành dòng lớn hơn.
+
+#### card arrange_river
+label.en: River
+label.vi: Sông
 image.brief: Dùng lại hình `explore_recall`. Từ khoá tìm ảnh (EN): river winding green valley from above
 image.alt.en: A river winding through green fields and forest
 image.alt.vi: Dòng sông uốn khúc qua đồng cỏ và rừng xanh
+feedback.en: A big river grows from many streams.
+feedback.vi: Dòng sông lớn lên từ nhiều con suối.
 
-#### item tray_sea_end
-label.en: River meeting the sea
-label.vi: Sông gặp biển
-group: tray_end_group
+#### card arrange_sea
+label.en: Sea
+label.vi: Biển
 image.brief: Dùng lại hình `explore_downhill`. Từ khoá tìm ảnh (EN): river mouth meets sea aerial sediment plume
 image.alt.en: A wide, braided river spreading into the blue sea
 image.alt.vi: Dòng sông rộng nhiều nhánh loang ra biển xanh
-
-#### item tray_spring
-label.en: Hillside spring
-label.vi: Mạch nước sườn đồi
-group: tray_begin_group
-image.brief: [ảnh] Một mạch nước tự nhiên: nước ngầm tuôn ra giữa một sườn dốc phủ rêu, phía trên không có sông, thác (designer sửa theo tester vòng 2, 25/11, đã chọn Niagara Springs, hẻm sông Snake, Mỹ: `NiagaraSpringsIdaho.jpg`, CC0, Samoht27; cắt vuông quanh dải mạch nước; thay Cave Spring vì ở cỡ thẻ không thấy nước); nước phải tự chảy ra, không ống, vòi, máng, bể xây, giếng (luật ảnh 9); không người, tay, chữ. Lựa chọn `q3_spring` dùng lại; bài 5 `q1_spring` cùng ảnh (mục riêng, cắt 5:2). Từ khoá tìm ảnh (EN): natural spring water gushing from mossy hillside
-image.alt.en: Spring water gushing out of a mossy hillside
-image.alt.vi: Nước mạch tuôn ra từ sườn đồi phủ rêu
-> Nhãn đổi 25/11 theo ảnh mới (mạch nước trên sườn đồi, không còn mái đá); chạy lại TTS EN, VI.
-
-#### item tray_bank
-label.en: River between banks
-label.vi: Sông giữa hai bờ
-group: tray_middle_group
-image.brief: Dùng lại hình `explore_erosion` ở bài `da-va-dat/da-bi-bao-mon-theo-thoi-gian`. Từ khoá tìm ảnh (EN): muddy river eroded riverbank
-image.alt.en: A river with a worn bank
-image.alt.vi: Dòng sông có bờ bị lở
-> Ảnh mượn (luật ảnh 10): designer mở lại, phóng to, kiểm không thuyền, người, chữ.
-
-#### item tray_lake_end
-label.en: River entering a lake
-label.vi: Sông đổ vào hồ
-group: tray_end_group
-image.brief: [ảnh] Một con sông nhỏ chảy qua đá đổ vào một hồ lớn, chụp ngang tầm (designer đã chọn `Hurricane River Flowing into Lake Superior`, phạm vi công cộng, NPS); không thuyền, cầu, nhà, người, chữ. Từ khoá tìm ảnh (EN): river flowing into lake inlet aerial
-image.alt.en: A small river running over rocks into a big lake
-image.alt.vi: Con sông nhỏ chảy qua đá đổ vào một hồ lớn
+feedback.en: Where does river water end up?
+feedback.vi: Nước sông cuối cùng chảy về đâu?
+> `prompt` chín từ, `start` hai câu ba và năm từ, `done` bảy từ, `feedback` dài nhất tám từ. Nhãn thẻ một từ, không lộ ô (ô không có nhãn). Mọi chữ ở đây là chữ mới, **cần clip** EN và VI.
 
 ## Quiz
 
@@ -403,9 +403,10 @@ label.en: cloud
 label.vi: đám mây
 feedback.en: Clouds bring rain, but a river begins on land.
 feedback.vi: Mây cho mưa, còn sông bắt đầu trên mặt đất.
-image.brief: Dùng lại hình `explore_cloudy` ở bài `thoi-tiet-va-thien-tai/nang-mua-gio-may`. Từ khoá tìm ảnh (EN): cloudy sky grey white clouds countryside
-image.alt.en: White and grey clouds over the fields
-image.alt.vi: Mây trắng và mây xám trên cánh đồng
+image.brief: Dùng lại hình `q2_cloud` ở bài `be-mat-trai-dat/dat-va-nuoc-tren-trai-dat`. Từ khoá tìm ảnh (EN): cloud white blue sky
+image.alt.en: A white cloud in the sky
+image.alt.vi: Đám mây trắng trên trời
+> 29/11 tối: đổi ảnh. Bản cũ (`explore_cloudy`) trùng ảnh lựa chọn `w3_clouds` cùng lượt (`images check`, `option_and_card`). `w3_clouds` giữ `explore_cloudy` vì ba lựa chọn w3 là ba ảnh ô Học của bài được ôn. Chữ thẻ không đổi.
 
 ### q3
 id: c5934811-fdb2-493a-9d2d-2b470a78506e
@@ -467,7 +468,7 @@ image.alt.vi: Cát khô chảy xuống sườn đồi cát
 correct: true
 label.en: spring on a hillside
 label.vi: mạch nước trên sườn đồi
-image.brief: Dùng lại hình `tray_spring` (khung 4:5 cắt bớt hai bên). Từ khoá tìm ảnh (EN): natural spring water gushing from mossy hillside
+image.brief: [ảnh] Một mạch nước tự nhiên: nước ngầm tuôn ra giữa một sườn dốc phủ rêu, phía trên không có sông, thác (designer sửa theo tester vòng 2, 25/11, đã chọn Niagara Springs, hẻm sông Snake, Mỹ: `NiagaraSpringsIdaho.jpg`, CC0, Samoht27; khung 4:5 cắt bớt hai bên quanh dải mạch nước; thay Cave Spring vì ở cỡ thẻ không thấy nước); nước phải tự chảy ra, không ống, vòi, máng, bể xây, giếng (luật ảnh 9); không người, tay, chữ. Bài 5 `q1_spring` cùng ảnh (mục riêng, cắt 5:2). Từ khoá tìm ảnh (EN): natural spring water gushing from mossy hillside
 image.alt.en: Spring water gushing out of a mossy hillside
 image.alt.vi: Nước mạch tuôn ra từ sườn đồi phủ rêu
 
@@ -654,37 +655,36 @@ image.alt.vi: Suối trong chảy qua đá giữa rừng xanh
 - **Hình giấy cắt style E (năm, SK-068 mục E; thêm từ `spring` dùng lại giấy cắt của bài 5):** hình câu q4 (đỉnh núi tuyết, chưa có sông) và bốn thẻ q4 `q4_source`, `q4_streams`, `q4_plain`, `q4_mouth`: thẻ dọc khoảng 0,72:1, **cùng một phong cảnh** (cùng trời, núi tuyết, sườn rừng, đồng bằng, biển), cùng góc, chỉ khác nước đã đi tới đâu (suối mảnh dưới bãi tuyết; hai suối gặp nhau; sông uốn qua đồng bằng; sông ra biển, nước loang ra); nước một màu gỉ đồng ở mọi thẻ (designer vẽ lại theo tester vòng 2, 25/11). Không mũi tên, không chữ, không số, không bản đồ, không người, thuyền, nhà. Đây là phương án ticket mục B bài 1 ghi "thẻ giấy cắt hoặc bốn ảnh cùng nét"; biên tập chọn giấy cắt vì bốn ảnh cùng một dòng sông, cùng nét rất khó tìm.
 - **Designer đợt 2 (24/11) đã chọn đủ ảnh; `alt`, brief đã sửa theo câu tả ảnh thật. Dưới đây là danh sách lúc giao:**
 - **Ảnh mới cần tìm (chín):** ô Học `explore_recall` (sông dài uốn qua thung lũng), `explore_source` (suối đầu nguồn dưới bãi tuyết, phải là nguồn thật), `explore_join` (hai dòng gặp nhau), `explore_downhill` (cửa sông ra biển, ngoài châu Á, không ảnh vệ tinh); món kệ `tray_spring` (mạch nước tự trồi, không ống), `tray_lake_end` (sông đổ vào hồ); lựa chọn `q3_waves` (sóng vỗ bãi cát), `q3_rain` (màn mưa trên đồi, thấy rõ mưa); thẻ `mountain_stream_card`.
-- **Ảnh mượn (luật ảnh 10, mở lại, phóng to như ảnh mới):** *Nước đổi dạng* `explore_glacier` (bài 7), `q3_ice`, `explore_around`, `q3_waterfall`, `tray_sand` (bài 1), `explore_sky` (bài 2), `explore_melt` (bài 3), `q2_rain` (bài 4); *Nắng, mưa, gió, mây* `explore_cloudy`; *Đáy biển có gì* `tray_shallows`; *Đất và nước trên Trái Đất* `tray_stream`; *Đá bị bào mòn theo thời gian* `explore_erosion`, `q4` (cửa sông, ticket mục E luật 10 nêu tên). Lỗi ở ảnh mượn: làm mục riêng trong chủ đề này, ghi vào ticket.
+- **Ảnh mượn (luật ảnh 10, mở lại, phóng to như ảnh mới):** *Nước đổi dạng* `explore_glacier` (bài 7), `q3_ice`, `explore_around`, `q3_waterfall`, `tray_sand` (bài 1), `explore_sky` (bài 2), `explore_melt` (bài 3), `q2_rain` (bài 4); *Nắng, mưa, gió, mây* `explore_cloudy`; *Đáy biển có gì* `tray_shallows`; *Đất và nước trên Trái Đất* `tray_stream`, `q2_cloud` (29/11 tối); *Đá bị bào mòn theo thời gian* `explore_erosion`, `q4` (cửa sông, ticket mục E luật 10 nêu tên). Lỗi ở ảnh mượn: làm mục riêng trong chủ đề này, ghi vào ticket.
 - **Số chỗ dùng mỗi ảnh trong bài (tối đa ba; không ảnh nào vừa là lựa chọn câu này vừa là thẻ câu khác; không ảnh nào hiện hai lần trong lượt quiz):**
-  - `explore_recall`: ô Học, món `tray_valley_river`, hình câu q6 (ba).
+  - `explore_recall`: ô Học, thẻ Chơi `arrange_river`, hình câu q6 (ba).
   - `explore_source`: ô Học, thẻ `q2_source`, từ `source` (ba).
   - `explore_join`: ô Học, hình câu q1 (app ẩn), hình câu q5 (ba).
-  - `explore_downhill`: ô Học, món `tray_sea_end`, thẻ `q2_mouth` (ba). Từ `river_mouth` dùng ảnh cửa sông Elwha (mục riêng, cắt lại khung của *Đá bị bào mòn theo thời gian* `q4`) (một chỗ).
-  - `tray_spring` (Niagara Springs): món kệ, lựa chọn `q3_spring` (hai). Từ `spring` dùng giấy cắt `vocab.spring` của bài 5 (một chỗ ở bài này).
+  - `explore_downhill`: ô Học, thẻ Chơi `arrange_sea`, thẻ `q2_mouth` (ba). Từ `river_mouth` dùng ảnh cửa sông Elwha (mục riêng, cắt lại khung của *Đá bị bào mòn theo thời gian* `q4`) (một chỗ).
+  - `q3_spring` (Niagara Springs; ảnh gốc từ 29/11, trước là món `tray_spring`): lựa chọn `q3_spring` (một). Từ `spring` dùng giấy cắt `vocab.spring` của bài 5 (một chỗ ở bài này).
   - `q3_rain` (dông trên hồ Yellowstone): lựa chọn `q3_rain` (một); bài 6 hình câu q6 cùng ảnh (khác bài).
-  - `explore_melt`: món `tray_snowmelt`, lựa chọn `q3_snow` (hai).
+  - `explore_melt`: lựa chọn `q3_snow` (một).
   - `q3_waterfall`: hình câu q2 (app ẩn), từ `downhill` (hai).
-  - `tray_stream`: hình câu q3 (app ẩn), từ `stream` (hai).
+  - `tray_stream` (*Đất và nước trên Trái Đất*): hình câu q3 (app ẩn), từ `stream`, thẻ Chơi `arrange_stream` (ba).
+  - `explore_glacier` (*Băng ở hai cực và trên núi cao*): hình câu w1, thẻ Chơi `arrange_source` (hai).
+  - (29/11 tối) `explore_cloudy` (*Nắng, mưa, gió, mây*): lựa chọn `w3_clouds` (một). Thẻ `q2_cloud` đổi sang ảnh `q2_cloud` của *Đất và nước trên Trái Đất* (mây trắng trời xanh) (một).
   - Mọi ảnh khác: một chỗ.
-- **Màu:** Học: Sông chảy `vang_hoe`, Nơi sông bắt đầu `gi_dong`, Suối gặp nhau `cham`, Xuôi về biển `nau_dat`. Chơi: Nơi bắt đầu `gi_dong`, Nơi kết thúc `cham`, Khúc giữa sông `vang_hoe`.
+- **Chơi `arrange_board` (SK-080, 29/11):** bốn thẻ ảnh chụp, crop vuông 1:1 (khung `arrange_card`), chủ thể giữa khung: sông băng (`explore_glacier`), suối (`tray_stream`), sông uốn khúc (`explore_recall`), cửa sông ra biển (`explore_downhill`). Không ảnh mới. Ảnh `tray_lake_end` (Hurricane River) không còn dùng ở bài này. Designer đổi khoá mục ảnh `tray.tray_spring` thành `quiz.q3_spring` (cùng file) trong file chọn ảnh.
+- **Màu:** Học: Sông chảy `vang_hoe`, Nơi sông bắt đầu `gi_dong`, Suối gặp nhau `cham`, Xuôi về biển `nau_dat`. Chơi: bảng `arrange_board` không dùng màu nhóm.
 
 ## Ghi chú cho dev
 
 - **Block và format:**
   - Học: `explore_groups` (`explore`, bốn nhóm), `word_list` (`new_words`, ba từ core: source, stream, downhill).
-  - Chơi: `build_tray` (`tray`): hai chỗ, hai nhóm `required` mỗi nhóm hai món, một nhóm `limit` hai món, sáu món.
-  - Khởi động: ba câu `true_false` (w1 Đúng, `recall_from.lesson: nuoc-doi-dang/bang-o-hai-cuc-va-tren-nui-cao`; w2 Sai, `nuoc-doi-dang/bang-tan-nuoc-dong-bang`; w3 Đúng, `thoi-tiet-va-thien-tai/nang-mua-gio-may`). DOK 1. Ba bài được trỏ đều đã có id.
+  - Chơi (SK-080, 29/11): `arrange_board` (`arrange`), `layout: row`, bốn ô `arrange_s1`…`arrange_s4`, bốn thẻ bé đặt, không `fixed`, không `arrows` có nhãn (app tự vẽ mũi tên). Discoverer `check_all`. `thinking_tool: sequence` ở frontmatter.
+  - Khởi động: w1, w2 `true_false` (w1 Đúng, `recall_from.lesson: nuoc-doi-dang/bang-o-hai-cuc-va-tren-nui-cao`; w2 Sai, `nuoc-doi-dang/bang-tan-nuoc-dong-bang`), w3 `single_choice` (`thoi-tiet-va-thien-tai/nang-mua-gio-may`). DOK 1. Ba bài được trỏ đều đã có id.
   - Quiz: `single_choice` (q1, ba lựa chọn), `fill_blank_bank` (q2), `multi_choice` (q3, năm lựa chọn, ba đúng), `order_sequence` (q4, bốn thẻ), `true_false` (q5 Đúng; q6 Sai, `speaker: na`, `misconception: rivers_come_from_sea`). Năm format. DOK 1, 1, 2, 2, 2, 3.
 - **Tham chiếu:** `topic: song-ho-va-vong-tuan-hoan-nuoc`; `misconception: rivers_come_from_sea` (key mới ở `_topic.md`, chạy `ids` cho `_topic.md` trước). Bài 2, 3 trỏ bài này ở Khởi động.
 - **Câu "Em nghĩ sao?"** (đề xuất schema v1.1 `think_first`, SK-068 mục B bài 1):
   - Câu hỏi: "Where does a river's water come from?" · "Nước sông từ đâu mà có?"
   - Lựa chọn: "From the sea" · "Từ biển"; "From rain, snow and springs" · "Từ mưa, tuyết và mạch nước"; "I am not sure" · "Em chưa chắc".
   - Chưa có schema thì câu q6 kiểm đúng ý này sau bài học; bài 7 hỏi lại ở Khởi động bằng một câu thường.
-- **Màn Chơi, ví dụ để kiểm:**
-  - chạm Tuyết tan, Sông gặp biển → đạt;
-  - chạm Sông uốn khúc → `has_limited`;
-  - chạm Tuyết tan, Mạch nước sườn đồi → `full` và `missing.tray_end_group`; bỏ Mạch nước, đặt Sông đổ vào hồ → đạt.
-- **Dòng điều kiện màn Chơi:** "Cần đủ Nơi bắt đầu, Nơi kết thúc · Khúc giữa sông".
+- **Màn Chơi, ví dụ để kiểm (SK-080):** mở màn → app tự đọc `start`; đặt Sông vào ô một, Nguồn ô hai, Suối ô ba, Biển ô bốn → bấm kiểm tra lần một: ô bốn khoá (đúng), ba thẻ kia về kho, nút loa đổi sang "Nghe gợi ý" (đọc `feedback` từng thẻ vừa về kho); đặt lại Nguồn, Suối, Sông → lần hai đúng hết → `done`, +10 XP `xp_game_complete`. Lần hai vẫn sai → `revealed`, thẻ đúng hiện ở ô sai.
 - **Số từ EN trên một màn:** Học khoảng ba mươi lăm từ (mục tiêu mười, hướng dẫn ba, bốn nhãn chín, câu dài nhất mười, ô Từ mới khoảng năm), hơi quá ba mươi như #7 tới #9. Quiz nhiều chữ nhất: q6 (khoảng hai mươi lăm), q3 (khoảng hai mươi).
 - **Giọng đọc:** chuỗi VI không chữ số, không ký hiệu, không dấu "—". Nghe thử VI "A-ma-dôn", "An-đét", "Đa-nuýp", "Mê Kông", "sông Nin", "mạch nước", "cửa sông", "róc rách". Nghe thử EN "Danube", "Andes", "Mekong", "source", "downhill".
 - **Từ EN có thể ngoài Starters/Movers:** source, stream, downhill, spring, river mouth, melting, glacier, valley, trickle, gather, dunes.

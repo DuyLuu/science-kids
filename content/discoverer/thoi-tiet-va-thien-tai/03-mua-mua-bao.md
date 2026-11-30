@@ -274,79 +274,71 @@ term_keys: typhoon, eye, spin
 
 ## Chơi
 
-> "Điều gì giúp bão lớn lên?": bé tìm biển ấm, mây mưa và gió xoáy (ý chính một, hai); không chọn thứ làm bão yếu đi: núi cao, biển băng giá, sa mạc khô (ý chính ba). Chạm hình đã chọn để bỏ ra.
-> Kệ mới (SK-063). Kệ cũ "Bão mang tới những gì?" bỏ; ý "bão mang gió mạnh, mưa to, sóng lớn" nay ở câu q3.
-> Cả kệ là ảnh chụp (Quy ước hình mục hai ở `_topic.md`). Ảnh vệ tinh chỉ thấy mây và biển.
+> Xếp vào hai giỏ cùng lúc (`sort_into_groups`, SK-079 lượt 4, 29/11, nháp AI; thay khay `build_tray` đã bỏ ở SK-078). Bé xếp tám thẻ vào hai giỏ: "Giúp bão mạnh lên" (biển xanh ấm áp, nắng sưởi ấm mặt biển, mây chồng chất, mây mưa trên biển, mây xoáy tròn; ý chính một, hai) và "Làm bão yếu đi" (núi cao, biển băng giá, sa mạc khô; ý chính ba). Thẻ sai không vào giỏ; xếp hết tám thẻ là xong. Đúng đề xuất của bảng rà SK-079 (2 giỏ, 5·3).
+> - **Chia giỏ lại** (PM chốt qua đêm, Duy xem lại): nhóm `limit` cũ "Không giúp bão lớn lên" là ý chính ba (vào đất liền, xa biển ấm thì bão yếu dần), không phải bẫy, nên thành giỏ thật (SK-071 Quyết định 2, SK-079 mục B). Ba nhóm `required` cũ (biển ấm, mây mưa, gió xoáy) gộp thành một giỏ, vì nhóm gió xoáy chỉ có một món và ba nhóm cùng là "thứ nuôi bão". Không bỏ thẻ nào: tám món của kệ cũ đều là thẻ.
+> - Kệ mới của SK-063 giữ nguyên tám món (kệ cũ hơn "Bão mang tới những gì?" đã bỏ; ý "bão mang gió mạnh, mưa to, sóng lớn" ở câu q3). Cả kệ là ảnh chụp (Quy ước hình mục hai ở `_topic.md`). Ảnh vệ tinh chỉ thấy mây và biển.
+> - Nhãn tám thẻ tả vật, không có chữ "mạnh", "yếu", "stronger", "weaker": giữ nguyên, không chạy lại `tts` cho nhãn.
 
 ### tray
 id: 25445c0d-664f-4e81-824d-bbfa92440e4f
-type: build_tray
-version: 2
-prompt.en: What helps a typhoon grow?
-prompt.vi: Điều gì giúp bão lớn lên?
-capacity: 3
-success_when: all_required_and_no_limit
-messages.start.en: Find a warm sea, rain clouds and spinning wind.
-messages.start.vi: Em tìm biển ấm, mây mưa và gió xoáy nhé.
-messages.full.en: No more room! Tap one to take it off.
-messages.full.vi: Hết chỗ rồi! Em chạm vào để bỏ ra nhé.
-messages.balanced.en: Great! These three help a typhoon grow.
-messages.balanced.vi: Tuyệt! Ba thứ này giúp bão lớn lên.
-messages.has_limited.en: That makes a typhoon weaker, not stronger.
-messages.has_limited.vi: Thứ đó làm bão yếu đi, không mạnh lên.
-messages.missing.tray_warm.en: You still need a warm sea.
-messages.missing.tray_warm.vi: Em còn thiếu biển ấm.
-messages.missing.tray_clouds.en: You still need rain clouds.
-messages.missing.tray_clouds.vi: Em còn thiếu mây mưa.
-messages.missing.tray_spin.en: You still need spinning wind.
-messages.missing.tray_spin.vi: Em còn thiếu gió xoáy.
-> SK-063: `version` 2 (kệ mới). Giữ key nhóm `tray_clouds` của kệ cũ; các nhóm, món khác là key mới.
+type: sort_into_groups
+version: 3
+prompt.en: What makes a typhoon stronger? What makes it weaker?
+prompt.vi: Điều gì làm bão mạnh lên? Điều gì làm bão yếu đi?
+messages.start.en: Does each one make a typhoon stronger or weaker?
+messages.start.vi: Mỗi thứ làm cơn bão mạnh lên hay yếu đi?
+> 29/11 (SK-079, Duy chốt: màn giỏ Discoverer chỉ tự đọc `start`): `start` cũ "Think about warm water, cold water and land." đứng một mình không nói bé phải làm gì (cần `prompt`). Câu mới chín từ EN, nói đủ việc và tiêu chí. Chữ mới, cần clip.
+messages.done.en: Great! Warm seas feed typhoons. Land and cold seas weaken them.
+messages.done.vi: Tuyệt! Biển ấm nuôi bão lớn. Đất liền và biển lạnh làm bão yếu đi.
+> `prompt` hai câu năm và bốn từ (nêu hai câu hỏi của bài, như bài năm), `start` tám từ, không nêu tên giỏ. `done` hai câu năm và sáu từ, nhắc ý chính một và ba. `done` là chữ mới: `balanced` cũ ("These three help a typhoon grow.") sai khi màn có cả thứ làm bão yếu đi. **Chạy lại `tts`** cho `prompt`, `start`, `done`.
+> Bỏ `capacity`, `success_when`, `messages.full`, `messages.has_limited`, `messages.missing.*`, bốn nhóm cũ (`tray_warm`, `tray_clouds`, `tray_spin`, `tray_not`; nhóm không có hình, không bài nào trỏ, đã grep toàn `content/`).
+> [CẦN KIỂM] Biển lạnh làm bão yếu đi (bão cần nước biển ấm khoảng hai mươi sáu độ trở lên); sa mạc khô, núi cao là đất liền, không có hơi nước ấm từ biển. Chữ cho trẻ không đưa số.
 
-#### group tray_warm
-label.en: Warm sea
-label.vi: Biển ấm
+#### group tray_stronger
+label.en: Makes it stronger
+label.vi: Giúp bão mạnh lên
 color: cham
-role: required
+image.brief: Dùng lại hình `q3_wind`. Từ khoá tìm ảnh (EN): palm trees bending storm wind beach
+image.alt.en: Palm trees bending in strong wind
+image.alt.vi: Hàng dừa cong rạp trong gió mạnh
+> Ảnh giỏ: hàng dừa cong rạp trong gió bão (lựa chọn đúng `q3_wind` của câu q3), cho thấy bão đang mạnh. Không lấy ô Học: ô "Biển ấm" là ảnh `q1_storm` trùng thẻ mây xoáy tròn (và đã bốn chỗ); ô "Bão", ô "Mắt bão" đã ba, bốn chỗ; ảnh `q5` (bão chụp từ vũ trụ) giống thẻ mây xoáy tròn quá. Câu q3 hỏi bão mang tới gì; bé thấy hàng dừa ở giỏ trước đó không lộ thêm đáp án (gió mạnh là điều bé đã học ở ô "Bão"). Màu chàm như ô "Biển ấm".
 
-#### group tray_clouds
-label.en: Rain clouds
-label.vi: Mây mưa
-color: nau_dat
-role: required
-
-#### group tray_spin
-label.en: Spinning wind
-label.vi: Gió xoáy
+#### group tray_weaker
+label.en: Makes it weaker
+label.vi: Làm bão yếu đi
 color: gi_dong
-role: required
-
-#### group tray_not
-label.en: Not helping it grow
-label.vi: Không giúp bão lớn lên
-color: do_son
-role: limit
-> Nhãn `limit` dạng "Not …" · "Không …", gọi tên loại, không gọi tên món bẫy. Dòng điều kiện sẽ là "Cần đủ Biển ấm, Mây mưa, Gió xoáy · Không giúp bão lớn lên". Lời nhắn `has_limited` nói lý do (làm bão yếu đi), nối ý chính ba.
+image.brief: Dùng lại hình `explore_land`.
+image.alt.en: A weak storm over green hills
+image.alt.vi: Cơn bão đã yếu trôi qua đồi xanh
+> Ảnh giỏ lấy ô Học "Vào đất liền" (hình vẽ cơn bão đã thưa trôi qua đồi xanh), đúng ý chính ba; màu gỉ đồng như ô đó. Khác ảnh thẻ núi cao (ảnh chụp một ngọn núi xanh, không có mây bão). Hai giỏ khác kiểu hình (một ảnh chụp, một hình vẽ), như các lượt trước.
+> Hai tên giỏ là hai vế của câu hỏi bài (Mục tiêu "vì sao yếu dần"), mỗi tên dưới hai mươi ký tự. "It" trên giỏ EN là cơn bão của câu `prompt`.
 
 #### item tray_warm_water
 label.en: Warm blue sea
 label.vi: Biển xanh ấm áp
-group: tray_warm
+group: tray_stronger
 image.brief: Dùng lại hình `tray_sea` ở bài `be-mat-trai-dat/dat-va-nuoc-tren-trai-dat`. Từ khoá tìm ảnh (EN): sea horizon fishing boat
 image.alt.en: The wide blue sea
 image.alt.vi: Biển xanh rộng
+feedback.en: Is this sea water warm or cold?
+feedback.vi: Nước biển này ấm hay lạnh?
 
 #### item tray_mountains
 label.en: High mountains
 label.vi: Núi cao
-group: tray_not
-image.brief: Dùng lại hình `tray_mountain` ở bài `be-mat-trai-dat/dat-va-nuoc-tren-trai-dat`. Từ khoá tìm ảnh (EN): mountain green clouds peak
+group: tray_weaker
+image.brief: Dùng lại hình `q1_mountain` ở bài `be-mat-trai-dat/dat-va-nuoc-tren-trai-dat`. Từ khoá tìm ảnh (EN): mountain green clouds peak
 image.alt.en: A green mountain
 image.alt.vi: Ngọn núi xanh
+feedback.en: Is there any warm sea water up here?
+feedback.vi: Trên núi cao có nước biển ấm không?
 
 #### item tray_cloud_tower
 label.en: Clouds piling up
 label.vi: Mây chồng chất
-group: tray_clouds
+group: tray_stronger
+feedback.en: Warm, wet air rises here. What does it build?
+feedback.vi: Hơi nước ấm bốc lên ở đây. Nó tạo thành gì?
 image.brief: [ảnh] Nhiều đám mây trắng vươn cao chồng lên nhau trên một vùng biển nhiệt đới lặng, nắng chiếu, nhìn từ mặt biển ra xa; chưa có mưa; không thấy đất liền, đảo, tàu thuyền gần, không có người, không có chữ. Câu q2 dùng lại ảnh này làm hình câu hỏi. Từ khoá tìm ảnh (EN): towering cumulus clouds over tropical ocean
 image.alt.en: Tall clouds piling up over the sea
 image.alt.vi: Mây chồng chất trên mặt biển
@@ -355,23 +347,29 @@ image.alt.vi: Mây chồng chất trên mặt biển
 #### item tray_sunny_sea
 label.en: Sun warming the sea
 label.vi: Nắng sưởi ấm mặt biển
-group: tray_warm
+group: tray_stronger
 image.brief: [ảnh] Mặt biển nhiệt đới xanh lấp lánh dưới nắng trưa, trời trong, nhìn từ bờ cát ra; không thấy đĩa Mặt Trời chói trong khung (chỉ thấy nắng trên mặt nước); không có người, thuyền, đảo, không có chữ. Từ khoá tìm ảnh (EN): tropical sea sparkling sunlight noon
 image.alt.en: Sunlight sparkling on a warm sea
 image.alt.vi: Nắng lấp lánh trên mặt biển ấm
+feedback.en: What does the hot sun do to the water?
+feedback.vi: Nắng nóng chiếu xuống thì nước biển thế nào?
 
 #### item tray_ice
 label.en: Icy cold sea
 label.vi: Biển băng giá
-group: tray_not
+group: tray_weaker
 image.brief: [ảnh] Mặt biển lạnh có nhiều tảng băng trôi và băng vụn, trời xám, chụp từ xa; không có con vật (gấu, chim cánh cụt), không có tàu, người, chữ. Câu q1 không dùng ảnh này. Từ khoá tìm ảnh (EN): sea ice floating cold ocean
 image.alt.en: A cold sea with floating ice
 image.alt.vi: Biển lạnh có băng trôi
+feedback.en: Look at the ice. Is this water warm?
+feedback.vi: Em nhìn băng kìa. Nước ở đây có ấm không?
 
 #### item tray_rain_clouds
 label.en: Rain clouds at sea
 label.vi: Mây mưa trên biển
-group: tray_clouds
+group: tray_stronger
+feedback.en: Where do these clouds get their water from?
+feedback.vi: Những đám mây này lấy nước từ đâu?
 image.brief: [ảnh] Một đám mây đen trên biển, dưới chân mây là màn mưa xám rơi xuống mặt nước, chụp từ rất xa; không thấy đất liền, không có tàu, người, chữ; không có tia sét. Từ khoá tìm ảnh (EN): rain shower over ocean distant
 image.alt.en: Rain falling from a cloud over the sea
 image.alt.vi: Mưa rơi từ đám mây trên biển
@@ -380,19 +378,24 @@ image.alt.vi: Mưa rơi từ đám mây trên biển
 #### item tray_desert
 label.en: Dry desert
 label.vi: Sa mạc khô
-group: tray_not
+group: tray_weaker
 image.brief: [ảnh] Những đồi cát vàng trong sa mạc dưới trời xanh không mây, chụp từ xa; không có người, lạc đà, xe, dấu chân rõ, không có chữ. Từ khoá tìm ảnh (EN): sand dunes desert blue sky
 image.alt.en: Sand dunes in a dry desert
 image.alt.vi: Đồi cát trong sa mạc khô
+feedback.en: Can a typhoon find warm sea water here?
+feedback.vi: Ở sa mạc này có nước biển ấm không?
 
 #### item tray_swirl
 label.en: Swirling clouds
 label.vi: Mây xoáy tròn
-group: tray_spin
+group: tray_stronger
 image.brief: Dùng lại hình `q1_storm` ở bài `khung-long/vi-sao-khung-long-bien-mat`. Từ khoá tìm ảnh (EN): cyclone eye from space ocean
 image.alt.en: A big storm seen from space
 image.alt.vi: Cơn bão lớn nhìn từ vũ trụ
-> Nhóm "Gió xoáy" một món, kệ lệch 2-2-1 như kệ cũ.
+feedback.en: Look at the spin. Is it over sea or land?
+feedback.vi: Em nhìn vòng xoáy nhé. Nó đang ở trên biển hay đất liền?
+> `feedback` tám thẻ bảy tới mười từ EN, hỏi điều thấy trong ảnh (nước ấm hay lạnh, có nước biển ấm không, mây lấy nước từ đâu, vòng xoáy ở trên biển hay đất liền), không có chữ của tên giỏ đúng: không "stronger", "strong", "weaker", "weak"; VI không "mạnh", "yếu", "giúp", "làm". Câu thẻ "Clouds piling up" ứng với ví dụ một, hai của ô "Biển ấm" ("warm, wet air rises fast", "clouds gather and begin to spin"). Không câu nào nói thẳng "biển ấm nuôi bão" (đó là lời `done`).
+> [CẦN KIỂM] Mây giông, mây mưa trên biển nhiệt đới hình thành từ hơi nước bốc lên từ mặt biển ấm (cách nói giản lược).
 
 ## Quiz
 
@@ -433,7 +436,7 @@ feedback.en: Mountains slow typhoons down; they cannot start one.
 feedback.vi: Núi làm bão yếu đi, núi không sinh ra bão.
 label.en: over a mountain
 label.vi: trên núi
-image.brief: Dùng lại hình `tray_mountain` ở bài `be-mat-trai-dat/dat-va-nuoc-tren-trai-dat`. Từ khoá tìm ảnh (EN): mountain green clouds peak
+image.brief: Dùng lại hình `q1_mountain` ở bài `be-mat-trai-dat/dat-va-nuoc-tren-trai-dat`. Từ khoá tìm ảnh (EN): mountain green clouds peak
 image.alt.en: A green mountain
 image.alt.vi: Ngọn núi xanh
 
@@ -443,7 +446,7 @@ feedback.en: A forest is on land, far from warm water.
 feedback.vi: Rừng ở trên đất liền, xa nước biển ấm.
 label.en: over a forest
 label.vi: trên rừng
-image.brief: Dùng lại hình `tray_forest` ở bài `be-mat-trai-dat/dat-va-nuoc-tren-trai-dat`. Từ khoá tìm ảnh (EN): forest green canopy aerial
+image.brief: Dùng lại hình `w1_forest` ở bài `thoi-tiet-va-thien-tai/lu-lut-va-han-han`. Từ khoá tìm ảnh (EN): forest green canopy aerial
 image.alt.en: A green forest
 image.alt.vi: Khu rừng xanh
 
@@ -747,35 +750,48 @@ image.alt.vi: Cơn bão nhìn từ trên cao, ở giữa trời quang
 
 - **SK-063 viết lại bài.** Hình giữ: `explore_storm`, `explore_eye`, `q6` (hình vẽ đã có), `explore_season` (dùng lại ảnh `q1_storm` của *Khủng long*). Mọi chỗ khác đổi.
 - **Không xoá mục cũ trong `content/images/discoverer/thoi-tiet-va-thien-tai/mua-mua-bao.json`** dù bài này không còn chỗ đó, vì bài khác còn `same_as` tới (`images fetch` đọc mọi file chọn ảnh, kể cả bài lưu kho):
-  - `tray.tray_dark`: bài một (thẻ q2_clouds, hình câu q3);
+  - `tray.tray_dark`: bài một (thẻ q2_clouds, hình câu q3). *Sửa 29/11 (`image_reuse_target_missing`):* bài một nay giữ brief đầy đủ ở thẻ `q2_clouds`, hình câu q3 trỏ `q2_clouds`; designer chuyển mục `own` này sang `q2.q2_clouds` của `nang-mua-gio-may.json`, rồi bỏ được mục ở đây;
   - `learn.explore.explore_forecast`, `tray.tray_leaves`, `tray.tray_bend`, `q4.q4_storm`: bài lưu kho `an-toan-khi-co-bao-lu`.
   - Hay chuyển các mục `own` đó sang bài đang trỏ tới; designer chọn, ghi vào ticket. Bài bốn câu w1 nay dùng `q6`, không còn trỏ `explore_forecast`.
   - Mục `q3` nay là hình câu hỏi mới của câu q3 (dùng lại `explore_eye`). Câu q3 của bài lưu kho trỏ `q3` sẽ ra hình mắt bão; bài lưu kho không hiện trong app nên chấp nhận được, hoặc designer chuyển mục `own` "sân nhà buổi chiều" sang file của bài lưu kho.
 - **Ảnh mới cần tìm (tám):** mây chồng chất trên biển (`tray_cloud_tower`), nắng lấp lánh trên biển (`tray_sunny_sea`), biển có băng trôi (`tray_ice`), mây mưa trên biển (`tray_rain_clouds`), đồi cát sa mạc (`tray_desert`), hàng dừa cong rạp trong gió bão (`q3_wind`), sóng lớn biển động (`q3_waves`), cơn bão Đại Tây Dương chụp từ vũ trụ (`q5`).
 - **Hình vẽ mới (năm):** cơn bão đã yếu trôi qua đồi (`explore_land`); tranh dài biển, bờ biển, núi với vòng mây bão, và ba bản đánh dấu (câu q4).
 - **Dùng lại:** từ *Khủng long* `vi-sao-khung-long-bien-mat/q1_storm` (ô Biển ấm, kệ, thẻ q2_typhoon, từ spin); từ *Đất và nước trên Trái Đất* `tray_sea`, `tray_mountain`, `tray_forest` (kệ, q1); từ *Núi lửa* `q1_rain`, `q4_slope`, `q4_ash` (q3); từ *Hô hấp* `vi-sao-ta-phai-tho/w1` (thẻ q2_breeze); từ bài một `tray_bending` (w3); từ bài hai `explore_cloud`, `q3_tree`, `q3_bush`, `q3_flowers` (w1, thẻ q2_thunderstorm); từ bài lưu kho `an-toan-khi-co-bao-lu` `explore_inside` (ô Cùng người lớn).
-- **Bài khác dùng lại hình của bài này:** bài một `tray_dark` (mục cũ, xem trên); bài bốn câu w1 (`q6`), thẻ q2_storm (`explore_storm`); bài năm câu w2 (`explore_storm`).
+- **Bài khác dùng lại hình của bài này:** bài một `tray_dark` (mục cũ, xem trên; từ 29/11 bài một giữ brief); bài bốn câu w1 (`q6`), thẻ q2_storm (`explore_storm`); bài năm câu w2 (`explore_storm`).
 - **Không bản đồ, không gây sợ** (`_topic.md`, Quy ước hình mục bốn và năm): ảnh vệ tinh chỉ thấy mây và biển; tranh câu q4 và hình `explore_land` là phong cảnh vẽ nghiêng, không phải bản đồ, không có tên nơi chốn; nhà cửa nguyên vẹn, không cây đổ.
 - **Các lựa chọn trong một câu cùng khung, cùng kiểu:** w1 ba ảnh phong cảnh của bài hai; q1 ba ảnh nơi chốn; q2 ba ảnh chụp (bão từ vũ trụ, mây giông, ruộng lúa trong gió); q3 năm ảnh chụp cảnh vừa; q4 ba bản của một tranh.
-- **Màu:** Học: bão `do_son`, biển ấm `cham`, mắt bão `vang_hoe`, vào đất liền `gi_dong`, cùng người lớn `nau_dat`. Chơi: biển ấm `cham`, mây mưa `nau_dat`, gió xoáy `gi_dong`, nhóm "Không giúp bão lớn lên" `do_son`.
+- **Màu:** Học: bão `do_son`, biển ấm `cham`, mắt bão `vang_hoe`, vào đất liền `gi_dong`, cùng người lớn `nau_dat`. Chơi (giỏ, SK-079): "Giúp bão mạnh lên" `cham` (như ô Biển ấm), "Làm bão yếu đi" `gi_dong` (như ô Vào đất liền). *(Khay cũ: biển ấm `cham`, mây mưa `nau_dat`, gió xoáy `gi_dong`, nhóm "Không giúp bão lớn lên" `do_son`.)*
+- **Màn giỏ (SK-079 lượt 4, 29/11):** hai giỏ, tám thẻ (kệ ba hàng). Ảnh giỏ không trùng ảnh thẻ: "Giúp bão mạnh lên" là hàng dừa cong rạp trong gió bão (`q3_wind`, ảnh), "Làm bão yếu đi" là ô Học `explore_land` (hình vẽ). Không ảnh mới. Khung vuông của giỏ "Làm bão yếu đi" cắt lấy vòng mây thưa và đồi, để không giống thẻ núi cao.
+- **Số chỗ dùng mỗi ảnh trong bài** (luật 7 tối đa ba chỗ; SK-079, dự kiến theo brief, chốt sau khi chạy `images check`):
+
+  | Ảnh (gốc) | Chỗ dùng trong bài | Số chỗ |
+  | --- | --- | --- |
+  | `q3_wind` hàng dừa trong gió bão | q3_wind, giỏ | 2 |
+  | `explore_land` bão yếu trên đồi | ô Học, giỏ | 2 |
+  | `be-mat-trai-dat/tray_sea` biển | hình câu w2, thẻ, q1_sea | 3 |
+  | `be-mat-trai-dat/q1_mountain` núi | thẻ, q1_mountain | 2 |
+  | `tray_cloud_tower` mây chồng chất | thẻ, hình câu q2 | 2 |
+  | `tray_sunny_sea`, `tray_ice`, `tray_rain_clouds`, `tray_desert` | thẻ | 1 mỗi ảnh |
+  | `khung-long/q1_storm` bão từ vũ trụ | ô Học "Biển ấm", thẻ, q2_typhoon, từ `spin` | 4 (trước khi đổi cũng 4; không do giỏ; SK-077) |
+  | `explore_storm`, `explore_eye` | ô Học và câu, từ, thẻ thưởng | 3, 4 (không do giỏ; SK-077) |
 
 ## Ghi chú cho dev
 
 - **Block và format:**
   - Học: `explore_groups` (`explore`, năm nhóm, `version` 2), `word_list` (`new_words`, ba từ core: typhoon, eye, spin, `version` 2).
-  - Chơi: `build_tray` (`tray`, `version` 2): ba chỗ, ba nhóm `required` (2-2-1 món), một nhóm `limit` (ba món), tám món.
+  - Chơi: `sort_into_groups` (`tray`, giữ `id`, `version` 3; SK-079 lượt 4): hai giỏ cùng lúc (`tray_stronger` năm thẻ, `tray_weaker` ba thẻ), tám thẻ, mỗi thẻ có `feedback`; giỏ và thẻ có nhãn chữ EN/VI. *(Trước: `build_tray` `version` 2, ba chỗ, ba nhóm `required` 2-2-1, một nhóm `limit` ba món.)*
   - Khởi động: `single_choice` (w1, `recall_from.lesson: thoi-tiet-va-thien-tai/giong-sam-va-set`, `version` 2), `true_false` (w2 Đúng, `be-mat-trai-dat/dong-dat-va-song-than`; w3 Sai, `thoi-tiet-va-thien-tai/nang-mua-gio-may`). DOK một.
   - Quiz: `single_choice` (q1, q4), `fill_blank_bank` (q2, ba thẻ có hình), `multi_choice` (q3, năm lựa chọn, ba đúng), `true_false` (q5 Đúng; q6 Sai, `speaker: na`).
   - DOK từ q1 tới q6: 1, 1, 2, 2, 2, 3. Câu có `misconception`: q6, key `calm_means_storm_over`.
 - **`ids`:** bài hai mới phải có id trước (câu w1 trỏ về đó). Bài này chỉ còn ba dòng `id:` trống (từ eye, spin, hurricane).
 - **`tts`:** chạy lại EN và VI cho cả bài (phần lớn chữ đổi).
-- **Màn Chơi, ví dụ để kiểm:**
-  - mở màn → `start`;
-  - Biển xanh ấm áp, Mây chồng chất, Mây xoáy tròn → `balanced`;
-  - Sa mạc khô → `has_limited`;
-  - Nắng sưởi ấm mặt biển, Mây mưa trên biển, Mây chồng chất (thiếu gió xoáy) → `missing.tray_spin`;
-  - rồi chạm Mây xoáy tròn → `full`; bỏ Mây chồng chất, đặt Mây xoáy tròn → `balanced`.
-- **Nhãn dài:** "Not helping it grow", "Không giúp bão lớn lên" (chip nhóm), "Sun warming the sea", "Nắng sưởi ấm mặt biển" (món Chơi), "over the mountains" (q4). Nhờ tester xem trên iPhone bề rộng nhỏ nhất.
+- **Màn Chơi, ví dụ để kiểm (giỏ, SK-079):**
+  - mở màn → tự đọc `start`;
+  - kéo Sa mạc khô vào giỏ "Giúp bão mạnh lên" → nảy về, `feedback` "Can a typhoon find warm sea water here?"; kéo lần hai vào giỏ đó → giỏ "Làm bão yếu đi" sáng;
+  - kéo Biển băng giá vào giỏ "Giúp bão mạnh lên" → nảy về, `feedback` "Look at the ice…";
+  - kéo Mây xoáy tròn vào giỏ "Làm bão yếu đi" → nảy về, `feedback` "Look at the spin…";
+  - xếp đủ tám thẻ → `done`, mũi tên sang Quiz, `xp_game_complete` một lần.
+- **Nhãn dài:** "Makes it stronger", "Giúp bão mạnh lên" (giỏ), "Sun warming the sea", "Nắng sưởi ấm mặt biển" (thẻ), "over the mountains" (q4). Nhờ tester xem trên iPhone bề rộng nhỏ nhất.
 - **Số từ EN trên một màn:** Học khoảng ba mươi lăm (mục tiêu 10, hướng dẫn 3, năm nhãn 9, câu dài nhất 9, ô Từ mới 4), cao hơn ngân sách vì ô thứ năm "Cùng người lớn". Nhiều chữ nhất ở Quiz là q3 (khoảng hai mươi lăm).
 - **Từ EN có thể ngoài Starters/Movers:** từ mới typhoon, eye, spin, hurricane, calm; cyclone, Australia, India, forecasters, satellite, gather, inland, weaker, desert, icy, tsunami, earthquake, lava, ash, breeze, whips.
 - **Giọng đọc:** EN "typhoon", "hurricane", "cyclone", "Son Tinh"; VI đọc các tên tiếng Anh "hurricane", "cyclone", "typhoon" trong chuỗi VI (ô Bão, câu q5, từ hurricane) và "Ô-xtrây-li-a"; `term.vi` có dấu phẩy ở `hurricane`, `calm`. Chuỗi VI không có chữ số, ký hiệu, dấu "—".

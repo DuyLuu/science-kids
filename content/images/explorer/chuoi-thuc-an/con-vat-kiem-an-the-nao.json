@@ -146,20 +146,9 @@
       "lesson": "goi-ten-va-nhom-dong-vat/ca-va-luong-cu"
     },
     "q2": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Asian_Barred_Owlet_(29595655707).jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/90/Asian_Barred_Owlet_%2829595655707%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Asian Barred Owlet (29595655707)",
-      "author": "Mike Prince from Bangalore, India",
-      "license": "CC BY 2.0",
-      "license_url": "https://creativecommons.org/licenses/by/2.0",
-      "crop": {
-        "left": 0.37,
-        "top": 0.29,
-        "width": 0.62,
-        "height": 0.62
-      },
-      "note": "SK-045 (designer 14/11): Cú vọ mặt trắng (Asian barred owlet, Glaucidium cuculoides), loài cú nhỏ phổ biến ở Việt Nam, ăn côn trùng lớn và chuột; đậu cành ngang, nhìn thẳng, ban ngày. Không có ảnh hợp lệ cú mèo dáng ngang đủ rõ. Crop cho khung q."
+      "same_as": "learn.explore.explore_animals",
+      "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha",
+      "note": "designer 29/11 đêm (SK-082 E2b): theo brief `explore_animals` (goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha) → ảnh gốc goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha learn.explore.explore_animals"
     },
     "q3": {
       "source": "Wikimedia Commons",
@@ -183,7 +172,20 @@
       "lesson": "goi-ten-va-nhom-dong-vat/ca-va-luong-cu"
     },
     "q4": {
-      "same_as": "q2"
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Asian_Barred_Owlet_(29595655707).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/9/90/Asian_Barred_Owlet_%2829595655707%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Asian Barred Owlet (29595655707)",
+      "author": "Mike Prince from Bangalore, India",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "crop": {
+        "left": 0.37,
+        "top": 0.29,
+        "width": 0.62,
+        "height": 0.62
+      },
+      "note": "SK-045 (designer 14/11): Cú vọ mặt trắng (Asian barred owlet, Glaucidium cuculoides), loài cú nhỏ phổ biến ở Việt Nam, ăn côn trùng lớn và chuột; đậu cành ngang, nhìn thẳng, ban ngày. Không có ảnh hợp lệ cú mèo dáng ngang đủ rõ. Crop cho khung q. · designer 29/11 đêm (SK-082 E2b): mục ảnh chuyển từ khoá q2 (khoá đó nay trỏ hình khác theo brief E2) sang q4; ảnh không đổi."
     },
     "q4.q4_rabbit": {
       "same_as": "q3.q3_rabbit",
@@ -265,6 +267,24 @@
     },
     "reward.owl_card": {
       "same_as": "tray.tray_owl"
+    },
+    "tray.tray_fed": {
+      "same_as": "learn.explore.explore_fed"
+    },
+    "tray.tray_graze": {
+      "same_as": "learn.explore.explore_plants",
+      "lesson": "goi-ten-va-nhom-dong-vat/con-vat-an-gi"
+    },
+    "tray.tray_hunt": {
+      "same_as": "tray.tray_owl"
+    },
+    "tray.tray_zebra": {
+      "same_as": "tray.tray_zebra",
+      "lesson": "noi-song-tren-trai-dat/dong-co-xavan"
+    },
+    "tray.tray_croc": {
+      "same_as": "q2",
+      "lesson": "goi-ten-va-nhom-dong-vat/chim-va-bo-sat"
     }
   }
 }

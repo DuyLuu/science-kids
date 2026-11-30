@@ -36,7 +36,7 @@ statement.en: The land is flat everywhere.
 statement.vi: Ở đâu đất cũng bằng phẳng.
 correction.en: Some land is high, some is flat.
 correction.vi: Có chỗ đất cao, có chỗ đất bằng.
-note: Dạy ở bài 1: ý chính hai, ô Học High land và Flat land, kệ Chơi (nhóm Đất cao, Đất bằng), câu q6 gắn key ("The land is flat everywhere.", Sai, hình vẽ toàn cảnh `explore_above` có cả núi và đồng bằng). Không dùng phương án earth_mostly_land (key của Discoverer *Bề mặt Trái Đất* bài 1, và chạm ranh giới "Trái Đất" của Discoverer #7 *Hệ Mặt Trời*). Nháp AI 19/11/2026.
+note: Dạy ở bài 1: ý chính hai, ô Học High land và Flat land, phần Chơi (giỏ Đất cao, Đất bằng; SK-071 bước 2), câu q6 gắn key ("The land is flat everywhere.", Sai, hình vẽ toàn cảnh `explore_above` có cả núi và đồng bằng). Không dùng phương án earth_mostly_land (key của Discoverer *Bề mặt Trái Đất* bài 1, và chạm ranh giới "Trái Đất" của Discoverer #7 *Hệ Mặt Trời*). Nháp AI 19/11/2026.
 > [CẦN KIỂM] Nguồn quan niệm: kinh nghiệm phổ thông, trẻ sống ở đồng bằng, thành phố (Hà Nội, Thành phố Hồ Chí Minh) ít thấy núi; tranh vẽ của trẻ hay vẽ mặt đất là một đường thẳng. Người chuyên môn xác nhận đây là quan niệm có ở trẻ năm tới bảy tuổi, hoặc đề xuất key khác.
 
 ### mountain_top_warmer
@@ -54,7 +54,7 @@ statement.en: A plain is just one big field.
 statement.vi: Đồng bằng chỉ là một cánh đồng to.
 correction.en: A plain has fields, villages and towns.
 correction.vi: Đồng bằng có ruộng đồng, có làng, có phố.
-note: Dạy ở bài 3: ý chính ba, ô Học Rice fields và Villages and towns, kệ Chơi (ruộng lúa, làng, sông), câu q6 gắn key ("A plain is just one big field.", Sai, hình đồng bằng nhìn từ trên cao `explore_plain`, thấy nhiều thửa ruộng và cụm làng). Không dùng phương án flat_land_is_desert (nối với *Sa mạc* của #4 nhưng không có nguồn quan niệm). Nháp AI 19/11/2026.
+note: Dạy ở bài 3: ý chính ba, ô Học Rice fields và Villages and towns, phần Chơi (ruộng lúa, làng, sông cùng vào giỏ "On a plain"; SK-071 bước 2), câu q6 gắn key ("A plain is just one big field.", Sai, hình đồng bằng nhìn từ trên cao `explore_plain`, thấy nhiều thửa ruộng và cụm làng). Không dùng phương án flat_land_is_desert (nối với *Sa mạc* của #4 nhưng không có nguồn quan niệm). Nháp AI 19/11/2026.
 > [CẦN KIỂM] Nguồn quan niệm: hai từ "đồng bằng" và "cánh đồng" cùng chữ "đồng", trẻ dễ hiểu đồng bằng là một cánh đồng. Đây là suy luận của biên tập, chưa có nghiên cứu; người chuyên môn xác nhận hoặc đề xuất key khác.
 
 ### river_water_still
@@ -83,6 +83,61 @@ correction.en: Some caves are huge, bigger than houses.
 correction.vi: Có hang rất rộng, to hơn cả ngôi nhà.
 note: Dạy ở bài 6: ý chính ba, ô Học Huge caves (ví dụ "boats can go into some caves"), câu q6 gắn key ("Every cave is small, like a hole.", Sai, hình cửa hang `explore_cave`). Không dùng phương án caves_are_dug_by_people (dạy được bằng câu q5 đường hầm, nhưng chạm "hang hình thành thế nào", ngoài phạm vi). Nháp AI 19/11/2026.
 > [CẦN KIỂM] Nguồn quan niệm: tranh, phim hoạt hình vẽ hang là lỗ nhỏ trong vách đá, hang thú. Sự thật: Việt Nam có nhiều hang rất rộng (Phong Nha có sông ngầm, thuyền chở khách vào được; Sơn Đoòng có lòng hang rộng hàng trăm mét).
+
+## Lộ trình
+
+> SK-081 (content-editor 29/11 tối, nháp AI; kế hoạch `docs/explorer-device-plan.md` E1a). Bảng ghi **theo bài thật** (đọc file bài 29/11 tối). Bậc 1 · 1 · 2 · 2 · 3 · 4. Cả chủ đề toàn giỏ (từng giỏ một): `topic_play_repeat` 5 cặp và `topic_play_variety` (1 dạng) là cảnh báo Duy đã chấp nhận cho chủ đề toàn giỏ (R2 phương án 1). Dạng đích sau mốc (khi SK-080 có `axis`): bài 2 có thể là trục thấp → cao (đồng bằng · đồi · núi, `spectrum`); chưa khai báo.
+> Cách đọc bậc giỏ Explorer như Explorer #1 bài 1 (từng giỏ một: số giỏ không tự làm tăng bậc). Không đổi dãy Quiz, Khởi động: không cặp liền nhau nào cùng dãy sáu format; Khởi động ba câu (bài 5, 6) đã có hai dạng.
+> E2 29/11 tối (SK-082 danh sách Quiz Explorer): đổi chữ năm câu, **không đổi format ô nào** (dãy sáu bài giữ nguyên): bài 1 q3 (ý 1.3 nước trên đất liền), bài 3 q4 (ý 3.2 đồng bằng gần sông lớn), bài 4 q5 (ý 4.3 đi thuyền trên sông; SC như khoá), bài 5 q5 (ý 5.3 vịnh; TF như khoá), bài 6 q5 (ý 6.1, từ "rock"; đáp án đổi từ đường hầm sang hang, chỗ đáp án trong file từ hai sang một). Mọi câu đổi giữ `id` cũ của ô (gắn lại 29/11 đêm), cần `tts`.
+
+### 01-dat-lien-va-bien
+thinking_tool: cluster
+play: sort_into_groups/one_group
+q5: true_false
+q6: true_false
+tier: 1
+> 3 giỏ Đất cao · Đất bằng · Nơi có nước, 5 thẻ (ngọn núi, quả đồi; ruộng lúa; biển, dòng sông); câu 5 TF. Theo bảng là bậc 3; ghi 1 vì bài mở đầu, ba loại nơi nhìn khác hẳn nhau (ngoại lệ như Explorer #1 bài 1).
+
+### 02-nui-va-doi
+thinking_tool: cluster
+play: sort_into_groups/one_group
+q5: single_choice
+q6: true_false
+tier: 1
+> 3 giỏ Núi · Đồi cỏ · Đất bằng, 4 thẻ (ngọn núi, Phan-xi-păng; quả đồi; ruộng lúa); câu 5 SC. Ngoại lệ bậc 1 như bài 1.
+
+### 03-dong-bang-va-ruong-lua
+thinking_tool: cluster
+play: sort_into_groups/one_group
+q5: true_false
+q6: true_false
+tier: 2
+> 2 giỏ Ở đồng bằng · Vùng cao, 5 thẻ (ruộng lúa, làng, dòng sông; ngọn núi, quả đồi); câu 5 TF.
+
+### 04-song-va-ho
+thinking_tool: cluster
+play: sort_into_groups/one_group
+q5: single_choice
+q6: true_false
+tier: 2
+> 3 giỏ Biển · Sông · Hồ, 4 thẻ gần nhau (đều là nước: biển; sông, sông nhìn từ trên cao; hồ Ba Bể); câu 5 SC.
+
+### 05-bai-bien-dao-va-vinh
+thinking_tool: cluster
+play: sort_into_groups/one_group
+q5: true_false
+q6: true_false
+tier: 3
+> 3 giỏ Đảo đá · Bãi cát · Bãi đá, 4 thẻ gần nhau (đảo, đảo nhỏ; bãi cát; bãi đá); câu 5 TF. Theo bảng 4 thẻ là bậc 2; ghi 3 vì ba kiểu bờ biển rất gần nhau, bé phải nhìn kỹ cát hay đá.
+
+### 06-hang-dong
+thinking_tool: cluster
+play: sort_into_groups/one_group
+q5: single_choice
+q6: true_false
+tier: 4
+capstone: true
+> Ráp hình lớn (có sẵn từ SK-071 bước 2, 29/11): 3 giỏ Hang · Đất cao · Nơi có nước, 6 thẻ (cửa hang, nhũ đá của bài 6; ngọn núi, quả đồi của bài 1; dòng sông của bài 4, biển của bài 1).
 
 ## Ghi chú
 
@@ -148,7 +203,8 @@ note: Dạy ở bài 6: ý chính ba, ô Học Huge caves (ví dụ "boats can g
 - **Frontmatter bài:** `topic: nui-song-va-bien`, `slug`, `order`, `stage` theo bảng Tổng quan, `est_minutes: 6`, `sensitive: false`, `archived: false`, `ai_draft: true`; `id` là `lesson_id` của danh mục.
 - **Khởi động:** hai câu (bài 5 ba câu từ 19/11, thêm mốc khoảng một tuần; bài 6 ba câu, ôn trộn bài 2, 3, 5), DOK 1, chỉ `single_choice` hai lựa chọn và `true_false`. Mỗi câu `recall_from.kind: lesson`. Mọi câu có hình ở câu hỏi; mọi lựa chọn có hình.
 - **Học:** một `explore_groups` bốn ô (`prompt` "Tap each picture" · "Chạm từng hình", `complete_when: all_seen`), mỗi ô một câu chính và ba ví dụ, mỗi câu EN tối đa tám từ; một `word_list` (`title` "New words" · "Từ mới") gồm đúng các từ `core`. Không `sentence_card`. Câu chính ô Học gọi tên vật, không mở đầu bằng "It".
-- **Chơi:** một `build_tray`, `capacity: 3`, `success_when: fill_no_limit` (SK-072, 25/11: đạt khi đủ ba món đúng, không cần mỗi nhóm một món; món nhóm `limit` không vào khay), ba nhóm `required` (màu trong `vang_hoe`, `gi_dong`, `cham`, `nau_dat`), một nhóm `limit` màu `do_son`, kệ sáu tới tám món, mỗi món một ảnh, **cả sáu kệ là ảnh chụp**. Không viết `messages.full`, `messages.missing.*`. `messages.start` mời chọn ba món đúng, không nêu tên nhóm; `prompt`, `balanced` đúng cả khi ba món cùng một nhóm; `has_limited` nói lý do, không nói "chạm để bỏ ra". Key món khác key nhóm.
+- **Chơi (SK-071 bước 2, 29/11, nháp AI):** một `sort_into_groups`, chế độ từng giỏ một: hai hoặc ba giỏ, bốn tới sáu thẻ, không món bẫy, mọi thẻ có `feedback` (tối đa tám từ EN, không chứa chữ tên giỏ đúng); `prompt` "Put each place in its basket." · "Em xếp mỗi nơi vào đúng giỏ nhé." (bài 4 "picture" · "hình"); `messages.start` là cách nghĩ để xếp; `messages.done` đúng với cả bộ thẻ. Ảnh giỏ khác mọi thẻ; ba ảnh giỏ dùng chung trong chủ đề: biển mây `explore_cool` (giỏ đất cao, núi, trên cao), đồng cỏ xavan `noi-song-tren-trai-dat/dong-co-xavan` `explore_savanna` (giỏ đất bằng, đồng bằng), hồ lặng `explore_lake` (giỏ nước, hồ). Bảng giỏ ở "Phần Chơi sáu bài". Khuôn khay cũ dưới đây giữ làm lịch sử (trước 29/11).
+- **Chơi (lịch sử trước 29/11):** một `build_tray`, `capacity: 3`, `success_when: fill_no_limit` (SK-072, 25/11: đạt khi đủ ba món đúng, không cần mỗi nhóm một món; món nhóm `limit` không vào khay), ba nhóm `required` (màu trong `vang_hoe`, `gi_dong`, `cham`, `nau_dat`), một nhóm `limit` màu `do_son`, kệ sáu tới tám món, mỗi món một ảnh, **cả sáu kệ là ảnh chụp**. Không viết `messages.full`, `messages.missing.*`. `messages.start` mời chọn ba món đúng, không nêu tên nhóm; `prompt`, `balanced` đúng cả khi ba món cùng một nhóm; `has_limited` nói lý do, không nói "chạm để bỏ ra". Key món khác key nhóm.
 - **Quiz:** sáu câu, DOK 1·1·1·2·2·2; câu 6 là câu misconception `true_false` Sai. Bài 1, 3, 5 hai format (`single_choice`, `true_false`); bài 2, 4, 6 ba format (thêm `order_sequence` ở q4).
 - **Hình câu `single_choice` và `order_sequence`:** hàng rào tre trung tính `w1` ở bài `goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha`, vì app Explorer ẩn hình câu hỏi khi mọi lựa chọn có hình (SK-043). `prompt` phải tự đủ nghĩa khi chỉ nghe.
 - **Từ vựng:** bốn hoặc năm từ, hai đến ba `core` (vào `word_list`), còn lại `extra`.
@@ -284,7 +340,7 @@ Key `landforms`, tên "Landform cards" · "Thẻ núi sông" (phiên chính ch�
 | 5 | w2 "Baby sea turtles crawl to the sea." | Đúng |
 | 5 | w3 "The beach is where land meets sea." | Đúng |
 | 5 | q2 "Some beaches are covered in rocks." | Đúng |
-| 5 | q5 "A lake is land with water all around." | Sai |
+| 5 | q5 "A bay is land curving into the sea." (E2 29/11 tối; trước "A lake is land with water all around.") | Sai |
 | 5 | q6 `islands_float` "An island floats on the sea." | Sai |
 | 6 | w1 "An island has water all around it." | Đúng |
 | 6 | w2 "Mountain tops feel hotter than the plains." | Sai |
@@ -319,7 +375,22 @@ Key `landforms`, tên "Landform cards" · "Thẻ núi sông" (phiên chính ch�
 - Mỗi bài một câu ôn bài ngay trước (bài 1 chưa có bài trước nên cả hai câu ôn #4) và một câu ôn chủ đề khác có liên quan (biển, đất phủ băng, áo ấm, ruộng lúa, đầm lầy, rùa biển trên cát). Bài 6 (`review`) có ba câu, ôn trộn bài 5, 2, 3 (SK-058); bài 1, 4 được ôn ở câu q4 và kệ Chơi bài 6. Bài 5 có thêm w3 ôn bài 1 (tester n12, 19/11): cùng bài 6 w2, hai chỗ chạm mốc khoảng một tuần (`warmup.week`).
 - Câu ôn chủ đề khác là câu mới, không chép câu hỏi cũ: bài 1 w1 khác "Sea water tastes sweet." của Discoverer; bài 1 w2 khác câu hỏi của #4 bài 2; bài 2 w2 khác q1 "What do we wear on rainy days?" của #5 bài 1; bài 4 w2 khác w1 "Swamp water is salty, like the sea." của #4 bài 5.
 
-### Phần Chơi sáu bài (`build_tray`)
+### Phần Chơi sáu bài (giỏ, SK-071 bước 2, 29/11, nháp AI)
+
+| Bài | Giỏ theo thứ tự mở (thẻ) · màu | Ảnh giỏ | Ghi chú |
+| --- | --- | --- | --- |
+| 1 | High land · Đất cao (ngọn núi, quả đồi) `nau_dat`; Flat land · Đất bằng (ruộng lúa) `vang_hoe`; Water · Nơi có nước (biển, dòng sông) `cham` | `explore_cool`; `explore_savanna`; `explore_lake` | theo luật; bỏ nhóm bẫy "Made by people" (toà nhà, bể bơi); lấy lại ý "đủ nhóm" |
+| 2 | Mountain · Núi (đỉnh núi dốc, Phan Xi Păng) `nau_dat`; Hill · Đồi (đồi tròn) `gi_dong`; Flat land · Đất bằng (ruộng lúa) `vang_hoe` | `explore_cool`; `tray_grass_hills` (thẻ cũ thành giỏ); `explore_savanna` | theo luật; bỏ nhóm bẫy (đống rơm, toà nhà); lấy lại ý "đủ nhóm" |
+| 3 | On a plain · Trên đồng bằng (ruộng lúa, làng quê, dòng sông) `gi_dong`; Up high · Trên cao (ngọn núi, quả đồi) `nau_dat` | `explore_savanna`; `explore_cool` | lệch: ba nhóm `required` gộp, nhóm `limit` "Not on a plain" thành giỏ (ý chính một); bỏ thẻ lúa non |
+| 4 | Sea · Biển (biển khơi) `vang_hoe`; River · Sông (sông rộng, sông nhìn từ trên cao) `cham`; Lake · Hồ (hồ Ba Bể) `gi_dong` | bãi biển vắng (`goi-ten-va-nhom-dong-vat/oc-bach-tuoc-va-con-vat-bien` `q3`); nước chảy qua đá (Discoverer `be-mat-trai-dat/dat-va-nuoc-tren-trai-dat` `tray_stream`, chép mục; 29/11 chiều thay `explore_mekong`); `explore_lake` (thẻ cũ thành giỏ) | theo luật; bỏ nhóm bẫy (bể bơi, bể cá); lấy lại ý "đủ nhóm" |
+| 5 | Island · Đảo (đảo xanh, đảo nhỏ) `gi_dong`; Sandy beach · Bãi cát (bãi cát) `vang_hoe`; Rocky beach · Bãi đá (bãi đá) `nau_dat` | `tray_rock_islands` (thẻ cũ thành giỏ); bãi biển vắng (như bài 4); ảnh từ `wave` | theo luật; bỏ nhóm bẫy "River or lake"; thẻ mới đảo nhỏ (chép mục Discoverer `q3_island`) |
+| 6 | Cave · Hang (cửa hang, nhũ đá) `gi_dong`; High land · Đất cao (ngọn núi, quả đồi) `nau_dat`; Water · Nơi có nước (dòng sông, biển) `cham` | `explore_big_cave`; `explore_cool`; `explore_lake` | theo luật; bỏ nhóm bẫy (đường hầm, bể bơi); lấy lại ý "đủ nhóm" |
+
+- **Nguyên tắc N1** (núi, sông, biển là của tự nhiên) không còn ở Chơi; còn ở bài 1 câu q3, q5 (toà nhà cao), bài 6 câu q5 (đường hầm) và `done` bài 6 ("Nature made all of these places.").
+- **Hình gốc chuyển chỗ:** `tray_building` (bài 1) → `q3_building` (bài 1); `tray_pool` (bài 1) → `q3_pool` (bài 4); `tray_tunnel` (bài 6) → `q5_tunnel` (bài 6). Mọi chỗ trỏ trong chủ đề đã đổi; không chủ đề khác trỏ tới (grep 29/11).
+- "High land" · "Đất cao", "Water" · "Nơi có nước", "Flat land" · "Đất bằng" là tên giỏ ở bài 1, 2, 6 (một ý một nhãn). Bài 3 dùng "Up high" · "Trên cao" (tester n10: nhãn của nhóm bẫy cũ không trùng "High land").
+
+**Lịch sử trước 29/11 (khay `build_tray`):**
 
 | Bài | Lệnh | Nhóm bắt buộc (món) · màu | Nhóm `limit` (món bẫy) |
 | --- | --- | --- | --- |
@@ -362,8 +433,8 @@ Key ảnh gốc là bắt buộc: bài phụ trách đặt đúng key, `alt` và
 | `tray_mountain` · 1 | một đỉnh núi cao, sườn dốc, có mây | steep mountain peak clouds | A tall, steep peak · Đỉnh cao, sườn dốc đứng | 1 (tray, q1, từ `high`); 2 (Học, tray, q1, q4, q6, từ `mountain`, `steep`); 3 (tray, q1, q4, w1); 6 (tray, q3, q4) |
 | `tray_hill` · 1 | một quả đồi thấp, đỉnh tròn, phủ cỏ hay chè | round green hill | A low, round, green slope · Sườn đất thấp, tròn, xanh mướt | 1 (tray, q3); 2 (Học, tray, q1, q2, q4); 3 (w1); 6 (tray, q1, w3). Lượt 4: kệ bài 3 dùng `tray_grass_hills` của bài 2 thay ảnh này |
 | `tray_sea` · 1 | biển rộng tới chân trời, không thấy đất (ảnh lượt 2: biển khơi Avşa, CC0; không còn chép mục Discoverer) | open sea horizon | Wide blue water to the sky · Nước xanh mênh mông tới chân trời | 1 (tray, q1, từ `sea`); 3 (q1); 4 (tray, q1, q4); 6 (tray) |
-| `tray_building` · 1 | toà nhà cao tầng, không chữ | tall building blue sky | A tall building · Toà nhà cao tầng | 1 (tray, q3, q5); 2 (tray) |
-| `tray_pool` · 1 | bể bơi ngoài trời vắng người | empty outdoor swimming pool | An empty swimming pool · Bể bơi vắng người | 1 (tray); 4 (tray, q3); 6 (tray) |
+| `q3_building` · 1 (trước `tray_building`, SK-071 bước 2) | toà nhà cao tầng, không chữ | tall building blue sky | A tall building · Toà nhà cao tầng | 1 (q3, q5). Trước 29/11: 1 (tray, q3, q5); 2 (tray) |
+| `q3_pool` · 4 (trước `tray_pool` bài 1, SK-071 bước 2) | bể bơi ngoài trời vắng người | empty outdoor swimming pool | An empty swimming pool · Bể bơi vắng người | 4 (q3). Trước 29/11: 1 (tray); 4 (tray, q3); 6 (tray) |
 | `explore_fansipan` · 2 | dãy Phan Xi Păng mờ sương (ảnh đúng nơi, CC0) | Fansipan peak | Fansipan, tall and misty · Phan Xi Păng cao vút, mờ sương | 2 (Học, tray, q3, thẻ) |
 | `explore_cool` · 2 | biển mây dưới các đỉnh núi | sea of clouds mountains | Clouds below the mountain tops · Mây trắng dưới các đỉnh núi | 2 (Học, q5); 6 (w2) |
 | `explore_plain` · 3 | đồng bằng nhìn từ trên cao: nhiều thửa ruộng, phẳng tới chân trời (ảnh thật ở Bali, có đường thẳng, hàng dừa, không thấy nhà) | Mekong Delta fields aerial | Fields stretching far away · Ruộng đồng trải dài tít tắp | 3 (Học, q1, q4, q5, q6, từ `plain`, `wide`; không vào kệ từ 19/11); 4 (w1); 6 (q4, w3) |

@@ -473,6 +473,13 @@
     "reward.long_neck_egg": {
       "same_as": "tray.tray_rock_egg",
       "lesson": "khung-long/hoa-thach-ke-chuyen-khung-long"
+    },
+    "tray.tray_plants": {
+      "same_as": "learn.explore.explore_plants"
+    },
+    "tray.tray_meat": {
+      "same_as": "reward.t_rex",
+      "lesson": "khung-long/trai-dat-rat-lau-ve-truoc"
     }
   }
 }

@@ -193,25 +193,6 @@
       "same_as": "q5",
       "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha"
     },
-    "q5.q5_frog": {
-      "source": "Wikimedia Commons",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Chinese_Bullfrog_(Hoplobatrachus_rugulosus)_%E8%99%8E%E7%B4%8B%E8%9B%99(%E7%94%B0%E9%9B%9E)7.jpg",
-      "file_url": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Chinese_Bullfrog_%28Hoplobatrachus_rugulosus%29_%E8%99%8E%E7%B4%8B%E8%9B%99%28%E7%94%B0%E9%9B%9E%297.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "title": "Chinese Bullfrog (Hoplobatrachus rugulosus) 虎紋蛙(田雞)7",
-      "author": "Thomas Brown",
-      "license": "CC BY 2.0",
-      "license_url": "https://creativecommons.org/licenses/by/2.0",
-      "crop": {
-        "left": 0.0,
-        "top": 0.0006,
-        "width": 1.0,
-        "height": 0.5988
-      },
-      "note": "SK-043 (designer 13/11): crop cho khung thẻ 3 lựa chọn 5:2, con vật nằm trọn trong khung."
-    },
-    "q5.q5_sparrow": {
-      "same_as": "q1.q1_sparrow"
-    },
     "q5.q5_crab": {
       "source": "Wikimedia Commons",
       "source_url": "https://commons.wikimedia.org/wiki/File:Freshwater_crab_-_Potamonautidae.jpg",
@@ -482,6 +463,21 @@
     },
     "q4.q4_butterfly": {
       "same_as": "tray.tray_butterfly"
+    },
+    "w1.w1_duck": {
+      "same_as": "w1.w1_duck",
+      "lesson": "goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha",
+      "note": "designer 29/11 đêm (SK-082 E2b): theo brief `w1_duck` (goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha) → ảnh gốc goi-ten-va-nhom-dong-vat/con-vat-nuoi-trong-nha w1.w1_duck"
+    },
+    "q5.q5_worm": {
+      "same_as": "q1.q1_worm",
+      "lesson": "goi-ten-va-nhom-dong-vat/con-vat-an-gi",
+      "note": "designer 29/11 đêm (SK-082 E2b): theo brief `q1_worm` (goi-ten-va-nhom-dong-vat/con-vat-an-gi) → ảnh gốc goi-ten-va-nhom-dong-vat/con-vat-an-gi q1.q1_worm"
+    },
+    "q5.q5_snake": {
+      "same_as": "q5",
+      "lesson": "goi-ten-va-nhom-dong-vat/chim-va-bo-sat",
+      "note": "designer 29/11 đêm (SK-082 E2b): theo brief `q5` (goi-ten-va-nhom-dong-vat/chim-va-bo-sat)"
     }
   }
 }

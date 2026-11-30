@@ -177,13 +177,15 @@
       "note": "Designer (agent) 11/11 vẽ bằng SVG, xuất JPEG 1024×768 (Duy 10/11 cho vẽ khi không có ảnh miễn phí hợp lệ); cùng nét hình tự vẽ của Hô hấp, Não bộ: màu chuyển nhẹ, bóng mềm, không viền đen, không chữ, không số, không nét mặt người; trẻ vẽ từ phía sau."
     },
     "q2.q2_clouds": {
-      "same_as": "tray.tray_dark",
-      "lesson": "thoi-tiet-va-thien-tai/mua-mua-bao"
+      "own": {
+        "file": "content/images/own/thoi-tiet-va-thien-tai/mua-mua-bao.tray.tray_dark.jpg",
+        "method": "drawn"
+      },
+      "title": "Dark clouds over the rice fields",
+      "note": "SK-071/SK-079 (designer 29/11): nơi giữ brief gốc; chép mục ảnh đang trỏ ({\"same_as\":\"tray.tray_dark\",\"lesson\":\"thoi-tiet-va-thien-tai/mua-mua-bao\"}), cùng ảnh, cùng crop, để chỗ khác same_as về đây."
     },
     "q3": {
-      "same_as": "tray.tray_dark",
-      "lesson": "thoi-tiet-va-thien-tai/mua-mua-bao",
-      "note": "Hình câu hỏi: mây đen kéo tới trên cánh đồng và làng (hình vẽ của bài ba); không có ảnh hợp lệ."
+      "same_as": "q2.q2_clouds"
     },
     "q3.q3_rice": {
       "same_as": "tray.tray_rice"
@@ -232,8 +234,9 @@
       "same_as": "learn.explore.explore_cloudy"
     },
     "q5": {
-      "same_as": "tray.tray_kite",
-      "note": "Một vật một hình trong bài: dùng diều vẽ của kệ thay ảnh diều Hô hấp."
+      "same_as": "tray.tray_fan",
+      "lesson": "thoi-tiet-va-thien-tai/do-thoi-tiet",
+      "note": "SK-079 (content-editor 29/11 chiều): câu q5 mới (quạt bàn trong nhà không phải thời tiết), thay câu diều. Hình vẽ quạt bàn của bài lưu kho Đo thời tiết."
     },
     "q6": {
       "same_as": "tray.tray_bending"
@@ -258,6 +261,18 @@
     "reward.big_cloud": {
       "same_as": "q2_cloud",
       "lesson": "be-mat-trai-dat/dat-va-nuoc-tren-trai-dat"
+    },
+    "tray.tray_sunny": {
+      "same_as": "w1.w1_sky",
+      "lesson": "be-mat-trai-dat/cac-chau-luc-va-dai-duong"
+    },
+    "tray.tray_rainy": {
+      "same_as": "tray.tray_rain_roof",
+      "lesson": "nao-bo-va-giac-quan/giac-quan-gui-tin-ve-nao"
+    },
+    "tray.tray_windy": {
+      "same_as": "w1",
+      "lesson": "ho-hap/vi-sao-ta-phai-tho"
     }
   }
 }

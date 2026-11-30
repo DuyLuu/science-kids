@@ -493,6 +493,14 @@
       },
       "title": "Dinosaur paintings next to a bus and a chicken",
       "note": "Designer (agent) 10/11 chiều: bảng so kích thước trên nền kem, mọi hình cùng một tỉ lệ (37,5 px mỗi mét): khủng long cổ dài dài 22 m, khủng long bạo chúa 12,3 m, xe buýt thành phố 12 m, khủng long nhỏ 1 m, gà mái cao 0,45 m. Hai hàng, mỗi hàng một vạch nền (một hàng thì mọi hình nhỏ đi gần một nửa): hàng trên khủng long cổ dài, khủng long nhỏ, gà mái; hàng dưới khủng long bạo chúa cạnh xe buýt. Mỗi hình một ô, vạch chia mờ màu giấy lõm; tranh tách khỏi nền trắng, gà mái cắt theo đường viền vẽ tay; dấu chữ ký nhỏ của hoạ sĩ Plegadis ở góc tranh gốc bị bỏ. Xe buýt là hình tự vẽ (không tìm được ảnh xe buýt chụp ngang CC0/PD/CC BY mà không có logo, số tuyến, biển số, quảng cáo): xe trơn hai màu kem và gỉ đồng, không chữ, không biển số, không người. Không nhãn chữ (Duy 10/11). Lưu ý: đúng tỉ lệ thì khủng long nhỏ và gà mái chỉ là chấm nhỏ ở cỡ ô Học. Hình vuông 1024."
+    },
+    "tray.tray_giant": {
+      "same_as": "tray.tray_stegosaurus",
+      "note": "SK-079 (content-editor 29/11 chiều): tranh khủng long phiến sừng thay ảnh bộ xương (q4), cho giỏ cùng kiểu tranh phục dựng với tám thẻ."
+    },
+    "tray.tray_not_dinosaurs": {
+      "same_as": "w3.w3_lizard",
+      "note": "SK-079 (content-editor 29/11 chiều): TẠM. Brief tranh mới trong .md (cá sấu khổng lồ thời khủng long); designer chọn tranh rồi thay mục này. tray.tray_small chưa có mục (brief tranh mới)."
     }
   }
 }

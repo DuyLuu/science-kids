@@ -155,8 +155,8 @@
       "same_as": "learn.explore.explore_sandy"
     },
     "q5": {
-      "same_as": "learn.explore.explore_lake",
-      "lesson": "nui-song-va-bien/song-va-ho"
+      "same_as": "learn.explore.explore_bay",
+      "note": "designer 29/11 đêm (SK-082 E2b): theo brief `learn.explore.explore_bay`"
     },
     "q6": {
       "same_as": "learn.explore.explore_island"
@@ -205,6 +205,23 @@
     },
     "reward.ha_long_bay_card": {
       "same_as": "tray.tray_rock_islands"
+    },
+    "tray.tray_sandy": {
+      "same_as": "q3",
+      "lesson": "goi-ten-va-nhom-dong-vat/oc-bach-tuoc-va-con-vat-bien"
+    },
+    "tray.tray_rocky": {
+      "same_as": "vocab.wave"
+    },
+    "tray.tray_small_island": {
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Hinitsa_islet_in_Greece_(48760168286).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Aerial_view_of_Hinitsa_islet_in_Greece_%2848760168286%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "Aerial view of Hinitsa islet in Greece (48760168286)",
+      "author": "dronepicr",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "note": "SK-071/SK-079 (designer 29/11): chép mục `q3.q3_island` ở discoverer/be-mat-trai-dat/dat-va-nuoc-tren-trai-dat (same_as không trỏ được sang nhóm tuổi khác); cùng ảnh, cùng crop."
     }
   }
 }

@@ -204,7 +204,7 @@ examples.4.en: some with horns, plates or armour
 examples.4.vi: loài có sừng, có phiến hay có giáp
 > [CẦN KIỂM] Kích thước, biên tập nhớ, chưa tra nguồn: khủng long bạo chúa dài khoảng mười hai mét; xe buýt thành phố dài khoảng mười tới mười hai mét; khủng long cổ dài (ví dụ Brachiosaurus) dài hơn hai mươi mét; khủng long nhỏ cỡ con gà (ví dụ Compsognathus) dài khoảng một mét tính cả đuôi, nặng vài ki-lô-gam. Tên loài chỉ ở gợi ý hình.
 > Bảng so kích thước đặt khủng long cổ dài (kỷ Jura) cạnh khủng long bạo chúa (cuối kỷ Phấn Trắng). Đây là bảng có vạch chia trên nền trơn, không phải cảnh sống chung, nên không trái luật `all_dinosaurs_same_time`. Muốn chặt hơn thì chọn loài cổ dài sống cùng thời khủng long bạo chúa (biên tập nhớ ví dụ Alamosaurus) [CẦN KIỂM].
-> Món bốn chuẩn bị cho nhóm "Có sừng hoặc giáp" ở phần Chơi. Nghe thử giọng EN đọc "T. rex" liền một hơi.
+> Món bốn trước chuẩn bị cho nhóm "Có sừng hoặc giáp" của khay cũ (SK-079 bỏ nhóm này; món ví dụ giữ, ô Học không đổi). Nghe thử giọng EN đọc "T. rex" liền một hơi.
 
 #### group explore_reptiles
 label.en: Land reptiles
@@ -260,71 +260,57 @@ term_keys: reptile, scales, pterosaur
 
 ## Chơi
 
-> Tên trò trong kế hoạch: "Phòng trưng bày khủng long" (chỉ cho người duyệt). Bé chọn ba hình từ kệ. Đạt khi có một khủng long khổng lồ, một khủng long nhỏ, một khủng long có sừng hoặc giáp, và không có con vật nào không phải khủng long. Chạm hình đã chọn để bỏ ra.
-> Trò chơi dùng ngay ý một (khủng long rất khác nhau, có loài chỉ cỡ con gà; sửa `dinosaurs_all_alike`) và ý ba (ba món bẫy của nhóm `limit`; sửa `big_old_animal_is_dinosaur`). Thằn lằn bay, bò sát biển, voi ma mút đều to và cổ xưa. Bé còn nghĩ "to và cổ xưa là khủng long" sẽ chọn một trong ba con này cho nhóm "Khủng long khổng lồ".
-> Chữ trong bài không gọi tên phòng trưng bày hay vật chứa ("tray", "mâm", "khay"), như *Bề mặt Trái Đất*.
-> Nhãn nhóm khác bảng kế hoạch ở hai chỗ:
-> - "Giant dinosaur · Khủng long khổng lồ" thay "khủng long to": khủng long ba sừng cũng to, nhưng chỉ thuộc nhóm thứ ba.
-> - "Horns or armour · Có sừng hoặc giáp" thay "có sừng, phiến hay giáp": dòng điều kiện của app nối tên các nhóm bằng dấu phẩy (`PlayStep.swift`), nên nhãn có dấu phẩy sẽ đọc như hai nhóm. Khủng long phiến sừng vẫn hợp nhóm này, xem ghi chú ở món tray_stegosaurus.
-> Nhãn nhóm `limit` "Not dinosaurs · Không phải khủng long" gọi tên loại, không gọi tên món bẫy (`_topic.md`, mục "Khi soạn năm bài"). Đây cũng là nhãn của ô thứ ba ở phần Học.
-> Lời nhắn thiếu nhóm nói theo đặc điểm. Lời nhắn thiếu "khổng lồ" có thêm một ví dụ, vì bé có thể đã chọn khủng long ba sừng và nghĩ nó là con khổng lồ.
-> Mười món: hai khổng lồ, hai nhỏ, ba có sừng hoặc giáp, ba bẫy. App xáo kệ mỗi lượt học.
-> Chỗ yếu đã biết: tên tiếng Việt của sáu con khủng long đều có chữ "khủng long", còn ba món bẫy thì không. Bé đọc phụ đề có thể chọn theo chữ. **Ngoại lệ có chủ ý của luật câu phân loại** (`_topic.md`, mục "Khi soạn năm bài", rà chéo 9/11): giữ tên có chữ "khủng long" ở phần Chơi, vì học đúng tên gọi ("thằn lằn bay", không phải "khủng long bay") là mục tiêu của bài. Quiz theo đúng luật: nhãn và `alt` tả đặc điểm (câu q3, q5).
+> Xếp vào ba giỏ cùng lúc (`sort_into_groups`, SK-079, 29/11, nháp AI; thay khay `build_tray` đã bỏ ở SK-078). **Chia giỏ lại** theo bảng rà SK-079: "Big dinosaurs" · "Khủng long to" (ba thẻ: cổ dài, bạo chúa, ba sừng), "Small dinosaurs" · "Khủng long nhỏ" (hai thẻ: cỡ con gà, có lông vũ), "Not dinosaurs" · "Không là khủng long" (ba thẻ: thằn lằn bay, bò sát biển, voi ma mút; nhãn VI rút 29/11 chiều). Tám thẻ (trần Discoverer). Thẻ sai không vào giỏ; xếp hết tám thẻ là xong.
+> - Trò chơi dùng ngay ý một (loài to, loài nhỏ; sửa `dinosaurs_all_alike`) và ý ba (`big_old_animal_is_dinosaur`). **Nhóm `limit` cũ thành giỏ thật** (PM chốt qua đêm, Duy xem lại): thằn lằn bay, bò sát biển, voi ma mút là ý chính ba, không còn là bẫy. Không còn món bẫy.
+> - **Lệch bảng rà** (bảng rà đề xuất 2·2·3, bảy thẻ, bỏ cả nhóm sừng hoặc giáp): giữ thẻ khủng long ba sừng trong giỏ "Khủng long to", thành 3·2·3. Lý do: khủng long ba sừng dài gần bằng khủng long bạo chúa [CẦN KIỂM], rõ là "to" khi so với con cỡ con gà; giữ khoá `tray_triceratops` thì không phải chuyển brief (hình câu q2, câu w1 bài ba, bài năm và bài lưu kho *Mary Anning* đều trỏ về khoá này). Tên giỏ đổi từ "Giant" · "Khổng lồ" sang "Big" · "To" cho khớp ý chính một ("big and small" · "loài to, loài nhỏ"). Bỏ hai thẻ phiến sừng, bọc giáp (nhóm "Có sừng hoặc giáp" không dạy ý chính nào; sừng và giáp có lại ở ô "Cách tự vệ" bài bốn).
+> - Đổi hai nhãn thẻ vì nhãn cũ nói sẵn tên giỏ "nhỏ": "Small feathered dinosaur" · "Khủng long nhỏ có lông vũ" thành "Feathered dinosaur" · "Khủng long có lông vũ"; nhãn VI "Khủng long nhỏ cỡ con gà" thành "Khủng long cỡ con gà" (nhãn EN "Chicken-sized dinosaur" giữ). **Chạy lại `tts`** cho ba chuỗi này.
+> - **Ngoại lệ có chủ ý của luật câu phân loại** (`_topic.md`, mục "Khi soạn năm bài", rà chéo 9/11), giữ như khay cũ: tên VI của năm thẻ khủng long đều có chữ "khủng long", ba thẻ giỏ "Không phải khủng long" thì không. Học đúng tên gọi ("thằn lằn bay", không phải "khủng long bay") là mục tiêu của bài. Giữa hai giỏ "to" và "nhỏ", nhãn không lộ giỏ. Quiz theo đúng luật (câu q3, q5).
+> - *(29/11 chiều: ba ảnh giỏ đổi sang tranh phục dựng, xem dòng `>` dưới các giỏ; nhãn "Chicken-sized dinosaur" đổi "Slim dinosaur". Hai gạch đầu dòng dưới là lượt trước.)* Ảnh giỏ (ô Học không dùng được: `explore_kinds` có cả loài to lẫn loài nhỏ; `explore_not_dinosaurs` ghép từ hai tranh thẻ, giống thẻ; `explore_reptiles` là cặp so sánh): "Khủng long to" lấy bộ xương khủng long cổ dài của câu q4 (ảnh chụp, khác tranh thẻ); "Khủng long nhỏ" là **ảnh mới**, bộ xương hoá thạch của một con khủng long nhỏ; "Không phải khủng long" lấy con thằn lằn bóng của câu w3 (bò sát mà không phải khủng long, đúng ý ô "Bò sát trên cạn"). Không trùng ảnh thẻ.
+> - App xáo kệ mỗi lượt học.
 
 ### tray
 id: 3618ff87-381a-4a14-8e0a-86f3b970f516
-type: build_tray
+type: sort_into_groups
 version: 1
-prompt.en: Find three different dinosaurs
-prompt.vi: Tìm ba con khủng long khác nhau
-capacity: 3
-success_when: all_required_and_no_limit
-messages.start.en: Find three very different dinosaurs. Dinosaurs were big and small.
-messages.start.vi: Em tìm ba con khủng long thật khác nhau nhé. Khủng long có loài to, có loài nhỏ.
-> SK-044 (14/11, A2): đảo thứ tự, câu in trong bong bóng là việc cần làm, tự đứng được.
-messages.full.en: No more room! Tap one to take it off.
-messages.full.vi: Hết chỗ rồi! Em chạm vào để bỏ ra nhé.
-> Chữ của `messages.full` theo `_topic.md` (rút kinh nghiệm SK-031) và nhãn của app.
-messages.balanced.en: Great! Many kinds of dinosaurs lived at different times.
-messages.balanced.vi: Tuyệt! Có rất nhiều loài khủng long, sống vào những thời khác nhau.
-> Lời nhắn đạt nhắc lại ý chính một ngay trước Quiz.
-> Rà chữ tester 9/11 (n8): kệ là phòng trưng bày, không phải một cảnh sống chung, nên bé có thể xếp khủng long bạo chúa cạnh khủng long phiến sừng. Câu cũ "There were many kinds of dinosaurs." không nói gì thêm, nên dễ hiểu là các loài này sống cùng nhau, ngược thẻ thưởng bài một ("They never met."). Câu mới nói chung "nhiều loài, sống vào những thời khác nhau", không nói riêng ba con bé vừa chọn, vì có cách xếp đạt mà cả ba con cùng sống một thời (ví dụ khủng long cổ dài, khủng long nhỏ cỡ con gà và khủng long phiến sừng, cùng kỷ Jura [CẦN KIỂM]).
-messages.has_limited.en: That is not a dinosaur.
-messages.has_limited.vi: Con vật đó không phải khủng long.
-> SK-072 (25/11): bỏ vế "Tap it to take it off." · "Em chạm vào để bỏ ra nhé." Món sai giờ không vào khay, nên không có gì để bỏ ra. Sinh lại hai clip.
-messages.missing.tray_giant.en: You still need a giant, like a long-necked dinosaur.
-messages.missing.tray_giant.vi: Em còn thiếu một khủng long khổng lồ, như con cổ dài.
-messages.missing.tray_small.en: You still need a small dinosaur.
-messages.missing.tray_small.vi: Em còn thiếu một con khủng long nhỏ.
-messages.missing.tray_armour.en: You still need a dinosaur with horns or armour.
-messages.missing.tray_armour.vi: Em còn thiếu một con khủng long có sừng hoặc có giáp.
-> Lời nhắn thiếu nhóm nói "You still need" · "Em còn thiếu", không nói "Add" · "Thêm", vì ba chỗ có thể đã đầy khi còn thiếu nhóm.
+prompt.en: Sort these animals from long ago.
+prompt.vi: Em xếp các con vật thời xa xưa vào đúng giỏ nhé.
+messages.start.en: Big or small? Or not a dinosaur at all?
+messages.start.vi: To hay nhỏ? Hay không phải khủng long?
+messages.done.en: Great! Many kinds of dinosaurs lived at different times.
+messages.done.vi: Tuyệt! Có rất nhiều loài khủng long, sống vào những thời khác nhau.
+> `prompt` sáu từ, `start` hai câu ba và sáu từ (nêu ba lựa chọn là câu hỏi của bài, không chỉ thẻ nào vào giỏ nào), `done` chín từ. `done` giữ chữ `balanced` của khay cũ (clip có sẵn, chỉ đổi khoá); câu nói "sống vào những thời khác nhau" vẫn cần, vì giỏ "Khủng long to" đặt khủng long cổ dài cạnh khủng long bạo chúa (rà chữ tester 9/11, n8). **Chạy lại `tts`** cho `prompt`, `start`.
+> Bỏ `capacity`, `success_when`, `messages.full`, `messages.has_limited`, `messages.missing.*`, nhóm `tray_armour`, hai món `tray_stegosaurus`, `tray_armoured`. Nhóm `tray_not_dinosaurs` bỏ `role: limit`, thành giỏ.
 
 #### group tray_giant
-label.en: Giant dinosaur
-label.vi: Khủng long khổng lồ
+label.en: Big dinosaurs
+label.vi: Khủng long to
 color: nau_dat
-role: required
-> Màu nâu đất như ô "Nhiều loài" ở phần Học.
+image.brief: Dùng lại hình `q3_stegosaurus`. Từ khoá tìm ảnh (EN): Stegosaurus life restoration painting side view
+image.alt.en: A painting of an animal with plates on its back
+image.alt.vi: Tranh vẽ một con vật có phiến trên lưng
+> Màu nâu đất như ô "Nhiều loài" ở phần Học. Khoá giữ `tray_giant`, nhãn đổi. `alt` chép đúng gốc câu q3.
+> **Sửa 29/11 chiều** (tester SK-071 "Lô nội dung 2" mục b, "kệ trộn hai kiểu hình"): ảnh cũ là bộ xương khủng long cổ dài (ảnh chụp, hình câu q4) giữa tám thẻ tranh phục dựng. Nay là tranh khủng long phiến sừng (tranh có sẵn, mục chọn ảnh `tray.tray_stegosaurus` vẫn giữ): cùng kiểu tranh với thẻ, khác loài mọi thẻ. Khủng long phiến sừng dài cỡ khủng long ba sừng, rõ là "to" [CẦN KIỂM: dài khoảng tám, chín mét]. Hệ quả: câu q3 (lựa chọn đúng "plates on its back") nay là ảnh bé đã thấy ở giỏ "Big dinosaurs", đúng như dòng `>` câu q3 ghi ("bốn con vật bé đã gặp ở phần Chơi"; trước SK-079 con này là thẻ Chơi). Ảnh nay hai chỗ (giỏ, q3).
 
 #### group tray_small
-label.en: Small dinosaur
+label.en: Small dinosaurs
 label.vi: Khủng long nhỏ
 color: vang_hoe
-role: required
-
-#### group tray_armour
-label.en: Horns or armour
-label.vi: Có sừng hoặc giáp
-color: gi_dong
-role: required
+image.brief: [tranh phục dựng] Một con khủng long nhỏ ăn cỏ đi hai chân, có mỏ nhỏ, đuôi dài, thân thon (ví dụ Hypsilophodon), toàn thân nhìn ngang, đứng yên; nền trắng trơn như các tranh thẻ; chỉ một con vật, không có lông vũ, không có cánh, không có con mồi, không há miệng, không có chữ. Phải khác hẳn hai tranh thẻ: không phải con ăn thịt dáng mảnh màu nâu xám (thẻ "cỡ con gà"), không phủ lông tơ nâu đỏ, đuôi vằn (thẻ "có lông vũ"); chọn tranh màu xanh lá hoặc xám xanh. Chỉ tranh CC0, phạm vi công cộng hoặc CC BY (loại CC BY-SA); không AI. Không có tranh hợp lệ thì designer báo. Từ khoá tìm ảnh (EN): Hypsilophodon life restoration painting side view
+image.alt.en: A painting of a small plant-eating dinosaur
+image.alt.vi: Tranh vẽ một con khủng long nhỏ ăn cỏ
+> **Sửa 29/11 chiều** (tester SK-071 "Lô nội dung 2" mục b): brief cũ là **ảnh** bộ xương hoá thạch khủng long nhỏ, trong khi cả tám thẻ là tranh phục dựng (TEMPLATE: kệ không trộn hai kiểu hình). Không có tranh sẵn nào là khủng long nhỏ khác hai thẻ, nên đây là **brief tranh mới** cho designer (thay brief ảnh cũ; ảnh cũ chưa chọn). Mục chọn ảnh `tray.tray_small` chưa có.
+> [CẦN KIỂM] Hypsilophodon dài khoảng một mét rưỡi tới hai mét, ăn cây cỏ, đi hai chân. Tên loài chỉ ở brief.
 
 #### group tray_not_dinosaurs
 label.en: Not dinosaurs
-label.vi: Không phải khủng long
+label.vi: Không là khủng long
 color: cham
-role: limit
+image.brief: [tranh phục dựng] Một con cá sấu khổng lồ thời khủng long (Deinosuchus) nằm bên mép nước, toàn thân nhìn ngang, bốn chân choãi sang hai bên, miệng khép; nền trắng trơn như các tranh thẻ; chỉ một con vật, không có con mồi, không há miệng thấy răng, không có chữ. Khác hẳn ba thẻ của giỏ (không cánh, không chân chèo, không lông). Chỉ tranh CC0, phạm vi công cộng hoặc CC BY; không AI. Không có tranh hợp lệ thì designer báo. Từ khoá tìm ảnh (EN): Deinosuchus life restoration painting
+image.alt.en: A painting of a giant crocodile
+image.alt.vi: Tranh vẽ một con cá sấu khổng lồ
 > Màu chàm như ô "Không phải khủng long" ở phần Học.
+> **Sửa 29/11 chiều** (tester mục b, c): (1) ảnh cũ con thằn lằn bóng (ảnh chụp, câu w3) giữa tám thẻ tranh phục dựng; không có tranh sẵn nào là con vật không phải khủng long mà không trùng thẻ hay không lộ câu q5 (tranh thằn lằn cá, tê giác lông dày là lựa chọn câu q5, bé phải chưa gặp), nên đây là **brief tranh mới**: cá sấu khổng lồ, bò sát sống cùng thời khủng long mà không phải khủng long (cùng ý ô "Bò sát trên cạn": bò sát chưa chắc là khủng long). Tới khi có tranh, mục chọn ảnh `tray.tray_not_dinosaurs` tạm vẫn trỏ `w3.w3_lizard`. (2) Nhãn VI cũ "Không phải khủng long" hai mươi mốt ký tự, quá quy ước; nhãn mới "Không là khủng long" mười chín ký tự, cùng nghĩa. Tên ô Học giữ "Không phải khủng long" (ô Học không có trần đó). Cần sinh lại clip nhãn giỏ VI.
+> [CẦN KIỂM] Deinosuchus là họ hàng cá sấu, sống cùng thời khủng long (cuối kỷ Phấn trắng), dài khoảng mười mét; không phải khủng long. Tên loài chỉ ở brief.
 
 #### item tray_long_neck
 label.en: Long-necked dinosaur
@@ -333,6 +319,9 @@ group: tray_giant
 image.brief: [tranh phục dựng] Một con khủng long cổ dài (Brontosaurus) đứng toàn thân, nhìn ngang, cổ vươn ra phía trước; nền trắng trơn; chỉ một con vật, không có chữ. Từ khoá tìm ảnh (EN): Brontosaurus life restoration side view
 image.alt.en: A painting of a long-necked dinosaur
 image.alt.vi: Tranh vẽ khủng long cổ dài
+feedback.en: How long was it? Longer than a bus?
+feedback.vi: Con này dài cỡ nào? Dài hơn xe buýt không?
+> [CẦN KIỂM] Khủng long cổ dài (Brontosaurus) dài hơn hai mươi mét, xe buýt thành phố khoảng mười tới mười hai mét (ghi chú ô "Nhiều loài").
 
 #### item tray_pterosaur
 label.en: Flying reptile
@@ -341,23 +330,32 @@ group: tray_not_dinosaurs
 image.brief: [tranh phục dựng] Một con thằn lằn bay (Pteranodon) đang bay, nhìn ngang, thấy rõ đôi cánh bằng màng da; nền trắng trơn; không có con vật nào khác, không có chữ. Từ khoá tìm ảnh (EN): Pteranodon flying life restoration
 image.alt.en: A painting of a flying reptile
 image.alt.vi: Tranh vẽ thằn lằn bay
+feedback.en: Look at its wings. Which lesson picture had them?
+feedback.vi: Em nhìn đôi cánh. Hình nào ở phần Học có đôi cánh này?
 
 #### item tray_chicken_size
-label.en: Chicken-sized dinosaur
-label.vi: Khủng long nhỏ cỡ con gà
+label.en: Slim dinosaur
+label.vi: Khủng long dáng mảnh
 group: tray_small
+feedback.en: Think of the hen picture. About the same size?
+feedback.vi: Em nhớ hình con gà mái. Cỡ có giống không?
+> SK-079: nhãn VI bỏ chữ "nhỏ" (tên giỏ). **Chạy lại `tts`** VI.
+> **Sửa 29/11 chiều** (tester SK-079 "Nội dung lô giỏ Discoverer"): nhãn cũ "Chicken-sized dinosaur" · "Khủng long cỡ con gà" nói sẵn cỡ, tức nói sẵn giỏ "Small dinosaurs". Nhãn mới tả dáng thấy trong tranh ("Slim dinosaur" · "Khủng long dáng mảnh", hai từ EN, VI hai mươi ký tự), không nói cỡ. Bé biết con này nhỏ nhờ hình ô Học "Nhiều loài" (khủng long cạnh xe buýt và con gà) và `feedback` (gợi hình con gà mái, không gọi tên giỏ). Cần sinh lại clip nhãn EN và VI.
 image.brief: [tranh phục dựng] Một con khủng long ăn thịt nhỏ, dáng mảnh, đi hai chân, đuôi dài (ví dụ Compsognathus), toàn thân nhìn ngang; tách khỏi cảnh nền, đặt trên nền trơn màu kem nhạt; không có con mồi, không há miệng, không có chữ. Từ khoá tìm ảnh (EN): Compsognathus life restoration painting
 image.alt.en: A painting of a small dinosaur
 image.alt.vi: Tranh vẽ khủng long nhỏ
-> [CẦN KIỂM] Chưa rõ Compsognathus có lông tơ hay chỉ có vảy; chuyên môn chọn tranh theo hiểu biết hiện nay. Màu và lớp phủ của hình này phải khác hẳn món tray_feathered (nâu đỏ, đuôi vằn), để hai món nhỏ không giống nhau. Nhãn EN "Chicken-sized dinosaur" là dạng ngắn của "small dinosaur, as small as a chicken" trong bảng Tên gọi.
+> [CẦN KIỂM] Chưa rõ Compsognathus có lông tơ hay chỉ có vảy; chuyên môn chọn tranh theo hiểu biết hiện nay. Màu và lớp phủ của hình này phải khác hẳn món tray_feathered (nâu đỏ, đuôi vằn), để hai món nhỏ không giống nhau. (Nhãn EN cũ "Chicken-sized dinosaur" là dạng ngắn của "small dinosaur, as small as a chicken" trong bảng Tên gọi; từ 29/11 chiều nhãn là "Slim dinosaur".)
 
 #### item tray_triceratops
 label.en: Triceratops
 label.vi: Khủng long ba sừng
-group: tray_armour
+group: tray_giant
 image.brief: [tranh phục dựng] Một con khủng long ba sừng đứng toàn thân, nhìn chéo phía trước để thấy rõ ba cái sừng và diềm cổ; nền trắng trơn; chỉ một con vật, không có chữ. Từ khoá tìm ảnh (EN): Triceratops life restoration painting three-quarter view
 image.alt.en: A painting of a Triceratops
 image.alt.vi: Tranh vẽ khủng long ba sừng
+feedback.en: Would this one fit inside your house?
+feedback.vi: Con này có vừa trong nhà em không?
+> SK-079: chuyển từ nhóm "Có sừng hoặc giáp" (đã bỏ) sang giỏ "Khủng long to". [CẦN KIỂM] Khủng long ba sừng dài khoảng tám tới chín mét, cao gần ba mét (biên tập nhớ, chưa tra nguồn); chữ cho trẻ không có số.
 
 #### item tray_mammoth
 label.en: Mammoth
@@ -366,6 +364,8 @@ group: tray_not_dinosaurs
 image.brief: [tranh phục dựng] Một con voi ma mút lông dài màu nâu, cặp ngà cong dài, cắt lấy một con nhìn chéo từ phía trước từ tranh của hoạ sĩ Mauricio Antón; nền đồng tuyết, không phải nền trơn như các món khác ở kệ; đã cắt bỏ hẳn góc tranh gốc có con sư tử và con mồi; không có người, không có chữ. Từ khoá tìm ảnh (EN): woolly mammoth life restoration painting
 image.alt.en: A painting of a mammoth
 image.alt.vi: Tranh vẽ voi ma mút
+feedback.en: Look at its long hair. When did it live?
+feedback.vi: Em nhìn bộ lông dài. Con này sống vào thời nào?
 
 #### item tray_t_rex
 label.en: T. rex
@@ -374,15 +374,8 @@ group: tray_giant
 image.brief: [tranh phục dựng] Một con khủng long bạo chúa đứng, toàn thân nhìn ngang: lưng nằm ngang, đuôi duỗi thẳng không chạm đất, miệng hé thấy răng, không gầm, không có con mồi; nền trắng trơn; không có chữ. Từ khoá tìm ảnh (EN): Tyrannosaurus rex life restoration side view
 image.alt.en: A painting of a T. rex
 image.alt.vi: Tranh vẽ khủng long bạo chúa
-
-#### item tray_stegosaurus
-label.en: Stegosaurus
-label.vi: Khủng long phiến sừng
-group: tray_armour
-image.brief: [tranh phục dựng] Một con khủng long phiến sừng đứng toàn thân, nhìn ngang, thấy rõ hai hàng phiến xương so le trên lưng và bốn cái gai ở chót đuôi; nền trắng trơn; chỉ một con vật, không có chữ. Từ khoá tìm ảnh (EN): Stegosaurus life restoration painting side view
-image.alt.en: A painting of a Stegosaurus
-image.alt.vi: Tranh vẽ khủng long phiến sừng
-> [CẦN KIỂM] Xếp khủng long phiến sừng vào nhóm "Có sừng hoặc giáp": biên tập nhớ khủng long phiến sừng và khủng long bọc giáp cùng thuộc nhóm "khủng long mang khiên" (Thyreophora), phiến và gai trên mình đều là xương mọc trong da. Phiến để làm gì thì còn bàn cãi. Tên tiếng Việt: cả chủ đề dùng một tên "khủng long phiến sừng" (bảng Tên gọi), cần kiểm theo sách.
+feedback.en: Remember the bus picture. How long was this one?
+feedback.vi: Em nhớ hình xe buýt. Con này dài cỡ nào?
 
 #### item tray_sea_reptile
 label.en: Sea reptile
@@ -391,23 +384,21 @@ group: tray_not_dinosaurs
 image.brief: [tranh phục dựng] Một con bò sát biển cổ dài có bốn chân chèo (Elasmosaurus) đang bơi, toàn thân nhìn ngang, cổ duỗi thẳng về phía trước, không ngóc kiểu thiên nga; nền trắng trơn; không có khủng long, không có chữ. Từ khoá tìm ảnh (EN): plesiosaur Elasmosaurus swimming life restoration painting
 image.alt.en: A painting of a sea reptile
 image.alt.vi: Tranh vẽ bò sát biển
+feedback.en: Look at its flippers. Where did it swim?
+feedback.vi: Em nhìn chân chèo. Con này bơi ở đâu?
 
 #### item tray_feathered
-label.en: Small feathered dinosaur
-label.vi: Khủng long nhỏ có lông vũ
+label.en: Feathered dinosaur
+label.vi: Khủng long có lông vũ
 group: tray_small
+feedback.en: Could you hold this one in your arms?
+feedback.vi: Em có ôm được con này trong tay không?
+> SK-079: nhãn bỏ chữ "Small" · "nhỏ" (tên giỏ). **Chạy lại `tts`** EN, VI. Hình vẫn nhỏ, lông tơ nâu đỏ (khác hẳn món cỡ con gà). [CẦN KIỂM] Loài trong tranh dài khoảng một mét, nặng chưa tới một ki-lô-gam (biên tập nhớ).
 image.brief: [tranh phục dựng] Một con khủng long nhỏ phủ lông tơ màu nâu đỏ, đuôi dài có vằn sáng tối xen nhau (ví dụ Sinosauropteryx), đi hai chân, toàn thân nhìn ngang; không có cánh để bay; nền trắng có bóng đổ; không có con mồi, không có chữ. Từ khoá tìm ảnh (EN): Sinosauropteryx life restoration painting
 image.alt.en: A painting of a small feathered dinosaur
 image.alt.vi: Tranh vẽ khủng long nhỏ có lông vũ
 > [CẦN KIỂM] Biên tập nhớ màu nâu đỏ và đuôi vằn của Sinosauropteryx được tìm ra từ dấu vết rất nhỏ trong hoá thạch (`_topic.md`, misconception `dinosaur_pictures_are_photos`). Chọn loài không có cánh, để bé không nghĩ đây là con vật biết bay.
-
-#### item tray_armoured
-label.en: Armoured dinosaur
-label.vi: Khủng long bọc giáp
-group: tray_armour
-image.brief: [tranh phục dựng] Một con khủng long bọc giáp (ví dụ Ankylosaurus) đứng toàn thân, nhìn ngang, thân thấp và rộng, lưng phủ kín những mảng xương như áo giáp, đuôi có chuỳ xương; nền trắng trơn; chỉ một con vật, không có chữ. Từ khoá tìm ảnh (EN): Ankylosaurus life restoration painting side view
-image.alt.en: A painting of an armoured dinosaur
-image.alt.vi: Tranh vẽ khủng long bọc giáp
+> `feedback` tám thẻ sáu tới chín từ EN, không có chữ của nhãn giỏ đúng ("big", "small", "dinosaur", "not"; VI "to", "nhỏ", "khủng long", "không phải"), chỉ trỏ cách nghĩ: so với xe buýt, con gà, đôi cánh, chân chèo, bộ lông.
 
 ## Quiz
 
@@ -554,9 +545,10 @@ image.alt.vi: Tranh vẽ một con vật có chân chèo
 correct: true
 label.en: plates on its back
 label.vi: có phiến trên lưng
-image.brief: Dùng lại hình `khung-long-la-gi/tray_stegosaurus`
+image.brief: [tranh phục dựng] Một con khủng long phiến sừng đứng toàn thân, nhìn ngang, thấy rõ hai hàng phiến xương so le trên lưng và bốn cái gai ở chót đuôi; nền trắng trơn; chỉ một con vật, không có chữ. Từ khoá tìm ảnh (EN): Stegosaurus life restoration painting side view
 image.alt.en: A painting of an animal with plates on its back
 image.alt.vi: Tranh vẽ một con vật có phiến trên lưng
+> SK-079: brief gốc chuyển từ món `tray_stegosaurus` (đã bỏ khỏi phần Chơi) xuống đây; ảnh, nhãn, `alt`, chữ câu hỏi không đổi. Designer trỏ mục chọn ảnh `q3.q3_stegosaurus` về đúng ảnh cũ. Bài một (khung hai hình ghép `explore_dinosaurs`) vẫn trỏ `khung-long-la-gi/tray_stegosaurus`: **giữ mục chọn ảnh `tray.tray_stegosaurus`**. [CẦN KIỂM] Tên "khủng long phiến sừng" theo sách (bảng Tên gọi).
 
 #### option q3_mammoth
 correct: false
@@ -789,7 +781,7 @@ image.alt.vi: Tranh vẽ thằn lằn bay khổng lồ
   - Không hình nào có chữ, kể cả ba hình ở Học: bỏ nhãn song ngữ designer từng định thêm. Tên gọi nằm ở câu và món ví dụ.
   - Cắt hoặc che biển tên bảo tàng, chữ trên mô hình, logo, hình mờ của kho ảnh.
   - Ảnh Duy duyệt (SK-033): q4 và q4_lizard là hai ảnh riêng (bộ xương Giraffatitan, kỳ đà nước); hình ghép `explore_reptiles` dùng lại ảnh kỳ đà và cùng ảnh gốc bộ xương (cắt khung khác). q6 dùng lại tranh tray_pterosaur.
-- **Kệ Chơi: mười hình cùng một kiểu.** Tranh phục dựng, một con vật, toàn thân, tách khỏi cảnh nền, đặt trên nền trơn màu kem nhạt. Ba hình lựa chọn của q5 cũng theo kiểu này. Lý do bỏ cảnh nền:
+- **Kệ Chơi: mười hình cùng một kiểu** (SK-079: còn tám thẻ, cùng kiểu). Tranh phục dựng, một con vật, toàn thân, tách khỏi cảnh nền, đặt trên nền trơn màu kem nhạt. Ba hình lựa chọn của q5 cũng theo kiểu này. Lý do bỏ cảnh nền:
   - cảnh nền lộ nhóm: dương xỉ ở hình khủng long, biển hay đồng tuyết ở hình món bẫy;
   - mỗi hình chỉ một con vật, nên không bao giờ đặt chung các loài khác thời.
 - **Hai món nhỏ** (tray_chicken_size, tray_feathered) phải khác nhau rõ: một con dáng mảnh, màu trơn; một con lông tơ nâu đỏ, đuôi vằn.
@@ -810,30 +802,44 @@ image.alt.vi: Tranh vẽ thằn lằn bay khổng lồ
 - **Gần với trẻ Việt Nam:** ruộng lúa và con trâu (w2, q4), thằn lằn bóng trong vườn (w3), gà mái, mèo mướp, ếch đồng, cá sấu Xiêm (q1), kỳ đà (Học, từ `scales`).
 - **Ảnh cần tìm (ba mươi mốt; rà chéo 9/11):**
   - Học (bốn): ảnh xe buýt cho `explore_kinds` (ba tranh khủng long và con gà dùng lại hình của bài; 10/11 tối: không có ảnh hợp lệ, designer vẽ xe buýt, không cần tìm); hai ảnh của `explore_reptiles` (kỳ đà và bộ xương khủng long cổ dài; 10/11 designer ghép từ ảnh q4_lizard và ảnh gốc của câu q4, không cần tìm thêm); tranh `explore_not_dinosaurs` (10/11 designer ghép từ hai tranh kệ Chơi, không cần tìm thêm);
-  - Chơi (mười): cả mười món ở kệ;
+  - Chơi (mười): cả mười món ở kệ; SK-079 còn tám thẻ (bỏ phiến sừng, bọc giáp), thêm một ảnh giỏ mới (bộ xương khủng long nhỏ);
   - Khởi động (sáu): w1_people, ảnh ruộng lúa có con trâu (w2), ảnh góc vườn (w3), w3_lizard, w3_hen, w3_cat;
   - Quiz (chín): q1_fish, q1_reptiles, q2_sea, q2_sky, q4_buffalo, q4_frog, q5_dolphin_like, q5_crested, q5_rhino;
   - Từ vựng (một): vảy kỳ đà (`scales`);
   - Thưởng (một): thằn lằn bay khổng lồ.
 - **Dùng lại trong bài** (`brief` ghi "Dùng lại hình `khung-long-la-gi/<key>`"):
   - w1_mammoths dùng tray_mammoth; w1_dinosaurs dùng tray_long_neck; hình câu q2 dùng tray_triceratops;
-  - bốn lựa chọn q3 dùng tray_feathered, tray_sea_reptile, tray_stegosaurus, tray_mammoth;
+  - bốn lựa chọn q3 dùng tray_feathered, tray_sea_reptile, tray_mammoth; q3_stegosaurus nay là brief gốc của tranh phiến sừng (SK-079, món `tray_stegosaurus` đã bỏ);
+  - giỏ (SK-079; đổi 29/11 chiều): "Khủng long to" dùng tranh `tray_stegosaurus` (trước là ảnh câu q4), "Không phải khủng long" tạm dùng w3_lizard tới khi có tranh mới;
   - q6 dùng tray_pterosaur (SK-033: thay bản cắt nửa trên của `explore_not_dinosaurs`); q4 (câu hỏi) và q4_lizard là hai ảnh riêng, không cắt từ `explore_reptiles`; ngược lại, `explore_reptiles` ghép từ q4_lizard và ảnh gốc của q4 (10/11); `explore_not_dinosaurs` ghép từ tray_pterosaur và tray_sea_reptile (10/11);
   - `explore_kinds` ghép từ tray_long_neck, tray_t_rex, tray_chicken_size, w3_hen và một hình tự vẽ xe buýt (10/11 tối);
-  - từ `reptile` dùng w3_lizard; `pterosaur`, `sea_reptile`, `mammoth` dùng ba món bẫy ở kệ.
+  - từ `reptile` dùng w3_lizard; `pterosaur`, `sea_reptile`, `mammoth` dùng ba thẻ giỏ "Không phải khủng long".
 - **Dùng lại từ bài một:** rừng dương xỉ `q2_ferns` (câu w1, q2_land), bộ xương khủng long bạo chúa `t_rex` (câu q1), chuồn chuồn `tray_dragonfly` (q1_insects), sảnh bảo tàng `q5` (câu q3), bãi đào `w1` (câu q5).
-- **Bài khác dùng lại hình của bài này** (bảng hình dùng chung ở `_topic.md`, Quy ước hình mục mười): w3_lizard, w3_hen, tray_long_neck, tray_triceratops, tray_t_rex, tray_stegosaurus, tray_pterosaur, tray_sea_reptile, q1_fish, q1_reptiles. Hình ghép `explore_not_dinosaurs` không còn dùng ở bài khác: câu w3 bài bốn dùng thẳng tray_pterosaur, như câu q6 bài này. Kệ Chơi phải cùng kiểu tranh nền kem, vì bài một ghép tray_stegosaurus và tray_t_rex vào ô `explore_dinosaurs`, bài ba dùng ba tranh làm lựa chọn câu w1.
+- **Bài khác dùng lại hình của bài này** (bảng hình dùng chung ở `_topic.md`, Quy ước hình mục mười): w3_lizard, w3_hen, tray_long_neck, tray_triceratops, tray_t_rex, tray_stegosaurus (SK-079: món đã bỏ, mục chọn ảnh giữ, brief ở q3_stegosaurus), tray_pterosaur, tray_sea_reptile, q1_fish, q1_reptiles. Hình ghép `explore_not_dinosaurs` không còn dùng ở bài khác: câu w3 bài bốn dùng thẳng tray_pterosaur, như câu q6 bài này. Kệ Chơi phải cùng kiểu tranh nền kem, vì bài một ghép tray_stegosaurus và tray_t_rex vào ô `explore_dinosaurs`, bài ba dùng ba tranh làm lựa chọn câu w1.
 - **Màu:**
   - Học: "Nhiều loài" `nau_dat`, "Bò sát trên cạn" `gi_dong`, "Không phải khủng long" `cham`.
-  - Chơi: khổng lồ `nau_dat`, nhỏ `vang_hoe`, có sừng hoặc giáp `gi_dong`, nhóm `limit` `cham` (cùng màu với ô "Không phải khủng long").
-- **Màn Chơi:** dòng điều kiện sẽ là "Cần đủ Khủng long khổng lồ, Khủng long nhỏ, Có sừng hoặc giáp · Không phải khủng long"; bản EN "You need Giant dinosaur, Small dinosaur, Horns or armour · Not dinosaurs". Kiểm nút hai dòng không bị cắt.
+  - Chơi (giỏ, SK-079): Khủng long to `nau_dat`, Khủng long nhỏ `vang_hoe`, Không phải khủng long `cham` (cùng màu với ô Học).
+- **Màn giỏ, đổi 29/11 chiều (tester: kệ trộn hai kiểu hình):** cả ba giỏ nay là **tranh phục dựng**, cùng kiểu với tám thẻ: "Big dinosaurs" tranh khủng long phiến sừng (có sẵn, `tray.tray_stegosaurus`); "Small dinosaurs" **tranh mới** khủng long nhỏ ăn cỏ (brief ở giỏ `tray_small`); "Not dinosaurs" **tranh mới** cá sấu khổng lồ thời khủng long (brief ở giỏ `tray_not_dinosaurs`; mục chọn ảnh tạm trỏ `w3_lizard`). Câu dưới là bản trước, giữ làm lịch sử.
+- **Màn giỏ (SK-079):** ba giỏ, tám thẻ (kệ ba hàng, spec designer). Ảnh giỏ: "Khủng long to" bộ xương khủng long cổ dài của câu q4; "Khủng long nhỏ" **ảnh mới** bộ xương hoá thạch khủng long nhỏ trong phiến đá (brief ở giỏ `tray_small`; CC0, phạm vi công cộng, CC BY; không AI); "Không phải khủng long" thằn lằn bóng `w3_lizard`. Không trùng ảnh thẻ. Bỏ hai thẻ `tray_stegosaurus` (brief gốc chuyển xuống lựa chọn `q3_stegosaurus`; **giữ mục chọn ảnh `tray.tray_stegosaurus`** vì bài một còn trỏ) và `tray_armoured` (mục chọn ảnh `tray.tray_armoured` không còn chỗ trỏ, designer bỏ được). Ba giỏ khác kiểu hình: hai ảnh chụp (bộ xương, thằn lằn) và một ảnh hoá thạch; thẻ là tranh phục dựng, như vậy giỏ không lẫn với thẻ.
+- **Số chỗ dùng mỗi ảnh trong bài** (luật 7 tối đa ba chỗ; SK-079, dự kiến theo brief, chốt sau khi chạy `images check`; hình ghép tính là hình riêng):
+
+  | Ảnh (gốc) | Chỗ dùng trong bài | Số chỗ |
+  | --- | --- | --- |
+  | `tray_mammoth` voi ma mút | thẻ, w1_mammoths, q3_mammoth, từ `mammoth` | 4 (quá ba từ trước, không do giỏ; chuyển SK-077) |
+  | `w3_lizard` thằn lằn bóng | w3, từ `reptile` (giỏ tạm, tới khi có tranh mới) | 2 (3 lúc tạm) |
+  | `tray_stegosaurus` khủng long phiến sừng | giỏ "Big dinosaurs", q3_stegosaurus | 2 (từ 29/11 chiều) |
+  | `tray_pterosaur` thằn lằn bay | thẻ, câu q6, từ `pterosaur` | 3 |
+  | `tray_sea_reptile` bò sát biển | thẻ, q3_sea_reptile, từ `sea_reptile` | 3 |
+  | `q4` bộ xương khủng long cổ dài | câu q4 | 1 (29/11 chiều: không còn là giỏ) |
+  | `tray_long_neck`, `tray_triceratops`, `tray_feathered` | thẻ, và w1_dinosaurs, hình câu q2, q3_feathered | 2 mỗi ảnh |
+  | `tray_t_rex`, `tray_chicken_size`, `q3_stegosaurus`, `tray_small` (mới) | một chỗ | 1 mỗi ảnh |
 - Ý chính chưa có trường hình trong schema v1. Gợi ý nếu sau này có màn tóm tắt: (1) bảng so kích thước `explore_kinds`; (2) hai nửa của `explore_reptiles`; (3) tranh `explore_not_dinosaurs`.
 
 ## Ghi chú cho dev
 
 - **Block và format:**
   - Học: `explore_groups` (`explore`, ba nhóm), `word_list` (`new_words`, ba từ core: reptile, scales, pterosaur).
-  - Chơi: `build_tray` (`tray`): ba chỗ, ba nhóm `required`, một nhóm `limit`, mười món.
+  - Chơi: `sort_into_groups` (`tray`, SK-079): **ba** giỏ cùng lúc (`tray_giant` ba thẻ, `tray_small` hai thẻ, `tray_not_dinosaurs` ba thẻ), **tám thẻ**, không món bẫy; giỏ và thẻ có nhãn chữ EN/VI; mọi thẻ có `feedback`. Khoá giỏ giữ khoá nhóm cũ; bỏ nhóm `tray_armour`, hai món `tray_stegosaurus`, `tray_armoured`.
   - Khởi động: `single_choice` (w1, w3), `true_false` (w2, đáp án Sai). Mọi câu `dok: 1`.
   - Quiz: `single_choice` ×4 (q1, q2, q4, q5), `multi_choice` (q3, bốn lựa chọn, hai đúng), `true_false` (q6, `speaker: na`, đáp án Đúng). Ba format, đều hiện được ở app 0.1.0. Không có `fill_blank_bank`.
   - DOK q1 đến q6: 1, 1, 2, 2, 2, 3. Câu có `misconception`: chỉ q6, key `big_old_animal_is_dinosaur`.
@@ -841,18 +847,11 @@ image.alt.vi: Tranh vẽ thằn lằn bay khổng lồ
   - `topic: khung-long` → `topic_id`.
   - w1, w2: `recall_from.lesson: khung-long/trai-dat-rat-lau-ve-truoc` → `lesson_id` của bài một (đã có id). Slug đúng (rà chéo 9/11).
   - `misconception: big_old_animal_is_dinosaur` → `misconception_id` (key đã có trong `_topic.md`).
-  - `group:` trỏ nhóm của `tray`; `messages.missing.*` trỏ ba nhóm `required`; `term_keys` trỏ Từ vựng. Mọi key duy nhất trong bài.
+  - `group:` trỏ giỏ của `tray`; `term_keys` trỏ Từ vựng. Mọi key duy nhất trong bài.
 - **Luật hình (Duy 9/11) máy chưa kiểm** (`image_required: []` ở Discoverer). Tester kiểm tay: câu hỏi của w1, w2, w3, q1 tới q6 đều có `image`; hai mươi hai lựa chọn đều có `image`; mười món, ba nhóm Học, năm từ vựng, một thẻ đều có `image`. Mỗi `brief` của hình mới mở đầu bằng loại hình trong ngoặc vuông và kết thúc bằng "Từ khoá tìm ảnh (EN)"; hình dùng lại ghi "Dùng lại hình `<slug bài>/<key>`" (`_topic.md`, Quy ước hình mục ba), nên `validate` có thể cảnh báo thiếu từ khoá ở những dòng đó.
 - **Vị trí đáp án đúng:** hết hiệu lực 15/11 (SK-047, app xáo lựa chọn).
 - **Đúng/Sai:** w2 Sai, q6 Đúng, khớp bảng của `_topic.md`.
-- **Màn Chơi, ví dụ để kiểm** (ưu tiên lời nhắn: balanced, full, has_limited, start, missing):
-  - chạm khủng long cổ dài, khủng long nhỏ cỡ con gà, khủng long ba sừng → đạt (`balanced`);
-  - chạm thằn lằn bay → `has_limited`;
-  - chạm khủng long bạo chúa, khủng long ba sừng, khủng long phiến sừng (đủ ba chỗ) → `missing.tray_small`;
-  - rồi chạm khủng long nhỏ có lông vũ → `full`;
-  - bỏ khủng long phiến sừng, đặt khủng long nhỏ có lông vũ → đạt;
-  - chạm khủng long ba sừng, khủng long bọc giáp, khủng long nhỏ cỡ con gà → `missing.tray_giant`;
-  - chạm khủng long cổ dài, khủng long bạo chúa, khủng long nhỏ có lông vũ → `missing.tray_armour`.
+- **Màn Chơi, ví dụ để kiểm (`sort_into_groups`, SK-079):** mở màn → tự đọc `start`; Voi ma mút vào giỏ "Khủng long to" → thẻ trượt về kệ, hiện `feedback` "Look at its long hair. When did it live?"; sai lần hai → giỏ "Không phải khủng long" sáng; Khủng long ba sừng vào "Khủng long to" → thẻ vào giỏ, đọc tên giỏ; xếp hết tám thẻ → `done`, mũi tên sang Quiz. Kệ tám thẻ: ba hàng.
 - **Bộ thẻ `set: dinosaurs`:** ios-dev đã thêm khoá `collectible.set.dinosaurs` "Dinosaur cards" · "Thẻ khủng long" (SK-033, 9/11).
 - **Số từ EN trên một màn** (trạng thái nhiều chữ nhất, món ví dụ ở Học hiện bằng tiếng Việt):
   - Học khoảng ba mươi tư từ: mục tiêu 10, hướng dẫn 3, ba nhãn 6, câu dài nhất 10 (ô "Bò sát trên cạn"), ô Từ mới 5. Muốn dưới ba mươi thì bỏ `title` của `word_list` (còn ba mươi hai) và rút mục tiêu.
@@ -863,12 +862,12 @@ image.alt.vi: Tranh vẽ thằn lằn bay khổng lồ
     - q5: câu hỏi 5, ba nhãn 16, giải thích sai 12.
 
     Nếu PM muốn đúng ba mươi: rút nhãn q5 ("long crest on its head", "thick fur and a horn"), và bỏ câu thứ hai của giải thích sai ở q5.
-  - Chơi khoảng năm mươi mốt từ: mười tên 18, ba chip 7, dòng điều kiện khoảng 11, lời nhắn dài nhất 11 (`has_limited`), lệnh 4. Vượt như màn Chơi của chủ đề một; vẫn chờ PM chốt cách đếm màn Chơi.
+  - Chơi (giỏ, SK-079) khoảng ba mươi sáu từ: tám tên thẻ 15, ba tên giỏ 6, lời dài nhất 9 (`done`), lệnh 6.
 - **Từ EN có thể ngoài Starters/Movers** (theo trí nhớ của biên tập, cần đối chiếu danh sách Cambridge): reptile, scales, scaly, pterosaur, mammoth, Triceratops, Stegosaurus, T. rex, armour, armoured, giant, feathered, feathers, plates, plated, crest, crested, flippers, tusks, horn, fur, insects, buffalo, dolphin, fern, timeline, skeleton, straight, sides, kinds, challenge. Phần lớn có hình đi kèm hoặc là từ mới của bài.
 - **Nghe thử giọng đọc:**
-  - EN: "T. rex" đọc liền một hơi, không ngắt sau dấu chấm; "pterosaur" (chữ "p" câm), "Triceratops", "Stegosaurus", "Chicken-sized", "Long-necked".
+  - EN: "T. rex" đọc liền một hơi, không ngắt sau dấu chấm; "pterosaur" (chữ "p" câm), "Triceratops", "Stegosaurus", "Slim dinosaur", "Long-necked".
   - VI: "voi ma mút", "khủng long phiến sừng", "thằn lằn bay".
 - **Chính tả Anh:** armour, armoured. Không có "colour", "grey" trong chữ cho trẻ.
 - **Không dùng dấu "—"** và không có ký hiệu trong chuỗi tiếng Việt; không có tên tiếng Anh hay tên La-tinh trong chuỗi tiếng Việt (tên loài chỉ ở `brief`).
-- **`est_minutes: 8`:** ba ô Học như bài một của *Bề mặt Trái Đất*; kệ Chơi mười món.
+- **`est_minutes: 8`:** ba ô Học như bài một của *Bề mặt Trái Đất*; màn giỏ tám thẻ.
 - **Asset:** không có audio và `asset` trong markdown; máy điền khi chạy `tts` và `assets`. Na là asset chung của app.
