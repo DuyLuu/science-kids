@@ -346,7 +346,7 @@
       "y": 6676,
       "w": 834,
       "h": 1194,
-      "title": "Discoverer 4 · Trang chủ · iPad",
+      "title": "Discoverer 4 · Trang chủ · iPad · cũ (khung 600), thay bằng iPad-Home SK-112 · cũ (khung 600), thay bằng iPad-Home SK-112",
       "radius": 24,
       "is_interactive": true
     },
@@ -355,7 +355,7 @@
       "y": 6676,
       "w": 834,
       "h": 1194,
-      "title": "Discoverer 9 · Học · iPad",
+      "title": "Discoverer 9 · Học · iPad · cũ (khung 600), thay bằng iPad-Learn SK-112 · cũ (khung 600), thay bằng iPad-Learn SK-112",
       "radius": 24,
       "is_interactive": true
     },
@@ -364,7 +364,7 @@
       "y": 6676,
       "w": 834,
       "h": 1194,
-      "title": "Discoverer 10 · Chơi · iPad (khay, đã bỏ SK-078)",
+      "title": "Discoverer 10 · Chơi · iPad (khay, đã bỏ SK-078) · cũ (khung 600), thay bằng iPad-Play-Sort SK-112 · cũ (khung 600), thay bằng iPad-Play-Sort SK-112",
       "radius": 24,
       "is_interactive": true
     },
@@ -373,7 +373,7 @@
       "y": 6676,
       "w": 834,
       "h": 1194,
-      "title": "Discoverer 11 · Quiz câu 2 · điền từ · iPad",
+      "title": "Discoverer 11 · Quiz câu 2 · điền từ · iPad · cũ (khung 600), thay bằng iPad-Quiz SK-112 · cũ (khung 600), thay bằng iPad-Quiz SK-112",
       "radius": 24,
       "is_interactive": true
     },
@@ -382,7 +382,7 @@
       "y": 6676,
       "w": 834,
       "h": 1194,
-      "title": "Discoverer 11 · Quiz câu 5 · iPad",
+      "title": "Discoverer 11 · Quiz câu 5 · iPad · cũ (khung 600), thay bằng iPad-Quiz SK-112 · cũ (khung 600), thay bằng iPad-Quiz SK-112",
       "radius": 24,
       "is_interactive": true
     },
@@ -691,9 +691,269 @@
       "y": 21600,
       "w": 834,
       "h": 1194,
-      "title": "Chủ đề · danh sách bài có ảnh · A · iPad",
+      "title": "Chủ đề · danh sách bài có ảnh · A · iPad · cũ (khung 600), thay bằng iPad-Topic SK-112 · cũ (khung 600), thay bằng iPad-Topic SK-112",
       "radius": 24,
       "is_interactive": true
+    },
+    "iPad-Learn-Portrait.dc.html": {
+      "x": 0,
+      "y": 23770,
+      "w": 820,
+      "h": 1180,
+      "title": "iPad dọc · Học (SK-112 B)",
+      "radius": 24,
+      "is_interactive": true
+    },
+    "iPad-Learn-Landscape.dc.html": {
+      "x": 900,
+      "y": 23770,
+      "w": 1180,
+      "h": 820,
+      "title": "iPad ngang · Học (SK-112 B)",
+      "radius": 24,
+      "is_interactive": true
+    },
+    "iPad-Recap-Portrait.dc.html": {
+      "x": 2780,
+      "y": 23770,
+      "w": 820,
+      "h": 1180,
+      "title": "iPad dọc · Tổng kết (SK-112 B)",
+      "radius": 24,
+      "is_interactive": true
+    },
+    "iPad-Recap-Landscape.dc.html": {
+      "x": 3680,
+      "y": 23770,
+      "w": 1180,
+      "h": 820,
+      "title": "iPad ngang · Tổng kết (SK-112 B)",
+      "radius": 24,
+      "is_interactive": true
+    },
+    "iPad-Reward-Portrait.dc.html": {
+      "x": 0,
+      "y": 25090,
+      "w": 820,
+      "h": 1180,
+      "title": "iPad dọc · Thưởng (SK-112 B)",
+      "radius": 24,
+      "is_interactive": true
+    },
+    "iPad-Reward-Landscape.dc.html": {
+      "x": 900,
+      "y": 25090,
+      "w": 1180,
+      "h": 820,
+      "title": "iPad ngang · Thưởng (SK-112 B)",
+      "radius": 24,
+      "is_interactive": true
+    },
+    "iPad-Play-OneBasket-Portrait.dc.html": {
+      "x": 0,
+      "y": 26750,
+      "w": 820,
+      "h": 1180,
+      "title": "iPad dọc · Chơi · Explorer một giỏ (SK-112 C)",
+      "radius": 24,
+      "is_interactive": true
+    },
+    "iPad-Play-OneBasket-Landscape.dc.html": {
+      "x": 900,
+      "y": 26750,
+      "w": 1180,
+      "h": 820,
+      "title": "iPad ngang · Chơi · Explorer một giỏ (SK-112 C)",
+      "radius": 24,
+      "is_interactive": true
+    },
+    "iPad-Play-Sort-Portrait.dc.html": {
+      "x": 2780,
+      "y": 26750,
+      "w": 820,
+      "h": 1180,
+      "title": "iPad dọc · Chơi · Discoverer mọi giỏ, xem to (SK-112 C)",
+      "radius": 24,
+      "is_interactive": true
+    },
+    "iPad-Play-Sort-Landscape.dc.html": {
+      "x": 3680,
+      "y": 26750,
+      "w": 1180,
+      "h": 820,
+      "title": "iPad ngang · Chơi · Discoverer mọi giỏ, xem to (SK-112 C)",
+      "radius": 24,
+      "is_interactive": true
+    },
+    "iPad-Arrange-Portrait.dc.html": {
+      "x": 0,
+      "y": 28070,
+      "w": 820,
+      "h": 1180,
+      "title": "iPad dọc · Ráp hình · 4 layout (SK-112 C)",
+      "radius": 24,
+      "is_interactive": true
+    },
+    "iPad-Arrange-Landscape.dc.html": {
+      "x": 900,
+      "y": 28070,
+      "w": 1180,
+      "h": 820,
+      "title": "iPad ngang · Ráp hình · 4 layout (SK-112 C)",
+      "radius": 24,
+      "is_interactive": true
+    },
+    "iPad-Quiz-Portrait.dc.html": {
+      "x": 0,
+      "y": 29730,
+      "w": 820,
+      "h": 1180,
+      "title": "iPad dọc · Quiz · mọi định dạng (SK-112 D)",
+      "radius": 24,
+      "is_interactive": true
+    },
+    "iPad-Quiz-Landscape.dc.html": {
+      "x": 900,
+      "y": 29730,
+      "w": 1180,
+      "h": 820,
+      "title": "iPad ngang · Quiz · mọi định dạng (SK-112 D)",
+      "radius": 24,
+      "is_interactive": true
+    },
+    "iPad-QuizResult-Portrait.dc.html": {
+      "x": 2780,
+      "y": 29730,
+      "w": 820,
+      "h": 1180,
+      "title": "iPad dọc · Quiz · phiếu kết quả, gợi ý SK-084 (SK-112 D)",
+      "radius": 24,
+      "is_interactive": true
+    },
+    "iPad-QuizResult-Landscape.dc.html": {
+      "x": 3680,
+      "y": 29730,
+      "w": 1180,
+      "h": 820,
+      "title": "iPad ngang · Quiz · phiếu kết quả, gợi ý SK-084 (SK-112 D)",
+      "radius": 24,
+      "is_interactive": true
+    },
+    "iPad-Warmup-Portrait.dc.html": {
+      "x": 0,
+      "y": 31050,
+      "w": 820,
+      "h": 1180,
+      "title": "iPad dọc · Khởi động (SK-112 D)",
+      "radius": 24,
+      "is_interactive": true
+    },
+    "iPad-Warmup-Landscape.dc.html": {
+      "x": 900,
+      "y": 31050,
+      "w": 1180,
+      "h": 820,
+      "title": "iPad ngang · Khởi động (SK-112 D)",
+      "radius": 24,
+      "is_interactive": true
+    },
+    "iPad-Home-Portrait.dc.html": {
+      "x": 0,
+      "y": 32710,
+      "w": 820,
+      "h": 1180,
+      "title": "iPad dọc · Trang chủ · Hành trình (SK-112 A)",
+      "radius": 24,
+      "is_interactive": true
+    },
+    "iPad-Home-Landscape.dc.html": {
+      "x": 900,
+      "y": 32710,
+      "w": 1180,
+      "h": 820,
+      "title": "iPad ngang · Trang chủ · Hành trình (SK-112 A)",
+      "radius": 24,
+      "is_interactive": true
+    },
+    "iPad-Topic-Portrait.dc.html": {
+      "x": 2780,
+      "y": 32710,
+      "w": 820,
+      "h": 1180,
+      "title": "iPad dọc · Chủ đề · danh sách bài (SK-112 A)",
+      "radius": 24,
+      "is_interactive": true
+    },
+    "iPad-Topic-Landscape.dc.html": {
+      "x": 3680,
+      "y": 32710,
+      "w": 1180,
+      "h": 820,
+      "title": "iPad ngang · Chủ đề · danh sách bài (SK-112 A)",
+      "radius": 24,
+      "is_interactive": true
+    },
+    "iPad-Onboarding-Portrait.dc.html": {
+      "x": 0,
+      "y": 34030,
+      "w": 820,
+      "h": 1180,
+      "title": "iPad dọc · Onboarding (SK-112 A)",
+      "radius": 24,
+      "is_interactive": true
+    },
+    "iPad-Onboarding-Landscape.dc.html": {
+      "x": 900,
+      "y": 34030,
+      "w": 1180,
+      "h": 820,
+      "title": "iPad ngang · Onboarding (SK-112 A)",
+      "radius": 24,
+      "is_interactive": true
+    },
+    "iPad-Collection-Portrait.dc.html": {
+      "x": 0,
+      "y": 35690,
+      "w": 820,
+      "h": 1180,
+      "title": "iPad dọc · Bộ sưu tập (SK-112 E)",
+      "radius": 24,
+      "is_interactive": true
+    },
+    "iPad-Collection-Landscape.dc.html": {
+      "x": 900,
+      "y": 35690,
+      "w": 1180,
+      "h": 820,
+      "title": "iPad ngang · Bộ sưu tập (SK-112 E)",
+      "radius": 24,
+      "is_interactive": true
+    },
+    "iPad-Parent-Portrait.dc.html": {
+      "x": 2780,
+      "y": 35690,
+      "w": 820,
+      "h": 1180,
+      "title": "iPad dọc · Bố mẹ · Cài đặt · Nguồn hình (SK-112 E)",
+      "radius": 24,
+      "is_interactive": true
+    },
+    "iPad-Parent-Landscape.dc.html": {
+      "x": 3680,
+      "y": 35690,
+      "w": 1180,
+      "h": 820,
+      "title": "iPad ngang · Bố mẹ · Cài đặt · Nguồn hình (SK-112 E)",
+      "radius": 24,
+      "is_interactive": true
+    },
+    "Art-BauTroi03-Q4-Wide.dc.html": {
+      "x": 1880,
+      "y": 21600,
+      "w": 1300,
+      "h": 660,
+      "title": "Hình vẽ 5:2 · Bầu trời bài 3 câu 4: sáng sớm, trưa, chiều tối (SK-111)",
+      "radius": 16
     }
   },
   "order": [
@@ -725,6 +985,7 @@
     "Topic-Lessons-A.dc.html",
     "Topic-Lessons-B.dc.html",
     "Topic-Lessons-A-iPad.dc.html",
+    "Art-BauTroi03-Q4-Wide.dc.html",
     "Discoverer-Unlock.dc.html",
     "Discoverer-Signup.dc.html",
     "Discoverer-Warmup.dc.html",
@@ -774,7 +1035,35 @@
     "Discoverer-Arrange-Cycle.dc.html",
     "Discoverer-Arrange-Axis.dc.html",
     "Discoverer-Arrange-Stack.dc.html",
-    "Art-SongHo-Arrange-BG.dc.html"
+    "Art-SongHo-Arrange-BG.dc.html",
+    "iPad-Learn-Portrait.dc.html",
+    "iPad-Learn-Landscape.dc.html",
+    "iPad-Recap-Portrait.dc.html",
+    "iPad-Recap-Landscape.dc.html",
+    "iPad-Reward-Portrait.dc.html",
+    "iPad-Reward-Landscape.dc.html",
+    "iPad-Play-OneBasket-Portrait.dc.html",
+    "iPad-Play-OneBasket-Landscape.dc.html",
+    "iPad-Play-Sort-Portrait.dc.html",
+    "iPad-Play-Sort-Landscape.dc.html",
+    "iPad-Arrange-Portrait.dc.html",
+    "iPad-Arrange-Landscape.dc.html",
+    "iPad-Quiz-Portrait.dc.html",
+    "iPad-Quiz-Landscape.dc.html",
+    "iPad-QuizResult-Portrait.dc.html",
+    "iPad-QuizResult-Landscape.dc.html",
+    "iPad-Warmup-Portrait.dc.html",
+    "iPad-Warmup-Landscape.dc.html",
+    "iPad-Home-Portrait.dc.html",
+    "iPad-Home-Landscape.dc.html",
+    "iPad-Topic-Portrait.dc.html",
+    "iPad-Topic-Landscape.dc.html",
+    "iPad-Onboarding-Portrait.dc.html",
+    "iPad-Onboarding-Landscape.dc.html",
+    "iPad-Collection-Portrait.dc.html",
+    "iPad-Collection-Landscape.dc.html",
+    "iPad-Parent-Portrait.dc.html",
+    "iPad-Parent-Landscape.dc.html"
   ],
   "notes": {
     "explorerTitle": {
@@ -935,7 +1224,7 @@
       "w": 400,
       "fill": "blue",
       "size": "m",
-      "text": "Quy tắc iPad (technical-plan B7.10)\n• Bố cục theo size class, không theo góc xoay: iPad ngang 1194×834 dùng cùng quy tắc, không dựng màn riêng\n• Split View, Slide Over: theo size class hệ thống báo; compact (như Split View 1/3) dùng bố cục phone 390\n• Học, Chơi, Quiz: nội dung trong khung giấy rộng 600pt canh giữa, hai bên là nền điệp\n• Trang chủ (và Bộ thẻ, Huy hiệu, Từ vựng): hai cột kiểu NavigationSplitView; 4 mục của dải tab lên thanh bên giấy\n• Lưới lựa chọn giữ số cột của phone (Quiz 3 × 2, Chơi 4 × 2) nhưng ô to hơn: Quiz 104 → 150pt, Chơi 96 → 124pt; mâm cơm rộng 544pt, chỗ trong mâm 70 → 96pt\n• Cỡ chữ giữ như phone; hình minh hoạ to tối đa 1,5× (đang dùng 1,35–1,45×)\n• Vùng chạm ≥ 56pt, không co; nút Từ mới và chip chuỗi ngày, sao nâng từ 48/44 lên 56\n• Motion: chép nguyên bộ CSS của phone (lay, stamp, rise, pop, slide, sway, nudge); tắt hết khi bật Giảm chuyển động\n• Trang chủ có tweak Bố cục: A chủ đề ở thanh bên (theo SK-004), B thanh bên chỉ có điều hướng, chủ đề nằm ở cột nội dung"
+      "text": "ĐÃ THAY bằng bố cục iPad riêng SK-112 (01/12, mục \"iPad riêng\" cuối canvas); giữ để lưu lại.\nQuy tắc iPad (technical-plan B7.10)\n• Bố cục theo size class, không theo góc xoay: iPad ngang 1194×834 dùng cùng quy tắc, không dựng màn riêng\n• Split View, Slide Over: theo size class hệ thống báo; compact (như Split View 1/3) dùng bố cục phone 390\n• Học, Chơi, Quiz: nội dung trong khung giấy rộng 600pt canh giữa, hai bên là nền điệp\n• Trang chủ (và Bộ thẻ, Huy hiệu, Từ vựng): hai cột kiểu NavigationSplitView; 4 mục của dải tab lên thanh bên giấy\n• Lưới lựa chọn giữ số cột của phone (Quiz 3 × 2, Chơi 4 × 2) nhưng ô to hơn: Quiz 104 → 150pt, Chơi 96 → 124pt; mâm cơm rộng 544pt, chỗ trong mâm 70 → 96pt\n• Cỡ chữ giữ như phone; hình minh hoạ to tối đa 1,5× (đang dùng 1,35–1,45×)\n• Vùng chạm ≥ 56pt, không co; nút Từ mới và chip chuỗi ngày, sao nâng từ 48/44 lên 56\n• Motion: chép nguyên bộ CSS của phone (lay, stamp, rise, pop, slide, sway, nudge); tắt hết khi bật Giảm chuyển động\n• Trang chủ có tweak Bố cục: A chủ đề ở thanh bên (theo SK-004), B thanh bên chỉ có điều hướng, chủ đề nằm ở cột nội dung"
     },
     "artAnUong01Title": {
       "x": 4400,
@@ -1010,7 +1299,7 @@
       "x": 940,
       "y": 16730,
       "w": 400,
-      "text": "Chơi · một giỏ mở (SK-071 bước 2, Duy quyết định 8, 9)\n• Một giỏ mở to ở giữa (190 × 300), có ảnh mẫu và tên; giỏ đã đủ thu nhỏ sang trái (70 × 110, có nắp và triện lá tre), giỏ chờ thu nhỏ bên phải, mờ 45 %. Nhãn số 1/3, 2/3, 3/3 luôn rõ (không mờ)\n• Chạm thẻ = hỏi \"thẻ này có vào giỏ đang mở không\". Đúng: bay vào miệng giỏ, đĩa có lớp lá tre lệch 0,9 s, app đọc tên thẻ. Sai: thẻ nhảy về phía giỏ rồi về ô (440 ms), mẩu gấp góc 0,9 s, đọc feedback. Tweak wrongStyle B là \"lắc nghiêng\" theo chữ đề xuất 9.2, không khuyến nghị vì luật style không rung khi sai\n• Sai 2 lần cộng dồn trong giỏ: mọi thẻ đúng còn trên kệ sáng (vàng hoè nhạt, lớp dưới vàng hoè 7, nâng 6) và nhún nhẹ một lần\n• Giỏ đủ: nắp đậy 280 ms, triện, khen ngắn (chữ tạm), rồi giỏ thu sang trái và giỏ kế lớn lên từ bên phải (480 ms), linh vật đọc pick_group. Không nút Xong\n• Xong: ba giỏ đóng xếp một hàng, mũi tên sang Quiz (chuyển động lặp duy nhất)\n• Giảm chuyển động: đổi ngay, không bay, không nhảy, không nhún; vẫn có màu sáng, nắp, triện, mẩu gấp góc\n• iPad (chưa dựng artboard): khung giấy 600, nội dung 544; giỏ mở 240 × 360, giỏ thu 88 × 138, kệ 3 cột ô 150 (6 thẻ hai hàng), vùng chạm không co\n• Spec số đo đầy đủ: SK-071 mục \"Spec màn một giỏ mở\""
+      "text": "Chơi · một giỏ mở (SK-071 bước 2, Duy quyết định 8, 9)\n• Một giỏ mở to ở giữa (190 × 300), có ảnh mẫu và tên; giỏ đã đủ thu nhỏ sang trái (70 × 110, có nắp và triện lá tre), giỏ chờ thu nhỏ bên phải, mờ 45 %. Nhãn số 1/3, 2/3, 3/3 luôn rõ (không mờ)\n• Chạm thẻ = hỏi \"thẻ này có vào giỏ đang mở không\". Đúng: bay vào miệng giỏ, đĩa có lớp lá tre lệch 0,9 s, app đọc tên thẻ. Sai: thẻ nhảy về phía giỏ rồi về ô (440 ms), mẩu gấp góc 0,9 s, đọc feedback. Tweak wrongStyle B là \"lắc nghiêng\" theo chữ đề xuất 9.2, không khuyến nghị vì luật style không rung khi sai\n• Sai 2 lần cộng dồn trong giỏ: mọi thẻ đúng còn trên kệ sáng (vàng hoè nhạt, lớp dưới vàng hoè 7, nâng 6) và nhún nhẹ một lần\n• Giỏ đủ: nắp đậy 280 ms, triện, khen ngắn (chữ tạm), rồi giỏ thu sang trái và giỏ kế lớn lên từ bên phải (480 ms), linh vật đọc pick_group. Không nút Xong\n• Xong: ba giỏ đóng xếp một hàng, mũi tên sang Quiz (chuyển động lặp duy nhất)\n• Giảm chuyển động: đổi ngay, không bay, không nhảy, không nhún; vẫn có màu sáng, nắp, triện, mẩu gấp góc\n• iPad (chưa dựng artboard): khung giấy 600, nội dung 544; giỏ mở 240 × 360, giỏ thu 88 × 138, kệ 3 cột ô 150 (6 thẻ hai hàng), vùng chạm không co\n• Đường bay vào giỏ (SK-090, thay 220 ms cũ): một cung cao 22 % khoảng cách, tối đa 56 pt; chạm 340 ms (iPad 420 ms), thả 260 ms, ease-in-out (0.45, 0, 0.25, 1); thẻ co về cỡ đĩa, đĩa hiện ngay không pop; giỏ nảy 1,04 neo đáy 300 ms. Bảng đủ: SK-071 mục \"Spec đường bay vào giỏ (SK-090)\"\n• Spec số đo đầy đủ: SK-071 mục \"Spec màn một giỏ mở\""
     },
     "explorerHintRules": {
       "x": 2380,
@@ -1029,7 +1318,7 @@
       "x": 940,
       "y": 18080,
       "w": 400,
-      "text": "Chơi · ba giỏ cùng lúc cho Discoverer (SK-079 mục B; luật chơi giữ SK-071)\n• Thay màn khay (đã bỏ SK-078). Màn khay cũ giữ file, chỉ đổi tiêu đề board\n• Ví dụ thật: nao-bo-va-giac-quan/01, giỏ Suy nghĩ và ghi nhớ · Cử động · Không cần nghĩ (2·2·2). Tweak cards = 8 thêm hai thẻ nháp (dấu *) để kiểm trần 8 thẻ. Lời start và feedback là nháp designer\n• Header 56 có chip +10 XP (xp_game_complete); hàng lời cao cố định 112 (linh vật 52, bong bóng, loa 56)\n• Giỏ 3 × 110 × 210, bo 10, ảnh ô Học, nhãn chữ luôn hiện: Cả hai = EN Phudu 15 + VI 12; một thứ tiếng = Phudu 16\n• Kệ trung tính luôn 3 cột: ≤ 6 thẻ ô 140, 7–8 thẻ ô 118. Nhãn thẻ một thứ tiếng (Cả hai in EN, luật A2). 8 thẻ: đáy kệ y ≈ 806\n• Chạm thẻ = xem to, có hàng giỏ mini thay nút Chọn (SK-071 hướng 1). Giữ rồi kéo (SK-073): thẻ ×1,08, −3°, bóng lệch vàng hoè; qua giỏ co ×0,7, giỏ sáng không lộ đúng sai\n• Sai: thẻ nảy về ô 280 ms, mẩu gấp góc, in feedback; không tự đọc, nút loa chuyển vàng hoè (Nghe gợi ý). Sai lần 2: giỏ đúng sáng, hai giỏ kia mờ 40 %\n• Xong: lỗ mờ, nút → đỏ son dưới hàng giỏ, chip XP đóng triện\n• Giảm chuyển động: không bay, không trượt, không nhún; vẫn còn màu, độ mờ, lá tre, gấp góc\n• iPad (chưa dựng): khung 600, giỏ 175 × 280, kệ 4 cột ô 128\n• Spec đủ: SK-079 mục \"Spec màn giỏ Discoverer\""
+      "text": "Chơi · ba giỏ cùng lúc cho Discoverer (SK-079 mục B; luật chơi giữ SK-071)\n• Thay màn khay (đã bỏ SK-078). Màn khay cũ giữ file, chỉ đổi tiêu đề board\n• Ví dụ thật: nao-bo-va-giac-quan/01, giỏ Suy nghĩ và ghi nhớ · Cử động · Không cần nghĩ (2·2·2). Tweak cards = 8 thêm hai thẻ nháp (dấu *) để kiểm trần 8 thẻ. Lời start và feedback là nháp designer\n• Header 56 có chip +10 XP (xp_game_complete); hàng lời cao cố định 112 (linh vật 52, bong bóng, loa 56)\n• Giỏ 3 × 110 × 210, bo 10, ảnh ô Học, nhãn chữ luôn hiện: Cả hai = EN Phudu 15 + VI 12; một thứ tiếng = Phudu 16\n• Kệ trung tính luôn 3 cột: ≤ 6 thẻ ô 140, 7–8 thẻ ô 118. Nhãn thẻ một thứ tiếng (Cả hai in EN, luật A2). 8 thẻ: đáy kệ y ≈ 806\n• Chạm thẻ = xem to, có hàng giỏ mini thay nút Chọn (SK-071 hướng 1). Giữ rồi kéo (SK-073): thẻ ×1,08, −3°, bóng lệch vàng hoè; qua giỏ co ×0,7, giỏ sáng không lộ đúng sai\n• Sai: thẻ nảy về ô 280 ms, mẩu gấp góc, in feedback; không tự đọc, nút loa chuyển vàng hoè (Nghe gợi ý). Sai lần 2: giỏ đúng sáng, hai giỏ kia mờ 40 %\n• Xong: lỗ mờ, nút → đỏ son dưới hàng giỏ, chip XP đóng triện\n• Giảm chuyển động: không bay, không trượt, không nhún; vẫn còn màu, độ mờ, lá tre, gấp góc\n• iPad (chưa dựng): khung 600, giỏ 175 × 280, kệ 4 cột ô 128\n• Đường bay vào giỏ (SK-090, thay 220 ms cũ): một cung cao 22 % khoảng cách, tối đa 56 pt; chạm 340 ms (iPad 420 ms), thả 260 ms, ease-in-out (0.45, 0, 0.25, 1); đĩa khác nhường chỗ 240 ms; thẻ co về cỡ đĩa, đĩa hiện ngay không pop; giỏ nảy 1,04 neo đáy 300 ms. Bảng đủ: SK-079 mục \"Spec đường bay vào giỏ (SK-090)\"\n• Spec đủ: SK-079 mục \"Spec màn giỏ Discoverer\""
     },
     "arrangeTitle": {
       "x": 0,
@@ -1043,6 +1332,168 @@
       "y": 20354,
       "w": 420,
       "text": "Ráp hình arrange_board (SK-080 đợt 0)\n• Một cách chơi cho mọi layout: chạm thẻ trong kho rồi chạm ô (hoặc kéo). Bảng đổi hình theo layout: row (hàng, mũi tên giấy), cycle (vòng, ô mốc có ghim), axis (nêm giấy mảnh → dày, hai đầu), stack (tầng trên hình nền)\n• Explorer, từng ô một: ô đang sáng vàng hoè (lớp dưới 7, nâng 4); chạm thẻ là thẻ vào ô sáng, không cần chạm ô. Đúng: thẻ bay vào 220 ms, lớp lá tre lệch 0,9 s, ô kế sáng. Sai: thẻ nhảy về phía ô rồi về kho 440 ms, mẩu gấp góc, linh vật đọc feedback. Sai 2 lần: thẻ đúng trong kho sáng và nhún. Không nút Xong; xong thì mũi tên thay kho\n• Discoverer, ráp rồi chấm: chạm thẻ (nhấc, bóng lệch vàng hoè, nghiêng −3°), ô trống sáng nhạt, chạm ô để đặt; chạm thẻ trong ô để lấy ra hoặc đổi chỗ. Nút mũi tên xám tới khi đủ ô. Chấm lần 1: ô đúng khoá (lớp lá tre + triện), thẻ sai trượt về kho với mẩu gấp góc, loa thành Nghe gợi ý. Lần 2: xong, hoặc hiện thẻ đúng (vàng hoè nhạt). Tối đa 2 lần\n• Nhãn chữ: Discoverer có tên thẻ, nhãn tầng (stack), nhãn mũi tên (cycle bậc 3), hai đầu trục. Explorer không chữ\n• Tweak state chọn trạng thái, reduceMotion xem bản giảm chuyển động; chạm để chơi tiếp\n• Hình thẻ là giấy cắt tạm; app dùng ảnh của bài. Chữ là nháp designer\n• Spec đủ, iPad, VoiceOver: SK-080 mục \"Đợt 0 designer\""
+    },
+    "ipad112Title": {
+      "x": 0,
+      "y": 23300,
+      "text": "iPad riêng · dọc 820 × 1180 và ngang 1180 × 820 (SK-112) · designer 01/12, chờ PM duyệt",
+      "kind": "title1",
+      "maxW": 5600
+    },
+    "ipad112Rules": {
+      "x": 5600,
+      "y": 23550,
+      "w": 460,
+      "fill": "blue",
+      "size": "m",
+      "text": "Bố cục iPad riêng (SK-112, designer 01/12) · thay quy tắc khung giấy 600\n• Dùng khi horizontalSizeClass = regular (iPad dọc, ngang, Split View 1/2). Compact (Split View 1/3, Slide Over) dùng bố cục iPhone. Ngang khi khung rộng > cao. iPhone giữ khoá dọc\n• Lề: trái phải 32, trên 32 (dưới vùng an toàn), dưới 28. Header 64 (Discoverer) / 72 (Explorer), cách vùng dưới 20\n• Hai vùng. Ngang: cột lời 372 (= 31,5 % bề rộng, kẹp 340–420) | khe 32 | vùng nội dung phần còn lại (712 ở 1180). Chơi dùng cột sân giỏ 452. Dọc: dải lời trên (linh vật trái, bong bóng phải, cao theo chữ) | khe 24 | vùng nội dung (756 ở 820)\n• Linh vật: ngang 96 / 112 (Explorer) đứng trên, bong bóng có đuôi hướng lên; dọc 88 / 104 bên trái, đuôi trái như iPhone\n• Lưới nhiều cột, ô không phóng to: ≤ 4 mục → một hàng; 5–6 → 3 × 2; 7–8 → 4 × 2. Ô ảnh lựa chọn tối đa 232 × 200 (Discoverer), 220 × 270 (Explorer)\n• Nút chính có chữ rộng 360, nút mũi tên 200, luôn ở góc dưới phải vùng nội dung (dọc và ngang). Quiz: khoang đáy 140 chứa Kiểm tra; phiếu kết quả trượt lên trong khoang, Tiếp đúng chỗ Kiểm tra\n• Chữ và vùng chạm giữ token iPhone (câu 19, chạm 72 / 56 / 48). Chỉ ảnh to lên: ảnh Học tối đa 712 × 600 (ngang), 756 × 680 (dọc)\n• VoiceOver: thứ tự DOM là vùng lời rồi vùng nội dung; mỗi vùng là một section có nhãn\n• Xoay: giữ một cây view, chỉ đổi HStack ↔ VStack; không mất trạng thái, không phát lại lời đọc\n• Motion: chép bộ CSS chung (lay, rise, stamp, pop, fall, slide, grow, sway, nudge); một chuyển động lặp mỗi màn; Giảm chuyển động tắt hết\n• Token: layout.ipad.* trong packages/design-tokens/tokens.json (cần npm run export:swift)\n• Tweak trên mỗi board: age (Explorer/Discoverer) và trạng thái. Hình là giấy cắt tạm; app dùng ảnh của gói. Chữ tiếng Anh là nháp designer"
+    },
+    "ipad112GroupB": {
+      "x": 0,
+      "y": 23550,
+      "text": "iPad riêng · B Học, Tổng kết, Thưởng",
+      "kind": "title1",
+      "maxW": 5400
+    },
+    "ipad112Learn": {
+      "x": 2160,
+      "y": 23770,
+      "w": 460,
+      "fill": "blue",
+      "size": "s",
+      "text": "Học · trang nhóm, Bé có biết?, Từ mới (tweak age, page)\n• Khác iPhone: lời (linh vật, câu, loa) tách khỏi ảnh. Ngang: cột trái 372 có câu, \"Bé có biết?\" ngay dưới, đáy cột là hàng trang (về trang trước 56 / 72 + chấm trang). Phải: ảnh 712 × ≤ 600 có nhãn nhóm (vàng hoè), mũi tên 200 × 66 / 84 góc dưới phải\n• Dọc: dải lời trên, ảnh 756 × ≤ 680, \"Bé có biết?\" dưới ảnh như iPhone, hàng trang trái + mũi tên phải ở đáy\n• Ảnh cắt đầy, viền giấy 10, bo 10 / 22 (Explorer)\n• Từ mới: hàng từ 2 cột (iPhone 1 cột), hàng 150: ảnh 122, từ Phudu 32, nghĩa 16, Discoverer có dấu loa 40; khe 16. \"Chơi thôi!\" 360\n• Header Discoverer: tên bài + chủ đề · bài n/N trái, 4 ô bước có nhãn phải (mỗi ô 84 rộng). Explorer: nút về 72 + ô bước 30\n• Ảnh Học cần xuất ≥ 1424 px rộng (@2x của 712): dev kiểm content-cli assets"
+    },
+    "ipad112Recap": {
+      "x": 4940,
+      "y": 23770,
+      "w": 460,
+      "fill": "blue",
+      "size": "s",
+      "text": "Tổng kết (tweak age; dọc có tweak trang)\n• Ngang (khác iPhone): hai trang mở như sách trên một màn, mỗi tờ 546 × 568, nền #F7EFDD, padding 20, khe 24. Tờ trái \"Em đã học\", tờ phải \"Nhớ nhé\". Một mũi tên 200 → Thưởng (iPhone cần hai lần chạm). Lời tự đọc: hết tờ trái sang tờ phải\n• Discoverer: ý là hàng ảnh 120 + chữ + loa 56; ý đang đọc nâng trên lớp vàng hoè (−4, lớp 8). Tờ phải: thẻ Ý sai → Ý đúng, từ mới 4 cột ô 140, \"I can…\" có triện lá tre ở đáy\n• Explorer: linh vật + bong bóng đọc ý trên tờ trái, ba ảnh vuông 160 một hàng; tờ phải: ảnh 170 × 130 có ngón cái xuống + hai dòng + loa 72, từ mới, mục tiêu\n• Dọc: giữ hai trang như iPhone; trang 1 ba ý thành 3 cột 242 (ảnh 4:3 trên, chữ dưới; Explorer ba ảnh 236); trang 2 từ mới ô 180\n• Header: Đóng + 4 ô lá tre"
+    },
+    "ipad112Reward": {
+      "x": 2160,
+      "y": 25090,
+      "w": 460,
+      "fill": "blue",
+      "size": "s",
+      "text": "Thưởng (tweak age)\n• Ngang Discoverer: cột trái 470 (linh vật vui 110, \"Well done!\" Phudu 48, tên bài, 3 sao 64; đáy: ba ô số cao 72 (đúng, XP, chuỗi) và hàng nút Xem bộ thẻ | mũi tên về 200). Phải: thẻ mới 440, ảnh 330 cao, nghiêng −1,5°, lớp lệch vàng hoè 6 / 8, nhãn đỏ \"Thẻ mới\". Khe hai vùng 56\n• Ngang Explorer: cột trái 420 (linh vật 140, \"Great job!\" 56, sao 76); phải là sticker tròn 400 chạm để dán; mũi tên 200 góc dưới phải\n• Dọc: dải khen trên (linh vật + chữ + sao), thẻ 460 / sticker 440 ở giữa, ô số và nút ở đáy\n• Giấy vụn rơi một lần trong dải 180 đầu màn, toàn bề rộng"
+    },
+    "ipad112GroupC": {
+      "x": 0,
+      "y": 26530,
+      "text": "iPad riêng · C Chơi: một giỏ, mọi giỏ, xem to, arrange_board",
+      "kind": "title1",
+      "maxW": 5400
+    },
+    "ipad112PlayOneBasket": {
+      "x": 2160,
+      "y": 26750,
+      "w": 460,
+      "fill": "blue",
+      "size": "s",
+      "text": "Chơi · Explorer một giỏ (tweak state)\n• Ngang (giỏ và kệ cạnh nhau): sân giỏ 452 trái (lời trên, giỏ dưới); kệ phải 3 cột ô 190 × 180, khe 18, giữa vùng. Dọc: lời, sân giỏ, kệ 3 cột ô 200 × 180\n• Giỏ mở 240 × 379 (khung 190 × 300 phóng 1,26). Giỏ chờ 88 × 139 xếp dọc bên phải, mờ 45 %, nhãn n/3 rõ. Giỏ đã đủ (nắp, triện) xếp dọc bên trái; chỗ 88 bên trái giữ sẵn từ đầu để giỏ mở không xê dịch\n• Đúng/sai/sai lần 2 như iPhone (SK-071); đường bay SK-090, iPad 420 ms\n• Xong: ba giỏ đóng 120 (ngang) / 160 (dọc) một hàng trong sân giỏ; mũi tên sang Quiz 280 × 84 giữa vùng kệ, nhún (chuyển động lặp duy nhất)"
+    },
+    "ipad112PlaySort": {
+      "x": 4940,
+      "y": 26750,
+      "w": 460,
+      "fill": "blue",
+      "size": "s",
+      "text": "Chơi · Discoverer mọi giỏ (tweak state)\n• Header như iPhone: không in tên bài; 4 ô bước có nhãn + chip +10 XP cao 56\n• Ngang: cột 452 trái: hàng lời rồi 3 giỏ 136 × 215 khe 18 ở giữa cột; kệ phải 4 cột ô 146 × 170. Dọc: lời, 3 giỏ 196 × 309 khe 28, kệ 4 cột ô 172 × 176\n• Xem to (khác iPhone): thẻ 380 (ảnh 290) nổi giữa vùng kệ, nền điệp 86 % chỉ phủ vùng kệ; không có hàng giỏ mini, ba giỏ thật nâng lên (lớp vàng hoè 6 / 8, −6) và nhận chạm. Đóng 56 ở góc thẻ. VoiceOver: giỏ đọc \"Bỏ vào giỏ …\"\n• Sai lần 2: giỏ đúng nâng vàng hoè, hai giỏ kia mờ 40 %; loa vàng hoè \"Nghe gợi ý\"\n• Xong: kệ thành lỗ lõm rồi thay bằng nút Quiz 360 giữa vùng kệ (nhún); chip XP đóng triện"
+    },
+    "ipad112Arrange": {
+      "x": 2160,
+      "y": 28070,
+      "w": 460,
+      "fill": "blue",
+      "size": "s",
+      "text": "Ráp hình arrange_board (tweak age, layout)\n• Ngang (kho và bảng cạnh nhau): cột trái 372 là lời + kho (2 cột ô 150 Discoverer có tên / 160 Explorer) + Kiểm tra 340 (Discoverer, xám tới khi đủ ô); phải là bảng 712 × 520 giữa vùng. Dọc: lời, bảng 756 × 520, kho một hàng khe 16, Kiểm tra 360 góc phải\n• row: 4 ô với mũi tên giấy 34 giữa. cycle: vòng giấy lõm dày 26, bán kính min(W, H)/2 − ô/2 − 10, 4 ô 150 / 160 ở trên, phải, dưới, trái, ô mốc có ghim đỏ son, mũi tên giấy trên vòng. axis: 3 ô trên nêm chàm mảnh → dày; hai đầu chữ (Discoverer) hoặc chấm nhỏ/to (Explorer). stack: 3 tầng cao (H − 20)/3, nhãn tầng góc trái (Discoverer)\n• Explorer: ô đang sáng vàng hoè nhạt (lớp 7, −4), ô xong lá tre. Discoverer: thẻ nhấc ×1,08, −3°, bóng lệch vàng hoè; ô trống còn lại sáng nhạt #F4E6C2; thẻ đã đặt chưa có lá tre tới khi chấm"
+    },
+    "ipad112GroupD": {
+      "x": 0,
+      "y": 29510,
+      "text": "iPad riêng · D Quiz mọi định dạng, phiếu kết quả, gợi ý, Khởi động",
+      "kind": "title1",
+      "maxW": 5400
+    },
+    "ipad112Quiz": {
+      "x": 2160,
+      "y": 29730,
+      "w": 460,
+      "fill": "blue",
+      "size": "s",
+      "text": "Quiz mọi định dạng (tweak age, format; Explorer có chọn ảnh, Đúng/Sai, order_sequence; định dạng khác của Explorer hiện chọn ảnh)\n• Ngang: cột câu hỏi 372 (linh vật, câu, loa, nhãn hướng dẫn). Vùng nội dung 712: hình / bảng trên, lựa chọn dưới, khoang đáy 140 (Kiểm tra 360 phải). Dọc: dải câu hỏi trên, nội dung 756, khoang đáy 140\n• chọn ảnh: ≤ 4 → một hàng (Explorer 3 ô 200 × 260 ngang, 220 × 270 dọc, khe 20); 5–6 → 3 × 2 (216 × 196 ngang, 232 × 200 dọc, khe 16). Đã chọn: lớp vàng hoè 5 / 6 + triện đỏ son\n• chọn chữ: ảnh câu hỏi cao 300 / 380, đáp án 2 × 2, ô chữ ≥ 76\n• Đúng/Sai: ảnh cao tối đa 360 / 440, hai nút cạnh nhau, mỗi nút (vùng − 20)/2 × 150 (Explorer, chỉ ngón cái 104) / 120 (Discoverer, ngón cái 84 + True/Đúng)\n• order_sequence: khay lõm có 4 ô số 140 / 150 và mũi tên; thẻ ở hàng dưới khe 24, chỗ đã lấy là lỗ lõm; ô kế tiếp sáng vàng hoè\n• picture_bar_chart: biểu đồ cao 300 / 360, cột 96, vạch 0–8; hàng 4 ô ảnh thẳng dưới từng cột là lựa chọn\n• điền từ: giấy câu (ảnh 170 × 150 + câu 30, ô trống vàng hoè), thẻ từ 160 × 72 một hàng"
+    },
+    "ipad112QuizResult": {
+      "x": 4940,
+      "y": 29730,
+      "w": 460,
+      "fill": "blue",
+      "size": "s",
+      "text": "Phiếu kết quả và gợi ý SK-084 (tweak age, state)\n• Khác iPhone: phiếu không phủ cả màn, chỉ trượt lên trong khoang đáy 140 của vùng nội dung (712 ngang, 756 dọc); câu hỏi và lựa chọn vẫn thấy. Nút Tiếp / Thử lại 300 đúng chỗ Kiểm tra; chip +10 XP trên mép phiếu\n• Đúng: ô đúng lớp lá tre 5 / 6 + triện 40 / 48; Explorer linh vật vui, phiếu \"Great!\" + mũi tên\n• Sai lần 1, Discoverer: ô sai có mẩu giấy gấp góc 40, phiếu \"Gần đúng!\", loa vàng hoè \"Nghe gợi ý\". Explorer: không phiếu, ô sai gấp góc, ô đúng nhún nhẹ một lần (bậc 1), bong bóng đọc gợi ý\n• Gợi ý bậc 2, Explorer: ô đúng nâng vàng hoè nhạt (lớp 7, −6) và nhún, bàn tay 76 × 100 dưới ô. Discoverer sai lần 2: ô đúng vàng hoè nhạt, ô khác mờ 45 %, phiếu \"Đáp án là…\" + Tiếp"
+    },
+    "ipad112Warmup": {
+      "x": 2160,
+      "y": 31050,
+      "w": 460,
+      "fill": "blue",
+      "size": "s",
+      "text": "Khởi động (tweak age)\n• Cùng khung Quiz; ô bước 1 vàng hoè; Discoverer có chip \"Nhớ lại · 1/2\" thay \"Câu n/N\"; nhãn gỉ đồng \"Nhớ lại\" dưới bong bóng. Không XP\n• Discoverer: điền từ (ô trống, 4 thẻ từ); Explorer: chọn ảnh 3 ô"
+    },
+    "ipad112GroupA": {
+      "x": 0,
+      "y": 32490,
+      "text": "iPad riêng · A Trang chủ, danh sách bài, onboarding",
+      "kind": "title1",
+      "maxW": 5400
+    },
+    "ipad112Home": {
+      "x": 2160,
+      "y": 32710,
+      "w": 460,
+      "fill": "blue",
+      "size": "s",
+      "text": "Trang chủ · Hành trình (tweak age)\n• Ngang: thanh bên 300 (#F7EFDD, bóng phải): chào + nhóm tuổi, chip chuỗi ngày và sao 56, 4 mục Hành trình, Thẻ, Từ vựng, Huy hiệu cao 72 / 56 (mục hiện tại giấy sáng + lớp vàng hoè), Cài đặt · Bố mẹ ở đáy. Nội dung 816: thẻ Học tiếp (ảnh 195 × 150, lớp vàng hoè 8, nút 200), bản đồ hai chặng cạnh nhau (2 cột, khe 40)\n• Dọc: thanh đầu (avatar 64, chip, cài đặt 56), thẻ Học tiếp, bản đồ một cột zigzag, dải tab đáy 600 canh giữa (ô 64 / 72)\n• Trạm: đĩa 76 / 96 (Explorer); đang học có vòng vàng hoè 6; sắp có mờ 55 %. Đường mòn là đá giấy bầu dục 14 × 9, không nét\n• Thay Discoverer-Home-iPad (thanh bên 340 + cột 600)"
+    },
+    "ipad112Topic": {
+      "x": 4940,
+      "y": 32710,
+      "w": 460,
+      "fill": "blue",
+      "size": "s",
+      "text": "Chủ đề · danh sách bài (tweak age)\n• Ngang: cột trái 372: ảnh bìa 372 × 230, tên chủ đề Phudu 30 / 34, tiến độ 5 vạch 40 × 10, linh vật + bong bóng \"bài tiếp\" ở đáy. Phải: lưới 3 cột ô 220 (ảnh cao 145), khe 26 × 20\n• Bài kế nổi (−6, lớp vàng hoè 8) có nhãn đỏ \"Học tiếp\"; bài xong có triện lá tre 40; bài sắp có là giấy lõm\n• Dọc: dải đầu (bìa 300 × 210 + tên, tiến độ), linh vật, lưới 3 cột ô 236\n• Thay Topic-Lessons-A-iPad (2 cột)"
+    },
+    "ipad112Onboarding": {
+      "x": 2160,
+      "y": 34030,
+      "w": 460,
+      "fill": "blue",
+      "size": "s",
+      "text": "Onboarding (tweak state)\n• Chào mừng, ngang: cảnh giấy 560 × 560 bên trái (linh vật trên đồi), chữ + nút 360 bên phải. Dọc: cảnh 600 × 520 trên, chữ giữa (rộng tối đa 560), nút\n• Hồ sơ của bé, ngang: cột trái 400 (linh vật 150, câu hỏi, giải thích, ghi chú riêng tư), form tối đa 620, khe 56. Dọc: một cột 640 giữa màn\n• Ô nhập 56; lớp và giọng đọc là dải lõm, ô chọn giấy sáng + lớp vàng hoè; avatar 72"
+    },
+    "ipad112GroupE": {
+      "x": 0,
+      "y": 35470,
+      "text": "iPad riêng · E Bộ sưu tập, Bố mẹ",
+      "kind": "title1",
+      "maxW": 5400
+    },
+    "ipad112Collection": {
+      "x": 2160,
+      "y": 35690,
+      "w": 460,
+      "fill": "blue",
+      "size": "s",
+      "text": "Bộ sưu tập (tweak age, tab)\n• Ngang: thanh bên 300 dùng chung với Trang chủ (mục hiện tại = tab). Thẻ: lưới 5 cột, ô ≤ 168 × 225, theo bộ. Từ vựng: 3 cột hàng 104 (ảnh 84). Huy hiệu: dải tuần (ô ngày 52), tổng sao, Câu hỏi lớn 3 cột\n• Dọc: thanh đầu + dải tab đáy; Thẻ 4 cột, Từ vựng 2 cột, Huy hiệu 3 cột\n• Thẻ chưa có: giấy lõm, \"?\" + \"Bài n\"; bộ lọc chủ đề là dải lõm"
+    },
+    "ipad112Parent": {
+      "x": 4940,
+      "y": 35690,
+      "w": 460,
+      "fill": "blue",
+      "size": "s",
+      "text": "Bố mẹ: Cài đặt, Góc phụ huynh, Nguồn hình (tweak screen)\n• Vùng người lớn: chữ 15–17, chạm ≥ 48\n• Ngang: danh sách mục 340 trái (Hồ sơ, Tài khoản, Về ứng dụng; mục chọn giấy sáng + lớp vàng hoè), chi tiết phải rộng tối đa 640, khe 40\n• Dọc: một cột 640 giữa màn, dải chọn 3 mục trên đầu\n• Ngoại lệ có chủ ý với nguyên tắc hai vùng: chữ người lớn giữ dòng ≤ 640"
     }
   },
   "designSystems": []

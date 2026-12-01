@@ -54,6 +54,12 @@ struct OneBasketSortStep<Header: View>: View {
     /// SK-089 L6: the flight under way and the last one that landed (each lands exactly once).
     @State private var flightNumber = 0
     @State private var landedFlight = 0
+    /// SK-089 G1: whether the step is on screen. A flight whose timer fires after the step went
+    /// away (the lesson closed, Học opened) lands nowhere: no move is written after leaving.
+    @State private var onScreen = false
+    /// SK-089 G4: the cards already in the baskets when the step opened (back from Học): their
+    /// discs are just there, no `pop`. `nil` until the step appears (then every card in is one).
+    @State private var settledIn: Set<String>?
     /// Cards landed in each basket so far: the basket nods on each (Duy 30/11).
     @State private var landed: [String: Int] = [:]
     @State private var litBounces = 0
@@ -76,6 +82,16 @@ struct OneBasketSortStep<Header: View>: View {
     private var showsSecond: Bool { session.isExplorer && session.showsSecondLanguage }
     private var state: SortState? { session.sortState }
     private var placed: [SortPlacement] { state?.placed ?? [] }
+
+    /// Discs shown without a `pop`: those that flew in, and those already in when the step opened.
+    private var discsWithoutPop: Set<String> {
+        flownIn.union(settledIn ?? Set(placed.map(\.item)))
+    }
+
+    private func appearOnScreen() {
+        onScreen = true
+        if settledIn == nil { settledIn = Set(placed.map(\.item)) }
+    }
     private var layout: OneBasketLayout {
         OneBasketLayout.of(height: height, itemCount: session.sortShelfItems.count, isRegular: metrics.isRegular)
     }
@@ -134,8 +150,14 @@ struct OneBasketSortStep<Header: View>: View {
         .onChange(of: session.sortLitCards.isEmpty) { _, empty in
             if !empty, !reduced { litBounces += 1 }
         }
-        .onAppear(perform: appear)
-        .onDisappear { idleGeneration += 1 }
+        .onAppear {
+            appearOnScreen()
+            appear()
+        }
+        .onDisappear {
+            onScreen = false
+            idleGeneration += 1
+        }
         #if DEBUG
         .overlay(alignment: .topLeading) {
             if PlayProbe.isOn {
@@ -373,7 +395,7 @@ struct OneBasketSortStep<Header: View>: View {
         let face = OneBasketFace(
             group: group, name: role == .open ? basketName(group) : nil, cards: role == .open ? cards : [],
             lidDown: isClosed, animatesLid: role == .open && closing == group.key && !reduced,
-            mouthLit: role == .open && drag.map { $0.overOpen } == true, newCard: role == .open ? newCard : nil, flownIn: flownIn,
+            mouthLit: role == .open && drag.map { $0.overOpen } == true, newCard: role == .open ? newCard : nil, flownIn: discsWithoutPop,
             // A card on its way in: the discs already make room for it (no jump when it lands).
             reserved: role == .open && flying != nil
         )
@@ -775,7 +797,7 @@ struct OneBasketSortStep<Header: View>: View {
         let flight = flightNumber
         // SK-089 L6: lands once, by the completion or by a timer if SwiftUI never calls it.
         let land = {
-            guard landedFlight < flight else { return }
+            guard onScreen, landedFlight < flight else { return }
             landedFlight = flight
             flying = nil
             flownIn.insert(key)

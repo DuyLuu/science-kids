@@ -58,6 +58,31 @@ struct ExplorerLearnStep: View {
     var body: some View {
         let pages = Self.pages(of: session)
         let current = min(page, max(pages.count - 1, 0))
+        Group {
+            if let zones = metrics.ipadZones {
+                ipadBody(zones, pages: pages, current: current)
+            } else {
+                phoneBody(pages: pages, current: current)
+            }
+        }
+        .onAppear {
+            // The page that opens reads itself here, after the gate is set (LessonPlayerView
+            // leaves Học's opening voice to this step, SK-070). Showing again: not read again;
+            // `attach` keeps the page waiting for its voice still playing, or opens it (tester
+            // 25/11 #5: an end missed while away must not hold it for good).
+            if let gate {
+                gate.attach()
+                return
+            }
+            let driver = LearnGateDriver(session: session, speech: speech, gateOff: gateOff)
+            gate = driver
+            if pages.indices.contains(current) { show(pages[current], with: driver) } else { speech?.stop() }
+        }
+        .onDisappear { gate?.detach() }
+    }
+
+    /// The phone layout (and iPad before SK-112): one column in the paper frame, the arrow under it.
+    private func phoneBody(pages: [Page], current: Int) -> some View {
         PaperFrame {
             VStack(alignment: .leading, spacing: LessonMetrics.gap) {
                 ExplorerStepHeader(session: session, backLabel: Text("lesson.back"), onBack: onBack)
@@ -84,20 +109,6 @@ struct ExplorerLearnStep: View {
                 Task { @MainActor in swipe(direction, pages: pages) }
             })
         }
-        .onAppear {
-            // The page that opens reads itself here, after the gate is set (LessonPlayerView
-            // leaves Học's opening voice to this step, SK-070). Showing again: not read again;
-            // `attach` keeps the page waiting for its voice still playing, or opens it (tester
-            // 25/11 #5: an end missed while away must not hold it for good).
-            if let gate {
-                gate.attach()
-                return
-            }
-            let driver = LearnGateDriver(session: session, speech: speech, gateOff: gateOff)
-            gate = driver
-            if pages.indices.contains(current) { show(pages[current], with: driver) } else { speech?.stop() }
-        }
-        .onDisappear { gate?.detach() }
         .safeAreaInset(edge: .bottom, spacing: 0) {
             BottomBar {
                 HStack(spacing: Tokens.Space.s12) {
@@ -106,21 +117,174 @@ struct ExplorerLearnStep: View {
                         PaperIconButton(.arrowBack, accessibilityLabel: Text("lesson.learn.prev_page")) { turn(to: current - 1, pages: pages) }
                             .accessibilityIdentifier("lesson.learn.prev")
                     }
-                    if current < pages.count - 1 {
-                        ExplorerNextButton(label: "lesson.learn.next_page", held: held, listening: listening) {
-                            forwardOrHold { turn(to: current + 1, pages: pages) }
-                        }
-                        .modifier(HeldShake(trigger: heldTaps, reduced: reduced))
-                    } else if session.learnComplete {
-                        // A lesson without "Từ mới" ends on a group page: that arrow waits too.
-                        ExplorerNextButton(label: !session.hasPlay ? "lesson.explorer.play.next" : "lesson.explorer.learn.next", held: held, listening: listening) {
-                            forwardOrHold(session.advance)
-                        }
-                        .modifier(HeldShake(trigger: heldTaps, reduced: reduced))
-                    }
+                    nextButton(pages: pages, current: current)
                 }
             }
         }
+    }
+
+    /// The arrow forward: the next page, or (on the last page, once Học is complete) Chơi or the
+    /// quiz. Both wait for the page's voice (SK-070).
+    @ViewBuilder private func nextButton(pages: [Page], current: Int) -> some View {
+        if current < pages.count - 1 {
+            ExplorerNextButton(label: "lesson.learn.next_page", held: held, listening: listening) {
+                forwardOrHold { turn(to: current + 1, pages: pages) }
+            }
+            .modifier(HeldShake(trigger: heldTaps, reduced: reduced))
+        } else if session.learnComplete {
+            // A lesson without "Từ mới" ends on a group page: that arrow waits too.
+            ExplorerNextButton(label: !session.hasPlay ? "lesson.explorer.play.next" : "lesson.explorer.learn.next", held: held, listening: listening) {
+                forwardOrHold(session.advance)
+            }
+            .modifier(HeldShake(trigger: heldTaps, reduced: reduced))
+        }
+    }
+
+    // MARK: iPad (SK-112 B, canvas `iPad-Learn-Portrait`, `iPad-Learn-Landscape`)
+
+    /// Two zones: the companion with the page's sentence (and, in landscape, "Bé có biết?" and the
+    /// page turning) | the picture with the arrow at its bottom right. Portrait: the sentence as a
+    /// strip on top, "Bé có biết?" under the picture as on the phone (designer quyết định 1), the
+    /// page turning left of the arrow. Turning the iPad keeps the page, its gate and its voice.
+    private func ipadBody(_ zones: LayoutMetrics.IPadZones, pages: [Page], current: Int) -> some View {
+        let landscape = zones == .landscape
+        let shown = pages.indices.contains(current) ? pages[current] : nil
+        let nav = IPadPageNav(colors: pages.map(\.color), current: current) { turn(to: current - 1, pages: pages) }
+        return IPadStepScreen {
+            VStack(alignment: .leading, spacing: Tokens.Layout.Ipad.headerGap) {
+                ExplorerStepHeader(session: session, backLabel: Text("lesson.back"), onBack: onBack,
+                                   title: session.isExplorer ? nil : mode.name(session.lesson.title))
+                    .reveal(order: 0)
+                IPadZonesStack(zones: zones) {
+                    if let shown {
+                        ipadLead(shown, zones: zones)
+                            .id(current)
+                            .transition(transition)
+                    }
+                    if landscape {
+                        Spacer(minLength: 0)
+                        nav
+                    }
+                } content: {
+                    if let shown {
+                        ipadContent(shown, zones: zones)
+                            .id(current)
+                            .transition(transition)
+                            .frame(maxHeight: .infinity, alignment: .top)
+                    }
+                    IPadPrimarySlot {
+                        if !landscape { nav }
+                    } button: {
+                        nextButton(pages: pages, current: current)
+                    }
+                }
+            }
+            .contentShape(Rectangle())
+            .simultaneousGesture(DragGesture(minimumDistance: Tokens.Space.s20 * 2).onEnded { drag in
+                guard let direction = Self.swipeDirection(drag.translation) else { return }
+                Task { @MainActor in swipe(direction, pages: pages) }
+            })
+        }
+    }
+
+    /// Whether a group page shows its "Bé có biết?" note (Explorer always; Discoverer per the rules).
+    private func showsFact(_ group: ExploreGroup) -> Bool {
+        group.fact != nil && (session.isExplorer || session.showsLearnFact)
+    }
+
+    private func factNote(_ fact: Spoken) -> some View {
+        LearnFactNote(
+            fact: fact, mode: mode, showsSecond: session.isExplorer && session.showsSecondLanguage,
+            cornerRadius: session.isExplorer ? Tokens.Radius.bubble : Tokens.Radius.discoverer
+        )
+        .padding(.top, Tokens.Space.s4)
+    }
+
+    @ViewBuilder private func ipadLead(_ page: Page, zones: LayoutMetrics.IPadZones) -> some View {
+        switch page {
+        case .group(let group):
+            VStack(alignment: .leading, spacing: IPadMetrics.blockGap) {
+                IPadLeadSpeech(
+                    zones: zones, lines: [group.sentence], mode: mode,
+                    showsSecond: session.isExplorer && session.showsSecondLanguage,
+                    listen: session.explorerGroupUtterance(group)
+                )
+                if zones == .landscape, showsFact(group), let fact = group.fact {
+                    factNote(fact)
+                }
+            }
+        case .words:
+            IPadLeadSpeech(zones: zones, appLine: "lesson.explorer.learn.words_intro", mode: mode, showsSecond: false)
+        }
+    }
+
+    @ViewBuilder private func ipadContent(_ page: Page, zones: LayoutMetrics.IPadZones) -> some View {
+        switch page {
+        case .group(let group):
+            VStack(alignment: .leading, spacing: IPadMetrics.blockGap) {
+                pagePicture(
+                    group, name: session.isExplorer ? mode.name(group.label) : mode.sentence(group.label),
+                    maxHeight: zones == .landscape ? Tokens.Layout.Ipad.learnPictureMaxHeightLandscape : Tokens.Layout.Ipad.learnPictureMaxHeightPortrait
+                )
+                // The picture is a picture, not a control: the VI chip above stays tappable.
+                .allowsHitTesting(false)
+                if zones == .portrait, showsFact(group), let fact = group.fact {
+                    factNote(fact)
+                }
+            }
+            .accessibilityElement(children: .contain)
+            .accessibilityIdentifier("lesson.learn.group.\(group.key)")
+        case .words(let list):
+            ipadWords(list)
+        }
+    }
+
+    /// "Từ mới" on iPad: the words in two columns of rows (`layout.ipad.grid.word_rows`), each its
+    /// picture, the English word, the Vietnamese meaning (not in English mode) and a speaker mark;
+    /// the whole row says the word.
+    private func ipadWords(_ list: WordList) -> some View {
+        let terms = list.termKeys.compactMap { key in session.lesson.vocab.first { $0.key == key } }
+        let grid = Tokens.Layout.Ipad.Grid.wordRows
+        let picture = grid.cellHeight - 2 * Tokens.Space.s14
+        return LazyVGrid(
+            columns: Array(repeating: GridItem(.flexible(), spacing: grid.columnGap, alignment: .top), count: grid.columns),
+            alignment: .leading, spacing: grid.rowGap
+        ) {
+            ForEach(terms, id: \.key) { term in
+                let say = session.utterance("word.\(term.key)", term.term)
+                HStack(spacing: Tokens.Space.s8) {
+                    Button {
+                        speech?.play(say)
+                    } label: {
+                        HStack(spacing: Tokens.Space.s16) {
+                            ContentPicture(image: term.image, color: nil, size: picture, box: .fillWidth)
+                                .frame(width: picture, height: picture)
+                                .clipShape(RoundedRectangle(cornerRadius: max(radius - Tokens.Space.s6, Tokens.Space.s6), style: .continuous))
+                            VStack(alignment: .leading, spacing: Tokens.Space.s2) {
+                                WordFitText(term.term.en.uppercased(), style: Tokens.Typography.titleS, width: nil, fixedBox: false, alignment: .leading)
+                                if mode != .enFirst {
+                                    Text(verbatim: term.term.vi)
+                                        .typography(Tokens.Typography.bodyStrong)
+                                        .foregroundStyle(Tokens.Role.textSecondary)
+                                }
+                            }
+                            .frame(maxWidth: .infinity, alignment: .leading)
+                            PaperIconView(.speaker, size: PaperMetrics.headerChipIcon, color: Tokens.Role.textPrimary)
+                                .accessibilityHidden(true)
+                        }
+                        .padding(EdgeInsets(top: Tokens.Space.s14, leading: Tokens.Space.s14, bottom: Tokens.Space.s14, trailing: Tokens.Space.s16))
+                        .frame(maxWidth: .infinity, minHeight: grid.cellHeight)
+                        .paperSurface(Tokens.Role.surfacePaper, shadow: Tokens.Shadow.paper2, cornerRadius: radius)
+                    }
+                    .buttonStyle(.paperPress)
+                    .accessibilityLabel(Text(verbatim: mode == .enFirst ? term.term.en : "\(term.term.en), \(term.term.vi)"))
+                    .accessibilityAddTraits(.startsMediaSession)
+                    .accessibilityIdentifier("lesson.word_list.\(term.key)")
+                    SecondVoiceButton(say)
+                }
+            }
+        }
+        .padding(.trailing, metrics.gridTrailingInset)
     }
 
     private var transition: AnyTransition {
@@ -225,9 +389,10 @@ struct ExplorerLearnStep: View {
 
     /// The page's picture on a piece of the group's colour, the group's name on a cut tag.
     /// `fixedHeight`: the least picture of a page that scrolls (SK-076), else it takes the room.
-    private func pagePicture(_ group: ExploreGroup, name: String, fixedHeight: CGFloat? = nil) -> some View {
-        GeometryReader { proxy in
-            let height = min(max(proxy.size.height, PictureBookMetrics.pagePictureMin), metrics.illustration(pictureMax))
+    private func pagePicture(_ group: ExploreGroup, name: String, fixedHeight: CGFloat? = nil, maxHeight: CGFloat? = nil) -> some View {
+        let most = maxHeight ?? metrics.illustration(pictureMax)
+        return GeometryReader { proxy in
+            let height = min(max(proxy.size.height, PictureBookMetrics.pagePictureMin), most)
             ContentPicture(image: group.image, color: nil, size: height - 2 * Tokens.Space.s8, box: .fillWidth)
                 .clipShape(RoundedRectangle(cornerRadius: radius - Tokens.Space.s8, style: .continuous))
                 .padding(Tokens.Space.s8)
@@ -244,7 +409,7 @@ struct ExplorerLearnStep: View {
                         .accessibilityAddTraits(.isHeader)
                 }
         }
-        .frame(minHeight: fixedHeight ?? PictureBookMetrics.pagePictureMin, maxHeight: fixedHeight ?? metrics.illustration(pictureMax))
+        .frame(minHeight: fixedHeight ?? PictureBookMetrics.pagePictureMin, maxHeight: fixedHeight ?? most)
     }
 
     private var radius: CGFloat { session.isExplorer ? Tokens.Radius.explorer : Tokens.Radius.discoverer }

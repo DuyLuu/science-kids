@@ -21,6 +21,14 @@ struct RewardStep: View {
     private var mode: LanguageMode { session.languageMode }
 
     var body: some View {
+        if let zones = metrics.ipadZones {
+            ipadBody(zones)
+        } else {
+            phoneBody
+        }
+    }
+
+    private var phoneBody: some View {
         PaperFrame(scrolls: true) {
             content
                 // Behind the words, across the whole screen width (canvas z-index 0).
@@ -42,6 +50,90 @@ struct RewardStep: View {
             }
             .reveal(order: 9)
         }
+    }
+
+    // MARK: iPad (SK-112 B, canvas `iPad-Reward-Portrait`, `iPad-Reward-Landscape`)
+
+    /// Landscape: the words column (mascot, praise, the lesson, stars; the numbers and the buttons
+    /// at its foot) | the new card in the middle of the content. Portrait: mascot and praise as a
+    /// strip on top, the card, then the numbers and the buttons. Confetti across the whole width.
+    private func ipadBody(_ zones: LayoutMetrics.IPadZones) -> some View {
+        let landscape = zones == .landscape
+        return IPadStepScreen(topExtra: IPadMetrics.rewardTopExtra) {
+            IPadZonesStack(
+                zones: zones, leadWidth: IPadMetrics.rewardLeadWidth(explorer: false),
+                gap: landscape ? IPadMetrics.rewardZoneGap(explorer: false) : nil
+            ) {
+                ipadPraise(zones)
+                if landscape {
+                    Spacer(minLength: 0)
+                    stats.reveal(order: 6)
+                    ipadButtons
+                }
+            } content: {
+                if let collectible = session.lesson.reward.collectible {
+                    let size = IPadMetrics.rewardCard(zones)
+                    card(collectible, pictureHeight: size.picture)
+                        .frame(width: min(size.width, metrics.ipadContentWidth))
+                        .rotationEffect(Tokens.Shape.tiltTag)
+                        .frame(maxWidth: .infinity, maxHeight: .infinity)
+                        .reveal(order: 7)
+                } else {
+                    Spacer(minLength: 0)
+                }
+                if !landscape {
+                    stats.reveal(order: 6)
+                    ipadButtons
+                }
+            }
+        }
+        .background(alignment: .top) {
+            Confetti()
+                .frame(width: metrics.containerWidth, height: LessonMetrics.confettiHeight * 1.5)
+                .ignoresSafeArea()
+                .allowsHitTesting(false)
+        }
+    }
+
+    private func ipadPraise(_ zones: LayoutMetrics.IPadZones) -> some View {
+        let landscape = zones == .landscape
+        let layout = landscape
+            ? AnyLayout(VStackLayout(alignment: .leading, spacing: Tokens.Space.s16))
+            : AnyLayout(HStackLayout(alignment: .center, spacing: Tokens.Space.s20))
+        let side = IPadMetrics.rewardMascot(zones, explorer: false)
+        return layout {
+            Image(ExplorerMood.happy.imageName, bundle: .main)
+                .resizable()
+                .scaledToFit()
+                .frame(width: side, height: side)
+                .paperDropShadow(Tokens.Shadow.dropTag)
+                .accessibilityHidden(true)
+            VStack(alignment: .leading, spacing: Tokens.Space.s8) {
+                Text("lesson.reward.praise")
+                    .typography(Tokens.Typography.titleXl)
+                    .foregroundStyle(Tokens.Role.textAccent)
+                    .accessibilityAddTraits(.isHeader)
+                    .accessibilityIdentifier("lesson.reward.title")
+                    .reveal(order: 1)
+                Text(verbatim: mode.name(session.lesson.title))
+                    .typography(Tokens.Typography.bodyStrong)
+                    .foregroundStyle(Tokens.Role.textSecondary)
+                    .fixedSize(horizontal: false, vertical: true)
+                stars
+            }
+        }
+    }
+
+    /// "Xem bộ thẻ" (the cards icon) on the left, the arrow home (`200`) at the bottom right.
+    private var ipadButtons: some View {
+        IPadPrimarySlot {
+            PaperIconButton(.cards, accessibilityLabel: Text("lesson.reward.cards"), action: onShowCards)
+                .accessibilityIdentifier("lesson.reward.cards")
+        } button: {
+            ArrowButton(label: "lesson.reward.home", action: onClose)
+                .accessibilityIdentifier("lesson.reward.home")
+        }
+        .reveal(order: 9)
     }
 
     private var content: some View {
@@ -118,11 +210,12 @@ struct RewardStep: View {
 
     /// The new card: "Thẻ mới" on a cut tag, the picture filling the card, the name, the fact
     /// (one sentence) and the speaker that says both.
-    private func card(_ collectible: Collectible) -> some View {
+    private func card(_ collectible: Collectible, pictureHeight: CGFloat? = nil) -> some View {
         let say = session.utterance("reward.card", collectible.name, collectible.fact)
+        let picture = pictureHeight ?? metrics.illustration(RewardMetrics.picture)
         return VStack(alignment: .leading, spacing: Tokens.Space.s10) {
-            ContentPicture(image: collectible.image, color: Tokens.Palette.giDong, size: metrics.illustration(RewardMetrics.picture), box: .fillWidth)
-                .frame(height: metrics.illustration(RewardMetrics.picture))
+            ContentPicture(image: collectible.image, color: Tokens.Palette.giDong, size: picture, box: .fillWidth)
+                .frame(height: picture)
                 .clipShape(RoundedRectangle(cornerRadius: Tokens.Radius.discoverer, style: .continuous))
             HStack(alignment: .center, spacing: Tokens.Space.s10) {
                 VStack(alignment: .leading, spacing: Tokens.Space.s4) {

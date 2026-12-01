@@ -21,6 +21,14 @@ struct ExplorerRewardStep: View {
     private var mode: LanguageMode { session.languageMode }
 
     var body: some View {
+        if let zones = metrics.ipadZones {
+            ipadBody(zones)
+        } else {
+            phoneBody
+        }
+    }
+
+    private var phoneBody: some View {
         PaperFrame(scrolls: true) {
             content
                 .background(alignment: .top) {
@@ -36,6 +44,63 @@ struct ExplorerRewardStep: View {
                     .accessibilityIdentifier("lesson.reward.home")
             }
             .reveal(order: 7)
+        }
+    }
+
+    // MARK: iPad (SK-112 B, canvas `iPad-Reward-*`, age Explorer)
+
+    /// Landscape: close, then the mascot, "Great job!" and the stars in the words column | the
+    /// sticker (`400`) in the middle of the content, the arrow home at its bottom right. Portrait:
+    /// mascot, praise and stars as a strip on top, the sticker (`440`), the arrow.
+    private func ipadBody(_ zones: LayoutMetrics.IPadZones) -> some View {
+        let landscape = zones == .landscape
+        let side = IPadMetrics.rewardMascot(zones, explorer: true)
+        let praiseLayout = landscape
+            ? AnyLayout(VStackLayout(alignment: .leading, spacing: Tokens.Space.s16))
+            : AnyLayout(HStackLayout(alignment: .center, spacing: Tokens.Space.s24))
+        return IPadStepScreen {
+            VStack(alignment: .leading, spacing: Tokens.Layout.Ipad.headerGap) {
+                PaperIconButton(.close, accessibilityLabel: Text("lesson.reward.close"), action: onClose)
+                    .accessibilityIdentifier("lesson.back")
+                IPadZonesStack(zones: zones, leadWidth: IPadMetrics.rewardLeadWidth(explorer: true)) {
+                    praiseLayout {
+                        Image(ExplorerMood.happy.imageName, bundle: .main)
+                            .resizable()
+                            .scaledToFit()
+                            .frame(width: side, height: side)
+                            .paperDropShadow(Tokens.Shadow.dropTag)
+                            .accessibilityHidden(true)
+                        VStack(alignment: .leading, spacing: Tokens.Space.s10) {
+                            Text("lesson.explorer.reward.title")
+                                .typography(Tokens.Typography.titleXl)
+                                .foregroundStyle(Tokens.Role.textAccent)
+                                .accessibilityAddTraits(.isHeader)
+                                .accessibilityIdentifier("lesson.reward.title")
+                                .reveal(order: 1)
+                            stars
+                        }
+                    }
+                } content: {
+                    if let collectible = session.lesson.reward.collectible {
+                        sticker(collectible, size: IPadMetrics.sticker(zones))
+                            .frame(maxWidth: .infinity, maxHeight: .infinity)
+                            .reveal(order: 2)
+                    } else {
+                        Spacer(minLength: 0)
+                    }
+                    IPadPrimarySlot {
+                        ExplorerNextButton(label: "lesson.reward.home", action: onClose)
+                            .accessibilityIdentifier("lesson.reward.home")
+                    }
+                    .reveal(order: 7)
+                }
+            }
+        }
+        .background(alignment: .top) {
+            Confetti()
+                .frame(width: metrics.containerWidth, height: LessonMetrics.confettiHeight * 1.5)
+                .ignoresSafeArea()
+                .allowsHitTesting(false)
         }
     }
 
@@ -64,16 +129,17 @@ struct ExplorerRewardStep: View {
 
     /// The sticker on its paper disc, tilted, with the vàng hoè offset ring; a tap sticks it in
     /// (the đỏ son seal) and the mascot says its name again.
-    private func sticker(_ collectible: Collectible) -> some View {
-        VStack(spacing: Tokens.Space.s10) {
+    private func sticker(_ collectible: Collectible, size: CGFloat = ExplorerMetrics.sticker) -> some View {
+        let art = size * ExplorerMetrics.stickerArt / ExplorerMetrics.sticker
+        return VStack(spacing: Tokens.Space.s10) {
             Button {
                 stuck = true
                 speech?.play(session.utterance("reward.card", collectible.name))
             } label: {
-                ContentPicture(image: collectible.image, color: nil, size: ExplorerMetrics.stickerArt)
-                    .frame(width: ExplorerMetrics.stickerArt, height: ExplorerMetrics.stickerArt)
+                ContentPicture(image: collectible.image, color: nil, size: art)
+                    .frame(width: art, height: art)
                     .clipShape(Circle())
-                    .frame(width: ExplorerMetrics.sticker, height: ExplorerMetrics.sticker)
+                    .frame(width: size, height: size)
                     .paperSurface(Tokens.Role.surfacePaper, shadow: Tokens.Shadow.offsetAccent, in: Circle())
                     .overlay(alignment: .topTrailing) {
                         if stuck {

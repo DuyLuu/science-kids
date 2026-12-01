@@ -144,7 +144,7 @@ Lưu ý khi viết code quanh `Tokens`: trong `extension Tokens…`, tên `Shape
 
 ## Số token theo nhóm
 
-Tổng **179 lá**.
+Tổng **179 lá** ngày 28/10; script đếm **218 lá** ngày 01/12 sau khi thêm `layout.ipad` (34 lá). Các nhóm khác trong bảng chưa đếm lại.
 
 | Nhóm | Số lá | Nội dung |
 | --- | --- | --- |
@@ -163,7 +163,7 @@ Tổng **179 lá**.
 | motion.preset | 12 | 11 preset chung + turn của Thưởng |
 | motion.stagger | 3 | độ trễ lượt hiện |
 | motion.rules | 5 | luật motion |
-| layout | 28 | bố cục phone và iPad |
+| layout | 62 | bố cục phone, iPad cũ (khung 600) và `layout.ipad` (34 lá, SK-112) |
 
 ## Bảng đối chiếu token ↔ canvas
 
@@ -350,6 +350,8 @@ Mỗi lá một dòng. "File canvas" là một file đại diện, "dòng" là d
 | `layout.tray.height_regular` | `160` | Discoverer-Play-iPad.dc.html | mâm `height: 160px`, dòng 112 | 1/21 |
 | `layout.tray.slot_compact` | `70` | Discoverer-Play.dc.html | chỗ trong mâm `width: 70px; height: 70px`, dòng 116 | 1/21 |
 | `layout.tray.slot_regular` | `96` | Discoverer-Play-iPad.dc.html | chỗ trong mâm `width: 96px; height: 96px`, dòng 120 | 1/21 |
+
+**`layout.ipad` (SK-112, designer 01/12).** Nguồn: 28 board `design/play-ui/project/iPad-*-{Portrait,Landscape}.dc.html` (sinh bằng `design/play-ui/ipad-gen/`, hằng trong `common.py` trùng token) và note `ipad112Rules` cùng các note `ipad112*` cạnh từng cặp board trong `canvas.json`. Thay quy tắc khung giấy 600 (`paper_frame_*`, `home_sidebar_*`, `grid.*.regular`, `tray.*_regular`); các token cũ giữ tới khi app bỏ khung 600. Sau khi sửa phải chạy `npm run export:swift` (ios-dev, vì `Tokens.swift` nằm trong `apps/ios`).
 ## Màu không thành token
 
 `cat design/play-ui/project/Discoverer-*.dc.html | grep -oiE '#[0-9a-f]{6}\b' | tr a-f A-F | sort -u` cho **44 mã**: **19 mã** là `color.palette` (thêm `#3F7A33` lá tre ngày 29/10), **25 mã** dưới đây không thành token. Cả 25 chỉ nằm trong hình minh hoạ SVG (`fill` của mảnh giấy), trừ `#D3C29C` có thêm một lần làm nền ở Bộ thẻ. Hình minh hoạ được dùng "màu tự nhiên dịu gần bảng" (designer.md) và sẽ nướng thành WebP, nên app không cần các màu này.

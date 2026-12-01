@@ -286,6 +286,70 @@ final class SK047FlowUITests: XCTestCase {
         }
     }
 
+    /// SK-112 B on iPad: an Explorer lesson (`/08`, with the myth card) through Học, Tổng kết and
+    /// Thưởng, each in portrait and landscape (`SK_SHOT_DIR`: `sk112-x-*`). Checks the words zone
+    /// and the content zone, and Tổng kết as an open book in landscape.
+    func testSK112ExplorerLearnRecapRewardOnIPad() throws {
+        try XCTSkipUnless(UIDevice.current.userInterfaceIdiom == .pad, "iPad layouts only")
+        XCUIDevice.shared.orientation = .portrait
+        defer { XCUIDevice.shared.orientation = .portrait }
+        let lesson = try pack.lesson("oc-bach-tuoc-va-con-vat-bien")
+        let app = launch(openLesson: lesson.id, reset: true)
+        open(lesson, in: app)
+        for item in lesson.warmup {
+            answerRight(item, in: app)
+            tapNext(app)
+        }
+        func bothWays(_ name: String, check: () -> Void = {}) {
+            check()
+            shot(app, "sk112-x-\(name)-portrait")
+            XCUIDevice.shared.orientation = .landscapeLeft
+            sleep(1)
+            check()
+            shot(app, "sk112-x-\(name)-landscape")
+            XCUIDevice.shared.orientation = .portrait
+            sleep(1)
+        }
+        XCTAssertTrue(element(app, "lesson.learn.page").waitForExistence(timeout: 10), "Học did not open; \(screenNow(app))")
+        XCTAssertTrue(app.buttons["lesson.explorer.bubble"].firstMatch.exists, "the page's sentence in the bubble")
+        bothWays("learn") { IPadZoneCheck.check(app, lead: "lesson.explorer.bubble", button: "lesson.explorer.next", "Explorer Học") }
+        let words = app.descendants(matching: .any).matching(NSPredicate(format: "identifier BEGINSWITH %@", "lesson.word_list."))
+        var turns = 0
+        while !words.firstMatch.exists, turns < 10 {
+            app.buttons["lesson.explorer.next"].firstMatch.tap()
+            turns += 1
+            _ = words.firstMatch.waitForExistence(timeout: 2)
+        }
+        if words.firstMatch.exists { bothWays("learn-words") { IPadZoneCheck.check(app, lead: "ipad.lead.line", button: "lesson.explorer.next", "Explorer Từ mới") } }
+        while element(app, "lesson.learn.page").waitForExistence(timeout: 2), turns < 14 {
+            app.buttons["lesson.explorer.next"].firstMatch.tap()
+            turns += 1
+        }
+        if !lesson.sortCards.isEmpty {
+            XCTAssertTrue(element(app, "lesson.play.message").waitForExistence(timeout: 10), "Chơi did not open; \(screenNow(app))")
+            PlayDrag.sortAll(app, lesson.sortCards, slug: lesson.slug)
+        }
+        for item in lesson.quiz {
+            answerRight(item, in: app)
+            tapNext(app)
+        }
+        XCTAssertTrue(element(app, "lesson.recap.key_point.1").waitForExistence(timeout: 10), "Tổng kết; \(screenNow(app))")
+        bothWays("recap") {
+            let window = app.windows.firstMatch.frame
+            if window.width > window.height {
+                XCTAssertTrue(element(app, "lesson.recap.objective").waitForExistence(timeout: 5), "landscape: both sheets")
+                XCTAssertLessThan(element(app, "lesson.recap.key_point.1").frame.maxX, window.midX)
+                XCTAssertGreaterThan(element(app, "lesson.recap.objective").frame.minX, window.midX)
+            }
+        }
+        app.buttons["lesson.recap.next"].firstMatch.tap()
+        XCTAssertTrue(element(app, "lesson.recap.objective").waitForExistence(timeout: 5), "page 2")
+        shot(app, "sk112-x-recap-page2-portrait")
+        app.buttons["lesson.recap.to_reward"].firstMatch.tap()
+        XCTAssertTrue(element(app, "lesson.reward.stars").waitForExistence(timeout: 15), "Thưởng")
+        bothWays("reward") { IPadZoneCheck.check(app, lead: "lesson.reward.title", button: "lesson.reward.home", "Explorer Thưởng") }
+    }
+
     /// One lesson of every other Discoverer topic: the shuffle, the hint and Tổng kết run on the
     /// content of this wave (the four topics not used by the tests above). SK-062: Ăn uống lành
     /// mạnh (`thuc-an-cho-ta-nhung-gi`) left the syllabus, its content archived: not played.

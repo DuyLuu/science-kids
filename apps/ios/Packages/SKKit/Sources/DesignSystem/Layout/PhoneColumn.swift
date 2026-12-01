@@ -25,7 +25,7 @@ private struct PhoneColumn: ViewModifier {
             .environment(\.horizontalSizeClass, column == nil ? sizeClass : .compact)
             .environment(
                 \.layoutMetrics,
-                column.map { LayoutMetrics(widthClass: .compact, containerWidth: $0, ageGroup: metrics.ageGroup) } ?? metrics
+                column.map { LayoutMetrics(widthClass: .compact, containerWidth: $0, containerHeight: metrics.containerHeight, ageGroup: metrics.ageGroup) } ?? metrics
             )
             .frame(width: column)
             .frame(maxWidth: .infinity, maxHeight: .infinity)

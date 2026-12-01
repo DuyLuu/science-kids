@@ -189,7 +189,7 @@ private struct PresentationLook: ViewModifier {
             content
                 .environment(\.ageGroup, .explorer)
                 .transformEnvironment(\.layoutMetrics) { metrics in
-                    metrics = LayoutMetrics(widthClass: metrics.widthClass, containerWidth: metrics.containerWidth, ageGroup: .explorer)
+                    metrics = metrics.with(ageGroup: .explorer)
                 }
         }
     }

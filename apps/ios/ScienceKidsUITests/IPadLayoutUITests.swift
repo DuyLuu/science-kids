@@ -124,6 +124,58 @@ final class IPadLayoutUITests: XCTestCase {
         }
     }
 
+    /// SK-112 B: on iPad, the words zone and the content zone (`IPadZoneCheck`); on iPhone the
+    /// phone layout (the anchor across the phone).
+    private func checkZones(_ app: XCUIApplication, anchor: String, lead: String, button: String, _ screen: String,
+                            buttonInLeadWhenLandscape: Bool = false, file: StaticString = #filePath, line: UInt = #line) {
+        guard isPad else {
+            checkPaperFrame(app, anchor: anchor, screen, file: file, line: line)
+            return
+        }
+        IPadZoneCheck.check(app, lead: lead, button: button, screen, buttonInLeadWhenLandscape: buttonInLeadWhenLandscape, file: file, line: line)
+    }
+
+    /// SK-112 B (quyết định 5): Tổng kết on iPad. Landscape: the two pages open as a book, the key
+    /// points on the left sheet, the objective on the right one, one arrow to the reward.
+    /// Portrait: page 1 with the key points in three columns.
+    private func checkRecap(_ app: XCUIApplication, file: StaticString = #filePath, line: UInt = #line) {
+        guard isPad else {
+            checkPaperFrame(app, anchor: "lesson.recap.key_point.1", "Tổng kết", file: file, line: line)
+            return
+        }
+        let window = app.windows.firstMatch.frame
+        let first = element(app, "lesson.recap.key_point.1")
+        let second = element(app, "lesson.recap.key_point.2")
+        XCTAssertTrue(first.waitForExistence(timeout: 5), "Tổng kết: no key point 1", file: file, line: line)
+        if window.width > window.height {
+            let objective = element(app, "lesson.recap.objective")
+            XCTAssertTrue(objective.waitForExistence(timeout: 5), "landscape: the objective is on the right sheet", file: file, line: line)
+            XCTAssertLessThan(first.frame.maxX, window.midX, "landscape: key points on the left sheet \(first.frame)", file: file, line: line)
+            XCTAssertGreaterThan(objective.frame.minX, window.midX, "landscape: objective on the right sheet \(objective.frame)", file: file, line: line)
+            XCTAssertTrue(app.buttons["lesson.recap.to_reward"].exists, "landscape: one arrow to the reward", file: file, line: line)
+            XCTAssertFalse(app.buttons["lesson.recap.next"].exists, "landscape: no second page", file: file, line: line)
+            print("SK-112 recap landscape: key point 1 \(first.frame), objective \(objective.frame)")
+        } else {
+            XCTAssertTrue(second.exists)
+            XCTAssertEqual(first.frame.minY, second.frame.minY, accuracy: 2, "portrait: key points side by side", file: file, line: line)
+            XCTAssertGreaterThan(second.frame.minX, first.frame.maxX, "portrait: three columns", file: file, line: line)
+            print("SK-112 recap portrait: key point 1 \(first.frame), key point 2 \(second.frame)")
+        }
+    }
+
+    /// Checks then shoots the screen in portrait and, on iPad, in landscape too (back to portrait).
+    private func checkBothWays(_ name: String, _ check: () -> Void) throws {
+        check()
+        try shot(name)
+        guard isPad else { return }
+        XCUIDevice.shared.orientation = .landscapeLeft
+        sleep(1)
+        check()
+        try shot(name)
+        XCUIDevice.shared.orientation = .portrait
+        sleep(1)
+    }
+
     // MARK: - Acceptance
 
     /// Trang chủ: the sidebar with the four tabs and the journey in regular width, the bottom strip
@@ -160,8 +212,7 @@ final class IPadLayoutUITests: XCTestCase {
         XCTAssertTrue(app.staticTexts["home.greeting"].waitForExistence(timeout: 5))
 
         try toLearn(app, shots: true)
-        checkPaperFrame(app, anchor: "lesson.learn.sentence", "Học")
-        try shotBothWays("09-learn")
+        try checkBothWays("09-learn") { checkZones(app, anchor: "lesson.learn.sentence", lead: "lesson.learn.sentence", button: "lesson.explorer.next", "Học") }
         // SK-043: "Từ mới" is the last page of the picture book.
         let words = app.descendants(matching: .any).matching(NSPredicate(format: "identifier BEGINSWITH %@", "lesson.word_list."))
         for _ in 0..<fixture.exploreGroups.count where !words.firstMatch.exists {
@@ -172,7 +223,7 @@ final class IPadLayoutUITests: XCTestCase {
         for word in words.allElementsBoundByIndex {
             XCTAssertGreaterThanOrEqual(word.frame.height, 55.5, "Từ mới \(word.identifier) raised to 56")
         }
-        try shotBothWays("09-learn-words")
+        try checkBothWays("09-learn-words") { checkZones(app, anchor: words.firstMatch.identifier, lead: "ipad.lead.line", button: "lesson.explorer.next", "Từ mới") }
         // SK-078: no Chơi in the sample lesson; the baskets' shelf on iPad is SK-071's (`SK071SortUITests`).
         toQuiz(app)
         checkPaperFrame(app, anchor: "lesson.prompt", "Quiz")
@@ -194,11 +245,18 @@ final class IPadLayoutUITests: XCTestCase {
         tap(app, "lesson.result.next")
         for question in fixture.quiz.dropFirst(2) { answer(question, check: true, in: app) }
         XCTAssertTrue(element(app, "lesson.recap.key_point.1").waitForExistence(timeout: 10), "Tổng kết did not open")
-        checkPaperFrame(app, anchor: "lesson.recap.key_point.1", "Tổng kết")
-        try shotBothWays("12-recap")
-        A2Lesson.throughRecap(app)
-        checkPaperFrame(app, anchor: "lesson.reward.score", "Thưởng")
-        try shotBothWays("13-reward")
+        try checkBothWays("12-recap") { checkRecap(app) }
+        if isPad {
+            // Portrait page 2 ("Nhớ nhé"), then on to the reward.
+            tap(app, "lesson.recap.next")
+            XCTAssertTrue(element(app, "lesson.recap.objective").waitForExistence(timeout: 5))
+            try shot("12-recap-page2")
+            tap(app, "lesson.recap.to_reward")
+            XCTAssertTrue(element(app, "lesson.reward.title").waitForExistence(timeout: 10), "Thưởng did not open")
+        } else {
+            A2Lesson.throughRecap(app)
+        }
+        try checkBothWays("13-reward") { checkZones(app, anchor: "lesson.reward.score", lead: "lesson.reward.title", button: "lesson.reward.home", "Thưởng", buttonInLeadWhenLandscape: true) }
     }
 
     /// Ticket: at the multi choice question with answers picked (question 5 of Ăn uống lành mạnh;
@@ -233,6 +291,50 @@ final class IPadLayoutUITests: XCTestCase {
             checkPaperFrame(app, anchor: "lesson.prompt", "Quiz \(orientation.rawValue)")
         }
         print("rotation: '\(number)' and picks \(picks) kept through landscape left, portrait, landscape right, portrait")
+    }
+
+    /// SK-112 B: turning the iPad on Học keeps the page (page 2), its voice is not played again
+    /// (`-SKAudioProbe`: the page's `learn.explore.<group>` autoplayed once), the zones follow
+    /// the orientation; VoiceOver order: the words zone before the content zone.
+    func testRotationKeepsTheLearnPage() throws {
+        try XCTSkipUnless(isPad, "iPhone is portrait only")
+        try XCTSkipUnless(fixture.exploreGroups.count >= 2, "the sample lesson has two Học pages")
+        let app = XCUIApplication()
+        app.launchArguments = [
+            "-AppleLanguages", "(vi)", "-AppleLocale", "vi_VN", "-SKResetProfile", "YES", "-SKReduceMotion", "YES", "-SKSyncOff", "YES", "-SKAudioProbe", "YES",
+        ] + PlayDrag.noHint + LearnGate.off
+        app.launch()
+        try createProfile(app)
+        try toLearn(app)
+        tap(app, "lesson.explorer.next")
+        let group = fixture.exploreGroups[1]
+        let pageGroup = element(app, "lesson.learn.group.\(group)")
+        XCTAssertTrue(pageGroup.waitForExistence(timeout: 5), "page 2 (\(group)) did not open")
+        let pageBar = element(app, "lesson.learn.page")
+        let pageLabel = pageBar.label
+        let voice = "learn.explore.\(group)"
+        func autoplays() -> Int {
+            let value = element(app, "debug.audio").value as? String ?? ""
+            guard let data = value.data(using: .utf8),
+                  let json = try? JSONSerialization.jsonObject(with: data) as? [String: Any],
+                  let stats = json["stats"] as? [String: Any], let list = stats["autoplayed"] as? [String] else { return -1 }
+            return list.filter { $0 == voice }.count
+        }
+        sleep(1)
+        let before = autoplays()
+        XCTAssertEqual(before, 1, "page 2 played by itself once")
+        for orientation in [UIDeviceOrientation.landscapeLeft, .portrait, .landscapeRight, .portrait] {
+            XCUIDevice.shared.orientation = orientation
+            sleep(1)
+            XCTAssertTrue(pageGroup.exists, "still page 2 after turning to \(orientation.rawValue)")
+            XCTAssertEqual(pageBar.label, pageLabel, "page bar after turning to \(orientation.rawValue)")
+            XCTAssertEqual(autoplays(), before, "the page's voice did not play again after turning to \(orientation.rawValue)")
+            checkZones(app, anchor: "lesson.learn.sentence", lead: "lesson.learn.sentence", button: "lesson.explorer.next", "Học \(orientation.rawValue)")
+            // VoiceOver reads the elements in this order: the words zone comes first.
+            let zones = app.descendants(matching: .any).matching(NSPredicate(format: "identifier BEGINSWITH %@", "ipad.zone.")).allElementsBoundByIndex.map(\.identifier)
+            XCTAssertEqual(zones, ["ipad.zone.lead", "ipad.zone.content"], "zones in reading order")
+        }
+        print("SK-112 learn rotation: '\(pageLabel)', \(voice) autoplayed \(before)× through landscape left, portrait, landscape right, portrait")
     }
 
     /// Every button ≥ 56 × 56 on Trang chủ in both orientations (sidebar rows, chips, journey).

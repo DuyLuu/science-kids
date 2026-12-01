@@ -72,6 +72,12 @@ struct SortStep<Header: View>: View {
     /// SK-089 L6: the flight under way and the last one that landed (each lands exactly once).
     @State private var flightNumber = 0
     @State private var landedFlight = 0
+    /// SK-089 G1: whether the step is on screen. A flight whose timer fires after the step went
+    /// away (the lesson closed, Học opened) lands nowhere: no move is written after leaving.
+    @State private var onScreen = false
+    /// SK-089 G4: the cards already in the baskets when the step opened (back from Học): their
+    /// discs are just there, no `pop`. `nil` until the step appears (then every card in is one).
+    @State private var settledIn: Set<String>?
     /// Cards landed in each basket so far: the basket nods on each (Duy 30/11).
     @State private var landed: [String: Int] = [:]
     /// PM decision 10: the card last lifted, opened or sorted wrong.
@@ -114,6 +120,16 @@ struct SortStep<Header: View>: View {
     }
     private var state: SortState? { session.sortState }
     private var placed: [SortPlacement] { state?.placed ?? [] }
+
+    /// Discs shown without a `pop`: those that flew in, and those already in when the step opened.
+    private var discsWithoutPop: Set<String> {
+        flownIn.union(settledIn ?? Set(placed.map(\.item)))
+    }
+
+    private func appearOnScreen() {
+        onScreen = true
+        if settledIn == nil { settledIn = Set(placed.map(\.item)) }
+    }
     private var done: Bool { state?.done == true }
     private var layout: PlayLayout { PlayLayout.of(ageGroup) }
     private var basketLook: SortBasketLook {
@@ -215,7 +231,9 @@ struct SortStep<Header: View>: View {
                 if session.isExplorer, (drag?.key ?? zoomKey) != nil { focusBounces += 1 }
             }
         }
+        .onDisappear { onScreen = false }
         .onAppear {
+            appearOnScreen()
             #if DEBUG
             if !session.isExplorer, !isDiscoverer {
                 Self.log.debug("baskets for \(session.context.ageGroup, privacy: .public): no screen of its own, the plain one")
@@ -346,7 +364,7 @@ struct SortStep<Header: View>: View {
             SortBasketFace(group: group, name: name, secondName: basketSecondName(group.label), cards: cards, look: look,
                            mouthLit: over, newCard: newCard,
                            reserved: drag.map { $0.landing && $0.overGroup == group.key && $0.launch != nil } == true,
-                           flownIn: flownIn)
+                           flownIn: discsWithoutPop)
                 .background {
                     if over || lit {
                         SortBasketOutline(dip: look.dip, corner: look.corner)
@@ -900,7 +918,7 @@ struct SortStep<Header: View>: View {
         // calls it (seen on iPhone 16: the card stood at the end of its arc, never in), by a
         // timer a little after the flight's end.
         let land = {
-            guard landedFlight < flight else { return }
+            guard onScreen, landedFlight < flight else { return }
             landedFlight = flight
             flownIn.insert(key)
             then()

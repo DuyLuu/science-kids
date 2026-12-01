@@ -85,8 +85,16 @@ struct RecapStep: View {
     @State private var selected = 0
     @ReducedMotion private var reduced
     @Environment(\.speechPlayer) private var speech
-    @Environment(\.layoutMetrics) private var metrics
+    @Environment(\.layoutMetrics) private var screenMetrics
     @Environment(\.dynamicTypeSize) private var dynamicTypeSize
+
+    /// The screen's layout; on iPad (SK-112) the width is the zone the pages are in (a sheet of
+    /// the open book in landscape, the content width in portrait), so the cards and the word
+    /// cells size themselves to it.
+    private var metrics: LayoutMetrics {
+        guard let zones = screenMetrics.ipadZones else { return screenMetrics }
+        return screenMetrics.inZone(width: zones == .landscape ? screenMetrics.ipadRecapSheetInner : screenMetrics.ipadContentWidth)
+    }
 
     init(session: LessonSession, onClose: @escaping () -> Void) {
         self.session = session
@@ -99,6 +107,29 @@ struct RecapStep: View {
     private var radius: CGFloat { isExplorer ? Tokens.Radius.explorer : Tokens.Radius.discoverer }
 
     var body: some View {
+        Group {
+            if let zones = metrics.ipadZones {
+                ipadBody(zones)
+            } else {
+                phoneBody
+            }
+        }
+        // The step opened with the first key point (`autoplayUtterance(for: .recap)`); the rest
+        // follow. iPad landscape (SK-112 quyết định 5): both sheets, the left one first.
+        .onAppear { reading = metrics.ipadZones == .landscape ? session.recapFirstPageReading + session.recapSecondPageReading : session.recapFirstPageReading }
+        .onChange(of: speech?.speaking) { _, now in follow(now) }
+        .onChange(of: metrics.ipadZones) { _, zones in
+            // Turned to portrait on the first page: the reading stops at the end of that page
+            // (the second sheet is now behind the arrow). Nothing restarts.
+            if zones == .portrait, page == 0 {
+                let ids = Set(session.recapFirstPageReading.map(\.id))
+                reading = reading.filter { ids.contains($0.id) }
+            }
+        }
+    }
+
+    /// The phone layout: two pages in the paper frame.
+    private var phoneBody: some View {
         PaperFrame(scrolls: true) {
             VStack(alignment: .leading, spacing: LessonMetrics.gap) {
                 RecapHeader(title: page == 0 ? "lesson.recap.learned_a11y" : "lesson.recap.remember_a11y", steps: session.phases.count, onClose: onClose)
@@ -115,9 +146,164 @@ struct RecapStep: View {
             }
         }
         .safeAreaInset(edge: .bottom, spacing: 0) { bottom }
-        // The step opened with the first key point (`autoplayUtterance(for: .recap)`); the rest follow.
-        .onAppear { reading = session.recapFirstPageReading }
-        .onChange(of: speech?.speaking) { _, now in follow(now) }
+    }
+
+    // MARK: iPad (SK-112 B, canvas `iPad-Recap-Portrait`, `iPad-Recap-Landscape`)
+
+    /// Portrait: the phone's two pages, the key points in three columns. Landscape (designer
+    /// quyết định 5, PM 01/12): the two pages open as a book, "Em đã học" left, "Nhớ nhé" right,
+    /// one arrow to the reward.
+    private func ipadBody(_ zones: LayoutMetrics.IPadZones) -> some View {
+        IPadStepScreen {
+            VStack(alignment: .leading, spacing: Tokens.Layout.Ipad.headerGap) {
+                RecapHeader(title: zones == .landscape || page == 0 ? "lesson.recap.learned_a11y" : "lesson.recap.remember_a11y", steps: session.phases.count, onClose: onClose)
+                    .reveal(order: 0)
+                if zones == .landscape {
+                    HStack(alignment: .top, spacing: Tokens.Layout.Ipad.recapSheetGap) {
+                        ipadSheet(label: "lesson.recap.learned_a11y") {
+                            if isExplorer { ipadExplorerFirstPage(zones) } else { ipadFirstPageRows }
+                        }
+                        ipadSheet(label: "lesson.recap.remember_a11y") {
+                            if isExplorer { explorerSecondPage } else { secondPage }
+                        }
+                    }
+                    .environment(\.layoutMetrics, metrics.inZone(width: metrics.ipadRecapSheetInner))
+                    .frame(maxHeight: .infinity, alignment: .top)
+                } else {
+                    ScrollView(.vertical) {
+                        Group {
+                            if page == 0 {
+                                if isExplorer { ipadExplorerFirstPage(zones) } else { ipadFirstPageColumns }
+                            } else {
+                                if isExplorer { explorerSecondPage } else { secondPage }
+                            }
+                        }
+                        .padding(.top, Tokens.Space.s10)
+                        .id(page)
+                        .transition(transition)
+                    }
+                    .scrollIndicators(.hidden)
+                    .environment(\.layoutMetrics, metrics.inZone(width: metrics.ipadContentWidth))
+                    .frame(maxHeight: .infinity, alignment: .top)
+                }
+                IPadPrimarySlot {
+                    if zones == .portrait {
+                        HStack(spacing: Tokens.Space.s16) {
+                            if page > 0 {
+                                PaperIconButton(.arrowBack, accessibilityLabel: Text("lesson.learn.prev_page")) { turn(to: page - 1) }
+                                    .accessibilityIdentifier("lesson.recap.prev")
+                            }
+                            RecapPageBar(current: page, count: 2)
+                        }
+                    }
+                } button: {
+                    if zones == .portrait, page == 0 {
+                        next(label: "lesson.learn.next_page") { turn(to: 1) }
+                            .accessibilityIdentifier("lesson.recap.next")
+                    } else {
+                        next(label: "lesson.recap.to_reward") {
+                            reading = []
+                            session.advance()
+                        }
+                        .accessibilityIdentifier("lesson.recap.to_reward")
+                    }
+                }
+            }
+        }
+    }
+
+    /// A sheet of the open book: điệp paper lifted on its shadow, `padding 20`, scrolling inside
+    /// when the text is large. VoiceOver reads it as one group named after its page.
+    private func ipadSheet<Content: View>(label: LocalizedStringKey, @ViewBuilder content: () -> Content) -> some View {
+        ScrollView(.vertical) {
+            content()
+                .padding(IPadMetrics.sheetPadding)
+                .frame(maxWidth: .infinity, alignment: .topLeading)
+        }
+        .scrollIndicators(.hidden)
+        .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .top)
+        .paperSurface(Tokens.Role.bgScreen, shadow: Tokens.Shadow.paper2, cornerRadius: Tokens.Radius.tag)
+        .accessibilityElement(children: .contain)
+        .accessibilityLabel(Text(label))
+    }
+
+    /// Landscape left sheet, Discoverer: the key points as rows with a `120` picture.
+    private var ipadFirstPageRows: some View {
+        VStack(alignment: .leading, spacing: Tokens.Space.s14) {
+            ForEach(Array(recap.keyPoints.enumerated()), id: \.offset) { index, point in
+                keyPointCard(index, point, side: IPadMetrics.recapKeyPointPicture)
+                    .reveal(order: 1 + index)
+            }
+        }
+        .padding(.trailing, metrics.gridTrailingInset)
+    }
+
+    /// Portrait page 1, Discoverer: the key points in three columns, the picture (4 : 3) on top.
+    private var ipadFirstPageColumns: some View {
+        HStack(alignment: .top, spacing: Tokens.Space.s14) {
+            ForEach(Array(recap.keyPoints.enumerated()), id: \.offset) { index, point in
+                keyPointColumn(index, point)
+                    .reveal(order: 1 + index)
+            }
+        }
+        .padding(.trailing, metrics.gridTrailingInset)
+    }
+
+    private func keyPointColumn(_ index: Int, _ point: LessonRecap.KeyPoint) -> some View {
+        let say = session.recapKeyPointUtterance(index)
+        let count = CGFloat(max(recap.keyPoints.count, 1))
+        let width = max((metrics.contentWidth - metrics.gridTrailingInset - (count - 1) * Tokens.Space.s14) / count, 0)
+        let picture = max(width - 2 * Tokens.Space.s10, 0) * 3 / 4
+        return VStack(alignment: .leading, spacing: Tokens.Space.s10) {
+            ContentPicture(image: point.image, color: nil, size: picture, box: .fillWidth)
+                .frame(maxWidth: .infinity)
+                .frame(height: picture)
+                .clipShape(RoundedRectangle(cornerRadius: Tokens.Radius.discoverer - Tokens.Space.s2, style: .continuous))
+            HStack(alignment: .top, spacing: Tokens.Space.s8) {
+                Text(verbatim: mode.sentence(point.text))
+                    .typography(Tokens.Typography.itemTitle)
+                    .fixedSize(horizontal: false, vertical: true)
+                    .frame(maxWidth: .infinity, alignment: .leading)
+                    .accessibilityIdentifier("lesson.recap.key_point.\(index + 1)")
+                VStack(spacing: Tokens.Space.s4) {
+                    RecapSpeaker(utterance: say, label: "lesson.listen.key_point", speaking: isReading(say.id))
+                    SecondVoiceButton(say)
+                }
+            }
+            .padding(.horizontal, Tokens.Space.s4)
+        }
+        .padding(EdgeInsets(top: Tokens.Space.s10, leading: Tokens.Space.s10, bottom: Tokens.Space.s12, trailing: Tokens.Space.s10))
+        .frame(width: width, alignment: .topLeading)
+        .modifier(RecapPaper(lifted: isReading(say.id), radius: radius))
+        .accessibilityElement(children: .contain)
+        .accessibilityLabel(Text("lesson.recap.key_point_a11y \(index + 1) \(recap.keyPoints.count)"))
+    }
+
+    /// Explorer page 1 on iPad: the key point being read in the mascot's bubble, the three cards
+    /// in one row (`160` landscape, `236` portrait).
+    private func ipadExplorerFirstPage(_ zones: LayoutMetrics.IPadZones) -> some View {
+        let points = recap.keyPoints
+        let shown = points.indices.contains(selected) ? selected : 0
+        let count = CGFloat(max(points.count, 1))
+        let fit = (metrics.contentWidth - metrics.gridTrailingInset - (count - 1) * Tokens.Space.s14) / count
+        let side = max(min(IPadMetrics.recapExplorerCard(zones), fit), 0)
+        return VStack(alignment: .leading, spacing: Tokens.Space.s20) {
+            if points.indices.contains(shown) {
+                ExplorerSpeechRow(
+                    mood: .talk, lines: [points[shown].text], mode: mode, showsSecond: session.showsSecondLanguage,
+                    listen: session.recapKeyPointUtterance(shown), sways: false
+                )
+                .reveal(order: 1)
+            }
+            HStack(spacing: Tokens.Space.s14) {
+                ForEach(Array(points.enumerated()), id: \.offset) { index, point in
+                    explorerKeyPointCard(index, point, side: side)
+                }
+            }
+            .frame(maxWidth: .infinity)
+            .reveal(order: 2)
+        }
+        .padding(.trailing, metrics.gridTrailingInset)
     }
 
     private var transition: AnyTransition {
@@ -207,9 +393,9 @@ struct RecapStep: View {
         .padding(.trailing, metrics.gridTrailingInset)
     }
 
-    private func keyPointCard(_ index: Int, _ point: LessonRecap.KeyPoint) -> some View {
+    private func keyPointCard(_ index: Int, _ point: LessonRecap.KeyPoint, side: CGFloat? = nil) -> some View {
         let say = session.recapKeyPointUtterance(index)
-        let side = metrics.illustration(RecapMetrics.keyPointPicture)
+        let side = side ?? metrics.illustration(RecapMetrics.keyPointPicture)
         return HStack(alignment: .top, spacing: Tokens.Space.s10) {
             ContentPicture(image: point.image, color: nil, size: side, box: .fillWidth)
                 .frame(width: side, height: side)
@@ -502,6 +688,12 @@ struct RecapStep: View {
     /// struck and the truth, the speaker (and the "Cả hai" VI under it) at their right (designer
     /// 15/11, `r-x2-a`, `r-x2-a-bi`; SK-052 moved the controls off the photo). In "Cả hai" each
     /// line has its Vietnamese line under it. Without a photo: [thumbs down][lines][speaker].
+    /// The myth photo: `120`, larger in the iPad frame; on a sheet of the open book (SK-112) the
+    /// phone's `120`, so "Nhớ nhé" fits beside "Em đã học".
+    private var mythPhotoHeight: CGFloat {
+        screenMetrics.ipadZones == .landscape ? RecapMetrics.explorerPhoto : metrics.illustration(RecapMetrics.explorerPhoto)
+    }
+
     private func explorerMythCard(_ myth: LessonRecap.Myth) -> some View {
         let say = session.recapMythUtterance(myth)
         let shake = Image("ArtExplorerThumbDown", bundle: .main)
@@ -540,9 +732,9 @@ struct RecapStep: View {
         return Group {
             if let image = myth.image {
                 VStack(alignment: .leading, spacing: 0) {
-                    ContentPicture(image: image, color: nil, size: metrics.illustration(RecapMetrics.explorerPhoto), box: .fillWidth)
+                    ContentPicture(image: image, color: nil, size: mythPhotoHeight, box: .fillWidth)
                         .frame(maxWidth: .infinity)
-                        .frame(height: metrics.illustration(RecapMetrics.explorerPhoto))
+                        .frame(height: mythPhotoHeight)
                         .clipShape(RoundedRectangle(cornerRadius: RecapMetrics.explorerPhotoRadius, style: .continuous))
                         .accessibilityHidden(true)
                         .overlay(alignment: .bottomLeading) { shake.padding(RecapMetrics.explorerShakeInset) }

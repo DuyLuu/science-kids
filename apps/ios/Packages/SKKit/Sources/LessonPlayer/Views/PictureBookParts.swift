@@ -45,14 +45,27 @@ struct ExplorerStepHeader: View {
     /// right in place of the empty slot; it stamps once when the last card is in (`playDone`).
     var playXP: Int? = nil
     var playDone = false
+    /// SK-112 (designer quyết định 11): Học Discoverer on iPad prints the lesson's title after the
+    /// back button; the step squares then sit on the right.
+    var title: String? = nil
     @Environment(\.ageGroup) private var ageGroup
 
     var body: some View {
         HStack(spacing: Tokens.Space.s12) {
             PaperIconButton(.arrowBack, accessibilityLabel: backLabel, action: onBack)
                 .accessibilityIdentifier("lesson.back")
-            StepSquaresPlain(phases: session.phases, current: session.phaseIndex)
-                .frame(maxWidth: .infinity)
+            if let title {
+                Text(verbatim: title)
+                    .typography(Tokens.Typography.titleS)
+                    .lineLimit(2)
+                    .frame(maxWidth: .infinity, alignment: .leading)
+                    .accessibilityAddTraits(.isHeader)
+                    .accessibilityIdentifier("lesson.title")
+                StepSquaresPlain(phases: session.phases, current: session.phaseIndex)
+            } else {
+                StepSquaresPlain(phases: session.phases, current: session.phaseIndex)
+                    .frame(maxWidth: .infinity)
+            }
             if session.isExplorer {
                 SecondLanguageSwitch(session: session)
             }

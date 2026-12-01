@@ -147,4 +147,56 @@ struct LayoutMetricsTests {
         #expect(LayoutMetrics.phone.containerWidth == Tokens.Layout.frameWidth)
         #expect(EnvironmentValues().ageGroup == .discoverer)
     }
+
+    // MARK: SK-112 iPad zones (`layout.ipad.*`)
+
+    @Test("SK-112: compact (iPhone, Split View 1/3) has no iPad zones", arguments: [(375.0, 667.0), (390.0, 844.0), (320.0, 1180.0)])
+    func compactHasNoZones(size: (Double, Double)) {
+        let m = LayoutMetrics(horizontalSizeClass: .compact, containerWidth: CGFloat(size.0), containerHeight: CGFloat(size.1))
+        #expect(m.ipadZones == nil)
+        #expect(m.ipadContentWidth == 0)
+    }
+
+    @Test("SK-112: iPad Air 11 portrait 820 × 1180: words strip on top, content 756")
+    func ipadPortrait() {
+        let m = LayoutMetrics(horizontalSizeClass: .regular, containerWidth: 820, containerHeight: 1180)
+        #expect(m.ipadZones == .portrait)
+        #expect(m.ipadContentWidth == 820 - 2 * Tokens.Layout.Ipad.marginX)
+        #expect(m.ipadContentWidth == 756)
+    }
+
+    @Test("SK-112: iPad Air 11 landscape 1180 × 820: words column 372, content 712")
+    func ipadLandscape() {
+        let m = LayoutMetrics(horizontalSizeClass: .regular, containerWidth: 1180, containerHeight: 820)
+        #expect(m.ipadZones == .landscape)
+        #expect(m.ipadLeadWidth == 372)
+        #expect(m.ipadContentWidth == 712)
+    }
+
+    @Test("SK-112: the words column is kept in [340, 420]", arguments: [(1024.0, 340.0), (1194.0, 376.0), (1366.0, 420.0)])
+    func leadWidthClamp(pair: (Double, Double)) {
+        let m = LayoutMetrics(horizontalSizeClass: .regular, containerWidth: CGFloat(pair.0), containerHeight: 700)
+        #expect(m.ipadLeadWidth == CGFloat(pair.1))
+    }
+
+    @Test("SK-112 (PM 01/12): regular narrower than 700 (Split View 1/2 on 13 inch) takes the portrait zones")
+    func narrowRegularIsPortrait() {
+        let half = LayoutMetrics(horizontalSizeClass: .regular, containerWidth: 683, containerHeight: 1024)
+        #expect(half.ipadZones == .portrait)
+        let wideButShort = LayoutMetrics(horizontalSizeClass: .regular, containerWidth: 690, containerHeight: 600)
+        #expect(wideButShort.ipadZones == .portrait, "under 700 wide: portrait even when wider than high")
+        let unknownHeight = LayoutMetrics(horizontalSizeClass: .regular, containerWidth: 1180)
+        #expect(unknownHeight.ipadZones == .portrait, "height unknown: portrait")
+    }
+
+    @Test("SK-112: inZone sizes contentWidth to the zone and keeps the rest")
+    func inZone() {
+        let m = LayoutMetrics(horizontalSizeClass: .regular, containerWidth: 1180, containerHeight: 820, ageGroup: .explorer)
+        let zoned = m.inZone(width: 712)
+        #expect(zoned.contentWidth == 712)
+        #expect(zoned.ipadZones == .landscape)
+        #expect(zoned.touchTarget == m.touchTarget)
+        #expect(zoned.with(ageGroup: .discoverer).contentWidth == 712)
+        #expect(m.contentWidth == 544, "without a zone: the paper frame's content, as before")
+    }
 }

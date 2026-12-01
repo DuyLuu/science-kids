@@ -21,24 +21,46 @@ public struct LayoutMetrics: Sendable, Equatable {
     /// Width of the container the screen is laid out in, pt.
     public let containerWidth: CGFloat
     public let ageGroup: Tokens.AgeGroup
+    /// Height of the container, pt; 0 when unknown (then an iPad screen is laid out portrait).
+    public let containerHeight: CGFloat
+    /// SK-112: the width of the iPad zone the view is in (`inZone(width:)`); `contentWidth` is
+    /// then that width, so grids and word cells size themselves to the zone.
+    public private(set) var zoneWidth: CGFloat?
 
     /// `horizontalSizeClass` from the environment; `nil` (unknown) is treated as compact.
     public init(
         horizontalSizeClass: UserInterfaceSizeClass?,
         containerWidth: CGFloat,
+        containerHeight: CGFloat = 0,
         ageGroup: Tokens.AgeGroup = .discoverer
     ) {
         self.init(
             widthClass: horizontalSizeClass == .regular ? .regular : .compact,
             containerWidth: containerWidth,
+            containerHeight: containerHeight,
             ageGroup: ageGroup
         )
     }
 
-    public init(widthClass: WidthClass, containerWidth: CGFloat, ageGroup: Tokens.AgeGroup = .discoverer) {
+    public init(widthClass: WidthClass, containerWidth: CGFloat, containerHeight: CGFloat = 0, ageGroup: Tokens.AgeGroup = .discoverer) {
         self.widthClass = widthClass
         self.containerWidth = max(containerWidth, 0)
+        self.containerHeight = max(containerHeight, 0)
         self.ageGroup = ageGroup
+    }
+
+    /// The same layout inside an iPad zone `width` wide (SK-112).
+    public func inZone(width: CGFloat) -> LayoutMetrics {
+        var zoned = self
+        zoned.zoneWidth = max(width, 0)
+        return zoned
+    }
+
+    /// The same layout for another age group (Explorer screens inside the app's Discoverer world).
+    public func with(ageGroup: Tokens.AgeGroup) -> LayoutMetrics {
+        var other = LayoutMetrics(widthClass: widthClass, containerWidth: containerWidth, containerHeight: containerHeight, ageGroup: ageGroup)
+        other.zoneWidth = zoneWidth
+        return other
     }
 
     /// The phone design frame (`layout.frame_width`), used until a real width is known.
@@ -69,9 +91,10 @@ public struct LayoutMetrics: Sendable, Equatable {
 
     /// Width left for content inside the frame: 350 on a 390 phone, 544 in the 600 frame.
     public var contentWidth: CGFloat {
+        if let zoneWidth { return zoneWidth }
         switch widthClass {
-        case .compact: frameWidth
-        case .regular: max(frameWidth - 2 * Tokens.Layout.paperFramePaddingX, 0)
+        case .compact: return frameWidth
+        case .regular: return max(frameWidth - 2 * Tokens.Layout.paperFramePaddingX, 0)
         }
     }
 
@@ -152,6 +175,48 @@ public struct LayoutMetrics: Sendable, Equatable {
         phoneSize * illustrationMaxScale
     }
 
+    // MARK: - iPad zones (SK-112, `layout.ipad.*`)
+
+    /// How a screen with its own iPad layout splits (SK-112 nguyên tắc 1, designer 01/12).
+    public enum IPadZones: Sendable, Equatable {
+        /// The words zone as a strip on top, the content under it.
+        case portrait
+        /// The words zone as a column on the left, the content on the right.
+        case landscape
+    }
+
+    /// Smallest width that takes the landscape zones; a regular window narrower than this (Split
+    /// View 1/2 on a 13 inch iPad) takes the portrait zones (PM 01/12).
+    public static let ipadLandscapeMinWidth: CGFloat = 700
+
+    /// `nil` in compact width (the phone layout: iPhone, Split View 1/3, Slide Over). Regular:
+    /// landscape when the window is wider than high and at least 700 wide, else portrait.
+    public var ipadZones: IPadZones? {
+        guard isRegular else { return nil }
+        if containerHeight > 0, containerWidth > containerHeight, containerWidth >= Self.ipadLandscapeMinWidth {
+            return .landscape
+        }
+        return .portrait
+    }
+
+    /// Width of the words column in landscape: `lead_width_ratio` of the window, kept in
+    /// [`lead_width_min`, `lead_width_max`] (1180 → 372).
+    public var ipadLeadWidth: CGFloat {
+        let raw = (containerWidth * CGFloat(Tokens.Layout.Ipad.leadWidthRatio)).rounded()
+        return min(max(raw, Tokens.Layout.Ipad.leadWidthMin), Tokens.Layout.Ipad.leadWidthMax)
+    }
+
+    /// Width of the content zone: beside the words column in landscape, the whole width between
+    /// the margins in portrait. 0 in compact.
+    public var ipadContentWidth: CGFloat {
+        guard let zones = ipadZones else { return 0 }
+        let inner = max(containerWidth - 2 * Tokens.Layout.Ipad.marginX, 0)
+        switch zones {
+        case .portrait: return inner
+        case .landscape: return max(inner - ipadLeadWidth - Tokens.Layout.Ipad.zoneGapLandscape, 0)
+        }
+    }
+
     // MARK: - Home (SK-013)
 
     /// Regular width: Trang chủ in two columns, the paper sidebar (navigation and journey) at
@@ -207,7 +272,7 @@ private struct LayoutMetricsReader: ViewModifier {
                 .frame(width: proxy.size.width, height: proxy.size.height)
                 .environment(
                     \.layoutMetrics,
-                    LayoutMetrics(horizontalSizeClass: sizeClass, containerWidth: proxy.size.width, ageGroup: ageGroup)
+                    LayoutMetrics(horizontalSizeClass: sizeClass, containerWidth: proxy.size.width, containerHeight: proxy.size.height, ageGroup: ageGroup)
                 )
         }
     }

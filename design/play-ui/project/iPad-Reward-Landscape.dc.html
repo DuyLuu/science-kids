@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>iPad ngang · Thưởng</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Phudu:wght@500;700;900&amp;family=Be+Vietnam+Pro:wght@400;600;700&amp;display=swap">
+<style>
+body{margin:0}
+a{color:#A93A27}a:hover{color:#1E1B18}
+@keyframes eLay { from { opacity: 0; translate: 0 -12px; scale: 1.03; } to { opacity: 1; translate: 0 0; scale: 1; } }
+@keyframes eRise { from { translate: 0 105%; } to { translate: 0 0; } }
+@keyframes eStamp { 0% { opacity: 0; scale: 1.7; } 55% { opacity: 1; scale: 0.9; } 78% { scale: 1.06; } 100% { opacity: 1; scale: 1; } }
+@keyframes ePop { 0% { opacity: 0; scale: 0.4; } 70% { opacity: 1; scale: 1.12; } 100% { opacity: 1; scale: 1; } }
+@keyframes eFall { 0% { opacity: 0; translate: 0 -70px; rotate: -50deg; } 15% { opacity: 1; } 100% { opacity: 1; translate: 0 0; rotate: 0deg; } }
+@keyframes eSlide { from { opacity: 0; translate: 28px 0; } to { opacity: 1; translate: 0 0; } }
+@keyframes eGrow { from { scale: 1 0; } to { scale: 1 1; } }
+@keyframes eSway { 0%, 100% { rotate: -3deg; } 50% { rotate: 3deg; } }
+@keyframes eNudge { 0%, 100% { translate: 0 0; } 20% { translate: 0 -5px; } 40% { translate: 0 0; } }
+.e-lay { animation: eLay 460ms cubic-bezier(.2, .8, .2, 1) backwards; animation-delay: var(--d, 0ms); }
+.e-rise { animation: eRise 440ms cubic-bezier(.2, .8, .2, 1) backwards; animation-delay: var(--d, 0ms); }
+.e-stamp { animation: eStamp 520ms cubic-bezier(.3, .7, .3, 1) backwards; animation-delay: var(--d, 0ms); }
+.e-pop { animation: ePop 380ms cubic-bezier(.3, .7, .3, 1.2) backwards; animation-delay: var(--d, 0ms); }
+.e-fall { animation: eFall 950ms cubic-bezier(.2, .7, .3, 1) backwards; animation-delay: var(--d, 0ms); }
+.e-slide { animation: eSlide 360ms cubic-bezier(.2, .8, .2, 1) backwards; animation-delay: var(--d, 0ms); }
+.e-grow { animation: eGrow 620ms cubic-bezier(.2, .8, .2, 1) backwards; animation-delay: var(--d, 0ms); transform-origin: 50% 100%; }
+.e-sway { animation: eSway 3.6s ease-in-out infinite; transform-origin: 50% 100%; }
+.e-nudge { animation: eNudge 2.8s ease-in-out 1.2s infinite; }
+.e-svg { transform-box: fill-box; transform-origin: 50% 50%; }
+.e-press { transition: translate 120ms ease, box-shadow 160ms ease, background-color 160ms ease; }
+.e-press:active { translate: 0 3px; }
+.e-flip { transition: rotate 560ms cubic-bezier(.3, .7, .3, 1), translate 120ms ease; transform-style: preserve-3d; }
+@media (prefers-reduced-motion: reduce) {
+  .e-lay, .e-rise, .e-stamp, .e-pop, .e-fall, .e-slide, .e-grow, .e-sway, .e-nudge { animation: none !important; }
+  .e-press, .e-flip { transition: none !important; }
+}
+</style>
+</helmet>
+<div style="width: 1180px; height: 820px; box-sizing: border-box; position: relative; overflow: hidden; background: #F0E6CF; font-family: 'Be Vietnam Pro', 'Segoe UI', sans-serif; color: #1E1B18">
+  <svg width="0" height="0" aria-hidden="true" style="position: absolute">
+    <defs>
+      <filter id="paperE" x="-10%" y="-10%" width="120%" height="135%">
+        <feTurbulence type="fractalNoise" baseFrequency="0.04" numOctaves="2" seed="3" result="t"></feTurbulence>
+        <feDisplacementMap in="SourceGraphic" in2="t" scale="2.2" xChannelSelector="R" yChannelSelector="G" result="d"></feDisplacementMap>
+        <feDropShadow in="d" dx="0" dy="2.5" stdDeviation="1.8" flood-color="#5B3B17" flood-opacity="0.32"></feDropShadow>
+      </filter>
+
+      <symbol id="m-body" viewBox="0 0 100 100">
+        <rect x="48.5" y="9" width="3" height="18" rx="1.5" fill="#1E1B18"></rect>
+        <g filter="url(#paperE)"><circle cx="50" cy="9" r="6.5" fill="#E2A52A"></circle></g>
+        <g filter="url(#paperE)"><circle cx="50" cy="58" r="36" fill="#3B6E6A"></circle></g>
+        <g filter="url(#paperE)"><ellipse cx="50" cy="73" rx="21" ry="14" fill="#F0E6CF"></ellipse></g>
+        <circle cx="27" cy="62" r="4.5" fill="#A93A27" opacity="0.55"></circle><circle cx="73" cy="62" r="4.5" fill="#A93A27" opacity="0.55"></circle>
+      </symbol>
+      <symbol id="m-talk" viewBox="0 0 100 100">
+        <use href="#m-body"></use>
+        <g filter="url(#paperE)"><circle cx="38" cy="50" r="9.5" fill="#FBF6EA"></circle><circle cx="62" cy="50" r="9.5" fill="#FBF6EA"></circle></g>
+        <circle cx="40" cy="52" r="4.2" fill="#1E1B18"></circle><circle cx="64" cy="52" r="4.2" fill="#1E1B18"></circle>
+        <ellipse cx="50" cy="69.5" rx="7" ry="6" fill="#1E1B18"></ellipse><ellipse cx="50" cy="72.6" rx="4" ry="2.3" fill="#A93A27"></ellipse>
+      </symbol>
+      <symbol id="m-happy" viewBox="0 0 100 100">
+        <use href="#m-body"></use>
+        <path d="M29 54 Q38 39 47 54 Q38 47 29 54 Z" fill="#1E1B18"></path><path d="M53 54 Q62 39 71 54 Q62 47 53 54 Z" fill="#1E1B18"></path>
+        <path d="M38 64 Q50 83 62 64 Q50 70 38 64 Z" fill="#1E1B18"></path>
+      </symbol>
+      <symbol id="m-think" viewBox="0 0 100 100">
+        <use href="#m-body"></use>
+        <g filter="url(#paperE)"><circle cx="38" cy="50" r="9.5" fill="#FBF6EA"></circle><circle cx="62" cy="50" r="9.5" fill="#FBF6EA"></circle></g>
+        <circle cx="35.5" cy="46.5" r="4.2" fill="#1E1B18"></circle><circle cx="59.5" cy="46.5" r="4.2" fill="#1E1B18"></circle>
+        <ellipse cx="54" cy="69" rx="3.6" ry="3.3" fill="#1E1B18"></ellipse>
+      </symbol>
+      <symbol id="pic-dog" viewBox="0 0 100 100">
+        <g filter="url(#paperE)"><ellipse cx="50" cy="77" rx="24" ry="15" fill="#D9A066"></ellipse></g>
+        <g filter="url(#paperE)"><circle cx="50" cy="42" r="22" fill="#D9A066"></circle></g>
+        <g filter="url(#paperE)" fill="#8A5E3B"><path d="M31 28 Q16 34 21 58 Q31 54 33 42 Z"></path><path d="M69 28 Q84 34 79 58 Q69 54 67 42 Z"></path></g>
+        <g filter="url(#paperE)"><ellipse cx="50" cy="53" rx="10" ry="8" fill="#EFD9B8"></ellipse></g>
+        <ellipse cx="50" cy="49" rx="4" ry="3" fill="#1E1B18"></ellipse>
+        <circle cx="42" cy="39" r="3.6" fill="#1E1B18"></circle><circle cx="58" cy="39" r="3.6" fill="#1E1B18"></circle>
+      </symbol>
+      <symbol id="pic-cat" viewBox="0 0 100 100">
+        <g filter="url(#paperE)"><path d="M70 84 C 92 82, 96 62, 86 50 C 86 62, 82 72, 68 74 Z" fill="#7D7368"></path></g>
+        <g filter="url(#paperE)"><ellipse cx="50" cy="72" rx="26" ry="19" fill="#9C9184"></ellipse></g>
+        <g filter="url(#paperE)" fill="#9C9184"><path d="M30 32 L28 8 L48 21 Z"></path><path d="M70 32 L72 8 L52 21 Z"></path></g>
+        <g fill="#E9D3B5"><path d="M32 25 L31 14 L41 21 Z"></path><path d="M68 25 L69 14 L59 21 Z"></path></g>
+        <g filter="url(#paperE)"><circle cx="50" cy="40" r="22" fill="#9C9184"></circle></g>
+        <g filter="url(#paperE)"><ellipse cx="50" cy="50" rx="10" ry="7" fill="#E9D3B5"></ellipse></g>
+        <circle cx="41" cy="38" r="3.6" fill="#1E1B18"></circle><circle cx="59" cy="38" r="3.6" fill="#1E1B18"></circle>
+        <path d="M46.5 46 L53.5 46 L50 50 Z" fill="#A93A27"></path>
+      </symbol>
+      <symbol id="pic-parakeet" viewBox="0 0 100 100">
+        <g filter="url(#paperE)"><rect x="14" y="82" width="72" height="6" rx="3" fill="#8A5E3B"></rect></g>
+        <g filter="url(#paperE)"><path d="M40 70 L22 97 L29 98 L48 74 Z" fill="#3B6E6A"></path></g>
+        <g filter="url(#paperE)"><ellipse cx="54" cy="58" rx="21" ry="25" fill="#7FA84E"></ellipse></g>
+        <g filter="url(#paperE)"><ellipse cx="58" cy="66" rx="12" ry="15" fill="#A7C66C"></ellipse></g>
+        <g filter="url(#paperE)"><path d="M36 46 Q56 42 58 76 Q38 72 36 46 Z" fill="#5E8A3A"></path></g>
+        <g filter="url(#paperE)"><circle cx="62" cy="31" r="15" fill="#E8CF62"></circle></g>
+        <ellipse cx="72" cy="27" rx="4" ry="2.6" fill="#6E8EB0"></ellipse>
+        <g filter="url(#paperE)"><path d="M72 30 Q80 32 77 40 Q72 38 72 30 Z" fill="#D9A066"></path></g>
+        <g filter="url(#paperE)"><circle cx="65" cy="29" r="4" fill="#FBF6EA"></circle></g>
+        <circle cx="65.6" cy="29" r="2.3" fill="#1E1B18"></circle>
+      </symbol>
+      <symbol id="pic-goldfish" viewBox="0 0 100 100">
+        <g filter="url(#paperE)"><path d="M66 50 L93 32 L87 50 L93 68 Z" fill="#B85A2E"></path></g>
+        <g filter="url(#paperE)"><path d="M34 34 Q48 14 64 35 Z" fill="#B85A2E"></path></g>
+        <g filter="url(#paperE)"><path d="M40 66 Q 49 80 58 66 Z" fill="#B85A2E"></path></g>
+        <g filter="url(#paperE)"><ellipse cx="44" cy="50" rx="30" ry="20" fill="#D9803A"></ellipse></g>
+        <path d="M40 33 Q 30 50 40 67 Q 36 50 43 33.5 Z" fill="#B85A2E"></path>
+        <g filter="url(#paperE)"><circle cx="26" cy="46" r="5.2" fill="#FBF6EA"></circle></g>
+        <circle cx="25.5" cy="46" r="3" fill="#1E1B18"></circle>
+      </symbol>
+      <symbol id="pic-butterfly" viewBox="0 0 100 100">
+        <g filter="url(#paperE)"><ellipse cx="31" cy="36" rx="20" ry="17" transform="rotate(-20 31 36)" fill="#E2A52A"></ellipse><ellipse cx="69" cy="36" rx="20" ry="17" transform="rotate(20 69 36)" fill="#E2A52A"></ellipse></g>
+        <g filter="url(#paperE)"><ellipse cx="34" cy="64" rx="14" ry="12" transform="rotate(20 34 64)" fill="#A93A27"></ellipse><ellipse cx="66" cy="64" rx="14" ry="12" transform="rotate(-20 66 64)" fill="#A93A27"></ellipse></g>
+        <circle cx="29" cy="34" r="5" fill="#FBF6EA"></circle><circle cx="71" cy="34" r="5" fill="#FBF6EA"></circle>
+        <g filter="url(#paperE)"><rect x="46.5" y="26" width="7" height="50" rx="3.5" fill="#1E1B18"></rect></g>
+        <path d="M47 27 Q42 14 36 12 L37 10 Q44 13 49 26 Z M53 27 Q58 14 64 12 L63 10 Q56 13 51 26 Z" fill="#1E1B18"></path>
+      </symbol>
+      <symbol id="pic-spider" viewBox="0 0 100 100">
+        <g fill="#4A4643"><path d="M44 50 L14 30 L12 33 L40 54 Z"></path><path d="M44 55 L10 50 L10 54 L42 58 Z"></path><path d="M44 60 L14 72 L16 75 L45 63 Z"></path><path d="M46 64 L24 88 L27 90 L49 66 Z"></path>
+        <path d="M56 50 L86 30 L88 33 L60 54 Z"></path><path d="M56 55 L90 50 L90 54 L58 58 Z"></path><path d="M56 60 L86 72 L84 75 L55 63 Z"></path><path d="M54 64 L76 88 L73 90 L51 66 Z"></path></g>
+        <g filter="url(#paperE)"><ellipse cx="50" cy="66" rx="15" ry="17" fill="#5E5955"></ellipse></g>
+        <g filter="url(#paperE)"><circle cx="50" cy="46" r="10" fill="#4A4643"></circle></g>
+        <circle cx="46" cy="44" r="2.4" fill="#FBF6EA"></circle><circle cx="54" cy="44" r="2.4" fill="#FBF6EA"></circle>
+      </symbol>
+      <symbol id="pic-crab" viewBox="0 0 100 100">
+        <g fill="#8E3322"><path d="M30 64 L12 74 L14 78 L32 70 Z"></path><path d="M32 72 L18 86 L22 88 L36 76 Z"></path><path d="M70 64 L88 74 L86 78 L68 70 Z"></path><path d="M68 72 L82 86 L78 88 L64 76 Z"></path></g>
+        <g filter="url(#paperE)"><path d="M22 40 Q8 30 14 18 Q22 26 30 22 Q28 34 34 44 Z" fill="#C2553A"></path><path d="M78 40 Q92 30 86 18 Q78 26 70 22 Q72 34 66 44 Z" fill="#C2553A"></path></g>
+        <g filter="url(#paperE)"><ellipse cx="50" cy="60" rx="30" ry="20" fill="#C2553A"></ellipse></g>
+        <rect x="40" y="34" width="3" height="12" rx="1.5" fill="#8E3322"></rect><rect x="57" y="34" width="3" height="12" rx="1.5" fill="#8E3322"></rect>
+        <circle cx="41.5" cy="33" r="4" fill="#FBF6EA"></circle><circle cx="58.5" cy="33" r="4" fill="#FBF6EA"></circle><circle cx="41.5" cy="33" r="2" fill="#1E1B18"></circle><circle cx="58.5" cy="33" r="2" fill="#1E1B18"></circle>
+      </symbol>
+      <symbol id="pic-feather" viewBox="0 0 100 100">
+        <g filter="url(#paperE)"><path d="M74 10 Q92 34 70 62 Q52 84 30 86 Q34 60 48 40 Q60 22 74 10 Z" fill="#D3E0DF"></path></g>
+        <g filter="url(#paperE)"><path d="M74 10 Q80 40 62 62 Q48 78 30 86 Q46 62 56 42 Q64 24 74 10 Z" fill="#E9E2D2"></path></g>
+        <path d="M73 13 Q60 48 22 92 L19 90 Q56 46 70 12 Z" fill="#8A5E3B"></path>
+      </symbol>
+      <symbol id="pic-frog" viewBox="0 0 100 100">
+        <g filter="url(#paperE)"><path d="M16 84 Q14 66 30 62 L36 72 Q26 74 26 84 Z M84 84 Q86 66 70 62 L64 72 Q74 74 74 84 Z" fill="#4F7A3A"></path></g>
+        <g filter="url(#paperE)"><ellipse cx="50" cy="64" rx="30" ry="22" fill="#6E9A48"></ellipse></g>
+        <g filter="url(#paperE)"><ellipse cx="50" cy="70" rx="18" ry="12" fill="#C7D59A"></ellipse></g>
+        <g filter="url(#paperE)"><circle cx="36" cy="40" r="10" fill="#6E9A48"></circle><circle cx="64" cy="40" r="10" fill="#6E9A48"></circle></g>
+        <circle cx="36" cy="39" r="5.5" fill="#FBF6EA"></circle><circle cx="64" cy="39" r="5.5" fill="#FBF6EA"></circle><circle cx="37" cy="40" r="3" fill="#1E1B18"></circle><circle cx="63" cy="40" r="3" fill="#1E1B18"></circle>
+        <path d="M38 58 Q50 64 62 58 Q50 61 38 58 Z" fill="#1E1B18"></path>
+      </symbol>
+      <symbol id="pic-eggs" viewBox="0 0 100 100">
+        <g filter="url(#paperE)"><ellipse cx="50" cy="56" rx="38" ry="28" fill="#C9D8C8"></ellipse></g>
+        <g fill="#E8EEE2"><circle cx="30" cy="50" r="9"></circle><circle cx="48" cy="44" r="9"></circle><circle cx="66" cy="48" r="9"></circle><circle cx="38" cy="66" r="9"></circle><circle cx="58" cy="64" r="9"></circle><circle cx="76" cy="62" r="8"></circle><circle cx="22" cy="66" r="7"></circle></g>
+        <g fill="#1E1B18"><circle cx="30" cy="50" r="3"></circle><circle cx="48" cy="44" r="3"></circle><circle cx="66" cy="48" r="3"></circle><circle cx="38" cy="66" r="3"></circle><circle cx="58" cy="64" r="3"></circle><circle cx="76" cy="62" r="2.6"></circle><circle cx="22" cy="66" r="2.4"></circle></g>
+      </symbol>
+      <symbol id="pic-tadpole" viewBox="0 0 100 100">
+        <g filter="url(#paperE)"><path d="M46 50 Q70 30 92 46 Q74 48 92 62 Q70 70 46 50 Z" fill="#7D7368"></path></g>
+        <g filter="url(#paperE)"><ellipse cx="38" cy="50" rx="22" ry="17" fill="#4A4643"></ellipse></g>
+        <circle cx="26" cy="45" r="3.4" fill="#FBF6EA"></circle><circle cx="25.5" cy="45" r="1.8" fill="#1E1B18"></circle>
+      </symbol>
+      <symbol id="pic-froglet" viewBox="0 0 100 100">
+        <g filter="url(#paperE)"><path d="M62 62 Q84 58 96 70 Q82 70 64 72 Z" fill="#5E7A3E"></path></g>
+        <g filter="url(#paperE)"><path d="M24 80 Q22 66 34 62 L38 70 Q32 72 32 80 Z M66 80 Q68 66 56 62 L52 70 Q58 72 58 80 Z" fill="#4F7A3A"></path></g>
+        <g filter="url(#paperE)"><ellipse cx="45" cy="62" rx="24" ry="17" fill="#6E9A48"></ellipse></g>
+        <g filter="url(#paperE)"><circle cx="35" cy="44" r="8" fill="#6E9A48"></circle><circle cx="55" cy="44" r="8" fill="#6E9A48"></circle></g>
+        <circle cx="35" cy="43" r="4.4" fill="#FBF6EA"></circle><circle cx="55" cy="43" r="4.4" fill="#FBF6EA"></circle><circle cx="35.6" cy="44" r="2.4" fill="#1E1B18"></circle><circle cx="54.4" cy="44" r="2.4" fill="#1E1B18"></circle>
+      </symbol>
+      <symbol id="art-egret" viewBox="0 0 140 110">
+        <rect width="140" height="110" rx="0" fill="#D3E0DF"></rect>
+        <g filter="url(#paperE)"><circle cx="112" cy="22" r="11" fill="#F0C873"></circle></g>
+        <path d="M0 90 Q50 82 140 88 V110 H0 Z" fill="#A9BC78"></path>
+        <path d="M0 98 Q60 92 140 99 V110 H0 Z" fill="#8FA65E"></path>
+        <g filter="url(#paperE)"><path d="M58 52 L30 14 L44 16 L78 48 Z" fill="#E9E2D2"></path></g>
+        <g filter="url(#paperE)"><ellipse cx="70" cy="56" rx="28" ry="10" fill="#FBF8F1"></ellipse></g>
+        <g filter="url(#paperE)"><path d="M62 54 L46 92 L60 90 L80 56 Z" fill="#F4EFE3"></path></g>
+        <g filter="url(#paperE)"><path d="M94 54 Q106 50 104 42 Q102 36 108 34 L112 38 Q108 40 110 46 Q112 56 98 60 Z" fill="#FBF8F1"></path></g>
+        <g filter="url(#paperE)"><path d="M110 34 L128 36 L111 40 Z" fill="#E2A52A"></path></g>
+        <circle cx="108.5" cy="36.5" r="1.5" fill="#1E1B18"></circle>
+      </symbol>
+      <symbol id="art-buffalo" viewBox="0 0 140 110">
+        <rect width="140" height="110" fill="#DCE3C8"></rect>
+        <path d="M0 80 Q40 72 80 78 T140 76 V110 H0 Z" fill="#9DB36A"></path>
+        <g filter="url(#paperE)" fill="#4A4643"><rect x="34" y="62" width="8" height="30" rx="3.5"></rect><rect x="48" y="64" width="8" height="30" rx="3.5"></rect><rect x="80" y="64" width="8" height="30" rx="3.5"></rect><rect x="94" y="62" width="8" height="30" rx="3.5"></rect></g>
+        <g filter="url(#paperE)"><path d="M28 54 Q18 70 22 76 Q26 66 32 60 Z" fill="#4A4643"></path></g>
+        <g filter="url(#paperE)"><ellipse cx="66" cy="56" rx="40" ry="19" fill="#5E5955"></ellipse></g>
+        <g filter="url(#paperE)"><path d="M96 46 Q112 56 112 76 L102 80 Q100 62 90 58 Z" fill="#5E5955"></path></g>
+        <g filter="url(#paperE)"><ellipse cx="111" cy="80" rx="11" ry="8" fill="#5E5955"></ellipse></g>
+        <g filter="url(#paperE)"><path d="M98 70 Q92 58 104 56 Q99 62 104 68 Z M114 68 Q126 60 122 52 Q118 60 110 64 Z" fill="#CDBFA6"></path></g>
+        <circle cx="113" cy="77" r="1.8" fill="#1E1B18"></circle>
+      </symbol>
+      <symbol id="art-dolphin" viewBox="0 0 140 110">
+        <rect width="140" height="110" fill="#D5DEE6"></rect>
+        <path d="M0 82 Q18 74 35 82 T70 82 T105 82 T140 82 V110 H0 Z" fill="#4F6E8E"></path>
+        <path d="M0 92 Q18 86 35 92 T70 92 T105 92 T140 92 V110 H0 Z" fill="#2E4A6E"></path>
+        <g filter="url(#paperE)"><path d="M62 30 L70 14 L76 32 Z" fill="#5E7686"></path></g>
+        <g filter="url(#paperE)"><path d="M24 78 Q34 34 76 28 Q106 26 116 44 L126 46 L116 52 Q100 42 80 46 Q48 52 38 80 Z" fill="#7D93A3"></path></g>
+        <g filter="url(#paperE)"><path d="M44 68 Q60 50 90 47 Q74 56 54 72 Z" fill="#C9D3DA"></path></g>
+        <g filter="url(#paperE)"><path d="M26 76 L10 70 L18 82 L14 94 Z" fill="#5E7686"></path></g>
+        <circle cx="106" cy="40" r="2" fill="#1E1B18"></circle>
+      </symbol>
+      <symbol id="hint-hand" viewBox="-4 -2 72 94.2">
+        <g filter="url(#paperE)"><path d="M20 66h30l3 18H17z" fill="#3B6E6A"></path></g>
+        <g filter="url(#paperE)"><path d="M13 42q0-8 8-8h26q9 0 9 9v14q0 13-13 13H27q-14 0-14-13z" fill="#E4B48A"></path></g>
+        <g filter="url(#paperE)"><rect x="30" y="30" width="10" height="17" rx="5" fill="#D6A074"></rect><rect x="39" y="31" width="10" height="16" rx="5" fill="#D6A074"></rect><rect x="47.5" y="34" width="9" height="14" rx="4.5" fill="#D6A074"></rect></g>
+        <g filter="url(#paperE)"><rect x="17" y="3" width="13.5" height="44" rx="6.75" fill="#E4B48A"></rect></g>
+        <g filter="url(#paperE)"><path d="M14 52q-9-3-8.5-11 .5-6 6.5-4l11 8z" fill="#D6A074"></path></g>
+        <rect x="19.5" y="5" width="8.5" height="9" rx="4.25" fill="#F2D6BA"></rect>
+      </symbol>
+      <symbol id="thumb-up" viewBox="0 0 100 100">
+        <g filter="url(#paperE)"><rect x="14" y="50" width="16" height="38" rx="3" fill="#2F5B57"></rect></g>
+        <g filter="url(#paperE)"><rect x="28" y="46" width="52" height="42" rx="12" fill="#E4B48A"></rect></g>
+        <g filter="url(#paperE)"><rect x="34" y="12" width="17" height="46" rx="8.5" fill="#D6A074"></rect></g>
+        <g fill="#C98F63"><rect x="56" y="57" width="20" height="4" rx="2"></rect><rect x="56" y="67" width="20" height="4" rx="2"></rect><rect x="56" y="77" width="18" height="4" rx="2"></rect></g>
+      </symbol>
+      <symbol id="thumb-down" viewBox="0 0 100 100">
+        <g transform="rotate(180 50 50)"><use href="#thumb-up"></use></g>
+      </symbol>
+
+    </defs>
+  </svg>
+  <svg width="1180" height="820" aria-hidden="true" style="position: absolute; left: 0; top: 0; z-index: 0">
+    <filter id="fiberE" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="0.02 0.5" numOctaves="2" seed="4"></feTurbulence><feColorMatrix type="matrix" values="0 0 0 0 0.45  0 0 0 0 0.35  0 0 0 0 0.2  0 0 0 0.9 -0.35"></feColorMatrix></filter>
+    <filter id="diepE" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="1" seed="21"></feTurbulence><feColorMatrix type="matrix" values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 11 -7.2"></feColorMatrix></filter>
+    <rect width="1180" height="820" filter="url(#fiberE)" opacity="0.25"></rect>
+    <rect width="1180" height="820" filter="url(#diepE)" opacity="0.8"></rect>
+  </svg>
+
+<sc-if value="{{v.k0}}" hint-placeholder-val="{{false}}">
+<div aria-hidden="true" style="position: absolute; left: 0; top: 0; width: 1180px; height: 180px; pointer-events: none; z-index: 2"><span class="e-fall" style="--d: 0ms; position: absolute; left: 683px; top: 46px; width: 12px; height: 18px; border-radius: 1px; background: #A93A27; rotate: -34deg; box-shadow: 0 1px 2px rgba(91, 59, 23, 0.25)"></span><span class="e-fall" style="--d: 40ms; position: absolute; left: 168px; top: 145px; width: 10px; height: 8px; border-radius: 1px; background: #E2A52A; rotate: 34deg; box-shadow: 0 1px 2px rgba(91, 59, 23, 0.25)"></span><span class="e-fall" style="--d: 80ms; position: absolute; left: 138px; top: 137px; width: 10px; height: 6px; border-radius: 1px; background: #3B6E6A; rotate: -29deg; box-shadow: 0 1px 2px rgba(91, 59, 23, 0.25)"></span><span class="e-fall" style="--d: 120ms; position: absolute; left: 908px; top: 115px; width: 10px; height: 6px; border-radius: 1px; background: #2E4A6E; rotate: -29deg; box-shadow: 0 1px 2px rgba(91, 59, 23, 0.25)"></span><span class="e-fall" style="--d: 160ms; position: absolute; left: 1148px; top: 116px; width: 10px; height: 18px; border-radius: 1px; background: #3F7A33; rotate: -25deg; box-shadow: 0 1px 2px rgba(91, 59, 23, 0.25)"></span><span class="e-fall" style="--d: 200ms; position: absolute; left: 477px; top: 23px; width: 14px; height: 18px; border-radius: 1px; background: #F0C873; rotate: 10deg; box-shadow: 0 1px 2px rgba(91, 59, 23, 0.25)"></span><span class="e-fall" style="--d: 240ms; position: absolute; left: 121px; top: 64px; width: 10px; height: 18px; border-radius: 1px; background: #A93A27; rotate: -23deg; box-shadow: 0 1px 2px rgba(91, 59, 23, 0.25)"></span><span class="e-fall" style="--d: 280ms; position: absolute; left: 613px; top: 115px; width: 10px; height: 18px; border-radius: 1px; background: #E2A52A; rotate: -25deg; box-shadow: 0 1px 2px rgba(91, 59, 23, 0.25)"></span><span class="e-fall" style="--d: 320ms; position: absolute; left: 651px; top: 54px; width: 10px; height: 18px; border-radius: 1px; background: #3B6E6A; rotate: 33deg; box-shadow: 0 1px 2px rgba(91, 59, 23, 0.25)"></span><span class="e-fall" style="--d: 360ms; position: absolute; left: 404px; top: 103px; width: 10px; height: 18px; border-radius: 1px; background: #2E4A6E; rotate: -32deg; box-shadow: 0 1px 2px rgba(91, 59, 23, 0.25)"></span><span class="e-fall" style="--d: 400ms; position: absolute; left: 142px; top: 60px; width: 12px; height: 18px; border-radius: 1px; background: #3F7A33; rotate: 28deg; box-shadow: 0 1px 2px rgba(91, 59, 23, 0.25)"></span><span class="e-fall" style="--d: 440ms; position: absolute; left: 895px; top: 88px; width: 12px; height: 18px; border-radius: 1px; background: #F0C873; rotate: 18deg; box-shadow: 0 1px 2px rgba(91, 59, 23, 0.25)"></span><span class="e-fall" style="--d: 480ms; position: absolute; left: 760px; top: 84px; width: 10px; height: 6px; border-radius: 1px; background: #A93A27; rotate: -9deg; box-shadow: 0 1px 2px rgba(91, 59, 23, 0.25)"></span><span class="e-fall" style="--d: 520ms; position: absolute; left: 187px; top: 84px; width: 14px; height: 8px; border-radius: 1px; background: #E2A52A; rotate: 3deg; box-shadow: 0 1px 2px rgba(91, 59, 23, 0.25)"></span><span class="e-fall" style="--d: 560ms; position: absolute; left: 939px; top: 81px; width: 14px; height: 6px; border-radius: 1px; background: #3B6E6A; rotate: -25deg; box-shadow: 0 1px 2px rgba(91, 59, 23, 0.25)"></span><span class="e-fall" style="--d: 600ms; position: absolute; left: 1068px; top: 115px; width: 10px; height: 8px; border-radius: 1px; background: #2E4A6E; rotate: -21deg; box-shadow: 0 1px 2px rgba(91, 59, 23, 0.25)"></span><span class="e-fall" style="--d: 640ms; position: absolute; left: 1021px; top: 115px; width: 10px; height: 18px; border-radius: 1px; background: #3F7A33; rotate: -31deg; box-shadow: 0 1px 2px rgba(91, 59, 23, 0.25)"></span><span class="e-fall" style="--d: 680ms; position: absolute; left: 662px; top: 95px; width: 14px; height: 8px; border-radius: 1px; background: #F0C873; rotate: 36deg; box-shadow: 0 1px 2px rgba(91, 59, 23, 0.25)"></span></div><div style="position: relative; z-index: 1; width: 1180px; height: 820px; box-sizing: border-box; padding: 56px 32px 28px 48px; display: flex; flex-direction: column; gap: 20px"><div style="flex: 1; min-height: 0; display: flex; gap: 32px"><section aria-label="Lời bạn đồng hành" style="width: 420px; flex-shrink: 0; display: flex; flex-direction: column; gap: 16px"><div style="display: flex; flex-direction: column; gap: 18px"><span aria-hidden="true" style="display: block; width: 140px; height: 140px; flex-shrink: 0"><svg width="140" height="140" viewBox="0 0 100 100"><use href="#m-happy"></use></svg></span><span class="e-lay" style="--d: 120ms; font-family: 'Phudu', sans-serif; font-size: 56px; font-weight: 900; line-height: 1; color: #A93A27">Great job!</span><span class="e-lay" style="--d: 160ms; font-size: 18px; color: #4E4336">Con làm tốt lắm!</span><div role="img" aria-label="2 trên 3 sao" style="display: flex; gap: 6px"><svg class="e-stamp" width="76" height="76" viewBox="0 0 24 24" aria-hidden="true" style="--d: 300ms"><g filter="url(#paperE)"><path d="M12 2.6l2.9 6 6.5.8-4.8 4.5 1.2 6.5L12 17.3l-5.8 3.1 1.2-6.5L2.6 9.4l6.5-.8z" fill="#E2A52A"></path></g></svg><svg class="e-stamp" width="76" height="76" viewBox="0 0 24 24" aria-hidden="true" style="--d: 420ms"><g filter="url(#paperE)"><path d="M12 2.6l2.9 6 6.5.8-4.8 4.5 1.2 6.5L12 17.3l-5.8 3.1 1.2-6.5L2.6 9.4l6.5-.8z" fill="#E2A52A"></path></g></svg><svg class="e-stamp" width="76" height="76" viewBox="0 0 24 24" aria-hidden="true" style="--d: 540ms"><g filter="url(#paperE)"><path d="M12 2.6l2.9 6 6.5.8-4.8 4.5 1.2 6.5L12 17.3l-5.8 3.1 1.2-6.5L2.6 9.4l6.5-.8z" fill="#E2D4B4"></path></g></svg></div></div><div style="flex: 1"></div></section><section aria-label="Nội dung" style="flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 16px"><div style="flex: 1; display: flex; align-items: center; justify-content: center"><button aria-label="Dán hình vẹt vào sổ" class="e-lay e-press" style="--d: 420ms; position: relative; width: 400px; height: 400px; border: none; padding: 0; background: transparent; cursor: pointer"><span style="position: absolute; inset: 0; border-radius: 50%; background: #FBF6EA; box-shadow: 10px 12px 0 #E2A52A, 0 4px 8px rgba(91, 59, 23, 0.3); transform: rotate(-6deg); display: flex; align-items: center; justify-content: center"><svg width="288" height="288" viewBox="0 0 100 100" aria-hidden="true" style="display: block; flex-shrink: 0; "><use href="#pic-parakeet"></use></svg></span></button></div><div style="display: flex; justify-content: flex-end"><a href="#" aria-label="Về hành trình" class="e-lay e-press" style="--d: 700ms; position: relative; display: block; width: 200px; height: 84px; flex-shrink: 0; text-decoration: none; font-family: 'Phudu', sans-serif; font-size: 27px; font-weight: 800; letter-spacing: 0.5px; color: #FBF6EA"><svg width="100%" height="100%" viewBox="0 0 360 84" preserveAspectRatio="none" aria-hidden="true" style="position: absolute; left: 0; top: 0"><g filter="url(#paperE)"><rect x="4" y="10" width="352" height="70" rx="20" fill="#6E2216"></rect></g><g filter="url(#paperE)"><rect x="4" y="3" width="352" height="70" rx="20" fill="#A93A27"></rect></g></svg><span style="position: relative; display: flex; align-items: center; justify-content: center; gap: 12px; height: 76px"><svg width="40" height="40" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10.5h10.2l-4.1-4.1 2.1-2.1L20 12l-7.8 7.7-2.1-2.1 4.1-4.1H4z" fill="#FBF6EA"></path></svg></span></a></div></section></div></div>
+</sc-if>
+<sc-if value="{{v.k1}}" hint-placeholder-val="{{true}}">
+<div aria-hidden="true" style="position: absolute; left: 0; top: 0; width: 1180px; height: 180px; pointer-events: none; z-index: 2"><span class="e-fall" style="--d: 0ms; position: absolute; left: 683px; top: 46px; width: 12px; height: 18px; border-radius: 1px; background: #A93A27; rotate: -34deg; box-shadow: 0 1px 2px rgba(91, 59, 23, 0.25)"></span><span class="e-fall" style="--d: 40ms; position: absolute; left: 168px; top: 145px; width: 10px; height: 8px; border-radius: 1px; background: #E2A52A; rotate: 34deg; box-shadow: 0 1px 2px rgba(91, 59, 23, 0.25)"></span><span class="e-fall" style="--d: 80ms; position: absolute; left: 138px; top: 137px; width: 10px; height: 6px; border-radius: 1px; background: #3B6E6A; rotate: -29deg; box-shadow: 0 1px 2px rgba(91, 59, 23, 0.25)"></span><span class="e-fall" style="--d: 120ms; position: absolute; left: 908px; top: 115px; width: 10px; height: 6px; border-radius: 1px; background: #2E4A6E; rotate: -29deg; box-shadow: 0 1px 2px rgba(91, 59, 23, 0.25)"></span><span class="e-fall" style="--d: 160ms; position: absolute; left: 1148px; top: 116px; width: 10px; height: 18px; border-radius: 1px; background: #3F7A33; rotate: -25deg; box-shadow: 0 1px 2px rgba(91, 59, 23, 0.25)"></span><span class="e-fall" style="--d: 200ms; position: absolute; left: 477px; top: 23px; width: 14px; height: 18px; border-radius: 1px; background: #F0C873; rotate: 10deg; box-shadow: 0 1px 2px rgba(91, 59, 23, 0.25)"></span><span class="e-fall" style="--d: 240ms; position: absolute; left: 121px; top: 64px; width: 10px; height: 18px; border-radius: 1px; background: #A93A27; rotate: -23deg; box-shadow: 0 1px 2px rgba(91, 59, 23, 0.25)"></span><span class="e-fall" style="--d: 280ms; position: absolute; left: 613px; top: 115px; width: 10px; height: 18px; border-radius: 1px; background: #E2A52A; rotate: -25deg; box-shadow: 0 1px 2px rgba(91, 59, 23, 0.25)"></span><span class="e-fall" style="--d: 320ms; position: absolute; left: 651px; top: 54px; width: 10px; height: 18px; border-radius: 1px; background: #3B6E6A; rotate: 33deg; box-shadow: 0 1px 2px rgba(91, 59, 23, 0.25)"></span><span class="e-fall" style="--d: 360ms; position: absolute; left: 404px; top: 103px; width: 10px; height: 18px; border-radius: 1px; background: #2E4A6E; rotate: -32deg; box-shadow: 0 1px 2px rgba(91, 59, 23, 0.25)"></span><span class="e-fall" style="--d: 400ms; position: absolute; left: 142px; top: 60px; width: 12px; height: 18px; border-radius: 1px; background: #3F7A33; rotate: 28deg; box-shadow: 0 1px 2px rgba(91, 59, 23, 0.25)"></span><span class="e-fall" style="--d: 440ms; position: absolute; left: 895px; top: 88px; width: 12px; height: 18px; border-radius: 1px; background: #F0C873; rotate: 18deg; box-shadow: 0 1px 2px rgba(91, 59, 23, 0.25)"></span><span class="e-fall" style="--d: 480ms; position: absolute; left: 760px; top: 84px; width: 10px; height: 6px; border-radius: 1px; background: #A93A27; rotate: -9deg; box-shadow: 0 1px 2px rgba(91, 59, 23, 0.25)"></span><span class="e-fall" style="--d: 520ms; position: absolute; left: 187px; top: 84px; width: 14px; height: 8px; border-radius: 1px; background: #E2A52A; rotate: 3deg; box-shadow: 0 1px 2px rgba(91, 59, 23, 0.25)"></span><span class="e-fall" style="--d: 560ms; position: absolute; left: 939px; top: 81px; width: 14px; height: 6px; border-radius: 1px; background: #3B6E6A; rotate: -25deg; box-shadow: 0 1px 2px rgba(91, 59, 23, 0.25)"></span><span class="e-fall" style="--d: 600ms; position: absolute; left: 1068px; top: 115px; width: 10px; height: 8px; border-radius: 1px; background: #2E4A6E; rotate: -21deg; box-shadow: 0 1px 2px rgba(91, 59, 23, 0.25)"></span><span class="e-fall" style="--d: 640ms; position: absolute; left: 1021px; top: 115px; width: 10px; height: 18px; border-radius: 1px; background: #3F7A33; rotate: -31deg; box-shadow: 0 1px 2px rgba(91, 59, 23, 0.25)"></span><span class="e-fall" style="--d: 680ms; position: absolute; left: 662px; top: 95px; width: 14px; height: 8px; border-radius: 1px; background: #F0C873; rotate: 36deg; box-shadow: 0 1px 2px rgba(91, 59, 23, 0.25)"></span></div><div style="position: relative; z-index: 1; width: 1180px; height: 820px; box-sizing: border-box; padding: 56px 40px 28px 40px; display: flex; flex-direction: column; gap: 20px"><div style="flex: 1; min-height: 0; display: flex; gap: 56px"><section aria-label="Lời bạn đồng hành" style="width: 470px; flex-shrink: 0; display: flex; flex-direction: column; gap: 16px"><div style="display: flex; flex-direction: column; gap: 16px"><span aria-hidden="true" style="display: block; width: 110px; height: 110px; flex-shrink: 0"><svg width="110" height="110" viewBox="0 0 100 100"><use href="#m-happy"></use></svg></span><span class="e-lay" style="--d: 120ms; font-family: 'Phudu', sans-serif; font-size: 48px; font-weight: 900; line-height: 1; color: #A93A27">Well done!</span><span class="e-lay" style="--d: 160ms; font-size: 15px; font-weight: 600; color: #4E4336">Con vật di chuyển thế nào?</span><div role="img" aria-label="2 trên 3 sao" style="display: flex; gap: 6px"><svg class="e-stamp" width="64" height="64" viewBox="0 0 24 24" aria-hidden="true" style="--d: 300ms"><g filter="url(#paperE)"><path d="M12 2.6l2.9 6 6.5.8-4.8 4.5 1.2 6.5L12 17.3l-5.8 3.1 1.2-6.5L2.6 9.4l6.5-.8z" fill="#E2A52A"></path></g></svg><svg class="e-stamp" width="64" height="64" viewBox="0 0 24 24" aria-hidden="true" style="--d: 420ms"><g filter="url(#paperE)"><path d="M12 2.6l2.9 6 6.5.8-4.8 4.5 1.2 6.5L12 17.3l-5.8 3.1 1.2-6.5L2.6 9.4l6.5-.8z" fill="#E2A52A"></path></g></svg><svg class="e-stamp" width="64" height="64" viewBox="0 0 24 24" aria-hidden="true" style="--d: 540ms"><g filter="url(#paperE)"><path d="M12 2.6l2.9 6 6.5.8-4.8 4.5 1.2 6.5L12 17.3l-5.8 3.1 1.2-6.5L2.6 9.4l6.5-.8z" fill="#E2D4B4"></path></g></svg></div></div><div style="flex: 1"></div><div class="e-lay" style="--d: 420ms; display: flex; gap: 12px"><div role="img" aria-label="5 trên 6 câu đúng" style="flex: 1; display: flex; align-items: center; justify-content: center; gap: 10px; height: 72px; background: #FBF6EA; border-radius: 10px; box-shadow: 0 3px 4px rgba(91, 59, 23, 0.22)"><svg width="34" height="34" viewBox="0 0 66 66" aria-hidden="true"><g filter="url(#paperE)"><circle cx="33" cy="32" r="29" fill="#3F7A33"></circle></g><path transform="translate(13.5 12.8) scale(1.6)" d="M3.5 12.5l2.4-2.4 3.9 3.9 8.3-8.3 2.4 2.4L9.8 18.8z" fill="#FBF6EA"></path></svg><span style="font-family: 'Phudu', sans-serif; font-size: 30px; font-weight: 900">5/6</span></div><div role="img" aria-label="40 điểm kinh nghiệm" style="flex: 1; display: flex; align-items: center; justify-content: center; gap: 10px; height: 72px; background: #FBF6EA; border-radius: 10px; box-shadow: 0 3px 4px rgba(91, 59, 23, 0.22)"><svg width="34" height="34" viewBox="0 0 24 24" aria-hidden="true"><g filter="url(#paperE)"><path d="M13 2L4 14h6l-1 8 9-12h-6z" fill="#E2A52A"></path></g></svg><span style="font-family: 'Phudu', sans-serif; font-size: 30px; font-weight: 900">+40</span></div><div role="img" aria-label="3 ngày liên tiếp" style="flex: 1; display: flex; align-items: center; justify-content: center; gap: 10px; height: 72px; background: #FBF6EA; border-radius: 10px; box-shadow: 0 3px 4px rgba(91, 59, 23, 0.22)"><svg width="34" height="34" viewBox="0 0 24 24" aria-hidden="true"><g filter="url(#paperE)"><path d="M12 2c1 4 6 6 6 12a6 6 0 0 1-12 0c0-3 2-5 3-7 0 2 1 3 2 3 0-3-1-5 1-8z" fill="#A93A27"></path></g></svg><span style="font-family: 'Phudu', sans-serif; font-size: 30px; font-weight: 900">3</span></div></div><div style="display: flex; gap: 12px; align-items: center"><a href="#" class="e-press" style="height: 56px; box-sizing: border-box; display: flex; align-items: center; justify-content: center; gap: 10px; padding: 0 22px; border-radius: 10px; background: #FBF6EA; box-shadow: 0 3px 4px rgba(91, 59, 23, 0.22); text-decoration: none; font-family: 'Phudu', sans-serif; font-size: 19px; font-weight: 700; color: #1E1B18">Xem bộ thẻ</a><div style="flex: 1"></div><a href="#" aria-label="Về hành trình" class="e-lay e-press" style="--d: 700ms; position: relative; display: block; width: 200px; height: 66px; flex-shrink: 0; text-decoration: none; font-family: 'Phudu', sans-serif; font-size: 23px; font-weight: 800; letter-spacing: 0.5px; color: #FBF6EA"><svg width="100%" height="100%" viewBox="0 0 360 66" preserveAspectRatio="none" aria-hidden="true" style="position: absolute; left: 0; top: 0"><g filter="url(#paperE)"><rect x="4" y="10" width="352" height="52" rx="10" fill="#6E2216"></rect></g><g filter="url(#paperE)"><rect x="4" y="3" width="352" height="52" rx="10" fill="#A93A27"></rect></g></svg><span style="position: relative; display: flex; align-items: center; justify-content: center; gap: 12px; height: 58px"><svg width="34" height="34" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10.5h10.2l-4.1-4.1 2.1-2.1L20 12l-7.8 7.7-2.1-2.1 4.1-4.1H4z" fill="#FBF6EA"></path></svg></span></a></div></section><section aria-label="Nội dung" style="flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 16px"><div style="flex: 1; display: flex; align-items: center; justify-content: center"><div class="e-lay" style="--d: 520ms; position: relative; width: 440px; box-sizing: border-box; background: #FBF6EA; border-radius: 14px; box-shadow: 6px 8px 0 #E2A52A, 0 4px 8px rgba(91, 59, 23, 0.25); padding: 12px; transform: rotate(-1.5deg)"><span style="position: absolute; left: -8px; top: -14px; z-index: 1"><span style="display: inline-block; padding: 4px 10px 3px 10px; border-radius: 3px; background: #A93A27; color: #FBF6EA; box-shadow: 0 2px 2px rgba(91, 59, 23, 0.3); transform: rotate(-2deg); font-family: 'Phudu', sans-serif; font-size: 16px; font-weight: 700; line-height: 1.15; white-space: nowrap; ">Thẻ mới</span></span><div role="img" aria-label="Vẹt yến phụng" style="height: 330px; border-radius: 6px; background: #DCE3C8; display: flex; align-items: center; justify-content: center"><svg width="280" height="280" viewBox="0 0 100 100" aria-hidden="true" style="display: block; flex-shrink: 0; "><use href="#pic-parakeet"></use></svg></div><div style="display: flex; align-items: flex-start; gap: 10px; padding: 12px 4px 2px 6px"><div style="flex: 1; display: flex; flex-direction: column; gap: 3px"><span style="font-family: 'Phudu', sans-serif; font-size: 28px; font-weight: 900; line-height: 1.05">Parakeet</span><span style="font-size: 14px; font-weight: 600; color: #4E4336">Vẹt yến phụng</span><span style="font-size: 16px; font-weight: 700; line-height: 1.32; margin-top: 6px">A parakeet can fly fast and far.</span><span style="font-size: 14px; color: #4E4336">Vẹt yến phụng bay nhanh và xa.</span></div><button aria-label="Nghe tên thẻ" class="e-press" style="width: 56px; height: 56px; flex-shrink: 0; padding: 0; border: none; background: transparent; cursor: pointer"><svg width="56" height="56" viewBox="0 0 56 56" aria-hidden="true"><g filter="url(#paperE)"><circle cx="28.0" cy="27.0" r="25.0" fill="#F0E6CF"></circle></g><g transform="translate(16.0 15.0) scale(1.10)"><path d="M3 9.5h4.2L13 4.8v14.4l-5.8-4.7H3z" fill="#1E1B18"></path><path d="M16.2 8.6a4.6 4.6 0 0 1 0 6.8M18.8 6a8.4 8.4 0 0 1 0 12" fill="none" stroke="#1E1B18" stroke-width="2.4" stroke-linecap="round"></path></g></svg></button></div></div></div></section></div></div>
+</sc-if>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"age": {"editor": "enum", "options": ["Explorer", "Discoverer"], "default": "Discoverer"}, "$preview": {"width": 1180, "height": 820}}'>
+class Component extends DCLogic {
+  renderVals() {
+    // SK-112 B · Thưởng
+    const P = [["age", ["Explorer", "Discoverer"], "Discoverer"]];
+    const idx = P.map(([k, opts, d]) => { const i = opts.indexOf(this.props[k]); return i < 0 ? opts.indexOf(d) : i; });
+    const T = {"0": 0, "1": 1};
+    const on = T[idx.join('|')] ?? 0;
+    const v = {};
+    for (let i = 0; i < 2; i++) v['k' + i] = i === on;
+    return { v };
+  }
+}
+</script>
+</body>
+</html>
