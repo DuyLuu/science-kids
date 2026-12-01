@@ -1112,6 +1112,8 @@ export function convertLesson(doc: ParsedMd, topic: TopicRef, lookup: Lookup): C
   const aiDraft = fm.bool("ai_draft", "/ai_draft");
   // SK-080: optional thinking tool of the lesson (content-schema checks the 12 values).
   const thinkingTool = fm.str("thinking_tool", "/thinking_tool");
+  // Topic list thumbnail: an image key of this lesson (validate: cover_image_unknown; build fills the asset).
+  const coverImage = fm.str("cover_image", "/cover_image");
   fm.finish();
   requireFrontmatter(ctx, doc, fm, REQUIRED_FRONTMATTER.lesson);
 
@@ -1203,6 +1205,7 @@ export function convertLesson(doc: ParsedMd, topic: TopicRef, lookup: Lookup): C
     ["archived", archived],
     ["ai_draft", aiDraft],
     ["thinking_tool", thinkingTool],
+    ["cover_image", coverImage !== undefined ? { image_key: coverImage } : undefined],
     ["warmup", warmup],
     ["learn", learn],
     ["play", play],

@@ -1254,3 +1254,29 @@ describe("SK-080 ### arrange (arrange_board) và câu arrange_board", () => {
     assert.deepEqual(hard(checkReal(child)).map(({ code }) => code), ["md_unknown_child"]);
   });
 });
+
+// Topic list thumbnails (design/play-ui/topic-lessons-spec.md 2.4-2.5): frontmatter cover_image: <image key>.
+describe("frontmatter cover_image", () => {
+  const LESSON = LESSON_REL;
+  const cover = (key: string): Edit => ({ file: LESSON, replace: ["ai_draft: true\n---", `ai_draft: true\ncover_image: ${key}\n---`] });
+  const lineOf = (root: string, start: string) => readFileSync(path.join(root, LESSON), "utf8").split("\n").findIndex((line) => line.startsWith(start)) + 1;
+
+  test("khoá hình có trong bài: JSON cover_image { image_key } sau ai_draft; không có khoá thì JSON không có cover_image", () => {
+    const report = check(materialize("cover-ok", [cover("learn.explore.explore_carb")]));
+    assert.deepEqual(errorsOf(report).map(brief), []);
+    const data = report.topics[0]!.lessons[0]!.data as any;
+    assert.deepEqual(data.cover_image, { image_key: "learn.explore.explore_carb" });
+    const keys = Object.keys(data);
+    assert.equal(keys[keys.indexOf("ai_draft") + 1], "cover_image");
+    assert.equal("cover_image" in (check(materialize("cover-none")).topics[0]!.lessons[0]!.data as any), false);
+  });
+
+  test("khoá lạ: cover_image_unknown ở dòng cover_image:; khoá sai dạng: lỗi schema cùng dòng", () => {
+    const root = materialize("cover-unknown", [cover("explore_carb")]);
+    const errors = errorsOf(check(root));
+    assert.deepEqual(errors.map(brief), [{ file: LESSON, line: lineOf(root, "cover_image:"), pointer: "/cover_image", code: "cover_image_unknown" }]);
+    assert.match(errors[0]!.message, /có phải learn\.explore\.explore_carb\?/);
+    const bad = materialize("cover-bad", [cover("Learn Explore")]);
+    assert.deepEqual(errorsOf(check(bad)).map(brief), [{ file: LESSON, line: lineOf(bad, "cover_image:"), pointer: "/cover_image/image_key", code: "schema" }]);
+  });
+});

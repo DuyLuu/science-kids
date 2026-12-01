@@ -2,7 +2,7 @@
 import { z } from "zod";
 import { LearnBlock, PlayBlock } from "./block.ts";
 import { Collectible } from "./collectible.ts";
-import { SchemaVersion, Slug, Spoken, ThinkingTool, uniqueItems, Uuid } from "./common.ts";
+import { AssetHash, SchemaVersion, Slug, Spoken, ThinkingTool, uniqueItems, Uuid } from "./common.ts";
 import { QuizItem } from "./quiz-item.ts";
 import { VocabTerm } from "./vocab-term.ts";
 
@@ -30,6 +30,16 @@ export const Reward = z.strictObject({
   collectible: Collectible.optional(),
 });
 
+/**
+ * Topic list thumbnail (frontmatter cover_image: <image key>): an Image already in the lesson, named
+ * by its content-cli image key (learn.explore.explore_water, q3.q3_river). content-cli validate
+ * checks the key (cover_image_unknown); build fills `asset` from that Image.
+ */
+export const CoverImage = z.strictObject({
+  image_key: z.string().regex(/^[a-z][a-z0-9_]{0,39}(\.[a-z0-9_]{1,40})*$/, "phải là khoá hình: các phần a-z 0-9 _ nối bằng dấu chấm, vd learn.explore.explore_water"),
+  asset: AssetHash.optional(),
+});
+
 export const Lesson = z.strictObject({
   kind: z.literal("lesson"),
   schema_version: SchemaVersion,
@@ -47,6 +57,7 @@ export const Lesson = z.strictObject({
   ai_draft: z.boolean().default(false),
   // SK-080: optional thinking tool of the lesson (the app stores it, does not draw it yet).
   thinking_tool: ThinkingTool.optional(),
+  cover_image: CoverImage.optional(),
   warmup: z.array(WarmupItem).max(3),
   learn: z.array(LearnBlock).min(1),
   // SK-078: optional; a lesson with no Chơi step has no `play` key (never null).
@@ -59,5 +70,6 @@ export const Lesson = z.strictObject({
 });
 
 export type Reward = z.infer<typeof Reward>;
+export type CoverImage = z.infer<typeof CoverImage>;
 export type Lesson = z.infer<typeof Lesson>;
 export type LessonInput = z.input<typeof Lesson>;

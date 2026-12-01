@@ -53,7 +53,9 @@ export type IssueCode =
   | "hint_too_long"
   | "hint_names_position"
   | "alt_words_en"
-  | "key_point_picture";
+  | "key_point_picture"
+  | "cover_image_unknown"
+  | "lesson_order_duplicate";
 
 /** Level of each code. format_not_rendered: error in build, warning in validate. */
 export const ISSUE_LEVELS: Readonly<Record<IssueCode, Severity | "build: error, validate: warning">> = {
@@ -113,6 +115,12 @@ export const ISSUE_LEVELS: Readonly<Record<IssueCode, Severity | "build: error, 
   // SK-069: VoiceOver text of a picture, and the picture of each key point on Tổng kết.
   alt_words_en: "warning",
   key_point_picture: "warning",
+  // Topic list thumbnail (design/play-ui/topic-lessons-spec.md 2.4-2.5): frontmatter cover_image names
+  // an image key the lesson does not have. An error: build could not fill the asset.
+  cover_image_unknown: "error",
+  // Two live lessons of one topic with the same `order`: list order and "Bài n" become ambiguous.
+  // Archived lessons (SK-062) are left out, so a live lesson may reuse the number of an archived one.
+  lesson_order_duplicate: "error",
 };
 
 /** SK-033 codes: build folds them into one count line per file instead of one line each. */
@@ -221,6 +229,39 @@ export function formatIssue(issue: Issue): string {
   return `${issue.file} ${displayPointer(issue.pointer)} ${issueText(issue)}`;
 }
 
+/**
+ * cover_image_unknown: frontmatter cover_image (JSON cover_image.image_key) must be the image key of
+ * an Image of this lesson, as in its image selection file (learn.explore.explore_water, q3.q3_river).
+ * The pictures of a dropped tray (legacy_tray_images) do not count: they are not in the pack.
+ */
+function checkCoverImage(lesson: AgeDoc, push: Push): void {
+  const cover = lesson.data.cover_image as { image_key?: unknown } | undefined;
+  if (typeof cover?.image_key !== "string") return;
+  const key = cover.image_key;
+  const refs = imageRefs("lesson", lesson.data);
+  if (refs.some((ref) => ref.key === key)) return;
+  const hint = findRef(refs, key.slice(key.lastIndexOf(".") + 1));
+  const legacy = legacyTrayKeyRefs(lesson.data).some((ref) => ref.key === key);
+  const why = legacy ? "đây là hình của khay cũ đã bỏ (SK-078), không vào gói" : "bài không có hình mang khoá này";
+  push(lesson, "/cover_image", "cover_image_unknown", `cover_image: ${key}: ${why}${hint ? ` (có phải ${hint.key}?)` : ""}; dùng khoá hình như trong file chọn ảnh của bài (vd ${refs[0]?.key ?? "learn.explore.explore_water"})`);
+}
+
+/** lesson_order_duplicate: live lessons of one topic (archived ones already left out) sharing an `order`. */
+function checkOrderDuplicates(live: AgeDoc[], push: Push): void {
+  const byOrder = new Map<number, AgeDoc[]>();
+  for (const lesson of live) {
+    const order = Number(lesson.data.order);
+    byOrder.set(order, [...(byOrder.get(order) ?? []), lesson]);
+  }
+  for (const [order, same] of byOrder) {
+    if (same.length < 2) continue;
+    for (const lesson of same) {
+      const others = same.filter((other) => other !== lesson).map((other) => String(other.data.slug));
+      push(lesson, "/order", "lesson_order_duplicate", `order ${order} trùng với bài ${others.join(", ")} cùng chủ đề (không tính bài lưu kho): thứ tự danh sách và số "Bài ${order}" không rõ; đổi order và tên file của một bài`);
+    }
+  }
+}
+
 export function checkAgeRules(docs: AgeDoc[], rules: Rules, options: AgeRulesOptions): Issue[] {
   const issues: Issue[] = [];
   const topics = docs.filter((doc) => doc.data.kind === "topic");
@@ -279,7 +320,9 @@ export function checkAgeRules(docs: AgeDoc[], rules: Rules, options: AgeRulesOpt
       checkLayoutMismatch(lesson, push);
       checkSort(lesson, lesson.data.play as Sort | undefined, authoring, group, { topic: String(topic.data.slug), slug: String(lesson.data.slug), order: Number(lesson.data.order) }, push);
       if (authoring?.vocab_item_uses_lesson_word === true) checkVocabItems(lesson, push);
+      checkCoverImage(lesson, push);
     }
+    checkOrderDuplicates(live, push);
     if (authoring?.multi_choice_correct_spread !== undefined) checkCorrectSpread(topic, live, authoring.multi_choice_correct_spread, group, push);
     if (authoring?.image_search_keywords === true) {
       for (const doc of [topic, ...own]) {

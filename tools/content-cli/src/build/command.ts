@@ -492,6 +492,15 @@ export async function runBuild(options: BuildOptions): Promise<number> {
       const asset = assetOfImage.get(input)?.get(pointer);
       if (asset !== undefined) image.asset = asset;
     }
+    // Topic list thumbnail: cover_image.image_key names an Image of this lesson (validate checked it,
+    // cover_image_unknown); the pack gets that Image's asset. No picture yet: no asset, the app picks one.
+    const cover = copy.cover_image as { image_key?: string; asset?: string } | undefined;
+    if (input.data.kind === "lesson" && typeof cover?.image_key === "string") {
+      const ref = imageRefs("lesson", input.data).find((candidate) => candidate.key === cover.image_key);
+      const asset = ref ? assetOfImage.get(input)?.get(ref.pointer) : undefined;
+      if (asset !== undefined) cover.asset = asset;
+      else warnings.push(`${input.display} /cover_image: hình ${cover.image_key} chưa có ảnh; gói không có cover_image.asset, app tự chọn ảnh thu nhỏ`);
+    }
     return copy;
   };
   const groupIndex = (input: Input) => AGE_GROUPS.indexOf(input.data.age_group as (typeof AGE_GROUPS)[number]);

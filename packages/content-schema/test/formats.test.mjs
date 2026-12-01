@@ -292,3 +292,17 @@ test("thinking_tool (SK-080): optional, one of 12 values", () => {
   expectRejected(lesson, "/thinking_tool");
   assert.equal(validLesson().schema_version, 1, "schema_version stays 1");
 });
+
+test("cover_image (topic list thumbnail): optional { image_key, asset? }", () => {
+  const lesson = validLesson();
+  lesson.cover_image = { image_key: "learn.explore.explore_water" };
+  assert.deepEqual(check([lesson]).errors, []);
+  lesson.cover_image = { image_key: "q3", asset: "a".repeat(64) };
+  assert.deepEqual(check([lesson]).errors, []);
+  lesson.cover_image = { image_key: "Q3.river" };
+  expectRejected(lesson, "/cover_image/image_key");
+  lesson.cover_image = "q3";
+  expectRejected(lesson, "/cover_image");
+  lesson.cover_image = { image_key: "q3", alt: s("x") };
+  assert.ok(check([lesson]).errors.length > 0, "unknown field in cover_image");
+});

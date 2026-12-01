@@ -75,6 +75,10 @@
           "$ref": "common.schema.json#/$defs/ThinkingTool",
           "description": "SK-080, tuỳ chọn: hình tư duy của bài (frontmatter thinking_tool:). App lưu, chưa vẽ; content-cli cảnh báo arrange_layout_mismatch khi layout của Chơi/câu 5 lệch hình này"
         },
+        "cover_image": {
+          "$ref": "#/$defs/CoverImage",
+          "description": "Tuỳ chọn (frontmatter cover_image: <khoá hình>): ảnh thu nhỏ của bài ở danh sách bài (design/play-ui/topic-lessons-spec.md 2.4 bước 4). Trỏ tới một Image có sẵn trong chính bài, không phải ảnh mới. App: thiếu khoá hoặc thiếu asset thì tự chọn ảnh ở phần Học"
+        },
         "warmup": {
           "type": "array",
           "items": {
@@ -169,6 +173,23 @@
           "$ref": "collectible.schema.json#/$defs/Collectible"
         }
       },
+      "additionalProperties": false
+    },
+    "CoverImage": {
+      "description": "Ảnh thu nhỏ của bài. image_key = khoá hình của content-cli (khoá trong file chọn ảnh content/images/…, vd learn.explore.explore_water, q3.q3_river); content-cli validate báo cover_image_unknown khi bài không có hình mang khoá này. asset: build điền bằng asset của hình đó (không viết tay); hình chưa có ảnh thì không có asset",
+      "type": "object",
+      "properties": {
+        "image_key": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9_]{0,39}(\\.[a-z0-9_]{1,40})*$"
+        },
+        "asset": {
+          "$ref": "common.schema.json#/$defs/AssetHash"
+        }
+      },
+      "required": [
+        "image_key"
+      ],
       "additionalProperties": false
     }
   }

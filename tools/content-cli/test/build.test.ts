@@ -585,6 +585,38 @@ describe("build với ảnh (SK-033: file chọn ảnh + cache ảnh giả)", ()
     assert.match(bad.stdout, /giấy phép "CC BY-SA 4\.0" không hợp quy tắc/);
   });
 
+  test("cover_image (topic-lessons-spec 2.4 bước 4): gói có cover_image.asset của hình mang khoá đó; hình chưa có ảnh thì cảnh báo, không asset; khoá lạ thì exit 1 cover_image_unknown", () => {
+    writeSelection({ "learn.explore.explore_carb": PICK_A, w2: PICK_B });
+    const withCover = (key: string) => (lesson: Record<string, any>) => {
+      withSortPlay(lesson);
+      lesson.cover_image = { image_key: key };
+    };
+    const buildWith = (name: string, key: string) => {
+      const cover = makeWorkspace(path.join(root, name), withCover(key));
+      const out = path.join(root, name, "pack");
+      return { out, run: runCli(...cover.files, "--out", out, "--cache", cover.cacheDir, "--images", selectionDir, "--image-cache", imageCacheDir, "--rules", rulesFile) };
+    };
+    const packLesson = (out: string) => {
+      const [topic] = readJsonFile(path.join(out, "catalog/v1/manifest.json")).topics;
+      return JSON.parse(readFileSync(path.join(out, topic.path), "utf8")).lessons[0];
+    };
+
+    const good = buildWith("cover-good", "learn.explore.explore_carb");
+    assert.equal(good.run.status, 0, good.run.stderr);
+    assert.deepEqual(packLesson(good.out).cover_image, { image_key: "learn.explore.explore_carb", asset: sha256Of.get(PICK_A.file_url) });
+    const check = spawnSync("sh", [path.join(CLI_ROOT, "scripts", "check-pack.sh"), good.out], { encoding: "utf8" });
+    assert.equal(check.status, 0, check.stdout + check.stderr);
+
+    const noPicture = buildWith("cover-none", "learn.explore.explore_protein");
+    assert.equal(noPicture.run.status, 0, noPicture.run.stderr);
+    assert.deepEqual(packLesson(noPicture.out).cover_image, { image_key: "learn.explore.explore_protein" });
+    assert.match(noPicture.run.stdout, /\/cover_image: hình learn\.explore\.explore_protein chưa có ảnh; gói không có cover_image\.asset/);
+
+    const unknown = buildWith("cover-unknown", "explore_carb");
+    assert.equal(unknown.run.status, 1);
+    assert.match(unknown.run.stderr, /\/cover_image \[cover_image_unknown\] cover_image: explore_carb: bài không có hình mang khoá này \(có phải learn\.explore\.explore_carb\?\)/);
+  });
+
   test("ảnh lệch khung (Duy 13/11, SK-043): cảnh báo tên bài, khoá, tỉ lệ ảnh, tỉ lệ khung, gợi ý crop; vẫn build", () => {
     // B (683×1024, dọc 2:3) ở thẻ lựa chọn q1 (Discoverer A2, khung 5:2): lệch ×3,75 > max_factor 2,2.
     // B làm hình câu hỏi w2 (khung 4:3): lệch ×2, không báo. A (1024×768) ở kệ Chơi và nhóm Học (1:1): lệch ×1,33, không báo.

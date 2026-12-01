@@ -110,6 +110,7 @@ Luật theo nhóm tuổi (format được dùng, số lựa chọn, hình bắt 
 | `warmup` | QuizItem[0..3], mỗi câu **bắt buộc** có `recall_from` |
 | `learn` | LearnBlock[1..] |
 | `play?` | PlayBlock (0 hoặc 1). SK-078: tuỳ chọn; bài không có Chơi thì **không có khoá** `play` (không dùng `null`, `null` bị từ chối) |
+| `cover_image?` | Tuỳ chọn: ảnh thu nhỏ của bài ở danh sách bài (`design/play-ui/topic-lessons-spec.md` 2.4 bước 4). `{ image_key, asset? }` (`$defs/CoverImage`, đóng): `image_key` = khoá hình đầy đủ của một Image có sẵn trong bài (khoá file chọn ảnh, vd `learn.explore.explore_insects`); content-cli kiểm khoá có thật (`cover_image_unknown`); `asset` do `build` điền bằng asset của hình đó. App chỉ đọc `asset`, thiếu thì tự chọn |
 | `legacy_tray_images?` | Chỉ lúc soạn (SK-078, T1): mảng khoá hình (khoá file chọn ảnh, vd `tray.tray_sea`, không rỗng, không trùng) của khay `build_tray` mà `content-cli import` đã bỏ. Để đường JSON (validate trên `.build/json`, `tts`, `build`) biết ảnh của khay cũ như đường markdown. `build` xoá khoá này khỏi gói: app không bao giờ thấy |
 | `quiz` | QuizItem[], đúng 6, **không** câu nào có `recall_from` |
 | `vocab` | VocabTerm[4..8] |

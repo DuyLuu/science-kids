@@ -20,8 +20,9 @@ const CONTRACT = {
   Topic: "kind schema_version id slug age_group order title question? strand level difficulty prerequisite_topic_ids is_free oak_unit_ref? sensitive? archived? ai_draft? misconceptions",
   Difficulty: "abstraction prior_knowledge misconception vocabulary science_skill",
   Misconception: "id key statement correction note?",
-  Lesson: "kind schema_version id topic_id slug order stage title objective key_points est_minutes sensitive? archived? ai_draft? thinking_tool? warmup learn play? legacy_tray_images? quiz vocab reward", // legacy_tray_images: SK-078, authoring only (build removes it); thinking_tool: SK-080
+  Lesson: "kind schema_version id topic_id slug order stage title objective key_points est_minutes sensitive? archived? ai_draft? thinking_tool? cover_image? warmup learn play? legacy_tray_images? quiz vocab reward", // legacy_tray_images: SK-078, authoring only (build removes it); thinking_tool: SK-080
   Reward: "collectible?",
+  CoverImage: "image_key asset?", // topic list thumbnail (topic-lessons-spec 2.4 step 4)
   BlockBase: BLOCK_BASE,
   ExploreGroups: `${BLOCK_BASE} prompt groups complete_when`,
   ExploreGroup: "key label color sentence image? examples fact?",

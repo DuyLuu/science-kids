@@ -89,6 +89,9 @@ describe("bảng mã và bảng format → bản app", () => {
       // SK-069: alt.en length, key point pictures of Tổng kết.
       alt_words_en: "warning",
       key_point_picture: "warning",
+      // Topic list thumbnails (topic-lessons-spec 2.5): cover_image key, two live lessons with one order.
+      cover_image_unknown: "error",
+      lesson_order_duplicate: "error",
     });
   });
 
@@ -989,5 +992,53 @@ describe("SK-080: arrange_board theo nhóm tuổi", () => {
     const codes = arrangeIssues(explorerQ5).filter((issue) => issue.pointer.startsWith("/quiz/4")).map((issue) => issue.code);
     assert.ok(codes.includes("age_format_not_allowed"), JSON.stringify(codes));
     assert.equal(codes.includes("format_not_rendered"), false);
+  });
+});
+
+describe("cover_image_unknown và lesson_order_duplicate (topic-lessons-spec 2.5)", () => {
+  const docs = () => LESSON1.map(doc);
+  const codes = (list: AgeDoc[], code: string) => checkAgeRules(list, rules!, { minAppVersion: "0.3.0", mode: "validate", rulesDisplay: "x" }).filter((issue) => issue.code === code);
+
+  test("cover_image: khoá hình có trong bài thì không báo; khoá lạ, khoá ngắn, khoá khay cũ thì lỗi ở /cover_image, có gợi ý", () => {
+    const withCover = (key: string) => {
+      const list = docs();
+      list[1]!.data.cover_image = { image_key: key };
+      return codes(list, "cover_image_unknown");
+    };
+    assert.deepEqual(codes(docs(), "cover_image_unknown"), []);
+    assert.deepEqual(withCover("learn.explore.explore_carb"), []);
+    assert.deepEqual(withCover("w2"), []);
+    const short = withCover("explore_carb");
+    assert.deepEqual(short.map(({ pointer, severity }) => [pointer, severity]), [["/cover_image", "error"]]);
+    assert.match(short[0]!.message, /^cover_image: explore_carb: bài không có hình mang khoá này \(có phải learn\.explore\.explore_carb\?\); dùng khoá hình như trong file chọn ảnh/);
+    assert.equal(withCover("learn.explore.explore_moon").length, 1);
+    // SK-078: a picture of the dropped tray is not in the pack.
+    const tray = docs();
+    tray[1]!.data.legacy_tray_images = ["tray.tray_rice"];
+    tray[1]!.data.cover_image = { image_key: "tray.tray_rice" };
+    const legacy = codes(tray, "cover_image_unknown");
+    assert.equal(legacy.length, 1);
+    assert.match(legacy[0]!.message, /khay cũ đã bỏ/);
+  });
+
+  test("order trùng trong chủ đề: lỗi ở /order của cả hai bài; bài lưu kho không tính; chủ đề khác không tính", () => {
+    const twin = (edit: (lesson: Record<string, any>) => void = () => {}) => {
+      const list = docs();
+      const copy = structuredClone(list[1]!);
+      copy.display = "twin.json";
+      copy.data.id = "00000000-0000-4000-8000-0000000000aa";
+      copy.data.slug = "ban-sao";
+      edit(copy.data);
+      return [...list, copy];
+    };
+    const both = codes(twin(), "lesson_order_duplicate");
+    assert.deepEqual(both.map(({ file, pointer, severity }) => [path.basename(file), pointer, severity]), [
+      [path.basename(LESSON1[1]!), "/order", "error"],
+      ["twin.json", "/order", "error"],
+    ]);
+    assert.match(both[1]!.message, /^order 1 trùng với bài thuc-an-cho-ta-nhung-gi cùng chủ đề \(không tính bài lưu kho\)/);
+    assert.deepEqual(codes(twin((lesson) => (lesson.archived = true)), "lesson_order_duplicate"), []);
+    assert.deepEqual(codes(twin((lesson) => (lesson.order = 2)), "lesson_order_duplicate"), []);
+    assert.deepEqual(codes(twin((lesson) => (lesson.topic_id = "00000000-0000-4000-8000-0000000000bb")), "lesson_order_duplicate"), []);
   });
 });
