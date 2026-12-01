@@ -27,7 +27,7 @@ Bé dùng iPad (dọc hoặc ngang) thấy mỗi màn có bố cục riêng tậ
 | A | Trang chủ / Hành trình, chọn chủ đề, danh sách bài, onboarding | artboard iPad dọc + ngang | làm theo canvas | todo |
 | B | Học (trang nhóm, "Bé có biết?", Từ mới), Tổng kết bài, Thưởng | như trên | như trên | todo |
 | C | Chơi: giỏ Explorer một giỏ, giỏ Discoverer mọi giỏ, màn phóng to, `arrange_board` 4 layout | như trên | như trên | tester ĐẠT 01/12 (vòng 2), chờ pm nghiệm thu |
-| D | Quiz mọi format + Khởi động (chọn ảnh, chọn chữ, Đúng/Sai, `order_sequence`, `picture_bar_chart`, điền từ…), phiếu kết quả, gợi ý SK-084 | như trên | như trên | tester ĐẠT 01/12 (vòng 2), chờ pm nghiệm thu; D2 (T18 + ba điều kiện) còn lại |
+| D | Quiz mọi format + Khởi động (chọn ảnh, chọn chữ, Đúng/Sai, `order_sequence`, `picture_bar_chart`, điền từ…), phiếu kết quả, gợi ý SK-084 | như trên | như trên | D + D2 tester ĐẠT 02/12 |
 | E | Bộ sưu tập (Thẻ, Từ vựng, Huy hiệu), Góc phụ huynh, Cài đặt, Nguồn hình | như trên | như trên | todo |
 
 Thứ tự: designer làm cả A–E trên canvas trước (một lượt, ưu tiên B, C, D vì là màn bé dùng lâu nhất), PM duyệt nhanh theo nguyên tắc trên; rồi ios-dev làm B → C → D → A → E, mỗi mục một commit; tester kiểm từng mục trên simulator iPad.
@@ -156,6 +156,8 @@ Các file sinh bằng `design/play-ui/ipad-gen/` (Python, README trong thư mụ
   - Nút Kiểm tra / Xong / Tiếp là nút mũi tên không chữ: đồng ý cho Explorer. Discoverer đọc được chữ; giữ mũi tên cho thống nhất với iPhone cũng được, miễn `accessibilityLabel` là "Kiểm tra" / "Câu tiếp".
   - Tên lựa chọn Discoverer chồng góc dưới trái ảnh (tester ghi): giữ như iPhone; artboard sửa theo.
 - **tester 01/12 (vòng 2) → ios-dev (T12, góp ý): thẻ Từ mới iPad nay bị kẹp `maxHeight: grid.cellHeight`.** `ExplorerLearnStep.swift:280` đổi `minHeight:` thành `minHeight: … , maxHeight: grid.cellHeight` để hai cột bằng nhau; với Dynamic Type lớn (AX1 trở lên) chữ từ + nghĩa có thể bị cắt trong ô 150. Chưa kiểm được ở lượt này (test chạy cỡ chữ mặc định). Đề nghị kiểm bằng mắt một lần ở cỡ chữ lớn nhất, hoặc cho ô cao thêm khi `dynamicTypeSize >= .accessibility1`.
+
+- **ios-dev 01/12 (D2) → content-editor: duyệt chuỗi luật `multi_choice` Discoverer.** Key `lesson.multi.instruction` trong `apps/ios/ScienceKids/Resources/Localizable.xcstrings`: EN "Choose all the right answers." (đề xuất), VI "Chọn tất cả đáp án đúng." (chữ designer). Hiện dưới bóng nói ở iPad (Be Vietnam Pro 15, `Tokens.Role.textSecondary`). Thêm key VoiceOver `lesson.quiz.next_question` EN "Next question" / VI "Câu tiếp" cho mũi tên sang câu kế. Đổi chữ thì sửa thẳng trong file đó (hoặc ghi vào đây, ios-dev sửa).
 
 ## Kết quả ios-dev mục B (01/12)
 
@@ -545,3 +547,402 @@ Lượt iPhone 16 `3E0435D8` (log `…/scratchpad/sk112d2/iphone-run.log`):
 - Dynamic Type lớn (khoang đáy, thẻ Từ mới T12), VoiceOver thật trên iPad, Split View 1/2 và 1/3, iPad 13 inch, Giảm chuyển động ở nhánh iPad Quiz (test chạy `-SKReduceMotion YES`).
 - Dòng tự tạo thư mục ảnh của `LessonUITests` **chưa thật sự chạy**: thư mục `SK_SCREENSHOT_DIR` được tạo sẵn theo yêu cầu lượt chạy, còn `SK_CONTRAST_SHOT_DIR` (thư mục chưa có) không sinh ảnh nào vì lượt audit không có ô nào lệch tương phản.
 
+
+## Kết quả designer T18 (01/12)
+
+Làm token `layout.ipad.grid.*` và artboard mục D theo chốt T18 + các lệch pm nhận ("pm chốt (01/12, lượt 2)"). Không sửa `apps/ios`, chưa chạy `npm run export:swift` vào app, không publish canvas, không commit.
+
+### Token: đổi tên lá (ios-dev đổi `IPadChoiceGrid`, tester đổi số trong `IPadChoiceGridTests`, `SK112QuizIPadUITests`)
+Bỏ hai lá cũ:
+- `layout.ipad.grid.choice_picture_explorer` (`Tokens.Layout.Ipad.Grid.choicePictureExplorer`, ô 220 × 270 / 200 × 260)
+- `layout.ipad.grid.choice_picture_discoverer` (`Tokens.Layout.Ipad.Grid.choicePictureDiscoverer`, ô 232 × 200 / 216 × 196)
+
+Thay bằng nhóm `layout.ipad.grid.choice_picture` (Swift `Tokens.Layout.Ipad.Grid.ChoicePicture.*`, 13 lá). `grid` không có bề rộng nên mỗi cỡ có thêm một lá `_width` (bề ngoài thẻ):
+
+| Lá | Swift | Giá trị | Dùng khi |
+| --- | --- | --- | --- |
+| `column_portrait` + `column_portrait_width` | `columnPortrait`, `columnPortraitWidth` | 1 cột, thẻ 424 × 184, khe 20 | Dọc: Explorer 3 lựa chọn; Discoverer 2–3 (ảnh 5:2) |
+| `column_landscape` + `column_landscape_width` | `columnLandscape`, `columnLandscapeWidth` | 1 cột, thẻ 334 × 148, khe 20 | Ngang, như trên |
+| `pair` + `pair_width` | `pair`, `pairWidth` | 2 cột, thẻ 340 × 210, khe 20 | Explorer 2 lựa chọn (17:10), dọc và ngang |
+| `square_portrait` | `squarePortrait` | 4 cột, ô vuông 177, khe 16 | Dọc: Explorer 4 lựa chọn (1:1) |
+| `square_landscape` | `squareLandscape` | 4 cột, ô vuông 166, khe 16 | Ngang: Explorer 4 lựa chọn |
+| `tall_portrait` + `tall_portrait_width` | `tallPortrait`, `tallPortraitWidth` | 3 cột, ô 200 × 250, khe 16 | Dọc: Discoverer ≥ 4 (4:5); 5–6 là 3 × 2 (cao 516); 4 một hàng co rộng về 177, cao giữ 250 |
+| `tall_landscape` + `tall_landscape_width` | `tallLandscape`, `tallLandscapeWidth` | 3 cột, ô 184 × 230, khe 16 | Ngang: như trên; 3 × 2 cao 476; 4 một hàng co về 166, cao giữ 230 |
+| `picture_inset` | `pictureInset` | 12 | Đệm giấy quanh ảnh: ô ảnh = thẻ − 24 mỗi chiều (400 × 160, 310 × 124, 316 × 186, 153, 142, 176 × 226, 160 × 206); tên Discoverer chồng cách mép ảnh 12 |
+
+- Ảnh trong thẻ `fill` (phủ ô ảnh, cắt giữa), bỏ `fillWidth`.
+- Lựa chọn chỉ có chữ (`texts`) đang lấy khe từ `choicePictureDiscoverer.columnGap` (16): đổi sang `ChoicePicture.squarePortrait.columnGap` (cùng 16) hoặc một hằng riêng.
+- Explorer có 5+ lựa chọn chưa có trong nội dung; nếu gặp thì dùng `square_*` theo luật 3 × 2 / 4 × 2.
+- `layout.ipad.zoom_card_width` (T9a): giữ `$value` 380, mô tả nay ghi "ruột thẻ 380, padding 14 (bề ngoài 408); ảnh trong thẻ 380 × 290", có nguồn.
+- Đếm lá: 218 → 229 (`node scripts/export-swift.mjs --out <scratchpad>`: 229 lá = 229 hằng, sinh được `Tokens.Layout.Ipad.Grid.ChoicePicture`).
+
+### `npm test` (packages/design-tokens): 8 qua, 2 đỏ, **lệch dự kiến**
+Đỏ: `committed Tokens.swift is up to date` và `CLI --check …` vì `apps/ios/Packages/SKKit/Sources/DesignSystem/Generated/Tokens.swift` chưa sinh lại (thiếu 13 lá `layout.ipad.grid.choice_picture.*`, thừa `choice_picture_explorer`, `choice_picture_discoverer`). ios-dev chạy `cd packages/design-tokens && npm run export:swift` đầu D2, cùng lúc đổi `IPadChoiceGrid` (app sẽ không build tới khi đổi vì hai hằng cũ biến mất). `TokensExportTests` của SKKit cũng đỏ tới lúc đó.
+
+### Artboard (`design/play-ui/ipad-gen/gen_d.py`, chạy lại sinh 6 file `iPad-{Quiz,QuizResult,Warmup}-{Portrait,Landscape}.dc.html`)
+- `fmt_pick`, `warmup` Explorer: cỡ thẻ theo số lựa chọn như bảng trên (hàm `pick_cells`, thẻ mới `pic_card`: ảnh phủ ô ảnh, đệm 12). Board Quiz có tweak mới `choices` (2, 3, 4, 6 Discoverer); chỉ đổi định dạng chọn ảnh.
+- Discoverer: tên lựa chọn là chip giấy chồng góc dưới trái ảnh (như iPhone SK-043); `multi_choice` (6) có ô đánh dấu 28 góc trên phải, dòng "Chọn tất cả đáp án đúng." dưới bóng nói (Be Vietnam Pro 15, `#4E4336`; **chữ nháp, content-editor chốt chuỗi**) và nút mũi tên 360 aria-label "Kiểm tra". Chạm là trả lời ở mọi định dạng khác: bỏ nút Kiểm tra ở chọn 1 ảnh, chọn chữ, Đúng/Sai, biểu đồ, điền từ và Khởi động Discoverer; bỏ mọi nhãn hướng dẫn dưới bóng nói khác.
+- Header: Discoverer ô vuông câu 22 khe 6 trên chip giấy 56 (aria "Câu 3 trên 6"), Explorer chấm câu 24 / hiện tại 30, khe 9 (xong gỉ đồng, hiện tại vàng hoè, còn lại lõm). Khởi động: 2 ô.
+- Phiếu kết quả: Discoverer đúng = triện + lời giải thích + loa + mũi tên 300 (aria "Câu tiếp") + chip XP; sai lần 1 = mẩu giấy gập trong khoang, **không nút "Thử lại"** (multi giữ Kiểm tra cạnh mẩu); hết lượt = linh vật + đáp án + mũi tên. Explorer đúng = chỉ mũi tên 220 (aria "Câu tiếp"), thẻ đúng vẫn đóng triện lá tre. Gợi ý bậc 2: bàn tay đặt bên phải thẻ đúng (cột thẻ).
+- `canvas_update.py`: idempotent (gỡ mọi hậu tố "· cũ (khung 600), thay bằng iPad-… SK-112" rồi gắn một lần); đã chạy hai lần liên tiếp, kết quả như nhau; 6 tiêu đề hết lặp. Ghi chú `ipad112Rules`, `ipad112Quiz`, `ipad112QuizResult`, `ipad112Warmup` cập nhật số T18.
+- Đã chụp Chrome headless mọi khối mới (dọc + ngang): vừa khung, không tràn; cột 3 thẻ dọc cao 592, ngang 484; 3 × 2 Discoverer dọc 516 / ngang 476 + khoang 140.
+
+### File đã sửa
+`packages/design-tokens/tokens.json`, `packages/design-tokens/README.md`, `design/play-ui/ipad-gen/gen_d.py`, `design/play-ui/ipad-gen/canvas_update.py`, `design/play-ui/project/canvas.json`, `design/play-ui/project/iPad-{Quiz,QuizResult,Warmup}-{Portrait,Landscape}.dc.html`. Canvas chưa publish.
+
+### Chưa chắc
+- Discoverer 4 lựa chọn một hàng: ô co về 177 × 250 / 166 × 230 (0,7 : 1), ảnh 4:5 cắt nhẹ hai bên; nếu nhìn trên máy thấy hẹp thì đổi sang 2 × 2 (cần pm vì đi ngược quyết định 2).
+- Khởi động Discoverer (điền từ) bỏ nút Kiểm tra vì app chỉ có Kiểm tra ở `multi_choice` và `arrange_board`; nếu điền từ trên app có bước xác nhận thì artboard thêm lại.
+- Tiếng Anh của dòng `multi_choice` chưa có (artboard chỉ in tiếng Việt); content-editor quyết chuỗi hai ngôn ngữ.
+- Header Explorer trên app có nút VI; artboard chưa vẽ (không thuộc lượt này).
+
+## ios-dev D2 (01/12)
+
+Chưa commit. Lượt này chỉ code + `npm run export:swift` + `xcodebuild build-for-testing -project ScienceKids.xcodeproj -scheme ScienceKids -destination 'generic/platform=iOS Simulator' -derivedDataPath <scratchpad>/sk112d2-dd`: `** TEST BUILD SUCCEEDED **` (log `…/scratchpad/sk112d2-build.log`; `IPadChoiceGridTests` và `SK112QuizIPadUITests` có trong bản build). Không `xcodegen` (không thêm file). **Chưa chạy test nào, không boot simulator.**
+
+### Đã làm
+- **Token:** `cd packages/design-tokens && npm run export:swift` → `Tokens.swift` 229 lá = 229 hằng; `npm test` **10/10 pass**. Hai lá cũ `choicePictureExplorer/Discoverer` hết chỗ dùng.
+- **T18, `IPadChoiceGrid.pictures` (`IPadQuizParts.swift`)** theo `Tokens.Layout.Ipad.Grid.ChoicePicture.*`: Explorer 1–2 lựa chọn `pair` 340 × 210 một hàng (dọc và ngang); 3 lựa chọn một cột `column` 424 × 184 dọc / 334 × 148 ngang, khe 20; 4 lựa chọn một hàng ô vuông 177 / 166; 5+ ô vuông 3 × 2 / 4 × 2. Discoverer 1–3 lựa chọn cùng cột 5:2; ≥ 4 ô `tall` 200 × 250 / 184 × 230 (4 một hàng co rộng còn 177 / 166, cao giữ), 5–6 là 3 × 2, 7–8 là 4 × 2. Ô không rộng hơn token, co theo vùng hẹp (Split View). Thêm `IPadChoiceGrid.pictureInset` (= token 12) và `pictureBox` (ô ảnh = ô − 24 mỗi chiều). Lựa chọn chữ lấy khe từ `ChoicePicture.squarePortrait.columnGap` (16).
+- **Ảnh trong thẻ:** Explorer và Discoverer trên iPad đệm 12 (`picture_inset`) thay 8, ảnh ghim đúng `pictureBox`, thẻ ghim bề rộng ô (Discoverer giờ cũng ghim như T15 của Explorer). Tên lựa chọn Discoverer chồng cách mép ảnh 12 (cách mép thẻ 24). iPhone không đổi (`cellWidth == nil` → đệm 8 như cũ).
+- **Ba điều kiện:** (1) `multi_choice` Discoverer iPad: dòng `lesson.multi.instruction` dưới bóng nói trong vùng lời (Be Vietnam Pro 15 `Typography.body`, `Role.textSecondary`, id `lesson.multi.instruction`). (2) Thẻ đúng Explorer vẫn đóng triện: `ExplorerCardFace` đặt `Seal(.check)` khi `look == .right` ở cả iPhone và iPad, D2 không đụng (đã kiểm code). (3) Nhãn VoiceOver mũi tên: Kiểm tra của `multi_choice` dùng `lesson.check` ("Check" / "Kiểm tra", trước là "Xong, kiểm tra"); mũi tên sau câu đã chấm (`IPadResultSheet`, `DiscovererResultSheet`, `ExplorerNextButton`) đọc `lesson.quiz.next_question` ("Next question" / "Câu tiếp") khi còn câu sau; câu cuối Khởi động giữ "Vào bài học", câu cuối Quiz giữ "Tiếp" (sang Tổng kết, không phải câu).
+- **T21:** `RightAnswerMark` chỉ đo (đáy thẻ theo `.global` và theo không gian tên `lesson.explorer.answers`); mỏ neo cuộn `Color.clear` 28 pt nằm trong `.background` của **khối đáp án** (`RightAnswerAnchor`, đặt ngay dưới đáy thẻ đúng bằng `padding(.top:)`), không còn trong khung nút → thẻ đúng cao bằng thẻ sai. iPhone giữ hành vi SK-084: vẫn `scrollTo(rightAnswerAnchor, anchor: .bottom)`, mỏ neo vẫn 28 pt dưới thẻ đúng.
+- **Test:** `IPadChoiceGridTests` viết lại theo số mới (Discoverer cột 2–3, tall 4 và 6, Explorer pair / cột / ô vuông, `pictureBox`, khe lựa chọn chữ); `narrowZoneShrinksCells` (T16) giữ dạng `CGFloat`, đổi ca sang 6 lựa chọn vì 3 lựa chọn giờ là cột. `SK112QuizIPadUITests`: `checkQuestion` tính ô mong đợi theo số lựa chọn (`pictureGrid`, như `IPadChoiceGrid`); lựa chọn ảnh dạng cột kiểm cùng `minX`, khe 20, tâm vùng; giữ T19 (bộ đếm ±17) và T20 (đọc thẻ thấp nhất), thêm khẳng định T21 (thẻ cao nhất cũng bằng ô); thêm nhãn "Next question" (mũi tên phiếu kết quả Discoverer, mũi tên Explorer câu đầu Quiz), "Check" và dòng luật "Choose all the right answers." trong vùng lời ở `multi_choice`.
+
+### Quyết định đã ghi (ios-dev, D2)
+- Ảnh vẫn qua `ContentPicture(box: .fillWidth)` nhưng hộp ảnh ghim đúng tỉ lệ ô, nên `PictureFit` chọn `fill` (cắt giữa) cho mọi ảnh đúng khung; chỉ ảnh lệch khung > 2,2 lần (vd ảnh dọc trong ô 5:2) mới hiện nguyên — giữ lưới an toàn SK-043 thay vì ép `fill` tuyệt đối.
+- Dòng luật `multi_choice` chỉ trên iPad (artboard iPad); iPhone chưa có trên canvas nên chưa thêm. → designer: muốn iPhone có luôn thì ghi vào đây.
+- Phím `lesson.multi.done` ("Xong, kiểm tra") còn trong `Localizable.xcstrings` nhưng không còn chỗ dùng; Kiểm tra của `arrange_board` giữ `lesson.arrange.a11y.check` (ngoài phạm vi ba điều kiện).
+
+### Cho tester (D2)
+- **iPad Air 11-inch (M3)**, một lượt: `-only-testing:LessonPlayerTests/IPadChoiceGridTests` (hoặc cả `LessonPlayerTests`), `-only-testing:ScienceKidsUITests/SK112QuizIPadUITests` (**chạy hết cả hai test**, kể cả phần sau Khởi động chưa từng chạy), `ScienceKidsUITests/SK084ExplorerHintUITests`, `ScienceKidsUITests/IPadLayoutUITests` (ảnh màn Quiz Discoverer đổi lưới).
+- **iPhone 16**, một lượt: `ScienceKidsUITests/SK084ExplorerHintUITests` (T21: cuộn tới đáp án đúng dưới thanh, `assertAboveTheBar` vẫn +28), `ScienceKidsUITests/LessonUITests` (nhãn mũi tên đổi, `testAccessibilityAudit`).
+- So ảnh: Khởi động Explorer (2 thẻ 340 × 210), Quiz Explorer 3 lựa chọn (cột), Khởi động Discoverer 3 lựa chọn (cột 424 × 184 / 334 × 148), `multi_choice` (dòng luật dưới bóng nói), với artboard `iPad-{Quiz,Warmup}-*` mới của designer.
+
+### Chưa chắc
+- Chưa nhìn màn nào. Cột 3 thẻ Explorer dọc cao 592 trong vùng cuộn ~616 (tính, chưa đo); ngang 484 / ~504.
+- T21: mỏ neo cũ có `offset(y: 28)` (khung bố cục ở đáy thẻ), mỏ neo mới có khung thật dưới thẻ 28 pt; nếu `scrollTo` cũ thực ra canh theo khung bố cục thì iPhone giờ cuộn thêm tối đa 28 pt (thẻ vẫn trên thanh, khe ≥ 28). Cần lượt iPhone `SK084ExplorerHintUITests` xác nhận.
+- Số lựa chọn của `multi_choice` trong bài mẫu Discoverer chưa đếm; test tự tính theo số nút nên đúng cả 3 (cột) lẫn 4+ (tall).
+- Chuỗi EN dòng luật chờ content-editor duyệt.
+
+## Kết quả tester D2 (01/12)
+
+**D2: CHƯA ĐẠT — một lỗi chặn trên iPhone (T22), không commit.** T18 (cỡ ô theo số lựa chọn, ảnh phủ ô) và T21 trên iPad đạt và đo được; ba đỏ của lượt iPad là lỗi của test, tester đã sửa và chứng minh app đúng bằng số đo của chính lượt này (T23, T24, T25, **chưa chạy lại** theo luật một lượt); nhưng lượt iPhone đỏ ở `SK084ExplorerHintUITests/testSingleChoiceAndTrueFalseLadder`: sau khi chạm sai Đúng/Sai, app **không rảnh (non-idle) 12,5 giây** — lượt iPhone trước D2 chỗ này mất 1,2 giây — đúng đường code T21 vừa đổi. Trong ba điều kiện, chỉ điều kiện (2) triện thẻ đúng Explorer kiểm được bằng ảnh; (1) dòng "Chọn tất cả đáp án đúng" và (3) nhãn "Kiểm tra"/"Câu tiếp" của Discoverer **chưa chạy tới** vì `SK112QuizIPadUITests/testDiscovererQuizBothWays` dừng ở khẳng định đầu (T25).
+
+### Lượt test (mỗi máy một lượt, không chạy lại; iPad xong mới bật iPhone; không `content-cli`)
+
+`cd packages/design-tokens && npm test`: **10/10 pass** (gồm `committed Tokens.swift is up to date` và `CLI --check`) → `Tokens.swift` 229 lá khớp `tokens.json`.
+
+Lượt iPad (iPad Air 11-inch M3 `9AE0EA6E`, log `…/scratchpad/sk112d3/ipad-run.log`, `.xcresult` và 26 ảnh cùng thư mục; `-only-testing`: `DesignSystemTests`, `LessonPlayerTests`, `SK112QuizIPadUITests`, `SK084ExplorerHintUITests`, `IPadLayoutUITests`):
+
+```
+	 Executed 4 tests, with 1 failure (0 unexpected) in 269.595 (269.600) seconds
+	 Executed 2 tests, with 0 failures (0 unexpected) in 57.931 (57.935) seconds
+	 Executed 2 tests, with 1 failure (0 unexpected) in 71.035 (71.038) seconds
+	 Executed 8 tests, with 2 failures (0 unexpected) in 398.561 (398.578) seconds
+✘ Test run with 67 tests failed after 0.509 seconds with 1 issue.
+✔ Test run with 267 tests passed after 6.742 seconds.
+Failing tests:
+	IPadLayoutUITests.testScreensAndScreenshots()
+	SK112QuizIPadUITests.testDiscovererQuizBothWays()
+	TokensExportTests.everyLeafHasAConstant()
+** TEST FAILED **
+```
+
+- `LessonPlayerTests` **267 pass** (264 → 267: `IPadChoiceGridTests` viết lại theo T18, thêm `explorerTwoPicturesAsAPair`, `explorerFourSquares`, `discovererFewChoicesInOneColumn`) → **lưới T18 đúng token ở cả hai chiều**.
+- `DesignSystemTests` **66/67**, đỏ duy nhất `TokensExportTests.everyLeafHasAConstant` (số lá 218 cũ → T23).
+- `IPadLayoutUITests` **3/4**: `testHomeTouchTargetsBothWays`, `testRotationKeepsTheLearnPage`, `testRotationKeepsTheQuizState` (81,7 s, **T13 vẫn đạt**: `lesson.progress` đọc "Câu 3 trên 6" qua 4 lần xoay, hai lựa chọn `multi_choice` giữ nguyên) xanh; `testScreensAndScreenshots` đỏ vì số ô quiz cũ → T24.
+- `SK084ExplorerHintUITests` trên iPad **2/2 pass** (19,9 s và 38,0 s; `testReduceMotionStillHints` vẫn `slack: 0`) → T14 giữ nguyên sau khi đổi lưới.
+- `SK112QuizIPadUITests` **1/2**: `testExplorerQuizBothWays` **pass 65,2 s — lần đầu chạy hết cả hai chiều** (Khởi động, Đúng/Sai trong Quiz, `order_sequence`, mũi tên 220, nhãn "Next question", khẳng định T21 "không thẻ nào cao hơn ô"); `testDiscovererQuizBothWays` đỏ ở 5,8 s tại khẳng định đầu (T25) nên phần Discoverer sau Khởi động **không chạy**.
+
+Lượt iPhone 16 `3E0435D8` (log `…/scratchpad/sk112d3/iphone-run.log`, 26 ảnh `…/sk112d3/iphone/`):
+
+```
+	 Executed 9 tests, with 1 test skipped and 0 failures (0 unexpected) in 824.578 (824.586) seconds
+	 Executed 2 tests, with 1 failure (0 unexpected) in 64.895 (64.898) seconds
+	 Executed 11 tests, with 1 test skipped and 1 failure (0 unexpected) in 889.473 (889.489) seconds
+Failing tests:
+	SK084ExplorerHintUITests.testSingleChoiceAndTrueFalseLadder()
+** TEST FAILED **
+```
+
+- `LessonUITests` **8 pass, 1 skip** (`testGoldenPathWithSystemReduceMotion`, skip có sẵn), gồm `testAccessibilityAudit` và `testEveryButtonIsAtLeast56ptAndLabelled` → nhãn mũi tên mới ("Next question") không làm hỏng nhãn hay vùng chạm trên iPhone.
+- `SK084ExplorerHintUITests` **1/2**: `testReduceMotionStillHints` pass (19,1 s, `assertAboveTheBar` `slack: 0` → mỏ neo mới vẫn cuộn thẻ đúng lên trên thanh khi Giảm chuyển động); `testSingleChoiceAndTrueFalseLadder` **đỏ** → T22.
+- Hai máy đã tắt (`simctl list devices booted` trống). VOLUME_DOWN ×20: phiên tester **không có** tool `mcp__Claude_Code_iOS_Simulator__control`; không mở app tay, mọi lượt chạy qua `SKApp.make()` (SK-113) nên đã tắt tiếng.
+
+### Từng điểm của D2
+
+- **T18 cỡ ô theo số lựa chọn: ĐẠT** (đo được trong lượt, in trong log):
+  - Explorer 2 lựa chọn `pair`: dọc `(60, 593.5, 340 × 210)` và `(420, 593.5, 340 × 210)` → khe 20, hàng rộng 700, tâm 410 = tâm vùng; ngang `(442, 349.5)` và `(802, 349.5)` cùng 340 × 210, tâm 811 = tâm vùng nội dung.
+  - Explorer 3 lựa chọn và Discoverer 2–3 lựa chọn `column` dọc: thẻ `424 × 184`, cùng `minX` 198, hai khe đúng **20**, tâm 410, cột cao 592 (`(198, 363.5)`, `(198, 567.5)`, `(198, 771.5)`).
+  - Discoverer ≥ 4 lựa chọn `tall`: dọc `(32, 531, 177 × 250)`, ngang `(436, 257.5, 166 × 230)` (bốn lần đo ở `testRotationKeepsTheQuizState`, `multi_choice` giữ lựa chọn qua xoay).
+  - **Ảnh phủ ô (`fill`)**: ảnh `…/sk112d3/ipad/sk084-01-idle.png` (Explorer 3 lựa chọn: vịt, sen, nón lá phủ kín ô ảnh 400 × 160, hết nửa thẻ giấy trống của vòng trước) và `…/ipad-air-11-inch-m3-ipad-08-warmup-right-portrait.png` (Discoverer: hộp, đồng hồ, bóng; tên "ball" chồng góc dưới trái ảnh; triện ĐÚNG).
+  - Vùng chạm: thẻ thấp nhất 148 (ngang) / 184 (dọc) ≥ 72.
+- **Ba điều kiện:** (1) dòng `lesson.multi.instruction` — **chưa kiểm trên máy** (test Discoverer dừng trước); chuỗi có đủ `en` "Choose all the right answers." và `vi` "Chọn tất cả đáp án đúng.", đặt trong vùng lời, dùng `Typography.body` + `Role.textSecondary` (không hard-code màu). (2) **ĐẠT**: thẻ đúng Explorer vẫn đóng triện lá tre trên iPad, không có tờ "Great!", chỉ mũi tên 220 góc dưới phải (`…/sk112d3/ipad/sk112d-x-right-portrait.png`; code `ExplorerParts.swift:210` `Seal(icon: .check…)` khi `look == .right`). (3) **ĐẠT phần Explorer** (`next.label == "Next question"` xanh ở cả dọc và ngang); **chưa kiểm** nhãn "Check" của `multi_choice` và "Next question" của phiếu kết quả Discoverer.
+- **T21 mỏ neo ra ngoài nút: ĐẠT trên iPad, KHÔNG ĐẠT trên iPhone.** iPad: khẳng định mới "no card taller than its cell" xanh cho mọi thẻ Explorer (trước D2 thẻ đúng cao hơn ô 28). iPhone: xem T22.
+- **Token mới: ĐẠT.** `npm test` 10/10, 229 lá = 229 hằng, `Tokens.Layout.Ipad.Grid.ChoicePicture` có đủ 13 lá; mô tả `zoom_card_width` đã sửa theo T9a. Chỉ số đếm trong `TokensExportTests` còn cũ (T23).
+- **T4 (canvas lặp tiêu đề): ĐẠT, đóng.** `canvas.json` 107 board, `order` khớp `boards`, không board nào trỏ tới file thiếu, **không tiêu đề nào lặp hậu tố**; chép `canvas_update.py` + `canvas.json` ra scratchpad chạy **hai lần liên tiếp** cho kết quả byte-giống nhau và **giống hệt** `canvas.json` trong repo → script idempotent và file trong repo đúng là kết quả của script.
+
+### Lỗi mới
+
+- **T22 → ios-dev (lỗi, chặn D2): trên iPhone, sau khi bé chạm sai thẻ Đúng/Sai (Khởi động Explorer), app bận 12,5 giây rồi mới hiện gợi ý bậc 2.** Tái hiện: iPhone 16, `TestContent/explorer/fixture-explorer-ios`, Khởi động câu 2 (Đúng/Sai), chạm mặt sai; `ScienceKidsUITests/SK084ExplorerHintUITests/testSingleChoiceAndTrueFalseLadder`, `SK084ExplorerHintUITests.swift:106`: `XCTAssertTrue failed - true / false wrong once → bậc 2; hint=strong`. Mong đợi: gợi ý lên bậc 2 trong vài trăm ms như trước D2. Thực tế: `wait(timeout: 10)` hết giờ; thông báo lỗi (đọc ngay sau đó) lại thấy `hint=strong`, tức app **có** lên bậc 2 nhưng muộn. Bằng chứng là khoảng lặng trong log: lượt này `t = 32.29s Find the "lesson.explorer.hint"` rồi **t = 44.78s** mới có truy vấn kế (XCUITest chờ app rảnh trước mỗi truy vấn) — lượt iPhone trước D2 cùng chỗ (`…/scratchpad/sk112d2/iphone-run.log`) poll đều 0,3 s một lần và đạt bậc 2 ở t ≈ 32,2 s, tức **1,2 s**. Nghi nguyên nhân: T21 (`ExplorerQuestionStep.swift:558-600`) — `RightAnswerMark` nay ghi `rightAnswerLocalBottom` qua `onGeometryChange(… .named(RightAnswerAnchor.space))`, `RightAnswerAnchor` lấy số đó làm `padding(.top:)` cho mỏ neo trong `.background` của khối đáp án, rồi `scrollTo(rightAnswerAnchor, anchor: .bottom)` cuộn tới mỏ neo đó: mỗi lần cuộn lại đổi hình học → đổi state → đổi mỏ neo, nên SwiftUI chạy vòng cho tới khi tắt dần. Khớp với hai dấu hiệu: (a) nhánh Giảm chuyển động (không animation) **không** gặp (`testReduceMotionStillHints` xanh, `slack: 0`); (b) iPad **không** gặp (nhánh iPad không cuộn tới mỏ neo). Đề nghị: đo mỏ neo một lần (hoặc giữ `.background` trên thẻ nhưng bỏ nó khỏi cây accessibility bằng `accessibilityElement(children: .contain)` ở nút) rồi chạy lại `SK084ExplorerHintUITests` trên iPhone.
+- **T23 → ios-dev (lỗi của test, tester đã sửa, CHƯA chạy lại): `TokensExportTests` còn đếm 218 lá.** `Packages/SKKit/Tests/DesignSystemTests/TokensExportTests.swift:205`: `Expectation failed: (leaves.count → 229) == 218`. App đúng: `npm test` của design-tokens 10/10, `Tokens.swift` đã sinh lại 229 lá = 229 hằng (T18 bỏ 2 lá, thêm 13). Đã đổi `#expect(leaves.count == 229)` kèm lý do.
+- **T24 → ios-dev (lỗi của test, tester đã sửa, CHƯA chạy lại): `IPadLayoutUITests` còn mong ô quiz 232 × 200.** `IPadLayoutUITests.swift:256`: `XCTAssertEqualWithAccuracy failed: ("184.0") is not equal to ("200.0") +/- ("1.0") - quiz cell (198.0, 342.5, 424.0, 184.0)`. App đúng: câu quiz đầu có 3 lựa chọn ảnh → theo T18 là cột thẻ 5:2 `424 × 184`, tâm 198 + 212 = 410 = tâm màn 820. Đã đổi kỳ vọng sang `424 × 184` dọc / `334 × 148` ngang (số ngang lấy từ token và `IPadChoiceGridTests`, **chưa đo trên máy**).
+- **T25 → ios-dev, pm (lỗi của test, tester đã sửa, CHƯA chạy lại): `checkQuestion` so khe cột theo thứ tự nội dung, mà lựa chọn bị xáo.** `SK112QuizIPadUITests.swift:53` (qua `checkQuestion`): `XCTAssertEqualWithAccuracy failed: ("-592.0") is not equal to ("20.0") +/- ("1.5") - portrait: the column's gap [(198.0, 567.5, 424.0, 184.0), (198.0, 771.5, 424.0, 184.0), (198.0, 363.5, 424.0, 184.0)]`. App đúng: ba thẻ cùng `minX` 198, cùng 424 × 184; sắp theo y (363,5 → 567,5 → 771,5) thì hai khe đúng **20** và cột cao 592 như `column_portrait`. Lỗi ở test: `LessonSession.swift:469` xáo lựa chọn mỗi lượt (`SeededOrder.shuffled`), nên mảng `answers` là thứ tự nội dung chứ không phải thứ tự trên màn; khẳng định kiểu hàng trước đây không quan tâm thứ tự nên không lộ. Đã đổi: sắp thẻ theo `minY` trước khi so khe. **Hệ quả**: cả nhánh Discoverer của `SK112QuizIPadUITests` (điền từ, `multi_choice` + dòng luật + nhãn "Check", Đúng/Sai, phiếu kết quả) vẫn **chưa từng chạy hết** — chạy đầu lượt D3.
+- **T26 → ios-dev (góp ý): `lesson.multi.done` ("Xong, kiểm tra" / "Done, check") thành chuỗi chết.** Không còn chỗ dùng trong `apps/ios` sau khi nút Kiểm tra đổi sang `lesson.check`; bỏ khỏi `Localizable.xcstrings` hoặc ghi lý do giữ.
+
+### So ảnh với artboard
+
+Ảnh app: `…/scratchpad/sk112d3/ipad/` (10 ảnh `IPadLayoutUITests` + 8 `sk084-*` + 8 `sk112d-x-*`), iPhone `…/sk112d3/iphone/`. Artboard designer: `…/scratchpad/t18/png/`.
+- Khởi động Explorer 2 lựa chọn (`sk112d-x-warmup-portrait`) ↔ `iPad-Quiz-Portrait-0.png`: hai thẻ 340 × 210 một hàng, khe 20, canh giữa vùng — **khớp**. Thẻ trong app nằm thấp hơn artboard ~70 pt (artboard canh giữa khoảng giữa bóng nói và khoang đáy) nhưng vẫn trong vùng nội dung; không chặn.
+- Khởi động Explorer 3 lựa chọn (`sk084-01-idle`) ↔ `iPad-Warmup-Portrait-0.png`: một cột ba thẻ 5:2, ảnh phủ ô, canh giữa — **khớp**, hết lệch T18.
+- Khởi động Discoverer (`ipad-08-warmup-right-portrait`) ↔ `iPad-Warmup-Portrait-1.png`: cột ba thẻ 424 × 184, tên chồng góc dưới trái ảnh, phiếu kết quả trong khoang đáy — **khớp** (artboard vẽ Khởi động Discoverer là điền từ, app bài mẫu là chọn ảnh; khác nội dung, không khác bố cục).
+- `multi_choice` Discoverer ↔ `iPad-Quiz-Portrait-8.png`: **chưa có ảnh app** ở lượt này (test dừng trước), chỉ có số đo ô 177 × 250 / 166 × 230 từ `testRotationKeepsTheQuizState` — khớp ô `tall` của artboard. Dòng luật dưới bóng nói chưa nhìn được.
+- Còn lệch cũ đã ghi, không đổi: ô bước trên app không có nhãn, còn artboard có (T2a).
+
+### Chưa kiểm
+
+- **Nhánh Discoverer của `SK112QuizIPadUITests` vẫn chưa chạy hết** (lần thứ ba): điền từ, `multi_choice` (dòng luật, nhãn "Check", nút 360), Đúng/Sai Discoverer, phiếu kết quả + nhãn "Câu tiếp" của Discoverer, cả hai chiều.
+- Ba sửa test T23, T24, T25 chưa chạy lại; trong T24 số ngang (334 × 148) chưa đo trên máy.
+- Cột thẻ 5:2 ở **ngang** (334 × 148, cao 484) chưa đo trên máy; `picture_bar_chart`, lựa chọn chỉ có chữ, `arrange_board` trong Quiz trên iPad (bài mẫu không có).
+- Dynamic Type lớn, VoiceOver thật trên iPad, Split View 1/2 và 1/3, iPad 13 inch, Giảm chuyển động của nhánh iPad Quiz (test chạy `-SKReduceMotion YES` nên đã có một phần).
+- Âm lượng simulator: không bấm được VOLUME_DOWN (phiên tester không có tool simulator); các lượt đều chạy qua `SKApp.make()` nên đã tắt tiếng.
+
+
+## ios-dev D2 vòng 2 (01/12)
+
+Chỉ code + `xcodebuild build-for-testing -destination 'generic/platform=iOS Simulator'` (derivedData riêng trong scratchpad): **build qua, exit 0**. Không boot simulator, không chạy test, không commit. Giữ nguyên các sửa test T23, T24, T25 của tester.
+
+**T22: nguyên nhân.** Không phải vòng lặp hình học thuần mà là ghi `@State` mỗi khung hình. Trong D2, `RightAnswerMark` đo `maxY` của thẻ đúng trong không gian `lesson.explorer.answers` và ghi vào `@State rightAnswerLocalBottom`, mà `body` của bước đọc state này (truyền vào `RightAnswerAnchor`). Modifier đó nằm **sau** `.choiceHint`, và ở bậc 2 nhịp nảy là `keyframeAnimator` + `scaleEffect`, chạy lại nội dung **mỗi khung hình**; độ nhấc `offset` cũng có hoạt ảnh. `scaleEffect`/`offset` làm khung đo thay đổi, nên mỗi khung hình của độ nhấc và của ba nhịp nảy (lặp mỗi 4 s) đều: ghi state → tính lại cả `body` của bước → dàn lại nội dung ScrollView (mỏ neo đổi `padding`) → đo lại. Luồng chính không lúc nào rảnh, XCUITest phải chờ ~12,5 s mới đọc được đầu dò. Khớp với cả hai dấu hiệu tester ghi: Giảm chuyển động không có `scaleEffect` nên xanh; iPad thì nhánh vùng không gắn `showStrong` nên bậc 2 không bao giờ hiện, không có nảy (xem phát hiện thêm bên dưới). Trước D2, mỏ neo là `.background` của thẻ, không có state nào được `body` đọc (`rightAnswerBottom` chỉ đọc trong task), nên không gặp lỗi này.
+
+**Cách sửa** (`apps/ios/Packages/SKKit/Sources/LessonPlayer/Views/ExplorerQuestionStep.swift`):
+- Bỏ `rightAnswerLocalBottom` và `RightAnswerAnchor`.
+- `RightAnswerMark(isRight:scrolls:bottom:)`: `scrolls = metrics.ipadZones == nil`. Ở chỗ có cuộn (iPhone, khung giấy Split View) dùng lại đúng mỏ neo trước D2 (`.background(alignment: .bottom)` cao 28, `offset 28`, `.id(rightAnswerAnchor)`) cùng phép đo `.global` → iPhone hành xử như SK-084 trước D2. Ở vùng iPad thì không có mỏ neo và không đo gì, vì nhánh iPad không bao giờ cuộn tới mỏ neo (không có gì che đáp án) → khung thẻ đúng bằng ô (T21).
+- Lý do giữ mỏ neo cũ trên iPhone: đây là cách duy nhất không cần state đọc trong `body`. Hệ quả đã biết (có từ trước D2): trên iPhone, khung accessibility của thẻ đúng dài thêm 28 pt xuống dưới. Không có test iPhone nào kiểm điều này, và T21 chỉ yêu cầu cho iPad.
+
+**Phát hiện thêm (sửa luôn, nhờ tester kiểm):** nhánh `ipadBody` (từ SK-112 D, trước D2) không có task nào bật `strongReady`, nên `shownHint` ở bậc 2 luôn là `.off`. Kết quả là trên iPad thẻ đúng không nhấc, không nảy, và với Giảm chuyển động thì không có bàn tay đứng yên (ảnh `…/sk112d3/ipad/sk084-12-rm-strong.png`: thẻ vịt vàng nhưng không có tay). Test SK-084 vẫn xanh vì đầu dò đọc `hintLevel` chứ không đọc `shownHint`. Đã thêm `.task(id: hintLevel == .strong) { strongReady = hintLevel == .strong }` vào `ipadBody`: iPad bật bậc 2 ngay, không có đổi cỡ Đúng/Sai hay cuộn để chờ.
+
+**T26:** đã xoá `lesson.multi.done` khỏi `apps/ios/ScienceKids/Resources/Localizable.xcstrings`; grep toàn `apps/ios` không còn chỗ dùng. File vẫn là JSON hợp lệ.
+
+**File đổi:** `apps/ios/Packages/SKKit/Sources/LessonPlayer/Views/ExplorerQuestionStep.swift`, `apps/ios/ScienceKids/Resources/Localizable.xcstrings`.
+
+**Lệnh test đề nghị** (mỗi máy một lượt, iPad xong mới bật iPhone; sau khi boot thì VOLUME_DOWN ×20):
+- iPad (thứ tự `-only-testing`): `ScienceKidsUITests/SK112QuizIPadUITests` trước (nhánh Discoverer chưa từng chạy hết, và T25), rồi `ScienceKidsUITests/IPadLayoutUITests` (T24), `SKKit` `DesignSystemTests` (T23), `LessonPlayerTests`. Nên chạy thêm `ScienceKidsUITests/SK084ExplorerHintUITests` trên iPad, vì bậc 2 nay hiện thật (nhấc + nảy). Cần kiểm bằng ảnh: tay đứng yên ở `sk084-12-rm-strong`, và khẳng định T21 "no card taller than its cell" vẫn xanh khi thẻ đúng đang nhấc.
+- iPhone 16: `ScienceKidsUITests/SK084ExplorerHintUITests` (T22: bậc 2 ~1 s như trước D2), `ScienceKidsUITests/SK084OrderHintUITests`, `ScienceKidsUITests/LessonUITests`.
+
+**Chưa chắc:** chưa đo trên máy. Nguyên nhân T22 suy từ code và hai dấu hiệu của tester, chưa có profile. Nếu iPhone vẫn chậm thì nghi phạm kế là phép đo `.global` của `rightAnswerBottom` trong lúc cuộn (có từ trước D2, nên ít khả năng).
+
+## Kết quả tester D2 vòng 2 (01/12)
+
+**D2: CHƯA ĐẠT — một lỗi chặn mới trên iPad (T27), không commit.** T22 đã **hết trên iPhone** (`testSingleChoiceAndTrueFalseLadder` 37,98 s, đúng bằng 37,87 s của lượt trước D2) nhưng **chuyển sang iPad**: trên iPad, sau khi bé chạm sai thẻ ở Khởi động Explorer, app không rảnh **974 giây** rồi mới trả lời được — chính đường bậc 2 mà `strongReady` của vòng 2 vừa bật lên cho iPad. T18, T21, T23, T24, T25, T26 và ba điều kiện (lần đầu chạy hết nhánh Discoverer) đều đạt; `npm test` 10/10; `LessonPlayerTests` 267 và `DesignSystemTests` 67 xanh; `SK112QuizIPadUITests` 2/2 và `IPadLayoutUITests` 4/4 xanh. Lượt iPhone còn một đỏ nữa, `LessonUITests/testAccessibilityAudit` (audit hết giờ sau 1952 s), chưa tách được khỏi tình trạng máy (xem "Môi trường").
+
+### Lượt test (mỗi máy một lượt, không chạy lại; iPad xong mới bật iPhone; không `content-cli`)
+
+`cd packages/design-tokens && npm test`: **10/10 pass** (gồm `committed Tokens.swift is up to date` và `CLI --check`) → `Tokens.swift` 229 lá khớp `tokens.json`.
+
+Lượt iPad (iPad Air 11-inch M3 `9AE0EA6E`, log `…/scratchpad/sk112d4/ipad-run.log`, `.xcresult` + 24 ảnh ở `…/sk112d4/ipad/`; `-only-testing` theo thứ tự ios-dev đề nghị: `SK112QuizIPadUITests`, `IPadLayoutUITests`, `DesignSystemTests`, `LessonPlayerTests`, `SK084ExplorerHintUITests`):
+
+```
+	 Executed 4 tests, with 0 failures (0 unexpected) in 3746.482 (3746.485) seconds
+	 Executed 2 tests, with 1 failure (0 unexpected) in 1010.112 (1010.113) seconds
+	 Executed 2 tests, with 0 failures (0 unexpected) in 818.788 (818.792) seconds
+	 Executed 8 tests, with 1 failure (0 unexpected) in 5575.382 (5575.393) seconds
+✔ Test run with 67 tests passed after 0.443 seconds.
+✔ Test run with 267 tests passed after 5.968 seconds.
+Failing tests:
+	SK084ExplorerHintUITests.testSingleChoiceAndTrueFalseLadder()
+** TEST FAILED **
+```
+
+- `DesignSystemTests` **67/67 pass** → **T23 đóng** (229 lá).
+- `LessonPlayerTests` **267/267 pass** (lưới T18 đúng token ở cả hai chiều).
+- `SK112QuizIPadUITests` **2/2 pass**: `testDiscovererQuizBothWays` 751,9 s — **lần đầu chạy hết nhánh Discoverer** (điền từ, `multi_choice` + dòng luật + nhãn "Check", Đúng/Sai, phiếu kết quả, cả dọc lẫn ngang) → **T25 đóng**; `testExplorerQuizBothWays` 66,9 s.
+- `IPadLayoutUITests` **4/4 pass** (`testHomeTouchTargetsBothWays`, `testRotationKeepsTheLearnPage`, `testRotationKeepsTheQuizState`, `testScreensAndScreenshots`) → **T24 đóng** (ô quiz 424 × 184 dọc, 334 × 148 ngang đo được).
+- `SK084ExplorerHintUITests` trên iPad **1/2**: `testReduceMotionStillHints` pass 19,4 s; `testSingleChoiceAndTrueFalseLadder` **đỏ** sau 990,7 s → **T27**.
+
+Lượt iPhone 16 `3E0435D8` (log `…/scratchpad/sk112d4/iphone-run.log`, `.xcresult` cùng thư mục):
+
+```
+	 Executed 9 tests, with 2 tests skipped and 1 failure (1 unexpected) in 3952.698 (3952.705) seconds
+	 Executed 2 tests, with 0 failures (0 unexpected) in 56.898 (56.899) seconds
+	 Executed 2 tests, with 0 failures (0 unexpected) in 88.480 (88.482) seconds
+	 Executed 13 tests, with 2 tests skipped and 1 failure (1 unexpected) in 4098.076 (4098.087) seconds
+Failing tests:
+	LessonUITests.testAccessibilityAudit()
+** TEST FAILED **
+```
+
+- `SK084ExplorerHintUITests` **2/2 pass**: `testSingleChoiceAndTrueFalseLadder` **37,98 s** (trước D2: 37,87 s; vòng D2 trước: đỏ 45,8 s với khoảng lặng 12,5 s) → **T22 đóng trên iPhone**; `testReduceMotionStillHints` 18,9 s.
+- `SK084OrderHintUITests` **2/2 pass** (44,6 s và 43,9 s).
+- `LessonUITests` **6 pass, 2 skip, 1 fail**. Pass: `testCloseButtonKeepsTheAttempt`, `testCutOffAtQuestion3ResumesThere`, `testEveryButtonIsAtLeast56ptAndLabelled` (103,3 s — nhãn mũi tên mới không làm hỏng nhãn hay vùng chạm), `testFillBlankWrongTwice`, `testFourOfSixOneStar`, `testGoldenPathAllRight`. Skip: `testGoldenPathWithSystemReduceMotion` (skip có sẵn) và `testScreenshots` (**lỗi của tester**: quên đặt `SK_SCREENSHOT_DIR`, nên lượt này không có ảnh iPhone). Fail: `testAccessibilityAudit` → T28.
+- Hai máy đã tắt (`simctl list devices booted` trống). VOLUME_DOWN ×20: phiên tester **không có** tool `mcp__Claude_Code_iOS_Simulator__control`; không mở app tay, mọi lượt chạy qua `SKApp.make()` (SK-113) nên đã tắt tiếng.
+
+### Môi trường (đọc trước khi tin vào các con số thời gian)
+
+Máy Mac trong lượt này **đang tráo bộ nhớ cạn kiệt**: `vm.swapusage total = 16384.00M used = 16018.06M free = 365.94M`, load average 4–7, có lúc `fseventsd` 105 % và `softwareupdated` 51 %. Vì vậy mọi thời lượng dưới đây lớn hơn bình thường 5–10 lần (`IPadLayoutUITests` 3746 s so với 292–398 s các lượt trước; `LessonUITests/testCutOffAtQuestion3ResumesThere` 1098 s so với 95 s). **Không dùng các số này để so hiệu năng**, trừ hai chỗ sau, nơi hai test chạy liền nhau trên cùng máy, cùng phút, một nhanh một đứng:
+- iPad 23:53:22 → `testReduceMotionStillHints` **19,4 s** (bình thường), ngay sau đó `testSingleChoiceAndTrueFalseLadder` đứng **974 s** ở một chỗ duy nhất (T27).
+- iPhone cùng bài, cùng đường code, nhưng có hoạt ảnh: **37,98 s** (bình thường).
+
+### Từng điểm của D2
+
+- **T18 (cỡ ô theo số lựa chọn, ảnh phủ ô): ĐẠT, nay đo đủ cả bốn dạng và cả hai chiều** (số in trong log, `SK-112 D …`):
+  - Discoverer 3 lựa chọn, cột 5:2 — dọc `(198, 363.5)`, `(198, 567.5)`, `(198, 771.5)` đều `424 × 184`, khe 20, cột cao 592, tâm 410; **ngang** `(625, 140)`, `(625, 308)`, `(625, 476)` đều `334 × 148`, khe 20, cột cao 484, tâm 792 = tâm vùng nội dung → **hết "chưa đo" của vòng trước**.
+  - Discoverer 4 lựa chọn `tall`: dọc `(32|225|418|611, 531, 177 × 250)` khe 16, hàng 32…788 = trọn vùng 756; ngang `(436|618|800|982, 257.5, 166 × 230)`.
+  - Explorer 2 lựa chọn `pair`: dọc `(60, 593.5)` và `(420, 593.5)` `340 × 210`; ngang `(442, 349.5)` và `(802, 349.5)`.
+  - Explorer 3 lựa chọn cột: ảnh `…/sk112d4/ipad/sk084-01-idle.png`, ảnh phủ kín ô 400 × 160.
+  - Vùng chạm nhỏ nhất 148 (cột ngang) ≥ 72.
+- **Ba điều kiện: ĐẠT cả ba** (lần đầu kiểm được hai điều kiện Discoverer trên máy):
+  1. Dòng luật `multi_choice`: `A2Lesson.element(app, "lesson.multi.instruction").label == "Choose all the right answers."` và `assertInLead` xanh ở **cả dọc lẫn ngang**; nhìn thấy trong ảnh `sk112d-d-multi-portrait.png` / `-landscape.png`. Chuỗi có đủ `en` + `vi`, dùng `Typography.body` + `Role.textSecondary` (không hard-code màu). Một lệch nhỏ về chỗ đặt: T29.
+  2. Thẻ đúng Explorer vẫn đóng triện lá tre, chỉ mũi tên 220 (`sk112d-x-right-*`).
+  3. Nhãn VoiceOver: mũi tên Kiểm tra của `multi_choice` đọc **"Check"**, mũi tên phiếu kết quả Discoverer và mũi tên Explorer đọc **"Next question"** — ba khẳng định mới trong `SK112QuizIPadUITests` đều xanh ở hai chiều.
+- **T21: ĐẠT trên iPad, iPhone không đổi.** Khẳng định "no card taller than its cell" xanh ở mọi thẻ Explorer trong `testExplorerQuizBothWays`. Nhưng lượt này **chưa chứng minh được "vẫn xanh khi thẻ đúng đang nhấc"** như ios-dev nhờ: test nhấc thẻ (`testSingleChoiceAndTrueFalseLadder`) chết ở T27 trước khi đo.
+- **T22: ĐẠT trên iPhone, hỏng sang iPad.** Xem T27.
+- **T23, T24, T25: ĐẠT** (ba sửa test của tester chạy lại, xanh; nhánh Discoverer chạy hết).
+- **T26: ĐẠT.** `grep -rn "lesson.multi.done" apps/ios` không còn kết quả; `Localizable.xcstrings` parse được, 420 khoá, `lesson.multi.instruction` và `lesson.quiz.next_question` đều có đủ `en` + `vi`.
+- **`strongReady` cho iPad (phát hiện thêm của ios-dev): ĐẠT phần nhìn thấy.** Ảnh `…/sk112d4/ipad/sk084-12-rm-strong.png`: ở Giảm chuyển động, **bàn tay đứng yên đã hiện** trên thẻ con vịt (vòng trước không có tay). Đổi lại, nhánh có hoạt ảnh của cùng chỗ này là T27.
+
+### Lỗi mới
+
+- **T27 → ios-dev (lỗi, CHẶN D2): trên iPad, sau khi bé chạm sai ở Khởi động Explorer, app đứng ~16 phút rồi mới nhận chạm tiếp.** Tái hiện: iPad Air 11-inch M3, `TestContent/explorer/fixture-explorer-ios`, Khởi động câu 1 (3 lựa chọn ảnh), chạm thẻ sai `w1_lotus` lần 2 để lên gợi ý bậc 2 (thẻ đúng nhấc + nảy). Test `ScienceKidsUITests/SK084ExplorerHintUITests/testSingleChoiceAndTrueFalseLadder`, `SK084ExplorerHintUITests.swift:66`: `XCTAssertTrue failed - the feedback of the wrong card: A lotus is a flower, not an animal.; heard [… "en:A lotus is a flower, not an animal."]` — nghĩa là app **có** làm đúng, chỉ là quá muộn. Mong đợi: như iPhone cùng bài, cùng hoạt ảnh (lượt iPhone của chính lượt này: cả test 37,98 s). Thực tế: **974 giây không rảnh**, log `…/sk112d4/ipad-run.log` dòng 3488–3492 nguyên văn:
+  ```
+      t =    15.00s     Synthesize event
+      t =    15.28s     Wait for vn.sciencekids.app to idle
+      t =    15.29s Find the "debug.audio" Any
+      t =    15.57s Find the "debug.audio" Any
+      t =   989.75s Find the "debug.audio" Any
+  ```
+  (XCUITest chờ app rảnh trước mỗi truy vấn; từ t = 15,57 s tới t = 989,75 s không có truy vấn nào.) Cùng kiểu với T22 nhưng ở nhánh iPad và nặng hơn 80 lần. Ba dấu hiệu chỉ về `.task(id: hintLevel == .strong) { strongReady = … }` mới thêm vào `ipadBody` (`ExplorerQuestionStep.swift:227`): (a) trước vòng 2, iPad **không bao giờ** lên bậc 2 nên không gặp; (b) nhánh Giảm chuyển động (không `scaleEffect`) chạy ngay trước đó vẫn 19,4 s; (c) iPhone cùng đường code, có hoạt ảnh, 38 s — khác nhau đúng ở `ipadBody` (`IPadZonesStack` + `AnyLayout` + ghi `strongReady` trong `body`). Đề nghị: bật bậc 2 trên iPad mà không ghi state được `body` đọc (ví dụ tính `shownHint` thẳng từ `hintLevel` khi `ipadZones != nil`, hoặc đặt `strongReady` trong cùng `task` đã có của nhánh phone chứ không thêm `task` thứ hai), rồi chạy lại `SK084ExplorerHintUITests` trên iPad.
+- **T28 → ios-dev (lỗi, chưa chắc nguyên nhân): `LessonUITests/testAccessibilityAudit` đỏ trên iPhone, audit hết giờ.** `LessonUITests.swift:327`: `failed: caught error: "Error Domain=com.apple.dt.XCTest.XCTFuture Code=1000 "Timed out while running accessibility audit with config: <XCAXAuditConfiguration: 0x…>"`, sau **1952 s** (lượt D2 trước: pass 157 s). Lượt này máy tráo bộ nhớ cạn (xem "Môi trường") và test đứng ở `lesson.play.zoom.sort.tray_*` (màn phóng to Chơi, ngoài phạm vi D2), nên **chưa tách được** lỗi app với lỗi máy. Đề nghị: ios-dev chạy riêng `-only-testing:ScienceKidsUITests/LessonUITests/testAccessibilityAudit` một lượt trên máy rảnh trước khi đóng D2; nếu xanh thì ghi là nhiễu môi trường.
+- **T29 → ios-dev (góp ý): dòng luật `multi_choice` không thẳng hàng với bóng nói.** Ảnh `…/sk112d4/ipad/sk112d-d-multi-portrait.png`: bóng nói bắt đầu ở x ≈ 255 (chừa chỗ linh vật), còn dòng "Choose all the right answers." bắt đầu ở x ≈ 60, tức nằm **dưới linh vật** chứ không dưới bóng nói như artboard `iPad-Quiz-Portrait-8`. Ngang cũng vậy. Không chặn; nếu cố ý thì ghi lý do.
+- **T30 → ios-dev, designer (góp ý): thẻ Đúng/Sai Discoverer trên iPad cao 210, artboard 120.** Đo trong log: dọc `(32, 760, 372 × 210)` và `(416, 760, 372 × 210)`; ngang `(436, 456, 350 × 210)` và `(798, 456, 350 × 210)`. `gen_d.py:131` `hh = 150 if E else 120`. Không tràn vùng nội dung nên không chặn, nhưng hoặc app sửa theo artboard hoặc artboard sửa theo app (như T14 đã làm cho Explorer 150).
+- **T31 → ios-dev (góp ý, chưa chắc): hai ảnh của `multi_choice` không phủ ô ở khung hình đầu.** `sk112d-d-multi-portrait.png` (chụp ngay khi mở câu): hai thẻ đầu để ảnh nhỏ giữa ô giấy, hai thẻ sau phủ kín; ảnh ngang của cùng câu (`-landscape.png`, chụp sau) thì **cả bốn đều phủ kín**. Nhiều khả năng là ảnh chưa giải mã xong ở khung đầu nên `ContentPicture` dựng theo cỡ tạm; đề nghị ios-dev xem có cần giữ chỗ đúng tỉ lệ ô trong lúc ảnh đang tải (bé sẽ thấy ảnh "nhảy" một nhịp).
+
+### So ảnh với artboard
+
+Ảnh app: `…/scratchpad/sk112d4/ipad/` (18 ảnh `sk112d-{d,x}-*` của `SK112QuizIPadUITests`, 4 ảnh `sk084-*`, 1 bản ghi màn hình của lượt đỏ). Artboard: `…/scratchpad/t18/png/`. (Thiếu 10 ảnh `IPadLayoutUITests` và toàn bộ ảnh iPhone vì tester quên `SK_SCREENSHOT_DIR`.)
+- `multi_choice` Discoverer (`sk112d-d-multi-portrait/-landscape`) ↔ `iPad-Quiz-Portrait-8`: ô `tall` 177 × 250 / 166 × 230 một hàng, ô đánh dấu góc trên phải, nút mũi tên 360 trong khoang đáy, dòng luật dưới bóng nói — **khớp**, trừ chỗ đặt dòng luật (T29).
+- Phiếu kết quả Discoverer (`sk112d-d-result-portrait`) ↔ `iPad-QuizResult-Portrait-0`: cột ba thẻ 424 × 184, tên "ball" chồng góc dưới trái ảnh, triện lá tre, mẩu RIGHT + lời giải thích + loa + mũi tên 300 trong khoang 140 — **khớp**.
+- Sai lần 1 (`sk112d-d-retry-*`) ↔ `iPad-QuizResult-*-1`: mẩu giấy gập trong khoang, **không** nút "Thử lại" — khớp chốt pm.
+- Điền từ (`sk112d-d-fill-portrait`) ↔ `iPad-Quiz-Portrait-12`: câu có ô trống + ba thẻ từ trong vùng nội dung — **khớp bố cục**; thẻ từ 242,5 × 150, khe 12.
+- Khởi động Explorer 2 lựa chọn, 3 lựa chọn, Đúng/Sai, `order_sequence`: như vòng trước, **khớp**.
+- Lệch cũ không đổi: ô bước trên app không có nhãn, artboard có (T2a).
+
+### Chưa kiểm
+
+- **T21 khi thẻ đúng đang nhấc** (test chết ở T27 trước khi đo) và mọi thứ sau chỗ đứng của `testSingleChoiceAndTrueFalseLadder` trên iPad (bậc 2 Đúng/Sai, ảnh `sk084-04-tf-strong`).
+- Ảnh `IPadLayoutUITests` và ảnh iPhone của lượt này (thiếu `SK_SCREENSHOT_DIR`); `LessonUITests/testScreenshots` vì vậy bị skip.
+- `testAccessibilityAudit` trên máy rảnh (T28). Hiệu năng thật của mọi test trong lượt này (máy tráo bộ nhớ cạn).
+- `picture_bar_chart`, lựa chọn chỉ có chữ, `arrange_board` trong Quiz trên iPad (bài mẫu không có); Dynamic Type lớn; VoiceOver thật; Split View 1/2 và 1/3; iPad 13 inch.
+- Âm lượng simulator: không bấm được VOLUME_DOWN (phiên tester không có tool simulator); các lượt chạy qua `SKApp.make()` nên đã tắt tiếng.
+
+## ios-dev D2 vòng 3 (02/12)
+
+Chỉ sửa code và chạy `xcodebuild build-for-testing -project ScienceKids.xcodeproj -scheme ScienceKids -destination 'generic/platform=iOS Simulator' -derivedDataPath <scratchpad>/sk112d5-dd`, kết quả `** TEST BUILD SUCCEEDED **`, exit 0 (log `…/scratchpad/sk112d5-build.log`). Không boot simulator, không chạy test, không commit.
+
+**T27: đọc lại log thì chỗ đứng không phải bậc 2.** `SK084ExplorerHintUITests.swift:66` là `waitHeard(feedback)` của khối **bậc 1**, tức sau lần chạm sai **thứ nhất** (`w1_lotus` = `wrong[0]`), không phải lần thứ hai. Log `sk112d4/ipad-run.log`: `t = 14.96s Tap "lesson.choice.w1_lotus"` là lần chạm đầu tiên sau `sk084-01-idle`. Lúc này `hintLevel` mới là `off`: đang đọc tên nên `naming != nil`, và `soft` chỉ đến sau khi đọc xong lời. Vì vậy `.task(id: hintLevel == .strong)` của vòng 2 vẫn giữ id `false` như lúc mở màn, chưa chạy lại lần nào, nên không thể là nguyên nhân. Có thêm ba dấu hiệu:
+- Trên iPad, đoạn từ lúc chạm sai lần 1 đến khi hết lời là cùng một đường code ở D2 vòng 1 và vòng 2, chỉ khác là vòng 2 **bỏ** mỏ neo và phép đo của `RightAnswerMark` (không thêm gì). Vòng 1 chạy đúng test này trên iPad thì xanh, hết 38,0 s (`sk112d3`).
+- Trong đoạn này tôi không tìm thấy state nào được ghi theo khung hình hay theo hình học. Phép đo duy nhất là `onGeometryChange(size)` của `ContentPicture`, mà `size` không đổi khi có `scaleEffect` hay `offset`; bậc 1 còn chưa bắt đầu.
+- Sau 974 s, thông báo lỗi đọc được `heard` dừng ở "A lotus is a flower, not an animal.", chưa có câu gợi ý đọc tiếp sau đó. Như vậy cả chuỗi audio (chạy trên main actor) cũng đứng yên suốt 16 phút: luồng chính bị chặn hẳn, không phải đang bận chạy hoạt ảnh. Cùng lượt đó máy đang tráo bộ nhớ gần hết (swap trống 365 MB) và các test khác chậm 5–10 lần. Tôi nghi máy hơn là app, nhưng **chưa chứng minh được**: không có profile.
+
+**Vẫn sửa để bỏ hẳn nghi phạm**, theo yêu cầu bật bậc 2 trên iPad mà không ghi state nào:
+- Bỏ `.task(id: hintLevel == .strong) { strongReady = … }` khỏi `ipadBody`.
+- `shownHint` khi có `metrics.ipadZones` trả thẳng `hintLevel`: không đợi, không ghi `@State`. iPhone và khung giấy Split View giữ nguyên `strongReady` trong `showStrong`, đã xanh 37,98 s ở vòng 2.
+- Kết quả: trên đường iPad không còn state nào bị ghi theo khung hình hay hình học. Nhấc và nảy chỉ là `offset` và `scaleEffect` trong `ChoiceHintModifier`, không đổi khung bố cục, nên T21 ("no card taller than its cell") vẫn đúng khi thẻ đang nhấc. Giảm chuyển động: tay đứng yên hiện ngay ở bậc 2 như ảnh `sk084-12-rm-strong` vòng 2.
+
+**T28: không thấy gì mới trong D/D2 động tới màn phóng to Chơi.** Diff chưa commit (D2) không đụng file Chơi nào. Phần token chỉ thêm `Ipad.Grid.ChoicePicture.*` và bỏ hai lá `choicePicture*`, không có lá nào dùng ở Chơi. Phần Chơi của SK-112 C (`831b925`) đã có từ trước, và `testAccessibilityAudit` iPhone vẫn xanh 157 s ở D2 vòng 1, sau C. → **Nghi do máy cạn bộ nhớ.** Đề nghị chạy riêng test này một lượt trên máy rảnh.
+
+**T29: không đổi; đề nghị tester xem lại.** Artboard `iPad-Quiz-Portrait.dc.html` (biến thể `k8`) đặt `<p>Chọn tất cả đáp án đúng.</p>` làm **anh em** của hàng linh vật + bóng nói, trong `section` cột, nên dòng bắt đầu ở mép vùng lời x = 32. Ảnh `t18/png/iPad-Quiz-Portrait-8.png` cũng cho thấy dòng nằm **dưới linh vật**, không dưới bóng nói. App đang khớp artboard (x ≈ 31 pt trong `sk112d-d-multi-portrait.png`). Ở chiều ngang, artboard và app đều đặt dòng ở mép trái cột lời, dưới bóng nói, vì linh vật nằm trên bóng nói. Muốn dời vào dưới bóng nói thì designer phải sửa artboard trước (→ designer). Lệch nhỏ còn lại: artboard dùng 15/**600**, app dùng `Typography.body` (15, đậm thường). Không có token 15/600 riêng, nên tôi giữ nguyên (→ designer: muốn đậm thì thêm token).
+
+**T30 (ý kiến):** app 210 là cỡ T14 của Đúng/Sai trên iPad. Nên giữ chung một cỡ cho Explorer và Discoverer, và để artboard Discoverer theo app như T14 đã làm (`gen_d.py:131` `hh = 120`). Không sửa app. → designer.
+
+**T31 (ý kiến, chưa chắc):** ảnh `multi-portrait` có hai ảnh ngang (đảo, ruộng) hiện nguyên trong ô `tall` 153 × 226. Đây có lẽ đúng là luật `PictureFit` của SK-043 (ảnh 16:9 trong ô cao 0,68 lệch khoảng 2,6 lần, vượt ngưỡng 2,2 nên hiện nguyên) chứ không phải ảnh tải chậm. Ảnh ngang của cùng câu phủ kín cả bốn ô thì chưa giải thích được, cần nhìn lại ảnh. Nếu muốn ô `tall` luôn phủ kín thì phải đổi ngưỡng hoặc cỡ ô: việc của designer/pm, không sửa ở vòng này.
+
+**File đổi:** `apps/ios/Packages/SKKit/Sources/LessonPlayer/Views/ExplorerQuestionStep.swift`.
+
+**Lệnh test đề nghị** (máy rảnh: kiểm `sysctl vm.swapusage` trước; mỗi máy một lượt; sau khi boot thì VOLUME_DOWN ×20):
+- iPad: `-only-testing:ScienceKidsUITests/SK084ExplorerHintUITests -only-testing:ScienceKidsUITests/SK112QuizIPadUITests`
+- iPhone 16: `-only-testing:ScienceKidsUITests/SK084ExplorerHintUITests -only-testing:ScienceKidsUITests/LessonUITests/testAccessibilityAudit -only-testing:ScienceKidsUITests/LessonUITests/testScreenshots` (nhớ `SK_SCREENSHOT_DIR`).
+
+## Kết quả tester D2 vòng 3 (02/12)
+
+**D2: ĐẠT — mọi bộ xanh trên cả hai máy, không đỏ nào. T27 hết (iPad 38,4 s thay vì 990,7 s), T28 hết (audit 154,5 s pass).** Lượt này máy rảnh hơn vòng 2 nên thời lượng về đúng khoảng bình thường, qua đó cũng chứng minh T28 là nhiễu môi trường. Đã sửa bảng Phân việc dòng D và commit một lần.
+
+### Bộ nhớ trước khi chạy (đo theo yêu cầu, 02:00)
+
+- `sysctl vm.swapusage`: `total = 17408.00M  used = 15897.94M  free = 1510.06M` (vòng 2: free 365,94M → lần này rộng gấp 4).
+- `memory_pressure`: `System-wide memory free percentage: 52%`; `top -l 1`: `PhysMem: 15G used (4568M wired, 2816M compressor), 232M unused`, Load Avg 5,20.
+- Tiến trình nặng đều **không phải của tester**: `WindowServer` 9529M, `Code Helper (Renderer)` 2568M, `Code Helper (Plugin)` 1935M, ba `Google Chrome Helper` 1840/1507/1233M, `Claude Helper` 1534M. `xcrun simctl list devices booted` **trống**, không có `xcodebuild`/`XCTest` nào đang chạy → không có gì của tester để đóng, không kill tiến trình của Duy.
+- Trước lượt iPhone: `used = 15407.06M  free = 976.94M`; sau cùng `used = 15381.44M  free = 1002.56M`.
+
+### Lượt test (mỗi máy một lượt, không chạy lại; iPad xong mới bật iPhone; không `content-cli`)
+
+Không build lại từ đầu: dùng `-derivedDataPath …/scratchpad/sk112d5-dd` (bản `build-for-testing` của ios-dev lúc 01:59), đã kiểm `find apps/ios packages/design-tokens -newer <xctestrun>` **trống** trước khi chạy, nên bản chạy đúng là mã nguồn hiện tại.
+
+`cd packages/design-tokens && npm test`: **10/10 pass** (gồm `CLI --check` trên file thật).
+
+Lượt iPad (iPad Air 11-inch M3 `9AE0EA6E`, log `…/scratchpad/sk112d6/ipad-run.log`, `.xcresult` cùng thư mục; `-only-testing`: `SK084ExplorerHintUITests`, `SK112QuizIPadUITests`, `LessonPlayerTests`):
+
+```
+	 Executed 2 tests, with 0 failures (0 unexpected) in 78.078 (78.081) seconds
+	 Executed 2 tests, with 0 failures (0 unexpected) in 169.908 (169.913) seconds
+	 Executed 4 tests, with 0 failures (0 unexpected) in 247.987 (247.995) seconds
+	 Executed 4 tests, with 0 failures (0 unexpected) in 247.987 (247.997) seconds
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.001) seconds
+✔ Test run with 267 tests passed after 6.158 seconds.
+** TEST SUCCEEDED **
+```
+
+- `SK084ExplorerHintUITests` **2/2**: `testReduceMotionStillHints` 39,6 s; `testSingleChoiceAndTrueFalseLadder` **38,4 s pass** (vòng 2: đỏ 990,7 s) → **T27 đóng**.
+- `SK112QuizIPadUITests` **2/2**: `testDiscovererQuizBothWays` 105,7 s (vòng 2: 751,9 s trên máy cạn bộ nhớ), `testExplorerQuizBothWays` 64,3 s.
+- `LessonPlayerTests` (swift-testing) **267/267 pass** sau 6,16 s → lưới T18 vẫn đúng token sau khi `ExplorerQuestionStep` đổi.
+- Số đo lưới in trong log giống hệt vòng 2, không trôi: cột dọc `(198, 363.5|567.5|771.5, 424 × 184)`, cột ngang `(625, 140|308|476, 334 × 148)`, `tall` dọc `(32|225|418|611, 531, 177 × 250)` và ngang `(436|618|800|982, 257.5, 166 × 230)`, `pair` `340 × 210`, Đúng/Sai Discoverer `372 × 210` dọc / `350 × 210` ngang (T30 chưa đổi, đúng ý kiến ios-dev).
+
+Lượt iPhone 16 `3E0435D8` (log `…/scratchpad/sk112d6/iphone-run.log`, `.xcresult` cùng thư mục):
+
+```
+	 Executed 2 tests, with 1 test skipped and 0 failures (0 unexpected) in 154.627 (154.628) seconds
+	 Executed 2 tests, with 0 failures (0 unexpected) in 57.255 (57.256) seconds
+	 Executed 4 tests, with 1 test skipped and 0 failures (0 unexpected) in 211.882 (211.885) seconds
+** TEST SUCCEEDED **
+```
+
+- `LessonUITests/testAccessibilityAudit` **pass 154,5 s** → **T28 đóng** (xem dưới). `LessonUITests/testScreenshots` **skip** — lỗi của tester lần thứ hai, xem "Chưa kiểm".
+- `SK084ExplorerHintUITests` **2/2**: `testSingleChoiceAndTrueFalseLadder` **38,2 s** (vòng 2: 37,98 s; trước D2: 37,87 s) → sửa vòng 3 không đụng gì tới iPhone; `testReduceMotionStillHints` 19,1 s.
+- Hai máy đã tắt (`simctl list devices booted` trống). VOLUME_DOWN ×20: phiên tester **không có** tool `mcp__Claude_Code_iOS_Simulator__control`; không mở app tay, mọi lượt chạy qua `SKApp.make()` (SK-113) nên đã tắt tiếng.
+
+### T27 — đóng
+
+Chỗ đứng cũ nay chạy thẳng. Log vòng 3 `…/sk112d6/ipad-run.log:2590-2600` ngay sau cú chạm sai đầu tiên:
+
+```
+    t =    15.73s Tap "lesson.choice.w1_lotus" Button
+    t =    16.06s     Wait for vn.sciencekids.app to idle
+    t =    16.06s Find the "debug.audio" Any
+    t =    16.33s Find the "debug.audio" Any
+    t =    16.62s Find the "debug.audio" Any
+```
+
+Vòng 2 cùng chỗ: `t = 15.57s` rồi `t = 989.75s`. Nay nhịp poll đều 0,27–0,29 s, app rảnh liên tục, cả test hết 38,4 s. Ghi nhận ios-dev đọc lại log đúng: chỗ đứng ở **bậc 1**, không phải bậc 2, nên `.task(id:)` của vòng 2 chưa chạy lần nào — nguyên nhân thật nhiều khả năng là máy cạn bộ nhớ ở vòng 2, nhưng sửa vòng 3 (bỏ hẳn `@State` trên đường iPad, `shownHint` trả thẳng `hintLevel` khi `ipadZones != nil`) vẫn là đúng hướng và không làm hỏng gì: iPad 38,4 s, iPhone 38,2 s, Giảm chuyển động 39,6 s / 19,1 s.
+
+### T28 — đóng, là nhiễu môi trường (có bằng chứng)
+
+`LessonUITests/testAccessibilityAudit` **pass 154,5 s** trên iPhone 16, cùng bản mã nguồn đã đỏ ở vòng 2. Ba số để đối chiếu: D2 vòng 1 pass **157 s** (swap còn rộng), D2 vòng 2 **hết giờ sau 1952 s** (swap free 365,94M, mọi test chậm 5–10 lần), vòng 3 pass **154,5 s** (swap free 1510M lúc bắt đầu). Thời lượng vòng 1 và vòng 3 lệch nhau 2,5 s trong khi vòng 2 lệch 12 lần, và lần đỏ duy nhất rơi đúng vào lượt máy tráo bộ nhớ cạn — audit không hỏng theo mã nguồn, nó hết giờ vì máy. Không có thay đổi nào của D/D2 đụng tới màn phóng to Chơi (chỗ audit đứng ở vòng 2); `git diff` của lượt này không chạm file Chơi nào.
+
+### T21 lúc thẻ nhấc
+
+- Khẳng định "no card taller than its cell" trong `testExplorerQuizBothWays` **xanh** ở cả hai chiều (thẻ đứng yên).
+- Lúc thẻ **đang nhấc** thì không có khẳng định số: `SK084ExplorerHintUITests` chỉ có `assertAboveTheBar` (`SK084ExplorerHintUITests.swift:153`) và nó chỉ đo thẻ Đúng/Sai. Kiểm bằng ảnh thay thế: lần đầu chụp được bậc 2 trên iPad (vòng 2 chết trước đó). Ảnh `sk084-03-strong` (xuất từ `…/sk112d6/ipad.xcresult`, `ipad-att/A0CC5458-….png`): thẻ đúng (con vịt) nhấc và viền vàng, **nằm trọn trong ô của nó**, hai thẻ xám bên dưới không bị đẩy — mép thẻ đo trên ảnh ≈ 448 pt bề rộng so với ô 424, đúng bằng `scaleEffect` của nhịp nảy (≈ 1,05), là hoạt ảnh vẽ, không phải khung bố cục. Ba thẻ vẫn ở `y` 363,5 / 567,5 / 771,5 như log. Ảnh `sk084-04-tf-strong` (`ipad-att/89E3BCE6-….png`, cũng lần đầu chụp được): thẻ Đúng/Sai đúng được tô vàng, ảnh con trâu phủ kín khung, không thẻ nào tràn.
+- → T21 **đạt** ở mức kiểm được; "số đo lúc nhấc" vẫn chưa có khẳng định tự động (xem "Chưa kiểm").
+
+### Từng điểm còn lại của D2
+
+- **T18, ba điều kiện, T22, T23, T24, T25, T26:** giữ nguyên kết quả ĐẠT của vòng 2, lượt này chạy lại toàn bộ `SK112QuizIPadUITests` (2/2) và `LessonPlayerTests` (267) nên vẫn xanh.
+- **Token:** `npm test` 10/10, `Tokens.swift` 229 lá khớp `tokens.json`.
+- **T29, T30, T31:** nhận ý kiến ios-dev, chuyển designer, **không chặn D2**; T29 app đang khớp artboard nên tester rút lại, T30 và T31 để designer chốt.
+- **Rà diff vòng 3** (`ExplorerQuestionStep.swift`): chỉ hai chỗ — `shownHint` rẽ nhánh theo `metrics.ipadZones`, và chú thích. Không hard-code màu, không chuỗi mới, không secret, không đụng offline. `git status` vùng commit không có `Local.xcconfig` hay `.env`.
+
+### Chưa kiểm
+
+- **Ảnh iPhone lại thiếu**: `LessonUITests/testScreenshots` skip vì `SK_SCREENSHOT_DIR` không tới được runner, dù lượt này đã truyền `TEST_RUNNER_SK_SCREENSHOT_DIR` và `TEST_RUNNER_SK_SHOT_DIR` trên dòng lệnh `xcodebuild test` (log `…/sk112d6/iphone-run.log:1981`). Cùng lý do, iPad không ghi file `SK_SHOT_DIR`; ảnh iPad lượt này lấy bằng `xcrun xcresulttool export attachments` từ `.xcresult`. Lỗi của tester, không phải của app; theo luật một lượt thì **không chạy lại**. Lần sau: dùng test plan hoặc `--test-iterations`-free scheme có sẵn biến, hoặc xuất thẳng từ `.xcresult`.
+- Khẳng định số cho T21 lúc thẻ đang nhấc (cần ios-dev thêm phép đo vào `SK084ExplorerHintUITests` nếu muốn khoá lại).
+- `picture_bar_chart`, lựa chọn chỉ có chữ, `arrange_board` trong Quiz trên iPad (bài mẫu không có); Dynamic Type lớn; VoiceOver thật; Split View 1/2 và 1/3; iPad 13 inch.
+- Âm lượng simulator: không bấm được VOLUME_DOWN (phiên tester không có tool simulator); các lượt chạy qua `SKApp.make()` nên đã tắt tiếng.

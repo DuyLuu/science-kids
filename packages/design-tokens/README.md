@@ -144,7 +144,7 @@ Lưu ý khi viết code quanh `Tokens`: trong `extension Tokens…`, tên `Shape
 
 ## Số token theo nhóm
 
-Tổng **179 lá** ngày 28/10; script đếm **218 lá** ngày 01/12 sau khi thêm `layout.ipad` (34 lá). Các nhóm khác trong bảng chưa đếm lại.
+Tổng **179 lá** ngày 28/10; script đếm **218 lá** ngày 01/12 sau khi thêm `layout.ipad` (34 lá); **229 lá** sau T18 (01/12, lượt 3): `layout.ipad.grid.choice_picture_explorer` và `choice_picture_discoverer` thay bằng nhóm `layout.ipad.grid.choice_picture` (13 lá: cỡ thẻ chọn ảnh theo số lựa chọn và tỉ lệ khung ảnh, nguồn SK-112 Thảo luận T18 và `design/play-ui/ipad-gen/gen_d.py`). Các nhóm khác trong bảng chưa đếm lại.
 
 | Nhóm | Số lá | Nội dung |
 | --- | --- | --- |
@@ -163,7 +163,7 @@ Tổng **179 lá** ngày 28/10; script đếm **218 lá** ngày 01/12 sau khi th
 | motion.preset | 12 | 11 preset chung + turn của Thưởng |
 | motion.stagger | 3 | độ trễ lượt hiện |
 | motion.rules | 5 | luật motion |
-| layout | 62 | bố cục phone, iPad cũ (khung 600) và `layout.ipad` (34 lá, SK-112) |
+| layout | 73 | bố cục phone, iPad cũ (khung 600) và `layout.ipad` (45 lá, SK-112 + T18) |
 
 ## Bảng đối chiếu token ↔ canvas
 

@@ -202,7 +202,9 @@ struct TokensExportTests {
         // 176 in tokens v1 + color.la_tre, role.text_correct, role.stamp_mark (SK-013, 29/10)
         // + role.text_on_content.{do_son, vang_hoe, gi_dong, cham, nau_dat} (SK-060, designer 20/11)
         // + layout.ipad (34 leaves: SK-112, designer 01/12).
-        #expect(leaves.count == 218)
+        // + layout.ipad.grid.choice_picture (13 leaves) less the two leaves it replaces,
+        //   choice_picture_{explorer,discoverer} (SK-112 T18, designer 01/12): 218 + 11 = 229.
+        #expect(leaves.count == 229)
         #expect(constants == leaves.count)
         #expect(marked.sorted() == leaves.sorted())
     }

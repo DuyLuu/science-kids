@@ -204,6 +204,17 @@ struct DiscovererQuestionStep: View {
             .reveal(order: 0)
         } lead: {
             ipadQuestion(zones).reveal(order: 1)
+            if case .multiChoice = item.answer {
+                // SK-112 D2 (designer, pm 01/12): choosing many is the rule, so it is printed
+                // under the bubble (Be Vietnam Pro 15, chữ phụ).
+                Text("lesson.multi.instruction", bundle: .main)
+                    .typography(Tokens.Typography.body)
+                    .foregroundStyle(Tokens.Role.textSecondary)
+                    .fixedSize(horizontal: false, vertical: true)
+                    .frame(maxWidth: .infinity, alignment: .leading)
+                    .accessibilityIdentifier("lesson.multi.instruction")
+                    .reveal(order: 1)
+            }
             if phase == .warmup {
                 PaperTag(Text("lesson.warmup.tag"), style: .cut(fill: Tokens.Palette.cham, eyebrow: true))
                     .accessibilityIdentifier("lesson.warmup.tag")
@@ -639,8 +650,8 @@ struct DiscovererQuestionStep: View {
         }
     }
 
-    /// SK-112 D (quyết định 2): up to four choices in one row, 5–6 in 3 × 2, 7–8 in 4 × 2, cells
-    /// at most the token's size (`IPadChoiceGrid`); text-only choices in two columns.
+    /// SK-112 D, T18: 1–3 picture choices in one column of 5:2 cards, four in one row of tall
+    /// cells, 5–6 in 3 × 2, 7–8 in 4 × 2 (`IPadChoiceGrid`); text-only choices in two columns.
     private func ipadChoiceCards(_ options: [QuizItem.ChoiceOption], multiple: Bool, zones: LayoutMetrics.IPadZones) -> some View {
         let pictures = options.contains { $0.image != nil }
         let grid = pictures
@@ -688,18 +699,22 @@ struct DiscovererQuestionStep: View {
         .accessibilityLabel(Text("lesson.explorer.choices"))
     }
 
-    /// `cellWidth`: the iPad grid's cell (the label widths follow it, not the phone's rules).
+    /// `cellWidth`: the iPad grid's cell (the label widths follow it, not the phone's rules). T18:
+    /// on iPad the card is pinned to the cell (as Explorer, T15) and the photo fills the cell's
+    /// photo box (`picture_inset` 12), the cell having the photo's shape.
     private func choiceCard(_ option: QuizItem.ChoiceOption, height: CGFloat, multiple: Bool, order: Int, count: Int, cellWidth: CGFloat? = nil) -> some View {
         let look = multiple ? multiLook(option) : ExplorerCardLook.of(key: option.key, tried: tried, isCorrect: option.correct, status: status, naming: naming)
         let showsName = option.image == nil || look == .right || look == .answer
+        let inset = cellWidth == nil ? Tokens.Space.s8 : IPadChoiceGrid.pictureInset
         return Button {
             if multiple { toggle(option) } else { answer(.selected(option.key), pick: option.key, name: option.label) }
         } label: {
             ExplorerCardFace(look: look, showsRetry: status.isRetry, height: height, showsSeal: !multiple) {
                 if let image = option.image {
-                    ContentPicture(asset: image.asset, color: nil, size: height - 2 * Tokens.Space.s8, box: .fillWidth, accessibilityLabel: nil)
+                    ContentPicture(asset: image.asset, color: nil, size: height - 2 * inset, box: .fillWidth, accessibilityLabel: nil)
+                        .frame(width: cellWidth.map { max($0 - 2 * inset, 0) })
                         .clipShape(RoundedRectangle(cornerRadius: Tokens.Radius.discoverer, style: .continuous))
-                        .padding(Tokens.Space.s8)
+                        .padding(inset)
                 } else {
                     // SK-047 (tester 16/11): never cut, never broken inside a word.
                     WordFitText(
@@ -712,9 +727,11 @@ struct DiscovererQuestionStep: View {
             }
             .overlay(alignment: .bottomLeading) {
                 if showsName, option.image != nil {
-                    NameLabel(text: mode.sentence(option.label), width: cellWidth.map { max($0 - 2 * Tokens.Space.s12 - 2 * Tokens.Space.s8, 0) }
+                    // iPad (T18): 12 from the photo's edge, i.e. `picture_inset` + 12 from the card's.
+                    let edge = cellWidth == nil ? Tokens.Space.s12 : IPadChoiceGrid.pictureInset + Tokens.Space.s12
+                    NameLabel(text: mode.sentence(option.label), width: cellWidth.map { max($0 - 2 * edge - 2 * Tokens.Space.s8, 0) }
                                 ?? LabelWidths.nameLabelText(count: count, multiple: multiple, metrics: metrics))
-                        .padding(Tokens.Space.s12)
+                        .padding(edge)
                         .motion(Tokens.Motion.Preset.lay)
                         .accessibilityHidden(true)
                 }
@@ -722,6 +739,7 @@ struct DiscovererQuestionStep: View {
             .overlay(alignment: .topTrailing) {
                 if multiple { checkBox(look: look, chosen: chosen.contains(option.key)) }
             }
+            .frame(width: cellWidth)
         }
         .buttonStyle(.paperPress)
         .disabled(!canTap(option.key, multiple: multiple))
@@ -957,7 +975,8 @@ struct DiscovererQuestionStep: View {
                 .accessibilityHint(arrangeFull ? Text(verbatim: "") : Text("lesson.arrange.a11y.fill_first", bundle: .main))
                 .accessibilityIdentifier("lesson.arrange.check")
         } else {
-            ArrowButton(label: "lesson.multi.done") {
+            // SK-112 D2 (designer): the arrow of a multi choice reads "Kiểm tra" / "Check".
+            ArrowButton(label: "lesson.check") {
                 answer(.selectedSet(chosen), pick: "", name: nil)
             }
             .disabled(chosen.isEmpty || !isEditing)
@@ -967,8 +986,9 @@ struct DiscovererQuestionStep: View {
 
     private var nextLabel: LocalizedStringKey {
         // SK-047: after the last quiz question comes Tổng kết, not the result.
-        guard isLast, phase == .warmup else { return "lesson.next" }
-        return "lesson.warmup.done"
+        // SK-112 D2 (designer): the arrow to another question reads "Câu tiếp" / "Next question".
+        guard isLast else { return "lesson.quiz.next_question" }
+        return phase == .warmup ? "lesson.warmup.done" : "lesson.next"
     }
 
     // MARK: Taps

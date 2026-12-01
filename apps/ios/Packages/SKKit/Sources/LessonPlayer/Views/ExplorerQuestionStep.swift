@@ -227,8 +227,13 @@ struct ExplorerQuestionStep: View {
 
     /// The level the cards show: bậc 2 waits for the true / false resize and the scroll to the
     /// right answer (designer 29/11 §2–3), so two motions never run on one card.
+    ///
+    /// SK-112 D2 vòng 3 (T27): iPad zones have no resize and no scroll to wait for, so bậc 2 is
+    /// read straight from `hintLevel`, with no `@State` written on the way (vòng 2 set
+    /// `strongReady` from a second `.task` on the iPad body; it is gone).
     private var shownHint: ChoiceHintLevel {
-        hintLevel == .strong && !strongReady ? .off : hintLevel
+        if metrics.ipadZones != nil { return hintLevel }
+        return hintLevel == .strong && !strongReady ? .off : hintLevel
     }
 
     /// SK-084 designer 29/11 §2: the true / false photo and cells once the bar shows (iPhone).
@@ -333,8 +338,9 @@ struct ExplorerQuestionStep: View {
 
     private var nextLabel: LocalizedStringKey {
         // SK-047: after the last quiz question comes Tổng kết, not the reward.
-        guard isLast, phase == .warmup else { return "lesson.next" }
-        return "lesson.warmup.done"
+        // SK-112 D2 (designer): the arrow to another question reads "Câu tiếp" / "Next question".
+        guard isLast else { return "lesson.quiz.next_question" }
+        return phase == .warmup ? "lesson.warmup.done" : "lesson.next"
     }
 
     // MARK: Answers
@@ -365,8 +371,8 @@ struct ExplorerQuestionStep: View {
     }
 
     /// iPhone: cards one under the other (canvas); iPad in the paper frame (Split View 1/2 before
-    /// SK-112): one row; iPad zones (SK-112 D, quyết định 2): `IPadChoiceGrid` (≤ 4 one row of
-    /// `220 × 270` / `200 × 260`, 5–6 in 3 × 2).
+    /// SK-112): one row; iPad zones (SK-112 D, T18): `IPadChoiceGrid` (two `340 × 210` in a row,
+    /// three in one column of `424 × 184` / `334 × 148`, four squares in a row).
     private func choiceCards(_ options: [QuizItem.ChoiceOption]) -> some View {
         let ipadGrid = metrics.ipadZones.map {
             IPadChoiceGrid.pictures(count: options.count, zones: $0, zoneWidth: metrics.contentWidth, explorer: true)
@@ -380,9 +386,11 @@ struct ExplorerQuestionStep: View {
         }
         let height = ipadGrid?.cell.height ?? cardHeight(options.count)
         // T15: on iPad each card is pinned to its grid cell, the picture to the cell's inside, so
-        // a wide stand-in (missing photo: a `height − 16` square) cannot push a card over the next.
+        // a wide stand-in (missing photo: a square) cannot push a card over the next. T18: the
+        // cell has the photo's shape, so the photo fills its box (`picture_inset` 12 around it).
         let cellWidth = ipadGrid?.cell.width
-        let pictureWidth = cellWidth.map { max($0 - 2 * Tokens.Space.s8, 0) }
+        let inset = ipadGrid == nil ? Tokens.Space.s8 : IPadChoiceGrid.pictureInset
+        let pictureWidth = ipadGrid?.pictureBox.width
         return layout {
             ForEach(Array(options.enumerated()), id: \.element.key) { offset, option in
                 let look = ExplorerCardLook.of(key: option.key, tried: tried, isCorrect: option.correct, status: status, naming: naming)
@@ -396,18 +404,18 @@ struct ExplorerQuestionStep: View {
                         // SK-043 hướng A: the photo fills the card, cropped.
                         ContentPicture(
                             asset: option.image?.asset, color: nil,
-                            size: height - 2 * Tokens.Space.s8,
+                            size: height - 2 * inset,
                             box: .fillWidth, accessibilityLabel: nil
                         )
                         .frame(width: pictureWidth)
-                        .clipShape(RoundedRectangle(cornerRadius: Tokens.Radius.explorer - Tokens.Space.s8, style: .continuous))
-                        .padding(Tokens.Space.s8)
+                        .clipShape(RoundedRectangle(cornerRadius: Tokens.Radius.explorer - inset, style: .continuous))
+                        .padding(inset)
                     }
                     .frame(width: cellWidth)
                 }
                 .buttonStyle(.paperPress)
                 .choiceHint(hint, hand: .trailing, paused: sayingName)
-                .modifier(RightAnswerMark(isRight: option.correct, bottom: $rightAnswerBottom))
+                .modifier(RightAnswerMark(isRight: option.correct, scrolls: metrics.ipadZones == nil, bottom: $rightAnswerBottom))
                 .disabled(!canTap(option.key, isCorrect: option.correct))
                 // SK-054: the picture's `alt` until this card is answered, then its label.
                 .accessibilityLabel(Text(verbatim: ChoiceAccessibility.label(
@@ -457,7 +465,7 @@ struct ExplorerQuestionStep: View {
                 // cell and was cut by the arrow bar. The thumbs leave that corner to the disc only
                 // (designer 30/11), so the hand never covers the thumb.
                 .choiceHint(hint, hand: .fitted, paused: sayingName)
-                .modifier(RightAnswerMark(isRight: value == tf.answer, bottom: $rightAnswerBottom))
+                .modifier(RightAnswerMark(isRight: value == tf.answer, scrolls: metrics.ipadZones == nil, bottom: $rightAnswerBottom))
                 .disabled(!canTap(key, isCorrect: value == tf.answer))
                 .accessibilityLabel(Text(value ? "lesson.explorer.true" : "lesson.explorer.false"))
                 .accessibilityValue(hint == .strong ? Text(verbatim: "") : look.accessibilityValue ?? Text(verbatim: ""))
@@ -550,15 +558,25 @@ struct ExplorerQuestionStep: View {
     }
 }
 
-/// SK-084 designer 29/11 §3: on the right answer, its bottom on screen (to know whether the bar
-/// hides it) and an invisible anchor 28 under it, so scrolling the anchor to the bottom leaves
-/// the card whole above the bar with its gap.
+/// SK-084 designer 29/11 §3, on the phone: on the right answer, its bottom on screen (to know
+/// whether the bar hides it) and an invisible anchor 28 under it, so scrolling the anchor to the
+/// bottom leaves the card whole above the bar with its gap.
+///
+/// SK-112 D2 vòng 2 (T21, T22): the anchor is only where the answers scroll (`scrolls`, the phone
+/// and the Split View paper frame). iPad zones never scroll to it (nothing covers the answers), so
+/// there the card carries no anchor and its frame is the cell's (T21). D2 had moved the anchor to
+/// the answers stack, placed from the card's bottom kept in `@State`: that bottom is read after
+/// `choiceHint`, whose bounce is a per-frame `scaleEffect`, so every frame of the lift and of the
+/// bounces wrote the state the step's body reads and laid the scroll content out again; the main
+/// thread never went idle (T22: 12.5 s before XCUITest could read bậc 2). Back to the pre-D2
+/// background anchor on the phone: no state is read by `body`.
 private struct RightAnswerMark: ViewModifier {
     let isRight: Bool
+    let scrolls: Bool
     @Binding var bottom: CGFloat?
 
     func body(content: Content) -> some View {
-        if isRight {
+        if isRight, scrolls {
             content
                 .onGeometryChange(for: CGFloat.self) { $0.frame(in: .global).maxY } action: { bottom = $0 }
                 .background(alignment: .bottom) {

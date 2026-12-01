@@ -58,16 +58,36 @@ enum IPadQuizMetrics {
     static let sheetXPInset: CGFloat = 18
 }
 
-/// The answers grid on iPad (designer quyết định 2, `layout.ipad.grid.choice_picture_*`): up to
-/// four choices in one row, 5–6 in 3 × 2, 7–8 in 4 × 2; a cell never wider than the token's (no
-/// phone card blown up), never wider than the zone allows. Without SwiftUI, unit-tested.
+/// The answers grid on iPad (designer quyết định 2 and T18, `layout.ipad.grid.choice_picture.*`):
+/// the card's shape follows the photo's frame of `count` choices (`image-slots.json`), so the
+/// photo fills its box (`picture_inset` around it) instead of a strip of it. A cell is never wider
+/// than the token's (no phone card blown up), never wider than the zone allows. Without SwiftUI,
+/// unit-tested.
+///
+/// - Explorer: 1–2 choices (17:10) `pair` 340 × 210 in one row; 3 (5:2) one `column` of cards
+///   424 × 184 portrait / 334 × 148 landscape; 4 (1:1) one row of `square` 177 / 166; 5+ squares
+///   in 3 × 2 / 4 × 2.
+/// - Discoverer: 1–3 choices (5:2) the same `column`; 4+ (4:5) `tall` 200 × 250 / 184 × 230, four
+///   in one row (narrower: 177 / 166), 5–6 in 3 × 2, 7–8 in 4 × 2.
 struct IPadChoiceGrid: Equatable {
     let columns: Int
     let cell: CGSize
     let rowGap: CGFloat
     let columnGap: CGFloat
 
-    /// Columns for `count` choices: ≤ 4 one row, 5–6 three, more four.
+    private typealias Picture = Tokens.Layout.Ipad.Grid.ChoicePicture
+
+    /// The paper around the photo in a picture card (`picture_inset`): the photo's box is the
+    /// cell less this on every side.
+    static let pictureInset: CGFloat = Picture.pictureInset
+
+    /// The photo's box in a cell of this grid.
+    var pictureBox: CGSize {
+        CGSize(width: max(cell.width - 2 * Self.pictureInset, 0), height: max(cell.height - 2 * Self.pictureInset, 0))
+    }
+
+    /// Columns for `count` choices on a grid (not a column of cards): ≤ 4 one row, 5–6 three,
+    /// more four.
     static func columns(count: Int) -> Int {
         let count = max(count, 1)
         if count <= 4 { return count }
@@ -75,20 +95,39 @@ struct IPadChoiceGrid: Equatable {
         return 4
     }
 
-    /// Picture choices. Discoverer: `232 × 200` portrait, `216 × 196` landscape; Explorer:
-    /// `220 × 270`, `200 × 260`.
+    /// Picture choices (see the type's note for the sizes).
     static func pictures(count: Int, zones: LayoutMetrics.IPadZones, zoneWidth: CGFloat, explorer: Bool) -> IPadChoiceGrid {
-        let spec = explorer ? Tokens.Layout.Ipad.Grid.choicePictureExplorer : Tokens.Layout.Ipad.Grid.choicePictureDiscoverer
+        let count = max(count, 1)
         let landscape = zones == .landscape
-        let most: CGSize = explorer
-            ? (landscape ? CGSize(width: 200, height: 260) : CGSize(width: 220, height: spec.cellHeight))
-            : (landscape ? CGSize(width: 216, height: 196) : CGSize(width: 232, height: spec.cellHeight))
-        return fitted(columns: columns(count: count), most: most, rowGap: spec.rowGap, columnGap: spec.columnGap, zoneWidth: zoneWidth)
+        let column = landscape ? Picture.columnLandscape : Picture.columnPortrait
+        let columnWidth = landscape ? Picture.columnLandscapeWidth : Picture.columnPortraitWidth
+        if explorer {
+            if count <= 2 {
+                return fitted(columns: count, spec: Picture.pair, width: Picture.pairWidth, zoneWidth: zoneWidth)
+            }
+            if count == 3 {
+                return fitted(columns: 1, spec: column, width: columnWidth, zoneWidth: zoneWidth)
+            }
+            let square = landscape ? Picture.squareLandscape : Picture.squarePortrait
+            return fitted(columns: columns(count: count), spec: square, width: square.cellHeight, zoneWidth: zoneWidth)
+        }
+        if count <= 3 {
+            return fitted(columns: 1, spec: column, width: columnWidth, zoneWidth: zoneWidth)
+        }
+        let tall = landscape ? Picture.tallLandscape : Picture.tallPortrait
+        let tallWidth = landscape ? Picture.tallLandscapeWidth : Picture.tallPortraitWidth
+        return fitted(columns: columns(count: count), spec: tall, width: tallWidth, zoneWidth: zoneWidth)
     }
 
-    /// Text-only choices (`fmt_text`): two columns as wide as the zone allows, `textChoiceHeight`.
+    private static func fitted(columns: Int, spec: Tokens.GridSpec, width: CGFloat, zoneWidth: CGFloat) -> IPadChoiceGrid {
+        fitted(columns: columns, most: CGSize(width: width, height: spec.cellHeight),
+               rowGap: spec.rowGap, columnGap: spec.columnGap, zoneWidth: zoneWidth)
+    }
+
+    /// Text-only choices (`fmt_text`): two columns as wide as the zone allows, `textChoiceHeight`;
+    /// the gap of the picture squares (`16`).
     static func texts(count: Int, zoneWidth: CGFloat) -> IPadChoiceGrid {
-        let gap = Tokens.Layout.Ipad.Grid.choicePictureDiscoverer.columnGap
+        let gap = Picture.squarePortrait.columnGap
         return fitted(columns: min(max(count, 1), 2), most: CGSize(width: .greatestFiniteMagnitude, height: IPadQuizMetrics.textChoiceHeight),
                       rowGap: gap, columnGap: gap, zoneWidth: zoneWidth)
     }

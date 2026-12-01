@@ -5,12 +5,15 @@ import XCTest
 ///
 /// - Discoverer (the sample lesson, `LessonFixture`, opened with `-SKOpenLesson`): the question in
 ///   the words zone (landscape the `372` column, portrait the strip on top), the choices in the
-///   content zone, three pictures in one row (`232 × 200` portrait, `216 × 196` landscape); a
+///   content zone, 1–3 pictures in one column of 5:2 cards (`424 × 184` portrait, `334 × 148`
+///   landscape), 4+ tall cells (`200 × 250` / `184 × 230`, T18); the multi choice rule under the
+///   bubble (D2); a
 ///   wrong try's slip and then the result sheet in the dock at the bottom of the content zone, the
 ///   arrow `300` at the right margin; the fill's sentence in the content zone; the multi choice
 ///   "Xong" `360` at the bottom right; the slip and the picks kept through a turn.
 /// - Explorer (`TestContent/explorer/fixture-explorer-ios`): the mascot's bubble in the words
-///   zone, picture choices `220 × 270` / `200 × 260` in one row, the true / false cards side by
+///   zone, picture choices by count (T18: two `340 × 210` in a row, three in a column of
+///   `424 × 184` / `334 × 148`, four squares `177` / `166`), the true / false cards side by
 ///   side, the order board in the content zone, the arrow `220` at the bottom right.
 ///
 /// iPhone is portrait only and keeps its layout: these tests skip there (the phone runs
@@ -68,6 +71,8 @@ final class SK112QuizIPadUITests: XCTestCase {
             let next = app.buttons["lesson.result.next"].firstMatch.frame
             let window = app.windows.firstMatch.frame
             XCTAssertEqual(next.width, 300, accuracy: 2, "\(where_): the arrow 300 \(next)")
+            // D2: the arrow to another question reads "Next question" (vi "Câu tiếp").
+            XCTAssertEqual(app.buttons["lesson.result.next"].firstMatch.label, "Next question", "\(where_): the arrow's label")
             XCTAssertEqual(next.maxX, window.width - margin - 16, accuracy: 4, "\(where_): the arrow at the sheet's right \(next)")
             assertInDock(app, next, where_, "arrow")
             assertInDock(app, A2Lesson.element(app, "lesson.result.explanation").frame, where_, "explanation")
@@ -96,6 +101,10 @@ final class SK112QuizIPadUITests: XCTestCase {
                     let check = app.buttons["lesson.check"].firstMatch.frame
                     let window = app.windows.firstMatch.frame
                     XCTAssertEqual(check.width, 360, accuracy: 2, "\(where_): Xong 360 \(check)")
+                    // D2: the arrow reads "Check" (vi "Kiểm tra"); the rule under the bubble.
+                    XCTAssertEqual(app.buttons["lesson.check"].firstMatch.label, "Check", "\(where_): the check arrow's label")
+                    XCTAssertEqual(A2Lesson.element(app, "lesson.multi.instruction").label, "Choose all the right answers.", "\(where_): the multi choice rule")
+                    assertInLead(app, "lesson.multi.instruction", where_)
                     XCTAssertEqual(check.maxX, window.width - margin, accuracy: 3, "\(where_): Xong at the right margin \(check)")
                     assertInDock(app, check, where_, "Xong")
                     for key in question.right {
@@ -173,6 +182,7 @@ final class SK112QuizIPadUITests: XCTestCase {
                 try checkBothWays(app, "sk112d-x-right") { where_ in
                     let window = app.windows.firstMatch.frame
                     XCTAssertEqual(next.frame.width, 220, accuracy: 2, "\(where_): the arrow 220 \(next.frame)")
+                    XCTAssertEqual(next.label, "Next question", "\(where_): the arrow's label (D2)")
                     XCTAssertEqual(next.frame.maxX, window.width - margin, accuracy: 3, "\(where_): the arrow at the right margin \(next.frame)")
                     assertInDock(app, next.frame, where_, "arrow")
                 }
@@ -198,26 +208,40 @@ final class SK112QuizIPadUITests: XCTestCase {
             assertInContent(app, frame, `where`, id, file: file, line: line)
             XCTAssertGreaterThanOrEqual(frame.height, explorer ? 71.5 : 55.5, "\(`where`): \(id) touch target \(frame)", file: file, line: line)
         }
-        if oneRow, frames.count <= 4 {
+        let zoneWidth = landscape ? window.width - 2 * margin - self.lead - zoneGap : window.width - 2 * margin
+        let zoneMid = landscape ? (margin + self.lead + zoneGap + window.width - margin) / 2 : window.midX
+        let shape = Self.pictureGrid(count: frames.count, explorer: explorer, landscape: landscape, zoneWidth: zoneWidth)
+        // Picture choices (`checkSize`) follow the grid's shape; true / false and other answers stay in a row.
+        if oneRow, checkSize, shape.columns == 1, frames.count > 1 {
+            // T18: one column of 5:2 cards, centred in the content zone, `rowGap` apart.
+            // (tester 01/12, D2 / T22: the choices are shuffled once an attempt
+            // — `LessonSession.swift` `SeededOrder.shuffled` — so `answers` is the content's order,
+            // not the column's. Read the cards top down.)
+            let column = frames.sorted { $0.minY < $1.minY }
+            for (above, below) in zip(column, column.dropFirst()) {
+                XCTAssertEqual(below.minX, column[0].minX, accuracy: 1, "\(`where`): one column \(column)", file: file, line: line)
+                XCTAssertEqual(below.minY - above.maxY, shape.rowGap, accuracy: 1.5, "\(`where`): the column's gap \(column)", file: file, line: line)
+            }
+            XCTAssertEqual(frames[0].midX, zoneMid, accuracy: 3, "\(`where`): the column centred in the content zone \(frames[0])", file: file, line: line)
+        } else if oneRow, frames.count <= 4 {
             for frame in frames.dropFirst() {
                 XCTAssertEqual(frame.minY, frames[0].minY, accuracy: 1, "\(`where`): one row \(frames)", file: file, line: line)
             }
             let row = frames.reduce(frames[0]) { $0.union($1) }
-            let zoneMid = landscape ? (margin + self.lead + zoneGap + window.width - margin) / 2 : window.midX
             XCTAssertEqual(row.midX, zoneMid, accuracy: 3, "\(`where`): the row centred in the content zone \(row)", file: file, line: line)
         }
         if checkSize {
-            let expected: CGSize = explorer
-                ? (landscape ? CGSize(width: 200, height: 260) : CGSize(width: 220, height: 270))
-                : (landscape ? CGSize(width: 216, height: 196) : CGSize(width: 232, height: 200))
+            let expected = shape.cell
             XCTAssertEqual(frames[0].width, expected.width, accuracy: 1.5, "\(`where`): cell width \(frames[0])", file: file, line: line)
-            // (tester 01/12, vòng 2: the right answer's button carries SK-084's invisible scroll
-            // anchor — `RightAnswerMark`, `ExplorerQuestionStep.swift:564`: a `Color.clear` `barGap`
-            // (28) tall, offset `barGap` under the card — which XCUITest unions into the button's
-            // frame, so that card measures `cell + 28`. The card itself is the cell's height: read
-            // the shortest card of the row. iPhone has the same anchor.)
+            // (tester 01/12, vòng 2: the right answer's button used to carry SK-084's invisible
+            // scroll anchor, 28 under the card, unioned into its frame (`cell + 28`). T21 (D2) moved
+            // the anchor out of the card; the shortest card of the row is still read, so both ways
+            // hold.)
             let height = frames.map(\.height).min() ?? 0
             XCTAssertEqual(height, expected.height, accuracy: 1.5, "\(`where`): cell height \(frames)", file: file, line: line)
+            // T21: every card of the row is as tall as the cell (the right one too).
+            let tallest = frames.map(\.height).max() ?? 0
+            XCTAssertEqual(tallest, expected.height, accuracy: 1.5, "\(`where`): no card taller than its cell (T21) \(frames)", file: file, line: line)
         }
         // The steps and the question counter stand together on the right, the counter flush with
         // the margin. (tester 01/12, vòng 1 mục D: the first form asked `steps.minX > width / 3`.
@@ -239,6 +263,30 @@ final class SK112QuizIPadUITests: XCTestCase {
         let zones = app.descendants(matching: .any).matching(NSPredicate(format: "identifier BEGINSWITH %@", "ipad.zone.")).allElementsBoundByIndex.map(\.identifier)
         XCTAssertEqual(zones, ["ipad.zone.lead", "ipad.zone.content"], "\(`where`): zones in reading order", file: file, line: line)
         print("SK-112 D \(`where`): \(lead) \(A2Lesson.element(app, lead).frame), answers \(frames), window \(window)")
+    }
+
+    /// The picture grid of `count` choices (token `layout.ipad.grid.choice_picture.*`, T18), as
+    /// `IPadChoiceGrid.pictures` lays it: the cell never wider than the zone allows.
+    private static func pictureGrid(count: Int, explorer: Bool, landscape: Bool, zoneWidth: CGFloat) -> (columns: Int, cell: CGSize, rowGap: CGFloat) {
+        let column = landscape ? CGSize(width: 334, height: 148) : CGSize(width: 424, height: 184)
+        let gridColumns = count <= 4 ? max(count, 1) : (count <= 6 ? 3 : 4)
+        let spec: (columns: Int, most: CGSize, gap: CGFloat)
+        if explorer {
+            if count <= 2 {
+                spec = (max(count, 1), CGSize(width: 340, height: 210), 20)
+            } else if count == 3 {
+                spec = (1, column, 20)
+            } else {
+                let side: CGFloat = landscape ? 166 : 177
+                spec = (gridColumns, CGSize(width: side, height: side), 16)
+            }
+        } else if count <= 3 {
+            spec = (1, column, 20)
+        } else {
+            spec = (gridColumns, landscape ? CGSize(width: 184, height: 230) : CGSize(width: 200, height: 250), 16)
+        }
+        let room = (zoneWidth - CGFloat(spec.columns - 1) * spec.gap) / CGFloat(spec.columns)
+        return (spec.columns, CGSize(width: min(spec.most.width, room), height: spec.most.height), spec.gap)
     }
 
     private func assertInLead(_ app: XCUIApplication, _ id: String, _ where: String, file: StaticString = #filePath, line: UInt = #line) {

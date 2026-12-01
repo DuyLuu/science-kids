@@ -243,8 +243,10 @@ final class IPadLayoutUITests: XCTestCase {
         // SK-078: no Chơi in the sample lesson; the baskets' shelf on iPad is SK-071's (`SK071SortUITests`).
         toQuiz(app)
         // A2 `q1-ask`: three picture cards, 136 high one under the other. SK-112 D: on iPad the
-        // question in the words zone, the cards in one row (`232 × 200` portrait, `196` high
-        // landscape) in the content zone (`SK112QuizIPadUITests` checks the rest).
+        // question in the words zone, the cards in the content zone. T18 (tester 01/12, D2): three
+        // picture choices are a column of 5:2 cards, `424 × 184` portrait, `334 × 148` landscape
+        // (token `layout.ipad.grid.choice_picture.column_*`), not the old `232 × 200` / `216 × 196`
+        // row — `SK112QuizIPadUITests` checks the column's gap and centre.
         try checkBothWays("11-quiz") {
             if isPad {
                 checkQuizZones(app)
@@ -253,7 +255,10 @@ final class IPadLayoutUITests: XCTestCase {
             }
             let option = app.buttons.matching(NSPredicate(format: "identifier BEGINSWITH %@", "lesson.choice.")).firstMatch.frame
             let landscape = app.windows.firstMatch.frame.width > app.windows.firstMatch.frame.height
-            XCTAssertEqual(option.height, isPad ? (landscape ? 196 : 200) : 136, accuracy: 1, "quiz cell \(option)")
+            XCTAssertEqual(option.height, isPad ? (landscape ? 148 : 184) : 136, accuracy: 1, "quiz cell \(option)")
+            if isPad {
+                XCTAssertEqual(option.width, landscape ? 334 : 424, accuracy: 1, "quiz cell \(option)")
+            }
         }
         // The result sheet: phone, the arrow across the frame; iPad (SK-112 D, quyết định 4), the
         // sheet in the dock at the bottom of the content zone, the arrow 300 at its right.

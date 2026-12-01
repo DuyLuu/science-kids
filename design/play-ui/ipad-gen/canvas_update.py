@@ -11,7 +11,7 @@ RULES = '''Bố cục iPad riêng (SK-112, designer 01/12) · thay quy tắc khu
 • Lề: trái phải 32, trên 32 (dưới vùng an toàn), dưới 28. Header 64 (Discoverer) / 72 (Explorer), cách vùng dưới 20
 • Hai vùng. Ngang: cột lời 372 (= 31,5 % bề rộng, kẹp 340–420) | khe 32 | vùng nội dung phần còn lại (712 ở 1180). Chơi dùng cột sân giỏ 452. Dọc: dải lời trên (linh vật trái, bong bóng phải, cao theo chữ) | khe 24 | vùng nội dung (756 ở 820)
 • Linh vật: ngang 96 / 112 (Explorer) đứng trên, bong bóng có đuôi hướng lên; dọc 88 / 104 bên trái, đuôi trái như iPhone
-• Lưới nhiều cột, ô không phóng to: ≤ 4 mục → một hàng; 5–6 → 3 × 2; 7–8 → 4 × 2. Ô ảnh lựa chọn tối đa 232 × 200 (Discoverer), 220 × 270 (Explorer)
+• Lưới nhiều cột, ô không phóng to: ≤ 4 mục → một hàng; 5–6 → 3 × 2; 7–8 → 4 × 2. Chọn ảnh theo số lựa chọn và tỉ lệ ảnh (T18): 2–3 ảnh 5:2 là một cột thẻ 424 × 184 dọc / 334 × 148 ngang; Explorer 2 lựa chọn 340 × 210; Explorer 4 ô vuông 177 / 166; Discoverer ≥ 4 ô đứng 200 × 250 / 184 × 230 (token layout.ipad.grid.choice_picture.*)
 • Nút chính có chữ rộng 360, nút mũi tên 200, luôn ở góc dưới phải vùng nội dung (dọc và ngang). Quiz: khoang đáy 140 chứa Kiểm tra; phiếu kết quả trượt lên trong khoang, Tiếp đúng chỗ Kiểm tra
 • Chữ và vùng chạm giữ token iPhone (câu 19, chạm 72 / 56 / 48). Chỉ ảnh to lên: ảnh Học tối đa 712 × 600 (ngang), 756 × 680 (dọc)
 • VoiceOver: thứ tự DOM là vùng lời rồi vùng nội dung; mỗi vùng là một section có nhãn
@@ -55,21 +55,23 @@ NOTES = {
 • row: 4 ô với mũi tên giấy 34 giữa. cycle: vòng giấy lõm dày 26, bán kính min(W, H)/2 − ô/2 − 10, 4 ô 150 / 160 ở trên, phải, dưới, trái, ô mốc có ghim đỏ son, mũi tên giấy trên vòng. axis: 3 ô trên nêm chàm mảnh → dày; hai đầu chữ (Discoverer) hoặc chấm nhỏ/to (Explorer). stack: 3 tầng cao (H − 20)/3, nhãn tầng góc trái (Discoverer)
 • Explorer: ô đang sáng vàng hoè nhạt (lớp 7, −4), ô xong lá tre. Discoverer: thẻ nhấc ×1,08, −3°, bóng lệch vàng hoè; ô trống còn lại sáng nhạt #F4E6C2; thẻ đã đặt chưa có lá tre tới khi chấm''',
 'Quiz': '''Quiz mọi định dạng (tweak age, format; Explorer có chọn ảnh, Đúng/Sai, order_sequence; định dạng khác của Explorer hiện chọn ảnh)
-• Ngang: cột câu hỏi 372 (linh vật, câu, loa, nhãn hướng dẫn). Vùng nội dung 712: hình / bảng trên, lựa chọn dưới, khoang đáy 140 (Kiểm tra 360 phải). Dọc: dải câu hỏi trên, nội dung 756, khoang đáy 140
-• chọn ảnh: ≤ 4 → một hàng (Explorer 3 ô 200 × 260 ngang, 220 × 270 dọc, khe 20); 5–6 → 3 × 2 (216 × 196 ngang, 232 × 200 dọc, khe 16). Đã chọn: lớp vàng hoè 5 / 6 + triện đỏ son
-• chọn chữ: ảnh câu hỏi cao 300 / 380, đáp án 2 × 2, ô chữ ≥ 76
+• Header: ô bước có nhãn, rồi bộ đếm câu: Discoverer ô vuông 22 trên chip giấy 56 (VoiceOver "Câu 3 trên 6"), Explorer chấm 24 / 30 (không số)
+• Ngang: cột câu hỏi 372 (linh vật, câu, loa). Vùng nội dung 712: hình / bảng trên, lựa chọn dưới, khoang đáy 140 (Kiểm tra 360 phải). Dọc: dải câu hỏi trên, nội dung 756, khoang đáy 140
+• chọn ảnh (tweak choices, T18; ảnh phủ ô ảnh, đệm 12): Explorer 3 và Discoverer 2–3 (ảnh 5:2) một cột thẻ 424 × 184 dọc / 334 × 148 ngang, ảnh 400 × 160 / 310 × 124, khe 20 (ngoại lệ của ≤ 4 một hàng); Explorer 2 (17:10) một hàng 340 × 210, ảnh 316 × 186; Explorer 4 ô vuông 177 / 166 khe 16; Discoverer ≥ 4 (4:5) ô đứng 200 × 250 / 184 × 230, 5–6 là 3 × 2, 4 ô một hàng co rộng 177 / 166. Discoverer: tên chồng góc dưới trái ảnh như iPhone
+• Chạm là trả lời; chỉ multi_choice (6) có ô đánh dấu góc phải, dòng "Chọn tất cả đáp án đúng." dưới bóng nói (chữ nháp, content-editor chốt) và nút mũi tên 360 (VoiceOver "Kiểm tra"). Không in nhãn hướng dẫn ở định dạng khác
+• chọn chữ: ảnh câu hỏi cao 300 / 380, đáp án 2 × 2, ô chữ ≥ 76 (chạm là trả lời)
 • Đúng/Sai: ảnh cao tối đa 360 / 440, hai nút cạnh nhau, mỗi nút (vùng − 20)/2 × 150 (Explorer, chỉ ngón cái 104) / 120 (Discoverer, ngón cái 84 + True/Đúng)
 • order_sequence: khay lõm có 4 ô số 140 / 150 và mũi tên; thẻ ở hàng dưới khe 24, chỗ đã lấy là lỗ lõm; ô kế tiếp sáng vàng hoè
 • picture_bar_chart: biểu đồ cao 300 / 360, cột 96, vạch 0–8; hàng 4 ô ảnh thẳng dưới từng cột là lựa chọn
 • điền từ: giấy câu (ảnh 170 × 150 + câu 30, ô trống vàng hoè), thẻ từ 160 × 72 một hàng''',
 'QuizResult': '''Phiếu kết quả và gợi ý SK-084 (tweak age, state)
-• Khác iPhone: phiếu không phủ cả màn, chỉ trượt lên trong khoang đáy 140 của vùng nội dung (712 ngang, 756 dọc); câu hỏi và lựa chọn vẫn thấy. Nút Tiếp / Thử lại 300 đúng chỗ Kiểm tra; chip +10 XP trên mép phiếu
-• Đúng: ô đúng lớp lá tre 5 / 6 + triện 40 / 48; Explorer linh vật vui, phiếu "Great!" + mũi tên
-• Sai lần 1, Discoverer: ô sai có mẩu giấy gấp góc 40, phiếu "Gần đúng!", loa vàng hoè "Nghe gợi ý". Explorer: không phiếu, ô sai gấp góc, ô đúng nhún nhẹ một lần (bậc 1), bong bóng đọc gợi ý
-• Gợi ý bậc 2, Explorer: ô đúng nâng vàng hoè nhạt (lớp 7, −6) và nhún, bàn tay 76 × 100 dưới ô. Discoverer sai lần 2: ô đúng vàng hoè nhạt, ô khác mờ 45 %, phiếu "Đáp án là…" + Tiếp''',
+• Khác iPhone: phiếu không phủ cả màn, chỉ trượt lên trong khoang đáy 140 của vùng nội dung (712 ngang, 756 dọc); câu hỏi và lựa chọn vẫn thấy. Discoverer: triện Đúng + lời giải thích + loa + mũi tên 300 (VoiceOver "Câu tiếp") đúng chỗ Kiểm tra; chip +10 XP trên mép phiếu
+• Đúng: ô đúng lớp lá tre 5 / 6 + triện 40 / 48. Explorer: không phiếu, linh vật vui, khoang chỉ có mũi tên 220 (VoiceOver "Câu tiếp")
+• Sai lần 1, Discoverer: ô sai có mẩu giấy gấp góc, mẩu giấy gập trong khoang (không nút Thử lại: chạm là trả lời, SK-043), loa vàng hoè "Nghe gợi ý"; multi_choice giữ nút Kiểm tra cạnh mẩu. Explorer: không phiếu, ô sai gấp góc, ô đúng nhún nhẹ một lần (bậc 1), bong bóng đọc gợi ý
+• Gợi ý bậc 2, Explorer: ô đúng nâng vàng hoè nhạt (lớp 7, −6) và nhún, bàn tay 76 × 100 dưới ô. Discoverer hết lượt: ô đúng vàng hoè nhạt, ô khác mờ 45 %, phiếu linh vật + "Đáp án là…" + mũi tên''',
 'Warmup': '''Khởi động (tweak age)
-• Cùng khung Quiz; ô bước 1 vàng hoè; Discoverer có chip "Nhớ lại · 1/2" thay "Câu n/N"; nhãn gỉ đồng "Nhớ lại" dưới bong bóng. Không XP
-• Discoverer: điền từ (ô trống, 4 thẻ từ); Explorer: chọn ảnh 3 ô''',
+• Cùng khung Quiz; ô bước 1 vàng hoè; bộ đếm câu 2 ô (Discoverer ô vuông, Explorer chấm); nhãn gỉ đồng "Nhớ lại" dưới bong bóng. Không XP
+• Discoverer: điền từ (ô trống, 4 thẻ từ; chạm là trả lời, không nút Kiểm tra); Explorer: chọn ảnh 3 lựa chọn một cột thẻ 5:2 như Quiz''',
 'Home': '''Trang chủ · Hành trình (tweak age)
 • Ngang: thanh bên 300 (#F7EFDD, bóng phải): chào + nhóm tuổi, chip chuỗi ngày và sao 56, 4 mục Hành trình, Thẻ, Từ vựng, Huy hiệu cao 72 / 56 (mục hiện tại giấy sáng + lớp vàng hoè), Cài đặt · Bố mẹ ở đáy. Nội dung 816: thẻ Học tiếp (ảnh 195 × 150, lớp vàng hoè 8, nút 200), bản đồ hai chặng cạnh nhau (2 cột, khe 40)
 • Dọc: thanh đầu (avatar 64, chip, cài đặt 56), thẻ Học tiếp, bản đồ một cột zigzag, dải tab đáy 600 canh giữa (ô 64 / 72)
@@ -134,10 +136,11 @@ for code, gtitle, items in GROUPS:
 # board iPad cũ: đánh dấu đã thay
 OLD = {'Discoverer-Home-iPad.dc.html': 'Home', 'Discoverer-Learn-iPad.dc.html': 'Learn', 'Discoverer-Play-iPad.dc.html': 'Play-Sort',
        'Discoverer-QuizFill-iPad.dc.html': 'Quiz', 'Discoverer-Quiz-iPad.dc.html': 'Quiz', 'Topic-Lessons-A-iPad.dc.html': 'Topic'}
+import re
 for k, new in OLD.items():
-    tt = boards[k]['title']
-    if 'thay bằng SK-112' not in tt:
-        boards[k]['title'] = tt + f' · cũ (khung 600), thay bằng iPad-{new} SK-112'
+    # idempotent (T4): gỡ mọi hậu tố cũ rồi gắn đúng một lần
+    base = re.sub(r'( · cũ \(khung 600\), thay bằng iPad-[A-Za-z-]+ SK-112)+$', '', boards[k]['title'])
+    boards[k]['title'] = base + f' · cũ (khung 600), thay bằng iPad-{new} SK-112'
 r = notes['discovererIpadRules']['text']
 if not r.startswith('ĐÃ THAY'):
     notes['discovererIpadRules']['text'] = 'ĐÃ THAY bằng bố cục iPad riêng SK-112 (01/12, mục "iPad riêng" cuối canvas); giữ để lưu lại.\n' + r

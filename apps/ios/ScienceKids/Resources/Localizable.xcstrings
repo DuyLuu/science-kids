@@ -3889,20 +3889,20 @@
         }
       }
     },
-    "lesson.multi.done" : {
-      "comment" : "VoiceOver label of the arrow-only button that checks a multi choice (Discoverer A2).",
+    "lesson.multi.instruction" : {
+      "comment" : "Discoverer multi choice: the rule under the question bubble on iPad (SK-112 D2; English proposed, content-editor to approve).",
       "extractionState" : "manual",
       "localizations" : {
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Done, check"
+            "value" : "Choose all the right answers."
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Xong, kiểm tra"
+            "value" : "Chọn tất cả đáp án đúng."
           }
         }
       }
@@ -4479,6 +4479,24 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Câu %1$lld/%2$lld"
+          }
+        }
+      }
+    },
+    "lesson.quiz.next_question" : {
+      "comment" : "VoiceOver label of the arrow after a scored question that leads to the next question (SK-112 D2).",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Next question"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Câu tiếp"
           }
         }
       }
