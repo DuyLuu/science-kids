@@ -62,4 +62,12 @@ import Testing
             #expect(xs.first! - look.disc / 2 >= -0.001, "count \(count) inside")
         }
     }
+
+    /// SK-090 (1, designer 01/12): a tap flies 420 ms on regular width (iPad), 340 ms compact;
+    /// a drop flies 260 ms on every size.
+    @Test func tapFlightIsLongerOnRegularWidth() {
+        #expect(PlayDragMetrics.flight(isRegular: false) == 0.34)
+        #expect(PlayDragMetrics.flight(isRegular: true) == 0.42)
+        #expect(PlayDragMetrics.flightFromDrop == 0.26)
+    }
 }

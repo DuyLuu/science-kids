@@ -1,0 +1,110 @@
+# Autopilot · hàng đợi chế độ tự chạy
+
+Bắt đầu: 01/12/2026 · Điều phối: pm · Luật: `CLAUDE.md` mục "Chế độ tự chạy" · Việc cần Duy: [cho-duy.md](cho-duy.md)
+
+**Đích (Duy 01/12):** "output là xong hết tất cả topics và lessons ở cả 3 category". Nghĩa là mọi chủ đề và bài theo `syllabus.md` mục 1: Explorer 10 chủ đề / 64 bài, Discoverer 14 / 97, Scientist 9 / 65. Một bài "xong" khi: soạn theo `content/TEMPLATE.md` hiện hành, có ảnh (CC0/PD/CC BY, không AI), clip EN + VI, nằm trong gói build, app mở và chơi trọn trên iPhone 16, tester đạt. Phần "người nghe clip VI", "chuyên môn đọc `[CẦN KIỂM]`" và "Duy thử máy thật" không chặn mốc của agent; ghi ở `cho-duy.md`.
+
+Thứ tự: (P0) việc làm bản Explorer trên máy tốt hơn (Duy đang review trên iPhone) → (P1) đề xuất SK-085, SK-086, không chặn nội dung → (P2) hoàn tất Discoverer → (P3) Scientist: nền tảng format và engine trước, rồi từng chủ đề → (P4) phần còn lại → (cuối) SK-087.
+
+Trạng thái: `todo` · `đang làm` · `done <hash>` · `chờ Duy` (xem `cho-duy.md`) · `agent xong, chờ Duy` (phần agent đã commit, chỉ còn tiêu chí máy thật / nghe / chuyên môn).
+
+## Mốc nội dung (số bài xong / tổng)
+
+Cập nhật sau mỗi chủ đề. "Có Chơi mới" = Chơi theo giỏ hoặc `arrange_board` (khay bỏ ở SK-078).
+
+| Nhóm | # | Chủ đề | Bài | Trạng thái 01/12 |
+| --- | --- | --- | --- | --- |
+| Explorer | 1–10 | 10 chủ đề | 64 | **64/64** trong gói `68a72d33ba4c`, 64/64 có Chơi mới, 10/10 `## Lộ trình`, ảnh thiếu 0; iPhone 16 xanh. Còn: máy thật, nghe VI, chuyên môn (chờ Duy) |
+| Discoverer | 1–6 | pilot | 37 | soạn 37/37; Chơi mới: 25 bài (a) giỏ + *Sông hồ* (không thuộc pilot); bài (b) pilot chờ SK-080 đợt 2; `fact` (SK-076 D0–D3) chưa; `## Lộ trình` 0/6 |
+| Discoverer | 7 | Hệ Mặt Trời | 8 | soạn 8/8 (`edcae64`); Chơi mới chưa đổi; `fact` chưa; lộ trình chưa |
+| Discoverer | 8 | Đại dương | 8 | soạn 8/8 (`cceed3a`); như #7 |
+| Discoverer | 9 | Nước đổi dạng | 7 | soạn 7/7 (`cceed3a`); như #7 |
+| Discoverer | 10 | Sông, hồ và vòng tuần hoàn nước | 7 | soạn 7/7; Chơi mới 6/7 (bài 7 chờ `table`); `## Lộ trình` có |
+| Discoverer | 11 | Cây sống thế nào? | 9 | 0/9 |
+| Discoverer | 12 | Ánh sáng, bóng và cầu vồng | 8 | 0/8 |
+| Discoverer | 13 | Âm thanh quanh ta | 7 | 0/7 |
+| Discoverer | 14 | Bảo vệ thiên nhiên | 6 | 0/6 |
+| Scientist | 1–9 | 9 chủ đề | 65 | 0/65; chưa có format, schema, màn |
+
+Số Chơi mới theo chủ đề Discoverer cần dev đếm lại bằng `validate --topic-summary` ở lượt build đầu (SK-099).
+
+## P0 · Explorer trên máy
+
+| # | Ticket | Việc | Agent | Trạng thái | Phụ thuộc |
+| --- | --- | --- | --- | --- | --- |
+| 1 | [SK-089](backlog/SK-089-check-0696bc3-device-gaps.md) | Kiểm phần chưa ai xem của bản 0696bc3: iPad, iPhone nhỏ, VoiceOver, Giảm chuyển động, Đúng/Sai Discoverer, đường bay vào giỏ ở 3 chỗ, cuộn tới bài kế; gộp lượt chạy lại bộ UI của SK-060 | tester → ios-dev | todo | — |
+| 2 | [SK-090](backlog/SK-090-basket-flight-numbers-review.md) | Designer duyệt số đo đường bay vào giỏ (cung 22 %/tối đa 56 pt, nảy 1.04, 340/260 ms), ghi vào SK-071, SK-079 | designer | todo | — (song song #1) |
+| 3 | [SK-091](backlog/SK-091-audio-never-freezes-app.md) | Phát clip không làm đứng app khi CoreAudio kẹt | ios-dev | todo | sau #1 (cùng simulator) |
+| 4 | [SK-093](backlog/SK-093-lesson-chrome-follows-learning-language.md) | Chữ khung màn bài học theo chế độ học (phương án B), gộp nhãn VoiceOver thẻ thưởng song ngữ (mã SK-092 không dùng, gộp vào đây) | content-editor → dev (ui-voice) → ios-dev | todo | sau #3 |
+| 5 | [SK-094](backlog/SK-094-composed-image-credit-parts.md) | Màn Nguồn hình hiện tác giả của ảnh ghép CC BY (`credit.parts`) | tester kiểm → ios-dev sửa nếu thiếu | todo | — |
+| 6 | SK-054 | Máy quét `alt` của tester; sửa `alt` máy báo | tester, content-editor | todo (phần app agent xong) | — |
+| 7 | SK-111 (tạo khi tới lượt) | Explorer: đổi nhãn ~226 dòng `[CẦN KIỂM]` có nguồn; `image_small` 49; 3 hình vẽ 5:2 *Bầu trời* 03; 5 `topic_route_mismatch` #1 | content-editor, designer, dev build | todo | sau #4 (build) |
+| 8 | SK-077 (phần Explorer) | Ảnh theo luật 6–13 ở Explorer | designer, content-editor | todo | gộp vào #7 |
+
+## P1 · Đề xuất không chặn nội dung
+
+| # | Ticket | Việc | Agent | Trạng thái |
+| --- | --- | --- | --- | --- |
+| 9 | [SK-086](backlog/SK-086-collectibles-vs-badges.md) | PM đề xuất và chốt (chế độ tự chạy); sửa `prd.md`, `technical-plan.md`; ticket con nếu cần | pm → designer, ios-dev | đang làm |
+| 10 | [SK-085](backlog/SK-085-quiz-engagement-research.md) | PM đề xuất tham số nhịp quiz; phương án đo A (chỉ trên máy) làm luôn; B (lên server) và playtest → Duy | pm → dev, ios-dev | đang làm |
+
+## P2 · Hoàn tất Discoverer (mở lại sau P0)
+
+| # | Ticket | Việc | Agent | Trạng thái | Phụ thuộc |
+| --- | --- | --- | --- | --- | --- |
+| 11 | SK-099 (tạo khi tới lượt) | Discoverer chạy trên máy: câu gợi ý bị cắt (hướng 3), `check_all`, giỏ Discoverer trên gói thật; đếm Chơi mới theo chủ đề | ios-dev, dev, tester | todo | P0 xong |
+| 12 | SK-080 đợt 2 | `table`, `tree`, `groups` (+ `axis`, `stack` nếu chưa đủ); bài (b) pilot | dev, tester, designer, ios-dev | todo | #11 |
+| 13 | SK-079 phần còn | Bài (b) pilot; #7–#10 bài (a) đổi giỏ; *Sông hồ* bài 7 `table` | content-editor, designer | todo | #12 cho (b) |
+| 14 | SK-081 phần Discoverer | `## Lộ trình` 10 chủ đề Discoverer; sửa Khởi động *Sông hồ* | content-editor | todo | — |
+| 15 | SK-082 phần Discoverer | Giải 120 ô `[?]` #7–#9; danh sách sửa Quiz theo bài | content-editor | todo | — |
+| 16 | SK-076 + SK-074 đợt 5–12 | `fact` Discoverer D0–D3 (pilot trước), ảnh pilot theo chủ đề (SK-077 phần B), máy báo, rà từ EN | content-editor, designer, dev | todo | #13 cho từng chủ đề (giỏ trước `fact`) |
+| 17 | SK-095 | Discoverer #11 *Cây sống thế nào?* (9 bài) | content-editor, designer, dev, tester | todo | TEMPLATE hiện hành |
+| 18 | SK-096 | Discoverer #12 *Ánh sáng, bóng và cầu vồng* (8) | như trên | todo | #17 |
+| 19 | SK-097 | Discoverer #13 *Âm thanh quanh ta* (7) | như trên | todo | #18 |
+| 20 | SK-098 | Discoverer #14 *Bảo vệ thiên nhiên* (6) | như trên | todo | #19 |
+| 21 | SK-063, SK-064, SK-062 phần agent | tester rà lượt sửa N1–N5 (SK-063); so artboard bản đồ với app, chụp bản đồ Scientist (SK-064); `IPadLayoutUITests` (SK-062) | tester | todo | — |
+
+Ticket SK-095–SK-098 tạo khi tới lượt (mẫu SK-068). Ticket chủ đề mới soạn thẳng theo TEMPLATE hiện hành: Chơi mới, `fact`, `## Lộ trình`, `thinking_tool`.
+
+## P3 · Scientist (nền tảng trước, nội dung sau)
+
+| # | Ticket | Việc | Agent | Trạng thái | Phụ thuộc |
+| --- | --- | --- | --- | --- | --- |
+| 22 | [SK-100](backlog/SK-100-scientist-catalog.md) | Danh mục Scientist 9 / 65 theo `syllabus.md` mục 5 và bản rà 18/11 mục 4.3; tên bài EN/VI; `_topic.md` khung | pm, content-editor, dev (danh mục) | todo | — |
+| 23 | [SK-101](backlog/SK-101-scientist-lesson-format.md) | Format Scientist: đoạn đọc dài, thí nghiệm tại nhà, câu hỏi mở; schema, `rules.json › scientist`, vector, canvas, app | pm (spec) → designer, dev, tester, ios-dev | todo | #22 song song |
+| 24 | SK-102 → SK-110 | 9 chủ đề Scientist, mỗi chủ đề một ticket, theo thứ tự `syllabus.md` mục 5 | content-editor, designer, dev, tester | todo | #23 |
+
+## P4 · Phần còn lại
+
+| # | Ticket | Việc | Agent | Trạng thái |
+| --- | --- | --- | --- | --- |
+| 25 | SK-083 | Quiz engine (spec, `plan`, `check`, `report`); tham số SK-085 sống ở đây | dev, content-editor, designer, tester | todo (4 câu mục 8 PM chốt trong lượt này) |
+| 26 | SK-056 → SK-055 | `images fetch` thumbnail Commons; mục cắt khung thẻ từ | dev → designer | todo |
+| 27 | SK-020 phần kỹ thuật | Chuẩn bị TestFlight không tốn tiền: scheme Release, `ExportOptions`, kiểm `Info.plist`, privacy manifest, tài liệu bước. Tài khoản, chứng chỉ → Duy | ios-dev | todo |
+| 28 | SK-088 phần kỹ thuật | StoreKit 2 với file `.storekit` cục bộ, `billing_entitlements` + RLS trên staging, màn khoá + cổng phụ huynh (tắt bằng cờ). Giá, gói, thời điểm bật → Duy | designer, dev, ios-dev, tester | todo |
+| 29 | SK-019 | Luồng vàng: thu về iPhone 16 (một simulator), iPad chỉ một lượt trong SK-089 | tester | todo |
+| 30 | SK-034, SK-043, SK-044, SK-057 | PM rà tiêu chí còn lại và đóng; SK-057 sửa chữ "khi SK-057/SK-061 xong" thành hiện hành | pm | todo |
+| 31 | Bố cục chip nhóm, lỗi kệ sức chứa 4 | `docs/tasks.md` mục 4 (chỉ còn ở Discoverer) | designer, ios-dev | todo (xem lại sau SK-078, có thể hết hiệu lực) |
+| 32 | SK-024 | `content-cli tts` VI: đã làm thực tế (VieNeu chạy trong pipeline); PM đối chiếu và đóng | pm | todo |
+| 99 | SK-087 | Hai bé cùng lúc | pm | **sau release v1 (Duy 30/11), không làm** |
+
+## Đối chiếu ticket cũ (01/12)
+
+Cây làm việc sạch (`git status` 0 dòng); mọi việc tới `0696bc3` đã commit. Vì vậy các ticket "chờ Duy commit" thật ra đã commit; chỗ còn lại chỉ là tiêu chí máy thật, nghe clip hoặc chuyên môn.
+
+| Nhóm | Ticket | Đánh giá | Lý do |
+| --- | --- | --- | --- |
+| Done thật (agent) | SK-001–SK-018, SK-021, SK-022, SK-025, SK-029 | agent xong, chờ Duy | Nền GĐ 0 (schema, engine, app khung, TTS, gói); app đang chạy trên đó từ 11/2026; còn lại là đánh dấu đóng, không có việc agent |
+| Done | SK-023, SK-026 (GĐ 0), SK-027, SK-028, SK-065, SK-066, SK-067, SK-068 | done | Đã ghi done trong ticket; commit `edcae64`, `cceed3a`, `935e278` |
+| Agent xong, chờ Duy | SK-031, SK-032, SK-036–SK-039, SK-041, SK-045, SK-046, SK-048–SK-051, SK-053, SK-058, SK-061 | agent xong, chờ Duy | Bài đã soạn, vào gói, chơi được (64/64 Explorer, pilot Discoverer); còn tên/ảnh Duy chọn, nghe VI, chuyên môn. SK-051 dòng trạng thái ghi `todo` là sai: bài đã vào gói (`docs/tasks.md` mục 1) |
+| Agent xong, chờ Duy | SK-030, SK-033, SK-035, SK-040, SK-042, SK-047, SK-059, SK-060, SK-062, SK-064, SK-069, SK-070, SK-072, SK-073, SK-075, SK-078, SK-084 | agent xong, chờ Duy | Đã commit (`2a13db4` … `0696bc3`); còn máy thật (VoiceOver, iPad, Giảm chuyển động), publish canvas. SK-072, SK-073: tiêu chí khay hết hiệu lực từ SK-078 |
+| Còn việc agent | SK-054, SK-071, SK-074, SK-076, SK-077, SK-079, SK-080, SK-081, SK-082 | xếp trong P0/P2 | Xem các dòng trên |
+| Còn việc agent | SK-034, SK-043, SK-044, SK-057, SK-024 | P4 dòng 30, 32 | PM rà và đóng |
+| Chờ Duy | SK-020, SK-088 (phần tiền/Apple), SK-085 (đo lên server, playtest) | chờ Duy | `cho-duy.md` |
+| Sau v1 | SK-087 | không làm | Duy 30/11 |
+
+## Nhật ký lượt chạy
+
+| Ngày | Ticket | Kết quả | Commit |
+| --- | --- | --- | --- |
+| 01/12 | — | Lập hàng đợi, `cho-duy.md`, ticket SK-089–SK-094, SK-100, SK-101 | — |

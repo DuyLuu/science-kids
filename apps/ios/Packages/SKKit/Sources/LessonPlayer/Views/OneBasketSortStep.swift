@@ -49,6 +49,11 @@ struct OneBasketSortStep<Header: View>: View {
     @State private var hops: [String: Int] = [:]
     @State private var newCard: String?
     @State private var newCardCount = 0
+    /// SK-090 (2): cards that went in by a flight; their disc shows at once, no `pop`.
+    @State private var flownIn: Set<String> = []
+    /// SK-089 L6: the flight under way and the last one that landed (each lands exactly once).
+    @State private var flightNumber = 0
+    @State private var landedFlight = 0
     /// Cards landed in each basket so far: the basket nods on each (Duy 30/11).
     @State private var landed: [String: Int] = [:]
     @State private var litBounces = 0
@@ -136,7 +141,8 @@ struct OneBasketSortStep<Header: View>: View {
             if PlayProbe.isOn {
                 PlayProbe(dragMode: .immediate, detail: "one basket", hand: hint.flatMap { _ in handPoint == nil ? nil : "tap" },
                           sortLit: session.sortLitCards.isEmpty ? nil : session.sortLitCards.sorted().joined(separator: ","),
-                          sortRefused: refusedCount > 0 ? "\(refusedCount)" : nil)
+                          sortRefused: refusedCount > 0 ? "\(refusedCount)" : nil,
+                          sortFlown: flownIn.isEmpty ? nil : flownIn.sorted().joined(separator: ","))
                 OneBasketProbe(open: shownOpen, engineOpen: state?.currentGroup, closing: closing, done: showsDone)
             }
         }
@@ -367,7 +373,7 @@ struct OneBasketSortStep<Header: View>: View {
         let face = OneBasketFace(
             group: group, name: role == .open ? basketName(group) : nil, cards: role == .open ? cards : [],
             lidDown: isClosed, animatesLid: role == .open && closing == group.key && !reduced,
-            mouthLit: role == .open && drag.map { $0.overOpen } == true, newCard: role == .open ? newCard : nil,
+            mouthLit: role == .open && drag.map { $0.overOpen } == true, newCard: role == .open ? newCard : nil, flownIn: flownIn,
             // A card on its way in: the discs already make room for it (no jump when it lands).
             reserved: role == .open && flying != nil
         )
@@ -584,7 +590,7 @@ struct OneBasketSortStep<Header: View>: View {
                 let home = cellFrames[item.key]!
                 let start = CGPoint(x: home.midX, y: home.midY)
                 flyIn(Flying(key: item.key, home: home, location: start), from: start, scale: 1, tilt: 0,
-                      duration: PlayDragMetrics.flight) { answer(.pick(item.key)) }
+                      duration: PlayDragMetrics.flight(isRegular: metrics.isRegular)) { answer(.pick(item.key)) }
             }
         } else {
             answer(.pick(item.key))
@@ -764,15 +770,27 @@ struct OneBasketSortStep<Header: View>: View {
         card.landScale = min(1, landing.side / max(card.home.width, 1))
         card.progress = 0
         flying = card
+        let key = card.key
+        flightNumber += 1
+        let flight = flightNumber
+        // SK-089 L6: lands once, by the completion or by a timer if SwiftUI never calls it.
+        let land = {
+            guard landedFlight < flight else { return }
+            landedFlight = flight
+            flying = nil
+            flownIn.insert(key)
+            then()
+            settleTouches()
+        }
         Task { @MainActor in
             try? await Task.sleep(for: .milliseconds(16))
             withAnimation(PlayDragMetrics.flightAnimation(duration: duration)) {
                 flying?.progress = 1
             } completion: {
-                flying = nil
-                then()
-                settleTouches()
+                land()
             }
+            try? await Task.sleep(for: .seconds(duration + PlayDragMetrics.flightGrace))
+            land()
         }
     }
 
@@ -999,6 +1017,8 @@ struct OneBasketFace: View {
     var animatesLid = false
     var mouthLit = false
     var newCard: String?
+    /// SK-090 (2): cards that arrived by a flight (no `pop`, the card already shrank to the disc).
+    var flownIn: Set<String> = []
     /// A card is flying in: the discs already stand where they will be with it (its slot, the
     /// last, stays empty until it lands), so nothing jumps sideways when it goes in.
     var reserved = false
@@ -1052,7 +1072,7 @@ struct OneBasketFace: View {
                     .frame(width: Self.discSide, height: Self.discSide)
                     .background(Circle().fill(Tokens.Role.surfacePaper))
                     .paperShadow(newCard == card.key ? Tokens.Shadow.offsetCorrect : Tokens.Shadow.dropTag, in: Circle())
-                    .motion(Tokens.Motion.Preset.pop)
+                    .modifier(DiscArrival(flew: flownIn.contains(card.key)))
                     .position(Self.discCenter(index: index, count: slots))
             }
         }

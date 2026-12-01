@@ -1,0 +1,67 @@
+# Cho Duy · việc cần Duy quyết hoặc tự làm
+
+Cập nhật: 01/12/2026 · PM · Hàng đợi team: [autopilot.md](autopilot.md)
+
+Chỉ gồm việc thuộc danh sách "Phải hỏi Duy" (tiền, pháp lý, Apple, production) và việc chỉ người làm được (nghe clip, thử máy thật, chuyên môn). Team không đứng chờ các mục này. Trả lời bằng số mục là đủ, ví dụ "1a, 2 theo khuyến nghị".
+
+## Gấp (có hạn)
+
+### 1. Profile ký `QR744Y44FV` hết hạn 5/12/2026
+- Bản cài trên iPhone Luu ký bằng team `QR744Y44FV` (Apple ID cá nhân, profile 7 ngày). Sau 5/12 app trên máy không mở được tới khi ký lại.
+- Lựa chọn: (a) Duy mở Xcode ngày 4–5/12, build lại lên máy (Xcode tự gia hạn profile); (b) đăng ký Apple Developer Program (99 USD/năm) để có profile 1 năm và TestFlight (mục 2).
+- **Khuyến nghị:** (a) ngay bây giờ; quyết (b) cùng mục 2.
+- Ticket: SK-020.
+
+### 2. Apple Developer Program và TestFlight (SK-020)
+- Câu hỏi: đăng ký Developer Program (cá nhân hay tổ chức) và chọn bundle id chính thức chưa?
+- Lựa chọn: (a) cá nhân, 99 USD/năm, tên người bán là tên Duy; (b) tổ chức (cần D-U-N-S), tên công ty hiện trên App Store; (c) chưa, tiếp tục Apple ID cá nhân tới beta.
+- **Khuyến nghị:** (b) nếu định bán Premium dưới tên công ty; (c) nếu chưa có pháp nhân. App cho trẻ em (Kids Category) nên dùng tên tổ chức để chính sách quyền riêng tư rõ người chịu trách nhiệm.
+- Team làm trước phần không tốn tiền (scheme Release, privacy manifest, tài liệu bước) ở autopilot dòng 27.
+
+## Tiền và gói Premium
+
+### 3. SK-088 Premium + IAP
+- Cần Duy chốt: (a) thời điểm bật gói (beta, v1 hay sau v1); (b) nội dung khoá (theo chủ đề, theo nhóm tuổi, hay mọi thứ trừ chủ đề đầu mỗi nhóm); (c) giá và chu kỳ (tháng / năm / trọn đời); (d) số hồ sơ con của gói; (e) Family Sharing có/không; (f) RevenueCat hay tự làm StoreKit 2 + Edge Function.
+- **Khuyến nghị:** (a) sau v1, v1 miễn phí toàn bộ để lấy phản hồi; (b) mỗi nhóm miễn phí 2 chủ đề đầu; (c) gói năm là chính, có gói tháng; (d) 4 hồ sơ; (e) có (phụ huynh nhiều con); (f) tự làm StoreKit 2 + Edge Function (không SDK bên thứ ba, hợp luật dữ liệu trẻ).
+- Team làm trước phần kỹ thuật không tốn tiền và tắt bằng cờ (autopilot dòng 28).
+
+## Pháp lý, quyền riêng tư
+
+### 4. Bản đồ Việt Nam (`explore_vietnam`, Explorer #1 bài 2)
+- Luật cứng: bản đồ phải từ nguồn nhà nước và có Hoàng Sa, Trường Sa. Agent không tự lấy.
+- Lựa chọn: (a) Duy chọn nguồn (ví dụ bản đồ hành chính của Cục Đo đạc, Bản đồ và Thông tin địa lý Việt Nam) và giấy phép dùng; (b) bỏ hình bản đồ khỏi bài, thay bằng ảnh phong cảnh Việt Nam; (c) để trống như hiện nay.
+- **Khuyến nghị:** (b) cho v1 (không rủi ro pháp lý), (a) khi có nguồn có giấy phép rõ.
+
+### 5. SK-085 đo bé bỏ quiz giữa chừng
+- Phương án A (chỉ đếm trên máy, phụ huynh xem) team làm luôn, không gửi gì ra ngoài.
+- Cần Duy: (a) beta có gửi số tổng hợp lên server không (trường `lesson_attempts.status = abandoned`, bước dừng, thời lượng; không thêm định danh)? (b) playtest có quan sát 5–8 bé mỗi nhóm trước beta, ai tổ chức, phụ huynh ký đồng ý?
+- **Khuyến nghị:** (a) có, chỉ số tổng hợp theo hồ sơ đã đồng bộ, ghi vào chính sách quyền riêng tư; (b) có, Duy tổ chức qua người quen, không quay mặt bé.
+
+### 6. Openverse: 4 cảnh báo tác giả
+- Bốn ảnh Openverse thiếu hoặc lệch tên tác giả (CC BY bắt buộc ghi công). Lựa chọn: (a) designer thay bằng ảnh khác rõ tác giả; (b) Duy xác nhận dùng với ghi "Unknown author".
+- **Khuyến nghị:** (a). Team làm (a) trong SK-111 trừ khi Duy nói khác.
+
+## Chỉ người làm được (không chặn team)
+
+### 7. Cài và thử bản Explorer trên iPhone
+- Checklist: `docs/explorer-device-review.md`. Bản trên máy Duy đang review là `0696bc3` (danh sách bài có ảnh, thẻ nổi bài kế, ngón cái mới, bay một cung vào giỏ).
+- Tester kiểm trên simulator những gì kiểm được (SK-089); phần máy thật còn lại: VoiceOver thật, Giảm chuyển động, iPad thật nếu có.
+
+### 8. Nghe clip tiếng Việt máy đánh dấu
+- `content/.build/tts/vi-asr-flags-explorer.md` (ngoài git): 335 clip Explorer còn cờ, 25 mới xếp đầu. Phần lớn máy nghe sai dấu dù đọc đúng ("lập loè", "vây/vảy", "trâu", "gập", "dương xỉ").
+- Cộng 26 clip VI của lượt 28–29/11 (`docs/overnight-2026-11-29.md` mục 9) và các lô cũ ở `docs/tasks.md` mục 5.
+- Lựa chọn: (a) Duy nghe 25 clip mới trước; (b) thuê một người đọc tiếng Việt chuẩn nghe cả danh sách (đội ngũ, tốn tiền).
+- **Khuyến nghị:** (a) ngay; (b) trước beta.
+
+### 9. Chuyên môn đọc `[CẦN KIỂM]`
+- Explorer ~800 dòng, Discoverer #7–#10 ~270 dòng. Team tự đổi nhãn dòng có nguồn đã dẫn (~226 ở Explorer, SK-111); phần còn lại cần người chuyên môn.
+- Lựa chọn: (a) thuê một giáo viên khoa học tiểu học đọc theo danh sách gom loại; (b) Duy đọc mục "cần chuyên gia trước" (khoảng 20 dòng).
+- **Khuyến nghị:** (b) ngay, (a) trước phát hành.
+
+## Xác nhận không chặn (team đã làm theo, Duy đổi được)
+
+### 10. Lộ trình Scientist 9 chủ đề / 65 bài
+- `syllabus.md` mục 5 ghi "đề xuất, chờ Duy chốt". Duy 01/12 giao "xong hết topics và lessons ở cả 3 category", nên PM coi danh mục mục 5 (bản rà 18/11 mục 4.3) là phạm vi làm và mở SK-100. Duy muốn đổi chủ đề nào thì nói trước khi content-editor soạn chủ đề đó.
+
+### 11. SK-086 thẻ sưu tầm và huy hiệu
+- PM chốt (chế độ tự chạy) ghi ở ticket. Duy xem lại khi tiện.

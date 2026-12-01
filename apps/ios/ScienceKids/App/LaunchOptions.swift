@@ -63,6 +63,14 @@ struct LaunchOptions: Equatable {
     /// over `play_mode` of the content's rules, so the UI tests of either screen do not depend on
     /// the pack the build embeds.
     var playMode: SortPlayMode?
+    /// `-SKOpenTopic <topic key>` (SK-089): once the content is open (and a profile exists), open
+    /// that topic's lesson list. The key is the journey key (`rocks-and-soils`) or the content
+    /// slug (`da-va-dat`).
+    var openTopic: String?
+    /// `-SKSeedProgress <n>` (SK-089, with `-SKOpenTopic`): the first `n` written lessons of that
+    /// topic count as done (2 stars) for this run only, in memory; nothing is saved or synced.
+    /// For the Topic screen's scroll to a next lesson far down the list.
+    var seedProgress = 0
 
     init(arguments: [String], environment: [String: String] = [:]) {
         #if DEBUG
@@ -88,6 +96,8 @@ struct LaunchOptions: Equatable {
         contentFolder = Self.value("-SKContentFolder", in: arguments)
         contentPack = Self.value("-SKContentPack", in: arguments)
         openLesson = Self.value("-SKOpenLesson", in: arguments).flatMap(UUID.init(uuidString:))
+        openTopic = Self.value("-SKOpenTopic", in: arguments)
+        seedProgress = max(Self.value("-SKSeedProgress", in: arguments).flatMap(Int.init) ?? 0, 0)
         testProfile = Self.value("-SKTestProfile", in: arguments).flatMap { value in
             Self.flag("-SKTestProfile", in: arguments) ? .bilingual : LanguageMode(rawValue: value.lowercased())
         }

@@ -96,6 +96,12 @@ final class AppModel {
     @ObservationIgnored var contentPack: URL?
     /// Debug (`-SKOpenLesson`): the lesson to open once the content is ready.
     @ObservationIgnored var openLessonAtLaunch: UUID?
+    /// Debug (`-SKOpenTopic`): the topic whose lesson list opens once the content is ready.
+    @ObservationIgnored var openTopicAtLaunch: String?
+    /// Debug (`-SKSeedProgress`): how many first lessons of `openTopicAtLaunch` count as done.
+    @ObservationIgnored var seedProgressAtLaunch = 0
+    /// Debug: lessons counted as done for this run only (best stars), laid over the history.
+    @ObservationIgnored private var seededStars: [UUID: Int] = [:]
 
     init(
         store: ProfileStore?, content: ContentState, attempts: AttemptStore? = nil,
@@ -172,7 +178,26 @@ final class AppModel {
         reopenCutOffLesson(now: now)
         if profile != nil, let id = openLessonAtLaunch, let found = library.lesson(id: id) {
             path = [.lesson(topicID: found.topic.id, lessonID: found.lesson.id)]
+        } else if profile != nil, let wanted = openTopicAtLaunch {
+            openSeededTopic(wanted, ready: ready)
         }
+    }
+
+    /// Debug (`-SKOpenTopic`, `-SKSeedProgress`, SK-089): the topic's lesson list, its first
+    /// `seedProgressAtLaunch` written lessons done (in memory only).
+    private func openSeededTopic(_ wanted: String, ready: AppContent) {
+        let topic = Topic.AgeGroup.known.lazy
+            .flatMap { ready.journey(for: $0) }
+            .first { $0.key == wanted || $0.content?.topic.slug == wanted }
+        guard let topic else {
+            BundledContent.log.error("-SKOpenTopic \(wanted, privacy: .public): no such topic")
+            return
+        }
+        let seeded = topic.lessons.compactMap(\.lesson).prefix(seedProgressAtLaunch)
+        seededStars = Dictionary(seeded.map { ($0.id, 2) }, uniquingKeysWith: { first, _ in first })
+        historyCache = nil
+        progressVersion += 1
+        path = [.topic(topic.key)]
     }
 
     /// B7.6, B4.4: a lesson the app closed in the middle of opens again where it stopped. A lesson
@@ -220,6 +245,8 @@ final class AppModel {
         model.contentFolder = options.contentFolder.map { URL(filePath: $0, directoryHint: .isDirectory) }
         model.contentPack = options.contentPack.map { URL(filePath: $0, directoryHint: .isDirectory) }
         model.openLessonAtLaunch = options.openLesson
+        model.openTopicAtLaunch = options.openTopic
+        model.seedProgressAtLaunch = options.seedProgress
         #if DEBUG
         if let mode = options.testProfile { model.makeTestProfileIfNone(languageMode: mode) }
         #endif
@@ -339,12 +366,16 @@ final class AppModel {
     /// What the child has done on the lessons (`LessonProgressSnapshot.of`): best stars, lessons
     /// under way. Read again when `progressVersion` changes.
     func lessonProgress(for profile: ChildProfile, now: Date = Date()) -> LessonProgressSnapshot {
-        .of(
+        var snapshot = LessonProgressSnapshot.of(
             childId: profile.id,
             history: history(now: now),
             inProgress: inProgress(for: profile, now: now),
             server: sync?.home?.lessons
         )
+        for (id, stars) in seededStars where snapshot.stars(of: id) < stars {
+            snapshot.bestStars[id] = stars
+        }
+        return snapshot
     }
 
     /// Finished attempts on the device, read once per `progressVersion`.

@@ -34,9 +34,20 @@ enum PlayDragMetrics {
     static let refusedFlash: Double = 0.9
     /// A card flying into a basket (Duy 30/11, fix of the "jump then creep" flight): one arc,
     /// ease-in-out, no frame where it skips half the way. 340 ms from a shelf cell (a tap), 260 ms
-    /// from where the finger let go (a drop, already near the basket).
-    static let flight: Double = 0.34
+    /// from where the finger let go (a drop, already near the basket). SK-090 (designer 01/12):
+    /// a tap on regular width (iPad, shelf to basket ~550–700 pt) flies 420 ms; a drop stays 260 ms.
+    static let flightCompact: Double = 0.34
+    static let flightRegular: Double = 0.42
     static let flightFromDrop: Double = 0.26
+
+    /// The tap flight's duration for the width class (`horizontalSizeClass == .regular` → 420 ms).
+    static func flight(isRegular: Bool) -> Double {
+        isRegular ? flightRegular : flightCompact
+    }
+
+    /// SK-089 L6: a flight whose animation completion never came lands this long after its end.
+    static let flightGrace: Double = 0.15
+
     /// The arc rises this share of the distance above the higher end, at most `flightArcMost`.
     static let flightArc: CGFloat = 0.22
     static let flightArcMost: CGFloat = 56
@@ -110,7 +121,9 @@ struct BasketNod: ViewModifier {
             } keyframes: { _ in
                 KeyframeTrack {
                     CubicKeyframe(PlayDragMetrics.basketNod, duration: PlayDragMetrics.basketNodDuration * 0.4)
-                    SpringKeyframe(1, duration: PlayDragMetrics.basketNodDuration * 0.6)
+                    // SK-089 L5: a cubic, not a spring. The default spring (response 0.5 s) only covered
+                    // ~66 % in 180 ms and the track froze at 1.0136; paper does not bounce anyway.
+                    CubicKeyframe(1, duration: PlayDragMetrics.basketNodDuration * 0.6)
                 }
             }
         }
@@ -134,6 +147,9 @@ struct PlayProbe: View {
     let hand: String?
     var sortLit: String? = nil
     var sortRefused: String? = nil
+    /// SK-089: `lesson.play.sort.flown`, the keys of the cards that went in by a flight (their
+    /// disc shows at once, no `pop`, SK-090), comma separated.
+    var sortFlown: String? = nil
 
     static let isOn: Bool = {
         let arguments = ProcessInfo.processInfo.arguments
@@ -152,6 +168,9 @@ struct PlayProbe: View {
             }
             if let sortRefused {
                 marker("lesson.play.sort.refused", value: sortRefused)
+            }
+            if let sortFlown {
+                marker("lesson.play.sort.flown", value: sortFlown)
             }
         }
         .allowsHitTesting(false)

@@ -842,3 +842,22 @@ Chi tiết ở SK-080 mục "designer 29/11 chiều" phần C, D.
 - `thac-nuoc-va-hem-nui` giỏ `tray_falls`: đổi từ hình giấy cắt sang ảnh chụp *Waterfall Forest* (`nuoc-doi-dang/suong-may-va-giot-nuoc` `tray.tray_waterfall`). **Content-editor sửa brief và alt của `#### group tray_falls`.**
 - `ho-dam-va-vung-ngap-nuoc` `tray_great_lakes`: crop vuông.
 - Năm giỏ tạm (`tray_change_group`, `tray_small`, `tray_not_dinosaurs`, cùng hai giỏ Explorer ở SK-071) và hai ảnh "Do sông", "Cả hai" của *Sông hồ* vào danh sách ảnh mới cho Duy. Không tìm, không tải.
+
+## Spec đường bay vào giỏ (SK-090)
+
+*designer 01/12, duyệt số ios-dev đặt ở commit `0696bc3`. Bảng này giống hệt ở SK-071 và SK-079; nguồn số trong code: `PlayDragMetrics` (`Views/PlayDragParts.swift`), `FlightPath`, `BasketNod`, `SortBasketLook.discShift`, `OneBasketMetrics.discShift`. Áp cho cả màn một giỏ (Explorer, `OneBasketSortStep`) và màn hàng giỏ (Discoverer, `SortStep`). Thay dòng "thẻ bay vào miệng giỏ 220 ms rồi `pop`" của spec cũ.*
+
+| Thông số | App hiện tại (`0696bc3`) | Spec duyệt | Lý do |
+| --- | --- | --- | --- |
+| Hình đường bay | Một cung bậc hai; điểm khống chế ở giữa theo chiều ngang, cao hơn đầu cao hơn của hai đầu | **Giữ** | Một cung, không gãy, không đi ngược sang ngang: mắt bé 5–7 bám được một đường. Giống tay đặt mảnh giấy vào giỏ, hợp style E |
+| Độ cao cung | 22 % khoảng cách, tối đa 56 pt (`flightArc`, `flightArcMost`) | **Giữ 22 %, tối đa 56 pt** | Từ kệ lên giỏ (~350–450 pt) cung chạm trần 56: thẻ nhô lên khỏi miệng giỏ rồi rơi vào, đọc ra là "bỏ vào giỏ". Thả gần giỏ (~60–120 pt) cung chỉ 13–26 pt, không vòng vô ích. Cao hơn 56 thì thẻ đè lên hàng lời và linh vật |
+| Thời lượng bay khi chạm (từ ô kệ hoặc xem to) | 340 ms (`flight`) | **Giữ 340 ms trên iPhone (compact). Đổi: 420 ms trên iPad (regular width)** | iPhone: ~1,0–1,3 pt/ms trung bình, mắt bé theo kịp; 220 ms cũ là nguyên nhân Duy thấy "nhảy". 8 thẻ × 340 ms ≈ 2,7 s chuyển động cả lượt, không chậm. iPad đường dài ~550–700 pt: 340 ms là ~2 pt/ms, đỉnh tốc độ gần gấp đôi, lại thành "nhảy"; 420 ms đưa về ~1,5 pt/ms. 8 thẻ ≈ 3,4 s, vẫn ổn |
+| Thời lượng bay khi thả (ngón tay đã ở gần giỏ) | 260 ms (`flightFromDrop`) | **Giữ 260 ms, mọi cỡ màn** | Đường ngắn, bé đã tự đưa thẻ tới; dài hơn thì thấy trễ sau khi nhấc tay |
+| Đường cong thời gian | `timingCurve(0.45, 0, 0.25, 1)`, ease-in-out | **Giữ** | Khởi đầu êm, frame đầu chỉ nhích ít (sửa lỗi "đi nửa đường trong frame đầu" của đường cong 0.2/0.8 cũ), cuối đặt xuống nhẹ như tờ giấy |
+| Cỡ và độ nghiêng khi bay | Co tuyến tính theo tiến độ từ cỡ lúc bay (1 khi chạm; 1,08 nhấc hoặc 0,7 trên giỏ khi thả) về cỡ đĩa; nghiêng −3° về 0° | **Giữ** | Tới miệng giỏ thẻ đã đúng cỡ đĩa, không đổi cỡ sau khi đáp |
+| Đĩa nhường chỗ | Các đĩa trong giỏ dịch sang chỗ mới trong lúc thẻ bay, 240 ms ease-in-out (`discShift`) | **Giữ** | Xong trước khi thẻ đáp (240 < 260 < 340), nên không có gì dịch ngang sau khi đáp |
+| Đĩa hiện khi thẻ đáp | Đĩa mới chạy `pop` (380 ms, cỡ 0,4 → 1,12 → 1, mờ → rõ) ngay khi thẻ bay biến mất | **Đổi: đĩa đến bằng đường bay thì hiện ngay đúng cỡ, không `pop`.** `pop` chỉ giữ cho đường không có cú bay (thiếu khung, nhánh dự phòng) | Thẻ bay đã co đúng cỡ đĩa; `pop` bắt đầu từ 0,4 nên đĩa co lại rồi nở ra lần nữa, thành "đáp hai lần", đúng kiểu lỗi Duy chê 30/11. Đánh dấu đáp đã có nảy giỏ và vòng lá tre 0,9 s. *(Đọc từ code, chưa xem trên máy)* |
+| Nảy giỏ khi đáp | Scale 1,04, neo đáy giỏ (`basketNod`) | **Giữ 1,04, neo đáy** | Giỏ giấy "nhận" thẻ, đủ thấy mà không thành nhún; neo đáy nên giỏ không bay lên |
+| Thời lượng nảy | 300 ms: lên 120 ms (cubic), về 180 ms (`SpringKeyframe`, `basketNodDuration` 0.3) | **Giữ 300 ms** (ticket ghi 260 ms là nhầm: 260 ms là bay khi thả) | Chạy sau khi đáp, không khoá chạm, không làm chậm lượt kế. Giấy không đàn hồi: tester xem lúc về không lún dưới 1 |
+| Trượt về chỗ (thả ngoài giỏ, xếp sai) | 280 ms, `timingCurve(0.2, 0.8, 0.2, 1)` (`slideBack`) | **Giữ** | Khớp spec SK-071/SK-079 (280 ms). Ngoài phạm vi đường bay, ghi để một nguồn |
+| Giảm chuyển động | Không bay, không nảy, đĩa không dịch, không `pop`; đĩa hiện ngay ở chỗ mới | **Giữ** | Vẫn còn vòng lá tre 0,9 s và lời đọc, đủ báo đúng. Trượt về chỗ cũng tắt (thẻ về ngay) |

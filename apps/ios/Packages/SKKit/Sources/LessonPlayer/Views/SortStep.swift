@@ -67,6 +67,11 @@ struct SortStep<Header: View>: View {
     /// The disc that just went in has a lá tre ring a moment.
     @State private var newCard: String?
     @State private var newCardCount = 0
+    /// SK-090 (2): cards that went in by a flight; their disc shows at once, no `pop`.
+    @State private var flownIn: Set<String> = []
+    /// SK-089 L6: the flight under way and the last one that landed (each lands exactly once).
+    @State private var flightNumber = 0
+    @State private var landedFlight = 0
     /// Cards landed in each basket so far: the basket nods on each (Duy 30/11).
     @State private var landed: [String: Int] = [:]
     /// PM decision 10: the card last lifted, opened or sorted wrong.
@@ -221,7 +226,8 @@ struct SortStep<Header: View>: View {
         #if DEBUG
         .overlay(alignment: .topLeading) {
             if PlayProbe.isOn { PlayProbe(dragMode: dragMode, detail: dragModeDetail, hand: hint.showing.flatMap { _ in handPoint == nil ? nil : "tap" },
-                                         sortLit: litGroup, sortRefused: refusedCount > 0 ? "\(refusedCount)" : nil) }
+                                         sortLit: litGroup, sortRefused: refusedCount > 0 ? "\(refusedCount)" : nil,
+                                         sortFlown: flownIn.isEmpty ? nil : flownIn.sorted().joined(separator: ",")) }
         }
         #endif
     }
@@ -339,7 +345,8 @@ struct SortStep<Header: View>: View {
         } label: {
             SortBasketFace(group: group, name: name, secondName: basketSecondName(group.label), cards: cards, look: look,
                            mouthLit: over, newCard: newCard,
-                           reserved: drag.map { $0.landing && $0.overGroup == group.key && $0.launch != nil } == true)
+                           reserved: drag.map { $0.landing && $0.overGroup == group.key && $0.launch != nil } == true,
+                           flownIn: flownIn)
                 .background {
                     if over || lit {
                         SortBasketOutline(dip: look.dip, corner: look.corner)
@@ -684,7 +691,7 @@ struct SortStep<Header: View>: View {
         if right, !reduced, drag == nil, let home = cellFrames[key], basketFrames[group] != nil {
             let start = CGPoint(x: home.midX, y: home.midY)
             drag = SortDragging(key: key, home: home, location: start, overGroup: group, landing: true)
-            fly(into: group, from: start, scale: 1, tilt: 0, duration: PlayDragMetrics.flight, then: { answer(key, to: group) })
+            fly(into: group, from: start, scale: 1, tilt: 0, duration: PlayDragMetrics.flight(isRegular: metrics.isRegular), then: { answer(key, to: group) })
         } else {
             // Wrong: the card never left the shelf, so nothing slides; the cell folds.
             answer(key, to: group)
@@ -886,14 +893,28 @@ struct SortStep<Header: View>: View {
         current.landScale = min(1, look.disc / max(current.home.width, 1))
         current.progress = 0
         drag = current
+        let key = current.key
+        flightNumber += 1
+        let flight = flightNumber
+        // SK-089 L6: the card lands once, by the animation's completion or, if SwiftUI never
+        // calls it (seen on iPhone 16: the card stood at the end of its arc, never in), by a
+        // timer a little after the flight's end.
+        let land = {
+            guard landedFlight < flight else { return }
+            landedFlight = flight
+            flownIn.insert(key)
+            then()
+            if drag?.landing == true { finishDrag() } else { settleTouches() }
+        }
         Task { @MainActor in
             try? await Task.sleep(for: .milliseconds(16))
             withAnimation(PlayDragMetrics.flightAnimation(duration: duration)) {
                 drag?.progress = 1
             } completion: {
-                then()
-                if drag?.landing == true { finishDrag() } else { settleTouches() }
+                land()
             }
+            try? await Task.sleep(for: .seconds(duration + PlayDragMetrics.flightGrace))
+            land()
         }
     }
 

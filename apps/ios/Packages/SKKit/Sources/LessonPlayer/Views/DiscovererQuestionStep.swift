@@ -1079,19 +1079,13 @@ struct DiscovererResultSheet: View {
                         .fixedSize(horizontal: false, vertical: true)
                         .frame(maxWidth: .infinity, alignment: .leading)
                         .accessibilityIdentifier("lesson.result.explanation")
+                    // SK-089 L3 (canvas Discoverer-Quiz-iPad): on iPad the XP sits on the
+                    // explanation's row and the arrow takes the frame's whole content width.
+                    if metrics.isRegular { xpChip }
                     ListenButton(listen, label: "lesson.listen.explanation")
                 }
                 HStack(spacing: Tokens.Space.s12) {
-                    if let xp, xp > 0 {
-                        HStack(spacing: Tokens.Space.s4) {
-                            PaperIconView(.star, size: PaperMetrics.headerChipIcon, color: Tokens.Role.stateCurrent)
-                            Text("lesson.reward.xp \(xp)")
-                                .typography(Tokens.Typography.number, fixedBox: true)
-                        }
-                        .accessibilityElement(children: .ignore)
-                        .accessibilityLabel(Text("lesson.xp_plus \(xp)"))
-                        .accessibilityIdentifier("lesson.result.xp")
-                    }
+                    if !metrics.isRegular { xpChip }
                     ArrowButton(label: nextLabel, action: action)
                         .accessibilityIdentifier("lesson.result.next")
                 }
@@ -1099,6 +1093,19 @@ struct DiscovererResultSheet: View {
         }
         .alignedToPaperFrame()
         .motion(Tokens.Motion.Preset.rise)
+    }
+
+    @ViewBuilder private var xpChip: some View {
+        if let xp, xp > 0 {
+            HStack(spacing: Tokens.Space.s4) {
+                PaperIconView(.star, size: PaperMetrics.headerChipIcon, color: Tokens.Role.stateCurrent)
+                Text("lesson.reward.xp \(xp)")
+                    .typography(Tokens.Typography.number, fixedBox: true)
+            }
+            .accessibilityElement(children: .ignore)
+            .accessibilityLabel(Text("lesson.xp_plus \(xp)"))
+            .accessibilityIdentifier("lesson.result.xp")
+        }
     }
 }
 

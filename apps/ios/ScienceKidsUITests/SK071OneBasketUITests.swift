@@ -144,7 +144,17 @@ final class SK071OneBasketUITests: XCTestCase {
         XCTAssertTrue(card(app, dog.key).waitForNonExistence(timeout: 3), "a drag onto the open basket puts it in")
         usleep(PlayDrag.settle)
         tapCard(app, cat.key)
-        usleep(700_000)
+        // SK-089 (L1, Explorer): both cards went in by a flight (drop and tap), so their discs
+        // show at once with no `pop` (SK-090 (2)).
+        let flown = element(app, "lesson.play.sort.flown")
+        var flownKeys: Set<String> = []
+        let flownBy = Date().addingTimeInterval(2)
+        repeat {
+            flownKeys = flown.exists ? Set((flown.value as? String ?? "").split(separator: ",").map(String.init)) : []
+            if !flownKeys.isSuperset(of: [dog.key, cat.key]) { usleep(100_000) }
+        } while !flownKeys.isSuperset(of: [dog.key, cat.key]) && Date() < flownBy
+        XCTAssertTrue(flownKeys.isSuperset(of: [dog.key, cat.key]), "dog and cat flew in: \(flownKeys)")
+        usleep(400_000)
         shot(app, "sk071b-10-lid-motion")
         XCTAssertTrue(basket(app, fly.key).waitForExistence(timeout: 10), "Flies opens after the lid and the praise; \(stage(app))")
         sleep(1)

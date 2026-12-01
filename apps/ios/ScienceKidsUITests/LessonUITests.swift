@@ -558,8 +558,10 @@ final class LessonUITests: XCTestCase {
         }
         _ = reward(app)
         try shot("13-reward")
-        tap(app, "lesson.reward.card")
-        try shot("13-reward-card-back")
+        // SK-089 L2: since A2 (026f23d) the reward card is a container (its listen button inside),
+        // not a button, and it does not flip; check it is there instead of tapping it.
+        XCTAssertTrue(app.descendants(matching: .any)["lesson.reward.card"].firstMatch.waitForExistence(timeout: 5),
+                      "reward card on screen")
         app.swipeUp()
         try shot("13-reward-bottom")
     }

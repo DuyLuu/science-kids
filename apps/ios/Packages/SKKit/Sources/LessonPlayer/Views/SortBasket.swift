@@ -23,6 +23,8 @@ struct SortBasketFace: View {
     /// A card is flying in (Duy 30/11): the discs already stand where they will be with it, its
     /// slot (the last) empty until it lands, so nothing jumps sideways when it goes in.
     var reserved = false
+    /// SK-090 (2): cards that arrived by a flight (no `pop`, the card already shrank to the disc).
+    var flownIn: Set<String> = []
     @ReducedMotion private var reduced
 
     var body: some View {
@@ -45,7 +47,7 @@ struct SortBasketFace: View {
             ZStack(alignment: .topLeading) {
                 ForEach(Array(cards.enumerated()), id: \.element.key) { index, card in
                     disc(card)
-                        .motion(Tokens.Motion.Preset.pop)
+                        .modifier(DiscArrival(flew: flownIn.contains(card.key)))
                         .position(x: Self.discCenter(index: index, count: slots, width: proxy.size.width, look: look).x, y: look.disc / 2)
                 }
             }
@@ -339,5 +341,20 @@ struct SortBasketLook: Equatable {
             photoPaper: 3, photoPaperRadius: 7, photoRadius: 5, sideInset: 8, band: 20, discLift: 0,
             secondNameStyle: both ? discovererSecondName(isRegular: false) : nil
         )
+    }
+}
+
+/// SK-090 (2, designer 01/12): a disc that a card became at the end of its flight shows at once,
+/// full size; the flight already shrank the card to the disc, so a `pop` from 0.4 read as a second
+/// landing. A card that went in without a flight (no frames yet) still pops in.
+struct DiscArrival: ViewModifier {
+    let flew: Bool
+
+    func body(content: Content) -> some View {
+        if flew {
+            content
+        } else {
+            content.motion(Tokens.Motion.Preset.pop)
+        }
     }
 }
