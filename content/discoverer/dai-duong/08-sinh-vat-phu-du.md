@@ -8,6 +8,7 @@ est_minutes: 8
 sensitive: false
 archived: false
 ai_draft: true
+cover_image: learn.explore.explore_two_kinds
 ---
 
 ## Tiêu đề

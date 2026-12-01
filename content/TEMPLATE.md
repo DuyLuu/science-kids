@@ -828,6 +828,7 @@ Bé ráp lại hình tư duy của bài: chạm thẻ trong kho rồi chạm ô 
 | (máy ghi) | `schema_version` = 1 |
 | frontmatter `id` · `slug` · `order` · `stage` · `est_minutes` · `sensitive` · `archived` · `ai_draft` | trường cùng tên |
 | frontmatter `thinking_tool` (tuỳ chọn, đặt sau `ai_draft`; một trong mười hai giá trị ở đoạn `## Lộ trình`, SK-080) | `thinking_tool?` |
+| frontmatter `cover_image` (tuỳ chọn, đặt sau `ai_draft`/`thinking_tool`): ảnh thu nhỏ của bài ở danh sách bài, là **khoá hình đầy đủ** của một hình có sẵn trong chính bài, đúng như khoá trong file chọn ảnh `content/images/<nhóm>/<chủ đề>/<slug>.json` (vd `cover_image: learn.explore.explore_insects`, `cover_image: q3.q3_river`, `cover_image: w2`); không viết khoá ngắn `explore_insects`; khoá không có trong bài là lỗi `cover_image_unknown`. Bỏ trống thì app tự chọn ảnh ở phần Học | `cover_image?` (`{ image_key }`; build thêm `asset`) |
 | frontmatter `topic` (slug) | `topic_id` (máy lấy `id` trong `_topic.md` cùng thư mục) |
 | `## Tiêu đề` → `en:` / `vi:` | `title` |
 | `## Mục tiêu` → `en:` / `vi:` | `objective` |

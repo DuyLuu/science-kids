@@ -8,6 +8,7 @@ est_minutes: 6
 sensitive: false
 archived: false
 ai_draft: true
+cover_image: learn.explore.explore_insects
 ---
 
 ## Tiêu đề
