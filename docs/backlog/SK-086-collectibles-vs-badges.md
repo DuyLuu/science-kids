@@ -1,6 +1,6 @@
 # SK-086 · Thẻ sưu tầm và huy hiệu: giữ cả hai, gộp, hay mỗi nhóm một?
 
-Trạng thái: todo (sau P2 Explorer → máy thật) · Ngày: 2026-11-30 · Phụ trách: pm (phân tích, đề xuất), designer (màn Bộ thẻ / Huy hiệu), content-editor (chi phí nội dung thẻ), dev (bảng, RPC) · Tester: tester
+Trạng thái: done-chờ-commit (01/12/2026; Duy xem lại khi tiện) · Ngày: 2026-11-30, cập nhật 2026-12-01 · Phụ trách: pm (phân tích, đề xuất), designer (màn Bộ thẻ / Huy hiệu), content-editor (chi phí nội dung thẻ), dev (bảng, RPC) · Tester: tester
 Nguồn: Duy 30/11; `prd.md` mục 3 (persona Discoverer: "Quiz, điểm, huy hiệu, streak"), mục 5 ("Gamification: sao, streak, huy hiệu theo Big Questions"), mục 8 màn 6; `technical-plan.md` dòng 49, 103, 125 (canvas thêm XP, thẻ sưu tầm, thử thách tuần — "Duy cần xác nhận phạm vi MVP"), B5 (`cms_collectibles`, `cms_badges`, `child_collectibles`, `child_badges`, `weekly_challenges`), quyết định mở 8 và 13; canvas Discoverer 17 màn (Thưởng, Bộ thẻ); gói hiện có bộ thẻ theo chủ đề (`collectible.set.*`, ví dụ `solar_system`, `ocean`, `rivers_lakes`).
 
 ## Mục tiêu
@@ -49,7 +49,18 @@ Phát hiện khi rà: tab Huy hiệu **đã có trong app từ SK-035** (`Badges
 5. Explorer (5–7): tab Huy hiệu phải đọc to tên mạch khi chạm (bé chưa đọc). Giao designer + ios-dev kiểm trong SK-112 mục E (Bộ sưu tập iPad); nếu chưa đọc to thì thêm vào mục E.
 Lý do: không thêm việc cho mốc nội dung; không gỡ thứ đang chạy; giữ luật thưởng nỗ lực, không xếp hạng, không loot box.
 
-Việc kéo theo: PM sửa `prd.md` mục 5 và 8, `technical-plan.md` (B5 bỏ ba bảng ở MVP, QĐ mở 8 chốt "6 mạch", QĐ 13) — làm ở lượt kế, ghi ngày 01/12.
+Việc kéo theo: PM sửa `prd.md` mục 5 và 8, `technical-plan.md` (B5 bỏ ba bảng ở MVP, QĐ mở 8 chốt "6 mạch", QĐ 13) — **đã làm 01/12/2026**, xem dưới.
+
+## Quyết định đã ghi (01/12/2026)
+- C' như trên. Tại mọi chỗ sửa có ghi "(đổi 01/12/2026, SK-086)" hoặc "Chốt 01/12/2026, SK-086".
+- Luật giữ nguyên: thưởng cho nỗ lực, không xếp hạng giữa trẻ, không loot box. Huy hiệu mạch chỉ đo tiến độ của chính bé.
+- Tiêu chí nghiệm thu 1 (bảng đối chiếu canvas/đếm thẻ): thay bằng phát hiện "tab Huy hiệu đã chạy từ SK-035"; không cần designer xác nhận màn mới vì không thêm màn.
+- Tiêu chí 3 (ticket con): không cần ticket dev, vì `child_badges`/`weekly_challenges` chưa được tạo (SK-021 để ngoài phạm vi); không cần ticket designer, màn Huy hiệu giữ. Việc đọc to tên mạch cho Explorer nằm ở SK-112 mục E.
+
+## File đã sửa (01/12/2026)
+- `prd.md`: mục 3 (persona Discoverer, cột "Tính năng chính": thử thách tuần ngoài MVP), mục 5 (dòng Gamification), mục 8 (màn 6 Huy hiệu & tiến độ: bỏ tiến độ Big Questions, huy hiệu 6 mạch, Explorer đọc to).
+- `technical-plan.md`: A2 (Discoverer), A3 (Gamification), A5 (huy hiệu 6 mạch chốt), A8 (hai gạch đầu dòng gamification, huy hiệu), B4.1 (`reward` không có huy hiệu), B5.2 (`cms_badges` bỏ ở MVP), B5.3 (`child_badges`, `weekly_challenges` không tạo ở MVP), B5.5 (`submit_attempts`, `get_home` bỏ huy hiệu ghi và thử thách tuần), B16 sprint S5, B18 QĐ 8 và 13.
+- `docs/autopilot.md`: dòng #9 cập nhật trạng thái.
 
 ## Câu hỏi cho Duy (đã chốt thay ở trên, giữ để tra)
 1. Chọn A, B, C hay D (PM đề xuất B, dự phòng C).

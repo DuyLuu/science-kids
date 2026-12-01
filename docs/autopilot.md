@@ -32,6 +32,7 @@ Số Chơi mới theo chủ đề Discoverer cần dev đếm lại bằng `vali
 
 | # | Ticket | Việc | Agent | Trạng thái | Phụ thuộc |
 | --- | --- | --- | --- | --- | --- |
+| 0 | [SK-113](backlog/SK-113-mute-audio-in-agent-runs.md) | Cờ DEBUG `-SKMuteAudio YES` / env `SK_MUTE_AUDIO=1`: app không phát tiếng; mọi UI test chạy tắt tiếng qua `SKApp.make()` | ios-dev → tester | **done `2f1c2a0`** (unit 633, UI 80 pass / 0 fail, iPhone 16; Release không có cờ). Góp ý tester 1 (clip hỏng không còn làm đỏ `AudioUITests`) gộp vào SK-091 | — |
 | 1 | [SK-089](backlog/SK-089-check-0696bc3-device-gaps.md) | Kiểm phần chưa ai xem của bản 0696bc3: iPad, iPhone nhỏ, VoiceOver, Giảm chuyển động, Đúng/Sai Discoverer, đường bay vào giỏ ở 3 chỗ, cuộn tới bài kế; gộp lượt chạy lại bộ UI của SK-060 | tester → ios-dev | **done `2aeec42`** (3 vòng; L1–L6 sửa; G1, G4 trong `8e5dda9`). Còn: VoiceOver thật, màn 375×667 (máy không có iPhone SE) | — |
 | 2 | [SK-090](backlog/SK-090-basket-flight-numbers-review.md) | Designer duyệt số đo đường bay vào giỏ, ghi vào SK-071, SK-079 | designer | **done `2aeec42`** (đổi: iPad 420 ms, đĩa bay vào không `pop`; nảy về đúng 1) | — |
 | 2b | [SK-112](backlog/SK-112-ipad-own-layouts.md) | Epic layout iPad riêng dọc + ngang (Duy 01/12); iPhone giữ khoá dọc | designer → ios-dev → tester | canvas A–E + token **`8e5dda9`**; **mục B done `8e5dda9`**; còn C (Chơi), D (Quiz), A, E; lỗi T1 (hoa giấy Thưởng không hiện trên iPad), T2 (3 lệch artboard), T3 làm đầu mục C | sau #1 |
@@ -47,7 +48,7 @@ Số Chơi mới theo chủ đề Discoverer cần dev đếm lại bằng `vali
 
 | # | Ticket | Việc | Agent | Trạng thái |
 | --- | --- | --- | --- | --- |
-| 9 | [SK-086](backlog/SK-086-collectibles-vs-badges.md) | Chốt C' giữ hiện trạng: thẻ + huy hiệu mạch tính tự động (đã có từ SK-035), không thêm huy hiệu chủ đề, thử thách tuần ngoài MVP | pm | **đề xuất chốt 01/12**; còn sửa `prd.md` mục 5, 8 và `technical-plan.md` B5, QĐ 8, 13; Explorer đọc to tên mạch → SK-112 E |
+| 9 | [SK-086](backlog/SK-086-collectibles-vs-badges.md) | Chốt C' giữ hiện trạng: thẻ + huy hiệu mạch tính tự động (đã có từ SK-035), không thêm huy hiệu chủ đề, thử thách tuần ngoài MVP | pm | **done-chờ-commit 01/12**: đã sửa `prd.md` mục 3, 5, 8 và `technical-plan.md` A2, A3, A5, A8, B4.1, B5, B5.5, S5, QĐ 8, 13; Explorer đọc to tên mạch → SK-112 E |
 | 10 | [SK-085](backlog/SK-085-quiz-engagement-research.md) | Bảng tham số nhịp quiz; đo A làm luôn; B, playtest → Duy | pm → dev, ios-dev | **đề xuất 01/12**; ticket con dev/ios-dev ở P4 sau SK-083; còn nguồn nghiên cứu (cần agent web) |
 
 ## P2 · Hoàn tất Discoverer (mở lại sau P0)

@@ -30,7 +30,7 @@
 | Nhóm | Tuổi / khung Oak | Đặc điểm thiết kế |
 | --- | --- | --- |
 | Explorer | 5–7 · Year 1–2 | Chưa đọc thạo; mascot đọc to; chạm ≥ 72px *(canvas)*; đáp án bằng hình. **Làm được quiz chỉ bằng nghe và nhìn:** chạm thẻ hình là trả lời, app đọc tên hình vừa chọn; Đúng/Sai bằng biểu tượng; lựa chọn và nút không có chữ, câu hỏi có chữ ngắn làm phụ đề. **Chấm ngầm:** bé thấy sao và sticker, không thấy số câu đúng, không có XP (`xp_*` = 0). *(1/11, Duy chốt SK-026; trước ghi "không điểm số")* |
-| **Discoverer (pilot)** | 7–9 · Year 3–4 | Câu EN ≤ 8–10 từ, phụ đề VI bật sẵn; chạm ≥ 56px *(canvas)*; sao, streak, huy hiệu *(PRD)*; XP, thẻ sưu tầm, thử thách tuần *(canvas, mở rộng so với PRD)* |
+| **Discoverer (pilot)** | 7–9 · Year 3–4 | Câu EN ≤ 8–10 từ, phụ đề VI bật sẵn; chạm ≥ 56px *(canvas)*; sao, streak, thẻ sưu tầm, huy hiệu 6 mạch *(PRD)*; XP *(canvas, mở rộng so với PRD)*; thử thách tuần ngoài MVP *(đổi 01/12/2026, SK-086)* |
 | Scientist | 9–11 · Year 5–6 | Câu dài hơn, VI ẩn; chạm ≥ 48px *(canvas)*; thí nghiệm công bằng, chọn bằng chứng, nhật ký; quiz không tự đọc, có nút nghe *(1/11, Duy chốt SK-026)* |
 | Phụ huynh | — | PIN, báo cáo tuần, giới hạn thời gian, quản lý hồ sơ con và gói |
 | Giáo viên / trung tâm | GĐ 3 | Ngoài MVP |
@@ -46,7 +46,7 @@ Trẻ dưới 13 tuổi: không quảng cáo hành vi, dữ liệu tối thiểu
 | Vòng lặp bài học | Khởi động (2–3 câu ôn; giãn cách 1 ngày · 1 tuần · 1 tháng là *đề xuất*) → Học → Chơi (mini-game, *canvas*) → Quiz 6 câu → Tổng kết bài → Thưởng → Ôn lại. *(16/11, SK-047)* Tổng kết: 2 màn, bản Discoverer và bản Explorer (Scientist tạm dùng bản Discoverer); màn 1 là 3 ý chính, màn 2 là thẻ "ý sai → ý đúng" lấy từ câu Quiz cuối có `misconception_id` (thường là câu 6) khi câu đó là `true_false` (Explorer chỉ hiện khi đáp án là Sai), từ mới, mục tiêu "I can…". Không chấm, bỏ qua được; bài được lưu ngay khi vào Tổng kết. Discoverer có nút gợi ý ở câu Khởi động và Quiz, mở được cả trước khi trả lời; Explorer không có nút, gợi ý tự đọc sau lần sai |
 | Quiz engine | Chọn một, chọn nhiều, đúng/sai, điền từ (ngân hàng từ), câu hình, gắn nhãn, sắp thứ tự; giải thích sau mỗi câu; 1 câu bắt quan niệm sai |
 | Từ vựng | Thẻ lật EN–VI sinh từ keywords của bài, nghe được cả EN lẫn VI |
-| Gamification | PRD: sao, streak, huy hiệu; không xếp hạng, không loot box. Mở rộng trên canvas: sao 3 mức *(đề xuất)*, XP, chuỗi ngày có ngày nghỉ, thẻ sưu tầm, thử thách tuần — Duy cần xác nhận phạm vi MVP (B18) |
+| Gamification | PRD: sao, streak, thẻ sưu tầm, huy hiệu theo 6 mạch tính tự động từ tiến độ; không xếp hạng, không loot box, thưởng cho nỗ lực. Mở rộng trên canvas: sao 3 mức *(đề xuất)*, XP, chuỗi ngày có ngày nghỉ. *(đổi 01/12/2026, SK-086)* Không huy hiệu chủ đề (trùng "đủ bộ thẻ"), thử thách tuần ngoài MVP (canvas giữ làm ý tưởng); B18 #8, #13 |
 | Tài khoản | Chế độ khách cho gói free; tài khoản phụ huynh + nhiều hồ sơ con cho Premium |
 | Freemium | Mở khoá cần đăng ký phụ huynh rồi mới thanh toán qua App Store / Google Play. **Tạm tắt từ 9/11:** bản test không có cổng trả phí, mọi nội dung mở; thời điểm bật lại chờ Duy (A8) |
 | Góc phụ huynh | PIN, báo cáo tuần theo từng bé, giới hạn phút mỗi ngày, chế độ ngôn ngữ, quản lý hồ sơ và gói |
@@ -100,7 +100,7 @@ Trẻ dưới 13 tuổi: không quảng cáo hành vi, dữ liệu tối thiểu
 - Mỗi chủ đề có `strand` (6 mạch), `level` (Mức 1–5), điểm độ khó theo rubric 5 tiêu chí, chủ đề tiên quyết. *(9/11)* `level` chỉ để tham khảo độ khó, không quyết định thứ tự; chủ đề mới chưa chấm (`level` null). Tiên quyết không khoá bài.
 - Quiz 6 câu xếp dễ → khó theo DOK; Discoverer phân bổ DOK 1·2·3 = 2·3·1, 3–4 lựa chọn, 1 câu misconception; câu 1 luôn DOK 1.
 - Khởi động: 1 câu từ bài trước (~1 ngày), 1 câu ~1 tuần, 1 câu ~1 tháng khi đã có. *(9/11)* Trẻ học nhảy cóc thì khởi động lấy câu thế nào: chờ Duy (A8).
-- **Đề xuất chưa chốt:** ngưỡng đạt 5/6 với sao 3 mức (⭐ hoàn thành · ⭐⭐ đạt ≥ 5/6 · ⭐⭐⭐ đạt lại ≥ 5/6 sau ít nhất 1 ngày), huy hiệu theo 6 mạch thay cho 15 Big Questions.
+- **Đề xuất chưa chốt:** ngưỡng đạt 5/6 với sao 3 mức (⭐ hoàn thành · ⭐⭐ đạt ≥ 5/6 · ⭐⭐⭐ đạt lại ≥ 5/6 sau ít nhất 1 ngày). *(Chốt 01/12/2026, SK-086)* Huy hiệu theo 6 mạch thay cho 15 Big Questions.
 
 ## A6. Thiết kế đã có
 
@@ -122,7 +122,7 @@ North star: số bài hoàn thành có exit quiz đạt ngưỡng mỗi tuần (
 
 - Tiến độ chế độ khách lưu trên máy (PRD) hay trên server dưới user ẩn danh (plan)? Kéo theo pháp lý và hành vi khi gỡ app.
 - Góc phụ huynh trên web: PRD mục 7 có "Góc phụ huynh (web)" trong kiến trúc; plan này đưa ra khỏi MVP (Góc phụ huynh nằm trong app) — cần xác nhận.
-- Phạm vi gamification MVP: PRD chỉ có sao, streak, huy hiệu; canvas thêm XP, thẻ sưu tầm, thử thách tuần.
+- ~~Phạm vi gamification MVP: PRD chỉ có sao, streak, huy hiệu; canvas thêm XP, thẻ sưu tầm, thử thách tuần.~~ *(Chốt 01/12/2026, SK-086)* Thẻ sưu tầm + huy hiệu 6 mạch tính tự động; không huy hiệu chủ đề; thử thách tuần ngoài MVP. XP vẫn theo B18 #13.
 - Khi nào nhắc bố mẹ đăng ký để giữ tiến độ (PRD mục 6, câu hỏi mở).
 - *(9/11)* Mốc 16/1/2027 với pilot 38 bài chưa soạn: giữ hay lùi (A5). Phạm vi pilot đã chốt 9/11. *(20/11)* 38 bài đã soạn; pilot nay 37 bài, còn 8 bài soạn mới và 8 bài sửa (SK-063). *(22/11)* Đợt sửa SK-063 xong, chờ Duy review; trước mốc còn người chuyên môn đọc `[CẦN KIỂM]` và Duy nghe clip VI.
 - *(9/11)* Gói trả phí tạm tắt tới khi nào (bản test, beta 50 gia đình, lên store). Trong lúc tắt có giữ giới hạn 1 hồ sơ cho khách không (A4). Chỉ số chuyển đổi trả phí (A7) chỉ đo được khi bật lại.
@@ -131,7 +131,7 @@ North star: số bài hoàn thành có exit quiz đạt ngưỡng mỗi tuần (
 
 - Tên app (bundle id, domain, tên trên store) và phong cách mascot.
 - Giá gói tháng/năm; có dùng thử miễn phí không (PRD đo "dùng thử → trả phí" nhưng thiết kế chưa có dùng thử).
-- Ngưỡng đạt 4/6 hay 5/6, sao 3 mức, huy hiệu theo mạch hay Big Questions.
+- Ngưỡng đạt 4/6 hay 5/6, sao 3 mức. (Huy hiệu theo mạch: chốt 01/12/2026, SK-086.)
 - Số hồ sơ con tối đa của Premium; xử lý khi hết hạn Premium mà đang có từ 2 hồ sơ; có mức "đã đăng ký nhưng không trả phí" không.
 - Cách đăng nhập phụ huynh (Apple / Google / email OTP); PIN ở chế độ khách.
 - Đội làm 2 app native (người, thời gian) — xem B17.
@@ -225,7 +225,7 @@ age_group (explorer | discoverer | scientist)
         ├── play     # 1 mini-game
         ├── quiz     # đúng 6 quiz_item
         ├── vocab    # 4–8 vocab_term
-        └── reward   # thẻ sưu tầm, huy hiệu liên quan
+        └── reward   # thẻ sưu tầm (01/12/2026, SK-086: không có huy hiệu trong gói; huy hiệu mạch suy từ tiến độ)
 ```
 
 **Danh mục syllabus** *(9/11, SK-030)*: `content/syllabus.json` liệt kê 3 nhóm → mọi chủ đề → mọi bài theo thứ tự Duy duyệt, kể cả bài chưa soạn.
@@ -361,7 +361,7 @@ Phần này là cái mà engine, test vector và pgTAP cùng dựa vào; sprint 
 | `cms_misconceptions` | `id`, `topic_id`, `statement jsonb`, `correction jsonb`, `source` | |
 | `cms_vocab_terms` | `id`, `lesson_id`, `term_en`, `meaning_vi`, `example jsonb`, `image_asset_id`, `audio_en_asset_id`, `audio_vi_asset_id` | |
 | `cms_assets` | `id`, `sha256`, `kind` (image · audio), `lang` (en · vi, với audio), `voice_id`, `storage_path`, `alt jsonb`, `credit`, `license`, `width`, `height`, `duration_ms` | |
-| `cms_collectibles`, `cms_badges` | `id`, `name jsonb`, `image_asset_id`, `fact jsonb`, `rule jsonb` | Thẻ sưu tầm, huy hiệu |
+| `cms_collectibles` | `id`, `name jsonb`, `image_asset_id`, `fact jsonb`, `rule jsonb` | Thẻ sưu tầm. *(đổi 01/12/2026, SK-086)* Bỏ `cms_badges` ở MVP: huy hiệu là 6 mạch, tính từ tiến độ, không có nội dung riêng |
 | `cms_reviews` | `id`, `entity`, `entity_id`, `from_status`, `to_status`, `reviewer_id`, `comment`, `created_at` | Lịch sử duyệt |
 | `content_publishes` (MVP; tên cũ `cms_publishes`) | `id`, `topic_id`, `version`, `schema_version`, `pack_path`, `sha256`, `size`, `git_sha`, `published_by`, `published_at`, `notes` | Bất biến; bảng duy nhất của nhóm này có ở MVP |
 | `cms_staff` | `user_id`, `role` (admin · editor · reviewer · illustrator) | RLS cho CMS dựa vào bảng này |
@@ -379,9 +379,9 @@ Trạng thái nội dung: `draft → in_review → approved → published` (và 
 | `lesson_progress` | `child_id`, `lesson_id`, `stars` (0–3), `best_score`, `first_pass_at`, `mastered_at`, `last_completed_at`, `attempts_count`, `needs_quick_review`, `superstar_unlocked` | Do RPC cập nhật, app chỉ đọc |
 | `activity_days` | `child_id`, `local_date`, `minutes`, `lessons_completed`, `is_rest_day` | Chuỗi ngày, biểu đồ phút, giới hạn phút |
 | `child_collectibles` | `child_id`, `collectible_id`, `source_lesson_id`, `earned_at`, `seen_at` | Thẻ sưu tầm, cờ "Mới" |
-| `child_badges` | `child_id`, `badge_id`, `progress jsonb`, `earned_at` | |
+| ~~`child_badges`~~ | — | *(đổi 01/12/2026, SK-086)* Không tạo ở MVP: huy hiệu mạch tính lại từ `lesson_progress` + danh mục (chủ đề đã xong theo `strand`) |
 | `vocab_progress` | `child_id`, `term_id`, `status` (new · review · known), `seen_count`, `last_seen_at`, `next_review_at` | `next_review_at` dùng ở GĐ 2 |
-| `weekly_challenges` | `child_id`, `week_start`, `target`, `done`, `reward_collectible_id`, `claimed_at` | |
+| ~~`weekly_challenges`~~ | — | *(đổi 01/12/2026, SK-086)* Không tạo ở MVP: thử thách tuần ngoài MVP |
 | `billing_entitlements` | `owner_id`, `entitlement` (premium), `product_id`, `store` (app_store · play_store), `status`, `period` (month · year), `expires_at`, `original_transaction_id`, `updated_at` | Ghi bởi webhook, app chỉ đọc |
 | `billing_events` | `id`, `source`, `payload jsonb`, `received_at`, `processed_at` | Lưu thô để đối soát |
 | `analytics_events` | `id`, `owner_id`, `child_id`, `name`, `props jsonb`, `occurred_at`, `app_version`, `platform` | Bảng thường, xoá dòng cũ hơn 180 ngày bằng cron; partition khi vượt vài chục triệu dòng |
@@ -411,8 +411,8 @@ View tổng hợp (security invoker): `child_stats` (tổng sao, XP, chuỗi hi�
 | `create_child_profile(p_display_name, p_avatar, p_grade, p_language_mode)` | Kiểm tra giới hạn: chưa Premium (hoặc anonymous) thì tối đa 1 hồ sơ đang hoạt động; Premium tối đa `rules.max_profiles`. Map lớp → nhóm tuổi |
 | `update_child_profile(p_child_id, p_patch jsonb)` | Tên, avatar, lớp, chế độ ngôn ngữ, giọng đọc, giới hạn phút |
 | `archive_child_profile(p_child_id)` | Ẩn hồ sơ (giữ dữ liệu); xoá hẳn qua `delete-account` |
-| `submit_attempts(p_attempts jsonb)` | Nhận 1..n lần làm bài từ hàng đợi offline, idempotent theo `id`. Trong một transaction: ghi attempt + answers → tính lại `lesson_progress` (sao), `activity_days`, chuỗi ngày, XP, thẻ, huy hiệu, thử thách tuần → trả về phần thưởng chốt cho từng attempt |
-| `get_home(p_child_id)` | Tiến độ cho hành trình (sao từng bài, bài học gần nhất), chuỗi ngày, sao, thử thách tuần, **số phút đã học hôm nay** (để máy thứ hai áp đúng giới hạn), cờ ôn nhanh, `locked_reason` của hồ sơ. *(9/11)* Không khoá bài theo tiến độ; trước đây ghi "khoá/mở theo thứ tự và quyền". Server chưa có danh mục, nên app ghép danh mục với tiến độ để chọn bài gợi ý tiếp theo (SK-021 đã trả `last_lesson_id` và `lessons[]`, không có `next_lesson_id`). Quyền Premium chỉ dùng khi gói trả phí bật lại |
+| `submit_attempts(p_attempts jsonb)` | Nhận 1..n lần làm bài từ hàng đợi offline, idempotent theo `id`. Trong một transaction: ghi attempt + answers → tính lại `lesson_progress` (sao), `activity_days`, chuỗi ngày, XP, thẻ → trả về phần thưởng chốt cho từng attempt. *(đổi 01/12/2026, SK-086)* Bỏ huy hiệu và thử thách tuần khỏi bước ghi: huy hiệu mạch suy ra lúc đọc, không lưu |
+| `get_home(p_child_id)` | Tiến độ cho hành trình (sao từng bài, bài học gần nhất), chuỗi ngày, sao (*(01/12/2026, SK-086)* bỏ thử thách tuần), **số phút đã học hôm nay** (để máy thứ hai áp đúng giới hạn), cờ ôn nhanh, `locked_reason` của hồ sơ. *(9/11)* Không khoá bài theo tiến độ; trước đây ghi "khoá/mở theo thứ tự và quyền". Server chưa có danh mục, nên app ghép danh mục với tiến độ để chọn bài gợi ý tiếp theo (SK-021 đã trả `last_lesson_id` và `lessons[]`, không có `next_lesson_id`). Quyền Premium chỉ dùng khi gói trả phí bật lại |
 | `get_warmup_items(p_child_id, p_lesson_id)` | Chọn 2–3 câu khởi động theo lịch giãn cách (1 ngày · 1 tuần · 1 tháng) từ các bài đã học |
 | `set_vocab_status(p_child_id, p_term_id, p_status)` | "Đã nhớ" / "Ôn lại" |
 | `get_parent_report(p_child_id, p_week_start)` | Số bài, phút theo ngày, quiz đúng, từ mới, đang học, nên ôn (từ câu sai và misconception) |
@@ -751,7 +751,7 @@ Bỏ CMS khỏi GĐ 0 giảm tải việc của Duy xuống khoảng 6 tuần tr
 | S2 · 16/2 | LessonPlayer + block học, audio EN + VI | `submit_attempts` + pgTAP, test vector chấm điểm |
 | S3 · 2/3 | Mini-game ~~`build_tray`~~ (bỏ 28/11, SK-078), `sort_into_groups` (*rà 28/11 tối:* đã xong GĐ 0, SK-071 bước 1; S3 chỉ còn "từng giỏ một" bước 2 nếu chưa xong), `arrange_board` (SK-080; đợt 0–1 theo SK-080, không chờ S3) | `get_warmup_items`, publish chủ đề 2–3 |
 | S4 · 16/3 | QuizEngine đủ dạng Discoverer, khởi động, hàng đợi sync | `log_events`, rate limit, cron dọn user ẩn danh |
-| S5 · 30/3 | Thưởng, Bộ thẻ, Huy hiệu, Từ vựng | Thẻ/huy hiệu/thử thách tuần trong RPC, `get_parent_report` |
+| S5 · 30/3 | Thưởng, Bộ thẻ, Huy hiệu, Từ vựng | Thẻ trong RPC, huy hiệu mạch suy từ tiến độ (không bảng riêng; thử thách tuần ngoài MVP, đổi 01/12/2026, SK-086), `get_parent_report` |
 | S6 · 13/4 | Hồ sơ con, chọn hồ sơ, Góc phụ huynh, giới hạn phút | `billing-webhook`, `billing_entitlements`, Storage RLS premium |
 | S7 · 27/4 | Đăng ký phụ huynh, mở khoá, RevenueCat, xoá tài khoản, i18n giao diện | `merge-guest`, `delete-account`, chính sách quyền riêng tư |
 
@@ -795,12 +795,12 @@ Explorer và Scientist (GĐ 2) chủ yếu là block/mini-game mới (`hotspot_i
 | 5 | Monorepo | Turborepo + Yarn workspaces cho phần JS; iOS/Android dùng code sinh ra đã commit |
 | 6 | Crash/monitoring bên thứ ba | Chưa dùng ở MVP; xem lại sau khi luật sư rà |
 | 7 | Báo cáo phụ huynh trên web | Ngoài MVP; Góc phụ huynh nằm trong app |
-| 8 | Ngưỡng đạt, sao 3 mức, huy hiệu theo mạch | Làm tham số trong `rules` để chốt muộn được |
+| 8 | Ngưỡng đạt, sao 3 mức, huy hiệu theo mạch | Ngưỡng đạt, sao 3 mức: làm tham số trong `rules` để chốt muộn được. **Huy hiệu chốt 01/12/2026 (SK-086, PM chế độ tự chạy, Duy xem lại):** theo 6 mạch, tính tự động từ tiến độ như app đã làm ở SK-035; không huy hiệu chủ đề, không Big Questions, không bảng `cms_badges`/`child_badges` |
 | 9 | Số hồ sơ tối đa Premium, xử lý khi hết hạn | Chờ PRD mục 6; kỹ thuật đã chừa `locked_reason` |
 | 10 | Đặt tài liệu vào `docs/` khi bắt đầu code | Đề xuất chuyển `prd.md`, `syllabus*.md`, `technical-plan.md` vào `docs/` |
 | 11 | Tiến độ chế độ khách: chỉ trên máy (PRD) hay cả server dưới user ẩn danh (plan)? | Server, vì nâng cấp không mất dữ liệu và hai máy; đổi lại phải rà pháp lý |
 | 12 | Góc phụ huynh web có trong MVP không? | Không; trong app đủ cho beta |
-| 13 | Phạm vi gamification MVP: có XP, thẻ sưu tầm, thử thách tuần như canvas không? | Có thẻ sưu tầm (động lực chính của pilot); XP và thử thách tuần có thể lùi GĐ 2 nếu thiếu thời gian |
+| 13 | Phạm vi gamification MVP: có XP, thẻ sưu tầm, thử thách tuần như canvas không? | Có thẻ sưu tầm (động lực chính của pilot); XP có thể lùi GĐ 2 nếu thiếu thời gian. **Chốt 01/12/2026 (SK-086, PM chế độ tự chạy, Duy xem lại):** thẻ sưu tầm + huy hiệu 6 mạch; thử thách tuần ngoài MVP (không bảng `weekly_challenges`, canvas giữ làm ý tưởng) |
 | 14 | Onboarding cho chọn Lớp 1–5 nhưng MVP chỉ có nội dung pilot Discoverer | Cho chọn đủ lớp. *(9/11)* App hiện đủ danh mục của cả 3 nhóm, xem được nhóm khác; bài chưa soạn hiện tên và "Chưa có nội dung" (SK-030). Thay đề xuất cũ "nhóm chưa có nội dung hiện sắp ra mắt" |
 | 15 | Roadmap PRD (gate GĐ 1 T4/2027) không khớp B16 (cuối T6/2027) | Sửa PRD theo B16 sau khi có mobile dev |
 

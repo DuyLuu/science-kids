@@ -32,7 +32,7 @@ Nguồn: https://www.thenational.academy/teachers/programmes/science-primary/uni
 | Persona | Mô tả | Nhu cầu chính | Hàm ý thiết kế |
 | --- | --- | --- | --- |
 | Bé 5–7 (Explorer) | Chưa đọc thạo, chú ý ngắn | Xem – nghe – chạm, bài 5–7 phút | Audio EN và VI đọc mọi thứ, đáp án bằng hình, ít chữ, nút to. Làm được quiz chỉ bằng nghe và nhìn: lựa chọn, Đúng/Sai và nút không có chữ. Không hiện điểm số hay XP; thưởng bằng sao và sticker (1/11/2026, SK-026) |
-| Bé 7–9 (Discoverer) — **pilot** | Đọc tốt, thích thi đua | Quiz, điểm, huy hiệu, streak | Gamification, flashcard EN–VI, thử thách tuần |
+| Bé 7–9 (Discoverer) — **pilot** | Đọc tốt, thích thi đua | Quiz, điểm, huy hiệu, streak | Gamification, flashcard EN–VI (thử thách tuần ngoài MVP, đổi 01/12/2026, SK-086) |
 | Bé 9–11 (Scientist) | Tư duy trừu tượng hơn | Thử thách, thí nghiệm | Đọc hiểu EN dài hơn, câu hỏi mở |
 | Phụ huynh | Bận, muốn con học có định hướng | Theo dõi tiến độ, kiểm soát thời gian | Dashboard + PIN, báo cáo tuần, giới hạn phiên học |
 | Giáo viên/trung tâm (GĐ 3) | Dạy song ngữ, cần giáo cụ | Giao bài, xem điểm cả lớp | Chế độ lớp học, không nằm trong MVP |
@@ -67,7 +67,7 @@ Pipeline sản xuất: chốt syllabus ([syllabus.md](syllabus.md)) → Claude A
 | Flashcards từ vựng EN–VI | Sinh từ keywords mỗi bài; nghe được cả từ EN lẫn nghĩa VI | MVP |
 | Tài khoản phụ huynh + hồ sơ con | Free dùng chế độ khách, 1 hồ sơ con; Premium cần tài khoản phụ huynh, nhiều hồ sơ con (mục 6) | MVP |
 | Freemium unlock | Mở khoá bằng subs tháng/năm, cần đăng ký tài khoản phụ huynh trước khi trả tiền. **Tạm tắt từ 9/11/2026:** bản test mở toàn bộ, không có cổng trả phí; chủ đề miễn phí chọn sau (trước đó: chủ đề đầu mỗi nhóm free) | MVP; thời điểm bật lại chờ Duy |
-| Gamification | Sao, streak, huy hiệu theo Big Questions | MVP |
+| Gamification | Sao, streak, thẻ sưu tầm (mỗi bài một thẻ, đủ bộ = mốc chủ đề), huy hiệu theo 6 mạch tính tự động từ tiến độ (không huy hiệu chủ đề, không huy hiệu Big Questions). Thử thách tuần ngoài MVP (đổi 01/12/2026, SK-086) | MVP |
 | Góc phụ huynh | PIN, báo cáo tuần, giới hạn thời gian, quản lý hồ sơ con và subscription | MVP |
 | Ôn tập ngắt quãng | Spaced repetition từ dữ liệu quiz | GĐ 2 |
 | Chế độ offline | Tải chủ đề về máy | GĐ 2 |
@@ -141,7 +141,7 @@ Luồng nội dung một chiều: **Oak API (tham khảo syllabus) → Thiết k
 | 3 · Chủ đề | Danh sách bài: xong / đang học / chưa học / chưa có nội dung. 9/11/2026 bỏ trạng thái khoá; wireframe và canvas chưa sửa |
 | 4 · Bài học | Stepper 4 bước, media, mục tiêu "I can…", key points, keywords EN–VI |
 | 5 · Quiz | 6 câu, đáp án bằng hình, nút đọc to, gợi ý từ misconception |
-| 6 · Huy hiệu & tiến độ | Sao, streak, tiến độ Big Questions, ôn tập tuần |
+| 6 · Huy hiệu & tiến độ | Sao, streak, huy hiệu 6 mạch tính từ tiến độ, ôn tập tuần. Bỏ tiến độ Big Questions; Explorer chạm huy hiệu thì đọc to tên mạch (đổi 01/12/2026, SK-086; wireframe chưa sửa) |
 | 7 · Góc phụ huynh | PIN, báo cáo tuần, giới hạn giờ, gói Premium |
 
 Visual: nền sáng, font Nunito, bo góc lớn, 1 accent xanh, nút chạm ≥ 44px.
