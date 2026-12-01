@@ -503,7 +503,7 @@ final class SK047FlowUITests: XCTestCase {
 
     /// Vietnamese interface, Song ngữ test profile (`-SKTestProfile YES`: Lớp 3, Discoverer), fresh.
     private func launchVietnamese(openLesson: String? = nil) -> XCUIApplication {
-        let app = XCUIApplication()
+        let app = SKApp.make()
         app.launchArguments = ["-AppleLanguages", "(vi)", "-AppleLocale", "vi_VN", "-SKSyncOff", "YES", "-SKReduceMotion", "YES",
                                "-SKTestProfile", "YES", "-SKResetProfile", "YES"] + PlayDrag.noHint + LearnGate.off
         if let openLesson { app.launchArguments += ["-SKOpenLesson", openLesson] }
@@ -543,7 +543,7 @@ final class SK047FlowUITests: XCTestCase {
     private func launch(openLesson: String? = nil, reset: Bool = false, gateOff: Bool = true,
                         reduceMotion: Bool = true, profile: String = "YES", hint: Bool = false,
                         contentSize: String? = nil) -> XCUIApplication {
-        let app = XCUIApplication()
+        let app = SKApp.make()
         app.launchArguments = ["-AppleLanguages", "(en)", "-AppleLocale", "en_US", "-SKSyncOff", "YES", "-SKTestProfile", profile]
             + (reduceMotion ? ["-SKReduceMotion", "YES"] : [])
             + (hint ? [] : PlayDrag.noHint) + (gateOff ? LearnGate.off : []) + PlayDrag.probe

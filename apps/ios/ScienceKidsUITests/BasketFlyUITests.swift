@@ -12,7 +12,7 @@ final class BasketFlyUITests: XCTestCase {
         let lesson = try pack.lesson("dang-song-da-chet-chua-tung-song")
         let cards = lesson.sortCards
         let open = try XCTUnwrap(cards.first?.group, "a sort_into_groups Chơi")
-        let app = XCUIApplication()
+        let app = SKApp.make()
         app.launchArguments = ["-AppleLanguages", "(en)", "-AppleLocale", "en_US", "-SKSyncOff", "YES",
                                "-SKTestProfile", "YES", "-SKResetProfile", "YES", "-SKOpenLesson", lesson.id]
             + PlayDrag.noHint + LearnGate.off + PlayDrag.probe

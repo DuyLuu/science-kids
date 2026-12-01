@@ -21,7 +21,7 @@ final class GalleryUITests: XCTestCase {
     }
 
     private func launchGallery(_ extra: [String] = []) -> XCUIApplication {
-        let app = XCUIApplication()
+        let app = SKApp.make()
         app.launchArguments = ["-SKGallery", "YES", "-SKSyncOff", "YES"] + extra
         app.launch()
         XCTAssertTrue(app.staticTexts["gallery.metrics"].waitForExistence(timeout: 15), "gallery did not open")

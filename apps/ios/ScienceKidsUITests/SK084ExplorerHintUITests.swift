@@ -163,7 +163,7 @@ final class SK084ExplorerHintUITests: XCTestCase {
     }
 
     private func launch(reduceMotion: Bool) -> XCUIApplication {
-        let app = XCUIApplication()
+        let app = SKApp.make()
         app.launchArguments = ["-AppleLanguages", "(en)", "-AppleLocale", "en_US", "-SKSyncOff", "YES",
                                "-SKTestProfile", "YES", "-SKResetProfile", "YES", "-SKAudioProbe", "YES",
                                "-SKOpenLesson", lesson.id]

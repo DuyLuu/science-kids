@@ -143,6 +143,10 @@ public final class SpeechPlayer {
         self.isVoiceOverRunning = isVoiceOverRunning
     }
 
+    /// SK-113: the run asked for no sound (`MutedClipBackend`, debug builds only). Clips still
+    /// "play" for their length and end, so the lesson goes on as with sound.
+    public var isMuted: Bool { backend is MutedClipBackend }
+
     // MARK: Playing
 
     /// Plays `utterance` from its start, stopping whatever was playing; with `firstLanguageOnly`,

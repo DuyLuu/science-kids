@@ -25,7 +25,7 @@ final class SK061SkyRunUITests: XCTestCase {
     }
 
     func testSkyTopicRun() throws {
-        let app = XCUIApplication()
+        let app = SKApp.make()
         app.launchArguments = ["-AppleLanguages", "(vi)", "-AppleLocale", "vi_VN", "-SKSyncOff", "YES",
                                "-SKReduceMotion", "YES", "-SKTestProfile", "YES", "-SKResetProfile", "YES"] + PlayDrag.noHint + LearnGate.off
         app.launch()
@@ -126,7 +126,7 @@ final class SK061SkyRunUITests: XCTestCase {
         // Lesson 2: the shelf only.
         let lesson2 = try pack.lesson("ngay-va-dem")
         app.terminate()
-        let again = XCUIApplication()
+        let again = SKApp.make()
         again.launchArguments = ["-AppleLanguages", "(vi)", "-AppleLocale", "vi_VN", "-SKSyncOff", "YES",
                                  "-SKReduceMotion", "YES", "-SKTestProfile", "YES", "-SKOpenLesson", lesson2.id] + PlayDrag.noHint + LearnGate.off
         again.launch()

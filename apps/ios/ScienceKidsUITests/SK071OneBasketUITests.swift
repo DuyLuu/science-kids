@@ -165,7 +165,7 @@ final class SK071OneBasketUITests: XCTestCase {
     /// bundle's `content/rules.json`, whose `explorer.play_mode` is `one_group_at_a_time` (dev
     /// 29/11), so the iOS test lesson opens one basket at a time.
     func testRulesFileTurnsItOn() throws {
-        let app = XCUIApplication()
+        let app = SKApp.make()
         app.launchArguments = ["-AppleLanguages", "(en)", "-AppleLocale", "en_US", "-SKSyncOff", "YES",
                                "-SKTestProfile", "YES", "-SKResetProfile", "YES", "-SKReduceMotion", "YES",
                                "-SKContentFolder", SK071SortUITests.contentFolder(), "-SKOpenLesson", SK071SortUITests.lessonID]
@@ -181,7 +181,7 @@ final class SK071OneBasketUITests: XCTestCase {
     // MARK: Flow
 
     private func openPlay(reduceMotion: Bool) throws -> XCUIApplication {
-        let app = XCUIApplication()
+        let app = SKApp.make()
         app.launchArguments = ["-AppleLanguages", "(en)", "-AppleLocale", "en_US", "-SKSyncOff", "YES",
                                "-SKTestProfile", "YES", "-SKResetProfile", "YES", "-SKAudioProbe", "YES", "-SKOpenLesson", lesson.id]
             + PlayDrag.noHint + LearnGate.off + PlayDrag.probe + (reduceMotion ? ["-SKReduceMotion", "YES"] : [])

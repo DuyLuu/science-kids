@@ -22,7 +22,7 @@ final class IPadLayoutUITests: XCTestCase {
     private var isPad: Bool { UIDevice.current.userInterfaceIdiom == .pad }
 
     private func launch() -> XCUIApplication {
-        let app = XCUIApplication()
+        let app = SKApp.make()
         app.launchArguments = [
             "-AppleLanguages", "(vi)", "-AppleLocale", "vi_VN", "-SKResetProfile", "YES", "-SKReduceMotion", "YES", "-SKSyncOff", "YES",
         ] + PlayDrag.noHint + LearnGate.off
@@ -299,7 +299,7 @@ final class IPadLayoutUITests: XCTestCase {
     func testRotationKeepsTheLearnPage() throws {
         try XCTSkipUnless(isPad, "iPhone is portrait only")
         try XCTSkipUnless(fixture.exploreGroups.count >= 2, "the sample lesson has two Học pages")
-        let app = XCUIApplication()
+        let app = SKApp.make()
         app.launchArguments = [
             "-AppleLanguages", "(vi)", "-AppleLocale", "vi_VN", "-SKResetProfile", "YES", "-SKReduceMotion", "YES", "-SKSyncOff", "YES", "-SKAudioProbe", "YES",
         ] + PlayDrag.noHint + LearnGate.off

@@ -3,7 +3,7 @@ import XCTest
 /// SK-016: the voice of the sample lesson on the simulator (SK-062: Discoverer #1 lesson 1, *Đất và
 /// nước trên Trái Đất*; was lesson 1 of Ăn uống lành mạnh), read through the debug probe (`-SKAudioProbe
 /// YES`: an accessibility element `debug.audio` whose value is the voice player's record as JSON).
-/// The simulator plays the clips for real; a UI test cannot hear them, so it checks that each one
+/// SK-113: the app runs muted (`SKApp.make()`): clips "play" for their length without sound; a UI test cannot hear them anyway, so it checks that each one
 /// started (`sounded`), that none failed (missing, refused by the pack check, not decodable), and
 /// that two never sounded at once (`maxPlaying`).
 ///
@@ -35,6 +35,8 @@ final class AudioUITests: XCTestCase {
 
         let speaking: String?
         let stats: Stats
+        /// SK-113: every UI test launches muted (`SKApp.make()`).
+        let muted: Bool?
 
         var description: String {
             // SK-060 finding 6: `requested` and `interrupted` tell a dropped tap (requested unchanged)
@@ -49,10 +51,12 @@ final class AudioUITests: XCTestCase {
         XCTAssertTrue(element.waitForExistence(timeout: 5), "no audio probe", file: file, line: line)
         let value = element.value as? String ?? ""
         do {
-            return try JSONDecoder().decode(Probe.self, from: Data(value.utf8))
+            let decoded = try JSONDecoder().decode(Probe.self, from: Data(value.utf8))
+            XCTAssertEqual(decoded.muted, true, "SK-113: the UI test app is not muted", file: file, line: line)
+            return decoded
         } catch {
             XCTFail("probe value is not JSON: \(value)", file: file, line: line)
-            return Probe(speaking: nil, stats: .init(requested: 0, sounded: [], finished: [], interrupted: [], heard: [], failed: [], autoplayed: [], autoplaySkipped: [], maxPlaying: 0))
+            return Probe(speaking: nil, stats: .init(requested: 0, sounded: [], finished: [], interrupted: [], heard: [], failed: [], autoplayed: [], autoplaySkipped: [], maxPlaying: 0), muted: nil)
         }
     }
 
@@ -73,7 +77,7 @@ final class AudioUITests: XCTestCase {
     // MARK: - Flow helpers
 
     private func launch(reset: Bool = true, extra: [String] = []) throws -> XCUIApplication {
-        let app = XCUIApplication()
+        let app = SKApp.make()
         var arguments = ["-AppleLanguages", "(vi)", "-AppleLocale", "vi_VN", "-SKReduceMotion", "YES", "-SKAudioProbe", "YES", "-SKSyncOff", "YES"]
         if reset { arguments += ["-SKResetProfile", "YES"] }
         app.launchArguments = arguments + PlayDrag.noHint + LearnGate.off + extra

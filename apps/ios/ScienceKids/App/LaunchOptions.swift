@@ -1,5 +1,6 @@
 import Foundation
 import OSLog
+import AudioKit
 import LessonEngine
 import Profiles
 
@@ -71,6 +72,11 @@ struct LaunchOptions: Equatable {
     /// topic count as done (2 stars) for this run only, in memory; nothing is saved or synced.
     /// For the Topic screen's scroll to a next lesson far down the list.
     var seedProgress = 0
+    /// `-SKMuteAudio YES` or environment `SK_MUTE_AUDIO=1` (SK-113): the voice player gets a
+    /// `MutedClipBackend`, so nothing sounds while clips still "play" for their length and end.
+    /// Every UI test sets it (`SKApp.make()`); for a debug run by hand:
+    /// `xcrun simctl launch booted vn.sciencekids.app -SKMuteAudio YES`.
+    var mutesAudio = false
 
     init(arguments: [String], environment: [String: String] = [:]) {
         #if DEBUG
@@ -97,6 +103,7 @@ struct LaunchOptions: Equatable {
         contentPack = Self.value("-SKContentPack", in: arguments)
         openLesson = Self.value("-SKOpenLesson", in: arguments).flatMap(UUID.init(uuidString:))
         openTopic = Self.value("-SKOpenTopic", in: arguments)
+        mutesAudio = AudioMute.isRequested(arguments: arguments, environment: environment)
         seedProgress = max(Self.value("-SKSeedProgress", in: arguments).flatMap(Int.init) ?? 0, 0)
         testProfile = Self.value("-SKTestProfile", in: arguments).flatMap { value in
             Self.flag("-SKTestProfile", in: arguments) ? .bilingual : LanguageMode(rawValue: value.lowercased())

@@ -179,7 +179,7 @@ final class SK047ShotsUITests: XCTestCase {
     /// `profile`: giá trị của `-SKTestProfile` (`YES` là Song ngữ). Khác `YES` thì thêm
     /// `-SKResetProfile YES` để hồ sơ cũ không thắng.
     private func launch(openLesson: String? = nil, profile: String = "YES") -> XCUIApplication {
-        let app = XCUIApplication()
+        let app = SKApp.make()
         app.launchArguments = ["-AppleLanguages", "(en)", "-AppleLocale", "en_US", "-SKSyncOff", "YES", "-SKReduceMotion", "YES", "-SKTestProfile", profile] + PlayDrag.noHint + LearnGate.off
         if profile != "YES" { app.launchArguments += ["-SKResetProfile", "YES"] }
         if let openLesson { app.launchArguments += ["-SKOpenLesson", openLesson] }

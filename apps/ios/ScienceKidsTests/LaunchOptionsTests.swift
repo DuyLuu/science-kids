@@ -85,4 +85,12 @@ import Testing
         #expect(!LaunchOptions.current.showsAudioProbe)
         #expect(!LaunchOptions.current.assumesVoiceOver)
     }
+
+    /// SK-113: `-SKMuteAudio YES` or `SK_MUTE_AUDIO=1` mute the voice player (debug builds).
+    @Test func muteAudio() {
+        #expect(LaunchOptions(arguments: ["app", "-SKMuteAudio", "YES"]).mutesAudio)
+        #expect(LaunchOptions(arguments: ["app"], environment: ["SK_MUTE_AUDIO": "1"]).mutesAudio)
+        #expect(!LaunchOptions(arguments: ["app"]).mutesAudio)
+        #expect(!LaunchOptions(arguments: ["app", "-SKMuteAudio", "NO"], environment: ["SK_MUTE_AUDIO": "0"]).mutesAudio)
+    }
 }

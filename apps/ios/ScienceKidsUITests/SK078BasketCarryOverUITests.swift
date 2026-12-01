@@ -67,7 +67,7 @@ final class SK078BasketCarryOverUITests: XCTestCase {
     // MARK: - Helpers
 
     private func launch(profile: String, hint: Bool) -> XCUIApplication {
-        let app = XCUIApplication()
+        let app = SKApp.make()
         app.launchArguments = ["-AppleLanguages", "(en)", "-AppleLocale", "en_US", "-SKSyncOff", "YES",
                                "-SKTestProfile", profile, "-SKResetProfile", "YES", "-SKReduceMotion", "YES",
                                "-SKContentFolder", SK071SortUITests.contentFolder(), "-SKOpenLesson", Self.lessonID]

@@ -61,7 +61,7 @@ final class SyncUITests: XCTestCase {
     }
 
     private func launch(reset: Bool, extra: [String] = []) -> XCUIApplication {
-        let app = XCUIApplication()
+        let app = SKApp.make()
         var arguments = ["-AppleLanguages", "(vi)", "-AppleLocale", "vi_VN", "-SKReduceMotion", "YES", "-SKSyncProbe", "YES"]
         if reset { arguments += ["-SKResetProfile", "YES"] }
         app.launchArguments = arguments + PlayDrag.noHint + LearnGate.off + extra

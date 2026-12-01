@@ -164,7 +164,7 @@ final class SK079DiscovererSortUITests: XCTestCase {
     // MARK: - Helpers
 
     private func launch(reduceMotion: Bool, profile: String = "YES") -> XCUIApplication {
-        let app = XCUIApplication()
+        let app = SKApp.make()
         app.launchArguments = ["-AppleLanguages", "(en)", "-AppleLocale", "en_US", "-SKSyncOff", "YES",
                                "-SKTestProfile", profile, "-SKResetProfile", "YES",
                                "-SKContentFolder", SK071SortUITests.contentFolder(), "-SKOpenLesson", Self.lessonID]

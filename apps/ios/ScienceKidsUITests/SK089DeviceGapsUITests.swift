@@ -17,7 +17,7 @@ final class SK089DeviceGapsUITests: XCTestCase {
     // MARK: 1c
 
     func testZoomPickFliesIntoBasketWithMotion() throws {
-        let app = XCUIApplication()
+        let app = SKApp.make()
         app.launchArguments = ["-AppleLanguages", "(en)", "-AppleLocale", "en_US", "-SKSyncOff", "YES",
                                "-SKTestProfile", "YES", "-SKResetProfile", "YES",
                                "-SKContentFolder", SK071SortUITests.contentFolder(), "-SKOpenLesson", SK071SortUITests.lessonID]
@@ -70,7 +70,7 @@ final class SK089DeviceGapsUITests: XCTestCase {
     // MARK: 3b
 
     func testTopicScrollsToFarNextLesson() throws {
-        let app = XCUIApplication()
+        let app = SKApp.make()
         app.launchArguments = ["-AppleLanguages", "(en)", "-AppleLocale", "en_US", "-SKSyncOff", "YES",
                                "-SKTestProfile", "YES", "-SKResetProfile", "YES",
                                "-SKOpenTopic", "da-va-dat", "-SKSeedProgress", "10"]

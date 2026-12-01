@@ -233,7 +233,12 @@ final class AppModel {
             // does when the app is deleted and installed again.
             try? FileManager.default.removeItem(at: syncStore.directory)
         }
+        #if DEBUG
+        // SK-113: agent and UI-test runs make no sound.
+        let speech = options.mutesAudio ? SpeechPlayer(backend: MutedClipBackend()) : SpeechPlayer()
+        #else
         let speech = SpeechPlayer()
+        #endif
         #if DEBUG
         if options.assumesVoiceOver { speech.isVoiceOverRunning = { true } }
         #endif

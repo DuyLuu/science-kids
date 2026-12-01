@@ -141,7 +141,7 @@ final class SK080ArrangeUITests: XCTestCase {
     // MARK: - Helpers
 
     private func launch(_ lesson: String, reduceMotion: Bool) -> XCUIApplication {
-        let app = XCUIApplication()
+        let app = SKApp.make()
         app.launchArguments = ["-AppleLanguages", "(en)", "-AppleLocale", "en_US", "-SKSyncOff", "YES",
                                "-SKTestProfile", "YES", "-SKResetProfile", "YES",
                                "-SKContentFolder", SK071SortUITests.contentFolder(), "-SKOpenLesson", lesson]

@@ -41,7 +41,7 @@ final class SK071SortUITests: XCTestCase {
     }
 
     private func launch(reduceMotion: Bool) -> XCUIApplication {
-        let app = XCUIApplication()
+        let app = SKApp.make()
         app.launchArguments = ["-AppleLanguages", "(en)", "-AppleLocale", "en_US", "-SKSyncOff", "YES",
                                "-SKTestProfile", "YES", "-SKResetProfile", "YES",
                                "-SKContentFolder", Self.contentFolder(), "-SKOpenLesson", Self.lessonID]

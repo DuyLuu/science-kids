@@ -43,7 +43,7 @@ final class SK054ChoiceVoiceOverUITests: XCTestCase {
     }
 
     private func open(_ question: Question) -> XCUIApplication {
-        let app = XCUIApplication()
+        let app = SKApp.make()
         app.launchArguments = ["-AppleLanguages", "(en)", "-AppleLocale", "en_US", "-SKSyncOff", "YES", "-SKReduceMotion", "YES",
                                "-SKTestProfile", "YES", "-SKResetProfile", "YES", "-SKOpenLesson", question.lessonID]
             + PlayDrag.noHint + LearnGate.off

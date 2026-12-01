@@ -29,7 +29,7 @@ final class OnboardingUITests: XCTestCase {
 
     /// Vietnamese interface by default; motion off so every frame is settled.
     private func launch(reset: Bool, language: String = "vi", motion: Bool = false) -> XCUIApplication {
-        let app = XCUIApplication()
+        let app = SKApp.make()
         // No server in these tests (SK-022): SyncUITests covers it.
         var arguments = ["-AppleLanguages", "(\(language))", "-AppleLocale", language == "vi" ? "vi_VN" : "en_US", "-SKSyncOff", "YES"]
         if reset { arguments += ["-SKResetProfile", "YES"] }

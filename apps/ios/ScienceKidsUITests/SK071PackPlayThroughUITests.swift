@@ -202,7 +202,7 @@ final class SK071PackPlayThroughUITests: XCTestCase {
     /// English interface, Song ngữ test profile, fresh, no server, Reduce Motion; `hint` keeps the
     /// first-time Chơi hint (no `-SKNoPlayHint`).
     private func launch(openLesson: String, hint: Bool, mode: String = "YES") -> XCUIApplication {
-        let app = XCUIApplication()
+        let app = SKApp.make()
         app.launchArguments = ["-AppleLanguages", "(en)", "-AppleLocale", "en_US", "-SKSyncOff", "YES",
                                "-SKTestProfile", mode, "-SKResetProfile", "YES", "-SKReduceMotion", "YES",
                                "-SKOpenLesson", openLesson]

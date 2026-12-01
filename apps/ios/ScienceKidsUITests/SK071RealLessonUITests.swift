@@ -367,7 +367,7 @@ final class SK071RealLessonUITests: XCTestCase {
     }
 
     private func launch(openLesson: String?, reduceMotion: Bool) -> XCUIApplication {
-        let app = XCUIApplication()
+        let app = SKApp.make()
         app.launchArguments = ["-AppleLanguages", "(en)", "-AppleLocale", "en_US", "-SKSyncOff", "YES",
                                "-SKTestProfile", "YES", "-SKResetProfile", "YES", "-SKAudioProbe", "YES"]
             + PlayDrag.noHint + LearnGate.off + PlayDrag.probe + PlayDrag.allAtOnce + (reduceMotion ? ["-SKReduceMotion", "YES"] : [])
