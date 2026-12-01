@@ -32,21 +32,23 @@ Số Chơi mới theo chủ đề Discoverer cần dev đếm lại bằng `vali
 
 | # | Ticket | Việc | Agent | Trạng thái | Phụ thuộc |
 | --- | --- | --- | --- | --- | --- |
-| 1 | [SK-089](backlog/SK-089-check-0696bc3-device-gaps.md) | Kiểm phần chưa ai xem của bản 0696bc3: iPad, iPhone nhỏ, VoiceOver, Giảm chuyển động, Đúng/Sai Discoverer, đường bay vào giỏ ở 3 chỗ, cuộn tới bài kế; gộp lượt chạy lại bộ UI của SK-060 | tester → ios-dev | todo | — |
-| 2 | [SK-090](backlog/SK-090-basket-flight-numbers-review.md) | Designer duyệt số đo đường bay vào giỏ (cung 22 %/tối đa 56 pt, nảy 1.04, 340/260 ms), ghi vào SK-071, SK-079 | designer | todo | — (song song #1) |
+| 1 | [SK-089](backlog/SK-089-check-0696bc3-device-gaps.md) | Kiểm phần chưa ai xem của bản 0696bc3: iPad, iPhone nhỏ, VoiceOver, Giảm chuyển động, Đúng/Sai Discoverer, đường bay vào giỏ ở 3 chỗ, cuộn tới bài kế; gộp lượt chạy lại bộ UI của SK-060 | tester → ios-dev | **done `2aeec42`** (3 vòng; L1–L6 sửa; G1, G4 trong `8e5dda9`). Còn: VoiceOver thật, màn 375×667 (máy không có iPhone SE) | — |
+| 2 | [SK-090](backlog/SK-090-basket-flight-numbers-review.md) | Designer duyệt số đo đường bay vào giỏ, ghi vào SK-071, SK-079 | designer | **done `2aeec42`** (đổi: iPad 420 ms, đĩa bay vào không `pop`; nảy về đúng 1) | — |
+| 2b | [SK-112](backlog/SK-112-ipad-own-layouts.md) | Epic layout iPad riêng dọc + ngang (Duy 01/12); iPhone giữ khoá dọc | designer → ios-dev → tester | canvas A–E + token **`8e5dda9`**; **mục B done `8e5dda9`**; còn C (Chơi), D (Quiz), A, E; lỗi T1 (hoa giấy Thưởng không hiện trên iPad), T2 (3 lệch artboard), T3 làm đầu mục C | sau #1 |
 | 3 | [SK-091](backlog/SK-091-audio-never-freezes-app.md) | Phát clip không làm đứng app khi CoreAudio kẹt | ios-dev | todo | sau #1 (cùng simulator) |
 | 4 | [SK-093](backlog/SK-093-lesson-chrome-follows-learning-language.md) | Chữ khung màn bài học theo chế độ học (phương án B), gộp nhãn VoiceOver thẻ thưởng song ngữ (mã SK-092 không dùng, gộp vào đây) | content-editor → dev (ui-voice) → ios-dev | todo | sau #3 |
 | 5 | [SK-094](backlog/SK-094-composed-image-credit-parts.md) | Màn Nguồn hình hiện tác giả của ảnh ghép CC BY (`credit.parts`) | tester kiểm → ios-dev sửa nếu thiếu | todo | — |
 | 6 | SK-054 | Máy quét `alt` của tester; sửa `alt` máy báo | tester, content-editor | todo (phần app agent xong) | — |
-| 7 | SK-111 (tạo khi tới lượt) | Explorer: đổi nhãn ~226 dòng `[CẦN KIỂM]` có nguồn; `image_small` 49; 3 hình vẽ 5:2 *Bầu trời* 03; 5 `topic_route_mismatch` #1 | content-editor, designer, dev build | todo | sau #4 (build) |
+| 7 | [SK-111](backlog/SK-111-explorer-polish-after-device-build.md) | Explorer: `[CẦN KIỂM]` có nguồn, `image_small`, 3 hình 5:2, ảnh Openverse, lộ trình #1 | content-editor, designer, dev build | **đang làm, chưa commit**: A (799 → 653 cờ), D (5 → 3 dự tính), B (`image_small` 49 → 0), C (Openverse lệch 0) xong trên file. Còn: content-editor sửa brief/ghi chú tả ảnh cũ (Quy Nhơn, đồi chè, Phan Xi Păng) + số tim chuột `co-the-cua-em/03:146`; dev mục E (build lại toàn Explorer vì cache ảnh đổi); tester rà mẫu 20 dòng A (ưu tiên 13 dòng "lời trang") + ảnh mới | — |
+| 7b | SK-111 F (thêm 01/12) | *Gọi tên* bài 2, 5, 7 Chơi sang `arrange_board/axis` để `topic_route_mismatch` về 0 | content-editor, designer | todo | sau SK-111 |
 | 8 | SK-077 (phần Explorer) | Ảnh theo luật 6–13 ở Explorer | designer, content-editor | todo | gộp vào #7 |
 
 ## P1 · Đề xuất không chặn nội dung
 
 | # | Ticket | Việc | Agent | Trạng thái |
 | --- | --- | --- | --- | --- |
-| 9 | [SK-086](backlog/SK-086-collectibles-vs-badges.md) | PM đề xuất và chốt (chế độ tự chạy); sửa `prd.md`, `technical-plan.md`; ticket con nếu cần | pm → designer, ios-dev | đang làm |
-| 10 | [SK-085](backlog/SK-085-quiz-engagement-research.md) | PM đề xuất tham số nhịp quiz; phương án đo A (chỉ trên máy) làm luôn; B (lên server) và playtest → Duy | pm → dev, ios-dev | đang làm |
+| 9 | [SK-086](backlog/SK-086-collectibles-vs-badges.md) | Chốt C' giữ hiện trạng: thẻ + huy hiệu mạch tính tự động (đã có từ SK-035), không thêm huy hiệu chủ đề, thử thách tuần ngoài MVP | pm | **đề xuất chốt 01/12**; còn sửa `prd.md` mục 5, 8 và `technical-plan.md` B5, QĐ 8, 13; Explorer đọc to tên mạch → SK-112 E |
+| 10 | [SK-085](backlog/SK-085-quiz-engagement-research.md) | Bảng tham số nhịp quiz; đo A làm luôn; B, playtest → Duy | pm → dev, ios-dev | **đề xuất 01/12**; ticket con dev/ios-dev ở P4 sau SK-083; còn nguồn nghiên cứu (cần agent web) |
 
 ## P2 · Hoàn tất Discoverer (mở lại sau P0)
 
@@ -107,4 +109,10 @@ Cây làm việc sạch (`git status` 0 dòng); mọi việc tới `0696bc3` đ�
 
 | Ngày | Ticket | Kết quả | Commit |
 | --- | --- | --- | --- |
-| 01/12 | — | Lập hàng đợi, `cho-duy.md`, ticket SK-089–SK-094, SK-100, SK-101 | — |
+| 01/12 | — | Lập hàng đợi, `cho-duy.md`, ticket SK-089–SK-094, SK-100, SK-101, SK-111, SK-112 | `2aeec42` (kèm) |
+| 01/12 | SK-089, SK-090 | tester 3 vòng; iPhone 16 19 UI + 256 unit, iPad 6 UI xanh | `2aeec42` |
+| 01/12 | SK-112 canvas + B | 28 artboard iPad A–E, token `layout.ipad.*`, app Học/Tổng kết/Thưởng iPad; iPad UI 5/5, DesignSystem 67, design-tokens 10/10 | `8e5dda9` |
+| 01/12 | SK-111 A–D | xong trên file, chờ E + tester | — |
+| 01/12 | SK-085, SK-086 | đề xuất PM ghi ở ticket | — |
+
+**Luật âm lượng (Duy 01/12):** simulator vừa boot phải bấm VOLUME_DOWN 20 lần bằng tool `mcp__Claude_Code_iOS_Simulator__control`. Agent tester không có tool này; ios-dev có nhưng lần iPad bị chờ cấp quyền. Lượt test của agent con phần lớn chạy âm lượng mặc định.

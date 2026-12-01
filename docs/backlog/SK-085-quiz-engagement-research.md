@@ -43,6 +43,22 @@ Code engine (SK-083); bảng xếp hạng; SDK analytics; đổi số câu của
 - [ ] Phương án đo (A/B) ghi rõ trường nào, ở đâu, RLS; tester xác nhận không thêm dữ liệu cá nhân.
 - [ ] Duy chọn tham số và phương án đo.
 
+## Đề xuất PM (01/12/2026, chế độ tự chạy)
+Tham số ban đầu (đ = đề xuất, chưa có dữ liệu bé thật; sống trong `content/rules.json` khi SK-083 làm `quiz check`):
+
+| Tham số | Explorer | Discoverer | Scientist | Lý do | Kiểm |
+| --- | --- | --- | --- | --- | --- |
+| `quiz_length` | 6 (giữ) | 6 | 6 (+ 1 câu mở, SK-101) | Không đổi bài đã soạn trước khi có playtest | `validate` đếm |
+| `max_consecutive_hard` (DOK ≥ 2 liền nhau) | 1 | 2 | 2 | Bé nhỏ dễ nản khi khó liền | cảnh báo `quiz_hard_run` (dev) |
+| `first_item_dok` | 1 | 1 | 1 | Đã có | có |
+| `last_item_easy` (câu 6 không là câu khó nhất) | có | có | không | Kết thúc bằng thành công | cảnh báo |
+| Gợi ý mạnh hơn sau 2 câu sai liền | bậc 2 SK-084 ngay câu kế | nút gợi ý nháy nhẹ | như Discoverer | Tránh chuỗi sai | vector `hint_escalate` (tester) |
+| Dấu tiến độ trong Quiz | chấm tròn n/6 | "Câu n/6" | như Discoverer | Thấy còn bao xa | UI test |
+| Lời mời làm tiếp ở Trang chủ | thẻ "Học tiếp" mở đúng bước dở | như Explorer | như Explorer | Đã có `AttemptStore` | UI test |
+
+Đo: **phương án A làm luôn** (trên máy, `AttemptStore` thêm `abandoned_at_step` + thời lượng, hiện ở Góc phụ huynh, không gửi đi). B (gửi số tổng hợp lên server) và playtest C cần Duy: `docs/cho-duy.md` mục 5.
+Ticket con khi tới lượt (P4, sau SK-083): dev (`quiz_hard_run`, `last_item_easy` cảnh báo, vector `hint_escalate`), ios-dev (đo A, dấu tiến độ nếu thiếu). Nguồn nghiên cứu (tiêu chí 1) PM bổ sung khi có agent web.
+
 ## Phụ thuộc · Câu hỏi cho Duy
 - Phụ thuộc: SK-083 (nơi tham số sống), SK-084 (gợi ý). Sau P2.
 - Cho Duy: (1) Có đo bỏ dở lên server (B) ở beta không, hay chỉ trên máy (A)? (2) Có playtest có quan sát trước beta không, ai tổ chức? (3) Quiz Explorer có được ngắn hơn 6 câu không (ảnh hưởng khung 6 vai)?

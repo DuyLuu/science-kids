@@ -38,7 +38,20 @@ Chốt hệ thưởng dài hạn cho MVP: một hay hai hệ (thẻ sưu tầm, 
 ## Ngoài phạm vi
 Code; soạn thẻ mới; luật XP, sao.
 
-## Câu hỏi cho Duy
+## Quyết định PM (01/12/2026, chế độ tự chạy; Duy xem lại khi tiện, `docs/cho-duy.md` mục 11)
+Phát hiện khi rà: tab Huy hiệu **đã có trong app từ SK-035** (`BadgesTab`, `StrandBadge` trong `ContentKit`): mỗi mạch một huy hiệu, tiến độ tính từ chủ đề đã xong, cộng tổng sao và chuỗi ngày. Không cần nội dung soạn thêm, không cần bảng `cms_badges`/`child_badges`. Bảng phân tích trên tính "chi phí huy hiệu" như phải làm mới, nên phương án B (bỏ huy hiệu) nay là **gỡ một tính năng đang chạy**.
+
+**Chốt: phương án C' = giữ hiện trạng, đóng băng phạm vi.**
+1. Thẻ sưu tầm: thưởng chính cho mọi nhóm (mỗi bài một thẻ, bộ đủ = mốc chủ đề). Không đổi.
+2. Huy hiệu: chỉ là huy hiệu **mạch** tính tự động từ tiến độ (như SK-035), cho Explorer, Discoverer, Scientist. **Không** thêm huy hiệu chủ đề (trùng "đủ bộ thẻ"), không huy hiệu Big Questions, không nội dung huy hiệu riêng.
+3. Thử thách tuần: **ngoài MVP** (không có trong PRD; canvas giữ làm ý tưởng).
+4. Server: huy hiệu tính lại từ `lesson_attempts`/tiến độ, không tạo bảng `cms_badges`, `child_badges`, `weekly_challenges` ở MVP.
+5. Explorer (5–7): tab Huy hiệu phải đọc to tên mạch khi chạm (bé chưa đọc). Giao designer + ios-dev kiểm trong SK-112 mục E (Bộ sưu tập iPad); nếu chưa đọc to thì thêm vào mục E.
+Lý do: không thêm việc cho mốc nội dung; không gỡ thứ đang chạy; giữ luật thưởng nỗ lực, không xếp hạng, không loot box.
+
+Việc kéo theo: PM sửa `prd.md` mục 5 và 8, `technical-plan.md` (B5 bỏ ba bảng ở MVP, QĐ mở 8 chốt "6 mạch", QĐ 13) — làm ở lượt kế, ghi ngày 01/12.
+
+## Câu hỏi cho Duy (đã chốt thay ở trên, giữ để tra)
 1. Chọn A, B, C hay D (PM đề xuất B, dự phòng C).
 2. Nếu có huy hiệu: theo 6 mạch hay 15 Big Questions (quyết định mở 8)?
 3. Thử thách tuần có trong MVP không (canvas có, PRD không)?
