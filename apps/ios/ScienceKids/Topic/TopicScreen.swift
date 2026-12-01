@@ -14,11 +14,13 @@ import SwiftUI
 /// topic with no content has no big question and no words chip: title, count and the list. Words
 /// of a written topic and its lessons come from the content; the others from the syllabus.
 ///
-/// 10/11: the rows read the child's progress (`JourneyStop`). A lesson done has the lá tre seal on
-/// its number, "Đã xong" and its best stars; one under way says "Đang học"; the first written
-/// lesson not done (the topic's "Học tiếp") has the vàng hoè piece and the screen's one looping
-/// motion. The squares are the written lessons; "x/n bài" counts every lesson of the syllabus
-/// (SK-035: a topic is done once all of them are).
+/// 10/11: the rows read the child's progress (`JourneyStop`). Designer 30/11 (layout A,
+/// `design/play-ui/topic-lessons-spec.md`): each lesson has a picture (`LessonCovers`); lessons
+/// done or still to do lie on the điệp as picture rows (a done one has the lá tre seal on its
+/// picture and its best stars), and only the first written lesson not done (the topic's "Học
+/// tiếp") is raised on paper, with the cut label and the screen's one looping motion. The
+/// squares are the written lessons; "x/n bài" counts every lesson of the syllabus (SK-035: a
+/// topic is done once all of them are).
 struct TopicScreen: View {
     let app: AppModel
     let topic: JourneyTopic
@@ -28,63 +30,95 @@ struct TopicScreen: View {
     @State private var noticeLesson: Int?
     /// The words chip was tapped before any lesson of the topic is done: its note shows.
     @State private var showsWordsNote = false
+    /// The bottom of the screen's visible area and of the next lesson's card (global), measured
+    /// once on arrival: the list scrolls to the card when it is below the first screen (spec 2.2).
+    @State private var viewportBottom: CGFloat?
+    @State private var nextCardBottom: CGFloat?
+    @State private var checkedNextCard = false
+    @Environment(\.pictureStore) private var pictureStore
+    @ReducedMotion private var reducedMotion
+
+    private static let nextCardID = "topic.next-card"
 
     var body: some View {
         let mode = profile.languageMode
         let count = topic.lessons.count
         let stop = JourneyStop(topic: topic, progress: app.lessonProgress(for: profile))
-        PaperFrame(scrolls: true) {
-            VStack(alignment: .leading, spacing: ScreenMetrics.topicGap) {
-                ScreenHeader(
-                    back: .init(label: Text("topic.back"), action: app.goBack),
-                    title: Text(verbatim: mode.name(topic.title)),
-                    caption: caption(mode),
-                    titleIdentifier: "topic.title"
-                )
-                .reveal(order: 0)
-                if showsHero {
-                    hero(mode).reveal(order: 1)
-                }
-                progress(stop)
-                    .reveal(order: 2)
-                VStack(alignment: .leading, spacing: ScreenMetrics.lessonGap) {
-                    ForEach(Array(topic.lessons.enumerated()), id: \.element.id) { index, item in
-                        Group {
-                            if let lesson = item.lesson, let content = topic.content {
-                                OpenLessonRow(
-                                    number: item.number, title: mode.name(item.title), minutes: lesson.estMinutes,
-                                    state: stop.lessonStates[index], isNext: item.number == stop.next?.number
-                                ) {
-                                    app.openLesson(topicID: content.id, lessonID: lesson.id)
-                                }
-                            } else {
-                                ComingSoonLessonRow(
-                                    number: item.number, title: mode.name(item.title),
-                                    showsNote: noticeLesson == item.number
-                                ) {
-                                    noticeLesson = item.number
-                                    AccessibilityNotification.Announcement(String(localized: "topic.lesson.soon_note")).post()
-                                }
+        let store = pictureStore
+        // Designer 30/11 (spec 2.4): one picture per lesson, from the lessons already decoded in
+        // the library (no file read; a few dozen hashes per topic), in the list's order.
+        let covers = LessonCovers.covers(
+            for: topic.lessons.compactMap(\.lesson),
+            isPicture: { store?.hasPicture($0) ?? false }
+        )
+        ScrollViewReader { reader in
+            PaperFrame(scrolls: true) {
+                VStack(alignment: .leading, spacing: ScreenMetrics.topicGap) {
+                    ScreenHeader(
+                        back: .init(label: Text("topic.back"), action: app.goBack),
+                        title: Text(verbatim: mode.name(topic.title)),
+                        caption: caption(mode),
+                        titleIdentifier: "topic.title"
+                    )
+                    .reveal(order: 0)
+                    if showsHero {
+                        hero(mode).reveal(order: 1)
+                    }
+                    progress(stop)
+                        .reveal(order: 2)
+                    LessonList(
+                        topic: topic, stop: stop, mode: mode, covers: covers, noticeLesson: noticeLesson,
+                        nextCardID: Self.nextCardID,
+                        open: { lesson in
+                            if let content = topic.content { app.openLesson(topicID: content.id, lessonID: lesson.id) }
+                        },
+                        notice: { number in
+                            noticeLesson = number
+                            AccessibilityNotification.Announcement(String(localized: "topic.lesson.soon_note")).post()
+                        },
+                        nextCardBottom: { bottom in
+                            nextCardBottom = bottom
+                            scrollToNextCardIfHidden(reader)
+                        }
+                    )
+                    // Spec 2.2: the list's sizes follow the topic's age group (Explorer pictures
+                    // 76), not the app's trial world.
+                    .environment(\.ageGroup, Tokens.AgeGroup(rawValue: topic.ageGroup.rawValue) ?? .discoverer)
+                    let words = topic.wordCount
+                    if words > 0 {
+                        VStack(alignment: .leading, spacing: Tokens.Space.s6) {
+                            WordsChip(count: words) { openWords() }
+                            if showsWordsNote {
+                                Text("topic.words.note")
+                                    .typography(Tokens.Typography.caption)
+                                    .foregroundStyle(Tokens.Role.textAccent)
+                                    .fixedSize(horizontal: false, vertical: true)
+                                    .motion(Tokens.Motion.Preset.pop)
+                                    .accessibilityIdentifier("topic.words.note")
                             }
                         }
-                        .reveal(order: 3 + index)
+                        .reveal(order: 3 + count)
                     }
                 }
-                let words = topic.wordCount
-                if words > 0 {
-                    VStack(alignment: .leading, spacing: Tokens.Space.s6) {
-                        WordsChip(count: words) { openWords() }
-                        if showsWordsNote {
-                            Text("topic.words.note")
-                                .typography(Tokens.Typography.caption)
-                                .foregroundStyle(Tokens.Role.textAccent)
-                                .fixedSize(horizontal: false, vertical: true)
-                                .motion(Tokens.Motion.Preset.pop)
-                                .accessibilityIdentifier("topic.words.note")
-                        }
-                    }
-                    .reveal(order: 3 + count)
-                }
+            }
+            .onGeometryChange(for: CGFloat.self) { proxy in
+                proxy.frame(in: .global).maxY
+            } action: { bottom in
+                viewportBottom = bottom
+                scrollToNextCardIfHidden(reader)
+            }
+        }
+    }
+
+    /// Spec 2.2: on arrival, when the next lesson's card is below the first screen (lesson 7 of
+    /// 14), scroll so it sits in the middle; once, and without animation under Reduce Motion.
+    private func scrollToNextCardIfHidden(_ reader: ScrollViewProxy) {
+        guard !checkedNextCard, let viewportBottom, let nextCardBottom else { return }
+        checkedNextCard = true
+        guard nextCardBottom > viewportBottom else { return }
+        Task { @MainActor in
+            withAnimation(MotionPolicy.animation(.default, reduced: reducedMotion)) {
+                reader.scrollTo(Self.nextCardID, anchor: .center)
             }
         }
     }
@@ -206,78 +240,229 @@ struct TopicScreen: View {
     }
 }
 
-/// A written lesson: number on a đỏ son tile, title, its state, play disc. The topic's "Học tiếp"
-/// lesson (`isNext`, the first written one not done) has the vàng hoè piece behind and the
-/// screen's one looping motion; the others sit on plain paper. A lesson done has the lá tre seal
-/// on its number, "Đã xong" and its best stars; it still plays again.
+/// The lessons of the topic, in order (layout A, designer 30/11): picture rows on the điệp, the
+/// next lesson's raised card, the sunken rows of lessons not written yet.
+private struct LessonList: View {
+    let topic: JourneyTopic
+    let stop: JourneyStop
+    let mode: LanguageMode
+    let covers: [UUID: AssetHash]
+    let noticeLesson: Int?
+    let nextCardID: String
+    let open: (Lesson) -> Void
+    let notice: (Int) -> Void
+    /// The next card's bottom edge (global), for the scroll on arrival.
+    let nextCardBottom: (CGFloat) -> Void
+    @Environment(\.ageGroup) private var ageGroup
+    @Environment(\.layoutMetrics) private var layout
+
+    var body: some View {
+        let metrics = TopicListMetrics(ageGroup: ageGroup, isRegular: layout.isRegular)
+        VStack(alignment: .leading, spacing: metrics.listGap) {
+            ForEach(Array(topic.lessons.enumerated()), id: \.element.id) { index, item in
+                Group {
+                    if let lesson = item.lesson, topic.content != nil {
+                        let isNext = item.number == stop.next?.number
+                        OpenLessonRow(
+                            number: item.number, title: mode.name(item.title), minutes: lesson.estMinutes,
+                            state: stop.lessonStates[index], isNext: isNext, cover: covers[lesson.id]
+                        ) {
+                            open(lesson)
+                        }
+                        .modifier(NextCardAnchor(isNext: isNext, id: nextCardID, bottom: nextCardBottom))
+                    } else {
+                        ComingSoonLessonRow(
+                            number: item.number, title: mode.name(item.title),
+                            showsNote: noticeLesson == item.number
+                        ) {
+                            notice(item.number)
+                        }
+                    }
+                }
+                .reveal(order: 3 + index)
+            }
+        }
+    }
+}
+
+/// The next lesson's card: its scroll id and its measured bottom edge.
+private struct NextCardAnchor: ViewModifier {
+    let isNext: Bool
+    let id: String
+    let bottom: (CGFloat) -> Void
+
+    func body(content: Content) -> some View {
+        if isNext {
+            content
+                .id(id)
+                .onGeometryChange(for: CGFloat.self) { proxy in
+                    proxy.frame(in: .global).maxY
+                } action: { value in
+                    bottom(value)
+                }
+        } else {
+            content
+        }
+    }
+}
+
+/// Sizes of the Topic list, layout A (designer `topic-lessons-spec.md` 2.2, 30/11): Discoverer
+/// and Explorer on the phone, and the iPad paper frame (regular width, any age group).
+struct TopicListMetrics: Equatable {
+    let isExplorer: Bool
+    let isRegular: Bool
+
+    init(ageGroup: Tokens.AgeGroup, isRegular: Bool) {
+        self.isExplorer = ageGroup == .explorer
+        self.isRegular = isRegular
+    }
+
+    private func pick(_ discoverer: CGFloat, _ explorer: CGFloat, _ regular: CGFloat) -> CGFloat {
+        isRegular ? regular : isExplorer ? explorer : discoverer
+    }
+
+    // MARK: Picture rows (done, not started, under way but not next) and lessons not written
+
+    /// Gap between the rows of the list.
+    var listGap: CGFloat { pick(Tokens.Space.s2, Tokens.Space.s4, Tokens.Space.s4) }
+    var rowMinHeight: CGFloat { pick(80, 88, 96) }
+    /// top 6, bottom 6, trailing 6, leading 0.
+    var rowPadding: EdgeInsets { EdgeInsets(top: Tokens.Space.s6, leading: 0, bottom: Tokens.Space.s6, trailing: Tokens.Space.s6) }
+    var thumb: CGFloat { pick(68, 76, 84) }
+    var thumbRadius: CGFloat { pick(8, 12, 10) }
+    /// Picture → text.
+    var gap: CGFloat { pick(Tokens.Space.s14, Tokens.Space.s16, Tokens.Space.s18) }
+    /// Gap inside the text column of a row (canvas 3).
+    var textGap: CGFloat { 3 }
+    var title: Tokens.Typography { Self.text(pick(16, 17, 18), weight: Tokens.FontWeight.textBold, lineHeight: 1.25) }
+    var soonTitle: Tokens.Typography { Self.text(pick(15, 16, 16), weight: Tokens.FontWeight.textBold, lineHeight: 1.25) }
+    var caption: Tokens.Typography { Self.text(pick(13, 14, 14), weight: Tokens.FontWeight.textSemibold, lineHeight: 1.25) }
+    /// The lá tre seal on a done lesson's picture, its corner (+7, +6) past the picture's.
+    var seal: CGFloat { pick(24, 28, 28) }
+    var sealOffset: CGSize { CGSize(width: 7, height: 6) }
+    /// The number on a picture-less square (Phudu 24/900).
+    var number: Tokens.Typography {
+        Tokens.Typography(family: Tokens.FontFamily.display, size: 24, weight: Tokens.FontWeight.displayBlack,
+                          lineHeight: 1.1, letterSpacing: 0, textCase: nil)
+    }
+
+    // MARK: The next lesson's card
+
+    var nextMinHeight: CGFloat { pick(104, 116, 132) }
+    var nextPadding: CGFloat { Tokens.Space.s10 }
+    /// top 4, bottom 10, trailing 6: room for the vàng hoè offset shadow.
+    var nextMargin: EdgeInsets { EdgeInsets(top: Tokens.Space.s4, leading: 0, bottom: Tokens.Space.s10, trailing: Tokens.Space.s6) }
+    var nextThumb: CGFloat { pick(84, 96, 112) }
+    func nextRadius(_ ageGroup: Tokens.AgeGroup) -> CGFloat { isRegular ? Tokens.Radius.discoverer : ageGroup.radius }
+    var nextTitle: Tokens.Typography { Self.text(pick(17, 18, 20), weight: Tokens.FontWeight.textBold, lineHeight: 1.25) }
+    var nextTextGap: CGFloat { Tokens.Space.s4 }
+    var play: CGFloat { pick(48, 56, 56) }
+
+    private static func text(_ size: CGFloat, weight: Int, lineHeight: CGFloat) -> Tokens.Typography {
+        Tokens.Typography(family: Tokens.FontFamily.text, size: size, weight: weight,
+                          lineHeight: lineHeight, letterSpacing: 0, textCase: nil)
+    }
+}
+
+/// A written lesson (layout A, designer 30/11). The topic's next lesson (`isNext`, the first
+/// written one not done) is the list's one raised piece of paper: picture, the cut "HỌC TIẾP" /
+/// "ĐANG HỌC" label, title, "Bài 3 · ~8 phút" and the play disc with the screen's one looping
+/// motion. Every other lesson is a picture row lying on the điệp: the picture (the lá tre seal on
+/// it when done), title and "Bài 2 · Đã xong" with its stars, "Bài 5 · Đang học" or
+/// "Bài 4 · ~8 phút". The whole row is the button; the picture is decorative.
 private struct OpenLessonRow: View {
     let number: Int
     let title: String
     let minutes: Int
     let state: JourneyLessonState
     let isNext: Bool
+    /// The thumbnail (`LessonCovers`), `nil`: the sunken square with the number.
+    let cover: AssetHash?
     let action: () -> Void
     @Environment(\.ageGroup) private var ageGroup
-    @Environment(\.layoutMetrics) private var metrics
+    @Environment(\.layoutMetrics) private var layout
+
+    private var metrics: TopicListMetrics { TopicListMetrics(ageGroup: ageGroup, isRegular: layout.isRegular) }
 
     var body: some View {
         Button(action: action) {
-            HStack(spacing: Tokens.Space.s12) {
-                NumberTile(number: number, isOpen: true)
-                    .overlay(alignment: .bottomTrailing) {
-                        if case .done = state {
-                            DoneSeal()
-                                .offset(x: ScreenMetrics.doneSealOffset.width, y: ScreenMetrics.doneSealOffset.height)
-                        }
-                    }
-                VStack(alignment: .leading, spacing: Tokens.Space.s2) {
-                    Text(verbatim: title)
-                        .typography(Tokens.Typography.itemTitle)
-                        .fixedSize(horizontal: false, vertical: true)
-                    status
-                        .typography(Tokens.Typography.caption)
-                }
-                .frame(maxWidth: .infinity, alignment: .leading)
-                .multilineTextAlignment(.leading)
-                if isNext {
-                    PaperPlayDisc(size: PaperMetrics.playDiscSmall)
-                        .motion(Tokens.Motion.Preset.nudge)
-                } else {
-                    PaperPlayDisc(size: PaperMetrics.playDiscSmall)
-                }
-            }
-            .foregroundStyle(Tokens.Role.textPrimary)
-            .padding(ScreenMetrics.openRowPadding)
-            .frame(maxWidth: .infinity, minHeight: PaperMetrics.lessonRowMinHeight, alignment: .leading)
-            .paperSurface(
-                Tokens.Role.surfacePaper,
-                shadow: isNext ? Tokens.Shadow.offsetAccent : Tokens.Shadow.paper2,
-                cornerRadius: ageGroup.radius
-            )
+            if isNext { nextCard } else { pictureRow }
         }
         .buttonStyle(.paperPress)
-        .padding(.trailing, metrics.gridTrailingInset)
+        .padding(isNext ? metrics.nextMargin : EdgeInsets())
         .accessibilityLabel(accessibilityText)
         .accessibilityIdentifier("topic.lesson.\(number)")
     }
 
-    /// "Đã xong" and the stars (lá tre); "~8 phút · Đang học" (đỏ son); "~8 phút · Học tiếp" on
-    /// the topic's next lesson; "~8 phút" on the others.
+    private var pictureRow: some View {
+        HStack(spacing: metrics.gap) {
+            LessonThumb(cover: cover, number: number, side: metrics.thumb, radius: metrics.thumbRadius, metrics: metrics)
+                .overlay(alignment: .bottomTrailing) {
+                    if case .done = state {
+                        DoneSeal(side: metrics.seal)
+                            .offset(metrics.sealOffset)
+                    }
+                }
+            VStack(alignment: .leading, spacing: metrics.textGap) {
+                Text(verbatim: title)
+                    .typography(metrics.title)
+                    .lineLimit(3)
+                    .fixedSize(horizontal: false, vertical: true)
+                status
+                    .typography(metrics.caption)
+            }
+            .frame(maxWidth: .infinity, alignment: .leading)
+            .multilineTextAlignment(.leading)
+        }
+        .foregroundStyle(Tokens.Role.textPrimary)
+        .padding(metrics.rowPadding)
+        .frame(maxWidth: .infinity, minHeight: metrics.rowMinHeight, alignment: .leading)
+        .contentShape(Rectangle())
+    }
+
+    private var nextCard: some View {
+        HStack(spacing: metrics.gap) {
+            LessonThumb(cover: cover, number: number, side: metrics.nextThumb, radius: metrics.thumbRadius, metrics: metrics)
+            VStack(alignment: .leading, spacing: metrics.nextTextGap) {
+                PaperTag(Text(isGoing ? "topic.lesson.tag_going" : "topic.lesson.tag_next"), style: .cut(eyebrow: true))
+                Text(verbatim: title)
+                    .typography(metrics.nextTitle)
+                    .lineLimit(3)
+                    .fixedSize(horizontal: false, vertical: true)
+                Text("topic.lesson.number_min \(number) \(minutes)")
+                    .typography(metrics.caption)
+                    .foregroundStyle(Tokens.Role.textSecondary)
+            }
+            .frame(maxWidth: .infinity, alignment: .leading)
+            .multilineTextAlignment(.leading)
+            // Decorative: the whole card is the button (VoiceOver reads the card's label).
+            PaperPlayDisc(size: metrics.play)
+                .motion(Tokens.Motion.Preset.nudge)
+                .accessibilityHidden(true)
+        }
+        .foregroundStyle(Tokens.Role.textPrimary)
+        .padding(metrics.nextPadding)
+        .frame(maxWidth: .infinity, minHeight: metrics.nextMinHeight, alignment: .leading)
+        .paperSurface(Tokens.Role.surfacePaper, shadow: Tokens.Shadow.offsetAccent, cornerRadius: metrics.nextRadius(ageGroup))
+    }
+
+    private var isGoing: Bool {
+        if case .inProgress = state { true } else { false }
+    }
+
+    /// "Bài 2 · Đã xong" + stars (the lá tre is on the seal: on điệp it reads only 4.19:1);
+    /// "Bài 5 · Đang học" in đỏ son; "Bài 4 · ~8 phút".
     @ViewBuilder private var status: some View {
         switch state {
         case .done(let stars):
             HStack(spacing: Tokens.Space.s6) {
-                Text("topic.lesson.done").foregroundStyle(Tokens.Role.textCorrect)
+                Text("topic.lesson.number_done \(number)").foregroundStyle(Tokens.Role.textSecondary)
                 LessonStars(count: stars)
             }
         case .inProgress:
-            Text("topic.lesson.current \(minutes)").foregroundStyle(Tokens.Role.textAccent)
+            Text("topic.lesson.number_going \(number)").foregroundStyle(Tokens.Role.textAccent)
         case .notStarted, .comingSoon:
-            if isNext {
-                Text("topic.lesson.next \(minutes)").foregroundStyle(Tokens.Role.textAccent)
-            } else {
-                Text("topic.lesson.ready \(minutes)").foregroundStyle(Tokens.Role.textSecondary)
-            }
+            Text("topic.lesson.number_min \(number) \(minutes)").foregroundStyle(Tokens.Role.textSecondary)
         }
     }
 
@@ -295,23 +480,27 @@ private struct OpenLessonRow: View {
     }
 }
 
-/// A lesson of the syllabus not written yet (SK-030): dull sunken paper, number, title,
-/// "Chưa có nội dung". A button, so a tap says so gently: the note below the title.
+/// A lesson of the syllabus not written yet (SK-030): the sunken square with its number, title,
+/// "Chưa có nội dung", on the điệp like the picture rows. A button, so a tap says so gently: the
+/// note below the title.
 private struct ComingSoonLessonRow: View {
     let number: Int
     let title: String
     let showsNote: Bool
     let action: () -> Void
     @Environment(\.ageGroup) private var ageGroup
-    @Environment(\.layoutMetrics) private var metrics
+    @Environment(\.layoutMetrics) private var layout
 
     var body: some View {
+        let metrics = TopicListMetrics(ageGroup: ageGroup, isRegular: layout.isRegular)
         Button(action: action) {
-            HStack(spacing: Tokens.Space.s12) {
-                NumberTile(number: number, isOpen: false)
-                VStack(alignment: .leading, spacing: 1) {
+            HStack(spacing: metrics.gap) {
+                LessonThumb(cover: nil, number: number, side: metrics.thumb, radius: metrics.thumbRadius,
+                            metrics: metrics, numberColor: Tokens.Role.textSecondary)
+                VStack(alignment: .leading, spacing: metrics.textGap) {
                     Text(verbatim: title)
-                        .typography(Tokens.Typography.bodyStrong)
+                        .typography(metrics.soonTitle)
+                        .lineLimit(3)
                         .fixedSize(horizontal: false, vertical: true)
                     Text("topic.lesson.soon")
                         .typography(Tokens.Typography.captionS)
@@ -328,34 +517,40 @@ private struct ComingSoonLessonRow: View {
                 .frame(maxWidth: .infinity, alignment: .leading)
                 .multilineTextAlignment(.leading)
             }
-            .padding(ScreenMetrics.soonRowPadding)
-            .frame(maxWidth: .infinity, minHeight: ageGroup.touchTarget, alignment: .leading)
-            .paperSurface(Tokens.Role.surfaceInactive, shadow: Tokens.Shadow.sunken, cornerRadius: ageGroup.radius)
+            .padding(metrics.rowPadding)
+            .frame(maxWidth: .infinity, minHeight: metrics.rowMinHeight, alignment: .leading)
+            .contentShape(Rectangle())
         }
         .buttonStyle(.paperPress)
-        .padding(.trailing, metrics.gridTrailingInset)
         .accessibilityLabel(Text("topic.lesson.soon_a11y \(number) \(title)"))
         .accessibilityIdentifier("topic.lesson.soon.\(number)")
     }
 }
 
-/// Lesson number on a small tilted tile: đỏ son when written, điệp when not yet.
-private struct NumberTile: View {
+/// A lesson's picture, square, cropped to fill (`ContentPicture`, `shadow.paper_1`); without one
+/// (no picture in the lesson, or a lesson not written) the sunken square with the lesson's
+/// number: đỏ son for a written lesson, `text_secondary` for one not written yet. Decorative.
+private struct LessonThumb: View {
+    let cover: AssetHash?
     let number: Int
-    let isOpen: Bool
+    let side: CGFloat
+    let radius: CGFloat
+    let metrics: TopicListMetrics
+    var numberColor: Color = Tokens.Role.textAccent
 
     var body: some View {
-        Text(verbatim: "\(number)")
-            .typography(Tokens.Typography.title, fixedBox: true)
-            .foregroundStyle(isOpen ? Tokens.Role.textOnAccent : Tokens.Role.textSecondary)
-            .frame(width: PaperMetrics.lessonNumberTile, height: PaperMetrics.lessonNumberTile)
-            .paperSurface(
-                isOpen ? Tokens.Role.actionPrimary : Tokens.Role.bgScreen,
-                shadow: isOpen ? Tokens.Shadow.paper2 : Tokens.Shadow.paper1,
-                cornerRadius: Tokens.Radius.tag
-            )
-            .rotationEffect(Tokens.Shape.tiltStamp)
-            .accessibilityHidden(true)
+        Group {
+            if let cover {
+                ContentPicture(asset: cover, color: nil, size: side, box: .square, cornerRadius: radius)
+            } else {
+                Text(verbatim: "\(number)")
+                    .typography(metrics.number, fixedBox: true)
+                    .foregroundStyle(numberColor)
+                    .frame(width: side, height: side)
+                    .paperSurface(Tokens.Role.surfaceInactive, shadow: Tokens.Shadow.sunken, cornerRadius: radius)
+            }
+        }
+        .accessibilityHidden(true)
     }
 }
 

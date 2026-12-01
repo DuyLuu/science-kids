@@ -24,6 +24,10 @@ public struct Lesson: Codable, Hashable, Sendable {
     public let aiDraft: Bool
     /// SK-080: the lesson's thinking picture (frontmatter, optional). Kept, not drawn yet.
     public let thinkingTool: ThinkingTool?
+    /// Topic list thumbnail (designer topic-lessons-spec 2.4 step 4): `cover_image.asset`, an
+    /// optional key content-cli may add later (a picture already in the lesson). Read loosely: a
+    /// missing or malformed key is `nil`, and the app picks a picture of the Học part instead.
+    public let coverImage: AssetHash?
     /// Hand-written warmup items, known formats only.
     public let warmup: [QuizItem]
     /// Learn blocks, known types only.
@@ -61,6 +65,7 @@ public struct Lesson: Codable, Hashable, Sendable {
         case sensitive, archived
         case aiDraft = "ai_draft"
         case thinkingTool = "thinking_tool"
+        case coverImage = "cover_image"
         case warmup, learn, play, quiz, vocab, reward
     }
 
@@ -81,6 +86,7 @@ public struct Lesson: Codable, Hashable, Sendable {
         archived = try c.decodeIfPresent(Bool.self, forKey: .archived) ?? false
         aiDraft = try c.decodeIfPresent(Bool.self, forKey: .aiDraft) ?? false
         thinkingTool = try c.decodeIfPresent(ThinkingTool.self, forKey: .thinkingTool)
+        coverImage = (try? c.decodeIfPresent(CoverImage.self, forKey: .coverImage))?.asset
 
         var skipped: [SkippedContent] = []
 
@@ -109,6 +115,11 @@ public struct Lesson: Codable, Hashable, Sendable {
         vocab = try c.decode([VocabTerm].self, forKey: .vocab)
         reward = try c.decode(Reward.self, forKey: .reward)
         self.skipped = skipped
+    }
+
+    /// `cover_image`: only its `asset` matters to the app (alt and brief, if any, are not read).
+    private struct CoverImage: Codable {
+        let asset: AssetHash?
     }
 
     private static func keepKnown(
@@ -143,6 +154,7 @@ public struct Lesson: Codable, Hashable, Sendable {
         try c.encode(archived, forKey: .archived)
         try c.encode(aiDraft, forKey: .aiDraft)
         try c.encodeIfPresent(thinkingTool, forKey: .thinkingTool)
+        try c.encodeIfPresent(coverImage.map { CoverImage(asset: $0) }, forKey: .coverImage)
         try c.encode(warmup, forKey: .warmup)
         try c.encode(learn, forKey: .learn)
         try c.encodeIfPresent(play, forKey: .play)

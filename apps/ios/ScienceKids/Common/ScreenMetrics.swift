@@ -141,16 +141,8 @@ enum ScreenMetrics {
     static let questionPadding = EdgeInsets(top: Tokens.Space.s12, leading: 22, bottom: Tokens.Space.s8, trailing: Tokens.Space.s12)
     static let bulletDot: CGFloat = 7
     static let bulletOrigin = CGPoint(x: 9, y: 19)
-    /// Lesson rows (`gap: 9px`), open row padding `8px 8px 8px 12px`; a lesson not written yet
-    /// takes the canvas's locked row, `8px 14px 8px 12px` (SK-030: nothing is locked any more).
-    static let lessonGap: CGFloat = 9
-    static let openRowPadding = EdgeInsets(top: Tokens.Space.s8, leading: Tokens.Space.s12, bottom: Tokens.Space.s8, trailing: Tokens.Space.s8)
-    static let soonRowPadding = EdgeInsets(top: Tokens.Space.s8, leading: Tokens.Space.s12, bottom: Tokens.Space.s8, trailing: Tokens.Space.s14)
     /// Best stars of a lesson done (10/11, no canvas: the caption's 13pt line).
     static let lessonStar: CGFloat = 14
-    /// "Done" seal on a lesson's number tile and on a journey stop (10/11, no canvas): its centre
-    /// on the tile's corner, as the lock badge of `PaperDisc` sat.
-    static let doneSealOffset = CGSize(width: Tokens.Space.s8, height: Tokens.Space.s8)
     /// Topic words chip: dot `7`, book `20`, arrow `16`, `padding: 0 14px 0 12px`.
     static let wordsIcon: CGFloat = 20
     static let wordsArrow: CGFloat = 16

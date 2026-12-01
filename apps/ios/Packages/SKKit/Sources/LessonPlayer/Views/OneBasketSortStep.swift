@@ -49,6 +49,8 @@ struct OneBasketSortStep<Header: View>: View {
     @State private var hops: [String: Int] = [:]
     @State private var newCard: String?
     @State private var newCardCount = 0
+    /// Cards landed in each basket so far: the basket nods on each (Duy 30/11).
+    @State private var landed: [String: Int] = [:]
     @State private var litBounces = 0
     @State private var hint: PlayHintState.Line?
     @State private var hintChecked = false
@@ -365,12 +367,15 @@ struct OneBasketSortStep<Header: View>: View {
         let face = OneBasketFace(
             group: group, name: role == .open ? basketName(group) : nil, cards: role == .open ? cards : [],
             lidDown: isClosed, animatesLid: role == .open && closing == group.key && !reduced,
-            mouthLit: role == .open && drag.map { $0.overOpen } == true, newCard: role == .open ? newCard : nil
+            mouthLit: role == .open && drag.map { $0.overOpen } == true, newCard: role == .open ? newCard : nil,
+            // A card on its way in: the discs already make room for it (no jump when it lands).
+            reserved: role == .open && flying != nil
         )
         .frame(width: OneBasketLayout.sheet.width, height: OneBasketLayout.sheet.height)
         .scaleEffect(size.height / OneBasketLayout.sheet.height, anchor: .topLeading)
         .frame(width: size.width, height: size.height, alignment: .topLeading)
         .opacity(role == .waiting ? OneBasketMetrics.waitingOpacity : 1)
+        .modifier(BasketNod(trigger: landed[group.key, default: 0], reduced: reduced))
         let tag = OneBasketTag(text: "\(index + 1)/\(sort.groups.count)", size: tagSize(role))
         let seal = sealSize(role)
         Group {
@@ -577,8 +582,9 @@ struct OneBasketSortStep<Header: View>: View {
                 settleTouches()
             } else {
                 let home = cellFrames[item.key]!
-                flying = Flying(key: item.key, home: home, location: CGPoint(x: home.midX, y: home.midY))
-                flyIn { answer(.pick(item.key)) }
+                let start = CGPoint(x: home.midX, y: home.midY)
+                flyIn(Flying(key: item.key, home: home, location: start), from: start, scale: 1, tilt: 0,
+                      duration: PlayDragMetrics.flight) { answer(.pick(item.key)) }
             }
         } else {
             answer(.pick(item.key))
@@ -659,6 +665,7 @@ struct OneBasketSortStep<Header: View>: View {
     }
 
     private func showNewCard(_ key: String) {
+        if let group = sort.items.first(where: { $0.key == key })?.group { landed[group, default: 0] += 1 }
         newCard = key
         newCardCount += 1
         let count = newCardCount
@@ -727,25 +734,45 @@ struct OneBasketSortStep<Header: View>: View {
 
     // MARK: Fly and drag (SK-073 B: the page fits, a drag starts at once after 12 pt)
 
-    private var openTarget: CGPoint? {
-        guard let openFrame else { return nil }
-        return CGPoint(x: openFrame.midX, y: openFrame.minY + openFrame.height * 50 / OneBasketLayout.sheet.height)
+    /// Where the next card lands: its disc's slot in the open basket's mouth (the slot after
+    /// the cards already in), in the step's space, and the disc's side there.
+    private var landing: (point: CGPoint, side: CGFloat)? {
+        guard let openFrame, let open = shownOpen else { return nil }
+        let count = placed.filter { $0.group == open }.count
+        let scale = openFrame.height / OneBasketLayout.sheet.height
+        let slot = OneBasketFace.discCenter(index: count, count: count + 1)
+        return (CGPoint(x: openFrame.minX + slot.x * scale, y: openFrame.minY + slot.y * scale), OneBasketFace.discSide * scale)
     }
 
-    /// Into the open basket's mouth, 220 ms, then `then` (the move), then the touches settle.
-    private func flyIn(then: @escaping () -> Void) {
-        guard let target = openTarget else {
+    /// Duy 30/11: one arc from `from` into the slot of the open basket's mouth (`flight`, ease-in-
+    /// out), then `then` (the move), then the touches settle. The card is drawn at its start for
+    /// one frame before it moves, so the arc always starts where the card is (a view inserted and
+    /// animated in the same update may skip its first state).
+    private func flyIn(_ card: Flying, from start: CGPoint, scale: CGFloat, tilt: Double, duration: Double,
+                       then: @escaping () -> Void) {
+        guard let landing else {
             flying = nil
             then()
             settleTouches()
             return
         }
-        withAnimation(.timingCurve(0.2, 0.8, 0.2, 1, duration: PlayDragMetrics.flyIn)) {
-            flying?.location = target
-        } completion: {
-            flying = nil
-            then()
-            settleTouches()
+        var card = card
+        card.location = landing.point
+        card.launch = start
+        card.launchScale = scale
+        card.launchTilt = tilt
+        card.landScale = min(1, landing.side / max(card.home.width, 1))
+        card.progress = 0
+        flying = card
+        Task { @MainActor in
+            try? await Task.sleep(for: .milliseconds(16))
+            withAnimation(PlayDragMetrics.flightAnimation(duration: duration)) {
+                flying?.progress = 1
+            } completion: {
+                flying = nil
+                then()
+                settleTouches()
+            }
         }
     }
 
@@ -792,9 +819,10 @@ struct OneBasketSortStep<Header: View>: View {
                         answer(move)
                         settleTouches()
                     } else {
-                        flying = current
+                        let scale = current.overOpen ? PlayDragMetrics.overTrayScale : PlayDragMetrics.liftScale
                         drag = nil
-                        flyIn { answer(move) }
+                        flyIn(current, from: current.location, scale: scale, tilt: PlayDragMetrics.liftTilt,
+                              duration: PlayDragMetrics.flightFromDrop) { answer(move) }
                     }
                 } else {
                     slideHome { answer(move) }
@@ -823,15 +851,19 @@ struct OneBasketSortStep<Header: View>: View {
     @ViewBuilder private var floating: some View {
         if let current = drag ?? flying, let item = sort.item(current.key) {
             let shape = RoundedRectangle(cornerRadius: Tokens.Radius.explorer, style: .continuous)
-            let landing = flying != nil
+            // Held: at the finger (progress 0, from = to). Flying: along the arc (`FlightPath`).
+            // One modifier for both, so the card keeps its identity from the drop to the landing.
+            let held = current.overOpen ? PlayDragMetrics.overTrayScale : PlayDragMetrics.liftScale
             ContentPicture(image: item.image, color: nil, size: current.home.height - 2 * Tokens.Space.s8, box: .fillWidth)
                 .clipShape(RoundedRectangle(cornerRadius: Tokens.Radius.explorer - Tokens.Space.s6, style: .continuous))
                 .padding(Tokens.Space.s6)
                 .frame(width: current.home.width, height: current.home.height)
                 .background(shape.fill(Tokens.Role.surfacePaper))
                 .paperShadow(Tokens.Shadow.offsetAccent, in: shape)
-                .scaleEffect(landing ? OneBasketMetrics.landingScale : (current.overOpen ? PlayDragMetrics.overTrayScale : PlayDragMetrics.liftScale))
-                .rotationEffect(.degrees(landing ? 0 : PlayDragMetrics.liftTilt))
+                .modifier(FlightPath(progress: current.progress, from: current.launch ?? current.location, to: current.location,
+                                     fromScale: current.launch == nil ? held : current.launchScale,
+                                     toScale: current.launch == nil ? held : current.landScale,
+                                     fromTilt: current.launch == nil ? PlayDragMetrics.liftTilt : current.launchTilt))
                 .position(current.location)
                 .allowsHitTesting(false)
                 .accessibilityHidden(true)
@@ -847,6 +879,14 @@ struct Flying: Equatable {
     var overOpen = false
     /// The drop is being answered (home or into the basket): ending it again does nothing.
     var ending = false
+    /// Flying into the open basket (Duy 30/11): where it set off, its scale and tilt there, its
+    /// scale on landing (the disc's size), and how far along the arc (0 → 1, animated).
+    /// `location` is then the landing point. `nil` while held under the finger.
+    var launch: CGPoint?
+    var launchScale: CGFloat = 1
+    var launchTilt: Double = 0
+    var landScale: CGFloat = 1
+    var progress: CGFloat = 0
 }
 
 /// Numbers of the one-basket screen (designer 28–29/11 §1–§4).
@@ -879,7 +919,6 @@ enum OneBasketMetrics {
     static let litFade: Double = 0.2
     static let hop = CGSize(width: 30, height: 30)
     static let hopDuration: Double = 0.44
-    static let landingScale: CGFloat = 0.4
     static let lidWait: Double = 0.58
     static let lidFall: Double = 0.28
     static let sealDelay: Double = 0.4
@@ -924,6 +963,8 @@ struct OneBasketCardStyle: ButtonStyle {
 
 extension OneBasketMetrics {
     static let litUnder: CGFloat = 7
+    /// The discs make room for a card on its way in.
+    static let discShift: Double = 0.24
 }
 
 /// The slip `n/N` on a basket: light paper, tag radius, tilted −2°, never faded.
@@ -958,8 +999,25 @@ struct OneBasketFace: View {
     var animatesLid = false
     var mouthLit = false
     var newCard: String?
+    /// A card is flying in: the discs already stand where they will be with it (its slot, the
+    /// last, stays empty until it lands), so nothing jumps sideways when it goes in.
+    var reserved = false
 
     private static let dip: CGFloat = 22
+    /// A disc: the picture 44 on a paper ring, 54 across, centred 33 below the sheet's top.
+    static let discSide: CGFloat = 54
+    private static let discPicture: CGFloat = 44
+    private static let discMidY: CGFloat = 6 + 27
+
+    /// The centre of disc `index` of `count`, on the 190 × 300 sheet: a centred row, overlapping
+    /// 14 (two or three discs) or 22 (four or more), as the row was laid out before.
+    static func discCenter(index: Int, count: Int) -> CGPoint {
+        let overlap: CGFloat = count >= 4 ? 22 : (count > 1 ? 14 : 0)
+        let step = discSide - overlap
+        let total = discSide + step * CGFloat(max(count - 1, 0))
+        let x = (OneBasketLayout.sheet.width - total) / 2 + discSide / 2 + step * CGFloat(index)
+        return CGPoint(x: x, y: discMidY)
+    }
     private var deep: Color { Tokens.Palette.thanTre.opacity(0.2) }
     @ReducedMotion private var reduced
 
@@ -985,20 +1043,22 @@ struct OneBasketFace: View {
     }
 
     private var discs: some View {
-        let overlap: CGFloat = cards.count >= 4 ? -11 : (cards.count > 1 ? -7 : 0)
-        return HStack(spacing: overlap * 2) {
-            ForEach(cards, id: \.key) { card in
-                ContentPicture(image: card.image, color: nil, size: 44)
-                    .frame(width: 44, height: 44)
+        let slots = cards.count + (reserved ? 1 : 0)
+        return ZStack(alignment: .topLeading) {
+            ForEach(Array(cards.enumerated()), id: \.element.key) { index, card in
+                ContentPicture(image: card.image, color: nil, size: Self.discPicture)
+                    .frame(width: Self.discPicture, height: Self.discPicture)
                     .clipShape(Circle())
-                    .frame(width: 54, height: 54)
+                    .frame(width: Self.discSide, height: Self.discSide)
                     .background(Circle().fill(Tokens.Role.surfacePaper))
                     .paperShadow(newCard == card.key ? Tokens.Shadow.offsetCorrect : Tokens.Shadow.dropTag, in: Circle())
                     .motion(Tokens.Motion.Preset.pop)
+                    .position(Self.discCenter(index: index, count: slots))
             }
         }
-        .frame(width: OneBasketLayout.sheet.width)
-        .offset(y: 6)
+        .frame(width: OneBasketLayout.sheet.width, height: OneBasketLayout.sheet.height, alignment: .topLeading)
+        // The discs slide to their new places while the card flies (Reduce Motion: at once).
+        .animation(reduced ? nil : .easeInOut(duration: OneBasketMetrics.discShift), value: slots)
     }
 
     private var bodySheet: some View {

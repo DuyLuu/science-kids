@@ -6487,42 +6487,6 @@
         }
       }
     },
-    "topic.lesson.current %lld" : {
-      "comment" : "Topic: status of a lesson with an attempt under way, none finished (10/11).",
-      "extractionState" : "manual",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "~%lld min · Learning now"
-          }
-        },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "~%lld phút · Đang học"
-          }
-        }
-      }
-    },
-    "topic.lesson.done" : {
-      "comment" : "Topic: status of a lesson finished at least once, next to its best stars (10/11).",
-      "extractionState" : "manual",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Done"
-          }
-        },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Đã xong"
-          }
-        }
-      }
-    },
     "topic.lesson.done_a11y %lld %@ %lld" : {
       "comment" : "VoiceOver label of a lesson finished at least once (button): number, title, best stars (10/11).",
       "extractionState" : "manual",
@@ -6537,24 +6501,6 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Bài %1$lld: %2$@. Đã xong, tốt nhất %3$lld trên 3 sao"
-          }
-        }
-      }
-    },
-    "topic.lesson.next %lld" : {
-      "comment" : "Topic: status of the topic's next lesson (the first written one not done), not started yet (10/11).",
-      "extractionState" : "manual",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "~%lld min · Up next"
-          }
-        },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "~%lld phút · Học tiếp"
           }
         }
       }
@@ -6577,6 +6523,60 @@
         }
       }
     },
+    "topic.lesson.number_done %lld" : {
+      "comment" : "Topic list (designer 30/11, layout A): line under a lesson done, before its stars: number.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lesson %lld · Done"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bài %lld · Đã xong"
+          }
+        }
+      }
+    },
+    "topic.lesson.number_going %lld" : {
+      "comment" : "Topic list (designer 30/11, layout A): line under a lesson under way that is not the next one: number.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lesson %lld · Learning now"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bài %lld · Đang học"
+          }
+        }
+      }
+    },
+    "topic.lesson.number_min %lld %lld" : {
+      "comment" : "Topic list (designer 30/11, layout A): line under a lesson not done, and under the next-lesson card: number, minutes.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lesson %1$lld · ~%2$lld min"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bài %1$lld · ~%2$lld phút"
+          }
+        }
+      }
+    },
     "topic.lesson.open_a11y %lld %@ %lld" : {
       "comment" : "VoiceOver label of a lesson with an attempt under way (button): number, title, minutes (10/11).",
       "extractionState" : "manual",
@@ -6591,24 +6591,6 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Bài %1$lld: %2$@. Khoảng %3$lld phút, đang học"
-          }
-        }
-      }
-    },
-    "topic.lesson.ready %lld" : {
-      "comment" : "Topic: a written lesson other than the current one, with its minutes (SK-030).",
-      "extractionState" : "manual",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "~%lld min"
-          }
-        },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "~%lld phút"
           }
         }
       }
@@ -6681,6 +6663,42 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Bài này đang được soạn, sắp có nhé."
+          }
+        }
+      }
+    },
+    "topic.lesson.tag_going" : {
+      "comment" : "Topic list (designer 30/11, layout A): cut label on the next lesson card when it is under way (shown upper case).",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Learning now"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Đang học"
+          }
+        }
+      }
+    },
+    "topic.lesson.tag_next" : {
+      "comment" : "Topic list (designer 30/11, layout A): cut label on the next lesson card, not started yet (shown upper case).",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Up next"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Học tiếp"
           }
         }
       }

@@ -142,12 +142,20 @@ struct LessonStars: View {
     }
 }
 
-/// The small "done" seal (lá tre tick) on a journey stop or a lesson's number tile. Not stamped
-/// in (a list of them would all stamp at once); decorative, the row says "Đã xong".
+/// The small "done" seal (lá tre tick) on a lesson's picture in the Topic list, `side` × `side`
+/// (24 Discoverer, 28 Explorer and iPad, designer 30/11): the medium seal (28) at 28 and over,
+/// else the small one (22) scaled to `side`. Not stamped in (a list of them would all stamp at
+/// once); decorative, the row says "Đã xong".
 struct DoneSeal: View {
+    var side: CGFloat = PaperMetrics.sealSmall
+
     var body: some View {
-        Seal(icon: .check, tone: .correct, animated: false)
+        let medium = side >= PaperMetrics.sealMedium
+        Seal(icon: .check, size: medium ? .medium : .small, tone: .correct, animated: false)
+            .scaleEffect(side / (medium ? PaperMetrics.sealMedium : PaperMetrics.sealSmall))
+            .frame(width: side, height: side)
             .allowsHitTesting(false)
+            .accessibilityHidden(true)
     }
 }
 

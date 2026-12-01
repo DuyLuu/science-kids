@@ -67,6 +67,8 @@ struct SortStep<Header: View>: View {
     /// The disc that just went in has a lá tre ring a moment.
     @State private var newCard: String?
     @State private var newCardCount = 0
+    /// Cards landed in each basket so far: the basket nods on each (Duy 30/11).
+    @State private var landed: [String: Int] = [:]
     /// PM decision 10: the card last lifted, opened or sorted wrong.
     @State private var lastTouched: String?
     /// The lit basket bounces once each time it lights (per basket, so a basket going dark
@@ -336,7 +338,8 @@ struct SortStep<Header: View>: View {
             tapBasket(group.key, empty: cards.isEmpty)
         } label: {
             SortBasketFace(group: group, name: name, secondName: basketSecondName(group.label), cards: cards, look: look,
-                           mouthLit: over, newCard: newCard)
+                           mouthLit: over, newCard: newCard,
+                           reserved: drag.map { $0.landing && $0.overGroup == group.key && $0.launch != nil } == true)
                 .background {
                     if over || lit {
                         SortBasketOutline(dip: look.dip, corner: look.corner)
@@ -349,6 +352,7 @@ struct SortStep<Header: View>: View {
                 } animation: { _ in .easeInOut(duration: SortBasketLook.bounceDuration / 2) }
         }
         .buttonStyle(.paperPress)
+        .modifier(BasketNod(trigger: landed[group.key, default: 0], reduced: reduced))
         .frame(maxWidth: .infinity)
         .scaleEffect(over && !reduced ? PlayDragMetrics.litTrayScale : 1)
         .opacity(dimmed ? SortBasketLook.dimmedOpacity : 1)
@@ -677,9 +681,10 @@ struct SortStep<Header: View>: View {
     }
 
     private func answerZoomSort(_ key: String, into group: String, right: Bool) {
-        if right, !reduced, drag == nil, let home = cellFrames[key], let target = basketFrames[group] {
-            drag = SortDragging(key: key, home: home, location: CGPoint(x: home.midX, y: home.midY), landing: true)
-            fly(to: target, then: { answer(key, to: group) })
+        if right, !reduced, drag == nil, let home = cellFrames[key], basketFrames[group] != nil {
+            let start = CGPoint(x: home.midX, y: home.midY)
+            drag = SortDragging(key: key, home: home, location: start, overGroup: group, landing: true)
+            fly(into: group, from: start, scale: 1, tilt: 0, duration: PlayDragMetrics.flight, then: { answer(key, to: group) })
         } else {
             // Wrong: the card never left the shelf, so nothing slides; the cell folds.
             answer(key, to: group)
@@ -704,6 +709,7 @@ struct SortStep<Header: View>: View {
         switch state.message {
         case .right, .done:
             hint.didPick()
+            if let group { landed[group, default: 0] += 1 }
             showNewCard(key)
         case .wrong:
             hint.dismiss()
@@ -852,20 +858,42 @@ struct SortStep<Header: View>: View {
                 landing.landing = true
                 landing.overGroup = target
                 drag = landing
-                fly(to: basketFrames[target]!, then: { answer(key, to: target) })
+                fly(into: target, from: current.location, scale: PlayDragMetrics.overTrayScale, tilt: PlayDragMetrics.liftTilt,
+                    duration: PlayDragMetrics.flightFromDrop, then: { answer(key, to: target) })
             }
         } else {
             slideBack { answer(key, to: target) }
         }
     }
 
-    /// Into the basket's mouth, 220 ms, then `then` (the move), then the touches settle.
-    private func fly(to basket: CGRect, then: @escaping () -> Void) {
-        withAnimation(.easeOut(duration: PlayDragMetrics.flyIn)) {
-            drag?.location = CGPoint(x: basket.midX, y: basket.minY + basketLook.dip)
-        } completion: {
+    /// Duy 30/11: one arc from `start` into the slot of the basket's next disc (ease-in-out),
+    /// shrinking to the disc's size, then `then` (the move), then the touches settle. The card is
+    /// drawn at its start for one frame before it moves, so the arc starts where the card is.
+    private func fly(into group: String, from start: CGPoint, scale: CGFloat, tilt: Double, duration: Double,
+                     then: @escaping () -> Void) {
+        guard let basket = basketFrames[group], var current = drag else {
             then()
-            if drag?.landing == true { finishDrag() } else { settleTouches() }
+            finishDrag()
+            return
+        }
+        let look = basketLook
+        let count = placed.filter { $0.group == group }.count
+        let slot = SortBasketFace.discCenter(index: count, count: count + 1, width: basket.width, look: look)
+        current.location = CGPoint(x: basket.minX + slot.x, y: basket.minY + slot.y)
+        current.launch = start
+        current.launchScale = scale
+        current.launchTilt = tilt
+        current.landScale = min(1, look.disc / max(current.home.width, 1))
+        current.progress = 0
+        drag = current
+        Task { @MainActor in
+            try? await Task.sleep(for: .milliseconds(16))
+            withAnimation(PlayDragMetrics.flightAnimation(duration: duration)) {
+                drag?.progress = 1
+            } completion: {
+                then()
+                if drag?.landing == true { finishDrag() } else { settleTouches() }
+            }
         }
     }
 
@@ -891,6 +919,8 @@ struct SortStep<Header: View>: View {
     @ViewBuilder private var floating: some View {
         if let current = drag, let item = sort.item(current.key) {
             let over = current.overGroup != nil && !current.returning
+            let heldScale = current.returning ? 1 : (over ? PlayDragMetrics.overTrayScale : PlayDragMetrics.liftScale)
+            let heldTilt = current.returning ? 0 : PlayDragMetrics.liftTilt
             let shape = RoundedRectangle(cornerRadius: ageGroup.radius, style: .continuous)
             Group {
                 if isDiscoverer {
@@ -904,11 +934,15 @@ struct SortStep<Header: View>: View {
                 .frame(width: current.home.width, height: current.home.height)
                 .background(shape.fill(Tokens.Role.surfacePaper))
                 .paperShadow(Tokens.Shadow.offsetAccent, in: shape)
-                .scaleEffect(current.returning ? 1 : (over || current.landing ? PlayDragMetrics.overTrayScale : PlayDragMetrics.liftScale))
-                .rotationEffect(.degrees(current.returning || current.landing ? 0 : PlayDragMetrics.liftTilt))
-                .animation(reduced ? nil : .easeOut(duration: PlayDragMetrics.lightUp), value: over)
                 .choiceHintBounce(.soft, trigger: focusBounces)
+                // Held or sliding home: at `location` (progress 0, from = to). Flying in: along
+                // the arc (`FlightPath`). One modifier for both, so the card keeps its identity.
+                .modifier(FlightPath(progress: current.progress, from: current.launch ?? current.location, to: current.location,
+                                     fromScale: current.launch == nil ? heldScale : current.launchScale,
+                                     toScale: current.launch == nil ? heldScale : current.landScale,
+                                     fromTilt: current.launch == nil ? heldTilt : current.launchTilt))
                 .position(current.location)
+                .animation(reduced ? nil : .easeOut(duration: PlayDragMetrics.lightUp), value: over)
                 .allowsHitTesting(false)
                 .accessibilityHidden(true)
         }
@@ -923,6 +957,14 @@ struct SortDragging: Equatable {
     var overGroup: String?
     var returning = false
     var landing = false
+    /// Flying into a basket (Duy 30/11): where it set off, its scale and tilt there, its scale on
+    /// landing (the disc's size), how far along the arc (0 → 1, animated). `location` is then
+    /// the landing point. `nil` while held or sliding home.
+    var launch: CGPoint?
+    var launchScale: CGFloat = 1
+    var launchTilt: Double = 0
+    var landScale: CGFloat = 1
+    var progress: CGFloat = 0
 }
 
 enum SortStepMetrics {

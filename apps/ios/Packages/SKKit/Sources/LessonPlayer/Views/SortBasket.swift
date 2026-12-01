@@ -20,6 +20,10 @@ struct SortBasketFace: View {
     var mouthLit = false
     /// The card that just went in: its disc has a lá tre ring for a moment.
     var newCard: String?
+    /// A card is flying in (Duy 30/11): the discs already stand where they will be with it, its
+    /// slot (the last) empty until it lands, so nothing jumps sideways when it goes in.
+    var reserved = false
+    @ReducedMotion private var reduced
 
     var body: some View {
         ZStack(alignment: .top) {
@@ -36,20 +40,33 @@ struct SortBasketFace: View {
     /// The discs, centred, overlapping (−14 up to three, −22 from four; closer when they would
     /// not fit the basket's width).
     private var discs: some View {
-        GeometryReader { proxy in
-            let count = CGFloat(cards.count)
-            let wanted = cards.count >= SortBasketLook.denseDiscCount ? SortBasketLook.discOverlapDense : SortBasketLook.discOverlap
-            let room = count > 1 ? (proxy.size.width - look.disc) / (count - 1) - look.disc : 0
-            let spacing = min(-wanted, room)
-            HStack(spacing: spacing) {
-                ForEach(cards, id: \.key) { card in
-                    disc(card).motion(Tokens.Motion.Preset.pop)
+        let slots = cards.count + (reserved ? 1 : 0)
+        return GeometryReader { proxy in
+            ZStack(alignment: .topLeading) {
+                ForEach(Array(cards.enumerated()), id: \.element.key) { index, card in
+                    disc(card)
+                        .motion(Tokens.Motion.Preset.pop)
+                        .position(x: Self.discCenter(index: index, count: slots, width: proxy.size.width, look: look).x, y: look.disc / 2)
                 }
             }
-            .frame(width: proxy.size.width)
+            .frame(width: proxy.size.width, height: look.disc, alignment: .topLeading)
             .offset(y: -look.discLift)
         }
         .frame(height: look.disc)
+        // The discs slide to their new places while a card flies in (Reduce Motion: at once).
+        .animation(reduced ? nil : .easeInOut(duration: SortBasketLook.discShift), value: slots)
+    }
+
+    /// The centre of disc `index` of `count` in a basket `width` wide, from the basket's top
+    /// left (the discs' top is `discLift` above the basket's top).
+    static func discCenter(index: Int, count: Int, width: CGFloat, look: SortBasketLook) -> CGPoint {
+        let n = CGFloat(max(count, 1))
+        let wanted = count >= SortBasketLook.denseDiscCount ? SortBasketLook.discOverlapDense : SortBasketLook.discOverlap
+        let room = n > 1 ? (width - look.disc) / (n - 1) - look.disc : 0
+        let spacing = n > 1 ? min(-wanted, room) : 0
+        let total = look.disc * n + spacing * (n - 1)
+        let x = (width - total) / 2 + look.disc / 2 + CGFloat(index) * (look.disc + spacing)
+        return CGPoint(x: x, y: look.disc / 2 - look.discLift)
     }
 
     private func disc(_ card: SortItem) -> some View {
@@ -252,6 +269,8 @@ struct SortBasketLook: Equatable {
     static let holesFade: Double = 0.16
     /// The new disc's lá tre ring.
     static let newRing: Double = 0.9
+    /// The discs make room for a card on its way in.
+    static let discShift: Double = 0.24
 
     /// The row of baskets on the screen: 3 baskets 109 × 174, 2 baskets 169 × 190; iPad 173 × 244.
     static func screen(groupCount: Int, isRegular: Bool) -> SortBasketLook {

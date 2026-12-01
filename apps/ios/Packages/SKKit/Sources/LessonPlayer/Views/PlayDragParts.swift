@@ -24,7 +24,6 @@ enum PlayDragMetrics {
     static let litOffset = CGSize(width: 7, height: 8)
     static let lightUp: Double = 0.12
     static let slideBack: Double = 0.28
-    static let flyIn: Double = 0.22
     /// The big view fades in / out (SK-072), ease-in-out.
     static let zoomOpen: Double = 0.32
     static let zoomClose: Double = 0.24
@@ -33,6 +32,89 @@ enum PlayDragMetrics {
     static let nudgeStep: Double = 0.14
     /// SK-072: how long a shelf cell shows "wrong" after a refused drop.
     static let refusedFlash: Double = 0.9
+    /// A card flying into a basket (Duy 30/11, fix of the "jump then creep" flight): one arc,
+    /// ease-in-out, no frame where it skips half the way. 340 ms from a shelf cell (a tap), 260 ms
+    /// from where the finger let go (a drop, already near the basket).
+    static let flight: Double = 0.34
+    static let flightFromDrop: Double = 0.26
+    /// The arc rises this share of the distance above the higher end, at most `flightArcMost`.
+    static let flightArc: CGFloat = 0.22
+    static let flightArcMost: CGFloat = 56
+    /// The basket's nod when a card lands (scale, bottom anchor).
+    static let basketNod: CGFloat = 1.04
+    static let basketNodDuration: Double = 0.3
+
+    /// Ease-in-out without a hard start: the first frames move a little, the last ones settle.
+    static func flightAnimation(duration: Double) -> Animation {
+        .timingCurve(0.45, 0, 0.25, 1, duration: duration)
+    }
+}
+
+/// A card on its way into a basket, or held under the finger (`progress` 0): drawn at `from`
+/// (as an offset from `to`; the caller adds `.position(to)`)
+/// at `fromScale`, tilted `fromTilt`; as `progress` runs to 1 it follows a quadratic arc that
+/// rises above the higher end to `to`, scaling to `toScale` and straightening. `Animatable`, so
+/// every frame is on the arc (a plain `.position` animation goes in a straight line, and with
+/// the old 0.2/0.8 curve covered half the way in the first frame).
+struct FlightPath: ViewModifier, Animatable {
+    var progress: CGFloat
+    let from: CGPoint
+    let to: CGPoint
+    let fromScale: CGFloat
+    let toScale: CGFloat
+    var fromTilt: Double = 0
+
+    nonisolated var animatableData: CGFloat {
+        get { progress }
+        set { progress = newValue }
+    }
+
+    func body(content: Content) -> some View {
+        let t = min(max(progress, 0), 1)
+        let point = Self.point(at: t, from: from, to: to)
+        content
+            .scaleEffect(fromScale + (toScale - fromScale) * t)
+            .rotationEffect(.degrees(fromTilt * Double(1 - t)))
+            // Drawn relative to `to`: the caller puts the view at `to` with `.position`, so a
+            // held card sliding home (from = to, its `location` animated) still moves smoothly.
+            .offset(x: point.x - to.x, y: point.y - to.y)
+    }
+
+    /// The control point sits halfway across, `flightArc` of the distance above the higher end.
+    static func control(from: CGPoint, to: CGPoint) -> CGPoint {
+        let distance = hypot(to.x - from.x, to.y - from.y)
+        let rise = min(PlayDragMetrics.flightArcMost, distance * PlayDragMetrics.flightArc)
+        return CGPoint(x: (from.x + to.x) / 2, y: min(from.y, to.y) - rise)
+    }
+
+    static func point(at t: CGFloat, from: CGPoint, to: CGPoint) -> CGPoint {
+        let c = control(from: from, to: to)
+        let u = 1 - t
+        return CGPoint(x: u * u * from.x + 2 * u * t * c.x + t * t * to.x,
+                       y: u * u * from.y + 2 * u * t * c.y + t * t * to.y)
+    }
+}
+
+/// The basket nods once (a small scale up and back, anchored at its bottom) each time `trigger`
+/// changes: a card landed. Reduce Motion: nothing.
+struct BasketNod: ViewModifier {
+    let trigger: Int
+    let reduced: Bool
+
+    func body(content: Content) -> some View {
+        if reduced {
+            content
+        } else {
+            content.keyframeAnimator(initialValue: CGFloat(1), trigger: trigger) { view, scale in
+                view.scaleEffect(scale, anchor: .bottom)
+            } keyframes: { _ in
+                KeyframeTrack {
+                    CubicKeyframe(PlayDragMetrics.basketNod, duration: PlayDragMetrics.basketNodDuration * 0.4)
+                    SpringKeyframe(1, duration: PlayDragMetrics.basketNodDuration * 0.6)
+                }
+            }
+        }
+    }
 }
 
 #if DEBUG
