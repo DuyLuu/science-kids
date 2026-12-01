@@ -59,7 +59,7 @@ struct RewardStep: View {
     /// strip on top, the card, then the numbers and the buttons. Confetti across the whole width.
     private func ipadBody(_ zones: LayoutMetrics.IPadZones) -> some View {
         let landscape = zones == .landscape
-        return IPadStepScreen(topExtra: IPadMetrics.rewardTopExtra) {
+        return IPadStepScreen(topExtra: IPadMetrics.rewardTopExtra, confetti: true) {
             IPadZonesStack(
                 zones: zones, leadWidth: IPadMetrics.rewardLeadWidth(explorer: false),
                 gap: landscape ? IPadMetrics.rewardZoneGap(explorer: false) : nil
@@ -86,12 +86,6 @@ struct RewardStep: View {
                     ipadButtons
                 }
             }
-        }
-        .background(alignment: .top) {
-            Confetti()
-                .frame(width: metrics.containerWidth, height: LessonMetrics.confettiHeight * 1.5)
-                .ignoresSafeArea()
-                .allowsHitTesting(false)
         }
     }
 

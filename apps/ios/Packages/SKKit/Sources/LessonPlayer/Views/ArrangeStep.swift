@@ -58,7 +58,8 @@ struct ArrangeStep<Header: View>: View {
         return state.placed.count == arrange.board.slots.count
     }
 
-    /// The sizes that fit the page (iPhone); iPad keeps the canvas sizes (`nil`).
+    /// The sizes that fit the page (iPhone); iPad keeps the canvas sizes (`nil`) and kept within
+    /// the board's zone by `heightLimit` (SK-112 T5).
     private var fit: ArrangeFit? {
         guard !metrics.isRegular else { return nil }
         let board = arrange.board
@@ -76,6 +77,28 @@ struct ArrangeStep<Header: View>: View {
     }
 
     var body: some View {
+        Group {
+            if let zones = metrics.ipadZones {
+                ipadBody(zones)
+            } else {
+                phoneBody
+            }
+        }
+        // The page's height without the screen's paddings (as `SortStep`, SK-079 B).
+        .onGeometryChange(for: CGFloat.self) { proxy in
+            proxy.size.height
+        } action: { height in
+            let content = height - metrics.contentInsets.top - metrics.contentInsets.bottom
+            if content > 0, content != pageHeight { pageHeight = content }
+        }
+        .task(id: refusals) {
+            guard refused != nil else { return }
+            try? await Task.sleep(for: .seconds(PlayDragMetrics.refusedFlash))
+            if !Task.isCancelled { refused = nil }
+        }
+    }
+
+    private var phoneBody: some View {
         PaperFrame(scrolls: true) {
             VStack(alignment: .leading, spacing: ArrangeFit.gap(isExplorer: session.isExplorer)) {
                 header
@@ -104,18 +127,71 @@ struct ArrangeStep<Header: View>: View {
             }
             .animation(reduced ? nil : .timingCurve(0.2, 0.8, 0.2, 1, duration: 0.28), value: done)
         }
-        // The page's height without the screen's paddings (as `SortStep`, SK-079 B).
-        .onGeometryChange(for: CGFloat.self) { proxy in
-            proxy.size.height
-        } action: { height in
-            let content = height - metrics.contentInsets.top - metrics.contentInsets.bottom
-            if content > 0, content != pageHeight { pageHeight = content }
+    }
+
+    // MARK: iPad (SK-112 C, canvas `iPad-Arrange-*`, note `ipad112Arrange`)
+
+    /// Landscape (designer quyết định 8): the left column `372` is the words, the bank (two
+    /// columns) and the check button (`340`); the board in the middle of the right zone. Portrait:
+    /// the words, the board, the bank in one row, the check button (`360`) on the right. Done: the
+    /// arrow to Quiz in the button's place. One layout both ways (`IPadPlayLayout`).
+    private func ipadBody(_ zones: LayoutMetrics.IPadZones) -> some View {
+        let play = IPadPlayZones(zones: zones, base: metrics, leadWidth: metrics.ipadLeadWidth)
+        let landscape = zones == .landscape
+        let cell = IPadMetrics.arrangeBankCell(explorer: session.isExplorer)
+        let rowFits = Int((play.width(for: .lead) + IPadMetrics.arrangeBankGap) / (cell.width + IPadMetrics.arrangeBankGap))
+        let bankColumns = landscape ? 2 : max(rowFits, 1)
+        return IPadStepScreen {
+            VStack(alignment: .leading, spacing: Tokens.Layout.Ipad.headerGap) {
+                header
+                    .reveal(order: 0)
+                IPadPlayLayout(zones: play) {
+                    message
+                        .reveal(order: 1)
+                        .ipadPlay(.words, play)
+                    if let state {
+                        // SK-112 T5: the board within the height its zone is given (portrait: the
+                        // rest after the words, the bank and the button), so it never runs under
+                        // the bank. The reader sits inside `.ipadPlay`, so it reads the zone's size.
+                        GeometryReader { proxy in
+                            boardView(state, parts: .board, heightLimit: proxy.size.height)
+                                .frame(width: proxy.size.width, height: proxy.size.height)
+                        }
+                        .reveal(order: 2)
+                        .ipadPlay(.content, play)
+                        if !done {
+                            boardView(state, parts: .bank, ipadBank: (columns: bankColumns, cell: cell))
+                                .frame(maxWidth: .infinity, maxHeight: landscape ? .infinity : nil)
+                                .ipadPlay(.lead, play)
+                        }
+                    }
+                    Group {
+                        if done {
+                            ExplorerNextButton(label: "lesson.explorer.play.next") { session.advance() }
+                                .frame(height: layout.arrow.height)
+                                .accessibilityIdentifier("lesson.play.done")
+                                .transition(reduced ? .identity : .scale.combined(with: .opacity))
+                        } else if !oneAtATime {
+                            checkButton
+                        }
+                    }
+                    .frame(width: IPadMetrics.arrangeButton(zones))
+                    .frame(maxWidth: .infinity, alignment: landscape ? .center : .trailing)
+                    .ipadPlay(.foot, play)
+                }
+                .animation(reduced ? nil : .timingCurve(0.2, 0.8, 0.2, 1, duration: 0.28), value: done)
+            }
         }
-        .task(id: refusals) {
-            guard refused != nil else { return }
-            try? await Task.sleep(for: .seconds(PlayDragMetrics.refusedFlash))
-            if !Task.isCancelled { refused = nil }
-        }
+    }
+
+    private func boardView(_ state: ArrangeState, parts: ArrangeBoardView.Parts, ipadBank: (columns: Int, cell: CGSize)? = nil,
+                           heightLimit: CGFloat? = nil) -> some View {
+        ArrangeBoardView(
+            board: arrange.board, bank: done ? [] : session.arrangeBankCards, state: state, oneAtATime: oneAtATime,
+            litSlot: session.arrangeLitSlot, reveal: state.revealed, editable: !done, mode: mode, title: arrange.prompt,
+            refused: refused, hops: hops, fit: fit, parts: parts, ipadBank: ipadBank, heightLimit: heightLimit, selected: $selected,
+            onCard: tapCard, onPlace: { move(.place($0, to: $1)) }, onTake: { move(.take($0)) }
+        )
     }
 
     // MARK: Message
@@ -150,7 +226,8 @@ struct ArrangeStep<Header: View>: View {
         }
         .disabled(!boardFull)
         .frame(maxWidth: .infinity)
-        .padding(.trailing, metrics.gridTrailingInset)
+        // The phone's grid inset only: on iPad the caller sets the width (340 / 360, SK-112 T6).
+        .padding(.trailing, metrics.ipadZones == nil ? metrics.gridTrailingInset : 0)
         .accessibilityLabel(Text("lesson.arrange.a11y.check", bundle: .main))
         .accessibilityHint(boardFull ? Text(verbatim: "") : Text("lesson.arrange.a11y.fill_first", bundle: .main))
         .accessibilityIdentifier("lesson.arrange.check")

@@ -4429,6 +4429,24 @@
         }
       }
     },
+    "lesson.play.zoom.tap_basket" : {
+      "comment" : "SK-112 C iPad Chơi (Discoverer): under the big card, the real baskets take the tap.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tap a basket to put it in"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chạm một giỏ để bỏ vào"
+          }
+        }
+      }
+    },
     "lesson.quiz.close" : {
       "comment" : "Quiz header: close button (icon only).",
       "extractionState" : "manual",
@@ -4497,6 +4515,24 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Mục tiêu bài"
+          }
+        }
+      }
+    },
+    "lesson.recap.header_sub" : {
+      "comment" : "SK-112 iPad Tổng kết header (Discoverer): the line under the lesson's name.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Recap"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tổng kết"
           }
         }
       }
@@ -5211,6 +5247,24 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Bước %1$lld trên %2$lld: %3$@"
+          }
+        }
+      }
+    },
+    "lesson.step_caption %lld %@" : {
+      "comment" : "SK-112 iPad header (Explorer): the caption under the step squares, e.g. \"step 3 · Play\".",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "step %1$lld · %2$@"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "bước %1$lld · %2$@"
           }
         }
       }

@@ -93,7 +93,13 @@ struct OneBasketSortStep<Header: View>: View {
         if settledIn == nil { settledIn = Set(placed.map(\.item)) }
     }
     private var layout: OneBasketLayout {
-        OneBasketLayout.of(height: height, itemCount: session.sortShelfItems.count, isRegular: metrics.isRegular)
+        if let zones = metrics.ipadZones {
+            return OneBasketLayout.ipad(
+                sideGap: IPadMetrics.oneBasketSideGap(zones), cellWidth: IPadMetrics.oneBasketCellWidth(zones),
+                finishedWidth: IPadMetrics.oneBasketFinished(zones), finishedGap: IPadMetrics.oneBasketFinishedGap
+            )
+        }
+        return OneBasketLayout.of(height: height, itemCount: session.sortShelfItems.count, isRegular: metrics.isRegular)
     }
     /// The basket drawn big: the engine's open basket, except while a full one closes.
     private var shownOpen: String? { heldOpen ?? state?.currentGroup }
@@ -113,27 +119,12 @@ struct OneBasketSortStep<Header: View>: View {
     }
 
     var body: some View {
-        PaperFrame {
-            VStack(alignment: .leading, spacing: OneBasketLayout.gap) {
-                header
-                    .frame(height: OneBasketLayout.header)
-                    .allowsHitTesting(touchOpen)
-                    .reveal(order: 0)
-                messageRow.allowsHitTesting(touchOpen).reveal(order: 1)
-                stage.reveal(order: 2)
-                if showsDone {
-                    doneArrow
-                } else {
-                    shelf
-                }
+        Group {
+            if let zones = metrics.ipadZones {
+                ipadBody(zones)
+            } else {
+                phoneBody
             }
-            // minHeight 0: the frame is the page's height even when the content is taller (else
-            // it would grow with the content and the sizes would never shrink to fit).
-            .frame(minHeight: 0, maxHeight: .infinity, alignment: .top)
-            .onGeometryChange(for: CGFloat.self) { $0.size.height } action: { height = $0 }
-            .coordinateSpace(.named(PlayDragMetrics.space))
-            .overlay(alignment: .topLeading) { floating }
-            .overlay(alignment: .topLeading) { hintHand }
         }
         .sensoryFeedback(.impact(weight: .light), trigger: drag?.key)
         .onChange(of: movedTouch) { _, moved in
@@ -157,6 +148,12 @@ struct OneBasketSortStep<Header: View>: View {
         .onDisappear {
             onScreen = false
             idleGeneration += 1
+            // SK-112 T3 (tester 01/12, after SK-089 G1): a flight or drag cut off by leaving
+            // never lands, so clear it and open the touches, or a screen kept under a cover
+            // would show the card stuck mid-air and take no touch.
+            flying = nil
+            drag = nil
+            settleTouches()
         }
         #if DEBUG
         .overlay(alignment: .topLeading) {
@@ -169,6 +166,73 @@ struct OneBasketSortStep<Header: View>: View {
             }
         }
         #endif
+    }
+
+    private var phoneBody: some View {
+        PaperFrame {
+            VStack(alignment: .leading, spacing: OneBasketLayout.gap) {
+                header
+                    .frame(height: OneBasketLayout.header)
+                    .allowsHitTesting(touchOpen)
+                    .reveal(order: 0)
+                messageRow.allowsHitTesting(touchOpen).reveal(order: 1)
+                stage(width: metrics.contentWidth).reveal(order: 2)
+                if showsDone {
+                    doneArrow
+                } else {
+                    shelf
+                }
+            }
+            // minHeight 0: the frame is the page's height even when the content is taller (else
+            // it would grow with the content and the sizes would never shrink to fit).
+            .frame(minHeight: 0, maxHeight: .infinity, alignment: .top)
+            .onGeometryChange(for: CGFloat.self) { $0.size.height } action: { height = $0 }
+            .coordinateSpace(.named(PlayDragMetrics.space))
+            .overlay(alignment: .topLeading) { floating }
+            .overlay(alignment: .topLeading) { hintHand }
+        }
+    }
+
+    /// SK-112 C (canvas `iPad-Play-OneBasket-*`, note `ipad112PlayOneBasket`). Landscape: the
+    /// basket stage `452` on the left (the words on top, the baskets at the column's bottom), the
+    /// shelf (three columns of `190 × 180`) in the middle of the right zone. Portrait: the words,
+    /// the stage, the shelf (`200 × 180`). Done: the three closed baskets in the stage, the arrow
+    /// `280 × 84` in the middle of the shelf's place. One layout both ways (`IPadPlayLayout`).
+    private func ipadBody(_ zones: LayoutMetrics.IPadZones) -> some View {
+        let play = IPadPlayZones(zones: zones, base: metrics, leadWidth: Tokens.Layout.Ipad.playStageWidth)
+        let landscape = zones == .landscape
+        return IPadStepScreen {
+            VStack(alignment: .leading, spacing: Tokens.Layout.Ipad.headerGap) {
+                header
+                    .allowsHitTesting(touchOpen)
+                    .reveal(order: 0)
+                IPadPlayLayout(zones: play) {
+                    messageRow
+                        .allowsHitTesting(touchOpen)
+                        .reveal(order: 1)
+                        .ipadPlay(.words, play)
+                    stage(width: play.width(for: .lead))
+                        .frame(maxWidth: .infinity, maxHeight: landscape ? .infinity : nil, alignment: .bottom)
+                        .reveal(order: 2)
+                        .ipadPlay(.lead, play)
+                    Group {
+                        if showsDone {
+                            doneArrow
+                                .frame(width: IPadMetrics.oneBasketArrowWidth)
+                                .frame(maxWidth: .infinity)
+                                .frame(height: landscape ? nil : IPadMetrics.oneBasketDoneBand)
+                        } else {
+                            shelf
+                        }
+                    }
+                    .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: landscape ? .center : .top)
+                    .ipadPlay(.content, play)
+                }
+                .coordinateSpace(.named(PlayDragMetrics.space))
+                .overlay(alignment: .topLeading) { floating }
+                .overlay(alignment: .topLeading) { hintHand }
+            }
+        }
     }
 
     private func appear() {
@@ -201,8 +265,11 @@ struct OneBasketSortStep<Header: View>: View {
         }
     }
 
+    /// SK-112 T8: on iPad the speaker sits inside the bubble, on its right and centred in its
+    /// height (canvas `say_row`); on the phone it pokes out of the top right corner (designer §1).
     private var messageRow: some View {
-        HStack(alignment: .bottom, spacing: Tokens.Space.s6) {
+        let ipad = metrics.ipadZones != nil
+        return HStack(alignment: .bottom, spacing: Tokens.Space.s6) {
             Image(mood.imageName, bundle: .main)
                 .resizable()
                 .scaledToFit()
@@ -213,13 +280,17 @@ struct OneBasketSortStep<Header: View>: View {
                 speech?.play(lineUtterance)
             } label: {
                 bubbleText
-                    .padding(EdgeInsets(top: 10, leading: 14, bottom: 10, trailing: 30))
+                    .padding(EdgeInsets(top: 10, leading: 14, bottom: 10,
+                                        trailing: ipad ? OneBasketMetrics.badge + 2 * Tokens.Space.s12 : 30))
                     .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .leading)
                     .paperSurface(Tokens.Role.surfacePaper, shadow: Tokens.Shadow.paper2, in: UnevenRoundedRectangle(
                         topLeadingRadius: OneBasketMetrics.bubbleRadius, bottomLeadingRadius: OneBasketMetrics.bubbleTailRadius,
                         bottomTrailingRadius: OneBasketMetrics.bubbleRadius, topTrailingRadius: OneBasketMetrics.bubbleRadius, style: .continuous
                     ))
-                    .overlay(alignment: .topTrailing) { speakerBadge }
+                    .overlay(alignment: ipad ? .trailing : .topTrailing) {
+                        speakerBadge
+                            .offset(ipad ? CGSize(width: -Tokens.Space.s12, height: 0) : OneBasketMetrics.badgeOffset)
+                    }
             }
             .buttonStyle(.paperPress)
             .disabled(lineUtterance.isEmpty)
@@ -291,7 +362,6 @@ struct OneBasketSortStep<Header: View>: View {
             PaperIconView(.speaker, size: OneBasketMetrics.badgeGlyph, color: speaking ? Tokens.Role.textPrimary : Tokens.Role.textOnAccent)
         }
         .frame(width: OneBasketMetrics.badge, height: OneBasketMetrics.badge)
-        .offset(x: OneBasketMetrics.badgeOffset.width, y: OneBasketMetrics.badgeOffset.height)
         .accessibilityHidden(true)
     }
 
@@ -354,8 +424,8 @@ struct OneBasketSortStep<Header: View>: View {
         let count = sort.groups.count
         switch role(of: index) {
         case .finished:
-            let gap = OneBasketMetrics.finishedGap
-            let w = min((width - gap * CGFloat(count - 1)) / CGFloat(count), look.open.width * OneBasketMetrics.finishedScale)
+            let gap = look.finishedGap ?? OneBasketMetrics.finishedGap
+            let w = min((width - gap * CGFloat(count - 1)) / CGFloat(count), look.finishedWidth ?? look.open.width * OneBasketMetrics.finishedScale)
             let h = w * OneBasketLayout.sheet.height / OneBasketLayout.sheet.width
             let total = w * CGFloat(count) + gap * CGFloat(count - 1)
             let x = (width - total) / 2 + CGFloat(index) * (w + gap)
@@ -376,9 +446,8 @@ struct OneBasketSortStep<Header: View>: View {
         }
     }
 
-    private var stage: some View {
-        let width = metrics.contentWidth
-        return ZStack(alignment: .topLeading) {
+    private func stage(width: CGFloat) -> some View {
+        ZStack(alignment: .topLeading) {
             ForEach(Array(sort.groups.enumerated()), id: \.element.key) { index, group in
                 let rect = frame(of: index, width: width)
                 basket(group, index: index, role: role(of: index), size: rect.size)
@@ -512,7 +581,8 @@ struct OneBasketSortStep<Header: View>: View {
         }
         .frame(maxWidth: .infinity)
         .frame(height: OneBasketMetrics.arrowHeight)
-        .padding(.trailing, metrics.gridTrailingInset)
+        // The phone's grid inset only: on iPad the caller sets the width (280, SK-112 T6).
+        .padding(.trailing, metrics.ipadZones == nil ? metrics.gridTrailingInset : 0)
         .allowsHitTesting(touchOpen)
         .accessibilityIdentifier("lesson.play.done")
         .motion(Tokens.Motion.Preset.rise, delay: OneBasketMetrics.arrowDelay)
@@ -524,13 +594,17 @@ struct OneBasketSortStep<Header: View>: View {
 
     private var shelf: some View {
         let look = layout
-        let columns = Array(repeating: GridItem(.flexible(), spacing: PlayShelfLayout.gapOneBasket), count: look.columns)
-        return LazyVGrid(columns: columns, spacing: PlayShelfLayout.gapOneBasket) {
+        let gap = look.shelfGap ?? PlayShelfLayout.gapOneBasket
+        // iPad (SK-112 C): fixed cells, the grid as wide as its columns (centred by the caller).
+        let item: GridItem = look.cellWidth.map { GridItem(.fixed($0), spacing: gap) } ?? GridItem(.flexible(), spacing: gap)
+        let columns = Array(repeating: item, count: look.columns)
+        return LazyVGrid(columns: columns, spacing: gap) {
             ForEach(Array(session.sortShelfItems.enumerated()), id: \.element.key) { index, item in
                 card(item, cell: look.cell)
                     .reveal(order: index + 3, step: Tokens.Motion.Stagger.stepDense)
             }
         }
+        .fixedSize(horizontal: look.cellWidth != nil, vertical: false)
         .padding(.trailing, metrics.gridTrailingInset)
         .transition(.opacity.animation(reduced ? nil : .easeOut(duration: OneBasketMetrics.shelfFade)))
     }
@@ -545,7 +619,8 @@ struct OneBasketSortStep<Header: View>: View {
         } else {
             let lit = session.sortLitCards.contains(item.key)
             let away = flying?.key == item.key || drag?.key == item.key
-            let picture = metrics.isRegular ? OneBasketMetrics.pictureRegular : (layout.columns == 2 ? OneBasketMetrics.picture : OneBasketMetrics.pictureDense)
+            let picture = metrics.ipadZones != nil ? OneBasketMetrics.pictureIPad
+                : (metrics.isRegular ? OneBasketMetrics.pictureRegular : (layout.columns == 2 ? OneBasketMetrics.picture : OneBasketMetrics.pictureDense))
             Button {
                 guard touchOpen, gate.acceptsTap(.shelfCell, at: Self.now) else { return }
                 tap(item)
@@ -953,6 +1028,8 @@ enum OneBasketMetrics {
     static let picture: CGFloat = 96
     static let pictureDense: CGFloat = 80
     static let pictureRegular: CGFloat = 120
+    /// SK-112 C: the picture in a `190 × 180` iPad cell (canvas `min(w − 30, h − 24)`).
+    static let pictureIPad: CGFloat = 156
     static let refusedPicture: Double = 0.45
     static let litLift: CGFloat = 6
     /// The lit card's colour and lift (designer §4: 160 / 220 ms).

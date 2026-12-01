@@ -55,8 +55,30 @@ public struct ArrangeBoardGeometry: Equatable, Sendable {
     /// (row: a line of tags under the places); `ticks`: axis marks.
     public static func of(layout: String, count: Int, width: CGFloat, isExplorer: Bool, isRegular: Bool,
                           named: Bool = false, ticks: Bool = false) -> ArrangeBoardGeometry {
+        of(layout: layout, count: count, width: width, isExplorer: isExplorer, scaleMost: isRegular ? regularScaleMost : 1,
+           named: named, ticks: ticks)
+    }
+
+    /// SK-112 T5 (iPad): the board kept within `height` (its zone), as wide as `width`. The
+    /// scale goes down until the board fits (never under 0.5); `nil`: no limit.
+    public static func of(layout: String, count: Int, width: CGFloat, isExplorer: Bool, isRegular: Bool,
+                          named: Bool = false, ticks: Bool = false, heightLimit: CGFloat?) -> ArrangeBoardGeometry {
+        var most: CGFloat = isRegular ? regularScaleMost : 1
+        var geometry = of(layout: layout, count: count, width: width, isExplorer: isExplorer, scaleMost: most, named: named, ticks: ticks)
+        guard let heightLimit, heightLimit > 0 else { return geometry }
+        // The height follows the scale (stack, cycle, snake) or nearly (a row narrowed by its
+        // width), so a few passes settle it.
+        for _ in 0..<4 where geometry.size.height > heightLimit + 0.5 && geometry.scale > 0.5 {
+            most = max(geometry.scale * heightLimit / geometry.size.height, 0.5)
+            geometry = of(layout: layout, count: count, width: width, isExplorer: isExplorer, scaleMost: most, named: named, ticks: ticks)
+        }
+        return geometry
+    }
+
+    private static func of(layout: String, count: Int, width: CGFloat, isExplorer: Bool, scaleMost: CGFloat,
+                           named: Bool, ticks: Bool) -> ArrangeBoardGeometry {
         let count = max(count, 1)
-        let scale = min(isRegular ? regularScaleMost : 1, max(width / canvasWidth, 0.5))
+        let scale = min(scaleMost, max(width / canvasWidth, 0.5))
         switch layout {
         case "cycle": return cycle(count: count, width: width, scale: scale, isExplorer: isExplorer)
         case "stack": return stack(count: count, width: width, scale: scale, isExplorer: isExplorer)

@@ -116,8 +116,19 @@ struct SortStep<Header: View>: View {
     /// should one come, it gets the plain screen and a debug log, not Discoverer's sizes.
     private var isDiscoverer: Bool { session.isDiscovererGroup }
     private var discoverer: DiscovererSortLayout {
-        DiscovererSortLayout.of(height: pageHeight, itemCount: session.sortShelfItems.count, isRegular: metrics.isRegular)
+        if let zones = ipadZones {
+            // SK-112 C: the canvas sizes; the iPad has the room, nothing shrinks or scrolls.
+            return DiscovererSortLayout(messageRow: DiscovererSortLayout.messageRowMost, basket: IPadMetrics.sortBasket(zones).height,
+                                        columns: Tokens.Layout.Ipad.Grid.shelfDiscoverer.columns, cell: IPadMetrics.sortCell(zones).height, fits: true)
+        }
+        return DiscovererSortLayout.of(height: pageHeight, itemCount: session.sortShelfItems.count, isRegular: metrics.isRegular)
     }
+    /// SK-112 C: the iPad's own layout (Discoverer; Explorer plays one basket at a time, so its
+    /// all-at-once screen, a test path, keeps the paper frame).
+    private var ipadZones: LayoutMetrics.IPadZones? { isDiscoverer ? metrics.ipadZones : nil }
+    /// SK-112 C (designer quyết định 6): on iPad the big card has no row of small baskets; the
+    /// real baskets light up and take the tap.
+    private var zoomOnBaskets: Bool { ipadZones != nil && zoomKey != nil }
     private var state: SortState? { session.sortState }
     private var placed: [SortPlacement] { state?.placed ?? [] }
 
@@ -150,6 +161,69 @@ struct SortStep<Header: View>: View {
     }
 
     var body: some View {
+        Group {
+            if let zones = ipadZones {
+                ipadBody(zones)
+            } else {
+                phoneBody
+            }
+        }
+        // SK-079 B: the page's height without the screen's paddings. The page is laid out in
+        // the safe area already (iPhone 16: 759 = 852 − 59 − 34; the proxy still reports the
+        // insets, which must not be taken off again).
+        .onGeometryChange(for: CGFloat.self) { proxy in
+            proxy.size.height
+        } action: { height in
+            let content = height - metrics.contentInsets.top - metrics.contentInsets.bottom
+            if content > 0, content != pageHeight { pageHeight = content }
+        }
+        .onGeometryChange(for: CGFloat.self) { proxy in
+            proxy.frame(in: .global).maxY - proxy.safeAreaInsets.bottom
+        } action: { bottom in
+            visibleBottom = bottom
+        }
+        .sensoryFeedback(.impact(weight: .light), trigger: liftCount)
+        .sensoryFeedback(.selection, trigger: overCount)
+        .onChange(of: pressing) { _, now in
+            if !now, let drag, !drag.returning, !drag.landing { slideBack() }
+            if !now { refreshDragMode() }
+        }
+        .onChange(of: movedTouch) { _, moved in
+            if moved { gate.fingerMoved(at: Self.now) } else { gate.fingerUp(at: Self.now) }
+        }
+        .onChange(of: wantedDragMode) { refreshDragMode() }
+        .onChange(of: drag == nil) { refreshDragMode() }
+        .onChange(of: litGroup) { _, now in
+            if let now, !reduced {
+                bounces[now, default: 0] += 1
+                if session.isExplorer, (drag?.key ?? zoomKey) != nil { focusBounces += 1 }
+            }
+        }
+        .onDisappear {
+            onScreen = false
+            // SK-112 T3: a flight or drag cut off by leaving never lands; clear it, open touches.
+            drag = nil
+            settleTouches()
+        }
+        .onAppear {
+            appearOnScreen()
+            #if DEBUG
+            if !session.isExplorer, !isDiscoverer {
+                Self.log.debug("baskets for \(session.context.ageGroup, privacy: .public): no screen of its own, the plain one")
+            }
+            #endif
+            startHint()
+        }
+        #if DEBUG
+        .overlay(alignment: .topLeading) {
+            if PlayProbe.isOn { PlayProbe(dragMode: dragMode, detail: dragModeDetail, hand: hint.showing.flatMap { _ in handPoint == nil ? nil : "tap" },
+                                         sortLit: litGroup, sortRefused: refusedCount > 0 ? "\(refusedCount)" : nil,
+                                         sortFlown: flownIn.isEmpty ? nil : flownIn.sorted().joined(separator: ",")) }
+        }
+        #endif
+    }
+
+    private var phoneBody: some View {
         PaperFrame(scrolls: true) {
             VStack(alignment: .leading, spacing: layout.rowGap) {
                 header
@@ -187,20 +261,6 @@ struct SortStep<Header: View>: View {
             .overlay(alignment: .topLeading) { hintHand }
         }
         .scrollDisabled(drag != nil || dragMode?.disablesScroll == true)
-        // SK-079 B: the page's height without the screen's paddings. The page is laid out in
-        // the safe area already (iPhone 16: 759 = 852 − 59 − 34; the proxy still reports the
-        // insets, which must not be taken off again).
-        .onGeometryChange(for: CGFloat.self) { proxy in
-            proxy.size.height
-        } action: { height in
-            let content = height - metrics.contentInsets.top - metrics.contentInsets.bottom
-            if content > 0, content != pageHeight { pageHeight = content }
-        }
-        .onGeometryChange(for: CGFloat.self) { proxy in
-            proxy.frame(in: .global).maxY - proxy.safeAreaInsets.bottom
-        } action: { bottom in
-            visibleBottom = bottom
-        }
         .overlay {
             if let key = zoomKey, let item = sort.item(key) {
                 PlayZoomSheet(
@@ -214,40 +274,123 @@ struct SortStep<Header: View>: View {
                 .zIndex(1)
             }
         }
-        .sensoryFeedback(.impact(weight: .light), trigger: liftCount)
-        .sensoryFeedback(.selection, trigger: overCount)
-        .onChange(of: pressing) { _, now in
-            if !now, let drag, !drag.returning, !drag.landing { slideBack() }
-            if !now { refreshDragMode() }
-        }
-        .onChange(of: movedTouch) { _, moved in
-            if moved { gate.fingerMoved(at: Self.now) } else { gate.fingerUp(at: Self.now) }
-        }
-        .onChange(of: wantedDragMode) { refreshDragMode() }
-        .onChange(of: drag == nil) { refreshDragMode() }
-        .onChange(of: litGroup) { _, now in
-            if let now, !reduced {
-                bounces[now, default: 0] += 1
-                if session.isExplorer, (drag?.key ?? zoomKey) != nil { focusBounces += 1 }
+    }
+
+    /// SK-112 C (canvas `iPad-Play-Sort-*`, note `ipad112PlaySort`). Landscape: the column `452`
+    /// with the words on top and the three baskets (`136 × 215`) in the middle of the rest; the
+    /// shelf (four columns of `146 × 170`) in the middle of the right zone. Portrait: the words, the
+    /// baskets (`196 × 309`), the shelf (`172 × 176`). The big card floats over the shelf only.
+    /// Done: the arrow to Quiz (`360`) in the shelf's place. One layout both ways.
+    private func ipadBody(_ zones: LayoutMetrics.IPadZones) -> some View {
+        let play = IPadPlayZones(zones: zones, base: metrics, leadWidth: Tokens.Layout.Ipad.playStageWidth)
+        let landscape = zones == .landscape
+        return IPadStepScreen {
+            VStack(alignment: .leading, spacing: Tokens.Layout.Ipad.headerGap) {
+                header
+                    .allowsHitTesting(touchOpen)
+                    .reveal(order: 0)
+                IPadPlayLayout(zones: play) {
+                    message
+                        .allowsHitTesting(touchOpen)
+                        .reveal(order: 1)
+                        .ipadPlay(.words, play)
+                    basketRow
+                        .padding(.top, DiscovererSortLayout.discRoom)
+                        .frame(maxWidth: .infinity, maxHeight: landscape ? .infinity : nil)
+                        .reveal(order: 2)
+                        .ipadPlay(.lead, play)
+                    ZStack {
+                        if done {
+                            doneButton
+                                .frame(width: Tokens.Layout.Ipad.primaryButtonWidth)
+                        } else {
+                            discovererShelf.reveal(order: 3)
+                        }
+                        if let key = zoomKey, let item = sort.item(key) {
+                            ipadZoom(item)
+                                .transition(.opacity)
+                                .zIndex(1)
+                        }
+                    }
+                    .frame(maxWidth: .infinity, maxHeight: .infinity)
+                    .ipadPlay(.content, play)
+                }
+                .animation(reduced ? nil : .timingCurve(0.2, 0.8, 0.2, 1, duration: PlayDragMetrics.zoomOpen), value: done)
+                .coordinateSpace(.named(PlayDragMetrics.space))
+                .overlay(alignment: .topLeading) { floating }
+                .overlay(alignment: .topLeading) { hintHand }
             }
         }
-        .onDisappear { onScreen = false }
-        .onAppear {
-            appearOnScreen()
-            #if DEBUG
-            if !session.isExplorer, !isDiscoverer {
-                Self.log.debug("baskets for \(session.context.ageGroup, privacy: .public): no screen of its own, the plain one")
+    }
+
+    /// The big card on iPad (designer quyết định 6): over a điệp veil on the shelf's zone only
+    /// (a tap on it closes), the whole photo (`290`), the name and its speaker, "Tap a basket to
+    /// put it in", close on the card's corner. Not a modal: VoiceOver goes on to the baskets
+    /// ("Put in …"). The escape gesture closes.
+    private func ipadZoom(_ item: SortItem) -> some View {
+        let width = Tokens.Layout.Ipad.zoomCardWidth
+        let pad = IPadMetrics.zoomPadding
+        let shape = RoundedRectangle(cornerRadius: Tokens.Radius.discoverer, style: .continuous)
+        return ZStack {
+            Tokens.Role.bgScreen.opacity(IPadMetrics.zoomVeil)
+                .contentShape(Rectangle())
+                .onTapGesture { closeZoom() }
+                .accessibilityHidden(true)
+            VStack(alignment: .leading, spacing: Tokens.Space.s10) {
+                ContentPicture(image: item.image, color: nil, size: width, box: .whole(maxHeight: IPadMetrics.zoomPicture))
+                    .frame(maxWidth: .infinity)
+                    .frame(height: IPadMetrics.zoomPicture)
+                    .accessibilityElement(children: .ignore)
+                    .accessibilityLabel(Text(verbatim: mode.sentence(item.label)))
+                    .accessibilityAddTraits(.isImage)
+                HStack(alignment: .center, spacing: Tokens.Space.s10) {
+                    VStack(alignment: .leading, spacing: Tokens.Space.s2) {
+                        Text(verbatim: mode.sentence(item.label))
+                            .typography(Tokens.Typography.titleL)
+                            .foregroundStyle(Tokens.Role.textPrimary)
+                            .fixedSize(horizontal: false, vertical: true)
+                        if showsSecond, mode.secondSentence(item.label) != mode.sentence(item.label) {
+                            Text(verbatim: mode.secondSentence(item.label))
+                                .typography(Tokens.Typography.bodyS)
+                                .foregroundStyle(Tokens.Role.textSecondary)
+                                .fixedSize(horizontal: false, vertical: true)
+                        }
+                    }
+                    .frame(maxWidth: .infinity, alignment: .leading)
+                    .accessibilityHidden(true)
+                    Button { sayName(item) } label: {
+                        ZStack {
+                            Circle().fill(Tokens.Palette.giDong).paperDropShadow(Tokens.Shadow.paper2)
+                            PaperIconView(.speaker, size: ExplorerMetrics.speakerGlyph, color: Tokens.Role.textOnAccent)
+                        }
+                        .frame(width: ageGroup.touchTarget, height: ageGroup.touchTarget)
+                    }
+                    .buttonStyle(.paperPress)
+                    .accessibilityLabel(Text("lesson.play.a11y.zoom_speaker"))
+                    .accessibilityAddTraits(.startsMediaSession)
+                    .accessibilityIdentifier("lesson.play.zoom.listen")
+                }
+                Text("lesson.play.zoom.tap_basket", bundle: .main)
+                    .typography(Tokens.Typography.captionS)
+                    .foregroundStyle(Tokens.Role.textSecondary)
+                    .fixedSize(horizontal: false, vertical: true)
             }
-            #endif
-            startHint()
+            // SK-112 T9a (canvas): the inside `zoom_card_width` (380) and 14 around it, so the
+            // card is 408 and its photo 380 wide.
+            .frame(width: width)
+            .padding(pad)
+            .paperSurface(Tokens.Role.surfacePaper, shadow: Tokens.Shadow.paper3, in: shape)
+            .overlay(alignment: .topTrailing) {
+                PaperIconButton(.close, accessibilityLabel: Text("lesson.play.a11y.zoom_close")) { closeZoom() }
+                    .accessibilityIdentifier("lesson.play.zoom.close")
+                    .offset(x: pad, y: -pad)
+            }
+            .contentShape(Rectangle())
+            .onTapGesture {}  // a tap on the card does not close it
         }
-        #if DEBUG
-        .overlay(alignment: .topLeading) {
-            if PlayProbe.isOn { PlayProbe(dragMode: dragMode, detail: dragModeDetail, hand: hint.showing.flatMap { _ in handPoint == nil ? nil : "tap" },
-                                         sortLit: litGroup, sortRefused: refusedCount > 0 ? "\(refusedCount)" : nil,
-                                         sortFlown: flownIn.isEmpty ? nil : flownIn.sorted().joined(separator: ",")) }
-        }
-        #endif
+        .accessibilityElement(children: .contain)
+        .accessibilityAction(.escape) { closeZoom() }
+        .accessibilityIdentifier("lesson.play.zoom")
     }
 
     // MARK: Bubble and hint
@@ -341,9 +484,11 @@ struct SortStep<Header: View>: View {
     // MARK: Baskets
 
     private var basketRow: some View {
-        HStack(alignment: .top, spacing: SortBasketLook.gap) {
+        let size = ipadZones.map { IPadMetrics.sortBasket($0) }
+        return HStack(alignment: .top, spacing: ipadZones.map { IPadMetrics.sortBasketGap($0) } ?? SortBasketLook.gap) {
             ForEach(sort.groups, id: \.key) { group in
                 basket(group)
+                    .frame(width: size?.width)
             }
         }
         .frame(maxWidth: .infinity)
@@ -353,11 +498,16 @@ struct SortStep<Header: View>: View {
     private func basket(_ group: SortGroup) -> some View {
         let cards = placed.filter { $0.group == group.key }.compactMap { sort.item($0.item) }
         let over = drag.map { $0.overGroup == group.key && !$0.returning && !$0.landing } ?? false
-        let lit = litGroup == group.key
-        let dimmed = litGroup != nil && !lit
+        let onZoom = zoomOnBaskets
+        let lit = onZoom ? (litGroup == nil || litGroup == group.key) : litGroup == group.key
+        let dimmed = litGroup != nil && litGroup != group.key
         let name = basketName(group.label)
         let look = basketLook
         return Button {
+            if onZoom, let key = zoomKey, let item = sort.item(key) {
+                sortFromZoom(item, into: group.key)
+                return
+            }
             guard gate.acceptsTap(.groupChip, at: Self.now) else { return }
             tapBasket(group.key, empty: cards.isEmpty)
         } label: {
@@ -385,14 +535,26 @@ struct SortStep<Header: View>: View {
         .animation(reduced ? nil : .easeOut(duration: SortBasketLook.dimDuration), value: dimmed)
         .allowsHitTesting(touchOpen)
         .onGeometryChange(for: CGRect.self) { $0.frame(in: .named(PlayDragMetrics.space)) } action: { basketFrames[group.key] = $0 }
-        // One element: "<name>, has <cards>" (the sample photo's `alt` is not read).
+        .offset(y: onZoom && lit && !reduced ? -PlayDragMetrics.litOffset.height : 0)
+        // One element: "<name>, has <cards>" (the sample photo's `alt` is not read). iPad with a
+        // card open big: "Put in <name>", as the small baskets of the phone's big view (the same
+        // identifier, so a test picks a basket the same way on both).
         .accessibilityRepresentation {
-            Button {
-                tapBasket(group.key, empty: cards.isEmpty)
-            } label: {
-                basketLabel(group, cards: cards)
+            if onZoom, let key = zoomKey, let item = sort.item(key) {
+                Button {
+                    sortFromZoom(item, into: group.key)
+                } label: {
+                    Text("lesson.play.a11y.sort_into \(spokenLabel(group.label))", bundle: .main)
+                }
+                .accessibilityIdentifier("lesson.play.zoom.sort.\(group.key)")
+            } else {
+                Button {
+                    tapBasket(group.key, empty: cards.isEmpty)
+                } label: {
+                    basketLabel(group, cards: cards)
+                }
+                .accessibilityIdentifier("lesson.sort.basket.\(group.key)")
             }
-            .accessibilityIdentifier("lesson.sort.basket.\(group.key)")
         }
     }
 
@@ -472,7 +634,8 @@ struct SortStep<Header: View>: View {
         }
         .frame(maxWidth: .infinity)
         .frame(height: layout.arrow.height)
-        .padding(.trailing, metrics.gridTrailingInset)
+        // The phone's grid inset only: on iPad the caller sets the width (360, SK-112 T6).
+        .padding(.trailing, metrics.ipadZones == nil ? metrics.gridTrailingInset : 0)
         .allowsHitTesting(touchOpen)
         .accessibilityIdentifier("lesson.play.done")
         .transition(reduced ? .identity : .scale.combined(with: .opacity))
@@ -605,13 +768,18 @@ struct SortStep<Header: View>: View {
     /// Always 3 columns (iPad 4), cells from `DiscovererSortLayout`; a card shows its name.
     private var discovererShelf: some View {
         let layout = discoverer
-        let columns = Array(repeating: GridItem(.flexible(), spacing: DiscovererSortLayout.gap), count: layout.columns)
-        return LazyVGrid(columns: columns, spacing: DiscovererSortLayout.gap) {
+        // iPad (SK-112 C): fixed cells `146` / `172` wide, gap 16, the grid as wide as its columns.
+        let ipadGap = Tokens.Layout.Ipad.Grid.shelfDiscoverer.columnGap
+        let gap = ipadZones == nil ? DiscovererSortLayout.gap : ipadGap
+        let item = ipadZones.map { GridItem(.fixed(IPadMetrics.sortCell($0).width), spacing: ipadGap) } ?? GridItem(.flexible(), spacing: gap)
+        let columns = Array(repeating: item, count: layout.columns)
+        return LazyVGrid(columns: columns, spacing: gap) {
             ForEach(Array(session.sortShelfItems.enumerated()), id: \.element.key) { index, item in
                 shelfCell(item, cell: layout.cell)
                     .reveal(order: index, step: Tokens.Motion.Stagger.stepDense)
             }
         }
+        .fixedSize(horizontal: ipadZones != nil, vertical: false)
         .padding(.trailing, metrics.gridTrailingInset)
         .padding(.bottom, metrics.gridTrailingInset)
         .transition(.opacity.animation(reduced ? nil : .easeOut(duration: SortBasketLook.holesFade)))

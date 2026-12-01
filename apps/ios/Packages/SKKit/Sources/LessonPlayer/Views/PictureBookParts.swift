@@ -49,8 +49,53 @@ struct ExplorerStepHeader: View {
     /// back button; the step squares then sit on the right.
     var title: String? = nil
     @Environment(\.ageGroup) private var ageGroup
+    @Environment(\.layoutMetrics) private var metrics
 
     var body: some View {
+        if metrics.ipadZones != nil {
+            ipadBody
+        } else {
+            phoneBody
+        }
+    }
+
+    /// SK-112 T2a (canvas `header()` / `steps()`): back, the title (Học Discoverer) or room, then
+    /// the step squares with their names on the right, and the XP chip (Chơi Discoverer).
+    private var ipadBody: some View {
+        HStack(spacing: Tokens.Space.s16) {
+            PaperIconButton(.arrowBack, accessibilityLabel: backLabel, action: onBack)
+                .accessibilityIdentifier("lesson.back")
+            Group {
+                if let title {
+                    Text(verbatim: title)
+                        .typography(Tokens.Typography.titleS)
+                        .lineLimit(2)
+                        .accessibilityAddTraits(.isHeader)
+                        .accessibilityIdentifier("lesson.title")
+                } else {
+                    Color.clear.frame(height: 1).accessibilityHidden(true)
+                }
+            }
+            .frame(maxWidth: .infinity, alignment: .leading)
+            if session.isExplorer {
+                SecondLanguageSwitch(session: session)
+            }
+            IPadStepSquares(phases: session.phases, current: session.phaseIndex)
+            if let playXP {
+                Group {
+                    if playDone {
+                        PlayXPChip(xp: playXP, height: PlayXPChip.heightIPad).motion(Tokens.Motion.Preset.stamp)
+                    } else {
+                        PlayXPChip(xp: playXP, height: PlayXPChip.heightIPad)
+                    }
+                }
+                .padding(.leading, Tokens.Space.s8)
+            }
+        }
+        .frame(height: IPadMetrics.header(explorer: session.isExplorer))
+    }
+
+    private var phoneBody: some View {
         HStack(spacing: Tokens.Space.s12) {
             PaperIconButton(.arrowBack, accessibilityLabel: backLabel, action: onBack)
                 .accessibilityIdentifier("lesson.back")
@@ -86,6 +131,7 @@ struct ExplorerStepHeader: View {
 /// corners, `paper_2`), the star in vàng hoè. Not a button.
 struct PlayXPChip: View {
     let xp: Int
+    var height: CGFloat = PlayXPChip.height
 
     var body: some View {
         HStack(spacing: Tokens.Space.s4) {
@@ -98,7 +144,7 @@ struct PlayXPChip: View {
         }
         .padding(.leading, Tokens.Space.s8)
         .padding(.trailing, Tokens.Space.s10)
-        .frame(height: PlayXPChip.height)
+        .frame(height: height)
         .paperSurface(Tokens.Role.surfacePaper, shadow: Tokens.Shadow.paper2, cornerRadius: Tokens.Radius.tag)
         .accessibilityElement(children: .ignore)
         .accessibilityLabel(Text("lesson.play.xp_chip_a11y \(xp)", bundle: .main))
@@ -106,6 +152,8 @@ struct PlayXPChip: View {
     }
 
     static let height: CGFloat = 40
+    /// SK-112 C (canvas `xp_chip`): `56` high on iPad.
+    static let heightIPad: CGFloat = 56
 }
 
 /// The steps as packed squares, no names (Explorer): four, or three when the lesson has no Chơi

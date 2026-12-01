@@ -58,7 +58,7 @@ struct ExplorerRewardStep: View {
         let praiseLayout = landscape
             ? AnyLayout(VStackLayout(alignment: .leading, spacing: Tokens.Space.s16))
             : AnyLayout(HStackLayout(alignment: .center, spacing: Tokens.Space.s24))
-        return IPadStepScreen {
+        return IPadStepScreen(confetti: true) {
             VStack(alignment: .leading, spacing: Tokens.Layout.Ipad.headerGap) {
                 PaperIconButton(.close, accessibilityLabel: Text("lesson.reward.close"), action: onClose)
                     .accessibilityIdentifier("lesson.back")
@@ -95,12 +95,6 @@ struct ExplorerRewardStep: View {
                     .reveal(order: 7)
                 }
             }
-        }
-        .background(alignment: .top) {
-            Confetti()
-                .frame(width: metrics.containerWidth, height: LessonMetrics.confettiHeight * 1.5)
-                .ignoresSafeArea()
-                .allowsHitTesting(false)
         }
     }
 

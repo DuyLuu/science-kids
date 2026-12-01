@@ -1,6 +1,7 @@
 import AudioKit
 import ContentModel
 import CoreGraphics
+import DesignSystem
 import Foundation
 import LessonEngine
 import os
@@ -162,6 +163,13 @@ public struct OneBasketLayout: Equatable, Sendable {
     public var cell: CGFloat
     /// Space between the open basket and the small ones (each side).
     public var sideGap: CGFloat
+    /// SK-112 C (iPad): the done row's baskets (`120` / `160`) and their gap; `nil` on the phone
+    /// (`finishedScale` of the open basket, as wide as the stage allows).
+    public var finishedWidth: CGFloat? = nil
+    public var finishedGap: CGFloat? = nil
+    /// SK-112 C (iPad): the shelf's cell width (`190` / `200`) and gap (`18`); `nil` on the phone.
+    public var cellWidth: CGFloat? = nil
+    public var shelfGap: CGFloat? = nil
 
     public static let header: CGFloat = 72
     public static let gap: CGFloat = 12
@@ -183,6 +191,25 @@ public struct OneBasketLayout: Equatable, Sendable {
     public func shelfHeight(itemCount: Int) -> CGFloat {
         let rows = rows(itemCount: itemCount)
         return CGFloat(rows) * cell + CGFloat(rows - 1) * PlayShelfLayout.gapOneBasket
+    }
+
+    /// SK-112 C (canvas `iPad-Play-OneBasket-*`, `layout.ipad.basket_*_explorer`): the canvas
+    /// sizes, nothing shrinks (the iPad has the room). Open basket `240 × 379`, small `88 × 139`,
+    /// shelf three columns of `cellWidth × 180`.
+    public static func ipad(sideGap: CGFloat, cellWidth: CGFloat, finishedWidth: CGFloat, finishedGap: CGFloat) -> OneBasketLayout {
+        let open = Tokens.Layout.Ipad.basketOpenExplorer
+        let mini = Tokens.Layout.Ipad.basketMiniExplorer
+        let ratio = sheet.height / sheet.width
+        var layout = OneBasketLayout(
+            messageRow: messageRowMost, stage: (open * ratio).rounded() + openTop,
+            open: CGSize(width: open, height: (open * ratio).rounded()), mini: CGSize(width: mini, height: (mini * ratio).rounded()),
+            columns: Tokens.Layout.Ipad.Grid.shelfExplorer.columns, cell: Tokens.Layout.Ipad.Grid.shelfExplorer.cellHeight, sideGap: sideGap
+        )
+        layout.finishedWidth = finishedWidth
+        layout.finishedGap = finishedGap
+        layout.cellWidth = cellWidth
+        layout.shelfGap = Tokens.Layout.Ipad.Grid.shelfExplorer.columnGap
+        return layout
     }
 
     /// `height`: the page's height for the content (`nil` before it is measured: canvas sizes).

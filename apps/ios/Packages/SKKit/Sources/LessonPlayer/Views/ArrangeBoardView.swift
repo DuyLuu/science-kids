@@ -44,6 +44,12 @@ struct ArrangeBoardView: View {
     /// The sizes that fit the page (designer 29/11 chiều A; `nil`: canvas sizes, as on iPad and
     /// the Discoverer question, whose page holds more than the board).
     var fit: ArrangeFit? = nil
+    /// SK-112 C (iPad): the board and the bank drawn apart, each in its zone (`.board`, `.bank`).
+    var parts: Parts = .all
+    /// SK-112 C (iPad): the bank's columns and fixed cell (`150 × 176` / `160 × 160`, gap 16).
+    var ipadBank: (columns: Int, cell: CGSize)? = nil
+    /// SK-112 T5 (iPad): the height of the board's zone; the board shrinks to fit it.
+    var heightLimit: CGFloat? = nil
     @Binding var selected: String?
     let onCard: (String) -> Void
     let onPlace: (String, String) -> Void
@@ -65,17 +71,28 @@ struct ArrangeBoardView: View {
 
     private var geometry: ArrangeBoardGeometry {
         ArrangeBoardGeometry.of(layout: board.layout.rawValue, count: board.slots.count, width: boardWidth, isExplorer: isExplorer,
-                                isRegular: metrics.isRegular, named: !board.arrows.isEmpty, ticks: !(board.axis?.ticks ?? []).isEmpty)
+                                isRegular: metrics.isRegular, named: !board.arrows.isEmpty, ticks: !(board.axis?.ticks ?? []).isEmpty,
+                                heightLimit: heightLimit)
     }
 
     private var hasBackground: Bool {
         board.backgroundImage != nil && (board.layout == .stack || board.layout == .cycle)
     }
 
+    enum Parts { case all, board, bank }
+
     var body: some View {
-        VStack(alignment: .leading, spacing: isExplorer ? Tokens.Space.s12 : Tokens.Space.s10) {
+        switch parts {
+        case .all:
+            VStack(alignment: .leading, spacing: isExplorer ? Tokens.Space.s12 : Tokens.Space.s10) {
+                boardView
+                    .frame(width: width)
+                bankView
+            }
+        case .board:
             boardView
                 .frame(width: width)
+        case .bank:
             bankView
         }
     }
@@ -311,20 +328,24 @@ struct ArrangeBoardView: View {
     private var columns: Int { ArrangeFit.bankColumns(count: bank.count, isExplorer: isExplorer) }
 
     private var cardHeight: CGFloat {
+        if let ipadBank { return ipadBank.cell.height }
         if metrics.isRegular { return 150 }
         if let fit { return fit.bankCell }
         return isExplorer ? (bank.count <= 3 ? 108 : 100) : (bank.count >= 6 ? 96 : 104)
     }
 
     private var bankView: some View {
-        let grid = Array(repeating: GridItem(.flexible(), spacing: Tokens.Space.s10), count: columns)
-        return LazyVGrid(columns: grid, spacing: Tokens.Space.s10) {
+        let gap = ipadBank == nil ? Tokens.Space.s10 : IPadMetrics.arrangeBankGap
+        let item = ipadBank.map { GridItem(.fixed($0.cell.width), spacing: gap) } ?? GridItem(.flexible(), spacing: gap)
+        let grid = Array(repeating: item, count: ipadBank.map { max(min($0.columns, bank.count), 1) } ?? columns)
+        return LazyVGrid(columns: grid, spacing: gap) {
             ForEach(Array(bank.enumerated()), id: \.element.key) { order, card in
                 bankCard(card)
                     .frame(height: cardHeight)
                     .reveal(order: 3 + order, step: Tokens.Motion.Stagger.stepDense)
             }
         }
+        .fixedSize(horizontal: ipadBank != nil, vertical: false)
         .padding(.trailing, metrics.gridTrailingInset)
         .accessibilityElement(children: .contain)
         .accessibilityLabel(Text("lesson.arrange.a11y.bank", bundle: .main))

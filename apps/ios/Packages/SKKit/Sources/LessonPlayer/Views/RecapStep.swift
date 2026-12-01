@@ -156,7 +156,8 @@ struct RecapStep: View {
     private func ipadBody(_ zones: LayoutMetrics.IPadZones) -> some View {
         IPadStepScreen {
             VStack(alignment: .leading, spacing: Tokens.Layout.Ipad.headerGap) {
-                RecapHeader(title: zones == .landscape || page == 0 ? "lesson.recap.learned_a11y" : "lesson.recap.remember_a11y", steps: session.phases.count, onClose: onClose)
+                RecapHeader(title: zones == .landscape || page == 0 ? "lesson.recap.learned_a11y" : "lesson.recap.remember_a11y", steps: session.phases.count, onClose: onClose,
+                            ipad: (lesson: mode.name(session.lesson.title), phases: session.phases))
                     .reveal(order: 0)
                 if zones == .landscape {
                     HStack(alignment: .top, spacing: Tokens.Layout.Ipad.recapSheetGap) {
@@ -289,9 +290,13 @@ struct RecapStep: View {
         let side = max(min(IPadMetrics.recapExplorerCard(zones), fit), 0)
         return VStack(alignment: .leading, spacing: Tokens.Space.s20) {
             if points.indices.contains(shown) {
-                ExplorerSpeechRow(
-                    mood: .talk, lines: [points[shown].text], mode: mode, showsSecond: session.showsSecondLanguage,
-                    listen: session.recapKeyPointUtterance(shown), sways: false
+                // SK-112 T2c: the speaker (and the VI chip of "Cả hai") inside the bubble, as the
+                // other iPad screens; beside it, the 148-high speaker column stood above the
+                // bubble and out of the 756 strip.
+                IPadLeadSpeech(
+                    zones: .portrait, mood: .talk, lines: [points[shown].text], mode: mode,
+                    showsSecond: session.showsSecondLanguage, listen: session.recapKeyPointUtterance(shown),
+                    textIdentifier: "lesson.recap.point_text"
                 )
                 .reveal(order: 1)
             }
@@ -836,9 +841,57 @@ private struct RecapHeader: View {
     let title: LocalizedStringKey
     let steps: Int
     let onClose: () -> Void
+    /// SK-112 T2a (canvas `iPad-Recap-*`, `lesson_header`): on iPad the lesson's name and
+    /// "Tổng kết" after close, the named step squares (all done) on the right.
+    var ipad: (lesson: String, phases: [LessonSession.Phase])? = nil
     @Environment(\.ageGroup) private var ageGroup
 
     var body: some View {
+        if let ipad {
+            ipadBody(lesson: ipad.lesson, phases: ipad.phases)
+        } else {
+            phoneBody
+        }
+    }
+
+    private func ipadBody(lesson: String, phases: [LessonSession.Phase]) -> some View {
+        HStack(spacing: Tokens.Space.s16) {
+            PaperIconButton(.close, accessibilityLabel: Text("lesson.reward.close", bundle: .main), action: onClose)
+                .accessibilityIdentifier("lesson.back")
+            // Explorer: no words in the header (canvas `header('E', …)`, the child does not read).
+            VStack(alignment: .leading, spacing: Tokens.Space.s2) {
+                if ageGroup != .explorer {
+                    Text(verbatim: lesson)
+                        .typography(Tokens.Typography.titleS)
+                        .lineLimit(1)
+                        .accessibilityIdentifier("lesson.title")
+                    Text("lesson.recap.header_sub", bundle: .main)
+                        .typography(Tokens.Typography.captionS)
+                        .foregroundStyle(Tokens.Role.textSecondary)
+                        .lineLimit(1)
+                }
+            }
+            .frame(maxWidth: .infinity, alignment: .leading)
+            // One heading: the page's name for VoiceOver (as on the phone), the printed lines not.
+            .accessibilityHidden(true)
+            IPadStepSquares(phases: phases, current: phases.count, allDone: true)
+        }
+        .frame(height: IPadMetrics.header(explorer: ageGroup == .explorer))
+        .overlay(alignment: .topLeading) { heading }
+        .accessibilityElement(children: .contain)
+    }
+
+    private var heading: some View {
+        Color.clear
+            .frame(width: 1, height: 1)
+            .accessibilityElement()
+            .accessibilityLabel(Text(title))
+            .accessibilityAddTraits(.isHeader)
+            .accessibilitySortPriority(1)
+            .accessibilityIdentifier("lesson.recap.title")
+    }
+
+    private var phoneBody: some View {
         HStack(spacing: Tokens.Space.s12) {
             // The attempt is saved: closing goes back to the journey, without the reward.
             PaperIconButton(.close, accessibilityLabel: Text("lesson.reward.close", bundle: .main), action: onClose)

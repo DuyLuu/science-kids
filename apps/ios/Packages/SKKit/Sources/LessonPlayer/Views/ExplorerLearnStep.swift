@@ -252,10 +252,12 @@ struct ExplorerLearnStep: View {
         ) {
             ForEach(terms, id: \.key) { term in
                 let say = session.utterance("word.\(term.key)", term.term)
-                HStack(spacing: Tokens.Space.s8) {
-                    Button {
-                        speech?.play(say)
-                    } label: {
+                // SK-112 T2b: the VI chip of "Cả hai" inside the word's card (bottom right, under
+                // the speaker mark), so both columns' cards are as wide.
+                let second = speech?.secondVoice(of: say) != nil
+                Button {
+                    speech?.play(say)
+                } label: {
                         HStack(spacing: Tokens.Space.s16) {
                             ContentPicture(image: term.image, color: nil, size: picture, box: .fillWidth)
                                 .frame(width: picture, height: picture)
@@ -270,16 +272,19 @@ struct ExplorerLearnStep: View {
                             }
                             .frame(maxWidth: .infinity, alignment: .leading)
                             PaperIconView(.speaker, size: PaperMetrics.headerChipIcon, color: Tokens.Role.textPrimary)
+                                .frame(maxHeight: .infinity, alignment: second ? .top : .center)
                                 .accessibilityHidden(true)
                         }
-                        .padding(EdgeInsets(top: Tokens.Space.s14, leading: Tokens.Space.s14, bottom: Tokens.Space.s14, trailing: Tokens.Space.s16))
-                        .frame(maxWidth: .infinity, minHeight: grid.cellHeight)
+                        .padding(EdgeInsets(top: Tokens.Space.s14, leading: Tokens.Space.s14, bottom: Tokens.Space.s14,
+                                            trailing: second ? Tokens.Layout.Ipad.Grid.wordRows.columnGap + Tokens.Space.s20 : Tokens.Space.s16))
+                        .frame(maxWidth: .infinity, minHeight: grid.cellHeight, maxHeight: grid.cellHeight)
                         .paperSurface(Tokens.Role.surfacePaper, shadow: Tokens.Shadow.paper2, cornerRadius: radius)
-                    }
-                    .buttonStyle(.paperPress)
-                    .accessibilityLabel(Text(verbatim: mode == .enFirst ? term.term.en : "\(term.term.en), \(term.term.vi)"))
-                    .accessibilityAddTraits(.startsMediaSession)
-                    .accessibilityIdentifier("lesson.word_list.\(term.key)")
+                }
+                .buttonStyle(.paperPress)
+                .accessibilityLabel(Text(verbatim: mode == .enFirst ? term.term.en : "\(term.term.en), \(term.term.vi)"))
+                .accessibilityAddTraits(.startsMediaSession)
+                .accessibilityIdentifier("lesson.word_list.\(term.key)")
+                .overlay(alignment: .bottomTrailing) {
                     SecondVoiceButton(say)
                 }
             }

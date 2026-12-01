@@ -29,7 +29,7 @@ enum PlayDrag {
     /// every basket at once (a tap opens the card big, a tap on its small basket sorts it), and
     /// one basket at a time (step 2: only the open basket is a button; a tap on one of its cards
     /// puts it in; the next basket opens once it is full).
-    static func sortAll(_ app: XCUIApplication, _ cards: [(key: String, group: String)], slug: String,
+    static func sortAll(_ app: XCUIApplication, _ cards: [(key: String, group: String)], slug: String, tapDone: Bool = true,
                         file: StaticString = #filePath, line: UInt = #line) {
         var left = cards
         while !left.isEmpty {
@@ -61,7 +61,7 @@ enum PlayDrag {
         }
         let done = app.buttons["lesson.play.done"].firstMatch
         XCTAssertTrue(done.waitForExistence(timeout: 5), "the baskets are not done (\(slug))", file: file, line: line)
-        done.tap()
+        if tapDone { done.tap() }
     }
 
     /// SK-080 (E4 30/11): an Explorer `arrange_board` Chơi (one place at a time), then the arrow.
