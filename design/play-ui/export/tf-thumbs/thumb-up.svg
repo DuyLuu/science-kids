@@ -1,21 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="120" height="120" viewBox="0 0 120 120">
-<!-- SK-084 · designer 30/11 · Đúng: ngón cái chỉ lên trên đĩa gỉ đồng. Sáu mảnh giấy cắt, không nét viền, bóng paperE từng mảnh.
-     Nguồn của ArtExplorerThumbUp (SVG vector, bỏ filter, bóng giữa các mảnh thành mảnh bóng phẳng mực bóng α 0,28).
-     Bàn tay lệch trái (x 30–83): góc phải dưới (x ≥ 84, y ≥ 64) để trống cho bàn tay gợi ý .fitted. -->
-<defs>
-<filter id="paperE" x="-10%" y="-10%" width="120%" height="135%">
-<feTurbulence type="fractalNoise" baseFrequency="0.04" numOctaves="2" seed="3" result="t"/>
-<feDisplacementMap in="SourceGraphic" in2="t" scale="2.2" xChannelSelector="R" yChannelSelector="G" result="d"/>
-<feDropShadow in="d" dx="0" dy="2.5" stdDeviation="1.8" flood-color="#5B3B17" flood-opacity="0.32"/>
-</filter>
-</defs>
-<g filter="url(#paperE)"><circle cx="60" cy="61" r="54" fill="#3B6E6A"/></g>
-<g filter="url(#paperE)"><rect x="30" y="74" width="22" height="30" rx="5" fill="#FBF6EA"/></g>
-<g filter="url(#paperE)"><rect x="38" y="56" width="40" height="46" rx="13" fill="#D9A577"/></g>
-<g filter="url(#paperE)" fill="#BC8656"><rect x="62" y="92.5" width="19" height="11" rx="5.5"/></g>
-<g filter="url(#paperE)" fill="#BC8656"><rect x="62" y="81" width="21" height="11.5" rx="5.75"/></g>
-<g filter="url(#paperE)" fill="#BC8656"><rect x="62" y="69.5" width="21" height="11.5" rx="5.75"/></g>
-<g filter="url(#paperE)" fill="#BC8656"><rect x="62" y="58" width="21" height="11.5" rx="5.75"/></g>
-<g filter="url(#paperE)"><rect x="41" y="18" width="19" height="46" rx="9.5" fill="#D9A577"/></g>
-<rect x="44.5" y="21.5" width="12" height="10" rx="5" fill="#EBC9A2"/>
+<!-- SK-084 · designer 30/11 (bản 2, Duy góp ý trên 13 Pro Max: "quá xấu, làm đơn giản").
+     Đúng: glyph ngón cái lên MỘT MÀU giấy sáng #FBF6EA trên đĩa lá tre #3F7A33 (feedback_correct), không viền, không chi tiết da.
+     Ba mảnh: cổ tay áo, nắm tay, ngón cái; ba khe cắt (màu đĩa) chia bốn ngón. Một bóng phẳng mực bóng α 0,22 lệch y 2.
+     Bản 3 (Duy 30/11 "ngón cái vẫn hơi to"): ngón cái 14×31 (lộ 23 trên nắm tay), nắm tay 40×40, cổ tay 10×36; cụm glyph x 33–87, y 30–93, cân giữa đĩa (tâm 60,61). Ngón cái x 51–65: khi xoay 180° ngón cái ở x 55–69, ngoài góc bàn tay gợi ý .fitted (x ≥ 74, y ≥ 64).
+     Nguồn của ArtExplorerThumbUp; build.mjs chép nguyên (không filter). Tương phản giấy sáng trên lá tre 4.82:1. -->
+<circle cx="60" cy="61" r="54" fill="#3F7A33"/>
+<g fill="#5B3B17" fill-opacity="0.22"><rect x="33" y="59" width="10" height="36" rx="3.5"/><rect x="47" y="55" width="40" height="40" rx="11"/><rect x="51" y="32" width="14" height="31" rx="7"/></g>
+<g fill="#FBF6EA"><rect x="33" y="57" width="10" height="36" rx="3.5"/><rect x="47" y="53" width="40" height="40" rx="11"/><rect x="51" y="30" width="14" height="31" rx="7"/></g>
+<g fill="#3F7A33"><rect x="73" y="61.4" width="15" height="3.2" rx="1.6"/><rect x="73" y="71.4" width="15" height="3.2" rx="1.6"/><rect x="73" y="81.4" width="15" height="3.2" rx="1.6"/></g>
 </svg>

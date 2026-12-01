@@ -667,6 +667,33 @@
       "title": "Hình nền giấy cắt · tầng nước ngầm và vòng tuần hoàn nước (SK-080)",
       "radius": 24,
       "is_interactive": true
+    },
+    "Topic-Lessons-A.dc.html": {
+      "x": 0,
+      "y": 21600,
+      "w": 390,
+      "h": 844,
+      "title": "Chủ đề · danh sách bài có ảnh · A · Album, chỉ bài kế nổi lên (đề xuất 30/11)",
+      "radius": 24,
+      "is_interactive": true
+    },
+    "Topic-Lessons-B.dc.html": {
+      "x": 470,
+      "y": 21600,
+      "w": 390,
+      "h": 844,
+      "title": "Chủ đề · danh sách bài có ảnh · B · Sách tranh hai cột (biến thể)",
+      "radius": 24,
+      "is_interactive": true
+    },
+    "Topic-Lessons-A-iPad.dc.html": {
+      "x": 940,
+      "y": 21600,
+      "w": 834,
+      "h": 1194,
+      "title": "Chủ đề · danh sách bài có ảnh · A · iPad",
+      "radius": 24,
+      "is_interactive": true
     }
   },
   "order": [
@@ -695,6 +722,9 @@
     "Discoverer-Home-Roadmap-B-Full.dc.html",
     "Topic-Icons.dc.html",
     "Discoverer-Topic.dc.html",
+    "Topic-Lessons-A.dc.html",
+    "Topic-Lessons-B.dc.html",
+    "Topic-Lessons-A-iPad.dc.html",
     "Discoverer-Unlock.dc.html",
     "Discoverer-Signup.dc.html",
     "Discoverer-Warmup.dc.html",
